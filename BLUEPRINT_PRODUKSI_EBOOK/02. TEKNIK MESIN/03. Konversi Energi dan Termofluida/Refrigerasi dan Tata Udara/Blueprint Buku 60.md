@@ -2,5783 +2,3772 @@
 
 <h2>Daftar Bab Buku 60</h2>
 
-<p><strong>Batas Cakupan:</strong> Standar dan keselamatan: ASHRAE Standard 15 (safety refrigeration systems) [PERLU VERIFIKASI tahun edisi]; ISO 5149 [PERLU VERIFIKASI]; SNI terkait [PERLU VERIFIKASI]; sifat dan klasifikasi keselamatan refrigeran ada di Buku 50 (Konversi Energi dan Termofluida); charge limits; machinery room dan ventilasi; refrigerant detector; pressure vessel dan relief device; training dan sertifikasi teknisi; dokumentasi dan log book sistem; inspeksi berkala. TIDAK membahas isi penuh teks standar (di luar cakupan seri ini), tidak membahas desain sistem (milik Buku 49–54 (Konversi Energi dan Termofluida)), dan tidak membahas keselamatan kerja umum gedung (di luar cakupan seri ini)</p>
+<p><strong>Batas Cakupan:</strong> Buku ini mencakup prinsip kepatuhan teknis, klasifikasi refrigeran, batas konsentrasi ruang, desain proteksi ruang mesin, dan prosedur keselamatan operasional berbasis ANSI/ASHRAE Standard 15, Standard 34, serta seri ISO 5149. Tidak menggantikan teks penuh standar berhak cipta, tidak mengulang efisiensi energi EER/COP dan biaya operasi (lihat Buku 59), serta tidak membahas termodinamika dasar pembangkitan daya (lihat Buku 61).</p>
 
 <details>
-<summary><h2>Bab 1: Peta dan kedudukan bahasan: standar dan Keselamatan Tata Udara: ASHRAE 15, ISO 5149</h2></summary>
+<summary><h2>Bab 1: Ruang Lingkup, Tujuan, dan Hierarki Standar Keselamatan</h2></summary>
 
-<p><em>Konteks bab:</em> Bab ini berada dalam buku "Standar dan Keselamatan Tata Udara: ASHRAE 15, ISO 5149" (Bidang Teknik Mesin, cabang Konversi Energi dan Termofluida, kelompok Refrigerasi dan Tata Udara). Isi bab bergerak melalui besaran penentu dan hubungan dasar peta dan kedudukan bahasan buku ini; Bukti, data, dan contoh pendukung peta dan kedudukan bahasan buku ini; Penerapan peta dan kedudukan bahasan buku ini pada kasus nyata; Salah tafsir yang lazim mengenai peta dan kedudukan bahasan buku ini. Uraian lengkapnya mengikuti Batas Cakupan buku yang tertulis pada awal berkas, dengan peta dan kedudukan bahasan: standar dan Keselamatan Tata Udara: ASHRAE 15, ISO 5149 sebagai benang merah bahasannya.</p>
+<p><strong>Catatan:</strong> Bab ini memetakan kedudukan ANSI/ASHRAE Standard 15, seri ISO 5149, dan standar nasional dalam ekosistem keselamatan sistem refrigerasi dan tata udara tanpa mengutip teks penuh standar.</p>
 
   <details>
-  <summary><h3>A. Besaran penentu dan hubungan dasar peta dan kedudukan bahasan buku ini</h3></summary>
+  <summary><h3>A. Tujuan inti ASHRAE Standard 15 dan seri ISO 5149</h3></summary>
 
   <p><strong>Brief:</strong></p>
 
   <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan peta dan kedudukan bahasan buku ini secara tepat dalam rangkaian peta dan kedudukan bahasan: standar dan Keselamatan Tata Udara: ASHRAE 15, ISO 5149. Pada akhir subbab, pembaca sanggup membedakan peta dari kedudukan bahasan buku ini dan memilih pendekatan yang tepat untuk masing-masing di dalam peta dan kedudukan bahasan: standar dan Keselamatan Tata Udara: ASHRAE 15, ISO 5149.</p>
+  <p>Menjelaskan tujuan perlindungan jiwa, kesehatan, dan properti yang menjadi mandat utama ANSI/ASHRAE Standard 15 dan seri ISO 5149 (ASHRAE, 2024, Standard 15).</p>
 
   <h4>Poin bahasan</h4>
   <ul>
-    <li>Pokok besaran penentu dalam peta dan kedudukan bahasan: standar dan Keselamatan Tata Udara: ASHRAE 15, ISO 5149</li>
-    <li>Pokok hubungan dasar peta pada subbab ini</li>
-    <li>Pokok kedudukan bahasan buku ini pada subbab ini</li>
-    <li>Kerangka: kompresi uap: kompresor, kondensor, katup ekspansi, evaporator; dimensi hitung terkait: COP = efek refrigerasi dibagi kerja kompresor</li>
-    <li>Fokus bahasan: batas penggunaannya di luar konteks bab ini</li>
+    <li>ASHRAE Standard 15 mengatur keselamatan perancangan, konstruksi, pemasangan, dan operasi sistem refrigerasi di Amerika Utara dan referensi internasional.</li>
+    <li>Seri ISO 5149 (Bagian 1 sampai 4) memberikan kerangka keselamatan dan lingkungan global untuk sistem refrigerasi dan pompa kalor.</li>
+    <li>Kedua standar menekankan pencegahan paparan toksisitas, asfiksia (kekurangan oksigen), kebakaran/ledakan, serta kegagalan bejana tekan.</li>
+    <li>Cakupan mencakup instalasi baru, perluasan, modifikasi besar, dan konversi refrigeran (retrofit).</li>
+    <li>Batas buku ini: merangkum prinsip dan tata cara kepatuhan teknis, bukan menyalin teks penuh pasal berhak cipta.</li>
   </ul>
 
   <h4>Definisi &amp; notasi</h4>
-  <p>Pengertian pokok yang dikunci di subbab ini ialah peta dan kedudukan bahasan buku ini, dibaca persis dalam pakem kelompok Refrigerasi dan Tata Udara: psikrometri membaca kelembapan relatif dan titik embun udara. Istilah penyusunnya — peta; kedudukan bahasan buku ini — didefinisikan satu per satu sebelum dipakai, dan istilah yang mirip tetapi berlainan makna ditegaskan batasnya terhadap pokok tetangga di dalam peta dan kedudukan bahasan: standar dan Keselamatan Tata Udara: ASHRAE 15, ISO 5149. Notasi serta singkatan ditulis lengkap saat pertama kali muncul (nama besaran, simbol, dan satuannya bila ada), kemudian dipakai secara konsisten sampai akhir bab; lambang yang sama tidak dibiarkan bergeser arti antar subbab.</p>
+  <p>Standar keselamatan refrigerasi menerjemahkan risiko fisika-kimia refrigeran menjadi batas teknis terukur yang melindungi penghuni gedung dan teknisi.</p>
 
   <h4>Rumus &amp; prosedur</h4>
-  <p>Rumus tumpuan subbab ini adalah pakem kelompok berikut: chiller R134a berkinerja COP ±5,87 menurut studi SNI 6390:2020. Hubungan itu dipakai hanya setelah syarat pada data terpenuhi, bukan dihafal lepas dari konteks peta dan kedudukan bahasan buku ini.</p>
-  <ul>
-    <li>Catat besaran yang diketahui dan yang ditanyakan pada peta dan kedudukan bahasan buku ini, lengkap dengan satuan dan tandanya.</li>
-    <li>Tentukan kaidah dari pakem di atas yang syaratnya cocok dengan data; bila syaratnya tidak terpenuhi, kembali ke definisi pada label sebelumnya.</li>
-    <li>Ganti nilai ke dalam rumus selangkah demi selangkah — satu baris untuk satu operasi — supaya titik kekeliruan mudah dilacak.</li>
-    <li>Periksa hasil dengan taksiran kasar dan dengan memasukkannya kembali ke hubungan awal; hasil baru diterima bila kedua pemeriksaan itu lolos.</li>
-  </ul>
+  <p>Hierarki: ISO 5149-1 (Definisi/Klasifikasi) -> 5149-2 (Desain/Uji) -> 5149-3 (Lokasi/Ruang Mesin) -> 5149-4 (Operasi/Pemulihan).</p>
+  <ol>
+    <li>Identifikasi yurisdiksi dan standar hukum yang berlaku (AHJ).</li>
+    <li>Tentukan apakah proyek berupa instalasi baru, perluasan, atau konversi refrigeran.</li>
+    <li>Petakan empat bagian ISO 5149 atau bab relevan ASHRAE 15.</li>
+  </ol>
 
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh yang dikerjakan sampai tuntas memakai sebuah soal terstruktur tentang peta dan kedudukan bahasan: standar dan Keselamatan Tata Udara: ASHRAE 15, ISO 5149 yang memuat peta: diketahui dan ditanyakan ditulis lebih dulu, pakem kompresi uap: kompresor, kondensor, katup ekspansi, evaporator diterapkan pada peta dan kedudukan bahasan buku ini baris demi baris disertai alasan tiap langkah, dan hasil akhirnya ditafsirkan kembali ke bunyi soal — tidak berhenti pada angka.</p>
-  <ul>
-    <li>Soal tiruan: kerjakan kembali contoh dengan data pada peta diganti; selesaikan sebelum membuka pembahasan.</li>
-    <li>Soal ubahan: tukar besaran yang ditanyakan pada peta dan kedudukan bahasan buku ini, lalu tunjukkan langkah mana yang berubah karenanya.</li>
-    <li>Soal penalaran: periksa pengerjaan teman yang disediakan di subbab ini, temukan baris pertamanya yang keliru, dan perbaiki dengan alasan tertulis.</li>
-  </ul>
+  <p>Latihan: Seorang manajer proyek mengubah sistem R-410A (A1) menjadi R-32 (A2L) pada gedung perkantoran eksisting. Apakah kajian ulang kepatuhan ASHRAE 15 atau ISO 5149 wajib dilakukan? Kunci jawaban: Ya, karena kedua standar secara eksplisit berlaku pula pada konversi refrigeran sistem eksisting.</p>
 
   <h4>Batas Cakupan</h4>
-  <p>Subbab ini hanya membahas pokok pada judulnya dalam peta dan kedudukan bahasan: standar dan Keselamatan Tata Udara: ASHRAE 15, ISO 5149. Ruang subbab berikutnya ("Bukti, data, dan contoh pendukung peta dan kedudukan bahasan buku ini") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
+  <p>Regulasi lokal/daerah (AHJ) selalu menentukan versi edisi mana yang berkekuatan hukum di suatu negara.</p>
 
   <h4>Keterkaitan</h4>
-  <p>Sebagai subbab pembuka, peta dan kedudukan bahasan buku ini meletakkan bekal bagi seluruh rangkaian peta dan kedudukan bahasan: standar dan Keselamatan Tata Udara: ASHRAE 15, ISO 5149. Ke depan, hasilnya diteruskan ke "Bukti, data, dan contoh pendukung peta dan kedudukan bahasan buku ini", yang memakai pokok ini sebagai langkah awal pengerjaannya. Pada peta cabang Konversi Energi dan Termofluida, pokok ini bertumpu pada pakem ekspansi throttling berlangsung isentalpi dan menjadi prasyarat membaca pakem lain dalam bab yang sama.</p>
+  <p>Menjadi kerangka payung bagi seluruh persyaratan teknis Bab 2 hingga Bab 18.</p>
 
   <h4>Kesalahan umum</h4>
-  <p>Kekeliruan yang paling sering muncul pada peta dan kedudukan bahasan buku ini ialah melompat ke hitungan sebelum memeriksa syarat kaidah yang dipakai (chiller R134a berkinerja COP ±5,87 menurut studi SNI 6390:2020); hasilnya tampak rapi padahal tidak berlaku. Subbab ini menandai titik periksa syarat itu secara eksplisit dan menampilkan satu pengerjaan keliru yang lalu diperbaiki baris demi baris.</p>
+  <p>Menganggap kepatuhan terhadap ASHRAE 15 atau ISO 5149 hanya wajib untuk sistem baru berkapasitas besar.</p>
 
   </details>
 
   <details>
-  <summary><h3>B. Bukti, data, dan contoh pendukung peta dan kedudukan bahasan buku ini</h3></summary>
+  <summary><h3>B. Empat bagian seri ISO 5149</h3></summary>
 
   <p><strong>Brief:</strong></p>
 
   <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan peta dan kedudukan bahasan buku ini secara tepat dalam rangkaian peta dan kedudukan bahasan: standar dan Keselamatan Tata Udara: ASHRAE 15, ISO 5149. Pembaca dinyatakan tuntas bila sanggup memeriksa kewajaran hasil peta dan menunjukkan letak kekeliruan pada pengerjaan yang sengaja dibuat menyimpang.</p>
+  <p>Membedakan fokus teknis ISO 5149-1, 5149-2, 5149-3, dan 5149-4 sepanjang siklus hidup sistem tata udara (ISO, 2014, ISO 5149-1).</p>
 
   <h4>Poin bahasan</h4>
   <ul>
-    <li>Pokok bukti dalam peta dan kedudukan bahasan: standar dan Keselamatan Tata Udara: ASHRAE 15, ISO 5149</li>
-    <li>Pokok data pada subbab ini</li>
-    <li>Pokok dan contoh pendukung peta pada subbab ini</li>
-    <li>Kerangka: beban pendinginan dinyatakan dalam ton refrigerasi; dimensi hitung terkait: COP = efek refrigerasi dibagi kerja kompresor</li>
-    <li>Fokus bahasan: butir yang diteruskan dari pokok ini ke subbab berikutnya</li>
+    <li>ISO 5149-1:2014 menetapkan definisi, klasifikasi sistem/lokasi, dan kriteria pemilihan batas muatan refrigeran.</li>
+    <li>ISO 5149-2:2014 mengatur desain mekanis, pemilihan material, konstruksi pemipaan, pengujian tekanan, penandaan, dan dokumentasi.</li>
+    <li>ISO 5149-3:2014 mengatur lokasi pemasangan, persyaratan ruang mesin, ventilasi, detektor gas, dan alarm.</li>
+    <li>ISO 5149-4:2014 mengatur operasi aman, pemeliharaan, perbaikan, pemulihan (recovery), dan pembuangan akhir refrigeran/oli.</li>
+    <li>Integrasi keempat bagian memastikan keselamatan dari tahap cetak biru hingga pembongkaran akhir.</li>
   </ul>
 
   <h4>Definisi &amp; notasi</h4>
-  <p>Definisi kerja yang dipakai sejak subbab ini: peta dan kedudukan bahasan buku ini dipahami mengikuti pakem kelompok Refrigerasi dan Tata Udara — psikrometri membaca kelembapan relatif dan titik embun udara. Istilah penyusunnya — peta; kedudukan bahasan buku ini — didefinisikan satu per satu sebelum dipakai, dan istilah yang mirip tetapi berlainan makna ditegaskan batasnya terhadap pokok tetangga di dalam peta dan kedudukan bahasan: standar dan Keselamatan Tata Udara: ASHRAE 15, ISO 5149. Notasi serta singkatan ditulis lengkap saat pertama kali muncul (nama besaran, simbol, dan satuannya bila ada), kemudian dipakai secara konsisten sampai akhir bab; lambang yang sama tidak dibiarkan bergeser arti antar subbab.</p>
+  <p>Pembagian empat bagian pada ISO 5149 memisahkan tanggung jawab perancang, kontraktor instalasi, pemilik gedung, dan teknisi pemeliharaan.</p>
 
   <h4>Rumus &amp; prosedur</h4>
-  <p>Prosedur pada peta dan kedudukan bahasan buku ini bertumpu pada pakem kelompok ini: beban pendinginan dinyatakan dalam ton refrigerasi. Setiap pemakaiannya ditulis sebagai urutan langkah yang dapat diperiksa ulang oleh pembaca lain.</p>
-  <ul>
-    <li>Tulis ulang soal peta dan kedudukan bahasan buku ini dengan kalimat sendiri: apa datanya, apa yang dicari.</li>
-    <li>Periksa syarat berlakunya pakem pada data tersebut dan tuliskan alasan pemilihan kaidahnya di tepi pengerjaan.</li>
-    <li>Kerjakan substitusi tahap demi tahap tanpa melompat baris, jaga konsistensi satuan dan tanda pada setiap baris.</li>
-    <li>Tutup dengan uji balik: cocokkan hasil terhadap taksiran awal dan terhadap bunyi pertanyaan semula.</li>
-  </ul>
+  <p>Siklus hidup: Bagian 1 (Konsep) -> Bagian 2 (Pabrik/Uji) -> Bagian 3 (Bangunan) -> Bagian 4 (Operasi/Servis).</p>
+  <ol>
+    <li>Tentukan fase siklus hidup proyek (konsep, pabrik, instalasi, atau servis).</li>
+    <li>Pilih nomor bagian ISO 5149 yang sesuai.</li>
+    <li>Pastikan refrigeran tercantum di ISO 817 / ASHRAE 34.</li>
+  </ol>
 
   <h4>Contoh &amp; latihan</h4>
-  <p>Satu contoh penuh membuka subbab ini: dari situasi peta dan kedudukan bahasan: standar dan Keselamatan Tata Udara: ASHRAE 15, ISO 5149 diambil kasus yang memuat peta, lalu peta dan kedudukan bahasan buku ini dikerjakan mengikuti pakem COP = efek refrigerasi dibagi kerja kompresor sampai diperoleh hasil yang ditafsirkan maknanya dalam situasi tersebut.</p>
-  <ul>
-    <li>Latihan meniru: selesaikan kasus sejajar dengan mengganti data peta dari contoh, tanpa mengubah urutan langkahnya.</li>
-    <li>Latihan mengubah: susun ulang kasusnya sehingga peta dan kedudukan bahasan buku ini harus dimulai dari besaran yang berbeda, dan jelaskan penyesuaian langkahnya.</li>
-    <li>Latihan menilai: bandingkan dua pengerjaan yang sama-sama sampai ke jawaban; tentukan mana yang alasannya sah dan tulis dasar penilaiannya.</li>
-  </ul>
+  <p>Latihan: Manakah bagian ISO 5149 yang dijadikan rujukan utama saat menentukan jumlah bukaan ventilasi dan posisi detektor kebocoran di ruang chiller bawah tanah? Kunci jawaban: ISO 5149-3 (Installation site).</p>
 
   <h4>Batas Cakupan</h4>
-  <p>Di sini peta dan kedudukan bahasan: standar dan Keselamatan Tata Udara: ASHRAE 15, ISO 5149 dibatasi pada pokok judul subbab ini saja. Ruang subbab sebelumnya ("Besaran penentu dan hubungan dasar peta dan kedudukan bahasan buku ini") dan subbab berikutnya ("Penerapan peta dan kedudukan bahasan buku ini pada kasus nyata") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
+  <p>Refrigeran yang tidak tercantum di ISO 817 tidak tercakup dalam ISO 5149-1.</p>
 
   <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Besaran penentu dan hubungan dasar peta dan kedudukan bahasan buku ini" sebagai bekal masuk; tanpa bekal itu, peta dan kedudukan bahasan buku ini kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Penerapan peta dan kedudukan bahasan buku ini pada kasus nyata", yang memakai pokok ini sebagai langkah awal pengerjaannya. Dalam susunan cabang Konversi Energi dan Termofluida, subbab ini menempati simpul yang menghubungkan peta dan kedudukan bahasan: standar dan Keselamatan Tata Udara: ASHRAE 15, ISO 5149 dengan pakem kompresi uap: kompresor, kondensor, katup ekspansi, evaporator; menguasainya membuat pakem-pakem tetangga dalam bab ini terbaca sebagai satu kesatuan.</p>
-
-  </details>
-
-  <details>
-  <summary><h3>C. Penerapan peta dan kedudukan bahasan buku ini pada kasus nyata</h3></summary>
-
-  <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan peta dan kedudukan bahasan buku ini secara tepat dalam rangkaian peta dan kedudukan bahasan: standar dan Keselamatan Tata Udara: ASHRAE 15, ISO 5149. Pada akhir subbab, pembaca sanggup membedakan peta dari kedudukan bahasan buku ini dan memilih pendekatan yang tepat untuk masing-masing di dalam peta dan kedudukan bahasan: standar dan Keselamatan Tata Udara: ASHRAE 15, ISO 5149.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok penerapan peta dalam peta dan kedudukan bahasan: standar dan Keselamatan Tata Udara: ASHRAE 15, ISO 5149</li>
-    <li>Pokok kedudukan bahasan buku ini pada kasus nyata pada subbab ini</li>
-    <li>Kerangka: beban pendinginan dinyatakan dalam ton refrigerasi; kerangka kerja terkait: ekspansi throttling berlangsung isentalpi</li>
-    <li>Fokus bahasan: cara memeriksa kebenaran hasil pada pokok ini</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Pengertian pokok yang dikunci di subbab ini ialah peta dan kedudukan bahasan buku ini, dibaca persis dalam pakem kelompok Refrigerasi dan Tata Udara: psikrometri membaca kelembapan relatif dan titik embun udara. Unsur istilah yang menyusunnya (peta; kedudukan bahasan buku ini) diurai lebih dulu, sebab kekeliruan pada peta dan kedudukan bahasan: standar dan Keselamatan Tata Udara: ASHRAE 15, ISO 5149 umumnya berawal dari istilah yang tertukar. Setiap lambang diperkenalkan bersama nama besaran dan satuannya, lalu dipertahankan maknanya sampai bab berakhir.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Rumus tumpuan subbab ini adalah pakem kelompok berikut: chiller R134a berkinerja COP ±5,87 menurut studi SNI 6390:2020. Hubungan itu dipakai hanya setelah syarat pada data terpenuhi, bukan dihafal lepas dari konteks peta dan kedudukan bahasan buku ini.</p>
-  <ul>
-    <li>Catat besaran yang diketahui dan yang ditanyakan pada peta dan kedudukan bahasan buku ini, lengkap dengan satuan dan tandanya.</li>
-    <li>Tentukan kaidah dari pakem di atas yang syaratnya cocok dengan data; bila syaratnya tidak terpenuhi, kembali ke definisi pada label sebelumnya.</li>
-    <li>Ganti nilai ke dalam rumus selangkah demi selangkah — satu baris untuk satu operasi — supaya titik kekeliruan mudah dilacak.</li>
-    <li>Periksa hasil dengan taksiran kasar dan dengan memasukkannya kembali ke hubungan awal; hasil baru diterima bila kedua pemeriksaan itu lolos.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Contoh yang dikerjakan sampai tuntas memakai sebuah soal terstruktur tentang peta dan kedudukan bahasan: standar dan Keselamatan Tata Udara: ASHRAE 15, ISO 5149 yang memuat peta: diketahui dan ditanyakan ditulis lebih dulu, pakem beban pendinginan dinyatakan dalam ton refrigerasi diterapkan pada peta dan kedudukan bahasan buku ini baris demi baris disertai alasan tiap langkah, dan hasil akhirnya ditafsirkan kembali ke bunyi soal — tidak berhenti pada angka.</p>
-  <ul>
-    <li>Soal tiruan: kerjakan kembali contoh dengan data pada peta diganti; selesaikan sebelum membuka pembahasan.</li>
-    <li>Soal ubahan: tukar besaran yang ditanyakan pada peta dan kedudukan bahasan buku ini, lalu tunjukkan langkah mana yang berubah karenanya.</li>
-    <li>Soal penalaran: periksa pengerjaan teman yang disediakan di subbab ini, temukan baris pertamanya yang keliru, dan perbaiki dengan alasan tertulis.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Ruang lingkup subbab ini ialah pokok judulnya di dalam peta dan kedudukan bahasan: standar dan Keselamatan Tata Udara: ASHRAE 15, ISO 5149. Ruang subbab sebelumnya ("Bukti, data, dan contoh pendukung peta dan kedudukan bahasan buku ini") dan subbab berikutnya ("Salah tafsir yang lazim mengenai peta dan kedudukan bahasan buku ini") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Bukti, data, dan contoh pendukung peta dan kedudukan bahasan buku ini" sebagai bekal masuk; tanpa bekal itu, peta dan kedudukan bahasan buku ini kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Salah tafsir yang lazim mengenai peta dan kedudukan bahasan buku ini", yang memakai pokok ini sebagai langkah awal pengerjaannya. Pada peta cabang Konversi Energi dan Termofluida, pokok ini bertumpu pada pakem COP = efek refrigerasi dibagi kerja kompresor dan menjadi prasyarat membaca pakem lain dalam bab yang sama.</p>
+  <p>Menjadi panduan navigasi standar sebelum membahas lokasi hunian Bab 2.</p>
 
   <h4>Kesalahan umum</h4>
-  <p>Kekeliruan yang paling sering muncul pada peta dan kedudukan bahasan buku ini ialah melompat ke hitungan sebelum memeriksa syarat kaidah yang dipakai (chiller R134a berkinerja COP ±5,87 menurut studi SNI 6390:2020); hasilnya tampak rapi padahal tidak berlaku. Subbab ini menandai titik periksa syarat itu secara eksplisit dan menampilkan satu pengerjaan keliru yang lalu diperbaiki baris demi baris.</p>
+  <p>Mencari prosedur pemulihan refrigeran dan servis di dalam ISO 5149-2 padahal tempatnya di ISO 5149-4.</p>
 
   </details>
 
   <details>
-  <summary><h3>D. Salah tafsir yang lazim mengenai peta dan kedudukan bahasan buku ini</h3></summary>
+  <summary><h3>C. Hubungan dengan ASHRAE 34 dan ISO 817</h3></summary>
 
   <p><strong>Brief:</strong></p>
 
   <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan peta dan kedudukan bahasan buku ini secara tepat dalam rangkaian peta dan kedudukan bahasan: standar dan Keselamatan Tata Udara: ASHRAE 15, ISO 5149. Keberhasilan subbab ini tampak ketika pembaca mengerjakan ulang pokok peta tanpa membuka contoh dan mampu menyebutkan syarat yang membuat pengerjaannya sah.</p>
+  <p>Menghubungkan sistem penamaan dan klasifikasi keselamatan refrigeran (A1, A2L, A3, B2L) pada ASHRAE 34/ISO 817 dengan aturan desain ASHRAE 15/ISO 5149 (ASHRAE, 2024, Standard 34).</p>
 
   <h4>Poin bahasan</h4>
   <ul>
-    <li>Pokok salah tafsir yang lazim mengenai peta dalam peta dan kedudukan bahasan: standar dan Keselamatan Tata Udara: ASHRAE 15, ISO 5149</li>
-    <li>Pokok kedudukan bahasan buku ini pada subbab ini</li>
-    <li>Kerangka: kompresi uap: kompresor, kondensor, katup ekspansi, evaporator; dimensi hitung terkait: COP = efek refrigerasi dibagi kerja kompresor</li>
-    <li>Fokus bahasan: besaran penentu hasil pada pokok ini</li>
+    <li>Huruf A/B menyatakan toksisitas (A rendah, B tinggi berdasarkan batas paparan OEL >= 400 ppm atau di bawah 400 ppm).</li>
+    <li>Angka 1/2L/2/3 menyatakan tingkat kemudahan menyala (1 tidak merambatkan api, 2L nyala rendah dengan kecepatan bakar di bawah 0,1 m/s, 2 mudah terbakar, 3 sangat mudah terbakar).</li>
+    <li>ASHRAE 34 dan ISO 817 hanya mengklasifikasikan sifat refrigeran; aturan bangunan dan batas muatan ada di ASHRAE 15 dan ISO 5149.</li>
+    <li>Klasifikasi dasar sifat refrigeran telah dibahas lebih rinci di Buku 50.</li>
+    <li>Contoh penting transisi modern: R-32 (A2L), R-1234yf (A2L), R-290/propana (A3), dan R-717/amonia (B2L).</li>
   </ul>
 
   <h4>Definisi &amp; notasi</h4>
-  <p>Definisi kerja yang dipakai sejak subbab ini: peta dan kedudukan bahasan buku ini dipahami mengikuti pakem kelompok Refrigerasi dan Tata Udara — psikrometri membaca kelembapan relatif dan titik embun udara. Pembaca dikenalkan pada kosakata pokoknya — peta; kedudukan bahasan buku ini — beserta notasi penulisannya sebelum masuk ke pengerjaan. Bila satu lambang muncul dalam dua konteks di peta dan kedudukan bahasan: standar dan Keselamatan Tata Udara: ASHRAE 15, ISO 5149, perbedaannya ditandai secara eksplisit agar tidak terbawa keliru ke subbab berikutnya.</p>
+  <p>ASHRAE 34 dan ISO 817 berfungsi sebagai kamus risiko zat, sementara ASHRAE 15 dan ISO 5149 berfungsi sebagai buku aturan penempatan zat tersebut di bangunan.</p>
 
   <h4>Rumus &amp; prosedur</h4>
-  <p>Prosedur pada peta dan kedudukan bahasan buku ini bertumpu pada pakem kelompok ini: kompresi uap: kompresor, kondensor, katup ekspansi, evaporator. Setiap pemakaiannya ditulis sebagai urutan langkah yang dapat diperiksa ulang oleh pembaca lain.</p>
-  <ul>
-    <li>Tulis ulang soal peta dan kedudukan bahasan buku ini dengan kalimat sendiri: apa datanya, apa yang dicari.</li>
-    <li>Periksa syarat berlakunya pakem pada data tersebut dan tuliskan alasan pemilihan kaidahnya di tepi pengerjaan.</li>
-    <li>Kerjakan substitusi tahap demi tahap tanpa melompat baris, jaga konsistensi satuan dan tanda pada setiap baris.</li>
-    <li>Tutup dengan uji balik: cocokkan hasil terhadap taksiran awal dan terhadap bunyi pertanyaan semula.</li>
-  </ul>
+  <p>Klasifikasi: [Toksisitas A/B] + [Flammabilitas 1 / 2L / 2 / 3].</p>
+  <ol>
+    <li>Cek kode ASHRAE 34 atau ISO 817 resmi untuk refrigeran yang dipakai.</li>
+    <li>Catat kelas toksisitas dan flammabilitas.</li>
+    <li>Teruskan ke tabel batas konsentrasi RCL/LFL di Bab 3.</li>
+  </ol>
 
   <h4>Contoh &amp; latihan</h4>
-  <p>Satu contoh penuh membuka subbab ini: dari situasi peta dan kedudukan bahasan: standar dan Keselamatan Tata Udara: ASHRAE 15, ISO 5149 diambil kasus yang memuat peta, lalu peta dan kedudukan bahasan buku ini dikerjakan mengikuti pakem beban pendinginan dinyatakan dalam ton refrigerasi sampai diperoleh hasil yang ditafsirkan maknanya dalam situasi tersebut.</p>
-  <ul>
-    <li>Latihan meniru: selesaikan kasus sejajar dengan mengganti data peta dari contoh, tanpa mengubah urutan langkahnya.</li>
-    <li>Latihan mengubah: susun ulang kasusnya sehingga peta dan kedudukan bahasan buku ini harus dimulai dari besaran yang berbeda, dan jelaskan penyesuaian langkahnya.</li>
-    <li>Latihan menilai: bandingkan dua pengerjaan yang sama-sama sampai ke jawaban; tentukan mana yang alasannya sah dan tulis dasar penilaiannya.</li>
-  </ul>
+  <p>Latihan: Suatu refrigeran baru memiliki OEL = 500 ppm dan kecepatan rambat nyala 0,015 m/s (seperti HFO-1234yf). Apa kelas keselamatannya menurut ASHRAE 34-2024? Kunci jawaban: Kelas A2L (toksisitas rendah karena OEL di atas 400 ppm, mudah terbakar ringan karena kecepatan bakar di bawah 0,1 m/s).</p>
 
   <h4>Batas Cakupan</h4>
-  <p>Di sini peta dan kedudukan bahasan: standar dan Keselamatan Tata Udara: ASHRAE 15, ISO 5149 dibatasi pada pokok judul subbab ini saja. Ruang subbab sebelumnya ("Penerapan peta dan kedudukan bahasan buku ini pada kasus nyata") dan subbab berikutnya ("Sejarah singkat pemahaman tentang peta dan kedudukan bahasan buku ini") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
+  <p>Detail sifat termodinamika refrigeran tetap merujuk pada Buku 50.</p>
 
   <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Penerapan peta dan kedudukan bahasan buku ini pada kasus nyata" sebagai bekal masuk; tanpa bekal itu, peta dan kedudukan bahasan buku ini kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Sejarah singkat pemahaman tentang peta dan kedudukan bahasan buku ini", yang memakai pokok ini sebagai langkah awal pengerjaannya. Dalam susunan cabang Konversi Energi dan Termofluida, subbab ini menempati simpul yang menghubungkan peta dan kedudukan bahasan: standar dan Keselamatan Tata Udara: ASHRAE 15, ISO 5149 dengan pakem R32 berpotensi pemanasan global lebih rendah dari R134a; menguasainya membuat pakem-pakem tetangga dalam bab ini terbaca sebagai satu kesatuan.</p>
+  <p>Menjadi input langsung pada penentuan batas konsentrasi RCL di Bab 3 dan muatan maksimum Bab 4.</p>
 
   <h4>Kesalahan umum</h4>
-  <p>Pada peta dan kedudukan bahasan buku ini, kekeliruan khas pembaca adalah tertukar antara peta dan kedudukan bahasan buku ini, serta lalai menuliskan satuan atau tanda pada hasil antara. Karena itu subbab ini meletakkan dua pengerjaan berdampingan — yang keliru dan yang benar — dan meminta pembaca menemukan baris pertama yang menyimpang sebelum membaca perbaikannya.</p>
+  <p>Menganggap kelas A2L sepenuhnya tidak bisa terbakar seperti A1 sehingga mengabaikan sumber penyulutan.</p>
 
   </details>
 
   <details>
-  <summary><h3>E. Sejarah singkat pemahaman tentang peta dan kedudukan bahasan buku ini</h3></summary>
+  <summary><h3>D. Keselarasan dengan regulasi nasional dan SNI terkait</h3></summary>
 
   <p><strong>Brief:</strong></p>
 
   <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan peta dan kedudukan bahasan buku ini secara tepat dalam rangkaian peta dan kedudukan bahasan: standar dan Keselamatan Tata Udara: ASHRAE 15, ISO 5149. Tujuan ini terukur dari langkah tertulis yang lengkap pada soal setara mengenai peta — bukan dari jawaban akhir yang ditebak tanpa alasan.</p>
+  <p>Menempatkan peran otoritas berwenang setempat (AHJ), peraturan bangunan nasional, dan SNI terkait refrigerasi/ventilasi sebagai aturan pengikat proyek di Indonesia (GIZ, 2024, Safety Standards).</p>
 
   <h4>Poin bahasan</h4>
   <ul>
-    <li>Pokok sejarah singkat pemahaman tentang peta dalam peta dan kedudukan bahasan: standar dan Keselamatan Tata Udara: ASHRAE 15, ISO 5149</li>
-    <li>Pokok kedudukan bahasan buku ini pada subbab ini</li>
-    <li>Kerangka: chiller R134a berkinerja COP ±5,87 menurut studi SNI 6390:2020; dimensi hitung terkait: ekspansi throttling berlangsung isentalpi</li>
-    <li>Fokus bahasan: bagian pembentuknya beserta hubungan antarunsur</li>
+    <li>ASHRAE 15 dan ISO 5149 adalah standar konsensus internasional yang baru mengikat hukum bila diadopsi regulasi nasional atau disyaratkan kontrak.</li>
+    <li>Di Indonesia, perancangan bangunan dan keselamatan kerja HVAC juga mengacu pada peraturan K3, SNI konservasi energi/tata udara, serta pedoman kementerian terkait.</li>
+    <li>Bila terdapat perbedaan antara standar internasional dan aturan lokal, wajib mengikuti ketentuan yang lebih ketat.</li>
+    <li>Koordinasi dengan konsultan proteksi kebakaran setempat diperlukan terutama untuk refrigeran mudah terbakar (A2L/A3) dan amonia (B2L).</li>
+    <li>Dokumentasi persetujuan AHJ disimpan sebagai bagian berkas serah terima gedung.</li>
   </ul>
 
   <h4>Definisi &amp; notasi</h4>
-  <p>Pengertian pokok yang dikunci di subbab ini ialah peta dan kedudukan bahasan buku ini, dibaca persis dalam pakem kelompok Refrigerasi dan Tata Udara: psikrometri membaca kelembapan relatif dan titik embun udara. Unsur istilah yang menyusunnya (peta; kedudukan bahasan buku ini) diurai lebih dulu, sebab kekeliruan pada peta dan kedudukan bahasan: standar dan Keselamatan Tata Udara: ASHRAE 15, ISO 5149 umumnya berawal dari istilah yang tertukar. Setiap lambang diperkenalkan bersama nama besaran dan satuannya, lalu dipertahankan maknanya sampai bab berakhir.</p>
+  <p>Kepatuhan rekayasa profesional selalu menggabungkan praktik terbaik internasional dengan mandat hukum lokal yang berlaku di lokasi proyek.</p>
 
   <h4>Rumus &amp; prosedur</h4>
-  <p>Rumus tumpuan subbab ini adalah pakem kelompok berikut: COP = efek refrigerasi dibagi kerja kompresor. Hubungan itu dipakai hanya setelah syarat pada data terpenuhi, bukan dihafal lepas dari konteks peta dan kedudukan bahasan buku ini.</p>
-  <ul>
-    <li>Catat besaran yang diketahui dan yang ditanyakan pada peta dan kedudukan bahasan buku ini, lengkap dengan satuan dan tandanya.</li>
-    <li>Tentukan kaidah dari pakem di atas yang syaratnya cocok dengan data; bila syaratnya tidak terpenuhi, kembali ke definisi pada label sebelumnya.</li>
-    <li>Ganti nilai ke dalam rumus selangkah demi selangkah — satu baris untuk satu operasi — supaya titik kekeliruan mudah dilacak.</li>
-    <li>Periksa hasil dengan taksiran kasar dan dengan memasukkannya kembali ke hubungan awal; hasil baru diterima bila kedua pemeriksaan itu lolos.</li>
-  </ul>
+  <p>Aturan pilih: nilai_teraman = max(ketentuan_lokal, standar_internasional).</p>
+  <ol>
+    <li>Identifikasi seluruh regulasi lokal dan peraturan K3 yang berlaku.</li>
+    <li>Bandingkan persyaratan lokal terhadap ASHRAE 15 / ISO 5149.</li>
+    <li>Terapkan batas yang paling ketat dan catat dasar hukumnya.</li>
+  </ol>
 
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh yang dikerjakan sampai tuntas memakai sebuah soal terstruktur tentang peta dan kedudukan bahasan: standar dan Keselamatan Tata Udara: ASHRAE 15, ISO 5149 yang memuat peta: diketahui dan ditanyakan ditulis lebih dulu, pakem kompresi uap: kompresor, kondensor, katup ekspansi, evaporator diterapkan pada peta dan kedudukan bahasan buku ini baris demi baris disertai alasan tiap langkah, dan hasil akhirnya ditafsirkan kembali ke bunyi soal — tidak berhenti pada angka.</p>
-  <ul>
-    <li>Soal tiruan: kerjakan kembali contoh dengan data pada peta diganti; selesaikan sebelum membuka pembahasan.</li>
-    <li>Soal ubahan: tukar besaran yang ditanyakan pada peta dan kedudukan bahasan buku ini, lalu tunjukkan langkah mana yang berubah karenanya.</li>
-    <li>Soal penalaran: periksa pengerjaan teman yang disediakan di subbab ini, temukan baris pertamanya yang keliru, dan perbaiki dengan alasan tertulis.</li>
-  </ul>
+  <p>Latihan: Jika pedoman lokal mensyaratkan ventilasi ruang mesin minimal 6 ACH sementara standar internasional mensyaratkan 8 ACH untuk muatan tertentu, nilai mana yang harus dirancang? Kunci jawaban: Minimal 8 ACH (memilih ketentuan yang paling ketat demi keselamatan).</p>
 
   <h4>Batas Cakupan</h4>
-  <p>Subbab ini hanya membahas pokok pada judulnya dalam peta dan kedudukan bahasan: standar dan Keselamatan Tata Udara: ASHRAE 15, ISO 5149. Ruang subbab sebelumnya ("Salah tafsir yang lazim mengenai peta dan kedudukan bahasan buku ini") dan subbab berikutnya ("Teknik pengukuran yang terkait dengan peta dan kedudukan bahasan buku ini") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
+  <p>Nomor dan edisi SNI nasional harus selalu diverifikasi terhadap terbitan resmi BSN terkini sebelum tender.</p>
 
   <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Salah tafsir yang lazim mengenai peta dan kedudukan bahasan buku ini" sebagai bekal masuk; tanpa bekal itu, peta dan kedudukan bahasan buku ini kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Teknik pengukuran yang terkait dengan peta dan kedudukan bahasan buku ini", yang memakai pokok ini sebagai langkah awal pengerjaannya. Pada peta cabang Konversi Energi dan Termofluida, pokok ini bertumpu pada pakem R32 berpotensi pemanasan global lebih rendah dari R134a dan menjadi prasyarat membaca pakem lain dalam bab yang sama.</p>
-
-  </details>
-
-  <details>
-  <summary><h3>F. Teknik pengukuran yang terkait dengan peta dan kedudukan bahasan buku ini</h3></summary>
-
-  <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan peta dan kedudukan bahasan buku ini secara tepat dalam rangkaian peta dan kedudukan bahasan: standar dan Keselamatan Tata Udara: ASHRAE 15, ISO 5149. Tujuan ini terukur dari langkah tertulis yang lengkap pada soal setara mengenai peta — bukan dari jawaban akhir yang ditebak tanpa alasan.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok teknik pengukuran yang terkait dengan peta dalam peta dan kedudukan bahasan: standar dan Keselamatan Tata Udara: ASHRAE 15, ISO 5149</li>
-    <li>Pokok kedudukan bahasan buku ini pada subbab ini</li>
-    <li>Kerangka: COP = efek refrigerasi dibagi kerja kompresor; dimensi hitung terkait: beban pendinginan dinyatakan dalam ton refrigerasi</li>
-    <li>Fokus bahasan: besaran penentu hasil pada pokok ini</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Pengertian pokok yang dikunci di subbab ini ialah peta dan kedudukan bahasan buku ini, dibaca persis dalam pakem kelompok Refrigerasi dan Tata Udara: psikrometri membaca kelembapan relatif dan titik embun udara. Pembaca dikenalkan pada kosakata pokoknya — peta; kedudukan bahasan buku ini — beserta notasi penulisannya sebelum masuk ke pengerjaan. Bila satu lambang muncul dalam dua konteks di peta dan kedudukan bahasan: standar dan Keselamatan Tata Udara: ASHRAE 15, ISO 5149, perbedaannya ditandai secara eksplisit agar tidak terbawa keliru ke subbab berikutnya.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Rumus tumpuan subbab ini adalah pakem kelompok berikut: beban pendinginan dinyatakan dalam ton refrigerasi. Hubungan itu dipakai hanya setelah syarat pada data terpenuhi, bukan dihafal lepas dari konteks peta dan kedudukan bahasan buku ini.</p>
-  <ul>
-    <li>Catat besaran yang diketahui dan yang ditanyakan pada peta dan kedudukan bahasan buku ini, lengkap dengan satuan dan tandanya.</li>
-    <li>Tentukan kaidah dari pakem di atas yang syaratnya cocok dengan data; bila syaratnya tidak terpenuhi, kembali ke definisi pada label sebelumnya.</li>
-    <li>Ganti nilai ke dalam rumus selangkah demi selangkah — satu baris untuk satu operasi — supaya titik kekeliruan mudah dilacak.</li>
-    <li>Periksa hasil dengan taksiran kasar dan dengan memasukkannya kembali ke hubungan awal; hasil baru diterima bila kedua pemeriksaan itu lolos.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Contoh yang dikerjakan sampai tuntas memakai sebuah soal terstruktur tentang peta dan kedudukan bahasan: standar dan Keselamatan Tata Udara: ASHRAE 15, ISO 5149 yang memuat peta: diketahui dan ditanyakan ditulis lebih dulu, pakem kompresi uap: kompresor, kondensor, katup ekspansi, evaporator diterapkan pada peta dan kedudukan bahasan buku ini baris demi baris disertai alasan tiap langkah, dan hasil akhirnya ditafsirkan kembali ke bunyi soal — tidak berhenti pada angka.</p>
-  <ul>
-    <li>Soal tiruan: kerjakan kembali contoh dengan data pada peta diganti; selesaikan sebelum membuka pembahasan.</li>
-    <li>Soal ubahan: tukar besaran yang ditanyakan pada peta dan kedudukan bahasan buku ini, lalu tunjukkan langkah mana yang berubah karenanya.</li>
-    <li>Soal penalaran: periksa pengerjaan teman yang disediakan di subbab ini, temukan baris pertamanya yang keliru, dan perbaiki dengan alasan tertulis.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Subbab ini hanya membahas pokok pada judulnya dalam peta dan kedudukan bahasan: standar dan Keselamatan Tata Udara: ASHRAE 15, ISO 5149. Ruang subbab sebelumnya ("Sejarah singkat pemahaman tentang peta dan kedudukan bahasan buku ini") dan subbab berikutnya ("Sintesis sementara mengenai peta dan kedudukan bahasan buku ini") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Sejarah singkat pemahaman tentang peta dan kedudukan bahasan buku ini" sebagai bekal masuk; tanpa bekal itu, peta dan kedudukan bahasan buku ini kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Sintesis sementara mengenai peta dan kedudukan bahasan buku ini", yang memakai pokok ini sebagai langkah awal pengerjaannya. Pada peta cabang Konversi Energi dan Termofluida, pokok ini bertumpu pada pakem chiller R134a berkinerja COP ±5,87 menurut studi SNI 6390:2020 dan menjadi prasyarat membaca pakem lain dalam bab yang sama.</p>
+  <p>Melengkapi konteks legal dokumentasi dan inspeksi berkala pada Bab 16 dan Bab 17.</p>
 
   <h4>Kesalahan umum</h4>
-  <p>Kekeliruan yang paling sering muncul pada peta dan kedudukan bahasan buku ini ialah melompat ke hitungan sebelum memeriksa syarat kaidah yang dipakai (beban pendinginan dinyatakan dalam ton refrigerasi); hasilnya tampak rapi padahal tidak berlaku. Subbab ini menandai titik periksa syarat itu secara eksplisit dan menampilkan satu pengerjaan keliru yang lalu diperbaiki baris demi baris.</p>
+  <p>Menyalin spesifikasi desain dari luar negeri tanpa memeriksa peraturan K3 dan bangunan lokal.</p>
 
   </details>
 
   <details>
-  <summary><h3>G. Sintesis sementara mengenai peta dan kedudukan bahasan buku ini</h3></summary>
+  <summary><h3>E. Peta risiko utama dan batasan dengan buku lain</h3></summary>
 
   <p><strong>Brief:</strong></p>
 
   <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan peta dan kedudukan bahasan buku ini secara tepat dalam rangkaian peta dan kedudukan bahasan: standar dan Keselamatan Tata Udara: ASHRAE 15, ISO 5149. Pada akhir subbab, pembaca sanggup membedakan peta dari kedudukan bahasan buku ini dan memilih pendekatan yang tepat untuk masing-masing di dalam peta dan kedudukan bahasan: standar dan Keselamatan Tata Udara: ASHRAE 15, ISO 5149.</p>
+  <p>Mengidentifikasi empat bahaya inti keselamatan tata udara serta membatasi lingkup buku ini secara jelas terhadap Buku 49 sampai Buku 54 (ISO, 2014, ISO 5149-1).</p>
 
   <h4>Poin bahasan</h4>
   <ul>
-    <li>Pokok sintesis sementara mengenai peta dalam peta dan kedudukan bahasan: standar dan Keselamatan Tata Udara: ASHRAE 15, ISO 5149</li>
-    <li>Pokok kedudukan bahasan buku ini pada subbab ini</li>
-    <li>Kerangka: COP = efek refrigerasi dibagi kerja kompresor; kerangka kerja terkait: ekspansi throttling berlangsung isentalpi</li>
-    <li>Fokus bahasan: cara memeriksa kebenaran hasil pada pokok ini</li>
+    <li>Bahaya 1: Asfiksia akibat gas refrigeran berat yang menggeser oksigen di ruang rendah/bawah tanah.</li>
+    <li>Bahaya 2: Toksisitas akut atau kronis akibat kebocoran refrigeran kelas B.</li>
+    <li>Bahaya 3: Kebakaran atau ledakan pada refrigeran mudah terbakar (A2L, A2, A3, B2L).</li>
+    <li>Bahaya 4: Bahaya mekanis/tekanan berlebih (pecahnya pipa atau bejana tekan, radang beku/frostbite).</li>
+    <li>Batas buku: siklus dan desain beban pendinginan berada di Buku 49 sampai 54; buku ini fokus murni pada kepatuhan keselamatan.</li>
   </ul>
 
   <h4>Definisi &amp; notasi</h4>
-  <p>Definisi kerja yang dipakai sejak subbab ini: peta dan kedudukan bahasan buku ini dipahami mengikuti pakem kelompok Refrigerasi dan Tata Udara — psikrometri membaca kelembapan relatif dan titik embun udara. Unsur istilah yang menyusunnya (peta; kedudukan bahasan buku ini) diurai lebih dulu, sebab kekeliruan pada peta dan kedudukan bahasan: standar dan Keselamatan Tata Udara: ASHRAE 15, ISO 5149 umumnya berawal dari istilah yang tertukar. Setiap lambang diperkenalkan bersama nama besaran dan satuannya, lalu dipertahankan maknanya sampai bab berakhir.</p>
+  <p>Pemetaan empat bahaya utama membantu perancang memprioritaskan investasi sensor, ventilasi, dan pelepas tekanan secara proporsional.</p>
 
   <h4>Rumus &amp; prosedur</h4>
-  <p>Prosedur pada peta dan kedudukan bahasan buku ini bertumpu pada pakem kelompok ini: kompresi uap: kompresor, kondensor, katup ekspansi, evaporator. Setiap pemakaiannya ditulis sebagai urutan langkah yang dapat diperiksa ulang oleh pembaca lain.</p>
-  <ul>
-    <li>Tulis ulang soal peta dan kedudukan bahasan buku ini dengan kalimat sendiri: apa datanya, apa yang dicari.</li>
-    <li>Periksa syarat berlakunya pakem pada data tersebut dan tuliskan alasan pemilihan kaidahnya di tepi pengerjaan.</li>
-    <li>Kerjakan substitusi tahap demi tahap tanpa melompat baris, jaga konsistensi satuan dan tanda pada setiap baris.</li>
-    <li>Tutup dengan uji balik: cocokkan hasil terhadap taksiran awal dan terhadap bunyi pertanyaan semula.</li>
-  </ul>
+  <p>Risk = Kemungkinan_Kebocoran x Tingkat_Keparahan (Asfiksia / Toksik / Api / Tekanan).</p>
+  <ol>
+    <li>Daftar bahaya fisik dan kimia refrigeran sistem.</li>
+    <li>Periksa posisi ruang (bawah tanah vs atap terbuka).</li>
+    <li>Rancang lapisan proteksi berlapis untuk setiap bahaya.</li>
+  </ol>
 
   <h4>Contoh &amp; latihan</h4>
-  <p>Satu contoh penuh membuka subbab ini: dari situasi peta dan kedudukan bahasan: standar dan Keselamatan Tata Udara: ASHRAE 15, ISO 5149 diambil kasus yang memuat peta, lalu peta dan kedudukan bahasan buku ini dikerjakan mengikuti pakem beban pendinginan dinyatakan dalam ton refrigerasi sampai diperoleh hasil yang ditafsirkan maknanya dalam situasi tersebut.</p>
-  <ul>
-    <li>Latihan meniru: selesaikan kasus sejajar dengan mengganti data peta dari contoh, tanpa mengubah urutan langkahnya.</li>
-    <li>Latihan mengubah: susun ulang kasusnya sehingga peta dan kedudukan bahasan buku ini harus dimulai dari besaran yang berbeda, dan jelaskan penyesuaian langkahnya.</li>
-    <li>Latihan menilai: bandingkan dua pengerjaan yang sama-sama sampai ke jawaban; tentukan mana yang alasannya sah dan tulis dasar penilaiannya.</li>
-  </ul>
+  <p>Latihan: Mengapa refrigeran kelas A1 yang tidak beracun dan tidak mudah terbakar tetap berbahaya bila bocor dalam jumlah besar di ruang mesin bawah tanah tertutup? Kunci jawaban: Karena uap refrigeran lebih berat dari udara sehingga mengumpul di lantai dan menggeser oksigen, menimbulkan risiko asfiksia fatal.</p>
 
   <h4>Batas Cakupan</h4>
-  <p>Di sini peta dan kedudukan bahasan: standar dan Keselamatan Tata Udara: ASHRAE 15, ISO 5149 dibatasi pada pokok judul subbab ini saja. Ruang subbab sebelumnya ("Teknik pengukuran yang terkait dengan peta dan kedudukan bahasan buku ini") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
+  <p>Fokus pada bahaya spesifik sistem refrigerasi, bukan K3 kelistrikan umum gedung.</p>
 
   <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Teknik pengukuran yang terkait dengan peta dan kedudukan bahasan buku ini" sebagai bekal masuk; tanpa bekal itu, peta dan kedudukan bahasan buku ini kehilangan titik berangkatnya. Sebagai subbab penutup bab, pokok ini merangkum bekal peta dan kedudukan bahasan: standar dan Keselamatan Tata Udara: ASHRAE 15, ISO 5149 untuk dipakai pada bab berikutnya, "Teknik analisis terkait dokumentasi dan log book sistem". Dalam susunan cabang Konversi Energi dan Termofluida, subbab ini menempati simpul yang menghubungkan peta dan kedudukan bahasan: standar dan Keselamatan Tata Udara: ASHRAE 15, ISO 5149 dengan pakem COP = efek refrigerasi dibagi kerja kompresor; menguasainya membuat pakem-pakem tetangga dalam bab ini terbaca sebagai satu kesatuan.</p>
+  <p>Menjadi peta mental seluruh bab lanjutan dari Bab 2 sampai Bab 18.</p>
+
+  <h4>Kesalahan umum</h4>
+  <p>Mengabaikan bahaya asfiksia hanya karena refrigeran berlabel aman A1.</p>
 
   </details>
 
 </details>
 
 <details>
-<summary><h2>Bab 2: Teknik analisis terkait dokumentasi dan log book sistem</h2></summary>
+<summary><h2>Bab 2: Klasifikasi Sistem, Hunian (Occupancy), dan Lokasi Pemasangan</h2></summary>
 
-<p><em>Konteks bab:</em> Bab ini merupakan satu rangkaian bahasan dalam buku "Standar dan Keselamatan Tata Udara: ASHRAE 15, ISO 5149" (Bidang Teknik Mesin, cabang Konversi Energi dan Termofluida, kelompok Refrigerasi dan Tata Udara). Isi bab bergerak melalui pengertian dokumentasi dan log book sistem dan kedudukannya dalam bab ini; Bukti, data, dan contoh pendukung dokumentasi dan log book sistem; Salah tafsir yang lazim mengenai dokumentasi dan log book sistem; Pertanyaan terbuka terkait dokumentasi dan log book sistem. Uraian lengkapnya mengikuti Batas Cakupan buku yang tertulis pada awal berkas, dengan teknik analisis terkait dokumentasi dan log book sistem sebagai benang merah bahasannya.</p>
+<p><strong>Catatan:</strong> Bab ini menjelaskan cara mengklasifikasikan sistem refrigerasi (langsung vs tidak langsung) serta kelas hunian gedung yang menentukan batas muatan refrigeran.</p>
 
   <details>
-  <summary><h3>A. Pengertian dokumentasi dan log book sistem dan kedudukannya dalam bab ini</h3></summary>
+  <summary><h3>A. Klasifikasi hunian menurut ASHRAE Standard 15</h3></summary>
 
   <p><strong>Brief:</strong></p>
 
   <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan dokumentasi dan log book sistem secara tepat dalam rangkaian teknik analisis terkait dokumentasi dan log book sistem. Pada akhir subbab, pembaca sanggup membedakan dokumentasi dari log book sistem dan memilih pendekatan yang tepat untuk masing-masing di dalam teknik analisis terkait dokumentasi dan log book sistem.</p>
+  <p>Mengelompokkan bangunan ke dalam tujuh klasifikasi hunian ASHRAE 15 dan mengenali kategori berisiko tinggi seperti hunian institusional (ASHRAE, 2024, Standard 15).</p>
 
   <h4>Poin bahasan</h4>
   <ul>
-    <li>Pokok pengertian dokumentasi dalam teknik analisis terkait dokumentasi dan log book sistem</li>
-    <li>Pokok log book sistem pada subbab ini</li>
-    <li>Pokok kedudukannya dalam bab ini pada subbab ini</li>
-    <li>Kerangka: R32 berpotensi pemanasan global lebih rendah dari R134a; dimensi hitung terkait: psikrometri membaca kelembapan relatif dan titik embun udara</li>
-    <li>Fokus bahasan: batas penggunaannya di luar konteks bab ini</li>
+    <li>Institusional (Institutional): rumah sakit, penjara, panti jompo (penghuni tidak mampu evakuasi mandiri; batas paling ketat).</li>
+    <li>Pertemuan publik (Public Assembly): teater, mal besar, aula pertemuan dengan kepadatan tinggi.</li>
+    <li>Residensial (Residential): hotel, apartemen, asrama.</li>
+    <li>Komersial (Commercial): perkantoran, toko ritel, restoran.</li>
+    <li>Industri (Industrial) dan ruang mesin (Machinery Rooms): area terbatas staf terlatih.</li>
   </ul>
 
   <h4>Definisi &amp; notasi</h4>
-  <p>Pengertian pokok yang dikunci di subbab ini ialah dokumentasi dan log book sistem, dibaca persis dalam pakem kelompok Refrigerasi dan Tata Udara: psikrometri membaca kelembapan relatif dan titik embun udara. Pembaca dikenalkan pada kosakata pokoknya — dokumentasi; log book sistem — beserta notasi penulisannya sebelum masuk ke pengerjaan. Bila satu lambang muncul dalam dua konteks di teknik analisis terkait dokumentasi dan log book sistem, perbedaannya ditandai secara eksplisit agar tidak terbawa keliru ke subbab berikutnya.</p>
+  <p>Klasifikasi hunian menilai seberapa cepat dan mandiri penghuni gedung dapat menyelamatkan diri jika terjadi kebocoran refrigeran besar.</p>
 
   <h4>Rumus &amp; prosedur</h4>
-  <p>Rumus tumpuan subbab ini adalah pakem kelompok berikut: R32 berpotensi pemanasan global lebih rendah dari R134a. Hubungan itu dipakai hanya setelah syarat pada data terpenuhi, bukan dihafal lepas dari konteks dokumentasi dan log book sistem.</p>
-  <ul>
-    <li>Catat besaran yang diketahui dan yang ditanyakan pada dokumentasi dan log book sistem, lengkap dengan satuan dan tandanya.</li>
-    <li>Tentukan kaidah dari pakem di atas yang syaratnya cocok dengan data; bila syaratnya tidak terpenuhi, kembali ke definisi pada label sebelumnya.</li>
-    <li>Ganti nilai ke dalam rumus selangkah demi selangkah — satu baris untuk satu operasi — supaya titik kekeliruan mudah dilacak.</li>
-    <li>Periksa hasil dengan taksiran kasar dan dengan memasukkannya kembali ke hubungan awal; hasil baru diterima bila kedua pemeriksaan itu lolos.</li>
-  </ul>
+  <p>Urutan ketatnya aturan: Institusional > Publik/Residensial/Komersial > Industri terbatas.</p>
+  <ol>
+    <li>Identifikasi fungsi aktual tiap lantai atau zona gedung.</li>
+    <li>Tentukan apakah terdapat zona institusional atau publik padat.</li>
+    <li>Pilih klasifikasi hunian paling ketat bila sistem melayani zona campuran.</li>
+  </ol>
 
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh yang dikerjakan sampai tuntas memakai sebuah soal terstruktur tentang teknik analisis terkait dokumentasi dan log book sistem yang memuat dokumentasi: diketahui dan ditanyakan ditulis lebih dulu, pakem kompresi uap: kompresor, kondensor, katup ekspansi, evaporator diterapkan pada dokumentasi dan log book sistem baris demi baris disertai alasan tiap langkah, dan hasil akhirnya ditafsirkan kembali ke bunyi soal — tidak berhenti pada angka.</p>
-  <ul>
-    <li>Soal tiruan: kerjakan kembali contoh dengan data pada dokumentasi diganti; selesaikan sebelum membuka pembahasan.</li>
-    <li>Soal ubahan: tukar besaran yang ditanyakan pada dokumentasi dan log book sistem, lalu tunjukkan langkah mana yang berubah karenanya.</li>
-    <li>Soal penalaran: periksa pengerjaan teman yang disediakan di subbab ini, temukan baris pertamanya yang keliru, dan perbaiki dengan alasan tertulis.</li>
-  </ul>
+  <p>Latihan: Mengapa ruang rawat inap rumah sakit dikenakan batas muatan refrigeran jauh lebih ketat (sering faktor 0,5 kali) dibanding kantor komersial biasa? Kunci jawaban: Karena pasien tidak mampu mengevakuasi diri secara mandiri saat terjadi kebocoran gas atau alarm berbunyi.</p>
 
   <h4>Batas Cakupan</h4>
-  <p>Ruang lingkup subbab ini ialah pokok judulnya di dalam teknik analisis terkait dokumentasi dan log book sistem. Ruang subbab berikutnya ("Bukti, data, dan contoh pendukung dokumentasi dan log book sistem") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
+  <p>Gedung multifungsi mengikuti aturan klasifikasi paling ketat pada zona yang terdampak kebocoran.</p>
 
   <h4>Keterkaitan</h4>
-  <p>Sebagai subbab pembuka, dokumentasi dan log book sistem meletakkan bekal bagi seluruh rangkaian teknik analisis terkait dokumentasi dan log book sistem. Ke depan, hasilnya diteruskan ke "Bukti, data, dan contoh pendukung dokumentasi dan log book sistem", yang memakai pokok ini sebagai langkah awal pengerjaannya. Pada peta cabang Konversi Energi dan Termofluida, pokok ini bertumpu pada pakem ekspansi throttling berlangsung isentalpi dan menjadi prasyarat membaca pakem lain dalam bab yang sama.</p>
-
-  </details>
-
-  <details>
-  <summary><h3>B. Bukti, data, dan contoh pendukung dokumentasi dan log book sistem</h3></summary>
-
-  <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan dokumentasi dan log book sistem secara tepat dalam rangkaian teknik analisis terkait dokumentasi dan log book sistem. Pembaca dinyatakan tuntas bila sanggup memeriksa kewajaran hasil dokumentasi dan menunjukkan letak kekeliruan pada pengerjaan yang sengaja dibuat menyimpang.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok bukti dalam teknik analisis terkait dokumentasi dan log book sistem</li>
-    <li>Pokok data pada subbab ini</li>
-    <li>Pokok dan contoh pendukung dokumentasi pada subbab ini</li>
-    <li>Kerangka: ekspansi throttling berlangsung isentalpi; kerangka kerja terkait: psikrometri membaca kelembapan relatif dan titik embun udara</li>
-    <li>Fokus bahasan: butir yang diteruskan dari pokok ini ke subbab berikutnya</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Definisi kerja yang dipakai sejak subbab ini: dokumentasi dan log book sistem dipahami mengikuti pakem kelompok Refrigerasi dan Tata Udara — COP = efek refrigerasi dibagi kerja kompresor. Unsur istilah yang menyusunnya (dokumentasi; log book sistem) diurai lebih dulu, sebab kekeliruan pada teknik analisis terkait dokumentasi dan log book sistem umumnya berawal dari istilah yang tertukar. Setiap lambang diperkenalkan bersama nama besaran dan satuannya, lalu dipertahankan maknanya sampai bab berakhir.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Prosedur pada dokumentasi dan log book sistem bertumpu pada pakem kelompok ini: ekspansi throttling berlangsung isentalpi. Setiap pemakaiannya ditulis sebagai urutan langkah yang dapat diperiksa ulang oleh pembaca lain.</p>
-  <ul>
-    <li>Tulis ulang soal dokumentasi dan log book sistem dengan kalimat sendiri: apa datanya, apa yang dicari.</li>
-    <li>Periksa syarat berlakunya pakem pada data tersebut dan tuliskan alasan pemilihan kaidahnya di tepi pengerjaan.</li>
-    <li>Kerjakan substitusi tahap demi tahap tanpa melompat baris, jaga konsistensi satuan dan tanda pada setiap baris.</li>
-    <li>Tutup dengan uji balik: cocokkan hasil terhadap taksiran awal dan terhadap bunyi pertanyaan semula.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Satu contoh penuh membuka subbab ini: dari situasi teknik analisis terkait dokumentasi dan log book sistem diambil kasus yang memuat dokumentasi, lalu dokumentasi dan log book sistem dikerjakan mengikuti pakem chiller R134a berkinerja COP ±5,87 menurut studi SNI 6390:2020 sampai diperoleh hasil yang ditafsirkan maknanya dalam situasi tersebut.</p>
-  <ul>
-    <li>Latihan meniru: selesaikan kasus sejajar dengan mengganti data dokumentasi dari contoh, tanpa mengubah urutan langkahnya.</li>
-    <li>Latihan mengubah: susun ulang kasusnya sehingga dokumentasi dan log book sistem harus dimulai dari besaran yang berbeda, dan jelaskan penyesuaian langkahnya.</li>
-    <li>Latihan menilai: bandingkan dua pengerjaan yang sama-sama sampai ke jawaban; tentukan mana yang alasannya sah dan tulis dasar penilaiannya.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Di sini teknik analisis terkait dokumentasi dan log book sistem dibatasi pada pokok judul subbab ini saja. Ruang subbab sebelumnya ("Pengertian dokumentasi dan log book sistem dan kedudukannya dalam bab ini") dan subbab berikutnya ("Salah tafsir yang lazim mengenai dokumentasi dan log book sistem") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Pengertian dokumentasi dan log book sistem dan kedudukannya dalam bab ini" sebagai bekal masuk; tanpa bekal itu, dokumentasi dan log book sistem kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Salah tafsir yang lazim mengenai dokumentasi dan log book sistem", yang memakai pokok ini sebagai langkah awal pengerjaannya. Dalam susunan cabang Konversi Energi dan Termofluida, subbab ini menempati simpul yang menghubungkan teknik analisis terkait dokumentasi dan log book sistem dengan pakem psikrometri membaca kelembapan relatif dan titik embun udara; menguasainya membuat pakem-pakem tetangga dalam bab ini terbaca sebagai satu kesatuan.</p>
-
-  </details>
-
-  <details>
-  <summary><h3>C. Salah tafsir yang lazim mengenai dokumentasi dan log book sistem</h3></summary>
-
-  <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan dokumentasi dan log book sistem secara tepat dalam rangkaian teknik analisis terkait dokumentasi dan log book sistem. Pada akhir subbab, pembaca sanggup membedakan dokumentasi dari log book sistem dan memilih pendekatan yang tepat untuk masing-masing di dalam teknik analisis terkait dokumentasi dan log book sistem.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok salah tafsir yang lazim mengenai dokumentasi dalam teknik analisis terkait dokumentasi dan log book sistem</li>
-    <li>Pokok log book sistem pada subbab ini</li>
-    <li>Kerangka: R32 berpotensi pemanasan global lebih rendah dari R134a; dimensi hitung terkait: chiller R134a berkinerja COP ±5,87 menurut studi SNI 6390:2020</li>
-    <li>Fokus bahasan: kesalahan tafsir yang paling sering muncul pada pokok ini</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Pengertian pokok yang dikunci di subbab ini ialah dokumentasi dan log book sistem, dibaca persis dalam pakem kelompok Refrigerasi dan Tata Udara: ekspansi throttling berlangsung isentalpi. Pembaca dikenalkan pada kosakata pokoknya — dokumentasi; log book sistem — beserta notasi penulisannya sebelum masuk ke pengerjaan. Bila satu lambang muncul dalam dua konteks di teknik analisis terkait dokumentasi dan log book sistem, perbedaannya ditandai secara eksplisit agar tidak terbawa keliru ke subbab berikutnya.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Rumus tumpuan subbab ini adalah pakem kelompok berikut: COP = efek refrigerasi dibagi kerja kompresor. Hubungan itu dipakai hanya setelah syarat pada data terpenuhi, bukan dihafal lepas dari konteks dokumentasi dan log book sistem.</p>
-  <ul>
-    <li>Catat besaran yang diketahui dan yang ditanyakan pada dokumentasi dan log book sistem, lengkap dengan satuan dan tandanya.</li>
-    <li>Tentukan kaidah dari pakem di atas yang syaratnya cocok dengan data; bila syaratnya tidak terpenuhi, kembali ke definisi pada label sebelumnya.</li>
-    <li>Ganti nilai ke dalam rumus selangkah demi selangkah — satu baris untuk satu operasi — supaya titik kekeliruan mudah dilacak.</li>
-    <li>Periksa hasil dengan taksiran kasar dan dengan memasukkannya kembali ke hubungan awal; hasil baru diterima bila kedua pemeriksaan itu lolos.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Contoh yang dikerjakan sampai tuntas memakai sebuah soal terstruktur tentang teknik analisis terkait dokumentasi dan log book sistem yang memuat dokumentasi: diketahui dan ditanyakan ditulis lebih dulu, pakem psikrometri membaca kelembapan relatif dan titik embun udara diterapkan pada dokumentasi dan log book sistem baris demi baris disertai alasan tiap langkah, dan hasil akhirnya ditafsirkan kembali ke bunyi soal — tidak berhenti pada angka.</p>
-  <ul>
-    <li>Soal tiruan: kerjakan kembali contoh dengan data pada dokumentasi diganti; selesaikan sebelum membuka pembahasan.</li>
-    <li>Soal ubahan: tukar besaran yang ditanyakan pada dokumentasi dan log book sistem, lalu tunjukkan langkah mana yang berubah karenanya.</li>
-    <li>Soal penalaran: periksa pengerjaan teman yang disediakan di subbab ini, temukan baris pertamanya yang keliru, dan perbaiki dengan alasan tertulis.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Subbab ini hanya membahas pokok pada judulnya dalam teknik analisis terkait dokumentasi dan log book sistem. Ruang subbab sebelumnya ("Bukti, data, dan contoh pendukung dokumentasi dan log book sistem") dan subbab berikutnya ("Pertanyaan terbuka terkait dokumentasi dan log book sistem") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Bukti, data, dan contoh pendukung dokumentasi dan log book sistem" sebagai bekal masuk; tanpa bekal itu, dokumentasi dan log book sistem kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Pertanyaan terbuka terkait dokumentasi dan log book sistem", yang memakai pokok ini sebagai langkah awal pengerjaannya. Pada peta cabang Konversi Energi dan Termofluida, pokok ini bertumpu pada pakem R32 berpotensi pemanasan global lebih rendah dari R134a dan menjadi prasyarat membaca pakem lain dalam bab yang sama.</p>
+  <p>Menentukan faktor pengali batas muatan di Bab 4.</p>
 
   <h4>Kesalahan umum</h4>
-  <p>Kekeliruan yang paling sering muncul pada dokumentasi dan log book sistem ialah melompat ke hitungan sebelum memeriksa syarat kaidah yang dipakai (COP = efek refrigerasi dibagi kerja kompresor); hasilnya tampak rapi padahal tidak berlaku. Subbab ini menandai titik periksa syarat itu secara eksplisit dan menampilkan satu pengerjaan keliru yang lalu diperbaiki baris demi baris.</p>
+  <p>Menggunakan batas hunian komersial untuk bangunan apartemen atau rumah sakit.</p>
 
   </details>
 
   <details>
-  <summary><h3>D. Pertanyaan terbuka terkait dokumentasi dan log book sistem</h3></summary>
+  <summary><h3>B. Kelas lokasi pemasangan (I, II, III, IV) pada ISO 5149</h3></summary>
 
   <p><strong>Brief:</strong></p>
 
   <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan dokumentasi dan log book sistem secara tepat dalam rangkaian teknik analisis terkait dokumentasi dan log book sistem. Keberhasilan subbab ini tampak ketika pembaca mengerjakan ulang pokok dokumentasi tanpa membuka contoh dan mampu menyebutkan syarat yang membuat pengerjaannya sah.</p>
+  <p>Mengklasifikasikan lokasi penempatan bagian sistem berpendingin ke dalam Kelas I sampai IV menurut tingkat akses orang dalam ISO 5149-1 (ISO, 2014, ISO 5149-1).</p>
 
   <h4>Poin bahasan</h4>
   <ul>
-    <li>Pokok pertanyaan terbuka terkait dokumentasi dalam teknik analisis terkait dokumentasi dan log book sistem</li>
-    <li>Pokok log book sistem pada subbab ini</li>
-    <li>Kerangka: beban pendinginan dinyatakan dalam ton refrigerasi; dimensi hitung terkait: chiller R134a berkinerja COP ±5,87 menurut studi SNI 6390:2020</li>
-    <li>Fokus bahasan: kesalahan tafsir yang paling sering muncul pada pokok ini</li>
+    <li>Kelas I: bagian mekanis berada di dalam ruang berpenghuni (misal AC split di ruang tamu/kantor).</li>
+    <li>Kelas II: kompresor di ruang mesin terpisah atau udara luar, namun koil/evaporator berada di ruang berpenghuni.</li>
+    <li>Kelas III: seluruh sistem refrigerasi berada di ruang mesin khusus atau di luar ruangan (misal chiller dengan sirkuit air dingin).</li>
+    <li>Kelas IV: seluruh sistem berada di dalam kabinet berventilasi khusus.</li>
+    <li>Makin tinggi nomor kelas (I ke III), makin besar pemisahan antara zat refrigeran bertekanan dan manusia.</li>
   </ul>
 
   <h4>Definisi &amp; notasi</h4>
-  <p>Definisi kerja yang dipakai sejak subbab ini: dokumentasi dan log book sistem dipahami mengikuti pakem kelompok Refrigerasi dan Tata Udara — COP = efek refrigerasi dibagi kerja kompresor. Unsur istilah yang menyusunnya (dokumentasi; log book sistem) diurai lebih dulu, sebab kekeliruan pada teknik analisis terkait dokumentasi dan log book sistem umumnya berawal dari istilah yang tertukar. Setiap lambang diperkenalkan bersama nama besaran dan satuannya, lalu dipertahankan maknanya sampai bab berakhir.</p>
+  <p>Pemisahan fisik antara pipa refrigeran dan ruang kerja adalah lapisan pertahanan keselamatan pertama dalam ISO 5149.</p>
 
   <h4>Rumus &amp; prosedur</h4>
-  <p>Prosedur pada dokumentasi dan log book sistem bertumpu pada pakem kelompok ini: kompresi uap: kompresor, kondensor, katup ekspansi, evaporator. Setiap pemakaiannya ditulis sebagai urutan langkah yang dapat diperiksa ulang oleh pembaca lain.</p>
-  <ul>
-    <li>Tulis ulang soal dokumentasi dan log book sistem dengan kalimat sendiri: apa datanya, apa yang dicari.</li>
-    <li>Periksa syarat berlakunya pakem pada data tersebut dan tuliskan alasan pemilihan kaidahnya di tepi pengerjaan.</li>
-    <li>Kerjakan substitusi tahap demi tahap tanpa melompat baris, jaga konsistensi satuan dan tanda pada setiap baris.</li>
-    <li>Tutup dengan uji balik: cocokkan hasil terhadap taksiran awal dan terhadap bunyi pertanyaan semula.</li>
-  </ul>
+  <p>Kelas lokasi: I (Di ruang) -> II (Terpisah sebagian) -> III (Ruang mesin/luar) -> IV (Kabinet).</p>
+  <ol>
+    <li>Telusuri jalur seluruh pipa yang mengandung refrigeran.</li>
+    <li>Tentukan apakah ada bagian berpenghuni yang dialiri pipa refrigeran langsung.</li>
+    <li>Tetapkan Kelas I, II, III, atau IV.</li>
+  </ol>
 
   <h4>Contoh &amp; latihan</h4>
-  <p>Satu contoh penuh membuka subbab ini: dari situasi teknik analisis terkait dokumentasi dan log book sistem diambil kasus yang memuat dokumentasi, lalu dokumentasi dan log book sistem dikerjakan mengikuti pakem beban pendinginan dinyatakan dalam ton refrigerasi sampai diperoleh hasil yang ditafsirkan maknanya dalam situasi tersebut.</p>
-  <ul>
-    <li>Latihan meniru: selesaikan kasus sejajar dengan mengganti data dokumentasi dari contoh, tanpa mengubah urutan langkahnya.</li>
-    <li>Latihan mengubah: susun ulang kasusnya sehingga dokumentasi dan log book sistem harus dimulai dari besaran yang berbeda, dan jelaskan penyesuaian langkahnya.</li>
-    <li>Latihan menilai: bandingkan dua pengerjaan yang sama-sama sampai ke jawaban; tentukan mana yang alasannya sah dan tulis dasar penilaiannya.</li>
-  </ul>
+  <p>Latihan: Sebuah chiller sentrifugal diletakkan di atap gedung terbuka dan hanya memompa air dingin (secondary loop) ke dalam gedung kantor. Masuk kelas lokasi manakah sistem tersebut? Kunci jawaban: Kelas III (seluruh komponen refrigeran terpisah di luar ruang berpenghuni).</p>
 
   <h4>Batas Cakupan</h4>
-  <p>Di sini teknik analisis terkait dokumentasi dan log book sistem dibatasi pada pokok judul subbab ini saja. Ruang subbab sebelumnya ("Salah tafsir yang lazim mengenai dokumentasi dan log book sistem") dan subbab berikutnya ("Sejarah singkat pemahaman tentang dokumentasi dan log book sistem") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
+  <p>Sistem VRF (Variable Refrigerant Flow) dengan unit outdoor di atap dan evaporator di kamar termasuk Kelas II.</p>
 
   <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Salah tafsir yang lazim mengenai dokumentasi dan log book sistem" sebagai bekal masuk; tanpa bekal itu, dokumentasi dan log book sistem kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Sejarah singkat pemahaman tentang dokumentasi dan log book sistem", yang memakai pokok ini sebagai langkah awal pengerjaannya. Dalam susunan cabang Konversi Energi dan Termofluida, subbab ini menempati simpul yang menghubungkan teknik analisis terkait dokumentasi dan log book sistem dengan pakem ekspansi throttling berlangsung isentalpi; menguasainya membuat pakem-pakem tetangga dalam bab ini terbaca sebagai satu kesatuan.</p>
-
-  </details>
-
-  <details>
-  <summary><h3>E. Sejarah singkat pemahaman tentang dokumentasi dan log book sistem</h3></summary>
-
-  <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan dokumentasi dan log book sistem secara tepat dalam rangkaian teknik analisis terkait dokumentasi dan log book sistem. Pembaca dinyatakan tuntas bila sanggup memeriksa kewajaran hasil dokumentasi dan menunjukkan letak kekeliruan pada pengerjaan yang sengaja dibuat menyimpang.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok sejarah singkat pemahaman tentang dokumentasi dalam teknik analisis terkait dokumentasi dan log book sistem</li>
-    <li>Pokok log book sistem pada subbab ini</li>
-    <li>Kerangka: ekspansi throttling berlangsung isentalpi; dimensi hitung terkait: COP = efek refrigerasi dibagi kerja kompresor</li>
-    <li>Fokus bahasan: penerapannya pada contoh dalam bab yang sama</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Subbab ini membuka dengan menegaskan arti dokumentasi dan log book sistem sebagaimana dirumuskan pakem kelompok Refrigerasi dan Tata Udara: kompresi uap: kompresor, kondensor, katup ekspansi, evaporator. Istilah penyusunnya — dokumentasi; log book sistem — didefinisikan satu per satu sebelum dipakai, dan istilah yang mirip tetapi berlainan makna ditegaskan batasnya terhadap pokok tetangga di dalam teknik analisis terkait dokumentasi dan log book sistem. Notasi serta singkatan ditulis lengkap saat pertama kali muncul (nama besaran, simbol, dan satuannya bila ada), kemudian dipakai secara konsisten sampai akhir bab; lambang yang sama tidak dibiarkan bergeser arti antar subbab.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Kaidah hitung yang mengatur dokumentasi dan log book sistem diringkas oleh pakem kelompok berikut: R32 berpotensi pemanasan global lebih rendah dari R134a. Subbab ini menurunkan kaidah itu dari definisi, lalu memakainya dalam prosedur baku berikut.</p>
-  <ul>
-    <li>Berangkat dari definisi dokumentasi dan log book sistem pada label sebelumnya, tuliskan hubungan yang menghubungkan besaran diketahui dengan yang ditanyakan.</li>
-    <li>Susun data ke bentuk yang diminta kaidah (samakan satuan, rapikan tanda, kelompokkan suku sejenis bila ada).</li>
-    <li>Jalankan prosedur baris demi baris; di setiap pergantian baris, sebutkan kaidah yang dipakai agar pengerjaan dapat diaudit.</li>
-    <li>Nilai hasil dengan dua cara: taksiran kewajaran dan pengerjaan balik dari jawaban menuju data awal.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Contoh terpandu pada subbab ini menuntaskan satu kasus dokumentasi dari awal sampai akhir: rumusan soal, penerapan pakem chiller R134a berkinerja COP ±5,87 menurut studi SNI 6390:2020 pada dokumentasi dan log book sistem, sampai penafsiran hasil — setiap baris hitungan diberi keterangan kaidah yang sedang dipakai.</p>
-  <ul>
-    <li>Kerjakan soal dengan pola contoh tetapi data dokumentasi yang baru; kunci hanya memuat hasil akhir, jadi langkah harus ditulis lengkap.</li>
-    <li>Buat satu soal setara tentang dokumentasi dan log book sistem dari konteks bab ini, tukarkan dengan pembaca lain, dan nilai pengerjaannya memakai daftar periksa subbab ini.</li>
-    <li>Tutup subbab dengan satu soal campuran yang memadukan subbab ini dengan subbab sebelumnya dalam bab yang sama.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Subbab ini hanya membahas pokok pada judulnya dalam teknik analisis terkait dokumentasi dan log book sistem. Ruang subbab sebelumnya ("Pertanyaan terbuka terkait dokumentasi dan log book sistem") dan subbab berikutnya ("Teknik pengukuran yang terkait dengan dokumentasi dan log book sistem") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Pertanyaan terbuka terkait dokumentasi dan log book sistem" sebagai bekal masuk; tanpa bekal itu, dokumentasi dan log book sistem kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Teknik pengukuran yang terkait dengan dokumentasi dan log book sistem", yang memakai pokok ini sebagai langkah awal pengerjaannya. Kedudukan subbab ini pada cabang Konversi Energi dan Termofluida ditopang oleh pakem beban pendinginan dinyatakan dalam ton refrigerasi; dari simpul itulah jalur belajar diteruskan ke pokok lain yang memakai hasil dokumentasi dan log book sistem sebagai bahan mentahnya.</p>
-
-  </details>
-
-  <details>
-  <summary><h3>F. Teknik pengukuran yang terkait dengan dokumentasi dan log book sistem</h3></summary>
-
-  <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan dokumentasi dan log book sistem secara tepat dalam rangkaian teknik analisis terkait dokumentasi dan log book sistem. Tujuan ini terukur dari langkah tertulis yang lengkap pada soal setara mengenai dokumentasi — bukan dari jawaban akhir yang ditebak tanpa alasan.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok teknik pengukuran yang terkait dengan dokumentasi dalam teknik analisis terkait dokumentasi dan log book sistem</li>
-    <li>Pokok log book sistem pada subbab ini</li>
-    <li>Kerangka: R32 berpotensi pemanasan global lebih rendah dari R134a; dimensi hitung terkait: chiller R134a berkinerja COP ±5,87 menurut studi SNI 6390:2020</li>
-    <li>Fokus bahasan: cara memeriksa kebenaran hasil pada pokok ini</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Subbab ini membuka dengan menegaskan arti dokumentasi dan log book sistem sebagaimana dirumuskan pakem kelompok Refrigerasi dan Tata Udara: kompresi uap: kompresor, kondensor, katup ekspansi, evaporator. Istilah penyusunnya — dokumentasi; log book sistem — didefinisikan satu per satu sebelum dipakai, dan istilah yang mirip tetapi berlainan makna ditegaskan batasnya terhadap pokok tetangga di dalam teknik analisis terkait dokumentasi dan log book sistem. Notasi serta singkatan ditulis lengkap saat pertama kali muncul (nama besaran, simbol, dan satuannya bila ada), kemudian dipakai secara konsisten sampai akhir bab; lambang yang sama tidak dibiarkan bergeser arti antar subbab.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Kaidah hitung yang mengatur dokumentasi dan log book sistem diringkas oleh pakem kelompok berikut: chiller R134a berkinerja COP ±5,87 menurut studi SNI 6390:2020. Subbab ini menurunkan kaidah itu dari definisi, lalu memakainya dalam prosedur baku berikut.</p>
-  <ul>
-    <li>Berangkat dari definisi dokumentasi dan log book sistem pada label sebelumnya, tuliskan hubungan yang menghubungkan besaran diketahui dengan yang ditanyakan.</li>
-    <li>Susun data ke bentuk yang diminta kaidah (samakan satuan, rapikan tanda, kelompokkan suku sejenis bila ada).</li>
-    <li>Jalankan prosedur baris demi baris; di setiap pergantian baris, sebutkan kaidah yang dipakai agar pengerjaan dapat diaudit.</li>
-    <li>Nilai hasil dengan dua cara: taksiran kewajaran dan pengerjaan balik dari jawaban menuju data awal.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Contoh terpandu pada subbab ini menuntaskan satu kasus dokumentasi dari awal sampai akhir: rumusan soal, penerapan pakem ekspansi throttling berlangsung isentalpi pada dokumentasi dan log book sistem, sampai penafsiran hasil — setiap baris hitungan diberi keterangan kaidah yang sedang dipakai.</p>
-  <ul>
-    <li>Kerjakan soal dengan pola contoh tetapi data dokumentasi yang baru; kunci hanya memuat hasil akhir, jadi langkah harus ditulis lengkap.</li>
-    <li>Buat satu soal setara tentang dokumentasi dan log book sistem dari konteks bab ini, tukarkan dengan pembaca lain, dan nilai pengerjaannya memakai daftar periksa subbab ini.</li>
-    <li>Tutup subbab dengan satu soal campuran yang memadukan subbab ini dengan subbab sebelumnya dalam bab yang sama.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Di sini teknik analisis terkait dokumentasi dan log book sistem dibatasi pada pokok judul subbab ini saja. Ruang subbab sebelumnya ("Sejarah singkat pemahaman tentang dokumentasi dan log book sistem") dan subbab berikutnya ("Perbandingan dengan pendekatan lain dalam dokumentasi dan log book sistem") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Sejarah singkat pemahaman tentang dokumentasi dan log book sistem" sebagai bekal masuk; tanpa bekal itu, dokumentasi dan log book sistem kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Perbandingan dengan pendekatan lain dalam dokumentasi dan log book sistem", yang memakai pokok ini sebagai langkah awal pengerjaannya. Kedudukan subbab ini pada cabang Konversi Energi dan Termofluida ditopang oleh pakem COP = efek refrigerasi dibagi kerja kompresor; dari simpul itulah jalur belajar diteruskan ke pokok lain yang memakai hasil dokumentasi dan log book sistem sebagai bahan mentahnya.</p>
+  <p>Digunakan langsung bersama kategori akses (a, b, c) pada penentuan batas muatan di Bab 4.</p>
 
   <h4>Kesalahan umum</h4>
-  <p>Notasi pada dokumentasi dan log book sistem rawan disalahbaca ketika lambang yang sama dipakai untuk dua makna berbeda saat konteksnya bergeser di dalam teknik analisis terkait dokumentasi dan log book sistem. Subbab ini menegaskan kembali arti tiap lambang saat pertama muncul, menekankan pakem chiller R134a berkinerja COP ±5,87 menurut studi SNI 6390:2020, dan menutup dengan daftar kekeliruan tulis yang wajib dihindari pembaca.</p>
+  <p>Menganggap sistem VRF setara chiller air dingin padahal pipa refrigeran VRF masuk ke setiap ruangan berpenghuni.</p>
 
   </details>
 
   <details>
-  <summary><h3>G. Perbandingan dengan pendekatan lain dalam dokumentasi dan log book sistem</h3></summary>
+  <summary><h3>C. Kategori akses ruangan (a, b, c) pada ISO 5149</h3></summary>
 
   <p><strong>Brief:</strong></p>
 
   <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan dokumentasi dan log book sistem secara tepat dalam rangkaian teknik analisis terkait dokumentasi dan log book sistem. Keberhasilan subbab ini tampak ketika pembaca mengerjakan ulang pokok dokumentasi tanpa membuka contoh dan mampu menyebutkan syarat yang membuat pengerjaannya sah.</p>
+  <p>Membedakan kategori akses umum (a), akses diawasi (b), dan akses terbatas (c) yang digunakan pada tabel batas muatan ISO 5149-1 (ISO, 2014, ISO 5149-1).</p>
 
   <h4>Poin bahasan</h4>
   <ul>
-    <li>Pokok perbandingan dengan pendekatan lain dalam dokumentasi dalam teknik analisis terkait dokumentasi dan log book sistem</li>
-    <li>Pokok log book sistem pada subbab ini</li>
-    <li>Kerangka: COP = efek refrigerasi dibagi kerja kompresor; dimensi hitung terkait: ekspansi throttling berlangsung isentalpi</li>
-    <li>Fokus bahasan: penerapannya pada contoh dalam bab yang sama</li>
+    <li>Kategori a (General occupancy): ruang terbuka untuk umum tanpa kontrol jumlah orang (hotel, rumah sakit, toko, kantor publik).</li>
+    <li>Kategori b (Supervised occupancy): hanya diisi oleh orang terbatas yang mengenal prosedur darurat setempat (laboratorium, ruang kerja pabrik terkontrol).</li>
+    <li>Kategori c (Authorized access): hanya boleh dimasuki personel berwenang dan terlatih (ruang mesin khusus, pabrik pendingin industri).</li>
+    <li>Batas muatan untuk kategori c jauh lebih longgar dibanding kategori a.</li>
+    <li>Perubahan fungsi ruangan (misal gudang menjadi kantor publik) wajib memicu audit ulang kategori akses.</li>
   </ul>
 
   <h4>Definisi &amp; notasi</h4>
-  <p>Subbab ini membuka dengan menegaskan arti dokumentasi dan log book sistem sebagaimana dirumuskan pakem kelompok Refrigerasi dan Tata Udara: beban pendinginan dinyatakan dalam ton refrigerasi. Unsur istilah yang menyusunnya (dokumentasi; log book sistem) diurai lebih dulu, sebab kekeliruan pada teknik analisis terkait dokumentasi dan log book sistem umumnya berawal dari istilah yang tertukar. Setiap lambang diperkenalkan bersama nama besaran dan satuannya, lalu dipertahankan maknanya sampai bab berakhir.</p>
+  <p>Kategori akses memisahkan perlindungan bagi masyarakat awam yang tidak terlatih dari pekerja teknis yang memahami risiko refrigeran.</p>
 
   <h4>Rumus &amp; prosedur</h4>
-  <p>Kaidah hitung yang mengatur dokumentasi dan log book sistem diringkas oleh pakem kelompok berikut: psikrometri membaca kelembapan relatif dan titik embun udara. Subbab ini menurunkan kaidah itu dari definisi, lalu memakainya dalam prosedur baku berikut.</p>
-  <ul>
-    <li>Berangkat dari definisi dokumentasi dan log book sistem pada label sebelumnya, tuliskan hubungan yang menghubungkan besaran diketahui dengan yang ditanyakan.</li>
-    <li>Susun data ke bentuk yang diminta kaidah (samakan satuan, rapikan tanda, kelompokkan suku sejenis bila ada).</li>
-    <li>Jalankan prosedur baris demi baris; di setiap pergantian baris, sebutkan kaidah yang dipakai agar pengerjaan dapat diaudit.</li>
-    <li>Nilai hasil dengan dua cara: taksiran kewajaran dan pengerjaan balik dari jawaban menuju data awal.</li>
-  </ul>
+  <p>Kategori: a (Umum) < b (Diawasi) < c (Khusus personel berwenang) dalam kelonggaran muatan.</p>
+  <ol>
+    <li>Periksa siapa saja yang memiliki akses bebas ke ruangan.</li>
+    <li>Nilai apakah penghuni terlatih evakuasi kebocoran refrigeran.</li>
+    <li>Tetapkan kategori a, b, atau c.</li>
+  </ol>
 
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh terpandu pada subbab ini menuntaskan satu kasus dokumentasi dari awal sampai akhir: rumusan soal, penerapan pakem R32 berpotensi pemanasan global lebih rendah dari R134a pada dokumentasi dan log book sistem, sampai penafsiran hasil — setiap baris hitungan diberi keterangan kaidah yang sedang dipakai.</p>
-  <ul>
-    <li>Kerjakan soal dengan pola contoh tetapi data dokumentasi yang baru; kunci hanya memuat hasil akhir, jadi langkah harus ditulis lengkap.</li>
-    <li>Buat satu soal setara tentang dokumentasi dan log book sistem dari konteks bab ini, tukarkan dengan pembaca lain, dan nilai pengerjaannya memakai daftar periksa subbab ini.</li>
-    <li>Tutup subbab dengan satu soal campuran yang memadukan subbab ini dengan subbab sebelumnya dalam bab yang sama.</li>
-  </ul>
+  <p>Latihan: Sebuah supermarket umum dan ruang pendingin industri tertutup sama-sama memakai refrigeran A2L. Manakah yang memiliki kategori akses lebih ketat? Kunci jawaban: Supermarket (Kategori a, akses umum publik), sedangkan ruang industri tertutup masuk kategori b atau c.</p>
 
   <h4>Batas Cakupan</h4>
-  <p>Subbab ini hanya membahas pokok pada judulnya dalam teknik analisis terkait dokumentasi dan log book sistem. Ruang subbab sebelumnya ("Teknik pengukuran yang terkait dengan dokumentasi dan log book sistem") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
+  <p>Wajib menganggap area dengan pintu yang tidak dikunci bagi pengunjung sebagai Kategori a.</p>
 
   <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Teknik pengukuran yang terkait dengan dokumentasi dan log book sistem" sebagai bekal masuk; tanpa bekal itu, dokumentasi dan log book sistem kehilangan titik berangkatnya. Sebagai subbab penutup bab, pokok ini merangkum bekal teknik analisis terkait dokumentasi dan log book sistem untuk dipakai pada bab berikutnya, "Keterkaitan machinery room dan ventilasi dengan bahasan lain di buku ini". Kedudukan subbab ini pada cabang Konversi Energi dan Termofluida ditopang oleh pakem ekspansi throttling berlangsung isentalpi; dari simpul itulah jalur belajar diteruskan ke pokok lain yang memakai hasil dokumentasi dan log book sistem sebagai bahan mentahnya.</p>
+  <p>Bekerja berpasangan dengan Kelas Lokasi (subbab B) di dalam Bab 4.</p>
+
+  <h4>Kesalahan umum</h4>
+  <p>Menilai area koridor apartemen sebagai akses diawasi hanya karena ada petugas keamanan gedung.</p>
+
+  </details>
+
+  <details>
+  <summary><h3>D. Sistem probabilitas tinggi vs sistem probabilitas rendah</h3></summary>
+
+  <p><strong>Brief:</strong></p>
+
+  <h4>Tujuan</h4>
+  <p>Membedakan sistem langsung (high-probability) dari sistem tidak langsung tertutup/terbuka (low-probability) terkait peluang kebocoran ke ruang hunian (ASHRAE, 2024, Standard 15).</p>
+
+  <h4>Poin bahasan</h4>
+  <ul>
+    <li>Sistem probabilitas tinggi: kebocoran tunggal di koil atau pipa langsung masuk ke udara yang dihirup penghuni (split AC, VRF).</li>
+    <li>Sistem probabilitas rendah: refrigeran dibatasi di ruang mesin/luar dan hanya fluida sekunder (air/brine/glikol) yang masuk ke dalam gedung (chiller).</li>
+    <li>Sistem tidak langsung ganda (double indirect) menambah satu lapis penukar panas lagi untuk zat berisiko sangat tinggi.</li>
+    <li>Risiko kebocoran pada sistem probabilitas tinggi memaksa pembatasan muatan maksimum per volume ruang terkecil.</li>
+    <li>Keunggulan chiller: menjaga refrigeran berjumlah ratusan kilogram tetap di luar area publik.</li>
+  </ul>
+
+  <h4>Definisi &amp; notasi</h4>
+  <p>Istilah probabilitas tinggi dan rendah pada ASHRAE 15 menilai peluang kebocoran refrigeran mencapai paru-paru penghuni, bukan mutu manufaktur alat.</p>
+
+  <h4>Rumus &amp; prosedur</h4>
+  <p>Direct Expansion (DX) -> Probabilitas Tinggi ; Indirect Chilled Water -> Probabilitas Rendah.</p>
+  <ol>
+    <li>Gambar diagram sederhana sirkuit refrigeran vs sirkuit fluida sekunder.</li>
+    <li>Periksa titik potensi kebocoran langsung ke udara hunian.</li>
+    <li>Klasifikasikan sebagai probabilitas tinggi atau rendah.</li>
+  </ol>
+
+  <h4>Contoh &amp; latihan</h4>
+  <p>Latihan: Mengapa hotel bertingkat tinggi yang memakai chiller sentrifugal R-1233zd(E) memiliki risiko paparan penghuni jauh lebih kecil daripada sistem ekspansi langsung? Kunci jawaban: Karena seluruh muatan refrigeran terkonsentrasi di ruang chiller, sementara yang masuk ke kamar hanya air dingin non-berbahaya.</p>
+
+  <h4>Batas Cakupan</h4>
+  <p>Tetap periksa risiko kebocoran ke penukar panas air jika air dingin terhubung ke tangki terbuka.</p>
+
+  <h4>Keterkaitan</h4>
+  <p>Menjadi alasan utama pemilihan arsitektur chiller pada gedung bertingkat dan rumah sakit.</p>
+
+  <h4>Kesalahan umum</h4>
+  <p>Mengira sistem probabilitas tinggi berarti mesin tersebut berkualitas buruk atau cepat rusak.</p>
+
+  </details>
+
+  <details>
+  <summary><h3>E. Penentuan volume efektif ruangan terkecil</h3></summary>
+
+  <p><strong>Brief:</strong></p>
+
+  <h4>Tujuan</h4>
+  <p>Menghitung volume bersih ruangan terkecil (V_eff) yang menjadi pembagi konsentrasi saat seluruh muatan satu sirkuit refrigeran bocor (ASHRAE, 2024, Standard 15).</p>
+
+  <h4>Poin bahasan</h4>
+  <ul>
+    <li>Aturan dasar: asumsikan 100 persen muatan dari satu sirkuit refrigeran terbesar bocor serentak ke ruangan terkecil yang terhubung.</li>
+    <li>Volume dihitung dari luas lantai dikali tinggi langit-langit bersih (dikurangi furnitur permanen besar bila signifikan).</li>
+    <li>Ruang bersebelahan hanya boleh digabungkan volumenya bila dihubungkan oleh bukaan permanen tanpa pintu tertutup.</li>
+    <li>Ruang di atas plafon gantung atau saluran udara balik (return plenum) dapat ikut dihitung sesuai persyaratan bukaan standar.</li>
+    <li>Makin kecil ruang terkecil yang terhubung, makin kecil pula batas muatan aman satu sirkuit VRF.</li>
+  </ul>
+
+  <h4>Definisi &amp; notasi</h4>
+  <p>Volume ruangan terkecil adalah penyebut terpenting dalam perhitungan konsentrasi; satu kamar tidur kecil sering membatasi kapasitas seluruh sistem VRF.</p>
+
+  <h4>Rumus &amp; prosedur</h4>
+  <p>Konsentrasi_bocoran = m_sirkuit / V_ruang_terkecil [kg/m^3].</p>
+  <ol>
+    <li>Identifikasi ruangan tertutup paling kecil yang dialiri pipa atau saluran unit.</li>
+    <li>Hitung V = Panjang x Lebar x Tinggi bersih.</li>
+    <li>Evaluasi potensi penggabungan ruang hanya bila bukaan permanen memenuhi syarat.</li>
+  </ol>
+
+  <h4>Contoh &amp; latihan</h4>
+  <p>Latihan: Sebuah sirkuit VRF memiliki muatan 12 kg dan terhubung ke beberapa ruangan dengan ruangan terkecil berukuran 4 m x 3 m x 2,5 m. Hitung konsentrasi maksimum teoritis bila seluruh muatan bocor ke ruangan terkecil. Kunci jawaban: V = 4 * 3 * 2,5 = 30 m^3; C = 12 / 30 = 0,40 kg/m^3.</p>
+
+  <h4>Batas Cakupan</h4>
+  <p>Tinggi efektif perhitungan muatan refrigeran mudah terbakar sering dibatasi pada ketinggian pemasangan tertentu.</p>
+
+  <h4>Keterkaitan</h4>
+  <p>Menjadi input hitung wajib pada seluruh contoh di Bab 3 dan Bab 4.</p>
+
+  <h4>Kesalahan umum</h4>
+  <p>Menggunakan total volume seluruh lantai gedung padahal kamar memiliki pintu kedap yang dapat ditutup.</p>
 
   </details>
 
 </details>
 
 <details>
-<summary><h2>Bab 3: Keterkaitan machinery room dan ventilasi dengan bahasan lain di buku ini</h2></summary>
+<summary><h2>Bab 3: Batas Konsentrasi Refrigeran (RCL, ATEL, LFL, ODL)</h2></summary>
 
-<p><em>Konteks bab:</em> Bab ini berada dalam buku "Standar dan Keselamatan Tata Udara: ASHRAE 15, ISO 5149" (Bidang Teknik Mesin, cabang Konversi Energi dan Termofluida, kelompok Refrigerasi dan Tata Udara). Isi bab bergerak melalui pengertian machinery room dan ventilasi dan kedudukannya dalam bab ini; Mekanisme machinery room dan ventilasi langkah demi langkah; Bukti, data, dan contoh pendukung machinery room dan ventilasi; Pertanyaan terbuka terkait machinery room dan ventilasi. Uraian lengkapnya mengikuti Batas Cakupan buku yang tertulis pada awal berkas, dengan keterkaitan machinery room dan ventilasi dengan bahasan lain di buku ini sebagai benang merah bahasannya.</p>
+<p><strong>Catatan:</strong> Bab ini membahas empat metrik toksisitas, asfiksia, dan flammabilitas yang menjadi batas fisika maksimum konsentrasi refrigeran di udara ruang kerja.</p>
 
   <details>
-  <summary><h3>A. Pengertian machinery room dan ventilasi dan kedudukannya dalam bab ini</h3></summary>
+  <summary><h3>A. Definisi RCL (Refrigerant Concentration Limit) pada ASHRAE</h3></summary>
 
   <p><strong>Brief:</strong></p>
 
   <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan machinery room dan ventilasi secara tepat dalam rangkaian keterkaitan machinery room dan ventilasi dengan bahasan lain di buku ini. Pembaca dinyatakan tuntas bila sanggup memeriksa kewajaran hasil machinery room dan menunjukkan letak kekeliruan pada pengerjaan yang sengaja dibuat menyimpang.</p>
+  <p>Menjelaskan konsep RCL sebagai batas konsentrasi aman tertinggi yang mengambil nilai paling kecil dari tiga batas bahaya: ATEL, ODL, dan FCL (ASHRAE, 2024, Standard 34).</p>
 
   <h4>Poin bahasan</h4>
   <ul>
-    <li>Pokok pengertian machinery room dalam keterkaitan machinery room dan ventilasi dengan bahasan lain di buku ini</li>
-    <li>Pokok ventilasi pada subbab ini</li>
-    <li>Pokok kedudukannya dalam bab ini pada subbab ini</li>
-    <li>Kerangka: COP = efek refrigerasi dibagi kerja kompresor; dimensi hitung terkait: kompresi uap: kompresor, kondensor, katup ekspansi, evaporator</li>
-    <li>Fokus bahasan: penerapannya pada contoh dalam bab yang sama</li>
+    <li>RCL = min(ATEL, ODL, FCL) dengan satuan kg/m^3 atau ppm.</li>
+    <li>ATEL (Acute Toxicity Exposure Limit): batas paparan toksisitas akut.</li>
+    <li>ODL (Oxygen Deprivation Limit): batas pengurangan oksigen (asfiksia, umumnya saat O2 turun ke sekitar 16 persen volume).</li>
+    <li>FCL (Flammable Concentration Limit): batas konsentrasi mudah terbakar (umumnya fraksi aman terhadap LFL).</li>
+    <li>Untuk refrigeran A1 (seperti R-134a atau R-410A), nilai RCL biasanya ditentukan oleh ODL atau efek jantung/anestesi.</li>
   </ul>
 
   <h4>Definisi &amp; notasi</h4>
-  <p>Pengertian pokok yang dikunci di subbab ini ialah machinery room dan ventilasi, dibaca persis dalam pakem kelompok Refrigerasi dan Tata Udara: ekspansi throttling berlangsung isentalpi. Istilah penyusunnya — machinery room; ventilasi — didefinisikan satu per satu sebelum dipakai, dan istilah yang mirip tetapi berlainan makna ditegaskan batasnya terhadap pokok tetangga di dalam keterkaitan machinery room dan ventilasi dengan bahasan lain di buku ini. Notasi serta singkatan ditulis lengkap saat pertama kali muncul (nama besaran, simbol, dan satuannya bila ada), kemudian dipakai secara konsisten sampai akhir bab; lambang yang sama tidak dibiarkan bergeser arti antar subbab.</p>
+  <p>RCL adalah satu angka penjaga gawang terpadu yang otomatis memilih bahaya mana yang muncul paling awal saat kebocoran terjadi.</p>
 
   <h4>Rumus &amp; prosedur</h4>
-  <p>Rumus tumpuan subbab ini adalah pakem kelompok berikut: kompresi uap: kompresor, kondensor, katup ekspansi, evaporator. Hubungan itu dipakai hanya setelah syarat pada data terpenuhi, bukan dihafal lepas dari konteks machinery room dan ventilasi.</p>
-  <ul>
-    <li>Catat besaran yang diketahui dan yang ditanyakan pada machinery room dan ventilasi, lengkap dengan satuan dan tandanya.</li>
-    <li>Tentukan kaidah dari pakem di atas yang syaratnya cocok dengan data; bila syaratnya tidak terpenuhi, kembali ke definisi pada label sebelumnya.</li>
-    <li>Ganti nilai ke dalam rumus selangkah demi selangkah — satu baris untuk satu operasi — supaya titik kekeliruan mudah dilacak.</li>
-    <li>Periksa hasil dengan taksiran kasar dan dengan memasukkannya kembali ke hubungan awal; hasil baru diterima bila kedua pemeriksaan itu lolos.</li>
-  </ul>
+  <p>RCL = min(ATEL, ODL, FCL).</p>
+  <ol>
+    <li>Baca ketiga batas bahaya zat di ASHRAE 34.</li>
+    <li>Pilih nilai paling rendah (paling ketat).</li>
+    <li>Gunakan satuan konsisten kg/m^3 saat dikalikan volume ruang V.</li>
+  </ol>
 
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh yang dikerjakan sampai tuntas memakai sebuah soal terstruktur tentang keterkaitan machinery room dan ventilasi dengan bahasan lain di buku ini yang memuat machinery room: diketahui dan ditanyakan ditulis lebih dulu, pakem beban pendinginan dinyatakan dalam ton refrigerasi diterapkan pada machinery room dan ventilasi baris demi baris disertai alasan tiap langkah, dan hasil akhirnya ditafsirkan kembali ke bunyi soal — tidak berhenti pada angka.</p>
-  <ul>
-    <li>Soal tiruan: kerjakan kembali contoh dengan data pada machinery room diganti; selesaikan sebelum membuka pembahasan.</li>
-    <li>Soal ubahan: tukar besaran yang ditanyakan pada machinery room dan ventilasi, lalu tunjukkan langkah mana yang berubah karenanya.</li>
-    <li>Soal penalaran: periksa pengerjaan teman yang disediakan di subbab ini, temukan baris pertamanya yang keliru, dan perbaiki dengan alasan tertulis.</li>
-  </ul>
+  <p>Latihan: Suatu refrigeran memiliki ATEL = 0,42 kg/m^3, ODL = 0,30 kg/m^3, dan FCL = 0,10 kg/m^3. Berapakah nilai RCL refrigeran tersebut? Kunci jawaban: RCL = min(0,42; 0,30; 0,10) = 0,10 kg/m^3 (dibatasi oleh sifat mudah terbakar).</p>
 
   <h4>Batas Cakupan</h4>
-  <p>Di sini keterkaitan machinery room dan ventilasi dengan bahasan lain di buku ini dibatasi pada pokok judul subbab ini saja. Ruang subbab berikutnya ("Mekanisme machinery room dan ventilasi langkah demi langkah") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
+  <p>Selalu ambil nilai RCL dari edisi terbaru tabel ASHRAE 34.</p>
 
   <h4>Keterkaitan</h4>
-  <p>Sebagai subbab pembuka, machinery room dan ventilasi meletakkan bekal bagi seluruh rangkaian keterkaitan machinery room dan ventilasi dengan bahasan lain di buku ini. Ke depan, hasilnya diteruskan ke "Mekanisme machinery room dan ventilasi langkah demi langkah", yang memakai pokok ini sebagai langkah awal pengerjaannya. Pada peta cabang Konversi Energi dan Termofluida, pokok ini bertumpu pada pakem chiller R134a berkinerja COP ±5,87 menurut studi SNI 6390:2020 dan menjadi prasyarat membaca pakem lain dalam bab yang sama.</p>
-
-  </details>
-
-  <details>
-  <summary><h3>B. Mekanisme machinery room dan ventilasi langkah demi langkah</h3></summary>
-
-  <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan machinery room dan ventilasi secara tepat dalam rangkaian keterkaitan machinery room dan ventilasi dengan bahasan lain di buku ini. Keberhasilan subbab ini tampak ketika pembaca mengerjakan ulang pokok machinery room tanpa membuka contoh dan mampu menyebutkan syarat yang membuat pengerjaannya sah.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok mekanisme machinery room dalam keterkaitan machinery room dan ventilasi dengan bahasan lain di buku ini</li>
-    <li>Pokok ventilasi langkah demi langkah pada subbab ini</li>
-    <li>Kerangka: chiller R134a berkinerja COP ±5,87 menurut studi SNI 6390:2020; kerangka kerja terkait: psikrometri membaca kelembapan relatif dan titik embun udara</li>
-    <li>Fokus bahasan: batas penggunaannya di luar konteks bab ini</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Pengertian pokok yang dikunci di subbab ini ialah machinery room dan ventilasi, dibaca persis dalam pakem kelompok Refrigerasi dan Tata Udara: COP = efek refrigerasi dibagi kerja kompresor. Unsur istilah yang menyusunnya (machinery room; ventilasi) diurai lebih dulu, sebab kekeliruan pada keterkaitan machinery room dan ventilasi dengan bahasan lain di buku ini umumnya berawal dari istilah yang tertukar. Setiap lambang diperkenalkan bersama nama besaran dan satuannya, lalu dipertahankan maknanya sampai bab berakhir.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Rumus tumpuan subbab ini adalah pakem kelompok berikut: R32 berpotensi pemanasan global lebih rendah dari R134a. Hubungan itu dipakai hanya setelah syarat pada data terpenuhi, bukan dihafal lepas dari konteks machinery room dan ventilasi.</p>
-  <ul>
-    <li>Catat besaran yang diketahui dan yang ditanyakan pada machinery room dan ventilasi, lengkap dengan satuan dan tandanya.</li>
-    <li>Tentukan kaidah dari pakem di atas yang syaratnya cocok dengan data; bila syaratnya tidak terpenuhi, kembali ke definisi pada label sebelumnya.</li>
-    <li>Ganti nilai ke dalam rumus selangkah demi selangkah — satu baris untuk satu operasi — supaya titik kekeliruan mudah dilacak.</li>
-    <li>Periksa hasil dengan taksiran kasar dan dengan memasukkannya kembali ke hubungan awal; hasil baru diterima bila kedua pemeriksaan itu lolos.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Contoh yang dikerjakan sampai tuntas memakai sebuah soal terstruktur tentang keterkaitan machinery room dan ventilasi dengan bahasan lain di buku ini yang memuat machinery room: diketahui dan ditanyakan ditulis lebih dulu, pakem beban pendinginan dinyatakan dalam ton refrigerasi diterapkan pada machinery room dan ventilasi baris demi baris disertai alasan tiap langkah, dan hasil akhirnya ditafsirkan kembali ke bunyi soal — tidak berhenti pada angka.</p>
-  <ul>
-    <li>Soal tiruan: kerjakan kembali contoh dengan data pada machinery room diganti; selesaikan sebelum membuka pembahasan.</li>
-    <li>Soal ubahan: tukar besaran yang ditanyakan pada machinery room dan ventilasi, lalu tunjukkan langkah mana yang berubah karenanya.</li>
-    <li>Soal penalaran: periksa pengerjaan teman yang disediakan di subbab ini, temukan baris pertamanya yang keliru, dan perbaiki dengan alasan tertulis.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Di sini keterkaitan machinery room dan ventilasi dengan bahasan lain di buku ini dibatasi pada pokok judul subbab ini saja. Ruang subbab sebelumnya ("Pengertian machinery room dan ventilasi dan kedudukannya dalam bab ini") dan subbab berikutnya ("Bukti, data, dan contoh pendukung machinery room dan ventilasi") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Pengertian machinery room dan ventilasi dan kedudukannya dalam bab ini" sebagai bekal masuk; tanpa bekal itu, machinery room dan ventilasi kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Bukti, data, dan contoh pendukung machinery room dan ventilasi", yang memakai pokok ini sebagai langkah awal pengerjaannya. Pada peta cabang Konversi Energi dan Termofluida, pokok ini bertumpu pada pakem chiller R134a berkinerja COP ±5,87 menurut studi SNI 6390:2020 dan menjadi prasyarat membaca pakem lain dalam bab yang sama.</p>
+  <p>Dipakai langsung sebagai pembatas utama perhitungan muatan di Bab 4.</p>
 
   <h4>Kesalahan umum</h4>
-  <p>Kekeliruan yang paling sering muncul pada machinery room dan ventilasi ialah melompat ke hitungan sebelum memeriksa syarat kaidah yang dipakai (R32 berpotensi pemanasan global lebih rendah dari R134a); hasilnya tampak rapi padahal tidak berlaku. Subbab ini menandai titik periksa syarat itu secara eksplisit dan menampilkan satu pengerjaan keliru yang lalu diperbaiki baris demi baris.</p>
+  <p>Mengambil nilai tertinggi atau rata-rata dari ATEL, ODL, dan FCL.</p>
 
   </details>
 
   <details>
-  <summary><h3>C. Bukti, data, dan contoh pendukung machinery room dan ventilasi</h3></summary>
+  <summary><h3>B. Batas nyala bawah LFL (Lower Flammability Limit)</h3></summary>
 
   <p><strong>Brief:</strong></p>
 
   <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan machinery room dan ventilasi secara tepat dalam rangkaian keterkaitan machinery room dan ventilasi dengan bahasan lain di buku ini. Pembaca dinyatakan tuntas bila sanggup memeriksa kewajaran hasil machinery room dan menunjukkan letak kekeliruan pada pengerjaan yang sengaja dibuat menyimpang.</p>
+  <p>Menghitung ambang batas LFL [kg/m^3] untuk refrigeran A2L dan A3 serta menerapkan faktor keamanan 20 persen (atau 25 persen) pada perhitungan ruang hunian (ISO, 2014, ISO 5149-1).</p>
 
   <h4>Poin bahasan</h4>
   <ul>
-    <li>Pokok bukti dalam keterkaitan machinery room dan ventilasi dengan bahasan lain di buku ini</li>
-    <li>Pokok data pada subbab ini</li>
-    <li>Pokok dan contoh pendukung machinery room pada subbab ini</li>
-    <li>Kerangka: R32 berpotensi pemanasan global lebih rendah dari R134a; dimensi hitung terkait: psikrometri membaca kelembapan relatif dan titik embun udara</li>
-    <li>Fokus bahasan: besaran penentu hasil pada pokok ini</li>
+    <li>LFL adalah konsentrasi minimum uap refrigeran di udara yang mampu merambatkan api bila terkena percikan.</li>
+    <li>Contoh nilai LFL: R-32 (A2L) sekitar 0,307 kg/m^3; R-290/propana (A3) sekitar 0,038 kg/m^3 (hampir 8 kali lebih kecil!).</li>
+    <li>Faktor keamanan standar ISO 5149 untuk batas praktis ruang hunian (m_1, m_2) menggunakan fraksi kecil dari LFL (umumnya 0,20 * LFL).</li>
+    <li>Bila konsentrasi dijaga di bawah 0,20 * LFL, kantong gas lokal sekalipun sangat sulit tersulut.</li>
+    <li>Konversi dari persen volume (% vol) ke kg/m^3 melibatkan massa molar M dan volume molar 24,45 L/mol (pada 25 C, 1 atm).</li>
   </ul>
 
   <h4>Definisi &amp; notasi</h4>
-  <p>Definisi kerja yang dipakai sejak subbab ini: machinery room dan ventilasi dipahami mengikuti pakem kelompok Refrigerasi dan Tata Udara — psikrometri membaca kelembapan relatif dan titik embun udara. Pembaca dikenalkan pada kosakata pokoknya — machinery room; ventilasi — beserta notasi penulisannya sebelum masuk ke pengerjaan. Bila satu lambang muncul dalam dua konteks di keterkaitan machinery room dan ventilasi dengan bahasan lain di buku ini, perbedaannya ditandai secara eksplisit agar tidak terbawa keliru ke subbab berikutnya.</p>
+  <p>Perbedaan besar nilai LFL menjelaskan mengapa propana (R-290) dibatasi pada ratusan gram di dalam ruangan sedangkan R-32 dapat mencapai beberapa kilogram.</p>
 
   <h4>Rumus &amp; prosedur</h4>
-  <p>Prosedur pada machinery room dan ventilasi bertumpu pada pakem kelompok ini: COP = efek refrigerasi dibagi kerja kompresor. Setiap pemakaiannya ditulis sebagai urutan langkah yang dapat diperiksa ulang oleh pembaca lain.</p>
-  <ul>
-    <li>Tulis ulang soal machinery room dan ventilasi dengan kalimat sendiri: apa datanya, apa yang dicari.</li>
-    <li>Periksa syarat berlakunya pakem pada data tersebut dan tuliskan alasan pemilihan kaidahnya di tepi pengerjaan.</li>
-    <li>Kerjakan substitusi tahap demi tahap tanpa melompat baris, jaga konsistensi satuan dan tanda pada setiap baris.</li>
-    <li>Tutup dengan uji balik: cocokkan hasil terhadap taksiran awal dan terhadap bunyi pertanyaan semula.</li>
-  </ul>
+  <p>C_kg_m3 = (% vol / 100) * (M_kg_kmol / 24,45).</p>
+  <ol>
+    <li>Catat massa molar M dan LFL dari ASHRAE 34 / ISO 817.</li>
+    <li>Konversikan ke kg/m^3 bila data awal dalam persen volume atau ppm.</li>
+    <li>Terapkan faktor keamanan standar sebelum menetapkan muatan.</li>
+  </ol>
 
   <h4>Contoh &amp; latihan</h4>
-  <p>Satu contoh penuh membuka subbab ini: dari situasi keterkaitan machinery room dan ventilasi dengan bahasan lain di buku ini diambil kasus yang memuat machinery room, lalu machinery room dan ventilasi dikerjakan mengikuti pakem R32 berpotensi pemanasan global lebih rendah dari R134a sampai diperoleh hasil yang ditafsirkan maknanya dalam situasi tersebut.</p>
-  <ul>
-    <li>Latihan meniru: selesaikan kasus sejajar dengan mengganti data machinery room dari contoh, tanpa mengubah urutan langkahnya.</li>
-    <li>Latihan mengubah: susun ulang kasusnya sehingga machinery room dan ventilasi harus dimulai dari besaran yang berbeda, dan jelaskan penyesuaian langkahnya.</li>
-    <li>Latihan menilai: bandingkan dua pengerjaan yang sama-sama sampai ke jawaban; tentukan mana yang alasannya sah dan tulis dasar penilaiannya.</li>
-  </ul>
+  <p>Latihan: Hitung perkiraan LFL dalam kg/m^3 untuk R-290 (propana, M = 44,1 kg/kmol) bila LFL = 2,1 persen volume. Kunci jawaban: (2,1 / 100) * (44,1 / 0,02445) = 0,021 * 1803,7? Koreksi satuan: 24,45 m^3/kmol, jadi (2,1/100) * (44,1 / 24,45) = 0,0379 kg/m^3 (tepat 0,038 kg/m^3!).</p>
 
   <h4>Batas Cakupan</h4>
-  <p>Di sini keterkaitan machinery room dan ventilasi dengan bahasan lain di buku ini dibatasi pada pokok judul subbab ini saja. Ruang subbab sebelumnya ("Mekanisme machinery room dan ventilasi langkah demi langkah") dan subbab berikutnya ("Pertanyaan terbuka terkait machinery room dan ventilasi") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
+  <p>Gunakan suhu standar 25 C dan 1 atm untuk volume molar 24,45 m^3/kmol.</p>
 
   <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Mekanisme machinery room dan ventilasi langkah demi langkah" sebagai bekal masuk; tanpa bekal itu, machinery room dan ventilasi kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Pertanyaan terbuka terkait machinery room dan ventilasi", yang memakai pokok ini sebagai langkah awal pengerjaannya. Dalam susunan cabang Konversi Energi dan Termofluida, subbab ini menempati simpul yang menghubungkan keterkaitan machinery room dan ventilasi dengan bahasan lain di buku ini dengan pakem ekspansi throttling berlangsung isentalpi; menguasainya membuat pakem-pakem tetangga dalam bab ini terbaca sebagai satu kesatuan.</p>
-
-  </details>
-
-  <details>
-  <summary><h3>D. Pertanyaan terbuka terkait machinery room dan ventilasi</h3></summary>
-
-  <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan machinery room dan ventilasi secara tepat dalam rangkaian keterkaitan machinery room dan ventilasi dengan bahasan lain di buku ini. Keberhasilan subbab ini tampak ketika pembaca mengerjakan ulang pokok machinery room tanpa membuka contoh dan mampu menyebutkan syarat yang membuat pengerjaannya sah.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok pertanyaan terbuka terkait machinery room dalam keterkaitan machinery room dan ventilasi dengan bahasan lain di buku ini</li>
-    <li>Pokok ventilasi pada subbab ini</li>
-    <li>Kerangka: ekspansi throttling berlangsung isentalpi; kerangka kerja terkait: R32 berpotensi pemanasan global lebih rendah dari R134a</li>
-    <li>Fokus bahasan: besaran penentu hasil pada pokok ini</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Pengertian pokok yang dikunci di subbab ini ialah machinery room dan ventilasi, dibaca persis dalam pakem kelompok Refrigerasi dan Tata Udara: beban pendinginan dinyatakan dalam ton refrigerasi. Pembaca dikenalkan pada kosakata pokoknya — machinery room; ventilasi — beserta notasi penulisannya sebelum masuk ke pengerjaan. Bila satu lambang muncul dalam dua konteks di keterkaitan machinery room dan ventilasi dengan bahasan lain di buku ini, perbedaannya ditandai secara eksplisit agar tidak terbawa keliru ke subbab berikutnya.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Rumus tumpuan subbab ini adalah pakem kelompok berikut: COP = efek refrigerasi dibagi kerja kompresor. Hubungan itu dipakai hanya setelah syarat pada data terpenuhi, bukan dihafal lepas dari konteks machinery room dan ventilasi.</p>
-  <ul>
-    <li>Catat besaran yang diketahui dan yang ditanyakan pada machinery room dan ventilasi, lengkap dengan satuan dan tandanya.</li>
-    <li>Tentukan kaidah dari pakem di atas yang syaratnya cocok dengan data; bila syaratnya tidak terpenuhi, kembali ke definisi pada label sebelumnya.</li>
-    <li>Ganti nilai ke dalam rumus selangkah demi selangkah — satu baris untuk satu operasi — supaya titik kekeliruan mudah dilacak.</li>
-    <li>Periksa hasil dengan taksiran kasar dan dengan memasukkannya kembali ke hubungan awal; hasil baru diterima bila kedua pemeriksaan itu lolos.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Contoh yang dikerjakan sampai tuntas memakai sebuah soal terstruktur tentang keterkaitan machinery room dan ventilasi dengan bahasan lain di buku ini yang memuat machinery room: diketahui dan ditanyakan ditulis lebih dulu, pakem kompresi uap: kompresor, kondensor, katup ekspansi, evaporator diterapkan pada machinery room dan ventilasi baris demi baris disertai alasan tiap langkah, dan hasil akhirnya ditafsirkan kembali ke bunyi soal — tidak berhenti pada angka.</p>
-  <ul>
-    <li>Soal tiruan: kerjakan kembali contoh dengan data pada machinery room diganti; selesaikan sebelum membuka pembahasan.</li>
-    <li>Soal ubahan: tukar besaran yang ditanyakan pada machinery room dan ventilasi, lalu tunjukkan langkah mana yang berubah karenanya.</li>
-    <li>Soal penalaran: periksa pengerjaan teman yang disediakan di subbab ini, temukan baris pertamanya yang keliru, dan perbaiki dengan alasan tertulis.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Subbab ini hanya membahas pokok pada judulnya dalam keterkaitan machinery room dan ventilasi dengan bahasan lain di buku ini. Ruang subbab sebelumnya ("Bukti, data, dan contoh pendukung machinery room dan ventilasi") dan subbab berikutnya ("Teknik pengukuran yang terkait dengan machinery room dan ventilasi") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Bukti, data, dan contoh pendukung machinery room dan ventilasi" sebagai bekal masuk; tanpa bekal itu, machinery room dan ventilasi kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Teknik pengukuran yang terkait dengan machinery room dan ventilasi", yang memakai pokok ini sebagai langkah awal pengerjaannya. Pada peta cabang Konversi Energi dan Termofluida, pokok ini bertumpu pada pakem R32 berpotensi pemanasan global lebih rendah dari R134a dan menjadi prasyarat membaca pakem lain dalam bab yang sama.</p>
-
-  </details>
-
-  <details>
-  <summary><h3>E. Teknik pengukuran yang terkait dengan machinery room dan ventilasi</h3></summary>
-
-  <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan machinery room dan ventilasi secara tepat dalam rangkaian keterkaitan machinery room dan ventilasi dengan bahasan lain di buku ini. Tujuan ini terukur dari langkah tertulis yang lengkap pada soal setara mengenai machinery room — bukan dari jawaban akhir yang ditebak tanpa alasan.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok teknik pengukuran yang terkait dengan machinery room dalam keterkaitan machinery room dan ventilasi dengan bahasan lain di buku ini</li>
-    <li>Pokok ventilasi pada subbab ini</li>
-    <li>Kerangka: COP = efek refrigerasi dibagi kerja kompresor; dimensi hitung terkait: psikrometri membaca kelembapan relatif dan titik embun udara</li>
-    <li>Fokus bahasan: butir yang diteruskan dari pokok ini ke subbab berikutnya</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Definisi kerja yang dipakai sejak subbab ini: machinery room dan ventilasi dipahami mengikuti pakem kelompok Refrigerasi dan Tata Udara — ekspansi throttling berlangsung isentalpi. Pembaca dikenalkan pada kosakata pokoknya — machinery room; ventilasi — beserta notasi penulisannya sebelum masuk ke pengerjaan. Bila satu lambang muncul dalam dua konteks di keterkaitan machinery room dan ventilasi dengan bahasan lain di buku ini, perbedaannya ditandai secara eksplisit agar tidak terbawa keliru ke subbab berikutnya.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Prosedur pada machinery room dan ventilasi bertumpu pada pakem kelompok ini: chiller R134a berkinerja COP ±5,87 menurut studi SNI 6390:2020. Setiap pemakaiannya ditulis sebagai urutan langkah yang dapat diperiksa ulang oleh pembaca lain.</p>
-  <ul>
-    <li>Tulis ulang soal machinery room dan ventilasi dengan kalimat sendiri: apa datanya, apa yang dicari.</li>
-    <li>Periksa syarat berlakunya pakem pada data tersebut dan tuliskan alasan pemilihan kaidahnya di tepi pengerjaan.</li>
-    <li>Kerjakan substitusi tahap demi tahap tanpa melompat baris, jaga konsistensi satuan dan tanda pada setiap baris.</li>
-    <li>Tutup dengan uji balik: cocokkan hasil terhadap taksiran awal dan terhadap bunyi pertanyaan semula.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Satu contoh penuh membuka subbab ini: dari situasi keterkaitan machinery room dan ventilasi dengan bahasan lain di buku ini diambil kasus yang memuat machinery room, lalu machinery room dan ventilasi dikerjakan mengikuti pakem beban pendinginan dinyatakan dalam ton refrigerasi sampai diperoleh hasil yang ditafsirkan maknanya dalam situasi tersebut.</p>
-  <ul>
-    <li>Latihan meniru: selesaikan kasus sejajar dengan mengganti data machinery room dari contoh, tanpa mengubah urutan langkahnya.</li>
-    <li>Latihan mengubah: susun ulang kasusnya sehingga machinery room dan ventilasi harus dimulai dari besaran yang berbeda, dan jelaskan penyesuaian langkahnya.</li>
-    <li>Latihan menilai: bandingkan dua pengerjaan yang sama-sama sampai ke jawaban; tentukan mana yang alasannya sah dan tulis dasar penilaiannya.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Di sini keterkaitan machinery room dan ventilasi dengan bahasan lain di buku ini dibatasi pada pokok judul subbab ini saja. Ruang subbab sebelumnya ("Pertanyaan terbuka terkait machinery room dan ventilasi") dan subbab berikutnya ("Perbandingan dengan pendekatan lain dalam machinery room dan ventilasi") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Pertanyaan terbuka terkait machinery room dan ventilasi" sebagai bekal masuk; tanpa bekal itu, machinery room dan ventilasi kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Perbandingan dengan pendekatan lain dalam machinery room dan ventilasi", yang memakai pokok ini sebagai langkah awal pengerjaannya. Dalam susunan cabang Konversi Energi dan Termofluida, subbab ini menempati simpul yang menghubungkan keterkaitan machinery room dan ventilasi dengan bahasan lain di buku ini dengan pakem psikrometri membaca kelembapan relatif dan titik embun udara; menguasainya membuat pakem-pakem tetangga dalam bab ini terbaca sebagai satu kesatuan.</p>
+  <p>Menjadi inti rumus m_max dan QLMV refrigeran mudah terbakar di Bab 4.</p>
 
   <h4>Kesalahan umum</h4>
-  <p>Pada machinery room dan ventilasi, kekeliruan khas pembaca adalah tertukar antara machinery room dan ventilasi, serta lalai menuliskan satuan atau tanda pada hasil antara. Karena itu subbab ini meletakkan dua pengerjaan berdampingan — yang keliru dan yang benar — dan meminta pembaca menemukan baris pertama yang menyimpang sebelum membaca perbaikannya.</p>
+  <p>Melupakan faktor keamanan 0,20 sehingga merancang ruangan tepat pada ambang ledak 100 persen LFL.</p>
 
   </details>
 
   <details>
-  <summary><h3>F. Perbandingan dengan pendekatan lain dalam machinery room dan ventilasi</h3></summary>
+  <summary><h3>C. Batas toksisitas dan ODL untuk ruang tertutup</h3></summary>
 
   <p><strong>Brief:</strong></p>
 
   <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan machinery room dan ventilasi secara tepat dalam rangkaian keterkaitan machinery room dan ventilasi dengan bahasan lain di buku ini. Tujuan ini terukur dari langkah tertulis yang lengkap pada soal setara mengenai machinery room — bukan dari jawaban akhir yang ditebak tanpa alasan.</p>
+  <p>Menghitung ambang batas deplesi oksigen dan memahami arti batas paparan jangka pendek ATEL serta jangka panjang OEL untuk teknisi ruang mesin (ASHRAE, 2024, Standard 34).</p>
 
   <h4>Poin bahasan</h4>
   <ul>
-    <li>Pokok perbandingan dengan pendekatan lain dalam machinery room dalam keterkaitan machinery room dan ventilasi dengan bahasan lain di buku ini</li>
-    <li>Pokok ventilasi pada subbab ini</li>
-    <li>Kerangka: kompresi uap: kompresor, kondensor, katup ekspansi, evaporator; kerangka kerja terkait: beban pendinginan dinyatakan dalam ton refrigerasi</li>
-    <li>Fokus bahasan: kesalahan tafsir yang paling sering muncul pada pokok ini</li>
+    <li>Udara normal mengandung sekitar 20,9 persen volume oksigen (O2).</li>
+    <li>Gejala sesak dan kehilangan koordinasi mulai muncul saat O2 turun di bawah 16 persen volume (ODL).</li>
+    <li>Pada penurunan 20,9 persen ke 16 persen, sekitar 23 persen volume udara telah tergeser oleh gas lain.</li>
+    <li>OEL (Occupational Exposure Limit) mengukur batas paparan rata-rata 8 jam kerja harian (TWA).</li>
+    <li>ATEL jauh lebih tinggi dari OEL karena menilai skenario kebocoran darurat singkat (sekitar 30 menit).</li>
   </ul>
 
   <h4>Definisi &amp; notasi</h4>
-  <p>Subbab ini membuka dengan menegaskan arti machinery room dan ventilasi sebagaimana dirumuskan pakem kelompok Refrigerasi dan Tata Udara: COP = efek refrigerasi dibagi kerja kompresor. Unsur istilah yang menyusunnya (machinery room; ventilasi) diurai lebih dulu, sebab kekeliruan pada keterkaitan machinery room dan ventilasi dengan bahasan lain di buku ini umumnya berawal dari istilah yang tertukar. Setiap lambang diperkenalkan bersama nama besaran dan satuannya, lalu dipertahankan maknanya sampai bab berakhir.</p>
+  <p>Membedakan OEL (bekerja harian 8 jam) dari ATEL (evakuasi darurat singkat) mencegah salah tafsir saat menyetel ambang alarm detektor gas.</p>
 
   <h4>Rumus &amp; prosedur</h4>
-  <p>Kaidah hitung yang mengatur machinery room dan ventilasi diringkas oleh pakem kelompok berikut: chiller R134a berkinerja COP ±5,87 menurut studi SNI 6390:2020. Subbab ini menurunkan kaidah itu dari definisi, lalu memakainya dalam prosedur baku berikut.</p>
-  <ul>
-    <li>Berangkat dari definisi machinery room dan ventilasi pada label sebelumnya, tuliskan hubungan yang menghubungkan besaran diketahui dengan yang ditanyakan.</li>
-    <li>Susun data ke bentuk yang diminta kaidah (samakan satuan, rapikan tanda, kelompokkan suku sejenis bila ada).</li>
-    <li>Jalankan prosedur baris demi baris; di setiap pergantian baris, sebutkan kaidah yang dipakai agar pengerjaan dapat diaudit.</li>
-    <li>Nilai hasil dengan dua cara: taksiran kewajaran dan pengerjaan balik dari jawaban menuju data awal.</li>
-  </ul>
+  <p>Penurunan O2 ke 16% -> fraksi volume refrigeran sekitar (20,9 - 16) / 20,9 = 23,4 persen.</p>
+  <ol>
+    <li>Periksa nilai OEL (8 jam) dan ATEL/ODL (darurat).</li>
+    <li>Bandingkan massa jenis uap refrigeran terhadap udara.</li>
+    <li>Tetapkan titik peringatan dini dan titik alarm bahaya tinggi.</li>
+  </ol>
 
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh terpandu pada subbab ini menuntaskan satu kasus machinery room dari awal sampai akhir: rumusan soal, penerapan pakem beban pendinginan dinyatakan dalam ton refrigerasi pada machinery room dan ventilasi, sampai penafsiran hasil — setiap baris hitungan diberi keterangan kaidah yang sedang dipakai.</p>
-  <ul>
-    <li>Kerjakan soal dengan pola contoh tetapi data machinery room yang baru; kunci hanya memuat hasil akhir, jadi langkah harus ditulis lengkap.</li>
-    <li>Buat satu soal setara tentang machinery room dan ventilasi dari konteks bab ini, tukarkan dengan pembaca lain, dan nilai pengerjaannya memakai daftar periksa subbab ini.</li>
-    <li>Tutup subbab dengan satu soal campuran yang memadukan subbab ini dengan subbab sebelumnya dalam bab yang sama.</li>
-  </ul>
+  <p>Latihan: Jika sebuah ruang tertutup berisi udara normal tercampur kebocoran gas inert hingga konsentrasi gas mencapai 20 persen volume, berapa sisa persen volume oksigen di ruangan tersebut? Kunci jawaban: 20,9 persen * (1 - 0,20) = 16,7 persen O2.</p>
 
   <h4>Batas Cakupan</h4>
-  <p>Ruang lingkup subbab ini ialah pokok judulnya di dalam keterkaitan machinery room dan ventilasi dengan bahasan lain di buku ini. Ruang subbab sebelumnya ("Teknik pengukuran yang terkait dengan machinery room dan ventilasi") dan subbab berikutnya ("Sintesis sementara mengenai machinery room dan ventilasi") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
+  <p>Pengukuran sensor oksigen wajib ditempatkan dekat lantai untuk gas yang lebih berat dari udara.</p>
 
   <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Teknik pengukuran yang terkait dengan machinery room dan ventilasi" sebagai bekal masuk; tanpa bekal itu, machinery room dan ventilasi kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Sintesis sementara mengenai machinery room dan ventilasi", yang memakai pokok ini sebagai langkah awal pengerjaannya. Kedudukan subbab ini pada cabang Konversi Energi dan Termofluida ditopang oleh pakem psikrometri membaca kelembapan relatif dan titik embun udara; dari simpul itulah jalur belajar diteruskan ke pokok lain yang memakai hasil machinery room dan ventilasi sebagai bahan mentahnya.</p>
+  <p>Langsung menentukan titik setel alarm ruang mesin pada Bab 7.</p>
+
+  <h4>Kesalahan umum</h4>
+  <p>Mengatur alarm evakuasi darurat pada nilai OEL rendah sehingga memicu alarm palsu berulang kali.</p>
 
   </details>
 
   <details>
-  <summary><h3>G. Sintesis sementara mengenai machinery room dan ventilasi</h3></summary>
+  <summary><h3>D. Massa jenis uap relatif dan efek stratifikasi</h3></summary>
 
   <p><strong>Brief:</strong></p>
 
   <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan machinery room dan ventilasi secara tepat dalam rangkaian keterkaitan machinery room dan ventilasi dengan bahasan lain di buku ini. Pembaca dinyatakan tuntas bila sanggup memeriksa kewajaran hasil machinery room dan menunjukkan letak kekeliruan pada pengerjaan yang sengaja dibuat menyimpang.</p>
+  <p>Membandingkan massa jenis uap refrigeran terhadap udara (~1,2 kg/m^3 pada suhu kamar) untuk memprediksi apakah gas bocor akan turun ke lantai atau naik ke plafon (ISO, 2014, ISO 5149-3).</p>
 
   <h4>Poin bahasan</h4>
   <ul>
-    <li>Pokok sintesis sementara mengenai machinery room dalam keterkaitan machinery room dan ventilasi dengan bahasan lain di buku ini</li>
-    <li>Pokok ventilasi pada subbab ini</li>
-    <li>Kerangka: COP = efek refrigerasi dibagi kerja kompresor; kerangka kerja terkait: ekspansi throttling berlangsung isentalpi</li>
-    <li>Fokus bahasan: kesalahan tafsir yang paling sering muncul pada pokok ini</li>
+    <li>Hampir semua refrigeran HFC, HFO, dan hidrokarbon (R-32, R-410A, R-290, R-134a, R-744/CO2) lebih berat daripada udara.</li>
+    <li>Contoh massa molar dibanding udara (28,97 g/mol): R-32 = 52; R-290 = 44; R-410A = 72,6; R-134a = 102.</li>
+    <li>Pengecualian utama: amonia (R-717, M = 17,03) lebih ringan daripada udara sehingga mengumpul di dekat langit-langit.</li>
+    <li>Stratifikasi menyebabkan konsentrasi dekat lantai bisa melampaui LFL/ODL meski rata-rata ruangan tampak aman.</li>
+    <li>Implikasi langsung: posisi hisapan ventilasi bawah dan detektor gas dekat lantai (kecuali amonia di atas).</li>
   </ul>
 
   <h4>Definisi &amp; notasi</h4>
-  <p>Subbab ini membuka dengan menegaskan arti machinery room dan ventilasi sebagaimana dirumuskan pakem kelompok Refrigerasi dan Tata Udara: kompresi uap: kompresor, kondensor, katup ekspansi, evaporator. Istilah penyusunnya — machinery room; ventilasi — didefinisikan satu per satu sebelum dipakai, dan istilah yang mirip tetapi berlainan makna ditegaskan batasnya terhadap pokok tetangga di dalam keterkaitan machinery room dan ventilasi dengan bahasan lain di buku ini. Notasi serta singkatan ditulis lengkap saat pertama kali muncul (nama besaran, simbol, dan satuannya bila ada), kemudian dipakai secara konsisten sampai akhir bab; lambang yang sama tidak dibiarkan bergeser arti antar subbab.</p>
+  <p>Mengetahui apakah gas refrigeran jatuh ke lantai atau naik ke atap adalah aturan emas pertama penempatan detektor gas dan corong exhaust fan.</p>
 
   <h4>Rumus &amp; prosedur</h4>
-  <p>Kaidah hitung yang mengatur machinery room dan ventilasi diringkas oleh pakem kelompok berikut: psikrometri membaca kelembapan relatif dan titik embun udara. Subbab ini menurunkan kaidah itu dari definisi, lalu memakainya dalam prosedur baku berikut.</p>
-  <ul>
-    <li>Berangkat dari definisi machinery room dan ventilasi pada label sebelumnya, tuliskan hubungan yang menghubungkan besaran diketahui dengan yang ditanyakan.</li>
-    <li>Susun data ke bentuk yang diminta kaidah (samakan satuan, rapikan tanda, kelompokkan suku sejenis bila ada).</li>
-    <li>Jalankan prosedur baris demi baris; di setiap pergantian baris, sebutkan kaidah yang dipakai agar pengerjaan dapat diaudit.</li>
-    <li>Nilai hasil dengan dua cara: taksiran kewajaran dan pengerjaan balik dari jawaban menuju data awal.</li>
-  </ul>
+  <p>Rasio berat relatif = M_refrigeran / 28,97 (>1 turun ke lantai; <1 naik ke plafon).</p>
+  <ol>
+    <li>Hitung rasio massa molar refrigeran terhadap 28,97.</li>
+    <li>Jika > 1, rencanakan pengambilan exhaust dan sensor rendah.</li>
+    <li>Jika < 1 (amonia), rencanakan exhaust dan sensor tinggi.</li>
+  </ol>
 
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh terpandu pada subbab ini menuntaskan satu kasus machinery room dari awal sampai akhir: rumusan soal, penerapan pakem beban pendinginan dinyatakan dalam ton refrigerasi pada machinery room dan ventilasi, sampai penafsiran hasil — setiap baris hitungan diberi keterangan kaidah yang sedang dipakai.</p>
-  <ul>
-    <li>Kerjakan soal dengan pola contoh tetapi data machinery room yang baru; kunci hanya memuat hasil akhir, jadi langkah harus ditulis lengkap.</li>
-    <li>Buat satu soal setara tentang machinery room dan ventilasi dari konteks bab ini, tukarkan dengan pembaca lain, dan nilai pengerjaannya memakai daftar periksa subbab ini.</li>
-    <li>Tutup subbab dengan satu soal campuran yang memadukan subbab ini dengan subbab sebelumnya dalam bab yang sama.</li>
-  </ul>
+  <p>Latihan: Sebuah ruang mesin memakai chiller R-717 (amonia, M = 17,03 g/mol) sementara ruang sebelahnya memakai R-134a (M = 102 g/mol). Di mana posisi pemasangan detektor masing-masing ruangan? Kunci jawaban: Detektor R-717 dipasang tinggi dekat langit-langit; detektor R-134a dipasang rendah dekat lantai (sekitar 0,3 m).</p>
 
   <h4>Batas Cakupan</h4>
-  <p>Subbab ini hanya membahas pokok pada judulnya dalam keterkaitan machinery room dan ventilasi dengan bahasan lain di buku ini. Ruang subbab sebelumnya ("Perbandingan dengan pendekatan lain dalam machinery room dan ventilasi") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
+  <p>Aliran udara kipas yang kuat dapat mengaduk gas tetapi saat listrik mati stratifikasi segera terbentuk.</p>
 
   <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Perbandingan dengan pendekatan lain dalam machinery room dan ventilasi" sebagai bekal masuk; tanpa bekal itu, machinery room dan ventilasi kehilangan titik berangkatnya. Sebagai subbab penutup bab, pokok ini merangkum bekal keterkaitan machinery room dan ventilasi dengan bahasan lain di buku ini untuk dipakai pada bab berikutnya, "Besaran dan hubungan kunci pada inspeksi berkala". Kedudukan subbab ini pada cabang Konversi Energi dan Termofluida ditopang oleh pakem R32 berpotensi pemanasan global lebih rendah dari R134a; dari simpul itulah jalur belajar diteruskan ke pokok lain yang memakai hasil machinery room dan ventilasi sebagai bahan mentahnya.</p>
+  <p>Menjadi panduan wajib desain ventilasi Bab 6 dan detektor Bab 7.</p>
+
+  <h4>Kesalahan umum</h4>
+  <p>Memasang sensor gas R-290 atau R-32 di plafon seperti detektor asap kebakaran.</p>
+
+  </details>
+
+  <details>
+  <summary><h3>E. Latihan konversi satuan ppm, persen volume, dan kg/m^3</h3></summary>
+
+  <p><strong>Brief:</strong></p>
+
+  <h4>Tujuan</h4>
+  <p>Melakukan konversi cepat dan bebas galat antara satuan konsentrasi ppm, persen volume, dan kg/m^3 untuk membaca lembar data keselamatan (SDS) dan manual detektor (ASHRAE, 2024, Standard 34).</p>
+
+  <h4>Poin bahasan</h4>
+  <ul>
+    <li>1 persen volume = 10.000 ppm.</li>
+    <li>C [kg/m^3] = (C [ppm] * M) / (24,45 * 10^6) pada kondisi standar 25 C dan 1 atm.</li>
+    <li>C [ppm] = (C [kg/m^3] * 24,45 * 10^6) / M.</li>
+    <li>Contoh praktis: R-32 (M = 52,02 g/mol) pada 1000 ppm setara 0,00213 kg/m^3.</li>
+    <li>Selalu periksa satuan pembacaan sensor gas sebelum memasukkan ambang batas.</li>
+  </ul>
+
+  <h4>Definisi &amp; notasi</h4>
+  <p>Kesalahan satu faktor 1000 antara ppm dan kg/m^3 saat memprogram panel detektor dapat mematikan seluruh sistem pengaman gedung.</p>
+
+  <h4>Rumus &amp; prosedur</h4>
+  <p>C_kg_m3 = C_ppm * M / 24,45e6 (25 C, 1 atm).</p>
+  <ol>
+    <li>Tuliskan satuan awal dan satuan target secara eksplisit.</li>
+    <li>Pastikan nilai massa molar M dalam g/mol.</li>
+    <li>Uji kewajaran hasil dengan patokan 1 persen vol = 10.000 ppm.</li>
+  </ol>
+
+  <h4>Contoh &amp; latihan</h4>
+  <p>Latihan: Konversikan konsentrasi R-410A sebesar 1000 ppm (M = 72,58 g/mol) ke satuan kg/m^3 pada 25 C, 1 atm. Kunci jawaban: (1000 * 72,58) / 24,45e6 = 0,00297 kg/m^3 (sekitar 3,0 g/m^3).</p>
+
+  <h4>Batas Cakupan</h4>
+  <p>Untuk suhu ruang mesin yang sangat panas (40 C), sesuaikan volume molar sesuai hukum gas ideal.</p>
+
+  <h4>Keterkaitan</h4>
+  <p>Menghubungkan data lembar SDS dengan konfigurasi alarm Bab 7.</p>
+
+  <h4>Kesalahan umum</h4>
+  <p>Menyamakan satuan g/m^3 dengan kg/m^3 tanpa membagi 1000.</p>
 
   </details>
 
 </details>
 
 <details>
-<summary><h2>Bab 4: Besaran dan hubungan kunci pada inspeksi berkala</h2></summary>
+<summary><h2>Bab 4: Perhitungan Batas Muatan Refrigeran (Charge Limits) di Ruang Hunian</h2></summary>
 
-<p><em>Konteks bab:</em> Ruang lingkup bab ini adalah bagian dari buku "Standar dan Keselamatan Tata Udara: ASHRAE 15, ISO 5149" (Bidang Teknik Mesin, cabang Konversi Energi dan Termofluida, kelompok Refrigerasi dan Tata Udara). Isi bab bergerak melalui pengertian inspeksi berkala dan kedudukannya dalam bab ini; Besaran penentu dan hubungan dasar inspeksi berkala; Mekanisme inspeksi berkala langkah demi langkah; Bukti, data, dan contoh pendukung inspeksi berkala. Uraian lengkapnya mengikuti Batas Cakupan buku yang tertulis pada awal berkas, dengan besaran dan hubungan kunci pada inspeksi berkala sebagai benang merah bahasannya.</p>
+<p><strong>Catatan:</strong> Bab ini menguraikan metode perhitungan batas muatan maksimum refrigeran untuk kelas A1, A2L, dan A3 di ruang hunian beserta opsi mitigasi saat muatan melebihi ambang.</p>
 
   <details>
-  <summary><h3>A. Pengertian inspeksi berkala dan kedudukannya dalam bab ini</h3></summary>
+  <summary><h3>A. Batas muatan refrigeran kelas A1 (EDL / RCL)</h3></summary>
 
   <p><strong>Brief:</strong></p>
 
   <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan inspeksi berkala secara tepat dalam rangkaian besaran dan hubungan kunci pada inspeksi berkala. Pada akhir subbab, pembaca sanggup membedakan inspeksi berkala dari pokok tetangga dalam bab yang sama dan memilih pendekatan yang tepat untuk masing-masing di dalam besaran dan hubungan kunci pada inspeksi berkala.</p>
+  <p>Menghitung muatan maksimum yang diizinkan m_max = RCL * V_eff untuk refrigeran kelas A1 seperti R-410A dan R-134a di ruang hunian (ASHRAE, 2024, Standard 15).</p>
 
   <h4>Poin bahasan</h4>
   <ul>
-    <li>Pokok pengertian inspeksi berkala dalam besaran dan hubungan kunci pada inspeksi berkala</li>
-    <li>Pokok kedudukannya dalam bab ini pada subbab ini</li>
-    <li>Kerangka: chiller R134a berkinerja COP ±5,87 menurut studi SNI 6390:2020; kerangka kerja terkait: COP = efek refrigerasi dibagi kerja kompresor</li>
-    <li>Fokus bahasan: pengertian dan kedudukan pokok ini dalam babnya</li>
+    <li>Rumus dasar ruang hunian komersial/publik: m_max = RCL * V_eff.</li>
+    <li>Untuk hunian institusional (rumah sakit, penjara): dikalikan faktor 0,5 sehingga m_max = 0,5 * RCL * V_eff.</li>
+    <li>Nilai referensi umum RCL: R-410A sekitar 0,44 kg/m^3; R-134a sekitar 0,21 kg/m^3.</li>
+    <li>Jika total muatan satu sirkuit di bawah m_max, sistem lolos tanpa memerlukan mitigasi ruang mesin tambahan.</li>
+    <li>Jika melebihi m_max, perancang wajib membagi sirkuit atau memasang ventilasi/shut-off darurat.</li>
   </ul>
 
   <h4>Definisi &amp; notasi</h4>
-  <p>Definisi kerja yang dipakai sejak subbab ini: inspeksi berkala dipahami mengikuti pakem kelompok Refrigerasi dan Tata Udara — ekspansi throttling berlangsung isentalpi. Istilah penyusunnya — inspeksi berkala — didefinisikan satu per satu sebelum dipakai, dan istilah yang mirip tetapi berlainan makna ditegaskan batasnya terhadap pokok tetangga di dalam besaran dan hubungan kunci pada inspeksi berkala. Notasi serta singkatan ditulis lengkap saat pertama kali muncul (nama besaran, simbol, dan satuannya bila ada), kemudian dipakai secara konsisten sampai akhir bab; lambang yang sama tidak dibiarkan bergeser arti antar subbab.</p>
+  <p>Perhitungan perkalian sederhana RCL kali volume ruang terkecil langsung menyaring apakah sistem split atau VRF aman dipasang pada suatu bangunan.</p>
 
   <h4>Rumus &amp; prosedur</h4>
-  <p>Prosedur pada inspeksi berkala bertumpu pada pakem kelompok ini: R32 berpotensi pemanasan global lebih rendah dari R134a. Setiap pemakaiannya ditulis sebagai urutan langkah yang dapat diperiksa ulang oleh pembaca lain.</p>
-  <ul>
-    <li>Tulis ulang soal inspeksi berkala dengan kalimat sendiri: apa datanya, apa yang dicari.</li>
-    <li>Periksa syarat berlakunya pakem pada data tersebut dan tuliskan alasan pemilihan kaidahnya di tepi pengerjaan.</li>
-    <li>Kerjakan substitusi tahap demi tahap tanpa melompat baris, jaga konsistensi satuan dan tanda pada setiap baris.</li>
-    <li>Tutup dengan uji balik: cocokkan hasil terhadap taksiran awal dan terhadap bunyi pertanyaan semula.</li>
-  </ul>
+  <p>Komersial: m_max = RCL * V_eff ; Institusional: m_max = 0,5 * RCL * V_eff.</p>
+  <ol>
+    <li>Tentukan jenis hunian (komersial/residensial vs institusional).</li>
+    <li>Cari nilai RCL resmi refrigeran pada ASHRAE 34.</li>
+    <li>Kalikan dengan volume ruangan terkecil V_eff.</li>
+  </ol>
 
   <h4>Contoh &amp; latihan</h4>
-  <p>Satu contoh penuh membuka subbab ini: dari situasi besaran dan hubungan kunci pada inspeksi berkala diambil kasus yang memuat inspeksi berkala, lalu inspeksi berkala dikerjakan mengikuti pakem beban pendinginan dinyatakan dalam ton refrigerasi sampai diperoleh hasil yang ditafsirkan maknanya dalam situasi tersebut.</p>
-  <ul>
-    <li>Latihan meniru: selesaikan kasus sejajar dengan mengganti data inspeksi berkala dari contoh, tanpa mengubah urutan langkahnya.</li>
-    <li>Latihan mengubah: susun ulang kasusnya sehingga inspeksi berkala harus dimulai dari besaran yang berbeda, dan jelaskan penyesuaian langkahnya.</li>
-    <li>Latihan menilai: bandingkan dua pengerjaan yang sama-sama sampai ke jawaban; tentukan mana yang alasannya sah dan tulis dasar penilaiannya.</li>
-  </ul>
+  <p>Latihan: Kamar hotel kecil berukuran V = 35 m^3 menggunakan sistem VRF R-410A (RCL = 0,44 kg/m^3). Berapa muatan maksimum satu sirkuit yang diizinkan tanpa mitigasi? Kunci jawaban: 0,44 * 35 = 15,4 kg.</p>
 
   <h4>Batas Cakupan</h4>
-  <p>Ruang lingkup subbab ini ialah pokok judulnya di dalam besaran dan hubungan kunci pada inspeksi berkala. Ruang subbab berikutnya ("Besaran penentu dan hubungan dasar inspeksi berkala") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
+  <p>Gunakan volume ruangan terkecil yang mungkin tertutup rapat.</p>
 
   <h4>Keterkaitan</h4>
-  <p>Sebagai subbab pembuka, inspeksi berkala meletakkan bekal bagi seluruh rangkaian besaran dan hubungan kunci pada inspeksi berkala. Ke depan, hasilnya diteruskan ke "Besaran penentu dan hubungan dasar inspeksi berkala", yang memakai pokok ini sebagai langkah awal pengerjaannya. Dalam susunan cabang Konversi Energi dan Termofluida, subbab ini menempati simpul yang menghubungkan besaran dan hubungan kunci pada inspeksi berkala dengan pakem COP = efek refrigerasi dibagi kerja kompresor; menguasainya membuat pakem-pakem tetangga dalam bab ini terbaca sebagai satu kesatuan.</p>
-
-  </details>
-
-  <details>
-  <summary><h3>B. Besaran penentu dan hubungan dasar inspeksi berkala</h3></summary>
-
-  <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan inspeksi berkala secara tepat dalam rangkaian besaran dan hubungan kunci pada inspeksi berkala. Pembaca dinyatakan tuntas bila sanggup memeriksa kewajaran hasil inspeksi berkala dan menunjukkan letak kekeliruan pada pengerjaan yang sengaja dibuat menyimpang.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok besaran penentu dalam besaran dan hubungan kunci pada inspeksi berkala</li>
-    <li>Pokok hubungan dasar inspeksi berkala pada subbab ini</li>
-    <li>Kerangka: ekspansi throttling berlangsung isentalpi; dimensi hitung terkait: R32 berpotensi pemanasan global lebih rendah dari R134a</li>
-    <li>Fokus bahasan: cara memeriksa kebenaran hasil pada pokok ini</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Pengertian pokok yang dikunci di subbab ini ialah inspeksi berkala, dibaca persis dalam pakem kelompok Refrigerasi dan Tata Udara: R32 berpotensi pemanasan global lebih rendah dari R134a. Istilah penyusunnya — inspeksi berkala — didefinisikan satu per satu sebelum dipakai, dan istilah yang mirip tetapi berlainan makna ditegaskan batasnya terhadap pokok tetangga di dalam besaran dan hubungan kunci pada inspeksi berkala. Notasi serta singkatan ditulis lengkap saat pertama kali muncul (nama besaran, simbol, dan satuannya bila ada), kemudian dipakai secara konsisten sampai akhir bab; lambang yang sama tidak dibiarkan bergeser arti antar subbab.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Rumus tumpuan subbab ini adalah pakem kelompok berikut: psikrometri membaca kelembapan relatif dan titik embun udara. Hubungan itu dipakai hanya setelah syarat pada data terpenuhi, bukan dihafal lepas dari konteks inspeksi berkala.</p>
-  <ul>
-    <li>Catat besaran yang diketahui dan yang ditanyakan pada inspeksi berkala, lengkap dengan satuan dan tandanya.</li>
-    <li>Tentukan kaidah dari pakem di atas yang syaratnya cocok dengan data; bila syaratnya tidak terpenuhi, kembali ke definisi pada label sebelumnya.</li>
-    <li>Ganti nilai ke dalam rumus selangkah demi selangkah — satu baris untuk satu operasi — supaya titik kekeliruan mudah dilacak.</li>
-    <li>Periksa hasil dengan taksiran kasar dan dengan memasukkannya kembali ke hubungan awal; hasil baru diterima bila kedua pemeriksaan itu lolos.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Contoh yang dikerjakan sampai tuntas memakai sebuah soal terstruktur tentang besaran dan hubungan kunci pada inspeksi berkala yang memuat inspeksi berkala: diketahui dan ditanyakan ditulis lebih dulu, pakem chiller R134a berkinerja COP ±5,87 menurut studi SNI 6390:2020 diterapkan pada inspeksi berkala baris demi baris disertai alasan tiap langkah, dan hasil akhirnya ditafsirkan kembali ke bunyi soal — tidak berhenti pada angka.</p>
-  <ul>
-    <li>Soal tiruan: kerjakan kembali contoh dengan data pada inspeksi berkala diganti; selesaikan sebelum membuka pembahasan.</li>
-    <li>Soal ubahan: tukar besaran yang ditanyakan pada inspeksi berkala, lalu tunjukkan langkah mana yang berubah karenanya.</li>
-    <li>Soal penalaran: periksa pengerjaan teman yang disediakan di subbab ini, temukan baris pertamanya yang keliru, dan perbaiki dengan alasan tertulis.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Subbab ini hanya membahas pokok pada judulnya dalam besaran dan hubungan kunci pada inspeksi berkala. Ruang subbab sebelumnya ("Pengertian inspeksi berkala dan kedudukannya dalam bab ini") dan subbab berikutnya ("Mekanisme inspeksi berkala langkah demi langkah") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Pengertian inspeksi berkala dan kedudukannya dalam bab ini" sebagai bekal masuk; tanpa bekal itu, inspeksi berkala kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Mekanisme inspeksi berkala langkah demi langkah", yang memakai pokok ini sebagai langkah awal pengerjaannya. Pada peta cabang Konversi Energi dan Termofluida, pokok ini bertumpu pada pakem COP = efek refrigerasi dibagi kerja kompresor dan menjadi prasyarat membaca pakem lain dalam bab yang sama.</p>
+  <p>Menjadi perbandingan dasar sebelum menghitung batas jauh lebih ketat untuk A2L dan A3.</p>
 
   <h4>Kesalahan umum</h4>
-  <p>Kekeliruan yang paling sering muncul pada inspeksi berkala ialah melompat ke hitungan sebelum memeriksa syarat kaidah yang dipakai (psikrometri membaca kelembapan relatif dan titik embun udara); hasilnya tampak rapi padahal tidak berlaku. Subbab ini menandai titik periksa syarat itu secara eksplisit dan menampilkan satu pengerjaan keliru yang lalu diperbaiki baris demi baris.</p>
+  <p>Menggunakan total volume seluruh gedung alih-alih satu kamar terkecil.</p>
 
   </details>
 
   <details>
-  <summary><h3>C. Mekanisme inspeksi berkala langkah demi langkah</h3></summary>
+  <summary><h3>B. Batas muatan refrigeran mudah terbakar A2L dan A3 (ISO 5149)</h3></summary>
 
   <p><strong>Brief:</strong></p>
 
   <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan inspeksi berkala secara tepat dalam rangkaian besaran dan hubungan kunci pada inspeksi berkala. Tujuan ini terukur dari langkah tertulis yang lengkap pada soal setara mengenai inspeksi berkala — bukan dari jawaban akhir yang ditebak tanpa alasan.</p>
+  <p>Menerapkan formula batas praktis muatan maksimum m_max = 2,5 * LFL^(5/4) * h_0 * sqrt(A) untuk refrigeran mudah terbakar pada ruang berpenghuni (ISO, 2014, ISO 5149-1).</p>
 
   <h4>Poin bahasan</h4>
   <ul>
-    <li>Pokok mekanisme inspeksi berkala langkah demi langkah dalam besaran dan hubungan kunci pada inspeksi berkala</li>
-    <li>Kerangka: kompresi uap: kompresor, kondensor, katup ekspansi, evaporator; dimensi hitung terkait: beban pendinginan dinyatakan dalam ton refrigerasi</li>
-    <li>Fokus bahasan: cara memeriksa kebenaran hasil pada pokok ini</li>
+    <li>Variabel h_0 adalah faktor ketinggian pemasangan unit indoor: 0,6 m (floor), 1,0 m (window), 1,8 m (wall-mounted), 2,2 m (ceiling-mounted).</li>
+    <li>Variabel A [m^2] adalah luas lantai ruangan terkecil.</li>
+    <li>Satuan LFL wajib dinyatakan dalam kg/m^3.</li>
+    <li>Bila muatan di bawah batas bebas m_1 (= 4 * LFL atau 6 * LFL tergantung standar), tidak ada batasan luas ruang khusus.</li>
+    <li>Makin tinggi posisi pemasangan unit indoor (h_0 dari 0,6 m ke 2,2 m), makin besar muatan yang diizinkan karena pencampuran udara lebih baik.</li>
   </ul>
 
   <h4>Definisi &amp; notasi</h4>
-  <p>Subbab ini membuka dengan menegaskan arti inspeksi berkala sebagaimana dirumuskan pakem kelompok Refrigerasi dan Tata Udara: ekspansi throttling berlangsung isentalpi. Pembaca dikenalkan pada kosakata pokoknya — inspeksi berkala — beserta notasi penulisannya sebelum masuk ke pengerjaan. Bila satu lambang muncul dalam dua konteks di besaran dan hubungan kunci pada inspeksi berkala, perbedaannya ditandai secara eksplisit agar tidak terbawa keliru ke subbab berikutnya.</p>
+  <p>Persamaan pangkat akar luas lantai menangkap sifat uap berat yang menyebar tipis di atas lantai ruangan sebelum sempat bercampur penuh ke langit-langit.</p>
 
   <h4>Rumus &amp; prosedur</h4>
-  <p>Kaidah hitung yang mengatur inspeksi berkala diringkas oleh pakem kelompok berikut: R32 berpotensi pemanasan global lebih rendah dari R134a. Subbab ini menurunkan kaidah itu dari definisi, lalu memakainya dalam prosedur baku berikut.</p>
-  <ul>
-    <li>Berangkat dari definisi inspeksi berkala pada label sebelumnya, tuliskan hubungan yang menghubungkan besaran diketahui dengan yang ditanyakan.</li>
-    <li>Susun data ke bentuk yang diminta kaidah (samakan satuan, rapikan tanda, kelompokkan suku sejenis bila ada).</li>
-    <li>Jalankan prosedur baris demi baris; di setiap pergantian baris, sebutkan kaidah yang dipakai agar pengerjaan dapat diaudit.</li>
-    <li>Nilai hasil dengan dua cara: taksiran kewajaran dan pengerjaan balik dari jawaban menuju data awal.</li>
-  </ul>
+  <p>m_max = 2,5 * (LFL)^(5/4) * h_0 * sqrt(A) [kg].</p>
+  <ol>
+    <li>Tentukan LFL dalam kg/m^3.</li>
+    <li>Pilih nilai h_0 sesuai tipe pemasangan unit indoor.</li>
+    <li>Hitung m_max memakai luas lantai A ruangan terkecil.</li>
+  </ol>
 
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh terpandu pada subbab ini menuntaskan satu kasus inspeksi berkala dari awal sampai akhir: rumusan soal, penerapan pakem beban pendinginan dinyatakan dalam ton refrigerasi pada inspeksi berkala, sampai penafsiran hasil — setiap baris hitungan diberi keterangan kaidah yang sedang dipakai.</p>
-  <ul>
-    <li>Kerjakan soal dengan pola contoh tetapi data inspeksi berkala yang baru; kunci hanya memuat hasil akhir, jadi langkah harus ditulis lengkap.</li>
-    <li>Buat satu soal setara tentang inspeksi berkala dari konteks bab ini, tukarkan dengan pembaca lain, dan nilai pengerjaannya memakai daftar periksa subbab ini.</li>
-    <li>Tutup subbab dengan satu soal campuran yang memadukan subbab ini dengan subbab sebelumnya dalam bab yang sama.</li>
-  </ul>
+  <p>Latihan: Unit AC wall-mounted (h_0 = 1,8 m) menggunakan R-32 (LFL = 0,307 kg/m^3) dipasang di kamar tidur seluas A = 16 m^2. Hitung m_max. Kunci jawaban: 0,307^1,25 = 0,228; sqrt(16) = 4; m_max = 2,5 * 0,228 * 1,8 * 4 = 4,10 kg.</p>
 
   <h4>Batas Cakupan</h4>
-  <p>Di sini besaran dan hubungan kunci pada inspeksi berkala dibatasi pada pokok judul subbab ini saja. Ruang subbab sebelumnya ("Besaran penentu dan hubungan dasar inspeksi berkala") dan subbab berikutnya ("Bukti, data, dan contoh pendukung inspeksi berkala") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
+  <p>Nilai batas praktis ini selalu tidak boleh melebihi batas mutlak standar (m_2 / m_3).</p>
 
   <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Besaran penentu dan hubungan dasar inspeksi berkala" sebagai bekal masuk; tanpa bekal itu, inspeksi berkala kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Bukti, data, dan contoh pendukung inspeksi berkala", yang memakai pokok ini sebagai langkah awal pengerjaannya. Kedudukan subbab ini pada cabang Konversi Energi dan Termofluida ditopang oleh pakem COP = efek refrigerasi dibagi kerja kompresor; dari simpul itulah jalur belajar diteruskan ke pokok lain yang memakai hasil inspeksi berkala sebagai bahan mentahnya.</p>
+  <p>Menentukan kelayakan pemasangan AC split R-32 dan R-290 di kamar tidur kecil.</p>
 
   <h4>Kesalahan umum</h4>
-  <p>Notasi pada inspeksi berkala rawan disalahbaca ketika lambang yang sama dipakai untuk dua makna berbeda saat konteksnya bergeser di dalam besaran dan hubungan kunci pada inspeksi berkala. Subbab ini menegaskan kembali arti tiap lambang saat pertama muncul, menekankan pakem R32 berpotensi pemanasan global lebih rendah dari R134a, dan menutup dengan daftar kekeliruan tulis yang wajib dihindari pembaca.</p>
+  <p>Menggunakan tinggi plafon ruangan aktual alih-alih nilai faktor baku h_0 = 1,8 m atau 2,2 m.</p>
 
   </details>
 
   <details>
-  <summary><h3>D. Bukti, data, dan contoh pendukung inspeksi berkala</h3></summary>
+  <summary><h3>C. Konsep QLMV (Quantity Limit with Mechanical Ventilation) pada ISO 5149</h3></summary>
 
   <p><strong>Brief:</strong></p>
 
   <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan inspeksi berkala secara tepat dalam rangkaian besaran dan hubungan kunci pada inspeksi berkala. Tujuan ini terukur dari langkah tertulis yang lengkap pada soal setara mengenai inspeksi berkala — bukan dari jawaban akhir yang ditebak tanpa alasan.</p>
+  <p>Menggunakan batas muatan terhitung ulang saat sistem dilengkapi tindakan mitigasi aktif berupa ventilasi mekanis dan detektor kebocoran sesuai ISO 5149 (ISO, 2014, ISO 5149-1).</p>
 
   <h4>Poin bahasan</h4>
   <ul>
-    <li>Pokok bukti dalam besaran dan hubungan kunci pada inspeksi berkala</li>
-    <li>Pokok data pada subbab ini</li>
-    <li>Pokok dan contoh pendukung inspeksi berkala pada subbab ini</li>
-    <li>Kerangka: kompresi uap: kompresor, kondensor, katup ekspansi, evaporator; dimensi hitung terkait: beban pendinginan dinyatakan dalam ton refrigerasi</li>
-    <li>Fokus bahasan: kesalahan tafsir yang paling sering muncul pada pokok ini</li>
+    <li>Ketika muatan sedikit melampaui batas dasar ruang hunian, standar mengizinkan kenaikan batas hingga QLMV.</li>
+    <li>Syarat mutlak: wajib dipasang detektor refrigeran tetap yang memicu ventilasi mekanis darurat dan/atau katup isolasi otomatis.</li>
+    <li>Tujuan: mengencerkan gas bocor secara cepat di bawah konsentrasi berbahaya sebelum terbentuk kantong ledak/asfiksia.</li>
+    <li>Pendekatan ini umum digunakan pada instalasi VRF A2L di gedung komersial.</li>
+    <li>Kegagalan pasokan listrik ventilasi harus masuk ke dalam analisis keselamatan desain.</li>
   </ul>
 
   <h4>Definisi &amp; notasi</h4>
-  <p>Subbab ini membuka dengan menegaskan arti inspeksi berkala sebagaimana dirumuskan pakem kelompok Refrigerasi dan Tata Udara: ekspansi throttling berlangsung isentalpi. Unsur istilah yang menyusunnya (inspeksi berkala) diurai lebih dulu, sebab kekeliruan pada besaran dan hubungan kunci pada inspeksi berkala umumnya berawal dari istilah yang tertukar. Setiap lambang diperkenalkan bersama nama besaran dan satuannya, lalu dipertahankan maknanya sampai bab berakhir.</p>
+  <p>QLMV adalah jembatan rekayasa yang memungkinkan penggunaan refrigeran rendah GWP secara aman ketika ruang terlalu sempit untuk batas pasif.</p>
 
   <h4>Rumus &amp; prosedur</h4>
-  <p>Kaidah hitung yang mengatur inspeksi berkala diringkas oleh pakem kelompok berikut: psikrometri membaca kelembapan relatif dan titik embun udara. Subbab ini menurunkan kaidah itu dari definisi, lalu memakainya dalam prosedur baku berikut.</p>
-  <ul>
-    <li>Berangkat dari definisi inspeksi berkala pada label sebelumnya, tuliskan hubungan yang menghubungkan besaran diketahui dengan yang ditanyakan.</li>
-    <li>Susun data ke bentuk yang diminta kaidah (samakan satuan, rapikan tanda, kelompokkan suku sejenis bila ada).</li>
-    <li>Jalankan prosedur baris demi baris; di setiap pergantian baris, sebutkan kaidah yang dipakai agar pengerjaan dapat diaudit.</li>
-    <li>Nilai hasil dengan dua cara: taksiran kewajaran dan pengerjaan balik dari jawaban menuju data awal.</li>
-  </ul>
+  <p>Muatan diizinkan: m_desain <= QLMV * V_eff (dengan syarat ventilasi + alarm aktif).</p>
+  <ol>
+    <li>Bandingkan muatan desain terhadap batas pasif dasar.</li>
+    <li>Jika melebihi, evaluasi kelayakan metode QLMV.</li>
+    <li>Rancang integrasi detektor gas, ventilasi mekanis, dan katup shut-off.</li>
+  </ol>
 
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh terpandu pada subbab ini menuntaskan satu kasus inspeksi berkala dari awal sampai akhir: rumusan soal, penerapan pakem R32 berpotensi pemanasan global lebih rendah dari R134a pada inspeksi berkala, sampai penafsiran hasil — setiap baris hitungan diberi keterangan kaidah yang sedang dipakai.</p>
-  <ul>
-    <li>Kerjakan soal dengan pola contoh tetapi data inspeksi berkala yang baru; kunci hanya memuat hasil akhir, jadi langkah harus ditulis lengkap.</li>
-    <li>Buat satu soal setara tentang inspeksi berkala dari konteks bab ini, tukarkan dengan pembaca lain, dan nilai pengerjaannya memakai daftar periksa subbab ini.</li>
-    <li>Tutup subbab dengan satu soal campuran yang memadukan subbab ini dengan subbab sebelumnya dalam bab yang sama.</li>
-  </ul>
+  <p>Latihan: Mengapa sebuah unit VRF A2L tidak boleh hanya mengandalkan rumus QLMV tanpa benar-benar memasang detektor gas terkalibrasi di ruang terkait? Kunci jawaban: Karena kelonggaran QLMV hanya sah secara teknis bila ada pengenceran mekanis otomatis yang dipicu oleh sensor kebocoran nyata.</p>
 
   <h4>Batas Cakupan</h4>
-  <p>Ruang lingkup subbab ini ialah pokok judulnya di dalam besaran dan hubungan kunci pada inspeksi berkala. Ruang subbab sebelumnya ("Mekanisme inspeksi berkala langkah demi langkah") dan subbab berikutnya ("Batas keabsahan dan kegagalan model inspeksi berkala") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
+  <p>Tidak menggantikan kewajiban menjaga sistem tetap kedap kebocoran.</p>
 
   <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Mekanisme inspeksi berkala langkah demi langkah" sebagai bekal masuk; tanpa bekal itu, inspeksi berkala kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Batas keabsahan dan kegagalan model inspeksi berkala", yang memakai pokok ini sebagai langkah awal pengerjaannya. Kedudukan subbab ini pada cabang Konversi Energi dan Termofluida ditopang oleh pakem kompresi uap: kompresor, kondensor, katup ekspansi, evaporator; dari simpul itulah jalur belajar diteruskan ke pokok lain yang memakai hasil inspeksi berkala sebagai bahan mentahnya.</p>
-
-  </details>
-
-  <details>
-  <summary><h3>E. Batas keabsahan dan kegagalan model inspeksi berkala</h3></summary>
-
-  <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan inspeksi berkala secara tepat dalam rangkaian besaran dan hubungan kunci pada inspeksi berkala. Pada akhir subbab, pembaca sanggup membedakan inspeksi berkala dari pokok tetangga dalam bab yang sama dan memilih pendekatan yang tepat untuk masing-masing di dalam besaran dan hubungan kunci pada inspeksi berkala.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok batas keabsahan dalam besaran dan hubungan kunci pada inspeksi berkala</li>
-    <li>Pokok kegagalan model inspeksi berkala pada subbab ini</li>
-    <li>Kerangka: beban pendinginan dinyatakan dalam ton refrigerasi; kerangka kerja terkait: ekspansi throttling berlangsung isentalpi</li>
-    <li>Fokus bahasan: besaran penentu hasil pada pokok ini</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Pengertian pokok yang dikunci di subbab ini ialah inspeksi berkala, dibaca persis dalam pakem kelompok Refrigerasi dan Tata Udara: psikrometri membaca kelembapan relatif dan titik embun udara. Pembaca dikenalkan pada kosakata pokoknya — inspeksi berkala — beserta notasi penulisannya sebelum masuk ke pengerjaan. Bila satu lambang muncul dalam dua konteks di besaran dan hubungan kunci pada inspeksi berkala, perbedaannya ditandai secara eksplisit agar tidak terbawa keliru ke subbab berikutnya.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Rumus tumpuan subbab ini adalah pakem kelompok berikut: COP = efek refrigerasi dibagi kerja kompresor. Hubungan itu dipakai hanya setelah syarat pada data terpenuhi, bukan dihafal lepas dari konteks inspeksi berkala.</p>
-  <ul>
-    <li>Catat besaran yang diketahui dan yang ditanyakan pada inspeksi berkala, lengkap dengan satuan dan tandanya.</li>
-    <li>Tentukan kaidah dari pakem di atas yang syaratnya cocok dengan data; bila syaratnya tidak terpenuhi, kembali ke definisi pada label sebelumnya.</li>
-    <li>Ganti nilai ke dalam rumus selangkah demi selangkah — satu baris untuk satu operasi — supaya titik kekeliruan mudah dilacak.</li>
-    <li>Periksa hasil dengan taksiran kasar dan dengan memasukkannya kembali ke hubungan awal; hasil baru diterima bila kedua pemeriksaan itu lolos.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Contoh yang dikerjakan sampai tuntas memakai sebuah soal terstruktur tentang besaran dan hubungan kunci pada inspeksi berkala yang memuat inspeksi berkala: diketahui dan ditanyakan ditulis lebih dulu, pakem chiller R134a berkinerja COP ±5,87 menurut studi SNI 6390:2020 diterapkan pada inspeksi berkala baris demi baris disertai alasan tiap langkah, dan hasil akhirnya ditafsirkan kembali ke bunyi soal — tidak berhenti pada angka.</p>
-  <ul>
-    <li>Soal tiruan: kerjakan kembali contoh dengan data pada inspeksi berkala diganti; selesaikan sebelum membuka pembahasan.</li>
-    <li>Soal ubahan: tukar besaran yang ditanyakan pada inspeksi berkala, lalu tunjukkan langkah mana yang berubah karenanya.</li>
-    <li>Soal penalaran: periksa pengerjaan teman yang disediakan di subbab ini, temukan baris pertamanya yang keliru, dan perbaiki dengan alasan tertulis.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Di sini besaran dan hubungan kunci pada inspeksi berkala dibatasi pada pokok judul subbab ini saja. Ruang subbab sebelumnya ("Bukti, data, dan contoh pendukung inspeksi berkala") dan subbab berikutnya ("Salah tafsir yang lazim mengenai inspeksi berkala") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Bukti, data, dan contoh pendukung inspeksi berkala" sebagai bekal masuk; tanpa bekal itu, inspeksi berkala kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Salah tafsir yang lazim mengenai inspeksi berkala", yang memakai pokok ini sebagai langkah awal pengerjaannya. Pada peta cabang Konversi Energi dan Termofluida, pokok ini bertumpu pada pakem beban pendinginan dinyatakan dalam ton refrigerasi dan menjadi prasyarat membaca pakem lain dalam bab yang sama.</p>
-
-  </details>
-
-  <details>
-  <summary><h3>F. Salah tafsir yang lazim mengenai inspeksi berkala</h3></summary>
-
-  <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan inspeksi berkala secara tepat dalam rangkaian besaran dan hubungan kunci pada inspeksi berkala. Tujuan ini terukur dari langkah tertulis yang lengkap pada soal setara mengenai inspeksi berkala — bukan dari jawaban akhir yang ditebak tanpa alasan.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok salah tafsir yang lazim mengenai inspeksi berkala dalam besaran dan hubungan kunci pada inspeksi berkala</li>
-    <li>Kerangka: R32 berpotensi pemanasan global lebih rendah dari R134a; kerangka kerja terkait: psikrometri membaca kelembapan relatif dan titik embun udara</li>
-    <li>Fokus bahasan: besaran penentu hasil pada pokok ini</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Definisi kerja yang dipakai sejak subbab ini: inspeksi berkala dipahami mengikuti pakem kelompok Refrigerasi dan Tata Udara — kompresi uap: kompresor, kondensor, katup ekspansi, evaporator. Istilah penyusunnya — inspeksi berkala — didefinisikan satu per satu sebelum dipakai, dan istilah yang mirip tetapi berlainan makna ditegaskan batasnya terhadap pokok tetangga di dalam besaran dan hubungan kunci pada inspeksi berkala. Notasi serta singkatan ditulis lengkap saat pertama kali muncul (nama besaran, simbol, dan satuannya bila ada), kemudian dipakai secara konsisten sampai akhir bab; lambang yang sama tidak dibiarkan bergeser arti antar subbab.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Prosedur pada inspeksi berkala bertumpu pada pakem kelompok ini: psikrometri membaca kelembapan relatif dan titik embun udara. Setiap pemakaiannya ditulis sebagai urutan langkah yang dapat diperiksa ulang oleh pembaca lain.</p>
-  <ul>
-    <li>Tulis ulang soal inspeksi berkala dengan kalimat sendiri: apa datanya, apa yang dicari.</li>
-    <li>Periksa syarat berlakunya pakem pada data tersebut dan tuliskan alasan pemilihan kaidahnya di tepi pengerjaan.</li>
-    <li>Kerjakan substitusi tahap demi tahap tanpa melompat baris, jaga konsistensi satuan dan tanda pada setiap baris.</li>
-    <li>Tutup dengan uji balik: cocokkan hasil terhadap taksiran awal dan terhadap bunyi pertanyaan semula.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Satu contoh penuh membuka subbab ini: dari situasi besaran dan hubungan kunci pada inspeksi berkala diambil kasus yang memuat inspeksi berkala, lalu inspeksi berkala dikerjakan mengikuti pakem ekspansi throttling berlangsung isentalpi sampai diperoleh hasil yang ditafsirkan maknanya dalam situasi tersebut.</p>
-  <ul>
-    <li>Latihan meniru: selesaikan kasus sejajar dengan mengganti data inspeksi berkala dari contoh, tanpa mengubah urutan langkahnya.</li>
-    <li>Latihan mengubah: susun ulang kasusnya sehingga inspeksi berkala harus dimulai dari besaran yang berbeda, dan jelaskan penyesuaian langkahnya.</li>
-    <li>Latihan menilai: bandingkan dua pengerjaan yang sama-sama sampai ke jawaban; tentukan mana yang alasannya sah dan tulis dasar penilaiannya.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Subbab ini hanya membahas pokok pada judulnya dalam besaran dan hubungan kunci pada inspeksi berkala. Ruang subbab sebelumnya ("Batas keabsahan dan kegagalan model inspeksi berkala") dan subbab berikutnya ("Teknik pengukuran yang terkait dengan inspeksi berkala") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Batas keabsahan dan kegagalan model inspeksi berkala" sebagai bekal masuk; tanpa bekal itu, inspeksi berkala kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Teknik pengukuran yang terkait dengan inspeksi berkala", yang memakai pokok ini sebagai langkah awal pengerjaannya. Dalam susunan cabang Konversi Energi dan Termofluida, subbab ini menempati simpul yang menghubungkan besaran dan hubungan kunci pada inspeksi berkala dengan pakem R32 berpotensi pemanasan global lebih rendah dari R134a; menguasainya membuat pakem-pakem tetangga dalam bab ini terbaca sebagai satu kesatuan.</p>
+  <p>Menghubungkan batas muatan Bab 4 langsung ke sistem ventilasi Bab 6 dan detektor Bab 7.</p>
 
   <h4>Kesalahan umum</h4>
-  <p>Pada inspeksi berkala, kekeliruan khas pembaca adalah tertukar antara inspeksi berkala dan pokok tetangga dalam bab yang sama, serta lalai menuliskan satuan atau tanda pada hasil antara. Karena itu subbab ini meletakkan dua pengerjaan berdampingan — yang keliru dan yang benar — dan meminta pembaca menemukan baris pertama yang menyimpang sebelum membaca perbaikannya.</p>
+  <p>Menggunakan angka QLMV untuk sistem pasif tanpa memasang alarm atau exhaust fan.</p>
 
   </details>
 
   <details>
-  <summary><h3>G. Teknik pengukuran yang terkait dengan inspeksi berkala</h3></summary>
+  <summary><h3>D. Menghitung luas lantai minimum A_min untuk muatan tetap</h3></summary>
 
   <p><strong>Brief:</strong></p>
 
   <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan inspeksi berkala secara tepat dalam rangkaian besaran dan hubungan kunci pada inspeksi berkala. Keberhasilan subbab ini tampak ketika pembaca mengerjakan ulang pokok inspeksi berkala tanpa membuka contoh dan mampu menyebutkan syarat yang membuat pengerjaannya sah.</p>
+  <p>Membalik rumus batas muatan mudah terbakar menjadi A_min = [ m_c / (2,5 * LFL^(5/4) * h_0) ]^2 untuk menentukan ukuran ruangan terkecil yang boleh memakai unit AC pabrikan (ISO, 2014, ISO 5149-1).</p>
 
   <h4>Poin bahasan</h4>
   <ul>
-    <li>Pokok teknik pengukuran yang terkait dengan inspeksi berkala dalam besaran dan hubungan kunci pada inspeksi berkala</li>
-    <li>Kerangka: COP = efek refrigerasi dibagi kerja kompresor; kerangka kerja terkait: R32 berpotensi pemanasan global lebih rendah dari R134a</li>
-    <li>Fokus bahasan: cara memeriksa kebenaran hasil pada pokok ini</li>
+    <li>Pabrikan AC split R-32/R-290 selalu mencantumkan luas ruangan minimum A_min di manual instalasi.</li>
+    <li>Contoh: unit R-290 bermuatan 0,30 kg dipasang rendah (h_0 = 0,6 m) membutuhkan ruangan jauh lebih luas daripada unit R-32 bermuatan sama.</li>
+    <li>Sifat kuadrat: menggandakan muatan refrigeran menuntut luas lantai minimum 4 kali lipat!</li>
+    <li>Teknisi lapangan wajib memeriksa A_min sebelum memasang unit split di ruang kecil seperti pos jaga atau pantry.</li>
+    <li>Solusi bila ruangan di bawah A_min: pilih unit berkapasitas/muatan lebih kecil atau naikkan tipe pemasangan ke plafon.</li>
   </ul>
 
   <h4>Definisi &amp; notasi</h4>
-  <p>Subbab ini membuka dengan menegaskan arti inspeksi berkala sebagaimana dirumuskan pakem kelompok Refrigerasi dan Tata Udara: kompresi uap: kompresor, kondensor, katup ekspansi, evaporator. Pembaca dikenalkan pada kosakata pokoknya — inspeksi berkala — beserta notasi penulisannya sebelum masuk ke pengerjaan. Bila satu lambang muncul dalam dua konteks di besaran dan hubungan kunci pada inspeksi berkala, perbedaannya ditandai secara eksplisit agar tidak terbawa keliru ke subbab berikutnya.</p>
+  <p>Mengecek luas lantai minimum A_min di buku manual adalah pemeriksaan keselamatan 10 detik yang paling penting bagi teknisi pemasang AC.</p>
 
   <h4>Rumus &amp; prosedur</h4>
-  <p>Kaidah hitung yang mengatur inspeksi berkala diringkas oleh pakem kelompok berikut: beban pendinginan dinyatakan dalam ton refrigerasi. Subbab ini menurunkan kaidah itu dari definisi, lalu memakainya dalam prosedur baku berikut.</p>
-  <ul>
-    <li>Berangkat dari definisi inspeksi berkala pada label sebelumnya, tuliskan hubungan yang menghubungkan besaran diketahui dengan yang ditanyakan.</li>
-    <li>Susun data ke bentuk yang diminta kaidah (samakan satuan, rapikan tanda, kelompokkan suku sejenis bila ada).</li>
-    <li>Jalankan prosedur baris demi baris; di setiap pergantian baris, sebutkan kaidah yang dipakai agar pengerjaan dapat diaudit.</li>
-    <li>Nilai hasil dengan dua cara: taksiran kewajaran dan pengerjaan balik dari jawaban menuju data awal.</li>
-  </ul>
+  <p>A_min = [ m_c / (2,5 * LFL^(5/4) * h_0) ]^2 [m^2].</p>
+  <ol>
+    <li>Catat muatan total akhir (muatan pabrik + tambahan pipa panjang).</li>
+    <li>Substitusi ke rumus A_min atau baca tabel pabrikan.</li>
+    <li>Pastikan luas lantai ruangan aktual >= A_min.</li>
+  </ol>
 
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh terpandu pada subbab ini menuntaskan satu kasus inspeksi berkala dari awal sampai akhir: rumusan soal, penerapan pakem COP = efek refrigerasi dibagi kerja kompresor pada inspeksi berkala, sampai penafsiran hasil — setiap baris hitungan diberi keterangan kaidah yang sedang dipakai.</p>
-  <ul>
-    <li>Kerjakan soal dengan pola contoh tetapi data inspeksi berkala yang baru; kunci hanya memuat hasil akhir, jadi langkah harus ditulis lengkap.</li>
-    <li>Buat satu soal setara tentang inspeksi berkala dari konteks bab ini, tukarkan dengan pembaca lain, dan nilai pengerjaannya memakai daftar periksa subbab ini.</li>
-    <li>Tutup subbab dengan satu soal campuran yang memadukan subbab ini dengan subbab sebelumnya dalam bab yang sama.</li>
-  </ul>
+  <p>Latihan: Unit AC split wall-mounted (h_0 = 1,8 m) memiliki muatan pabrik R-290 (LFL = 0,038 kg/m^3) sebesar m_c = 0,30 kg. Hitung luas lantai minimum A_min. Kunci jawaban: LFL^1,25 = 0,0168; penyebut = 2,5 * 0,0168 * 1,8 = 0,0756; rasio = 0,30/0,0756 = 3,97; A_min = 3,97^2 = 15,8 m^2.</p>
 
   <h4>Batas Cakupan</h4>
-  <p>Subbab ini hanya membahas pokok pada judulnya dalam besaran dan hubungan kunci pada inspeksi berkala. Ruang subbab sebelumnya ("Salah tafsir yang lazim mengenai inspeksi berkala") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
+  <p>Gunakan nilai tepat dari tabel pabrikan bila unit telah lulus uji khusus IEC 60335-2-40.</p>
 
   <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Salah tafsir yang lazim mengenai inspeksi berkala" sebagai bekal masuk; tanpa bekal itu, inspeksi berkala kehilangan titik berangkatnya. Sebagai subbab penutup bab, pokok ini merangkum bekal besaran dan hubungan kunci pada inspeksi berkala untuk dipakai pada bab berikutnya, "Bukti dan data mengenai dokumentasi dan log book sistem". Kedudukan subbab ini pada cabang Konversi Energi dan Termofluida ditopang oleh pakem psikrometri membaca kelembapan relatif dan titik embun udara; dari simpul itulah jalur belajar diteruskan ke pokok lain yang memakai hasil inspeksi berkala sebagai bahan mentahnya.</p>
+  <p>Penerapan kebalikan langsung dari rumus subbab B.</p>
 
   <h4>Kesalahan umum</h4>
-  <p>Notasi pada inspeksi berkala rawan disalahbaca ketika lambang yang sama dipakai untuk dua makna berbeda saat konteksnya bergeser di dalam besaran dan hubungan kunci pada inspeksi berkala. Subbab ini menegaskan kembali arti tiap lambang saat pertama muncul, menekankan pakem beban pendinginan dinyatakan dalam ton refrigerasi, dan menutup dengan daftar kekeliruan tulis yang wajib dihindari pembaca.</p>
+  <p>Menambah muatan ekstra akibat pipa panjang tanpa menghitung ulang kenaikan A_min.</p>
+
+  </details>
+
+  <details>
+  <summary><h3>E. Strategi mitigasi bila muatan melampaui batas</h3></summary>
+
+  <p><strong>Brief:</strong></p>
+
+  <h4>Tujuan</h4>
+  <p>Memilih satu dari lima opsi rekayasa konkret apabila muatan sirkuit refrigeran melebihi batas maksimum ruangan (ASHRAE, 2024, Standard 15).</p>
+
+  <h4>Poin bahasan</h4>
+  <ul>
+    <li>Opsi 1: bagi satu sistem besar menjadi beberapa sirkuit independen yang lebih kecil (split circuits).</li>
+    <li>Opsi 2: beralih ke sistem tidak langsung (chiller air/glikol dingin).</li>
+    <li>Opsi 3: tambah ventilasi mekanis darurat yang terhubung dengan detektor refrigeran.</li>
+    <li>Opsi 4: pasang katup isolasi otomatis (safety shut-off valves) untuk membatasi jumlah refrigeran yang dapat bocor ke satu kamar.</li>
+    <li>Opsi 5: gabungkan volume ruangan bersebelahan lewat kisi transfer permanen tanpa daun pintu.</li>
+  </ul>
+
+  <h4>Definisi &amp; notasi</h4>
+  <p>Ketika batas muatan terlampaui, perancang tidak perlu membatalkan proyek melainkan menerapkan salah satu dari lima jalur mitigasi resmi standar.</p>
+
+  <h4>Rumus &amp; prosedur</h4>
+  <p>Hirarki mitigasi: Bagi sirkuit -> Indirect chiller -> Katup shut-off -> Ventilasi + detektor.</p>
+  <ol>
+    <li>Hitung rasio kelebihan muatan (m_desain / m_max).</li>
+    <li>Evaluasi biaya dan keandalan tiap opsi mitigasi.</li>
+    <li>Dokumentasikan perhitungan ulang bukti kepatuhan pasca-mitigasi.</li>
+  </ol>
+
+  <h4>Contoh &amp; latihan</h4>
+  <p>Latihan: Sebuah proyek hotel memakai VRF 18 kg untuk 12 kamar tidur. Satu kamar terkecil hanya mengizinkan 10 kg. Sebutkan dua solusi paling praktis! Kunci jawaban: (1) Memecah sistem menjadi dua sirkuit terpisah masing-masing 9 kg, atau (2) memasang katup shut-off otomatis yang membatasi kebocoran tiap cabang kamar.</p>
+
+  <h4>Batas Cakupan</h4>
+  <p>Setiap opsi aktif (katup/ventilasi) memerlukan jadwal pengujian pemeliharaan rutin.</p>
+
+  <h4>Keterkaitan</h4>
+  <p>Menghubungkan keputusan perancangan di Bab 4 ke desain fisik ruang mesin Bab 5-7.</p>
+
+  <h4>Kesalahan umum</h4>
+  <p>Memaksa menggunakan satu sirkuit besar dengan pintu kamar yang selalu bisa dikunci tanpa proteksi tambahan.</p>
+
+  </details>
+
+  <details>
+  <summary><h3>F. Perbedaan batas muatan refrigeran A1, A2L, dan A3 pada studi kasus sama</h3></summary>
+
+  <p><strong>Brief:</strong></p>
+
+  <h4>Tujuan</h4>
+  <p>Membandingkan secara langsung batas muatan maksimum satu ruang kantor berukuran sama (40 m^2 x 3 m = 120 m^3) antara R-410A (A1), R-32 (A2L), dan R-290 (A3) (ISO, 2014, ISO 5149-1).</p>
+
+  <h4>Poin bahasan</h4>
+  <ul>
+    <li>Untuk R-410A (A1, RCL = 0,44 kg/m^3): batas penuh 0,44 * 120 = 52,8 kg.</li>
+    <li>Untuk R-32 (A2L, LFL = 0,307 kg/m^3, h_0 = 1,8 m): batas 2,5 * 0,228 * 1,8 * sqrt(40) = 6,5 kg.</li>
+    <li>Untuk R-290 (A3, LFL = 0,038 kg/m^3, h_0 = 1,8 m): batas 2,5 * 0,0168 * 1,8 * sqrt(40) = 0,48 kg.</li>
+    <li>Perbandingan drastis: R-290 hanya sekitar 1/13 dari R-32 dan di bawah 1/100 dari R-410A!</li>
+    <li>Ini menjelaskan mengapa R-290 dominan di unit kompak kecil (kulkas/chiller luar), sedangkan R-32 di split sedang.</li>
+  </ul>
+
+  <h4>Definisi &amp; notasi</h4>
+  <p>Satu tabel perbandingan pada ruangan yang identik langsung memperjelas mengapa transisi refrigeran rendah GWP mengubah total strategi desain keselamatan HVAC.</p>
+
+  <h4>Rumus &amp; prosedur</h4>
+  <p>Rasio ilustratif pada 40 m^2 (h_0=1,8 m): R-410A (52,8 kg) >> R-32 (6,5 kg) >> R-290 (0,48 kg).</p>
+  <ol>
+    <li>Hitung batas muatan untuk setiap kandidat refrigeran pada ruangan yang sama.</li>
+    <li>Bandingkan terhadap kebutuhan muatan katalog unit.</li>
+    <li>Pilih arsitektur sistem yang memenuhi batas aman dengan margin nyaman.</li>
+  </ol>
+
+  <h4>Contoh &amp; latihan</h4>
+  <p>Latihan: Berdasarkan perhitungan ruang 40 m^2 di atas, jika kebutuhan dingin kantor memerlukan muatan 2,0 kg refrigeran pada unit wall-mounted tanpa mitigasi tambahan, manakah yang memenuhi syarat? Kunci jawaban: R-410A dan R-32 memenuhi syarat, sedangkan R-290 (maks 0,48 kg) tidak memenuhi syarat tanpa beralih ke chiller luar.</p>
+
+  <h4>Batas Cakupan</h4>
+  <p>Nilai batas praktis dapat sedikit berbeda antar edisi nasional ASHRAE 15.2 atau IEC 60335-2-40.</p>
+
+  <h4>Keterkaitan</h4>
+  <p>Merangkum seluruh Bab 4 sebelum berpindah ke ruang mesin pada Bab 5.</p>
+
+  <h4>Kesalahan umum</h4>
+  <p>Mengganti refrigeran A1 dengan A3 secara langsung (drop-in) tanpa memperhatikan perbedaan batas muatan seratus kali lipat.</p>
 
   </details>
 
 </details>
 
 <details>
-<summary><h2>Bab 5: Bukti dan data mengenai dokumentasi dan log book sistem</h2></summary>
+<summary><h2>Bab 5: Persyaratan Ruang Mesin (Machinery Room) dan Struktur Bangunan</h2></summary>
 
-<p><em>Konteks bab:</em> Ruang lingkup bab ini adalah bagian dari buku "Standar dan Keselamatan Tata Udara: ASHRAE 15, ISO 5149" (Bidang Teknik Mesin, cabang Konversi Energi dan Termofluida, kelompok Refrigerasi dan Tata Udara). Isi bab bergerak melalui pengertian dokumentasi dan log book sistem dan kedudukannya dalam bab ini; Besaran penentu dan hubungan dasar dokumentasi dan log book sistem; Penerapan dokumentasi dan log book sistem pada kasus nyata; Sejarah singkat pemahaman tentang dokumentasi dan log book sistem. Uraian lengkapnya mengikuti Batas Cakupan buku yang tertulis pada awal berkas, dengan bukti dan data mengenai dokumentasi dan log book sistem sebagai benang merah bahasannya.</p>
+<p><strong>Catatan:</strong> Bab ini menguraikan kapan sebuah instalasi wajib ditempatkan dalam ruang mesin khusus beserta persyaratan konstruksi dinding, pintu, drainase, dan larangan api terbuka.</p>
 
   <details>
-  <summary><h3>A. Pengertian dokumentasi dan log book sistem dan kedudukannya dalam bab ini</h3></summary>
+  <summary><h3>A. Kapan ruang mesin khusus wajib disediakan</h3></summary>
 
   <p><strong>Brief:</strong></p>
 
   <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan dokumentasi dan log book sistem secara tepat dalam rangkaian bukti dan data mengenai dokumentasi dan log book sistem. Pada akhir subbab, pembaca sanggup membedakan dokumentasi dari log book sistem dan memilih pendekatan yang tepat untuk masing-masing di dalam bukti dan data mengenai dokumentasi dan log book sistem.</p>
+  <p>Mengidentifikasi kriteria pemicu yang mewajibkan peralatan refrigerasi ditempatkan di dalam machinery room terpisah dari ruang hunian (ASHRAE, 2024, Standard 15).</p>
 
   <h4>Poin bahasan</h4>
   <ul>
-    <li>Pokok pengertian dokumentasi dalam bukti dan data mengenai dokumentasi dan log book sistem</li>
-    <li>Pokok log book sistem pada subbab ini</li>
-    <li>Pokok kedudukannya dalam bab ini pada subbab ini</li>
-    <li>Kerangka: R32 berpotensi pemanasan global lebih rendah dari R134a; dimensi hitung terkait: beban pendinginan dinyatakan dalam ton refrigerasi</li>
-    <li>Fokus bahasan: besaran penentu hasil pada pokok ini</li>
+    <li>Wajib apabila muatan refrigeran dalam satu sirkuit melebihi batas RCL ruang yang ditempati.</li>
+    <li>Wajib untuk hampir seluruh sistem refrigerasi industri berkapasitas besar atau berbahan amonia (R-717).</li>
+    <li>Wajib bila peralatan ditempatkan di dalam gedung dan bukan berada di udara terbuka.</li>
+    <li>Fungsi ruang mesin: menahan kebocoran besar agar tidak merembes ke ruang publik sekaligus memberi akses servis aman.</li>
+    <li>Pengecualian umum: instalasi penuh di luar ruangan (rooftop atau lapangan terbuka).</li>
   </ul>
 
   <h4>Definisi &amp; notasi</h4>
-  <p>Definisi kerja yang dipakai sejak subbab ini: dokumentasi dan log book sistem dipahami mengikuti pakem kelompok Refrigerasi dan Tata Udara — beban pendinginan dinyatakan dalam ton refrigerasi. Unsur istilah yang menyusunnya (dokumentasi; log book sistem) diurai lebih dulu, sebab kekeliruan pada bukti dan data mengenai dokumentasi dan log book sistem umumnya berawal dari istilah yang tertukar. Setiap lambang diperkenalkan bersama nama besaran dan satuannya, lalu dipertahankan maknanya sampai bab berakhir.</p>
+  <p>Ruang mesin refrigerasi adalah ruang isolasi khusus yang mengurung risiko kebocoran besar jauh dari penghuni gedung.</p>
 
   <h4>Rumus &amp; prosedur</h4>
-  <p>Prosedur pada dokumentasi dan log book sistem bertumpu pada pakem kelompok ini: chiller R134a berkinerja COP ±5,87 menurut studi SNI 6390:2020. Setiap pemakaiannya ditulis sebagai urutan langkah yang dapat diperiksa ulang oleh pembaca lain.</p>
-  <ul>
-    <li>Tulis ulang soal dokumentasi dan log book sistem dengan kalimat sendiri: apa datanya, apa yang dicari.</li>
-    <li>Periksa syarat berlakunya pakem pada data tersebut dan tuliskan alasan pemilihan kaidahnya di tepi pengerjaan.</li>
-    <li>Kerjakan substitusi tahap demi tahap tanpa melompat baris, jaga konsistensi satuan dan tanda pada setiap baris.</li>
-    <li>Tutup dengan uji balik: cocokkan hasil terhadap taksiran awal dan terhadap bunyi pertanyaan semula.</li>
-  </ul>
+  <p>Pemicu: m_sirkuit > m_max_hunian ATAU jenis refrigeran berisiko tinggi (misal kelas B).</p>
+  <ol>
+    <li>Periksa total muatan refrigeran tiap sirkuit.</li>
+    <li>Bandingkan terhadap batas lokasi non-ruang mesin.</li>
+    <li>Rancang batas ruang mesin khusus sejak tahap arsitektur awal.</li>
+  </ol>
 
   <h4>Contoh &amp; latihan</h4>
-  <p>Satu contoh penuh membuka subbab ini: dari situasi bukti dan data mengenai dokumentasi dan log book sistem diambil kasus yang memuat dokumentasi, lalu dokumentasi dan log book sistem dikerjakan mengikuti pakem kompresi uap: kompresor, kondensor, katup ekspansi, evaporator sampai diperoleh hasil yang ditafsirkan maknanya dalam situasi tersebut.</p>
-  <ul>
-    <li>Latihan meniru: selesaikan kasus sejajar dengan mengganti data dokumentasi dari contoh, tanpa mengubah urutan langkahnya.</li>
-    <li>Latihan mengubah: susun ulang kasusnya sehingga dokumentasi dan log book sistem harus dimulai dari besaran yang berbeda, dan jelaskan penyesuaian langkahnya.</li>
-    <li>Latihan menilai: bandingkan dua pengerjaan yang sama-sama sampai ke jawaban; tentukan mana yang alasannya sah dan tulis dasar penilaiannya.</li>
-  </ul>
+  <p>Latihan: Sebuah gedung memiliki chiller air berpendingin R-134a bermuatan 150 kg di lantai basement. Mengapa chiller tersebut wajib ditempatkan di dalam ruang mesin khusus berstandar ASHRAE 15? Kunci jawaban: Karena muatan 150 kg jauh melampaui batas aman ruang berpenghuni biasa sehingga wajib dikurung dan dilengkapi ventilasi serta detektor.</p>
 
   <h4>Batas Cakupan</h4>
-  <p>Ruang lingkup subbab ini ialah pokok judulnya di dalam bukti dan data mengenai dokumentasi dan log book sistem. Ruang subbab berikutnya ("Besaran penentu dan hubungan dasar dokumentasi dan log book sistem") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
+  <p>Standar membedakan ruang mesin standar dari ruang mesin khusus (refrigerating machinery room) yang syaratnya lebih ketat.</p>
 
   <h4>Keterkaitan</h4>
-  <p>Sebagai subbab pembuka, dokumentasi dan log book sistem meletakkan bekal bagi seluruh rangkaian bukti dan data mengenai dokumentasi dan log book sistem. Ke depan, hasilnya diteruskan ke "Besaran penentu dan hubungan dasar dokumentasi dan log book sistem", yang memakai pokok ini sebagai langkah awal pengerjaannya. Dalam susunan cabang Konversi Energi dan Termofluida, subbab ini menempati simpul yang menghubungkan bukti dan data mengenai dokumentasi dan log book sistem dengan pakem COP = efek refrigerasi dibagi kerja kompresor; menguasainya membuat pakem-pakem tetangga dalam bab ini terbaca sebagai satu kesatuan.</p>
-
-  </details>
-
-  <details>
-  <summary><h3>B. Besaran penentu dan hubungan dasar dokumentasi dan log book sistem</h3></summary>
-
-  <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan dokumentasi dan log book sistem secara tepat dalam rangkaian bukti dan data mengenai dokumentasi dan log book sistem. Keberhasilan subbab ini tampak ketika pembaca mengerjakan ulang pokok dokumentasi tanpa membuka contoh dan mampu menyebutkan syarat yang membuat pengerjaannya sah.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok besaran penentu dalam bukti dan data mengenai dokumentasi dan log book sistem</li>
-    <li>Pokok hubungan dasar dokumentasi pada subbab ini</li>
-    <li>Pokok log book sistem pada subbab ini</li>
-    <li>Kerangka: chiller R134a berkinerja COP ±5,87 menurut studi SNI 6390:2020; kerangka kerja terkait: kompresi uap: kompresor, kondensor, katup ekspansi, evaporator</li>
-    <li>Fokus bahasan: batas penggunaannya di luar konteks bab ini</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Subbab ini membuka dengan menegaskan arti dokumentasi dan log book sistem sebagaimana dirumuskan pakem kelompok Refrigerasi dan Tata Udara: COP = efek refrigerasi dibagi kerja kompresor. Unsur istilah yang menyusunnya (dokumentasi; log book sistem) diurai lebih dulu, sebab kekeliruan pada bukti dan data mengenai dokumentasi dan log book sistem umumnya berawal dari istilah yang tertukar. Setiap lambang diperkenalkan bersama nama besaran dan satuannya, lalu dipertahankan maknanya sampai bab berakhir.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Kaidah hitung yang mengatur dokumentasi dan log book sistem diringkas oleh pakem kelompok berikut: psikrometri membaca kelembapan relatif dan titik embun udara. Subbab ini menurunkan kaidah itu dari definisi, lalu memakainya dalam prosedur baku berikut.</p>
-  <ul>
-    <li>Berangkat dari definisi dokumentasi dan log book sistem pada label sebelumnya, tuliskan hubungan yang menghubungkan besaran diketahui dengan yang ditanyakan.</li>
-    <li>Susun data ke bentuk yang diminta kaidah (samakan satuan, rapikan tanda, kelompokkan suku sejenis bila ada).</li>
-    <li>Jalankan prosedur baris demi baris; di setiap pergantian baris, sebutkan kaidah yang dipakai agar pengerjaan dapat diaudit.</li>
-    <li>Nilai hasil dengan dua cara: taksiran kewajaran dan pengerjaan balik dari jawaban menuju data awal.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Contoh terpandu pada subbab ini menuntaskan satu kasus dokumentasi dari awal sampai akhir: rumusan soal, penerapan pakem R32 berpotensi pemanasan global lebih rendah dari R134a pada dokumentasi dan log book sistem, sampai penafsiran hasil — setiap baris hitungan diberi keterangan kaidah yang sedang dipakai.</p>
-  <ul>
-    <li>Kerjakan soal dengan pola contoh tetapi data dokumentasi yang baru; kunci hanya memuat hasil akhir, jadi langkah harus ditulis lengkap.</li>
-    <li>Buat satu soal setara tentang dokumentasi dan log book sistem dari konteks bab ini, tukarkan dengan pembaca lain, dan nilai pengerjaannya memakai daftar periksa subbab ini.</li>
-    <li>Tutup subbab dengan satu soal campuran yang memadukan subbab ini dengan subbab sebelumnya dalam bab yang sama.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Ruang lingkup subbab ini ialah pokok judulnya di dalam bukti dan data mengenai dokumentasi dan log book sistem. Ruang subbab sebelumnya ("Pengertian dokumentasi dan log book sistem dan kedudukannya dalam bab ini") dan subbab berikutnya ("Penerapan dokumentasi dan log book sistem pada kasus nyata") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Pengertian dokumentasi dan log book sistem dan kedudukannya dalam bab ini" sebagai bekal masuk; tanpa bekal itu, dokumentasi dan log book sistem kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Penerapan dokumentasi dan log book sistem pada kasus nyata", yang memakai pokok ini sebagai langkah awal pengerjaannya. Kedudukan subbab ini pada cabang Konversi Energi dan Termofluida ditopang oleh pakem kompresi uap: kompresor, kondensor, katup ekspansi, evaporator; dari simpul itulah jalur belajar diteruskan ke pokok lain yang memakai hasil dokumentasi dan log book sistem sebagai bahan mentahnya.</p>
+  <p>Membuka pembahasan desain fisik dinding, pintu, dan ventilasi Bab 5 dan Bab 6.</p>
 
   <h4>Kesalahan umum</h4>
-  <p>Notasi pada dokumentasi dan log book sistem rawan disalahbaca ketika lambang yang sama dipakai untuk dua makna berbeda saat konteksnya bergeser di dalam bukti dan data mengenai dokumentasi dan log book sistem. Subbab ini menegaskan kembali arti tiap lambang saat pertama muncul, menekankan pakem psikrometri membaca kelembapan relatif dan titik embun udara, dan menutup dengan daftar kekeliruan tulis yang wajib dihindari pembaca.</p>
+  <p>Meletakkan chiller bermuatan besar di dalam gudang umum yang juga menyimpan barang atau sering diakses staf non-teknis.</p>
 
   </details>
 
   <details>
-  <summary><h3>C. Penerapan dokumentasi dan log book sistem pada kasus nyata</h3></summary>
+  <summary><h3>B. Konstruksi dinding, plafon, dan kerapatan gas</h3></summary>
 
   <p><strong>Brief:</strong></p>
 
   <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan dokumentasi dan log book sistem secara tepat dalam rangkaian bukti dan data mengenai dokumentasi dan log book sistem. Keberhasilan subbab ini tampak ketika pembaca mengerjakan ulang pokok dokumentasi tanpa membuka contoh dan mampu menyebutkan syarat yang membuat pengerjaannya sah.</p>
+  <p>Menentukan persyaratan fisik dinding pemisah ruang mesin yang kedap gas (tight-fitting), tahan api sesuai kode bangunan, serta penyegelan seluruh tembusan pipa dan kabel (ISO, 2014, ISO 5149-3).</p>
 
   <h4>Poin bahasan</h4>
   <ul>
-    <li>Pokok penerapan dokumentasi dalam bukti dan data mengenai dokumentasi dan log book sistem</li>
-    <li>Pokok log book sistem pada kasus nyata pada subbab ini</li>
-    <li>Kerangka: beban pendinginan dinyatakan dalam ton refrigerasi; dimensi hitung terkait: kompresi uap: kompresor, kondensor, katup ekspansi, evaporator</li>
-    <li>Fokus bahasan: besaran penentu hasil pada pokok ini</li>
+    <li>Dinding, lantai, dan plafon wajib menutup rapat (tight-fitting) untuk mencegah migrasi gas ke koridor atau ruangan sebelah.</li>
+    <li>Seluruh lubang tembusan pipa, baki kabel, dan saluran duct wajib ditutup dengan sealant kedap gas dan tahan api (firestop).</li>
+    <li>Ketahanan api dinding mengikuti klasifikasi lokal (umumnya minimal 1 jam untuk refrigeran berisiko).</li>
+    <li>Tidak boleh ada bukaan permanen atau grille udara yang mengarah langsung ke ruang berpenghuni atau koridor evakuasi.</li>
+    <li>Permukaan lantai mudah dibersihkan dan tahan bahan kimia/oli.</li>
   </ul>
 
   <h4>Definisi &amp; notasi</h4>
-  <p>Subbab ini membuka dengan menegaskan arti dokumentasi dan log book sistem sebagaimana dirumuskan pakem kelompok Refrigerasi dan Tata Udara: kompresi uap: kompresor, kondensor, katup ekspansi, evaporator. Unsur istilah yang menyusunnya (dokumentasi; log book sistem) diurai lebih dulu, sebab kekeliruan pada bukti dan data mengenai dokumentasi dan log book sistem umumnya berawal dari istilah yang tertukar. Setiap lambang diperkenalkan bersama nama besaran dan satuannya, lalu dipertahankan maknanya sampai bab berakhir.</p>
+  <p>Satu celah terbuka kecil di atas plafon atau di sekitar pipa kabel sudah cukup mematahkan fungsi isolasi seluruh ruang mesin.</p>
 
   <h4>Rumus &amp; prosedur</h4>
-  <p>Kaidah hitung yang mengatur dokumentasi dan log book sistem diringkas oleh pakem kelompok berikut: beban pendinginan dinyatakan dalam ton refrigerasi. Subbab ini menurunkan kaidah itu dari definisi, lalu memakainya dalam prosedur baku berikut.</p>
-  <ul>
-    <li>Berangkat dari definisi dokumentasi dan log book sistem pada label sebelumnya, tuliskan hubungan yang menghubungkan besaran diketahui dengan yang ditanyakan.</li>
-    <li>Susun data ke bentuk yang diminta kaidah (samakan satuan, rapikan tanda, kelompokkan suku sejenis bila ada).</li>
-    <li>Jalankan prosedur baris demi baris; di setiap pergantian baris, sebutkan kaidah yang dipakai agar pengerjaan dapat diaudit.</li>
-    <li>Nilai hasil dengan dua cara: taksiran kewajaran dan pengerjaan balik dari jawaban menuju data awal.</li>
-  </ul>
+  <p>Kriteria pemisah: Kedap gas + Firestop tembusan + Tidak ada aliran udara ke ruang hunian.</p>
+  <ol>
+    <li>Periksa seluruh keliling dinding, plafon, dan lantai.</li>
+    <li>Tutup setiap tembusan pipa/kabel dengan sealant firestop kedap gas.</li>
+    <li>Lakukan uji visual/cahaya saat komisioning.</li>
+  </ol>
 
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh terpandu pada subbab ini menuntaskan satu kasus dokumentasi dari awal sampai akhir: rumusan soal, penerapan pakem psikrometri membaca kelembapan relatif dan titik embun udara pada dokumentasi dan log book sistem, sampai penafsiran hasil — setiap baris hitungan diberi keterangan kaidah yang sedang dipakai.</p>
-  <ul>
-    <li>Kerjakan soal dengan pola contoh tetapi data dokumentasi yang baru; kunci hanya memuat hasil akhir, jadi langkah harus ditulis lengkap.</li>
-    <li>Buat satu soal setara tentang dokumentasi dan log book sistem dari konteks bab ini, tukarkan dengan pembaca lain, dan nilai pengerjaannya memakai daftar periksa subbab ini.</li>
-    <li>Tutup subbab dengan satu soal campuran yang memadukan subbab ini dengan subbab sebelumnya dalam bab yang sama.</li>
-  </ul>
+  <p>Latihan: Saat inspeksi ruang chiller baru, ditemukan lubang kabel selebar 15 cm di dinding pembatas menuju koridor lift yang tidak ditutup. Apa risikonya? Kunci jawaban: Saat terjadi kebocoran besar, gas refrigeran dapat menyebar keluar ke koridor lift umum yang dipakai jalur evakuasi penghuni.</p>
 
   <h4>Batas Cakupan</h4>
-  <p>Di sini bukti dan data mengenai dokumentasi dan log book sistem dibatasi pada pokok judul subbab ini saja. Ruang subbab sebelumnya ("Besaran penentu dan hubungan dasar dokumentasi dan log book sistem") dan subbab berikutnya ("Sejarah singkat pemahaman tentang dokumentasi dan log book sistem") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
+  <p>Nilai ketahanan api jam dinding mengacu pada kode kebakaran bangunan lokal.</p>
 
   <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Besaran penentu dan hubungan dasar dokumentasi dan log book sistem" sebagai bekal masuk; tanpa bekal itu, dokumentasi dan log book sistem kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Sejarah singkat pemahaman tentang dokumentasi dan log book sistem", yang memakai pokok ini sebagai langkah awal pengerjaannya. Kedudukan subbab ini pada cabang Konversi Energi dan Termofluida ditopang oleh pakem chiller R134a berkinerja COP ±5,87 menurut studi SNI 6390:2020; dari simpul itulah jalur belajar diteruskan ke pokok lain yang memakai hasil dokumentasi dan log book sistem sebagai bahan mentahnya.</p>
+  <p>Mendukung efektivitas tekanan negatif ventilasi darurat Bab 6.</p>
 
   <h4>Kesalahan umum</h4>
-  <p>Notasi pada dokumentasi dan log book sistem rawan disalahbaca ketika lambang yang sama dipakai untuk dua makna berbeda saat konteksnya bergeser di dalam bukti dan data mengenai dokumentasi dan log book sistem. Subbab ini menegaskan kembali arti tiap lambang saat pertama muncul, menekankan pakem beban pendinginan dinyatakan dalam ton refrigerasi, dan menutup dengan daftar kekeliruan tulis yang wajib dihindari pembaca.</p>
+  <p>Menganggap dinding bata biasa tanpa penutup celah pipa sudah memenuhi syarat kedap gas.</p>
 
   </details>
 
   <details>
-  <summary><h3>D. Sejarah singkat pemahaman tentang dokumentasi dan log book sistem</h3></summary>
+  <summary><h3>C. Pintu keluar, arah bukaan, dan akses darurat</h3></summary>
 
   <p><strong>Brief:</strong></p>
 
   <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan dokumentasi dan log book sistem secara tepat dalam rangkaian bukti dan data mengenai dokumentasi dan log book sistem. Keberhasilan subbab ini tampak ketika pembaca mengerjakan ulang pokok dokumentasi tanpa membuka contoh dan mampu menyebutkan syarat yang membuat pengerjaannya sah.</p>
+  <p>Menetapkan aturan teknis pintu ruang mesin: membuka ke arah luar (outward-opening), menutup sendiri (self-closing), dilengkapi panic hardware, dan jumlah pintu darurat (ASHRAE, 2024, Standard 15).</p>
 
   <h4>Poin bahasan</h4>
   <ul>
-    <li>Pokok sejarah singkat pemahaman tentang dokumentasi dalam bukti dan data mengenai dokumentasi dan log book sistem</li>
-    <li>Pokok log book sistem pada subbab ini</li>
-    <li>Kerangka: ekspansi throttling berlangsung isentalpi; dimensi hitung terkait: COP = efek refrigerasi dibagi kerja kompresor</li>
-    <li>Fokus bahasan: kesalahan tafsir yang paling sering muncul pada pokok ini</li>
+    <li>Pintu wajib membuka ke arah luar menuju jalur evakuasi aman agar teknisi yang panik mudah melarikan diri.</li>
+    <li>Dilengkapi engsel/penutup otomatis (self-closing) dan karet perapat (gasket) kedap udara.</li>
+    <li>Dilengkapi tuas dorong darurat (panic bar) dari sisi dalam tanpa memerlukan kunci.</li>
+    <li>Untuk ruang mesin berukuran besar (misal panjang ruang di atas batas standar), diperlukan minimal dua pintu keluar berjauhan.</li>
+    <li>Akses terbatas: hanya personel terlatih dan berwenang yang memegang akses masuk.</li>
   </ul>
 
   <h4>Definisi &amp; notasi</h4>
-  <p>Pengertian pokok yang dikunci di subbab ini ialah dokumentasi dan log book sistem, dibaca persis dalam pakem kelompok Refrigerasi dan Tata Udara: R32 berpotensi pemanasan global lebih rendah dari R134a. Istilah penyusunnya — dokumentasi; log book sistem — didefinisikan satu per satu sebelum dipakai, dan istilah yang mirip tetapi berlainan makna ditegaskan batasnya terhadap pokok tetangga di dalam bukti dan data mengenai dokumentasi dan log book sistem. Notasi serta singkatan ditulis lengkap saat pertama kali muncul (nama besaran, simbol, dan satuannya bila ada), kemudian dipakai secara konsisten sampai akhir bab; lambang yang sama tidak dibiarkan bergeser arti antar subbab.</p>
+  <p>Pintu yang membuka ke luar dan tanpa kunci dari dalam memastikan seorang teknisi yang terpapar kabut gas dapat keluar hanya dengan dorongan tubuh.</p>
 
   <h4>Rumus &amp; prosedur</h4>
-  <p>Rumus tumpuan subbab ini adalah pakem kelompok berikut: COP = efek refrigerasi dibagi kerja kompresor. Hubungan itu dipakai hanya setelah syarat pada data terpenuhi, bukan dihafal lepas dari konteks dokumentasi dan log book sistem.</p>
-  <ul>
-    <li>Catat besaran yang diketahui dan yang ditanyakan pada dokumentasi dan log book sistem, lengkap dengan satuan dan tandanya.</li>
-    <li>Tentukan kaidah dari pakem di atas yang syaratnya cocok dengan data; bila syaratnya tidak terpenuhi, kembali ke definisi pada label sebelumnya.</li>
-    <li>Ganti nilai ke dalam rumus selangkah demi selangkah — satu baris untuk satu operasi — supaya titik kekeliruan mudah dilacak.</li>
-    <li>Periksa hasil dengan taksiran kasar dan dengan memasukkannya kembali ke hubungan awal; hasil baru diterima bila kedua pemeriksaan itu lolos.</li>
-  </ul>
+  <p>Syarat pintu: Buka keluar + Self-closing + Tight-fitting + Panic hardware.</p>
+  <ol>
+    <li>Pastikan arah bukaan pintu mengarah ke luar ruang mesin.</li>
+    <li>Pasang perapat pintu (weatherstrip) dan penutup otomatis.</li>
+    <li>Pasang rambu keselamatan dan panic bar.</li>
+  </ol>
 
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh yang dikerjakan sampai tuntas memakai sebuah soal terstruktur tentang bukti dan data mengenai dokumentasi dan log book sistem yang memuat dokumentasi: diketahui dan ditanyakan ditulis lebih dulu, pakem psikrometri membaca kelembapan relatif dan titik embun udara diterapkan pada dokumentasi dan log book sistem baris demi baris disertai alasan tiap langkah, dan hasil akhirnya ditafsirkan kembali ke bunyi soal — tidak berhenti pada angka.</p>
-  <ul>
-    <li>Soal tiruan: kerjakan kembali contoh dengan data pada dokumentasi diganti; selesaikan sebelum membuka pembahasan.</li>
-    <li>Soal ubahan: tukar besaran yang ditanyakan pada dokumentasi dan log book sistem, lalu tunjukkan langkah mana yang berubah karenanya.</li>
-    <li>Soal penalaran: periksa pengerjaan teman yang disediakan di subbab ini, temukan baris pertamanya yang keliru, dan perbaiki dengan alasan tertulis.</li>
-  </ul>
+  <p>Latihan: Mengapa pintu ruang mesin chiller dilarang menggunakan kunci slot manual di sisi dalam atau membuka ke arah dalam? Kunci jawaban: Teknisi yang pingsan sebagian atau panik akibat kebocoran gas atau ledakan tekanan dapat terjebak karena gagal memutar kunci atau menarik pintu.</p>
 
   <h4>Batas Cakupan</h4>
-  <p>Ruang lingkup subbab ini ialah pokok judulnya di dalam bukti dan data mengenai dokumentasi dan log book sistem. Ruang subbab sebelumnya ("Penerapan dokumentasi dan log book sistem pada kasus nyata") dan subbab berikutnya ("Teknik pengukuran yang terkait dengan dokumentasi dan log book sistem") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
+  <p>Rambu peringatan akses terbatas dan nama refrigeran wajib dipasang di sisi luar pintu.</p>
 
   <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Penerapan dokumentasi dan log book sistem pada kasus nyata" sebagai bekal masuk; tanpa bekal itu, dokumentasi dan log book sistem kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Teknik pengukuran yang terkait dengan dokumentasi dan log book sistem", yang memakai pokok ini sebagai langkah awal pengerjaannya. Pada peta cabang Konversi Energi dan Termofluida, pokok ini bertumpu pada pakem beban pendinginan dinyatakan dalam ton refrigerasi dan menjadi prasyarat membaca pakem lain dalam bab yang sama.</p>
-
-  </details>
-
-  <details>
-  <summary><h3>E. Teknik pengukuran yang terkait dengan dokumentasi dan log book sistem</h3></summary>
-
-  <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan dokumentasi dan log book sistem secara tepat dalam rangkaian bukti dan data mengenai dokumentasi dan log book sistem. Tujuan ini terukur dari langkah tertulis yang lengkap pada soal setara mengenai dokumentasi — bukan dari jawaban akhir yang ditebak tanpa alasan.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok teknik pengukuran yang terkait dengan dokumentasi dalam bukti dan data mengenai dokumentasi dan log book sistem</li>
-    <li>Pokok log book sistem pada subbab ini</li>
-    <li>Kerangka: R32 berpotensi pemanasan global lebih rendah dari R134a; kerangka kerja terkait: COP = efek refrigerasi dibagi kerja kompresor</li>
-    <li>Fokus bahasan: bagian pembentuknya beserta hubungan antarunsur</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Pengertian pokok yang dikunci di subbab ini ialah dokumentasi dan log book sistem, dibaca persis dalam pakem kelompok Refrigerasi dan Tata Udara: psikrometri membaca kelembapan relatif dan titik embun udara. Unsur istilah yang menyusunnya (dokumentasi; log book sistem) diurai lebih dulu, sebab kekeliruan pada bukti dan data mengenai dokumentasi dan log book sistem umumnya berawal dari istilah yang tertukar. Setiap lambang diperkenalkan bersama nama besaran dan satuannya, lalu dipertahankan maknanya sampai bab berakhir.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Rumus tumpuan subbab ini adalah pakem kelompok berikut: R32 berpotensi pemanasan global lebih rendah dari R134a. Hubungan itu dipakai hanya setelah syarat pada data terpenuhi, bukan dihafal lepas dari konteks dokumentasi dan log book sistem.</p>
-  <ul>
-    <li>Catat besaran yang diketahui dan yang ditanyakan pada dokumentasi dan log book sistem, lengkap dengan satuan dan tandanya.</li>
-    <li>Tentukan kaidah dari pakem di atas yang syaratnya cocok dengan data; bila syaratnya tidak terpenuhi, kembali ke definisi pada label sebelumnya.</li>
-    <li>Ganti nilai ke dalam rumus selangkah demi selangkah — satu baris untuk satu operasi — supaya titik kekeliruan mudah dilacak.</li>
-    <li>Periksa hasil dengan taksiran kasar dan dengan memasukkannya kembali ke hubungan awal; hasil baru diterima bila kedua pemeriksaan itu lolos.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Contoh yang dikerjakan sampai tuntas memakai sebuah soal terstruktur tentang bukti dan data mengenai dokumentasi dan log book sistem yang memuat dokumentasi: diketahui dan ditanyakan ditulis lebih dulu, pakem ekspansi throttling berlangsung isentalpi diterapkan pada dokumentasi dan log book sistem baris demi baris disertai alasan tiap langkah, dan hasil akhirnya ditafsirkan kembali ke bunyi soal — tidak berhenti pada angka.</p>
-  <ul>
-    <li>Soal tiruan: kerjakan kembali contoh dengan data pada dokumentasi diganti; selesaikan sebelum membuka pembahasan.</li>
-    <li>Soal ubahan: tukar besaran yang ditanyakan pada dokumentasi dan log book sistem, lalu tunjukkan langkah mana yang berubah karenanya.</li>
-    <li>Soal penalaran: periksa pengerjaan teman yang disediakan di subbab ini, temukan baris pertamanya yang keliru, dan perbaiki dengan alasan tertulis.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Di sini bukti dan data mengenai dokumentasi dan log book sistem dibatasi pada pokok judul subbab ini saja. Ruang subbab sebelumnya ("Sejarah singkat pemahaman tentang dokumentasi dan log book sistem") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Sejarah singkat pemahaman tentang dokumentasi dan log book sistem" sebagai bekal masuk; tanpa bekal itu, dokumentasi dan log book sistem kehilangan titik berangkatnya. Sebagai subbab penutup bab, pokok ini merangkum bekal bukti dan data mengenai dokumentasi dan log book sistem untuk dipakai pada bab berikutnya, "Charge limits". Pada peta cabang Konversi Energi dan Termofluida, pokok ini bertumpu pada pakem chiller R134a berkinerja COP ±5,87 menurut studi SNI 6390:2020 dan menjadi prasyarat membaca pakem lain dalam bab yang sama.</p>
+  <p>Melengkapi persyaratan ergonomi keselamatan ruang mesin di subbab D.</p>
 
   <h4>Kesalahan umum</h4>
-  <p>Kekeliruan yang paling sering muncul pada dokumentasi dan log book sistem ialah melompat ke hitungan sebelum memeriksa syarat kaidah yang dipakai (R32 berpotensi pemanasan global lebih rendah dari R134a); hasilnya tampak rapi padahal tidak berlaku. Subbab ini menandai titik periksa syarat itu secara eksplisit dan menampilkan satu pengerjaan keliru yang lalu diperbaiki baris demi baris.</p>
+  <p>Memasang pintu geser manual atau pintu yang membuka ke dalam di ruang mesin refrigerasi.</p>
+
+  </details>
+
+  <details>
+  <summary><h3>D. Larangan api terbuka dan pengendalian sumber penyulutan</h3></summary>
+
+  <p><strong>Brief:</strong></p>
+
+  <h4>Tujuan</h4>
+  <p>Menjelaskan larangan pemasangan ketel berapi terbuka atau peralatan pembakaran di dalam ruang mesin yang sama serta pengendalian sumber api untuk refrigeran mudah terbakar (ASHRAE, 2024, Standard 15).</p>
+
+  <h4>Poin bahasan</h4>
+  <ul>
+    <li>Dilarang keras menempatkan peralatan pembakaran berapi terbuka (open flame) atau permukaan sangat panas tanpa perlindungan di ruang mesin.</li>
+    <li>Untuk refrigeran A2L/A3 dan B2L: seluruh instalasi listrik, lampu, dan sakelar dalam zona berbahaya harus mengikuti klasifikasi area tahan ledak/non-sparking yang sesuai.</li>
+    <li>Larangan tegas merokok, mengelas, atau memotong tanpa izin kerja panas (hot work permit) dan pembersihan gas.</li>
+    <li>Jarak aman antara mesin dan panel kontrol listrik utama tetap dijaga.</li>
+    <li>Tombol pemutus daya darurat (E-stop) diletakkan di luar pintu masuk ruang mesin.</li>
+  </ul>
+
+  <h4>Definisi &amp; notasi</h4>
+  <p>Mengisolasi sumber api terbuka dan listrik pemantik menghilangkan salah satu sisi segitiga kebakaran sehingga kebocoran kecil tidak berkembang menjadi ledakan.</p>
+
+  <h4>Rumus &amp; prosedur</h4>
+  <p>Tombol E-stop: wajib di luar pintu ruang mesin agar dapat diaktifkan tanpa masuk ke area bocor.</p>
+  <ol>
+    <li>Audit seluruh peralatan pemanas/pembakaran di dalam ruang mesin.</li>
+    <li>Periksa kesesuaian rating listrik terhadap kelas refrigeran.</li>
+    <li>Pastikan tombol E-stop terpasang di luar pintu masuk.</li>
+  </ol>
+
+  <h4>Contoh &amp; latihan</h4>
+  <p>Latihan: Mengapa sebuah gedung dilarang meletakkan water heater berbahan bakar gas berapi terbuka di sebelah chiller R-32 di dalam ruang mesin yang sama? Kunci jawaban: Karena bila terjadi kebocoran gas R-32 (A2L), api terbuka pada pemanas gas dapat langsung menjadi sumber penyulutan.</p>
+
+  <h4>Batas Cakupan</h4>
+  <p>Persyaratan klasifikasi zona listrik (ATEX/NEC Class I Div 2) menyesuaikan sifat refrigeran dan ventilasi.</p>
+
+  <h4>Keterkaitan</h4>
+  <p>Berkaitan langsung dengan prosedur kerja panas di Bab 15.</p>
+
+  <h4>Kesalahan umum</h4>
+  <p>Memasang tombol pemutus daya darurat hanya di dalam ruang mesin tepat di sebelah kompresor.</p>
+
+  </details>
+
+  <details>
+  <summary><h3>E. Pencahayaan darurat, drainase, dan rambu keselamatan</h3></summary>
+
+  <p><strong>Brief:</strong></p>
+
+  <h4>Tujuan</h4>
+  <p>Menyusun kelengkapan pendukung ruang mesin meliputi pencahayaan darurat, lantai ber-bunding/drainase aman, shower/eyewash darurat, dan rambu identifikasi refrigeran (ISO, 2014, ISO 5149-3).</p>
+
+  <h4>Poin bahasan</h4>
+  <ul>
+    <li>Pencahayaan kerja dan lampu darurat bertenaga baterai wajib menyala saat listrik utama padam.</li>
+    <li>Drainase lantai dilengkapi penangkap oli/tanggul (bunding) agar tumpahan oli dan air pencucian tidak mencemari saluran air umum.</li>
+    <li>Untuk sistem amonia atau refrigeran berisiko toksik/iritan tinggi: wajib tersedia pancuran air dan pencuci mata darurat (eyewash/safety shower) di dekat pintu.</li>
+    <li>Rambu jelas di luar dan dalam pintu: jenis refrigeran, jumlah muatan, nomor telepon darurat, dan kewajiban APD.</li>
+    <li>Tata letak koridor servis bersih dari barang simpanan.</li>
+  </ul>
+
+  <h4>Definisi &amp; notasi</h4>
+  <p>Kelengkapan sederhana seperti eyewash dan lampu darurat adalah penentu keselamatan nyata saat detik-detik kritis evakuasi atau pertolongan pertama.</p>
+
+  <h4>Rumus &amp; prosedur</h4>
+  <p>Checklist pendukung: [Lampu darurat | Drainase/Bund | Eyewash (bila perlu) | Rambu | Jalur bebas].</p>
+  <ol>
+    <li>Verifikasi fungsi lampu darurat secara berkala.</li>
+    <li>Sediakan eyewash sesuai risiko SDS refrigeran.</li>
+    <li>Pasang papan informasi darurat di pintu luar.</li>
+  </ol>
+
+  <h4>Contoh &amp; latihan</h4>
+  <p>Latihan: Mengapa eyewash dan safety shower wajib diletakkan dekat pintu keluar ruang mesin amonia (R-717), bukan di sudut terdalam ruangan? Kunci jawaban: Agar pekerja yang matanya terkena semprotan amonia dapat segera mencapai air pembilas sambil menuju jalan keluar tanpa harus berjalan melewati area bocor.</p>
+
+  <h4>Batas Cakupan</h4>
+  <p>Pastikan jalur ke eyewash bebas dari halangan pipa atau kardus.</p>
+
+  <h4>Keterkaitan</h4>
+  <p>Menyiapkan ruang mesin sebelum pembahasan ventilasi Bab 6.</p>
+
+  <h4>Kesalahan umum</h4>
+  <p>Menggunakan ruang mesin pendingin sebagai gudang penyimpanan kardus, cat, atau cairan mudah terbakar.</p>
 
   </details>
 
 </details>
 
 <details>
-<summary><h2>Bab 6: Charge limits</h2></summary>
+<summary><h2>Bab 6: Ventilasi Mekanis dan Sistem Pembuangan Darurat Ruang Mesin</h2></summary>
 
-<p><em>Konteks bab:</em> Bab ini merupakan satu rangkaian bahasan dalam buku "Standar dan Keselamatan Tata Udara: ASHRAE 15, ISO 5149" (Bidang Teknik Mesin, cabang Konversi Energi dan Termofluida, kelompok Refrigerasi dan Tata Udara). Isi bab bergerak melalui pengertian charge limits dan kedudukannya dalam bab ini; Besaran penentu dan hubungan dasar charge limits; Batas keabsahan dan kegagalan model charge limits; Salah tafsir yang lazim mengenai charge limits. Uraian lengkapnya mengikuti Batas Cakupan buku yang tertulis pada awal berkas, dengan charge limits sebagai benang merah bahasannya.</p>
+<p><strong>Catatan:</strong> Bab ini menjelaskan tujuan, laju aliran udara minimum, lokasi intake/exhaust, dan keandalan kelistrikan sistem ventilasi mekanis pada ruang mesin refrigerasi.</p>
 
   <details>
-  <summary><h3>A. Pengertian charge limits dan kedudukannya dalam bab ini</h3></summary>
+  <summary><h3>A. Fungsi ventilasi normal vs ventilasi darurat</h3></summary>
 
   <p><strong>Brief:</strong></p>
 
   <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan charge limits secara tepat dalam rangkaian charge limits. Pembaca dinyatakan tuntas bila sanggup memeriksa kewajaran hasil charge limits dan menunjukkan letak kekeliruan pada pengerjaan yang sengaja dibuat menyimpang.</p>
+  <p>Membedakan dua rezim ventilasi ruang mesin: ventilasi harian untuk menjaga suhu kerja serta ventilasi pembuangan darurat berkapasitas besar saat kebocoran terdeteksi (ASHRAE, 2024, Standard 15).</p>
 
   <h4>Poin bahasan</h4>
   <ul>
-    <li>Pokok pengertian charge limits dalam charge limits</li>
-    <li>Pokok kedudukannya dalam bab ini pada subbab ini</li>
-    <li>Kerangka: COP = efek refrigerasi dibagi kerja kompresor; kerangka kerja terkait: R32 berpotensi pemanasan global lebih rendah dari R134a</li>
-    <li>Fokus bahasan: butir yang diteruskan dari pokok ini ke subbab berikutnya</li>
+    <li>Ventilasi normal: membuang panas radiasi kompresor dan motor agar suhu ruang kerja tetap nyaman bagi peralatan listrik dan teknisi.</li>
+    <li>Ventilasi darurat: beroperasi otomatis pada kapasitas penuh segera setelah detektor refrigeran memicu alarm atau sakelar manual di luar pintu ditekan.</li>
+    <li>Tekanan negatif ringan dipertahankan di dalam ruang mesin agar gas bocor tersedot keluar dan tidak mendorong ke koridor gedung.</li>
+    <li>Bila sistem hanya memakai satu kipas besar dua kecepatan, kecepatan rendah dipakai operasi normal dan kecepatan tinggi untuk darurat.</li>
+    <li>Dapat juga memakai dua kipas terpisah agar memiliki cadangan (redundancy).</li>
   </ul>
 
   <h4>Definisi &amp; notasi</h4>
-  <p>Subbab ini membuka dengan menegaskan arti charge limits sebagaimana dirumuskan pakem kelompok Refrigerasi dan Tata Udara: beban pendinginan dinyatakan dalam ton refrigerasi. Unsur istilah yang menyusunnya (charge limits) diurai lebih dulu, sebab kekeliruan pada charge limits umumnya berawal dari istilah yang tertukar. Setiap lambang diperkenalkan bersama nama besaran dan satuannya, lalu dipertahankan maknanya sampai bab berakhir.</p>
+  <p>Ventilasi darurat bertindak sebagai paru-paru pengaman gedung yang mengencerkan dan membuang gas berbahaya ke tempat aman di luar ruangan.</p>
 
   <h4>Rumus &amp; prosedur</h4>
-  <p>Kaidah hitung yang mengatur charge limits diringkas oleh pakem kelompok berikut: chiller R134a berkinerja COP ±5,87 menurut studi SNI 6390:2020. Subbab ini menurunkan kaidah itu dari definisi, lalu memakainya dalam prosedur baku berikut.</p>
-  <ul>
-    <li>Berangkat dari definisi charge limits pada label sebelumnya, tuliskan hubungan yang menghubungkan besaran diketahui dengan yang ditanyakan.</li>
-    <li>Susun data ke bentuk yang diminta kaidah (samakan satuan, rapikan tanda, kelompokkan suku sejenis bila ada).</li>
-    <li>Jalankan prosedur baris demi baris; di setiap pergantian baris, sebutkan kaidah yang dipakai agar pengerjaan dapat diaudit.</li>
-    <li>Nilai hasil dengan dua cara: taksiran kewajaran dan pengerjaan balik dari jawaban menuju data awal.</li>
-  </ul>
+  <p>Operasi: Normal (panas motor) -> Detektor aktif -> Darurat (kapasitas penuh, tekanan negatif).</p>
+  <ol>
+    <li>Pisahkan kebutuhan aliran normal vs aliran darurat.</li>
+    <li>Pastikan saluran exhaust berdiri sendiri sampai ke udara luar.</li>
+    <li>Pasang kontrol otomatis detektor dan sakelar manual eksternal.</li>
+  </ol>
 
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh terpandu pada subbab ini menuntaskan satu kasus charge limits dari awal sampai akhir: rumusan soal, penerapan pakem psikrometri membaca kelembapan relatif dan titik embun udara pada charge limits, sampai penafsiran hasil — setiap baris hitungan diberi keterangan kaidah yang sedang dipakai.</p>
-  <ul>
-    <li>Kerjakan soal dengan pola contoh tetapi data charge limits yang baru; kunci hanya memuat hasil akhir, jadi langkah harus ditulis lengkap.</li>
-    <li>Buat satu soal setara tentang charge limits dari konteks bab ini, tukarkan dengan pembaca lain, dan nilai pengerjaannya memakai daftar periksa subbab ini.</li>
-    <li>Tutup subbab dengan satu soal campuran yang memadukan subbab ini dengan subbab sebelumnya dalam bab yang sama.</li>
-  </ul>
+  <p>Latihan: Mengapa ventilasi darurat harus mampu dikendalikan secara otomatis oleh detektor gas sekaligus secara manual lewat sakelar di luar pintu? Kunci jawaban: Otomatis menjamin respon cepat saat tidak ada teknisi; sakelar manual memungkinkan teknisi menyalakan pembuangan sebelum masuk ruang mesin.</p>
 
   <h4>Batas Cakupan</h4>
-  <p>Subbab ini hanya membahas pokok pada judulnya dalam charge limits. Ruang subbab berikutnya ("Besaran penentu dan hubungan dasar charge limits") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
+  <p>Saluran ventilasi darurat wajib terpisah dari sistem tata udara gedung utama.</p>
 
   <h4>Keterkaitan</h4>
-  <p>Sebagai subbab pembuka, charge limits meletakkan bekal bagi seluruh rangkaian charge limits. Ke depan, hasilnya diteruskan ke "Besaran penentu dan hubungan dasar charge limits", yang memakai pokok ini sebagai langkah awal pengerjaannya. Kedudukan subbab ini pada cabang Konversi Energi dan Termofluida ditopang oleh pakem kompresi uap: kompresor, kondensor, katup ekspansi, evaporator; dari simpul itulah jalur belajar diteruskan ke pokok lain yang memakai hasil charge limits sebagai bahan mentahnya.</p>
-
-  </details>
-
-  <details>
-  <summary><h3>B. Besaran penentu dan hubungan dasar charge limits</h3></summary>
-
-  <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan charge limits secara tepat dalam rangkaian charge limits. Pembaca dinyatakan tuntas bila sanggup memeriksa kewajaran hasil charge limits dan menunjukkan letak kekeliruan pada pengerjaan yang sengaja dibuat menyimpang.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok besaran penentu dalam charge limits</li>
-    <li>Pokok hubungan dasar charge limits pada subbab ini</li>
-    <li>Kerangka: R32 berpotensi pemanasan global lebih rendah dari R134a; dimensi hitung terkait: psikrometri membaca kelembapan relatif dan titik embun udara</li>
-    <li>Fokus bahasan: butir yang diteruskan dari pokok ini ke subbab berikutnya</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Definisi kerja yang dipakai sejak subbab ini: charge limits dipahami mengikuti pakem kelompok Refrigerasi dan Tata Udara — chiller R134a berkinerja COP ±5,87 menurut studi SNI 6390:2020. Pembaca dikenalkan pada kosakata pokoknya — charge limits — beserta notasi penulisannya sebelum masuk ke pengerjaan. Bila satu lambang muncul dalam dua konteks di charge limits, perbedaannya ditandai secara eksplisit agar tidak terbawa keliru ke subbab berikutnya.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Prosedur pada charge limits bertumpu pada pakem kelompok ini: psikrometri membaca kelembapan relatif dan titik embun udara. Setiap pemakaiannya ditulis sebagai urutan langkah yang dapat diperiksa ulang oleh pembaca lain.</p>
-  <ul>
-    <li>Tulis ulang soal charge limits dengan kalimat sendiri: apa datanya, apa yang dicari.</li>
-    <li>Periksa syarat berlakunya pakem pada data tersebut dan tuliskan alasan pemilihan kaidahnya di tepi pengerjaan.</li>
-    <li>Kerjakan substitusi tahap demi tahap tanpa melompat baris, jaga konsistensi satuan dan tanda pada setiap baris.</li>
-    <li>Tutup dengan uji balik: cocokkan hasil terhadap taksiran awal dan terhadap bunyi pertanyaan semula.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Satu contoh penuh membuka subbab ini: dari situasi charge limits diambil kasus yang memuat charge limits, lalu charge limits dikerjakan mengikuti pakem R32 berpotensi pemanasan global lebih rendah dari R134a sampai diperoleh hasil yang ditafsirkan maknanya dalam situasi tersebut.</p>
-  <ul>
-    <li>Latihan meniru: selesaikan kasus sejajar dengan mengganti data charge limits dari contoh, tanpa mengubah urutan langkahnya.</li>
-    <li>Latihan mengubah: susun ulang kasusnya sehingga charge limits harus dimulai dari besaran yang berbeda, dan jelaskan penyesuaian langkahnya.</li>
-    <li>Latihan menilai: bandingkan dua pengerjaan yang sama-sama sampai ke jawaban; tentukan mana yang alasannya sah dan tulis dasar penilaiannya.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Di sini charge limits dibatasi pada pokok judul subbab ini saja. Ruang subbab sebelumnya ("Pengertian charge limits dan kedudukannya dalam bab ini") dan subbab berikutnya ("Batas keabsahan dan kegagalan model charge limits") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Pengertian charge limits dan kedudukannya dalam bab ini" sebagai bekal masuk; tanpa bekal itu, charge limits kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Batas keabsahan dan kegagalan model charge limits", yang memakai pokok ini sebagai langkah awal pengerjaannya. Dalam susunan cabang Konversi Energi dan Termofluida, subbab ini menempati simpul yang menghubungkan charge limits dengan pakem ekspansi throttling berlangsung isentalpi; menguasainya membuat pakem-pakem tetangga dalam bab ini terbaca sebagai satu kesatuan.</p>
+  <p>Menghubungkan sistem detektor Bab 7 ke motor kipas pembuangan.</p>
 
   <h4>Kesalahan umum</h4>
-  <p>Pada charge limits, kekeliruan khas pembaca adalah tertukar antara charge limits dan pokok tetangga dalam bab yang sama, serta lalai menuliskan satuan atau tanda pada hasil antara. Karena itu subbab ini meletakkan dua pengerjaan berdampingan — yang keliru dan yang benar — dan meminta pembaca menemukan baris pertama yang menyimpang sebelum membaca perbaikannya.</p>
+  <p>Menggabungkan exhaust ruang mesin chiller ke saluran return air gedung perkantoran.</p>
 
   </details>
 
   <details>
-  <summary><h3>C. Batas keabsahan dan kegagalan model charge limits</h3></summary>
+  <summary><h3>B. Menghitung laju ventilasi mekanis darurat (ASHRAE 15 & ISO 5149)</h3></summary>
 
   <p><strong>Brief:</strong></p>
 
   <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan charge limits secara tepat dalam rangkaian charge limits. Keberhasilan subbab ini tampak ketika pembaca mengerjakan ulang pokok charge limits tanpa membuka contoh dan mampu menyebutkan syarat yang membuat pengerjaannya sah.</p>
+  <p>Menghitung debit aliran pembuangan udara darurat ruang mesin menggunakan rumus empiris ASHRAE 15 (Q = 100 * sqrt(G)) dan rumus ISO 5149 (Q = 0,014 * m^(2/3)) (ISO, 2014, ISO 5149-3).</p>
 
   <h4>Poin bahasan</h4>
   <ul>
-    <li>Pokok batas keabsahan dalam charge limits</li>
-    <li>Pokok kegagalan model charge limits pada subbab ini</li>
-    <li>Kerangka: kompresi uap: kompresor, kondensor, katup ekspansi, evaporator; kerangka kerja terkait: COP = efek refrigerasi dibagi kerja kompresor</li>
-    <li>Fokus bahasan: bagian pembentuknya beserta hubungan antarunsur</li>
+    <li>Rumus ASHRAE 15 (satuan IP): Q [cfm] = 100 * sqrt(G [lb]), di mana G adalah massa refrigeran dalam sistem terbesar.</li>
+    <li>Konversi SI setara: Q [m^3/s] = 0,070 * sqrt(G [kg]) (atau 0,014 * m^(2/3) pada ISO 5149-3).</li>
+    <li>Contoh umum ISO 5149-3: minimal 4 ACH pada kondisi normal dan perhitungan Q = 0,014 * m^(2/3) [m^3/s] untuk kondisi darurat (minimal tidak boleh kurang dari 4 ACH).</li>
+    <li>Cek selalu satuan rumus sebelum berhitung (lb dan cfm pada IP vs kg dan m^3/s pada SI).</li>
+    <li>Nilai hasil menjadi spesifikasi wajib kapasitas kipas exhaust (CFM atau CMH).</li>
   </ul>
 
   <h4>Definisi &amp; notasi</h4>
-  <p>Subbab ini membuka dengan menegaskan arti charge limits sebagaimana dirumuskan pakem kelompok Refrigerasi dan Tata Udara: chiller R134a berkinerja COP ±5,87 menurut studi SNI 6390:2020. Unsur istilah yang menyusunnya (charge limits) diurai lebih dulu, sebab kekeliruan pada charge limits umumnya berawal dari istilah yang tertukar. Setiap lambang diperkenalkan bersama nama besaran dan satuannya, lalu dipertahankan maknanya sampai bab berakhir.</p>
+  <p>Rumus empiris akar/pangkat dua-pertiga memastikan ruang mesin dengan muatan ratusan kilogram tetap memperoleh pengenceran udara yang memadai saat kebocoran.</p>
 
   <h4>Rumus &amp; prosedur</h4>
-  <p>Kaidah hitung yang mengatur charge limits diringkas oleh pakem kelompok berikut: ekspansi throttling berlangsung isentalpi. Subbab ini menurunkan kaidah itu dari definisi, lalu memakainya dalam prosedur baku berikut.</p>
-  <ul>
-    <li>Berangkat dari definisi charge limits pada label sebelumnya, tuliskan hubungan yang menghubungkan besaran diketahui dengan yang ditanyakan.</li>
-    <li>Susun data ke bentuk yang diminta kaidah (samakan satuan, rapikan tanda, kelompokkan suku sejenis bila ada).</li>
-    <li>Jalankan prosedur baris demi baris; di setiap pergantian baris, sebutkan kaidah yang dipakai agar pengerjaan dapat diaudit.</li>
-    <li>Nilai hasil dengan dua cara: taksiran kewajaran dan pengerjaan balik dari jawaban menuju data awal.</li>
-  </ul>
+  <p>ISO 5149-3: Q_darurat = 0,014 * m^(2/3) [m^3/s] ; ASHRAE 15 (IP): Q = 100 * sqrt(G) [cfm].</p>
+  <ol>
+    <li>Tentukan massa muatan G atau m dari satu sirkuit terbesar.</li>
+    <li>Pilih rumus sesuai standar acuan dan jaga konsistensi satuan.</li>
+    <li>Konversikan hasil akhir ke satuan kapasitas kipas (m^3/h atau CFM).</li>
+  </ol>
 
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh terpandu pada subbab ini menuntaskan satu kasus charge limits dari awal sampai akhir: rumusan soal, penerapan pakem R32 berpotensi pemanasan global lebih rendah dari R134a pada charge limits, sampai penafsiran hasil — setiap baris hitungan diberi keterangan kaidah yang sedang dipakai.</p>
-  <ul>
-    <li>Kerjakan soal dengan pola contoh tetapi data charge limits yang baru; kunci hanya memuat hasil akhir, jadi langkah harus ditulis lengkap.</li>
-    <li>Buat satu soal setara tentang charge limits dari konteks bab ini, tukarkan dengan pembaca lain, dan nilai pengerjaannya memakai daftar periksa subbab ini.</li>
-    <li>Tutup subbab dengan satu soal campuran yang memadukan subbab ini dengan subbab sebelumnya dalam bab yang sama.</li>
-  </ul>
+  <p>Latihan: Ruang mesin memiliki sistem terbesar bermuatan m = 125 kg. Hitung debit ventilasi darurat Q menurut rumus ISO 5149-3. Kunci jawaban: 125^(2/3) = 25; Q = 0,014 * 25 = 0,35 m^3/s (setara 1260 m^3/h).</p>
 
   <h4>Batas Cakupan</h4>
-  <p>Subbab ini hanya membahas pokok pada judulnya dalam charge limits. Ruang subbab sebelumnya ("Besaran penentu dan hubungan dasar charge limits") dan subbab berikutnya ("Salah tafsir yang lazim mengenai charge limits") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
+  <p>Gunakan nilai lebih besar bila perhitungan ruang atau regulasi lokal mensyaratkan laju lebih tinggi.</p>
 
   <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Besaran penentu dan hubungan dasar charge limits" sebagai bekal masuk; tanpa bekal itu, charge limits kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Salah tafsir yang lazim mengenai charge limits", yang memakai pokok ini sebagai langkah awal pengerjaannya. Kedudukan subbab ini pada cabang Konversi Energi dan Termofluida ditopang oleh pakem kompresi uap: kompresor, kondensor, katup ekspansi, evaporator; dari simpul itulah jalur belajar diteruskan ke pokok lain yang memakai hasil charge limits sebagai bahan mentahnya.</p>
-
-  </details>
-
-  <details>
-  <summary><h3>D. Salah tafsir yang lazim mengenai charge limits</h3></summary>
-
-  <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan charge limits secara tepat dalam rangkaian charge limits. Tujuan ini terukur dari langkah tertulis yang lengkap pada soal setara mengenai charge limits — bukan dari jawaban akhir yang ditebak tanpa alasan.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok salah tafsir yang lazim mengenai charge limits dalam charge limits</li>
-    <li>Kerangka: chiller R134a berkinerja COP ±5,87 menurut studi SNI 6390:2020; kerangka kerja terkait: kompresi uap: kompresor, kondensor, katup ekspansi, evaporator</li>
-    <li>Fokus bahasan: kesalahan tafsir yang paling sering muncul pada pokok ini</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Pengertian pokok yang dikunci di subbab ini ialah charge limits, dibaca persis dalam pakem kelompok Refrigerasi dan Tata Udara: psikrometri membaca kelembapan relatif dan titik embun udara. Pembaca dikenalkan pada kosakata pokoknya — charge limits — beserta notasi penulisannya sebelum masuk ke pengerjaan. Bila satu lambang muncul dalam dua konteks di charge limits, perbedaannya ditandai secara eksplisit agar tidak terbawa keliru ke subbab berikutnya.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Rumus tumpuan subbab ini adalah pakem kelompok berikut: kompresi uap: kompresor, kondensor, katup ekspansi, evaporator. Hubungan itu dipakai hanya setelah syarat pada data terpenuhi, bukan dihafal lepas dari konteks charge limits.</p>
-  <ul>
-    <li>Catat besaran yang diketahui dan yang ditanyakan pada charge limits, lengkap dengan satuan dan tandanya.</li>
-    <li>Tentukan kaidah dari pakem di atas yang syaratnya cocok dengan data; bila syaratnya tidak terpenuhi, kembali ke definisi pada label sebelumnya.</li>
-    <li>Ganti nilai ke dalam rumus selangkah demi selangkah — satu baris untuk satu operasi — supaya titik kekeliruan mudah dilacak.</li>
-    <li>Periksa hasil dengan taksiran kasar dan dengan memasukkannya kembali ke hubungan awal; hasil baru diterima bila kedua pemeriksaan itu lolos.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Contoh yang dikerjakan sampai tuntas memakai sebuah soal terstruktur tentang charge limits yang memuat charge limits: diketahui dan ditanyakan ditulis lebih dulu, pakem COP = efek refrigerasi dibagi kerja kompresor diterapkan pada charge limits baris demi baris disertai alasan tiap langkah, dan hasil akhirnya ditafsirkan kembali ke bunyi soal — tidak berhenti pada angka.</p>
-  <ul>
-    <li>Soal tiruan: kerjakan kembali contoh dengan data pada charge limits diganti; selesaikan sebelum membuka pembahasan.</li>
-    <li>Soal ubahan: tukar besaran yang ditanyakan pada charge limits, lalu tunjukkan langkah mana yang berubah karenanya.</li>
-    <li>Soal penalaran: periksa pengerjaan teman yang disediakan di subbab ini, temukan baris pertamanya yang keliru, dan perbaiki dengan alasan tertulis.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Ruang lingkup subbab ini ialah pokok judulnya di dalam charge limits. Ruang subbab sebelumnya ("Batas keabsahan dan kegagalan model charge limits") dan subbab berikutnya ("Pertanyaan terbuka terkait charge limits") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Batas keabsahan dan kegagalan model charge limits" sebagai bekal masuk; tanpa bekal itu, charge limits kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Pertanyaan terbuka terkait charge limits", yang memakai pokok ini sebagai langkah awal pengerjaannya. Pada peta cabang Konversi Energi dan Termofluida, pokok ini bertumpu pada pakem ekspansi throttling berlangsung isentalpi dan menjadi prasyarat membaca pakem lain dalam bab yang sama.</p>
+  <p>Dipakai langsung pada pemilihan kipas dan ukuran saluran duct di subbab C dan D.</p>
 
   <h4>Kesalahan umum</h4>
-  <p>Kekeliruan yang paling sering muncul pada charge limits ialah melompat ke hitungan sebelum memeriksa syarat kaidah yang dipakai (kompresi uap: kompresor, kondensor, katup ekspansi, evaporator); hasilnya tampak rapi padahal tidak berlaku. Subbab ini menandai titik periksa syarat itu secara eksplisit dan menampilkan satu pengerjaan keliru yang lalu diperbaiki baris demi baris.</p>
+  <p>Memasukkan satuan kilogram langsung ke dalam rumus ASHRAE 15 IP yang membutuhkan satuan pound (lb).</p>
 
   </details>
 
   <details>
-  <summary><h3>E. Pertanyaan terbuka terkait charge limits</h3></summary>
+  <summary><h3>C. Posisi titik hisap exhaust dan udara pengganti (make-up air)</h3></summary>
 
   <p><strong>Brief:</strong></p>
 
   <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan charge limits secara tepat dalam rangkaian charge limits. Keberhasilan subbab ini tampak ketika pembaca mengerjakan ulang pokok charge limits tanpa membuka contoh dan mampu menyebutkan syarat yang membuat pengerjaannya sah.</p>
+  <p>Menentukan lokasi bukaan hisap pembuangan (rendah dekat lantai untuk gas berat, tinggi dekat plafon untuk amonia) dan posisi udara segar masuk agar tidak terjadi hubungan pendek aliran (ISO, 2014, ISO 5149-3).</p>
 
   <h4>Poin bahasan</h4>
   <ul>
-    <li>Pokok pertanyaan terbuka terkait charge limits dalam charge limits</li>
-    <li>Kerangka: psikrometri membaca kelembapan relatif dan titik embun udara; dimensi hitung terkait: chiller R134a berkinerja COP ±5,87 menurut studi SNI 6390:2020</li>
-    <li>Fokus bahasan: pengertian dan kedudukan pokok ini dalam babnya</li>
+    <li>Untuk refrigeran lebih berat dari udara (R-134a, R-410A, R-32, R-290, CO2): corong hisap diletakkan rendah (sekitar 0,15 hingga 0,3 m dari lantai).</li>
+    <li>Untuk amonia (R-717, lebih ringan dari udara): corong hisap diletakkan tinggi dekat langit-langit.</li>
+    <li>Udara pengganti (make-up air) harus masuk dari sisi berlawanan untuk menyapu seluruh ruang mesin.</li>
+    <li>Hindari titik buta (dead zones) di belakang chiller atau sudut ruang.</li>
+    <li>Penempatan yang salah menyebabkan kipas hanya menyedot udara segar langsung dari kisi masuk (short-circuiting).</li>
   </ul>
 
   <h4>Definisi &amp; notasi</h4>
-  <p>Definisi kerja yang dipakai sejak subbab ini: charge limits dipahami mengikuti pakem kelompok Refrigerasi dan Tata Udara — chiller R134a berkinerja COP ±5,87 menurut studi SNI 6390:2020. Pembaca dikenalkan pada kosakata pokoknya — charge limits — beserta notasi penulisannya sebelum masuk ke pengerjaan. Bila satu lambang muncul dalam dua konteks di charge limits, perbedaannya ditandai secara eksplisit agar tidak terbawa keliru ke subbab berikutnya.</p>
+  <p>Kapasitas kipas sebesar apa pun akan sia-sia jika gas berat mengendap di lantai sementara corong hisap dipasang di plafon.</p>
 
   <h4>Rumus &amp; prosedur</h4>
-  <p>Prosedur pada charge limits bertumpu pada pakem kelompok ini: ekspansi throttling berlangsung isentalpi. Setiap pemakaiannya ditulis sebagai urutan langkah yang dapat diperiksa ulang oleh pembaca lain.</p>
-  <ul>
-    <li>Tulis ulang soal charge limits dengan kalimat sendiri: apa datanya, apa yang dicari.</li>
-    <li>Periksa syarat berlakunya pakem pada data tersebut dan tuliskan alasan pemilihan kaidahnya di tepi pengerjaan.</li>
-    <li>Kerjakan substitusi tahap demi tahap tanpa melompat baris, jaga konsistensi satuan dan tanda pada setiap baris.</li>
-    <li>Tutup dengan uji balik: cocokkan hasil terhadap taksiran awal dan terhadap bunyi pertanyaan semula.</li>
-  </ul>
+  <p>Sapu aliran: Intake (sisi seberang atas) -> Melintasi mesin -> Exhaust (rendah untuk gas berat).</p>
+  <ol>
+    <li>Periksa massa jenis relatif uap refrigeran terhadap udara.</li>
+    <li>Tempatkan exhaust rendah (gas berat) atau tinggi (amonia).</li>
+    <li>Posisikan intake make-up air di sisi berseberangan untuk menyapu ruang.</li>
+  </ol>
 
   <h4>Contoh &amp; latihan</h4>
-  <p>Satu contoh penuh membuka subbab ini: dari situasi charge limits diambil kasus yang memuat charge limits, lalu charge limits dikerjakan mengikuti pakem R32 berpotensi pemanasan global lebih rendah dari R134a sampai diperoleh hasil yang ditafsirkan maknanya dalam situasi tersebut.</p>
-  <ul>
-    <li>Latihan meniru: selesaikan kasus sejajar dengan mengganti data charge limits dari contoh, tanpa mengubah urutan langkahnya.</li>
-    <li>Latihan mengubah: susun ulang kasusnya sehingga charge limits harus dimulai dari besaran yang berbeda, dan jelaskan penyesuaian langkahnya.</li>
-    <li>Latihan menilai: bandingkan dua pengerjaan yang sama-sama sampai ke jawaban; tentukan mana yang alasannya sah dan tulis dasar penilaiannya.</li>
-  </ul>
+  <p>Latihan: Sebuah ruang chiller R-134a memiliki kipas exhaust dipasang di dinding tepat di atas kisi udara masuk. Apa masalah utama tata letak ini? Kunci jawaban: Terjadi hubungan pendek udara (short-circuiting); udara segar langsung terhisap keluar sementara gas R-134a berat tetap terjebak di lantai ruang mesin.</p>
 
   <h4>Batas Cakupan</h4>
-  <p>Di sini charge limits dibatasi pada pokok judul subbab ini saja. Ruang subbab sebelumnya ("Salah tafsir yang lazim mengenai charge limits") dan subbab berikutnya ("Teknik pengukuran yang terkait dengan charge limits") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
+  <p>Pastikan kisi make-up air tidak terblokir oleh dinding baru atau barang gudang.</p>
 
   <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Salah tafsir yang lazim mengenai charge limits" sebagai bekal masuk; tanpa bekal itu, charge limits kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Teknik pengukuran yang terkait dengan charge limits", yang memakai pokok ini sebagai langkah awal pengerjaannya. Dalam susunan cabang Konversi Energi dan Termofluida, subbab ini menempati simpul yang menghubungkan charge limits dengan pakem beban pendinginan dinyatakan dalam ton refrigerasi; menguasainya membuat pakem-pakem tetangga dalam bab ini terbaca sebagai satu kesatuan.</p>
-
-  </details>
-
-  <details>
-  <summary><h3>F. Teknik pengukuran yang terkait dengan charge limits</h3></summary>
-
-  <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan charge limits secara tepat dalam rangkaian charge limits. Pada akhir subbab, pembaca sanggup membedakan charge limits dari pokok tetangga dalam bab yang sama dan memilih pendekatan yang tepat untuk masing-masing di dalam charge limits.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok teknik pengukuran yang terkait dengan charge limits dalam charge limits</li>
-    <li>Kerangka: psikrometri membaca kelembapan relatif dan titik embun udara; dimensi hitung terkait: ekspansi throttling berlangsung isentalpi</li>
-    <li>Fokus bahasan: batas penggunaannya di luar konteks bab ini</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Definisi kerja yang dipakai sejak subbab ini: charge limits dipahami mengikuti pakem kelompok Refrigerasi dan Tata Udara — psikrometri membaca kelembapan relatif dan titik embun udara. Istilah penyusunnya — charge limits — didefinisikan satu per satu sebelum dipakai, dan istilah yang mirip tetapi berlainan makna ditegaskan batasnya terhadap pokok tetangga di dalam charge limits. Notasi serta singkatan ditulis lengkap saat pertama kali muncul (nama besaran, simbol, dan satuannya bila ada), kemudian dipakai secara konsisten sampai akhir bab; lambang yang sama tidak dibiarkan bergeser arti antar subbab.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Prosedur pada charge limits bertumpu pada pakem kelompok ini: chiller R134a berkinerja COP ±5,87 menurut studi SNI 6390:2020. Setiap pemakaiannya ditulis sebagai urutan langkah yang dapat diperiksa ulang oleh pembaca lain.</p>
-  <ul>
-    <li>Tulis ulang soal charge limits dengan kalimat sendiri: apa datanya, apa yang dicari.</li>
-    <li>Periksa syarat berlakunya pakem pada data tersebut dan tuliskan alasan pemilihan kaidahnya di tepi pengerjaan.</li>
-    <li>Kerjakan substitusi tahap demi tahap tanpa melompat baris, jaga konsistensi satuan dan tanda pada setiap baris.</li>
-    <li>Tutup dengan uji balik: cocokkan hasil terhadap taksiran awal dan terhadap bunyi pertanyaan semula.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Satu contoh penuh membuka subbab ini: dari situasi charge limits diambil kasus yang memuat charge limits, lalu charge limits dikerjakan mengikuti pakem beban pendinginan dinyatakan dalam ton refrigerasi sampai diperoleh hasil yang ditafsirkan maknanya dalam situasi tersebut.</p>
-  <ul>
-    <li>Latihan meniru: selesaikan kasus sejajar dengan mengganti data charge limits dari contoh, tanpa mengubah urutan langkahnya.</li>
-    <li>Latihan mengubah: susun ulang kasusnya sehingga charge limits harus dimulai dari besaran yang berbeda, dan jelaskan penyesuaian langkahnya.</li>
-    <li>Latihan menilai: bandingkan dua pengerjaan yang sama-sama sampai ke jawaban; tentukan mana yang alasannya sah dan tulis dasar penilaiannya.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Ruang lingkup subbab ini ialah pokok judulnya di dalam charge limits. Ruang subbab sebelumnya ("Pertanyaan terbuka terkait charge limits") dan subbab berikutnya ("Sintesis sementara mengenai charge limits") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Pertanyaan terbuka terkait charge limits" sebagai bekal masuk; tanpa bekal itu, charge limits kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Sintesis sementara mengenai charge limits", yang memakai pokok ini sebagai langkah awal pengerjaannya. Dalam susunan cabang Konversi Energi dan Termofluida, subbab ini menempati simpul yang menghubungkan charge limits dengan pakem kompresi uap: kompresor, kondensor, katup ekspansi, evaporator; menguasainya membuat pakem-pakem tetangga dalam bab ini terbaca sebagai satu kesatuan.</p>
+  <p>Berkaitan langsung dengan massa jenis relatif uap di Bab 3.</p>
 
   <h4>Kesalahan umum</h4>
-  <p>Pada charge limits, kekeliruan khas pembaca adalah tertukar antara charge limits dan pokok tetangga dalam bab yang sama, serta lalai menuliskan satuan atau tanda pada hasil antara. Karena itu subbab ini meletakkan dua pengerjaan berdampingan — yang keliru dan yang benar — dan meminta pembaca menemukan baris pertama yang menyimpang sebelum membaca perbaikannya.</p>
+  <p>Menutup rapat pintu ruang mesin tanpa menyediakan bukaan udara pengganti (make-up air) sehingga kipas gagal membuang udara.</p>
 
   </details>
 
   <details>
-  <summary><h3>G. Sintesis sementara mengenai charge limits</h3></summary>
+  <summary><h3>D. Lokasi pembuangan akhir di luar bangunan</h3></summary>
 
   <p><strong>Brief:</strong></p>
 
   <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan charge limits secara tepat dalam rangkaian charge limits. Keberhasilan subbab ini tampak ketika pembaca mengerjakan ulang pokok charge limits tanpa membuka contoh dan mampu menyebutkan syarat yang membuat pengerjaannya sah.</p>
+  <p>Menetapkan jarak aman ujung cerobong pembuangan ventilasi darurat terhadap bukaan jendela, pintu gedung, intake udara segar HVAC, dan jalur pejalan kaki (ASHRAE, 2024, Standard 15).</p>
 
   <h4>Poin bahasan</h4>
   <ul>
-    <li>Pokok sintesis sementara mengenai charge limits dalam charge limits</li>
-    <li>Kerangka: kompresi uap: kompresor, kondensor, katup ekspansi, evaporator; dimensi hitung terkait: ekspansi throttling berlangsung isentalpi</li>
-    <li>Fokus bahasan: besaran penentu hasil pada pokok ini</li>
+    <li>Ujung pelepasan udara keluar harus diarahkan menjauh dari jendela, pintu masuk publik, dan kisi udara segar sistem tata udara gedung.</li>
+    <li>Hindari pelepasan di dekat ruang cekung atau halaman tertutup tempat gas berat bisa terkumpul kembali.</li>
+    <li>Jarak aman minimum mengikuti ASHRAE 15 / kode lokal (umumnya minimal 6 m atau di atas atap sesuai risiko).</li>
+    <li>Untuk amonia atau refrigeran mudah terbakar, jauhkan pula dari sumber penyulutan eksternal dan kabel tegangan tinggi.</li>
+    <li>Pasang jaring anti-serangga/burung yang tidak menghambat laju aliran.</li>
   </ul>
 
   <h4>Definisi &amp; notasi</h4>
-  <p>Subbab ini membuka dengan menegaskan arti charge limits sebagaimana dirumuskan pakem kelompok Refrigerasi dan Tata Udara: COP = efek refrigerasi dibagi kerja kompresor. Pembaca dikenalkan pada kosakata pokoknya — charge limits — beserta notasi penulisannya sebelum masuk ke pengerjaan. Bila satu lambang muncul dalam dua konteks di charge limits, perbedaannya ditandai secara eksplisit agar tidak terbawa keliru ke subbab berikutnya.</p>
+  <p>Membuang gas bocor keluar dari ruang mesin tanpa memikirkan lokasi ujung cerobong hanya memindahkan bahaya dari teknisi ke pejalan kaki di luar gedung.</p>
 
   <h4>Rumus &amp; prosedur</h4>
-  <p>Kaidah hitung yang mengatur charge limits diringkas oleh pakem kelompok berikut: psikrometri membaca kelembapan relatif dan titik embun udara. Subbab ini menurunkan kaidah itu dari definisi, lalu memakainya dalam prosedur baku berikut.</p>
-  <ul>
-    <li>Berangkat dari definisi charge limits pada label sebelumnya, tuliskan hubungan yang menghubungkan besaran diketahui dengan yang ditanyakan.</li>
-    <li>Susun data ke bentuk yang diminta kaidah (samakan satuan, rapikan tanda, kelompokkan suku sejenis bila ada).</li>
-    <li>Jalankan prosedur baris demi baris; di setiap pergantian baris, sebutkan kaidah yang dipakai agar pengerjaan dapat diaudit.</li>
-    <li>Nilai hasil dengan dua cara: taksiran kewajaran dan pengerjaan balik dari jawaban menuju data awal.</li>
-  </ul>
+  <p>Pembuangan aman: Jauh dari intake udara segar, pintu/jendela, sumber api, dan cekungan tanah.</p>
+  <ol>
+    <li>Pindai jarak semua jendela, pintu, dan intake AHU di sekitar titik buang.</li>
+    <li>Pastikan gas dapat terencer bebas ke atmosfer terbuka.</li>
+    <li>Sediakan pelindung hujan tanpa menutup laju keluar.</li>
+  </ol>
 
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh terpandu pada subbab ini menuntaskan satu kasus charge limits dari awal sampai akhir: rumusan soal, penerapan pakem R32 berpotensi pemanasan global lebih rendah dari R134a pada charge limits, sampai penafsiran hasil — setiap baris hitungan diberi keterangan kaidah yang sedang dipakai.</p>
-  <ul>
-    <li>Kerjakan soal dengan pola contoh tetapi data charge limits yang baru; kunci hanya memuat hasil akhir, jadi langkah harus ditulis lengkap.</li>
-    <li>Buat satu soal setara tentang charge limits dari konteks bab ini, tukarkan dengan pembaca lain, dan nilai pengerjaannya memakai daftar periksa subbab ini.</li>
-    <li>Tutup subbab dengan satu soal campuran yang memadukan subbab ini dengan subbab sebelumnya dalam bab yang sama.</li>
-  </ul>
+  <p>Latihan: Mengapa ujung pipa pembuangan darurat ruang mesin chiller tidak boleh diletakkan 1 meter di sebelah kisi udara masuk AHU lobi hotel? Kunci jawaban: Karena gas refrigeran yang dibuang dapat langsung terhisap kembali ke dalam AHU dan tersebar ke seluruh lobi hotel.</p>
 
   <h4>Batas Cakupan</h4>
-  <p>Di sini charge limits dibatasi pada pokok judul subbab ini saja. Ruang subbab sebelumnya ("Teknik pengukuran yang terkait dengan charge limits") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
+  <p>Periksa arah angin dominan bila ruang mesin membuang refrigeran berbau tajam atau toksik.</p>
 
   <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Teknik pengukuran yang terkait dengan charge limits" sebagai bekal masuk; tanpa bekal itu, charge limits kehilangan titik berangkatnya. Sebagai subbab penutup bab, pokok ini merangkum bekal charge limits untuk dipakai pada bab berikutnya, "Perbandingan pendekatan dalam memahami SNI terkait [PERLU VERIFIKASI]". Kedudukan subbab ini pada cabang Konversi Energi dan Termofluida ditopang oleh pakem ekspansi throttling berlangsung isentalpi; dari simpul itulah jalur belajar diteruskan ke pokok lain yang memakai hasil charge limits sebagai bahan mentahnya.</p>
+  <p>Selaras dengan lokasi pembuangan katup pelepas tekanan (PRV) pada Bab 8.</p>
+
+  <h4>Kesalahan umum</h4>
+  <p>Mengarahkan cerobong pembuangan langsung ke koridor parkir basement yang tertutup.</p>
+
+  </details>
+
+  <details>
+  <summary><h3>E. Keandalan daya listrik dan kipas tahan ledak</h3></summary>
+
+  <p><strong>Brief:</strong></p>
+
+  <h4>Tujuan</h4>
+  <p>Menentukan persyaratan catu daya listrik terpisah/darurat serta motor kipas anti-percik (non-sparking / explosion-proof) untuk ruang mesin dengan refrigeran mudah terbakar (ISO, 2014, ISO 5149-3).</p>
+
+  <h4>Poin bahasan</h4>
+  <ul>
+    <li>Kipas ventilasi darurat sebaiknya terhubung ke jalur listrik darurat (genset/UPS) atau tidak terputus oleh tombol E-stop mesin chiller.</li>
+    <li>Untuk refrigeran mudah terbakar (A2L/A3/B2L): motor kipas berada di luar aliran udara atau menggunakan konstruksi anti-percik/tahan ledak.</li>
+    <li>Pasang sensor aliran udara (differential pressure switch / sail switch) untuk memastikan kipas benar-benar berputar saat diperintahkan aktif.</li>
+    <li>Bila kipas gagal berputar, alarm gangguan harus berbunyi di ruang kontrol utama.</li>
+    <li>Uji operasi otomatis ventilasi dilakukan terjadwal minimal setahun sekali.</li>
+  </ul>
+
+  <h4>Definisi &amp; notasi</h4>
+  <p>Kipas exhaust darurat tidak boleh mati hanya karena operator menekan tombol E-stop untuk mematikan chiller yang sedang bocor.</p>
+
+  <h4>Rumus &amp; prosedur</h4>
+  <p>Kelistrikan aman: Catu daya independen + Motor anti-percik (A2L/A3) + Sakelar verifikasi aliran.</p>
+  <ol>
+    <li>Pisahkan jalur MCB kipas darurat dari E-stop kompresor.</li>
+    <li>Tentukan spesifikasi motor anti-percik sesuai kelas refrigeran.</li>
+    <li>Tambahkan pemantauan status aliran udara ke BMS.</li>
+  </ol>
+
+  <h4>Contoh &amp; latihan</h4>
+  <p>Latihan: Mengapa sirkuit listrik kipas pembuangan darurat tidak boleh diputus oleh tombol darurat (E-stop) yang mematikan kompresor? Kunci jawaban: Justru saat kompresor dimatikan akibat kebocoran, kipas exhaust wajib tetap menyala penuh untuk membersihkan gas bocor dari ruang mesin.</p>
+
+  <h4>Batas Cakupan</h4>
+  <p>Cek kesesuaian kelas motor tahan ledak terhadap zona listrik yang ditetapkan konsultan listrik.</p>
+
+  <h4>Keterkaitan</h4>
+  <p>Melengkapi sistem keselamatan aktif bersama sensor Bab 7.</p>
+
+  <h4>Kesalahan umum</h4>
+  <p>Memasang kipas exhaust biasa di dalam aliran gas untuk ruang mesin propana (R-290).</p>
 
   </details>
 
 </details>
 
 <details>
-<summary><h2>Bab 7: Perbandingan pendekatan dalam memahami SNI terkait [PERLU VERIFIKASI]</h2></summary>
+<summary><h2>Bab 7: Detektor Refrigeran, Sensor Oksigen, dan Sistem Alarm</h2></summary>
 
-<p><em>Konteks bab:</em> Di dalam susunan buku, bab ini termasuk kelompok bahasan buku "Standar dan Keselamatan Tata Udara: ASHRAE 15, ISO 5149" (Bidang Teknik Mesin, cabang Konversi Energi dan Termofluida, kelompok Refrigerasi dan Tata Udara). Isi bab bergerak melalui penerapan SNI terkait [PERLU VERIFIKASI] pada kasus nyata; Pertanyaan terbuka terkait SNI terkait [PERLU VERIFIKASI]; Teknik pengukuran yang terkait dengan SNI terkait [PERLU VERIFIKASI]; Perbandingan dengan pendekatan lain dalam SNI terkait [PERLU VERIFIKASI]. Uraian lengkapnya mengikuti Batas Cakupan buku yang tertulis pada awal berkas, dengan perbandingan pendekatan dalam memahami SNI terkait [PERLU VERIFIKASI] sebagai benang merah bahasannya.</p>
+<p><strong>Catatan:</strong> Bab ini menguraikan pemilihan teknologi sensor, penempatan fisik, titik setel alarm bertingkat, serta jadwal kalibrasi untuk sistem peringatan dini kebocoran refrigeran.</p>
 
   <details>
-  <summary><h3>A. Penerapan SNI terkait [PERLU VERIFIKASI] pada kasus nyata</h3></summary>
+  <summary><h3>A. Jenis teknologi sensor detektor refrigeran</h3></summary>
 
   <p><strong>Brief:</strong></p>
 
   <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan SNI terkait [PERLU VERIFIKASI] secara tepat dalam rangkaian perbandingan pendekatan dalam memahami SNI terkait [PERLU VERIFIKASI]. Pembaca dinyatakan tuntas bila sanggup memeriksa kewajaran hasil SNI terkait [PERLU VERIFIKASI] dan menunjukkan letak kekeliruan pada pengerjaan yang sengaja dibuat menyimpang.</p>
+  <p>Membandingkan tiga teknologi detektor utama (NDIR inframerah, elektrokimia, dan semikonduktor) berdasarkan akurasi, selektivitas, dan biaya (ASHRAE, 2024, Standard 15).</p>
 
   <h4>Poin bahasan</h4>
   <ul>
-    <li>Pokok penerapan SNI terkait [PERLU VERIFIKASI] pada kasus nyata dalam perbandingan pendekatan dalam memahami SNI terkait [PERLU VERIFIKASI]</li>
-    <li>Kerangka: beban pendinginan dinyatakan dalam ton refrigerasi; kerangka kerja terkait: psikrometri membaca kelembapan relatif dan titik embun udara</li>
-    <li>Fokus bahasan: batas penggunaannya di luar konteks bab ini</li>
+    <li>NDIR (Non-Dispersive Infrared): sangat akurat, selektif terhadap gas tertentu, umur panjang, cocok untuk HFC/HFO/CO2.</li>
+    <li>Elektrokimia: sangat sensitif dan lazim untuk gas toksik seperti amonia (R-717) dan sensor oksigen (O2).</li>
+    <li>Semikonduktor (MOS): harga ekonomis tetapi kurang selektif (bisa bereaksi terhadap uap pembersih atau alkohol).</li>
+    <li>Pemilihan sensor harus disesuaikan secara spesifik dengan jenis refrigeran yang terpasang.</li>
+    <li>Sensor oksigen (O2) sering dipasang sebagai pendamping untuk mendeteksi bahaya asfiksia umum.</li>
   </ul>
 
   <h4>Definisi &amp; notasi</h4>
-  <p>Definisi kerja yang dipakai sejak subbab ini: SNI terkait [PERLU VERIFIKASI] dipahami mengikuti pakem kelompok Refrigerasi dan Tata Udara — psikrometri membaca kelembapan relatif dan titik embun udara. Istilah penyusunnya — SNI terkait [PERLU VERIFIKASI] — didefinisikan satu per satu sebelum dipakai, dan istilah yang mirip tetapi berlainan makna ditegaskan batasnya terhadap pokok tetangga di dalam perbandingan pendekatan dalam memahami SNI terkait [PERLU VERIFIKASI]. Notasi serta singkatan ditulis lengkap saat pertama kali muncul (nama besaran, simbol, dan satuannya bila ada), kemudian dipakai secara konsisten sampai akhir bab; lambang yang sama tidak dibiarkan bergeser arti antar subbab.</p>
+  <p>Tidak ada satu sensor tunggal yang cocok untuk seluruh refrigeran; memilih teknologi yang tepat mencegah alarm palsu sekaligus menjamin kepekaan nyata.</p>
 
   <h4>Rumus &amp; prosedur</h4>
-  <p>Prosedur pada SNI terkait [PERLU VERIFIKASI] bertumpu pada pakem kelompok ini: chiller R134a berkinerja COP ±5,87 menurut studi SNI 6390:2020. Setiap pemakaiannya ditulis sebagai urutan langkah yang dapat diperiksa ulang oleh pembaca lain.</p>
-  <ul>
-    <li>Tulis ulang soal SNI terkait [PERLU VERIFIKASI] dengan kalimat sendiri: apa datanya, apa yang dicari.</li>
-    <li>Periksa syarat berlakunya pakem pada data tersebut dan tuliskan alasan pemilihan kaidahnya di tepi pengerjaan.</li>
-    <li>Kerjakan substitusi tahap demi tahap tanpa melompat baris, jaga konsistensi satuan dan tanda pada setiap baris.</li>
-    <li>Tutup dengan uji balik: cocokkan hasil terhadap taksiran awal dan terhadap bunyi pertanyaan semula.</li>
-  </ul>
+  <p>Rekomendasi umum: HFC/HFO/CO2 -> NDIR ; Amonia/O2 -> Elektrokimia.</p>
+  <ol>
+    <li>Identifikasi jenis refrigeran utama dan risiko lintas-kontaminasi.</li>
+    <li>Pilih teknologi sensor (NDIR, elektrokimia, atau MOS).</li>
+    <li>Catat kebutuhan umur sel dan rentang pembacaan ppm.</li>
+  </ol>
 
   <h4>Contoh &amp; latihan</h4>
-  <p>Satu contoh penuh membuka subbab ini: dari situasi perbandingan pendekatan dalam memahami SNI terkait [PERLU VERIFIKASI] diambil kasus yang memuat SNI terkait [PERLU VERIFIKASI], lalu SNI terkait [PERLU VERIFIKASI] dikerjakan mengikuti pakem beban pendinginan dinyatakan dalam ton refrigerasi sampai diperoleh hasil yang ditafsirkan maknanya dalam situasi tersebut.</p>
-  <ul>
-    <li>Latihan meniru: selesaikan kasus sejajar dengan mengganti data SNI terkait [PERLU VERIFIKASI] dari contoh, tanpa mengubah urutan langkahnya.</li>
-    <li>Latihan mengubah: susun ulang kasusnya sehingga SNI terkait [PERLU VERIFIKASI] harus dimulai dari besaran yang berbeda, dan jelaskan penyesuaian langkahnya.</li>
-    <li>Latihan menilai: bandingkan dua pengerjaan yang sama-sama sampai ke jawaban; tentukan mana yang alasannya sah dan tulis dasar penilaiannya.</li>
-  </ul>
+  <p>Latihan: Seorang teknisi menggunakan cairan pembersih beralkohol saat mengepel lantai ruang mesin. Mengapa sensor semikonduktor murah berisiko memicu alarm palsu dibanding sensor NDIR? Kunci jawaban: Karena sensor semikonduktor bereaksi terhadap banyak jenis uap organik lain, sedangkan NDIR membaca pita serapan inframerah spesifik gas target.</p>
 
   <h4>Batas Cakupan</h4>
-  <p>Subbab ini hanya membahas pokok pada judulnya dalam perbandingan pendekatan dalam memahami SNI terkait [PERLU VERIFIKASI]. Ruang subbab berikutnya ("Pertanyaan terbuka terkait SNI terkait [PERLU VERIFIKASI]") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
+  <p>Sensor elektrokimia memiliki umur sel terbatas (biasanya 2 hingga 3 tahun) sehingga perlu jadwal penggantian.</p>
 
   <h4>Keterkaitan</h4>
-  <p>Sebagai subbab pembuka, SNI terkait [PERLU VERIFIKASI] meletakkan bekal bagi seluruh rangkaian perbandingan pendekatan dalam memahami SNI terkait [PERLU VERIFIKASI]. Ke depan, hasilnya diteruskan ke "Pertanyaan terbuka terkait SNI terkait [PERLU VERIFIKASI]", yang memakai pokok ini sebagai langkah awal pengerjaannya. Dalam susunan cabang Konversi Energi dan Termofluida, subbab ini menempati simpul yang menghubungkan perbandingan pendekatan dalam memahami SNI terkait [PERLU VERIFIKASI] dengan pakem kompresi uap: kompresor, kondensor, katup ekspansi, evaporator; menguasainya membuat pakem-pakem tetangga dalam bab ini terbaca sebagai satu kesatuan.</p>
+  <p>Mendukung reliabilitas sistem alarm bertingkat di subbab C.</p>
 
   <h4>Kesalahan umum</h4>
-  <p>Pada SNI terkait [PERLU VERIFIKASI], kekeliruan khas pembaca adalah tertukar antara SNI terkait [PERLU VERIFIKASI] dan pokok tetangga dalam bab yang sama, serta lalai menuliskan satuan atau tanda pada hasil antara. Karena itu subbab ini meletakkan dua pengerjaan berdampingan — yang keliru dan yang benar — dan meminta pembaca menemukan baris pertama yang menyimpang sebelum membaca perbaikannya.</p>
+  <p>Memasang satu sensor refrigeran sembarang tanpa mencocokkan jenis gas target.</p>
 
   </details>
 
   <details>
-  <summary><h3>B. Pertanyaan terbuka terkait SNI terkait [PERLU VERIFIKASI]</h3></summary>
+  <summary><h3>B. Penempatan fisik dan ketinggian pemasangan sensor</h3></summary>
 
   <p><strong>Brief:</strong></p>
 
   <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan SNI terkait [PERLU VERIFIKASI] secara tepat dalam rangkaian perbandingan pendekatan dalam memahami SNI terkait [PERLU VERIFIKASI]. Pada akhir subbab, pembaca sanggup membedakan SNI terkait [PERLU VERIFIKASI] dari pokok tetangga dalam bab yang sama dan memilih pendekatan yang tepat untuk masing-masing di dalam perbandingan pendekatan dalam memahami SNI terkait [PERLU VERIFIKASI].</p>
+  <p>Menentukan titik pemasangan detektor refrigeran berdasarkan massa jenis relatif gas terhadap udara, jarak dari titik rawan bocor, dan aliran udara ruang mesin (ISO, 2014, ISO 5149-3).</p>
 
   <h4>Poin bahasan</h4>
   <ul>
-    <li>Pokok pertanyaan terbuka terkait SNI terkait [PERLU VERIFIKASI] dalam perbandingan pendekatan dalam memahami SNI terkait [PERLU VERIFIKASI]</li>
-    <li>Kerangka: chiller R134a berkinerja COP ±5,87 menurut studi SNI 6390:2020; kerangka kerja terkait: R32 berpotensi pemanasan global lebih rendah dari R134a</li>
-    <li>Fokus bahasan: bagian pembentuknya beserta hubungan antarunsur</li>
+    <li>Gas berat (R-134a, R-410A, R-32, R-290, CO2): pasang rendah sekitar 0,15 hingga 0,3 m di atas lantai.</li>
+    <li>Gas ringan (R-717/amonia): pasang tinggi dekat langit-langit.</li>
+    <li>Tempatkan di dekat titik potensi kebocoran utama: katup pelepas, sambungan flens kompresor, dan evaporator.</li>
+    <li>Hindari menempatkan sensor tepat di depan semburan udara segar masuk (make-up air) yang mengencerkan gas lokal.</li>
+    <li>Pastikan posisi mudah dijangkau teknisi untuk pengujian dan kalibrasi.</li>
   </ul>
 
   <h4>Definisi &amp; notasi</h4>
-  <p>Definisi kerja yang dipakai sejak subbab ini: SNI terkait [PERLU VERIFIKASI] dipahami mengikuti pakem kelompok Refrigerasi dan Tata Udara — ekspansi throttling berlangsung isentalpi. Istilah penyusunnya — SNI terkait [PERLU VERIFIKASI] — didefinisikan satu per satu sebelum dipakai, dan istilah yang mirip tetapi berlainan makna ditegaskan batasnya terhadap pokok tetangga di dalam perbandingan pendekatan dalam memahami SNI terkait [PERLU VERIFIKASI]. Notasi serta singkatan ditulis lengkap saat pertama kali muncul (nama besaran, simbol, dan satuannya bila ada), kemudian dipakai secara konsisten sampai akhir bab; lambang yang sama tidak dibiarkan bergeser arti antar subbab.</p>
+  <p>Sensor yang dipasang terlalu jauh atau tepat di depan angin segar dapat terlambat membaca kebocoran hingga konsentrasi ruangan sudah berbahaya.</p>
 
   <h4>Rumus &amp; prosedur</h4>
-  <p>Prosedur pada SNI terkait [PERLU VERIFIKASI] bertumpu pada pakem kelompok ini: kompresi uap: kompresor, kondensor, katup ekspansi, evaporator. Setiap pemakaiannya ditulis sebagai urutan langkah yang dapat diperiksa ulang oleh pembaca lain.</p>
-  <ul>
-    <li>Tulis ulang soal SNI terkait [PERLU VERIFIKASI] dengan kalimat sendiri: apa datanya, apa yang dicari.</li>
-    <li>Periksa syarat berlakunya pakem pada data tersebut dan tuliskan alasan pemilihan kaidahnya di tepi pengerjaan.</li>
-    <li>Kerjakan substitusi tahap demi tahap tanpa melompat baris, jaga konsistensi satuan dan tanda pada setiap baris.</li>
-    <li>Tutup dengan uji balik: cocokkan hasil terhadap taksiran awal dan terhadap bunyi pertanyaan semula.</li>
-  </ul>
+  <p>Tinggi pemasangan: 0,15-0,3 m dari lantai (gas berat) ; dekat plafon (amonia).</p>
+  <ol>
+    <li>Tentukan berat jenis uap relatif terhadap udara.</li>
+    <li>Petakan titik rawan bocor (flens, katup, kompresor).</li>
+    <li>Hindari zona pengenceran langsung intake udara segar.</li>
+  </ol>
 
   <h4>Contoh &amp; latihan</h4>
-  <p>Satu contoh penuh membuka subbab ini: dari situasi perbandingan pendekatan dalam memahami SNI terkait [PERLU VERIFIKASI] diambil kasus yang memuat SNI terkait [PERLU VERIFIKASI], lalu SNI terkait [PERLU VERIFIKASI] dikerjakan mengikuti pakem psikrometri membaca kelembapan relatif dan titik embun udara sampai diperoleh hasil yang ditafsirkan maknanya dalam situasi tersebut.</p>
-  <ul>
-    <li>Latihan meniru: selesaikan kasus sejajar dengan mengganti data SNI terkait [PERLU VERIFIKASI] dari contoh, tanpa mengubah urutan langkahnya.</li>
-    <li>Latihan mengubah: susun ulang kasusnya sehingga SNI terkait [PERLU VERIFIKASI] harus dimulai dari besaran yang berbeda, dan jelaskan penyesuaian langkahnya.</li>
-    <li>Latihan menilai: bandingkan dua pengerjaan yang sama-sama sampai ke jawaban; tentukan mana yang alasannya sah dan tulis dasar penilaiannya.</li>
-  </ul>
+  <p>Latihan: Di manakah lokasi pemasangan terbaik detektor R-32 di ruang mesin chiller? Kunci jawaban: Rendah (0,15 sampai 0,3 m di atas lantai) di dekat area kompresor dan header pipa, tidak terpapar langsung aliran kisi udara masuk.</p>
 
   <h4>Batas Cakupan</h4>
-  <p>Di sini perbandingan pendekatan dalam memahami SNI terkait [PERLU VERIFIKASI] dibatasi pada pokok judul subbab ini saja. Ruang subbab sebelumnya ("Penerapan SNI terkait [PERLU VERIFIKASI] pada kasus nyata") dan subbab berikutnya ("Teknik pengukuran yang terkait dengan SNI terkait [PERLU VERIFIKASI]") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
+  <p>Jika ruangan bersekat atau memiliki cekungan lantai (pit), tambahkan sensor di dalam cekungan tersebut.</p>
 
   <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Penerapan SNI terkait [PERLU VERIFIKASI] pada kasus nyata" sebagai bekal masuk; tanpa bekal itu, SNI terkait [PERLU VERIFIKASI] kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Teknik pengukuran yang terkait dengan SNI terkait [PERLU VERIFIKASI]", yang memakai pokok ini sebagai langkah awal pengerjaannya. Dalam susunan cabang Konversi Energi dan Termofluida, subbab ini menempati simpul yang menghubungkan perbandingan pendekatan dalam memahami SNI terkait [PERLU VERIFIKASI] dengan pakem COP = efek refrigerasi dibagi kerja kompresor; menguasainya membuat pakem-pakem tetangga dalam bab ini terbaca sebagai satu kesatuan.</p>
-
-  </details>
-
-  <details>
-  <summary><h3>C. Teknik pengukuran yang terkait dengan SNI terkait [PERLU VERIFIKASI]</h3></summary>
-
-  <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan SNI terkait [PERLU VERIFIKASI] secara tepat dalam rangkaian perbandingan pendekatan dalam memahami SNI terkait [PERLU VERIFIKASI]. Pembaca dinyatakan tuntas bila sanggup memeriksa kewajaran hasil SNI terkait [PERLU VERIFIKASI] dan menunjukkan letak kekeliruan pada pengerjaan yang sengaja dibuat menyimpang.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok teknik pengukuran yang terkait dengan SNI terkait [PERLU VERIFIKASI] dalam perbandingan pendekatan dalam memahami SNI terkait [PERLU VERIFIKASI]</li>
-    <li>Kerangka: COP = efek refrigerasi dibagi kerja kompresor; kerangka kerja terkait: psikrometri membaca kelembapan relatif dan titik embun udara</li>
-    <li>Fokus bahasan: kesalahan tafsir yang paling sering muncul pada pokok ini</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Subbab ini membuka dengan menegaskan arti SNI terkait [PERLU VERIFIKASI] sebagaimana dirumuskan pakem kelompok Refrigerasi dan Tata Udara: beban pendinginan dinyatakan dalam ton refrigerasi. Istilah penyusunnya — SNI terkait [PERLU VERIFIKASI] — didefinisikan satu per satu sebelum dipakai, dan istilah yang mirip tetapi berlainan makna ditegaskan batasnya terhadap pokok tetangga di dalam perbandingan pendekatan dalam memahami SNI terkait [PERLU VERIFIKASI]. Notasi serta singkatan ditulis lengkap saat pertama kali muncul (nama besaran, simbol, dan satuannya bila ada), kemudian dipakai secara konsisten sampai akhir bab; lambang yang sama tidak dibiarkan bergeser arti antar subbab.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Kaidah hitung yang mengatur SNI terkait [PERLU VERIFIKASI] diringkas oleh pakem kelompok berikut: COP = efek refrigerasi dibagi kerja kompresor. Subbab ini menurunkan kaidah itu dari definisi, lalu memakainya dalam prosedur baku berikut.</p>
-  <ul>
-    <li>Berangkat dari definisi SNI terkait [PERLU VERIFIKASI] pada label sebelumnya, tuliskan hubungan yang menghubungkan besaran diketahui dengan yang ditanyakan.</li>
-    <li>Susun data ke bentuk yang diminta kaidah (samakan satuan, rapikan tanda, kelompokkan suku sejenis bila ada).</li>
-    <li>Jalankan prosedur baris demi baris; di setiap pergantian baris, sebutkan kaidah yang dipakai agar pengerjaan dapat diaudit.</li>
-    <li>Nilai hasil dengan dua cara: taksiran kewajaran dan pengerjaan balik dari jawaban menuju data awal.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Contoh terpandu pada subbab ini menuntaskan satu kasus SNI terkait [PERLU VERIFIKASI] dari awal sampai akhir: rumusan soal, penerapan pakem chiller R134a berkinerja COP ±5,87 menurut studi SNI 6390:2020 pada SNI terkait [PERLU VERIFIKASI], sampai penafsiran hasil — setiap baris hitungan diberi keterangan kaidah yang sedang dipakai.</p>
-  <ul>
-    <li>Kerjakan soal dengan pola contoh tetapi data SNI terkait [PERLU VERIFIKASI] yang baru; kunci hanya memuat hasil akhir, jadi langkah harus ditulis lengkap.</li>
-    <li>Buat satu soal setara tentang SNI terkait [PERLU VERIFIKASI] dari konteks bab ini, tukarkan dengan pembaca lain, dan nilai pengerjaannya memakai daftar periksa subbab ini.</li>
-    <li>Tutup subbab dengan satu soal campuran yang memadukan subbab ini dengan subbab sebelumnya dalam bab yang sama.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Di sini perbandingan pendekatan dalam memahami SNI terkait [PERLU VERIFIKASI] dibatasi pada pokok judul subbab ini saja. Ruang subbab sebelumnya ("Pertanyaan terbuka terkait SNI terkait [PERLU VERIFIKASI]") dan subbab berikutnya ("Perbandingan dengan pendekatan lain dalam SNI terkait [PERLU VERIFIKASI]") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Pertanyaan terbuka terkait SNI terkait [PERLU VERIFIKASI]" sebagai bekal masuk; tanpa bekal itu, SNI terkait [PERLU VERIFIKASI] kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Perbandingan dengan pendekatan lain dalam SNI terkait [PERLU VERIFIKASI]", yang memakai pokok ini sebagai langkah awal pengerjaannya. Kedudukan subbab ini pada cabang Konversi Energi dan Termofluida ditopang oleh pakem psikrometri membaca kelembapan relatif dan titik embun udara; dari simpul itulah jalur belajar diteruskan ke pokok lain yang memakai hasil SNI terkait [PERLU VERIFIKASI] sebagai bahan mentahnya.</p>
+  <p>Menerapkan prinsip stratifikasi massa jenis Bab 3.</p>
 
   <h4>Kesalahan umum</h4>
-  <p>Notasi pada SNI terkait [PERLU VERIFIKASI] rawan disalahbaca ketika lambang yang sama dipakai untuk dua makna berbeda saat konteksnya bergeser di dalam perbandingan pendekatan dalam memahami SNI terkait [PERLU VERIFIKASI]. Subbab ini menegaskan kembali arti tiap lambang saat pertama muncul, menekankan pakem COP = efek refrigerasi dibagi kerja kompresor, dan menutup dengan daftar kekeliruan tulis yang wajib dihindari pembaca.</p>
+  <p>Memasang sensor gas R-410A setinggi mata (1,6 m) agar mudah dilihat angkanya.</p>
 
   </details>
 
   <details>
-  <summary><h3>D. Perbandingan dengan pendekatan lain dalam SNI terkait [PERLU VERIFIKASI]</h3></summary>
+  <summary><h3>C. Konfigurasi alarm bertingkat (Level 1 vs Level 2)</h3></summary>
 
   <p><strong>Brief:</strong></p>
 
   <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan SNI terkait [PERLU VERIFIKASI] secara tepat dalam rangkaian perbandingan pendekatan dalam memahami SNI terkait [PERLU VERIFIKASI]. Pada akhir subbab, pembaca sanggup membedakan SNI terkait [PERLU VERIFIKASI] dari pokok tetangga dalam bab yang sama dan memilih pendekatan yang tepat untuk masing-masing di dalam perbandingan pendekatan dalam memahami SNI terkait [PERLU VERIFIKASI].</p>
+  <p>Menetapkan dua tahap ambang batas alarm (peringatan dini Level 1 dan darurat Level 2) beserta aksi otomatis masing-masing tahap (ASHRAE, 2024, Standard 15).</p>
 
   <h4>Poin bahasan</h4>
   <ul>
-    <li>Pokok perbandingan dengan pendekatan lain dalam SNI terkait [PERLU VERIFIKASI] dalam perbandingan pendekatan dalam memahami SNI terkait [PERLU VERIFIKASI]</li>
-    <li>Kerangka: COP = efek refrigerasi dibagi kerja kompresor; kerangka kerja terkait: beban pendinginan dinyatakan dalam ton refrigerasi</li>
-    <li>Fokus bahasan: cara memeriksa kebenaran hasil pada pokok ini</li>
+    <li>Level 1 (Pre-alarm): umumnya disetel pada OEL atau 20-25 persen RCL/LFL -> menyalakan ventilasi darurat dan mengirim notifikasi ke BMS/operator.</li>
+    <li>Level 2 (High alarm): umumnya disetel pada 50 persen RCL/LFL (atau mendekati ATEL/ODL rendah) -> menyalakan sirene/strobo kuat di dalam dan luar pintu, memutus sistem/katup isolasi bila disyaratkan.</li>
+    <li>Alarm visual (lampu strobo) dan audio (sirene) wajib terpasang baik di dalam maupun di luar pintu ruang mesin.</li>
+    <li>Alarm Level 2 menggunakan reset manual agar operator wajib memastikan ruangan aman sebelum mematikan peringatan.</li>
+    <li>Keduanya tidak boleh saling membatalkan sinyal keselamatan ventilasi.</li>
   </ul>
 
   <h4>Definisi &amp; notasi</h4>
-  <p>Definisi kerja yang dipakai sejak subbab ini: SNI terkait [PERLU VERIFIKASI] dipahami mengikuti pakem kelompok Refrigerasi dan Tata Udara — beban pendinginan dinyatakan dalam ton refrigerasi. Unsur istilah yang menyusunnya (SNI terkait [PERLU VERIFIKASI]) diurai lebih dulu, sebab kekeliruan pada perbandingan pendekatan dalam memahami SNI terkait [PERLU VERIFIKASI] umumnya berawal dari istilah yang tertukar. Setiap lambang diperkenalkan bersama nama besaran dan satuannya, lalu dipertahankan maknanya sampai bab berakhir.</p>
+  <p>Sistem dua tingkat memberi ruang waktu bagi tim teknis untuk menangani kebocoran kecil sebelum mencapai ambang bahaya tinggi yang mengancam jiwa.</p>
 
   <h4>Rumus &amp; prosedur</h4>
-  <p>Prosedur pada SNI terkait [PERLU VERIFIKASI] bertumpu pada pakem kelompok ini: kompresi uap: kompresor, kondensor, katup ekspansi, evaporator. Setiap pemakaiannya ditulis sebagai urutan langkah yang dapat diperiksa ulang oleh pembaca lain.</p>
-  <ul>
-    <li>Tulis ulang soal SNI terkait [PERLU VERIFIKASI] dengan kalimat sendiri: apa datanya, apa yang dicari.</li>
-    <li>Periksa syarat berlakunya pakem pada data tersebut dan tuliskan alasan pemilihan kaidahnya di tepi pengerjaan.</li>
-    <li>Kerjakan substitusi tahap demi tahap tanpa melompat baris, jaga konsistensi satuan dan tanda pada setiap baris.</li>
-    <li>Tutup dengan uji balik: cocokkan hasil terhadap taksiran awal dan terhadap bunyi pertanyaan semula.</li>
-  </ul>
+  <p>Level 1 (Pre-alarm) -> Exhaust ON + BMS ; Level 2 (Bahaya) -> Sirene/Strobo + Reset Manual.</p>
+  <ol>
+    <li>Tentukan batas konsentrasi Level 1 dan Level 2 dalam ppm.</li>
+    <li>Program aksi berurutan (exhaust, strobo, sirene, BMS, katup).</li>
+    <li>Uji kedua level dengan gas uji sebelum serah terima.</li>
+  </ol>
 
   <h4>Contoh &amp; latihan</h4>
-  <p>Satu contoh penuh membuka subbab ini: dari situasi perbandingan pendekatan dalam memahami SNI terkait [PERLU VERIFIKASI] diambil kasus yang memuat SNI terkait [PERLU VERIFIKASI], lalu SNI terkait [PERLU VERIFIKASI] dikerjakan mengikuti pakem chiller R134a berkinerja COP ±5,87 menurut studi SNI 6390:2020 sampai diperoleh hasil yang ditafsirkan maknanya dalam situasi tersebut.</p>
-  <ul>
-    <li>Latihan meniru: selesaikan kasus sejajar dengan mengganti data SNI terkait [PERLU VERIFIKASI] dari contoh, tanpa mengubah urutan langkahnya.</li>
-    <li>Latihan mengubah: susun ulang kasusnya sehingga SNI terkait [PERLU VERIFIKASI] harus dimulai dari besaran yang berbeda, dan jelaskan penyesuaian langkahnya.</li>
-    <li>Latihan menilai: bandingkan dua pengerjaan yang sama-sama sampai ke jawaban; tentukan mana yang alasannya sah dan tulis dasar penilaiannya.</li>
-  </ul>
+  <p>Latihan: Mengapa alarm bahaya tinggi (Level 2) pada ruang mesin wajib menggunakan tipe manual reset, bukan otomatis mati saat kadar gas turun sementara? Kunci jawaban: Untuk memastikan supervisor melakukan inspeksi dan verifikasi ruangan sebelum menyatakan aman dan mengizinkan pekerja masuk kembali.</p>
 
   <h4>Batas Cakupan</h4>
-  <p>Ruang lingkup subbab ini ialah pokok judulnya di dalam perbandingan pendekatan dalam memahami SNI terkait [PERLU VERIFIKASI]. Ruang subbab sebelumnya ("Teknik pengukuran yang terkait dengan SNI terkait [PERLU VERIFIKASI]") dan subbab berikutnya ("Sintesis sementara mengenai SNI terkait [PERLU VERIFIKASI]") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
+  <p>Nilai ambang ppm spesifik mengikuti ketentuan ASHRAE 15 / ISO 5149 dan kelas refrigeran.</p>
 
   <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Teknik pengukuran yang terkait dengan SNI terkait [PERLU VERIFIKASI]" sebagai bekal masuk; tanpa bekal itu, SNI terkait [PERLU VERIFIKASI] kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Sintesis sementara mengenai SNI terkait [PERLU VERIFIKASI]", yang memakai pokok ini sebagai langkah awal pengerjaannya. Dalam susunan cabang Konversi Energi dan Termofluida, subbab ini menempati simpul yang menghubungkan perbandingan pendekatan dalam memahami SNI terkait [PERLU VERIFIKASI] dengan pakem ekspansi throttling berlangsung isentalpi; menguasainya membuat pakem-pakem tetangga dalam bab ini terbaca sebagai satu kesatuan.</p>
+  <p>Mengatur otomatisasi kerja kipas exhaust Bab 6 dan katup isolasi.</p>
+
+  <h4>Kesalahan umum</h4>
+  <p>Menghubungkan alarm kebocoran hanya ke lampu kecil di dalam ruang mesin tanpa alarm di luar pintu.</p>
 
   </details>
 
   <details>
-  <summary><h3>E. Sintesis sementara mengenai SNI terkait [PERLU VERIFIKASI]</h3></summary>
+  <summary><h3>D. Integrasi alarm dengan BMS dan penghentian darurat</h3></summary>
 
   <p><strong>Brief:</strong></p>
 
   <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan SNI terkait [PERLU VERIFIKASI] secara tepat dalam rangkaian perbandingan pendekatan dalam memahami SNI terkait [PERLU VERIFIKASI]. Keberhasilan subbab ini tampak ketika pembaca mengerjakan ulang pokok SNI terkait [PERLU VERIFIKASI] tanpa membuka contoh dan mampu menyebutkan syarat yang membuat pengerjaannya sah.</p>
+  <p>Merancang skema interlock antara panel detektor gas, Building Management System (BMS), kipas ventilasi, serta katup solenoid penutup cairan (ISO, 2014, ISO 5149-3).</p>
 
   <h4>Poin bahasan</h4>
   <ul>
-    <li>Pokok sintesis sementara mengenai SNI terkait [PERLU VERIFIKASI] dalam perbandingan pendekatan dalam memahami SNI terkait [PERLU VERIFIKASI]</li>
-    <li>Kerangka: chiller R134a berkinerja COP ±5,87 menurut studi SNI 6390:2020; dimensi hitung terkait: psikrometri membaca kelembapan relatif dan titik embun udara</li>
-    <li>Fokus bahasan: butir yang diteruskan dari pokok ini ke subbab berikutnya</li>
+    <li>Kirim sinyal status alarm dan status kerusakan sensor (fault signal) ke panel kontrol 24 jam/BMS.</li>
+    <li>Gunakan kabel tahan api/terlindung dan logika fail-safe (jika kabel putus atau sensor mati, muncul peringatan fault).</li>
+    <li>Katup shut-off darurat dapat menutup aliran cairan untuk membatasi jumlah total gas yang menguap keluar.</li>
+    <li>Pastikan interlock tidak mematikan kipas exhaust atau lampu darurat.</li>
+    <li>Catat riwayat seluruh kejadian alarm untuk analisis akar masalah.</li>
   </ul>
 
   <h4>Definisi &amp; notasi</h4>
-  <p>Definisi kerja yang dipakai sejak subbab ini: SNI terkait [PERLU VERIFIKASI] dipahami mengikuti pakem kelompok Refrigerasi dan Tata Udara — kompresi uap: kompresor, kondensor, katup ekspansi, evaporator. Pembaca dikenalkan pada kosakata pokoknya — SNI terkait [PERLU VERIFIKASI] — beserta notasi penulisannya sebelum masuk ke pengerjaan. Bila satu lambang muncul dalam dua konteks di perbandingan pendekatan dalam memahami SNI terkait [PERLU VERIFIKASI], perbedaannya ditandai secara eksplisit agar tidak terbawa keliru ke subbab berikutnya.</p>
+  <p>Pendekatan fail-safe memastikan gangguan kabel atau sensor rusak segera diketahui sebelum kebocoran sesungguhnya terjadi.</p>
 
   <h4>Rumus &amp; prosedur</h4>
-  <p>Prosedur pada SNI terkait [PERLU VERIFIKASI] bertumpu pada pakem kelompok ini: chiller R134a berkinerja COP ±5,87 menurut studi SNI 6390:2020. Setiap pemakaiannya ditulis sebagai urutan langkah yang dapat diperiksa ulang oleh pembaca lain.</p>
-  <ul>
-    <li>Tulis ulang soal SNI terkait [PERLU VERIFIKASI] dengan kalimat sendiri: apa datanya, apa yang dicari.</li>
-    <li>Periksa syarat berlakunya pakem pada data tersebut dan tuliskan alasan pemilihan kaidahnya di tepi pengerjaan.</li>
-    <li>Kerjakan substitusi tahap demi tahap tanpa melompat baris, jaga konsistensi satuan dan tanda pada setiap baris.</li>
-    <li>Tutup dengan uji balik: cocokkan hasil terhadap taksiran awal dan terhadap bunyi pertanyaan semula.</li>
-  </ul>
+  <p>Fail-safe: Putus kabel / sensor rusak -> Fault signal di BMS + Ventilasi aktif bila perlu.</p>
+  <ol>
+    <li>Gambar diagram logika interlock (Input -> Logika -> Output).</li>
+    <li>Pastikan status fault selalu dipantau 24 jam.</li>
+    <li>Uji simulasi putus kabel saat komisioning.</li>
+  </ol>
 
   <h4>Contoh &amp; latihan</h4>
-  <p>Satu contoh penuh membuka subbab ini: dari situasi perbandingan pendekatan dalam memahami SNI terkait [PERLU VERIFIKASI] diambil kasus yang memuat SNI terkait [PERLU VERIFIKASI], lalu SNI terkait [PERLU VERIFIKASI] dikerjakan mengikuti pakem R32 berpotensi pemanasan global lebih rendah dari R134a sampai diperoleh hasil yang ditafsirkan maknanya dalam situasi tersebut.</p>
-  <ul>
-    <li>Latihan meniru: selesaikan kasus sejajar dengan mengganti data SNI terkait [PERLU VERIFIKASI] dari contoh, tanpa mengubah urutan langkahnya.</li>
-    <li>Latihan mengubah: susun ulang kasusnya sehingga SNI terkait [PERLU VERIFIKASI] harus dimulai dari besaran yang berbeda, dan jelaskan penyesuaian langkahnya.</li>
-    <li>Latihan menilai: bandingkan dua pengerjaan yang sama-sama sampai ke jawaban; tentukan mana yang alasannya sah dan tulis dasar penilaiannya.</li>
-  </ul>
+  <p>Latihan: Apa kelemahan desain panel detektor jika tidak memiliki sinyal peringatan gangguan sensor (fault)? Kunci jawaban: Jika sel sensor habis umur atau kabelnya putus, sistem akan tetap menampilkan aman 0 ppm sehingga kebocoran nyata tidak akan pernah terdeteksi.</p>
 
   <h4>Batas Cakupan</h4>
-  <p>Di sini perbandingan pendekatan dalam memahami SNI terkait [PERLU VERIFIKASI] dibatasi pada pokok judul subbab ini saja. Ruang subbab sebelumnya ("Perbandingan dengan pendekatan lain dalam SNI terkait [PERLU VERIFIKASI]") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
+  <p>Jaga pemisahan antara jaringan alarm keselamatan dan logika penghematan energi BMS.</p>
 
   <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Perbandingan dengan pendekatan lain dalam SNI terkait [PERLU VERIFIKASI]" sebagai bekal masuk; tanpa bekal itu, SNI terkait [PERLU VERIFIKASI] kehilangan titik berangkatnya. Sebagai subbab penutup bab, pokok ini merangkum bekal perbandingan pendekatan dalam memahami SNI terkait [PERLU VERIFIKASI] untuk dipakai pada bab berikutnya, "Batas keabsahan uraian tentang standar dan keselamatan: ASHRAE Standard 15 (safety". Dalam susunan cabang Konversi Energi dan Termofluida, subbab ini menempati simpul yang menghubungkan perbandingan pendekatan dalam memahami SNI terkait [PERLU VERIFIKASI] dengan pakem beban pendinginan dinyatakan dalam ton refrigerasi; menguasainya membuat pakem-pakem tetangga dalam bab ini terbaca sebagai satu kesatuan.</p>
+  <p>Melengkapi desain keandalan daya Bab 6.</p>
+
+  <h4>Kesalahan umum</h4>
+  <p>Membiarkan algoritma hemat energi BMS mematikan kipas exhaust darurat di malam hari.</p>
+
+  </details>
+
+  <details>
+  <summary><h3>E. Bump test, kalibrasi berkala, dan umur sensor</h3></summary>
+
+  <p><strong>Brief:</strong></p>
+
+  <h4>Tujuan</h4>
+  <p>Menyusun jadwal pemeliharaan detektor gas meliputi bump test rutin, kalibrasi tahunan dengan gas standar, serta pencatatan log uji (ASHRAE, 2024, Standard 15).</p>
+
+  <h4>Poin bahasan</h4>
+  <ul>
+    <li>Bump test: memaparkan sensor secara singkat ke gas uji untuk memastikan alarm dan kipas benar-benar bereaksi.</li>
+    <li>Kalibrasi berkala (biasanya setiap 6 hingga 12 bulan sesuai pabrikan) menggunakan gas standar bersertifikat dan udara nol (zero air).</li>
+    <li>Lacak tanggal kadaluarsa sel elektrokimia agar diganti sebelum kehilangan kepekaan.</li>
+    <li>Catat seluruh hasil uji dan nama teknisi dalam log book keselamatan sistem.</li>
+    <li>Jangan pernah mengecat atau menutup kisi masuk udara sensor saat renovasi ruang mesin.</li>
+  </ul>
+
+  <h4>Definisi &amp; notasi</h4>
+  <p>Detektor gas yang tidak pernah diuji maupun dikalibrasi dapat menciptakan rasa aman palsu yang jauh lebih berbahaya daripada tidak memiliki detektor.</p>
+
+  <h4>Rumus &amp; prosedur</h4>
+  <p>Siklus perawatan: Bump test (berkala) -> Kalibrasi nol/span (6-12 bulan) -> Penggantian sel.</p>
+  <ol>
+    <li>Tetapkan jadwal bump test dan kalibrasi sesuai manual sensor.</li>
+    <li>Sediakan tabung gas uji bersertifikat dan regulator.</li>
+    <li>Simpan sertifikat dan laporan kalibrasi di log book.</li>
+  </ol>
+
+  <h4>Contoh &amp; latihan</h4>
+  <p>Latihan: Mengapa pengujian hanya dengan menekan tombol test panel elektronik tidak cukup menggantikan bump test dengan gas uji asli? Kunci jawaban: Tombol test hanya memeriksa rangkaian alarm dan kabel, bukan apakah elemen sensor kimia masih hidup dan peka terhadap gas refrigeran.</p>
+
+  <h4>Batas Cakupan</h4>
+  <p>Ikuti rekomendasi gas kalibrasi dan laju alir dari manual pabrikan detektor.</p>
+
+  <h4>Keterkaitan</h4>
+  <p>Menjadi bagian wajib program inspeksi berkala di Bab 17.</p>
+
+  <h4>Kesalahan umum</h4>
+  <p>Menganggap sensor elektronik bertahan selamanya tanpa kalibrasi ulang.</p>
 
   </details>
 
 </details>
 
 <details>
-<summary><h2>Bab 8: Batas keabsahan uraian tentang standar dan keselamatan: ASHRAE Standard 15 (safety</h2></summary>
+<summary><h2>Bab 8: Perangkat Pelepas Tekanan (PRV) dan Kapasitas Pembuangan</h2></summary>
 
-<p><em>Konteks bab:</em> Di dalam susunan buku, bab ini termasuk kelompok bahasan buku "Standar dan Keselamatan Tata Udara: ASHRAE 15, ISO 5149" (Bidang Teknik Mesin, cabang Konversi Energi dan Termofluida, kelompok Refrigerasi dan Tata Udara). Isi bab bergerak melalui pengertian standar dan keselamatan: ASHRAE Standard 15 (safety dan kedudukannya dalam bab ini; Besaran penentu dan hubungan dasar standar dan keselamatan: ASHRAE Standard 15 (safety; Bukti, data, dan contoh pendukung standar dan keselamatan: ASHRAE Standard 15 (safety; Salah tafsir yang lazim mengenai standar dan keselamatan: ASHRAE Standard 15 (safety. Uraian lengkapnya mengikuti Batas Cakupan buku yang tertulis pada awal berkas, dengan batas keabsahan uraian tentang standar dan keselamatan: ASHRAE Standard 15 (safety sebagai benang merah bahasannya.</p>
+<p><strong>Catatan:</strong> Bab ini menjelaskan prinsip proteksi tekanan lebih menggunakan Pressure Relief Valve (PRV) dan rupture disc beserta rumus kapasitas pembuangan minimum untuk mencegah pecahnya bejana tekan.</p>
 
   <details>
-  <summary><h3>A. Pengertian standar dan keselamatan: ASHRAE Standard 15 (safety dan kedudukannya dalam bab ini</h3></summary>
+  <summary><h3>A. Fungsi dan posisi wajib perangkat pelepas tekanan (PRV)</h3></summary>
 
   <p><strong>Brief:</strong></p>
 
   <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan standar dan keselamatan: ASHRAE Standard 15 (safety secara tepat dalam rangkaian batas keabsahan uraian tentang standar dan keselamatan: ASHRAE Standard 15 (safety. Keberhasilan subbab ini tampak ketika pembaca mengerjakan ulang pokok standar tanpa membuka contoh dan mampu menyebutkan syarat yang membuat pengerjaannya sah.</p>
+  <p>Menjelaskan mengapa seluruh bejana tekan refrigerasi bervolume tertentu wajib dilindungi oleh perangkat pelepas tekanan tanpa katup penutup di antara bejana dan PRV (ASHRAE, 2024, Standard 15).</p>
 
   <h4>Poin bahasan</h4>
   <ul>
-    <li>Pokok pengertian standar dalam batas keabsahan uraian tentang standar dan keselamatan: ASHRAE Standard 15 (safety</li>
-    <li>Pokok keselamatan: ASHRAE Standard 15 (safety pada subbab ini</li>
-    <li>Pokok kedudukannya dalam bab ini pada subbab ini</li>
-    <li>Kerangka: psikrometri membaca kelembapan relatif dan titik embun udara; dimensi hitung terkait: R32 berpotensi pemanasan global lebih rendah dari R134a</li>
-    <li>Fokus bahasan: kesalahan tafsir yang paling sering muncul pada pokok ini</li>
+    <li>Mencegah pecahnya bejana tekan akibat tekanan berlebih (misalnya panas kebakaran eksternal atau kegagalan kondensor).</li>
+    <li>Dilarang keras memasang katup penutup tunggal (isolating valve) di antara bejana dan PRV yang dapat mengunci proteksi.</li>
+    <li>Bila diperlukan servis tanpa mematikan pabrik, gunakan katup pengalih tiga arah (three-way changeover valve) yang selalu menyambungkan minimal satu PRV aktif.</li>
+    <li>Setelan tekanan buka PRV tidak boleh melebihi tekanan kerja maksimum yang diizinkan (MWP / PS) bejana.</li>
+    <li>Dua tipe umum: pegas (spring-loaded PRV) yang menutup kembali dan keping pecah (rupture disc) sekali pakai.</li>
   </ul>
 
   <h4>Definisi &amp; notasi</h4>
-  <p>Definisi kerja yang dipakai sejak subbab ini: standar dan keselamatan: ASHRAE Standard 15 (safety dipahami mengikuti pakem kelompok Refrigerasi dan Tata Udara — ekspansi throttling berlangsung isentalpi. Unsur istilah yang menyusunnya (standar; keselamatan: ASHRAE Standard 15 (safety) diurai lebih dulu, sebab kekeliruan pada batas keabsahan uraian tentang standar dan keselamatan: ASHRAE Standard 15 (safety umumnya berawal dari istilah yang tertukar. Setiap lambang diperkenalkan bersama nama besaran dan satuannya, lalu dipertahankan maknanya sampai bab berakhir.</p>
+  <p>PRV adalah katup pengaman terakhir yang mengorbankan sejumlah refrigeran demi mencegah ledakan mekanis bejana bertekanan tinggi.</p>
 
   <h4>Rumus &amp; prosedur</h4>
-  <p>Prosedur pada standar dan keselamatan: ASHRAE Standard 15 (safety bertumpu pada pakem kelompok ini: kompresi uap: kompresor, kondensor, katup ekspansi, evaporator. Setiap pemakaiannya ditulis sebagai urutan langkah yang dapat diperiksa ulang oleh pembaca lain.</p>
-  <ul>
-    <li>Tulis ulang soal standar dan keselamatan: ASHRAE Standard 15 (safety dengan kalimat sendiri: apa datanya, apa yang dicari.</li>
-    <li>Periksa syarat berlakunya pakem pada data tersebut dan tuliskan alasan pemilihan kaidahnya di tepi pengerjaan.</li>
-    <li>Kerjakan substitusi tahap demi tahap tanpa melompat baris, jaga konsistensi satuan dan tanda pada setiap baris.</li>
-    <li>Tutup dengan uji balik: cocokkan hasil terhadap taksiran awal dan terhadap bunyi pertanyaan semula.</li>
-  </ul>
+  <p>Tekanan setel PRV <= Tekanan kerja maksimum bejana (MWP atau PS).</p>
+  <ol>
+    <li>Identifikasi seluruh bejana tekan dan nilai MWP/PS pada nameplate.</li>
+    <li>Tentukan tekanan setel PRV <= MWP.</li>
+    <li>Pastikan tidak ada katup penutup tunggal antara bejana dan PRV.</li>
+  </ol>
 
   <h4>Contoh &amp; latihan</h4>
-  <p>Satu contoh penuh membuka subbab ini: dari situasi batas keabsahan uraian tentang standar dan keselamatan: ASHRAE Standard 15 (safety diambil kasus yang memuat standar, lalu standar dan keselamatan: ASHRAE Standard 15 (safety dikerjakan mengikuti pakem psikrometri membaca kelembapan relatif dan titik embun udara sampai diperoleh hasil yang ditafsirkan maknanya dalam situasi tersebut.</p>
-  <ul>
-    <li>Latihan meniru: selesaikan kasus sejajar dengan mengganti data standar dari contoh, tanpa mengubah urutan langkahnya.</li>
-    <li>Latihan mengubah: susun ulang kasusnya sehingga standar dan keselamatan: ASHRAE Standard 15 (safety harus dimulai dari besaran yang berbeda, dan jelaskan penyesuaian langkahnya.</li>
-    <li>Latihan menilai: bandingkan dua pengerjaan yang sama-sama sampai ke jawaban; tentukan mana yang alasannya sah dan tulis dasar penilaiannya.</li>
-  </ul>
+  <p>Latihan: Seorang teknisi ingin memasang katup bola biasa di bawah PRV agar mudah melepas PRV untuk kalibrasi. Apakah ini diizinkan? Kunci jawaban: Tidak diizinkan; bila katup lupa dibuka kembali, bejana kehilangan seluruh proteksi tekanan lebih. Wajib memakai katup tiga arah dual-PRV.</p>
 
   <h4>Batas Cakupan</h4>
-  <p>Ruang lingkup subbab ini ialah pokok judulnya di dalam batas keabsahan uraian tentang standar dan keselamatan: ASHRAE Standard 15 (safety. Ruang subbab berikutnya ("Besaran penentu dan hubungan dasar standar dan keselamatan: ASHRAE Standard 15 (safety") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
+  <p>Perangkat pemutus elektronik (high-pressure cutout) tidak menggantikan kewajiban PRV mekanis.</p>
 
   <h4>Keterkaitan</h4>
-  <p>Sebagai subbab pembuka, standar dan keselamatan: ASHRAE Standard 15 (safety meletakkan bekal bagi seluruh rangkaian batas keabsahan uraian tentang standar dan keselamatan: ASHRAE Standard 15 (safety. Ke depan, hasilnya diteruskan ke "Besaran penentu dan hubungan dasar standar dan keselamatan: ASHRAE Standard 15 (safety", yang memakai pokok ini sebagai langkah awal pengerjaannya. Dalam susunan cabang Konversi Energi dan Termofluida, subbab ini menempati simpul yang menghubungkan batas keabsahan uraian tentang standar dan keselamatan: ASHRAE Standard 15 (safety dengan pakem COP = efek refrigerasi dibagi kerja kompresor; menguasainya membuat pakem-pakem tetangga dalam bab ini terbaca sebagai satu kesatuan.</p>
-
-  </details>
-
-  <details>
-  <summary><h3>B. Besaran penentu dan hubungan dasar standar dan keselamatan: ASHRAE Standard 15 (safety</h3></summary>
-
-  <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan standar dan keselamatan: ASHRAE Standard 15 (safety secara tepat dalam rangkaian batas keabsahan uraian tentang standar dan keselamatan: ASHRAE Standard 15 (safety. Keberhasilan subbab ini tampak ketika pembaca mengerjakan ulang pokok standar tanpa membuka contoh dan mampu menyebutkan syarat yang membuat pengerjaannya sah.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok besaran penentu dalam batas keabsahan uraian tentang standar dan keselamatan: ASHRAE Standard 15 (safety</li>
-    <li>Pokok hubungan dasar standar pada subbab ini</li>
-    <li>Pokok keselamatan: ASHRAE Standard 15 (safety pada subbab ini</li>
-    <li>Kerangka: ekspansi throttling berlangsung isentalpi; dimensi hitung terkait: kompresi uap: kompresor, kondensor, katup ekspansi, evaporator</li>
-    <li>Fokus bahasan: pengertian dan kedudukan pokok ini dalam babnya</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Subbab ini membuka dengan menegaskan arti standar dan keselamatan: ASHRAE Standard 15 (safety sebagaimana dirumuskan pakem kelompok Refrigerasi dan Tata Udara: beban pendinginan dinyatakan dalam ton refrigerasi. Pembaca dikenalkan pada kosakata pokoknya — standar; keselamatan: ASHRAE Standard 15 (safety — beserta notasi penulisannya sebelum masuk ke pengerjaan. Bila satu lambang muncul dalam dua konteks di batas keabsahan uraian tentang standar dan keselamatan: ASHRAE Standard 15 (safety, perbedaannya ditandai secara eksplisit agar tidak terbawa keliru ke subbab berikutnya.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Kaidah hitung yang mengatur standar dan keselamatan: ASHRAE Standard 15 (safety diringkas oleh pakem kelompok berikut: chiller R134a berkinerja COP ±5,87 menurut studi SNI 6390:2020. Subbab ini menurunkan kaidah itu dari definisi, lalu memakainya dalam prosedur baku berikut.</p>
-  <ul>
-    <li>Berangkat dari definisi standar dan keselamatan: ASHRAE Standard 15 (safety pada label sebelumnya, tuliskan hubungan yang menghubungkan besaran diketahui dengan yang ditanyakan.</li>
-    <li>Susun data ke bentuk yang diminta kaidah (samakan satuan, rapikan tanda, kelompokkan suku sejenis bila ada).</li>
-    <li>Jalankan prosedur baris demi baris; di setiap pergantian baris, sebutkan kaidah yang dipakai agar pengerjaan dapat diaudit.</li>
-    <li>Nilai hasil dengan dua cara: taksiran kewajaran dan pengerjaan balik dari jawaban menuju data awal.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Contoh terpandu pada subbab ini menuntaskan satu kasus standar dari awal sampai akhir: rumusan soal, penerapan pakem COP = efek refrigerasi dibagi kerja kompresor pada standar dan keselamatan: ASHRAE Standard 15 (safety, sampai penafsiran hasil — setiap baris hitungan diberi keterangan kaidah yang sedang dipakai.</p>
-  <ul>
-    <li>Kerjakan soal dengan pola contoh tetapi data standar yang baru; kunci hanya memuat hasil akhir, jadi langkah harus ditulis lengkap.</li>
-    <li>Buat satu soal setara tentang standar dan keselamatan: ASHRAE Standard 15 (safety dari konteks bab ini, tukarkan dengan pembaca lain, dan nilai pengerjaannya memakai daftar periksa subbab ini.</li>
-    <li>Tutup subbab dengan satu soal campuran yang memadukan subbab ini dengan subbab sebelumnya dalam bab yang sama.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Di sini batas keabsahan uraian tentang standar dan keselamatan: ASHRAE Standard 15 (safety dibatasi pada pokok judul subbab ini saja. Ruang subbab sebelumnya ("Pengertian standar dan keselamatan: ASHRAE Standard 15 (safety dan kedudukannya dalam bab ini") dan subbab berikutnya ("Bukti, data, dan contoh pendukung standar dan keselamatan: ASHRAE Standard 15 (safety") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Pengertian standar dan keselamatan: ASHRAE Standard 15 (safety dan kedudukannya dalam bab ini" sebagai bekal masuk; tanpa bekal itu, standar dan keselamatan: ASHRAE Standard 15 (safety kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Bukti, data, dan contoh pendukung standar dan keselamatan: ASHRAE Standard 15 (safety", yang memakai pokok ini sebagai langkah awal pengerjaannya. Kedudukan subbab ini pada cabang Konversi Energi dan Termofluida ditopang oleh pakem kompresi uap: kompresor, kondensor, katup ekspansi, evaporator; dari simpul itulah jalur belajar diteruskan ke pokok lain yang memakai hasil standar dan keselamatan: ASHRAE Standard 15 (safety sebagai bahan mentahnya.</p>
+  <p>Berhubungan erat dengan standar bejana tekan dan pengujian kekuatan Bab 9.</p>
 
   <h4>Kesalahan umum</h4>
-  <p>Notasi pada standar dan keselamatan: ASHRAE Standard 15 (safety rawan disalahbaca ketika lambang yang sama dipakai untuk dua makna berbeda saat konteksnya bergeser di dalam batas keabsahan uraian tentang standar dan keselamatan: ASHRAE Standard 15 (safety. Subbab ini menegaskan kembali arti tiap lambang saat pertama muncul, menekankan pakem chiller R134a berkinerja COP ±5,87 menurut studi SNI 6390:2020, dan menutup dengan daftar kekeliruan tulis yang wajib dihindari pembaca.</p>
+  <p>Menyamakan batas tekanan sakelar listrik (HP switch) dengan kewajiban mekanis PRV.</p>
 
   </details>
 
   <details>
-  <summary><h3>C. Bukti, data, dan contoh pendukung standar dan keselamatan: ASHRAE Standard 15 (safety</h3></summary>
+  <summary><h3>B. Menghitung kapasitas pembuangan minimum PRV</h3></summary>
 
   <p><strong>Brief:</strong></p>
 
   <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan standar dan keselamatan: ASHRAE Standard 15 (safety secara tepat dalam rangkaian batas keabsahan uraian tentang standar dan keselamatan: ASHRAE Standard 15 (safety. Pembaca dinyatakan tuntas bila sanggup memeriksa kewajaran hasil standar dan menunjukkan letak kekeliruan pada pengerjaan yang sengaja dibuat menyimpang.</p>
+  <p>Menghitung kapasitas laju pembuangan udara minimum C [lb/min] menggunakan rumus klasik ASHRAE 15 C = f * D * L untuk bejana tekan silindris (ASHRAE, 2024, Standard 15).</p>
 
   <h4>Poin bahasan</h4>
   <ul>
-    <li>Pokok bukti dalam batas keabsahan uraian tentang standar dan keselamatan: ASHRAE Standard 15 (safety</li>
-    <li>Pokok data pada subbab ini</li>
-    <li>Pokok dan contoh pendukung standar pada subbab ini</li>
-    <li>Kerangka: beban pendinginan dinyatakan dalam ton refrigerasi; dimensi hitung terkait: kompresi uap: kompresor, kondensor, katup ekspansi, evaporator</li>
-    <li>Fokus bahasan: pengertian dan kedudukan pokok ini dalam babnya</li>
+    <li>Rumus ASHRAE 15 (IP): C [lb udara/min] = f * D [ft] * L [ft].</li>
+    <li>Faktor f bergantung pada jenis refrigeran (misal f = 0,5 untuk amonia R-717; f = 1,0 untuk R-22/R-134a; f = 1,6 untuk R-410A; f = 2,5 untuk R-744/CO2).</li>
+    <li>D adalah diameter luar bejana [ft], L adalah panjang bejana [ft].</li>
+    <li>Pada satuan SI: C [kg udara/s] = f_SI * D [m] * L [m] (pastikan konversi faktor f benar).</li>
+    <li>Kapasitas terpasang PRV harus sama dengan atau lebih besar dari nilai C minimum tersebut.</li>
   </ul>
 
   <h4>Definisi &amp; notasi</h4>
-  <p>Subbab ini membuka dengan menegaskan arti standar dan keselamatan: ASHRAE Standard 15 (safety sebagaimana dirumuskan pakem kelompok Refrigerasi dan Tata Udara: COP = efek refrigerasi dibagi kerja kompresor. Unsur istilah yang menyusunnya (standar; keselamatan: ASHRAE Standard 15 (safety) diurai lebih dulu, sebab kekeliruan pada batas keabsahan uraian tentang standar dan keselamatan: ASHRAE Standard 15 (safety umumnya berawal dari istilah yang tertukar. Setiap lambang diperkenalkan bersama nama besaran dan satuannya, lalu dipertahankan maknanya sampai bab berakhir.</p>
+  <p>Rumus sederhana f kali D kali L mengaitkan ukuran luas permukaan bejana terhadap panas kebakaran maksimum yang dapat mendidihkan refrigeran di dalamnya.</p>
 
   <h4>Rumus &amp; prosedur</h4>
-  <p>Kaidah hitung yang mengatur standar dan keselamatan: ASHRAE Standard 15 (safety diringkas oleh pakem kelompok berikut: beban pendinginan dinyatakan dalam ton refrigerasi. Subbab ini menurunkan kaidah itu dari definisi, lalu memakainya dalam prosedur baku berikut.</p>
-  <ul>
-    <li>Berangkat dari definisi standar dan keselamatan: ASHRAE Standard 15 (safety pada label sebelumnya, tuliskan hubungan yang menghubungkan besaran diketahui dengan yang ditanyakan.</li>
-    <li>Susun data ke bentuk yang diminta kaidah (samakan satuan, rapikan tanda, kelompokkan suku sejenis bila ada).</li>
-    <li>Jalankan prosedur baris demi baris; di setiap pergantian baris, sebutkan kaidah yang dipakai agar pengerjaan dapat diaudit.</li>
-    <li>Nilai hasil dengan dua cara: taksiran kewajaran dan pengerjaan balik dari jawaban menuju data awal.</li>
-  </ul>
+  <p>C [lb/min] = f * D [ft] * L [ft] (ASHRAE 15).</p>
+  <ol>
+    <li>Catat diameter luar D dan panjang L bejana dari gambar teknis.</li>
+    <li>Ambil faktor f resmi untuk refrigeran terkait.</li>
+    <li>Hitung C minimum dan pilih PRV dengan kapasitas >= C.</li>
+  </ol>
 
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh terpandu pada subbab ini menuntaskan satu kasus standar dari awal sampai akhir: rumusan soal, penerapan pakem chiller R134a berkinerja COP ±5,87 menurut studi SNI 6390:2020 pada standar dan keselamatan: ASHRAE Standard 15 (safety, sampai penafsiran hasil — setiap baris hitungan diberi keterangan kaidah yang sedang dipakai.</p>
-  <ul>
-    <li>Kerjakan soal dengan pola contoh tetapi data standar yang baru; kunci hanya memuat hasil akhir, jadi langkah harus ditulis lengkap.</li>
-    <li>Buat satu soal setara tentang standar dan keselamatan: ASHRAE Standard 15 (safety dari konteks bab ini, tukarkan dengan pembaca lain, dan nilai pengerjaannya memakai daftar periksa subbab ini.</li>
-    <li>Tutup subbab dengan satu soal campuran yang memadukan subbab ini dengan subbab sebelumnya dalam bab yang sama.</li>
-  </ul>
+  <p>Latihan: Sebuah receiver refrigeran R-134a (f = 1,0) memiliki diameter luar D = 2 ft dan panjang L = 6 ft. Hitung kapasitas pembuangan minimum udara C menurut ASHRAE 15. Kunci jawaban: C = 1,0 * 2 * 6 = 12 lb/min udara.</p>
 
   <h4>Batas Cakupan</h4>
-  <p>Subbab ini hanya membahas pokok pada judulnya dalam batas keabsahan uraian tentang standar dan keselamatan: ASHRAE Standard 15 (safety. Ruang subbab sebelumnya ("Besaran penentu dan hubungan dasar standar dan keselamatan: ASHRAE Standard 15 (safety") dan subbab berikutnya ("Salah tafsir yang lazim mengenai standar dan keselamatan: ASHRAE Standard 15 (safety") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
+  <p>Nilai faktor f spesifik harus selalu diverifikasi pada edisi terbaru tabel ASHRAE 15.</p>
 
   <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Besaran penentu dan hubungan dasar standar dan keselamatan: ASHRAE Standard 15 (safety" sebagai bekal masuk; tanpa bekal itu, standar dan keselamatan: ASHRAE Standard 15 (safety kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Salah tafsir yang lazim mengenai standar dan keselamatan: ASHRAE Standard 15 (safety", yang memakai pokok ini sebagai langkah awal pengerjaannya. Kedudukan subbab ini pada cabang Konversi Energi dan Termofluida ditopang oleh pakem kompresi uap: kompresor, kondensor, katup ekspansi, evaporator; dari simpul itulah jalur belajar diteruskan ke pokok lain yang memakai hasil standar dan keselamatan: ASHRAE Standard 15 (safety sebagai bahan mentahnya.</p>
-
-  </details>
-
-  <details>
-  <summary><h3>D. Salah tafsir yang lazim mengenai standar dan keselamatan: ASHRAE Standard 15 (safety</h3></summary>
-
-  <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan standar dan keselamatan: ASHRAE Standard 15 (safety secara tepat dalam rangkaian batas keabsahan uraian tentang standar dan keselamatan: ASHRAE Standard 15 (safety. Pada akhir subbab, pembaca sanggup membedakan standar dari keselamatan: ASHRAE Standard 15 (safety dan memilih pendekatan yang tepat untuk masing-masing di dalam batas keabsahan uraian tentang standar dan keselamatan: ASHRAE Standard 15 (safety.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok salah tafsir yang lazim mengenai standar dalam batas keabsahan uraian tentang standar dan keselamatan: ASHRAE Standard 15 (safety</li>
-    <li>Pokok keselamatan: ASHRAE Standard 15 (safety pada subbab ini</li>
-    <li>Kerangka: beban pendinginan dinyatakan dalam ton refrigerasi; dimensi hitung terkait: ekspansi throttling berlangsung isentalpi</li>
-    <li>Fokus bahasan: penerapannya pada contoh dalam bab yang sama</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Subbab ini membuka dengan menegaskan arti standar dan keselamatan: ASHRAE Standard 15 (safety sebagaimana dirumuskan pakem kelompok Refrigerasi dan Tata Udara: kompresi uap: kompresor, kondensor, katup ekspansi, evaporator. Unsur istilah yang menyusunnya (standar; keselamatan: ASHRAE Standard 15 (safety) diurai lebih dulu, sebab kekeliruan pada batas keabsahan uraian tentang standar dan keselamatan: ASHRAE Standard 15 (safety umumnya berawal dari istilah yang tertukar. Setiap lambang diperkenalkan bersama nama besaran dan satuannya, lalu dipertahankan maknanya sampai bab berakhir.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Kaidah hitung yang mengatur standar dan keselamatan: ASHRAE Standard 15 (safety diringkas oleh pakem kelompok berikut: chiller R134a berkinerja COP ±5,87 menurut studi SNI 6390:2020. Subbab ini menurunkan kaidah itu dari definisi, lalu memakainya dalam prosedur baku berikut.</p>
-  <ul>
-    <li>Berangkat dari definisi standar dan keselamatan: ASHRAE Standard 15 (safety pada label sebelumnya, tuliskan hubungan yang menghubungkan besaran diketahui dengan yang ditanyakan.</li>
-    <li>Susun data ke bentuk yang diminta kaidah (samakan satuan, rapikan tanda, kelompokkan suku sejenis bila ada).</li>
-    <li>Jalankan prosedur baris demi baris; di setiap pergantian baris, sebutkan kaidah yang dipakai agar pengerjaan dapat diaudit.</li>
-    <li>Nilai hasil dengan dua cara: taksiran kewajaran dan pengerjaan balik dari jawaban menuju data awal.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Contoh terpandu pada subbab ini menuntaskan satu kasus standar dari awal sampai akhir: rumusan soal, penerapan pakem psikrometri membaca kelembapan relatif dan titik embun udara pada standar dan keselamatan: ASHRAE Standard 15 (safety, sampai penafsiran hasil — setiap baris hitungan diberi keterangan kaidah yang sedang dipakai.</p>
-  <ul>
-    <li>Kerjakan soal dengan pola contoh tetapi data standar yang baru; kunci hanya memuat hasil akhir, jadi langkah harus ditulis lengkap.</li>
-    <li>Buat satu soal setara tentang standar dan keselamatan: ASHRAE Standard 15 (safety dari konteks bab ini, tukarkan dengan pembaca lain, dan nilai pengerjaannya memakai daftar periksa subbab ini.</li>
-    <li>Tutup subbab dengan satu soal campuran yang memadukan subbab ini dengan subbab sebelumnya dalam bab yang sama.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Ruang lingkup subbab ini ialah pokok judulnya di dalam batas keabsahan uraian tentang standar dan keselamatan: ASHRAE Standard 15 (safety. Ruang subbab sebelumnya ("Bukti, data, dan contoh pendukung standar dan keselamatan: ASHRAE Standard 15 (safety") dan subbab berikutnya ("Pertanyaan terbuka terkait standar dan keselamatan: ASHRAE Standard 15 (safety") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Bukti, data, dan contoh pendukung standar dan keselamatan: ASHRAE Standard 15 (safety" sebagai bekal masuk; tanpa bekal itu, standar dan keselamatan: ASHRAE Standard 15 (safety kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Pertanyaan terbuka terkait standar dan keselamatan: ASHRAE Standard 15 (safety", yang memakai pokok ini sebagai langkah awal pengerjaannya. Kedudukan subbab ini pada cabang Konversi Energi dan Termofluida ditopang oleh pakem beban pendinginan dinyatakan dalam ton refrigerasi; dari simpul itulah jalur belajar diteruskan ke pokok lain yang memakai hasil standar dan keselamatan: ASHRAE Standard 15 (safety sebagai bahan mentahnya.</p>
+  <p>Menentukan ukuran lubang masuk dan saluran pipa buang PRV di subbab D.</p>
 
   <h4>Kesalahan umum</h4>
-  <p>Notasi pada standar dan keselamatan: ASHRAE Standard 15 (safety rawan disalahbaca ketika lambang yang sama dipakai untuk dua makna berbeda saat konteksnya bergeser di dalam batas keabsahan uraian tentang standar dan keselamatan: ASHRAE Standard 15 (safety. Subbab ini menegaskan kembali arti tiap lambang saat pertama muncul, menekankan pakem chiller R134a berkinerja COP ±5,87 menurut studi SNI 6390:2020, dan menutup dengan daftar kekeliruan tulis yang wajib dihindari pembaca.</p>
+  <p>Memasukkan diameter dan panjang dalam meter ke dalam faktor f versi satuan IP.</p>
 
   </details>
 
   <details>
-  <summary><h3>E. Pertanyaan terbuka terkait standar dan keselamatan: ASHRAE Standard 15 (safety</h3></summary>
+  <summary><h3>C. PRV tunggal vs sistem dual-PRV dan rupture disc seri</h3></summary>
 
   <p><strong>Brief:</strong></p>
 
   <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan standar dan keselamatan: ASHRAE Standard 15 (safety secara tepat dalam rangkaian batas keabsahan uraian tentang standar dan keselamatan: ASHRAE Standard 15 (safety. Keberhasilan subbab ini tampak ketika pembaca mengerjakan ulang pokok standar tanpa membuka contoh dan mampu menyebutkan syarat yang membuat pengerjaannya sah.</p>
+  <p>Memilih konfigurasi PRV tunggal, dual-PRV dengan katup tiga arah, atau kombinasi rupture disc + PRV seri untuk mencegah kebocoran kecil dan memudahkan perawatan (ISO, 2014, ISO 5149-2).</p>
 
   <h4>Poin bahasan</h4>
   <ul>
-    <li>Pokok pertanyaan terbuka terkait standar dalam batas keabsahan uraian tentang standar dan keselamatan: ASHRAE Standard 15 (safety</li>
-    <li>Pokok keselamatan: ASHRAE Standard 15 (safety pada subbab ini</li>
-    <li>Kerangka: COP = efek refrigerasi dibagi kerja kompresor; dimensi hitung terkait: ekspansi throttling berlangsung isentalpi</li>
-    <li>Fokus bahasan: kesalahan tafsir yang paling sering muncul pada pokok ini</li>
+    <li>Dual-PRV pada katup tiga arah memungkinkan penggantian/kalibrasi satu PRV sementara PRV kedua tetap melindungi bejana.</li>
+    <li>Kombinasi rupture disc di bawah PRV: menjaga kekedapan sempurna selama operasi normal dan melindungi dudukan PRV dari korosi.</li>
+    <li>Celah di antara rupture disc dan PRV wajib dilengkapi pengukur tekanan/indikator kebocoran (tell-tale gauge) agar keping yang pecah dini langsung ketahuan.</li>
+    <li>Rupture disc tunggal jarang dipakai pada sistem besar karena membuang seluruh muatan hingga kosong setelah aktif.</li>
+    <li>Makin besar ukuran bejana, makin besar manfaat penggunaan konfigurasi dual-PRV.</li>
   </ul>
 
   <h4>Definisi &amp; notasi</h4>
-  <p>Subbab ini membuka dengan menegaskan arti standar dan keselamatan: ASHRAE Standard 15 (safety sebagaimana dirumuskan pakem kelompok Refrigerasi dan Tata Udara: ekspansi throttling berlangsung isentalpi. Istilah penyusunnya — standar; keselamatan: ASHRAE Standard 15 (safety — didefinisikan satu per satu sebelum dipakai, dan istilah yang mirip tetapi berlainan makna ditegaskan batasnya terhadap pokok tetangga di dalam batas keabsahan uraian tentang standar dan keselamatan: ASHRAE Standard 15 (safety. Notasi serta singkatan ditulis lengkap saat pertama kali muncul (nama besaran, simbol, dan satuannya bila ada), kemudian dipakai secara konsisten sampai akhir bab; lambang yang sama tidak dibiarkan bergeser arti antar subbab.</p>
+  <p>Indikator tekanan tell-tale di antara rupture disc dan PRV mencegah tekanan jebakan yang bisa membuat keping pecah gagal terbuka di tekanan yang benar.</p>
 
   <h4>Rumus &amp; prosedur</h4>
-  <p>Kaidah hitung yang mengatur standar dan keselamatan: ASHRAE Standard 15 (safety diringkas oleh pakem kelompok berikut: R32 berpotensi pemanasan global lebih rendah dari R134a. Subbab ini menurunkan kaidah itu dari definisi, lalu memakainya dalam prosedur baku berikut.</p>
-  <ul>
-    <li>Berangkat dari definisi standar dan keselamatan: ASHRAE Standard 15 (safety pada label sebelumnya, tuliskan hubungan yang menghubungkan besaran diketahui dengan yang ditanyakan.</li>
-    <li>Susun data ke bentuk yang diminta kaidah (samakan satuan, rapikan tanda, kelompokkan suku sejenis bila ada).</li>
-    <li>Jalankan prosedur baris demi baris; di setiap pergantian baris, sebutkan kaidah yang dipakai agar pengerjaan dapat diaudit.</li>
-    <li>Nilai hasil dengan dua cara: taksiran kewajaran dan pengerjaan balik dari jawaban menuju data awal.</li>
-  </ul>
+  <p>Konfigurasi seri: Bejana -> Rupture Disc -> Tell-tale Gauge -> PRV -> Pipa Buang.</p>
+  <ol>
+    <li>Evaluasi kebutuhan operasional kontinyu pabrik.</li>
+    <li>Pilih dual-PRV bila shutdown pabrik terlalu mahal.</li>
+    <li>Sertakan tell-tale gauge bila memakai rupture disc seri.</li>
+  </ol>
 
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh terpandu pada subbab ini menuntaskan satu kasus standar dari awal sampai akhir: rumusan soal, penerapan pakem beban pendinginan dinyatakan dalam ton refrigerasi pada standar dan keselamatan: ASHRAE Standard 15 (safety, sampai penafsiran hasil — setiap baris hitungan diberi keterangan kaidah yang sedang dipakai.</p>
-  <ul>
-    <li>Kerjakan soal dengan pola contoh tetapi data standar yang baru; kunci hanya memuat hasil akhir, jadi langkah harus ditulis lengkap.</li>
-    <li>Buat satu soal setara tentang standar dan keselamatan: ASHRAE Standard 15 (safety dari konteks bab ini, tukarkan dengan pembaca lain, dan nilai pengerjaannya memakai daftar periksa subbab ini.</li>
-    <li>Tutup subbab dengan satu soal campuran yang memadukan subbab ini dengan subbab sebelumnya dalam bab yang sama.</li>
-  </ul>
+  <p>Latihan: Mengapa ruang kecil di antara rupture disc dan PRV yang dipasang seri tidak boleh dibiarkan tanpa indikator tekanan? Kunci jawaban: Bila ada kebocoran mikro pada keping, tekanan terjebak akan menaikkan tekanan balik sehingga keping baru pecah di atas batas aman bejana.</p>
 
   <h4>Batas Cakupan</h4>
-  <p>Ruang lingkup subbab ini ialah pokok judulnya di dalam batas keabsahan uraian tentang standar dan keselamatan: ASHRAE Standard 15 (safety. Ruang subbab sebelumnya ("Salah tafsir yang lazim mengenai standar dan keselamatan: ASHRAE Standard 15 (safety") dan subbab berikutnya ("Teknik pengukuran yang terkait dengan standar dan keselamatan: ASHRAE Standard 15 (safety") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
+  <p>Periksa apakah setiap PRV memiliki masa pakai kalibrasi atau jadwal ganti resmi (umumnya 5 tahun).</p>
 
   <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Salah tafsir yang lazim mengenai standar dan keselamatan: ASHRAE Standard 15 (safety" sebagai bekal masuk; tanpa bekal itu, standar dan keselamatan: ASHRAE Standard 15 (safety kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Teknik pengukuran yang terkait dengan standar dan keselamatan: ASHRAE Standard 15 (safety", yang memakai pokok ini sebagai langkah awal pengerjaannya. Kedudukan subbab ini pada cabang Konversi Energi dan Termofluida ditopang oleh pakem COP = efek refrigerasi dibagi kerja kompresor; dari simpul itulah jalur belajar diteruskan ke pokok lain yang memakai hasil standar dan keselamatan: ASHRAE Standard 15 (safety sebagai bahan mentahnya.</p>
-
-  </details>
-
-  <details>
-  <summary><h3>F. Teknik pengukuran yang terkait dengan standar dan keselamatan: ASHRAE Standard 15 (safety</h3></summary>
-
-  <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan standar dan keselamatan: ASHRAE Standard 15 (safety secara tepat dalam rangkaian batas keabsahan uraian tentang standar dan keselamatan: ASHRAE Standard 15 (safety. Tujuan ini terukur dari langkah tertulis yang lengkap pada soal setara mengenai standar — bukan dari jawaban akhir yang ditebak tanpa alasan.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok teknik pengukuran yang terkait dengan standar dalam batas keabsahan uraian tentang standar dan keselamatan: ASHRAE Standard 15 (safety</li>
-    <li>Pokok keselamatan: ASHRAE Standard 15 (safety pada subbab ini</li>
-    <li>Kerangka: ekspansi throttling berlangsung isentalpi; kerangka kerja terkait: COP = efek refrigerasi dibagi kerja kompresor</li>
-    <li>Fokus bahasan: pengertian dan kedudukan pokok ini dalam babnya</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Definisi kerja yang dipakai sejak subbab ini: standar dan keselamatan: ASHRAE Standard 15 (safety dipahami mengikuti pakem kelompok Refrigerasi dan Tata Udara — COP = efek refrigerasi dibagi kerja kompresor. Istilah penyusunnya — standar; keselamatan: ASHRAE Standard 15 (safety — didefinisikan satu per satu sebelum dipakai, dan istilah yang mirip tetapi berlainan makna ditegaskan batasnya terhadap pokok tetangga di dalam batas keabsahan uraian tentang standar dan keselamatan: ASHRAE Standard 15 (safety. Notasi serta singkatan ditulis lengkap saat pertama kali muncul (nama besaran, simbol, dan satuannya bila ada), kemudian dipakai secara konsisten sampai akhir bab; lambang yang sama tidak dibiarkan bergeser arti antar subbab.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Prosedur pada standar dan keselamatan: ASHRAE Standard 15 (safety bertumpu pada pakem kelompok ini: beban pendinginan dinyatakan dalam ton refrigerasi. Setiap pemakaiannya ditulis sebagai urutan langkah yang dapat diperiksa ulang oleh pembaca lain.</p>
-  <ul>
-    <li>Tulis ulang soal standar dan keselamatan: ASHRAE Standard 15 (safety dengan kalimat sendiri: apa datanya, apa yang dicari.</li>
-    <li>Periksa syarat berlakunya pakem pada data tersebut dan tuliskan alasan pemilihan kaidahnya di tepi pengerjaan.</li>
-    <li>Kerjakan substitusi tahap demi tahap tanpa melompat baris, jaga konsistensi satuan dan tanda pada setiap baris.</li>
-    <li>Tutup dengan uji balik: cocokkan hasil terhadap taksiran awal dan terhadap bunyi pertanyaan semula.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Satu contoh penuh membuka subbab ini: dari situasi batas keabsahan uraian tentang standar dan keselamatan: ASHRAE Standard 15 (safety diambil kasus yang memuat standar, lalu standar dan keselamatan: ASHRAE Standard 15 (safety dikerjakan mengikuti pakem chiller R134a berkinerja COP ±5,87 menurut studi SNI 6390:2020 sampai diperoleh hasil yang ditafsirkan maknanya dalam situasi tersebut.</p>
-  <ul>
-    <li>Latihan meniru: selesaikan kasus sejajar dengan mengganti data standar dari contoh, tanpa mengubah urutan langkahnya.</li>
-    <li>Latihan mengubah: susun ulang kasusnya sehingga standar dan keselamatan: ASHRAE Standard 15 (safety harus dimulai dari besaran yang berbeda, dan jelaskan penyesuaian langkahnya.</li>
-    <li>Latihan menilai: bandingkan dua pengerjaan yang sama-sama sampai ke jawaban; tentukan mana yang alasannya sah dan tulis dasar penilaiannya.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Subbab ini hanya membahas pokok pada judulnya dalam batas keabsahan uraian tentang standar dan keselamatan: ASHRAE Standard 15 (safety. Ruang subbab sebelumnya ("Pertanyaan terbuka terkait standar dan keselamatan: ASHRAE Standard 15 (safety") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Pertanyaan terbuka terkait standar dan keselamatan: ASHRAE Standard 15 (safety" sebagai bekal masuk; tanpa bekal itu, standar dan keselamatan: ASHRAE Standard 15 (safety kehilangan titik berangkatnya. Sebagai subbab penutup bab, pokok ini merangkum bekal batas keabsahan uraian tentang standar dan keselamatan: ASHRAE Standard 15 (safety untuk dipakai pada bab berikutnya, "Salah tafsir yang lazim tentang machinery room dan ventilasi". Dalam susunan cabang Konversi Energi dan Termofluida, subbab ini menempati simpul yang menghubungkan batas keabsahan uraian tentang standar dan keselamatan: ASHRAE Standard 15 (safety dengan pakem ekspansi throttling berlangsung isentalpi; menguasainya membuat pakem-pakem tetangga dalam bab ini terbaca sebagai satu kesatuan.</p>
+  <p>Menjadi standar desain pabrik pendingin besar dan chiller sentrifugal.</p>
 
   <h4>Kesalahan umum</h4>
-  <p>Pada standar dan keselamatan: ASHRAE Standard 15 (safety, kekeliruan khas pembaca adalah tertukar antara standar dan keselamatan: ASHRAE Standard 15 (safety, serta lalai menuliskan satuan atau tanda pada hasil antara. Karena itu subbab ini meletakkan dua pengerjaan berdampingan — yang keliru dan yang benar — dan meminta pembaca menemukan baris pertama yang menyimpang sebelum membaca perbaikannya.</p>
+  <p>Menganggap kedua PRV pada katup tiga arah bekerja bersamaan saat menghitung kapasitas tunggal.</p>
+
+  </details>
+
+  <details>
+  <summary><h3>D. Perancangan jalur pipa pembuangan PRV</h3></summary>
+
+  <p><strong>Brief:</strong></p>
+
+  <h4>Tujuan</h4>
+  <p>Menentukan arah pelepasan, diameter minimum, dan batas penurunan tekanan pipa pembuangan PRV agar aliran pembuangan tidak tercekik (backpressure) (ASHRAE, 2024, Standard 15).</p>
+
+  <h4>Poin bahasan</h4>
+  <ul>
+    <li>Pipa buang PRV wajib diarahkan ke luar ruangan pada lokasi aman, tidak boleh membuang ke ruang mesin (kecuali pengecualian muatan sangat kecil).</li>
+    <li>Diameter pipa tidak boleh lebih kecil dari ukuran outlet PRV; untuk pipa panjang sering perlu diperbesar agar backpressure tidak berlebih.</li>
+    <li>Pemasangan pipa header gabungan untuk beberapa PRV harus memakai kapasitas jumlah atau desain sesuai ASHRAE 15.</li>
+    <li>Sediakan lubang drainase kecil di titik terendah pipa agar air hujan tidak menggenang dan membeku atau menimbulkan karat.</li>
+    <li>Ujung pipa mengarah menjauh dari jendela, intake udara, dan pekerja.</li>
+  </ul>
+
+  <h4>Definisi &amp; notasi</h4>
+  <p>Pipa pembuangan yang terlalu kecil atau terlalu panjang dapat mencekik aliran gas sehingga katup PRV gagal membuka penuh saat darurat.</p>
+
+  <h4>Rumus &amp; prosedur</h4>
+  <p>Syarat pipa buang: D_pipa >= D_outlet_PRV ; Backpressure <= batas aman PRV.</p>
+  <ol>
+    <li>Hitung panjang ekuivalen pipa termasuk siku.</li>
+    <li>Verifikasi bahwa penurunan tekanan berada dalam batas aman PRV.</li>
+    <li>Pastikan ujung keluar mengarah ke area aman terbuka.</li>
+  </ol>
+
+  <h4>Contoh &amp; latihan</h4>
+  <p>Latihan: Mengapa pipa pembuangan PRV vertikal yang keluar ke atap terbuka perlu dilengkapi lubang drainase kecil atau tutup pelindung hujan ringan? Kunci jawaban: Untuk mencegah air hujan masuk, menggenang di atas katup PRV, memicu karat macet, atau membeku menyumbat pipa.</p>
+
+  <h4>Batas Cakupan</h4>
+  <p>Gunakan penopang pipa kuat karena gaya dorong reaksi saat PRV menyembur sangat besar.</p>
+
+  <h4>Keterkaitan</h4>
+  <p>Selaras dengan prinsip pembuangan ventilasi darurat di Bab 6.</p>
+
+  <h4>Kesalahan umum</h4>
+  <p>Menggabungkan banyak pipa buang PRV ke satu pipa kecil yang sama.</p>
+
+  </details>
+
+  <details>
+  <summary><h3>E. Jadwal kalibrasi ulang dan penggantian PRV</h3></summary>
+
+  <p><strong>Brief:</strong></p>
+
+  <h4>Tujuan</h4>
+  <p>Menetapkan tata cara pemeliharaan preventif PRV sesuai rekomendasi pabrikan dan standar industri (penggantian atau re-set setiap 5 tahun) (ISO, 2014, ISO 5149-4).</p>
+
+  <h4>Poin bahasan</h4>
+  <ul>
+    <li>PRV tidak boleh disetel ulang sembarangan di lapangan oleh personel tak berwenang; segel pabrik harus tetap utuh.</li>
+    <li>Segel rusak atau PRV yang pernah aktif menyembur wajib diperiksa atau diganti karena dudukan karet bisa rusak.</li>
+    <li>Praktik umum industri: penggantian atau pengujian ulang di bengkel berlisensi setiap 5 tahun sekali.</li>
+    <li>Catat nomor seri, tanggal pasang, dan tekanan setel pada log book sistem.</li>
+    <li>Saat mengganti PRV, pastikan kapasitas C dan tekanan setel identik atau sesuai desain terbaru.</li>
+  </ul>
+
+  <h4>Definisi &amp; notasi</h4>
+  <p>PRV yang telah terpasang lebih dari 5 tahun bisa mengalami pengerasan seal atau lengket dudukan sehingga menyimpang dari tekanan bukanya.</p>
+
+  <h4>Rumus &amp; prosedur</h4>
+  <p>Siklus ganti/uji umum: setiap 5 tahun atau segera setelah pernah aktif/rusak segel.</p>
+  <ol>
+    <li>Periksa keutuhan segel dan tanggal uji pada label PRV.</li>
+    <li>Ganti unit yang pernah aktif atau melewati batas waktu pakai.</li>
+    <li>Perbarui catatan log book setelah pemasangan.</li>
+  </ol>
+
+  <h4>Contoh &amp; latihan</h4>
+  <p>Latihan: Sebuah PRV baru saja terbuka saat terjadi masalah kondensor lalu menutup kembali, tetapi kini terdengar desis kebocoran halus. Apa tindakan yang benar? Kunci jawaban: PRV wajib dijadwalkan diganti atau diservis ulang karena dudukan seal sudah tergores atau kemasukan kotoran sehingga tidak lagi kedap.</p>
+
+  <h4>Batas Cakupan</h4>
+  <p>Juga periksa tanggal kadaluarsa pada sertifikat uji pabrikan bila disimpan lama di gudang.</p>
+
+  <h4>Keterkaitan</h4>
+  <p>Menjadi bagian inspeksi pemeliharaan di Bab 16 dan Bab 17.</p>
+
+  <h4>Kesalahan umum</h4>
+  <p>Menutup ujung pipa buang PRV yang bocor halus menggunakan sumbat ulir (plug).</p>
 
   </details>
 
 </details>
 
 <details>
-<summary><h2>Bab 9: Salah tafsir yang lazim tentang machinery room dan ventilasi</h2></summary>
+<summary><h2>Bab 9: Bejana Tekan, Pengujian Kekuatan, dan Uji Kebocoran</h2></summary>
 
-<p><em>Konteks bab:</em> Bab ini berada dalam buku "Standar dan Keselamatan Tata Udara: ASHRAE 15, ISO 5149" (Bidang Teknik Mesin, cabang Konversi Energi dan Termofluida, kelompok Refrigerasi dan Tata Udara). Isi bab bergerak melalui pengertian machinery room dan ventilasi dan kedudukannya dalam bab ini; Besaran penentu dan hubungan dasar machinery room dan ventilasi; Salah tafsir yang lazim mengenai machinery room dan ventilasi; Pertanyaan terbuka terkait machinery room dan ventilasi. Uraian lengkapnya mengikuti Batas Cakupan buku yang tertulis pada awal berkas, dengan salah tafsir yang lazim tentang machinery room dan ventilasi sebagai benang merah bahasannya.</p>
+<p><strong>Catatan:</strong> Bab ini menguraikan kode konstruksi bejana tekan, pemipaan, serta prosedur pengujian kekuatan tekanan (strength test) dan uji kekedapan (leak test) sebelum pengisian refrigeran.</p>
 
   <details>
-  <summary><h3>A. Pengertian machinery room dan ventilasi dan kedudukannya dalam bab ini</h3></summary>
+  <summary><h3>A. Kode konstruksi bejana tekan (ASME BPVC Sec VIII / PED)</h3></summary>
 
   <p><strong>Brief:</strong></p>
 
   <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan machinery room dan ventilasi secara tepat dalam rangkaian salah tafsir yang lazim tentang machinery room dan ventilasi. Pada akhir subbab, pembaca sanggup membedakan machinery room dari ventilasi dan memilih pendekatan yang tepat untuk masing-masing di dalam salah tafsir yang lazim tentang machinery room dan ventilasi.</p>
+  <p>Menjelaskan peran kode bejana tekan internasional (seperti ASME Section VIII Div. 1 atau PED Eropa) sebagai syarat dasar penerimaan kondensor, evaporator, dan receiver (ISO, 2014, ISO 5149-2).</p>
 
   <h4>Poin bahasan</h4>
   <ul>
-    <li>Pokok pengertian machinery room dalam salah tafsir yang lazim tentang machinery room dan ventilasi</li>
-    <li>Pokok ventilasi pada subbab ini</li>
-    <li>Pokok kedudukannya dalam bab ini pada subbab ini</li>
-    <li>Kerangka: beban pendinginan dinyatakan dalam ton refrigerasi; dimensi hitung terkait: chiller R134a berkinerja COP ±5,87 menurut studi SNI 6390:2020</li>
-    <li>Fokus bahasan: pengertian dan kedudukan pokok ini dalam babnya</li>
+    <li>Bejana tekan berdiameter di atas batas kode (umumnya D_i > 6 inci atau volume x tekanan melampaui ambang) wajib memenuhi standar bejana tekan.</li>
+    <li>Sertifikasi utama: stempel ASME U (Amerika Utara) atau tanda CE/PED (Eropa).</li>
+    <li>Pelat nama (nameplate) wajib memuat tekanan kerja maksimum (MWP/PS), suhu minimum/maksimum, nomor seri, dan tahun pembuatan.</li>
+    <li>Perbedaan tekanan sisi tinggi (high-side) dan sisi rendah (low-side) ditentukan jelas pada desain.</li>
+    <li>Salinan sertifikat pabrikan (Manufacturer's Data Report) disimpan permanen oleh pemilik gedung.</li>
   </ul>
 
   <h4>Definisi &amp; notasi</h4>
-  <p>Pengertian pokok yang dikunci di subbab ini ialah machinery room dan ventilasi, dibaca persis dalam pakem kelompok Refrigerasi dan Tata Udara: chiller R134a berkinerja COP ±5,87 menurut studi SNI 6390:2020. Unsur istilah yang menyusunnya (machinery room; ventilasi) diurai lebih dulu, sebab kekeliruan pada salah tafsir yang lazim tentang machinery room dan ventilasi umumnya berawal dari istilah yang tertukar. Setiap lambang diperkenalkan bersama nama besaran dan satuannya, lalu dipertahankan maknanya sampai bab berakhir.</p>
+  <p>Tidak satu pun insinyur boleh merancang atau membeli tangki penampung refrigeran tanpa sertifikasi kode bejana tekan yang sah.</p>
 
   <h4>Rumus &amp; prosedur</h4>
-  <p>Rumus tumpuan subbab ini adalah pakem kelompok berikut: beban pendinginan dinyatakan dalam ton refrigerasi. Hubungan itu dipakai hanya setelah syarat pada data terpenuhi, bukan dihafal lepas dari konteks machinery room dan ventilasi.</p>
-  <ul>
-    <li>Catat besaran yang diketahui dan yang ditanyakan pada machinery room dan ventilasi, lengkap dengan satuan dan tandanya.</li>
-    <li>Tentukan kaidah dari pakem di atas yang syaratnya cocok dengan data; bila syaratnya tidak terpenuhi, kembali ke definisi pada label sebelumnya.</li>
-    <li>Ganti nilai ke dalam rumus selangkah demi selangkah — satu baris untuk satu operasi — supaya titik kekeliruan mudah dilacak.</li>
-    <li>Periksa hasil dengan taksiran kasar dan dengan memasukkannya kembali ke hubungan awal; hasil baru diterima bila kedua pemeriksaan itu lolos.</li>
-  </ul>
+  <p>Verifikasi nameplate: [Kode Stamp | PS/MWP | TS min/max | No. Seri | Tahun].</p>
+  <ol>
+    <li>Periksa kesesuaian stempel kode dengan regulasi lokal.</li>
+    <li>Cocokkan nilai PS/MWP nameplate terhadap tekanan desain sisi tinggi/rendah.</li>
+    <li>Arsipkan sertifikat uji pabrik dalam berkas serah terima.</li>
+  </ol>
 
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh yang dikerjakan sampai tuntas memakai sebuah soal terstruktur tentang salah tafsir yang lazim tentang machinery room dan ventilasi yang memuat machinery room: diketahui dan ditanyakan ditulis lebih dulu, pakem R32 berpotensi pemanasan global lebih rendah dari R134a diterapkan pada machinery room dan ventilasi baris demi baris disertai alasan tiap langkah, dan hasil akhirnya ditafsirkan kembali ke bunyi soal — tidak berhenti pada angka.</p>
-  <ul>
-    <li>Soal tiruan: kerjakan kembali contoh dengan data pada machinery room diganti; selesaikan sebelum membuka pembahasan.</li>
-    <li>Soal ubahan: tukar besaran yang ditanyakan pada machinery room dan ventilasi, lalu tunjukkan langkah mana yang berubah karenanya.</li>
-    <li>Soal penalaran: periksa pengerjaan teman yang disediakan di subbab ini, temukan baris pertamanya yang keliru, dan perbaiki dengan alasan tertulis.</li>
-  </ul>
+  <p>Latihan: Saat menerima tangki receiver baru di proyek, tidak ditemukan nameplate logam maupun sertifikat kode tekanan. Apakah tangki tersebut boleh dipasang? Kunci jawaban: Tidak boleh dipasang; verifikasi legalitas dan ketahanan tekanan bejana tidak dapat dibuktikan tanpa nameplate dan sertifikat uji.</p>
 
   <h4>Batas Cakupan</h4>
-  <p>Di sini salah tafsir yang lazim tentang machinery room dan ventilasi dibatasi pada pokok judul subbab ini saja. Ruang subbab berikutnya ("Besaran penentu dan hubungan dasar machinery room dan ventilasi") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
+  <p>Pemilihan material wajib memperhatikan sifat korosi dan kerapuhan pada suhu operasi rendah.</p>
 
   <h4>Keterkaitan</h4>
-  <p>Sebagai subbab pembuka, machinery room dan ventilasi meletakkan bekal bagi seluruh rangkaian salah tafsir yang lazim tentang machinery room dan ventilasi. Ke depan, hasilnya diteruskan ke "Besaran penentu dan hubungan dasar machinery room dan ventilasi", yang memakai pokok ini sebagai langkah awal pengerjaannya. Pada peta cabang Konversi Energi dan Termofluida, pokok ini bertumpu pada pakem kompresi uap: kompresor, kondensor, katup ekspansi, evaporator dan menjadi prasyarat membaca pakem lain dalam bab yang sama.</p>
-
-  </details>
-
-  <details>
-  <summary><h3>B. Besaran penentu dan hubungan dasar machinery room dan ventilasi</h3></summary>
-
-  <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan machinery room dan ventilasi secara tepat dalam rangkaian salah tafsir yang lazim tentang machinery room dan ventilasi. Keberhasilan subbab ini tampak ketika pembaca mengerjakan ulang pokok machinery room tanpa membuka contoh dan mampu menyebutkan syarat yang membuat pengerjaannya sah.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok besaran penentu dalam salah tafsir yang lazim tentang machinery room dan ventilasi</li>
-    <li>Pokok hubungan dasar machinery room pada subbab ini</li>
-    <li>Pokok ventilasi pada subbab ini</li>
-    <li>Kerangka: chiller R134a berkinerja COP ±5,87 menurut studi SNI 6390:2020; kerangka kerja terkait: R32 berpotensi pemanasan global lebih rendah dari R134a</li>
-    <li>Fokus bahasan: pengertian dan kedudukan pokok ini dalam babnya</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Definisi kerja yang dipakai sejak subbab ini: machinery room dan ventilasi dipahami mengikuti pakem kelompok Refrigerasi dan Tata Udara — ekspansi throttling berlangsung isentalpi. Unsur istilah yang menyusunnya (machinery room; ventilasi) diurai lebih dulu, sebab kekeliruan pada salah tafsir yang lazim tentang machinery room dan ventilasi umumnya berawal dari istilah yang tertukar. Setiap lambang diperkenalkan bersama nama besaran dan satuannya, lalu dipertahankan maknanya sampai bab berakhir.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Prosedur pada machinery room dan ventilasi bertumpu pada pakem kelompok ini: chiller R134a berkinerja COP ±5,87 menurut studi SNI 6390:2020. Setiap pemakaiannya ditulis sebagai urutan langkah yang dapat diperiksa ulang oleh pembaca lain.</p>
-  <ul>
-    <li>Tulis ulang soal machinery room dan ventilasi dengan kalimat sendiri: apa datanya, apa yang dicari.</li>
-    <li>Periksa syarat berlakunya pakem pada data tersebut dan tuliskan alasan pemilihan kaidahnya di tepi pengerjaan.</li>
-    <li>Kerjakan substitusi tahap demi tahap tanpa melompat baris, jaga konsistensi satuan dan tanda pada setiap baris.</li>
-    <li>Tutup dengan uji balik: cocokkan hasil terhadap taksiran awal dan terhadap bunyi pertanyaan semula.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Satu contoh penuh membuka subbab ini: dari situasi salah tafsir yang lazim tentang machinery room dan ventilasi diambil kasus yang memuat machinery room, lalu machinery room dan ventilasi dikerjakan mengikuti pakem beban pendinginan dinyatakan dalam ton refrigerasi sampai diperoleh hasil yang ditafsirkan maknanya dalam situasi tersebut.</p>
-  <ul>
-    <li>Latihan meniru: selesaikan kasus sejajar dengan mengganti data machinery room dari contoh, tanpa mengubah urutan langkahnya.</li>
-    <li>Latihan mengubah: susun ulang kasusnya sehingga machinery room dan ventilasi harus dimulai dari besaran yang berbeda, dan jelaskan penyesuaian langkahnya.</li>
-    <li>Latihan menilai: bandingkan dua pengerjaan yang sama-sama sampai ke jawaban; tentukan mana yang alasannya sah dan tulis dasar penilaiannya.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Ruang lingkup subbab ini ialah pokok judulnya di dalam salah tafsir yang lazim tentang machinery room dan ventilasi. Ruang subbab sebelumnya ("Pengertian machinery room dan ventilasi dan kedudukannya dalam bab ini") dan subbab berikutnya ("Salah tafsir yang lazim mengenai machinery room dan ventilasi") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Pengertian machinery room dan ventilasi dan kedudukannya dalam bab ini" sebagai bekal masuk; tanpa bekal itu, machinery room dan ventilasi kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Salah tafsir yang lazim mengenai machinery room dan ventilasi", yang memakai pokok ini sebagai langkah awal pengerjaannya. Dalam susunan cabang Konversi Energi dan Termofluida, subbab ini menempati simpul yang menghubungkan salah tafsir yang lazim tentang machinery room dan ventilasi dengan pakem COP = efek refrigerasi dibagi kerja kompresor; menguasainya membuat pakem-pakem tetangga dalam bab ini terbaca sebagai satu kesatuan.</p>
+  <p>Menjadi prasyarat penetapan tekanan setel PRV pada Bab 8.</p>
 
   <h4>Kesalahan umum</h4>
-  <p>Pada machinery room dan ventilasi, kekeliruan khas pembaca adalah tertukar antara machinery room dan ventilasi, serta lalai menuliskan satuan atau tanda pada hasil antara. Karena itu subbab ini meletakkan dua pengerjaan berdampingan — yang keliru dan yang benar — dan meminta pembaca menemukan baris pertama yang menyimpang sebelum membaca perbaikannya.</p>
+  <p>Menggunakan tabung baja las tanpa sertifikasi untuk menggantikan receiver refrigeran yang rusak.</p>
 
   </details>
 
   <details>
-  <summary><h3>C. Salah tafsir yang lazim mengenai machinery room dan ventilasi</h3></summary>
+  <summary><h3>B. Persyaratan material pemipaan dan penyambungan</h3></summary>
 
   <p><strong>Brief:</strong></p>
 
   <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan machinery room dan ventilasi secara tepat dalam rangkaian salah tafsir yang lazim tentang machinery room dan ventilasi. Pada akhir subbab, pembaca sanggup membedakan machinery room dari ventilasi dan memilih pendekatan yang tepat untuk masing-masing di dalam salah tafsir yang lazim tentang machinery room dan ventilasi.</p>
+  <p>Mengidentifikasi persyaratan material pipa (tembaga ASTM B280/B88, baja karbon untuk amonia), metode penyambungan brazing dengan aliran nitrogen, dan dukungan getaran (ISO, 2014, ISO 5149-2).</p>
 
   <h4>Poin bahasan</h4>
   <ul>
-    <li>Pokok salah tafsir yang lazim mengenai machinery room dalam salah tafsir yang lazim tentang machinery room dan ventilasi</li>
-    <li>Pokok ventilasi pada subbab ini</li>
-    <li>Kerangka: COP = efek refrigerasi dibagi kerja kompresor; kerangka kerja terkait: chiller R134a berkinerja COP ±5,87 menurut studi SNI 6390:2020</li>
-    <li>Fokus bahasan: cara memeriksa kebenaran hasil pada pokok ini</li>
+    <li>Tembaga untuk HFC/HFO (dilarang keras untuk amonia karena korosi berat).</li>
+    <li>Baja karbon mulus (seamless) berlas untuk amonia (R-717) dan sistem CO2 tekanan tinggi.</li>
+    <li>Proses pematrian keras (brazing) pipa tembaga wajib dialiri gas nitrogen kering (OFN) agar tidak terbentuk kerak oksida di dalam pipa.</li>
+    <li>Penyangga pipa (hanger) harus diberi jarak memadai serta insulasi/peredam getaran untuk mencegah retak lelah (fatigue).</li>
+    <li>Sambungan mekanis ulir/flare dihindari di lokasi tersembunyi atau ruang berpenghuni untuk refrigeran mudah terbakar.</li>
   </ul>
 
   <h4>Definisi &amp; notasi</h4>
-  <p>Pengertian pokok yang dikunci di subbab ini ialah machinery room dan ventilasi, dibaca persis dalam pakem kelompok Refrigerasi dan Tata Udara: COP = efek refrigerasi dibagi kerja kompresor. Pembaca dikenalkan pada kosakata pokoknya — machinery room; ventilasi — beserta notasi penulisannya sebelum masuk ke pengerjaan. Bila satu lambang muncul dalam dua konteks di salah tafsir yang lazim tentang machinery room dan ventilasi, perbedaannya ditandai secara eksplisit agar tidak terbawa keliru ke subbab berikutnya.</p>
+  <p>Kualitas sambungan pipa dan penyangga getaran menentukan apakah sistem akan bebas kebocoran selama 15 hingga 20 tahun masa operasinya.</p>
 
   <h4>Rumus &amp; prosedur</h4>
-  <p>Rumus tumpuan subbab ini adalah pakem kelompok berikut: R32 berpotensi pemanasan global lebih rendah dari R134a. Hubungan itu dipakai hanya setelah syarat pada data terpenuhi, bukan dihafal lepas dari konteks machinery room dan ventilasi.</p>
-  <ul>
-    <li>Catat besaran yang diketahui dan yang ditanyakan pada machinery room dan ventilasi, lengkap dengan satuan dan tandanya.</li>
-    <li>Tentukan kaidah dari pakem di atas yang syaratnya cocok dengan data; bila syaratnya tidak terpenuhi, kembali ke definisi pada label sebelumnya.</li>
-    <li>Ganti nilai ke dalam rumus selangkah demi selangkah — satu baris untuk satu operasi — supaya titik kekeliruan mudah dilacak.</li>
-    <li>Periksa hasil dengan taksiran kasar dan dengan memasukkannya kembali ke hubungan awal; hasil baru diterima bila kedua pemeriksaan itu lolos.</li>
-  </ul>
+  <p>Material: HFC/HFO -> Tembaga (brazing + N2) ; Amonia -> Baja karbon (las).</p>
+  <ol>
+    <li>Pilih material yang kompatibel secara kimia dengan refrigeran dan oli.</li>
+    <li>Gunakan gas nitrogen kering saat brazing.</li>
+    <li>Periksa jarak tumpuan dan sambungan fleksibel dekat kompresor.</li>
+  </ol>
 
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh yang dikerjakan sampai tuntas memakai sebuah soal terstruktur tentang salah tafsir yang lazim tentang machinery room dan ventilasi yang memuat machinery room: diketahui dan ditanyakan ditulis lebih dulu, pakem beban pendinginan dinyatakan dalam ton refrigerasi diterapkan pada machinery room dan ventilasi baris demi baris disertai alasan tiap langkah, dan hasil akhirnya ditafsirkan kembali ke bunyi soal — tidak berhenti pada angka.</p>
-  <ul>
-    <li>Soal tiruan: kerjakan kembali contoh dengan data pada machinery room diganti; selesaikan sebelum membuka pembahasan.</li>
-    <li>Soal ubahan: tukar besaran yang ditanyakan pada machinery room dan ventilasi, lalu tunjukkan langkah mana yang berubah karenanya.</li>
-    <li>Soal penalaran: periksa pengerjaan teman yang disediakan di subbab ini, temukan baris pertamanya yang keliru, dan perbaiki dengan alasan tertulis.</li>
-  </ul>
+  <p>Latihan: Mengapa pipa tembaga tidak pernah boleh digunakan pada sistem refrigerasi amonia (R-717)? Kunci jawaban: Karena amonia bereaksi secara korosif sangat cepat terhadap tembaga dan paduan kuningan bila terdapat sedikit saja kelembapan.</p>
 
   <h4>Batas Cakupan</h4>
-  <p>Ruang lingkup subbab ini ialah pokok judulnya di dalam salah tafsir yang lazim tentang machinery room dan ventilasi. Ruang subbab sebelumnya ("Besaran penentu dan hubungan dasar machinery room dan ventilasi") dan subbab berikutnya ("Pertanyaan terbuka terkait machinery room dan ventilasi") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
+  <p>Ketebalan jadwal pipa (schedule) ditentukan berdasarkan tekanan desain maksimum.</p>
 
   <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Besaran penentu dan hubungan dasar machinery room dan ventilasi" sebagai bekal masuk; tanpa bekal itu, machinery room dan ventilasi kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Pertanyaan terbuka terkait machinery room dan ventilasi", yang memakai pokok ini sebagai langkah awal pengerjaannya. Pada peta cabang Konversi Energi dan Termofluida, pokok ini bertumpu pada pakem ekspansi throttling berlangsung isentalpi dan menjadi prasyarat membaca pakem lain dalam bab yang sama.</p>
+  <p>Berkaitan langsung dengan ketahanan uji tekanan subbab C.</p>
 
   <h4>Kesalahan umum</h4>
-  <p>Kekeliruan yang paling sering muncul pada machinery room dan ventilasi ialah melompat ke hitungan sebelum memeriksa syarat kaidah yang dipakai (R32 berpotensi pemanasan global lebih rendah dari R134a); hasilnya tampak rapi padahal tidak berlaku. Subbab ini menandai titik periksa syarat itu secara eksplisit dan menampilkan satu pengerjaan keliru yang lalu diperbaiki baris demi baris.</p>
+  <p>Melakukan pengelasan/brazing pipa tembaga tanpa aliran nitrogen sehingga oksida menyumbat katup ekspansi.</p>
 
   </details>
 
   <details>
-  <summary><h3>D. Pertanyaan terbuka terkait machinery room dan ventilasi</h3></summary>
+  <summary><h3>C. Uji kekuatan tekanan (strength pressure test)</h3></summary>
 
   <p><strong>Brief:</strong></p>
 
   <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan machinery room dan ventilasi secara tepat dalam rangkaian salah tafsir yang lazim tentang machinery room dan ventilasi. Keberhasilan subbab ini tampak ketika pembaca mengerjakan ulang pokok machinery room tanpa membuka contoh dan mampu menyebutkan syarat yang membuat pengerjaannya sah.</p>
+  <p>Menghitung tekanan uji kekuatan standar (umumnya 1,1 sampai 1,43 kali tekanan desain maksimum) dan menegaskan penggunaan gas inert kering (nitrogen), BUKAN oksigen atau udara terkompresi (ISO, 2014, ISO 5149-2).</p>
 
   <h4>Poin bahasan</h4>
   <ul>
-    <li>Pokok pertanyaan terbuka terkait machinery room dalam salah tafsir yang lazim tentang machinery room dan ventilasi</li>
-    <li>Pokok ventilasi pada subbab ini</li>
-    <li>Kerangka: psikrometri membaca kelembapan relatif dan titik embun udara; kerangka kerja terkait: beban pendinginan dinyatakan dalam ton refrigerasi</li>
-    <li>Fokus bahasan: cara memeriksa kebenaran hasil pada pokok ini</li>
+    <li>Uji kekuatan bertujuan membuktikan integritas mekanis seluruh pipa dan sambungan terhadap tekanan di atas operasi normal.</li>
+    <li>ISO 5149-2 mensyaratkan tekanan uji pneumatik minimal sekitar 1,1 * PS (dan hidrostatik minimal 1,43 * PS bila memakai cairan).</li>
+    <li>Wajib memakai nitrogen kering bebas oksigen (OFN) untuk uji pneumatik.</li>
+    <li>DILARANG KERAS memakai oksigen murni atau udara bertekanan (risiko ledakan dahsyat akibat reaksi oksigen dengan oli kompresor!).</li>
+    <li>Lepas atau isolasi sementara perangkat yang tidak tahan tekanan uji tinggi seperti PRV dan sakelar tekanan rendah.</li>
   </ul>
 
   <h4>Definisi &amp; notasi</h4>
-  <p>Definisi kerja yang dipakai sejak subbab ini: machinery room dan ventilasi dipahami mengikuti pakem kelompok Refrigerasi dan Tata Udara — kompresi uap: kompresor, kondensor, katup ekspansi, evaporator. Pembaca dikenalkan pada kosakata pokoknya — machinery room; ventilasi — beserta notasi penulisannya sebelum masuk ke pengerjaan. Bila satu lambang muncul dalam dua konteks di salah tafsir yang lazim tentang machinery room dan ventilasi, perbedaannya ditandai secara eksplisit agar tidak terbawa keliru ke subbab berikutnya.</p>
+  <p>Larangan memakai oksigen atau udara bertekanan saat uji tekan adalah aturan emas keselamatan kerja yang menyelamatkan teknisi dari ledakan fatal di lapangan.</p>
 
   <h4>Rumus &amp; prosedur</h4>
-  <p>Prosedur pada machinery room dan ventilasi bertumpu pada pakem kelompok ini: psikrometri membaca kelembapan relatif dan titik embun udara. Setiap pemakaiannya ditulis sebagai urutan langkah yang dapat diperiksa ulang oleh pembaca lain.</p>
-  <ul>
-    <li>Tulis ulang soal machinery room dan ventilasi dengan kalimat sendiri: apa datanya, apa yang dicari.</li>
-    <li>Periksa syarat berlakunya pakem pada data tersebut dan tuliskan alasan pemilihan kaidahnya di tepi pengerjaan.</li>
-    <li>Kerjakan substitusi tahap demi tahap tanpa melompat baris, jaga konsistensi satuan dan tanda pada setiap baris.</li>
-    <li>Tutup dengan uji balik: cocokkan hasil terhadap taksiran awal dan terhadap bunyi pertanyaan semula.</li>
-  </ul>
+  <p>Uji pneumatik ISO 5149-2: P_test >= 1,1 * PS (pakai Nitrogen kering OFN).</p>
+  <ol>
+    <li>Isolasi PRV dan komponen sensitif.</li>
+    <li>Naikkan tekanan nitrogen secara bertahap dengan regulator.</li>
+    <li>Verifikasi tidak ada deformasi atau penurunan tekanan.</li>
+  </ol>
 
   <h4>Contoh &amp; latihan</h4>
-  <p>Satu contoh penuh membuka subbab ini: dari situasi salah tafsir yang lazim tentang machinery room dan ventilasi diambil kasus yang memuat machinery room, lalu machinery room dan ventilasi dikerjakan mengikuti pakem R32 berpotensi pemanasan global lebih rendah dari R134a sampai diperoleh hasil yang ditafsirkan maknanya dalam situasi tersebut.</p>
-  <ul>
-    <li>Latihan meniru: selesaikan kasus sejajar dengan mengganti data machinery room dari contoh, tanpa mengubah urutan langkahnya.</li>
-    <li>Latihan mengubah: susun ulang kasusnya sehingga machinery room dan ventilasi harus dimulai dari besaran yang berbeda, dan jelaskan penyesuaian langkahnya.</li>
-    <li>Latihan menilai: bandingkan dua pengerjaan yang sama-sama sampai ke jawaban; tentukan mana yang alasannya sah dan tulis dasar penilaiannya.</li>
-  </ul>
+  <p>Latihan: Sebuah sirkuit sisi tinggi memiliki tekanan kerja maksimum PS = 30 bar. Berapa tekanan uji kekuatan pneumatik minimumnya menurut patokan 1,1 * PS? Kunci jawaban: 1,1 * 30 = 33,0 bar (menggunakan nitrogen kering melalui regulator bertekanan).</p>
 
   <h4>Batas Cakupan</h4>
-  <p>Subbab ini hanya membahas pokok pada judulnya dalam salah tafsir yang lazim tentang machinery room dan ventilasi. Ruang subbab sebelumnya ("Salah tafsir yang lazim mengenai machinery room dan ventilasi") dan subbab berikutnya ("Sintesis sementara mengenai machinery room dan ventilasi") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
+  <p>Catat pula bahwa uji pneumatik menyimpan energi jauh lebih besar daripada hidrostatik sehingga area uji wajib disterilkan.</p>
 
   <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Salah tafsir yang lazim mengenai machinery room dan ventilasi" sebagai bekal masuk; tanpa bekal itu, machinery room dan ventilasi kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Sintesis sementara mengenai machinery room dan ventilasi", yang memakai pokok ini sebagai langkah awal pengerjaannya. Dalam susunan cabang Konversi Energi dan Termofluida, subbab ini menempati simpul yang menghubungkan salah tafsir yang lazim tentang machinery room dan ventilasi dengan pakem ekspansi throttling berlangsung isentalpi; menguasainya membuat pakem-pakem tetangga dalam bab ini terbaca sebagai satu kesatuan.</p>
+  <p>Langkah wajib sebelum uji kekedapan (subbab D) dan pemvakuman (subbab E).</p>
+
+  <h4>Kesalahan umum</h4>
+  <p>Menguji tekan menggunakan kompresor udara biasa atau botol oksigen las.</p>
 
   </details>
 
   <details>
-  <summary><h3>E. Sintesis sementara mengenai machinery room dan ventilasi</h3></summary>
+  <summary><h3>D. Uji kekedapan/kebocoran (tightness / leak test)</h3></summary>
 
   <p><strong>Brief:</strong></p>
 
   <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan machinery room dan ventilasi secara tepat dalam rangkaian salah tafsir yang lazim tentang machinery room dan ventilasi. Pembaca dinyatakan tuntas bila sanggup memeriksa kewajaran hasil machinery room dan menunjukkan letak kekeliruan pada pengerjaan yang sengaja dibuat menyimpang.</p>
+  <p>Melaksanakan uji kekedapan menggunakan tekanan nitrogen stabil selama 12 hingga 24 jam (dengan kompensasi suhu) serta deteksi titik bocor memakai busa sabun atau tracer gas elektronik (ISO, 2014, ISO 5149-2).</p>
 
   <h4>Poin bahasan</h4>
   <ul>
-    <li>Pokok sintesis sementara mengenai machinery room dalam salah tafsir yang lazim tentang machinery room dan ventilasi</li>
-    <li>Pokok ventilasi pada subbab ini</li>
-    <li>Kerangka: R32 berpotensi pemanasan global lebih rendah dari R134a; dimensi hitung terkait: ekspansi throttling berlangsung isentalpi</li>
-    <li>Fokus bahasan: besaran penentu hasil pada pokok ini</li>
+    <li>Dilakukan setelah uji kekuatan berhasil tanpa kerusakan.</li>
+    <li>Gunakan pengukur tekanan terkalibrasi dan catat suhu lingkungan awal serta akhir.</li>
+    <li>Koreksi suhu hukum gas ideal: perubahan suhu 1 K menyebabkan pergeseran tekanan sekitar 0,33 persen.</li>
+    <li>Pemeriksaan lokal setiap sambungan dilakukan dengan larutan busa khusus (non-korosif) atau detektor elektronik tracer.</li>
+    <li>Sistem dinyatakan lulus bila tekanan setelah dikoreksi suhu tidak menunjukkan penurunan.</li>
   </ul>
 
   <h4>Definisi &amp; notasi</h4>
-  <p>Definisi kerja yang dipakai sejak subbab ini: machinery room dan ventilasi dipahami mengikuti pakem kelompok Refrigerasi dan Tata Udara — COP = efek refrigerasi dibagi kerja kompresor. Istilah penyusunnya — machinery room; ventilasi — didefinisikan satu per satu sebelum dipakai, dan istilah yang mirip tetapi berlainan makna ditegaskan batasnya terhadap pokok tetangga di dalam salah tafsir yang lazim tentang machinery room dan ventilasi. Notasi serta singkatan ditulis lengkap saat pertama kali muncul (nama besaran, simbol, dan satuannya bila ada), kemudian dipakai secara konsisten sampai akhir bab; lambang yang sama tidak dibiarkan bergeser arti antar subbab.</p>
+  <p>Tanpa mengoreksi perubahan suhu pagi dan siang, teknisi sering salah mengira sistem bocor atau justru melewatkan kebocoran halus.</p>
 
   <h4>Rumus &amp; prosedur</h4>
-  <p>Prosedur pada machinery room dan ventilasi bertumpu pada pakem kelompok ini: beban pendinginan dinyatakan dalam ton refrigerasi. Setiap pemakaiannya ditulis sebagai urutan langkah yang dapat diperiksa ulang oleh pembaca lain.</p>
-  <ul>
-    <li>Tulis ulang soal machinery room dan ventilasi dengan kalimat sendiri: apa datanya, apa yang dicari.</li>
-    <li>Periksa syarat berlakunya pakem pada data tersebut dan tuliskan alasan pemilihan kaidahnya di tepi pengerjaan.</li>
-    <li>Kerjakan substitusi tahap demi tahap tanpa melompat baris, jaga konsistensi satuan dan tanda pada setiap baris.</li>
-    <li>Tutup dengan uji balik: cocokkan hasil terhadap taksiran awal dan terhadap bunyi pertanyaan semula.</li>
-  </ul>
+  <p>Koreksi tekanan: P_2,koreksi = P_2,abs * (T_1,K / T_2,K).</p>
+  <ol>
+    <li>Catat P_abs dan T_K awal saat tekanan stabil.</li>
+    <li>Tunggu minimal 12-24 jam lalu catat ulang P_abs dan T_K.</li>
+    <li>Periksa apakah penurunan melampaui batas toleransi koreksi suhu.</li>
+  </ol>
 
   <h4>Contoh &amp; latihan</h4>
-  <p>Satu contoh penuh membuka subbab ini: dari situasi salah tafsir yang lazim tentang machinery room dan ventilasi diambil kasus yang memuat machinery room, lalu machinery room dan ventilasi dikerjakan mengikuti pakem chiller R134a berkinerja COP ±5,87 menurut studi SNI 6390:2020 sampai diperoleh hasil yang ditafsirkan maknanya dalam situasi tersebut.</p>
-  <ul>
-    <li>Latihan meniru: selesaikan kasus sejajar dengan mengganti data machinery room dari contoh, tanpa mengubah urutan langkahnya.</li>
-    <li>Latihan mengubah: susun ulang kasusnya sehingga machinery room dan ventilasi harus dimulai dari besaran yang berbeda, dan jelaskan penyesuaian langkahnya.</li>
-    <li>Latihan menilai: bandingkan dua pengerjaan yang sama-sama sampai ke jawaban; tentukan mana yang alasannya sah dan tulis dasar penilaiannya.</li>
-  </ul>
+  <p>Latihan: Sistem terisi nitrogen 25,0 bar (26,0 bar abs) pada 30 C (303 K). Esok pagi suhu turun menjadi 20 C (293 K) dan pengukur menunjukkan 24,1 bar (25,1 bar abs). Apakah sistem bocor? Kunci jawaban: Tekanan teoritis = 26,0 * (293 / 303) = 25,14 bar abs (24,14 bar gauge). Selisih sangat kecil, sistem kedap (penurunan murni karena suhu).</p>
 
   <h4>Batas Cakupan</h4>
-  <p>Di sini salah tafsir yang lazim tentang machinery room dan ventilasi dibatasi pada pokok judul subbab ini saja. Ruang subbab sebelumnya ("Pertanyaan terbuka terkait machinery room dan ventilasi") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
+  <p>Gunakan satuan tekanan absolut (bar abs) dan Kelvin saat menghitung koreksi gas ideal.</p>
 
   <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Pertanyaan terbuka terkait machinery room dan ventilasi" sebagai bekal masuk; tanpa bekal itu, machinery room dan ventilasi kehilangan titik berangkatnya. Sebagai subbab penutup bab, pokok ini merangkum bekal salah tafsir yang lazim tentang machinery room dan ventilasi untuk dipakai pada bab berikutnya, "Studi kasus: pressure vessel dan relief device pada sistem nyata". Dalam susunan cabang Konversi Energi dan Termofluida, subbab ini menempati simpul yang menghubungkan salah tafsir yang lazim tentang machinery room dan ventilasi dengan pakem ekspansi throttling berlangsung isentalpi; menguasainya membuat pakem-pakem tetangga dalam bab ini terbaca sebagai satu kesatuan.</p>
+  <p>Langkah penghubung sebelum evakuasi vakum di subbab E.</p>
+
+  <h4>Kesalahan umum</h4>
+  <p>Mencampur refrigeran penuh ke dalam sistem sebelum uji kekedapan dinyatakan lulus.</p>
+
+  </details>
+
+  <details>
+  <summary><h3>E. Evakuasi vakum dalam dan dokumentasi uji pra-pengisian</h3></summary>
+
+  <p><strong>Brief:</strong></p>
+
+  <h4>Tujuan</h4>
+  <p>Menjalankan prosedur evakuasi vakum dalam (umumnya di bawah 500 mikron Hg / 0,67 mbar) beserta holding test sebelum pengisian refrigeran perdana (ISO, 2014, ISO 5149-2).</p>
+
+  <h4>Poin bahasan</h4>
+  <ul>
+    <li>Evakuasi membuang udara (non-condensable gas) dan uap air yang menyebabkan asam dan penyumbatan es.</li>
+    <li>Gunakan pengukur vakum digital (micron gauge), bukan jarum manifold analog biasa.</li>
+    <li>Target vakum standar HFC/HFO: <= 500 mikron Hg (sekitar 0,67 mbar abs) dan tahan stabil selama minimal 15-30 menit.</li>
+    <li>Jika tekanan vakum naik perlahan lalu mendatar di sekitar beberapa ribu mikron, kemungkinan masih ada kelembapan; jika terus naik menuju atmosfer, berarti masih ada kebocoran.</li>
+    <li>Seluruh hasil uji tekan, uji bocor, dan vakum dicatat dan ditandatangani di berita acara komisioning.</li>
+  </ul>
+
+  <h4>Definisi &amp; notasi</h4>
+  <p>Uji tahan vakum (vacuum decay test) adalah penyaring mutu terakhir sebelum zat refrigeran berharga dan berisiko dimasukkan ke dalam sirkuit.</p>
+
+  <h4>Rumus &amp; prosedur</h4>
+  <p>Target vakum umum: <= 500 mikron Hg (0,67 mbar abs) + Holding test stabil.</p>
+  <ol>
+    <li>Sambungkan micron gauge pada port terjauh dari pompa.</li>
+    <li>Lakukan evakuasi hingga <= 500 mikron Hg.</li>
+    <li>Tutup katup dan lakukan holding test serta simpan catatan hasilnya.</li>
+  </ol>
+
+  <h4>Contoh &amp; latihan</h4>
+  <p>Latihan: Setelah pompa vakum dimatikan pada 400 mikron, angka micron gauge naik cepat ke 1200 mikron lalu berhenti mendatar. Apa arti fisik perilaku ini? Kunci jawaban: Masih terdapat sisa uap air/kelembapan di dalam pipa yang menguap menjadi gas, bukan kebocoran udara luar.</p>
+
+  <h4>Batas Cakupan</h4>
+  <p>Untuk refrigeran mudah terbakar, gunakan pompa vakum yang sesuai peringkat keselamatan.</p>
+
+  <h4>Keterkaitan</h4>
+  <p>Menutup rangkaian persyaratan konstruksi Bab 9 sebelum memasuki operasi dan pemulihan di Bab 10-18.</p>
+
+  <h4>Kesalahan umum</h4>
+  <p>Menganggap pompa vakum berbunyi normal selama 15 menit pasti sudah mencapai vakum 500 mikron tanpa membaca micron gauge.</p>
 
   </details>
 
 </details>
 
 <details>
-<summary><h2>Bab 10: Studi kasus: pressure vessel dan relief device pada sistem nyata</h2></summary>
+<summary><h2>Bab 10: Amonia (R-717) dan Sistem Kelas B</h2></summary>
 
-<p><em>Konteks bab:</em> Ruang lingkup bab ini adalah bagian dari buku "Standar dan Keselamatan Tata Udara: ASHRAE 15, ISO 5149" (Bidang Teknik Mesin, cabang Konversi Energi dan Termofluida, kelompok Refrigerasi dan Tata Udara). Isi bab bergerak melalui mekanisme pressure vessel dan relief device langkah demi langkah; Bukti, data, dan contoh pendukung pressure vessel dan relief device; Penerapan pressure vessel dan relief device pada kasus nyata; Salah tafsir yang lazim mengenai pressure vessel dan relief device. Uraian lengkapnya mengikuti Batas Cakupan buku yang tertulis pada awal berkas, dengan studi kasus: pressure vessel dan relief device pada sistem nyata sebagai benang merah bahasannya.</p>
+<p><strong>Catatan:</strong> Bab ini menguraikan risiko toksisitas dan mudah terbakar terbatas refrigeran amonia (R-717, kelas B2L) serta proteksi teknis pada fasilitas industri dan cold storage.</p>
 
   <details>
-  <summary><h3>A. Mekanisme pressure vessel dan relief device langkah demi langkah</h3></summary>
+  <summary><h3>A. Karakteristik toksisitas, bau, dan klasifikasi B2L amonia</h3></summary>
 
   <p><strong>Brief:</strong></p>
 
   <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan pressure vessel dan relief device secara tepat dalam rangkaian studi kasus: pressure vessel dan relief device pada sistem nyata. Pada akhir subbab, pembaca sanggup membedakan pressure vessel dari relief device dan memilih pendekatan yang tepat untuk masing-masing di dalam studi kasus: pressure vessel dan relief device pada sistem nyata.</p>
+  <p>Menjelaskan sifat fisika-kimia, batas paparan kerja, dan klasifikasi keselamatan B2L pada amonia anhidrat R-717 (ASHRAE, 2024, Standard 34).</p>
 
   <h4>Poin bahasan</h4>
   <ul>
-    <li>Pokok mekanisme pressure vessel dalam studi kasus: pressure vessel dan relief device pada sistem nyata</li>
-    <li>Pokok relief device langkah demi langkah pada subbab ini</li>
-    <li>Kerangka: chiller R134a berkinerja COP ±5,87 menurut studi SNI 6390:2020; kerangka kerja terkait: COP = efek refrigerasi dibagi kerja kompresor</li>
-    <li>Fokus bahasan: batas penggunaannya di luar konteks bab ini</li>
+    <li>Amonia (R-717) memiliki nilai ODP nol dan GWP nol serta efisiensi termodinamika sangat tinggi untuk pendinginan industri.</li>
+    <li>Klasifikasi ASHRAE 34 menempatkan R-717 pada kelas B2L: toksisitas lebih tinggi (B) dan mudah terbakar rendah (2L).</li>
+    <li>Ambang bau amonia sangat rendah (sekitar 5 ppm hingga 20 ppm), bertindak sebagai peringatan dini alami bagi pekerja.</li>
+    <li>Batas paparan kerja OSHA PEL adalah 50 ppm (TWA 8 jam), sedangkan NIOSH REL sebesar 25 ppm dan IDLH 300 ppm.</li>
+    <li>Uap amonia lebih ringan daripada udara (massa molar 17,03 g/mol) sehingga cenderung naik ke bagian atas ruangan.</li>
   </ul>
 
   <h4>Definisi &amp; notasi</h4>
-  <p>Pengertian pokok yang dikunci di subbab ini ialah pressure vessel dan relief device, dibaca persis dalam pakem kelompok Refrigerasi dan Tata Udara: chiller R134a berkinerja COP ±5,87 menurut studi SNI 6390:2020. Istilah penyusunnya — pressure vessel; relief device — didefinisikan satu per satu sebelum dipakai, dan istilah yang mirip tetapi berlainan makna ditegaskan batasnya terhadap pokok tetangga di dalam studi kasus: pressure vessel dan relief device pada sistem nyata. Notasi serta singkatan ditulis lengkap saat pertama kali muncul (nama besaran, simbol, dan satuannya bila ada), kemudian dipakai secara konsisten sampai akhir bab; lambang yang sama tidak dibiarkan bergeser arti antar subbab.</p>
+  <p>R-717 adalah refrigeran alami anorganik dengan kode B2L; nilai IDLH (Immediately Dangerous to Life or Health) menyatakan konsentrasi yang mengancam jiwa atau kemampuan menyelamatkan diri.</p>
 
   <h4>Rumus &amp; prosedur</h4>
-  <p>Rumus tumpuan subbab ini adalah pakem kelompok berikut: kompresi uap: kompresor, kondensor, katup ekspansi, evaporator. Hubungan itu dipakai hanya setelah syarat pada data terpenuhi, bukan dihafal lepas dari konteks pressure vessel dan relief device.</p>
-  <ul>
-    <li>Catat besaran yang diketahui dan yang ditanyakan pada pressure vessel dan relief device, lengkap dengan satuan dan tandanya.</li>
-    <li>Tentukan kaidah dari pakem di atas yang syaratnya cocok dengan data; bila syaratnya tidak terpenuhi, kembali ke definisi pada label sebelumnya.</li>
-    <li>Ganti nilai ke dalam rumus selangkah demi selangkah — satu baris untuk satu operasi — supaya titik kekeliruan mudah dilacak.</li>
-    <li>Periksa hasil dengan taksiran kasar dan dengan memasukkannya kembali ke hubungan awal; hasil baru diterima bila kedua pemeriksaan itu lolos.</li>
-  </ul>
+  <p>Rasio densitas uap terhadap udara pada suhu ruang dihitung dari rasio massa molar: rho_NH3 / rho_udara = 17,03 / 28,97 = 0,588 (lebih ringan dari udara).</p>
 
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh yang dikerjakan sampai tuntas memakai sebuah soal terstruktur tentang studi kasus: pressure vessel dan relief device pada sistem nyata yang memuat pressure vessel: diketahui dan ditanyakan ditulis lebih dulu, pakem R32 berpotensi pemanasan global lebih rendah dari R134a diterapkan pada pressure vessel dan relief device baris demi baris disertai alasan tiap langkah, dan hasil akhirnya ditafsirkan kembali ke bunyi soal — tidak berhenti pada angka.</p>
-  <ul>
-    <li>Soal tiruan: kerjakan kembali contoh dengan data pada pressure vessel diganti; selesaikan sebelum membuka pembahasan.</li>
-    <li>Soal ubahan: tukar besaran yang ditanyakan pada pressure vessel dan relief device, lalu tunjukkan langkah mana yang berubah karenanya.</li>
-    <li>Soal penalaran: periksa pengerjaan teman yang disediakan di subbab ini, temukan baris pertamanya yang keliru, dan perbaiki dengan alasan tertulis.</li>
-  </ul>
+  <p>Contoh: Sensor di ruang mesin amonia mencatat konsentrasi 45 ppm selama 8 jam kerja penuh. Apakah memenuhi NIOSH REL dan OSHA PEL? Kunci jawaban: Tidak memenuhi NIOSH REL (45 ppm melebihi 25 ppm), namun masih di bawah OSHA PEL (50 ppm); tindakan ventilasi tambahan tetap wajib diterapkan. Latihan: Hitung selisih konsentrasi antara ambang IDLH 300 ppm dan batas peringatan alarm tinggi 150 ppm. Kunci jawaban: Selisih sebesar 150 ppm (alarm tinggi ditetapkan pada 50 persen dari nilai IDLH).</p>
 
   <h4>Batas Cakupan</h4>
-  <p>Ruang lingkup subbab ini ialah pokok judulnya di dalam studi kasus: pressure vessel dan relief device pada sistem nyata. Ruang subbab berikutnya ("Bukti, data, dan contoh pendukung pressure vessel dan relief device") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
+  <p>Batas paparan dapat lebih ketat mengikuti regulasi ketenagakerjaan nasional setempat.</p>
 
   <h4>Keterkaitan</h4>
-  <p>Sebagai subbab pembuka, pressure vessel dan relief device meletakkan bekal bagi seluruh rangkaian studi kasus: pressure vessel dan relief device pada sistem nyata. Ke depan, hasilnya diteruskan ke "Bukti, data, dan contoh pendukung pressure vessel dan relief device", yang memakai pokok ini sebagai langkah awal pengerjaannya. Pada peta cabang Konversi Energi dan Termofluida, pokok ini bertumpu pada pakem beban pendinginan dinyatakan dalam ton refrigerasi dan menjadi prasyarat membaca pakem lain dalam bab yang sama.</p>
+  <p>Menjadi dasar penentuan lokasi sensor atas dan ventilasi pada subbab 10.B serta 10.C.</p>
 
   <h4>Kesalahan umum</h4>
-  <p>Kekeliruan yang paling sering muncul pada pressure vessel dan relief device ialah melompat ke hitungan sebelum memeriksa syarat kaidah yang dipakai (kompresi uap: kompresor, kondensor, katup ekspansi, evaporator); hasilnya tampak rapi padahal tidak berlaku. Subbab ini menandai titik periksa syarat itu secara eksplisit dan menampilkan satu pengerjaan keliru yang lalu diperbaiki baris demi baris.</p>
+  <p>Memasang sensor gas amonia dekat lantai seperti halnya sensor refrigeran hidrokarbon atau fluorokarbon yang lebih berat dari udara.</p>
 
   </details>
 
   <details>
-  <summary><h3>B. Bukti, data, dan contoh pendukung pressure vessel dan relief device</h3></summary>
+  <summary><h3>B. Penempatan detektor gas dan sistem alarm bertingkat R-717</h3></summary>
 
   <p><strong>Brief:</strong></p>
 
   <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan pressure vessel dan relief device secara tepat dalam rangkaian studi kasus: pressure vessel dan relief device pada sistem nyata. Tujuan ini terukur dari langkah tertulis yang lengkap pada soal setara mengenai pressure vessel — bukan dari jawaban akhir yang ditebak tanpa alasan.</p>
+  <p>Menentukan posisi sensor gas amonia, ambang alarm bertingkat, dan integrasi sinyal interlock di ruang mesin (ISO, 2014, ISO 5149-3).</p>
 
   <h4>Poin bahasan</h4>
   <ul>
-    <li>Pokok bukti dalam studi kasus: pressure vessel dan relief device pada sistem nyata</li>
-    <li>Pokok data pada subbab ini</li>
-    <li>Pokok dan contoh pendukung pressure vessel pada subbab ini</li>
-    <li>Kerangka: kompresi uap: kompresor, kondensor, katup ekspansi, evaporator; kerangka kerja terkait: beban pendinginan dinyatakan dalam ton refrigerasi</li>
-    <li>Fokus bahasan: pengertian dan kedudukan pokok ini dalam babnya</li>
+    <li>Karena uap amonia naik ke atas, sensor dipasang dekat langit-langit atau area terjebaknya uap di atas kompresor dan katup.</li>
+    <li>Minimal dua ambang alarm diterapkan: peringatan dini (25 sampai 35 ppm) dan alarm tinggi darurat (150 sampai 300 ppm).</li>
+    <li>Alarm peringatan dini mengaktifkan lampu indikator, sirine lokal, dan ventilasi mekanis kecepatan normal.</li>
+    <li>Alarm tinggi mengaktifkan ventilasi darurat penuh, memutus daya kompresor (emergency shutdown), dan menutup katup solenoid suplai.</li>
+    <li>Kalibrasi sensor elektrokimia dilakukan setiap 6 bulan dengan gas uji terakreditasi.</li>
   </ul>
 
   <h4>Definisi &amp; notasi</h4>
-  <p>Pengertian pokok yang dikunci di subbab ini ialah pressure vessel dan relief device, dibaca persis dalam pakem kelompok Refrigerasi dan Tata Udara: chiller R134a berkinerja COP ±5,87 menurut studi SNI 6390:2020. Pembaca dikenalkan pada kosakata pokoknya — pressure vessel; relief device — beserta notasi penulisannya sebelum masuk ke pengerjaan. Bila satu lambang muncul dalam dua konteks di studi kasus: pressure vessel dan relief device pada sistem nyata, perbedaannya ditandai secara eksplisit agar tidak terbawa keliru ke subbab berikutnya.</p>
+  <p>Interlock keselamatan adalah rantai logika otomatis yang menghubungkan sinyal detektor gas dengan aktuator ventilasi dan pemutusan energi sistem.</p>
 
   <h4>Rumus &amp; prosedur</h4>
-  <p>Rumus tumpuan subbab ini adalah pakem kelompok berikut: ekspansi throttling berlangsung isentalpi. Hubungan itu dipakai hanya setelah syarat pada data terpenuhi, bukan dihafal lepas dari konteks pressure vessel dan relief device.</p>
-  <ul>
-    <li>Catat besaran yang diketahui dan yang ditanyakan pada pressure vessel dan relief device, lengkap dengan satuan dan tandanya.</li>
-    <li>Tentukan kaidah dari pakem di atas yang syaratnya cocok dengan data; bila syaratnya tidak terpenuhi, kembali ke definisi pada label sebelumnya.</li>
-    <li>Ganti nilai ke dalam rumus selangkah demi selangkah — satu baris untuk satu operasi — supaya titik kekeliruan mudah dilacak.</li>
-    <li>Periksa hasil dengan taksiran kasar dan dengan memasukkannya kembali ke hubungan awal; hasil baru diterima bila kedua pemeriksaan itu lolos.</li>
-  </ul>
+  <p>Jumlah minimum detektor ditentukan dari luas lantai ruang mesin dan pola aliran udara; sebagai aturan desain praktis, radius cakupan efektif satu sensor berada di kisaran 10 sampai 15 m tanpa halangan partisi.</p>
 
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh yang dikerjakan sampai tuntas memakai sebuah soal terstruktur tentang studi kasus: pressure vessel dan relief device pada sistem nyata yang memuat pressure vessel: diketahui dan ditanyakan ditulis lebih dulu, pakem psikrometri membaca kelembapan relatif dan titik embun udara diterapkan pada pressure vessel dan relief device baris demi baris disertai alasan tiap langkah, dan hasil akhirnya ditafsirkan kembali ke bunyi soal — tidak berhenti pada angka.</p>
-  <ul>
-    <li>Soal tiruan: kerjakan kembali contoh dengan data pada pressure vessel diganti; selesaikan sebelum membuka pembahasan.</li>
-    <li>Soal ubahan: tukar besaran yang ditanyakan pada pressure vessel dan relief device, lalu tunjukkan langkah mana yang berubah karenanya.</li>
-    <li>Soal penalaran: periksa pengerjaan teman yang disediakan di subbab ini, temukan baris pertamanya yang keliru, dan perbaiki dengan alasan tertulis.</li>
-  </ul>
+  <p>Contoh: Ruang mesin amonia seluas 20 m x 12 m dengan atap miring dipasang dua detektor di titik tertinggi. Jika salah satu detektor membaca 180 ppm, aksi apa yang harus dipicu? Kunci jawaban: Aktivasi ventilasi darurat penuh, pemutusan daya listrik kompresor tidak esensial, dan bunyi alarm evakuasi eksternal. Latihan: Jika sensor memiliki drift +4 ppm per tahun, kapan batas peringatan 25 ppm akan terpicu palsu pada konsentrasi udara bersih? Kunci jawaban: Secara teoritis setelah sekitar 6,25 tahun jika tidak pernah dikalibrasi ulang.</p>
 
   <h4>Batas Cakupan</h4>
-  <p>Di sini studi kasus: pressure vessel dan relief device pada sistem nyata dibatasi pada pokok judul subbab ini saja. Ruang subbab sebelumnya ("Mekanisme pressure vessel dan relief device langkah demi langkah") dan subbab berikutnya ("Penerapan pressure vessel dan relief device pada kasus nyata") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
+  <p>Aliran udara kipas suplai tidak boleh mengencerkan langsung uap di depan kepala sensor sehingga menutupi kebocoran nyata.</p>
 
   <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Mekanisme pressure vessel dan relief device langkah demi langkah" sebagai bekal masuk; tanpa bekal itu, pressure vessel dan relief device kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Penerapan pressure vessel dan relief device pada kasus nyata", yang memakai pokok ini sebagai langkah awal pengerjaannya. Pada peta cabang Konversi Energi dan Termofluida, pokok ini bertumpu pada pakem R32 berpotensi pemanasan global lebih rendah dari R134a dan menjadi prasyarat membaca pakem lain dalam bab yang sama.</p>
-
-  </details>
-
-  <details>
-  <summary><h3>C. Penerapan pressure vessel dan relief device pada kasus nyata</h3></summary>
-
-  <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan pressure vessel dan relief device secara tepat dalam rangkaian studi kasus: pressure vessel dan relief device pada sistem nyata. Tujuan ini terukur dari langkah tertulis yang lengkap pada soal setara mengenai pressure vessel — bukan dari jawaban akhir yang ditebak tanpa alasan.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok penerapan pressure vessel dalam studi kasus: pressure vessel dan relief device pada sistem nyata</li>
-    <li>Pokok relief device pada kasus nyata pada subbab ini</li>
-    <li>Kerangka: kompresi uap: kompresor, kondensor, katup ekspansi, evaporator; dimensi hitung terkait: chiller R134a berkinerja COP ±5,87 menurut studi SNI 6390:2020</li>
-    <li>Fokus bahasan: batas penggunaannya di luar konteks bab ini</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Pengertian pokok yang dikunci di subbab ini ialah pressure vessel dan relief device, dibaca persis dalam pakem kelompok Refrigerasi dan Tata Udara: chiller R134a berkinerja COP ±5,87 menurut studi SNI 6390:2020. Istilah penyusunnya — pressure vessel; relief device — didefinisikan satu per satu sebelum dipakai, dan istilah yang mirip tetapi berlainan makna ditegaskan batasnya terhadap pokok tetangga di dalam studi kasus: pressure vessel dan relief device pada sistem nyata. Notasi serta singkatan ditulis lengkap saat pertama kali muncul (nama besaran, simbol, dan satuannya bila ada), kemudian dipakai secara konsisten sampai akhir bab; lambang yang sama tidak dibiarkan bergeser arti antar subbab.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Rumus tumpuan subbab ini adalah pakem kelompok berikut: kompresi uap: kompresor, kondensor, katup ekspansi, evaporator. Hubungan itu dipakai hanya setelah syarat pada data terpenuhi, bukan dihafal lepas dari konteks pressure vessel dan relief device.</p>
-  <ul>
-    <li>Catat besaran yang diketahui dan yang ditanyakan pada pressure vessel dan relief device, lengkap dengan satuan dan tandanya.</li>
-    <li>Tentukan kaidah dari pakem di atas yang syaratnya cocok dengan data; bila syaratnya tidak terpenuhi, kembali ke definisi pada label sebelumnya.</li>
-    <li>Ganti nilai ke dalam rumus selangkah demi selangkah — satu baris untuk satu operasi — supaya titik kekeliruan mudah dilacak.</li>
-    <li>Periksa hasil dengan taksiran kasar dan dengan memasukkannya kembali ke hubungan awal; hasil baru diterima bila kedua pemeriksaan itu lolos.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Contoh yang dikerjakan sampai tuntas memakai sebuah soal terstruktur tentang studi kasus: pressure vessel dan relief device pada sistem nyata yang memuat pressure vessel: diketahui dan ditanyakan ditulis lebih dulu, pakem ekspansi throttling berlangsung isentalpi diterapkan pada pressure vessel dan relief device baris demi baris disertai alasan tiap langkah, dan hasil akhirnya ditafsirkan kembali ke bunyi soal — tidak berhenti pada angka.</p>
-  <ul>
-    <li>Soal tiruan: kerjakan kembali contoh dengan data pada pressure vessel diganti; selesaikan sebelum membuka pembahasan.</li>
-    <li>Soal ubahan: tukar besaran yang ditanyakan pada pressure vessel dan relief device, lalu tunjukkan langkah mana yang berubah karenanya.</li>
-    <li>Soal penalaran: periksa pengerjaan teman yang disediakan di subbab ini, temukan baris pertamanya yang keliru, dan perbaiki dengan alasan tertulis.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Subbab ini hanya membahas pokok pada judulnya dalam studi kasus: pressure vessel dan relief device pada sistem nyata. Ruang subbab sebelumnya ("Bukti, data, dan contoh pendukung pressure vessel dan relief device") dan subbab berikutnya ("Salah tafsir yang lazim mengenai pressure vessel dan relief device") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Bukti, data, dan contoh pendukung pressure vessel dan relief device" sebagai bekal masuk; tanpa bekal itu, pressure vessel dan relief device kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Salah tafsir yang lazim mengenai pressure vessel dan relief device", yang memakai pokok ini sebagai langkah awal pengerjaannya. Pada peta cabang Konversi Energi dan Termofluida, pokok ini bertumpu pada pakem COP = efek refrigerasi dibagi kerja kompresor dan menjadi prasyarat membaca pakem lain dalam bab yang sama.</p>
+  <p>Melanjutkan pemilihan sensor subbab 10.A dan terhubung ke kontrol darurat Bab 10.D.</p>
 
   <h4>Kesalahan umum</h4>
-  <p>Kekeliruan yang paling sering muncul pada pressure vessel dan relief device ialah melompat ke hitungan sebelum memeriksa syarat kaidah yang dipakai (kompresi uap: kompresor, kondensor, katup ekspansi, evaporator); hasilnya tampak rapi padahal tidak berlaku. Subbab ini menandai titik periksa syarat itu secara eksplisit dan menampilkan satu pengerjaan keliru yang lalu diperbaiki baris demi baris.</p>
+  <p>Menempatkan sensor amonia di dekat lubang masuk udara segar (makeup air louver) sehingga bacaan selalu lebih rendah dari konsentrasi aktual.</p>
 
   </details>
 
   <details>
-  <summary><h3>D. Salah tafsir yang lazim mengenai pressure vessel dan relief device</h3></summary>
+  <summary><h3>C. Ventilasi darurat ruang mesin amonia dan pembuangan aman</h3></summary>
 
   <p><strong>Brief:</strong></p>
 
   <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan pressure vessel dan relief device secara tepat dalam rangkaian studi kasus: pressure vessel dan relief device pada sistem nyata. Pembaca dinyatakan tuntas bila sanggup memeriksa kewajaran hasil pressure vessel dan menunjukkan letak kekeliruan pada pengerjaan yang sengaja dibuat menyimpang.</p>
+  <p>Menghitung laju aliran udara ventilasi darurat untuk ruang mesin amonia serta kriteria titik pelepasan eksternal (ASHRAE, 2024, Standard 15).</p>
 
   <h4>Poin bahasan</h4>
   <ul>
-    <li>Pokok salah tafsir yang lazim mengenai pressure vessel dalam studi kasus: pressure vessel dan relief device pada sistem nyata</li>
-    <li>Pokok relief device pada subbab ini</li>
-    <li>Kerangka: COP = efek refrigerasi dibagi kerja kompresor; dimensi hitung terkait: ekspansi throttling berlangsung isentalpi</li>
-    <li>Fokus bahasan: pengertian dan kedudukan pokok ini dalam babnya</li>
+    <li>ASHRAE Standard 15 menetapkan formula laju ventilasi mekanis Q = 100 x sqrt(G) dalam cfm (atau ekuivalen SI) untuk sistem besar.</li>
+    <li>Saluran buang (exhaust) harus ditempatkan di area tinggi dan mengarah ke luar bangunan jauh dari bukaan masuk udara segar.</li>
+    <li>Kipas buang darurat untuk amonia wajib menggunakan motor yang sesuai klasifikasi area berbahaya dan tidak menimbulkan percikan api.</li>
+    <li>Sakelar kendali ventilasi darurat dipasang di luar pintu masuk ruang mesin agar mudah dijangkau saat evakuasi.</li>
+    <li>Tersedia sistem pembilas air (water scrubber atau difuser tangki) pada instalasi industri dekat permukiman.</li>
   </ul>
 
   <h4>Definisi &amp; notasi</h4>
-  <p>Subbab ini membuka dengan menegaskan arti pressure vessel dan relief device sebagaimana dirumuskan pakem kelompok Refrigerasi dan Tata Udara: chiller R134a berkinerja COP ±5,87 menurut studi SNI 6390:2020. Pembaca dikenalkan pada kosakata pokoknya — pressure vessel; relief device — beserta notasi penulisannya sebelum masuk ke pengerjaan. Bila satu lambang muncul dalam dua konteks di studi kasus: pressure vessel dan relief device pada sistem nyata, perbedaannya ditandai secara eksplisit agar tidak terbawa keliru ke subbab berikutnya.</p>
+  <p>G dalam persamaan empiris ASHRAE 15 menyatakan massa muatan refrigeran terbesar dalam satu sistem tunggal (lb pada satuan IP atau kg pada konversi SI).</p>
 
   <h4>Rumus &amp; prosedur</h4>
-  <p>Kaidah hitung yang mengatur pressure vessel dan relief device diringkas oleh pakem kelompok berikut: ekspansi throttling berlangsung isentalpi. Subbab ini menurunkan kaidah itu dari definisi, lalu memakainya dalam prosedur baku berikut.</p>
-  <ul>
-    <li>Berangkat dari definisi pressure vessel dan relief device pada label sebelumnya, tuliskan hubungan yang menghubungkan besaran diketahui dengan yang ditanyakan.</li>
-    <li>Susun data ke bentuk yang diminta kaidah (samakan satuan, rapikan tanda, kelompokkan suku sejenis bila ada).</li>
-    <li>Jalankan prosedur baris demi baris; di setiap pergantian baris, sebutkan kaidah yang dipakai agar pengerjaan dapat diaudit.</li>
-    <li>Nilai hasil dengan dua cara: taksiran kewajaran dan pengerjaan balik dari jawaban menuju data awal.</li>
-  </ul>
+  <p>Dalam satuan SI, konversi praktis laju ventilasi darurat adalah Q_SI = 0,070 x sqrt(G_kg) dalam m3/s (atau minimal 12 sampai 15 pergantian udara per jam, pilih nilai yang lebih besar).</p>
 
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh terpandu pada subbab ini menuntaskan satu kasus pressure vessel dari awal sampai akhir: rumusan soal, penerapan pakem R32 berpotensi pemanasan global lebih rendah dari R134a pada pressure vessel dan relief device, sampai penafsiran hasil — setiap baris hitungan diberi keterangan kaidah yang sedang dipakai.</p>
-  <ul>
-    <li>Kerjakan soal dengan pola contoh tetapi data pressure vessel yang baru; kunci hanya memuat hasil akhir, jadi langkah harus ditulis lengkap.</li>
-    <li>Buat satu soal setara tentang pressure vessel dan relief device dari konteks bab ini, tukarkan dengan pembaca lain, dan nilai pengerjaannya memakai daftar periksa subbab ini.</li>
-    <li>Tutup subbab dengan satu soal campuran yang memadukan subbab ini dengan subbab sebelumnya dalam bab yang sama.</li>
-  </ul>
+  <p>Contoh: Suatu fasilitas cold storage memiliki muatan amonia terbesar G_kg = 900 kg. Hitung laju ventilasi darurat Q_SI minimum. Kunci jawaban: Q_SI = 0,070 x sqrt(900) = 0,070 x 30 = 2,10 m3/s (setara 7.560 m3/jam). Latihan: Bandingkan dengan laju 12 ACH untuk volume ruang mesin 500 m3. Kunci jawaban: Q_12ACH = (12 x 500) / 3.600 = 1,67 m3/s, sehingga nilai yang dipilih adalah 2,10 m3/s.</p>
 
   <h4>Batas Cakupan</h4>
-  <p>Di sini studi kasus: pressure vessel dan relief device pada sistem nyata dibatasi pada pokok judul subbab ini saja. Ruang subbab sebelumnya ("Penerapan pressure vessel dan relief device pada kasus nyata") dan subbab berikutnya ("Sejarah singkat pemahaman tentang pressure vessel dan relief device") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
+  <p>Konversi koefisien 0,070 merupakan pendekatan langsung dari persamaan IP 100 x sqrt(G_lb) dengan 1 m3/s = 2.118,88 cfm dan 1 kg = 2,20462 lb.</p>
 
   <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Penerapan pressure vessel dan relief device pada kasus nyata" sebagai bekal masuk; tanpa bekal itu, pressure vessel dan relief device kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Sejarah singkat pemahaman tentang pressure vessel dan relief device", yang memakai pokok ini sebagai langkah awal pengerjaannya. Kedudukan subbab ini pada cabang Konversi Energi dan Termofluida ditopang oleh pakem psikrometri membaca kelembapan relatif dan titik embun udara; dari simpul itulah jalur belajar diteruskan ke pokok lain yang memakai hasil pressure vessel dan relief device sebagai bahan mentahnya.</p>
+  <p>Mengacu pada batas massa muatan di Bab 4 dan melengkapi proteksi pelepasan tekanan Bab 10.D.</p>
 
   <h4>Kesalahan umum</h4>
-  <p>Notasi pada pressure vessel dan relief device rawan disalahbaca ketika lambang yang sama dipakai untuk dua makna berbeda saat konteksnya bergeser di dalam studi kasus: pressure vessel dan relief device pada sistem nyata. Subbab ini menegaskan kembali arti tiap lambang saat pertama muncul, menekankan pakem ekspansi throttling berlangsung isentalpi, dan menutup dengan daftar kekeliruan tulis yang wajib dihindari pembaca.</p>
+  <p>Membuang gas amonia ke halaman tertutup atau dekat menara pendingin (cooling tower) yang dapat menarik uap kembali ke dalam gedung.</p>
 
   </details>
 
   <details>
-  <summary><h3>E. Sejarah singkat pemahaman tentang pressure vessel dan relief device</h3></summary>
+  <summary><h3>D. Material kompatibel, larangan tembaga, dan katup pelepas amonia</h3></summary>
 
   <p><strong>Brief:</strong></p>
 
   <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan pressure vessel dan relief device secara tepat dalam rangkaian studi kasus: pressure vessel dan relief device pada sistem nyata. Pembaca dinyatakan tuntas bila sanggup memeriksa kewajaran hasil pressure vessel dan menunjukkan letak kekeliruan pada pengerjaan yang sengaja dibuat menyimpang.</p>
+  <p>Menjelaskan pemilihan material pipa dan komponen yang kompatibel dengan amonia serta skema pelepasan tekanan aman (ISO, 2014, ISO 5149-2).</p>
 
   <h4>Poin bahasan</h4>
   <ul>
-    <li>Pokok sejarah singkat pemahaman tentang pressure vessel dalam studi kasus: pressure vessel dan relief device pada sistem nyata</li>
-    <li>Pokok relief device pada subbab ini</li>
-    <li>Kerangka: ekspansi throttling berlangsung isentalpi; kerangka kerja terkait: R32 berpotensi pemanasan global lebih rendah dari R134a</li>
-    <li>Fokus bahasan: pengertian dan kedudukan pokok ini dalam babnya</li>
+    <li>Amonia anhidrat yang mengandung sedikit uap air bersifat korosif hebat terhadap tembaga, kuningan, dan perunggu.</li>
+    <li>Seluruh pipa, fitting, dan bodi katup pada sistem R-717 wajib menggunakan baja karbon atau baja tahan karat (stainless steel).</li>
+    <li>Katup pelepas tekanan (pressure relief valve, PRV) biasanya dipasang ganda dengan katup pengalih tiga arah (three-way changeover valve) untuk memudahkan perawatan.</li>
+    <li>Pipa pembuangan PRV amonia wajib diarahkan ke luar ruangan minimal di atas atap dan jauh dari jalur evakuasi, atau ke tangki difusi air.</li>
+    <li>Tekanan desain sisi tinggi umumnya berkisar antara 16 sampai 20 bar(g) tergantung suhu kondensasi desain.</li>
   </ul>
 
   <h4>Definisi &amp; notasi</h4>
-  <p>Subbab ini membuka dengan menegaskan arti pressure vessel dan relief device sebagaimana dirumuskan pakem kelompok Refrigerasi dan Tata Udara: chiller R134a berkinerja COP ±5,87 menurut studi SNI 6390:2020. Istilah penyusunnya — pressure vessel; relief device — didefinisikan satu per satu sebelum dipakai, dan istilah yang mirip tetapi berlainan makna ditegaskan batasnya terhadap pokok tetangga di dalam studi kasus: pressure vessel dan relief device pada sistem nyata. Notasi serta singkatan ditulis lengkap saat pertama kali muncul (nama besaran, simbol, dan satuannya bila ada), kemudian dipakai secara konsisten sampai akhir bab; lambang yang sama tidak dibiarkan bergeser arti antar subbab.</p>
+  <p>Three-way changeover valve memungkinkan satu PRV diisolasi untuk kalibrasi ulang sementara PRV kedua tetap melindungi bejana tekan secara aktif.</p>
 
   <h4>Rumus &amp; prosedur</h4>
-  <p>Kaidah hitung yang mengatur pressure vessel dan relief device diringkas oleh pakem kelompok berikut: kompresi uap: kompresor, kondensor, katup ekspansi, evaporator. Subbab ini menurunkan kaidah itu dari definisi, lalu memakainya dalam prosedur baku berikut.</p>
-  <ul>
-    <li>Berangkat dari definisi pressure vessel dan relief device pada label sebelumnya, tuliskan hubungan yang menghubungkan besaran diketahui dengan yang ditanyakan.</li>
-    <li>Susun data ke bentuk yang diminta kaidah (samakan satuan, rapikan tanda, kelompokkan suku sejenis bila ada).</li>
-    <li>Jalankan prosedur baris demi baris; di setiap pergantian baris, sebutkan kaidah yang dipakai agar pengerjaan dapat diaudit.</li>
-    <li>Nilai hasil dengan dua cara: taksiran kewajaran dan pengerjaan balik dari jawaban menuju data awal.</li>
-  </ul>
+  <p>Kapasitas pelepasan minimum PRV dihitung berdasarkan luas permukaan bejana tekan dan faktor jenis refrigeran C = f x D x L (ASHRAE 15).</p>
 
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh terpandu pada subbab ini menuntaskan satu kasus pressure vessel dari awal sampai akhir: rumusan soal, penerapan pakem ekspansi throttling berlangsung isentalpi pada pressure vessel dan relief device, sampai penafsiran hasil — setiap baris hitungan diberi keterangan kaidah yang sedang dipakai.</p>
-  <ul>
-    <li>Kerjakan soal dengan pola contoh tetapi data pressure vessel yang baru; kunci hanya memuat hasil akhir, jadi langkah harus ditulis lengkap.</li>
-    <li>Buat satu soal setara tentang pressure vessel dan relief device dari konteks bab ini, tukarkan dengan pembaca lain, dan nilai pengerjaannya memakai daftar periksa subbab ini.</li>
-    <li>Tutup subbab dengan satu soal campuran yang memadukan subbab ini dengan subbab sebelumnya dalam bab yang sama.</li>
-  </ul>
+  <p>Contoh: Teknisi baru bermaksud mengganti seal valve pada sistem R-717 menggunakan bushing kuningan karena stok baja sedang kosong. Apakah diperbolehkan? Kunci jawaban: Dilarang tegas; kuningan mengandung tembaga yang akan terkorosi cepat oleh amonia dan memicu kegagalan bocor fatal. Latihan: Mengapa PRV tidak boleh dipasang tanpa pipa buang ke luar pada ruang mesin amonia? Kunci jawaban: Pelepasan langsung ke dalam ruang mesin dapat memicu konsentrasi melampaui IDLH 300 ppm secara instan.</p>
 
   <h4>Batas Cakupan</h4>
-  <p>Di sini studi kasus: pressure vessel dan relief device pada sistem nyata dibatasi pada pokok judul subbab ini saja. Ruang subbab sebelumnya ("Salah tafsir yang lazim mengenai pressure vessel dan relief device") dan subbab berikutnya ("Perbandingan dengan pendekatan lain dalam pressure vessel dan relief device") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
+  <p>Prosedur inspeksi PRV mengikuti interval pabrikan dan regulasi bejana tekan lokal (umumnya setiap 5 tahun).</p>
 
   <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Salah tafsir yang lazim mengenai pressure vessel dan relief device" sebagai bekal masuk; tanpa bekal itu, pressure vessel dan relief device kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Perbandingan dengan pendekatan lain dalam pressure vessel dan relief device", yang memakai pokok ini sebagai langkah awal pengerjaannya. Kedudukan subbab ini pada cabang Konversi Energi dan Termofluida ditopang oleh pakem COP = efek refrigerasi dibagi kerja kompresor; dari simpul itulah jalur belajar diteruskan ke pokok lain yang memakai hasil pressure vessel dan relief device sebagai bahan mentahnya.</p>
+  <p>Mengaitkan materi desain bejana tekan Bab 8 dengan spesifikasi khusus refrigeran Kelas B.</p>
+
+  <h4>Kesalahan umum</h4>
+  <p>Menutup katup pengisolasi penuh di bawah PRV saat perawatan tanpa katup tiga arah, meninggalkan bejana tekan tanpa proteksi tekanan lebih.</p>
 
   </details>
 
   <details>
-  <summary><h3>F. Perbandingan dengan pendekatan lain dalam pressure vessel dan relief device</h3></summary>
+  <summary><h3>E. Kesiapan tanggap darurat, pancuran mata, dan SCBA</h3></summary>
 
   <p><strong>Brief:</strong></p>
 
   <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan pressure vessel dan relief device secara tepat dalam rangkaian studi kasus: pressure vessel dan relief device pada sistem nyata. Pembaca dinyatakan tuntas bila sanggup memeriksa kewajaran hasil pressure vessel dan menunjukkan letak kekeliruan pada pengerjaan yang sengaja dibuat menyimpang.</p>
+  <p>Menyusun kelengkapan tanggap darurat wajib di fasilitas refrigerasi amonia termasuk eyewash, safety shower, dan alat bantu pernapasan (ASHRAE, 2024, Standard 15).</p>
 
   <h4>Poin bahasan</h4>
   <ul>
-    <li>Pokok perbandingan dengan pendekatan lain dalam pressure vessel dalam studi kasus: pressure vessel dan relief device pada sistem nyata</li>
-    <li>Pokok relief device pada subbab ini</li>
-    <li>Kerangka: beban pendinginan dinyatakan dalam ton refrigerasi; kerangka kerja terkait: chiller R134a berkinerja COP ±5,87 menurut studi SNI 6390:2020</li>
-    <li>Fokus bahasan: pengertian dan kedudukan pokok ini dalam babnya</li>
+    <li>Pancuran keselamatan (safety shower) dan pencuci mata darurat (eyewash station) wajib ditempatkan di dekat pintu keluar ruang mesin.</li>
+    <li>Jarak tempuh ke eyewash tidak boleh terhalang pintu terkunci dan harus mampu mengalirkan air hangat selama minimal 15 menit.</li>
+    <li>Alat bantu pernapasan mandiri (SCBA) disimpan di luar ruang mesin agar tidak terkontaminasi saat terjadi kebocoran.</li>
+    <li>Lembar Data Keselamatan (SDS) amonia, peta lokasi katup isolasi utama, dan daftar kontak darurat ditempel di papan kendali eksternal.</li>
+    <li>Latihan simulasi evakuasi dan respons kebocoran wajib dilakukan secara berkala minimal setahun sekali.</li>
   </ul>
 
   <h4>Definisi &amp; notasi</h4>
-  <p>Subbab ini membuka dengan menegaskan arti pressure vessel dan relief device sebagaimana dirumuskan pakem kelompok Refrigerasi dan Tata Udara: chiller R134a berkinerja COP ±5,87 menurut studi SNI 6390:2020. Pembaca dikenalkan pada kosakata pokoknya — pressure vessel; relief device — beserta notasi penulisannya sebelum masuk ke pengerjaan. Bila satu lambang muncul dalam dua konteks di studi kasus: pressure vessel dan relief device pada sistem nyata, perbedaannya ditandai secara eksplisit agar tidak terbawa keliru ke subbab berikutnya.</p>
+  <p>SCBA (Self-Contained Breathing Apparatus) adalah alat bantu pernapasan dengan pasokan udara bertekanan mandiri yang aman digunakan pada atmosfer IDLH.</p>
 
   <h4>Rumus &amp; prosedur</h4>
-  <p>Kaidah hitung yang mengatur pressure vessel dan relief device diringkas oleh pakem kelompok berikut: R32 berpotensi pemanasan global lebih rendah dari R134a. Subbab ini menurunkan kaidah itu dari definisi, lalu memakainya dalam prosedur baku berikut.</p>
-  <ul>
-    <li>Berangkat dari definisi pressure vessel dan relief device pada label sebelumnya, tuliskan hubungan yang menghubungkan besaran diketahui dengan yang ditanyakan.</li>
-    <li>Susun data ke bentuk yang diminta kaidah (samakan satuan, rapikan tanda, kelompokkan suku sejenis bila ada).</li>
-    <li>Jalankan prosedur baris demi baris; di setiap pergantian baris, sebutkan kaidah yang dipakai agar pengerjaan dapat diaudit.</li>
-    <li>Nilai hasil dengan dua cara: taksiran kewajaran dan pengerjaan balik dari jawaban menuju data awal.</li>
-  </ul>
+  <p>Kriteria desain aliran eyewash ANSI Z358.1 minimal 1,5 L/menit selama 15 menit, sedangkan safety shower minimal 75,7 L/menit.</p>
 
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh terpandu pada subbab ini menuntaskan satu kasus pressure vessel dari awal sampai akhir: rumusan soal, penerapan pakem ekspansi throttling berlangsung isentalpi pada pressure vessel dan relief device, sampai penafsiran hasil — setiap baris hitungan diberi keterangan kaidah yang sedang dipakai.</p>
-  <ul>
-    <li>Kerjakan soal dengan pola contoh tetapi data pressure vessel yang baru; kunci hanya memuat hasil akhir, jadi langkah harus ditulis lengkap.</li>
-    <li>Buat satu soal setara tentang pressure vessel dan relief device dari konteks bab ini, tukarkan dengan pembaca lain, dan nilai pengerjaannya memakai daftar periksa subbab ini.</li>
-    <li>Tutup subbab dengan satu soal campuran yang memadukan subbab ini dengan subbab sebelumnya dalam bab yang sama.</li>
-  </ul>
+  <p>Contoh: Hitung total volume air minimal yang dibutuhkan untuk satu safety shower yang dioperasikan penuh selama 15 menit. Kunci jawaban: 75,7 L/menit x 15 menit = 1.135,5 liter. Latihan: Di mana masker respirator tipe kanister amonia tidak boleh digunakan sebagai satu-satunya proteksi? Kunci jawaban: Di area dengan konsentrasi melebihi batas kerja kanister atau di atas 300 ppm (IDLH) serta kondisi kekurangan oksigen.</p>
 
   <h4>Batas Cakupan</h4>
-  <p>Di sini studi kasus: pressure vessel dan relief device pada sistem nyata dibatasi pada pokok judul subbab ini saja. Ruang subbab sebelumnya ("Sejarah singkat pemahaman tentang pressure vessel dan relief device") dan subbab berikutnya ("Sintesis sementara mengenai pressure vessel dan relief device") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
+  <p>Pelatihan operator SCBA harus mencakup uji kerapatan masker (fit test) dan prosedur inspeksi tekanan silinder bulanan.</p>
 
   <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Sejarah singkat pemahaman tentang pressure vessel dan relief device" sebagai bekal masuk; tanpa bekal itu, pressure vessel dan relief device kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Sintesis sementara mengenai pressure vessel dan relief device", yang memakai pokok ini sebagai langkah awal pengerjaannya. Kedudukan subbab ini pada cabang Konversi Energi dan Termofluida ditopang oleh pakem COP = efek refrigerasi dibagi kerja kompresor; dari simpul itulah jalur belajar diteruskan ke pokok lain yang memakai hasil pressure vessel dan relief device sebagai bahan mentahnya.</p>
+  <p>Menghubungkan sistem fisik Bab 10.A-D dengan kesiapan sumber daya manusia dan prosedur APD di Bab 15.</p>
 
-  </details>
-
-  <details>
-  <summary><h3>G. Sintesis sementara mengenai pressure vessel dan relief device</h3></summary>
-
-  <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan pressure vessel dan relief device secara tepat dalam rangkaian studi kasus: pressure vessel dan relief device pada sistem nyata. Keberhasilan subbab ini tampak ketika pembaca mengerjakan ulang pokok pressure vessel tanpa membuka contoh dan mampu menyebutkan syarat yang membuat pengerjaannya sah.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok sintesis sementara mengenai pressure vessel dalam studi kasus: pressure vessel dan relief device pada sistem nyata</li>
-    <li>Pokok relief device pada subbab ini</li>
-    <li>Kerangka: COP = efek refrigerasi dibagi kerja kompresor; kerangka kerja terkait: psikrometri membaca kelembapan relatif dan titik embun udara</li>
-    <li>Fokus bahasan: besaran penentu hasil pada pokok ini</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Subbab ini membuka dengan menegaskan arti pressure vessel dan relief device sebagaimana dirumuskan pakem kelompok Refrigerasi dan Tata Udara: chiller R134a berkinerja COP ±5,87 menurut studi SNI 6390:2020. Istilah penyusunnya — pressure vessel; relief device — didefinisikan satu per satu sebelum dipakai, dan istilah yang mirip tetapi berlainan makna ditegaskan batasnya terhadap pokok tetangga di dalam studi kasus: pressure vessel dan relief device pada sistem nyata. Notasi serta singkatan ditulis lengkap saat pertama kali muncul (nama besaran, simbol, dan satuannya bila ada), kemudian dipakai secara konsisten sampai akhir bab; lambang yang sama tidak dibiarkan bergeser arti antar subbab.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Kaidah hitung yang mengatur pressure vessel dan relief device diringkas oleh pakem kelompok berikut: R32 berpotensi pemanasan global lebih rendah dari R134a. Subbab ini menurunkan kaidah itu dari definisi, lalu memakainya dalam prosedur baku berikut.</p>
-  <ul>
-    <li>Berangkat dari definisi pressure vessel dan relief device pada label sebelumnya, tuliskan hubungan yang menghubungkan besaran diketahui dengan yang ditanyakan.</li>
-    <li>Susun data ke bentuk yang diminta kaidah (samakan satuan, rapikan tanda, kelompokkan suku sejenis bila ada).</li>
-    <li>Jalankan prosedur baris demi baris; di setiap pergantian baris, sebutkan kaidah yang dipakai agar pengerjaan dapat diaudit.</li>
-    <li>Nilai hasil dengan dua cara: taksiran kewajaran dan pengerjaan balik dari jawaban menuju data awal.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Contoh terpandu pada subbab ini menuntaskan satu kasus pressure vessel dari awal sampai akhir: rumusan soal, penerapan pakem COP = efek refrigerasi dibagi kerja kompresor pada pressure vessel dan relief device, sampai penafsiran hasil — setiap baris hitungan diberi keterangan kaidah yang sedang dipakai.</p>
-  <ul>
-    <li>Kerjakan soal dengan pola contoh tetapi data pressure vessel yang baru; kunci hanya memuat hasil akhir, jadi langkah harus ditulis lengkap.</li>
-    <li>Buat satu soal setara tentang pressure vessel dan relief device dari konteks bab ini, tukarkan dengan pembaca lain, dan nilai pengerjaannya memakai daftar periksa subbab ini.</li>
-    <li>Tutup subbab dengan satu soal campuran yang memadukan subbab ini dengan subbab sebelumnya dalam bab yang sama.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Subbab ini hanya membahas pokok pada judulnya dalam studi kasus: pressure vessel dan relief device pada sistem nyata. Ruang subbab sebelumnya ("Perbandingan dengan pendekatan lain dalam pressure vessel dan relief device") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Perbandingan dengan pendekatan lain dalam pressure vessel dan relief device" sebagai bekal masuk; tanpa bekal itu, pressure vessel dan relief device kehilangan titik berangkatnya. Sebagai subbab penutup bab, pokok ini merangkum bekal studi kasus: pressure vessel dan relief device pada sistem nyata untuk dipakai pada bab berikutnya, "Salah tafsir yang lazim tentang sifat dan klasifikasi keselamatan refrigeran ada di Buku 50". Kedudukan subbab ini pada cabang Konversi Energi dan Termofluida ditopang oleh pakem psikrometri membaca kelembapan relatif dan titik embun udara; dari simpul itulah jalur belajar diteruskan ke pokok lain yang memakai hasil pressure vessel dan relief device sebagai bahan mentahnya.</p>
+  <h4>Kesalahan umum</h4>
+  <p>Menyimpan unit SCBA dan pakaian tahan kimia di dalam ruang mesin amonia sehingga tidak bisa diambil ketika kebocoran terjadi.</p>
 
   </details>
 
 </details>
 
 <details>
-<summary><h2>Bab 11: Salah tafsir yang lazim tentang sifat dan klasifikasi keselamatan refrigeran ada di Buku 50</h2></summary>
+<summary><h2>Bab 11: Refrigeran CO2 (R-744) dan Sistem Tekanan Tinggi</h2></summary>
 
-<p><em>Konteks bab:</em> Bab ini merupakan satu rangkaian bahasan dalam buku "Standar dan Keselamatan Tata Udara: ASHRAE 15, ISO 5149" (Bidang Teknik Mesin, cabang Konversi Energi dan Termofluida, kelompok Refrigerasi dan Tata Udara). Isi bab bergerak melalui pengertian sifat dan klasifikasi keselamatan refrigeran ada di Buku 50 dan kedudukannya dalam bab ini; Mekanisme sifat dan klasifikasi keselamatan refrigeran ada di Buku 50 langkah demi langkah; Batas keabsahan dan kegagalan model sifat dan klasifikasi keselamatan refrigeran ada di Buku 50; Sejarah singkat pemahaman tentang sifat dan klasifikasi keselamatan refrigeran ada di Buku 50. Uraian lengkapnya mengikuti Batas Cakupan buku yang tertulis pada awal berkas, dengan salah tafsir yang lazim tentang sifat dan klasifikasi keselamatan refrigeran ada di Buku 50 sebagai benang merah bahasannya.</p>
+<p><strong>Catatan:</strong> Bab ini mengulas keselamatan desain dan operasi sistem karbon dioksida (R-744, kelas A1) yang beroperasi pada tekanan transkritikal tinggi serta risiko asfiksia.</p>
 
   <details>
-  <summary><h3>A. Pengertian sifat dan klasifikasi keselamatan refrigeran ada di Buku 50 dan kedudukannya dalam bab ini</h3></summary>
+  <summary><h3>A. Karakteristik tekanan kritis, titik tripel, dan kelas A1 CO2</h3></summary>
 
   <p><strong>Brief:</strong></p>
 
   <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan sifat dan klasifikasi keselamatan refrigeran ada di Buku 50 secara tepat dalam rangkaian salah tafsir yang lazim tentang sifat dan klasifikasi keselamatan refrigeran ada di Buku 50. Tujuan ini terukur dari langkah tertulis yang lengkap pada soal setara mengenai sifat — bukan dari jawaban akhir yang ditebak tanpa alasan.</p>
+  <p>Menjelaskan parameter termodinamika kritis dan klasifikasi keselamatan A1 pada refrigeran CO2 R-744 (ASHRAE, 2024, Standard 34).</p>
 
   <h4>Poin bahasan</h4>
   <ul>
-    <li>Pokok pengertian sifat dalam salah tafsir yang lazim tentang sifat dan klasifikasi keselamatan refrigeran ada di Buku 50</li>
-    <li>Pokok klasifikasi keselamatan refrigeran ada di Buku 50 pada subbab ini</li>
-    <li>Pokok kedudukannya dalam bab ini pada subbab ini</li>
-    <li>Kerangka: R32 berpotensi pemanasan global lebih rendah dari R134a; kerangka kerja terkait: psikrometri membaca kelembapan relatif dan titik embun udara</li>
-    <li>Fokus bahasan: besaran penentu hasil pada pokok ini</li>
+    <li>R-744 memiliki suhu kritis rendah (31,0 derajat C) dan tekanan kritis tinggi (73,8 bar absolut).</li>
+    <li>Sistem transkritikal pada iklim hangat dapat beroperasi pada sisi pembuangan panas (gas cooler) di kisaran 90 sampai 120 bar(g).</li>
+    <li>Titik tripel CO2 berada pada -56,6 derajat C dan 5,18 bar absolut; di bawah tekanan ini CO2 membentuk es kering (dry ice) padat.</li>
+    <li>Meskipun tidak mudah terbakar dan beracun rendah (A1), CO2 lebih berat daripada udara dan menyebabkan asfiksia jika terjadi kebocoran besar.</li>
+    <li>Batas paparan kerja OSHA PEL untuk CO2 adalah 5.000 ppm (TWA 8 jam) dengan batas paparan singkat (STEL) 30.000 ppm.</li>
   </ul>
 
   <h4>Definisi &amp; notasi</h4>
-  <p>Subbab ini membuka dengan menegaskan arti sifat dan klasifikasi keselamatan refrigeran ada di Buku 50 sebagaimana dirumuskan pakem kelompok Refrigerasi dan Tata Udara: COP = efek refrigerasi dibagi kerja kompresor. Pembaca dikenalkan pada kosakata pokoknya — sifat; klasifikasi keselamatan refrigeran ada di Buku 50 — beserta notasi penulisannya sebelum masuk ke pengerjaan. Bila satu lambang muncul dalam dua konteks di salah tafsir yang lazim tentang sifat dan klasifikasi keselamatan refrigeran ada di Buku 50, perbedaannya ditandai secara eksplisit agar tidak terbawa keliru ke subbab berikutnya.</p>
+  <p>Titik tripel adalah kondisi suhu dan tekanan di mana fase padat, cair, dan uap CO2 berada dalam kesetimbangan; penurunan tekanan di bawah 5,18 bar dapat menyumbat pipa oleh es kering.</p>
 
   <h4>Rumus &amp; prosedur</h4>
-  <p>Kaidah hitung yang mengatur sifat dan klasifikasi keselamatan refrigeran ada di Buku 50 diringkas oleh pakem kelompok berikut: psikrometri membaca kelembapan relatif dan titik embun udara. Subbab ini menurunkan kaidah itu dari definisi, lalu memakainya dalam prosedur baku berikut.</p>
-  <ul>
-    <li>Berangkat dari definisi sifat dan klasifikasi keselamatan refrigeran ada di Buku 50 pada label sebelumnya, tuliskan hubungan yang menghubungkan besaran diketahui dengan yang ditanyakan.</li>
-    <li>Susun data ke bentuk yang diminta kaidah (samakan satuan, rapikan tanda, kelompokkan suku sejenis bila ada).</li>
-    <li>Jalankan prosedur baris demi baris; di setiap pergantian baris, sebutkan kaidah yang dipakai agar pengerjaan dapat diaudit.</li>
-    <li>Nilai hasil dengan dua cara: taksiran kewajaran dan pengerjaan balik dari jawaban menuju data awal.</li>
-  </ul>
+  <p>Rasio densitas uap CO2 terhadap udara: rho_CO2 / rho_udara = 44,01 / 28,97 = 1,52 (jauh lebih berat dari udara sehingga menumpuk di lantai dan ruang bawah tanah).</p>
 
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh terpandu pada subbab ini menuntaskan satu kasus sifat dari awal sampai akhir: rumusan soal, penerapan pakem kompresi uap: kompresor, kondensor, katup ekspansi, evaporator pada sifat dan klasifikasi keselamatan refrigeran ada di Buku 50, sampai penafsiran hasil — setiap baris hitungan diberi keterangan kaidah yang sedang dipakai.</p>
-  <ul>
-    <li>Kerjakan soal dengan pola contoh tetapi data sifat yang baru; kunci hanya memuat hasil akhir, jadi langkah harus ditulis lengkap.</li>
-    <li>Buat satu soal setara tentang sifat dan klasifikasi keselamatan refrigeran ada di Buku 50 dari konteks bab ini, tukarkan dengan pembaca lain, dan nilai pengerjaannya memakai daftar periksa subbab ini.</li>
-    <li>Tutup subbab dengan satu soal campuran yang memadukan subbab ini dengan subbab sebelumnya dalam bab yang sama.</li>
-  </ul>
+  <p>Contoh: Suatu ruang dingin tertutup mengalami kebocoran 50 kg gas CO2 pada suhu 20 derajat C dan tekanan 1 atm (densitas gas sekitar 1,84 kg/m3). Hitung volume gas CO2 murni yang terbentuk. Kunci jawaban: V = 50 / 1,84 = 27,2 m3. Latihan: Jika volume ruang tersebut 100 m3, berapa persen konsentrasi CO2 rata-rata sebelum ventilasi aktif? Kunci jawaban: Sekitar 27,2 persen volume, jauh melampaui ambang fatal asfiksia.</p>
 
   <h4>Batas Cakupan</h4>
-  <p>Ruang lingkup subbab ini ialah pokok judulnya di dalam salah tafsir yang lazim tentang sifat dan klasifikasi keselamatan refrigeran ada di Buku 50. Ruang subbab berikutnya ("Mekanisme sifat dan klasifikasi keselamatan refrigeran ada di Buku 50 langkah demi langkah") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
+  <p>Nilai densitas gas bergantung pada suhu aktual ruangan; pada suhu rendah densitas CO2 semakin tinggi.</p>
 
   <h4>Keterkaitan</h4>
-  <p>Sebagai subbab pembuka, sifat dan klasifikasi keselamatan refrigeran ada di Buku 50 meletakkan bekal bagi seluruh rangkaian salah tafsir yang lazim tentang sifat dan klasifikasi keselamatan refrigeran ada di Buku 50. Ke depan, hasilnya diteruskan ke "Mekanisme sifat dan klasifikasi keselamatan refrigeran ada di Buku 50 langkah demi langkah", yang memakai pokok ini sebagai langkah awal pengerjaannya. Kedudukan subbab ini pada cabang Konversi Energi dan Termofluida ditopang oleh pakem ekspansi throttling berlangsung isentalpi; dari simpul itulah jalur belajar diteruskan ke pokok lain yang memakai hasil sifat dan klasifikasi keselamatan refrigeran ada di Buku 50 sebagai bahan mentahnya.</p>
-
-  </details>
-
-  <details>
-  <summary><h3>B. Mekanisme sifat dan klasifikasi keselamatan refrigeran ada di Buku 50 langkah demi langkah</h3></summary>
-
-  <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan sifat dan klasifikasi keselamatan refrigeran ada di Buku 50 secara tepat dalam rangkaian salah tafsir yang lazim tentang sifat dan klasifikasi keselamatan refrigeran ada di Buku 50. Pembaca dinyatakan tuntas bila sanggup memeriksa kewajaran hasil sifat dan menunjukkan letak kekeliruan pada pengerjaan yang sengaja dibuat menyimpang.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok mekanisme sifat dalam salah tafsir yang lazim tentang sifat dan klasifikasi keselamatan refrigeran ada di Buku 50</li>
-    <li>Pokok klasifikasi keselamatan refrigeran ada di Buku 50 langkah demi langkah pada subbab ini</li>
-    <li>Kerangka: chiller R134a berkinerja COP ±5,87 menurut studi SNI 6390:2020; dimensi hitung terkait: COP = efek refrigerasi dibagi kerja kompresor</li>
-    <li>Fokus bahasan: batas penggunaannya di luar konteks bab ini</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Subbab ini membuka dengan menegaskan arti sifat dan klasifikasi keselamatan refrigeran ada di Buku 50 sebagaimana dirumuskan pakem kelompok Refrigerasi dan Tata Udara: chiller R134a berkinerja COP ±5,87 menurut studi SNI 6390:2020. Pembaca dikenalkan pada kosakata pokoknya — sifat; klasifikasi keselamatan refrigeran ada di Buku 50 — beserta notasi penulisannya sebelum masuk ke pengerjaan. Bila satu lambang muncul dalam dua konteks di salah tafsir yang lazim tentang sifat dan klasifikasi keselamatan refrigeran ada di Buku 50, perbedaannya ditandai secara eksplisit agar tidak terbawa keliru ke subbab berikutnya.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Kaidah hitung yang mengatur sifat dan klasifikasi keselamatan refrigeran ada di Buku 50 diringkas oleh pakem kelompok berikut: kompresi uap: kompresor, kondensor, katup ekspansi, evaporator. Subbab ini menurunkan kaidah itu dari definisi, lalu memakainya dalam prosedur baku berikut.</p>
-  <ul>
-    <li>Berangkat dari definisi sifat dan klasifikasi keselamatan refrigeran ada di Buku 50 pada label sebelumnya, tuliskan hubungan yang menghubungkan besaran diketahui dengan yang ditanyakan.</li>
-    <li>Susun data ke bentuk yang diminta kaidah (samakan satuan, rapikan tanda, kelompokkan suku sejenis bila ada).</li>
-    <li>Jalankan prosedur baris demi baris; di setiap pergantian baris, sebutkan kaidah yang dipakai agar pengerjaan dapat diaudit.</li>
-    <li>Nilai hasil dengan dua cara: taksiran kewajaran dan pengerjaan balik dari jawaban menuju data awal.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Contoh terpandu pada subbab ini menuntaskan satu kasus sifat dari awal sampai akhir: rumusan soal, penerapan pakem beban pendinginan dinyatakan dalam ton refrigerasi pada sifat dan klasifikasi keselamatan refrigeran ada di Buku 50, sampai penafsiran hasil — setiap baris hitungan diberi keterangan kaidah yang sedang dipakai.</p>
-  <ul>
-    <li>Kerjakan soal dengan pola contoh tetapi data sifat yang baru; kunci hanya memuat hasil akhir, jadi langkah harus ditulis lengkap.</li>
-    <li>Buat satu soal setara tentang sifat dan klasifikasi keselamatan refrigeran ada di Buku 50 dari konteks bab ini, tukarkan dengan pembaca lain, dan nilai pengerjaannya memakai daftar periksa subbab ini.</li>
-    <li>Tutup subbab dengan satu soal campuran yang memadukan subbab ini dengan subbab sebelumnya dalam bab yang sama.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Di sini salah tafsir yang lazim tentang sifat dan klasifikasi keselamatan refrigeran ada di Buku 50 dibatasi pada pokok judul subbab ini saja. Ruang subbab sebelumnya ("Pengertian sifat dan klasifikasi keselamatan refrigeran ada di Buku 50 dan kedudukannya dalam bab ini") dan subbab berikutnya ("Batas keabsahan dan kegagalan model sifat dan klasifikasi keselamatan refrigeran ada di Buku 50") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Pengertian sifat dan klasifikasi keselamatan refrigeran ada di Buku 50 dan kedudukannya dalam bab ini" sebagai bekal masuk; tanpa bekal itu, sifat dan klasifikasi keselamatan refrigeran ada di Buku 50 kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Batas keabsahan dan kegagalan model sifat dan klasifikasi keselamatan refrigeran ada di Buku 50", yang memakai pokok ini sebagai langkah awal pengerjaannya. Kedudukan subbab ini pada cabang Konversi Energi dan Termofluida ditopang oleh pakem COP = efek refrigerasi dibagi kerja kompresor; dari simpul itulah jalur belajar diteruskan ke pokok lain yang memakai hasil sifat dan klasifikasi keselamatan refrigeran ada di Buku 50 sebagai bahan mentahnya.</p>
+  <p>Menjadi landasan keselamatan tekanan tinggi dan deteksi kebocoran di subbab 11.B-E.</p>
 
   <h4>Kesalahan umum</h4>
-  <p>Notasi pada sifat dan klasifikasi keselamatan refrigeran ada di Buku 50 rawan disalahbaca ketika lambang yang sama dipakai untuk dua makna berbeda saat konteksnya bergeser di dalam salah tafsir yang lazim tentang sifat dan klasifikasi keselamatan refrigeran ada di Buku 50. Subbab ini menegaskan kembali arti tiap lambang saat pertama muncul, menekankan pakem kompresi uap: kompresor, kondensor, katup ekspansi, evaporator, dan menutup dengan daftar kekeliruan tulis yang wajib dihindari pembaca.</p>
+  <p>Membuka katup buang CO2 cair langsung ke atmosfer secara cepat tanpa mengendalikan pembentukan es kering yang dapat menyumbat katup dan memicu lonjakan tekanan lokal.</p>
 
   </details>
 
   <details>
-  <summary><h3>C. Batas keabsahan dan kegagalan model sifat dan klasifikasi keselamatan refrigeran ada di Buku 50</h3></summary>
+  <summary><h3>B. Kelas tekanan desain (PS) dan proteksi lonjakan tekanan berhenti (standstill)</h3></summary>
 
   <p><strong>Brief:</strong></p>
 
   <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan sifat dan klasifikasi keselamatan refrigeran ada di Buku 50 secara tepat dalam rangkaian salah tafsir yang lazim tentang sifat dan klasifikasi keselamatan refrigeran ada di Buku 50. Tujuan ini terukur dari langkah tertulis yang lengkap pada soal setara mengenai sifat — bukan dari jawaban akhir yang ditebak tanpa alasan.</p>
+  <p>Menentukan tekanan kerja maksimum yang diizinkan (PS) dan strategi mencegah aktivasi PRV saat sistem CO2 berhenti beroperasi (ISO, 2014, ISO 5149-2).</p>
 
   <h4>Poin bahasan</h4>
   <ul>
-    <li>Pokok batas keabsahan dalam salah tafsir yang lazim tentang sifat dan klasifikasi keselamatan refrigeran ada di Buku 50</li>
-    <li>Pokok kegagalan model sifat pada subbab ini</li>
-    <li>Pokok klasifikasi keselamatan refrigeran ada di Buku 50 pada subbab ini</li>
-    <li>Kerangka: psikrometri membaca kelembapan relatif dan titik embun udara; kerangka kerja terkait: ekspansi throttling berlangsung isentalpi</li>
-    <li>Fokus bahasan: kesalahan tafsir yang paling sering muncul pada pokok ini</li>
+    <li>Sistem CO2 transkritikal biasanya dibagi menjadi tiga zona tekanan: sisi tinggi (120 bar), sisi menengah/receiver (45 sampai 60 bar), dan sisi hisap/evaporator (30 sampai 45 bar).</li>
+    <li>Saat listrik padam (standstill), suhu lingkungan yang naik menyebabkan tekanan CO2 di receiver melonjak tajam melewati batas desain.</li>
+    <li>Strategi proteksi standstill meliputi penggunaan unit kondensasi darurat (auxiliary cooling unit), tangki ekspansi uap, atau pengisian muatan yang terhitung presisi.</li>
+    <li>Seluruh komponen (pipa, katup, sight glass) wajib memiliki rating PS yang sesuai dengan zona tekanannya masing-masing.</li>
+    <li>Material pipa umumnya menggunakan baja tahan karat atau pipa tembaga paduan khusus (seperti K65 CuFe2P) yang mampu menahan 120 bar.</li>
   </ul>
 
   <h4>Definisi &amp; notasi</h4>
-  <p>Pengertian pokok yang dikunci di subbab ini ialah sifat dan klasifikasi keselamatan refrigeran ada di Buku 50, dibaca persis dalam pakem kelompok Refrigerasi dan Tata Udara: ekspansi throttling berlangsung isentalpi. Unsur istilah yang menyusunnya (sifat; klasifikasi keselamatan refrigeran ada di Buku 50) diurai lebih dulu, sebab kekeliruan pada salah tafsir yang lazim tentang sifat dan klasifikasi keselamatan refrigeran ada di Buku 50 umumnya berawal dari istilah yang tertukar. Setiap lambang diperkenalkan bersama nama besaran dan satuannya, lalu dipertahankan maknanya sampai bab berakhir.</p>
+  <p>PS (Maximum Allowable Working Pressure) adalah tekanan maksimum yang diizinkan oleh pabrikan sebagai batas desain bejana dan pipa untuk menjaga integritas mekanis.</p>
 
   <h4>Rumus &amp; prosedur</h4>
-  <p>Rumus tumpuan subbab ini adalah pakem kelompok berikut: beban pendinginan dinyatakan dalam ton refrigerasi. Hubungan itu dipakai hanya setelah syarat pada data terpenuhi, bukan dihafal lepas dari konteks sifat dan klasifikasi keselamatan refrigeran ada di Buku 50.</p>
-  <ul>
-    <li>Catat besaran yang diketahui dan yang ditanyakan pada sifat dan klasifikasi keselamatan refrigeran ada di Buku 50, lengkap dengan satuan dan tandanya.</li>
-    <li>Tentukan kaidah dari pakem di atas yang syaratnya cocok dengan data; bila syaratnya tidak terpenuhi, kembali ke definisi pada label sebelumnya.</li>
-    <li>Ganti nilai ke dalam rumus selangkah demi selangkah — satu baris untuk satu operasi — supaya titik kekeliruan mudah dilacak.</li>
-    <li>Periksa hasil dengan taksiran kasar dan dengan memasukkannya kembali ke hubungan awal; hasil baru diterima bila kedua pemeriksaan itu lolos.</li>
-  </ul>
+  <p>Faktor keamanan uji tekan kekuatan (strength test) sesuai ISO 5149-2 umumnya minimal 1,43 x PS pada uji hidrostatik atau 1,10 x PS pada uji pneumatik berpelindung.</p>
 
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh yang dikerjakan sampai tuntas memakai sebuah soal terstruktur tentang salah tafsir yang lazim tentang sifat dan klasifikasi keselamatan refrigeran ada di Buku 50 yang memuat sifat: diketahui dan ditanyakan ditulis lebih dulu, pakem R32 berpotensi pemanasan global lebih rendah dari R134a diterapkan pada sifat dan klasifikasi keselamatan refrigeran ada di Buku 50 baris demi baris disertai alasan tiap langkah, dan hasil akhirnya ditafsirkan kembali ke bunyi soal — tidak berhenti pada angka.</p>
-  <ul>
-    <li>Soal tiruan: kerjakan kembali contoh dengan data pada sifat diganti; selesaikan sebelum membuka pembahasan.</li>
-    <li>Soal ubahan: tukar besaran yang ditanyakan pada sifat dan klasifikasi keselamatan refrigeran ada di Buku 50, lalu tunjukkan langkah mana yang berubah karenanya.</li>
-    <li>Soal penalaran: periksa pengerjaan teman yang disediakan di subbab ini, temukan baris pertamanya yang keliru, dan perbaiki dengan alasan tertulis.</li>
-  </ul>
+  <p>Contoh: Zona gas cooler sistem CO2 dirancang dengan PS = 120 bar(g). Berapa tekanan uji hidrostatik minimum (1,43 x PS)? Kunci jawaban: 1,43 x 120 = 171,6 bar(g). Latihan: Mengapa pipa tembaga lunak standar AC (rating sekitar 42 bar) tidak boleh dipakai di zona receiver CO2 60 bar? Kunci jawaban: Tekanan kerja melebihi batas kekuatan pipa tembaga standar sehingga berisiko pecah seketika.</p>
 
   <h4>Batas Cakupan</h4>
-  <p>Subbab ini hanya membahas pokok pada judulnya dalam salah tafsir yang lazim tentang sifat dan klasifikasi keselamatan refrigeran ada di Buku 50. Ruang subbab sebelumnya ("Mekanisme sifat dan klasifikasi keselamatan refrigeran ada di Buku 50 langkah demi langkah") dan subbab berikutnya ("Sejarah singkat pemahaman tentang sifat dan klasifikasi keselamatan refrigeran ada di Buku 50") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
+  <p>Penggunaan pipa CuFe2P (K65) hanya boleh mengikuti prosedur brazing dan spesifikasi ketebalan dinding pabrikan.</p>
 
   <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Mekanisme sifat dan klasifikasi keselamatan refrigeran ada di Buku 50 langkah demi langkah" sebagai bekal masuk; tanpa bekal itu, sifat dan klasifikasi keselamatan refrigeran ada di Buku 50 kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Sejarah singkat pemahaman tentang sifat dan klasifikasi keselamatan refrigeran ada di Buku 50", yang memakai pokok ini sebagai langkah awal pengerjaannya. Pada peta cabang Konversi Energi dan Termofluida, pokok ini bertumpu pada pakem COP = efek refrigerasi dibagi kerja kompresor dan menjadi prasyarat membaca pakem lain dalam bab yang sama.</p>
-
-  </details>
-
-  <details>
-  <summary><h3>D. Sejarah singkat pemahaman tentang sifat dan klasifikasi keselamatan refrigeran ada di Buku 50</h3></summary>
-
-  <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan sifat dan klasifikasi keselamatan refrigeran ada di Buku 50 secara tepat dalam rangkaian salah tafsir yang lazim tentang sifat dan klasifikasi keselamatan refrigeran ada di Buku 50. Pada akhir subbab, pembaca sanggup membedakan sifat dari klasifikasi keselamatan refrigeran ada di Buku 50 dan memilih pendekatan yang tepat untuk masing-masing di dalam salah tafsir yang lazim tentang sifat dan klasifikasi keselamatan refrigeran ada di Buku 50.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok sejarah singkat pemahaman tentang sifat dalam salah tafsir yang lazim tentang sifat dan klasifikasi keselamatan refrigeran ada di Buku 50</li>
-    <li>Pokok klasifikasi keselamatan refrigeran ada di Buku 50 pada subbab ini</li>
-    <li>Kerangka: COP = efek refrigerasi dibagi kerja kompresor; dimensi hitung terkait: psikrometri membaca kelembapan relatif dan titik embun udara</li>
-    <li>Fokus bahasan: penerapannya pada contoh dalam bab yang sama</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Subbab ini membuka dengan menegaskan arti sifat dan klasifikasi keselamatan refrigeran ada di Buku 50 sebagaimana dirumuskan pakem kelompok Refrigerasi dan Tata Udara: psikrometri membaca kelembapan relatif dan titik embun udara. Pembaca dikenalkan pada kosakata pokoknya — sifat; klasifikasi keselamatan refrigeran ada di Buku 50 — beserta notasi penulisannya sebelum masuk ke pengerjaan. Bila satu lambang muncul dalam dua konteks di salah tafsir yang lazim tentang sifat dan klasifikasi keselamatan refrigeran ada di Buku 50, perbedaannya ditandai secara eksplisit agar tidak terbawa keliru ke subbab berikutnya.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Kaidah hitung yang mengatur sifat dan klasifikasi keselamatan refrigeran ada di Buku 50 diringkas oleh pakem kelompok berikut: R32 berpotensi pemanasan global lebih rendah dari R134a. Subbab ini menurunkan kaidah itu dari definisi, lalu memakainya dalam prosedur baku berikut.</p>
-  <ul>
-    <li>Berangkat dari definisi sifat dan klasifikasi keselamatan refrigeran ada di Buku 50 pada label sebelumnya, tuliskan hubungan yang menghubungkan besaran diketahui dengan yang ditanyakan.</li>
-    <li>Susun data ke bentuk yang diminta kaidah (samakan satuan, rapikan tanda, kelompokkan suku sejenis bila ada).</li>
-    <li>Jalankan prosedur baris demi baris; di setiap pergantian baris, sebutkan kaidah yang dipakai agar pengerjaan dapat diaudit.</li>
-    <li>Nilai hasil dengan dua cara: taksiran kewajaran dan pengerjaan balik dari jawaban menuju data awal.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Contoh terpandu pada subbab ini menuntaskan satu kasus sifat dari awal sampai akhir: rumusan soal, penerapan pakem beban pendinginan dinyatakan dalam ton refrigerasi pada sifat dan klasifikasi keselamatan refrigeran ada di Buku 50, sampai penafsiran hasil — setiap baris hitungan diberi keterangan kaidah yang sedang dipakai.</p>
-  <ul>
-    <li>Kerjakan soal dengan pola contoh tetapi data sifat yang baru; kunci hanya memuat hasil akhir, jadi langkah harus ditulis lengkap.</li>
-    <li>Buat satu soal setara tentang sifat dan klasifikasi keselamatan refrigeran ada di Buku 50 dari konteks bab ini, tukarkan dengan pembaca lain, dan nilai pengerjaannya memakai daftar periksa subbab ini.</li>
-    <li>Tutup subbab dengan satu soal campuran yang memadukan subbab ini dengan subbab sebelumnya dalam bab yang sama.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Di sini salah tafsir yang lazim tentang sifat dan klasifikasi keselamatan refrigeran ada di Buku 50 dibatasi pada pokok judul subbab ini saja. Ruang subbab sebelumnya ("Batas keabsahan dan kegagalan model sifat dan klasifikasi keselamatan refrigeran ada di Buku 50") dan subbab berikutnya ("Teknik pengukuran yang terkait dengan sifat dan klasifikasi keselamatan refrigeran ada di Buku 50") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Batas keabsahan dan kegagalan model sifat dan klasifikasi keselamatan refrigeran ada di Buku 50" sebagai bekal masuk; tanpa bekal itu, sifat dan klasifikasi keselamatan refrigeran ada di Buku 50 kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Teknik pengukuran yang terkait dengan sifat dan klasifikasi keselamatan refrigeran ada di Buku 50", yang memakai pokok ini sebagai langkah awal pengerjaannya. Kedudukan subbab ini pada cabang Konversi Energi dan Termofluida ditopang oleh pakem ekspansi throttling berlangsung isentalpi; dari simpul itulah jalur belajar diteruskan ke pokok lain yang memakai hasil sifat dan klasifikasi keselamatan refrigeran ada di Buku 50 sebagai bahan mentahnya.</p>
-
-  </details>
-
-  <details>
-  <summary><h3>E. Teknik pengukuran yang terkait dengan sifat dan klasifikasi keselamatan refrigeran ada di Buku 50</h3></summary>
-
-  <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan sifat dan klasifikasi keselamatan refrigeran ada di Buku 50 secara tepat dalam rangkaian salah tafsir yang lazim tentang sifat dan klasifikasi keselamatan refrigeran ada di Buku 50. Keberhasilan subbab ini tampak ketika pembaca mengerjakan ulang pokok sifat tanpa membuka contoh dan mampu menyebutkan syarat yang membuat pengerjaannya sah.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok teknik pengukuran yang terkait dengan sifat dalam salah tafsir yang lazim tentang sifat dan klasifikasi keselamatan refrigeran ada di Buku 50</li>
-    <li>Pokok klasifikasi keselamatan refrigeran ada di Buku 50 pada subbab ini</li>
-    <li>Kerangka: beban pendinginan dinyatakan dalam ton refrigerasi; dimensi hitung terkait: chiller R134a berkinerja COP ±5,87 menurut studi SNI 6390:2020</li>
-    <li>Fokus bahasan: butir yang diteruskan dari pokok ini ke subbab berikutnya</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Subbab ini membuka dengan menegaskan arti sifat dan klasifikasi keselamatan refrigeran ada di Buku 50 sebagaimana dirumuskan pakem kelompok Refrigerasi dan Tata Udara: R32 berpotensi pemanasan global lebih rendah dari R134a. Pembaca dikenalkan pada kosakata pokoknya — sifat; klasifikasi keselamatan refrigeran ada di Buku 50 — beserta notasi penulisannya sebelum masuk ke pengerjaan. Bila satu lambang muncul dalam dua konteks di salah tafsir yang lazim tentang sifat dan klasifikasi keselamatan refrigeran ada di Buku 50, perbedaannya ditandai secara eksplisit agar tidak terbawa keliru ke subbab berikutnya.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Kaidah hitung yang mengatur sifat dan klasifikasi keselamatan refrigeran ada di Buku 50 diringkas oleh pakem kelompok berikut: psikrometri membaca kelembapan relatif dan titik embun udara. Subbab ini menurunkan kaidah itu dari definisi, lalu memakainya dalam prosedur baku berikut.</p>
-  <ul>
-    <li>Berangkat dari definisi sifat dan klasifikasi keselamatan refrigeran ada di Buku 50 pada label sebelumnya, tuliskan hubungan yang menghubungkan besaran diketahui dengan yang ditanyakan.</li>
-    <li>Susun data ke bentuk yang diminta kaidah (samakan satuan, rapikan tanda, kelompokkan suku sejenis bila ada).</li>
-    <li>Jalankan prosedur baris demi baris; di setiap pergantian baris, sebutkan kaidah yang dipakai agar pengerjaan dapat diaudit.</li>
-    <li>Nilai hasil dengan dua cara: taksiran kewajaran dan pengerjaan balik dari jawaban menuju data awal.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Contoh terpandu pada subbab ini menuntaskan satu kasus sifat dari awal sampai akhir: rumusan soal, penerapan pakem kompresi uap: kompresor, kondensor, katup ekspansi, evaporator pada sifat dan klasifikasi keselamatan refrigeran ada di Buku 50, sampai penafsiran hasil — setiap baris hitungan diberi keterangan kaidah yang sedang dipakai.</p>
-  <ul>
-    <li>Kerjakan soal dengan pola contoh tetapi data sifat yang baru; kunci hanya memuat hasil akhir, jadi langkah harus ditulis lengkap.</li>
-    <li>Buat satu soal setara tentang sifat dan klasifikasi keselamatan refrigeran ada di Buku 50 dari konteks bab ini, tukarkan dengan pembaca lain, dan nilai pengerjaannya memakai daftar periksa subbab ini.</li>
-    <li>Tutup subbab dengan satu soal campuran yang memadukan subbab ini dengan subbab sebelumnya dalam bab yang sama.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Ruang lingkup subbab ini ialah pokok judulnya di dalam salah tafsir yang lazim tentang sifat dan klasifikasi keselamatan refrigeran ada di Buku 50. Ruang subbab sebelumnya ("Sejarah singkat pemahaman tentang sifat dan klasifikasi keselamatan refrigeran ada di Buku 50") dan subbab berikutnya ("Perbandingan dengan pendekatan lain dalam sifat dan klasifikasi keselamatan refrigeran ada di Buku 50") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Sejarah singkat pemahaman tentang sifat dan klasifikasi keselamatan refrigeran ada di Buku 50" sebagai bekal masuk; tanpa bekal itu, sifat dan klasifikasi keselamatan refrigeran ada di Buku 50 kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Perbandingan dengan pendekatan lain dalam sifat dan klasifikasi keselamatan refrigeran ada di Buku 50", yang memakai pokok ini sebagai langkah awal pengerjaannya. Kedudukan subbab ini pada cabang Konversi Energi dan Termofluida ditopang oleh pakem chiller R134a berkinerja COP ±5,87 menurut studi SNI 6390:2020; dari simpul itulah jalur belajar diteruskan ke pokok lain yang memakai hasil sifat dan klasifikasi keselamatan refrigeran ada di Buku 50 sebagai bahan mentahnya.</p>
+  <p>Memperluas konsep perancangan mekanis Bab 8 ke domain tekanan tinggi transkritikal.</p>
 
   <h4>Kesalahan umum</h4>
-  <p>Notasi pada sifat dan klasifikasi keselamatan refrigeran ada di Buku 50 rawan disalahbaca ketika lambang yang sama dipakai untuk dua makna berbeda saat konteksnya bergeser di dalam salah tafsir yang lazim tentang sifat dan klasifikasi keselamatan refrigeran ada di Buku 50. Subbab ini menegaskan kembali arti tiap lambang saat pertama muncul, menekankan pakem psikrometri membaca kelembapan relatif dan titik embun udara, dan menutup dengan daftar kekeliruan tulis yang wajib dihindari pembaca.</p>
+  <p>Memasang satu nilai PRV tunggal di sisi hisap untuk melindungi seluruh sistem tanpa memisahkan zona tekanan tinggi, menengah, dan rendah.</p>
 
   </details>
 
   <details>
-  <summary><h3>F. Perbandingan dengan pendekatan lain dalam sifat dan klasifikasi keselamatan refrigeran ada di Buku 50</h3></summary>
+  <summary><h3>C. Pencegahan penyumbatan es kering pada jalur pelepasan dan katup servis</h3></summary>
 
   <p><strong>Brief:</strong></p>
 
   <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan sifat dan klasifikasi keselamatan refrigeran ada di Buku 50 secara tepat dalam rangkaian salah tafsir yang lazim tentang sifat dan klasifikasi keselamatan refrigeran ada di Buku 50. Keberhasilan subbab ini tampak ketika pembaca mengerjakan ulang pokok sifat tanpa membuka contoh dan mampu menyebutkan syarat yang membuat pengerjaannya sah.</p>
+  <p>Menjelaskan mekanisme terbentuknya es kering (dry ice) pada sistem R-744 dan langkah desain untuk mencegah penyumbatan fatal (ISO, 2014, ISO 5149-2).</p>
 
   <h4>Poin bahasan</h4>
   <ul>
-    <li>Pokok perbandingan dengan pendekatan lain dalam sifat dalam salah tafsir yang lazim tentang sifat dan klasifikasi keselamatan refrigeran ada di Buku 50</li>
-    <li>Pokok klasifikasi keselamatan refrigeran ada di Buku 50 pada subbab ini</li>
-    <li>Kerangka: psikrometri membaca kelembapan relatif dan titik embun udara; dimensi hitung terkait: beban pendinginan dinyatakan dalam ton refrigerasi</li>
-    <li>Fokus bahasan: bagian pembentuknya beserta hubungan antarunsur</li>
+    <li>Saat CO2 cair diekspansikan secara adiabatik ke tekanan atmosfer (1 bar), suhunya turun ke -78,5 derajat C dan berubah sebagian menjadi padat.</li>
+    <li>Es kering dapat menyumbat orifice PRV, pipa vent, atau manifold servis sehingga tekanan di belakang sumbatan meningkat tak terkendali.</li>
+    <li>Pelepasan tekanan dari receiver dan sisi cair wajib diarahkan dengan pemisahan uap atau menggunakan PRV yang teruji untuk CO2.</li>
+    <li>Selama pengisian awal (charging) dari kondisi vakum, CO2 wajib dimasukkan dalam bentuk uap terlebih dahulu hingga tekanan melebihi 5,2 bar(a).</li>
+    <li>Pengisian fase cair baru boleh dimulai setelah tekanan sistem stabil di atas titik tripel (misalnya minimal 6 sampai 8 bar).</li>
   </ul>
 
   <h4>Definisi &amp; notasi</h4>
-  <p>Pengertian pokok yang dikunci di subbab ini ialah sifat dan klasifikasi keselamatan refrigeran ada di Buku 50, dibaca persis dalam pakem kelompok Refrigerasi dan Tata Udara: COP = efek refrigerasi dibagi kerja kompresor. Unsur istilah yang menyusunnya (sifat; klasifikasi keselamatan refrigeran ada di Buku 50) diurai lebih dulu, sebab kekeliruan pada salah tafsir yang lazim tentang sifat dan klasifikasi keselamatan refrigeran ada di Buku 50 umumnya berawal dari istilah yang tertukar. Setiap lambang diperkenalkan bersama nama besaran dan satuannya, lalu dipertahankan maknanya sampai bab berakhir.</p>
+  <p>Sublimasi adalah perubahan wujud langsung dari padat (es kering) menjadi gas tanpa melalui fase cair pada tekanan di bawah 5,18 bar absolut.</p>
 
   <h4>Rumus &amp; prosedur</h4>
-  <p>Rumus tumpuan subbab ini adalah pakem kelompok berikut: psikrometri membaca kelembapan relatif dan titik embun udara. Hubungan itu dipakai hanya setelah syarat pada data terpenuhi, bukan dihafal lepas dari konteks sifat dan klasifikasi keselamatan refrigeran ada di Buku 50.</p>
-  <ul>
-    <li>Catat besaran yang diketahui dan yang ditanyakan pada sifat dan klasifikasi keselamatan refrigeran ada di Buku 50, lengkap dengan satuan dan tandanya.</li>
-    <li>Tentukan kaidah dari pakem di atas yang syaratnya cocok dengan data; bila syaratnya tidak terpenuhi, kembali ke definisi pada label sebelumnya.</li>
-    <li>Ganti nilai ke dalam rumus selangkah demi selangkah — satu baris untuk satu operasi — supaya titik kekeliruan mudah dilacak.</li>
-    <li>Periksa hasil dengan taksiran kasar dan dengan memasukkannya kembali ke hubungan awal; hasil baru diterima bila kedua pemeriksaan itu lolos.</li>
-  </ul>
+  <p>Aturan pengisian aman: P_sistem wajib > 5,18 bar(a) (target aman minimal 6,0 bar(g)) sebelum membuka katup fase cair silinder CO2.</p>
 
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh yang dikerjakan sampai tuntas memakai sebuah soal terstruktur tentang salah tafsir yang lazim tentang sifat dan klasifikasi keselamatan refrigeran ada di Buku 50 yang memuat sifat: diketahui dan ditanyakan ditulis lebih dulu, pakem R32 berpotensi pemanasan global lebih rendah dari R134a diterapkan pada sifat dan klasifikasi keselamatan refrigeran ada di Buku 50 baris demi baris disertai alasan tiap langkah, dan hasil akhirnya ditafsirkan kembali ke bunyi soal — tidak berhenti pada angka.</p>
-  <ul>
-    <li>Soal tiruan: kerjakan kembali contoh dengan data pada sifat diganti; selesaikan sebelum membuka pembahasan.</li>
-    <li>Soal ubahan: tukar besaran yang ditanyakan pada sifat dan klasifikasi keselamatan refrigeran ada di Buku 50, lalu tunjukkan langkah mana yang berubah karenanya.</li>
-    <li>Soal penalaran: periksa pengerjaan teman yang disediakan di subbab ini, temukan baris pertamanya yang keliru, dan perbaiki dengan alasan tertulis.</li>
-  </ul>
+  <p>Contoh: Teknisi memulai pengisian CO2 dari kondisi vakum 500 mikron langsung membuka katup cairan silinder. Apa risiko langsung yang terjadi? Kunci jawaban: CO2 cair langsung membeku menjadi es kering di dalam pipa dan katup ekspansi, menyebabkan penyumbatan aliran dan kejut termal pada evaporator. Latihan: Jika tekanan evaporator saat pengisian uap baru mencapai 3,5 bar(a), bolehkah beralih ke fase cair? Kunci jawaban: Belum boleh; tekanan harus dinaikkan melampaui 5,18 bar(a) terlebih dahulu.</p>
 
   <h4>Batas Cakupan</h4>
-  <p>Subbab ini hanya membahas pokok pada judulnya dalam salah tafsir yang lazim tentang sifat dan klasifikasi keselamatan refrigeran ada di Buku 50. Ruang subbab sebelumnya ("Teknik pengukuran yang terkait dengan sifat dan klasifikasi keselamatan refrigeran ada di Buku 50") dan subbab berikutnya ("Sintesis sementara mengenai sifat dan klasifikasi keselamatan refrigeran ada di Buku 50") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
+  <p>Pipa pembuangan PRV CO2 tidak boleh memiliki leher angsa atau tikungan tajam ke bawah yang dapat menampung serpihan es kering.</p>
 
   <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Teknik pengukuran yang terkait dengan sifat dan klasifikasi keselamatan refrigeran ada di Buku 50" sebagai bekal masuk; tanpa bekal itu, sifat dan klasifikasi keselamatan refrigeran ada di Buku 50 kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Sintesis sementara mengenai sifat dan klasifikasi keselamatan refrigeran ada di Buku 50", yang memakai pokok ini sebagai langkah awal pengerjaannya. Pada peta cabang Konversi Energi dan Termofluida, pokok ini bertumpu pada pakem kompresi uap: kompresor, kondensor, katup ekspansi, evaporator dan menjadi prasyarat membaca pakem lain dalam bab yang sama.</p>
+  <p>Menghubungkan sifat titik tripel subbab 11.A dengan praktik pemulihan dan pengisian Bab 14.</p>
+
+  <h4>Kesalahan umum</h4>
+  <p>Menganggap sistem yang sudah divakum bisa diisi CO2 cair seperti R-410A atau R-134a.</p>
 
   </details>
 
   <details>
-  <summary><h3>G. Sintesis sementara mengenai sifat dan klasifikasi keselamatan refrigeran ada di Buku 50</h3></summary>
+  <summary><h3>D. Deteksi gas CO2 dan pemantauan asfiksia di area rendah</h3></summary>
 
   <p><strong>Brief:</strong></p>
 
   <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan sifat dan klasifikasi keselamatan refrigeran ada di Buku 50 secara tepat dalam rangkaian salah tafsir yang lazim tentang sifat dan klasifikasi keselamatan refrigeran ada di Buku 50. Keberhasilan subbab ini tampak ketika pembaca mengerjakan ulang pokok sifat tanpa membuka contoh dan mampu menyebutkan syarat yang membuat pengerjaannya sah.</p>
+  <p>Menentukan penempatan sensor CO2 (NDIR) dan ambang alarm pada ruang dingin serta ruang mesin tertutup (ASHRAE, 2024, Standard 15).</p>
 
   <h4>Poin bahasan</h4>
   <ul>
-    <li>Pokok sintesis sementara mengenai sifat dalam salah tafsir yang lazim tentang sifat dan klasifikasi keselamatan refrigeran ada di Buku 50</li>
-    <li>Pokok klasifikasi keselamatan refrigeran ada di Buku 50 pada subbab ini</li>
-    <li>Kerangka: COP = efek refrigerasi dibagi kerja kompresor; dimensi hitung terkait: chiller R134a berkinerja COP ±5,87 menurut studi SNI 6390:2020</li>
-    <li>Fokus bahasan: kesalahan tafsir yang paling sering muncul pada pokok ini</li>
+    <li>Sensor CO2 tipe Non-Dispersive Infrared (NDIR) dipilih karena akurasi tinggi dan umur pakai lebih panjang dibanding sensor elektrokimia.</li>
+    <li>Karena CO2 1,52 kali lebih berat dari udara, sensor dipasang rendah sekitar 0,3 sampai 0,5 m di atas permukaan lantai.</li>
+    <li>Dua tingkat alarm umum diterapkan: alarm awal di 5.000 ppm (peringatan ventilasi) dan alarm bahaya di 15.000 sampai 30.000 ppm (evakuasi segera).</li>
+    <li>Lampu strobo visual dan klakson dipasang di luar sekaligus di dalam pintu ruang dingin agar pekerja yang berada di dalam segera keluar.</li>
+    <li>Pengujian fungsi sensor dan klakson harus masuk ke jadwal inspeksi bulanan fasilitas.</li>
   </ul>
 
   <h4>Definisi &amp; notasi</h4>
-  <p>Subbab ini membuka dengan menegaskan arti sifat dan klasifikasi keselamatan refrigeran ada di Buku 50 sebagaimana dirumuskan pakem kelompok Refrigerasi dan Tata Udara: COP = efek refrigerasi dibagi kerja kompresor. Istilah penyusunnya — sifat; klasifikasi keselamatan refrigeran ada di Buku 50 — didefinisikan satu per satu sebelum dipakai, dan istilah yang mirip tetapi berlainan makna ditegaskan batasnya terhadap pokok tetangga di dalam salah tafsir yang lazim tentang sifat dan klasifikasi keselamatan refrigeran ada di Buku 50. Notasi serta singkatan ditulis lengkap saat pertama kali muncul (nama besaran, simbol, dan satuannya bila ada), kemudian dipakai secara konsisten sampai akhir bab; lambang yang sama tidak dibiarkan bergeser arti antar subbab.</p>
+  <p>NDIR adalah teknologi sensor gas optik yang mengukur penyerapan cahaya inframerah oleh molekul CO2 pada panjang gelombang spesifik (sekitar 4,26 mikrometer).</p>
 
   <h4>Rumus &amp; prosedur</h4>
-  <p>Kaidah hitung yang mengatur sifat dan klasifikasi keselamatan refrigeran ada di Buku 50 diringkas oleh pakem kelompok berikut: chiller R134a berkinerja COP ±5,87 menurut studi SNI 6390:2020. Subbab ini menurunkan kaidah itu dari definisi, lalu memakainya dalam prosedur baku berikut.</p>
-  <ul>
-    <li>Berangkat dari definisi sifat dan klasifikasi keselamatan refrigeran ada di Buku 50 pada label sebelumnya, tuliskan hubungan yang menghubungkan besaran diketahui dengan yang ditanyakan.</li>
-    <li>Susun data ke bentuk yang diminta kaidah (samakan satuan, rapikan tanda, kelompokkan suku sejenis bila ada).</li>
-    <li>Jalankan prosedur baris demi baris; di setiap pergantian baris, sebutkan kaidah yang dipakai agar pengerjaan dapat diaudit.</li>
-    <li>Nilai hasil dengan dua cara: taksiran kewajaran dan pengerjaan balik dari jawaban menuju data awal.</li>
-  </ul>
+  <p>Konsentrasi bahaya oksigen akibat pergeseran oleh CO2 dapat didekati dengan O2_sisa = 20,9% x (1 - f_CO2), di mana f_CO2 adalah fraksi volume CO2.</p>
 
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh terpandu pada subbab ini menuntaskan satu kasus sifat dari awal sampai akhir: rumusan soal, penerapan pakem kompresi uap: kompresor, kondensor, katup ekspansi, evaporator pada sifat dan klasifikasi keselamatan refrigeran ada di Buku 50, sampai penafsiran hasil — setiap baris hitungan diberi keterangan kaidah yang sedang dipakai.</p>
-  <ul>
-    <li>Kerjakan soal dengan pola contoh tetapi data sifat yang baru; kunci hanya memuat hasil akhir, jadi langkah harus ditulis lengkap.</li>
-    <li>Buat satu soal setara tentang sifat dan klasifikasi keselamatan refrigeran ada di Buku 50 dari konteks bab ini, tukarkan dengan pembaca lain, dan nilai pengerjaannya memakai daftar periksa subbab ini.</li>
-    <li>Tutup subbab dengan satu soal campuran yang memadukan subbab ini dengan subbab sebelumnya dalam bab yang sama.</li>
-  </ul>
+  <p>Contoh: Jika kebocoran CO2 menaikkan fraksi CO2 menjadi 15 persen (0,15) di lantai ruang bawah tanah, hitung perkiraan kadar oksigen tersisa. Kunci jawaban: O2_sisa = 20,9% x (1 - 0,15) = 17,77 persen (sudah masuk kategori atmosfer defisiensi oksigen di bawah 19,5 persen). Latihan: Mengapa tombol darurat pelepas pintu dalam ruang dingin tetap wajib ada meski sensor CO2 sudah terpasang? Kunci jawaban: Sebagai proteksi ganda bila pekerja terjebak saat terjadi alarm asfiksia atau kegagalan daya.</p>
 
   <h4>Batas Cakupan</h4>
-  <p>Ruang lingkup subbab ini ialah pokok judulnya di dalam salah tafsir yang lazim tentang sifat dan klasifikasi keselamatan refrigeran ada di Buku 50. Ruang subbab sebelumnya ("Perbandingan dengan pendekatan lain dalam sifat dan klasifikasi keselamatan refrigeran ada di Buku 50") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
+  <p>Ambang konsentrasi oksigen minimum OSHA untuk ruang kerja normal tanpa alat bantu pernapasan adalah 19,5 persen volume.</p>
 
   <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Perbandingan dengan pendekatan lain dalam sifat dan klasifikasi keselamatan refrigeran ada di Buku 50" sebagai bekal masuk; tanpa bekal itu, sifat dan klasifikasi keselamatan refrigeran ada di Buku 50 kehilangan titik berangkatnya. Sebagai subbab penutup bab, pokok ini merangkum bekal salah tafsir yang lazim tentang sifat dan klasifikasi keselamatan refrigeran ada di Buku 50 untuk dipakai pada bab berikutnya, "Keterkaitan inspeksi berkala dengan bahasan lain di buku ini". Kedudukan subbab ini pada cabang Konversi Energi dan Termofluida ditopang oleh pakem ekspansi throttling berlangsung isentalpi; dari simpul itulah jalur belajar diteruskan ke pokok lain yang memakai hasil sifat dan klasifikasi keselamatan refrigeran ada di Buku 50 sebagai bahan mentahnya.</p>
+  <p>Berbeda kontras dengan penempatan sensor atas amonia di Bab 10.B.</p>
+
+  <h4>Kesalahan umum</h4>
+  <p>Memasang sensor CO2 setinggi 2 meter di dekat plafon ruang mesin sehingga kebocoran bawah lantai terlambat terdeteksi.</p>
+
+  </details>
+
+  <details>
+  <summary><h3>E. Prosedur isolasi dan depresurisasi aman pada sistem R-744</h3></summary>
+
+  <p><strong>Brief:</strong></p>
+
+  <h4>Tujuan</h4>
+  <p>Menyusun urutan isolasi segmen pipa dan depresurisasi bertahap sebelum perawatan komponen sistem CO2 tekanan tinggi (ISO, 2014, ISO 5149-4).</p>
+
+  <h4>Poin bahasan</h4>
+  <ul>
+    <li>Sebelum membuka komponen, segmen harus diisolasi dengan menutup katup servis di hulu dan hilir serta menerapkan Lockout/Tagout.</li>
+    <li>Pembuangan CO2 ke atmosfer luar (venting) dilakukan secara lambat melalui selang bertekanan tinggi ke area terbuka berventilasi baik.</li>
+    <li>Pengukur tekanan (pressure gauge) terkalibrasi wajib memastikan tekanan di segmen benar-benar 0 bar(g) sebelum melonggarkan baut flensa.</li>
+    <li>Pekerja wajib mengenakan sarung tangan kriogenik/kulit tebal dan pelindung wajah untuk mencegah luka bakar dingin (frostbite).</li>
+    <li>Pastikan tidak ada kantong cairan CO2 terjebak di antara dua katup tertutup tanpa katup pelepas termal.</li>
+  </ul>
+
+  <h4>Definisi &amp; notasi</h4>
+  <p>Frostbite adalah cedera jaringan kulit akibat paparan suhu sangat rendah saat CO2 cair menguap tiba-tiba pada permukaan tubuh.</p>
+
+  <h4>Rumus &amp; prosedur</h4>
+  <p>Tekanan hidrostatik cairan terjebak dapat naik lebih dari 10 bar per kenaikan suhu 1 derajat C apabila segmen pipa penuh cairan tanpa ruang ekspansi uap.</p>
+
+  <h4>Contoh &amp; latihan</h4>
+  <p>Contoh: Segmen pipa CO2 sepanjang 3 meter terisi penuh cairan lalu kedua katupnya ditutup saat suhu ruang 5 derajat C. Jika suhu ruang naik menjadi 15 derajat C (+10 derajat C), apa risiko yang terjadi? Kunci jawaban: Pemuaian termal cairan terkurung menaikkan tekanan puluhan hingga ratusan bar secara cepat, berisiko memecahkan pipa atau gasket. Latihan: Sebutkan urutan pemeriksaan terakhir sebelum mengendurkan baut penutup filter drier CO2. Kunci jawaban: Pastikan tekanan pada manifold terbaca stabil 0 bar(g) dan tidak ada penurunan suhu mendadak yang menandakan sisa es kering.</p>
+
+  <h4>Batas Cakupan</h4>
+  <p>Pembuangan CO2 ke atmosfer luar tidak melanggar larangan ODP/GWP tinggi di banyak yurisdiksi karena GWP CO2 = 1, tetapi tetap harus aman terhadap asfiksia lokal.</p>
+
+  <h4>Keterkaitan</h4>
+  <p>Melengkapi prosedur pemeliharaan dan LOTO yang diperdalam di Bab 15.</p>
+
+  <h4>Kesalahan umum</h4>
+  <p>Membuka baut flensa sedikit demi sedikit untuk 'mendengarkan' apakah masih ada tekanan tersisa di sistem 80 bar.</p>
 
   </details>
 
 </details>
 
 <details>
-<summary><h2>Bab 12: Keterkaitan inspeksi berkala dengan bahasan lain di buku ini</h2></summary>
+<summary><h2>Bab 12: Refrigeran Hidrokarbon (A3) dan Pengendalian Penyulutan</h2></summary>
 
-<p><em>Konteks bab:</em> Bab ini merupakan satu rangkaian bahasan dalam buku "Standar dan Keselamatan Tata Udara: ASHRAE 15, ISO 5149" (Bidang Teknik Mesin, cabang Konversi Energi dan Termofluida, kelompok Refrigerasi dan Tata Udara). Isi bab bergerak melalui besaran penentu dan hubungan dasar inspeksi berkala; Penerapan inspeksi berkala pada kasus nyata; Batas keabsahan dan kegagalan model inspeksi berkala; Salah tafsir yang lazim mengenai inspeksi berkala. Uraian lengkapnya mengikuti Batas Cakupan buku yang tertulis pada awal berkas, dengan keterkaitan inspeksi berkala dengan bahasan lain di buku ini sebagai benang merah bahasannya.</p>
+<p><strong>Catatan:</strong> Bab ini membahas batasan ketat muatan refrigeran mudah terbakar tinggi kelas A3 (R-290, R-600a, R-1270), zona berbahaya ATEX/IEC, serta pengendalian sumber penyulutan.</p>
 
   <details>
-  <summary><h3>A. Besaran penentu dan hubungan dasar inspeksi berkala</h3></summary>
+  <summary><h3>A. Sifat mudah terbakar A3, LFL, dan klasifikasi zona berbahaya</h3></summary>
 
   <p><strong>Brief:</strong></p>
 
   <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan inspeksi berkala secara tepat dalam rangkaian keterkaitan inspeksi berkala dengan bahasan lain di buku ini. Pada akhir subbab, pembaca sanggup membedakan inspeksi berkala dari pokok tetangga dalam bab yang sama dan memilih pendekatan yang tepat untuk masing-masing di dalam keterkaitan inspeksi berkala dengan bahasan lain di buku ini.</p>
+  <p>Menjelaskan batas mampu nyala bawah (LFL) serta pemetaan zona atmosfer berbahaya untuk refrigeran hidrokarbon A3 (ASHRAE, 2024, Standard 34).</p>
 
   <h4>Poin bahasan</h4>
   <ul>
-    <li>Pokok besaran penentu dalam keterkaitan inspeksi berkala dengan bahasan lain di buku ini</li>
-    <li>Pokok hubungan dasar inspeksi berkala pada subbab ini</li>
-    <li>Kerangka: ekspansi throttling berlangsung isentalpi; dimensi hitung terkait: psikrometri membaca kelembapan relatif dan titik embun udara</li>
-    <li>Fokus bahasan: bagian pembentuknya beserta hubungan antarunsur</li>
+    <li>Refrigeran hidrokarbon seperti propana (R-290), isobutana (R-600a), dan propena (R-1270) tergolong kelas A3 (toksisitas rendah, mudah terbakar tinggi).</li>
+    <li>Nilai Lower Flammability Limit (LFL) sangat rendah: sekitar 0,038 kg/m3 (2,1 persen volume) untuk R-290 dan 0,043 kg/m3 (1,8 persen volume) untuk R-600a.</li>
+    <li>Energi penyulutan minimum (Minimum Ignition Energy, MIE) hidrokarbon sekitar 0,25 mJ, jauh lebih kecil daripada percikan sakelar listrik biasa.</li>
+    <li>Area sekitar sambungan servis dan komponen berpotensi bocor diklasifikasikan sebagai Zona 2 (atau Zona 1 pada kondisi terbatas tanpa ventilasi).</li>
+    <li>Uap R-290 dan R-600a lebih berat daripada udara sehingga mudah mengalir dan terkumpul di parit kabel atau lantai bawah.</li>
   </ul>
 
   <h4>Definisi &amp; notasi</h4>
-  <p>Subbab ini membuka dengan menegaskan arti inspeksi berkala sebagaimana dirumuskan pakem kelompok Refrigerasi dan Tata Udara: chiller R134a berkinerja COP ±5,87 menurut studi SNI 6390:2020. Istilah penyusunnya — inspeksi berkala — didefinisikan satu per satu sebelum dipakai, dan istilah yang mirip tetapi berlainan makna ditegaskan batasnya terhadap pokok tetangga di dalam keterkaitan inspeksi berkala dengan bahasan lain di buku ini. Notasi serta singkatan ditulis lengkap saat pertama kali muncul (nama besaran, simbol, dan satuannya bila ada), kemudian dipakai secara konsisten sampai akhir bab; lambang yang sama tidak dibiarkan bergeser arti antar subbab.</p>
+  <p>LFL adalah konsentrasi minimum uap refrigeran di udara yang mampu menyebarkan api bila terdapat sumber penyulutan.</p>
 
   <h4>Rumus &amp; prosedur</h4>
-  <p>Kaidah hitung yang mengatur inspeksi berkala diringkas oleh pakem kelompok berikut: kompresi uap: kompresor, kondensor, katup ekspansi, evaporator. Subbab ini menurunkan kaidah itu dari definisi, lalu memakainya dalam prosedur baku berikut.</p>
-  <ul>
-    <li>Berangkat dari definisi inspeksi berkala pada label sebelumnya, tuliskan hubungan yang menghubungkan besaran diketahui dengan yang ditanyakan.</li>
-    <li>Susun data ke bentuk yang diminta kaidah (samakan satuan, rapikan tanda, kelompokkan suku sejenis bila ada).</li>
-    <li>Jalankan prosedur baris demi baris; di setiap pergantian baris, sebutkan kaidah yang dipakai agar pengerjaan dapat diaudit.</li>
-    <li>Nilai hasil dengan dua cara: taksiran kewajaran dan pengerjaan balik dari jawaban menuju data awal.</li>
-  </ul>
+  <p>Batas muatan maksimum praktis dalam ruangan sering mengacu pada fraksi aman LFL, seperti m_max = 0,20 x LFL x V_ruang untuk unit tidak berventilasi.</p>
 
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh terpandu pada subbab ini menuntaskan satu kasus inspeksi berkala dari awal sampai akhir: rumusan soal, penerapan pakem R32 berpotensi pemanasan global lebih rendah dari R134a pada inspeksi berkala, sampai penafsiran hasil — setiap baris hitungan diberi keterangan kaidah yang sedang dipakai.</p>
-  <ul>
-    <li>Kerjakan soal dengan pola contoh tetapi data inspeksi berkala yang baru; kunci hanya memuat hasil akhir, jadi langkah harus ditulis lengkap.</li>
-    <li>Buat satu soal setara tentang inspeksi berkala dari konteks bab ini, tukarkan dengan pembaca lain, dan nilai pengerjaannya memakai daftar periksa subbab ini.</li>
-    <li>Tutup subbab dengan satu soal campuran yang memadukan subbab ini dengan subbab sebelumnya dalam bab yang sama.</li>
-  </ul>
+  <p>Contoh: Hitung muatan aman dasar m_max (20 persen LFL) untuk unit R-290 (LFL = 0,038 kg/m3) di ruang seluas 20 m2 dengan tinggi plafon 2,5 m (V = 50 m3). Kunci jawaban: m_max = 0,20 x 0,038 x 50 = 0,38 kg (380 gram). Latihan: Bandingkan dengan batas 50 persen LFL pada sistem berventilasi aktif sesuai kriteria standar. Kunci jawaban: 0,50 x 0,038 x 50 = 0,95 kg (950 gram).</p>
 
   <h4>Batas Cakupan</h4>
-  <p>Di sini keterkaitan inspeksi berkala dengan bahasan lain di buku ini dibatasi pada pokok judul subbab ini saja. Ruang subbab berikutnya ("Penerapan inspeksi berkala pada kasus nyata") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
+  <p>Angka 0,20 x LFL merupakan ilustrasi konservatif; perhitungan resmi wajib mengikuti faktor koreksi instalasi pada ISO 5149-1 atau IEC 60335-2-89.</p>
 
   <h4>Keterkaitan</h4>
-  <p>Sebagai subbab pembuka, inspeksi berkala meletakkan bekal bagi seluruh rangkaian keterkaitan inspeksi berkala dengan bahasan lain di buku ini. Ke depan, hasilnya diteruskan ke "Penerapan inspeksi berkala pada kasus nyata", yang memakai pokok ini sebagai langkah awal pengerjaannya. Kedudukan subbab ini pada cabang Konversi Energi dan Termofluida ditopang oleh pakem beban pendinginan dinyatakan dalam ton refrigerasi; dari simpul itulah jalur belajar diteruskan ke pokok lain yang memakai hasil inspeksi berkala sebagai bahan mentahnya.</p>
+  <p>Menghubungkan teori kelas mudah terbakar Bab 3 dengan praktik lapangan untuk R-290 dan R-600a.</p>
 
   <h4>Kesalahan umum</h4>
-  <p>Notasi pada inspeksi berkala rawan disalahbaca ketika lambang yang sama dipakai untuk dua makna berbeda saat konteksnya bergeser di dalam keterkaitan inspeksi berkala dengan bahasan lain di buku ini. Subbab ini menegaskan kembali arti tiap lambang saat pertama muncul, menekankan pakem kompresi uap: kompresor, kondensor, katup ekspansi, evaporator, dan menutup dengan daftar kekeliruan tulis yang wajib dihindari pembaca.</p>
+  <p>Menganggap percikan listrik dari sakelar lampu biasa atau relay kompresor lama tidak cukup kuat untuk menyulut uap propana.</p>
 
   </details>
 
   <details>
-  <summary><h3>B. Penerapan inspeksi berkala pada kasus nyata</h3></summary>
+  <summary><h3>B. Penghapusan sumber penyulutan dan peralatan listrik bebas percikan</h3></summary>
 
   <p><strong>Brief:</strong></p>
 
   <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan inspeksi berkala secara tepat dalam rangkaian keterkaitan inspeksi berkala dengan bahasan lain di buku ini. Pada akhir subbab, pembaca sanggup membedakan inspeksi berkala dari pokok tetangga dalam bab yang sama dan memilih pendekatan yang tepat untuk masing-masing di dalam keterkaitan inspeksi berkala dengan bahasan lain di buku ini.</p>
+  <p>Mengidentifikasi sumber penyulutan umum pada peralatan refrigerasi dan menentukan kriteria komponen bebas percikan untuk sistem A3 (ISO, 2014, ISO 5149-2).</p>
 
   <h4>Poin bahasan</h4>
   <ul>
-    <li>Pokok penerapan inspeksi berkala pada kasus nyata dalam keterkaitan inspeksi berkala dengan bahasan lain di buku ini</li>
-    <li>Kerangka: R32 berpotensi pemanasan global lebih rendah dari R134a; kerangka kerja terkait: ekspansi throttling berlangsung isentalpi</li>
-    <li>Fokus bahasan: pengertian dan kedudukan pokok ini dalam babnya</li>
+    <li>Sumber penyulutan mencakup kontak terbuka pada relay, termostat mekanis, sakelar lampu, motor sikat karbon, permukaan panas di atas suhu swasulut, dan listrik statis.</li>
+    <li>Seluruh komponen listrik yang berada di dalam area risiko kebocoran wajib tersegel rapat (hermetik, Ex n, Ex d, atau intrinsically safe Ex i).</li>
+    <li>Suhu permukaan maksimum elemen pemanas defrost atau kompresor harus jauh di bawah suhu swasulut hidrokarbon (sekitar 470 derajat C untuk R-290).</li>
+    <li>Jalur pembuangan kondensat tidak boleh mengarahkan cairan refrigeran yang bocor ke atas papan sirkuit elektronik (PCB).</li>
+    <li>Alat servis khusus hidrokarbon mencakup pompa vakum anti-percikan dan detektor kebocoran elektronik bersertifikat zona berbahaya.</li>
   </ul>
 
   <h4>Definisi &amp; notasi</h4>
-  <p>Pengertian pokok yang dikunci di subbab ini ialah inspeksi berkala, dibaca persis dalam pakem kelompok Refrigerasi dan Tata Udara: R32 berpotensi pemanasan global lebih rendah dari R134a. Pembaca dikenalkan pada kosakata pokoknya — inspeksi berkala — beserta notasi penulisannya sebelum masuk ke pengerjaan. Bila satu lambang muncul dalam dua konteks di keterkaitan inspeksi berkala dengan bahasan lain di buku ini, perbedaannya ditandai secara eksplisit agar tidak terbawa keliru ke subbab berikutnya.</p>
+  <p>Intrinsic safety (Ex i) adalah teknik proteksi yang membatasi energi listrik dan termal pada sirkuit sehingga tidak mampu menimbulkan percikan penyulut dalam kondisi normal maupun gangguan.</p>
 
   <h4>Rumus &amp; prosedur</h4>
-  <p>Rumus tumpuan subbab ini adalah pakem kelompok berikut: kompresi uap: kompresor, kondensor, katup ekspansi, evaporator. Hubungan itu dipakai hanya setelah syarat pada data terpenuhi, bukan dihafal lepas dari konteks inspeksi berkala.</p>
-  <ul>
-    <li>Catat besaran yang diketahui dan yang ditanyakan pada inspeksi berkala, lengkap dengan satuan dan tandanya.</li>
-    <li>Tentukan kaidah dari pakem di atas yang syaratnya cocok dengan data; bila syaratnya tidak terpenuhi, kembali ke definisi pada label sebelumnya.</li>
-    <li>Ganti nilai ke dalam rumus selangkah demi selangkah — satu baris untuk satu operasi — supaya titik kekeliruan mudah dilacak.</li>
-    <li>Periksa hasil dengan taksiran kasar dan dengan memasukkannya kembali ke hubungan awal; hasil baru diterima bila kedua pemeriksaan itu lolos.</li>
-  </ul>
+  <p>Prinsip mitigasi energi: E_listrik = 0,5 x C x V^2 wajib dijaga jauh di bawah MIE hidrokarbon (0,25 mJ).</p>
 
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh yang dikerjakan sampai tuntas memakai sebuah soal terstruktur tentang keterkaitan inspeksi berkala dengan bahasan lain di buku ini yang memuat inspeksi berkala: diketahui dan ditanyakan ditulis lebih dulu, pakem chiller R134a berkinerja COP ±5,87 menurut studi SNI 6390:2020 diterapkan pada inspeksi berkala baris demi baris disertai alasan tiap langkah, dan hasil akhirnya ditafsirkan kembali ke bunyi soal — tidak berhenti pada angka.</p>
-  <ul>
-    <li>Soal tiruan: kerjakan kembali contoh dengan data pada inspeksi berkala diganti; selesaikan sebelum membuka pembahasan.</li>
-    <li>Soal ubahan: tukar besaran yang ditanyakan pada inspeksi berkala, lalu tunjukkan langkah mana yang berubah karenanya.</li>
-    <li>Soal penalaran: periksa pengerjaan teman yang disediakan di subbab ini, temukan baris pertamanya yang keliru, dan perbaiki dengan alasan tertulis.</li>
-  </ul>
+  <p>Contoh: Sebuah termostat lama dengan kontak bimetal terbuka dipasang di dalam kabinet pendingin yang akan diubah (retrofit) ke R-290. Apakah aman? Kunci jawaban: Tidak aman; kontak terbuka dapat menghasilkan percikan yang menyulut R-290 jika terjadi kebocoran evaporator. Wajib diganti dengan sensor NTC dan relay solid-state atau modul tersegel di luar zona risiko. Latihan: Mengapa motor kipas evaporator tipe shaded-pole tanpa sikat lebih disukai daripada motor sikat karbon? Kunci jawaban: Karena tidak memiliki komutator yang menghasilkan bunga api saat berputar.</p>
 
   <h4>Batas Cakupan</h4>
-  <p>Di sini keterkaitan inspeksi berkala dengan bahasan lain di buku ini dibatasi pada pokok judul subbab ini saja. Ruang subbab sebelumnya ("Besaran penentu dan hubungan dasar inspeksi berkala") dan subbab berikutnya ("Batas keabsahan dan kegagalan model inspeksi berkala") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
+  <p>Retrofit sistem R-134a atau R-404A ke R-290 dilarang tanpa re-evaluasi penuh klasifikasi komponen listrik dan pelabelan baru sesuai standar.</p>
 
   <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Besaran penentu dan hubungan dasar inspeksi berkala" sebagai bekal masuk; tanpa bekal itu, inspeksi berkala kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Batas keabsahan dan kegagalan model inspeksi berkala", yang memakai pokok ini sebagai langkah awal pengerjaannya. Pada peta cabang Konversi Energi dan Termofluida, pokok ini bertumpu pada pakem psikrometri membaca kelembapan relatif dan titik embun udara dan menjadi prasyarat membaca pakem lain dalam bab yang sama.</p>
+  <p>Melengkapi penentuan zona bahaya subbab 12.A.</p>
 
   <h4>Kesalahan umum</h4>
-  <p>Kekeliruan yang paling sering muncul pada inspeksi berkala ialah melompat ke hitungan sebelum memeriksa syarat kaidah yang dipakai (kompresi uap: kompresor, kondensor, katup ekspansi, evaporator); hasilnya tampak rapi padahal tidak berlaku. Subbab ini menandai titik periksa syarat itu secara eksplisit dan menampilkan satu pengerjaan keliru yang lalu diperbaiki baris demi baris.</p>
+  <p>Memakai pompa vakum standar tanpa sakelar anti-percikan saat mengevakuasi sistem R-290 atau R-600a.</p>
 
   </details>
 
   <details>
-  <summary><h3>C. Batas keabsahan dan kegagalan model inspeksi berkala</h3></summary>
+  <summary><h3>C. Desain sambungan pipa tanpa api dan pemakaian lockring</h3></summary>
 
   <p><strong>Brief:</strong></p>
 
   <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan inspeksi berkala secara tepat dalam rangkaian keterkaitan inspeksi berkala dengan bahasan lain di buku ini. Pembaca dinyatakan tuntas bila sanggup memeriksa kewajaran hasil inspeksi berkala dan menunjukkan letak kekeliruan pada pengerjaan yang sengaja dibuat menyimpang.</p>
+  <p>Menerapkan metode penyambungan pipa tanpa nyala api terbuka serta pengujian kedap ketat untuk mengurangi potensi kebocoran sistem A3 (ISO, 2014, ISO 5149-2).</p>
 
   <h4>Poin bahasan</h4>
   <ul>
-    <li>Pokok batas keabsahan dalam keterkaitan inspeksi berkala dengan bahasan lain di buku ini</li>
-    <li>Pokok kegagalan model inspeksi berkala pada subbab ini</li>
-    <li>Kerangka: ekspansi throttling berlangsung isentalpi; dimensi hitung terkait: kompresi uap: kompresor, kondensor, katup ekspansi, evaporator</li>
-    <li>Fokus bahasan: besaran penentu hasil pada pokok ini</li>
+    <li>Penggunaan sambungan mekanis permanen (seperti press-fitting atau Lokring) menghilangkan kebutuhan nyala api brazing selama servis di area rawan.</li>
+    <li>Bila brazing tidak dapat dihindari pada pabrikasi awal, seluruh sistem wajib bebas dari refrigeran dan dibilas dengan nitrogen kering.</li>
+    <li>Jumlah sambungan mekanis dapat lepas (flared atau threaded) di ruang tertutup diminimalkan untuk mencegah kebocoran mikro.</li>
+    <li>Seluruh sambungan baru harus lulus uji tekanan nitrogen dan uji vakum dalam sebelum diisi refrigeran A3.</li>
+    <li>Label peringatan segitiga api kuning dengan tulisan 'Flammable Refrigerant' wajib terlihat jelas di dekat port servis.</li>
   </ul>
 
   <h4>Definisi &amp; notasi</h4>
-  <p>Subbab ini membuka dengan menegaskan arti inspeksi berkala sebagaimana dirumuskan pakem kelompok Refrigerasi dan Tata Udara: psikrometri membaca kelembapan relatif dan titik embun udara. Pembaca dikenalkan pada kosakata pokoknya — inspeksi berkala — beserta notasi penulisannya sebelum masuk ke pengerjaan. Bila satu lambang muncul dalam dua konteks di keterkaitan inspeksi berkala dengan bahasan lain di buku ini, perbedaannya ditandai secara eksplisit agar tidak terbawa keliru ke subbab berikutnya.</p>
+  <p>Sambungan permanen tanpa api (cold-press / Lokring) mengunci pipa menggunakan deformasi mekanis radial yang kedap gas tanpa pemanasan lokal.</p>
 
   <h4>Rumus &amp; prosedur</h4>
-  <p>Kaidah hitung yang mengatur inspeksi berkala diringkas oleh pakem kelompok berikut: chiller R134a berkinerja COP ±5,87 menurut studi SNI 6390:2020. Subbab ini menurunkan kaidah itu dari definisi, lalu memakainya dalam prosedur baku berikut.</p>
-  <ul>
-    <li>Berangkat dari definisi inspeksi berkala pada label sebelumnya, tuliskan hubungan yang menghubungkan besaran diketahui dengan yang ditanyakan.</li>
-    <li>Susun data ke bentuk yang diminta kaidah (samakan satuan, rapikan tanda, kelompokkan suku sejenis bila ada).</li>
-    <li>Jalankan prosedur baris demi baris; di setiap pergantian baris, sebutkan kaidah yang dipakai agar pengerjaan dapat diaudit.</li>
-    <li>Nilai hasil dengan dua cara: taksiran kewajaran dan pengerjaan balik dari jawaban menuju data awal.</li>
-  </ul>
+  <p>Verifikasi kedap sambungan pasca-pemasangan dilakukan dengan penurunan tekanan nitrogen mendekati 0 bar selama minimal 30 menit uji tekan (sesuai prosedur pabrikan).</p>
 
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh terpandu pada subbab ini menuntaskan satu kasus inspeksi berkala dari awal sampai akhir: rumusan soal, penerapan pakem ekspansi throttling berlangsung isentalpi pada inspeksi berkala, sampai penafsiran hasil — setiap baris hitungan diberi keterangan kaidah yang sedang dipakai.</p>
-  <ul>
-    <li>Kerjakan soal dengan pola contoh tetapi data inspeksi berkala yang baru; kunci hanya memuat hasil akhir, jadi langkah harus ditulis lengkap.</li>
-    <li>Buat satu soal setara tentang inspeksi berkala dari konteks bab ini, tukarkan dengan pembaca lain, dan nilai pengerjaannya memakai daftar periksa subbab ini.</li>
-    <li>Tutup subbab dengan satu soal campuran yang memadukan subbab ini dengan subbab sebelumnya dalam bab yang sama.</li>
-  </ul>
+  <p>Contoh: Teknisi perlu mengganti filter drier pada chiller komersial kecil bermuatan 140 gram R-290 di dalam dapur restoran aktif. Metode penyambungan apa yang paling aman? Kunci jawaban: Setelah refrigeran dievakuasi aman dan dibilas nitrogen, gunakan sambungan tekan permanen (Lokring) sehingga tidak ada api terbuka di dapur. Latihan: Apa langkah wajib jika sambungan Lokring tetap harus dipasang di area berminyak? Kunci jawaban: Bersihkan permukaan pipa dengan pelarut dan amplas halus agar bebas oksida, cat, dan minyak sesuai instruksi pabrikan.</p>
 
   <h4>Batas Cakupan</h4>
-  <p>Subbab ini hanya membahas pokok pada judulnya dalam keterkaitan inspeksi berkala dengan bahasan lain di buku ini. Ruang subbab sebelumnya ("Penerapan inspeksi berkala pada kasus nyata") dan subbab berikutnya ("Salah tafsir yang lazim mengenai inspeksi berkala") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
+  <p>Setiap ukuran pipa memerlukan tool dan ring spesifik; pemakaian ulang ring tekan bekas dilarang.</p>
 
   <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Penerapan inspeksi berkala pada kasus nyata" sebagai bekal masuk; tanpa bekal itu, inspeksi berkala kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Salah tafsir yang lazim mengenai inspeksi berkala", yang memakai pokok ini sebagai langkah awal pengerjaannya. Kedudukan subbab ini pada cabang Konversi Energi dan Termofluida ditopang oleh pakem kompresi uap: kompresor, kondensor, katup ekspansi, evaporator; dari simpul itulah jalur belajar diteruskan ke pokok lain yang memakai hasil inspeksi berkala sebagai bahan mentahnya.</p>
-
-  </details>
-
-  <details>
-  <summary><h3>D. Salah tafsir yang lazim mengenai inspeksi berkala</h3></summary>
-
-  <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan inspeksi berkala secara tepat dalam rangkaian keterkaitan inspeksi berkala dengan bahasan lain di buku ini. Pembaca dinyatakan tuntas bila sanggup memeriksa kewajaran hasil inspeksi berkala dan menunjukkan letak kekeliruan pada pengerjaan yang sengaja dibuat menyimpang.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok salah tafsir yang lazim mengenai inspeksi berkala dalam keterkaitan inspeksi berkala dengan bahasan lain di buku ini</li>
-    <li>Kerangka: COP = efek refrigerasi dibagi kerja kompresor; dimensi hitung terkait: beban pendinginan dinyatakan dalam ton refrigerasi</li>
-    <li>Fokus bahasan: batas penggunaannya di luar konteks bab ini</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Subbab ini membuka dengan menegaskan arti inspeksi berkala sebagaimana dirumuskan pakem kelompok Refrigerasi dan Tata Udara: COP = efek refrigerasi dibagi kerja kompresor. Pembaca dikenalkan pada kosakata pokoknya — inspeksi berkala — beserta notasi penulisannya sebelum masuk ke pengerjaan. Bila satu lambang muncul dalam dua konteks di keterkaitan inspeksi berkala dengan bahasan lain di buku ini, perbedaannya ditandai secara eksplisit agar tidak terbawa keliru ke subbab berikutnya.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Kaidah hitung yang mengatur inspeksi berkala diringkas oleh pakem kelompok berikut: beban pendinginan dinyatakan dalam ton refrigerasi. Subbab ini menurunkan kaidah itu dari definisi, lalu memakainya dalam prosedur baku berikut.</p>
-  <ul>
-    <li>Berangkat dari definisi inspeksi berkala pada label sebelumnya, tuliskan hubungan yang menghubungkan besaran diketahui dengan yang ditanyakan.</li>
-    <li>Susun data ke bentuk yang diminta kaidah (samakan satuan, rapikan tanda, kelompokkan suku sejenis bila ada).</li>
-    <li>Jalankan prosedur baris demi baris; di setiap pergantian baris, sebutkan kaidah yang dipakai agar pengerjaan dapat diaudit.</li>
-    <li>Nilai hasil dengan dua cara: taksiran kewajaran dan pengerjaan balik dari jawaban menuju data awal.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Contoh terpandu pada subbab ini menuntaskan satu kasus inspeksi berkala dari awal sampai akhir: rumusan soal, penerapan pakem ekspansi throttling berlangsung isentalpi pada inspeksi berkala, sampai penafsiran hasil — setiap baris hitungan diberi keterangan kaidah yang sedang dipakai.</p>
-  <ul>
-    <li>Kerjakan soal dengan pola contoh tetapi data inspeksi berkala yang baru; kunci hanya memuat hasil akhir, jadi langkah harus ditulis lengkap.</li>
-    <li>Buat satu soal setara tentang inspeksi berkala dari konteks bab ini, tukarkan dengan pembaca lain, dan nilai pengerjaannya memakai daftar periksa subbab ini.</li>
-    <li>Tutup subbab dengan satu soal campuran yang memadukan subbab ini dengan subbab sebelumnya dalam bab yang sama.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Subbab ini hanya membahas pokok pada judulnya dalam keterkaitan inspeksi berkala dengan bahasan lain di buku ini. Ruang subbab sebelumnya ("Batas keabsahan dan kegagalan model inspeksi berkala") dan subbab berikutnya ("Pertanyaan terbuka terkait inspeksi berkala") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Batas keabsahan dan kegagalan model inspeksi berkala" sebagai bekal masuk; tanpa bekal itu, inspeksi berkala kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Pertanyaan terbuka terkait inspeksi berkala", yang memakai pokok ini sebagai langkah awal pengerjaannya. Kedudukan subbab ini pada cabang Konversi Energi dan Termofluida ditopang oleh pakem psikrometri membaca kelembapan relatif dan titik embun udara; dari simpul itulah jalur belajar diteruskan ke pokok lain yang memakai hasil inspeksi berkala sebagai bahan mentahnya.</p>
+  <p>Berhubungan langsung dengan praktik kerja panas dan nitrogen purging pada Bab 15.</p>
 
   <h4>Kesalahan umum</h4>
-  <p>Notasi pada inspeksi berkala rawan disalahbaca ketika lambang yang sama dipakai untuk dua makna berbeda saat konteksnya bergeser di dalam keterkaitan inspeksi berkala dengan bahasan lain di buku ini. Subbab ini menegaskan kembali arti tiap lambang saat pertama muncul, menekankan pakem beban pendinginan dinyatakan dalam ton refrigerasi, dan menutup dengan daftar kekeliruan tulis yang wajib dihindari pembaca.</p>
+  <p>Melakukan brazing langsung pada pipa sistem A3 hanya dengan menutup katup kompresor tanpa mengosongkan dan membilas dengan nitrogen.</p>
 
   </details>
 
   <details>
-  <summary><h3>E. Pertanyaan terbuka terkait inspeksi berkala</h3></summary>
+  <summary><h3>D. Batas muatan, penandaan unit, dan keselamatan transportasi</h3></summary>
 
   <p><strong>Brief:</strong></p>
 
   <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan inspeksi berkala secara tepat dalam rangkaian keterkaitan inspeksi berkala dengan bahasan lain di buku ini. Pembaca dinyatakan tuntas bila sanggup memeriksa kewajaran hasil inspeksi berkala dan menunjukkan letak kekeliruan pada pengerjaan yang sengaja dibuat menyimpang.</p>
+  <p>Menjelaskan batas muatan komersial pada peralatan mandiri (self-contained) serta aturan penyimpanan dan pengangkutan silinder A3 (ISO, 2014, ISO 5149-1).</p>
 
   <h4>Poin bahasan</h4>
   <ul>
-    <li>Pokok pertanyaan terbuka terkait inspeksi berkala dalam keterkaitan inspeksi berkala dengan bahasan lain di buku ini</li>
-    <li>Kerangka: beban pendinginan dinyatakan dalam ton refrigerasi; dimensi hitung terkait: kompresi uap: kompresor, kondensor, katup ekspansi, evaporator</li>
-    <li>Fokus bahasan: penerapannya pada contoh dalam bab yang sama</li>
+    <li>Banyak standar peralatan komersial membatasi muatan R-290 per sirkuit (sebelumnya 150 g, diperbarui hingga 500 g dengan syarat uji keselamatan khusus pada edisi terbaru IEC 60335-2-89).</li>
+    <li>Penggunaan dua sirkuit independen yang terpisah secara fisik sering menjadi solusi untuk menaikkan total kapasitas pendinginan tanpa melanggar batas per sirkuit.</li>
+    <li>Silinder refrigeran A3 harus disimpan tegak di ruang berventilasi baik, terlindung dari sinar matahari langsung, dan terpisah dari bahan pengoksidasi.</li>
+    <li>Saat diangkut dengan kendaraan servis tertutup, silinder tidak boleh berada di kabin penumpang tanpa ventilasi eksternal dan pengikat mekanis kuat.</li>
+    <li>Batas jumlah silinder dan massa total pengangkutan mengikuti regulasi barang berbahaya (UN 1978 untuk propana / Kelas 2.1).</li>
   </ul>
 
   <h4>Definisi &amp; notasi</h4>
-  <p>Definisi kerja yang dipakai sejak subbab ini: inspeksi berkala dipahami mengikuti pakem kelompok Refrigerasi dan Tata Udara — ekspansi throttling berlangsung isentalpi. Istilah penyusunnya — inspeksi berkala — didefinisikan satu per satu sebelum dipakai, dan istilah yang mirip tetapi berlainan makna ditegaskan batasnya terhadap pokok tetangga di dalam keterkaitan inspeksi berkala dengan bahasan lain di buku ini. Notasi serta singkatan ditulis lengkap saat pertama kali muncul (nama besaran, simbol, dan satuannya bila ada), kemudian dipakai secara konsisten sampai akhir bab; lambang yang sama tidak dibiarkan bergeser arti antar subbab.</p>
+  <p>Self-contained appliance adalah unit refrigerasi rakitan pabrik yang seluruh sirkuit refrigerannya terintegrasi dalam satu kabinet utuh.</p>
 
   <h4>Rumus &amp; prosedur</h4>
-  <p>Prosedur pada inspeksi berkala bertumpu pada pakem kelompok ini: beban pendinginan dinyatakan dalam ton refrigerasi. Setiap pemakaiannya ditulis sebagai urutan langkah yang dapat diperiksa ulang oleh pembaca lain.</p>
-  <ul>
-    <li>Tulis ulang soal inspeksi berkala dengan kalimat sendiri: apa datanya, apa yang dicari.</li>
-    <li>Periksa syarat berlakunya pakem pada data tersebut dan tuliskan alasan pemilihan kaidahnya di tepi pengerjaan.</li>
-    <li>Kerjakan substitusi tahap demi tahap tanpa melompat baris, jaga konsistensi satuan dan tanda pada setiap baris.</li>
-    <li>Tutup dengan uji balik: cocokkan hasil terhadap taksiran awal dan terhadap bunyi pertanyaan semula.</li>
-  </ul>
+  <p>Untuk sistem dual-circuit terpisah, evaluasi batas muatan per sirkuit: m_sirkuit1 <= m_batas dan m_sirkuit2 <= m_batas (dengan syarat keduanya tidak berbagi volume kebocoran serentak jika disyaratkan).</p>
 
   <h4>Contoh &amp; latihan</h4>
-  <p>Satu contoh penuh membuka subbab ini: dari situasi keterkaitan inspeksi berkala dengan bahasan lain di buku ini diambil kasus yang memuat inspeksi berkala, lalu inspeksi berkala dikerjakan mengikuti pakem psikrometri membaca kelembapan relatif dan titik embun udara sampai diperoleh hasil yang ditafsirkan maknanya dalam situasi tersebut.</p>
-  <ul>
-    <li>Latihan meniru: selesaikan kasus sejajar dengan mengganti data inspeksi berkala dari contoh, tanpa mengubah urutan langkahnya.</li>
-    <li>Latihan mengubah: susun ulang kasusnya sehingga inspeksi berkala harus dimulai dari besaran yang berbeda, dan jelaskan penyesuaian langkahnya.</li>
-    <li>Latihan menilai: bandingkan dua pengerjaan yang sama-sama sampai ke jawaban; tentukan mana yang alasannya sah dan tulis dasar penilaiannya.</li>
-  </ul>
+  <p>Contoh: Sebuah lemari pendingin display komersial memerlukan kapasitas setara 280 gram R-290. Bila fasilitas hanya mengizinkan 150 g per sirkuit, bagaimana solusinya? Kunci jawaban: Membagi sistem menjadi dua sirkuit refrigeran independen masing-masing bermuatan 140 gram R-290. Latihan: Berapa jarak aman minimum penyimpanan silinder gas mudah terbakar dari sumber api terbuka menurut praktik umum? Kunci jawaban: Minimal 3 sampai 6 meter (atau dipisahkan dinding tahan api sesuai peraturan setempat).</p>
 
   <h4>Batas Cakupan</h4>
-  <p>Subbab ini hanya membahas pokok pada judulnya dalam keterkaitan inspeksi berkala dengan bahasan lain di buku ini. Ruang subbab sebelumnya ("Salah tafsir yang lazim mengenai inspeksi berkala") dan subbab berikutnya ("Sejarah singkat pemahaman tentang inspeksi berkala") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
+  <p>Selalu periksa edisi terbaru regulasi nasional dan kode bangunan sebelum menginstal unit di atas batas 150 g per sirkuit.</p>
 
   <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Salah tafsir yang lazim mengenai inspeksi berkala" sebagai bekal masuk; tanpa bekal itu, inspeksi berkala kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Sejarah singkat pemahaman tentang inspeksi berkala", yang memakai pokok ini sebagai langkah awal pengerjaannya. Dalam susunan cabang Konversi Energi dan Termofluida, subbab ini menempati simpul yang menghubungkan keterkaitan inspeksi berkala dengan bahasan lain di buku ini dengan pakem R32 berpotensi pemanasan global lebih rendah dari R134a; menguasainya membuat pakem-pakem tetangga dalam bab ini terbaca sebagai satu kesatuan.</p>
+  <p>Menghubungkan aturan muatan Bab 4 dengan logistik tabung di Bab 14.</p>
+
+  <h4>Kesalahan umum</h4>
+  <p>Menyimpan tabung R-290 bekas atau setengah penuh di dalam bagasi mobil teknisi tertutup yang terparkir di bawah terik matahari.</p>
 
   </details>
 
   <details>
-  <summary><h3>F. Sejarah singkat pemahaman tentang inspeksi berkala</h3></summary>
+  <summary><h3>E. Alat pelindung, ventilasi portabel, dan pemadaman kebakaran kecil</h3></summary>
 
   <p><strong>Brief:</strong></p>
 
   <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan inspeksi berkala secara tepat dalam rangkaian keterkaitan inspeksi berkala dengan bahasan lain di buku ini. Pada akhir subbab, pembaca sanggup membedakan inspeksi berkala dari pokok tetangga dalam bab yang sama dan memilih pendekatan yang tepat untuk masing-masing di dalam keterkaitan inspeksi berkala dengan bahasan lain di buku ini.</p>
+  <p>Menyusun perlengkapan kerja wajib untuk servis lapangan sistem hidrokarbon A3 termasuk ventilasi portabel dan pemilihan APAR (ISO, 2014, ISO 5149-4).</p>
 
   <h4>Poin bahasan</h4>
   <ul>
-    <li>Pokok sejarah singkat pemahaman tentang inspeksi berkala dalam keterkaitan inspeksi berkala dengan bahasan lain di buku ini</li>
-    <li>Kerangka: beban pendinginan dinyatakan dalam ton refrigerasi; kerangka kerja terkait: chiller R134a berkinerja COP ±5,87 menurut studi SNI 6390:2020</li>
-    <li>Fokus bahasan: cara memeriksa kebenaran hasil pada pokok ini</li>
+    <li>Area servis dalam radius 2 meter dari unit A3 harus diamankan sebagai zona kerja bebas api, bebas merokok, dan bebas sumber percikan.</li>
+    <li>Kipas ventilasi portabel (diatur sebagai blower atau exhaust bebas percikan) digunakan untuk mencegah akumulasi uap di sekitar titik kerja.</li>
+    <li>Alat pemadam api ringan (APAR) tipe bubuk kimia kering (ABC Dry Powder) atau CO2 wajib tersedia dalam jangkauan tangan teknisi.</li>
+    <li>Grounding atau bonding sementara dipasang pada pipa tembaga dan unit selama proses evakuasi untuk mencegah loncatan listrik statis.</li>
+    <li>Pemasangan rambu 'Pekerjaan Servis Refrigeran Mudah Terbakar' memberi tahu staf lokasi agar tidak menyalakan alat pemanas sementara.</li>
   </ul>
 
   <h4>Definisi &amp; notasi</h4>
-  <p>Pengertian pokok yang dikunci di subbab ini ialah inspeksi berkala, dibaca persis dalam pakem kelompok Refrigerasi dan Tata Udara: ekspansi throttling berlangsung isentalpi. Pembaca dikenalkan pada kosakata pokoknya — inspeksi berkala — beserta notasi penulisannya sebelum masuk ke pengerjaan. Bila satu lambang muncul dalam dua konteks di keterkaitan inspeksi berkala dengan bahasan lain di buku ini, perbedaannya ditandai secara eksplisit agar tidak terbawa keliru ke subbab berikutnya.</p>
+  <p>Zone kerja sementara adalah batas fisik pengamanan selama perawatan di mana akses publik dibatasi dan seluruh potensi penyulutan dimatikan.</p>
 
   <h4>Rumus &amp; prosedur</h4>
-  <p>Rumus tumpuan subbab ini adalah pakem kelompok berikut: beban pendinginan dinyatakan dalam ton refrigerasi. Hubungan itu dipakai hanya setelah syarat pada data terpenuhi, bukan dihafal lepas dari konteks inspeksi berkala.</p>
-  <ul>
-    <li>Catat besaran yang diketahui dan yang ditanyakan pada inspeksi berkala, lengkap dengan satuan dan tandanya.</li>
-    <li>Tentukan kaidah dari pakem di atas yang syaratnya cocok dengan data; bila syaratnya tidak terpenuhi, kembali ke definisi pada label sebelumnya.</li>
-    <li>Ganti nilai ke dalam rumus selangkah demi selangkah — satu baris untuk satu operasi — supaya titik kekeliruan mudah dilacak.</li>
-    <li>Periksa hasil dengan taksiran kasar dan dengan memasukkannya kembali ke hubungan awal; hasil baru diterima bila kedua pemeriksaan itu lolos.</li>
-  </ul>
+  <p>Radius aman praktis area kerja A3 umumnya ditetapkan minimal 2 m ke segala arah dari port servis, termasuk area lantai di bawah unit.</p>
 
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh yang dikerjakan sampai tuntas memakai sebuah soal terstruktur tentang keterkaitan inspeksi berkala dengan bahasan lain di buku ini yang memuat inspeksi berkala: diketahui dan ditanyakan ditulis lebih dulu, pakem kompresi uap: kompresor, kondensor, katup ekspansi, evaporator diterapkan pada inspeksi berkala baris demi baris disertai alasan tiap langkah, dan hasil akhirnya ditafsirkan kembali ke bunyi soal — tidak berhenti pada angka.</p>
-  <ul>
-    <li>Soal tiruan: kerjakan kembali contoh dengan data pada inspeksi berkala diganti; selesaikan sebelum membuka pembahasan.</li>
-    <li>Soal ubahan: tukar besaran yang ditanyakan pada inspeksi berkala, lalu tunjukkan langkah mana yang berubah karenanya.</li>
-    <li>Soal penalaran: periksa pengerjaan teman yang disediakan di subbab ini, temukan baris pertamanya yang keliru, dan perbaiki dengan alasan tertulis.</li>
-  </ul>
+  <p>Contoh: Teknisi akan menservis unit R-600a di dapur sempit berventilasi buruk. Mengapa kipas ventilasi portabel harus dipasang di posisi rendah? Kunci jawaban: Karena uap R-600a lebih berat daripada udara sehingga cenderung mengendap di permukaan lantai. Latihan: Mengapa APAR berbahan air bertekanan tidak cocok untuk memadamkan kebakaran listrik pada unit A3? Kunci jawaban: Air menghantarkan listrik sehingga berisiko menyetrum operator dan tidak efektif memadamkan nyala hidrokarbon cair.</p>
 
   <h4>Batas Cakupan</h4>
-  <p>Di sini keterkaitan inspeksi berkala dengan bahasan lain di buku ini dibatasi pada pokok judul subbab ini saja. Ruang subbab sebelumnya ("Pertanyaan terbuka terkait inspeksi berkala") dan subbab berikutnya ("Perbandingan dengan pendekatan lain dalam inspeksi berkala") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
+  <p>Jika kebocoran memicu api besar, prioritas utama adalah evakuasi manusia dan pemanggilan dinas pemadam kebakaran, bukan memaksakan pemadaman sendiri.</p>
 
   <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Pertanyaan terbuka terkait inspeksi berkala" sebagai bekal masuk; tanpa bekal itu, inspeksi berkala kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Perbandingan dengan pendekatan lain dalam inspeksi berkala", yang memakai pokok ini sebagai langkah awal pengerjaannya. Pada peta cabang Konversi Energi dan Termofluida, pokok ini bertumpu pada pakem COP = efek refrigerasi dibagi kerja kompresor dan menjadi prasyarat membaca pakem lain dalam bab yang sama.</p>
+  <p>Menjadi pengantar langsung prosedur kerja aman dan LOTO di Bab 15.</p>
 
-  </details>
-
-  <details>
-  <summary><h3>G. Perbandingan dengan pendekatan lain dalam inspeksi berkala</h3></summary>
-
-  <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan inspeksi berkala secara tepat dalam rangkaian keterkaitan inspeksi berkala dengan bahasan lain di buku ini. Keberhasilan subbab ini tampak ketika pembaca mengerjakan ulang pokok inspeksi berkala tanpa membuka contoh dan mampu menyebutkan syarat yang membuat pengerjaannya sah.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok perbandingan dengan pendekatan lain dalam inspeksi berkala dalam keterkaitan inspeksi berkala dengan bahasan lain di buku ini</li>
-    <li>Kerangka: psikrometri membaca kelembapan relatif dan titik embun udara; dimensi hitung terkait: beban pendinginan dinyatakan dalam ton refrigerasi</li>
-    <li>Fokus bahasan: penerapannya pada contoh dalam bab yang sama</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Subbab ini membuka dengan menegaskan arti inspeksi berkala sebagaimana dirumuskan pakem kelompok Refrigerasi dan Tata Udara: beban pendinginan dinyatakan dalam ton refrigerasi. Pembaca dikenalkan pada kosakata pokoknya — inspeksi berkala — beserta notasi penulisannya sebelum masuk ke pengerjaan. Bila satu lambang muncul dalam dua konteks di keterkaitan inspeksi berkala dengan bahasan lain di buku ini, perbedaannya ditandai secara eksplisit agar tidak terbawa keliru ke subbab berikutnya.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Kaidah hitung yang mengatur inspeksi berkala diringkas oleh pakem kelompok berikut: R32 berpotensi pemanasan global lebih rendah dari R134a. Subbab ini menurunkan kaidah itu dari definisi, lalu memakainya dalam prosedur baku berikut.</p>
-  <ul>
-    <li>Berangkat dari definisi inspeksi berkala pada label sebelumnya, tuliskan hubungan yang menghubungkan besaran diketahui dengan yang ditanyakan.</li>
-    <li>Susun data ke bentuk yang diminta kaidah (samakan satuan, rapikan tanda, kelompokkan suku sejenis bila ada).</li>
-    <li>Jalankan prosedur baris demi baris; di setiap pergantian baris, sebutkan kaidah yang dipakai agar pengerjaan dapat diaudit.</li>
-    <li>Nilai hasil dengan dua cara: taksiran kewajaran dan pengerjaan balik dari jawaban menuju data awal.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Contoh terpandu pada subbab ini menuntaskan satu kasus inspeksi berkala dari awal sampai akhir: rumusan soal, penerapan pakem chiller R134a berkinerja COP ±5,87 menurut studi SNI 6390:2020 pada inspeksi berkala, sampai penafsiran hasil — setiap baris hitungan diberi keterangan kaidah yang sedang dipakai.</p>
-  <ul>
-    <li>Kerjakan soal dengan pola contoh tetapi data inspeksi berkala yang baru; kunci hanya memuat hasil akhir, jadi langkah harus ditulis lengkap.</li>
-    <li>Buat satu soal setara tentang inspeksi berkala dari konteks bab ini, tukarkan dengan pembaca lain, dan nilai pengerjaannya memakai daftar periksa subbab ini.</li>
-    <li>Tutup subbab dengan satu soal campuran yang memadukan subbab ini dengan subbab sebelumnya dalam bab yang sama.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Subbab ini hanya membahas pokok pada judulnya dalam keterkaitan inspeksi berkala dengan bahasan lain di buku ini. Ruang subbab sebelumnya ("Sejarah singkat pemahaman tentang inspeksi berkala") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Sejarah singkat pemahaman tentang inspeksi berkala" sebagai bekal masuk; tanpa bekal itu, inspeksi berkala kehilangan titik berangkatnya. Sebagai subbab penutup bab, pokok ini merangkum bekal keterkaitan inspeksi berkala dengan bahasan lain di buku ini untuk dipakai pada bab berikutnya, "Pertanyaan terbuka seputar SNI terkait [PERLU VERIFIKASI]". Kedudukan subbab ini pada cabang Konversi Energi dan Termofluida ditopang oleh pakem psikrometri membaca kelembapan relatif dan titik embun udara; dari simpul itulah jalur belajar diteruskan ke pokok lain yang memakai hasil inspeksi berkala sebagai bahan mentahnya.</p>
+  <h4>Kesalahan umum</h4>
+  <p>Menyandarkan tabung APAR di dalam mobil servis di luar gedung alih-alih meletakkannya di samping titik kerja teknisi.</p>
 
   </details>
 
 </details>
 
 <details>
-<summary><h2>Bab 13: Pertanyaan terbuka seputar SNI terkait [PERLU VERIFIKASI]</h2></summary>
+<summary><h2>Bab 13: Sistem VRF dan Risiko Ruang Terbatas</h2></summary>
 
-<p><em>Konteks bab:</em> Bab ini berada dalam buku "Standar dan Keselamatan Tata Udara: ASHRAE 15, ISO 5149" (Bidang Teknik Mesin, cabang Konversi Energi dan Termofluida, kelompok Refrigerasi dan Tata Udara). Isi bab bergerak melalui pengertian SNI terkait [PERLU VERIFIKASI] dan kedudukannya dalam bab ini; Bukti, data, dan contoh pendukung SNI terkait [PERLU VERIFIKASI]; Salah tafsir yang lazim mengenai SNI terkait [PERLU VERIFIKASI]; Pertanyaan terbuka terkait SNI terkait [PERLU VERIFIKASI]. Uraian lengkapnya mengikuti Batas Cakupan buku yang tertulis pada awal berkas, dengan pertanyaan terbuka seputar SNI terkait [PERLU VERIFIKASI] sebagai benang merah bahasannya.</p>
+<p><strong>Catatan:</strong> Bab ini mengulas tantangan keselamatan sistem Variable Refrigerant Flow (VRF) multi-evaporator yang memasok ruang hunian kecil seperti kamar hotel atau kantor tertutup.</p>
 
   <details>
-  <summary><h3>A. Pengertian SNI terkait [PERLU VERIFIKASI] dan kedudukannya dalam bab ini</h3></summary>
+  <summary><h3>A. Karakteristik sistem VRF dan skenario kebocoran total di kamar kecil</h3></summary>
 
   <p><strong>Brief:</strong></p>
 
   <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan SNI terkait [PERLU VERIFIKASI] secara tepat dalam rangkaian pertanyaan terbuka seputar SNI terkait [PERLU VERIFIKASI]. Tujuan ini terukur dari langkah tertulis yang lengkap pada soal setara mengenai SNI terkait [PERLU VERIFIKASI] — bukan dari jawaban akhir yang ditebak tanpa alasan.</p>
+  <p>Menjelaskan konsep perhitungan skenario terburuk kebocoran seluruh muatan sistem VRF ke dalam satu ruang hunian terkecil (ASHRAE, 2024, Standard 15).</p>
 
   <h4>Poin bahasan</h4>
   <ul>
-    <li>Pokok pengertian SNI terkait [PERLU VERIFIKASI] dalam pertanyaan terbuka seputar SNI terkait [PERLU VERIFIKASI]</li>
-    <li>Pokok kedudukannya dalam bab ini pada subbab ini</li>
-    <li>Kerangka: ekspansi throttling berlangsung isentalpi; dimensi hitung terkait: R32 berpotensi pemanasan global lebih rendah dari R134a</li>
-    <li>Fokus bahasan: cara memeriksa kebenaran hasil pada pokok ini</li>
+    <li>Sistem VRF menghubungkan satu unit kondensor luar ruang berkapasitas besar ke puluhan unit dalam ruang (indoor unit) melalui jaringan pipa tunggal.</li>
+    <li>Dalam kondisi terburuk, seluruh muatan refrigeran sistem dapat bocor keluar melalui satu koil evaporator di ruang tertutup terkecil.</li>
+    <li>Untuk refrigeran A1 (seperti R-410A), risiko utama di ruang kecil adalah kekurangan oksigen (asfiksia) dan toksisitas gas terurai.</li>
+    <li>Untuk refrigeran A2L (seperti R-32), selain risiko batas RCL juga muncul batas mampu nyala yang jauh lebih ketat.</li>
+    <li>Total muatan dihitung dari muatan dasar pabrikan ditambah muatan tambahan berdasarkan panjang total pipa cair lapangan.</li>
   </ul>
 
   <h4>Definisi &amp; notasi</h4>
-  <p>Subbab ini membuka dengan menegaskan arti SNI terkait [PERLU VERIFIKASI] sebagaimana dirumuskan pakem kelompok Refrigerasi dan Tata Udara: COP = efek refrigerasi dibagi kerja kompresor. Istilah penyusunnya — SNI terkait [PERLU VERIFIKASI] — didefinisikan satu per satu sebelum dipakai, dan istilah yang mirip tetapi berlainan makna ditegaskan batasnya terhadap pokok tetangga di dalam pertanyaan terbuka seputar SNI terkait [PERLU VERIFIKASI]. Notasi serta singkatan ditulis lengkap saat pertama kali muncul (nama besaran, simbol, dan satuannya bila ada), kemudian dipakai secara konsisten sampai akhir bab; lambang yang sama tidak dibiarkan bergeser arti antar subbab.</p>
+  <p>RCL (Refrigerant Concentration Limit) adalah batas konsentrasi maksimum yang diizinkan di ruang hunian untuk melindungi dari asfiksia, toksisitas akut, maupun penyulutan.</p>
 
   <h4>Rumus &amp; prosedur</h4>
-  <p>Kaidah hitung yang mengatur SNI terkait [PERLU VERIFIKASI] diringkas oleh pakem kelompok berikut: kompresi uap: kompresor, kondensor, katup ekspansi, evaporator. Subbab ini menurunkan kaidah itu dari definisi, lalu memakainya dalam prosedur baku berikut.</p>
-  <ul>
-    <li>Berangkat dari definisi SNI terkait [PERLU VERIFIKASI] pada label sebelumnya, tuliskan hubungan yang menghubungkan besaran diketahui dengan yang ditanyakan.</li>
-    <li>Susun data ke bentuk yang diminta kaidah (samakan satuan, rapikan tanda, kelompokkan suku sejenis bila ada).</li>
-    <li>Jalankan prosedur baris demi baris; di setiap pergantian baris, sebutkan kaidah yang dipakai agar pengerjaan dapat diaudit.</li>
-    <li>Nilai hasil dengan dua cara: taksiran kewajaran dan pengerjaan balik dari jawaban menuju data awal.</li>
-  </ul>
+  <p>Rumus pemeriksaan dasar VRF tanpa mitigasi: C_aktual = M_total / V_kamar_terkecil <= RCL (satuan kg/m3).</p>
 
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh terpandu pada subbab ini menuntaskan satu kasus SNI terkait [PERLU VERIFIKASI] dari awal sampai akhir: rumusan soal, penerapan pakem R32 berpotensi pemanasan global lebih rendah dari R134a pada SNI terkait [PERLU VERIFIKASI], sampai penafsiran hasil — setiap baris hitungan diberi keterangan kaidah yang sedang dipakai.</p>
-  <ul>
-    <li>Kerjakan soal dengan pola contoh tetapi data SNI terkait [PERLU VERIFIKASI] yang baru; kunci hanya memuat hasil akhir, jadi langkah harus ditulis lengkap.</li>
-    <li>Buat satu soal setara tentang SNI terkait [PERLU VERIFIKASI] dari konteks bab ini, tukarkan dengan pembaca lain, dan nilai pengerjaannya memakai daftar periksa subbab ini.</li>
-    <li>Tutup subbab dengan satu soal campuran yang memadukan subbab ini dengan subbab sebelumnya dalam bab yang sama.</li>
-  </ul>
+  <p>Contoh: Sebuah sistem VRF bermuatan total 24 kg R-410A melayani kamar hotel dengan ukuran terkecil 4 m x 3 m x 2,6 m (V = 31,2 m3). Diketahui RCL R-410A sekitar 0,44 kg/m3. Apakah memenuhi syarat? Kunci jawaban: C_aktual = 24 / 31,2 = 0,769 kg/m3, melebihi batas RCL 0,44 kg/m3 sehingga TIDAK memenuhi syarat tanpa mitigasi teknis. Latihan: Hitung batas muatan maksimum aman untuk kamar tersebut jika tanpa mitigasi. Kunci jawaban: M_max = 0,44 x 31,2 = 13,73 kg.</p>
 
   <h4>Batas Cakupan</h4>
-  <p>Ruang lingkup subbab ini ialah pokok judulnya di dalam pertanyaan terbuka seputar SNI terkait [PERLU VERIFIKASI]. Ruang subbab berikutnya ("Bukti, data, dan contoh pendukung SNI terkait [PERLU VERIFIKASI]") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
+  <p>Pada desain nyata, volume ruang dapat memasukkan ruang plenum atau koridor hanya jika terdapat bukaan transfer udara permanen sesuai syarat standar.</p>
 
   <h4>Keterkaitan</h4>
-  <p>Sebagai subbab pembuka, SNI terkait [PERLU VERIFIKASI] meletakkan bekal bagi seluruh rangkaian pertanyaan terbuka seputar SNI terkait [PERLU VERIFIKASI]. Ke depan, hasilnya diteruskan ke "Bukti, data, dan contoh pendukung SNI terkait [PERLU VERIFIKASI]", yang memakai pokok ini sebagai langkah awal pengerjaannya. Kedudukan subbab ini pada cabang Konversi Energi dan Termofluida ditopang oleh pakem ekspansi throttling berlangsung isentalpi; dari simpul itulah jalur belajar diteruskan ke pokok lain yang memakai hasil SNI terkait [PERLU VERIFIKASI] sebagai bahan mentahnya.</p>
-
-  </details>
-
-  <details>
-  <summary><h3>B. Bukti, data, dan contoh pendukung SNI terkait [PERLU VERIFIKASI]</h3></summary>
-
-  <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan SNI terkait [PERLU VERIFIKASI] secara tepat dalam rangkaian pertanyaan terbuka seputar SNI terkait [PERLU VERIFIKASI]. Tujuan ini terukur dari langkah tertulis yang lengkap pada soal setara mengenai SNI terkait [PERLU VERIFIKASI] — bukan dari jawaban akhir yang ditebak tanpa alasan.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok bukti dalam pertanyaan terbuka seputar SNI terkait [PERLU VERIFIKASI]</li>
-    <li>Pokok data pada subbab ini</li>
-    <li>Pokok dan contoh pendukung SNI terkait [PERLU VERIFIKASI] pada subbab ini</li>
-    <li>Kerangka: kompresi uap: kompresor, kondensor, katup ekspansi, evaporator; kerangka kerja terkait: R32 berpotensi pemanasan global lebih rendah dari R134a</li>
-    <li>Fokus bahasan: penerapannya pada contoh dalam bab yang sama</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Subbab ini membuka dengan menegaskan arti SNI terkait [PERLU VERIFIKASI] sebagaimana dirumuskan pakem kelompok Refrigerasi dan Tata Udara: beban pendinginan dinyatakan dalam ton refrigerasi. Unsur istilah yang menyusunnya (SNI terkait [PERLU VERIFIKASI]) diurai lebih dulu, sebab kekeliruan pada pertanyaan terbuka seputar SNI terkait [PERLU VERIFIKASI] umumnya berawal dari istilah yang tertukar. Setiap lambang diperkenalkan bersama nama besaran dan satuannya, lalu dipertahankan maknanya sampai bab berakhir.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Kaidah hitung yang mengatur SNI terkait [PERLU VERIFIKASI] diringkas oleh pakem kelompok berikut: chiller R134a berkinerja COP ±5,87 menurut studi SNI 6390:2020. Subbab ini menurunkan kaidah itu dari definisi, lalu memakainya dalam prosedur baku berikut.</p>
-  <ul>
-    <li>Berangkat dari definisi SNI terkait [PERLU VERIFIKASI] pada label sebelumnya, tuliskan hubungan yang menghubungkan besaran diketahui dengan yang ditanyakan.</li>
-    <li>Susun data ke bentuk yang diminta kaidah (samakan satuan, rapikan tanda, kelompokkan suku sejenis bila ada).</li>
-    <li>Jalankan prosedur baris demi baris; di setiap pergantian baris, sebutkan kaidah yang dipakai agar pengerjaan dapat diaudit.</li>
-    <li>Nilai hasil dengan dua cara: taksiran kewajaran dan pengerjaan balik dari jawaban menuju data awal.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Contoh terpandu pada subbab ini menuntaskan satu kasus SNI terkait [PERLU VERIFIKASI] dari awal sampai akhir: rumusan soal, penerapan pakem R32 berpotensi pemanasan global lebih rendah dari R134a pada SNI terkait [PERLU VERIFIKASI], sampai penafsiran hasil — setiap baris hitungan diberi keterangan kaidah yang sedang dipakai.</p>
-  <ul>
-    <li>Kerjakan soal dengan pola contoh tetapi data SNI terkait [PERLU VERIFIKASI] yang baru; kunci hanya memuat hasil akhir, jadi langkah harus ditulis lengkap.</li>
-    <li>Buat satu soal setara tentang SNI terkait [PERLU VERIFIKASI] dari konteks bab ini, tukarkan dengan pembaca lain, dan nilai pengerjaannya memakai daftar periksa subbab ini.</li>
-    <li>Tutup subbab dengan satu soal campuran yang memadukan subbab ini dengan subbab sebelumnya dalam bab yang sama.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Subbab ini hanya membahas pokok pada judulnya dalam pertanyaan terbuka seputar SNI terkait [PERLU VERIFIKASI]. Ruang subbab sebelumnya ("Pengertian SNI terkait [PERLU VERIFIKASI] dan kedudukannya dalam bab ini") dan subbab berikutnya ("Salah tafsir yang lazim mengenai SNI terkait [PERLU VERIFIKASI]") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Pengertian SNI terkait [PERLU VERIFIKASI] dan kedudukannya dalam bab ini" sebagai bekal masuk; tanpa bekal itu, SNI terkait [PERLU VERIFIKASI] kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Salah tafsir yang lazim mengenai SNI terkait [PERLU VERIFIKASI]", yang memakai pokok ini sebagai langkah awal pengerjaannya. Kedudukan subbab ini pada cabang Konversi Energi dan Termofluida ditopang oleh pakem kompresi uap: kompresor, kondensor, katup ekspansi, evaporator; dari simpul itulah jalur belajar diteruskan ke pokok lain yang memakai hasil SNI terkait [PERLU VERIFIKASI] sebagai bahan mentahnya.</p>
-
-  </details>
-
-  <details>
-  <summary><h3>C. Salah tafsir yang lazim mengenai SNI terkait [PERLU VERIFIKASI]</h3></summary>
-
-  <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan SNI terkait [PERLU VERIFIKASI] secara tepat dalam rangkaian pertanyaan terbuka seputar SNI terkait [PERLU VERIFIKASI]. Keberhasilan subbab ini tampak ketika pembaca mengerjakan ulang pokok SNI terkait [PERLU VERIFIKASI] tanpa membuka contoh dan mampu menyebutkan syarat yang membuat pengerjaannya sah.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok salah tafsir yang lazim mengenai SNI terkait [PERLU VERIFIKASI] dalam pertanyaan terbuka seputar SNI terkait [PERLU VERIFIKASI]</li>
-    <li>Kerangka: beban pendinginan dinyatakan dalam ton refrigerasi; kerangka kerja terkait: chiller R134a berkinerja COP ±5,87 menurut studi SNI 6390:2020</li>
-    <li>Fokus bahasan: penerapannya pada contoh dalam bab yang sama</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Definisi kerja yang dipakai sejak subbab ini: SNI terkait [PERLU VERIFIKASI] dipahami mengikuti pakem kelompok Refrigerasi dan Tata Udara — chiller R134a berkinerja COP ±5,87 menurut studi SNI 6390:2020. Unsur istilah yang menyusunnya (SNI terkait [PERLU VERIFIKASI]) diurai lebih dulu, sebab kekeliruan pada pertanyaan terbuka seputar SNI terkait [PERLU VERIFIKASI] umumnya berawal dari istilah yang tertukar. Setiap lambang diperkenalkan bersama nama besaran dan satuannya, lalu dipertahankan maknanya sampai bab berakhir.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Prosedur pada SNI terkait [PERLU VERIFIKASI] bertumpu pada pakem kelompok ini: ekspansi throttling berlangsung isentalpi. Setiap pemakaiannya ditulis sebagai urutan langkah yang dapat diperiksa ulang oleh pembaca lain.</p>
-  <ul>
-    <li>Tulis ulang soal SNI terkait [PERLU VERIFIKASI] dengan kalimat sendiri: apa datanya, apa yang dicari.</li>
-    <li>Periksa syarat berlakunya pakem pada data tersebut dan tuliskan alasan pemilihan kaidahnya di tepi pengerjaan.</li>
-    <li>Kerjakan substitusi tahap demi tahap tanpa melompat baris, jaga konsistensi satuan dan tanda pada setiap baris.</li>
-    <li>Tutup dengan uji balik: cocokkan hasil terhadap taksiran awal dan terhadap bunyi pertanyaan semula.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Satu contoh penuh membuka subbab ini: dari situasi pertanyaan terbuka seputar SNI terkait [PERLU VERIFIKASI] diambil kasus yang memuat SNI terkait [PERLU VERIFIKASI], lalu SNI terkait [PERLU VERIFIKASI] dikerjakan mengikuti pakem beban pendinginan dinyatakan dalam ton refrigerasi sampai diperoleh hasil yang ditafsirkan maknanya dalam situasi tersebut.</p>
-  <ul>
-    <li>Latihan meniru: selesaikan kasus sejajar dengan mengganti data SNI terkait [PERLU VERIFIKASI] dari contoh, tanpa mengubah urutan langkahnya.</li>
-    <li>Latihan mengubah: susun ulang kasusnya sehingga SNI terkait [PERLU VERIFIKASI] harus dimulai dari besaran yang berbeda, dan jelaskan penyesuaian langkahnya.</li>
-    <li>Latihan menilai: bandingkan dua pengerjaan yang sama-sama sampai ke jawaban; tentukan mana yang alasannya sah dan tulis dasar penilaiannya.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Subbab ini hanya membahas pokok pada judulnya dalam pertanyaan terbuka seputar SNI terkait [PERLU VERIFIKASI]. Ruang subbab sebelumnya ("Bukti, data, dan contoh pendukung SNI terkait [PERLU VERIFIKASI]") dan subbab berikutnya ("Pertanyaan terbuka terkait SNI terkait [PERLU VERIFIKASI]") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Bukti, data, dan contoh pendukung SNI terkait [PERLU VERIFIKASI]" sebagai bekal masuk; tanpa bekal itu, SNI terkait [PERLU VERIFIKASI] kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Pertanyaan terbuka terkait SNI terkait [PERLU VERIFIKASI]", yang memakai pokok ini sebagai langkah awal pengerjaannya. Dalam susunan cabang Konversi Energi dan Termofluida, subbab ini menempati simpul yang menghubungkan pertanyaan terbuka seputar SNI terkait [PERLU VERIFIKASI] dengan pakem psikrometri membaca kelembapan relatif dan titik embun udara; menguasainya membuat pakem-pakem tetangga dalam bab ini terbaca sebagai satu kesatuan.</p>
+  <p>Mengaplikasikan perhitungan batas konsentrasi Bab 4 ke arsitektur distribusi pipa VRF.</p>
 
   <h4>Kesalahan umum</h4>
-  <p>Pada SNI terkait [PERLU VERIFIKASI], kekeliruan khas pembaca adalah tertukar antara SNI terkait [PERLU VERIFIKASI] dan pokok tetangga dalam bab yang sama, serta lalai menuliskan satuan atau tanda pada hasil antara. Karena itu subbab ini meletakkan dua pengerjaan berdampingan — yang keliru dan yang benar — dan meminta pembaca menemukan baris pertama yang menyimpang sebelum membaca perbaikannya.</p>
+  <p>Menghitung batas konsentrasi menggunakan volume total seluruh lantai gedung alih-alih volume satu kamar terkecil yang dapat ditutup pintunya.</p>
 
   </details>
 
   <details>
-  <summary><h3>D. Pertanyaan terbuka terkait SNI terkait [PERLU VERIFIKASI]</h3></summary>
+  <summary><h3>B. Mitigasi katup penutup otomatis (automatic shut-off valves) dan branch selector</h3></summary>
 
   <p><strong>Brief:</strong></p>
 
   <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan SNI terkait [PERLU VERIFIKASI] secara tepat dalam rangkaian pertanyaan terbuka seputar SNI terkait [PERLU VERIFIKASI]. Keberhasilan subbab ini tampak ketika pembaca mengerjakan ulang pokok SNI terkait [PERLU VERIFIKASI] tanpa membuka contoh dan mampu menyebutkan syarat yang membuat pengerjaannya sah.</p>
+  <p>Menjelaskan prinsip kerja katup isolasi kebocoran otomatis untuk membatasi jumlah refrigeran yang dapat keluar ke kamar hotel (ISO, 2014, ISO 5149-3).</p>
 
   <h4>Poin bahasan</h4>
   <ul>
-    <li>Pokok pertanyaan terbuka terkait SNI terkait [PERLU VERIFIKASI] dalam pertanyaan terbuka seputar SNI terkait [PERLU VERIFIKASI]</li>
-    <li>Kerangka: kompresi uap: kompresor, kondensor, katup ekspansi, evaporator; dimensi hitung terkait: psikrometri membaca kelembapan relatif dan titik embun udara</li>
-    <li>Fokus bahasan: penerapannya pada contoh dalam bab yang sama</li>
+    <li>Sistem deteksi kebocoran terintegrasi dapat mengirimkan sinyal ke kotak katup (branch selector atau shut-off box) untuk menutup jalur ke kamar yang bocor.</li>
+    <li>Dengan adanya katup isolasi, massa refrigeran yang terhitung bocor hanya sisa massa di antara katup dan koil indoor ditambah massa yang keluar selama waktu respons penutupan.</li>
+    <li>Katup wajib berjenis fail-safe (menutup otomatis bila daya listrik utama terputus) dan dirawat berkala.</li>
+    <li>Lokasi kotak katup diletakkan di koridor luar ruang agar teknisi mudah melakukan pemeriksaan tanpa mengganggu penghuni.</li>
+    <li>Desain sistem harus menjamin waktu deteksi plus waktu penutupan katup tetap menjaga konsentrasi puncak di bawah batas aman.</li>
   </ul>
 
   <h4>Definisi &amp; notasi</h4>
-  <p>Definisi kerja yang dipakai sejak subbab ini: SNI terkait [PERLU VERIFIKASI] dipahami mengikuti pakem kelompok Refrigerasi dan Tata Udara — chiller R134a berkinerja COP ±5,87 menurut studi SNI 6390:2020. Pembaca dikenalkan pada kosakata pokoknya — SNI terkait [PERLU VERIFIKASI] — beserta notasi penulisannya sebelum masuk ke pengerjaan. Bila satu lambang muncul dalam dua konteks di pertanyaan terbuka seputar SNI terkait [PERLU VERIFIKASI], perbedaannya ditandai secara eksplisit agar tidak terbawa keliru ke subbab berikutnya.</p>
+  <p>Leak-tight shut-off valve adalah katup bermotor atau solenoid yang teruji menutup rapat untuk membatasi jumlah pelepasan refrigeran ke satu zona hunian.</p>
 
   <h4>Rumus &amp; prosedur</h4>
-  <p>Prosedur pada SNI terkait [PERLU VERIFIKASI] bertumpu pada pakem kelompok ini: psikrometri membaca kelembapan relatif dan titik embun udara. Setiap pemakaiannya ditulis sebagai urutan langkah yang dapat diperiksa ulang oleh pembaca lain.</p>
-  <ul>
-    <li>Tulis ulang soal SNI terkait [PERLU VERIFIKASI] dengan kalimat sendiri: apa datanya, apa yang dicari.</li>
-    <li>Periksa syarat berlakunya pakem pada data tersebut dan tuliskan alasan pemilihan kaidahnya di tepi pengerjaan.</li>
-    <li>Kerjakan substitusi tahap demi tahap tanpa melompat baris, jaga konsistensi satuan dan tanda pada setiap baris.</li>
-    <li>Tutup dengan uji balik: cocokkan hasil terhadap taksiran awal dan terhadap bunyi pertanyaan semula.</li>
-  </ul>
+  <p>Perkiraan massa bocor termitigasi: M_bocor = (L_pipa_cabang x q_pipa) + M_evaporator + (Q_bocor x t_respons).</p>
 
   <h4>Contoh &amp; latihan</h4>
-  <p>Satu contoh penuh membuka subbab ini: dari situasi pertanyaan terbuka seputar SNI terkait [PERLU VERIFIKASI] diambil kasus yang memuat SNI terkait [PERLU VERIFIKASI], lalu SNI terkait [PERLU VERIFIKASI] dikerjakan mengikuti pakem beban pendinginan dinyatakan dalam ton refrigerasi sampai diperoleh hasil yang ditafsirkan maknanya dalam situasi tersebut.</p>
-  <ul>
-    <li>Latihan meniru: selesaikan kasus sejajar dengan mengganti data SNI terkait [PERLU VERIFIKASI] dari contoh, tanpa mengubah urutan langkahnya.</li>
-    <li>Latihan mengubah: susun ulang kasusnya sehingga SNI terkait [PERLU VERIFIKASI] harus dimulai dari besaran yang berbeda, dan jelaskan penyesuaian langkahnya.</li>
-    <li>Latihan menilai: bandingkan dua pengerjaan yang sama-sama sampai ke jawaban; tentukan mana yang alasannya sah dan tulis dasar penilaiannya.</li>
-  </ul>
+  <p>Contoh: Sebuah kamar hotel memakai katup penutup otomatis yang membatasi massa bocor dari 24 kg menjadi maksimal 8 kg. Dengan volume kamar 31,2 m3, hitung konsentrasi aktual. Kunci jawaban: C_aktual = 8 / 31,2 = 0,256 kg/m3, masih di bawah RCL R-410A (0,44 kg/m3). Latihan: Mengapa katup penutup otomatis harus diuji fungsi setiap tahun? Kunci jawaban: Untuk memastikan seal katup tidak macet atau bocor halus setelah tidak pernah digerakkan dalam waktu lama.</p>
 
   <h4>Batas Cakupan</h4>
-  <p>Ruang lingkup subbab ini ialah pokok judulnya di dalam pertanyaan terbuka seputar SNI terkait [PERLU VERIFIKASI]. Ruang subbab sebelumnya ("Salah tafsir yang lazim mengenai SNI terkait [PERLU VERIFIKASI]") dan subbab berikutnya ("Sejarah singkat pemahaman tentang SNI terkait [PERLU VERIFIKASI]") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
+  <p>Standardisasi dan sertifikasi katup serta waktu respons sensor mengacu pada persyaratan EN 378-3 atau ASHRAE 15 edisi terbaru.</p>
 
   <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Salah tafsir yang lazim mengenai SNI terkait [PERLU VERIFIKASI]" sebagai bekal masuk; tanpa bekal itu, SNI terkait [PERLU VERIFIKASI] kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Sejarah singkat pemahaman tentang SNI terkait [PERLU VERIFIKASI]", yang memakai pokok ini sebagai langkah awal pengerjaannya. Dalam susunan cabang Konversi Energi dan Termofluida, subbab ini menempati simpul yang menghubungkan pertanyaan terbuka seputar SNI terkait [PERLU VERIFIKASI] dengan pakem ekspansi throttling berlangsung isentalpi; menguasainya membuat pakem-pakem tetangga dalam bab ini terbaca sebagai satu kesatuan.</p>
-
-  </details>
-
-  <details>
-  <summary><h3>E. Sejarah singkat pemahaman tentang SNI terkait [PERLU VERIFIKASI]</h3></summary>
-
-  <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan SNI terkait [PERLU VERIFIKASI] secara tepat dalam rangkaian pertanyaan terbuka seputar SNI terkait [PERLU VERIFIKASI]. Tujuan ini terukur dari langkah tertulis yang lengkap pada soal setara mengenai SNI terkait [PERLU VERIFIKASI] — bukan dari jawaban akhir yang ditebak tanpa alasan.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok sejarah singkat pemahaman tentang SNI terkait [PERLU VERIFIKASI] dalam pertanyaan terbuka seputar SNI terkait [PERLU VERIFIKASI]</li>
-    <li>Kerangka: R32 berpotensi pemanasan global lebih rendah dari R134a; dimensi hitung terkait: COP = efek refrigerasi dibagi kerja kompresor</li>
-    <li>Fokus bahasan: cara memeriksa kebenaran hasil pada pokok ini</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Definisi kerja yang dipakai sejak subbab ini: SNI terkait [PERLU VERIFIKASI] dipahami mengikuti pakem kelompok Refrigerasi dan Tata Udara — kompresi uap: kompresor, kondensor, katup ekspansi, evaporator. Istilah penyusunnya — SNI terkait [PERLU VERIFIKASI] — didefinisikan satu per satu sebelum dipakai, dan istilah yang mirip tetapi berlainan makna ditegaskan batasnya terhadap pokok tetangga di dalam pertanyaan terbuka seputar SNI terkait [PERLU VERIFIKASI]. Notasi serta singkatan ditulis lengkap saat pertama kali muncul (nama besaran, simbol, dan satuannya bila ada), kemudian dipakai secara konsisten sampai akhir bab; lambang yang sama tidak dibiarkan bergeser arti antar subbab.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Prosedur pada SNI terkait [PERLU VERIFIKASI] bertumpu pada pakem kelompok ini: chiller R134a berkinerja COP ±5,87 menurut studi SNI 6390:2020. Setiap pemakaiannya ditulis sebagai urutan langkah yang dapat diperiksa ulang oleh pembaca lain.</p>
-  <ul>
-    <li>Tulis ulang soal SNI terkait [PERLU VERIFIKASI] dengan kalimat sendiri: apa datanya, apa yang dicari.</li>
-    <li>Periksa syarat berlakunya pakem pada data tersebut dan tuliskan alasan pemilihan kaidahnya di tepi pengerjaan.</li>
-    <li>Kerjakan substitusi tahap demi tahap tanpa melompat baris, jaga konsistensi satuan dan tanda pada setiap baris.</li>
-    <li>Tutup dengan uji balik: cocokkan hasil terhadap taksiran awal dan terhadap bunyi pertanyaan semula.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Satu contoh penuh membuka subbab ini: dari situasi pertanyaan terbuka seputar SNI terkait [PERLU VERIFIKASI] diambil kasus yang memuat SNI terkait [PERLU VERIFIKASI], lalu SNI terkait [PERLU VERIFIKASI] dikerjakan mengikuti pakem beban pendinginan dinyatakan dalam ton refrigerasi sampai diperoleh hasil yang ditafsirkan maknanya dalam situasi tersebut.</p>
-  <ul>
-    <li>Latihan meniru: selesaikan kasus sejajar dengan mengganti data SNI terkait [PERLU VERIFIKASI] dari contoh, tanpa mengubah urutan langkahnya.</li>
-    <li>Latihan mengubah: susun ulang kasusnya sehingga SNI terkait [PERLU VERIFIKASI] harus dimulai dari besaran yang berbeda, dan jelaskan penyesuaian langkahnya.</li>
-    <li>Latihan menilai: bandingkan dua pengerjaan yang sama-sama sampai ke jawaban; tentukan mana yang alasannya sah dan tulis dasar penilaiannya.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Di sini pertanyaan terbuka seputar SNI terkait [PERLU VERIFIKASI] dibatasi pada pokok judul subbab ini saja. Ruang subbab sebelumnya ("Pertanyaan terbuka terkait SNI terkait [PERLU VERIFIKASI]") dan subbab berikutnya ("Teknik pengukuran yang terkait dengan SNI terkait [PERLU VERIFIKASI]") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Pertanyaan terbuka terkait SNI terkait [PERLU VERIFIKASI]" sebagai bekal masuk; tanpa bekal itu, SNI terkait [PERLU VERIFIKASI] kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Teknik pengukuran yang terkait dengan SNI terkait [PERLU VERIFIKASI]", yang memakai pokok ini sebagai langkah awal pengerjaannya. Dalam susunan cabang Konversi Energi dan Termofluida, subbab ini menempati simpul yang menghubungkan pertanyaan terbuka seputar SNI terkait [PERLU VERIFIKASI] dengan pakem psikrometri membaca kelembapan relatif dan titik embun udara; menguasainya membuat pakem-pakem tetangga dalam bab ini terbaca sebagai satu kesatuan.</p>
-
-  </details>
-
-  <details>
-  <summary><h3>F. Teknik pengukuran yang terkait dengan SNI terkait [PERLU VERIFIKASI]</h3></summary>
-
-  <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan SNI terkait [PERLU VERIFIKASI] secara tepat dalam rangkaian pertanyaan terbuka seputar SNI terkait [PERLU VERIFIKASI]. Pada akhir subbab, pembaca sanggup membedakan SNI terkait [PERLU VERIFIKASI] dari pokok tetangga dalam bab yang sama dan memilih pendekatan yang tepat untuk masing-masing di dalam pertanyaan terbuka seputar SNI terkait [PERLU VERIFIKASI].</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok teknik pengukuran yang terkait dengan SNI terkait [PERLU VERIFIKASI] dalam pertanyaan terbuka seputar SNI terkait [PERLU VERIFIKASI]</li>
-    <li>Kerangka: kompresi uap: kompresor, kondensor, katup ekspansi, evaporator; dimensi hitung terkait: psikrometri membaca kelembapan relatif dan titik embun udara</li>
-    <li>Fokus bahasan: batas penggunaannya di luar konteks bab ini</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Definisi kerja yang dipakai sejak subbab ini: SNI terkait [PERLU VERIFIKASI] dipahami mengikuti pakem kelompok Refrigerasi dan Tata Udara — kompresi uap: kompresor, kondensor, katup ekspansi, evaporator. Pembaca dikenalkan pada kosakata pokoknya — SNI terkait [PERLU VERIFIKASI] — beserta notasi penulisannya sebelum masuk ke pengerjaan. Bila satu lambang muncul dalam dua konteks di pertanyaan terbuka seputar SNI terkait [PERLU VERIFIKASI], perbedaannya ditandai secara eksplisit agar tidak terbawa keliru ke subbab berikutnya.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Prosedur pada SNI terkait [PERLU VERIFIKASI] bertumpu pada pakem kelompok ini: psikrometri membaca kelembapan relatif dan titik embun udara. Setiap pemakaiannya ditulis sebagai urutan langkah yang dapat diperiksa ulang oleh pembaca lain.</p>
-  <ul>
-    <li>Tulis ulang soal SNI terkait [PERLU VERIFIKASI] dengan kalimat sendiri: apa datanya, apa yang dicari.</li>
-    <li>Periksa syarat berlakunya pakem pada data tersebut dan tuliskan alasan pemilihan kaidahnya di tepi pengerjaan.</li>
-    <li>Kerjakan substitusi tahap demi tahap tanpa melompat baris, jaga konsistensi satuan dan tanda pada setiap baris.</li>
-    <li>Tutup dengan uji balik: cocokkan hasil terhadap taksiran awal dan terhadap bunyi pertanyaan semula.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Satu contoh penuh membuka subbab ini: dari situasi pertanyaan terbuka seputar SNI terkait [PERLU VERIFIKASI] diambil kasus yang memuat SNI terkait [PERLU VERIFIKASI], lalu SNI terkait [PERLU VERIFIKASI] dikerjakan mengikuti pakem COP = efek refrigerasi dibagi kerja kompresor sampai diperoleh hasil yang ditafsirkan maknanya dalam situasi tersebut.</p>
-  <ul>
-    <li>Latihan meniru: selesaikan kasus sejajar dengan mengganti data SNI terkait [PERLU VERIFIKASI] dari contoh, tanpa mengubah urutan langkahnya.</li>
-    <li>Latihan mengubah: susun ulang kasusnya sehingga SNI terkait [PERLU VERIFIKASI] harus dimulai dari besaran yang berbeda, dan jelaskan penyesuaian langkahnya.</li>
-    <li>Latihan menilai: bandingkan dua pengerjaan yang sama-sama sampai ke jawaban; tentukan mana yang alasannya sah dan tulis dasar penilaiannya.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Ruang lingkup subbab ini ialah pokok judulnya di dalam pertanyaan terbuka seputar SNI terkait [PERLU VERIFIKASI]. Ruang subbab sebelumnya ("Sejarah singkat pemahaman tentang SNI terkait [PERLU VERIFIKASI]") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Sejarah singkat pemahaman tentang SNI terkait [PERLU VERIFIKASI]" sebagai bekal masuk; tanpa bekal itu, SNI terkait [PERLU VERIFIKASI] kehilangan titik berangkatnya. Sebagai subbab penutup bab, pokok ini merangkum bekal pertanyaan terbuka seputar SNI terkait [PERLU VERIFIKASI] untuk dipakai pada bab berikutnya, "Mekanisme di balik charge limits". Dalam susunan cabang Konversi Energi dan Termofluida, subbab ini menempati simpul yang menghubungkan pertanyaan terbuka seputar SNI terkait [PERLU VERIFIKASI] dengan pakem chiller R134a berkinerja COP ±5,87 menurut studi SNI 6390:2020; menguasainya membuat pakem-pakem tetangga dalam bab ini terbaca sebagai satu kesatuan.</p>
+  <p>Menjawab kegagalan pemenuhan batas RCL yang dihitung pada subbab 13.A.</p>
 
   <h4>Kesalahan umum</h4>
-  <p>Pada SNI terkait [PERLU VERIFIKASI], kekeliruan khas pembaca adalah tertukar antara SNI terkait [PERLU VERIFIKASI] dan pokok tetangga dalam bab yang sama, serta lalai menuliskan satuan atau tanda pada hasil antara. Karena itu subbab ini meletakkan dua pengerjaan berdampingan — yang keliru dan yang benar — dan meminta pembaca menemukan baris pertama yang menyimpang sebelum membaca perbaikannya.</p>
+  <p>Memasang sensor kebocoran lokal di kamar tanpa menghubungkannya ke katup isolasi atau ventilasi darurat sehingga hanya membunyikan alarm.</p>
+
+  </details>
+
+  <details>
+  <summary><h3>C. Ventilasi mekanis darurat dan bukaan transfer udara antarruang</h3></summary>
+
+  <p><strong>Brief:</strong></p>
+
+  <h4>Tujuan</h4>
+  <p>Menjelaskan syarat bukaan transfer udara permanen dan aktivasi ventilasi mekanis untuk mengencerkan kebocoran VRF di ruang kecil (ASHRAE, 2024, Standard 15).</p>
+
+  <h4>Poin bahasan</h4>
+  <ul>
+    <li>Pintu kamar hotel atau kantor ber-AC umumnya tertutup rapat sehingga volume udara tidak dapat digabungkan dengan koridor tanpa kisi-kisi (louver) transfer permanen.</li>
+    <li>Bukaan transfer udara harus memiliki luas penampang bebas minimum yang ditetapkan standar dan tidak boleh diberi peredam yang bisa ditutup penghuni.</li>
+    <li>Bila memakai ventilasi mekanis darurat, laju aliran udara harus cukup untuk menurunkan konsentrasi refrigeran di bawah batas LFL atau RCL.</li>
+    <li>Daya listrik untuk kipas ventilasi darurat idealnya terhubung ke sumber daya cadangan (genset atau UPS).</li>
+    <li>Udara buangan wajib diarahkan keluar gedung, bukan dibuang ke koridor evakuasi atau ruang tertutup lain.</li>
+  </ul>
+
+  <h4>Definisi &amp; notasi</h4>
+  <p>Kisi-kisi transfer (transfer grille) adalah bukaan bebas permanen di dinding atau daun pintu yang memungkinkan pengenceran pasif gas refrigeran ke volume bersebelahan.</p>
+
+  <h4>Rumus &amp; prosedur</h4>
+  <p>Batas penurunan konsentrasi dengan ventilasi pengenceran: C(t) = (m_laju / Q_vent) x (1 - exp(-(Q_vent / V) x t)).</p>
+
+  <h4>Contoh &amp; latihan</h4>
+  <p>Contoh: Sebuah ruang rapat 40 m3 mengalami laju kebocoran konstan 0,01 kg/s dan sistem ventilasi darurat mengalirkan udara segar 0,25 m3/s. Berapa konsentrasi kondisi tunak (steady-state)? Kunci jawaban: C_ss = 0,01 / 0,25 = 0,04 kg/m3. Latihan: Bila batas RCL adalah 0,44 kg/m3, apakah ventilasi tersebut memadai untuk menjaga konsentrasi tetap aman? Kunci jawaban: Sangat memadai karena 0,04 kg/m3 jauh di bawah 0,44 kg/m3.</p>
+
+  <h4>Batas Cakupan</h4>
+  <p>Nilai bukaan transfer pasif di kamar tidur sering dibatasi oleh kebutuhan privasi akustik dan syarat pintu tahan api (fire-rated door).</p>
+
+  <h4>Keterkaitan</h4>
+  <p>Alternatif atau pelengkap strategi katup penutup otomatis di subbab 13.B.</p>
+
+  <h4>Kesalahan umum</h4>
+  <p>Menutup kisi-kisi transfer udara di bawah pintu dengan karet peredam suara (drop seal) setelah inspeksi kepatuhan selesai dilakukan.</p>
+
+  </details>
+
+  <details>
+  <summary><h3>D. Jalur pemipaan VRF di poros vertikal (shaft) dan koridor evakuasi</h3></summary>
+
+  <p><strong>Brief:</strong></p>
+
+  <h4>Tujuan</h4>
+  <p>Menjelaskan persyaratan keselamatan peletakan bundel pipa refrigeran VRF pada jalur evakuasi, tangga darurat, dan poros utilitas vertikal (ISO, 2014, ISO 5149-3).</p>
+
+  <h4>Poin bahasan</h4>
+  <ul>
+    <li>Pipa refrigeran yang melewati koridor evakuasi dan tangga kebakaran harus dilindungi dari benturan mekanis dan sebisa mungkin tanpa sambungan lepas.</li>
+    <li>Poros vertikal (shaft) tempat pipa VRF melintas harus dilengkapi sekat tahan api (fire stopping) di setiap tembusan pelat lantai.</li>
+    <li>Tidak diperbolehkan menyimpan bahan mudah terbakar di dalam poros pipa VRF.</li>
+    <li>Pipa harus diberi label nama refrigeran dan arah aliran di setiap lantai serta setiap titik percabangan.</li>
+    <li>Penutup isolasi pipa harus memakai bahan tahan api dengan indeks penyebaran asap rendah.</li>
+  </ul>
+
+  <h4>Definisi &amp; notasi</h4>
+  <p>Fire stopping adalah material penyekat tahan api yang menutup celah antara pipa dan dinding/lantai untuk mencegah penjalaran api dan asap antar zona kebakaran.</p>
+
+  <h4>Rumus &amp; prosedur</h4>
+  <p>Aturan sambungan: sambungan di area evakuasi dibatasi hanya pada sambungan brazing permanen yang lulus uji tekanan dan pemeriksaan visual penuh.</p>
+
+  <h4>Contoh &amp; latihan</h4>
+  <p>Contoh: Kontraktor memasang cabang joint (refnet) mekanis dengan baut mur di atas plafon koridor utama tangga darurat. Apakah ini memenuhi praktik baik keselamatan? Kunci jawaban: Tidak disarankan; gunakan sambungan brazing permanen untuk mengurangi risiko kebocoran di jalur evakuasi dan pastikan fire stopping terpasang rapat. Latihan: Apa dampak jika celah pipa di shaft vertikal dibiarkan terbuka? Kunci jawaban: Saat kebakaran, shaft bertindak seperti cerobong yang menyebarkan asap beracun ke seluruh lantai gedung.</p>
+
+  <h4>Batas Cakupan</h4>
+  <p>Peraturan keselamatan kebakaran gedung nasional (seperti SNI proteksi kebakaran atau NFPA) wajib diintegrasikan dengan standar refrigerasi.</p>
+
+  <h4>Keterkaitan</h4>
+  <p>Menghubungkan instalasi bangunan bertingkat dengan inspeksi lapangan Bab 17.</p>
+
+  <h4>Kesalahan umum</h4>
+  <p>Melepas isolasi pipa saat uji kebocoran dan menunda pemasangan kembali fire stopping sehingga terlewat saat serah terima.</p>
+
+  </details>
+
+  <details>
+  <summary><h3>E. Peralatan proteksi ruang hunian saat migrasi ke refrigeran A2L</h3></summary>
+
+  <p><strong>Brief:</strong></p>
+
+  <h4>Tujuan</h4>
+  <p>Mengidentifikasi persyaratan tambahan saat sistem VRF beralih dari R-410A (A1) ke refrigeran R-32 atau HFO kelas A2L (ASHRAE, 2024, Standard 15).</p>
+
+  <h4>Poin bahasan</h4>
+  <ul>
+    <li>Batas konsentrasi aman untuk A2L umumnya mengacu pada seperempat LFL (25 persen LFL) atau nilai RCL yang ditetapkan pabrikan.</li>
+    <li>Untuk R-32 (LFL sekitar 0,307 kg/m3), batas konsentrasi desain tanpa mitigasi jauh lebih rendah dibanding R-410A (0,44 kg/m3).</li>
+    <li>Unit indoor VRF kelas A2L biasanya dilengkapi sensor kebocoran internal yang mampu memicu kipas indoor beroperasi pada kecepatan tinggi untuk mengencerkan gas.</li>
+    <li>Papan kontrol dan relai listrik di unit indoor harus tersertifikasi bebas dari sumber penyulutan efektif.</li>
+    <li>Rencana darurat gedung harus mencatat pembaruan jenis refrigeran A2L agar petugas pemadam kebakaran mengetahui karakteristik mudah terbakar rendah.</li>
+  </ul>
+
+  <h4>Definisi &amp; notasi</h4>
+  <p>Pengenceran sirkulasi otomatis adalah fitur keselamatan di mana kipas indoor terus berjalan saat sensor mendeteksi kebocoran untuk mencegah kantong gas di atas LFL.</p>
+
+  <h4>Rumus &amp; prosedur</h4>
+  <p>Perbandingan ambang desain: batas 25 persen LFL untuk R-32 = 0,25 x 0,307 = 0,0768 kg/m3 (sekitar seperenam dari batas RCL R-410A).</p>
+
+  <h4>Contoh &amp; latihan</h4>
+  <p>Contoh: Dengan kamar 31,2 m3 yang sama, berapa batas muatan R-32 tanpa mitigasi memakai batas 25 persen LFL (0,0768 kg/m3)? Kunci jawaban: M_max = 0,0768 x 31,2 = 2,40 kg. Latihan: Mengapa hal ini membuat katup isolasi otomatis hampir selalu wajib pada VRF A2L? Kunci jawaban: Karena kapasitas total sistem VRF gedung hampir selalu melebihi 2,40 kg.</p>
+
+  <h4>Batas Cakupan</h4>
+  <p>Nilai batas LFL dan faktor pengali pada ASHRAE 15 dapat berubah berdasarkan revisi addenda terbaru serta ketinggian lokasi di atas permukaan laut.</p>
+
+  <h4>Keterkaitan</h4>
+  <p>Menghubungkan sistem VRF Bab 13 dengan manajemen risiko A2L di Bab 3.</p>
+
+  <h4>Kesalahan umum</h4>
+  <p>Mengasumsikan desain tata letak pipa VRF R-410A dapat langsung diisi R-32 tanpa mengevaluasi ulang ukuran kamar terkecil dan sertifikasi unit.</p>
 
   </details>
 
 </details>
 
 <details>
-<summary><h2>Bab 14: Mekanisme di balik charge limits</h2></summary>
+<summary><h2>Bab 14: Penanganan, Pemulihan (Recovery), dan Penyimpanan Refrigeran</h2></summary>
 
-<p><em>Konteks bab:</em> Bab ini merupakan satu rangkaian bahasan dalam buku "Standar dan Keselamatan Tata Udara: ASHRAE 15, ISO 5149" (Bidang Teknik Mesin, cabang Konversi Energi dan Termofluida, kelompok Refrigerasi dan Tata Udara). Isi bab bergerak melalui pengertian charge limits dan kedudukannya dalam bab ini; Mekanisme charge limits langkah demi langkah; Pertanyaan terbuka terkait charge limits; Sejarah singkat pemahaman tentang charge limits. Uraian lengkapnya mengikuti Batas Cakupan buku yang tertulis pada awal berkas, dengan mekanisme di balik charge limits sebagai benang merah bahasannya.</p>
+<p><strong>Catatan:</strong> Bab ini merangkum protokol aman pemulihan (recovery), pemindahan, pengisian ulang, serta penyimpanan dan pelabelan silinder refrigeran sesuai standar keselamatan dan lingkungan.</p>
 
   <details>
-  <summary><h3>A. Pengertian charge limits dan kedudukannya dalam bab ini</h3></summary>
+  <summary><h3>A. Larangan pembuangan langsung (venting) dan protokol pemulihan</h3></summary>
 
   <p><strong>Brief:</strong></p>
 
   <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan charge limits secara tepat dalam rangkaian mekanisme di balik charge limits. Pembaca dinyatakan tuntas bila sanggup memeriksa kewajaran hasil charge limits dan menunjukkan letak kekeliruan pada pengerjaan yang sengaja dibuat menyimpang.</p>
+  <p>Menjelaskan kewajiban pemulihan refrigeran sebelum perawatan atau pembongkaran serta pencegahan pencampuran jenis refrigeran (ISO, 2014, ISO 5149-4).</p>
 
   <h4>Poin bahasan</h4>
   <ul>
-    <li>Pokok pengertian charge limits dalam mekanisme di balik charge limits</li>
-    <li>Pokok kedudukannya dalam bab ini pada subbab ini</li>
-    <li>Kerangka: kompresi uap: kompresor, kondensor, katup ekspansi, evaporator; kerangka kerja terkait: COP = efek refrigerasi dibagi kerja kompresor</li>
-    <li>Fokus bahasan: batas penggunaannya di luar konteks bab ini</li>
+    <li>Pembuangan sengaja (venting) refrigeran fluorokarbon (CFC, HCFC, HFC, HFO) ke atmosfer dilarang secara hukum di berbagai yurisdiksi karena merusak ozon dan memicu pemanasan global.</li>
+    <li>Sebelum membuka sirkuit untuk perbaikan komponen, refrigeran wajib dipompa keluar memakai mesin recovery bersertifikat menuju silinder pemulihan.</li>
+    <li>Selalu gunakan silinder recovery terpisah untuk tiap jenis refrigeran; mencampur R-410A dengan R-32 atau R-22 menghasilkan limbah berbahaya yang tidak dapat didaur ulang.</li>
+    <li>Pastikan teknisi mengosongkan sisi uap dan cairan secara menyeluruh hingga tekanan stabil rendah sebelum melepas selang.</li>
+    <li>Seluruh massa yang dipulihkan wajib dicatat dalam buku log refrigeran fasilitas.</li>
   </ul>
 
   <h4>Definisi &amp; notasi</h4>
-  <p>Subbab ini membuka dengan menegaskan arti charge limits sebagaimana dirumuskan pakem kelompok Refrigerasi dan Tata Udara: R32 berpotensi pemanasan global lebih rendah dari R134a. Istilah penyusunnya — charge limits — didefinisikan satu per satu sebelum dipakai, dan istilah yang mirip tetapi berlainan makna ditegaskan batasnya terhadap pokok tetangga di dalam mekanisme di balik charge limits. Notasi serta singkatan ditulis lengkap saat pertama kali muncul (nama besaran, simbol, dan satuannya bila ada), kemudian dipakai secara konsisten sampai akhir bab; lambang yang sama tidak dibiarkan bergeser arti antar subbab.</p>
+  <p>Recovery adalah proses memindahkan refrigeran dari sistem ke dalam wadah eksternal tanpa harus melakukan pengujian atau pengolahan kimia pada saat itu.</p>
 
   <h4>Rumus &amp; prosedur</h4>
-  <p>Kaidah hitung yang mengatur charge limits diringkas oleh pakem kelompok berikut: kompresi uap: kompresor, kondensor, katup ekspansi, evaporator. Subbab ini menurunkan kaidah itu dari definisi, lalu memakainya dalam prosedur baku berikut.</p>
-  <ul>
-    <li>Berangkat dari definisi charge limits pada label sebelumnya, tuliskan hubungan yang menghubungkan besaran diketahui dengan yang ditanyakan.</li>
-    <li>Susun data ke bentuk yang diminta kaidah (samakan satuan, rapikan tanda, kelompokkan suku sejenis bila ada).</li>
-    <li>Jalankan prosedur baris demi baris; di setiap pergantian baris, sebutkan kaidah yang dipakai agar pengerjaan dapat diaudit.</li>
-    <li>Nilai hasil dengan dua cara: taksiran kewajaran dan pengerjaan balik dari jawaban menuju data awal.</li>
-  </ul>
+  <p>Tiga tingkat pengelolaan refrigeran bekas: Recovery (pemulihan), Recycling (pembersihan filter mekanis di lokasi), dan Reclamation (pemurnian laboratorium sesuai standar AHRI 700).</p>
 
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh terpandu pada subbab ini menuntaskan satu kasus charge limits dari awal sampai akhir: rumusan soal, penerapan pakem chiller R134a berkinerja COP ±5,87 menurut studi SNI 6390:2020 pada charge limits, sampai penafsiran hasil — setiap baris hitungan diberi keterangan kaidah yang sedang dipakai.</p>
-  <ul>
-    <li>Kerjakan soal dengan pola contoh tetapi data charge limits yang baru; kunci hanya memuat hasil akhir, jadi langkah harus ditulis lengkap.</li>
-    <li>Buat satu soal setara tentang charge limits dari konteks bab ini, tukarkan dengan pembaca lain, dan nilai pengerjaannya memakai daftar periksa subbab ini.</li>
-    <li>Tutup subbab dengan satu soal campuran yang memadukan subbab ini dengan subbab sebelumnya dalam bab yang sama.</li>
-  </ul>
+  <p>Contoh: Teknisi membongkar unit split lama berisi 1,8 kg R-22 dan berencana mencampurnya ke dalam tabung recovery yang masih berisi 4 kg R-410A. Apa akibatnya? Kunci jawaban: Terjadi kontaminasi silang; campuran tersebut kehilangan sifat tekanan-suhu standar dan wajib dimusnahkan sebagai limbah B3 berbiaya tinggi. Latihan: Sebutkan batas tekanan vakum recovery minimum praktis sebelum membuka sistem. Kunci jawaban: Umumnya turun hingga 0 bar(g) atau sedikit vakum (-0,3 sampai -0,5 bar) tergantung spesifikasi peralatan.</p>
 
   <h4>Batas Cakupan</h4>
-  <p>Subbab ini hanya membahas pokok pada judulnya dalam mekanisme di balik charge limits. Ruang subbab berikutnya ("Mekanisme charge limits langkah demi langkah") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
+  <p>Aturan lokal di Indonesia mengacu pada regulasi Kementerian Lingkungan Hidup terkait pengelolaan bahan perusak ozon dan gas rumah kaca.</p>
 
   <h4>Keterkaitan</h4>
-  <p>Sebagai subbab pembuka, charge limits meletakkan bekal bagi seluruh rangkaian mekanisme di balik charge limits. Ke depan, hasilnya diteruskan ke "Mekanisme charge limits langkah demi langkah", yang memakai pokok ini sebagai langkah awal pengerjaannya. Kedudukan subbab ini pada cabang Konversi Energi dan Termofluida ditopang oleh pakem ekspansi throttling berlangsung isentalpi; dari simpul itulah jalur belajar diteruskan ke pokok lain yang memakai hasil charge limits sebagai bahan mentahnya.</p>
-
-  </details>
-
-  <details>
-  <summary><h3>B. Mekanisme charge limits langkah demi langkah</h3></summary>
-
-  <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan charge limits secara tepat dalam rangkaian mekanisme di balik charge limits. Pembaca dinyatakan tuntas bila sanggup memeriksa kewajaran hasil charge limits dan menunjukkan letak kekeliruan pada pengerjaan yang sengaja dibuat menyimpang.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok mekanisme charge limits langkah demi langkah dalam mekanisme di balik charge limits</li>
-    <li>Kerangka: ekspansi throttling berlangsung isentalpi; dimensi hitung terkait: chiller R134a berkinerja COP ±5,87 menurut studi SNI 6390:2020</li>
-    <li>Fokus bahasan: batas penggunaannya di luar konteks bab ini</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Pengertian pokok yang dikunci di subbab ini ialah charge limits, dibaca persis dalam pakem kelompok Refrigerasi dan Tata Udara: psikrometri membaca kelembapan relatif dan titik embun udara. Istilah penyusunnya — charge limits — didefinisikan satu per satu sebelum dipakai, dan istilah yang mirip tetapi berlainan makna ditegaskan batasnya terhadap pokok tetangga di dalam mekanisme di balik charge limits. Notasi serta singkatan ditulis lengkap saat pertama kali muncul (nama besaran, simbol, dan satuannya bila ada), kemudian dipakai secara konsisten sampai akhir bab; lambang yang sama tidak dibiarkan bergeser arti antar subbab.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Rumus tumpuan subbab ini adalah pakem kelompok berikut: R32 berpotensi pemanasan global lebih rendah dari R134a. Hubungan itu dipakai hanya setelah syarat pada data terpenuhi, bukan dihafal lepas dari konteks charge limits.</p>
-  <ul>
-    <li>Catat besaran yang diketahui dan yang ditanyakan pada charge limits, lengkap dengan satuan dan tandanya.</li>
-    <li>Tentukan kaidah dari pakem di atas yang syaratnya cocok dengan data; bila syaratnya tidak terpenuhi, kembali ke definisi pada label sebelumnya.</li>
-    <li>Ganti nilai ke dalam rumus selangkah demi selangkah — satu baris untuk satu operasi — supaya titik kekeliruan mudah dilacak.</li>
-    <li>Periksa hasil dengan taksiran kasar dan dengan memasukkannya kembali ke hubungan awal; hasil baru diterima bila kedua pemeriksaan itu lolos.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Contoh yang dikerjakan sampai tuntas memakai sebuah soal terstruktur tentang mekanisme di balik charge limits yang memuat charge limits: diketahui dan ditanyakan ditulis lebih dulu, pakem ekspansi throttling berlangsung isentalpi diterapkan pada charge limits baris demi baris disertai alasan tiap langkah, dan hasil akhirnya ditafsirkan kembali ke bunyi soal — tidak berhenti pada angka.</p>
-  <ul>
-    <li>Soal tiruan: kerjakan kembali contoh dengan data pada charge limits diganti; selesaikan sebelum membuka pembahasan.</li>
-    <li>Soal ubahan: tukar besaran yang ditanyakan pada charge limits, lalu tunjukkan langkah mana yang berubah karenanya.</li>
-    <li>Soal penalaran: periksa pengerjaan teman yang disediakan di subbab ini, temukan baris pertamanya yang keliru, dan perbaiki dengan alasan tertulis.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Subbab ini hanya membahas pokok pada judulnya dalam mekanisme di balik charge limits. Ruang subbab sebelumnya ("Pengertian charge limits dan kedudukannya dalam bab ini") dan subbab berikutnya ("Pertanyaan terbuka terkait charge limits") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Pengertian charge limits dan kedudukannya dalam bab ini" sebagai bekal masuk; tanpa bekal itu, charge limits kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Pertanyaan terbuka terkait charge limits", yang memakai pokok ini sebagai langkah awal pengerjaannya. Pada peta cabang Konversi Energi dan Termofluida, pokok ini bertumpu pada pakem chiller R134a berkinerja COP ±5,87 menurut studi SNI 6390:2020 dan menjadi prasyarat membaca pakem lain dalam bab yang sama.</p>
+  <p>Menghubungkan desain sistem aman dengan siklus akhir pakai refrigeran di lapangan.</p>
 
   <h4>Kesalahan umum</h4>
-  <p>Kekeliruan yang paling sering muncul pada charge limits ialah melompat ke hitungan sebelum memeriksa syarat kaidah yang dipakai (R32 berpotensi pemanasan global lebih rendah dari R134a); hasilnya tampak rapi padahal tidak berlaku. Subbab ini menandai titik periksa syarat itu secara eksplisit dan menampilkan satu pengerjaan keliru yang lalu diperbaiki baris demi baris.</p>
+  <p>Membuang sisa tekanan sedikit dari sistem ke udara bebas dengan alasan jumlahnya hanya sedikit di akhir pekerjaan.</p>
 
   </details>
 
   <details>
-  <summary><h3>C. Pertanyaan terbuka terkait charge limits</h3></summary>
+  <summary><h3>B. Batas pengisian maksimum 80 persen pada silinder recovery</h3></summary>
 
   <p><strong>Brief:</strong></p>
 
   <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan charge limits secara tepat dalam rangkaian mekanisme di balik charge limits. Tujuan ini terukur dari langkah tertulis yang lengkap pada soal setara mengenai charge limits — bukan dari jawaban akhir yang ditebak tanpa alasan.</p>
+  <p>Menghitung batas pengisian massa aman maksimum pada silinder pemulihan untuk mencegah ledakan akibat pemuaian termal cairan (ASHRAE, 2024, Standard 15).</p>
 
   <h4>Poin bahasan</h4>
   <ul>
-    <li>Pokok pertanyaan terbuka terkait charge limits dalam mekanisme di balik charge limits</li>
-    <li>Kerangka: chiller R134a berkinerja COP ±5,87 menurut studi SNI 6390:2020; dimensi hitung terkait: COP = efek refrigerasi dibagi kerja kompresor</li>
-    <li>Fokus bahasan: batas penggunaannya di luar konteks bab ini</li>
+    <li>Silinder recovery tidak boleh diisi penuh 100 persen cairan karena cairan tidak dapat dimampatkan saat suhu penyimpanan meningkat.</li>
+    <li>Aturan standar global membatasi pengisian silinder maksimum pada 80 persen dari kapasitas volume air (water capacity, WC) pada suhu referensi.</li>
+    <li>Mesin recovery modern sering dilengkapi sakelar apung (float switch) 80 persen yang terhubung ke katup pengaman tabung.</li>
+    <li>Timbangan digital terkalibrasi wajib digunakan secara aktif selama proses pemulihan berlangsung.</li>
+    <li>Kondisi silinder berlebih muatan (overfilled) dapat memicu pecahnya piringan pemecah (rupture disc) atau ledakan tabung di suhu ruang panas.</li>
   </ul>
 
   <h4>Definisi &amp; notasi</h4>
-  <p>Subbab ini membuka dengan menegaskan arti charge limits sebagaimana dirumuskan pakem kelompok Refrigerasi dan Tata Udara: COP = efek refrigerasi dibagi kerja kompresor. Pembaca dikenalkan pada kosakata pokoknya — charge limits — beserta notasi penulisannya sebelum masuk ke pengerjaan. Bila satu lambang muncul dalam dua konteks di mekanisme di balik charge limits, perbedaannya ditandai secara eksplisit agar tidak terbawa keliru ke subbab berikutnya.</p>
+  <p>Water Capacity (WC) adalah berat air maksimum dalam kg atau lb yang dapat mengisi penuh sebuah silinder pada suhu standar 4 derajat C atau 15 derajat C.</p>
 
   <h4>Rumus &amp; prosedur</h4>
-  <p>Kaidah hitung yang mengatur charge limits diringkas oleh pakem kelompok berikut: ekspansi throttling berlangsung isentalpi. Subbab ini menurunkan kaidah itu dari definisi, lalu memakainya dalam prosedur baku berikut.</p>
-  <ul>
-    <li>Berangkat dari definisi charge limits pada label sebelumnya, tuliskan hubungan yang menghubungkan besaran diketahui dengan yang ditanyakan.</li>
-    <li>Susun data ke bentuk yang diminta kaidah (samakan satuan, rapikan tanda, kelompokkan suku sejenis bila ada).</li>
-    <li>Jalankan prosedur baris demi baris; di setiap pergantian baris, sebutkan kaidah yang dipakai agar pengerjaan dapat diaudit.</li>
-    <li>Nilai hasil dengan dua cara: taksiran kewajaran dan pengerjaan balik dari jawaban menuju data awal.</li>
-  </ul>
+  <p>Rumus batas massa aman: M_aman = 0,80 x WC x SG_refrig_pada_suhu_uji (di mana SG adalah berat jenis cairan refrigeran relatif terhadap air pada suhu desain).</p>
 
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh terpandu pada subbab ini menuntaskan satu kasus charge limits dari awal sampai akhir: rumusan soal, penerapan pakem R32 berpotensi pemanasan global lebih rendah dari R134a pada charge limits, sampai penafsiran hasil — setiap baris hitungan diberi keterangan kaidah yang sedang dipakai.</p>
-  <ul>
-    <li>Kerjakan soal dengan pola contoh tetapi data charge limits yang baru; kunci hanya memuat hasil akhir, jadi langkah harus ditulis lengkap.</li>
-    <li>Buat satu soal setara tentang charge limits dari konteks bab ini, tukarkan dengan pembaca lain, dan nilai pengerjaannya memakai daftar periksa subbab ini.</li>
-    <li>Tutup subbab dengan satu soal campuran yang memadukan subbab ini dengan subbab sebelumnya dalam bab yang sama.</li>
-  </ul>
+  <p>Contoh: Sebuah silinder recovery kosong memiliki massa tare = 8,5 kg dan kapasitas air WC = 12,0 kg. Jika akan diisi R-410A (densitas cairan di suhu tinggi sekitar 1,04 kg/L atau SG = 1,04), hitung batas massa bersih aman 80 persen dan total berat timbangan maksimum. Kunci jawaban: M_aman = 0,80 x 12,0 x 1,04 = 9,98 kg (total berat tabung + isi maksimum = 8,5 + 9,98 = 18,48 kg). Latihan: Mengapa densitas suhu tinggi dipakai sebagai acuan keselamatan? Kunci jawaban: Untuk memastikan pada suhu terpanas selama penyimpanan masih tersisa ruang uap 20 persen.</p>
 
   <h4>Batas Cakupan</h4>
-  <p>Ruang lingkup subbab ini ialah pokok judulnya di dalam mekanisme di balik charge limits. Ruang subbab sebelumnya ("Mekanisme charge limits langkah demi langkah") dan subbab berikutnya ("Sejarah singkat pemahaman tentang charge limits") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
+  <p>Periksa angka WC dan tekanan uji hidrostatik yang dicap permanen di leher (collar) setiap silinder.</p>
 
   <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Mekanisme charge limits langkah demi langkah" sebagai bekal masuk; tanpa bekal itu, charge limits kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Sejarah singkat pemahaman tentang charge limits", yang memakai pokok ini sebagai langkah awal pengerjaannya. Kedudukan subbab ini pada cabang Konversi Energi dan Termofluida ditopang oleh pakem kompresi uap: kompresor, kondensor, katup ekspansi, evaporator; dari simpul itulah jalur belajar diteruskan ke pokok lain yang memakai hasil charge limits sebagai bahan mentahnya.</p>
+  <p>Mencegah kegagalan mekanis akibat tekanan hidrostatik seperti dibahas pada sistem CO2 Bab 11.E.</p>
+
+  <h4>Kesalahan umum</h4>
+  <p>Mengisi silinder berdasarkan perkiraan lama waktu mesin berjalan tanpa meletakkan silinder di atas timbangan digital.</p>
 
   </details>
 
   <details>
-  <summary><h3>D. Sejarah singkat pemahaman tentang charge limits</h3></summary>
+  <summary><h3>C. Kode warna silinder, katup ganda, dan inspeksi fisik tabung</h3></summary>
 
   <p><strong>Brief:</strong></p>
 
   <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan charge limits secara tepat dalam rangkaian mekanisme di balik charge limits. Tujuan ini terukur dari langkah tertulis yang lengkap pada soal setara mengenai charge limits — bukan dari jawaban akhir yang ditebak tanpa alasan.</p>
+  <p>Menjelaskan identifikasi silinder recovery, perawatan katup pengaman, dan tanda kerusakan fisik yang mengharuskan tabung ditarik dari pemakaian (ISO, 2014, ISO 5149-4).</p>
 
   <h4>Poin bahasan</h4>
   <ul>
-    <li>Pokok sejarah singkat pemahaman tentang charge limits dalam mekanisme di balik charge limits</li>
-    <li>Kerangka: beban pendinginan dinyatakan dalam ton refrigerasi; dimensi hitung terkait: ekspansi throttling berlangsung isentalpi</li>
-    <li>Fokus bahasan: bagian pembentuknya beserta hubungan antarunsur</li>
+    <li>Silinder recovery umumnya berwarna abu-abu dengan bahu (shoulder) kuning sesuai konvensi ARI Guideline K.</li>
+    <li>Silinder recovery dilengkapi dua katup: biru untuk uap (vapor) dan merah untuk cairan (liquid), memudahkan pemulihan dorong-tarik (push-pull).</li>
+    <li>Inspeksi visual sebelum pengisian meliputi pemeriksaan karat dalam (pitting), penyok tajam, bekas terbakar, dan masa berlaku uji hidrostatik (umumnya tiap 5 tahun).</li>
+    <li>Tutup pelindung katup (valve cap) wajib selalu terpasang saat silinder tidak terhubung ke manifold.</li>
+    <li>Label gantung isi refrigeran wajib ditulis permanen mencantumkan jenis, massa, tanggal, dan status (misal: bekas/terkontaminasi).</li>
   </ul>
 
   <h4>Definisi &amp; notasi</h4>
-  <p>Definisi kerja yang dipakai sejak subbab ini: charge limits dipahami mengikuti pakem kelompok Refrigerasi dan Tata Udara — kompresi uap: kompresor, kondensor, katup ekspansi, evaporator. Unsur istilah yang menyusunnya (charge limits) diurai lebih dulu, sebab kekeliruan pada mekanisme di balik charge limits umumnya berawal dari istilah yang tertukar. Setiap lambang diperkenalkan bersama nama besaran dan satuannya, lalu dipertahankan maknanya sampai bab berakhir.</p>
+  <p>Push-pull method adalah teknik pemulihan cepat untuk sistem besar di mana uap dari silinder mendorong refrigeran cair langsung dari unit ke tabung melalui dua jalur selang.</p>
 
   <h4>Rumus &amp; prosedur</h4>
-  <p>Prosedur pada charge limits bertumpu pada pakem kelompok ini: ekspansi throttling berlangsung isentalpi. Setiap pemakaiannya ditulis sebagai urutan langkah yang dapat diperiksa ulang oleh pembaca lain.</p>
-  <ul>
-    <li>Tulis ulang soal charge limits dengan kalimat sendiri: apa datanya, apa yang dicari.</li>
-    <li>Periksa syarat berlakunya pakem pada data tersebut dan tuliskan alasan pemilihan kaidahnya di tepi pengerjaan.</li>
-    <li>Kerjakan substitusi tahap demi tahap tanpa melompat baris, jaga konsistensi satuan dan tanda pada setiap baris.</li>
-    <li>Tutup dengan uji balik: cocokkan hasil terhadap taksiran awal dan terhadap bunyi pertanyaan semula.</li>
-  </ul>
+  <p>Masa berlaku uji tekan ulang silinder: periksa cap bulan/tahun pada leher silinder; jika melampaui 5 tahun tanpa stempel uji ulang, silinder tidak boleh diisi.</p>
 
   <h4>Contoh &amp; latihan</h4>
-  <p>Satu contoh penuh membuka subbab ini: dari situasi mekanisme di balik charge limits diambil kasus yang memuat charge limits, lalu charge limits dikerjakan mengikuti pakem COP = efek refrigerasi dibagi kerja kompresor sampai diperoleh hasil yang ditafsirkan maknanya dalam situasi tersebut.</p>
-  <ul>
-    <li>Latihan meniru: selesaikan kasus sejajar dengan mengganti data charge limits dari contoh, tanpa mengubah urutan langkahnya.</li>
-    <li>Latihan mengubah: susun ulang kasusnya sehingga charge limits harus dimulai dari besaran yang berbeda, dan jelaskan penyesuaian langkahnya.</li>
-    <li>Latihan menilai: bandingkan dua pengerjaan yang sama-sama sampai ke jawaban; tentukan mana yang alasannya sah dan tulis dasar penilaiannya.</li>
-  </ul>
+  <p>Contoh: Teknisi menemukan silinder recovery dengan cat mengelupas ringan tetapi terdapat penyok tajam sedalam 4 mm pada sisi lasan bodi. Bolehkah dipakai? Kunci jawaban: Tidak boleh; penyok tajam pada sambungan las mengurangi ketebalan efektif dan kekuatan terhadap tekanan dalam. Segera kosongkan, beri label 'RUSAK', dan kirim ke fasilitas uji. Latihan: Apa fungsi segel plastik penutup outlet katup saat tabung disimpan? Kunci jawaban: Mencegah debu, kelembapan, dan kerusakan ulir kuningan selama transportasi.</p>
 
   <h4>Batas Cakupan</h4>
-  <p>Ruang lingkup subbab ini ialah pokok judulnya di dalam mekanisme di balik charge limits. Ruang subbab sebelumnya ("Pertanyaan terbuka terkait charge limits") dan subbab berikutnya ("Perbandingan dengan pendekatan lain dalam charge limits") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
+  <p>Pastikan label warna mengikuti standar terbaru karena industri mulai beralih ke silinder abu-abu seragam dengan pita penanda jenis refrigeran.</p>
 
   <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Pertanyaan terbuka terkait charge limits" sebagai bekal masuk; tanpa bekal itu, charge limits kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Perbandingan dengan pendekatan lain dalam charge limits", yang memakai pokok ini sebagai langkah awal pengerjaannya. Dalam susunan cabang Konversi Energi dan Termofluida, subbab ini menempati simpul yang menghubungkan mekanisme di balik charge limits dengan pakem chiller R134a berkinerja COP ±5,87 menurut studi SNI 6390:2020; menguasainya membuat pakem-pakem tetangga dalam bab ini terbaca sebagai satu kesatuan.</p>
+  <p>Melengkapi protokol pengisian silinder subbab 14.B.</p>
+
+  <h4>Kesalahan umum</h4>
+  <p>Menggunakan silinder refrigeran sekali pakai (disposable cylinder) untuk proses recovery karena melanggar desain tekanan dan sangat berbahaya.</p>
 
   </details>
 
   <details>
-  <summary><h3>E. Perbandingan dengan pendekatan lain dalam charge limits</h3></summary>
+  <summary><h3>D. Penyimpanan ruang tabung, segregasi, dan perlindungan suhu</h3></summary>
 
   <p><strong>Brief:</strong></p>
 
   <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan charge limits secara tepat dalam rangkaian mekanisme di balik charge limits. Keberhasilan subbab ini tampak ketika pembaca mengerjakan ulang pokok charge limits tanpa membuka contoh dan mampu menyebutkan syarat yang membuat pengerjaannya sah.</p>
+  <p>Menentukan persyaratan ruang penyimpanan tabung refrigeran meliputi ventilasi, pengikatan fisik, dan pengendalian suhu (ASHRAE, 2024, Standard 15).</p>
 
   <h4>Poin bahasan</h4>
   <ul>
-    <li>Pokok perbandingan dengan pendekatan lain dalam charge limits dalam mekanisme di balik charge limits</li>
-    <li>Kerangka: psikrometri membaca kelembapan relatif dan titik embun udara; kerangka kerja terkait: ekspansi throttling berlangsung isentalpi</li>
-    <li>Fokus bahasan: bagian pembentuknya beserta hubungan antarunsur</li>
+    <li>Silinder disimpan berdiri tegak dan diikat dengan rantai atau sabuk pengaman pada rak kokoh agar tidak terjatuh.</li>
+    <li>Ruang penyimpanan wajib kering, berventilasi baik (alami atau mekanis di area lantai), dan terhindar dari paparan sinar matahari langsung.</li>
+    <li>Suhu penyimpanan diusahakan tetap di bawah 50 derajat C (batas aman operasional umum) untuk mencegah kenaikan tekanan uap berlebih.</li>
+    <li>Silinder refrigeran mudah terbakar (A2L dan A3) wajib disegregasi dari silinder oksigen, asetilena, atau bahan kimia pengoksidasi.</li>
+    <li>Tersedia rambu peringatan jenis bahaya gas serta data lembar keselamatan (SDS) di pintu masuk ruang penyimpanan.</li>
   </ul>
 
   <h4>Definisi &amp; notasi</h4>
-  <p>Pengertian pokok yang dikunci di subbab ini ialah charge limits, dibaca persis dalam pakem kelompok Refrigerasi dan Tata Udara: psikrometri membaca kelembapan relatif dan titik embun udara. Istilah penyusunnya — charge limits — didefinisikan satu per satu sebelum dipakai, dan istilah yang mirip tetapi berlainan makna ditegaskan batasnya terhadap pokok tetangga di dalam mekanisme di balik charge limits. Notasi serta singkatan ditulis lengkap saat pertama kali muncul (nama besaran, simbol, dan satuannya bila ada), kemudian dipakai secara konsisten sampai akhir bab; lambang yang sama tidak dibiarkan bergeser arti antar subbab.</p>
+  <p>Segregasi silinder adalah pemisahan jarak atau pembatas fisik tahan api antar kelompok gas yang saling bereaksi berbahaya bila terjadi kebocoran serentak.</p>
 
   <h4>Rumus &amp; prosedur</h4>
-  <p>Rumus tumpuan subbab ini adalah pakem kelompok berikut: COP = efek refrigerasi dibagi kerja kompresor. Hubungan itu dipakai hanya setelah syarat pada data terpenuhi, bukan dihafal lepas dari konteks charge limits.</p>
-  <ul>
-    <li>Catat besaran yang diketahui dan yang ditanyakan pada charge limits, lengkap dengan satuan dan tandanya.</li>
-    <li>Tentukan kaidah dari pakem di atas yang syaratnya cocok dengan data; bila syaratnya tidak terpenuhi, kembali ke definisi pada label sebelumnya.</li>
-    <li>Ganti nilai ke dalam rumus selangkah demi selangkah — satu baris untuk satu operasi — supaya titik kekeliruan mudah dilacak.</li>
-    <li>Periksa hasil dengan taksiran kasar dan dengan memasukkannya kembali ke hubungan awal; hasil baru diterima bila kedua pemeriksaan itu lolos.</li>
-  </ul>
+  <p>Jarak pisah praktis antara tabung gas mudah terbakar dan tabung oksidator umumnya minimal 6 meter atau menggunakan dinding tahan api setinggi minimal 1,5 m.</p>
 
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh yang dikerjakan sampai tuntas memakai sebuah soal terstruktur tentang mekanisme di balik charge limits yang memuat charge limits: diketahui dan ditanyakan ditulis lebih dulu, pakem kompresi uap: kompresor, kondensor, katup ekspansi, evaporator diterapkan pada charge limits baris demi baris disertai alasan tiap langkah, dan hasil akhirnya ditafsirkan kembali ke bunyi soal — tidak berhenti pada angka.</p>
-  <ul>
-    <li>Soal tiruan: kerjakan kembali contoh dengan data pada charge limits diganti; selesaikan sebelum membuka pembahasan.</li>
-    <li>Soal ubahan: tukar besaran yang ditanyakan pada charge limits, lalu tunjukkan langkah mana yang berubah karenanya.</li>
-    <li>Soal penalaran: periksa pengerjaan teman yang disediakan di subbab ini, temukan baris pertamanya yang keliru, dan perbaiki dengan alasan tertulis.</li>
-  </ul>
+  <p>Contoh: Sebuah gudang perawatan menyimpan tabung R-290 bersebelahan langsung dengan tabung oksigen dan asetilena untuk pengelasan. Apa koreksi wajib yang harus dilakukan? Kunci jawaban: Pisahkan tabung R-290 ke area terpisah minimal 6 m atau pasang partisi dinding tahan api sesuai ketentuan K3. Latihan: Mengapa silinder yang jatuh tanpa tutup katup sangat berbahaya? Kunci jawaban: Bila leher katup patah, gas bertekanan tinggi keluar seketika dan mengubah silinder menjadi proyektil berkecepatan tinggi.</p>
 
   <h4>Batas Cakupan</h4>
-  <p>Di sini mekanisme di balik charge limits dibatasi pada pokok judul subbab ini saja. Ruang subbab sebelumnya ("Sejarah singkat pemahaman tentang charge limits") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
+  <p>Kapasitas maksimal tabung di dalam ruang tertutup juga dibatasi oleh klasifikasi proteksi kebakaran gedung setempat.</p>
 
   <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Sejarah singkat pemahaman tentang charge limits" sebagai bekal masuk; tanpa bekal itu, charge limits kehilangan titik berangkatnya. Sebagai subbab penutup bab, pokok ini merangkum bekal mekanisme di balik charge limits untuk dipakai pada bab berikutnya, "Bukti dan data mengenai refrigerant detector". Pada peta cabang Konversi Energi dan Termofluida, pokok ini bertumpu pada pakem ekspansi throttling berlangsung isentalpi dan menjadi prasyarat membaca pakem lain dalam bab yang sama.</p>
+  <p>Mengaitkan logistik penyimpanan refrigeran dengan keselamatan A3 di Bab 12.D.</p>
+
+  <h4>Kesalahan umum</h4>
+  <p>Meletakkan tabung refrigeran di luar ruangan tanpa kanopi pelindung sehingga panas matahari menaikkan tekanan melewati ambang rupture disc.</p>
+
+  </details>
+
+  <details>
+  <summary><h3>E. Penggunaan timbangan digital, pemindahan selang, dan pencatatan limbah</h3></summary>
+
+  <p><strong>Brief:</strong></p>
+
+  <h4>Tujuan</h4>
+  <p>Menerapkan teknik pengosongan selang servis bebas emisi serta pencatatan neraca massa refrigeran pada buku log (ISO, 2014, ISO 5149-4).</p>
+
+  <h4>Poin bahasan</h4>
+  <ul>
+    <li>Gunakan selang servis berlabel tekanan tinggi dengan katup bola penutup cepat (ball valve / low-loss fitting) di ujungnya.</li>
+    <li>Seluruh pemindahan refrigeran wajib ditimbang menggunakan timbangan digital presisi resolusi minimal 5 sampai 10 gram.</li>
+    <li>Setelah pengisian selesai, sisa cairan dalam selang harus dipindahkan ke sistem atau dipulihkan kembali sebelum melepas sambungan.</li>
+    <li>Setiap tabung berisi refrigeran terkontaminasi wajib diserahkan ke pengelola limbah berizin dengan bukti serah terima resmi (manifest).</li>
+    <li>Catatan neraca massa mencakup massa awal, massa ditambahkan, massa dipulihkan, dan selisih kebocoran.</li>
+  </ul>
+
+  <h4>Definisi &amp; notasi</h4>
+  <p>Low-loss fitting adalah katup cek otomatis pada ujung selang manifold yang menutup seketika saat dilepas dari port servis sehingga meminimalkan lepasan gas dan luka frostbite.</p>
+
+  <h4>Rumus &amp; prosedur</h4>
+  <p>Neraca massa refrigeran: Selisih_kebocoran = M_tambah - M_pulih (dalam periode audit tertentu, dipakai untuk menghitung laju kebocoran tahunan fasilitas).</p>
+
+  <h4>Contoh &amp; latihan</h4>
+  <p>Contoh: Pada suatu tahun, fasilitas menambahkan 15 kg refrigeran ke chiller bermuatan 100 kg tanpa pemulihan ulang. Berapa laju kebocoran tahunan? Kunci jawaban: (15 / 100) x 100 persen = 15 persen per tahun. Latihan: Jika ambang batas regulasi untuk wajib inspeksi perbaikan segera adalah 10 persen per tahun, apa status chiller tersebut? Kunci jawaban: Melampaui ambang batas; wajib dilakukan pencarian kebocoran menyeluruh dan perbaikan segera.</p>
+
+  <h4>Batas Cakupan</h4>
+  <p>Gasket karet (O-ring) di dalam ujung selang cepat aus; periksa sebelum dipakai agar tidak bocor di ulir manifold.</p>
+
+  <h4>Keterkaitan</h4>
+  <p>Menjadi data masukan langsung untuk buku log sistem pada Bab 16.</p>
+
+  <h4>Kesalahan umum</h4>
+  <p>Melepas selang sisi cairan tanpa menutup ball valve, menyemprotkan refrigeran cair ke tangan teknisi dan atmosfer.</p>
+
+  </details>
+
+  <details>
+  <summary><h3>F. Penanganan khusus pemulihan refrigeran campuran (zeotropik)</h3></summary>
+
+  <p><strong>Brief:</strong></p>
+
+  <h4>Tujuan</h4>
+  <p>Menjelaskan prosedur pengisian dan pemulihan khusus bagi refrigeran campuran seri 400 (seperti R-407C atau R-410A) agar komposisinya tidak bergeser (ASHRAE, 2024, Standard 34).</p>
+
+  <h4>Poin bahasan</h4>
+  <ul>
+    <li>Refrigeran campuran zeotropik (seri 400) terdiri atas dua atau lebih komponen dengan titik didih berbeda sehingga memiliki temperature glide.</li>
+    <li>Pengisian ke dalam sistem wajib dilakukan dalam fase cair (liquid charging) untuk menjaga proporsi komposisi sesuai pabrikan.</li>
+    <li>Saat melakukan pemulihan, fase cair dipulihkan terlebih dahulu sebelum fase uap untuk memperkecil fraksinasi.</li>
+    <li>Jika terjadi kebocoran besar di fase uap pada campuran dengan glide tinggi (misal R-407C), komposisi sisa di sistem dapat berubah sehingga disarankan mengosongkan dan mengisi ulang penuh.</li>
+    <li>Penggunaan katup difuser atau pembatas aliran diperlukan saat mengisi fase cair ke sisi hisap agar tidak menyebabkan liquid slugging pada kompresor.</li>
+  </ul>
+
+  <h4>Definisi &amp; notasi</h4>
+  <p>Fraksinasi adalah pemisahan komponen dalam refrigeran campuran akibat perbedaan laju penguapan atau kondensasi, mengubah tekanan kerja dan kapasitas unit.</p>
+
+  <h4>Rumus &amp; prosedur</h4>
+  <p>Temperature glide = T_dew_point - T_bubble_point pada tekanan konstan (sekitar 5 sampai 7 K untuk R-407C dan mendekati 0,1 K untuk R-410A).</p>
+
+  <h4>Contoh &amp; latihan</h4>
+  <p>Contoh: Teknisi mengisi ulang R-407C dari silinder dalam posisi tegak melalui katup uap karena takut merusak kompresor. Apa kesalahan termodinamika yang terjadi? Kunci jawaban: Komponen bertitik didih rendah keluar lebih cepat sebagai uap sehingga komposisi di dalam sistem maupun sisa tabung mengalami pergeseran (fraksinasi). Latihan: Bagaimana cara aman mengisi cairan ke jalur hisap sistem berjalan? Kunci jawaban: Gunakan katup ekspansi kecil (charging throttler) atau adapter difuser agar cairan menguap menjadi kabut gas sebelum masuk ke kompresor.</p>
+
+  <h4>Batas Cakupan</h4>
+  <p>Selalu periksa instruksi pabrikan mengenai orientasi tabung (tegak dengan dip tube vs terbalik) sebelum membuka katup cairan.</p>
+
+  <h4>Keterkaitan</h4>
+  <p>Menutup pembahasan praktik pemulihan di Bab 14 sebelum masuk ke keselamatan kerja panas dan LOTO di Bab 15.</p>
+
+  <h4>Kesalahan umum</h4>
+  <p>Mengisi 'top-up' sedikit refrigeran R-407C secara berulang pada unit yang bocor berbulan-bulan tanpa mengevaluasi perubahan komposisi.</p>
 
   </details>
 
 </details>
 
 <details>
-<summary><h2>Bab 15: Bukti dan data mengenai refrigerant detector</h2></summary>
+<summary><h2>Bab 15: Prosedur Kerja Panas, Lockout/Tagout, dan APD</h2></summary>
 
-<p><em>Konteks bab:</em> Bab ini merupakan satu rangkaian bahasan dalam buku "Standar dan Keselamatan Tata Udara: ASHRAE 15, ISO 5149" (Bidang Teknik Mesin, cabang Konversi Energi dan Termofluida, kelompok Refrigerasi dan Tata Udara). Isi bab bergerak melalui mekanisme refrigerant detector langkah demi langkah; Bukti, data, dan contoh pendukung refrigerant detector; Penerapan refrigerant detector pada kasus nyata; Salah tafsir yang lazim mengenai refrigerant detector. Uraian lengkapnya mengikuti Batas Cakupan buku yang tertulis pada awal berkas, dengan bukti dan data mengenai refrigerant detector sebagai benang merah bahasannya.</p>
+<p><strong>Catatan:</strong> Bab ini menguraikan kontrol keselamatan operasional bagi teknisi lapangan saat bekerja dengan nyala api brazing, energi listrik, tekanan tinggi, dan bahan kimia refrigeran.</p>
 
   <details>
-  <summary><h3>A. Mekanisme refrigerant detector langkah demi langkah</h3></summary>
+  <summary><h3>A. Izin kerja panas (hot work permit) dan pembersihan jalur nitrogen</h3></summary>
 
   <p><strong>Brief:</strong></p>
 
   <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan refrigerant detector secara tepat dalam rangkaian bukti dan data mengenai refrigerant detector. Tujuan ini terukur dari langkah tertulis yang lengkap pada soal setara mengenai refrigerant detector — bukan dari jawaban akhir yang ditebak tanpa alasan.</p>
+  <p>Menjelaskan persyaratan izin kerja panas serta teknik pembilasan nitrogen kering sebelum menyolder pipa refrigerasi (ISO, 2014, ISO 5149-4).</p>
 
   <h4>Poin bahasan</h4>
   <ul>
-    <li>Pokok mekanisme refrigerant detector langkah demi langkah dalam bukti dan data mengenai refrigerant detector</li>
-    <li>Kerangka: R32 berpotensi pemanasan global lebih rendah dari R134a; kerangka kerja terkait: psikrometri membaca kelembapan relatif dan titik embun udara</li>
-    <li>Fokus bahasan: besaran penentu hasil pada pokok ini</li>
+    <li>Pekerjaan brazing atau pemotongan dengan api terbuka pada instalasi aktif wajib menggunakan izin kerja panas tertulis (Hot Work Permit).</li>
+    <li>Sebelum pemanasan, sistem harus dikosongkan total dari refrigeran (recovery) dan dibilas dengan aliran nitrogen kering bertekanan rendah.</li>
+    <li>Pembilasan nitrogen mencegah terbentuknya kerak oksida tembaga di dalam pipa sekaligus menyingkirkan sisa uap refrigeran mudah terbakar maupun beracun.</li>
+    <li>Singkirkan seluruh bahan mudah terbakar (isolasi busa, karton, pelarut) minimal 10 sampai 11 meter atau lindungi dengan selimut tahan api.</li>
+    <li>Pengawas kebakaran (fire watch) wajib berjaga selama pekerjaan berlangsung hingga minimal 30 sampai 60 menit sesudah api dimatikan.</li>
   </ul>
 
   <h4>Definisi &amp; notasi</h4>
-  <p>Subbab ini membuka dengan menegaskan arti refrigerant detector sebagaimana dirumuskan pakem kelompok Refrigerasi dan Tata Udara: COP = efek refrigerasi dibagi kerja kompresor. Istilah penyusunnya — refrigerant detector — didefinisikan satu per satu sebelum dipakai, dan istilah yang mirip tetapi berlainan makna ditegaskan batasnya terhadap pokok tetangga di dalam bukti dan data mengenai refrigerant detector. Notasi serta singkatan ditulis lengkap saat pertama kali muncul (nama besaran, simbol, dan satuannya bila ada), kemudian dipakai secara konsisten sampai akhir bab; lambang yang sama tidak dibiarkan bergeser arti antar subbab.</p>
+  <p>Hot Work Permit adalah dokumen otorisasi keselamatan kerja yang memverifikasi bahwa risiko kebakaran dan ledakan telah dikendalikan sebelum nyala api diizinkan.</p>
 
   <h4>Rumus &amp; prosedur</h4>
-  <p>Kaidah hitung yang mengatur refrigerant detector diringkas oleh pakem kelompok berikut: chiller R134a berkinerja COP ±5,87 menurut studi SNI 6390:2020. Subbab ini menurunkan kaidah itu dari definisi, lalu memakainya dalam prosedur baku berikut.</p>
-  <ul>
-    <li>Berangkat dari definisi refrigerant detector pada label sebelumnya, tuliskan hubungan yang menghubungkan besaran diketahui dengan yang ditanyakan.</li>
-    <li>Susun data ke bentuk yang diminta kaidah (samakan satuan, rapikan tanda, kelompokkan suku sejenis bila ada).</li>
-    <li>Jalankan prosedur baris demi baris; di setiap pergantian baris, sebutkan kaidah yang dipakai agar pengerjaan dapat diaudit.</li>
-    <li>Nilai hasil dengan dua cara: taksiran kewajaran dan pengerjaan balik dari jawaban menuju data awal.</li>
-  </ul>
+  <p>Laju alir pembilasan nitrogen saat brazing dijaga lembut di kisaran 0,1 sampai 0,2 bar(g) (2 sampai 3 psi) agar tidak mendorong keluar cairan patri.</p>
 
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh terpandu pada subbab ini menuntaskan satu kasus refrigerant detector dari awal sampai akhir: rumusan soal, penerapan pakem psikrometri membaca kelembapan relatif dan titik embun udara pada refrigerant detector, sampai penafsiran hasil — setiap baris hitungan diberi keterangan kaidah yang sedang dipakai.</p>
-  <ul>
-    <li>Kerjakan soal dengan pola contoh tetapi data refrigerant detector yang baru; kunci hanya memuat hasil akhir, jadi langkah harus ditulis lengkap.</li>
-    <li>Buat satu soal setara tentang refrigerant detector dari konteks bab ini, tukarkan dengan pembaca lain, dan nilai pengerjaannya memakai daftar periksa subbab ini.</li>
-    <li>Tutup subbab dengan satu soal campuran yang memadukan subbab ini dengan subbab sebelumnya dalam bab yang sama.</li>
-  </ul>
+  <p>Contoh: Teknisi akan memotong pipa tembaga sistem R-32 menggunakan pemotong pipa (pipe cutter) tanpa api, lalu menyambungnya dengan brazing. Apakah pengosongan dan purging nitrogen tetap wajib? Kunci jawaban: Ya, pemotongan boleh tanpa api, namun tahap brazing tetap wajib bebas refrigeran dengan aliran nitrogen kering terus-menerus dan izin kerja panas. Latihan: Mengapa tidak boleh memanaskan pipa refrigeran dengan obor las saat masih ada sisa tekanan R-22 atau R-410A di dalamnya? Kunci jawaban: Panas tinggi mengurai refrigeran fluorokarbon menjadi gas beracun seperti hidrogen fluorida (HF) dan fosgen serta dapat memicu ledakan tekanan pipa.</p>
 
   <h4>Batas Cakupan</h4>
-  <p>Subbab ini hanya membahas pokok pada judulnya dalam bukti dan data mengenai refrigerant detector. Ruang subbab berikutnya ("Bukti, data, dan contoh pendukung refrigerant detector") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
+  <p>Penggunaan nitrogen wajib dilengkapi regulator tekanan yang berfungsi baik; menghubungkan langsung tabung nitrogen 200 bar ke pipa tembaga berakibat fatal.</p>
 
   <h4>Keterkaitan</h4>
-  <p>Sebagai subbab pembuka, refrigerant detector meletakkan bekal bagi seluruh rangkaian bukti dan data mengenai refrigerant detector. Ke depan, hasilnya diteruskan ke "Bukti, data, dan contoh pendukung refrigerant detector", yang memakai pokok ini sebagai langkah awal pengerjaannya. Kedudukan subbab ini pada cabang Konversi Energi dan Termofluida ditopang oleh pakem beban pendinginan dinyatakan dalam ton refrigerasi; dari simpul itulah jalur belajar diteruskan ke pokok lain yang memakai hasil refrigerant detector sebagai bahan mentahnya.</p>
+  <p>Melengkapi metode penyambungan bebas api di Bab 12.C.</p>
 
   <h4>Kesalahan umum</h4>
-  <p>Notasi pada refrigerant detector rawan disalahbaca ketika lambang yang sama dipakai untuk dua makna berbeda saat konteksnya bergeser di dalam bukti dan data mengenai refrigerant detector. Subbab ini menegaskan kembali arti tiap lambang saat pertama muncul, menekankan pakem chiller R134a berkinerja COP ±5,87 menurut studi SNI 6390:2020, dan menutup dengan daftar kekeliruan tulis yang wajib dihindari pembaca.</p>
+  <p>Hanya membuang tekanan hingga jarum manifold menunjukkan nol tanpa membilas sisa uap refrigeran yang masih larut dalam oli kompresor.</p>
 
   </details>
 
   <details>
-  <summary><h3>B. Bukti, data, dan contoh pendukung refrigerant detector</h3></summary>
+  <summary><h3>B. Isolasi energi berbahaya dengan Lockout/Tagout (LOTO)</h3></summary>
 
   <p><strong>Brief:</strong></p>
 
   <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan refrigerant detector secara tepat dalam rangkaian bukti dan data mengenai refrigerant detector. Pada akhir subbab, pembaca sanggup membedakan refrigerant detector dari pokok tetangga dalam bab yang sama dan memilih pendekatan yang tepat untuk masing-masing di dalam bukti dan data mengenai refrigerant detector.</p>
+  <p>Menerapkan enam langkah baku Lockout/Tagout (LOTO) pada sumber daya listrik, tekanan, dan mekanis peralatan HVAC (ASHRAE, 2024, Standard 15).</p>
 
   <h4>Poin bahasan</h4>
   <ul>
-    <li>Pokok bukti dalam bukti dan data mengenai refrigerant detector</li>
-    <li>Pokok data pada subbab ini</li>
-    <li>Pokok dan contoh pendukung refrigerant detector pada subbab ini</li>
-    <li>Kerangka: ekspansi throttling berlangsung isentalpi; kerangka kerja terkait: kompresi uap: kompresor, kondensor, katup ekspansi, evaporator</li>
-    <li>Fokus bahasan: penerapannya pada contoh dalam bab yang sama</li>
+    <li>Energi berbahaya pada sistem tata udara mencakup tegangan listrik (1 fase/3 fase), tekanan refrigeran tersimpan, energi mekanis kipas berputar, dan suhu ekstrem.</li>
+    <li>Setiap teknisi wajib memasang gembok pribadi (lock) dan label peringatan (tag) masing-masing pada pemutus arus (disconnect switch).</li>
+    <li>Tagout tidak pernah menggantikan fungsi fisik penguncian padlock bila alat pemutus mampu digembok.</li>
+    <li>Uji coba nol energi (Try Out / verification) wajib dilakukan dengan menekan tombol start serta mengukur tegangan antar fasa dan ground dengan multimeter teruji.</li>
+    <li>Hanya pemilik gembok yang boleh melepas gembok dan tag miliknya setelah area kerja dinyatakan aman.</li>
   </ul>
 
   <h4>Definisi &amp; notasi</h4>
-  <p>Definisi kerja yang dipakai sejak subbab ini: refrigerant detector dipahami mengikuti pakem kelompok Refrigerasi dan Tata Udara — ekspansi throttling berlangsung isentalpi. Istilah penyusunnya — refrigerant detector — didefinisikan satu per satu sebelum dipakai, dan istilah yang mirip tetapi berlainan makna ditegaskan batasnya terhadap pokok tetangga di dalam bukti dan data mengenai refrigerant detector. Notasi serta singkatan ditulis lengkap saat pertama kali muncul (nama besaran, simbol, dan satuannya bila ada), kemudian dipakai secara konsisten sampai akhir bab; lambang yang sama tidak dibiarkan bergeser arti antar subbab.</p>
+  <p>LOTO adalah praktik keselamatan yang mencegah pengaktifan tak terduga (unexpected energization) mesin atau pelepasan energi tersimpan selama perawatan.</p>
 
   <h4>Rumus &amp; prosedur</h4>
-  <p>Prosedur pada refrigerant detector bertumpu pada pakem kelompok ini: R32 berpotensi pemanasan global lebih rendah dari R134a. Setiap pemakaiannya ditulis sebagai urutan langkah yang dapat diperiksa ulang oleh pembaca lain.</p>
-  <ul>
-    <li>Tulis ulang soal refrigerant detector dengan kalimat sendiri: apa datanya, apa yang dicari.</li>
-    <li>Periksa syarat berlakunya pakem pada data tersebut dan tuliskan alasan pemilihan kaidahnya di tepi pengerjaan.</li>
-    <li>Kerjakan substitusi tahap demi tahap tanpa melompat baris, jaga konsistensi satuan dan tanda pada setiap baris.</li>
-    <li>Tutup dengan uji balik: cocokkan hasil terhadap taksiran awal dan terhadap bunyi pertanyaan semula.</li>
-  </ul>
+  <p>Urutan enam langkah LOTO: Persiapan -> Pemadaman -> Isolasi -> Pemasangan Lock/Tag -> Pelepasan Energi Tersimpan -> Verifikasi Nol Energi.</p>
 
   <h4>Contoh &amp; latihan</h4>
-  <p>Satu contoh penuh membuka subbab ini: dari situasi bukti dan data mengenai refrigerant detector diambil kasus yang memuat refrigerant detector, lalu refrigerant detector dikerjakan mengikuti pakem COP = efek refrigerasi dibagi kerja kompresor sampai diperoleh hasil yang ditafsirkan maknanya dalam situasi tersebut.</p>
-  <ul>
-    <li>Latihan meniru: selesaikan kasus sejajar dengan mengganti data refrigerant detector dari contoh, tanpa mengubah urutan langkahnya.</li>
-    <li>Latihan mengubah: susun ulang kasusnya sehingga refrigerant detector harus dimulai dari besaran yang berbeda, dan jelaskan penyesuaian langkahnya.</li>
-    <li>Latihan menilai: bandingkan dua pengerjaan yang sama-sama sampai ke jawaban; tentukan mana yang alasannya sah dan tulis dasar penilaiannya.</li>
-  </ul>
+  <p>Contoh: Dua teknisi berbeda bekerja pada satu unit chiller; Teknisi A memperbaiki pompa air, Teknisi B memeriksa panel kompresor. Bagaimana cara pemasangan gembok yang benar? Kunci jawaban: Gunakan pengait multi-gembok (lockout hasp) pada disconnect switch utama sehingga kedua teknisi memasang gembok pribadi masing-masing; daya tidak dapat dinyalakan kembali sebelum keduanya selesai dan melepas gemboknya. Latihan: Mengapa pemeriksaan dengan multimeter wajib memakai prinsip test-before-touch (uji alat di sumber bertegangan diketahui -> ukur target -> uji ulang alat)? Kunci jawaban: Untuk memastikan multimeter tidak rusak atau kehabisan baterai saat menampilkan pembacaan nol volt.</p>
 
   <h4>Batas Cakupan</h4>
-  <p>Ruang lingkup subbab ini ialah pokok judulnya di dalam bukti dan data mengenai refrigerant detector. Ruang subbab sebelumnya ("Mekanisme refrigerant detector langkah demi langkah") dan subbab berikutnya ("Penerapan refrigerant detector pada kasus nyata") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
+  <p>Kapasitor penggerak motor dan variable frequency drive (VFD) tetap menyimpan muatan DC berbahaya selama beberapa menit setelah listrik utama diputus.</p>
 
   <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Mekanisme refrigerant detector langkah demi langkah" sebagai bekal masuk; tanpa bekal itu, refrigerant detector kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Penerapan refrigerant detector pada kasus nyata", yang memakai pokok ini sebagai langkah awal pengerjaannya. Dalam susunan cabang Konversi Energi dan Termofluida, subbab ini menempati simpul yang menghubungkan bukti dan data mengenai refrigerant detector dengan pakem chiller R134a berkinerja COP ±5,87 menurut studi SNI 6390:2020; menguasainya membuat pakem-pakem tetangga dalam bab ini terbaca sebagai satu kesatuan.</p>
-
-  </details>
-
-  <details>
-  <summary><h3>C. Penerapan refrigerant detector pada kasus nyata</h3></summary>
-
-  <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan refrigerant detector secara tepat dalam rangkaian bukti dan data mengenai refrigerant detector. Keberhasilan subbab ini tampak ketika pembaca mengerjakan ulang pokok refrigerant detector tanpa membuka contoh dan mampu menyebutkan syarat yang membuat pengerjaannya sah.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok penerapan refrigerant detector pada kasus nyata dalam bukti dan data mengenai refrigerant detector</li>
-    <li>Kerangka: ekspansi throttling berlangsung isentalpi; dimensi hitung terkait: R32 berpotensi pemanasan global lebih rendah dari R134a</li>
-    <li>Fokus bahasan: kesalahan tafsir yang paling sering muncul pada pokok ini</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Definisi kerja yang dipakai sejak subbab ini: refrigerant detector dipahami mengikuti pakem kelompok Refrigerasi dan Tata Udara — beban pendinginan dinyatakan dalam ton refrigerasi. Istilah penyusunnya — refrigerant detector — didefinisikan satu per satu sebelum dipakai, dan istilah yang mirip tetapi berlainan makna ditegaskan batasnya terhadap pokok tetangga di dalam bukti dan data mengenai refrigerant detector. Notasi serta singkatan ditulis lengkap saat pertama kali muncul (nama besaran, simbol, dan satuannya bila ada), kemudian dipakai secara konsisten sampai akhir bab; lambang yang sama tidak dibiarkan bergeser arti antar subbab.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Prosedur pada refrigerant detector bertumpu pada pakem kelompok ini: ekspansi throttling berlangsung isentalpi. Setiap pemakaiannya ditulis sebagai urutan langkah yang dapat diperiksa ulang oleh pembaca lain.</p>
-  <ul>
-    <li>Tulis ulang soal refrigerant detector dengan kalimat sendiri: apa datanya, apa yang dicari.</li>
-    <li>Periksa syarat berlakunya pakem pada data tersebut dan tuliskan alasan pemilihan kaidahnya di tepi pengerjaan.</li>
-    <li>Kerjakan substitusi tahap demi tahap tanpa melompat baris, jaga konsistensi satuan dan tanda pada setiap baris.</li>
-    <li>Tutup dengan uji balik: cocokkan hasil terhadap taksiran awal dan terhadap bunyi pertanyaan semula.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Satu contoh penuh membuka subbab ini: dari situasi bukti dan data mengenai refrigerant detector diambil kasus yang memuat refrigerant detector, lalu refrigerant detector dikerjakan mengikuti pakem kompresi uap: kompresor, kondensor, katup ekspansi, evaporator sampai diperoleh hasil yang ditafsirkan maknanya dalam situasi tersebut.</p>
-  <ul>
-    <li>Latihan meniru: selesaikan kasus sejajar dengan mengganti data refrigerant detector dari contoh, tanpa mengubah urutan langkahnya.</li>
-    <li>Latihan mengubah: susun ulang kasusnya sehingga refrigerant detector harus dimulai dari besaran yang berbeda, dan jelaskan penyesuaian langkahnya.</li>
-    <li>Latihan menilai: bandingkan dua pengerjaan yang sama-sama sampai ke jawaban; tentukan mana yang alasannya sah dan tulis dasar penilaiannya.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Subbab ini hanya membahas pokok pada judulnya dalam bukti dan data mengenai refrigerant detector. Ruang subbab sebelumnya ("Bukti, data, dan contoh pendukung refrigerant detector") dan subbab berikutnya ("Salah tafsir yang lazim mengenai refrigerant detector") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Bukti, data, dan contoh pendukung refrigerant detector" sebagai bekal masuk; tanpa bekal itu, refrigerant detector kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Salah tafsir yang lazim mengenai refrigerant detector", yang memakai pokok ini sebagai langkah awal pengerjaannya. Dalam susunan cabang Konversi Energi dan Termofluida, subbab ini menempati simpul yang menghubungkan bukti dan data mengenai refrigerant detector dengan pakem COP = efek refrigerasi dibagi kerja kompresor; menguasainya membuat pakem-pakem tetangga dalam bab ini terbaca sebagai satu kesatuan.</p>
+  <p>Berhubungan langsung dengan isolasi segmen tekanan tinggi di Bab 11.E.</p>
 
   <h4>Kesalahan umum</h4>
-  <p>Pada refrigerant detector, kekeliruan khas pembaca adalah tertukar antara refrigerant detector dan pokok tetangga dalam bab yang sama, serta lalai menuliskan satuan atau tanda pada hasil antara. Karena itu subbab ini meletakkan dua pengerjaan berdampingan — yang keliru dan yang benar — dan meminta pembaca menemukan baris pertama yang menyimpang sebelum membaca perbaikannya.</p>
+  <p>Meminta bantuan rekan teknisi untuk sekadar 'menjaga' sakelar panel tetap OFF tanpa memasang gembok pengaman.</p>
 
   </details>
 
   <details>
-  <summary><h3>D. Salah tafsir yang lazim mengenai refrigerant detector</h3></summary>
+  <summary><h3>C. Pemilihan Alat Pelindung Diri (APD) berdasarkan jenis bahaya</h3></summary>
 
   <p><strong>Brief:</strong></p>
 
   <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan refrigerant detector secara tepat dalam rangkaian bukti dan data mengenai refrigerant detector. Pembaca dinyatakan tuntas bila sanggup memeriksa kewajaran hasil refrigerant detector dan menunjukkan letak kekeliruan pada pengerjaan yang sengaja dibuat menyimpang.</p>
+  <p>Menentukan spesifikasi Alat Pelindung Diri (APD) wajib untuk aktivitas penanganan refrigeran, pengelasan, dan kelistrikan HVAC (ISO, 2014, ISO 5149-4).</p>
 
   <h4>Poin bahasan</h4>
   <ul>
-    <li>Pokok salah tafsir yang lazim mengenai refrigerant detector dalam bukti dan data mengenai refrigerant detector</li>
-    <li>Kerangka: R32 berpotensi pemanasan global lebih rendah dari R134a; kerangka kerja terkait: psikrometri membaca kelembapan relatif dan titik embun udara</li>
-    <li>Fokus bahasan: butir yang diteruskan dari pokok ini ke subbab berikutnya</li>
+    <li>Penanganan refrigeran cair membutuhkan kacamata keselamatan rapat (chemical splash goggles) atau pelindung wajah penuh (face shield) serta sarung tangan anti-dingin kedap air.</li>
+    <li>Sarung tangan katun biasa dilarang karena menyerap cairan refrigeran sehingga memperpanjang kontak dingin dan memperparah frostbite.</li>
+    <li>Bekerja pada panel listrik bertegangan (hanya untuk pengukuran diagnosis) memerlukan sarung tangan isolasi tegangan sesuai kelas serta pakaian tahan percikan busur (arc-rated) bila berisiko tinggi.</li>
+    <li>Selama brazing, wajib mengenakan kacamata las bertingkat gelap (shade 5), sarung tangan kulit tahan panas, dan baju lengan panjang serat alami (katun/FR).</li>
+    <li>Sepatu keselamatan berujung baja/komposit dan sol anti-selip wajib digunakan di ruang mesin serta area atap.</li>
   </ul>
 
   <h4>Definisi &amp; notasi</h4>
-  <p>Pengertian pokok yang dikunci di subbab ini ialah refrigerant detector, dibaca persis dalam pakem kelompok Refrigerasi dan Tata Udara: ekspansi throttling berlangsung isentalpi. Pembaca dikenalkan pada kosakata pokoknya — refrigerant detector — beserta notasi penulisannya sebelum masuk ke pengerjaan. Bila satu lambang muncul dalam dua konteks di bukti dan data mengenai refrigerant detector, perbedaannya ditandai secara eksplisit agar tidak terbawa keliru ke subbab berikutnya.</p>
+  <p>Frostbite kontak langsung terjadi saat cairan refrigeran menguap pada suhu -26 derajat C hingga -78 derajat C tepat di permukaan kulit atau kornea mata.</p>
 
   <h4>Rumus &amp; prosedur</h4>
-  <p>Rumus tumpuan subbab ini adalah pakem kelompok berikut: COP = efek refrigerasi dibagi kerja kompresor. Hubungan itu dipakai hanya setelah syarat pada data terpenuhi, bukan dihafal lepas dari konteks refrigerant detector.</p>
-  <ul>
-    <li>Catat besaran yang diketahui dan yang ditanyakan pada refrigerant detector, lengkap dengan satuan dan tandanya.</li>
-    <li>Tentukan kaidah dari pakem di atas yang syaratnya cocok dengan data; bila syaratnya tidak terpenuhi, kembali ke definisi pada label sebelumnya.</li>
-    <li>Ganti nilai ke dalam rumus selangkah demi selangkah — satu baris untuk satu operasi — supaya titik kekeliruan mudah dilacak.</li>
-    <li>Periksa hasil dengan taksiran kasar dan dengan memasukkannya kembali ke hubungan awal; hasil baru diterima bila kedua pemeriksaan itu lolos.</li>
-  </ul>
+  <p>Tingkat perlindungan mata: kacamata bening standar tidak cukup untuk menyambung/melepas selang cairan; gunakan goggles ANSI Z87.1+ untuk proteksi cipratan ke segala arah.</p>
 
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh yang dikerjakan sampai tuntas memakai sebuah soal terstruktur tentang bukti dan data mengenai refrigerant detector yang memuat refrigerant detector: diketahui dan ditanyakan ditulis lebih dulu, pakem chiller R134a berkinerja COP ±5,87 menurut studi SNI 6390:2020 diterapkan pada refrigerant detector baris demi baris disertai alasan tiap langkah, dan hasil akhirnya ditafsirkan kembali ke bunyi soal — tidak berhenti pada angka.</p>
-  <ul>
-    <li>Soal tiruan: kerjakan kembali contoh dengan data pada refrigerant detector diganti; selesaikan sebelum membuka pembahasan.</li>
-    <li>Soal ubahan: tukar besaran yang ditanyakan pada refrigerant detector, lalu tunjukkan langkah mana yang berubah karenanya.</li>
-    <li>Soal penalaran: periksa pengerjaan teman yang disediakan di subbab ini, temukan baris pertamanya yang keliru, dan perbaiki dengan alasan tertulis.</li>
-  </ul>
+  <p>Contoh: Seorang teknisi harus melepas manifold selang cairan dari katup servis chiller bertekanan tinggi. APD tangan dan mata apa yang paling tepat? Kunci jawaban: Sarung tangan kulit/nitril tebal berinsulasi anti-frostbite dan kacamata goggles rapat atau face shield. Latihan: Mengapa baju berbahan poliester atau nilon berbahaya dipakai saat melakukan brazing? Kunci jawaban: Bahan sintetis mudah meleleh dan menempel pada kulit bila terkena percikan api atau logam panas.</p>
 
   <h4>Batas Cakupan</h4>
-  <p>Ruang lingkup subbab ini ialah pokok judulnya di dalam bukti dan data mengenai refrigerant detector. Ruang subbab sebelumnya ("Penerapan refrigerant detector pada kasus nyata") dan subbab berikutnya ("Sejarah singkat pemahaman tentang refrigerant detector") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
+  <p>APD merupakan lapisan pertahanan terakhir (hierarchy of controls) setelah eliminasi, substitusi, rekayasa teknik, dan prosedur administratif.</p>
 
   <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Penerapan refrigerant detector pada kasus nyata" sebagai bekal masuk; tanpa bekal itu, refrigerant detector kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Sejarah singkat pemahaman tentang refrigerant detector", yang memakai pokok ini sebagai langkah awal pengerjaannya. Pada peta cabang Konversi Energi dan Termofluida, pokok ini bertumpu pada pakem kompresi uap: kompresor, kondensor, katup ekspansi, evaporator dan menjadi prasyarat membaca pakem lain dalam bab yang sama.</p>
+  <p>Melengkapi perlengkapan darurat amonia di Bab 10.E dan hidrokarbon di Bab 12.E.</p>
 
   <h4>Kesalahan umum</h4>
-  <p>Kekeliruan yang paling sering muncul pada refrigerant detector ialah melompat ke hitungan sebelum memeriksa syarat kaidah yang dipakai (COP = efek refrigerasi dibagi kerja kompresor); hasilnya tampak rapi padahal tidak berlaku. Subbab ini menandai titik periksa syarat itu secara eksplisit dan menampilkan satu pengerjaan keliru yang lalu diperbaiki baris demi baris.</p>
+  <p>Menjepit kacamata pengaman di atas dahi selama mengisi refrigeran dengan alasan mengganggu penglihatan jarum manifold.</p>
 
   </details>
 
   <details>
-  <summary><h3>E. Sejarah singkat pemahaman tentang refrigerant detector</h3></summary>
+  <summary><h3>D. Keselamatan kerja di ruang terbatas (confined space) dan atap</h3></summary>
 
   <p><strong>Brief:</strong></p>
 
   <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan refrigerant detector secara tepat dalam rangkaian bukti dan data mengenai refrigerant detector. Keberhasilan subbab ini tampak ketika pembaca mengerjakan ulang pokok refrigerant detector tanpa membuka contoh dan mampu menyebutkan syarat yang membuat pengerjaannya sah.</p>
+  <p>Mengidentifikasi bahaya ruang terbatas seperti ruang pompa bawah tanah, plenum besar, dan area kondensor atap beserta prosedur izin masuk (ASHRAE, 2024, Standard 15).</p>
 
   <h4>Poin bahasan</h4>
   <ul>
-    <li>Pokok sejarah singkat pemahaman tentang refrigerant detector dalam bukti dan data mengenai refrigerant detector</li>
-    <li>Kerangka: COP = efek refrigerasi dibagi kerja kompresor; kerangka kerja terkait: beban pendinginan dinyatakan dalam ton refrigerasi</li>
-    <li>Fokus bahasan: butir yang diteruskan dari pokok ini ke subbab berikutnya</li>
+    <li>Ruang terbatas (confined space) memiliki bukaan keluar-masuk terbatas, tidak dirancang untuk hunian terus-menerus, dan berpotensi mengandung atmosfer berbahaya.</li>
+    <li>Uji kualitas udara (oksigen 19,5 sampai 23,5 persen, LEL di bawah 10 persen, gas beracun seperti CO/H2S/NH3) wajib dilakukan sebelum pekerja masuk.</li>
+    <li>Wajib tersedia pengawas luar (standby attendant) yang terus berkomunikasi dengan pekerja di dalam ruang terbatas.</li>
+    <li>Untuk pekerjaan atap (ketinggian di atas 1,8 sampai 2,0 m), gunakan sistem pencegah jatuh seperti guardrail atau full-body harness bertali pengait.</li>
+    <li>Akses tangga dan area sekitar kondensor harus bebas dari oli tumpah dan kabel melintang.</li>
   </ul>
 
   <h4>Definisi &amp; notasi</h4>
-  <p>Subbab ini membuka dengan menegaskan arti refrigerant detector sebagaimana dirumuskan pakem kelompok Refrigerasi dan Tata Udara: chiller R134a berkinerja COP ±5,87 menurut studi SNI 6390:2020. Unsur istilah yang menyusunnya (refrigerant detector) diurai lebih dulu, sebab kekeliruan pada bukti dan data mengenai refrigerant detector umumnya berawal dari istilah yang tertukar. Setiap lambang diperkenalkan bersama nama besaran dan satuannya, lalu dipertahankan maknanya sampai bab berakhir.</p>
+  <p>Confined space entry permit adalah izin tertulis yang menetapkan syarat pengujian atmosfer, ventilasi kontinu, dan rencana penyelamatan sebelum memasuki area tertutup.</p>
 
   <h4>Rumus &amp; prosedur</h4>
-  <p>Kaidah hitung yang mengatur refrigerant detector diringkas oleh pakem kelompok berikut: psikrometri membaca kelembapan relatif dan titik embun udara. Subbab ini menurunkan kaidah itu dari definisi, lalu memakainya dalam prosedur baku berikut.</p>
-  <ul>
-    <li>Berangkat dari definisi refrigerant detector pada label sebelumnya, tuliskan hubungan yang menghubungkan besaran diketahui dengan yang ditanyakan.</li>
-    <li>Susun data ke bentuk yang diminta kaidah (samakan satuan, rapikan tanda, kelompokkan suku sejenis bila ada).</li>
-    <li>Jalankan prosedur baris demi baris; di setiap pergantian baris, sebutkan kaidah yang dipakai agar pengerjaan dapat diaudit.</li>
-    <li>Nilai hasil dengan dua cara: taksiran kewajaran dan pengerjaan balik dari jawaban menuju data awal.</li>
-  </ul>
+  <p>Batas atmosfer aman masuk ruang terbatas tanpa SCBA: 19,5% <= O2 <= 23,5%, gas mudah terbakar < 10% LFL, dan toksik di bawah PEL/TLV.</p>
 
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh terpandu pada subbab ini menuntaskan satu kasus refrigerant detector dari awal sampai akhir: rumusan soal, penerapan pakem beban pendinginan dinyatakan dalam ton refrigerasi pada refrigerant detector, sampai penafsiran hasil — setiap baris hitungan diberi keterangan kaidah yang sedang dipakai.</p>
-  <ul>
-    <li>Kerjakan soal dengan pola contoh tetapi data refrigerant detector yang baru; kunci hanya memuat hasil akhir, jadi langkah harus ditulis lengkap.</li>
-    <li>Buat satu soal setara tentang refrigerant detector dari konteks bab ini, tukarkan dengan pembaca lain, dan nilai pengerjaannya memakai daftar periksa subbab ini.</li>
-    <li>Tutup subbab dengan satu soal campuran yang memadukan subbab ini dengan subbab sebelumnya dalam bab yang sama.</li>
-  </ul>
+  <p>Contoh: Teknisi akan memeriksa katup VRF di atas plafon ruang mekanikal tertutup yang minim ventilasi. Hasil gas detector menunjukkan O2 = 18,4 persen. Bolehkah masuk? Kunci jawaban: Dilarang masuk; konsentrasi oksigen di bawah batas aman 19,5 persen. Lakukan ventilasi paksa dengan blower udara segar dan ukur ulang hingga stabil di kisaran 20,9 persen sebelum diizinkan masuk. Latihan: Mengapa pengawas luar dilarang ikut masuk ke ruang terbatas bila pekerja di dalam pingsan tanpa membawa peralatan penyelamat? Kunci jawaban: Banyak kematian terjadi pada penyelamat kedua yang langsung masuk tanpa proteksi pernapasan ke atmosfer defisiensi oksigen.</p>
 
   <h4>Batas Cakupan</h4>
-  <p>Subbab ini hanya membahas pokok pada judulnya dalam bukti dan data mengenai refrigerant detector. Ruang subbab sebelumnya ("Salah tafsir yang lazim mengenai refrigerant detector") dan subbab berikutnya ("Perbandingan dengan pendekatan lain dalam refrigerant detector") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
+  <p>Perhitungan titik angkur tali pengaman jatuh wajib mengikuti standar K3 ketinggian setempat.</p>
 
   <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Salah tafsir yang lazim mengenai refrigerant detector" sebagai bekal masuk; tanpa bekal itu, refrigerant detector kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Perbandingan dengan pendekatan lain dalam refrigerant detector", yang memakai pokok ini sebagai langkah awal pengerjaannya. Kedudukan subbab ini pada cabang Konversi Energi dan Termofluida ditopang oleh pakem COP = efek refrigerasi dibagi kerja kompresor; dari simpul itulah jalur belajar diteruskan ke pokok lain yang memakai hasil refrigerant detector sebagai bahan mentahnya.</p>
+  <p>Memperluas risiko asfiksia CO2 Bab 11.D ke kondisi kerja ruang terbatas.</p>
+
+  <h4>Kesalahan umum</h4>
+  <p>Menghirup udara secara sekilas untuk menebak apakah ruangan bawah tanah aman dimasuki tanpa memakai multi-gas detector.</p>
 
   </details>
 
   <details>
-  <summary><h3>F. Perbandingan dengan pendekatan lain dalam refrigerant detector</h3></summary>
+  <summary><h3>E. Penanganan kecelakaan darurat, pertolongan pertama, dan pelaporan insiden</h3></summary>
 
   <p><strong>Brief:</strong></p>
 
   <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan refrigerant detector secara tepat dalam rangkaian bukti dan data mengenai refrigerant detector. Pembaca dinyatakan tuntas bila sanggup memeriksa kewajaran hasil refrigerant detector dan menunjukkan letak kekeliruan pada pengerjaan yang sengaja dibuat menyimpang.</p>
+  <p>Menyusun tindakan tanggap darurat cepat untuk paparan mata/kulit refrigeran, sesak napas, dan kebakaran ringan di lokasi kerja (ISO, 2014, ISO 5149-4).</p>
 
   <h4>Poin bahasan</h4>
   <ul>
-    <li>Pokok perbandingan dengan pendekatan lain dalam refrigerant detector dalam bukti dan data mengenai refrigerant detector</li>
-    <li>Kerangka: psikrometri membaca kelembapan relatif dan titik embun udara; kerangka kerja terkait: chiller R134a berkinerja COP ±5,87 menurut studi SNI 6390:2020</li>
-    <li>Fokus bahasan: batas penggunaannya di luar konteks bab ini</li>
+    <li>Bila cairan refrigeran mengenai mata, segera bilas dengan air mengalir lembut selama minimal 15 menit dan rujuk ke tenaga medis.</li>
+    <li>Untuk luka bakar dingin (frostbite) pada kulit, hangatkan perlahan dengan air hangat suhu tubuh (tidak panas) dan jangan digosok.</li>
+    <li>Bila pekerja menghirup uap refrigeran tinggi atau menunjukkan gejala pusing dan mual, segera pindahkan ke udara segar dan hubungi layanan medis.</li>
+    <li>Jangan melakukan pijat dada atau menggosok area kulit melepuh akibat pembekuan cepat.</li>
+    <li>Setiap insiden, kecelakaan kecil, atau nyaris celaka (near-miss) wajib dicatat dan diselidiki akar penyebabnya untuk mencegah kejadian berulang.</li>
   </ul>
 
   <h4>Definisi &amp; notasi</h4>
-  <p>Subbab ini membuka dengan menegaskan arti refrigerant detector sebagaimana dirumuskan pakem kelompok Refrigerasi dan Tata Udara: psikrometri membaca kelembapan relatif dan titik embun udara. Unsur istilah yang menyusunnya (refrigerant detector) diurai lebih dulu, sebab kekeliruan pada bukti dan data mengenai refrigerant detector umumnya berawal dari istilah yang tertukar. Setiap lambang diperkenalkan bersama nama besaran dan satuannya, lalu dipertahankan maknanya sampai bab berakhir.</p>
+  <p>Near-miss adalah kejadian tak terduga yang tidak menimbulkan cedera atau kerusakan saat itu, tetapi berpotensi menyebabkan kecelakaan serius bila tidak dikoreksi.</p>
 
   <h4>Rumus &amp; prosedur</h4>
-  <p>Kaidah hitung yang mengatur refrigerant detector diringkas oleh pakem kelompok berikut: COP = efek refrigerasi dibagi kerja kompresor. Subbab ini menurunkan kaidah itu dari definisi, lalu memakainya dalam prosedur baku berikut.</p>
-  <ul>
-    <li>Berangkat dari definisi refrigerant detector pada label sebelumnya, tuliskan hubungan yang menghubungkan besaran diketahui dengan yang ditanyakan.</li>
-    <li>Susun data ke bentuk yang diminta kaidah (samakan satuan, rapikan tanda, kelompokkan suku sejenis bila ada).</li>
-    <li>Jalankan prosedur baris demi baris; di setiap pergantian baris, sebutkan kaidah yang dipakai agar pengerjaan dapat diaudit.</li>
-    <li>Nilai hasil dengan dua cara: taksiran kewajaran dan pengerjaan balik dari jawaban menuju data awal.</li>
-  </ul>
+  <p>Prinsip respons darurat lokasi: Assess (amankan diri dan area) -> Alert (bunyikan alarm/panggil bantuan) -> Assist (pertolongan pertama sesuai SDS) -> Report (dokumentasikan).</p>
 
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh terpandu pada subbab ini menuntaskan satu kasus refrigerant detector dari awal sampai akhir: rumusan soal, penerapan pakem ekspansi throttling berlangsung isentalpi pada refrigerant detector, sampai penafsiran hasil — setiap baris hitungan diberi keterangan kaidah yang sedang dipakai.</p>
-  <ul>
-    <li>Kerjakan soal dengan pola contoh tetapi data refrigerant detector yang baru; kunci hanya memuat hasil akhir, jadi langkah harus ditulis lengkap.</li>
-    <li>Buat satu soal setara tentang refrigerant detector dari konteks bab ini, tukarkan dengan pembaca lain, dan nilai pengerjaannya memakai daftar periksa subbab ini.</li>
-    <li>Tutup subbab dengan satu soal campuran yang memadukan subbab ini dengan subbab sebelumnya dalam bab yang sama.</li>
-  </ul>
+  <p>Contoh: Percikan R-410A cair mengenai lengan bawah teknisi sehingga kulit memutih dan terasa kaku. Apa tindakan pertolongan pertama yang benar? Kunci jawaban: Lepas pakaian/perhiasan yang menekan dengan hati-hati, bilas perlahan dengan air hangat suhu ruang/tubuh (sekitar 37 sampai 40 derajat C), tutup dengan kasa bersih kering, dan segera bawa ke fasilitas medis. Latihan: Mengapa melaporkan insiden near-miss kebocoran selang tanpa korban tetap penting? Kunci jawaban: Memberikan data awal untuk mengganti selang aus di seluruh tim sebelum terjadi insiden frostbite atau ledakan.</p>
 
   <h4>Batas Cakupan</h4>
-  <p>Ruang lingkup subbab ini ialah pokok judulnya di dalam bukti dan data mengenai refrigerant detector. Ruang subbab sebelumnya ("Sejarah singkat pemahaman tentang refrigerant detector") dan subbab berikutnya ("Sintesis sementara mengenai refrigerant detector") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
+  <p>Simpan salinan Lembar Data Keselamatan (SDS) terbaru di ruang mesin dan mobil servis sebagai rujukan cepat bagi petugas medis.</p>
 
   <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Sejarah singkat pemahaman tentang refrigerant detector" sebagai bekal masuk; tanpa bekal itu, refrigerant detector kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Sintesis sementara mengenai refrigerant detector", yang memakai pokok ini sebagai langkah awal pengerjaannya. Kedudukan subbab ini pada cabang Konversi Energi dan Termofluida ditopang oleh pakem kompresi uap: kompresor, kondensor, katup ekspansi, evaporator; dari simpul itulah jalur belajar diteruskan ke pokok lain yang memakai hasil refrigerant detector sebagai bahan mentahnya.</p>
+  <p>Menutup rangkaian prosedur kerja aman Bab 15 menuju tata kelola dokumentasi di Bab 16.</p>
 
-  </details>
-
-  <details>
-  <summary><h3>G. Sintesis sementara mengenai refrigerant detector</h3></summary>
-
-  <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan refrigerant detector secara tepat dalam rangkaian bukti dan data mengenai refrigerant detector. Tujuan ini terukur dari langkah tertulis yang lengkap pada soal setara mengenai refrigerant detector — bukan dari jawaban akhir yang ditebak tanpa alasan.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok sintesis sementara mengenai refrigerant detector dalam bukti dan data mengenai refrigerant detector</li>
-    <li>Kerangka: psikrometri membaca kelembapan relatif dan titik embun udara; dimensi hitung terkait: beban pendinginan dinyatakan dalam ton refrigerasi</li>
-    <li>Fokus bahasan: butir yang diteruskan dari pokok ini ke subbab berikutnya</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Definisi kerja yang dipakai sejak subbab ini: refrigerant detector dipahami mengikuti pakem kelompok Refrigerasi dan Tata Udara — kompresi uap: kompresor, kondensor, katup ekspansi, evaporator. Pembaca dikenalkan pada kosakata pokoknya — refrigerant detector — beserta notasi penulisannya sebelum masuk ke pengerjaan. Bila satu lambang muncul dalam dua konteks di bukti dan data mengenai refrigerant detector, perbedaannya ditandai secara eksplisit agar tidak terbawa keliru ke subbab berikutnya.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Prosedur pada refrigerant detector bertumpu pada pakem kelompok ini: COP = efek refrigerasi dibagi kerja kompresor. Setiap pemakaiannya ditulis sebagai urutan langkah yang dapat diperiksa ulang oleh pembaca lain.</p>
-  <ul>
-    <li>Tulis ulang soal refrigerant detector dengan kalimat sendiri: apa datanya, apa yang dicari.</li>
-    <li>Periksa syarat berlakunya pakem pada data tersebut dan tuliskan alasan pemilihan kaidahnya di tepi pengerjaan.</li>
-    <li>Kerjakan substitusi tahap demi tahap tanpa melompat baris, jaga konsistensi satuan dan tanda pada setiap baris.</li>
-    <li>Tutup dengan uji balik: cocokkan hasil terhadap taksiran awal dan terhadap bunyi pertanyaan semula.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Satu contoh penuh membuka subbab ini: dari situasi bukti dan data mengenai refrigerant detector diambil kasus yang memuat refrigerant detector, lalu refrigerant detector dikerjakan mengikuti pakem chiller R134a berkinerja COP ±5,87 menurut studi SNI 6390:2020 sampai diperoleh hasil yang ditafsirkan maknanya dalam situasi tersebut.</p>
-  <ul>
-    <li>Latihan meniru: selesaikan kasus sejajar dengan mengganti data refrigerant detector dari contoh, tanpa mengubah urutan langkahnya.</li>
-    <li>Latihan mengubah: susun ulang kasusnya sehingga refrigerant detector harus dimulai dari besaran yang berbeda, dan jelaskan penyesuaian langkahnya.</li>
-    <li>Latihan menilai: bandingkan dua pengerjaan yang sama-sama sampai ke jawaban; tentukan mana yang alasannya sah dan tulis dasar penilaiannya.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Ruang lingkup subbab ini ialah pokok judulnya di dalam bukti dan data mengenai refrigerant detector. Ruang subbab sebelumnya ("Perbandingan dengan pendekatan lain dalam refrigerant detector") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Perbandingan dengan pendekatan lain dalam refrigerant detector" sebagai bekal masuk; tanpa bekal itu, refrigerant detector kehilangan titik berangkatnya. Sebagai subbab penutup bab, pokok ini merangkum bekal bukti dan data mengenai refrigerant detector untuk dipakai pada bab berikutnya, "ISO 5149 [PERLU VERIFIKASI]". Dalam susunan cabang Konversi Energi dan Termofluida, subbab ini menempati simpul yang menghubungkan bukti dan data mengenai refrigerant detector dengan pakem ekspansi throttling berlangsung isentalpi; menguasainya membuat pakem-pakem tetangga dalam bab ini terbaca sebagai satu kesatuan.</p>
+  <h4>Kesalahan umum</h4>
+  <p>Mengoleskan air panas mendidih atau minyak ke area kulit yang mengalami frostbite.</p>
 
   </details>
 
 </details>
 
 <details>
-<summary><h2>Bab 16: ISO 5149 [PERLU VERIFIKASI]</h2></summary>
+<summary><h2>Bab 16: Dokumentasi Sistem, Nameplate, dan Log Book</h2></summary>
 
-<p><em>Konteks bab:</em> Di dalam susunan buku, bab ini termasuk kelompok bahasan buku "Standar dan Keselamatan Tata Udara: ASHRAE 15, ISO 5149" (Bidang Teknik Mesin, cabang Konversi Energi dan Termofluida, kelompok Refrigerasi dan Tata Udara). Isi bab bergerak melalui pengertian ISO 5149 [PERLU VERIFIKASI] dan kedudukannya dalam bab ini; Bukti, data, dan contoh pendukung ISO 5149 [PERLU VERIFIKASI]; Penerapan ISO 5149 [PERLU VERIFIKASI] pada kasus nyata; Batas keabsahan dan kegagalan model ISO 5149 [PERLU VERIFIKASI]. Uraian lengkapnya mengikuti Batas Cakupan buku yang tertulis pada awal berkas, dengan ISO 5149 [PERLU VERIFIKASI] sebagai benang merah bahasannya.</p>
+<p><strong>Catatan:</strong> Bab ini menjelaskan kewajiban pencatatan teknis, pelat nama (nameplate), diagram pemipaan, serta buku log pemeliharaan agar sistem dapat diaudit dan dilacak sepanjang umur operasinya.</p>
 
   <details>
-  <summary><h3>A. Pengertian ISO 5149 [PERLU VERIFIKASI] dan kedudukannya dalam bab ini</h3></summary>
+  <summary><h3>A. Informasi wajib pada pelat nama (nameplate) sistem refrigerasi</h3></summary>
 
   <p><strong>Brief:</strong></p>
 
   <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan ISO 5149 [PERLU VERIFIKASI] secara tepat dalam rangkaian ISO 5149 [PERLU VERIFIKASI]. Keberhasilan subbab ini tampak ketika pembaca mengerjakan ulang pokok ISO 5149 [PERLU VERIFIKASI] tanpa membuka contoh dan mampu menyebutkan syarat yang membuat pengerjaannya sah.</p>
+  <p>Mengidentifikasi item informasi teknis wajib yang harus tercantum secara permanen pada nameplate unit dan sistem terpasang (ISO, 2014, ISO 5149-2).</p>
 
   <h4>Poin bahasan</h4>
   <ul>
-    <li>Pokok pengertian ISO 5149 [PERLU VERIFIKASI] dalam ISO 5149 [PERLU VERIFIKASI]</li>
-    <li>Pokok kedudukannya dalam bab ini pada subbab ini</li>
-    <li>Kerangka: R32 berpotensi pemanasan global lebih rendah dari R134a; dimensi hitung terkait: psikrometri membaca kelembapan relatif dan titik embun udara</li>
-    <li>Fokus bahasan: kesalahan tafsir yang paling sering muncul pada pokok ini</li>
+    <li>Nameplate wajib dibuat dari bahan tahan lama (logam atau stiker sintetis tahan cuaca/minyak) dan dipasang di lokasi mudah dibaca.</li>
+    <li>Informasi minimum mencakup nama pabrikan/pemasang, nomor seri, tahun pembuatan, jenis refrigeran (nomor R sesuai ISO 817/ASHRAE 34), dan massa muatan total.</li>
+    <li>Wajib dicantumkan tekanan kerja maksimum yang diizinkan (PS) untuk sisi tekanan tinggi maupun sisi tekanan rendah.</li>
+    <li>Tercantum pula nilai tegangan, frekuensi, arus beban penuh (FLA), serta kategori/kelas keselamatan refrigeran (misal A2L, B2L, A3).</li>
+    <li>Jika sistem mengalami perubahan jenis refrigeran (retrofit), nameplate lama harus diperbarui dengan data baru secara permanen.</li>
   </ul>
 
   <h4>Definisi &amp; notasi</h4>
-  <p>Pengertian pokok yang dikunci di subbab ini ialah ISO 5149 [PERLU VERIFIKASI], dibaca persis dalam pakem kelompok Refrigerasi dan Tata Udara: COP = efek refrigerasi dibagi kerja kompresor. Istilah penyusunnya — ISO 5149 [PERLU VERIFIKASI] — didefinisikan satu per satu sebelum dipakai, dan istilah yang mirip tetapi berlainan makna ditegaskan batasnya terhadap pokok tetangga di dalam ISO 5149 [PERLU VERIFIKASI]. Notasi serta singkatan ditulis lengkap saat pertama kali muncul (nama besaran, simbol, dan satuannya bila ada), kemudian dipakai secara konsisten sampai akhir bab; lambang yang sama tidak dibiarkan bergeser arti antar subbab.</p>
+  <p>Nameplate adalah identitas legal dan teknis utama sebuah instalasi refrigerasi yang menjadi acuan inspeksi tekanan, perawatan, dan respons pemadam kebakaran.</p>
 
   <h4>Rumus &amp; prosedur</h4>
-  <p>Rumus tumpuan subbab ini adalah pakem kelompok berikut: R32 berpotensi pemanasan global lebih rendah dari R134a. Hubungan itu dipakai hanya setelah syarat pada data terpenuhi, bukan dihafal lepas dari konteks ISO 5149 [PERLU VERIFIKASI].</p>
-  <ul>
-    <li>Catat besaran yang diketahui dan yang ditanyakan pada ISO 5149 [PERLU VERIFIKASI], lengkap dengan satuan dan tandanya.</li>
-    <li>Tentukan kaidah dari pakem di atas yang syaratnya cocok dengan data; bila syaratnya tidak terpenuhi, kembali ke definisi pada label sebelumnya.</li>
-    <li>Ganti nilai ke dalam rumus selangkah demi selangkah — satu baris untuk satu operasi — supaya titik kekeliruan mudah dilacak.</li>
-    <li>Periksa hasil dengan taksiran kasar dan dengan memasukkannya kembali ke hubungan awal; hasil baru diterima bila kedua pemeriksaan itu lolos.</li>
-  </ul>
+  <p>Aturan keterbacaan: massa muatan ditulis dalam kg (atau lb) termasuk tambahan akibat panjang pipa lapangan bila berbeda dari pabrik.</p>
 
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh yang dikerjakan sampai tuntas memakai sebuah soal terstruktur tentang ISO 5149 [PERLU VERIFIKASI] yang memuat ISO 5149 [PERLU VERIFIKASI]: diketahui dan ditanyakan ditulis lebih dulu, pakem psikrometri membaca kelembapan relatif dan titik embun udara diterapkan pada ISO 5149 [PERLU VERIFIKASI] baris demi baris disertai alasan tiap langkah, dan hasil akhirnya ditafsirkan kembali ke bunyi soal — tidak berhenti pada angka.</p>
-  <ul>
-    <li>Soal tiruan: kerjakan kembali contoh dengan data pada ISO 5149 [PERLU VERIFIKASI] diganti; selesaikan sebelum membuka pembahasan.</li>
-    <li>Soal ubahan: tukar besaran yang ditanyakan pada ISO 5149 [PERLU VERIFIKASI], lalu tunjukkan langkah mana yang berubah karenanya.</li>
-    <li>Soal penalaran: periksa pengerjaan teman yang disediakan di subbab ini, temukan baris pertamanya yang keliru, dan perbaiki dengan alasan tertulis.</li>
-  </ul>
+  <p>Contoh: Sebuah chiller lapangan diisi ulang dengan tambahan 4,5 kg R-134a karena jalur pipa diperpanjang dari desain pabrik (12 kg). Angka muatan mana yang harus dicatat pada label lapangan? Kunci jawaban: Total muatan aktual sistem sebesar 16,5 kg (12 kg muatan pabrik + 4,5 kg tambahan lapangan). Latihan: Mengapa pencantuman PS terpisah antara sisi tinggi dan sisi rendah sangat penting? Kunci jawaban: Agar teknisi tidak menguji tekan evaporator sisi rendah melebihi batas kekuatannya saat melakukan uji kebocoran nitrogen.</p>
 
   <h4>Batas Cakupan</h4>
-  <p>Subbab ini hanya membahas pokok pada judulnya dalam ISO 5149 [PERLU VERIFIKASI]. Ruang subbab berikutnya ("Bukti, data, dan contoh pendukung ISO 5149 [PERLU VERIFIKASI]") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
+  <p>Persyaratan tambahan seperti tanda CE, UL, atau SNI mengikuti ketentuan regulasi peredaran produk negara setempat.</p>
 
   <h4>Keterkaitan</h4>
-  <p>Sebagai subbab pembuka, ISO 5149 [PERLU VERIFIKASI] meletakkan bekal bagi seluruh rangkaian ISO 5149 [PERLU VERIFIKASI]. Ke depan, hasilnya diteruskan ke "Bukti, data, dan contoh pendukung ISO 5149 [PERLU VERIFIKASI]", yang memakai pokok ini sebagai langkah awal pengerjaannya. Pada peta cabang Konversi Energi dan Termofluida, pokok ini bertumpu pada pakem kompresi uap: kompresor, kondensor, katup ekspansi, evaporator dan menjadi prasyarat membaca pakem lain dalam bab yang sama.</p>
-
-  </details>
-
-  <details>
-  <summary><h3>B. Bukti, data, dan contoh pendukung ISO 5149 [PERLU VERIFIKASI]</h3></summary>
-
-  <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan ISO 5149 [PERLU VERIFIKASI] secara tepat dalam rangkaian ISO 5149 [PERLU VERIFIKASI]. Pembaca dinyatakan tuntas bila sanggup memeriksa kewajaran hasil ISO 5149 [PERLU VERIFIKASI] dan menunjukkan letak kekeliruan pada pengerjaan yang sengaja dibuat menyimpang.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok bukti dalam ISO 5149 [PERLU VERIFIKASI]</li>
-    <li>Pokok data pada subbab ini</li>
-    <li>Pokok dan contoh pendukung ISO 5149 [PERLU VERIFIKASI] pada subbab ini</li>
-    <li>Kerangka: psikrometri membaca kelembapan relatif dan titik embun udara; dimensi hitung terkait: kompresi uap: kompresor, kondensor, katup ekspansi, evaporator</li>
-    <li>Fokus bahasan: cara memeriksa kebenaran hasil pada pokok ini</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Pengertian pokok yang dikunci di subbab ini ialah ISO 5149 [PERLU VERIFIKASI], dibaca persis dalam pakem kelompok Refrigerasi dan Tata Udara: psikrometri membaca kelembapan relatif dan titik embun udara. Pembaca dikenalkan pada kosakata pokoknya — ISO 5149 [PERLU VERIFIKASI] — beserta notasi penulisannya sebelum masuk ke pengerjaan. Bila satu lambang muncul dalam dua konteks di ISO 5149 [PERLU VERIFIKASI], perbedaannya ditandai secara eksplisit agar tidak terbawa keliru ke subbab berikutnya.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Rumus tumpuan subbab ini adalah pakem kelompok berikut: ekspansi throttling berlangsung isentalpi. Hubungan itu dipakai hanya setelah syarat pada data terpenuhi, bukan dihafal lepas dari konteks ISO 5149 [PERLU VERIFIKASI].</p>
-  <ul>
-    <li>Catat besaran yang diketahui dan yang ditanyakan pada ISO 5149 [PERLU VERIFIKASI], lengkap dengan satuan dan tandanya.</li>
-    <li>Tentukan kaidah dari pakem di atas yang syaratnya cocok dengan data; bila syaratnya tidak terpenuhi, kembali ke definisi pada label sebelumnya.</li>
-    <li>Ganti nilai ke dalam rumus selangkah demi selangkah — satu baris untuk satu operasi — supaya titik kekeliruan mudah dilacak.</li>
-    <li>Periksa hasil dengan taksiran kasar dan dengan memasukkannya kembali ke hubungan awal; hasil baru diterima bila kedua pemeriksaan itu lolos.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Contoh yang dikerjakan sampai tuntas memakai sebuah soal terstruktur tentang ISO 5149 [PERLU VERIFIKASI] yang memuat ISO 5149 [PERLU VERIFIKASI]: diketahui dan ditanyakan ditulis lebih dulu, pakem chiller R134a berkinerja COP ±5,87 menurut studi SNI 6390:2020 diterapkan pada ISO 5149 [PERLU VERIFIKASI] baris demi baris disertai alasan tiap langkah, dan hasil akhirnya ditafsirkan kembali ke bunyi soal — tidak berhenti pada angka.</p>
-  <ul>
-    <li>Soal tiruan: kerjakan kembali contoh dengan data pada ISO 5149 [PERLU VERIFIKASI] diganti; selesaikan sebelum membuka pembahasan.</li>
-    <li>Soal ubahan: tukar besaran yang ditanyakan pada ISO 5149 [PERLU VERIFIKASI], lalu tunjukkan langkah mana yang berubah karenanya.</li>
-    <li>Soal penalaran: periksa pengerjaan teman yang disediakan di subbab ini, temukan baris pertamanya yang keliru, dan perbaiki dengan alasan tertulis.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Ruang lingkup subbab ini ialah pokok judulnya di dalam ISO 5149 [PERLU VERIFIKASI]. Ruang subbab sebelumnya ("Pengertian ISO 5149 [PERLU VERIFIKASI] dan kedudukannya dalam bab ini") dan subbab berikutnya ("Penerapan ISO 5149 [PERLU VERIFIKASI] pada kasus nyata") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Pengertian ISO 5149 [PERLU VERIFIKASI] dan kedudukannya dalam bab ini" sebagai bekal masuk; tanpa bekal itu, ISO 5149 [PERLU VERIFIKASI] kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Penerapan ISO 5149 [PERLU VERIFIKASI] pada kasus nyata", yang memakai pokok ini sebagai langkah awal pengerjaannya. Pada peta cabang Konversi Energi dan Termofluida, pokok ini bertumpu pada pakem kompresi uap: kompresor, kondensor, katup ekspansi, evaporator dan menjadi prasyarat membaca pakem lain dalam bab yang sama.</p>
-
-  </details>
-
-  <details>
-  <summary><h3>C. Penerapan ISO 5149 [PERLU VERIFIKASI] pada kasus nyata</h3></summary>
-
-  <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan ISO 5149 [PERLU VERIFIKASI] secara tepat dalam rangkaian ISO 5149 [PERLU VERIFIKASI]. Keberhasilan subbab ini tampak ketika pembaca mengerjakan ulang pokok ISO 5149 [PERLU VERIFIKASI] tanpa membuka contoh dan mampu menyebutkan syarat yang membuat pengerjaannya sah.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok penerapan ISO 5149 [PERLU VERIFIKASI] pada kasus nyata dalam ISO 5149 [PERLU VERIFIKASI]</li>
-    <li>Kerangka: beban pendinginan dinyatakan dalam ton refrigerasi; kerangka kerja terkait: psikrometri membaca kelembapan relatif dan titik embun udara</li>
-    <li>Fokus bahasan: kesalahan tafsir yang paling sering muncul pada pokok ini</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Pengertian pokok yang dikunci di subbab ini ialah ISO 5149 [PERLU VERIFIKASI], dibaca persis dalam pakem kelompok Refrigerasi dan Tata Udara: kompresi uap: kompresor, kondensor, katup ekspansi, evaporator. Pembaca dikenalkan pada kosakata pokoknya — ISO 5149 [PERLU VERIFIKASI] — beserta notasi penulisannya sebelum masuk ke pengerjaan. Bila satu lambang muncul dalam dua konteks di ISO 5149 [PERLU VERIFIKASI], perbedaannya ditandai secara eksplisit agar tidak terbawa keliru ke subbab berikutnya.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Rumus tumpuan subbab ini adalah pakem kelompok berikut: chiller R134a berkinerja COP ±5,87 menurut studi SNI 6390:2020. Hubungan itu dipakai hanya setelah syarat pada data terpenuhi, bukan dihafal lepas dari konteks ISO 5149 [PERLU VERIFIKASI].</p>
-  <ul>
-    <li>Catat besaran yang diketahui dan yang ditanyakan pada ISO 5149 [PERLU VERIFIKASI], lengkap dengan satuan dan tandanya.</li>
-    <li>Tentukan kaidah dari pakem di atas yang syaratnya cocok dengan data; bila syaratnya tidak terpenuhi, kembali ke definisi pada label sebelumnya.</li>
-    <li>Ganti nilai ke dalam rumus selangkah demi selangkah — satu baris untuk satu operasi — supaya titik kekeliruan mudah dilacak.</li>
-    <li>Periksa hasil dengan taksiran kasar dan dengan memasukkannya kembali ke hubungan awal; hasil baru diterima bila kedua pemeriksaan itu lolos.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Contoh yang dikerjakan sampai tuntas memakai sebuah soal terstruktur tentang ISO 5149 [PERLU VERIFIKASI] yang memuat ISO 5149 [PERLU VERIFIKASI]: diketahui dan ditanyakan ditulis lebih dulu, pakem ekspansi throttling berlangsung isentalpi diterapkan pada ISO 5149 [PERLU VERIFIKASI] baris demi baris disertai alasan tiap langkah, dan hasil akhirnya ditafsirkan kembali ke bunyi soal — tidak berhenti pada angka.</p>
-  <ul>
-    <li>Soal tiruan: kerjakan kembali contoh dengan data pada ISO 5149 [PERLU VERIFIKASI] diganti; selesaikan sebelum membuka pembahasan.</li>
-    <li>Soal ubahan: tukar besaran yang ditanyakan pada ISO 5149 [PERLU VERIFIKASI], lalu tunjukkan langkah mana yang berubah karenanya.</li>
-    <li>Soal penalaran: periksa pengerjaan teman yang disediakan di subbab ini, temukan baris pertamanya yang keliru, dan perbaiki dengan alasan tertulis.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Di sini ISO 5149 [PERLU VERIFIKASI] dibatasi pada pokok judul subbab ini saja. Ruang subbab sebelumnya ("Bukti, data, dan contoh pendukung ISO 5149 [PERLU VERIFIKASI]") dan subbab berikutnya ("Batas keabsahan dan kegagalan model ISO 5149 [PERLU VERIFIKASI]") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Bukti, data, dan contoh pendukung ISO 5149 [PERLU VERIFIKASI]" sebagai bekal masuk; tanpa bekal itu, ISO 5149 [PERLU VERIFIKASI] kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Batas keabsahan dan kegagalan model ISO 5149 [PERLU VERIFIKASI]", yang memakai pokok ini sebagai langkah awal pengerjaannya. Pada peta cabang Konversi Energi dan Termofluida, pokok ini bertumpu pada pakem COP = efek refrigerasi dibagi kerja kompresor dan menjadi prasyarat membaca pakem lain dalam bab yang sama.</p>
+  <p>Menjadi sumber data utama saat teknisi membaca kapasitas sistem untuk perhitungan batas ruang di Bab 4 dan 13.</p>
 
   <h4>Kesalahan umum</h4>
-  <p>Kekeliruan yang paling sering muncul pada ISO 5149 [PERLU VERIFIKASI] ialah melompat ke hitungan sebelum memeriksa syarat kaidah yang dipakai (chiller R134a berkinerja COP ±5,87 menurut studi SNI 6390:2020); hasilnya tampak rapi padahal tidak berlaku. Subbab ini menandai titik periksa syarat itu secara eksplisit dan menampilkan satu pengerjaan keliru yang lalu diperbaiki baris demi baris.</p>
+  <p>Hanya meninggalkan angka muatan pabrikan pada unit VRF tanpa menambahkan massa muatan ekstra dari pipa lapangan.</p>
 
   </details>
 
   <details>
-  <summary><h3>D. Batas keabsahan dan kegagalan model ISO 5149 [PERLU VERIFIKASI]</h3></summary>
+  <summary><h3>B. Diagram alir pemipaan (P&ID) dan denah lokasi katup darurat</h3></summary>
 
   <p><strong>Brief:</strong></p>
 
   <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan ISO 5149 [PERLU VERIFIKASI] secara tepat dalam rangkaian ISO 5149 [PERLU VERIFIKASI]. Keberhasilan subbab ini tampak ketika pembaca mengerjakan ulang pokok ISO 5149 [PERLU VERIFIKASI] tanpa membuka contoh dan mampu menyebutkan syarat yang membuat pengerjaannya sah.</p>
+  <p>Menyusun dokumen Piping and Instrumentation Diagram (P&ID) sederhana serta peta katup pengisolasi darurat di ruang mesin (ASHRAE, 2024, Standard 15).</p>
 
   <h4>Poin bahasan</h4>
   <ul>
-    <li>Pokok batas keabsahan dalam ISO 5149 [PERLU VERIFIKASI]</li>
-    <li>Pokok kegagalan model ISO 5149 [PERLU VERIFIKASI] pada subbab ini</li>
-    <li>Kerangka: psikrometri membaca kelembapan relatif dan titik embun udara; dimensi hitung terkait: COP = efek refrigerasi dibagi kerja kompresor</li>
-    <li>Fokus bahasan: penerapannya pada contoh dalam bab yang sama</li>
+    <li>Diagram P&ID menunjukkan urutan komponen utama (kompresor, kondensor, receiver, katup ekspansi, evaporator), PRV, sensor gas, dan arah aliran.</li>
+    <li>Katup-katup kritis (katup utama receiver, katup isolasi pompa, katup darurat) wajib diberi penomoran unik (tag number) yang sesuai dengan peta di dinding.</li>
+    <li>Penandaan arah aliran dan warna kode pipa membantu operator baru memahami sistem dengan cepat saat kondisi darurat.</li>
+    <li>Peta jalur evakuasi, posisi eyewash, APAR, dan tombol emergency shutdown ditempel berdekatan dengan P&ID di pintu masuk ruang mesin.</li>
+    <li>Diagram wajib diperbarui setiap kali dilakukan modifikasi jalur pipa atau penggantian komponen utama (as-built drawing).</li>
   </ul>
 
   <h4>Definisi &amp; notasi</h4>
-  <p>Subbab ini membuka dengan menegaskan arti ISO 5149 [PERLU VERIFIKASI] sebagaimana dirumuskan pakem kelompok Refrigerasi dan Tata Udara: psikrometri membaca kelembapan relatif dan titik embun udara. Istilah penyusunnya — ISO 5149 [PERLU VERIFIKASI] — didefinisikan satu per satu sebelum dipakai, dan istilah yang mirip tetapi berlainan makna ditegaskan batasnya terhadap pokok tetangga di dalam ISO 5149 [PERLU VERIFIKASI]. Notasi serta singkatan ditulis lengkap saat pertama kali muncul (nama besaran, simbol, dan satuannya bila ada), kemudian dipakai secara konsisten sampai akhir bab; lambang yang sama tidak dibiarkan bergeser arti antar subbab.</p>
+  <p>As-built drawing adalah gambar teknis revisi akhir yang menggambarkan konfigurasi aktual pipa dan instrumen sebagaimana benar-benar terpasang di lapangan.</p>
 
   <h4>Rumus &amp; prosedur</h4>
-  <p>Kaidah hitung yang mengatur ISO 5149 [PERLU VERIFIKASI] diringkas oleh pakem kelompok berikut: COP = efek refrigerasi dibagi kerja kompresor. Subbab ini menurunkan kaidah itu dari definisi, lalu memakainya dalam prosedur baku berikut.</p>
-  <ul>
-    <li>Berangkat dari definisi ISO 5149 [PERLU VERIFIKASI] pada label sebelumnya, tuliskan hubungan yang menghubungkan besaran diketahui dengan yang ditanyakan.</li>
-    <li>Susun data ke bentuk yang diminta kaidah (samakan satuan, rapikan tanda, kelompokkan suku sejenis bila ada).</li>
-    <li>Jalankan prosedur baris demi baris; di setiap pergantian baris, sebutkan kaidah yang dipakai agar pengerjaan dapat diaudit.</li>
-    <li>Nilai hasil dengan dua cara: taksiran kewajaran dan pengerjaan balik dari jawaban menuju data awal.</li>
-  </ul>
+  <p>Sistem penomoran katup sederhana misalnya: V-RCV-01 (Valve Receiver Utama), V-SUC-02 (Valve Sisi Hisap Kompresor 2), sesuai label logam fisik di badan katup.</p>
 
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh terpandu pada subbab ini menuntaskan satu kasus ISO 5149 [PERLU VERIFIKASI] dari awal sampai akhir: rumusan soal, penerapan pakem R32 berpotensi pemanasan global lebih rendah dari R134a pada ISO 5149 [PERLU VERIFIKASI], sampai penafsiran hasil — setiap baris hitungan diberi keterangan kaidah yang sedang dipakai.</p>
-  <ul>
-    <li>Kerjakan soal dengan pola contoh tetapi data ISO 5149 [PERLU VERIFIKASI] yang baru; kunci hanya memuat hasil akhir, jadi langkah harus ditulis lengkap.</li>
-    <li>Buat satu soal setara tentang ISO 5149 [PERLU VERIFIKASI] dari konteks bab ini, tukarkan dengan pembaca lain, dan nilai pengerjaannya memakai daftar periksa subbab ini.</li>
-    <li>Tutup subbab dengan satu soal campuran yang memadukan subbab ini dengan subbab sebelumnya dalam bab yang sama.</li>
-  </ul>
+  <p>Contoh: Saat terjadi kebocoran kecil pada evaporator 3, operator baru perlu menutup katup suplai cairan dengan cepat dari koridor. Bagaimana dokumentasi membantu? Kunci jawaban: Dengan mencocokkan label 'V-EV3-LIQ' pada peta dinding ruang mesin dan nomor yang tertera langsung pada katup di lapangan sehingga tidak salah menutup jalur pendingin ruang lain. Latihan: Apa bahaya jika gambar desain awal (IFC) dipakai terus tanpa diperbarui ke as-built? Kunci jawaban: Lokasi PRV atau katup baru tidak terlihat di gambar, memperlambat respons isolasi saat darurat.</p>
 
   <h4>Batas Cakupan</h4>
-  <p>Ruang lingkup subbab ini ialah pokok judulnya di dalam ISO 5149 [PERLU VERIFIKASI]. Ruang subbab sebelumnya ("Penerapan ISO 5149 [PERLU VERIFIKASI] pada kasus nyata") dan subbab berikutnya ("Pertanyaan terbuka terkait ISO 5149 [PERLU VERIFIKASI]") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
+  <p>Simpan satu salinan digital P&ID dalam server manajemen gedung (BMS/CMMS) dan satu salinan laminasi tahan air di ruang mesin.</p>
 
   <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Penerapan ISO 5149 [PERLU VERIFIKASI] pada kasus nyata" sebagai bekal masuk; tanpa bekal itu, ISO 5149 [PERLU VERIFIKASI] kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Pertanyaan terbuka terkait ISO 5149 [PERLU VERIFIKASI]", yang memakai pokok ini sebagai langkah awal pengerjaannya. Kedudukan subbab ini pada cabang Konversi Energi dan Termofluida ditopang oleh pakem ekspansi throttling berlangsung isentalpi; dari simpul itulah jalur belajar diteruskan ke pokok lain yang memakai hasil ISO 5149 [PERLU VERIFIKASI] sebagai bahan mentahnya.</p>
+  <p>Mendukung prosedur Lockout/Tagout di Bab 15.B dan kesiapan inspeksi di Bab 17.</p>
+
+  <h4>Kesalahan umum</h4>
+  <p>Menulis identitas katup memakai spidol biasa yang cepat pudar akibat kondensasi uap air dan oli.</p>
 
   </details>
 
   <details>
-  <summary><h3>E. Pertanyaan terbuka terkait ISO 5149 [PERLU VERIFIKASI]</h3></summary>
+  <summary><h3>C. Struktur buku log (log book) operasi dan pemeliharaan</h3></summary>
 
   <p><strong>Brief:</strong></p>
 
   <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan ISO 5149 [PERLU VERIFIKASI] secara tepat dalam rangkaian ISO 5149 [PERLU VERIFIKASI]. Pembaca dinyatakan tuntas bila sanggup memeriksa kewajaran hasil ISO 5149 [PERLU VERIFIKASI] dan menunjukkan letak kekeliruan pada pengerjaan yang sengaja dibuat menyimpang.</p>
+  <p>Merancang isi wajib buku log refrigeran untuk mencatat perawatan rutin, penambahan/pemulihan gas, dan pengujian perangkat keselamatan (ISO, 2014, ISO 5149-4).</p>
 
   <h4>Poin bahasan</h4>
   <ul>
-    <li>Pokok pertanyaan terbuka terkait ISO 5149 [PERLU VERIFIKASI] dalam ISO 5149 [PERLU VERIFIKASI]</li>
-    <li>Kerangka: psikrometri membaca kelembapan relatif dan titik embun udara; kerangka kerja terkait: ekspansi throttling berlangsung isentalpi</li>
-    <li>Fokus bahasan: butir yang diteruskan dari pokok ini ke subbab berikutnya</li>
+    <li>Buku log harus disimpan di lokasi peralatan (atau sistem cloud yang mudah diakses saat audit inspektur).</li>
+    <li>Kolom wajib mencakup: tanggal, nama teknisi/perusahaan berlisensi, jenis pekerjaan, tekanan dan suhu operasi utama, serta hasil uji kebocoran.</li>
+    <li>Setiap penambahan atau pemulihan refrigeran dicatat dalam kg lengkap dengan alasan (misal: perbaikan kebocoran pipa hisap).</li>
+    <li>Catatan pengujian rutin perangkat keselamatan mencakup pemeriksaan sensor gas, PRV, interlock ventilasi, dan tombol E-stop.</li>
+    <li>Buku log disimpan minimal selama 5 tahun atau mengikuti jangka waktu retensi regulasi lingkungan setempat.</li>
   </ul>
 
   <h4>Definisi &amp; notasi</h4>
-  <p>Subbab ini membuka dengan menegaskan arti ISO 5149 [PERLU VERIFIKASI] sebagaimana dirumuskan pakem kelompok Refrigerasi dan Tata Udara: ekspansi throttling berlangsung isentalpi. Istilah penyusunnya — ISO 5149 [PERLU VERIFIKASI] — didefinisikan satu per satu sebelum dipakai, dan istilah yang mirip tetapi berlainan makna ditegaskan batasnya terhadap pokok tetangga di dalam ISO 5149 [PERLU VERIFIKASI]. Notasi serta singkatan ditulis lengkap saat pertama kali muncul (nama besaran, simbol, dan satuannya bila ada), kemudian dipakai secara konsisten sampai akhir bab; lambang yang sama tidak dibiarkan bergeser arti antar subbab.</p>
+  <p>Log book adalah rekam jejak historis terverifikasi yang membuktikan kepatuhan operasional dan membantu menganalisis tren keandalan peralatan.</p>
 
   <h4>Rumus &amp; prosedur</h4>
-  <p>Kaidah hitung yang mengatur ISO 5149 [PERLU VERIFIKASI] diringkas oleh pakem kelompok berikut: chiller R134a berkinerja COP ±5,87 menurut studi SNI 6390:2020. Subbab ini menurunkan kaidah itu dari definisi, lalu memakainya dalam prosedur baku berikut.</p>
-  <ul>
-    <li>Berangkat dari definisi ISO 5149 [PERLU VERIFIKASI] pada label sebelumnya, tuliskan hubungan yang menghubungkan besaran diketahui dengan yang ditanyakan.</li>
-    <li>Susun data ke bentuk yang diminta kaidah (samakan satuan, rapikan tanda, kelompokkan suku sejenis bila ada).</li>
-    <li>Jalankan prosedur baris demi baris; di setiap pergantian baris, sebutkan kaidah yang dipakai agar pengerjaan dapat diaudit.</li>
-    <li>Nilai hasil dengan dua cara: taksiran kewajaran dan pengerjaan balik dari jawaban menuju data awal.</li>
-  </ul>
+  <p>Indikator kesehatan kebocoran tahunan = (Total penambahan refrigeran setahun / Total muatan terpasang) x 100 persen.</p>
 
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh terpandu pada subbab ini menuntaskan satu kasus ISO 5149 [PERLU VERIFIKASI] dari awal sampai akhir: rumusan soal, penerapan pakem beban pendinginan dinyatakan dalam ton refrigerasi pada ISO 5149 [PERLU VERIFIKASI], sampai penafsiran hasil — setiap baris hitungan diberi keterangan kaidah yang sedang dipakai.</p>
-  <ul>
-    <li>Kerjakan soal dengan pola contoh tetapi data ISO 5149 [PERLU VERIFIKASI] yang baru; kunci hanya memuat hasil akhir, jadi langkah harus ditulis lengkap.</li>
-    <li>Buat satu soal setara tentang ISO 5149 [PERLU VERIFIKASI] dari konteks bab ini, tukarkan dengan pembaca lain, dan nilai pengerjaannya memakai daftar periksa subbab ini.</li>
-    <li>Tutup subbab dengan satu soal campuran yang memadukan subbab ini dengan subbab sebelumnya dalam bab yang sama.</li>
-  </ul>
+  <p>Contoh: Catatan buku log menunjukkan chiller bermuatan 80 kg menerima penambahan refrigeran 2 kg pada Maret, 3 kg pada Juli, dan 4 kg pada November. Berapa persen laju kebocoran tahunannya? Kunci jawaban: Total tambah = 9 kg; laju kebocoran = (9 / 80) x 100 persen = 11,25 persen per tahun. Latihan: Apa arti tren kenaikan jumlah penambahan dari 2 kg menjadi 4 kg dalam empat bulan? Kunci jawaban: Celah kebocoran semakin membesar; sistem wajib dijadwalkan pemeriksaan kebocoran menyeluruh sebelum terjadi kehilangan total.</p>
 
   <h4>Batas Cakupan</h4>
-  <p>Di sini ISO 5149 [PERLU VERIFIKASI] dibatasi pada pokok judul subbab ini saja. Ruang subbab sebelumnya ("Batas keabsahan dan kegagalan model ISO 5149 [PERLU VERIFIKASI]") dan subbab berikutnya ("Sejarah singkat pemahaman tentang ISO 5149 [PERLU VERIFIKASI]") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
+  <p>Pencatatan juga wajib mencakup hasil kalibrasi ulang detektor gas beserta nomor sertifikat gas uji yang dipakai.</p>
 
   <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Batas keabsahan dan kegagalan model ISO 5149 [PERLU VERIFIKASI]" sebagai bekal masuk; tanpa bekal itu, ISO 5149 [PERLU VERIFIKASI] kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Sejarah singkat pemahaman tentang ISO 5149 [PERLU VERIFIKASI]", yang memakai pokok ini sebagai langkah awal pengerjaannya. Kedudukan subbab ini pada cabang Konversi Energi dan Termofluida ditopang oleh pakem R32 berpotensi pemanasan global lebih rendah dari R134a; dari simpul itulah jalur belajar diteruskan ke pokok lain yang memakai hasil ISO 5149 [PERLU VERIFIKASI] sebagai bahan mentahnya.</p>
+  <p>Menyerap data neraca massa dari protokol recovery di Bab 14.E.</p>
+
+  <h4>Kesalahan umum</h4>
+  <p>Hanya mencatat kata 'servis rutin selesai' tanpa menulis angka tekanan kerja, suhu, maupun massa refrigeran yang ditambahkan.</p>
 
   </details>
 
   <details>
-  <summary><h3>F. Sejarah singkat pemahaman tentang ISO 5149 [PERLU VERIFIKASI]</h3></summary>
+  <summary><h3>D. Pengarsipan sertifikat bejana tekan, uji pabrik, dan PRV</h3></summary>
 
   <p><strong>Brief:</strong></p>
 
   <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan ISO 5149 [PERLU VERIFIKASI] secara tepat dalam rangkaian ISO 5149 [PERLU VERIFIKASI]. Keberhasilan subbab ini tampak ketika pembaca mengerjakan ulang pokok ISO 5149 [PERLU VERIFIKASI] tanpa membuka contoh dan mampu menyebutkan syarat yang membuat pengerjaannya sah.</p>
+  <p>Mengelola berkas sertifikat kepatuhan pabrikan untuk komponen kritis bertekanan termasuk receiver, heat exchanger, dan katup pelepas (ASHRAE, 2024, Standard 15).</p>
 
   <h4>Poin bahasan</h4>
   <ul>
-    <li>Pokok sejarah singkat pemahaman tentang ISO 5149 [PERLU VERIFIKASI] dalam ISO 5149 [PERLU VERIFIKASI]</li>
-    <li>Kerangka: COP = efek refrigerasi dibagi kerja kompresor; kerangka kerja terkait: R32 berpotensi pemanasan global lebih rendah dari R134a</li>
-    <li>Fokus bahasan: pengertian dan kedudukan pokok ini dalam babnya</li>
+    <li>Setiap bejana tekan (liquid receiver, accumulator, oil separator) wajib memiliki dokumen uji pabrik (ASME U-stamp, PED, atau sertifikat setara).</li>
+    <li>Sertifikat PRV mencatat set pressure, kapasitas pelepasan aliran udara/gas, tanggal pemasangan, dan tanggal kedaluwarsa penggantian.</li>
+    <li>Berita acara uji kekuatan dan uji kedap lapangan (commissioning pressure & vacuum test) disimpan bersama dokumen proyek.</li>
+    <li>Sertifikat kualifikasi tukang las/brazing dan kompetensi teknisi refrigerasi dilampirkan pada berkas penyerahan.</li>
+    <li>Arsip digital diberi indeks berdasarkan nomor aset untuk mempermudah akses saat inspeksi otoritas (AHJ).</li>
   </ul>
 
   <h4>Definisi &amp; notasi</h4>
-  <p>Definisi kerja yang dipakai sejak subbab ini: ISO 5149 [PERLU VERIFIKASI] dipahami mengikuti pakem kelompok Refrigerasi dan Tata Udara — COP = efek refrigerasi dibagi kerja kompresor. Istilah penyusunnya — ISO 5149 [PERLU VERIFIKASI] — didefinisikan satu per satu sebelum dipakai, dan istilah yang mirip tetapi berlainan makna ditegaskan batasnya terhadap pokok tetangga di dalam ISO 5149 [PERLU VERIFIKASI]. Notasi serta singkatan ditulis lengkap saat pertama kali muncul (nama besaran, simbol, dan satuannya bila ada), kemudian dipakai secara konsisten sampai akhir bab; lambang yang sama tidak dibiarkan bergeser arti antar subbab.</p>
+  <p>AHJ (Authority Having Jurisdiction) adalah instansi atau pejabat berwenang setempat yang mengesahkan kepatuhan desain, konstruksi, dan operasi fasilitas.</p>
 
   <h4>Rumus &amp; prosedur</h4>
-  <p>Prosedur pada ISO 5149 [PERLU VERIFIKASI] bertumpu pada pakem kelompok ini: psikrometri membaca kelembapan relatif dan titik embun udara. Setiap pemakaiannya ditulis sebagai urutan langkah yang dapat diperiksa ulang oleh pembaca lain.</p>
-  <ul>
-    <li>Tulis ulang soal ISO 5149 [PERLU VERIFIKASI] dengan kalimat sendiri: apa datanya, apa yang dicari.</li>
-    <li>Periksa syarat berlakunya pakem pada data tersebut dan tuliskan alasan pemilihan kaidahnya di tepi pengerjaan.</li>
-    <li>Kerjakan substitusi tahap demi tahap tanpa melompat baris, jaga konsistensi satuan dan tanda pada setiap baris.</li>
-    <li>Tutup dengan uji balik: cocokkan hasil terhadap taksiran awal dan terhadap bunyi pertanyaan semula.</li>
-  </ul>
+  <p>Periode penggantian standar PRV umumnya setiap 5 tahun sekali dari tanggal pemasangan (atau sesuai rekomendasi pabrikan dan regulasi lokal).</p>
 
   <h4>Contoh &amp; latihan</h4>
-  <p>Satu contoh penuh membuka subbab ini: dari situasi ISO 5149 [PERLU VERIFIKASI] diambil kasus yang memuat ISO 5149 [PERLU VERIFIKASI], lalu ISO 5149 [PERLU VERIFIKASI] dikerjakan mengikuti pakem beban pendinginan dinyatakan dalam ton refrigerasi sampai diperoleh hasil yang ditafsirkan maknanya dalam situasi tersebut.</p>
-  <ul>
-    <li>Latihan meniru: selesaikan kasus sejajar dengan mengganti data ISO 5149 [PERLU VERIFIKASI] dari contoh, tanpa mengubah urutan langkahnya.</li>
-    <li>Latihan mengubah: susun ulang kasusnya sehingga ISO 5149 [PERLU VERIFIKASI] harus dimulai dari besaran yang berbeda, dan jelaskan penyesuaian langkahnya.</li>
-    <li>Latihan menilai: bandingkan dua pengerjaan yang sama-sama sampai ke jawaban; tentukan mana yang alasannya sah dan tulis dasar penilaiannya.</li>
-  </ul>
+  <p>Contoh: Inspektur menemukan receiver dipasang tahun 2020 dengan PRV tertera tahun produksi 2019 dan belum pernah diganti atau dikalibrasi ulang pada tahun 2026. Apa status temuannya? Kunci jawaban: Temuan ketidaksesuaian (non-conformance); PRV sudah melampaui masa pakai aman 5 tahun sehingga wajib segera diganti dengan unit baru bersertifikat dan dicatat tanggal penggantiannya. Latihan: Dokumen apa yang membuktikan bahwa receiver mampu menahan tekanan uji desain? Kunci jawaban: Sertifikat uji hidrostatik dan dokumen desain bejana tekan (misal ASME Data Report / sertifikat pabrikan).</p>
 
   <h4>Batas Cakupan</h4>
-  <p>Subbab ini hanya membahas pokok pada judulnya dalam ISO 5149 [PERLU VERIFIKASI]. Ruang subbab sebelumnya ("Pertanyaan terbuka terkait ISO 5149 [PERLU VERIFIKASI]") dan subbab berikutnya ("Sintesis sementara mengenai ISO 5149 [PERLU VERIFIKASI]") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
+  <p>Dokumen asli kertas disimpan di arsip manajemen fasilitas, sedangkan salinan operasional tersedia bagi tim pemeliharaan.</p>
 
   <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Pertanyaan terbuka terkait ISO 5149 [PERLU VERIFIKASI]" sebagai bekal masuk; tanpa bekal itu, ISO 5149 [PERLU VERIFIKASI] kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Sintesis sementara mengenai ISO 5149 [PERLU VERIFIKASI]", yang memakai pokok ini sebagai langkah awal pengerjaannya. Dalam susunan cabang Konversi Energi dan Termofluida, subbab ini menempati simpul yang menghubungkan ISO 5149 [PERLU VERIFIKASI] dengan pakem kompresi uap: kompresor, kondensor, katup ekspansi, evaporator; menguasainya membuat pakem-pakem tetangga dalam bab ini terbaca sebagai satu kesatuan.</p>
+  <p>Menjadi bukti pendukung utama pada tahap audit sertifikasi Bab 17 dan 18.</p>
+
+  <h4>Kesalahan umum</h4>
+  <p>Membuang kartu garansi dan lembaran sertifikat pabrik di dalam kardus kemasan saat proses instalasi selesai.</p>
 
   </details>
 
   <details>
-  <summary><h3>G. Sintesis sementara mengenai ISO 5149 [PERLU VERIFIKASI]</h3></summary>
+  <summary><h3>E. Rambu peringatan ruang mesin dan informasi respons pemadam</h3></summary>
 
   <p><strong>Brief:</strong></p>
 
   <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan ISO 5149 [PERLU VERIFIKASI] secara tepat dalam rangkaian ISO 5149 [PERLU VERIFIKASI]. Pada akhir subbab, pembaca sanggup membedakan ISO 5149 [PERLU VERIFIKASI] dari pokok tetangga dalam bab yang sama dan memilih pendekatan yang tepat untuk masing-masing di dalam ISO 5149 [PERLU VERIFIKASI].</p>
+  <p>Menentukan standar rambu peringatan visual di pintu masuk ruang mesin serta isi paket informasi darurat bagi dinas pemadam kebakaran (ISO, 2014, ISO 5149-3).</p>
 
   <h4>Poin bahasan</h4>
   <ul>
-    <li>Pokok sintesis sementara mengenai ISO 5149 [PERLU VERIFIKASI] dalam ISO 5149 [PERLU VERIFIKASI]</li>
-    <li>Kerangka: ekspansi throttling berlangsung isentalpi; dimensi hitung terkait: psikrometri membaca kelembapan relatif dan titik embun udara</li>
-    <li>Fokus bahasan: bagian pembentuknya beserta hubungan antarunsur</li>
+    <li>Pintu masuk ruang mesin wajib diberi rambu jelas bertuliskan 'RUANG MESIN REFRIGERASI - HANYA PERSONIL BERWENANG'.</li>
+    <li>Rambu memuat jenis refrigeran (nomor R), kelas keselamatan (misal B2L, A2L, A3), bahaya utama (toksik/asfiksia/mudah terbakar), dan jumlah muatan total.</li>
+    <li>Tercantum nomor telepon darurat 24 jam milik teknisi fasilitas, penanggung jawab K3, dan pemadam kebakaran lokal.</li>
+    <li>Piktogram bahaya (ISO 7010 atau GHS) seperti tanda silinder gas bertekanan, bahaya api, atau tengkorak/iritan dipasang sesuai sifat refrigeran.</li>
+    <li>Untuk fasilitas industri besar, kotak dokumen darurat tahan api (Fire Box) dipasang di dekat gerbang atau lobi utama.</li>
   </ul>
 
   <h4>Definisi &amp; notasi</h4>
-  <p>Definisi kerja yang dipakai sejak subbab ini: ISO 5149 [PERLU VERIFIKASI] dipahami mengikuti pakem kelompok Refrigerasi dan Tata Udara — beban pendinginan dinyatakan dalam ton refrigerasi. Istilah penyusunnya — ISO 5149 [PERLU VERIFIKASI] — didefinisikan satu per satu sebelum dipakai, dan istilah yang mirip tetapi berlainan makna ditegaskan batasnya terhadap pokok tetangga di dalam ISO 5149 [PERLU VERIFIKASI]. Notasi serta singkatan ditulis lengkap saat pertama kali muncul (nama besaran, simbol, dan satuannya bila ada), kemudian dipakai secara konsisten sampai akhir bab; lambang yang sama tidak dibiarkan bergeser arti antar subbab.</p>
+  <p>Fire Box (Emergency Information Box) adalah kotak terkunci yang dapat diakses pemadam kebakaran berisi peta lokasi ruang mesin, jenis gas, SDS, dan sakelar pemutus utama.</p>
 
   <h4>Rumus &amp; prosedur</h4>
-  <p>Prosedur pada ISO 5149 [PERLU VERIFIKASI] bertumpu pada pakem kelompok ini: kompresi uap: kompresor, kondensor, katup ekspansi, evaporator. Setiap pemakaiannya ditulis sebagai urutan langkah yang dapat diperiksa ulang oleh pembaca lain.</p>
-  <ul>
-    <li>Tulis ulang soal ISO 5149 [PERLU VERIFIKASI] dengan kalimat sendiri: apa datanya, apa yang dicari.</li>
-    <li>Periksa syarat berlakunya pakem pada data tersebut dan tuliskan alasan pemilihan kaidahnya di tepi pengerjaan.</li>
-    <li>Kerjakan substitusi tahap demi tahap tanpa melompat baris, jaga konsistensi satuan dan tanda pada setiap baris.</li>
-    <li>Tutup dengan uji balik: cocokkan hasil terhadap taksiran awal dan terhadap bunyi pertanyaan semula.</li>
-  </ul>
+  <p>Daftar periksa rambu pintu minimal: Jenis refrigeran + Kelas + Massa muatan (kg) + Piktogram bahaya + Kontak darurat 24 jam.</p>
 
   <h4>Contoh &amp; latihan</h4>
-  <p>Satu contoh penuh membuka subbab ini: dari situasi ISO 5149 [PERLU VERIFIKASI] diambil kasus yang memuat ISO 5149 [PERLU VERIFIKASI], lalu ISO 5149 [PERLU VERIFIKASI] dikerjakan mengikuti pakem psikrometri membaca kelembapan relatif dan titik embun udara sampai diperoleh hasil yang ditafsirkan maknanya dalam situasi tersebut.</p>
-  <ul>
-    <li>Latihan meniru: selesaikan kasus sejajar dengan mengganti data ISO 5149 [PERLU VERIFIKASI] dari contoh, tanpa mengubah urutan langkahnya.</li>
-    <li>Latihan mengubah: susun ulang kasusnya sehingga ISO 5149 [PERLU VERIFIKASI] harus dimulai dari besaran yang berbeda, dan jelaskan penyesuaian langkahnya.</li>
-    <li>Latihan menilai: bandingkan dua pengerjaan yang sama-sama sampai ke jawaban; tentukan mana yang alasannya sah dan tulis dasar penilaiannya.</li>
-  </ul>
+  <p>Contoh: Fasilitas mengubah refrigeran dari R-404A (A1) menjadi R-717 (B2L) pada satu sayap gudang pendingin. Rambu apa yang wajib segera diubah di pintu? Kunci jawaban: Ganti nama refrigeran menjadi R-717 (Amonia), perbarui kelas menjadi B2L, tambahkan piktogram bahaya beracun dan mudah terbakar terbatas, serta perbarui massa muatan dan nomor darurat. Latihan: Mengapa informasi massa muatan di pintu penting bagi pemadam kebakaran? Kunci jawaban: Membantu petugas menentukan radius evakuasi aman dan memilih APD pernapasan (SCBA) sebelum memasuki gedung.</p>
 
   <h4>Batas Cakupan</h4>
-  <p>Di sini ISO 5149 [PERLU VERIFIKASI] dibatasi pada pokok judul subbab ini saja. Ruang subbab sebelumnya ("Sejarah singkat pemahaman tentang ISO 5149 [PERLU VERIFIKASI]") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
+  <p>Pastikan bahasa pada rambu mudah dipahami seluruh pekerja lokal (Bahasa Indonesia baku dan bila perlu dilengkapi istilah teknis internasional).</p>
 
   <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Sejarah singkat pemahaman tentang ISO 5149 [PERLU VERIFIKASI]" sebagai bekal masuk; tanpa bekal itu, ISO 5149 [PERLU VERIFIKASI] kehilangan titik berangkatnya. Sebagai subbab penutup bab, pokok ini merangkum bekal ISO 5149 [PERLU VERIFIKASI] untuk dipakai pada bab berikutnya, "Pertanyaan terbuka seputar refrigerant detector". Dalam susunan cabang Konversi Energi dan Termofluida, subbab ini menempati simpul yang menghubungkan ISO 5149 [PERLU VERIFIKASI] dengan pakem chiller R134a berkinerja COP ±5,87 menurut studi SNI 6390:2020; menguasainya membuat pakem-pakem tetangga dalam bab ini terbaca sebagai satu kesatuan.</p>
+  <p>Menutup rangkaian dokumentasi Bab 16 sebelum memasuki pemeriksaan berkala di Bab 17.</p>
+
+  <h4>Kesalahan umum</h4>
+  <p>Menggunakan stiker kertas biasa yang robek atau pudar terpapar hujan pada pintu ruang mesin luar ruang.</p>
 
   </details>
 
 </details>
 
 <details>
-<summary><h2>Bab 17: Pertanyaan terbuka seputar refrigerant detector</h2></summary>
+<summary><h2>Bab 17: Inspeksi Berkala, Audit Kepatuhan, dan Uji Fungsi</h2></summary>
 
-<p><em>Konteks bab:</em> Di dalam susunan buku, bab ini termasuk kelompok bahasan buku "Standar dan Keselamatan Tata Udara: ASHRAE 15, ISO 5149" (Bidang Teknik Mesin, cabang Konversi Energi dan Termofluida, kelompok Refrigerasi dan Tata Udara). Isi bab bergerak melalui besaran penentu dan hubungan dasar refrigerant detector; Mekanisme refrigerant detector langkah demi langkah; Penerapan refrigerant detector pada kasus nyata; Batas keabsahan dan kegagalan model refrigerant detector. Uraian lengkapnya mengikuti Batas Cakupan buku yang tertulis pada awal berkas, dengan pertanyaan terbuka seputar refrigerant detector sebagai benang merah bahasannya.</p>
+<p><strong>Catatan:</strong> Bab ini menyediakan panduan inspeksi lapangan, frekuensi pemeriksaan kebocoran, kalibrasi perangkat proteksi, serta metode audit kepatuhan terhadap standar keselamatan.</p>
 
   <details>
-  <summary><h3>A. Besaran penentu dan hubungan dasar refrigerant detector</h3></summary>
+  <summary><h3>A. Jadwal inspeksi preventif dan frekuensi uji kebocoran</h3></summary>
 
   <p><strong>Brief:</strong></p>
 
   <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan refrigerant detector secara tepat dalam rangkaian pertanyaan terbuka seputar refrigerant detector. Keberhasilan subbab ini tampak ketika pembaca mengerjakan ulang pokok refrigerant detector tanpa membuka contoh dan mampu menyebutkan syarat yang membuat pengerjaannya sah.</p>
+  <p>Menetapkan frekuensi inspeksi kebocoran berkala berdasarkan jumlah muatan refrigeran dan risiko lingkungan fasilitas (ISO, 2014, ISO 5149-4).</p>
 
   <h4>Poin bahasan</h4>
   <ul>
-    <li>Pokok besaran penentu dalam pertanyaan terbuka seputar refrigerant detector</li>
-    <li>Pokok hubungan dasar refrigerant detector pada subbab ini</li>
-    <li>Kerangka: COP = efek refrigerasi dibagi kerja kompresor; kerangka kerja terkait: chiller R134a berkinerja COP ±5,87 menurut studi SNI 6390:2020</li>
-    <li>Fokus bahasan: butir yang diteruskan dari pokok ini ke subbab berikutnya</li>
+    <li>Sistem dengan muatan refrigeran lebih besar wajib diperiksa kebocorannya lebih sering dibanding sistem berkapasitas kecil.</li>
+    <li>Sebagai acuan praktik internasional (misal skema F-gas/ISO 5149-4): sistem kecil diperiksa tahunan, sistem menengah tiap 6 bulan, dan sistem besar tiap 3 bulan.</li>
+    <li>Pemasangan sistem deteksi kebocoran otomatis (fixed leak detection) biasanya memperpanjang interval pemeriksaan manual hingga dua kali lipat.</li>
+    <li>Inspeksi visual bulanan oleh operator mencakup pemeriksaan suara abnormal kompresor, getaran pipa, kebocoran oli, dan kondisi isolasi termal.</li>
+    <li>Setiap perbaikan kebocoran wajib diikuti pemeriksaan tindak lanjut (follow-up check) dalam waktu maksimal 30 hari.</li>
   </ul>
 
   <h4>Definisi &amp; notasi</h4>
-  <p>Pengertian pokok yang dikunci di subbab ini ialah refrigerant detector, dibaca persis dalam pakem kelompok Refrigerasi dan Tata Udara: ekspansi throttling berlangsung isentalpi. Istilah penyusunnya — refrigerant detector — didefinisikan satu per satu sebelum dipakai, dan istilah yang mirip tetapi berlainan makna ditegaskan batasnya terhadap pokok tetangga di dalam pertanyaan terbuka seputar refrigerant detector. Notasi serta singkatan ditulis lengkap saat pertama kali muncul (nama besaran, simbol, dan satuannya bila ada), kemudian dipakai secara konsisten sampai akhir bab; lambang yang sama tidak dibiarkan bergeser arti antar subbab.</p>
+  <p>Deteksi tidak langsung (indirect leak check) menilai parameter operasi seperti superheat, subcooling, tekanan, dan buku log; deteksi langsung memakai alat elektronik, ultrasonik, atau busa sabun.</p>
 
   <h4>Rumus &amp; prosedur</h4>
-  <p>Rumus tumpuan subbab ini adalah pakem kelompok berikut: kompresi uap: kompresor, kondensor, katup ekspansi, evaporator. Hubungan itu dipakai hanya setelah syarat pada data terpenuhi, bukan dihafal lepas dari konteks refrigerant detector.</p>
-  <ul>
-    <li>Catat besaran yang diketahui dan yang ditanyakan pada refrigerant detector, lengkap dengan satuan dan tandanya.</li>
-    <li>Tentukan kaidah dari pakem di atas yang syaratnya cocok dengan data; bila syaratnya tidak terpenuhi, kembali ke definisi pada label sebelumnya.</li>
-    <li>Ganti nilai ke dalam rumus selangkah demi selangkah — satu baris untuk satu operasi — supaya titik kekeliruan mudah dilacak.</li>
-    <li>Periksa hasil dengan taksiran kasar dan dengan memasukkannya kembali ke hubungan awal; hasil baru diterima bila kedua pemeriksaan itu lolos.</li>
-  </ul>
+  <p>Rumus ekuivalen CO2 untuk menentukan kewajiban regulasi lingkungan: tCO2e = (Massa_kg x GWP) / 1.000.</p>
 
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh yang dikerjakan sampai tuntas memakai sebuah soal terstruktur tentang pertanyaan terbuka seputar refrigerant detector yang memuat refrigerant detector: diketahui dan ditanyakan ditulis lebih dulu, pakem chiller R134a berkinerja COP ±5,87 menurut studi SNI 6390:2020 diterapkan pada refrigerant detector baris demi baris disertai alasan tiap langkah, dan hasil akhirnya ditafsirkan kembali ke bunyi soal — tidak berhenti pada angka.</p>
-  <ul>
-    <li>Soal tiruan: kerjakan kembali contoh dengan data pada refrigerant detector diganti; selesaikan sebelum membuka pembahasan.</li>
-    <li>Soal ubahan: tukar besaran yang ditanyakan pada refrigerant detector, lalu tunjukkan langkah mana yang berubah karenanya.</li>
-    <li>Soal penalaran: periksa pengerjaan teman yang disediakan di subbab ini, temukan baris pertamanya yang keliru, dan perbaiki dengan alasan tertulis.</li>
-  </ul>
+  <p>Contoh: Suatu chiller menggunakan 50 kg refrigeran R-404A (GWP sekitar 3.922). Hitung nilai ekuivalen CO2-nya. Kunci jawaban: tCO2e = (50 x 3.922) / 1.000 = 196,1 ton CO2e. Latihan: Jika sistem serupa menggunakan 50 kg R-32 (GWP = 675), hitung nilai tCO2e-nya dan bandingkan. Kunci jawaban: tCO2e = (50 x 675) / 1.000 = 33,75 ton CO2e (sekitar 83 persen lebih rendah dampak emisinya).</p>
 
   <h4>Batas Cakupan</h4>
-  <p>Subbab ini hanya membahas pokok pada judulnya dalam pertanyaan terbuka seputar refrigerant detector. Ruang subbab berikutnya ("Mekanisme refrigerant detector langkah demi langkah") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
+  <p>Batas ambang tCO2e untuk wajib inspeksi dapat berbeda antar negara; selalu konfirmasikan dengan regulasi lingkungan nasional yang berlaku.</p>
 
   <h4>Keterkaitan</h4>
-  <p>Sebagai subbab pembuka, refrigerant detector meletakkan bekal bagi seluruh rangkaian pertanyaan terbuka seputar refrigerant detector. Ke depan, hasilnya diteruskan ke "Mekanisme refrigerant detector langkah demi langkah", yang memakai pokok ini sebagai langkah awal pengerjaannya. Pada peta cabang Konversi Energi dan Termofluida, pokok ini bertumpu pada pakem COP = efek refrigerasi dibagi kerja kompresor dan menjadi prasyarat membaca pakem lain dalam bab yang sama.</p>
+  <p>Menghubungkan data pengisian di buku log Bab 16.C dengan tindakan pemeriksaan lapangan.</p>
 
   <h4>Kesalahan umum</h4>
-  <p>Kekeliruan yang paling sering muncul pada refrigerant detector ialah melompat ke hitungan sebelum memeriksa syarat kaidah yang dipakai (kompresi uap: kompresor, kondensor, katup ekspansi, evaporator); hasilnya tampak rapi padahal tidak berlaku. Subbab ini menandai titik periksa syarat itu secara eksplisit dan menampilkan satu pengerjaan keliru yang lalu diperbaiki baris demi baris.</p>
+  <p>Menganggap sistem tidak bocor sama sekali selama ruang mesin masih terasa dingin tanpa pernah melakukan pemeriksaan dengan detektor kebocoran.</p>
 
   </details>
 
   <details>
-  <summary><h3>B. Mekanisme refrigerant detector langkah demi langkah</h3></summary>
+  <summary><h3>B. Uji fungsi (bump test) dan kalibrasi sensor detektor gas</h3></summary>
 
   <p><strong>Brief:</strong></p>
 
   <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan refrigerant detector secara tepat dalam rangkaian pertanyaan terbuka seputar refrigerant detector. Pada akhir subbab, pembaca sanggup membedakan refrigerant detector dari pokok tetangga dalam bab yang sama dan memilih pendekatan yang tepat untuk masing-masing di dalam pertanyaan terbuka seputar refrigerant detector.</p>
+  <p>Menjelaskan perbedaan antara bump test rutin dan kalibrasi penuh sensor gas beserta kriteria kelulusan waktu respons (ASHRAE, 2024, Standard 15).</p>
 
   <h4>Poin bahasan</h4>
   <ul>
-    <li>Pokok mekanisme refrigerant detector langkah demi langkah dalam pertanyaan terbuka seputar refrigerant detector</li>
-    <li>Kerangka: ekspansi throttling berlangsung isentalpi; kerangka kerja terkait: COP = efek refrigerasi dibagi kerja kompresor</li>
-    <li>Fokus bahasan: pengertian dan kedudukan pokok ini dalam babnya</li>
+    <li>Bump test adalah pengujian singkat dengan mengalirkan gas uji berlabel konsentrasi diketahui untuk memastikan sensor bereaksi dan alarm serta interlock aktif.</li>
+    <li>Kalibrasi penuh menyesuaikan kembali pembacaan nol (zero) dan rentang (span) sensor terhadap gas standar bersertifikat bila ditemukan penyimpangan.</li>
+    <li>Pemeriksaan visual dan bump test umumnya dilakukan setiap 3 sampai 6 bulan, sedangkan penggantian elemen sensor mengikuti umur pakai (biasanya 2 sampai 5 tahun).</li>
+    <li>Saat menguji interlock ventilasi dan pemutus kompresor, pastikan koordinasi dengan operator agar proses produksi tidak rusak mendadak.</li>
+    <li>Catat waktu respons alarm (T90), nilai bacaan sebelum/sesudah kalibrasi, dan status relay keluaran.</li>
   </ul>
 
   <h4>Definisi &amp; notasi</h4>
-  <p>Pengertian pokok yang dikunci di subbab ini ialah refrigerant detector, dibaca persis dalam pakem kelompok Refrigerasi dan Tata Udara: psikrometri membaca kelembapan relatif dan titik embun udara. Pembaca dikenalkan pada kosakata pokoknya — refrigerant detector — beserta notasi penulisannya sebelum masuk ke pengerjaan. Bila satu lambang muncul dalam dua konteks di pertanyaan terbuka seputar refrigerant detector, perbedaannya ditandai secara eksplisit agar tidak terbawa keliru ke subbab berikutnya.</p>
+  <p>Zero gas adalah udara bersih bebas refrigeran target (atau nitrogen murni) untuk menyetel titik nol pembacaan; span gas adalah campuran gas dengan konsentrasi terakreditasi.</p>
 
   <h4>Rumus &amp; prosedur</h4>
-  <p>Rumus tumpuan subbab ini adalah pakem kelompok berikut: R32 berpotensi pemanasan global lebih rendah dari R134a. Hubungan itu dipakai hanya setelah syarat pada data terpenuhi, bukan dihafal lepas dari konteks refrigerant detector.</p>
-  <ul>
-    <li>Catat besaran yang diketahui dan yang ditanyakan pada refrigerant detector, lengkap dengan satuan dan tandanya.</li>
-    <li>Tentukan kaidah dari pakem di atas yang syaratnya cocok dengan data; bila syaratnya tidak terpenuhi, kembali ke definisi pada label sebelumnya.</li>
-    <li>Ganti nilai ke dalam rumus selangkah demi selangkah — satu baris untuk satu operasi — supaya titik kekeliruan mudah dilacak.</li>
-    <li>Periksa hasil dengan taksiran kasar dan dengan memasukkannya kembali ke hubungan awal; hasil baru diterima bila kedua pemeriksaan itu lolos.</li>
-  </ul>
+  <p>Toleransi kalibrasi praktis: pembacaan sensor diharapkan berada dalam rentang plus/minus 10 persen dari nilai konsentrasi gas uji standar.</p>
 
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh yang dikerjakan sampai tuntas memakai sebuah soal terstruktur tentang pertanyaan terbuka seputar refrigerant detector yang memuat refrigerant detector: diketahui dan ditanyakan ditulis lebih dulu, pakem beban pendinginan dinyatakan dalam ton refrigerasi diterapkan pada refrigerant detector baris demi baris disertai alasan tiap langkah, dan hasil akhirnya ditafsirkan kembali ke bunyi soal — tidak berhenti pada angka.</p>
-  <ul>
-    <li>Soal tiruan: kerjakan kembali contoh dengan data pada refrigerant detector diganti; selesaikan sebelum membuka pembahasan.</li>
-    <li>Soal ubahan: tukar besaran yang ditanyakan pada refrigerant detector, lalu tunjukkan langkah mana yang berubah karenanya.</li>
-    <li>Soal penalaran: periksa pengerjaan teman yang disediakan di subbab ini, temukan baris pertamanya yang keliru, dan perbaiki dengan alasan tertulis.</li>
-  </ul>
+  <p>Contoh: Sensor CO2 diuji menggunakan gas kalibrasi 5.000 ppm dan terbaca 4.300 ppm. Hitung persentase penyimpangan pembacaan. Kunci jawaban: Penyimpangan = (4.300 - 5.000) / 5.000 x 100 persen = -14 persen. Karena melebihi toleransi plus/minus 10 persen, sensor wajib dikalibrasi ulang atau diganti. Latihan: Apa bahaya jika sensor membaca 14 persen lebih rendah daripada kenyataan? Kunci jawaban: Alarm bahaya asfiksia akan terlambat berbunyi saat konsentrasi sebenarnya sudah melampaui ambang aman.</p>
 
   <h4>Batas Cakupan</h4>
-  <p>Di sini pertanyaan terbuka seputar refrigerant detector dibatasi pada pokok judul subbab ini saja. Ruang subbab sebelumnya ("Besaran penentu dan hubungan dasar refrigerant detector") dan subbab berikutnya ("Penerapan refrigerant detector pada kasus nyata") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
+  <p>Beberapa fasilitas memilih mode test-inhibit pada sirine eksternal saat uji kalibrasi, namun wajib dikembalikan ke mode aktif sesudah selesai.</p>
 
   <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Besaran penentu dan hubungan dasar refrigerant detector" sebagai bekal masuk; tanpa bekal itu, refrigerant detector kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Penerapan refrigerant detector pada kasus nyata", yang memakai pokok ini sebagai langkah awal pengerjaannya. Pada peta cabang Konversi Energi dan Termofluida, pokok ini bertumpu pada pakem chiller R134a berkinerja COP ±5,87 menurut studi SNI 6390:2020 dan menjadi prasyarat membaca pakem lain dalam bab yang sama.</p>
+  <p>Memverifikasi keandalan instrumen proteksi yang dibahas di Bab 10.B dan Bab 11.D.</p>
 
   <h4>Kesalahan umum</h4>
-  <p>Kekeliruan yang paling sering muncul pada refrigerant detector ialah melompat ke hitungan sebelum memeriksa syarat kaidah yang dipakai (R32 berpotensi pemanasan global lebih rendah dari R134a); hasilnya tampak rapi padahal tidak berlaku. Subbab ini menandai titik periksa syarat itu secara eksplisit dan menampilkan satu pengerjaan keliru yang lalu diperbaiki baris demi baris.</p>
+  <p>Menekan tombol 'test' elektrik di layar panel detektor lalu mengklaim sensor gas sudah terkalibrasi penuh.</p>
 
   </details>
 
   <details>
-  <summary><h3>C. Penerapan refrigerant detector pada kasus nyata</h3></summary>
+  <summary><h3>C. Inspeksi ventilasi darurat, sakelar jarak jauh, dan katup PRV</h3></summary>
 
   <p><strong>Brief:</strong></p>
 
   <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan refrigerant detector secara tepat dalam rangkaian pertanyaan terbuka seputar refrigerant detector. Tujuan ini terukur dari langkah tertulis yang lengkap pada soal setara mengenai refrigerant detector — bukan dari jawaban akhir yang ditebak tanpa alasan.</p>
+  <p>Menyusun daftar periksa pengujian fisik kipas ventilasi darurat, tombol emergency shutdown, serta inspeksi visual katup pelepas tekanan (ISO, 2014, ISO 5149-3).</p>
 
   <h4>Poin bahasan</h4>
   <ul>
-    <li>Pokok penerapan refrigerant detector pada kasus nyata dalam pertanyaan terbuka seputar refrigerant detector</li>
-    <li>Kerangka: chiller R134a berkinerja COP ±5,87 menurut studi SNI 6390:2020; dimensi hitung terkait: kompresi uap: kompresor, kondensor, katup ekspansi, evaporator</li>
-    <li>Fokus bahasan: pengertian dan kedudukan pokok ini dalam babnya</li>
+    <li>Pastikan kisi-kisi masuk (louver) dan kipas buang ventilasi darurat bebas dari hambatan debu, sarang burung, atau tumpukan barang gudang.</li>
+    <li>Ukur kecepatan aliran udara aktual memakai anemometer dan bandingkan dengan laju desain (m3/s atau cfm).</li>
+    <li>Uji tombol pemutus daya darurat (E-stop / remote shutdown) yang terletak di luar pintu ruang mesin untuk memastikan daya kompresor terputus seketika.</li>
+    <li>Lakukan inspeksi visual pada PRV dan pipa buangnya: pastikan tidak ada korosi parah, sumbatan es/air hujan, kebocoran segel, atau modifikasi katup penutup.</li>
+    <li>Periksa tutup hujan (rain cap) pada ujung atas pipa buang PRV agar terbuka bebas saat terjadi pelepasan tekanan.</li>
   </ul>
 
   <h4>Definisi &amp; notasi</h4>
-  <p>Definisi kerja yang dipakai sejak subbab ini: refrigerant detector dipahami mengikuti pakem kelompok Refrigerasi dan Tata Udara — chiller R134a berkinerja COP ±5,87 menurut studi SNI 6390:2020. Pembaca dikenalkan pada kosakata pokoknya — refrigerant detector — beserta notasi penulisannya sebelum masuk ke pengerjaan. Bila satu lambang muncul dalam dua konteks di pertanyaan terbuka seputar refrigerant detector, perbedaannya ditandai secara eksplisit agar tidak terbawa keliru ke subbab berikutnya.</p>
+  <p>Anemometer adalah alat ukur kecepatan udara yang dipakai bersama luas penampang saluran untuk menghitung laju aliran volumetrik aktual kipas ventilasi.</p>
 
   <h4>Rumus &amp; prosedur</h4>
-  <p>Prosedur pada refrigerant detector bertumpu pada pakem kelompok ini: ekspansi throttling berlangsung isentalpi. Setiap pemakaiannya ditulis sebagai urutan langkah yang dapat diperiksa ulang oleh pembaca lain.</p>
-  <ul>
-    <li>Tulis ulang soal refrigerant detector dengan kalimat sendiri: apa datanya, apa yang dicari.</li>
-    <li>Periksa syarat berlakunya pakem pada data tersebut dan tuliskan alasan pemilihan kaidahnya di tepi pengerjaan.</li>
-    <li>Kerjakan substitusi tahap demi tahap tanpa melompat baris, jaga konsistensi satuan dan tanda pada setiap baris.</li>
-    <li>Tutup dengan uji balik: cocokkan hasil terhadap taksiran awal dan terhadap bunyi pertanyaan semula.</li>
-  </ul>
+  <p>Perhitungan aliran aktual: Q_aktual = v_rata2 (m/s) x A_efektif_bukaan (m2).</p>
 
   <h4>Contoh &amp; latihan</h4>
-  <p>Satu contoh penuh membuka subbab ini: dari situasi pertanyaan terbuka seputar refrigerant detector diambil kasus yang memuat refrigerant detector, lalu refrigerant detector dikerjakan mengikuti pakem kompresi uap: kompresor, kondensor, katup ekspansi, evaporator sampai diperoleh hasil yang ditafsirkan maknanya dalam situasi tersebut.</p>
-  <ul>
-    <li>Latihan meniru: selesaikan kasus sejajar dengan mengganti data refrigerant detector dari contoh, tanpa mengubah urutan langkahnya.</li>
-    <li>Latihan mengubah: susun ulang kasusnya sehingga refrigerant detector harus dimulai dari besaran yang berbeda, dan jelaskan penyesuaian langkahnya.</li>
-    <li>Latihan menilai: bandingkan dua pengerjaan yang sama-sama sampai ke jawaban; tentukan mana yang alasannya sah dan tulis dasar penilaiannya.</li>
-  </ul>
+  <p>Contoh: Bukaan kisi-kisi buang ruang mesin memiliki luas efektif 0,60 m2 dan pengukuran anemometer menunjukkan kecepatan rata-rata 3,2 m/s. Hitung laju aliran udara aktual. Kunci jawaban: Q_aktual = 3,2 x 0,60 = 1,92 m3/s. Latihan: Jika syarat minimum desain adalah 2,10 m3/s (seperti contoh amonia di Bab 10.C), apa kesimpulannya? Kunci jawaban: Kurang 0,18 m3/s (8,6 persen di bawah syarat); periksa kekencangan sabuk V-belt kipas, kebersihan kisi-kisi, atau tingkatkan kapasitas kipas.</p>
 
   <h4>Batas Cakupan</h4>
-  <p>Ruang lingkup subbab ini ialah pokok judulnya di dalam pertanyaan terbuka seputar refrigerant detector. Ruang subbab sebelumnya ("Mekanisme refrigerant detector langkah demi langkah") dan subbab berikutnya ("Batas keabsahan dan kegagalan model refrigerant detector") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
+  <p>Uji aktual pelepasan PRV tidak dilakukan di atas sistem bertekanan aktif; PRV yang diragukan atau kedaluwarsa harus dilepas dan diuji di bengkel kalibrasi atau diganti baru.</p>
 
   <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Mekanisme refrigerant detector langkah demi langkah" sebagai bekal masuk; tanpa bekal itu, refrigerant detector kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Batas keabsahan dan kegagalan model refrigerant detector", yang memakai pokok ini sebagai langkah awal pengerjaannya. Dalam susunan cabang Konversi Energi dan Termofluida, subbab ini menempati simpul yang menghubungkan pertanyaan terbuka seputar refrigerant detector dengan pakem COP = efek refrigerasi dibagi kerja kompresor; menguasainya membuat pakem-pakem tetangga dalam bab ini terbaca sebagai satu kesatuan.</p>
+  <p>Menghubungkan perhitungan desain ventilasi di Bab 10.C dengan verifikasi operasi nyata.</p>
 
   <h4>Kesalahan umum</h4>
-  <p>Pada refrigerant detector, kekeliruan khas pembaca adalah tertukar antara refrigerant detector dan pokok tetangga dalam bab yang sama, serta lalai menuliskan satuan atau tanda pada hasil antara. Karena itu subbab ini meletakkan dua pengerjaan berdampingan — yang keliru dan yang benar — dan meminta pembaca menemukan baris pertama yang menyimpang sebelum membaca perbaikannya.</p>
+  <p>Membiarkan palet kardus dan kotak suku cadang menumpuk di depan kipas atau di sekitar sakelar pemutus darurat.</p>
 
   </details>
 
   <details>
-  <summary><h3>D. Batas keabsahan dan kegagalan model refrigerant detector</h3></summary>
+  <summary><h3>D. Audit kepatuhan mandiri (internal safety audit) dan klasifikasi temuan</h3></summary>
 
   <p><strong>Brief:</strong></p>
 
   <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan refrigerant detector secara tepat dalam rangkaian pertanyaan terbuka seputar refrigerant detector. Pembaca dinyatakan tuntas bila sanggup memeriksa kewajaran hasil refrigerant detector dan menunjukkan letak kekeliruan pada pengerjaan yang sengaja dibuat menyimpang.</p>
+  <p>Mengelompokkan temuan audit keselamatan refrigerasi berdasarkan tingkat kekritisan risiko untuk menentukan tenggat perbaikan (ASHRAE, 2024, Standard 15).</p>
 
   <h4>Poin bahasan</h4>
   <ul>
-    <li>Pokok batas keabsahan dalam pertanyaan terbuka seputar refrigerant detector</li>
-    <li>Pokok kegagalan model refrigerant detector pada subbab ini</li>
-    <li>Kerangka: ekspansi throttling berlangsung isentalpi; dimensi hitung terkait: chiller R134a berkinerja COP ±5,87 menurut studi SNI 6390:2020</li>
-    <li>Fokus bahasan: penerapannya pada contoh dalam bab yang sama</li>
+    <li>Audit mandiri dilakukan setidaknya setahun sekali sebelum inspeksi resmi pihak ketiga atau instansi pemerintah (AHJ).</li>
+    <li>Temuan dikelompokkan menjadi tiga kategori: Kritis (risiko cedera fatal/ledakan segera), Mayor (pelanggaran standar tanpa bahaya instan), dan Minor (kelengkapan administrasi ringan).</li>
+    <li>Setiap temuan Kritis wajib diikuti tindakan penghentian sementara atau pengendalian sementara dalam 24 jam.</li>
+    <li>Laporan audit harus menyertakan foto bukti kondisi, acuan pasal/prinsip standar, tindakan korektif, penanggung jawab (PIC), dan tenggat waktu.</li>
+    <li>Rapat tinjauan manajemen menutup siklus audit dengan memastikan dana dan sumber daya perbaikan tersedia.</li>
   </ul>
 
   <h4>Definisi &amp; notasi</h4>
-  <p>Definisi kerja yang dipakai sejak subbab ini: refrigerant detector dipahami mengikuti pakem kelompok Refrigerasi dan Tata Udara — kompresi uap: kompresor, kondensor, katup ekspansi, evaporator. Unsur istilah yang menyusunnya (refrigerant detector) diurai lebih dulu, sebab kekeliruan pada pertanyaan terbuka seputar refrigerant detector umumnya berawal dari istilah yang tertukar. Setiap lambang diperkenalkan bersama nama besaran dan satuannya, lalu dipertahankan maknanya sampai bab berakhir.</p>
+  <p>CAPA (Corrective and Preventive Action) adalah sistem tindak lanjut terstruktur untuk memperbaiki penyimpangan yang ditemukan sekaligus menghilangkan akar penyebabnya.</p>
 
   <h4>Rumus &amp; prosedur</h4>
-  <p>Prosedur pada refrigerant detector bertumpu pada pakem kelompok ini: COP = efek refrigerasi dibagi kerja kompresor. Setiap pemakaiannya ditulis sebagai urutan langkah yang dapat diperiksa ulang oleh pembaca lain.</p>
-  <ul>
-    <li>Tulis ulang soal refrigerant detector dengan kalimat sendiri: apa datanya, apa yang dicari.</li>
-    <li>Periksa syarat berlakunya pakem pada data tersebut dan tuliskan alasan pemilihan kaidahnya di tepi pengerjaan.</li>
-    <li>Kerjakan substitusi tahap demi tahap tanpa melompat baris, jaga konsistensi satuan dan tanda pada setiap baris.</li>
-    <li>Tutup dengan uji balik: cocokkan hasil terhadap taksiran awal dan terhadap bunyi pertanyaan semula.</li>
-  </ul>
+  <p>Matriks prioritas perbaikan praktis: Kritis (segera / <= 24 jam), Mayor (<= 30 hari), Minor (<= 90 hari).</p>
 
   <h4>Contoh &amp; latihan</h4>
-  <p>Satu contoh penuh membuka subbab ini: dari situasi pertanyaan terbuka seputar refrigerant detector diambil kasus yang memuat refrigerant detector, lalu refrigerant detector dikerjakan mengikuti pakem chiller R134a berkinerja COP ±5,87 menurut studi SNI 6390:2020 sampai diperoleh hasil yang ditafsirkan maknanya dalam situasi tersebut.</p>
-  <ul>
-    <li>Latihan meniru: selesaikan kasus sejajar dengan mengganti data refrigerant detector dari contoh, tanpa mengubah urutan langkahnya.</li>
-    <li>Latihan mengubah: susun ulang kasusnya sehingga refrigerant detector harus dimulai dari besaran yang berbeda, dan jelaskan penyesuaian langkahnya.</li>
-    <li>Latihan menilai: bandingkan dua pengerjaan yang sama-sama sampai ke jawaban; tentukan mana yang alasannya sah dan tulis dasar penilaiannya.</li>
-  </ul>
+  <p>Contoh: Selama audit ditemukan (1) segel kalibrasi detektor amonia kedaluwarsa 2 tahun dan (2) satu baut klem pipa tidak seragam jenisnya. Klasifikasikan keduanya. Kunci jawaban: (1) Kritis/Mayor tinggi karena hilangnya jaminan peringatan dini gas toksik sehingga harus segera diuji dan dikalibrasi; (2) Minor karena hanya perbaikan standar kerapian mekanis selama kekuatan sanggahan masih memadai. Latihan: Mengapa bukti foto 'sesudah perbaikan' penting dilampirkan sebelum menutup status temuan? Kunci jawaban: Untuk verifikasi objektif bahwa tindakan korektif benar-benar tuntas di lapangan.</p>
 
   <h4>Batas Cakupan</h4>
-  <p>Di sini pertanyaan terbuka seputar refrigerant detector dibatasi pada pokok judul subbab ini saja. Ruang subbab sebelumnya ("Penerapan refrigerant detector pada kasus nyata") dan subbab berikutnya ("Salah tafsir yang lazim mengenai refrigerant detector") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
+  <p>Kriteria kategori audit dapat disesuaikan dengan kebijakan sistem manajemen K3 perusahaan (seperti ISO 45001).</p>
 
   <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Penerapan refrigerant detector pada kasus nyata" sebagai bekal masuk; tanpa bekal itu, refrigerant detector kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Salah tafsir yang lazim mengenai refrigerant detector", yang memakai pokok ini sebagai langkah awal pengerjaannya. Dalam susunan cabang Konversi Energi dan Termofluida, subbab ini menempati simpul yang menghubungkan pertanyaan terbuka seputar refrigerant detector dengan pakem beban pendinginan dinyatakan dalam ton refrigerasi; menguasainya membuat pakem-pakem tetangga dalam bab ini terbaca sebagai satu kesatuan.</p>
-
-  </details>
-
-  <details>
-  <summary><h3>E. Salah tafsir yang lazim mengenai refrigerant detector</h3></summary>
-
-  <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan refrigerant detector secara tepat dalam rangkaian pertanyaan terbuka seputar refrigerant detector. Pembaca dinyatakan tuntas bila sanggup memeriksa kewajaran hasil refrigerant detector dan menunjukkan letak kekeliruan pada pengerjaan yang sengaja dibuat menyimpang.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok salah tafsir yang lazim mengenai refrigerant detector dalam pertanyaan terbuka seputar refrigerant detector</li>
-    <li>Kerangka: beban pendinginan dinyatakan dalam ton refrigerasi; kerangka kerja terkait: COP = efek refrigerasi dibagi kerja kompresor</li>
-    <li>Fokus bahasan: besaran penentu hasil pada pokok ini</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Subbab ini membuka dengan menegaskan arti refrigerant detector sebagaimana dirumuskan pakem kelompok Refrigerasi dan Tata Udara: kompresi uap: kompresor, kondensor, katup ekspansi, evaporator. Unsur istilah yang menyusunnya (refrigerant detector) diurai lebih dulu, sebab kekeliruan pada pertanyaan terbuka seputar refrigerant detector umumnya berawal dari istilah yang tertukar. Setiap lambang diperkenalkan bersama nama besaran dan satuannya, lalu dipertahankan maknanya sampai bab berakhir.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Kaidah hitung yang mengatur refrigerant detector diringkas oleh pakem kelompok berikut: psikrometri membaca kelembapan relatif dan titik embun udara. Subbab ini menurunkan kaidah itu dari definisi, lalu memakainya dalam prosedur baku berikut.</p>
-  <ul>
-    <li>Berangkat dari definisi refrigerant detector pada label sebelumnya, tuliskan hubungan yang menghubungkan besaran diketahui dengan yang ditanyakan.</li>
-    <li>Susun data ke bentuk yang diminta kaidah (samakan satuan, rapikan tanda, kelompokkan suku sejenis bila ada).</li>
-    <li>Jalankan prosedur baris demi baris; di setiap pergantian baris, sebutkan kaidah yang dipakai agar pengerjaan dapat diaudit.</li>
-    <li>Nilai hasil dengan dua cara: taksiran kewajaran dan pengerjaan balik dari jawaban menuju data awal.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Contoh terpandu pada subbab ini menuntaskan satu kasus refrigerant detector dari awal sampai akhir: rumusan soal, penerapan pakem COP = efek refrigerasi dibagi kerja kompresor pada refrigerant detector, sampai penafsiran hasil — setiap baris hitungan diberi keterangan kaidah yang sedang dipakai.</p>
-  <ul>
-    <li>Kerjakan soal dengan pola contoh tetapi data refrigerant detector yang baru; kunci hanya memuat hasil akhir, jadi langkah harus ditulis lengkap.</li>
-    <li>Buat satu soal setara tentang refrigerant detector dari konteks bab ini, tukarkan dengan pembaca lain, dan nilai pengerjaannya memakai daftar periksa subbab ini.</li>
-    <li>Tutup subbab dengan satu soal campuran yang memadukan subbab ini dengan subbab sebelumnya dalam bab yang sama.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Subbab ini hanya membahas pokok pada judulnya dalam pertanyaan terbuka seputar refrigerant detector. Ruang subbab sebelumnya ("Batas keabsahan dan kegagalan model refrigerant detector") dan subbab berikutnya ("Sejarah singkat pemahaman tentang refrigerant detector") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Batas keabsahan dan kegagalan model refrigerant detector" sebagai bekal masuk; tanpa bekal itu, refrigerant detector kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Sejarah singkat pemahaman tentang refrigerant detector", yang memakai pokok ini sebagai langkah awal pengerjaannya. Kedudukan subbab ini pada cabang Konversi Energi dan Termofluida ditopang oleh pakem chiller R134a berkinerja COP ±5,87 menurut studi SNI 6390:2020; dari simpul itulah jalur belajar diteruskan ke pokok lain yang memakai hasil refrigerant detector sebagai bahan mentahnya.</p>
+  <p>Menghubungkan seluruh elemen teknis Bab 10-16 menjadi satu instrumen evaluasi terpadu.</p>
 
   <h4>Kesalahan umum</h4>
-  <p>Notasi pada refrigerant detector rawan disalahbaca ketika lambang yang sama dipakai untuk dua makna berbeda saat konteksnya bergeser di dalam pertanyaan terbuka seputar refrigerant detector. Subbab ini menegaskan kembali arti tiap lambang saat pertama muncul, menekankan pakem psikrometri membaca kelembapan relatif dan titik embun udara, dan menutup dengan daftar kekeliruan tulis yang wajib dihindari pembaca.</p>
+  <p>Mencatat daftar panjang temuan di laporan audit tahunan tanpa menetapkan satu pun nama penanggung jawab dan tenggat penyelesaian.</p>
 
   </details>
 
   <details>
-  <summary><h3>F. Sejarah singkat pemahaman tentang refrigerant detector</h3></summary>
+  <summary><h3>E. Daftar periksa pemeriksaan sistem setelah pemadaman besar atau bencana</h3></summary>
 
   <p><strong>Brief:</strong></p>
 
   <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan refrigerant detector secara tepat dalam rangkaian pertanyaan terbuka seputar refrigerant detector. Keberhasilan subbab ini tampak ketika pembaca mengerjakan ulang pokok refrigerant detector tanpa membuka contoh dan mampu menyebutkan syarat yang membuat pengerjaannya sah.</p>
+  <p>Menyusun urutan verifikasi keselamatan sebelum menyalakan kembali sistem tata udara pasca-pemadaman listrik lama, banjir, atau gempa (ISO, 2014, ISO 5149-4).</p>
 
   <h4>Poin bahasan</h4>
   <ul>
-    <li>Pokok sejarah singkat pemahaman tentang refrigerant detector dalam pertanyaan terbuka seputar refrigerant detector</li>
-    <li>Kerangka: COP = efek refrigerasi dibagi kerja kompresor; kerangka kerja terkait: psikrometri membaca kelembapan relatif dan titik embun udara</li>
-    <li>Fokus bahasan: cara memeriksa kebenaran hasil pada pokok ini</li>
+    <li>Jangan langsung menyalakan sakelar utama setelah banjir atau gempa bumi tanpa pemeriksaan visual dan isolasi listrik.</li>
+    <li>Periksa kerusakan struktural pada dudukan kompresor, retakan sambungan pipa, kemiringan bejana tekan, dan keutuhan katup PRV.</li>
+    <li>Ukur tahanan isolasi (megger test) pada motor kompresor, kipas, dan kabel daya utama bila area sempat terkena kelembapan tinggi atau banjir.</li>
+    <li>Lakukan pemeriksaan tekanan diam (standstill pressure) serta bacaan detektor gas sebelum pekerja masuk kembali ke ruang mesin.</li>
+    <li>Nyalakan sistem secara bertahap sambil memantau arus, getaran, suhu buang, dan tekanan operasi.</li>
   </ul>
 
   <h4>Definisi &amp; notasi</h4>
-  <p>Definisi kerja yang dipakai sejak subbab ini: refrigerant detector dipahami mengikuti pakem kelompok Refrigerasi dan Tata Udara — chiller R134a berkinerja COP ±5,87 menurut studi SNI 6390:2020. Istilah penyusunnya — refrigerant detector — didefinisikan satu per satu sebelum dipakai, dan istilah yang mirip tetapi berlainan makna ditegaskan batasnya terhadap pokok tetangga di dalam pertanyaan terbuka seputar refrigerant detector. Notasi serta singkatan ditulis lengkap saat pertama kali muncul (nama besaran, simbol, dan satuannya bila ada), kemudian dipakai secara konsisten sampai akhir bab; lambang yang sama tidak dibiarkan bergeser arti antar subbab.</p>
+  <p>Megger test (insulation resistance test) adalah pengujian tahanan listrik isolasi belitan motor terhadap bodi tanah menggunakan tegangan tinggi DC rendah arus.</p>
 
   <h4>Rumus &amp; prosedur</h4>
-  <p>Prosedur pada refrigerant detector bertumpu pada pakem kelompok ini: COP = efek refrigerasi dibagi kerja kompresor. Setiap pemakaiannya ditulis sebagai urutan langkah yang dapat diperiksa ulang oleh pembaca lain.</p>
-  <ul>
-    <li>Tulis ulang soal refrigerant detector dengan kalimat sendiri: apa datanya, apa yang dicari.</li>
-    <li>Periksa syarat berlakunya pakem pada data tersebut dan tuliskan alasan pemilihan kaidahnya di tepi pengerjaan.</li>
-    <li>Kerjakan substitusi tahap demi tahap tanpa melompat baris, jaga konsistensi satuan dan tanda pada setiap baris.</li>
-    <li>Tutup dengan uji balik: cocokkan hasil terhadap taksiran awal dan terhadap bunyi pertanyaan semula.</li>
-  </ul>
+  <p>Sebagai panduan pemeliharaan umum, tahanan isolasi motor tegangan rendah baru atau sehat umumnya jauh di atas 1 Megaohm (banyak pabrikan mensyaratkan >= 10 sampai 100 Megaohm).</p>
 
   <h4>Contoh &amp; latihan</h4>
-  <p>Satu contoh penuh membuka subbab ini: dari situasi pertanyaan terbuka seputar refrigerant detector diambil kasus yang memuat refrigerant detector, lalu refrigerant detector dikerjakan mengikuti pakem psikrometri membaca kelembapan relatif dan titik embun udara sampai diperoleh hasil yang ditafsirkan maknanya dalam situasi tersebut.</p>
-  <ul>
-    <li>Latihan meniru: selesaikan kasus sejajar dengan mengganti data refrigerant detector dari contoh, tanpa mengubah urutan langkahnya.</li>
-    <li>Latihan mengubah: susun ulang kasusnya sehingga refrigerant detector harus dimulai dari besaran yang berbeda, dan jelaskan penyesuaian langkahnya.</li>
-    <li>Latihan menilai: bandingkan dua pengerjaan yang sama-sama sampai ke jawaban; tentukan mana yang alasannya sah dan tulis dasar penilaiannya.</li>
-  </ul>
+  <p>Contoh: Setelah banjir surut dari ruang pompa dan kompresor, hasil pengukuran tahanan isolasi motor 3-fasa terbaca 0,2 Megaohm. Bolehkah motor langsung dihidupkan? Kunci jawaban: Dilarang; nilai 0,2 Megaohm menandakan isolasi basah atau rusak dan akan memicu hubung singkat saat diberi daya. Motor harus dikeringkan secara terkendali dan diuji ulang hingga lulus batas minimum pabrikan. Latihan: Apa pemeriksaan fisik utama pada pipa CO2 atau amonia pasca-gempa? Kunci jawaban: Periksa kebocoran menggunakan detektor gas dari luar, cek pergeseran tumpuan pipa, serta periksa apakah ada pipa yang tertekuk atau flensa bergeser.</p>
 
   <h4>Batas Cakupan</h4>
-  <p>Di sini pertanyaan terbuka seputar refrigerant detector dibatasi pada pokok judul subbab ini saja. Ruang subbab sebelumnya ("Salah tafsir yang lazim mengenai refrigerant detector") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
+  <p>Apabila terdeteksi bau gas kuat atau alarm tinggi pasca-bencana, evakuasi area dan hubungi tim tanggap darurat berwenang.</p>
 
   <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Salah tafsir yang lazim mengenai refrigerant detector" sebagai bekal masuk; tanpa bekal itu, refrigerant detector kehilangan titik berangkatnya. Sebagai subbab penutup bab, pokok ini merangkum bekal pertanyaan terbuka seputar refrigerant detector untuk dipakai pada bab berikutnya, "Contoh penerapan gagasan training dan sertifikasi teknisi". Dalam susunan cabang Konversi Energi dan Termofluida, subbab ini menempati simpul yang menghubungkan pertanyaan terbuka seputar refrigerant detector dengan pakem ekspansi throttling berlangsung isentalpi; menguasainya membuat pakem-pakem tetangga dalam bab ini terbaca sebagai satu kesatuan.</p>
+  <p>Melengkapi aspek ketangguhan operasional Bab 17 sebelum bab sintesis akhir.</p>
+
+  <h4>Kesalahan umum</h4>
+  <p>Memasang kembali sekering atau menaikkan MCB berulang kali yang terus trip setelah area terkena percikan air.</p>
 
   </details>
 
 </details>
 
 <details>
-<summary><h2>Bab 18: Contoh penerapan gagasan training dan sertifikasi teknisi</h2></summary>
+<summary><h2>Bab 18: Sintesis Desain dan Kesiapan Sertifikasi AHJ</h2></summary>
 
-<p><em>Konteks bab:</em> Bab ini merupakan satu rangkaian bahasan dalam buku "Standar dan Keselamatan Tata Udara: ASHRAE 15, ISO 5149" (Bidang Teknik Mesin, cabang Konversi Energi dan Termofluida, kelompok Refrigerasi dan Tata Udara). Isi bab bergerak melalui besaran penentu dan hubungan dasar training dan sertifikasi teknisi; Mekanisme training dan sertifikasi teknisi langkah demi langkah; Penerapan training dan sertifikasi teknisi pada kasus nyata; Pertanyaan terbuka terkait training dan sertifikasi teknisi. Uraian lengkapnya mengikuti Batas Cakupan buku yang tertulis pada awal berkas, dengan contoh penerapan gagasan training dan sertifikasi teknisi sebagai benang merah bahasannya.</p>
+<p><strong>Catatan:</strong> Bab penutup ini memadukan seluruh persyaratan teknis ASHRAE 15 dan ISO 5149 dalam satu alur kerja desain, komisioning, dan penyerahan berkas akhir kepada otoritas berwenang (AHJ).</p>
 
   <details>
-  <summary><h3>A. Besaran penentu dan hubungan dasar training dan sertifikasi teknisi</h3></summary>
+  <summary><h3>A. Alur kerja terpadu desain keselamatan dari konsep hingga konstruksi</h3></summary>
 
   <p><strong>Brief:</strong></p>
 
   <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan training dan sertifikasi teknisi secara tepat dalam rangkaian contoh penerapan gagasan training dan sertifikasi teknisi. Pada akhir subbab, pembaca sanggup membedakan training dari sertifikasi teknisi dan memilih pendekatan yang tepat untuk masing-masing di dalam contoh penerapan gagasan training dan sertifikasi teknisi.</p>
+  <p>Menyusun peta jalan lengkap penerapan keselamatan refrigerasi sejak tahap studi konsep hingga siap bangun (ASHRAE, 2024, Standard 15).</p>
 
   <h4>Poin bahasan</h4>
   <ul>
-    <li>Pokok besaran penentu dalam contoh penerapan gagasan training dan sertifikasi teknisi</li>
-    <li>Pokok hubungan dasar training pada subbab ini</li>
-    <li>Pokok sertifikasi teknisi pada subbab ini</li>
-    <li>Kerangka: kompresi uap: kompresor, kondensor, katup ekspansi, evaporator; kerangka kerja terkait: beban pendinginan dinyatakan dalam ton refrigerasi</li>
-    <li>Fokus bahasan: pengertian dan kedudukan pokok ini dalam babnya</li>
+    <li>Tahap 1 (Konsep): Identifikasi jenis refrigeran, kelas keselamatan (A1/A2L/A3/B2L), tipe hunian gedung, dan arsitektur sistem (termasuk atau tidak di ruang mesin).</li>
+    <li>Tahap 2 (Perhitungan): Hitung volume ruang kritis terkecil, total muatan refrigeran, verifikasi batas RCL/LFL, dan kebutuhan mitigasi (katup isolasi atau ventilasi).</li>
+    <li>Tahap 3 (Spesifikasi): Tetapkan PS tiap zona, material kompatibel, spesifikasi PRV, lokasi detektor gas, serta kelas proteksi komponen listrik.</li>
+    <li>Tahap 4 (Integrasi Bangunan): Koordinasikan jalur pipa, shaft tahan api, bukaan udara segar, akses keluar ganda ruang mesin, dan sistem daya cadangan.</li>
+    <li>Tahap 5 (Tinjauan Desain): Verifikasi silang antara gambar mekanikal, elektrikal, proteksi kebakaran, dan dokumen asumsi keselamatan sebelum pengadaan.</li>
   </ul>
 
   <h4>Definisi &amp; notasi</h4>
-  <p>Definisi kerja yang dipakai sejak subbab ini: training dan sertifikasi teknisi dipahami mengikuti pakem kelompok Refrigerasi dan Tata Udara — kompresi uap: kompresor, kondensor, katup ekspansi, evaporator. Istilah penyusunnya — training; sertifikasi teknisi — didefinisikan satu per satu sebelum dipakai, dan istilah yang mirip tetapi berlainan makna ditegaskan batasnya terhadap pokok tetangga di dalam contoh penerapan gagasan training dan sertifikasi teknisi. Notasi serta singkatan ditulis lengkap saat pertama kali muncul (nama besaran, simbol, dan satuannya bila ada), kemudian dipakai secara konsisten sampai akhir bab; lambang yang sama tidak dibiarkan bergeser arti antar subbab.</p>
+  <p>Safety-by-design adalah pendekatan merancang penghilangan atau pengendalian bahaya sejak gambar awal, jauh lebih murah dan efektif dibanding menambah peralatan darurat setelah konstruksi.</p>
 
   <h4>Rumus &amp; prosedur</h4>
-  <p>Prosedur pada training dan sertifikasi teknisi bertumpu pada pakem kelompok ini: psikrometri membaca kelembapan relatif dan titik embun udara. Setiap pemakaiannya ditulis sebagai urutan langkah yang dapat diperiksa ulang oleh pembaca lain.</p>
-  <ul>
-    <li>Tulis ulang soal training dan sertifikasi teknisi dengan kalimat sendiri: apa datanya, apa yang dicari.</li>
-    <li>Periksa syarat berlakunya pakem pada data tersebut dan tuliskan alasan pemilihan kaidahnya di tepi pengerjaan.</li>
-    <li>Kerjakan substitusi tahap demi tahap tanpa melompat baris, jaga konsistensi satuan dan tanda pada setiap baris.</li>
-    <li>Tutup dengan uji balik: cocokkan hasil terhadap taksiran awal dan terhadap bunyi pertanyaan semula.</li>
-  </ul>
+  <p>Rumus evaluasi kesiapan tahap konsep: Lolos jika (C_aktual <= batas_aman) ATAU tersedia mitigasi terverifikasi (shut-off + ventilasi + deteksi).</p>
 
   <h4>Contoh &amp; latihan</h4>
-  <p>Satu contoh penuh membuka subbab ini: dari situasi contoh penerapan gagasan training dan sertifikasi teknisi diambil kasus yang memuat training, lalu training dan sertifikasi teknisi dikerjakan mengikuti pakem ekspansi throttling berlangsung isentalpi sampai diperoleh hasil yang ditafsirkan maknanya dalam situasi tersebut.</p>
-  <ul>
-    <li>Latihan meniru: selesaikan kasus sejajar dengan mengganti data training dari contoh, tanpa mengubah urutan langkahnya.</li>
-    <li>Latihan mengubah: susun ulang kasusnya sehingga training dan sertifikasi teknisi harus dimulai dari besaran yang berbeda, dan jelaskan penyesuaian langkahnya.</li>
-    <li>Latihan menilai: bandingkan dua pengerjaan yang sama-sama sampai ke jawaban; tentukan mana yang alasannya sah dan tulis dasar penilaiannya.</li>
-  </ul>
+  <p>Contoh: Sebuah proyek gedung perkantoran memilih VRF R-32 di tahap akhir padahal kamar rapat terkecil sudah terlanjur dibangun tanpa ventilasi khusus. Apa dampaknya? Kunci jawaban: Terjadi perubahan desain mahal (rework) karena harus menambah katup isolasi otomatis atau menurunkan kapasitas per sirkuit. Latihan: Sebutkan dua disiplin ilmu selain mekanikal HVAC yang wajib dilibatkan dalam tinjauan desain ruang mesin. Kunci jawaban: Teknik elektrikal (interlock dan proteksi Ex/daya darurat) serta keselamatan kebakaran/arsitektur (dinding tahan api, jalur evakuasi, dan louver udara).</p>
 
   <h4>Batas Cakupan</h4>
-  <p>Subbab ini hanya membahas pokok pada judulnya dalam contoh penerapan gagasan training dan sertifikasi teknisi. Ruang subbab berikutnya ("Mekanisme training dan sertifikasi teknisi langkah demi langkah") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
+  <p>Seluruh keputusan desain wajib mendokumentasikan edisi tahun standar yang dijadikan acuan proyek (misal ASHRAE 15-2024).</p>
 
   <h4>Keterkaitan</h4>
-  <p>Sebagai subbab pembuka, training dan sertifikasi teknisi meletakkan bekal bagi seluruh rangkaian contoh penerapan gagasan training dan sertifikasi teknisi. Ke depan, hasilnya diteruskan ke "Mekanisme training dan sertifikasi teknisi langkah demi langkah", yang memakai pokok ini sebagai langkah awal pengerjaannya. Dalam susunan cabang Konversi Energi dan Termofluida, subbab ini menempati simpul yang menghubungkan contoh penerapan gagasan training dan sertifikasi teknisi dengan pakem R32 berpotensi pemanasan global lebih rendah dari R134a; menguasainya membuat pakem-pakem tetangga dalam bab ini terbaca sebagai satu kesatuan.</p>
+  <p>Menyatukan konsep Bab 1 sampai Bab 13 ke dalam urutan keputusan rekayasa.</p>
 
   <h4>Kesalahan umum</h4>
-  <p>Pada training dan sertifikasi teknisi, kekeliruan khas pembaca adalah tertukar antara training dan sertifikasi teknisi, serta lalai menuliskan satuan atau tanda pada hasil antara. Karena itu subbab ini meletakkan dua pengerjaan berdampingan — yang keliru dan yang benar — dan meminta pembaca menemukan baris pertama yang menyimpang sebelum membaca perbaikannya.</p>
+  <p>Menganggap kepatuhan terhadap ASHRAE 15 atau ISO 5149 cukup diperiksa setelah seluruh unit selesai dipasang di lapangan.</p>
 
   </details>
 
   <details>
-  <summary><h3>B. Mekanisme training dan sertifikasi teknisi langkah demi langkah</h3></summary>
+  <summary><h3>B. Checklist pra-komisioning dan uji terima lapangan (SAT)</h3></summary>
 
   <p><strong>Brief:</strong></p>
 
   <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan training dan sertifikasi teknisi secara tepat dalam rangkaian contoh penerapan gagasan training dan sertifikasi teknisi. Keberhasilan subbab ini tampak ketika pembaca mengerjakan ulang pokok training tanpa membuka contoh dan mampu menyebutkan syarat yang membuat pengerjaannya sah.</p>
+  <p>Menyusun daftar periksa verifikasi fisik dan fungsional pada tahap Site Acceptance Test (SAT) sebelum sistem diisi penuh dan dioperasikan (ISO, 2014, ISO 5149-2).</p>
 
   <h4>Poin bahasan</h4>
   <ul>
-    <li>Pokok mekanisme training dalam contoh penerapan gagasan training dan sertifikasi teknisi</li>
-    <li>Pokok sertifikasi teknisi langkah demi langkah pada subbab ini</li>
-    <li>Kerangka: psikrometri membaca kelembapan relatif dan titik embun udara; kerangka kerja terkait: kompresi uap: kompresor, kondensor, katup ekspansi, evaporator</li>
-    <li>Fokus bahasan: besaran penentu hasil pada pokok ini</li>
+    <li>Uji tekan kekuatan dan uji kedap nitrogen telah selesai, terdokumentasi, dan lulus tanpa penurunan tekanan di luar batas toleransi termal.</li>
+    <li>Evakuasi vakum dalam (<= 500 mikron Hg) dan holding test telah terverifikasi bersih dari kelembapan dan gas tak terkondensasi.</li>
+    <li>Seluruh instrumen keselamatan (PRV, sakelar tekanan tinggi/rendah, sensor gas, alarm strobo, kipas darurat) telah diuji fungsi dan dicatat.</li>
+    <li>Rambu peringatan pintu ruang mesin, label arah aliran pipa, nameplate terisi lengkap, serta nomor tag katup sudah terpasang permanen.</li>
+    <li>Perlengkapan tanggap darurat (APAR, eyewash, safety shower untuk amonia, SCBA bila disyaratkan) sudah berada di tempat dan berfungsi.</li>
   </ul>
 
   <h4>Definisi &amp; notasi</h4>
-  <p>Pengertian pokok yang dikunci di subbab ini ialah training dan sertifikasi teknisi, dibaca persis dalam pakem kelompok Refrigerasi dan Tata Udara: beban pendinginan dinyatakan dalam ton refrigerasi. Istilah penyusunnya — training; sertifikasi teknisi — didefinisikan satu per satu sebelum dipakai, dan istilah yang mirip tetapi berlainan makna ditegaskan batasnya terhadap pokok tetangga di dalam contoh penerapan gagasan training dan sertifikasi teknisi. Notasi serta singkatan ditulis lengkap saat pertama kali muncul (nama besaran, simbol, dan satuannya bila ada), kemudian dipakai secara konsisten sampai akhir bab; lambang yang sama tidak dibiarkan bergeser arti antar subbab.</p>
+  <p>Site Acceptance Test (SAT) adalah rangkaian pengujian komprehensif di lokasi proyek untuk membuktikan instalasi memenuhi spesifikasi desain dan standar keselamatan sebelum diserahterimakan.</p>
 
   <h4>Rumus &amp; prosedur</h4>
-  <p>Rumus tumpuan subbab ini adalah pakem kelompok berikut: R32 berpotensi pemanasan global lebih rendah dari R134a. Hubungan itu dipakai hanya setelah syarat pada data terpenuhi, bukan dihafal lepas dari konteks training dan sertifikasi teknisi.</p>
-  <ul>
-    <li>Catat besaran yang diketahui dan yang ditanyakan pada training dan sertifikasi teknisi, lengkap dengan satuan dan tandanya.</li>
-    <li>Tentukan kaidah dari pakem di atas yang syaratnya cocok dengan data; bila syaratnya tidak terpenuhi, kembali ke definisi pada label sebelumnya.</li>
-    <li>Ganti nilai ke dalam rumus selangkah demi selangkah — satu baris untuk satu operasi — supaya titik kekeliruan mudah dilacak.</li>
-    <li>Periksa hasil dengan taksiran kasar dan dengan memasukkannya kembali ke hubungan awal; hasil baru diterima bila kedua pemeriksaan itu lolos.</li>
-  </ul>
+  <p>Empat gerbang lulus SAT: Integritas Mekanis (uji tekan/vakum) + Proteksi Aktif (sensor/interlock/PRV) + Kesiapan Identifikasi (nameplate/P&ID/rambu) + Fasilitas Darurat.</p>
 
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh yang dikerjakan sampai tuntas memakai sebuah soal terstruktur tentang contoh penerapan gagasan training dan sertifikasi teknisi yang memuat training: diketahui dan ditanyakan ditulis lebih dulu, pakem COP = efek refrigerasi dibagi kerja kompresor diterapkan pada training dan sertifikasi teknisi baris demi baris disertai alasan tiap langkah, dan hasil akhirnya ditafsirkan kembali ke bunyi soal — tidak berhenti pada angka.</p>
-  <ul>
-    <li>Soal tiruan: kerjakan kembali contoh dengan data pada training diganti; selesaikan sebelum membuka pembahasan.</li>
-    <li>Soal ubahan: tukar besaran yang ditanyakan pada training dan sertifikasi teknisi, lalu tunjukkan langkah mana yang berubah karenanya.</li>
-    <li>Soal penalaran: periksa pengerjaan teman yang disediakan di subbab ini, temukan baris pertamanya yang keliru, dan perbaiki dengan alasan tertulis.</li>
-  </ul>
+  <p>Contoh: Pada hari jadwal SAT, unit chiller sudah beroperasi mendinginkan air tetapi tombol emergency shutdown di luar ruang mesin belum dihubungkan ke panel kontrol. Apakah SAT dapat ditandatangani lulus? Kunci jawaban: Tidak boleh lulus; tombol E-stop adalah fungsi keselamatan kritis yang wajib diselesaikan dan diuji langsung sebelum persetujuan operasi. Latihan: Mengapa pengujian interlock sensor gas harus dilakukan sebelum ruang mesin diserahkan ke tim operasi? Kunci jawaban: Untuk memastikan logika kontrol otomatis benar-benar memutus kompresor dan menyalakan kipas buang sesuai desain.</p>
 
   <h4>Batas Cakupan</h4>
-  <p>Subbab ini hanya membahas pokok pada judulnya dalam contoh penerapan gagasan training dan sertifikasi teknisi. Ruang subbab sebelumnya ("Besaran penentu dan hubungan dasar training dan sertifikasi teknisi") dan subbab berikutnya ("Penerapan training dan sertifikasi teknisi pada kasus nyata") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
+  <p>Libatkan tim operasi gedung (bukan hanya kontraktor) saat pengujian SAT agar mereka mengenal langsung lokasi katup dan alarm.</p>
 
   <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Besaran penentu dan hubungan dasar training dan sertifikasi teknisi" sebagai bekal masuk; tanpa bekal itu, training dan sertifikasi teknisi kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Penerapan training dan sertifikasi teknisi pada kasus nyata", yang memakai pokok ini sebagai langkah awal pengerjaannya. Pada peta cabang Konversi Energi dan Termofluida, pokok ini bertumpu pada pakem ekspansi throttling berlangsung isentalpi dan menjadi prasyarat membaca pakem lain dalam bab yang sama.</p>
+  <p>Mengintegrasikan uji konstruksi Bab 9 dengan verifikasi perangkat aktif di Bab 17.</p>
 
   <h4>Kesalahan umum</h4>
-  <p>Kekeliruan yang paling sering muncul pada training dan sertifikasi teknisi ialah melompat ke hitungan sebelum memeriksa syarat kaidah yang dipakai (R32 berpotensi pemanasan global lebih rendah dari R134a); hasilnya tampak rapi padahal tidak berlaku. Subbab ini menandai titik periksa syarat itu secara eksplisit dan menampilkan satu pengerjaan keliru yang lalu diperbaiki baris demi baris.</p>
+  <p>Menyetujui berita acara serah terima bersyarat dengan mengabaikan item keselamatan kritis dalam daftar 'punch list' jangka panjang.</p>
 
   </details>
 
   <details>
-  <summary><h3>C. Penerapan training dan sertifikasi teknisi pada kasus nyata</h3></summary>
+  <summary><h3>C. Paket berkas penyerahan (handover dossier) untuk otoritas AHJ</h3></summary>
 
   <p><strong>Brief:</strong></p>
 
   <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan training dan sertifikasi teknisi secara tepat dalam rangkaian contoh penerapan gagasan training dan sertifikasi teknisi. Tujuan ini terukur dari langkah tertulis yang lengkap pada soal setara mengenai training — bukan dari jawaban akhir yang ditebak tanpa alasan.</p>
+  <p>Menyusun daftar isi berkas kepatuhan akhir yang siap diserahkan saat inspeksi persetujuan izin operasi oleh AHJ (ASHRAE, 2024, Standard 15).</p>
 
   <h4>Poin bahasan</h4>
   <ul>
-    <li>Pokok penerapan training dalam contoh penerapan gagasan training dan sertifikasi teknisi</li>
-    <li>Pokok sertifikasi teknisi pada kasus nyata pada subbab ini</li>
-    <li>Kerangka: psikrometri membaca kelembapan relatif dan titik embun udara; kerangka kerja terkait: ekspansi throttling berlangsung isentalpi</li>
-    <li>Fokus bahasan: batas penggunaannya di luar konteks bab ini</li>
+    <li>Halaman ringkasan proyek: nama fasilitas, alamat, jenis refrigeran, kelas keselamatan, kapasitas, dan daftar edisi standar acuan.</li>
+    <li>Laporan perhitungan keselamatan ruang: volume kamar kritis, batas RCL/LFL, perhitungan ventilasi darurat, dan kapasitas pelepasan PRV.</li>
+    <li>Gambar as-built lengkap: denah ruang mesin, jalur pemipaan P&ID berlabel katup, dan skema kontrol interlock keselamatan.</li>
+    <li>Kumpulan sertifikat komponen: uji tekan bejana (receiver/heat exchanger), sertifikat PRV, sertifikat gas uji kalibrasi sensor, dan kompetensi teknisi.</li>
+    <li>Dokumen operasional: buku log siap pakai, prosedur tanggap darurat, SOP LOTO, serta Lembar Data Keselamatan (SDS) refrigeran.</li>
   </ul>
 
   <h4>Definisi &amp; notasi</h4>
-  <p>Subbab ini membuka dengan menegaskan arti training dan sertifikasi teknisi sebagaimana dirumuskan pakem kelompok Refrigerasi dan Tata Udara: kompresi uap: kompresor, kondensor, katup ekspansi, evaporator. Pembaca dikenalkan pada kosakata pokoknya — training; sertifikasi teknisi — beserta notasi penulisannya sebelum masuk ke pengerjaan. Bila satu lambang muncul dalam dua konteks di contoh penerapan gagasan training dan sertifikasi teknisi, perbedaannya ditandai secara eksplisit agar tidak terbawa keliru ke subbab berikutnya.</p>
+  <p>Handover dossier adalah paket dokumentasi resmi terpadu yang membuktikan kepatuhan teknis, hukum, dan operasional sebuah instalasi refrigerasi.</p>
 
   <h4>Rumus &amp; prosedur</h4>
-  <p>Kaidah hitung yang mengatur training dan sertifikasi teknisi diringkas oleh pakem kelompok berikut: R32 berpotensi pemanasan global lebih rendah dari R134a. Subbab ini menurunkan kaidah itu dari definisi, lalu memakainya dalam prosedur baku berikut.</p>
-  <ul>
-    <li>Berangkat dari definisi training dan sertifikasi teknisi pada label sebelumnya, tuliskan hubungan yang menghubungkan besaran diketahui dengan yang ditanyakan.</li>
-    <li>Susun data ke bentuk yang diminta kaidah (samakan satuan, rapikan tanda, kelompokkan suku sejenis bila ada).</li>
-    <li>Jalankan prosedur baris demi baris; di setiap pergantian baris, sebutkan kaidah yang dipakai agar pengerjaan dapat diaudit.</li>
-    <li>Nilai hasil dengan dua cara: taksiran kewajaran dan pengerjaan balik dari jawaban menuju data awal.</li>
-  </ul>
+  <p>Struktur dossier standar terbagi menjadi 5 bundel: (1) Ringkasan & Perhitungan, (2) As-Built & P&ID, (3) Sertifikat & Berita Acara Uji, (4) SOP & SDS, (5) Buku Log Operasi.</p>
 
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh terpandu pada subbab ini menuntaskan satu kasus training dari awal sampai akhir: rumusan soal, penerapan pakem COP = efek refrigerasi dibagi kerja kompresor pada training dan sertifikasi teknisi, sampai penafsiran hasil — setiap baris hitungan diberi keterangan kaidah yang sedang dipakai.</p>
-  <ul>
-    <li>Kerjakan soal dengan pola contoh tetapi data training yang baru; kunci hanya memuat hasil akhir, jadi langkah harus ditulis lengkap.</li>
-    <li>Buat satu soal setara tentang training dan sertifikasi teknisi dari konteks bab ini, tukarkan dengan pembaca lain, dan nilai pengerjaannya memakai daftar periksa subbab ini.</li>
-    <li>Tutup subbab dengan satu soal campuran yang memadukan subbab ini dengan subbab sebelumnya dalam bab yang sama.</li>
-  </ul>
+  <p>Contoh: Inspektur AHJ meminta bukti bahwa ukuran pipa buang PRV amonia tidak menyebabkan tekanan balik (backpressure) berlebih. Di bundel mana dokumen tersebut seharusnya berada? Kunci jawaban: Di Bundel 1 (Ringkasan & Perhitungan) dan didukung data kapasitas PRV di Bundel 3. Latihan: Mengapa menyimpan dossier hanya di komputer pribadi manajer proyek tidak memadai? Kunci jawaban: Bila manajer pindah tugas atau terjadi kondisi darurat, tim operasi dan pemadam kebakaran tidak dapat mengakses data penting tersebut.</p>
 
   <h4>Batas Cakupan</h4>
-  <p>Subbab ini hanya membahas pokok pada judulnya dalam contoh penerapan gagasan training dan sertifikasi teknisi. Ruang subbab sebelumnya ("Mekanisme training dan sertifikasi teknisi langkah demi langkah") dan subbab berikutnya ("Pertanyaan terbuka terkait training dan sertifikasi teknisi") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
+  <p>Format dan urutan penyerahan berkas dapat disesuaikan dengan daftar periksa spesifik dari dinas ketenagakerjaan atau bangunan setempat.</p>
 
   <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Mekanisme training dan sertifikasi teknisi langkah demi langkah" sebagai bekal masuk; tanpa bekal itu, training dan sertifikasi teknisi kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Pertanyaan terbuka terkait training dan sertifikasi teknisi", yang memakai pokok ini sebagai langkah awal pengerjaannya. Kedudukan subbab ini pada cabang Konversi Energi dan Termofluida ditopang oleh pakem chiller R134a berkinerja COP ±5,87 menurut studi SNI 6390:2020; dari simpul itulah jalur belajar diteruskan ke pokok lain yang memakai hasil training dan sertifikasi teknisi sebagai bahan mentahnya.</p>
+  <p>Menghimpun seluruh persyaratan dokumentasi Bab 16 menjadi satu paket siap audit.</p>
 
   <h4>Kesalahan umum</h4>
-  <p>Notasi pada training dan sertifikasi teknisi rawan disalahbaca ketika lambang yang sama dipakai untuk dua makna berbeda saat konteksnya bergeser di dalam contoh penerapan gagasan training dan sertifikasi teknisi. Subbab ini menegaskan kembali arti tiap lambang saat pertama muncul, menekankan pakem R32 berpotensi pemanasan global lebih rendah dari R134a, dan menutup dengan daftar kekeliruan tulis yang wajib dihindari pembaca.</p>
+  <p>Menyerahkan tumpukan manual katalog pabrikan tanpa menyertakan lembar perhitungan keselamatan dan berita acara uji lapangan.</p>
 
   </details>
 
   <details>
-  <summary><h3>D. Pertanyaan terbuka terkait training dan sertifikasi teknisi</h3></summary>
+  <summary><h3>D. Studi kasus sintesis: pemilihan proteksi untuk tiga profil fasilitas</h3></summary>
 
   <p><strong>Brief:</strong></p>
 
   <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan training dan sertifikasi teknisi secara tepat dalam rangkaian contoh penerapan gagasan training dan sertifikasi teknisi. Pada akhir subbab, pembaca sanggup membedakan training dari sertifikasi teknisi dan memilih pendekatan yang tepat untuk masing-masing di dalam contoh penerapan gagasan training dan sertifikasi teknisi.</p>
+  <p>Membandingkan strategi pemenuhan keselamatan secara terpadu pada tiga studi kasus nyata: cold storage amonia, supermarket CO2, dan hotel VRF R-32 (GIZ, 2024, Safety Standards).</p>
 
   <h4>Poin bahasan</h4>
   <ul>
-    <li>Pokok pertanyaan terbuka terkait training dalam contoh penerapan gagasan training dan sertifikasi teknisi</li>
-    <li>Pokok sertifikasi teknisi pada subbab ini</li>
-    <li>Kerangka: ekspansi throttling berlangsung isentalpi; kerangka kerja terkait: chiller R134a berkinerja COP ±5,87 menurut studi SNI 6390:2020</li>
-    <li>Fokus bahasan: bagian pembentuknya beserta hubungan antarunsur</li>
+    <li>Kasus 1 (Cold Storage R-717, 600 kg, Kelas B2L): Fokus utama pada ruang mesin tertutup terisolasi, detektor gas di plafon, ventilasi darurat penuh, material baja tanpa tembaga, eyewash/safety shower, dan SCBA.</li>
+    <li>Kasus 2 (Supermarket CO2 Transkritikal, 180 kg, Kelas A1): Fokus pada pemisahan zona tekanan PS (120 bar/60 bar/45 bar), proteksi standstill, pencegahan sumbatan es kering, dan detektor NDIR dekat lantai.</li>
+    <li>Kasus 3 (Hotel VRF R-32, 32 kg, Kelas A2L): Fokus pada perhitungan batas kamar tidur terkecil, katup isolasi otomatis fail-safe, sensor internal kipas pengencer, serta pemipaan shaft dengan fire stopping.</li>
+    <li>Ketiga kasus sama-sama mewajibkan nameplate akurat, PRV bersertifikat, uji tekan/vakum terdokumentasi, buku log, serta prosedur LOTO bagi teknisi.</li>
+    <li>Perbedaan mendasar terletak pada sifat fisik gas (densitas relatif, tekanan kerja, toksisitas, dan mampu nyala) yang mengarahkan strategi penempatan sensor dan ventilasi.</li>
   </ul>
 
   <h4>Definisi &amp; notasi</h4>
-  <p>Pengertian pokok yang dikunci di subbab ini ialah training dan sertifikasi teknisi, dibaca persis dalam pakem kelompok Refrigerasi dan Tata Udara: chiller R134a berkinerja COP ±5,87 menurut studi SNI 6390:2020. Pembaca dikenalkan pada kosakata pokoknya — training; sertifikasi teknisi — beserta notasi penulisannya sebelum masuk ke pengerjaan. Bila satu lambang muncul dalam dua konteks di contoh penerapan gagasan training dan sertifikasi teknisi, perbedaannya ditandai secara eksplisit agar tidak terbawa keliru ke subbab berikutnya.</p>
+  <p>Matriks strategi risiko menghubungkan kelas bahaya ASHRAE 34 langsung ke arsitektur proteksi bangunan dan protokol perawatan spesifik.</p>
 
   <h4>Rumus &amp; prosedur</h4>
-  <p>Rumus tumpuan subbab ini adalah pakem kelompok berikut: kompresi uap: kompresor, kondensor, katup ekspansi, evaporator. Hubungan itu dipakai hanya setelah syarat pada data terpenuhi, bukan dihafal lepas dari konteks training dan sertifikasi teknisi.</p>
-  <ul>
-    <li>Catat besaran yang diketahui dan yang ditanyakan pada training dan sertifikasi teknisi, lengkap dengan satuan dan tandanya.</li>
-    <li>Tentukan kaidah dari pakem di atas yang syaratnya cocok dengan data; bila syaratnya tidak terpenuhi, kembali ke definisi pada label sebelumnya.</li>
-    <li>Ganti nilai ke dalam rumus selangkah demi selangkah — satu baris untuk satu operasi — supaya titik kekeliruan mudah dilacak.</li>
-    <li>Periksa hasil dengan taksiran kasar dan dengan memasukkannya kembali ke hubungan awal; hasil baru diterima bila kedua pemeriksaan itu lolos.</li>
-  </ul>
+  <p>Perbandingan singkat posisi sensor gas: R-717 (lebih ringan, pasang tinggi dekat plafon), R-744 (lebih berat, pasang rendah 0,3-0,5 m dari lantai), R-32 (lebih berat, pasang rendah atau terintegrasi di jalur aliran unit indoor).</p>
 
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh yang dikerjakan sampai tuntas memakai sebuah soal terstruktur tentang contoh penerapan gagasan training dan sertifikasi teknisi yang memuat training: diketahui dan ditanyakan ditulis lebih dulu, pakem psikrometri membaca kelembapan relatif dan titik embun udara diterapkan pada training dan sertifikasi teknisi baris demi baris disertai alasan tiap langkah, dan hasil akhirnya ditafsirkan kembali ke bunyi soal — tidak berhenti pada angka.</p>
-  <ul>
-    <li>Soal tiruan: kerjakan kembali contoh dengan data pada training diganti; selesaikan sebelum membuka pembahasan.</li>
-    <li>Soal ubahan: tukar besaran yang ditanyakan pada training dan sertifikasi teknisi, lalu tunjukkan langkah mana yang berubah karenanya.</li>
-    <li>Soal penalaran: periksa pengerjaan teman yang disediakan di subbab ini, temukan baris pertamanya yang keliru, dan perbaiki dengan alasan tertulis.</li>
-  </ul>
+  <p>Contoh: Sebuah tim desain mengopi spesifikasi penempatan detektor gas dan material katup dari proyek supermarket CO2 ke proyek cold storage amonia. Kesalahan fatal apa yang terjadi? Kunci jawaban: Sensor dipasang rendah (salah karena amonia naik ke atas) dan pemakaian fitting kuningan/tembaga di sistem amonia akan memicu korosi hebat dan kebocoran toksik. Latihan: Sebutkan satu kesamaan wajib keselamatan pada ketiga kasus tersebut. Kunci jawaban: Kewajiban memiliki nameplate permanen, uji kedap terdokumentasi, buku log pemeliharaan, dan isolasi LOTO saat servis.</p>
 
   <h4>Batas Cakupan</h4>
-  <p>Di sini contoh penerapan gagasan training dan sertifikasi teknisi dibatasi pada pokok judul subbab ini saja. Ruang subbab sebelumnya ("Penerapan training dan sertifikasi teknisi pada kasus nyata") dan subbab berikutnya ("Sejarah singkat pemahaman tentang training dan sertifikasi teknisi") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
+  <p>Studi kasus bersifat representatif; proyek aktual tetap wajib dihitung ulang berdasarkan kapasitas, geometri ruang, dan iklim lokasi.</p>
 
   <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Penerapan training dan sertifikasi teknisi pada kasus nyata" sebagai bekal masuk; tanpa bekal itu, training dan sertifikasi teknisi kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Sejarah singkat pemahaman tentang training dan sertifikasi teknisi", yang memakai pokok ini sebagai langkah awal pengerjaannya. Pada peta cabang Konversi Energi dan Termofluida, pokok ini bertumpu pada pakem ekspansi throttling berlangsung isentalpi dan menjadi prasyarat membaca pakem lain dalam bab yang sama.</p>
+  <p>Merangkum perbandingan lintas-refrigeran dari Bab 10, 11, 12, dan 13.</p>
+
+  <h4>Kesalahan umum</h4>
+  <p>Menerapkan satu template spesifikasi keselamatan generik untuk seluruh jenis refrigeran tanpa menyesuaikan sifat fisika-kimianya.</p>
 
   </details>
 
   <details>
-  <summary><h3>E. Sejarah singkat pemahaman tentang training dan sertifikasi teknisi</h3></summary>
+  <summary><h3>E. Peningkatan berkelanjutan dan pembaruan mengikuti revisi standar</h3></summary>
 
   <p><strong>Brief:</strong></p>
 
   <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan training dan sertifikasi teknisi secara tepat dalam rangkaian contoh penerapan gagasan training dan sertifikasi teknisi. Keberhasilan subbab ini tampak ketika pembaca mengerjakan ulang pokok training tanpa membuka contoh dan mampu menyebutkan syarat yang membuat pengerjaannya sah.</p>
+  <p>Menjelaskan cara tim teknik memantau revisi standar ASHRAE 15/34 dan ISO 5149 serta menindaklanjuti transisi refrigeran masa depan (ASHRAE, 2024, Standard 15).</p>
 
   <h4>Poin bahasan</h4>
   <ul>
-    <li>Pokok sejarah singkat pemahaman tentang training dalam contoh penerapan gagasan training dan sertifikasi teknisi</li>
-    <li>Pokok sertifikasi teknisi pada subbab ini</li>
-    <li>Kerangka: COP = efek refrigerasi dibagi kerja kompresor; kerangka kerja terkait: beban pendinginan dinyatakan dalam ton refrigerasi</li>
-    <li>Fokus bahasan: batas penggunaannya di luar konteks bab ini</li>
+    <li>Standar keselamatan refrigerasi diperbarui secara berkala melalui siklus publikasi baru (misal ASHRAE 15 setiap 3 tahun) dan addenda berkala.</li>
+    <li>Perubahan penting pada dekade terakhir meliputi penambahan kategori refrigeran A2L baru, penyesuaian batas muatan hidrokarbon A3, dan penguatan aturan ruang terbatas VRF.</li>
+    <li>Setiap fasilitas perlu menetapkan jadwal tinjauan tahunan untuk memeriksa apakah terdapat perubahan regulasi lingkungan atau K3 nasional yang mengikat.</li>
+    <li>Peningkatan kompetensi teknisi melalui pelatihan bersertifikat dan penyegaran LOTO/tanggap darurat harus dianggarkan rutin.</li>
+    <li>Budaya keselamatan yang kuat memastikan standar tidak berhenti sebagai dokumen kepatuhan di atas kertas, tetapi diterapkan konsisten di setiap pekerjaan harian.</li>
   </ul>
 
   <h4>Definisi &amp; notasi</h4>
-  <p>Subbab ini membuka dengan menegaskan arti training dan sertifikasi teknisi sebagaimana dirumuskan pakem kelompok Refrigerasi dan Tata Udara: chiller R134a berkinerja COP ±5,87 menurut studi SNI 6390:2020. Unsur istilah yang menyusunnya (training; sertifikasi teknisi) diurai lebih dulu, sebab kekeliruan pada contoh penerapan gagasan training dan sertifikasi teknisi umumnya berawal dari istilah yang tertukar. Setiap lambang diperkenalkan bersama nama besaran dan satuannya, lalu dipertahankan maknanya sampai bab berakhir.</p>
+  <p>Continuous maintenance (siklus pemeliharaan berkelanjutan) pada standar ASHRAE memungkinkan usulan pembaruan teknis disahkan melalui addenda sebelum edisi cetak penuh berikutnya terbit.</p>
 
   <h4>Rumus &amp; prosedur</h4>
-  <p>Kaidah hitung yang mengatur training dan sertifikasi teknisi diringkas oleh pakem kelompok berikut: beban pendinginan dinyatakan dalam ton refrigerasi. Subbab ini menurunkan kaidah itu dari definisi, lalu memakainya dalam prosedur baku berikut.</p>
-  <ul>
-    <li>Berangkat dari definisi training dan sertifikasi teknisi pada label sebelumnya, tuliskan hubungan yang menghubungkan besaran diketahui dengan yang ditanyakan.</li>
-    <li>Susun data ke bentuk yang diminta kaidah (samakan satuan, rapikan tanda, kelompokkan suku sejenis bila ada).</li>
-    <li>Jalankan prosedur baris demi baris; di setiap pergantian baris, sebutkan kaidah yang dipakai agar pengerjaan dapat diaudit.</li>
-    <li>Nilai hasil dengan dua cara: taksiran kewajaran dan pengerjaan balik dari jawaban menuju data awal.</li>
-  </ul>
+  <p>Siklus PDCA kepatuhan keselamatan: Plan (tinjau standar terbaru) -> Do (terapkan dan latih tim) -> Check (audit mandiri & buku log) -> Act (perbarui SOP & infrastruktur).</p>
 
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh terpandu pada subbab ini menuntaskan satu kasus training dari awal sampai akhir: rumusan soal, penerapan pakem R32 berpotensi pemanasan global lebih rendah dari R134a pada training dan sertifikasi teknisi, sampai penafsiran hasil — setiap baris hitungan diberi keterangan kaidah yang sedang dipakai.</p>
-  <ul>
-    <li>Kerjakan soal dengan pola contoh tetapi data training yang baru; kunci hanya memuat hasil akhir, jadi langkah harus ditulis lengkap.</li>
-    <li>Buat satu soal setara tentang training dan sertifikasi teknisi dari konteks bab ini, tukarkan dengan pembaca lain, dan nilai pengerjaannya memakai daftar periksa subbab ini.</li>
-    <li>Tutup subbab dengan satu soal campuran yang memadukan subbab ini dengan subbab sebelumnya dalam bab yang sama.</li>
-  </ul>
+  <p>Contoh: Otoritas lingkungan nasional menerbitkan larangan baru pemakaian refrigeran GWP tinggi untuk instalasi baru mulai dua tahun mendatang. Langkah strategis apa yang harus dilakukan manajer teknik? Kunci jawaban: Petakan seluruh aset ber-GWP tinggi, evaluasi kelayakan desain terhadap refrigeran A2L atau alami (CO2/amonia/hidrokarbon), rencanakan anggaran pembaruan fasilitas dan sertifikasi ulang teknisi sebelum tenggat waktu. Latihan: Mengapa pelatihan ulang teknisi tetap wajib saat beralih dari R-410A ke R-32 atau R-290? Kunci jawaban: Karena perbedaan sifat mampu nyala menuntut perubahan alat servis anti-percikan, prosedur kerja panas, dan batas ruang instalasi.</p>
 
   <h4>Batas Cakupan</h4>
-  <p>Ruang lingkup subbab ini ialah pokok judulnya di dalam contoh penerapan gagasan training dan sertifikasi teknisi. Ruang subbab sebelumnya ("Pertanyaan terbuka terkait training dan sertifikasi teknisi") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
+  <p>Selalu rujuk edisi resmi terbaru dari situs resmi ASHRAE, ISO, atau badan standardisasi nasional saat menyusun spesifikasi tender atau audit hukum.</p>
 
   <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Pertanyaan terbuka terkait training dan sertifikasi teknisi" sebagai bekal masuk; tanpa bekal itu, training dan sertifikasi teknisi kehilangan titik berangkatnya. Sebagai subbab penutup bab, pokok ini merangkum bekal contoh penerapan gagasan training dan sertifikasi teknisi untuk dipakai pada bab berikutnya, "Sejarah perkembangan pemahaman tentang training dan sertifikasi teknisi". Kedudukan subbab ini pada cabang Konversi Energi dan Termofluida ditopang oleh pakem kompresi uap: kompresor, kondensor, katup ekspansi, evaporator; dari simpul itulah jalur belajar diteruskan ke pokok lain yang memakai hasil training dan sertifikasi teknisi sebagai bahan mentahnya.</p>
+  <p>Menutup keseluruhan Buku 60 sebagai panduan komprehensif standar dan keselamatan tata udara.</p>
+
+  <h4>Kesalahan umum</h4>
+  <p>Mengandalkan salinan panduan keselamatan berusia 15 tahun lalu untuk merancang fasilitas modern dengan refrigeran A2L atau CO2 transkritikal.</p>
 
   </details>
 
 </details>
 
-<details>
-<summary><h2>Bab 19: Sejarah perkembangan pemahaman tentang training dan sertifikasi teknisi</h2></summary>
-
-<p><em>Konteks bab:</em> Ruang lingkup bab ini adalah bagian dari buku "Standar dan Keselamatan Tata Udara: ASHRAE 15, ISO 5149" (Bidang Teknik Mesin, cabang Konversi Energi dan Termofluida, kelompok Refrigerasi dan Tata Udara). Isi bab bergerak melalui pengertian training dan sertifikasi teknisi dan kedudukannya dalam bab ini; Mekanisme training dan sertifikasi teknisi langkah demi langkah; Bukti, data, dan contoh pendukung training dan sertifikasi teknisi; Batas keabsahan dan kegagalan model training dan sertifikasi teknisi. Uraian lengkapnya mengikuti Batas Cakupan buku yang tertulis pada awal berkas, dengan sejarah perkembangan pemahaman tentang training dan sertifikasi teknisi sebagai benang merah bahasannya.</p>
-
-  <details>
-  <summary><h3>A. Pengertian training dan sertifikasi teknisi dan kedudukannya dalam bab ini</h3></summary>
-
-  <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan training dan sertifikasi teknisi secara tepat dalam rangkaian sejarah perkembangan pemahaman tentang training dan sertifikasi teknisi. Pembaca dinyatakan tuntas bila sanggup memeriksa kewajaran hasil training dan menunjukkan letak kekeliruan pada pengerjaan yang sengaja dibuat menyimpang.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok pengertian training dalam sejarah perkembangan pemahaman tentang training dan sertifikasi teknisi</li>
-    <li>Pokok sertifikasi teknisi pada subbab ini</li>
-    <li>Pokok kedudukannya dalam bab ini pada subbab ini</li>
-    <li>Kerangka: R32 berpotensi pemanasan global lebih rendah dari R134a; dimensi hitung terkait: COP = efek refrigerasi dibagi kerja kompresor</li>
-    <li>Fokus bahasan: cara memeriksa kebenaran hasil pada pokok ini</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Subbab ini membuka dengan menegaskan arti training dan sertifikasi teknisi sebagaimana dirumuskan pakem kelompok Refrigerasi dan Tata Udara: psikrometri membaca kelembapan relatif dan titik embun udara. Pembaca dikenalkan pada kosakata pokoknya — training; sertifikasi teknisi — beserta notasi penulisannya sebelum masuk ke pengerjaan. Bila satu lambang muncul dalam dua konteks di sejarah perkembangan pemahaman tentang training dan sertifikasi teknisi, perbedaannya ditandai secara eksplisit agar tidak terbawa keliru ke subbab berikutnya.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Kaidah hitung yang mengatur training dan sertifikasi teknisi diringkas oleh pakem kelompok berikut: kompresi uap: kompresor, kondensor, katup ekspansi, evaporator. Subbab ini menurunkan kaidah itu dari definisi, lalu memakainya dalam prosedur baku berikut.</p>
-  <ul>
-    <li>Berangkat dari definisi training dan sertifikasi teknisi pada label sebelumnya, tuliskan hubungan yang menghubungkan besaran diketahui dengan yang ditanyakan.</li>
-    <li>Susun data ke bentuk yang diminta kaidah (samakan satuan, rapikan tanda, kelompokkan suku sejenis bila ada).</li>
-    <li>Jalankan prosedur baris demi baris; di setiap pergantian baris, sebutkan kaidah yang dipakai agar pengerjaan dapat diaudit.</li>
-    <li>Nilai hasil dengan dua cara: taksiran kewajaran dan pengerjaan balik dari jawaban menuju data awal.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Contoh terpandu pada subbab ini menuntaskan satu kasus training dari awal sampai akhir: rumusan soal, penerapan pakem R32 berpotensi pemanasan global lebih rendah dari R134a pada training dan sertifikasi teknisi, sampai penafsiran hasil — setiap baris hitungan diberi keterangan kaidah yang sedang dipakai.</p>
-  <ul>
-    <li>Kerjakan soal dengan pola contoh tetapi data training yang baru; kunci hanya memuat hasil akhir, jadi langkah harus ditulis lengkap.</li>
-    <li>Buat satu soal setara tentang training dan sertifikasi teknisi dari konteks bab ini, tukarkan dengan pembaca lain, dan nilai pengerjaannya memakai daftar periksa subbab ini.</li>
-    <li>Tutup subbab dengan satu soal campuran yang memadukan subbab ini dengan subbab sebelumnya dalam bab yang sama.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Ruang lingkup subbab ini ialah pokok judulnya di dalam sejarah perkembangan pemahaman tentang training dan sertifikasi teknisi. Ruang subbab berikutnya ("Mekanisme training dan sertifikasi teknisi langkah demi langkah") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Sebagai subbab pembuka, training dan sertifikasi teknisi meletakkan bekal bagi seluruh rangkaian sejarah perkembangan pemahaman tentang training dan sertifikasi teknisi. Ke depan, hasilnya diteruskan ke "Mekanisme training dan sertifikasi teknisi langkah demi langkah", yang memakai pokok ini sebagai langkah awal pengerjaannya. Kedudukan subbab ini pada cabang Konversi Energi dan Termofluida ditopang oleh pakem COP = efek refrigerasi dibagi kerja kompresor; dari simpul itulah jalur belajar diteruskan ke pokok lain yang memakai hasil training dan sertifikasi teknisi sebagai bahan mentahnya.</p>
-
-  </details>
-
-  <details>
-  <summary><h3>B. Mekanisme training dan sertifikasi teknisi langkah demi langkah</h3></summary>
-
-  <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan training dan sertifikasi teknisi secara tepat dalam rangkaian sejarah perkembangan pemahaman tentang training dan sertifikasi teknisi. Keberhasilan subbab ini tampak ketika pembaca mengerjakan ulang pokok training tanpa membuka contoh dan mampu menyebutkan syarat yang membuat pengerjaannya sah.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok mekanisme training dalam sejarah perkembangan pemahaman tentang training dan sertifikasi teknisi</li>
-    <li>Pokok sertifikasi teknisi langkah demi langkah pada subbab ini</li>
-    <li>Kerangka: R32 berpotensi pemanasan global lebih rendah dari R134a; dimensi hitung terkait: psikrometri membaca kelembapan relatif dan titik embun udara</li>
-    <li>Fokus bahasan: kesalahan tafsir yang paling sering muncul pada pokok ini</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Subbab ini membuka dengan menegaskan arti training dan sertifikasi teknisi sebagaimana dirumuskan pakem kelompok Refrigerasi dan Tata Udara: ekspansi throttling berlangsung isentalpi. Unsur istilah yang menyusunnya (training; sertifikasi teknisi) diurai lebih dulu, sebab kekeliruan pada sejarah perkembangan pemahaman tentang training dan sertifikasi teknisi umumnya berawal dari istilah yang tertukar. Setiap lambang diperkenalkan bersama nama besaran dan satuannya, lalu dipertahankan maknanya sampai bab berakhir.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Kaidah hitung yang mengatur training dan sertifikasi teknisi diringkas oleh pakem kelompok berikut: kompresi uap: kompresor, kondensor, katup ekspansi, evaporator. Subbab ini menurunkan kaidah itu dari definisi, lalu memakainya dalam prosedur baku berikut.</p>
-  <ul>
-    <li>Berangkat dari definisi training dan sertifikasi teknisi pada label sebelumnya, tuliskan hubungan yang menghubungkan besaran diketahui dengan yang ditanyakan.</li>
-    <li>Susun data ke bentuk yang diminta kaidah (samakan satuan, rapikan tanda, kelompokkan suku sejenis bila ada).</li>
-    <li>Jalankan prosedur baris demi baris; di setiap pergantian baris, sebutkan kaidah yang dipakai agar pengerjaan dapat diaudit.</li>
-    <li>Nilai hasil dengan dua cara: taksiran kewajaran dan pengerjaan balik dari jawaban menuju data awal.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Contoh terpandu pada subbab ini menuntaskan satu kasus training dari awal sampai akhir: rumusan soal, penerapan pakem COP = efek refrigerasi dibagi kerja kompresor pada training dan sertifikasi teknisi, sampai penafsiran hasil — setiap baris hitungan diberi keterangan kaidah yang sedang dipakai.</p>
-  <ul>
-    <li>Kerjakan soal dengan pola contoh tetapi data training yang baru; kunci hanya memuat hasil akhir, jadi langkah harus ditulis lengkap.</li>
-    <li>Buat satu soal setara tentang training dan sertifikasi teknisi dari konteks bab ini, tukarkan dengan pembaca lain, dan nilai pengerjaannya memakai daftar periksa subbab ini.</li>
-    <li>Tutup subbab dengan satu soal campuran yang memadukan subbab ini dengan subbab sebelumnya dalam bab yang sama.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Di sini sejarah perkembangan pemahaman tentang training dan sertifikasi teknisi dibatasi pada pokok judul subbab ini saja. Ruang subbab sebelumnya ("Pengertian training dan sertifikasi teknisi dan kedudukannya dalam bab ini") dan subbab berikutnya ("Bukti, data, dan contoh pendukung training dan sertifikasi teknisi") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Pengertian training dan sertifikasi teknisi dan kedudukannya dalam bab ini" sebagai bekal masuk; tanpa bekal itu, training dan sertifikasi teknisi kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Bukti, data, dan contoh pendukung training dan sertifikasi teknisi", yang memakai pokok ini sebagai langkah awal pengerjaannya. Kedudukan subbab ini pada cabang Konversi Energi dan Termofluida ditopang oleh pakem beban pendinginan dinyatakan dalam ton refrigerasi; dari simpul itulah jalur belajar diteruskan ke pokok lain yang memakai hasil training dan sertifikasi teknisi sebagai bahan mentahnya.</p>
-
-  <h4>Kesalahan umum</h4>
-  <p>Notasi pada training dan sertifikasi teknisi rawan disalahbaca ketika lambang yang sama dipakai untuk dua makna berbeda saat konteksnya bergeser di dalam sejarah perkembangan pemahaman tentang training dan sertifikasi teknisi. Subbab ini menegaskan kembali arti tiap lambang saat pertama muncul, menekankan pakem kompresi uap: kompresor, kondensor, katup ekspansi, evaporator, dan menutup dengan daftar kekeliruan tulis yang wajib dihindari pembaca.</p>
-
-  </details>
-
-  <details>
-  <summary><h3>C. Bukti, data, dan contoh pendukung training dan sertifikasi teknisi</h3></summary>
-
-  <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan training dan sertifikasi teknisi secara tepat dalam rangkaian sejarah perkembangan pemahaman tentang training dan sertifikasi teknisi. Pembaca dinyatakan tuntas bila sanggup memeriksa kewajaran hasil training dan menunjukkan letak kekeliruan pada pengerjaan yang sengaja dibuat menyimpang.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok bukti dalam sejarah perkembangan pemahaman tentang training dan sertifikasi teknisi</li>
-    <li>Pokok data pada subbab ini</li>
-    <li>Pokok dan contoh pendukung training pada subbab ini</li>
-    <li>Kerangka: R32 berpotensi pemanasan global lebih rendah dari R134a; kerangka kerja terkait: kompresi uap: kompresor, kondensor, katup ekspansi, evaporator</li>
-    <li>Fokus bahasan: besaran penentu hasil pada pokok ini</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Subbab ini membuka dengan menegaskan arti training dan sertifikasi teknisi sebagaimana dirumuskan pakem kelompok Refrigerasi dan Tata Udara: chiller R134a berkinerja COP ±5,87 menurut studi SNI 6390:2020. Unsur istilah yang menyusunnya (training; sertifikasi teknisi) diurai lebih dulu, sebab kekeliruan pada sejarah perkembangan pemahaman tentang training dan sertifikasi teknisi umumnya berawal dari istilah yang tertukar. Setiap lambang diperkenalkan bersama nama besaran dan satuannya, lalu dipertahankan maknanya sampai bab berakhir.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Kaidah hitung yang mengatur training dan sertifikasi teknisi diringkas oleh pakem kelompok berikut: psikrometri membaca kelembapan relatif dan titik embun udara. Subbab ini menurunkan kaidah itu dari definisi, lalu memakainya dalam prosedur baku berikut.</p>
-  <ul>
-    <li>Berangkat dari definisi training dan sertifikasi teknisi pada label sebelumnya, tuliskan hubungan yang menghubungkan besaran diketahui dengan yang ditanyakan.</li>
-    <li>Susun data ke bentuk yang diminta kaidah (samakan satuan, rapikan tanda, kelompokkan suku sejenis bila ada).</li>
-    <li>Jalankan prosedur baris demi baris; di setiap pergantian baris, sebutkan kaidah yang dipakai agar pengerjaan dapat diaudit.</li>
-    <li>Nilai hasil dengan dua cara: taksiran kewajaran dan pengerjaan balik dari jawaban menuju data awal.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Contoh terpandu pada subbab ini menuntaskan satu kasus training dari awal sampai akhir: rumusan soal, penerapan pakem ekspansi throttling berlangsung isentalpi pada training dan sertifikasi teknisi, sampai penafsiran hasil — setiap baris hitungan diberi keterangan kaidah yang sedang dipakai.</p>
-  <ul>
-    <li>Kerjakan soal dengan pola contoh tetapi data training yang baru; kunci hanya memuat hasil akhir, jadi langkah harus ditulis lengkap.</li>
-    <li>Buat satu soal setara tentang training dan sertifikasi teknisi dari konteks bab ini, tukarkan dengan pembaca lain, dan nilai pengerjaannya memakai daftar periksa subbab ini.</li>
-    <li>Tutup subbab dengan satu soal campuran yang memadukan subbab ini dengan subbab sebelumnya dalam bab yang sama.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Subbab ini hanya membahas pokok pada judulnya dalam sejarah perkembangan pemahaman tentang training dan sertifikasi teknisi. Ruang subbab sebelumnya ("Mekanisme training dan sertifikasi teknisi langkah demi langkah") dan subbab berikutnya ("Batas keabsahan dan kegagalan model training dan sertifikasi teknisi") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Mekanisme training dan sertifikasi teknisi langkah demi langkah" sebagai bekal masuk; tanpa bekal itu, training dan sertifikasi teknisi kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Batas keabsahan dan kegagalan model training dan sertifikasi teknisi", yang memakai pokok ini sebagai langkah awal pengerjaannya. Kedudukan subbab ini pada cabang Konversi Energi dan Termofluida ditopang oleh pakem kompresi uap: kompresor, kondensor, katup ekspansi, evaporator; dari simpul itulah jalur belajar diteruskan ke pokok lain yang memakai hasil training dan sertifikasi teknisi sebagai bahan mentahnya.</p>
-
-  </details>
-
-  <details>
-  <summary><h3>D. Batas keabsahan dan kegagalan model training dan sertifikasi teknisi</h3></summary>
-
-  <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan training dan sertifikasi teknisi secara tepat dalam rangkaian sejarah perkembangan pemahaman tentang training dan sertifikasi teknisi. Keberhasilan subbab ini tampak ketika pembaca mengerjakan ulang pokok training tanpa membuka contoh dan mampu menyebutkan syarat yang membuat pengerjaannya sah.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok batas keabsahan dalam sejarah perkembangan pemahaman tentang training dan sertifikasi teknisi</li>
-    <li>Pokok kegagalan model training pada subbab ini</li>
-    <li>Pokok sertifikasi teknisi pada subbab ini</li>
-    <li>Kerangka: psikrometri membaca kelembapan relatif dan titik embun udara; kerangka kerja terkait: chiller R134a berkinerja COP ±5,87 menurut studi SNI 6390:2020</li>
-    <li>Fokus bahasan: besaran penentu hasil pada pokok ini</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Pengertian pokok yang dikunci di subbab ini ialah training dan sertifikasi teknisi, dibaca persis dalam pakem kelompok Refrigerasi dan Tata Udara: beban pendinginan dinyatakan dalam ton refrigerasi. Istilah penyusunnya — training; sertifikasi teknisi — didefinisikan satu per satu sebelum dipakai, dan istilah yang mirip tetapi berlainan makna ditegaskan batasnya terhadap pokok tetangga di dalam sejarah perkembangan pemahaman tentang training dan sertifikasi teknisi. Notasi serta singkatan ditulis lengkap saat pertama kali muncul (nama besaran, simbol, dan satuannya bila ada), kemudian dipakai secara konsisten sampai akhir bab; lambang yang sama tidak dibiarkan bergeser arti antar subbab.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Rumus tumpuan subbab ini adalah pakem kelompok berikut: COP = efek refrigerasi dibagi kerja kompresor. Hubungan itu dipakai hanya setelah syarat pada data terpenuhi, bukan dihafal lepas dari konteks training dan sertifikasi teknisi.</p>
-  <ul>
-    <li>Catat besaran yang diketahui dan yang ditanyakan pada training dan sertifikasi teknisi, lengkap dengan satuan dan tandanya.</li>
-    <li>Tentukan kaidah dari pakem di atas yang syaratnya cocok dengan data; bila syaratnya tidak terpenuhi, kembali ke definisi pada label sebelumnya.</li>
-    <li>Ganti nilai ke dalam rumus selangkah demi selangkah — satu baris untuk satu operasi — supaya titik kekeliruan mudah dilacak.</li>
-    <li>Periksa hasil dengan taksiran kasar dan dengan memasukkannya kembali ke hubungan awal; hasil baru diterima bila kedua pemeriksaan itu lolos.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Contoh yang dikerjakan sampai tuntas memakai sebuah soal terstruktur tentang sejarah perkembangan pemahaman tentang training dan sertifikasi teknisi yang memuat training: diketahui dan ditanyakan ditulis lebih dulu, pakem psikrometri membaca kelembapan relatif dan titik embun udara diterapkan pada training dan sertifikasi teknisi baris demi baris disertai alasan tiap langkah, dan hasil akhirnya ditafsirkan kembali ke bunyi soal — tidak berhenti pada angka.</p>
-  <ul>
-    <li>Soal tiruan: kerjakan kembali contoh dengan data pada training diganti; selesaikan sebelum membuka pembahasan.</li>
-    <li>Soal ubahan: tukar besaran yang ditanyakan pada training dan sertifikasi teknisi, lalu tunjukkan langkah mana yang berubah karenanya.</li>
-    <li>Soal penalaran: periksa pengerjaan teman yang disediakan di subbab ini, temukan baris pertamanya yang keliru, dan perbaiki dengan alasan tertulis.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Di sini sejarah perkembangan pemahaman tentang training dan sertifikasi teknisi dibatasi pada pokok judul subbab ini saja. Ruang subbab sebelumnya ("Bukti, data, dan contoh pendukung training dan sertifikasi teknisi") dan subbab berikutnya ("Teknik pengukuran yang terkait dengan training dan sertifikasi teknisi") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Bukti, data, dan contoh pendukung training dan sertifikasi teknisi" sebagai bekal masuk; tanpa bekal itu, training dan sertifikasi teknisi kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Teknik pengukuran yang terkait dengan training dan sertifikasi teknisi", yang memakai pokok ini sebagai langkah awal pengerjaannya. Pada peta cabang Konversi Energi dan Termofluida, pokok ini bertumpu pada pakem R32 berpotensi pemanasan global lebih rendah dari R134a dan menjadi prasyarat membaca pakem lain dalam bab yang sama.</p>
-
-  </details>
-
-  <details>
-  <summary><h3>E. Teknik pengukuran yang terkait dengan training dan sertifikasi teknisi</h3></summary>
-
-  <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan training dan sertifikasi teknisi secara tepat dalam rangkaian sejarah perkembangan pemahaman tentang training dan sertifikasi teknisi. Tujuan ini terukur dari langkah tertulis yang lengkap pada soal setara mengenai training — bukan dari jawaban akhir yang ditebak tanpa alasan.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok teknik pengukuran yang terkait dengan training dalam sejarah perkembangan pemahaman tentang training dan sertifikasi teknisi</li>
-    <li>Pokok sertifikasi teknisi pada subbab ini</li>
-    <li>Kerangka: chiller R134a berkinerja COP ±5,87 menurut studi SNI 6390:2020; kerangka kerja terkait: psikrometri membaca kelembapan relatif dan titik embun udara</li>
-    <li>Fokus bahasan: pengertian dan kedudukan pokok ini dalam babnya</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Subbab ini membuka dengan menegaskan arti training dan sertifikasi teknisi sebagaimana dirumuskan pakem kelompok Refrigerasi dan Tata Udara: psikrometri membaca kelembapan relatif dan titik embun udara. Unsur istilah yang menyusunnya (training; sertifikasi teknisi) diurai lebih dulu, sebab kekeliruan pada sejarah perkembangan pemahaman tentang training dan sertifikasi teknisi umumnya berawal dari istilah yang tertukar. Setiap lambang diperkenalkan bersama nama besaran dan satuannya, lalu dipertahankan maknanya sampai bab berakhir.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Kaidah hitung yang mengatur training dan sertifikasi teknisi diringkas oleh pakem kelompok berikut: R32 berpotensi pemanasan global lebih rendah dari R134a. Subbab ini menurunkan kaidah itu dari definisi, lalu memakainya dalam prosedur baku berikut.</p>
-  <ul>
-    <li>Berangkat dari definisi training dan sertifikasi teknisi pada label sebelumnya, tuliskan hubungan yang menghubungkan besaran diketahui dengan yang ditanyakan.</li>
-    <li>Susun data ke bentuk yang diminta kaidah (samakan satuan, rapikan tanda, kelompokkan suku sejenis bila ada).</li>
-    <li>Jalankan prosedur baris demi baris; di setiap pergantian baris, sebutkan kaidah yang dipakai agar pengerjaan dapat diaudit.</li>
-    <li>Nilai hasil dengan dua cara: taksiran kewajaran dan pengerjaan balik dari jawaban menuju data awal.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Contoh terpandu pada subbab ini menuntaskan satu kasus training dari awal sampai akhir: rumusan soal, penerapan pakem kompresi uap: kompresor, kondensor, katup ekspansi, evaporator pada training dan sertifikasi teknisi, sampai penafsiran hasil — setiap baris hitungan diberi keterangan kaidah yang sedang dipakai.</p>
-  <ul>
-    <li>Kerjakan soal dengan pola contoh tetapi data training yang baru; kunci hanya memuat hasil akhir, jadi langkah harus ditulis lengkap.</li>
-    <li>Buat satu soal setara tentang training dan sertifikasi teknisi dari konteks bab ini, tukarkan dengan pembaca lain, dan nilai pengerjaannya memakai daftar periksa subbab ini.</li>
-    <li>Tutup subbab dengan satu soal campuran yang memadukan subbab ini dengan subbab sebelumnya dalam bab yang sama.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Subbab ini hanya membahas pokok pada judulnya dalam sejarah perkembangan pemahaman tentang training dan sertifikasi teknisi. Ruang subbab sebelumnya ("Batas keabsahan dan kegagalan model training dan sertifikasi teknisi") dan subbab berikutnya ("Perbandingan dengan pendekatan lain dalam training dan sertifikasi teknisi") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Batas keabsahan dan kegagalan model training dan sertifikasi teknisi" sebagai bekal masuk; tanpa bekal itu, training dan sertifikasi teknisi kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Perbandingan dengan pendekatan lain dalam training dan sertifikasi teknisi", yang memakai pokok ini sebagai langkah awal pengerjaannya. Kedudukan subbab ini pada cabang Konversi Energi dan Termofluida ditopang oleh pakem ekspansi throttling berlangsung isentalpi; dari simpul itulah jalur belajar diteruskan ke pokok lain yang memakai hasil training dan sertifikasi teknisi sebagai bahan mentahnya.</p>
-
-  <h4>Kesalahan umum</h4>
-  <p>Notasi pada training dan sertifikasi teknisi rawan disalahbaca ketika lambang yang sama dipakai untuk dua makna berbeda saat konteksnya bergeser di dalam sejarah perkembangan pemahaman tentang training dan sertifikasi teknisi. Subbab ini menegaskan kembali arti tiap lambang saat pertama muncul, menekankan pakem R32 berpotensi pemanasan global lebih rendah dari R134a, dan menutup dengan daftar kekeliruan tulis yang wajib dihindari pembaca.</p>
-
-  </details>
-
-  <details>
-  <summary><h3>F. Perbandingan dengan pendekatan lain dalam training dan sertifikasi teknisi</h3></summary>
-
-  <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan training dan sertifikasi teknisi secara tepat dalam rangkaian sejarah perkembangan pemahaman tentang training dan sertifikasi teknisi. Pada akhir subbab, pembaca sanggup membedakan training dari sertifikasi teknisi dan memilih pendekatan yang tepat untuk masing-masing di dalam sejarah perkembangan pemahaman tentang training dan sertifikasi teknisi.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok perbandingan dengan pendekatan lain dalam training dalam sejarah perkembangan pemahaman tentang training dan sertifikasi teknisi</li>
-    <li>Pokok sertifikasi teknisi pada subbab ini</li>
-    <li>Kerangka: COP = efek refrigerasi dibagi kerja kompresor; kerangka kerja terkait: kompresi uap: kompresor, kondensor, katup ekspansi, evaporator</li>
-    <li>Fokus bahasan: cara memeriksa kebenaran hasil pada pokok ini</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Pengertian pokok yang dikunci di subbab ini ialah training dan sertifikasi teknisi, dibaca persis dalam pakem kelompok Refrigerasi dan Tata Udara: ekspansi throttling berlangsung isentalpi. Istilah penyusunnya — training; sertifikasi teknisi — didefinisikan satu per satu sebelum dipakai, dan istilah yang mirip tetapi berlainan makna ditegaskan batasnya terhadap pokok tetangga di dalam sejarah perkembangan pemahaman tentang training dan sertifikasi teknisi. Notasi serta singkatan ditulis lengkap saat pertama kali muncul (nama besaran, simbol, dan satuannya bila ada), kemudian dipakai secara konsisten sampai akhir bab; lambang yang sama tidak dibiarkan bergeser arti antar subbab.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Rumus tumpuan subbab ini adalah pakem kelompok berikut: psikrometri membaca kelembapan relatif dan titik embun udara. Hubungan itu dipakai hanya setelah syarat pada data terpenuhi, bukan dihafal lepas dari konteks training dan sertifikasi teknisi.</p>
-  <ul>
-    <li>Catat besaran yang diketahui dan yang ditanyakan pada training dan sertifikasi teknisi, lengkap dengan satuan dan tandanya.</li>
-    <li>Tentukan kaidah dari pakem di atas yang syaratnya cocok dengan data; bila syaratnya tidak terpenuhi, kembali ke definisi pada label sebelumnya.</li>
-    <li>Ganti nilai ke dalam rumus selangkah demi selangkah — satu baris untuk satu operasi — supaya titik kekeliruan mudah dilacak.</li>
-    <li>Periksa hasil dengan taksiran kasar dan dengan memasukkannya kembali ke hubungan awal; hasil baru diterima bila kedua pemeriksaan itu lolos.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Contoh yang dikerjakan sampai tuntas memakai sebuah soal terstruktur tentang sejarah perkembangan pemahaman tentang training dan sertifikasi teknisi yang memuat training: diketahui dan ditanyakan ditulis lebih dulu, pakem beban pendinginan dinyatakan dalam ton refrigerasi diterapkan pada training dan sertifikasi teknisi baris demi baris disertai alasan tiap langkah, dan hasil akhirnya ditafsirkan kembali ke bunyi soal — tidak berhenti pada angka.</p>
-  <ul>
-    <li>Soal tiruan: kerjakan kembali contoh dengan data pada training diganti; selesaikan sebelum membuka pembahasan.</li>
-    <li>Soal ubahan: tukar besaran yang ditanyakan pada training dan sertifikasi teknisi, lalu tunjukkan langkah mana yang berubah karenanya.</li>
-    <li>Soal penalaran: periksa pengerjaan teman yang disediakan di subbab ini, temukan baris pertamanya yang keliru, dan perbaiki dengan alasan tertulis.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Subbab ini hanya membahas pokok pada judulnya dalam sejarah perkembangan pemahaman tentang training dan sertifikasi teknisi. Ruang subbab sebelumnya ("Teknik pengukuran yang terkait dengan training dan sertifikasi teknisi") dan subbab berikutnya ("Sintesis sementara mengenai training dan sertifikasi teknisi") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Teknik pengukuran yang terkait dengan training dan sertifikasi teknisi" sebagai bekal masuk; tanpa bekal itu, training dan sertifikasi teknisi kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Sintesis sementara mengenai training dan sertifikasi teknisi", yang memakai pokok ini sebagai langkah awal pengerjaannya. Pada peta cabang Konversi Energi dan Termofluida, pokok ini bertumpu pada pakem COP = efek refrigerasi dibagi kerja kompresor dan menjadi prasyarat membaca pakem lain dalam bab yang sama.</p>
-
-  </details>
-
-  <details>
-  <summary><h3>G. Sintesis sementara mengenai training dan sertifikasi teknisi</h3></summary>
-
-  <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan training dan sertifikasi teknisi secara tepat dalam rangkaian sejarah perkembangan pemahaman tentang training dan sertifikasi teknisi. Tujuan ini terukur dari langkah tertulis yang lengkap pada soal setara mengenai training — bukan dari jawaban akhir yang ditebak tanpa alasan.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok sintesis sementara mengenai training dalam sejarah perkembangan pemahaman tentang training dan sertifikasi teknisi</li>
-    <li>Pokok sertifikasi teknisi pada subbab ini</li>
-    <li>Kerangka: chiller R134a berkinerja COP ±5,87 menurut studi SNI 6390:2020; kerangka kerja terkait: ekspansi throttling berlangsung isentalpi</li>
-    <li>Fokus bahasan: bagian pembentuknya beserta hubungan antarunsur</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Pengertian pokok yang dikunci di subbab ini ialah training dan sertifikasi teknisi, dibaca persis dalam pakem kelompok Refrigerasi dan Tata Udara: beban pendinginan dinyatakan dalam ton refrigerasi. Istilah penyusunnya — training; sertifikasi teknisi — didefinisikan satu per satu sebelum dipakai, dan istilah yang mirip tetapi berlainan makna ditegaskan batasnya terhadap pokok tetangga di dalam sejarah perkembangan pemahaman tentang training dan sertifikasi teknisi. Notasi serta singkatan ditulis lengkap saat pertama kali muncul (nama besaran, simbol, dan satuannya bila ada), kemudian dipakai secara konsisten sampai akhir bab; lambang yang sama tidak dibiarkan bergeser arti antar subbab.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Rumus tumpuan subbab ini adalah pakem kelompok berikut: R32 berpotensi pemanasan global lebih rendah dari R134a. Hubungan itu dipakai hanya setelah syarat pada data terpenuhi, bukan dihafal lepas dari konteks training dan sertifikasi teknisi.</p>
-  <ul>
-    <li>Catat besaran yang diketahui dan yang ditanyakan pada training dan sertifikasi teknisi, lengkap dengan satuan dan tandanya.</li>
-    <li>Tentukan kaidah dari pakem di atas yang syaratnya cocok dengan data; bila syaratnya tidak terpenuhi, kembali ke definisi pada label sebelumnya.</li>
-    <li>Ganti nilai ke dalam rumus selangkah demi selangkah — satu baris untuk satu operasi — supaya titik kekeliruan mudah dilacak.</li>
-    <li>Periksa hasil dengan taksiran kasar dan dengan memasukkannya kembali ke hubungan awal; hasil baru diterima bila kedua pemeriksaan itu lolos.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Contoh yang dikerjakan sampai tuntas memakai sebuah soal terstruktur tentang sejarah perkembangan pemahaman tentang training dan sertifikasi teknisi yang memuat training: diketahui dan ditanyakan ditulis lebih dulu, pakem psikrometri membaca kelembapan relatif dan titik embun udara diterapkan pada training dan sertifikasi teknisi baris demi baris disertai alasan tiap langkah, dan hasil akhirnya ditafsirkan kembali ke bunyi soal — tidak berhenti pada angka.</p>
-  <ul>
-    <li>Soal tiruan: kerjakan kembali contoh dengan data pada training diganti; selesaikan sebelum membuka pembahasan.</li>
-    <li>Soal ubahan: tukar besaran yang ditanyakan pada training dan sertifikasi teknisi, lalu tunjukkan langkah mana yang berubah karenanya.</li>
-    <li>Soal penalaran: periksa pengerjaan teman yang disediakan di subbab ini, temukan baris pertamanya yang keliru, dan perbaiki dengan alasan tertulis.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Ruang lingkup subbab ini ialah pokok judulnya di dalam sejarah perkembangan pemahaman tentang training dan sertifikasi teknisi. Ruang subbab sebelumnya ("Perbandingan dengan pendekatan lain dalam training dan sertifikasi teknisi") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Perbandingan dengan pendekatan lain dalam training dan sertifikasi teknisi" sebagai bekal masuk; tanpa bekal itu, training dan sertifikasi teknisi kehilangan titik berangkatnya. Sebagai subbab penutup bab, pokok ini merangkum bekal sejarah perkembangan pemahaman tentang training dan sertifikasi teknisi untuk dipakai pada bab berikutnya, "Sintesis dan pertanyaan terbuka: standar dan Keselamatan Tata Udara: ASHRAE 15, ISO 5149". Pada peta cabang Konversi Energi dan Termofluida, pokok ini bertumpu pada pakem COP = efek refrigerasi dibagi kerja kompresor dan menjadi prasyarat membaca pakem lain dalam bab yang sama.</p>
-
-  </details>
-
-</details>
-
-<details>
-<summary><h2>Bab 20: Sintesis dan pertanyaan terbuka: standar dan Keselamatan Tata Udara: ASHRAE 15, ISO 5149</h2></summary>
-
-<p><em>Konteks bab:</em> Bab ini berada dalam buku "Standar dan Keselamatan Tata Udara: ASHRAE 15, ISO 5149" (Bidang Teknik Mesin, cabang Konversi Energi dan Termofluida, kelompok Refrigerasi dan Tata Udara). Isi bab bergerak melalui pengertian sintesis dan pertanyaan terbuka buku ini dan kedudukannya dalam bab ini; Mekanisme sintesis dan pertanyaan terbuka buku ini langkah demi langkah; Salah tafsir yang lazim mengenai sintesis dan pertanyaan terbuka buku ini; Sejarah singkat pemahaman tentang sintesis dan pertanyaan terbuka buku ini. Uraian lengkapnya mengikuti Batas Cakupan buku yang tertulis pada awal berkas, dengan sintesis dan pertanyaan terbuka: standar dan Keselamatan Tata Udara: ASHRAE 15, ISO 5149 sebagai benang merah bahasannya.</p>
-
-  <details>
-  <summary><h3>A. Pengertian sintesis dan pertanyaan terbuka buku ini dan kedudukannya dalam bab ini</h3></summary>
-
-  <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan sintesis dan pertanyaan terbuka buku ini secara tepat dalam rangkaian sintesis dan pertanyaan terbuka: standar dan Keselamatan Tata Udara: ASHRAE 15, ISO 5149. Tujuan ini terukur dari langkah tertulis yang lengkap pada soal setara mengenai sintesis — bukan dari jawaban akhir yang ditebak tanpa alasan.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok pengertian sintesis dalam sintesis dan pertanyaan terbuka: standar dan Keselamatan Tata Udara: ASHRAE 15, ISO 5149</li>
-    <li>Pokok pertanyaan terbuka buku ini pada subbab ini</li>
-    <li>Pokok kedudukannya dalam bab ini pada subbab ini</li>
-    <li>Kerangka: R32 berpotensi pemanasan global lebih rendah dari R134a; dimensi hitung terkait: beban pendinginan dinyatakan dalam ton refrigerasi</li>
-    <li>Fokus bahasan: besaran penentu hasil pada pokok ini</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Subbab ini membuka dengan menegaskan arti sintesis dan pertanyaan terbuka buku ini sebagaimana dirumuskan pakem kelompok Refrigerasi dan Tata Udara: psikrometri membaca kelembapan relatif dan titik embun udara. Pembaca dikenalkan pada kosakata pokoknya — sintesis; pertanyaan terbuka buku ini — beserta notasi penulisannya sebelum masuk ke pengerjaan. Bila satu lambang muncul dalam dua konteks di sintesis dan pertanyaan terbuka: standar dan Keselamatan Tata Udara: ASHRAE 15, ISO 5149, perbedaannya ditandai secara eksplisit agar tidak terbawa keliru ke subbab berikutnya.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Kaidah hitung yang mengatur sintesis dan pertanyaan terbuka buku ini diringkas oleh pakem kelompok berikut: R32 berpotensi pemanasan global lebih rendah dari R134a. Subbab ini menurunkan kaidah itu dari definisi, lalu memakainya dalam prosedur baku berikut.</p>
-  <ul>
-    <li>Berangkat dari definisi sintesis dan pertanyaan terbuka buku ini pada label sebelumnya, tuliskan hubungan yang menghubungkan besaran diketahui dengan yang ditanyakan.</li>
-    <li>Susun data ke bentuk yang diminta kaidah (samakan satuan, rapikan tanda, kelompokkan suku sejenis bila ada).</li>
-    <li>Jalankan prosedur baris demi baris; di setiap pergantian baris, sebutkan kaidah yang dipakai agar pengerjaan dapat diaudit.</li>
-    <li>Nilai hasil dengan dua cara: taksiran kewajaran dan pengerjaan balik dari jawaban menuju data awal.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Contoh terpandu pada subbab ini menuntaskan satu kasus sintesis dari awal sampai akhir: rumusan soal, penerapan pakem COP = efek refrigerasi dibagi kerja kompresor pada sintesis dan pertanyaan terbuka buku ini, sampai penafsiran hasil — setiap baris hitungan diberi keterangan kaidah yang sedang dipakai.</p>
-  <ul>
-    <li>Kerjakan soal dengan pola contoh tetapi data sintesis yang baru; kunci hanya memuat hasil akhir, jadi langkah harus ditulis lengkap.</li>
-    <li>Buat satu soal setara tentang sintesis dan pertanyaan terbuka buku ini dari konteks bab ini, tukarkan dengan pembaca lain, dan nilai pengerjaannya memakai daftar periksa subbab ini.</li>
-    <li>Tutup subbab dengan satu soal campuran yang memadukan subbab ini dengan subbab sebelumnya dalam bab yang sama.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Ruang lingkup subbab ini ialah pokok judulnya di dalam sintesis dan pertanyaan terbuka: standar dan Keselamatan Tata Udara: ASHRAE 15, ISO 5149. Ruang subbab berikutnya ("Mekanisme sintesis dan pertanyaan terbuka buku ini langkah demi langkah") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Sebagai subbab pembuka, sintesis dan pertanyaan terbuka buku ini meletakkan bekal bagi seluruh rangkaian sintesis dan pertanyaan terbuka: standar dan Keselamatan Tata Udara: ASHRAE 15, ISO 5149. Ke depan, hasilnya diteruskan ke "Mekanisme sintesis dan pertanyaan terbuka buku ini langkah demi langkah", yang memakai pokok ini sebagai langkah awal pengerjaannya. Kedudukan subbab ini pada cabang Konversi Energi dan Termofluida ditopang oleh pakem ekspansi throttling berlangsung isentalpi; dari simpul itulah jalur belajar diteruskan ke pokok lain yang memakai hasil sintesis dan pertanyaan terbuka buku ini sebagai bahan mentahnya.</p>
-
-  </details>
-
-  <details>
-  <summary><h3>B. Mekanisme sintesis dan pertanyaan terbuka buku ini langkah demi langkah</h3></summary>
-
-  <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan sintesis dan pertanyaan terbuka buku ini secara tepat dalam rangkaian sintesis dan pertanyaan terbuka: standar dan Keselamatan Tata Udara: ASHRAE 15, ISO 5149. Pada akhir subbab, pembaca sanggup membedakan sintesis dari pertanyaan terbuka buku ini dan memilih pendekatan yang tepat untuk masing-masing di dalam sintesis dan pertanyaan terbuka: standar dan Keselamatan Tata Udara: ASHRAE 15, ISO 5149.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok mekanisme sintesis dalam sintesis dan pertanyaan terbuka: standar dan Keselamatan Tata Udara: ASHRAE 15, ISO 5149</li>
-    <li>Pokok pertanyaan terbuka buku ini langkah demi langkah pada subbab ini</li>
-    <li>Kerangka: chiller R134a berkinerja COP ±5,87 menurut studi SNI 6390:2020; dimensi hitung terkait: COP = efek refrigerasi dibagi kerja kompresor</li>
-    <li>Fokus bahasan: penerapannya pada contoh dalam bab yang sama</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Definisi kerja yang dipakai sejak subbab ini: sintesis dan pertanyaan terbuka buku ini dipahami mengikuti pakem kelompok Refrigerasi dan Tata Udara — psikrometri membaca kelembapan relatif dan titik embun udara. Istilah penyusunnya — sintesis; pertanyaan terbuka buku ini — didefinisikan satu per satu sebelum dipakai, dan istilah yang mirip tetapi berlainan makna ditegaskan batasnya terhadap pokok tetangga di dalam sintesis dan pertanyaan terbuka: standar dan Keselamatan Tata Udara: ASHRAE 15, ISO 5149. Notasi serta singkatan ditulis lengkap saat pertama kali muncul (nama besaran, simbol, dan satuannya bila ada), kemudian dipakai secara konsisten sampai akhir bab; lambang yang sama tidak dibiarkan bergeser arti antar subbab.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Prosedur pada sintesis dan pertanyaan terbuka buku ini bertumpu pada pakem kelompok ini: beban pendinginan dinyatakan dalam ton refrigerasi. Setiap pemakaiannya ditulis sebagai urutan langkah yang dapat diperiksa ulang oleh pembaca lain.</p>
-  <ul>
-    <li>Tulis ulang soal sintesis dan pertanyaan terbuka buku ini dengan kalimat sendiri: apa datanya, apa yang dicari.</li>
-    <li>Periksa syarat berlakunya pakem pada data tersebut dan tuliskan alasan pemilihan kaidahnya di tepi pengerjaan.</li>
-    <li>Kerjakan substitusi tahap demi tahap tanpa melompat baris, jaga konsistensi satuan dan tanda pada setiap baris.</li>
-    <li>Tutup dengan uji balik: cocokkan hasil terhadap taksiran awal dan terhadap bunyi pertanyaan semula.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Satu contoh penuh membuka subbab ini: dari situasi sintesis dan pertanyaan terbuka: standar dan Keselamatan Tata Udara: ASHRAE 15, ISO 5149 diambil kasus yang memuat sintesis, lalu sintesis dan pertanyaan terbuka buku ini dikerjakan mengikuti pakem COP = efek refrigerasi dibagi kerja kompresor sampai diperoleh hasil yang ditafsirkan maknanya dalam situasi tersebut.</p>
-  <ul>
-    <li>Latihan meniru: selesaikan kasus sejajar dengan mengganti data sintesis dari contoh, tanpa mengubah urutan langkahnya.</li>
-    <li>Latihan mengubah: susun ulang kasusnya sehingga sintesis dan pertanyaan terbuka buku ini harus dimulai dari besaran yang berbeda, dan jelaskan penyesuaian langkahnya.</li>
-    <li>Latihan menilai: bandingkan dua pengerjaan yang sama-sama sampai ke jawaban; tentukan mana yang alasannya sah dan tulis dasar penilaiannya.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Ruang lingkup subbab ini ialah pokok judulnya di dalam sintesis dan pertanyaan terbuka: standar dan Keselamatan Tata Udara: ASHRAE 15, ISO 5149. Ruang subbab sebelumnya ("Pengertian sintesis dan pertanyaan terbuka buku ini dan kedudukannya dalam bab ini") dan subbab berikutnya ("Salah tafsir yang lazim mengenai sintesis dan pertanyaan terbuka buku ini") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Pengertian sintesis dan pertanyaan terbuka buku ini dan kedudukannya dalam bab ini" sebagai bekal masuk; tanpa bekal itu, sintesis dan pertanyaan terbuka buku ini kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Salah tafsir yang lazim mengenai sintesis dan pertanyaan terbuka buku ini", yang memakai pokok ini sebagai langkah awal pengerjaannya. Dalam susunan cabang Konversi Energi dan Termofluida, subbab ini menempati simpul yang menghubungkan sintesis dan pertanyaan terbuka: standar dan Keselamatan Tata Udara: ASHRAE 15, ISO 5149 dengan pakem kompresi uap: kompresor, kondensor, katup ekspansi, evaporator; menguasainya membuat pakem-pakem tetangga dalam bab ini terbaca sebagai satu kesatuan.</p>
-
-  <h4>Kesalahan umum</h4>
-  <p>Pada sintesis dan pertanyaan terbuka buku ini, kekeliruan khas pembaca adalah tertukar antara sintesis dan pertanyaan terbuka buku ini, serta lalai menuliskan satuan atau tanda pada hasil antara. Karena itu subbab ini meletakkan dua pengerjaan berdampingan — yang keliru dan yang benar — dan meminta pembaca menemukan baris pertama yang menyimpang sebelum membaca perbaikannya.</p>
-
-  </details>
-
-  <details>
-  <summary><h3>C. Salah tafsir yang lazim mengenai sintesis dan pertanyaan terbuka buku ini</h3></summary>
-
-  <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan sintesis dan pertanyaan terbuka buku ini secara tepat dalam rangkaian sintesis dan pertanyaan terbuka: standar dan Keselamatan Tata Udara: ASHRAE 15, ISO 5149. Pembaca dinyatakan tuntas bila sanggup memeriksa kewajaran hasil sintesis dan menunjukkan letak kekeliruan pada pengerjaan yang sengaja dibuat menyimpang.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok salah tafsir yang lazim mengenai sintesis dalam sintesis dan pertanyaan terbuka: standar dan Keselamatan Tata Udara: ASHRAE 15, ISO 5149</li>
-    <li>Pokok pertanyaan terbuka buku ini pada subbab ini</li>
-    <li>Kerangka: beban pendinginan dinyatakan dalam ton refrigerasi; dimensi hitung terkait: chiller R134a berkinerja COP ±5,87 menurut studi SNI 6390:2020</li>
-    <li>Fokus bahasan: cara memeriksa kebenaran hasil pada pokok ini</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Pengertian pokok yang dikunci di subbab ini ialah sintesis dan pertanyaan terbuka buku ini, dibaca persis dalam pakem kelompok Refrigerasi dan Tata Udara: psikrometri membaca kelembapan relatif dan titik embun udara. Istilah penyusunnya — sintesis; pertanyaan terbuka buku ini — didefinisikan satu per satu sebelum dipakai, dan istilah yang mirip tetapi berlainan makna ditegaskan batasnya terhadap pokok tetangga di dalam sintesis dan pertanyaan terbuka: standar dan Keselamatan Tata Udara: ASHRAE 15, ISO 5149. Notasi serta singkatan ditulis lengkap saat pertama kali muncul (nama besaran, simbol, dan satuannya bila ada), kemudian dipakai secara konsisten sampai akhir bab; lambang yang sama tidak dibiarkan bergeser arti antar subbab.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Rumus tumpuan subbab ini adalah pakem kelompok berikut: chiller R134a berkinerja COP ±5,87 menurut studi SNI 6390:2020. Hubungan itu dipakai hanya setelah syarat pada data terpenuhi, bukan dihafal lepas dari konteks sintesis dan pertanyaan terbuka buku ini.</p>
-  <ul>
-    <li>Catat besaran yang diketahui dan yang ditanyakan pada sintesis dan pertanyaan terbuka buku ini, lengkap dengan satuan dan tandanya.</li>
-    <li>Tentukan kaidah dari pakem di atas yang syaratnya cocok dengan data; bila syaratnya tidak terpenuhi, kembali ke definisi pada label sebelumnya.</li>
-    <li>Ganti nilai ke dalam rumus selangkah demi selangkah — satu baris untuk satu operasi — supaya titik kekeliruan mudah dilacak.</li>
-    <li>Periksa hasil dengan taksiran kasar dan dengan memasukkannya kembali ke hubungan awal; hasil baru diterima bila kedua pemeriksaan itu lolos.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Contoh yang dikerjakan sampai tuntas memakai sebuah soal terstruktur tentang sintesis dan pertanyaan terbuka: standar dan Keselamatan Tata Udara: ASHRAE 15, ISO 5149 yang memuat sintesis: diketahui dan ditanyakan ditulis lebih dulu, pakem COP = efek refrigerasi dibagi kerja kompresor diterapkan pada sintesis dan pertanyaan terbuka buku ini baris demi baris disertai alasan tiap langkah, dan hasil akhirnya ditafsirkan kembali ke bunyi soal — tidak berhenti pada angka.</p>
-  <ul>
-    <li>Soal tiruan: kerjakan kembali contoh dengan data pada sintesis diganti; selesaikan sebelum membuka pembahasan.</li>
-    <li>Soal ubahan: tukar besaran yang ditanyakan pada sintesis dan pertanyaan terbuka buku ini, lalu tunjukkan langkah mana yang berubah karenanya.</li>
-    <li>Soal penalaran: periksa pengerjaan teman yang disediakan di subbab ini, temukan baris pertamanya yang keliru, dan perbaiki dengan alasan tertulis.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Di sini sintesis dan pertanyaan terbuka: standar dan Keselamatan Tata Udara: ASHRAE 15, ISO 5149 dibatasi pada pokok judul subbab ini saja. Ruang subbab sebelumnya ("Mekanisme sintesis dan pertanyaan terbuka buku ini langkah demi langkah") dan subbab berikutnya ("Sejarah singkat pemahaman tentang sintesis dan pertanyaan terbuka buku ini") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Mekanisme sintesis dan pertanyaan terbuka buku ini langkah demi langkah" sebagai bekal masuk; tanpa bekal itu, sintesis dan pertanyaan terbuka buku ini kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Sejarah singkat pemahaman tentang sintesis dan pertanyaan terbuka buku ini", yang memakai pokok ini sebagai langkah awal pengerjaannya. Pada peta cabang Konversi Energi dan Termofluida, pokok ini bertumpu pada pakem beban pendinginan dinyatakan dalam ton refrigerasi dan menjadi prasyarat membaca pakem lain dalam bab yang sama.</p>
-
-  <h4>Kesalahan umum</h4>
-  <p>Kekeliruan yang paling sering muncul pada sintesis dan pertanyaan terbuka buku ini ialah melompat ke hitungan sebelum memeriksa syarat kaidah yang dipakai (chiller R134a berkinerja COP ±5,87 menurut studi SNI 6390:2020); hasilnya tampak rapi padahal tidak berlaku. Subbab ini menandai titik periksa syarat itu secara eksplisit dan menampilkan satu pengerjaan keliru yang lalu diperbaiki baris demi baris.</p>
-
-  </details>
-
-  <details>
-  <summary><h3>D. Sejarah singkat pemahaman tentang sintesis dan pertanyaan terbuka buku ini</h3></summary>
-
-  <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan sintesis dan pertanyaan terbuka buku ini secara tepat dalam rangkaian sintesis dan pertanyaan terbuka: standar dan Keselamatan Tata Udara: ASHRAE 15, ISO 5149. Keberhasilan subbab ini tampak ketika pembaca mengerjakan ulang pokok sintesis tanpa membuka contoh dan mampu menyebutkan syarat yang membuat pengerjaannya sah.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok sejarah singkat pemahaman tentang sintesis dalam sintesis dan pertanyaan terbuka: standar dan Keselamatan Tata Udara: ASHRAE 15, ISO 5149</li>
-    <li>Pokok pertanyaan terbuka buku ini pada subbab ini</li>
-    <li>Kerangka: ekspansi throttling berlangsung isentalpi; dimensi hitung terkait: psikrometri membaca kelembapan relatif dan titik embun udara</li>
-    <li>Fokus bahasan: bagian pembentuknya beserta hubungan antarunsur</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Pengertian pokok yang dikunci di subbab ini ialah sintesis dan pertanyaan terbuka buku ini, dibaca persis dalam pakem kelompok Refrigerasi dan Tata Udara: psikrometri membaca kelembapan relatif dan titik embun udara. Unsur istilah yang menyusunnya (sintesis; pertanyaan terbuka buku ini) diurai lebih dulu, sebab kekeliruan pada sintesis dan pertanyaan terbuka: standar dan Keselamatan Tata Udara: ASHRAE 15, ISO 5149 umumnya berawal dari istilah yang tertukar. Setiap lambang diperkenalkan bersama nama besaran dan satuannya, lalu dipertahankan maknanya sampai bab berakhir.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Rumus tumpuan subbab ini adalah pakem kelompok berikut: chiller R134a berkinerja COP ±5,87 menurut studi SNI 6390:2020. Hubungan itu dipakai hanya setelah syarat pada data terpenuhi, bukan dihafal lepas dari konteks sintesis dan pertanyaan terbuka buku ini.</p>
-  <ul>
-    <li>Catat besaran yang diketahui dan yang ditanyakan pada sintesis dan pertanyaan terbuka buku ini, lengkap dengan satuan dan tandanya.</li>
-    <li>Tentukan kaidah dari pakem di atas yang syaratnya cocok dengan data; bila syaratnya tidak terpenuhi, kembali ke definisi pada label sebelumnya.</li>
-    <li>Ganti nilai ke dalam rumus selangkah demi selangkah — satu baris untuk satu operasi — supaya titik kekeliruan mudah dilacak.</li>
-    <li>Periksa hasil dengan taksiran kasar dan dengan memasukkannya kembali ke hubungan awal; hasil baru diterima bila kedua pemeriksaan itu lolos.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Contoh yang dikerjakan sampai tuntas memakai sebuah soal terstruktur tentang sintesis dan pertanyaan terbuka: standar dan Keselamatan Tata Udara: ASHRAE 15, ISO 5149 yang memuat sintesis: diketahui dan ditanyakan ditulis lebih dulu, pakem beban pendinginan dinyatakan dalam ton refrigerasi diterapkan pada sintesis dan pertanyaan terbuka buku ini baris demi baris disertai alasan tiap langkah, dan hasil akhirnya ditafsirkan kembali ke bunyi soal — tidak berhenti pada angka.</p>
-  <ul>
-    <li>Soal tiruan: kerjakan kembali contoh dengan data pada sintesis diganti; selesaikan sebelum membuka pembahasan.</li>
-    <li>Soal ubahan: tukar besaran yang ditanyakan pada sintesis dan pertanyaan terbuka buku ini, lalu tunjukkan langkah mana yang berubah karenanya.</li>
-    <li>Soal penalaran: periksa pengerjaan teman yang disediakan di subbab ini, temukan baris pertamanya yang keliru, dan perbaiki dengan alasan tertulis.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Subbab ini hanya membahas pokok pada judulnya dalam sintesis dan pertanyaan terbuka: standar dan Keselamatan Tata Udara: ASHRAE 15, ISO 5149. Ruang subbab sebelumnya ("Salah tafsir yang lazim mengenai sintesis dan pertanyaan terbuka buku ini") dan subbab berikutnya ("Sintesis sementara mengenai sintesis dan pertanyaan terbuka buku ini") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Salah tafsir yang lazim mengenai sintesis dan pertanyaan terbuka buku ini" sebagai bekal masuk; tanpa bekal itu, sintesis dan pertanyaan terbuka buku ini kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Sintesis sementara mengenai sintesis dan pertanyaan terbuka buku ini", yang memakai pokok ini sebagai langkah awal pengerjaannya. Pada peta cabang Konversi Energi dan Termofluida, pokok ini bertumpu pada pakem R32 berpotensi pemanasan global lebih rendah dari R134a dan menjadi prasyarat membaca pakem lain dalam bab yang sama.</p>
-
-  </details>
-
-  <details>
-  <summary><h3>E. Sintesis sementara mengenai sintesis dan pertanyaan terbuka buku ini</h3></summary>
-
-  <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan sintesis dan pertanyaan terbuka buku ini secara tepat dalam rangkaian sintesis dan pertanyaan terbuka: standar dan Keselamatan Tata Udara: ASHRAE 15, ISO 5149. Pada akhir subbab, pembaca sanggup membedakan sintesis dari pertanyaan terbuka buku ini dan memilih pendekatan yang tepat untuk masing-masing di dalam sintesis dan pertanyaan terbuka: standar dan Keselamatan Tata Udara: ASHRAE 15, ISO 5149.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok sintesis sementara mengenai sintesis dalam sintesis dan pertanyaan terbuka: standar dan Keselamatan Tata Udara: ASHRAE 15, ISO 5149</li>
-    <li>Pokok pertanyaan terbuka buku ini pada subbab ini</li>
-    <li>Kerangka: COP = efek refrigerasi dibagi kerja kompresor; kerangka kerja terkait: psikrometri membaca kelembapan relatif dan titik embun udara</li>
-    <li>Fokus bahasan: butir yang diteruskan dari pokok ini ke subbab berikutnya</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Pengertian pokok yang dikunci di subbab ini ialah sintesis dan pertanyaan terbuka buku ini, dibaca persis dalam pakem kelompok Refrigerasi dan Tata Udara: psikrometri membaca kelembapan relatif dan titik embun udara. Pembaca dikenalkan pada kosakata pokoknya — sintesis; pertanyaan terbuka buku ini — beserta notasi penulisannya sebelum masuk ke pengerjaan. Bila satu lambang muncul dalam dua konteks di sintesis dan pertanyaan terbuka: standar dan Keselamatan Tata Udara: ASHRAE 15, ISO 5149, perbedaannya ditandai secara eksplisit agar tidak terbawa keliru ke subbab berikutnya.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Rumus tumpuan subbab ini adalah pakem kelompok berikut: ekspansi throttling berlangsung isentalpi. Hubungan itu dipakai hanya setelah syarat pada data terpenuhi, bukan dihafal lepas dari konteks sintesis dan pertanyaan terbuka buku ini.</p>
-  <ul>
-    <li>Catat besaran yang diketahui dan yang ditanyakan pada sintesis dan pertanyaan terbuka buku ini, lengkap dengan satuan dan tandanya.</li>
-    <li>Tentukan kaidah dari pakem di atas yang syaratnya cocok dengan data; bila syaratnya tidak terpenuhi, kembali ke definisi pada label sebelumnya.</li>
-    <li>Ganti nilai ke dalam rumus selangkah demi selangkah — satu baris untuk satu operasi — supaya titik kekeliruan mudah dilacak.</li>
-    <li>Periksa hasil dengan taksiran kasar dan dengan memasukkannya kembali ke hubungan awal; hasil baru diterima bila kedua pemeriksaan itu lolos.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Contoh yang dikerjakan sampai tuntas memakai sebuah soal terstruktur tentang sintesis dan pertanyaan terbuka: standar dan Keselamatan Tata Udara: ASHRAE 15, ISO 5149 yang memuat sintesis: diketahui dan ditanyakan ditulis lebih dulu, pakem beban pendinginan dinyatakan dalam ton refrigerasi diterapkan pada sintesis dan pertanyaan terbuka buku ini baris demi baris disertai alasan tiap langkah, dan hasil akhirnya ditafsirkan kembali ke bunyi soal — tidak berhenti pada angka.</p>
-  <ul>
-    <li>Soal tiruan: kerjakan kembali contoh dengan data pada sintesis diganti; selesaikan sebelum membuka pembahasan.</li>
-    <li>Soal ubahan: tukar besaran yang ditanyakan pada sintesis dan pertanyaan terbuka buku ini, lalu tunjukkan langkah mana yang berubah karenanya.</li>
-    <li>Soal penalaran: periksa pengerjaan teman yang disediakan di subbab ini, temukan baris pertamanya yang keliru, dan perbaiki dengan alasan tertulis.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Subbab ini hanya membahas pokok pada judulnya dalam sintesis dan pertanyaan terbuka: standar dan Keselamatan Tata Udara: ASHRAE 15, ISO 5149. Ruang subbab sebelumnya ("Sejarah singkat pemahaman tentang sintesis dan pertanyaan terbuka buku ini") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Sejarah singkat pemahaman tentang sintesis dan pertanyaan terbuka buku ini" sebagai bekal masuk; tanpa bekal itu, sintesis dan pertanyaan terbuka buku ini kehilangan titik berangkatnya. Sebagai subbab penutup, pokok ini menjadi bekal akhir buku dan jembatan ke buku lain dalam kelompok Refrigerasi dan Tata Udara. Pada peta cabang Konversi Energi dan Termofluida, pokok ini bertumpu pada pakem COP = efek refrigerasi dibagi kerja kompresor dan menjadi prasyarat membaca pakem lain dalam bab yang sama.</p>
-
-  </details>
-
-</details>
+<h2>Daftar Pustaka</h2>
+<ul>
+  <li>ASHRAE (2024). ANSI/ASHRAE Standard 15-2024: Safety Standard for Refrigeration Systems. ASHRAE. https://osr.ashrae.org/</li>
+  <li>ASHRAE (2024). ANSI/ASHRAE Standard 34-2024: Designation and Safety Classification of Refrigerants. Federal Register Reference. https://www.govinfo.gov/content/pkg/FR-2026-04-06/html/2026-06665.htm</li>
+  <li>ISO (2014). ISO 5149-1:2014: Refrigerating systems and heat pumps, Safety and environmental requirements, Part 1: Definitions, classification and selection criteria. International Organization for Standardization. https://committee.iso.org/cms/live/live/ru/sites/isoorg/contents/data/standard/05/49/54979.html</li>
+  <li>GIZ (2024). Safety Standards for Refrigeration and Air Conditioning (ISO 5149-1/2/3/4). Green Cooling Initiative. https://www.green-cooling-initiative.org/fileadmin/Publications/240923_GIZ-C4_ProjectReport_Philipines_final.pdf</li>
+</ul>
