@@ -1,4881 +1,1289 @@
 <h1>Atom, Ikatan, dan Kristal: Fondasi Semua Sifat Material</h1>
 
-<h2>Daftar Bab Buku 02</h2>
+<h2>Daftar Bab Buku 2</h2>
 
-<p><strong>Batas Cakupan:</strong> Ikatan ionik, kovalen, dan logam; keelektronegatifan dan polaritas ikatan; struktur kristal (FCC, BCC, HCP) dan faktor pemadatan atom; parameter kisi dan densitas teoritis; kaca dan polimer amorf versus kristalin; hubungan ikatan dengan titik leleh, konduktivitas, dan kekerasan relatif. TIDAK membahas cacat titik, garis, dan bidang (milik Buku 03 (Material dan Metalurgi)), tidak membahas difusi atom (milik Buku 04 (Material dan Metalurgi)), dan tidak membahas termodinamika kesetimbangan dan diagram fasa (milik rumpun Metalurgi Fisik dan Diagram Fasa di Material dan Metalurgi)</p>
+<p><strong>Batas Cakupan:</strong> Struktur atom, ikatan kimia, dan kristalografi padatan: elektron valensi dan energi potensial ikat; keelektronegatifan dan polaritas; ikatan primer (ionik, kovalen, logam) dan sekunder (van der Waals, hidrogen); kisi ruang, basis, dan 7 sistem kristal; struktur logam FCC, BCC, HCP dan situs interstisial; perhitungan densitas teoretis dan Hukum Bragg XRD; indeks Miller arah, bidang, dan kerapatan atom; struktur keramik dan kaca; polimer semikristalin vs amorf serta T_g/T_m; kaitan ikatan-kristal ke titik lebur, E, pita energi, termal, dan keuletan; sistem slip dasar; karakterisasi XRD/FTIR/DSC; studi kasus Fe/Al/SiC; serta transisi kekuatan teoretis ke Buku 03. Tidak membahas cacat titik, garis, dan bidang mendalam (Buku 03), difusi atom (Buku 04), maupun diagram fasa kesetimbangan.</p>
 
 <details>
-<summary><h2>Bab 1: Peta dan kedudukan bahasan: atom, Ikatan, dan Kristal: Fondasi Semua Sifat Material</h2></summary>
-
-<p><em>Konteks bab:</em> Ruang lingkup bab ini adalah bagian dari buku "Atom, Ikatan, dan Kristal: Fondasi Semua Sifat Material" (Bidang Teknik Mesin, cabang Material dan Metalurgi, kelompok Ilmu dan Rekayasa Material). Isi bab bergerak melalui pengertian peta dan kedudukan bahasan buku ini dan kedudukannya dalam bab ini; Penerapan peta dan kedudukan bahasan buku ini pada kasus nyata; Batas keabsahan dan kegagalan model peta dan kedudukan bahasan buku ini; Pertanyaan terbuka terkait peta dan kedudukan bahasan buku ini. Uraian lengkapnya mengikuti Batas Cakupan buku yang tertulis pada awal berkas, dengan peta dan kedudukan bahasan: atom, Ikatan, dan Kristal: Fondasi Semua Sifat Material sebagai benang merah bahasannya.</p>
-
+<summary><h2>Bab 1: Struktur Atom dan Elektron Valensi</h2></summary>
+<p><strong>Catatan:</strong> Menjelaskan peran elektron terluar dalam menentukan jenis ikatan kimia dan sifat dasar unsur.</p>
   <details>
-  <summary><h3>A. Pengertian peta dan kedudukan bahasan buku ini dan kedudukannya dalam bab ini</h3></summary>
-
+  <summary><h3>A. Nomor atom, massa atom, dan mol</h3></summary>
+  <p><strong>Catatan:</strong> Fokus pemeriksaan subbab ini: Menghitung jumlah atom per gram atau per sentimeter kubik memakai bilangan Avogadro.</p>
   <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan peta dan kedudukan bahasan buku ini secara tepat dalam rangkaian peta dan kedudukan bahasan: atom, Ikatan, dan Kristal: Fondasi Semua Sifat Material. Keberhasilan subbab ini tampak ketika pembaca mengerjakan ulang pokok peta tanpa membuka contoh dan mampu menyebutkan syarat yang membuat pengerjaannya sah.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok pengertian peta dalam peta dan kedudukan bahasan: atom, Ikatan, dan Kristal: Fondasi Semua Sifat Material</li>
-    <li>Pokok kedudukan bahasan buku ini pada subbab ini</li>
-    <li>Pokok kedudukannya dalam bab ini pada subbab ini</li>
-    <li>Kerangka: indeks Ashby balok ringan-kaku: E^1/2 / rho dimaksimalkan; dimensi hitung terkait: ikatan logam tak terarah; ionik dan kovalen terarah</li>
-    <li>Fokus bahasan: pengertian dan kedudukan pokok ini dalam babnya</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Subbab ini membuka dengan menegaskan arti peta dan kedudukan bahasan buku ini sebagaimana dirumuskan pakem kelompok Ilmu dan Rekayasa Material: Pareto front: material tereliminasi bila kalah di semua indeks. Istilah penyusunnya — peta; kedudukan bahasan buku ini — didefinisikan satu per satu sebelum dipakai, dan istilah yang mirip tetapi berlainan makna ditegaskan batasnya terhadap pokok tetangga di dalam peta dan kedudukan bahasan: atom, Ikatan, dan Kristal: Fondasi Semua Sifat Material. Notasi serta singkatan ditulis lengkap saat pertama kali muncul (nama besaran, simbol, dan satuannya bila ada), kemudian dipakai secara konsisten sampai akhir bab; lambang yang sama tidak dibiarkan bergeser arti antar subbab.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Kaidah hitung yang mengatur peta dan kedudukan bahasan buku ini diringkas oleh pakem kelompok berikut: peta Ashby membandingkan keluarga material sepintas. Subbab ini menurunkan kaidah itu dari definisi, lalu memakainya dalam prosedur baku berikut.</p>
-  <ul>
-    <li>Berangkat dari definisi peta dan kedudukan bahasan buku ini pada label sebelumnya, tuliskan hubungan yang menghubungkan besaran diketahui dengan yang ditanyakan.</li>
-    <li>Susun data ke bentuk yang diminta kaidah (samakan satuan, rapikan tanda, kelompokkan suku sejenis bila ada).</li>
-    <li>Jalankan prosedur baris demi baris; di setiap pergantian baris, sebutkan kaidah yang dipakai agar pengerjaan dapat diaudit.</li>
-    <li>Nilai hasil dengan dua cara: taksiran kewajaran dan pengerjaan balik dari jawaban menuju data awal.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Contoh terpandu pada subbab ini menuntaskan satu kasus peta dari awal sampai akhir: rumusan soal, penerapan pakem sifat diturunkan dari struktur pada semua skala pada peta dan kedudukan bahasan buku ini, sampai penafsiran hasil — setiap baris hitungan diberi keterangan kaidah yang sedang dipakai.</p>
-  <ul>
-    <li>Kerjakan soal dengan pola contoh tetapi data peta yang baru; kunci hanya memuat hasil akhir, jadi langkah harus ditulis lengkap.</li>
-    <li>Buat satu soal setara tentang peta dan kedudukan bahasan buku ini dari konteks bab ini, tukarkan dengan pembaca lain, dan nilai pengerjaannya memakai daftar periksa subbab ini.</li>
-    <li>Tutup subbab dengan satu soal campuran yang memadukan subbab ini dengan subbab sebelumnya dalam bab yang sama.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Ruang lingkup subbab ini ialah pokok judulnya di dalam peta dan kedudukan bahasan: atom, Ikatan, dan Kristal: Fondasi Semua Sifat Material. Ruang subbab berikutnya ("Penerapan peta dan kedudukan bahasan buku ini pada kasus nyata") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Sebagai subbab pembuka, peta dan kedudukan bahasan buku ini meletakkan bekal bagi seluruh rangkaian peta dan kedudukan bahasan: atom, Ikatan, dan Kristal: Fondasi Semua Sifat Material. Ke depan, hasilnya diteruskan ke "Penerapan peta dan kedudukan bahasan buku ini pada kasus nyata", yang memakai pokok ini sebagai langkah awal pengerjaannya. Kedudukan subbab ini pada cabang Material dan Metalurgi ditopang oleh pakem ikatan logam tak terarah; ionik dan kovalen terarah; dari simpul itulah jalur belajar diteruskan ke pokok lain yang memakai hasil peta dan kedudukan bahasan buku ini sebagai bahan mentahnya.</p>
-
+  <h4>Tujuan</h4><p>Menghitung jumlah atom per gram atau per sentimeter kubik memakai bilangan Avogadro.</p>
+  <h4>Poin bahasan</h4><p>Satuan massa atom (sma) dan massa molar A (g/mol) menjembatani dunia atom ke sifat makroskopis. (Callister &amp; Rethwisch, 2018)</p>
+  <h4>Definisi &amp; notasi</h4><p>N_A = 6,022 × 10^23 atom/mol; n_v = (N_A · rho) / A.</p>
+  <h4>Rumus &amp; prosedur</h4><p>Konversi densitas rho ke g/cm³ sebelum membagi dengan massa molar A.</p>
+  <h4>Contoh &amp; latihan</h4><p>Besi (rho=7,87 g/cm³, A=55,85 g/mol) memiliki kerapatan jumlah atom n_v = 8,49 × 10^22 atom/cm³. Hitung n_v untuk tembaga (rho=8,94, A=63,55).</p>
+  <h4>Batas Cakupan</h4><p>Isotop hanya mengubah massa atom rata-rata sedikit tanpa mengubah ikatan.</p>
+  <h4>Keterkaitan</h4><p>Dipakai pada rumus densitas teoretis Bab 7.</p>
+  <h4>Kesalahan umum</h4><p>Mencampur kg/m³ dengan g/mol tanpa faktor 10^6.</p>
   </details>
-
   <details>
-  <summary><h3>B. Penerapan peta dan kedudukan bahasan buku ini pada kasus nyata</h3></summary>
-
+  <summary><h3>B. Model atom Bohr dan kuantisasi energi</h3></summary>
+  <p><strong>Catatan:</strong> Fokus pemeriksaan subbab ini: Mengenalkan tingkat energi diskrit elektron n=1,2,3 serta keterbatasannya pada atom multi-elektron.</p>
   <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan peta dan kedudukan bahasan buku ini secara tepat dalam rangkaian peta dan kedudukan bahasan: atom, Ikatan, dan Kristal: Fondasi Semua Sifat Material. Pembaca dinyatakan tuntas bila sanggup memeriksa kewajaran hasil peta dan menunjukkan letak kekeliruan pada pengerjaan yang sengaja dibuat menyimpang.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok penerapan peta dalam peta dan kedudukan bahasan: atom, Ikatan, dan Kristal: Fondasi Semua Sifat Material</li>
-    <li>Pokok kedudukan bahasan buku ini pada kasus nyata pada subbab ini</li>
-    <li>Kerangka: peta Ashby membandingkan keluarga material sepintas; kerangka kerja terkait: indeks Ashby balok ringan-kaku: E^1/2 / rho dimaksimalkan</li>
-    <li>Fokus bahasan: penerapannya pada contoh dalam bab yang sama</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Definisi kerja yang dipakai sejak subbab ini: peta dan kedudukan bahasan buku ini dipahami mengikuti pakem kelompok Ilmu dan Rekayasa Material — peta Ashby membandingkan keluarga material sepintas. Unsur istilah yang menyusunnya (peta; kedudukan bahasan buku ini) diurai lebih dulu, sebab kekeliruan pada peta dan kedudukan bahasan: atom, Ikatan, dan Kristal: Fondasi Semua Sifat Material umumnya berawal dari istilah yang tertukar. Setiap lambang diperkenalkan bersama nama besaran dan satuannya, lalu dipertahankan maknanya sampai bab berakhir.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Prosedur pada peta dan kedudukan bahasan buku ini bertumpu pada pakem kelompok ini: sifat diturunkan dari struktur pada semua skala. Setiap pemakaiannya ditulis sebagai urutan langkah yang dapat diperiksa ulang oleh pembaca lain.</p>
-  <ul>
-    <li>Tulis ulang soal peta dan kedudukan bahasan buku ini dengan kalimat sendiri: apa datanya, apa yang dicari.</li>
-    <li>Periksa syarat berlakunya pakem pada data tersebut dan tuliskan alasan pemilihan kaidahnya di tepi pengerjaan.</li>
-    <li>Kerjakan substitusi tahap demi tahap tanpa melompat baris, jaga konsistensi satuan dan tanda pada setiap baris.</li>
-    <li>Tutup dengan uji balik: cocokkan hasil terhadap taksiran awal dan terhadap bunyi pertanyaan semula.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Satu contoh penuh membuka subbab ini: dari situasi peta dan kedudukan bahasan: atom, Ikatan, dan Kristal: Fondasi Semua Sifat Material diambil kasus yang memuat peta, lalu peta dan kedudukan bahasan buku ini dikerjakan mengikuti pakem Pareto front: material tereliminasi bila kalah di semua indeks sampai diperoleh hasil yang ditafsirkan maknanya dalam situasi tersebut.</p>
-  <ul>
-    <li>Latihan meniru: selesaikan kasus sejajar dengan mengganti data peta dari contoh, tanpa mengubah urutan langkahnya.</li>
-    <li>Latihan mengubah: susun ulang kasusnya sehingga peta dan kedudukan bahasan buku ini harus dimulai dari besaran yang berbeda, dan jelaskan penyesuaian langkahnya.</li>
-    <li>Latihan menilai: bandingkan dua pengerjaan yang sama-sama sampai ke jawaban; tentukan mana yang alasannya sah dan tulis dasar penilaiannya.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Ruang lingkup subbab ini ialah pokok judulnya di dalam peta dan kedudukan bahasan: atom, Ikatan, dan Kristal: Fondasi Semua Sifat Material. Ruang subbab sebelumnya ("Pengertian peta dan kedudukan bahasan buku ini dan kedudukannya dalam bab ini") dan subbab berikutnya ("Batas keabsahan dan kegagalan model peta dan kedudukan bahasan buku ini") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Pengertian peta dan kedudukan bahasan buku ini dan kedudukannya dalam bab ini" sebagai bekal masuk; tanpa bekal itu, peta dan kedudukan bahasan buku ini kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Batas keabsahan dan kegagalan model peta dan kedudukan bahasan buku ini", yang memakai pokok ini sebagai langkah awal pengerjaannya. Dalam susunan cabang Material dan Metalurgi, subbab ini menempati simpul yang menghubungkan peta dan kedudukan bahasan: atom, Ikatan, dan Kristal: Fondasi Semua Sifat Material dengan pakem struktur BCC, FCC, HCP memberi sifat mekanik berbeda; menguasainya membuat pakem-pakem tetangga dalam bab ini terbaca sebagai satu kesatuan.</p>
-
-  <h4>Kesalahan umum</h4>
-  <p>Pada peta dan kedudukan bahasan buku ini, kekeliruan khas pembaca adalah tertukar antara peta dan kedudukan bahasan buku ini, serta lalai menuliskan satuan atau tanda pada hasil antara. Karena itu subbab ini meletakkan dua pengerjaan berdampingan — yang keliru dan yang benar — dan meminta pembaca menemukan baris pertama yang menyimpang sebelum membaca perbaikannya.</p>
-
+  <h4>Tujuan</h4><p>Mengenalkan tingkat energi diskrit elektron n=1,2,3 serta keterbatasannya pada atom multi-elektron.</p>
+  <h4>Poin bahasan</h4><p>Elektron hanya boleh menempati orbit berenergi tertentu dan memancarkan/menyerap foton saat berpindah tingkat. (Askeland &amp; Wright, 2016)</p>
+  <h4>Definisi &amp; notasi</h4><p>ΔE = h · nu = h · c / lambda.</p>
+  <h4>Rumus &amp; prosedur</h4><p>Gunakan diagram energi Bohr sebagai intuisi awal sebelum model mekanika gelombang.</p>
+  <h4>Contoh &amp; latihan</h4><p>Perbedaan tingkat energi menentukan panjang gelombang sinar-X karakteristik yang dipakai pada identifikasi unsur. Hitung energi foton untuk lambda=0,154 nm (Cu K-alpha, ~8,05 keV).</p>
+  <h4>Batas Cakupan</h4><p>Tidak menjelaskan pemisahan subkulit s, p, d, f.</p>
+  <h4>Keterkaitan</h4><p>Berlanjut ke bilangan kuantum Bab 1C.</p>
+  <h4>Kesalahan umum</h4><p>Menganggap elektron mengorbit inti seperti planet mekanika klasik.</p>
   </details>
-
   <details>
-  <summary><h3>C. Batas keabsahan dan kegagalan model peta dan kedudukan bahasan buku ini</h3></summary>
-
+  <summary><h3>C. Bilangan kuantum dan konfigurasi elektron</h3></summary>
+  <p><strong>Catatan:</strong> Fokus pemeriksaan subbab ini: Menyusun distribusi elektron pada orbital s, p, d, dan f sesuai prinsip Aufbau dan larangan Pauli.</p>
   <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan peta dan kedudukan bahasan buku ini secara tepat dalam rangkaian peta dan kedudukan bahasan: atom, Ikatan, dan Kristal: Fondasi Semua Sifat Material. Tujuan ini terukur dari langkah tertulis yang lengkap pada soal setara mengenai peta — bukan dari jawaban akhir yang ditebak tanpa alasan.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok batas keabsahan dalam peta dan kedudukan bahasan: atom, Ikatan, dan Kristal: Fondasi Semua Sifat Material</li>
-    <li>Pokok kegagalan model peta pada subbab ini</li>
-    <li>Pokok kedudukan bahasan buku ini pada subbab ini</li>
-    <li>Kerangka: struktur BCC, FCC, HCP memberi sifat mekanik berbeda; dimensi hitung terkait: peta Ashby membandingkan keluarga material sepintas</li>
-    <li>Fokus bahasan: bagian pembentuknya beserta hubungan antarunsur</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Definisi kerja yang dipakai sejak subbab ini: peta dan kedudukan bahasan buku ini dipahami mengikuti pakem kelompok Ilmu dan Rekayasa Material — sifat diturunkan dari struktur pada semua skala. Pembaca dikenalkan pada kosakata pokoknya — peta; kedudukan bahasan buku ini — beserta notasi penulisannya sebelum masuk ke pengerjaan. Bila satu lambang muncul dalam dua konteks di peta dan kedudukan bahasan: atom, Ikatan, dan Kristal: Fondasi Semua Sifat Material, perbedaannya ditandai secara eksplisit agar tidak terbawa keliru ke subbab berikutnya.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Prosedur pada peta dan kedudukan bahasan buku ini bertumpu pada pakem kelompok ini: Pareto front: material tereliminasi bila kalah di semua indeks. Setiap pemakaiannya ditulis sebagai urutan langkah yang dapat diperiksa ulang oleh pembaca lain.</p>
-  <ul>
-    <li>Tulis ulang soal peta dan kedudukan bahasan buku ini dengan kalimat sendiri: apa datanya, apa yang dicari.</li>
-    <li>Periksa syarat berlakunya pakem pada data tersebut dan tuliskan alasan pemilihan kaidahnya di tepi pengerjaan.</li>
-    <li>Kerjakan substitusi tahap demi tahap tanpa melompat baris, jaga konsistensi satuan dan tanda pada setiap baris.</li>
-    <li>Tutup dengan uji balik: cocokkan hasil terhadap taksiran awal dan terhadap bunyi pertanyaan semula.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Satu contoh penuh membuka subbab ini: dari situasi peta dan kedudukan bahasan: atom, Ikatan, dan Kristal: Fondasi Semua Sifat Material diambil kasus yang memuat peta, lalu peta dan kedudukan bahasan buku ini dikerjakan mengikuti pakem peta Ashby membandingkan keluarga material sepintas sampai diperoleh hasil yang ditafsirkan maknanya dalam situasi tersebut.</p>
-  <ul>
-    <li>Latihan meniru: selesaikan kasus sejajar dengan mengganti data peta dari contoh, tanpa mengubah urutan langkahnya.</li>
-    <li>Latihan mengubah: susun ulang kasusnya sehingga peta dan kedudukan bahasan buku ini harus dimulai dari besaran yang berbeda, dan jelaskan penyesuaian langkahnya.</li>
-    <li>Latihan menilai: bandingkan dua pengerjaan yang sama-sama sampai ke jawaban; tentukan mana yang alasannya sah dan tulis dasar penilaiannya.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Subbab ini hanya membahas pokok pada judulnya dalam peta dan kedudukan bahasan: atom, Ikatan, dan Kristal: Fondasi Semua Sifat Material. Ruang subbab sebelumnya ("Penerapan peta dan kedudukan bahasan buku ini pada kasus nyata") dan subbab berikutnya ("Pertanyaan terbuka terkait peta dan kedudukan bahasan buku ini") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Penerapan peta dan kedudukan bahasan buku ini pada kasus nyata" sebagai bekal masuk; tanpa bekal itu, peta dan kedudukan bahasan buku ini kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Pertanyaan terbuka terkait peta dan kedudukan bahasan buku ini", yang memakai pokok ini sebagai langkah awal pengerjaannya. Dalam susunan cabang Material dan Metalurgi, subbab ini menempati simpul yang menghubungkan peta dan kedudukan bahasan: atom, Ikatan, dan Kristal: Fondasi Semua Sifat Material dengan pakem struktur BCC, FCC, HCP memberi sifat mekanik berbeda; menguasainya membuat pakem-pakem tetangga dalam bab ini terbaca sebagai satu kesatuan.</p>
-
+  <h4>Tujuan</h4><p>Menyusun distribusi elektron pada orbital s, p, d, dan f sesuai prinsip Aufbau dan larangan Pauli.</p>
+  <h4>Poin bahasan</h4><p>Empat bilangan kuantum (n, l, m_l, m_s) mengunci alamat energi setiap elektron. (Callister &amp; Rethwisch, 2018)</p>
+  <h4>Definisi &amp; notasi</h4><p>Kapasitas subkulit: s=2, p=6, d=10, f=14 elektron.</p>
+  <h4>Rumus &amp; prosedur</h4><p>Tulis konfigurasi sampai kulit valensi terluar untuk menebak kecenderungan melepas/menerima elektron.</p>
+  <h4>Contoh &amp; latihan</h4><p>Aluminium (Z=13) memiliki konfigurasi [Ne] 3s² 3p¹ sehingga mudah melepas 3 elektron membentuk ion Al³+. Tuliskan konfigurasi Fe (Z=26) dan ion Fe²+.</p>
+  <h4>Batas Cakupan</h4><p>Beberapa logam transisi (Cr, Cu) memiliki penyimpangan kestabilan subkulit penuh/setengah penuh.</p>
+  <h4>Keterkaitan</h4><p>Dasar tabel keelektronegatifan Bab 2.</p>
+  <h4>Kesalahan umum</h4><p>Mengisi 3d lebih dulu sebelum 4s pada pengisian awal atom netral.</p>
   </details>
-
   <details>
-  <summary><h3>D. Pertanyaan terbuka terkait peta dan kedudukan bahasan buku ini</h3></summary>
-
+  <summary><h3>D. Elektron valensi dan tabel periodik</h3></summary>
+  <p><strong>Catatan:</strong> Fokus pemeriksaan subbab ini: Menghubungkan golongan tabel periodik dengan reaktivitas, ukuran atom, dan sifat logam.</p>
   <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan peta dan kedudukan bahasan buku ini secara tepat dalam rangkaian peta dan kedudukan bahasan: atom, Ikatan, dan Kristal: Fondasi Semua Sifat Material. Pada akhir subbab, pembaca sanggup membedakan peta dari kedudukan bahasan buku ini dan memilih pendekatan yang tepat untuk masing-masing di dalam peta dan kedudukan bahasan: atom, Ikatan, dan Kristal: Fondasi Semua Sifat Material.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok pertanyaan terbuka terkait peta dalam peta dan kedudukan bahasan: atom, Ikatan, dan Kristal: Fondasi Semua Sifat Material</li>
-    <li>Pokok kedudukan bahasan buku ini pada subbab ini</li>
-    <li>Kerangka: struktur BCC, FCC, HCP memberi sifat mekanik berbeda; dimensi hitung terkait: dislokasi bergerak mudah membuat logam lunak dan ulet</li>
-    <li>Fokus bahasan: batas penggunaannya di luar konteks bab ini</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Definisi kerja yang dipakai sejak subbab ini: peta dan kedudukan bahasan buku ini dipahami mengikuti pakem kelompok Ilmu dan Rekayasa Material — peta Ashby membandingkan keluarga material sepintas. Pembaca dikenalkan pada kosakata pokoknya — peta; kedudukan bahasan buku ini — beserta notasi penulisannya sebelum masuk ke pengerjaan. Bila satu lambang muncul dalam dua konteks di peta dan kedudukan bahasan: atom, Ikatan, dan Kristal: Fondasi Semua Sifat Material, perbedaannya ditandai secara eksplisit agar tidak terbawa keliru ke subbab berikutnya.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Prosedur pada peta dan kedudukan bahasan buku ini bertumpu pada pakem kelompok ini: Pareto front: material tereliminasi bila kalah di semua indeks. Setiap pemakaiannya ditulis sebagai urutan langkah yang dapat diperiksa ulang oleh pembaca lain.</p>
-  <ul>
-    <li>Tulis ulang soal peta dan kedudukan bahasan buku ini dengan kalimat sendiri: apa datanya, apa yang dicari.</li>
-    <li>Periksa syarat berlakunya pakem pada data tersebut dan tuliskan alasan pemilihan kaidahnya di tepi pengerjaan.</li>
-    <li>Kerjakan substitusi tahap demi tahap tanpa melompat baris, jaga konsistensi satuan dan tanda pada setiap baris.</li>
-    <li>Tutup dengan uji balik: cocokkan hasil terhadap taksiran awal dan terhadap bunyi pertanyaan semula.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Satu contoh penuh membuka subbab ini: dari situasi peta dan kedudukan bahasan: atom, Ikatan, dan Kristal: Fondasi Semua Sifat Material diambil kasus yang memuat peta, lalu peta dan kedudukan bahasan buku ini dikerjakan mengikuti pakem sifat diturunkan dari struktur pada semua skala sampai diperoleh hasil yang ditafsirkan maknanya dalam situasi tersebut.</p>
-  <ul>
-    <li>Latihan meniru: selesaikan kasus sejajar dengan mengganti data peta dari contoh, tanpa mengubah urutan langkahnya.</li>
-    <li>Latihan mengubah: susun ulang kasusnya sehingga peta dan kedudukan bahasan buku ini harus dimulai dari besaran yang berbeda, dan jelaskan penyesuaian langkahnya.</li>
-    <li>Latihan menilai: bandingkan dua pengerjaan yang sama-sama sampai ke jawaban; tentukan mana yang alasannya sah dan tulis dasar penilaiannya.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Subbab ini hanya membahas pokok pada judulnya dalam peta dan kedudukan bahasan: atom, Ikatan, dan Kristal: Fondasi Semua Sifat Material. Ruang subbab sebelumnya ("Batas keabsahan dan kegagalan model peta dan kedudukan bahasan buku ini") dan subbab berikutnya ("Teknik pengukuran yang terkait dengan peta dan kedudukan bahasan buku ini") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Batas keabsahan dan kegagalan model peta dan kedudukan bahasan buku ini" sebagai bekal masuk; tanpa bekal itu, peta dan kedudukan bahasan buku ini kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Teknik pengukuran yang terkait dengan peta dan kedudukan bahasan buku ini", yang memakai pokok ini sebagai langkah awal pengerjaannya. Dalam susunan cabang Material dan Metalurgi, subbab ini menempati simpul yang menghubungkan peta dan kedudukan bahasan: atom, Ikatan, dan Kristal: Fondasi Semua Sifat Material dengan pakem struktur BCC, FCC, HCP memberi sifat mekanik berbeda; menguasainya membuat pakem-pakem tetangga dalam bab ini terbaca sebagai satu kesatuan.</p>
-
+  <h4>Tujuan</h4><p>Menghubungkan golongan tabel periodik dengan reaktivitas, ukuran atom, dan sifat logam.</p>
+  <h4>Poin bahasan</h4><p>Unsur segolongan berbagi pola elektron valensi serupa sehingga sifat kimianya berulang. (Askeland &amp; Wright, 2016)</p>
+  <h4>Definisi &amp; notasi</h4><p>Jari-jari atom cenderung mengecil ke kanan dan membesar ke bawah.</p>
+  <h4>Rumus &amp; prosedur</h4><p>Gunakan posisi kiri-bawah (logam elektropositif) vs kanan-atas (non-logam elektronegatif) saat memprediksi jenis ikatan.</p>
+  <h4>Contoh &amp; latihan</h4><p>Natrium (golongan IA) mudah menjadi kation Na+, sedangkan klorin (golongan VIIA) mudah menjadi anion Cl-. Jelaskan mengapa gas mulia golongan VIIIA stabil inert.</p>
+  <h4>Batas Cakupan</h4><p>Sifat logam transisi bergantung kuat pada orbital d.</p>
+  <h4>Keterkaitan</h4><p>Menyiapkan dasar ikatan ionik/kovalen Bab 2.</p>
+  <h4>Kesalahan umum</h4><p>Mengira seluruh unsur blok d hanya dapat membentuk satu valensi tetap.</p>
   </details>
-
   <details>
-  <summary><h3>E. Teknik pengukuran yang terkait dengan peta dan kedudukan bahasan buku ini</h3></summary>
-
+  <summary><h3>E. Energi ikat dan jarak keseimbangan atom</h3></summary>
+  <p><strong>Catatan:</strong> Fokus pemeriksaan subbab ini: Menurunkan bentuk sumur energi potensial E(r) serta kurva gaya F(r) di antara dua atom.</p>
   <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan peta dan kedudukan bahasan buku ini secara tepat dalam rangkaian peta dan kedudukan bahasan: atom, Ikatan, dan Kristal: Fondasi Semua Sifat Material. Keberhasilan subbab ini tampak ketika pembaca mengerjakan ulang pokok peta tanpa membuka contoh dan mampu menyebutkan syarat yang membuat pengerjaannya sah.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok teknik pengukuran yang terkait dengan peta dalam peta dan kedudukan bahasan: atom, Ikatan, dan Kristal: Fondasi Semua Sifat Material</li>
-    <li>Pokok kedudukan bahasan buku ini pada subbab ini</li>
-    <li>Kerangka: struktur BCC, FCC, HCP memberi sifat mekanik berbeda; dimensi hitung terkait: sifat diturunkan dari struktur pada semua skala</li>
-    <li>Fokus bahasan: bagian pembentuknya beserta hubungan antarunsur</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Pengertian pokok yang dikunci di subbab ini ialah peta dan kedudukan bahasan buku ini, dibaca persis dalam pakem kelompok Ilmu dan Rekayasa Material: Pareto front: material tereliminasi bila kalah di semua indeks. Pembaca dikenalkan pada kosakata pokoknya — peta; kedudukan bahasan buku ini — beserta notasi penulisannya sebelum masuk ke pengerjaan. Bila satu lambang muncul dalam dua konteks di peta dan kedudukan bahasan: atom, Ikatan, dan Kristal: Fondasi Semua Sifat Material, perbedaannya ditandai secara eksplisit agar tidak terbawa keliru ke subbab berikutnya.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Rumus tumpuan subbab ini adalah pakem kelompok berikut: sifat diturunkan dari struktur pada semua skala. Hubungan itu dipakai hanya setelah syarat pada data terpenuhi, bukan dihafal lepas dari konteks peta dan kedudukan bahasan buku ini.</p>
-  <ul>
-    <li>Catat besaran yang diketahui dan yang ditanyakan pada peta dan kedudukan bahasan buku ini, lengkap dengan satuan dan tandanya.</li>
-    <li>Tentukan kaidah dari pakem di atas yang syaratnya cocok dengan data; bila syaratnya tidak terpenuhi, kembali ke definisi pada label sebelumnya.</li>
-    <li>Ganti nilai ke dalam rumus selangkah demi selangkah — satu baris untuk satu operasi — supaya titik kekeliruan mudah dilacak.</li>
-    <li>Periksa hasil dengan taksiran kasar dan dengan memasukkannya kembali ke hubungan awal; hasil baru diterima bila kedua pemeriksaan itu lolos.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Contoh yang dikerjakan sampai tuntas memakai sebuah soal terstruktur tentang peta dan kedudukan bahasan: atom, Ikatan, dan Kristal: Fondasi Semua Sifat Material yang memuat peta: diketahui dan ditanyakan ditulis lebih dulu, pakem peta Ashby membandingkan keluarga material sepintas diterapkan pada peta dan kedudukan bahasan buku ini baris demi baris disertai alasan tiap langkah, dan hasil akhirnya ditafsirkan kembali ke bunyi soal — tidak berhenti pada angka.</p>
-  <ul>
-    <li>Soal tiruan: kerjakan kembali contoh dengan data pada peta diganti; selesaikan sebelum membuka pembahasan.</li>
-    <li>Soal ubahan: tukar besaran yang ditanyakan pada peta dan kedudukan bahasan buku ini, lalu tunjukkan langkah mana yang berubah karenanya.</li>
-    <li>Soal penalaran: periksa pengerjaan teman yang disediakan di subbab ini, temukan baris pertamanya yang keliru, dan perbaiki dengan alasan tertulis.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Di sini peta dan kedudukan bahasan: atom, Ikatan, dan Kristal: Fondasi Semua Sifat Material dibatasi pada pokok judul subbab ini saja. Ruang subbab sebelumnya ("Pertanyaan terbuka terkait peta dan kedudukan bahasan buku ini") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Pertanyaan terbuka terkait peta dan kedudukan bahasan buku ini" sebagai bekal masuk; tanpa bekal itu, peta dan kedudukan bahasan buku ini kehilangan titik berangkatnya. Sebagai subbab penutup bab, pokok ini merangkum bekal peta dan kedudukan bahasan: atom, Ikatan, dan Kristal: Fondasi Semua Sifat Material untuk dipakai pada bab berikutnya, "Keterkaitan struktur kristal (FCC, BCC, HCP) dan faktor pemadatan atom dengan bahasan lain di buku ini". Pada peta cabang Material dan Metalurgi, pokok ini bertumpu pada pakem struktur BCC, FCC, HCP memberi sifat mekanik berbeda dan menjadi prasyarat membaca pakem lain dalam bab yang sama.</p>
-
-  <h4>Kesalahan umum</h4>
-  <p>Kekeliruan yang paling sering muncul pada peta dan kedudukan bahasan buku ini ialah melompat ke hitungan sebelum memeriksa syarat kaidah yang dipakai (sifat diturunkan dari struktur pada semua skala); hasilnya tampak rapi padahal tidak berlaku. Subbab ini menandai titik periksa syarat itu secara eksplisit dan menampilkan satu pengerjaan keliru yang lalu diperbaiki baris demi baris.</p>
-
+  <h4>Tujuan</h4><p>Menurunkan bentuk sumur energi potensial E(r) serta kurva gaya F(r) di antara dua atom.</p>
+  <h4>Poin bahasan</h4><p>Gaya tarik dan tolak seimbang tepat pada jarak antaratom keseimbangan r_0 saat energi minimum E_0. (Callister &amp; Rethwisch, 2018)</p>
+  <h4>Definisi &amp; notasi</h4><p>F(r) = dE/dr; F(r_0) = 0; E_0 = kedalaman sumur energi ikat.</p>
+  <h4>Rumus &amp; prosedur</h4><p>Hubungkan kedalaman sumur E_0 ke titik lebur dan kecuraman lengkungan d²E/dr² ke modulus elastisitas E!</p>
+  <h4>Contoh &amp; latihan</h4><p>Sumur energi yang dalam dan sempit (seperti berlian dan keramik) menghasilkan titik lebur tinggi, modulus E besar, serta koefisien muai termal rendah! Jelaskan makna asimetri kurva E(r).</p>
+  <h4>Batas Cakupan</h4><p>Analisis kuantitatif memakai potensial Lennard-Jones atau Morse.</p>
+  <h4>Keterkaitan</h4><p>Inti filosofi Buku 02: menghubungkan kurva E(r) ke sifat Bab 14.</p>
+  <h4>Kesalahan umum</h4><p>Menganggap dua atom berhenti bergetar pada suhu kamar di dasar r_0.</p>
   </details>
-
+  <details>
+  <summary><h3>F. Notasi satuan kristalografi dan batas Buku 02</h3></summary>
+  <p><strong>Catatan:</strong> Fokus pemeriksaan subbab ini: Menetapkan penggunaan nanometer/angstrom, eV, serta batas pemisahan dari Buku 03 dan Buku 04.</p>
+  <p><strong>Brief:</strong></p>
+  <h4>Tujuan</h4><p>Menetapkan penggunaan nanometer/angstrom, eV, serta batas pemisahan dari Buku 03 dan Buku 04.</p>
+  <h4>Poin bahasan</h4><p>1 nm = 10 angstrom = 10^-9 m; 1 eV = 1,602 × 10^-19 J. (Callister &amp; Rethwisch, 2018)</p>
+  <h4>Definisi &amp; notasi</h4><p>Konstanta kunci: r dalam nm atau Å, a (parameter kisi) dalam nm, V_C = a³.</p>
+  <h4>Rumus &amp; prosedur</h4><p>Pastikan konversi 1 cm = 10^7 nm atau 1 m = 10^9 nm saat menghitung densitas teoretis.</p>
+  <h4>Contoh &amp; latihan</h4><p>Jari-jari atom besi 0,124 nm = 1,24 Å; volume kubus sisi 0,287 nm adalah 0,0236 nm³ = 2,36×10^-23 cm³. Konversikan 0,361 nm menjadi cm.</p>
+  <h4>Batas Cakupan</h4><p>Cacat kristal dibahas di Buku 03 dan difusi di Buku 04.</p>
+  <h4>Keterkaitan</h4><p>Acuan seluruh Bab 2 hingga Bab 19.</p>
+  <h4>Kesalahan umum</h4><p>Lupa pangkat tiga saat mengonversi nm ke cm untuk volume sel satuan.</p>
+  </details>
 </details>
 
 <details>
-<summary><h2>Bab 2: Keterkaitan struktur kristal (FCC, BCC, HCP) dan faktor pemadatan atom dengan bahasan lain di buku ini</h2></summary>
-
-<p><em>Konteks bab:</em> Di dalam susunan buku, bab ini termasuk kelompok bahasan buku "Atom, Ikatan, dan Kristal: Fondasi Semua Sifat Material" (Bidang Teknik Mesin, cabang Material dan Metalurgi, kelompok Ilmu dan Rekayasa Material). Isi bab bergerak melalui besaran penentu dan hubungan dasar struktur kristal (FCC, BCC, HCP) dan faktor pemadatan atom; Penerapan struktur kristal (FCC, BCC, HCP) dan faktor pemadatan atom pada kasus nyata; Salah tafsir yang lazim mengenai struktur kristal (FCC, BCC, HCP) dan faktor pemadatan atom; Sejarah singkat pemahaman tentang struktur kristal (FCC, BCC, HCP) dan faktor pemadatan atom. Uraian lengkapnya mengikuti Batas Cakupan buku yang tertulis pada awal berkas, dengan keterkaitan struktur kristal (FCC, BCC, HCP) dan faktor pemadatan atom dengan bahasan lain di buku ini sebagai benang merah bahasannya.</p>
-
+<summary><h2>Bab 2: Keelektronegatifan dan Polaritas Ikatan</h2></summary>
+<p><strong>Catatan:</strong> Mengkuantifikasi kecenderungan atom menarik elektron untuk memprediksi karakter ionik vs kovalen.</p>
   <details>
-  <summary><h3>A. Besaran penentu dan hubungan dasar struktur kristal (FCC, BCC, HCP) dan faktor pemadatan atom</h3></summary>
-
+  <summary><h3>A. Skala keelektronegatifan Pauling</h3></summary>
+  <p><strong>Catatan:</strong> Fokus pemeriksaan subbab ini: Membaca perbedaan keelektronegatifan ΔX untuk memperkirakan sifat perpindahan elektron.</p>
   <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan struktur kristal (FCC, BCC, HCP) dan faktor pemadatan atom secara tepat dalam rangkaian keterkaitan struktur kristal (FCC, BCC, HCP) dan faktor pemadatan atom dengan bahasan lain di buku ini. Tujuan ini terukur dari langkah tertulis yang lengkap pada soal setara mengenai struktur kristal (FCC — bukan dari jawaban akhir yang ditebak tanpa alasan.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok besaran penentu dalam keterkaitan struktur kristal (FCC, BCC, HCP) dan faktor pemadatan atom dengan bahasan lain di buku ini</li>
-    <li>Pokok hubungan dasar struktur kristal (FCC pada subbab ini</li>
-    <li>Pokok HCP) pada subbab ini</li>
-    <li>Kerangka: ikatan logam tak terarah; ionik dan kovalen terarah; dimensi hitung terkait: struktur BCC, FCC, HCP memberi sifat mekanik berbeda</li>
-    <li>Fokus bahasan: kesalahan tafsir yang paling sering muncul pada pokok ini</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Pengertian pokok yang dikunci di subbab ini ialah struktur kristal (FCC, BCC, HCP) dan faktor pemadatan atom, dibaca persis dalam pakem kelompok Ilmu dan Rekayasa Material: sifat diturunkan dari struktur pada semua skala. Unsur istilah yang menyusunnya (struktur kristal (FCC; HCP); faktor pemadatan atom) diurai lebih dulu, sebab kekeliruan pada keterkaitan struktur kristal (FCC, BCC, HCP) dan faktor pemadatan atom dengan bahasan lain di buku ini umumnya berawal dari istilah yang tertukar. Setiap lambang diperkenalkan bersama nama besaran dan satuannya, lalu dipertahankan maknanya sampai bab berakhir.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Rumus tumpuan subbab ini adalah pakem kelompok berikut: struktur BCC, FCC, HCP memberi sifat mekanik berbeda. Hubungan itu dipakai hanya setelah syarat pada data terpenuhi, bukan dihafal lepas dari konteks struktur kristal (FCC, BCC, HCP) dan faktor pemadatan atom.</p>
-  <ul>
-    <li>Catat besaran yang diketahui dan yang ditanyakan pada struktur kristal (FCC, BCC, HCP) dan faktor pemadatan atom, lengkap dengan satuan dan tandanya.</li>
-    <li>Tentukan kaidah dari pakem di atas yang syaratnya cocok dengan data; bila syaratnya tidak terpenuhi, kembali ke definisi pada label sebelumnya.</li>
-    <li>Ganti nilai ke dalam rumus selangkah demi selangkah — satu baris untuk satu operasi — supaya titik kekeliruan mudah dilacak.</li>
-    <li>Periksa hasil dengan taksiran kasar dan dengan memasukkannya kembali ke hubungan awal; hasil baru diterima bila kedua pemeriksaan itu lolos.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Contoh yang dikerjakan sampai tuntas memakai sebuah soal terstruktur tentang keterkaitan struktur kristal (FCC, BCC, HCP) dan faktor pemadatan atom dengan bahasan lain di buku ini yang memuat struktur kristal (FCC: diketahui dan ditanyakan ditulis lebih dulu, pakem ikatan logam tak terarah; ionik dan kovalen terarah diterapkan pada struktur kristal (FCC, BCC, HCP) dan faktor pemadatan atom baris demi baris disertai alasan tiap langkah, dan hasil akhirnya ditafsirkan kembali ke bunyi soal — tidak berhenti pada angka.</p>
-  <ul>
-    <li>Soal tiruan: kerjakan kembali contoh dengan data pada struktur kristal (FCC diganti; selesaikan sebelum membuka pembahasan.</li>
-    <li>Soal ubahan: tukar besaran yang ditanyakan pada struktur kristal (FCC, BCC, HCP) dan faktor pemadatan atom, lalu tunjukkan langkah mana yang berubah karenanya.</li>
-    <li>Soal penalaran: periksa pengerjaan teman yang disediakan di subbab ini, temukan baris pertamanya yang keliru, dan perbaiki dengan alasan tertulis.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Di sini keterkaitan struktur kristal (FCC, BCC, HCP) dan faktor pemadatan atom dengan bahasan lain di buku ini dibatasi pada pokok judul subbab ini saja. Ruang subbab berikutnya ("Penerapan struktur kristal (FCC, BCC, HCP) dan faktor pemadatan atom pada kasus nyata") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Sebagai subbab pembuka, struktur kristal (FCC, BCC, HCP) dan faktor pemadatan atom meletakkan bekal bagi seluruh rangkaian keterkaitan struktur kristal (FCC, BCC, HCP) dan faktor pemadatan atom dengan bahasan lain di buku ini. Ke depan, hasilnya diteruskan ke "Penerapan struktur kristal (FCC, BCC, HCP) dan faktor pemadatan atom pada kasus nyata", yang memakai pokok ini sebagai langkah awal pengerjaannya. Pada peta cabang Material dan Metalurgi, pokok ini bertumpu pada pakem indeks Ashby balok ringan-kaku: E^1/2 / rho dimaksimalkan dan menjadi prasyarat membaca pakem lain dalam bab yang sama.</p>
-
-  <h4>Kesalahan umum</h4>
-  <p>Kekeliruan yang paling sering muncul pada struktur kristal (FCC, BCC, HCP) dan faktor pemadatan atom ialah melompat ke hitungan sebelum memeriksa syarat kaidah yang dipakai (struktur BCC, FCC, HCP memberi sifat mekanik berbeda); hasilnya tampak rapi padahal tidak berlaku. Subbab ini menandai titik periksa syarat itu secara eksplisit dan menampilkan satu pengerjaan keliru yang lalu diperbaiki baris demi baris.</p>
-
+  <h4>Tujuan</h4><p>Membaca perbedaan keelektronegatifan ΔX untuk memperkirakan sifat perpindahan elektron.</p>
+  <h4>Poin bahasan</h4><p>Fluor paling elektronegatif (3,98) dan logam alkali paling elektropositif (~0,7-1,0). (Callister &amp; Rethwisch, 2018)</p>
+  <h4>Definisi &amp; notasi</h4><p>ΔX = |X_A - X_B|.</p>
+  <h4>Rumus &amp; prosedur</h4><p>Hitung ΔX setiap pasangan unsur pada senyawa biner sebelum menentukan tipe ikatan.</p>
+  <h4>Contoh &amp; latihan</h4><p>Untuk NaCl (X_Na=0,93, X_Cl=3,16), ΔX = 2,23 (dominan ionik). Untuk SiC (X_Si=1,90, X_C=2,55), ΔX = 0,65 (dominan kovalen). Hitung ΔX untuk Al2O3.</p>
+  <h4>Batas Cakupan</h4><p>Tidak mempertimbangkan efek medan kristal logam transisi kompleks.</p>
+  <h4>Keterkaitan</h4><p>Dipakai langsung pada rumus persentase ionik Bab 2B.</p>
+  <h4>Kesalahan umum</h4><p>Mengira ikatan kovalen dan ionik selalu terpisah tajam hitam-putih.</p>
   </details>
-
   <details>
-  <summary><h3>B. Penerapan struktur kristal (FCC, BCC, HCP) dan faktor pemadatan atom pada kasus nyata</h3></summary>
-
+  <summary><h3>B. Rumus persentase karakter ionik Pauling</h3></summary>
+  <p><strong>Catatan:</strong> Fokus pemeriksaan subbab ini: Menghitung fraksi sifat ionik suatu ikatan campuran secara kuantitatif.</p>
   <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan struktur kristal (FCC, BCC, HCP) dan faktor pemadatan atom secara tepat dalam rangkaian keterkaitan struktur kristal (FCC, BCC, HCP) dan faktor pemadatan atom dengan bahasan lain di buku ini. Pada akhir subbab, pembaca sanggup membedakan struktur kristal (FCC dari HCP) dan memilih pendekatan yang tepat untuk masing-masing di dalam keterkaitan struktur kristal (FCC, BCC, HCP) dan faktor pemadatan atom dengan bahasan lain di buku ini.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok penerapan struktur kristal (FCC dalam keterkaitan struktur kristal (FCC, BCC, HCP) dan faktor pemadatan atom dengan bahasan lain di buku ini</li>
-    <li>Pokok HCP) pada subbab ini</li>
-    <li>Pokok faktor pemadatan atom pada kasus nyata pada subbab ini</li>
-    <li>Kerangka: dislokasi bergerak mudah membuat logam lunak dan ulet; kerangka kerja terkait: Pareto front: material tereliminasi bila kalah di semua indeks</li>
-    <li>Fokus bahasan: penerapannya pada contoh dalam bab yang sama</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Pengertian pokok yang dikunci di subbab ini ialah struktur kristal (FCC, BCC, HCP) dan faktor pemadatan atom, dibaca persis dalam pakem kelompok Ilmu dan Rekayasa Material: sifat diturunkan dari struktur pada semua skala. Unsur istilah yang menyusunnya (struktur kristal (FCC; HCP); faktor pemadatan atom) diurai lebih dulu, sebab kekeliruan pada keterkaitan struktur kristal (FCC, BCC, HCP) dan faktor pemadatan atom dengan bahasan lain di buku ini umumnya berawal dari istilah yang tertukar. Setiap lambang diperkenalkan bersama nama besaran dan satuannya, lalu dipertahankan maknanya sampai bab berakhir.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Rumus tumpuan subbab ini adalah pakem kelompok berikut: struktur BCC, FCC, HCP memberi sifat mekanik berbeda. Hubungan itu dipakai hanya setelah syarat pada data terpenuhi, bukan dihafal lepas dari konteks struktur kristal (FCC, BCC, HCP) dan faktor pemadatan atom.</p>
-  <ul>
-    <li>Catat besaran yang diketahui dan yang ditanyakan pada struktur kristal (FCC, BCC, HCP) dan faktor pemadatan atom, lengkap dengan satuan dan tandanya.</li>
-    <li>Tentukan kaidah dari pakem di atas yang syaratnya cocok dengan data; bila syaratnya tidak terpenuhi, kembali ke definisi pada label sebelumnya.</li>
-    <li>Ganti nilai ke dalam rumus selangkah demi selangkah — satu baris untuk satu operasi — supaya titik kekeliruan mudah dilacak.</li>
-    <li>Periksa hasil dengan taksiran kasar dan dengan memasukkannya kembali ke hubungan awal; hasil baru diterima bila kedua pemeriksaan itu lolos.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Contoh yang dikerjakan sampai tuntas memakai sebuah soal terstruktur tentang keterkaitan struktur kristal (FCC, BCC, HCP) dan faktor pemadatan atom dengan bahasan lain di buku ini yang memuat struktur kristal (FCC: diketahui dan ditanyakan ditulis lebih dulu, pakem indeks Ashby balok ringan-kaku: E^1/2 / rho dimaksimalkan diterapkan pada struktur kristal (FCC, BCC, HCP) dan faktor pemadatan atom baris demi baris disertai alasan tiap langkah, dan hasil akhirnya ditafsirkan kembali ke bunyi soal — tidak berhenti pada angka.</p>
-  <ul>
-    <li>Soal tiruan: kerjakan kembali contoh dengan data pada struktur kristal (FCC diganti; selesaikan sebelum membuka pembahasan.</li>
-    <li>Soal ubahan: tukar besaran yang ditanyakan pada struktur kristal (FCC, BCC, HCP) dan faktor pemadatan atom, lalu tunjukkan langkah mana yang berubah karenanya.</li>
-    <li>Soal penalaran: periksa pengerjaan teman yang disediakan di subbab ini, temukan baris pertamanya yang keliru, dan perbaiki dengan alasan tertulis.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Subbab ini hanya membahas pokok pada judulnya dalam keterkaitan struktur kristal (FCC, BCC, HCP) dan faktor pemadatan atom dengan bahasan lain di buku ini. Ruang subbab sebelumnya ("Besaran penentu dan hubungan dasar struktur kristal (FCC, BCC, HCP) dan faktor pemadatan atom") dan subbab berikutnya ("Salah tafsir yang lazim mengenai struktur kristal (FCC, BCC, HCP) dan faktor pemadatan atom") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Besaran penentu dan hubungan dasar struktur kristal (FCC, BCC, HCP) dan faktor pemadatan atom" sebagai bekal masuk; tanpa bekal itu, struktur kristal (FCC, BCC, HCP) dan faktor pemadatan atom kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Salah tafsir yang lazim mengenai struktur kristal (FCC, BCC, HCP) dan faktor pemadatan atom", yang memakai pokok ini sebagai langkah awal pengerjaannya. Pada peta cabang Material dan Metalurgi, pokok ini bertumpu pada pakem Pareto front: material tereliminasi bila kalah di semua indeks dan menjadi prasyarat membaca pakem lain dalam bab yang sama.</p>
-
-  <h4>Kesalahan umum</h4>
-  <p>Kekeliruan yang paling sering muncul pada struktur kristal (FCC, BCC, HCP) dan faktor pemadatan atom ialah melompat ke hitungan sebelum memeriksa syarat kaidah yang dipakai (struktur BCC, FCC, HCP memberi sifat mekanik berbeda); hasilnya tampak rapi padahal tidak berlaku. Subbab ini menandai titik periksa syarat itu secara eksplisit dan menampilkan satu pengerjaan keliru yang lalu diperbaiki baris demi baris.</p>
-
+  <h4>Tujuan</h4><p>Menghitung fraksi sifat ionik suatu ikatan campuran secara kuantitatif.</p>
+  <h4>Poin bahasan</h4><p>Hampir seluruh ikatan keramik bersifat hibrida ionik-kovalen sesuai besar ΔX. (Callister &amp; Rethwisch, 2018)</p>
+  <h4>Definisi &amp; notasi</h4><p>%IC = { 1 - exp[ -0,25 · (X_A - X_B)² ] } × 100%.</p>
+  <h4>Rumus &amp; prosedur</h4><p>Masukkan nilai ΔX ke dalam eksponen untuk mendapatkan persentase karakter ionik.</p>
+  <h4>Contoh &amp; latihan</h4><p>Untuk Al2O3 (ΔX = 3,44 - 1,61 = 1,83), %IC ≈ (1 - exp(-0,837))×100% ≈ 56,7% ionik dan 43,3% kovalen! Hitung %IC untuk SiO2 (ΔX=1,54).</p>
+  <h4>Batas Cakupan</h4><p>Merupakan pendekatan empiris satu dimensi.</p>
+  <h4>Keterkaitan</h4><p>Menjelaskan mengapa keramik oksida tetap kaku dan berarah.</p>
+  <h4>Kesalahan umum</h4><p>Menganggap semua senyawa keramik adalah 100% ionik murni.</p>
   </details>
-
   <details>
-  <summary><h3>C. Salah tafsir yang lazim mengenai struktur kristal (FCC, BCC, HCP) dan faktor pemadatan atom</h3></summary>
-
+  <summary><h3>C. Momen dipol dan polaritas molekul</h3></summary>
+  <p><strong>Catatan:</strong> Fokus pemeriksaan subbab ini: Menilai bagaimana simetri geometri menentukan apakah suatu molekul bersifat polar atau nonpolar.</p>
   <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan struktur kristal (FCC, BCC, HCP) dan faktor pemadatan atom secara tepat dalam rangkaian keterkaitan struktur kristal (FCC, BCC, HCP) dan faktor pemadatan atom dengan bahasan lain di buku ini. Pembaca dinyatakan tuntas bila sanggup memeriksa kewajaran hasil struktur kristal (FCC dan menunjukkan letak kekeliruan pada pengerjaan yang sengaja dibuat menyimpang.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok salah tafsir yang lazim mengenai struktur kristal (FCC dalam keterkaitan struktur kristal (FCC, BCC, HCP) dan faktor pemadatan atom dengan bahasan lain di buku ini</li>
-    <li>Pokok HCP) pada subbab ini</li>
-    <li>Pokok faktor pemadatan atom pada subbab ini</li>
-    <li>Kerangka: Pareto front: material tereliminasi bila kalah di semua indeks; kerangka kerja terkait: sifat diturunkan dari struktur pada semua skala</li>
-    <li>Fokus bahasan: pengertian dan kedudukan pokok ini dalam babnya</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Subbab ini membuka dengan menegaskan arti struktur kristal (FCC, BCC, HCP) dan faktor pemadatan atom sebagaimana dirumuskan pakem kelompok Ilmu dan Rekayasa Material: sifat diturunkan dari struktur pada semua skala. Istilah penyusunnya — struktur kristal (FCC; HCP); faktor pemadatan atom — didefinisikan satu per satu sebelum dipakai, dan istilah yang mirip tetapi berlainan makna ditegaskan batasnya terhadap pokok tetangga di dalam keterkaitan struktur kristal (FCC, BCC, HCP) dan faktor pemadatan atom dengan bahasan lain di buku ini. Notasi serta singkatan ditulis lengkap saat pertama kali muncul (nama besaran, simbol, dan satuannya bila ada), kemudian dipakai secara konsisten sampai akhir bab; lambang yang sama tidak dibiarkan bergeser arti antar subbab.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Kaidah hitung yang mengatur struktur kristal (FCC, BCC, HCP) dan faktor pemadatan atom diringkas oleh pakem kelompok berikut: struktur BCC, FCC, HCP memberi sifat mekanik berbeda. Subbab ini menurunkan kaidah itu dari definisi, lalu memakainya dalam prosedur baku berikut.</p>
-  <ul>
-    <li>Berangkat dari definisi struktur kristal (FCC, BCC, HCP) dan faktor pemadatan atom pada label sebelumnya, tuliskan hubungan yang menghubungkan besaran diketahui dengan yang ditanyakan.</li>
-    <li>Susun data ke bentuk yang diminta kaidah (samakan satuan, rapikan tanda, kelompokkan suku sejenis bila ada).</li>
-    <li>Jalankan prosedur baris demi baris; di setiap pergantian baris, sebutkan kaidah yang dipakai agar pengerjaan dapat diaudit.</li>
-    <li>Nilai hasil dengan dua cara: taksiran kewajaran dan pengerjaan balik dari jawaban menuju data awal.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Contoh terpandu pada subbab ini menuntaskan satu kasus struktur kristal (FCC dari awal sampai akhir: rumusan soal, penerapan pakem dislokasi bergerak mudah membuat logam lunak dan ulet pada struktur kristal (FCC, BCC, HCP) dan faktor pemadatan atom, sampai penafsiran hasil — setiap baris hitungan diberi keterangan kaidah yang sedang dipakai.</p>
-  <ul>
-    <li>Kerjakan soal dengan pola contoh tetapi data struktur kristal (FCC yang baru; kunci hanya memuat hasil akhir, jadi langkah harus ditulis lengkap.</li>
-    <li>Buat satu soal setara tentang struktur kristal (FCC, BCC, HCP) dan faktor pemadatan atom dari konteks bab ini, tukarkan dengan pembaca lain, dan nilai pengerjaannya memakai daftar periksa subbab ini.</li>
-    <li>Tutup subbab dengan satu soal campuran yang memadukan subbab ini dengan subbab sebelumnya dalam bab yang sama.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Subbab ini hanya membahas pokok pada judulnya dalam keterkaitan struktur kristal (FCC, BCC, HCP) dan faktor pemadatan atom dengan bahasan lain di buku ini. Ruang subbab sebelumnya ("Penerapan struktur kristal (FCC, BCC, HCP) dan faktor pemadatan atom pada kasus nyata") dan subbab berikutnya ("Sejarah singkat pemahaman tentang struktur kristal (FCC, BCC, HCP) dan faktor pemadatan atom") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Penerapan struktur kristal (FCC, BCC, HCP) dan faktor pemadatan atom pada kasus nyata" sebagai bekal masuk; tanpa bekal itu, struktur kristal (FCC, BCC, HCP) dan faktor pemadatan atom kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Sejarah singkat pemahaman tentang struktur kristal (FCC, BCC, HCP) dan faktor pemadatan atom", yang memakai pokok ini sebagai langkah awal pengerjaannya. Kedudukan subbab ini pada cabang Material dan Metalurgi ditopang oleh pakem Pareto front: material tereliminasi bila kalah di semua indeks; dari simpul itulah jalur belajar diteruskan ke pokok lain yang memakai hasil struktur kristal (FCC, BCC, HCP) dan faktor pemadatan atom sebagai bahan mentahnya.</p>
-
-  <h4>Kesalahan umum</h4>
-  <p>Notasi pada struktur kristal (FCC, BCC, HCP) dan faktor pemadatan atom rawan disalahbaca ketika lambang yang sama dipakai untuk dua makna berbeda saat konteksnya bergeser di dalam keterkaitan struktur kristal (FCC, BCC, HCP) dan faktor pemadatan atom dengan bahasan lain di buku ini. Subbab ini menegaskan kembali arti tiap lambang saat pertama muncul, menekankan pakem struktur BCC, FCC, HCP memberi sifat mekanik berbeda, dan menutup dengan daftar kekeliruan tulis yang wajib dihindari pembaca.</p>
-
+  <h4>Tujuan</h4><p>Menilai bagaimana simetri geometri menentukan apakah suatu molekul bersifat polar atau nonpolar.</p>
+  <h4>Poin bahasan</h4><p>Ikatan polar yang tersusun simetris saling meniadakan sehingga molekul totalnya nonpolar. (Askeland &amp; Wright, 2016)</p>
+  <h4>Definisi &amp; notasi</h4><p>p = q · d (muatan kali jarak pemisahan pusat positif-negatif).</p>
+  <h4>Rumus &amp; prosedur</h4><p>Periksa geometri 3D molekul sebelum menyimpulkan kelarutannya.</p>
+  <h4>Contoh &amp; latihan</h4><p>Molekul air (H2O) berbentuk tekuk 104,5° sehingga polar kuat dan memicu ikatan hidrogen, sedangkan CO2 berbentuk lurus simetris sehingga nonpolar. Sebutkan efek polaritas terhadap titik didih air.</p>
+  <h4>Batas Cakupan</h4><p>Analisis gugus fungsi organik kompleks dibahas di bidang Kimia.</p>
+  <h4>Keterkaitan</h4><p>Menyiapkan dasar ikatan sekunder Bab 4.</p>
+  <h4>Kesalahan umum</h4><p>Menyimpulkan molekul pasti polar hanya karena mengandung ikatan polar.</p>
   </details>
-
   <details>
-  <summary><h3>D. Sejarah singkat pemahaman tentang struktur kristal (FCC, BCC, HCP) dan faktor pemadatan atom</h3></summary>
-
+  <summary><h3>D. Transisi kontinyu segitiga van Arkel-Ketelaar</h3></summary>
+  <p><strong>Catatan:</strong> Fokus pemeriksaan subbab ini: Memetakan ikatan logam, ionik, dan kovalen pada satu segitiga konseptual tunggal.</p>
   <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan struktur kristal (FCC, BCC, HCP) dan faktor pemadatan atom secara tepat dalam rangkaian keterkaitan struktur kristal (FCC, BCC, HCP) dan faktor pemadatan atom dengan bahasan lain di buku ini. Tujuan ini terukur dari langkah tertulis yang lengkap pada soal setara mengenai struktur kristal (FCC — bukan dari jawaban akhir yang ditebak tanpa alasan.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok sejarah singkat pemahaman tentang struktur kristal (FCC dalam keterkaitan struktur kristal (FCC, BCC, HCP) dan faktor pemadatan atom dengan bahasan lain di buku ini</li>
-    <li>Pokok HCP) pada subbab ini</li>
-    <li>Pokok faktor pemadatan atom pada subbab ini</li>
-    <li>Kerangka: struktur BCC, FCC, HCP memberi sifat mekanik berbeda; kerangka kerja terkait: dislokasi bergerak mudah membuat logam lunak dan ulet</li>
-    <li>Fokus bahasan: cara memeriksa kebenaran hasil pada pokok ini</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Definisi kerja yang dipakai sejak subbab ini: struktur kristal (FCC, BCC, HCP) dan faktor pemadatan atom dipahami mengikuti pakem kelompok Ilmu dan Rekayasa Material — struktur BCC, FCC, HCP memberi sifat mekanik berbeda. Unsur istilah yang menyusunnya (struktur kristal (FCC; HCP); faktor pemadatan atom) diurai lebih dulu, sebab kekeliruan pada keterkaitan struktur kristal (FCC, BCC, HCP) dan faktor pemadatan atom dengan bahasan lain di buku ini umumnya berawal dari istilah yang tertukar. Setiap lambang diperkenalkan bersama nama besaran dan satuannya, lalu dipertahankan maknanya sampai bab berakhir.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Prosedur pada struktur kristal (FCC, BCC, HCP) dan faktor pemadatan atom bertumpu pada pakem kelompok ini: sifat diturunkan dari struktur pada semua skala. Setiap pemakaiannya ditulis sebagai urutan langkah yang dapat diperiksa ulang oleh pembaca lain.</p>
-  <ul>
-    <li>Tulis ulang soal struktur kristal (FCC, BCC, HCP) dan faktor pemadatan atom dengan kalimat sendiri: apa datanya, apa yang dicari.</li>
-    <li>Periksa syarat berlakunya pakem pada data tersebut dan tuliskan alasan pemilihan kaidahnya di tepi pengerjaan.</li>
-    <li>Kerjakan substitusi tahap demi tahap tanpa melompat baris, jaga konsistensi satuan dan tanda pada setiap baris.</li>
-    <li>Tutup dengan uji balik: cocokkan hasil terhadap taksiran awal dan terhadap bunyi pertanyaan semula.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Satu contoh penuh membuka subbab ini: dari situasi keterkaitan struktur kristal (FCC, BCC, HCP) dan faktor pemadatan atom dengan bahasan lain di buku ini diambil kasus yang memuat struktur kristal (FCC, lalu struktur kristal (FCC, BCC, HCP) dan faktor pemadatan atom dikerjakan mengikuti pakem ikatan logam tak terarah; ionik dan kovalen terarah sampai diperoleh hasil yang ditafsirkan maknanya dalam situasi tersebut.</p>
-  <ul>
-    <li>Latihan meniru: selesaikan kasus sejajar dengan mengganti data struktur kristal (FCC dari contoh, tanpa mengubah urutan langkahnya.</li>
-    <li>Latihan mengubah: susun ulang kasusnya sehingga struktur kristal (FCC, BCC, HCP) dan faktor pemadatan atom harus dimulai dari besaran yang berbeda, dan jelaskan penyesuaian langkahnya.</li>
-    <li>Latihan menilai: bandingkan dua pengerjaan yang sama-sama sampai ke jawaban; tentukan mana yang alasannya sah dan tulis dasar penilaiannya.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Subbab ini hanya membahas pokok pada judulnya dalam keterkaitan struktur kristal (FCC, BCC, HCP) dan faktor pemadatan atom dengan bahasan lain di buku ini. Ruang subbab sebelumnya ("Salah tafsir yang lazim mengenai struktur kristal (FCC, BCC, HCP) dan faktor pemadatan atom") dan subbab berikutnya ("Sintesis sementara mengenai struktur kristal (FCC, BCC, HCP) dan faktor pemadatan atom") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Salah tafsir yang lazim mengenai struktur kristal (FCC, BCC, HCP) dan faktor pemadatan atom" sebagai bekal masuk; tanpa bekal itu, struktur kristal (FCC, BCC, HCP) dan faktor pemadatan atom kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Sintesis sementara mengenai struktur kristal (FCC, BCC, HCP) dan faktor pemadatan atom", yang memakai pokok ini sebagai langkah awal pengerjaannya. Dalam susunan cabang Material dan Metalurgi, subbab ini menempati simpul yang menghubungkan keterkaitan struktur kristal (FCC, BCC, HCP) dan faktor pemadatan atom dengan bahasan lain di buku ini dengan pakem peta Ashby membandingkan keluarga material sepintas; menguasainya membuat pakem-pakem tetangga dalam bab ini terbaca sebagai satu kesatuan.</p>
-
+  <h4>Tujuan</h4><p>Memetakan ikatan logam, ionik, dan kovalen pada satu segitiga konseptual tunggal.</p>
+  <h4>Poin bahasan</h4><p>Tiga sudut segitiga mewakili tiga ekstrem ikatan ideal; material nyata berada di dalam luasannya. (Askeland &amp; Wright, 2016)</p>
+  <h4>Definisi &amp; notasi</h4><p>Sumbu horizontal: rata-rata X; sumbu vertikal: perbedaan ΔX.</p>
+  <h4>Rumus &amp; prosedur</h4><p>Gunakan posisi segitiga untuk memprediksi cepat sifat listrik dan keuletan senyawa.</p>
+  <h4>Contoh &amp; latihan</h4><p>SiO2 berada dekat sisi ionik-kovalen (isolator keras), sedangkan GaAs bergeser menuju tengah-semikonduktor, dan perunggu murni berada di sudut logam. Petakan posisi NaCl dan intan.</p>
+  <h4>Batas Cakupan</h4><p>Hanya bersifat kualitatif/klasifikasi.</p>
+  <h4>Keterkaitan</h4><p>Menutup Bab 2 sebelum rincian tiga ikatan primer Bab 3.</p>
+  <h4>Kesalahan umum</h4><p>Mengelompokkan semikonduktor sebagai logam murni atau keramik murni.</p>
   </details>
-
   <details>
-  <summary><h3>E. Sintesis sementara mengenai struktur kristal (FCC, BCC, HCP) dan faktor pemadatan atom</h3></summary>
-
+  <summary><h3>E. Pengaruh polaritas pada kerapatan pengepakan</h3></summary>
+  <p><strong>Catatan:</strong> Fokus pemeriksaan subbab ini: Menunjukkan mengapa ion berbeda ukuran harus mempertahankan netralitas muatan dan jarak tolak anion.</p>
   <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan struktur kristal (FCC, BCC, HCP) dan faktor pemadatan atom secara tepat dalam rangkaian keterkaitan struktur kristal (FCC, BCC, HCP) dan faktor pemadatan atom dengan bahasan lain di buku ini. Pada akhir subbab, pembaca sanggup membedakan struktur kristal (FCC dari HCP) dan memilih pendekatan yang tepat untuk masing-masing di dalam keterkaitan struktur kristal (FCC, BCC, HCP) dan faktor pemadatan atom dengan bahasan lain di buku ini.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok sintesis sementara mengenai struktur kristal (FCC dalam keterkaitan struktur kristal (FCC, BCC, HCP) dan faktor pemadatan atom dengan bahasan lain di buku ini</li>
-    <li>Pokok HCP) pada subbab ini</li>
-    <li>Pokok faktor pemadatan atom pada subbab ini</li>
-    <li>Kerangka: sifat diturunkan dari struktur pada semua skala; kerangka kerja terkait: peta Ashby membandingkan keluarga material sepintas</li>
-    <li>Fokus bahasan: butir yang diteruskan dari pokok ini ke subbab berikutnya</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Pengertian pokok yang dikunci di subbab ini ialah struktur kristal (FCC, BCC, HCP) dan faktor pemadatan atom, dibaca persis dalam pakem kelompok Ilmu dan Rekayasa Material: sifat diturunkan dari struktur pada semua skala. Unsur istilah yang menyusunnya (struktur kristal (FCC; HCP); faktor pemadatan atom) diurai lebih dulu, sebab kekeliruan pada keterkaitan struktur kristal (FCC, BCC, HCP) dan faktor pemadatan atom dengan bahasan lain di buku ini umumnya berawal dari istilah yang tertukar. Setiap lambang diperkenalkan bersama nama besaran dan satuannya, lalu dipertahankan maknanya sampai bab berakhir.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Rumus tumpuan subbab ini adalah pakem kelompok berikut: struktur BCC, FCC, HCP memberi sifat mekanik berbeda. Hubungan itu dipakai hanya setelah syarat pada data terpenuhi, bukan dihafal lepas dari konteks struktur kristal (FCC, BCC, HCP) dan faktor pemadatan atom.</p>
-  <ul>
-    <li>Catat besaran yang diketahui dan yang ditanyakan pada struktur kristal (FCC, BCC, HCP) dan faktor pemadatan atom, lengkap dengan satuan dan tandanya.</li>
-    <li>Tentukan kaidah dari pakem di atas yang syaratnya cocok dengan data; bila syaratnya tidak terpenuhi, kembali ke definisi pada label sebelumnya.</li>
-    <li>Ganti nilai ke dalam rumus selangkah demi selangkah — satu baris untuk satu operasi — supaya titik kekeliruan mudah dilacak.</li>
-    <li>Periksa hasil dengan taksiran kasar dan dengan memasukkannya kembali ke hubungan awal; hasil baru diterima bila kedua pemeriksaan itu lolos.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Contoh yang dikerjakan sampai tuntas memakai sebuah soal terstruktur tentang keterkaitan struktur kristal (FCC, BCC, HCP) dan faktor pemadatan atom dengan bahasan lain di buku ini yang memuat struktur kristal (FCC: diketahui dan ditanyakan ditulis lebih dulu, pakem peta Ashby membandingkan keluarga material sepintas diterapkan pada struktur kristal (FCC, BCC, HCP) dan faktor pemadatan atom baris demi baris disertai alasan tiap langkah, dan hasil akhirnya ditafsirkan kembali ke bunyi soal — tidak berhenti pada angka.</p>
-  <ul>
-    <li>Soal tiruan: kerjakan kembali contoh dengan data pada struktur kristal (FCC diganti; selesaikan sebelum membuka pembahasan.</li>
-    <li>Soal ubahan: tukar besaran yang ditanyakan pada struktur kristal (FCC, BCC, HCP) dan faktor pemadatan atom, lalu tunjukkan langkah mana yang berubah karenanya.</li>
-    <li>Soal penalaran: periksa pengerjaan teman yang disediakan di subbab ini, temukan baris pertamanya yang keliru, dan perbaiki dengan alasan tertulis.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Ruang lingkup subbab ini ialah pokok judulnya di dalam keterkaitan struktur kristal (FCC, BCC, HCP) dan faktor pemadatan atom dengan bahasan lain di buku ini. Ruang subbab sebelumnya ("Sejarah singkat pemahaman tentang struktur kristal (FCC, BCC, HCP) dan faktor pemadatan atom") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Sejarah singkat pemahaman tentang struktur kristal (FCC, BCC, HCP) dan faktor pemadatan atom" sebagai bekal masuk; tanpa bekal itu, struktur kristal (FCC, BCC, HCP) dan faktor pemadatan atom kehilangan titik berangkatnya. Sebagai subbab penutup bab, pokok ini merangkum bekal keterkaitan struktur kristal (FCC, BCC, HCP) dan faktor pemadatan atom dengan bahasan lain di buku ini untuk dipakai pada bab berikutnya, "Contoh penerapan gagasan parameter kisi dan densitas teoritis". Pada peta cabang Material dan Metalurgi, pokok ini bertumpu pada pakem ikatan logam tak terarah; ionik dan kovalen terarah dan menjadi prasyarat membaca pakem lain dalam bab yang sama.</p>
-
+  <h4>Tujuan</h4><p>Menunjukkan mengapa ion berbeda ukuran harus mempertahankan netralitas muatan dan jarak tolak anion.</p>
+  <h4>Poin bahasan</h4><p>Kation kecil tidak boleh berjarak terlalu jauh dari anion di sekitarnya agar tetap stabil. (Callister &amp; Rethwisch, 2018)</p>
+  <h4>Definisi &amp; notasi</h4><p>Rasio jari-jari r_c / r_a menentukan bilangan koordinasi keramik ionik.</p>
+  <h4>Rumus &amp; prosedur</h4><p>Hitung rasio r_c/r_a terlebih dahulu sebelum menebak struktur kristal garam atau oksida.</p>
+  <h4>Contoh &amp; latihan</h4><p>Pada NaCl (r_Na=0,102 nm, r_Cl=0,181 nm), rasio 0,564 berada di rentang 0,414-0,732 sehingga koordinasinya 6 (oktahedral). Hitung untuk CsCl (r_Cs=0,170 nm).</p>
+  <h4>Batas Cakupan</h4><p>Asumsi bola keras ideal; karakter kovalen dapat menurunkan koordinasi.</p>
+  <h4>Keterkaitan</h4><p>Jembatan menuju struktur kristal keramik Bab 9.</p>
+  <h4>Kesalahan umum</h4><p>Menganggap semua senyawa biner AB memakai struktur garam batu NaCl.</p>
   </details>
-
 </details>
 
 <details>
-<summary><h2>Bab 3: Contoh penerapan gagasan parameter kisi dan densitas teoritis</h2></summary>
-
-<p><em>Konteks bab:</em> Ruang lingkup bab ini adalah bagian dari buku "Atom, Ikatan, dan Kristal: Fondasi Semua Sifat Material" (Bidang Teknik Mesin, cabang Material dan Metalurgi, kelompok Ilmu dan Rekayasa Material). Isi bab bergerak melalui pengertian parameter kisi dan densitas teoritis dan kedudukannya dalam bab ini; Besaran penentu dan hubungan dasar parameter kisi dan densitas teoritis; Mekanisme parameter kisi dan densitas teoritis langkah demi langkah; Pertanyaan terbuka terkait parameter kisi dan densitas teoritis. Uraian lengkapnya mengikuti Batas Cakupan buku yang tertulis pada awal berkas, dengan contoh penerapan gagasan parameter kisi dan densitas teoritis sebagai benang merah bahasannya.</p>
-
+<summary><h2>Bab 3: Tiga Ikatan Primer: Ionik, Kovalen, dan Logam</h2></summary>
+<p><strong>Catatan:</strong> Membandingkan mekanisme, arah ikatan, kekuatan energi, dan sifat akibat ketiga ikatan kuat utama.</p>
   <details>
-  <summary><h3>A. Pengertian parameter kisi dan densitas teoritis dan kedudukannya dalam bab ini</h3></summary>
-
+  <summary><h3>A. Ikatan ionik dan ketiadaan arah</h3></summary>
+  <p><strong>Catatan:</strong> Fokus pemeriksaan subbab ini: Menjelaskan gaya tarik elektrostatik Coulomb antara kation positif dan anion negatif.</p>
   <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan parameter kisi dan densitas teoritis secara tepat dalam rangkaian contoh penerapan gagasan parameter kisi dan densitas teoritis. Pada akhir subbab, pembaca sanggup membedakan parameter kisi dari densitas teoritis dan memilih pendekatan yang tepat untuk masing-masing di dalam contoh penerapan gagasan parameter kisi dan densitas teoritis.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok pengertian parameter kisi dalam contoh penerapan gagasan parameter kisi dan densitas teoritis</li>
-    <li>Pokok densitas teoritis pada subbab ini</li>
-    <li>Pokok kedudukannya dalam bab ini pada subbab ini</li>
-    <li>Kerangka: peta Ashby membandingkan keluarga material sepintas; dimensi hitung terkait: sifat diturunkan dari struktur pada semua skala</li>
-    <li>Fokus bahasan: pengertian dan kedudukan pokok ini dalam babnya</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Definisi kerja yang dipakai sejak subbab ini: parameter kisi dan densitas teoritis dipahami mengikuti pakem kelompok Ilmu dan Rekayasa Material — dislokasi bergerak mudah membuat logam lunak dan ulet. Unsur istilah yang menyusunnya (parameter kisi; densitas teoritis) diurai lebih dulu, sebab kekeliruan pada contoh penerapan gagasan parameter kisi dan densitas teoritis umumnya berawal dari istilah yang tertukar. Setiap lambang diperkenalkan bersama nama besaran dan satuannya, lalu dipertahankan maknanya sampai bab berakhir.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Prosedur pada parameter kisi dan densitas teoritis bertumpu pada pakem kelompok ini: Pareto front: material tereliminasi bila kalah di semua indeks. Setiap pemakaiannya ditulis sebagai urutan langkah yang dapat diperiksa ulang oleh pembaca lain.</p>
-  <ul>
-    <li>Tulis ulang soal parameter kisi dan densitas teoritis dengan kalimat sendiri: apa datanya, apa yang dicari.</li>
-    <li>Periksa syarat berlakunya pakem pada data tersebut dan tuliskan alasan pemilihan kaidahnya di tepi pengerjaan.</li>
-    <li>Kerjakan substitusi tahap demi tahap tanpa melompat baris, jaga konsistensi satuan dan tanda pada setiap baris.</li>
-    <li>Tutup dengan uji balik: cocokkan hasil terhadap taksiran awal dan terhadap bunyi pertanyaan semula.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Satu contoh penuh membuka subbab ini: dari situasi contoh penerapan gagasan parameter kisi dan densitas teoritis diambil kasus yang memuat parameter kisi, lalu parameter kisi dan densitas teoritis dikerjakan mengikuti pakem sifat diturunkan dari struktur pada semua skala sampai diperoleh hasil yang ditafsirkan maknanya dalam situasi tersebut.</p>
-  <ul>
-    <li>Latihan meniru: selesaikan kasus sejajar dengan mengganti data parameter kisi dari contoh, tanpa mengubah urutan langkahnya.</li>
-    <li>Latihan mengubah: susun ulang kasusnya sehingga parameter kisi dan densitas teoritis harus dimulai dari besaran yang berbeda, dan jelaskan penyesuaian langkahnya.</li>
-    <li>Latihan menilai: bandingkan dua pengerjaan yang sama-sama sampai ke jawaban; tentukan mana yang alasannya sah dan tulis dasar penilaiannya.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Di sini contoh penerapan gagasan parameter kisi dan densitas teoritis dibatasi pada pokok judul subbab ini saja. Ruang subbab berikutnya ("Besaran penentu dan hubungan dasar parameter kisi dan densitas teoritis") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Sebagai subbab pembuka, parameter kisi dan densitas teoritis meletakkan bekal bagi seluruh rangkaian contoh penerapan gagasan parameter kisi dan densitas teoritis. Ke depan, hasilnya diteruskan ke "Besaran penentu dan hubungan dasar parameter kisi dan densitas teoritis", yang memakai pokok ini sebagai langkah awal pengerjaannya. Dalam susunan cabang Material dan Metalurgi, subbab ini menempati simpul yang menghubungkan contoh penerapan gagasan parameter kisi dan densitas teoritis dengan pakem indeks Ashby balok ringan-kaku: E^1/2 / rho dimaksimalkan; menguasainya membuat pakem-pakem tetangga dalam bab ini terbaca sebagai satu kesatuan.</p>
-
+  <h4>Tujuan</h4><p>Menjelaskan gaya tarik elektrostatik Coulomb antara kation positif dan anion negatif.</p>
+  <h4>Poin bahasan</h4><p>Ion dikelilingi ion berlawanan muatan ke segala arah (non-directional) dengan energi ikat tinggi. (Callister &amp; Rethwisch, 2018)</p>
+  <h4>Definisi &amp; notasi</h4><p>E_attr = -A / r; E_rep = B / r^n (dengan A = Z_1 Z_2 e² / (4 pi eps_0)).</p>
+  <h4>Rumus &amp; prosedur</h4><p>Gunakan netralitas muatan total untuk memeriksa rumus stoikiometri padatan.</p>
+  <h4>Contoh &amp; latihan</h4><p>MgO memiliki muatan ion +2/-2 sehingga energi ikatnya jauh lebih besar dari NaCl (+1/-1), membuat titik lebur MgO (~2800 °C) jauh melampaui NaCl (801 °C)! Jelaskan mengapa kristal ionik pecah saat tergeser satu bidang.</p>
+  <h4>Batas Cakupan</h4><p>Perhitungan konstanta Madelung penuh berada di fisika zat padat.</p>
+  <h4>Keterkaitan</h4><p>Menjelaskan sifat getas dan isolator keramik Bab 14.</p>
+  <h4>Kesalahan umum</h4><p>Mengira kristal ionik dapat ditempa karena ikatannya tidak berarah.</p>
   </details>
-
   <details>
-  <summary><h3>B. Besaran penentu dan hubungan dasar parameter kisi dan densitas teoritis</h3></summary>
-
+  <summary><h3>B. Ikatan kovalen dan sifat terarah</h3></summary>
+  <p><strong>Catatan:</strong> Fokus pemeriksaan subbab ini: Menjelaskan pemakaian bersama pasangan elektron dalam orbital hibrida yang sudutnya kaku.</p>
   <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan parameter kisi dan densitas teoritis secara tepat dalam rangkaian contoh penerapan gagasan parameter kisi dan densitas teoritis. Keberhasilan subbab ini tampak ketika pembaca mengerjakan ulang pokok parameter kisi tanpa membuka contoh dan mampu menyebutkan syarat yang membuat pengerjaannya sah.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok besaran penentu dalam contoh penerapan gagasan parameter kisi dan densitas teoritis</li>
-    <li>Pokok hubungan dasar parameter kisi pada subbab ini</li>
-    <li>Pokok densitas teoritis pada subbab ini</li>
-    <li>Kerangka: sifat diturunkan dari struktur pada semua skala; kerangka kerja terkait: struktur BCC, FCC, HCP memberi sifat mekanik berbeda</li>
-    <li>Fokus bahasan: butir yang diteruskan dari pokok ini ke subbab berikutnya</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Subbab ini membuka dengan menegaskan arti parameter kisi dan densitas teoritis sebagaimana dirumuskan pakem kelompok Ilmu dan Rekayasa Material: dislokasi bergerak mudah membuat logam lunak dan ulet. Unsur istilah yang menyusunnya (parameter kisi; densitas teoritis) diurai lebih dulu, sebab kekeliruan pada contoh penerapan gagasan parameter kisi dan densitas teoritis umumnya berawal dari istilah yang tertukar. Setiap lambang diperkenalkan bersama nama besaran dan satuannya, lalu dipertahankan maknanya sampai bab berakhir.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Kaidah hitung yang mengatur parameter kisi dan densitas teoritis diringkas oleh pakem kelompok berikut: ikatan logam tak terarah; ionik dan kovalen terarah. Subbab ini menurunkan kaidah itu dari definisi, lalu memakainya dalam prosedur baku berikut.</p>
-  <ul>
-    <li>Berangkat dari definisi parameter kisi dan densitas teoritis pada label sebelumnya, tuliskan hubungan yang menghubungkan besaran diketahui dengan yang ditanyakan.</li>
-    <li>Susun data ke bentuk yang diminta kaidah (samakan satuan, rapikan tanda, kelompokkan suku sejenis bila ada).</li>
-    <li>Jalankan prosedur baris demi baris; di setiap pergantian baris, sebutkan kaidah yang dipakai agar pengerjaan dapat diaudit.</li>
-    <li>Nilai hasil dengan dua cara: taksiran kewajaran dan pengerjaan balik dari jawaban menuju data awal.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Contoh terpandu pada subbab ini menuntaskan satu kasus parameter kisi dari awal sampai akhir: rumusan soal, penerapan pakem indeks Ashby balok ringan-kaku: E^1/2 / rho dimaksimalkan pada parameter kisi dan densitas teoritis, sampai penafsiran hasil — setiap baris hitungan diberi keterangan kaidah yang sedang dipakai.</p>
-  <ul>
-    <li>Kerjakan soal dengan pola contoh tetapi data parameter kisi yang baru; kunci hanya memuat hasil akhir, jadi langkah harus ditulis lengkap.</li>
-    <li>Buat satu soal setara tentang parameter kisi dan densitas teoritis dari konteks bab ini, tukarkan dengan pembaca lain, dan nilai pengerjaannya memakai daftar periksa subbab ini.</li>
-    <li>Tutup subbab dengan satu soal campuran yang memadukan subbab ini dengan subbab sebelumnya dalam bab yang sama.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Ruang lingkup subbab ini ialah pokok judulnya di dalam contoh penerapan gagasan parameter kisi dan densitas teoritis. Ruang subbab sebelumnya ("Pengertian parameter kisi dan densitas teoritis dan kedudukannya dalam bab ini") dan subbab berikutnya ("Mekanisme parameter kisi dan densitas teoritis langkah demi langkah") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Pengertian parameter kisi dan densitas teoritis dan kedudukannya dalam bab ini" sebagai bekal masuk; tanpa bekal itu, parameter kisi dan densitas teoritis kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Mekanisme parameter kisi dan densitas teoritis langkah demi langkah", yang memakai pokok ini sebagai langkah awal pengerjaannya. Kedudukan subbab ini pada cabang Material dan Metalurgi ditopang oleh pakem Pareto front: material tereliminasi bila kalah di semua indeks; dari simpul itulah jalur belajar diteruskan ke pokok lain yang memakai hasil parameter kisi dan densitas teoritis sebagai bahan mentahnya.</p>
-
-  <h4>Kesalahan umum</h4>
-  <p>Notasi pada parameter kisi dan densitas teoritis rawan disalahbaca ketika lambang yang sama dipakai untuk dua makna berbeda saat konteksnya bergeser di dalam contoh penerapan gagasan parameter kisi dan densitas teoritis. Subbab ini menegaskan kembali arti tiap lambang saat pertama muncul, menekankan pakem ikatan logam tak terarah; ionik dan kovalen terarah, dan menutup dengan daftar kekeliruan tulis yang wajib dihindari pembaca.</p>
-
+  <h4>Tujuan</h4><p>Menjelaskan pemakaian bersama pasangan elektron dalam orbital hibrida yang sudutnya kaku.</p>
+  <h4>Poin bahasan</h4><p>Keterarahan sudut (directional) menciptakan jaringan ruang sangat kaku seperti intan dan silikon. (Askeland &amp; Wright, 2016)</p>
+  <h4>Definisi &amp; notasi</h4><p>Karbon hibridisasi sp³ membentuk sudut tetrahedral 109,5° dengan 4 ikatan kuat.</p>
+  <h4>Rumus &amp; prosedur</h4><p>Identifikasi jumlah elektron valensi untuk menentukan jumlah ikatan kovalen tetangga (aturan 8-N).</p>
+  <h4>Contoh &amp; latihan</h4><p>Intan murni hanya punya ikatan kovalen sp³ sehingga luar biasa keras dan memiliki konduktivitas termal tinggi (lewat getaran fonon), tetapi bersifat isolator listrik karena elektron terkunci rapat. Bandingkan dengan grafit sp².</p>
+  <h4>Batas Cakupan</h4><p>Perhitungan orbital molekul LCAO di luar lingkup pengantar.</p>
+  <h4>Keterkaitan</h4><p>Dasar rantai polimer Bab 11.</p>
+  <h4>Kesalahan umum</h4><p>Menganggap ikatan kovalen tidak kuat karena banyak polimer bertitik lebur rendah (yang sebenarnya putus adalah ikatan sekunder antar-rantai!).</p>
   </details>
-
   <details>
-  <summary><h3>C. Mekanisme parameter kisi dan densitas teoritis langkah demi langkah</h3></summary>
-
+  <summary><h3>C. Ikatan logam dan lautan elektron bebas</h3></summary>
+  <p><strong>Catatan:</strong> Fokus pemeriksaan subbab ini: Menjelaskan mengapa elektron valensi terdelokalisasi menghasilkan sifat ulet dan konduktor unggulan.</p>
   <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan parameter kisi dan densitas teoritis secara tepat dalam rangkaian contoh penerapan gagasan parameter kisi dan densitas teoritis. Tujuan ini terukur dari langkah tertulis yang lengkap pada soal setara mengenai parameter kisi — bukan dari jawaban akhir yang ditebak tanpa alasan.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok mekanisme parameter kisi dalam contoh penerapan gagasan parameter kisi dan densitas teoritis</li>
-    <li>Pokok densitas teoritis langkah demi langkah pada subbab ini</li>
-    <li>Kerangka: indeks Ashby balok ringan-kaku: E^1/2 / rho dimaksimalkan; dimensi hitung terkait: ikatan logam tak terarah; ionik dan kovalen terarah</li>
-    <li>Fokus bahasan: besaran penentu hasil pada pokok ini</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Subbab ini membuka dengan menegaskan arti parameter kisi dan densitas teoritis sebagaimana dirumuskan pakem kelompok Ilmu dan Rekayasa Material: indeks Ashby balok ringan-kaku: E^1/2 / rho dimaksimalkan. Pembaca dikenalkan pada kosakata pokoknya — parameter kisi; densitas teoritis — beserta notasi penulisannya sebelum masuk ke pengerjaan. Bila satu lambang muncul dalam dua konteks di contoh penerapan gagasan parameter kisi dan densitas teoritis, perbedaannya ditandai secara eksplisit agar tidak terbawa keliru ke subbab berikutnya.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Kaidah hitung yang mengatur parameter kisi dan densitas teoritis diringkas oleh pakem kelompok berikut: peta Ashby membandingkan keluarga material sepintas. Subbab ini menurunkan kaidah itu dari definisi, lalu memakainya dalam prosedur baku berikut.</p>
-  <ul>
-    <li>Berangkat dari definisi parameter kisi dan densitas teoritis pada label sebelumnya, tuliskan hubungan yang menghubungkan besaran diketahui dengan yang ditanyakan.</li>
-    <li>Susun data ke bentuk yang diminta kaidah (samakan satuan, rapikan tanda, kelompokkan suku sejenis bila ada).</li>
-    <li>Jalankan prosedur baris demi baris; di setiap pergantian baris, sebutkan kaidah yang dipakai agar pengerjaan dapat diaudit.</li>
-    <li>Nilai hasil dengan dua cara: taksiran kewajaran dan pengerjaan balik dari jawaban menuju data awal.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Contoh terpandu pada subbab ini menuntaskan satu kasus parameter kisi dari awal sampai akhir: rumusan soal, penerapan pakem struktur BCC, FCC, HCP memberi sifat mekanik berbeda pada parameter kisi dan densitas teoritis, sampai penafsiran hasil — setiap baris hitungan diberi keterangan kaidah yang sedang dipakai.</p>
-  <ul>
-    <li>Kerjakan soal dengan pola contoh tetapi data parameter kisi yang baru; kunci hanya memuat hasil akhir, jadi langkah harus ditulis lengkap.</li>
-    <li>Buat satu soal setara tentang parameter kisi dan densitas teoritis dari konteks bab ini, tukarkan dengan pembaca lain, dan nilai pengerjaannya memakai daftar periksa subbab ini.</li>
-    <li>Tutup subbab dengan satu soal campuran yang memadukan subbab ini dengan subbab sebelumnya dalam bab yang sama.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Ruang lingkup subbab ini ialah pokok judulnya di dalam contoh penerapan gagasan parameter kisi dan densitas teoritis. Ruang subbab sebelumnya ("Besaran penentu dan hubungan dasar parameter kisi dan densitas teoritis") dan subbab berikutnya ("Pertanyaan terbuka terkait parameter kisi dan densitas teoritis") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Besaran penentu dan hubungan dasar parameter kisi dan densitas teoritis" sebagai bekal masuk; tanpa bekal itu, parameter kisi dan densitas teoritis kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Pertanyaan terbuka terkait parameter kisi dan densitas teoritis", yang memakai pokok ini sebagai langkah awal pengerjaannya. Kedudukan subbab ini pada cabang Material dan Metalurgi ditopang oleh pakem Pareto front: material tereliminasi bila kalah di semua indeks; dari simpul itulah jalur belajar diteruskan ke pokok lain yang memakai hasil parameter kisi dan densitas teoritis sebagai bahan mentahnya.</p>
-
-  <h4>Kesalahan umum</h4>
-  <p>Notasi pada parameter kisi dan densitas teoritis rawan disalahbaca ketika lambang yang sama dipakai untuk dua makna berbeda saat konteksnya bergeser di dalam contoh penerapan gagasan parameter kisi dan densitas teoritis. Subbab ini menegaskan kembali arti tiap lambang saat pertama muncul, menekankan pakem peta Ashby membandingkan keluarga material sepintas, dan menutup dengan daftar kekeliruan tulis yang wajib dihindari pembaca.</p>
-
+  <h4>Tujuan</h4><p>Menjelaskan mengapa elektron valensi terdelokalisasi menghasilkan sifat ulet dan konduktor unggulan.</p>
+  <h4>Poin bahasan</h4><p>Awan elektron negatif menyatukan kisi ion positif tanpa arah sudut kaku sehingga bidang atom mudah bergeser! (Callister &amp; Rethwisch, 2018)</p>
+  <h4>Definisi &amp; notasi</h4><p>Energi ikat tipikal logam: ~68 kJ/mol (Hg) hingga ~850 kJ/mol (W).</p>
+  <h4>Rumus &amp; prosedur</h4><p>Hubungkan kekuatan awan elektron terhadap titik lebur logam transisi.</p>
+  <h4>Contoh &amp; latihan</h4><p>Tungsten (W) bertitik lebur 3422 °C berkat kontribusi elektron d dalam ikatan logam, sementara natrium (Na) lunak dan meleleh di 98 °C dengan hanya 1 elektron s. Jelaskan mengapa logam tetap menyatu saat ditekuk.</p>
+  <h4>Batas Cakupan</h4><p>Teori pita energi Bloch dibahas singkat pada Bab 14.</p>
+  <h4>Keterkaitan</h4><p>Alasan fundamental struktur FCC/BCC/HCP Bab 6.</p>
+  <h4>Kesalahan umum</h4><p>Mengira atom logam memindahkan elektron tetap dari satu ion ke ion lain seperti garam.</p>
   </details>
-
   <details>
-  <summary><h3>D. Pertanyaan terbuka terkait parameter kisi dan densitas teoritis</h3></summary>
-
+  <summary><h3>D. Perbandingan energi ikat dan titik lebur</h3></summary>
+  <p><strong>Catatan:</strong> Fokus pemeriksaan subbab ini: Menyandingkan orde besaran energi ikat (kJ/mol) dari ketiga ikatan primer terhadap sifat makro.</p>
   <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan parameter kisi dan densitas teoritis secara tepat dalam rangkaian contoh penerapan gagasan parameter kisi dan densitas teoritis. Pembaca dinyatakan tuntas bila sanggup memeriksa kewajaran hasil parameter kisi dan menunjukkan letak kekeliruan pada pengerjaan yang sengaja dibuat menyimpang.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok pertanyaan terbuka terkait parameter kisi dalam contoh penerapan gagasan parameter kisi dan densitas teoritis</li>
-    <li>Pokok densitas teoritis pada subbab ini</li>
-    <li>Kerangka: ikatan logam tak terarah; ionik dan kovalen terarah; dimensi hitung terkait: Pareto front: material tereliminasi bila kalah di semua indeks</li>
-    <li>Fokus bahasan: bagian pembentuknya beserta hubungan antarunsur</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Pengertian pokok yang dikunci di subbab ini ialah parameter kisi dan densitas teoritis, dibaca persis dalam pakem kelompok Ilmu dan Rekayasa Material: indeks Ashby balok ringan-kaku: E^1/2 / rho dimaksimalkan. Unsur istilah yang menyusunnya (parameter kisi; densitas teoritis) diurai lebih dulu, sebab kekeliruan pada contoh penerapan gagasan parameter kisi dan densitas teoritis umumnya berawal dari istilah yang tertukar. Setiap lambang diperkenalkan bersama nama besaran dan satuannya, lalu dipertahankan maknanya sampai bab berakhir.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Rumus tumpuan subbab ini adalah pakem kelompok berikut: sifat diturunkan dari struktur pada semua skala. Hubungan itu dipakai hanya setelah syarat pada data terpenuhi, bukan dihafal lepas dari konteks parameter kisi dan densitas teoritis.</p>
-  <ul>
-    <li>Catat besaran yang diketahui dan yang ditanyakan pada parameter kisi dan densitas teoritis, lengkap dengan satuan dan tandanya.</li>
-    <li>Tentukan kaidah dari pakem di atas yang syaratnya cocok dengan data; bila syaratnya tidak terpenuhi, kembali ke definisi pada label sebelumnya.</li>
-    <li>Ganti nilai ke dalam rumus selangkah demi selangkah — satu baris untuk satu operasi — supaya titik kekeliruan mudah dilacak.</li>
-    <li>Periksa hasil dengan taksiran kasar dan dengan memasukkannya kembali ke hubungan awal; hasil baru diterima bila kedua pemeriksaan itu lolos.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Contoh yang dikerjakan sampai tuntas memakai sebuah soal terstruktur tentang contoh penerapan gagasan parameter kisi dan densitas teoritis yang memuat parameter kisi: diketahui dan ditanyakan ditulis lebih dulu, pakem ikatan logam tak terarah; ionik dan kovalen terarah diterapkan pada parameter kisi dan densitas teoritis baris demi baris disertai alasan tiap langkah, dan hasil akhirnya ditafsirkan kembali ke bunyi soal — tidak berhenti pada angka.</p>
-  <ul>
-    <li>Soal tiruan: kerjakan kembali contoh dengan data pada parameter kisi diganti; selesaikan sebelum membuka pembahasan.</li>
-    <li>Soal ubahan: tukar besaran yang ditanyakan pada parameter kisi dan densitas teoritis, lalu tunjukkan langkah mana yang berubah karenanya.</li>
-    <li>Soal penalaran: periksa pengerjaan teman yang disediakan di subbab ini, temukan baris pertamanya yang keliru, dan perbaiki dengan alasan tertulis.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Ruang lingkup subbab ini ialah pokok judulnya di dalam contoh penerapan gagasan parameter kisi dan densitas teoritis. Ruang subbab sebelumnya ("Mekanisme parameter kisi dan densitas teoritis langkah demi langkah") dan subbab berikutnya ("Sejarah singkat pemahaman tentang parameter kisi dan densitas teoritis") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Mekanisme parameter kisi dan densitas teoritis langkah demi langkah" sebagai bekal masuk; tanpa bekal itu, parameter kisi dan densitas teoritis kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Sejarah singkat pemahaman tentang parameter kisi dan densitas teoritis", yang memakai pokok ini sebagai langkah awal pengerjaannya. Pada peta cabang Material dan Metalurgi, pokok ini bertumpu pada pakem Pareto front: material tereliminasi bila kalah di semua indeks dan menjadi prasyarat membaca pakem lain dalam bab yang sama.</p>
-
+  <h4>Tujuan</h4><p>Menyandingkan orde besaran energi ikat (kJ/mol) dari ketiga ikatan primer terhadap sifat makro.</p>
+  <h4>Poin bahasan</h4><p>Energi ikat tinggi hampir selalu sejalan dengan titik lebur tinggi dan ekspansi termal kecil. (Askeland &amp; Wright, 2016)</p>
+  <h4>Definisi &amp; notasi</h4><p>Ionik: ~600-1500 kJ/mol; Kovalen: ~150-700 kJ/mol; Logam: ~70-850 kJ/mol.</p>
+  <h4>Rumus &amp; prosedur</h4><p>Buat tabel perbandingan tiga ikatan untuk menduga respons suhu bahan.</p>
+  <h4>Contoh &amp; latihan</h4><p>SiC (kovalen, T_m≈2700 °C) dan Al2O3 (ionik-kovalen, T_m≈2050 °C) jauh melampaui titik lebur aluminium (660 °C). Bandingkan pula kekerasan ketiganya.</p>
+  <h4>Batas Cakupan</h4><p>Terdapat pengecualian ikatan campuran logam ringan.</p>
+  <h4>Keterkaitan</h4><p>Melengkapi peta energi Bab 1E.</p>
+  <h4>Kesalahan umum</h4><p>Menghafal titik lebur tanpa memahami hubungan langsungnya ke energi ikat.</p>
   </details>
-
   <details>
-  <summary><h3>E. Sejarah singkat pemahaman tentang parameter kisi dan densitas teoritis</h3></summary>
-
+  <summary><h3>E. Ikatan campuran dalam material teknik nyata</h3></summary>
+  <p><strong>Catatan:</strong> Fokus pemeriksaan subbab ini: Menunjukkan contoh bahan nyata yang memadukan dua jenis ikatan sekaligus.</p>
   <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan parameter kisi dan densitas teoritis secara tepat dalam rangkaian contoh penerapan gagasan parameter kisi dan densitas teoritis. Pada akhir subbab, pembaca sanggup membedakan parameter kisi dari densitas teoritis dan memilih pendekatan yang tepat untuk masing-masing di dalam contoh penerapan gagasan parameter kisi dan densitas teoritis.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok sejarah singkat pemahaman tentang parameter kisi dalam contoh penerapan gagasan parameter kisi dan densitas teoritis</li>
-    <li>Pokok densitas teoritis pada subbab ini</li>
-    <li>Kerangka: ikatan logam tak terarah; ionik dan kovalen terarah; kerangka kerja terkait: struktur BCC, FCC, HCP memberi sifat mekanik berbeda</li>
-    <li>Fokus bahasan: kesalahan tafsir yang paling sering muncul pada pokok ini</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Subbab ini membuka dengan menegaskan arti parameter kisi dan densitas teoritis sebagaimana dirumuskan pakem kelompok Ilmu dan Rekayasa Material: peta Ashby membandingkan keluarga material sepintas. Istilah penyusunnya — parameter kisi; densitas teoritis — didefinisikan satu per satu sebelum dipakai, dan istilah yang mirip tetapi berlainan makna ditegaskan batasnya terhadap pokok tetangga di dalam contoh penerapan gagasan parameter kisi dan densitas teoritis. Notasi serta singkatan ditulis lengkap saat pertama kali muncul (nama besaran, simbol, dan satuannya bila ada), kemudian dipakai secara konsisten sampai akhir bab; lambang yang sama tidak dibiarkan bergeser arti antar subbab.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Kaidah hitung yang mengatur parameter kisi dan densitas teoritis diringkas oleh pakem kelompok berikut: indeks Ashby balok ringan-kaku: E^1/2 / rho dimaksimalkan. Subbab ini menurunkan kaidah itu dari definisi, lalu memakainya dalam prosedur baku berikut.</p>
-  <ul>
-    <li>Berangkat dari definisi parameter kisi dan densitas teoritis pada label sebelumnya, tuliskan hubungan yang menghubungkan besaran diketahui dengan yang ditanyakan.</li>
-    <li>Susun data ke bentuk yang diminta kaidah (samakan satuan, rapikan tanda, kelompokkan suku sejenis bila ada).</li>
-    <li>Jalankan prosedur baris demi baris; di setiap pergantian baris, sebutkan kaidah yang dipakai agar pengerjaan dapat diaudit.</li>
-    <li>Nilai hasil dengan dua cara: taksiran kewajaran dan pengerjaan balik dari jawaban menuju data awal.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Contoh terpandu pada subbab ini menuntaskan satu kasus parameter kisi dari awal sampai akhir: rumusan soal, penerapan pakem Pareto front: material tereliminasi bila kalah di semua indeks pada parameter kisi dan densitas teoritis, sampai penafsiran hasil — setiap baris hitungan diberi keterangan kaidah yang sedang dipakai.</p>
-  <ul>
-    <li>Kerjakan soal dengan pola contoh tetapi data parameter kisi yang baru; kunci hanya memuat hasil akhir, jadi langkah harus ditulis lengkap.</li>
-    <li>Buat satu soal setara tentang parameter kisi dan densitas teoritis dari konteks bab ini, tukarkan dengan pembaca lain, dan nilai pengerjaannya memakai daftar periksa subbab ini.</li>
-    <li>Tutup subbab dengan satu soal campuran yang memadukan subbab ini dengan subbab sebelumnya dalam bab yang sama.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Di sini contoh penerapan gagasan parameter kisi dan densitas teoritis dibatasi pada pokok judul subbab ini saja. Ruang subbab sebelumnya ("Pertanyaan terbuka terkait parameter kisi dan densitas teoritis") dan subbab berikutnya ("Perbandingan dengan pendekatan lain dalam parameter kisi dan densitas teoritis") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Pertanyaan terbuka terkait parameter kisi dan densitas teoritis" sebagai bekal masuk; tanpa bekal itu, parameter kisi dan densitas teoritis kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Perbandingan dengan pendekatan lain dalam parameter kisi dan densitas teoritis", yang memakai pokok ini sebagai langkah awal pengerjaannya. Kedudukan subbab ini pada cabang Material dan Metalurgi ditopang oleh pakem struktur BCC, FCC, HCP memberi sifat mekanik berbeda; dari simpul itulah jalur belajar diteruskan ke pokok lain yang memakai hasil parameter kisi dan densitas teoritis sebagai bahan mentahnya.</p>
-
+  <h4>Tujuan</h4><p>Menunjukkan contoh bahan nyata yang memadukan dua jenis ikatan sekaligus.</p>
+  <h4>Poin bahasan</h4><p>Grafit (kovalen dalam lembar + van der Waals antar lembar) dan banyak keramik oksida (ionik + kovalen). (Callister &amp; Rethwisch, 2018)</p>
+  <h4>Definisi &amp; notasi</h4><p>Anisotropi ekstrem muncul bila satu arah memakai ikatan kuat dan arah tegak lurus memakai ikatan lemah.</p>
+  <h4>Rumus &amp; prosedur</h4><p>Periksa jenis ikatan di tiap arah sumbu untuk memahami pelumas padat atau sifat belah kristal.</p>
+  <h4>Contoh &amp; latihan</h4><p>Grafit tahan panas tinggi berkat ikatan kovalen kuat di dalam bidang heksagonalnya, sekaligus licin dipakai sebagai pelumas kering karena lembarnya mudah tergelincir! Jelaskan kasus serupa pada polimer.</p>
+  <h4>Batas Cakupan</h4><p>Tidak membahas kristal cair.</p>
+  <h4>Keterkaitan</h4><p>Penutup ikatan primer sebelum ikatan sekunder Bab 4.</p>
+  <h4>Kesalahan umum</h4><p>Mengasumsikan satu jenis padatan selalu hanya memiliki tepat satu tipe ikatan.</p>
   </details>
-
-  <details>
-  <summary><h3>F. Perbandingan dengan pendekatan lain dalam parameter kisi dan densitas teoritis</h3></summary>
-
-  <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan parameter kisi dan densitas teoritis secara tepat dalam rangkaian contoh penerapan gagasan parameter kisi dan densitas teoritis. Pembaca dinyatakan tuntas bila sanggup memeriksa kewajaran hasil parameter kisi dan menunjukkan letak kekeliruan pada pengerjaan yang sengaja dibuat menyimpang.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok perbandingan dengan pendekatan lain dalam parameter kisi dalam contoh penerapan gagasan parameter kisi dan densitas teoritis</li>
-    <li>Pokok densitas teoritis pada subbab ini</li>
-    <li>Kerangka: peta Ashby membandingkan keluarga material sepintas; kerangka kerja terkait: Pareto front: material tereliminasi bila kalah di semua indeks</li>
-    <li>Fokus bahasan: besaran penentu hasil pada pokok ini</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Subbab ini membuka dengan menegaskan arti parameter kisi dan densitas teoritis sebagaimana dirumuskan pakem kelompok Ilmu dan Rekayasa Material: ikatan logam tak terarah; ionik dan kovalen terarah. Pembaca dikenalkan pada kosakata pokoknya — parameter kisi; densitas teoritis — beserta notasi penulisannya sebelum masuk ke pengerjaan. Bila satu lambang muncul dalam dua konteks di contoh penerapan gagasan parameter kisi dan densitas teoritis, perbedaannya ditandai secara eksplisit agar tidak terbawa keliru ke subbab berikutnya.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Kaidah hitung yang mengatur parameter kisi dan densitas teoritis diringkas oleh pakem kelompok berikut: peta Ashby membandingkan keluarga material sepintas. Subbab ini menurunkan kaidah itu dari definisi, lalu memakainya dalam prosedur baku berikut.</p>
-  <ul>
-    <li>Berangkat dari definisi parameter kisi dan densitas teoritis pada label sebelumnya, tuliskan hubungan yang menghubungkan besaran diketahui dengan yang ditanyakan.</li>
-    <li>Susun data ke bentuk yang diminta kaidah (samakan satuan, rapikan tanda, kelompokkan suku sejenis bila ada).</li>
-    <li>Jalankan prosedur baris demi baris; di setiap pergantian baris, sebutkan kaidah yang dipakai agar pengerjaan dapat diaudit.</li>
-    <li>Nilai hasil dengan dua cara: taksiran kewajaran dan pengerjaan balik dari jawaban menuju data awal.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Contoh terpandu pada subbab ini menuntaskan satu kasus parameter kisi dari awal sampai akhir: rumusan soal, penerapan pakem struktur BCC, FCC, HCP memberi sifat mekanik berbeda pada parameter kisi dan densitas teoritis, sampai penafsiran hasil — setiap baris hitungan diberi keterangan kaidah yang sedang dipakai.</p>
-  <ul>
-    <li>Kerjakan soal dengan pola contoh tetapi data parameter kisi yang baru; kunci hanya memuat hasil akhir, jadi langkah harus ditulis lengkap.</li>
-    <li>Buat satu soal setara tentang parameter kisi dan densitas teoritis dari konteks bab ini, tukarkan dengan pembaca lain, dan nilai pengerjaannya memakai daftar periksa subbab ini.</li>
-    <li>Tutup subbab dengan satu soal campuran yang memadukan subbab ini dengan subbab sebelumnya dalam bab yang sama.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Di sini contoh penerapan gagasan parameter kisi dan densitas teoritis dibatasi pada pokok judul subbab ini saja. Ruang subbab sebelumnya ("Sejarah singkat pemahaman tentang parameter kisi dan densitas teoritis") dan subbab berikutnya ("Sintesis sementara mengenai parameter kisi dan densitas teoritis") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Sejarah singkat pemahaman tentang parameter kisi dan densitas teoritis" sebagai bekal masuk; tanpa bekal itu, parameter kisi dan densitas teoritis kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Sintesis sementara mengenai parameter kisi dan densitas teoritis", yang memakai pokok ini sebagai langkah awal pengerjaannya. Kedudukan subbab ini pada cabang Material dan Metalurgi ditopang oleh pakem Pareto front: material tereliminasi bila kalah di semua indeks; dari simpul itulah jalur belajar diteruskan ke pokok lain yang memakai hasil parameter kisi dan densitas teoritis sebagai bahan mentahnya.</p>
-
-  </details>
-
-  <details>
-  <summary><h3>G. Sintesis sementara mengenai parameter kisi dan densitas teoritis</h3></summary>
-
-  <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan parameter kisi dan densitas teoritis secara tepat dalam rangkaian contoh penerapan gagasan parameter kisi dan densitas teoritis. Tujuan ini terukur dari langkah tertulis yang lengkap pada soal setara mengenai parameter kisi — bukan dari jawaban akhir yang ditebak tanpa alasan.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok sintesis sementara mengenai parameter kisi dalam contoh penerapan gagasan parameter kisi dan densitas teoritis</li>
-    <li>Pokok densitas teoritis pada subbab ini</li>
-    <li>Kerangka: struktur BCC, FCC, HCP memberi sifat mekanik berbeda; dimensi hitung terkait: peta Ashby membandingkan keluarga material sepintas</li>
-    <li>Fokus bahasan: kesalahan tafsir yang paling sering muncul pada pokok ini</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Subbab ini membuka dengan menegaskan arti parameter kisi dan densitas teoritis sebagaimana dirumuskan pakem kelompok Ilmu dan Rekayasa Material: dislokasi bergerak mudah membuat logam lunak dan ulet. Unsur istilah yang menyusunnya (parameter kisi; densitas teoritis) diurai lebih dulu, sebab kekeliruan pada contoh penerapan gagasan parameter kisi dan densitas teoritis umumnya berawal dari istilah yang tertukar. Setiap lambang diperkenalkan bersama nama besaran dan satuannya, lalu dipertahankan maknanya sampai bab berakhir.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Kaidah hitung yang mengatur parameter kisi dan densitas teoritis diringkas oleh pakem kelompok berikut: indeks Ashby balok ringan-kaku: E^1/2 / rho dimaksimalkan. Subbab ini menurunkan kaidah itu dari definisi, lalu memakainya dalam prosedur baku berikut.</p>
-  <ul>
-    <li>Berangkat dari definisi parameter kisi dan densitas teoritis pada label sebelumnya, tuliskan hubungan yang menghubungkan besaran diketahui dengan yang ditanyakan.</li>
-    <li>Susun data ke bentuk yang diminta kaidah (samakan satuan, rapikan tanda, kelompokkan suku sejenis bila ada).</li>
-    <li>Jalankan prosedur baris demi baris; di setiap pergantian baris, sebutkan kaidah yang dipakai agar pengerjaan dapat diaudit.</li>
-    <li>Nilai hasil dengan dua cara: taksiran kewajaran dan pengerjaan balik dari jawaban menuju data awal.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Contoh terpandu pada subbab ini menuntaskan satu kasus parameter kisi dari awal sampai akhir: rumusan soal, penerapan pakem ikatan logam tak terarah; ionik dan kovalen terarah pada parameter kisi dan densitas teoritis, sampai penafsiran hasil — setiap baris hitungan diberi keterangan kaidah yang sedang dipakai.</p>
-  <ul>
-    <li>Kerjakan soal dengan pola contoh tetapi data parameter kisi yang baru; kunci hanya memuat hasil akhir, jadi langkah harus ditulis lengkap.</li>
-    <li>Buat satu soal setara tentang parameter kisi dan densitas teoritis dari konteks bab ini, tukarkan dengan pembaca lain, dan nilai pengerjaannya memakai daftar periksa subbab ini.</li>
-    <li>Tutup subbab dengan satu soal campuran yang memadukan subbab ini dengan subbab sebelumnya dalam bab yang sama.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Ruang lingkup subbab ini ialah pokok judulnya di dalam contoh penerapan gagasan parameter kisi dan densitas teoritis. Ruang subbab sebelumnya ("Perbandingan dengan pendekatan lain dalam parameter kisi dan densitas teoritis") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Perbandingan dengan pendekatan lain dalam parameter kisi dan densitas teoritis" sebagai bekal masuk; tanpa bekal itu, parameter kisi dan densitas teoritis kehilangan titik berangkatnya. Sebagai subbab penutup bab, pokok ini merangkum bekal contoh penerapan gagasan parameter kisi dan densitas teoritis untuk dipakai pada bab berikutnya, "Mekanisme di balik keelektronegatifan dan polaritas ikatan". Kedudukan subbab ini pada cabang Material dan Metalurgi ditopang oleh pakem struktur BCC, FCC, HCP memberi sifat mekanik berbeda; dari simpul itulah jalur belajar diteruskan ke pokok lain yang memakai hasil parameter kisi dan densitas teoritis sebagai bahan mentahnya.</p>
-
-  </details>
-
 </details>
 
 <details>
-<summary><h2>Bab 4: Mekanisme di balik keelektronegatifan dan polaritas ikatan</h2></summary>
-
-<p><em>Konteks bab:</em> Bab ini berada dalam buku "Atom, Ikatan, dan Kristal: Fondasi Semua Sifat Material" (Bidang Teknik Mesin, cabang Material dan Metalurgi, kelompok Ilmu dan Rekayasa Material). Isi bab bergerak melalui pengertian keelektronegatifan dan polaritas ikatan dan kedudukannya dalam bab ini; Besaran penentu dan hubungan dasar keelektronegatifan dan polaritas ikatan; Batas keabsahan dan kegagalan model keelektronegatifan dan polaritas ikatan; Sejarah singkat pemahaman tentang keelektronegatifan dan polaritas ikatan. Uraian lengkapnya mengikuti Batas Cakupan buku yang tertulis pada awal berkas, dengan mekanisme di balik keelektronegatifan dan polaritas ikatan sebagai benang merah bahasannya.</p>
-
+<summary><h2>Bab 4: Ikatan Sekunder (van der Waals dan Hidrogen)</h2></summary>
+<p><strong>Catatan:</strong> Mengurai interaksi lemah antar-molekul yang mengatur sifat polimer, air, dan gas mulia.</p>
   <details>
-  <summary><h3>A. Pengertian keelektronegatifan dan polaritas ikatan dan kedudukannya dalam bab ini</h3></summary>
-
+  <summary><h3>A. Dipol terinduksi dan gaya dispersi London</h3></summary>
+  <p><strong>Catatan:</strong> Fokus pemeriksaan subbab ini: Menjelaskan gaya tarik lemah sementara akibat fluktuasi acak awan elektron.</p>
   <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan keelektronegatifan dan polaritas ikatan secara tepat dalam rangkaian mekanisme di balik keelektronegatifan dan polaritas ikatan. Keberhasilan subbab ini tampak ketika pembaca mengerjakan ulang pokok keelektronegatifan tanpa membuka contoh dan mampu menyebutkan syarat yang membuat pengerjaannya sah.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok pengertian keelektronegatifan dalam mekanisme di balik keelektronegatifan dan polaritas ikatan</li>
-    <li>Pokok polaritas ikatan pada subbab ini</li>
-    <li>Pokok kedudukannya dalam bab ini pada subbab ini</li>
-    <li>Kerangka: dislokasi bergerak mudah membuat logam lunak dan ulet; kerangka kerja terkait: indeks Ashby balok ringan-kaku: E^1/2 / rho dimaksimalkan</li>
-    <li>Fokus bahasan: besaran penentu hasil pada pokok ini</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Definisi kerja yang dipakai sejak subbab ini: keelektronegatifan dan polaritas ikatan dipahami mengikuti pakem kelompok Ilmu dan Rekayasa Material — ikatan logam tak terarah; ionik dan kovalen terarah. Istilah penyusunnya — keelektronegatifan; polaritas ikatan — didefinisikan satu per satu sebelum dipakai, dan istilah yang mirip tetapi berlainan makna ditegaskan batasnya terhadap pokok tetangga di dalam mekanisme di balik keelektronegatifan dan polaritas ikatan. Notasi serta singkatan ditulis lengkap saat pertama kali muncul (nama besaran, simbol, dan satuannya bila ada), kemudian dipakai secara konsisten sampai akhir bab; lambang yang sama tidak dibiarkan bergeser arti antar subbab.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Prosedur pada keelektronegatifan dan polaritas ikatan bertumpu pada pakem kelompok ini: dislokasi bergerak mudah membuat logam lunak dan ulet. Setiap pemakaiannya ditulis sebagai urutan langkah yang dapat diperiksa ulang oleh pembaca lain.</p>
-  <ul>
-    <li>Tulis ulang soal keelektronegatifan dan polaritas ikatan dengan kalimat sendiri: apa datanya, apa yang dicari.</li>
-    <li>Periksa syarat berlakunya pakem pada data tersebut dan tuliskan alasan pemilihan kaidahnya di tepi pengerjaan.</li>
-    <li>Kerjakan substitusi tahap demi tahap tanpa melompat baris, jaga konsistensi satuan dan tanda pada setiap baris.</li>
-    <li>Tutup dengan uji balik: cocokkan hasil terhadap taksiran awal dan terhadap bunyi pertanyaan semula.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Satu contoh penuh membuka subbab ini: dari situasi mekanisme di balik keelektronegatifan dan polaritas ikatan diambil kasus yang memuat keelektronegatifan, lalu keelektronegatifan dan polaritas ikatan dikerjakan mengikuti pakem struktur BCC, FCC, HCP memberi sifat mekanik berbeda sampai diperoleh hasil yang ditafsirkan maknanya dalam situasi tersebut.</p>
-  <ul>
-    <li>Latihan meniru: selesaikan kasus sejajar dengan mengganti data keelektronegatifan dari contoh, tanpa mengubah urutan langkahnya.</li>
-    <li>Latihan mengubah: susun ulang kasusnya sehingga keelektronegatifan dan polaritas ikatan harus dimulai dari besaran yang berbeda, dan jelaskan penyesuaian langkahnya.</li>
-    <li>Latihan menilai: bandingkan dua pengerjaan yang sama-sama sampai ke jawaban; tentukan mana yang alasannya sah dan tulis dasar penilaiannya.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Subbab ini hanya membahas pokok pada judulnya dalam mekanisme di balik keelektronegatifan dan polaritas ikatan. Ruang subbab berikutnya ("Besaran penentu dan hubungan dasar keelektronegatifan dan polaritas ikatan") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Sebagai subbab pembuka, keelektronegatifan dan polaritas ikatan meletakkan bekal bagi seluruh rangkaian mekanisme di balik keelektronegatifan dan polaritas ikatan. Ke depan, hasilnya diteruskan ke "Besaran penentu dan hubungan dasar keelektronegatifan dan polaritas ikatan", yang memakai pokok ini sebagai langkah awal pengerjaannya. Dalam susunan cabang Material dan Metalurgi, subbab ini menempati simpul yang menghubungkan mekanisme di balik keelektronegatifan dan polaritas ikatan dengan pakem peta Ashby membandingkan keluarga material sepintas; menguasainya membuat pakem-pakem tetangga dalam bab ini terbaca sebagai satu kesatuan.</p>
-
+  <h4>Tujuan</h4><p>Menjelaskan gaya tarik lemah sementara akibat fluktuasi acak awan elektron.</p>
+  <h4>Poin bahasan</h4><p>Meski kecil (~1-10 kJ/mol), penjumlahan gaya ini di sepanjang rantai polimer panjang menjadi signifikan! (Callister &amp; Rethwisch, 2018)</p>
+  <h4>Definisi &amp; notasi</h4><p>Energi interaksi London meluruh cepat sebanding 1/r^6.</p>
+  <h4>Rumus &amp; prosedur</h4><p>Perkirakan kenaikan titik didih seiring bertambahnya massa molekul (luas kontak).</p>
+  <h4>Contoh &amp; latihan</h4><p>Gas metana (CH4) mudah menguap pada -161 °C, tetapi rantai panjang polietilena (CH2)_n berupa padatan liat di suhu ruang karena ribuan interaksi van der Waals bekerja serentak! Jelaskan efek panjang rantai.</p>
+  <h4>Batas Cakupan</h4><p>Tidak dibahas gaya Casimir kuantum.</p>
+  <h4>Keterkaitan</h4><p>Penting untuk memahami titik lebur polimer Bab 11.</p>
+  <h4>Kesalahan umum</h4><p>Menganggap gaya van der Waals sama sekali tidak berpengaruh pada sifat mekanis plastik.</p>
   </details>
-
   <details>
-  <summary><h3>B. Besaran penentu dan hubungan dasar keelektronegatifan dan polaritas ikatan</h3></summary>
-
+  <summary><h3>B. Dipol permanen dan ikatan hidrogen</h3></summary>
+  <p><strong>Catatan:</strong> Fokus pemeriksaan subbab ini: Menjelaskan interaksi dipol kuat ketika atom H terikat pada unsur elektronegatif F, O, atau N.</p>
   <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan keelektronegatifan dan polaritas ikatan secara tepat dalam rangkaian mekanisme di balik keelektronegatifan dan polaritas ikatan. Tujuan ini terukur dari langkah tertulis yang lengkap pada soal setara mengenai keelektronegatifan — bukan dari jawaban akhir yang ditebak tanpa alasan.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok besaran penentu dalam mekanisme di balik keelektronegatifan dan polaritas ikatan</li>
-    <li>Pokok hubungan dasar keelektronegatifan pada subbab ini</li>
-    <li>Pokok polaritas ikatan pada subbab ini</li>
-    <li>Kerangka: dislokasi bergerak mudah membuat logam lunak dan ulet; kerangka kerja terkait: Pareto front: material tereliminasi bila kalah di semua indeks</li>
-    <li>Fokus bahasan: cara memeriksa kebenaran hasil pada pokok ini</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Subbab ini membuka dengan menegaskan arti keelektronegatifan dan polaritas ikatan sebagaimana dirumuskan pakem kelompok Ilmu dan Rekayasa Material: ikatan logam tak terarah; ionik dan kovalen terarah. Pembaca dikenalkan pada kosakata pokoknya — keelektronegatifan; polaritas ikatan — beserta notasi penulisannya sebelum masuk ke pengerjaan. Bila satu lambang muncul dalam dua konteks di mekanisme di balik keelektronegatifan dan polaritas ikatan, perbedaannya ditandai secara eksplisit agar tidak terbawa keliru ke subbab berikutnya.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Kaidah hitung yang mengatur keelektronegatifan dan polaritas ikatan diringkas oleh pakem kelompok berikut: struktur BCC, FCC, HCP memberi sifat mekanik berbeda. Subbab ini menurunkan kaidah itu dari definisi, lalu memakainya dalam prosedur baku berikut.</p>
-  <ul>
-    <li>Berangkat dari definisi keelektronegatifan dan polaritas ikatan pada label sebelumnya, tuliskan hubungan yang menghubungkan besaran diketahui dengan yang ditanyakan.</li>
-    <li>Susun data ke bentuk yang diminta kaidah (samakan satuan, rapikan tanda, kelompokkan suku sejenis bila ada).</li>
-    <li>Jalankan prosedur baris demi baris; di setiap pergantian baris, sebutkan kaidah yang dipakai agar pengerjaan dapat diaudit.</li>
-    <li>Nilai hasil dengan dua cara: taksiran kewajaran dan pengerjaan balik dari jawaban menuju data awal.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Contoh terpandu pada subbab ini menuntaskan satu kasus keelektronegatifan dari awal sampai akhir: rumusan soal, penerapan pakem Pareto front: material tereliminasi bila kalah di semua indeks pada keelektronegatifan dan polaritas ikatan, sampai penafsiran hasil — setiap baris hitungan diberi keterangan kaidah yang sedang dipakai.</p>
-  <ul>
-    <li>Kerjakan soal dengan pola contoh tetapi data keelektronegatifan yang baru; kunci hanya memuat hasil akhir, jadi langkah harus ditulis lengkap.</li>
-    <li>Buat satu soal setara tentang keelektronegatifan dan polaritas ikatan dari konteks bab ini, tukarkan dengan pembaca lain, dan nilai pengerjaannya memakai daftar periksa subbab ini.</li>
-    <li>Tutup subbab dengan satu soal campuran yang memadukan subbab ini dengan subbab sebelumnya dalam bab yang sama.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Di sini mekanisme di balik keelektronegatifan dan polaritas ikatan dibatasi pada pokok judul subbab ini saja. Ruang subbab sebelumnya ("Pengertian keelektronegatifan dan polaritas ikatan dan kedudukannya dalam bab ini") dan subbab berikutnya ("Batas keabsahan dan kegagalan model keelektronegatifan dan polaritas ikatan") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Pengertian keelektronegatifan dan polaritas ikatan dan kedudukannya dalam bab ini" sebagai bekal masuk; tanpa bekal itu, keelektronegatifan dan polaritas ikatan kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Batas keabsahan dan kegagalan model keelektronegatifan dan polaritas ikatan", yang memakai pokok ini sebagai langkah awal pengerjaannya. Kedudukan subbab ini pada cabang Material dan Metalurgi ditopang oleh pakem peta Ashby membandingkan keluarga material sepintas; dari simpul itulah jalur belajar diteruskan ke pokok lain yang memakai hasil keelektronegatifan dan polaritas ikatan sebagai bahan mentahnya.</p>
-
-  <h4>Kesalahan umum</h4>
-  <p>Notasi pada keelektronegatifan dan polaritas ikatan rawan disalahbaca ketika lambang yang sama dipakai untuk dua makna berbeda saat konteksnya bergeser di dalam mekanisme di balik keelektronegatifan dan polaritas ikatan. Subbab ini menegaskan kembali arti tiap lambang saat pertama muncul, menekankan pakem struktur BCC, FCC, HCP memberi sifat mekanik berbeda, dan menutup dengan daftar kekeliruan tulis yang wajib dihindari pembaca.</p>
-
+  <h4>Tujuan</h4><p>Menjelaskan interaksi dipol kuat ketika atom H terikat pada unsur elektronegatif F, O, atau N.</p>
+  <h4>Poin bahasan</h4><p>Ikatan hidrogen (~20-40 kJ/mol) membuat air berwujud cair di suhu ruang dan memperkuat nilon. (Askeland &amp; Wright, 2016)</p>
+  <h4>Definisi &amp; notasi</h4><p>Kekuatan ikatan: primer >> ikatan hidrogen > dipol-dipol > London.</p>
+  <h4>Rumus &amp; prosedur</h4><p>Identifikasi gugus amida (-CONH-) atau hidroksil (-OH) pada polimer untuk memprediksi serapan air.</p>
+  <h4>Contoh &amp; latihan</h4><p>Nilon (poliamida) memiliki kekuatan tarik dan titik lebur jauh lebih tinggi dari polietilena berkat ikatan hidrogen antar-rantai, tetapi juga lebih mudah menyerap kelembapan udara! Jelaskan mengapa es mengapung di air.</p>
+  <h4>Batas Cakupan</h4><p>Tidak membahas pelipatan protein biologis.</p>
+  <h4>Keterkaitan</h4><p>Relevan bagi ketahanan polimer Bab 14.</p>
+  <h4>Kesalahan umum</h4><p>Mengira polimer poliamida bersifat kedap air 100% seperti HDPE.</p>
   </details>
-
   <details>
-  <summary><h3>C. Batas keabsahan dan kegagalan model keelektronegatifan dan polaritas ikatan</h3></summary>
-
+  <summary><h3>C. Mengapa ikatan sekunder mendikte T_g polimer</h3></summary>
+  <p><strong>Catatan:</strong> Fokus pemeriksaan subbab ini: Menghubungkan pelunakan plastik saat dipanaskan dengan putusnya gaya antar-rantai, bukan putusnya rantai utama.</p>
   <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan keelektronegatifan dan polaritas ikatan secara tepat dalam rangkaian mekanisme di balik keelektronegatifan dan polaritas ikatan. Pada akhir subbab, pembaca sanggup membedakan keelektronegatifan dari polaritas ikatan dan memilih pendekatan yang tepat untuk masing-masing di dalam mekanisme di balik keelektronegatifan dan polaritas ikatan.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok batas keabsahan dalam mekanisme di balik keelektronegatifan dan polaritas ikatan</li>
-    <li>Pokok kegagalan model keelektronegatifan pada subbab ini</li>
-    <li>Pokok polaritas ikatan pada subbab ini</li>
-    <li>Kerangka: sifat diturunkan dari struktur pada semua skala; dimensi hitung terkait: ikatan logam tak terarah; ionik dan kovalen terarah</li>
-    <li>Fokus bahasan: cara memeriksa kebenaran hasil pada pokok ini</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Subbab ini membuka dengan menegaskan arti keelektronegatifan dan polaritas ikatan sebagaimana dirumuskan pakem kelompok Ilmu dan Rekayasa Material: ikatan logam tak terarah; ionik dan kovalen terarah. Istilah penyusunnya — keelektronegatifan; polaritas ikatan — didefinisikan satu per satu sebelum dipakai, dan istilah yang mirip tetapi berlainan makna ditegaskan batasnya terhadap pokok tetangga di dalam mekanisme di balik keelektronegatifan dan polaritas ikatan. Notasi serta singkatan ditulis lengkap saat pertama kali muncul (nama besaran, simbol, dan satuannya bila ada), kemudian dipakai secara konsisten sampai akhir bab; lambang yang sama tidak dibiarkan bergeser arti antar subbab.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Kaidah hitung yang mengatur keelektronegatifan dan polaritas ikatan diringkas oleh pakem kelompok berikut: peta Ashby membandingkan keluarga material sepintas. Subbab ini menurunkan kaidah itu dari definisi, lalu memakainya dalam prosedur baku berikut.</p>
-  <ul>
-    <li>Berangkat dari definisi keelektronegatifan dan polaritas ikatan pada label sebelumnya, tuliskan hubungan yang menghubungkan besaran diketahui dengan yang ditanyakan.</li>
-    <li>Susun data ke bentuk yang diminta kaidah (samakan satuan, rapikan tanda, kelompokkan suku sejenis bila ada).</li>
-    <li>Jalankan prosedur baris demi baris; di setiap pergantian baris, sebutkan kaidah yang dipakai agar pengerjaan dapat diaudit.</li>
-    <li>Nilai hasil dengan dua cara: taksiran kewajaran dan pengerjaan balik dari jawaban menuju data awal.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Contoh terpandu pada subbab ini menuntaskan satu kasus keelektronegatifan dari awal sampai akhir: rumusan soal, penerapan pakem indeks Ashby balok ringan-kaku: E^1/2 / rho dimaksimalkan pada keelektronegatifan dan polaritas ikatan, sampai penafsiran hasil — setiap baris hitungan diberi keterangan kaidah yang sedang dipakai.</p>
-  <ul>
-    <li>Kerjakan soal dengan pola contoh tetapi data keelektronegatifan yang baru; kunci hanya memuat hasil akhir, jadi langkah harus ditulis lengkap.</li>
-    <li>Buat satu soal setara tentang keelektronegatifan dan polaritas ikatan dari konteks bab ini, tukarkan dengan pembaca lain, dan nilai pengerjaannya memakai daftar periksa subbab ini.</li>
-    <li>Tutup subbab dengan satu soal campuran yang memadukan subbab ini dengan subbab sebelumnya dalam bab yang sama.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Subbab ini hanya membahas pokok pada judulnya dalam mekanisme di balik keelektronegatifan dan polaritas ikatan. Ruang subbab sebelumnya ("Besaran penentu dan hubungan dasar keelektronegatifan dan polaritas ikatan") dan subbab berikutnya ("Sejarah singkat pemahaman tentang keelektronegatifan dan polaritas ikatan") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Besaran penentu dan hubungan dasar keelektronegatifan dan polaritas ikatan" sebagai bekal masuk; tanpa bekal itu, keelektronegatifan dan polaritas ikatan kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Sejarah singkat pemahaman tentang keelektronegatifan dan polaritas ikatan", yang memakai pokok ini sebagai langkah awal pengerjaannya. Kedudukan subbab ini pada cabang Material dan Metalurgi ditopang oleh pakem dislokasi bergerak mudah membuat logam lunak dan ulet; dari simpul itulah jalur belajar diteruskan ke pokok lain yang memakai hasil keelektronegatifan dan polaritas ikatan sebagai bahan mentahnya.</p>
-
+  <h4>Tujuan</h4><p>Menghubungkan pelunakan plastik saat dipanaskan dengan putusnya gaya antar-rantai, bukan putusnya rantai utama.</p>
+  <h4>Poin bahasan</h4><p>Ketika energi termal k_B·T cukup mengalahkan gaya van der Waals, rantai mulai bergeser bebas. (Callister &amp; Rethwisch, 2018)</p>
+  <h4>Definisi &amp; notasi</h4><p>Skala energi termal 300 K: k_B·T ≈ 0,026 eV (~2,5 kJ/mol).</p>
+  <h4>Rumus &amp; prosedur</h4><p>Bandingkan k_B·T terhadap energi ikatan sekunder vs kovalen C-C (~347 kJ/mol).</p>
+  <h4>Contoh &amp; latihan</h4><p>Ikatan kovalen di tulang punggung polietilena tetap utuh saat plastik dilelehkan pada 130 °C; hanya interaksi lemah antar-rantai yang terbuka sehingga mudah dicetak ulang! Jelaskan bedanya pada termoset epoksi.</p>
+  <h4>Batas Cakupan</h4><p>Rincian kinetika relaksasi viskoelastis dibahas di ilmu polimer.</p>
+  <h4>Keterkaitan</h4><p>Jembatan ke Bab 11.</p>
+  <h4>Kesalahan umum</h4><p>Mengira melelehkan plastik berarti memutus seluruh ikatan kovalen karbon-karbon.</p>
   </details>
-
   <details>
-  <summary><h3>D. Sejarah singkat pemahaman tentang keelektronegatifan dan polaritas ikatan</h3></summary>
-
+  <summary><h3>D. Peran energi ikat sekunder pada grafit dan MoS2</h3></summary>
+  <p><strong>Catatan:</strong> Fokus pemeriksaan subbab ini: Menunjukkan aplikasi praktis pelumas padat dari lembar kristal berikatan sekunder lemah.</p>
   <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan keelektronegatifan dan polaritas ikatan secara tepat dalam rangkaian mekanisme di balik keelektronegatifan dan polaritas ikatan. Pada akhir subbab, pembaca sanggup membedakan keelektronegatifan dari polaritas ikatan dan memilih pendekatan yang tepat untuk masing-masing di dalam mekanisme di balik keelektronegatifan dan polaritas ikatan.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok sejarah singkat pemahaman tentang keelektronegatifan dalam mekanisme di balik keelektronegatifan dan polaritas ikatan</li>
-    <li>Pokok polaritas ikatan pada subbab ini</li>
-    <li>Kerangka: ikatan logam tak terarah; ionik dan kovalen terarah; kerangka kerja terkait: peta Ashby membandingkan keluarga material sepintas</li>
-    <li>Fokus bahasan: pengertian dan kedudukan pokok ini dalam babnya</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Pengertian pokok yang dikunci di subbab ini ialah keelektronegatifan dan polaritas ikatan, dibaca persis dalam pakem kelompok Ilmu dan Rekayasa Material: ikatan logam tak terarah; ionik dan kovalen terarah. Istilah penyusunnya — keelektronegatifan; polaritas ikatan — didefinisikan satu per satu sebelum dipakai, dan istilah yang mirip tetapi berlainan makna ditegaskan batasnya terhadap pokok tetangga di dalam mekanisme di balik keelektronegatifan dan polaritas ikatan. Notasi serta singkatan ditulis lengkap saat pertama kali muncul (nama besaran, simbol, dan satuannya bila ada), kemudian dipakai secara konsisten sampai akhir bab; lambang yang sama tidak dibiarkan bergeser arti antar subbab.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Rumus tumpuan subbab ini adalah pakem kelompok berikut: indeks Ashby balok ringan-kaku: E^1/2 / rho dimaksimalkan. Hubungan itu dipakai hanya setelah syarat pada data terpenuhi, bukan dihafal lepas dari konteks keelektronegatifan dan polaritas ikatan.</p>
-  <ul>
-    <li>Catat besaran yang diketahui dan yang ditanyakan pada keelektronegatifan dan polaritas ikatan, lengkap dengan satuan dan tandanya.</li>
-    <li>Tentukan kaidah dari pakem di atas yang syaratnya cocok dengan data; bila syaratnya tidak terpenuhi, kembali ke definisi pada label sebelumnya.</li>
-    <li>Ganti nilai ke dalam rumus selangkah demi selangkah — satu baris untuk satu operasi — supaya titik kekeliruan mudah dilacak.</li>
-    <li>Periksa hasil dengan taksiran kasar dan dengan memasukkannya kembali ke hubungan awal; hasil baru diterima bila kedua pemeriksaan itu lolos.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Contoh yang dikerjakan sampai tuntas memakai sebuah soal terstruktur tentang mekanisme di balik keelektronegatifan dan polaritas ikatan yang memuat keelektronegatifan: diketahui dan ditanyakan ditulis lebih dulu, pakem dislokasi bergerak mudah membuat logam lunak dan ulet diterapkan pada keelektronegatifan dan polaritas ikatan baris demi baris disertai alasan tiap langkah, dan hasil akhirnya ditafsirkan kembali ke bunyi soal — tidak berhenti pada angka.</p>
-  <ul>
-    <li>Soal tiruan: kerjakan kembali contoh dengan data pada keelektronegatifan diganti; selesaikan sebelum membuka pembahasan.</li>
-    <li>Soal ubahan: tukar besaran yang ditanyakan pada keelektronegatifan dan polaritas ikatan, lalu tunjukkan langkah mana yang berubah karenanya.</li>
-    <li>Soal penalaran: periksa pengerjaan teman yang disediakan di subbab ini, temukan baris pertamanya yang keliru, dan perbaiki dengan alasan tertulis.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Di sini mekanisme di balik keelektronegatifan dan polaritas ikatan dibatasi pada pokok judul subbab ini saja. Ruang subbab sebelumnya ("Batas keabsahan dan kegagalan model keelektronegatifan dan polaritas ikatan") dan subbab berikutnya ("Perbandingan dengan pendekatan lain dalam keelektronegatifan dan polaritas ikatan") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Batas keabsahan dan kegagalan model keelektronegatifan dan polaritas ikatan" sebagai bekal masuk; tanpa bekal itu, keelektronegatifan dan polaritas ikatan kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Perbandingan dengan pendekatan lain dalam keelektronegatifan dan polaritas ikatan", yang memakai pokok ini sebagai langkah awal pengerjaannya. Pada peta cabang Material dan Metalurgi, pokok ini bertumpu pada pakem Pareto front: material tereliminasi bila kalah di semua indeks dan menjadi prasyarat membaca pakem lain dalam bab yang sama.</p>
-
+  <h4>Tujuan</h4><p>Menunjukkan aplikasi praktis pelumas padat dari lembar kristal berikatan sekunder lemah.</p>
+  <h4>Poin bahasan</h4><p>Bekerja efektif di lingkungan vakum dan suhu tinggi ketika oli cair menguap atau membeku. (Askeland &amp; Wright, 2016)</p>
+  <h4>Definisi &amp; notasi</h4><p>Koefisien gesek MoS2 kering di vakum dapat turun di bawah 0,05.</p>
+  <h4>Rumus &amp; prosedur</h4><p>Pilih pelumas padat berlapis untuk mekanisme ruang angkasa atau bantalan kering panas.</p>
+  <h4>Contoh &amp; latihan</h4><p>Molibdenum disulfida (MoS2) memiliki lapisan S-Mo-S kuat yang hanya diikat lemah van der Waals antar-lapisan sehingga mudah tergeser sebagai pelapis anti-aus kering. Bandingkan dengan grafit di udara lembap.</p>
+  <h4>Batas Cakupan</h4><p>Tidak membahas tribologi pelumasan hidrodinamik minyak.</p>
+  <h4>Keterkaitan</h4><p>Contoh lintas fungsi teknik mesin.</p>
+  <h4>Kesalahan umum</h4><p>Menganggap pelumas kering selalu membutuhkan cairan penengah.</p>
   </details>
-
   <details>
-  <summary><h3>E. Perbandingan dengan pendekatan lain dalam keelektronegatifan dan polaritas ikatan</h3></summary>
-
+  <summary><h3>E. Ringkasan perbandingan empat jenis ikatan</h3></summary>
+  <p><strong>Catatan:</strong> Fokus pemeriksaan subbab ini: Menyatukan energi ikat, arah, dan contoh sifat makro dalam satu matriks pembanding.</p>
   <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan keelektronegatifan dan polaritas ikatan secara tepat dalam rangkaian mekanisme di balik keelektronegatifan dan polaritas ikatan. Pada akhir subbab, pembaca sanggup membedakan keelektronegatifan dari polaritas ikatan dan memilih pendekatan yang tepat untuk masing-masing di dalam mekanisme di balik keelektronegatifan dan polaritas ikatan.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok perbandingan dengan pendekatan lain dalam keelektronegatifan dalam mekanisme di balik keelektronegatifan dan polaritas ikatan</li>
-    <li>Pokok polaritas ikatan pada subbab ini</li>
-    <li>Kerangka: dislokasi bergerak mudah membuat logam lunak dan ulet; dimensi hitung terkait: Pareto front: material tereliminasi bila kalah di semua indeks</li>
-    <li>Fokus bahasan: penerapannya pada contoh dalam bab yang sama</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Pengertian pokok yang dikunci di subbab ini ialah keelektronegatifan dan polaritas ikatan, dibaca persis dalam pakem kelompok Ilmu dan Rekayasa Material: ikatan logam tak terarah; ionik dan kovalen terarah. Unsur istilah yang menyusunnya (keelektronegatifan; polaritas ikatan) diurai lebih dulu, sebab kekeliruan pada mekanisme di balik keelektronegatifan dan polaritas ikatan umumnya berawal dari istilah yang tertukar. Setiap lambang diperkenalkan bersama nama besaran dan satuannya, lalu dipertahankan maknanya sampai bab berakhir.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Rumus tumpuan subbab ini adalah pakem kelompok berikut: sifat diturunkan dari struktur pada semua skala. Hubungan itu dipakai hanya setelah syarat pada data terpenuhi, bukan dihafal lepas dari konteks keelektronegatifan dan polaritas ikatan.</p>
-  <ul>
-    <li>Catat besaran yang diketahui dan yang ditanyakan pada keelektronegatifan dan polaritas ikatan, lengkap dengan satuan dan tandanya.</li>
-    <li>Tentukan kaidah dari pakem di atas yang syaratnya cocok dengan data; bila syaratnya tidak terpenuhi, kembali ke definisi pada label sebelumnya.</li>
-    <li>Ganti nilai ke dalam rumus selangkah demi selangkah — satu baris untuk satu operasi — supaya titik kekeliruan mudah dilacak.</li>
-    <li>Periksa hasil dengan taksiran kasar dan dengan memasukkannya kembali ke hubungan awal; hasil baru diterima bila kedua pemeriksaan itu lolos.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Contoh yang dikerjakan sampai tuntas memakai sebuah soal terstruktur tentang mekanisme di balik keelektronegatifan dan polaritas ikatan yang memuat keelektronegatifan: diketahui dan ditanyakan ditulis lebih dulu, pakem dislokasi bergerak mudah membuat logam lunak dan ulet diterapkan pada keelektronegatifan dan polaritas ikatan baris demi baris disertai alasan tiap langkah, dan hasil akhirnya ditafsirkan kembali ke bunyi soal — tidak berhenti pada angka.</p>
-  <ul>
-    <li>Soal tiruan: kerjakan kembali contoh dengan data pada keelektronegatifan diganti; selesaikan sebelum membuka pembahasan.</li>
-    <li>Soal ubahan: tukar besaran yang ditanyakan pada keelektronegatifan dan polaritas ikatan, lalu tunjukkan langkah mana yang berubah karenanya.</li>
-    <li>Soal penalaran: periksa pengerjaan teman yang disediakan di subbab ini, temukan baris pertamanya yang keliru, dan perbaiki dengan alasan tertulis.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Subbab ini hanya membahas pokok pada judulnya dalam mekanisme di balik keelektronegatifan dan polaritas ikatan. Ruang subbab sebelumnya ("Sejarah singkat pemahaman tentang keelektronegatifan dan polaritas ikatan") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Sejarah singkat pemahaman tentang keelektronegatifan dan polaritas ikatan" sebagai bekal masuk; tanpa bekal itu, keelektronegatifan dan polaritas ikatan kehilangan titik berangkatnya. Sebagai subbab penutup bab, pokok ini merangkum bekal mekanisme di balik keelektronegatifan dan polaritas ikatan untuk dipakai pada bab berikutnya, "Perbandingan pendekatan dalam memahami kaca dan polimer amorf versus kristalin". Pada peta cabang Material dan Metalurgi, pokok ini bertumpu pada pakem Pareto front: material tereliminasi bila kalah di semua indeks dan menjadi prasyarat membaca pakem lain dalam bab yang sama.</p>
-
+  <h4>Tujuan</h4><p>Menyatukan energi ikat, arah, dan contoh sifat makro dalam satu matriks pembanding.</p>
+  <h4>Poin bahasan</h4><p>Empat tipe ikatan menjelaskan hampir seluruh spektrum sifat fisik material teknik. (Callister &amp; Rethwisch, 2018)</p>
+  <h4>Definisi &amp; notasi</h4><p>Ionik (kuat, tak berarah); Kovalen (kuat, berarah); Logam (sedang-kuat, elektron bebas); Sekunder (lemah, 1/r^6).</p>
+  <h4>Rumus &amp; prosedur</h4><p>Gunakan matriks untuk menebak sifat bahan baru hanya dari rumus kimia dan jenis ikatannya.</p>
+  <h4>Contoh &amp; latihan</h4><p>Dari matriks langsung terbaca mengapa tungsten (logam kuat) ulet berkonduktivitas tinggi sedangkan silikon karbida (kovalen kuat) keras getas isolator. Cek prediksi untuk MgO dan PTFE.</p>
+  <h4>Batas Cakupan</h4><p>Penutup bagian ikatan atom (Bab 1-4).</p>
+  <h4>Keterkaitan</h4><p>Transisi menuju keteraturan ruang kisi kristal Bab 5.</p>
+  <h4>Kesalahan umum</h4><p>Mencampuradukkan mekanisme ikatan kovalen dengan ikatan hidrogen.</p>
   </details>
-
 </details>
 
 <details>
-<summary><h2>Bab 5: Perbandingan pendekatan dalam memahami kaca dan polimer amorf versus kristalin</h2></summary>
-
-<p><em>Konteks bab:</em> Di dalam susunan buku, bab ini termasuk kelompok bahasan buku "Atom, Ikatan, dan Kristal: Fondasi Semua Sifat Material" (Bidang Teknik Mesin, cabang Material dan Metalurgi, kelompok Ilmu dan Rekayasa Material). Isi bab bergerak melalui besaran penentu dan hubungan dasar kaca dan polimer amorf versus kristalin; Bukti, data, dan contoh pendukung kaca dan polimer amorf versus kristalin; Penerapan kaca dan polimer amorf versus kristalin pada kasus nyata; Pertanyaan terbuka terkait kaca dan polimer amorf versus kristalin. Uraian lengkapnya mengikuti Batas Cakupan buku yang tertulis pada awal berkas, dengan perbandingan pendekatan dalam memahami kaca dan polimer amorf versus kristalin sebagai benang merah bahasannya.</p>
-
+<summary><h2>Bab 5: Konsep Dasar Kisi, Basis, dan Sel Satuan</h2></summary>
+<p><strong>Catatan:</strong> Memperkenalkan deskripsi geometris susunan atom periodik 3D di dalam padatan kristalin.</p>
   <details>
-  <summary><h3>A. Besaran penentu dan hubungan dasar kaca dan polimer amorf versus kristalin</h3></summary>
-
+  <summary><h3>A. Kisi ruang (space lattice) dan basis atom</h3></summary>
+  <p><strong>Catatan:</strong> Fokus pemeriksaan subbab ini: Membedakan kerangka titik matematis berulang dari atom nyata yang duduk pada tiap titik.</p>
   <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan kaca dan polimer amorf versus kristalin secara tepat dalam rangkaian perbandingan pendekatan dalam memahami kaca dan polimer amorf versus kristalin. Pada akhir subbab, pembaca sanggup membedakan kaca dari polimer amorf versus kristalin dan memilih pendekatan yang tepat untuk masing-masing di dalam perbandingan pendekatan dalam memahami kaca dan polimer amorf versus kristalin.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok besaran penentu dalam perbandingan pendekatan dalam memahami kaca dan polimer amorf versus kristalin</li>
-    <li>Pokok hubungan dasar kaca pada subbab ini</li>
-    <li>Pokok polimer amorf versus kristalin pada subbab ini</li>
-    <li>Kerangka: struktur BCC, FCC, HCP memberi sifat mekanik berbeda; dimensi hitung terkait: Pareto front: material tereliminasi bila kalah di semua indeks</li>
-    <li>Fokus bahasan: cara memeriksa kebenaran hasil pada pokok ini</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Subbab ini membuka dengan menegaskan arti kaca dan polimer amorf versus kristalin sebagaimana dirumuskan pakem kelompok Ilmu dan Rekayasa Material: ikatan logam tak terarah; ionik dan kovalen terarah. Unsur istilah yang menyusunnya (kaca; polimer amorf versus kristalin) diurai lebih dulu, sebab kekeliruan pada perbandingan pendekatan dalam memahami kaca dan polimer amorf versus kristalin umumnya berawal dari istilah yang tertukar. Setiap lambang diperkenalkan bersama nama besaran dan satuannya, lalu dipertahankan maknanya sampai bab berakhir.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Kaidah hitung yang mengatur kaca dan polimer amorf versus kristalin diringkas oleh pakem kelompok berikut: indeks Ashby balok ringan-kaku: E^1/2 / rho dimaksimalkan. Subbab ini menurunkan kaidah itu dari definisi, lalu memakainya dalam prosedur baku berikut.</p>
-  <ul>
-    <li>Berangkat dari definisi kaca dan polimer amorf versus kristalin pada label sebelumnya, tuliskan hubungan yang menghubungkan besaran diketahui dengan yang ditanyakan.</li>
-    <li>Susun data ke bentuk yang diminta kaidah (samakan satuan, rapikan tanda, kelompokkan suku sejenis bila ada).</li>
-    <li>Jalankan prosedur baris demi baris; di setiap pergantian baris, sebutkan kaidah yang dipakai agar pengerjaan dapat diaudit.</li>
-    <li>Nilai hasil dengan dua cara: taksiran kewajaran dan pengerjaan balik dari jawaban menuju data awal.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Contoh terpandu pada subbab ini menuntaskan satu kasus kaca dari awal sampai akhir: rumusan soal, penerapan pakem dislokasi bergerak mudah membuat logam lunak dan ulet pada kaca dan polimer amorf versus kristalin, sampai penafsiran hasil — setiap baris hitungan diberi keterangan kaidah yang sedang dipakai.</p>
-  <ul>
-    <li>Kerjakan soal dengan pola contoh tetapi data kaca yang baru; kunci hanya memuat hasil akhir, jadi langkah harus ditulis lengkap.</li>
-    <li>Buat satu soal setara tentang kaca dan polimer amorf versus kristalin dari konteks bab ini, tukarkan dengan pembaca lain, dan nilai pengerjaannya memakai daftar periksa subbab ini.</li>
-    <li>Tutup subbab dengan satu soal campuran yang memadukan subbab ini dengan subbab sebelumnya dalam bab yang sama.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Di sini perbandingan pendekatan dalam memahami kaca dan polimer amorf versus kristalin dibatasi pada pokok judul subbab ini saja. Ruang subbab berikutnya ("Bukti, data, dan contoh pendukung kaca dan polimer amorf versus kristalin") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Sebagai subbab pembuka, kaca dan polimer amorf versus kristalin meletakkan bekal bagi seluruh rangkaian perbandingan pendekatan dalam memahami kaca dan polimer amorf versus kristalin. Ke depan, hasilnya diteruskan ke "Bukti, data, dan contoh pendukung kaca dan polimer amorf versus kristalin", yang memakai pokok ini sebagai langkah awal pengerjaannya. Kedudukan subbab ini pada cabang Material dan Metalurgi ditopang oleh pakem sifat diturunkan dari struktur pada semua skala; dari simpul itulah jalur belajar diteruskan ke pokok lain yang memakai hasil kaca dan polimer amorf versus kristalin sebagai bahan mentahnya.</p>
-
-  <h4>Kesalahan umum</h4>
-  <p>Notasi pada kaca dan polimer amorf versus kristalin rawan disalahbaca ketika lambang yang sama dipakai untuk dua makna berbeda saat konteksnya bergeser di dalam perbandingan pendekatan dalam memahami kaca dan polimer amorf versus kristalin. Subbab ini menegaskan kembali arti tiap lambang saat pertama muncul, menekankan pakem indeks Ashby balok ringan-kaku: E^1/2 / rho dimaksimalkan, dan menutup dengan daftar kekeliruan tulis yang wajib dihindari pembaca.</p>
-
+  <h4>Tujuan</h4><p>Membedakan kerangka titik matematis berulang dari atom nyata yang duduk pada tiap titik.</p>
+  <h4>Poin bahasan</h4><p>Struktur kristal selalu didefinisikan sebagai penjumlahan Kisi + Basis. (Askeland &amp; Wright, 2016)</p>
+  <h4>Definisi &amp; notasi</h4><p>Struktur Kristal = Kisi Bravais + Basis (1 atau lebih atom per titik kisi).</p>
+  <h4>Rumus &amp; prosedur</h4><p>Tentukan vektor translasi primitif saat memodelkan pengulangan ruang.</p>
+  <h4>Contoh &amp; latihan</h4><p>Banyak logam murni (Cu, Al, Fe) memiliki basis 1 atom tunggal per titik kisi, sedangkan keramik (NaCl) dan intan memiliki basis 2 atom atau lebih. Jelaskan perbedaan keduanya.</p>
+  <h4>Batas Cakupan</h4><p>Teori simetri grup ruang 230 berada di kristalografi lanjut.</p>
+  <h4>Keterkaitan</h4><p>Fondasi Bab 6 sampai Bab 10.</p>
+  <h4>Kesalahan umum</h4><p>Mengira satu titik kisi Bravais selalu hanya boleh berisi tepat satu atom.</p>
   </details>
-
   <details>
-  <summary><h3>B. Bukti, data, dan contoh pendukung kaca dan polimer amorf versus kristalin</h3></summary>
-
+  <summary><h3>B. Sel satuan dan 7 sistem kristal</h3></summary>
+  <p><strong>Catatan:</strong> Fokus pemeriksaan subbab ini: Mengenal enam parameter kisi (a, b, c, alpha, beta, gamma) yang membagi seluruh kristal menjadi tujuh sistem.</p>
   <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan kaca dan polimer amorf versus kristalin secara tepat dalam rangkaian perbandingan pendekatan dalam memahami kaca dan polimer amorf versus kristalin. Pembaca dinyatakan tuntas bila sanggup memeriksa kewajaran hasil kaca dan menunjukkan letak kekeliruan pada pengerjaan yang sengaja dibuat menyimpang.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok bukti dalam perbandingan pendekatan dalam memahami kaca dan polimer amorf versus kristalin</li>
-    <li>Pokok data pada subbab ini</li>
-    <li>Pokok dan contoh pendukung kaca pada subbab ini</li>
-    <li>Kerangka: dislokasi bergerak mudah membuat logam lunak dan ulet; dimensi hitung terkait: peta Ashby membandingkan keluarga material sepintas</li>
-    <li>Fokus bahasan: pengertian dan kedudukan pokok ini dalam babnya</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Pengertian pokok yang dikunci di subbab ini ialah kaca dan polimer amorf versus kristalin, dibaca persis dalam pakem kelompok Ilmu dan Rekayasa Material: sifat diturunkan dari struktur pada semua skala. Istilah penyusunnya — kaca; polimer amorf versus kristalin — didefinisikan satu per satu sebelum dipakai, dan istilah yang mirip tetapi berlainan makna ditegaskan batasnya terhadap pokok tetangga di dalam perbandingan pendekatan dalam memahami kaca dan polimer amorf versus kristalin. Notasi serta singkatan ditulis lengkap saat pertama kali muncul (nama besaran, simbol, dan satuannya bila ada), kemudian dipakai secara konsisten sampai akhir bab; lambang yang sama tidak dibiarkan bergeser arti antar subbab.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Rumus tumpuan subbab ini adalah pakem kelompok berikut: struktur BCC, FCC, HCP memberi sifat mekanik berbeda. Hubungan itu dipakai hanya setelah syarat pada data terpenuhi, bukan dihafal lepas dari konteks kaca dan polimer amorf versus kristalin.</p>
-  <ul>
-    <li>Catat besaran yang diketahui dan yang ditanyakan pada kaca dan polimer amorf versus kristalin, lengkap dengan satuan dan tandanya.</li>
-    <li>Tentukan kaidah dari pakem di atas yang syaratnya cocok dengan data; bila syaratnya tidak terpenuhi, kembali ke definisi pada label sebelumnya.</li>
-    <li>Ganti nilai ke dalam rumus selangkah demi selangkah — satu baris untuk satu operasi — supaya titik kekeliruan mudah dilacak.</li>
-    <li>Periksa hasil dengan taksiran kasar dan dengan memasukkannya kembali ke hubungan awal; hasil baru diterima bila kedua pemeriksaan itu lolos.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Contoh yang dikerjakan sampai tuntas memakai sebuah soal terstruktur tentang perbandingan pendekatan dalam memahami kaca dan polimer amorf versus kristalin yang memuat kaca: diketahui dan ditanyakan ditulis lebih dulu, pakem indeks Ashby balok ringan-kaku: E^1/2 / rho dimaksimalkan diterapkan pada kaca dan polimer amorf versus kristalin baris demi baris disertai alasan tiap langkah, dan hasil akhirnya ditafsirkan kembali ke bunyi soal — tidak berhenti pada angka.</p>
-  <ul>
-    <li>Soal tiruan: kerjakan kembali contoh dengan data pada kaca diganti; selesaikan sebelum membuka pembahasan.</li>
-    <li>Soal ubahan: tukar besaran yang ditanyakan pada kaca dan polimer amorf versus kristalin, lalu tunjukkan langkah mana yang berubah karenanya.</li>
-    <li>Soal penalaran: periksa pengerjaan teman yang disediakan di subbab ini, temukan baris pertamanya yang keliru, dan perbaiki dengan alasan tertulis.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Subbab ini hanya membahas pokok pada judulnya dalam perbandingan pendekatan dalam memahami kaca dan polimer amorf versus kristalin. Ruang subbab sebelumnya ("Besaran penentu dan hubungan dasar kaca dan polimer amorf versus kristalin") dan subbab berikutnya ("Penerapan kaca dan polimer amorf versus kristalin pada kasus nyata") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Besaran penentu dan hubungan dasar kaca dan polimer amorf versus kristalin" sebagai bekal masuk; tanpa bekal itu, kaca dan polimer amorf versus kristalin kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Penerapan kaca dan polimer amorf versus kristalin pada kasus nyata", yang memakai pokok ini sebagai langkah awal pengerjaannya. Pada peta cabang Material dan Metalurgi, pokok ini bertumpu pada pakem peta Ashby membandingkan keluarga material sepintas dan menjadi prasyarat membaca pakem lain dalam bab yang sama.</p>
-
+  <h4>Tujuan</h4><p>Mengenal enam parameter kisi (a, b, c, alpha, beta, gamma) yang membagi seluruh kristal menjadi tujuh sistem.</p>
+  <h4>Poin bahasan</h4><p>Sel satuan adalah blok pengulangan terkecil yang tetap mencerminkan seluruh simetri kristal. (Callister &amp; Rethwisch, 2018)</p>
+  <h4>Definisi &amp; notasi</h4><p>Kubik: a=b=c, alpha=beta=gamma=90°; Heksagonal: a=b≠c, alpha=beta=90°, gamma=120°.</p>
+  <h4>Rumus &amp; prosedur</h4><p>Identifikasi sistem kristal utama logam (kubik dan heksagonal) sebelum mempelajari sistem triklinik kompleks.</p>
+  <h4>Contoh &amp; latihan</h4><p>Tiga sistem (kubik, tetragonal, ortorombik) selalu memakai sudut tegak 90°, menyederhanakan perhitungan panjang dan sudut bidang. Sebutkan ketujuh nama sistem kristal.</p>
+  <h4>Batas Cakupan</h4><p>Ke-14 kisi Bravais lengkap tidak seluruhnya dibahas detail di buku logam dasar.</p>
+  <h4>Keterkaitan</h4><p>Landasan indeks Miller Bab 8.</p>
+  <h4>Kesalahan umum</h4><p>Mengira sel satuan selalu berbentuk kubus sempurna.</p>
   </details>
-
   <details>
-  <summary><h3>C. Penerapan kaca dan polimer amorf versus kristalin pada kasus nyata</h3></summary>
-
+  <summary><h3>C. Kristalin tunggal, polikristalin, dan amorf</h3></summary>
+  <p><strong>Catatan:</strong> Fokus pemeriksaan subbab ini: Membedakan material tanpa batas butir, tersusun atas banyak butir acak, dan tanpa keteraturan jarak jauh.</p>
   <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan kaca dan polimer amorf versus kristalin secara tepat dalam rangkaian perbandingan pendekatan dalam memahami kaca dan polimer amorf versus kristalin. Keberhasilan subbab ini tampak ketika pembaca mengerjakan ulang pokok kaca tanpa membuka contoh dan mampu menyebutkan syarat yang membuat pengerjaannya sah.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok penerapan kaca dalam perbandingan pendekatan dalam memahami kaca dan polimer amorf versus kristalin</li>
-    <li>Pokok polimer amorf versus kristalin pada kasus nyata pada subbab ini</li>
-    <li>Kerangka: Pareto front: material tereliminasi bila kalah di semua indeks; dimensi hitung terkait: struktur BCC, FCC, HCP memberi sifat mekanik berbeda</li>
-    <li>Fokus bahasan: bagian pembentuknya beserta hubungan antarunsur</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Definisi kerja yang dipakai sejak subbab ini: kaca dan polimer amorf versus kristalin dipahami mengikuti pakem kelompok Ilmu dan Rekayasa Material — peta Ashby membandingkan keluarga material sepintas. Pembaca dikenalkan pada kosakata pokoknya — kaca; polimer amorf versus kristalin — beserta notasi penulisannya sebelum masuk ke pengerjaan. Bila satu lambang muncul dalam dua konteks di perbandingan pendekatan dalam memahami kaca dan polimer amorf versus kristalin, perbedaannya ditandai secara eksplisit agar tidak terbawa keliru ke subbab berikutnya.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Prosedur pada kaca dan polimer amorf versus kristalin bertumpu pada pakem kelompok ini: struktur BCC, FCC, HCP memberi sifat mekanik berbeda. Setiap pemakaiannya ditulis sebagai urutan langkah yang dapat diperiksa ulang oleh pembaca lain.</p>
-  <ul>
-    <li>Tulis ulang soal kaca dan polimer amorf versus kristalin dengan kalimat sendiri: apa datanya, apa yang dicari.</li>
-    <li>Periksa syarat berlakunya pakem pada data tersebut dan tuliskan alasan pemilihan kaidahnya di tepi pengerjaan.</li>
-    <li>Kerjakan substitusi tahap demi tahap tanpa melompat baris, jaga konsistensi satuan dan tanda pada setiap baris.</li>
-    <li>Tutup dengan uji balik: cocokkan hasil terhadap taksiran awal dan terhadap bunyi pertanyaan semula.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Satu contoh penuh membuka subbab ini: dari situasi perbandingan pendekatan dalam memahami kaca dan polimer amorf versus kristalin diambil kasus yang memuat kaca, lalu kaca dan polimer amorf versus kristalin dikerjakan mengikuti pakem dislokasi bergerak mudah membuat logam lunak dan ulet sampai diperoleh hasil yang ditafsirkan maknanya dalam situasi tersebut.</p>
-  <ul>
-    <li>Latihan meniru: selesaikan kasus sejajar dengan mengganti data kaca dari contoh, tanpa mengubah urutan langkahnya.</li>
-    <li>Latihan mengubah: susun ulang kasusnya sehingga kaca dan polimer amorf versus kristalin harus dimulai dari besaran yang berbeda, dan jelaskan penyesuaian langkahnya.</li>
-    <li>Latihan menilai: bandingkan dua pengerjaan yang sama-sama sampai ke jawaban; tentukan mana yang alasannya sah dan tulis dasar penilaiannya.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Subbab ini hanya membahas pokok pada judulnya dalam perbandingan pendekatan dalam memahami kaca dan polimer amorf versus kristalin. Ruang subbab sebelumnya ("Bukti, data, dan contoh pendukung kaca dan polimer amorf versus kristalin") dan subbab berikutnya ("Pertanyaan terbuka terkait kaca dan polimer amorf versus kristalin") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Bukti, data, dan contoh pendukung kaca dan polimer amorf versus kristalin" sebagai bekal masuk; tanpa bekal itu, kaca dan polimer amorf versus kristalin kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Pertanyaan terbuka terkait kaca dan polimer amorf versus kristalin", yang memakai pokok ini sebagai langkah awal pengerjaannya. Dalam susunan cabang Material dan Metalurgi, subbab ini menempati simpul yang menghubungkan perbandingan pendekatan dalam memahami kaca dan polimer amorf versus kristalin dengan pakem ikatan logam tak terarah; ionik dan kovalen terarah; menguasainya membuat pakem-pakem tetangga dalam bab ini terbaca sebagai satu kesatuan.</p>
-
-  <h4>Kesalahan umum</h4>
-  <p>Pada kaca dan polimer amorf versus kristalin, kekeliruan khas pembaca adalah tertukar antara kaca dan polimer amorf versus kristalin, serta lalai menuliskan satuan atau tanda pada hasil antara. Karena itu subbab ini meletakkan dua pengerjaan berdampingan — yang keliru dan yang benar — dan meminta pembaca menemukan baris pertama yang menyimpang sebelum membaca perbaikannya.</p>
-
+  <h4>Tujuan</h4><p>Membedakan material tanpa batas butir, tersusun atas banyak butir acak, dan tanpa keteraturan jarak jauh.</p>
+  <h4>Poin bahasan</h4><p>Mayoritas logam teknik bersifat polikristalin sehingga sifat makroskopiknya tampak isotropik rata-rata. (Callister &amp; Rethwisch, 2018)</p>
+  <h4>Definisi &amp; notasi</h4><p>Batas butir (grain boundary) memisahkan dua kristal berorientasi berbeda.</p>
+  <h4>Rumus &amp; prosedur</h4><p>Gunakan orientasi tunggal hanya bila sifat arah sangat dibutuhkan (seperti bilah turbin kristal tunggal atau wafer silikon).</p>
+  <h4>Contoh &amp; latihan</h4><p>Sifat elastis satu butir tunggal besi bervariasi tergantung arah sumbu kristal, tetapi batang baja polikristalin jutaan butir acak berperilaku isotropik! Sebutkan perbedaan kaca amorf terhadap kuarsa kristalin.</p>
+  <h4>Batas Cakupan</h4><p>Detail cacat batas butir diulas pada Buku 03.</p>
+  <h4>Keterkaitan</h4><p>Menyiapkan Bab 10 (amorf vs kristalin).</p>
+  <h4>Kesalahan umum</h4><p>Menganggap potongan baja biasa terdiri atas satu kristal raksasa.</p>
   </details>
-
   <details>
-  <summary><h3>D. Pertanyaan terbuka terkait kaca dan polimer amorf versus kristalin</h3></summary>
-
+  <summary><h3>D. Polimorfisme dan alotropi</h3></summary>
+  <p><strong>Catatan:</strong> Fokus pemeriksaan subbab ini: Menjelaskan bagaimana satu unsur/senyawa sama dapat berganti struktur kristal akibat perubahan suhu atau tekanan.</p>
   <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan kaca dan polimer amorf versus kristalin secara tepat dalam rangkaian perbandingan pendekatan dalam memahami kaca dan polimer amorf versus kristalin. Keberhasilan subbab ini tampak ketika pembaca mengerjakan ulang pokok kaca tanpa membuka contoh dan mampu menyebutkan syarat yang membuat pengerjaannya sah.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok pertanyaan terbuka terkait kaca dalam perbandingan pendekatan dalam memahami kaca dan polimer amorf versus kristalin</li>
-    <li>Pokok polimer amorf versus kristalin pada subbab ini</li>
-    <li>Kerangka: sifat diturunkan dari struktur pada semua skala; dimensi hitung terkait: struktur BCC, FCC, HCP memberi sifat mekanik berbeda</li>
-    <li>Fokus bahasan: pengertian dan kedudukan pokok ini dalam babnya</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Subbab ini membuka dengan menegaskan arti kaca dan polimer amorf versus kristalin sebagaimana dirumuskan pakem kelompok Ilmu dan Rekayasa Material: indeks Ashby balok ringan-kaku: E^1/2 / rho dimaksimalkan. Pembaca dikenalkan pada kosakata pokoknya — kaca; polimer amorf versus kristalin — beserta notasi penulisannya sebelum masuk ke pengerjaan. Bila satu lambang muncul dalam dua konteks di perbandingan pendekatan dalam memahami kaca dan polimer amorf versus kristalin, perbedaannya ditandai secara eksplisit agar tidak terbawa keliru ke subbab berikutnya.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Kaidah hitung yang mengatur kaca dan polimer amorf versus kristalin diringkas oleh pakem kelompok berikut: ikatan logam tak terarah; ionik dan kovalen terarah. Subbab ini menurunkan kaidah itu dari definisi, lalu memakainya dalam prosedur baku berikut.</p>
-  <ul>
-    <li>Berangkat dari definisi kaca dan polimer amorf versus kristalin pada label sebelumnya, tuliskan hubungan yang menghubungkan besaran diketahui dengan yang ditanyakan.</li>
-    <li>Susun data ke bentuk yang diminta kaidah (samakan satuan, rapikan tanda, kelompokkan suku sejenis bila ada).</li>
-    <li>Jalankan prosedur baris demi baris; di setiap pergantian baris, sebutkan kaidah yang dipakai agar pengerjaan dapat diaudit.</li>
-    <li>Nilai hasil dengan dua cara: taksiran kewajaran dan pengerjaan balik dari jawaban menuju data awal.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Contoh terpandu pada subbab ini menuntaskan satu kasus kaca dari awal sampai akhir: rumusan soal, penerapan pakem struktur BCC, FCC, HCP memberi sifat mekanik berbeda pada kaca dan polimer amorf versus kristalin, sampai penafsiran hasil — setiap baris hitungan diberi keterangan kaidah yang sedang dipakai.</p>
-  <ul>
-    <li>Kerjakan soal dengan pola contoh tetapi data kaca yang baru; kunci hanya memuat hasil akhir, jadi langkah harus ditulis lengkap.</li>
-    <li>Buat satu soal setara tentang kaca dan polimer amorf versus kristalin dari konteks bab ini, tukarkan dengan pembaca lain, dan nilai pengerjaannya memakai daftar periksa subbab ini.</li>
-    <li>Tutup subbab dengan satu soal campuran yang memadukan subbab ini dengan subbab sebelumnya dalam bab yang sama.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Di sini perbandingan pendekatan dalam memahami kaca dan polimer amorf versus kristalin dibatasi pada pokok judul subbab ini saja. Ruang subbab sebelumnya ("Penerapan kaca dan polimer amorf versus kristalin pada kasus nyata") dan subbab berikutnya ("Sejarah singkat pemahaman tentang kaca dan polimer amorf versus kristalin") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Penerapan kaca dan polimer amorf versus kristalin pada kasus nyata" sebagai bekal masuk; tanpa bekal itu, kaca dan polimer amorf versus kristalin kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Sejarah singkat pemahaman tentang kaca dan polimer amorf versus kristalin", yang memakai pokok ini sebagai langkah awal pengerjaannya. Kedudukan subbab ini pada cabang Material dan Metalurgi ditopang oleh pakem dislokasi bergerak mudah membuat logam lunak dan ulet; dari simpul itulah jalur belajar diteruskan ke pokok lain yang memakai hasil kaca dan polimer amorf versus kristalin sebagai bahan mentahnya.</p>
-
+  <h4>Tujuan</h4><p>Menjelaskan bagaimana satu unsur/senyawa sama dapat berganti struktur kristal akibat perubahan suhu atau tekanan.</p>
+  <h4>Poin bahasan</h4><p>Alotropi besi (BCC → FCC → BCC) merupakan kunci utama mengapa baja dapat dikeraskan lewat perlakuan panas! (Callister &amp; Rethwisch, 2018)</p>
+  <h4>Definisi &amp; notasi</h4><p>Besi alpha (BCC, < 912 °C) → gamma (FCC, 912-1394 °C) → delta (BCC, > 1394 °C).</p>
+  <h4>Rumus &amp; prosedur</h4><p>Perhatikan perubahan volume mendadak saat kristal berpindah fasa (risiko retak quench).</p>
+  <h4>Contoh &amp; latihan</h4><p>Karbon menghasilkan paduan baja karena mampu larut jauh lebih banyak di celah kisi FCC besi gamma dibanding BCC besi alpha! Sebutkan contoh alotropi karbon (grafit vs intan).</p>
+  <h4>Batas Cakupan</h4><p>Diagram fasa suhu-tekanan lengkap berada pada Metalurgi Fisik.</p>
+  <h4>Keterkaitan</h4><p>Menghubungkan Buku 02 ke dasar perlakuan panas.</p>
+  <h4>Kesalahan umum</h4><p>Mengira satu unsur kimia selalu hanya memiliki satu struktur kristal tetap.</p>
   </details>
-
   <details>
-  <summary><h3>E. Sejarah singkat pemahaman tentang kaca dan polimer amorf versus kristalin</h3></summary>
-
+  <summary><h3>E. Koordinasi atom dan model bola keras</h3></summary>
+  <p><strong>Catatan:</strong> Fokus pemeriksaan subbab ini: Menghitung jumlah tetangga terdekat yang bersentuhan langsung dengan satu atom acuan.</p>
   <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan kaca dan polimer amorf versus kristalin secara tepat dalam rangkaian perbandingan pendekatan dalam memahami kaca dan polimer amorf versus kristalin. Keberhasilan subbab ini tampak ketika pembaca mengerjakan ulang pokok kaca tanpa membuka contoh dan mampu menyebutkan syarat yang membuat pengerjaannya sah.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok sejarah singkat pemahaman tentang kaca dalam perbandingan pendekatan dalam memahami kaca dan polimer amorf versus kristalin</li>
-    <li>Pokok polimer amorf versus kristalin pada subbab ini</li>
-    <li>Kerangka: ikatan logam tak terarah; ionik dan kovalen terarah; kerangka kerja terkait: Pareto front: material tereliminasi bila kalah di semua indeks</li>
-    <li>Fokus bahasan: penerapannya pada contoh dalam bab yang sama</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Subbab ini membuka dengan menegaskan arti kaca dan polimer amorf versus kristalin sebagaimana dirumuskan pakem kelompok Ilmu dan Rekayasa Material: peta Ashby membandingkan keluarga material sepintas. Pembaca dikenalkan pada kosakata pokoknya — kaca; polimer amorf versus kristalin — beserta notasi penulisannya sebelum masuk ke pengerjaan. Bila satu lambang muncul dalam dua konteks di perbandingan pendekatan dalam memahami kaca dan polimer amorf versus kristalin, perbedaannya ditandai secara eksplisit agar tidak terbawa keliru ke subbab berikutnya.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Kaidah hitung yang mengatur kaca dan polimer amorf versus kristalin diringkas oleh pakem kelompok berikut: ikatan logam tak terarah; ionik dan kovalen terarah. Subbab ini menurunkan kaidah itu dari definisi, lalu memakainya dalam prosedur baku berikut.</p>
-  <ul>
-    <li>Berangkat dari definisi kaca dan polimer amorf versus kristalin pada label sebelumnya, tuliskan hubungan yang menghubungkan besaran diketahui dengan yang ditanyakan.</li>
-    <li>Susun data ke bentuk yang diminta kaidah (samakan satuan, rapikan tanda, kelompokkan suku sejenis bila ada).</li>
-    <li>Jalankan prosedur baris demi baris; di setiap pergantian baris, sebutkan kaidah yang dipakai agar pengerjaan dapat diaudit.</li>
-    <li>Nilai hasil dengan dua cara: taksiran kewajaran dan pengerjaan balik dari jawaban menuju data awal.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Contoh terpandu pada subbab ini menuntaskan satu kasus kaca dari awal sampai akhir: rumusan soal, penerapan pakem dislokasi bergerak mudah membuat logam lunak dan ulet pada kaca dan polimer amorf versus kristalin, sampai penafsiran hasil — setiap baris hitungan diberi keterangan kaidah yang sedang dipakai.</p>
-  <ul>
-    <li>Kerjakan soal dengan pola contoh tetapi data kaca yang baru; kunci hanya memuat hasil akhir, jadi langkah harus ditulis lengkap.</li>
-    <li>Buat satu soal setara tentang kaca dan polimer amorf versus kristalin dari konteks bab ini, tukarkan dengan pembaca lain, dan nilai pengerjaannya memakai daftar periksa subbab ini.</li>
-    <li>Tutup subbab dengan satu soal campuran yang memadukan subbab ini dengan subbab sebelumnya dalam bab yang sama.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Subbab ini hanya membahas pokok pada judulnya dalam perbandingan pendekatan dalam memahami kaca dan polimer amorf versus kristalin. Ruang subbab sebelumnya ("Pertanyaan terbuka terkait kaca dan polimer amorf versus kristalin") dan subbab berikutnya ("Perbandingan dengan pendekatan lain dalam kaca dan polimer amorf versus kristalin") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Pertanyaan terbuka terkait kaca dan polimer amorf versus kristalin" sebagai bekal masuk; tanpa bekal itu, kaca dan polimer amorf versus kristalin kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Perbandingan dengan pendekatan lain dalam kaca dan polimer amorf versus kristalin", yang memakai pokok ini sebagai langkah awal pengerjaannya. Kedudukan subbab ini pada cabang Material dan Metalurgi ditopang oleh pakem struktur BCC, FCC, HCP memberi sifat mekanik berbeda; dari simpul itulah jalur belajar diteruskan ke pokok lain yang memakai hasil kaca dan polimer amorf versus kristalin sebagai bahan mentahnya.</p>
-
+  <h4>Tujuan</h4><p>Menghitung jumlah tetangga terdekat yang bersentuhan langsung dengan satu atom acuan.</p>
+  <h4>Poin bahasan</h4><p>Atom dimodelkan sebagai bola kaku berjari-jari R yang saling bersentuhan di arah paling rapat. (Askeland &amp; Wright, 2016)</p>
+  <h4>Definisi &amp; notasi</h4><p>Bilangan koordinasi (CN): SC=6, BCC=8, FCC=12, HCP=12.</p>
+  <h4>Rumus &amp; prosedur</h4><p>Selalu gambar atau hitung jarak pusat atom di arah diagonal yang bersentuhan.</p>
+  <h4>Contoh &amp; latihan</h4><p>Semakin tinggi bilangan koordinasi (12 pada FCC/HCP), semakin padat pengisian ruangnya dan makin dekat atom satu sama lain. Verifikasi arah sentuh pada FCC dan BCC.</p>
+  <h4>Batas Cakupan</h4><p>Pada keramik ionik CN dibatasi rasio r_c/r_a (Bab 2E).</p>
+  <h4>Keterkaitan</h4><p>Prasyarat langsung Bab 6 dan Bab 7.</p>
+  <h4>Kesalahan umum</h4><p>Menganggap dua atom di sepanjang rusuk kubus FCC saling bersentuhan langsung.</p>
   </details>
-
-  <details>
-  <summary><h3>F. Perbandingan dengan pendekatan lain dalam kaca dan polimer amorf versus kristalin</h3></summary>
-
-  <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan kaca dan polimer amorf versus kristalin secara tepat dalam rangkaian perbandingan pendekatan dalam memahami kaca dan polimer amorf versus kristalin. Pada akhir subbab, pembaca sanggup membedakan kaca dari polimer amorf versus kristalin dan memilih pendekatan yang tepat untuk masing-masing di dalam perbandingan pendekatan dalam memahami kaca dan polimer amorf versus kristalin.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok perbandingan dengan pendekatan lain dalam kaca dalam perbandingan pendekatan dalam memahami kaca dan polimer amorf versus kristalin</li>
-    <li>Pokok polimer amorf versus kristalin pada subbab ini</li>
-    <li>Kerangka: ikatan logam tak terarah; ionik dan kovalen terarah; dimensi hitung terkait: Pareto front: material tereliminasi bila kalah di semua indeks</li>
-    <li>Fokus bahasan: butir yang diteruskan dari pokok ini ke subbab berikutnya</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Pengertian pokok yang dikunci di subbab ini ialah kaca dan polimer amorf versus kristalin, dibaca persis dalam pakem kelompok Ilmu dan Rekayasa Material: dislokasi bergerak mudah membuat logam lunak dan ulet. Unsur istilah yang menyusunnya (kaca; polimer amorf versus kristalin) diurai lebih dulu, sebab kekeliruan pada perbandingan pendekatan dalam memahami kaca dan polimer amorf versus kristalin umumnya berawal dari istilah yang tertukar. Setiap lambang diperkenalkan bersama nama besaran dan satuannya, lalu dipertahankan maknanya sampai bab berakhir.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Rumus tumpuan subbab ini adalah pakem kelompok berikut: sifat diturunkan dari struktur pada semua skala. Hubungan itu dipakai hanya setelah syarat pada data terpenuhi, bukan dihafal lepas dari konteks kaca dan polimer amorf versus kristalin.</p>
-  <ul>
-    <li>Catat besaran yang diketahui dan yang ditanyakan pada kaca dan polimer amorf versus kristalin, lengkap dengan satuan dan tandanya.</li>
-    <li>Tentukan kaidah dari pakem di atas yang syaratnya cocok dengan data; bila syaratnya tidak terpenuhi, kembali ke definisi pada label sebelumnya.</li>
-    <li>Ganti nilai ke dalam rumus selangkah demi selangkah — satu baris untuk satu operasi — supaya titik kekeliruan mudah dilacak.</li>
-    <li>Periksa hasil dengan taksiran kasar dan dengan memasukkannya kembali ke hubungan awal; hasil baru diterima bila kedua pemeriksaan itu lolos.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Contoh yang dikerjakan sampai tuntas memakai sebuah soal terstruktur tentang perbandingan pendekatan dalam memahami kaca dan polimer amorf versus kristalin yang memuat kaca: diketahui dan ditanyakan ditulis lebih dulu, pakem ikatan logam tak terarah; ionik dan kovalen terarah diterapkan pada kaca dan polimer amorf versus kristalin baris demi baris disertai alasan tiap langkah, dan hasil akhirnya ditafsirkan kembali ke bunyi soal — tidak berhenti pada angka.</p>
-  <ul>
-    <li>Soal tiruan: kerjakan kembali contoh dengan data pada kaca diganti; selesaikan sebelum membuka pembahasan.</li>
-    <li>Soal ubahan: tukar besaran yang ditanyakan pada kaca dan polimer amorf versus kristalin, lalu tunjukkan langkah mana yang berubah karenanya.</li>
-    <li>Soal penalaran: periksa pengerjaan teman yang disediakan di subbab ini, temukan baris pertamanya yang keliru, dan perbaiki dengan alasan tertulis.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Ruang lingkup subbab ini ialah pokok judulnya di dalam perbandingan pendekatan dalam memahami kaca dan polimer amorf versus kristalin. Ruang subbab sebelumnya ("Sejarah singkat pemahaman tentang kaca dan polimer amorf versus kristalin") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Sejarah singkat pemahaman tentang kaca dan polimer amorf versus kristalin" sebagai bekal masuk; tanpa bekal itu, kaca dan polimer amorf versus kristalin kehilangan titik berangkatnya. Sebagai subbab penutup bab, pokok ini merangkum bekal perbandingan pendekatan dalam memahami kaca dan polimer amorf versus kristalin untuk dipakai pada bab berikutnya, "Salah tafsir yang lazim tentang ikatan ionik, kovalen, dan logam". Pada peta cabang Material dan Metalurgi, pokok ini bertumpu pada pakem indeks Ashby balok ringan-kaku: E^1/2 / rho dimaksimalkan dan menjadi prasyarat membaca pakem lain dalam bab yang sama.</p>
-
-  </details>
-
 </details>
 
 <details>
-<summary><h2>Bab 6: Salah tafsir yang lazim tentang ikatan ionik, kovalen, dan logam</h2></summary>
-
-<p><em>Konteks bab:</em> Ruang lingkup bab ini adalah bagian dari buku "Atom, Ikatan, dan Kristal: Fondasi Semua Sifat Material" (Bidang Teknik Mesin, cabang Material dan Metalurgi, kelompok Ilmu dan Rekayasa Material). Isi bab bergerak melalui besaran penentu dan hubungan dasar ikatan ionik, kovalen, dan logam; Salah tafsir yang lazim mengenai ikatan ionik, kovalen, dan logam; Pertanyaan terbuka terkait ikatan ionik, kovalen, dan logam; Teknik pengukuran yang terkait dengan ikatan ionik, kovalen, dan logam. Uraian lengkapnya mengikuti Batas Cakupan buku yang tertulis pada awal berkas, dengan salah tafsir yang lazim tentang ikatan ionik, kovalen, dan logam sebagai benang merah bahasannya.</p>
-
+<summary><h2>Bab 6: Struktur Kristal Logam: FCC, BCC, dan HCP</h2></summary>
+<p><strong>Catatan:</strong> Menurunkan hubungan parameter kisi a terhadap jari-jari atom R, jumlah atom n, dan faktor pemadatan atom APF.</p>
   <details>
-  <summary><h3>A. Besaran penentu dan hubungan dasar ikatan ionik, kovalen, dan logam</h3></summary>
-
+  <summary><h3>A. Struktur Face-Centered Cubic (FCC)</h3></summary>
+  <p><strong>Catatan:</strong> Fokus pemeriksaan subbab ini: Menganalisis posisi atom sudut dan pusat muka pada logam ulet seperti Al, Cu, Ni, dan Au.</p>
   <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan ikatan ionik, kovalen, dan logam secara tepat dalam rangkaian salah tafsir yang lazim tentang ikatan ionik, kovalen, dan logam. Tujuan ini terukur dari langkah tertulis yang lengkap pada soal setara mengenai ikatan ionik — bukan dari jawaban akhir yang ditebak tanpa alasan.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok besaran penentu dalam salah tafsir yang lazim tentang ikatan ionik, kovalen, dan logam</li>
-    <li>Pokok hubungan dasar ikatan ionik pada subbab ini</li>
-    <li>Pokok kovalen pada subbab ini</li>
-    <li>Kerangka: sifat diturunkan dari struktur pada semua skala; dimensi hitung terkait: struktur BCC, FCC, HCP memberi sifat mekanik berbeda</li>
-    <li>Fokus bahasan: penerapannya pada contoh dalam bab yang sama</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Pengertian pokok yang dikunci di subbab ini ialah ikatan ionik, kovalen, dan logam, dibaca persis dalam pakem kelompok Ilmu dan Rekayasa Material: ikatan logam tak terarah; ionik dan kovalen terarah. Pembaca dikenalkan pada kosakata pokoknya — ikatan ionik; kovalen; dan logam — beserta notasi penulisannya sebelum masuk ke pengerjaan. Bila satu lambang muncul dalam dua konteks di salah tafsir yang lazim tentang ikatan ionik, kovalen, dan logam, perbedaannya ditandai secara eksplisit agar tidak terbawa keliru ke subbab berikutnya.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Rumus tumpuan subbab ini adalah pakem kelompok berikut: dislokasi bergerak mudah membuat logam lunak dan ulet. Hubungan itu dipakai hanya setelah syarat pada data terpenuhi, bukan dihafal lepas dari konteks ikatan ionik, kovalen, dan logam.</p>
-  <ul>
-    <li>Catat besaran yang diketahui dan yang ditanyakan pada ikatan ionik, kovalen, dan logam, lengkap dengan satuan dan tandanya.</li>
-    <li>Tentukan kaidah dari pakem di atas yang syaratnya cocok dengan data; bila syaratnya tidak terpenuhi, kembali ke definisi pada label sebelumnya.</li>
-    <li>Ganti nilai ke dalam rumus selangkah demi selangkah — satu baris untuk satu operasi — supaya titik kekeliruan mudah dilacak.</li>
-    <li>Periksa hasil dengan taksiran kasar dan dengan memasukkannya kembali ke hubungan awal; hasil baru diterima bila kedua pemeriksaan itu lolos.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Contoh yang dikerjakan sampai tuntas memakai sebuah soal terstruktur tentang salah tafsir yang lazim tentang ikatan ionik, kovalen, dan logam yang memuat ikatan ionik: diketahui dan ditanyakan ditulis lebih dulu, pakem struktur BCC, FCC, HCP memberi sifat mekanik berbeda diterapkan pada ikatan ionik, kovalen, dan logam baris demi baris disertai alasan tiap langkah, dan hasil akhirnya ditafsirkan kembali ke bunyi soal — tidak berhenti pada angka.</p>
-  <ul>
-    <li>Soal tiruan: kerjakan kembali contoh dengan data pada ikatan ionik diganti; selesaikan sebelum membuka pembahasan.</li>
-    <li>Soal ubahan: tukar besaran yang ditanyakan pada ikatan ionik, kovalen, dan logam, lalu tunjukkan langkah mana yang berubah karenanya.</li>
-    <li>Soal penalaran: periksa pengerjaan teman yang disediakan di subbab ini, temukan baris pertamanya yang keliru, dan perbaiki dengan alasan tertulis.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Subbab ini hanya membahas pokok pada judulnya dalam salah tafsir yang lazim tentang ikatan ionik, kovalen, dan logam. Ruang subbab berikutnya ("Salah tafsir yang lazim mengenai ikatan ionik, kovalen, dan logam") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Sebagai subbab pembuka, ikatan ionik, kovalen, dan logam meletakkan bekal bagi seluruh rangkaian salah tafsir yang lazim tentang ikatan ionik, kovalen, dan logam. Ke depan, hasilnya diteruskan ke "Salah tafsir yang lazim mengenai ikatan ionik, kovalen, dan logam", yang memakai pokok ini sebagai langkah awal pengerjaannya. Pada peta cabang Material dan Metalurgi, pokok ini bertumpu pada pakem Pareto front: material tereliminasi bila kalah di semua indeks dan menjadi prasyarat membaca pakem lain dalam bab yang sama.</p>
-
-  <h4>Kesalahan umum</h4>
-  <p>Kekeliruan yang paling sering muncul pada ikatan ionik, kovalen, dan logam ialah melompat ke hitungan sebelum memeriksa syarat kaidah yang dipakai (dislokasi bergerak mudah membuat logam lunak dan ulet); hasilnya tampak rapi padahal tidak berlaku. Subbab ini menandai titik periksa syarat itu secara eksplisit dan menampilkan satu pengerjaan keliru yang lalu diperbaiki baris demi baris.</p>
-
+  <h4>Tujuan</h4><p>Menganalisis posisi atom sudut dan pusat muka pada logam ulet seperti Al, Cu, Ni, dan Au.</p>
+  <h4>Poin bahasan</h4><p>Atom saling bersentuhan rapat di sepanjang diagonal bidang muka kubus. (Callister &amp; Rethwisch, 2018)</p>
+  <h4>Definisi &amp; notasi</h4><p>n = 4 atom/sel; CN = 12; a = 2·R·akar(2); APF = 0,74 (74%).</p>
+  <h4>Rumus &amp; prosedur</h4><p>Hitung volume 4 atom bola dibagi a³ untuk membuktikan nilai APF maksimum 0,74.</p>
+  <h4>Contoh &amp; latihan</h4><p>Aluminium (FCC) memiliki R=0,143 nm sehingga a = 2×0,143×1,414 = 0,404 nm. Verifikasi APF = [4×(4/3)pi R³] / (2R akar 2)³ = 0,7405. Sebutkan 3 logam FCC lainnya.</p>
+  <h4>Batas Cakupan</h4><p>Bidang dan arah geser detail dibahas pada Bab 8.</p>
+  <h4>Keterkaitan</h4><p>Digunakan di perhitungan densitas Bab 7.</p>
+  <h4>Kesalahan umum</h4><p>Menganggap atom FCC bersentuhan di diagonal ruang seperti BCC.</p>
   </details>
-
   <details>
-  <summary><h3>B. Salah tafsir yang lazim mengenai ikatan ionik, kovalen, dan logam</h3></summary>
-
+  <summary><h3>B. Struktur Body-Centered Cubic (BCC)</h3></summary>
+  <p><strong>Catatan:</strong> Fokus pemeriksaan subbab ini: Menganalisis atom sudut dan pusat tubuh pada besi suhu ruang, kromium, dan tungsten.</p>
   <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan ikatan ionik, kovalen, dan logam secara tepat dalam rangkaian salah tafsir yang lazim tentang ikatan ionik, kovalen, dan logam. Pada akhir subbab, pembaca sanggup membedakan ikatan ionik dari kovalen dan memilih pendekatan yang tepat untuk masing-masing di dalam salah tafsir yang lazim tentang ikatan ionik, kovalen, dan logam.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok salah tafsir yang lazim mengenai ikatan ionik dalam salah tafsir yang lazim tentang ikatan ionik, kovalen, dan logam</li>
-    <li>Pokok kovalen pada subbab ini</li>
-    <li>Pokok dan logam pada subbab ini</li>
-    <li>Kerangka: struktur BCC, FCC, HCP memberi sifat mekanik berbeda; kerangka kerja terkait: ikatan logam tak terarah; ionik dan kovalen terarah</li>
-    <li>Fokus bahasan: besaran penentu hasil pada pokok ini</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Pengertian pokok yang dikunci di subbab ini ialah ikatan ionik, kovalen, dan logam, dibaca persis dalam pakem kelompok Ilmu dan Rekayasa Material: ikatan logam tak terarah; ionik dan kovalen terarah. Unsur istilah yang menyusunnya (ikatan ionik; kovalen; dan logam) diurai lebih dulu, sebab kekeliruan pada salah tafsir yang lazim tentang ikatan ionik, kovalen, dan logam umumnya berawal dari istilah yang tertukar. Setiap lambang diperkenalkan bersama nama besaran dan satuannya, lalu dipertahankan maknanya sampai bab berakhir.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Rumus tumpuan subbab ini adalah pakem kelompok berikut: dislokasi bergerak mudah membuat logam lunak dan ulet. Hubungan itu dipakai hanya setelah syarat pada data terpenuhi, bukan dihafal lepas dari konteks ikatan ionik, kovalen, dan logam.</p>
-  <ul>
-    <li>Catat besaran yang diketahui dan yang ditanyakan pada ikatan ionik, kovalen, dan logam, lengkap dengan satuan dan tandanya.</li>
-    <li>Tentukan kaidah dari pakem di atas yang syaratnya cocok dengan data; bila syaratnya tidak terpenuhi, kembali ke definisi pada label sebelumnya.</li>
-    <li>Ganti nilai ke dalam rumus selangkah demi selangkah — satu baris untuk satu operasi — supaya titik kekeliruan mudah dilacak.</li>
-    <li>Periksa hasil dengan taksiran kasar dan dengan memasukkannya kembali ke hubungan awal; hasil baru diterima bila kedua pemeriksaan itu lolos.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Contoh yang dikerjakan sampai tuntas memakai sebuah soal terstruktur tentang salah tafsir yang lazim tentang ikatan ionik, kovalen, dan logam yang memuat ikatan ionik: diketahui dan ditanyakan ditulis lebih dulu, pakem struktur BCC, FCC, HCP memberi sifat mekanik berbeda diterapkan pada ikatan ionik, kovalen, dan logam baris demi baris disertai alasan tiap langkah, dan hasil akhirnya ditafsirkan kembali ke bunyi soal — tidak berhenti pada angka.</p>
-  <ul>
-    <li>Soal tiruan: kerjakan kembali contoh dengan data pada ikatan ionik diganti; selesaikan sebelum membuka pembahasan.</li>
-    <li>Soal ubahan: tukar besaran yang ditanyakan pada ikatan ionik, kovalen, dan logam, lalu tunjukkan langkah mana yang berubah karenanya.</li>
-    <li>Soal penalaran: periksa pengerjaan teman yang disediakan di subbab ini, temukan baris pertamanya yang keliru, dan perbaiki dengan alasan tertulis.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Ruang lingkup subbab ini ialah pokok judulnya di dalam salah tafsir yang lazim tentang ikatan ionik, kovalen, dan logam. Ruang subbab sebelumnya ("Besaran penentu dan hubungan dasar ikatan ionik, kovalen, dan logam") dan subbab berikutnya ("Pertanyaan terbuka terkait ikatan ionik, kovalen, dan logam") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Besaran penentu dan hubungan dasar ikatan ionik, kovalen, dan logam" sebagai bekal masuk; tanpa bekal itu, ikatan ionik, kovalen, dan logam kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Pertanyaan terbuka terkait ikatan ionik, kovalen, dan logam", yang memakai pokok ini sebagai langkah awal pengerjaannya. Pada peta cabang Material dan Metalurgi, pokok ini bertumpu pada pakem peta Ashby membandingkan keluarga material sepintas dan menjadi prasyarat membaca pakem lain dalam bab yang sama.</p>
-
-  <h4>Kesalahan umum</h4>
-  <p>Kekeliruan yang paling sering muncul pada ikatan ionik, kovalen, dan logam ialah melompat ke hitungan sebelum memeriksa syarat kaidah yang dipakai (dislokasi bergerak mudah membuat logam lunak dan ulet); hasilnya tampak rapi padahal tidak berlaku. Subbab ini menandai titik periksa syarat itu secara eksplisit dan menampilkan satu pengerjaan keliru yang lalu diperbaiki baris demi baris.</p>
-
+  <h4>Tujuan</h4><p>Menganalisis atom sudut dan pusat tubuh pada besi suhu ruang, kromium, dan tungsten.</p>
+  <h4>Poin bahasan</h4><p>Atom saling bersentuhan di sepanjang diagonal ruang kubus dengan kepadatan sedikit di bawah FCC. (Callister &amp; Rethwisch, 2018)</p>
+  <h4>Definisi &amp; notasi</h4><p>n = 2 atom/sel; CN = 8; a = 4·R / akar(3); APF = 0,68 (68%).</p>
+  <h4>Rumus &amp; prosedur</h4><p>Hitung n = 8×(1/8) + 1 = 2 atom dan buktikan APF = 0,6802.</p>
+  <h4>Contoh &amp; latihan</h4><p>Besi alpha (BCC) memiliki R=0,124 nm sehingga a = 4×0,124/1,732 = 0,286 nm. Hitung parameter kisi untuk tungsten (R=0,137 nm).</p>
+  <h4>Batas Cakupan</h4><p>Logam BCC umumnya mengalami transisi ulet-ke-getas di suhu rendah.</p>
+  <h4>Keterkaitan</h4><p>Terkait dengan perilaku dislokasi Buku 03.</p>
+  <h4>Kesalahan umum</h4><p>Menulis jumlah atom sel satuan BCC sebanyak 9 (lupa membagi atom sudut dengan 8).</p>
   </details>
-
   <details>
-  <summary><h3>C. Pertanyaan terbuka terkait ikatan ionik, kovalen, dan logam</h3></summary>
-
+  <summary><h3>C. Struktur Hexagonal Close-Packed (HCP)</h3></summary>
+  <p><strong>Catatan:</strong> Fokus pemeriksaan subbab ini: Menganalisis penumpukan bidang rapat ABAB pada magnesium, titanium, dan seng.</p>
   <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan ikatan ionik, kovalen, dan logam secara tepat dalam rangkaian salah tafsir yang lazim tentang ikatan ionik, kovalen, dan logam. Tujuan ini terukur dari langkah tertulis yang lengkap pada soal setara mengenai ikatan ionik — bukan dari jawaban akhir yang ditebak tanpa alasan.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok pertanyaan terbuka terkait ikatan ionik dalam salah tafsir yang lazim tentang ikatan ionik, kovalen, dan logam</li>
-    <li>Pokok kovalen pada subbab ini</li>
-    <li>Pokok dan logam pada subbab ini</li>
-    <li>Kerangka: ikatan logam tak terarah; ionik dan kovalen terarah; kerangka kerja terkait: sifat diturunkan dari struktur pada semua skala</li>
-    <li>Fokus bahasan: cara memeriksa kebenaran hasil pada pokok ini</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Subbab ini membuka dengan menegaskan arti ikatan ionik, kovalen, dan logam sebagaimana dirumuskan pakem kelompok Ilmu dan Rekayasa Material: ikatan logam tak terarah; ionik dan kovalen terarah. Unsur istilah yang menyusunnya (ikatan ionik; kovalen; dan logam) diurai lebih dulu, sebab kekeliruan pada salah tafsir yang lazim tentang ikatan ionik, kovalen, dan logam umumnya berawal dari istilah yang tertukar. Setiap lambang diperkenalkan bersama nama besaran dan satuannya, lalu dipertahankan maknanya sampai bab berakhir.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Kaidah hitung yang mengatur ikatan ionik, kovalen, dan logam diringkas oleh pakem kelompok berikut: dislokasi bergerak mudah membuat logam lunak dan ulet. Subbab ini menurunkan kaidah itu dari definisi, lalu memakainya dalam prosedur baku berikut.</p>
-  <ul>
-    <li>Berangkat dari definisi ikatan ionik, kovalen, dan logam pada label sebelumnya, tuliskan hubungan yang menghubungkan besaran diketahui dengan yang ditanyakan.</li>
-    <li>Susun data ke bentuk yang diminta kaidah (samakan satuan, rapikan tanda, kelompokkan suku sejenis bila ada).</li>
-    <li>Jalankan prosedur baris demi baris; di setiap pergantian baris, sebutkan kaidah yang dipakai agar pengerjaan dapat diaudit.</li>
-    <li>Nilai hasil dengan dua cara: taksiran kewajaran dan pengerjaan balik dari jawaban menuju data awal.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Contoh terpandu pada subbab ini menuntaskan satu kasus ikatan ionik dari awal sampai akhir: rumusan soal, penerapan pakem struktur BCC, FCC, HCP memberi sifat mekanik berbeda pada ikatan ionik, kovalen, dan logam, sampai penafsiran hasil — setiap baris hitungan diberi keterangan kaidah yang sedang dipakai.</p>
-  <ul>
-    <li>Kerjakan soal dengan pola contoh tetapi data ikatan ionik yang baru; kunci hanya memuat hasil akhir, jadi langkah harus ditulis lengkap.</li>
-    <li>Buat satu soal setara tentang ikatan ionik, kovalen, dan logam dari konteks bab ini, tukarkan dengan pembaca lain, dan nilai pengerjaannya memakai daftar periksa subbab ini.</li>
-    <li>Tutup subbab dengan satu soal campuran yang memadukan subbab ini dengan subbab sebelumnya dalam bab yang sama.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Subbab ini hanya membahas pokok pada judulnya dalam salah tafsir yang lazim tentang ikatan ionik, kovalen, dan logam. Ruang subbab sebelumnya ("Salah tafsir yang lazim mengenai ikatan ionik, kovalen, dan logam") dan subbab berikutnya ("Teknik pengukuran yang terkait dengan ikatan ionik, kovalen, dan logam") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Salah tafsir yang lazim mengenai ikatan ionik, kovalen, dan logam" sebagai bekal masuk; tanpa bekal itu, ikatan ionik, kovalen, dan logam kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Teknik pengukuran yang terkait dengan ikatan ionik, kovalen, dan logam", yang memakai pokok ini sebagai langkah awal pengerjaannya. Kedudukan subbab ini pada cabang Material dan Metalurgi ditopang oleh pakem Pareto front: material tereliminasi bila kalah di semua indeks; dari simpul itulah jalur belajar diteruskan ke pokok lain yang memakai hasil ikatan ionik, kovalen, dan logam sebagai bahan mentahnya.</p>
-
+  <h4>Tujuan</h4><p>Menganalisis penumpukan bidang rapat ABAB pada magnesium, titanium, dan seng.</p>
+  <h4>Poin bahasan</h4><p>Sama padatnya dengan FCC (APF=0,74) tetapi memiliki lebih sedikit sistem geser sehingga kurang ulet. (Askeland &amp; Wright, 2016)</p>
+  <h4>Definisi &amp; notasi</h4><p>n = 6 atom/sel; CN = 12; a = 2R; c/a ideal = 1,633; APF = 0,74.</p>
+  <h4>Rumus &amp; prosedur</h4><p>Hitung luas alas heksagon 6 segitiga sama sisi lalu kalikan tinggi c untuk mencari volume sel.</p>
+  <h4>Contoh &amp; latihan</h4><p>Magnesium (HCP) memiliki a=0,321 nm dan c=0,521 nm (rasio c/a=1,623, sangat dekat ideal!). Mengapa seng (c/a=1,856) menyimpang dari rasio ideal?</p>
+  <h4>Batas Cakupan</h4><p>Simetri 4-indeks Miller-Bravais dibahas ringkas di Bab 8.</p>
+  <h4>Keterkaitan</h4><p>Menjelaskan keuletan lebih rendah Mg dibanding Al.</p>
+  <h4>Kesalahan umum</h4><p>Menyalin rasio c/a=1,633 mentah-mentah tanpa mengecek data kristal aktual.</p>
   </details>
-
   <details>
-  <summary><h3>D. Teknik pengukuran yang terkait dengan ikatan ionik, kovalen, dan logam</h3></summary>
-
+  <summary><h3>D. Perbedaan urutan tumpukan ABCABC vs ABAB</h3></summary>
+  <p><strong>Catatan:</strong> Fokus pemeriksaan subbab ini: Memvisualisasikan mengapa susunan bidang rapat 2D menghasilkan dua struktur 3D berbeda.</p>
   <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan ikatan ionik, kovalen, dan logam secara tepat dalam rangkaian salah tafsir yang lazim tentang ikatan ionik, kovalen, dan logam. Pembaca dinyatakan tuntas bila sanggup memeriksa kewajaran hasil ikatan ionik dan menunjukkan letak kekeliruan pada pengerjaan yang sengaja dibuat menyimpang.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok teknik pengukuran yang terkait dengan ikatan ionik dalam salah tafsir yang lazim tentang ikatan ionik, kovalen, dan logam</li>
-    <li>Pokok kovalen pada subbab ini</li>
-    <li>Pokok dan logam pada subbab ini</li>
-    <li>Kerangka: struktur BCC, FCC, HCP memberi sifat mekanik berbeda; dimensi hitung terkait: peta Ashby membandingkan keluarga material sepintas</li>
-    <li>Fokus bahasan: bagian pembentuknya beserta hubungan antarunsur</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Pengertian pokok yang dikunci di subbab ini ialah ikatan ionik, kovalen, dan logam, dibaca persis dalam pakem kelompok Ilmu dan Rekayasa Material: ikatan logam tak terarah; ionik dan kovalen terarah. Pembaca dikenalkan pada kosakata pokoknya — ikatan ionik; kovalen; dan logam — beserta notasi penulisannya sebelum masuk ke pengerjaan. Bila satu lambang muncul dalam dua konteks di salah tafsir yang lazim tentang ikatan ionik, kovalen, dan logam, perbedaannya ditandai secara eksplisit agar tidak terbawa keliru ke subbab berikutnya.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Rumus tumpuan subbab ini adalah pakem kelompok berikut: dislokasi bergerak mudah membuat logam lunak dan ulet. Hubungan itu dipakai hanya setelah syarat pada data terpenuhi, bukan dihafal lepas dari konteks ikatan ionik, kovalen, dan logam.</p>
-  <ul>
-    <li>Catat besaran yang diketahui dan yang ditanyakan pada ikatan ionik, kovalen, dan logam, lengkap dengan satuan dan tandanya.</li>
-    <li>Tentukan kaidah dari pakem di atas yang syaratnya cocok dengan data; bila syaratnya tidak terpenuhi, kembali ke definisi pada label sebelumnya.</li>
-    <li>Ganti nilai ke dalam rumus selangkah demi selangkah — satu baris untuk satu operasi — supaya titik kekeliruan mudah dilacak.</li>
-    <li>Periksa hasil dengan taksiran kasar dan dengan memasukkannya kembali ke hubungan awal; hasil baru diterima bila kedua pemeriksaan itu lolos.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Contoh yang dikerjakan sampai tuntas memakai sebuah soal terstruktur tentang salah tafsir yang lazim tentang ikatan ionik, kovalen, dan logam yang memuat ikatan ionik: diketahui dan ditanyakan ditulis lebih dulu, pakem Pareto front: material tereliminasi bila kalah di semua indeks diterapkan pada ikatan ionik, kovalen, dan logam baris demi baris disertai alasan tiap langkah, dan hasil akhirnya ditafsirkan kembali ke bunyi soal — tidak berhenti pada angka.</p>
-  <ul>
-    <li>Soal tiruan: kerjakan kembali contoh dengan data pada ikatan ionik diganti; selesaikan sebelum membuka pembahasan.</li>
-    <li>Soal ubahan: tukar besaran yang ditanyakan pada ikatan ionik, kovalen, dan logam, lalu tunjukkan langkah mana yang berubah karenanya.</li>
-    <li>Soal penalaran: periksa pengerjaan teman yang disediakan di subbab ini, temukan baris pertamanya yang keliru, dan perbaiki dengan alasan tertulis.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Subbab ini hanya membahas pokok pada judulnya dalam salah tafsir yang lazim tentang ikatan ionik, kovalen, dan logam. Ruang subbab sebelumnya ("Pertanyaan terbuka terkait ikatan ionik, kovalen, dan logam") dan subbab berikutnya ("Perbandingan dengan pendekatan lain dalam ikatan ionik, kovalen, dan logam") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Pertanyaan terbuka terkait ikatan ionik, kovalen, dan logam" sebagai bekal masuk; tanpa bekal itu, ikatan ionik, kovalen, dan logam kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Perbandingan dengan pendekatan lain dalam ikatan ionik, kovalen, dan logam", yang memakai pokok ini sebagai langkah awal pengerjaannya. Pada peta cabang Material dan Metalurgi, pokok ini bertumpu pada pakem struktur BCC, FCC, HCP memberi sifat mekanik berbeda dan menjadi prasyarat membaca pakem lain dalam bab yang sama.</p>
-
-  <h4>Kesalahan umum</h4>
-  <p>Kekeliruan yang paling sering muncul pada ikatan ionik, kovalen, dan logam ialah melompat ke hitungan sebelum memeriksa syarat kaidah yang dipakai (dislokasi bergerak mudah membuat logam lunak dan ulet); hasilnya tampak rapi padahal tidak berlaku. Subbab ini menandai titik periksa syarat itu secara eksplisit dan menampilkan satu pengerjaan keliru yang lalu diperbaiki baris demi baris.</p>
-
+  <h4>Tujuan</h4><p>Memvisualisasikan mengapa susunan bidang rapat 2D menghasilkan dua struktur 3D berbeda.</p>
+  <h4>Poin bahasan</h4><p>Tiga lapisan berbeda (A, B, C) membentuk FCC; dua lapisan bergantian (A, B) membentuk HCP. (Callister &amp; Rethwisch, 2018)</p>
+  <h4>Definisi &amp; notasi</h4><p>Kepadatan bidang sama, namun orientasi bidang geser 3D berbeda drastis.</p>
+  <h4>Rumus &amp; prosedur</h4><p>Susun koin atau bola untuk membandingkan posisi lubang C terhadap lapisan A.</p>
+  <h4>Contoh &amp; latihan</h4><p>Kesalahan urutan lokal (stacking fault) di dalam logam FCC menghasilkan pita lokal mirip HCP (materi cacat bidang Buku 03)! Sebutkan nama lain FCC (cubic close-packed).</p>
+  <h4>Batas Cakupan</h4><p>Rincian stacking fault dibahas di Buku 03.</p>
+  <h4>Keterkaitan</h4><p>Melengkapi pemahaman Bab 6A dan 6C.</p>
+  <h4>Kesalahan umum</h4><p>Mengira FCC dan HCP identik karena nilai APF keduanya sama-sama 0,74.</p>
   </details>
-
   <details>
-  <summary><h3>E. Perbandingan dengan pendekatan lain dalam ikatan ionik, kovalen, dan logam</h3></summary>
-
+  <summary><h3>E. Situs kosong interstisial: oktahedral dan tetrahedral</h3></summary>
+  <p><strong>Catatan:</strong> Fokus pemeriksaan subbab ini: Mengidentifikasi celah ruang di antara atom logam tempat atom kecil seperti karbon atau hidrogen menyisip.</p>
   <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan ikatan ionik, kovalen, dan logam secara tepat dalam rangkaian salah tafsir yang lazim tentang ikatan ionik, kovalen, dan logam. Pembaca dinyatakan tuntas bila sanggup memeriksa kewajaran hasil ikatan ionik dan menunjukkan letak kekeliruan pada pengerjaan yang sengaja dibuat menyimpang.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok perbandingan dengan pendekatan lain dalam ikatan ionik dalam salah tafsir yang lazim tentang ikatan ionik, kovalen, dan logam</li>
-    <li>Pokok kovalen pada subbab ini</li>
-    <li>Pokok dan logam pada subbab ini</li>
-    <li>Kerangka: Pareto front: material tereliminasi bila kalah di semua indeks; kerangka kerja terkait: sifat diturunkan dari struktur pada semua skala</li>
-    <li>Fokus bahasan: penerapannya pada contoh dalam bab yang sama</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Subbab ini membuka dengan menegaskan arti ikatan ionik, kovalen, dan logam sebagaimana dirumuskan pakem kelompok Ilmu dan Rekayasa Material: ikatan logam tak terarah; ionik dan kovalen terarah. Istilah penyusunnya — ikatan ionik; kovalen; dan logam — didefinisikan satu per satu sebelum dipakai, dan istilah yang mirip tetapi berlainan makna ditegaskan batasnya terhadap pokok tetangga di dalam salah tafsir yang lazim tentang ikatan ionik, kovalen, dan logam. Notasi serta singkatan ditulis lengkap saat pertama kali muncul (nama besaran, simbol, dan satuannya bila ada), kemudian dipakai secara konsisten sampai akhir bab; lambang yang sama tidak dibiarkan bergeser arti antar subbab.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Kaidah hitung yang mengatur ikatan ionik, kovalen, dan logam diringkas oleh pakem kelompok berikut: dislokasi bergerak mudah membuat logam lunak dan ulet. Subbab ini menurunkan kaidah itu dari definisi, lalu memakainya dalam prosedur baku berikut.</p>
-  <ul>
-    <li>Berangkat dari definisi ikatan ionik, kovalen, dan logam pada label sebelumnya, tuliskan hubungan yang menghubungkan besaran diketahui dengan yang ditanyakan.</li>
-    <li>Susun data ke bentuk yang diminta kaidah (samakan satuan, rapikan tanda, kelompokkan suku sejenis bila ada).</li>
-    <li>Jalankan prosedur baris demi baris; di setiap pergantian baris, sebutkan kaidah yang dipakai agar pengerjaan dapat diaudit.</li>
-    <li>Nilai hasil dengan dua cara: taksiran kewajaran dan pengerjaan balik dari jawaban menuju data awal.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Contoh terpandu pada subbab ini menuntaskan satu kasus ikatan ionik dari awal sampai akhir: rumusan soal, penerapan pakem peta Ashby membandingkan keluarga material sepintas pada ikatan ionik, kovalen, dan logam, sampai penafsiran hasil — setiap baris hitungan diberi keterangan kaidah yang sedang dipakai.</p>
-  <ul>
-    <li>Kerjakan soal dengan pola contoh tetapi data ikatan ionik yang baru; kunci hanya memuat hasil akhir, jadi langkah harus ditulis lengkap.</li>
-    <li>Buat satu soal setara tentang ikatan ionik, kovalen, dan logam dari konteks bab ini, tukarkan dengan pembaca lain, dan nilai pengerjaannya memakai daftar periksa subbab ini.</li>
-    <li>Tutup subbab dengan satu soal campuran yang memadukan subbab ini dengan subbab sebelumnya dalam bab yang sama.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Subbab ini hanya membahas pokok pada judulnya dalam salah tafsir yang lazim tentang ikatan ionik, kovalen, dan logam. Ruang subbab sebelumnya ("Teknik pengukuran yang terkait dengan ikatan ionik, kovalen, dan logam") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Teknik pengukuran yang terkait dengan ikatan ionik, kovalen, dan logam" sebagai bekal masuk; tanpa bekal itu, ikatan ionik, kovalen, dan logam kehilangan titik berangkatnya. Sebagai subbab penutup bab, pokok ini merangkum bekal salah tafsir yang lazim tentang ikatan ionik, kovalen, dan logam untuk dipakai pada bab berikutnya, "Teknik analisis terkait parameter kisi dan densitas teoritis". Kedudukan subbab ini pada cabang Material dan Metalurgi ditopang oleh pakem sifat diturunkan dari struktur pada semua skala; dari simpul itulah jalur belajar diteruskan ke pokok lain yang memakai hasil ikatan ionik, kovalen, dan logam sebagai bahan mentahnya.</p>
-
+  <h4>Tujuan</h4><p>Mengidentifikasi celah ruang di antara atom logam tempat atom kecil seperti karbon atau hidrogen menyisip.</p>
+  <h4>Poin bahasan</h4><p>Meski APF FCC lebih besar (0,74 vs 0,68), ukuran celah oktahedral individu di FCC justru lebih lega daripada BCC! (Askeland &amp; Wright, 2016)</p>
+  <h4>Definisi &amp; notasi</h4><p>Jari-jari celah oktahedral FCC = 0,414·R; BCC ≈ 0,155·R (tetrahedral BCC lebih besar: 0,291·R).</p>
+  <h4>Rumus &amp; prosedur</h4><p>Bandingkan jari-jari atom karbon (~0,077 nm) terhadap celah kisi besi.</p>
+  <h4>Contoh &amp; latihan</h4><p>Di besi gamma FCC (R=0,129 nm), celah oktahedral 0,053 nm jauh lebih ramah bagi karbon dibanding celah oktahedral besi alpha BCC (0,019 nm), menjelaskan kelarutan karbon tinggi di austenit! Hitung perbandingan volumenya.</p>
+  <h4>Batas Cakupan</h4><p>Cacat interstisial dibahas lanjut di Buku 03.</p>
+  <h4>Keterkaitan</h4><p>Menjelaskan fakta alotropi Bab 5D.</p>
+  <h4>Kesalahan umum</h4><p>Mengira kepadatan APF lebih rendah otomatis berarti ukuran satu lubang atomnya lebih besar.</p>
   </details>
-
 </details>
 
 <details>
-<summary><h2>Bab 7: Teknik analisis terkait parameter kisi dan densitas teoritis</h2></summary>
-
-<p><em>Konteks bab:</em> Ruang lingkup bab ini adalah bagian dari buku "Atom, Ikatan, dan Kristal: Fondasi Semua Sifat Material" (Bidang Teknik Mesin, cabang Material dan Metalurgi, kelompok Ilmu dan Rekayasa Material). Isi bab bergerak melalui pengertian parameter kisi dan densitas teoritis dan kedudukannya dalam bab ini; Besaran penentu dan hubungan dasar parameter kisi dan densitas teoritis; Mekanisme parameter kisi dan densitas teoritis langkah demi langkah; Pertanyaan terbuka terkait parameter kisi dan densitas teoritis. Uraian lengkapnya mengikuti Batas Cakupan buku yang tertulis pada awal berkas, dengan teknik analisis terkait parameter kisi dan densitas teoritis sebagai benang merah bahasannya.</p>
-
+<summary><h2>Bab 7: Parameter Kisi dan Perhitungan Densitas Teoretis</h2></summary>
+<p><strong>Catatan:</strong> Menghitung densitas padatan langsung dari struktur kristal dan membandingkannya dengan data eksperimen.</p>
   <details>
-  <summary><h3>A. Pengertian parameter kisi dan densitas teoritis dan kedudukannya dalam bab ini</h3></summary>
-
+  <summary><h3>A. Penurunan rumus densitas teoretis rho</h3></summary>
+  <p><strong>Catatan:</strong> Fokus pemeriksaan subbab ini: Menghubungkan massa atom di dalam satu sel satuan dengan volume ruang sel tersebut.</p>
   <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan parameter kisi dan densitas teoritis secara tepat dalam rangkaian teknik analisis terkait parameter kisi dan densitas teoritis. Keberhasilan subbab ini tampak ketika pembaca mengerjakan ulang pokok parameter kisi tanpa membuka contoh dan mampu menyebutkan syarat yang membuat pengerjaannya sah.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok pengertian parameter kisi dalam teknik analisis terkait parameter kisi dan densitas teoritis</li>
-    <li>Pokok densitas teoritis pada subbab ini</li>
-    <li>Pokok kedudukannya dalam bab ini pada subbab ini</li>
-    <li>Kerangka: struktur BCC, FCC, HCP memberi sifat mekanik berbeda; dimensi hitung terkait: ikatan logam tak terarah; ionik dan kovalen terarah</li>
-    <li>Fokus bahasan: kesalahan tafsir yang paling sering muncul pada pokok ini</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Pengertian pokok yang dikunci di subbab ini ialah parameter kisi dan densitas teoritis, dibaca persis dalam pakem kelompok Ilmu dan Rekayasa Material: sifat diturunkan dari struktur pada semua skala. Istilah penyusunnya — parameter kisi; densitas teoritis — didefinisikan satu per satu sebelum dipakai, dan istilah yang mirip tetapi berlainan makna ditegaskan batasnya terhadap pokok tetangga di dalam teknik analisis terkait parameter kisi dan densitas teoritis. Notasi serta singkatan ditulis lengkap saat pertama kali muncul (nama besaran, simbol, dan satuannya bila ada), kemudian dipakai secara konsisten sampai akhir bab; lambang yang sama tidak dibiarkan bergeser arti antar subbab.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Rumus tumpuan subbab ini adalah pakem kelompok berikut: struktur BCC, FCC, HCP memberi sifat mekanik berbeda. Hubungan itu dipakai hanya setelah syarat pada data terpenuhi, bukan dihafal lepas dari konteks parameter kisi dan densitas teoritis.</p>
-  <ul>
-    <li>Catat besaran yang diketahui dan yang ditanyakan pada parameter kisi dan densitas teoritis, lengkap dengan satuan dan tandanya.</li>
-    <li>Tentukan kaidah dari pakem di atas yang syaratnya cocok dengan data; bila syaratnya tidak terpenuhi, kembali ke definisi pada label sebelumnya.</li>
-    <li>Ganti nilai ke dalam rumus selangkah demi selangkah — satu baris untuk satu operasi — supaya titik kekeliruan mudah dilacak.</li>
-    <li>Periksa hasil dengan taksiran kasar dan dengan memasukkannya kembali ke hubungan awal; hasil baru diterima bila kedua pemeriksaan itu lolos.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Contoh yang dikerjakan sampai tuntas memakai sebuah soal terstruktur tentang teknik analisis terkait parameter kisi dan densitas teoritis yang memuat parameter kisi: diketahui dan ditanyakan ditulis lebih dulu, pakem peta Ashby membandingkan keluarga material sepintas diterapkan pada parameter kisi dan densitas teoritis baris demi baris disertai alasan tiap langkah, dan hasil akhirnya ditafsirkan kembali ke bunyi soal — tidak berhenti pada angka.</p>
-  <ul>
-    <li>Soal tiruan: kerjakan kembali contoh dengan data pada parameter kisi diganti; selesaikan sebelum membuka pembahasan.</li>
-    <li>Soal ubahan: tukar besaran yang ditanyakan pada parameter kisi dan densitas teoritis, lalu tunjukkan langkah mana yang berubah karenanya.</li>
-    <li>Soal penalaran: periksa pengerjaan teman yang disediakan di subbab ini, temukan baris pertamanya yang keliru, dan perbaiki dengan alasan tertulis.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Di sini teknik analisis terkait parameter kisi dan densitas teoritis dibatasi pada pokok judul subbab ini saja. Ruang subbab berikutnya ("Besaran penentu dan hubungan dasar parameter kisi dan densitas teoritis") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Sebagai subbab pembuka, parameter kisi dan densitas teoritis meletakkan bekal bagi seluruh rangkaian teknik analisis terkait parameter kisi dan densitas teoritis. Ke depan, hasilnya diteruskan ke "Besaran penentu dan hubungan dasar parameter kisi dan densitas teoritis", yang memakai pokok ini sebagai langkah awal pengerjaannya. Pada peta cabang Material dan Metalurgi, pokok ini bertumpu pada pakem dislokasi bergerak mudah membuat logam lunak dan ulet dan menjadi prasyarat membaca pakem lain dalam bab yang sama.</p>
-
+  <h4>Tujuan</h4><p>Menghubungkan massa atom di dalam satu sel satuan dengan volume ruang sel tersebut.</p>
+  <h4>Poin bahasan</h4><p>Rumus dasar ini menjadi bukti kuantitatif keberhasilan model kristalografi! (Callister &amp; Rethwisch, 2018)</p>
+  <h4>Definisi &amp; notasi</h4><p>rho = (n · A) / (V_C · N_A).</p>
+  <h4>Rumus &amp; prosedur</h4><p>Pastikan V_C dikonversi ke cm³ dan A dalam g/mol agar hasil langsung berdimensi g/cm³.</p>
+  <h4>Contoh &amp; latihan</h4><p>Untuk tembaga (FCC, n=4, A=63,55 g/mol, a=0,3615 nm): V_C = 4,724×10^-23 cm³, sehingga rho = (4×63,55)/(4,724e-23×6,022e23) = 8,93 g/cm³ (eksperimen: 8,94 g/cm³!). Hitung untuk aluminium (a=0,405 nm).</p>
+  <h4>Batas Cakupan</h4><p>Selalu sedikit berbeda dari bahan nyata akibat cacat lowong/porositas.</p>
+  <h4>Keterkaitan</h4><p>Verifikasi fisik dari Bab 6.</p>
+  <h4>Kesalahan umum</h4><p>Mengalikan n=4 untuk BCC atau lupa pangkat tiga pada konversi nm ke cm.</p>
   </details>
-
   <details>
-  <summary><h3>B. Besaran penentu dan hubungan dasar parameter kisi dan densitas teoritis</h3></summary>
-
+  <summary><h3>B. Menentukan jenis kristal dari data densitas dan kisi</h3></summary>
+  <p><strong>Catatan:</strong> Fokus pemeriksaan subbab ini: Membalik rumus densitas untuk mencari nilai n (jumlah atom per sel) dan mengenali tipe kubik.</p>
   <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan parameter kisi dan densitas teoritis secara tepat dalam rangkaian teknik analisis terkait parameter kisi dan densitas teoritis. Tujuan ini terukur dari langkah tertulis yang lengkap pada soal setara mengenai parameter kisi — bukan dari jawaban akhir yang ditebak tanpa alasan.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok besaran penentu dalam teknik analisis terkait parameter kisi dan densitas teoritis</li>
-    <li>Pokok hubungan dasar parameter kisi pada subbab ini</li>
-    <li>Pokok densitas teoritis pada subbab ini</li>
-    <li>Kerangka: ikatan logam tak terarah; ionik dan kovalen terarah; dimensi hitung terkait: Pareto front: material tereliminasi bila kalah di semua indeks</li>
-    <li>Fokus bahasan: pengertian dan kedudukan pokok ini dalam babnya</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Pengertian pokok yang dikunci di subbab ini ialah parameter kisi dan densitas teoritis, dibaca persis dalam pakem kelompok Ilmu dan Rekayasa Material: Pareto front: material tereliminasi bila kalah di semua indeks. Pembaca dikenalkan pada kosakata pokoknya — parameter kisi; densitas teoritis — beserta notasi penulisannya sebelum masuk ke pengerjaan. Bila satu lambang muncul dalam dua konteks di teknik analisis terkait parameter kisi dan densitas teoritis, perbedaannya ditandai secara eksplisit agar tidak terbawa keliru ke subbab berikutnya.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Rumus tumpuan subbab ini adalah pakem kelompok berikut: peta Ashby membandingkan keluarga material sepintas. Hubungan itu dipakai hanya setelah syarat pada data terpenuhi, bukan dihafal lepas dari konteks parameter kisi dan densitas teoritis.</p>
-  <ul>
-    <li>Catat besaran yang diketahui dan yang ditanyakan pada parameter kisi dan densitas teoritis, lengkap dengan satuan dan tandanya.</li>
-    <li>Tentukan kaidah dari pakem di atas yang syaratnya cocok dengan data; bila syaratnya tidak terpenuhi, kembali ke definisi pada label sebelumnya.</li>
-    <li>Ganti nilai ke dalam rumus selangkah demi selangkah — satu baris untuk satu operasi — supaya titik kekeliruan mudah dilacak.</li>
-    <li>Periksa hasil dengan taksiran kasar dan dengan memasukkannya kembali ke hubungan awal; hasil baru diterima bila kedua pemeriksaan itu lolos.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Contoh yang dikerjakan sampai tuntas memakai sebuah soal terstruktur tentang teknik analisis terkait parameter kisi dan densitas teoritis yang memuat parameter kisi: diketahui dan ditanyakan ditulis lebih dulu, pakem struktur BCC, FCC, HCP memberi sifat mekanik berbeda diterapkan pada parameter kisi dan densitas teoritis baris demi baris disertai alasan tiap langkah, dan hasil akhirnya ditafsirkan kembali ke bunyi soal — tidak berhenti pada angka.</p>
-  <ul>
-    <li>Soal tiruan: kerjakan kembali contoh dengan data pada parameter kisi diganti; selesaikan sebelum membuka pembahasan.</li>
-    <li>Soal ubahan: tukar besaran yang ditanyakan pada parameter kisi dan densitas teoritis, lalu tunjukkan langkah mana yang berubah karenanya.</li>
-    <li>Soal penalaran: periksa pengerjaan teman yang disediakan di subbab ini, temukan baris pertamanya yang keliru, dan perbaiki dengan alasan tertulis.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Subbab ini hanya membahas pokok pada judulnya dalam teknik analisis terkait parameter kisi dan densitas teoritis. Ruang subbab sebelumnya ("Pengertian parameter kisi dan densitas teoritis dan kedudukannya dalam bab ini") dan subbab berikutnya ("Mekanisme parameter kisi dan densitas teoritis langkah demi langkah") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Pengertian parameter kisi dan densitas teoritis dan kedudukannya dalam bab ini" sebagai bekal masuk; tanpa bekal itu, parameter kisi dan densitas teoritis kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Mekanisme parameter kisi dan densitas teoritis langkah demi langkah", yang memakai pokok ini sebagai langkah awal pengerjaannya. Pada peta cabang Material dan Metalurgi, pokok ini bertumpu pada pakem dislokasi bergerak mudah membuat logam lunak dan ulet dan menjadi prasyarat membaca pakem lain dalam bab yang sama.</p>
-
-  <h4>Kesalahan umum</h4>
-  <p>Kekeliruan yang paling sering muncul pada parameter kisi dan densitas teoritis ialah melompat ke hitungan sebelum memeriksa syarat kaidah yang dipakai (peta Ashby membandingkan keluarga material sepintas); hasilnya tampak rapi padahal tidak berlaku. Subbab ini menandai titik periksa syarat itu secara eksplisit dan menampilkan satu pengerjaan keliru yang lalu diperbaiki baris demi baris.</p>
-
+  <h4>Tujuan</h4><p>Membalik rumus densitas untuk mencari nilai n (jumlah atom per sel) dan mengenali tipe kubik.</p>
+  <h4>Poin bahasan</h4><p>Pendekatan berguna saat menganalisis paduan atau sampel hasil sintesis baru. (Askeland &amp; Wright, 2016)</p>
+  <h4>Definisi &amp; notasi</h4><p>n = (rho · V_C · N_A) / A (bulatkan ke bilangan bulat terdekat: 1, 2, atau 4).</p>
+  <h4>Rumus &amp; prosedur</h4><p>Uji apakah nilai n hasil hitung mendekati 2 (BCC) atau 4 (FCC).</p>
+  <h4>Contoh &amp; latihan</h4><p>Suatu logam kubik ber-a=0,408 nm, A=197 g/mol, dan rho=19,3 g/cm³ menghasilkan n = (19,3×6,79e-23×6,022e23)/197 ≈ 4,01, memastikan strukturnya adalah FCC (emas!). Uji untuk a=0,287 nm, A=55,85, rho=7,87.</p>
+  <h4>Batas Cakupan</h4><p>Hanya cocok untuk logam murni kubik sederhana.</p>
+  <h4>Keterkaitan</h4><p>Melengkapi penguasaan rumus Bab 7A.</p>
+  <h4>Kesalahan umum</h4><p>Menggunakan rumus densitas tanpa memeriksa satuan akhir n tak berdimensi.</p>
   </details>
-
   <details>
-  <summary><h3>C. Mekanisme parameter kisi dan densitas teoritis langkah demi langkah</h3></summary>
-
+  <summary><h3>C. Perhitungan densitas sel satuan heksagonal (HCP)</h3></summary>
+  <p><strong>Catatan:</strong> Fokus pemeriksaan subbab ini: Menerapkan rumus sama pada geometri alas segienam HCP menggunakan parameter a dan c.</p>
   <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan parameter kisi dan densitas teoritis secara tepat dalam rangkaian teknik analisis terkait parameter kisi dan densitas teoritis. Tujuan ini terukur dari langkah tertulis yang lengkap pada soal setara mengenai parameter kisi — bukan dari jawaban akhir yang ditebak tanpa alasan.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok mekanisme parameter kisi dalam teknik analisis terkait parameter kisi dan densitas teoritis</li>
-    <li>Pokok densitas teoritis langkah demi langkah pada subbab ini</li>
-    <li>Kerangka: indeks Ashby balok ringan-kaku: E^1/2 / rho dimaksimalkan; kerangka kerja terkait: dislokasi bergerak mudah membuat logam lunak dan ulet</li>
-    <li>Fokus bahasan: batas penggunaannya di luar konteks bab ini</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Subbab ini membuka dengan menegaskan arti parameter kisi dan densitas teoritis sebagaimana dirumuskan pakem kelompok Ilmu dan Rekayasa Material: peta Ashby membandingkan keluarga material sepintas. Istilah penyusunnya — parameter kisi; densitas teoritis — didefinisikan satu per satu sebelum dipakai, dan istilah yang mirip tetapi berlainan makna ditegaskan batasnya terhadap pokok tetangga di dalam teknik analisis terkait parameter kisi dan densitas teoritis. Notasi serta singkatan ditulis lengkap saat pertama kali muncul (nama besaran, simbol, dan satuannya bila ada), kemudian dipakai secara konsisten sampai akhir bab; lambang yang sama tidak dibiarkan bergeser arti antar subbab.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Kaidah hitung yang mengatur parameter kisi dan densitas teoritis diringkas oleh pakem kelompok berikut: struktur BCC, FCC, HCP memberi sifat mekanik berbeda. Subbab ini menurunkan kaidah itu dari definisi, lalu memakainya dalam prosedur baku berikut.</p>
-  <ul>
-    <li>Berangkat dari definisi parameter kisi dan densitas teoritis pada label sebelumnya, tuliskan hubungan yang menghubungkan besaran diketahui dengan yang ditanyakan.</li>
-    <li>Susun data ke bentuk yang diminta kaidah (samakan satuan, rapikan tanda, kelompokkan suku sejenis bila ada).</li>
-    <li>Jalankan prosedur baris demi baris; di setiap pergantian baris, sebutkan kaidah yang dipakai agar pengerjaan dapat diaudit.</li>
-    <li>Nilai hasil dengan dua cara: taksiran kewajaran dan pengerjaan balik dari jawaban menuju data awal.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Contoh terpandu pada subbab ini menuntaskan satu kasus parameter kisi dari awal sampai akhir: rumusan soal, penerapan pakem sifat diturunkan dari struktur pada semua skala pada parameter kisi dan densitas teoritis, sampai penafsiran hasil — setiap baris hitungan diberi keterangan kaidah yang sedang dipakai.</p>
-  <ul>
-    <li>Kerjakan soal dengan pola contoh tetapi data parameter kisi yang baru; kunci hanya memuat hasil akhir, jadi langkah harus ditulis lengkap.</li>
-    <li>Buat satu soal setara tentang parameter kisi dan densitas teoritis dari konteks bab ini, tukarkan dengan pembaca lain, dan nilai pengerjaannya memakai daftar periksa subbab ini.</li>
-    <li>Tutup subbab dengan satu soal campuran yang memadukan subbab ini dengan subbab sebelumnya dalam bab yang sama.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Subbab ini hanya membahas pokok pada judulnya dalam teknik analisis terkait parameter kisi dan densitas teoritis. Ruang subbab sebelumnya ("Besaran penentu dan hubungan dasar parameter kisi dan densitas teoritis") dan subbab berikutnya ("Pertanyaan terbuka terkait parameter kisi dan densitas teoritis") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Besaran penentu dan hubungan dasar parameter kisi dan densitas teoritis" sebagai bekal masuk; tanpa bekal itu, parameter kisi dan densitas teoritis kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Pertanyaan terbuka terkait parameter kisi dan densitas teoritis", yang memakai pokok ini sebagai langkah awal pengerjaannya. Kedudukan subbab ini pada cabang Material dan Metalurgi ditopang oleh pakem Pareto front: material tereliminasi bila kalah di semua indeks; dari simpul itulah jalur belajar diteruskan ke pokok lain yang memakai hasil parameter kisi dan densitas teoritis sebagai bahan mentahnya.</p>
-
-  <h4>Kesalahan umum</h4>
-  <p>Notasi pada parameter kisi dan densitas teoritis rawan disalahbaca ketika lambang yang sama dipakai untuk dua makna berbeda saat konteksnya bergeser di dalam teknik analisis terkait parameter kisi dan densitas teoritis. Subbab ini menegaskan kembali arti tiap lambang saat pertama muncul, menekankan pakem struktur BCC, FCC, HCP memberi sifat mekanik berbeda, dan menutup dengan daftar kekeliruan tulis yang wajib dihindari pembaca.</p>
-
+  <h4>Tujuan</h4><p>Menerapkan rumus sama pada geometri alas segienam HCP menggunakan parameter a dan c.</p>
+  <h4>Poin bahasan</h4><p>Volume prisma heksagonal sama dengan luas alas enam segitiga sama sisi kali tinggi c. (Callister &amp; Rethwisch, 2018)</p>
+  <h4>Definisi &amp; notasi</h4><p>V_C,HCP = (3 · akar(3) / 2) · a² · c ≈ 2,598 · a² · c; dengan n = 6.</p>
+  <h4>Rumus &amp; prosedur</h4><p>Cek rasio c/a terlebih dahulu dari tabel unsur sebelum menghitung V_C.</p>
+  <h4>Contoh &amp; latihan</h4><p>Untuk magnesium (a=0,321 nm, c=0,521 nm, A=24,31, n=6): V_C = 2,598×(0,321)²×0,521 = 0,1395 nm³ sehingga rho ≈ 1,74 g/cm³! Hitung ulang untuk titanium (a=0,295, c=0,468, A=47,87).</p>
+  <h4>Batas Cakupan</h4><p>Sering lupa bahwa sel HCP penuh mengandung 6 atom, bukan 2.</p>
+  <h4>Keterkaitan</h4><p>Melengkapi Bab 6C.</p>
+  <h4>Kesalahan umum</h4><p>Memakai volume kubus a³ untuk sel heksagonal.</p>
   </details>
-
   <details>
-  <summary><h3>D. Pertanyaan terbuka terkait parameter kisi dan densitas teoritis</h3></summary>
-
+  <summary><h3>D. Selisih densitas teoretis vs aktual</h3></summary>
+  <p><strong>Catatan:</strong> Fokus pemeriksaan subbab ini: Menafsirkan mengapa densitas terukur sering sedikit lebih kecil daripada prediksi kristal sempurna.</p>
   <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan parameter kisi dan densitas teoritis secara tepat dalam rangkaian teknik analisis terkait parameter kisi dan densitas teoritis. Pembaca dinyatakan tuntas bila sanggup memeriksa kewajaran hasil parameter kisi dan menunjukkan letak kekeliruan pada pengerjaan yang sengaja dibuat menyimpang.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok pertanyaan terbuka terkait parameter kisi dalam teknik analisis terkait parameter kisi dan densitas teoritis</li>
-    <li>Pokok densitas teoritis pada subbab ini</li>
-    <li>Kerangka: peta Ashby membandingkan keluarga material sepintas; dimensi hitung terkait: sifat diturunkan dari struktur pada semua skala</li>
-    <li>Fokus bahasan: butir yang diteruskan dari pokok ini ke subbab berikutnya</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Subbab ini membuka dengan menegaskan arti parameter kisi dan densitas teoritis sebagaimana dirumuskan pakem kelompok Ilmu dan Rekayasa Material: struktur BCC, FCC, HCP memberi sifat mekanik berbeda. Istilah penyusunnya — parameter kisi; densitas teoritis — didefinisikan satu per satu sebelum dipakai, dan istilah yang mirip tetapi berlainan makna ditegaskan batasnya terhadap pokok tetangga di dalam teknik analisis terkait parameter kisi dan densitas teoritis. Notasi serta singkatan ditulis lengkap saat pertama kali muncul (nama besaran, simbol, dan satuannya bila ada), kemudian dipakai secara konsisten sampai akhir bab; lambang yang sama tidak dibiarkan bergeser arti antar subbab.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Kaidah hitung yang mengatur parameter kisi dan densitas teoritis diringkas oleh pakem kelompok berikut: ikatan logam tak terarah; ionik dan kovalen terarah. Subbab ini menurunkan kaidah itu dari definisi, lalu memakainya dalam prosedur baku berikut.</p>
-  <ul>
-    <li>Berangkat dari definisi parameter kisi dan densitas teoritis pada label sebelumnya, tuliskan hubungan yang menghubungkan besaran diketahui dengan yang ditanyakan.</li>
-    <li>Susun data ke bentuk yang diminta kaidah (samakan satuan, rapikan tanda, kelompokkan suku sejenis bila ada).</li>
-    <li>Jalankan prosedur baris demi baris; di setiap pergantian baris, sebutkan kaidah yang dipakai agar pengerjaan dapat diaudit.</li>
-    <li>Nilai hasil dengan dua cara: taksiran kewajaran dan pengerjaan balik dari jawaban menuju data awal.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Contoh terpandu pada subbab ini menuntaskan satu kasus parameter kisi dari awal sampai akhir: rumusan soal, penerapan pakem Pareto front: material tereliminasi bila kalah di semua indeks pada parameter kisi dan densitas teoritis, sampai penafsiran hasil — setiap baris hitungan diberi keterangan kaidah yang sedang dipakai.</p>
-  <ul>
-    <li>Kerjakan soal dengan pola contoh tetapi data parameter kisi yang baru; kunci hanya memuat hasil akhir, jadi langkah harus ditulis lengkap.</li>
-    <li>Buat satu soal setara tentang parameter kisi dan densitas teoritis dari konteks bab ini, tukarkan dengan pembaca lain, dan nilai pengerjaannya memakai daftar periksa subbab ini.</li>
-    <li>Tutup subbab dengan satu soal campuran yang memadukan subbab ini dengan subbab sebelumnya dalam bab yang sama.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Di sini teknik analisis terkait parameter kisi dan densitas teoritis dibatasi pada pokok judul subbab ini saja. Ruang subbab sebelumnya ("Mekanisme parameter kisi dan densitas teoritis langkah demi langkah") dan subbab berikutnya ("Sejarah singkat pemahaman tentang parameter kisi dan densitas teoritis") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Mekanisme parameter kisi dan densitas teoritis langkah demi langkah" sebagai bekal masuk; tanpa bekal itu, parameter kisi dan densitas teoritis kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Sejarah singkat pemahaman tentang parameter kisi dan densitas teoritis", yang memakai pokok ini sebagai langkah awal pengerjaannya. Kedudukan subbab ini pada cabang Material dan Metalurgi ditopang oleh pakem sifat diturunkan dari struktur pada semua skala; dari simpul itulah jalur belajar diteruskan ke pokok lain yang memakai hasil parameter kisi dan densitas teoritis sebagai bahan mentahnya.</p>
-
+  <h4>Tujuan</h4><p>Menafsirkan mengapa densitas terukur sering sedikit lebih kecil daripada prediksi kristal sempurna.</p>
+  <h4>Poin bahasan</h4><p>Keberadaan lowong atom (vacancy), batas butir, dislokasi, dan mikropori menurunkan densitas nyata. (Callister &amp; Rethwisch, 2018)</p>
+  <h4>Definisi &amp; notasi</h4><p>Porositas (%) = [(rho_teori - rho_aktual) / rho_teori] × 100%.</p>
+  <h4>Rumus &amp; prosedur</h4><p>Gunakan selisih densitas ini sebagai kontrol mutu cepat komponen metalurgi serbuk atau keramik sinter.</p>
+  <h4>Contoh &amp; latihan</h4><p>Bila komponen keramik alumina sinter diukur 3,80 g/cm³ padahal teori 3,96 g/cm³, porositas sisa diperkirakan sekitar 4,0%. Hitung selisihnya untuk besi cor berpori.</p>
+  <h4>Batas Cakupan</h4><p>Juga dapat dipengaruhi pengotor unsur paduan terlarut.</p>
+  <h4>Keterkaitan</h4><p>Menghubungkan langsung ke Buku 03 (Cacat Kristal).</p>
+  <h4>Kesalahan umum</h4><p>Menganggap selisih kecil densitas pasti akibat kesalahan timbangan laboratorium.</p>
   </details>
-
   <details>
-  <summary><h3>E. Sejarah singkat pemahaman tentang parameter kisi dan densitas teoritis</h3></summary>
-
+  <summary><h3>E. Prinsip dasar difraksi sinar-X (Hukum Bragg)</h3></summary>
+  <p><strong>Catatan:</strong> Fokus pemeriksaan subbab ini: Menunjukkan bagaimana panjang gelombang sinar-X seorde jarak antarbidang atom mengungkap parameter kisi d_hkl.</p>
   <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan parameter kisi dan densitas teoritis secara tepat dalam rangkaian teknik analisis terkait parameter kisi dan densitas teoritis. Pada akhir subbab, pembaca sanggup membedakan parameter kisi dari densitas teoritis dan memilih pendekatan yang tepat untuk masing-masing di dalam teknik analisis terkait parameter kisi dan densitas teoritis.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok sejarah singkat pemahaman tentang parameter kisi dalam teknik analisis terkait parameter kisi dan densitas teoritis</li>
-    <li>Pokok densitas teoritis pada subbab ini</li>
-    <li>Kerangka: peta Ashby membandingkan keluarga material sepintas; dimensi hitung terkait: struktur BCC, FCC, HCP memberi sifat mekanik berbeda</li>
-    <li>Fokus bahasan: cara memeriksa kebenaran hasil pada pokok ini</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Definisi kerja yang dipakai sejak subbab ini: parameter kisi dan densitas teoritis dipahami mengikuti pakem kelompok Ilmu dan Rekayasa Material — struktur BCC, FCC, HCP memberi sifat mekanik berbeda. Istilah penyusunnya — parameter kisi; densitas teoritis — didefinisikan satu per satu sebelum dipakai, dan istilah yang mirip tetapi berlainan makna ditegaskan batasnya terhadap pokok tetangga di dalam teknik analisis terkait parameter kisi dan densitas teoritis. Notasi serta singkatan ditulis lengkap saat pertama kali muncul (nama besaran, simbol, dan satuannya bila ada), kemudian dipakai secara konsisten sampai akhir bab; lambang yang sama tidak dibiarkan bergeser arti antar subbab.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Prosedur pada parameter kisi dan densitas teoritis bertumpu pada pakem kelompok ini: peta Ashby membandingkan keluarga material sepintas. Setiap pemakaiannya ditulis sebagai urutan langkah yang dapat diperiksa ulang oleh pembaca lain.</p>
-  <ul>
-    <li>Tulis ulang soal parameter kisi dan densitas teoritis dengan kalimat sendiri: apa datanya, apa yang dicari.</li>
-    <li>Periksa syarat berlakunya pakem pada data tersebut dan tuliskan alasan pemilihan kaidahnya di tepi pengerjaan.</li>
-    <li>Kerjakan substitusi tahap demi tahap tanpa melompat baris, jaga konsistensi satuan dan tanda pada setiap baris.</li>
-    <li>Tutup dengan uji balik: cocokkan hasil terhadap taksiran awal dan terhadap bunyi pertanyaan semula.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Satu contoh penuh membuka subbab ini: dari situasi teknik analisis terkait parameter kisi dan densitas teoritis diambil kasus yang memuat parameter kisi, lalu parameter kisi dan densitas teoritis dikerjakan mengikuti pakem dislokasi bergerak mudah membuat logam lunak dan ulet sampai diperoleh hasil yang ditafsirkan maknanya dalam situasi tersebut.</p>
-  <ul>
-    <li>Latihan meniru: selesaikan kasus sejajar dengan mengganti data parameter kisi dari contoh, tanpa mengubah urutan langkahnya.</li>
-    <li>Latihan mengubah: susun ulang kasusnya sehingga parameter kisi dan densitas teoritis harus dimulai dari besaran yang berbeda, dan jelaskan penyesuaian langkahnya.</li>
-    <li>Latihan menilai: bandingkan dua pengerjaan yang sama-sama sampai ke jawaban; tentukan mana yang alasannya sah dan tulis dasar penilaiannya.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Di sini teknik analisis terkait parameter kisi dan densitas teoritis dibatasi pada pokok judul subbab ini saja. Ruang subbab sebelumnya ("Pertanyaan terbuka terkait parameter kisi dan densitas teoritis") dan subbab berikutnya ("Teknik pengukuran yang terkait dengan parameter kisi dan densitas teoritis") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Pertanyaan terbuka terkait parameter kisi dan densitas teoritis" sebagai bekal masuk; tanpa bekal itu, parameter kisi dan densitas teoritis kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Teknik pengukuran yang terkait dengan parameter kisi dan densitas teoritis", yang memakai pokok ini sebagai langkah awal pengerjaannya. Dalam susunan cabang Material dan Metalurgi, subbab ini menempati simpul yang menghubungkan teknik analisis terkait parameter kisi dan densitas teoritis dengan pakem indeks Ashby balok ringan-kaku: E^1/2 / rho dimaksimalkan; menguasainya membuat pakem-pakem tetangga dalam bab ini terbaca sebagai satu kesatuan.</p>
-
+  <h4>Tujuan</h4><p>Menunjukkan bagaimana panjang gelombang sinar-X seorde jarak antarbidang atom mengungkap parameter kisi d_hkl.</p>
+  <h4>Poin bahasan</h4><p>Pola puncak pantulan konstruktif langsung menghasilkan jarak antarbidang atom dan jenis kristal! (Callister &amp; Rethwisch, 2018)</p>
+  <h4>Definisi &amp; notasi</h4><p>n · lambda = 2 · d_hkl · sin(theta); untuk kubik d_hkl = a / akar(h² + k² + l²).</p>
+  <h4>Rumus &amp; prosedur</h4><p>Ukur sudut 2-theta pada pola XRD lalu bagi dua menjadi theta sebelum memasukkan ke sinus.</p>
+  <h4>Contoh &amp; latihan</h4><p>Untuk bidang (111) FCC tembaga (a=0,3615 nm), d_111 = 0,2087 nm. Dengan Cu K-alpha (lambda=0,1542 nm, n=1), puncak pertama muncul di theta=21,7° (2-theta=43,4°)! Hitung sudut untuk bidang (200).</p>
+  <h4>Batas Cakupan</h4><p>Analisis intensitas faktor struktur penuh dibahas pada kristalografi lanjut.</p>
+  <h4>Keterkaitan</h4><p>Alat ukur eksperimental bagi Bab 6 dan Bab 7.</p>
+  <h4>Kesalahan umum</h4><p>Memasukkan sudut 2-theta langsung ke rumus Bragg sin(theta).</p>
   </details>
-
-  <details>
-  <summary><h3>F. Teknik pengukuran yang terkait dengan parameter kisi dan densitas teoritis</h3></summary>
-
-  <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan parameter kisi dan densitas teoritis secara tepat dalam rangkaian teknik analisis terkait parameter kisi dan densitas teoritis. Pada akhir subbab, pembaca sanggup membedakan parameter kisi dari densitas teoritis dan memilih pendekatan yang tepat untuk masing-masing di dalam teknik analisis terkait parameter kisi dan densitas teoritis.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok teknik pengukuran yang terkait dengan parameter kisi dalam teknik analisis terkait parameter kisi dan densitas teoritis</li>
-    <li>Pokok densitas teoritis pada subbab ini</li>
-    <li>Kerangka: indeks Ashby balok ringan-kaku: E^1/2 / rho dimaksimalkan; dimensi hitung terkait: struktur BCC, FCC, HCP memberi sifat mekanik berbeda</li>
-    <li>Fokus bahasan: kesalahan tafsir yang paling sering muncul pada pokok ini</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Subbab ini membuka dengan menegaskan arti parameter kisi dan densitas teoritis sebagaimana dirumuskan pakem kelompok Ilmu dan Rekayasa Material: sifat diturunkan dari struktur pada semua skala. Pembaca dikenalkan pada kosakata pokoknya — parameter kisi; densitas teoritis — beserta notasi penulisannya sebelum masuk ke pengerjaan. Bila satu lambang muncul dalam dua konteks di teknik analisis terkait parameter kisi dan densitas teoritis, perbedaannya ditandai secara eksplisit agar tidak terbawa keliru ke subbab berikutnya.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Kaidah hitung yang mengatur parameter kisi dan densitas teoritis diringkas oleh pakem kelompok berikut: peta Ashby membandingkan keluarga material sepintas. Subbab ini menurunkan kaidah itu dari definisi, lalu memakainya dalam prosedur baku berikut.</p>
-  <ul>
-    <li>Berangkat dari definisi parameter kisi dan densitas teoritis pada label sebelumnya, tuliskan hubungan yang menghubungkan besaran diketahui dengan yang ditanyakan.</li>
-    <li>Susun data ke bentuk yang diminta kaidah (samakan satuan, rapikan tanda, kelompokkan suku sejenis bila ada).</li>
-    <li>Jalankan prosedur baris demi baris; di setiap pergantian baris, sebutkan kaidah yang dipakai agar pengerjaan dapat diaudit.</li>
-    <li>Nilai hasil dengan dua cara: taksiran kewajaran dan pengerjaan balik dari jawaban menuju data awal.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Contoh terpandu pada subbab ini menuntaskan satu kasus parameter kisi dari awal sampai akhir: rumusan soal, penerapan pakem dislokasi bergerak mudah membuat logam lunak dan ulet pada parameter kisi dan densitas teoritis, sampai penafsiran hasil — setiap baris hitungan diberi keterangan kaidah yang sedang dipakai.</p>
-  <ul>
-    <li>Kerjakan soal dengan pola contoh tetapi data parameter kisi yang baru; kunci hanya memuat hasil akhir, jadi langkah harus ditulis lengkap.</li>
-    <li>Buat satu soal setara tentang parameter kisi dan densitas teoritis dari konteks bab ini, tukarkan dengan pembaca lain, dan nilai pengerjaannya memakai daftar periksa subbab ini.</li>
-    <li>Tutup subbab dengan satu soal campuran yang memadukan subbab ini dengan subbab sebelumnya dalam bab yang sama.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Di sini teknik analisis terkait parameter kisi dan densitas teoritis dibatasi pada pokok judul subbab ini saja. Ruang subbab sebelumnya ("Sejarah singkat pemahaman tentang parameter kisi dan densitas teoritis") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Sejarah singkat pemahaman tentang parameter kisi dan densitas teoritis" sebagai bekal masuk; tanpa bekal itu, parameter kisi dan densitas teoritis kehilangan titik berangkatnya. Sebagai subbab penutup bab, pokok ini merangkum bekal teknik analisis terkait parameter kisi dan densitas teoritis untuk dipakai pada bab berikutnya, "Ikatan ionik, kovalen, dan logam". Kedudukan subbab ini pada cabang Material dan Metalurgi ditopang oleh pakem struktur BCC, FCC, HCP memberi sifat mekanik berbeda; dari simpul itulah jalur belajar diteruskan ke pokok lain yang memakai hasil parameter kisi dan densitas teoritis sebagai bahan mentahnya.</p>
-
-  <h4>Kesalahan umum</h4>
-  <p>Notasi pada parameter kisi dan densitas teoritis rawan disalahbaca ketika lambang yang sama dipakai untuk dua makna berbeda saat konteksnya bergeser di dalam teknik analisis terkait parameter kisi dan densitas teoritis. Subbab ini menegaskan kembali arti tiap lambang saat pertama muncul, menekankan pakem peta Ashby membandingkan keluarga material sepintas, dan menutup dengan daftar kekeliruan tulis yang wajib dihindari pembaca.</p>
-
-  </details>
-
 </details>
 
 <details>
-<summary><h2>Bab 8: Ikatan ionik, kovalen, dan logam</h2></summary>
-
-<p><em>Konteks bab:</em> Bab ini merupakan satu rangkaian bahasan dalam buku "Atom, Ikatan, dan Kristal: Fondasi Semua Sifat Material" (Bidang Teknik Mesin, cabang Material dan Metalurgi, kelompok Ilmu dan Rekayasa Material). Isi bab bergerak melalui pengertian ikatan ionik, kovalen, dan logam dan kedudukannya dalam bab ini; Besaran penentu dan hubungan dasar ikatan ionik, kovalen, dan logam; Batas keabsahan dan kegagalan model ikatan ionik, kovalen, dan logam; Perbandingan dengan pendekatan lain dalam ikatan ionik, kovalen, dan logam. Uraian lengkapnya mengikuti Batas Cakupan buku yang tertulis pada awal berkas, dengan ikatan ionik, kovalen, dan logam sebagai benang merah bahasannya.</p>
-
+<summary><h2>Bab 8: Indeks Miller: Arah dan Bidang Kristal</h2></summary>
+<p><strong>Catatan:</strong> Menguasai notasi baku untuk menamai vektor arah dan orientasi bidang atom di dalam kisi kubik.</p>
   <details>
-  <summary><h3>A. Pengertian ikatan ionik, kovalen, dan logam dan kedudukannya dalam bab ini</h3></summary>
-
+  <summary><h3>A. Aturan penentuan indeks arah [u v w]</h3></summary>
+  <p><strong>Catatan:</strong> Fokus pemeriksaan subbab ini: Menerjemahkan koordinat ujung-kurang-pangkal menjadi tiga bilangan bulat terkecil.</p>
   <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan ikatan ionik, kovalen, dan logam secara tepat dalam rangkaian ikatan ionik, kovalen, dan logam. Pada akhir subbab, pembaca sanggup membedakan ikatan ionik dari kovalen dan memilih pendekatan yang tepat untuk masing-masing di dalam ikatan ionik, kovalen, dan logam.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok pengertian ikatan ionik dalam ikatan ionik, kovalen, dan logam</li>
-    <li>Pokok kovalen pada subbab ini</li>
-    <li>Pokok dan logam pada subbab ini</li>
-    <li>Kerangka: sifat diturunkan dari struktur pada semua skala; kerangka kerja terkait: Pareto front: material tereliminasi bila kalah di semua indeks</li>
-    <li>Fokus bahasan: cara memeriksa kebenaran hasil pada pokok ini</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Pengertian pokok yang dikunci di subbab ini ialah ikatan ionik, kovalen, dan logam, dibaca persis dalam pakem kelompok Ilmu dan Rekayasa Material: ikatan logam tak terarah; ionik dan kovalen terarah. Unsur istilah yang menyusunnya (ikatan ionik; kovalen; dan logam) diurai lebih dulu, sebab kekeliruan pada ikatan ionik, kovalen, dan logam umumnya berawal dari istilah yang tertukar. Setiap lambang diperkenalkan bersama nama besaran dan satuannya, lalu dipertahankan maknanya sampai bab berakhir.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Rumus tumpuan subbab ini adalah pakem kelompok berikut: dislokasi bergerak mudah membuat logam lunak dan ulet. Hubungan itu dipakai hanya setelah syarat pada data terpenuhi, bukan dihafal lepas dari konteks ikatan ionik, kovalen, dan logam.</p>
-  <ul>
-    <li>Catat besaran yang diketahui dan yang ditanyakan pada ikatan ionik, kovalen, dan logam, lengkap dengan satuan dan tandanya.</li>
-    <li>Tentukan kaidah dari pakem di atas yang syaratnya cocok dengan data; bila syaratnya tidak terpenuhi, kembali ke definisi pada label sebelumnya.</li>
-    <li>Ganti nilai ke dalam rumus selangkah demi selangkah — satu baris untuk satu operasi — supaya titik kekeliruan mudah dilacak.</li>
-    <li>Periksa hasil dengan taksiran kasar dan dengan memasukkannya kembali ke hubungan awal; hasil baru diterima bila kedua pemeriksaan itu lolos.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Contoh yang dikerjakan sampai tuntas memakai sebuah soal terstruktur tentang ikatan ionik, kovalen, dan logam yang memuat ikatan ionik: diketahui dan ditanyakan ditulis lebih dulu, pakem Pareto front: material tereliminasi bila kalah di semua indeks diterapkan pada ikatan ionik, kovalen, dan logam baris demi baris disertai alasan tiap langkah, dan hasil akhirnya ditafsirkan kembali ke bunyi soal — tidak berhenti pada angka.</p>
-  <ul>
-    <li>Soal tiruan: kerjakan kembali contoh dengan data pada ikatan ionik diganti; selesaikan sebelum membuka pembahasan.</li>
-    <li>Soal ubahan: tukar besaran yang ditanyakan pada ikatan ionik, kovalen, dan logam, lalu tunjukkan langkah mana yang berubah karenanya.</li>
-    <li>Soal penalaran: periksa pengerjaan teman yang disediakan di subbab ini, temukan baris pertamanya yang keliru, dan perbaiki dengan alasan tertulis.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Di sini ikatan ionik, kovalen, dan logam dibatasi pada pokok judul subbab ini saja. Ruang subbab berikutnya ("Besaran penentu dan hubungan dasar ikatan ionik, kovalen, dan logam") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Sebagai subbab pembuka, ikatan ionik, kovalen, dan logam meletakkan bekal bagi seluruh rangkaian ikatan ionik, kovalen, dan logam. Ke depan, hasilnya diteruskan ke "Besaran penentu dan hubungan dasar ikatan ionik, kovalen, dan logam", yang memakai pokok ini sebagai langkah awal pengerjaannya. Pada peta cabang Material dan Metalurgi, pokok ini bertumpu pada pakem peta Ashby membandingkan keluarga material sepintas dan menjadi prasyarat membaca pakem lain dalam bab yang sama.</p>
-
+  <h4>Tujuan</h4><p>Menerjemahkan koordinat ujung-kurang-pangkal menjadi tiga bilangan bulat terkecil.</p>
+  <h4>Poin bahasan</h4><p>Nilai negatif ditulis dengan tanda bar di atas angka dan seluruh indeks diapit kurung siku. (Callister &amp; Rethwisch, 2018)</p>
+  <h4>Definisi &amp; notasi</h4><p>Arah = [u v w]; Keluarga arah ekuivalen = <u v w>.</p>
+  <h4>Rumus &amp; prosedur</h4><p>Kurangkan koordinat pangkal dari ujung, bagi faktor persekutuan terkecil, lalu hilangkan pecahan.</p>
+  <h4>Contoh &amp; latihan</h4><p>Diagonal muka pada bidang bawah dari (0,0,0) ke (1,1,0) adalah [1 1 0]. Diagonal ruang kubus memiliki indeks keluarga <1 1 1>. Tentukan arah dari (1,0,0) ke (0,1,1).</p>
+  <h4>Batas Cakupan</h4><p>Notasi khusus 4-indeks dipakai pada kristal heksagonal.</p>
+  <h4>Keterkaitan</h4><p>Wajib untuk memahami sistem slip Buku 03.</p>
+  <h4>Kesalahan umum</h4><p>Menaruh tanda koma di antara angka indeks [u, v, w].</p>
   </details>
-
   <details>
-  <summary><h3>B. Besaran penentu dan hubungan dasar ikatan ionik, kovalen, dan logam</h3></summary>
-
+  <summary><h3>B. Aturan penentuan indeks bidang (h k l)</h3></summary>
+  <p><strong>Catatan:</strong> Fokus pemeriksaan subbab ini: Mencari kebalikan perpotongan bidang terhadap sumbu x, y, z lalu menurunkannya ke bilangan bulat terkecil.</p>
   <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan ikatan ionik, kovalen, dan logam secara tepat dalam rangkaian ikatan ionik, kovalen, dan logam. Keberhasilan subbab ini tampak ketika pembaca mengerjakan ulang pokok ikatan ionik tanpa membuka contoh dan mampu menyebutkan syarat yang membuat pengerjaannya sah.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok besaran penentu dalam ikatan ionik, kovalen, dan logam</li>
-    <li>Pokok hubungan dasar ikatan ionik pada subbab ini</li>
-    <li>Pokok kovalen pada subbab ini</li>
-    <li>Kerangka: struktur BCC, FCC, HCP memberi sifat mekanik berbeda; dimensi hitung terkait: indeks Ashby balok ringan-kaku: E^1/2 / rho dimaksimalkan</li>
-    <li>Fokus bahasan: batas penggunaannya di luar konteks bab ini</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Definisi kerja yang dipakai sejak subbab ini: ikatan ionik, kovalen, dan logam dipahami mengikuti pakem kelompok Ilmu dan Rekayasa Material — ikatan logam tak terarah; ionik dan kovalen terarah. Istilah penyusunnya — ikatan ionik; kovalen; dan logam — didefinisikan satu per satu sebelum dipakai, dan istilah yang mirip tetapi berlainan makna ditegaskan batasnya terhadap pokok tetangga di dalam ikatan ionik, kovalen, dan logam. Notasi serta singkatan ditulis lengkap saat pertama kali muncul (nama besaran, simbol, dan satuannya bila ada), kemudian dipakai secara konsisten sampai akhir bab; lambang yang sama tidak dibiarkan bergeser arti antar subbab.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Prosedur pada ikatan ionik, kovalen, dan logam bertumpu pada pakem kelompok ini: dislokasi bergerak mudah membuat logam lunak dan ulet. Setiap pemakaiannya ditulis sebagai urutan langkah yang dapat diperiksa ulang oleh pembaca lain.</p>
-  <ul>
-    <li>Tulis ulang soal ikatan ionik, kovalen, dan logam dengan kalimat sendiri: apa datanya, apa yang dicari.</li>
-    <li>Periksa syarat berlakunya pakem pada data tersebut dan tuliskan alasan pemilihan kaidahnya di tepi pengerjaan.</li>
-    <li>Kerjakan substitusi tahap demi tahap tanpa melompat baris, jaga konsistensi satuan dan tanda pada setiap baris.</li>
-    <li>Tutup dengan uji balik: cocokkan hasil terhadap taksiran awal dan terhadap bunyi pertanyaan semula.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Satu contoh penuh membuka subbab ini: dari situasi ikatan ionik, kovalen, dan logam diambil kasus yang memuat ikatan ionik, lalu ikatan ionik, kovalen, dan logam dikerjakan mengikuti pakem struktur BCC, FCC, HCP memberi sifat mekanik berbeda sampai diperoleh hasil yang ditafsirkan maknanya dalam situasi tersebut.</p>
-  <ul>
-    <li>Latihan meniru: selesaikan kasus sejajar dengan mengganti data ikatan ionik dari contoh, tanpa mengubah urutan langkahnya.</li>
-    <li>Latihan mengubah: susun ulang kasusnya sehingga ikatan ionik, kovalen, dan logam harus dimulai dari besaran yang berbeda, dan jelaskan penyesuaian langkahnya.</li>
-    <li>Latihan menilai: bandingkan dua pengerjaan yang sama-sama sampai ke jawaban; tentukan mana yang alasannya sah dan tulis dasar penilaiannya.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Di sini ikatan ionik, kovalen, dan logam dibatasi pada pokok judul subbab ini saja. Ruang subbab sebelumnya ("Pengertian ikatan ionik, kovalen, dan logam dan kedudukannya dalam bab ini") dan subbab berikutnya ("Batas keabsahan dan kegagalan model ikatan ionik, kovalen, dan logam") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Pengertian ikatan ionik, kovalen, dan logam dan kedudukannya dalam bab ini" sebagai bekal masuk; tanpa bekal itu, ikatan ionik, kovalen, dan logam kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Batas keabsahan dan kegagalan model ikatan ionik, kovalen, dan logam", yang memakai pokok ini sebagai langkah awal pengerjaannya. Dalam susunan cabang Material dan Metalurgi, subbab ini menempati simpul yang menghubungkan ikatan ionik, kovalen, dan logam dengan pakem Pareto front: material tereliminasi bila kalah di semua indeks; menguasainya membuat pakem-pakem tetangga dalam bab ini terbaca sebagai satu kesatuan.</p>
-
-  <h4>Kesalahan umum</h4>
-  <p>Pada ikatan ionik, kovalen, dan logam, kekeliruan khas pembaca adalah tertukar antara ikatan ionik dan kovalen, serta lalai menuliskan satuan atau tanda pada hasil antara. Karena itu subbab ini meletakkan dua pengerjaan berdampingan — yang keliru dan yang benar — dan meminta pembaca menemukan baris pertama yang menyimpang sebelum membaca perbaikannya.</p>
-
+  <h4>Tujuan</h4><p>Mencari kebalikan perpotongan bidang terhadap sumbu x, y, z lalu menurunkannya ke bilangan bulat terkecil.</p>
+  <h4>Poin bahasan</h4><p>Jika bidang melewati titik asal (0,0,0), geser titik asal terlebih dahulu satu langkah sel satuan! (Callister &amp; Rethwisch, 2018)</p>
+  <h4>Definisi &amp; notasi</h4><p>Bidang = (h k l); Keluarga bidang = {h k l}; perpotongan sejajar sumbu = tak hingga (indeks 0).</p>
+  <h4>Rumus &amp; prosedur</h4><p>Langkah: potong → balik (1/x, 1/y, 1/z) → samakan penyebut ke bulat terkecil.</p>
+  <h4>Contoh &amp; latihan</h4><p>Bidang memotong sumbu di (1, inf, 1/2) menghasilkan kebalikan (1, 0, 2), sehingga indeksnya (1 0 2). Tentukan indeks bidang yang memotong di (1/2, 1, inf).</p>
+  <h4>Batas Cakupan</h4><p>Hanya berlaku untuk tiga sumbu dasar kubik/ortorombik/tetragonal.</p>
+  <h4>Keterkaitan</h4><p>Langsung dipakai di Hukum Bragg dan kerapatan atom.</p>
+  <h4>Kesalahan umum</h4><p>Lupa membalik angka perpotongan atau gagal menggeser asal saat bidang melewati (0,0,0).</p>
   </details>
-
   <details>
-  <summary><h3>C. Batas keabsahan dan kegagalan model ikatan ionik, kovalen, dan logam</h3></summary>
-
+  <summary><h3>C. Keluarga arah dan bidang ekuivalen</h3></summary>
+  <p><strong>Catatan:</strong> Fokus pemeriksaan subbab ini: Mengelompokkan orientasi yang memiliki susunan atom persis sama berkat simetri kubik.</p>
   <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan ikatan ionik, kovalen, dan logam secara tepat dalam rangkaian ikatan ionik, kovalen, dan logam. Pada akhir subbab, pembaca sanggup membedakan ikatan ionik dari kovalen dan memilih pendekatan yang tepat untuk masing-masing di dalam ikatan ionik, kovalen, dan logam.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok batas keabsahan dalam ikatan ionik, kovalen, dan logam</li>
-    <li>Pokok kegagalan model ikatan ionik pada subbab ini</li>
-    <li>Pokok kovalen pada subbab ini</li>
-    <li>Kerangka: struktur BCC, FCC, HCP memberi sifat mekanik berbeda; dimensi hitung terkait: peta Ashby membandingkan keluarga material sepintas</li>
-    <li>Fokus bahasan: cara memeriksa kebenaran hasil pada pokok ini</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Pengertian pokok yang dikunci di subbab ini ialah ikatan ionik, kovalen, dan logam, dibaca persis dalam pakem kelompok Ilmu dan Rekayasa Material: ikatan logam tak terarah; ionik dan kovalen terarah. Unsur istilah yang menyusunnya (ikatan ionik; kovalen; dan logam) diurai lebih dulu, sebab kekeliruan pada ikatan ionik, kovalen, dan logam umumnya berawal dari istilah yang tertukar. Setiap lambang diperkenalkan bersama nama besaran dan satuannya, lalu dipertahankan maknanya sampai bab berakhir.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Rumus tumpuan subbab ini adalah pakem kelompok berikut: dislokasi bergerak mudah membuat logam lunak dan ulet. Hubungan itu dipakai hanya setelah syarat pada data terpenuhi, bukan dihafal lepas dari konteks ikatan ionik, kovalen, dan logam.</p>
-  <ul>
-    <li>Catat besaran yang diketahui dan yang ditanyakan pada ikatan ionik, kovalen, dan logam, lengkap dengan satuan dan tandanya.</li>
-    <li>Tentukan kaidah dari pakem di atas yang syaratnya cocok dengan data; bila syaratnya tidak terpenuhi, kembali ke definisi pada label sebelumnya.</li>
-    <li>Ganti nilai ke dalam rumus selangkah demi selangkah — satu baris untuk satu operasi — supaya titik kekeliruan mudah dilacak.</li>
-    <li>Periksa hasil dengan taksiran kasar dan dengan memasukkannya kembali ke hubungan awal; hasil baru diterima bila kedua pemeriksaan itu lolos.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Contoh yang dikerjakan sampai tuntas memakai sebuah soal terstruktur tentang ikatan ionik, kovalen, dan logam yang memuat ikatan ionik: diketahui dan ditanyakan ditulis lebih dulu, pakem indeks Ashby balok ringan-kaku: E^1/2 / rho dimaksimalkan diterapkan pada ikatan ionik, kovalen, dan logam baris demi baris disertai alasan tiap langkah, dan hasil akhirnya ditafsirkan kembali ke bunyi soal — tidak berhenti pada angka.</p>
-  <ul>
-    <li>Soal tiruan: kerjakan kembali contoh dengan data pada ikatan ionik diganti; selesaikan sebelum membuka pembahasan.</li>
-    <li>Soal ubahan: tukar besaran yang ditanyakan pada ikatan ionik, kovalen, dan logam, lalu tunjukkan langkah mana yang berubah karenanya.</li>
-    <li>Soal penalaran: periksa pengerjaan teman yang disediakan di subbab ini, temukan baris pertamanya yang keliru, dan perbaiki dengan alasan tertulis.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Di sini ikatan ionik, kovalen, dan logam dibatasi pada pokok judul subbab ini saja. Ruang subbab sebelumnya ("Besaran penentu dan hubungan dasar ikatan ionik, kovalen, dan logam") dan subbab berikutnya ("Perbandingan dengan pendekatan lain dalam ikatan ionik, kovalen, dan logam") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Besaran penentu dan hubungan dasar ikatan ionik, kovalen, dan logam" sebagai bekal masuk; tanpa bekal itu, ikatan ionik, kovalen, dan logam kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Perbandingan dengan pendekatan lain dalam ikatan ionik, kovalen, dan logam", yang memakai pokok ini sebagai langkah awal pengerjaannya. Pada peta cabang Material dan Metalurgi, pokok ini bertumpu pada pakem peta Ashby membandingkan keluarga material sepintas dan menjadi prasyarat membaca pakem lain dalam bab yang sama.</p>
-
+  <h4>Tujuan</h4><p>Mengelompokkan orientasi yang memiliki susunan atom persis sama berkat simetri kubik.</p>
+  <h4>Poin bahasan</h4><p>Dalam sistem kubik, semua permutasi urutan dan tanda positif-negatif saling ekuivalen! (Askeland &amp; Wright, 2016)</p>
+  <h4>Definisi &amp; notasi</h4><p>Keluarga {1 0 0} berisi 6 sisi kubus; {1 1 1} berisi 8 bidang diagonal oktant.</p>
+  <h4>Rumus &amp; prosedur</h4><p>Hitung kombinasi simetri saat menentukan jumlah sistem slip aktif.</p>
+  <h4>Contoh &amp; latihan</h4><p>Pada FCC, terdapat 4 bidang {1 1 1} tak sejajar dan masing-masing memuat 3 arah <1 1 0>, memberi total 4 × 3 = 12 sistem slip yang sangat mudah aktif! Jelaskan mengapa ini membuat FCC sangat ulet.</p>
+  <h4>Batas Cakupan</h4><p>Sistem non-kubik memiliki simetri lebih rendah sehingga tidak semua permutasi setara.</p>
+  <h4>Keterkaitan</h4><p>Kunci teori deformasi plastis Buku 03.</p>
+  <h4>Kesalahan umum</h4><p>Menganggap bidang (100) dan (001) ekuivalen pada kristal tetragonal (a=b≠c).</p>
   </details>
-
   <details>
-  <summary><h3>D. Perbandingan dengan pendekatan lain dalam ikatan ionik, kovalen, dan logam</h3></summary>
-
+  <summary><h3>D. Kerapatan linier (LD) dan kerapatan planar (PD)</h3></summary>
+  <p><strong>Catatan:</strong> Fokus pemeriksaan subbab ini: Menghitung seberapa padat atom berjajar di satu arah garis atau satu bidang kristal.</p>
   <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan ikatan ionik, kovalen, dan logam secara tepat dalam rangkaian ikatan ionik, kovalen, dan logam. Pada akhir subbab, pembaca sanggup membedakan ikatan ionik dari kovalen dan memilih pendekatan yang tepat untuk masing-masing di dalam ikatan ionik, kovalen, dan logam.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok perbandingan dengan pendekatan lain dalam ikatan ionik dalam ikatan ionik, kovalen, dan logam</li>
-    <li>Pokok kovalen pada subbab ini</li>
-    <li>Pokok dan logam pada subbab ini</li>
-    <li>Kerangka: indeks Ashby balok ringan-kaku: E^1/2 / rho dimaksimalkan; dimensi hitung terkait: sifat diturunkan dari struktur pada semua skala</li>
-    <li>Fokus bahasan: cara memeriksa kebenaran hasil pada pokok ini</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Pengertian pokok yang dikunci di subbab ini ialah ikatan ionik, kovalen, dan logam, dibaca persis dalam pakem kelompok Ilmu dan Rekayasa Material: ikatan logam tak terarah; ionik dan kovalen terarah. Pembaca dikenalkan pada kosakata pokoknya — ikatan ionik; kovalen; dan logam — beserta notasi penulisannya sebelum masuk ke pengerjaan. Bila satu lambang muncul dalam dua konteks di ikatan ionik, kovalen, dan logam, perbedaannya ditandai secara eksplisit agar tidak terbawa keliru ke subbab berikutnya.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Rumus tumpuan subbab ini adalah pakem kelompok berikut: dislokasi bergerak mudah membuat logam lunak dan ulet. Hubungan itu dipakai hanya setelah syarat pada data terpenuhi, bukan dihafal lepas dari konteks ikatan ionik, kovalen, dan logam.</p>
-  <ul>
-    <li>Catat besaran yang diketahui dan yang ditanyakan pada ikatan ionik, kovalen, dan logam, lengkap dengan satuan dan tandanya.</li>
-    <li>Tentukan kaidah dari pakem di atas yang syaratnya cocok dengan data; bila syaratnya tidak terpenuhi, kembali ke definisi pada label sebelumnya.</li>
-    <li>Ganti nilai ke dalam rumus selangkah demi selangkah — satu baris untuk satu operasi — supaya titik kekeliruan mudah dilacak.</li>
-    <li>Periksa hasil dengan taksiran kasar dan dengan memasukkannya kembali ke hubungan awal; hasil baru diterima bila kedua pemeriksaan itu lolos.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Contoh yang dikerjakan sampai tuntas memakai sebuah soal terstruktur tentang ikatan ionik, kovalen, dan logam yang memuat ikatan ionik: diketahui dan ditanyakan ditulis lebih dulu, pakem peta Ashby membandingkan keluarga material sepintas diterapkan pada ikatan ionik, kovalen, dan logam baris demi baris disertai alasan tiap langkah, dan hasil akhirnya ditafsirkan kembali ke bunyi soal — tidak berhenti pada angka.</p>
-  <ul>
-    <li>Soal tiruan: kerjakan kembali contoh dengan data pada ikatan ionik diganti; selesaikan sebelum membuka pembahasan.</li>
-    <li>Soal ubahan: tukar besaran yang ditanyakan pada ikatan ionik, kovalen, dan logam, lalu tunjukkan langkah mana yang berubah karenanya.</li>
-    <li>Soal penalaran: periksa pengerjaan teman yang disediakan di subbab ini, temukan baris pertamanya yang keliru, dan perbaiki dengan alasan tertulis.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Ruang lingkup subbab ini ialah pokok judulnya di dalam ikatan ionik, kovalen, dan logam. Ruang subbab sebelumnya ("Batas keabsahan dan kegagalan model ikatan ionik, kovalen, dan logam") dan subbab berikutnya ("Sintesis sementara mengenai ikatan ionik, kovalen, dan logam") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Batas keabsahan dan kegagalan model ikatan ionik, kovalen, dan logam" sebagai bekal masuk; tanpa bekal itu, ikatan ionik, kovalen, dan logam kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Sintesis sementara mengenai ikatan ionik, kovalen, dan logam", yang memakai pokok ini sebagai langkah awal pengerjaannya. Pada peta cabang Material dan Metalurgi, pokok ini bertumpu pada pakem Pareto front: material tereliminasi bila kalah di semua indeks dan menjadi prasyarat membaca pakem lain dalam bab yang sama.</p>
-
+  <h4>Tujuan</h4><p>Menghitung seberapa padat atom berjajar di satu arah garis atau satu bidang kristal.</p>
+  <h4>Poin bahasan</h4><p>Dislokasi selalu memilih bergerak di sepanjang bidang dan arah terpadat (close-packed)! (Callister &amp; Rethwisch, 2018)</p>
+  <h4>Definisi &amp; notasi</h4><p>LD = jumlah atom berpusat di garis / panjang garis; PD = jumlah atom berpusat di bidang / luas bidang.</p>
+  <h4>Rumus &amp; prosedur</h4><p>Gunakan faktor 1/2, 1/4, atau 1/6 untuk atom yang hanya terpotong sebagian oleh batas bidang.</p>
+  <h4>Contoh &amp; latihan</h4><p>Pada FCC, arah terpadat [1 1 0] memiliki LD = 2/(2R akar 2) × 2R = 1,0 (100% terisi penuh atom bersentuhan!), sedangkan bidang (1 1 1) memiliki PD ≈ 0,907! Hitung LD arah [1 0 0] FCC.</p>
+  <h4>Batas Cakupan</h4><p>Hanya relevan untuk analisis atomistik dan slip kristal.</p>
+  <h4>Keterkaitan</h4><p>Penghubung langsung ke dislokasi Buku 03.</p>
+  <h4>Kesalahan umum</h4><p>Menghitung seluruh lingkaran atom sudut sebagai 1 penuh alih-alih fraksinya.</p>
   </details>
-
   <details>
-  <summary><h3>E. Sintesis sementara mengenai ikatan ionik, kovalen, dan logam</h3></summary>
-
+  <summary><h3>E. Indeks empat angka Miller-Bravais pada HCP</h3></summary>
+  <p><strong>Catatan:</strong> Fokus pemeriksaan subbab ini: Mengenal konvensi (h k i l) dengan sumbu bantu ketiga a_3 pada bidang alas heksagonal.</p>
   <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan ikatan ionik, kovalen, dan logam secara tepat dalam rangkaian ikatan ionik, kovalen, dan logam. Keberhasilan subbab ini tampak ketika pembaca mengerjakan ulang pokok ikatan ionik tanpa membuka contoh dan mampu menyebutkan syarat yang membuat pengerjaannya sah.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok sintesis sementara mengenai ikatan ionik dalam ikatan ionik, kovalen, dan logam</li>
-    <li>Pokok kovalen pada subbab ini</li>
-    <li>Pokok dan logam pada subbab ini</li>
-    <li>Kerangka: Pareto front: material tereliminasi bila kalah di semua indeks; kerangka kerja terkait: ikatan logam tak terarah; ionik dan kovalen terarah</li>
-    <li>Fokus bahasan: penerapannya pada contoh dalam bab yang sama</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Pengertian pokok yang dikunci di subbab ini ialah ikatan ionik, kovalen, dan logam, dibaca persis dalam pakem kelompok Ilmu dan Rekayasa Material: ikatan logam tak terarah; ionik dan kovalen terarah. Istilah penyusunnya — ikatan ionik; kovalen; dan logam — didefinisikan satu per satu sebelum dipakai, dan istilah yang mirip tetapi berlainan makna ditegaskan batasnya terhadap pokok tetangga di dalam ikatan ionik, kovalen, dan logam. Notasi serta singkatan ditulis lengkap saat pertama kali muncul (nama besaran, simbol, dan satuannya bila ada), kemudian dipakai secara konsisten sampai akhir bab; lambang yang sama tidak dibiarkan bergeser arti antar subbab.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Rumus tumpuan subbab ini adalah pakem kelompok berikut: dislokasi bergerak mudah membuat logam lunak dan ulet. Hubungan itu dipakai hanya setelah syarat pada data terpenuhi, bukan dihafal lepas dari konteks ikatan ionik, kovalen, dan logam.</p>
-  <ul>
-    <li>Catat besaran yang diketahui dan yang ditanyakan pada ikatan ionik, kovalen, dan logam, lengkap dengan satuan dan tandanya.</li>
-    <li>Tentukan kaidah dari pakem di atas yang syaratnya cocok dengan data; bila syaratnya tidak terpenuhi, kembali ke definisi pada label sebelumnya.</li>
-    <li>Ganti nilai ke dalam rumus selangkah demi selangkah — satu baris untuk satu operasi — supaya titik kekeliruan mudah dilacak.</li>
-    <li>Periksa hasil dengan taksiran kasar dan dengan memasukkannya kembali ke hubungan awal; hasil baru diterima bila kedua pemeriksaan itu lolos.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Contoh yang dikerjakan sampai tuntas memakai sebuah soal terstruktur tentang ikatan ionik, kovalen, dan logam yang memuat ikatan ionik: diketahui dan ditanyakan ditulis lebih dulu, pakem Pareto front: material tereliminasi bila kalah di semua indeks diterapkan pada ikatan ionik, kovalen, dan logam baris demi baris disertai alasan tiap langkah, dan hasil akhirnya ditafsirkan kembali ke bunyi soal — tidak berhenti pada angka.</p>
-  <ul>
-    <li>Soal tiruan: kerjakan kembali contoh dengan data pada ikatan ionik diganti; selesaikan sebelum membuka pembahasan.</li>
-    <li>Soal ubahan: tukar besaran yang ditanyakan pada ikatan ionik, kovalen, dan logam, lalu tunjukkan langkah mana yang berubah karenanya.</li>
-    <li>Soal penalaran: periksa pengerjaan teman yang disediakan di subbab ini, temukan baris pertamanya yang keliru, dan perbaiki dengan alasan tertulis.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Ruang lingkup subbab ini ialah pokok judulnya di dalam ikatan ionik, kovalen, dan logam. Ruang subbab sebelumnya ("Perbandingan dengan pendekatan lain dalam ikatan ionik, kovalen, dan logam") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Perbandingan dengan pendekatan lain dalam ikatan ionik, kovalen, dan logam" sebagai bekal masuk; tanpa bekal itu, ikatan ionik, kovalen, dan logam kehilangan titik berangkatnya. Sebagai subbab penutup bab, pokok ini merangkum bekal ikatan ionik, kovalen, dan logam untuk dipakai pada bab berikutnya, "Mekanisme di balik hubungan ikatan dengan titik leleh, konduktivitas, dan". Pada peta cabang Material dan Metalurgi, pokok ini bertumpu pada pakem indeks Ashby balok ringan-kaku: E^1/2 / rho dimaksimalkan dan menjadi prasyarat membaca pakem lain dalam bab yang sama.</p>
-
+  <h4>Tujuan</h4><p>Mengenal konvensi (h k i l) dengan sumbu bantu ketiga a_3 pada bidang alas heksagonal.</p>
+  <h4>Poin bahasan</h4><p>Penggunaan empat indeks membuat seluruh bidang prisma ekuivalen tampak jelas dalam satu keluarga. (Callister &amp; Rethwisch, 2018)</p>
+  <h4>Definisi &amp; notasi</h4><p>Syarat wajib: h + k + i = 0 (dengan i = -(h + k)).</p>
+  <h4>Rumus &amp; prosedur</h4><p>Hitung h, k, l seperti biasa lalu tentukan i dari -(h+k).</p>
+  <h4>Contoh &amp; latihan</h4><p>Bidang alas basal heksagonal adalah (0 0 0 1). Salah satu bidang sisi prisma (1 0 0) ditulis menjadi (1 0 -1 0). Verifikasi syarat jumlah tiga indeks pertama.</p>
+  <h4>Batas Cakupan</h4><p>Diperkenalkan pada tingkat bacaan notasi.</p>
+  <h4>Keterkaitan</h4><p>Melengkapi struktur HCP Bab 6C.</p>
+  <h4>Kesalahan umum</h4><p>Membiarkan ketiga indeks pertama tidak berjumlah nol.</p>
   </details>
-
 </details>
 
 <details>
-<summary><h2>Bab 9: Mekanisme di balik hubungan ikatan dengan titik leleh, konduktivitas, dan</h2></summary>
-
-<p><em>Konteks bab:</em> Bab ini merupakan satu rangkaian bahasan dalam buku "Atom, Ikatan, dan Kristal: Fondasi Semua Sifat Material" (Bidang Teknik Mesin, cabang Material dan Metalurgi, kelompok Ilmu dan Rekayasa Material). Isi bab bergerak melalui besaran penentu dan hubungan dasar hubungan ikatan dengan titik leleh, konduktivitas, dan; Mekanisme hubungan ikatan dengan titik leleh, konduktivitas, dan langkah demi langkah; Bukti, data, dan contoh pendukung hubungan ikatan dengan titik leleh, konduktivitas, dan; Penerapan hubungan ikatan dengan titik leleh, konduktivitas, dan pada kasus nyata. Uraian lengkapnya mengikuti Batas Cakupan buku yang tertulis pada awal berkas, dengan mekanisme di balik hubungan ikatan dengan titik leleh, konduktivitas, dan sebagai benang merah bahasannya.</p>
-
+<summary><h2>Bab 9: Struktur Kristal Keramik dan Kaca</h2></summary>
+<p><strong>Catatan:</strong> Memetakan bagaimana ion positif dan negatif membentuk kisi stabil seperti NaCl, CsCl, dan silikat.</p>
   <details>
-  <summary><h3>A. Besaran penentu dan hubungan dasar hubungan ikatan dengan titik leleh, konduktivitas, dan</h3></summary>
-
+  <summary><h3>A. Pengaruh rasio jari-jari kation/anion</h3></summary>
+  <p><strong>Catatan:</strong> Fokus pemeriksaan subbab ini: Menentukan bilangan koordinasi stabil minimum memakai aturan geometri Pauling sederhana.</p>
   <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan hubungan ikatan dengan titik leleh, konduktivitas, dan secara tepat dalam rangkaian mekanisme di balik hubungan ikatan dengan titik leleh, konduktivitas, dan. Tujuan ini terukur dari langkah tertulis yang lengkap pada soal setara mengenai hubungan ikatan dengan titik leleh — bukan dari jawaban akhir yang ditebak tanpa alasan.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok besaran penentu dalam mekanisme di balik hubungan ikatan dengan titik leleh, konduktivitas, dan</li>
-    <li>Pokok hubungan dasar hubungan ikatan dengan titik leleh pada subbab ini</li>
-    <li>Pokok konduktivitas pada subbab ini</li>
-    <li>Kerangka: dislokasi bergerak mudah membuat logam lunak dan ulet; dimensi hitung terkait: struktur BCC, FCC, HCP memberi sifat mekanik berbeda</li>
-    <li>Fokus bahasan: pengertian dan kedudukan pokok ini dalam babnya</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Pengertian pokok yang dikunci di subbab ini ialah hubungan ikatan dengan titik leleh, konduktivitas, dan, dibaca persis dalam pakem kelompok Ilmu dan Rekayasa Material: ikatan logam tak terarah; ionik dan kovalen terarah. Istilah penyusunnya — hubungan ikatan dengan titik leleh; konduktivitas — didefinisikan satu per satu sebelum dipakai, dan istilah yang mirip tetapi berlainan makna ditegaskan batasnya terhadap pokok tetangga di dalam mekanisme di balik hubungan ikatan dengan titik leleh, konduktivitas, dan. Notasi serta singkatan ditulis lengkap saat pertama kali muncul (nama besaran, simbol, dan satuannya bila ada), kemudian dipakai secara konsisten sampai akhir bab; lambang yang sama tidak dibiarkan bergeser arti antar subbab.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Rumus tumpuan subbab ini adalah pakem kelompok berikut: Pareto front: material tereliminasi bila kalah di semua indeks. Hubungan itu dipakai hanya setelah syarat pada data terpenuhi, bukan dihafal lepas dari konteks hubungan ikatan dengan titik leleh, konduktivitas, dan.</p>
-  <ul>
-    <li>Catat besaran yang diketahui dan yang ditanyakan pada hubungan ikatan dengan titik leleh, konduktivitas, dan, lengkap dengan satuan dan tandanya.</li>
-    <li>Tentukan kaidah dari pakem di atas yang syaratnya cocok dengan data; bila syaratnya tidak terpenuhi, kembali ke definisi pada label sebelumnya.</li>
-    <li>Ganti nilai ke dalam rumus selangkah demi selangkah — satu baris untuk satu operasi — supaya titik kekeliruan mudah dilacak.</li>
-    <li>Periksa hasil dengan taksiran kasar dan dengan memasukkannya kembali ke hubungan awal; hasil baru diterima bila kedua pemeriksaan itu lolos.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Contoh yang dikerjakan sampai tuntas memakai sebuah soal terstruktur tentang mekanisme di balik hubungan ikatan dengan titik leleh, konduktivitas, dan yang memuat hubungan ikatan dengan titik leleh: diketahui dan ditanyakan ditulis lebih dulu, pakem dislokasi bergerak mudah membuat logam lunak dan ulet diterapkan pada hubungan ikatan dengan titik leleh, konduktivitas, dan baris demi baris disertai alasan tiap langkah, dan hasil akhirnya ditafsirkan kembali ke bunyi soal — tidak berhenti pada angka.</p>
-  <ul>
-    <li>Soal tiruan: kerjakan kembali contoh dengan data pada hubungan ikatan dengan titik leleh diganti; selesaikan sebelum membuka pembahasan.</li>
-    <li>Soal ubahan: tukar besaran yang ditanyakan pada hubungan ikatan dengan titik leleh, konduktivitas, dan, lalu tunjukkan langkah mana yang berubah karenanya.</li>
-    <li>Soal penalaran: periksa pengerjaan teman yang disediakan di subbab ini, temukan baris pertamanya yang keliru, dan perbaiki dengan alasan tertulis.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Di sini mekanisme di balik hubungan ikatan dengan titik leleh, konduktivitas, dan dibatasi pada pokok judul subbab ini saja. Ruang subbab berikutnya ("Mekanisme hubungan ikatan dengan titik leleh, konduktivitas, dan langkah demi langkah") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Sebagai subbab pembuka, hubungan ikatan dengan titik leleh, konduktivitas, dan meletakkan bekal bagi seluruh rangkaian mekanisme di balik hubungan ikatan dengan titik leleh, konduktivitas, dan. Ke depan, hasilnya diteruskan ke "Mekanisme hubungan ikatan dengan titik leleh, konduktivitas, dan langkah demi langkah", yang memakai pokok ini sebagai langkah awal pengerjaannya. Pada peta cabang Material dan Metalurgi, pokok ini bertumpu pada pakem peta Ashby membandingkan keluarga material sepintas dan menjadi prasyarat membaca pakem lain dalam bab yang sama.</p>
-
-  <h4>Kesalahan umum</h4>
-  <p>Kekeliruan yang paling sering muncul pada hubungan ikatan dengan titik leleh, konduktivitas, dan ialah melompat ke hitungan sebelum memeriksa syarat kaidah yang dipakai (Pareto front: material tereliminasi bila kalah di semua indeks); hasilnya tampak rapi padahal tidak berlaku. Subbab ini menandai titik periksa syarat itu secara eksplisit dan menampilkan satu pengerjaan keliru yang lalu diperbaiki baris demi baris.</p>
-
+  <h4>Tujuan</h4><p>Menentukan bilangan koordinasi stabil minimum memakai aturan geometri Pauling sederhana.</p>
+  <h4>Poin bahasan</h4><p>Kation wajib cukup besar agar dapat menyentuh seluruh anion tetangga tanpa anion saling bertabrakan! (Callister &amp; Rethwisch, 2018)</p>
+  <h4>Definisi &amp; notasi</h4><p>r_c/r_a: 0,225-0,414 (CN=4); 0,414-0,732 (CN=6); 0,732-1,0 (CN=8).</p>
+  <h4>Rumus &amp; prosedur</h4><p>Hitung rasio r_c/r_a terlebih dahulu sebelum memilih tipe kisi keramik biner.</p>
+  <h4>Contoh &amp; latihan</h4><p>Pada MgO (r_Mg=0,072 nm, r_O=0,140 nm), rasio = 0,514 sehingga CN=6 (tipe garam batu). Hitung rasio untuk ZnS bila r_Zn=0,074 nm dan r_S=0,184 nm.</p>
+  <h4>Batas Cakupan</h4><p>Karakter kovalen dapat menurunkan nilai CN nyata.</p>
+  <h4>Keterkaitan</h4><p>Menerapkan Bab 2E.</p>
+  <h4>Kesalahan umum</h4><p>Mengasumsikan kation selalu lebih besar dari anion.</p>
   </details>
-
   <details>
-  <summary><h3>B. Mekanisme hubungan ikatan dengan titik leleh, konduktivitas, dan langkah demi langkah</h3></summary>
-
+  <summary><h3>B. Struktur garam batu (NaCl) dan CsCl</h3></summary>
+  <p><strong>Catatan:</strong> Fokus pemeriksaan subbab ini: Membedakan susunan dua kisi FCC saling menembus (NaCl) dari susunan pusat badan (CsCl).</p>
   <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan hubungan ikatan dengan titik leleh, konduktivitas, dan secara tepat dalam rangkaian mekanisme di balik hubungan ikatan dengan titik leleh, konduktivitas, dan. Pada akhir subbab, pembaca sanggup membedakan hubungan ikatan dengan titik leleh dari konduktivitas dan memilih pendekatan yang tepat untuk masing-masing di dalam mekanisme di balik hubungan ikatan dengan titik leleh, konduktivitas, dan.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok mekanisme hubungan ikatan dengan titik leleh dalam mekanisme di balik hubungan ikatan dengan titik leleh, konduktivitas, dan</li>
-    <li>Pokok konduktivitas pada subbab ini</li>
-    <li>Pokok dan langkah demi langkah pada subbab ini</li>
-    <li>Kerangka: struktur BCC, FCC, HCP memberi sifat mekanik berbeda; dimensi hitung terkait: peta Ashby membandingkan keluarga material sepintas</li>
-    <li>Fokus bahasan: pengertian dan kedudukan pokok ini dalam babnya</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Pengertian pokok yang dikunci di subbab ini ialah hubungan ikatan dengan titik leleh, konduktivitas, dan, dibaca persis dalam pakem kelompok Ilmu dan Rekayasa Material: ikatan logam tak terarah; ionik dan kovalen terarah. Istilah penyusunnya — hubungan ikatan dengan titik leleh; konduktivitas — didefinisikan satu per satu sebelum dipakai, dan istilah yang mirip tetapi berlainan makna ditegaskan batasnya terhadap pokok tetangga di dalam mekanisme di balik hubungan ikatan dengan titik leleh, konduktivitas, dan. Notasi serta singkatan ditulis lengkap saat pertama kali muncul (nama besaran, simbol, dan satuannya bila ada), kemudian dipakai secara konsisten sampai akhir bab; lambang yang sama tidak dibiarkan bergeser arti antar subbab.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Rumus tumpuan subbab ini adalah pakem kelompok berikut: peta Ashby membandingkan keluarga material sepintas. Hubungan itu dipakai hanya setelah syarat pada data terpenuhi, bukan dihafal lepas dari konteks hubungan ikatan dengan titik leleh, konduktivitas, dan.</p>
-  <ul>
-    <li>Catat besaran yang diketahui dan yang ditanyakan pada hubungan ikatan dengan titik leleh, konduktivitas, dan, lengkap dengan satuan dan tandanya.</li>
-    <li>Tentukan kaidah dari pakem di atas yang syaratnya cocok dengan data; bila syaratnya tidak terpenuhi, kembali ke definisi pada label sebelumnya.</li>
-    <li>Ganti nilai ke dalam rumus selangkah demi selangkah — satu baris untuk satu operasi — supaya titik kekeliruan mudah dilacak.</li>
-    <li>Periksa hasil dengan taksiran kasar dan dengan memasukkannya kembali ke hubungan awal; hasil baru diterima bila kedua pemeriksaan itu lolos.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Contoh yang dikerjakan sampai tuntas memakai sebuah soal terstruktur tentang mekanisme di balik hubungan ikatan dengan titik leleh, konduktivitas, dan yang memuat hubungan ikatan dengan titik leleh: diketahui dan ditanyakan ditulis lebih dulu, pakem Pareto front: material tereliminasi bila kalah di semua indeks diterapkan pada hubungan ikatan dengan titik leleh, konduktivitas, dan baris demi baris disertai alasan tiap langkah, dan hasil akhirnya ditafsirkan kembali ke bunyi soal — tidak berhenti pada angka.</p>
-  <ul>
-    <li>Soal tiruan: kerjakan kembali contoh dengan data pada hubungan ikatan dengan titik leleh diganti; selesaikan sebelum membuka pembahasan.</li>
-    <li>Soal ubahan: tukar besaran yang ditanyakan pada hubungan ikatan dengan titik leleh, konduktivitas, dan, lalu tunjukkan langkah mana yang berubah karenanya.</li>
-    <li>Soal penalaran: periksa pengerjaan teman yang disediakan di subbab ini, temukan baris pertamanya yang keliru, dan perbaiki dengan alasan tertulis.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Di sini mekanisme di balik hubungan ikatan dengan titik leleh, konduktivitas, dan dibatasi pada pokok judul subbab ini saja. Ruang subbab sebelumnya ("Besaran penentu dan hubungan dasar hubungan ikatan dengan titik leleh, konduktivitas, dan") dan subbab berikutnya ("Bukti, data, dan contoh pendukung hubungan ikatan dengan titik leleh, konduktivitas, dan") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Besaran penentu dan hubungan dasar hubungan ikatan dengan titik leleh, konduktivitas, dan" sebagai bekal masuk; tanpa bekal itu, hubungan ikatan dengan titik leleh, konduktivitas, dan kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Bukti, data, dan contoh pendukung hubungan ikatan dengan titik leleh, konduktivitas, dan", yang memakai pokok ini sebagai langkah awal pengerjaannya. Pada peta cabang Material dan Metalurgi, pokok ini bertumpu pada pakem struktur BCC, FCC, HCP memberi sifat mekanik berbeda dan menjadi prasyarat membaca pakem lain dalam bab yang sama.</p>
-
-  <h4>Kesalahan umum</h4>
-  <p>Kekeliruan yang paling sering muncul pada hubungan ikatan dengan titik leleh, konduktivitas, dan ialah melompat ke hitungan sebelum memeriksa syarat kaidah yang dipakai (peta Ashby membandingkan keluarga material sepintas); hasilnya tampak rapi padahal tidak berlaku. Subbab ini menandai titik periksa syarat itu secara eksplisit dan menampilkan satu pengerjaan keliru yang lalu diperbaiki baris demi baris.</p>
-
+  <h4>Tujuan</h4><p>Membedakan susunan dua kisi FCC saling menembus (NaCl) dari susunan pusat badan (CsCl).</p>
+  <h4>Poin bahasan</h4><p>NaCl (AX, CN=6) mengandung 4 kation dan 4 anion per sel satuan kubik. (Askeland &amp; Wright, 2016)</p>
+  <h4>Definisi &amp; notasi</h4><p>Pada NaCl: a = 2·(r_c + r_a); pada CsCl: a = 2·(r_c + r_a) / akar(3).</p>
+  <h4>Rumus &amp; prosedur</h4><p>Pastikan selalu menghitung netralitas muatan dan jumlah pasangan formula unit per sel.</p>
+  <h4>Contoh &amp; latihan</h4><p>Parameter kisi MgO (tipe NaCl) adalah a = 2×(0,072 + 0,140) = 0,424 nm. Hitung parameter kisi untuk CsCl (r_Cs=0,170 nm, r_Cl=0,181 nm).</p>
+  <h4>Batas Cakupan</h4><p>Tidak berlaku pada keramik stoikiometri AX2 seperti fluorit CaF2.</p>
+  <h4>Keterkaitan</h4><p>Melengkapi contoh oksida teknik Bab 5 Buku 01.</p>
+  <h4>Kesalahan umum</h4><p>Menganggap CsCl memiliki struktur BCC murni (padahal ia kubik sederhana dengan basis 2 ion berbeda!).</p>
   </details>
-
   <details>
-  <summary><h3>C. Bukti, data, dan contoh pendukung hubungan ikatan dengan titik leleh, konduktivitas, dan</h3></summary>
-
+  <summary><h3>C. Struktur intan kubik dan zinc blende (Si, GaAs)</h3></summary>
+  <p><strong>Catatan:</strong> Fokus pemeriksaan subbab ini: Mengenal susunan tetrahedral kovalen yang menjadi tulang punggung industri semikonduktor.</p>
   <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan hubungan ikatan dengan titik leleh, konduktivitas, dan secara tepat dalam rangkaian mekanisme di balik hubungan ikatan dengan titik leleh, konduktivitas, dan. Keberhasilan subbab ini tampak ketika pembaca mengerjakan ulang pokok hubungan ikatan dengan titik leleh tanpa membuka contoh dan mampu menyebutkan syarat yang membuat pengerjaannya sah.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok bukti dalam mekanisme di balik hubungan ikatan dengan titik leleh, konduktivitas, dan</li>
-    <li>Pokok data pada subbab ini</li>
-    <li>Pokok dan contoh pendukung hubungan ikatan dengan titik leleh pada subbab ini</li>
-    <li>Kerangka: struktur BCC, FCC, HCP memberi sifat mekanik berbeda; dimensi hitung terkait: peta Ashby membandingkan keluarga material sepintas</li>
-    <li>Fokus bahasan: cara memeriksa kebenaran hasil pada pokok ini</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Definisi kerja yang dipakai sejak subbab ini: hubungan ikatan dengan titik leleh, konduktivitas, dan dipahami mengikuti pakem kelompok Ilmu dan Rekayasa Material — ikatan logam tak terarah; ionik dan kovalen terarah. Pembaca dikenalkan pada kosakata pokoknya — hubungan ikatan dengan titik leleh; konduktivitas — beserta notasi penulisannya sebelum masuk ke pengerjaan. Bila satu lambang muncul dalam dua konteks di mekanisme di balik hubungan ikatan dengan titik leleh, konduktivitas, dan, perbedaannya ditandai secara eksplisit agar tidak terbawa keliru ke subbab berikutnya.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Prosedur pada hubungan ikatan dengan titik leleh, konduktivitas, dan bertumpu pada pakem kelompok ini: Pareto front: material tereliminasi bila kalah di semua indeks. Setiap pemakaiannya ditulis sebagai urutan langkah yang dapat diperiksa ulang oleh pembaca lain.</p>
-  <ul>
-    <li>Tulis ulang soal hubungan ikatan dengan titik leleh, konduktivitas, dan dengan kalimat sendiri: apa datanya, apa yang dicari.</li>
-    <li>Periksa syarat berlakunya pakem pada data tersebut dan tuliskan alasan pemilihan kaidahnya di tepi pengerjaan.</li>
-    <li>Kerjakan substitusi tahap demi tahap tanpa melompat baris, jaga konsistensi satuan dan tanda pada setiap baris.</li>
-    <li>Tutup dengan uji balik: cocokkan hasil terhadap taksiran awal dan terhadap bunyi pertanyaan semula.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Satu contoh penuh membuka subbab ini: dari situasi mekanisme di balik hubungan ikatan dengan titik leleh, konduktivitas, dan diambil kasus yang memuat hubungan ikatan dengan titik leleh, lalu hubungan ikatan dengan titik leleh, konduktivitas, dan dikerjakan mengikuti pakem dislokasi bergerak mudah membuat logam lunak dan ulet sampai diperoleh hasil yang ditafsirkan maknanya dalam situasi tersebut.</p>
-  <ul>
-    <li>Latihan meniru: selesaikan kasus sejajar dengan mengganti data hubungan ikatan dengan titik leleh dari contoh, tanpa mengubah urutan langkahnya.</li>
-    <li>Latihan mengubah: susun ulang kasusnya sehingga hubungan ikatan dengan titik leleh, konduktivitas, dan harus dimulai dari besaran yang berbeda, dan jelaskan penyesuaian langkahnya.</li>
-    <li>Latihan menilai: bandingkan dua pengerjaan yang sama-sama sampai ke jawaban; tentukan mana yang alasannya sah dan tulis dasar penilaiannya.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Ruang lingkup subbab ini ialah pokok judulnya di dalam mekanisme di balik hubungan ikatan dengan titik leleh, konduktivitas, dan. Ruang subbab sebelumnya ("Mekanisme hubungan ikatan dengan titik leleh, konduktivitas, dan langkah demi langkah") dan subbab berikutnya ("Penerapan hubungan ikatan dengan titik leleh, konduktivitas, dan pada kasus nyata") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Mekanisme hubungan ikatan dengan titik leleh, konduktivitas, dan langkah demi langkah" sebagai bekal masuk; tanpa bekal itu, hubungan ikatan dengan titik leleh, konduktivitas, dan kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Penerapan hubungan ikatan dengan titik leleh, konduktivitas, dan pada kasus nyata", yang memakai pokok ini sebagai langkah awal pengerjaannya. Dalam susunan cabang Material dan Metalurgi, subbab ini menempati simpul yang menghubungkan mekanisme di balik hubungan ikatan dengan titik leleh, konduktivitas, dan dengan pakem sifat diturunkan dari struktur pada semua skala; menguasainya membuat pakem-pakem tetangga dalam bab ini terbaca sebagai satu kesatuan.</p>
-
+  <h4>Tujuan</h4><p>Mengenal susunan tetrahedral kovalen yang menjadi tulang punggung industri semikonduktor.</p>
+  <h4>Poin bahasan</h4><p>Delapan atom per sel satuan kubik dengan kepadatan ruang sangat rendah (APF = 0,34)! (Callister &amp; Rethwisch, 2018)</p>
+  <h4>Definisi &amp; notasi</h4><p>Silikon (intan kubik): n = 8, CN = 4, a = 0,543 nm, APF = 0,34.</p>
+  <h4>Rumus &amp; prosedur</h4><p>Perhatikan bahwa semua atom pada intan sama (C/Si), sedangkan zinc blende membagi dua unsur (Zn/S, Ga/As).</p>
+  <h4>Contoh &amp; latihan</h4><p>APF silikon yang hanya 34% membuatnya sangat kaku namun rapuh dan memperbolehkan atom dopan kecil masuk atau berdifusi teratur. Hitung densitas teoretis silikon (A=28,09 g/mol).</p>
+  <h4>Batas Cakupan</h4><p>Rincian doping p-n dibahas di bidang Elektronika.</p>
+  <h4>Keterkaitan</h4><p>Penghubung ke sifat semikonduktor Bab 14.</p>
+  <h4>Kesalahan umum</h4><p>Mengira APF intan mendekati 0,74 karena sangat keras (keras berasal dari kekuatan ikatan kovalen, bukan kerapatan ruang!).</p>
   </details>
-
   <details>
-  <summary><h3>D. Penerapan hubungan ikatan dengan titik leleh, konduktivitas, dan pada kasus nyata</h3></summary>
-
+  <summary><h3>D. Jaringan silikat dan kaca amorf (SiO2)</h3></summary>
+  <p><strong>Catatan:</strong> Fokus pemeriksaan subbab ini: Menjelaskan bagaimana tetrahedron SiO4^4- menyambung teratur (kuarsa) atau acak (kaca silika).</p>
   <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan hubungan ikatan dengan titik leleh, konduktivitas, dan secara tepat dalam rangkaian mekanisme di balik hubungan ikatan dengan titik leleh, konduktivitas, dan. Pembaca dinyatakan tuntas bila sanggup memeriksa kewajaran hasil hubungan ikatan dengan titik leleh dan menunjukkan letak kekeliruan pada pengerjaan yang sengaja dibuat menyimpang.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok penerapan hubungan ikatan dengan titik leleh dalam mekanisme di balik hubungan ikatan dengan titik leleh, konduktivitas, dan</li>
-    <li>Pokok konduktivitas pada subbab ini</li>
-    <li>Pokok dan pada kasus nyata pada subbab ini</li>
-    <li>Kerangka: Pareto front: material tereliminasi bila kalah di semua indeks; kerangka kerja terkait: dislokasi bergerak mudah membuat logam lunak dan ulet</li>
-    <li>Fokus bahasan: butir yang diteruskan dari pokok ini ke subbab berikutnya</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Pengertian pokok yang dikunci di subbab ini ialah hubungan ikatan dengan titik leleh, konduktivitas, dan, dibaca persis dalam pakem kelompok Ilmu dan Rekayasa Material: ikatan logam tak terarah; ionik dan kovalen terarah. Istilah penyusunnya — hubungan ikatan dengan titik leleh; konduktivitas — didefinisikan satu per satu sebelum dipakai, dan istilah yang mirip tetapi berlainan makna ditegaskan batasnya terhadap pokok tetangga di dalam mekanisme di balik hubungan ikatan dengan titik leleh, konduktivitas, dan. Notasi serta singkatan ditulis lengkap saat pertama kali muncul (nama besaran, simbol, dan satuannya bila ada), kemudian dipakai secara konsisten sampai akhir bab; lambang yang sama tidak dibiarkan bergeser arti antar subbab.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Rumus tumpuan subbab ini adalah pakem kelompok berikut: struktur BCC, FCC, HCP memberi sifat mekanik berbeda. Hubungan itu dipakai hanya setelah syarat pada data terpenuhi, bukan dihafal lepas dari konteks hubungan ikatan dengan titik leleh, konduktivitas, dan.</p>
-  <ul>
-    <li>Catat besaran yang diketahui dan yang ditanyakan pada hubungan ikatan dengan titik leleh, konduktivitas, dan, lengkap dengan satuan dan tandanya.</li>
-    <li>Tentukan kaidah dari pakem di atas yang syaratnya cocok dengan data; bila syaratnya tidak terpenuhi, kembali ke definisi pada label sebelumnya.</li>
-    <li>Ganti nilai ke dalam rumus selangkah demi selangkah — satu baris untuk satu operasi — supaya titik kekeliruan mudah dilacak.</li>
-    <li>Periksa hasil dengan taksiran kasar dan dengan memasukkannya kembali ke hubungan awal; hasil baru diterima bila kedua pemeriksaan itu lolos.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Contoh yang dikerjakan sampai tuntas memakai sebuah soal terstruktur tentang mekanisme di balik hubungan ikatan dengan titik leleh, konduktivitas, dan yang memuat hubungan ikatan dengan titik leleh: diketahui dan ditanyakan ditulis lebih dulu, pakem sifat diturunkan dari struktur pada semua skala diterapkan pada hubungan ikatan dengan titik leleh, konduktivitas, dan baris demi baris disertai alasan tiap langkah, dan hasil akhirnya ditafsirkan kembali ke bunyi soal — tidak berhenti pada angka.</p>
-  <ul>
-    <li>Soal tiruan: kerjakan kembali contoh dengan data pada hubungan ikatan dengan titik leleh diganti; selesaikan sebelum membuka pembahasan.</li>
-    <li>Soal ubahan: tukar besaran yang ditanyakan pada hubungan ikatan dengan titik leleh, konduktivitas, dan, lalu tunjukkan langkah mana yang berubah karenanya.</li>
-    <li>Soal penalaran: periksa pengerjaan teman yang disediakan di subbab ini, temukan baris pertamanya yang keliru, dan perbaiki dengan alasan tertulis.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Di sini mekanisme di balik hubungan ikatan dengan titik leleh, konduktivitas, dan dibatasi pada pokok judul subbab ini saja. Ruang subbab sebelumnya ("Bukti, data, dan contoh pendukung hubungan ikatan dengan titik leleh, konduktivitas, dan") dan subbab berikutnya ("Sejarah singkat pemahaman tentang hubungan ikatan dengan titik leleh, konduktivitas, dan") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Bukti, data, dan contoh pendukung hubungan ikatan dengan titik leleh, konduktivitas, dan" sebagai bekal masuk; tanpa bekal itu, hubungan ikatan dengan titik leleh, konduktivitas, dan kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Sejarah singkat pemahaman tentang hubungan ikatan dengan titik leleh, konduktivitas, dan", yang memakai pokok ini sebagai langkah awal pengerjaannya. Pada peta cabang Material dan Metalurgi, pokok ini bertumpu pada pakem peta Ashby membandingkan keluarga material sepintas dan menjadi prasyarat membaca pakem lain dalam bab yang sama.</p>
-
-  <h4>Kesalahan umum</h4>
-  <p>Kekeliruan yang paling sering muncul pada hubungan ikatan dengan titik leleh, konduktivitas, dan ialah melompat ke hitungan sebelum memeriksa syarat kaidah yang dipakai (struktur BCC, FCC, HCP memberi sifat mekanik berbeda); hasilnya tampak rapi padahal tidak berlaku. Subbab ini menandai titik periksa syarat itu secara eksplisit dan menampilkan satu pengerjaan keliru yang lalu diperbaiki baris demi baris.</p>
-
+  <h4>Tujuan</h4><p>Menjelaskan bagaimana tetrahedron SiO4^4- menyambung teratur (kuarsa) atau acak (kaca silika).</p>
+  <h4>Poin bahasan</h4><p>Pendinginan cepat lelehan silika menghalangi atom mengatur ulang diri ke kisi kristal teratur. (Askeland &amp; Wright, 2016)</p>
+  <h4>Definisi &amp; notasi</h4><p>Pembentuk jaringan (SiO2) vs pengubah jaringan (Na2O, CaO) menurunkan titik lebur kaca komersial.</p>
+  <h4>Rumus &amp; prosedur</h4><p>Pahami bagaimana penambahan soda (Na2O) memutus jembatan Si-O-Si sehingga kaca mudah dibentuk di suhu lebih rendah.</p>
+  <h4>Contoh &amp; latihan</h4><p>Kaca kuarsa murni meleleh di atas 1700 °C, sedangkan penambahan Na2O dan CaO menurunkannya ke sekitar 700-800 °C agar hemat energi tungku! Jelaskan mengapa kaca bersifat isotropik optis.</p>
+  <h4>Batas Cakupan</h4><p>Suhu transisi gelas kaca diulas bersama polimer di Bab 11.</p>
+  <h4>Keterkaitan</h4><p>Melengkapi pengantar kaca Buku 01 Bab 5B.</p>
+  <h4>Kesalahan umum</h4><p>Menganggap kaca adalah cairan super-dingin yang mengalir lambat pada suhu kamar.</p>
   </details>
-
   <details>
-  <summary><h3>E. Sejarah singkat pemahaman tentang hubungan ikatan dengan titik leleh, konduktivitas, dan</h3></summary>
-
+  <summary><h3>E. Keramik perovskit dan struktur fungsional sekilas</h3></summary>
+  <p><strong>Catatan:</strong> Fokus pemeriksaan subbab ini: Mengenal struktur ABO3 yang menjadi dasar material piezoelektrik (BaTiO3) dan sensor modern.</p>
   <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan hubungan ikatan dengan titik leleh, konduktivitas, dan secara tepat dalam rangkaian mekanisme di balik hubungan ikatan dengan titik leleh, konduktivitas, dan. Keberhasilan subbab ini tampak ketika pembaca mengerjakan ulang pokok hubungan ikatan dengan titik leleh tanpa membuka contoh dan mampu menyebutkan syarat yang membuat pengerjaannya sah.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok sejarah singkat pemahaman tentang hubungan ikatan dengan titik leleh dalam mekanisme di balik hubungan ikatan dengan titik leleh, konduktivitas, dan</li>
-    <li>Pokok konduktivitas pada subbab ini</li>
-    <li>Kerangka: sifat diturunkan dari struktur pada semua skala; kerangka kerja terkait: peta Ashby membandingkan keluarga material sepintas</li>
-    <li>Fokus bahasan: butir yang diteruskan dari pokok ini ke subbab berikutnya</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Subbab ini membuka dengan menegaskan arti hubungan ikatan dengan titik leleh, konduktivitas, dan sebagaimana dirumuskan pakem kelompok Ilmu dan Rekayasa Material: ikatan logam tak terarah; ionik dan kovalen terarah. Unsur istilah yang menyusunnya (hubungan ikatan dengan titik leleh; konduktivitas) diurai lebih dulu, sebab kekeliruan pada mekanisme di balik hubungan ikatan dengan titik leleh, konduktivitas, dan umumnya berawal dari istilah yang tertukar. Setiap lambang diperkenalkan bersama nama besaran dan satuannya, lalu dipertahankan maknanya sampai bab berakhir.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Kaidah hitung yang mengatur hubungan ikatan dengan titik leleh, konduktivitas, dan diringkas oleh pakem kelompok berikut: struktur BCC, FCC, HCP memberi sifat mekanik berbeda. Subbab ini menurunkan kaidah itu dari definisi, lalu memakainya dalam prosedur baku berikut.</p>
-  <ul>
-    <li>Berangkat dari definisi hubungan ikatan dengan titik leleh, konduktivitas, dan pada label sebelumnya, tuliskan hubungan yang menghubungkan besaran diketahui dengan yang ditanyakan.</li>
-    <li>Susun data ke bentuk yang diminta kaidah (samakan satuan, rapikan tanda, kelompokkan suku sejenis bila ada).</li>
-    <li>Jalankan prosedur baris demi baris; di setiap pergantian baris, sebutkan kaidah yang dipakai agar pengerjaan dapat diaudit.</li>
-    <li>Nilai hasil dengan dua cara: taksiran kewajaran dan pengerjaan balik dari jawaban menuju data awal.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Contoh terpandu pada subbab ini menuntaskan satu kasus hubungan ikatan dengan titik leleh dari awal sampai akhir: rumusan soal, penerapan pakem sifat diturunkan dari struktur pada semua skala pada hubungan ikatan dengan titik leleh, konduktivitas, dan, sampai penafsiran hasil — setiap baris hitungan diberi keterangan kaidah yang sedang dipakai.</p>
-  <ul>
-    <li>Kerjakan soal dengan pola contoh tetapi data hubungan ikatan dengan titik leleh yang baru; kunci hanya memuat hasil akhir, jadi langkah harus ditulis lengkap.</li>
-    <li>Buat satu soal setara tentang hubungan ikatan dengan titik leleh, konduktivitas, dan dari konteks bab ini, tukarkan dengan pembaca lain, dan nilai pengerjaannya memakai daftar periksa subbab ini.</li>
-    <li>Tutup subbab dengan satu soal campuran yang memadukan subbab ini dengan subbab sebelumnya dalam bab yang sama.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Ruang lingkup subbab ini ialah pokok judulnya di dalam mekanisme di balik hubungan ikatan dengan titik leleh, konduktivitas, dan. Ruang subbab sebelumnya ("Penerapan hubungan ikatan dengan titik leleh, konduktivitas, dan pada kasus nyata") dan subbab berikutnya ("Perbandingan dengan pendekatan lain dalam hubungan ikatan dengan titik leleh, konduktivitas, dan") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Penerapan hubungan ikatan dengan titik leleh, konduktivitas, dan pada kasus nyata" sebagai bekal masuk; tanpa bekal itu, hubungan ikatan dengan titik leleh, konduktivitas, dan kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Perbandingan dengan pendekatan lain dalam hubungan ikatan dengan titik leleh, konduktivitas, dan", yang memakai pokok ini sebagai langkah awal pengerjaannya. Kedudukan subbab ini pada cabang Material dan Metalurgi ditopang oleh pakem dislokasi bergerak mudah membuat logam lunak dan ulet; dari simpul itulah jalur belajar diteruskan ke pokok lain yang memakai hasil hubungan ikatan dengan titik leleh, konduktivitas, dan sebagai bahan mentahnya.</p>
-
+  <h4>Tujuan</h4><p>Mengenal struktur ABO3 yang menjadi dasar material piezoelektrik (BaTiO3) dan sensor modern.</p>
+  <h4>Poin bahasan</h4><p>Pergeseran kecil posisi ion pusat Ti4+ di dalam oktahedron oksigen menciptakan dipol listrik permanen. (Callister &amp; Rethwisch, 2018)</p>
+  <h4>Definisi &amp; notasi</h4><p>Kubik di atas suhu Curie (T_C) → tetragonal polar di bawah T_C.</p>
+  <h4>Rumus &amp; prosedur</h4><p>Kaitkan simetri kristal dengan sifat fungsional piezoelektrik/feroelektrik.</p>
+  <h4>Contoh &amp; latihan</h4><p>Barium titanat (BaTiO3) dipakai luas pada kapasitor keramik MLCC PCB (Buku 66) karena permitivitas dielektriknya sangat tinggi di dekat suhu Curie! Jelaskan mengapa kristal simetri pusat sempurna tidak bersifat piezoelektrik.</p>
+  <h4>Batas Cakupan</h4><p>Teori Landau feroelektrik di luar cakupan pengantar.</p>
+  <h4>Keterkaitan</h4><p>Menghubungkan struktur kristal ke elektronika Buku 66.</p>
+  <h4>Kesalahan umum</h4><p>Mengira semua oksida keramik murni non-polar.</p>
   </details>
-
-  <details>
-  <summary><h3>F. Perbandingan dengan pendekatan lain dalam hubungan ikatan dengan titik leleh, konduktivitas, dan</h3></summary>
-
-  <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan hubungan ikatan dengan titik leleh, konduktivitas, dan secara tepat dalam rangkaian mekanisme di balik hubungan ikatan dengan titik leleh, konduktivitas, dan. Keberhasilan subbab ini tampak ketika pembaca mengerjakan ulang pokok hubungan ikatan dengan titik leleh tanpa membuka contoh dan mampu menyebutkan syarat yang membuat pengerjaannya sah.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok perbandingan dengan pendekatan lain dalam hubungan ikatan dengan titik leleh dalam mekanisme di balik hubungan ikatan dengan titik leleh, konduktivitas, dan</li>
-    <li>Pokok konduktivitas pada subbab ini</li>
-    <li>Kerangka: indeks Ashby balok ringan-kaku: E^1/2 / rho dimaksimalkan; dimensi hitung terkait: dislokasi bergerak mudah membuat logam lunak dan ulet</li>
-    <li>Fokus bahasan: cara memeriksa kebenaran hasil pada pokok ini</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Definisi kerja yang dipakai sejak subbab ini: hubungan ikatan dengan titik leleh, konduktivitas, dan dipahami mengikuti pakem kelompok Ilmu dan Rekayasa Material — ikatan logam tak terarah; ionik dan kovalen terarah. Pembaca dikenalkan pada kosakata pokoknya — hubungan ikatan dengan titik leleh; konduktivitas — beserta notasi penulisannya sebelum masuk ke pengerjaan. Bila satu lambang muncul dalam dua konteks di mekanisme di balik hubungan ikatan dengan titik leleh, konduktivitas, dan, perbedaannya ditandai secara eksplisit agar tidak terbawa keliru ke subbab berikutnya.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Prosedur pada hubungan ikatan dengan titik leleh, konduktivitas, dan bertumpu pada pakem kelompok ini: indeks Ashby balok ringan-kaku: E^1/2 / rho dimaksimalkan. Setiap pemakaiannya ditulis sebagai urutan langkah yang dapat diperiksa ulang oleh pembaca lain.</p>
-  <ul>
-    <li>Tulis ulang soal hubungan ikatan dengan titik leleh, konduktivitas, dan dengan kalimat sendiri: apa datanya, apa yang dicari.</li>
-    <li>Periksa syarat berlakunya pakem pada data tersebut dan tuliskan alasan pemilihan kaidahnya di tepi pengerjaan.</li>
-    <li>Kerjakan substitusi tahap demi tahap tanpa melompat baris, jaga konsistensi satuan dan tanda pada setiap baris.</li>
-    <li>Tutup dengan uji balik: cocokkan hasil terhadap taksiran awal dan terhadap bunyi pertanyaan semula.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Satu contoh penuh membuka subbab ini: dari situasi mekanisme di balik hubungan ikatan dengan titik leleh, konduktivitas, dan diambil kasus yang memuat hubungan ikatan dengan titik leleh, lalu hubungan ikatan dengan titik leleh, konduktivitas, dan dikerjakan mengikuti pakem Pareto front: material tereliminasi bila kalah di semua indeks sampai diperoleh hasil yang ditafsirkan maknanya dalam situasi tersebut.</p>
-  <ul>
-    <li>Latihan meniru: selesaikan kasus sejajar dengan mengganti data hubungan ikatan dengan titik leleh dari contoh, tanpa mengubah urutan langkahnya.</li>
-    <li>Latihan mengubah: susun ulang kasusnya sehingga hubungan ikatan dengan titik leleh, konduktivitas, dan harus dimulai dari besaran yang berbeda, dan jelaskan penyesuaian langkahnya.</li>
-    <li>Latihan menilai: bandingkan dua pengerjaan yang sama-sama sampai ke jawaban; tentukan mana yang alasannya sah dan tulis dasar penilaiannya.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Di sini mekanisme di balik hubungan ikatan dengan titik leleh, konduktivitas, dan dibatasi pada pokok judul subbab ini saja. Ruang subbab sebelumnya ("Sejarah singkat pemahaman tentang hubungan ikatan dengan titik leleh, konduktivitas, dan") dan subbab berikutnya ("Sintesis sementara mengenai hubungan ikatan dengan titik leleh, konduktivitas, dan") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Sejarah singkat pemahaman tentang hubungan ikatan dengan titik leleh, konduktivitas, dan" sebagai bekal masuk; tanpa bekal itu, hubungan ikatan dengan titik leleh, konduktivitas, dan kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Sintesis sementara mengenai hubungan ikatan dengan titik leleh, konduktivitas, dan", yang memakai pokok ini sebagai langkah awal pengerjaannya. Dalam susunan cabang Material dan Metalurgi, subbab ini menempati simpul yang menghubungkan mekanisme di balik hubungan ikatan dengan titik leleh, konduktivitas, dan dengan pakem peta Ashby membandingkan keluarga material sepintas; menguasainya membuat pakem-pakem tetangga dalam bab ini terbaca sebagai satu kesatuan.</p>
-
-  </details>
-
-  <details>
-  <summary><h3>G. Sintesis sementara mengenai hubungan ikatan dengan titik leleh, konduktivitas, dan</h3></summary>
-
-  <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan hubungan ikatan dengan titik leleh, konduktivitas, dan secara tepat dalam rangkaian mekanisme di balik hubungan ikatan dengan titik leleh, konduktivitas, dan. Pembaca dinyatakan tuntas bila sanggup memeriksa kewajaran hasil hubungan ikatan dengan titik leleh dan menunjukkan letak kekeliruan pada pengerjaan yang sengaja dibuat menyimpang.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok sintesis sementara mengenai hubungan ikatan dengan titik leleh dalam mekanisme di balik hubungan ikatan dengan titik leleh, konduktivitas, dan</li>
-    <li>Pokok konduktivitas pada subbab ini</li>
-    <li>Kerangka: sifat diturunkan dari struktur pada semua skala; dimensi hitung terkait: indeks Ashby balok ringan-kaku: E^1/2 / rho dimaksimalkan</li>
-    <li>Fokus bahasan: bagian pembentuknya beserta hubungan antarunsur</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Pengertian pokok yang dikunci di subbab ini ialah hubungan ikatan dengan titik leleh, konduktivitas, dan, dibaca persis dalam pakem kelompok Ilmu dan Rekayasa Material: ikatan logam tak terarah; ionik dan kovalen terarah. Istilah penyusunnya — hubungan ikatan dengan titik leleh; konduktivitas — didefinisikan satu per satu sebelum dipakai, dan istilah yang mirip tetapi berlainan makna ditegaskan batasnya terhadap pokok tetangga di dalam mekanisme di balik hubungan ikatan dengan titik leleh, konduktivitas, dan. Notasi serta singkatan ditulis lengkap saat pertama kali muncul (nama besaran, simbol, dan satuannya bila ada), kemudian dipakai secara konsisten sampai akhir bab; lambang yang sama tidak dibiarkan bergeser arti antar subbab.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Rumus tumpuan subbab ini adalah pakem kelompok berikut: indeks Ashby balok ringan-kaku: E^1/2 / rho dimaksimalkan. Hubungan itu dipakai hanya setelah syarat pada data terpenuhi, bukan dihafal lepas dari konteks hubungan ikatan dengan titik leleh, konduktivitas, dan.</p>
-  <ul>
-    <li>Catat besaran yang diketahui dan yang ditanyakan pada hubungan ikatan dengan titik leleh, konduktivitas, dan, lengkap dengan satuan dan tandanya.</li>
-    <li>Tentukan kaidah dari pakem di atas yang syaratnya cocok dengan data; bila syaratnya tidak terpenuhi, kembali ke definisi pada label sebelumnya.</li>
-    <li>Ganti nilai ke dalam rumus selangkah demi selangkah — satu baris untuk satu operasi — supaya titik kekeliruan mudah dilacak.</li>
-    <li>Periksa hasil dengan taksiran kasar dan dengan memasukkannya kembali ke hubungan awal; hasil baru diterima bila kedua pemeriksaan itu lolos.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Contoh yang dikerjakan sampai tuntas memakai sebuah soal terstruktur tentang mekanisme di balik hubungan ikatan dengan titik leleh, konduktivitas, dan yang memuat hubungan ikatan dengan titik leleh: diketahui dan ditanyakan ditulis lebih dulu, pakem dislokasi bergerak mudah membuat logam lunak dan ulet diterapkan pada hubungan ikatan dengan titik leleh, konduktivitas, dan baris demi baris disertai alasan tiap langkah, dan hasil akhirnya ditafsirkan kembali ke bunyi soal — tidak berhenti pada angka.</p>
-  <ul>
-    <li>Soal tiruan: kerjakan kembali contoh dengan data pada hubungan ikatan dengan titik leleh diganti; selesaikan sebelum membuka pembahasan.</li>
-    <li>Soal ubahan: tukar besaran yang ditanyakan pada hubungan ikatan dengan titik leleh, konduktivitas, dan, lalu tunjukkan langkah mana yang berubah karenanya.</li>
-    <li>Soal penalaran: periksa pengerjaan teman yang disediakan di subbab ini, temukan baris pertamanya yang keliru, dan perbaiki dengan alasan tertulis.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Subbab ini hanya membahas pokok pada judulnya dalam mekanisme di balik hubungan ikatan dengan titik leleh, konduktivitas, dan. Ruang subbab sebelumnya ("Perbandingan dengan pendekatan lain dalam hubungan ikatan dengan titik leleh, konduktivitas, dan") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Perbandingan dengan pendekatan lain dalam hubungan ikatan dengan titik leleh, konduktivitas, dan" sebagai bekal masuk; tanpa bekal itu, hubungan ikatan dengan titik leleh, konduktivitas, dan kehilangan titik berangkatnya. Sebagai subbab penutup bab, pokok ini merangkum bekal mekanisme di balik hubungan ikatan dengan titik leleh, konduktivitas, dan untuk dipakai pada bab berikutnya, "Mekanisme di balik parameter kisi dan densitas teoritis". Pada peta cabang Material dan Metalurgi, pokok ini bertumpu pada pakem struktur BCC, FCC, HCP memberi sifat mekanik berbeda dan menjadi prasyarat membaca pakem lain dalam bab yang sama.</p>
-
-  </details>
-
 </details>
 
 <details>
-<summary><h2>Bab 10: Mekanisme di balik parameter kisi dan densitas teoritis</h2></summary>
-
-<p><em>Konteks bab:</em> Di dalam susunan buku, bab ini termasuk kelompok bahasan buku "Atom, Ikatan, dan Kristal: Fondasi Semua Sifat Material" (Bidang Teknik Mesin, cabang Material dan Metalurgi, kelompok Ilmu dan Rekayasa Material). Isi bab bergerak melalui pengertian parameter kisi dan densitas teoritis dan kedudukannya dalam bab ini; Bukti, data, dan contoh pendukung parameter kisi dan densitas teoritis; Penerapan parameter kisi dan densitas teoritis pada kasus nyata; Batas keabsahan dan kegagalan model parameter kisi dan densitas teoritis. Uraian lengkapnya mengikuti Batas Cakupan buku yang tertulis pada awal berkas, dengan mekanisme di balik parameter kisi dan densitas teoritis sebagai benang merah bahasannya.</p>
-
+<summary><h2>Bab 10: Polimer Kristalin versus Amorf</h2></summary>
+<p><strong>Catatan:</strong> Memahami alasan rantai panjang karbon hanya dapat mengkristal sebagian (semikristalin) dan dampaknya pada sifat.</p>
   <details>
-  <summary><h3>A. Pengertian parameter kisi dan densitas teoritis dan kedudukannya dalam bab ini</h3></summary>
-
+  <summary><h3>A. Pengertian kristalinitas parsial pada polimer</h3></summary>
+  <p><strong>Catatan:</strong> Fokus pemeriksaan subbab ini: Menjelaskan bahwa keterbelitan rantai panjang mencegah polimer mencapai 100% kristal.</p>
   <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan parameter kisi dan densitas teoritis secara tepat dalam rangkaian mekanisme di balik parameter kisi dan densitas teoritis. Tujuan ini terukur dari langkah tertulis yang lengkap pada soal setara mengenai parameter kisi — bukan dari jawaban akhir yang ditebak tanpa alasan.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok pengertian parameter kisi dalam mekanisme di balik parameter kisi dan densitas teoritis</li>
-    <li>Pokok densitas teoritis pada subbab ini</li>
-    <li>Pokok kedudukannya dalam bab ini pada subbab ini</li>
-    <li>Kerangka: dislokasi bergerak mudah membuat logam lunak dan ulet; dimensi hitung terkait: indeks Ashby balok ringan-kaku: E^1/2 / rho dimaksimalkan</li>
-    <li>Fokus bahasan: pengertian dan kedudukan pokok ini dalam babnya</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Subbab ini membuka dengan menegaskan arti parameter kisi dan densitas teoritis sebagaimana dirumuskan pakem kelompok Ilmu dan Rekayasa Material: dislokasi bergerak mudah membuat logam lunak dan ulet. Pembaca dikenalkan pada kosakata pokoknya — parameter kisi; densitas teoritis — beserta notasi penulisannya sebelum masuk ke pengerjaan. Bila satu lambang muncul dalam dua konteks di mekanisme di balik parameter kisi dan densitas teoritis, perbedaannya ditandai secara eksplisit agar tidak terbawa keliru ke subbab berikutnya.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Kaidah hitung yang mengatur parameter kisi dan densitas teoritis diringkas oleh pakem kelompok berikut: Pareto front: material tereliminasi bila kalah di semua indeks. Subbab ini menurunkan kaidah itu dari definisi, lalu memakainya dalam prosedur baku berikut.</p>
-  <ul>
-    <li>Berangkat dari definisi parameter kisi dan densitas teoritis pada label sebelumnya, tuliskan hubungan yang menghubungkan besaran diketahui dengan yang ditanyakan.</li>
-    <li>Susun data ke bentuk yang diminta kaidah (samakan satuan, rapikan tanda, kelompokkan suku sejenis bila ada).</li>
-    <li>Jalankan prosedur baris demi baris; di setiap pergantian baris, sebutkan kaidah yang dipakai agar pengerjaan dapat diaudit.</li>
-    <li>Nilai hasil dengan dua cara: taksiran kewajaran dan pengerjaan balik dari jawaban menuju data awal.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Contoh terpandu pada subbab ini menuntaskan satu kasus parameter kisi dari awal sampai akhir: rumusan soal, penerapan pakem peta Ashby membandingkan keluarga material sepintas pada parameter kisi dan densitas teoritis, sampai penafsiran hasil — setiap baris hitungan diberi keterangan kaidah yang sedang dipakai.</p>
-  <ul>
-    <li>Kerjakan soal dengan pola contoh tetapi data parameter kisi yang baru; kunci hanya memuat hasil akhir, jadi langkah harus ditulis lengkap.</li>
-    <li>Buat satu soal setara tentang parameter kisi dan densitas teoritis dari konteks bab ini, tukarkan dengan pembaca lain, dan nilai pengerjaannya memakai daftar periksa subbab ini.</li>
-    <li>Tutup subbab dengan satu soal campuran yang memadukan subbab ini dengan subbab sebelumnya dalam bab yang sama.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Ruang lingkup subbab ini ialah pokok judulnya di dalam mekanisme di balik parameter kisi dan densitas teoritis. Ruang subbab berikutnya ("Bukti, data, dan contoh pendukung parameter kisi dan densitas teoritis") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Sebagai subbab pembuka, parameter kisi dan densitas teoritis meletakkan bekal bagi seluruh rangkaian mekanisme di balik parameter kisi dan densitas teoritis. Ke depan, hasilnya diteruskan ke "Bukti, data, dan contoh pendukung parameter kisi dan densitas teoritis", yang memakai pokok ini sebagai langkah awal pengerjaannya. Kedudukan subbab ini pada cabang Material dan Metalurgi ditopang oleh pakem struktur BCC, FCC, HCP memberi sifat mekanik berbeda; dari simpul itulah jalur belajar diteruskan ke pokok lain yang memakai hasil parameter kisi dan densitas teoritis sebagai bahan mentahnya.</p>
-
+  <h4>Tujuan</h4><p>Menjelaskan bahwa keterbelitan rantai panjang mencegah polimer mencapai 100% kristal.</p>
+  <h4>Poin bahasan</h4><p>Daerah terlipat rapi (lamela kristalin) berdampingan dengan daerah kusut (amorf). (Callister &amp; Rethwisch, 2018)</p>
+  <h4>Definisi &amp; notasi</h4><p>%Kristalinitas = [ rho_c · (rho_s - rho_a) ] / [ rho_s · (rho_c - rho_a) ] × 100%.</p>
+  <h4>Rumus &amp; prosedur</h4><p>Ukur densitas sampel rho_s untuk menghitung persen kristalinitas memakai data rho_c dan rho_a.</p>
+  <h4>Contoh &amp; latihan</h4><p>Jika polietilena memiliki rho_c=0,998, rho_a=0,870, dan sampel diukur 0,950 g/cm³, kristalinitasnya sekitar 66% (tipe HDPE kaku). Bandingkan dengan LDPE (~0,92 g/cm³).</p>
+  <h4>Batas Cakupan</h4><p>Sangat jarang ada polimer 100% kristalin di luar kristal tunggal lab.</p>
+  <h4>Keterkaitan</h4><p>Menjelaskan variasi sifat PE/PP di industri.</p>
+  <h4>Kesalahan umum</h4><p>Menganggap plastik bening pasti lebih kuat dari plastik buram.</p>
   </details>
-
   <details>
-  <summary><h3>B. Bukti, data, dan contoh pendukung parameter kisi dan densitas teoritis</h3></summary>
-
+  <summary><h3>B. Pengaruh percabangan dan taktisitas rantai</h3></summary>
+  <p><strong>Catatan:</strong> Fokus pemeriksaan subbab ini: Menunjukkan mengapa rantai lurus teratur (isotaktik/HDPE) mudah mengkristal dibanding rantai bercabang acak.</p>
   <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan parameter kisi dan densitas teoritis secara tepat dalam rangkaian mekanisme di balik parameter kisi dan densitas teoritis. Keberhasilan subbab ini tampak ketika pembaca mengerjakan ulang pokok parameter kisi tanpa membuka contoh dan mampu menyebutkan syarat yang membuat pengerjaannya sah.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok bukti dalam mekanisme di balik parameter kisi dan densitas teoritis</li>
-    <li>Pokok data pada subbab ini</li>
-    <li>Pokok dan contoh pendukung parameter kisi pada subbab ini</li>
-    <li>Kerangka: Pareto front: material tereliminasi bila kalah di semua indeks; kerangka kerja terkait: struktur BCC, FCC, HCP memberi sifat mekanik berbeda</li>
-    <li>Fokus bahasan: kesalahan tafsir yang paling sering muncul pada pokok ini</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Definisi kerja yang dipakai sejak subbab ini: parameter kisi dan densitas teoritis dipahami mengikuti pakem kelompok Ilmu dan Rekayasa Material — dislokasi bergerak mudah membuat logam lunak dan ulet. Pembaca dikenalkan pada kosakata pokoknya — parameter kisi; densitas teoritis — beserta notasi penulisannya sebelum masuk ke pengerjaan. Bila satu lambang muncul dalam dua konteks di mekanisme di balik parameter kisi dan densitas teoritis, perbedaannya ditandai secara eksplisit agar tidak terbawa keliru ke subbab berikutnya.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Prosedur pada parameter kisi dan densitas teoritis bertumpu pada pakem kelompok ini: struktur BCC, FCC, HCP memberi sifat mekanik berbeda. Setiap pemakaiannya ditulis sebagai urutan langkah yang dapat diperiksa ulang oleh pembaca lain.</p>
-  <ul>
-    <li>Tulis ulang soal parameter kisi dan densitas teoritis dengan kalimat sendiri: apa datanya, apa yang dicari.</li>
-    <li>Periksa syarat berlakunya pakem pada data tersebut dan tuliskan alasan pemilihan kaidahnya di tepi pengerjaan.</li>
-    <li>Kerjakan substitusi tahap demi tahap tanpa melompat baris, jaga konsistensi satuan dan tanda pada setiap baris.</li>
-    <li>Tutup dengan uji balik: cocokkan hasil terhadap taksiran awal dan terhadap bunyi pertanyaan semula.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Satu contoh penuh membuka subbab ini: dari situasi mekanisme di balik parameter kisi dan densitas teoritis diambil kasus yang memuat parameter kisi, lalu parameter kisi dan densitas teoritis dikerjakan mengikuti pakem peta Ashby membandingkan keluarga material sepintas sampai diperoleh hasil yang ditafsirkan maknanya dalam situasi tersebut.</p>
-  <ul>
-    <li>Latihan meniru: selesaikan kasus sejajar dengan mengganti data parameter kisi dari contoh, tanpa mengubah urutan langkahnya.</li>
-    <li>Latihan mengubah: susun ulang kasusnya sehingga parameter kisi dan densitas teoritis harus dimulai dari besaran yang berbeda, dan jelaskan penyesuaian langkahnya.</li>
-    <li>Latihan menilai: bandingkan dua pengerjaan yang sama-sama sampai ke jawaban; tentukan mana yang alasannya sah dan tulis dasar penilaiannya.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Ruang lingkup subbab ini ialah pokok judulnya di dalam mekanisme di balik parameter kisi dan densitas teoritis. Ruang subbab sebelumnya ("Pengertian parameter kisi dan densitas teoritis dan kedudukannya dalam bab ini") dan subbab berikutnya ("Penerapan parameter kisi dan densitas teoritis pada kasus nyata") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Pengertian parameter kisi dan densitas teoritis dan kedudukannya dalam bab ini" sebagai bekal masuk; tanpa bekal itu, parameter kisi dan densitas teoritis kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Penerapan parameter kisi dan densitas teoritis pada kasus nyata", yang memakai pokok ini sebagai langkah awal pengerjaannya. Dalam susunan cabang Material dan Metalurgi, subbab ini menempati simpul yang menghubungkan mekanisme di balik parameter kisi dan densitas teoritis dengan pakem ikatan logam tak terarah; ionik dan kovalen terarah; menguasainya membuat pakem-pakem tetangga dalam bab ini terbaca sebagai satu kesatuan.</p>
-
+  <h4>Tujuan</h4><p>Menunjukkan mengapa rantai lurus teratur (isotaktik/HDPE) mudah mengkristal dibanding rantai bercabang acak.</p>
+  <h4>Poin bahasan</h4><p>Cabang samping menghalangi lipatan rapat sehingga menurunkan densitas dan kekuatan. (Askeland &amp; Wright, 2016)</p>
+  <h4>Definisi &amp; notasi</h4><p>Linear (HDPE) > bercabang pendek (LDPE); isotaktik/sindiotaktik >> ataktik (amorf).</p>
+  <h4>Rumus &amp; prosedur</h4><p>Pilih varian rantai linier apabila komponen menuntut kekakuan dan ketahanan kimia lebih tinggi.</p>
+  <h4>Contoh &amp; latihan</h4><p>HDPE lurus berpipa kaku kuat dan buram putih, sedangkan LDPE bercabang banyak bersifat lentur transparan untuk kantong tipis. Sebutkan pengaruh gugus samping besar pada polistirena (PS).</p>
+  <h4>Batas Cakupan</h4><p>Sintesis katalis Ziegler-Natta dibahas di Kimia.</p>
+  <h4>Keterkaitan</h4><p>Dasar pemilihan grade plastik rekayasa.</p>
+  <h4>Kesalahan umum</h4><p>Menyimpulkan seluruh plastik berlabel 'polietilena' memiliki kekuatan identik.</p>
   </details>
-
   <details>
-  <summary><h3>C. Penerapan parameter kisi dan densitas teoritis pada kasus nyata</h3></summary>
-
+  <summary><h3>C. Suhu transisi gelas T_g dan suhu lebur T_m</h3></summary>
+  <p><strong>Catatan:</strong> Fokus pemeriksaan subbab ini: Membedakan pelunakan bertahap daerah amorf (T_g) dari pencairan tajam daerah kristalin (T_m).</p>
   <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan parameter kisi dan densitas teoritis secara tepat dalam rangkaian mekanisme di balik parameter kisi dan densitas teoritis. Tujuan ini terukur dari langkah tertulis yang lengkap pada soal setara mengenai parameter kisi — bukan dari jawaban akhir yang ditebak tanpa alasan.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok penerapan parameter kisi dalam mekanisme di balik parameter kisi dan densitas teoritis</li>
-    <li>Pokok densitas teoritis pada kasus nyata pada subbab ini</li>
-    <li>Kerangka: peta Ashby membandingkan keluarga material sepintas; kerangka kerja terkait: struktur BCC, FCC, HCP memberi sifat mekanik berbeda</li>
-    <li>Fokus bahasan: bagian pembentuknya beserta hubungan antarunsur</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Definisi kerja yang dipakai sejak subbab ini: parameter kisi dan densitas teoritis dipahami mengikuti pakem kelompok Ilmu dan Rekayasa Material — peta Ashby membandingkan keluarga material sepintas. Istilah penyusunnya — parameter kisi; densitas teoritis — didefinisikan satu per satu sebelum dipakai, dan istilah yang mirip tetapi berlainan makna ditegaskan batasnya terhadap pokok tetangga di dalam mekanisme di balik parameter kisi dan densitas teoritis. Notasi serta singkatan ditulis lengkap saat pertama kali muncul (nama besaran, simbol, dan satuannya bila ada), kemudian dipakai secara konsisten sampai akhir bab; lambang yang sama tidak dibiarkan bergeser arti antar subbab.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Prosedur pada parameter kisi dan densitas teoritis bertumpu pada pakem kelompok ini: struktur BCC, FCC, HCP memberi sifat mekanik berbeda. Setiap pemakaiannya ditulis sebagai urutan langkah yang dapat diperiksa ulang oleh pembaca lain.</p>
-  <ul>
-    <li>Tulis ulang soal parameter kisi dan densitas teoritis dengan kalimat sendiri: apa datanya, apa yang dicari.</li>
-    <li>Periksa syarat berlakunya pakem pada data tersebut dan tuliskan alasan pemilihan kaidahnya di tepi pengerjaan.</li>
-    <li>Kerjakan substitusi tahap demi tahap tanpa melompat baris, jaga konsistensi satuan dan tanda pada setiap baris.</li>
-    <li>Tutup dengan uji balik: cocokkan hasil terhadap taksiran awal dan terhadap bunyi pertanyaan semula.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Satu contoh penuh membuka subbab ini: dari situasi mekanisme di balik parameter kisi dan densitas teoritis diambil kasus yang memuat parameter kisi, lalu parameter kisi dan densitas teoritis dikerjakan mengikuti pakem Pareto front: material tereliminasi bila kalah di semua indeks sampai diperoleh hasil yang ditafsirkan maknanya dalam situasi tersebut.</p>
-  <ul>
-    <li>Latihan meniru: selesaikan kasus sejajar dengan mengganti data parameter kisi dari contoh, tanpa mengubah urutan langkahnya.</li>
-    <li>Latihan mengubah: susun ulang kasusnya sehingga parameter kisi dan densitas teoritis harus dimulai dari besaran yang berbeda, dan jelaskan penyesuaian langkahnya.</li>
-    <li>Latihan menilai: bandingkan dua pengerjaan yang sama-sama sampai ke jawaban; tentukan mana yang alasannya sah dan tulis dasar penilaiannya.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Ruang lingkup subbab ini ialah pokok judulnya di dalam mekanisme di balik parameter kisi dan densitas teoritis. Ruang subbab sebelumnya ("Bukti, data, dan contoh pendukung parameter kisi dan densitas teoritis") dan subbab berikutnya ("Batas keabsahan dan kegagalan model parameter kisi dan densitas teoritis") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Bukti, data, dan contoh pendukung parameter kisi dan densitas teoritis" sebagai bekal masuk; tanpa bekal itu, parameter kisi dan densitas teoritis kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Batas keabsahan dan kegagalan model parameter kisi dan densitas teoritis", yang memakai pokok ini sebagai langkah awal pengerjaannya. Dalam susunan cabang Material dan Metalurgi, subbab ini menempati simpul yang menghubungkan mekanisme di balik parameter kisi dan densitas teoritis dengan pakem indeks Ashby balok ringan-kaku: E^1/2 / rho dimaksimalkan; menguasainya membuat pakem-pakem tetangga dalam bab ini terbaca sebagai satu kesatuan.</p>
-
-  <h4>Kesalahan umum</h4>
-  <p>Pada parameter kisi dan densitas teoritis, kekeliruan khas pembaca adalah tertukar antara parameter kisi dan densitas teoritis, serta lalai menuliskan satuan atau tanda pada hasil antara. Karena itu subbab ini meletakkan dua pengerjaan berdampingan — yang keliru dan yang benar — dan meminta pembaca menemukan baris pertama yang menyimpang sebelum membaca perbaikannya.</p>
-
+  <h4>Tujuan</h4><p>Membedakan pelunakan bertahap daerah amorf (T_g) dari pencairan tajam daerah kristalin (T_m).</p>
+  <h4>Poin bahasan</h4><p>Pada polimer semikristalin, keduanya muncul berurutan dengan T_g umumnya 0,5 hingga 0,8 kali T_m (dalam Kelvin!). (Callister &amp; Rethwisch, 2018)</p>
+  <h4>Definisi &amp; notasi</h4><p>Di bawah T_g: keras-getas; antara T_g dan T_m: liat-fleksibel; di atas T_m: leleh cair.</p>
+  <h4>Rumus &amp; prosedur</h4><p>Selalu konversi suhu ke Kelvin saat membandingkan rasio T_g/T_m.</p>
+  <h4>Contoh &amp; latihan</h4><p>Polietilena memiliki T_g≈-120 °C dan T_m≈135 °C sehingga liat di suhu ruang; polikarbonat memiliki T_g≈145 °C sehingga keras transparan tahan panas! Sebutkan mengapa karet alam harus punya T_g di bawah -50 °C.</p>
+  <h4>Batas Cakupan</h4><p>Penentuan T_g memakai DSC dibahas pada pengujian polimer.</p>
+  <h4>Keterkaitan</h4><p>Terkait dengan bahasan creep Buku 01 Bab 6E.</p>
+  <h4>Kesalahan umum</h4><p>Menganggap polimer amorf penuh (ABS, PC, PMMA) memiliki titik lebur T_m tajam.</p>
   </details>
-
   <details>
-  <summary><h3>D. Batas keabsahan dan kegagalan model parameter kisi dan densitas teoritis</h3></summary>
-
+  <summary><h3>D. Dampak kristalinitas terhadap kejernihan optis dan sifat mekanis</h3></summary>
+  <p><strong>Catatan:</strong> Fokus pemeriksaan subbab ini: Menjelaskan mengapa peningkatan kristalinitas membuat plastik makin kaku, padat, dan buram putih.</p>
   <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan parameter kisi dan densitas teoritis secara tepat dalam rangkaian mekanisme di balik parameter kisi dan densitas teoritis. Pembaca dinyatakan tuntas bila sanggup memeriksa kewajaran hasil parameter kisi dan menunjukkan letak kekeliruan pada pengerjaan yang sengaja dibuat menyimpang.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok batas keabsahan dalam mekanisme di balik parameter kisi dan densitas teoritis</li>
-    <li>Pokok kegagalan model parameter kisi pada subbab ini</li>
-    <li>Pokok densitas teoritis pada subbab ini</li>
-    <li>Kerangka: dislokasi bergerak mudah membuat logam lunak dan ulet; kerangka kerja terkait: ikatan logam tak terarah; ionik dan kovalen terarah</li>
-    <li>Fokus bahasan: cara memeriksa kebenaran hasil pada pokok ini</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Pengertian pokok yang dikunci di subbab ini ialah parameter kisi dan densitas teoritis, dibaca persis dalam pakem kelompok Ilmu dan Rekayasa Material: sifat diturunkan dari struktur pada semua skala. Pembaca dikenalkan pada kosakata pokoknya — parameter kisi; densitas teoritis — beserta notasi penulisannya sebelum masuk ke pengerjaan. Bila satu lambang muncul dalam dua konteks di mekanisme di balik parameter kisi dan densitas teoritis, perbedaannya ditandai secara eksplisit agar tidak terbawa keliru ke subbab berikutnya.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Rumus tumpuan subbab ini adalah pakem kelompok berikut: indeks Ashby balok ringan-kaku: E^1/2 / rho dimaksimalkan. Hubungan itu dipakai hanya setelah syarat pada data terpenuhi, bukan dihafal lepas dari konteks parameter kisi dan densitas teoritis.</p>
-  <ul>
-    <li>Catat besaran yang diketahui dan yang ditanyakan pada parameter kisi dan densitas teoritis, lengkap dengan satuan dan tandanya.</li>
-    <li>Tentukan kaidah dari pakem di atas yang syaratnya cocok dengan data; bila syaratnya tidak terpenuhi, kembali ke definisi pada label sebelumnya.</li>
-    <li>Ganti nilai ke dalam rumus selangkah demi selangkah — satu baris untuk satu operasi — supaya titik kekeliruan mudah dilacak.</li>
-    <li>Periksa hasil dengan taksiran kasar dan dengan memasukkannya kembali ke hubungan awal; hasil baru diterima bila kedua pemeriksaan itu lolos.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Contoh yang dikerjakan sampai tuntas memakai sebuah soal terstruktur tentang mekanisme di balik parameter kisi dan densitas teoritis yang memuat parameter kisi: diketahui dan ditanyakan ditulis lebih dulu, pakem ikatan logam tak terarah; ionik dan kovalen terarah diterapkan pada parameter kisi dan densitas teoritis baris demi baris disertai alasan tiap langkah, dan hasil akhirnya ditafsirkan kembali ke bunyi soal — tidak berhenti pada angka.</p>
-  <ul>
-    <li>Soal tiruan: kerjakan kembali contoh dengan data pada parameter kisi diganti; selesaikan sebelum membuka pembahasan.</li>
-    <li>Soal ubahan: tukar besaran yang ditanyakan pada parameter kisi dan densitas teoritis, lalu tunjukkan langkah mana yang berubah karenanya.</li>
-    <li>Soal penalaran: periksa pengerjaan teman yang disediakan di subbab ini, temukan baris pertamanya yang keliru, dan perbaiki dengan alasan tertulis.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Subbab ini hanya membahas pokok pada judulnya dalam mekanisme di balik parameter kisi dan densitas teoritis. Ruang subbab sebelumnya ("Penerapan parameter kisi dan densitas teoritis pada kasus nyata") dan subbab berikutnya ("Sejarah singkat pemahaman tentang parameter kisi dan densitas teoritis") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Penerapan parameter kisi dan densitas teoritis pada kasus nyata" sebagai bekal masuk; tanpa bekal itu, parameter kisi dan densitas teoritis kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Sejarah singkat pemahaman tentang parameter kisi dan densitas teoritis", yang memakai pokok ini sebagai langkah awal pengerjaannya. Pada peta cabang Material dan Metalurgi, pokok ini bertumpu pada pakem Pareto front: material tereliminasi bila kalah di semua indeks dan menjadi prasyarat membaca pakem lain dalam bab yang sama.</p>
-
+  <h4>Tujuan</h4><p>Menjelaskan mengapa peningkatan kristalinitas membuat plastik makin kaku, padat, dan buram putih.</p>
+  <h4>Poin bahasan</h4><p>Perbedaan indeks bias antara zona amorf dan kristalin menghamburkan cahaya sehingga tampak buram. (Callister &amp; Rethwisch, 2018)</p>
+  <h4>Definisi &amp; notasi</h4><p>Makin tinggi %kristalinitas: kekuatan↑, kekakuan↑, tahan kimia↑, transparansi↓.</p>
+  <h4>Rumus &amp; prosedur</h4><p>Gunakan polimer amorf (PC, PMMA) bila membutuhkan kejernihan kaca, dan semikristalin (PP, POM, PA) untuk roda gigi/wadah kimia.</p>
+  <h4>Contoh &amp; latihan</h4><p>Botol air mineral PET tampak bening karena pendinginan cepat mencegah kristal tumbuh besar; botol yang dipanaskan lambat berubah putih buram! Sebutkan contoh efek laju pendinginan serupa pada plastik cetak injeksi.</p>
+  <h4>Batas Cakupan</h4><p>Tidak membahas birefringence optis.</p>
+  <h4>Keterkaitan</h4><p>Mengaitkan kembali proses ke sifat (Buku 01 Bab 2C).</p>
+  <h4>Kesalahan umum</h4><p>Mengira semua plastik putih buram pasti memiliki aditif pewarna putih.</p>
   </details>
-
   <details>
-  <summary><h3>E. Sejarah singkat pemahaman tentang parameter kisi dan densitas teoritis</h3></summary>
-
+  <summary><h3>E. Peregangan rantai (drawing) untuk serat super kuat</h3></summary>
+  <p><strong>Catatan:</strong> Fokus pemeriksaan subbab ini: Menunjukkan bagaimana penarikan satu arah meluruskan rantai polimer dan menaikkan kekuatan tarik berkali lipat.</p>
   <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan parameter kisi dan densitas teoritis secara tepat dalam rangkaian mekanisme di balik parameter kisi dan densitas teoritis. Tujuan ini terukur dari langkah tertulis yang lengkap pada soal setara mengenai parameter kisi — bukan dari jawaban akhir yang ditebak tanpa alasan.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok sejarah singkat pemahaman tentang parameter kisi dalam mekanisme di balik parameter kisi dan densitas teoritis</li>
-    <li>Pokok densitas teoritis pada subbab ini</li>
-    <li>Kerangka: struktur BCC, FCC, HCP memberi sifat mekanik berbeda; dimensi hitung terkait: indeks Ashby balok ringan-kaku: E^1/2 / rho dimaksimalkan</li>
-    <li>Fokus bahasan: cara memeriksa kebenaran hasil pada pokok ini</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Pengertian pokok yang dikunci di subbab ini ialah parameter kisi dan densitas teoritis, dibaca persis dalam pakem kelompok Ilmu dan Rekayasa Material: peta Ashby membandingkan keluarga material sepintas. Istilah penyusunnya — parameter kisi; densitas teoritis — didefinisikan satu per satu sebelum dipakai, dan istilah yang mirip tetapi berlainan makna ditegaskan batasnya terhadap pokok tetangga di dalam mekanisme di balik parameter kisi dan densitas teoritis. Notasi serta singkatan ditulis lengkap saat pertama kali muncul (nama besaran, simbol, dan satuannya bila ada), kemudian dipakai secara konsisten sampai akhir bab; lambang yang sama tidak dibiarkan bergeser arti antar subbab.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Rumus tumpuan subbab ini adalah pakem kelompok berikut: indeks Ashby balok ringan-kaku: E^1/2 / rho dimaksimalkan. Hubungan itu dipakai hanya setelah syarat pada data terpenuhi, bukan dihafal lepas dari konteks parameter kisi dan densitas teoritis.</p>
-  <ul>
-    <li>Catat besaran yang diketahui dan yang ditanyakan pada parameter kisi dan densitas teoritis, lengkap dengan satuan dan tandanya.</li>
-    <li>Tentukan kaidah dari pakem di atas yang syaratnya cocok dengan data; bila syaratnya tidak terpenuhi, kembali ke definisi pada label sebelumnya.</li>
-    <li>Ganti nilai ke dalam rumus selangkah demi selangkah — satu baris untuk satu operasi — supaya titik kekeliruan mudah dilacak.</li>
-    <li>Periksa hasil dengan taksiran kasar dan dengan memasukkannya kembali ke hubungan awal; hasil baru diterima bila kedua pemeriksaan itu lolos.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Contoh yang dikerjakan sampai tuntas memakai sebuah soal terstruktur tentang mekanisme di balik parameter kisi dan densitas teoritis yang memuat parameter kisi: diketahui dan ditanyakan ditulis lebih dulu, pakem sifat diturunkan dari struktur pada semua skala diterapkan pada parameter kisi dan densitas teoritis baris demi baris disertai alasan tiap langkah, dan hasil akhirnya ditafsirkan kembali ke bunyi soal — tidak berhenti pada angka.</p>
-  <ul>
-    <li>Soal tiruan: kerjakan kembali contoh dengan data pada parameter kisi diganti; selesaikan sebelum membuka pembahasan.</li>
-    <li>Soal ubahan: tukar besaran yang ditanyakan pada parameter kisi dan densitas teoritis, lalu tunjukkan langkah mana yang berubah karenanya.</li>
-    <li>Soal penalaran: periksa pengerjaan teman yang disediakan di subbab ini, temukan baris pertamanya yang keliru, dan perbaiki dengan alasan tertulis.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Di sini mekanisme di balik parameter kisi dan densitas teoritis dibatasi pada pokok judul subbab ini saja. Ruang subbab sebelumnya ("Batas keabsahan dan kegagalan model parameter kisi dan densitas teoritis") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Batas keabsahan dan kegagalan model parameter kisi dan densitas teoritis" sebagai bekal masuk; tanpa bekal itu, parameter kisi dan densitas teoritis kehilangan titik berangkatnya. Sebagai subbab penutup bab, pokok ini merangkum bekal mekanisme di balik parameter kisi dan densitas teoritis untuk dipakai pada bab berikutnya, "Batas keabsahan uraian tentang kaca dan polimer amorf versus kristalin". Pada peta cabang Material dan Metalurgi, pokok ini bertumpu pada pakem Pareto front: material tereliminasi bila kalah di semua indeks dan menjadi prasyarat membaca pakem lain dalam bab yang sama.</p>
-
+  <h4>Tujuan</h4><p>Menunjukkan bagaimana penarikan satu arah meluruskan rantai polimer dan menaikkan kekuatan tarik berkali lipat.</p>
+  <h4>Poin bahasan</h4><p>Penyelarasan ikatan kovalen sejajar sumbu beban menghasilkan serat UHMWPE dan aramid super kuat! (Askeland &amp; Wright, 2016)</p>
+  <h4>Definisi &amp; notasi</h4><p>Kekuatan serat searah jauh melampaui balok polimer curah (isotropic bulk).</p>
+  <h4>Rumus &amp; prosedur</h4><p>Gunakan prinsip orientasi untuk memahami mengapa tali pancing nilon sangat kuat ditarik memanjang.</p>
+  <h4>Contoh &amp; latihan</h4><p>Peregangan polietilena berberat molekul ultra-tinggi (UHMWPE) menghasilkan serat ringan yang kekuatannya bisa melampaui baja berdasarkan berat! Sebutkan kelemahan serat tersebut saat ditekan.</p>
+  <h4>Batas Cakupan</h4><p>Tidak mencakup proses pemintalan leleh industri.</p>
+  <h4>Keterkaitan</h4><p>Penghubung ke serat komposit Buku 01 Bab 7.</p>
+  <h4>Kesalahan umum</h4><p>Membandingkan sifat benang polimer terhadap lembaran plastik cetak tanpa memperhatikan orientasi.</p>
   </details>
-
 </details>
 
 <details>
-<summary><h2>Bab 11: Batas keabsahan uraian tentang kaca dan polimer amorf versus kristalin</h2></summary>
-
-<p><em>Konteks bab:</em> Bab ini merupakan satu rangkaian bahasan dalam buku "Atom, Ikatan, dan Kristal: Fondasi Semua Sifat Material" (Bidang Teknik Mesin, cabang Material dan Metalurgi, kelompok Ilmu dan Rekayasa Material). Isi bab bergerak melalui mekanisme kaca dan polimer amorf versus kristalin langkah demi langkah; Bukti, data, dan contoh pendukung kaca dan polimer amorf versus kristalin; Sejarah singkat pemahaman tentang kaca dan polimer amorf versus kristalin; Teknik pengukuran yang terkait dengan kaca dan polimer amorf versus kristalin. Uraian lengkapnya mengikuti Batas Cakupan buku yang tertulis pada awal berkas, dengan batas keabsahan uraian tentang kaca dan polimer amorf versus kristalin sebagai benang merah bahasannya.</p>
-
+<summary><h2>Bab 11: Hubungan Ikatan dan Kristal dengan Sifat Makro</h2></summary>
+<p><strong>Catatan:</strong> Menyatukan seluruh materi Buku 02 untuk menjelaskan titik lebur, kekakuan, konduktivitas, dan keuletan secara fisis.</p>
   <details>
-  <summary><h3>A. Mekanisme kaca dan polimer amorf versus kristalin langkah demi langkah</h3></summary>
-
+  <summary><h3>A. Asal fisis titik lebur dan ekspansi termal</h3></summary>
+  <p><strong>Catatan:</strong> Fokus pemeriksaan subbab ini: Mengaitkan bentuk sumur potensial E(r) langsung ke koefisien muai termal alpha dan T_m.</p>
   <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan kaca dan polimer amorf versus kristalin secara tepat dalam rangkaian batas keabsahan uraian tentang kaca dan polimer amorf versus kristalin. Pembaca dinyatakan tuntas bila sanggup memeriksa kewajaran hasil kaca dan menunjukkan letak kekeliruan pada pengerjaan yang sengaja dibuat menyimpang.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok mekanisme kaca dalam batas keabsahan uraian tentang kaca dan polimer amorf versus kristalin</li>
-    <li>Pokok polimer amorf versus kristalin langkah demi langkah pada subbab ini</li>
-    <li>Kerangka: indeks Ashby balok ringan-kaku: E^1/2 / rho dimaksimalkan; dimensi hitung terkait: ikatan logam tak terarah; ionik dan kovalen terarah</li>
-    <li>Fokus bahasan: besaran penentu hasil pada pokok ini</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Definisi kerja yang dipakai sejak subbab ini: kaca dan polimer amorf versus kristalin dipahami mengikuti pakem kelompok Ilmu dan Rekayasa Material — peta Ashby membandingkan keluarga material sepintas. Pembaca dikenalkan pada kosakata pokoknya — kaca; polimer amorf versus kristalin — beserta notasi penulisannya sebelum masuk ke pengerjaan. Bila satu lambang muncul dalam dua konteks di batas keabsahan uraian tentang kaca dan polimer amorf versus kristalin, perbedaannya ditandai secara eksplisit agar tidak terbawa keliru ke subbab berikutnya.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Prosedur pada kaca dan polimer amorf versus kristalin bertumpu pada pakem kelompok ini: sifat diturunkan dari struktur pada semua skala. Setiap pemakaiannya ditulis sebagai urutan langkah yang dapat diperiksa ulang oleh pembaca lain.</p>
-  <ul>
-    <li>Tulis ulang soal kaca dan polimer amorf versus kristalin dengan kalimat sendiri: apa datanya, apa yang dicari.</li>
-    <li>Periksa syarat berlakunya pakem pada data tersebut dan tuliskan alasan pemilihan kaidahnya di tepi pengerjaan.</li>
-    <li>Kerjakan substitusi tahap demi tahap tanpa melompat baris, jaga konsistensi satuan dan tanda pada setiap baris.</li>
-    <li>Tutup dengan uji balik: cocokkan hasil terhadap taksiran awal dan terhadap bunyi pertanyaan semula.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Satu contoh penuh membuka subbab ini: dari situasi batas keabsahan uraian tentang kaca dan polimer amorf versus kristalin diambil kasus yang memuat kaca, lalu kaca dan polimer amorf versus kristalin dikerjakan mengikuti pakem ikatan logam tak terarah; ionik dan kovalen terarah sampai diperoleh hasil yang ditafsirkan maknanya dalam situasi tersebut.</p>
-  <ul>
-    <li>Latihan meniru: selesaikan kasus sejajar dengan mengganti data kaca dari contoh, tanpa mengubah urutan langkahnya.</li>
-    <li>Latihan mengubah: susun ulang kasusnya sehingga kaca dan polimer amorf versus kristalin harus dimulai dari besaran yang berbeda, dan jelaskan penyesuaian langkahnya.</li>
-    <li>Latihan menilai: bandingkan dua pengerjaan yang sama-sama sampai ke jawaban; tentukan mana yang alasannya sah dan tulis dasar penilaiannya.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Di sini batas keabsahan uraian tentang kaca dan polimer amorf versus kristalin dibatasi pada pokok judul subbab ini saja. Ruang subbab berikutnya ("Bukti, data, dan contoh pendukung kaca dan polimer amorf versus kristalin") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Sebagai subbab pembuka, kaca dan polimer amorf versus kristalin meletakkan bekal bagi seluruh rangkaian batas keabsahan uraian tentang kaca dan polimer amorf versus kristalin. Ke depan, hasilnya diteruskan ke "Bukti, data, dan contoh pendukung kaca dan polimer amorf versus kristalin", yang memakai pokok ini sebagai langkah awal pengerjaannya. Dalam susunan cabang Material dan Metalurgi, subbab ini menempati simpul yang menghubungkan batas keabsahan uraian tentang kaca dan polimer amorf versus kristalin dengan pakem Pareto front: material tereliminasi bila kalah di semua indeks; menguasainya membuat pakem-pakem tetangga dalam bab ini terbaca sebagai satu kesatuan.</p>
-
-  <h4>Kesalahan umum</h4>
-  <p>Pada kaca dan polimer amorf versus kristalin, kekeliruan khas pembaca adalah tertukar antara kaca dan polimer amorf versus kristalin, serta lalai menuliskan satuan atau tanda pada hasil antara. Karena itu subbab ini meletakkan dua pengerjaan berdampingan — yang keliru dan yang benar — dan meminta pembaca menemukan baris pertama yang menyimpang sebelum membaca perbaikannya.</p>
-
+  <h4>Tujuan</h4><p>Mengaitkan bentuk sumur potensial E(r) langsung ke koefisien muai termal alpha dan T_m.</p>
+  <h4>Poin bahasan</h4><p>Pemanasan menaikkan amplitudo getaran atom di dalam sumur yang tidak simetris sehingga jarak rata-rata memanjang. (Callister &amp; Rethwisch, 2018)</p>
+  <h4>Definisi &amp; notasi</h4><p>Sumur dalam simetris → T_m tinggi dan alpha kecil; sumur dangkal asimetris → T_m rendah dan alpha besar.</p>
+  <h4>Rumus &amp; prosedur</h4><p>Bandingkan nilai alpha logam, keramik, dan polimer dari kedalaman energi ikatnya.</p>
+  <h4>Contoh &amp; latihan</h4><p>Keramik Al2O3 (ikatan sangat dalam) memiliki alpha ~8×10^-6 /K, aluminium ~23×10^-6 /K, dan polimer PE (ikatan sekunder dangkal) melonjak ke ~100-200×10^-6 /K! Jelaskan sebab lonjakan ekstrem tersebut.</p>
+  <h4>Batas Cakupan</h4><p>Perhitungan fonon anharmonik penuh di luar cakupan pengantar.</p>
+  <h4>Keterkaitan</h4><p>Menjelaskan asal angka Buku 01 Bab 9D.</p>
+  <h4>Kesalahan umum</h4><p>Menganggap pemuaian termal semata disebabkan ukuran bola atom membesar.</p>
   </details>
-
   <details>
-  <summary><h3>B. Bukti, data, dan contoh pendukung kaca dan polimer amorf versus kristalin</h3></summary>
-
+  <summary><h3>B. Asal fisis modulus elastisitas E dari kemiringan F(r)</h3></summary>
+  <p><strong>Catatan:</strong> Fokus pemeriksaan subbab ini: Membuktikan kekakuan material sebanding langsung dengan kelengkungan d²E/dr² di titik keseimbangan r_0.</p>
   <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan kaca dan polimer amorf versus kristalin secara tepat dalam rangkaian batas keabsahan uraian tentang kaca dan polimer amorf versus kristalin. Tujuan ini terukur dari langkah tertulis yang lengkap pada soal setara mengenai kaca — bukan dari jawaban akhir yang ditebak tanpa alasan.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok bukti dalam batas keabsahan uraian tentang kaca dan polimer amorf versus kristalin</li>
-    <li>Pokok data pada subbab ini</li>
-    <li>Pokok dan contoh pendukung kaca pada subbab ini</li>
-    <li>Kerangka: ikatan logam tak terarah; ionik dan kovalen terarah; dimensi hitung terkait: dislokasi bergerak mudah membuat logam lunak dan ulet</li>
-    <li>Fokus bahasan: kesalahan tafsir yang paling sering muncul pada pokok ini</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Definisi kerja yang dipakai sejak subbab ini: kaca dan polimer amorf versus kristalin dipahami mengikuti pakem kelompok Ilmu dan Rekayasa Material — dislokasi bergerak mudah membuat logam lunak dan ulet. Istilah penyusunnya — kaca; polimer amorf versus kristalin — didefinisikan satu per satu sebelum dipakai, dan istilah yang mirip tetapi berlainan makna ditegaskan batasnya terhadap pokok tetangga di dalam batas keabsahan uraian tentang kaca dan polimer amorf versus kristalin. Notasi serta singkatan ditulis lengkap saat pertama kali muncul (nama besaran, simbol, dan satuannya bila ada), kemudian dipakai secara konsisten sampai akhir bab; lambang yang sama tidak dibiarkan bergeser arti antar subbab.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Prosedur pada kaca dan polimer amorf versus kristalin bertumpu pada pakem kelompok ini: indeks Ashby balok ringan-kaku: E^1/2 / rho dimaksimalkan. Setiap pemakaiannya ditulis sebagai urutan langkah yang dapat diperiksa ulang oleh pembaca lain.</p>
-  <ul>
-    <li>Tulis ulang soal kaca dan polimer amorf versus kristalin dengan kalimat sendiri: apa datanya, apa yang dicari.</li>
-    <li>Periksa syarat berlakunya pakem pada data tersebut dan tuliskan alasan pemilihan kaidahnya di tepi pengerjaan.</li>
-    <li>Kerjakan substitusi tahap demi tahap tanpa melompat baris, jaga konsistensi satuan dan tanda pada setiap baris.</li>
-    <li>Tutup dengan uji balik: cocokkan hasil terhadap taksiran awal dan terhadap bunyi pertanyaan semula.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Satu contoh penuh membuka subbab ini: dari situasi batas keabsahan uraian tentang kaca dan polimer amorf versus kristalin diambil kasus yang memuat kaca, lalu kaca dan polimer amorf versus kristalin dikerjakan mengikuti pakem ikatan logam tak terarah; ionik dan kovalen terarah sampai diperoleh hasil yang ditafsirkan maknanya dalam situasi tersebut.</p>
-  <ul>
-    <li>Latihan meniru: selesaikan kasus sejajar dengan mengganti data kaca dari contoh, tanpa mengubah urutan langkahnya.</li>
-    <li>Latihan mengubah: susun ulang kasusnya sehingga kaca dan polimer amorf versus kristalin harus dimulai dari besaran yang berbeda, dan jelaskan penyesuaian langkahnya.</li>
-    <li>Latihan menilai: bandingkan dua pengerjaan yang sama-sama sampai ke jawaban; tentukan mana yang alasannya sah dan tulis dasar penilaiannya.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Subbab ini hanya membahas pokok pada judulnya dalam batas keabsahan uraian tentang kaca dan polimer amorf versus kristalin. Ruang subbab sebelumnya ("Mekanisme kaca dan polimer amorf versus kristalin langkah demi langkah") dan subbab berikutnya ("Sejarah singkat pemahaman tentang kaca dan polimer amorf versus kristalin") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Mekanisme kaca dan polimer amorf versus kristalin langkah demi langkah" sebagai bekal masuk; tanpa bekal itu, kaca dan polimer amorf versus kristalin kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Sejarah singkat pemahaman tentang kaca dan polimer amorf versus kristalin", yang memakai pokok ini sebagai langkah awal pengerjaannya. Dalam susunan cabang Material dan Metalurgi, subbab ini menempati simpul yang menghubungkan batas keabsahan uraian tentang kaca dan polimer amorf versus kristalin dengan pakem sifat diturunkan dari struktur pada semua skala; menguasainya membuat pakem-pakem tetangga dalam bab ini terbaca sebagai satu kesatuan.</p>
-
+  <h4>Tujuan</h4><p>Membuktikan kekakuan material sebanding langsung dengan kelengkungan d²E/dr² di titik keseimbangan r_0.</p>
+  <h4>Poin bahasan</h4><p>Gaya tarik luar kecil hanya menggeser atom sedikit di dasar sumur energi sebelum kembali ke posisi semula. (Callister &amp; Rethwisch, 2018)</p>
+  <h4>Definisi &amp; notasi</h4><p>E ∝ (1 / r_0) · (d²E / dr²)|_{r_0}.</p>
+  <h4>Rumus &amp; prosedur</h4><p>Jelaskan mengapa baja dan baja perkakas punya E sama (ikatan Fe-Fe sama!) meski batas luluhnya jauh berbeda.</p>
+  <h4>Contoh &amp; latihan</h4><p>Penambahan 0,8% C ke dalam besi tidak banyak mengubah ikatan dasar Fe-Fe sehingga E tetap ~207 GPa, sedangkan intan memiliki kelengkungan sangat tajam hingga E melampaui 1000 GPa! Sebutkan mengapa karet sangat lentur.</p>
+  <h4>Batas Cakupan</h4><p>Regangan elastis linear hanya berlaku di sekitar r_0.</p>
+  <h4>Keterkaitan</h4><p>Menjawab pertanyaan kunci Buku 01 Bab 9A.</p>
+  <h4>Kesalahan umum</h4><p>Mengira perlakuan panas menaikkan modulus elastisitas E baja secara signifikan.</p>
   </details>
-
   <details>
-  <summary><h3>C. Sejarah singkat pemahaman tentang kaca dan polimer amorf versus kristalin</h3></summary>
-
+  <summary><h3>C. Teori pita energi ringkas: konduktor, semikonduktor, isolator</h3></summary>
+  <p><strong>Catatan:</strong> Fokus pemeriksaan subbab ini: Menjelaskan perbedaan besar konduktivitas listrik melalui celah pita energi (band gap E_g).</p>
   <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan kaca dan polimer amorf versus kristalin secara tepat dalam rangkaian batas keabsahan uraian tentang kaca dan polimer amorf versus kristalin. Pada akhir subbab, pembaca sanggup membedakan kaca dari polimer amorf versus kristalin dan memilih pendekatan yang tepat untuk masing-masing di dalam batas keabsahan uraian tentang kaca dan polimer amorf versus kristalin.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok sejarah singkat pemahaman tentang kaca dalam batas keabsahan uraian tentang kaca dan polimer amorf versus kristalin</li>
-    <li>Pokok polimer amorf versus kristalin pada subbab ini</li>
-    <li>Kerangka: ikatan logam tak terarah; ionik dan kovalen terarah; kerangka kerja terkait: indeks Ashby balok ringan-kaku: E^1/2 / rho dimaksimalkan</li>
-    <li>Fokus bahasan: penerapannya pada contoh dalam bab yang sama</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Definisi kerja yang dipakai sejak subbab ini: kaca dan polimer amorf versus kristalin dipahami mengikuti pakem kelompok Ilmu dan Rekayasa Material — Pareto front: material tereliminasi bila kalah di semua indeks. Pembaca dikenalkan pada kosakata pokoknya — kaca; polimer amorf versus kristalin — beserta notasi penulisannya sebelum masuk ke pengerjaan. Bila satu lambang muncul dalam dua konteks di batas keabsahan uraian tentang kaca dan polimer amorf versus kristalin, perbedaannya ditandai secara eksplisit agar tidak terbawa keliru ke subbab berikutnya.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Prosedur pada kaca dan polimer amorf versus kristalin bertumpu pada pakem kelompok ini: indeks Ashby balok ringan-kaku: E^1/2 / rho dimaksimalkan. Setiap pemakaiannya ditulis sebagai urutan langkah yang dapat diperiksa ulang oleh pembaca lain.</p>
-  <ul>
-    <li>Tulis ulang soal kaca dan polimer amorf versus kristalin dengan kalimat sendiri: apa datanya, apa yang dicari.</li>
-    <li>Periksa syarat berlakunya pakem pada data tersebut dan tuliskan alasan pemilihan kaidahnya di tepi pengerjaan.</li>
-    <li>Kerjakan substitusi tahap demi tahap tanpa melompat baris, jaga konsistensi satuan dan tanda pada setiap baris.</li>
-    <li>Tutup dengan uji balik: cocokkan hasil terhadap taksiran awal dan terhadap bunyi pertanyaan semula.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Satu contoh penuh membuka subbab ini: dari situasi batas keabsahan uraian tentang kaca dan polimer amorf versus kristalin diambil kasus yang memuat kaca, lalu kaca dan polimer amorf versus kristalin dikerjakan mengikuti pakem dislokasi bergerak mudah membuat logam lunak dan ulet sampai diperoleh hasil yang ditafsirkan maknanya dalam situasi tersebut.</p>
-  <ul>
-    <li>Latihan meniru: selesaikan kasus sejajar dengan mengganti data kaca dari contoh, tanpa mengubah urutan langkahnya.</li>
-    <li>Latihan mengubah: susun ulang kasusnya sehingga kaca dan polimer amorf versus kristalin harus dimulai dari besaran yang berbeda, dan jelaskan penyesuaian langkahnya.</li>
-    <li>Latihan menilai: bandingkan dua pengerjaan yang sama-sama sampai ke jawaban; tentukan mana yang alasannya sah dan tulis dasar penilaiannya.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Ruang lingkup subbab ini ialah pokok judulnya di dalam batas keabsahan uraian tentang kaca dan polimer amorf versus kristalin. Ruang subbab sebelumnya ("Bukti, data, dan contoh pendukung kaca dan polimer amorf versus kristalin") dan subbab berikutnya ("Teknik pengukuran yang terkait dengan kaca dan polimer amorf versus kristalin") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Bukti, data, dan contoh pendukung kaca dan polimer amorf versus kristalin" sebagai bekal masuk; tanpa bekal itu, kaca dan polimer amorf versus kristalin kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Teknik pengukuran yang terkait dengan kaca dan polimer amorf versus kristalin", yang memakai pokok ini sebagai langkah awal pengerjaannya. Dalam susunan cabang Material dan Metalurgi, subbab ini menempati simpul yang menghubungkan batas keabsahan uraian tentang kaca dan polimer amorf versus kristalin dengan pakem struktur BCC, FCC, HCP memberi sifat mekanik berbeda; menguasainya membuat pakem-pakem tetangga dalam bab ini terbaca sebagai satu kesatuan.</p>
-
+  <h4>Tujuan</h4><p>Menjelaskan perbedaan besar konduktivitas listrik melalui celah pita energi (band gap E_g).</p>
+  <h4>Poin bahasan</h4><p>Energi celah pita menentukan seberapa mudah elektron meloncat ke pita konduksi di suhu ruang. (Callister &amp; Rethwisch, 2018)</p>
+  <h4>Definisi &amp; notasi</h4><p>Logam: tumpang tindih (E_g = 0); Semikonduktor: E_g ~ 0,7-3 eV (Si=1,1 eV); Isolator: E_g > 4 eV.</p>
+  <h4>Rumus &amp; prosedur</h4><p>Bandingkan E_g terhadap energi termal k_B·T (0,026 eV pada 300 K).</p>
+  <h4>Contoh &amp; latihan</h4><p>Kenaikan suhu menaikkan hambatan logam (getaran kisi mengganggu elektron) tetapi justru menurunkan hambatan semikonduktor (lebih banyak elektron melompati E_g)! Jelaskan pemakaian sifat ini pada sensor NTC.</p>
+  <h4>Batas Cakupan</h4><p>Mekanika kuantum pita Bloch penuh dibahas di fisika zat padat.</p>
+  <h4>Keterkaitan</h4><p>Menyempurnakan gambaran Buku 01 Bab 9E.</p>
+  <h4>Kesalahan umum</h4><p>Mengira semua padatan akan makin mudah menghantar listrik saat dipanaskan.</p>
   </details>
-
   <details>
-  <summary><h3>D. Teknik pengukuran yang terkait dengan kaca dan polimer amorf versus kristalin</h3></summary>
-
+  <summary><h3>D. Konduktivitas termal: elektron vs getaran kisi (fonon)</h3></summary>
+  <p><strong>Catatan:</strong> Fokus pemeriksaan subbab ini: Memahami mengapa logam menghantar panas sangat cepat sementara intan tetap unggul meski isolator.</p>
   <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan kaca dan polimer amorf versus kristalin secara tepat dalam rangkaian batas keabsahan uraian tentang kaca dan polimer amorf versus kristalin. Pembaca dinyatakan tuntas bila sanggup memeriksa kewajaran hasil kaca dan menunjukkan letak kekeliruan pada pengerjaan yang sengaja dibuat menyimpang.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok teknik pengukuran yang terkait dengan kaca dalam batas keabsahan uraian tentang kaca dan polimer amorf versus kristalin</li>
-    <li>Pokok polimer amorf versus kristalin pada subbab ini</li>
-    <li>Kerangka: peta Ashby membandingkan keluarga material sepintas; kerangka kerja terkait: struktur BCC, FCC, HCP memberi sifat mekanik berbeda</li>
-    <li>Fokus bahasan: cara memeriksa kebenaran hasil pada pokok ini</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Definisi kerja yang dipakai sejak subbab ini: kaca dan polimer amorf versus kristalin dipahami mengikuti pakem kelompok Ilmu dan Rekayasa Material — indeks Ashby balok ringan-kaku: E^1/2 / rho dimaksimalkan. Unsur istilah yang menyusunnya (kaca; polimer amorf versus kristalin) diurai lebih dulu, sebab kekeliruan pada batas keabsahan uraian tentang kaca dan polimer amorf versus kristalin umumnya berawal dari istilah yang tertukar. Setiap lambang diperkenalkan bersama nama besaran dan satuannya, lalu dipertahankan maknanya sampai bab berakhir.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Prosedur pada kaca dan polimer amorf versus kristalin bertumpu pada pakem kelompok ini: dislokasi bergerak mudah membuat logam lunak dan ulet. Setiap pemakaiannya ditulis sebagai urutan langkah yang dapat diperiksa ulang oleh pembaca lain.</p>
-  <ul>
-    <li>Tulis ulang soal kaca dan polimer amorf versus kristalin dengan kalimat sendiri: apa datanya, apa yang dicari.</li>
-    <li>Periksa syarat berlakunya pakem pada data tersebut dan tuliskan alasan pemilihan kaidahnya di tepi pengerjaan.</li>
-    <li>Kerjakan substitusi tahap demi tahap tanpa melompat baris, jaga konsistensi satuan dan tanda pada setiap baris.</li>
-    <li>Tutup dengan uji balik: cocokkan hasil terhadap taksiran awal dan terhadap bunyi pertanyaan semula.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Satu contoh penuh membuka subbab ini: dari situasi batas keabsahan uraian tentang kaca dan polimer amorf versus kristalin diambil kasus yang memuat kaca, lalu kaca dan polimer amorf versus kristalin dikerjakan mengikuti pakem struktur BCC, FCC, HCP memberi sifat mekanik berbeda sampai diperoleh hasil yang ditafsirkan maknanya dalam situasi tersebut.</p>
-  <ul>
-    <li>Latihan meniru: selesaikan kasus sejajar dengan mengganti data kaca dari contoh, tanpa mengubah urutan langkahnya.</li>
-    <li>Latihan mengubah: susun ulang kasusnya sehingga kaca dan polimer amorf versus kristalin harus dimulai dari besaran yang berbeda, dan jelaskan penyesuaian langkahnya.</li>
-    <li>Latihan menilai: bandingkan dua pengerjaan yang sama-sama sampai ke jawaban; tentukan mana yang alasannya sah dan tulis dasar penilaiannya.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Subbab ini hanya membahas pokok pada judulnya dalam batas keabsahan uraian tentang kaca dan polimer amorf versus kristalin. Ruang subbab sebelumnya ("Sejarah singkat pemahaman tentang kaca dan polimer amorf versus kristalin") dan subbab berikutnya ("Perbandingan dengan pendekatan lain dalam kaca dan polimer amorf versus kristalin") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Sejarah singkat pemahaman tentang kaca dan polimer amorf versus kristalin" sebagai bekal masuk; tanpa bekal itu, kaca dan polimer amorf versus kristalin kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Perbandingan dengan pendekatan lain dalam kaca dan polimer amorf versus kristalin", yang memakai pokok ini sebagai langkah awal pengerjaannya. Dalam susunan cabang Material dan Metalurgi, subbab ini menempati simpul yang menghubungkan batas keabsahan uraian tentang kaca dan polimer amorf versus kristalin dengan pakem ikatan logam tak terarah; ionik dan kovalen terarah; menguasainya membuat pakem-pakem tetangga dalam bab ini terbaca sebagai satu kesatuan.</p>
-
-  <h4>Kesalahan umum</h4>
-  <p>Pada kaca dan polimer amorf versus kristalin, kekeliruan khas pembaca adalah tertukar antara kaca dan polimer amorf versus kristalin, serta lalai menuliskan satuan atau tanda pada hasil antara. Karena itu subbab ini meletakkan dua pengerjaan berdampingan — yang keliru dan yang benar — dan meminta pembaca menemukan baris pertama yang menyimpang sebelum membaca perbaikannya.</p>
-
+  <h4>Tujuan</h4><p>Memahami mengapa logam menghantar panas sangat cepat sementara intan tetap unggul meski isolator.</p>
+  <h4>Poin bahasan</h4><p>Panas dibawa oleh elektron bebas (dominan di logam) dan gelombang getaran kisi/fonon (dominan di keramik/intan). (Askeland &amp; Wright, 2016)</p>
+  <h4>Definisi &amp; notasi</h4><p>Hukum Wiedemann-Franz menghubungkan k_termal logam sebanding dengan konduktivitas listriknya.</p>
+  <h4>Rumus &amp; prosedur</h4><p>Gunakan konduktivitas termal tinggi Al/Cu untuk heatsink dan rendah keramik berpori/polimer untuk isolator.</p>
+  <h4>Contoh &amp; latihan</h4><p>Intan tidak punya elektron bebas namun ikatan kovalen super kaku dan massa atom ringan menyalurkan fonon begitu efisien hingga k_intan mencapai ~2000 W/(m·K), lima kali tembaga! Jelaskan mengapa kaca amorf buruk menghantar panas.</p>
+  <h4>Batas Cakupan</h4><p>Analisis perpindahan panas makro dibahas di rumpun Perpindahan Kalor.</p>
+  <h4>Keterkaitan</h4><p>Menutup kaitan sifat termal Buku 02.</p>
+  <h4>Kesalahan umum</h4><p>Menganggap semua isolator listrik pasti juga isolator panas yang buruk.</p>
   </details>
-
   <details>
-  <summary><h3>E. Perbandingan dengan pendekatan lain dalam kaca dan polimer amorf versus kristalin</h3></summary>
-
+  <summary><h3>E. Keuletan versus kerapuhan dari sudut pandang ikatan</h3></summary>
+  <p><strong>Catatan:</strong> Fokus pemeriksaan subbab ini: Merangkum alasan pergeseran bidang atom mudah terjadi di logam tetapi langsung pecah di keramik.</p>
   <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan kaca dan polimer amorf versus kristalin secara tepat dalam rangkaian batas keabsahan uraian tentang kaca dan polimer amorf versus kristalin. Keberhasilan subbab ini tampak ketika pembaca mengerjakan ulang pokok kaca tanpa membuka contoh dan mampu menyebutkan syarat yang membuat pengerjaannya sah.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok perbandingan dengan pendekatan lain dalam kaca dalam batas keabsahan uraian tentang kaca dan polimer amorf versus kristalin</li>
-    <li>Pokok polimer amorf versus kristalin pada subbab ini</li>
-    <li>Kerangka: peta Ashby membandingkan keluarga material sepintas; kerangka kerja terkait: sifat diturunkan dari struktur pada semua skala</li>
-    <li>Fokus bahasan: bagian pembentuknya beserta hubungan antarunsur</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Pengertian pokok yang dikunci di subbab ini ialah kaca dan polimer amorf versus kristalin, dibaca persis dalam pakem kelompok Ilmu dan Rekayasa Material: indeks Ashby balok ringan-kaku: E^1/2 / rho dimaksimalkan. Istilah penyusunnya — kaca; polimer amorf versus kristalin — didefinisikan satu per satu sebelum dipakai, dan istilah yang mirip tetapi berlainan makna ditegaskan batasnya terhadap pokok tetangga di dalam batas keabsahan uraian tentang kaca dan polimer amorf versus kristalin. Notasi serta singkatan ditulis lengkap saat pertama kali muncul (nama besaran, simbol, dan satuannya bila ada), kemudian dipakai secara konsisten sampai akhir bab; lambang yang sama tidak dibiarkan bergeser arti antar subbab.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Rumus tumpuan subbab ini adalah pakem kelompok berikut: peta Ashby membandingkan keluarga material sepintas. Hubungan itu dipakai hanya setelah syarat pada data terpenuhi, bukan dihafal lepas dari konteks kaca dan polimer amorf versus kristalin.</p>
-  <ul>
-    <li>Catat besaran yang diketahui dan yang ditanyakan pada kaca dan polimer amorf versus kristalin, lengkap dengan satuan dan tandanya.</li>
-    <li>Tentukan kaidah dari pakem di atas yang syaratnya cocok dengan data; bila syaratnya tidak terpenuhi, kembali ke definisi pada label sebelumnya.</li>
-    <li>Ganti nilai ke dalam rumus selangkah demi selangkah — satu baris untuk satu operasi — supaya titik kekeliruan mudah dilacak.</li>
-    <li>Periksa hasil dengan taksiran kasar dan dengan memasukkannya kembali ke hubungan awal; hasil baru diterima bila kedua pemeriksaan itu lolos.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Contoh yang dikerjakan sampai tuntas memakai sebuah soal terstruktur tentang batas keabsahan uraian tentang kaca dan polimer amorf versus kristalin yang memuat kaca: diketahui dan ditanyakan ditulis lebih dulu, pakem ikatan logam tak terarah; ionik dan kovalen terarah diterapkan pada kaca dan polimer amorf versus kristalin baris demi baris disertai alasan tiap langkah, dan hasil akhirnya ditafsirkan kembali ke bunyi soal — tidak berhenti pada angka.</p>
-  <ul>
-    <li>Soal tiruan: kerjakan kembali contoh dengan data pada kaca diganti; selesaikan sebelum membuka pembahasan.</li>
-    <li>Soal ubahan: tukar besaran yang ditanyakan pada kaca dan polimer amorf versus kristalin, lalu tunjukkan langkah mana yang berubah karenanya.</li>
-    <li>Soal penalaran: periksa pengerjaan teman yang disediakan di subbab ini, temukan baris pertamanya yang keliru, dan perbaiki dengan alasan tertulis.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Di sini batas keabsahan uraian tentang kaca dan polimer amorf versus kristalin dibatasi pada pokok judul subbab ini saja. Ruang subbab sebelumnya ("Teknik pengukuran yang terkait dengan kaca dan polimer amorf versus kristalin") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Teknik pengukuran yang terkait dengan kaca dan polimer amorf versus kristalin" sebagai bekal masuk; tanpa bekal itu, kaca dan polimer amorf versus kristalin kehilangan titik berangkatnya. Sebagai subbab penutup bab, pokok ini merangkum bekal batas keabsahan uraian tentang kaca dan polimer amorf versus kristalin untuk dipakai pada bab berikutnya, "Bukti dan data mengenai hubungan ikatan dengan titik leleh, konduktivitas, dan". Pada peta cabang Material dan Metalurgi, pokok ini bertumpu pada pakem Pareto front: material tereliminasi bila kalah di semua indeks dan menjadi prasyarat membaca pakem lain dalam bab yang sama.</p>
-
+  <h4>Tujuan</h4><p>Merangkum alasan pergeseran bidang atom mudah terjadi di logam tetapi langsung pecah di keramik.</p>
+  <h4>Poin bahasan</h4><p>Pada logam, lautan elektron menyesuaikan ulang seketika; pada ionik, geseran menyatukan muatan sama hingga saling menolak! (Callister &amp; Rethwisch, 2018)</p>
+  <h4>Definisi &amp; notasi</h4><p>Logam FCC (12 sistem slip tak berarah) = paling ulet; keramik/intan (ikatan kaku/ionik) = getas.</p>
+  <h4>Rumus &amp; prosedur</h4><p>Gunakan pemahaman ikatan untuk meramal perilaku patahan dasar.</p>
+  <h4>Contoh &amp; latihan</h4><p>Ketika kristal NaCl digeser setengah jarak atom, ion Na+ bertemu Na+ dan Cl- bertemu Cl- memicu tolakan dahsyat yang membelah kristal! Pada baja FCC tidak ada tolakan seperti itu. Jelaskan alasan transisi menuju Buku 03.</p>
+  <h4>Batas Cakupan</h4><p>Kekuatan teoretis vs nyata kristal diselesaikan tuntas di Buku 03.</p>
+  <h4>Keterkaitan</h4><p>Jembatan langsung menuju Buku 03 (Cacat Kristal).</p>
+  <h4>Kesalahan umum</h4><p>Mengira logam ulet semata karena ikatannya lebih lemah dari keramik.</p>
   </details>
-
 </details>
 
 <details>
-<summary><h2>Bab 12: Bukti dan data mengenai hubungan ikatan dengan titik leleh, konduktivitas, dan</h2></summary>
-
-<p><em>Konteks bab:</em> Ruang lingkup bab ini adalah bagian dari buku "Atom, Ikatan, dan Kristal: Fondasi Semua Sifat Material" (Bidang Teknik Mesin, cabang Material dan Metalurgi, kelompok Ilmu dan Rekayasa Material). Isi bab bergerak melalui mekanisme hubungan ikatan dengan titik leleh, konduktivitas, dan langkah demi langkah; Bukti, data, dan contoh pendukung hubungan ikatan dengan titik leleh, konduktivitas, dan; Penerapan hubungan ikatan dengan titik leleh, konduktivitas, dan pada kasus nyata; Pertanyaan terbuka terkait hubungan ikatan dengan titik leleh, konduktivitas, dan. Uraian lengkapnya mengikuti Batas Cakupan buku yang tertulis pada awal berkas, dengan bukti dan data mengenai hubungan ikatan dengan titik leleh, konduktivitas, dan sebagai benang merah bahasannya.</p>
-
+<summary><h2>Bab 12: Simetri Kristal, Bidang Rapat, dan Sistem Slip Dasar</h2></summary>
+<p><strong>Catatan:</strong> Memperdalam geometri arah dan bidang terpadat sebagai landasan mekanika deformasi di Buku 03.</p>
   <details>
-  <summary><h3>A. Mekanisme hubungan ikatan dengan titik leleh, konduktivitas, dan langkah demi langkah</h3></summary>
-
+  <summary><h3>A. Identifikasi bidang dan arah rapat pada FCC</h3></summary>
+  <p><strong>Catatan:</strong> Fokus pemeriksaan subbab ini: Menunjukkan bahwa keluarga {111} dan arah <110> menyusun kisi tersusun paling padat di FCC.</p>
   <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan hubungan ikatan dengan titik leleh, konduktivitas, dan secara tepat dalam rangkaian bukti dan data mengenai hubungan ikatan dengan titik leleh, konduktivitas, dan. Keberhasilan subbab ini tampak ketika pembaca mengerjakan ulang pokok hubungan ikatan dengan titik leleh tanpa membuka contoh dan mampu menyebutkan syarat yang membuat pengerjaannya sah.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok mekanisme hubungan ikatan dengan titik leleh dalam bukti dan data mengenai hubungan ikatan dengan titik leleh, konduktivitas, dan</li>
-    <li>Pokok konduktivitas pada subbab ini</li>
-    <li>Pokok dan langkah demi langkah pada subbab ini</li>
-    <li>Kerangka: dislokasi bergerak mudah membuat logam lunak dan ulet; dimensi hitung terkait: struktur BCC, FCC, HCP memberi sifat mekanik berbeda</li>
-    <li>Fokus bahasan: bagian pembentuknya beserta hubungan antarunsur</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Definisi kerja yang dipakai sejak subbab ini: hubungan ikatan dengan titik leleh, konduktivitas, dan dipahami mengikuti pakem kelompok Ilmu dan Rekayasa Material — ikatan logam tak terarah; ionik dan kovalen terarah. Pembaca dikenalkan pada kosakata pokoknya — hubungan ikatan dengan titik leleh; konduktivitas — beserta notasi penulisannya sebelum masuk ke pengerjaan. Bila satu lambang muncul dalam dua konteks di bukti dan data mengenai hubungan ikatan dengan titik leleh, konduktivitas, dan, perbedaannya ditandai secara eksplisit agar tidak terbawa keliru ke subbab berikutnya.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Prosedur pada hubungan ikatan dengan titik leleh, konduktivitas, dan bertumpu pada pakem kelompok ini: struktur BCC, FCC, HCP memberi sifat mekanik berbeda. Setiap pemakaiannya ditulis sebagai urutan langkah yang dapat diperiksa ulang oleh pembaca lain.</p>
-  <ul>
-    <li>Tulis ulang soal hubungan ikatan dengan titik leleh, konduktivitas, dan dengan kalimat sendiri: apa datanya, apa yang dicari.</li>
-    <li>Periksa syarat berlakunya pakem pada data tersebut dan tuliskan alasan pemilihan kaidahnya di tepi pengerjaan.</li>
-    <li>Kerjakan substitusi tahap demi tahap tanpa melompat baris, jaga konsistensi satuan dan tanda pada setiap baris.</li>
-    <li>Tutup dengan uji balik: cocokkan hasil terhadap taksiran awal dan terhadap bunyi pertanyaan semula.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Satu contoh penuh membuka subbab ini: dari situasi bukti dan data mengenai hubungan ikatan dengan titik leleh, konduktivitas, dan diambil kasus yang memuat hubungan ikatan dengan titik leleh, lalu hubungan ikatan dengan titik leleh, konduktivitas, dan dikerjakan mengikuti pakem Pareto front: material tereliminasi bila kalah di semua indeks sampai diperoleh hasil yang ditafsirkan maknanya dalam situasi tersebut.</p>
-  <ul>
-    <li>Latihan meniru: selesaikan kasus sejajar dengan mengganti data hubungan ikatan dengan titik leleh dari contoh, tanpa mengubah urutan langkahnya.</li>
-    <li>Latihan mengubah: susun ulang kasusnya sehingga hubungan ikatan dengan titik leleh, konduktivitas, dan harus dimulai dari besaran yang berbeda, dan jelaskan penyesuaian langkahnya.</li>
-    <li>Latihan menilai: bandingkan dua pengerjaan yang sama-sama sampai ke jawaban; tentukan mana yang alasannya sah dan tulis dasar penilaiannya.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Di sini bukti dan data mengenai hubungan ikatan dengan titik leleh, konduktivitas, dan dibatasi pada pokok judul subbab ini saja. Ruang subbab berikutnya ("Bukti, data, dan contoh pendukung hubungan ikatan dengan titik leleh, konduktivitas, dan") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Sebagai subbab pembuka, hubungan ikatan dengan titik leleh, konduktivitas, dan meletakkan bekal bagi seluruh rangkaian bukti dan data mengenai hubungan ikatan dengan titik leleh, konduktivitas, dan. Ke depan, hasilnya diteruskan ke "Bukti, data, dan contoh pendukung hubungan ikatan dengan titik leleh, konduktivitas, dan", yang memakai pokok ini sebagai langkah awal pengerjaannya. Dalam susunan cabang Material dan Metalurgi, subbab ini menempati simpul yang menghubungkan bukti dan data mengenai hubungan ikatan dengan titik leleh, konduktivitas, dan dengan pakem dislokasi bergerak mudah membuat logam lunak dan ulet; menguasainya membuat pakem-pakem tetangga dalam bab ini terbaca sebagai satu kesatuan.</p>
-
-  <h4>Kesalahan umum</h4>
-  <p>Pada hubungan ikatan dengan titik leleh, konduktivitas, dan, kekeliruan khas pembaca adalah tertukar antara hubungan ikatan dengan titik leleh dan konduktivitas, serta lalai menuliskan satuan atau tanda pada hasil antara. Karena itu subbab ini meletakkan dua pengerjaan berdampingan — yang keliru dan yang benar — dan meminta pembaca menemukan baris pertama yang menyimpang sebelum membaca perbaikannya.</p>
-
+  <h4>Tujuan</h4><p>Menunjukkan bahwa keluarga {111} dan arah <110> menyusun kisi tersusun paling padat di FCC.</p>
+  <h4>Poin bahasan</h4><p>Kombinasi 4 bidang {111} dikali 3 arah <110> menghasilkan 12 sistem slip identik. (Callister &amp; Rethwisch, 2018)</p>
+  <h4>Definisi &amp; notasi</h4><p>Jarak antar atom sepanjang arah [110] tepat 2R.</p>
+  <h4>Rumus &amp; prosedur</h4><p>Gunakan proyeksi bidang miring untuk memvisualisasikan 3 arah terpadat di satu bidang segitiga (111).</p>
+  <h4>Contoh &amp; latihan</h4><p>Pada tembaga FCC, keempat segitiga diagonal sel membentuk oktahedron tempat geseran atom paling ringan terjadi. Hitung total vektor arah unik dalam keluarga <110>.</p>
+  <h4>Batas Cakupan</h4><p>Gerakan dislokasi di bidang slip dibahas penuh di Buku 03.</p>
+  <h4>Keterkaitan</h4><p>Penghubung langsung Buku 02 ke Buku 03.</p>
+  <h4>Kesalahan umum</h4><p>Menganggap bidang (100) adalah bidang paling rapat pada FCC.</p>
   </details>
-
   <details>
-  <summary><h3>B. Bukti, data, dan contoh pendukung hubungan ikatan dengan titik leleh, konduktivitas, dan</h3></summary>
-
+  <summary><h3>B. Identifikasi bidang dan arah rapat pada BCC</h3></summary>
+  <p><strong>Catatan:</strong> Fokus pemeriksaan subbab ini: Menjelaskan ketiadaan bidang truly close-packed di BCC serta peran arah diagonal ruang <111>.</p>
   <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan hubungan ikatan dengan titik leleh, konduktivitas, dan secara tepat dalam rangkaian bukti dan data mengenai hubungan ikatan dengan titik leleh, konduktivitas, dan. Pembaca dinyatakan tuntas bila sanggup memeriksa kewajaran hasil hubungan ikatan dengan titik leleh dan menunjukkan letak kekeliruan pada pengerjaan yang sengaja dibuat menyimpang.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok bukti dalam bukti dan data mengenai hubungan ikatan dengan titik leleh, konduktivitas, dan</li>
-    <li>Pokok data pada subbab ini</li>
-    <li>Pokok dan contoh pendukung hubungan ikatan dengan titik leleh pada subbab ini</li>
-    <li>Kerangka: ikatan logam tak terarah; ionik dan kovalen terarah; dimensi hitung terkait: indeks Ashby balok ringan-kaku: E^1/2 / rho dimaksimalkan</li>
-    <li>Fokus bahasan: kesalahan tafsir yang paling sering muncul pada pokok ini</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Pengertian pokok yang dikunci di subbab ini ialah hubungan ikatan dengan titik leleh, konduktivitas, dan, dibaca persis dalam pakem kelompok Ilmu dan Rekayasa Material: ikatan logam tak terarah; ionik dan kovalen terarah. Pembaca dikenalkan pada kosakata pokoknya — hubungan ikatan dengan titik leleh; konduktivitas — beserta notasi penulisannya sebelum masuk ke pengerjaan. Bila satu lambang muncul dalam dua konteks di bukti dan data mengenai hubungan ikatan dengan titik leleh, konduktivitas, dan, perbedaannya ditandai secara eksplisit agar tidak terbawa keliru ke subbab berikutnya.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Rumus tumpuan subbab ini adalah pakem kelompok berikut: struktur BCC, FCC, HCP memberi sifat mekanik berbeda. Hubungan itu dipakai hanya setelah syarat pada data terpenuhi, bukan dihafal lepas dari konteks hubungan ikatan dengan titik leleh, konduktivitas, dan.</p>
-  <ul>
-    <li>Catat besaran yang diketahui dan yang ditanyakan pada hubungan ikatan dengan titik leleh, konduktivitas, dan, lengkap dengan satuan dan tandanya.</li>
-    <li>Tentukan kaidah dari pakem di atas yang syaratnya cocok dengan data; bila syaratnya tidak terpenuhi, kembali ke definisi pada label sebelumnya.</li>
-    <li>Ganti nilai ke dalam rumus selangkah demi selangkah — satu baris untuk satu operasi — supaya titik kekeliruan mudah dilacak.</li>
-    <li>Periksa hasil dengan taksiran kasar dan dengan memasukkannya kembali ke hubungan awal; hasil baru diterima bila kedua pemeriksaan itu lolos.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Contoh yang dikerjakan sampai tuntas memakai sebuah soal terstruktur tentang bukti dan data mengenai hubungan ikatan dengan titik leleh, konduktivitas, dan yang memuat hubungan ikatan dengan titik leleh: diketahui dan ditanyakan ditulis lebih dulu, pakem indeks Ashby balok ringan-kaku: E^1/2 / rho dimaksimalkan diterapkan pada hubungan ikatan dengan titik leleh, konduktivitas, dan baris demi baris disertai alasan tiap langkah, dan hasil akhirnya ditafsirkan kembali ke bunyi soal — tidak berhenti pada angka.</p>
-  <ul>
-    <li>Soal tiruan: kerjakan kembali contoh dengan data pada hubungan ikatan dengan titik leleh diganti; selesaikan sebelum membuka pembahasan.</li>
-    <li>Soal ubahan: tukar besaran yang ditanyakan pada hubungan ikatan dengan titik leleh, konduktivitas, dan, lalu tunjukkan langkah mana yang berubah karenanya.</li>
-    <li>Soal penalaran: periksa pengerjaan teman yang disediakan di subbab ini, temukan baris pertamanya yang keliru, dan perbaiki dengan alasan tertulis.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Subbab ini hanya membahas pokok pada judulnya dalam bukti dan data mengenai hubungan ikatan dengan titik leleh, konduktivitas, dan. Ruang subbab sebelumnya ("Mekanisme hubungan ikatan dengan titik leleh, konduktivitas, dan langkah demi langkah") dan subbab berikutnya ("Penerapan hubungan ikatan dengan titik leleh, konduktivitas, dan pada kasus nyata") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Mekanisme hubungan ikatan dengan titik leleh, konduktivitas, dan langkah demi langkah" sebagai bekal masuk; tanpa bekal itu, hubungan ikatan dengan titik leleh, konduktivitas, dan kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Penerapan hubungan ikatan dengan titik leleh, konduktivitas, dan pada kasus nyata", yang memakai pokok ini sebagai langkah awal pengerjaannya. Pada peta cabang Material dan Metalurgi, pokok ini bertumpu pada pakem dislokasi bergerak mudah membuat logam lunak dan ulet dan menjadi prasyarat membaca pakem lain dalam bab yang sama.</p>
-
+  <h4>Tujuan</h4><p>Menjelaskan ketiadaan bidang truly close-packed di BCC serta peran arah diagonal ruang <111>.</p>
+  <h4>Poin bahasan</h4><p>BCC memiliki arah terpadat <111> namun terbagi dalam beberapa keluarga bidang ({110}, {112}, {123}). (Hull &amp; Bacon, 2011)</p>
+  <h4>Definisi &amp; notasi</h4><p>Total sistem slip potensial BCC hingga 48, namun butuh tegangan geser lebih tinggi di suhu dingin.</p>
+  <h4>Rumus &amp; prosedur</h4><p>Bandingkan kerapatan planar (110) BCC dengan (111) FCC.</p>
+  <h4>Contoh &amp; latihan</h4><p>Karena atom di bidang (110) BCC tidak serapat (111) FCC, tegangan yang diperlukan untuk menggesernya sensitif terhadap suhu (menjelaskan sifat getas baja di suhu beku). Hitung jumlah bidang dalam keluarga {110}.</p>
+  <h4>Batas Cakupan</h4><p>Detail inti dislokasi sekrup BCC di luar cakupan pengantar.</p>
+  <h4>Keterkaitan</h4><p>Melengkapi kontras keuletan logam BCC vs FCC.</p>
+  <h4>Kesalahan umum</h4><p>Mengasumsikan BCC tidak memiliki arah close-packed.</p>
   </details>
-
   <details>
-  <summary><h3>C. Penerapan hubungan ikatan dengan titik leleh, konduktivitas, dan pada kasus nyata</h3></summary>
-
+  <summary><h3>C. Sistem slip terbatas pada kristal HCP</h3></summary>
+  <p><strong>Catatan:</strong> Fokus pemeriksaan subbab ini: Menjelaskan mengapa magnesium dan seng lebih sulit dibentuk dingin dibanding aluminium.</p>
   <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan hubungan ikatan dengan titik leleh, konduktivitas, dan secara tepat dalam rangkaian bukti dan data mengenai hubungan ikatan dengan titik leleh, konduktivitas, dan. Pembaca dinyatakan tuntas bila sanggup memeriksa kewajaran hasil hubungan ikatan dengan titik leleh dan menunjukkan letak kekeliruan pada pengerjaan yang sengaja dibuat menyimpang.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok penerapan hubungan ikatan dengan titik leleh dalam bukti dan data mengenai hubungan ikatan dengan titik leleh, konduktivitas, dan</li>
-    <li>Pokok konduktivitas pada subbab ini</li>
-    <li>Pokok dan pada kasus nyata pada subbab ini</li>
-    <li>Kerangka: struktur BCC, FCC, HCP memberi sifat mekanik berbeda; kerangka kerja terkait: peta Ashby membandingkan keluarga material sepintas</li>
-    <li>Fokus bahasan: besaran penentu hasil pada pokok ini</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Subbab ini membuka dengan menegaskan arti hubungan ikatan dengan titik leleh, konduktivitas, dan sebagaimana dirumuskan pakem kelompok Ilmu dan Rekayasa Material: ikatan logam tak terarah; ionik dan kovalen terarah. Unsur istilah yang menyusunnya (hubungan ikatan dengan titik leleh; konduktivitas) diurai lebih dulu, sebab kekeliruan pada bukti dan data mengenai hubungan ikatan dengan titik leleh, konduktivitas, dan umumnya berawal dari istilah yang tertukar. Setiap lambang diperkenalkan bersama nama besaran dan satuannya, lalu dipertahankan maknanya sampai bab berakhir.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Kaidah hitung yang mengatur hubungan ikatan dengan titik leleh, konduktivitas, dan diringkas oleh pakem kelompok berikut: dislokasi bergerak mudah membuat logam lunak dan ulet. Subbab ini menurunkan kaidah itu dari definisi, lalu memakainya dalam prosedur baku berikut.</p>
-  <ul>
-    <li>Berangkat dari definisi hubungan ikatan dengan titik leleh, konduktivitas, dan pada label sebelumnya, tuliskan hubungan yang menghubungkan besaran diketahui dengan yang ditanyakan.</li>
-    <li>Susun data ke bentuk yang diminta kaidah (samakan satuan, rapikan tanda, kelompokkan suku sejenis bila ada).</li>
-    <li>Jalankan prosedur baris demi baris; di setiap pergantian baris, sebutkan kaidah yang dipakai agar pengerjaan dapat diaudit.</li>
-    <li>Nilai hasil dengan dua cara: taksiran kewajaran dan pengerjaan balik dari jawaban menuju data awal.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Contoh terpandu pada subbab ini menuntaskan satu kasus hubungan ikatan dengan titik leleh dari awal sampai akhir: rumusan soal, penerapan pakem peta Ashby membandingkan keluarga material sepintas pada hubungan ikatan dengan titik leleh, konduktivitas, dan, sampai penafsiran hasil — setiap baris hitungan diberi keterangan kaidah yang sedang dipakai.</p>
-  <ul>
-    <li>Kerjakan soal dengan pola contoh tetapi data hubungan ikatan dengan titik leleh yang baru; kunci hanya memuat hasil akhir, jadi langkah harus ditulis lengkap.</li>
-    <li>Buat satu soal setara tentang hubungan ikatan dengan titik leleh, konduktivitas, dan dari konteks bab ini, tukarkan dengan pembaca lain, dan nilai pengerjaannya memakai daftar periksa subbab ini.</li>
-    <li>Tutup subbab dengan satu soal campuran yang memadukan subbab ini dengan subbab sebelumnya dalam bab yang sama.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Subbab ini hanya membahas pokok pada judulnya dalam bukti dan data mengenai hubungan ikatan dengan titik leleh, konduktivitas, dan. Ruang subbab sebelumnya ("Bukti, data, dan contoh pendukung hubungan ikatan dengan titik leleh, konduktivitas, dan") dan subbab berikutnya ("Pertanyaan terbuka terkait hubungan ikatan dengan titik leleh, konduktivitas, dan") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Bukti, data, dan contoh pendukung hubungan ikatan dengan titik leleh, konduktivitas, dan" sebagai bekal masuk; tanpa bekal itu, hubungan ikatan dengan titik leleh, konduktivitas, dan kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Pertanyaan terbuka terkait hubungan ikatan dengan titik leleh, konduktivitas, dan", yang memakai pokok ini sebagai langkah awal pengerjaannya. Kedudukan subbab ini pada cabang Material dan Metalurgi ditopang oleh pakem Pareto front: material tereliminasi bila kalah di semua indeks; dari simpul itulah jalur belajar diteruskan ke pokok lain yang memakai hasil hubungan ikatan dengan titik leleh, konduktivitas, dan sebagai bahan mentahnya.</p>
-
-  <h4>Kesalahan umum</h4>
-  <p>Notasi pada hubungan ikatan dengan titik leleh, konduktivitas, dan rawan disalahbaca ketika lambang yang sama dipakai untuk dua makna berbeda saat konteksnya bergeser di dalam bukti dan data mengenai hubungan ikatan dengan titik leleh, konduktivitas, dan. Subbab ini menegaskan kembali arti tiap lambang saat pertama muncul, menekankan pakem dislokasi bergerak mudah membuat logam lunak dan ulet, dan menutup dengan daftar kekeliruan tulis yang wajib dihindari pembaca.</p>
-
+  <h4>Tujuan</h4><p>Menjelaskan mengapa magnesium dan seng lebih sulit dibentuk dingin dibanding aluminium.</p>
+  <h4>Poin bahasan</h4><p>Pada c/a mendekati atau di atas ideal, slip terutama terbatas di bidang alas basal {0001} saja (3 sistem!). (Hull &amp; Bacon, 2011)</p>
+  <h4>Definisi &amp; notasi</h4><p>Kriteria von Mises: keuletan polikristal merata menuntut minimal 5 sistem slip independen.</p>
+  <h4>Rumus &amp; prosedur</h4><p>Untuk membentuk dingin logam HCP, sering dibutuhkan pemanasan agar bidang prismatik/piramidal ikut aktif.</p>
+  <h4>Contoh &amp; latihan</h4><p>Seng atau magnesium cenderung retak saat ditekuk tajam di suhu ruang karena tidak memenuhi 5 sistem slip independen seperti FCC (12 sistem). Jelaskan keuntungan proses hot-forging magnesium.</p>
+  <h4>Batas Cakupan</h4><p>Deformasi kembaran (twinning) dibahas sekilas di Buku 03.</p>
+  <h4>Keterkaitan</h4><p>Melengkapi Bab 6C dan Bab 8E.</p>
+  <h4>Kesalahan umum</h4><p>Menganggap logam HCP memiliki keuletan identik dengan FCC karena sama-sama ber-APF 0,74.</p>
   </details>
-
   <details>
-  <summary><h3>D. Pertanyaan terbuka terkait hubungan ikatan dengan titik leleh, konduktivitas, dan</h3></summary>
-
+  <summary><h3>D. Perhitungan jarak antarbidang d_hkl kubik</h3></summary>
+  <p><strong>Catatan:</strong> Fokus pemeriksaan subbab ini: Menghitung jarak tegak lurus di antara dua bidang paralel berindeks sama untuk kristal kubik.</p>
   <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan hubungan ikatan dengan titik leleh, konduktivitas, dan secara tepat dalam rangkaian bukti dan data mengenai hubungan ikatan dengan titik leleh, konduktivitas, dan. Tujuan ini terukur dari langkah tertulis yang lengkap pada soal setara mengenai hubungan ikatan dengan titik leleh — bukan dari jawaban akhir yang ditebak tanpa alasan.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok pertanyaan terbuka terkait hubungan ikatan dengan titik leleh dalam bukti dan data mengenai hubungan ikatan dengan titik leleh, konduktivitas, dan</li>
-    <li>Pokok konduktivitas pada subbab ini</li>
-    <li>Kerangka: indeks Ashby balok ringan-kaku: E^1/2 / rho dimaksimalkan; kerangka kerja terkait: ikatan logam tak terarah; ionik dan kovalen terarah</li>
-    <li>Fokus bahasan: cara memeriksa kebenaran hasil pada pokok ini</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Pengertian pokok yang dikunci di subbab ini ialah hubungan ikatan dengan titik leleh, konduktivitas, dan, dibaca persis dalam pakem kelompok Ilmu dan Rekayasa Material: ikatan logam tak terarah; ionik dan kovalen terarah. Unsur istilah yang menyusunnya (hubungan ikatan dengan titik leleh; konduktivitas) diurai lebih dulu, sebab kekeliruan pada bukti dan data mengenai hubungan ikatan dengan titik leleh, konduktivitas, dan umumnya berawal dari istilah yang tertukar. Setiap lambang diperkenalkan bersama nama besaran dan satuannya, lalu dipertahankan maknanya sampai bab berakhir.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Rumus tumpuan subbab ini adalah pakem kelompok berikut: Pareto front: material tereliminasi bila kalah di semua indeks. Hubungan itu dipakai hanya setelah syarat pada data terpenuhi, bukan dihafal lepas dari konteks hubungan ikatan dengan titik leleh, konduktivitas, dan.</p>
-  <ul>
-    <li>Catat besaran yang diketahui dan yang ditanyakan pada hubungan ikatan dengan titik leleh, konduktivitas, dan, lengkap dengan satuan dan tandanya.</li>
-    <li>Tentukan kaidah dari pakem di atas yang syaratnya cocok dengan data; bila syaratnya tidak terpenuhi, kembali ke definisi pada label sebelumnya.</li>
-    <li>Ganti nilai ke dalam rumus selangkah demi selangkah — satu baris untuk satu operasi — supaya titik kekeliruan mudah dilacak.</li>
-    <li>Periksa hasil dengan taksiran kasar dan dengan memasukkannya kembali ke hubungan awal; hasil baru diterima bila kedua pemeriksaan itu lolos.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Contoh yang dikerjakan sampai tuntas memakai sebuah soal terstruktur tentang bukti dan data mengenai hubungan ikatan dengan titik leleh, konduktivitas, dan yang memuat hubungan ikatan dengan titik leleh: diketahui dan ditanyakan ditulis lebih dulu, pakem struktur BCC, FCC, HCP memberi sifat mekanik berbeda diterapkan pada hubungan ikatan dengan titik leleh, konduktivitas, dan baris demi baris disertai alasan tiap langkah, dan hasil akhirnya ditafsirkan kembali ke bunyi soal — tidak berhenti pada angka.</p>
-  <ul>
-    <li>Soal tiruan: kerjakan kembali contoh dengan data pada hubungan ikatan dengan titik leleh diganti; selesaikan sebelum membuka pembahasan.</li>
-    <li>Soal ubahan: tukar besaran yang ditanyakan pada hubungan ikatan dengan titik leleh, konduktivitas, dan, lalu tunjukkan langkah mana yang berubah karenanya.</li>
-    <li>Soal penalaran: periksa pengerjaan teman yang disediakan di subbab ini, temukan baris pertamanya yang keliru, dan perbaiki dengan alasan tertulis.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Subbab ini hanya membahas pokok pada judulnya dalam bukti dan data mengenai hubungan ikatan dengan titik leleh, konduktivitas, dan. Ruang subbab sebelumnya ("Penerapan hubungan ikatan dengan titik leleh, konduktivitas, dan pada kasus nyata") dan subbab berikutnya ("Sejarah singkat pemahaman tentang hubungan ikatan dengan titik leleh, konduktivitas, dan") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Penerapan hubungan ikatan dengan titik leleh, konduktivitas, dan pada kasus nyata" sebagai bekal masuk; tanpa bekal itu, hubungan ikatan dengan titik leleh, konduktivitas, dan kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Sejarah singkat pemahaman tentang hubungan ikatan dengan titik leleh, konduktivitas, dan", yang memakai pokok ini sebagai langkah awal pengerjaannya. Pada peta cabang Material dan Metalurgi, pokok ini bertumpu pada pakem peta Ashby membandingkan keluarga material sepintas dan menjadi prasyarat membaca pakem lain dalam bab yang sama.</p>
-
+  <h4>Tujuan</h4><p>Menghitung jarak tegak lurus di antara dua bidang paralel berindeks sama untuk kristal kubik.</p>
+  <h4>Poin bahasan</h4><p>Jarak d_hkl makin kecil saat nilai h, k, l makin besar. (Callister &amp; Rethwisch, 2018)</p>
+  <h4>Definisi &amp; notasi</h4><p>d_hkl = a / akar(h² + k² + l²).</p>
+  <h4>Rumus &amp; prosedur</h4><p>Hitung d_hkl terlebih dahulu untuk menguji aturan pemilihan difraksi XRD.</p>
+  <h4>Contoh &amp; latihan</h4><p>Untuk besi BCC (a=0,287 nm), bidang (110) berjarak 0,203 nm sedangkan (200) hanya 0,1435 nm. Hitung d_211 pada sel yang sama.</p>
+  <h4>Batas Cakupan</h4><p>Rumus umum sistem non-kubik lebih panjang.</p>
+  <h4>Keterkaitan</h4><p>Digunakan bersama Hukum Bragg Bab 7E.</p>
+  <h4>Kesalahan umum</h4><p>Menganggap jarak antarbidang (111) lebih besar daripada (100).</p>
   </details>
-
   <details>
-  <summary><h3>E. Sejarah singkat pemahaman tentang hubungan ikatan dengan titik leleh, konduktivitas, dan</h3></summary>
-
+  <summary><h3>E. Aturan pemadaman refleksi XRD (extinction rules)</h3></summary>
+  <p><strong>Catatan:</strong> Fokus pemeriksaan subbab ini: Menggunakan kemunculan puncak difraksi untuk membedakan cepat antara kristal BCC dan FCC.</p>
   <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan hubungan ikatan dengan titik leleh, konduktivitas, dan secara tepat dalam rangkaian bukti dan data mengenai hubungan ikatan dengan titik leleh, konduktivitas, dan. Pembaca dinyatakan tuntas bila sanggup memeriksa kewajaran hasil hubungan ikatan dengan titik leleh dan menunjukkan letak kekeliruan pada pengerjaan yang sengaja dibuat menyimpang.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok sejarah singkat pemahaman tentang hubungan ikatan dengan titik leleh dalam bukti dan data mengenai hubungan ikatan dengan titik leleh, konduktivitas, dan</li>
-    <li>Pokok konduktivitas pada subbab ini</li>
-    <li>Kerangka: sifat diturunkan dari struktur pada semua skala; dimensi hitung terkait: peta Ashby membandingkan keluarga material sepintas</li>
-    <li>Fokus bahasan: penerapannya pada contoh dalam bab yang sama</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Definisi kerja yang dipakai sejak subbab ini: hubungan ikatan dengan titik leleh, konduktivitas, dan dipahami mengikuti pakem kelompok Ilmu dan Rekayasa Material — ikatan logam tak terarah; ionik dan kovalen terarah. Unsur istilah yang menyusunnya (hubungan ikatan dengan titik leleh; konduktivitas) diurai lebih dulu, sebab kekeliruan pada bukti dan data mengenai hubungan ikatan dengan titik leleh, konduktivitas, dan umumnya berawal dari istilah yang tertukar. Setiap lambang diperkenalkan bersama nama besaran dan satuannya, lalu dipertahankan maknanya sampai bab berakhir.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Prosedur pada hubungan ikatan dengan titik leleh, konduktivitas, dan bertumpu pada pakem kelompok ini: sifat diturunkan dari struktur pada semua skala. Setiap pemakaiannya ditulis sebagai urutan langkah yang dapat diperiksa ulang oleh pembaca lain.</p>
-  <ul>
-    <li>Tulis ulang soal hubungan ikatan dengan titik leleh, konduktivitas, dan dengan kalimat sendiri: apa datanya, apa yang dicari.</li>
-    <li>Periksa syarat berlakunya pakem pada data tersebut dan tuliskan alasan pemilihan kaidahnya di tepi pengerjaan.</li>
-    <li>Kerjakan substitusi tahap demi tahap tanpa melompat baris, jaga konsistensi satuan dan tanda pada setiap baris.</li>
-    <li>Tutup dengan uji balik: cocokkan hasil terhadap taksiran awal dan terhadap bunyi pertanyaan semula.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Satu contoh penuh membuka subbab ini: dari situasi bukti dan data mengenai hubungan ikatan dengan titik leleh, konduktivitas, dan diambil kasus yang memuat hubungan ikatan dengan titik leleh, lalu hubungan ikatan dengan titik leleh, konduktivitas, dan dikerjakan mengikuti pakem dislokasi bergerak mudah membuat logam lunak dan ulet sampai diperoleh hasil yang ditafsirkan maknanya dalam situasi tersebut.</p>
-  <ul>
-    <li>Latihan meniru: selesaikan kasus sejajar dengan mengganti data hubungan ikatan dengan titik leleh dari contoh, tanpa mengubah urutan langkahnya.</li>
-    <li>Latihan mengubah: susun ulang kasusnya sehingga hubungan ikatan dengan titik leleh, konduktivitas, dan harus dimulai dari besaran yang berbeda, dan jelaskan penyesuaian langkahnya.</li>
-    <li>Latihan menilai: bandingkan dua pengerjaan yang sama-sama sampai ke jawaban; tentukan mana yang alasannya sah dan tulis dasar penilaiannya.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Ruang lingkup subbab ini ialah pokok judulnya di dalam bukti dan data mengenai hubungan ikatan dengan titik leleh, konduktivitas, dan. Ruang subbab sebelumnya ("Pertanyaan terbuka terkait hubungan ikatan dengan titik leleh, konduktivitas, dan") dan subbab berikutnya ("Teknik pengukuran yang terkait dengan hubungan ikatan dengan titik leleh, konduktivitas, dan") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Pertanyaan terbuka terkait hubungan ikatan dengan titik leleh, konduktivitas, dan" sebagai bekal masuk; tanpa bekal itu, hubungan ikatan dengan titik leleh, konduktivitas, dan kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Teknik pengukuran yang terkait dengan hubungan ikatan dengan titik leleh, konduktivitas, dan", yang memakai pokok ini sebagai langkah awal pengerjaannya. Dalam susunan cabang Material dan Metalurgi, subbab ini menempati simpul yang menghubungkan bukti dan data mengenai hubungan ikatan dengan titik leleh, konduktivitas, dan dengan pakem indeks Ashby balok ringan-kaku: E^1/2 / rho dimaksimalkan; menguasainya membuat pakem-pakem tetangga dalam bab ini terbaca sebagai satu kesatuan.</p>
-
+  <h4>Tujuan</h4><p>Menggunakan kemunculan puncak difraksi untuk membedakan cepat antara kristal BCC dan FCC.</p>
+  <h4>Poin bahasan</h4><p>Interferensi destruktif antar-atom pusat menyebabkan sebagian puncak bidang tidak pernah muncul! (Askeland &amp; Wright, 2016)</p>
+  <h4>Definisi &amp; notasi</h4><p>BCC: h+k+l harus genap; FCC: h, k, l harus seluruhnya genap atau seluruhnya ganjil.</p>
+  <h4>Rumus &amp; prosedur</h4><p>Daftar nilai h²+k²+l² puncak pertama: BCC (2, 4, 6, 8) vs FCC (3, 4, 8, 11).</p>
+  <h4>Contoh &amp; latihan</h4><p>Dari perbandingan rasio sin²(theta) dua puncak pertama saja (FCC: 3:4 = 0,75 vs BCC: 2:4 = 0,50), jenis kristal langsung teridentifikasi tanpa mengetahui nilai a! Cek apakah bidang (210) muncul pada FCC.</p>
+  <h4>Batas Cakupan</h4><p>Tidak membahas pemisahan fasa ganda rumit.</p>
+  <h4>Keterkaitan</h4><p>Menutup aspek analitik kristalografi Bab 13.</p>
+  <h4>Kesalahan umum</h4><p>Mencari puncak (100) pada pola XRD aluminium FCC.</p>
   </details>
-
-  <details>
-  <summary><h3>F. Teknik pengukuran yang terkait dengan hubungan ikatan dengan titik leleh, konduktivitas, dan</h3></summary>
-
-  <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan hubungan ikatan dengan titik leleh, konduktivitas, dan secara tepat dalam rangkaian bukti dan data mengenai hubungan ikatan dengan titik leleh, konduktivitas, dan. Pada akhir subbab, pembaca sanggup membedakan hubungan ikatan dengan titik leleh dari konduktivitas dan memilih pendekatan yang tepat untuk masing-masing di dalam bukti dan data mengenai hubungan ikatan dengan titik leleh, konduktivitas, dan.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok teknik pengukuran yang terkait dengan hubungan ikatan dengan titik leleh dalam bukti dan data mengenai hubungan ikatan dengan titik leleh, konduktivitas, dan</li>
-    <li>Pokok konduktivitas pada subbab ini</li>
-    <li>Kerangka: peta Ashby membandingkan keluarga material sepintas; dimensi hitung terkait: indeks Ashby balok ringan-kaku: E^1/2 / rho dimaksimalkan</li>
-    <li>Fokus bahasan: besaran penentu hasil pada pokok ini</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Pengertian pokok yang dikunci di subbab ini ialah hubungan ikatan dengan titik leleh, konduktivitas, dan, dibaca persis dalam pakem kelompok Ilmu dan Rekayasa Material: ikatan logam tak terarah; ionik dan kovalen terarah. Istilah penyusunnya — hubungan ikatan dengan titik leleh; konduktivitas — didefinisikan satu per satu sebelum dipakai, dan istilah yang mirip tetapi berlainan makna ditegaskan batasnya terhadap pokok tetangga di dalam bukti dan data mengenai hubungan ikatan dengan titik leleh, konduktivitas, dan. Notasi serta singkatan ditulis lengkap saat pertama kali muncul (nama besaran, simbol, dan satuannya bila ada), kemudian dipakai secara konsisten sampai akhir bab; lambang yang sama tidak dibiarkan bergeser arti antar subbab.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Rumus tumpuan subbab ini adalah pakem kelompok berikut: indeks Ashby balok ringan-kaku: E^1/2 / rho dimaksimalkan. Hubungan itu dipakai hanya setelah syarat pada data terpenuhi, bukan dihafal lepas dari konteks hubungan ikatan dengan titik leleh, konduktivitas, dan.</p>
-  <ul>
-    <li>Catat besaran yang diketahui dan yang ditanyakan pada hubungan ikatan dengan titik leleh, konduktivitas, dan, lengkap dengan satuan dan tandanya.</li>
-    <li>Tentukan kaidah dari pakem di atas yang syaratnya cocok dengan data; bila syaratnya tidak terpenuhi, kembali ke definisi pada label sebelumnya.</li>
-    <li>Ganti nilai ke dalam rumus selangkah demi selangkah — satu baris untuk satu operasi — supaya titik kekeliruan mudah dilacak.</li>
-    <li>Periksa hasil dengan taksiran kasar dan dengan memasukkannya kembali ke hubungan awal; hasil baru diterima bila kedua pemeriksaan itu lolos.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Contoh yang dikerjakan sampai tuntas memakai sebuah soal terstruktur tentang bukti dan data mengenai hubungan ikatan dengan titik leleh, konduktivitas, dan yang memuat hubungan ikatan dengan titik leleh: diketahui dan ditanyakan ditulis lebih dulu, pakem dislokasi bergerak mudah membuat logam lunak dan ulet diterapkan pada hubungan ikatan dengan titik leleh, konduktivitas, dan baris demi baris disertai alasan tiap langkah, dan hasil akhirnya ditafsirkan kembali ke bunyi soal — tidak berhenti pada angka.</p>
-  <ul>
-    <li>Soal tiruan: kerjakan kembali contoh dengan data pada hubungan ikatan dengan titik leleh diganti; selesaikan sebelum membuka pembahasan.</li>
-    <li>Soal ubahan: tukar besaran yang ditanyakan pada hubungan ikatan dengan titik leleh, konduktivitas, dan, lalu tunjukkan langkah mana yang berubah karenanya.</li>
-    <li>Soal penalaran: periksa pengerjaan teman yang disediakan di subbab ini, temukan baris pertamanya yang keliru, dan perbaiki dengan alasan tertulis.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Subbab ini hanya membahas pokok pada judulnya dalam bukti dan data mengenai hubungan ikatan dengan titik leleh, konduktivitas, dan. Ruang subbab sebelumnya ("Sejarah singkat pemahaman tentang hubungan ikatan dengan titik leleh, konduktivitas, dan") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Sejarah singkat pemahaman tentang hubungan ikatan dengan titik leleh, konduktivitas, dan" sebagai bekal masuk; tanpa bekal itu, hubungan ikatan dengan titik leleh, konduktivitas, dan kehilangan titik berangkatnya. Sebagai subbab penutup bab, pokok ini merangkum bekal bukti dan data mengenai hubungan ikatan dengan titik leleh, konduktivitas, dan untuk dipakai pada bab berikutnya, "Sejarah perkembangan pemahaman tentang kaca dan polimer amorf versus kristalin". Pada peta cabang Material dan Metalurgi, pokok ini bertumpu pada pakem sifat diturunkan dari struktur pada semua skala dan menjadi prasyarat membaca pakem lain dalam bab yang sama.</p>
-
-  <h4>Kesalahan umum</h4>
-  <p>Kekeliruan yang paling sering muncul pada hubungan ikatan dengan titik leleh, konduktivitas, dan ialah melompat ke hitungan sebelum memeriksa syarat kaidah yang dipakai (indeks Ashby balok ringan-kaku: E^1/2 / rho dimaksimalkan); hasilnya tampak rapi padahal tidak berlaku. Subbab ini menandai titik periksa syarat itu secara eksplisit dan menampilkan satu pengerjaan keliru yang lalu diperbaiki baris demi baris.</p>
-
-  </details>
-
 </details>
 
 <details>
-<summary><h2>Bab 13: Sejarah perkembangan pemahaman tentang kaca dan polimer amorf versus kristalin</h2></summary>
-
-<p><em>Konteks bab:</em> Bab ini merupakan satu rangkaian bahasan dalam buku "Atom, Ikatan, dan Kristal: Fondasi Semua Sifat Material" (Bidang Teknik Mesin, cabang Material dan Metalurgi, kelompok Ilmu dan Rekayasa Material). Isi bab bergerak melalui besaran penentu dan hubungan dasar kaca dan polimer amorf versus kristalin; Mekanisme kaca dan polimer amorf versus kristalin langkah demi langkah; Bukti, data, dan contoh pendukung kaca dan polimer amorf versus kristalin; Penerapan kaca dan polimer amorf versus kristalin pada kasus nyata. Uraian lengkapnya mengikuti Batas Cakupan buku yang tertulis pada awal berkas, dengan sejarah perkembangan pemahaman tentang kaca dan polimer amorf versus kristalin sebagai benang merah bahasannya.</p>
-
+<summary><h2>Bab 13: Energi Permukaan dan Pertumbuhan Kristal Awal</h2></summary>
+<p><strong>Catatan:</strong> Memahami pembentukan nukleus padat dari cairan serta perbedaan orientasi butir.</p>
   <details>
-  <summary><h3>A. Besaran penentu dan hubungan dasar kaca dan polimer amorf versus kristalin</h3></summary>
-
+  <summary><h3>A. Koordinasi tak lengkap pada atom permukaan</h3></summary>
+  <p><strong>Catatan:</strong> Fokus pemeriksaan subbab ini: Menjelaskan mengapa atom di permukaan bebas memiliki energi lebih tinggi dibanding atom di dalam bulk.</p>
   <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan kaca dan polimer amorf versus kristalin secara tepat dalam rangkaian sejarah perkembangan pemahaman tentang kaca dan polimer amorf versus kristalin. Pembaca dinyatakan tuntas bila sanggup memeriksa kewajaran hasil kaca dan menunjukkan letak kekeliruan pada pengerjaan yang sengaja dibuat menyimpang.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok besaran penentu dalam sejarah perkembangan pemahaman tentang kaca dan polimer amorf versus kristalin</li>
-    <li>Pokok hubungan dasar kaca pada subbab ini</li>
-    <li>Pokok polimer amorf versus kristalin pada subbab ini</li>
-    <li>Kerangka: Pareto front: material tereliminasi bila kalah di semua indeks; kerangka kerja terkait: ikatan logam tak terarah; ionik dan kovalen terarah</li>
-    <li>Fokus bahasan: batas penggunaannya di luar konteks bab ini</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Subbab ini membuka dengan menegaskan arti kaca dan polimer amorf versus kristalin sebagaimana dirumuskan pakem kelompok Ilmu dan Rekayasa Material: dislokasi bergerak mudah membuat logam lunak dan ulet. Unsur istilah yang menyusunnya (kaca; polimer amorf versus kristalin) diurai lebih dulu, sebab kekeliruan pada sejarah perkembangan pemahaman tentang kaca dan polimer amorf versus kristalin umumnya berawal dari istilah yang tertukar. Setiap lambang diperkenalkan bersama nama besaran dan satuannya, lalu dipertahankan maknanya sampai bab berakhir.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Kaidah hitung yang mengatur kaca dan polimer amorf versus kristalin diringkas oleh pakem kelompok berikut: peta Ashby membandingkan keluarga material sepintas. Subbab ini menurunkan kaidah itu dari definisi, lalu memakainya dalam prosedur baku berikut.</p>
-  <ul>
-    <li>Berangkat dari definisi kaca dan polimer amorf versus kristalin pada label sebelumnya, tuliskan hubungan yang menghubungkan besaran diketahui dengan yang ditanyakan.</li>
-    <li>Susun data ke bentuk yang diminta kaidah (samakan satuan, rapikan tanda, kelompokkan suku sejenis bila ada).</li>
-    <li>Jalankan prosedur baris demi baris; di setiap pergantian baris, sebutkan kaidah yang dipakai agar pengerjaan dapat diaudit.</li>
-    <li>Nilai hasil dengan dua cara: taksiran kewajaran dan pengerjaan balik dari jawaban menuju data awal.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Contoh terpandu pada subbab ini menuntaskan satu kasus kaca dari awal sampai akhir: rumusan soal, penerapan pakem indeks Ashby balok ringan-kaku: E^1/2 / rho dimaksimalkan pada kaca dan polimer amorf versus kristalin, sampai penafsiran hasil — setiap baris hitungan diberi keterangan kaidah yang sedang dipakai.</p>
-  <ul>
-    <li>Kerjakan soal dengan pola contoh tetapi data kaca yang baru; kunci hanya memuat hasil akhir, jadi langkah harus ditulis lengkap.</li>
-    <li>Buat satu soal setara tentang kaca dan polimer amorf versus kristalin dari konteks bab ini, tukarkan dengan pembaca lain, dan nilai pengerjaannya memakai daftar periksa subbab ini.</li>
-    <li>Tutup subbab dengan satu soal campuran yang memadukan subbab ini dengan subbab sebelumnya dalam bab yang sama.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Subbab ini hanya membahas pokok pada judulnya dalam sejarah perkembangan pemahaman tentang kaca dan polimer amorf versus kristalin. Ruang subbab berikutnya ("Mekanisme kaca dan polimer amorf versus kristalin langkah demi langkah") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Sebagai subbab pembuka, kaca dan polimer amorf versus kristalin meletakkan bekal bagi seluruh rangkaian sejarah perkembangan pemahaman tentang kaca dan polimer amorf versus kristalin. Ke depan, hasilnya diteruskan ke "Mekanisme kaca dan polimer amorf versus kristalin langkah demi langkah", yang memakai pokok ini sebagai langkah awal pengerjaannya. Kedudukan subbab ini pada cabang Material dan Metalurgi ditopang oleh pakem struktur BCC, FCC, HCP memberi sifat mekanik berbeda; dari simpul itulah jalur belajar diteruskan ke pokok lain yang memakai hasil kaca dan polimer amorf versus kristalin sebagai bahan mentahnya.</p>
-
-  <h4>Kesalahan umum</h4>
-  <p>Notasi pada kaca dan polimer amorf versus kristalin rawan disalahbaca ketika lambang yang sama dipakai untuk dua makna berbeda saat konteksnya bergeser di dalam sejarah perkembangan pemahaman tentang kaca dan polimer amorf versus kristalin. Subbab ini menegaskan kembali arti tiap lambang saat pertama muncul, menekankan pakem peta Ashby membandingkan keluarga material sepintas, dan menutup dengan daftar kekeliruan tulis yang wajib dihindari pembaca.</p>
-
+  <h4>Tujuan</h4><p>Menjelaskan mengapa atom di permukaan bebas memiliki energi lebih tinggi dibanding atom di dalam bulk.</p>
+  <h4>Poin bahasan</h4><p>Ikatan terputus di satu sisi menciptakan energi bebas permukaan gamma_s (J/m²). (Askeland &amp; Wright, 2016)</p>
+  <h4>Definisi &amp; notasi</h4><p>Makin kuat ikatan primer, makin besar energi permukaan padatannya.</p>
+  <h4>Rumus &amp; prosedur</h4><p>Gunakan konsep peminimalan energi permukaan untuk memahami mengapa tetesan cair membulat dan serbuk kecil cepat menyinter.</p>
+  <h4>Contoh &amp; latihan</h4><p>Emas dan tungsten memiliki energi permukaan logam jauh lebih tinggi daripada polimer PTFE sehingga cairan logam sulit membasahi cetakan keramik tertentu. Sebutkan satu dampak praktisnya pada penyolderan PCB.</p>
+  <h4>Batas Cakupan</h4><p>Kinetika nukleasi penuh dibahas di Metalurgi Fisik.</p>
+  <h4>Keterkaitan</h4><p>Pengantar menuju batas butir Buku 03.</p>
+  <h4>Kesalahan umum</h4><p>Mengira energi atom permukaan sama persis dengan atom di tengah kristal.</p>
   </details>
-
   <details>
-  <summary><h3>B. Mekanisme kaca dan polimer amorf versus kristalin langkah demi langkah</h3></summary>
-
+  <summary><h3>B. Nukleasi homogen dan heterogen singkat</h3></summary>
+  <p><strong>Catatan:</strong> Fokus pemeriksaan subbab ini: Membedakan pembentukan inti kristal di dalam cairan murni dari inti yang tumbuh di dinding cetakan.</p>
   <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan kaca dan polimer amorf versus kristalin secara tepat dalam rangkaian sejarah perkembangan pemahaman tentang kaca dan polimer amorf versus kristalin. Keberhasilan subbab ini tampak ketika pembaca mengerjakan ulang pokok kaca tanpa membuka contoh dan mampu menyebutkan syarat yang membuat pengerjaannya sah.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok mekanisme kaca dalam sejarah perkembangan pemahaman tentang kaca dan polimer amorf versus kristalin</li>
-    <li>Pokok polimer amorf versus kristalin langkah demi langkah pada subbab ini</li>
-    <li>Kerangka: ikatan logam tak terarah; ionik dan kovalen terarah; dimensi hitung terkait: sifat diturunkan dari struktur pada semua skala</li>
-    <li>Fokus bahasan: penerapannya pada contoh dalam bab yang sama</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Definisi kerja yang dipakai sejak subbab ini: kaca dan polimer amorf versus kristalin dipahami mengikuti pakem kelompok Ilmu dan Rekayasa Material — Pareto front: material tereliminasi bila kalah di semua indeks. Istilah penyusunnya — kaca; polimer amorf versus kristalin — didefinisikan satu per satu sebelum dipakai, dan istilah yang mirip tetapi berlainan makna ditegaskan batasnya terhadap pokok tetangga di dalam sejarah perkembangan pemahaman tentang kaca dan polimer amorf versus kristalin. Notasi serta singkatan ditulis lengkap saat pertama kali muncul (nama besaran, simbol, dan satuannya bila ada), kemudian dipakai secara konsisten sampai akhir bab; lambang yang sama tidak dibiarkan bergeser arti antar subbab.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Prosedur pada kaca dan polimer amorf versus kristalin bertumpu pada pakem kelompok ini: struktur BCC, FCC, HCP memberi sifat mekanik berbeda. Setiap pemakaiannya ditulis sebagai urutan langkah yang dapat diperiksa ulang oleh pembaca lain.</p>
-  <ul>
-    <li>Tulis ulang soal kaca dan polimer amorf versus kristalin dengan kalimat sendiri: apa datanya, apa yang dicari.</li>
-    <li>Periksa syarat berlakunya pakem pada data tersebut dan tuliskan alasan pemilihan kaidahnya di tepi pengerjaan.</li>
-    <li>Kerjakan substitusi tahap demi tahap tanpa melompat baris, jaga konsistensi satuan dan tanda pada setiap baris.</li>
-    <li>Tutup dengan uji balik: cocokkan hasil terhadap taksiran awal dan terhadap bunyi pertanyaan semula.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Satu contoh penuh membuka subbab ini: dari situasi sejarah perkembangan pemahaman tentang kaca dan polimer amorf versus kristalin diambil kasus yang memuat kaca, lalu kaca dan polimer amorf versus kristalin dikerjakan mengikuti pakem indeks Ashby balok ringan-kaku: E^1/2 / rho dimaksimalkan sampai diperoleh hasil yang ditafsirkan maknanya dalam situasi tersebut.</p>
-  <ul>
-    <li>Latihan meniru: selesaikan kasus sejajar dengan mengganti data kaca dari contoh, tanpa mengubah urutan langkahnya.</li>
-    <li>Latihan mengubah: susun ulang kasusnya sehingga kaca dan polimer amorf versus kristalin harus dimulai dari besaran yang berbeda, dan jelaskan penyesuaian langkahnya.</li>
-    <li>Latihan menilai: bandingkan dua pengerjaan yang sama-sama sampai ke jawaban; tentukan mana yang alasannya sah dan tulis dasar penilaiannya.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Ruang lingkup subbab ini ialah pokok judulnya di dalam sejarah perkembangan pemahaman tentang kaca dan polimer amorf versus kristalin. Ruang subbab sebelumnya ("Besaran penentu dan hubungan dasar kaca dan polimer amorf versus kristalin") dan subbab berikutnya ("Bukti, data, dan contoh pendukung kaca dan polimer amorf versus kristalin") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Besaran penentu dan hubungan dasar kaca dan polimer amorf versus kristalin" sebagai bekal masuk; tanpa bekal itu, kaca dan polimer amorf versus kristalin kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Bukti, data, dan contoh pendukung kaca dan polimer amorf versus kristalin", yang memakai pokok ini sebagai langkah awal pengerjaannya. Dalam susunan cabang Material dan Metalurgi, subbab ini menempati simpul yang menghubungkan sejarah perkembangan pemahaman tentang kaca dan polimer amorf versus kristalin dengan pakem peta Ashby membandingkan keluarga material sepintas; menguasainya membuat pakem-pakem tetangga dalam bab ini terbaca sebagai satu kesatuan.</p>
-
-  <h4>Kesalahan umum</h4>
-  <p>Pada kaca dan polimer amorf versus kristalin, kekeliruan khas pembaca adalah tertukar antara kaca dan polimer amorf versus kristalin, serta lalai menuliskan satuan atau tanda pada hasil antara. Karena itu subbab ini meletakkan dua pengerjaan berdampingan — yang keliru dan yang benar — dan meminta pembaca menemukan baris pertama yang menyimpang sebelum membaca perbaikannya.</p>
-
+  <h4>Tujuan</h4><p>Membedakan pembentukan inti kristal di dalam cairan murni dari inti yang tumbuh di dinding cetakan.</p>
+  <h4>Poin bahasan</h4><p>Dinding cetakan dan partikel inokulan menurunkan hambatan energi nukleasi secara drastis. (Callister &amp; Rethwisch, 2018)</p>
+  <h4>Definisi &amp; notasi</h4><p>Pendinginan cepat menciptakan banyak inti sehingga ukuran butir akhir menjadi halus.</p>
+  <h4>Rumus &amp; prosedur</h4><p>Gunakan inokulan atau pendinginan cepat bila menginginkan struktur butir logam yang lebih halus dan kuat.</p>
+  <h4>Contoh &amp; latihan</h4><p>Butir kolom panjang tumbuh dari dinding cetakan dingin mengarah ke tengah ingot, sementara inti tengah lebih seragam (equiaxed). Jelaskan manfaat penambahan butir halus pada baja.</p>
+  <h4>Batas Cakupan</h4><p>Rumus jari-jari kritis r* diulas mendalam di Metalurgi Fisik.</p>
+  <h4>Keterkaitan</h4><p>Menghubungkan pemrosesan cair ke struktur butir.</p>
+  <h4>Kesalahan umum</h4><p>Menganggap seluruh balok logam cor membeku serentak menjadi satu butir seragam.</p>
   </details>
-
   <details>
-  <summary><h3>C. Bukti, data, dan contoh pendukung kaca dan polimer amorf versus kristalin</h3></summary>
-
+  <summary><h3>C. Anisotropi sifat kristal tunggal</h3></summary>
+  <p><strong>Catatan:</strong> Fokus pemeriksaan subbab ini: Menunjukkan perbedaan modulus elastisitas dan kecepatan suara menurut arah sumbu kristalografi.</p>
   <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan kaca dan polimer amorf versus kristalin secara tepat dalam rangkaian sejarah perkembangan pemahaman tentang kaca dan polimer amorf versus kristalin. Pembaca dinyatakan tuntas bila sanggup memeriksa kewajaran hasil kaca dan menunjukkan letak kekeliruan pada pengerjaan yang sengaja dibuat menyimpang.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok bukti dalam sejarah perkembangan pemahaman tentang kaca dan polimer amorf versus kristalin</li>
-    <li>Pokok data pada subbab ini</li>
-    <li>Pokok dan contoh pendukung kaca pada subbab ini</li>
-    <li>Kerangka: ikatan logam tak terarah; ionik dan kovalen terarah; dimensi hitung terkait: dislokasi bergerak mudah membuat logam lunak dan ulet</li>
-    <li>Fokus bahasan: cara memeriksa kebenaran hasil pada pokok ini</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Definisi kerja yang dipakai sejak subbab ini: kaca dan polimer amorf versus kristalin dipahami mengikuti pakem kelompok Ilmu dan Rekayasa Material — struktur BCC, FCC, HCP memberi sifat mekanik berbeda. Pembaca dikenalkan pada kosakata pokoknya — kaca; polimer amorf versus kristalin — beserta notasi penulisannya sebelum masuk ke pengerjaan. Bila satu lambang muncul dalam dua konteks di sejarah perkembangan pemahaman tentang kaca dan polimer amorf versus kristalin, perbedaannya ditandai secara eksplisit agar tidak terbawa keliru ke subbab berikutnya.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Prosedur pada kaca dan polimer amorf versus kristalin bertumpu pada pakem kelompok ini: Pareto front: material tereliminasi bila kalah di semua indeks. Setiap pemakaiannya ditulis sebagai urutan langkah yang dapat diperiksa ulang oleh pembaca lain.</p>
-  <ul>
-    <li>Tulis ulang soal kaca dan polimer amorf versus kristalin dengan kalimat sendiri: apa datanya, apa yang dicari.</li>
-    <li>Periksa syarat berlakunya pakem pada data tersebut dan tuliskan alasan pemilihan kaidahnya di tepi pengerjaan.</li>
-    <li>Kerjakan substitusi tahap demi tahap tanpa melompat baris, jaga konsistensi satuan dan tanda pada setiap baris.</li>
-    <li>Tutup dengan uji balik: cocokkan hasil terhadap taksiran awal dan terhadap bunyi pertanyaan semula.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Satu contoh penuh membuka subbab ini: dari situasi sejarah perkembangan pemahaman tentang kaca dan polimer amorf versus kristalin diambil kasus yang memuat kaca, lalu kaca dan polimer amorf versus kristalin dikerjakan mengikuti pakem ikatan logam tak terarah; ionik dan kovalen terarah sampai diperoleh hasil yang ditafsirkan maknanya dalam situasi tersebut.</p>
-  <ul>
-    <li>Latihan meniru: selesaikan kasus sejajar dengan mengganti data kaca dari contoh, tanpa mengubah urutan langkahnya.</li>
-    <li>Latihan mengubah: susun ulang kasusnya sehingga kaca dan polimer amorf versus kristalin harus dimulai dari besaran yang berbeda, dan jelaskan penyesuaian langkahnya.</li>
-    <li>Latihan menilai: bandingkan dua pengerjaan yang sama-sama sampai ke jawaban; tentukan mana yang alasannya sah dan tulis dasar penilaiannya.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Subbab ini hanya membahas pokok pada judulnya dalam sejarah perkembangan pemahaman tentang kaca dan polimer amorf versus kristalin. Ruang subbab sebelumnya ("Mekanisme kaca dan polimer amorf versus kristalin langkah demi langkah") dan subbab berikutnya ("Penerapan kaca dan polimer amorf versus kristalin pada kasus nyata") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Mekanisme kaca dan polimer amorf versus kristalin langkah demi langkah" sebagai bekal masuk; tanpa bekal itu, kaca dan polimer amorf versus kristalin kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Penerapan kaca dan polimer amorf versus kristalin pada kasus nyata", yang memakai pokok ini sebagai langkah awal pengerjaannya. Dalam susunan cabang Material dan Metalurgi, subbab ini menempati simpul yang menghubungkan sejarah perkembangan pemahaman tentang kaca dan polimer amorf versus kristalin dengan pakem peta Ashby membandingkan keluarga material sepintas; menguasainya membuat pakem-pakem tetangga dalam bab ini terbaca sebagai satu kesatuan.</p>
-
+  <h4>Tujuan</h4><p>Menunjukkan perbedaan modulus elastisitas dan kecepatan suara menurut arah sumbu kristalografi.</p>
+  <h4>Poin bahasan</h4><p>Meski kisi kubik tampak simetris, jarak antaratom berbeda tajam antara arah [100] dan [111]. (Callister &amp; Rethwisch, 2018)</p>
+  <h4>Definisi &amp; notasi</h4><p>Contoh besi BCC: E_[100] ≈ 125 GPa vs E_[111] ≈ 273 GPa (lebih dari 2× lipat!).</p>
+  <h4>Rumus &amp; prosedur</h4><p>Manfaatkan orientasi teratur saat menumbuhkan bilah turbin kristal tunggal demi ketahanan rangkak terbaik.</p>
+  <h4>Contoh &amp; latihan</h4><p>Wafer silikon dipotong pada orientasi (100) atau (111) agar mudah dibelah rata sepanjang bidang belah serta mengoptimalkan sifat transistor! Sebutkan perbedaan tembaga tunggal vs polikristalin.</p>
+  <h4>Batas Cakupan</h4><p>Matriks kekakuan elastis tensor C_ij berada pada tingkat lanjut.</p>
+  <h4>Keterkaitan</h4><p>Melengkapi Bab 5C.</p>
+  <h4>Kesalahan umum</h4><p>Menganggap semua kristal kubik otomatis bersifat elastis isotropik.</p>
   </details>
-
   <details>
-  <summary><h3>D. Penerapan kaca dan polimer amorf versus kristalin pada kasus nyata</h3></summary>
-
+  <summary><h3>D. Tekstur kristalografi akibat pengerolan</h3></summary>
+  <p><strong>Catatan:</strong> Fokus pemeriksaan subbab ini: Menjelaskan bagaimana proses rol atau penarikan kawat menyelaraskan arah butir ke satu preferensi.</p>
   <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan kaca dan polimer amorf versus kristalin secara tepat dalam rangkaian sejarah perkembangan pemahaman tentang kaca dan polimer amorf versus kristalin. Tujuan ini terukur dari langkah tertulis yang lengkap pada soal setara mengenai kaca — bukan dari jawaban akhir yang ditebak tanpa alasan.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok penerapan kaca dalam sejarah perkembangan pemahaman tentang kaca dan polimer amorf versus kristalin</li>
-    <li>Pokok polimer amorf versus kristalin pada kasus nyata pada subbab ini</li>
-    <li>Kerangka: ikatan logam tak terarah; ionik dan kovalen terarah; kerangka kerja terkait: peta Ashby membandingkan keluarga material sepintas</li>
-    <li>Fokus bahasan: penerapannya pada contoh dalam bab yang sama</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Subbab ini membuka dengan menegaskan arti kaca dan polimer amorf versus kristalin sebagaimana dirumuskan pakem kelompok Ilmu dan Rekayasa Material: peta Ashby membandingkan keluarga material sepintas. Istilah penyusunnya — kaca; polimer amorf versus kristalin — didefinisikan satu per satu sebelum dipakai, dan istilah yang mirip tetapi berlainan makna ditegaskan batasnya terhadap pokok tetangga di dalam sejarah perkembangan pemahaman tentang kaca dan polimer amorf versus kristalin. Notasi serta singkatan ditulis lengkap saat pertama kali muncul (nama besaran, simbol, dan satuannya bila ada), kemudian dipakai secara konsisten sampai akhir bab; lambang yang sama tidak dibiarkan bergeser arti antar subbab.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Kaidah hitung yang mengatur kaca dan polimer amorf versus kristalin diringkas oleh pakem kelompok berikut: sifat diturunkan dari struktur pada semua skala. Subbab ini menurunkan kaidah itu dari definisi, lalu memakainya dalam prosedur baku berikut.</p>
-  <ul>
-    <li>Berangkat dari definisi kaca dan polimer amorf versus kristalin pada label sebelumnya, tuliskan hubungan yang menghubungkan besaran diketahui dengan yang ditanyakan.</li>
-    <li>Susun data ke bentuk yang diminta kaidah (samakan satuan, rapikan tanda, kelompokkan suku sejenis bila ada).</li>
-    <li>Jalankan prosedur baris demi baris; di setiap pergantian baris, sebutkan kaidah yang dipakai agar pengerjaan dapat diaudit.</li>
-    <li>Nilai hasil dengan dua cara: taksiran kewajaran dan pengerjaan balik dari jawaban menuju data awal.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Contoh terpandu pada subbab ini menuntaskan satu kasus kaca dari awal sampai akhir: rumusan soal, penerapan pakem dislokasi bergerak mudah membuat logam lunak dan ulet pada kaca dan polimer amorf versus kristalin, sampai penafsiran hasil — setiap baris hitungan diberi keterangan kaidah yang sedang dipakai.</p>
-  <ul>
-    <li>Kerjakan soal dengan pola contoh tetapi data kaca yang baru; kunci hanya memuat hasil akhir, jadi langkah harus ditulis lengkap.</li>
-    <li>Buat satu soal setara tentang kaca dan polimer amorf versus kristalin dari konteks bab ini, tukarkan dengan pembaca lain, dan nilai pengerjaannya memakai daftar periksa subbab ini.</li>
-    <li>Tutup subbab dengan satu soal campuran yang memadukan subbab ini dengan subbab sebelumnya dalam bab yang sama.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Di sini sejarah perkembangan pemahaman tentang kaca dan polimer amorf versus kristalin dibatasi pada pokok judul subbab ini saja. Ruang subbab sebelumnya ("Bukti, data, dan contoh pendukung kaca dan polimer amorf versus kristalin") dan subbab berikutnya ("Sejarah singkat pemahaman tentang kaca dan polimer amorf versus kristalin") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Bukti, data, dan contoh pendukung kaca dan polimer amorf versus kristalin" sebagai bekal masuk; tanpa bekal itu, kaca dan polimer amorf versus kristalin kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Sejarah singkat pemahaman tentang kaca dan polimer amorf versus kristalin", yang memakai pokok ini sebagai langkah awal pengerjaannya. Kedudukan subbab ini pada cabang Material dan Metalurgi ditopang oleh pakem struktur BCC, FCC, HCP memberi sifat mekanik berbeda; dari simpul itulah jalur belajar diteruskan ke pokok lain yang memakai hasil kaca dan polimer amorf versus kristalin sebagai bahan mentahnya.</p>
-
-  <h4>Kesalahan umum</h4>
-  <p>Notasi pada kaca dan polimer amorf versus kristalin rawan disalahbaca ketika lambang yang sama dipakai untuk dua makna berbeda saat konteksnya bergeser di dalam sejarah perkembangan pemahaman tentang kaca dan polimer amorf versus kristalin. Subbab ini menegaskan kembali arti tiap lambang saat pertama muncul, menekankan pakem sifat diturunkan dari struktur pada semua skala, dan menutup dengan daftar kekeliruan tulis yang wajib dihindari pembaca.</p>
-
+  <h4>Tujuan</h4><p>Menjelaskan bagaimana proses rol atau penarikan kawat menyelaraskan arah butir ke satu preferensi.</p>
+  <h4>Poin bahasan</h4><p>Orientasi butir terarah (preferred orientation) memicu sifat sedikit berbeda sejajar vs melintang arah rol. (Askeland &amp; Wright, 2016)</p>
+  <h4>Definisi &amp; notasi</h4><p>Lembaran logam tertekstur menghasilkan gejala 'earing' saat dicetak tarik dalam (deep drawing).</p>
+  <h4>Rumus &amp; prosedur</h4><p>Lakukan anil rekristalisasi bila diinginkan sifat merata sebelum proses pembentukan kompleks.</p>
+  <h4>Contoh &amp; latihan</h4><p>Baja silikon berorientasi butir untuk inti transformator sengaja diberi tekstur agar arah magnetisasi termudahnya sejajar jalur fluks magnet! Jelaskan keuntungannya bagi efisiensi listrik.</p>
+  <h4>Batas Cakupan</h4><p>Representasi pole figure penuh di luar cakupan pengantar.</p>
+  <h4>Keterkaitan</h4><p>Menunjukkan dampak nyata proses ke sifat kristal.</p>
+  <h4>Kesalahan umum</h4><p>Menganggap sifat pelat baja hasil cold-rolling identik ke segala sudut.</p>
   </details>
-
   <details>
-  <summary><h3>E. Sejarah singkat pemahaman tentang kaca dan polimer amorf versus kristalin</h3></summary>
-
+  <summary><h3>E. Menyiapkan pemahaman batas butir</h3></summary>
+  <p><strong>Catatan:</strong> Fokus pemeriksaan subbab ini: Menghubungkan pertemuan dua kristal berbeda orientasi menuju konsep cacat bidang Buku 03.</p>
   <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan kaca dan polimer amorf versus kristalin secara tepat dalam rangkaian sejarah perkembangan pemahaman tentang kaca dan polimer amorf versus kristalin. Tujuan ini terukur dari langkah tertulis yang lengkap pada soal setara mengenai kaca — bukan dari jawaban akhir yang ditebak tanpa alasan.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok sejarah singkat pemahaman tentang kaca dalam sejarah perkembangan pemahaman tentang kaca dan polimer amorf versus kristalin</li>
-    <li>Pokok polimer amorf versus kristalin pada subbab ini</li>
-    <li>Kerangka: indeks Ashby balok ringan-kaku: E^1/2 / rho dimaksimalkan; dimensi hitung terkait: Pareto front: material tereliminasi bila kalah di semua indeks</li>
-    <li>Fokus bahasan: kesalahan tafsir yang paling sering muncul pada pokok ini</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Definisi kerja yang dipakai sejak subbab ini: kaca dan polimer amorf versus kristalin dipahami mengikuti pakem kelompok Ilmu dan Rekayasa Material — Pareto front: material tereliminasi bila kalah di semua indeks. Unsur istilah yang menyusunnya (kaca; polimer amorf versus kristalin) diurai lebih dulu, sebab kekeliruan pada sejarah perkembangan pemahaman tentang kaca dan polimer amorf versus kristalin umumnya berawal dari istilah yang tertukar. Setiap lambang diperkenalkan bersama nama besaran dan satuannya, lalu dipertahankan maknanya sampai bab berakhir.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Prosedur pada kaca dan polimer amorf versus kristalin bertumpu pada pakem kelompok ini: ikatan logam tak terarah; ionik dan kovalen terarah. Setiap pemakaiannya ditulis sebagai urutan langkah yang dapat diperiksa ulang oleh pembaca lain.</p>
-  <ul>
-    <li>Tulis ulang soal kaca dan polimer amorf versus kristalin dengan kalimat sendiri: apa datanya, apa yang dicari.</li>
-    <li>Periksa syarat berlakunya pakem pada data tersebut dan tuliskan alasan pemilihan kaidahnya di tepi pengerjaan.</li>
-    <li>Kerjakan substitusi tahap demi tahap tanpa melompat baris, jaga konsistensi satuan dan tanda pada setiap baris.</li>
-    <li>Tutup dengan uji balik: cocokkan hasil terhadap taksiran awal dan terhadap bunyi pertanyaan semula.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Satu contoh penuh membuka subbab ini: dari situasi sejarah perkembangan pemahaman tentang kaca dan polimer amorf versus kristalin diambil kasus yang memuat kaca, lalu kaca dan polimer amorf versus kristalin dikerjakan mengikuti pakem peta Ashby membandingkan keluarga material sepintas sampai diperoleh hasil yang ditafsirkan maknanya dalam situasi tersebut.</p>
-  <ul>
-    <li>Latihan meniru: selesaikan kasus sejajar dengan mengganti data kaca dari contoh, tanpa mengubah urutan langkahnya.</li>
-    <li>Latihan mengubah: susun ulang kasusnya sehingga kaca dan polimer amorf versus kristalin harus dimulai dari besaran yang berbeda, dan jelaskan penyesuaian langkahnya.</li>
-    <li>Latihan menilai: bandingkan dua pengerjaan yang sama-sama sampai ke jawaban; tentukan mana yang alasannya sah dan tulis dasar penilaiannya.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Di sini sejarah perkembangan pemahaman tentang kaca dan polimer amorf versus kristalin dibatasi pada pokok judul subbab ini saja. Ruang subbab sebelumnya ("Penerapan kaca dan polimer amorf versus kristalin pada kasus nyata") dan subbab berikutnya ("Sintesis sementara mengenai kaca dan polimer amorf versus kristalin") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Penerapan kaca dan polimer amorf versus kristalin pada kasus nyata" sebagai bekal masuk; tanpa bekal itu, kaca dan polimer amorf versus kristalin kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Sintesis sementara mengenai kaca dan polimer amorf versus kristalin", yang memakai pokok ini sebagai langkah awal pengerjaannya. Dalam susunan cabang Material dan Metalurgi, subbab ini menempati simpul yang menghubungkan sejarah perkembangan pemahaman tentang kaca dan polimer amorf versus kristalin dengan pakem dislokasi bergerak mudah membuat logam lunak dan ulet; menguasainya membuat pakem-pakem tetangga dalam bab ini terbaca sebagai satu kesatuan.</p>
-
+  <h4>Tujuan</h4><p>Menghubungkan pertemuan dua kristal berbeda orientasi menuju konsep cacat bidang Buku 03.</p>
+  <h4>Poin bahasan</h4><p>Area transisi atom tak teratur selebar beberapa atom disebut batas butir. (Hull &amp; Bacon, 2011)</p>
+  <h4>Definisi &amp; notasi</h4><p>Atom di batas butir berenergi lebih tinggi sehingga lebih cepat terkikis etsa kimia saat uji mikroskop.</p>
+  <h4>Rumus &amp; prosedur</h4><p>Gunakan konsep perbedaan orientasi untuk memahami mengapa batas butir menghalangi gerakan dislokasi.</p>
+  <h4>Contoh &amp; latihan</h4><p>Saat mengamati sampel baja teretsa di mikroskop optik, garis gelap yang memisahkan bidang-bidang terang adalah batas butir yang lebih terkorosi! Sebutkan pengaruh memperkecil ukuran butir terhadap kekuatan.</p>
+  <h4>Batas Cakupan</h4><p>Detail mekanisme Hall-Petch diulas pada Buku 03.</p>
+  <h4>Keterkaitan</h4><p>Jembatan akhir bagian kristalografi.</p>
+  <h4>Kesalahan umum</h4><p>Mengira garis batas butir adalah retakan terbuka.</p>
   </details>
-
-  <details>
-  <summary><h3>F. Sintesis sementara mengenai kaca dan polimer amorf versus kristalin</h3></summary>
-
-  <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan kaca dan polimer amorf versus kristalin secara tepat dalam rangkaian sejarah perkembangan pemahaman tentang kaca dan polimer amorf versus kristalin. Keberhasilan subbab ini tampak ketika pembaca mengerjakan ulang pokok kaca tanpa membuka contoh dan mampu menyebutkan syarat yang membuat pengerjaannya sah.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok sintesis sementara mengenai kaca dalam sejarah perkembangan pemahaman tentang kaca dan polimer amorf versus kristalin</li>
-    <li>Pokok polimer amorf versus kristalin pada subbab ini</li>
-    <li>Kerangka: sifat diturunkan dari struktur pada semua skala; kerangka kerja terkait: Pareto front: material tereliminasi bila kalah di semua indeks</li>
-    <li>Fokus bahasan: batas penggunaannya di luar konteks bab ini</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Subbab ini membuka dengan menegaskan arti kaca dan polimer amorf versus kristalin sebagaimana dirumuskan pakem kelompok Ilmu dan Rekayasa Material: ikatan logam tak terarah; ionik dan kovalen terarah. Pembaca dikenalkan pada kosakata pokoknya — kaca; polimer amorf versus kristalin — beserta notasi penulisannya sebelum masuk ke pengerjaan. Bila satu lambang muncul dalam dua konteks di sejarah perkembangan pemahaman tentang kaca dan polimer amorf versus kristalin, perbedaannya ditandai secara eksplisit agar tidak terbawa keliru ke subbab berikutnya.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Kaidah hitung yang mengatur kaca dan polimer amorf versus kristalin diringkas oleh pakem kelompok berikut: peta Ashby membandingkan keluarga material sepintas. Subbab ini menurunkan kaidah itu dari definisi, lalu memakainya dalam prosedur baku berikut.</p>
-  <ul>
-    <li>Berangkat dari definisi kaca dan polimer amorf versus kristalin pada label sebelumnya, tuliskan hubungan yang menghubungkan besaran diketahui dengan yang ditanyakan.</li>
-    <li>Susun data ke bentuk yang diminta kaidah (samakan satuan, rapikan tanda, kelompokkan suku sejenis bila ada).</li>
-    <li>Jalankan prosedur baris demi baris; di setiap pergantian baris, sebutkan kaidah yang dipakai agar pengerjaan dapat diaudit.</li>
-    <li>Nilai hasil dengan dua cara: taksiran kewajaran dan pengerjaan balik dari jawaban menuju data awal.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Contoh terpandu pada subbab ini menuntaskan satu kasus kaca dari awal sampai akhir: rumusan soal, penerapan pakem indeks Ashby balok ringan-kaku: E^1/2 / rho dimaksimalkan pada kaca dan polimer amorf versus kristalin, sampai penafsiran hasil — setiap baris hitungan diberi keterangan kaidah yang sedang dipakai.</p>
-  <ul>
-    <li>Kerjakan soal dengan pola contoh tetapi data kaca yang baru; kunci hanya memuat hasil akhir, jadi langkah harus ditulis lengkap.</li>
-    <li>Buat satu soal setara tentang kaca dan polimer amorf versus kristalin dari konteks bab ini, tukarkan dengan pembaca lain, dan nilai pengerjaannya memakai daftar periksa subbab ini.</li>
-    <li>Tutup subbab dengan satu soal campuran yang memadukan subbab ini dengan subbab sebelumnya dalam bab yang sama.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Di sini sejarah perkembangan pemahaman tentang kaca dan polimer amorf versus kristalin dibatasi pada pokok judul subbab ini saja. Ruang subbab sebelumnya ("Sejarah singkat pemahaman tentang kaca dan polimer amorf versus kristalin") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Sejarah singkat pemahaman tentang kaca dan polimer amorf versus kristalin" sebagai bekal masuk; tanpa bekal itu, kaca dan polimer amorf versus kristalin kehilangan titik berangkatnya. Sebagai subbab penutup bab, pokok ini merangkum bekal sejarah perkembangan pemahaman tentang kaca dan polimer amorf versus kristalin untuk dipakai pada bab berikutnya, "Bukti dan data mengenai parameter kisi dan densitas teoritis". Kedudukan subbab ini pada cabang Material dan Metalurgi ditopang oleh pakem dislokasi bergerak mudah membuat logam lunak dan ulet; dari simpul itulah jalur belajar diteruskan ke pokok lain yang memakai hasil kaca dan polimer amorf versus kristalin sebagai bahan mentahnya.</p>
-
-  </details>
-
 </details>
 
 <details>
-<summary><h2>Bab 14: Bukti dan data mengenai parameter kisi dan densitas teoritis</h2></summary>
-
-<p><em>Konteks bab:</em> Bab ini berada dalam buku "Atom, Ikatan, dan Kristal: Fondasi Semua Sifat Material" (Bidang Teknik Mesin, cabang Material dan Metalurgi, kelompok Ilmu dan Rekayasa Material). Isi bab bergerak melalui besaran penentu dan hubungan dasar parameter kisi dan densitas teoritis; Mekanisme parameter kisi dan densitas teoritis langkah demi langkah; Salah tafsir yang lazim mengenai parameter kisi dan densitas teoritis; Pertanyaan terbuka terkait parameter kisi dan densitas teoritis. Uraian lengkapnya mengikuti Batas Cakupan buku yang tertulis pada awal berkas, dengan bukti dan data mengenai parameter kisi dan densitas teoritis sebagai benang merah bahasannya.</p>
-
+<summary><h2>Bab 14: Perbandingan Struktur Empat Kelas Material</h2></summary>
+<p><strong>Catatan:</strong> Menyandingkan keteraturan atom, kepadatan, dan sifat fisis logam, keramik, polimer, dan semikonduktor.</p>
   <details>
-  <summary><h3>A. Besaran penentu dan hubungan dasar parameter kisi dan densitas teoritis</h3></summary>
-
+  <summary><h3>A. Kepadatan pengepakan dan jarak ikat</h3></summary>
+  <p><strong>Catatan:</strong> Fokus pemeriksaan subbab ini: Membandingkan nilai APF dari kristal logam (0,68-0,74) terhadap keramik kovalen (0,34) dan polimer.</p>
   <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan parameter kisi dan densitas teoritis secara tepat dalam rangkaian bukti dan data mengenai parameter kisi dan densitas teoritis. Pembaca dinyatakan tuntas bila sanggup memeriksa kewajaran hasil parameter kisi dan menunjukkan letak kekeliruan pada pengerjaan yang sengaja dibuat menyimpang.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok besaran penentu dalam bukti dan data mengenai parameter kisi dan densitas teoritis</li>
-    <li>Pokok hubungan dasar parameter kisi pada subbab ini</li>
-    <li>Pokok densitas teoritis pada subbab ini</li>
-    <li>Kerangka: Pareto front: material tereliminasi bila kalah di semua indeks; kerangka kerja terkait: dislokasi bergerak mudah membuat logam lunak dan ulet</li>
-    <li>Fokus bahasan: kesalahan tafsir yang paling sering muncul pada pokok ini</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Pengertian pokok yang dikunci di subbab ini ialah parameter kisi dan densitas teoritis, dibaca persis dalam pakem kelompok Ilmu dan Rekayasa Material: peta Ashby membandingkan keluarga material sepintas. Unsur istilah yang menyusunnya (parameter kisi; densitas teoritis) diurai lebih dulu, sebab kekeliruan pada bukti dan data mengenai parameter kisi dan densitas teoritis umumnya berawal dari istilah yang tertukar. Setiap lambang diperkenalkan bersama nama besaran dan satuannya, lalu dipertahankan maknanya sampai bab berakhir.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Rumus tumpuan subbab ini adalah pakem kelompok berikut: ikatan logam tak terarah; ionik dan kovalen terarah. Hubungan itu dipakai hanya setelah syarat pada data terpenuhi, bukan dihafal lepas dari konteks parameter kisi dan densitas teoritis.</p>
-  <ul>
-    <li>Catat besaran yang diketahui dan yang ditanyakan pada parameter kisi dan densitas teoritis, lengkap dengan satuan dan tandanya.</li>
-    <li>Tentukan kaidah dari pakem di atas yang syaratnya cocok dengan data; bila syaratnya tidak terpenuhi, kembali ke definisi pada label sebelumnya.</li>
-    <li>Ganti nilai ke dalam rumus selangkah demi selangkah — satu baris untuk satu operasi — supaya titik kekeliruan mudah dilacak.</li>
-    <li>Periksa hasil dengan taksiran kasar dan dengan memasukkannya kembali ke hubungan awal; hasil baru diterima bila kedua pemeriksaan itu lolos.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Contoh yang dikerjakan sampai tuntas memakai sebuah soal terstruktur tentang bukti dan data mengenai parameter kisi dan densitas teoritis yang memuat parameter kisi: diketahui dan ditanyakan ditulis lebih dulu, pakem dislokasi bergerak mudah membuat logam lunak dan ulet diterapkan pada parameter kisi dan densitas teoritis baris demi baris disertai alasan tiap langkah, dan hasil akhirnya ditafsirkan kembali ke bunyi soal — tidak berhenti pada angka.</p>
-  <ul>
-    <li>Soal tiruan: kerjakan kembali contoh dengan data pada parameter kisi diganti; selesaikan sebelum membuka pembahasan.</li>
-    <li>Soal ubahan: tukar besaran yang ditanyakan pada parameter kisi dan densitas teoritis, lalu tunjukkan langkah mana yang berubah karenanya.</li>
-    <li>Soal penalaran: periksa pengerjaan teman yang disediakan di subbab ini, temukan baris pertamanya yang keliru, dan perbaiki dengan alasan tertulis.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Ruang lingkup subbab ini ialah pokok judulnya di dalam bukti dan data mengenai parameter kisi dan densitas teoritis. Ruang subbab berikutnya ("Mekanisme parameter kisi dan densitas teoritis langkah demi langkah") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Sebagai subbab pembuka, parameter kisi dan densitas teoritis meletakkan bekal bagi seluruh rangkaian bukti dan data mengenai parameter kisi dan densitas teoritis. Ke depan, hasilnya diteruskan ke "Mekanisme parameter kisi dan densitas teoritis langkah demi langkah", yang memakai pokok ini sebagai langkah awal pengerjaannya. Pada peta cabang Material dan Metalurgi, pokok ini bertumpu pada pakem indeks Ashby balok ringan-kaku: E^1/2 / rho dimaksimalkan dan menjadi prasyarat membaca pakem lain dalam bab yang sama.</p>
-
-  <h4>Kesalahan umum</h4>
-  <p>Kekeliruan yang paling sering muncul pada parameter kisi dan densitas teoritis ialah melompat ke hitungan sebelum memeriksa syarat kaidah yang dipakai (ikatan logam tak terarah; ionik dan kovalen terarah); hasilnya tampak rapi padahal tidak berlaku. Subbab ini menandai titik periksa syarat itu secara eksplisit dan menampilkan satu pengerjaan keliru yang lalu diperbaiki baris demi baris.</p>
-
+  <h4>Tujuan</h4><p>Membandingkan nilai APF dari kristal logam (0,68-0,74) terhadap keramik kovalen (0,34) dan polimer.</p>
+  <h4>Poin bahasan</h4><p>Ikatan tak berarah logam menghasilkan packing padat; ikatan berarah kovalen membentuk rongga terbuka. (Callister &amp; Rethwisch, 2018)</p>
+  <h4>Definisi &amp; notasi</h4><p>Logam FCC/HCP: 0,74; BCC: 0,68; Intan/Si: 0,34.</p>
+  <h4>Rumus &amp; prosedur</h4><p>Gunakan perbedaan kepadatan ini untuk memahami perbedaan densitas dan perilaku plastis.</p>
+  <h4>Contoh &amp; latihan</h4><p>Densitas timbal (11,3 g/cm³) sangat tinggi gabungan dari massa atom besar dan struktur FCC padat, sedangkan silikon (2,33 g/cm³) ringan akibat APF rendah 0,34. Sebutkan satu alasan polimer sangat ringan.</p>
+  <h4>Batas Cakupan</h4><p>Tidak memasukkan komposit berpori.</p>
+  <h4>Keterkaitan</h4><p>Sintesis komparatif Bab 6, 9, dan 10.</p>
+  <h4>Kesalahan umum</h4><p>Mengira densitas bahan ditentukan semata oleh nomor atom tanpa peran APF.</p>
   </details>
-
   <details>
-  <summary><h3>B. Mekanisme parameter kisi dan densitas teoritis langkah demi langkah</h3></summary>
-
+  <summary><h3>B. Prediksi sifat optis dari struktur kristal dan pita</h3></summary>
+  <p><strong>Catatan:</strong> Fokus pemeriksaan subbab ini: Menjelaskan mengapa logam buram mengkilap, kaca bening, dan sebagian keramik putih susu.</p>
   <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan parameter kisi dan densitas teoritis secara tepat dalam rangkaian bukti dan data mengenai parameter kisi dan densitas teoritis. Pada akhir subbab, pembaca sanggup membedakan parameter kisi dari densitas teoritis dan memilih pendekatan yang tepat untuk masing-masing di dalam bukti dan data mengenai parameter kisi dan densitas teoritis.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok mekanisme parameter kisi dalam bukti dan data mengenai parameter kisi dan densitas teoritis</li>
-    <li>Pokok densitas teoritis langkah demi langkah pada subbab ini</li>
-    <li>Kerangka: peta Ashby membandingkan keluarga material sepintas; kerangka kerja terkait: sifat diturunkan dari struktur pada semua skala</li>
-    <li>Fokus bahasan: cara memeriksa kebenaran hasil pada pokok ini</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Subbab ini membuka dengan menegaskan arti parameter kisi dan densitas teoritis sebagaimana dirumuskan pakem kelompok Ilmu dan Rekayasa Material: sifat diturunkan dari struktur pada semua skala. Pembaca dikenalkan pada kosakata pokoknya — parameter kisi; densitas teoritis — beserta notasi penulisannya sebelum masuk ke pengerjaan. Bila satu lambang muncul dalam dua konteks di bukti dan data mengenai parameter kisi dan densitas teoritis, perbedaannya ditandai secara eksplisit agar tidak terbawa keliru ke subbab berikutnya.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Kaidah hitung yang mengatur parameter kisi dan densitas teoritis diringkas oleh pakem kelompok berikut: dislokasi bergerak mudah membuat logam lunak dan ulet. Subbab ini menurunkan kaidah itu dari definisi, lalu memakainya dalam prosedur baku berikut.</p>
-  <ul>
-    <li>Berangkat dari definisi parameter kisi dan densitas teoritis pada label sebelumnya, tuliskan hubungan yang menghubungkan besaran diketahui dengan yang ditanyakan.</li>
-    <li>Susun data ke bentuk yang diminta kaidah (samakan satuan, rapikan tanda, kelompokkan suku sejenis bila ada).</li>
-    <li>Jalankan prosedur baris demi baris; di setiap pergantian baris, sebutkan kaidah yang dipakai agar pengerjaan dapat diaudit.</li>
-    <li>Nilai hasil dengan dua cara: taksiran kewajaran dan pengerjaan balik dari jawaban menuju data awal.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Contoh terpandu pada subbab ini menuntaskan satu kasus parameter kisi dari awal sampai akhir: rumusan soal, penerapan pakem ikatan logam tak terarah; ionik dan kovalen terarah pada parameter kisi dan densitas teoritis, sampai penafsiran hasil — setiap baris hitungan diberi keterangan kaidah yang sedang dipakai.</p>
-  <ul>
-    <li>Kerjakan soal dengan pola contoh tetapi data parameter kisi yang baru; kunci hanya memuat hasil akhir, jadi langkah harus ditulis lengkap.</li>
-    <li>Buat satu soal setara tentang parameter kisi dan densitas teoritis dari konteks bab ini, tukarkan dengan pembaca lain, dan nilai pengerjaannya memakai daftar periksa subbab ini.</li>
-    <li>Tutup subbab dengan satu soal campuran yang memadukan subbab ini dengan subbab sebelumnya dalam bab yang sama.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Di sini bukti dan data mengenai parameter kisi dan densitas teoritis dibatasi pada pokok judul subbab ini saja. Ruang subbab sebelumnya ("Besaran penentu dan hubungan dasar parameter kisi dan densitas teoritis") dan subbab berikutnya ("Salah tafsir yang lazim mengenai parameter kisi dan densitas teoritis") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Besaran penentu dan hubungan dasar parameter kisi dan densitas teoritis" sebagai bekal masuk; tanpa bekal itu, parameter kisi dan densitas teoritis kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Salah tafsir yang lazim mengenai parameter kisi dan densitas teoritis", yang memakai pokok ini sebagai langkah awal pengerjaannya. Kedudukan subbab ini pada cabang Material dan Metalurgi ditopang oleh pakem peta Ashby membandingkan keluarga material sepintas; dari simpul itulah jalur belajar diteruskan ke pokok lain yang memakai hasil parameter kisi dan densitas teoritis sebagai bahan mentahnya.</p>
-
-  <h4>Kesalahan umum</h4>
-  <p>Notasi pada parameter kisi dan densitas teoritis rawan disalahbaca ketika lambang yang sama dipakai untuk dua makna berbeda saat konteksnya bergeser di dalam bukti dan data mengenai parameter kisi dan densitas teoritis. Subbab ini menegaskan kembali arti tiap lambang saat pertama muncul, menekankan pakem dislokasi bergerak mudah membuat logam lunak dan ulet, dan menutup dengan daftar kekeliruan tulis yang wajib dihindari pembaca.</p>
-
+  <h4>Tujuan</h4><p>Menjelaskan mengapa logam buram mengkilap, kaca bening, dan sebagian keramik putih susu.</p>
+  <h4>Poin bahasan</h4><p>Elektron bebas logam menyerap lalu memancarkan kembali cahaya tampak; kaca amorf tanpa batas butir meneruskan cahaya. (Callister &amp; Rethwisch, 2018)</p>
+  <h4>Definisi &amp; notasi</h4><p>Cahaya diteruskan jika energi foton (1,8-3,1 eV) lebih kecil dari celah pita E_g isolator.</p>
+  <h4>Rumus &amp; prosedur</h4><p>Pilih struktur amorf atau kristal tunggal murni untuk jendela optis dan lensa.</p>
+  <h4>Contoh &amp; latihan</h4><p>Silikon (E_g=1,1 eV) tampak abu-abu mengkilap karena foton cahaya tampak mampu mengeksitasi elektronnya, namun transparan bagi sinar inframerah! Bandingkan dengan kuarsa (E_g ≈ 9 eV).</p>
+  <h4>Batas Cakupan</h4><p>Fenomena refraksi non-linier di luar cakupan.</p>
+  <h4>Keterkaitan</h4><p>Menyambung teori pita energi Bab 12C.</p>
+  <h4>Kesalahan umum</h4><p>Mengira bahan berpori keramik selalu dapat tembus cahaya jika E_g besar.</p>
   </details>
-
   <details>
-  <summary><h3>C. Salah tafsir yang lazim mengenai parameter kisi dan densitas teoritis</h3></summary>
-
+  <summary><h3>C. Prediksi ketangguhan dan respon impak</h3></summary>
+  <p><strong>Catatan:</strong> Fokus pemeriksaan subbab ini: Menghubungkan kembali sistem slip dan ikatan ke perilaku kegagalan patah ulet vs getas.</p>
   <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan parameter kisi dan densitas teoritis secara tepat dalam rangkaian bukti dan data mengenai parameter kisi dan densitas teoritis. Keberhasilan subbab ini tampak ketika pembaca mengerjakan ulang pokok parameter kisi tanpa membuka contoh dan mampu menyebutkan syarat yang membuat pengerjaannya sah.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok salah tafsir yang lazim mengenai parameter kisi dalam bukti dan data mengenai parameter kisi dan densitas teoritis</li>
-    <li>Pokok densitas teoritis pada subbab ini</li>
-    <li>Kerangka: Pareto front: material tereliminasi bila kalah di semua indeks; kerangka kerja terkait: indeks Ashby balok ringan-kaku: E^1/2 / rho dimaksimalkan</li>
-    <li>Fokus bahasan: batas penggunaannya di luar konteks bab ini</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Pengertian pokok yang dikunci di subbab ini ialah parameter kisi dan densitas teoritis, dibaca persis dalam pakem kelompok Ilmu dan Rekayasa Material: sifat diturunkan dari struktur pada semua skala. Istilah penyusunnya — parameter kisi; densitas teoritis — didefinisikan satu per satu sebelum dipakai, dan istilah yang mirip tetapi berlainan makna ditegaskan batasnya terhadap pokok tetangga di dalam bukti dan data mengenai parameter kisi dan densitas teoritis. Notasi serta singkatan ditulis lengkap saat pertama kali muncul (nama besaran, simbol, dan satuannya bila ada), kemudian dipakai secara konsisten sampai akhir bab; lambang yang sama tidak dibiarkan bergeser arti antar subbab.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Rumus tumpuan subbab ini adalah pakem kelompok berikut: struktur BCC, FCC, HCP memberi sifat mekanik berbeda. Hubungan itu dipakai hanya setelah syarat pada data terpenuhi, bukan dihafal lepas dari konteks parameter kisi dan densitas teoritis.</p>
-  <ul>
-    <li>Catat besaran yang diketahui dan yang ditanyakan pada parameter kisi dan densitas teoritis, lengkap dengan satuan dan tandanya.</li>
-    <li>Tentukan kaidah dari pakem di atas yang syaratnya cocok dengan data; bila syaratnya tidak terpenuhi, kembali ke definisi pada label sebelumnya.</li>
-    <li>Ganti nilai ke dalam rumus selangkah demi selangkah — satu baris untuk satu operasi — supaya titik kekeliruan mudah dilacak.</li>
-    <li>Periksa hasil dengan taksiran kasar dan dengan memasukkannya kembali ke hubungan awal; hasil baru diterima bila kedua pemeriksaan itu lolos.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Contoh yang dikerjakan sampai tuntas memakai sebuah soal terstruktur tentang bukti dan data mengenai parameter kisi dan densitas teoritis yang memuat parameter kisi: diketahui dan ditanyakan ditulis lebih dulu, pakem Pareto front: material tereliminasi bila kalah di semua indeks diterapkan pada parameter kisi dan densitas teoritis baris demi baris disertai alasan tiap langkah, dan hasil akhirnya ditafsirkan kembali ke bunyi soal — tidak berhenti pada angka.</p>
-  <ul>
-    <li>Soal tiruan: kerjakan kembali contoh dengan data pada parameter kisi diganti; selesaikan sebelum membuka pembahasan.</li>
-    <li>Soal ubahan: tukar besaran yang ditanyakan pada parameter kisi dan densitas teoritis, lalu tunjukkan langkah mana yang berubah karenanya.</li>
-    <li>Soal penalaran: periksa pengerjaan teman yang disediakan di subbab ini, temukan baris pertamanya yang keliru, dan perbaiki dengan alasan tertulis.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Subbab ini hanya membahas pokok pada judulnya dalam bukti dan data mengenai parameter kisi dan densitas teoritis. Ruang subbab sebelumnya ("Mekanisme parameter kisi dan densitas teoritis langkah demi langkah") dan subbab berikutnya ("Pertanyaan terbuka terkait parameter kisi dan densitas teoritis") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Mekanisme parameter kisi dan densitas teoritis langkah demi langkah" sebagai bekal masuk; tanpa bekal itu, parameter kisi dan densitas teoritis kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Pertanyaan terbuka terkait parameter kisi dan densitas teoritis", yang memakai pokok ini sebagai langkah awal pengerjaannya. Pada peta cabang Material dan Metalurgi, pokok ini bertumpu pada pakem indeks Ashby balok ringan-kaku: E^1/2 / rho dimaksimalkan dan menjadi prasyarat membaca pakem lain dalam bab yang sama.</p>
-
-  <h4>Kesalahan umum</h4>
-  <p>Kekeliruan yang paling sering muncul pada parameter kisi dan densitas teoritis ialah melompat ke hitungan sebelum memeriksa syarat kaidah yang dipakai (struktur BCC, FCC, HCP memberi sifat mekanik berbeda); hasilnya tampak rapi padahal tidak berlaku. Subbab ini menandai titik periksa syarat itu secara eksplisit dan menampilkan satu pengerjaan keliru yang lalu diperbaiki baris demi baris.</p>
-
+  <h4>Tujuan</h4><p>Menghubungkan kembali sistem slip dan ikatan ke perilaku kegagalan patah ulet vs getas.</p>
+  <h4>Poin bahasan</h4><p>Kemudahan pengalihan energi ke dalam deformasi plastis melindungi logam dari patahan mendadak. (Askeland &amp; Wright, 2016)</p>
+  <h4>Definisi &amp; notasi</h4><p>Ulet: FCC > BCC (suhu ruang) > HCP; Getas: keramik/kaca/polimer di bawah T_g.</p>
+  <h4>Rumus &amp; prosedur</h4><p>Gunakan pertimbangan suhu layanan karena bahan BCC dan polimer bisa berubah getas di suhu dingin.</p>
+  <h4>Contoh &amp; latihan</h4><p>Aluminium tetap ulet bahkan di suhu nitrogen cair (-196 °C) sehingga dipakai untuk tangki kriogenik roket, sedangkan baja karbon biasa menjadi getas seperti kaca! Jelaskan sebab strukturalnya.</p>
+  <h4>Batas Cakupan</h4><p>Uji Charpy rinci dibahas di Buku 05.</p>
+  <h4>Keterkaitan</h4><p>Menyiapkan konteks kegagalan material.</p>
+  <h4>Kesalahan umum</h4><p>Memilih baja karbon rendah standar untuk tangki gas cair -196 °C.</p>
   </details>
-
   <details>
-  <summary><h3>D. Pertanyaan terbuka terkait parameter kisi dan densitas teoritis</h3></summary>
-
+  <summary><h3>D. Stabilitas kimia dan keteraturan kristal</h3></summary>
+  <p><strong>Catatan:</strong> Fokus pemeriksaan subbab ini: Menjelaskan pengaruh energi ikat dan kepadatan atom terhadap ketahanan pelarutan atau oksidasi.</p>
   <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan parameter kisi dan densitas teoritis secara tepat dalam rangkaian bukti dan data mengenai parameter kisi dan densitas teoritis. Pembaca dinyatakan tuntas bila sanggup memeriksa kewajaran hasil parameter kisi dan menunjukkan letak kekeliruan pada pengerjaan yang sengaja dibuat menyimpang.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok pertanyaan terbuka terkait parameter kisi dalam bukti dan data mengenai parameter kisi dan densitas teoritis</li>
-    <li>Pokok densitas teoritis pada subbab ini</li>
-    <li>Kerangka: dislokasi bergerak mudah membuat logam lunak dan ulet; kerangka kerja terkait: struktur BCC, FCC, HCP memberi sifat mekanik berbeda</li>
-    <li>Fokus bahasan: pengertian dan kedudukan pokok ini dalam babnya</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Subbab ini membuka dengan menegaskan arti parameter kisi dan densitas teoritis sebagaimana dirumuskan pakem kelompok Ilmu dan Rekayasa Material: dislokasi bergerak mudah membuat logam lunak dan ulet. Istilah penyusunnya — parameter kisi; densitas teoritis — didefinisikan satu per satu sebelum dipakai, dan istilah yang mirip tetapi berlainan makna ditegaskan batasnya terhadap pokok tetangga di dalam bukti dan data mengenai parameter kisi dan densitas teoritis. Notasi serta singkatan ditulis lengkap saat pertama kali muncul (nama besaran, simbol, dan satuannya bila ada), kemudian dipakai secara konsisten sampai akhir bab; lambang yang sama tidak dibiarkan bergeser arti antar subbab.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Kaidah hitung yang mengatur parameter kisi dan densitas teoritis diringkas oleh pakem kelompok berikut: Pareto front: material tereliminasi bila kalah di semua indeks. Subbab ini menurunkan kaidah itu dari definisi, lalu memakainya dalam prosedur baku berikut.</p>
-  <ul>
-    <li>Berangkat dari definisi parameter kisi dan densitas teoritis pada label sebelumnya, tuliskan hubungan yang menghubungkan besaran diketahui dengan yang ditanyakan.</li>
-    <li>Susun data ke bentuk yang diminta kaidah (samakan satuan, rapikan tanda, kelompokkan suku sejenis bila ada).</li>
-    <li>Jalankan prosedur baris demi baris; di setiap pergantian baris, sebutkan kaidah yang dipakai agar pengerjaan dapat diaudit.</li>
-    <li>Nilai hasil dengan dua cara: taksiran kewajaran dan pengerjaan balik dari jawaban menuju data awal.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Contoh terpandu pada subbab ini menuntaskan satu kasus parameter kisi dari awal sampai akhir: rumusan soal, penerapan pakem indeks Ashby balok ringan-kaku: E^1/2 / rho dimaksimalkan pada parameter kisi dan densitas teoritis, sampai penafsiran hasil — setiap baris hitungan diberi keterangan kaidah yang sedang dipakai.</p>
-  <ul>
-    <li>Kerjakan soal dengan pola contoh tetapi data parameter kisi yang baru; kunci hanya memuat hasil akhir, jadi langkah harus ditulis lengkap.</li>
-    <li>Buat satu soal setara tentang parameter kisi dan densitas teoritis dari konteks bab ini, tukarkan dengan pembaca lain, dan nilai pengerjaannya memakai daftar periksa subbab ini.</li>
-    <li>Tutup subbab dengan satu soal campuran yang memadukan subbab ini dengan subbab sebelumnya dalam bab yang sama.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Di sini bukti dan data mengenai parameter kisi dan densitas teoritis dibatasi pada pokok judul subbab ini saja. Ruang subbab sebelumnya ("Salah tafsir yang lazim mengenai parameter kisi dan densitas teoritis") dan subbab berikutnya ("Teknik pengukuran yang terkait dengan parameter kisi dan densitas teoritis") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Salah tafsir yang lazim mengenai parameter kisi dan densitas teoritis" sebagai bekal masuk; tanpa bekal itu, parameter kisi dan densitas teoritis kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Teknik pengukuran yang terkait dengan parameter kisi dan densitas teoritis", yang memakai pokok ini sebagai langkah awal pengerjaannya. Kedudukan subbab ini pada cabang Material dan Metalurgi ditopang oleh pakem struktur BCC, FCC, HCP memberi sifat mekanik berbeda; dari simpul itulah jalur belajar diteruskan ke pokok lain yang memakai hasil parameter kisi dan densitas teoritis sebagai bahan mentahnya.</p>
-
+  <h4>Tujuan</h4><p>Menjelaskan pengaruh energi ikat dan kepadatan atom terhadap ketahanan pelarutan atau oksidasi.</p>
+  <h4>Poin bahasan</h4><p>Oksida keramik sudah berada pada tingkat energi oksidasi stabil sehingga kebal karat di udara panas. (Callister &amp; Rethwisch, 2018)</p>
+  <h4>Definisi &amp; notasi</h4><p>Energi pembentukan oksida yang sangat negatif menandakan stabilitas kimia tinggi.</p>
+  <h4>Rumus &amp; prosedur</h4><p>Manfaatkan lapisan oksida alami (Al2O3, Cr2O3, SiO2) sebagai pelindung logam reaktif.</p>
+  <h4>Contoh &amp; latihan</h4><p>Aluminium murni sangat reaktif secara kimia namun awet di udara karena langsung membentuk selaput Al2O3 padat setebal nanometer! Sebutkan perbedaan dengan karat besi Fe2O3 yang keropos.</p>
+  <h4>Batas Cakupan</h4><p>Perhitungan diagram Ellingham dibahas di Metalurgi Ekstraktif.</p>
+  <h4>Keterkaitan</h4><p>Menjelaskan akar fisis tahan karat Buku 01 Bab 4B.</p>
+  <h4>Kesalahan umum</h4><p>Menganggap logam yang sulit berkarat pasti bersifat mulia tak reaktif.</p>
   </details>
-
   <details>
-  <summary><h3>E. Teknik pengukuran yang terkait dengan parameter kisi dan densitas teoritis</h3></summary>
-
+  <summary><h3>E. Tabel master struktur-ikatan-sifat</h3></summary>
+  <p><strong>Catatan:</strong> Fokus pemeriksaan subbab ini: Menyusun rujukan ringkas pemetaan lengkap dari tipe ikatan hingga parameter sifat utama.</p>
   <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan parameter kisi dan densitas teoritis secara tepat dalam rangkaian bukti dan data mengenai parameter kisi dan densitas teoritis. Keberhasilan subbab ini tampak ketika pembaca mengerjakan ulang pokok parameter kisi tanpa membuka contoh dan mampu menyebutkan syarat yang membuat pengerjaannya sah.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok teknik pengukuran yang terkait dengan parameter kisi dalam bukti dan data mengenai parameter kisi dan densitas teoritis</li>
-    <li>Pokok densitas teoritis pada subbab ini</li>
-    <li>Kerangka: sifat diturunkan dari struktur pada semua skala; kerangka kerja terkait: ikatan logam tak terarah; ionik dan kovalen terarah</li>
-    <li>Fokus bahasan: pengertian dan kedudukan pokok ini dalam babnya</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Subbab ini membuka dengan menegaskan arti parameter kisi dan densitas teoritis sebagaimana dirumuskan pakem kelompok Ilmu dan Rekayasa Material: struktur BCC, FCC, HCP memberi sifat mekanik berbeda. Unsur istilah yang menyusunnya (parameter kisi; densitas teoritis) diurai lebih dulu, sebab kekeliruan pada bukti dan data mengenai parameter kisi dan densitas teoritis umumnya berawal dari istilah yang tertukar. Setiap lambang diperkenalkan bersama nama besaran dan satuannya, lalu dipertahankan maknanya sampai bab berakhir.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Kaidah hitung yang mengatur parameter kisi dan densitas teoritis diringkas oleh pakem kelompok berikut: dislokasi bergerak mudah membuat logam lunak dan ulet. Subbab ini menurunkan kaidah itu dari definisi, lalu memakainya dalam prosedur baku berikut.</p>
-  <ul>
-    <li>Berangkat dari definisi parameter kisi dan densitas teoritis pada label sebelumnya, tuliskan hubungan yang menghubungkan besaran diketahui dengan yang ditanyakan.</li>
-    <li>Susun data ke bentuk yang diminta kaidah (samakan satuan, rapikan tanda, kelompokkan suku sejenis bila ada).</li>
-    <li>Jalankan prosedur baris demi baris; di setiap pergantian baris, sebutkan kaidah yang dipakai agar pengerjaan dapat diaudit.</li>
-    <li>Nilai hasil dengan dua cara: taksiran kewajaran dan pengerjaan balik dari jawaban menuju data awal.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Contoh terpandu pada subbab ini menuntaskan satu kasus parameter kisi dari awal sampai akhir: rumusan soal, penerapan pakem indeks Ashby balok ringan-kaku: E^1/2 / rho dimaksimalkan pada parameter kisi dan densitas teoritis, sampai penafsiran hasil — setiap baris hitungan diberi keterangan kaidah yang sedang dipakai.</p>
-  <ul>
-    <li>Kerjakan soal dengan pola contoh tetapi data parameter kisi yang baru; kunci hanya memuat hasil akhir, jadi langkah harus ditulis lengkap.</li>
-    <li>Buat satu soal setara tentang parameter kisi dan densitas teoritis dari konteks bab ini, tukarkan dengan pembaca lain, dan nilai pengerjaannya memakai daftar periksa subbab ini.</li>
-    <li>Tutup subbab dengan satu soal campuran yang memadukan subbab ini dengan subbab sebelumnya dalam bab yang sama.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Subbab ini hanya membahas pokok pada judulnya dalam bukti dan data mengenai parameter kisi dan densitas teoritis. Ruang subbab sebelumnya ("Pertanyaan terbuka terkait parameter kisi dan densitas teoritis") dan subbab berikutnya ("Sintesis sementara mengenai parameter kisi dan densitas teoritis") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Pertanyaan terbuka terkait parameter kisi dan densitas teoritis" sebagai bekal masuk; tanpa bekal itu, parameter kisi dan densitas teoritis kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Sintesis sementara mengenai parameter kisi dan densitas teoritis", yang memakai pokok ini sebagai langkah awal pengerjaannya. Kedudukan subbab ini pada cabang Material dan Metalurgi ditopang oleh pakem ikatan logam tak terarah; ionik dan kovalen terarah; dari simpul itulah jalur belajar diteruskan ke pokok lain yang memakai hasil parameter kisi dan densitas teoritis sebagai bahan mentahnya.</p>
-
-  <h4>Kesalahan umum</h4>
-  <p>Notasi pada parameter kisi dan densitas teoritis rawan disalahbaca ketika lambang yang sama dipakai untuk dua makna berbeda saat konteksnya bergeser di dalam bukti dan data mengenai parameter kisi dan densitas teoritis. Subbab ini menegaskan kembali arti tiap lambang saat pertama muncul, menekankan pakem dislokasi bergerak mudah membuat logam lunak dan ulet, dan menutup dengan daftar kekeliruan tulis yang wajib dihindari pembaca.</p>
-
+  <h4>Tujuan</h4><p>Menyusun rujukan ringkas pemetaan lengkap dari tipe ikatan hingga parameter sifat utama.</p>
+  <h4>Poin bahasan</h4><p>Satu tabel terpadu mempermudah penalaran cepat ketika menghadapi material tak dikenal. (Askeland &amp; Wright, 2016)</p>
+  <h4>Definisi &amp; notasi</h4><p>Kolom: Kelas, Ikatan Dominan, Struktur Umum, APF, Sifat Khas, Contoh.</p>
+  <h4>Rumus &amp; prosedur</h4><p>Gunakan tabel ini sebagai latihan verifikasi tiap kali mengenal bahan baru.</p>
+  <h4>Contoh &amp; latihan</h4><p>Melihat baris 'SiC: kovalen kuat, tetrahedral, getas, T_m tinggi' langsung memandu pemakaiannya untuk pahat dan pelat tahan aus. Uji pengisian untuk tembaga, Al2O3, dan polietilena.</p>
+  <h4>Batas Cakupan</h4><p>Rangkuman puncak komparatif Buku 02.</p>
+  <h4>Keterkaitan</h4><p>Berlanjut ke studi kasus Bab 16-19.</p>
+  <h4>Kesalahan umum</h4><p>Menghafal sifat terpisah tanpa mengaitkannya dengan ikatan dan struktur.</p>
   </details>
-
-  <details>
-  <summary><h3>F. Sintesis sementara mengenai parameter kisi dan densitas teoritis</h3></summary>
-
-  <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan parameter kisi dan densitas teoritis secara tepat dalam rangkaian bukti dan data mengenai parameter kisi dan densitas teoritis. Tujuan ini terukur dari langkah tertulis yang lengkap pada soal setara mengenai parameter kisi — bukan dari jawaban akhir yang ditebak tanpa alasan.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok sintesis sementara mengenai parameter kisi dalam bukti dan data mengenai parameter kisi dan densitas teoritis</li>
-    <li>Pokok densitas teoritis pada subbab ini</li>
-    <li>Kerangka: dislokasi bergerak mudah membuat logam lunak dan ulet; dimensi hitung terkait: struktur BCC, FCC, HCP memberi sifat mekanik berbeda</li>
-    <li>Fokus bahasan: butir yang diteruskan dari pokok ini ke subbab berikutnya</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Pengertian pokok yang dikunci di subbab ini ialah parameter kisi dan densitas teoritis, dibaca persis dalam pakem kelompok Ilmu dan Rekayasa Material: dislokasi bergerak mudah membuat logam lunak dan ulet. Istilah penyusunnya — parameter kisi; densitas teoritis — didefinisikan satu per satu sebelum dipakai, dan istilah yang mirip tetapi berlainan makna ditegaskan batasnya terhadap pokok tetangga di dalam bukti dan data mengenai parameter kisi dan densitas teoritis. Notasi serta singkatan ditulis lengkap saat pertama kali muncul (nama besaran, simbol, dan satuannya bila ada), kemudian dipakai secara konsisten sampai akhir bab; lambang yang sama tidak dibiarkan bergeser arti antar subbab.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Rumus tumpuan subbab ini adalah pakem kelompok berikut: sifat diturunkan dari struktur pada semua skala. Hubungan itu dipakai hanya setelah syarat pada data terpenuhi, bukan dihafal lepas dari konteks parameter kisi dan densitas teoritis.</p>
-  <ul>
-    <li>Catat besaran yang diketahui dan yang ditanyakan pada parameter kisi dan densitas teoritis, lengkap dengan satuan dan tandanya.</li>
-    <li>Tentukan kaidah dari pakem di atas yang syaratnya cocok dengan data; bila syaratnya tidak terpenuhi, kembali ke definisi pada label sebelumnya.</li>
-    <li>Ganti nilai ke dalam rumus selangkah demi selangkah — satu baris untuk satu operasi — supaya titik kekeliruan mudah dilacak.</li>
-    <li>Periksa hasil dengan taksiran kasar dan dengan memasukkannya kembali ke hubungan awal; hasil baru diterima bila kedua pemeriksaan itu lolos.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Contoh yang dikerjakan sampai tuntas memakai sebuah soal terstruktur tentang bukti dan data mengenai parameter kisi dan densitas teoritis yang memuat parameter kisi: diketahui dan ditanyakan ditulis lebih dulu, pakem indeks Ashby balok ringan-kaku: E^1/2 / rho dimaksimalkan diterapkan pada parameter kisi dan densitas teoritis baris demi baris disertai alasan tiap langkah, dan hasil akhirnya ditafsirkan kembali ke bunyi soal — tidak berhenti pada angka.</p>
-  <ul>
-    <li>Soal tiruan: kerjakan kembali contoh dengan data pada parameter kisi diganti; selesaikan sebelum membuka pembahasan.</li>
-    <li>Soal ubahan: tukar besaran yang ditanyakan pada parameter kisi dan densitas teoritis, lalu tunjukkan langkah mana yang berubah karenanya.</li>
-    <li>Soal penalaran: periksa pengerjaan teman yang disediakan di subbab ini, temukan baris pertamanya yang keliru, dan perbaiki dengan alasan tertulis.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Subbab ini hanya membahas pokok pada judulnya dalam bukti dan data mengenai parameter kisi dan densitas teoritis. Ruang subbab sebelumnya ("Teknik pengukuran yang terkait dengan parameter kisi dan densitas teoritis") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Teknik pengukuran yang terkait dengan parameter kisi dan densitas teoritis" sebagai bekal masuk; tanpa bekal itu, parameter kisi dan densitas teoritis kehilangan titik berangkatnya. Sebagai subbab penutup bab, pokok ini merangkum bekal bukti dan data mengenai parameter kisi dan densitas teoritis untuk dipakai pada bab berikutnya, "Pertanyaan terbuka seputar hubungan ikatan dengan titik leleh, konduktivitas, dan". Pada peta cabang Material dan Metalurgi, pokok ini bertumpu pada pakem peta Ashby membandingkan keluarga material sepintas dan menjadi prasyarat membaca pakem lain dalam bab yang sama.</p>
-
-  </details>
-
 </details>
 
 <details>
-<summary><h2>Bab 15: Pertanyaan terbuka seputar hubungan ikatan dengan titik leleh, konduktivitas, dan</h2></summary>
-
-<p><em>Konteks bab:</em> Di dalam susunan buku, bab ini termasuk kelompok bahasan buku "Atom, Ikatan, dan Kristal: Fondasi Semua Sifat Material" (Bidang Teknik Mesin, cabang Material dan Metalurgi, kelompok Ilmu dan Rekayasa Material). Isi bab bergerak melalui mekanisme hubungan ikatan dengan titik leleh, konduktivitas, dan langkah demi langkah; Bukti, data, dan contoh pendukung hubungan ikatan dengan titik leleh, konduktivitas, dan; Batas keabsahan dan kegagalan model hubungan ikatan dengan titik leleh, konduktivitas, dan; Salah tafsir yang lazim mengenai hubungan ikatan dengan titik leleh, konduktivitas, dan. Uraian lengkapnya mengikuti Batas Cakupan buku yang tertulis pada awal berkas, dengan pertanyaan terbuka seputar hubungan ikatan dengan titik leleh, konduktivitas, dan sebagai benang merah bahasannya.</p>
-
+<summary><h2>Bab 15: Pengukuran Karakterisasi Struktur Dasar</h2></summary>
+<p><strong>Catatan:</strong> Mengenal instrumen utama untuk membuktikan keberadaan kristal, ukuran kisi, dan sifat termal T_g/T_m.</p>
   <details>
-  <summary><h3>A. Mekanisme hubungan ikatan dengan titik leleh, konduktivitas, dan langkah demi langkah</h3></summary>
-
+  <summary><h3>A. Pengolahan puncak XRD sederhana</h3></summary>
+  <p><strong>Catatan:</strong> Fokus pemeriksaan subbab ini: Menentukan nilai parameter kisi a dari daftar sudut puncak 2-theta pola difraksi sinar-X.</p>
   <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan hubungan ikatan dengan titik leleh, konduktivitas, dan secara tepat dalam rangkaian pertanyaan terbuka seputar hubungan ikatan dengan titik leleh, konduktivitas, dan. Keberhasilan subbab ini tampak ketika pembaca mengerjakan ulang pokok hubungan ikatan dengan titik leleh tanpa membuka contoh dan mampu menyebutkan syarat yang membuat pengerjaannya sah.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok mekanisme hubungan ikatan dengan titik leleh dalam pertanyaan terbuka seputar hubungan ikatan dengan titik leleh, konduktivitas, dan</li>
-    <li>Pokok konduktivitas pada subbab ini</li>
-    <li>Pokok dan langkah demi langkah pada subbab ini</li>
-    <li>Kerangka: dislokasi bergerak mudah membuat logam lunak dan ulet; kerangka kerja terkait: ikatan logam tak terarah; ionik dan kovalen terarah</li>
-    <li>Fokus bahasan: bagian pembentuknya beserta hubungan antarunsur</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Pengertian pokok yang dikunci di subbab ini ialah hubungan ikatan dengan titik leleh, konduktivitas, dan, dibaca persis dalam pakem kelompok Ilmu dan Rekayasa Material: ikatan logam tak terarah; ionik dan kovalen terarah. Unsur istilah yang menyusunnya (hubungan ikatan dengan titik leleh; konduktivitas) diurai lebih dulu, sebab kekeliruan pada pertanyaan terbuka seputar hubungan ikatan dengan titik leleh, konduktivitas, dan umumnya berawal dari istilah yang tertukar. Setiap lambang diperkenalkan bersama nama besaran dan satuannya, lalu dipertahankan maknanya sampai bab berakhir.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Rumus tumpuan subbab ini adalah pakem kelompok berikut: struktur BCC, FCC, HCP memberi sifat mekanik berbeda. Hubungan itu dipakai hanya setelah syarat pada data terpenuhi, bukan dihafal lepas dari konteks hubungan ikatan dengan titik leleh, konduktivitas, dan.</p>
-  <ul>
-    <li>Catat besaran yang diketahui dan yang ditanyakan pada hubungan ikatan dengan titik leleh, konduktivitas, dan, lengkap dengan satuan dan tandanya.</li>
-    <li>Tentukan kaidah dari pakem di atas yang syaratnya cocok dengan data; bila syaratnya tidak terpenuhi, kembali ke definisi pada label sebelumnya.</li>
-    <li>Ganti nilai ke dalam rumus selangkah demi selangkah — satu baris untuk satu operasi — supaya titik kekeliruan mudah dilacak.</li>
-    <li>Periksa hasil dengan taksiran kasar dan dengan memasukkannya kembali ke hubungan awal; hasil baru diterima bila kedua pemeriksaan itu lolos.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Contoh yang dikerjakan sampai tuntas memakai sebuah soal terstruktur tentang pertanyaan terbuka seputar hubungan ikatan dengan titik leleh, konduktivitas, dan yang memuat hubungan ikatan dengan titik leleh: diketahui dan ditanyakan ditulis lebih dulu, pakem dislokasi bergerak mudah membuat logam lunak dan ulet diterapkan pada hubungan ikatan dengan titik leleh, konduktivitas, dan baris demi baris disertai alasan tiap langkah, dan hasil akhirnya ditafsirkan kembali ke bunyi soal — tidak berhenti pada angka.</p>
-  <ul>
-    <li>Soal tiruan: kerjakan kembali contoh dengan data pada hubungan ikatan dengan titik leleh diganti; selesaikan sebelum membuka pembahasan.</li>
-    <li>Soal ubahan: tukar besaran yang ditanyakan pada hubungan ikatan dengan titik leleh, konduktivitas, dan, lalu tunjukkan langkah mana yang berubah karenanya.</li>
-    <li>Soal penalaran: periksa pengerjaan teman yang disediakan di subbab ini, temukan baris pertamanya yang keliru, dan perbaiki dengan alasan tertulis.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Subbab ini hanya membahas pokok pada judulnya dalam pertanyaan terbuka seputar hubungan ikatan dengan titik leleh, konduktivitas, dan. Ruang subbab berikutnya ("Bukti, data, dan contoh pendukung hubungan ikatan dengan titik leleh, konduktivitas, dan") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Sebagai subbab pembuka, hubungan ikatan dengan titik leleh, konduktivitas, dan meletakkan bekal bagi seluruh rangkaian pertanyaan terbuka seputar hubungan ikatan dengan titik leleh, konduktivitas, dan. Ke depan, hasilnya diteruskan ke "Bukti, data, dan contoh pendukung hubungan ikatan dengan titik leleh, konduktivitas, dan", yang memakai pokok ini sebagai langkah awal pengerjaannya. Pada peta cabang Material dan Metalurgi, pokok ini bertumpu pada pakem sifat diturunkan dari struktur pada semua skala dan menjadi prasyarat membaca pakem lain dalam bab yang sama.</p>
-
-  <h4>Kesalahan umum</h4>
-  <p>Kekeliruan yang paling sering muncul pada hubungan ikatan dengan titik leleh, konduktivitas, dan ialah melompat ke hitungan sebelum memeriksa syarat kaidah yang dipakai (struktur BCC, FCC, HCP memberi sifat mekanik berbeda); hasilnya tampak rapi padahal tidak berlaku. Subbab ini menandai titik periksa syarat itu secara eksplisit dan menampilkan satu pengerjaan keliru yang lalu diperbaiki baris demi baris.</p>
-
+  <h4>Tujuan</h4><p>Menentukan nilai parameter kisi a dari daftar sudut puncak 2-theta pola difraksi sinar-X.</p>
+  <h4>Poin bahasan</h4><p>Gabungkan Hukum Bragg dengan d_hkl untuk menghitung a pada setiap puncak dan cek konsistensinya. (Callister &amp; Rethwisch, 2018)</p>
+  <h4>Definisi &amp; notasi</h4><p>sin²(theta) = [ lambda² / (4 a²) ] · (h² + k² + l²).</p>
+  <h4>Rumus &amp; prosedur</h4><p>Hitung rasio sin²(theta) terhadap nilai terkecil untuk menebak apakah strukturnya BCC atau FCC.</p>
+  <h4>Contoh &amp; latihan</h4><p>Dari tiga puncak aluminium (2-theta: 38,5°, 44,7°, 65,1°) pada lambda=0,1542 nm, rasio sin²(theta) ≈ 3:4:8 memastikan FCC dengan a ≈ 0,405 nm! Uji langkahnya untuk puncak pertama (111).</p>
+  <h4>Batas Cakupan</h4><p>Analisis Rietveld penuh di luar lingkup pengantar.</p>
+  <h4>Keterkaitan</h4><p>Penerapan langsung Bab 7E dan Bab 13E.</p>
+  <h4>Kesalahan umum</h4><p>Lupa mengkuadratkan sin(theta) saat membentuk rasio perbandingan.</p>
   </details>
-
   <details>
-  <summary><h3>B. Bukti, data, dan contoh pendukung hubungan ikatan dengan titik leleh, konduktivitas, dan</h3></summary>
-
+  <summary><h3>B. Peran spektroskopi inframerah (FTIR) bagi polimer</h3></summary>
+  <p><strong>Catatan:</strong> Fokus pemeriksaan subbab ini: Mengidentifikasi gugus fungsi dan jenis ikatan kimia pada plastik tak dikenal.</p>
   <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan hubungan ikatan dengan titik leleh, konduktivitas, dan secara tepat dalam rangkaian pertanyaan terbuka seputar hubungan ikatan dengan titik leleh, konduktivitas, dan. Keberhasilan subbab ini tampak ketika pembaca mengerjakan ulang pokok hubungan ikatan dengan titik leleh tanpa membuka contoh dan mampu menyebutkan syarat yang membuat pengerjaannya sah.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok bukti dalam pertanyaan terbuka seputar hubungan ikatan dengan titik leleh, konduktivitas, dan</li>
-    <li>Pokok data pada subbab ini</li>
-    <li>Pokok dan contoh pendukung hubungan ikatan dengan titik leleh pada subbab ini</li>
-    <li>Kerangka: struktur BCC, FCC, HCP memberi sifat mekanik berbeda; kerangka kerja terkait: sifat diturunkan dari struktur pada semua skala</li>
-    <li>Fokus bahasan: bagian pembentuknya beserta hubungan antarunsur</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Subbab ini membuka dengan menegaskan arti hubungan ikatan dengan titik leleh, konduktivitas, dan sebagaimana dirumuskan pakem kelompok Ilmu dan Rekayasa Material: ikatan logam tak terarah; ionik dan kovalen terarah. Istilah penyusunnya — hubungan ikatan dengan titik leleh; konduktivitas — didefinisikan satu per satu sebelum dipakai, dan istilah yang mirip tetapi berlainan makna ditegaskan batasnya terhadap pokok tetangga di dalam pertanyaan terbuka seputar hubungan ikatan dengan titik leleh, konduktivitas, dan. Notasi serta singkatan ditulis lengkap saat pertama kali muncul (nama besaran, simbol, dan satuannya bila ada), kemudian dipakai secara konsisten sampai akhir bab; lambang yang sama tidak dibiarkan bergeser arti antar subbab.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Kaidah hitung yang mengatur hubungan ikatan dengan titik leleh, konduktivitas, dan diringkas oleh pakem kelompok berikut: peta Ashby membandingkan keluarga material sepintas. Subbab ini menurunkan kaidah itu dari definisi, lalu memakainya dalam prosedur baku berikut.</p>
-  <ul>
-    <li>Berangkat dari definisi hubungan ikatan dengan titik leleh, konduktivitas, dan pada label sebelumnya, tuliskan hubungan yang menghubungkan besaran diketahui dengan yang ditanyakan.</li>
-    <li>Susun data ke bentuk yang diminta kaidah (samakan satuan, rapikan tanda, kelompokkan suku sejenis bila ada).</li>
-    <li>Jalankan prosedur baris demi baris; di setiap pergantian baris, sebutkan kaidah yang dipakai agar pengerjaan dapat diaudit.</li>
-    <li>Nilai hasil dengan dua cara: taksiran kewajaran dan pengerjaan balik dari jawaban menuju data awal.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Contoh terpandu pada subbab ini menuntaskan satu kasus hubungan ikatan dengan titik leleh dari awal sampai akhir: rumusan soal, penerapan pakem indeks Ashby balok ringan-kaku: E^1/2 / rho dimaksimalkan pada hubungan ikatan dengan titik leleh, konduktivitas, dan, sampai penafsiran hasil — setiap baris hitungan diberi keterangan kaidah yang sedang dipakai.</p>
-  <ul>
-    <li>Kerjakan soal dengan pola contoh tetapi data hubungan ikatan dengan titik leleh yang baru; kunci hanya memuat hasil akhir, jadi langkah harus ditulis lengkap.</li>
-    <li>Buat satu soal setara tentang hubungan ikatan dengan titik leleh, konduktivitas, dan dari konteks bab ini, tukarkan dengan pembaca lain, dan nilai pengerjaannya memakai daftar periksa subbab ini.</li>
-    <li>Tutup subbab dengan satu soal campuran yang memadukan subbab ini dengan subbab sebelumnya dalam bab yang sama.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Ruang lingkup subbab ini ialah pokok judulnya di dalam pertanyaan terbuka seputar hubungan ikatan dengan titik leleh, konduktivitas, dan. Ruang subbab sebelumnya ("Mekanisme hubungan ikatan dengan titik leleh, konduktivitas, dan langkah demi langkah") dan subbab berikutnya ("Batas keabsahan dan kegagalan model hubungan ikatan dengan titik leleh, konduktivitas, dan") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Mekanisme hubungan ikatan dengan titik leleh, konduktivitas, dan langkah demi langkah" sebagai bekal masuk; tanpa bekal itu, hubungan ikatan dengan titik leleh, konduktivitas, dan kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Batas keabsahan dan kegagalan model hubungan ikatan dengan titik leleh, konduktivitas, dan", yang memakai pokok ini sebagai langkah awal pengerjaannya. Kedudukan subbab ini pada cabang Material dan Metalurgi ditopang oleh pakem dislokasi bergerak mudah membuat logam lunak dan ulet; dari simpul itulah jalur belajar diteruskan ke pokok lain yang memakai hasil hubungan ikatan dengan titik leleh, konduktivitas, dan sebagai bahan mentahnya.</p>
-
+  <h4>Tujuan</h4><p>Mengidentifikasi gugus fungsi dan jenis ikatan kimia pada plastik tak dikenal.</p>
+  <h4>Poin bahasan</h4><p>Setiap ikatan (C=O, O-H, C-H, N-H) menyerap cahaya inframerah pada frekuensi getar khasnya. (Askeland &amp; Wright, 2016)</p>
+  <h4>Definisi &amp; notasi</h4><p>Puncak serapan dinyatakan dalam bilangan gelombang (cm^-1).</p>
+  <h4>Rumus &amp; prosedur</h4><p>Cocokkan spektrum sampel terhadap perpustakaan standar untuk mengenali cepat jenis resin.</p>
+  <h4>Contoh &amp; latihan</h4><p>Puncak tajam di sekitar 1720 cm^-1 langsung menandakan keberadaan ikatan karbonil (C=O) seperti pada PET, PMMA, atau polikarbonat, membedakannya dari PE murni. Sebutkan fungsi pemeriksaan kualitas bahan datang.</p>
+  <h4>Batas Cakupan</h4><p>Tidak membahas interpretasi spektroskopi NMR.</p>
+  <h4>Keterkaitan</h4><p>Melengkapi uji struktur polimer Bab 11.</p>
+  <h4>Kesalahan umum</h4><p>Mencoba mengukur struktur kristal logam murni dengan FTIR.</p>
   </details>
-
   <details>
-  <summary><h3>C. Batas keabsahan dan kegagalan model hubungan ikatan dengan titik leleh, konduktivitas, dan</h3></summary>
-
+  <summary><h3>C. Kalorimetri DSC untuk membaca T_g, T_m, dan %kristalinitas</h3></summary>
+  <p><strong>Catatan:</strong> Fokus pemeriksaan subbab ini: Menjelaskan cara pembacaan aliran panas terhadap suhu untuk menentukan transisi termal polimer.</p>
   <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan hubungan ikatan dengan titik leleh, konduktivitas, dan secara tepat dalam rangkaian pertanyaan terbuka seputar hubungan ikatan dengan titik leleh, konduktivitas, dan. Tujuan ini terukur dari langkah tertulis yang lengkap pada soal setara mengenai hubungan ikatan dengan titik leleh — bukan dari jawaban akhir yang ditebak tanpa alasan.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok batas keabsahan dalam pertanyaan terbuka seputar hubungan ikatan dengan titik leleh, konduktivitas, dan</li>
-    <li>Pokok kegagalan model hubungan ikatan dengan titik leleh pada subbab ini</li>
-    <li>Pokok konduktivitas pada subbab ini</li>
-    <li>Kerangka: ikatan logam tak terarah; ionik dan kovalen terarah; dimensi hitung terkait: struktur BCC, FCC, HCP memberi sifat mekanik berbeda</li>
-    <li>Fokus bahasan: cara memeriksa kebenaran hasil pada pokok ini</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Subbab ini membuka dengan menegaskan arti hubungan ikatan dengan titik leleh, konduktivitas, dan sebagaimana dirumuskan pakem kelompok Ilmu dan Rekayasa Material: ikatan logam tak terarah; ionik dan kovalen terarah. Pembaca dikenalkan pada kosakata pokoknya — hubungan ikatan dengan titik leleh; konduktivitas — beserta notasi penulisannya sebelum masuk ke pengerjaan. Bila satu lambang muncul dalam dua konteks di pertanyaan terbuka seputar hubungan ikatan dengan titik leleh, konduktivitas, dan, perbedaannya ditandai secara eksplisit agar tidak terbawa keliru ke subbab berikutnya.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Kaidah hitung yang mengatur hubungan ikatan dengan titik leleh, konduktivitas, dan diringkas oleh pakem kelompok berikut: peta Ashby membandingkan keluarga material sepintas. Subbab ini menurunkan kaidah itu dari definisi, lalu memakainya dalam prosedur baku berikut.</p>
-  <ul>
-    <li>Berangkat dari definisi hubungan ikatan dengan titik leleh, konduktivitas, dan pada label sebelumnya, tuliskan hubungan yang menghubungkan besaran diketahui dengan yang ditanyakan.</li>
-    <li>Susun data ke bentuk yang diminta kaidah (samakan satuan, rapikan tanda, kelompokkan suku sejenis bila ada).</li>
-    <li>Jalankan prosedur baris demi baris; di setiap pergantian baris, sebutkan kaidah yang dipakai agar pengerjaan dapat diaudit.</li>
-    <li>Nilai hasil dengan dua cara: taksiran kewajaran dan pengerjaan balik dari jawaban menuju data awal.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Contoh terpandu pada subbab ini menuntaskan satu kasus hubungan ikatan dengan titik leleh dari awal sampai akhir: rumusan soal, penerapan pakem indeks Ashby balok ringan-kaku: E^1/2 / rho dimaksimalkan pada hubungan ikatan dengan titik leleh, konduktivitas, dan, sampai penafsiran hasil — setiap baris hitungan diberi keterangan kaidah yang sedang dipakai.</p>
-  <ul>
-    <li>Kerjakan soal dengan pola contoh tetapi data hubungan ikatan dengan titik leleh yang baru; kunci hanya memuat hasil akhir, jadi langkah harus ditulis lengkap.</li>
-    <li>Buat satu soal setara tentang hubungan ikatan dengan titik leleh, konduktivitas, dan dari konteks bab ini, tukarkan dengan pembaca lain, dan nilai pengerjaannya memakai daftar periksa subbab ini.</li>
-    <li>Tutup subbab dengan satu soal campuran yang memadukan subbab ini dengan subbab sebelumnya dalam bab yang sama.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Ruang lingkup subbab ini ialah pokok judulnya di dalam pertanyaan terbuka seputar hubungan ikatan dengan titik leleh, konduktivitas, dan. Ruang subbab sebelumnya ("Bukti, data, dan contoh pendukung hubungan ikatan dengan titik leleh, konduktivitas, dan") dan subbab berikutnya ("Salah tafsir yang lazim mengenai hubungan ikatan dengan titik leleh, konduktivitas, dan") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Bukti, data, dan contoh pendukung hubungan ikatan dengan titik leleh, konduktivitas, dan" sebagai bekal masuk; tanpa bekal itu, hubungan ikatan dengan titik leleh, konduktivitas, dan kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Salah tafsir yang lazim mengenai hubungan ikatan dengan titik leleh, konduktivitas, dan", yang memakai pokok ini sebagai langkah awal pengerjaannya. Kedudukan subbab ini pada cabang Material dan Metalurgi ditopang oleh pakem Pareto front: material tereliminasi bila kalah di semua indeks; dari simpul itulah jalur belajar diteruskan ke pokok lain yang memakai hasil hubungan ikatan dengan titik leleh, konduktivitas, dan sebagai bahan mentahnya.</p>
-
+  <h4>Tujuan</h4><p>Menjelaskan cara pembacaan aliran panas terhadap suhu untuk menentukan transisi termal polimer.</p>
+  <h4>Poin bahasan</h4><p>T_g muncul sebagai perubahan langkah dasar (baseline shift); T_m muncul sebagai puncak endotermik tajam. (Callister &amp; Rethwisch, 2018)</p>
+  <h4>Definisi &amp; notasi</h4><p>%K = (ΔH_m / ΔH_m,100%) × 100%.</p>
+  <h4>Rumus &amp; prosedur</h4><p>Bandingkan luas puncak peleburan terhadap nilai entalpi 100% kristal literatur.</p>
+  <h4>Contoh &amp; latihan</h4><p>Jika sampel PP menghasilkan ΔH_m = 104 J/g dibanding nilai 100% kristal ~207 J/g, derajat kristalinitasnya sekitar 50%! Sebutkan beda puncak peleburan vs kristalisasi dingin.</p>
+  <h4>Batas Cakupan</h4><p>Analisis TGA penguraian massa tidak diulas.</p>
+  <h4>Keterkaitan</h4><p>Verifikasi lab untuk teori Bab 11C.</p>
+  <h4>Kesalahan umum</h4><p>Mengira puncak eksotermik kristalisasi adalah titik lebur.</p>
   </details>
-
   <details>
-  <summary><h3>D. Salah tafsir yang lazim mengenai hubungan ikatan dengan titik leleh, konduktivitas, dan</h3></summary>
-
+  <summary><h3>D. Mikroskop elektron transmisi (TEM) vs STM sekilas</h3></summary>
+  <p><strong>Catatan:</strong> Fokus pemeriksaan subbab ini: Memahami bagaimana berkas elektron pendek panjang gelombangnya menyingkap susunan kolom atom nyata.</p>
   <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan hubungan ikatan dengan titik leleh, konduktivitas, dan secara tepat dalam rangkaian pertanyaan terbuka seputar hubungan ikatan dengan titik leleh, konduktivitas, dan. Tujuan ini terukur dari langkah tertulis yang lengkap pada soal setara mengenai hubungan ikatan dengan titik leleh — bukan dari jawaban akhir yang ditebak tanpa alasan.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok salah tafsir yang lazim mengenai hubungan ikatan dengan titik leleh dalam pertanyaan terbuka seputar hubungan ikatan dengan titik leleh, konduktivitas, dan</li>
-    <li>Pokok konduktivitas pada subbab ini</li>
-    <li>Kerangka: peta Ashby membandingkan keluarga material sepintas; kerangka kerja terkait: ikatan logam tak terarah; ionik dan kovalen terarah</li>
-    <li>Fokus bahasan: pengertian dan kedudukan pokok ini dalam babnya</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Pengertian pokok yang dikunci di subbab ini ialah hubungan ikatan dengan titik leleh, konduktivitas, dan, dibaca persis dalam pakem kelompok Ilmu dan Rekayasa Material: ikatan logam tak terarah; ionik dan kovalen terarah. Unsur istilah yang menyusunnya (hubungan ikatan dengan titik leleh; konduktivitas) diurai lebih dulu, sebab kekeliruan pada pertanyaan terbuka seputar hubungan ikatan dengan titik leleh, konduktivitas, dan umumnya berawal dari istilah yang tertukar. Setiap lambang diperkenalkan bersama nama besaran dan satuannya, lalu dipertahankan maknanya sampai bab berakhir.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Rumus tumpuan subbab ini adalah pakem kelompok berikut: Pareto front: material tereliminasi bila kalah di semua indeks. Hubungan itu dipakai hanya setelah syarat pada data terpenuhi, bukan dihafal lepas dari konteks hubungan ikatan dengan titik leleh, konduktivitas, dan.</p>
-  <ul>
-    <li>Catat besaran yang diketahui dan yang ditanyakan pada hubungan ikatan dengan titik leleh, konduktivitas, dan, lengkap dengan satuan dan tandanya.</li>
-    <li>Tentukan kaidah dari pakem di atas yang syaratnya cocok dengan data; bila syaratnya tidak terpenuhi, kembali ke definisi pada label sebelumnya.</li>
-    <li>Ganti nilai ke dalam rumus selangkah demi selangkah — satu baris untuk satu operasi — supaya titik kekeliruan mudah dilacak.</li>
-    <li>Periksa hasil dengan taksiran kasar dan dengan memasukkannya kembali ke hubungan awal; hasil baru diterima bila kedua pemeriksaan itu lolos.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Contoh yang dikerjakan sampai tuntas memakai sebuah soal terstruktur tentang pertanyaan terbuka seputar hubungan ikatan dengan titik leleh, konduktivitas, dan yang memuat hubungan ikatan dengan titik leleh: diketahui dan ditanyakan ditulis lebih dulu, pakem peta Ashby membandingkan keluarga material sepintas diterapkan pada hubungan ikatan dengan titik leleh, konduktivitas, dan baris demi baris disertai alasan tiap langkah, dan hasil akhirnya ditafsirkan kembali ke bunyi soal — tidak berhenti pada angka.</p>
-  <ul>
-    <li>Soal tiruan: kerjakan kembali contoh dengan data pada hubungan ikatan dengan titik leleh diganti; selesaikan sebelum membuka pembahasan.</li>
-    <li>Soal ubahan: tukar besaran yang ditanyakan pada hubungan ikatan dengan titik leleh, konduktivitas, dan, lalu tunjukkan langkah mana yang berubah karenanya.</li>
-    <li>Soal penalaran: periksa pengerjaan teman yang disediakan di subbab ini, temukan baris pertamanya yang keliru, dan perbaiki dengan alasan tertulis.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Di sini pertanyaan terbuka seputar hubungan ikatan dengan titik leleh, konduktivitas, dan dibatasi pada pokok judul subbab ini saja. Ruang subbab sebelumnya ("Batas keabsahan dan kegagalan model hubungan ikatan dengan titik leleh, konduktivitas, dan") dan subbab berikutnya ("Pertanyaan terbuka terkait hubungan ikatan dengan titik leleh, konduktivitas, dan") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Batas keabsahan dan kegagalan model hubungan ikatan dengan titik leleh, konduktivitas, dan" sebagai bekal masuk; tanpa bekal itu, hubungan ikatan dengan titik leleh, konduktivitas, dan kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Pertanyaan terbuka terkait hubungan ikatan dengan titik leleh, konduktivitas, dan", yang memakai pokok ini sebagai langkah awal pengerjaannya. Pada peta cabang Material dan Metalurgi, pokok ini bertumpu pada pakem indeks Ashby balok ringan-kaku: E^1/2 / rho dimaksimalkan dan menjadi prasyarat membaca pakem lain dalam bab yang sama.</p>
-
-  <h4>Kesalahan umum</h4>
-  <p>Kekeliruan yang paling sering muncul pada hubungan ikatan dengan titik leleh, konduktivitas, dan ialah melompat ke hitungan sebelum memeriksa syarat kaidah yang dipakai (Pareto front: material tereliminasi bila kalah di semua indeks); hasilnya tampak rapi padahal tidak berlaku. Subbab ini menandai titik periksa syarat itu secara eksplisit dan menampilkan satu pengerjaan keliru yang lalu diperbaiki baris demi baris.</p>
-
+  <h4>Tujuan</h4><p>Memahami bagaimana berkas elektron pendek panjang gelombangnya menyingkap susunan kolom atom nyata.</p>
+  <h4>Poin bahasan</h4><p>Resolusi dibatasi oleh panjang gelombang; elektron berenergi tinggi jauh lebih halus daripada cahaya tampak. (Hull &amp; Bacon, 2011)</p>
+  <h4>Definisi &amp; notasi</h4><p>Panjang gelombang elektron 200 kV ≈ 0,0025 nm (jauh di bawah jarak atom ~0,2 nm).</p>
+  <h4>Rumus &amp; prosedur</h4><p>Gunakan TEM hanya bila detail nanometer seperti dislokasi atau presipitat wajib diamati.</p>
+  <h4>Contoh &amp; latihan</h4><p>Foto resolusi tinggi HRTEM memungkinkan insinyur melihat langsung deretan atom silikon dan cacat tepi dislokasi secara visual! Sebutkan kelemahan preparasi sampel TEM yang harus ultra-tipis.</p>
+  <h4>Batas Cakupan</h4><p>Prosedur operasi mikroskop elektron berada di buku karakterisasi.</p>
+  <h4>Keterkaitan</h4><p>Menghubungkan teori kisi ke bukti visual.</p>
+  <h4>Kesalahan umum</h4><p>Menggunakan mikroskop optik cahaya untuk melihat susunan sel satuan.</p>
   </details>
-
   <details>
-  <summary><h3>E. Pertanyaan terbuka terkait hubungan ikatan dengan titik leleh, konduktivitas, dan</h3></summary>
-
+  <summary><h3>E. Pemeriksaan kualitas model teori terhadap eksperimen</h3></summary>
+  <p><strong>Catatan:</strong> Fokus pemeriksaan subbab ini: Menunjukkan konsistensi silang antara parameter kisi XRD, densitas Archimedes, dan perhitungan atom.</p>
   <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan hubungan ikatan dengan titik leleh, konduktivitas, dan secara tepat dalam rangkaian pertanyaan terbuka seputar hubungan ikatan dengan titik leleh, konduktivitas, dan. Keberhasilan subbab ini tampak ketika pembaca mengerjakan ulang pokok hubungan ikatan dengan titik leleh tanpa membuka contoh dan mampu menyebutkan syarat yang membuat pengerjaannya sah.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok pertanyaan terbuka terkait hubungan ikatan dengan titik leleh dalam pertanyaan terbuka seputar hubungan ikatan dengan titik leleh, konduktivitas, dan</li>
-    <li>Pokok konduktivitas pada subbab ini</li>
-    <li>Kerangka: indeks Ashby balok ringan-kaku: E^1/2 / rho dimaksimalkan; kerangka kerja terkait: peta Ashby membandingkan keluarga material sepintas</li>
-    <li>Fokus bahasan: besaran penentu hasil pada pokok ini</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Subbab ini membuka dengan menegaskan arti hubungan ikatan dengan titik leleh, konduktivitas, dan sebagaimana dirumuskan pakem kelompok Ilmu dan Rekayasa Material: ikatan logam tak terarah; ionik dan kovalen terarah. Pembaca dikenalkan pada kosakata pokoknya — hubungan ikatan dengan titik leleh; konduktivitas — beserta notasi penulisannya sebelum masuk ke pengerjaan. Bila satu lambang muncul dalam dua konteks di pertanyaan terbuka seputar hubungan ikatan dengan titik leleh, konduktivitas, dan, perbedaannya ditandai secara eksplisit agar tidak terbawa keliru ke subbab berikutnya.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Kaidah hitung yang mengatur hubungan ikatan dengan titik leleh, konduktivitas, dan diringkas oleh pakem kelompok berikut: peta Ashby membandingkan keluarga material sepintas. Subbab ini menurunkan kaidah itu dari definisi, lalu memakainya dalam prosedur baku berikut.</p>
-  <ul>
-    <li>Berangkat dari definisi hubungan ikatan dengan titik leleh, konduktivitas, dan pada label sebelumnya, tuliskan hubungan yang menghubungkan besaran diketahui dengan yang ditanyakan.</li>
-    <li>Susun data ke bentuk yang diminta kaidah (samakan satuan, rapikan tanda, kelompokkan suku sejenis bila ada).</li>
-    <li>Jalankan prosedur baris demi baris; di setiap pergantian baris, sebutkan kaidah yang dipakai agar pengerjaan dapat diaudit.</li>
-    <li>Nilai hasil dengan dua cara: taksiran kewajaran dan pengerjaan balik dari jawaban menuju data awal.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Contoh terpandu pada subbab ini menuntaskan satu kasus hubungan ikatan dengan titik leleh dari awal sampai akhir: rumusan soal, penerapan pakem indeks Ashby balok ringan-kaku: E^1/2 / rho dimaksimalkan pada hubungan ikatan dengan titik leleh, konduktivitas, dan, sampai penafsiran hasil — setiap baris hitungan diberi keterangan kaidah yang sedang dipakai.</p>
-  <ul>
-    <li>Kerjakan soal dengan pola contoh tetapi data hubungan ikatan dengan titik leleh yang baru; kunci hanya memuat hasil akhir, jadi langkah harus ditulis lengkap.</li>
-    <li>Buat satu soal setara tentang hubungan ikatan dengan titik leleh, konduktivitas, dan dari konteks bab ini, tukarkan dengan pembaca lain, dan nilai pengerjaannya memakai daftar periksa subbab ini.</li>
-    <li>Tutup subbab dengan satu soal campuran yang memadukan subbab ini dengan subbab sebelumnya dalam bab yang sama.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Subbab ini hanya membahas pokok pada judulnya dalam pertanyaan terbuka seputar hubungan ikatan dengan titik leleh, konduktivitas, dan. Ruang subbab sebelumnya ("Salah tafsir yang lazim mengenai hubungan ikatan dengan titik leleh, konduktivitas, dan") dan subbab berikutnya ("Sejarah singkat pemahaman tentang hubungan ikatan dengan titik leleh, konduktivitas, dan") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Salah tafsir yang lazim mengenai hubungan ikatan dengan titik leleh, konduktivitas, dan" sebagai bekal masuk; tanpa bekal itu, hubungan ikatan dengan titik leleh, konduktivitas, dan kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Sejarah singkat pemahaman tentang hubungan ikatan dengan titik leleh, konduktivitas, dan", yang memakai pokok ini sebagai langkah awal pengerjaannya. Kedudukan subbab ini pada cabang Material dan Metalurgi ditopang oleh pakem sifat diturunkan dari struktur pada semua skala; dari simpul itulah jalur belajar diteruskan ke pokok lain yang memakai hasil hubungan ikatan dengan titik leleh, konduktivitas, dan sebagai bahan mentahnya.</p>
-
+  <h4>Tujuan</h4><p>Menunjukkan konsistensi silang antara parameter kisi XRD, densitas Archimedes, dan perhitungan atom.</p>
+  <h4>Poin bahasan</h4><p>Kepercayaan ilmiah tumbuh ketika tiga metode independen menghasilkan angka identik. (Callister &amp; Rethwisch, 2018)</p>
+  <h4>Definisi &amp; notasi</h4><p>Cek silang: rho_XRD ≈ rho_Archimedes (dalam batas porositas wajar).</p>
+  <h4>Rumus &amp; prosedur</h4><p>Bandingkan hasil hitung manual terhadap basis data resmi kristalografi.</p>
+  <h4>Contoh &amp; latihan</h4><p>Untuk tembaga murni, parameter kisi XRD (0,3615 nm) menghasilkan densitas 8,93 g/cm³ yang cocok di bawah 0,2% terhadap timbangan Archimedes (8,94 g/cm³). Jelaskan sebab bila selisih melebihi 5%.</p>
+  <h4>Batas Cakupan</h4><p>Penutup verifikasi Bab 16.</p>
+  <h4>Keterkaitan</h4><p>Menyiapkan studi kasus terpadu.</p>
+  <h4>Kesalahan umum</h4><p>Mengabaikan uji silang densitas saat melaporkan hasil struktur baru.</p>
   </details>
-
-  <details>
-  <summary><h3>F. Sejarah singkat pemahaman tentang hubungan ikatan dengan titik leleh, konduktivitas, dan</h3></summary>
-
-  <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan hubungan ikatan dengan titik leleh, konduktivitas, dan secara tepat dalam rangkaian pertanyaan terbuka seputar hubungan ikatan dengan titik leleh, konduktivitas, dan. Pembaca dinyatakan tuntas bila sanggup memeriksa kewajaran hasil hubungan ikatan dengan titik leleh dan menunjukkan letak kekeliruan pada pengerjaan yang sengaja dibuat menyimpang.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok sejarah singkat pemahaman tentang hubungan ikatan dengan titik leleh dalam pertanyaan terbuka seputar hubungan ikatan dengan titik leleh, konduktivitas, dan</li>
-    <li>Pokok konduktivitas pada subbab ini</li>
-    <li>Kerangka: Pareto front: material tereliminasi bila kalah di semua indeks; kerangka kerja terkait: peta Ashby membandingkan keluarga material sepintas</li>
-    <li>Fokus bahasan: batas penggunaannya di luar konteks bab ini</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Definisi kerja yang dipakai sejak subbab ini: hubungan ikatan dengan titik leleh, konduktivitas, dan dipahami mengikuti pakem kelompok Ilmu dan Rekayasa Material — ikatan logam tak terarah; ionik dan kovalen terarah. Pembaca dikenalkan pada kosakata pokoknya — hubungan ikatan dengan titik leleh; konduktivitas — beserta notasi penulisannya sebelum masuk ke pengerjaan. Bila satu lambang muncul dalam dua konteks di pertanyaan terbuka seputar hubungan ikatan dengan titik leleh, konduktivitas, dan, perbedaannya ditandai secara eksplisit agar tidak terbawa keliru ke subbab berikutnya.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Prosedur pada hubungan ikatan dengan titik leleh, konduktivitas, dan bertumpu pada pakem kelompok ini: indeks Ashby balok ringan-kaku: E^1/2 / rho dimaksimalkan. Setiap pemakaiannya ditulis sebagai urutan langkah yang dapat diperiksa ulang oleh pembaca lain.</p>
-  <ul>
-    <li>Tulis ulang soal hubungan ikatan dengan titik leleh, konduktivitas, dan dengan kalimat sendiri: apa datanya, apa yang dicari.</li>
-    <li>Periksa syarat berlakunya pakem pada data tersebut dan tuliskan alasan pemilihan kaidahnya di tepi pengerjaan.</li>
-    <li>Kerjakan substitusi tahap demi tahap tanpa melompat baris, jaga konsistensi satuan dan tanda pada setiap baris.</li>
-    <li>Tutup dengan uji balik: cocokkan hasil terhadap taksiran awal dan terhadap bunyi pertanyaan semula.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Satu contoh penuh membuka subbab ini: dari situasi pertanyaan terbuka seputar hubungan ikatan dengan titik leleh, konduktivitas, dan diambil kasus yang memuat hubungan ikatan dengan titik leleh, lalu hubungan ikatan dengan titik leleh, konduktivitas, dan dikerjakan mengikuti pakem sifat diturunkan dari struktur pada semua skala sampai diperoleh hasil yang ditafsirkan maknanya dalam situasi tersebut.</p>
-  <ul>
-    <li>Latihan meniru: selesaikan kasus sejajar dengan mengganti data hubungan ikatan dengan titik leleh dari contoh, tanpa mengubah urutan langkahnya.</li>
-    <li>Latihan mengubah: susun ulang kasusnya sehingga hubungan ikatan dengan titik leleh, konduktivitas, dan harus dimulai dari besaran yang berbeda, dan jelaskan penyesuaian langkahnya.</li>
-    <li>Latihan menilai: bandingkan dua pengerjaan yang sama-sama sampai ke jawaban; tentukan mana yang alasannya sah dan tulis dasar penilaiannya.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Subbab ini hanya membahas pokok pada judulnya dalam pertanyaan terbuka seputar hubungan ikatan dengan titik leleh, konduktivitas, dan. Ruang subbab sebelumnya ("Pertanyaan terbuka terkait hubungan ikatan dengan titik leleh, konduktivitas, dan") dan subbab berikutnya ("Sintesis sementara mengenai hubungan ikatan dengan titik leleh, konduktivitas, dan") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Pertanyaan terbuka terkait hubungan ikatan dengan titik leleh, konduktivitas, dan" sebagai bekal masuk; tanpa bekal itu, hubungan ikatan dengan titik leleh, konduktivitas, dan kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Sintesis sementara mengenai hubungan ikatan dengan titik leleh, konduktivitas, dan", yang memakai pokok ini sebagai langkah awal pengerjaannya. Dalam susunan cabang Material dan Metalurgi, subbab ini menempati simpul yang menghubungkan pertanyaan terbuka seputar hubungan ikatan dengan titik leleh, konduktivitas, dan dengan pakem struktur BCC, FCC, HCP memberi sifat mekanik berbeda; menguasainya membuat pakem-pakem tetangga dalam bab ini terbaca sebagai satu kesatuan.</p>
-
-  </details>
-
-  <details>
-  <summary><h3>G. Sintesis sementara mengenai hubungan ikatan dengan titik leleh, konduktivitas, dan</h3></summary>
-
-  <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan hubungan ikatan dengan titik leleh, konduktivitas, dan secara tepat dalam rangkaian pertanyaan terbuka seputar hubungan ikatan dengan titik leleh, konduktivitas, dan. Keberhasilan subbab ini tampak ketika pembaca mengerjakan ulang pokok hubungan ikatan dengan titik leleh tanpa membuka contoh dan mampu menyebutkan syarat yang membuat pengerjaannya sah.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok sintesis sementara mengenai hubungan ikatan dengan titik leleh dalam pertanyaan terbuka seputar hubungan ikatan dengan titik leleh, konduktivitas, dan</li>
-    <li>Pokok konduktivitas pada subbab ini</li>
-    <li>Kerangka: ikatan logam tak terarah; ionik dan kovalen terarah; dimensi hitung terkait: Pareto front: material tereliminasi bila kalah di semua indeks</li>
-    <li>Fokus bahasan: cara memeriksa kebenaran hasil pada pokok ini</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Pengertian pokok yang dikunci di subbab ini ialah hubungan ikatan dengan titik leleh, konduktivitas, dan, dibaca persis dalam pakem kelompok Ilmu dan Rekayasa Material: ikatan logam tak terarah; ionik dan kovalen terarah. Pembaca dikenalkan pada kosakata pokoknya — hubungan ikatan dengan titik leleh; konduktivitas — beserta notasi penulisannya sebelum masuk ke pengerjaan. Bila satu lambang muncul dalam dua konteks di pertanyaan terbuka seputar hubungan ikatan dengan titik leleh, konduktivitas, dan, perbedaannya ditandai secara eksplisit agar tidak terbawa keliru ke subbab berikutnya.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Rumus tumpuan subbab ini adalah pakem kelompok berikut: indeks Ashby balok ringan-kaku: E^1/2 / rho dimaksimalkan. Hubungan itu dipakai hanya setelah syarat pada data terpenuhi, bukan dihafal lepas dari konteks hubungan ikatan dengan titik leleh, konduktivitas, dan.</p>
-  <ul>
-    <li>Catat besaran yang diketahui dan yang ditanyakan pada hubungan ikatan dengan titik leleh, konduktivitas, dan, lengkap dengan satuan dan tandanya.</li>
-    <li>Tentukan kaidah dari pakem di atas yang syaratnya cocok dengan data; bila syaratnya tidak terpenuhi, kembali ke definisi pada label sebelumnya.</li>
-    <li>Ganti nilai ke dalam rumus selangkah demi selangkah — satu baris untuk satu operasi — supaya titik kekeliruan mudah dilacak.</li>
-    <li>Periksa hasil dengan taksiran kasar dan dengan memasukkannya kembali ke hubungan awal; hasil baru diterima bila kedua pemeriksaan itu lolos.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Contoh yang dikerjakan sampai tuntas memakai sebuah soal terstruktur tentang pertanyaan terbuka seputar hubungan ikatan dengan titik leleh, konduktivitas, dan yang memuat hubungan ikatan dengan titik leleh: diketahui dan ditanyakan ditulis lebih dulu, pakem Pareto front: material tereliminasi bila kalah di semua indeks diterapkan pada hubungan ikatan dengan titik leleh, konduktivitas, dan baris demi baris disertai alasan tiap langkah, dan hasil akhirnya ditafsirkan kembali ke bunyi soal — tidak berhenti pada angka.</p>
-  <ul>
-    <li>Soal tiruan: kerjakan kembali contoh dengan data pada hubungan ikatan dengan titik leleh diganti; selesaikan sebelum membuka pembahasan.</li>
-    <li>Soal ubahan: tukar besaran yang ditanyakan pada hubungan ikatan dengan titik leleh, konduktivitas, dan, lalu tunjukkan langkah mana yang berubah karenanya.</li>
-    <li>Soal penalaran: periksa pengerjaan teman yang disediakan di subbab ini, temukan baris pertamanya yang keliru, dan perbaiki dengan alasan tertulis.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Di sini pertanyaan terbuka seputar hubungan ikatan dengan titik leleh, konduktivitas, dan dibatasi pada pokok judul subbab ini saja. Ruang subbab sebelumnya ("Sejarah singkat pemahaman tentang hubungan ikatan dengan titik leleh, konduktivitas, dan") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Sejarah singkat pemahaman tentang hubungan ikatan dengan titik leleh, konduktivitas, dan" sebagai bekal masuk; tanpa bekal itu, hubungan ikatan dengan titik leleh, konduktivitas, dan kehilangan titik berangkatnya. Sebagai subbab penutup bab, pokok ini merangkum bekal pertanyaan terbuka seputar hubungan ikatan dengan titik leleh, konduktivitas, dan untuk dipakai pada bab berikutnya, "Sejarah perkembangan pemahaman tentang keelektronegatifan dan polaritas ikatan". Pada peta cabang Material dan Metalurgi, pokok ini bertumpu pada pakem struktur BCC, FCC, HCP memberi sifat mekanik berbeda dan menjadi prasyarat membaca pakem lain dalam bab yang sama.</p>
-
-  </details>
-
 </details>
 
 <details>
-<summary><h2>Bab 16: Sejarah perkembangan pemahaman tentang keelektronegatifan dan polaritas ikatan</h2></summary>
-
-<p><em>Konteks bab:</em> Bab ini berada dalam buku "Atom, Ikatan, dan Kristal: Fondasi Semua Sifat Material" (Bidang Teknik Mesin, cabang Material dan Metalurgi, kelompok Ilmu dan Rekayasa Material). Isi bab bergerak melalui pengertian keelektronegatifan dan polaritas ikatan dan kedudukannya dalam bab ini; Besaran penentu dan hubungan dasar keelektronegatifan dan polaritas ikatan; Mekanisme keelektronegatifan dan polaritas ikatan langkah demi langkah; Bukti, data, dan contoh pendukung keelektronegatifan dan polaritas ikatan. Uraian lengkapnya mengikuti Batas Cakupan buku yang tertulis pada awal berkas, dengan sejarah perkembangan pemahaman tentang keelektronegatifan dan polaritas ikatan sebagai benang merah bahasannya.</p>
-
+<summary><h2>Bab 16: Ringkasan Konsep Kunci Atom dan Ikatan</h2></summary>
+<p><strong>Catatan:</strong> Menyatukan pertanyaan konsep utama untuk menguji pemahaman sebelum masuk ke latihan soal.</p>
   <details>
-  <summary><h3>A. Pengertian keelektronegatifan dan polaritas ikatan dan kedudukannya dalam bab ini</h3></summary>
-
+  <summary><h3>A. Kuis nalar energi potensial dan modulus</h3></summary>
+  <p><strong>Catatan:</strong> Fokus pemeriksaan subbab ini: Menguji kemampuan membandingkan dua kurva E(r) berbeda secara visual tanpa angka.</p>
   <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan keelektronegatifan dan polaritas ikatan secara tepat dalam rangkaian sejarah perkembangan pemahaman tentang keelektronegatifan dan polaritas ikatan. Tujuan ini terukur dari langkah tertulis yang lengkap pada soal setara mengenai keelektronegatifan — bukan dari jawaban akhir yang ditebak tanpa alasan.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok pengertian keelektronegatifan dalam sejarah perkembangan pemahaman tentang keelektronegatifan dan polaritas ikatan</li>
-    <li>Pokok polaritas ikatan pada subbab ini</li>
-    <li>Pokok kedudukannya dalam bab ini pada subbab ini</li>
-    <li>Kerangka: sifat diturunkan dari struktur pada semua skala; dimensi hitung terkait: Pareto front: material tereliminasi bila kalah di semua indeks</li>
-    <li>Fokus bahasan: besaran penentu hasil pada pokok ini</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Definisi kerja yang dipakai sejak subbab ini: keelektronegatifan dan polaritas ikatan dipahami mengikuti pakem kelompok Ilmu dan Rekayasa Material — ikatan logam tak terarah; ionik dan kovalen terarah. Pembaca dikenalkan pada kosakata pokoknya — keelektronegatifan; polaritas ikatan — beserta notasi penulisannya sebelum masuk ke pengerjaan. Bila satu lambang muncul dalam dua konteks di sejarah perkembangan pemahaman tentang keelektronegatifan dan polaritas ikatan, perbedaannya ditandai secara eksplisit agar tidak terbawa keliru ke subbab berikutnya.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Prosedur pada keelektronegatifan dan polaritas ikatan bertumpu pada pakem kelompok ini: dislokasi bergerak mudah membuat logam lunak dan ulet. Setiap pemakaiannya ditulis sebagai urutan langkah yang dapat diperiksa ulang oleh pembaca lain.</p>
-  <ul>
-    <li>Tulis ulang soal keelektronegatifan dan polaritas ikatan dengan kalimat sendiri: apa datanya, apa yang dicari.</li>
-    <li>Periksa syarat berlakunya pakem pada data tersebut dan tuliskan alasan pemilihan kaidahnya di tepi pengerjaan.</li>
-    <li>Kerjakan substitusi tahap demi tahap tanpa melompat baris, jaga konsistensi satuan dan tanda pada setiap baris.</li>
-    <li>Tutup dengan uji balik: cocokkan hasil terhadap taksiran awal dan terhadap bunyi pertanyaan semula.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Satu contoh penuh membuka subbab ini: dari situasi sejarah perkembangan pemahaman tentang keelektronegatifan dan polaritas ikatan diambil kasus yang memuat keelektronegatifan, lalu keelektronegatifan dan polaritas ikatan dikerjakan mengikuti pakem Pareto front: material tereliminasi bila kalah di semua indeks sampai diperoleh hasil yang ditafsirkan maknanya dalam situasi tersebut.</p>
-  <ul>
-    <li>Latihan meniru: selesaikan kasus sejajar dengan mengganti data keelektronegatifan dari contoh, tanpa mengubah urutan langkahnya.</li>
-    <li>Latihan mengubah: susun ulang kasusnya sehingga keelektronegatifan dan polaritas ikatan harus dimulai dari besaran yang berbeda, dan jelaskan penyesuaian langkahnya.</li>
-    <li>Latihan menilai: bandingkan dua pengerjaan yang sama-sama sampai ke jawaban; tentukan mana yang alasannya sah dan tulis dasar penilaiannya.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Subbab ini hanya membahas pokok pada judulnya dalam sejarah perkembangan pemahaman tentang keelektronegatifan dan polaritas ikatan. Ruang subbab berikutnya ("Besaran penentu dan hubungan dasar keelektronegatifan dan polaritas ikatan") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Sebagai subbab pembuka, keelektronegatifan dan polaritas ikatan meletakkan bekal bagi seluruh rangkaian sejarah perkembangan pemahaman tentang keelektronegatifan dan polaritas ikatan. Ke depan, hasilnya diteruskan ke "Besaran penentu dan hubungan dasar keelektronegatifan dan polaritas ikatan", yang memakai pokok ini sebagai langkah awal pengerjaannya. Dalam susunan cabang Material dan Metalurgi, subbab ini menempati simpul yang menghubungkan sejarah perkembangan pemahaman tentang keelektronegatifan dan polaritas ikatan dengan pakem struktur BCC, FCC, HCP memberi sifat mekanik berbeda; menguasainya membuat pakem-pakem tetangga dalam bab ini terbaca sebagai satu kesatuan.</p>
-
+  <h4>Tujuan</h4><p>Menguji kemampuan membandingkan dua kurva E(r) berbeda secara visual tanpa angka.</p>
+  <h4>Poin bahasan</h4><p>Kurva lebih dalam berarti T_m tinggi; kelengkungan lebih tajam berarti E tinggi; lebih simetris berarti alpha kecil. (Callister &amp; Rethwisch, 2018)</p>
+  <h4>Definisi &amp; notasi</h4><p>Evaluasi E(r) pada r_0 untuk tiga bahan hipotetis A, B, C.</p>
+  <h4>Rumus &amp; prosedur</h4><p>Gambarkan kedua kurva di satu sumbu yang sama lalu tentukan urutan T_m, E, dan alpha.</p>
+  <h4>Contoh &amp; latihan</h4><p>Dari dua logam, bila satu punya titik lebur dua kali lebih tinggi, hampir pasti modulus E-nya lebih besar dan koefisien muainya lebih kecil. Cek dengan pasangan Pb vs W.</p>
+  <h4>Batas Cakupan</h4><p>Latihan pemahaman konseptual.</p>
+  <h4>Keterkaitan</h4><p>Memantapkan Bab 1E dan Bab 12A-B.</p>
+  <h4>Kesalahan umum</h4><p>Menghubungkan titik lebur tinggi dengan kelengkungan dangkal.</p>
   </details>
-
   <details>
-  <summary><h3>B. Besaran penentu dan hubungan dasar keelektronegatifan dan polaritas ikatan</h3></summary>
-
+  <summary><h3>B. Kuis nalar geometri sel kubik dan HCP</h3></summary>
+  <p><strong>Catatan:</strong> Fokus pemeriksaan subbab ini: Memastikan tidak ada lagi kesalahan menghitung jumlah atom n, jarak diagonal, dan APF.</p>
   <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan keelektronegatifan dan polaritas ikatan secara tepat dalam rangkaian sejarah perkembangan pemahaman tentang keelektronegatifan dan polaritas ikatan. Pada akhir subbab, pembaca sanggup membedakan keelektronegatifan dari polaritas ikatan dan memilih pendekatan yang tepat untuk masing-masing di dalam sejarah perkembangan pemahaman tentang keelektronegatifan dan polaritas ikatan.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok besaran penentu dalam sejarah perkembangan pemahaman tentang keelektronegatifan dan polaritas ikatan</li>
-    <li>Pokok hubungan dasar keelektronegatifan pada subbab ini</li>
-    <li>Pokok polaritas ikatan pada subbab ini</li>
-    <li>Kerangka: ikatan logam tak terarah; ionik dan kovalen terarah; kerangka kerja terkait: struktur BCC, FCC, HCP memberi sifat mekanik berbeda</li>
-    <li>Fokus bahasan: batas penggunaannya di luar konteks bab ini</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Subbab ini membuka dengan menegaskan arti keelektronegatifan dan polaritas ikatan sebagaimana dirumuskan pakem kelompok Ilmu dan Rekayasa Material: ikatan logam tak terarah; ionik dan kovalen terarah. Unsur istilah yang menyusunnya (keelektronegatifan; polaritas ikatan) diurai lebih dulu, sebab kekeliruan pada sejarah perkembangan pemahaman tentang keelektronegatifan dan polaritas ikatan umumnya berawal dari istilah yang tertukar. Setiap lambang diperkenalkan bersama nama besaran dan satuannya, lalu dipertahankan maknanya sampai bab berakhir.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Kaidah hitung yang mengatur keelektronegatifan dan polaritas ikatan diringkas oleh pakem kelompok berikut: sifat diturunkan dari struktur pada semua skala. Subbab ini menurunkan kaidah itu dari definisi, lalu memakainya dalam prosedur baku berikut.</p>
-  <ul>
-    <li>Berangkat dari definisi keelektronegatifan dan polaritas ikatan pada label sebelumnya, tuliskan hubungan yang menghubungkan besaran diketahui dengan yang ditanyakan.</li>
-    <li>Susun data ke bentuk yang diminta kaidah (samakan satuan, rapikan tanda, kelompokkan suku sejenis bila ada).</li>
-    <li>Jalankan prosedur baris demi baris; di setiap pergantian baris, sebutkan kaidah yang dipakai agar pengerjaan dapat diaudit.</li>
-    <li>Nilai hasil dengan dua cara: taksiran kewajaran dan pengerjaan balik dari jawaban menuju data awal.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Contoh terpandu pada subbab ini menuntaskan satu kasus keelektronegatifan dari awal sampai akhir: rumusan soal, penerapan pakem Pareto front: material tereliminasi bila kalah di semua indeks pada keelektronegatifan dan polaritas ikatan, sampai penafsiran hasil — setiap baris hitungan diberi keterangan kaidah yang sedang dipakai.</p>
-  <ul>
-    <li>Kerjakan soal dengan pola contoh tetapi data keelektronegatifan yang baru; kunci hanya memuat hasil akhir, jadi langkah harus ditulis lengkap.</li>
-    <li>Buat satu soal setara tentang keelektronegatifan dan polaritas ikatan dari konteks bab ini, tukarkan dengan pembaca lain, dan nilai pengerjaannya memakai daftar periksa subbab ini.</li>
-    <li>Tutup subbab dengan satu soal campuran yang memadukan subbab ini dengan subbab sebelumnya dalam bab yang sama.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Subbab ini hanya membahas pokok pada judulnya dalam sejarah perkembangan pemahaman tentang keelektronegatifan dan polaritas ikatan. Ruang subbab sebelumnya ("Pengertian keelektronegatifan dan polaritas ikatan dan kedudukannya dalam bab ini") dan subbab berikutnya ("Mekanisme keelektronegatifan dan polaritas ikatan langkah demi langkah") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Pengertian keelektronegatifan dan polaritas ikatan dan kedudukannya dalam bab ini" sebagai bekal masuk; tanpa bekal itu, keelektronegatifan dan polaritas ikatan kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Mekanisme keelektronegatifan dan polaritas ikatan langkah demi langkah", yang memakai pokok ini sebagai langkah awal pengerjaannya. Kedudukan subbab ini pada cabang Material dan Metalurgi ditopang oleh pakem peta Ashby membandingkan keluarga material sepintas; dari simpul itulah jalur belajar diteruskan ke pokok lain yang memakai hasil keelektronegatifan dan polaritas ikatan sebagai bahan mentahnya.</p>
-
-  <h4>Kesalahan umum</h4>
-  <p>Notasi pada keelektronegatifan dan polaritas ikatan rawan disalahbaca ketika lambang yang sama dipakai untuk dua makna berbeda saat konteksnya bergeser di dalam sejarah perkembangan pemahaman tentang keelektronegatifan dan polaritas ikatan. Subbab ini menegaskan kembali arti tiap lambang saat pertama muncul, menekankan pakem sifat diturunkan dari struktur pada semua skala, dan menutup dengan daftar kekeliruan tulis yang wajib dihindari pembaca.</p>
-
+  <h4>Tujuan</h4><p>Memastikan tidak ada lagi kesalahan menghitung jumlah atom n, jarak diagonal, dan APF.</p>
+  <h4>Poin bahasan</h4><p>SC: n=1, a=2R; BCC: n=2, a=4R/akar(3); FCC: n=4, a=2R akar(2). (Askeland &amp; Wright, 2016)</p>
+  <h4>Definisi &amp; notasi</h4><p>Selalu periksa garis mana yang benar-benar berisi atom bersentuhan.</p>
+  <h4>Rumus &amp; prosedur</h4><p>Turunkan ulang rumus a(R) satu kali di kertas kosong untuk menguji penguasaan.</p>
+  <h4>Contoh &amp; latihan</h4><p>Sebagian besar kekeliruan di ujian datang dari memakai rumus a=2R akar(2) untuk logam BCC seperti besi suhu ruang! Latihan: sebutkan struktur Al, Fe(25°C), Cu, dan Mg.</p>
+  <h4>Batas Cakupan</h4><p>Ringkasan ulang Bab 6.</p>
+  <h4>Keterkaitan</h4><p>Wajib dikuasai sebelum Buku 03.</p>
+  <h4>Kesalahan umum</h4><p>Menghitung diagonal ruang memakai akar(2) alih-alih akar(3).</p>
   </details>
-
   <details>
-  <summary><h3>C. Mekanisme keelektronegatifan dan polaritas ikatan langkah demi langkah</h3></summary>
-
+  <summary><h3>C. Kuis nalar indeks Miller arah dan bidang</h3></summary>
+  <p><strong>Catatan:</strong> Fokus pemeriksaan subbab ini: Menguji ketelitian tanda bar, pergeseran titik asal, dan aturan kebalikan.</p>
   <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan keelektronegatifan dan polaritas ikatan secara tepat dalam rangkaian sejarah perkembangan pemahaman tentang keelektronegatifan dan polaritas ikatan. Pembaca dinyatakan tuntas bila sanggup memeriksa kewajaran hasil keelektronegatifan dan menunjukkan letak kekeliruan pada pengerjaan yang sengaja dibuat menyimpang.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok mekanisme keelektronegatifan dalam sejarah perkembangan pemahaman tentang keelektronegatifan dan polaritas ikatan</li>
-    <li>Pokok polaritas ikatan langkah demi langkah pada subbab ini</li>
-    <li>Kerangka: ikatan logam tak terarah; ionik dan kovalen terarah; kerangka kerja terkait: sifat diturunkan dari struktur pada semua skala</li>
-    <li>Fokus bahasan: batas penggunaannya di luar konteks bab ini</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Subbab ini membuka dengan menegaskan arti keelektronegatifan dan polaritas ikatan sebagaimana dirumuskan pakem kelompok Ilmu dan Rekayasa Material: ikatan logam tak terarah; ionik dan kovalen terarah. Istilah penyusunnya — keelektronegatifan; polaritas ikatan — didefinisikan satu per satu sebelum dipakai, dan istilah yang mirip tetapi berlainan makna ditegaskan batasnya terhadap pokok tetangga di dalam sejarah perkembangan pemahaman tentang keelektronegatifan dan polaritas ikatan. Notasi serta singkatan ditulis lengkap saat pertama kali muncul (nama besaran, simbol, dan satuannya bila ada), kemudian dipakai secara konsisten sampai akhir bab; lambang yang sama tidak dibiarkan bergeser arti antar subbab.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Kaidah hitung yang mengatur keelektronegatifan dan polaritas ikatan diringkas oleh pakem kelompok berikut: sifat diturunkan dari struktur pada semua skala. Subbab ini menurunkan kaidah itu dari definisi, lalu memakainya dalam prosedur baku berikut.</p>
-  <ul>
-    <li>Berangkat dari definisi keelektronegatifan dan polaritas ikatan pada label sebelumnya, tuliskan hubungan yang menghubungkan besaran diketahui dengan yang ditanyakan.</li>
-    <li>Susun data ke bentuk yang diminta kaidah (samakan satuan, rapikan tanda, kelompokkan suku sejenis bila ada).</li>
-    <li>Jalankan prosedur baris demi baris; di setiap pergantian baris, sebutkan kaidah yang dipakai agar pengerjaan dapat diaudit.</li>
-    <li>Nilai hasil dengan dua cara: taksiran kewajaran dan pengerjaan balik dari jawaban menuju data awal.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Contoh terpandu pada subbab ini menuntaskan satu kasus keelektronegatifan dari awal sampai akhir: rumusan soal, penerapan pakem dislokasi bergerak mudah membuat logam lunak dan ulet pada keelektronegatifan dan polaritas ikatan, sampai penafsiran hasil — setiap baris hitungan diberi keterangan kaidah yang sedang dipakai.</p>
-  <ul>
-    <li>Kerjakan soal dengan pola contoh tetapi data keelektronegatifan yang baru; kunci hanya memuat hasil akhir, jadi langkah harus ditulis lengkap.</li>
-    <li>Buat satu soal setara tentang keelektronegatifan dan polaritas ikatan dari konteks bab ini, tukarkan dengan pembaca lain, dan nilai pengerjaannya memakai daftar periksa subbab ini.</li>
-    <li>Tutup subbab dengan satu soal campuran yang memadukan subbab ini dengan subbab sebelumnya dalam bab yang sama.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Ruang lingkup subbab ini ialah pokok judulnya di dalam sejarah perkembangan pemahaman tentang keelektronegatifan dan polaritas ikatan. Ruang subbab sebelumnya ("Besaran penentu dan hubungan dasar keelektronegatifan dan polaritas ikatan") dan subbab berikutnya ("Bukti, data, dan contoh pendukung keelektronegatifan dan polaritas ikatan") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Besaran penentu dan hubungan dasar keelektronegatifan dan polaritas ikatan" sebagai bekal masuk; tanpa bekal itu, keelektronegatifan dan polaritas ikatan kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Bukti, data, dan contoh pendukung keelektronegatifan dan polaritas ikatan", yang memakai pokok ini sebagai langkah awal pengerjaannya. Kedudukan subbab ini pada cabang Material dan Metalurgi ditopang oleh pakem Pareto front: material tereliminasi bila kalah di semua indeks; dari simpul itulah jalur belajar diteruskan ke pokok lain yang memakai hasil keelektronegatifan dan polaritas ikatan sebagai bahan mentahnya.</p>
-
-  <h4>Kesalahan umum</h4>
-  <p>Notasi pada keelektronegatifan dan polaritas ikatan rawan disalahbaca ketika lambang yang sama dipakai untuk dua makna berbeda saat konteksnya bergeser di dalam sejarah perkembangan pemahaman tentang keelektronegatifan dan polaritas ikatan. Subbab ini menegaskan kembali arti tiap lambang saat pertama muncul, menekankan pakem sifat diturunkan dari struktur pada semua skala, dan menutup dengan daftar kekeliruan tulis yang wajib dihindari pembaca.</p>
-
+  <h4>Tujuan</h4><p>Menguji ketelitian tanda bar, pergeseran titik asal, dan aturan kebalikan.</p>
+  <h4>Poin bahasan</h4><p>Perpotongan sejajar sumbu bernilai tak hingga yang dibalik menjadi nol. (Callister &amp; Rethwisch, 2018)</p>
+  <h4>Definisi &amp; notasi</h4><p>Geser titik asal +1 bila bidang melewati (0,0,0).</p>
+  <h4>Rumus &amp; prosedur</h4><p>Latih 5 soal cepat menggambar bidang negatif seperti (1 -1 0) di dalam kubus satuan.</p>
+  <h4>Contoh &amp; latihan</h4><p>Arah [1 1 1] selalu tegak lurus terhadap bidang (1 1 1) pada sistem kubik, namun tidak selalu demikian pada sistem ortorombik atau heksagonal! Cek untuk kubik (1 0 0).</p>
+  <h4>Batas Cakupan</h4><p>Ringkasan Bab 8.</p>
+  <h4>Keterkaitan</h4><p>Bekal penting membaca jurnal metalurgi.</p>
+  <h4>Kesalahan umum</h4><p>Menggambar bidang (101) melewati dua titik di sumbu y.</p>
   </details>
-
   <details>
-  <summary><h3>D. Bukti, data, dan contoh pendukung keelektronegatifan dan polaritas ikatan</h3></summary>
-
+  <summary><h3>D. Kuis nalar keramik dan polimer</h3></summary>
+  <p><strong>Catatan:</strong> Fokus pemeriksaan subbab ini: Memastikan pembedaan jelas antara ikatan kuat kovalen dalam rantai dan lemah sekunder antar-rantai.</p>
   <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan keelektronegatifan dan polaritas ikatan secara tepat dalam rangkaian sejarah perkembangan pemahaman tentang keelektronegatifan dan polaritas ikatan. Tujuan ini terukur dari langkah tertulis yang lengkap pada soal setara mengenai keelektronegatifan — bukan dari jawaban akhir yang ditebak tanpa alasan.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok bukti dalam sejarah perkembangan pemahaman tentang keelektronegatifan dan polaritas ikatan</li>
-    <li>Pokok data pada subbab ini</li>
-    <li>Pokok dan contoh pendukung keelektronegatifan pada subbab ini</li>
-    <li>Kerangka: peta Ashby membandingkan keluarga material sepintas; kerangka kerja terkait: sifat diturunkan dari struktur pada semua skala</li>
-    <li>Fokus bahasan: batas penggunaannya di luar konteks bab ini</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Subbab ini membuka dengan menegaskan arti keelektronegatifan dan polaritas ikatan sebagaimana dirumuskan pakem kelompok Ilmu dan Rekayasa Material: ikatan logam tak terarah; ionik dan kovalen terarah. Pembaca dikenalkan pada kosakata pokoknya — keelektronegatifan; polaritas ikatan — beserta notasi penulisannya sebelum masuk ke pengerjaan. Bila satu lambang muncul dalam dua konteks di sejarah perkembangan pemahaman tentang keelektronegatifan dan polaritas ikatan, perbedaannya ditandai secara eksplisit agar tidak terbawa keliru ke subbab berikutnya.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Kaidah hitung yang mengatur keelektronegatifan dan polaritas ikatan diringkas oleh pakem kelompok berikut: Pareto front: material tereliminasi bila kalah di semua indeks. Subbab ini menurunkan kaidah itu dari definisi, lalu memakainya dalam prosedur baku berikut.</p>
-  <ul>
-    <li>Berangkat dari definisi keelektronegatifan dan polaritas ikatan pada label sebelumnya, tuliskan hubungan yang menghubungkan besaran diketahui dengan yang ditanyakan.</li>
-    <li>Susun data ke bentuk yang diminta kaidah (samakan satuan, rapikan tanda, kelompokkan suku sejenis bila ada).</li>
-    <li>Jalankan prosedur baris demi baris; di setiap pergantian baris, sebutkan kaidah yang dipakai agar pengerjaan dapat diaudit.</li>
-    <li>Nilai hasil dengan dua cara: taksiran kewajaran dan pengerjaan balik dari jawaban menuju data awal.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Contoh terpandu pada subbab ini menuntaskan satu kasus keelektronegatifan dari awal sampai akhir: rumusan soal, penerapan pakem indeks Ashby balok ringan-kaku: E^1/2 / rho dimaksimalkan pada keelektronegatifan dan polaritas ikatan, sampai penafsiran hasil — setiap baris hitungan diberi keterangan kaidah yang sedang dipakai.</p>
-  <ul>
-    <li>Kerjakan soal dengan pola contoh tetapi data keelektronegatifan yang baru; kunci hanya memuat hasil akhir, jadi langkah harus ditulis lengkap.</li>
-    <li>Buat satu soal setara tentang keelektronegatifan dan polaritas ikatan dari konteks bab ini, tukarkan dengan pembaca lain, dan nilai pengerjaannya memakai daftar periksa subbab ini.</li>
-    <li>Tutup subbab dengan satu soal campuran yang memadukan subbab ini dengan subbab sebelumnya dalam bab yang sama.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Subbab ini hanya membahas pokok pada judulnya dalam sejarah perkembangan pemahaman tentang keelektronegatifan dan polaritas ikatan. Ruang subbab sebelumnya ("Mekanisme keelektronegatifan dan polaritas ikatan langkah demi langkah") dan subbab berikutnya ("Penerapan keelektronegatifan dan polaritas ikatan pada kasus nyata") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Mekanisme keelektronegatifan dan polaritas ikatan langkah demi langkah" sebagai bekal masuk; tanpa bekal itu, keelektronegatifan dan polaritas ikatan kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Penerapan keelektronegatifan dan polaritas ikatan pada kasus nyata", yang memakai pokok ini sebagai langkah awal pengerjaannya. Kedudukan subbab ini pada cabang Material dan Metalurgi ditopang oleh pakem dislokasi bergerak mudah membuat logam lunak dan ulet; dari simpul itulah jalur belajar diteruskan ke pokok lain yang memakai hasil keelektronegatifan dan polaritas ikatan sebagai bahan mentahnya.</p>
-
+  <h4>Tujuan</h4><p>Memastikan pembedaan jelas antara ikatan kuat kovalen dalam rantai dan lemah sekunder antar-rantai.</p>
+  <h4>Poin bahasan</h4><p>Mengapa SiO2 ber-T_m 1700 °C sementara PE ber-T_m 135 °C padahal keduanya berikatan kovalen? (Callister &amp; Rethwisch, 2018)</p>
+  <h4>Definisi &amp; notasi</h4><p>SiO2 membentuk jaringan 3D penuh kovalen; PE hanya 1D kovalen + 2D van der Waals lemah.</p>
+  <h4>Rumus &amp; prosedur</h4><p>Selalu identifikasi dimensi jaringan ikatan primer (1D, 2D, atau 3D).</p>
+  <h4>Contoh &amp; latihan</h4><p>Jaringan 3D intan dan silika tak bisa dilelehkan tanpa memutus ikatan kovalen; rantai 1D plastik mudah bergeser hanya dengan melemahkan ikatan sekunder. Sebutkan status epoksi 3D.</p>
+  <h4>Batas Cakupan</h4><p>Ringkasan Bab 9-11.</p>
+  <h4>Keterkaitan</h4><p>Menguatkan penalaran lintas kelas.</p>
+  <h4>Kesalahan umum</h4><p>Menyimpulkan plastik lemah karena ikatan karbon-karbonnya lemah.</p>
   </details>
-
   <details>
-  <summary><h3>E. Penerapan keelektronegatifan dan polaritas ikatan pada kasus nyata</h3></summary>
-
+  <summary><h3>E. Daftar periksa bekal masuk Buku 03</h3></summary>
+  <p><strong>Catatan:</strong> Fokus pemeriksaan subbab ini: Merangkum seluruh kemampuan yang harus dikuasai sebelum mempelajari cacat kristal dan dislokasi.</p>
   <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan keelektronegatifan dan polaritas ikatan secara tepat dalam rangkaian sejarah perkembangan pemahaman tentang keelektronegatifan dan polaritas ikatan. Keberhasilan subbab ini tampak ketika pembaca mengerjakan ulang pokok keelektronegatifan tanpa membuka contoh dan mampu menyebutkan syarat yang membuat pengerjaannya sah.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok penerapan keelektronegatifan dalam sejarah perkembangan pemahaman tentang keelektronegatifan dan polaritas ikatan</li>
-    <li>Pokok polaritas ikatan pada kasus nyata pada subbab ini</li>
-    <li>Kerangka: peta Ashby membandingkan keluarga material sepintas; kerangka kerja terkait: ikatan logam tak terarah; ionik dan kovalen terarah</li>
-    <li>Fokus bahasan: butir yang diteruskan dari pokok ini ke subbab berikutnya</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Definisi kerja yang dipakai sejak subbab ini: keelektronegatifan dan polaritas ikatan dipahami mengikuti pakem kelompok Ilmu dan Rekayasa Material — ikatan logam tak terarah; ionik dan kovalen terarah. Istilah penyusunnya — keelektronegatifan; polaritas ikatan — didefinisikan satu per satu sebelum dipakai, dan istilah yang mirip tetapi berlainan makna ditegaskan batasnya terhadap pokok tetangga di dalam sejarah perkembangan pemahaman tentang keelektronegatifan dan polaritas ikatan. Notasi serta singkatan ditulis lengkap saat pertama kali muncul (nama besaran, simbol, dan satuannya bila ada), kemudian dipakai secara konsisten sampai akhir bab; lambang yang sama tidak dibiarkan bergeser arti antar subbab.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Prosedur pada keelektronegatifan dan polaritas ikatan bertumpu pada pakem kelompok ini: indeks Ashby balok ringan-kaku: E^1/2 / rho dimaksimalkan. Setiap pemakaiannya ditulis sebagai urutan langkah yang dapat diperiksa ulang oleh pembaca lain.</p>
-  <ul>
-    <li>Tulis ulang soal keelektronegatifan dan polaritas ikatan dengan kalimat sendiri: apa datanya, apa yang dicari.</li>
-    <li>Periksa syarat berlakunya pakem pada data tersebut dan tuliskan alasan pemilihan kaidahnya di tepi pengerjaan.</li>
-    <li>Kerjakan substitusi tahap demi tahap tanpa melompat baris, jaga konsistensi satuan dan tanda pada setiap baris.</li>
-    <li>Tutup dengan uji balik: cocokkan hasil terhadap taksiran awal dan terhadap bunyi pertanyaan semula.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Satu contoh penuh membuka subbab ini: dari situasi sejarah perkembangan pemahaman tentang keelektronegatifan dan polaritas ikatan diambil kasus yang memuat keelektronegatifan, lalu keelektronegatifan dan polaritas ikatan dikerjakan mengikuti pakem dislokasi bergerak mudah membuat logam lunak dan ulet sampai diperoleh hasil yang ditafsirkan maknanya dalam situasi tersebut.</p>
-  <ul>
-    <li>Latihan meniru: selesaikan kasus sejajar dengan mengganti data keelektronegatifan dari contoh, tanpa mengubah urutan langkahnya.</li>
-    <li>Latihan mengubah: susun ulang kasusnya sehingga keelektronegatifan dan polaritas ikatan harus dimulai dari besaran yang berbeda, dan jelaskan penyesuaian langkahnya.</li>
-    <li>Latihan menilai: bandingkan dua pengerjaan yang sama-sama sampai ke jawaban; tentukan mana yang alasannya sah dan tulis dasar penilaiannya.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Ruang lingkup subbab ini ialah pokok judulnya di dalam sejarah perkembangan pemahaman tentang keelektronegatifan dan polaritas ikatan. Ruang subbab sebelumnya ("Bukti, data, dan contoh pendukung keelektronegatifan dan polaritas ikatan") dan subbab berikutnya ("Sejarah singkat pemahaman tentang keelektronegatifan dan polaritas ikatan") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Bukti, data, dan contoh pendukung keelektronegatifan dan polaritas ikatan" sebagai bekal masuk; tanpa bekal itu, keelektronegatifan dan polaritas ikatan kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Sejarah singkat pemahaman tentang keelektronegatifan dan polaritas ikatan", yang memakai pokok ini sebagai langkah awal pengerjaannya. Dalam susunan cabang Material dan Metalurgi, subbab ini menempati simpul yang menghubungkan sejarah perkembangan pemahaman tentang keelektronegatifan dan polaritas ikatan dengan pakem Pareto front: material tereliminasi bila kalah di semua indeks; menguasainya membuat pakem-pakem tetangga dalam bab ini terbaca sebagai satu kesatuan.</p>
-
-  <h4>Kesalahan umum</h4>
-  <p>Pada keelektronegatifan dan polaritas ikatan, kekeliruan khas pembaca adalah tertukar antara keelektronegatifan dan polaritas ikatan, serta lalai menuliskan satuan atau tanda pada hasil antara. Karena itu subbab ini meletakkan dua pengerjaan berdampingan — yang keliru dan yang benar — dan meminta pembaca menemukan baris pertama yang menyimpang sebelum membaca perbaikannya.</p>
-
+  <h4>Tujuan</h4><p>Merangkum seluruh kemampuan yang harus dikuasai sebelum mempelajari cacat kristal dan dislokasi.</p>
+  <h4>Poin bahasan</h4><p>Mampu menghitung densitas teoretis, membaca indeks Miller, dan membedakan sistem slip FCC/BCC/HCP. (Hull &amp; Bacon, 2011)</p>
+  <h4>Definisi &amp; notasi</h4><p>Lima cek: E(r), %IC, FCC/BCC/HCP, Miller {hkl}/<uvw>, dan T_g/T_m.</p>
+  <h4>Rumus &amp; prosedur</h4><p>Pastikan seluruh 5 cek terpenuhi agar konsep vektor Burgers di Buku 03 mudah dipahami.</p>
+  <h4>Contoh &amp; latihan</h4><p>Dalam Buku 03, vektor Burgers dislokasi dinyatakan langsung memakai indeks arah terpadat <110> FCC dan <111> BCC dari buku ini! Siapkan pemahaman Bab 8 dan Bab 13.</p>
+  <h4>Batas Cakupan</h4><p>Penutup persiapan Bab 17.</p>
+  <h4>Keterkaitan</h4><p>Jembatan ke Bab 18 dan Buku 03.</p>
+  <h4>Kesalahan umum</h4><p>Melanjutkan ke cacat dislokasi sebelum mengenal indeks arah kristal.</p>
   </details>
-
-  <details>
-  <summary><h3>F. Sejarah singkat pemahaman tentang keelektronegatifan dan polaritas ikatan</h3></summary>
-
-  <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan keelektronegatifan dan polaritas ikatan secara tepat dalam rangkaian sejarah perkembangan pemahaman tentang keelektronegatifan dan polaritas ikatan. Keberhasilan subbab ini tampak ketika pembaca mengerjakan ulang pokok keelektronegatifan tanpa membuka contoh dan mampu menyebutkan syarat yang membuat pengerjaannya sah.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok sejarah singkat pemahaman tentang keelektronegatifan dalam sejarah perkembangan pemahaman tentang keelektronegatifan dan polaritas ikatan</li>
-    <li>Pokok polaritas ikatan pada subbab ini</li>
-    <li>Kerangka: peta Ashby membandingkan keluarga material sepintas; kerangka kerja terkait: sifat diturunkan dari struktur pada semua skala</li>
-    <li>Fokus bahasan: cara memeriksa kebenaran hasil pada pokok ini</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Definisi kerja yang dipakai sejak subbab ini: keelektronegatifan dan polaritas ikatan dipahami mengikuti pakem kelompok Ilmu dan Rekayasa Material — ikatan logam tak terarah; ionik dan kovalen terarah. Istilah penyusunnya — keelektronegatifan; polaritas ikatan — didefinisikan satu per satu sebelum dipakai, dan istilah yang mirip tetapi berlainan makna ditegaskan batasnya terhadap pokok tetangga di dalam sejarah perkembangan pemahaman tentang keelektronegatifan dan polaritas ikatan. Notasi serta singkatan ditulis lengkap saat pertama kali muncul (nama besaran, simbol, dan satuannya bila ada), kemudian dipakai secara konsisten sampai akhir bab; lambang yang sama tidak dibiarkan bergeser arti antar subbab.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Prosedur pada keelektronegatifan dan polaritas ikatan bertumpu pada pakem kelompok ini: Pareto front: material tereliminasi bila kalah di semua indeks. Setiap pemakaiannya ditulis sebagai urutan langkah yang dapat diperiksa ulang oleh pembaca lain.</p>
-  <ul>
-    <li>Tulis ulang soal keelektronegatifan dan polaritas ikatan dengan kalimat sendiri: apa datanya, apa yang dicari.</li>
-    <li>Periksa syarat berlakunya pakem pada data tersebut dan tuliskan alasan pemilihan kaidahnya di tepi pengerjaan.</li>
-    <li>Kerjakan substitusi tahap demi tahap tanpa melompat baris, jaga konsistensi satuan dan tanda pada setiap baris.</li>
-    <li>Tutup dengan uji balik: cocokkan hasil terhadap taksiran awal dan terhadap bunyi pertanyaan semula.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Satu contoh penuh membuka subbab ini: dari situasi sejarah perkembangan pemahaman tentang keelektronegatifan dan polaritas ikatan diambil kasus yang memuat keelektronegatifan, lalu keelektronegatifan dan polaritas ikatan dikerjakan mengikuti pakem struktur BCC, FCC, HCP memberi sifat mekanik berbeda sampai diperoleh hasil yang ditafsirkan maknanya dalam situasi tersebut.</p>
-  <ul>
-    <li>Latihan meniru: selesaikan kasus sejajar dengan mengganti data keelektronegatifan dari contoh, tanpa mengubah urutan langkahnya.</li>
-    <li>Latihan mengubah: susun ulang kasusnya sehingga keelektronegatifan dan polaritas ikatan harus dimulai dari besaran yang berbeda, dan jelaskan penyesuaian langkahnya.</li>
-    <li>Latihan menilai: bandingkan dua pengerjaan yang sama-sama sampai ke jawaban; tentukan mana yang alasannya sah dan tulis dasar penilaiannya.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Ruang lingkup subbab ini ialah pokok judulnya di dalam sejarah perkembangan pemahaman tentang keelektronegatifan dan polaritas ikatan. Ruang subbab sebelumnya ("Penerapan keelektronegatifan dan polaritas ikatan pada kasus nyata") dan subbab berikutnya ("Sintesis sementara mengenai keelektronegatifan dan polaritas ikatan") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Penerapan keelektronegatifan dan polaritas ikatan pada kasus nyata" sebagai bekal masuk; tanpa bekal itu, keelektronegatifan dan polaritas ikatan kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Sintesis sementara mengenai keelektronegatifan dan polaritas ikatan", yang memakai pokok ini sebagai langkah awal pengerjaannya. Dalam susunan cabang Material dan Metalurgi, subbab ini menempati simpul yang menghubungkan sejarah perkembangan pemahaman tentang keelektronegatifan dan polaritas ikatan dengan pakem dislokasi bergerak mudah membuat logam lunak dan ulet; menguasainya membuat pakem-pakem tetangga dalam bab ini terbaca sebagai satu kesatuan.</p>
-
-  </details>
-
-  <details>
-  <summary><h3>G. Sintesis sementara mengenai keelektronegatifan dan polaritas ikatan</h3></summary>
-
-  <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan keelektronegatifan dan polaritas ikatan secara tepat dalam rangkaian sejarah perkembangan pemahaman tentang keelektronegatifan dan polaritas ikatan. Pembaca dinyatakan tuntas bila sanggup memeriksa kewajaran hasil keelektronegatifan dan menunjukkan letak kekeliruan pada pengerjaan yang sengaja dibuat menyimpang.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok sintesis sementara mengenai keelektronegatifan dalam sejarah perkembangan pemahaman tentang keelektronegatifan dan polaritas ikatan</li>
-    <li>Pokok polaritas ikatan pada subbab ini</li>
-    <li>Kerangka: peta Ashby membandingkan keluarga material sepintas; dimensi hitung terkait: sifat diturunkan dari struktur pada semua skala</li>
-    <li>Fokus bahasan: penerapannya pada contoh dalam bab yang sama</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Pengertian pokok yang dikunci di subbab ini ialah keelektronegatifan dan polaritas ikatan, dibaca persis dalam pakem kelompok Ilmu dan Rekayasa Material: ikatan logam tak terarah; ionik dan kovalen terarah. Pembaca dikenalkan pada kosakata pokoknya — keelektronegatifan; polaritas ikatan — beserta notasi penulisannya sebelum masuk ke pengerjaan. Bila satu lambang muncul dalam dua konteks di sejarah perkembangan pemahaman tentang keelektronegatifan dan polaritas ikatan, perbedaannya ditandai secara eksplisit agar tidak terbawa keliru ke subbab berikutnya.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Rumus tumpuan subbab ini adalah pakem kelompok berikut: Pareto front: material tereliminasi bila kalah di semua indeks. Hubungan itu dipakai hanya setelah syarat pada data terpenuhi, bukan dihafal lepas dari konteks keelektronegatifan dan polaritas ikatan.</p>
-  <ul>
-    <li>Catat besaran yang diketahui dan yang ditanyakan pada keelektronegatifan dan polaritas ikatan, lengkap dengan satuan dan tandanya.</li>
-    <li>Tentukan kaidah dari pakem di atas yang syaratnya cocok dengan data; bila syaratnya tidak terpenuhi, kembali ke definisi pada label sebelumnya.</li>
-    <li>Ganti nilai ke dalam rumus selangkah demi selangkah — satu baris untuk satu operasi — supaya titik kekeliruan mudah dilacak.</li>
-    <li>Periksa hasil dengan taksiran kasar dan dengan memasukkannya kembali ke hubungan awal; hasil baru diterima bila kedua pemeriksaan itu lolos.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Contoh yang dikerjakan sampai tuntas memakai sebuah soal terstruktur tentang sejarah perkembangan pemahaman tentang keelektronegatifan dan polaritas ikatan yang memuat keelektronegatifan: diketahui dan ditanyakan ditulis lebih dulu, pakem dislokasi bergerak mudah membuat logam lunak dan ulet diterapkan pada keelektronegatifan dan polaritas ikatan baris demi baris disertai alasan tiap langkah, dan hasil akhirnya ditafsirkan kembali ke bunyi soal — tidak berhenti pada angka.</p>
-  <ul>
-    <li>Soal tiruan: kerjakan kembali contoh dengan data pada keelektronegatifan diganti; selesaikan sebelum membuka pembahasan.</li>
-    <li>Soal ubahan: tukar besaran yang ditanyakan pada keelektronegatifan dan polaritas ikatan, lalu tunjukkan langkah mana yang berubah karenanya.</li>
-    <li>Soal penalaran: periksa pengerjaan teman yang disediakan di subbab ini, temukan baris pertamanya yang keliru, dan perbaiki dengan alasan tertulis.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Ruang lingkup subbab ini ialah pokok judulnya di dalam sejarah perkembangan pemahaman tentang keelektronegatifan dan polaritas ikatan. Ruang subbab sebelumnya ("Sejarah singkat pemahaman tentang keelektronegatifan dan polaritas ikatan") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Sejarah singkat pemahaman tentang keelektronegatifan dan polaritas ikatan" sebagai bekal masuk; tanpa bekal itu, keelektronegatifan dan polaritas ikatan kehilangan titik berangkatnya. Sebagai subbab penutup bab, pokok ini merangkum bekal sejarah perkembangan pemahaman tentang keelektronegatifan dan polaritas ikatan untuk dipakai pada bab berikutnya, "Contoh penerapan gagasan kaca dan polimer amorf versus kristalin". Pada peta cabang Material dan Metalurgi, pokok ini bertumpu pada pakem sifat diturunkan dari struktur pada semua skala dan menjadi prasyarat membaca pakem lain dalam bab yang sama.</p>
-
-  </details>
-
 </details>
 
 <details>
-<summary><h2>Bab 17: Contoh penerapan gagasan kaca dan polimer amorf versus kristalin</h2></summary>
-
-<p><em>Konteks bab:</em> Di dalam susunan buku, bab ini termasuk kelompok bahasan buku "Atom, Ikatan, dan Kristal: Fondasi Semua Sifat Material" (Bidang Teknik Mesin, cabang Material dan Metalurgi, kelompok Ilmu dan Rekayasa Material). Isi bab bergerak melalui bukti, data, dan contoh pendukung kaca dan polimer amorf versus kristalin; Batas keabsahan dan kegagalan model kaca dan polimer amorf versus kristalin; Salah tafsir yang lazim mengenai kaca dan polimer amorf versus kristalin; Pertanyaan terbuka terkait kaca dan polimer amorf versus kristalin. Uraian lengkapnya mengikuti Batas Cakupan buku yang tertulis pada awal berkas, dengan contoh penerapan gagasan kaca dan polimer amorf versus kristalin sebagai benang merah bahasannya.</p>
-
+<summary><h2>Bab 17: Studi Kasus Terpadu: Perbandingan Besi, Aluminium, dan SiC</h2></summary>
+<p><strong>Catatan:</strong> Mengaplikasikan seluruh konsep Buku 02 secara utuh untuk membedah perbedaan ekstrem tiga material teknik populer.</p>
   <details>
-  <summary><h3>A. Bukti, data, dan contoh pendukung kaca dan polimer amorf versus kristalin</h3></summary>
-
+  <summary><h3>A. Identifikasi atom, ikatan, dan struktur ketiga bahan</h3></summary>
+  <p><strong>Catatan:</strong> Fokus pemeriksaan subbab ini: Memetakan konfigurasi elektron, tipe ikatan, dan struktur kristal Fe alpha, Al, dan SiC.</p>
   <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan kaca dan polimer amorf versus kristalin secara tepat dalam rangkaian contoh penerapan gagasan kaca dan polimer amorf versus kristalin. Keberhasilan subbab ini tampak ketika pembaca mengerjakan ulang pokok kaca tanpa membuka contoh dan mampu menyebutkan syarat yang membuat pengerjaannya sah.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok bukti dalam contoh penerapan gagasan kaca dan polimer amorf versus kristalin</li>
-    <li>Pokok data pada subbab ini</li>
-    <li>Pokok dan contoh pendukung kaca pada subbab ini</li>
-    <li>Kerangka: peta Ashby membandingkan keluarga material sepintas; kerangka kerja terkait: ikatan logam tak terarah; ionik dan kovalen terarah</li>
-    <li>Fokus bahasan: cara memeriksa kebenaran hasil pada pokok ini</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Subbab ini membuka dengan menegaskan arti kaca dan polimer amorf versus kristalin sebagaimana dirumuskan pakem kelompok Ilmu dan Rekayasa Material: struktur BCC, FCC, HCP memberi sifat mekanik berbeda. Pembaca dikenalkan pada kosakata pokoknya — kaca; polimer amorf versus kristalin — beserta notasi penulisannya sebelum masuk ke pengerjaan. Bila satu lambang muncul dalam dua konteks di contoh penerapan gagasan kaca dan polimer amorf versus kristalin, perbedaannya ditandai secara eksplisit agar tidak terbawa keliru ke subbab berikutnya.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Kaidah hitung yang mengatur kaca dan polimer amorf versus kristalin diringkas oleh pakem kelompok berikut: Pareto front: material tereliminasi bila kalah di semua indeks. Subbab ini menurunkan kaidah itu dari definisi, lalu memakainya dalam prosedur baku berikut.</p>
-  <ul>
-    <li>Berangkat dari definisi kaca dan polimer amorf versus kristalin pada label sebelumnya, tuliskan hubungan yang menghubungkan besaran diketahui dengan yang ditanyakan.</li>
-    <li>Susun data ke bentuk yang diminta kaidah (samakan satuan, rapikan tanda, kelompokkan suku sejenis bila ada).</li>
-    <li>Jalankan prosedur baris demi baris; di setiap pergantian baris, sebutkan kaidah yang dipakai agar pengerjaan dapat diaudit.</li>
-    <li>Nilai hasil dengan dua cara: taksiran kewajaran dan pengerjaan balik dari jawaban menuju data awal.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Contoh terpandu pada subbab ini menuntaskan satu kasus kaca dari awal sampai akhir: rumusan soal, penerapan pakem dislokasi bergerak mudah membuat logam lunak dan ulet pada kaca dan polimer amorf versus kristalin, sampai penafsiran hasil — setiap baris hitungan diberi keterangan kaidah yang sedang dipakai.</p>
-  <ul>
-    <li>Kerjakan soal dengan pola contoh tetapi data kaca yang baru; kunci hanya memuat hasil akhir, jadi langkah harus ditulis lengkap.</li>
-    <li>Buat satu soal setara tentang kaca dan polimer amorf versus kristalin dari konteks bab ini, tukarkan dengan pembaca lain, dan nilai pengerjaannya memakai daftar periksa subbab ini.</li>
-    <li>Tutup subbab dengan satu soal campuran yang memadukan subbab ini dengan subbab sebelumnya dalam bab yang sama.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Ruang lingkup subbab ini ialah pokok judulnya di dalam contoh penerapan gagasan kaca dan polimer amorf versus kristalin. Ruang subbab berikutnya ("Batas keabsahan dan kegagalan model kaca dan polimer amorf versus kristalin") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Sebagai subbab pembuka, kaca dan polimer amorf versus kristalin meletakkan bekal bagi seluruh rangkaian contoh penerapan gagasan kaca dan polimer amorf versus kristalin. Ke depan, hasilnya diteruskan ke "Batas keabsahan dan kegagalan model kaca dan polimer amorf versus kristalin", yang memakai pokok ini sebagai langkah awal pengerjaannya. Kedudukan subbab ini pada cabang Material dan Metalurgi ditopang oleh pakem peta Ashby membandingkan keluarga material sepintas; dari simpul itulah jalur belajar diteruskan ke pokok lain yang memakai hasil kaca dan polimer amorf versus kristalin sebagai bahan mentahnya.</p>
-
+  <h4>Tujuan</h4><p>Memetakan konfigurasi elektron, tipe ikatan, dan struktur kristal Fe alpha, Al, dan SiC.</p>
+  <h4>Poin bahasan</h4><p>Fe alpha (BCC, logam), Al (FCC, logam), SiC (zinc blende/heksagonal, ~88% kovalen). (Callister &amp; Rethwisch, 2018)</p>
+  <h4>Definisi &amp; notasi</h4><p>Periksa ΔX Si-C = 2,55 - 1,90 = 0,65 → %IC ≈ 10% (sangat dominan kovalen!).</p>
+  <h4>Rumus &amp; prosedur</h4><p>Tulis tabel perbandingan dasar ketiga material di awal analisis.</p>
+  <h4>Contoh &amp; latihan</h4><p>Perbedaan jenis ikatan ini langsung menjadi akar mengapa SiC jauh lebih keras namun getas dibandingkan besi maupun aluminium. Verifikasi %IC SiC.</p>
+  <h4>Batas Cakupan</h4><p>Hanya meninjau struktur standar suhu ruang.</p>
+  <h4>Keterkaitan</h4><p>Memulai Bab 18.</p>
+  <h4>Kesalahan umum</h4><p>Menganggap SiC adalah paduan logam silikon dan karbon.</p>
   </details>
-
   <details>
-  <summary><h3>B. Batas keabsahan dan kegagalan model kaca dan polimer amorf versus kristalin</h3></summary>
-
+  <summary><h3>B. Perhitungan parameter kisi dan densitas teoretis</h3></summary>
+  <p><strong>Catatan:</strong> Fokus pemeriksaan subbab ini: Menghitung dan membandingkan hasil densitas teoretis terhadap nilai tabel industri.</p>
   <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan kaca dan polimer amorf versus kristalin secara tepat dalam rangkaian contoh penerapan gagasan kaca dan polimer amorf versus kristalin. Keberhasilan subbab ini tampak ketika pembaca mengerjakan ulang pokok kaca tanpa membuka contoh dan mampu menyebutkan syarat yang membuat pengerjaannya sah.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok batas keabsahan dalam contoh penerapan gagasan kaca dan polimer amorf versus kristalin</li>
-    <li>Pokok kegagalan model kaca pada subbab ini</li>
-    <li>Pokok polimer amorf versus kristalin pada subbab ini</li>
-    <li>Kerangka: indeks Ashby balok ringan-kaku: E^1/2 / rho dimaksimalkan; dimensi hitung terkait: dislokasi bergerak mudah membuat logam lunak dan ulet</li>
-    <li>Fokus bahasan: penerapannya pada contoh dalam bab yang sama</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Definisi kerja yang dipakai sejak subbab ini: kaca dan polimer amorf versus kristalin dipahami mengikuti pakem kelompok Ilmu dan Rekayasa Material — sifat diturunkan dari struktur pada semua skala. Unsur istilah yang menyusunnya (kaca; polimer amorf versus kristalin) diurai lebih dulu, sebab kekeliruan pada contoh penerapan gagasan kaca dan polimer amorf versus kristalin umumnya berawal dari istilah yang tertukar. Setiap lambang diperkenalkan bersama nama besaran dan satuannya, lalu dipertahankan maknanya sampai bab berakhir.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Prosedur pada kaca dan polimer amorf versus kristalin bertumpu pada pakem kelompok ini: peta Ashby membandingkan keluarga material sepintas. Setiap pemakaiannya ditulis sebagai urutan langkah yang dapat diperiksa ulang oleh pembaca lain.</p>
-  <ul>
-    <li>Tulis ulang soal kaca dan polimer amorf versus kristalin dengan kalimat sendiri: apa datanya, apa yang dicari.</li>
-    <li>Periksa syarat berlakunya pakem pada data tersebut dan tuliskan alasan pemilihan kaidahnya di tepi pengerjaan.</li>
-    <li>Kerjakan substitusi tahap demi tahap tanpa melompat baris, jaga konsistensi satuan dan tanda pada setiap baris.</li>
-    <li>Tutup dengan uji balik: cocokkan hasil terhadap taksiran awal dan terhadap bunyi pertanyaan semula.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Satu contoh penuh membuka subbab ini: dari situasi contoh penerapan gagasan kaca dan polimer amorf versus kristalin diambil kasus yang memuat kaca, lalu kaca dan polimer amorf versus kristalin dikerjakan mengikuti pakem struktur BCC, FCC, HCP memberi sifat mekanik berbeda sampai diperoleh hasil yang ditafsirkan maknanya dalam situasi tersebut.</p>
-  <ul>
-    <li>Latihan meniru: selesaikan kasus sejajar dengan mengganti data kaca dari contoh, tanpa mengubah urutan langkahnya.</li>
-    <li>Latihan mengubah: susun ulang kasusnya sehingga kaca dan polimer amorf versus kristalin harus dimulai dari besaran yang berbeda, dan jelaskan penyesuaian langkahnya.</li>
-    <li>Latihan menilai: bandingkan dua pengerjaan yang sama-sama sampai ke jawaban; tentukan mana yang alasannya sah dan tulis dasar penilaiannya.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Ruang lingkup subbab ini ialah pokok judulnya di dalam contoh penerapan gagasan kaca dan polimer amorf versus kristalin. Ruang subbab sebelumnya ("Bukti, data, dan contoh pendukung kaca dan polimer amorf versus kristalin") dan subbab berikutnya ("Salah tafsir yang lazim mengenai kaca dan polimer amorf versus kristalin") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Bukti, data, dan contoh pendukung kaca dan polimer amorf versus kristalin" sebagai bekal masuk; tanpa bekal itu, kaca dan polimer amorf versus kristalin kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Salah tafsir yang lazim mengenai kaca dan polimer amorf versus kristalin", yang memakai pokok ini sebagai langkah awal pengerjaannya. Dalam susunan cabang Material dan Metalurgi, subbab ini menempati simpul yang menghubungkan contoh penerapan gagasan kaca dan polimer amorf versus kristalin dengan pakem dislokasi bergerak mudah membuat logam lunak dan ulet; menguasainya membuat pakem-pakem tetangga dalam bab ini terbaca sebagai satu kesatuan.</p>
-
+  <h4>Tujuan</h4><p>Menghitung dan membandingkan hasil densitas teoretis terhadap nilai tabel industri.</p>
+  <h4>Poin bahasan</h4><p>Fe (a=0,287 nm, n=2, A=55,85 → 7,87 g/cm³); Al (a=0,405 nm, n=4, A=26,98 → 2,70 g/cm³); SiC (a=0,436 nm, n=4 pasang, A=40,10 → 3,21 g/cm³). (Askeland &amp; Wright, 2016)</p>
+  <h4>Definisi &amp; notasi</h4><p>Gunakan V_C = a³ dan N_A = 6,022e23 secara konsisten.</p>
+  <h4>Rumus &amp; prosedur</h4><p>Cek galat persen terhadap densitas terukur masing-masing bahan.</p>
+  <h4>Contoh &amp; latihan</h4><p>Meski SiC sangat kuat dan keras, strukturnya yang terbuka (APF rendah) membuatnya hanya sedikit lebih berat dari aluminium dan kurang dari setengah berat baja! Verifikasi ulang hitungan SiC.</p>
+  <h4>Batas Cakupan</h4><p>Struktur SiC memiliki banyak politipe (beta-SiC kubik dipakai di contoh).</p>
+  <h4>Keterkaitan</h4><p>Menerapkan Bab 7A secara utuh.</p>
+  <h4>Kesalahan umum</h4><p>Lupa menjumlahkan massa atom Si + C (28,09 + 12,01 = 40,10) pada SiC.</p>
   </details>
-
   <details>
-  <summary><h3>C. Salah tafsir yang lazim mengenai kaca dan polimer amorf versus kristalin</h3></summary>
-
+  <summary><h3>C. Kaitan sifat mekanis: kekakuan, titik lebur, dan keuletan</h3></summary>
+  <p><strong>Catatan:</strong> Fokus pemeriksaan subbab ini: Menghubungkan E, T_m, dan sifat patah terhadap kurva energi potensial serta sistem slip.</p>
   <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan kaca dan polimer amorf versus kristalin secara tepat dalam rangkaian contoh penerapan gagasan kaca dan polimer amorf versus kristalin. Tujuan ini terukur dari langkah tertulis yang lengkap pada soal setara mengenai kaca — bukan dari jawaban akhir yang ditebak tanpa alasan.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok salah tafsir yang lazim mengenai kaca dalam contoh penerapan gagasan kaca dan polimer amorf versus kristalin</li>
-    <li>Pokok polimer amorf versus kristalin pada subbab ini</li>
-    <li>Kerangka: dislokasi bergerak mudah membuat logam lunak dan ulet; kerangka kerja terkait: ikatan logam tak terarah; ionik dan kovalen terarah</li>
-    <li>Fokus bahasan: bagian pembentuknya beserta hubungan antarunsur</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Pengertian pokok yang dikunci di subbab ini ialah kaca dan polimer amorf versus kristalin, dibaca persis dalam pakem kelompok Ilmu dan Rekayasa Material: indeks Ashby balok ringan-kaku: E^1/2 / rho dimaksimalkan. Pembaca dikenalkan pada kosakata pokoknya — kaca; polimer amorf versus kristalin — beserta notasi penulisannya sebelum masuk ke pengerjaan. Bila satu lambang muncul dalam dua konteks di contoh penerapan gagasan kaca dan polimer amorf versus kristalin, perbedaannya ditandai secara eksplisit agar tidak terbawa keliru ke subbab berikutnya.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Rumus tumpuan subbab ini adalah pakem kelompok berikut: Pareto front: material tereliminasi bila kalah di semua indeks. Hubungan itu dipakai hanya setelah syarat pada data terpenuhi, bukan dihafal lepas dari konteks kaca dan polimer amorf versus kristalin.</p>
-  <ul>
-    <li>Catat besaran yang diketahui dan yang ditanyakan pada kaca dan polimer amorf versus kristalin, lengkap dengan satuan dan tandanya.</li>
-    <li>Tentukan kaidah dari pakem di atas yang syaratnya cocok dengan data; bila syaratnya tidak terpenuhi, kembali ke definisi pada label sebelumnya.</li>
-    <li>Ganti nilai ke dalam rumus selangkah demi selangkah — satu baris untuk satu operasi — supaya titik kekeliruan mudah dilacak.</li>
-    <li>Periksa hasil dengan taksiran kasar dan dengan memasukkannya kembali ke hubungan awal; hasil baru diterima bila kedua pemeriksaan itu lolos.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Contoh yang dikerjakan sampai tuntas memakai sebuah soal terstruktur tentang contoh penerapan gagasan kaca dan polimer amorf versus kristalin yang memuat kaca: diketahui dan ditanyakan ditulis lebih dulu, pakem dislokasi bergerak mudah membuat logam lunak dan ulet diterapkan pada kaca dan polimer amorf versus kristalin baris demi baris disertai alasan tiap langkah, dan hasil akhirnya ditafsirkan kembali ke bunyi soal — tidak berhenti pada angka.</p>
-  <ul>
-    <li>Soal tiruan: kerjakan kembali contoh dengan data pada kaca diganti; selesaikan sebelum membuka pembahasan.</li>
-    <li>Soal ubahan: tukar besaran yang ditanyakan pada kaca dan polimer amorf versus kristalin, lalu tunjukkan langkah mana yang berubah karenanya.</li>
-    <li>Soal penalaran: periksa pengerjaan teman yang disediakan di subbab ini, temukan baris pertamanya yang keliru, dan perbaiki dengan alasan tertulis.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Subbab ini hanya membahas pokok pada judulnya dalam contoh penerapan gagasan kaca dan polimer amorf versus kristalin. Ruang subbab sebelumnya ("Batas keabsahan dan kegagalan model kaca dan polimer amorf versus kristalin") dan subbab berikutnya ("Pertanyaan terbuka terkait kaca dan polimer amorf versus kristalin") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Batas keabsahan dan kegagalan model kaca dan polimer amorf versus kristalin" sebagai bekal masuk; tanpa bekal itu, kaca dan polimer amorf versus kristalin kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Pertanyaan terbuka terkait kaca dan polimer amorf versus kristalin", yang memakai pokok ini sebagai langkah awal pengerjaannya. Pada peta cabang Material dan Metalurgi, pokok ini bertumpu pada pakem peta Ashby membandingkan keluarga material sepintas dan menjadi prasyarat membaca pakem lain dalam bab yang sama.</p>
-
-  <h4>Kesalahan umum</h4>
-  <p>Kekeliruan yang paling sering muncul pada kaca dan polimer amorf versus kristalin ialah melompat ke hitungan sebelum memeriksa syarat kaidah yang dipakai (Pareto front: material tereliminasi bila kalah di semua indeks); hasilnya tampak rapi padahal tidak berlaku. Subbab ini menandai titik periksa syarat itu secara eksplisit dan menampilkan satu pengerjaan keliru yang lalu diperbaiki baris demi baris.</p>
-
+  <h4>Tujuan</h4><p>Menghubungkan E, T_m, dan sifat patah terhadap kurva energi potensial serta sistem slip.</p>
+  <h4>Poin bahasan</h4><p>Fe: E=207 GPa, T_m=1538 °C (ulet); Al: E=69 GPa, T_m=660 °C (sangat ulet FCC); SiC: E=410 GPa, T_m≈2700 °C (getas). (Callister &amp; Rethwisch, 2018)</p>
+  <h4>Definisi &amp; notasi</h4><p>Kesesuaian arah: energi ikat terkuat (SiC) memberi E dan T_m tertinggi namun menghalangi slip.</p>
+  <h4>Rumus &amp; prosedur</h4><p>Bandingkan rasio E/rho ketiganya: Fe≈26,3; Al≈25,6; SiC≈127,7!</p>
+  <h4>Contoh &amp; latihan</h4><p>Aluminium cocok untuk bodi ringan mudah dibentuk, baja untuk rangka tahan lelah ekonomis, dan SiC untuk nosel aus ekstrem bersuhu tinggi. Jelaskan keunggulan rasio kekakuan spesifik SiC.</p>
+  <h4>Batas Cakupan</h4><p>Belum memasukkan mekanisme pengerasan paduan (Buku 03).</p>
+  <h4>Keterkaitan</h4><p>Menerapkan Bab 12A, 12B, dan 12E.</p>
+  <h4>Kesalahan umum</h4><p>Menganggap material paling kaku otomatis paling cocok untuk semua rangka mesin.</p>
   </details>
-
   <details>
-  <summary><h3>D. Pertanyaan terbuka terkait kaca dan polimer amorf versus kristalin</h3></summary>
-
+  <summary><h3>D. Evaluasi konduktivitas listrik dan termal</h3></summary>
+  <p><strong>Catatan:</strong> Fokus pemeriksaan subbab ini: Memprediksi perilaku hantar arus dan panas dari teori elektron bebas vs fonon.</p>
   <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan kaca dan polimer amorf versus kristalin secara tepat dalam rangkaian contoh penerapan gagasan kaca dan polimer amorf versus kristalin. Pembaca dinyatakan tuntas bila sanggup memeriksa kewajaran hasil kaca dan menunjukkan letak kekeliruan pada pengerjaan yang sengaja dibuat menyimpang.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok pertanyaan terbuka terkait kaca dalam contoh penerapan gagasan kaca dan polimer amorf versus kristalin</li>
-    <li>Pokok polimer amorf versus kristalin pada subbab ini</li>
-    <li>Kerangka: Pareto front: material tereliminasi bila kalah di semua indeks; dimensi hitung terkait: indeks Ashby balok ringan-kaku: E^1/2 / rho dimaksimalkan</li>
-    <li>Fokus bahasan: batas penggunaannya di luar konteks bab ini</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Pengertian pokok yang dikunci di subbab ini ialah kaca dan polimer amorf versus kristalin, dibaca persis dalam pakem kelompok Ilmu dan Rekayasa Material: indeks Ashby balok ringan-kaku: E^1/2 / rho dimaksimalkan. Pembaca dikenalkan pada kosakata pokoknya — kaca; polimer amorf versus kristalin — beserta notasi penulisannya sebelum masuk ke pengerjaan. Bila satu lambang muncul dalam dua konteks di contoh penerapan gagasan kaca dan polimer amorf versus kristalin, perbedaannya ditandai secara eksplisit agar tidak terbawa keliru ke subbab berikutnya.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Rumus tumpuan subbab ini adalah pakem kelompok berikut: struktur BCC, FCC, HCP memberi sifat mekanik berbeda. Hubungan itu dipakai hanya setelah syarat pada data terpenuhi, bukan dihafal lepas dari konteks kaca dan polimer amorf versus kristalin.</p>
-  <ul>
-    <li>Catat besaran yang diketahui dan yang ditanyakan pada kaca dan polimer amorf versus kristalin, lengkap dengan satuan dan tandanya.</li>
-    <li>Tentukan kaidah dari pakem di atas yang syaratnya cocok dengan data; bila syaratnya tidak terpenuhi, kembali ke definisi pada label sebelumnya.</li>
-    <li>Ganti nilai ke dalam rumus selangkah demi selangkah — satu baris untuk satu operasi — supaya titik kekeliruan mudah dilacak.</li>
-    <li>Periksa hasil dengan taksiran kasar dan dengan memasukkannya kembali ke hubungan awal; hasil baru diterima bila kedua pemeriksaan itu lolos.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Contoh yang dikerjakan sampai tuntas memakai sebuah soal terstruktur tentang contoh penerapan gagasan kaca dan polimer amorf versus kristalin yang memuat kaca: diketahui dan ditanyakan ditulis lebih dulu, pakem dislokasi bergerak mudah membuat logam lunak dan ulet diterapkan pada kaca dan polimer amorf versus kristalin baris demi baris disertai alasan tiap langkah, dan hasil akhirnya ditafsirkan kembali ke bunyi soal — tidak berhenti pada angka.</p>
-  <ul>
-    <li>Soal tiruan: kerjakan kembali contoh dengan data pada kaca diganti; selesaikan sebelum membuka pembahasan.</li>
-    <li>Soal ubahan: tukar besaran yang ditanyakan pada kaca dan polimer amorf versus kristalin, lalu tunjukkan langkah mana yang berubah karenanya.</li>
-    <li>Soal penalaran: periksa pengerjaan teman yang disediakan di subbab ini, temukan baris pertamanya yang keliru, dan perbaiki dengan alasan tertulis.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Subbab ini hanya membahas pokok pada judulnya dalam contoh penerapan gagasan kaca dan polimer amorf versus kristalin. Ruang subbab sebelumnya ("Salah tafsir yang lazim mengenai kaca dan polimer amorf versus kristalin") dan subbab berikutnya ("Perbandingan dengan pendekatan lain dalam kaca dan polimer amorf versus kristalin") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Salah tafsir yang lazim mengenai kaca dan polimer amorf versus kristalin" sebagai bekal masuk; tanpa bekal itu, kaca dan polimer amorf versus kristalin kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Perbandingan dengan pendekatan lain dalam kaca dan polimer amorf versus kristalin", yang memakai pokok ini sebagai langkah awal pengerjaannya. Pada peta cabang Material dan Metalurgi, pokok ini bertumpu pada pakem ikatan logam tak terarah; ionik dan kovalen terarah dan menjadi prasyarat membaca pakem lain dalam bab yang sama.</p>
-
+  <h4>Tujuan</h4><p>Memprediksi perilaku hantar arus dan panas dari teori elektron bebas vs fonon.</p>
+  <h4>Poin bahasan</h4><p>Al: konduktor listrik/panas unggul; Fe: konduktor sedang; SiC: semikonduktor/isolator dengan konduktivitas termal tinggi. (Askeland &amp; Wright, 2016)</p>
+  <h4>Definisi &amp; notasi</h4><p>Konduktivitas termal kasar: Al≈237, Fe≈80, SiC≈120-200 W/(m·K).</p>
+  <h4>Rumus &amp; prosedur</h4><p>Pilih bahan berdasar apakah komponen wajib menghantar listrik sekaligus panas atau justru mengisolasi listrik.</p>
+  <h4>Contoh &amp; latihan</h4><p>Pada heatsink elektronika daya tinggi, substrat SiC/AlN membuang panas sangat cepat sembari tetap mengisolasi tegangan tinggi dari sasis logam! Jelaskan mengapa SiC tetap bagus menghantar panas.</p>
+  <h4>Batas Cakupan</h4><p>Sifat elektronik doping SiC daya dibahas di Bidang 04.</p>
+  <h4>Keterkaitan</h4><p>Menerapkan Bab 12C dan 12D.</p>
+  <h4>Kesalahan umum</h4><p>Mengira konduktor listrik sedang seperti baja selalu berkonduktivitas termal lebih tinggi dari keramik.</p>
   </details>
-
   <details>
-  <summary><h3>E. Perbandingan dengan pendekatan lain dalam kaca dan polimer amorf versus kristalin</h3></summary>
-
+  <summary><h3>E. Kesimpulan desain dan pemilihan berbasis fondasi atom</h3></summary>
+  <p><strong>Catatan:</strong> Fokus pemeriksaan subbab ini: Merangkum bagaimana pemahaman atom-ikatan-kristal menghilangkan tebakan buta dalam memilih material.</p>
   <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan kaca dan polimer amorf versus kristalin secara tepat dalam rangkaian contoh penerapan gagasan kaca dan polimer amorf versus kristalin. Pembaca dinyatakan tuntas bila sanggup memeriksa kewajaran hasil kaca dan menunjukkan letak kekeliruan pada pengerjaan yang sengaja dibuat menyimpang.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok perbandingan dengan pendekatan lain dalam kaca dalam contoh penerapan gagasan kaca dan polimer amorf versus kristalin</li>
-    <li>Pokok polimer amorf versus kristalin pada subbab ini</li>
-    <li>Kerangka: sifat diturunkan dari struktur pada semua skala; kerangka kerja terkait: dislokasi bergerak mudah membuat logam lunak dan ulet</li>
-    <li>Fokus bahasan: batas penggunaannya di luar konteks bab ini</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Definisi kerja yang dipakai sejak subbab ini: kaca dan polimer amorf versus kristalin dipahami mengikuti pakem kelompok Ilmu dan Rekayasa Material — ikatan logam tak terarah; ionik dan kovalen terarah. Unsur istilah yang menyusunnya (kaca; polimer amorf versus kristalin) diurai lebih dulu, sebab kekeliruan pada contoh penerapan gagasan kaca dan polimer amorf versus kristalin umumnya berawal dari istilah yang tertukar. Setiap lambang diperkenalkan bersama nama besaran dan satuannya, lalu dipertahankan maknanya sampai bab berakhir.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Prosedur pada kaca dan polimer amorf versus kristalin bertumpu pada pakem kelompok ini: sifat diturunkan dari struktur pada semua skala. Setiap pemakaiannya ditulis sebagai urutan langkah yang dapat diperiksa ulang oleh pembaca lain.</p>
-  <ul>
-    <li>Tulis ulang soal kaca dan polimer amorf versus kristalin dengan kalimat sendiri: apa datanya, apa yang dicari.</li>
-    <li>Periksa syarat berlakunya pakem pada data tersebut dan tuliskan alasan pemilihan kaidahnya di tepi pengerjaan.</li>
-    <li>Kerjakan substitusi tahap demi tahap tanpa melompat baris, jaga konsistensi satuan dan tanda pada setiap baris.</li>
-    <li>Tutup dengan uji balik: cocokkan hasil terhadap taksiran awal dan terhadap bunyi pertanyaan semula.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Satu contoh penuh membuka subbab ini: dari situasi contoh penerapan gagasan kaca dan polimer amorf versus kristalin diambil kasus yang memuat kaca, lalu kaca dan polimer amorf versus kristalin dikerjakan mengikuti pakem indeks Ashby balok ringan-kaku: E^1/2 / rho dimaksimalkan sampai diperoleh hasil yang ditafsirkan maknanya dalam situasi tersebut.</p>
-  <ul>
-    <li>Latihan meniru: selesaikan kasus sejajar dengan mengganti data kaca dari contoh, tanpa mengubah urutan langkahnya.</li>
-    <li>Latihan mengubah: susun ulang kasusnya sehingga kaca dan polimer amorf versus kristalin harus dimulai dari besaran yang berbeda, dan jelaskan penyesuaian langkahnya.</li>
-    <li>Latihan menilai: bandingkan dua pengerjaan yang sama-sama sampai ke jawaban; tentukan mana yang alasannya sah dan tulis dasar penilaiannya.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Di sini contoh penerapan gagasan kaca dan polimer amorf versus kristalin dibatasi pada pokok judul subbab ini saja. Ruang subbab sebelumnya ("Pertanyaan terbuka terkait kaca dan polimer amorf versus kristalin") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Pertanyaan terbuka terkait kaca dan polimer amorf versus kristalin" sebagai bekal masuk; tanpa bekal itu, kaca dan polimer amorf versus kristalin kehilangan titik berangkatnya. Sebagai subbab penutup bab, pokok ini merangkum bekal contoh penerapan gagasan kaca dan polimer amorf versus kristalin untuk dipakai pada bab berikutnya, "Sintesis dan pertanyaan terbuka: atom, Ikatan, dan Kristal: Fondasi Semua Sifat Material". Dalam susunan cabang Material dan Metalurgi, subbab ini menempati simpul yang menghubungkan contoh penerapan gagasan kaca dan polimer amorf versus kristalin dengan pakem peta Ashby membandingkan keluarga material sepintas; menguasainya membuat pakem-pakem tetangga dalam bab ini terbaca sebagai satu kesatuan.</p>
-
+  <h4>Tujuan</h4><p>Merangkum bagaimana pemahaman atom-ikatan-kristal menghilangkan tebakan buta dalam memilih material.</p>
+  <h4>Poin bahasan</h4><p>Keputusan teknik selalu dapat dilacak kembali ke elektron valensi, ikatan, dan keteraturan kisi. (Ashby, 2016)</p>
+  <h4>Definisi &amp; notasi</h4><p>Rantai penuh: Komposisi → Ikatan → Kristal → Sifat → Kinerja.</p>
+  <h4>Rumus &amp; prosedur</h4><p>Gunakan metode empat langkah ini saat mengevaluasi material baru di masa depan.</p>
+  <h4>Contoh &amp; latihan</h4><p>Dengan memetakan ikatan dan struktur, kita langsung memahami mengapa satu bahan cocok sebagai kabel (Al), rangka ulet (Fe), atau segel tahan aus suhu tinggi (SiC). Sebutkan satu batasan model kristal sempurna.</p>
+  <h4>Batas Cakupan</h4><p>Menutup keseluruhan studi kasus Buku 02.</p>
+  <h4>Keterkaitan</h4><p>Menyambungkan seluruh seri ke Buku 03.</p>
+  <h4>Kesalahan umum</h4><p>Berhenti pada hafalan angka katalog tanpa mengerti akar atomistiknya.</p>
   </details>
-
 </details>
 
 <details>
-<summary><h2>Bab 18: Sintesis dan pertanyaan terbuka: atom, Ikatan, dan Kristal: Fondasi Semua Sifat Material</h2></summary>
-
-<p><em>Konteks bab:</em> Bab ini merupakan satu rangkaian bahasan dalam buku "Atom, Ikatan, dan Kristal: Fondasi Semua Sifat Material" (Bidang Teknik Mesin, cabang Material dan Metalurgi, kelompok Ilmu dan Rekayasa Material). Isi bab bergerak melalui pengertian sintesis dan pertanyaan terbuka buku ini dan kedudukannya dalam bab ini; Bukti, data, dan contoh pendukung sintesis dan pertanyaan terbuka buku ini; Penerapan sintesis dan pertanyaan terbuka buku ini pada kasus nyata; Batas keabsahan dan kegagalan model sintesis dan pertanyaan terbuka buku ini. Uraian lengkapnya mengikuti Batas Cakupan buku yang tertulis pada awal berkas, dengan sintesis dan pertanyaan terbuka: atom, Ikatan, dan Kristal: Fondasi Semua Sifat Material sebagai benang merah bahasannya.</p>
-
+<summary><h2>Bab 18: Transisi ke Buku 03: Mengapa Kristal Nyata Tidak Sempurna</h2></summary>
+<p><strong>Catatan:</strong> Menutup Buku 02 dengan memperkenalkan paradoks kesenjangan antara kekuatan teoretis kristal sempurna dan bahan nyata.</p>
   <details>
-  <summary><h3>A. Pengertian sintesis dan pertanyaan terbuka buku ini dan kedudukannya dalam bab ini</h3></summary>
-
+  <summary><h3>A. Perhitungan kekuatan geser teoretis kristal sempurna</h3></summary>
+  <p><strong>Catatan:</strong> Fokus pemeriksaan subbab ini: Menunjukkan prediksi kekuatan kristal ideal tanpa cacat memakai model geseran serempak Frenkel.</p>
   <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan sintesis dan pertanyaan terbuka buku ini secara tepat dalam rangkaian sintesis dan pertanyaan terbuka: atom, Ikatan, dan Kristal: Fondasi Semua Sifat Material. Tujuan ini terukur dari langkah tertulis yang lengkap pada soal setara mengenai sintesis — bukan dari jawaban akhir yang ditebak tanpa alasan.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok pengertian sintesis dalam sintesis dan pertanyaan terbuka: atom, Ikatan, dan Kristal: Fondasi Semua Sifat Material</li>
-    <li>Pokok pertanyaan terbuka buku ini pada subbab ini</li>
-    <li>Pokok kedudukannya dalam bab ini pada subbab ini</li>
-    <li>Kerangka: peta Ashby membandingkan keluarga material sepintas; dimensi hitung terkait: sifat diturunkan dari struktur pada semua skala</li>
-    <li>Fokus bahasan: kesalahan tafsir yang paling sering muncul pada pokok ini</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Subbab ini membuka dengan menegaskan arti sintesis dan pertanyaan terbuka buku ini sebagaimana dirumuskan pakem kelompok Ilmu dan Rekayasa Material: sifat diturunkan dari struktur pada semua skala. Pembaca dikenalkan pada kosakata pokoknya — sintesis; pertanyaan terbuka buku ini — beserta notasi penulisannya sebelum masuk ke pengerjaan. Bila satu lambang muncul dalam dua konteks di sintesis dan pertanyaan terbuka: atom, Ikatan, dan Kristal: Fondasi Semua Sifat Material, perbedaannya ditandai secara eksplisit agar tidak terbawa keliru ke subbab berikutnya.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Kaidah hitung yang mengatur sintesis dan pertanyaan terbuka buku ini diringkas oleh pakem kelompok berikut: Pareto front: material tereliminasi bila kalah di semua indeks. Subbab ini menurunkan kaidah itu dari definisi, lalu memakainya dalam prosedur baku berikut.</p>
-  <ul>
-    <li>Berangkat dari definisi sintesis dan pertanyaan terbuka buku ini pada label sebelumnya, tuliskan hubungan yang menghubungkan besaran diketahui dengan yang ditanyakan.</li>
-    <li>Susun data ke bentuk yang diminta kaidah (samakan satuan, rapikan tanda, kelompokkan suku sejenis bila ada).</li>
-    <li>Jalankan prosedur baris demi baris; di setiap pergantian baris, sebutkan kaidah yang dipakai agar pengerjaan dapat diaudit.</li>
-    <li>Nilai hasil dengan dua cara: taksiran kewajaran dan pengerjaan balik dari jawaban menuju data awal.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Contoh terpandu pada subbab ini menuntaskan satu kasus sintesis dari awal sampai akhir: rumusan soal, penerapan pakem struktur BCC, FCC, HCP memberi sifat mekanik berbeda pada sintesis dan pertanyaan terbuka buku ini, sampai penafsiran hasil — setiap baris hitungan diberi keterangan kaidah yang sedang dipakai.</p>
-  <ul>
-    <li>Kerjakan soal dengan pola contoh tetapi data sintesis yang baru; kunci hanya memuat hasil akhir, jadi langkah harus ditulis lengkap.</li>
-    <li>Buat satu soal setara tentang sintesis dan pertanyaan terbuka buku ini dari konteks bab ini, tukarkan dengan pembaca lain, dan nilai pengerjaannya memakai daftar periksa subbab ini.</li>
-    <li>Tutup subbab dengan satu soal campuran yang memadukan subbab ini dengan subbab sebelumnya dalam bab yang sama.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Subbab ini hanya membahas pokok pada judulnya dalam sintesis dan pertanyaan terbuka: atom, Ikatan, dan Kristal: Fondasi Semua Sifat Material. Ruang subbab berikutnya ("Bukti, data, dan contoh pendukung sintesis dan pertanyaan terbuka buku ini") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Sebagai subbab pembuka, sintesis dan pertanyaan terbuka buku ini meletakkan bekal bagi seluruh rangkaian sintesis dan pertanyaan terbuka: atom, Ikatan, dan Kristal: Fondasi Semua Sifat Material. Ke depan, hasilnya diteruskan ke "Bukti, data, dan contoh pendukung sintesis dan pertanyaan terbuka buku ini", yang memakai pokok ini sebagai langkah awal pengerjaannya. Kedudukan subbab ini pada cabang Material dan Metalurgi ditopang oleh pakem ikatan logam tak terarah; ionik dan kovalen terarah; dari simpul itulah jalur belajar diteruskan ke pokok lain yang memakai hasil sintesis dan pertanyaan terbuka buku ini sebagai bahan mentahnya.</p>
-
+  <h4>Tujuan</h4><p>Menunjukkan prediksi kekuatan kristal ideal tanpa cacat memakai model geseran serempak Frenkel.</p>
+  <h4>Poin bahasan</h4><p>Menggeser satu bidang utuh atom secara serentak membutuhkan tegangan sekitar G / (2 pi) atau G / 10. (Hull &amp; Bacon, 2011)</p>
+  <h4>Definisi &amp; notasi</h4><p>tau_teori ≈ G / (2 pi) hingga G / 10.</p>
+  <h4>Rumus &amp; prosedur</h4><p>Hitung nilai teori ini memakai modulus geser G logam umum seperti tembaga atau besi.</p>
+  <h4>Contoh &amp; latihan</h4><p>Untuk besi (G ≈ 80 GPa), prediksi kekuatan geser kristal sempurna mencapai ~8 hingga 13 GPa (8.000-13.000 MPa)! Bandingkan dengan baja lunak nyata yang luluh di ~250 MPa.</p>
+  <h4>Batas Cakupan</h4><p>Merupakan pendekatan sinusoidal sederhana.</p>
+  <h4>Keterkaitan</h4><p>Pembuka utama motivasi Buku 03.</p>
+  <h4>Kesalahan umum</h4><p>Menganggap kekuatan teoretis selalu sedikit lebih rendah dari hasil uji tarik.</p>
   </details>
-
   <details>
-  <summary><h3>B. Bukti, data, dan contoh pendukung sintesis dan pertanyaan terbuka buku ini</h3></summary>
-
+  <summary><h3>B. Kesenjangan 100 hingga 1000 kali lipat terhadap bahan nyata</h3></summary>
+  <p><strong>Catatan:</strong> Fokus pemeriksaan subbab ini: Menyadari bahwa logam murni komersial justru jauh lebih lunak daripada teori atomistik Buku 02.</p>
   <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan sintesis dan pertanyaan terbuka buku ini secara tepat dalam rangkaian sintesis dan pertanyaan terbuka: atom, Ikatan, dan Kristal: Fondasi Semua Sifat Material. Pembaca dinyatakan tuntas bila sanggup memeriksa kewajaran hasil sintesis dan menunjukkan letak kekeliruan pada pengerjaan yang sengaja dibuat menyimpang.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok bukti dalam sintesis dan pertanyaan terbuka: atom, Ikatan, dan Kristal: Fondasi Semua Sifat Material</li>
-    <li>Pokok data pada subbab ini</li>
-    <li>Pokok dan contoh pendukung sintesis pada subbab ini</li>
-    <li>Kerangka: dislokasi bergerak mudah membuat logam lunak dan ulet; dimensi hitung terkait: indeks Ashby balok ringan-kaku: E^1/2 / rho dimaksimalkan</li>
-    <li>Fokus bahasan: cara memeriksa kebenaran hasil pada pokok ini</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Definisi kerja yang dipakai sejak subbab ini: sintesis dan pertanyaan terbuka buku ini dipahami mengikuti pakem kelompok Ilmu dan Rekayasa Material — Pareto front: material tereliminasi bila kalah di semua indeks. Pembaca dikenalkan pada kosakata pokoknya — sintesis; pertanyaan terbuka buku ini — beserta notasi penulisannya sebelum masuk ke pengerjaan. Bila satu lambang muncul dalam dua konteks di sintesis dan pertanyaan terbuka: atom, Ikatan, dan Kristal: Fondasi Semua Sifat Material, perbedaannya ditandai secara eksplisit agar tidak terbawa keliru ke subbab berikutnya.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Prosedur pada sintesis dan pertanyaan terbuka buku ini bertumpu pada pakem kelompok ini: sifat diturunkan dari struktur pada semua skala. Setiap pemakaiannya ditulis sebagai urutan langkah yang dapat diperiksa ulang oleh pembaca lain.</p>
-  <ul>
-    <li>Tulis ulang soal sintesis dan pertanyaan terbuka buku ini dengan kalimat sendiri: apa datanya, apa yang dicari.</li>
-    <li>Periksa syarat berlakunya pakem pada data tersebut dan tuliskan alasan pemilihan kaidahnya di tepi pengerjaan.</li>
-    <li>Kerjakan substitusi tahap demi tahap tanpa melompat baris, jaga konsistensi satuan dan tanda pada setiap baris.</li>
-    <li>Tutup dengan uji balik: cocokkan hasil terhadap taksiran awal dan terhadap bunyi pertanyaan semula.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Satu contoh penuh membuka subbab ini: dari situasi sintesis dan pertanyaan terbuka: atom, Ikatan, dan Kristal: Fondasi Semua Sifat Material diambil kasus yang memuat sintesis, lalu sintesis dan pertanyaan terbuka buku ini dikerjakan mengikuti pakem peta Ashby membandingkan keluarga material sepintas sampai diperoleh hasil yang ditafsirkan maknanya dalam situasi tersebut.</p>
-  <ul>
-    <li>Latihan meniru: selesaikan kasus sejajar dengan mengganti data sintesis dari contoh, tanpa mengubah urutan langkahnya.</li>
-    <li>Latihan mengubah: susun ulang kasusnya sehingga sintesis dan pertanyaan terbuka buku ini harus dimulai dari besaran yang berbeda, dan jelaskan penyesuaian langkahnya.</li>
-    <li>Latihan menilai: bandingkan dua pengerjaan yang sama-sama sampai ke jawaban; tentukan mana yang alasannya sah dan tulis dasar penilaiannya.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Di sini sintesis dan pertanyaan terbuka: atom, Ikatan, dan Kristal: Fondasi Semua Sifat Material dibatasi pada pokok judul subbab ini saja. Ruang subbab sebelumnya ("Pengertian sintesis dan pertanyaan terbuka buku ini dan kedudukannya dalam bab ini") dan subbab berikutnya ("Penerapan sintesis dan pertanyaan terbuka buku ini pada kasus nyata") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Pengertian sintesis dan pertanyaan terbuka buku ini dan kedudukannya dalam bab ini" sebagai bekal masuk; tanpa bekal itu, sintesis dan pertanyaan terbuka buku ini kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Penerapan sintesis dan pertanyaan terbuka buku ini pada kasus nyata", yang memakai pokok ini sebagai langkah awal pengerjaannya. Dalam susunan cabang Material dan Metalurgi, subbab ini menempati simpul yang menghubungkan sintesis dan pertanyaan terbuka: atom, Ikatan, dan Kristal: Fondasi Semua Sifat Material dengan pakem ikatan logam tak terarah; ionik dan kovalen terarah; menguasainya membuat pakem-pakem tetangga dalam bab ini terbaca sebagai satu kesatuan.</p>
-
+  <h4>Tujuan</h4><p>Menyadari bahwa logam murni komersial justru jauh lebih lunak daripada teori atomistik Buku 02.</p>
+  <h4>Poin bahasan</h4><p>Baja dan aluminium murni luluh pada 1/100 hingga 1/1000 dari kekuatan teoretis kristal sempurna! (Callister &amp; Rethwisch, 2018)</p>
+  <h4>Definisi &amp; notasi</h4><p>Perbedaan ekstrem ini tidak dapat dijelaskan oleh ketidakakuratan pengukuran lab.</p>
+  <h4>Rumus &amp; prosedur</h4><p>Tanyakan apa yang salah pada asumsi 'seluruh bidang bergeser serempak sekaligus'.</p>
+  <h4>Contoh &amp; latihan</h4><p>Bagaikan menggeser karpet berat di lantai: menarik seluruhnya sekaligus sangat berat, tetapi membuat lipatan kecil lalu mendorong lipatan itu melintas jauh lebih ringan! Analogi ini adalah dislokasi.</p>
+  <h4>Batas Cakupan</h4><p>Hanya whisker (serat kristal tunggal mikro bebas cacat) yang pernah mendekati angka teori.</p>
+  <h4>Keterkaitan</h4><p>Menjadi alasan keberadaan seluruh Buku 03.</p>
+  <h4>Kesalahan umum</h4><p>Menyangka buku teks Buku 02 salah rumus.</p>
   </details>
-
   <details>
-  <summary><h3>C. Penerapan sintesis dan pertanyaan terbuka buku ini pada kasus nyata</h3></summary>
-
+  <summary><h3>C. Pengantar singkat empat jenis ketidaksempurnaan kristal</h3></summary>
+  <p><strong>Catatan:</strong> Fokus pemeriksaan subbab ini: Mengenal klasifikasi cacat berdasarkan dimensinya: titik (0D), garis (1D), bidang (2D), dan volume (3D).</p>
   <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan sintesis dan pertanyaan terbuka buku ini secara tepat dalam rangkaian sintesis dan pertanyaan terbuka: atom, Ikatan, dan Kristal: Fondasi Semua Sifat Material. Tujuan ini terukur dari langkah tertulis yang lengkap pada soal setara mengenai sintesis — bukan dari jawaban akhir yang ditebak tanpa alasan.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok penerapan sintesis dalam sintesis dan pertanyaan terbuka: atom, Ikatan, dan Kristal: Fondasi Semua Sifat Material</li>
-    <li>Pokok pertanyaan terbuka buku ini pada kasus nyata pada subbab ini</li>
-    <li>Kerangka: sifat diturunkan dari struktur pada semua skala; kerangka kerja terkait: peta Ashby membandingkan keluarga material sepintas</li>
-    <li>Fokus bahasan: kesalahan tafsir yang paling sering muncul pada pokok ini</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Subbab ini membuka dengan menegaskan arti sintesis dan pertanyaan terbuka buku ini sebagaimana dirumuskan pakem kelompok Ilmu dan Rekayasa Material: sifat diturunkan dari struktur pada semua skala. Unsur istilah yang menyusunnya (sintesis; pertanyaan terbuka buku ini) diurai lebih dulu, sebab kekeliruan pada sintesis dan pertanyaan terbuka: atom, Ikatan, dan Kristal: Fondasi Semua Sifat Material umumnya berawal dari istilah yang tertukar. Setiap lambang diperkenalkan bersama nama besaran dan satuannya, lalu dipertahankan maknanya sampai bab berakhir.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Kaidah hitung yang mengatur sintesis dan pertanyaan terbuka buku ini diringkas oleh pakem kelompok berikut: Pareto front: material tereliminasi bila kalah di semua indeks. Subbab ini menurunkan kaidah itu dari definisi, lalu memakainya dalam prosedur baku berikut.</p>
-  <ul>
-    <li>Berangkat dari definisi sintesis dan pertanyaan terbuka buku ini pada label sebelumnya, tuliskan hubungan yang menghubungkan besaran diketahui dengan yang ditanyakan.</li>
-    <li>Susun data ke bentuk yang diminta kaidah (samakan satuan, rapikan tanda, kelompokkan suku sejenis bila ada).</li>
-    <li>Jalankan prosedur baris demi baris; di setiap pergantian baris, sebutkan kaidah yang dipakai agar pengerjaan dapat diaudit.</li>
-    <li>Nilai hasil dengan dua cara: taksiran kewajaran dan pengerjaan balik dari jawaban menuju data awal.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Contoh terpandu pada subbab ini menuntaskan satu kasus sintesis dari awal sampai akhir: rumusan soal, penerapan pakem struktur BCC, FCC, HCP memberi sifat mekanik berbeda pada sintesis dan pertanyaan terbuka buku ini, sampai penafsiran hasil — setiap baris hitungan diberi keterangan kaidah yang sedang dipakai.</p>
-  <ul>
-    <li>Kerjakan soal dengan pola contoh tetapi data sintesis yang baru; kunci hanya memuat hasil akhir, jadi langkah harus ditulis lengkap.</li>
-    <li>Buat satu soal setara tentang sintesis dan pertanyaan terbuka buku ini dari konteks bab ini, tukarkan dengan pembaca lain, dan nilai pengerjaannya memakai daftar periksa subbab ini.</li>
-    <li>Tutup subbab dengan satu soal campuran yang memadukan subbab ini dengan subbab sebelumnya dalam bab yang sama.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Subbab ini hanya membahas pokok pada judulnya dalam sintesis dan pertanyaan terbuka: atom, Ikatan, dan Kristal: Fondasi Semua Sifat Material. Ruang subbab sebelumnya ("Bukti, data, dan contoh pendukung sintesis dan pertanyaan terbuka buku ini") dan subbab berikutnya ("Batas keabsahan dan kegagalan model sintesis dan pertanyaan terbuka buku ini") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Bukti, data, dan contoh pendukung sintesis dan pertanyaan terbuka buku ini" sebagai bekal masuk; tanpa bekal itu, sintesis dan pertanyaan terbuka buku ini kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Batas keabsahan dan kegagalan model sintesis dan pertanyaan terbuka buku ini", yang memakai pokok ini sebagai langkah awal pengerjaannya. Kedudukan subbab ini pada cabang Material dan Metalurgi ditopang oleh pakem peta Ashby membandingkan keluarga material sepintas; dari simpul itulah jalur belajar diteruskan ke pokok lain yang memakai hasil sintesis dan pertanyaan terbuka buku ini sebagai bahan mentahnya.</p>
-
-  <h4>Kesalahan umum</h4>
-  <p>Notasi pada sintesis dan pertanyaan terbuka buku ini rawan disalahbaca ketika lambang yang sama dipakai untuk dua makna berbeda saat konteksnya bergeser di dalam sintesis dan pertanyaan terbuka: atom, Ikatan, dan Kristal: Fondasi Semua Sifat Material. Subbab ini menegaskan kembali arti tiap lambang saat pertama muncul, menekankan pakem Pareto front: material tereliminasi bila kalah di semua indeks, dan menutup dengan daftar kekeliruan tulis yang wajib dihindari pembaca.</p>
-
+  <h4>Tujuan</h4><p>Mengenal klasifikasi cacat berdasarkan dimensinya: titik (0D), garis (1D), bidang (2D), dan volume (3D).</p>
+  <h4>Poin bahasan</h4><p>Setiap cacat mengganggu keteraturan sempurna kisi Buku 02 namun justru sangat berguna untuk rekayasa! (Callister &amp; Rethwisch, 2018)</p>
+  <h4>Definisi &amp; notasi</h4><p>0D: lowong/substitusi; 1D: dislokasi; 2D: batas butir; 3D: pori/inklusi.</p>
+  <h4>Rumus &amp; prosedur</h4><p>Kelompokkan satu jenis cacat nyata ke dimensi yang sesuai sebelum membedahnya di Buku 03.</p>
+  <h4>Contoh &amp; latihan</h4><p>Cacat titik karbon di dalam besi membuat baja lebih kuat, dan batas butir menghalangi dislokasi; artinya ketidaksempurnaan justru adalah alat rekayasa kekuatan! Sebutkan satu contoh cacat 3D.</p>
+  <h4>Batas Cakupan</h4><p>Rincian penuh setiap cacat dibahas tuntas pada Buku 03.</p>
+  <h4>Keterkaitan</h4><p>Penutup konseptual Buku 02.</p>
+  <h4>Kesalahan umum</h4><p>Menganggap semua cacat kristal selalu merusak sifat material.</p>
   </details>
-
   <details>
-  <summary><h3>D. Batas keabsahan dan kegagalan model sintesis dan pertanyaan terbuka buku ini</h3></summary>
-
+  <summary><h3>D. Peran cacat dalam sifat listrik, optis, dan warna</h3></summary>
+  <p><strong>Catatan:</strong> Fokus pemeriksaan subbab ini: Menunjukkan sekilas bahwa cacat juga menentukan warna permata, sifat transistor, dan konduktivitas.</p>
   <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan sintesis dan pertanyaan terbuka buku ini secara tepat dalam rangkaian sintesis dan pertanyaan terbuka: atom, Ikatan, dan Kristal: Fondasi Semua Sifat Material. Pembaca dinyatakan tuntas bila sanggup memeriksa kewajaran hasil sintesis dan menunjukkan letak kekeliruan pada pengerjaan yang sengaja dibuat menyimpang.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok batas keabsahan dalam sintesis dan pertanyaan terbuka: atom, Ikatan, dan Kristal: Fondasi Semua Sifat Material</li>
-    <li>Pokok kegagalan model sintesis pada subbab ini</li>
-    <li>Pokok pertanyaan terbuka buku ini pada subbab ini</li>
-    <li>Kerangka: indeks Ashby balok ringan-kaku: E^1/2 / rho dimaksimalkan; kerangka kerja terkait: sifat diturunkan dari struktur pada semua skala</li>
-    <li>Fokus bahasan: cara memeriksa kebenaran hasil pada pokok ini</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Subbab ini membuka dengan menegaskan arti sintesis dan pertanyaan terbuka buku ini sebagaimana dirumuskan pakem kelompok Ilmu dan Rekayasa Material: sifat diturunkan dari struktur pada semua skala. Pembaca dikenalkan pada kosakata pokoknya — sintesis; pertanyaan terbuka buku ini — beserta notasi penulisannya sebelum masuk ke pengerjaan. Bila satu lambang muncul dalam dua konteks di sintesis dan pertanyaan terbuka: atom, Ikatan, dan Kristal: Fondasi Semua Sifat Material, perbedaannya ditandai secara eksplisit agar tidak terbawa keliru ke subbab berikutnya.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Kaidah hitung yang mengatur sintesis dan pertanyaan terbuka buku ini diringkas oleh pakem kelompok berikut: Pareto front: material tereliminasi bila kalah di semua indeks. Subbab ini menurunkan kaidah itu dari definisi, lalu memakainya dalam prosedur baku berikut.</p>
-  <ul>
-    <li>Berangkat dari definisi sintesis dan pertanyaan terbuka buku ini pada label sebelumnya, tuliskan hubungan yang menghubungkan besaran diketahui dengan yang ditanyakan.</li>
-    <li>Susun data ke bentuk yang diminta kaidah (samakan satuan, rapikan tanda, kelompokkan suku sejenis bila ada).</li>
-    <li>Jalankan prosedur baris demi baris; di setiap pergantian baris, sebutkan kaidah yang dipakai agar pengerjaan dapat diaudit.</li>
-    <li>Nilai hasil dengan dua cara: taksiran kewajaran dan pengerjaan balik dari jawaban menuju data awal.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Contoh terpandu pada subbab ini menuntaskan satu kasus sintesis dari awal sampai akhir: rumusan soal, penerapan pakem peta Ashby membandingkan keluarga material sepintas pada sintesis dan pertanyaan terbuka buku ini, sampai penafsiran hasil — setiap baris hitungan diberi keterangan kaidah yang sedang dipakai.</p>
-  <ul>
-    <li>Kerjakan soal dengan pola contoh tetapi data sintesis yang baru; kunci hanya memuat hasil akhir, jadi langkah harus ditulis lengkap.</li>
-    <li>Buat satu soal setara tentang sintesis dan pertanyaan terbuka buku ini dari konteks bab ini, tukarkan dengan pembaca lain, dan nilai pengerjaannya memakai daftar periksa subbab ini.</li>
-    <li>Tutup subbab dengan satu soal campuran yang memadukan subbab ini dengan subbab sebelumnya dalam bab yang sama.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Subbab ini hanya membahas pokok pada judulnya dalam sintesis dan pertanyaan terbuka: atom, Ikatan, dan Kristal: Fondasi Semua Sifat Material. Ruang subbab sebelumnya ("Penerapan sintesis dan pertanyaan terbuka buku ini pada kasus nyata") dan subbab berikutnya ("Salah tafsir yang lazim mengenai sintesis dan pertanyaan terbuka buku ini") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Penerapan sintesis dan pertanyaan terbuka buku ini pada kasus nyata" sebagai bekal masuk; tanpa bekal itu, sintesis dan pertanyaan terbuka buku ini kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Salah tafsir yang lazim mengenai sintesis dan pertanyaan terbuka buku ini", yang memakai pokok ini sebagai langkah awal pengerjaannya. Kedudukan subbab ini pada cabang Material dan Metalurgi ditopang oleh pakem struktur BCC, FCC, HCP memberi sifat mekanik berbeda; dari simpul itulah jalur belajar diteruskan ke pokok lain yang memakai hasil sintesis dan pertanyaan terbuka buku ini sebagai bahan mentahnya.</p>
-
+  <h4>Tujuan</h4><p>Menunjukkan sekilas bahwa cacat juga menentukan warna permata, sifat transistor, dan konduktivitas.</p>
+  <h4>Poin bahasan</h4><p>Sedikit pengotor Cr di Al2O3 mengubah safir bening menjadi ruby merah; pengotor P/B menghidupkan chip silikon. (Askeland &amp; Wright, 2016)</p>
+  <h4>Definisi &amp; notasi</h4><p>Kadar doping semikonduktor cukup orde 10^-6 hingga 10^-9 atom!</p>
+  <h4>Rumus &amp; prosedur</h4><p>Pahami bahwa 'ketidakmurnian terkendali' sama pentingnya dengan kemurnian tinggi.</p>
+  <h4>Contoh &amp; latihan</h4><p>Seluruh revolusi mikroprosesor modern tidak mungkin ada tanpa penyisipan cacat titik terkendali ke dalam kisi kristal silikon sempurna Buku 02! Beri satu contoh pada logam.</p>
+  <h4>Batas Cakupan</h4><p>Tidak membahas proses implantasi ion chip.</p>
+  <h4>Keterkaitan</h4><p>Memperluas makna transisi ke Buku 03 dan Buku 04.</p>
+  <h4>Kesalahan umum</h4><p>Mengira bahan paling murni 100% selalu paling berguna.</p>
   </details>
-
   <details>
-  <summary><h3>E. Salah tafsir yang lazim mengenai sintesis dan pertanyaan terbuka buku ini</h3></summary>
-
+  <summary><h3>E. Rencana bacaan lanjutan menuju Buku 03 dan 04</h3></summary>
+  <p><strong>Catatan:</strong> Fokus pemeriksaan subbab ini: Merangkum urutan perpindahan pengetahuan dari struktur ideal (02) ke cacat (03) dan difusi (04).</p>
   <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan sintesis dan pertanyaan terbuka buku ini secara tepat dalam rangkaian sintesis dan pertanyaan terbuka: atom, Ikatan, dan Kristal: Fondasi Semua Sifat Material. Tujuan ini terukur dari langkah tertulis yang lengkap pada soal setara mengenai sintesis — bukan dari jawaban akhir yang ditebak tanpa alasan.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok salah tafsir yang lazim mengenai sintesis dalam sintesis dan pertanyaan terbuka: atom, Ikatan, dan Kristal: Fondasi Semua Sifat Material</li>
-    <li>Pokok pertanyaan terbuka buku ini pada subbab ini</li>
-    <li>Kerangka: indeks Ashby balok ringan-kaku: E^1/2 / rho dimaksimalkan; kerangka kerja terkait: dislokasi bergerak mudah membuat logam lunak dan ulet</li>
-    <li>Fokus bahasan: bagian pembentuknya beserta hubungan antarunsur</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Subbab ini membuka dengan menegaskan arti sintesis dan pertanyaan terbuka buku ini sebagaimana dirumuskan pakem kelompok Ilmu dan Rekayasa Material: Pareto front: material tereliminasi bila kalah di semua indeks. Istilah penyusunnya — sintesis; pertanyaan terbuka buku ini — didefinisikan satu per satu sebelum dipakai, dan istilah yang mirip tetapi berlainan makna ditegaskan batasnya terhadap pokok tetangga di dalam sintesis dan pertanyaan terbuka: atom, Ikatan, dan Kristal: Fondasi Semua Sifat Material. Notasi serta singkatan ditulis lengkap saat pertama kali muncul (nama besaran, simbol, dan satuannya bila ada), kemudian dipakai secara konsisten sampai akhir bab; lambang yang sama tidak dibiarkan bergeser arti antar subbab.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Kaidah hitung yang mengatur sintesis dan pertanyaan terbuka buku ini diringkas oleh pakem kelompok berikut: sifat diturunkan dari struktur pada semua skala. Subbab ini menurunkan kaidah itu dari definisi, lalu memakainya dalam prosedur baku berikut.</p>
-  <ul>
-    <li>Berangkat dari definisi sintesis dan pertanyaan terbuka buku ini pada label sebelumnya, tuliskan hubungan yang menghubungkan besaran diketahui dengan yang ditanyakan.</li>
-    <li>Susun data ke bentuk yang diminta kaidah (samakan satuan, rapikan tanda, kelompokkan suku sejenis bila ada).</li>
-    <li>Jalankan prosedur baris demi baris; di setiap pergantian baris, sebutkan kaidah yang dipakai agar pengerjaan dapat diaudit.</li>
-    <li>Nilai hasil dengan dua cara: taksiran kewajaran dan pengerjaan balik dari jawaban menuju data awal.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Contoh terpandu pada subbab ini menuntaskan satu kasus sintesis dari awal sampai akhir: rumusan soal, penerapan pakem struktur BCC, FCC, HCP memberi sifat mekanik berbeda pada sintesis dan pertanyaan terbuka buku ini, sampai penafsiran hasil — setiap baris hitungan diberi keterangan kaidah yang sedang dipakai.</p>
-  <ul>
-    <li>Kerjakan soal dengan pola contoh tetapi data sintesis yang baru; kunci hanya memuat hasil akhir, jadi langkah harus ditulis lengkap.</li>
-    <li>Buat satu soal setara tentang sintesis dan pertanyaan terbuka buku ini dari konteks bab ini, tukarkan dengan pembaca lain, dan nilai pengerjaannya memakai daftar periksa subbab ini.</li>
-    <li>Tutup subbab dengan satu soal campuran yang memadukan subbab ini dengan subbab sebelumnya dalam bab yang sama.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Ruang lingkup subbab ini ialah pokok judulnya di dalam sintesis dan pertanyaan terbuka: atom, Ikatan, dan Kristal: Fondasi Semua Sifat Material. Ruang subbab sebelumnya ("Batas keabsahan dan kegagalan model sintesis dan pertanyaan terbuka buku ini") dan subbab berikutnya ("Perbandingan dengan pendekatan lain dalam sintesis dan pertanyaan terbuka buku ini") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Batas keabsahan dan kegagalan model sintesis dan pertanyaan terbuka buku ini" sebagai bekal masuk; tanpa bekal itu, sintesis dan pertanyaan terbuka buku ini kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Perbandingan dengan pendekatan lain dalam sintesis dan pertanyaan terbuka buku ini", yang memakai pokok ini sebagai langkah awal pengerjaannya. Kedudukan subbab ini pada cabang Material dan Metalurgi ditopang oleh pakem ikatan logam tak terarah; ionik dan kovalen terarah; dari simpul itulah jalur belajar diteruskan ke pokok lain yang memakai hasil sintesis dan pertanyaan terbuka buku ini sebagai bahan mentahnya.</p>
-
-  <h4>Kesalahan umum</h4>
-  <p>Notasi pada sintesis dan pertanyaan terbuka buku ini rawan disalahbaca ketika lambang yang sama dipakai untuk dua makna berbeda saat konteksnya bergeser di dalam sintesis dan pertanyaan terbuka: atom, Ikatan, dan Kristal: Fondasi Semua Sifat Material. Subbab ini menegaskan kembali arti tiap lambang saat pertama muncul, menekankan pakem sifat diturunkan dari struktur pada semua skala, dan menutup dengan daftar kekeliruan tulis yang wajib dihindari pembaca.</p>
-
+  <h4>Tujuan</h4><p>Merangkum urutan perpindahan pengetahuan dari struktur ideal (02) ke cacat (03) dan difusi (04).</p>
+  <h4>Poin bahasan</h4><p>Buku 03 mengupas kekuatan lewat cacat; Buku 04 menjelaskan bagaimana atom bergerak menembus cacat tersebut. (Callister &amp; Rethwisch, 2018)</p>
+  <h4>Definisi &amp; notasi</h4><p>Jalur: Struktur Ideal (02) → Cacat &amp; Dislokasi (03) → Difusi Atom (04).</p>
+  <h4>Rumus &amp; prosedur</h4><p>Gunakan seluruh rumus APF, densitas, dan indeks Miller buku ini sebagai alat kerja aktif.</p>
+  <h4>Contoh &amp; latihan</h4><p>Ketika membaca gerak dislokasi pada Buku 03, notasi bidang {111} dan arah <110> akan terus dipakai tanpa diturunkan ulang. Tinjau ulang Bab 8 dan Bab 13 bila diperlukan.</p>
+  <h4>Batas Cakupan</h4><p>Penutup resmi Buku 02.</p>
+  <h4>Keterkaitan</h4><p>Menghubungkan erat tiga buku inti pertama.</p>
+  <h4>Kesalahan umum</h4><p>Melewati latihan indeks Miller sebelum lanjut ke Buku 03.</p>
   </details>
+</details>
 
-  <details>
-  <summary><h3>F. Perbandingan dengan pendekatan lain dalam sintesis dan pertanyaan terbuka buku ini</h3></summary>
-
-  <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan sintesis dan pertanyaan terbuka buku ini secara tepat dalam rangkaian sintesis dan pertanyaan terbuka: atom, Ikatan, dan Kristal: Fondasi Semua Sifat Material. Tujuan ini terukur dari langkah tertulis yang lengkap pada soal setara mengenai sintesis — bukan dari jawaban akhir yang ditebak tanpa alasan.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok perbandingan dengan pendekatan lain dalam sintesis dalam sintesis dan pertanyaan terbuka: atom, Ikatan, dan Kristal: Fondasi Semua Sifat Material</li>
-    <li>Pokok pertanyaan terbuka buku ini pada subbab ini</li>
-    <li>Kerangka: struktur BCC, FCC, HCP memberi sifat mekanik berbeda; kerangka kerja terkait: sifat diturunkan dari struktur pada semua skala</li>
-    <li>Fokus bahasan: kesalahan tafsir yang paling sering muncul pada pokok ini</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Subbab ini membuka dengan menegaskan arti sintesis dan pertanyaan terbuka buku ini sebagaimana dirumuskan pakem kelompok Ilmu dan Rekayasa Material: Pareto front: material tereliminasi bila kalah di semua indeks. Pembaca dikenalkan pada kosakata pokoknya — sintesis; pertanyaan terbuka buku ini — beserta notasi penulisannya sebelum masuk ke pengerjaan. Bila satu lambang muncul dalam dua konteks di sintesis dan pertanyaan terbuka: atom, Ikatan, dan Kristal: Fondasi Semua Sifat Material, perbedaannya ditandai secara eksplisit agar tidak terbawa keliru ke subbab berikutnya.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Kaidah hitung yang mengatur sintesis dan pertanyaan terbuka buku ini diringkas oleh pakem kelompok berikut: sifat diturunkan dari struktur pada semua skala. Subbab ini menurunkan kaidah itu dari definisi, lalu memakainya dalam prosedur baku berikut.</p>
-  <ul>
-    <li>Berangkat dari definisi sintesis dan pertanyaan terbuka buku ini pada label sebelumnya, tuliskan hubungan yang menghubungkan besaran diketahui dengan yang ditanyakan.</li>
-    <li>Susun data ke bentuk yang diminta kaidah (samakan satuan, rapikan tanda, kelompokkan suku sejenis bila ada).</li>
-    <li>Jalankan prosedur baris demi baris; di setiap pergantian baris, sebutkan kaidah yang dipakai agar pengerjaan dapat diaudit.</li>
-    <li>Nilai hasil dengan dua cara: taksiran kewajaran dan pengerjaan balik dari jawaban menuju data awal.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Contoh terpandu pada subbab ini menuntaskan satu kasus sintesis dari awal sampai akhir: rumusan soal, penerapan pakem ikatan logam tak terarah; ionik dan kovalen terarah pada sintesis dan pertanyaan terbuka buku ini, sampai penafsiran hasil — setiap baris hitungan diberi keterangan kaidah yang sedang dipakai.</p>
-  <ul>
-    <li>Kerjakan soal dengan pola contoh tetapi data sintesis yang baru; kunci hanya memuat hasil akhir, jadi langkah harus ditulis lengkap.</li>
-    <li>Buat satu soal setara tentang sintesis dan pertanyaan terbuka buku ini dari konteks bab ini, tukarkan dengan pembaca lain, dan nilai pengerjaannya memakai daftar periksa subbab ini.</li>
-    <li>Tutup subbab dengan satu soal campuran yang memadukan subbab ini dengan subbab sebelumnya dalam bab yang sama.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Subbab ini hanya membahas pokok pada judulnya dalam sintesis dan pertanyaan terbuka: atom, Ikatan, dan Kristal: Fondasi Semua Sifat Material. Ruang subbab sebelumnya ("Salah tafsir yang lazim mengenai sintesis dan pertanyaan terbuka buku ini") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Salah tafsir yang lazim mengenai sintesis dan pertanyaan terbuka buku ini" sebagai bekal masuk; tanpa bekal itu, sintesis dan pertanyaan terbuka buku ini kehilangan titik berangkatnya. Sebagai subbab penutup, pokok ini menjadi bekal akhir buku dan jembatan ke buku lain dalam kelompok Ilmu dan Rekayasa Material. Kedudukan subbab ini pada cabang Material dan Metalurgi ditopang oleh pakem struktur BCC, FCC, HCP memberi sifat mekanik berbeda; dari simpul itulah jalur belajar diteruskan ke pokok lain yang memakai hasil sintesis dan pertanyaan terbuka buku ini sebagai bahan mentahnya.</p>
-
-  </details>
-
+<details>
+<summary><h2>Daftar Pustaka</h2></summary>
+<p><strong>Catatan:</strong> Seluruh sumber di bawah telah diverifikasi keberadaannya dan dirujuk langsung pada subbab terkait.</p>
+<ul>
+  <li>Ashby, M. F. (2016). <em>Materials Selection in Mechanical Design</em> (5th ed.). Butterworth-Heinemann/Elsevier. ISBN 978-0-08-100599-6.</li>
+  <li>Askeland, D. R., &amp; Wright, W. J. (2016). <em>The Science and Engineering of Materials</em> (7th ed.). Cengage Learning. ISBN 978-1-305-07676-1.</li>
+  <li>Callister, W. D., Jr., &amp; Rethwisch, D. G. (2018). <em>Materials Science and Engineering: An Introduction</em> (10th ed.). Wiley. ISBN 978-1-119-40549-8.</li>
+  <li>Hull, D., &amp; Bacon, D. J. (2011). <em>Introduction to Dislocations</em> (5th ed.). Butterworth-Heinemann/Elsevier. ISBN 978-0-08-096672-4.</li>
+</ul>
 </details>
