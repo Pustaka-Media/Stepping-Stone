@@ -205,7 +205,7 @@
   <p><strong>Brief:</strong></p>
   <h4>Tujuan</h4><p>Mengonversi faktor gesek Darcy-Weisbach pipa ke geometri saluran terbuka.</p>
   <h4>Poin bahasan</h4><p>Faktor konversi empat kali menghubungkan diameter ekuivalen terhadap jari-jari hidraulik. (White &amp; Xue, 2021)</p>
-  <h4>Definisi &amp; notasi</h4><p>D_equiv = 4 · R_h; Re_open = (V · 4·R_h) / nu = (V · R_h) / nu (konvensi lokal wajib dicek!).</p>
+  <h4>Definisi &amp; notasi</h4><p>D_equiv = 4 · R_h; Re_open = (V · 4·R_h) / nu (basis D_equiv) atau Re_open = (V · R_h) / nu (basis R_h; konvensi wajib dicek).</p>
   <h4>Rumus &amp; prosedur</h4><p>Selalu tulis tegas apakah definisi Re saluran memakai R_h (kritis ~500) atau 4·R_h (kritis ~2300).</p>
   <h4>Contoh &amp; latihan</h4><p>Saluran dengan R_h=0,25 m dan air V=0,5 m/s (nu=1e-6 m²/s) memiliki Re(4R_h)=5×10^5 sehingga alirannya turbulen penuh. Jelaskan risiko salah batas Re.</p>
   <h4>Batas Cakupan</h4><p>Konvensi literatur berbeda-beda; selalu cek basis panjang karakteristiknya.</p>
@@ -262,9 +262,9 @@
   <p><strong>Brief:</strong></p>
   <h4>Tujuan</h4><p>Memetakan ciri visual, arah kontrol, dan respons rintangan di ketiga rezim aliran.</p>
   <h4>Poin bahasan</h4><p>Subkritis tenang dan dikontrol dari hilir; superkritis cepat-dangkal dan dikontrol dari hulu. (Chow, 1959)</p>
-  <h4>Definisi &amp; notasi</h4><p>Fr kurang dari  1: subkritis; Fr = 1: kritis; Fr lebih dari  1: superkritis.</p>
+  <h4>Definisi &amp; notasi</h4><p>Fr di bawah 1: subkritis; Fr = 1: kritis; Fr lebih dari  1: superkritis.</p>
   <h4>Rumus &amp; prosedur</h4><p>Tentukan lokasi titik kontrol batas sesuai rezim sebelum memulai perhitungan profil muka air.</p>
-  <h4>Contoh &amp; latihan</h4><p>Jika batu jatuh di sungai tenang (Fr kurang dari  1), riak menyebar ke hulu dan hilir; pada pelimpah curam (Fr lebih dari  1), seluruh riak tersapu ke hilir. Jelaskan implikasinya pada syarat batas perhitungan.</p>
+  <h4>Contoh &amp; latihan</h4><p>Jika batu jatuh di sungai tenang (Fr di bawah 1), riak menyebar ke hulu dan hilir; pada pelimpah curam (Fr lebih dari  1), seluruh riak tersapu ke hilir. Jelaskan implikasinya pada syarat batas perhitungan.</p>
   <h4>Batas Cakupan</h4><p>Kondisi dekat Fr ≈ 1 sangat labil dan rawan gelombang berdiri.</p>
   <h4>Keterkaitan</h4><p>Berlanjut ke diagram E-y Bab 5.</p>
   <h4>Kesalahan umum</h4><p>Mencari kondisi awal profil subkritis dari ujung hulu alih-alih ujung hilir.</p>
@@ -276,8 +276,8 @@
   <h4>Tujuan</h4><p>Memprediksi apakah air naik atau turun saat melewati gundukan dasar yang halus.</p>
   <h4>Poin bahasan</h4><p>Arah perubahan kedalaman dy/dx berbalik tanda tepat di Fr = 1! (White &amp; Xue, 2021)</p>
   <h4>Definisi &amp; notasi</h4><p>dy/dx = -(dz/dx) / (1 - Fr²).</p>
-  <h4>Rumus &amp; prosedur</h4><p>Periksa apakah Fr kurang dari  1 atau Fr lebih dari  1 sebelum menyimpulkan perubahan muka air.</p>
-  <h4>Contoh &amp; latihan</h4><p>Saat melewati undakan kecil naik (dzlebih dari 0), aliran subkritis (Frkurang dari 1) justru turun dangkal dan mempercepat laju; aliran superkritis (Frlebih dari 1) malah menebal naik! Beri contoh praktisnya.</p>
+  <h4>Rumus &amp; prosedur</h4><p>Periksa apakah Fr di bawah 1 atau Fr lebih dari  1 sebelum menyimpulkan perubahan muka air.</p>
+  <h4>Contoh &amp; latihan</h4><p>Saat melewati undakan kecil naik (dz > 0), aliran subkritis (Fr < 1) justru turun dangkal dan mempercepat laju; aliran superkritis (Fr > 1) malah menebal naik! Beri contoh praktisnya.</p>
   <h4>Batas Cakupan</h4><p>Tidak berlaku bila gundukan cukup tinggi hingga memicu kondisi choking.</p>
   <h4>Keterkaitan</h4><p>Dijelaskan tuntas memakai kurva energi spesifik Bab 5.</p>
   <h4>Kesalahan umum</h4><p>Menganggap muka air selalu ikut naik mengikuti tonjolan dasar saluran.</p>
@@ -334,7 +334,7 @@
   <h4>Poin bahasan</h4><p>Terdapat tepat satu energi spesifik minimum E_min yang bersesuaian dengan kedalaman kritis y_c. (White &amp; Xue, 2021)</p>
   <h4>Definisi &amp; notasi</h4><p>Turunan dE/dy = 1 - Fr² = 0 tepat saat y = y_c.</p>
   <h4>Rumus &amp; prosedur</h4><p>Hitung y_c dan E_min terlebih dahulu lalu ambil dua titik di atas y_c dan dua titik di bawah y_c.</p>
-  <h4>Contoh &amp; latihan</h4><p>Untuk q=2 m²/s, y_c = (q²/g)^(1/3) = (4/9,81)^(1/3) = 0,742 m dan E_min = 1,5·y_c = 1,112 m. Tidak ada solusi fisik untuk E kurang dari  1,112 m!</p>
+  <h4>Contoh &amp; latihan</h4><p>Untuk q=2 m²/s, y_c = (q²/g)^(1/3) = (4/9,81)^(1/3) = 0,742 m dan E_min = 1,5·y_c = 1,112 m. Tidak ada solusi fisik untuk E di bawah 1,112 m!</p>
   <h4>Batas Cakupan</h4><p>Kurva bergeser ke kanan bila debit Q diperbesar.</p>
   <h4>Keterkaitan</h4><p>Membantu memvisualisasikan seluruh Bab 6 dan Bab 11.</p>
   <h4>Kesalahan umum</h4><p>Mengira setiap nilai energi E selalu menghasilkan tepat satu kedalaman y.</p>
@@ -344,7 +344,7 @@
   <p><strong>Catatan:</strong> Membahas Kedalaman alternatif (alternate depths).</p>
   <p><strong>Brief:</strong></p>
   <h4>Tujuan</h4><p>Menemukan pasangan kedalaman subkritis dan superkritis yang memiliki energi spesifik sama.</p>
-  <h4>Poin bahasan</h4><p>Setiap nilai E lebih dari  E_min memotong kurva di dua titik sah yang berbeda rezim. (Chow, 1959)</p>
+  <h4>Poin bahasan</h4><p>Setiap nilai E di atas E_min memotong kurva di dua titik sah yang berbeda rezim. (Chow, 1959)</p>
   <h4>Definisi &amp; notasi</h4><p>E(y_1) = E(y_2) dengan y_1 kurang dari  y_c kurang dari  y_2.</p>
   <h4>Rumus &amp; prosedur</h4><p>Selesaikan persamaan kubik (pada persegi) secara numerik Newton-Raphson atau tabel/grafik.</p>
   <h4>Contoh &amp; latihan</h4><p>Pada q=2 m²/s dan E=1,204 m, salah satu kedalaman adalah y=1,0 m (subkritis). Carilah kedalaman alternatif superkritisnya (sekitar 0,55 m) dengan mengecek nilai E.</p>
@@ -430,7 +430,7 @@
   <h4>Poin bahasan</h4><p>Saluran terbagi menjadi landai (S_0 kurang dari  S_c), kritis (S_0 = S_c), dan curam (S_0 lebih dari  S_c). (Chow, 1959)</p>
   <h4>Definisi &amp; notasi</h4><p>S_c diperoleh dengan memasukkan y_c ke rumus Manning: S_c = (n·Q / (A_c · R_hc^(2/3)))².</p>
   <h4>Rumus &amp; prosedur</h4><p>Bandingkan kemiringan lapangan aktual S_0 terhadap S_c guna mengklasifikasikan tipe profil muka air (M atau S).</p>
-  <h4>Contoh &amp; latihan</h4><p>Jika y_c=0,972 m pada kanal beton b=4 m (n=0,013, A_c=3,89 m², R_hc=0,654 m), didapat S_c ≈ 0,00188. Jika S_0 aktual 0,001, saluran bersifat landai (mild).</p>
+  <h4>Contoh &amp; latihan</h4><p>Jika y_c=0,972 m pada kanal beton b=4 m (n=0,013, A_c=3,89 m², R_hc=0,654 m), didapat S_c ≈ 0,00283. Jika S_0 aktual 0,001, saluran bersifat landai (mild).</p>
   <h4>Batas Cakupan</h4><p>Nilai S_c berubah apabila debit Q berubah.</p>
   <h4>Keterkaitan</h4><p>Menjadi penentu klasifikasi Bab 13.</p>
   <h4>Kesalahan umum</h4><p>Menganggap S_c hanya bergantung pada bentuk dan kekasaran saluran tanpa Q.</p>
@@ -543,7 +543,7 @@
   <h4>Tujuan</h4><p>Menemukan tinggi air tunak seragam apabila debit Q, bentuk, n, dan kemiringan S_0 diketahui.</p>
   <h4>Poin bahasan</h4><p>Persamaan non-linier diselesaikan dengan metode numerik atau tabel rasio A·R_h^(2/3). (Chow, 1959)</p>
   <h4>Definisi &amp; notasi</h4><p>A(y_n) · R_h(y_n)^(2/3) = (n · Q) / S_0^(1/2).</p>
-  <h4>Rumus &amp; prosedur</h4><p>Hitung konstanta sisi kanan, lalu iterasi y_n hingga sisi kiri cocok dalam galat kurang dari  1%.</p>
+  <h4>Rumus &amp; prosedur</h4><p>Hitung konstanta sisi kanan, lalu iterasi y_n hingga sisi kiri cocok dalam galat di bawah 1%.</p>
   <h4>Contoh &amp; latihan</h4><p>Dengan n=0,013, Q=2,91 m³/s, S_0=0,0009, sisi kanan = 1,261 m^(8/3). Pada persegi b=2 m, y_n=1,0 m memberi A·R_h^(2/3)=2·0,63=1,260 (cocok!). Uji bila Q digandakan menjadi 5,82 m³/s.</p>
   <h4>Batas Cakupan</h4><p>Tidak eksak pada saluran sangat pendek atau dekat pintu air.</p>
   <h4>Keterkaitan</h4><p>Dibandingkan terhadap y_c untuk klasifikasi Bab 13.</p>
@@ -627,7 +627,7 @@
   <h4>Poin bahasan</h4><p>Saluran persegi terbaik berbentuk setengah bujur sangkar. (White &amp; Xue, 2021)</p>
   <h4>Definisi &amp; notasi</h4><p>b = 2 · y; A = 2 · y²; P = 4 · y; R_h = y / 2.</p>
   <h4>Rumus &amp; prosedur</h4><p>Substitusi b=2y ke rumus Manning untuk mencari kedalaman y secara langsung dari Q.</p>
-  <h4>Contoh &amp; latihan</h4><p>Kanal persegi optimum membawa Q=4 m³/s (n=0,013, S_0=0,0009): y = [(4·0,013)/(0,03·2·(0,5)^(2/3))]^(3/8) ≈ 1,11 m dan b ≈ 2,22 m. Cek R_h = 0,555 m.</p>
+  <h4>Contoh &amp; latihan</h4><p>Kanal persegi optimum membawa Q=4 m³/s (n=0,013, S_0=0,0009): y = [(4·0,013)/(0,03·2·(0,5)^(2/3))]^(3/8) ≈ 1,13 m dan b ≈ 2,25 m. Cek R_h ≈ 0,563 m.</p>
   <h4>Batas Cakupan</h4><p>Tidak memperhitungkan ruang jagaan tambahan di atas muka air.</p>
   <h4>Keterkaitan</h4><p>Menjadi tolok ukur efisiensi Bab 19.</p>
   <h4>Kesalahan umum</h4><p>Mendesain parit sangat sempit b=0,3 m, y=2 m yang memboroskan dinding beton.</p>
@@ -754,7 +754,7 @@
   <h4>Poin bahasan</h4><p>Energi spesifik berkurang saat dasar naik dan bertambah saat dasar turun. (White &amp; Xue, 2021)</p>
   <h4>Definisi &amp; notasi</h4><p>E_2 = E_1 - Δz (untuk step naik Δz lebih dari  0).</p>
   <h4>Rumus &amp; prosedur</h4><p>Hitung E_1, cek apakah E_2 ≥ E_min; bila ya, pilih akar y_2 di cabang rezim yang sama dengan hulu.</p>
-  <h4>Contoh &amp; latihan</h4><p>Kanal q=1,8 m²/s, y_1=1,2 m (E_1=1,315 m) melewati undakan naik Δz=0,10 m sehingga E_2=1,215 m (lebih dari  E_min=1,038 m). Karena subkritis, muka air justru turun di atas undakan! Hitung y_2.</p>
+  <h4>Contoh &amp; latihan</h4><p>Kanal q=1,8 m²/s, y_1=1,2 m (E_1=1,315 m) melewati undakan naik Δz=0,10 m sehingga E_2=1,215 m (di atas E_min=1,038 m). Karena subkritis, muka air justru turun di atas undakan! Hitung y_2.</p>
   <h4>Batas Cakupan</h4><p>Mengasumsikan transisi mulus tanpa kehilangan gesekan lokal.</p>
   <h4>Keterkaitan</h4><p>Menerapkan kurva Bab 5C secara langsung.</p>
   <h4>Kesalahan umum</h4><p>Mengira permukaan air di atas gundukan selalu lebih tinggi dari muka air hulu.</p>
@@ -767,7 +767,7 @@
   <h4>Poin bahasan</h4><p>Karena Q tetap, mengecilkan lebar menaikkan debit satuan q_2 sehingga kurva E-y bergeser ke kanan. (Chow, 1959)</p>
   <h4>Definisi &amp; notasi</h4><p>E_1 = E_2; q_2 = Q / b_2.</p>
   <h4>Rumus &amp; prosedur</h4><p>Hitung E_min,2 dari q_2, pastikan E_1 ≥ E_min,2, lalu cari y_2 pada cabang rezim yang sama.</p>
-  <h4>Contoh &amp; latihan</h4><p>Q=6 m³/s di b_1=4 m (y_1=1,5 m, E_1=1,551 m) menyempit ke b_2=2,5 m (q_2=2,4 m²/s, E_min,2=1,254 m). Karena E_1 lebih dari  E_min,2, tidak terjadi choking dan y_2 subkritis turun. Tentukan nilai y_2.</p>
+  <h4>Contoh &amp; latihan</h4><p>Q=6 m³/s di b_1=4 m (y_1=1,5 m, E_1=1,551 m) menyempit ke b_2=2,5 m (q_2=2,4 m²/s, E_min,2=1,254 m). Karena E_1 di atas E_min,2, tidak terjadi choking dan y_2 subkritis turun. Tentukan nilai y_2.</p>
   <h4>Batas Cakupan</h4><p>Berlaku untuk transisi dinding halus bebas separasi tajam.</p>
   <h4>Keterkaitan</h4><p>Melengkapi kondisi choking Bab 6E.</p>
   <h4>Kesalahan umum</h4><p>Menganggap q tetap sama saat lebar saluran menyempit.</p>
@@ -822,7 +822,7 @@
   <p><strong>Brief:</strong></p>
   <h4>Tujuan</h4><p>Menjelaskan kondisi saat kelengkungan muka air cukup kecil sehingga tekanan tetap hidrostatis.</p>
   <h4>Poin bahasan</h4><p>Perubahan kedalaman terjadi perlahan dalam jarak puluhan hingga ratusan kali kedalaman air. (Chow, 1959)</p>
-  <h4>Definisi &amp; notasi</h4><p>dy/dx kurang dari kurang dari  1; kemiringan energi S_f didekati lokal memakai rumus Manning.</p>
+  <h4>Definisi &amp; notasi</h4><p>dy/dx ≪ 1; kemiringan energi S_f didekati lokal memakai rumus Manning.</p>
   <h4>Rumus &amp; prosedur</h4><p>Hitung S_f lokal dari y(x) pada setiap langkah integrasi.</p>
   <h4>Contoh &amp; latihan</h4><p>Efek pembendungan waduk di belakang bendungan merambat berkilometer ke hulu sebagai profil GVF landai. Bedakan dengan terjunan bebas yang bersifat RVF.</p>
   <h4>Batas Cakupan</h4><p>Tidak berlaku di dekat pintu air tajam atau lompatan hidraulik.</p>
@@ -837,7 +837,7 @@
   <h4>Poin bahasan</h4><p>Diferensiasi total tinggi energi H = z + y + V²/(2g) terhadap x menghasilkan rumus baku GVF. (White &amp; Xue, 2021)</p>
   <h4>Definisi &amp; notasi</h4><p>dy/dx = (S_0 - S_f) / (1 - Fr²).</p>
   <h4>Rumus &amp; prosedur</h4><p>Periksa tanda pembilang (S_0 - S_f) dan penyebut (1 - Fr²) untuk menentukan apakah air naik atau turun.</p>
-  <h4>Contoh &amp; latihan</h4><p>Jika y lebih dari  y_n (aliran lambat), maka S_f kurang dari  S_0 (pembilang positif). Bila juga subkritis (Fr kurang dari  1), dy/dx positif sehingga muka air makin naik menuju bendungan (kurva M1)! Uji untuk y kurang dari  y_n.</p>
+  <h4>Contoh &amp; latihan</h4><p>Jika y di atas y_n (aliran lambat), maka S_f kurang dari  S_0 (pembilang positif). Bila juga subkritis (Fr di bawah 1), dy/dx positif sehingga muka air makin naik menuju bendungan (kurva M1)! Uji untuk y kurang dari  y_n.</p>
   <h4>Batas Cakupan</h4><p>Menggunakan alpha = 1 dan penampang prismatik seragam.</p>
   <h4>Keterkaitan</h4><p>Alat terpenting untuk membaca seluruh kurva Bab 13.</p>
   <h4>Kesalahan umum</h4><p>Menukar tanda S_0 dan S_f sehingga kemiringan kurva terbalik.</p>
@@ -905,9 +905,9 @@
   <p><strong>Brief:</strong></p>
   <h4>Tujuan</h4><p>Mengelompokkan saluran menjadi Mild, Steep, Critical, Horizontal, dan Adverse.</p>
   <h4>Poin bahasan</h4><p>Perbandingan posisi relatif antara y_n dan y_c menentukan kelas kemiringan dasar. (Chow, 1959)</p>
-  <h4>Definisi &amp; notasi</h4><p>M: S_0 kurang dari  S_c (y_n lebih dari  y_c); S: S_0 lebih dari  S_c (y_n kurang dari  y_c); C: S_0 = S_c; H: S_0 = 0; A: S_0 kurang dari  0.</p>
+  <h4>Definisi &amp; notasi</h4><p>M: S_0 kurang dari  S_c (y_n di atas y_c); S: S_0 lebih dari  S_c (y_n kurang dari  y_c); C: S_0 = S_c; H: S_0 = 0; A: S_0 kurang dari  0.</p>
   <h4>Rumus &amp; prosedur</h4><p>Hitung y_n dan y_c terlebih dahulu untuk menentukan apakah saluran masuk kelas M atau S.</p>
-  <h4>Contoh &amp; latihan</h4><p>Kanal beton b=3 m, Q=6 m³/s, n=0,013 memiliki y_c=0,74 m; jika S_0=0,0005 memberi y_n=1,28 m (lebih dari  y_c), ia adalah saluran Mild (M). Tentukan kelas jika S_0=0,01.</p>
+  <h4>Contoh &amp; latihan</h4><p>Kanal beton b=3 m, Q=6 m³/s, n=0,013 memiliki y_c=0,74 m; jika S_0=0,0005 memberi y_n=1,28 m (di atas y_c), ia adalah saluran Mild (M). Tentukan kelas jika S_0=0,01.</p>
   <h4>Batas Cakupan</h4><p>Kelas H dan A tidak memiliki kedalaman normal berhingga.</p>
   <h4>Keterkaitan</h4><p>Prasyarat Bab 13B dan 13C.</p>
   <h4>Kesalahan umum</h4><p>Mengklasifikasikan saluran sebagai Steep hanya dari sudut mata tanpa membandingkan S_0 terhadap S_c.</p>
@@ -917,7 +917,7 @@
   <p><strong>Catatan:</strong> Membahas Profil tipe Mild: M1, M2, dan M3.</p>
   <p><strong>Brief:</strong></p>
   <h4>Tujuan</h4><p>Memetakan tiga kurva paling umum di kanal irigasi, sungai, dan saluran pabrik landai.</p>
-  <h4>Poin bahasan</h4><p>Zona 1 (y lebih dari  y_n lebih dari  y_c), Zona 2 (y_n lebih dari  y lebih dari  y_c), Zona 3 (y kurang dari  y_c kurang dari  y_n). (White &amp; Xue, 2021)</p>
+  <h4>Poin bahasan</h4><p>Zona 1 (y di atas y_n di atas y_c), Zona 2 (y_n lebih dari  y di atas y_c), Zona 3 (y kurang dari  y_c kurang dari  y_n). (White &amp; Xue, 2021)</p>
   <h4>Definisi &amp; notasi</h4><p>M1: dy/dx lebih dari  0 (pembendungan bendung); M2: dy/dx kurang dari  0 (menuju terjunan bebas); M3: dy/dx lebih dari  0 (keluar bawah pintu air).</p>
   <h4>Rumus &amp; prosedur</h4><p>Amati contoh fisik masing-masing agar langsung mengenali arah perhitungan hulu atau hilir.</p>
   <h4>Contoh &amp; latihan</h4><p>Di belakang bendung sungai datar terbentuk profil M1 yang memanjang berkilometer; di bawah pintu sorong menuju sungai landai terbentuk profil M3 superkritis yang sering berujung pada lompatan hidraulik. Jelaskan arah hitungan tiap kurva.</p>
@@ -930,7 +930,7 @@
   <p><strong>Catatan:</strong> Membahas Profil tipe Steep: S1, S2, dan S3.</p>
   <p><strong>Brief:</strong></p>
   <h4>Tujuan</h4><p>Menguraikan kurva muka air pada pelimpah bendungan dan saluran pembuang curam.</p>
-  <h4>Poin bahasan</h4><p>Zona 1 (y lebih dari  y_c lebih dari  y_n), Zona 2 (y_c lebih dari  y lebih dari  y_n), Zona 3 (y kurang dari  y_n kurang dari  y_c). (Chow, 1959)</p>
+  <h4>Poin bahasan</h4><p>Zona 1 (y di atas y_c di atas y_n), Zona 2 (y_c lebih dari  y di atas y_n), Zona 3 (y kurang dari  y_n kurang dari  y_c). (Chow, 1959)</p>
   <h4>Definisi &amp; notasi</h4><p>S1: dy/dx lebih dari  0 (bendung di saluran curam); S2: dy/dx kurang dari  0 (transisi dari kritis ke normal); S3: dy/dx lebih dari  0 (di bawah pintu sorong curam).</p>
   <h4>Rumus &amp; prosedur</h4><p>Identifikasi posisi aliran masuk dari waduk menuju saluran curam untuk membentuk kurva S2.</p>
   <h4>Contoh &amp; latihan</h4><p>Air yang melimpah dari waduk ke saluran curam melewati y_c lalu meluncur makin dangkal mengikuti kurva S2 mendekati garis y_n. Sebutkan titik kontrol utamanya.</p>
@@ -1350,23 +1350,23 @@
   <p><strong>Catatan:</strong> Membahas Perhitungan y_n, y_c, dan klasifikasi saluran.</p>
   <p><strong>Brief:</strong></p>
   <h4>Tujuan</h4><p>Menentukan kedalaman normal, kedalaman kritis, dan kelas kemiringan saluran.</p>
-  <h4>Poin bahasan</h4><p>Dari y_c=(q²/g)^(1/3) didapat y_c=0,742 m; dari Manning b=3 m didapat y_n≈1,15 m (lebih dari  y_c). (Chow, 1959)</p>
-  <h4>Definisi &amp; notasi</h4><p>V_n = 6/(3×1,15) = 1,74 m/s; Fr_n = 1,74/akar(9,81×1,15) = 0,518 (kurang dari  1, subkritis!).</p>
-  <h4>Rumus &amp; prosedur</h4><p>Cek batas kecepatan: 0,7 kurang dari  1,74 kurang dari  3,5 m/s sehingga aman dari endapan maupun gerusan beton.</p>
-  <h4>Contoh &amp; latihan</h4><p>Karena y_n lebih dari  y_c (S_0 kurang dari  S_c), saluran masuk kelas Mild (M). Hitung juga tinggi energi spesifik normal E_n.</p>
+  <h4>Poin bahasan</h4><p>Dari y_c=(q²/g)^(1/3) didapat y_c=0,742 m; dari Manning b=3 m didapat y_n≈1,20 m (di atas y_c). (Chow, 1959)</p>
+  <h4>Definisi &amp; notasi</h4><p>V_n = 6/(3×1,20) = 1,67 m/s; Fr_n = 1,67/akar(9,81×1,20) = 0,486 (di bawah 1, subkritis!).</p>
+  <h4>Rumus &amp; prosedur</h4><p>Cek batas kecepatan: 0,7 di bawah 1,67 kurang dari  3,5 m/s sehingga aman dari endapan maupun gerusan beton.</p>
+  <h4>Contoh &amp; latihan</h4><p>Karena y_n di atas y_c (S_0 kurang dari  S_c), saluran masuk kelas Mild (M). Hitung juga tinggi energi spesifik normal E_n.</p>
   <h4>Batas Cakupan</h4><p>Sensitivitas kenaikan n ke 0,016 harus diuji.</p>
   <h4>Keterkaitan</h4><p>Menerapkan Bab 6B, Bab 8B, dan Bab 13A.</p>
-  <h4>Kesalahan umum</h4><p>Menganggap saluran pasti superkritis karena V_n = 1,74 m/s terdengar cepat.</p>
+  <h4>Kesalahan umum</h4><p>Menganggap saluran pasti superkritis karena V_n = 1,67 m/s terdengar cepat.</p>
   </details>
   <details>
   <summary><h3>C. Evaluasi bendung hilir dan panjang profil M1</h3></summary>
   <p><strong>Catatan:</strong> Membahas Evaluasi bendung hilir dan panjang profil M1.</p>
   <p><strong>Brief:</strong></p>
   <h4>Tujuan</h4><p>Menghitung kenaikan muka air akibat bendung ukur di ujung hilir memakai Direct Step.</p>
-  <h4>Poin bahasan</h4><p>Jika bendung menaikkan muka air di ujung hilir ke y=1,80 m (lebih dari  y_n=1,15 m), terbentuk profil pembendungan M1 ke hulu. (Chow, 1959)</p>
-  <h4>Definisi &amp; notasi</h4><p>Lakukan 2-3 langkah Direct Step mundur ke hulu hingga mendekati y=1,20 m (sekitar 4% di atas y_n).</p>
+  <h4>Poin bahasan</h4><p>Jika bendung menaikkan muka air di ujung hilir ke y=1,80 m (di atas y_n=1,20 m), terbentuk profil pembendungan M1 ke hulu. (Chow, 1959)</p>
+  <h4>Definisi &amp; notasi</h4><p>Lakukan 2-3 langkah Direct Step mundur ke hulu hingga mendekati y=1,25 m (sekitar 4% di atas y_n=1,20 m).</p>
   <h4>Rumus &amp; prosedur</h4><p>Pastikan tanggul saluran cukup tinggi sepanjang seluruh zona pembendungan M1.</p>
-  <h4>Contoh &amp; latihan</h4><p>Muka air naik dari 1,15 m ke 1,80 m membutuhkan perpanjangan tanggul ratusan meter ke hulu; gunakan langkah Δy=-0,20 m untuk estimasi cepat panjang total.</p>
+  <h4>Contoh &amp; latihan</h4><p>Muka air naik dari 1,20 m ke 1,80 m membutuhkan perpanjangan tanggul ratusan meter ke hulu; gunakan langkah Δy=-0,20 m untuk estimasi cepat panjang total.</p>
   <h4>Batas Cakupan</h4><p>Akurasi penuh dicapai bila memakai langkah kecil Δy=0,05 m.</p>
   <h4>Keterkaitan</h4><p>Menerapkan Bab 13B dan Bab 14A.</p>
   <h4>Kesalahan umum</h4><p>Membangun dinding ekstra tinggi hanya di dekat bendung lalu langsung menurunkannya 5 m di hulu.</p>
@@ -1378,7 +1378,7 @@
   <h4>Tujuan</h4><p>Menganalisis kondisi jika sebuah pintu sorong menghasilkan aliran superkritis y_1=0,35 m masuk ke saluran ini.</p>
   <h4>Poin bahasan</h4><p>Cek Fr_1 = (2/0,35)/akar(9,81×0,35) = 3,08 (lebih dari  1); hitung kedalaman konjugat y_2 lewat Belanger. (White &amp; Xue, 2021)</p>
   <h4>Definisi &amp; notasi</h4><p>y_2 = 0,5·0,35·(akar(1 + 8×3,08²) - 1) ≈ 1,36 m; Δh_L = (1,01)³/(4×0,35×1,36) ≈ 0,54 m.</p>
-  <h4>Rumus &amp; prosedur</h4><p>Bandingkan y_2 (1,36 m) terhadap y_n (1,15 m) dan panjang kolam olak minimum 6×1,36 ≈ 8,2 m.</p>
+  <h4>Rumus &amp; prosedur</h4><p>Bandingkan y_2 (1,36 m) terhadap y_n (1,20 m) dan panjang kolam olak minimum 6×1,36 ≈ 8,2 m.</p>
   <h4>Contoh &amp; latihan</h4><p>Daya yang diredam oleh lompatan mencapai P_loss = 9810×6×0,54 ≈ 31,8 kW dalam ruang sepanjang ~8 m! Jelaskan mengapa lantai beton bertulang wajib dipasang di zona ini.</p>
   <h4>Batas Cakupan</h4><p>Fr_1=3,08 berada di rentang berosilasi sehingga butuh perhatian gelombang.</p>
   <h4>Keterkaitan</h4><p>Menerapkan Bab 15B, 15C, dan 15E.</p>
@@ -1416,7 +1416,7 @@
 <summary><h2>Daftar Pustaka</h2></summary>
 <p><strong>Catatan:</strong> Seluruh sumber di bawah telah diverifikasi keberadaannya dan dirujuk langsung pada subbab terkait.</p>
 <ul>
-  <li>Chow, V. T. (1959). kurang dari emlebih dari Open-Channel Hydraulicskurang dari /emlebih dari . McGraw-Hill. ISBN 978-0-07-085906-7.</li>
-  <li>White, F. M., &amp; Xue, H. (2021). kurang dari emlebih dari Fluid Mechanicskurang dari /emlebih dari  (9th ed.). McGraw-Hill Education. ISBN 978-1-260-25831-8.</li>
+  <li>Chow, V. T. (1959). <em>Open-Channel Hydraulics</em>. McGraw-Hill. ISBN 978-0-07-085906-7.</li>
+  <li>White, F. M., &amp; Xue, H. (2021). <em>Fluid Mechanics</em> (9th ed.). McGraw-Hill Education. ISBN 978-1-260-25831-8.</li>
 </ul>
 </details>
