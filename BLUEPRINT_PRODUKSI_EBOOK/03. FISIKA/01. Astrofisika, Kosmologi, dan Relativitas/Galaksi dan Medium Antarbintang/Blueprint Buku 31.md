@@ -11,7 +11,7 @@
 <p><strong>Catatan:</strong> Bab pembuka memetakan tonggak penemuan inti galaksi aktif (AGN) dari garis emisi lebar Seyfert hingga quasar 3C 273, menetapkan skala energi-luminositas khas AGN dibanding galaksi normal, serta mengunci batas cakupan buku terhadap topik tetangga di repositori.</p>
   <details>
   <summary><h3>A. Tonggak sejarah: dari spiral Seyfert (1943) hingga quasar 3C 273 (1963)</h3></summary>
-  <p><strong>Catatan:</strong> Subbab ini mengkaji secara terukur Tonggak sejarah: dari spiral Seyfert (1943) hingga quasar 3C 273 (1963) dalam kerangka Bab 1.</p>
+  <p><strong>Catatan:</strong> Fokus kajian: Pengamatan Carl Seyfert (1943) pada NGC 1068 dan NGC 4151.</p>
   <p><strong>Brief:</strong></p>
   <h4>Tujuan</h4><p>Menelusuri evolusi konsep inti galaksi aktif dari deteksi garis emisi lebar nuklear hingga identifikasi pergeseran merah kosmologis quasar.</p>
   <h4>Poin bahasan</h4><p>Pengamatan Carl Seyfert (1943) pada NGC 1068 dan NGC 4151; penemuan radio-star 3C 48 dan 3C 273; identifikasi pergeseran merah $z = 0{,}158$ pada 3C 273 oleh Maarten Schmidt (1963); perumusan hipotesis akresi lubang hitam supermasif (Salpeter 1964; Lynden-Bell 1969).</p>
@@ -23,7 +23,7 @@
   </details>
   <details>
   <summary><h3>B. Mengapa fusi bintang gagal menjelaskan energi AGN</h3></summary>
-  <p><strong>Catatan:</strong> Subbab ini mengkaji secara terukur Mengapa fusi bintang gagal menjelaskan energi AGN dalam kerangka Bab 1.</p>
+  <p><strong>Catatan:</strong> Fokus kajian: Batas efisiensi massa-energi fusi hidrogen ($\eta_\text{fusi} \approx 0{,}007$).</p>
   <p><strong>Brief:</strong></p>
   <h4>Tujuan</h4><p>Membuktikan secara kuantitatif bahwa fusi termonuklear tidak mampu menopang luminositas tinggi dari volume nuklear sekecil miliparsec.</p>
   <h4>Poin bahasan</h4><p>Batas efisiensi massa-energi fusi hidrogen ($\eta_\text{fusi} \approx 0{,}007$); batas waktu variabilitas $R \le c\,\Delta t$; perbandingan kepadatan energi quasar terhadap inti galaksi pembentuk bintang (<em>starburst</em>); argumen akresi gravitasi ($\eta_\text{acc} \sim 0{,}06$–$0{,}42$).</p>
@@ -35,7 +35,7 @@
   </details>
   <details>
   <summary><h3>C. Peta skala luminositas dan distribusi energi nuklear</h3></summary>
-  <p><strong>Catatan:</strong> Subbab ini mengkaji secara terukur Peta skala luminositas dan distribusi energi nuklear dalam kerangka Bab 1.</p>
+  <p><strong>Catatan:</strong> Fokus kajian: Skala luminositas: galaksi spiral normal ($10^{36}$–$10^{37}\text{ W}$), Seyfert ($10^{36}$–$10^{38}\text{ W}$), quasar ($10^{38}$–$10^{41}\text{ W}$).</p>
   <p><strong>Brief:</strong></p>
   <h4>Tujuan</h4><p>Membandingkan rentang luminositas bolometrik AGN terhadap bintang masif, supernova, dan galaksi normal sepanjang spektrum elektromagnetik.</p>
   <h4>Poin bahasan</h4><p>Skala luminositas: galaksi spiral normal ($10^{36}$–$10^{37}\text{ W}$), Seyfert ($10^{36}$–$10^{38}\text{ W}$), quasar ($10^{38}$–$10^{41}\text{ W}$); emisi non-termal dan pita lebar lebih dari 20 orde frekuensi; rasio $L_\text{AGN}/L_\text{host}$.</p>
@@ -47,7 +47,7 @@
   </details>
   <details>
   <summary><h3>D. Definisi operasional dan kriteria pembeda AGN dari galaksi pembentuk bintang</h3></summary>
-  <p><strong>Catatan:</strong> Subbab ini mengkaji secara terukur Definisi operasional dan kriteria pembeda AGN dari galaksi pembentuk bintang dalam kerangka Bab 1.</p>
+  <p><strong>Catatan:</strong> Fokus kajian: Kriteria sinar-X keras ($L_{2\text{–}10\text{ keV}} \gt 10^{35}\text{ W}$), garis emisi ionisasi tinggi ([Ne V], [O III]), diagram rasio garis BPT, warna inframerah tengah (<em>WISE</em>), serta inti radio kompak bertemperatur kecerahan tinggi ($T_b \gt 10^6\text{ K}$)..</p>
   <p><strong>Brief:</strong></p>
   <h4>Tujuan</h4><p>Menetapkan kriteria observasional praktis untuk mengidentifikasi AGN sejati di antara galaksi starburst, ULIRG, dan galaksi normal.</p>
   <h4>Poin bahasan</h4><p>Kriteria sinar-X keras ($L_{2\text{–}10\text{ keV}} \gt 10^{35}\text{ W}$), garis emisi ionisasi tinggi ([Ne V], [O III]), diagram rasio garis BPT, warna inframerah tengah (<em>WISE</em>), serta inti radio kompak bertemperatur kecerahan tinggi ($T_b \gt 10^6\text{ K}$).</p>
@@ -59,7 +59,7 @@
   </details>
   <details>
   <summary><h3>E. Batas cakupan buku terhadap rumpun dan cabang tetangga</h3></summary>
-  <p><strong>Catatan:</strong> Subbab ini mengkaji secara terukur Batas cakupan buku terhadap rumpun dan cabang tetangga dalam kerangka Bab 1.</p>
+  <p><strong>Catatan:</strong> Fokus kajian: Cakupan Buku 31 (taksonomi, akresi Eddington, BLR/NLR, torus, model terpadu, jet/lobus morfologis, <em>reverberation mapping</em>, umpan balik AGN, quasar awal).</p>
   <p><strong>Brief:</strong></p>
   <h4>Tujuan</h4><p>Menetapkan pembagian materi secara eksplisit antara Buku 31 dengan buku tetangga agar pembaca memahami ruang lingkup setiap topik.</p>
   <h4>Poin bahasan</h4><p>Cakupan Buku 31 (taksonomi, akresi Eddington, BLR/NLR, torus, model terpadu, jet/lobus morfologis, <em>reverberation mapping</em>, umpan balik AGN, quasar awal); batas terhadap fisika plasma/elektrodinamika detail jet relativistik (cabang Elektromagnetisme), evolusi galaksi umum (Buku 27), ISM umum (Buku 28), dan kosmologi murni (Buku 33–37).</p>
@@ -76,7 +76,7 @@
 <p><strong>Catatan:</strong> Bab ini menguraikan 'kebun binatang' AGN berdasarkan garis emisi, luminositas, kekuatan radio, dan variabilitas, sembari menunjukkan bahwa sebagian besar kelas merupakan manifestasi orientasi dan laju akresi dari mesin fisik serupa.</p>
   <details>
   <summary><h3>A. Galaksi Seyfert Tipe 1, Tipe 2, dan subtipe antara</h3></summary>
-  <p><strong>Catatan:</strong> Subbab ini mengkaji secara terukur Galaksi Seyfert Tipe 1, Tipe 2, dan subtipe antara dalam kerangka Bab 2.</p>
+  <p><strong>Catatan:</strong> Fokus kajian: Seyfert 1 (garis Balmer lebar $\text{FWHM} \sim 1.000$–$10.000\text{ km/s}$ + garis terlarang sempit).</p>
   <p><strong>Brief:</strong></p>
   <h4>Tujuan</h4><p>Membedakan sifat spektral dan lebar garis emisi pada galaksi Seyfert yang umumnya berlokasi di galaksi spiral lokal.</p>
   <h4>Poin bahasan</h4><p>Seyfert 1 (garis Balmer lebar $\text{FWHM} \sim 1.000$–$10.000\text{ km/s}$ + garis terlarang sempit); Seyfert 2 (hanya garis sempit $\sim 300$–$800\text{ km/s}$); kelas antara Sy 1.2, 1.5, 1.8, 1.9 (Osterbrock); <em>narrow-line Seyfert 1</em> (NLSy1, $\text{FWHM} \lt 2.000\text{ km/s}$).</p>
@@ -88,7 +88,7 @@
   </details>
   <details>
   <summary><h3>B. Quasar dan QSO: ujung luminositas tertinggi AGN</h3></summary>
-  <p><strong>Catatan:</strong> Subbab ini mengkaji secara terukur Quasar dan QSO: ujung luminositas tertinggi AGN dalam kerangka Bab 2.</p>
+  <p><strong>Catatan:</strong> Fokus kajian: Batas tradisional luminositas optik $M_B \lt -23$ (Schmidt &amp; Green 1983).</p>
   <p><strong>Brief:</strong></p>
   <h4>Tujuan</h4><p>Menjelaskan kriteria luminositas dan morfologi yang membedakan quasar dari galaksi Seyfert serta pembagian QSO radio-loud vs radio-quiet.</p>
   <h4>Poin bahasan</h4><p>Batas tradisional luminositas optik $M_B \lt -23$ (Schmidt &amp; Green 1983); nukleus yang mengalahkan cahaya galaksi inang; pembagian QSO Tipe 1 dan Tipe 2; parameter <em>radio loudness</em> $R = f_{5\text{ GHz}}/f_{4400\text{ Å}}$ (Kellermann et al. 1989) dengan ambang $R = 10$.</p>
@@ -100,10 +100,10 @@
   </details>
   <details>
   <summary><h3>C. Galaksi radio: NLRG, BLRG, dan pembagian Fanaroff–Riley</h3></summary>
-  <p><strong>Catatan:</strong> Subbab ini mengkaji secara terukur Galaksi radio: NLRG, BLRG, dan pembagian Fanaroff–Riley dalam kerangka Bab 2.</p>
+  <p><strong>Catatan:</strong> Fokus kajian: Galaksi radio garis sempit (NLRG) dan garis lebar (BLRG).</p>
   <p><strong>Brief:</strong></p>
   <h4>Tujuan</h4><p>Mengklasifikasikan galaksi inang eliptis yang memancarkan radio kuat berdasarkan struktur lobus berskala kiloparsec hingga megaparsec.</p>
-  <h4>Poin bahasan</h4><p>Galaksi radio garis sempit (NLRG) dan garis lebar (BLRG); morfologi <em>edge-darkened</em> FR I (Cygnus-A tidak termasuk; contoh: M87) versus <em>edge-brightened</em> FR II (Cygnus A); batas daya radio historis di 178 MHz ($P_{178} \sim 2\times 10^{25}\text{ W Hz}^{-1}\text{ sr}^{-1}$).</p>
+  <h4>Poin bahasan</h4><p>Galaksi radio garis sempit (NLRG) dan garis lebar (BLRG); morfologi <em>edge-darkened</em> FR I (contoh: M87) versus <em>edge-brightened</em> FR II (Cygnus A); batas daya radio historis di 178 MHz ($P_{178} \sim 2\times 10^{25}\text{ W Hz}^{-1}\text{ sr}^{-1}$).</p>
   <h4>Definisi &amp; notasi</h4><p>Daya radio spesifik $P_\nu = 4\pi d_L^2 S_\nu (1+z)^{\alpha - 1}$ ($\text{W Hz}^{-1}$); rasio jarak <em>hotspot</em> ke ukuran total $R_\text{FR}$.</p>
   <h4>Rumus &amp; prosedur</h4><p>1. Ukur jarak dari inti ke titik paling terang pada tiap lobus ($d_\text{bright}$) dan total bentang sumber ($D$). 2. Hitung rasio $R_\text{FR} = d_\text{bright}/D$. 3. Nilai FR I jika $R_\text{FR} \lt 0{,}5$ dan FR II jika $R_\text{FR} \gt 0{,}5$.</p>
   <h4>Contoh &amp; latihan</h4><p>Jika sumber radio memiliki bentang ujung-ke-ujung $D = 200\text{ kpc}$ dan dua <em>hotspot</em> berjarak masing-masing 90 kpc dari inti ($2 d_\text{bright} = 180\text{ kpc}$), maka rasio jarak puncak ke ukuran total adalah $180/200 = 0{,}90 \gt 0{,}5$ (FR II). Latihan: tentukan kelas jika emisi terkuat berada pada 30 kpc di dalam lobus total 200 kpc (jawaban: rasio $60/200 = 0{,}30$, FR I). Sumber: Urry &amp; Padovani (1995), PASP 107:803.</p>
@@ -112,7 +112,7 @@
   </details>
   <details>
   <summary><h3>D. Blazar: objek BL Lac dan FSRQ</h3></summary>
-  <p><strong>Catatan:</strong> Subbab ini mengkaji secara terukur Blazar: objek BL Lac dan FSRQ dalam kerangka Bab 2.</p>
+  <p><strong>Catatan:</strong> Fokus kajian: Objek BL Lacertae (<em>equivalent width</em> garis emisi $\lt 5\text{ Å}$).</p>
   <p><strong>Brief:</strong></p>
   <h4>Tujuan</h4><p>Mengidentifikasi kelas AGN paling ekstrem yang menampilkan variabilitas cepat, polarisasi tinggi, dan emisi sinar gamma.</p>
   <h4>Poin bahasan</h4><p>Objek BL Lacertae (<em>equivalent width</em> garis emisi $\lt 5\text{ Å}$); <em>Flat-Spectrum Radio Quasar</em> (FSRQ, garis emisi kuat); spektrum dua punuk (<em>synchrotron</em> dan <em>inverse Compton</em>); polarisasi optik tinggi ($\gt 3\%$) dan gerak superluminal semu.</p>
@@ -124,7 +124,7 @@
   </details>
   <details>
   <summary><h3>E. LINER dan AGN ber-luminositas rendah (LLAGN)</h3></summary>
-  <p><strong>Catatan:</strong> Subbab ini mengkaji secara terukur LINER dan AGN ber-luminositas rendah (LLAGN) dalam kerangka Bab 2.</p>
+  <p><strong>Catatan:</strong> Fokus kajian: LINER (<em>Low-Ionization Nuclear Emission-line Regions</em>, Heckman 1980).</p>
   <p><strong>Brief:</strong></p>
   <h4>Tujuan</h4><p>Mengevaluasi populasi inti galaksi ber-ionisasi rendah yang mendominasi jumlah galaksi aktif lokal tetapi memiliki ambiguitas pemicu.</p>
   <h4>Poin bahasan</h4><p>LINER (<em>Low-Ionization Nuclear Emission-line Regions</em>, Heckman 1980); garis $[\text{O I}]$, $[\text{N II}]$, dan $[\text{S II}]$ kuat dibanding $[\text{O III}]$; potensi kontaminasi dari bintang post-AGB (HOLMES) dan kejut; rasio Eddington sangat rendah ($\lambda_\text{Edd} \lt 10^{-3}$).</p>
@@ -141,7 +141,7 @@
 <p><strong>Catatan:</strong> Bab ini memetakan anatomi radial mesin AGN dari horizon peristiwa hingga skala kiloparsec serta menautkan setiap komponen fisik ke pita spektral dominan yang diamati teleskop.</p>
   <details>
   <summary><h3>A. Hierarki skala ruang dari horizon peristiwa hingga NLR</h3></summary>
-  <p><strong>Catatan:</strong> Subbab ini mengkaji secara terukur Hierarki skala ruang dari horizon peristiwa hingga NLR dalam kerangka Bab 3.</p>
+  <p><strong>Catatan:</strong> Fokus kajian: SMBH dan horizon peristiwa ($\sim 10^{-5}$–$10^{-2}\text{ pc}$).</p>
   <p><strong>Brief:</strong></p>
   <h4>Tujuan</h4><p>Memetakan ukuran karakteristik komponen utama AGN melintasi lebih dari tujuh orde magnitudo skala panjang.</p>
   <h4>Poin bahasan</h4><p>SMBH dan horizon peristiwa ($\sim 10^{-5}$–$10^{-2}\text{ pc}$); piringan akresi ($10^{-4}$–$10^{-1}\text{ pc}$); korona sinar-X ($\sim 10\,r_g$); BLR ($10^{-2}$–$1\text{ pc}$); torus debu ($0{,}1$–$10\text{ pc}$); NLR ($10$–$10^3\text{ pc}$); jet/lobus ($10^3$–$10^6\text{ pc}$).</p>
@@ -153,7 +153,7 @@
   </details>
   <details>
   <summary><h3>B. Distribusi energi spektral (SED) pita lebar AGN</h3></summary>
-  <p><strong>Catatan:</strong> Subbab ini mengkaji secara terukur Distribusi energi spektral (SED) pita lebar AGN dalam kerangka Bab 3.</p>
+  <p><strong>Catatan:</strong> Fokus kajian: <em>Big Blue Bump</em> (UV–optik dari piringan akresi).</p>
   <p><strong>Brief:</strong></p>
   <h4>Tujuan</h4><p>Menghubungkan fitur-fitur utama pada kurva $\nu L_\nu$ terhadap $\nu$ dari radio hingga sinar gamma ke proses radiasi penyebabnya.</p>
   <h4>Poin bahasan</h4><p><em>Big Blue Bump</em> (UV–optik dari piringan akresi); <em>IR bump</em> (2–100 $\mu$m dari pemanasan ulang debu torus); hukum daya sinar-X dan <em>Compton hump</em> (10–30 keV); kelebihan sinar-X lunak; emisi sinkrotron/IC jet pada blazar.</p>
@@ -165,7 +165,7 @@
   </details>
   <details>
   <summary><h3>C. Dekomposisi emisi bintang inang versus emisi AGN</h3></summary>
-  <p><strong>Catatan:</strong> Subbab ini mengkaji secara terukur Dekomposisi emisi bintang inang versus emisi AGN dalam kerangka Bab 3.</p>
+  <p><strong>Catatan:</strong> Fokus kajian: Kontaminasi bintang pada AGN luminositas rendah (Seyfert 1/1.5).</p>
   <p><strong>Brief:</strong></p>
   <h4>Tujuan</h4><p>Memisahkan cahaya nuklear aktif dari kontinum bintang galaksi inang untuk mencegah bias pengukuran luminositas dan massa.</p>
   <h4>Poin bahasan</h4><p>Kontaminasi bintang pada AGN luminositas rendah (Seyfert 1/1.5); pemodelan profil permukaan <em>Sersic</em> + sumber titik PSF; pengurangan spektrum bintang di 5100 Å (misalnya garis serapan Ca II H+K dan Mg b).</p>
@@ -177,7 +177,7 @@
   </details>
   <details>
   <summary><h3>D. Indeks spektral $\alpha_\text{OX}$ dan kopling piringan–korona</h3></summary>
-  <p><strong>Catatan:</strong> Subbab ini mengkaji secara terukur Indeks spektral $\alpha_\text{OX}$ dan kopling piringan–korona dalam kerangka Bab 3.</p>
+  <p><strong>Catatan:</strong> Fokus kajian: Definisi $\alpha_\text{OX}$ antara 2500 Å (UV) dan 2 keV (sinar-X).</p>
   <p><strong>Brief:</strong></p>
   <h4>Tujuan</h4><p>Mengkuantifikasi keseimbangan energi antara emisi UV dari piringan akresi dan emisi sinar-X dari korona panas.</p>
   <h4>Poin bahasan</h4><p>Definisi $\alpha_\text{OX}$ antara 2500 Å (UV) dan 2 keV (sinar-X); korelasi non-linear $\alpha_\text{OX}$ terhadap $L_{2500}$ (semakin terang quasar, semakin curam/lemah rasio sinar-X terhadap UV); aplikasi untuk <em>standardizable candles</em>.</p>
@@ -189,10 +189,10 @@
   </details>
   <details>
   <summary><h3>E. Efek seleksi multi-panjang gelombang dan populasi tersembunyi</h3></summary>
-  <p><strong>Catatan:</strong> Subbab ini mengkaji secara terukur Efek seleksi multi-panjang gelombang dan populasi tersembunyi dalam kerangka Bab 3.</p>
+  <p><strong>Catatan:</strong> Fokus kajian: Bias survei optik terhadap AGN Tipe 1.</p>
   <p><strong>Brief:</strong></p>
   <h4>Tujuan</h4><p>Menilai bagaimana pilihan pita observasi mengubah populasi AGN yang terdeteksi dan memicu bias pada fungsi luminositas.</p>
-  <h4>Poin bahasan</h4><p> bias survei optik terhadap AGN Tipe 1; kekuatan sinar-X keras ($\gt 10\text{ keV}$, <em>NuSTAR/Swift-BAT</em>) dan inframerah tengah (<em>WISE</em>) dalam mendeteksi AGN tersembunyi dan <em>Compton-thick</em> ($N_H \ge 1{,}5\times 10^{24}\text{ cm}^{-2}$).</p>
+  <h4>Poin bahasan</h4><p>Bias survei optik terhadap AGN Tipe 1; kekuatan sinar-X keras ($\gt 10\text{ keV}$, <em>NuSTAR/Swift-BAT</em>) dan inframerah tengah (<em>WISE</em>) dalam mendeteksi AGN tersembunyi dan <em>Compton-thick</em> ($N_H \ge 1{,}5\times 10^{24}\text{ cm}^{-2}$).</p>
   <h4>Definisi &amp; notasi</h4><p>Kolom kerapatan hidrogen netral/ekuivalen $N_H$ ($\text{cm}^{-2}$); batas Compton-thick $N_H \approx 1/\sigma_T = 1{,}5\times 10^{24}\text{ cm}^{-2}$; kedalaman optik Thomson $\tau_T = N_H \sigma_T$.</p>
   <h4>Rumus &amp; prosedur</h4><p>1. Bandingkan kepadatan sumber terdeteksi di pita optik, radio, IR tengah, dan sinar-X keras. 2. Koreksi fungsi luminositas dengan fraksi objek tersembunyi. 3. Hitung $\tau_T$ dari $N_H$ untuk menilai transparansi sinar-X.</p>
   <h4>Contoh &amp; latihan</h4><p>Untuk $N_H = 3\times 10^{24}\text{ cm}^{-2}$ dan $\sigma_T = 6{,}65\times 10^{-25}\text{ cm}^2$, diperoleh $\tau_T \approx 2{,}0$, sehingga sinar-X di bawah 10 keV teredam kuat oleh hamburan Compton dan serapan fotoelektrik. Latihan: berapa $N_H$ saat $\tau_T = 1$? (jawaban: $\approx 1{,}50\times 10^{24}\text{ cm}^{-2}$). Sumber: Netzer (2015), ARA&amp;A 53:365; Padovani et al. (2017), A&amp;ARv 25:2.</p>
@@ -206,7 +206,7 @@
 <p><strong>Catatan:</strong> Bab ini menurunkan skala panjang, waktu, dan luminositas fundamental dari lubang hitam supermasif yang menjadi mesin gravitasi AGN, termasuk batas Eddington dan waktu Salpeter untuk pertumbuhan massa.</p>
   <details>
   <summary><h3>A. Radius Schwarzschild, ISCO, dan skala lubang hitam Kerr</h3></summary>
-  <p><strong>Catatan:</strong> Subbab ini mengkaji secara terukur Radius Schwarzschild, ISCO, dan skala lubang hitam Kerr dalam kerangka Bab 4.</p>
+  <p><strong>Catatan:</strong> Fokus kajian: Radius gravitasi $r_g = GM/c^2$.</p>
   <p><strong>Brief:</strong></p>
   <h4>Tujuan</h4><p>Menetapkan radius karakteristik di sekitar lubang hitam non-rotasi dan berotasi yang mengendalikan efisiensi akresi.</p>
   <h4>Poin bahasan</h4><p>Radius gravitasi $r_g = GM/c^2$; radius Schwarzschild $r_s = 2r_g$; <em>innermost stable circular orbit</em> (ISCO) sebesar $6\,r_g$ ($a^* = 0$), $1\,r_g$ ($a^* = +1$ prograde), dan $9\,r_g$ ($a^* = -1$ retrograde); parameter spin tak berdimensi $a^* = cJ/(GM^2)$.</p>
@@ -218,7 +218,7 @@
   </details>
   <details>
   <summary><h3>B. Penurunan luminositas Eddington dan asumsi fisisnya</h3></summary>
-  <p><strong>Catatan:</strong> Subbab ini mengkaji secara terukur Penurunan luminositas Eddington dan asumsi fisisnya dalam kerangka Bab 4.</p>
+  <p><strong>Catatan:</strong> Fokus kajian: Keseimbangan gaya $F_\text{rad} = F_\text{grav}$ pada plasma hidrogen terionisasi penuh.</p>
   <p><strong>Brief:</strong></p>
   <h4>Tujuan</h4><p>Menurunkan batas atas luminositas akresi sferis seimbang antara tekanan radiasi hamburan Thomson dan gravitasi.</p>
   <h4>Poin bahasan</h4><p>Keseimbangan gaya $F_\text{rad} = F_\text{grav}$ pada plasma hidrogen terionisasi penuh; penampang Thomson $\sigma_T = 6{,}65\times 10^{-29}\text{ m}^2$; batas pelanggaran asumsi (geometri non-sferis, komposisi logam, debu dengan $\sigma_d \gg \sigma_T$).</p>
@@ -230,7 +230,7 @@
   </details>
   <details>
   <summary><h3>C. Waktu tumbuh Salpeter (e-folding time) bagi SMBH</h3></summary>
-  <p><strong>Catatan:</strong> Subbab ini mengkaji secara terukur Waktu tumbuh Salpeter (e-folding time) bagi SMBH dalam kerangka Bab 4.</p>
+  <p><strong>Catatan:</strong> Fokus kajian: Laju pertambahan massa bersih $\dot{M}_\text{BH} = (1 - \eta)\dot{M}$.</p>
   <p><strong>Brief:</strong></p>
   <h4>Tujuan</h4><p>Menghitung skala waktu pertumbuhan eksponensial massa lubang hitam yang berakresi pada batas Eddington.</p>
   <h4>Poin bahasan</h4><p>Laju pertambahan massa bersih $\dot{M}_\text{BH} = (1 - \eta)\dot{M}$; solusi eksponensial $M(t) = M_0 \exp(t/t_S)$; ketergantungan tajam $t_S$ terhadap efisiensi radiatif $\eta$ (spin).</p>
@@ -242,10 +242,10 @@
   </details>
   <details>
   <summary><h3>D. Bukti dinamis keberadaan SMBH di inti galaksi lokal</h3></summary>
-  <p><strong>Catatan:</strong> Subbab ini mengkaji secara terukur Bukti dinamis keberadaan SMBH di inti galaksi lokal dalam kerangka Bab 4.</p>
+  <p><strong>Catatan:</strong> Fokus kajian: Orbit bintang di pusat Bima Sakti (Sgr A&amp;#42.</p>
   <p><strong>Brief:</strong></p>
   <h4>Tujuan</h4><p>Merangkum metode penentuan massa SMBH yang independen dari luminositas AGN sebagai jangkar kalibrasi.</p>
-  <h4>Poin bahasan</h4><p>Orbit bintang di pusat Bima Sakti (Sgr A*, $\approx 4{,}3\times 10^6\,M_\odot$); megamaser air ($\text{H}_2\text{O}$ 22 GHz) pada NGC 4258; kinematika gas dan bintang resolusi tinggi; pencitraan bayangan EHT pada M87* ($\sim 6{,}5\times 10^9\,M_\odot$) dan Sgr A*.</p>
+  <h4>Poin bahasan</h4><p>Orbit bintang di pusat Bima Sakti (Sgr A&#42;, $\approx 4{,}3\times 10^6\,M_\odot$); megamaser air ($\text{H}_2\text{O}$ 22 GHz) pada NGC 4258; kinematika gas dan bintang resolusi tinggi; pencitraan bayangan EHT pada M87&#42; ($\sim 6{,}5\times 10^9\,M_\odot$) dan Sgr A&#42;.</p>
   <h4>Definisi &amp; notasi</h4><p>Radius pengaruh gravitasi $r_h = GM_\text{BH}/\sigma^2$; gerak Keplerian $M_\text{BH} = v^2 r / G$.</p>
   <h4>Rumus &amp; prosedur</h4><p>1. Hitung radius pengaruh gravitasi $r_h$ dari dispersi kecepatan bulge $\sigma$. 2. Verifikasi apakah resolusi sudut instrumen mampu memecah $r_h$. 3. Fit kurva kecepatan Keplerian $v(r) \propto r^{-1/2}$ untuk mengekstrak $M_\text{BH}$.</p>
   <h4>Contoh &amp; latihan</h4><p>Untuk $M_\text{BH} = 10^8\,M_\odot$ dan $\sigma = 200\text{ km/s}$, $r_h = (6{,}67\times 10^{-11} \times 1{,}99\times 10^{38})/(2\times 10^5)^2 \approx 3{,}32\times 10^{17}\text{ m} \approx 10{,}8\text{ pc}$. Latihan: hitung $r_h$ untuk $M_\text{BH} = 10^7\,M_\odot$ dan $\sigma = 100\text{ km/s}$ (jawaban: $\approx 4{,}3\text{ pc}$). Sumber: Kormendy &amp; Ho (2013), ARA&amp;A 51:511.</p>
@@ -254,13 +254,13 @@
   </details>
   <details>
   <summary><h3>E. Perbandingan rasio Eddington antar-kelas AGN</h3></summary>
-  <p><strong>Catatan:</strong> Subbab ini mengkaji secara terukur Perbandingan rasio Eddington antar-kelas AGN dalam kerangka Bab 4.</p>
+  <p><strong>Catatan:</strong> Fokus kajian: Quasar dan NLSy1 ($\lambda_\text{Edd} \sim 0{,}1$–$1$).</p>
   <p><strong>Brief:</strong></p>
   <h4>Tujuan</h4><p>Memetakan bagaimana nilai $\lambda_\text{Edd}$ memisahkan quasar terang, Seyfert, NLSy1, dan LLAGN dalam ruang parameter mesin pusat.</p>
   <h4>Poin bahasan</h4><p>Quasar dan NLSy1 ($\lambda_\text{Edd} \sim 0{,}1$–$1$); Seyfert klasik ($\lambda_\text{Edd} \sim 0{,}01$–$0{,}1$); galaksi radio FR I dan LINER ($\lambda_\text{Edd} \lt 10^{-2}$–$10^{-5}$); dikotomi rezim radiatif vs kinetik.</p>
   <h4>Definisi &amp; notasi</h4><p>Rasio Eddington $\lambda_\text{Edd} = L_\text{bol}/L_\text{Edd}$; laju akresi ternormalisasi $\dot{m} = \dot{M}/\dot{M}_\text{Edd}$.</p>
   <h4>Rumus &amp; prosedur</h4><p>1. Ukur $L_\text{bol}$ dari SED atau koreksi bolometrik. 2. Tentukan $M_\text{BH}$ dari pemetaan gema atau relasi $M_\text{BH}$–$\sigma$. 3. Hitung $\lambda_\text{Edd}$ dan kelompokkan ke rezim akresi tipis, RIAF, atau <em>slim disk</em>.</p>
-  <h4>Contoh &amp; latihan</h4><p>Seyfert 1 dengan $M_\text{BH} = 5\times 10^7\,M_\odot$ ($L_\text{Edd} = 6{,}3\times 10^{38}\text{ W}$) dan $L_\text{bol} = 3{,}15\times 10^{37}\text{ W}$ memiliki $\lambda_\text{Edd} = 0{,}05$. Latihan: hitung $\lambda_\text{Edd}$ untuk M87* ($M = 6{,}5\times 10^9\,M_\odot$, $L_\text{bol} \sim 10^{35}\text{ W}$) (jawaban: $\approx 1{,}2\times 10^{-6}$, sangat sub-Eddington). Sumber: Padovani et al. (2017), A&amp;ARv 25:2.</p>
+  <h4>Contoh &amp; latihan</h4><p>Seyfert 1 dengan $M_\text{BH} = 5\times 10^7\,M_\odot$ ($L_\text{Edd} = 6{,}3\times 10^{38}\text{ W}$) dan $L_\text{bol} = 3{,}15\times 10^{37}\text{ W}$ memiliki $\lambda_\text{Edd} = 0{,}05$. Latihan: hitung $\lambda_\text{Edd}$ untuk M87&#42; ($M = 6{,}5\times 10^9\,M_\odot$, $L_\text{bol} \sim 10^{35}\text{ W}$) (jawaban: $\approx 1{,}2\times 10^{-6}$, sangat sub-Eddington). Sumber: Padovani et al. (2017), A&amp;ARv 25:2.</p>
   <h4>Batas Cakupan</h4><p>Pemetaan fenomenologis; fisika perubahan struktur piringan terhadap $\dot{m}$ dijelaskan pada Bab 5–6.</p>
   <h4>Keterkaitan</h4><p>Menghubungkan Bab 4B ke pemisahan mode akresi pada Bab 5 dan Bab 6.</p>
   </details>
@@ -271,7 +271,7 @@
 <p><strong>Catatan:</strong> Bab ini menurunkan profil temperatur, spektrum benda hitam majemuk, dan efisiensi radiatif piringan akresi yang tipis secara geometris dan tebal secara optis — sumber utama 'Big Blue Bump' pada quasar.</p>
   <details>
   <summary><h3>A. Mekanisme pelepasan energi gravitasi dan viskositas $\alpha$</h3></summary>
-  <p><strong>Catatan:</strong> Subbab ini mengkaji secara terukur Mekanisme pelepasan energi gravitasi dan viskositas $\alpha$ dalam kerangka Bab 5.</p>
+  <p><strong>Catatan:</strong> Fokus kajian: Kekekalan momentum sudut.</p>
   <p><strong>Brief:</strong></p>
   <h4>Tujuan</h4><p>Menjelaskan transfer momentum sudut keluar yang memungkinkan gas jatuh ke dalam lubang hitam dan memancarkan energi.</p>
   <h4>Poin bahasan</h4><p>Kekekalan momentum sudut; batas viskositas molekuler yang terlalu kecil; parameterisasi turbulen $\nu = \alpha c_s H$ (Shakura &amp; Sunyaev 1973); peran ketidakstabilan magnetorotasional (MRI, Balbus &amp; Hawley 1991).</p>
@@ -283,7 +283,7 @@
   </details>
   <details>
   <summary><h3>B. Profil temperatur radial piringan tipis $T(R)$</h3></summary>
-  <p><strong>Catatan:</strong> Subbab ini mengkaji secara terukur Profil temperatur radial piringan tipis $T(R)$ dalam kerangka Bab 5.</p>
+  <p><strong>Catatan:</strong> Fokus kajian: Hukum $T_\text{eff}(R) \propto (M\dot{M})^{1/4} R^{-3/4}$ (jauh dari tepi dalam).</p>
   <p><strong>Brief:</strong></p>
   <h4>Tujuan</h4><p>Menurunkan ketergantungan temperatur efektif piringan terhadap massa SMBH, laju akresi, dan radius dalam satuan $r_g$.</p>
   <h4>Poin bahasan</h4><p>Hukum $T_\text{eff}(R) \propto (M\dot{M})^{1/4} R^{-3/4}$ (jauh dari tepi dalam); suku batas bebas torsi $[1 - (R_\text{in}/R)^{1/2}]^{1/4}$; perbedaan mencolok dibanding piringan akresi bintang biner sinar-X ($T \propto M^{-1/4}$ pada $R/r_g$ tetap).</p>
@@ -295,7 +295,7 @@
   </details>
   <details>
   <summary><h3>C. Spektrum benda hitam majemuk (<em>multi-color blackbody</em>) dan Big Blue Bump</h3></summary>
-  <p><strong>Catatan:</strong> Subbab ini mengkaji secara terukur Spektrum benda hitam majemuk (<em>multi-color blackbody</em>) dan Big Blue Bump dalam kerangka Bab 5.</p>
+  <p><strong>Catatan:</strong> Fokus kajian: Integrasi cincin konsentris $L_\nu = \int_{R_\text{in}}^{R_\text{out}} 4\pi^2 R\,B_\nu[T(R)]\,dR$.</p>
   <p><strong>Brief:</strong></p>
   <h4>Tujuan</h4><p>Mengintegralkan emisi Planck lokal dari radius dalam hingga luar untuk membentuk spektrum kontinu UV–optik AGN.</p>
   <h4>Poin bahasan</h4><p>Integrasi cincin konsentris $L_\nu = \int_{R_\text{in}}^{R_\text{out}} 4\pi^2 R\,B_\nu[T(R)]\,dR$; rezim perantara $L_\nu \propto \nu^{1/3}$; pemotongan Rayleigh–Jeans ($\propto \nu^2$) di IR dan pemotongan Wien di UV/EUV.</p>
@@ -307,7 +307,7 @@
   </details>
   <details>
   <summary><h3>D. Efisiensi radiatif $\eta$ sebagai fungsi spin lubang hitam</h3></summary>
-  <p><strong>Catatan:</strong> Subbab ini mengkaji secara terukur Efisiensi radiatif $\eta$ sebagai fungsi spin lubang hitam dalam kerangka Bab 5.</p>
+  <p><strong>Catatan:</strong> Fokus kajian: Efisiensi teoretis: $\eta = 1 - E_\text{ISCO}/(mc^2)$.</p>
   <p><strong>Brief:</strong></p>
   <h4>Tujuan</h4><p>Menghitung energi ikat spesifik per unit massa pada orbit ISCO untuk mengaitkan spin lubang hitam dengan luminositas quasar.</p>
   <h4>Poin bahasan</h4><p>Efisiensi teoretis: $\eta = 1 - E_\text{ISCO}/(mc^2)$; nilai Schwarzschild ($a^* = 0$, $\eta \approx 0{,}057$); nilai Kerr prograde maksimum (batas Thorne $a^* = 0{,}998$, $\eta \approx 0{,}32$); implikasi terhadap argumen Sołtan.</p>
@@ -319,7 +319,7 @@
   </details>
   <details>
   <summary><h3>E. Radius sublimasi debu dan batas luar piringan akresi</h3></summary>
-  <p><strong>Catatan:</strong> Subbab ini mengkaji secara terukur Radius sublimasi debu dan batas luar piringan akresi dalam kerangka Bab 5.</p>
+  <p><strong>Catatan:</strong> Fokus kajian: Radius sublimasi debu $R_\text{sub}$ ($T_\text{sub} \sim 1.500$–$1.800\text{ K}$ untuk grafit/silikat).</p>
   <p><strong>Brief:</strong></p>
   <h4>Tujuan</h4><p>Menetapkan batas fisik luar tempat debu dapat bertahan dan piringan akresi beralih menuju ketidakstabilan gravitasi atau torus.</p>
   <h4>Poin bahasan</h4><p>Radius sublimasi debu $R_\text{sub}$ ($T_\text{sub} \sim 1.500$–$1.800\text{ K}$ untuk grafit/silikat); hukum penskalaan $R_\text{sub} \propto L_\text{bol}^{1/2}$; ketidakstabilan fragmentasi Toomre ($Q \lt 1$) di tepi luar piringan.</p>
@@ -336,19 +336,19 @@
 <p><strong>Catatan:</strong> Bab ini melampaui piringan Shakura–Sunyaev dengan menjelaskan rezim akresi sangat rendah (LLAGN/galaksi radio FR I) dan rezim super-Eddington (quasar awal dan NLSy1).</p>
   <details>
   <summary><h3>A. Aliran akresi inefisien secara radiatif (ADAF/RIAF)</h3></summary>
-  <p><strong>Catatan:</strong> Subbab ini mengkaji secara terukur Aliran akresi inefisien secara radiatif (ADAF/RIAF) dalam kerangka Bab 6.</p>
+  <p><strong>Catatan:</strong> Fokus kajian: Kegagalan pendinginan pada kerapatan rendah ($\dot{m} \lt 10^{-2}$).</p>
   <p><strong>Brief:</strong></p>
   <h4>Tujuan</h4><p>Menjelaskan struktur plasma panas, tebal secara geometris, dan tipis secara optis ketika laju akresi berada jauh di bawah batas Eddington.</p>
-  <h4>Poin bahasan</h4><p>Kegagalan pendinginan pada kerapatan rendah ($\dot{m} \lt 10^{-2}$); plasma dua-temperatur ($T_i \sim 10^{12}\text{ K} \gg T_e \sim 10^9$–$10^{10}\text{ K}$); energi disimpan dan diadveksi ke lubang hitam; ketiadaan <em>Big Blue Bump</em> pada LLAGN seperti Sgr A<em> dan M87</em>.</p>
+  <h4>Poin bahasan</h4><p>Kegagalan pendinginan pada kerapatan rendah ($\dot{m} \lt 10^{-2}$); plasma dua-temperatur ($T_i \sim 10^{12}\text{ K} \gg T_e \sim 10^9$–$10^{10}\text{ K}$); energi disimpan dan diadveksi ke lubang hitam; ketiadaan <em>Big Blue Bump</em> pada LLAGN seperti Sgr A&#42; dan M87&#42;.</p>
   <h4>Definisi &amp; notasi</h4><p>Efisiensi radiatif rendah $\eta \ll 0{,}1$; perbandingan tinggi skala $H/R \sim 0{,}5$–$1$; suhu ion $T_i$ dan elektron $T_e$ (K).</p>
   <h4>Rumus &amp; prosedur</h4><p>1. Periksa kriteria $\lambda_\text{Edd} \lt 10^{-2}$. 2. Bandingkan waktu pendinginan bremsstrahlung/sinkrotron terhadap waktu jatuh bebas radial. 3. Evaluasi ketiadaan puncak UV dan dominasi emisi radio/jet.</p>
-  <h4>Contoh &amp; latihan</h4><p>Pada M87* ($\lambda_\text{Edd} \sim 10^{-6}$), efisiensi radiatif jauh di bawah $0{,}1$ sehingga sebagian besar daya mesin keluar sebagai jet relativistik, bukan cahaya UV termal. Latihan: sebutkan dua sifat pembeda utama antara Shakura–Sunyaev dan ADAF (jawaban: ketebalan geometris tipis vs tebal, dan efisiensi radiatif tinggi $\sim 0{,}1$ vs sangat rendah $\ll 0{,}1$). Sumber: Blandford, Meier &amp; Readhead (2019), ARA&amp;A 57:467.</p>
+  <h4>Contoh &amp; latihan</h4><p>Pada M87&#42; ($\lambda_\text{Edd} \sim 10^{-6}$), efisiensi radiatif jauh di bawah $0{,}1$ sehingga sebagian besar daya mesin keluar sebagai jet relativistik, bukan cahaya UV termal. Latihan: sebutkan dua sifat pembeda utama antara Shakura–Sunyaev dan ADAF (jawaban: ketebalan geometris tipis vs tebal, dan efisiensi radiatif tinggi $\sim 0{,}1$ vs sangat rendah $\ll 0{,}1$). Sumber: Blandford, Meier &amp; Readhead (2019), ARA&amp;A 57:467.</p>
   <h4>Batas Cakupan</h4><p>Tidak membahas solusi numerik RMHD lengkap ADAF; fokus pada implikasi astrofisika AGN.</p>
   <h4>Keterkaitan</h4><p>Menjelaskan mesin pusat galaksi radio FR I dan LINER dari Bab 2C/2E.</p>
   </details>
   <details>
   <summary><h3>B. Piringan tipis-geometris? Tidak — piringan <em>slim disk</em> super-Eddington</h3></summary>
-  <p><strong>Catatan:</strong> Subbab ini mengkaji secara terukur Piringan tipis-geometris? Tidak — piringan <em>slim disk</em> super-Eddington dalam kerangka Bab 6.</p>
+  <p><strong>Catatan:</strong> Fokus kajian: Tekanan radiasi mendominasi di piringan dalam.</p>
   <p><strong>Brief:</strong></p>
   <h4>Tujuan</h4><p>Menganalisis perubahan struktur dan kejenuhan luminositas saat laju akresi mendekati atau melampaui batas Eddington.</p>
   <h4>Poin bahasan</h4><p>Tekanan radiasi mendominasi di piringan dalam; penangkapan foton (<em>photon trapping</em>) ketika waktu difusi foton melebihi waktu akresi radial; penskalaan logaritmik $L/L_\text{Edd} \approx 1 + \ln(\dot{m})$; penebalan piringan ($H/R \sim 0{,}3$–$1$).</p>
@@ -360,7 +360,7 @@
   </details>
   <details>
   <summary><h3>C. Angin akresi yang didorong radiasi dan saluran umpan balik awal</h3></summary>
-  <p><strong>Catatan:</strong> Subbab ini mengkaji secara terukur Angin akresi yang didorong radiasi dan saluran umpan balik awal dalam kerangka Bab 6.</p>
+  <p><strong>Catatan:</strong> Fokus kajian: Angin terdorong garis UV (<em>line-driven winds</em>) pada kuasar BAL (<em>Broad Absorption Line</em>).</p>
   <p><strong>Brief:</strong></p>
   <h4>Tujuan</h4><p>Menjelaskan bagaimana aliran keluar dari piringan akresi ber-luminositas tinggi membuang momentum sudut dan massa ke medium sekitar.</p>
   <h4>Poin bahasan</h4><p>Angin terdorong garis UV (<em>line-driven winds</em>) pada kuasar BAL (<em>Broad Absorption Line</em>); angin <em>ultra-fast outflows</em> (UFO, $v \sim 0{,}1c$–$0{,}3c$) teramati di garis serapan Fe XXV/XXVI sinar-X; laju massa keluar vs laju akresi.</p>
@@ -372,7 +372,7 @@
   </details>
   <details>
   <summary><h3>D. Transisi keadaan akresi: analogi lubang hitam bermassa bintang</h3></summary>
-  <p><strong>Catatan:</strong> Subbab ini mengkaji secara terukur Transisi keadaan akresi: analogi lubang hitam bermassa bintang dalam kerangka Bab 6.</p>
+  <p><strong>Catatan:</strong> Fokus kajian: Analogi skala massa dari $10\,M_\odot$ ke $10^8\,M_\odot$.</p>
   <p><strong>Brief:</strong></p>
   <h4>Tujuan</h4><p>Membandingkan transisi <em>low/hard</em> vs <em>high/soft</em> pada XRB dengan dikotomi radio-loud/FR I vs radio-quiet/quasar pada AGN.</p>
   <h4>Poin bahasan</h4><p>Analogi skala massa dari $10\,M_\odot$ ke $10^8\,M_\odot$; <em>low/hard state</em> berjet mantap (setara FR I/LLAGN) versus <em>high/soft state</em> berpuncak UV/termal tanpa jet kuat (setara Seyfert/QSO radio-quiet); skala waktu jutaan tahun bagi AGN.</p>
@@ -384,13 +384,13 @@
   </details>
   <details>
   <summary><h3>E. Ringkasan perbandingan kuantitatif tiga rezim akresi AGN</h3></summary>
-  <p><strong>Catatan:</strong> Subbab ini mengkaji secara terukur Ringkasan perbandingan kuantitatif tiga rezim akresi AGN dalam kerangka Bab 6.</p>
+  <p><strong>Catatan:</strong> Fokus kajian: Rezim $\lambda_\text{Edd} \lt 10^{-2}$ (ADAF/RIAF, tebal, panas, jet dominan).</p>
   <p><strong>Brief:</strong></p>
   <h4>Tujuan</h4><p>Menyintesis kriteria pemisah, efisiensi, ketebalan geometris, dan spektrum dominan antara ADAF, Shakura–Sunyaev, dan <em>slim disk</em>.</p>
   <h4>Poin bahasan</h4><p>Rezim $\lambda_\text{Edd} \lt 10^{-2}$ (ADAF/RIAF, tebal, panas, jet dominan); $10^{-2} \le \lambda_\text{Edd} \le 1$ (Shakura–Sunyaev, tipis, <em>Big Blue Bump</em>); $\lambda_\text{Edd} \gt 1$ (<em>slim disk</em>, tebal, <em>photon trapping</em>, angin kuat).</p>
   <h4>Definisi &amp; notasi</h4><p>Rentang $\lambda_\text{Edd}$; ketebalan relatif $H/R$; efisiensi radiatif efektif $\eta_\text{eff}$.</p>
   <h4>Rumus &amp; prosedur</h4><p>1. Tentukan $\lambda_\text{Edd}$ observasional suatu objek. 2. Cocokkan dengan keberadaan <em>Big Blue Bump</em>, rasio sinar-X, dan daya jet. 3. Pilih model akresi kerja yang konsisten.</p>
-  <h4>Contoh &amp; latihan</h4><p>Sgr A* ($\lambda_\text{Edd} \sim 10^{-9}$) berada jauh di rezim ADAF, NGC 4151 ($\sim 0{,}02$–$0{,}05$) dekat batas bawah Shakura–Sunyaev, sedangkan NLSy1 ekstrem dapat mendekati atau melampaui $1$. Latihan: tentukan rezim akresi bagi quasar dengan $L_\text{bol} = 2\times 10^{39}\text{ W}$ dan $M_\text{BH} = 10^8\,M_\odot$ (jawaban: $\lambda_\text{Edd} \approx 1{,}59$, rezim <em>slim disk</em> / super-Eddington). Sumber: Padovani et al. (2017), A&amp;ARv 25:2.</p>
+  <h4>Contoh &amp; latihan</h4><p>Sgr A&#42; ($\lambda_\text{Edd} \sim 10^{-9}$) berada jauh di rezim ADAF, NGC 4151 ($\sim 0{,}02$–$0{,}05$) dekat batas bawah Shakura–Sunyaev, sedangkan NLSy1 ekstrem dapat mendekati atau melampaui $1$. Latihan: tentukan rezim akresi bagi quasar dengan $L_\text{bol} = 2\times 10^{39}\text{ W}$ dan $M_\text{BH} = 10^8\,M_\odot$ (jawaban: $\lambda_\text{Edd} \approx 1{,}59$, rezim <em>slim disk</em> / super-Eddington). Sumber: Padovani et al. (2017), A&amp;ARv 25:2.</p>
   <h4>Batas Cakupan</h4><p>Sintesis komparatif kualitatif-kuantitatif; kasus transisi <em>changing-look AGN</em> dibahas singkat di Bab 13.</p>
   <h4>Keterkaitan</h4><p>Menutup blok fisika akresi (Bab 4–6) sebelum masuk ke korona sinar-X Bab 7.</p>
   </details>
@@ -401,7 +401,7 @@
 <p><strong>Catatan:</strong> Bab ini mengkaji zona plasma ultrapanas di dekat pusat SMBH yang menghasilkan emisi hukum daya sinar-X serta bagaimana fotonnya memantul di permukaan piringan akresi untuk mengungkap spin lubang hitam.</p>
   <details>
   <summary><h3>A. Asal emisi sinar-X primer: hamburan Compton terbalik di korona</h3></summary>
-  <p><strong>Catatan:</strong> Subbab ini mengkaji secara terukur Asal emisi sinar-X primer: hamburan Compton terbalik di korona dalam kerangka Bab 7.</p>
+  <p><strong>Catatan:</strong> Fokus kajian: Korona optis tipis ($\tau_e \sim 0{,}1$–$1$) dan panas ($k_B T_e \sim 50$–$200\text{ keV}$).</p>
   <p><strong>Brief:</strong></p>
   <h4>Tujuan</h4><p>Menjelaskan bagaimana foton UV termal dari piringan dinaikkan energinya menjadi sinar-X keras oleh elektron relativistik di korona.</p>
   <h4>Poin bahasan</h4><p>Korona optis tipis ($\tau_e \sim 0{,}1$–$1$) dan panas ($k_B T_e \sim 50$–$200\text{ keV}$); hamburan <em>inverse Compton</em> termal; spektrum hukum daya $N(E) \propto E^{-\Gamma} \exp(-E/E_\text{cut})$ dengan indeks foton tipikal $\Gamma \approx 1{,}7$–$2{,}0$; energi potong $E_\text{cut} \approx 2$–$3\,k_B T_e$.</p>
@@ -413,7 +413,7 @@
   </details>
   <details>
   <summary><h3>B. Spektrum refleksi sinar-X dan <em>Compton hump</em></h3></summary>
-  <p><strong>Catatan:</strong> Subbab ini mengkaji secara terukur Spektrum refleksi sinar-X dan <em>Compton hump</em> dalam kerangka Bab 7.</p>
+  <p><strong>Catatan:</strong> Fokus kajian: Penyerapan fotoelektrik di energi rendah.</p>
   <p><strong>Brief:</strong></p>
   <h4>Tujuan</h4><p>Menguraikan fitur spektral yang terbentuk ketika foton sinar-X korona menyinari gas dingin padat pada piringan akresi atau torus.</p>
   <h4>Poin bahasan</h4><p>Penyerapan fotoelektrik di energi rendah; fluoresensi atom besi; punuk hamburan balik Compton (<em>Compton hump</em>) di 20–30 keV akibat <em>Compton downscattering</em> foton berenergi tinggi dan serapan fotoelektrik di energi lebih rendah.</p>
@@ -425,7 +425,7 @@
   </details>
   <details>
   <summary><h3>C. Garis fluoresensi Fe Kα (6,4 keV) dan pelebaran relativistik</h3></summary>
-  <p><strong>Catatan:</strong> Subbab ini mengkaji secara terukur Garis fluoresensi Fe Kα (6,4 keV) dan pelebaran relativistik dalam kerangka Bab 7.</p>
+  <p><strong>Catatan:</strong> Fokus kajian: Garis sempit 6,4 keV (refleksi torus jauh, besi netral) vs garis lebar asimetris (refleksi piringan dalam).</p>
   <p><strong>Brief:</strong></p>
   <h4>Tujuan</h4><p>Menjelaskan bagaimana profil garis Fe Kα yang asimetris dan melebar menjadi pengukur orbit ISCO dan spin lubang hitam.</p>
   <h4>Poin bahasan</h4><p>Garis sempit 6,4 keV (refleksi torus jauh, besi netral) vs garis lebar asimetris (refleksi piringan dalam); efek Doppler relativistik (puncak biru lebih terang akibat <em>beaming</em>) dan pergeseran merah gravitasi (sayap merah panjang).</p>
@@ -437,7 +437,7 @@
   </details>
   <details>
   <summary><h3>D. Geometri korona: <em>lamp-post</em> versus <em>slab</em> dan <em>reverberation lag</em> sinar-X</h3></summary>
-  <p><strong>Catatan:</strong> Subbab ini mengkaji secara terukur Geometri korona: <em>lamp-post</em> versus <em>slab</em> dan <em>reverberation lag</em> sinar-X dalam kerangka Bab 7.</p>
+  <p><strong>Catatan:</strong> Fokus kajian: Model <em>lamp-post</em> kompak di sumbu rotasi ($h \sim 3$–$10\,r_g$) vs model <em>slab</em> terdistribusi di atas piringan.</p>
   <p><strong>Brief:</strong></p>
   <h4>Tujuan</h4><p>Menggunakan keterlambatan waktu milidetik–menit antara kontinum primer dan refleksi Fe Kα untuk membatasi tinggi korona.</p>
   <h4>Poin bahasan</h4><p>Model <em>lamp-post</em> kompak di sumbu rotasi ($h \sim 3$–$10\,r_g$) vs model <em>slab</em> terdistribusi di atas piringan; deteksi <em>soft X-ray lag</em> negatif (refleksi tertinggal setelah kontinum keras).</p>
@@ -449,7 +449,7 @@
   </details>
   <details>
   <summary><h3>E. Penyerap hangat (<em>warm absorbers</em>) dan kelebihan sinar-X lunak</h3></summary>
-  <p><strong>Catatan:</strong> Subbab ini mengkaji secara terukur Penyerap hangat (<em>warm absorbers</em>) dan kelebihan sinar-X lunak dalam kerangka Bab 7.</p>
+  <p><strong>Catatan:</strong> Fokus kajian: Gas terionisasi parsial ($N_H \sim 10^{21}$–$10^{23}\text{ cm}^{-2}$, $\log\xi \sim 0$–$3$) yang menghasilkan tepi serapan O VII/O VIII dan garis bergeser biru.</p>
   <p><strong>Brief:</strong></p>
   <h4>Tujuan</h4><p>Menjelaskan penyerapan gas terionisasi di sepanjang garis pandang serta fenomena <em>soft excess</em> di bawah 2 keV.</p>
   <h4>Poin bahasan</h4><p>Gas terionisasi parsial ($N_H \sim 10^{21}$–$10^{23}\text{ cm}^{-2}$, $\log\xi \sim 0$–$3$) yang menghasilkan tepi serapan O VII/O VIII dan garis bergeser biru; <em>soft excess</em> di bawah 1 keV (hipotesis korona hangat vs refleksi terburam).</p>
@@ -466,7 +466,7 @@
 <p><strong>Catatan:</strong> Bab ini menguraikan struktur, kondisi fisis, dan kinematika awan gas padat berkecepatan ribuan km/s di dekat piringan akresi, serta teknik utama penentuan massa SMBH pada AGN jauh melalui <em>reverberation mapping</em>.</p>
   <details>
   <summary><h3>A. Sifat fisis BLR: kepadatan tinggi, stratifikasi, dan ketiadaan garis terlarang</h3></summary>
-  <p><strong>Catatan:</strong> Subbab ini mengkaji secara terukur Sifat fisis BLR: kepadatan tinggi, stratifikasi, dan ketiadaan garis terlarang dalam kerangka Bab 8.</p>
+  <p><strong>Catatan:</strong> Fokus kajian: Kerapatan elektron tinggi ($n_e \sim 10^9$–$10^{12}\text{ cm}^{-3}$) di atas kerapatan kritis $[\text{O III}]$ ($n_c \approx 7\times 10^5\text{ cm}^{-3}$).</p>
   <p><strong>Brief:</strong></p>
   <h4>Tujuan</h4><p>Menjelaskan mengapa spektrum BLR menampilkan garis diizinkan/semi-terlarang yang lebar tanpa garis terlarang kuat seperti $[\text{O III}]$.</p>
   <h4>Poin bahasan</h4><p>Kerapatan elektron tinggi ($n_e \sim 10^9$–$10^{12}\text{ cm}^{-3}$) di atas kerapatan kritis $[\text{O III}]$ ($n_c \approx 7\times 10^5\text{ cm}^{-3}$); de-eksitasi tumbukan; stratifikasi ionisasi (C IV/He II di zona dalam, $\text{H}\beta$/Mg II di zona luar); <em>broad emission lines</em> ($\text{FWHM} \sim 1.000$–$15.000\text{ km/s}$).</p>
@@ -478,7 +478,7 @@
   </details>
   <details>
   <summary><h3>B. Prinsip <em>reverberation mapping</em> dan fungsi transfer</h3></summary>
-  <p><strong>Catatan:</strong> Subbab ini mengkaji secara terukur Prinsip <em>reverberation mapping</em> dan fungsi transfer dalam kerangka Bab 8.</p>
+  <p><strong>Catatan:</strong> Fokus kajian: Respons garis emisi $L(t) = \int \Psi(\tau) C(t - \tau)\,d\tau$.</p>
   <p><strong>Brief:</strong></p>
   <h4>Tujuan</h4><p>Menjelaskan bagaimana perubahan fluks kontinum piringan yang diikuti gema garis emisi mengungkap ukuran BLR tanpa resolusi spasial.</p>
   <h4>Poin bahasan</h4><p>Respons garis emisi $L(t) = \int \Psi(\tau) C(t - \tau)\,d\tau$; fungsi transfer $\Psi(\tau)$ mengandung informasi geometri dan kinematika BLR; penentuan lag $\tau$ via korelasi silang (<em>cross-correlation function</em>, ICCF/JAVELIN).</p>
@@ -490,7 +490,7 @@
   </details>
   <details>
   <summary><h3>C. Hubungan radius–luminositas ($R_\text{BLR}$–$L$) dan estimator massa <em>single-epoch</em></h3></summary>
-  <p><strong>Catatan:</strong> Subbab ini mengkaji secara terukur Hubungan radius–luminositas ($R_\text{BLR}$–$L$) dan estimator massa <em>single-epoch</em> dalam kerangka Bab 8.</p>
+  <p><strong>Catatan:</strong> Fokus kajian: Kalibrasi Bentz et al. (2013): $R_\text{BLR} \propto L_{5100}^{\alpha}$ dengan $\alpha \approx 0{,}533$ (dekat ekspektasi fotoionisasi sederhana $0{,}5$).</p>
   <p><strong>Brief:</strong></p>
   <h4>Tujuan</h4><p>Menggunakan hasil pemetaan gema lokal untuk mengestimasi massa SMBH ribuan quasar jauh hanya dari satu spektrum.</p>
   <h4>Poin bahasan</h4><p>Kalibrasi Bentz et al. (2013): $R_\text{BLR} \propto L_{5100}^{\alpha}$ dengan $\alpha \approx 0{,}533$ (dekat ekspektasi fotoionisasi sederhana $0{,}5$); perluasan ke garis UV Mg II (2800 Å) dan C IV (1549 Å) untuk $z \gt 1$.</p>
@@ -502,7 +502,7 @@
   </details>
   <details>
   <summary><h3>D. Resolusi spasial langsung BLR dengan interferometri inframerah (GRAVITY)</h3></summary>
-  <p><strong>Catatan:</strong> Subbab ini mengkaji secara terukur Resolusi spasial langsung BLR dengan interferometri inframerah (GRAVITY) dalam kerangka Bab 8.</p>
+  <p><strong>Catatan:</strong> Fokus kajian: Interferometri VLTI/GRAVITY (2018) mengukur gradien fase diferensial melintasi garis Paα pada 3C 273.</p>
   <p><strong>Brief:</strong></p>
   <h4>Tujuan</h4><p>Membandingkan hasil <em>reverberation mapping</em> terhadap pengukuran sudut langsung BLR pada quasar 3C 273.</p>
   <h4>Poin bahasan</h4><p>Interferometri VLTI/GRAVITY (2018) mengukur gradien fase diferensial melintasi garis Paα pada 3C 273; bukti langsung piringan gas tebal yang berotasi Keplerian pada skala $\sim 0{,}12\text{ pc}$; konfirmasi faktor virial $f$ dan massa $M_\text{BH} \approx 2{,}6\times 10^8\,M_\odot$.</p>
@@ -514,7 +514,7 @@
   </details>
   <details>
   <summary><h3>E. Keterbatasan estimator massa virial dan bias sistematik</h3></summary>
-  <p><strong>Catatan:</strong> Subbab ini mengkaji secara terukur Keterbatasan estimator massa virial dan bias sistematik dalam kerangka Bab 8.</p>
+  <p><strong>Catatan:</strong> Fokus kajian: Degenerasi faktor virial $f$ (bergantung pada sudut inklinasi $i$).</p>
   <p><strong>Brief:</strong></p>
   <h4>Tujuan</h4><p>Mengidentifikasi sumber ketidakpastian utama (0,3–0,5 dex) dalam pengukuran massa SMBH berbasis <em>reverberation mapping</em> dan <em>single-epoch</em>.</p>
   <h4>Poin bahasan</h4><p>Degenerasi faktor virial $f$ (bergantung pada sudut inklinasi $i$); efek tekanan radiasi pada gas BLR di rezim $\lambda_\text{Edd}$ tinggi; komponen non-virial (angin keluar) pada garis C IV; variabilitas kontaminasi <em>host</em>.</p>
@@ -531,7 +531,7 @@
 <p><strong>Catatan:</strong> Bab ini mengulas gas terionisasi berkerapatan rendah pada skala puluhan hingga ribuan parsec yang dapat dilihat baik pada AGN Tipe 1 maupun Tipe 2, menjadikannya alat diagnostik isotropik utama.</p>
   <details>
   <summary><h3>A. Kondisi fisis dan spektrum khas NLR</h3></summary>
-  <p><strong>Catatan:</strong> Subbab ini mengkaji secara terukur Kondisi fisis dan spektrum khas NLR dalam kerangka Bab 9.</p>
+  <p><strong>Catatan:</strong> Fokus kajian: Kerapatan rendah ($n_e \sim 10^2$–$10^5\text{ cm}^{-3}$) di bawah kerapatan kritis $[\text{O III}]$.</p>
   <p><strong>Brief:</strong></p>
   <h4>Tujuan</h4><p>Menjelaskan asal garis terlarang kuat dan lebar kecepatan sedang pada daerah NLR yang terbentang ratusan hingga ribuan parsec.</p>
   <h4>Poin bahasan</h4><p>Kerapatan rendah ($n_e \sim 10^2$–$10^5\text{ cm}^{-3}$) di bawah kerapatan kritis $[\text{O III}]$; suhu elektron $T_e \sim 10^4\text{ K}$; lebar garis $\text{FWHM} \sim 300$–$800\text{ km/s}$; sifat isotropik luminositas $[\text{O III}]\,\lambda 5007$ untuk membandingkan Tipe 1 vs Tipe 2.</p>
@@ -543,7 +543,7 @@
   </details>
   <details>
   <summary><h3>B. Diagram diagnostik BPT dan pemisahan mekanisme ionisasi</h3></summary>
-  <p><strong>Catatan:</strong> Subbab ini mengkaji secara terukur Diagram diagnostik BPT dan pemisahan mekanisme ionisasi dalam kerangka Bab 9.</p>
+  <p><strong>Catatan:</strong> Fokus kajian: Sumbu $[\text{O III}]/\text{H}\beta$ terhadap $[\text{N II}]/\text{H}\alpha$, $[\text{S II}]/\text{H}\alpha$, dan $[\text{O I}]/\text{H}\alpha$.</p>
   <p><strong>Brief:</strong></p>
   <h4>Tujuan</h4><p>Menerapkan diagram Baldwin–Phillips–Terlevich untuk membedakan fotoionisasi keras AGN dari fotoionisasi bintang OB dan komposit.</p>
   <h4>Poin bahasan</h4><p>Sumbu $[\text{O III}]/\text{H}\beta$ terhadap $[\text{N II}]/\text{H}\alpha$, $[\text{S II}]/\text{H}\alpha$, dan $[\text{O I}]/\text{H}\alpha$; garis batas <em>extreme starburst</em> Kewley et al. (2001) dan garis batas empiris Kauffmann et al. (2003); pemisahan zona Seyfert versus LINER.</p>
@@ -555,7 +555,7 @@
   </details>
   <details>
   <summary><h3>C. Kerucut ionisasi (<em>ionization cones</em>) dan bayangan torus</h3></summary>
-  <p><strong>Catatan:</strong> Subbab ini mengkaji secara terukur Kerucut ionisasi (<em>ionization cones</em>) dan bayangan torus dalam kerangka Bab 9.</p>
+  <p><strong>Catatan:</strong> Fokus kajian: Citra HST $[\text{O III}]$ pada NGC 1068, Circinus, dan Mrk 3.</p>
   <p><strong>Brief:</strong></p>
   <h4>Tujuan</h4><p>Menjelaskan bagaimana morfologi bipolar NLR yang terkolimasi menjadi bukti geometris paling kuat bagi keberadaan pengabur pusat.</p>
   <h4>Poin bahasan</h4><p>Citra HST $[\text{O III}]$ pada NGC 1068, Circinus, dan Mrk 3; sudut bukaan setengah kerucut $\theta_0 \sim 30^\circ$–$45^\circ$; korelasi orientasi sumbu kerucut terhadap sumbu jet radio.</p>
@@ -567,7 +567,7 @@
   </details>
   <details>
   <summary><h3>D. Koronal line region dan garis ionisasi tinggi ([Fe VII], [Ne V])</h3></summary>
-  <p><strong>Catatan:</strong> Subbab ini mengkaji secara terukur Koronal line region dan garis ionisasi tinggi ([Fe VII], [Ne V]) dalam kerangka Bab 9.</p>
+  <p><strong>Catatan:</strong> Fokus kajian: Potensi ionisasi $[\text{Ne V}]\,\lambda 3426$ ($97{,}1\text{ eV}$) dan $[\text{Fe X}]\,\lambda 6374$ ($235\text{ eV}$).</p>
   <p><strong>Brief:</strong></p>
   <h4>Tujuan</h4><p>Menggunakan garis emisi energi ionisasi sangat tinggi sebagai penanda AGN yang hampir tak terkontaminasi oleh pembentukan bintang.</p>
   <h4>Poin bahasan</h4><p>Potensi ionisasi $[\text{Ne V}]\,\lambda 3426$ ($97{,}1\text{ eV}$) dan $[\text{Fe X}]\,\lambda 6374$ ($235\text{ eV}$); lokasi perantara antara BLR dan NLR ($\sim 1$–$100\text{ pc}$); profil garis sering sedikit melebar dan bergeser biru (tanda aliran keluar).</p>
@@ -579,7 +579,7 @@
   </details>
   <details>
   <summary><h3>E. Extended NLR (ENLR) dan <em>Hanny's Voorwerp</em>: gema cahaya masa lalu</h3></summary>
-  <p><strong>Catatan:</strong> Subbab ini mengkaji secara terukur Extended NLR (ENLR) dan <em>Hanny's Voorwerp</em>: gema cahaya masa lalu dalam kerangka Bab 9.</p>
+  <p><strong>Catatan:</strong> Fokus kajian: Awan <em>extended emission-line region</em> (EELR) di luar galaksi inang.</p>
   <p><strong>Brief:</strong></p>
   <h4>Tujuan</h4><p>Menunjukkan bagaimana awan gas pada jarak puluhan kiloparsec merekam sejarah aktivitas AGN yang sudah meredup.</p>
   <h4>Poin bahasan</h4><p>Awan <em>extended emission-line region</em> (EELR) di luar galaksi inang; kasus ikonik <em>Hanny's Voorwerp</em> di dekat IC 2497 ($d \sim 20\text{ kpc}$); bukti <em>duty cycle</em> dan fluktuasi luminositas AGN pada skala $10^4$–$10^5$ tahun.</p>
@@ -596,7 +596,7 @@
 <p><strong>Catatan:</strong> Bab ini membedah sifat struktur pengabur kaya debu dan gas di luar radius sublimasi — mulai dari model donat homogen klasik hingga torus gumpal (<em>clumpy</em>) dinamis dan hasil interferometri inframerah mutakhir.</p>
   <details>
   <summary><h3>A. Bukti spektropolarimetri: BLR tersembunyi pada NGC 1068</h3></summary>
-  <p><strong>Catatan:</strong> Subbab ini mengkaji secara terukur Bukti spektropolarimetri: BLR tersembunyi pada NGC 1068 dalam kerangka Bab 10.</p>
+  <p><strong>Catatan:</strong> Fokus kajian: Cahaya BLR yang dipantulkan oleh elektron/debu di atas sumbu torus menjadi terpolarisasi linear.</p>
   <p><strong>Brief:</strong></p>
   <h4>Tujuan</h4><p>Menjelaskan eksperimen kunci Antonucci &amp; Miller (1985) yang membuktikan eksistensi BLR tersembunyi di balik tirai debu pada Seyfert 2.</p>
   <h4>Poin bahasan</h4><p>Cahaya BLR yang dipantulkan oleh elektron/debu di atas sumbu torus menjadi terpolarisasi linear; deteksi garis Balmer lebar pada spektrum fluks terpolarisasi NGC 1068; konsekuensi langsung bahwa banyak Seyfert 2 pada hakikatnya adalah Seyfert 1 yang terhalang.</p>
@@ -608,7 +608,7 @@
   </details>
   <details>
   <summary><h3>B. Model torus halus versus torus gumpal (<em>clumpy torus</em>) dan hasil VLTI/MATISSE</h3></summary>
-  <p><strong>Catatan:</strong> Subbab ini mengkaji secara terukur Model torus halus versus torus gumpal (<em>clumpy torus</em>) dan hasil VLTI/MATISSE dalam kerangka Bab 10.</p>
+  <p><strong>Catatan:</strong> Fokus kajian: Kegagalan torus halus menjelaskan kesamaan spektrum IR antara Tipe 1 dan Tipe 2 serta fitur silikat 9,7 $\mu$m.</p>
   <p><strong>Brief:</strong></p>
   <h4>Tujuan</h4><p>Membandingkan model distribusi debu homogen dengan model awan diskret (<em>clumpy</em>) serta bukti interferometri inframerah modern.</p>
   <h4>Poin bahasan</h4><p>Kegagalan torus halus menjelaskan kesamaan spektrum IR antara Tipe 1 dan Tipe 2 serta fitur silikat 9,7 $\mu$m; model <em>clumpy torus</em> (Nenkova et al.); probabilitas penglihatan bebas $P_\text{esc}(\theta)$ yang bergantung jumlah awan rata-rata $N_0$; bukti komponen debu polar dari interferometri VLTI.</p>
@@ -620,7 +620,7 @@
   </details>
   <details>
   <summary><h3>C. Kolom serapan sinar-X ($N_H$) dan populasi <em>Compton-thick</em></h3></summary>
-  <p><strong>Catatan:</strong> Subbab ini mengkaji secara terukur Kolom serapan sinar-X ($N_H$) dan populasi <em>Compton-thick</em> dalam kerangka Bab 10.</p>
+  <p><strong>Catatan:</strong> Fokus kajian: Klasifikasi $N_H \lt 10^{22}\text{ cm}^{-2}$ (tak terhalang), $10^{22} \le N_H \lt 1{,}5\times 10^{24}\text{ cm}^{-2}$ (<em>Compton-thin</em>), $N_H \ge 1{,}5\times 10^{24}\text{ cm}^{-2}$ (<em>Compton-thick</em>).</p>
   <p><strong>Brief:</strong></p>
   <h4>Tujuan</h4><p>Mengkuantifikasi pengaburan inti dalam pita sinar-X dan membedakan objek <em>Compton-thin</em> dari <em>Compton-thick</em>.</p>
   <h4>Poin bahasan</h4><p>Klasifikasi $N_H \lt 10^{22}\text{ cm}^{-2}$ (tak terhalang), $10^{22} \le N_H \lt 1{,}5\times 10^{24}\text{ cm}^{-2}$ (<em>Compton-thin</em>), $N_H \ge 1{,}5\times 10^{24}\text{ cm}^{-2}$ (<em>Compton-thick</em>); peran <em>NuSTAR</em> (3–79 keV) menangkap <em>Compton hump</em> dan Fe Kα EW tinggi ($\gt 1\text{ keV}$).</p>
@@ -632,7 +632,7 @@
   </details>
   <details>
   <summary><h3>D. Ketergantungan fraksi pengaburan terhadap luminositas (<em>receding torus</em>)</h3></summary>
-  <p><strong>Catatan:</strong> Subbab ini mengkaji secara terukur Ketergantungan fraksi pengaburan terhadap luminositas (<em>receding torus</em>) dalam kerangka Bab 10.</p>
+  <p><strong>Catatan:</strong> Fokus kajian: Model <em>receding torus</em> (Lawrence 1991): saat $L$ naik, radius sublimasi $R_\text{sub} \propto L^{1/2}$ bergeser keluar sementara tinggi skala torus $H$ berubah lebih lambat sehingga sudut bukaan melebar.</p>
   <p><strong>Brief:</strong></p>
   <h4>Tujuan</h4><p>Mengevaluasi temuan empiris bahwa fraksi AGN Tipe 2 menurun tajam ketika luminositas bolometrik meningkat.</p>
   <h4>Poin bahasan</h4><p>Model <em>receding torus</em> (Lawrence 1991): saat $L$ naik, radius sublimasi $R_\text{sub} \propto L^{1/2}$ bergeser keluar sementara tinggi skala torus $H$ berubah lebih lambat sehingga sudut bukaan melebar; korelasi dengan rasio Eddington (Ricci et al. 2017).</p>
@@ -644,7 +644,7 @@
   </details>
   <details>
   <summary><h3>E. Alat pendeteksi AGN tersembunyi: warna inframerah tengah (<em>WISE</em>)</h3></summary>
-  <p><strong>Catatan:</strong> Subbab ini mengkaji secara terukur Alat pendeteksi AGN tersembunyi: warna inframerah tengah (<em>WISE</em>) dalam kerangka Bab 10.</p>
+  <p><strong>Catatan:</strong> Fokus kajian: Pemanasan ulang foton UV–optik oleh debu torus ke pita 3–25 $\mu$m.</p>
   <p><strong>Brief:</strong></p>
   <h4>Tujuan</h4><p>Menerapkan seleksi warna inframerah tengah untuk memulihkan populasi AGN Tipe 2 yang hilang di survei optik.</p>
   <h4>Poin bahasan</h4><p>Pemanasan ulang foton UV–optik oleh debu torus ke pita 3–25 $\mu$m; kriteria warna <em>WISE</em> (mis. $W1 - W2 \gt 0{,}8$, Stern et al. 2012) yang memisahkan spektrum hukum daya debu panas AGN dari spektrum bintang galaksi normal.</p>
@@ -661,7 +661,7 @@
 <p><strong>Catatan:</strong> Bab ini menyatukan berbagai kelas taksonomi dari Bab 2 ke dalam kerangka orientasi geometris tunggal — sekaligus menguji secara kritis batas keberhasilan dan pengecualian model terpadu modern.</p>
   <details>
   <summary><h3>A. Skema terpadu AGN <em>radio-quiet</em>: Seyfert 1–2 dan quasar Tipe 1–2</h3></summary>
-  <p><strong>Catatan:</strong> Subbab ini mengkaji secara terukur Skema terpadu AGN <em>radio-quiet</em>: Seyfert 1–2 dan quasar Tipe 1–2 dalam kerangka Bab 11.</p>
+  <p><strong>Catatan:</strong> Fokus kajian: Pandangan kutub ($\theta \lt \theta_0$): melihat langsung piringan dan BLR (Seyfert 1 / QSO Tipe 1).</p>
   <p><strong>Brief:</strong></p>
   <h4>Tujuan</h4><p>Memetakan bagaimana sudut pandang $\theta$ terhadap sumbu torus menyatukan kelas AGN radio-quiet.</p>
   <h4>Poin bahasan</h4><p>Pandangan kutub ($\theta \lt \theta_0$): melihat langsung piringan dan BLR (Seyfert 1 / QSO Tipe 1); pandangan ekuator ($\theta \gt \theta_0$): terhalang torus sehingga hanya tampak NLR dan IR/X-ray keras (Seyfert 2 / QSO Tipe 2).</p>
@@ -673,7 +673,7 @@
   </details>
   <details>
   <summary><h3>B. Skema terpadu <em>radio-loud</em>: FR I/BL Lac dan FR II/FSRQ/quasar</h3></summary>
-  <p><strong>Catatan:</strong> Subbab ini mengkaji secara terukur Skema terpadu <em>radio-loud</em>: FR I/BL Lac dan FR II/FSRQ/quasar dalam kerangka Bab 11.</p>
+  <p><strong>Catatan:</strong> Fokus kajian: Cabang daya rendah: galaksi radio FR I (pandangan samping) $\leftrightarrow$ objek BL Lac (jet tepat mengarah ke pengamat).</p>
   <p><strong>Brief:</strong></p>
   <h4>Tujuan</h4><p>Menyintesis model terpadu dua cabang untuk AGN berjet kuat sesuai kajian Urry &amp; Padovani (1995).</p>
   <h4>Poin bahasan</h4><p>Cabang daya rendah: galaksi radio FR I (pandangan samping) $\leftrightarrow$ objek BL Lac (jet tepat mengarah ke pengamat); cabang daya tinggi: galaksi radio FR II / NLRG (samping) $\leftrightarrow$ BLRG / <em>steep-spectrum radio quasar</em> (miring) $\leftrightarrow$ FSRQ (lurus ke pengamat).</p>
@@ -685,19 +685,19 @@
   </details>
   <details>
   <summary><h3>C. Uji statistik independen orientasi: daya lobus dan luminositas garis sempit</h3></summary>
-  <p><strong>Catatan:</strong> Subbab ini mengkaji secara terukur Uji statistik independen orientasi: daya lobus dan luminositas garis sempit dalam kerangka Bab 11.</p>
+  <p><strong>Catatan:</strong> Fokus kajian: Pemilihan besaran isotropik ($P_\text{lobus}$ frekuensi rendah, $L_{[\text{O III}]}$, emisi inframerah jauh galaksi inang).</p>
   <p><strong>Brief:</strong></p>
   <h4>Tujuan</h4><p>Merancang uji pengamatan menggunakan indikator isotropik untuk membuktikan atau membantah klaim model terpadu.</p>
   <h4>Poin bahasan</h4><p>Pemilihan besaran isotropik ($P_\text{lobus}$ frekuensi rendah, $L_{[\text{O III}]}$, emisi inframerah jauh galaksi inang); uji kesetaraan distribusi dengan Kolmogorov–Smirnov; koreksi <em>Malmquist bias</em> dan variabilitas intrinsik.</p>
   <h4>Definisi &amp; notasi</h4><p>Rasio inti-ke-lobus radio $R_c = S_\text{core}/S_\text{lobe}$; statistik uji dua sampel KS.</p>
   <h4>Rumus &amp; prosedur</h4><p>1. Bentuk dua sampel (mis. BLRG vs NLRG) yang dicocokkan berdasarkan $P_\text{lobus}$ dan $z$. 2. Bandingkan distribusi $R_c$ dan $L_{[\text{O III}]}$. 3. Simpulkan apakah perbedaan hanya berasal dari efek orientasi.</p>
-  <h4>Contoh &amp; latihan</h4><p>Jika dua populasi berasal dari objek induk yang sama dan hanya dibedakan oleh orientasi, maka rasio inti-ke-lobus $R_c$ akan meningkat drastis saat sudut mengecil sementara distribusi daya lobus $P_\text{lobus}$ tetap identik. Latihan: mengapa fluks inti radio 15 GHz *<em>tidak</em>* cocok digunakan sebagai pembanding isotropik? (jawaban: karena emisi inti diperkuat secara ekstrem oleh penyorotan relativistik Doppler saat jet mendekati garis pandang). Sumber: Urry &amp; Padovani (1995), PASP 107:803.</p>
+  <h4>Contoh &amp; latihan</h4><p>Jika dua populasi berasal dari objek induk yang sama dan hanya dibedakan oleh orientasi, maka rasio inti-ke-lobus $R_c$ akan meningkat drastis saat sudut mengecil sementara distribusi daya lobus $P_\text{lobus}$ tetap identik. Latihan: mengapa fluks inti radio 15 GHz <strong>tidak</strong> cocok digunakan sebagai pembanding isotropik? (jawaban: karena emisi inti diperkuat secara ekstrem oleh penyorotan relativistik Doppler saat jet mendekati garis pandang). Sumber: Urry &amp; Padovani (1995), PASP 107:803.</p>
   <h4>Batas Cakupan</h4><p>Fokus pada logika desain uji astrofisika; bukan penurunan statistik inferensial formal.</p>
   <h4>Keterkaitan</h4><p>Menghubungkan Bab 11A–11B ke keterbatasan model di Bab 11D.</p>
   </details>
   <details>
   <summary><h3>D. Pengecualian dan retakan dalam model terpadu klasik</h3></summary>
-  <p><strong>Catatan:</strong> Subbab ini mengkaji secara terukur Pengecualian dan retakan dalam model terpadu klasik dalam kerangka Bab 11.</p>
+  <p><strong>Catatan:</strong> Fokus kajian: Kandidat <em>true Type 2</em> AGN (tanpa BLR bahkan saat diamati di sinar-X tak terhalang, $\lambda_\text{Edd} \lt 10^{-2}$).</p>
   <p><strong>Brief:</strong></p>
   <h4>Tujuan</h4><p>Mengevaluasi bukti pengamatan yang tidak dapat dijelaskan oleh sudut pandang semata.</p>
   <h4>Poin bahasan</h4><p>Kandidat <em>true Type 2</em> AGN (tanpa BLR bahkan saat diamati di sinar-X tak terhalang, $\lambda_\text{Edd} \lt 10^{-2}$); perbedaan lingkungan dan morfologi galaksi inang antara beberapa populasi Seyfert 1 dan 2; evolusi penggabungan galaksi (<em>merger</em>) yang mengaburkan seluruh $4\pi$ steradian.</p>
@@ -709,7 +709,7 @@
   </details>
   <details>
   <summary><h3>E. Dikotomi <em>radio-loud</em> versus <em>radio-quiet</em> dan paradigma baru (<em>jetted</em> vs <em>non-jetted</em>)</h3></summary>
-  <p><strong>Catatan:</strong> Subbab ini mengkaji secara terukur Dikotomi <em>radio-loud</em> versus <em>radio-quiet</em> dan paradigma baru (<em>jetted</em> vs <em>non-jetted</em>) dalam kerangka Bab 11.</p>
+  <p><strong>Catatan:</strong> Fokus kajian: Peran potensial spin lubang hitam (Blandford–Znajek), fluks magnetik terakumulasi (<em>magnetically arrested disk</em>, MAD), dan lingkungan/massa galaksi inang.</p>
   <p><strong>Brief:</strong></p>
   <h4>Tujuan</h4><p>Menganalisis mengapa hanya ~10% AGN meluncurkan jet relativistik besar serta pergeseran terminologi modern.</p>
   <h4>Poin bahasan</h4><p>Peran potensial spin lubang hitam (Blandford–Znajek), fluks magnetik terakumulasi (<em>magnetically arrested disk</em>, MAD), dan lingkungan/massa galaksi inang; pergeseran istilah dari <em>radio-loud/quiet</em> ke <em>jetted/non-jetted</em> (Padovani 2017).</p>
@@ -726,7 +726,7 @@
 <p><strong>Catatan:</strong> Bab ini mengulas skala besar jet kolimasi, <em>hotspot</em>, dan lobus radio sebagai gudang energi mekanik AGN, dengan menjaga batas tegas dari elektrodinamika plasma detail jet relativistik (milik cabang Elektromagnetisme).</p>
   <details>
   <summary><h3>A. Anatomi sumber radio ekstragalaksi: inti, jet, <em>hotspot</em>, dan lobus</h3></summary>
-  <p><strong>Catatan:</strong> Subbab ini mengkaji secara terukur Anatomi sumber radio ekstragalaksi: inti, jet, <em>hotspot</em>, dan lobus dalam kerangka Bab 12.</p>
+  <p><strong>Catatan:</strong> Fokus kajian: Inti radio kompak berspektrum datar ($\alpha \approx 0$ akibat <em>synchrotron self-absorption</em>).</p>
   <p><strong>Brief:</strong></p>
   <h4>Tujuan</h4><p>Mengenali komponen struktural utama galaksi radio dari skala parsec hingga megaparsec beserta spektrum radionya.</p>
   <h4>Poin bahasan</h4><p>Inti radio kompak berspektrum datar ($\alpha \approx 0$ akibat <em>synchrotron self-absorption</em>); jet kolimasi; <em>hotspot</em> (kejut terminasi pada FR II); lobus radio mengembang berspektrum curam ($\alpha \sim 0{,}7$–$1{,}2$ akibat penuaan sinkrotron).</p>
@@ -738,7 +738,7 @@
   </details>
   <details>
   <summary><h3>B. Fisika lingkungan dan pemisahan Fanaroff–Riley (FR I vs FR II)</h3></summary>
-  <p><strong>Catatan:</strong> Subbab ini mengkaji secara terukur Fisika lingkungan dan pemisahan Fanaroff–Riley (FR I vs FR II) dalam kerangka Bab 12.</p>
+  <p><strong>Catatan:</strong> Fokus kajian: FR I: daya jet rendah–sedang, mengalami perlambatan dan <em>entrainment</em> gas di skala kpc membentuk <em>plume</em> terang di pusat.</p>
   <p><strong>Brief:</strong></p>
   <h4>Tujuan</h4><p>Menjelaskan mengapa daya jet bersama kerapatan medium inang menentukan apakah jet melambat menjadi gumpalan turbulen (FR I) atau tetap supersonik hingga ujung lobus (FR II).</p>
   <h4>Poin bahasan</h4><p>FR I: daya jet rendah–sedang, mengalami perlambatan dan <em>entrainment</em> gas di skala kpc membentuk <em>plume</em> terang di pusat; FR II: daya jet tinggi menembus ISM/ICM secara supersonik hingga membentuk kejut balik (<em>hotspot</em>) dan <em>cocoon</em> tekanan tinggi; ketergantungan ambang pada luminositas optik inang (Ledlow &amp; Owen 1996).</p>
@@ -750,7 +750,7 @@
   </details>
   <details>
   <summary><h3>C. Kandungan energi minimum dan ekuipartisi pada lobus radio</h3></summary>
-  <p><strong>Catatan:</strong> Subbab ini mengkaji secara terukur Kandungan energi minimum dan ekuipartisi pada lobus radio dalam kerangka Bab 12.</p>
+  <p><strong>Catatan:</strong> Fokus kajian: Energi total $E_\text{tot} = E_e + E_p + E_B$ dengan $E_p = k E_e$.</p>
   <p><strong>Brief:</strong></p>
   <h4>Tujuan</h4><p>Mengestimasi medan magnet dan energi total partikel relativistik di dalam lobus radio menggunakan asumsi energi minimum.</p>
   <h4>Poin bahasan</h4><p>Energi total $E_\text{tot} = E_e + E_p + E_B$ dengan $E_p = k E_e$; minimum tercapai dekat kondisi ekuipartisi ($E_B \approx \frac{3}{4} E_\text{part}$); skala medan magnet lobus $B_\text{eq} \sim 0{,}1$–$10\text{ nT}$ (1–100 $\mu$G) dan energi tersimpan $10^{52}$–$10^{55}\text{ J}$.</p>
@@ -762,7 +762,7 @@
   </details>
   <details>
   <summary><h3>D. Peluncuran jet skala konsep: Blandford–Znajek versus Blandford–Payne</h3></summary>
-  <p><strong>Catatan:</strong> Subbab ini mengkaji secara terukur Peluncuran jet skala konsep: Blandford–Znajek versus Blandford–Payne dalam kerangka Bab 12.</p>
+  <p><strong>Catatan:</strong> Fokus kajian: Blandford–Znajek (BZ, 1977): ekstraksi energi rotasi lubang hitam berputar melalui medan magnet yang menembus ergosfer.</p>
   <p><strong>Brief:</strong></p>
   <h4>Tujuan</h4><p>Membandingkan dua mekanisme teoretis utama ekstraksi energi untuk meluncurkan jet dari lingkungan lubang hitam.</p>
   <h4>Poin bahasan</h4><p>Blandford–Znajek (BZ, 1977): ekstraksi energi rotasi lubang hitam berputar melalui medan magnet yang menembus ergosfer; Blandford–Payne (BP, 1982): peluncuran sentrifugal dari permukaan piringan akresi yang termagnetisasi.</p>
@@ -774,7 +774,7 @@
   </details>
   <details>
   <summary><h3>E. Sumber radio muda dan kompak: GPS, CSS, dan siklus hidup galaksi radio</h3></summary>
-  <p><strong>Catatan:</strong> Subbab ini mengkaji secara terukur Sumber radio muda dan kompak: GPS, CSS, dan siklus hidup galaksi radio dalam kerangka Bab 12.</p>
+  <p><strong>Catatan:</strong> Fokus kajian: <em>Gigahertz-Peaked Spectrum</em> (GPS, ukuran $\lt 1\text{ kpc}$, puncak ~1 GHz).</p>
   <p><strong>Brief:</strong></p>
   <h4>Tujuan</h4><p>Melacak evolusi sumber radio dari tahap bayi berukuran sub-kiloparsec hingga sumber raksasa berusia puluhan juta tahun.</p>
   <h4>Poin bahasan</h4><p><em>Gigahertz-Peaked Spectrum</em> (GPS, ukuran $\lt 1\text{ kpc}$, puncak ~1 GHz); <em>Compact Steep-Spectrum</em> (CSS, 1–20 kpc); penyebab puncak rendah oleh <em>synchrotron self-absorption</em> atau <em>free-free absorption</em>; pertumbuhan menuju FR I/FR II dan pemudaran saat mesin mati (<em>remnant lobes</em>).</p>
@@ -791,7 +791,7 @@
 <p><strong>Catatan:</strong> Bab ini mengulas gejala variabilitas fluks dari menit hingga dekade, fenomena <em>changing-look AGN</em>, serta efek kinematika relativistik pada blazar — seperti gerak superluminal semu dan penguatan Doppler.</p>
   <details>
   <summary><h3>A. Penguatan Doppler relativistik pada pancaran blazar</h3></summary>
-  <p><strong>Catatan:</strong> Subbab ini mengkaji secara terukur Penguatan Doppler relativistik pada pancaran blazar dalam kerangka Bab 13.</p>
+  <p><strong>Catatan:</strong> Fokus kajian: Faktor Lorentz $\Gamma = (1 - \beta^2)^{-1/2}$.</p>
   <p><strong>Brief:</strong></p>
   <h4>Tujuan</h4><p>Menghitung peningkatan ekstrem fluks dan pergeseran frekuensi ketika jet berkecepatan mendekati cahaya mengarah ke pengamat.</p>
   <h4>Poin bahasan</h4><p>Faktor Lorentz $\Gamma = (1 - \beta^2)^{-1/2}$; faktor Doppler $\delta = [\Gamma(1 - \beta\cos\theta)]^{-1}$; transformasi luminositas teramati $S_\nu = \delta^{3+\alpha} S_{\nu,\text{rest}}$ (gumpalan diskret) atau $\delta^{2+\alpha}$ (jet kontinu); koreksi waktu $\Delta t_\text{obs} = \Delta t_\text{rest}/\delta$.</p>
@@ -803,7 +803,7 @@
   </details>
   <details>
   <summary><h3>B. Gerak superluminal semu pada komponen VLBI</h3></summary>
-  <p><strong>Catatan:</strong> Subbab ini mengkaji secara terukur Gerak superluminal semu pada komponen VLBI dalam kerangka Bab 13.</p>
+  <p><strong>Catatan:</strong> Fokus kajian: Persamaan kecepatan transversal semu $\beta_\text{app} = (\beta\sin\theta)/(1 - \beta\cos\theta)$.</p>
   <p><strong>Brief:</strong></p>
   <h4>Tujuan</h4><p>Menurunkan rumus kecepatan tampak $\beta_\text{app}$ dan membuktikan mengapa proyeksi gerak mendekati pengamat melanggar kesan batas $c$ secara semu.</p>
   <h4>Poin bahasan</h4><p>Persamaan kecepatan transversal semu $\beta_\text{app} = (\beta\sin\theta)/(1 - \beta\cos\theta)$; sudut maksimum $\cos\theta_\text{max} = \beta$ yang menghasilkan $\beta_\text{app,max} = \beta\Gamma$; pengamatan VLBI pada 3C 273 dan 3C 279.</p>
@@ -815,7 +815,7 @@
   </details>
   <details>
   <summary><h3>C. Spektrum dua punuk blazar: SSC versus EC dan <em>blazar sequence</em></h3></summary>
-  <p><strong>Catatan:</strong> Subbab ini mengkaji secara terukur Spektrum dua punuk blazar: SSC versus EC dan <em>blazar sequence</em> dalam kerangka Bab 13.</p>
+  <p><strong>Catatan:</strong> Fokus kajian: Punuk energi rendah (emisi sinkrotron elektron relativistik).</p>
   <p><strong>Brief:</strong></p>
   <h4>Tujuan</h4><p>Membedakan dua mekanisme utama punuk energi tinggi (sinar-X hingga gamma TeV) pada blazar serta tren luminansinya.</p>
   <h4>Poin bahasan</h4><p>Punuk energi rendah (emisi sinkrotron elektron relativistik); punuk energi tinggi oleh <em>Synchrotron Self-Compton</em> (SSC, umum di BL Lac HSP) versus <em>External Compton</em> (EC, foton eksternal dari BLR/torus pada FSRQ); <em>blazar sequence</em> (Fossati et al. 1998).</p>
@@ -827,7 +827,7 @@
   </details>
   <details>
   <summary><h3>D. Variabilitas stokastik AGN radio-quiet (<em>damped random walk</em>)</h3></summary>
-  <p><strong>Catatan:</strong> Subbab ini mengkaji secara terukur Variabilitas stokastik AGN radio-quiet (<em>damped random walk</em>) dalam kerangka Bab 13.</p>
+  <p><strong>Catatan:</strong> Fokus kajian: Model <em>damped random walk</em> (DRW / proses Ornstein–Uhlenbeck).</p>
   <p><strong>Brief:</strong></p>
   <h4>Tujuan</h4><p>Mencirikan pola variasi optik–UV AGN non-jet sebagai alat diagnostik ukuran piringan dan massa lubang hitam.</p>
   <h4>Poin bahasan</h4><p>Model <em>damped random walk</em> (DRW / proses Ornstein–Uhlenbeck); waktu relaksasi karakteristik $\tau_\text{DRW}$ ($\sim 50$–$500\text{ hari}$) yang berkorelasi dengan $M_\text{BH}$; <em>power spectral density</em> (PSD) dengan kemiringan $-2$ di frekuensi tinggi dan datar di frekuensi rendah.</p>
@@ -839,13 +839,13 @@
   </details>
   <details>
   <summary><h3>E. Transisi <em>changing-look AGN</em> dan tantangan waktu viskos</h3></summary>
-  <p><strong>Catatan:</strong> Subbab ini mengkaji secara terukur Transisi <em>changing-look AGN</em> dan tantangan waktu viskos dalam kerangka Bab 13.</p>
+  <p><strong>Catatan:</strong> Fokus kajian: Transisi tipe 1 $\leftrightarrow$ tipe 2 secara dramatis (mis. Mrk 1018, NGC 1566).</p>
   <p><strong>Brief:</strong></p>
   <h4>Tujuan</h4><p>Menganalisis fenomena AGN yang muncul atau menghilang garis lebarnya dalam beberapa bulan hingga tahun.</p>
   <h4>Poin bahasan</h4><p>Transisi tipe 1 $\leftrightarrow$ tipe 2 secara dramatis (mis. Mrk 1018, NGC 1566); dua penyebab utama: (1) perubahan pengaburan awan debu melintas garis pandang, dan (2) perubahan laju akresi intrinsik yang menyalakan/mematikan piringan dalam dan BLR.</p>
   <h4>Definisi &amp; notasi</h4><p>Waktu viskos piringan $t_\text{visc} \sim (\alpha\Omega)^{-1} (R/H)^2$; waktu termal $t_\text{th} \sim (\alpha\Omega)^{-1}$.</p>
   <h4>Rumus &amp; prosedur</h4><p>1. Uji apakah fluks inframerah tengah torus ikut berubah (mendukung perubahan intrinsik $\dot{M}$) atau tetap konstan sementara sinar-X $N_H$ berubah (mendukung pengaburan awan). 2. Bandingkan waktu transisi ($\sim 1$–$5$ tahun) terhadap $t_\text{visc}$ standar ($\sim 10^3$–$10^4$ tahun).</p>
-  <h4>Contoh &amp; latihan</h4><p>Pada $R = 100\,r_g$ untuk $M = 10^8\,M_\odot$ ($1/\Omega \approx 16\text{ jam}$), dengan $\alpha = 0{,}1$ dan $H/R = 0{,}01$, waktu viskos mencapai $t_\text{visc} \sim 160\text{ jam} \times 10^4 \approx 183\text{ tahun}$, jauh lebih lama daripada transisi <em>changing-look</em> yang diamati. Latihan: mengapa ketidaksesuaian waktu ini memicu revisi teori piringan? (jawaban: karena menuntut peran tekanan magnetik atau ketidakstabilan termal/magnetik yang mempercepat perubahan lokal piringan dalam). Sumber: Netzer (2015), ARA&amp;A 53:365; Padovani et al. (2017), A&amp;ARv 25:2.</p>
+  <h4>Contoh &amp; latihan</h4><p>Pada $R = 100\,r_g$ untuk $M = 10^8\,M_\odot$ ($1/\Omega \approx 137\text{ jam}$), dengan $\alpha = 0{,}1$ dan $H/R = 0{,}01$, waktu viskos mencapai $t_\text{visc} \sim 1.370\text{ jam} \times 10^4 \approx 1.563\text{ tahun}$, jauh lebih lama daripada transisi <em>changing-look</em> yang diamati. Latihan: mengapa ketidaksesuaian waktu ini memicu revisi teori piringan? (jawaban: karena menuntut peran tekanan magnetik atau ketidakstabilan termal/magnetik yang mempercepat perubahan lokal piringan dalam). Sumber: Netzer (2015), ARA&amp;A 53:365; Padovani et al. (2017), A&amp;ARv 25:2.</p>
   <h4>Batas Cakupan</h4><p>Fokus pada interpretasi astrofisika; katalog lengkap transien tidak dicantumkan.</p>
   <h4>Keterkaitan</h4><p>Menutup blok variabilitas (Bab 13) dan menghubungkannya dengan survei domain waktu Bab 14.</p>
   </details>
@@ -856,7 +856,7 @@
 <p><strong>Catatan:</strong> Bab ini merangkum cara astronom modern memetakan populasi AGN di seluruh alam semesta melalui survei radio hingga sinar gamma serta integrasi sinyal neutrino berenergi tinggi.</p>
   <details>
   <summary><h3>A. Survei spektroskopi optik skala besar dan fungsi luminositas AGN</h3></summary>
-  <p><strong>Catatan:</strong> Subbab ini mengkaji secara terukur Survei spektroskopi optik skala besar dan fungsi luminositas AGN dalam kerangka Bab 14.</p>
+  <p><strong>Catatan:</strong> Fokus kajian: Seleksi warna optik berbasis <em>UV excess</em>.</p>
   <p><strong>Brief:</strong></p>
   <h4>Tujuan</h4><p>Menjelaskan bagaimana survei seperti SDSS dan DESI memetakan ratusan ribu quasar untuk membangun fungsi luminositas kosmik.</p>
   <h4>Poin bahasan</h4><p>Seleksi warna optik berbasis <em>UV excess</em>; konfirmasi spektroskopi garis lebar dan redshift; fungsi luminositas quasar (QLF) berbentang dua hukum daya (puncak aktivitas kosmik pada $z \sim 2$–$3$, <em>cosmic noon</em>).</p>
@@ -868,7 +868,7 @@
   </details>
   <details>
   <summary><h3>B. Survei sinar-X dalam dan latar belakang sinar-X kosmik (CXB)</h3></summary>
-  <p><strong>Catatan:</strong> Subbab ini mengkaji secara terukur Survei sinar-X dalam dan latar belakang sinar-X kosmik (CXB) dalam kerangka Bab 14.</p>
+  <p><strong>Catatan:</strong> Fokus kajian: Resolusi CXB di bawah 8 keV (~80–90% berasal dari AGN).</p>
   <p><strong>Brief:</strong></p>
   <h4>Tujuan</h4><p>Menunjukkan bagaimana survei <em>Chandra</em>, <em>XMM-Newton</em>, dan <em>eROSITA</em> menyelesaikan sebagian besar latar belakang sinar-X kosmik menjadi titik-titik AGN.</p>
   <h4>Poin bahasan</h4><p>Resolusi CXB di bawah 8 keV (~80–90% berasal dari AGN); puncak spektral CXB pada $\sim 30\text{ keV}$ yang menuntut populasi besar AGN terhalang dan <em>Compton-thick</em>; perbandingan kedalaman survei (<em>pencil-beam</em> vs <em>all-sky</em>).</p>
@@ -880,7 +880,7 @@
   </details>
   <details>
   <summary><h3>C. Survei radio sensitif dan kontribusi sub-mJy AGN vs bintang</h3></summary>
-  <p><strong>Catatan:</strong> Subbab ini mengkaji secara terukur Survei radio sensitif dan kontribusi sub-mJy AGN vs bintang dalam kerangka Bab 14.</p>
+  <p><strong>Catatan:</strong> Fokus kajian: Sumber kuat ($\gt 1\text{ mJy}$) didominasi <em>jetted</em> AGN.</p>
   <p><strong>Brief:</strong></p>
   <h4>Tujuan</h4><p>Memetakan bagaimana survei radio modern (FIRST, VLASS, LOFAR, SKA) menemukan jutaan AGN dan memisahkan jet dari pembentukan bintang.</p>
   <h4>Poin bahasan</h4><p>Sumber kuat ($\gt 1\text{ mJy}$) didominasi <em>jetted</em> AGN; populasi redup ($\lt 1\text{ mJy}$) merupakan campuran galaksi pembentuk bintang dan AGN <em>radio-quiet</em>; korelasi radio–inframerah jauh ($q_\text{IR}$).</p>
@@ -892,7 +892,7 @@
   </details>
   <details>
   <summary><h3>D. Blazar dan AGN sebagai sumber neutrino berenergi tinggi</h3></summary>
-  <p><strong>Catatan:</strong> Subbab ini mengkaji secara terukur Blazar dan AGN sebagai sumber neutrino berenergi tinggi dalam kerangka Bab 14.</p>
+  <p><strong>Catatan:</strong> Fokus kajian: Produksi neutrino melalui interaksi hadronik $p + \gamma \to \pi^\pm \to \mu^\pm + \nu$ atau $p + p$.</p>
   <p><strong>Brief:</strong></p>
   <h4>Tujuan</h4><p>Merangkum tonggak astrofisika multi-messenger dari deteksi neutrino TeV–PeV yang terkait dengan TXS 0506+056 dan NGC 1068.</p>
   <h4>Poin bahasan</h4><p>Produksi neutrino melalui interaksi hadronik $p + \gamma \to \pi^\pm \to \mu^\pm + \nu$ atau $p + p$; korelasi spatio-temporal neutrino IceCube-170922A (~290 TeV) dengan <em>flare</em> blazar TXS 0506+056 ($z = 0{,}3365$); bukti emisi neutrino dari korona terhalang Seyfert 2 NGC 1068.</p>
@@ -904,7 +904,7 @@
   </details>
   <details>
   <summary><h3>E. Survei domain waktu modern (ZTF, Rubin/LSST) dan tantangan volume data</h3></summary>
-  <p><strong>Catatan:</strong> Subbab ini mengkaji secara terukur Survei domain waktu modern (ZTF, Rubin/LSST) dan tantangan volume data dalam kerangka Bab 14.</p>
+  <p><strong>Catatan:</strong> Fokus kajian: Deteksi masif <em>changing-look AGN</em>, <em>tidal disruption events</em> (TDE), dan kandidat biner SMBH periodik.</p>
   <p><strong>Brief:</strong></p>
   <h4>Tujuan</h4><p>Mengidentifikasi peluang dan strategi pemilahan otomatis jutaan kurva cahaya AGN dari survei <em>all-sky</em> berulang.</p>
   <h4>Poin bahasan</h4><p>Deteksi masif <em>changing-look AGN</em>, <em>tidal disruption events</em> (TDE), dan kandidat biner SMBH periodik; klasifikasi otomatis menggunakan fitur statistik DRW dan <em>machine learning</em> dasar; tindak lanjut spektroskopi cepat.</p>
@@ -921,7 +921,7 @@
 <p><strong>Catatan:</strong> Bab ini menguraikan bagaimana sebagian kecil energi yang dilepaskan SMBH mengatur pembentukan bintang, mengusir gas dingin, dan memanaskan halo gas panas pada galaksi masif dan gugus galaksi.</p>
   <details>
   <summary><h3>A. Mode radiatif (<em>quasar mode</em>): tekanan radiasi pada debu dan angin galaksi</h3></summary>
-  <p><strong>Catatan:</strong> Subbab ini mengkaji secara terukur Mode radiatif (<em>quasar mode</em>): tekanan radiasi pada debu dan angin galaksi dalam kerangka Bab 15.</p>
+  <p><strong>Catatan:</strong> Fokus kajian: Penguatan penampang efektif debu ($\sigma_d / \sigma_T \sim 500$–$1.000$).</p>
   <p><strong>Brief:</strong></p>
   <h4>Tujuan</h4><p>Menjelaskan bagaimana radiasi quasar terang mendorong gas berdebu hingga melampaui kecepatan lepas galaksi inang.</p>
   <h4>Poin bahasan</h4><p>Penguatan penampang efektif debu ($\sigma_d / \sigma_T \sim 500$–$1.000$); batas Eddington efektif bagi gas berdebu jauh di bawah batas Thomson; pengamatan aliran keluar gas molekul berkecepatan $\gt 1.000\text{ km/s}$ (mis. Mrk 231, <em>quasar-driven outflows</em>).</p>
@@ -933,7 +933,7 @@
   </details>
   <details>
   <summary><h3>B. Mode kinetik (<em>radio/maintenance mode</em>): rongga sinar-X pada gugus galaksi</h3></summary>
-  <p><strong>Catatan:</strong> Subbab ini mengkaji secara terukur Mode kinetik (<em>radio/maintenance mode</em>): rongga sinar-X pada gugus galaksi dalam kerangka Bab 15.</p>
+  <p><strong>Catatan:</strong> Fokus kajian: Masalah <em>cooling flow</em> di gugus galaksi inti dingin (<em>cool-core clusters</em>).</p>
   <p><strong>Brief:</strong></p>
   <h4>Tujuan</h4><p>Mengukur energi mekanik yang disuntikkan jet radio ke gas panas intragugus (ICM) untuk menyeimbangkan pendinginan radiatif.</p>
   <h4>Poin bahasan</h4><p>Masalah <em>cooling flow</em> di gugus galaksi inti dingin (<em>cool-core clusters</em>); deteksi <em>X-ray cavities</em> (<em>bubbles</em>) berpasangan dengan lobus radio (mis. Perseus A, M87, MS 0735+7421); kerja mekanik ekspansi $E_\text{cav} = 4pV$ (untuk gas relativistik $\gamma = 4/3$).</p>
@@ -945,7 +945,7 @@
   </details>
   <details>
   <summary><h3>C. Umpan balik negatif versus umpan balik positif (<em>jet-induced star formation</em>)</h3></summary>
-  <p><strong>Catatan:</strong> Subbab ini mengkaji secara terukur Umpan balik negatif versus umpan balik positif (<em>jet-induced star formation</em>) dalam kerangka Bab 15.</p>
+  <p><strong>Catatan:</strong> Fokus kajian: Umpan balik negatif: pemanasan dan pengusiran gas dingin (menekan SFR).</p>
   <p><strong>Brief:</strong></p>
   <h4>Tujuan</h4><p>Membandingkan kondisi fisis yang menyebabkan AGN mematikan pembentukan bintang (<em>quenching</em>) versus memicunya sementara.</p>
   <h4>Poin bahasan</h4><p>Umpan balik negatif: pemanasan dan pengusiran gas dingin (menekan SFR); umpan balik positif: kompresi awan molekul oleh guncangan jet atau aliran keluar (contoh Centaurus A, Minkowski's Object); peran dominasi fasa gas dan orientasi jet terhadap piringan inang.</p>
@@ -957,7 +957,7 @@
   </details>
   <details>
   <summary><h3>D. Bukti keterbatasan umpan balik AGN pada galaksi kerdil dan piringan</h3></summary>
-  <p><strong>Catatan:</strong> Subbab ini mengkaji secara terukur Bukti keterbatasan umpan balik AGN pada galaksi kerdil dan piringan dalam kerangka Bab 15.</p>
+  <p><strong>Catatan:</strong> Fokus kajian: Dominasi supernova dan angin bintang di galaksi bermassa rendah ($M_* \lt 10^{10}\,M_\odot$, energi ikat dangkal).</p>
   <p><strong>Brief:</strong></p>
   <h4>Tujuan</h4><p>Mengidentifikasi rezim massa galaksi di mana umpan balik bintang/supernova mendominasi dan peran AGN masih diperdebatkan.</p>
   <h4>Poin bahasan</h4><p>Dominasi supernova dan angin bintang di galaksi bermassa rendah ($M_* \lt 10^{10}\,M_\odot$, energi ikat dangkal); temuan AGN di galaksi katai (Reines et al.) yang masih diuji efisiensinya; kelemahan kopling AGN pada piringan spiral murni tanpa <em>bulge</em> klasik.</p>
@@ -969,7 +969,7 @@
   </details>
   <details>
   <summary><h3>E. Siklus <em>self-regulated</em> pertumbuhan SMBH dan gas pendingin</h3></summary>
-  <p><strong>Catatan:</strong> Subbab ini mengkaji secara terukur Siklus <em>self-regulated</em> pertumbuhan SMBH dan gas pendingin dalam kerangka Bab 15.</p>
+  <p><strong>Catatan:</strong> Fokus kajian: Tahap pendinginan gas (filamen jatuh ke pusat) $\to$ peningkatan $\dot{M}$ dan penyalaan AGN/jet $\to$ pemanasan/rongga ICM $\to$ terhentinya pendinginan dan redupnya AGN $\to$ siklus berulang pada skala $10^7$–$10^8\text{ tahun}$..</p>
   <p><strong>Brief:</strong></p>
   <h4>Tujuan</h4><p>Menyusun model umpan balik siklik (<em>feeding–feedback loop</em>) yang menjaga keseimbangan antara pendinginan gas dan pemanasan oleh AGN.</p>
   <h4>Poin bahasan</h4><p>Tahap pendinginan gas (filamen jatuh ke pusat) $\to$ peningkatan $\dot{M}$ dan penyalaan AGN/jet $\to$ pemanasan/rongga ICM $\to$ terhentinya pendinginan dan redupnya AGN $\to$ siklus berulang pada skala $10^7$–$10^8\text{ tahun}$.</p>
@@ -981,7 +981,7 @@
   </details>
   <details>
   <summary><h3>F. Umpan balik AGN dalam simulasi kosmologi galaksi</h3></summary>
-  <p><strong>Catatan:</strong> Subbab ini mengkaji secara terukur Umpan balik AGN dalam simulasi kosmologi galaksi dalam kerangka Bab 15.</p>
+  <p><strong>Catatan:</strong> Fokus kajian: Skala resolusi simulasi (EAGLE, IllustrisTNG, Simba) yang jauh lebih kasar daripada $r_s$ dan BLR.</p>
   <p><strong>Brief:</strong></p>
   <h4>Tujuan</h4><p>Membandingkan bagaimana simulasi hidrodinamika skala kosmik memodelkan umpan balik radiatif dan kinetik AGN pada tingkat <em>subgrid</em>.</p>
   <h4>Poin bahasan</h4><p>Skala resolusi simulasi (EAGLE, IllustrisTNG, Simba) yang jauh lebih kasar daripada $r_s$ dan BLR; model <em>subgrid</em> dua-mode (akresi Bondi–Hoyle, mode <em>quasar</em> termal pada $\lambda_\text{Edd}$ tinggi, mode <em>radio/kinetic</em> pada $\lambda_\text{Edd}$ rendah); reproduksi fungsi massa galaksi di ujung masif.</p>
@@ -998,7 +998,7 @@
 <p><strong>Catatan:</strong> Bab ini mengkaji hubungan empiris ketat antara massa lubang hitam supermasif dan sifat <em>bulge</em> galaksi inang serta membuktikan secara global bahwa massa SMBH masa kini sebagian besar tumbuh lewat fase quasar terang.</p>
   <details>
   <summary><h3>A. Hubungan empiris $M_\text{BH}$–$\sigma$ dan $M_\text{BH}$–$M_\text{bulge}$</h3></summary>
-  <p><strong>Catatan:</strong> Subbab ini mengkaji secara terukur Hubungan empiris $M_\text{BH}$–$\sigma$ dan $M_\text{BH}$–$M_\text{bulge}$ dalam kerangka Bab 16.</p>
+  <p><strong>Catatan:</strong> Fokus kajian: Relasi Kormendy &amp; Ho (2013): $M_\text{BH}/10^9\,M_\odot \approx 0{,}31\,(\sigma/200\text{ km s}^{-1})^{4{,}38}$ dengan sebaran intrinsik sangat kecil ($\sim 0{,}28\text{ dex}$).</p>
   <p><strong>Brief:</strong></p>
   <h4>Tujuan</h4><p>Mengkuantifikasi korelasi skala ketat antara massa lubang hitam pusat dan parameter makroskopis <em>bulge</em> galaksi inang.</p>
   <h4>Poin bahasan</h4><p>Relasi Kormendy &amp; Ho (2013): $M_\text{BH}/10^9\,M_\odot \approx 0{,}31\,(\sigma/200\text{ km s}^{-1})^{4{,}38}$ dengan sebaran intrinsik sangat kecil ($\sim 0{,}28\text{ dex}$); rasio massa tipikal $M_\text{BH}/M_\text{bulge} \approx 0{,}005$ (pada eliptis/bulge klasik); perbedaan perilaku <em>pseudobulge</em>.</p>
@@ -1010,7 +1010,7 @@
   </details>
   <details>
   <summary><h3>B. Penjelasan fisis <em>momentum-driven</em> untuk $M_\text{BH} \propto \sigma^4$</h3></summary>
-  <p><strong>Catatan:</strong> Subbab ini mengkaji secara terukur Penjelasan fisis <em>momentum-driven</em> untuk $M_\text{BH} \propto \sigma^4$ dalam kerangka Bab 16.</p>
+  <p><strong>Catatan:</strong> Fokus kajian: Model <em>isothermal sphere</em> dengan massa gas terkurung $M_\text{gas}(r) = 2 f_g \sigma^2 r / G$.</p>
   <p><strong>Brief:</strong></p>
   <h4>Tujuan</h4><p>Menurunkan kemiringan eksponen empat pada hubungan $M_\text{BH}$–$\sigma$ dari keseimbangan dorongan radiasi AGN terhadap berat gas bulge.</p>
   <h4>Poin bahasan</h4><p>Model <em>isothermal sphere</em> dengan massa gas terkurung $M_\text{gas}(r) = 2 f_g \sigma^2 r / G$; penyetaraan gaya dorong radiasi Eddington $L_\text{Edd}/c$ terhadap gaya gravitasi kulit gas $GM(r)M_\text{gas}(r)/r^2$; pembatalan variabel $r$ menghasilkan $M_\text{BH} = \frac{f_g \sigma_T}{\pi G^2 m_p}\sigma^4$.</p>
@@ -1022,7 +1022,7 @@
   </details>
   <details>
   <summary><h3>C. Argumen Sołtan: menghubungkan cahaya quasar kosmik ke kerapatan massa SMBH lokal</h3></summary>
-  <p><strong>Catatan:</strong> Subbab ini mengkaji secara terukur Argumen Sołtan: menghubungkan cahaya quasar kosmik ke kerapatan massa SMBH lokal dalam kerangka Bab 16.</p>
+  <p><strong>Catatan:</strong> Fokus kajian: Integrasi luminositas bolometrik total semua quasar sepanjang waktu kosmik (Soltan 1982).</p>
   <p><strong>Brief:</strong></p>
   <h4>Tujuan</h4><p>Menurunkan dan menghitung efisiensi radiatif rata-rata akresi quasar sepanjang sejarah alam semesta.</p>
   <h4>Poin bahasan</h4><p>Integrasi luminositas bolometrik total semua quasar sepanjang waktu kosmik (Soltan 1982); kerapatan energi radiasi $u_\text{rad}$ berbanding lurus dengan kerapatan massa lubang hitam terakresi $\rho_\text{BH} = \frac{1-\eta}{\eta c^2} \int \int L\,\Phi(L,z)\,dL\,dt$; hasil empiris menuntut $\eta \approx 0{,}06$–$0{,}15$ (artinya banyak SMBH berotasi cepat).</p>
@@ -1034,7 +1034,7 @@
   </details>
   <details>
   <summary><h3>D. Koevolusi sejati versus perataan statistik oleh penggabungan (<em>merger averaging</em>)</h3></summary>
-  <p><strong>Catatan:</strong> Subbab ini mengkaji secara terukur Koevolusi sejati versus perataan statistik oleh penggabungan (<em>merger averaging</em>) dalam kerangka Bab 16.</p>
+  <p><strong>Catatan:</strong> Fokus kajian: Argumen Peng (2007) &amp; Jahnke &amp; Macciò (2011): penggabungan majemuk galaksi merata-ratakan rasio $M_\text{BH}/M_*$ dan mempersempit sebaran tanpa umpan balik eksplisit.</p>
   <p><strong>Brief:</strong></p>
   <h4>Tujuan</h4><p>Mengevaluasi perdebatan apakah relasi $M_\text{BH}$–$\sigma$ mutlak akibat umpan balik AGN atau sebagian akibat teorema limit pusat dari penggabungan galaksi berulang.</p>
   <h4>Poin bahasan</h4><p>Argumen Peng (2007) &amp; Jahnke &amp; Macciò (2011): penggabungan majemuk galaksi merata-ratakan rasio $M_\text{BH}/M_*$ dan mempersempit sebaran tanpa umpan balik eksplisit; perbedaan antara <em>classical bulges/ellipticals</em> (mengikuti relasi ketat) vs <em>pseudobulges</em> (menyimpang/sebaran lebar).</p>
@@ -1046,7 +1046,7 @@
   </details>
   <details>
   <summary><h3>E. Implikasi bagi pembentukan <em>downsizing</em> kosmik AGN</h3></summary>
-  <p><strong>Catatan:</strong> Subbab ini mengkaji secara terukur Implikasi bagi pembentukan <em>downsizing</em> kosmik AGN dalam kerangka Bab 16.</p>
+  <p><strong>Catatan:</strong> Fokus kajian: Fenomena <em>AGN cosmic downsizing</em>: SMBH paling masif selesai bertumbuh lebih dulu di alam semesta muda saat gas berlimpah.</p>
   <p><strong>Brief:</strong></p>
   <h4>Tujuan</h4><p>Menjelaskan pengamatan bahwa quasar paling terang memuncak lebih awal ($z \sim 2$–$3$) dibanding AGN ber-luminositas rendah ($z \sim 1$).</p>
   <h4>Poin bahasan</h4><p>Fenomena <em>AGN cosmic downsizing</em>: SMBH paling masif selesai bertumbuh lebih dulu di alam semesta muda saat gas berlimpah; AGN lokal saat ini didominasi lubang hitam bermassa lebih kecil ($10^6$–$10^8\,M_\odot$) atau mode akresi rendah.</p>
@@ -1063,7 +1063,7 @@
 <p><strong>Catatan:</strong> Bab ini memanfaatkan quasar paling terang pada $z \gt 6$ sebagai senter latar belakang untuk menembus kabut hidrogen netral medium antargalaksi (IGM) di era fajar kosmik dan mengukur kandungan logam awalnya.</p>
   <details>
   <summary><h3>A. Efek Gunn–Peterson dan <em>trough</em> serapan Lyα di $z \gt 6$</h3></summary>
-  <p><strong>Catatan:</strong> Subbab ini mengkaji secara terukur Efek Gunn–Peterson dan <em>trough</em> serapan Lyα di $z \gt 6$ dalam kerangka Bab 17.</p>
+  <p><strong>Catatan:</strong> Fokus kajian: Hamburan resonan Lyα (121,6 nm) oleh hidrogen netral di IGM.</p>
   <p><strong>Brief:</strong></p>
   <h4>Tujuan</h4><p>Menjelaskan mengapa spektrum quasar pada $z \gtrsim 6$ mengalami penyerapan total di sisi biru garis Lyα sebagai bukti akhir era reionisasi.</p>
   <h4>Poin bahasan</h4><p>Hamburan resonan Lyα (121,6 nm) oleh hidrogen netral di IGM; kedalaman optik Gunn–Peterson $\tau_\text{GP} \approx 4{,}9\times 10^5 x_\text{HI} [(1+z)/7]^{3/2}$ sehingga fraksi netral sekecil $x_\text{HI} \sim 10^{-4}$ sudah membuat spektrum gelap gulita; transisi dari hutan Lyα ke <em>Gunn–Peterson trough</em>.</p>
@@ -1075,19 +1075,19 @@
   </details>
   <details>
   <summary><h3>B. Sayap redaman Lyα (<em>damping wing</em>) untuk mengukur $x_\text{HI}$ pada $z \gt 7$</h3></summary>
-  <p><strong>Catatan:</strong> Subbab ini mengkaji secara terukur Sayap redaman Lyα (<em>damping wing</em>) untuk mengukur $x_\text{HI}$ pada $z \gt 7$ dalam kerangka Bab 17.</p>
+  <p><strong>Catatan:</strong> Fokus kajian: Profil Lorentzian sayap redaman di sekitar $\lambda_\text{rest} = 121{,}6\text{ nm}$ saat IGM bersifat sangat netral ($x_\text{HI} \gtrsim 0{,}1$).</p>
   <p><strong>Brief:</strong></p>
   <h4>Tujuan</h4><p>Mengatasi kejenuhan efek Gunn–Peterson dengan memodelkan profil sayap serapan alami di dekat panjang gelombang Lyα quasar awal.</p>
   <h4>Poin bahasan</h4><p>Profil Lorentzian sayap redaman di sekitar $\lambda_\text{rest} = 121{,}6\text{ nm}$ saat IGM bersifat sangat netral ($x_\text{HI} \gtrsim 0{,}1$); aplikasi pada quasar paling jauh seperti ULAS J1342+0928 ($z = 7{,}54$) dan J0313-1806 ($z = 7{,}642$) yang menyiratkan $x_\text{HI} \sim 0{,}4$–$0{,}7$.</p>
   <h4>Definisi &amp; notasi</h4><p>Penampang Lorentzian sayap redaman $\sigma(\Delta\nu) \propto (\Delta\nu)^{-2}$; fraksi netral volumetrik $x_\text{HI}$.</p>
   <h4>Rumus &amp; prosedur</h4><p>1. Rekonstruksi profil garis emisi Lyα+NV intrinsik dari korelasi garis tak terserap (C IV/Mg II). 2. Bandingkan dengan tepi merah spektrum teramati. 3. Fit model <em>damping wing</em> untuk mengekstrak distribusi probabilitas $x_\text{HI}$.</p>
-  <h4>Contoh &amp; latihan</h4><p>Jika pada suatu quasar $z = 7{,}5$ transmisi di $\lambda_\text{rest} = 122{,}5\text{ nm}$ (di sisi *<em>merah</em>* Lyα) sudah teredam 30% dibanding prediksi intrinsik, itu merupakan tanda kuat kabut hidrogen netral yang signifikan ($x_\text{HI} \gtrsim 0{,}4$) di sekitar quasar. Latihan: mengapa analisis <em>damping wing</em> unggul dibanding <em>GP trough</em> untuk $z \gt 7$? (jawaban: karena <em>GP trough</em> sudah jenuh sejak $x_\text{HI} \sim 10^{-4}$, sedangkan <em>damping wing</em> tetap sensitif saat $x_\text{HI} \sim 0{,}1$–$1$). Sumber: Fan, Bañados &amp; Simcoe (2023), ARA&amp;A 61:373; Wang et al. (2021), ApJL 907:L1.</p>
+  <h4>Contoh &amp; latihan</h4><p>Jika pada suatu quasar $z = 7{,}5$ transmisi di $\lambda_\text{rest} = 122{,}5\text{ nm}$ (di sisi <strong>merah</strong> Lyα) sudah teredam 30% dibanding prediksi intrinsik, itu merupakan tanda kuat kabut hidrogen netral yang signifikan ($x_\text{HI} \gtrsim 0{,}4$) di sekitar quasar. Latihan: mengapa analisis <em>damping wing</em> unggul dibanding <em>GP trough</em> untuk $z \gt 7$? (jawaban: karena <em>GP trough</em> sudah jenuh sejak $x_\text{HI} \sim 10^{-4}$, sedangkan <em>damping wing</em> tetap sensitif saat $x_\text{HI} \sim 0{,}1$–$1$). Sumber: Fan, Bañados &amp; Simcoe (2023), ARA&amp;A 61:373; Wang et al. (2021), ApJL 907:L1.</p>
   <h4>Batas Cakupan</h4><p>Menyajikan prinsip diagnostik; detail teknik PCA rekonstruksi kontinum berada di luar cakupan.</p>
   <h4>Keterkaitan</h4><p>Melengkapi Bab 17A untuk menjangkau era reionisasi awal.</p>
   </details>
   <details>
   <summary><h3>C. Zona kedekatan (<em>proximity zones</em>) quasar dan durasi hidup episode akresi</h3></summary>
-  <p><strong>Catatan:</strong> Subbab ini mengkaji secara terukur Zona kedekatan (<em>proximity zones</em>) quasar dan durasi hidup episode akresi dalam kerangka Bab 17.</p>
+  <p><strong>Catatan:</strong> Fokus kajian: Definisi operasional radius zona kedekatan $R_p$ (tempat fluks terhalus jatuh ke 10% kontinum).</p>
   <p><strong>Brief:</strong></p>
   <h4>Tujuan</h4><p>Mengukur radius gelembung terionisasi yang diukir oleh radiasi UV quasar di sekelilingnya guna membatasi usia fase aktif saat ini.</p>
   <h4>Poin bahasan</h4><p>Definisi operasional radius zona kedekatan $R_p$ (tempat fluks terhalus jatuh ke 10% kontinum); ketergantungan pada luminositas UV quasar, $x_\text{HI}$, dan waktu hidup UV quasar $t_Q$; temuan zona sangat kecil pada beberapa quasar ($t_Q \lt 10^5$–$10^6$ tahun).</p>
@@ -1099,7 +1099,7 @@
   </details>
   <details>
   <summary><h3>D. Quasar paling jauh yang diketahui: J0313-1806 ($z = 7{,}642$) dan kelas <em>high-z</em></h3></summary>
-  <p><strong>Catatan:</strong> Subbab ini mengkaji secara terukur Quasar paling jauh yang diketahui: J0313-1806 ($z = 7{,}642$) dan kelas <em>high-z</em> dalam kerangka Bab 17.</p>
+  <p><strong>Catatan:</strong> Fokus kajian: Profil J0313-1806 (Wang et al. 2021): $L_\text{bol} = 3{,}6\times 10^{13}\,L_\odot$, $M_\text{BH} = (1{,}6 \pm 0{,}4)\times 10^9\,M_\odot$ (dari estimator Mg II), garis serapan BAL berkecepatan tinggi ($\sim 0{,}2c$).</p>
   <p><strong>Brief:</strong></p>
   <h4>Tujuan</h4><p>Mengevaluasi sifat fisik ekstrem quasar raksasa yang sudah bersinar saat usia alam semesta baru sekitar 670 juta tahun.</p>
   <h4>Poin bahasan</h4><p>Profil J0313-1806 (Wang et al. 2021): $L_\text{bol} = 3{,}6\times 10^{13}\,L_\odot$, $M_\text{BH} = (1{,}6 \pm 0{,}4)\times 10^9\,M_\odot$ (dari estimator Mg II), garis serapan BAL berkecepatan tinggi ($\sim 0{,}2c$); bukti keberadaan SMBH miliaran massa Matahari serta umpan balik aktif sejak fajar kosmik.</p>
@@ -1111,7 +1111,7 @@
   </details>
   <details>
   <summary><h3>E. Pengayaan logam cepat: rasio Fe II / Mg II dan garis serapan IGM</h3></summary>
-  <p><strong>Catatan:</strong> Subbab ini mengkaji secara terukur Pengayaan logam cepat: rasio Fe II / Mg II dan garis serapan IGM dalam kerangka Bab 17.</p>
+  <p><strong>Catatan:</strong> Fokus kajian: Rasio fluks Fe II / Mg II pada quasar $z \sim 6$–$7$ ternyata hampir identik dengan quasar lokal (indikasi pengayaan cepat oleh supernova dan <em>starburst</em> intensif).</p>
   <p><strong>Brief:</strong></p>
   <h4>Tujuan</h4><p>Menggunakan spektrum quasar awal untuk melacak pengayaan kimia nuklear dan medium sirkumgalaksi pada usia alam semesta kurang dari satu miliar tahun.</p>
   <h4>Poin bahasan</h4><p>Rasio fluks Fe II / Mg II pada quasar $z \sim 6$–$7$ ternyata hampir identik dengan quasar lokal (indikasi pengayaan cepat oleh supernova dan <em>starburst</em> intensif); garis serapan logam intervensi (C IV, Si IV, O I, Mg II) sepanjang garis pandang quasar.</p>
@@ -1128,7 +1128,7 @@
 <p><strong>Catatan:</strong> Bab penutup meninjau solusi potensial bagi asal usul lubang hitam supermasif di alam semesta awal, merangkum isu terbuka terbesar bidang AGN modern, serta menyintesis keseluruhan buku ke dalam peta fisis terpadu.</p>
   <details>
   <summary><h3>A. Skenario biji lubang hitam awal: Pop III, <em>direct collapse</em>, dan <em>merger</em> gugus</h3></summary>
-  <p><strong>Catatan:</strong> Subbab ini mengkaji secara terukur Skenario biji lubang hitam awal: Pop III, <em>direct collapse</em>, dan <em>merger</em> gugus dalam kerangka Bab 18.</p>
+  <p><strong>Catatan:</strong> Fokus kajian: Biji ringan (sisa bintang Pop III, $M_0 \sim 10^2\,M_\odot$, membutuhkan akresi super-Eddington).</p>
   <p><strong>Brief:</strong></p>
   <h4>Tujuan</h4><p>Membandingkan tiga jalur pembentukan biji SMBH dari segi massa awal dan kemampuannya menjelaskan quasar $z \gt 7$.</p>
   <h4>Poin bahasan</h4><p>Biji ringan (sisa bintang Pop III, $M_0 \sim 10^2\,M_\odot$, membutuhkan akresi super-Eddington); biji berat (<em>direct collapse black hole</em>/DCBH, $M_0 \sim 10^4$–$10^6\,M_\odot$ akibat keruntuhan awan gas primordial bebas logam dan $\text{H}_2$); jalur menengah (penggabungan beruntun bintang masif di gugus padat, $M_0 \sim 10^3$–$10^4\,M_\odot$).</p>
@@ -1140,7 +1140,7 @@
   </details>
   <details>
   <summary><h3>B. Peran pengamatan JWST dan fasilitas masa depan (ELT, Athena, LISA)</h3></summary>
-  <p><strong>Catatan:</strong> Subbab ini mengkaji secara terukur Peran pengamatan JWST dan fasilitas masa depan (ELT, Athena, LISA) dalam kerangka Bab 18.</p>
+  <p><strong>Catatan:</strong> Fokus kajian: JWST (NIRCam/NIRSpec/MIRI) mengungkap populasi AGN ber-luminositas rendah pada $z = 4$–$10$ dan spektroskopi debu torus.</p>
   <p><strong>Brief:</strong></p>
   <h4>Tujuan</h4><p>Memetakan bagaimana instrumen generasi baru mengubah studi AGN terhalang, quasar redup awal, dan penggabungan SMBH.</p>
   <h4>Poin bahasan</h4><p>JWST (NIRCam/NIRSpec/MIRI) mengungkap populasi AGN ber-luminositas rendah pada $z = 4$–$10$ dan spektroskopi debu torus; ELT (resolusi spasial ekstrem untuk kinematika SMBH lokal); <em>Athena</em> (spektroskopi sinar-X resolusi tinggi untuk UFO dan korona); LISA (deteksi gelombang gravitasi penggabungan biner SMBH $10^4$–$10^7\,M_\odot$).</p>
@@ -1152,7 +1152,7 @@
   </details>
   <details>
   <summary><h3>C. Biner SMBH dan sinyal kuasi-periodik (<em>sub-pc SMBBH</em>)</h3></summary>
-  <p><strong>Catatan:</strong> Subbab ini mengkaji secara terukur Biner SMBH dan sinyal kuasi-periodik (<em>sub-pc SMBBH</em>) dalam kerangka Bab 18.</p>
+  <p><strong>Catatan:</strong> Fokus kajian: Penggabungan galaksi menciptakan biner SMBH melalui gesekan dinamis.</p>
   <p><strong>Brief:</strong></p>
   <h4>Tujuan</h4><p>Mengevaluasi bukti kandidat pasangan lubang hitam supermasif yang mengorbit pada jarak sub-parsec pasca-penggabungan galaksi.</p>
   <h4>Poin bahasan</h4><p>Penggabungan galaksi menciptakan biner SMBH melalui gesekan dinamis; masalah <em>final parsec problem</em>; kandidat observasional (mis. siklus $\sim 12$ tahun pada blazar OJ 287, variasi periodik quasar seperti PG 1302-102, pergeseran puncak ganda garis lebar); kaitan dengan <em>Pulsar Timing Array</em> (PTA).</p>
@@ -1164,7 +1164,7 @@
   </details>
   <details>
   <summary><h3>D. Isu terbuka utama dalam fisika AGN dan quasar</h3></summary>
-  <p><strong>Catatan:</strong> Subbab ini mengkaji secara terukur Isu terbuka utama dalam fisika AGN dan quasar dalam kerangka Bab 18.</p>
+  <p><strong>Catatan:</strong> Fokus kajian: 1. Mekanisme utama pertumbuhan SMBH $z \gt 7$ (biji berat vs super-Eddington). 2. Penyebab fisik tunggal dikotomi <em>jetted/non-jetted</em>. 3. Struktur dinamis dan asal angin debu polar pada torus. 4. Efisiensi kopling tepat umpan balik AGN lintas massa galaksi. 5. Peran hadronik AGN sebagai sumber utama neutrino kosmik dan sinar kosmik ultratinggi..</p>
   <p><strong>Brief:</strong></p>
   <h4>Tujuan</h4><p>Memetakan lima pertanyaan fundamental yang belum tuntas disepakati dalam literatur astrofisika AGN mutakhir.</p>
   <h4>Poin bahasan</h4><p>1. Mekanisme utama pertumbuhan SMBH $z \gt 7$ (biji berat vs super-Eddington). 2. Penyebab fisik tunggal dikotomi <em>jetted/non-jetted</em>. 3. Struktur dinamis dan asal angin debu polar pada torus. 4. Efisiensi kopling tepat umpan balik AGN lintas massa galaksi. 5. Peran hadronik AGN sebagai sumber utama neutrino kosmik dan sinar kosmik ultratinggi.</p>
@@ -1176,7 +1176,7 @@
   </details>
   <details>
   <summary><h3>E. Sintesis terpadu: dari horizon peristiwa hingga skala kosmologi</h3></summary>
-  <p><strong>Catatan:</strong> Subbab ini mengkaji secara terukur Sintesis terpadu: dari horizon peristiwa hingga skala kosmologi dalam kerangka Bab 18.</p>
+  <p><strong>Catatan:</strong> Fokus kajian: Rantai kausalitas: pasokan gas galaksi $\to$ akresi (ADAF / Shakura–Sunyaev / <em>slim disk</em>) $\to$ emisi multi-pita (piringan, korona, BLR, NLR, torus, jet) $\to$ pengaburan &amp; orientasi (model terpadu) $\to$ umpan balik mekanik/radiatif &amp; korelasi $M_\text{BH}$–$\sigma$ $\to$ fungsi luminositas &amp; mercusuar reionisasi..</p>
   <p><strong>Brief:</strong></p>
   <h4>Tujuan</h4><p>Merangkai seluruh komponen fisik dan observasional dari Bab 1–17 menjadi satu peta konsep siklus hidup mesin inti galaksi.</p>
   <h4>Poin bahasan</h4><p>Rantai kausalitas: pasokan gas galaksi $\to$ akresi (ADAF / Shakura–Sunyaev / <em>slim disk</em>) $\to$ emisi multi-pita (piringan, korona, BLR, NLR, torus, jet) $\to$ pengaburan &amp; orientasi (model terpadu) $\to$ umpan balik mekanik/radiatif &amp; korelasi $M_\text{BH}$–$\sigma$ $\to$ fungsi luminositas &amp; mercusuar reionisasi.</p>
