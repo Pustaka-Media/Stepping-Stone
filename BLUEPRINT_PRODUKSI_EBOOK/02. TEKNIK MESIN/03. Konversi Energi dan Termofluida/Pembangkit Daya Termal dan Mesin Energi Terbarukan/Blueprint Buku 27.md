@@ -2188,7 +2188,7 @@
   <p>Untuk memotong laju dosis radiasi eksternal secara cepat: gandakan jarak kerja (dosis turun menjadi seperempat), pangkas waktu paparan, atau sisipkan perisai setebal n × HVL (dosis turun menjadi 1/2ⁿ).</p>
 
   <h4>Contoh &amp; latihan</h4>
-  <p>Jika laju dosis sumber titik tercatat 4,0 mSv/jam pada jarak 1,0 m, bergeser ke jarak 2,0 m menurunkannya menjadi 1,00 mSv/jam; memasang perisai setebal 3 HVL memangkasnya lagi hingga tersisa 0,50 mSv/jam (seperdelapan). Latihan: berapa HVL dibutuhkan agar dosis turun hingga kurang dari 1% nilai awal?</p>
+  <p>Jika laju dosis sumber titik tercatat 4,0 mSv/jam pada jarak 1,0 m, bergeser ke jarak 2,0 m menurunkannya menjadi 1,00 mSv/jam; memasang perisai setebal 3 HVL memangkasnya lagi menjadi seperdelapannya, yakni tersisa 0,125 mSv/jam. Latihan: berapa HVL dibutuhkan agar dosis turun hingga kurang dari 1% nilai awal?</p>
 
   <h4>Batas Cakupan</h4>
   <p>Hukum kuadrat terbalik berlaku akurat untuk sumber titik dengan geometri terbuka.</p>
@@ -2403,7 +2403,7 @@
   <p>Membaca statistik dasar armada nuklir global terkini per akhir Desember 2025 secara akurat.</p>
 
   <h4>Poin bahasan</h4>
-  <p>413 reaktor beroperasi di 31 negara dengan kapasitas neto 377,1 GW(e) [S4]; produksi listrik 2025 mencapai 2.635,3 TWh (naik ~5,3% dibanding 2023 sebesar 2.537,1 TWh); 23 reaktor status suspended operation (19,7 GW(e), yakni 19 di Jepang dan 4 di India).</p>
+  <p>413 reaktor beroperasi di 31 negara dengan kapasitas neto 377,1 GW(e) [S4]; produksi listrik 2025 mencapai 2.635,3 TWh (naik ~3,9% dibanding 2023 sebesar 2.537,1 TWh; +3,87% secara eksak); 23 reaktor status suspended operation (19,7 GW(e), yakni 19 di Jepang dan 4 di India).</p>
 
   <h4>Definisi &amp; notasi</h4>
   <p>Kapasitas neto GW(e), produksi TWh/tahun, dan status operasi PRIS.</p>
@@ -2590,7 +2590,7 @@
   <p>Mencatat fakta perencanaan resmi terbaru terkait target masuknya PLTN pertama ke sistem kelistrikan Indonesia.</p>
 
   <h4>Poin bahasan</h4>
-  <p>RUPTL 2025–2034 mencantumkan rencana tambahan kapasitas nuklir sebesar 500 MW (bagian dari total 59,2 GW tambahan pembangkit baru hingga 2034) dengan target operasi awal periode 2032–2034 [S8]; proyeksi jangka panjang PLN (Nov 2026) memperkirakan kebutuhan kapasitas nuklir hingga 7.000 MW pada periode 2034–2040 [S9].</p>
+  <p>RUPTL 2025–2034 mencantumkan rencana tambahan kapasitas nuklir sebesar 500 MW (bagian dari total 59,2 GW tambahan pembangkit baru hingga 2034) dengan target operasi awal periode 2032–2034 [S8]; proyeksi jangka panjang PLN (laporan November 2026) memperkirakan kebutuhan kapasitas nuklir hingga 7.000 MW pada periode 2034–2040 [S9].</p>
 
   <h4>Definisi &amp; notasi</h4>
   <p>Perbedaan dokumen perencanaan (RUPTL 10 tahun) vs proyeksi jangka panjang pasca-2034.</p>
@@ -2931,5 +2931,5 @@
 <li>[S6] OECD Nuclear Energy Agency (NEA). (2020). <em>The Costs of Decarbonisation: System Costs with High Shares of Nuclear and Renewables</em> &amp; dokumentasi teknologi Generasi IV / pengelolaan limbah. Paris: OECD/NEA.</li>
 <li>[S7] International Atomic Energy Agency (IAEA). (2015). <em>Milestones in the Development of a National Infrastructure for Nuclear Power</em> (IAEA Nuclear Energy Series No. NG-G-3.1, Rev. 1). Vienna: IAEA.</li>
 <li>[S8] Centre for Research on Energy and Clean Air (CREA). (2025). <em>Indonesia's RUPTL 2025–2034: Ringkasan Tambahan Kapasitas Pembangkit (termasuk 500 MW Nuklir)</em>. Tersedia di https://energyandcleanair.org/wp/wp-content/uploads/2025/09/CREA_ID-IDN-Briefing-Indonesias-RUPTL-2025-2034_-Fossils-first-renewables-later.pdf.</li>
-<li>[S9] Kontan. (26 November 2026). <em>PLN Proyeksi Kebutuhan PLTN Capai 7.000 MW pada 2034–2040</em>. Tersedia di https://industri.kontan.co.id/news/pln-proyeksi-kebutuhan-pltn-capai-7000-mw-pada-2034-2040.</li>
+<li>[S9] Kontan. (26 November 2026; diakses 24 Desember 2026). <em>PLN Proyeksi Kebutuhan PLTN Capai 7.000 MW pada 2034–2040</em>. Tersedia di https://industri.kontan.co.id/news/pln-proyeksi-kebutuhan-pltn-capai-7000-mw-pada-2034-2040.</li>
 </ol>
