@@ -349,7 +349,7 @@
   <h4>Poin bahasan</h4><p>Evaluasi T_f, hitung Re_L, pilih korelasi campuran, hitung h dan q total.</p>
   <h4>Definisi &amp; notasi</h4><p>L = panjang pelat searah aliran (m); W = lebar pelat (m); A_s = luas perpindahan kalor (m^2); u_inf = kecepatan udara (m/s); q = laju kalor total (W).</p>
   <h4>Rumus &amp; prosedur</h4><p>q = h A_s (T_s - T_inf).</p>
-  <h4>Contoh &amp; latihan</h4><p>Pelat 1,2 m x 0,8 m pada T_s = 80 C dalam udara 20 C (u=8 m/s, T_f=50 C, nu=1,8e-5 m^2/s, k=0,0274 W/m.K, Pr=0,71): Re_L = 5,33e5; Nu_L = (0,037 x (5,33e5)^0,8 - 871) x 0,71^(1/3) = 513; h = 513 x 0,0274 / 1,2 = 11,7 W/m^2.K; untuk dua sisi pelat (A_s = 1,92 m^2) diperoleh q = 11,7 x 1,92 x 60 = 1.348 W. Latihan: hitung ulang jika u = 12 m/s (kunci: Re_L = 8,0e5, Nu_L = 947).</p>
+  <h4>Contoh &amp; latihan</h4><p>Pelat 1,2 m x 0,8 m pada T_s = 80 C dalam udara 20 C (u=8 m/s, T_f=50 C, nu=1,8e-5 m^2/s, k=0,0274 W/m.K, Pr=0,71): Re_L = 5,33e5; Nu_L = (0,037 x (5,33e5)^0,8 - 871) x 0,71^(1/3) = 482,6 (dibulatkan 483); h = 482,6 x 0,0274 / 1,2 = 11,02 W/m^2.K; untuk dua sisi pelat (A_s = 1,92 m^2) diperoleh q = 11,02 x 1,92 x 60 = 1.269 W. Latihan: hitung ulang jika u = 12 m/s (kunci: Re_L = 8,0e5, Nu_L = 965).</p>
   <h4>Batas Cakupan</h4><p>Mengabaikan radiasi termal; efek radiasi akan dipelajari di Buku 41.</p>
   <h4>Keterkaitan</h4><p>Menjadi template penyelesaian soal aliran eksternal datar. Sumber: Çengel & Ghajar (2020), ed. ke-6, Bab 7.</p>
   </details>
@@ -522,7 +522,7 @@
   <h4>Poin bahasan</h4><p>Koreksi (mu/mu_s)^0,14 pada Sieder-Tate; penggunaan faktor gesekan f Darcy pada Gnielinski.</p>
   <h4>Definisi &amp; notasi</h4><p>f = faktor gesekan Darcy pipa mulus (-); mu, mu_s = viskositas dinamik pada T_m dan T_s (Pa.s); Nu_D = Nusselt korelasi Gnielinski (-).</p>
   <h4>Rumus &amp; prosedur</h4><p>Gnielinski: Nu_D = [(f/8)(Re_D - 1000)Pr] / [1 + 12,7(f/8)^0,5 (Pr^(2/3) - 1)].</p>
-  <h4>Contoh &amp; latihan</h4><p>Untuk Re_D = 5000, Pr = 0,71, dan f = 0,038: Gnielinski memberikan Nu_D ≈ 16,6.</p>
+  <h4>Contoh &amp; latihan</h4><p>Untuk Re_D = 5000, Pr = 0,71, dan f = 0,038: Gnielinski memberikan Nu_D = 16,4.</p>
   <h4>Batas Cakupan</h4><p>Faktor gesekan f dapat diestimasi dengan korelasi Petukhov untuk pipa mulus.</p>
   <h4>Keterkaitan</h4><p>Direkomendasikan oleh Bergman untuk ketelitian lebih tinggi. Sumber: Bergman dkk. (2020), ed. ke-8, Bab 8.</p>
   </details>
@@ -694,7 +694,7 @@
   <h4>Poin bahasan</h4><p>Rumus umum Churchill-Chu; keunggulan tidak perlu mengganti rumus di batas Ra = 10^9.</p>
   <h4>Definisi &amp; notasi</h4><p>Nu_L = Nusselt rata-rata pelat vertikal Churchill-Chu (-); Ra_L = bilangan Rayleigh (-); Pr = bilangan Prandtl (-).</p>
   <h4>Rumus &amp; prosedur</h4><p>Nu_L = {0,825 + [0,387 Ra_L^(1/6)] / [1 + (0,492/Pr)^(9/16)]^(8/27)}^2.</p>
-  <h4>Contoh &amp; latihan</h4><p>Pada Ra_L = 10^8 dan Pr = 0,71: diperoleh Nu_L = 61,1. Latihan: hitung pada Ra_L = 10^9 (kunci: Nu_L = 119).</p>
+  <h4>Contoh &amp; latihan</h4><p>Pada Ra_L = 10^8 dan Pr = 0,71: diperoleh Nu_L = 61,1. Latihan: hitung pada Ra_L = 10^9 (kunci: Nu_L = 122,9 atau dibulatkan 123).</p>
   <h4>Batas Cakupan</h4><p>Berlaku untuk seluruh nilai Pr dan Ra_L > 0.</p>
   <h4>Keterkaitan</h4><p>Korelasi utama pelat vertikal di Buku 39. Sumber: Bergman dkk. (2020), ed. ke-8, Bab 9.</p>
   </details>
@@ -901,8 +901,8 @@
   <h4>Tujuan</h4><p>Mengidentifikasi empat rezim utama pada kurva pendidihan air.</p>
   <h4>Poin bahasan</h4><p>1) Konveksi bebas, 2) Nucleate boiling, 3) Transition boiling, 4) Film boiling.</p>
   <h4>Definisi &amp; notasi</h4><p>CHF = fluks kalor kritis (W/m^2); dT_e = kelebihan suhu (C); rezim nukleat, transisi, dan film boiling.</p>
-  <h4>Rumus &amp; prosedur</h4><p>Air pada 1 atm mencapai fluks kalor kritis (CHF) sekitar 1 MW/m^2 di dT_e ≈ 30 C; untuk elemen seluas 0,01 m^2 batas daya aman 80% CHF adalah 8,0 kW.</p>
-  <h4>Contoh &amp; latihan</h4><p>Dalam pendinginan elektronik dan boiler, operasi selalu dijaga di rezim nucleate boiling.</p>
+  <h4>Rumus &amp; prosedur</h4><p>Empat rezim utama pada kurva Nukiyama air 1 atm: konveksi bebas (dT_e &lt; 5 C), nucleate boiling (5-30 C), transition boiling (30-120 C), dan film boiling (&gt; 120 C), dengan puncak CHF sekitar 1 MW/m^2 di dT_e ≈ 30 C.</p>
+  <h4>Contoh &amp; latihan</h4><p>Untuk elemen pemanas seluas A_s = 0,01 m^2 di air 1 atm (CHF = 1 MW/m^2), batas daya aman 80% CHF adalah 0,8 x 1e6 x 0,01 = 8,0 kW. Latihan: hitung batas daya aman 80% CHF untuk elemen seluas A_s = 0,025 m^2 (kunci: 20,0 kW).</p>
   <h4>Batas Cakupan</h4><p>Tidak membahas dinamika pertumbuhan gelembung secara matematis.</p>
   <h4>Keterkaitan</h4><p>Peta dasar keselamatan termal mesin uap. Sumber: Çengel & Ghajar (2020), ed. ke-6, Bab 10.</p>
   </details>
@@ -1001,7 +1001,7 @@
   <p><strong>Brief:</strong></p>
   <h4>Tujuan</h4><p>Menghitung beban kalor kondensasi dan kenaikan suhu air pendingin.</p>
   <h4>Poin bahasan</h4><p>q = m_dot_uap h_fg = m_dot_air c_p (T_o - T_i).</p>
-  <h4>Definisi &amp; notasi</h4><p>Notasi mengikuti definisi termodinamika jenuh standar SI: h_fg (J/kg), m_dot (kg/s), c_p (J/kg.K), T (C atau K).</p>
+  <h4>Definisi &amp; notasi</h4><p>m_dot_uap = laju massa uap terkondensasi (kg/s); m_dot_air = laju massa air pendingin (kg/s); h_fg = panas laten penguapan (kJ/kg); c_p = panas jenis air (kJ/kg.K); T_i, T_o = suhu masuk dan keluar air pendingin (C).</p>
   <h4>Rumus &amp; prosedur</h4><p>q = m_dot_uap h_fg, lalu laju air pendingin m_dot_air = q / [c_p (T_o - T_i)].</p>
   <h4>Contoh &amp; latihan</h4><p>Uap 0,1 kg/s (h_fg = 2257 kJ/kg) melepas 225,7 kW; jika air pendingin naik 10 C (c_p=4,18 kJ/kg.K), dibutuhkan m_dot_air = 5,40 kg/s.</p>
   <h4>Batas Cakupan</h4><p>Pengabaian efek subcooling kondensat.</p>
@@ -1133,7 +1133,7 @@
   <h4>Poin bahasan</h4><p>Soal 1: pelat datar; Soal 2: silinder silang; Soal 3: pipa Dittus-Boelter; Soal 4: pelat vertikal bebas; Soal 5: neraca boiler.</p>
   <h4>Definisi &amp; notasi</h4><p>Re, Pr, Nu, Ra, h, q = seluruh parameter utama yang diintegrasikan pada latihan evaluasi akhir Buku 39.</p>
   <h4>Rumus &amp; prosedur</h4><p>Gunakan prosedur 6 langkah dari Bab 4D.</p>
-  <h4>Contoh &amp; latihan</h4><p>Kunci verifikasi: selalu pastikan Re, Pr, atau Ra berada dalam rentang validitas korelasi.</p>
+  <h4>Contoh &amp; latihan</h4><p>Contoh evaluasi ringkas (Soal 3): air dipanaskan (n = 0,4) pada Re_D = 40.000, Pr = 5,0 dalam pipa D = 0,025 m (k = 0,63 W/m.K) memberi Nu_D = 0,023 x 40.000^0,8 x 5,0^0,4 = 210,4 dan h = 5.302 W/m^2.K. Kunci cepat: Soal 1 laminar pelat Re=1e5, Pr=0,71 -> Nu_L = 187,3; Soal 2 silinder Hilpert Re=1e4, Pr=0,71 -> Nu_D = 51,0; Soal 4 pelat vertikal Ra=1e8, Pr=0,71 -> Nu_L = 61,1; Soal 5 uap 0,02 kg/s (h_fg=2257 kJ/kg) -> q = 45,14 kW.</p>
   <h4>Batas Cakupan</h4><p>Tidak termasuk soal CFD atau turbulensi lanjutan.</p>
   <h4>Keterkaitan</h4><p>Persiapan penutupan buku dan evaluasi mandiri. Sumber: Lienhard & Lienhard (2024), ed. ke-6, Bab 6-9.</p>
   </details>
