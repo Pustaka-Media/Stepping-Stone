@@ -1143,7 +1143,7 @@
 <h4>Rumus & prosedur</h4>
 <p>g(x, y) = 255 jika f(x, y) > T, selain itu 0. Pada iterasi isodata dasar, T baru = 0,5 x (mu_1 + mu_2) hingga perubahan T lebih kecil dari toleransi.</p>
 <h4>Contoh & latihan</h4>
-<p>Pada dokumen cetak dengan puncak teks gelap di sekitar 45 dan kertas terang di sekitar 220, ambang T = 132 memisahkan teks secara bersih. Jika bayangan lokal menurunkan intensitas kertas menjadi 110, teks dan kertas menyatu menjadi hitam. Latihan: Uji ulang perhitungan contoh di atas dengan menggeser nilai ambang atau parameter bobot sebesar 10% dan amati dampaknya terhadap jumlah piksel objek.</p>
+<p>Pada dokumen cetak dengan puncak teks gelap di sekitar 45 dan kertas terang di sekitar 220, ambang T = 132 memisahkan teks secara bersih. Jika bayangan lokal menurunkan intensitas kertas menjadi 110, teks dan kertas menyatu menjadi hitam. Latihan: Tentukan keluaran biner untuk rangkaian intensitas [40, 115, 132, 180, 225] apabila diterapkan ambang global T = 132.</p>
 <h4>Batas Cakupan</h4>
 <p>Tidak membahas segmentasi semantik berbasis pembelajaran mendalam atau pengelompokan warna kompleks (dibahas pada rumpun visi komputer).</p>
 <h4>Keterkaitan</h4>
@@ -1164,7 +1164,7 @@
 <h4>Rumus & prosedur</h4>
 <p>sigma_B^2(T) = omega_0(T) x omega_1(T) x (mu_0(T) - mu_1(T))^2, dengan omega_0(T) = jumlah p_i untuk i <= T dan mu_T = omega_0 mu_0 + omega_1 mu_1.</p>
 <h4>Contoh & latihan</h4>
-<p>Misalkan dua kelas memiliki bobot seimbang omega_0 = 0,4 dan omega_1 = 0,6 dengan rata-rata mu_0 = 50 dan mu_1 = 180. Nilai varians antar-kelas pada kandidat T tersebut adalah 0,4 x 0,6 x (130)^2 = 4.056,0. Latihan: Uji ulang perhitungan contoh di atas dengan menggeser nilai ambang atau parameter bobot sebesar 10% dan amati dampaknya terhadap jumlah piksel objek.</p>
+<p>Misalkan dua kelas memiliki bobot seimbang omega_0 = 0,4 dan omega_1 = 0,6 dengan rata-rata mu_0 = 50 dan mu_1 = 180. Nilai varians antar-kelas pada kandidat T tersebut adalah 0,4 x 0,6 x (130)^2 = 4.056,0. Latihan: Hitung ulang sigma_B^2(T) apabila bobot kelas berubah menjadi omega_0 = 0,5 dan omega_1 = 0,5 dengan rata-rata yang sama.</p>
 <h4>Batas Cakupan</h4>
 <p>Otsu mengasumsikan histogram bimodal dan ukuran objek yang tidak terlalu timpang; untuk objek sangat kecil, metode perlu dikombinasikan dengan prapemrosesan lokal.</p>
 <h4>Keterkaitan</h4>
@@ -1185,7 +1185,7 @@
 <h4>Rumus & prosedur</h4>
 <p>Adaptif rata-rata: T(x, y) = mu_W(x, y) - C. Sauvola: T(x, y) = mu_W(x, y) x (1 + k x (sigma_W(x, y) / R - 1)), dengan R = 128 untuk 8-bit dan k tipikal 0,2 hingga 0,5.</p>
 <h4>Contoh & latihan</h4>
-<p>Pada area kertas polos berintensitas mu_W = 200 dan simpangan baku rendah sigma_W = 8 dengan k = 0,5 dan R = 128, Sauvola menghasilkan T = 200 x (1 + 0,5 x (8/128 - 1)) = 106,25 sehingga derau kertas tidak berubah menjadi bintik hitam. Latihan: Uji ulang perhitungan contoh di atas dengan menggeser nilai ambang atau parameter bobot sebesar 10% dan amati dampaknya terhadap jumlah piksel objek.</p>
+<p>Pada area kertas polos berintensitas mu_W = 200 dan simpangan baku rendah sigma_W = 8 dengan k = 0,5 dan R = 128, Sauvola menghasilkan T = 200 x (1 + 0,5 x (8/128 - 1)) = 106,25 sehingga derau kertas tidak berubah menjadi bintik hitam. Latihan: Hitung ambang lokal Sauvola jika mu_W = 180, sigma_W = 32, k = 0,5, dan R = 128.</p>
 <h4>Batas Cakupan</h4>
 <p>Ukuran jendela yang terlalu kecil dapat mengosongkan bagian dalam huruf tebal dan hanya menyisakan garis tepinya.</p>
 <h4>Keterkaitan</h4>
@@ -1206,7 +1206,7 @@
 <h4>Rumus & prosedur</h4>
 <p>Untuk 3 kelas: g = 0 jika f <= T_1, g = 127 jika T_1 < f <= T_2, dan g = 255 jika f > T_2. Rasio hysteresis umum pada deteksi tepi adalah T_tinggi : T_rendah = 2 : 1 hingga 3 : 1.</p>
 <h4>Contoh & latihan</h4>
-<p>Pada inspeksi X-ray las, ambang ganda T_1 = 80 dan T_2 = 175 memisahkan rongga gelap, logam tipis, dan logam padat ke tiga pita abu-abu yang mudah diperiksa operator. Latihan: Uji ulang perhitungan contoh di atas dengan menggeser nilai ambang atau parameter bobot sebesar 10% dan amati dampaknya terhadap jumlah piksel objek.</p>
+<p>Pada inspeksi X-ray las, ambang ganda T_1 = 80 dan T_2 = 175 memisahkan rongga gelap, logam tipis, dan logam padat ke tiga pita abu-abu yang mudah diperiksa operator. Latihan: Klasifikasikan intensitas piksel [35, 80, 120, 175, 210] ke tiga kelas (0, 127, 255) menggunakan T_1 = 80 dan T_2 = 175.</p>
 <h4>Batas Cakupan</h4>
 <p>Hanya menjelaskan konsep intensitas dan konektivitas dasar; penerapan penuh hysteresis untuk tepi gradien dibahas di Bab 17.</p>
 <h4>Keterkaitan</h4>
@@ -1227,7 +1227,7 @@
 <h4>Rumus & prosedur</h4>
 <p>IoU = TP / (TP + FP + FN) dan F1 = 2 x TP / (2 x TP + FP + FN).</p>
 <h4>Contoh & latihan</h4>
-<p>Jika masker cacat PCB memiliki TP = 900, FP = 100, dan FN = 150 piksel, maka IoU = 900 / 1.150 = 0,7826 dan F1 = 1.800 / 2.050 = 0,8780. Latihan: Uji ulang perhitungan contoh di atas dengan menggeser nilai ambang atau parameter bobot sebesar 10% dan amati dampaknya terhadap jumlah piksel objek.</p>
+<p>Jika masker cacat PCB memiliki TP = 900, FP = 100, dan FN = 150 piksel, maka IoU = 900 / 1.150 = 0,7826 dan F1 = 1.800 / 2.050 = 0,8780. Latihan: Hitung ulang skor IoU dan F1 apabila jumlah False Positive (FP) meningkat menjadi 200 sementara TP dan FN tetap.</p>
 <h4>Batas Cakupan</h4>
 <p>Metrik piksel murni tidak menangkap dampak kegagalan topologis seperti terputusnya satu garis tipis meski nilai IoU tampak tinggi.</p>
 <h4>Keterkaitan</h4>
@@ -1316,7 +1316,7 @@
 <h4>Rumus & prosedur</h4>
 <p>Jumlah perkalian konvolusi langsung satu kanal adalah M x N x K_h x K_w.</p>
 <h4>Contoh & latihan</h4>
-<p>Citra 1.920 x 1.080 yang dikonvolusi dengan kernel 11x11 secara langsung memerlukan 2.073.600 x 121 = 250.905.600 perkalian per kanal (lebih dari 752 juta perkalian untuk citra RGB). Latihan: Verifikasi apakah total bobot kernel pada contoh tersebut tetap menjaga kecerahan rata-rata pada citra konstan bernilai 100.</p>
+<p>Citra 1.920 x 1.080 yang dikonvolusi dengan kernel 11x11 secara langsung memerlukan 2.073.600 x 121 = 250.905.600 perkalian per kanal (lebih dari 752 juta perkalian untuk citra RGB). Latihan: Hitung total perkalian konvolusi langsung satu kanal untuk kernel 7x7 pada citra HD 1.280 x 720.</p>
 <h4>Batas Cakupan</h4>
 <p>Optimasi SIMD, GPU, dan integral image khusus hanya disinggung sebagai pembanding performa, bukan fokus desain perangkat keras.</p>
 <h4>Keterkaitan</h4>
@@ -1337,7 +1337,7 @@
 <h4>Rumus & prosedur</h4>
 <p>delta(x - x_0, y - y_0) = 1 jika (x, y) = (x_0, y_0), selain itu 0; sehingga (w * delta)(x, y) = w(x - x_0, y - y_0).</p>
 <h4>Contoh & latihan</h4>
-<p>Misalkan citra impuls 5x5 memiliki nilai 1 tepat di (2, 2) dan 0 di posisi lain, lalu dikonvolusi dengan kernel 3x3 berposisi (0, 0) = 5 dan (2, 2) = -2 (lainnya 0). Karena pembalikan 180 derajat, keluaran menampilkan -2 di koordinat (1, 1) dan 5 di koordinat (3, 3). Latihan: Tentukan koordinat keluaran bernilai 7 bila kernel memiliki bobot 7 pada posisi relatif (-1, 0) terhadap pusat.</p>
+<p>Misalkan citra impuls 5x5 memiliki nilai 1 tepat di (2, 2) dan 0 di posisi lain, lalu dikenakan kernel 3x3 dengan bobot (0, 0) = 5 dan (2, 2) = -2 (lainnya 0). Pada konvolusi matematis murni, keluaran mereproduksi orientasi kernel tanpa terbalik sehingga menghasilkan 5 di koordinat (1, 1) dan -2 di koordinat (3, 3); sebaliknya, fungsi korelasi justru membaliknya menjadi -2 di (1, 1) dan 5 di (3, 3). Latihan: Tentukan koordinat keluaran bernilai 7 pada konvolusi impuls (2, 2) bila kernel 3x3 memiliki bobot 7 di posisi relatif (-1, 0).</p>
 <h4>Batas Cakupan</h4>
 <p>Uji impuls memvalidasi operator linear tetapi tidak cukup untuk menguji perilaku filter non-linear seperti median pada Bab 14.</p>
 <h4>Keterkaitan</h4>
@@ -1363,7 +1363,7 @@
 <h4>Rumus & prosedur</h4>
 <p>Untuk derau aditif independen bervarians sigma^2, box filter berukuran K x K menurunkan varians derau menjadi sigma_baru^2 = sigma^2 / K^2, sehingga simpangan baku turun sebesar faktor K.</p>
 <h4>Contoh & latihan</h4>
-<p>Box filter 3x3 pada citra dengan derau sigma = 15 secara teoretis menurunkan simpangan baku derau di area datar menjadi 15 / 3 = 5, tetapi tepi kontras tajam ikut melebar selebar 2 piksel. Latihan: Bandingkan jumlah perkalian per piksel antara konvolusi 2D langsung dan dua lintasan 1D separabel untuk kernel berukuran 9x9.</p>
+<p>Box filter 3x3 pada citra dengan derau sigma = 15 secara teoretis menurunkan simpangan baku derau di area datar menjadi 15 / 3 = 5, tetapi tepi kontras tajam ikut melebar selebar 2 piksel. Latihan: Hitung simpangan baku derau keluaran di area datar jika digunakan box filter 5x5 pada citra dengan sigma awal 20.</p>
 <h4>Batas Cakupan</h4>
 <p>Tidak efektif untuk derau impuls (salt-and-pepper) yang ekstrem karena satu piksel pencilan menggeser rata-rata seluruh lingkungan.</p>
 <h4>Keterkaitan</h4>
@@ -1384,7 +1384,7 @@
 <h4>Rumus & prosedur</h4>
 <p>G(x, y) = (1 / (2 x pi x sigma^2)) x exp(-(x^2 + y^2) / (2 x sigma^2)). Ukuran kernel ganjil praktis minimal K = 2 x ceil(3 x sigma) + 1 agar mencakup sekitar 99,7% energi.</p>
 <h4>Contoh & latihan</h4>
-<p>Untuk sigma = 1,0, lebar minimum adalah 2 x 3 + 1 = 7 (kernel 7x7). Kernel 3x3 dengan sigma = 1,0 memotong ekor Gaussian terlalu dini sehingga profilnya mendekati box filter. Latihan: Bandingkan jumlah perkalian per piksel antara konvolusi 2D langsung dan dua lintasan 1D separabel untuk kernel berukuran 9x9.</p>
+<p>Untuk sigma = 1,0, lebar minimum adalah 2 x 3 + 1 = 7 (kernel 7x7). Kernel 3x3 dengan sigma = 1,0 memotong ekor Gaussian terlalu dini sehingga profilnya mendekati box filter. Latihan: Tentukan ukuran kernel ganjil minimal menurut aturan 3-sigma apabila dipilih sigma = 2,5.</p>
 <h4>Batas Cakupan</h4>
 <p>Gaussian tetap mengaburkan tepi tajam objek karena tidak membedakan beda intensitas antar-piksel bertetangga.</p>
 <h4>Keterkaitan</h4>
@@ -1426,7 +1426,7 @@
 <h4>Rumus & prosedur</h4>
 <p>sigma_eff = sqrt(sigma_1^2 + sigma_2^2). Untuk n lintasan identik bersimpangan baku sigma, sigma_eff = sigma x sqrt(n).</p>
 <h4>Contoh & latihan</h4>
-<p>Menerapkan filter Gaussian dengan sigma = 1,5 sebanyak 4 kali berurutan menghasilkan tingkat penghalusan yang setara dengan satu kali Gaussian bersimpangan baku sigma_eff = 1,5 x sqrt(4) = 3,0. Latihan: Bandingkan jumlah perkalian per piksel antara konvolusi 2D langsung dan dua lintasan 1D separabel untuk kernel berukuran 9x9.</p>
+<p>Menerapkan filter Gaussian dengan sigma = 1,5 sebanyak 4 kali berurutan menghasilkan tingkat penghalusan yang setara dengan satu kali Gaussian bersimpangan baku sigma_eff = 1,5 x sqrt(4) = 3,0. Latihan: Hitung sigma efektif dari 3 lintasan Gaussian identik yang masing-masing memakai sigma = 1,0.</p>
 <h4>Batas Cakupan</h4>
 <p>Pada citra diskret berukuran kernel terlalu kecil, pengulangan terlalu banyak menimbulkan akumulasi galat pembulatan dan pergeseran batas padding.</p>
 <h4>Keterkaitan</h4>
@@ -1447,7 +1447,7 @@
 <h4>Rumus & prosedur</h4>
 <p>Pengurangan derau (dB) pada wilayah datar dinyatakan sebagai 10 x log10(var_awal / var_akhir).</p>
 <h4>Contoh & latihan</h4>
-<p>Box filter 3x3 menurunkan varians derau putih sebesar faktor 9 (9,54 dB), tetapi respons frekuensinya masih menyisakan kebocoran sidelobe yang tidak dimiliki filter Gaussian dengan lebar transisi setara. Latihan: Bandingkan jumlah perkalian per piksel antara konvolusi 2D langsung dan dua lintasan 1D separabel untuk kernel berukuran 9x9.</p>
+<p>Box filter 3x3 menurunkan varians derau putih sebesar faktor 9 (9,54 dB), tetapi respons frekuensinya masih menyisakan kebocoran sidelobe yang tidak dimiliki filter Gaussian dengan lebar transisi setara. Latihan: Hitung pengurangan derau dalam satuan dB apabila sebuah filter menurunkan varians area datar sebesar faktor 25.</p>
 <h4>Batas Cakupan</h4>
 <p>Filter linear tidak mampu mempertahankan tepi kontras tinggi tanpa mengorbankan penghalusan tepat di sisi tepi tersebut.</p>
 <h4>Keterkaitan</h4>
@@ -1515,7 +1515,7 @@
 <h4>Rumus & prosedur</h4>
 <p>g(p) = (1 / W_p) x jumlah_q f(q) x G_s(||p - q||) x G_r(|f(p) - f(q)|), dengan W_p adalah jumlah seluruh bobot gabungan di lingkungan p.</p>
 <h4>Contoh & latihan</h4>
-<p>Di sekitar tepi antara wajah (160) dan latar gelap (30) dengan sigma_r = 25, selisih intensitas 130 menghasilkan bobot rentang exp(-130^2 / (2 x 625)) hampir 0, sehingga piksel latar tidak mengotori tepi wajah. Latihan: Jelaskan perubahan hasil filter pada contoh di atas apabila jendela ketetanggaan diperbesar satu tingkat menjadi 5x5.</p>
+<p>Di sekitar tepi antara wajah (160) dan latar gelap (30) dengan sigma_r = 25, selisih intensitas 130 menghasilkan bobot rentang exp(-130^2 / (2 x 625)) hampir 0, sehingga piksel latar tidak mengotori tepi wajah. Latihan: Hitung nilai bobot rentang Gaussian apabila selisih intensitas adalah 50 dan parameter sigma_r dinaikkan menjadi 50.</p>
 <h4>Batas Cakupan</h4>
 <p>Bilateral filter tidak separabel secara eksak, sehingga biaya komputasi langsung pada radius besar jauh lebih mahal daripada Gaussian biasa.</p>
 <h4>Keterkaitan</h4>
@@ -1583,7 +1583,7 @@
 <h4>Rumus & prosedur</h4>
 <p>Laplacian f = d^2f/dx^2 + d^2f/dy^2. Aproksimasi 4-tetangga memakai pusat -4 dan empat tetangga ortogonal +1; versi 8-tetangga memakai pusat -8 dan delapan tetangga +1.</p>
 <h4>Contoh & latihan</h4>
-<p>Untuk tepi vertikal dengan intensitas [50, 50, 50, 150, 150, 150], respons 4-tetangga menghasilkan [+100] tepat di sisi gelap dan [-100] tepat di sisi terang (zero-crossing di antara dua piksel tepi). Latihan: Hitung keluaran piksel pada contoh di atas jika faktor penguatan penajaman dinaikkan 50% dan terapkan clipping ke rentang [0, 255].</p>
+<p>Untuk tepi vertikal dengan intensitas [50, 50, 50, 150, 150, 150], respons 4-tetangga menghasilkan [+100] tepat di sisi gelap dan [-100] tepat di sisi terang (zero-crossing di antara dua piksel tepi). Latihan: Hitung respons Laplacian 8-tetangga pada baris tepi langkah datar [50, 50, 150, 150] yang diulang identik ke atas dan bawah.</p>
 <h4>Batas Cakupan</h4>
 <p>Sangat sensitif terhadap derau acak frekuensi tinggi sehingga tidak disarankan diterapkan langsung pada citra berderau tanpa penghalusan awal.</p>
 <h4>Keterkaitan</h4>
@@ -1604,7 +1604,7 @@
 <h4>Rumus & prosedur</h4>
 <p>g(x, y) = f(x, y) + c x Laplacian(f(x, y)), dengan c = -1 jika elemen tengah kernel Laplacian negatif dan c = +1 jika elemen tengah positif.</p>
 <h4>Contoh & latihan</h4>
-<p>Menggabungkan identitas 3x3 (pusat 1) dikurangi Laplacian 4-tetangga (pusat -4, tetangga +1) menghasilkan satu kernel penajaman dengan pusat 5 dan empat tetangga ortogonal -1; total bobotnya 5 - 4 = 1. Latihan: Hitung keluaran piksel pada contoh di atas jika faktor penguatan penajaman dinaikkan 50% dan terapkan clipping ke rentang [0, 255].</p>
+<p>Menggabungkan identitas 3x3 (pusat 1) dikurangi Laplacian 4-tetangga (pusat -4, tetangga +1) menghasilkan satu kernel penajaman dengan pusat 5 dan empat tetangga ortogonal -1; total bobotnya 5 - 4 = 1. Latihan: Hitung nilai keluaran piksel pusat saat kernel komposit tersebut diterapkan pada jendela 3x3 dengan pusat 120 dan seluruh tetangga 100.</p>
 <h4>Batas Cakupan</h4>
 <p>Penguatan berlebih memunculkan garis halo terang-gelap yang mengganggu di sepanjang batas objek berkontras tinggi.</p>
 <h4>Keterkaitan</h4>
@@ -1646,7 +1646,7 @@
 <h4>Rumus & prosedur</h4>
 <p>g(x, y) = A x f(x, y) - f_blur(x, y) = (A - 1) x f(x, y) + (f(x, y) - f_blur(x, y)). Saat A = 1, diperoleh filter high-pass murni.</p>
 <h4>Contoh & latihan</h4>
-<p>Untuk A = 1,5 dan aproksimasi blur 4-tetangga, hasil konvolusi sebanding dengan f + 0,5 x (f - f_blur). Pada area konstan intensitas 100, keluarannya tetap dikalibrasi menjadi 100 bila dinormalisasi. Latihan: Hitung keluaran piksel pada contoh di atas jika faktor penguatan penajaman dinaikkan 50% dan terapkan clipping ke rentang [0, 255].</p>
+<p>Untuk A = 1,5 dan aproksimasi blur 4-tetangga, hasil konvolusi sebanding dengan f + 0,5 x (f - f_blur). Pada area konstan intensitas 100, keluarannya tetap dikalibrasi menjadi 100 bila dinormalisasi. Latihan: Hitung keluaran high-boost untuk A = 2,0 pada piksel f = 140 apabila nilai f_blur = 110.</p>
 <h4>Batas Cakupan</h4>
 <p>Penguatan A terlalu besar cepat memicu saturasi putih dan hitam pada area bayangan maupun sorotan terang.</p>
 <h4>Keterkaitan</h4>
@@ -1714,7 +1714,7 @@
 <h4>Rumus & prosedur</h4>
 <p>Prewitt horizontal g_x memakai baris [-1, 0, 1] yang diulang tiga baris. Roberts memakai [1, 0; 0, -1] dan [0, 1; -1, 0].</p>
 <h4>Contoh & latihan</h4>
-<p>Untuk tepi vertikal tajam dari intensitas 20 ke 120, kernel Prewitt 3x3 menghasilkan respons g_x = 3 x (120 - 20) = 300 dan g_y = 0 pada kolom transisi. Latihan: Hitung ulang magnitudo dan sudut orientasi gradien apabila komponen g_x dan g_y saling ditukar nilainya.</p>
+<p>Untuk tepi vertikal tajam dari intensitas 20 ke 120, kernel Prewitt 3x3 menghasilkan respons g_x = 3 x (120 - 20) = 300 dan g_y = 0 pada kolom transisi. Latihan: Hitung respons g_x Prewitt 3x3 untuk transisi tepi vertikal dari intensitas 30 ke 180.</p>
 <h4>Batas Cakupan</h4>
 <p>Kernel 2x2 Roberts tidak simetris terhadap satu titik pusat sehingga lokasi tepinya bergeser setengah piksel dan sangat rentan derau.</p>
 <h4>Keterkaitan</h4>
@@ -1735,7 +1735,7 @@
 <h4>Rumus & prosedur</h4>
 <p>G_x = [1, 2, 1]^T x [-1, 0, 1] menghasilkan baris [-1, 0, 1], [-2, 0, 2], [-1, 0, 1]. G_y adalah transpos dari G_x.</p>
 <h4>Contoh & latihan</h4>
-<p>Pada tepi vertikal ideal dari 20 ke 120, keluaran Sobel G_x = (1 + 2 + 1) x (120 - 20) = 400 (dengan faktor skala 8 jika dinormalisasi ke beda intensitas per piksel, yakni 400 / 8 = 50). Latihan: Hitung ulang magnitudo dan sudut orientasi gradien apabila komponen g_x dan g_y saling ditukar nilainya.</p>
+<p>Pada tepi vertikal ideal dari 20 ke 120, keluaran Sobel G_x = (1 + 2 + 1) x (120 - 20) = 400 (dengan faktor skala 8 jika dinormalisasi ke beda intensitas per piksel, yakni 400 / 8 = 50). Latihan: Hitung keluaran Sobel G_x sebelum dan sesudah dibagi 8 untuk transisi vertikal dari intensitas 30 ke 180.</p>
 <h4>Batas Cakupan</h4>
 <p>Sobel 3x3 masih memiliki sedikit ketidakisotropian sudut pada tepi miring sekitar 22,5 hingga 45 derajat.</p>
 <h4>Keterkaitan</h4>
@@ -1845,7 +1845,7 @@
 <h4>Rumus & prosedur</h4>
 <p>Untuk sudut sekitar 0 derajat (tepi vertikal), M(x, y) dipertahankan jika M(x, y) >= M(x, y-1) dan M(x, y) >= M(x, y+1); selain itu diubah menjadi 0.</p>
 <h4>Contoh & latihan</h4>
-<p>Jika tiga piksel berurutan melintasi tepi vertikal memiliki magnitudo [45, 120, 62], hanya piksel tengah bernilai 120 yang dipertahankan sementara 45 dan 62 ditekan menjadi 0. Latihan: Evaluasi apakah piksel lemah pada contoh di atas tetap dipertahankan jika ambang tinggi T_H dinaikkan melampaui magnitudo tepi terkuat.</p>
+<p>Jika tiga piksel berurutan melintasi tepi vertikal memiliki magnitudo [45, 120, 62], hanya piksel tengah bernilai 120 yang dipertahankan sementara 45 dan 62 ditekan menjadi 0. Latihan: Tentukan hasil keluaran NMS untuk piksel tengah pada rangkaian baris gradien [90, 90, 40] sepanjang arah gradien 0 derajat.</p>
 <h4>Batas Cakupan</h4>
 <p>Pada sudut tepi di dekat batas sektor kuantisasi, versi tanpa interpolasi bilinear kadang memunculkan pola tangga kecil (jaggedness).</p>
 <h4>Keterkaitan</h4>
@@ -2065,7 +2065,7 @@
 <h4>Rumus & prosedur</h4>
 <p>SSIM(x, y) = ((2 mu_x mu_y + C_1)(2 sigma_xy + C_2)) / ((mu_x^2 + mu_y^2 + C_1)(sigma_x^2 + sigma_y^2 + C_2)), dengan rentang umum [-1, 1] dan 1 berarti identik.</p>
 <h4>Contoh & latihan</h4>
-<p>Untuk citra 8-bit dengan C_1 = (0,01 x 255)^2 = 6,5025 dan C_2 = (0,03 x 255)^2 = 58,5225, misalkan mu_x = 100, mu_y = 110, sigma_x = 20, sigma_y = 20, dan sigma_xy = 380, Hasilnya SSIM = ((22,006,5025) x (818,5225)) / ((22,106,5025) x (858,5225)) = 0,9491 (struktur tetap sangat mirip meski kecerahan bergeser 10 level). Latihan: Hitung nilai SSIM bila kedua patch identik (mu_x = mu_y = 100, sigma_x = sigma_y = 20, sigma_xy = 400).</p>
+<p>Untuk citra 8-bit dengan C_1 = (0,01 x 255)^2 = 6,5025 dan C_2 = (0,03 x 255)^2 = 58,5225, misalkan mu_x = 100, mu_y = 110, sigma_x = 20, sigma_y = 20, dan sigma_xy = 380. Hasilnya SSIM = ((22.006,5025) x (818,5225)) / ((22.106,5025) x (858,5225)) = 0,9491 (struktur tetap sangat mirip meski kecerahan bergeser 10 level). Latihan: Hitung nilai SSIM bila kedua patch identik (mu_x = mu_y = 100, sigma_x = sigma_y = 20, sigma_xy = 400).</p>
 <h4>Batas Cakupan</h4>
 <p>SSIM klasik sensitif terhadap pergeseran geometris satu atau dua piksel meskipun tidak menurunkan kualitas visual secara nyata.</p>
 <h4>Keterkaitan</h4>
@@ -2086,7 +2086,7 @@
 <h4>Rumus & prosedur</h4>
 <p>Varians Laplacian = Var(Laplacian(f)). Kontras RMS = simpangan baku intensitas grayscale. Entropi H = -jumlah p_i log2(p_i).</p>
 <h4>Contoh & latihan</h4>
-<p>Pada kamera inspeksi yang mengalami defokus, varians Laplacian turun dari 480 menjadi 42 sehingga sistem otomatis dapat memberi peringatan fokus buram sebelum citra masuk proses QC. Latihan: Hitung ulang metrik evaluasi pada contoh di atas apabila galat kuadrat piksel turun menjadi seperempat dari nilai semula.</p>
+<p>Pada kamera inspeksi yang mengalami defokus, varians Laplacian turun dari 480 menjadi 42 sehingga sistem otomatis dapat memberi peringatan fokus buram sebelum citra masuk proses QC. Latihan: Tentukan apakah citra dengan varians Laplacian 95 lolos pemeriksaan fokus apabila ambang minimum ditetapkan 150.</p>
 <h4>Batas Cakupan</h4>
 <p>Derau acak intensitas tinggi dapat meningkatkan varians Laplacian dan entropi sehingga citra berderau bisa salah dinilai sangat tajam.</p>
 <h4>Keterkaitan</h4>
@@ -2107,7 +2107,7 @@
 <h4>Rumus & prosedur</h4>
 <p>Kecepatan throughput dihitung sebagai (jumlah piksel / waktu proses dalam detik), dinyatakan dalam megapiksel per detik (MP/s).</p>
 <h4>Contoh & latihan</h4>
-<p>Jika filter median memproses citra 2 MP dalam 16 ms dan bilateral dalam 64 ms, throughput masing-masing adalah 125 MP/s dan 31,25 MP/s — informasi krusial untuk memilih metode pada lini produksi 30 fps. Latihan: Hitung ulang metrik evaluasi pada contoh di atas apabila galat kuadrat piksel turun menjadi seperempat dari nilai semula.</p>
+<p>Jika filter median memproses citra 2 MP dalam 16 ms dan bilateral dalam 64 ms, throughput masing-masing adalah 125 MP/s dan 31,25 MP/s — informasi krusial untuk memilih metode pada lini produksi 30 fps. Latihan: Hitung throughput dalam MP/s apabila sebuah filter memproses citra 4K (8,3 MP) dalam waktu 50 ms.</p>
 <h4>Batas Cakupan</h4>
 <p>Metrik tunggal jarang cukup untuk seluruh domain; selalu verifikasi dengan inspeksi visual pada artefak tepi dan teks kecil.</p>
 <h4>Keterkaitan</h4>
