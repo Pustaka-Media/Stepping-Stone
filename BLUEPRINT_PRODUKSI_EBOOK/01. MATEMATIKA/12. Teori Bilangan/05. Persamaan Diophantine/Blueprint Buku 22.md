@@ -431,7 +431,7 @@
   <h4>Poin bahasan</h4><ul><li>Himpunan A_a = {4^a(8b + 7) : b &ge; 0} saling lepas berpasangan.</li><li>Kepadatan A_a adalah 1 / (8 &middot; 4^a).</li><li>Jumlah deret geometri: &Sigma;_{a=0}^{&infin;} 1/(8&middot;4^a) = (1/8)/(3/4) = 1/6.</li></ul>
   <h4>Definisi &amp; notasi</h4><p>Densitas(Z_{&ge;0} \ S_3) = 1/6, sehingga Densitas(S_3) = 1 - 1/6 = 5/6 &approx; 83,33%.</p>
   <h4>Rumus &amp; prosedur</h4><p>Verifikasi saling lepas: 4^{a1}(8b1 + 7) = 4^{a2}(8b2 + 7) memaksa a1 = a2 karena 8b + 7 selalu ganjil (valuasi 2-adik tepat 2a).</p>
-  <h4>Contoh &amp; latihan</h4><p>Contoh: dari 1 sampai 1000, taksiran bilangan terlarang = 1000/6 &approx; 166,7 (sangat dekat dengan hitungan eksak per lapisan a: 125 + 31 + 7 + 1 = 164 bilangan). Latihan: hitung hitungan eksak bilangan terlarang S_3 di [1, 500].</p>
+  <h4>Contoh &amp; latihan</h4><p>Contoh: dari 1 sampai 1000, taksiran bilangan terlarang = 1000/6 &approx; 166,7 (sangat dekat dengan hitungan eksak per lapisan a: 125 + 31 + 7 + 2 = 165 bilangan (untuk a = 3: 448 dan 960)). Latihan: hitung hitungan eksak bilangan terlarang S_3 di [1, 500].</p>
   <h4>Batas Cakupan</h4><p>Hanya menjelaskan kepadatan S_3; tidak memberi rumus banyak representasi r_3(n).</p>
   <h4>Keterkaitan</h4><p>Memberi kontras mencolok terhadap kepadatan 0 milik S_2 (Bab 4E) dan kepadatan 1 milik S_4 (Bab 7). Sumber: Burton (2011) §13.3; Grosswald (1985) Ch. 4.</p>
   <h4>Kesalahan umum</h4><p>Menggunakan prinsip inklusi-eksklusi padahal himpunan A_a sudah saling lepas murni.</p>
