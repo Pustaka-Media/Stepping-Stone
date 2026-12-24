@@ -2082,7 +2082,7 @@
   <h4>Rumus &amp; prosedur</h4>
   <p>Langkah terpadu: (1) pastikan tidak ada kebocoran panas keluar; (2) pakai neraca massa dan Hukum I untuk menutup satu variabel tak diketahui; (3) ambil $s$ keempat titik aliran; (4) jumlahkan $\Delta \dot{S}$ kedua aliran.</p>
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh: Air panas ($\dot{m}_h = 2$ kg/s, $c = 4{,}18$) turun dari $80^\circ\text{C}$ ($353{,}15$ K) ke $50^\circ\text{C}$ ($323{,}15$ K), memanaskan air dingin ($\dot{m}_c = 2$ kg/s) dari $20^\circ\text{C}$ ($293{,}15$ K) ke $50^\circ\text{C}$. Maka $\Delta \dot{S}_h = 2 \times 4{,}18 \ln(323{,}15/353{,}15) = -0{,}7422$ kW/K, $\Delta \dot{S}_c = +0{,}8153$ kW/K, sehingga $\dot{S}_{\text{gen}} = +0{,}0731$ kW/K. Latihan: Ulangi jika digunakan aliran berlawanan arah (counter-flow) yang memanaskan air dingin ke $70^\circ\text{C}$ dan mendinginkan air panas ke $30^\circ\text{C}$, lalu bandingkan $\dot{S}_{\text{gen}}$.</p>
+  <p>Contoh: Air panas ($\dot{m}_h = 2$ kg/s, $c = 4{,}18$) turun dari $80^\circ\text{C}$ ($353{,}15$ K) ke $50^\circ\text{C}$ ($323{,}15$ K), memanaskan air dingin ($\dot{m}_c = 2$ kg/s) dari $20^\circ\text{C}$ ($293{,}15$ K) ke $50^\circ\text{C}$. Maka $\Delta \dot{S}_h = 2 \times 4{,}18 \ln(323{,}15/353{,}15) = -0{,}7422$ kW/K, $\Delta \dot{S}_c = +0{,}8145$ kW/K, sehingga $\dot{S}_{\text{gen}} = +0{,}0723$ kW/K. Latihan: Ulangi jika digunakan aliran berlawanan arah (counter-flow) yang memanaskan air dingin ke $70^\circ\text{C}$ dan mendinginkan air panas ke $30^\circ\text{C}$, lalu bandingkan $\dot{S}_{\text{gen}}$.</p>
   <h4>Batas Cakupan</h4>
   <p>Tidak merancang koefisien perpindahan kalor $U$ atau luas $A$ (ranah Perpindahan Kalor).</p>
   <h4>Keterkaitan</h4>
