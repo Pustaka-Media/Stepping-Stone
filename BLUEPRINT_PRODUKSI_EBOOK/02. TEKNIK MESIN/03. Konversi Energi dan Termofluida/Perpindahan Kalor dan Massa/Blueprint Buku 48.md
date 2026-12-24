@@ -256,7 +256,7 @@
 <p><strong>Brief:</strong></p>
 <h4>Tujuan</h4><p>Menaksir kebutuhan air pengganti (<em>make-up water</em>) harian agar sistem pendingin pabrik tidak kering atau berkerak.</p>
 <h4>Poin bahasan</h4><p>Tiga sumber kehilangan air: <strong>evaporasi (<code>E</code>)</strong> yang membuang panas, <strong>drift (<code>D</code>)</strong> tetesan terbawa angin (<code>&lt; 0,02%</code>), dan <strong>blowdown (<code>B</code>)</strong> yang sengaja dibuang agar mineral terlarut tidak menumpuk terlalu pekat.</p>
-<h4>Definisi &amp; notasi</h4><p><code>E ≈ 0,00085 × Q_flow × Range</code> (°F) atau <strong><code>E ≈ Q_load / h_fg</code></strong>; <strong><code>B = E / (COC − 1)</code></strong>, <code>COC</code> = <em>cycles of concentration</em> (Cengel &amp; Ghajar, 2020).</p>
+<h4>Definisi &amp; notasi</h4><p><code>E ≈ 0,00085 × V̇_circ × Range</code> (°F) atau <strong><code>E ≈ Q_load / h_fg</code></strong>; <strong><code>B = E / (COC − 1)</code></strong>, <code>COC</code> = <em>cycles of concentration</em> (Cengel &amp; Ghajar, 2020).</p>
 <h4>Rumus &amp; prosedur</h4><p>1. Hitung laju penguapan <code>E = Q / h_fg</code>. 2. Tetapkan batas <code>COC</code> sesuai kualitas air (lazim <code>3–6</code>). 3. Jumlahkan <code>Make-up = E + B + D</code>.</p>
 <h4>Contoh &amp; latihan</h4><p>Cooling tower berbeban <code>Q = 2,4 MW</code> (<code>h_fg = 2400 kJ/kg</code>): evaporasi <strong><code>E = 1,0 kg/s</code> (<code>3,6 m³/jam</code>)</strong>. Pada <code>COC = 4</code>, <em>blowdown</em> <code>B = 3,6 / (4 − 1) = 1,2 m³/jam</code>. Abaikan <em>drift</em> kecil → kebutuhan air <em>make-up</em> <strong><code>4,8 m³/jam</code></strong>. Latihan: hitung <code>B</code> jika <code>COC</code> dinaikkan ke <code>6</code>. Jawaban: <code>0,72 m³/jam</code> (lebih hemat air).</p>
 <h4>Batas Cakupan</h4><p>Tidak membahas detail pengolahan kimia inhibitor kerak/biocide.</p>
@@ -741,7 +741,7 @@
 <h4>Poin bahasan</h4><p>Jika penukar panas lama terpasang keliru sebagai <strong>parallel flow</strong>, membalik arah aliran sisi dingin saja menjadi <strong>counterflow</strong> meningkatkan faktor koreksi <code>F</code> dan <code>ΔT_lm</code>, sering menambah kapasitas <strong><code>10–25%</code></strong> hanya dengan biaya modifikasi pipa pendek!</p>
 <h4>Definisi &amp; notasi</h4><p>Pada <em>cross/multi-pass</em>, susunan <em>countercurrent</em> selalu memberi <code>F</code> dan <code>ε</code> paling tinggi (Bergman et al., 2017).</p>
 <h4>Rumus &amp; prosedur</h4><p>1. Cek arah masuk–keluar di keempat port pipa lapangan. 2. Bandingkan nilai <code>ΔT_lm</code> aktual vs <em>counterflow</em>. 3. Evaluasi biaya membalik dua sambungan pipa.</p>
-<h4>Contoh &amp; latihan</h4><p>Pemanas <code>T_h: 90 → 60 °C</code>, <code>T_c: 30 → 55 °C</code>: <em>parallel flow</em> memberi <code>ΔT_lm = 20,7 °C</code>; membalik ke <em>counterflow</em> langsung melompatkannya ke <strong><code>ΔT_lm = 32,5 °C</code></strong> (<code>+57%</code> kapasitas potensial!). Latihan: apakah membalik aliran menaikkan <code>Δp</code> pompa? Jawaban: tidak sama sekali.</p>
+<h4>Contoh &amp; latihan</h4><p>Pemanas <code>T_h: 90 → 60 °C</code>, <code>T_c: 30 → 55 °C</code>: <em>parallel flow</em> memberi <code>ΔT_lm = 22,1 °C</code>; membalik ke <em>counterflow</em> langsung melompatkannya ke <strong><code>ΔT_lm = 32,4 °C</code></strong> (<code>+46,6%</code> kapasitas potensial!). Latihan: apakah membalik aliran menaikkan <code>Δp</code> pompa? Jawaban: tidak sama sekali.</p>
 <h4>Batas Cakupan</h4><p>Solusi <em>debottlenecking</em> termurah di dunia.</p>
 <h4>Keterkaitan</h4><p>Menghubungkan teori Buku 42 dengan audit lapangan.</p>
 <h4>Kesalahan umum</h4><p>Mengira sambungan pipa bolak-balik tidak berpengaruh selama kedua fluida sama-sama masuk dan keluar.</p>
@@ -1145,7 +1145,7 @@
 </details>
 </details>
 <details>
-<summary><h2>Bab 17: Audit Diagnostik: Tujuh Kesalahan Fatal Proyek Termal</h2></summary>
+<summary><h2>Bab 17: Audit Diagnostik: Lima Kesalahan Fatal Proyek Termal</h2></summary>
 <p><strong>Catatan:</strong> Bab ini mengulas kasus kegagalan nyata di industri agar pembaca tidak mengulang kesalahan yang sama pada peralatan baru maupun <em>retrofit</em>.</p>
 <details>
 <summary><h3>A. Kasus 1: Memakai Nilai <code>U_clean</code> untuk Membeli Alat</h3></summary>
