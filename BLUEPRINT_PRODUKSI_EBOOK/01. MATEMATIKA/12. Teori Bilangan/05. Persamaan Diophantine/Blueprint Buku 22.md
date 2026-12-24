@@ -155,7 +155,7 @@
   <h4>Poin bahasan</h4><ul><li>Asumsikan p = a^2 + b^2 = c^2 + d^2 dengan a, b, c, d &gt; 0 berbeda.</li><li>Gunakan identitas p^2 = (ac + bd)^2 + (ad - bc)^2 = (ac - bd)^2 + (ad + bc)^2.</li><li>Tunjukkan p membagi salah satu dari (ac + bd) atau (ac - bd), lalu simpulkan {a, b} = {c, d}.</li></ul>
   <h4>Definisi &amp; notasi</h4><p>Identitas kunci: (ad + bc)(ad - bc) = a^2d^2 - b^2c^2 = a^2(p - c^2) - (p - a^2)c^2 = p(a^2 - c^2).</p>
   <h4>Rumus &amp; prosedur</h4><p>Langkah bukti elementer: karena p prima membagi (ad + bc)(ad - bc), maka p | (ad + bc) atau p | (ad - bc). Dari persamaan p^2 = (ac &mp; bd)^2 + (ad &pm; bc)^2, suku yang terbagi p harus 0 atau p; bila p maka pasangan {a,b}={c,d} tercapai.</p>
-  <h4>Contoh &amp; latihan</h4><p>Contoh: p = 13 hanya punya 2^2 + 3^2 (r_2(13) = 8). Jika seseorang mengklaim 13 punya dua representasi primitif berbeda, otomatis 13 harus bilangan komposit (metode faktorisasi Euler di Bab 9!). Latihan: buktikan secara ringkas bahwa jika n = 2^2 + 7^2 = 8^2 + 1^2, maka n pasti komposit (n = 65).</p>
+  <h4>Contoh &amp; latihan</h4><p>Contoh: p = 13 hanya punya 2^2 + 3^2 (r_2(13) = 8). Jika seseorang mengklaim 13 punya dua representasi primitif berbeda, otomatis 13 harus bilangan komposit (metode faktorisasi Euler di Bab 9!). Latihan: buktikan secara ringkas bahwa jika n = 4^2 + 7^2 = 8^2 + 1^2, maka n pasti komposit (n = 65).</p>
   <h4>Batas Cakupan</h4><p>Hanya berlaku untuk prima; bilangan komposit seperti 65 = 5&middot;13 sengaja memiliki lebih dari satu representasi.</p>
   <h4>Keterkaitan</h4><p>Menyiapkan dasar metode faktorisasi Euler pada Bab 9. Sumber: Burton (2011) §13.2; Niven, Zuckerman &amp; Montgomery (1991) §6.2; Rosen (2011) §13.3.</p>
   <h4>Kesalahan umum</h4><p>Menganggap ketunggalan berarti hanya ada 1 pasangan berurutan (a, b), padahal r_2(p) = 8.</p>
@@ -306,7 +306,7 @@
   <h4>Poin bahasan</h4><ul><li>Definisi B(X) = |{n &le; X : n &isin; S_2}|.</li><li>Teorema Landau-Ramanujan (1908): B(X) ~ K &middot; X / &radic;(ln X), dengan K &approx; 0,7642236.</li><li>Kontras dengan S_3 (densitas positif 5/6) dan S_4 (densitas penuh 1).</li></ul>
   <h4>Definisi &amp; notasi</h4><p>Konstanta Landau-Ramanujan: K = (1/&radic;2) &Pi;_{q &equiv; 3 (mod 4)} (1 - q^{-2})^{-1/2} &approx; 0,7642236.</p>
   <h4>Rumus &amp; prosedur</h4><p>Gunakan rumus K &middot; X / &radic;(ln X) hanya sebagai taksiran makro untuk melihat tren; untuk X kecil (seperti X = 100) hitung manual atau dari daftar Bab 11.</p>
-  <h4>Contoh &amp; latihan</h4><p>Contoh perbandingan: dari 1 sampai 10, ada 6 anggota S_2 (0 tidak dihitung: 1,2,4,5,8,9,10 ada 7 = 70%). Untuk X = 100, tepat 43 bilangan? Cek di Bab 11/Python nanti! Saat X = 10^6, proporsinya turun di bawah 21%. Latihan: jelaskan secara intuitif mengapa bertambahnya jumlah faktor prima q &equiv; 3 (mod 4) menekan kepadatan S_2.</p>
+  <h4>Contoh &amp; latihan</h4><p>Contoh perbandingan: dari 1 sampai 10, ada 7 anggota S_2 (0 tidak dihitung: 1, 2, 4, 5, 8, 9, 10 = 70%). Untuk X = 100, terdapat tepat 43 bilangan di S_2 (dirinci pada Bab 11E dan Bab 18B). Saat X = 10^6, proporsinya turun di bawah 21%. Latihan: jelaskan secara intuitif mengapa bertambahnya jumlah faktor prima q &equiv; 3 (mod 4) menekan kepadatan S_2.</p>
   <h4>Batas Cakupan</h4><p>Pembuktian analitik teorema Landau-Ramanujan memakai fungsi zeta Dedekind dan berada jauh di luar cakupan buku.</p>
   <h4>Keterkaitan</h4><p>Memberi konteks besar sebelum beralih ke jumlah tiga kuadrat pada Bab 5. Sumber: Burton (2011) §13.2; Niven, Zuckerman &amp; Montgomery (1991) §6.2.</p>
   <h4>Kesalahan umum</h4><p>Mengira karena banyak bilangan prima 1 mod 4 tak hingga, maka proporsi S_2 tetap konstan seperti 50%.</p>
@@ -464,7 +464,7 @@
   <h4>Contoh &amp; latihan</h4><p>Contoh kecil: 7 = 2^2 + 1^2 + 1^2 + 1^2; 15 = 3^2 + 2^2 + 1^2 + 1^2; 23 = 3^2 + 3^2 + 2^2 + 1^2; 28 = 5^2 + 1^2 + 1^2 + 1^2. Latihan: nyatakan 31, 39, 47, 55, dan 60 masing-masing sebagai jumlah empat kuadrat.</p>
   <h4>Batas Cakupan</h4><p>Pembuktian versi kuaternion Hurwitz berada di luar cakupan buku elementer.</p>
   <h4>Keterkaitan</h4><p>Menjawab seluruh bilangan penghalang S_3 yang dibahas pada Bab 6. Sumber: Burton (2011) §13.3; Niven, Zuckerman &amp; Montgomery (1991) §6.4; Rosen (2011) §13.3.</p>
-  <h4>Kesalahan umum</h4><p>Mengira teorema Lagrange menjamin empat kuadrat positif tegas untuk setiap n &ge; 4 (gagal untuk n = 17? Tidak, 17=9+4+4; gagal untuk n = 5, 9, 11, 14, 17? Cek: 14=9+4+1+0, gagal untuk 1,2,3,5,6,8,9,11,14,17,29,41!).</p>
+  <h4>Kesalahan umum</h4><p>Mengira teorema Lagrange menjamin empat kuadrat positif tegas untuk setiap n &ge; 4 (gagal misalnya untuk n = 1, 2, 3, 5, 6, 8, 9, 11, 14, 17, 29, 41).</p>
   </details>
   <details>
   <summary><h3>B. Identitas empat kuadrat Euler (1748)</h3></summary>
@@ -474,7 +474,7 @@
   <h4>Poin bahasan</h4><ul><li>Identitas Euler: (a1^2+a2^2+a3^2+a4^2)(b1^2+b2^2+b3^2+b4^2) = c1^2+c2^2+c3^2+c4^2.</li><li>Rumus eksplisit keempat komponen c1, c2, c3, c4.</li><li>Tafsiran modern: sifat multiplikatif norma kuaternion Hamilton N(q1&middot;q2) = N(q1)N(q2).</li></ul>
   <h4>Definisi &amp; notasi</h4><p>c1 = a1b1 - a2b2 - a3b3 - a4b4; c2 = a1b2 + a2b1 + a3b4 - a4b3; c3 = a1b3 - a2b4 + a3b1 + a4b2; c4 = a1b4 + a2b3 - a3b2 + a4b1.</p>
   <h4>Rumus &amp; prosedur</h4><p>Untuk memverifikasi identitas tanpa menjabarkan 16 suku secara manual, pastikan tiap baris b_i dan b_j saling ortogonal dan bernorma sama, atau uji secara numerik pada contoh konkret.</p>
-  <h4>Contoh &amp; latihan</h4><p>Contoh: 3 = 1^2+1^2+1^2+0^2 dan 5 = 2^2+1^2+0^2+0^2. Substitusi: c1 = 2 - 1 = 1; c2 = 1 + 2 = 3; c3 = 2; c4 = 1. Cek: 1^2 + 3^2 + 2^2 + 1^2 = 1 + 9 + 4 + 1 = 15 = 3&middot;5! Latihan: gunakan identitas Euler untuk mengalikan 7 = 2^2+1^2+1^2+1^2 dengan 3 = 1^2+1^2+1^2+0^2 membentuk 21.</p>
+  <h4>Contoh &amp; latihan</h4><p>Contoh: 3 = 1^2+1^2+1^2+0^2 dan 5 = 2^2+1^2+0^2+0^2. Substitusi: c1 = 2 - 1 = 1; c2 = 1 + 2 = 3; c3 = 2; c4 = -1. Cek: 1^2 + 3^2 + 2^2 + (-1)^2 = 1 + 9 + 4 + 1 = 15 = 3&middot;5! Latihan: gunakan identitas Euler untuk mengalikan 7 = 2^2+1^2+1^2+1^2 dengan 3 = 1^2+1^2+1^2+0^2 membentuk 21.</p>
   <h4>Batas Cakupan</h4><p>Aljabar non-komutatif kuaternion hanya disebutkan sebagai intuisi konseptual.</p>
   <h4>Keterkaitan</h4><p>Menjadi mesin perkalian bagi bukti reduksi ke prima ganjil dan bukti turun tak hingga di Bab 8D. Sumber: Burton (2011) §13.3; Niven, Zuckerman &amp; Montgomery (1991) §6.4; Rosen (2011) §13.3.</p>
   <h4>Kesalahan umum</h4><p>Tertukar tanda plus/minus pada suku silang c2, c3, atau c4 sehingga hasil penjumlahan meleset.</p>
@@ -556,7 +556,7 @@
   <h4>Poin bahasan</h4><ul><li>Jika x1^2 + x2^2 + x3^2 + x4^2 genap, banyaknya bilangan ganjil adalah 0, 2, atau 4.</li><li>Dalam ketiga kasus, keempat bilangan selalu bisa disusun ulang menjadi dua pasang berparitas sama: (x1, x2) dan (x3, x4).</li><li>Identitas pembelah: ((x1+x2)/2)^2 + ((x1-x2)/2)^2 + ((x3+x4)/2)^2 + ((x3-x4)/2)^2 = (m/2)&middot;p.</li></ul>
   <h4>Definisi &amp; notasi</h4><p>Aljabar pembelah: (u + v)^2/4 + (u - v)^2/4 = (2u^2 + 2v^2)/4 = (u^2 + v^2)/2.</p>
   <h4>Rumus &amp; prosedur</h4><p>Susun ulang x_i terlebih dahulu: semua ganjil di depan, semua genap di belakang. Maka pasangan (x1, x2) dan (x3, x4) otomatis memiliki paritas yang sama sehingga penjumlahan dan pengurangannya selalu genap.</p>
-  <h4>Contoh &amp; latihan</h4><p>Contoh: 2&middot;13 = 26 = 5^2 + 1^2 + 0^2 + 0^2. Pasangan paritas sama: (5, 1) dan (0, 0). Hasil: ((5+1)/2)^2 + ((5-1)/2)^2 + 0^2 + 0^2 = 3^2 + 2^2 = 13! Latihan: turunkan 4&middot;19 = 76 = 7^2 + 4^2 + 3^2 + 2^2 menjadi 19 sebagai jumlah empat kuadrat.</p>
+  <h4>Contoh &amp; latihan</h4><p>Contoh: 2&middot;13 = 26 = 5^2 + 1^2 + 0^2 + 0^2. Pasangan paritas sama: (5, 1) dan (0, 0). Hasil: ((5+1)/2)^2 + ((5-1)/2)^2 + 0^2 + 0^2 = 3^2 + 2^2 = 13! Latihan: turunkan 4&middot;19 = 76 = 7^2 + 5^2 + 1^2 + 1^2 menjadi 19 sebagai jumlah empat kuadrat.</p>
   <h4>Batas Cakupan</h4><p>Membutuhkan dua kali penurunan jika m kelipatan 4.</p>
   <h4>Keterkaitan</h4><p>Menjadi separuh pertama bukti Lagrange penuh di Subbab 8D. Sumber: Burton (2011) §13.2 &amp; §13.3; Ireland &amp; Rosen (1990) Ch. 17.</p>
   <h4>Kesalahan umum</h4><p>Mencoba identitas pembelah ini pada jumlah tiga kuadrat (gagal karena satu variabel tersisa tanpa pasangan!).</p>
@@ -648,7 +648,7 @@
   <p><strong>Catatan:</strong> Penggunaan praktis ketunggalan S_2 untuk membuktikan sebuah bilangan p &equiv; 1 (mod 4) benar-benar prima.</p>
   <p><strong>Brief:</strong></p>
   <h4>Tujuan</h4><p>Pembaca mampu menguji keprimaan dengan memeriksa semua pasangan a^2 + b^2 = n.</p>
-  <h4>Poin bahasan</h4><ul><li>Syarat perlu: jika n &equiv; 1 (mod 4) prima, maka n tepat punya 1 representasi primitif.</li><li>Peringatan: tepat 1 representasi S_2 saja belum cukup untuk menjamin n prima, karena misalnya p&middot;q^2 (dengan p &equiv; 1 (mod 4) dan q &equiv; 3 (mod 4)) juga memiliki tepat 1 representasi tak primitif, sedangkan p^2 memiliki representasi tak primitif (0, p) selain representasi primitifnya.</li><li>Jika tepat 1 representasi DAN FPB(a, b) = 1? Hati-hati terhadap p^3!</li></ul>
+  <h4>Poin bahasan</h4><ul><li>Syarat perlu: jika n &equiv; 1 (mod 4) prima, maka n tepat punya 1 representasi primitif.</li><li>Peringatan: tepat 1 representasi S_2 saja belum cukup untuk menjamin n prima, karena misalnya p&middot;q^2 (dengan p &equiv; 1 (mod 4) dan q &equiv; 3 (mod 4)) juga memiliki tepat 1 representasi tak primitif, sedangkan p^2 memiliki representasi tak primitif (0, p) selain representasi primitifnya.</li><li>Peringatan: tepat satu representasi primitif pun belum cukup menjamin n prima, karena misalnya p^3 (dengan p &equiv; 1 (mod 4)) juga memiliki representasi primitif selain representasi tak primitifnya.</li></ul>
   <h4>Definisi &amp; notasi</h4><p>Kriteria aman: uji eksistensi dua representasi berbeda segera menggugurkan keprimaan (uji komposit). Untuk prima, harus dibuktikan tepat satu representasi dan bebas faktor kuadrat.</p>
   <h4>Rumus &amp; prosedur</h4><p>Periksa dengan mendaftar seluruh a dari 1 sampai floor(&radic;(n/2)) dan cek apakah n - a^2 merupakan kuadrat sempurna. Bila ditemukan &ge; 2 solusi, n pasti komposit.</p>
   <h4>Contoh &amp; latihan</h4><p>Contoh: 85 = 9^2 + 2^2 = 7^2 + 6^2 (2 solusi &rArr; pasti komposit). 89: cek a = 1..6; hanya a = 5 memberi 89 - 25 = 64 = 8^2 (1 solusi primitif; 89 prima). Latihan: gunakan uji ini pada 137 dan 185.</p>
