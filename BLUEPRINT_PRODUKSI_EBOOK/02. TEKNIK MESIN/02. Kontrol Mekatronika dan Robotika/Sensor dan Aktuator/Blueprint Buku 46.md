@@ -30,7 +30,7 @@
   <p>1. Hitung MMF kumparan $N I$; 2. Evaluasi reluktansi segmen besi dan celah udara terpisah; 3. Jumlahkan secara seri lalu hitung fluks $\Phi$.</p>
 
   <h4>Contoh &amp; latihan</h4>
-  <p>Kumparan $N=500$ lilitan berarus $I=2$ A memicu fluks pada rangkaian bereluktansi total $\mathcal{R}=2\times 10^6\ \text{A}\cdot\text{t/Wb}$. Hitung MMF dan fluks magnetik. <em>Kunci singkat:</em> $\mathcal{F}=1.000$ A·t; $\Phi=0{,}5$ mWb. <strong>Latihan mandiri:</strong> Evaluasi ulang kasus di atas apabila beban utama meningkat 20% dan periksa apakah margin desain masih memadai.</p>
+  <p>Kumparan $N=500$ lilitan berarus $I=2$ A memicu fluks pada rangkaian bereluktansi total $\mathcal{R}=2\times 10^6\ \text{A}\cdot\text{t/Wb}$. Hitung MMF dan fluks magnetik. <em>Kunci singkat:</em> $\mathcal{F}=1.000$ A·t; $\Phi=0{,}5$ mWb.</p>
 
   <h4>Batas Cakupan</h4>
   <p>Tidak mencakup pemodelan histeresis penuh kurva B-H non-linier.</p>
@@ -62,7 +62,7 @@
   <p>1. Bandingkan rasio $l_g / (\mu_0 A_g)$ terhadap $l_{\text{Fe}} / (\mu_0 \mu_r A_{\text{Fe}})$; 2. Terapkan koreksi fringing bila $l_g$ cukup lebar dibanding sisi inti; 3. Pastikan celah udara sisa sekecil mungkin saat tertutup.</p>
 
   <h4>Contoh &amp; latihan</h4>
-  <p>Inti baja panjang $l_{\text{Fe}}=0{,}20$ m ($\mu_r=2.000$) memiliki celah udara $l_g=1$ mm dengan luas sama. Hitung perbandingan reluktansi celah udara terhadap besi. <em>Kunci singkat:</em> $\mathcal{R}_g/\mathcal{R}_{\text{Fe}} = 10$ (celah udara $10\times$ lebih besar). <strong>Latihan mandiri:</strong> Evaluasi ulang kasus di atas apabila beban utama meningkat 20% dan periksa apakah margin desain masih memadai.</p>
+  <p>Inti baja panjang $l_{\text{Fe}}=0{,}20$ m ($\mu_r=2.000$) memiliki celah udara $l_g=1$ mm dengan luas sama. Hitung perbandingan reluktansi celah udara terhadap besi. <em>Kunci singkat:</em> $\mathcal{R}_g/\mathcal{R}_{\text{Fe}} = 10$ (celah udara $10\times$ lebih besar).</p>
 
   <h4>Batas Cakupan</h4>
   <p>Tidak mencakup simulasi medan magnet 3D elemen hingga.</p>
@@ -94,7 +94,7 @@
   <p>1. Hitung $B = \Phi / A$; 2. Bandingkan terhadap titik lutut kurva magnetisasi material inti; 3. Perbesar penampang inti jika $B > 1{,}5$ T agar gaya tetap efisien.</p>
 
   <h4>Contoh &amp; latihan</h4>
-  <p>Celah udara berpenampang $A=4\times 10^{-4}\ \text{m}^2$ dilewati fluks $\Phi=0{,}72$ mWb. Hitung kerapatan fluks $B$ dan status saturasinya. <em>Kunci singkat:</em> $B=1{,}8$ T (sudah memasuki daerah saturasi kuat). <strong>Latihan mandiri:</strong> Evaluasi ulang kasus di atas apabila beban utama meningkat 20% dan periksa apakah margin desain masih memadai.</p>
+  <p>Celah udara berpenampang $A=4\times 10^{-4}\ \text{m}^2$ dilewati fluks $\Phi=0{,}72$ mWb. Hitung kerapatan fluks $B$ dan status saturasinya. <em>Kunci singkat:</em> $B=1{,}8$ T (sudah memasuki daerah saturasi kuat).</p>
 
   <h4>Batas Cakupan</h4>
   <p>Tidak membahas paduan kobalt-besi mahal khusus dirgantara.</p>
@@ -126,7 +126,7 @@
   <p>1. Evaluasi induktansi pada posisi terbuka ($x$ besar, $L$ kecil) dan tertutup ($x$ kecil, $L$ besar); 2. Hitung energi tersimpan $W_m = \frac{1}{2} L I^2$; 3. Gunakan nilai energi untuk sizing rangkaian snubber/flyback.</p>
 
   <h4>Contoh &amp; latihan</h4>
-  <p>Solenoid memiliki induktansi $L=40$ mH saat tertutup dengan arus $I=1{,}5$ A. Hitung energi magnet yang harus dilepas saat sakelar dibuka. <em>Kunci singkat:</em> $W_m = 0{,}5 \times 0{,}04 \times 2{,}25 = 0{,}045$ J ($45$ mJ). <strong>Latihan mandiri:</strong> Evaluasi ulang kasus di atas apabila beban utama meningkat 20% dan periksa apakah margin desain masih memadai.</p>
+  <p>Solenoid memiliki induktansi $L=40$ mH saat tertutup dengan arus $I=1{,}5$ A. Hitung energi magnet yang harus dilepas saat sakelar dibuka. <em>Kunci singkat:</em> $W_m = 0{,}5 \times 0{,}04 \times 2{,}25 = 0{,}045$ J ($45$ mJ).</p>
 
   <h4>Batas Cakupan</h4>
   <p>Tidak mencakup rugi arus eddy pada inti masif.</p>
@@ -158,7 +158,7 @@
   <p>1. Untuk celah datar paralel, hitung gaya langsung dari $B^2 A / (2\mu_0)$; 2. Periksa arah gaya selalu menarik celah menuju posisi reluktansi minimum; 3. Evaluasi lonjakan gaya tajam tepat sebelum plunger menempel.</p>
 
   <h4>Contoh &amp; latihan</h4>
-  <p>Elektromagnet memiliki luas kutub $A=5\times 10^{-4}\ \text{m}^2$ dan kerapatan fluks $B=1{,}0$ T (dengan $\mu_0=4\pi\times 10^{-7}$ H/m). Hitung gaya tarik teoretis. <em>Kunci singkat:</em> $F \approx 198{,}9$ N. <strong>Latihan mandiri:</strong> Evaluasi ulang kasus di atas apabila beban utama meningkat 20% dan periksa apakah margin desain masih memadai.</p>
+  <p>Elektromagnet memiliki luas kutub $A=5\times 10^{-4}\ \text{m}^2$ dan kerapatan fluks $B=1{,}0$ T (dengan $\mu_0=4\pi\times 10^{-7}$ H/m). Hitung gaya tarik teoretis. <em>Kunci singkat:</em> $F \approx 198{,}9$ N.</p>
 
   <h4>Batas Cakupan</h4>
   <p>Tidak membahas perhitungan gaya lateral akibat plunger tidak sentris.</p>
@@ -197,7 +197,7 @@
   <p>1. Plot gaya beban (pegas + gesekan + kerja) terhadap langkah $x$; 2. Tumpang tindihkan kurva gaya solenoid katalog; 3. Pastikan gaya solenoid selalu lebih besar dari gaya beban dengan margin minimal $20$–$30\%$ di titik start.</p>
 
   <h4>Contoh &amp; latihan</h4>
-  <p>Solenoid menghasilkan $45$ N pada langkah $x=2$ mm dan $9$ N pada $x=10$ mm. Apakah mampu menggerakkan katup berbeban konstan $12$ N dengan langkah penuh $10$ mm? <em>Kunci singkat:</em> Tidak mampu; pada awal langkah $10$ mm gaya hanya $9$ N ($<12$ N). <strong>Latihan mandiri:</strong> Evaluasi ulang kasus di atas apabila beban utama meningkat 20% dan periksa apakah margin desain masih memadai.</p>
+  <p>Solenoid menghasilkan $45$ N pada langkah $x=2$ mm dan $9$ N pada $x=10$ mm. Apakah mampu menggerakkan katup berbeban konstan $12$ N dengan langkah penuh $10$ mm? <em>Kunci singkat:</em> Tidak mampu; pada awal langkah $10$ mm gaya hanya $9$ N ($<12$ N).</p>
 
   <h4>Batas Cakupan</h4>
   <p>Tidak mencakup perancangan geometri kutub tirus (conical pole) khusus.</p>
@@ -229,7 +229,7 @@
   <p>1. Identifikasi arah kerja mekanik (menarik beban atau mendorong lewat pin ekstensi); 2. Pilih rangka tubular untuk gaya tertinggi per volume atau lingkungan berdebu; 3. Berikan pemandu eksternal agar pin dorong tidak menekuk.</p>
 
   <h4>Contoh &amp; latihan</h4>
-  <p>Mesin sortir memerlukan gaya tarik $25$ N dalam ruang silinder sempit dan lingkungan berserbuk kertas. Tipe rangka mana yang optimal? <em>Kunci singkat:</em> Solenoid tubular (efisiensi fluks tinggi dan koil lebih terlindungi dari debu). <strong>Latihan mandiri:</strong> Evaluasi ulang kasus di atas apabila beban utama meningkat 20% dan periksa apakah margin desain masih memadai.</p>
+  <p>Mesin sortir memerlukan gaya tarik $25$ N dalam ruang silinder sempit dan lingkungan berserbuk kertas. Tipe rangka mana yang optimal? <em>Kunci singkat:</em> Solenoid tubular (efisiensi fluks tinggi dan koil lebih terlindungi dari debu).</p>
 
   <h4>Batas Cakupan</h4>
   <p>Tidak membahas solenoid putar (rotary solenoid) sudut khusus.</p>
@@ -261,7 +261,7 @@
   <p>1. Berikan pulsa singkat untuk memindahkan plunger ke posisi kerja; 2. Balik polaritas pulsa (atau aktifkan kumparan reset) untuk melepas; 3. Verifikasi daya tahan gaya magnet permanen terhadap getaran kejut.</p>
 
   <h4>Contoh &amp; latihan</h4>
-  <p>Katup irigasi bertenaga surya harus tetap terbuka 4 jam per hari. Mengapa solenoid latching jauh unggul dibanding solenoid biasa? <em>Kunci singkat:</em> Hanya menarik daya sesaat saat transisi (pulsa puluhan ms), lalu daya tahan kontinu $0$ W. <strong>Latihan mandiri:</strong> Evaluasi ulang kasus di atas apabila beban utama meningkat 20% dan periksa apakah margin desain masih memadai.</p>
+  <p>Katup irigasi bertenaga surya harus tetap terbuka 4 jam per hari. Mengapa solenoid latching jauh unggul dibanding solenoid biasa? <em>Kunci singkat:</em> Hanya menarik daya sesaat saat transisi (pulsa puluhan ms), lalu daya tahan kontinu $0$ W.</p>
 
   <h4>Batas Cakupan</h4>
   <p>Tidak membahas sirkuit jembatan-H pembalik polaritas tegangan rendah.</p>
@@ -293,7 +293,7 @@
   <p>1. Kendalikan arus (bukan tegangan) dengan driver PWM tertutup; 2. Tambahkan sedikit sinyal dither (50–200 Hz) untuk meminimalkan gesekan statis dan histeresis; 3. Kalibrasi kurva arus terhadap gaya/tekanan aktual.</p>
 
   <h4>Contoh &amp; latihan</h4>
-  <p>Katup hidrolik proporsional mengalami histeresis posisi saat tekanan dinaikkan lalu diturunkan. Teknik sinyal apa yang efektif memperkecil efek ini? <em>Kunci singkat:</em> Injeksi sinyal dither berfrekuensi rendah dan kendali arus loop tertutup. <strong>Latihan mandiri:</strong> Evaluasi ulang kasus di atas apabila beban utama meningkat 20% dan periksa apakah margin desain masih memadai.</p>
+  <p>Katup hidrolik proporsional mengalami histeresis posisi saat tekanan dinaikkan lalu diturunkan. Teknik sinyal apa yang efektif memperkecil efek ini? <em>Kunci singkat:</em> Injeksi sinyal dither berfrekuensi rendah dan kendali arus loop tertutup.</p>
 
   <h4>Batas Cakupan</h4>
   <p>Tidak mencakup perancangan loop kompensasi fluida katup servo-proporsional penuh.</p>
@@ -325,7 +325,7 @@
   <p>1. Gunakan tegangan awal tinggi (over-excitation) untuk mempercepat pull-in; 2. Pilih rangkaian pelepas cepat (Zener/TVS) agar fluks runtuh segera; 3. Hindari dioda flyback lambat jika kecepatan drop-out sangat kritis.</p>
 
   <h4>Contoh &amp; latihan</h4>
-  <p>Mesin sortir menyortir 10 benda/detik (siklus 100 ms). Jika pull-in 18 ms dan drop-out akibat dioda flyback murni menjadi 45 ms, nilai apakah siklus aman? <em>Kunci singkat:</em> Waktu total 63 ms meninggalkan margin terlalu tipis; ganti flyback dengan Zener/TVS untuk memangkas drop-out. <strong>Latihan mandiri:</strong> Evaluasi ulang kasus di atas apabila beban utama meningkat 20% dan periksa apakah margin desain masih memadai.</p>
+  <p>Mesin sortir menyortir 10 benda/detik (siklus 100 ms). Jika pull-in 18 ms dan drop-out akibat dioda flyback murni menjadi 45 ms, nilai apakah siklus aman? <em>Kunci singkat:</em> Waktu total 63 ms meninggalkan margin terlalu tipis; ganti flyback dengan Zener/TVS untuk memangkas drop-out.</p>
 
   <h4>Batas Cakupan</h4>
   <p>Tidak membahas dinamika tumbukan akhir (end-stop bouncing) tingkat mikrodetik.</p>
@@ -364,7 +364,7 @@
   <p>1. Ukur atau cek arus minimum untuk menarik beban dari celah maksimum; 2. Turunkan tegangan/arus ke level holding setelah plunger dipastikan duduk rapat; 3. Sisakan margin aman agar getaran mesin tidak melepaskan plunger.</p>
 
   <h4>Contoh &amp; latihan</h4>
-  <p>Solenoid 24 V beresistansi $12\ \Omega$ menarik daya pull-in $48$ W. Jika tegangan diturunkan ke holding $12$ V ($50\%$ duty PWM), hitung daya tahan rata-rata. <em>Kunci singkat:</em> $P_{\text{hold}} = 12^2 / 12 = 12$ W (penghematan panas $75\%$). <strong>Latihan mandiri:</strong> Evaluasi ulang kasus di atas apabila beban utama meningkat 20% dan periksa apakah margin desain masih memadai.</p>
+  <p>Solenoid 24 V beresistansi $12\ \Omega$ menarik daya pull-in $48$ W. Jika tegangan diturunkan ke holding $12$ V ($50\%$ duty PWM), hitung daya tahan rata-rata. <em>Kunci singkat:</em> $P_{\text{hold}} = 12^2 / 12 = 12$ W (penghematan panas $75\%$).</p>
 
   <h4>Batas Cakupan</h4>
   <p>Tidak mencakup perancangan kumparan ganda mekanik (pull & hold coil internal).</p>
@@ -387,7 +387,7 @@
   <p>Pembaca mampu merancang urutan waktu pulsa penuh lalu modulasi PWM untuk mengurangi panas koil.</p>
 
   <h4>Poin bahasan</h4>
-  <ul><li>Parameter dan landasan fisik: Driver economizer memberi duty cycle $100\%$ selama $t_{\text{pull}}$ (umumnya 50–300 ms) lalu beralih ke PWM frekuensi tinggi (mis.</li><li>Urutan evaluasi: tetapkan $t_{\text{pull}}$ sebesar $2$–$3\times$ waktu tutup terburuk.</li><li>Batasan desain dan mitigasi: pilih frekuensi PWM cukup tinggi agar riak arus kecil dan tak berisik.</li></ul>
+  <ul><li>Parameter dan landasan fisik: Driver economizer memberi duty cycle $100\%$ selama $t_{\text{pull}}$ (umumnya 50–300 ms) lalu beralih ke PWM frekuensi tinggi (mis. 1–20 kHz).</li><li>Urutan evaluasi: tetapkan $t_{\text{pull}}$ sebesar $2$–$3\times$ waktu tutup terburuk.</li><li>Batasan desain dan mitigasi: pilih frekuensi PWM cukup tinggi agar riak arus kecil dan tak berisik.</li></ul>
 
   <h4>Definisi &amp; notasi</h4>
   <p>Driver economizer memberi duty cycle $100\%$ selama $t_{\text{pull}}$ (umumnya 50–300 ms) lalu beralih ke PWM frekuensi tinggi (mis. 1–20 kHz).</p>
@@ -396,7 +396,7 @@
   <p>1. Tetapkan $t_{\text{pull}}$ sebesar $2$–$3\times$ waktu tutup terburuk; 2. Pilih frekuensi PWM cukup tinggi agar riak arus kecil dan tak berisik; 3. Pastikan dioda freewheeling terpasang agar arus mengalir mulus selama jeda PWM off.</p>
 
   <h4>Contoh &amp; latihan</h4>
-  <p>Solenoid memiliki waktu tutup maksimum 40 ms pada tegangan rendah. Berapa durasi $t_{\text{pull}}$ aman yang disarankan sebelum PWM turun ke duty 40%? <em>Kunci singkat:</em> Sekitar $100$–$120$ ms. <strong>Latihan mandiri:</strong> Evaluasi ulang kasus di atas apabila beban utama meningkat 20% dan periksa apakah margin desain masih memadai.</p>
+  <p>Solenoid memiliki waktu tutup maksimum 40 ms pada tegangan rendah. Berapa durasi $t_{\text{pull}}$ aman yang disarankan sebelum PWM turun ke duty 40%? <em>Kunci singkat:</em> Sekitar $100$–$120$ ms.</p>
 
   <h4>Batas Cakupan</h4>
   <p>Tidak mencakup desain skematik ASIC driver peak-and-hold spesifik vendor.</p>
@@ -428,7 +428,7 @@
   <p>1. Hitung resistor seri $R_s$ untuk menghasilkan arus holding target; 2. Pilih kapasitor $C$ dengan konstanta waktu $\tau = (R_{\text{coil}} \parallel R_s) C$ yang mencakup waktu tarik; 3. Pastikan rating daya resistor memadai untuk disipasi kontinu.</p>
 
   <h4>Contoh &amp; latihan</h4>
-  <p>Solenoid $R_{\text{coil}}=20\ \Omega$ diberi resistor seri $R_s=20\ \Omega$ pada suplai 24 V. Hitung arus holding dan daya yang dibuang pada resistor seri. <em>Kunci singkat:</em> $I_{\text{hold}}=0{,}6$ A; $P_{R_s}=7{,}2$ W. <strong>Latihan mandiri:</strong> Evaluasi ulang kasus di atas apabila beban utama meningkat 20% dan periksa apakah margin desain masih memadai.</p>
+  <p>Solenoid $R_{\text{coil}}=20\ \Omega$ diberi resistor seri $R_s=20\ \Omega$ pada suplai 24 V. Hitung arus holding dan daya yang dibuang pada resistor seri. <em>Kunci singkat:</em> $I_{\text{hold}}=0{,}6$ A; $P_{R_s}=7{,}2$ W.</p>
 
   <h4>Batas Cakupan</h4>
   <p>Tidak membahas economizer kontaktor AC dengan kontak bantu pemutus otomatis.</p>
@@ -460,7 +460,7 @@
   <p>1. Periksa batas tegangan isolasi kawat email dan perlindungan driver; 2. Batasi durasi pulsa ketat agar energi $I^2Rt$ tidak merusak koil; 3. Segera kembalikan ke arus holding setelah langkah tuntas.</p>
 
   <h4>Contoh &amp; latihan</h4>
-  <p>Solenoid 12 V dijalankan dengan pulsa over-excitation 24 V selama 20 ms lalu turun ke PWM holding 8 V ekuivalen. Apa manfaat utamanya? <em>Kunci singkat:</em> Gaya awal dan laju naik arus meningkat tajam sehingga aktuasi jauh lebih cepat tanpa overheat. <strong>Latihan mandiri:</strong> Evaluasi ulang kasus di atas apabila beban utama meningkat 20% dan periksa apakah margin desain masih memadai.</p>
+  <p>Solenoid 12 V dijalankan dengan pulsa over-excitation 24 V selama 20 ms lalu turun ke PWM holding 8 V ekuivalen. Apa manfaat utamanya? <em>Kunci singkat:</em> Gaya awal dan laju naik arus meningkat tajam sehingga aktuasi jauh lebih cepat tanpa overheat.</p>
 
   <h4>Batas Cakupan</h4>
   <p>Tidak mencakup perancangan konverter boost internal driver.</p>
@@ -492,7 +492,7 @@
   <p>1. Rekam arus kumparan memakai resistor shunt saat penyalaan pertama; 2. Identifikasi titik minimum lokal (dip) sesaat sebelum arus naik kembali ke mantap; 3. Gunakan titik tersebut untuk memastikan aktuasi berhasil atau memicu PWM holding.</p>
 
   <h4>Contoh &amp; latihan</h4>
-  <p>Mengapa cekungan arus pada osiloskop menjadi bukti andal bahwa plunger solenoid benar-benar bergerak dan tidak macet? <em>Kunci singkat:</em> Karena hanya gerak plunger yang mengubah induktansi $dL/dt$ dan memunculkan gaya gerak listrik balik. <strong>Latihan mandiri:</strong> Evaluasi ulang kasus di atas apabila beban utama meningkat 20% dan periksa apakah margin desain masih memadai.</p>
+  <p>Rangkaian pendeteksi memeriksa penurunan arus $\Delta I \ge 15\%$ dalam jendela *timeout* 35 ms setelah pulsa aktif untuk memicu peralihan ke PWM holding. Apa tindakan kontrol jika $\Delta I$ tidak tercapai hingga 35 ms? <em>Kunci singkat:</em> Tandai *fault* aktuasi macet dan hentikan siklus alih-alih menurunkan ke arus *holding*.</p>
 
   <h4>Batas Cakupan</h4>
   <p>Tidak mencakup pemrosesan sinyal digital FFT untuk deteksi keausan plunger.</p>
@@ -531,7 +531,7 @@
   <p>1. Catat durasi aktif $t_{\text{ON}}$ dan jeda mati $t_{\text{OFF}}$; 2. Hitung rasio $D$; 3. Pastikan $t_{\text{ON}} \le t_{\text{ON,max}}$ katalog agar suhu tidak melampaui kelas isolasi sebelum jeda pendinginan tiba.</p>
 
   <h4>Contoh &amp; latihan</h4>
-  <p>Solenoid menyala 5 detik lalu mati 15 detik secara berulang. Hitung persentase duty cycle dan bandingkan dengan kasus menyala 500 detik lalu mati 1.500 detik. <em>Kunci singkat:</em> Keduanya $D=25\%$, tetapi kasus 500 detik dapat overheat jika melampaui $t_{\text{ON,max}}$ katalog. <strong>Latihan mandiri:</strong> Evaluasi ulang kasus di atas apabila beban utama meningkat 20% dan periksa apakah margin desain masih memadai.</p>
+  <p>Solenoid menyala 5 detik lalu mati 15 detik secara berulang. Hitung persentase duty cycle dan bandingkan dengan kasus menyala 500 detik lalu mati 1.500 detik. <em>Kunci singkat:</em> Keduanya $D=25\%$, tetapi kasus 500 detik dapat overheat jika melampaui $t_{\text{ON,max}}$ katalog.</p>
 
   <h4>Batas Cakupan</h4>
   <p>Tidak membahas perhitungan konveksi paksa kipas terpisah untuk solenoid.</p>
@@ -563,7 +563,7 @@
   <p>1. Hitung resistansi panas pada suhu kerja maksimum (mis. $100^\circ\text{C}$); 2. Evaluasi arus panas $I_{\text{panas}} = V / R(T)$; 3. Cek bahwa gaya tarik pada kondisi panas dan tegangan suplai minimum ($-10\%$) tetap memadai.</p>
 
   <h4>Contoh &amp; latihan</h4>
-  <p>Kumparan tembaga memiliki $R_{20}=10\ \Omega$ pada $20^\circ\text{C}$. Hitung resistansi dan arusnya pada catu 24 V ketika suhu koil naik menjadi $100^\circ\text{C}$. <em>Kunci singkat:</em> $R_{100}\approx 13{,}14\ \Omega$; arus turun dari $2{,}4$ A menjadi $1{,}83$ A. <strong>Latihan mandiri:</strong> Evaluasi ulang kasus di atas apabila beban utama meningkat 20% dan periksa apakah margin desain masih memadai.</p>
+  <p>Kumparan tembaga memiliki $R_{20}=10\ \Omega$ pada $20^\circ\text{C}$. Hitung resistansi dan arusnya pada catu 24 V ketika suhu koil naik menjadi $100^\circ\text{C}$. <em>Kunci singkat:</em> $R_{100}\approx 13{,}14\ \Omega$; arus turun dari $2{,}4$ A menjadi $1{,}83$ A.</p>
 
   <h4>Batas Cakupan</h4>
   <p>Tidak mencakup perubahan koefisien resistivitas untuk kawat aluminium.</p>
@@ -595,7 +595,7 @@
   <p>1. Periksa syarat heatsink pada lembar data vendor; 2. Gunakan pelat logam rata dengan kontak termal baik untuk solenoid duty tinggi; 3. Terapkan derating daya bila dipasang menggantung di udara bebas atau penutup plastik.</p>
 
   <h4>Contoh &amp; latihan</h4>
-  <p>Solenoid duty 100% yang diuji katalog di atas pelat baja tebal dipasang pada braket akrilik. Apa dampaknya terhadap suhu koil? <em>Kunci singkat:</em> Pembuangan panas konduksi hilang sehingga suhu lilitan naik drastis melebihi spesifikasi. <strong>Latihan mandiri:</strong> Evaluasi ulang kasus di atas apabila beban utama meningkat 20% dan periksa apakah margin desain masih memadai.</p>
+  <p>Solenoid duty 100% yang diuji katalog di atas pelat baja tebal dipasang pada braket akrilik. Apa dampaknya terhadap suhu koil? <em>Kunci singkat:</em> Pembuangan panas konduksi hilang sehingga suhu lilitan naik drastis melebihi spesifikasi.</p>
 
   <h4>Batas Cakupan</h4>
   <p>Tidak mencakup simulasi CFD konveksi udara dalam panel tertutup.</p>
@@ -627,7 +627,7 @@
   <p>1. Tempatkan sensor sedekat mungkin dengan sisi luar kumparan; 2. Pilih ambang suhu sedikit di bawah batas kelas isolasi (B $130^\circ\text{C}$, F $155^\circ\text{C}$); 3. Hubungkan sinyal sensor ke rangkaian interlok PLC untuk alarm.</p>
 
   <h4>Contoh &amp; latihan</h4>
-  <p>Pada solenoid pengunci pintu yang rentan gagal melepas akibat kotoran, proteksi murah mana yang mencegah lelehnya rumah plastik saat koil macet? <em>Kunci singkat:</em> Sekering termal (thermal cutoff) atau termistor PTC seri. <strong>Latihan mandiri:</strong> Evaluasi ulang kasus di atas apabila beban utama meningkat 20% dan periksa apakah margin desain masih memadai.</p>
+  <p>Pada solenoid pengunci pintu yang rentan gagal melepas akibat kotoran, proteksi murah mana yang mencegah lelehnya rumah plastik saat koil macet? <em>Kunci singkat:</em> Sekering termal (thermal cutoff) atau termistor PTC seri.</p>
 
   <h4>Batas Cakupan</h4>
   <p>Tidak mencakup pengujian suhu ruang iklim laboratorium.</p>
@@ -659,7 +659,7 @@
   <p>1. Pecah satu siklus penuh menjadi segmen aktif puncak, tahan, dan mati; 2. Hitung energi joule tiap segmen ($P_i t_i$); 3. Bagi total energi dengan periode siklus $T_{\text{siklus}}$ dan beri margin suhu ambien.</p>
 
   <h4>Contoh &amp; latihan</h4>
-  <p>Dalam siklus 10 s, solenoid menyerap 40 W selama 0,2 s (pull), 8 W selama 4,8 s (hold), dan 0 W selama 5,0 s (off). Hitung daya rata-rata termal. <em>Kunci singkat:</em> $P_{\text{avg}} = (8 + 38{,}4 + 0)/10 = 4{,}64$ W. <strong>Latihan mandiri:</strong> Evaluasi ulang kasus di atas apabila beban utama meningkat 20% dan periksa apakah margin desain masih memadai.</p>
+  <p>Dalam siklus 10 s, solenoid menyerap 40 W selama 0,2 s (pull), 8 W selama 4,8 s (hold), dan 0 W selama 5,0 s (off). Hitung daya rata-rata termal. <em>Kunci singkat:</em> $P_{\text{avg}} = (8 + 38{,}4 + 0)/10 = 4{,}64$ W.</p>
 
   <h4>Batas Cakupan</h4>
   <p>Tidak membahas dinamika suhu transien jika durasi istirahat berjam-jam.</p>
@@ -698,7 +698,7 @@
   <p>1. Hitung energi magnet tersimpan $W_m = \frac{1}{2} L I^2$; 2. Pastikan selalu ada jalur alternatif bagi arus kumparan saat sakelar terbuka; 3. Letakkan komponen peredam sedekat mungkin dengan terminal solenoid.</p>
 
   <h4>Contoh &amp; latihan</h4>
-  <p>Solenoid $L=20$ mH dengan $I=1$ A diputus paksa dalam $\Delta t=10\ \mu$s tanpa peredam. Perkirakan lonjakan tegangan ideal rata-rata. <em>Kunci singkat:</em> $|V_L| \approx 0{,}02 \times 1 / 10^{-5} = 2.000$ V. <strong>Latihan mandiri:</strong> Evaluasi ulang kasus di atas apabila beban utama meningkat 20% dan periksa apakah margin desain masih memadai.</p>
+  <p>Solenoid $L=20$ mH dengan $I=1$ A diputus paksa dalam $\Delta t=10\ \mu$s tanpa peredam. Perkirakan lonjakan tegangan ideal rata-rata. <em>Kunci singkat:</em> $|V_L| \approx 0{,}02 \times 1 / 10^{-5} = 2.000$ V.</p>
 
   <h4>Batas Cakupan</h4>
   <p>Tidak membahas kapasitansi parasit antar-lilitan secara rinci.</p>
@@ -730,7 +730,7 @@
   <p>1. Pilih dioda dengan arus maju puncak $I_F \ge I_{\text{sol}}$ dan tegangan balik $V_R \ge 2 V_{\text{bus}}$; 2. Pasang katoda ke sisi positif suplai; 3. Gunakan hanya pada beban yang tidak menuntut waktu lepas ultra-cepat.</p>
 
   <h4>Contoh &amp; latihan</h4>
-  <p>Jika katoda dan anoda dioda flyback terpasang terbalik paralel pada solenoid DC 24 V, apa yang langsung terjadi saat daya dinyalakan? <em>Kunci singkat:</em> Terjadi hubung singkat langsung ke catu daya yang membakar dioda atau sakelar. <strong>Latihan mandiri:</strong> Evaluasi ulang kasus di atas apabila beban utama meningkat 20% dan periksa apakah margin desain masih memadai.</p>
+  <p>Jika katoda dan anoda dioda flyback terpasang terbalik paralel pada solenoid DC 24 V, apa yang langsung terjadi saat daya dinyalakan? <em>Kunci singkat:</em> Terjadi hubung singkat langsung ke catu daya yang membakar dioda atau sakelar.</p>
 
   <h4>Batas Cakupan</h4>
   <p>Tidak mencakup perancangan driver high-side terintegrasi.</p>
@@ -762,7 +762,7 @@
   <p>1. Pilih $V_Z$ agar tegangan total $V_{\text{sup}} + V_Z$ masih di bawah rating aman MOSFET/transistor; 2. Pasang dioda biasa seri dengan Zener (atau pakai TVS dua arah) agar arus tak bocor saat ON; 3. Verifikasi daya pulsa TVS terhadap energi $W_m$ dan frekuensi switching.</p>
 
   <h4>Contoh &amp; latihan</h4>
-  <p>Solenoid 24 V memakai MOSFET 100 V dan dioda Zener 36 V seri dengan dioda biasa. Hitung tegangan drain puncak dan perbandingan kecepatan lepas kasar terhadap dioda biasa (0,7 V). <em>Kunci singkat:</em> $V_{\text{drain}} \approx 60{,}7$ V (aman); peluruhan jauh lebih cepat (~50× tegangan clamp). <strong>Latihan mandiri:</strong> Evaluasi ulang kasus di atas apabila beban utama meningkat 20% dan periksa apakah margin desain masih memadai.</p>
+  <p>Solenoid 24 V memakai MOSFET 100 V dan dioda Zener 36 V seri dengan dioda biasa. Hitung tegangan drain puncak dan perbandingan kecepatan lepas kasar terhadap dioda biasa (0,7 V). <em>Kunci singkat:</em> $V_{\text{drain}} \approx 60{,}7$ V (aman); peluruhan jauh lebih cepat (~50× tegangan clamp).</p>
 
   <h4>Batas Cakupan</h4>
   <p>Tidak membahas perhitungan impedansi termal TVS pada repetisi ratusan kHz.</p>
@@ -794,7 +794,7 @@
   <p>1. Untuk MOV, pilih tegangan kerja kontinu AC sedikit di atas tegangan saluran maksimum (mis. 275 V AC untuk jala-jala 230 V); 2. Untuk RC snubber, pasang kapasitor kelas X2/Y2 seri resistor flameproof; 3. Waspadai arus bocor kecil RC snubber yang bisa menahan relay sangat sensitif.</p>
 
   <h4>Contoh &amp; latihan</h4>
-  <p>Sebuah kontaktor 230 V AC diberi snubber RC. Risiko apa yang harus diperiksa bila digunakan bersama solid-state relay (SSR) berdaya kecil? <em>Kunci singkat:</em> Arus bocor kapasitor RC (plus snubber internal SSR) bisa membuat koil kecil gagal lepas. <strong>Latihan mandiri:</strong> Evaluasi ulang kasus di atas apabila beban utama meningkat 20% dan periksa apakah margin desain masih memadai.</p>
+  <p>Sebuah kontaktor 230 V AC diberi snubber RC. Risiko apa yang harus diperiksa bila digunakan bersama solid-state relay (SSR) berdaya kecil? <em>Kunci singkat:</em> Arus bocor kapasitor RC (plus snubber internal SSR) bisa membuat koil kecil gagal lepas.</p>
 
   <h4>Batas Cakupan</h4>
   <p>Tidak mencakup pengujian surja petir IEC 61000-4-5 penuh.</p>
@@ -826,7 +826,7 @@
   <p>1. Pasang modul penekan (dioda/RC/MOV) langsung di terminal bodi solenoid atau soket DIN; 2. Pilin pasangan kabel daya koil; 3. Pisahkan jalur kabel solenoid dari jalur sensor analog dan komunikasi.</p>
 
   <h4>Contoh &amp; latihan</h4>
-  <p>Teknisi memasang dioda flyback di dalam kabinet PLC sejauh 8 m dari katup solenoid. Mengapa gangguan masih muncul pada sensor dekat katup? <em>Kunci singkat:</em> Induktansi dan radiasi kabel 8 m tetap memancarkan lonjakan transien saat diputus. <strong>Latihan mandiri:</strong> Evaluasi ulang kasus di atas apabila beban utama meningkat 20% dan periksa apakah margin desain masih memadai.</p>
+  <p>Teknisi memasang dioda flyback di dalam kabinet PLC sejauh 8 m dari katup solenoid. Mengapa gangguan masih muncul pada sensor dekat katup? <em>Kunci singkat:</em> Induktansi dan radiasi kabel 8 m tetap memancarkan lonjakan transien saat diputus.</p>
 
   <h4>Batas Cakupan</h4>
   <p>Tidak mencakup pengujian emisi radiasi ruang semi-anechoic.</p>
@@ -865,7 +865,7 @@
   <p>1. Ukur atau cek rating inrush VA dan sealed VA pada katalog kontaktor/solenoid; 2. Pastikan ukuran trafo kendali sanggup menanggung lonjakan inrush; 3. Jangan pernah membiarkan plunger AC macet terbuka.</p>
 
   <h4>Contoh &amp; latihan</h4>
-  <p>Solenoid AC memiliki resistansi $R=20\ \Omega$, induktansi terbuka $L_1=0{,}1$ H, dan tertutup $L_2=0{,}8$ H pada $50$ Hz. Hitung rasio impedansi tertutup terhadap terbuka. <em>Kunci singkat:</em> $Z_1\approx 37{,}2\ \Omega$; $Z_2\approx 252{,}1\ \Omega$ (rasio $\approx 6{,}8\times$). <strong>Latihan mandiri:</strong> Evaluasi ulang kasus di atas apabila beban utama meningkat 20% dan periksa apakah margin desain masih memadai.</p>
+  <p>Solenoid AC memiliki resistansi $R=20\ \Omega$, induktansi terbuka $L_1=0{,}1$ H, dan tertutup $L_2=0{,}8$ H pada $50$ Hz. Hitung rasio impedansi tertutup terhadap terbuka. <em>Kunci singkat:</em> $Z_1\approx 37{,}2\ \Omega$; $Z_2\approx 252{,}1\ \Omega$ (rasio $\approx 6{,}8\times$).</p>
 
   <h4>Batas Cakupan</h4>
   <p>Tidak membahas perhitungan faktor daya sesaat koil AC.</p>
@@ -897,7 +897,7 @@
   <p>1. Pastikan mekanisme bebas dari serpihan logam atau beban melebihi gaya tarik; 2. Hindari jatuh tegangan ekstrem yang membuat solenoid mendengung tanpa menutup rapat; 3. Gunakan sekering cepat atau pelindung termal koil.</p>
 
   <h4>Contoh &amp; latihan</h4>
-  <p>Mengapa solenoid AC 230 V terbakar dalam hitungan menit saat kotoran mengganjal plunger 3 mm sebelum menutup? <em>Kunci singkat:</em> Celah udara menjaga impedansi $L$ tetap rendah sehingga arus inrush besar terus mengalir. <strong>Latihan mandiri:</strong> Evaluasi ulang kasus di atas apabila beban utama meningkat 20% dan periksa apakah margin desain masih memadai.</p>
+  <p>Mengapa solenoid AC 230 V terbakar dalam hitungan menit saat kotoran mengganjal plunger 3 mm sebelum menutup? <em>Kunci singkat:</em> Celah udara menjaga impedansi $L$ tetap rendah sehingga arus inrush besar terus mengalir.</p>
 
   <h4>Batas Cakupan</h4>
   <p>Tidak mencakup prosedur uji ketahanan mekanik jutaan siklus.</p>
@@ -929,7 +929,7 @@
   <p>1. Periksa kondisi cincin tembaga/kuningan kecil di wajah kutub inti laminasi; 2. Bersihkan permukaan kutub dari karat dan oli lengket; 3. Jika dengung keras muncul pada solenoid lama, periksa retaknya shading coil.</p>
 
   <h4>Contoh &amp; latihan</h4>
-  <p>Pada jala-jala listrik 50 Hz, berapa frekuensi denyutan getaran mekanik apabila cincin shading coil solenoid AC putus? <em>Kunci singkat:</em> $2 \times 50 = 100$ Hz (mendengung keras). <strong>Latihan mandiri:</strong> Evaluasi ulang kasus di atas apabila beban utama meningkat 20% dan periksa apakah margin desain masih memadai.</p>
+  <p>Pada jala-jala listrik 50 Hz, berapa frekuensi denyutan getaran mekanik apabila cincin shading coil solenoid AC putus? <em>Kunci singkat:</em> $2 \times 50 = 100$ Hz (mendengung keras).</p>
 
   <h4>Batas Cakupan</h4>
   <p>Tidak mencakup desain dimensi resistansi optimal cincin tembaga.</p>
@@ -961,7 +961,7 @@
   <p>1. Gunakan inti laminasi tipis terisolasi untuk solenoid AC guna menghindari panas inti; 2. Gunakan inti pejal atau besi lunak murah untuk DC murni; 3. Waspadai korosi antar-lapisan laminasi pada area lembap.</p>
 
   <h4>Contoh &amp; latihan</h4>
-  <p>Apa akibatnya jika sebuah koil AC 230 V dipasang pada bodi inti baja pejal bekas solenoid DC? <em>Kunci singkat:</em> Arus eddy masif cepat memanaskan inti besi hingga merusak isolasi koil dan mengurangi gaya tarik. <strong>Latihan mandiri:</strong> Evaluasi ulang kasus di atas apabila beban utama meningkat 20% dan periksa apakah margin desain masih memadai.</p>
+  <p>Apa akibatnya jika sebuah koil AC 230 V dipasang pada bodi inti baja pejal bekas solenoid DC? <em>Kunci singkat:</em> Arus eddy masif cepat memanaskan inti besi hingga merusak isolasi koil dan mengurangi gaya tarik.</p>
 
   <h4>Batas Cakupan</h4>
   <p>Tidak membahas material ferit lunak untuk frekuensi kHz.</p>
@@ -993,7 +993,7 @@
   <p>1. Utamakan 24 V DC untuk aktuator mesin kecil-menengah demi keselamatan teknisi dan kompatibilitas PLC; 2. Perhitungkan jatuh tegangan kabel jika jarak sangat jauh; 3. Gunakan koil AC 110/230 V hanya bila catu DC tidak efisien atau jarak sangat panjang.</p>
 
   <h4>Contoh &amp; latihan</h4>
-  <p>Mesin pengemas baru memakai PLC 24 V DC dan 12 katup solenoid dalam area kompak. Jenis koil mana yang paling rasional? <em>Kunci singkat:</em> 24 V DC dengan penekan flyback/TVS (bebas dengung, aman disentuh, dan tahan macet). <strong>Latihan mandiri:</strong> Evaluasi ulang kasus di atas apabila beban utama meningkat 20% dan periksa apakah margin desain masih memadai.</p>
+  <p>Mesin pengemas baru memakai PLC 24 V DC dan 12 katup solenoid dalam area kompak. Jenis koil mana yang paling rasional? <em>Kunci singkat:</em> 24 V DC dengan penekan flyback/TVS (bebas dengung, aman disentuh, dan tahan macet).</p>
 
   <h4>Batas Cakupan</h4>
   <p>Tidak mencakup sistem jembatan penyearah internal pada koil AC-rectified.</p>
@@ -1032,7 +1032,7 @@
   <p>1. Pilih lead screw untuk biaya rendah, kecepatan lambat, dan kemampuan mengunci diri; 2. Pilih ball screw untuk efisiensi tinggi, siklus cepat, dan presisi posisi; 3. Wajib tambahkan rem pada sumbu vertikal ball screw.</p>
 
   <h4>Contoh &amp; latihan</h4>
-  <p>Aktuator vertikal mengangkat 500 N memakai ball screw ($\eta=0{,}90$) vs lead screw ($\eta=0{,}40$). Manakah yang akan jatuh sendiri saat daya motor mati? <em>Kunci singkat:</em> Ball screw pasti jatuh sendiri (back-drivable); lead screw umumnya menahan beban (periksa sudut lead dan gesekan). <strong>Latihan mandiri:</strong> Evaluasi ulang kasus di atas apabila beban utama meningkat 20% dan periksa apakah margin desain masih memadai.</p>
+  <p>Aktuator vertikal mengangkat 500 N memakai ball screw ($\eta=0{,}90$) vs lead screw ($\eta=0{,}40$). Manakah yang akan jatuh sendiri saat daya motor mati? <em>Kunci singkat:</em> Ball screw pasti jatuh sendiri (back-drivable); lead screw umumnya menahan beban (periksa sudut lead dan gesekan).</p>
 
   <h4>Batas Cakupan</h4>
   <p>Tidak mencakup manufaktur penguliran presisi kelas C0–C7.</p>
@@ -1064,7 +1064,7 @@
   <p>1. Tentukan gaya dorong puncak $F$ dan kecepatan linier $v$; 2. Pilih pitch ulir $p_s$ dan rasio gearbox $i$; 3. Hitung torsi motor $T$ dan daya listrik masukan.</p>
 
   <h4>Contoh &amp; latihan</h4>
-  <p>Aktuator linier mendorong $F=1.500$ N pada kecepatan $v=0{,}05$ m/s dengan ball screw $p_s=0{,}005$ m dan $\eta=0{,}85$ (tanpa gearbox). Hitung torsi dan putaran motor. <em>Kunci singkat:</em> $n=600$ rpm; $T\approx 1{,}40$ N·m. <strong>Latihan mandiri:</strong> Evaluasi ulang kasus di atas apabila beban utama meningkat 20% dan periksa apakah margin desain masih memadai.</p>
+  <p>Aktuator linier mendorong $F=1.500$ N pada kecepatan $v=0{,}05$ m/s dengan ball screw $p_s=0{,}005$ m dan $\eta=0{,}85$ (tanpa gearbox). Hitung torsi dan putaran motor. <em>Kunci singkat:</em> $n=600$ rpm; $T\approx 1{,}40$ N·m.</p>
 
   <h4>Batas Cakupan</h4>
   <p>Tidak membahas perhitungan gesekan seal batang anti-air IP66.</p>
@@ -1087,7 +1087,7 @@
   <p>Pembaca mampu memverifikasi bahwa gaya tekan tidak menekuk batang ulir panjang saat langkah penuh.</p>
 
   <h4>Poin bahasan</h4>
-  <ul><li>Parameter dan landasan fisik: Beban kritis Euler $F_{\text{cr}} = \frac{\pi^2 E I}{(K L)^2}$ dengan $I = \pi d_r^4 / 64$ ($d_r$ diameter akar ulir) dan faktor $K$ tergantung tumpuan ujung.</li><li>Urutan evaluasi: ambil panjang tekan maksimum $L$ saat aktuator memanjang penuh.</li><li>Batasan desain dan mitigasi: tentukan faktor ujung $K$ (2,0 fixed-free.</li></ul>
+  <ul><li>Parameter dan landasan fisik: Beban kritis Euler $F_{\text{cr}} = \frac{\pi^2 E I}{(K L)^2}$ dengan $I = \pi d_r^4 / 64$ ($d_r$ diameter akar ulir) dan faktor $K$ tergantung tumpuan ujung.</li><li>Urutan evaluasi: ambil panjang tekan maksimum $L$ saat aktuator memanjang penuh.</li><li>Batasan desain dan mitigasi: tentukan faktor ujung $K$ (2,0 fixed-free; 1,0 pinned-pinned; 0,5 fixed-fixed).</li></ul>
 
   <h4>Definisi &amp; notasi</h4>
   <p>Beban kritis Euler $F_{\text{cr}} = \frac{\pi^2 E I}{(K L)^2}$ dengan $I = \pi d_r^4 / 64$ ($d_r$ diameter akar ulir) dan faktor $K$ tergantung tumpuan ujung.</p>
@@ -1096,7 +1096,7 @@
   <p>1. Ambil panjang tekan maksimum $L$ saat aktuator memanjang penuh; 2. Tentukan faktor ujung $K$ (2,0 fixed-free; 1,0 pinned-pinned; 0,5 fixed-fixed); 3. Pastikan gaya kerja maksimum jauh di bawah $F_{\text{cr}}$ (faktor keamanan minimal $2$–$3$).</p>
 
   <h4>Contoh &amp; latihan</h4>
-  <p>Batang baja ($E=200$ GPa) berdiameter akar $d_r=16$ mm ($I\approx 3{,}22\times 10^{-9}\ \text{m}^4$) sepanjang $L=1{,}0$ m dengan tumpuan pinned-pinned ($K=1{,}0$). Hitung beban tekuk kritis Euler. <em>Kunci singkat:</em> $F_{\text{cr}}=\pi^2 (2\times 10^{11})(3{,}22\times 10^{-9})/1^2 \approx 6.356$ N (beban aman $SF=3$: $\approx 2.119$ N). <strong>Latihan mandiri:</strong> Evaluasi ulang kasus di atas apabila beban utama meningkat 20% dan periksa apakah margin desain masih memadai.</p>
+  <p>Batang baja ($E=200$ GPa) berdiameter akar $d_r=16$ mm ($I\approx 3{,}22\times 10^{-9}\ \text{m}^4$) sepanjang $L=1{,}0$ m dengan tumpuan pinned-pinned ($K=1{,}0$). Hitung beban tekuk kritis Euler. <em>Kunci singkat:</em> $F_{\text{cr}}=\pi^2 (2\times 10^{11})(3{,}22\times 10^{-9})/1^2 \approx 6.356$ N (beban aman $SF=3$: $\approx 2.119$ N).</p>
 
   <h4>Batas Cakupan</h4>
   <p>Tidak mencakup analisis tekuk non-linier Johnson untuk kolom sangat pendek.</p>
@@ -1128,7 +1128,7 @@
   <p>1. Evaluasi panjang bebas ulir di antara kedua bantalan penyangga; 2. Gunakan dukungan fixed-supported atau fixed-fixed untuk menaikkan $n_{\text{cr}}$; 3. Naikkan pitch ulir atau diameter jika putaran masih mendekati batas.</p>
 
   <h4>Contoh &amp; latihan</h4>
-  <p>Jika ulir fixed-supported memiliki $n_{\text{cr}}=3.200$ rpm pada panjang $L=1{,}0$ m, hitung $n_{\text{cr}}$ baru dan batas aman $0{,}8\,n_{\text{cr}}$ jika panjang diperbesar menjadi $L=1{,}25$ m. <em>Kunci singkat:</em> $n_{\text{cr}}=3.200/(1{,}25)^2=2.048$ rpm; batas aman $1.638$ rpm. <strong>Latihan mandiri:</strong> Evaluasi ulang kasus di atas apabila beban utama meningkat 20% dan periksa apakah margin desain masih memadai.</p>
+  <p>Jika ulir fixed-supported memiliki $n_{\text{cr}}=3.200$ rpm pada panjang $L=1{,}0$ m, hitung $n_{\text{cr}}$ baru dan batas aman $0{,}8\,n_{\text{cr}}$ jika panjang diperbesar menjadi $L=1{,}25$ m. <em>Kunci singkat:</em> $n_{\text{cr}}=3.200/(1{,}25)^2=2.048$ rpm; batas aman $1.638$ rpm.</p>
 
   <h4>Batas Cakupan</h4>
   <p>Tidak membahas mekanisme mur berputar (rotating nut) khusus langkah sangat panjang.</p>
@@ -1160,7 +1160,7 @@
   <p>1. Hitung beban aksial ekivalen kubik $F_m$ dari profil langkah; 2. Masukkan rating dinamis $C_a$ katalog ke rumus $L_{10}$; 3. Konversi juta putaran ke jam atau tahun operasi mesin.</p>
 
   <h4>Contoh &amp; latihan</h4>
-  <p>Ball screw berating $C_a=10$ kN menerima beban aksial konstan $F_m=5$ kN. Hitung umur pakai nominal dalam jumlah putaran. <em>Kunci singkat:</em> $L_{10} = (10/5)^3 \times 10^6 = 8\times 10^6$ putaran. <strong>Latihan mandiri:</strong> Evaluasi ulang kasus di atas apabila beban utama meningkat 20% dan periksa apakah margin desain masih memadai.</p>
+  <p>Ball screw berating $C_a=10$ kN menerima beban aksial konstan $F_m=5$ kN. Hitung umur pakai nominal dalam jumlah putaran. <em>Kunci singkat:</em> $L_{10} = (10/5)^3 \times 10^6 = 8\times 10^6$ putaran.</p>
 
   <h4>Batas Cakupan</h4>
   <p>Tidak mencakup faktor pelumasan terkontaminasi debu keras.</p>
@@ -1199,7 +1199,7 @@
   <p>1. Verifikasi bahwa rem adalah tipe spring-applied (power-off) untuk fungsi keselamatan; 2. Jangan memakai rem power-on (clutch-brake) sebagai penahan beban gravitasi; 3. Cek apakah rem dirancang hanya untuk menahan (holding) atau pengereman dinamis (emergency stop).</p>
 
   <h4>Contoh &amp; latihan</h4>
-  <p>Mengapa rem elektromagnetik tipe power-on dilarang sebagai pengaman utama poros lift atau gantry vertikal? <em>Kunci singkat:</em> Saat listrik padam atau kabel putus, rem tidak mendapat daya sehingga gagal mengunci dan beban jatuh bebas. <strong>Latihan mandiri:</strong> Evaluasi ulang kasus di atas apabila beban utama meningkat 20% dan periksa apakah margin desain masih memadai.</p>
+  <p>Mengapa rem elektromagnetik tipe power-on dilarang sebagai pengaman utama poros lift atau gantry vertikal? <em>Kunci singkat:</em> Saat listrik padam atau kabel putus, rem tidak mendapat daya sehingga gagal mengunci dan beban jatuh bebas.</p>
 
   <h4>Batas Cakupan</h4>
   <p>Tidak mencakup rem hidrolik cakram besar untuk turbin angin.</p>
@@ -1231,7 +1231,7 @@
   <p>1. Hitung torsi statis terburuk yang harus ditahan (termasuk beban lebih yang mungkin terjadi); 2. Hitung torsi henti dinamis dari energi kinetik dan target waktu berhenti; 3. Pilih rem dengan margin terhadap keausan dan suhu panas.</p>
 
   <h4>Contoh &amp; latihan</h4>
-  <p>Sumbu vertikal menimbulkan torsi gravitasi statis $T_L=12$ N·m. Dengan faktor keamanan $SF=2{,}0$, tentukan torsi holding minimum rem. <em>Kunci singkat:</em> $T_{\text{brake,min}} = 24$ N·m. <strong>Latihan mandiri:</strong> Evaluasi ulang kasus di atas apabila beban utama meningkat 20% dan periksa apakah margin desain masih memadai.</p>
+  <p>Sumbu vertikal menimbulkan torsi gravitasi statis $T_L=12$ N·m. Dengan faktor keamanan $SF=2{,}0$, tentukan torsi holding minimum rem. <em>Kunci singkat:</em> $T_{\text{brake,min}} = 24$ N·m.</p>
 
   <h4>Batas Cakupan</h4>
   <p>Tidak mencakup pengujian torsi koefisien gesek basah akibat kebocoran oli.</p>
@@ -1263,7 +1263,7 @@
   <p>1. Hitung energi kinetik total pada kecepatan puncak; 2. Bandingkan $E_b$ terhadap batas energi satu kali henti ($W_{\text{max}}$) katalog; 3. Cek laju pembuangan energi rata-rata per jam ($P_{\text{avg}}$) jika pengereman sering terjadi.</p>
 
   <h4>Contoh &amp; latihan</h4>
-  <p>Inersia $J=0{,}10$ kg·m² pada putaran $\omega=150$ rad/s dihentikan penuh oleh rem tanpa beban luar. Hitung energi panas yang diserap kampas. <em>Kunci singkat:</em> $E_b = 0{,}5\times 0{,}10\times 150^2 = 1.125$ J. <strong>Latihan mandiri:</strong> Evaluasi ulang kasus di atas apabila beban utama meningkat 20% dan periksa apakah margin desain masih memadai.</p>
+  <p>Inersia $J=0{,}10$ kg·m² pada putaran $\omega=150$ rad/s dihentikan penuh oleh rem tanpa beban luar. Hitung energi panas yang diserap kampas. <em>Kunci singkat:</em> $E_b = 0{,}5\times 0{,}10\times 150^2 = 1.125$ J.</p>
 
   <h4>Batas Cakupan</h4>
   <p>Tidak mencakup analisis deformasi termal cakram besi cor.</p>
@@ -1295,7 +1295,7 @@
   <p>1. Ukur celah udara secara berkala dengan feeler gauge; 2. Bandingkan terhadap rentang $x_{g,\text{nom}}$ hingga $x_{g,\text{max}}$ pabrik; 3. Atur baut pengunci celah sesuai manual dan uji pelepasan pada tegangan rendah.</p>
 
   <h4>Contoh &amp; latihan</h4>
-  <p>Rem baru bekerja normal tetapi setelah setahun gagal membuka saat suhu panel panas. Apa pemeriksaan mekanik pertama yang wajib dilakukan? <em>Kunci singkat:</em> Ukur celah udara (air gap) apakah sudah melebar melewati batas maksimum akibat keausan kampas. <strong>Latihan mandiri:</strong> Evaluasi ulang kasus di atas apabila beban utama meningkat 20% dan periksa apakah margin desain masih memadai.</p>
+  <p>Rem baru bekerja normal tetapi setelah setahun gagal membuka saat suhu panel panas. Apa pemeriksaan mekanik pertama yang wajib dilakukan? <em>Kunci singkat:</em> Ukur celah udara (air gap) apakah sudah melebar melewati batas maksimum akibat keausan kampas.</p>
 
   <h4>Batas Cakupan</h4>
   <p>Tidak mencakup sistem rem auto-adjuster hidrolik khusus.</p>
@@ -1327,7 +1327,7 @@
   <p>1. Program penundaan buka rem (50–200 ms) setelah servo-ON menghasilkan torsi tahan; 2. Program penundaan matikan servo (100–300 ms) setelah perintah tutup rem; 3. Pasang peredam TVS/Zener pada koil rem untuk mempercepat penutupan saat e-stop.</p>
 
   <h4>Contoh &amp; latihan</h4>
-  <p>Mesin pick-and-place vertikal selalu melorot 2 mm sesaat setelah tombol start ditekan. Urutan kontrol mana yang salah? <em>Kunci singkat:</em> Rem dibuka terlalu cepat sebelum loop posisi servo-ON aktif membangun torsi penahan gravitasi. <strong>Latihan mandiri:</strong> Evaluasi ulang kasus di atas apabila beban utama meningkat 20% dan periksa apakah margin desain masih memadai.</p>
+  <p>Mesin pick-and-place vertikal selalu melorot 2 mm sesaat setelah tombol start ditekan. Urutan kontrol mana yang salah? <em>Kunci singkat:</em> Rem dibuka terlalu cepat sebelum loop posisi servo-ON aktif membangun torsi penahan gravitasi.</p>
 
   <h4>Batas Cakupan</h4>
   <p>Tidak membahas penguncian dua saluran rem keselamatan ganda lift manusia.</p>
@@ -1366,7 +1366,7 @@
   <p>1. Cocokkan torsi statis dan dinamis kopling terhadap puncak start beban; 2. Evaluasi energi selip $E_{\text{slip}} = \frac{1}{2} J_L \omega^2$ setiap kali kopling menyambung; 3. Gunakan pasangan clutch-brake jika butuh berhenti-jalan cepat.</p>
 
   <h4>Contoh &amp; latihan</h4>
-  <p>Poros motor terus berputar 1.200 rpm dan kopling menghubungkan beban $J_L=0{,}02$ kg·m² dari diam. Hitung energi panas selip tiap penyambungan. <em>Kunci singkat:</em> $\omega\approx 125{,}7$ rad/s; $E_{\text{slip}}\approx 158$ J. <strong>Latihan mandiri:</strong> Evaluasi ulang kasus di atas apabila beban utama meningkat 20% dan periksa apakah margin desain masih memadai.</p>
+  <p>Poros motor terus berputar 1.200 rpm dan kopling menghubungkan beban $J_L=0{,}02$ kg·m² dari diam. Hitung energi panas selip tiap penyambungan. <em>Kunci singkat:</em> $\omega\approx 125{,}7$ rad/s; $E_{\text{slip}}\approx 158$ J.</p>
 
   <h4>Batas Cakupan</h4>
   <p>Tidak membahas kopling arus eddy atau magnetic particle clutch.</p>
@@ -1398,7 +1398,7 @@
   <p>1. Identifikasi sifat beban dan frekuensi pensaklaran per jam; 2. Jangan memakai rating AC-1 yang tampak besar untuk memutus motor induksi AC-3; 3. Periksa kurva umur elektrik (electrical life) katalog.</p>
 
   <h4>Contoh &amp; latihan</h4>
-  <p>Kontaktor memiliki rating $I_e=40$ A (AC-1) namun hanya $25$ A (AC-3). Berapa arus nominal motor induksi tiga fasa maksimum yang aman dikendalikannya? <em>Kunci singkat:</em> $25$ A (mengacu pada kategori AC-3). <strong>Latihan mandiri:</strong> Evaluasi ulang kasus di atas apabila beban utama meningkat 20% dan periksa apakah margin desain masih memadai.</p>
+  <p>Kontaktor memiliki rating $I_e=40$ A (AC-1) namun hanya $25$ A (AC-3). Berapa arus nominal motor induksi tiga fasa maksimum yang aman dikendalikannya? <em>Kunci singkat:</em> $25$ A (mengacu pada kategori AC-3).</p>
 
   <h4>Batas Cakupan</h4>
   <p>Tidak membahas kategori pemakaian switching kapasitor AC-6b.</p>
@@ -1430,7 +1430,7 @@
   <p>1. Pastikan kapasitas pemutusan dan ukuran kontaktor memadai; 2. Gunakan kontaktor berkontak terpandu paksa (mechanically linked / mirror contact) pada rangkaian keselamatan; 3. Pantau kontak bantu NC untuk mendeteksi kegagalan buka.</p>
 
   <h4>Contoh &amp; latihan</h4>
-  <p>Pada rangkaian pengaman mesin, mengapa kontak bantu NC (mirror contact) kontaktor wajib diumpankan balik ke relay keselamatan? <em>Kunci singkat:</em> Untuk mendeteksi apakah kontak daya utama mengelas tertutup sebelum mengizinkan siklus berikutnya dimulai. <strong>Latihan mandiri:</strong> Evaluasi ulang kasus di atas apabila beban utama meningkat 20% dan periksa apakah margin desain masih memadai.</p>
+  <p>Pada rangkaian pengaman mesin, mengapa kontak bantu NC (mirror contact) kontaktor wajib diumpankan balik ke relay keselamatan? <em>Kunci singkat:</em> Untuk mendeteksi apakah kontak daya utama mengelas tertutup sebelum mengizinkan siklus berikutnya dimulai.</p>
 
   <h4>Batas Cakupan</h4>
   <p>Tidak mencakup perancangan ruang pemadam busur api (arc chute) tegangan menengah.</p>
@@ -1462,7 +1462,7 @@
   <p>1. Pasang kontaktor K1 dan K2 seri pada jalur daya; 2. Masukkan kontak bantu NC K1 dan K2 secara seri ke jalur umpan balik (EDM) relay keselamatan; 3. Lakukan uji fungsional berkala.</p>
 
   <h4>Contoh &amp; latihan</h4>
-  <p>Jika kontak utama K1 tiba-tiba mengelas saat K2 berfungsi normal, apa yang terjadi pada motor dan tombol start berikutnya? <em>Kunci singkat:</em> K2 tetap memutus daya sehingga motor mati, dan umpan balik NC K1 mencegah sistem reset/restart. <strong>Latihan mandiri:</strong> Evaluasi ulang kasus di atas apabila beban utama meningkat 20% dan periksa apakah margin desain masih memadai.</p>
+  <p>Jika kontak utama K1 tiba-tiba mengelas saat K2 berfungsi normal, apa yang terjadi pada motor dan tombol start berikutnya? <em>Kunci singkat:</em> K2 tetap memutus daya sehingga motor mati, dan umpan balik NC K1 mencegah sistem reset/restart.</p>
 
   <h4>Batas Cakupan</h4>
   <p>Tidak membahas perhitungan statistik MTTFd dan DCavg lengkap.</p>
@@ -1494,7 +1494,7 @@
   <p>1. Pastikan material selubung memiliki resistivitas tinggi agar rugi arus eddy rendah; 2. Beri margin torsi pull-out minimal $1{,}5\times$ torsi puncak pompa; 3. Lindungi terhadap panas berlebih yang bisa mendemagnetisasi magnet.</p>
 
   <h4>Contoh &amp; latihan</h4>
-  <p>Pompa kimia korosif melarang adanya kebocoran seal mekanik sedikit pun. Arsitektur kopling mana yang memberikan isolasi fluida 100%? <em>Kunci singkat:</em> Kopling magnetik sinkron non-kontak (sealless magnetic drive). <strong>Latihan mandiri:</strong> Evaluasi ulang kasus di atas apabila beban utama meningkat 20% dan periksa apakah margin desain masih memadai.</p>
+  <p>Pompa kimia korosif melarang adanya kebocoran seal mekanik sedikit pun. Arsitektur kopling mana yang memberikan isolasi fluida 100%? <em>Kunci singkat:</em> Kopling magnetik sinkron non-kontak (sealless magnetic drive).</p>
 
   <h4>Batas Cakupan</h4>
   <p>Tidak mencakup perhitungan aliran pendingin celah magnet dalam pompa sentrifugal.</p>
@@ -1533,7 +1533,7 @@
   <p>1. Gambar kebutuhan pensaklaran beban (memutus satu jalur atau membalik polaritas); 2. Pastikan rating arus kontak sesuai jenis beban (AC resistif vs DC induktif); 3. Hindari menghubungkan dua sumber beda tegangan di satu badan relay kecil.</p>
 
   <h4>Contoh &amp; latihan</h4>
-  <p>Untuk membalik arah gerak aktuator linier DC 24 V menggunakan dua relay kecil, susunan kontak mana yang dipakai? <em>Kunci singkat:</em> Dua relay SPDT (membentuk jembatan-H sederhana) atau satu DPDT bersama relay daya. <strong>Latihan mandiri:</strong> Evaluasi ulang kasus di atas apabila beban utama meningkat 20% dan periksa apakah margin desain masih memadai.</p>
+  <p>Untuk membalik arah gerak aktuator linier DC 24 V menggunakan dua relay kecil, susunan kontak mana yang dipakai? <em>Kunci singkat:</em> Dua relay SPDT (membentuk jembatan-H sederhana) atau satu DPDT bersama relay daya.</p>
 
   <h4>Batas Cakupan</h4>
   <p>Tidak mencakup perancangan relay tegangan tinggi di gardu distribusi.</p>
@@ -1565,7 +1565,7 @@
   <p>1. Cek kurva pemutusan beban DC pada lembar data relay (bukan hanya angka 10 A / 250 V AC); 2. Tambahkan dioda flyback atau TVS di beban DC induktif; 3. Evaluasi penggunaan solid-state relay (MOSFET) untuk pensaklaran sangat sering.</p>
 
   <h4>Contoh &amp; latihan</h4>
-  <p>Relay berating 10 A / 250 V AC biasanya hanya sanggup memutus arus DC induktif berapa pada 24–30 V DC tanpa peredam? <em>Kunci singkat:</em> Jauh lebih kecil (sering hanya 1–3 A pada beban induktif L/R tinggi). <strong>Latihan mandiri:</strong> Evaluasi ulang kasus di atas apabila beban utama meningkat 20% dan periksa apakah margin desain masih memadai.</p>
+  <p>Relay berating 10 A / 250 V AC biasanya hanya sanggup memutus arus DC induktif berapa pada 24–30 V DC tanpa peredam? <em>Kunci singkat:</em> Jauh lebih kecil (sering hanya 1–3 A pada beban induktif L/R tinggi).</p>
 
   <h4>Batas Cakupan</h4>
   <p>Tidak membahas relay DC dengan magnet peniup busur api (blowout magnet) khusus EV.</p>
@@ -1597,7 +1597,7 @@
   <p>1. Cocokkan polaritas NPN (sink) atau PNP (source) modul PLC; 2. Gunakan relay antarmuka dengan modul dioda flyback dan LED indikator terpasang; 3. Periksa total arus maksimum satu grup (common) modul output PLC.</p>
 
   <h4>Contoh &amp; latihan</h4>
-  <p>Kartu PLC 8-kanal mendukung total 2 A per grup dan tiap relay antarmuka menarik 20 mA. Apakah aman jika kedelapan relay aktif bersamaan? <em>Kunci singkat:</em> Total arus $160$ mA ($0{,}16$ A), sangat aman di bawah batas 2 A. <strong>Latihan mandiri:</strong> Evaluasi ulang kasus di atas apabila beban utama meningkat 20% dan periksa apakah margin desain masih memadai.</p>
+  <p>Kartu PLC 8-kanal mendukung total 2 A per grup dan tiap relay antarmuka menarik 20 mA. Apakah aman jika kedelapan relay aktif bersamaan? <em>Kunci singkat:</em> Total arus $160$ mA ($0{,}16$ A), sangat aman di bawah batas 2 A.</p>
 
   <h4>Batas Cakupan</h4>
   <p>Tidak membahas isolasi optokopler internal kartu I/O PLC.</p>
@@ -1620,7 +1620,7 @@
   <p>Pembaca mampu membandingkan umur siklus, panas konduksi, dan kebisingan antar-dua teknologi sakelar.</p>
 
   <h4>Poin bahasan</h4>
-  <ul><li>Parameter dan landasan fisik: SSR tidak memiliki bagian bergerak (jutaan siklus, tanpa bunyi), namun memiliki jatuh tegangan maju (mis.</li><li>Urutan evaluasi: pilih SSR untuk siklus sangat tinggi ($>10$ juta operasi) atau area bebas percikan.</li><li>Batasan desain dan mitigasi: hitung panas $P = V_f \cdot I$ dan pasang heatsink memadai.</li></ul>
+  <ul><li>Parameter dan landasan fisik: SSR tidak memiliki bagian bergerak (jutaan siklus, tanpa bunyi), namun memiliki jatuh tegangan maju (mis. 1–1,5 V) yang menimbulkan panas.</li><li>Urutan evaluasi: pilih SSR untuk siklus sangat tinggi ($>10$ juta operasi) atau area bebas percikan.</li><li>Batasan desain dan mitigasi: hitung panas $P = V_f \cdot I$ dan pasang heatsink memadai.</li></ul>
 
   <h4>Definisi &amp; notasi</h4>
   <p>SSR tidak memiliki bagian bergerak (jutaan siklus, tanpa bunyi), namun memiliki jatuh tegangan maju (mis. 1–1,5 V) yang menimbulkan panas.</p>
@@ -1629,7 +1629,7 @@
   <p>1. Pilih SSR untuk siklus sangat tinggi ($>10$ juta operasi) atau area bebas percikan; 2. Hitung panas $P = V_f \cdot I$ dan pasang heatsink memadai; 3. Pilih tipe random-fire untuk beban induktif tertentu atau zero-cross untuk resistif.</p>
 
   <h4>Contoh &amp; latihan</h4>
-  <p>SSR AC menjatuhkan tegangan $1{,}2$ V pada arus beban $10$ A. Hitung daya panas yang harus dibuang heatsink SSR. <em>Kunci singkat:</em> $P = 1{,}2 \times 10 = 12$ W. <strong>Latihan mandiri:</strong> Evaluasi ulang kasus di atas apabila beban utama meningkat 20% dan periksa apakah margin desain masih memadai.</p>
+  <p>SSR AC menjatuhkan tegangan $1{,}2$ V pada arus beban $10$ A. Hitung daya panas yang harus dibuang heatsink SSR. <em>Kunci singkat:</em> $P = 1{,}2 \times 10 = 12$ W.</p>
 
   <h4>Batas Cakupan</h4>
   <p>Tidak mencakup perancangan heatsink sirip ekstrusi CFD.</p>
@@ -1661,7 +1661,7 @@
   <p>1. Gunakan relay keselamatan bersertifikat untuk sirkuit e-stop dan pintu pelindung; 2. Pastikan saluran ganda dipantau silang (cross-monitoring); 3. Hubungkan tombol reset manual dengan syarat tidak terjadi restart otomatis saat daya kembali.</p>
 
   <h4>Contoh &amp; latihan</h4>
-  <p>Apa kegunaan utama mekanisme pengikat mekanis antar-kontak NO dan NC pada relay keselamatan mesin? <em>Kunci singkat:</em> Jika salah satu kontak NO mengelas, kontak NC pasangannya dipaksa tetap terbuka sehingga alarm langsung terdeteksi. <strong>Latihan mandiri:</strong> Evaluasi ulang kasus di atas apabila beban utama meningkat 20% dan periksa apakah margin desain masih memadai.</p>
+  <p>Apa kegunaan utama mekanisme pengikat mekanis antar-kontak NO dan NC pada relay keselamatan mesin? <em>Kunci singkat:</em> Jika salah satu kontak NO mengelas, kontak NC pasangannya dipaksa tetap terbuka sehingga alarm langsung terdeteksi.</p>
 
   <h4>Batas Cakupan</h4>
   <p>Tidak mencakup pemrograman penuh PLC keselamatan (Safety PLC).</p>
@@ -1700,7 +1700,7 @@
   <p>1. Gunakan low-side untuk papan PCB kompak internal; 2. Gunakan smart high-side switch untuk aktuator di luar panel yang kabelnya rentan terjepit rangka logam; 3. Pastikan proteksi hubung singkat dan arus lebih aktif.</p>
 
   <h4>Contoh &amp; latihan</h4>
-  <p>Kabel katup solenoid di lengan robot terjepit dan menyentuh rangka logam ground. Apa risikonya jika solenoid memakai low-side switch? <em>Kunci singkat:</em> Sisi rendah langsung terhubung ke ground sehingga solenoid aktif tak terkendali. <strong>Latihan mandiri:</strong> Evaluasi ulang kasus di atas apabila beban utama meningkat 20% dan periksa apakah margin desain masih memadai.</p>
+  <p>Kabel katup solenoid di lengan robot terjepit dan menyentuh rangka logam ground. Apa risikonya jika solenoid memakai low-side switch? <em>Kunci singkat:</em> Sisi rendah langsung terhubung ke ground sehingga solenoid aktif tak terkendali.</p>
 
   <h4>Batas Cakupan</h4>
   <p>Tidak mencakup desain sirkuit bootstrap gate driver diskrit frekuensi MHz.</p>
@@ -1732,7 +1732,7 @@
   <p>1. Pilih rating $V_{DS} \ge 2 \times V_{\text{sup}}$ (atau di atas tegangan clamp TVS); 2. Cek $R_{DS(\text{on})}$ pada suhu tinggi, bukan hanya $25^\circ\text{C}$; 3. Evaluasi kenaikan suhu junction $T_J = T_A + P_{\text{tot}} R_{\theta JA}$.</p>
 
   <h4>Contoh &amp; latihan</h4>
-  <p>MOSFET mengalirkan arus $I=5$ A dengan $R_{DS(\text{on}),\text{panas}}=0{,}04\ \Omega$. Hitung rugi konduksi saat ON penuh. <em>Kunci singkat:</em> $P_{\text{cond}} = 25 \times 0{,}04 = 1{,}0$ W. <strong>Latihan mandiri:</strong> Evaluasi ulang kasus di atas apabila beban utama meningkat 20% dan periksa apakah margin desain masih memadai.</p>
+  <p>MOSFET mengalirkan arus $I=5$ A dengan $R_{DS(\text{on}),\text{panas}}=0{,}04\ \Omega$. Hitung rugi konduksi saat ON penuh. <em>Kunci singkat:</em> $P_{\text{cond}} = 25 \times 0{,}04 = 1{,}0$ W.</p>
 
   <h4>Batas Cakupan</h4>
   <p>Tidak mencakup rugi switching transien MHz untuk catu daya mode sakelar.</p>
@@ -1764,7 +1764,7 @@
   <p>1. Sisipkan jeda waktu mati (dead-time) sebelum membalik pasangan sakelar atas-bawah; 2. Gunakan mode dynamic braking (kedua sakelar bawah ON) untuk menghentikan motor DC aktuator dengan cepat; 3. Lindungi bus suplai dari lonjakan arus regeneratif.</p>
 
   <h4>Contoh &amp; latihan</h4>
-  <p>Aktuator linier 24 V ditarik turun beban berat saat berhenti. Mengapa mengaktifkan kedua sisi bawah jembatan-H memperpendek jarak luncur henti? <em>Kunci singkat:</em> Menghubung-singkat terminal motor lewat jalur resistansi rendah sehingga arus EMF balik menghasilkan torsi pengereman. <strong>Latihan mandiri:</strong> Evaluasi ulang kasus di atas apabila beban utama meningkat 20% dan periksa apakah margin desain masih memadai.</p>
+  <p>Aktuator linier 24 V ditarik turun beban berat saat berhenti. Mengapa mengaktifkan kedua sisi bawah jembatan-H memperpendek jarak luncur henti? <em>Kunci singkat:</em> Menghubung-singkat terminal motor lewat jalur resistansi rendah sehingga arus EMF balik menghasilkan torsi pengereman.</p>
 
   <h4>Batas Cakupan</h4>
   <p>Tidak membahas penggerak motor stepper bipola dengan dua jembatan-H penuh.</p>
@@ -1796,7 +1796,7 @@
   <p>1. Ukur arus melalui resistor shunt atau sensor arus Hall; 2. Tetapkan ambang trip sedikit di atas arus dorong maksimum normal; 3. Tambahkan filter jeda singkat (100–200 ms) agar lonjakan arus start awal tidak memicu trip palsu.</p>
 
   <h4>Contoh &amp; latihan</h4>
-  <p>Aktuator linier menarik arus kerja 3 A dan arus start sesaat 6 A selama 50 ms, namun arus macet mencapai 12 A. Berapa ambang dan jeda proteksi stall yang rasional? <em>Kunci singkat:</em> Ambang sekitar 7–8 A dengan penundaan 150–250 ms. <strong>Latihan mandiri:</strong> Evaluasi ulang kasus di atas apabila beban utama meningkat 20% dan periksa apakah margin desain masih memadai.</p>
+  <p>Aktuator linier menarik arus kerja 3 A dan arus start sesaat 6 A selama 50 ms, namun arus macet mencapai 12 A. Berapa ambang dan jeda proteksi stall yang rasional? <em>Kunci singkat:</em> Ambang sekitar 7–8 A dengan penundaan 150–250 ms.</p>
 
   <h4>Batas Cakupan</h4>
   <p>Tidak membahas kontrol gaya adaptif berbasis umpan balik load cell.</p>
@@ -1828,7 +1828,7 @@
   <p>1. Pasang TVS satu/dua arah di bus masukan 24 V untuk meredam surja suplai; 2. Gunakan proteksi polaritas terbalik berbasis MOSFET untuk arus di atas beberapa ampere; 3. Tambahkan sekering resettable (PPTC) atau fuse blade di jalur masuk.</p>
 
   <h4>Contoh &amp; latihan</h4>
-  <p>Jika modul aktuator menarik 10 A kontinu, bandingkan rugi daya proteksi polaritas memakai dioda Schottky ($V_f=0{,}5$ V) vs MOSFET ($R=0{,}01\ \Omega$). <em>Kunci singkat:</em> Dioda membuang $5{,}0$ W; MOSFET hanya $1{,}0$ W. <strong>Latihan mandiri:</strong> Evaluasi ulang kasus di atas apabila beban utama meningkat 20% dan periksa apakah margin desain masih memadai.</p>
+  <p>Jika modul aktuator menarik 10 A kontinu, bandingkan rugi daya proteksi polaritas memakai dioda Schottky ($V_f=0{,}5$ V) vs MOSFET ($R=0{,}01\ \Omega$). <em>Kunci singkat:</em> Dioda membuang $5{,}0$ W; MOSFET hanya $1{,}0$ W.</p>
 
   <h4>Batas Cakupan</h4>
   <p>Tidak mencakup pengujian transien otomotif ISO 7637-2 lengkap.</p>
@@ -1867,7 +1867,7 @@
   <p>1. Pastikan sakelar batas internal disetel sebelum ujung tumbukan mekanik keras; 2. Verifikasi arus kerja tidak melebihi rating kontak mikro-switch internal; 3. Tambahkan batas luar bila butuh redundansi keselamatan.</p>
 
   <h4>Contoh &amp; latihan</h4>
-  <p>Ketika batang aktuator menekan sakelar batas keluar dan memutus arus maju, mengapa membalik polaritas tegangan tetap membuat aktuator masuk kembali? <em>Kunci singkat:</em> Dioda bypass paralel menghantarkan arus hanya pada arah polaritas sebaliknya. <strong>Latihan mandiri:</strong> Evaluasi ulang kasus di atas apabila beban utama meningkat 20% dan periksa apakah margin desain masih memadai.</p>
+  <p>Ketika batang aktuator menekan sakelar batas keluar dan memutus arus maju, mengapa membalik polaritas tegangan tetap membuat aktuator masuk kembali? <em>Kunci singkat:</em> Dioda bypass paralel menghantarkan arus hanya pada arah polaritas sebaliknya.</p>
 
   <h4>Batas Cakupan</h4>
   <p>Tidak membahas pengkabelan sakelar batas pengindera kedekatan magnetik.</p>
@@ -1899,7 +1899,7 @@
   <p>1. Gunakan tegangan referensi stabil (mis. 5 V atau 10 V) yang terisolasi dari derau motor; 2. Pilih kabel berpelindung untuk sinyal wiper tegangan rendah; 3. Saring pembacaan ADC dengan filter rata-rata bergerak ringan.</p>
 
   <h4>Contoh &amp; latihan</h4>
-  <p>Aktuator berlangkah $L=200$ mm memakai potensiometer 0–5 V. Jika tegangan wiper terbaca $3{,}25$ V, berapa posisi ekstensi batang saat ini? <em>Kunci singkat:</em> $x = 200 \times (3{,}25/5) = 130$ mm. <strong>Latihan mandiri:</strong> Evaluasi ulang kasus di atas apabila beban utama meningkat 20% dan periksa apakah margin desain masih memadai.</p>
+  <p>Aktuator berlangkah $L=200$ mm memakai potensiometer 0–5 V. Jika tegangan wiper terbaca $3{,}25$ V, berapa posisi ekstensi batang saat ini? <em>Kunci singkat:</em> $x = 200 \times (3{,}25/5) = 130$ mm.</p>
 
   <h4>Batas Cakupan</h4>
   <p>Tidak mencakup kalibrasi non-linieritas multikuadran potensiometer kawat gulung.</p>
@@ -1931,7 +1931,7 @@
   <p>1. Lakukan prosedur homing ke batas dalam setiap kali daya baru menyala; 2. Gunakan dua sensor Hall (kuadratur) bila arah gerak bisa didorong gaya luar saat diam; 3. Simpan hitungan posisi terakhir di memori non-volatil sebagai cadangan.</p>
 
   <h4>Contoh &amp; latihan</h4>
-  <p>Motor aktuator berputar 20 putaran per milimeter gerak batang dengan sensor Hall 2 pulsa/putaran. Hitung resolusi gerak linier per pulsa. <em>Kunci singkat:</em> $40$ pulsa/mm atau $0{,}025$ mm/pulsa ($25\ \mu$m). <strong>Latihan mandiri:</strong> Evaluasi ulang kasus di atas apabila beban utama meningkat 20% dan periksa apakah margin desain masih memadai.</p>
+  <p>Motor aktuator berputar 20 putaran per milimeter gerak batang dengan sensor Hall 2 pulsa/putaran. Hitung resolusi gerak linier per pulsa. <em>Kunci singkat:</em> $40$ pulsa/mm atau $0{,}025$ mm/pulsa ($25\ \mu$m).</p>
 
   <h4>Batas Cakupan</h4>
   <p>Tidak membahas protokol umpan balik serial SSI/CANopen aktuator cerdas.</p>
@@ -1963,7 +1963,7 @@
   <p>1. Pastikan bodi silinder non-magnetik (aluminium atau baja tahan karat austenitik); 2. Pasang sensor sedikit menjauh dari kabel arus tinggi motor; 3. Tambahkan resistor seri atau proteksi arus lonjakan bila dihubungkan ke beban kapasitif.</p>
 
   <h4>Contoh &amp; latihan</h4>
-  <p>Mengapa reed switch gagal mendeteksi posisi jika dipasang di luar tabung aktuator berbahan baja karbon feromagnetik? <em>Kunci singkat:</em> Dinding baja karbon membelokkan dan memerangkap fluks magnet internal sehingga medan tak sampai ke sensor. <strong>Latihan mandiri:</strong> Evaluasi ulang kasus di atas apabila beban utama meningkat 20% dan periksa apakah margin desain masih memadai.</p>
+  <p>Mengapa reed switch gagal mendeteksi posisi jika dipasang di luar tabung aktuator berbahan baja karbon feromagnetik? <em>Kunci singkat:</em> Dinding baja karbon membelokkan dan memerangkap fluks magnet internal sehingga medan tak sampai ke sensor.</p>
 
   <h4>Batas Cakupan</h4>
   <p>Tidak mencakup sensor magnetoresistif solid-state (GMR/AMR).</p>
@@ -1995,7 +1995,7 @@
   <p>1. Wajib gunakan aktuator ber-encoder Hall atau potensiometer untuk dua sumbu paralel; 2. Jalankan kontrol selisih posisi ($\Delta x = x_1 - x_2$) untuk memperlambat aktuator yang lebih cepat; 3. Tetapkan batas kesalahan maksimum agar sistem berhenti sebelum rangka bengkok.</p>
 
   <h4>Contoh &amp; latihan</h4>
-  <p>Dua aktuator linier tanpa umpan balik mengangkat tutup tangki selebar 1,5 m secara paralel. Apa risiko utama setelah puluhan siklus? <em>Kunci singkat:</em> Selisih kecepatan kecil menumpuk sehingga tutup miring, macet, dan merusak engsel atau mur aktuator. <strong>Latihan mandiri:</strong> Evaluasi ulang kasus di atas apabila beban utama meningkat 20% dan periksa apakah margin desain masih memadai.</p>
+  <p>Dua aktuator linier tanpa umpan balik mengangkat tutup tangki selebar 1,5 m secara paralel. Apa risiko utama setelah puluhan siklus? <em>Kunci singkat:</em> Selisih kecepatan kecil menumpuk sehingga tutup miring, macet, dan merusak engsel atau mur aktuator.</p>
 
   <h4>Batas Cakupan</h4>
   <p>Tidak mencakup desain mekanisme poros transmisi silang (cross-shaft) mekanik tunggal.</p>
@@ -2034,13 +2034,13 @@
   <p>1. Evaluasi apakah alat dicuci dengan steam/pressure washer atau terkena hujan tropis langsung; 2. Gunakan konektor bersegel karet dan gasket kabel yang sesuai diameter; 3. Pastikan lubang pernapasan memakai membran ePTFE agar embun tak masuk.</p>
 
   <h4>Contoh &amp; latihan</h4>
-  <p>Aktuator linier dipasang di dek kapal laut yang terkena ombak dan semprotan air asin langsung. Rating IP dan bahan casing minimum apa yang disarankan? <em>Kunci singkat:</em> Minimum IP66/IP67 dengan batang baja tahan karat 316 dan seal laut khusus. <strong>Latihan mandiri:</strong> Evaluasi ulang kasus di atas apabila beban utama meningkat 20% dan periksa apakah margin desain masih memadai.</p>
+  <p>Aktuator linier dipasang di dek kapal laut yang terkena ombak dan semprotan air asin langsung. Rating IP dan bahan casing minimum apa yang disarankan? <em>Kunci singkat:</em> Minimum IP66/IP67 dengan batang baja tahan karat 316 dan seal laut khusus.</p>
 
   <h4>Batas Cakupan</h4>
   <p>Tidak mencakup sertifikasi tahan ledakan zona 1/21 ATEX.</p>
 
   <h4>Keterkaitan</h4>
-  <p>Melanjutkan pembahasan <em>Penyelarasan dua aktuator paralel (synchronization)</em>, subbab ini menjadi fondasi langsung untuk <em>Pencegahan efek pernapasan termal dan kondensasi dalam koil</em>. <em>Sumber:</em> IEC 60529 (<em>Degrees of protection provided by enclosures (IP Code)</em>) dan ISO 20653 (<em>IP69K</em>).</p>
+  <p>Melanjutkan pembahasan <em>Penyelarasan dua aktuator paralel (synchronization)</em>, subbab ini menjadi fondasi langsung untuk <em>Pencegahan efek pernapasan termal dan kondensasi dalam koil</em>. <em>Sumber:</em> IEC 60529 (<em>Degrees of protection provided by enclosures (IP Code)</em>) dan ISO 20653 (<em>Road vehicles — Degrees of protection (IP code) — IP69K</em>).</p>
 
   <h4>Kesalahan umum</h4>
   <p>Memasang aktuator IP54 di luar ruangan hanya mengandalkan atap kecil sehingga air kondensasi masuk melalui celah kabel.</p>
@@ -2066,7 +2066,7 @@
   <p>1. Orientasikan lubang keluaran kabel menghadap ke bawah (drip loop); 2. Pilih koil yang dienkapsulasi resin penuh (potted/molded coil) untuk area sangat lembap; 3. Hindari pemasangan sumbat ventilasi tepat di sisi penampungan air.</p>
 
   <h4>Contoh &amp; latihan</h4>
-  <p>Solenoid ruang dingin tampak kedap tetapi tetap berkarat di dalam setelah enam bulan. Fenomena apa yang memicunya? <em>Kunci singkat:</em> Siklus ekspansi-kontraksi udara (breathing effect) yang menyedot uap lembap lalu mengembunkannya di dalam. <strong>Latihan mandiri:</strong> Evaluasi ulang kasus di atas apabila beban utama meningkat 20% dan periksa apakah margin desain masih memadai.</p>
+  <p>Solenoid ruang dingin tampak kedap tetapi tetap berkarat di dalam setelah enam bulan. Fenomena apa yang memicunya? <em>Kunci singkat:</em> Siklus ekspansi-kontraksi udara (breathing effect) yang menyedot uap lembap lalu mengembunkannya di dalam.</p>
 
   <h4>Batas Cakupan</h4>
   <p>Tidak membahas prosedur pengeringan oven pabrik untuk perbaikan koil basah.</p>
@@ -2098,7 +2098,7 @@
   <p>1. Cek kecocokan kimia cairan pembersih terhadap material seal (NBR, EPDM, FKM); 2. Pilih gemuk sintetik suhu rendah untuk ruang beku agar aktuator tak macet; 3. Hindari goresan mekanik pada permukaan batang mengilap.</p>
 
   <h4>Contoh &amp; latihan</h4>
-  <p>Aktuator di ruang pendingin $-25^\circ\text{C}$ menjadi sangat lambat dan sering trip arus lebih. Komponen apa yang paling mungkin menyebabkan lonjakan gesekan? <em>Kunci singkat:</em> Pelumas/gemuk standar yang mengental atau membeku di bawah suhu ratingnya. <strong>Latihan mandiri:</strong> Evaluasi ulang kasus di atas apabila beban utama meningkat 20% dan periksa apakah margin desain masih memadai.</p>
+  <p>Aktuator di ruang pendingin $-25^\circ\text{C}$ menjadi sangat lambat dan sering trip arus lebih. Komponen apa yang paling mungkin menyebabkan lonjakan gesekan? <em>Kunci singkat:</em> Pelumas/gemuk standar yang mengental atau membeku di bawah suhu ratingnya.</p>
 
   <h4>Batas Cakupan</h4>
   <p>Tidak mencakup pengujian korosi semprot garam (salt spray) ribuan jam.</p>
@@ -2130,13 +2130,13 @@
   <p>1. Ukur suhu internal boks setelah 2 jam operasi normal; 2. Kurangi duty cycle solenoid atau tambahkan kipas/ventilasi berfilter; 3. Gunakan PWM economizer untuk memangkas panas sejak dari sumbernya.</p>
 
   <h4>Contoh &amp; latihan</h4>
-  <p>Solenoid yang lolos uji pada meja laboratorium ($25^\circ\text{C}$) selalu gagal di dalam kotak IP66 plastik tertutup ($55^\circ\text{C}$). Mengapa? <em>Kunci singkat:</em> Hilangnya aliran udara konveksi dan naiknya suhu ambien lokal memangkas margin termal koil. <strong>Latihan mandiri:</strong> Evaluasi ulang kasus di atas apabila beban utama meningkat 20% dan periksa apakah margin desain masih memadai.</p>
+  <p>Solenoid yang lolos uji pada meja laboratorium ($25^\circ\text{C}$) selalu gagal di dalam kotak IP66 plastik tertutup ($55^\circ\text{C}$). Mengapa? <em>Kunci singkat:</em> Hilangnya aliran udara konveksi dan naiknya suhu ambien lokal memangkas margin termal koil.</p>
 
   <h4>Batas Cakupan</h4>
   <p>Tidak mencakup perhitungan thermal dissipation panel IEC 60890 penuh.</p>
 
   <h4>Keterkaitan</h4>
-  <p>Melanjutkan pembahasan <em>Pemilihan material batang, segel, dan pelumas tahan suhu</em>, subbab ini menjadi fondasi langsung untuk <em>Penandaan, penyegelan konektor, dan uji kebocoran</em>. <em>Sumber:</em> IEC 60529 (<em>Degrees of protection provided by enclosures (IP Code)</em>) dan ISO 20653 (<em>IP69K</em>).</p>
+  <p>Melanjutkan pembahasan <em>Pemilihan material batang, segel, dan pelumas tahan suhu</em>, subbab ini menjadi fondasi langsung untuk <em>Penandaan, penyegelan konektor, dan uji kebocoran</em>. <em>Sumber:</em> IEC 60529 (<em>Degrees of protection provided by enclosures (IP Code)</em>) dan ISO 20653 (<em>Road vehicles — Degrees of protection (IP code) — IP69K</em>).</p>
 
   <h4>Kesalahan umum</h4>
   <p>Mengabaikan panas buangan dari power supply dan relay lain yang berbagi kotak yang sama dengan solenoid.</p>
@@ -2162,7 +2162,7 @@
   <p>1. Pilih diameter gland kabel yang tepat sesuai spesifikasi luar kabel; 2. Pasang tutup buta (blanking plug) pada semua port tak terpakai; 3. Lakukan uji visual dan percikan ringan pasca-instalasi.</p>
 
   <h4>Contoh &amp; latihan</h4>
-  <p>Mengapa kabel datar (flat cable) tidak boleh dimasukkan ke cable gland bundar standar pada boks solenoid area basah? <em>Kunci singkat:</em> Celah sisi datar mencegah karet gland menjepit rapat sehingga air mudah merembes masuk. <strong>Latihan mandiri:</strong> Evaluasi ulang kasus di atas apabila beban utama meningkat 20% dan periksa apakah margin desain masih memadai.</p>
+  <p>Mengapa kabel datar (flat cable) tidak boleh dimasukkan ke cable gland bundar standar pada boks solenoid area basah? <em>Kunci singkat:</em> Celah sisi datar mencegah karet gland menjepit rapat sehingga air mudah merembes masuk.</p>
 
   <h4>Batas Cakupan</h4>
   <p>Tidak mencakup uji perendaman bertekanan pabrik bersertifikat.</p>
@@ -2201,7 +2201,7 @@
   <p>1. Catat arus, tegangan terminal saat ON, dan suhu bodi pada kondisi gagal; 2. Bandingkan gaya aktual panas-tegangan rendah terhadap gaya beban terukur; 3. Dokumentasikan dampak downtime produksi per jam.</p>
 
   <h4>Contoh &amp; latihan</h4>
-  <p>Mesin gagal mengunci 18 kali/shift setelah beroperasi 4 jam (downtime 45 menit/hari). Tegangan jatuh dari 24 V ke 21,6 V dan suhu naik $60^\circ\text{C}$ ($R$ naik $23{,}6\%$). Hitung penurunan rasio daya magnetik $(I_{\text{panas}}/I_{\text{dingin}})^2$. <em>Kunci singkat:</em> $(0{,}9/1{,}236)^2 \approx 0{,}53$ (gaya turun hampir setengahnya). <strong>Latihan mandiri:</strong> Evaluasi ulang kasus di atas apabila beban utama meningkat 20% dan periksa apakah margin desain masih memadai.</p>
+  <p>Mesin gagal mengunci 18 kali/shift setelah beroperasi 4 jam (downtime 45 menit/hari). Tegangan jatuh dari 24 V ke 21,6 V dan suhu naik $60^\circ\text{C}$ ($R$ naik $23{,}6\%$). Hitung penurunan rasio daya magnetik $(I_{\text{panas}}/I_{\text{dingin}})^2$. <em>Kunci singkat:</em> $(0{,}9/1{,}236)^2 \approx 0{,}53$ (gaya turun hampir setengahnya).</p>
 
   <h4>Batas Cakupan</h4>
   <p>Tidak membahas perhitungan kinematika tuas multi-batang kompleks.</p>
@@ -2233,7 +2233,7 @@
   <p>1. Inspeksi pola goresan memanjang pada satu kuadran batang; 2. Ukur eksentrisitas pin clevis sepanjang langkah 0–100%; 3. Estimasi biaya penggantian seal dan batang akibat misalignment 2 mm.</p>
 
   <h4>Contoh &amp; latihan</h4>
-  <p>Tiga aktuator seharga masing-masing Rp2.500.000 rusak dalam 6 bulan dengan jejak aus mengilap hanya di sisi atas batang. Biaya modifikasi braket clevis Rp1.200.000. Hitung penghematan tahunan setelah koreksi. <em>Kunci singkat:</em> Menghindari ganti 6 unit/tahun (Rp15.000.000) dengan payback braket $< 1$ bulan. <strong>Latihan mandiri:</strong> Evaluasi ulang kasus di atas apabila beban utama meningkat 20% dan periksa apakah margin desain masih memadai.</p>
+  <p>Tiga aktuator seharga masing-masing Rp2.500.000 rusak dalam 6 bulan dengan jejak aus mengilap hanya di sisi atas batang. Biaya modifikasi braket clevis Rp1.200.000. Hitung penghematan tahunan setelah koreksi. <em>Kunci singkat:</em> Menghindari ganti 6 unit/tahun (Rp15.000.000) dengan payback braket $< 1$ bulan.</p>
 
   <h4>Batas Cakupan</h4>
   <p>Tidak mencakup desain braket baja las kustom.</p>
@@ -2265,7 +2265,7 @@
   <p>1. Uji continuity kanal output PLC yang mati; 2. Periksa keberadaan modul snubber tepat di soket katup (bukan hanya di panel); 3. Kuantifikasi lonjakan tegangan dengan probe tegangan tinggi osiloskop.</p>
 
   <h4>Contoh &amp; latihan</h4>
-  <p>Dua kartu output transistor PLC (Rp4.500.000/unit) rusak dalam kuartal yang sama setiap kali katup Y12 diputus. Pengukuran menemukan lonjakan $+380$ V pada jalur 24 V. Identifikasi tindakan korektif permanen. <em>Kunci singkat:</em> Pasang modul TVS/dioda langsung di soket katup Y12 dan audit seluruh katup paralel lain. <strong>Latihan mandiri:</strong> Evaluasi ulang kasus di atas apabila beban utama meningkat 20% dan periksa apakah margin desain masih memadai.</p>
+  <p>Dua kartu output transistor PLC (Rp4.500.000/unit) rusak dalam kuartal yang sama setiap kali katup Y12 diputus. Pengukuran menemukan lonjakan $+380$ V pada jalur 24 V. Identifikasi tindakan korektif permanen. <em>Kunci singkat:</em> Pasang modul TVS/dioda langsung di soket katup Y12 dan audit seluruh katup paralel lain.</p>
 
   <h4>Batas Cakupan</h4>
   <p>Tidak membahas perbaikan board SMD internal PLC.</p>
@@ -2297,7 +2297,7 @@
   <p>1. Bongkar cakram gesek dan cek warna biru/kilap kaca akibat suhu ekstrem; 2. Audit log e-stop dan urutan servo-OFF drive; 3. Ukur kembali koefisien torsi statis menggunakan kunci torsi.</p>
 
   <h4>Contoh &amp; latihan</h4>
-  <p>Rem servo vertikal terukur hanya mampu menahan 9 N·m dari rating katalog 16 N·m setelah 20 kali e-stop cepat beruntun. Hitung penurunan kapasitas torsi akibat glazing dan risiko terhadap beban 10 N·m. <em>Kunci singkat:</em> Turun $43{,}8\%$; tidak aman lagi menahan beban 10 N·m (wajib ganti pelat gesek). <strong>Latihan mandiri:</strong> Evaluasi ulang kasus di atas apabila beban utama meningkat 20% dan periksa apakah margin desain masih memadai.</p>
+  <p>Rem servo vertikal terukur hanya mampu menahan 9 N·m dari rating katalog 16 N·m setelah 20 kali e-stop cepat beruntun. Hitung penurunan kapasitas torsi akibat glazing dan risiko terhadap beban 10 N·m. <em>Kunci singkat:</em> Turun $43{,}8\%$; tidak aman lagi menahan beban 10 N·m (wajib ganti pelat gesek).</p>
 
   <h4>Batas Cakupan</h4>
   <p>Tidak mencakup formulasi material kampas sinter logam tinggi.</p>
@@ -2329,7 +2329,7 @@
   <p>1. Ukur celah udara rem di empat kuadran ($0^\circ, 90^\circ, 180^\circ, 270^\circ$); 2. Cek apakah ketebalan celah tak merata akibat baut kendor; 3. Tetapkan jadwal inspeksi dan tanda cat anti-putar (torque stripe) pada baut.</p>
 
   <h4>Contoh &amp; latihan</h4>
-  <p>Celah udara rem terukur $0{,}75$ mm pada sisi kiri dan $0{,}30$ mm pada sisi kanan (batas maksimum $0{,}60$ mm). Jelaskan dampak mekanik dan koreksi perawatan yang wajib dilakukan. <em>Kunci singkat:</em> Pelat jangkar miring sehingga terseret dan tidak melepas penuh; setel ulang rata ke celah nominal dan beri torque stripe. <strong>Latihan mandiri:</strong> Evaluasi ulang kasus di atas apabila beban utama meningkat 20% dan periksa apakah margin desain masih memadai.</p>
+  <p>Celah udara rem terukur $0{,}75$ mm pada sisi kiri dan $0{,}30$ mm pada sisi kanan (batas maksimum $0{,}60$ mm). Jelaskan dampak mekanik dan koreksi perawatan yang wajib dilakukan. <em>Kunci singkat:</em> Pelat jangkar miring sehingga terseret dan tidak melepas penuh; setel ulang rata ke celah nominal dan beri torque stripe.</p>
 
   <h4>Batas Cakupan</h4>
   <p>Tidak mencakup prosedur penggantian pegas rem bertekanan khusus.</p>
@@ -2368,7 +2368,7 @@
   <p>1. Ukur gaya pegas pengembali pada langkah awal maksimum; 2. Tambahkan margin gesekan mekanik dan faktor keamanan $1{,}3$; 3. Evaluasi kondisi terburuk tegangan $-10\%$ dan koil panas ($R$ naik $25$–$30\%$).</p>
 
   <h4>Contoh &amp; latihan</h4>
-  <p>Pengunci pintu membutuhkan gaya awal $12$ N pada langkah 6 mm (tegangan 24 V ±10%). Dengan margin $1{,}3$, berapa gaya katalog nominal dingin yang wajar dicari? <em>Kunci singkat:</em> Minimal sekitar $25$–$30$ N pada langkah 6 mm agar tetap aman saat panas dan tegangan rendah. <strong>Latihan mandiri:</strong> Evaluasi ulang kasus di atas apabila beban utama meningkat 20% dan periksa apakah margin desain masih memadai.</p>
+  <p>Pengunci pintu membutuhkan gaya awal $12$ N pada langkah 6 mm (tegangan 24 V ±10%). Dengan margin $1{,}3$, berapa gaya katalog nominal dingin yang wajar dicari? <em>Kunci singkat:</em> Minimal sekitar $25$–$30$ N pada langkah 6 mm agar tetap aman saat panas dan tegangan rendah.</p>
 
   <h4>Batas Cakupan</h4>
   <p>Tidak mencakup desain geometri kait mekanik pengunci pintu.</p>
@@ -2400,7 +2400,7 @@
   <p>1. Cek waktu tarik maksimum katalog dan kalikan $2{,}5$ untuk $t_{\text{pull}}$; 2. Tentukan duty cycle tahan agar gaya tetap $2\times$ gaya pegas di posisi tertutup; 3. Hitung penghematan daya panas.</p>
 
   <h4>Contoh &amp; latihan</h4>
-  <p>Solenoid 24 V / 2 A (48 W) dijalankan PWM holding pada duty $d=0{,}35$ setelah pulsa tarik 150 ms. Hitung arus holding dan daya tembaga koil kira-kira. <em>Kunci singkat:</em> $I_{\text{hold}}\approx 0{,}70$ A; $P_{\text{hold}}\approx 0{,}35^2 \times 48 \approx 5{,}9$ W (hemat $88\%$!). <strong>Latihan mandiri:</strong> Evaluasi ulang kasus di atas apabila beban utama meningkat 20% dan periksa apakah margin desain masih memadai.</p>
+  <p>Solenoid 24 V / 2 A (48 W) dijalankan PWM holding pada duty $d=0{,}35$ setelah pulsa tarik 150 ms. Hitung arus holding dan daya tembaga koil kira-kira. <em>Kunci singkat:</em> $I_{\text{hold}}\approx 0{,}70$ A; $P_{\text{hold}}\approx 0{,}35^2 \times 48 \approx 5{,}9$ W (hemat $88\%$!).</p>
 
   <h4>Batas Cakupan</h4>
   <p>Tidak membahas perhitungan riak arus puncak-ke-puncak terhadap induktansi.</p>
@@ -2432,7 +2432,7 @@
   <p>1. Hitung total gaya dorong $F = F_f + F_a$; 2. Periksa batas tekuk Euler $F_{\text{cr}}$ pada ekstensi penuh; 3. Verifikasi daya dan kecepatan dorong sesuai siklus waktu mesin.</p>
 
   <h4>Contoh &amp; latihan</h4>
-  <p>Meja bermassa $m=120$ kg ($\mu=0{,}20$) didorong horizontal dengan percepatan $0{,}5\ \text{m/s}^2$. Hitung gaya dorong puncak total yang diperlukan aktuator. <em>Kunci singkat:</em> $F = 0{,}2(120)(9{,}81) + 120(0{,}5) \approx 295{,}4$ N. <strong>Latihan mandiri:</strong> Evaluasi ulang kasus di atas apabila beban utama meningkat 20% dan periksa apakah margin desain masih memadai.</p>
+  <p>Meja bermassa $m=120$ kg ($\mu=0{,}20$) didorong horizontal dengan percepatan $0{,}5\ \text{m/s}^2$. Hitung gaya dorong puncak total yang diperlukan aktuator. <em>Kunci singkat:</em> $F = 0{,}2(120)(9{,}81) + 120(0{,}5) \approx 295{,}4$ N.</p>
 
   <h4>Batas Cakupan</h4>
   <p>Tidak mencakup perancangan panduan rel baja linier meja.</p>
@@ -2464,7 +2464,7 @@
   <p>1. Hitung torsi gravitasi terefleksi ke poros motor/rem; 2. Pastikan $T_b \ge 2 T_L$; 3. Hitung jarak luncur turun saat e-stop termasuk jeda tunda penutupan rem ($t_d$).</p>
 
   <h4>Contoh &amp; latihan</h4>
-  <p>Torsi gravitasi poros $T_L=5$ N·m, inersia $J=0{,}01$ kg·m², putaran turun $\omega_0=100$ rad/s, torsi rem $T_b=15$ N·m. Hitung waktu deselerasi setelah rem menggigit (abaikan jeda koil). <em>Kunci singkat:</em> $t_s = J\omega_0 / (T_b - T_L) = 1{,}0 / 10 = 0{,}10$ s. <strong>Latihan mandiri:</strong> Evaluasi ulang kasus di atas apabila beban utama meningkat 20% dan periksa apakah margin desain masih memadai.</p>
+  <p>Torsi gravitasi poros $T_L=5$ N·m, inersia $J=0{,}01$ kg·m², putaran turun $\omega_0=100$ rad/s, torsi rem $T_b=15$ N·m. Hitung waktu deselerasi setelah rem menggigit (abaikan jeda koil). <em>Kunci singkat:</em> $t_s = J\omega_0 / (T_b - T_L) = 1{,}0 / 10 = 0{,}10$ s.</p>
 
   <h4>Batas Cakupan</h4>
   <p>Tidak mencakup perhitungan elastisitas sabuk transmisi saat rem mengunci mendadak.</p>
@@ -2496,7 +2496,7 @@
   <p>1. Hitung energi satu pulsa $W_m$; 2. Kalikan frekuensi operasi maksimum untuk memastikan rating termal TVS; 3. Cek rating kategori DC-13 / AC-3 pada kontaktor pengendali.</p>
 
   <h4>Contoh &amp; latihan</h4>
-  <p>Solenoid $L=50$ mH berarus $I=2$ A diputus 2 kali per detik memakai TVS. Hitung energi per pulsa dan daya rata-rata yang diserap TVS. <em>Kunci singkat:</em> $W_m=0{,}10$ J; $P_{\text{avg}}=0{,}20$ W. <strong>Latihan mandiri:</strong> Evaluasi ulang kasus di atas apabila beban utama meningkat 20% dan periksa apakah margin desain masih memadai.</p>
+  <p>Solenoid $L=50$ mH berarus $I=2$ A diputus 2 kali per detik memakai TVS. Hitung energi per pulsa dan daya rata-rata yang diserap TVS. <em>Kunci singkat:</em> $W_m=0{,}10$ J; $P_{\text{avg}}=0{,}20$ W.</p>
 
   <h4>Batas Cakupan</h4>
   <p>Tidak membahas perhitungan lonjakan arus kapasitor filter jala-jala.</p>
@@ -2535,7 +2535,7 @@
   <p>1. Hitung periode siklus minimum dari target kapasitas produksi; 2. Bagi waktu untuk deteksi sensor, tunda konveyor, aktuasi maju, dorong, dan kembali; 3. Sisakan margin keselamatan minimal $25\%$.</p>
 
   <h4>Contoh &amp; latihan</h4>
-  <p>Jika mesin sortir bekerja pada $5$ unit/detik ($200$ ms/siklus) dan waktu transit produk di depan ejector $60$ ms, berapa batas waktu maksimum total pull-in + dorong? <em>Kunci singkat:</em> Sekitar $40$–$45$ ms (sisakan margin untuk jitter sensor). <strong>Latihan mandiri:</strong> Evaluasi ulang kasus di atas apabila beban utama meningkat 20% dan periksa apakah margin desain masih memadai.</p>
+  <p>Jika mesin sortir bekerja pada $5$ unit/detik ($200$ ms/siklus) dan waktu transit produk di depan ejector $60$ ms, berapa batas waktu maksimum total pull-in + dorong? <em>Kunci singkat:</em> Sekitar $40$–$45$ ms (sisakan margin untuk jitter sensor).</p>
 
   <h4>Batas Cakupan</h4>
   <p>Tidak mencakup desain sistem konveyor paralel multi-jalur.</p>
@@ -2567,7 +2567,7 @@
   <p>1. Pilih solenoid berinduktansi rendah agar konstanta $L/R$ kecil; 2. Terapkan pulsa over-excitation terbatas waktu; 3. Gunakan TVS/Zener tinggi agar plunger kembali sebelum produk berikutnya melintas.</p>
 
   <h4>Contoh &amp; latihan</h4>
-  <p>Ejector sortir ($L=15$ mH, $R=6\ \Omega$, $\tau=2{,}5$ ms) dijalankan 5 Hz ($200$ ms/siklus) dengan pulsa over-excitation 36 V selama 10 ms lalu holding 12 V (2 A puncak → 0,8 A tahan) dan clamp TVS 40 V. Hitung energi magnet puncak dan daya disipasi rata-rata TVS. <em>Kunci singkat:</em> $W_m=0{,}5(0{,}015)(2)^2=0{,}030$ J (pada 2 A); $P_{\text{TVS}}=0{,}030\times 5=0{,}15$ W. <strong>Latihan mandiri:</strong> Evaluasi ulang kasus di atas apabila beban utama meningkat 20% dan periksa apakah margin desain masih memadai.</p>
+  <p>Ejector sortir ($L=15$ mH, $R=6\ \Omega$, $\tau=2{,}5$ ms) dijalankan 5 Hz ($200$ ms/siklus) dengan pulsa over-excitation 24 V singkat lalu beralih ke PWM holding ekuivalen $4{,}8$ V ($I_{\text{hold}}=0{,}8$ A) dan diputus oleh clamp TVS 40 V. Hitung energi magnet saat pemutusan dan daya disipasi rata-rata TVS. <em>Kunci singkat:</em> $W_m=0{,}5(0{,}015)(0{,}8)^2=4{,}8$ mJ; $P_{\text{TVS}}=4{,}8\text{ mJ}\times 5=24$ mW.</p>
 
   <h4>Batas Cakupan</h4>
   <p>Tidak mencakup skematik board PCB driver multi-kanal.</p>
@@ -2599,7 +2599,7 @@
   <p>1. Hitung perkiraan jumlah siklus tahunan (mis. $5\text{ /s} \times 8\text{ jam} \approx 50$ juta siklus/tahun); 2. Pilih stopper poliuretan atau pegas penahan yang dapat diganti; 3. Pantau retaknya pin penghubung secara berkala.</p>
 
   <h4>Contoh &amp; latihan</h4>
-  <p>Mesin beroperasi 16 jam/hari, 300 hari/tahun pada rata-rata 1 aktuasi/detik. Hitung estimasi siklus tahunan mekanisme solenoid. <em>Kunci singkat:</em> $1\times 16\times 3600\times 300 = 17{,}28$ juta siklus/tahun. <strong>Latihan mandiri:</strong> Evaluasi ulang kasus di atas apabila beban utama meningkat 20% dan periksa apakah margin desain masih memadai.</p>
+  <p>Mesin beroperasi 16 jam/hari, 300 hari/tahun pada rata-rata 1 aktuasi/detik. Hitung estimasi siklus tahunan mekanisme solenoid. <em>Kunci singkat:</em> $1\times 16\times 3600\times 300 = 17{,}28$ juta siklus/tahun.</p>
 
   <h4>Batas Cakupan</h4>
   <p>Tidak mencakup analisis kelelahan (S-N curve) logam titanium khusus.</p>
@@ -2631,7 +2631,7 @@
   <p>1. Pasang sensor arus inline atau reed switch di ujung gerak; 2. Bandingkan status perintah vs status aktual dalam jendela timeout (mis. 50 ms); 3. Aktifkan alarm penolakan dan hentikan konveyor bila gagal 3 kali berturut-turut.</p>
 
   <h4>Contoh &amp; latihan</h4>
-  <p>Apa keuntungan memantau kegagalan ejector secara waktu nyata dibanding menunggu inspeksi manual di akhir shift? <em>Kunci singkat:</em> Mencegah ratusan produk cacat lolos ke kemasan karena satu tuas patah atau kotoran mengganjal. <strong>Latihan mandiri:</strong> Evaluasi ulang kasus di atas apabila beban utama meningkat 20% dan periksa apakah margin desain masih memadai.</p>
+  <p>Apa keuntungan memantau kegagalan ejector secara waktu nyata dibanding menunggu inspeksi manual di akhir shift? <em>Kunci singkat:</em> Mencegah ratusan produk cacat lolos ke kemasan karena satu tuas patah atau kotoran mengganjal.</p>
 
   <h4>Batas Cakupan</h4>
   <p>Tidak mencakup sistem sortir visi berbasis kecerdasan buatan.</p>
@@ -2663,7 +2663,7 @@
   <p>1. Rekam suhu casing maksimum pada siklus produksi terpadat; 2. Verifikasi tidak ada pergeseran waktu tarik/lepas sebelum dan sesudah burn-in; 3. Simpan cadangan koil, plunger, bumper karet, dan modul TVS.</p>
 
   <h4>Contoh &amp; latihan</h4>
-  <p>Komponen mekanik kecil apa yang paling ekonomis disimpan sebagai cadangan rutin pada solenoid kecepatan tinggi? <em>Kunci singkat:</em> Bantalan stopper karet/poliuretan, pegas pengembali, dan pin clevis. <strong>Latihan mandiri:</strong> Evaluasi ulang kasus di atas apabila beban utama meningkat 20% dan periksa apakah margin desain masih memadai.</p>
+  <p>Komponen mekanik kecil apa yang paling ekonomis disimpan sebagai cadangan rutin pada solenoid kecepatan tinggi? <em>Kunci singkat:</em> Bantalan stopper karet/poliuretan, pegas pengembali, dan pin clevis.</p>
 
   <h4>Batas Cakupan</h4>
   <p>Tidak mencakup manajemen gudang ERP penuh.</p>
@@ -2702,7 +2702,7 @@
   <p>1. Tetapkan beban maksimum kerja (SWL), massa kabin/kereta, dan kecepatan nominal; 2. Identifikasi semua skenario kegagalan tunggal yang dapat menjatuhkan beban; 3. Tetapkan kewajiban rem fail-safe spring-applied.</p>
 
   <h4>Contoh &amp; latihan</h4>
-  <p>Lift barang mengangkat beban 150 kg plus kereta 50 kg (total 200 kg) pada kecepatan 0,4 m/s. Hitung gaya tarik gravitasi statis total. <em>Kunci singkat:</em> $F_g = 200 \times 9{,}81 = 1.962$ N. <strong>Latihan mandiri:</strong> Evaluasi ulang kasus di atas apabila beban utama meningkat 20% dan periksa apakah margin desain masih memadai.</p>
+  <p>Lift barang mengangkat beban 150 kg plus kereta 50 kg (total 200 kg) pada kecepatan 0,4 m/s. Hitung gaya tarik gravitasi statis total. <em>Kunci singkat:</em> $F_g = 200 \times 9{,}81 = 1.962$ N.</p>
 
   <h4>Batas Cakupan</h4>
   <p>Tidak mencakup regulasi lift penumpang manusia EN 81.</p>
@@ -2734,7 +2734,7 @@
   <p>1. Pilih motor dengan rem fail-safe yang terpasang langsung di poros motor (atau rem sekunder di drum bila rantai rawan putus); 2. Pastikan torsi rem $\ge 2{,}0 \times T_{\text{statis}}$; 3. Verifikasi rating energi henti darurat $E_b$.</p>
 
   <h4>Contoh &amp; latihan</h4>
-  <p>Jika torsi gravitasi terefleksi ke poros motor adalah $6{,}0$ N·m, berapa torsi nominal minimum rem fail-safe yang dipilih ($SF=2{,}0$)? <em>Kunci singkat:</em> Minimal $12{,}0$ N·m. <strong>Latihan mandiri:</strong> Evaluasi ulang kasus di atas apabila beban utama meningkat 20% dan periksa apakah margin desain masih memadai.</p>
+  <p>Jika torsi gravitasi terefleksi ke poros motor adalah $6{,}0$ N·m, berapa torsi nominal minimum rem fail-safe yang dipilih ($SF=2{,}0$)? <em>Kunci singkat:</em> Minimal $12{,}0$ N·m.</p>
 
   <h4>Batas Cakupan</h4>
   <p>Tidak membahas perancangan kabel baja (wire rope) dan puli majemuk.</p>
@@ -2766,7 +2766,7 @@
   <p>1. Putus suplai rem pada sisi DC (bukan hanya sisi AC penyearah!) agar rem mengunci segera; 2. Pastikan urutan servo-ON mendahului sinyal buka rem; 3. Sambungkan kontak bantu kontaktor ke pemantauan EDM relay keselamatan.</p>
 
   <h4>Contoh &amp; latihan</h4>
-  <p>Mengapa memutus hanya sisi AC sebelum penyearah jembatan pada rem DC menyebabkan waktu jatuh beban lebih lambat? <em>Kunci singkat:</em> Dioda penyearah menjadi jalur freewheeling bagi energi magnet koil rem sehingga fluks meluruh jauh lebih lambat. <strong>Latihan mandiri:</strong> Evaluasi ulang kasus di atas apabila beban utama meningkat 20% dan periksa apakah margin desain masih memadai.</p>
+  <p>Mengapa memutus hanya sisi AC sebelum penyearah jembatan pada rem DC menyebabkan waktu jatuh beban lebih lambat? <em>Kunci singkat:</em> Dioda penyearah menjadi jalur freewheeling bagi energi magnet koil rem sehingga fluks meluruh jauh lebih lambat.</p>
 
   <h4>Batas Cakupan</h4>
   <p>Tidak mencakup desain papan terminal tahan getaran khusus hoist besar.</p>
@@ -2798,7 +2798,7 @@
   <p>1. Siapkan area bebas orang di bawah lintasan beban; 2. Lakukan uji henti turun beban 100% dan ukur jarak luncur hingga berhenti total; 3. Pastikan kampas dingin kembali dan tidak berbau hangus.</p>
 
   <h4>Contoh &amp; latihan</h4>
-  <p>Bila beban turun $v_0=0{,}4$ m/s dan jeda penutupan rem $t_d=0{,}15$ s (asumsi kecepatan konstan selama jeda, abaikan percepatan jatuh bebas sesaat) sebelum deselerasi $2\ \text{m/s}^2$ dimulai, hitung jarak luncur total. <em>Kunci singkat:</em> Jarak jeda $0{,}06$ m + jarak rem $0{,}04$ m $= 0{,}10$ m (bila jatuh bebas dihitung: $s_d=0{,}4(0{,}15)+0{,}5(9{,}81)(0{,}15)^2\approx 0{,}170$ m). <strong>Latihan mandiri:</strong> Evaluasi ulang kasus di atas apabila beban utama meningkat 20% dan periksa apakah margin desain masih memadai.</p>
+  <p>Bila beban turun $v_0=0{,}4$ m/s dan jeda penutupan rem $t_d=0{,}15$ s (asumsi kecepatan konstan selama jeda, abaikan percepatan jatuh bebas sesaat) sebelum deselerasi $2\ \text{m/s}^2$ dimulai, hitung jarak luncur total. <em>Kunci singkat:</em> Jarak jeda $0{,}06$ m + jarak rem $0{,}04$ m $= 0{,}10$ m (bila jatuh bebas dihitung: $s_d=0{,}4(0{,}15)+0{,}5(9{,}81)(0{,}15)^2\approx 0{,}170$ m).</p>
 
   <h4>Batas Cakupan</h4>
   <p>Tidak mencakup prosedur inspeksi sertifikasi pihak ketiga Disnaker/K3.</p>
@@ -2830,7 +2830,7 @@
   <p>1. Pastikan prosedur tertulis melarang pelepasan tuas manual jika beban belum ditopang atau kecepatan tak terkendali; 2. Tetapkan interval pengecekan celah udara rem; 3. Periksa fungsi sakelar batas atas/bawah sebelum operasi.</p>
 
   <h4>Contoh &amp; latihan</h4>
-  <p>Apa bahaya fatal jika teknisi menarik tuas pelepas manual rem pada lift bermuatan penuh yang sedang menggantung tinggi? <em>Kunci singkat:</em> Beban langsung jatuh bebas dan mempercepat tanpa kendali hingga menghantam dasar lintasan. <strong>Latihan mandiri:</strong> Evaluasi ulang kasus di atas apabila beban utama meningkat 20% dan periksa apakah margin desain masih memadai.</p>
+  <p>Apa bahaya fatal jika teknisi menarik tuas pelepas manual rem pada lift bermuatan penuh yang sedang menggantung tinggi? <em>Kunci singkat:</em> Beban langsung jatuh bebas dan mempercepat tanpa kendali hingga menghantam dasar lintasan.</p>
 
   <h4>Batas Cakupan</h4>
   <p>Tidak membahas sistem penangkap darurat mekanik (safety gear / parachute).</p>
@@ -2869,7 +2869,7 @@
   <p>1. Putuskan daya dan semua kabel elektronik sensitif; 2. Ukur resistansi antar-terminal koil dengan ohmmeter pada suhu ruang; 3. Uji insulasi koil ke rangka logam memakai megger (umumnya $>10\ \text{M}\Omega$).</p>
 
   <h4>Contoh &amp; latihan</h4>
-  <p>Solenoid 24 V beresistansi spesifikasi $12\ \Omega$ ternyata terbaca $4\ \Omega$ saat diukur dingin. Apa dugaan kerusakannya? <em>Kunci singkat:</em> Hubung singkat antar-lilitan akibat isolasi kawat email meleleh (shorted turns). <strong>Latihan mandiri:</strong> Evaluasi ulang kasus di atas apabila beban utama meningkat 20% dan periksa apakah margin desain masih memadai.</p>
+  <p>Solenoid 24 V beresistansi spesifikasi $12\ \Omega$ ternyata terbaca $4\ \Omega$ saat diukur dingin. Apa dugaan kerusakannya? <em>Kunci singkat:</em> Hubung singkat antar-lilitan akibat isolasi kawat email meleleh (shorted turns).</p>
 
   <h4>Batas Cakupan</h4>
   <p>Tidak membahas uji lonjakan tegangan impuls (surge comparison test).</p>
@@ -2901,7 +2901,7 @@
   <p>1. Pasang clamp arus DC atau resistor shunt kecil seri dengan koil; 2. Rekam gelombang dari $t=0$ saat perintah aktif diberikan; 3. Bandingkan waktu munculnya cekungan terhadap data baseline awal.</p>
 
   <h4>Contoh &amp; latihan</h4>
-  <p>Saat koil solenoid aktif, arus naik mulus secara eksponensial tanpa cekungan (dip) sedikit pun. Apa arti fisiknya? <em>Kunci singkat:</em> Plunger tidak bergerak (macet mekanik atau tertahan beban terlalu berat). <strong>Latihan mandiri:</strong> Evaluasi ulang kasus di atas apabila beban utama meningkat 20% dan periksa apakah margin desain masih memadai.</p>
+  <p>Saat koil solenoid aktif, arus naik mulus secara eksponensial tanpa cekungan (dip) sedikit pun. Apa arti fisiknya? <em>Kunci singkat:</em> Plunger tidak bergerak (macet mekanik atau tertahan beban terlalu berat).</p>
 
   <h4>Batas Cakupan</h4>
   <p>Tidak membahas algoritma pemeliharaan prediktif berbasis pembelajaran mesin.</p>
@@ -2933,7 +2933,7 @@
   <p>1. Periksa tidak adanya kelonggaran berlebih pada lubang pin engsel; 2. Bersihkan kotoran menempel dari batang aktuator tanpa menggores krom; 3. Catat nilai celah udara rem untuk melacak laju keausan.</p>
 
   <h4>Contoh &amp; latihan</h4>
-  <p>Mengapa debu abrasif yang menempel pada batang aktuator yang tidak berpelindung wiper seal sangat mempercepat kerusakan? <em>Kunci singkat:</em> Saat batang memendek, partikel keras terbawa masuk menggores seal dan mengikis ulir internal. <strong>Latihan mandiri:</strong> Evaluasi ulang kasus di atas apabila beban utama meningkat 20% dan periksa apakah margin desain masih memadai.</p>
+  <p>Mengapa debu abrasif yang menempel pada batang aktuator yang tidak berpelindung wiper seal sangat mempercepat kerusakan? <em>Kunci singkat:</em> Saat batang memendek, partikel keras terbawa masuk menggores seal dan mengikis ulir internal.</p>
 
   <h4>Batas Cakupan</h4>
   <p>Tidak mencakup kalibrasi ulang sensor optik pabrik.</p>
@@ -2965,7 +2965,7 @@
   <p>1. Ukur tegangan tepat di terminal koil saat perintah aktif; 2. Jika tegangan normal tapi tidak bergerak, pisahkan beban mekanik untuk cek macet; 3. Jika gagal melepas, cek remanensi magnet, pegas patah, atau arus bocor SSR.</p>
 
   <h4>Contoh &amp; latihan</h4>
-  <p>Solenoid tetap menempel sebentar setelah tegangan DC diputus dan dioda flyback terukur baik. Apa dua kemungkinan penyebab mekaniknya? <em>Kunci singkat:</em> Pegas balik lemah/patah, kotoran lengket pada plunger, atau magnetisme sisa (remanensi) pada permukaan kutub. <strong>Latihan mandiri:</strong> Evaluasi ulang kasus di atas apabila beban utama meningkat 20% dan periksa apakah margin desain masih memadai.</p>
+  <p>Solenoid tetap menempel sebentar setelah tegangan DC diputus dan dioda flyback terukur baik. Apa dua kemungkinan penyebab mekaniknya? <em>Kunci singkat:</em> Pegas balik lemah/patah, kotoran lengket pada plunger, atau magnetisme sisa (remanensi) pada permukaan kutub.</p>
 
   <h4>Batas Cakupan</h4>
   <p>Tidak mencakup perbaikan koil dengan penggulungan ulang manual.</p>
@@ -2997,7 +2997,7 @@
   <p>1. Jadwalkan uji fungsi tombol e-stop dan kontaktor ganda minimal setiap kuartal; 2. Verifikasi rem mengunci penuh saat daya diputus paksa; 3. Dokumentasikan tanggal, nama penguji, dan hasil lolos/gagal.</p>
 
   <h4>Contoh &amp; latihan</h4>
-  <p>Mengapa kesalahan pengelasan salah satu kontaktor seri dapat tidak disadari operator jika uji pembuktian tidak dilakukan? <em>Kunci singkat:</em> Karena kontaktor kedua masih memutus daya sehingga mesin tampak normal hingga kontaktor kedua ikut gagal. <strong>Latihan mandiri:</strong> Evaluasi ulang kasus di atas apabila beban utama meningkat 20% dan periksa apakah margin desain masih memadai.</p>
+  <p>Mengapa kesalahan pengelasan salah satu kontaktor seri dapat tidak disadari operator jika uji pembuktian tidak dilakukan? <em>Kunci singkat:</em> Karena kontaktor kedua masih memutus daya sehingga mesin tampak normal hingga kontaktor kedua ikut gagal.</p>
 
   <h4>Batas Cakupan</h4>
   <p>Tidak mencakup audit sertifikasi manajemen K3 tahunan.</p>
@@ -3029,7 +3029,7 @@
   <p>1. Beri label permanen pada kabel dan bodi aktuator; 2. Catat tegangan dan polaritas peredam di dalam tutup soket; 3. Simpan riwayat tanggal ganti dan akar masalah untuk evaluasi keandalan desain.</p>
 
   <h4>Contoh &amp; latihan</h4>
-  <p>Mengapa mencatat nomor versi tegangan koil (24 V DC vs 24 V AC) secara eksplisit pada label sangat penting saat penggantian darurat? <em>Kunci singkat:</em> Pemasangan koil DC pada catu AC atau sebaliknya akan langsung memicu dengung berat atau kebakaran koil. <strong>Latihan mandiri:</strong> Evaluasi ulang kasus di atas apabila beban utama meningkat 20% dan periksa apakah margin desain masih memadai.</p>
+  <p>Mengapa mencatat nomor versi tegangan koil (24 V DC vs 24 V AC) secara eksplisit pada label sangat penting saat penggantian darurat? <em>Kunci singkat:</em> Pemasangan koil DC pada catu AC atau sebaliknya akan langsung memicu dengung berat atau kebakaran koil.</p>
 
   <h4>Batas Cakupan</h4>
   <p>Tidak mencakup integrasi ERP pembelian suku cadang otomatis.</p>
