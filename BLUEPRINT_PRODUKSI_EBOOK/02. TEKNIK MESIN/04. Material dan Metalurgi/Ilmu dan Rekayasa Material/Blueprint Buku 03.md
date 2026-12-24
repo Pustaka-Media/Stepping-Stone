@@ -80,7 +80,7 @@
   <h4>Poin bahasan</h4><p>Pada 300 K energi termal k_B T hanya ~0,026 eV sehingga lonjakan termal ke 1 eV sangat langka. (Callister &amp; Rethwisch, 2018)</p>
   <h4>Definisi &amp; notasi</h4><p>Rasio Q_v / (k_B T) ≈ 38 pada 300 K, namun turun ke ~9 pada 1300 K.</p>
   <h4>Rumus &amp; prosedur</h4><p>Hitung eksponen exp(-Q_v / (k_B T)) untuk merasakan betapa curamnya efek suhu.</p>
-  <h4>Contoh &amp; latihan</h4><p>Kenaikan suhu dari 300 K ke 1000 K melompatkan fraksi lowong keseimbangan lebih dari 10^10 kali lipat! Inilah alasan proses difusi (Buku 04) berjalan cepat hanya saat dipanaskan.</p>
+  <h4>Contoh &amp; latihan</h4><p>Kenaikan suhu dari 300 K ke 1000 K melompatkan fraksi lowong keseimbangan lebih dari 10^10 kali lipat! Inilah alasan proses difusi (Buku 04) berjalan cepat hanya saat dipanaskan. Hitung rasio exp(-Q_v/(k_B T)) antara T=300 K dan T=1000 K untuk Q_v=1,0 eV.</p>
   <h4>Batas Cakupan</h4><p>Pendekatan statistik Boltzmann klasik.</p>
   <h4>Keterkaitan</h4><p>Mempersiapkan Bab 2B.</p>
   <h4>Kesalahan umum</h4><p>Mengira konsentrasi lowong naik linier terhadap temperatur.</p>
@@ -238,7 +238,7 @@
   <h4>Poin bahasan</h4><p>Energi regangan elastis dislokasi sebanding lurus dengan kuadrat besar vektor Burgers b². (Hull &amp; Bacon, 2011)</p>
   <h4>Definisi &amp; notasi</h4><p>E_L ≈ 0,5 · G · b² (pendekatan energi per meter panjang garis).</p>
   <h4>Rumus &amp; prosedur</h4><p>Hitung E_L menggunakan G dalam Pa dan b dalam meter agar hasil berdimensi J/m.</p>
-  <h4>Contoh &amp; latihan</h4><p>Untuk tembaga (G=48 GPa, b=0,256 nm), E_L ≈ 0,5×48e9×(2,56e-10)² ≈ 1,57×10^-9 J/m (~10 eV per panjang atom!). Hitung ulang jika b digandakan (energi naik 4×!).</p>
+  <h4>Contoh &amp; latihan</h4><p>Untuk tembaga (G=48 GPa, b=0,256 nm), E_L ≈ 0,5×48e9×(2,56e-10)² ≈ 1,57×10^-9 J/m (~2,5 eV per panjang atom!). Hitung ulang jika b digandakan (energi naik 4×!).</p>
   <h4>Batas Cakupan</h4><p>Mengabaikan energi inti sangat kecil di sekitar pusat garis.</p>
   <h4>Keterkaitan</h4><p>Menjelaskan kriteria stabilitas reaksi dislokasi Bab 7.</p>
   <h4>Kesalahan umum</h4><p>Menganggap energi dislokasi linier terhadap b.</p>
@@ -251,7 +251,7 @@
   <h4>Poin bahasan</h4><p>Dislokasi sekrup memiliki tegangan geser simetri silinder; tepi memiliki tekan di atas dan tarik di bawah. (Hull &amp; Bacon, 2011)</p>
   <h4>Definisi &amp; notasi</h4><p>Sekrup: tau_theta_z = (G · b) / (2 · pi · r).</p>
   <h4>Rumus &amp; prosedur</h4><p>Hitung besar tegangan pada jarak r=10 nm vs r=100 nm untuk melihat peluruhan 1/r.</p>
-  <h4>Contoh &amp; latihan</h4><p>Pada tembaga (G=48 GPa, b=0,256 nm), tegangan geser di jarak r=10 nm dari dislokasi sekrup masih mencapai ~195 MPa! Pada r=1 nm melampaui batas elastis linier.</p>
+  <h4>Contoh &amp; latihan</h4><p>Pada tembaga (G=48 GPa, b=0,256 nm), tegangan geser di jarak r=10 nm dari dislokasi sekrup masih mencapai ~195 MPa! Pada r=1 nm melampaui batas elastis linier. Hitung besar tau_theta_z pada jarak r=100 nm dari garis dislokasi ulir.</p>
   <h4>Batas Cakupan</h4><p>Medan tegangan linear elastis singular di r→0 (dibatasi jari-jari inti r_0).</p>
   <h4>Keterkaitan</h4><p>Dasar interaksi atmosfer Cottrell Bab 12.</p>
   <h4>Kesalahan umum</h4><p>Menggunakan rumus elastis linear tepat di pusat atom r=0.</p>
@@ -290,7 +290,7 @@
   <h4>Poin bahasan</h4><p>Usaha membengkokkan dislokasi melewati penghalang memerlukan tegangan luar untuk melawan line tension. (Hull &amp; Bacon, 2011)</p>
   <h4>Definisi &amp; notasi</h4><p>T ≈ 0,5 · G · b²; tau_bow ≈ (G · b) / L_jarak_pin.</p>
   <h4>Rumus &amp; prosedur</h4><p>Makin rapat jarak antar penghalang L, makin tinggi tegangan yang dibutuhkan untuk melengkungkan dislokasi!</p>
-  <h4>Contoh &amp; latihan</h4><p>Menekan jarak antar partikel penghalang dari 1 µm menjadi 0,1 µm menaikkan tegangan lengkung sebesar 10 kali lipat! Inilah prinsip inti penguatan presipitasi.</p>
+  <h4>Contoh &amp; latihan</h4><p>Menekan jarak antar partikel penghalang dari 1 µm menjadi 0,1 µm menaikkan tegangan lengkung sebesar 10 kali lipat! Inilah prinsip inti penguatan presipitasi. Hitung tau_bow untuk tembaga (G=48 GPa, b=0,256 nm) dengan panjang segmen L=0,1 mikrometer.</p>
   <h4>Batas Cakupan</h4><p>Dasar persamaan Orowan Bab 14A.</p>
   <h4>Keterkaitan</h4><p>Berlanjut ke mekanisme Frank-Read Bab 8.</p>
   <h4>Kesalahan umum</h4><p>Mengira jarak penghalang tidak memengaruhi kekuatan kelengkungan dislokasi.</p>
@@ -448,7 +448,7 @@
   <h4>Poin bahasan</h4><p>Karena energi sebanding b², reaksi menguntungkan hanya jika jumlah kuadrat produk lebih kecil! (Hull &amp; Bacon, 2011)</p>
   <h4>Definisi &amp; notasi</h4><p>b_1² lebih dari b_2² + b_3² (syarat eksotermik/turun energi).</p>
   <h4>Rumus &amp; prosedur</h4><p>Evaluasi panjang kuadrat tiap vektor Burgers memakai satuan a².</p>
-  <h4>Contoh &amp; latihan</h4><p>Pada FCC, reaksi Shockley (a/2)[1 -1 0] → (a/6)[2 -1 -1] + (a/6)[1 -2 1] memberi sisi kiri (2/4)=0,5 a² dan kanan (6/36 + 6/36) = 1/3 a² (kurang dari 0,5)! Reaksi sangat disukai energi.</p>
+  <h4>Contoh &amp; latihan</h4><p>Pada FCC, reaksi Shockley (a/2)[1 -1 0] → (a/6)[2 -1 -1] + (a/6)[1 -2 1] memberi sisi kiri (2/4)=0,5 a² dan kanan (6/36 + 6/36) = 1/3 a² (kurang dari 0,5)! Reaksi sangat disukai energi. Uji apakah reaksi dislokasi (a/2)[110] → a[100] + a[010] menguntungkan secara energi menurut kriteria Frank.</p>
   <h4>Batas Cakupan</h4><p>Mengabaikan energi interaksi antar kedua parsial.</p>
   <h4>Keterkaitan</h4><p>Dasar keberadaan stacking fault Bab 7B.</p>
   <h4>Kesalahan umum</h4><p>Menjumlahkan langsung magnitudo skalar |b_2|+|b_3| alih-alih kuadratnya.</p>
@@ -615,7 +615,7 @@
   <h4>Definisi &amp; notasi</h4><p>Twin mekanis (deformasi dingin) vs twin anil (pemanasan ulang logam FCC seperti kuningan).</p>
   <h4>Rumus &amp; prosedur</h4><p>Kenali garis-garis lurus kembar sejajar di dalam satu butir foto mikroskop kuningan/tembaga.</p>
   <h4>Contoh &amp; latihan</h4><p>Kuningan anil penuh dengan pita lurus kembaran anil yang dapat ikut menahan gerak dislokasi! Sebutkan perbedaan visual twin anil vs batas butir lengkung.</p>
-  <h4>Batas Cakupan</h4><p>Melengkapi Bab 6E dan Bab 8B.</p>
+  <h4>Batas Cakupan</h4><p>Melengkapi Bab 6E dan Bab 7B-7C.</p>
   <h4>Keterkaitan</h4><p>Pengenalan mikrostruktur praktis.</p>
   <h4>Kesalahan umum</h4><p>Mengira garis kembar sejajar adalah goresan amplas preparasi sampel.</p>
   </details>
@@ -754,7 +754,7 @@
   <h4>Poin bahasan</h4><p>Makin tajam jari-jari ujung retak rho_tip, makin besar faktor pengali tegangan lokal! (Callister &amp; Rethwisch, 2018)</p>
   <h4>Definisi &amp; notasi</h4><p>sigma_max / sigma_0 ≈ 2 · akar(a / rho_tip) untuk retak elips tajam panjang 2a.</p>
   <h4>Rumus &amp; prosedur</h4><p>Gunakan teknik bor lubang kecil di ujung retak (stop-drill) sebagai pertolongan darurat agar retak berhenti menjalar sementara.</p>
-  <h4>Contoh &amp; latihan</h4><p>Pada retak mikro sepanjang 2a=2 µm dengan ujung sangat tajam rho_tip=1 nm, faktor pengali tegangan melonjak sekitar 63 kali lipat! Inilah alasan keramik hancur mendadak.</p>
+  <h4>Contoh &amp; latihan</h4><p>Pada retak mikro sepanjang 2a=2 µm dengan ujung sangat tajam rho_tip=1 nm, faktor pengali tegangan melonjak sekitar 63 kali lipat! Inilah alasan keramik hancur mendadak. Hitung faktor pengali tegangan jika jari-jari ujung retak ditumpulkan menjadi rho_tip=100 nm.</p>
   <h4>Batas Cakupan</h4><p>Mekanika retak K_Ic penuh berada di rumpun Pengujian Material.</p>
   <h4>Keterkaitan</h4><p>Tersambung dengan kerapuhan kaca Buku 01 Bab 5E.</p>
   <h4>Kesalahan umum</h4><p>Menganggap tegangan selalu terbagi rata di sekitar goresan tajam.</p>
@@ -837,7 +837,7 @@
   <h4>Poin bahasan</h4><p>Semakin banyak cacat titik paduan, semakin besar hambatan jenis listrik dan makin rendah konduktivitasnya! (Callister &amp; Rethwisch, 2018)</p>
   <h4>Definisi &amp; notasi</h4><p>rho_total = rho_thermal + rho_impurity + rho_deformation.</p>
   <h4>Rumus &amp; prosedur</h4><p>Jangan memakai paduan penguatan larutan padat tinggi untuk kabel transmisi daya listrik.</p>
-  <h4>Contoh &amp; latihan</h4><p>Kuningan (Cu-Zn) lebih kuat dari tembaga murni namun konduktivitas listriknya jatuh ke sekitar 25%-30% tembaga murni! Inilah alasan kabel listrik memakai tembaga sangat murni.</p>
+  <h4>Contoh &amp; latihan</h4><p>Kuningan (Cu-Zn) lebih kuat dari tembaga murni namun konduktivitas listriknya jatuh ke sekitar 25%-30% tembaga murni! Inilah alasan kabel listrik memakai tembaga sangat murni. Jelaskan mengapa penambahan atom terlarut menaikkan rho_impurity meskipun diukur pada suhu ruang.</p>
   <h4>Batas Cakupan</h4><p>Kaitkan dengan sifat listrik Buku 01 Bab 9E.</p>
   <h4>Keterkaitan</h4><p>Kompromi desain listrik vs mekanis.</p>
   <h4>Kesalahan umum</h4><p>Memilih baja tahan karat atau kuningan sebagai kabel daya karena lebih kuat.</p>
@@ -1218,7 +1218,7 @@
   <h4>Poin bahasan</h4><p>Sampel tembaga murni (FCC, a=0,3615 nm, G=48 GPa, rho=8,94 g/cm³, A=63,55 g/mol, Q_v=0,9 eV/atom) dalam kondisi anil d=50 µm. (Callister &amp; Rethwisch, 2018)</p>
   <h4>Definisi &amp; notasi</h4><p>Target: hitung N_v pada 800 °C, |b|, tau_th, dampak %CW=40%, serta batas suhu anil.</p>
   <h4>Rumus &amp; prosedur</h4><p>Catat seluruh konstanta dan pastikan satuan diubah ke SI dasar (m, Pa, K).</p>
-  <h4>Contoh &amp; latihan</h4><p>Kerapatan atom tembaga N = (6,022e23×8,94)/63,55 = 8,47×10^22 atom/cm³ = 8,47×10^28 atom/m³. Angka ini menjadi basis perhitungan fraksi lowong berikutnya.</p>
+  <h4>Contoh &amp; latihan</h4><p>Kerapatan atom tembaga N = (6,022e23×8,94)/63,55 = 8,47×10^22 atom/cm³ = 8,47×10^28 atom/m³. Angka ini menjadi basis perhitungan fraksi lowong berikutnya. Hitung ulang kerapatan atom N jika sampel diganti menjadi aluminium FCC (rho=2,70 g/cm³, A=26,98 g/mol).</p>
   <h4>Batas Cakupan</h4><p>Hanya memakai model ideal murni tanpa pengotor.</p>
   <h4>Keterkaitan</h4><p>Memulai Bab 18.</p>
   <h4>Kesalahan umum</h4><p>Lupa mengubah cm³ menjadi m³ (faktor 10^6).</p>
