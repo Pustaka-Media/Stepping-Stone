@@ -384,7 +384,7 @@
   <h4>Keterkaitan</h4>
   <p>Berelasi erat dengan teori turbin aksial/Kaplan pada <em>Blueprint Buku 32</em>. [Rujukan: Twidell (2021), Bab 12]</p>
   <h4>Kesalahan umum</h4>
-  <p>Memakai turbin Francis atau Pelton yang tidak sesuai untuk head rendah (<10 m) berdebit sangat besar.</p>
+  <p>Memakai turbin Francis atau Pelton yang tidak sesuai untuk head rendah (&lt;10 m) berdebit sangat besar.</p>
 </details>
 <details>
 <summary><h3>D. Konsep Laguna Pasang Surut (Tidal Lagoon)</h3></summary>
@@ -704,7 +704,7 @@
   <h4>Keterkaitan</h4>
   <p>Menjadi analogi langsung bagi <em>wind farm layout</em> dalam disiplin energi terbarukan. [Rujukan: Twidell (2021), Bab 12; IEC TS 62600-200]</p>
   <h4>Kesalahan umum</h4>
-  <p>Menempatkan turbin dalam jarak rapat (<3 diameter) searah aliran dengan asumsi tiap unit menghasilkan daya nominal penuh.</p>
+  <p>Menempatkan turbin dalam jarak rapat (&lt;3 diameter) searah aliran dengan asumsi tiap unit menghasilkan daya nominal penuh.</p>
 </details>
 </details>
 <details>
@@ -1536,7 +1536,7 @@
   <h4>Batas Cakupan</h4>
   <p>Tidak membahas analisis difraksi penuh pada struktur beton berdiameter sangat besar.</p>
   <h4>Keterkaitan</h4>
-  <p>Melengkapi perhitungan gaya dorong turbin arus pada Subbab 5.D. [Rujukan: Twidell (2021), Bab 11–12; IEC TS 62600-2]</p>
+  <p>Melengkapi perhitungan gaya dorong turbin arus pada Subbab 5.D. [Rujukan: Twidell (2021), Bab 11–12; IEC TC 114 (2015–2023), IEC TS 62600-2]</p>
   <h4>Kesalahan umum</h4>
   <p>Mengabaikan penambahan diameter efektif dan kekasaran akibat tempelan teritip (<em>biofouling</em>) yang menaikkan gaya seretan.</p>
 </details>
@@ -1562,7 +1562,7 @@
   <h4>Batas Cakupan</h4>
   <p>Tidak menghitung tegangan puncak lokal (<em>hot-spot stress</em>) menggunakan elemen hingga.</p>
   <h4>Keterkaitan</h4>
-  <p>Terhubung dengan strategi pemilihan material tahan korosi pada Bab 13. [Rujukan: Twidell (2021), Bab 11–12; IEC TS 62600-2]</p>
+  <p>Terhubung dengan strategi pemilihan material tahan korosi pada Bab 13. [Rujukan: Twidell (2021), Bab 11–12; IEC TC 114 (2015–2023), IEC TS 62600-2]</p>
   <h4>Kesalahan umum</h4>
   <p>Merancang ketebalan poros atau braket laut hanya dari tegangan luluh statis tanpa memeriksa umur lelah siklik.</p>
 </details>
@@ -1588,7 +1588,7 @@
   <h4>Batas Cakupan</h4>
   <p>Tidak memodelkan distribusi tekanan profil hidrofoil CFD untuk mendeteksi kavitasi lembar awal.</p>
   <h4>Keterkaitan</h4>
-  <p>Sejalan dengan teori kavitasi turbin air pada <em>Blueprint Buku 32</em>. [Rujukan: Twidell (2021), Bab 11–12; IEC TS 62600-2]</p>
+  <p>Sejalan dengan teori kavitasi turbin air pada <em>Blueprint Buku 32</em>. [Rujukan: Twidell (2021), Bab 11–12; IEC TC 114 (2015–2023), IEC TS 62600-2]</p>
   <h4>Kesalahan umum</h4>
   <p>Memakai profil sudu berujung sangat tajam dengan putaran tinggi di dekat permukaan laut yang memicu kavitasi parah.</p>
 </details>
@@ -1614,7 +1614,7 @@
   <h4>Batas Cakupan</h4>
   <p>Tidak membahas pemodelan amplitudo getaran kopel fluida-struktur (<em>FSI</em>).</p>
   <h4>Keterkaitan</h4>
-  <p>Penting bagi pipa <em>cold water pipe</em> OTEC (Bab 10) dan tiang turbin arus (Bab 5). [Rujukan: Twidell (2021), Bab 11–12; IEC TS 62600-2]</p>
+  <p>Penting bagi pipa <em>cold water pipe</em> OTEC (Bab 10) dan tiang turbin arus (Bab 5). [Rujukan: Twidell (2021), Bab 11–12; IEC TC 114 (2015–2023), IEC TS 62600-2]</p>
   <h4>Kesalahan umum</h4>
   <p>Mengira getaran hanya datang dari ketidakseimbangan rotor, padahal aliran arus lurus pun dapat menggetarkan tiang dan kabel.</p>
 </details>
@@ -1640,7 +1640,7 @@
   <h4>Batas Cakupan</h4>
   <p>Tidak merancang formula campuran beton tahan sulfat dan klorida.</p>
   <h4>Keterkaitan</h4>
-  <p>Menjadi pengantar langsung ke pembahasan korosi dan <em>biofouling</em> pada Bab 13. [Rujukan: Twidell (2021), Bab 11–12; IEC TS 62600-2]</p>
+  <p>Menjadi pengantar langsung ke pembahasan korosi dan <em>biofouling</em> pada Bab 13. [Rujukan: Twidell (2021), Bab 11–12; IEC TC 114 (2015–2023), IEC TS 62600-2]</p>
   <h4>Kesalahan umum</h4>
   <p>Menerapkan tebal cat anti-korosi yang sama di zona terendam dalam dan di <em>splash zone</em>.</p>
 </details>
@@ -1670,7 +1670,7 @@
   <h4>Batas Cakupan</h4>
   <p>Tidak membahas uji laboratorium laju korosi elektrokimia (kurva polarisasi Tafel).</p>
   <h4>Keterkaitan</h4>
-  <p>Menentukan pilihan proteksi aktif dan pasif pada Subbab 13.B. [Rujukan: Twidell (2021), Bab 11–12; IEC TS 62600-2]</p>
+  <p>Menentukan pilihan proteksi aktif dan pasif pada Subbab 13.B. [Rujukan: Twidell (2021), Bab 11–12; IEC TC 114 (2015–2023), IEC TS 62600-2]</p>
   <h4>Kesalahan umum</h4>
   <p>Menggunakan baja tahan karat <em>grade</em> 304 (bukan 316L atau dupleks) untuk komponen yang terus terendam air laut.</p>
 </details>
@@ -1696,7 +1696,7 @@
   <h4>Batas Cakupan</h4>
   <p>Tidak menghitung distribusi potensial listrik proteksi katodik dengan metode elemen batas.</p>
   <h4>Keterkaitan</h4>
-  <p>Wajib diterapkan pada turbin bulb <em>barrage</em> (Bab 3) dan struktur baja TEC (Bab 5). [Rujukan: Twidell (2021), Bab 11–12; IEC TS 62600-2]</p>
+  <p>Wajib diterapkan pada turbin bulb <em>barrage</em> (Bab 3) dan struktur baja TEC (Bab 5). [Rujukan: Twidell (2021), Bab 11–12; IEC TC 114 (2015–2023), IEC TS 62600-2]</p>
   <h4>Kesalahan umum</h4>
   <p>Mengecat permukaan anoda korban bersama badan baja sehingga anoda kehilangan kontak listrik dengan air laut dan gagal melindungi struktur.</p>
 </details>
@@ -1722,7 +1722,7 @@
   <h4>Batas Cakupan</h4>
   <p>Tidak membahas analisis laminasi anisotropik komposit ply-by-ply.</p>
   <h4>Keterkaitan</h4>
-  <p>Mendukung desain sudu rotor pada Bab 5 dan pipa OTEC pada Bab 10. [Rujukan: Twidell (2021), Bab 11–12; IEC TS 62600-2]</p>
+  <p>Mendukung desain sudu rotor pada Bab 5 dan pipa OTEC pada Bab 10. [Rujukan: Twidell (2021), Bab 11–12; IEC TC 114 (2015–2023), IEC TS 62600-2]</p>
   <h4>Kesalahan umum</h4>
   <p>Mengira material komposit bebas perawatan 100 persen; kenyataannya lapisan terluar tetap dapat ditumbuhi teritip dan tergerus pasir.</p>
 </details>
@@ -1744,11 +1744,11 @@
   <h4>Rumus &amp; prosedur</h4>
   <p>Lapisan <em>biofilm</em> tipis setebal 0,1–0,5 mm pada penukar panas OTEC sudah cukup memberikan hambatan termal signifikan.</p>
   <h4>Contoh &amp; latihan</h4>
-  <p>Di perairan tropis hangat (>26 °C), pembersihan rutin bawah laut atau pelapisan khusus harus dijadwalkan jauh lebih sering dibandingkan perairan dingin lintang tinggi.</p>
+  <p>Di perairan tropis hangat (&gt;26 °C), pembersihan rutin bawah laut atau pelapisan khusus harus dijadwalkan jauh lebih sering dibandingkan perairan dingin lintang tinggi.</p>
   <h4>Batas Cakupan</h4>
   <p>Tidak membahas taksonomi biologi spesies teritip dan kerang lokal.</p>
   <h4>Keterkaitan</h4>
-  <p>Menjadi kendala operasional utama dalam perhitungan O&M pada Bab 16. [Rujukan: Twidell (2021), Bab 11–12; IEC TS 62600-2]</p>
+  <p>Menjadi kendala operasional utama dalam perhitungan O&M pada Bab 16. [Rujukan: Twidell (2021), Bab 11–12; IEC TC 114 (2015–2023), IEC TS 62600-2]</p>
   <h4>Kesalahan umum</h4>
   <p>Menggunakan data interval pembersihan dari perairan dingin Skotlandia untuk proyek energi laut di Indonesia.</p>
 </details>
@@ -1774,7 +1774,7 @@
   <h4>Batas Cakupan</h4>
   <p>Tidak mencakup spesifikasi kimiawi formulasi pelapis paten pabrikan.</p>
   <h4>Keterkaitan</h4>
-  <p>Menghubungkan aspek teknis material dengan konservasi lingkungan pada Bab 15. [Rujukan: Twidell (2021), Bab 11–12; IEC TS 62600-2]</p>
+  <p>Menghubungkan aspek teknis material dengan konservasi lingkungan pada Bab 15. [Rujukan: Twidell (2021), Bab 11–12; IEC TC 114 (2015–2023), IEC TS 62600-2]</p>
   <h4>Kesalahan umum</h4>
   <p>Memilih cat anti-fouling beracun murah tanpa memeriksa izin lingkungan di kawasan pesisir dan perikanan tangkap.</p>
 </details>
@@ -1804,7 +1804,7 @@
   <h4>Batas Cakupan</h4>
   <p>Tidak melakukan simulasi dinamika tali tambat berpasangan (seperti OrcaFlex).</p>
   <h4>Keterkaitan</h4>
-  <p>Mendasari penataan jarak antar-perangkat dalam larik WEC/TEC. [Rujukan: Twidell (2021), Bab 11–12; IEC TS 62600-2]</p>
+  <p>Mendasari penataan jarak antar-perangkat dalam larik WEC/TEC. [Rujukan: Twidell (2021), Bab 11–12; IEC TC 114 (2015–2023), IEC TS 62600-10]</p>
   <h4>Kesalahan umum</h4>
   <p>Menggunakan tali baja polos tanpa proteksi gesekan di zona kontak dasar laut (<em>touchdown zone</em>).</p>
 </details>
@@ -1830,7 +1830,7 @@
   <h4>Batas Cakupan</h4>
   <p>Tidak membahas perhitungan induktansi/kapasitansi kabel transmisi AC tegangan ekstra tinggi.</p>
   <h4>Keterkaitan</h4>
-  <p>Menghubungkan sistem kelistrikan WEC/TEC menuju gardu darat. [Rujukan: Twidell (2021), Bab 11–12; IEC TS 62600-2]</p>
+  <p>Menghubungkan sistem kelistrikan WEC/TEC menuju gardu darat. [Rujukan: Twidell (2021), Bab 11–12; IEC TC 114 (2015–2023), IEC TS 62600-2 &amp; -30]</p>
   <h4>Kesalahan umum</h4>
   <p>Memakai kabel laut statis standar untuk menghubungkan pelampung yang terus naik-turun sehingga inti tembaga patah dalam hitungan bulan.</p>
 </details>
@@ -1844,7 +1844,7 @@
   <ul>
     <li>Rugi daya saluran AC tiga fasa: $P_{\text{rugi}} = 3 I^2 R$.</li>
     <li>Peran gardu pengumpul bawah laut (<em>subsea hub</em>) untuk menyatukan kabel dari beberapa turbin.</li>
-    <li>Mengapa transmisi AC jarak sangat jauh (>50–100 km) memicu arus kapasitif besar.</li>
+    <li>Mengapa transmisi AC jarak sangat jauh (&gt;50–100 km) memicu arus kapasitif besar.</li>
     <li>Pengantar singkat pilihan HVDC hanya untuk proyek skala ratusan MW di lepas pantai jauh.</li>
   </ul>
   <h4>Definisi &amp; notasi</h4>
@@ -1856,7 +1856,7 @@
   <h4>Batas Cakupan</h4>
   <p>Tidak menghitung penurunan daya akibat arus pengisian kapasitif atau efek kulit konduktor.</p>
   <h4>Keterkaitan</h4>
-  <p>Selaras dengan prinsip transmisi daya pada <em>Blueprint Buku 32</em>. [Rujukan: Twidell (2021), Bab 11–12; IEC TS 62600-2]</p>
+  <p>Selaras dengan prinsip transmisi daya pada <em>Blueprint Buku 32</em>. [Rujukan: Twidell (2021), Bab 11–12; IEC TC 114 (2015–2023), IEC TS 62600-2 &amp; -30]</p>
   <h4>Kesalahan umum</h4>
   <p>Merancang ekspor daya megawatt menggunakan tegangan rendah 380/400 V melintasi beberapa kilometer bawah laut.</p>
 </details>
@@ -1882,7 +1882,7 @@
   <h4>Batas Cakupan</h4>
   <p>Tidak membahas prosedur teknis penyambungan kabel laut dengan kapal <em>cable-laying vessel</em>.</p>
   <h4>Keterkaitan</h4>
-  <p>Terhubung dengan tata ruang laut pada Bab 15. [Rujukan: Twidell (2021), Bab 11–12; IEC TS 62600-2]</p>
+  <p>Terhubung dengan tata ruang laut pada Bab 15. [Rujukan: Twidell (2021), Bab 11–12; IEC TC 114 (2015–2023), IEC TS 62600-2 &amp; -30]</p>
   <h4>Kesalahan umum</h4>
   <p>Menggelar kabel telanjang di atas dasar laut dekat jalur pelayaran umum tanpa perlindungan fisik atau pemetaan.</p>
 </details>
@@ -1908,7 +1908,7 @@
   <h4>Batas Cakupan</h4>
   <p>Tidak membahas penjadwalan logistik maritim berbasis prakiraan gelombang probabilistik.</p>
   <h4>Keterkaitan</h4>
-  <p>Menjadi faktor biaya OPEX paling dominan pada analisis LCOE Bab 16. [Rujukan: Twidell (2021), Bab 11–12; IEC TS 62600-2]</p>
+  <p>Menjadi faktor biaya OPEX paling dominan pada analisis LCOE Bab 16. [Rujukan: Twidell (2021), Bab 11–12; IEC TC 114 (2015–2023), IEC TS 62600-2 &amp; -30]</p>
   <h4>Kesalahan umum</h4>
   <p>Menganggap biaya pemeliharaan mesin laut sama rendahnya dengan PLTA darat atau PLTS.</p>
 </details>
@@ -1938,7 +1938,7 @@
   <h4>Batas Cakupan</h4>
   <p>Tidak membahas metode survei akustik pasif mamalia laut (<em>hydrophone</em>).</p>
   <h4>Keterkaitan</h4>
-  <p>Menjaga keseimbangan keberlanjutan di seluruh teknologi Bab 3–11. [Rujukan: Peake (2018); Twidell (2021), Bab 11–13; IEC TS 62600]</p>
+  <p>Menjaga keseimbangan keberlanjutan di seluruh teknologi Bab 3–11. [Rujukan: Peake (2018), Bab 8; Twidell (2021), Bab 11–13; IEC TC 114 (2015–2023), IEC TS 62600-1]</p>
   <h4>Kesalahan umum</h4>
   <p>Menyamakan risiko tabrakan turbin arus putaran lambat dengan baling-baling kapal cepat tanpa dasar bukti.</p>
 </details>
@@ -1964,7 +1964,7 @@
   <h4>Batas Cakupan</h4>
   <p>Tidak menjalankan model numerik transport sedimen pantai.</p>
   <h4>Keterkaitan</h4>
-  <p>Berkaitan erat dengan pemilihan lokasi <em>shoreline/nearshore</em> pada Bab 7. [Rujukan: Peake (2018); Twidell (2021), Bab 11–13; IEC TS 62600]</p>
+  <p>Berkaitan erat dengan pemilihan lokasi <em>shoreline/nearshore</em> pada Bab 7. [Rujukan: Peake (2018), Bab 8; Twidell (2021), Bab 11–13; IEC TC 114 (2015–2023), IEC TS 62600-1]</p>
   <h4>Kesalahan umum</h4>
   <p>Membangun bendungan pasang surut penuh di muara berlumpur tanpa menghitung laju pengendapan sedimen pasca-penutupan.</p>
 </details>
@@ -1990,7 +1990,7 @@
   <h4>Batas Cakupan</h4>
   <p>Tidak membahas regulasi zonasi laut per provinsi secara pasal per pasal.</p>
   <h4>Keterkaitan</h4>
-  <p>Penting bagi kelancaran tahap studi kelayakan di Bab 16–17. [Rujukan: Peake (2018); Twidell (2021), Bab 11–13; IEC TS 62600]</p>
+  <p>Penting bagi kelancaran tahap studi kelayakan di Bab 16–17. [Rujukan: Peake (2018), Bab 8; Twidell (2021), Bab 11–13; IEC TC 114 (2015–2023), IEC TS 62600-1]</p>
   <h4>Kesalahan umum</h4>
   <p>Menetapkan titik pemasangan turbin semata dari data kecepatan arus tanpa berkonsultasi dengan komunitas nelayan setempat.</p>
 </details>
@@ -2016,7 +2016,7 @@
   <h4>Batas Cakupan</h4>
   <p>Tidak menyusun inventarisasi daur hidup (LCI) terperinci standar ISO 14040.</p>
   <h4>Keterkaitan</h4>
-  <p>Melengkapi perbandingan kelayakan lingkungan di Bab 1. [Rujukan: Peake (2018); Twidell (2021), Bab 11–13; IEC TS 62600]</p>
+  <p>Melengkapi perbandingan kelayakan lingkungan di Bab 1. [Rujukan: Peake (2018), Bab 8; Twidell (2021), Bab 11–13; IEC TC 114 (2015–2023), IEC TS 62600-1]</p>
   <h4>Kesalahan umum</h4>
   <p>Mengira energi laut memiliki emisi daur hidup mutlak nol dengan mengabaikan energi produksi baja dan operasional kapal.</p>
 </details>
@@ -2042,7 +2042,7 @@
   <h4>Batas Cakupan</h4>
   <p>Tidak membahas prosedur pemotongan baja bawah air dengan las oksigen atau kawat intan.</p>
   <h4>Keterkaitan</h4>
-  <p>Menutup aspek keberlanjutan sebelum memasuki keekonomian pada Bab 16. [Rujukan: Peake (2018); Twidell (2021), Bab 11–13; IEC TS 62600]</p>
+  <p>Menutup aspek keberlanjutan sebelum memasuki keekonomian pada Bab 16. [Rujukan: Peake (2018), Bab 8; Twidell (2021), Bab 11–13; IEC TC 114 (2015–2023), IEC TS 62600-1]</p>
   <h4>Kesalahan umum</h4>
   <p>Menunda pemikiran soal pembongkaran hingga tahun ke-25 ketika perusahaan pengelola mungkin sudah berubah.</p>
 </details>
@@ -2072,7 +2072,7 @@
   <h4>Batas Cakupan</h4>
   <p>Angka porsi biaya bersifat umum konseptual, bukan penawaran komersial proyek.</p>
   <h4>Keterkaitan</h4>
-  <p>Menjadi input utama perhitungan LCOE pada Subbab 16.B. [Rujukan: Peake (2018); Twidell (2021), Bab 11–13; IEC TS 62600]</p>
+  <p>Menjadi input utama perhitungan LCOE pada Subbab 16.B. [Rujukan: Peake (2018), Bab 8 &amp; 10; Twidell (2021), Bab 11–13; IEC TC 114 (2015–2023), IEC TS 62600-100 &amp; -200]</p>
   <h4>Kesalahan umum</h4>
   <p>Membandingkan LCOE proyek energi laut perdana (FOAK) secara tidak adil terhadap harga energi surya komersial yang sudah diproduksi jutaan megawatt.</p>
 </details>
@@ -2098,9 +2098,9 @@
   <h4>Batas Cakupan</h4>
   <p>Model penyederhanaan tanpa memperhitungkan insentif pajak, depresiasi, dan subsidi energi bersih.</p>
   <h4>Keterkaitan</h4>
-  <p>Menunjukkan jalan menuju kelayakan komersial pada pasar terisolasi (pulau kecil). [Rujukan: Peake (2018); Twidell (2021), Bab 11–13; IEC TS 62600]</p>
+  <p>Menunjukkan jalan menuju kelayakan komersial pada pasar terisolasi (pulau kecil). [Rujukan: Peake (2018), Bab 8 &amp; 10; Twidell (2021), Bab 11–13; IEC TC 114 (2015–2023), IEC TS 62600-100 &amp; -200]</p>
   <h4>Kesalahan umum</h4>
-  <p>Menggunakan tingkat diskonto terlalu rendah (<4 persen) untuk proyek laut berisiko tinggi sehingga LCOE tampak terlalu murah.</p>
+  <p>Menggunakan tingkat diskonto terlalu rendah (&lt;4 persen) untuk proyek laut berisiko tinggi sehingga LCOE tampak terlalu murah.</p>
 </details>
 <details>
 <summary><h3>C. Pasar Awal (Niche Markets) yang Kompetitif Lebih Dulu</h3></summary>
@@ -2124,7 +2124,7 @@
   <h4>Batas Cakupan</h4>
   <p>Tidak mencantumkan tarif listrik pulau terpencil resmi.</p>
   <h4>Keterkaitan</h4>
-  <p>Menghubungkan strategi komersial ke konteks negara kepulauan Indonesia di Bab 17. [Rujukan: Peake (2018); Twidell (2021), Bab 11–13; IEC TS 62600]</p>
+  <p>Menghubungkan strategi komersial ke konteks negara kepulauan Indonesia di Bab 17. [Rujukan: Peake (2018), Bab 8 &amp; 10; Twidell (2021), Bab 11–13; IEC TC 114 (2015–2023), IEC TS 62600-100 &amp; -200]</p>
   <h4>Kesalahan umum</h4>
   <p>Memaksa proyek energi laut skala kecil bersaing langsung dengan listrik jaringan utama Jawa-Bali yang murah.</p>
 </details>
@@ -2150,7 +2150,7 @@
   <h4>Batas Cakupan</h4>
   <p>Tidak membahas klausul polis asuransi maritim.</p>
   <h4>Keterkaitan</h4>
-  <p>Melengkapi analisis kesiapan teknologi pada Bab 1.B. [Rujukan: Peake (2018); Twidell (2021), Bab 11–13; IEC TS 62600]</p>
+  <p>Melengkapi analisis kesiapan teknologi pada Bab 1.B. [Rujukan: Peake (2018), Bab 8 &amp; 10; Twidell (2021), Bab 11–13; IEC TC 114 (2015–2023), IEC TS 62600-100 &amp; -200]</p>
   <h4>Kesalahan umum</h4>
   <p>Melompat langsung dari simulasi komputer ke prototipe megawatt di laut lepas tanpa uji tangki bertahap.</p>
 </details>
@@ -2176,7 +2176,7 @@
   <h4>Batas Cakupan</h4>
   <p>Tidak memodelkan optimasi rasio kapasitas gabungan angin–gelombang.</p>
   <h4>Keterkaitan</h4>
-  <p>Menjembatani pembahasan menuju masa depan energi laut di Bab 18. [Rujukan: Peake (2018); Twidell (2021), Bab 11–13; IEC TS 62600]</p>
+  <p>Menjembatani pembahasan menuju masa depan energi laut di Bab 18. [Rujukan: Peake (2018), Bab 8 &amp; 10; Twidell (2021), Bab 11–13; IEC TC 114 (2015–2023), IEC TS 62600-100 &amp; -200]</p>
   <h4>Kesalahan umum</h4>
   <p>Membangun setiap jenis infrastruktur energi laut secara terpisah dengan kabel dan gardu sendiri-sendiri di lokasi yang berdekatan.</p>
 </details>
@@ -2206,7 +2206,7 @@
   <h4>Batas Cakupan</h4>
   <p>Hanya membahas tinjauan geografis dan potensi literatur umum; bukan laporan survei kelayakan lokasi tertentu.</p>
   <h4>Keterkaitan</h4>
-  <p>Mengaplikasikan prinsip <em>tidal stream</em> Bab 4–5 pada geografi nasional. [Rujukan: Peake (2018); Twidell (2021), Bab 11–13; IEC TS 62600]</p>
+  <p>Mengaplikasikan prinsip <em>tidal stream</em> Bab 4–5 pada geografi nasional. [Rujukan: Peake (2018), Bab 8; Twidell (2021), Bab 11–13; IEC TC 114 (2015–2023), IEC TS 62600-101 &amp; -201]</p>
   <h4>Kesalahan umum</h4>
   <p>Mengutip angka kecepatan arus puncak musiman sebagai kecepatan rata-rata tahunan dalam perhitungan kapasitas terpasang.</p>
 </details>
@@ -2232,7 +2232,7 @@
   <h4>Batas Cakupan</h4>
   <p>Tidak menyajikan peta spasio-temporal resmi energi gelombang nasional.</p>
   <h4>Keterkaitan</h4>
-  <p>Mengaplikasikan fisika gelombang Bab 6 dan pemilihan WEC Bab 7–8. [Rujukan: Peake (2018); Twidell (2021), Bab 11–13; IEC TS 62600]</p>
+  <p>Mengaplikasikan fisika gelombang Bab 6 dan pemilihan WEC Bab 7–8. [Rujukan: Peake (2018), Bab 8; Twidell (2021), Bab 11–13; IEC TC 114 (2015–2023), IEC TS 62600-101 &amp; -201]</p>
   <h4>Kesalahan umum</h4>
   <p>Mencoba membangun pembangkit gelombang samudra di perairan terlindung dangkal Laut Jawa bagian utara yang gelombang rata-ratanya kecil.</p>
 </details>
@@ -2245,7 +2245,7 @@
   <h4>Poin bahasan</h4>
   <ul>
     <li>Tunggang pasang tipikal Indonesia berada pada kisaran 1–3 m (mikrotidal–mesotidal).</li>
-    <li>Pembandingan terhadap situs dunia (La Rance 8–13 m, Teluk Fundy >12 m).</li>
+    <li>Pembandingan terhadap situs dunia (La Rance 8–13 m, Teluk Fundy &gt;12 m).</li>
     <li>Pengaruh rumus kuadratik $R^2$: tunggang 2 m hanya menyimpan 1/9 energi dibanding tunggang 6 m.</li>
     <li>Pengecualian potensial terbatas di beberapa teluk sempit di kawasan timur Indonesia (misalnya Papua bagian selatan).</li>
   </ul>
@@ -2258,7 +2258,7 @@
   <h4>Batas Cakupan</h4>
   <p>Tidak menutup kemungkinan kajian mikro di teluk khusus tertentu.</p>
   <h4>Keterkaitan</h4>
-  <p>Mencegah salah pilih teknologi sebagaimana diingatkan pada Bab 1.C dan Bab 3.A. [Rujukan: Peake (2018); Twidell (2021), Bab 11–13; IEC TS 62600]</p>
+  <p>Mencegah salah pilih teknologi sebagaimana diingatkan pada Bab 1.C dan Bab 3.A. [Rujukan: Peake (2018), Bab 8; Twidell (2021), Bab 11–13; IEC TC 114 (2015–2023), IEC TS 62600-101 &amp; -201]</p>
   <h4>Kesalahan umum</h4>
   <p>Menyalin rencana konstruksi bendungan pasang surut raksasa dari negara ber-tunggang tinggi tanpa mengevaluasi data pasang lokal.</p>
 </details>
@@ -2284,7 +2284,7 @@
   <h4>Batas Cakupan</h4>
   <p>Tidak menampilkan analisis finansial situs tertentu.</p>
   <h4>Keterkaitan</h4>
-  <p>Mengaplikasikan prinsip OTEC Bab 10 ke lanskap nusantara. [Rujukan: Peake (2018); Twidell (2021), Bab 11–13; IEC TS 62600]</p>
+  <p>Mengaplikasikan prinsip OTEC Bab 10 ke lanskap nusantara. [Rujukan: Peake (2018), Bab 8; Twidell (2021), Bab 11–13; IEC TC 114 (2015–2023), IEC TS 62600-101 &amp; -201]</p>
   <h4>Kesalahan umum</h4>
   <p>Mengabaikan dampak arus laut dalam kencang dan gempa bumi bawah laut dalam perencanaan pipa air dingin.</p>
 </details>
@@ -2310,7 +2310,7 @@
   <h4>Batas Cakupan</h4>
   <p>Tidak membahas rancangan undang-undang atau tarif listrik resmi tertentu.</p>
   <h4>Keterkaitan</h4>
-  <p>Menghubungkan seluruh buku menuju penutup pada Bab 18. [Rujukan: Peake (2018); Twidell (2021), Bab 11–13; IEC TS 62600]</p>
+  <p>Menghubungkan seluruh buku menuju penutup pada Bab 18. [Rujukan: Peake (2018), Bab 8; Twidell (2021), Bab 11–13; IEC TC 114 (2015–2023), IEC TS 62600-101 &amp; -201]</p>
   <h4>Kesalahan umum</h4>
   <p>Berharap proyek energi laut langsung berjalan komersial skala besar tanpa dukungan fasilitas uji dan keterlibatan industri maritim lokal.</p>
 </details>
@@ -2340,7 +2340,7 @@
   <h4>Batas Cakupan</h4>
   <p>Tidak membahas algoritme kecerdasan buatan spesifik untuk <em>digital twin</em>.</p>
   <h4>Keterkaitan</h4>
-  <p>Menjawab tantangan O&M dan jendela cuaca dari Bab 14 dan Bab 16. [Rujukan: Peake (2018); Twidell (2021), Bab 11–13; IEC TS 62600]</p>
+  <p>Menjawab tantangan O&M dan jendela cuaca dari Bab 14 dan Bab 16. [Rujukan: Peake (2018), Bab 8 &amp; 11; Twidell (2021), Bab 11–13; IEC TC 114 (2015–2023), IEC TS 62600 Series]</p>
   <h4>Kesalahan umum</h4>
   <p>Merancang mesin laut kompak yang harus dibongkar total di laut terbuka hanya untuk mengganti satu bantalan atau sensor kecil.</p>
 </details>
@@ -2366,7 +2366,7 @@
   <h4>Batas Cakupan</h4>
   <p>Tidak menyajikan ramalan tahun pasti komersialisasi material baru.</p>
   <h4>Keterkaitan</h4>
-  <p>Melengkapi tinjauan perbandingan TRL pada Bab 1 dan Bab 11. [Rujukan: Peake (2018); Twidell (2021), Bab 11–13; IEC TS 62600]</p>
+  <p>Melengkapi tinjauan perbandingan TRL pada Bab 1 dan Bab 11. [Rujukan: Peake (2018), Bab 8 &amp; 11; Twidell (2021), Bab 11–13; IEC TC 114 (2015–2023), IEC TS 62600 Series]</p>
   <h4>Kesalahan umum</h4>
   <p>Mengasumsikan terobosan material baru otomatis menyelesaikan masalah tambatan, jendela cuaca, dan izin ruang laut.</p>
 </details>
@@ -2392,7 +2392,7 @@
   <h4>Batas Cakupan</h4>
   <p>Tidak membahas desain detail sel elektroliser PEM atau kompresor hidrogen.</p>
   <h4>Keterkaitan</h4>
-  <p>Memperluas opsi pasar awal (<em>niche market</em>) dari Subbab 16.C. [Rujukan: Peake (2018); Twidell (2021), Bab 11–13; IEC TS 62600]</p>
+  <p>Memperluas opsi pasar awal (<em>niche market</em>) dari Subbab 16.C. [Rujukan: Peake (2018), Bab 8 &amp; 11; Twidell (2021), Bab 11–13; IEC TC 114 (2015–2023), IEC TS 62600 Series]</p>
   <h4>Kesalahan umum</h4>
   <p>Mengabaikan fluktuasi daya gelombang yang dapat mengurangi efisiensi dan umur elektroliser tanpa penyangga daya sesaat.</p>
 </details>
@@ -2418,7 +2418,7 @@
   <h4>Batas Cakupan</h4>
   <p>Tidak membuat proyeksi bauran energi global tertentu per tahun.</p>
   <h4>Keterkaitan</h4>
-  <p>Menutup perspektif makro yang dibuka sejak Bab 1. [Rujukan: Peake (2018); Twidell (2021), Bab 11–13; IEC TS 62600]</p>
+  <p>Menutup perspektif makro yang dibuka sejak Bab 1. [Rujukan: Peake (2018), Bab 8 &amp; 11; Twidell (2021), Bab 11–13; IEC TC 114 (2015–2023), IEC TS 62600 Series]</p>
   <h4>Kesalahan umum</h4>
   <p>Memosisikan energi laut sebagai solusi tunggal untuk wilayah pedalaman daratan jauh dari pesisir.</p>
 </details>
@@ -2444,7 +2444,7 @@
   <h4>Batas Cakupan</h4>
   <p>Menutup pembahasan tingkat konsep dan rekayasa terapan; proyek nyata wajib melalui survei batimetri, ADCP, gelombang, dan AMDAL lengkap.</p>
   <h4>Keterkaitan</h4>
-  <p>Menutup keseluruhan Buku 33 dalam seri Pembangkit Daya Termal dan Mesin Energi Terbarukan. [Rujukan: Peake (2018); Twidell (2021), Bab 11–13; IEC TS 62600]</p>
+  <p>Menutup keseluruhan Buku 33 dalam seri Pembangkit Daya Termal dan Mesin Energi Terbarukan. [Rujukan: Peake (2018), Bab 8 &amp; 11; Twidell (2021), Bab 11–13; IEC TC 114 (2015–2023), IEC TS 62600 Series]</p>
   <h4>Kesalahan umum</h4>
   <p>Mengeksekusi proyek energi laut tanpa survei data situs jangka panjang dan tanpa memperhitungkan korosi, <em>biofouling</em>, serta risiko badai.</p>
 </details>
