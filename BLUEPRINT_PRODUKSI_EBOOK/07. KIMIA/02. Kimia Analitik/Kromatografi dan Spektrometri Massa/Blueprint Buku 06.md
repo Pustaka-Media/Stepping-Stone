@@ -1124,7 +1124,7 @@
 <h4>Rumus &amp; prosedur</h4>
 <p>Nonaktifkan lampu kilat (<em>flash</em>) kamera saat memotret di dalam bilik UV agar pantulan cahaya putih tidak menyamarkan noda fluoresensi.</p>
 <h4>Contoh &amp; latihan</h4>
-<p>Pada pemotretan UV $366\,\mathrm{nm}$ menggunakan ponsel pintar atau kamera DSLR, mode otomatis sering menaikkan eksposur berlebih hingga latar belakang tampak ungu pucat. Pengaturan manual *ISO rendah ($100\text{–}400$)<em> dan </em>exposure lock* menghasilkan latar gelap bersih dengan warna noda akurat. Latihan: sebutkan 2 bahaya langsung paparan UV $254\,\mathrm{nm}$ tanpa pelindung.</p>
+<p>Pada pemotretan UV $366\,\mathrm{nm}$ menggunakan ponsel pintar atau kamera DSLR, mode otomatis sering menaikkan eksposur berlebih hingga latar belakang tampak ungu pucat. Pengaturan manual <em>ISO rendah ($100\text{–}400$)</em> dan <em>exposure lock</em> menghasilkan latar gelap bersih dengan warna noda akurat. Latihan: sebutkan 2 bahaya langsung paparan UV $254\,\mathrm{nm}$ tanpa pelindung.</p>
 <h4>Batas Cakupan</h4>
 <p>Berfokus pada keselamatan dan standar dokumentasi visual UV KLT. Sumber: Reich & Schibli (2007), High-Performance Thin-Layer Chromatography for the Analysis of Medicinal Plants.</p>
 <h4>Keterkaitan</h4>
@@ -1229,7 +1229,7 @@
 <h4>Tujuan</h4>
 <p>Mengonfirmasi identitas kelas metabolit sekunder secara selektif melalui reaksi kimia khas.</p>
 <h4>Poin bahasan</h4>
-<p>Pereaksi spesifik mempersempit dugaan golongan senyawa: <strong>Dragendorff</strong> (bismut subnitrat + kalium iodida) menghasilkan noda jingga-merah di atas latar kuning untuk <strong>alkaloid</strong>; <strong>NP/PEG</strong> (Natural Products reagent / <em>aminoethyl diphenylborinate</em> diikuti polietilenglikol) menghasilkan fluoresensi kuning/jingga/hijau/biru menyala pada UV $366\,\mathrm{nm}$ untuk <strong>flavonoid dan asam fenolat</strong>; dan **$\mathrm{FeCl_3}$<strong> menghasilkan biru-hitam/hijau gelap untuk </strong>fenol dan tanin**.</p>
+<p>Pereaksi spesifik mempersempit dugaan golongan senyawa: <strong>Dragendorff</strong> (bismut subnitrat + kalium iodida) menghasilkan noda jingga-merah di atas latar kuning untuk <strong>alkaloid</strong>; <strong>NP/PEG</strong> (Natural Products reagent / <em>aminoethyl diphenylborinate</em> diikuti polietilenglikol) menghasilkan fluoresensi kuning/jingga/hijau/biru menyala pada UV $366\,\mathrm{nm}$ untuk <strong>flavonoid dan asam fenolat</strong>; dan <strong>$\mathrm{FeCl_3}$</strong> menghasilkan biru-hitam/hijau gelap untuk <strong>fenol dan tanin</strong>.</p>
 <h4>Definisi &amp; notasi</h4>
 <p>Pereaksi spesifik tetap dapat memberikan positif palsu (mis. Dragendorff juga bereaksi lemah dengan beberapa kumarin, lakton, atau protein).</p>
 <h4>Rumus &amp; prosedur</h4>
@@ -1478,7 +1478,7 @@
 <h4>Rumus &amp; prosedur</h4>
 <p>Hindari pernyataan mutlak '100% pasti senyawa murni X' hanya berdasarkan satu pelat KLT.</p>
 <h4>Contoh &amp; latihan</h4>
-<p>Contoh kalimat laporan akurat: *"Noda utama ekstrak pada $R_f = 0{,}48$ (silika gel 60 F254; toluena/etil asetat $7{:}3$) menunjukkan warna dan quenching UV 254 nm identik dengan standar kuersetin, konsisten dengan keberadaan senyawa tersebut."* Latihan: sebutkan 4 informasi kondisi kromatografi yang wajib tertera pada keterangan gambar pelat KLT di laporan.</p>
+<p>Contoh kalimat laporan akurat: <em>"Noda utama ekstrak pada $R_f = 0{,}48$ (silika gel 60 F254; toluena/etil asetat $7{:}3$) menunjukkan warna dan quenching UV 254 nm identik dengan standar kuersetin, konsisten dengan keberadaan senyawa tersebut."</em> Latihan: sebutkan 4 informasi kondisi kromatografi yang wajib tertera pada keterangan gambar pelat KLT di laporan.</p>
 <h4>Batas Cakupan</h4>
 <p>Menegaskan etika pelaporan hasil KLT. Sumber: Reich & Schibli (2007), High-Performance Thin-Layer Chromatography for the Analysis of Medicinal Plants.</p>
 <h4>Keterkaitan</h4>
@@ -1631,7 +1631,7 @@
 <h4>Tujuan</h4>
 <p>Menerjemahkan hasil KLT menjadi rasio pelarut optimal bagi pemurnian skala laboratorium.</p>
 <h4>Poin bahasan</h4>
-<p>Memilih eluen kromatografi kolom gravitasi atau <em>flash</em> secara langsung sangat boros pelarut. Dengan KLT, peneliti mencari campuran pelarut yang memberikan nilai $R_f$ produk target sekitar **$0{,}25\text{–}0{,}35$** dan selisih $\Delta R_f \ge 0{,}15$ dari pengotor terdekat. Perkiraan volume elusi kolom (<em>column volumes</em>, CV) adalah kebalikan dari $R_f$.</p>
+<p>Memilih eluen kromatografi kolom gravitasi atau <em>flash</em> secara langsung sangat boros pelarut. Dengan KLT, peneliti mencari campuran pelarut yang memberikan nilai $R_f$ produk target sekitar <strong>$0{,}25\text{–}0{,}35$</strong> dan selisih $\Delta R_f \ge 0{,}15$ dari pengotor terdekat. Perkiraan volume elusi kolom (<em>column volumes</em>, CV) adalah kebalikan dari $R_f$.</p>
 <h4>Definisi &amp; notasi</h4>
 <p>Rumus perkiraan cepat: $\mathrm{CV} \approx \frac{1}{R_f}$ (mis. $R_f = 0{,}25$ butuh $\approx 4\,\mathrm{CV}$ eluen untuk keluar dari kolom silika).</p>
 <h4>Rumus &amp; prosedur</h4>
@@ -2050,7 +2050,7 @@
 <h4>Poin bahasan</h4>
 <p>Karena pelat fisik KLT lambat laun memudar warnanya dan lapisan silika rapuh, arsip foto digital asli merupakan rekaman utama (<em>raw data</em>). Sesuai prinsip <strong>ALCOA+</strong> (<em>Attributable, Legible, Contemporaneous, Original, Accurate</em>), simpan berkas gambar mentah tanpa penyuntingan (<em>filter</em>/manipulasi warna), lengkap dengan metadata waktu pengambilan, nomor batch pelat, dan identitas analis.</p>
 <h4>Definisi &amp; notasi</h4>
-<p>Simpan foto dalam format <em>lossless</em> (TIFF atau PNG) dengan penamaan konsisten (mis. `YYYYMMDD_Sampel_Eluen_UV254.png`) beserta cadangan (<em>backup</em>).</p>
+<p>Simpan foto dalam format <em>lossless</em> (TIFF atau PNG) dengan penamaan konsisten (mis. <code>YYYYMMDD_Sampel_Eluen_UV254.png</code>) beserta cadangan (<em>backup</em>).</p>
 <h4>Rumus &amp; prosedur</h4>
 <p>Dilarang keras menghapus noda artefak atau menaikkan kontras selektif pada satu jalur saja untuk mempercantik tampilan laporan.</p>
 <h4>Contoh &amp; latihan</h4>
@@ -2075,7 +2075,7 @@
 <h4>Tujuan</h4>
 <p>Mengidentifikasi akar masalah bentuk noda tidak simetris dan menentukan tindakan koreksi cepat.</p>
 <h4>Poin bahasan</h4>
-<p>Noda *<em>berekor (</em>tailing<em>)</em><em> umumnya disebabkan oleh: (1) kelebihan beban sampel (</em>overloading<em>), (2) interaksi asam-basa sekunder analit dengan silanol (kurang aditif asam/basa), atau (3) kelarutan rendah analit di eluen. Sebaliknya, noda </em><em>mendahului (</em>fronting<em>)</em>* biasanya muncul akibat kelebihan muatan berat pada zona jenuh silika atau polaritas pelarut penotolan terlalu tinggi.</p>
+<p>Noda <strong>berekor (<em>tailing</em>)</strong> umumnya disebabkan oleh: (1) kelebihan beban sampel (<em>overloading</em>), (2) interaksi asam-basa sekunder analit dengan silanol (kurang aditif asam/basa), atau (3) kelarutan rendah analit di eluen. Sebaliknya, noda <strong>mendahului (<em>fronting</em>)</strong> biasanya muncul akibat kelebihan muatan berat pada zona jenuh silika atau polaritas pelarut penotolan terlalu tinggi.</p>
 <h4>Definisi &amp; notasi</h4>
 <p>Pemeriksaan cepat: encerkan sampel $2\text{–}5\times$; jika <em>tailing</em> hilang, masalahnya <em>overloading</em>; jika tetap berekor, tambahkan $0{,}5\text{–}1\%$ asam format (analit asam) atau $\mathrm{NH_4OH/DEA}$ (analit basa).</p>
 <h4>Rumus &amp; prosedur</h4>
@@ -2096,7 +2096,7 @@
 <h4>Tujuan</h4>
 <p>Menangani distorsi garis depan pelarut serta artefak pemisahan palsu.</p>
 <h4>Poin bahasan</h4>
-<p>*<em>Efek tepi (</em>edge effect<em>)<strong> tampak saat jalur pinggir bergerak lebih cepat (membentuk kurva 'senyum') atau lebih lambat dibanding jalur tengah akibat </strong>bejana kurang jenuh uap<strong> atau aliran udara panas asimetris. Sementara itu, </strong>noda ganda palsu (</em>splitting<em>)</em><em> dapat dipicu oleh degradasi analit di atas silika asam saat pengeringan lama, kelebihan pelarut penotolan, atau efek </em>demixing* eluen.</p>
+<p><strong>Efek tepi (<em>edge effect</em>)</strong> tampak saat jalur pinggir bergerak lebih cepat (membentuk kurva 'senyum') atau lebih lambat dibanding jalur tengah akibat <strong>bejana kurang jenuh uap</strong> atau aliran udara panas asimetris. Sementara itu, <strong>noda ganda palsu (<em>splitting</em>)</strong> dapat dipicu oleh degradasi analit di atas silika asam saat pengeringan lama, kelebihan pelarut penotolan, atau efek <em>demixing</em> eluen.</p>
 <h4>Definisi &amp; notasi</h4>
 <p>Pencegahan ganda: beri margin tepi minimal $15\,\mathrm{mm}$, lapisi dinding bejana dengan kertas saring basah, dan jenuhkan selama $20\text{–}30\,\mathrm{menit}$.</p>
 <h4>Rumus &amp; prosedur</h4>
@@ -2138,7 +2138,7 @@
 <h4>Tujuan</h4>
 <p>Melindungi analis dari paparan uap pelarut organik, debu silika, dan pereaksi asam korosif.</p>
 <h4>Poin bahasan</h4>
-<p>Risiko utama KLT meliputi: (1) <strong>inhalasi uap pelarut organik</strong> (heksana, DCM, toluena, metanol) yang mudah menguap dan mudah terbakar, (2) <strong>partikulat debu silika gel</strong> ($\mathrm{SiO_2}$) saat memotong atau mengerok pelat preparatif, (3) <strong>bahaya bakar/korosi pereaksi asam</strong> (asam sulfat, anisaldehida), dan (4) **cedera mata akibat radiasi UV-C $254\,\mathrm{nm}$**.</p>
+<p>Risiko utama KLT meliputi: (1) <strong>inhalasi uap pelarut organik</strong> (heksana, DCM, toluena, metanol) yang mudah menguap dan mudah terbakar, (2) <strong>partikulat debu silika gel</strong> ($\mathrm{SiO_2}$) saat memotong atau mengerok pelat preparatif, (3) <strong>bahaya bakar/korosi pereaksi asam</strong> (asam sulfat, anisaldehida), dan (4) <strong>cedera mata akibat radiasi UV-C $254\,\mathrm{nm}$</strong>.</p>
 <h4>Definisi &amp; notasi</h4>
 <p>Alat Pelindung Diri (APD) wajib: jas laboratorium, sarung tangan nitril (bukan lateks tipis untuk pelarut organik berat), kacamata keselamatan/anti-UV, dan masker partikulat N95 saat mengerok silika kering.</p>
 <h4>Rumus &amp; prosedur</h4>
