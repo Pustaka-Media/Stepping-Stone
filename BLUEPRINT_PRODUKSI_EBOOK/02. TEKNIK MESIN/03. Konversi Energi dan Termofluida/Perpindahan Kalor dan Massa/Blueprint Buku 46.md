@@ -311,7 +311,7 @@
 
   <h4>Contoh &amp; latihan</h4>
   <ul>
-    <li>Contoh: menguji $T(x)=100+400x-2000x^2$ di $x=0{,}05\ \mathrm{m}$ dengan $\Delta x=0{,}025\ \mathrm{m}$ menunjukkan beda pusat memberikan turunan eksak karena $T'''=0$.</li>
+    <li>Contoh terverifikasi: menguji $T(x)=100+400x-2000x^2$ di $x=0{,}05\ \mathrm{m}$ dengan $\Delta x=0{,}025\ \mathrm{m}$ ($T(0{,}025)=108{,}75$, $T(0{,}05)=115{,}00$, $T(0{,}075)=118{,}75$) menghasilkan beda maju $150{,}00\ \mathrm{K/m}$, beda pusat $200{,}00\ \mathrm{K/m}$, dan turunan eksak $200{,}00\ \mathrm{K/m}$ (galat beda pusat $0{,}00\ \mathrm{K/m}$ karena $T'''=0$).</li>
     <li>Latihan: hitung galat relatif beda maju versus beda pusat pada profil temperatur eksponensial.</li>
   </ul>
 
@@ -398,7 +398,7 @@
 
   <h4>Contoh &amp; latihan</h4>
   <ul>
-    <li>Contoh: menghitung fluks dinding pada profil parabola $T(x)$ dengan tiga node batas menghasilkan nilai fluks dinding identik dengan turunan analitik.</li>
+    <li>Contoh terverifikasi: pada profil parabola $T(x)=100+400x-2000x^2$ dengan $\Delta x=0{,}025\ \mathrm{m}$ ($T_0=100{,}00$, $T_1=108{,}75$, $T_2=115{,}00$), skema tiga titik orde kedua menghasilkan $T'_0 = (-300+435-115)/0{,}05 = 400{,}00\ \mathrm{K/m}$, identik dengan turunan analitik di $x=0$.</li>
     <li>Latihan: turunkan koefisien $(-3, 4, -1)$ dari sistem persamaan linear dua ekspansi Taylor untuk $T_1$ dan $T_2$.</li>
   </ul>
 
@@ -536,7 +536,7 @@
 
   <h4>Contoh &amp; latihan</h4>
   <ul>
-    <li>Contoh: menghitung koefisien node pada sambungan $\Delta x_- = 0{,}01\ \mathrm{m}$ dan $\Delta x_+ = 0{,}02\ \mathrm{m}$ dan memeriksa bahwa jumlah bobot tetangga sama dengan bobot pusat.</li>
+    <li>Contoh terverifikasi: pada sambungan $\Delta x_- = 0{,}01\ \mathrm{m}$ dan $\Delta x_+ = 0{,}02\ \mathrm{m}$, diskretisasi $\frac{2}{0{,}03}\left(\frac{T_{i+1}-T_i}{0{,}02} - \frac{T_i-T_{i-1}}{0{,}01}\right)$ menghasilkan bobot koefisien $3333{,}33\,T_{i+1} - 10000{,}00\,T_i + 6666{,}67\,T_{i-1}$ (jumlah bobot tetangga $10000{,}00$ tepat sama dengan $|a_i|$).</li>
     <li>Latihan: rancang deret geometrik 6 interval untuk tebal dinding $0{,}1\ \mathrm{m}$ dengan pemadatan di dinding kiri.</li>
   </ul>
 
@@ -802,7 +802,7 @@
 
   <h4>Contoh &amp; latihan</h4>
   <ul>
-    <li>Contoh terverifikasi: pelat persegi $0{,}2\times 0{,}2\ \mathrm{m}$ ($\Delta x=\Delta y=0{,}05\ \mathrm{m}$, grid $5\times 5$, 9 node interior) dengan sisi atas $200^\circ\mathrm{C}$ dan tiga sisi lain $20^\circ\mathrm{C}$ menghasilkan: $T_{1,1}=T_{1,3}=97{,}1429^\circ\mathrm{C}$, $T_{1,2}=114{,}8214^\circ\mathrm{C}$, $T_{2,1}=T_{2,3}=53{,}7500^\circ\mathrm{C}$, $T_{2,2}=65{,}0000^\circ\mathrm{C}$, $T_{3,1}=T_{3,3}=32{,}8571^\circ\mathrm{C}$, dan $T_{3,2}=37{,}6786^\circ\mathrm{C}$.</li>
+    <li>Contoh terverifikasi (konvensi indeks matriks: pada subbab ini $(i,j)$ menyatakan (baris dari atas, kolom dari kiri) pada kisi 3×3 interior, berbeda dari indeks Kartesius $(x,y)$ Bab 1E): pelat persegi $0{,}2\times 0{,}2\ \mathrm{m}$ ($\Delta x=\Delta y=0{,}05\ \mathrm{m}$, grid $5\times 5$, 9 node interior) dengan sisi atas $200^\circ\mathrm{C}$ dan tiga sisi lain $20^\circ\mathrm{C}$ menghasilkan: $T_{1,1}=T_{1,3}=97{,}1429^\circ\mathrm{C}$, $T_{1,2}=114{,}8214^\circ\mathrm{C}$, $T_{2,1}=T_{2,3}=53{,}7500^\circ\mathrm{C}$, $T_{2,2}=65{,}0000^\circ\mathrm{C}$, $T_{3,1}=T_{3,3}=32{,}8571^\circ\mathrm{C}$, dan $T_{3,2}=37{,}6786^\circ\mathrm{C}$.</li>
     <li>Latihan: periksa apakah node tengah $T_{2,2} = 65{,}0000^\circ\mathrm{C}$ tepat merupakan rata-rata dari $(T_{1,2}+T_{3,2}+T_{2,1}+T_{2,3})/4$.</li>
   </ul>
 
@@ -845,7 +845,7 @@
 
   <h4>Contoh &amp; latihan</h4>
   <ul>
-    <li>Contoh: menghitung pergeseran temperatur node pusat pelat jika dibangkitkan kalor merata $\dot{q}=5\times 10^4\ \mathrm{W/m^3}$ dengan $k=10\ \mathrm{W/(m\cdot K)}$ dan $\Delta x = 0{,}05\ \mathrm{m}$ ($\dot{q}\Delta x^2/k = 12{,}5\ \mathrm{K}$).</li>
+    <li>Contoh terverifikasi: pada grid $3\times 3$ (1 node pusat) dengan semua sisi batas $20^\circ\mathrm{C}$, pembangkitan kalor merata $\dot{q}=5\times 10^4\ \mathrm{W/m^3}$, $k=10\ \mathrm{W/(m\cdot K)}$, dan $\Delta x = 0{,}05\ \mathrm{m}$ memberi $\dot{q}\Delta x^2/k = 12{,}5\ \mathrm{K}$, sehingga temperatur node pusat naik menjadi $T_{\mathrm{pusat}} = 20 + 12{,}5/4 = 23{,}125^\circ\mathrm{C}$.</li>
     <li>Latihan: modifikasi persamaan node jika pembangkitan panas hanya aktif di setengah area kiri pelat.</li>
   </ul>
 
@@ -888,7 +888,7 @@
 
   <h4>Contoh &amp; latihan</h4>
   <ul>
-    <li>Contoh: menghitung laju kalor keluar pada sisi atas, kiri, kanan, dan bawah pelat $5\times 5$ pada Subbab C dan memeriksa bahwa $Q'_{\mathrm{masuk}}$ mendekati $Q'_{\mathrm{keluar}}$ (keseimbangan energi).</li>
+    <li>Contoh terverifikasi: untuk pelat $5\times 5$ Subbab C dengan $k=10\ \mathrm{W/(m\cdot K)}$ (penjumlahan beda hingga terhadap tiga node interior tepi), diperoleh $Q'_{\mathrm{atas}} = 2908{,}93\ \mathrm{W/m}$, $Q'_{\mathrm{kiri}} = Q'_{\mathrm{kanan}} = 1237{,}50\ \mathrm{W/m}$, dan $Q'_{\mathrm{bawah}} = 433{,}93\ \mathrm{W/m}$, sehingga $Q'_{\mathrm{keluar}} = 2908{,}93\ \mathrm{W/m}$ tepat seimbang dengan $Q'_{\mathrm{masuk}}$ (residu $0{,}00\%$).</li>
     <li>Latihan: bandingkan hasil laju kalor batas atas menggunakan beda maju orde satu versus beda maju orde dua.</li>
   </ul>
 
@@ -1068,7 +1068,7 @@
 
   <h4>Contoh &amp; latihan</h4>
   <ul>
-    <li>Contoh: menguji node sudut luar dengan $h=250\ \mathrm{W/(m^2\cdot K)}$, $k=45\ \mathrm{W/(m\cdot K)}$, $\Delta x=0{,}01\ \mathrm{m}$ ($\mathrm{Bi}_m = 0{,}055556$) dan memeriksa jumlah koefisien pembilang sama dengan penyebut.</li>
+    <li>Contoh terverifikasi: node sudut luar dengan $h=250\ \mathrm{W/(m^2\cdot K)}$, $k=45\ \mathrm{W/(m\cdot K)}$, $\Delta x=0{,}01\ \mathrm{m}$ ($\mathrm{Bi}_m = 0{,}055556$), serta $T_{1,0}=120^\circ\mathrm{C}$, $T_{0,1}=110^\circ\mathrm{C}$, dan $T_\infty=25^\circ\mathrm{C}$ menghasilkan $T_{0,0} = (120 + 110 + 2\times 0{,}055556\times 25)/(2\times 1{,}055556) = 110{,}2632^\circ\mathrm{C}$ (jumlah koefisien pembilang $2+2\mathrm{Bi}_m$ tepat sama dengan penyebut).</li>
     <li>Latihan: turunkan persamaan sudut eksterior bila satu sisi adiabatik dan satu sisi lain berkonveksi.</li>
   </ul>
 
@@ -1333,7 +1333,7 @@
 
   <h4>Contoh &amp; latihan</h4>
   <ul>
-    <li>Contoh: membandingkan $\kappa(A)$ untuk batang 1-D dengan $N=5$ node interior vs $N=50$ node interior (pertumbuhan kuadratik terhadap $N$).</li>
+    <li>Contoh terverifikasi: bilangan kondisi matriks tridiagonal 1-D $\kappa(A) = \frac{1+\cos(\pi/(N+1))}{1-\cos(\pi/(N+1))}$ meningkat tajam dari $\kappa = 13{,}93$ ($N=5$) menjadi $\kappa = 48{,}37$ ($N=10$) dan $\kappa = 178{,}06$ ($N=20$), menunjukkan pertumbuhan asimtotik kuadratik terhadap $N$.</li>
     <li>Latihan: jelaskan mengapa masalah dengan lompatan $k$ sebesar $10^4$ memiliki bilangan kondisi sangat tinggi.</li>
   </ul>
 
@@ -1647,7 +1647,7 @@
 
   <h4>Contoh &amp; latihan</h4>
   <ul>
-    <li>Contoh: pipa baja ($r_1=0{,}05\ \mathrm{m}$, $r_2=0{,}10\ \mathrm{m}$, $\Delta r=0{,}0125\ \mathrm{m}$) menunjukkan penurunan suhu lebih curam di dekat dinding dalam karena luas perpindahan lebih kecil.</li>
+    <li>Contoh terverifikasi: pipa silindris ($r_1=0{,}05\ \mathrm{m}$, $r_2=0{,}10\ \mathrm{m}$, $\Delta r=0{,}0125\ \mathrm{m}$, $T(r_1)=150^\circ\mathrm{C}$, $T(r_2)=30^\circ\mathrm{C}$) menghasilkan node interior numerik $T(0{,}0625)=111{,}4209^\circ\mathrm{C}$, $T(0{,}0750)=79{,}8561^\circ\mathrm{C}$, dan $T(0{,}0875)=53{,}1475^\circ\mathrm{C}$ (analitik logaritmik: $111{,}3686$, $79{,}8045$, dan $53{,}1174^\circ\mathrm{C}$; galat maksimum $0{,}0522^\circ\mathrm{C}$).</li>
     <li>Latihan: bandingkan hasil skema konservatif di atas terhadap bentuk non-konservatif $\frac{d^2T}{dr^2} + \frac{1}{r}\frac{dT}{dr} = 0$.</li>
   </ul>
 
@@ -1956,7 +1956,7 @@
 
   <h4>Contoh &amp; latihan</h4>
   <ul>
-    <li>Contoh: membuktikan bahwa saat $\Delta x = \Delta y$ dan $k$ seragam, persamaan FVM 2-D identik secara aljabar dengan stensil lima titik FDM Bab 4C.</li>
+    <li>Contoh terverifikasi: saat $\Delta x = \Delta y$ dan $k$ seragam, FVM 2-D identik dengan stensil lima titik FDM Bab 4C. Untuk antarmuka baja ($k_1=45\ \mathrm{W/(m\cdot K)}$) dan wol mineral ($k_2=0{,}04\ \mathrm{W/(m\cdot K)}$) berjarak $\Delta x=0{,}02\ \mathrm{m}$, konduktivitas harmonik $k_e=0{,}079929\ \mathrm{W/(m\cdot K)}$ memberi koefisien $a_E = k_e/\Delta x = 3{,}9964\ \mathrm{W/(m^2\cdot K)}$.</li>
     <li>Latihan: hitung nilai $a_E$ bila CV $P$ adalah baja dan CV $E$ adalah wol mineral dengan $\Delta x = \Delta y = 0{,}02\ \mathrm{m}$.</li>
   </ul>
 
@@ -2092,7 +2092,7 @@
 
   <h4>Contoh &amp; latihan</h4>
   <ul>
-    <li>Contoh: bila $\mathrm{Fo} = 0{,}25$ dan $\dot{q}=0$, temperatur node baru adalah rata-rata berbobot $0{,}25 T_{i+1}^p + 0{,}50 T_i^p + 0{,}25 T_{i-1}^p$.</li>
+    <li>Contoh terverifikasi: bila $\mathrm{Fo} = 0{,}20$ dan $\dot{q}=0$ pada kondisi awal $T^0 = [100, 20, 20, 20, 20]^\circ\mathrm{C}$, satu langkah FTCS menghasilkan $T_1^1 = 0{,}20(100+20) + 0{,}60(20) = 36{,}00^\circ\mathrm{C}$ (terikat ketat dalam rentang batas $20\text{--}100^\circ\mathrm{C}$).</li>
     <li>Latihan: hitung langkah pertama pada pelat baja seragam $20^\circ\mathrm{C}$ yang sisi kirinya tiba-tiba dinaikkan ke $120^\circ\mathrm{C}$ dengan $\mathrm{Fo}=0{,}2$.</li>
   </ul>
 
@@ -2314,7 +2314,7 @@
 
   <h4>Contoh &amp; latihan</h4>
   <ul>
-    <li>Contoh: periksa bahwa matriks tridiagonal BTCS selalu dominan diagonal ketat karena $|1+2\mathrm{Fo}| \gt |-\mathrm{Fo}|+|-\mathrm{Fo}| = 2\mathrm{Fo}$ untuk semua $\mathrm{Fo} \gt 0$.</li>
+    <li>Contoh terverifikasi: matriks tridiagonal BTCS selalu dominan diagonal ketat karena $|1+2\mathrm{Fo}| \gt 2\mathrm{Fo}$ untuk semua $\mathrm{Fo}\gt 0$. Untuk $\mathrm{Fo}=1{,}0$ pada 3 node interior ($T^0=[100,20,20,20,20]^\circ\mathrm{C}$), satu langkah waktu BTCS memberi $T^1 = [50{,}4762,\ 31{,}4286,\ 23{,}8095]^\circ\mathrm{C}$ tanpa osilasi.</li>
     <li>Latihan: tuliskan persamaan BTCS pada node batas kiri yang terpapar konveksi $h, T_\infty$.</li>
   </ul>
 
@@ -2376,7 +2376,7 @@
   </details>
 
   <details>
-  <summary><h3>C. Skema Theta ($	heta$-Method) Terpadu dalam Implementasi</h3></summary>
+  <summary><h3>C. Skema Theta ($\theta$-Method) Terpadu dalam Implementasi</h3></summary>
 
   <p><strong>Brief:</strong></p>
 
@@ -2399,7 +2399,7 @@
 
   <h4>Contoh &amp; latihan</h4>
   <ul>
-    <li>Contoh: menguji satu skrip solver yang sama dengan $\theta = 0,\ 0{,}5,\ 1{,}0$ pada masalah dinding 1-D.</li>
+    <li>Contoh terverifikasi: menjalankan solver terpadu yang sama dengan $\mathrm{Fo}=1{,}0$ pada 3 node interior ($T^0=[100,20,20,20,20]^\circ\mathrm{C}$) memberi $\theta=1{,}0$ (BTCS) $T^1=[50{,}4762,\ 31{,}4286,\ 23{,}8095]^\circ\mathrm{C}$ dan $\theta=0{,}5$ (Crank-Nicolson) $T^1=[62{,}8571,\ 31{,}4286,\ 22{,}8571]^\circ\mathrm{C}$, sementara $\theta=0$ (FTCS) tidak stabil karena $\mathrm{Fo}\gt 0{,}5$.</li>
     <li>Latihan: verifikasi secara aljabar bahwa batas stabilitas untuk $\theta \lt 0{,}5$ adalah $\mathrm{Fo} \le \frac{1}{2(1-2\theta)}$.</li>
   </ul>
 
@@ -2620,7 +2620,7 @@
 
   <h4>Contoh &amp; latihan</h4>
   <ul>
-    <li>Contoh: pada $\mathrm{Fo}=2{,}0$, $G_{\mathrm{CN}} = -0{,}6000$ hanya meredam 40% galat gergaji tiap langkah sambil membalik tanda terus-menerus.</li>
+    <li>Contoh terverifikasi: pada $\mathrm{Fo}=5{,}0$, faktor amplifikasi mode frekuensi tinggi Crank-Nicolson adalah $G_{\mathrm{CN}} = (1-10)/(1+10) = -9/11 = -0{,}8182$ (membalik tanda terus-menerus dan hanya meluruh $18{,}18\%$ per langkah, jauh dari peluruhan eksak $G_{\mathrm{eksak}} = e^{-5\pi^2} \approx 3{,}70 \times 10^{-22}$).</li>
     <li>Latihan: jelaskan mengapa inisialisasi dua langkah BTCS sebelum Crank-Nicolson efektif mematikan osilasi lonjakan awal.</li>
   </ul>
 
@@ -2835,7 +2835,7 @@
 
   <h4>Contoh &amp; latihan</h4>
   <ul>
-    <li>Contoh: menyelesaikan dinding 1-D dengan $k(T)$ linear menggunakan Picard ($\omega_T=0{,}8$) dan memverifikasi hasil terhadap transformasi Kirchhoff analitik.</li>
+    <li>Contoh terverifikasi: dinding 1-D 3-node ($T_0=200^\circ\mathrm{C}$, $T_2=20^\circ\mathrm{C}$, $k(T)=10(1+0{,}005T)\ \mathrm{W/(m\cdot K)}$, tebakan awal $T_1^{(0)}=110^\circ\mathrm{C}$) konvergen cepat melalui iterasi Picard: iterasi 1 $T_1^{(1)}=123{,}0645^\circ\mathrm{C}$, iterasi 2 $T_1^{(2)}=122{,}7949^\circ\mathrm{C}$, iterasi 3 $T_1^{(3)}=122{,}8004^\circ\mathrm{C}$ (solusi analitik eksak Kirchhoff: $122{,}8002^\circ\mathrm{C}$).</li>
     <li>Latihan: uji apakah konvergensi berubah bila $\omega_T$ dinaikkan menjadi $1{,}0$ pada masalah radiasi suhu tinggi.</li>
   </ul>
 
@@ -2946,7 +2946,7 @@
   <h4>Poin bahasan</h4>
   <ul>
     <li>Definisi variabel transformasi Kirchhoff $U(T) = \int_{T_0}^T k(\xi)\,d\xi$. Sumber: Özişik et al. (2017), Bab 8.</li>
-    <li>Untuk konduksi tunak tanpa ketergantungan sifat lain, $\nabla^2 U = 0$ kembali linear secara eksak! Sumber: Hahn &amp; Özışık (2012), Bab 1.</li>
+    <li>Untuk konduksi tunak tanpa ketergantungan sifat lain, $\nabla^2 U = 0$ kembali linear secara eksak! Sumber: Özişik et al. (2017), Bab 1.</li>
   </ul>
 
   <h4>Definisi &amp; notasi</h4>
@@ -3172,7 +3172,7 @@
 
   <h4>Contoh &amp; latihan</h4>
   <ul>
-    <li>Contoh: menjalankan sapuan tebal $t = 0{,}02,\ 0{,}05,\ 0{,}08,\ 0{,}10\ \mathrm{m}$ dan membandingkan penurunan $q''_{1\mathrm{D}}$ serta $T_{\mathrm{luar}}$.</li>
+    <li>Contoh terverifikasi: untuk $k=10\ \mathrm{W/(m\cdot K)}$ dan $\Delta T=100\ \mathrm{K}$, sapuan tebal menghasilkan fluks analitik $q''_{1\mathrm{D}} = 50000{,}0$ ($t=0{,}02\ \mathrm{m}$), $25000{,}0$ ($0{,}04\ \mathrm{m}$), $16666{,}7$ ($0{,}06\ \mathrm{m}$), $12500{,}0$ ($0{,}08\ \mathrm{m}$), dan $10000{,}0\ \mathrm{W/m^2}$ ($0{,}10\ \mathrm{m}$).</li>
     <li>Latihan: tentukan tebal optimal bila tambahan isolasi di atas $0{,}08\ \mathrm{m}$ hanya menurunkan rugi panas kurang dari $5\%$.</li>
   </ul>
 
@@ -3207,8 +3207,8 @@
   <h4>Poin bahasan</h4>
   <ul>
     <li>Diskretisasi geometri menjadi elemen terbatas yang dihubungkan oleh simpul (node). Sumber: Çengel &amp; Ghajar (2020), Bab 5.</li>
-    <li>Interpolasi temperatur di dalam elemen menggunakan fungsi bentuk (<em>shape functions</em>) linear atau kuadratik. Sumber: Patankar (1980), Bab 8.</li>
-    <li>Perumusan bentuk lemah (Galerkin/variasional) menurunkan syarat orde turunan kedua menjadi orde pertama. Sumber: Patankar (1980), Bab 8.</li>
+    <li>Interpolasi temperatur di dalam elemen menggunakan fungsi bentuk (<em>shape functions</em>) linear atau kuadratik. Sumber: Çengel &amp; Ghajar (2020), Bab 5.</li>
+    <li>Perumusan bentuk lemah (Galerkin/variasional) menurunkan syarat orde turunan kedua menjadi orde pertama. Sumber: Çengel &amp; Ghajar (2020), Bab 5.</li>
   </ul>
 
   <h4>Definisi &amp; notasi</h4>
@@ -3289,7 +3289,7 @@
 
   <h4>Poin bahasan</h4>
   <ul>
-    <li>Pada bentuk lemah FEM, batas fluks nol (adiabatik/simetri) muncul sebagai kondisi batas alami (<em>natural BC</em>) secara otomatis bila permukaan tidak diberi batas apa pun. Sumber: Patankar (1980), Bab 8.</li>
+    <li>Pada bentuk lemah FEM, batas fluks nol (adiabatik/simetri) muncul sebagai kondisi batas alami (<em>natural BC</em>) secara otomatis bila permukaan tidak diberi batas apa pun. Sumber: Çengel &amp; Ghajar (2020), Bab 5.</li>
     <li>Batas konveksi menambahkan kontribusi matriks dan vektor beban pada sisi elemen tepi.</li>
   </ul>
 
@@ -3330,7 +3330,7 @@
 
   <h4>Poin bahasan</h4>
   <ul>
-    <li>Temperatur kontinu di simpul elemen, namun turunannya ($\nabla T$) bersifat diskontinu melintasi batas elemen pada elemen linear. Sumber: Patankar (1980), Bab 8.</li>
+    <li>Temperatur kontinu di simpul elemen, namun turunannya ($\nabla T$) bersifat diskontinu melintasi batas elemen pada elemen linear. Sumber: Çengel &amp; Ghajar (2020), Bab 5.</li>
     <li>Perangkat lunak melakukan <em>nodal averaging</em> (perataan) agar tampilan grafik fluks terlihat halus — selalu periksa nilai tanpa perataan untuk menilai kecukupan mesh.</li>
   </ul>
 
@@ -3686,7 +3686,7 @@
 
   <h4>Rumus &amp; prosedur</h4>
   <ul>
-    <li>Pengujian cepat: jalankan `assert T.min() >= T_batas_min - 1e-9` dan `assert T.max() \lt = T_batas_max + 1e-9` untuk kasus tanpa sumber kalor.</li>
+    <li>Pengujian cepat: jalankan `assert T.min() >= T_batas_min - 1e-9` dan `assert T.max() <= T_batas_max + 1e-9` untuk kasus tanpa sumber kalor.</li>
   </ul>
 
   <h4>Contoh &amp; latihan</h4>
@@ -3732,7 +3732,7 @@
 
   <h4>Contoh &amp; latihan</h4>
   <ul>
-    <li>Contoh: menunjukkan bahwa kesalahan rata-rata aritmetika pada antarmuka baja ($45$) dan isolasi ($0{,}04$) menghasilkan kesalahan konduktansi hampir $282\times$ lebih besar dari seharusnya.</li>
+    <li>Contoh terverifikasi: pada antarmuka tembaga ($k_1=400\ \mathrm{W/(m\cdot K)}$) dan beton ($k_2=1{,}4\ \mathrm{W/(m\cdot K)}$), rata-rata aritmetika memberi $200{,}70\ \mathrm{W/(m\cdot K)}$ sedangkan rata-rata harmonik yang benar adalah $2{,}7902\ \mathrm{W/(m\cdot K)}$ (kesalahan melebih-lebihkan konduktansi sebesar $\approx 71{,}9\times$).</li>
     <li>Latihan: audit potongan kode antarmuka material dan ganti `(k[i]+k[i+1])/2` menjadi rata-rata harmonik.</li>
   </ul>
 
@@ -3931,7 +3931,7 @@
   <h4>Poin bahasan</h4>
   <ul>
     <li>Perubahan fasa (peleburan/pembekuan logam): membutuhkan formulasi entalpi atau pelacakan batas bergerak Stefan. Sumber: Özişik et al. (2017), Bab 10.</li>
-    <li>Radiasi internal pada kaca/keramik suhu tinggi serta efek non-Fourier pada skala waktu pikodetik/nanodetik. Sumber: Hahn &amp; Özışık (2012), Bab 1.</li>
+    <li>Radiasi internal pada kaca/keramik suhu tinggi serta efek non-Fourier pada skala waktu pikodetik/nanodetik. Sumber: Özişik et al. (2017), Bab 1.</li>
   </ul>
 
   <h4>Definisi &amp; notasi</h4>
