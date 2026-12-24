@@ -1494,7 +1494,7 @@
 <h4>Rumus & prosedur</h4>
 <p>g(x, y) = (1 / (n - d)) x jumlah elemen terurut dari indeks d/2 + 1 hingga n - d/2. Jika d = 0 menjadi box filter; jika d = n - 1 menjadi median.</p>
 <h4>Contoh & latihan</h4>
-<p>Pada citra terkontaminasi campuran derau Gaussian ringan dan bintik impuls jarang, jendela 3x3 (n = 9) dengan d = 2 membuang satu piksel tergelap dan satu terterang lalu merata-ratakan 7 piksel sisanya. Latihan: Jelaskan perubahan hasil filter pada contoh di atas apabila jendela ketetanggaan diperbesar satu tingkat menjadi 5x5.</p>
+<p>Pada citra terkontaminasi campuran derau Gaussian ringan dan bintik impuls jarang, jendela 3x3 (n = 9) dengan d = 2 membuang satu piksel tergelap dan satu terterang lalu merata-ratakan 7 piksel sisanya. Latihan: Hitung keluaran alpha-trimmed mean dengan d = 4 pada jendela terurut [12, 98, 100, 101, 102, 103, 104, 105, 250].</p>
 <h4>Batas Cakupan</h4>
 <p>Operasi min dan max menggeser ukuran fisik objek (mengerutkan objek terang atau membesarkannya), sehingga bukan filter penghalus netral.</p>
 <h4>Keterkaitan</h4>
