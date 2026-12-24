@@ -6,14 +6,14 @@
 
 <details>
 <summary><h2>Bab 1: Peran PLTU dalam Sistem Ketenagalistrikan</h2></summary>
-<p><strong>Catatan:</strong> Bab ini membahas peran pltu dalam sistem ketenagalistrikan dalam rekayasa konversi energi dan termofluida.</p>
+<p><strong>Catatan:</strong> Bab ini membahas peran PLTU dalam sistem ketenagalistrikan dalam rekayasa konversi energi dan termofluida.</p>
   <details>
   <summary><h3>A. Fungsi beban dasar (base-load) jaringan</h3></summary>
   <p><strong>Catatan:</strong> PLTU memasok daya kontinu ketika kebutuhan sistem relatif stabil (Nag, 2017).</p>
   <p><strong>Brief:</strong></p>
   <h4>Tujuan</h4><p>Menjelaskan peran PLTU dalam pemenuhan beban dasar dan kecukupan daya.</p>
   <h4>Poin bahasan</h4><p>Operasi berkelanjutan menimbang keekonomian bahan bakar, ketersediaan unit, dan batas ramp.</p>
-  <h4>Definisi &amp; notasi</h4><p>Beban dasar ialah bagian kebutuhan daya yang bertahan sepanjang sebagian besar periode operasi (Heywood, 2018).</p>
+  <h4>Definisi &amp; notasi</h4><p>Beban dasar ialah bagian kebutuhan daya yang bertahan sepanjang sebagian besar periode operasi (Nag, 2017).</p>
   <h4>Rumus &amp; prosedur</h4><p>Energi listrik E = integral P dt, sedangkan faktor kapasitas = energi aktual dibagi energi maksimum selama periode.</p>
   <h4>Contoh &amp; latihan</h4><p>Unit 500 MW beroperasi 8000 jam menghasilkan 4 000 000 MWh; Latihan: hitung energi unit 300 MW selama 7000 jam.</p>
   <h4>Batas Cakupan</h4><p>Pembahasan hanya mencakup pembangkit uap; motor bakar dibahas di Buku 24 dan GTCC di Buku 26.</p>
@@ -52,7 +52,7 @@
   <p><strong>Brief:</strong></p>
   <h4>Tujuan</h4><p>Menghitung dan menafsirkan indikator kinerja termal pembangkit.</p>
   <h4>Poin bahasan</h4><p>Efisiensi netto memakai keluaran setelah konsumsi daya bantu, sedangkan heat rate menyatakan energi masukan per energi listrik.</p>
-  <h4>Definisi &amp; notasi</h4><p>Heat rate netto adalah kalor bahan bakar yang diperlukan untuk menghasilkan satu satuan energi listrik netto (Heywood, 2018).</p>
+  <h4>Definisi &amp; notasi</h4><p>Heat rate netto adalah kalor bahan bakar yang diperlukan untuk menghasilkan satu satuan energi listrik netto (Nag, 2017).</p>
   <h4>Rumus &amp; prosedur</h4><p>Efisiensi netto = 3600 dibagi heat rate dalam kJ/kWh; heat rate = laju kalor masuk dibagi daya netto.</p>
   <h4>Contoh &amp; latihan</h4><p>Heat rate 9000 kJ/kWh setara efisiensi netto 40 persen; Latihan: hitung efisiensi untuk 10 000 kJ/kWh.</p>
   <h4>Batas Cakupan</h4><p>Indikator ini tidak menggantikan analisis emisi atau evaluasi keekonomian bahan bakar.</p>
@@ -96,7 +96,7 @@
   <p><strong>Brief:</strong></p>
   <h4>Tujuan</h4><p>Menganalisis perubahan efisiensi ideal ketika tekanan boiler dinaikkan.</p>
   <h4>Poin bahasan</h4><p>Tekanan lebih tinggi dapat meningkatkan efisiensi, tetapi juga mengubah kadar air keluaran turbin.</p>
-  <h4>Definisi &amp; notasi</h4><p>Tekanan boiler adalah tekanan fluida kerja pada proses penambahan kalor utama (Heywood, 2018).</p>
+  <h4>Definisi &amp; notasi</h4><p>Tekanan boiler adalah tekanan fluida kerja pada proses penambahan kalor utama (Nag, 2017).</p>
   <h4>Rumus &amp; prosedur</h4><p>Efisiensi Rankine = [(h3 dikurangi h4) dikurangi (h2 dikurangi h1)] dibagi (h3 dikurangi h2).</p>
   <h4>Contoh &amp; latihan</h4><p>Jika kalor masuk 2800 kJ/kg dan kerja netto 1100 kJ/kg, efisiensi 39,3 persen; Latihan: hitung efisiensi untuk 3000 dan 1200 kJ/kg.</p>
   <h4>Batas Cakupan</h4><p>Perbandingan mengisolasi tekanan dengan parameter lain tetap dan tidak merancang boiler.</p>
@@ -135,7 +135,7 @@
   <p><strong>Brief:</strong></p>
   <h4>Tujuan</h4><p>Menghitung kerja aktual pompa dan turbin dengan memperhitungkan irreversibilitas.</p>
   <h4>Poin bahasan</h4><p>Gesekan, kebocoran, dan aliran tidak seragam menurunkan kinerja dibandingkan proses isentropik.</p>
-  <h4>Definisi &amp; notasi</h4><p>Irreversibilitas adalah kehilangan kemampuan menghasilkan kerja akibat proses nyata yang tidak dapat dibalik (Heywood, 2018).</p>
+  <h4>Definisi &amp; notasi</h4><p>Irreversibilitas adalah kehilangan kemampuan menghasilkan kerja akibat proses nyata yang tidak dapat dibalik (Nag, 2017).</p>
   <h4>Rumus &amp; prosedur</h4><p>Efisiensi turbin = (h masuk dikurangi h keluar aktual) dibagi (h masuk dikurangi h keluar isentropik); efisiensi pompa = kerja isentropik dibagi kerja aktual.</p>
   <h4>Contoh &amp; latihan</h4><p>Turbin dengan penurunan entalpi ideal 800 kJ/kg dan aktual 680 kJ/kg memiliki efisiensi 85 persen; Latihan: hitung efisiensi untuk 900 dan 765 kJ/kg.</p>
   <h4>Batas Cakupan</h4><p>Model membahas efisiensi komponen siklus uap tanpa analisis getaran atau kendali mekanis.</p>
@@ -168,7 +168,7 @@
   <h4>Poin bahasan</h4><p>Asumsikan pencampuran adiabatik, keadaan keluaran cair jenuh, serta tekanan ruang pencampur seragam.</p>
   <h4>Definisi &amp; notasi</h4><p>Pemanas terbuka adalah bejana tempat uap dan air umpan bercampur langsung (Nag, 2017).</p>
   <h4>Rumus &amp; prosedur</h4><p>Untuk satu kilogram air umpan, y = (h_out − h_in)/(h_bleed − h_out), dari neraca energi adiabatik.</p>
-  <h4>Contoh &amp; latihan</h4><p>Jika h_in=500, h_bleed=2800, dan h_out=700 kJ/kg, y=0,087; Latihan: hitung y saat h_in=550 kJ/kg.</p>
+  <h4>Contoh &amp; latihan</h4><p>Jika h_in=500, h_bleed=2800, dan h_out=700 kJ/kg, y=0,0952 (9,52%); Latihan: hitung y saat h_in=550 kJ/kg.</p>
   <h4>Batas Cakupan</h4><p>Analisis mengabaikan kehilangan panas dan gas nonkondensabel selain fungsi pemisahan deaerator.</p>
   <h4>Keterkaitan</h4><p>Fraksi ekstraksi deaerator menjadi salah satu masukan neraca pemanas tertutup dan siklus regeneratif.</p>
   <h4>Kesalahan umum</h4><p>Mengabaikan aliran keluar cairan atau mencampur entalpi pada tekanan yang berbeda.</p>
@@ -179,7 +179,7 @@
   <p><strong>Brief:</strong></p>
   <h4>Tujuan</h4><p>Menghitung pemanasan air umpan dan kebutuhan uap ekstraksi berdasarkan neraca energi.</p>
   <h4>Poin bahasan</h4><p>Tentukan keadaan masuk dan keluar kedua aliran serta nyatakan kehilangan panas bila signifikan.</p>
-  <h4>Definisi &amp; notasi</h4><p>Pemanas tertutup adalah penukar kalor antara uap ekstraksi dan air umpan yang terpisah (Heywood, 2018).</p>
+  <h4>Definisi &amp; notasi</h4><p>Pemanas tertutup adalah penukar kalor antara uap ekstraksi dan air umpan yang terpisah (Nag, 2017).</p>
   <h4>Rumus &amp; prosedur</h4><p>Neraca ideal memberi y(h_b − h_d) = h_fw,out − h_fw,in, dengan h_d entalpi drainase.</p>
   <h4>Contoh &amp; latihan</h4><p>Untuk h_b=3000, h_d=700, dan kenaikan entalpi air 100 kJ/kg, y=0,0435; Latihan: hitung y untuk kenaikan 120 kJ/kg.</p>
   <h4>Batas Cakupan</h4><p>Tidak membahas desain mekanis tabung, korosi, atau kendali katup drainase secara terperinci.</p>
@@ -218,7 +218,7 @@
   <p><strong>Brief:</strong></p>
   <h4>Tujuan</h4><p>Membandingkan kinerja termal pembangkit subkritikal dan ultra-superkritis secara konsisten.</p>
   <h4>Poin bahasan</h4><p>Bandingkan heat rate bersih pada batas sistem, mutu batubara, beban, dan kondisi lingkungan yang setara.</p>
-  <h4>Definisi &amp; notasi</h4><p>Heat rate adalah energi bahan bakar masukan per satuan energi listrik keluaran (Heywood, 2018).</p>
+  <h4>Definisi &amp; notasi</h4><p>Heat rate adalah energi bahan bakar masukan per satuan energi listrik keluaran (Nag, 2017).</p>
   <h4>Rumus &amp; prosedur</h4><p>HR = 3600/η_net dalam kJ/kWh, dengan η_net dinyatakan sebagai pecahan tanpa dimensi.</p>
   <h4>Contoh &amp; latihan</h4><p>Jika η_net subkritikal 0,38, HR=9474 kJ/kWh; Latihan: hitung HR USC pada η_net=0,42.</p>
   <h4>Batas Cakupan</h4><p>Perbandingan tidak menetapkan angka universal dan tidak mencakup siklus gabungan GTCC Buku 26.</p>
@@ -262,7 +262,7 @@
   <p><strong>Brief:</strong></p>
   <h4>Tujuan</h4><p>Menaksir kebutuhan panas pengeringan dan aliran udara primer secara konseptual.</p>
   <h4>Poin bahasan</h4><p>Periksa kelembapan batubara, suhu udara, kapasitas penggilingan, serta batas keselamatan peralatan.</p>
-  <h4>Definisi &amp; notasi</h4><p>Udara primer adalah aliran udara yang membawa batubara halus dari pulverizer menuju burner (Heywood, 2018).</p>
+  <h4>Definisi &amp; notasi</h4><p>Udara primer adalah aliran udara yang membawa batubara halus dari pulverizer menuju burner (Nag, 2017).</p>
   <h4>Rumus &amp; prosedur</h4><p>Panas pengeringan pendekatan Q = m_w[c_p(T_out − T_in) + h_fg], untuk penguapan massa air m_w.</p>
   <h4>Contoh &amp; latihan</h4><p>Menguapkan 1 kg air pada pendekatan h_fg=2257 kJ/kg memerlukan 2257 kJ; Latihan: hitung untuk 2,5 kg air.</p>
   <h4>Batas Cakupan</h4><p>Tidak memberikan setelan operasi pabrik tertentu atau petunjuk modifikasi perangkat keselamatan pulverizer.</p>
@@ -306,9 +306,9 @@
   <p><strong>Brief:</strong></p>
   <h4>Tujuan</h4><p>Menjelaskan penyerapan panas ruang bakar dan penguapan air pada waterwall.</p>
   <h4>Poin bahasan</h4><p>Tinjau fluks panas radiasi, kenaikan entalpi, sirkulasi alami, dan risiko dryout lokal.</p>
-  <h4>Definisi &amp; notasi</h4><p>Waterwall ialah panel pipa berisi air yang menyerap panas ruang bakar dan menghasilkan campuran uap-air (Heywood, 2018).</p>
+  <h4>Definisi &amp; notasi</h4><p>Waterwall ialah panel pipa berisi air yang menyerap panas ruang bakar dan menghasilkan campuran uap-air (Nag, 2017).</p>
   <h4>Rumus &amp; prosedur</h4><p>Gunakan q = σεA(T_g^4 − T_w^4) dan ṁ(h_out − h_in) = Q_abs untuk menghubungkan radiasi dengan penguapan.</p>
-  <h4>Contoh &amp; latihan</h4><p>Untuk A = 10 m², ε = 0,8, T_g = 1500 K, T_w = 600 K, radiasi bersih sekitar 2,26 MW; Latihan: hitung daya jika luas 12 m².</p>
+  <h4>Contoh &amp; latihan</h4><p>Untuk A = 10 m², ε = 0,8, T_g = 1500 K, T_w = 600 K, radiasi bersih sekitar 2,24 MW; Latihan: hitung daya jika luas 12 m².</p>
   <h4>Batas Cakupan</h4><p>Cakupan terbatas pada boiler stasioner, tidak mengambil alih motor bakar ICE Buku 24 atau siklus GTCC Buku 26.</p>
   <h4>Keterkaitan</h4><p>Hubungkan beban waterwall dengan pemisahan uap-air di steam drum dan pengaturan udara pembakaran.</p>
   <h4>Kesalahan umum</h4><p>Kesalahan umum ialah menganggap seluruh fluks radiasi terserap tanpa memperhitungkan emisivitas dan rugi panas.</p>
@@ -345,7 +345,7 @@
   <p><strong>Brief:</strong></p>
   <h4>Tujuan</h4><p>Menjelaskan urutan pemanfaatan panas dan dampaknya terhadap efisiensi boiler.</p>
   <h4>Poin bahasan</h4><p>Tinjau pinch, approach, kebocoran silang, korosi, dan penurunan tekanan tiap permukaan.</p>
-  <h4>Definisi &amp; notasi</h4><p>Reheater memanaskan kembali uap ekspansi antara, economizer memanaskan air umpan, dan air preheater memanaskan udara masuk (Heywood, 2018).</p>
+  <h4>Definisi &amp; notasi</h4><p>Reheater memanaskan kembali uap ekspansi antara, economizer memanaskan air umpan, dan air preheater memanaskan udara masuk (Nag, 2017).</p>
   <h4>Rumus &amp; prosedur</h4><p>Untuk tiap penukar, Q = ṁc_pΔT; efektivitas ε = Q_aktual/Q_maksimum berdasarkan batas kapasitas panas.</p>
   <h4>Contoh &amp; latihan</h4><p>Air 5 kg/s dengan c_p = 4,18 kJ/(kg·K) naik 40 K menyerap 836 kW; Latihan: hitung daya untuk kenaikan 35 K.</p>
   <h4>Batas Cakupan</h4><p>Fokus pada sisi boiler dan pemulihan panas gas buang, bukan siklus gabungan GTCC Buku 26.</p>
@@ -389,7 +389,7 @@
   <p><strong>Brief:</strong></p>
   <h4>Tujuan</h4><p>Menentukan kebutuhan udara primer berdasarkan pengangkutan serbuk dan kondisi pengeringan.</p>
   <h4>Poin bahasan</h4><p>Tinjau temperatur udara, rasio udara-batubara, kecepatan saluran, serta risiko pengendapan.</p>
-  <h4>Definisi &amp; notasi</h4><p>PA fan memasok udara yang membawa serbuk batubara dari pulverizer menuju pembakar (Heywood, 2018).</p>
+  <h4>Definisi &amp; notasi</h4><p>PA fan memasok udara yang membawa serbuk batubara dari pulverizer menuju pembakar (Nag, 2017).</p>
   <h4>Rumus &amp; prosedur</h4><p>Rasio massa udara primer R_pa = ṁ_pa/ṁ_b; daya kipas P = V̇Δp/η.</p>
   <h4>Contoh &amp; latihan</h4><p>Untuk ṁ_pa = 12 kg/s dan ṁ_b = 3 kg/s, R_pa = 4 kg/kg; Latihan: hitung rasio jika udara 15 kg/s.</p>
   <h4>Batas Cakupan</h4><p>Bahas hanya pengangkutan bahan bakar padat pada boiler; tidak mengulas sistem asupan motor ICE Buku 24.</p>
@@ -428,7 +428,7 @@
   <p><strong>Brief:</strong></p>
   <h4>Tujuan</h4><p>Menentukan tujuan pembersihan serta mengidentifikasi risiko erosi dan kejutan termal.</p>
   <h4>Poin bahasan</h4><p>Bahas urutan pembersihan, tekanan media, lokasi deposit, dan pemantauan beda tekanan.</p>
-  <h4>Definisi &amp; notasi</h4><p>Sootblower ialah perangkat yang mengarahkan semburan media untuk melepaskan jelaga atau deposit dari permukaan pemanas (Heywood, 2018).</p>
+  <h4>Definisi &amp; notasi</h4><p>Sootblower ialah perangkat yang mengarahkan semburan media untuk melepaskan jelaga atau deposit dari permukaan pemanas (Nag, 2017).</p>
   <h4>Rumus &amp; prosedur</h4><p>Laju panas Q̇ = UAΔT_lm; deposit menurunkan U sehingga pembersihan dapat memulihkan perpindahan panas.</p>
   <h4>Contoh &amp; latihan</h4><p>Jika U naik dari 40 menjadi 50 W/(m²·K), A = 100 m², dan ΔT_lm = 200 K, Q̇ bertambah 200 kW; Latihan: hitung kenaikan untuk ΔU = 8 W/(m²·K).</p>
   <h4>Batas Cakupan</h4><p>Bahas pembersihan permukaan boiler, tidak mencakup perawatan turbin atau sistem pembakaran ICE Buku 24.</p>
@@ -472,7 +472,7 @@
   <p><strong>Brief:</strong></p>
   <h4>Tujuan</h4><p>Membedakan konversi energi pada sudu tetap dan sudu bergerak.</p>
   <h4>Poin bahasan</h4><p>Pada tingkat impuls, penurunan tekanan utama terjadi di nosel; pada tingkat reaksi, tekanan juga turun sepanjang sudu bergerak.</p>
-  <h4>Definisi &amp; notasi</h4><p>Derajat reaksi adalah bagian penurunan entalpi statik tingkat yang terjadi pada rotor (Heywood, 2018).</p>
+  <h4>Definisi &amp; notasi</h4><p>Derajat reaksi adalah bagian penurunan entalpi statik tingkat yang terjadi pada rotor (Nag, 2017).</p>
   <h4>Rumus &amp; prosedur</h4><p>Derajat reaksi R = penurunan entalpi rotor dibagi penurunan entalpi tingkat; kerja Euler per massa adalah w = U kali perubahan komponen kecepatan tangensial.</p>
   <h4>Contoh &amp; latihan</h4><p>Jika penurunan entalpi rotor 24 kJ/kg dan tingkat 60 kJ/kg, R = 0,40; Latihan: hitung R untuk penurunan rotor 18 kJ/kg dan tingkat 45 kJ/kg.</p>
   <h4>Batas Cakupan</h4><p>Analisis dibatasi pada tingkat sudu turbin uap dan tidak membahas kompresor atau turbin gas GTCC Buku 26.</p>
@@ -511,7 +511,7 @@
   <p><strong>Brief:</strong></p>
   <h4>Tujuan</h4><p>Menjelaskan pembentukan kelembapan dan dampaknya pada sudu akhir turbin LP.</p>
   <h4>Poin bahasan</h4><p>Ekspansi hingga tekanan kondensor dapat membawa uap ke wilayah dua fase, sehingga tetesan air mempercepat erosi.</p>
-  <h4>Definisi &amp; notasi</h4><p>Fraksi kering adalah rasio massa uap terhadap massa total campuran uap dan cairan (Heywood, 2018).</p>
+  <h4>Definisi &amp; notasi</h4><p>Fraksi kering adalah rasio massa uap terhadap massa total campuran uap dan cairan (Nag, 2017).</p>
   <h4>Rumus &amp; prosedur</h4><p>Untuk campuran jenuh, h = hf + x kali hfg, sehingga fraksi kering x = (h − hf) dibagi hfg.</p>
   <h4>Contoh &amp; latihan</h4><p>Jika h = 2.300 kJ/kg, hf = 500 kJ/kg, dan hfg = 2.200 kJ/kg, x = 0,818; Latihan: hitung x untuk h 2.250 kJ/kg dengan data jenuh yang sama.</p>
   <h4>Batas Cakupan</h4><p>Pembahasan terbatas pada kelembapan dan erosi sudu LP, bukan analisis metalurgi rinci atau desain sudu.</p>
@@ -555,7 +555,7 @@
   <p><strong>Brief:</strong></p>
   <h4>Tujuan</h4><p>Membandingkan aliran sekali lewat dengan sirkulasi ulang berbantuan menara pendingin.</p>
   <h4>Poin bahasan</h4><p>Sistem sekali lewat mengambil dan membuang air sumber, sedangkan cooling tower melepaskan panas ke udara dan mengembalikan air ke siklus.</p>
-  <h4>Definisi &amp; notasi</h4><p>Cooling tower adalah menara yang mendinginkan air sirkulasi melalui kontak dengan udara dan penguapan sebagian air (Heywood, 2018).</p>
+  <h4>Definisi &amp; notasi</h4><p>Cooling tower adalah menara yang mendinginkan air sirkulasi melalui kontak dengan udara dan penguapan sebagian air (Nag, 2017).</p>
   <h4>Rumus &amp; prosedur</h4><p>Beban pendinginan sensibel air adalah Q = laju alir massa air kali kalor jenis kali (suhu keluar − suhu masuk).</p>
   <h4>Contoh &amp; latihan</h4><p>Air 1.000 kg/s naik dari 20 °C ke 30 °C dengan kalor jenis 4,18 kJ/kg K menyerap 41,8 MW; Latihan: hitung Q untuk 750 kg/s dan kenaikan 8 K.</p>
   <h4>Batas Cakupan</h4><p>Pembahasan membatasi perbandingan pada pembuangan panas PLTU dan tidak membahas sistem pendinginan GTCC Buku 26.</p>
@@ -599,7 +599,7 @@
   <p><strong>Brief:</strong></p>
   <h4>Tujuan</h4><p>Menjelaskan fungsi CEP dan deaerator dalam memasok air umpan dengan gas terlarut yang terkendali.</p>
   <h4>Poin bahasan</h4><p>Bahas tekanan isap CEP, pemulihan panas, kontak uap-air, ventilasi gas, dan kendali permukaan deaerator.</p>
-  <h4>Definisi &amp; notasi</h4><p>Deaerator adalah bejana kontak langsung yang memanaskan air dan melepaskan gas nonkondensabel melalui ventilasi (Heywood, 2018).</p>
+  <h4>Definisi &amp; notasi</h4><p>Deaerator adalah bejana kontak langsung yang memanaskan air dan melepaskan gas nonkondensabel melalui ventilasi (Nag, 2017).</p>
   <h4>Rumus &amp; prosedur</h4><p>Neraca energi deaerator adiabatik: jumlah laju massa masuk dikali entalpi sama dengan jumlah laju massa keluar dikali entalpi.</p>
   <h4>Contoh &amp; latihan</h4><p>Air 20 kg/s naik entalpinya 100 kJ/kg memerlukan 2.000 kW; Latihan: hitung daya pemanasan untuk kenaikan 75 kJ/kg.</p>
   <h4>Batas Cakupan</h4><p>Cakupan berhenti pada pengondisian kondensat dan pelepasan gas, tanpa membahas siklus motor bakar ICE atau GTCC.</p>
@@ -638,7 +638,7 @@
   <p><strong>Brief:</strong></p>
   <h4>Tujuan</h4><p>Menilai kecukupan NPSH tersedia terhadap NPSH yang disyaratkan pompa.</p>
   <h4>Poin bahasan</h4><p>Bahas tinggi statis, rugi isap, suhu air, tekanan deaerator, dan gejala getaran akibat kavitasi.</p>
-  <h4>Definisi &amp; notasi</h4><p>NPSH tersedia adalah tinggi energi isap di atas tinggi tekanan uap cairan pada acuan pompa (Heywood, 2018).</p>
+  <h4>Definisi &amp; notasi</h4><p>NPSH tersedia adalah tinggi energi isap di atas tinggi tekanan uap cairan pada acuan pompa (Nag, 2017).</p>
   <h4>Rumus &amp; prosedur</h4><p>Untuk tangki bertekanan, NPSH tersedia = tekanan absolut permukaan dibagi rho g, ditambah tinggi statis, dikurangi rugi dan tinggi tekanan uap.</p>
   <h4>Contoh &amp; latihan</h4><p>Tekanan bersih 180 kPa, rho 950 kg/m3, dan g 9,81 m/s2 memberi tinggi 19,3 m; Latihan: kurangi rugi 2,0 m dan tinggi uap 1,5 m.</p>
   <h4>Batas Cakupan</h4><p>Analisis dibatasi pada isap BFP dan tidak mencakup kavitasi kompresor atau turbin gas GTCC.</p>
@@ -653,7 +653,7 @@
   <h4>Poin bahasan</h4><p>Bandingkan reaksi scavenger, mutu reagen, pengenceran, pompa dosing, dan pemantauan oksigen terlarut.</p>
   <h4>Definisi &amp; notasi</h4><p>Oxygen scavenger adalah bahan kimia yang bereaksi dengan oksigen terlarut untuk menekan korosi (Çengel, Boles, &amp; Kanoğlu, 2019).</p>
   <h4>Rumus &amp; prosedur</h4><p>Kebutuhan massa teoretis = mol oksigen dikali rasio stoikiometri reagen dikali massa molar reagen.</p>
-  <h4>Contoh &amp; latihan</h4><p>Menghilangkan 1,0 g O2 memerlukan sekitar 7,0 g hidrazin murni secara stoikiometris; Latihan: hitung kebutuhan untuk 0,4 g O2.</p>
+  <h4>Contoh &amp; latihan</h4><p>Menghilangkan 1,0 g O2 memerlukan sekitar 1,0 g hidrazin murni (N₂H₄) secara stoikiometris (rasio massa molar 32,05/32,00 ≈ 1:1); Latihan: hitung kebutuhan untuk 0,4 g O2.</p>
   <h4>Batas Cakupan</h4><p>Pembahasan berfokus pada prinsip dosis air umpan, bukan sintesis bahan atau prosedur produksi kimia.</p>
   <h4>Keterkaitan</h4><p>Dosing mengikuti hasil analisis oksigen dan berkoordinasi dengan deaerator serta kendali korosi.</p>
   <h4>Kesalahan umum</h4><p>Kesalahan umum ialah menyamakan dosis stoikiometris dengan dosis operasi tanpa memperhitungkan kemurnian dan respons sistem.</p>
@@ -662,7 +662,7 @@
 
 <details>
 <summary><h2>Bab 10: Pengendalian Emisi PLTU</h2></summary>
-<p><strong>Catatan:</strong> Bab ini membahas pengendalian emisi pltu dalam rekayasa konversi energi dan termofluida.</p>
+<p><strong>Catatan:</strong> Bab ini membahas pengendalian emisi PLTU dalam rekayasa konversi energi dan termofluida.</p>
   <details>
   <summary><h3>A. Electrostatic precipitator (ESP) untuk partikulat</h3></summary>
   <p><strong>Catatan:</strong> Menguraikan pengisian, pengumpulan, dan pelepasan debu dari gas buang; rujukan (Nag, 2017).</p>
@@ -682,7 +682,7 @@
   <p><strong>Brief:</strong></p>
   <h4>Tujuan</h4><p>Menghitung kebutuhan reagen dasar dan memahami operasi absorber basah.</p>
   <h4>Poin bahasan</h4><p>Bahas rasio cair-gas, pH slurry, oksidasi sulfit, pemisahan gipsum, dan kendali kerak.</p>
-  <h4>Definisi &amp; notasi</h4><p>FGD adalah sistem penghilangan SO2 dari gas buang melalui absorpsi dan reaksi kimia (Heywood, 2018).</p>
+  <h4>Definisi &amp; notasi</h4><p>FGD adalah sistem penghilangan SO2 dari gas buang melalui absorpsi dan reaksi kimia (Nag, 2017).</p>
   <h4>Rumus &amp; prosedur</h4><p>Reaksi utama: CaCO3 + SO2 + 0,5 O2 + 2H2O menghasilkan CaSO4·2H2O + CO2.</p>
   <h4>Contoh &amp; latihan</h4><p>Menangkap 64 kg SO2 memerlukan secara stoikiometris 100 kg CaCO3 murni; Latihan: hitung kebutuhan batu kapur 90 persen kemurnian.</p>
   <h4>Batas Cakupan</h4><p>Pembahasan mencakup pengendalian SO2 PLTU, bukan pemrosesan gas buang kendaraan atau GTCC.</p>
@@ -710,7 +710,7 @@
   <h4>Poin bahasan</h4><p>Bahas probe, pengondisian sampel, kalibrasi, waktu rata-rata, basis kering atau basah, dan ketersediaan data.</p>
   <h4>Definisi &amp; notasi</h4><p>CEMS adalah rangkaian instrumen yang mengukur dan merekam parameter emisi secara berkelanjutan (Nag, 2017).</p>
   <h4>Rumus &amp; prosedur</h4><p>Konsentrasi terkoreksi oksigen = konsentrasi terukur dikali (21 dikurangi O2 acuan) dibagi (21 dikurangi O2 terukur).</p>
-  <h4>Contoh &amp; latihan</h4><p>Konsentrasi 100 mg/Nm3 pada O2 6 persen menjadi 125 mg/Nm3 pada acuan O2 3 persen; Latihan: hitung untuk 80 mg/Nm3.</p>
+  <h4>Contoh &amp; latihan</h4><p>Konsentrasi 100 mg/Nm3 pada O2 6 persen menjadi 120 mg/Nm3 pada acuan O2 3 persen; Latihan: hitung untuk 80 mg/Nm3.</p>
   <h4>Batas Cakupan</h4><p>Cakupan membahas pemantauan cerobong PLTU, bukan telemetri kendaraan ICE atau pembangkit GTCC.</p>
   <h4>Keterkaitan</h4><p>Data CEMS memverifikasi dampak ESP, FGD, dan pengendalian NOx terhadap emisi.</p>
   <h4>Kesalahan umum</h4><p>Kesalahan umum ialah membandingkan konsentrasi tanpa menyamakan basis oksigen, kelembapan, dan kondisi normal.</p>
@@ -721,7 +721,7 @@
   <p><strong>Brief:</strong></p>
   <h4>Tujuan</h4><p>Membedakan karakter abu terbang dan abu dasar serta menghitung laju pembentukannya.</p>
   <h4>Poin bahasan</h4><p>Bahas penangkapan abu terbang, ekstraksi abu dasar, pengendalian debu, karakterisasi, dan ketertelusuran penanganan.</p>
-  <h4>Definisi &amp; notasi</h4><p>Abu terbang terbawa gas buang, sedangkan abu dasar jatuh dan terkumpul di bagian bawah boiler (Heywood, 2018).</p>
+  <h4>Definisi &amp; notasi</h4><p>Abu terbang terbawa gas buang, sedangkan abu dasar jatuh dan terkumpul di bagian bawah boiler (Nag, 2017).</p>
   <h4>Rumus &amp; prosedur</h4><p>Laju abu = laju bahan bakar dikali fraksi abu bahan bakar.</p>
   <h4>Contoh &amp; latihan</h4><p>Batu bara 20 kg/s dengan fraksi abu 0,12 menghasilkan 2,4 kg/s abu; Latihan: hitung untuk 18 kg/s dan fraksi 0,10.</p>
   <h4>Batas Cakupan</h4><p>Cakupan terbatas pada residu PLTU, tanpa pembahasan limbah pembakaran motor ICE atau GTCC.</p>
@@ -732,7 +732,7 @@
 
 <details>
 <summary><h2>Bab 11: Sistem Kontrol dan Otomasi PLTU</h2></summary>
-<p><strong>Catatan:</strong> Bab ini membahas sistem kontrol dan otomasi pltu dalam rekayasa konversi energi dan termofluida.</p>
+<p><strong>Catatan:</strong> Bab ini membahas sistem kontrol dan otomasi PLTU dalam rekayasa konversi energi dan termofluida.</p>
   <details>
   <summary><h3>A. Arsitektur DCS dan koordinasi boiler-turbin</h3></summary>
   <p><strong>Catatan:</strong> Rujukan: (Nag, 2017).</p>
@@ -741,7 +741,7 @@
   <h4>Poin bahasan</h4><p>DCS menghubungkan pengendali, antarmuka operator, jaringan komunikasi, dan instrumen lapangan.</p>
   <h4>Definisi &amp; notasi</h4><p>Koordinasi boiler-turbin menyelaraskan masukan bahan bakar, udara, dan uap dengan permintaan beban (Çengel, Boles, &amp; Kanoğlu, 2019).</p>
   <h4>Rumus &amp; prosedur</h4><p>Neraca daya: dE/dt = Q masuk − W keluar; kendali beban mengatur permintaan turbin dan pembangkitan boiler.</p>
-  <h4>Contoh &amp; latihan</h4><p>Contoh: kenaikan beban 10 MW memerlukan penyesuaian aliran uap; Latihan: hitung perubahan energi selama 60 s pada daya 10 MW.</p>
+  <h4>Contoh &amp; latihan</h4><p>Contoh: kenaikan beban 10 MW selama 60 s setara tambahan energi E = 10 MW × 60 s = 600 MJ; Latihan: hitung tambahan energi selama 120 s jika kenaikan beban sebesar 15 MW.</p>
   <h4>Batas Cakupan</h4><p>Membahas kendali PLTU, bukan kendali motor bakar ICE Buku 24 atau siklus GTCC Buku 26.</p>
   <h4>Keterkaitan</h4><p>Koordinasi ini menyediakan permintaan beban bagi pengendali level drum dan temperatur uap.</p>
   <h4>Kesalahan umum</h4><p>Kesalahan umum ialah menganggap respons turbin dan boiler berlangsung serentak tanpa jeda proses.</p>
@@ -765,9 +765,9 @@
   <p><strong>Brief:</strong></p>
   <h4>Tujuan</h4><p>Menjelaskan pengaturan temperatur uap dengan injeksi air pendingin terukur.</p>
   <h4>Poin bahasan</h4><p>Pengendali temperatur memodulasi katup spray berdasarkan galat suhu keluaran dan batas operasi peralatan.</p>
-  <h4>Definisi &amp; notasi</h4><p>Attemperator adalah perangkat yang menurunkan temperatur uap melalui pencampuran air semprot (Heywood, 2018).</p>
+  <h4>Definisi &amp; notasi</h4><p>Attemperator adalah perangkat yang menurunkan temperatur uap melalui pencampuran air semprot (Nag, 2017).</p>
   <h4>Rumus &amp; prosedur</h4><p>Neraca energi pencampuran: ṁu hu + ṁa ha = (ṁu + ṁa) hc, dengan indeks u uap, a air, dan c campuran.</p>
-  <h4>Contoh &amp; latihan</h4><p>Contoh: 10 kg/s uap pada 500 °C dicampur 0,2 kg/s air; Latihan: estimasikan suhu campuran memakai tabel entalpi uap.</p>
+  <h4>Contoh &amp; latihan</h4><p>Contoh: 10 kg/s uap (h₁ = 3400 kJ/kg) dicampur 0,2 kg/s air semprot (h₂ = 400 kJ/kg) menghasilkan entalpi campuran h_c = (10×3400 + 0,2×400)/10,2 = 3341 kJ/kg; Latihan: hitung h_c bila laju air semprot dinaikkan menjadi 0,5 kg/s.</p>
   <h4>Batas Cakupan</h4><p>Membahas kontrol spray dan neraca pencampuran, bukan rancangan nozzle atau metalurgi pipa.</p>
   <h4>Keterkaitan</h4><p>Keluaran pengendali mengikuti perubahan beban dan melindungi batas temperatur turbin.</p>
   <h4>Kesalahan umum</h4><p>Kesalahan umum ialah memakai suhu saja tanpa memeriksa aliran spray, tekanan, dan penguapan sempurna.</p>
@@ -780,7 +780,7 @@
   <h4>Poin bahasan</h4><p>Logika MFT menutup suplai bahan bakar setelah kondisi trip tervalidasi dan mencatat urutan kejadian.</p>
   <h4>Definisi &amp; notasi</h4><p>MFT adalah perintah proteksi yang menghentikan masukan bahan bakar ke boiler (Çengel, Boles, &amp; Kanoğlu, 2019).</p>
   <h4>Rumus &amp; prosedur</h4><p>Prosedur: validasi masukan trip, laksanakan pemutusan bahan bakar, verifikasi status katup, lalu ikuti urutan pembersihan sesuai prosedur fasilitas.</p>
-  <h4>Contoh &amp; latihan</h4><p>Contoh: tekanan tungku −100 Pa memicu evaluasi trip sesuai setelan fasilitas; Latihan: susun urutan verifikasi setelah alarm tekanan rendah.</p>
+  <h4>Contoh &amp; latihan</h4><p>Contoh: pembacaan tekanan tungku −2500 Pa melewati ambang trip −2000 Pa selama tunda 2 s sehingga memicu MFT (penutupan katup bahan bakar dalam <1 s); Latihan: tentukan apakah pembacaan −1800 Pa selama 3 s memicu trip pada setelan yang sama.</p>
   <h4>Batas Cakupan</h4><p>Membahas prinsip interlock keselamatan, bukan nilai setelan universal atau penggantian prosedur pabrikan.</p>
   <h4>Keterkaitan</h4><p>MFT berinteraksi dengan DCS, sistem pembakaran, alarm, dan prosedur shutdown boiler.</p>
   <h4>Kesalahan umum</h4><p>Kesalahan umum ialah mengabaikan validasi sensor atau menganggap satu nilai setelan berlaku bagi semua unit.</p>
@@ -809,9 +809,9 @@
   <p><strong>Brief:</strong></p>
   <h4>Tujuan</h4><p>Membedakan prosedur start berdasarkan kondisi termal komponen setelah unit berhenti.</p>
   <h4>Poin bahasan</h4><p>Kategori start ditentukan dari temperatur logam dan lama outage menurut prosedur pabrikan.</p>
-  <h4>Definisi &amp; notasi</h4><p>Cold, warm, dan hot start masing-masing menunjukkan kondisi unit dingin, hangat, dan panas sebelum penyalaan (Heywood, 2018).</p>
+  <h4>Definisi &amp; notasi</h4><p>Cold, warm, dan hot start masing-masing menunjukkan kondisi unit dingin, hangat, dan panas sebelum penyalaan (Nag, 2017).</p>
   <h4>Rumus &amp; prosedur</h4><p>Prosedur: verifikasi kesiapan, lakukan pemanasan sesuai kategori, naikkan tekanan dan temperatur bertahap, lalu ikuti urutan penyalaan unit.</p>
-  <h4>Contoh &amp; latihan</h4><p>Contoh: logam turbin 120 °C setelah outage 48 jam memerlukan klasifikasi sesuai kurva pabrikan; Latihan: tentukan data yang dibutuhkan untuk memilih kategori start.</p>
+  <h4>Contoh &amp; latihan</h4><p>Contoh: suhu logam turbin 120 °C (<150 °C) setelah outage 48 jam diklasifikasikan sebagai cold start yang membutuhkan waktu pemanasan sekitar 4–6 jam sebelum sinkronisasi; Latihan: klasifikasikan start bila suhu logam turbin 360 °C setelah outage 10 jam.</p>
   <h4>Batas Cakupan</h4><p>Membahas start PLTU, bukan penyalaan motor bakar ICE Buku 24 atau start turbin gas GTCC Buku 26.</p>
   <h4>Keterkaitan</h4><p>Kategori start menentukan laju pemanasan dan batas ramp operasi.</p>
   <h4>Kesalahan umum</h4><p>Kesalahan umum ialah menetapkan kategori hanya dari lama outage tanpa memeriksa temperatur logam.</p>
@@ -848,9 +848,9 @@
   <p><strong>Brief:</strong></p>
   <h4>Tujuan</h4><p>Menjelaskan perubahan beban terkendali dan batas beban stabil minimum unit.</p>
   <h4>Poin bahasan</h4><p>Ramp rate dibatasi respons termal, pembakaran, tekanan, temperatur, dan persyaratan jaringan.</p>
-  <h4>Definisi &amp; notasi</h4><p>Ramp rate adalah laju perubahan daya keluaran per satuan waktu (Heywood, 2018).</p>
+  <h4>Definisi &amp; notasi</h4><p>Ramp rate adalah laju perubahan daya keluaran per satuan waktu (Nag, 2017).</p>
   <h4>Rumus &amp; prosedur</h4><p>Ramp rate = (P₂ − P₁) / (t₂ − t₁), dinyatakan dalam MW/min.</p>
-  <h4>Contoh &amp; latihan</h4><p>Contoh: kenaikan 40 MW selama 20 min setara 2 MW/min; Latihan: hitung waktu untuk menaikkan beban 30 MW pada 1,5 MW/min.</p>
+  <h4>Contoh &amp; latihan</h4><p>Contoh: kenaikan beban 60 MW selama 15 min setara ramp rate 4 MW/min; Latihan: hitung waktu minimum untuk menaikkan beban 45 MW pada ramp rate 3 MW/min.</p>
   <h4>Batas Cakupan</h4><p>Membahas batas operasi PLTU, bukan ramp mesin ICE Buku 24 atau siklus GTCC Buku 26.</p>
   <h4>Keterkaitan</h4><p>Ramp rate dipilih dengan mempertimbangkan temperatur, tekanan, kontrol boiler-turbin, dan permintaan jaringan.</p>
   <h4>Kesalahan umum</h4><p>Kesalahan umum ialah menerapkan ramp maksimum tanpa mempertimbangkan batas termal dan kestabilan pembakaran.</p>
@@ -872,7 +872,7 @@
 
 <details>
 <summary><h2>Bab 13: Neraca Massa dan Energi Unit PLTU</h2></summary>
-<p><strong>Catatan:</strong> Bab ini membahas neraca massa dan energi unit pltu dalam rekayasa konversi energi dan termofluida.</p>
+<p><strong>Catatan:</strong> Bab ini membahas neraca massa dan energi unit PLTU dalam rekayasa konversi energi dan termofluida.</p>
   <details>
   <summary><h3>A. Input energi bahan bakar dan laju alir batubara</h3></summary>
   <p><strong>Catatan:</strong> Neraca masukan menghubungkan mutu batubara, konsumsi massa, dan energi kimia pembangkit (Nag, 2017).</p>
@@ -892,7 +892,7 @@
   <p><strong>Brief:</strong></p>
   <h4>Tujuan</h4><p>Menentukan daya netto setelah memperhitungkan kebutuhan listrik peralatan bantu.</p>
   <h4>Poin bahasan</h4><p>Catat daya generator bruto dan setiap beban auxiliary pada batas ukur yang sama.</p>
-  <h4>Definisi &amp; notasi</h4><p>Daya netto adalah daya bruto generator dikurangi pemakaian listrik sendiri unit (Heywood, 2018).</p>
+  <h4>Definisi &amp; notasi</h4><p>Daya netto adalah daya bruto generator dikurangi pemakaian listrik sendiri unit (Nag, 2017).</p>
   <h4>Rumus &amp; prosedur</h4><p>Pnet = Pbruto − Paux; fraksi auxiliary = Paux ÷ Pbruto.</p>
   <h4>Contoh &amp; latihan</h4><p>Generator 500 MW dengan beban bantu 35 MW menghasilkan 465 MW netto; Latihan: hitung daya netto untuk 420 MW dan 28 MW.</p>
   <h4>Batas Cakupan</h4><p>Mencakup neraca listrik unit PLTU, bukan rancangan penggerak ICE Buku 24 atau konfigurasi GTCC Buku 26.</p>
@@ -931,7 +931,7 @@
   <p><strong>Brief:</strong></p>
   <h4>Tujuan</h4><p>Menghitung faktor kapasitas serta ketersediaan untuk menilai pemanfaatan unit.</p>
   <h4>Poin bahasan</h4><p>Gunakan periode pelaporan yang sama dan pisahkan jam beroperasi dari jam siap.</p>
-  <h4>Definisi &amp; notasi</h4><p>Faktor kapasitas membandingkan energi aktual dengan energi maksimum pada daya terpasang selama periode (Heywood, 2018).</p>
+  <h4>Definisi &amp; notasi</h4><p>Faktor kapasitas membandingkan energi aktual dengan energi maksimum pada daya terpasang selama periode (Nag, 2017).</p>
   <h4>Rumus &amp; prosedur</h4><p>Faktor kapasitas = Eaktual ÷ (Pterpasang × Δt); ketersediaan = jam siap ÷ jam periode.</p>
   <h4>Contoh &amp; latihan</h4><p>Unit 500 MW menghasilkan 3.000 MWh dalam 10 jam, faktor kapasitas 60 persen; Latihan: hitung faktor untuk 2.400 MWh.</p>
   <h4>Batas Cakupan</h4><p>Indikator ini berlaku pada unit PLTU, bukan pemetaan performa ICE Buku 24 atau GTCC Buku 26.</p>
@@ -975,9 +975,9 @@
   <p><strong>Brief:</strong></p>
   <h4>Tujuan</h4><p>Menerapkan isolasi, penguncian, pelabelan, dan verifikasi energi nol sebelum pekerjaan.</p>
   <h4>Poin bahasan</h4><p>Identifikasi sumber, hentikan, isolasi, kunci, buang tekanan sesuai prosedur, lalu uji kondisi aman.</p>
-  <h4>Definisi &amp; notasi</h4><p>Lockout/tagout adalah pengendalian fisik dan administratif untuk mencegah pelepasan energi tanpa izin (Heywood, 2018).</p>
+  <h4>Definisi &amp; notasi</h4><p>Lockout/tagout adalah pengendalian fisik dan administratif untuk mencegah pelepasan energi tanpa izin (Nag, 2017).</p>
   <h4>Rumus &amp; prosedur</h4><p>Energi tekanan tersimpan ideal gas pada volume tetap: ΔU = m cv ΔT; prosedur utama tetap isolasi dan verifikasi.</p>
-  <h4>Contoh &amp; latihan</h4><p>Uap pada 2 MPa dan 250 °C tetap berbahaya; Latihan: susun urutan isolasi untuk jalur 1,5 MPa sesuai prosedur lokasi.</p>
+  <h4>Contoh &amp; latihan</h4><p>Uap jenuh/panas lanjut pada 2 MPa dan 250 °C menyimpan entalpi sekitar 2902 kJ/kg dan gaya dorong 2 MPa sehingga wajib diisolasi ganda, depressurisasi hingga 0 kPa(g), dan didinginkan di bawah 60 °C sebelum dibuka; Latihan: hitung gaya tekan pada tutup flens berdiameter 0,10 m (A = 0,00785 m²) oleh tekanan 1,5 MPa.</p>
   <h4>Batas Cakupan</h4><p>Hanya personel berwenang mengikuti prosedur fasilitas; contoh tidak menjadi instruksi pengoperasian katup lapangan.</p>
   <h4>Keterkaitan</h4><p>Isolasi jalur uap mendukung pekerjaan aman pada katup, turbin, dan pemanas.</p>
   <h4>Kesalahan umum</h4><p>Kesalahan umum ialah mengandalkan indikator tertutup tanpa verifikasi isolasi dan pelepasan energi tersimpan.</p>
@@ -1012,14 +1012,14 @@
 
 <details>
 <summary><h2>Bab 15: Perawatan Preventif dan Inspeksi NDT</h2></summary>
-<p><strong>Catatan:</strong> Bab ini membahas perawatan preventif dan inspeksi ndt dalam rekayasa konversi energi dan termofluida.</p>
+<p><strong>Catatan:</strong> Bab ini membahas perawatan preventif dan inspeksi NDT dalam rekayasa konversi energi dan termofluida.</p>
   <details>
   <summary><h3>A. Inspeksi kebocoran pipa boiler (tube leak)</h3></summary>
   <p><strong>Catatan:</strong> Deteksi tube leak menggabungkan tren make-up, suara akustik, suhu gas, dan pemeriksaan terencana; hindari mendekati area bertekanan (Nag, 2017).</p>
   <p><strong>Brief:</strong></p>
   <h4>Tujuan</h4><p>Membedakan indikasi kebocoran dari perubahan beban dan gangguan instrumen sebelum kerusakan meluas.</p>
   <h4>Poin bahasan</h4><p>Bandingkan aliran air umpan dengan uap, pantau suara frekuensi tinggi, lalu isolasi dan dinginkan boiler sebelum inspeksi langsung.</p>
-  <h4>Definisi &amp; notasi</h4><p>Tube leak ialah kehilangan fluida kerja melalui retak atau lubang pada pipa bertekanan boiler (Heywood, 2018).</p>
+  <h4>Definisi &amp; notasi</h4><p>Tube leak ialah kehilangan fluida kerja melalui retak atau lubang pada pipa bertekanan boiler (Nag, 2017).</p>
   <h4>Rumus &amp; prosedur</h4><p>Ketidakseimbangan massa sesaat adalah selisih laju massa masuk dan keluar, yaitu Δṁ = ṁ masuk − ṁ keluar.</p>
   <h4>Contoh &amp; latihan</h4><p>Jika umpan 52,0 kg/s dan uap 51,8 kg/s, selisih 0,2 kg/s; Latihan: hitung selisih saat uap 51,6 kg/s.</p>
   <h4>Batas Cakupan</h4><p>Pembahasan mencakup pipa boiler dan prosedur isolasi; tidak membahas diagnosis ruang bakar motor bakar ICE Buku 24 atau turbin gas GTCC Buku 26.</p>
@@ -1058,7 +1058,7 @@
   <p><strong>Brief:</strong></p>
   <h4>Tujuan</h4><p>Menyusun penghentian unit yang menekan risiko keselamatan dan kehilangan produksi tanpa mengabaikan kondisi aktual.</p>
   <h4>Poin bahasan</h4><p>Tetapkan lingkup kerja, durasi, tenaga, suku cadang, izin kerja, serta jalur kritis; perbarui jadwal setelah temuan inspeksi.</p>
-  <h4>Definisi &amp; notasi</h4><p>Overhaul minor memulihkan komponen terbatas, sedangkan overhaul mayor mencakup pemeriksaan dan perbaikan luas pada unit (Heywood, 2018).</p>
+  <h4>Definisi &amp; notasi</h4><p>Overhaul minor memulihkan komponen terbatas, sedangkan overhaul mayor mencakup pemeriksaan dan perbaikan luas pada unit (Nag, 2017).</p>
   <h4>Rumus &amp; prosedur</h4><p>Ketersediaan terencana dapat diperkirakan A = (T − tₛ)/T, dengan T periode kalender dan tₛ waktu penghentian terjadwal.</p>
   <h4>Contoh &amp; latihan</h4><p>Untuk T = 8760 jam dan tₛ = 240 jam, A = 0,973; Latihan: hitung A bila penghentian 360 jam.</p>
   <h4>Batas Cakupan</h4><p>Jadwal dibahas untuk peralatan PLTU; tidak merancang overhaul kendaraan ICE Buku 24 atau siklus GTCC Buku 26.</p>
@@ -1082,7 +1082,7 @@
 
 <details>
 <summary><h2>Bab 16: Kesalahan Umum Operasi dan Evaluasi PLTU</h2></summary>
-<p><strong>Catatan:</strong> Bab ini membahas kesalahan umum operasi dan evaluasi pltu dalam rekayasa konversi energi dan termofluida.</p>
+<p><strong>Catatan:</strong> Bab ini membahas kesalahan umum operasi dan evaluasi PLTU dalam rekayasa konversi energi dan termofluida.</p>
   <details>
   <summary><h3>A. Mencampur basis efisiensi HHV dan LHV</h3></summary>
   <p><strong>Catatan:</strong> HHV memasukkan panas kondensasi uap air hasil pembakaran, sedangkan LHV tidak; perbandingan wajib memakai basis konsisten (Çengel, Boles, & Kanoğlu, 2019).</p>
@@ -1091,7 +1091,7 @@
   <h4>Poin bahasan</h4><p>Catat basis nilai kalor, kadar air, konsumsi bahan bakar, serta keluaran energi sebelum membandingkan efisiensi.</p>
   <h4>Definisi &amp; notasi</h4><p>HHV adalah nilai kalor atas yang mencakup panas kondensasi, sementara LHV adalah nilai kalor bawah tanpa pemulihan panas tersebut (Nag, 2017).</p>
   <h4>Rumus &amp; prosedur</h4><p>Efisiensi termal berbasis nilai kalor adalah η = E_guna/(m_b Q), dengan Q berupa HHV atau LHV yang konsisten.</p>
-  <h4>Contoh &amp; latihan</h4><p>Jika E_guna = 360 GJ dan bahan bakar 10 000 kg dengan HHV 30 MJ/kg, η_HHV = 1,20; Latihan: hitung η_LHV untuk LHV 27 MJ/kg.</p>
+  <h4>Contoh &amp; latihan</h4><p>Jika E_guna = 120 GJ dan bahan bakar 10 000 kg dengan HHV 30 MJ/kg (E_masuk = 300 GJ), η_HHV = 0,40 (40%); Latihan: hitung η_LHV untuk energi masuk berdasar LHV 27 MJ/kg (E_masuk = 270 GJ).</p>
   <h4>Batas Cakupan</h4><p>Evaluasi dibatasi pada basis efisiensi pembangkit uap; tidak mengalihkan pembahasan ke motor ICE Buku 24 atau GTCC Buku 26.</p>
   <h4>Keterkaitan</h4><p>Basis kalor yang benar diperlukan sebelum membandingkan hasil uji performa dan konsumsi bahan bakar unit.</p>
   <h4>Kesalahan umum</h4><p>Kesalahan umum ialah membagi keluaran dengan LHV lalu melaporkan hasil seolah-olah berbasis HHV.</p>
@@ -1102,9 +1102,9 @@
   <p><strong>Brief:</strong></p>
   <h4>Tujuan</h4><p>Menghitung daya yang benar-benar tersedia untuk jaringan dan membedakannya dari daya bruto generator.</p>
   <h4>Poin bahasan</h4><p>Jumlahkan daya pompa, kipas, pulverizer, pendingin, dan peralatan bantu lain pada interval ukur yang sama.</p>
-  <h4>Definisi &amp; notasi</h4><p>Daya auxiliary ialah daya listrik yang dipakai peralatan pendukung proses pembangkitan (Heywood, 2018).</p>
+  <h4>Definisi &amp; notasi</h4><p>Daya auxiliary ialah daya listrik yang dipakai peralatan pendukung proses pembangkitan (Nag, 2017).</p>
   <h4>Rumus &amp; prosedur</h4><p>Daya netto dihitung sebagai P_net = P_gross − ΣP_aux; efisiensi netto memakai keluaran netto pada pembilang.</p>
-  <h4>Contoh &amp; latihan</h4><p>Generator menghasilkan 500 MW dan auxiliary memakai 35 MW, sehingga P_net = 465 MW; Latihan: hitung P_net untuk auxiliary 42 MW.</p>
+  <h4>Contoh &amp; latihan</h4><p>Generator menghasilkan 600 MW dan auxiliary memakai 45 MW, sehingga P_net = 555 MW (bukan 600 MW yang dilaporkan bruto); Latihan: hitung P_net dan persentase pemakaian sendiri bila auxiliary naik menjadi 54 MW.</p>
   <h4>Batas Cakupan</h4><p>Perhitungan mencakup neraca daya PLTU; tidak mencakup konsumsi sistem kendaraan ICE Buku 24 atau GTCC Buku 26.</p>
   <h4>Keterkaitan</h4><p>Daya netto menjadi dasar evaluasi ekspor listrik dan perbandingan kinerja antarperiode operasi.</p>
   <h4>Kesalahan umum</h4><p>Kesalahan umum ialah melaporkan daya generator sebagai daya jual tanpa mengurangi beban internal.</p>
@@ -1117,7 +1117,7 @@
   <h4>Poin bahasan</h4><p>Gunakan oksigen gas buang, karbon tak terbakar, kestabilan nyala, beban, dan distribusi udara untuk penyetelan bertahap.</p>
   <h4>Definisi &amp; notasi</h4><p>Excess air adalah udara pembakaran yang diberikan melebihi kebutuhan stoikiometri bahan bakar (Çengel, Boles, &amp; Kanoğlu, 2019).</p>
   <h4>Rumus &amp; prosedur</h4><p>Rasio udara lebih λ = udara aktual/udara stoikiometri; persentase excess air = 100(λ − 1).</p>
-  <h4>Contoh &amp; latihan</h4><p>Jika λ = 1,20, excess air = 20 persen; Latihan: hitung λ untuk udara aktual 1,35 kali kebutuhan stoikiometri.</p>
+  <h4>Contoh &amp; latihan</h4><p>Kenaikan operasi dari λ = 1,15 (udara lebih 15%) menuju λ = 1,40 (udara lebih 40%) meningkatkan aliran gas buang kering sekitar 22% sehingga memperbesar rugi kalor cerobong; Latihan: hitung persentase udara lebih untuk λ = 1,35.</p>
   <h4>Batas Cakupan</h4><p>Pembahasan terbatas pada pembakaran boiler PLTU; tidak membahas pengendalian pembakaran motor ICE Buku 24 atau turbin gas GTCC Buku 26.</p>
   <h4>Keterkaitan</h4><p>Penyetelan udara pembakaran memengaruhi kadar oksigen gas buang, rugi cerobong, dan efisiensi boiler.</p>
   <h4>Kesalahan umum</h4><p>Kesalahan umum ialah menaikkan udara hanya untuk menurunkan karbon tak terbakar tanpa menilai rugi panas cerobong.</p>
@@ -1141,7 +1141,7 @@
   <p><strong>Brief:</strong></p>
   <h4>Tujuan</h4><p>Menjaga mutu air umpan dan uap ketika debit serta kondisi operasi menyimpang dari beban nominal.</p>
   <h4>Poin bahasan</h4><p>Sampel air umpan dan uap, pantau konduktivitas serta oksigen terlarut, dan sesuaikan blowdown menurut prosedur kendali kimia.</p>
-  <h4>Definisi &amp; notasi</h4><p>Beban parsial adalah operasi pembangkit pada keluaran di bawah kapasitas nominalnya (Heywood, 2018).</p>
+  <h4>Definisi &amp; notasi</h4><p>Beban parsial adalah operasi pembangkit pada keluaran di bawah kapasitas nominalnya (Nag, 2017).</p>
   <h4>Rumus &amp; prosedur</h4><p>Neraca energi aliran air umpan dinyatakan Q̇ = ṁ(h₂ − h₁), dengan laju massa dan entalpi pada titik ukur.</p>
   <h4>Contoh &amp; latihan</h4><p>Pada ṁ = 40 kg/s dan kenaikan entalpi 150 kJ/kg, Q̇ = 6 MW; Latihan: hitung Q̇ untuk 32 kg/s dan 180 kJ/kg.</p>
   <h4>Batas Cakupan</h4><p>Cakupan berfokus pada air umpan dan uap PLTU saat beban parsial; tidak meliputi fluida ICE Buku 24 atau GTCC Buku 26.</p>
@@ -1152,7 +1152,7 @@
 
 <details>
 <summary><h2>Bab 17: Fleksibilitas PLTU dan Co-firing Biomassa</h2></summary>
-<p><strong>Catatan:</strong> Bab ini membahas fleksibilitas pltu dan co-firing biomassa dalam rekayasa konversi energi dan termofluida.</p>
+<p><strong>Catatan:</strong> Bab ini membahas fleksibilitas PLTU dan co-firing biomassa dalam rekayasa konversi energi dan termofluida.</p>
   <details>
   <summary><h3>A. Penurunan minimum load untuk integrasi surya/angin</h3></summary>
   <p><strong>Catatan:</strong> Penurunan beban minimum membantu PLTU mengikuti perubahan produksi surya dan angin (Nag, 2017).</p>
@@ -1185,7 +1185,7 @@
   <p><strong>Brief:</strong></p>
   <h4>Tujuan</h4><p>Mengidentifikasi risiko slagging dan fouling akibat perubahan bahan bakar.</p>
   <h4>Poin bahasan</h4><p>Amati kandungan alkali, klorin, silika, temperatur abu, dan tekanan diferensial gas.</p>
-  <h4>Definisi &amp; notasi</h4><p>Slagging adalah endapan abu melebur pada bagian bersuhu tinggi, sedangkan fouling ialah deposit pada permukaan konvektif (Heywood, 2018).</p>
+  <h4>Definisi &amp; notasi</h4><p>Slagging adalah endapan abu melebur pada bagian bersuhu tinggi, sedangkan fouling ialah deposit pada permukaan konvektif (Nag, 2017).</p>
   <h4>Rumus &amp; prosedur</h4><p>Indeks fouling sederhana dihitung dari fraksi alkali abu dikalikan fraksi silika dan alumina.</p>
   <h4>Contoh &amp; latihan</h4><p>Fraksi alkali 0,18 dan fraksi silika-alumina 0,42 menghasilkan indeks 0,0756; Latihan: hitung indeks untuk fraksi 0,12 dan 0,50.</p>
   <h4>Batas Cakupan</h4><p>Analisis dibatasi pada dampak abu biomassa di boiler PLTU.</p>
@@ -1222,16 +1222,16 @@
 
 <details>
 <summary><h2>Bab 18: Studi Kasus Evaluasi Kinerja PLTU 300 MW</h2></summary>
-<p><strong>Catatan:</strong> Bab ini membahas studi kasus evaluasi kinerja pltu 300 mw dalam rekayasa konversi energi dan termofluida.</p>
+<p><strong>Catatan:</strong> Bab ini membahas studi kasus evaluasi kinerja PLTU 300 MW dalam rekayasa konversi energi dan termofluida.</p>
   <details>
   <summary><h3>A. Data operasi uap utama 16,7 MPa / 538 °C</h3></summary>
   <p><strong>Catatan:</strong> Data uap utama 16,7 MPa dan 538 °C menjadi kondisi batas evaluasi siklus unit (Çengel, Boles, & Kanoğlu, 2019).</p>
   <p><strong>Brief:</strong></p>
   <h4>Tujuan</h4><p>Menetapkan keadaan termodinamika uap utama untuk analisis kinerja.</p>
   <h4>Poin bahasan</h4><p>Gunakan tekanan dan temperatur terukur bersama tabel uap untuk memperoleh entalpi dan entropi.</p>
-  <h4>Definisi &amp; notasi</h4><p>Keadaan uap ditentukan oleh pasangan sifat intensif yang independen pada kondisi satu fase (Heywood, 2018).</p>
+  <h4>Definisi &amp; notasi</h4><p>Keadaan uap ditentukan oleh pasangan sifat intensif yang independen pada kondisi satu fase (Nag, 2017).</p>
   <h4>Rumus &amp; prosedur</h4><p>Entalpi spesifik h diperoleh dari tabel uap sebagai fungsi tekanan 16,7 MPa dan temperatur 538 °C.</p>
-  <h4>Contoh &amp; latihan</h4><p>Pada 16,7 MPa dan 538 °C, cari h dari tabel uap dalam kJ/kg; Latihan: tentukan h untuk 15 MPa dan 530 °C.</p>
+  <h4>Contoh &amp; latihan</h4><p>Pada kondisi uap utama subkritikal 16,7 MPa dan 538 °C, tabel uap menunjukkan entalpi h ≈ 3398 kJ/kg dan entropi s ≈ 6,41 kJ/(kg·K); Latihan: estimasikan perubahan entalpi spesifik bila tekanan turun ke 15 MPa pada 530 °C (h ≈ 3394 kJ/kg).</p>
   <h4>Batas Cakupan</h4><p>Tidak mencakup siklus gas turbin atau kombinasi siklus gas-uap.</p>
   <h4>Keterkaitan</h4><p>Entalpi uap utama diperlukan untuk neraca panas boiler pada subbab 18B.</p>
   <h4>Kesalahan umum</h4><p>Jangan memakai nilai entalpi jenuh ketika data menunjukkan uap panas lanjut.</p>
@@ -1268,7 +1268,7 @@
   <p><strong>Brief:</strong></p>
   <h4>Tujuan</h4><p>Menaksir dampak kenaikan tekanan kondensor sebesar 2 kPa terhadap keluaran turbin.</p>
   <h4>Poin bahasan</h4><p>Bandingkan keadaan buang, entalpi, kerja turbin, dan laju aliran uap sebelum serta sesudah perubahan.</p>
-  <h4>Definisi &amp; notasi</h4><p>Vakum kondensor menyatakan tekanan absolut kondensor yang lebih rendah daripada tekanan atmosfer (Heywood, 2018).</p>
+  <h4>Definisi &amp; notasi</h4><p>Vakum kondensor menyatakan tekanan absolut kondensor yang lebih rendah daripada tekanan atmosfer (Nag, 2017).</p>
   <h4>Rumus &amp; prosedur</h4><p>Perubahan daya turbin ideal sama dengan laju massa uap dikalikan perubahan kerja spesifik turbin.</p>
   <h4>Contoh &amp; latihan</h4><p>Jika laju uap 250 kg/s dan kerja spesifik turun 8 kJ/kg, daya turun 2 MW; Latihan: hitung penurunan untuk 6 kJ/kg.</p>
   <h4>Batas Cakupan</h4><p>Tidak membahas diagnosis kebocoran udara atau rancangan kondensor secara terperinci.</p>
