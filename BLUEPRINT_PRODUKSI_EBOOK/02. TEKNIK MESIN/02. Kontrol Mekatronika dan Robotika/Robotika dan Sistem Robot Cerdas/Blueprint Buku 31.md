@@ -1987,7 +1987,7 @@
   </ul>
 
   <h4>Contoh &amp; latihan</h4>
-  <p>Latihan: Jika hasil kalibrasi memberikan E_d = D_R / D_L = 1,01 (roda kanan 1 persen lebih besar), bagaimana faktor koreksi c_R dan c_L agar kedua roda setara? Kunci jawaban: c_R = 2 / (1 + 1/E_d) ≈ 1,005 dan c_L = 2 / (1 + E_d) ≈ 0,995 (kalikan pembacaan encoder masing-masing).</p>
+  <p>Latihan: Jika hasil kalibrasi memberikan E_d = D_R / D_L = 1,01 (roda kanan 1 persen lebih besar), bagaimana faktor koreksi c_R dan c_L agar kedua roda setara? Kunci jawaban: c_R = 2 / (1 + E_d) ≈ 0,995 dan c_L = 2 / (1 + 1/E_d) ≈ 1,005 (kalikan pembacaan encoder masing-masing).</p>
 
   <h4>Batas Cakupan</h4>
   <p>Pendekatan sudut kecil berlaku selama galat per sisi masih wajar (di bawah beberapa derajat).</p>
