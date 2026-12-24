@@ -211,7 +211,7 @@
 <h4>Rumus &amp; prosedur</h4>
 <p>Rumus global: $T_{\text{eq}} = \left[\frac{(1 - A_B) S}{4 \sigma}\right]^{1/4}$. Periksa konsistensi dimensi: $[\text{W m}^{-2} / (\text{W m}^{-2}\text{ K}^{-4})]^{1/4} = \text{K}$.</p>
 <h4>Contoh &amp; latihan</h4>
-<p>Contoh: Untuk Bumi ($S = 1361\text{ W m}^{-2}, A_B = 0{,}30$), $T_{\text{eq}} = [0{,}70 \times 1361 / (4 \times 5{,}670\times 10^{-8})]^{1/4} = 254{,}8\text{ K}$ ($-18{,}3\,^\circ\text{C}$). Latihan: Hitung $T_{\text{eq}}$ Venus ($S = 2601\text{ W m}^{-2}, A_B = 0{,}76$) dan bandingkan dengan suhu permukaannya ($737\text{ K}$).</p>
+<p>Contoh: Untuk Bumi ($S = 1361\text{ W m}^{-2}, A_B = 0{,}30$), $T_{\text{eq}} = [0{,}70 \times 1361 / (4 \times 5{,}670\times 10^{-8})]^{1/4} = 254{,}6\text{ K}$ ($-18{,}6\,^\circ\text{C}$). Latihan: Hitung $T_{\text{eq}}$ Venus ($S = 2601\text{ W m}^{-2}, A_B = 0{,}76$) dan bandingkan dengan suhu permukaannya ($737\text{ K}$).</p>
 <h4>Batas Cakupan</h4>
 <p>Tidak memasukkan efek rumah kaca atmosferik maupun panas internal planet (geotermal/pasang surut).</p>
 <h4>Keterkaitan</h4>
@@ -1374,7 +1374,7 @@
 <h4>Rumus &amp; prosedur</h4>
 <p>Rumus Gough (1981): $L(t)/L_\odot = \left[1 + \frac{2}{5}\left(1 - \frac{t}{t_0}\right)\right]^{-1}$.</p>
 <h4>Contoh &amp; latihan</h4>
-<p>Contoh: Pada $3{,}8\text{ Gyr}$ lalu ($t = 0{,}8\text{ Gyr}$), $L(0{,}8)/L_\odot = [1 + 0{,}4(1 - 0{,}8/4{,}6)]^{-1} = [1 + 0{,}330]^{-1} = 0{,}752$ ($75{,}2\%$ luminositas kini). Jika $A_B = 0{,}30$, $T_{\text{eq}} = 254{,}8 \times 0{,}752^{1/4} = 237{,}3\text{ K}$. Latihan: Hitung perkiraan $L/L_\odot$ Matahari pada usia $t = 6{,}6\text{ Gyr}$ ($2\text{ Gyr}$ mendatang).</p>
+<p>Contoh: Pada $3{,}8\text{ Gyr}$ lalu ($t = 0{,}8\text{ Gyr}$), $L(0{,}8)/L_\odot = [1 + 0{,}4(1 - 0{,}8/4{,}6)]^{-1} = [1 + 0{,}330]^{-1} = 0{,}752$ ($75{,}2\%$ luminositas kini). Jika $A_B = 0{,}30$, $T_{\text{eq}} = 254{,}6 \times 0{,}752^{1/4} = 237{,}1\text{ K}$. Latihan: Hitung perkiraan $L/L_\odot$ Matahari pada usia $t = 6{,}6\text{ Gyr}$ ($2\text{ Gyr}$ mendatang).</p>
 <h4>Batas Cakupan</h4>
 <p>Aproksimasi Gough hanya akurat selama fase deret utama inti hidrogen (bukan cabang raksasa merah).</p>
 <h4>Keterkaitan</h4>
@@ -1662,7 +1662,7 @@
 <ul>
 <li>Tekanan dinamis (ram) angin bintang $P_{\text{sw}} = \rho_{\text{sw}} v_{\text{sw}}^2 = n m_p v_{\text{sw}}^2$</li>
 <li>Tekanan magnetik dipol planet $P_B = B(r)^2 / (2\mu_0)$</li>
-<li>Persamaan magnetopause (dengan faktor kompresi $f_0 \approx 1{,}2$): $r_{\text{mp}}/R_p = [f_0^2 B_0^2 / (2\mu_0 P_{\text{sw}})]^{1/6}$</li>
+<li>Persamaan magnetopause (dengan faktor penggandaan arus Chapman-Ferraro $2 f_0$, $f_0 \approx 1{,}0\text{–}1{,}2$): $r_{\text{mp}}/R_p = [(2 f_0)^2 B_0^2 / (2\mu_0 P_{\text{sw}})]^{1/6}$</li>
 <li>Kondisi berbahaya di orbit dekat katai M saat $P_{\text{sw}}$ meningkat ratusan kali sehingga $r_{\text{mp}}$ tertekan ke dekat permukaan ($< 2\,R_p$)</li>
 </ul>
 <h4>Definisi &amp; notasi</h4>
@@ -1670,7 +1670,7 @@
 <h4>Rumus &amp; prosedur</h4>
 <p>Langkah: (1) hitung $P_{\text{sw}} = n m_p v_{\text{sw}}^2$ ($m_p = 1{,}673\times 10^{-27}\text{ kg}$), (2) substitusi $B_0$ dan $P_{\text{sw}}$ ke rumus $r_{\text{mp}}/R_p$, (3) bandingkan dengan batas eksosfer.</p>
 <h4>Contoh &amp; latihan</h4>
-<p>Contoh: Pada Bumi ($B_0 = 31\,\mu\text{T}$, $n = 5\times 10^6\text{ m}^{-3}$, $v_{\text{sw}} = 4\times 10^5\text{ m s}^{-1}$), $P_{\text{sw}} = 1{,}34\times 10^{-9}\text{ Pa}$. Dengan $f_0 = 1{,}2$, diperoleh $r_{\text{mp}}/R_p \approx 10{,}1\,R_p$! Jika $P_{\text{sw}}$ meningkat $1000\times$ (seperti dekat katai M aktif), $r_{\text{mp}}$ menyusut faktor $1000^{1/6} = 3{,}16\times$ menjadi hanya $\sim 3{,}2\,R_p$. Latihan: Hitung $r_{\text{mp}}/R_p$ bila $P_{\text{sw}}$ meningkat $64\times$ lipat.</p>
+<p>Contoh: Pada Bumi ($B_0 = 31\,\mu\text{T}$, $n = 5\times 10^6\text{ m}^{-3}$, $v_{\text{sw}} = 4\times 10^5\text{ m s}^{-1}$), $P_{\text{sw}} = 1{,}34\times 10^{-9}\text{ Pa}$. Dengan faktor arus batas $2 f_0$ ($f_0 = 1{,}2$), diperoleh $r_{\text{mp}}/R_p = [4 \times 1{,}2^2 \times (31\times 10^{-6})^2 / (2 \times 4\pi\times 10^{-7} \times 1{,}34\times 10^{-9})]^{1/6} = 10{,}9\,R_p$ (sekitar $10{,}2\,R_p$ untuk $f_0 = 1{,}0$)! Jika $P_{\text{sw}}$ meningkat $1000\times$ (seperti dekat katai M aktif), $r_{\text{mp}}$ menyusut faktor $1000^{1/6} = 3{,}16\times$ menjadi hanya $\sim 3{,}4\,R_p$. Latihan: Hitung $r_{\text{mp}}/R_p$ bila $P_{\text{sw}}$ meningkat $64\times$ lipat.</p>
 <h4>Batas Cakupan</h4>
 <p>Mengabaikan tekanan termal angin bintang serta magnetosfer terinduksi (<em>induced magnetosphere</em> seperti Venus).</p>
 <h4>Keterkaitan</h4>
