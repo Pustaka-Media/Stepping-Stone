@@ -1404,24 +1404,24 @@
 </details>
 
 <details>
-<summary><h3>B. HILIC-UHPLC untuk metabolit sangat polar dan ionik</h3></summary>
+<summary><h3>B. Strategi komplementer HILIC-UHPLC dalam metabolomik polar dan efek garam urin</h3></summary>
 <p><strong>Brief:</strong></p>
 <h4>Tujuan</h4>
-<p>Memanfaatkan kromatografi interaksi hidrofilik untuk menahan gula, nukleotida, dan asam organik polar.</p>
+<p>Memadukan cakupan fitur polar HILIC bersama RPLC dan menangani gangguan garam fisiologis matriks urin.</p>
 <h4>Poin bahasan</h4>
-<p>Metabolit sangat polar seperti glukosa, kolin, dan ATP meloloskan diri di waktu mati ($t_0$) pada kolom C18 fase terbalik. HILIC-UHPLC memadukan fase diam polar (silika telanjang atau amida/zwitterionik) dengan fase gerak tinggi asetonitril ($80\text{–}95\%$) sehingga analit polar tertahan kuat dan elusi cepat dengan sensitivitas ESI tinggi.</p>
+<p>Dalam studi metabolomik global, menggabungkan RPLC dan HILIC-UHPLC mampu memperluas cakupan metabolit polar unik (gula terfosforilasi, kolin, asam amino, nukleotida) yang luput dari kolom C18. Berbeda dengan plasma terdeproteinisasi, sampel urin mengandung garam anorganik tinggi (NaCl, fosfat, kalium) yang dapat menggeser waktu retensi ($\Delta t_R$) dan menekan ionisasi ESI pada mode HILIC bila tidak dikompensasi.</p>
 <h4>Definisi &amp; notasi</h4>
-<p>Pada HILIC, retensi meningkat seiring naiknya persentase pelarut organik (berkebalikan dengan fase terbalik): $\log k \approx \log k_w - S\,\phi_{\mathrm{air}}$.</p>
+<p>Rasio perluasan cakupan fitur: $\Delta F_{\mathrm{unik}} = \frac{N_{\mathrm{HILIC\,unik}}}{N_{\mathrm{RPLC}} + N_{\mathrm{HILIC\,unik}}} \times 100\%$; prinsip dasar mekanisme retensi, fase diam, dan pelarut injeksi HILIC dirujuk ke Bab 10.</p>
 <h4>Rumus &amp; prosedur</h4>
-<p>Larutkan sampel dalam pelarut tinggi organik (mis. asetonitril/air $75{:}25$ atau lebih tinggi) agar tidak memicu <em>peak fronting</em> atau <em>breakthrough</em>.</p>
+<p>Lakukan pengenceran urin (<em>dilute-and-shoot</em>) terstandar menggunakan asetonitril dingin bersama buffer amonium format stabil, serta normalisasi konsentrasi metabolit urin memakai kreatinin atau osmolalitas.</p>
 <h4>Contoh &amp; latihan</h4>
-<p>Seorang analis memindahkan injeksi $5\,\mu\mathrm{L}$ sampel urin berair murni ke kolom HILIC $2{,}1 \times 100\,\mathrm{mm}$ sehingga puncak kreatinin terbelah dua. Mengencerkan $1\colon 4$ dengan asetonitril memulihkan bentuk puncak simetris ($A_s = 1{,}08$). Latihan: jelaskan mengapa air murni menjadi pelarut kuat pada mode HILIC.</p>
+<p>Suatu panel metabolomik urin menghasilkan $640$ fitur unik di RPLC dan $360$ fitur polar tambahan di HILIC, sehingga kontribusi unik HILIC adalah $360 / (640 + 360) \times 100\% = 36\%$ dari total cakupan studi. Latihan: mengapa fluktuasi kadar garam antar sampel urin dapat memicu pergeseran $t_R$ lebih besar pada HILIC dibanding RPLC?</p>
 <h4>Batas Cakupan</h4>
-<p>Mencakup penerapan praktis HILIC skala sub-2 µm pada metabolomik. Sumber: Guillarme & Veuthey (2012), UHPLC in Life Sciences.</p>
+<p>Berfokus pada integrasi metabolomik komplementer dan kendali matriks urin; mekanisme retensi, pemilihan fase diam, dan aturan pelarut injeksi HILIC dibahas tuntas pada Bab 10. Sumber: Guillarme & Veuthey (2012), UHPLC in Life Sciences.</p>
 <h4>Keterkaitan</h4>
-<p>Saling melengkapi dengan mode RPLC pada Bab 13.A.</p>
+<p>Melengkapi strategi RPLC metabolomik pada Bab 13.A dan menerapkan prinsip dasar HILIC dari Bab 10.</p>
 <h4>Kesalahan umum</h4>
-<p>Menyuntikkan volume besar sampel berair murni ke kolom HILIC sehingga analit polar tidak sempat terfokus di ujung kolom.</p>
+<p>Menggabungkan data RPLC dan HILIC tanpa membuang duplikasi fitur metabolit semi-polar sehingga hasil statistik multivariat menjadi bias.</p>
 </details>
 
 <details>
@@ -1578,24 +1578,24 @@
 </details>
 
 <details>
-<summary><h3>E. Kendali kontaminasi silang (carryover) dan laju akuisisi detektor</h3></summary>
+<summary><h3>E. Kendali kontaminasi silang (carryover) dan sinkronisasi akuisisi cepat</h3></summary>
 <p><strong>Brief:</strong></p>
 <h4>Tujuan</h4>
-<p>Memastikan akurasi kuantitatif dan integritas puncak pada kecepatan elusi sangat tinggi.</p>
+<p>Menjaga kebersihan antar-injeksi dan kesesuaian laju pengambilan data pada analisis di bawah 1 menit.</p>
 <h4>Poin bahasan</h4>
-<p>Puncak ultra-cepat dapat memiliki lebar dasar di bawah $1\,\mathrm{detik}$, sehingga detektor UV maupun MS wajib disetel pada laju pengambilan data tinggi ($20\text{–}100\,\mathrm{Hz}$ pada UV). Selain itu, laju alir tinggi dan analit hidrofobik dapat meninggalkan residu (<em>carryover</em>) pada katup injeksi bila tidak memakai kombinasi pelarut pencuci yang tepat.</p>
+<p>Pada alur <em>high-throughput</em>, residu analit hidrofobik atau basa kuat di jarum dan katup injeksi cepat memicu kontaminasi silang (<em>carryover</em>). Selain memakai kombinasi pelarut pencuci ganda (<em>dual-solvent wash</em>: organik kuat diikuti pelarut awal lemah), pastikan laju akuisisi detektor selaras dengan aturan $15\text{–}20$ titik data per puncak (rincian konstanta waktu filter elektronik dibahas di Bab 6.A).</p>
 <h4>Definisi &amp; notasi</h4>
-<p>Minimal $10\text{–}15$ titik data per puncak diperlukan untuk kuantifikasi presisi: $f_{\mathrm{min}} = \frac{15}{w_b}$.</p>
+<p>Standar bioanalisis umumnya membatasi <em>carryover</em> $\le 20\%$ dari respons <em>LLOQ</em> dan laju akuisisi minimal $f_{\mathrm{acq}} \ge \frac{20}{w_b}$ untuk puncak sangat tajam (selaras dengan Bab 6.A).</p>
 <h4>Rumus &amp; prosedur</h4>
-<p>Setel ambang batas <em>carryover</em> di bawah $20\%$ dari respons <em>LLOQ</em> (batas kuantifikasi bawah) dan gunakan <em>dual-solvent wash</em> (kuat dan lemah).</p>
+<p>Jalankan injeksi <em>blank</em> tepat setelah standar tertinggi (<em>ULOQ</em>), aktifkan siklus <em>needle wash</em> internal-eksternal, dan verifikasi sedikitnya $20$ titik data melintasi lebar dasar puncak.</p>
 <h4>Contoh &amp; latihan</h4>
-<p>Untuk puncak ultra-cepat dengan lebar dasar $w_b = 0{,}6\,\mathrm{s}$, laju akuisisi minimal yang direkomendasikan adalah $f_{\mathrm{min}} = 15 / 0{,}6 = 25\,\mathrm{Hz}$. Latihan: apa akibatnya jika detektor UV dibiarkan pada $5\,\mathrm{Hz}$ untuk puncak $0{,}6\,\mathrm{s}$?</p>
+<p>Jika respons <em>blank</em> pasca-<em>ULOQ</em> tercatat $320$ area sementara respons <em>LLOQ</em> sebesar $2.000$ area, maka <em>carryover</em> $= (320/2.000) \times 100\% = 16\%$ (memenuhi batas $\le 20\%$). Untuk puncak selebar $w_b = 0{,}6\,\mathrm{s}$, gunakan $f_{\mathrm{acq}} \ge 20/0{,}6 = 33{,}3\,\mathrm{Hz}$ (umumnya disetel $40\,\mathrm{Hz}$). Latihan: mengapa pelarut pencuci tunggal berupa air/asetonitril $90{:}10$ sering gagal menghapus <em>carryover</em> obat sangat hidrofobik?</p>
 <h4>Batas Cakupan</h4>
-<p>Menegaskan batas akuisisi detektor HT-UHPLC; deteksi HPLC lambat dibahas di Buku 02. Sumber: Guillarme & Veuthey (2012), UHPLC in Life Sciences.</p>
+<p>Berfokus pada pengendalian <em>carryover</em> dan sinkronisasi laju akuisisi pada <em>high-throughput</em>; rincian filter elektronik detektor dirujuk ke Bab 6.A. Sumber: Guillarme & Veuthey (2012), UHPLC in Life Sciences.</p>
 <h4>Keterkaitan</h4>
-<p>Menjadi syarat sebelum menjalankan validasi metode di Bab 18.</p>
+<p>Merujuk langsung ke prinsip laju akuisisi Bab 6.A dan menjadi syarat validasi Bab 18.</p>
 <h4>Kesalahan umum</h4>
-<p>Menyaring sinyal UV dengan konstanta waktu (<em>time constant</em>) besar sehingga tinggi puncak terpotong dan resolusi semu menurun.</p>
+<p>Hanya memakai satu pelarut pencuci lemah pada injeksi bertumpang tindih sehingga <em>carryover</em> melampaui $20\%$ <em>LLOQ</em> pada sampel kosong.</p>
 </details>
 
 </details>
@@ -2033,7 +2033,7 @@
 <h4>Rumus &amp; prosedur</h4>
 <p>Catat jumlah injeksi, batas tekanan awal, dan nilai $N$ dari sertifikat uji awal di dalam log kolom laboratorium untuk melacak laju degradasi.</p>
 <h4>Contoh &amp; latihan</h4>
-<p>Sebuah kolom C18 baru seharga Rp 9.000.000 bertahan $1.800$ injeksi sampel bersih (biaya kolom Rp 5.000/injeksi). Jika <em>guard column</em> seharga Rp 1.800.000 diganti tiap $600$ injeksi dan memperpanjang umur kolom utama menjadi $3.000$ injeksi, total biaya per injeksi turun menjadi $(9.000.000 + 5\times 1.800.000)/3.000$ atau dievaluasi sesuai biaya pergantian. Latihan: mengapa beberapa kolom UHPLC tidak boleh dibilas secara terbalik (<em>backflush</em>)?</p>
+<p>Tanpa <em>guard column</em>, sampel matriks kotor dapat merusak kolom C18 seharga Rp 9.000.000 hanya pada $600$ injeksi (Rp 15.000/injeksi). Dengan $3$ kali penggantian <em>guard column</em> @ Rp 1.500.000 (tiap $600$ injeksi), umur kolom utama naik menjadi $2.400$ injeksi sehingga total biaya turun menjadi $(9.000.000 + 3\times 1.500.000)/2.400 = \text{Rp }5.625$/injeksi (hemat $62{,}5\%$). Latihan: mengapa beberapa kolom UHPLC tidak boleh dibilas secara terbalik (<em>backflush</em>)?</p>
 <h4>Batas Cakupan</h4>
 <p>Menutup panduan perawatan operasional UHPLC. Sumber: Snyder, Kirkland, & Dolan (2010), Introduction to Modern Liquid Chromatography, Ed. 3.</p>
 <h4>Keterkaitan</h4>
