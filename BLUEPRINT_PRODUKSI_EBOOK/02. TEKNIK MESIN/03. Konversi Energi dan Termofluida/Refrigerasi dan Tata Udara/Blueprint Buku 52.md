@@ -143,7 +143,7 @@
   <h4>Batas Cakupan</h4>
   <p>Tidak mencakup analisis toksisitas/flamabilitas penuh refrigeran A2L/A3.</p>
   <h4>Keterkaitan</h4>
-  <p>Krusial untuk penyetelan TXV dan EEV di Bab 8–12.</p>
+  <p>Krusial untuk penyetelan TXV dan EEV di Bab 7, 8, dan 10.</p>
   <h4>Kesalahan umum</h4>
   <p>Mengukur *superheat* R407C menggunakan tabel *bubble point* sehingga katup menyetel terlalu kering.</p>
   </details>
@@ -397,7 +397,7 @@
   <h4>Batas Cakupan</h4>
   <p>Tidak mencakup hitungan viskositas glikol detail.</p>
   <h4>Keterkaitan</h4>
-  <p>Menutup pembahasan evaporator sebelum beralih ke kondensor di Bab 4–7.</p>
+  <p>Menutup pembahasan evaporator sebelum beralih ke kondensor di Bab 4–5.</p>
   <h4>Kesalahan umum</h4>
   <p>Memasang pipa evaporator tembaga standar pada sistem refrigerasi industri berbahan amonia (R717).</p>
   </details>
@@ -425,7 +425,7 @@
   <h4>Batas Cakupan</h4>
   <p>Perhitungan fasa kondensasi mikro ada di Buku 40.</p>
   <h4>Keterkaitan</h4>
-  <p>Sangat menentukan kinerja katup TXV/EEV pada Bab 11.</p>
+  <p>Sangat menentukan kinerja katup TXV/EEV pada Bab 10.</p>
   <h4>Kesalahan umum</h4>
   <p>Menyimpulkan sebagian besar panas kondensor dibuang saat menurunkan suhu gas panas $85^\circ\text{C} \to 45^\circ\text{C}$.</p>
   </details>
@@ -795,7 +795,7 @@
   <h4>Batas Cakupan</h4>
   <p>Lokasi sambungan pipa *external equalizer* adalah tepat setelah *sensing bulb* pada pipa isap horizontal.</p>
   <h4>Keterkaitan</h4>
-  <p>Berhubungan erat dengan distributor di Bab 13.A.</p>
+  <p>Berhubungan erat dengan distributor di Bab 11.A.</p>
   <h4>Kesalahan umum</h4>
   <p>Memasang pipa *external equalizer* di sisi hulu *sensing bulb* atau menyumbatnya dengan sisa patri.</p>
   </details>
@@ -1685,7 +1685,7 @@
   <h4>Tujuan</h4>
   <p>Pembaca dapat mengaudit kelengkapan desain evaporator, kondensor, TXV/EEV, dan pipa secara sistematis.</p>
   <h4>Poin bahasan</h4>
-  <p>Delapan parameter: (1) FPI sesuai risiko *frost*, (2) kapasitas kondensor memakai $Q_H = Q_L + W$, (3) kapasitas *receiver* cukup ($\le 80\%$ penuh), (4) tipe *equalizer* TXV sesuai rugi tekan, (5) margin *subcooling* mengatasi *liquid riser*, (6) panjang *feeder* seragam, (7) kecepatan *suction* cukup untuk oli, (8) isolasi *suction* rapat. Rujukan inti: [S1]–[S4].</p>
+  <p>Delapan parameter: (1) FPI sesuai risiko *frost*, (2) kapasitas kondensor memakai $Q_H = Q_L + W$, (3) kapasitas *receiver* cukup ($\le 80\%$ penuh), (4) tipe *equalizer* TXV sesuai rugi tekan, (5) margin *subcooling* mengatasi *liquid riser*, (6) panjang *feeder* seragam, (7) kecepatan *suction* cukup untuk oli, (8) isolasi *suction* rapat. Rujukan inti: [S1] (Bab 39, 42), [S2] (Bab 2), [S3] (Bab 11), [S4] (Bab 12, 14, 17).</p>
   <h4>Definisi &amp; notasi</h4>
   <p>Status lolos/revisi tiap butir.</p>
   <h4>Rumus &amp; prosedur</h4>
