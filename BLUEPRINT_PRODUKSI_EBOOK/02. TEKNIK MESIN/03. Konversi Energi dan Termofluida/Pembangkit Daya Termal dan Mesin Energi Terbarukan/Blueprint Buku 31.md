@@ -1398,7 +1398,7 @@
   <h4>Rumus &amp; prosedur</h4>
   <p>Porsi energi biomassa: $x_E = \frac{\dot{m}_b \cdot LHV_b}{\dot{m}_b \cdot LHV_b + \dot{m}_c \cdot LHV_c} \times 100\%$.</p>
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh: pada PLTU $100$ MW yang membakar $50$ ton/jam batubara ($LHV = 20$ MJ/kg, total $1000$ GJ/jam), mengganti $5\%$ <strong>energi</strong> ($50$ GJ/jam) memakai serbuk kayu ($LHV = 16$ MJ/kg) membutuhkan $50000/16 = 3,125$ ton/jam biomassa ($5,9\%$ berbasis massa!). Latihan: mengapa rasio massa selalu sedikit lebih besar daripada rasio energi? Jawaban: karena $LHV$ biomassa umumnya lebih rendah daripada batubara.</p>
+  <p>Contoh: pada PLTU $100$ MW yang membakar $50$ ton/jam batubara ($LHV = 20$ MJ/kg, total $1000$ GJ/jam), mengganti $5\%$ <strong>energi</strong> ($50$ GJ/jam) memakai serbuk kayu ($LHV = 16$ MJ/kg) membutuhkan $50000/16 = 3,125$ ton/jam biomassa (laju batubara turun menjadi $0,95 \times 50 = 47,5$ ton/jam agar total input panas tetap $1000$ GJ/jam, sehingga fraksi massa biomassa adalah $3,125 / (47,5 + 3,125) = 3,125 / 50,625 \approx 6,17\%$ berbasis massa). Latihan: mengapa rasio massa selalu sedikit lebih besar daripada rasio energi? Jawaban: karena $LHV$ biomassa umumnya lebih rendah daripada batubara.</p>
   <h4>Batas Cakupan</h4>
   <p>Tidak membahas desain detail burner swirl batubara bubuk.</p>
   <h4>Keterkaitan</h4>
@@ -1657,7 +1657,7 @@
   <h4>Poin bahasan</h4>
   <ul>
     <li>Partikulat (PM10/PM2.5): abu terbang halus dan jelaga akibat pembakaran tak sempurna</li>
-    <li>$\text{NO}_x$: berasal dari nitrogen di dalam biomassa (*fuel $\text{NO}_x$<em>) dan suhu tinggi (</em>thermal $\text{NO}_x$*)</li>
+    <li>$\text{NO}_x$: berasal dari nitrogen di dalam biomassa (<em>fuel</em> $\text{NO}_x$) dan suhu tinggi (<em>thermal</em> $\text{NO}_x$)</li>
     <li>$\text{SO}_x$: sangat rendah karena sulfur biomassa umumnya $&lt; 0,1\%$</li>
     <li>$\text{CO}$: indikator langsung kurangnya oksigen, suhu, atau waktu tinggal</li>
   </ul>
