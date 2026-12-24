@@ -434,7 +434,7 @@
   <h4>Definisi &amp; notasi</h4>
   <p>Panjang sarung tangan $L_g$ dipilih sehingga saat dipadukan dengan pelindung kulit panjang $L_p$, sisa manset karet bebas memenuhi jarak tumpang tindih minimum kelasnya.</p>
   <h4>Rumus &amp; prosedur</h4>
-  <p>Rumus kecukupan panjang minimum: $L_g - L_p \ge \Delta L_{\text{min}}$, dengan $\Delta L_{\text{min}} = 12, 25, 50, 75, 100\text{ mm}$ masing-masing untuk Class 00/0, 1, 2, 3, dan 4.</p>
+  <p>Rumus kecukupan panjang sarung tangan: $L_g \ge L_p + \Delta L_{\text{min}}(\text{Kelas})$, dengan rincian tabel batas $\Delta L_{\text{min}}$ tiap kelas (Class 00–4) dirujuk silang penuh ke Bab 5.B.</p>
   <h4>Contoh &amp; latihan</h4>
   <p>Contoh: Pekerja memakai sarung tangan Class 2 ($\Delta L_{\text{min}} = 50\text{ mm}$) panjang 360 mm dengan pelindung kulit 300 mm. Sisa manset karet adalah $360 - 300 = 60\text{ mm} \ge 50\text{ mm}$, sehingga memenuhi syarat dengan margin 10 mm. Latihan 3.5: Jika sarung tangan Class 3 panjang 410 mm dipasangkan dengan leather protector panjang 355 mm, periksa apakah jarak bebas manset memenuhi batas 75 mm dan tentukan panjang protector maksimum yang diizinkan.</p>
   <h4>Batas Cakupan</h4>
@@ -628,7 +628,7 @@
   <h4>Rumus &amp; prosedur</h4>
   <p>Prosedur ukur: (1) masukkan sarung tangan karet penuh ke dalam protector; (2) ukur dari tepi cuff kulit ke tepi gulungan karet; (3) bandingkan dengan tabel 12/25/50/75/100 mm.</p>
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh: Kru gardu 20 kV menggunakan sarung tangan Class 3 panjang 410 mm dengan protector 350 mm. Overlap aktual adalah $\Delta L = 410 - 350 = 60\text{ mm}$. Karena syarat Class 3 adalah $75\text{ mm}$, terjadi kekurangan $15\text{ mm}$ sehingga kombinasi tersebut **ditolak**. Solusi: ganti karet ke 460 mm ($\Delta L = 110\text{ mm}$) atau potong/ganti protector ke 330 mm ($\Delta L = 80\text{ mm}$). Latihan 5.2: Hitung panjang protector maksimum yang diizinkan untuk sarung tangan Class 2 panjang 360 mm dan Class 4 panjang 460 mm.</p>
+  <p>Contoh: Kru gardu 20 kV menggunakan sarung tangan Class 3 panjang 410 mm dengan protector 350 mm. Overlap aktual adalah $\Delta L = 410 - 350 = 60\text{ mm}$. Karena syarat Class 3 adalah $75\text{ mm}$, terjadi kekurangan $15\text{ mm}$ sehingga kombinasi tersebut **ditolak**. Solusi: ganti karet ke 460 mm ($\Delta L = 110\text{ mm}$) atau ganti protector dengan model berpanjang 330 mm ($\Delta L = 80\text{ mm}$). Latihan 5.2: Hitung panjang protector maksimum yang diizinkan untuk sarung tangan Class 2 panjang 360 mm dan Class 4 panjang 460 mm.</p>
   <h4>Batas Cakupan</h4>
   <p>Jarak overlap harus diukur saat sarung tangan sudah dikenakan penuh hingga sela jari terisi rapat.</p>
   <h4>Keterkaitan</h4>
@@ -2475,7 +2475,7 @@
     <li>Hambatan utama pekerja menolak APD meliputi rasa panas, ukuran tidak pas, kurangnya keterlibatan saat memilih model, dan tekanan target waktu (Sumber: Permenaker RI No. 12 Tahun 2015).</li>
     <li>Kepatuhan jangka panjang dibangun melalui keterlibatan uji pakai, akses cepat unit pengganti, dan keteladanan langsung pengawas (Sumber: Permenaker RI No. 12 Tahun 2015).</li>
     <li>Pengukuran KPI harus memberi ruang bagi penghentian kerja (stop-work) tanpa hukuman apabila APD ditemukan tidak layak (Sumber: NFPA 70E-2024).</li>
-    <li>Menutup seluruh rangkaian Buku 18, sinergi antara spesifikasi benar (Bab 2–11), inspeksi-uji ulang (Bab 12–15), dan budaya K3 (Bab 16–17) merupakan kunci perlindungan pekerja listrik (Sumber: NFPA 70E-2024).</li>
+    <li>Sinergi antara spesifikasi benar (Bab 2–11), inspeksi-uji ulang (Bab 12–15), dan budaya K3 lapangan (Bab 16–17) menjadi jembatan langsung menuju tata kelola hukum, penganggaran, dan audit berkelanjutan pada Bab 18 (Sumber: NFPA 70E-2024).</li>
   </ul>
   <h4>Definisi &amp; notasi</h4>
   <p>Rumus budaya kepatuhan efektif: `Kualitas Produk + Kemudahan Akses + Uji Pakai Pekerja + Keteladanan Pimpinan`.</p>
@@ -2486,7 +2486,7 @@
   <h4>Batas Cakupan</h4>
   <p>Setiap pemimpin shift wajib mengenakan tingkat APD yang sama ketika memasuki batas bahaya selama inspeksi lapangan.</p>
   <h4>Keterkaitan</h4>
-  <p>Merangkum seluruh alur Buku 18 dan menghubungkannya dengan buku lanjutan dalam rumpun K3 Kelistrikan.</p>
+  <p>Menjembatani budaya kepatuhan lapangan Bab 17 menuju tata kelola hukum dan audit berkelanjutan pada Bab 18.</p>
   <h4>Kesalahan umum</h4>
   <p>Menghukum pekerja tanpa memperbaiki akar masalah ukuran yang tidak pas, stok kedaluwarsa, atau target kerja tidak realistis.</p>
   </details>
@@ -2548,56 +2548,56 @@
   <p>Hanya menganggarkan pembelian APD tahun pertama tanpa menyiapkan pos biaya uji ulang dan cadangan rotasi.</p>
   </details>
   <details>
-  <summary><h3>C. Audit kepatuhan tahunan dan indikator kinerja utama (KPI) program APD</h3></summary>
+  <summary><h3>C. Prosedur audit lapangan dan pengelolaan ketidaksesuaian (NCR) program APD</h3></summary>
   <p><strong>Catatan:</strong> Acuan utama: NFPA 70E-2024.</p>
   <p><strong>Brief:</strong></p>
   <h4>Tujuan</h4>
-  <p>Merancang daftar periksa audit program APD listrik tahunan serta memilih indikator proaktif (leading indicators) yang mencerminkan kesiapan lapangan.</p>
+  <p>Menjalankan audit uji petik fisik di lapangan, mengklasifikasikan temuan mayor/minor, dan menutup laporan ketidaksesuaian (NCR) secara terverifikasi.</p>
   <h4>Poin bahasan</h4>
   <ul>
     <li>NFPA 70E-2024 mensyaratkan audit program keselamatan listrik berkala (maksimal setiap 3 tahun) dan audit pekerjaan lapangan minimal tahunan (Sumber: NFPA 70E-2024).</li>
-    <li>Indikator proaktif seperti persentase sarung tangan yang lulus uji tepat waktu dan tingkat kelengkapan label panel lebih efektif daripada sekadar menghitung jumlah kecelakaan (Sumber: NFPA 70E-2024).</li>
-    <li>Temuan ketidaksesuaian (NCR) harus memiliki penanggung jawab, tenggat perbaikan, dan verifikasi penutupan tertulis (Sumber: Permenaker RI No. 12 Tahun 2015).</li>
-    <li>Sampel audit fisik di lapangan wajib memeriksa kesesuaian antara catatan log gudang dengan stiker uji pada APD yang benar-benar dipakai teknisi (Sumber: ASTM F496-24).</li>
+    <li>Uji petik fisik wajib mengambil sampel 20–30% tas APD teknisi aktif untuk memverifikasi kesesuaian kondisi aktual dengan catatan log gudang (Sumber: ASTM F496-24).</li>
+    <li>Temuan ketidaksesuaian (NCR) diklasifikasikan menjadi mayor (risiko kejut/arc langsung, tenggat penutupan 24 jam) dan minor (kelengkapan label/arsip, tenggat 7–14 hari kerja) (Sumber: Permenaker RI No. 12 Tahun 2015).</li>
+    <li>Penutupan NCR dinyatakan sah hanya setelah bukti foto perbaikan, tag karantina, dan tanda tangan verifikator K3 diunggah ke repositori audit (Sumber: NFPA 70E-2024).</li>
   </ul>
   <h4>Definisi &amp; notasi</h4>
-  <p>Rumus KPI kepatuhan uji: `K_uji (%) = (N_tepat_waktu / N_total_aktif) × 100%`, target operasional `100%`.</p>
+  <p>Rasio sampel uji petik lapangan: $n_{\text{sampel}} = \lceil p \cdot N_{\text{tas}} \rceil$, dengan $p \in [0,20;\,0,30]$ dan tingkat penutupan NCR tepat waktu $CR_{\text{NCR}} = (N_{\text{tutup tepat waktu}} / N_{\text{total NCR}}) \times 100\%$.</p>
   <h4>Rumus &amp; prosedur</h4>
-  <p>Tahapan audit: (1) tinjau dokumen matriks dan sertifikat lab; (2) inspeksi acak 20–30% set APD aktif di tas kerja teknisi; (3) wawancara singkat terkait prosedur air-leak test; (4) terbitkan laporan NCR dan jadwal verifikasi.</p>
+  <p>Tahapan audit NCR: (1) tetapkan ukuran sampel 20–30% tas APD aktif; (2) cocokkan nomor seri fisik, stiker uji, dan log gudang; (3) terbitkan NCR berkategori mayor/minor beserta PIC dan tenggat; (4) verifikasi bukti penutupan dan arsipkan.</p>
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh: Dari 40 pasang sarung tangan aktif di departemen utilitas, 37 pasang memiliki stiker uji berlaku dan 3 pasang terlambat uji 12 hari. Nilai `K_uji = (37 / 40) × 100% = 92,5%`. Ketiga pasang wajib langsung ditarik dari layanan (karantina) hingga lulus uji ulang. Latihan 18.3: Jika sebuah fasilitas memiliki 52 pasang sarung tangan aktif dan 4 pasangan ditemukan kedaluwarsa saat audit, berapakah nilai KPI kepatuhan uji dan tindakan segera apa yang harus dilakukan?</p>
+  <p>Contoh: Dari 45 tas APD teknisi aktif, audit menetapkan uji petik 25%, yaitu $n_{\text{sampel}} = \lceil 0,25 \times 45 \rceil = 12$ tas. Ditemukan 2 NCR mayor (visor retak dalam, wajib karantina 24 jam) dan 3 NCR minor (label inventaris pudar, tenggat 10 hari kerja). Latihan 18.3: Jika sebuah unit pemeliharaan memiliki 60 tas APD aktif dengan target uji petik 30%, tentukan jumlah minimum tas yang diaudit dan rumuskan klasifikasi NCR beserta tenggat untuk temuan tali dagu helm longgar dan sarung tangan berlubang jarum.</p>
   <h4>Batas Cakupan</h4>
-  <p>Setiap unit APD kedaluwarsa yang ditemukan saat audit wajib segera diberi tag 'JANGAN DIPAKAI' dan dipisahkan dari area kerja.</p>
+  <p>Definisi, rumus, dan pelacakan KPI kepatuhan uji ulang sarung tangan tepat waktu dibahas penuh pada Bab 16.F; subbab ini khusus mengatur mekanisme audit lapangan dan siklus NCR.</p>
   <h4>Keterkaitan</h4>
-  <p>Memperkuat prosedur inspeksi harian Bab 12 dan pengendalian mutu Bab 14.</p>
+  <p>Menindaklanjuti indikator kinerja pada Bab 16.F dan memperkuat pengendalian mutu Bab 14.</p>
   <h4>Kesalahan umum</h4>
-  <p>Melakukan audit hanya di atas meja kantor dengan melihat spreadsheet tanpa membuka tas APD teknisi di lapangan.</p>
+  <p>Melakukan audit hanya di atas meja kantor dengan melihat spreadsheet tanpa membuka tas APD teknisi di lapangan serta menutup NCR tanpa bukti verifikasi fisik.</p>
   </details>
   <details>
-  <summary><h3>D. Pelatihan penyegaran, verifikasi kompetensi, dan dokumentasi hukum</h3></summary>
+  <summary><h3>D. Matriks kompetensi personel, retensi arsip hukum, dan kesiapan pemeriksaan regulator</h3></summary>
   <p><strong>Catatan:</strong> Acuan utama: Permenaker RI No. 12 Tahun 2015.</p>
   <p><strong>Brief:</strong></p>
   <h4>Tujuan</h4>
-  <p>Memastikan seluruh pekerja listrik terkualifikasi menerima pelatihan APD berkala dan perusahaan menyimpan rekam jejak kepatuhan yang siap diaudit regulator.</p>
+  <p>Menyusun struktur repositori arsip hukum, masa retensi dokumen, mekanisme kunci penugasan otomatis (*lock-out*), dan kesiapan menghadapi pemeriksaan pengawas ketenagakerjaan.</p>
   <h4>Poin bahasan</h4>
   <ul>
-    <li>Pelatihan keselamatan listrik dan penggunaan APD wajib diulang maksimal setiap 3 tahun, atau lebih cepat bila ada perubahan tugas, alat, atau hasil observasi lapangan (Sumber: NFPA 70E-2024).</li>
-    <li>Kualifikasi teknisi listrik di Indonesia juga selaras dengan kewajiban sertifikasi dan lisensi K3 listrik sebagaimana diatur dalam Permenaker RI No. 12 Tahun 2015 (Sumber: Permenaker RI No. 12 Tahun 2015).</li>
-    <li>Evaluasi pelatihan harus mencakup demonstrasi praktik: cara air-leak test, urutan memakai (donning) dan melepas (doffing) suit, serta identifikasi kerusakan visor (Sumber: ASTM F2178/F2178M-23).</li>
-    <li>Arsip sertifikat pelatihan, hasil uji lab dielektrik, dan berita acara inspeksi harus disimpan rapi minimal sesuai periode retensi audit perusahaan dan regulasi (Sumber: Permenaker RI No. 12 Tahun 2015).</li>
+    <li>Repositori bukti audit program APD wajib memisahkan empat folder utama: matriks lisensi personel, sertifikat uji lab dielektrik, berita acara inspeksi/NCR, dan spesifikasi pabrikan APD (Sumber: Permenaker RI No. 12 Tahun 2015).</li>
+    <li>Sistem HR/K3 menerapkan mekanisme penguncian penugasan (*auto lock-out*) pada surat izin kerja (*work permit*) apabila lisensi K3 listrik atau masa berlaku kualifikasi personel telah melewati tanggal kedaluwarsa (Sumber: NFPA 70E-2024).</li>
+    <li>Masa retensi arsip hukum ditetapkan minimal 5 tahun untuk sertifikat uji dielektrik dan laporan audit lapangan, serta selama masa aktif kerja ditambah 5 tahun untuk catatan kualifikasi personel guna menopang pembuktian bila terjadi sengketa (Sumber: Permenaker RI No. 12 Tahun 2015).</li>
+    <li>Simulasi kesiapan inspeksi regulator harus memastikan setiap dokumen dapat ditarik dalam waktu maksimal 15 menit berdasarkan nomor seri APD atau nama teknisi (Sumber: ASTM F496-24).</li>
   </ul>
   <h4>Definisi &amp; notasi</h4>
-  <p>Status kesiapan personel: `Kompeten = Sertifikat Valid AND Lulus Uji Praktik Donning/Air-Leak AND Belum Lewat 3 Tahun`.</p>
+  <p>Status otorisasi *work permit* pada sistem HR/K3: $A_i = 1$ (diizinkan) bila $\text{Tgl}_{\text{sekarang}} \le \text{Tgl}_{\text{exp,lisensi}}$ dan $\text{Tgl}_{\text{sekarang}} \le \text{Tgl}_{\text{exp,uji APD}}$; selain itu $A_i = 0$ (*auto lock-out*).</p>
   <h4>Rumus &amp; prosedur</h4>
-  <p>Siklus kompetensi: (1) pelatihan teori risiko listrik &amp; batas APD; (2) praktik langsung inspeksi dan pemakaian; (3) pencatatan nilai lulus pada sistem HR/K3 dengan pengingat otomatis 90 hari sebelum kedaluwarsa.</p>
+  <p>Prosedur kendali arsip: (1) indeks setiap dokumen dengan format `KODE_UNIT/JENIS/TAHUN/NO_SERI`; (2) aktifkan peringatan otomatis pada H-90 dan H-30 sebelum masa retensi/lisensi berakhir; (3) kunci penerbitan *work permit* jika $A_i = 0$; (4) jalankan uji tarik arsip 15 menit tiap semester.</p>
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh: Seorang teknisi senior memiliki pengalaman 12 tahun tetapi pelatihan ulang APD terakhirnya dilaksanakan 42 bulan lalu. Berdasarkan siklus penyegaran 36 bulan (3 tahun), status pelatihan dinyatakan kedaluwarsa dan ia wajib mengikuti penyegaran sebelum melakukan pekerjaan bertegangan baru. Latihan 18.4: Sebutkan 4 elemen dokumentasi wajib yang harus disiapkan pengawas K3 saat menghadapi inspeksi ketenagakerjaan terkait program APD listrik.</p>
+  <p>Contoh: Tim K3 pabrik menyimpan 180 dokumen uji lab dielektrik selama 5 tahun dan menguji waktu tarik 10 berkas acak sebelum kunjungan pengawas ketenagakerjaan. Sembilan berkas ditemukan dalam 4–11 menit, namun 1 berkas memerlukan 22 menit karena salah penamaan folder, sehingga segera dilakukan penomoran ulang. Latihan 18.4: Rancang kode indeks folder digital dan masa retensi untuk 4 dokumen berikut: sertifikat lisensi K3 teknisi, hasil uji lab ASTM F496-24 sarung tangan Class 2, laporan NCR visor retak, dan lembar data ATPV jaket arc-rated.</p>
   <h4>Batas Cakupan</h4>
-  <p>Pekerja dengan masa pelatihan penyegaran melewati 36 bulan tidak boleh ditugaskan mandiri pada pekerjaan berisiko arc flash.</p>
+  <p>Rincian kurikulum pelatihan penyegaran 3 tahunan dan uji praktik *air-leak test* dibahas penuh pada Bab 16.A–16.B; subbab ini khusus mengatur tata kelola matriks kompetensi, penguncian *work permit*, dan arsip hukum.</p>
   <h4>Keterkaitan</h4>
-  <p>Menghubungkan kepatuhan personal dengan budaya keselamatan pada Bab 17.E.</p>
+  <p>Mengintegrasikan data pelatihan Bab 16.A dan laporan audit NCR Bab 18.C ke dalam sistem kepatuhan perusahaan.</p>
   <h4>Kesalahan umum</h4>
-  <p>Menganggap pelatihan induksi satu kali saat karyawan baru masuk sudah cukup seumur masa kerja.</p>
+  <p>Menyimpan sertifikat lisensi dalam map fisik yang tidak terindeks sehingga tidak bisa ditunjukkan cepat saat pemeriksaan pengawas ketenagakerjaan.</p>
   </details>
   <details>
   <summary><h3>E. Evaluasi pasca-insiden, pembelajaran lintas tim, dan pemutakhiran standar</h3></summary>
