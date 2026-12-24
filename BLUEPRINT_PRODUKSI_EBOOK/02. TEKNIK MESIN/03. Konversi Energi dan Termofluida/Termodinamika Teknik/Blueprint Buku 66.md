@@ -410,7 +410,7 @@
   <h4>Rumus &amp; prosedur</h4>
   <p>Hitung kompresor menggunakan <em>k<sub>a</sub>, c<sub>pa</sub></em> dan turbin menggunakan <em>k<sub>g</sub>, c<sub>pg</sub></em> sebagai koreksi praktis industri. Bandingkan dengan hasil udara-standar dingin.</p>
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh: Untuk <em>T</em><sub>3</sub> = 1.400 K dan <em>r<sub>p</sub></em> = 10, pemakaian <em>k<sub>g</sub></em> = 1,33 memberi <em>T</em><sub>4<em>s</em></sub> = 1.400 / 10<sup>0,24812</sup> = 790,69 K dan <em>w<sub>t,s</sub></em> = 1,15 × (1.400 − 790,94) = 700,70 kJ/kg (lebih tinggi dari 678,25 kJ/kg). Latihan: Hitung selisih persen suhu buang turbin antara dua nilai <em>k</em> tersebut.</p>
+  <p>Contoh: Untuk <em>T</em><sub>3</sub> = 1.400 K dan <em>r<sub>p</sub></em> = 10, pemakaian <em>k<sub>g</sub></em> = 1,33 memberi <em>T</em><sub>4<em>s</em></sub> = 1.400 / 10<sup>0,24812</sup> = 790,69 K dan <em>w<sub>t,s</sub></em> = 1,15 × (1.400 − 790,69) = 700,70 kJ/kg (lebih tinggi dari 678,25 kJ/kg). Latihan: Hitung selisih persen suhu buang turbin antara dua nilai <em>k</em> tersebut.</p>
   <h4>Batas Cakupan</h4>
   <p>Perhitungan komposisi kimia gas buang rinci tidak dilakukan di sini (milik Buku 69).</p>
   <h4>Keterkaitan</h4>
@@ -1085,7 +1085,7 @@
   <h4>Rumus &amp; prosedur</h4>
   <p>Saat melakukan sapuan <em>r<sub>p</sub></em> lebar (misal 4 hingga 40) di Bab 19, tahan <em>η<sub>pc</sub></em> dan <em>η<sub>pt</sub></em> tetap agar perbandingan mutu aerodinamika antar-desain adil.</p>
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh: Dengan <em>η<sub>pc</sub></em> = 0,88 dan <em>k</em> = 1,4, pada <em>r<sub>p</sub></em> = 10 diperoleh <em>η<sub>c</sub></em> = 0,842, sedangkan pada <em>r<sub>p</sub></em> = 25 turun menjadi 0,822. Latihan: Hitung <em>η<sub>t</sub></em> untuk <em>η<sub>pt</sub></em> = 0,88 pada <em>r<sub>p</sub></em> = 10 dan <em>r<sub>p</sub></em> = 25.</p>
+  <p>Contoh: Dengan <em>η<sub>pc</sub></em> = 0,88 dan <em>k</em> = 1,4, pada <em>r<sub>p</sub></em> = 10 diperoleh <em>η<sub>c</sub></em> = 0,837, sedangkan pada <em>r<sub>p</sub></em> = 25 turun menjadi 0,818. Latihan: Hitung <em>η<sub>t</sub></em> untuk <em>η<sub>pt</sub></em> = 0,88 pada <em>r<sub>p</sub></em> = 10 dan <em>r<sub>p</sub></em> = 25.</p>
   <h4>Batas Cakupan</h4>
   <p>Derivasi diferensial tahap-kecil mendetail mengacu pada Buku 64 (<em>Gas Ideal dan Proses Politropik</em>).</p>
   <h4>Keterkaitan</h4>
