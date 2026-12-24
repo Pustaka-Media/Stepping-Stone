@@ -2,2170 +2,2864 @@
 
 <h2>Daftar Bab Buku 14</h2>
 
-<p><strong>Identitas Buku:</strong> Bidang 04. KELISTRIKAN &bull; Cabang Instalasi, Proteksi, dan Keselamatan Listrik &bull; Rumpun Instalasi Listrik Rumah dan Gedung &bull; Blueprint Buku 14.</p>
+<p><strong>Identitas Buku:</strong> Bidang 04. KELISTRIKAN &mdash; Cabang Instalasi, Proteksi, dan Keselamatan Listrik &mdash; Rumpun Instalasi Listrik Rumah dan Gedung &mdash; Berkas <code>Blueprint Buku 14.md</code>.</p>
 
-<p><strong>Batas Cakupan:</strong> Panel MDP/SDP; busbar tembaga/aluminium; MCCB/ACB; IP rating panel; busbar sizing; pewarnaan fasa (R-S-T-N-PE). TIDAK membahas panel PLC (dibahas di rumpun Instalasi Industri dan Pusat Kendali Motor (Instalasi, Proteksi, dan Keselamatan Listrik))</p>
+<p><strong>Tujuan Buku:</strong> Menyediakan cetak biru perancangan, pemilihan komponen, perhitungan termal dan hubung singkat, proteksi lingkungan, penandaan warna fasa, serta verifikasi mutu panel distribusi utama (MDP), panel sub-distribusi (SDP), dan sistem busbar tembaga/aluminium tegangan rendah hingga 1.000 V AC berbasis standar mutakhir IEC 61439, IEC 60947-2, IEC 60529, IEC 60865-1, DIN 43671, dan PUIL 2020 (SNI 0225:2020).</p>
 
-<p><strong>Ringkasan Standar Acuan Utama:</strong> IEC 61439-1:2020 (Ed. 3.0), IEC 61439-2:2020 (Ed. 3.0), IEC 60947-2:2024, DIN 43671, DIN 43670, IEC 60865-1:2011, IEC 60909-0, IEC 60529:1989+AMD1:1999+AMD2:2013, IEC 62262:2002+AMD1:2021, IEC TS 61641:2026, IEC 60445:2017, dan PUIL 2020 (SNI IEC 0225-5-52:2020, Klausul 5210).</p>
+<p><strong>Batas Cakupan:</strong> Panel MDP/SDP; busbar tembaga/aluminium; MCCB/ACB; IP rating panel; busbar sizing; pewarnaan fasa (R-S-T-N-PE). TIDAK membahas panel PLC (dibahas di rumpun Instalasi Industri dan Pusat Kendali Motor (Instalasi, Proteksi, dan Keselamatan Listrik)), tidak merinci desain elektroda pembumian luar panel (dibahas di rumpun Pembumian dan Proteksi Petir), dan tidak mencakup perhitungan detail energi insiden APD arc flash IEEE 1584-2018 (dibahas di rumpun K3 Kelistrikan dan Bahaya Arc Flash).</p>
+
+<p><strong>Pembaca Sasaran &amp; Prasyarat:</strong> Insinyur kelistrikan, perancang MEP gedung, perakit panel (panel maker), teknisi komisioning, dan mahasiswa teknik elektro yang telah memahami dasar rangkaian AC tiga fasa, hukum Ohm/Kirchhoff, serta simbol diagram satu garis.</p>
+
+<p><strong>Daftar Pustaka &amp; Standar Utama:</strong></p>
+<ul>
+  <li>IEC. (2020). <em>IEC 61439-1:2020 (Ed. 3.0 incl. COR1:2021 &amp; COR2:2023) &mdash; Low-voltage switchgear and controlgear assemblies &ndash; Part 1: General rules</em>. Geneva: International Electrotechnical Commission. https://webstore.iec.ch/en/publication/32338</li>
+  <li>IEC. (2020). <em>IEC 61439-2:2020 (Ed. 3.0) &mdash; Low-voltage switchgear and controlgear assemblies &ndash; Part 2: Power switchgear and controlgear assemblies</em>. Geneva: International Electrotechnical Commission.</li>
+  <li>IEC. (2024). <em>IEC 60947-2:2024 (Ed. 6.0) &mdash; Low-voltage switchgear and controlgear &ndash; Part 2: Circuit-breakers</em>. Geneva: International Electrotechnical Commission. https://www.iecee.org/certification/iec-standards/iec-60947-22024</li>
+  <li>IEC. (2019). <em>IEC 60898-1:2015+A1:2019 &mdash; Circuit-breakers for overcurrent protection for household and similar installations</em>. Geneva: International Electrotechnical Commission.</li>
+  <li>IEC. (2013). <em>IEC 60529:1989+AMD1:1999+AMD2:2013 CSV (Ed. 2.2) &mdash; Degrees of protection provided by enclosures (IP Code)</em>. Geneva: International Electrotechnical Commission. https://webstore.iec.ch/en/publication/2452</li>
+  <li>IEC. (2011). <em>IEC 60865-1:2011 (Ed. 3.0) &mdash; Short-circuit currents &ndash; Calculation of effects &ndash; Part 1: Definitions and calculation methods</em>. Geneva: International Electrotechnical Commission. https://webstore.iec.ch/en/publication/3729</li>
+  <li>IEC. (2026). <em>IEC TS 61641:2026 &mdash; Internal arc-fault protection of low-voltage switchgear and controlgear assemblies in accordance with the IEC 61439 series</em>. Geneva: International Electrotechnical Commission.</li>
+  <li>IEC. (2020). <em>IEC TS 63107:2020 &mdash; Integration of internal arc-fault mitigation systems in power switchgear and controlgear assemblies (PSC-Assemblies)</em>. Geneva: International Electrotechnical Commission.</li>
+  <li>Badan Standardisasi Nasional (BSN). (2020). <em>SNI 0225:2020 &mdash; Persyaratan Umum Instalasi Listrik (PUIL) 2020</em>. Jakarta: BSN.</li>
+  <li>DIN. <em>DIN 43671 &mdash; Copper busbars; design for continuous current</em> &amp; <em>DIN 43673 &mdash; Drilled holes for busbar connections</em>. Berlin: Deutsches Institut f&uuml;r Normung.</li>
+  <li>Copper Development Association &amp; IEC TR 60890. <em>A method of temperature-rise verification of low-voltage switchgear and controlgear assemblies by calculation</em>.</li>
+</ul>
 
 <details>
-<summary><h2>Bab 1: Arsitektur Sistem Panel MDP dan SDP pada Gedung</h2></summary>
-<p><strong>Catatan:</strong> Memetakan kedudukan panel distribusi utama (MDP/LVMDP), sub-panel distribusi (SDP), dan pembagian daya gedung bertingkat berdasarkan IEC 61439-2:2020 serta batasan terhadap panel PLC.</p>
+<summary><h2>Bab 1: Arsitektur Sistem Panel MDP, SDP, dan Hirarki Distribusi</h2></summary>
+<p><strong>Catatan:</strong> Bab ini menetapkan struktur bertingkat distribusi tegangan rendah dari gardu trafo menuju beban akhir gedung, membatasi fungsi Main Distribution Panel (MDP), Sub Distribution Panel (SDP), serta relasi pembumian dasar sebelum masuk ke standar rakitan.</p>
+
   <details>
-  <summary><h3>A. Hirarki Suplai dari Transformator dan Genset ke MDP, SDP, dan Panel Akhir</h3></summary>
-  <p><strong>Catatan:</strong> Memahami alur distribusi daya tegangan rendah tiga fasa dari titik sumber hingga beban gedung.</p>
+  <summary><h3>A. Kedudukan MDP, SDP, dan panel cabang dalam gedung</h3></summary>
+  <p><strong>Catatan:</strong> Pemisahan fungsi antar-lapisan panel distribusi untuk kejelasan tanggung jawab proteksi dan pemeliharaan.</p>
   <p><strong>Brief:</strong></p>
-  <h4>Tujuan</h4><p>Pembaca mampu menyusun diagram blok hirarki distribusi tegangan rendah gedung dari transformator PLN dan genset menuju MDP, SDP, serta panel cabang akhir dengan penamaan fungsi yang tepat.</p>
+  <h4>Tujuan</h4>
+  <p>Mampu memetakan jalur daya tiga fasa dari transformator distribusi melewati MDP, SDP, hingga panel cabang berdasarkan fungsi isolasi dan kapasitas arus.</p>
   <h4>Poin bahasan</h4>
   <ul>
-    <li>Posisi transformator distribusi 20 kV/400 V dan genset darurat pada sisi hulu LVMDP.</li>
-    <li>Fungsi MDP (Main Distribution Panel) sebagai titik pengumpulan daya utama dan proteksi busbar induk.</li>
-    <li>Peran SDP (Sub-Distribution Panel) per lantai atau zona beban untuk membatasi arus hubung singkat lokal.</li>
-    <li>Pembedaan fungsi panel distribusi akhir (DB) untuk penerangan dan kotak kontak dari panel induk.</li>
-    <li>Referensi arsitektur PSC-assembly dalam IEC 61439-2:2020 Klausul 3.1.101.</li>
+    <li>Peran MDP sebagai simpul penerimaan utama dari sekunder trafo 20 kV/400 V</li>
+    <li>Pembagian beban lantai atau zona gedung melalui SDP bertingkat</li>
+    <li>Penempatan panel akhir (final distribution board) dekat pusat beban lampu dan kotak kontak</li>
+    <li>Pengaruh jarak vertikal shaft riser terhadap susut tegangan feeder</li>
+    <li>Sumber: IEC 61439-1:2020 klausul 3.1 tentang definisi rakitan</li>
   </ul>
-  <h4>Definisi &amp; notasi</h4><p>MDP/LVMDP adalah panel distribusi utama tegangan rendah (&le; 1000 V AC atau &le; 1500 V DC); SDP adalah panel distribusi turunan; PSC-assembly adalah rakitan peralatan hubung bagi dan kendali daya (IEC 61439-2:2020); DB adalah distribution board.</p>
-  <h4>Rumus &amp; prosedur</h4><p>Pola penentuan tingkat panel mengikuti urutan arus beban desain: I_n(MDP) &ge; I_n(SDP-terbesar) + &Sigma; I_n(SDP-lain) &times; RDF. Prosedur: (1) petakan seluruh sumber suplai (PLN/genset), (2) kelompokkan beban per zona gedung, (3) tetapkan lokasi fisik MDP dekat ruang trafo untuk menekan rugi kabel, (4) tarik feeder menuju masing-masing SDP.</p>
-  <h4>Contoh &amp; latihan</h4><p>Contoh: Gedung perkantoran 5 lantai memiliki beban terhitung total 920 A pada 400 V AC; daya masuk diterima trafo 800 kVA (I_n &approx; 1155 A) ke LVMDP, lalu disalurkan ke 5 SDP lantai masing-masing 160–200 A. Latihan: Gambarkan blok hirarki untuk gedung rumah sakit 3 lantai dengan trafo 630 kVA dan genset 500 kVA.</p>
-  <h4>Batas Cakupan</h4><p>Terbatas pada arsitektur kelistrikan distribusi tegangan rendah gedung; tidak membahas desain proteksi tegangan menengah 20 kV atau pemrograman PLC.</p>
-  <h4>Keterkaitan</h4><p>Menjadi fondasi bagi Bab 1 Subbab B (klasifikasi PSC-assembly) dan Bab 3 (diagram garis tunggal/SLD). Sumber: IEC 61439-2:2020 (Ed. 3.0) Kl. 3.1.101.</p>
-  <h4>Kesalahan umum</h4><p>Menempatkan MDP jauh dari ruang transformator sehingga memperbesar jatuh tegangan kabel feeder utama dan biaya konduktor.</p>
+  <h4>Definisi &amp; notasi</h4>
+  <p>MDP (Main Distribution Panel) ialah rakitan hubung bagi utama penerima daya total gedung; SDP (Sub Distribution Panel) menerima pengumpan dari MDP untuk mendistribusikan ke sub-zona; InA menyatakan arus pengenal rakitan (A).</p>
+  <h4>Rumus &amp; prosedur</h4>
+  <p>Susun daftar beban per lantai, jumlahkan daya nyata terpasang dalam kVA, lalu kelompokkan beban esensial dan non-esensial. Tetapkan arus nominal pengumpan memakai I = S / (√3 × Ue) dengan Ue = 400 V fasa-fasa.</p>
+  <h4>Contoh &amp; latihan</h4>
+  <p>Contoh: Gedung perkantoran 4 lantai memiliki beban lantai 1 sebesar 120 kVA dan lantai 2–4 masing-masing 90 kVA (total 390 kVA). Pada 400 V tiga fasa, arus nominal total I = 390.000 / (1,732 × 400) = 562,9 A, sehingga MDP dirancang dengan busbar minimal 800 A. Latihan: Tentukan pembagian arus SDP untuk 3 lantai dengan beban masing-masing 75 kVA pada 400 V.</p>
+  <h4>Batas Cakupan</h4>
+  <p>Tidak membahas kalkulasi arus gangguan hubung singkat gardu induk maupun panel PLC otomasi industri yang berada di rumpun Instalasi Industri dan Pusat Kendali Motor.</p>
+  <h4>Keterkaitan</h4>
+  <p>Menjadi fondasi bagi Bab 1 Subbab B (faktor keserempakan) serta Bab 2 mengenai regulasi rakitan IEC 61439.</p>
+  <h4>Kesalahan umum</h4>
+  <p>Menggabungkan beban penerangan, motor pompa, dan stop kontak pada satu MCB tunggal tanpa pengelompokan SDP sehingga gangguan lokal memutus seluruh lantai.</p>
   </details>
+
   <details>
-  <summary><h3>B. Klasifikasi PSC-Assembly dalam IEC 61439-2:2020</h3></summary>
-  <p><strong>Catatan:</strong> Memahami cakupan, batasan tegangan, frekuensi, dan lingkungan kerja PSC-assembly.</p>
+  <summary><h3>B. Faktor keserempakan (RDF) dan kapasitas arus pengenal rakitan</h3></summary>
+  <p><strong>Catatan:</strong> Penentuan arus beban nyata pada rakitan panel ketika seluruh sirkuit tidak bekerja penuh serempak.</p>
   <p><strong>Brief:</strong></p>
-  <h4>Tujuan</h4><p>Pembaca mampu mengklasifikasikan suatu rakitan panel gedung sebagai PSC-assembly sesuai lingkup IEC 61439-2:2020 dan membedakannya dari jenis panel khusus di bagian lain seri IEC 61439.</p>
+  <h4>Tujuan</h4>
+  <p>Mampu menghitung Rated Diversity Factor (RDF) serta membedakan arus pengenal sirkuit masuk (InA) dari arus pengenal tiap cabang (Inc).</p>
   <h4>Poin bahasan</h4>
   <ul>
-    <li>Batas tegangan pengenal PSC-assembly hingga 1000 V AC dan 1500 V DC.</li>
-    <li>Batas frekuensi nominal suplai masuk hingga 1000 Hz (acuan koordinasi isolasi IEC 60664-1 di atas 1 kHz).</li>
-    <li>Penggunaan untuk aplikasi dalam ruangan (indoor) maupun luar ruangan (outdoor), diam (stationary) maupun dapat dipindah (movable).</li>
-    <li>Catatan bahwa pengoperasian PSC-assembly tidak ditujukan bagi orang awam (ordinary persons) meskipun dapat dipasang di area yang terjangkau.</li>
-    <li>Hubungan struktural IEC 61439-2:2020 sebagai standar produk yang melengkapi aturan umum IEC 61439-1:2020.</li>
+    <li>Konsep RDF menurut IEC 61439-1:2020 Tabel 101 untuk jumlah sirkuit keluar</li>
+    <li>Perbedaan arus beban serentak (IB) terhadap penjumlahan aritmetis arus MCB/MCCB</li>
+    <li>Pencegahan kelebihan ukuran panel (oversizing) maupun pemanasan berlebih</li>
+    <li>Pengaruh beban kontinu seperti chiller, UPS, dan penerangan darurat</li>
+    <li>Sumber: IEC 61439-1:2020 bagian 5.3 dan 5.4</li>
   </ul>
-  <h4>Definisi &amp; notasi</h4><p>U_n = tegangan nominal sistem (V); U_e = tegangan kerja pengenal (V); f_n = frekuensi nominal (Hz); PSC-assembly = Power Switchgear and Controlgear Assembly menurut IEC 61439-2:2020.</p>
-  <h4>Rumus &amp; prosedur</h4><p>Langkah klasifikasi: (1) periksa tegangan tertinggi sistem (&le; 1000 V AC / 1500 V DC), (2) periksa frekuensi suplai (&le; 1000 Hz), (3) pastikan tidak ada bagian produk IEC 61439 lain yang lebih spesifik (misalnya panel distribusi domestik IEC 61439-3 atau panel proyek konstruksi IEC 61439-4), (4) tetapkan kondisi pemasangan indoor/outdoor.</p>
-  <h4>Contoh &amp; latihan</h4><p>Contoh: Panel MDP gedung kampus bertegangan 400 V AC, 50 Hz, dioperasikan teknisi gedung, termasuk PSC-assembly IEC 61439-2:2020. Latihan: Tentukan apakah panel DC surya 1200 V DC, panel rumah tinggal 230 V yang dioperasikan penghuni, dan LVMDP pabrik 400 V termasuk dalam cakupan utama Bagian 2.</p>
-  <h4>Batas Cakupan</h4><p>Tidak menguraikan lampiran fotovoltaik DD/EE/FF secara rinci atau persyaratan panel kapal IEC 60092-302-2.</p>
-  <h4>Keterkaitan</h4><p>Mengacu pada Subbab 1.A mengenai hirarki panel dan mendasari Bab 2 mengenai regulasi standar. Sumber: IEC 61439-2:2020 (Ed. 3.0) Kl. 3.1.101.</p>
-  <h4>Kesalahan umum</h4><p>Mengutip IEC 61439-1 saja pada spesifikasi tender tanpa menyertakan IEC 61439-2, padahal Bagian 1 tidak dapat berdiri sendiri.</p>
+  <h4>Definisi &amp; notasi</h4>
+  <p>RDF (Rated Diversity Factor) ialah faktor pengali tanpa satuan (0 < RDF ≤ 1) yang ditetapkan pabrikan terhadap Inc seluruh sirkuit keluar yang dapat dibebani bersamaan; Inc adalah arus pengenal satu sirkuit keluar (A).</p>
+  <h4>Rumus &amp; prosedur</h4>
+  <p>Gunakan persamaan I_rakitan ≥ Σ(Inc,i × RDF) untuk rakitan homogen, atau pisahkan beban kontinu (faktor 1,0) dari beban intermiten (misal RDF 0,7 untuk 6–9 sirkuit). Pastikan kenaikan suhu tetap di bawah batas uji desain.</p>
+  <h4>Contoh &amp; latihan</h4>
+  <p>Contoh: Sebuah SDP mempunyai 8 sirkuit keluar masing-masing Inc = 63 A (jumlah aritmetis 504 A). Bila pabrikan menyatakan RDF = 0,7 untuk kelompok 6–9 sirkuit, arus beban simultan desain adalah 504 × 0,7 = 352,8 A. Latihan: Hitung arus desain SDP dengan 4 sirkuit 100 A (RDF = 0,8) ditambah 1 sirkuit UPS kontinu 125 A.</p>
+  <h4>Batas Cakupan</h4>
+  <p>Hanya berlaku untuk rakitan distribusi tegangan rendah hingga 1.000 V AC; analisis beban statistik utilitas tegangan menengah tidak dicakup.</p>
+  <h4>Keterkaitan</h4>
+  <p>Memakai keluaran daya dari Subbab A dan menjadi masukan bagi perhitungan ukuran busbar di Bab 5.</p>
+  <h4>Kesalahan umum</h4>
+  <p>Menyamakan RDF dengan faktor daya (cos φ) atau menerapkan RDF rendah pada pengumpan beban kontinu 24 jam seperti server room.</p>
   </details>
+
   <details>
-  <summary><h3>C. Pembagian Tanggung Jawab Original Manufacturer dan Assembly Manufacturer</h3></summary>
-  <p><strong>Catatan:</strong> Membedakan peran perancang sistem panel asli dengan perakit panel lokal.</p>
+  <summary><h3>C. Topologi pengumpan tunggal, ganda, dan bus-coupler</h3></summary>
+  <p><strong>Catatan:</strong> Pemilihan konfigurasi suplai MDP untuk menyeimbangkan biaya investasi dan kontinuitas layanan.</p>
   <p><strong>Brief:</strong></p>
-  <h4>Tujuan</h4><p>Pembaca mampu memetakan kewajiban verifikasi desain dan verifikasi rutin antara Original Manufacturer (OM) dan Assembly Manufacturer (AM) sesuai IEC 61439-1:2020.</p>
+  <h4>Tujuan</h4>
+  <p>Mampu memilih arsitektur single-feeder, dual-feeder dengan interlocking, atau split-bus dengan bus-coupler sesuai kebutuhan keandalan bangunan.</p>
   <h4>Poin bahasan</h4>
   <ul>
-    <li>Definisi dan tanggung jawab Original Manufacturer (OM) dalam merancang sistem panel terverifikasi.</li>
-    <li>Definisi dan tanggung jawab Assembly Manufacturer (AM) dalam merakit, menguji rutin, dan menerbitkan deklarasi kesesuaian.</li>
-    <li>Hilangnya istilah lama TTA dan PTTA dari era IEC 60439 menjadi konsep verified assembly.</li>
-    <li>Kewajiban dokumentasi bukti telusur (traceable evidence) bila AM memodifikasi konfigurasi dari desain asli OM.</li>
-    <li>Dampak hukum dan teknis pencantuman pelat nama (nameplate) panel.</li>
+    <li>Topologi radial tunggal untuk bangunan komersial standar</li>
+    <li>Skema dua sumber PLN-Genset dengan interlock mekanis dan elektris (ATS/AMF)</li>
+    <li>Arsitektur dua trafo dengan bus-coupler terbuka normal (N/O) untuk rumah sakit dan data center</li>
+    <li>Dampak penutupan paralel sesaat terhadap kenaikan arus hubung singkat busbar</li>
+    <li>Sumber: IEC 60364-1 dan praktik desain distribusi gedung IEC 61439-2:2020</li>
   </ul>
-  <h4>Definisi &amp; notasi</h4><p>OM = Original Manufacturer (pihak pembuat desain asli); AM = Assembly Manufacturer (pihak perakit akhir yang memikul tanggung jawab kesesuaian rakitan jadi); TTA/PTTA = istilah historis IEC 60439.</p>
-  <h4>Rumus &amp; prosedur</h4><p>Alur audit tanggung jawab: (1) identifikasi pemegang desain terverifikasi (OM), (2) periksa kesesuaian daftar komponen dan dimensi selungkup yang dirakit AM terhadap desain OM, (3) verifikasi 13 butir design verification berasal dari OM atau diuji ulang bila ada deviasi, (4) pastikan laporan routine verification ditandatangani AM.</p>
-  <h4>Contoh &amp; latihan</h4><p>Contoh: Panel builder lokal merakit LVMDP memakai sistem rangka dan busbar berlisensi pabrikan besar; pabrikan bertindak sebagai OM dan panel builder sebagai AM. Latihan: Susun matriks tanggung jawab 5 item antara OM dan AM ketika panel builder mengganti MCCB merek A dengan merek B yang berbeda kurva energi tembus.</p>
-  <h4>Batas Cakupan</h4><p>Tidak membahas klausul kontrak komersial atau sengketa hukum pengadaan jasa konstruksi.</p>
-  <h4>Keterkaitan</h4><p>Melanjutkan klasifikasi IEC 61439-2 pada Subbab 1.B dan menjadi prasyarat Bab 19 (verifikasi dan komisioning). Sumber: IEC 61439-2:2020 (Ed. 3.0) Kl. 3.1.101.</p>
-  <h4>Kesalahan umum</h4><p>Menyatakan sebuah panel sebagai type-tested penuh padahal AM mengganti ukuran selungkup atau menambah partisi internal di luar batas desain OM.</p>
+  <h4>Definisi &amp; notasi</h4>
+  <p>Bus-coupler adalah pemutus sirkuit penghubung antara dua seksi busbar utama; interlock ialah mekanisme pengunci yang mencegah dua sumber tak sinkron terhubung paralel ke satu busbar.</p>
+  <h4>Rumus &amp; prosedur</h4>
+  <p>Evaluasi tiga parameter: toleransi waktu padam (s), arus hubung singkat saat paralel Ik_paralel ≈ Ik1 + Ik2, serta ketersediaan ruang panel. Bila sumber tidak disinkronkan, terapkan logika 2-dari-3 (dua incoming dan satu coupler tidak pernah tertutup bersamaan).</p>
+  <h4>Contoh &amp; latihan</h4>
+  <p>Contoh: Dua trafo masing-masing berkapasitas 1.000 kVA dengan arus hubung singkat sekunder Ik1 = Ik2 = 24 kA menyuplai MDP split-bus. Jika bus-coupler dioperasikan normal terbuka, kapasitas pemutus feeder cukup 36 kA; bila diizinkan paralel, arus gangguan naik menjadi ~48 kA sehingga memerlukan breaker 50 kA. Latihan: Tentukan konfigurasi interlock mekanis untuk sistem PLN–Genset–Coupler.</p>
+  <h4>Batas Cakupan</h4>
+  <p>Tidak merinci pemrograman PLC atau logika SCADA untuk transfer otomatis; kendali berbasis PLC dibahas di rumpun Instalasi Industri dan Pusat Kendali Motor.</p>
+  <h4>Keterkaitan</h4>
+  <p>Menghubungkan struktur MDP di Subbab A dengan pemilihan rating ACB pada Bab 11.</p>
+  <h4>Kesalahan umum</h4>
+  <p>Mengabaikan skenario penutupan bus-coupler secara paralel saat perawatan sehingga rating Icu breaker cabang tidak memadai.</p>
   </details>
+
   <details>
-  <summary><h3>D. Neraca Beban Terpasang, Faktor Kebutuhan, dan RDF</h3></summary>
-  <p><strong>Catatan:</strong> Menghitung beban kerja simultan pada panel menggunakan faktor keserempakan.</p>
+  <summary><h3>D. Konfigurasi pembumian TN-S, TN-C-S, dan TT pada busbar netral-PE</h3></summary>
+  <p><strong>Catatan:</strong> Penataan busbar netral (N), pembumian proteksi (PE), dan penghantar PEN di dalam panel utama.</p>
   <p><strong>Brief:</strong></p>
-  <h4>Tujuan</h4><p>Pembaca mampu menetapkan Rated Diversity Factor (RDF) dan arus beban terkoreksi untuk MDP dan SDP gedung sesuai panduan IEC 61439-1:2020.</p>
+  <h4>Tujuan</h4>
+  <p>Mampu menggambar koneksi fisik busbar N dan PE serta ikatan ekuipotensial utama pada sistem TN-S, TN-C-S, dan TT sesuai PUIL 2020.</p>
   <h4>Poin bahasan</h4>
   <ul>
-    <li>Perbedaan daya terpasang (installed load), daya kebutuhan maksimum (maximum demand), dan arus kelompok beban.</li>
-    <li>Konsep Rated Diversity Factor (RDF) untuk sirkuit keluar yang bekerja bersamaan dalam satu selungkup.</li>
-    <li>Nilai acuan RDF berdasarkan jumlah sirkuit utama (2–3, 4–5, 6–9, &ge; 10 sirkuit) sebagai batas pengujian termal.</li>
-    <li>Pengaruh beban kontinu (chiller, data room, pompa) yang menuntut RDF mendekati 1,0 pada sirkuit terkait.</li>
-    <li>Keterkaitan arus rencana I_B dengan rating arus kelompok I_ng pada IEC 61439-1:2020.</li>
+    <li>Pemisahan penuh busbar N dan PE pada sistem TN-S sepanjang instalasi gedung</li>
+    <li>Titik pemisahan tunggal (MEN/PEN split) pada MDP untuk skema TN-C-S</li>
+    <li>Isolasi busbar N dari badan panel dan elektroda tanah terpisah pada skema TT</li>
+    <li>Persyaratan luas penampang busbar PE menurut IEC 61439-1:2020 Tabel 5</li>
+    <li>Sumber: SNI 0225:2020 (PUIL 2020) dan IEC 60364-4-41</li>
   </ul>
-  <h4>Definisi &amp; notasi</h4><p>P_terpasang = jumlah daya nominal seluruh beban (kW); RDF = Rated Diversity Factor (tanpa satuan, 0 &lt; RDF &le; 1); I_nc = arus pengenal sirkuit keluar (A); I_nA = arus pengenal rakitan (A).</p>
-  <h4>Rumus &amp; prosedur</h4><p>Hubungan kerja: I_B,total &le; I_nA dan setiap kelompok sirkuit memenuhi I_B,k &le; I_nc,k &times; RDF. Prosedur: (1) tabulasi beban tiap feeder SDP/MDP, (2) tandai beban yang tidak dapat beroperasi serentak (interlocked), (3) hitung arus maksimum simultan, (4) bandingkan dengan batas termal rakitan.</p>
-  <h4>Contoh &amp; latihan</h4><p>Contoh: Satu SDP melayani 6 feeder identik 100 A dengan RDF dinyatakan 0,7; kapasitas serentak per feeder dalam pengujian termal setara 70 A, sehingga beban total tidak boleh melampaui 6 &times; 70 A = 420 A. Latihan: Tentukan nilai RDF efektif untuk panel dengan 4 feeder pompa (2 duty + 2 standby) dan 2 feeder pencahayaan.</p>
-  <h4>Batas Cakupan</h4><p>Tidak membahas perhitungan tarif listrik atau denda daya reaktif penyedia utilitas.</p>
-  <h4>Keterkaitan</h4><p>Menyiapkan data masukan beban bagi Bab 3 (SLD dan arus rencana) serta Bab 16 (rugi daya termal). Sumber: IEC 61439-2:2020 (Ed. 3.0) Kl. 3.1.101.</p>
-  <h4>Kesalahan umum</h4><p>Mengalikan seluruh arus feeder dengan faktor 1,0 sehingga panel terlalu besar dan mahal, atau memakai RDF 0,6 pada feeder chiller yang beroperasi 100% terus-menerus.</p>
+  <h4>Definisi &amp; notasi</h4>
+  <p>N (Neutral) adalah penghantar titik bintang trafo berarus kerja; PE (Protective Earth) adalah penghantar proteksi tanpa arus beban normal; PEN ialah gabungan keduanya sebelum titik pemisahan.</p>
+  <h4>Rumus &amp; prosedur</h4>
+  <p>Identifikasi jenis sistem suplai dari utilitas. Pada TN-S, sambungkan busbar PE langsung ke badan panel dan terminal pembumian utama, sedangkan busbar N dipasang pada isolator. Pada TN-C-S, sediakan tautan lepas-pasang (removable link) tunggal di MDP untuk memisahkan PEN menjadi N dan PE.</p>
+  <h4>Contoh &amp; latihan</h4>
+  <p>Contoh: Untuk busbar fasa tembaga berpenampang S_ph = 400 mm², menurut aturan pendekatan penampang PE minimum ≥ S_ph / 2 = 200 mm² untuk S_ph > 35 mm². Latihan: Gambarkan letak jumper penghubung N–PE yang benar pada panel MDP TN-C-S dan jelaskan mengapa SDP hilir dilarang memiliki jumper tambahan.</p>
+  <h4>Batas Cakupan</h4>
+  <p>Pengukuran tahanan jenis tanah dan desain elektroda batang di luar panel dibahas di rumpun Pembumian dan Proteksi Petir.</p>
+  <h4>Keterkaitan</h4>
+  <p>Berhubungan erat dengan proteksi arus gangguan tanah di Bab 13 dan pewarnaan biru serta hijau-kuning di Bab 16.</p>
+  <h4>Kesalahan umum</h4>
+  <p>Menghubungkan kembali busbar N dan PE di SDP lantai sehingga arus beban kembali mengalir melalui jalur struktur baja gedung dan memicu tripping liar RCD.</p>
   </details>
+
   <details>
-  <summary><h3>E. Batas Teknis Panel Distribusi MDP/SDP terhadap Panel PLC</h3></summary>
-  <p><strong>Catatan:</strong> Menegaskan pemisahan lingkup antara panel distribusi tenaga dengan panel kendali PLC.</p>
+  <summary><h3>E. Integrasi diagram satu garis (SLD) dengan spesifikasi panel</h3></summary>
+  <p><strong>Catatan:</strong> Menerjemahkan diagram satu garis menjadi jadwal beban, daftar material (BOM), dan parameter uji panel.</p>
   <p><strong>Brief:</strong></p>
-  <h4>Tujuan</h4><p>Pembaca mampu memisahkan komponen, fungsi, dan dokumen rekayasa yang menjadi cakupan panel MDP/SDP dari panel otomasi PLC yang dibahas pada rumpun terpisah.</p>
+  <h4>Tujuan</h4>
+  <p>Mampu mengekstrak seluruh parameter wajib panel MDP/SDP dari SLD ke dalam lembar spesifikasi teknis pabrikasi.</p>
   <h4>Poin bahasan</h4>
   <ul>
-    <li>Fungsi utama MDP/SDP: distribusi energi, pemutusan beban, proteksi arus lebih/hubung singkat, dan pengukuran daya.</li>
-    <li>Karakteristik panel PLC: modul I/O digital/analog, catu daya 24 V DC terisolasi, pemrograman logika, dan jaringan komunikasi industri.</li>
-    <li>Titik antarmuka yang sah pada MDP/SDP: kontak bantu status breaker (OF/SD/SDE), terminal remote trip, dan keluaran komunikasi meter.</li>
-    <li>Pemisahan fisik jalur kabel daya arus besar dari kabel sinyal bertegangan rendah untuk mencegah interferensi elektromagnetik (EMI).</li>
-    <li>Rujukan batas cakupan ke rumpun Instalasi Industri dan Pusat Kendali Motor untuk topik panel PLC.</li>
+    <li>Pemetaan kode breaker, frame size, trip unit, dan rating kA dari SLD</li>
+    <li>Kesesuaian data rasio CT, kelas akurasi meter, dan kapasitas SPD</li>
+    <li>Penyelarasan ukuran kabel masuk-keluar dengan ruang terminasi (gland plate)</li>
+    <li>Verifikasi konsistensi penomoran sirkuit dan label daya terpasang</li>
+    <li>Sumber: IEC 61439-1:2020 klausul 6 tentang informasi rakitan</li>
   </ul>
-  <h4>Definisi &amp; notasi</h4><p>OF = kontak bantu posisi buka/tutup pemutus; SD = kontak trip gangguan; EMI = Electromagnetic Interference; SLD = Single Line Diagram.</p>
-  <h4>Rumus &amp; prosedur</h4><p>Checklist batas ruang lingkup: (1) periksa apakah rangkaian mengatur aliran daya utama (&ge; 230/400 V AC), (2) jika berisi CPU/modul I/O/ladder logic maka pindahkan ke dokumen panel PLC, (3) pada MDP/SDP cukup sediakan blok terminal antarmuka berlabel jelas.</p>
-  <h4>Contoh &amp; latihan</h4><p>Contoh: Pada MDP gedung, status ACB (buka/tutup/trip) dikirim lewat kabel kontak kering menuju panel BMS/PLC di ruang kontrol; logika pemrograman sekuens genset berada di luar buku ini. Latihan: Kelompokkan 8 perangkat (ACB, busbar Cu, PLC CPU, relai beban lebih, power meter, modul analog 4–20 mA, CT, SPD) ke dalam kelompok MDP/SDP atau Panel PLC.</p>
-  <h4>Batas Cakupan</h4><p>Seluruh pemrograman PLC, pengkabelan modul I/O, dan perancangan arsitektur SCADA dikecualikan secara tegas.</p>
-  <h4>Keterkaitan</h4><p>Menutup kerangka Bab 1 dan mengarahkan pembaca langsung menuju Bab 2 tentang regulasi standar panel. Sumber: IEC 61439-2:2020 (Ed. 3.0) Kl. 3.1.101.</p>
-  <h4>Kesalahan umum</h4><p>Memasukkan modul kontrol PLC bertegangan rendah tepat di samping busbar utama 1600 A tanpa pemisahan ruang dan perisai interferensi.</p>
+  <h4>Definisi &amp; notasi</h4>
+  <p>SLD (Single-Line Diagram) adalah representasi skematis tiga fasa dalam satu garis tunggal; BOM (Bill of Materials) adalah daftar terinci seluruh komponen aktif dan pasif di dalam rakitan.</p>
+  <h4>Rumus &amp; prosedur</h4>
+  <p>Buat matriks verifikasi 5 kolom: ID sirkuit, beban/tujuan, gawai proteksi (Ir/In/Icu), penampang kabel/busbar, dan tegangan kerja. Cocokkan jumlah kutub (3P vs 4P) dan tipe sistem pembumian sebelum penerbitan gambar kerja.</p>
+  <h4>Contoh &amp; latihan</h4>
+  <p>Contoh: Sebuah pengumpan SDP bertuliskan 'MCCB 3P 250AF/200AT, Icu 36 kA, 4x(1x95 mm²) NYY' diterjemahkan menjadi unit MCCB frame 250 A dengan setelan termal 200 A, lugs kabel 95 mm² berjarak aman, dan terminal N tersendiri. Latihan: Periksa SLD panel fiktif yang tidak mencantumkan rating Ics dan jelaskan risiko pengadaannya.</p>
+  <h4>Batas Cakupan</h4>
+  <p>Tidak mencakup drafting CAD lanjutan ataupun diagram pengawatan sekunder PLC.</p>
+  <h4>Keterkaitan</h4>
+  <p>Menutup kerangka arsitektur Bab 1 dan menjadi jembatan ke persyaratan dokumentasi IEC 61439-1 di Bab 2.</p>
+  <h4>Kesalahan umum</h4>
+  <p>Menyerahkan SLD ke pembuat panel tanpa mencantumkan suhu ambien ruang panel, tingkat IP, dan bentuk pemisahan internal.</p>
   </details>
 </details>
 
 <details>
-<summary><h2>Bab 2: Regulasi dan Standar Acuan Desain Panel Listrik</h2></summary>
-<p><strong>Catatan:</strong> Membahas landasan normatif nasional dan internasional yang mengikat perancangan, pembuatan, pengujian, dan laik operasi panel listrik gedung di Indonesia.</p>
+<summary><h2>Bab 2: Standar IEC 61439-1 dan IEC 61439-2 untuk Rakitan Tegangan Rendah</h2></summary>
+<p><strong>Catatan:</strong> Bab ini menguraikan aturan induk dan spesifikasi khusus rakitan hubung bagi daya tegangan rendah (PSC-assemblies), termasuk transisi dari standar lama IEC 60439, klasifikasi kelas kejut listrik, serta batas tanggung jawab pabrikan.</p>
+
   <details>
-  <summary><h3>A. Struktur Standar IEC 61439-1:2020 dan IEC 61439-2:2020</h3></summary>
-  <p><strong>Catatan:</strong> Memetakan hubungan klausul umum dan klausul tambahan pada edisi ketiga IEC 61439.</p>
+  <summary><h3>A. Perbedaan lingkup IEC 61439-1, 61439-2, dan transisi dari IEC 60439</h3></summary>
+  <p><strong>Catatan:</strong> Menempatkan hierarki standar rakitan panel tegangan rendah agar dokumen tender bebas rujukan usang.</p>
   <p><strong>Brief:</strong></p>
-  <h4>Tujuan</h4><p>Pembaca mampu menavigasi persyaratan konstruksi dan kinerja pada IEC 61439-1:2020 serta modifikasi spesifiknya dalam IEC 61439-2:2020.</p>
+  <h4>Tujuan</h4>
+  <p>Mampu membedakan fungsi Bagian 1 (aturan umum) dan Bagian 2 (panel daya/PSC) serta mengidentifikasi perubahan utama terhadap IEC 60439.</p>
   <h4>Poin bahasan</h4>
   <ul>
-    <li>Struktur modular seri IEC 61439: Bagian 1 (aturan umum) dan Bagian 2 (PSC-assembly).</li>
-    <li>Aturan presedensi: bila klausul Bagian 2 bertentangan dengan Bagian 1, Bagian 2 berlaku.</li>
-    <li>Perubahan teknis utama edisi 2020: arus pengenal kelompok (group rated current) dan perluasan verifikasi kenaikan suhu di atas 1600 A.</li>
-    <li>Penambahan pertimbangan derajat proteksi IP untuk rakitan dengan pendinginan aktif.</li>
-    <li>Tanggal publikasi edisi 3.0 (Bagian 1 Mei 2020, Bagian 2 Juli 2020) beserta tanggal stabilitas 2030.</li>
+    <li>Penghapusan istilah lama TTA (Type Tested Assembly) dan PTTA</li>
+    <li>Pengenalan tiga metode verifikasi desain: pengujian, perbandingan, dan penilaian</li>
+    <li>Penambahan persyaratan tegangan searah (DC) hingga 1.500 V pada edisi 2020</li>
+    <li>Cakupan tegangan pengenal AC tidak melebihi 1.000 V</li>
+    <li>Sumber: IEC 61439-1:2020 (Ed. 3.0 incl. COR1:2021 & COR2:2023) dan IEC 61439-2:2020</li>
   </ul>
-  <h4>Definisi &amp; notasi</h4><p>I_nA = arus pengenal rakitan; I_nc = arus pengenal sirkuit; I_ng = arus pengenal kelompok sirkuit (IEC 61439-1:2020); IP = Ingress Protection.</p>
-  <h4>Rumus &amp; prosedur</h4><p>Urutan pembacaan standar saat menyusun spesifikasi panel: (1) buka klausul topik di IEC 61439-1:2020, (2) periksa klausul bernomor sama dengan akhiran 101 dst. di IEC 61439-2:2020, (3) terapkan seluruh tambahan atau penggantian Bagian 2, (4) catat edisi tahun pada dokumen tender.</p>
-  <h4>Contoh &amp; latihan</h4><p>Contoh: Pada IEC 61439-2:2020, definisi tambahan pemisahan internal diberi nomor 3.1.103 dan ketentuan uji pendinginan aktif menyesuaikan Bagian 1. Latihan: Susun daftar rujukan 4 klausul (ruang lingkup, pemisahan internal, kenaikan suhu, IP pendinginan aktif) dengan membedakan peran Bagian 1 dan Bagian 2.</p>
-  <h4>Batas Cakupan</h4><p>Tidak membahas seluruh bagian produk seri IEC 61439 lain seperti busbar trunking system (Bagian 6) atau charging station (Bagian 7).</p>
-  <h4>Keterkaitan</h4><p>Menindaklanjuti klasifikasi Bab 1.B dan mendasari Bab 9, 13, 14, 16, dan 19. Sumber: IEC 61439-1:2020; PUIL 2020 (SNI 0225:2020).</p>
-  <h4>Kesalahan umum</h4><p>Menyatakan kepatuhan terhadap IEC 60439-1 yang telah dicabut dan digantikan oleh seri IEC 61439 sejak dekade sebelumnya.</p>
+  <h4>Definisi &amp; notasi</h4>
+  <p>PSC-assembly (Power Switchgear and Controlgear Assembly) ialah rakitan daya untuk instalasi gedung dan industri; TTA/PTTA adalah klasifikasi lama pada IEC 60439 yang sudah dicabut.</p>
+  <h4>Rumus &amp; prosedur</h4>
+  <p>Periksa apakah dokumen spesifikasi masih menulis 'harus TTA sesuai IEC 60439-1'. Ganti dengan 'Design Verified Assembly sesuai IEC 61439-1:2020 dan IEC 61439-2:2020' disertai daftar 13 item verifikasi yang relevan.</p>
+  <h4>Contoh &amp; latihan</h4>
+  <p>Contoh: Pada tender rumah sakit, panitia mensyaratkan 'Panel MDP 2.500 A TTA IEC 60439'. Koreksi spesifikasi menjadi PSC-assembly 2.500 A, Ue = 400 V AC, terverifikasi desain menurut IEC 61439-2:2020 edisi 3.0. Latihan: Identifikasi tiga bagian lain dalam seri IEC 61439 (misal Part 3 untuk papan distribusi perumahan DBO).</p>
+  <h4>Batas Cakupan</h4>
+  <p>Tidak menguraikan secara mendalam IEC 61439-3 (DBO) atau IEC 61439-4 (konstruksi tapak proyek).</p>
+  <h4>Keterkaitan</h4>
+  <p>Melanjutkan pemetaan SLD dari Bab 1 menuju pembagian tanggung jawab pabrikan di Subbab B.</p>
+  <h4>Kesalahan umum</h4>
+  <p>Menulis kombinasi standar yang bertentangan seperti 'wajib lolos verifikasi desain IEC 61439-1 tanpa bukti hasil uji atau aturan perhitungan yang dapat ditelusuri'.</p>
   </details>
+
   <details>
-  <summary><h3>B. Ketentuan Panel Listrik dalam PUIL 2020 (SNI 0225:2020)</h3></summary>
-  <p><strong>Catatan:</strong> Menerapkan persyaratan nasional Indonesia untuk perakitan dan pemasangan PHB.</p>
+  <summary><h3>B. Pembagian tanggung jawab Original Manufacturer dan Assembly Manufacturer</h3></summary>
+  <p><strong>Catatan:</strong> Pemisahan peran hukum dan teknis antara pemilik desain sistem panel dan perakit panel lokal.</p>
   <p><strong>Brief:</strong></p>
-  <h4>Tujuan</h4><p>Pembaca mampu mengidentifikasi kewajiban teknis panel hubung bagi (PHB) dalam PUIL 2020 termasuk identifikasi konduktor, jarak aman kerja, dan pembumian.</p>
+  <h4>Tujuan</h4>
+  <p>Mampu mengklasifikasikan tanggung jawab verifikasi desain dan pengujian rutin antara Original Manufacturer (OM) dan Assembly Manufacturer (AM).</p>
   <h4>Poin bahasan</h4>
   <ul>
-    <li>Status hukum PUIL 2020 (SNI 0225:2020) sebagai pedoman nasional instalasi listrik tegangan rendah Indonesia.</li>
-    <li>Adopsi kode warna konduktor AC melalui SNI IEC 0225-5-52:2020 Klausul 5210 selaras IEC 60445.</li>
-    <li>Persyaratan aksesibilitas ruang kerja di depan dan di belakang panel serta arah pembukaan pintu darurat.</li>
-    <li>Ketentuan pemisahan jalur sirkit dan kejelasan penandaan nama tiap sirkuit di pintu dalam panel.</li>
-    <li>Kewajiban penyelarasan desain panel dengan persyaratan Sertifikat Laik Operasi (SLO).</li>
+    <li>Definisi OM sebagai organisasi yang melakukan verifikasi desain awal</li>
+    <li>Peran AM dalam merakit komponen, melakukan pengawatan, dan uji rutin</li>
+    <li>Implikasi perubahan merek breaker atau dimensi selungkup oleh AM</li>
+    <li>Kewajiban penerbitan pernyataan kesesuaian (declaration of conformity)</li>
+    <li>Sumber: IEC 61439-1:2020 klausul 3.10 dan 10–11</li>
   </ul>
-  <h4>Definisi &amp; notasi</h4><p>PHB = Perangkat Hubung Bagi dan Kendali; PUIL = Persyaratan Umum Instalasi Listrik; SNI = Standar Nasional Indonesia; SLO = Sertifikat Laik Operasi.</p>
-  <h4>Rumus &amp; prosedur</h4><p>Langkah pemetaan kepatuhan PUIL 2020: (1) pastikan sistem pembumian TN-S/TN-C-S/TT gedung sesuai desain, (2) verifikasi kode warna konduktor dan pelabelan sirkuit, (3) periksa ruang bebas inspeksi dan ventilasi ruang panel, (4) siapkan berkas gambar SLD dan hasil uji untuk pengajuan SLO.</p>
-  <h4>Contoh &amp; latihan</h4><p>Contoh: Ruang panel utama memiliki lebar lorong kerja di depan pintu panel minimal agar teknisi dapat membuka pintu dan mengoperasikan pemutus dengan aman serta mengevakuasi diri saat gangguan. Latihan: Periksa rancangan ruang SDP selebar 1,2 m dengan pintu panel berayun 0,8 m untuk menilai kelayakan ruang kerja teknisi.</p>
-  <h4>Batas Cakupan</h4><p>Tidak membahas regulasi bangunan gedung secara umum (PBG/SLF) di luar aspek kelistrikan panel.</p>
-  <h4>Keterkaitan</h4><p>Bersanding dengan standar IEC 61439 pada Subbab 2.A dan menjadi rujukan langsung Bab 4 (pewarnaan fasa). Sumber: IEC 61439-1:2020; PUIL 2020 (SNI 0225:2020).</p>
-  <h4>Kesalahan umum</h4><p>Mencampuradukkan istilah dan aturan PUIL 2000 dengan PUIL 2020 tanpa menyebutkan versi standar pada dokumen spesifikasi.</p>
+  <h4>Definisi &amp; notasi</h4>
+  <p>Original Manufacturer (OM) merancang dan memverifikasi sistem rakitan; Assembly Manufacturer (AM) bertanggung jawab atas rakitan jadi yang dikirimkan ke pengguna akhir.</p>
+  <h4>Rumus &amp; prosedur</h4>
+  <p>Lakukan audit 3 tahap: (1) pastikan AM memiliki lisensi atau instruksi resmi OM, (2) periksa apakah ada substitusi gawai proteksi di luar daftar OM, (3) verifikasi laporan uji rutin tiap unit yang ditandatangani AM.</p>
+  <h4>Contoh &amp; latihan</h4>
+  <p>Contoh: Sebuah panel maker lokal (AM) menggunakan sistem busbar berlisensi dari pabrikan global (OM). Jika AM mengganti MCB cabang dengan merek berbeda yang punya rugi daya lebih tinggi 20%, AM wajib melakukan verifikasi ulang kenaikan suhu dan hubung singkat untuk bagian yang diubah. Latihan: Tentukan pihak yang bertanggung jawab apabila baut busbar kendur saat pengiriman.</p>
+  <h4>Batas Cakupan</h4>
+  <p>Aspek kontrak hukum komersial dan klaim asuransi proyek tidak dibahas di luar batas teknis standar.</p>
+  <h4>Keterkaitan</h4>
+  <p>Mendukung verifikasi desain dan FAT yang dijelaskan lebih rinci pada Bab 19.</p>
+  <h4>Kesalahan umum</h4>
+  <p>Menganggap sertifikat uji tipe milik OM tetap sah secara otomatis meskipun AM memodifikasi ukuran ventilasi dan tata letak busbar sendiri.</p>
   </details>
+
   <details>
-  <summary><h3>C. Standar Komponen Proteksi IEC 60947-2:2024</h3></summary>
-  <p><strong>Catatan:</strong> Mengaitkan standar perakitan panel dengan standar perangkat pemutus tenaga di dalamnya.</p>
+  <summary><h3>C. Karakteristik tegangan pengenal: Ue, Ui, dan Uimp</h3></summary>
+  <p><strong>Catatan:</strong> Penetapan tiga parameter tegangan berbeda yang menentukan isolasi udara dan rambat panel.</p>
   <p><strong>Brief:</strong></p>
-  <h4>Tujuan</h4><p>Pembaca mampu memverifikasi mengapa pemutus tenaga dalam MDP/SDP wajib merujuk IEC 60947-2:2024 dan bukan sekadar IEC 60947-1 atau IEC 60898-1.</p>
+  <h4>Tujuan</h4>
+  <p>Mampu membedakan fungsi tegangan operasional (Ue), tegangan isolasi (Ui), dan tegangan ketahanan impuls (Uimp) pada spesifikasi MDP/SDP.</p>
   <h4>Poin bahasan</h4>
   <ul>
-    <li>Peran IEC 60947-1 sebagai aturan umum dan IEC 60947-2:2024 sebagai standar produk khusus circuit breaker tegangan rendah.</li>
-    <li>Perbedaan pasar dan pengguna antara IEC 60947-2 (industri/gedung, teknisi terlatih) dan IEC 60898-1 (rumah tangga, orang awam).</li>
-    <li>Daftar parameter wajib sertifikasi IEC 60947-2: U_e, U_i, U_imp, I_cu, I_cs, I_cw, I_cm, dan kategori A/B.</li>
-    <li>Makna urutan uji pemutusan di laboratorium independen terakreditasi.</li>
-    <li>Kewajiban kesesuaian tanda isolasi tampak (suitability for isolation) pada perangkat incomer.</li>
+    <li>Nilai tipikal Ue = 400/415 V AC untuk sistem tiga fasa gedung di Indonesia</li>
+    <li>Syarat Ui ≥ Ue sebagai acuan jarak rambat dan uji dielektrik</li>
+    <li>Pilihan Uimp = 6 kV, 8 kV, atau 12 kV berdasarkan kategori tegangan lebih (OVC I–IV)</li>
+    <li>Dampak perbedaan ketinggian instalasi di atas 2.000 mdpl</li>
+    <li>Sumber: IEC 61439-1:2020 klausul 5.2 dan Tabel 1</li>
   </ul>
-  <h4>Definisi &amp; notasi</h4><p>I_cu = kapasitas pemutusan hubung singkat ultimit (kA); I_cs = kapasitas pemutusan layanan (kA); I_cw = arus tahan singkat pengenal (kA); I_cm = kapasitas penyambungan hubung singkat puncak (kA).</p>
-  <h4>Rumus &amp; prosedur</h4><p>Prosedur verifikasi datasheet komponen: (1) periksa nomor standar harus mencantumkan IEC 60947-2, (2) pastikan nilai U_e &ge; tegangan sistem gedung (400 V atau 415 V), (3) periksa sertifikat uji pihak ketiga, (4) cocokkan kategori pemanfaatan dengan kebutuhan selektivitas panel.</p>
-  <h4>Contoh &amp; latihan</h4><p>Contoh: Tender mencantumkan breaker 250 A harus memenuhi IEC 60947; vendor menawarkan produk tanpa laporan uji I_cu/I_cs Bagian 2. Evaluasi menolak penawaran karena Bagian 1 tidak menguji kinerja pemutusan. Latihan: Identifikasi 3 kekurangan spesifikasi datasheet MCCB yang hanya mencantumkan arus nominal 400 A dan tegangan 400 V.</p>
-  <h4>Batas Cakupan</h4><p>Tidak menguraikan secara mendalam pemutus miniatur MCB rumah tangga IEC 60898-1 maupun kontaktor motor IEC 60947-4-1.</p>
-  <h4>Keterkaitan</h4><p>Menjadi pengantar langsung bagi Bab 10 (MCCB), Bab 11 (ACB), dan Bab 12 (selektivitas). Sumber: IEC 61439-1:2020; PUIL 2020 (SNI 0225:2020).</p>
-  <h4>Kesalahan umum</h4><p>Menerima datasheet pemutus daya yang hanya menulis compliant with IEC 60947-1 tanpa mencantumkan Bagian 2.</p>
+  <h4>Definisi &amp; notasi</h4>
+  <p>Ue (rated operational voltage) ialah tegangan kerja fasa-fasa (V); Ui (rated insulation voltage) ialah tegangan acuan uji dielektrik (V); Uimp (rated impulse withstand voltage) ialah puncak impuls petir/switching 1,2/50 μs yang sanggup ditahan (kV).</p>
+  <h4>Rumus &amp; prosedur</h4>
+  <p>Tentukan Ue dari jaringan (400 V AC). Tetapkan Ui ≥ Ue (umumnya 690 V atau 1.000 V untuk MDP). Pilih Uimp berdasarkan posisi rakitan: OVC IV pada pintu masuk gedung biasanya 8 kV untuk sistem 400 V, sedangkan SDP hilir (OVC III) umumnya 6 kV.</p>
+  <h4>Contoh &amp; latihan</h4>
+  <p>Contoh: MDP menerima suplai langsung dari gardu trafo luar gedung 230/400 V. Nilai rancangan baku ialah Ue = 400 V, Ui = 1.000 V, Uimp = 8 kV. Uji dielektrik frekuensi daya untuk Ui = 1.000 V sesuai tabel standar ialah 2.200 V AC selama 5 detik pada verifikasi desain IEC 61439-1:2020 klausul 10.9.2 (atau 1 detik pada uji rutin klausul 11.9). Latihan: Bandingkan Uimp panel SDP lantai 5 dengan MDP ruang trafo.</p>
+  <h4>Batas Cakupan</h4>
+  <p>Prosedur pengujian impuls petir tegangan tinggi di laboratorium tidak dirinci secara mekanis.</p>
+  <h4>Keterkaitan</h4>
+  <p>Menjadi dasar langsung bagi perhitungan clearance dan creepage pada Bab 9.</p>
+  <h4>Kesalahan umum</h4>
+  <p>Menuliskan hanya satu angka tegangan '400 V' pada spesifikasi panel tanpa membedakan Ui dan Uimp.</p>
   </details>
+
   <details>
-  <summary><h3>D. Kesiapan Sertifikat Laik Operasi (SLO) dan Dokumen K3 Listrik</h3></summary>
-  <p><strong>Catatan:</strong> Menyiapkan kelengkapan dokumentasi teknis panel sebelum energisasi.</p>
+  <summary><h3>D. Kelas proteksi kejut listrik Kelas I dan Kelas II pada rakitan</h3></summary>
+  <p><strong>Catatan:</strong> Pembaruan penting edisi 2020 mengenai perlindungan sentuh langsung dan tak langsung pada selungkup panel.</p>
   <p><strong>Brief:</strong></p>
-  <h4>Tujuan</h4><p>Pembaca mampu menyusun paket dokumen pemeriksaan kelistrikan panel untuk mendukung penerbitan SLO dan pemenuhan standar K3 listrik.</p>
+  <h4>Tujuan</h4>
+  <p>Mampu membedakan konstruksi rakitan Kelas I (pembumian proteksi) dan Kelas II (insulasi ganda/diperkuat).</p>
   <h4>Poin bahasan</h4>
   <ul>
-    <li>Persyaratan pengujian sebelum panel baru dioperasikan secara komersial di Indonesia.</li>
-    <li>Dokumen teknis wajib: SLD as-built, jadwal beban (load schedule), laporan uji pabrikan (FAT), dan sertifikat material busbar.</li>
-    <li>Pelaporan hasil uji tahanan isolasi, kontinuitas PE, dan fungsi proteksi pemutus.</li>
-    <li>Penandaan bahaya tegangan listrik, label arus hubung singkat, dan skema identifikasi feeder pada pintu panel.</li>
-    <li>Tanggung jawab teknisi berwenang dalam penandatanganan berita acara serah terima teknis.</li>
+    <li>Penambahan definisi resmi Kelas I dan Kelas II pada IEC 61439-1:2020</li>
+    <li>Kewajiban kontinuitas PE pada seluruh rangka logam terakses untuk Kelas I</li>
+    <li>Penggunaan selungkup isolasi penuh atau pelapisan internal untuk Kelas II</li>
+    <li>Pengaruh penempatan perangkat logam seperti pegangan pintu dan baut luar</li>
+    <li>Sumber: IEC 61439-1:2020 klausul 8.4 dan edisi 3.0 tahun 2020</li>
   </ul>
-  <h4>Definisi &amp; notasi</h4><p>FAT = Factory Acceptance Test; SAT = Site Acceptance Test; SLO = Sertifikat Laik Operasi; K3 = Keselamatan dan Kesehatan Kerja.</p>
-  <h4>Rumus &amp; prosedur</h4><p>Prosedur penyusunan berkas serah terima: (1) himpun gambar SLD dan layout mekanis revisi akhir, (2) lampirkan laporan verifikasi rutin pabrikan panel, (3) verifikasi kesesuaian pelat nama fisik dengan gambar, (4) susun lembar uji lapangan (megger, torsi, interlock) untuk inspektor SLO.</p>
-  <h4>Contoh &amp; latihan</h4><p>Contoh: Panel SDP 400 A siap diuji sebelum energisasi; berkas dilengkapi SLD bertanda tangan perancang, foto pengencangan torsi busbar, dan hasil uji megger 1000 V DC antar-fasa &gt; 100 M&Omega;. Latihan: Buat daftar periksa 6 dokumen wajib yang harus diperiksa saat inspeksi pra-energisasi MDP.</p>
-  <h4>Batas Cakupan</h4><p>Tidak membahas prosedur administratif perizinan daring atau struktur biaya penerbitan SLO.</p>
-  <h4>Keterkaitan</h4><p>Menghubungkan kepatuhan PUIL 2020 (Subbab 2.B) dengan prosedur pengujian akhir di Bab 19. Sumber: IEC 61439-1:2020; PUIL 2020 (SNI 0225:2020).</p>
-  <h4>Kesalahan umum</h4><p>Melakukan energisasi panel baru terlebih dahulu sebelum hasil pengujian tahanan isolasi dan dokumen pemeriksaan selesai diverifikasi.</p>
+  <h4>Definisi &amp; notasi</h4>
+  <p>Rakitan Kelas I mengandalkan isolasi dasar ditambah koneksi seluruh bagian konduktif terbuka (BKT) ke PE; rakitan Kelas II menggunakan isolasi ganda atau diperkuat tanpa ketergantungan pada penghantar PE.</p>
+  <h4>Rumus &amp; prosedur</h4>
+  <p>Periksa simbol kotak ganda (Kelas II) atau terminal PE wajib (Kelas I). Untuk Kelas I, verifikasi resistansi jalur antara bagian logam terbuka dan terminal PE utama tidak melebihi 0,1 Ω sesuai prosedur uji rutin.</p>
+  <h4>Contoh &amp; latihan</h4>
+  <p>Contoh: Panel MDP baja lembaran cat bubuk termasuk Kelas I sehingga pintu berengsel wajib diberi pita tembaga fleksibel ke rangka utama agar kontinuitas PE terjaga. Sebaliknya, kotak distribusi polikarbonat luar ruang dengan penutup baut terisolasi dapat memenuhi Kelas II. Latihan: Identifikasi komponen yang dapat merusak status Kelas II jika dipasang menembus dinding selungkup.</p>
+  <h4>Batas Cakupan</h4>
+  <p>Proteksi tambahan berbasis gawai arus sisa (RCD) dibahas secara terpisah di Bab 13.</p>
+  <h4>Keterkaitan</h4>
+  <p>Terhubung dengan tata cara pembumian pintu panel di Bab 18 Subbab E dan uji kontinuitas di Bab 19.</p>
+  <h4>Kesalahan umum</h4>
+  <p>Mengecat baut dan permukaan dudukan engsel panel Kelas I hingga memutus jalur kontak logam-ke-logam pembumian proteksi.</p>
   </details>
+
   <details>
-  <summary><h3>E. Perbandingan Ekosistem Standar IEC vs ANSI/IEEE/UL</h3></summary>
-  <p><strong>Catatan:</strong> Mencegah kesalahan konversi rating saat membaca spesifikasi proyek multinasional.</p>
+  <summary><h3>E. Persyaratan dokumentasi teknis, pelat nama, dan verifikasi desain</h3></summary>
+  <p><strong>Catatan:</strong> Kelengkapan informasi wajib agar panel mudah dioperasikan, diaudit, dan dirawat sepanjang umur pakainya.</p>
   <p><strong>Brief:</strong></p>
-  <h4>Tujuan</h4><p>Pembaca mampu membedakan padanan standar panel dan pemutus tenaga antara sistem IEC dan sistem Amerika Utara (ANSI/IEEE/UL) tanpa menyamakan rating secara langsung.</p>
+  <h4>Tujuan</h4>
+  <p>Mampu menyusun isi pelat nama (nameplate) panel dan daftar periksa dokumen serah terima sesuai IEC 61439-1:2020.</p>
   <h4>Poin bahasan</h4>
   <ul>
-    <li>Padanan assembly: IEC 61439-2 dibanding UL 891 (switchboard) dan UL 1558 (metal-enclosed switchgear).</li>
-    <li>Padanan pemutus: IEC 60947-2 MCCB vs UL 489, serta IEC ACB vs ANSI/IEEE C37.13 / UL 1066.</li>
-    <li>Perbedaan siklus uji pemutusan, suhu ambien rujukan, dan kurva trip antara IEC dan UL.</li>
-    <li>Alasan teknis mengapa nilai arus nominal 100% rating UL berbeda dari penggunaan kontinu IEC.</li>
-    <li>Aturan praktis saat proyek di Indonesia menggunakan peralatan impor berstandar ganda (dual-rated).</li>
+    <li>Atribut wajib pelat nama: nama AM, tipe rakitan, standar acuan, tanggal buat</li>
+    <li>Penandaan arus pengenal InA, tegangan Ue, derajat IP, dan tahanan Icw/Ipk</li>
+    <li>Dokumen instruksi pemasangan, operasi, dan batas pengangkatan mekanis</li>
+    <li>Ketersediaan daftar komponen kritis beserta nomor seri</li>
+    <li>Sumber: IEC 61439-1:2020 klausul 6.1–6.2</li>
   </ul>
-  <h4>Definisi &amp; notasi</h4><p>UL = Underwriters Laboratories; ANSI = American National Standards Institute; IEEE = Institute of Electrical and Electronics Engineers; dual-rated = tersertifikasi pada dua rezim standar berbeda.</p>
-  <h4>Rumus &amp; prosedur</h4><p>Langkah pemeriksaan peralatan lintas standar: (1) periksa pelat nama untuk memastikan ada tanda IEC 60947-2/61439 jika proyek mengacu PUIL 2020, (2) jangan mengubah nilai kA pemutusan UL ke I_cu IEC dengan pengali tebakan, (3) minta lembar uji pabrikan pada tegangan dan frekuensi 50 Hz lokal.</p>
-  <h4>Contoh &amp; latihan</h4><p>Contoh: Sebuah ACB berlabel UL 1066 (60 Hz) diajukan untuk MDP 50 Hz di Jakarta; perancang wajib meminta data uji IEC 60947-2 pada 400 V / 50 Hz sebelum menyetujui. Latihan: Bandingkan 4 pasangan standar IEC dan UL/ANSI dalam tabel ringkas beserta catatan larangan konversi langsung.</p>
-  <h4>Batas Cakupan</h4><p>Tidak membahas perancangan panel penuh berbasis National Electrical Code (NEC) Amerika Serikat.</p>
-  <h4>Keterkaitan</h4><p>Menutup kerangka regulasi Bab 2 dan menjadi acuan ketepatan data saat membaca datasheet di Bab 10 dan Bab 11. Sumber: IEC 61439-1:2020; PUIL 2020 (SNI 0225:2020).</p>
-  <h4>Kesalahan umum</h4><p>Menganggap rating arus dan kA dari katalog UL 489 otomatis setara satu-banding-satu dengan I_cu/I_cs pada IEC 60947-2.</p>
+  <h4>Definisi &amp; notasi</h4>
+  <p>Nameplate ialah label permanen tahan gores/panas pada bagian luar panel; InA adalah arus pengenal total rakitan (A); Ipk adalah arus puncak tahan elektrodinamik (kA peak).</p>
+  <h4>Rumus &amp; prosedur</h4>
+  <p>Buat template pelat nama terverifikasi yang minimal memuat: identitas pabrikan, nomor kontrak/seri, standar IEC 61439-2:2020, Ue/Ui/Uimp, frekuensi 50 Hz, InA, RDF, Icw (kA/s), Ipk, sistem pembumian (TN-S/TT), dan IP rating.</p>
+  <h4>Contoh &amp; latihan</h4>
+  <p>Contoh: Panel MDP bertuliskan 'InA = 1600 A, Ue = 400 V AC, 50 Hz, Icw = 50 kA / 1 s, IP42, TN-S, Form 3b, IEC 61439-2:2020'. Data ini langsung memberi tahu teknisi batas keamanan energi gangguan sebelum bekerja. Latihan: Perbaiki contoh nameplate yang mencantumkan kA tanpa durasi detik pada nilai Icw.</p>
+  <h4>Batas Cakupan</h4>
+  <p>Manual operasi peralatan hilir seperti chiller atau elevator berada di luar cakupan buku ini.</p>
+  <h4>Keterkaitan</h4>
+  <p>Menjadi acuan verifikasi akhir sebelum pengiriman dalam Bab 19 Subbab E.</p>
+  <h4>Kesalahan umum</h4>
+  <p>Mencetak pelat nama di atas stiker kertas biasa yang mudah pudar oleh panas atau uap kimia di ruang mekanikal.</p>
   </details>
 </details>
 
 <details>
-<summary><h2>Bab 3: Diagram Garis Tunggal (SLD) dan Perhitungan Arus Rencana</h2></summary>
-<p><strong>Catatan:</strong> Menyajikan tata cara membaca dan menyusun SLD panel MDP/SDP serta menghitung arus nominal, daya semu, keseimbangan fasa, dan cadangan kapasitas.</p>
+<summary><h2>Bab 3: Bentuk Pemisahan Internal (Form of Internal Separation)</h2></summary>
+<p><strong>Catatan:</strong> Bab ini membahas strategi partisi mekanis di dalam selungkup panel berdasarkan IEC 61439-2:2020 untuk meningkatkan keselamatan teknisi selama inspeksi dan mencegah perambatan gangguan lokal ke busbar utama.</p>
+
   <details>
-  <summary><h3>A. Simbol Baku dan Lapisan Informasi SLD Panel MDP/SDP</h3></summary>
-  <p><strong>Catatan:</strong> Menyusun SLD yang dapat langsung dieksekusi oleh perakit panel dan auditor.</p>
+  <summary><h3>A. Konsep pemisahan fungsional antara busbar, unit fungsional, dan terminal</h3></summary>
+  <p><strong>Catatan:</strong> Pemetaan tiga zona utama di dalam panel sebagai dasar penentuan Form 1 sampai Form 4.</p>
   <p><strong>Brief:</strong></p>
-  <h4>Tujuan</h4><p>Pembaca mampu membuat dan membaca SLD panel MDP/SDP yang memuat simbol IEC 60617 lengkap dengan data proteksi, konduktor, metering, dan batas pemisahan.</p>
+  <h4>Tujuan</h4>
+  <p>Mampu mengidentifikasi batas fisik antara kompartemen busbar, unit fungsional (breaker), dan terminal penghantar eksternal.</p>
   <h4>Poin bahasan</h4>
   <ul>
-    <li>Penggunaan simbol baku IEC 60617 untuk ACB, MCCB, MCB, CT, SPD, dan busbar.</li>
-    <li>Data wajib pada setiap cabang feeder: nama beban, daya (kW/kVA), arus rencana (A), rating pemutus (AT/AF), I_cu/I_cs, serta jenis/penampang kabel.</li>
-    <li>Penulisan informasi busbar utama pada SLD: material (Cu/Al), jumlah &times; ukuran mm, fasa+N+PE, dan rating I_cw.</li>
-    <li>Penandaan batas kompartemen, interlock mekanis/elektrik, dan kode warna kabel.</li>
-    <li>Hierarki penomoran dokumen dan riwayat revisi SLD konstruksi vs as-built.</li>
+    <li>Definisi unit fungsional (functional unit) dan batas akses operator</li>
+    <li>Perbedaan penghalang (barrier) dengan partisi tetap (partition)</li>
+    <li>Tujuan operasional: perlindungan sentuh, pencegahan benda jatuh, dan pembatasan busur</li>
+    <li>Pengaruh peningkatan Form terhadap kebutuhan ruang dan disipasi panas</li>
+    <li>Sumber: IEC 61439-2:2020 klausul 8.101</li>
   </ul>
-  <h4>Definisi &amp; notasi</h4><p>AT = Ampere Trip (rating penyetelan pemutus); AF = Ampere Frame (kapasitas rangka pemutus); SLD = Single Line Diagram; I_cw = arus tahan singkat busbar.</p>
-  <h4>Rumus &amp; prosedur</h4><p>Prosedur penyusunan SLD: (1) gambar garis busbar utama dan sistem pembumian di bagian atas, (2) tambahkan simbol incomer PLN/genset beserta interlock dan CT metering, (3) tarik cabang outgoing dari kiri ke kanan berdasarkan besar daya atau zona, (4) verifikasi setiap cabang memiliki pasangan proteksi dan data kabel.</p>
-  <h4>Contoh &amp; latihan</h4><p>Contoh: Feeder chiller 120 kW diberi notasi MCCB 250 AF / 225 AT, I_cu 36 kA, kabel NYY 4&times;120 mm&sup2; + PE 70 mm&sup2;. Latihan: Lengkapi 5 atribut teknis wajib yang masih kurang pada garis feeder bertuliskan hanya 'Pompa Air - 30 kW'.</p>
-  <h4>Batas Cakupan</h4><p>Tidak membahas diagram pengawatan kendali sekunder (control schematic) berbasis logika PLC.</p>
-  <h4>Keterkaitan</h4><p>Menggunakan struktur distribusi Bab 1 dan menyediakan dasar kuantitatif bagi Bab 4 sampai Bab 12. Sumber: IEC 61439-1:2020; IEC 60617.</p>
-  <h4>Kesalahan umum</h4><p>Menggambar SLD tanpa membedakan Ampere Frame (AF) dan Ampere Trip (AT) sehingga perakit salah memilih ukuran fisik pemutus.</p>
+  <h4>Definisi &amp; notasi</h4>
+  <p>Barrier melindungi dari kontak langsung dari arah akses biasa; partition memisahkan dua kompartemen berdampingan; functional unit adalah gabungan gawai proteksi dan aksesori untuk satu fungsi sirkuit.</p>
+  <h4>Rumus &amp; prosedur</h4>
+  <p>Tentukan tiga pertanyaan desain: (1) apakah busbar perlu dipisahkan dari breaker? (2) apakah antar-breaker perlu dipisahkan? (3) apakah terminal kabel luar perlu dipisahkan? Jawaban ketiganya langsung mengarah ke Form 1, 2, 3, atau 4.</p>
+  <h4>Contoh &amp; latihan</h4>
+  <p>Contoh: Pada panel ruang trafo dengan banyak teknisi yang rutin menambah kabel feeder baru saat panel beroperasi, pemisahan terminal eksternal wajib diterapkan agar kabel tidak terjatuh ke busbar hidup. Latihan: Petakan tiga zona internal pada gambar tampak depan sebuah SDP 600 A.</p>
+  <h4>Batas Cakupan</h4>
+  <p>Tidak membahas pengujian ledakan busur api internal secara penuh (dibahas khusus pada Bab 17).</p>
+  <h4>Keterkaitan</h4>
+  <p>Menindaklanjuti klasifikasi PSC-assembly di Bab 2 dan menentukan detail Form 1–4 pada subbab berikutnya.</p>
+  <h4>Kesalahan umum</h4>
+  <p>Menganggap pintu luar panel tertutup rapat sudah memenuhi konsep pemisahan internal untuk pekerjaan pemeliharaan bertegangan.</p>
   </details>
+
   <details>
-  <summary><h3>B. Perhitungan Arus Nominal Beban Tiga Fasa dan Satu Fasa</h3></summary>
-  <p><strong>Catatan:</strong> Menghitung arus kerja kontinu yang menjadi dasar pemilihan breaker dan busbar.</p>
+  <summary><h3>B. Pemisahan Form 1 dan Form 2 (2a serta 2b) untuk panel distribusi ringan</h3></summary>
+  <p><strong>Catatan:</strong> Konfigurasi ekonomis untuk SDP lantai dan panel perumahan/komersial kecil yang dapat dipadamkan saat perbaikan.</p>
   <p><strong>Brief:</strong></p>
-  <h4>Tujuan</h4><p>Pembaca mampu menghitung arus beban desain (I_B) untuk beban tiga fasa seimbang dan beban satu fasa beserta koreksi efisiensi motor dan faktor daya.</p>
+  <h4>Tujuan</h4>
+  <p>Mampu membedakan Form 1 (tanpa pemisahan), Form 2a, dan Form 2b beserta konsekuensi perawatan dan biayanya.</p>
   <h4>Poin bahasan</h4>
   <ul>
-    <li>Persamaan arus beban satu fasa: I_B = P / (V_LN &times; cos &phi;).</li>
-    <li>Persamaan arus beban tiga fasa: I_B = P / (&radic;3 &times; V_LL &times; cos &phi;) untuk beban resistif/umum, serta pembagian efisiensi (&eta;) untuk beban motor.</li>
-    <li>Standar tegangan nominal sistem distribusi Indonesia: V_LL = 400 V (atau 380 V desain lama) dan V_LN = 230 V (atau 220 V).</li>
-    <li>Pengaruh ketidakseimbangan arus pada konduktor fasa maksimum.</li>
-    <li>Hubungan ketidaksamaan dasar koordinasi konduktor: I_B &le; I_n &le; I_z.</li>
+    <li>Form 1: seluruh busbar, breaker, dan terminal berada pada satu ruang bersama</li>
+    <li>Form 2a: pemisahan busbar dari unit fungsional, terminal tidak dipisahkan dari busbar</li>
+    <li>Form 2b: pemisahan busbar dari unit fungsional dan dari terminal eksternal</li>
+    <li>Keunggulan sirkulasi udara dan kemudahan pengawatan pada Form 1–2</li>
+    <li>Sumber: IEC 61439-2:2020 Tabel 104</li>
   </ul>
-  <h4>Definisi &amp; notasi</h4><p>I_B = arus desain beban (A); P = daya aktif (W); V_LL = tegangan antarfasa (V); V_LN = tegangan fasa-netral (V); cos &phi; = faktor daya; &eta; = efisiensi; I_n = arus pengenal proteksi (A); I_z = KHA kabel (A).</p>
-  <h4>Rumus &amp; prosedur</h4><p>Langkah perhitungan: (1) pastikan apakah daya yang diketahui adalah daya listrik masuk (kW/kVA) atau daya poros mekanis motor (kW), (2) jika daya poros maka bagi dengan &eta;, (3) terapkan rumus sesuai jumlah fasa, (4) bulatkan ke atas untuk memilih rating pemutus standar I_n terdekat yang &ge; I_B.</p>
-  <h4>Contoh &amp; latihan</h4><p>Contoh: Motor pompa tiga fasa 30 kW (daya poros), V_LL = 400 V, cos &phi; = 0,85, &eta; = 0,92 menghasilkan I_B = 30.000 / (&radic;3 &times; 400 &times; 0,85 &times; 0,92) &approx; 55,4 A. Pemutus dipilih minimal 63 A (atau disesuaikan kurva start). Latihan: Hitung arus rencana beban pemanas satu fasa 4,6 kW pada 230 V (cos &phi; = 1,0) dan beban AC tiga fasa 15 kW listrik (cos &phi; = 0,82).</p>
-  <h4>Batas Cakupan</h4><p>Tidak membahas perhitungan arus start motor DOL/star-delta atau harmoni frekuensi tinggi dari VFD secara rinci.</p>
-  <h4>Keterkaitan</h4><p>Menjadi masukan langsung untuk penentuan ukuran busbar (Bab 6) dan rating MCCB/ACB (Bab 10–11). Sumber: IEC 61439-1:2020; IEC 60617.</p>
-  <h4>Kesalahan umum</h4><p>Lupa memasukkan faktor efisiensi (&eta;) pada data daya poros motor sehingga arus rencana terhitung lebih kecil dari arus aktual.</p>
+  <h4>Definisi &amp; notasi</h4>
+  <p>Form 2a memisahkan busbar utama dengan penutup, tetapi terminal keluar masih berbagi sisi dengan busbar; Form 2b menambahkan penyekat sehingga terminal keluar terisolasi dari busbar.</p>
+  <h4>Rumus &amp; prosedur</h4>
+  <p>Pilih Form 1 bila panel berukuran kecil (< 250 A) dan pemadaman total selama servis dapat diterima. Gunakan Form 2b apabila teknisi perlu membuka pintu untuk memeriksa kencang baut terminal keluar tanpa bahaya tersentuh langsung batang busbar utama.</p>
+  <h4>Contoh &amp; latihan</h4>
+  <p>Contoh: Panel SDP penerangan kantor berdaya 100 A memakai Form 2b dengan pelat akrilik polikarbonat transparan di depan busbar sisir tembaga. Teknisi dapat memeriksa kabel NYM keluar sementara busbar belakang tetap terlindungi. Latihan: Jelaskan mengapa Form 2a jarang dipilih untuk gedung bertingkat modern.</p>
+  <h4>Batas Cakupan</h4>
+  <p>Tidak disarankan untuk MDP berkapasitas besar atau fasilitas kritis dengan tuntutan uptime tinggi.</p>
+  <h4>Keterkaitan</h4>
+  <p>Menjadi perbandingan awal bagi pemisahan menengah Form 3 di Subbab C.</p>
+  <h4>Kesalahan umum</h4>
+  <p>Memakai penutup busbar berbahan akrilik tipis yang mudah retak saat dikencangkan bautnya atau tidak tahan panas 90 °C.</p>
   </details>
+
   <details>
-  <summary><h3>C. Hubungan Daya Aktif, Reaktif, Semu, dan Faktor Daya</h3></summary>
-  <p><strong>Catatan:</strong> Menilai kapasitas trafo dan panel dalam satuan kVA terhadap beban aktif kW.</p>
+  <summary><h3>C. Pemisahan Form 3 (3a serta 3b) untuk keandalan layanan gedung komersial</h3></summary>
+  <p><strong>Catatan:</strong> Standar populer untuk MDP dan SDP utama gedung perkantoran, hotel, dan pusat perbelanjaan.</p>
   <p><strong>Brief:</strong></p>
-  <h4>Tujuan</h4><p>Pembaca mampu mengonversi kebutuhan beban dalam kW ke kVA menggunakan segitiga daya serta menilai pengaruh koreksi faktor daya terhadap arus busbar panel.</p>
+  <h4>Tujuan</h4>
+  <p>Mampu merancang pembagian sel kompartemen breaker pada Form 3a dan Form 3b serta mengatur jalur kabel keluarnya.</p>
   <h4>Poin bahasan</h4>
   <ul>
-    <li>Persamaan segitiga daya: S = &radic;(P&sup2; + Q&sup2;), P = S cos &phi;, Q = S sin &phi;.</li>
-    <li>Alasan mengapa kapasitas transformator, generator, dan busbar ditentukan oleh daya semu (S) atau arus (A), bukan kW semata.</li>
-    <li>Dampak faktor daya rendah (misalnya 0,70 vs 0,95) terhadap kenaikan arus dan rugi panas I&sup2;R di dalam panel.</li>
-    <li>Perhitungan pengurangan arus busbar setelah pemasangan kapasitor bank di dekat MDP.</li>
-    <li>Batas dampak beban harmonik non-linier yang menambah faktor distorsi daya.</li>
+    <li>Form 3a: busbar dipisahkan dari breaker, antar-breaker terpisah, terminal bersama busbar</li>
+    <li>Form 3b: busbar dipisahkan dari breaker, antar-breaker terpisah, terminal terpisah dari busbar</li>
+    <li>Penggunaan pelat baja berlapis atau partisi isolasi fenolik antar-MCCB</li>
+    <li>Akses inspeksi beban cabang tanpa mengganggu unit fungsional bersebelahan</li>
+    <li>Sumber: IEC 61439-2:2020 Tabel 104</li>
   </ul>
-  <h4>Definisi &amp; notasi</h4><p>P = daya aktif (kW); Q = daya reaktif (kvar); S = daya semu (kVA); cos &phi; = faktor daya pergeseran; I_rugi &prop; I&sup2;R.</p>
-  <h4>Rumus &amp; prosedur</h4><p>Prosedur evaluasi: (1) hitung total P dan total Q pada busbar MDP, (2) tentukan S = &radic;(P&sup2; + Q&sup2;) dan faktor daya awal cos &phi; = P/S, (3) bandingkan penurunan arus bila cos &phi; dinaikkan ke 0,95, (4) periksa rasio perubahan rugi daya Joule = (cos &phi;_awal / cos &phi;_target)&sup2; (untuk melihat penurunan rugi daya saat faktor daya dinaikkan).</p>
-  <h4>Contoh &amp; latihan</h4><p>Contoh: Beban gedung 640 kW dengan cos &phi; = 0,80 memerlukan S = 800 kVA (I &approx; 1155 A pada 400 V). Jika faktor daya dinaikkan menjadi 0,95, maka S = 673,7 kVA (I &approx; 972 A), menurunkan arus busbar sebesar 15,8% dan rugi I&sup2;R sebesar 29,2%. Latihan: Hitung daya reaktif Q (kvar) yang dibutuhkan untuk memperbaiki beban 400 kW dari cos &phi; = 0,75 menjadi 0,92.</p>
-  <h4>Batas Cakupan</h4><p>Tidak membahas perancangan kontrol otomatis regulator kapasitor bank atau filter harmonik aktif.</p>
-  <h4>Keterkaitan</h4><p>Melengkapi perhitungan arus pada Subbab 3.B dan berkaitan erat dengan Bab 16 (manajemen termal). Sumber: IEC 61439-1:2020; IEC 60617.</p>
-  <h4>Kesalahan umum</h4><p>Memilih kapasitas panel dan busbar hanya dari penjumlahan daya aktif (kW) tanpa memperhitungkan daya semu (kVA) saat faktor daya rendah.</p>
+  <h4>Definisi &amp; notasi</h4>
+  <p>Form 3b memberikan sekat di tiga arah utama: busbar terpisah dari unit fungsional, setiap unit fungsional terpisah satu sama lain, dan terminal kabel keluar terpisah dari ruang busbar (walau terminal antar-sirkuit tidak selalu disekat terpisah).</p>
+  <h4>Rumus &amp; prosedur</h4>
+  <p>Kelompokkan tiap MCCB dalam kompartemen atau pelat penutup individual. Tempatkan saluran kabel keluar di kompartemen samping terpisah (cable alley) yang terhalang dari ruang busbar belakang dengan pelat partisi baja ≥ 1,5 mm atau isolasi setara.</p>
+  <h4>Contoh &amp; latihan</h4>
+  <p>Contoh: MDP mal berkapasitas 1.250 A mengadopsi Form 3b. Ketika satu MCCB 250 A penyuplai eskalator mengalami kerusakan, panel bagian tersebut dapat dibuka dan diganti tanpa bahaya percikan busur menjalar langsung ke MCCB di sebelahnya. Latihan: Identifikasi komponen sekat tambahan yang membedakan Form 3b dari Form 2b.</p>
+  <h4>Batas Cakupan</h4>
+  <p>Pekerjaan terminasi kabel pada satu feeder dalam kondisi feeder tetangga hidup tetap membutuhkan perlindungan lebih lanjut pada Form 4.</p>
+  <h4>Keterkaitan</h4>
+  <p>Berlanjut ke tingkat pemisahan tertinggi Form 4 di Subbab D dan syarat IPXXB di Subbab E.</p>
+  <h4>Kesalahan umum</h4>
+  <p>Menyisakan celah besar di sekitar lubang lintasan kabel pada partisi Form 3b sehingga benda jatuh seperti mur masih bisa masuk ke ruang busbar.</p>
   </details>
+
   <details>
-  <summary><h3>D. Penyeimbangan Fasa L1-L2-L3 dan Beban Arus Netral</h3></summary>
-  <p><strong>Catatan:</strong> Mencegah pemanasan berlebih pada satu batang busbar dan konduktor netral.</p>
+  <summary><h3>D. Pemisahan Form 4 (4a serta 4b) untuk kontinuitas pasokan kritis</h3></summary>
+  <p><strong>Catatan:</strong> Arsitektur proteksi maksimum bagi rumah sakit, pusat data, dan fasilitas infrastruktur vital.</p>
   <p><strong>Brief:</strong></p>
-  <h4>Tujuan</h4><p>Pembaca mampu menyusun distribusi beban satu fasa antar-fasa L1, L2, dan L3 pada SDP serta menghitung persentase ketidakseimbangan fasa dan arus netral fundamental.</p>
+  <h4>Tujuan</h4>
+  <p>Mampu membedakan penempatan terminal di dalam kompartemen unit (Form 4a) dan kotak terminal eksternal tersendiri (Form 4b).</p>
   <h4>Poin bahasan</h4>
   <ul>
-    <li>Distribusi beban satu fasa (penerangan, stop kontak, AC split) secara merata pada tiga fasa.</li>
-    <li>Rumus persentase ketidakseimbangan arus fasa terhadap rata-rata tiga fasa.</li>
-    <li>Perhitungan arus netral vektor I_N = |I_L1 + I_L2&ang;&minus;120&deg; + I_L3&ang;+120&deg;| untuk beban linier.</li>
-    <li>Dampak ketidakseimbangan ekstrem terhadap tripping tidak terduga pada pemutus utama dan jatuh tegangan.</li>
-    <li>Batas praktis ketidakseimbangan arus fasa gedung yang lazim ditargetkan (&le; 10% hingga 15%).</li>
+    <li>Form 4a: terminal untuk penghantar luar berada di dalam kompartemen unit fungsional yang sama</li>
+    <li>Form 4b: terminal penghantar luar ditempatkan di ruang terminal tersendiri untuk setiap sirkuit</li>
+    <li>Kelebihan Form 4b untuk terminasi kabel aman saat seluruh panel aktif</li>
+    <li>Konsekuensi peningkatan dimensi lebar/kedalaman serta kebutuhan pendinginan aktif</li>
+    <li>Sumber: IEC 61439-2:2020 klausul 8.101 dan Tabel 104</li>
   </ul>
-  <h4>Definisi &amp; notasi</h4><p>I_avg = (I_L1 + I_L2 + I_L3) / 3; %Imb = (max|I_fasa &minus; I_avg| / I_avg) &times; 100%; I_N = arus konduktor netral (A).</p>
-  <h4>Rumus &amp; prosedur</h4><p>Prosedur penyeimbangan: (1) tabulasikan seluruh beban satu fasa beserta daya semunya, (2) urutkan beban dari terbesar ke terkecil, (3) alokasikan secara bergantian (metode snake/zig-zag) ke L1, L2, dan L3, (4) hitung I_avg, %Imb, dan I_N untuk memverifikasi kelayakan.</p>
-  <h4>Contoh &amp; latihan</h4><p>Contoh: Pada SDP terbaca I_L1 = 92 A, I_L2 = 76 A, I_L3 = 72 A (beban linier). Rata-rata I_avg = 80 A; deviasi terbesar = |92 &minus; 80| = 12 A sehingga %Imb = 15%. Arus netral fundamental &approx; &radic;(92&sup2;+76&sup2;+72&sup2;&minus;92&middot;76&minus;76&middot;72&minus;72&middot;92) = 18,3 A. Latihan: Distribusikan ulang 6 sirkuit (18 A, 16 A, 14 A, 12 A, 10 A, 10 A) agar %Imb &le; 5%.</p>
-  <h4>Batas Cakupan</h4><p>Tidak membahas arus netral akibat harmonik urutan nol (triplen harmonics ke-3, ke-9) dari beban penyearah secara mendalam.</p>
-  <h4>Keterkaitan</h4><p>Mempersiapkan dasar ukuran konduktor netral sebelum masuk ke Bab 4 (identifikasi N) dan Bab 6 (busbar sizing). Sumber: IEC 61439-1:2020; IEC 60617.</p>
-  <h4>Kesalahan umum</h4><p>Menumpuk seluruh beban stop kontak lantai baru ke fasa L1 saja karena terminal paling dekat di panel.</p>
+  <h4>Definisi &amp; notasi</h4>
+  <p>Form 4 adalah pemisahan internal tertinggi dalam IEC 61439-2 di mana busbar, unit fungsional, dan terminal penghantar eksternal masing-masing dipisahkan satu sama lain untuk tiap sirkuit.</p>
+  <h4>Rumus &amp; prosedur</h4>
+  <p>Untuk panel data center Tier III/IV atau ruang operasi rumah sakit, rancang kompartemen modular berlaci (withdrawable) dengan kotak terminal belakang individual (Form 4b). Hitung ulang volume selungkup dan naikkan faktor derating termal akibat berkurangnya konveksi bebas.</p>
+  <h4>Contoh &amp; latihan</h4>
+  <p>Contoh: MDP utama 3.200 A pada fasilitas data center menggunakan Form 4b dengan penutup individu pada tiap terminal lug kabel 240 mm². Saat penambahan server baru memerlukan penyambungan feeder cadangan, tim dapat mengakhiri kabel di kotak terminal terisolasi tanpa memadamkan beban utama. Latihan: Bandingkan kelebihan operasional Form 4b vs biaya ruang lantai terhadap Form 3b.</p>
+  <h4>Batas Cakupan</h4>
+  <p>Tidak mencakup desain rakitan switchgear tegangan menengah (MV > 1.000 V AC).</p>
+  <h4>Keterkaitan</h4>
+  <p>Menjadi landasan perancangan ruang kabel dan manajemen termal di Bab 15 dan Bab 18.</p>
+  <h4>Kesalahan umum</h4>
+  <p>Menerapkan spesifikasi Form 4b tanpa menghitung ulang kenaikan suhu internal kompartemen tertutup rapat sehingga breaker mengalami derating dini.</p>
   </details>
+
   <details>
-  <summary><h3>E. Margin Ekspansi dan Kapasitas Cadangan (Spare Feeder)</h3></summary>
-  <p><strong>Catatan:</strong> Merencanakan ruang fisik dan cadangan arus untuk pertumbuhan beban gedung.</p>
+  <summary><h3>E. Syarat IPXXB pada kompartemen bertegangan menurut IEC 61439-2:2020</h3></summary>
+  <p><strong>Catatan:</strong> Ketentuan baru edisi 3.0 mengenai pencegahan sentuh jari pada bagian hidup di belakang partisi.</p>
   <p><strong>Brief:</strong></p>
-  <h4>Tujuan</h4><p>Pembaca mampu menentukan jumlah slot cadangan (spare) dan ruang kosong (space) serta margin arus busbar utama MDP/SDP secara proporsional.</p>
+  <h4>Tujuan</h4>
+  <p>Mampu memverifikasi bahwa setiap bukaan atau celah partisi pada panel dengan Form > 1 memenuhi tingkat perlindungan minimum IPXXB.</p>
   <h4>Poin bahasan</h4>
   <ul>
-    <li>Pembedaan istilah spare (unit pemutus sudah terpasang namun belum berbeban) dan space (ruang kosong beserta koneksi busbar siap pakai).</li>
-    <li>Praktik penetapan margin ekspansi 15%–25% pada kapasitas busbar utama dan jumlah feeder untuk gedung komersial.</li>
-    <li>Implikasi penambahan spare terhadap dimensi panjang panel, luas ruang listrik, dan verifikasi kenaikan suhu.</li>
-    <li>Penutupan bukaan muka (blank plate) pada posisi space untuk mempertahankan derajat proteksi IP dan mencegah sentuh langsung.</li>
-    <li>Pencatatan beban masa depan pada jadwal beban tanpa mendistorsi kalkulasi arus kerja awal.</li>
+    <li>Kewajiban baru IEC 61439-2:2020 bagi seluruh bagian tetap hidup saat unit dimatikan</li>
+    <li>Pengertian jari uji standar berdiameter 12 mm dan panjang 80 mm (IPXXB)</li>
+    <li>Area kritis: terminasi sisi masuk breaker, bukaan busbar vertikal, dan penutup engsel</li>
+    <li>Perbedaan perlindungan benda padat depan (IP2X/IPXXB) vs penutup atas (IP4X/IPXXD)</li>
+    <li>Sumber: IEC 61439-2:2020 klausul 8.101 dan IEC 60529:1989+AMD2:2013</li>
   </ul>
-  <h4>Definisi &amp; notasi</h4><p>Spare = sirkuit cadangan lengkap dengan CB terpasang; Space = ruang cadangan tertutup blank plate tanpa CB; k_exp = faktor ekspansi (1,15–1,25).</p>
-  <h4>Rumus &amp; prosedur</h4><p>Langkah alokasi: (1) hitung total arus beban aktual terkoreksi RDF, (2) kalikan dengan faktor ekspansi rencana gedung, (3) tetapkan ukuran rangka panel dan penampang busbar mengikuti nilai pasca-ekspansi, (4) sisakan minimal 15%–20% panjang rel pemasangan untuk feeder masa depan.</p>
-  <h4>Contoh &amp; latihan</h4><p>Contoh: SDP lantai memiliki 10 feeder aktif dengan arus total 180 A. Dengan margin ekspansi 20%, arus busbar dirancang minimal 216 A (dipilih standar 250 A) dan disediakan 2 spare MCCB/MCB serta 2 space tertutup blank plate. Latihan: Tentukan ukuran busbar dasar dan jumlah minimal slot tambahan untuk MDP 12 feeder aktif berarus 980 A dengan rencana ekspansi gedung 25%.</p>
-  <h4>Batas Cakupan</h4><p>Tidak membahas studi kelayakan finansial atau proyeksi anggaran investasi tahap dua gedung.</p>
-  <h4>Keterkaitan</h4><p>Menutup tahapan perhitungan beban Bab 3 sebelum memasuki penandaan warna fasa (Bab 4) dan pemilihan material busbar (Bab 5). Sumber: IEC 61439-1:2020; IEC 60617.</p>
-  <h4>Kesalahan umum</h4><p>Membiarkan slot space terbuka tanpa pelat penutup sehingga menurunkan IP rating panel dan membahayakan teknisi terhadap sentuh tak langsung.</p>
+  <h4>Definisi &amp; notasi</h4>
+  <p>IPXXB menandakan perlindungan terhadap masuknya jari uji artikulasi (Ø 12 mm, panjang 80 mm) agar tidak mencapai jarak udara berbahaya atau menyentuh bagian bertegangan.</p>
+  <h4>Rumus &amp; prosedur</h4>
+  <p>Saat unit fungsional dibuka untuk inspeksi, periksa semua permukaan yang tetap terhubung ke busbar suplai menggunakan jari uji standar. Pasang penutup terminal (terminal shroud) atau karet penutup celah (grommet) bila terdapat bukaan lebih besar dari 12 mm.</p>
+  <h4>Contoh &amp; latihan</h4>
+  <p>Contoh: Pada MDP Form 3b, sebuah MCCB 400 A telah diposisikan OFF untuk penggantian kabel keluar. Namun terminal atasnya masih terhubung ke busbar utama 400 V. Menurut IEC 61439-2:2020, terminal atas tersebut wajib terlindung minimal IPXXB dengan penutup isolasi yang kokoh. Latihan: Evaluasi celah 15 mm di sekitar lengan pemutus yang terpasang pada partisi baja.</p>
+  <h4>Batas Cakupan</h4>
+  <p>Klasifikasi IP selungkup luar panel terhadap debu dan semprotan air dibahas tuntas di Bab 14.</p>
+  <h4>Keterkaitan</h4>
+  <p>Menghubungkan aturan pemisahan internal Bab 3 dengan keamanan fisik uji rutin Bab 19.</p>
+  <h4>Kesalahan umum</h4>
+  <p>Membiarkan terminal suplai di sisi atas breaker terbuka tanpa shroud meskipun pintu kompartemen luar telah dilabeli 'Form 3b'.</p>
   </details>
 </details>
 
 <details>
-<summary><h2>Bab 4: Pewarnaan Fasa dan Identifikasi Konduktor (R-S-T-N-PE)</h2></summary>
-<p><strong>Catatan:</strong> Menguraikan standar warna konduktor dan busbar di Indonesia berdasarkan PUIL 2020 (SNI IEC 0225-5-52:2020) dan IEC 60445:2017 beserta transisi dari kode warna lama.</p>
+<summary><h2>Bab 4: Material Busbar: Tembaga ETP vs Aluminium Paduan</h2></summary>
+<p><strong>Catatan:</strong> Bab ini membandingkan sifat fisik, listrik, mekanis, korosi, dan perlakuan permukaan batang penghantar tembaga Cu-ETP serta aluminium paduan 6101 sebagai komponen utama penyalur arus di dalam MDP dan SDP.</p>
+
   <details>
-  <summary><h3>A. Ketentuan Pewarnaan Konduktor AC dalam PUIL 2020 dan IEC 60445:2017</h3></summary>
-  <p><strong>Catatan:</strong> Memahami standar warna wajib dan warna pilihan untuk sistem tiga fasa di Indonesia.</p>
+  <summary><h3>A. Sifat listrik dan konduktivitas tembaga Cu-ETP dibandingkan aluminium 6101</h3></summary>
+  <p><strong>Catatan:</strong> Analisis dasar kemampuan hantar arus berbasis resistivitas dan koefisien suhu kedua logam utama.</p>
   <p><strong>Brief:</strong></p>
-  <h4>Tujuan</h4><p>Pembaca mampu menentukan kode warna konduktor fasa (L1, L2, L3), netral (N), dan proteksi (PE) sesuai PUIL 2020 (SNI IEC 0225-5-52:2020 Klausul 5210) dan IEC 60445:2017.</p>
+  <h4>Tujuan</h4>
+  <p>Mampu menghitung resistansi DC per meter busbar tembaga dan aluminium pada suhu kerja serta menjelaskan rasio luas penampang ekuivalen.</p>
   <h4>Poin bahasan</h4>
   <ul>
-    <li>Tiga warna pilihan resmi konduktor fasa sistem AC: hitam, cokelat, dan abu-abu.</li>
-    <li>Penetapan eksklusif warna biru untuk konduktor netral (N) atau titik tengah (tidak boleh untuk PE).</li>
-    <li>Penetapan eksklusif dwi-warna hijau-kuning untuk konduktor pembumian proteksi (PE).</li>
-    <li>Ketentuan identifikasi pada kabel inti tunggal, multi-inti, dan terminal perangkat.</li>
-    <li>Referensi klausul 6.2.3 IEC 60445:2017 untuk konduktor lin AC dan 6.2.4 untuk konduktor DC (merah positif, putih negatif).</li>
+    <li>Konduktivitas tembaga Cu-ETP (~58 MS/m atau ~100% IACS) pada 20 °C</li>
+    <li>Konduktivitas aluminium paduan 6101 (~35 MS/m atau ~61% IACS) pada 20 °C</li>
+    <li>Perubahan resistivitas terhadap kenaikan suhu operasi (α_Cu ≈ 0,00393/°C, α_Al ≈ 0,00403/°C)</li>
+    <li>Perbandingan kebutuhan luas penampang aluminium (~1,6 kali tembaga untuk rugi sama)</li>
+    <li>Sumber: DIN 43671 dan EN 13601 / EN 755-2</li>
   </ul>
-  <h4>Definisi &amp; notasi</h4><p>L1/L2/L3 = penamaan modern fasa (padanan R/S/T); N = Neutral; PE = Protective Earth; PEN = Protective Earth and Neutral (biru dengan penanda hijau-kuning di ujung).</p>
-  <h4>Rumus &amp; prosedur</h4><p>Prosedur verifikasi warna: (1) pastikan sistem adalah AC 50 Hz, (2) tetapkan urutan warna konsisten dalam dokumen proyek (misalnya cokelat = L1/R, hitam = L2/S, abu-abu = L3/T), (3) pastikan warna biru tidak dipakai untuk fasa atau PE, (4) pastikan hijau-kuning hanya untuk PE sepanjang seluruh jalur.</p>
-  <h4>Contoh &amp; latihan</h4><p>Contoh: Pada kabel 5-inti NYY untuk feeder SDP digunakan susunan inti cokelat (L1), hitam (L2), abu-abu (L3), biru (N), dan hijau-kuning (PE). Latihan: Identifikasi kesalahan warna pada kabel 4-inti yang menggunakan inti hijau-kuning sebagai salah satu kabel fasa sakelar bolak-balik.</p>
-  <h4>Batas Cakupan</h4><p>Tidak membahas penandaan warna kabel instrumen/sinyal PLC atau kabel serat optik.</p>
-  <h4>Keterkaitan</h4><p>Menerjemahkan aturan PUIL 2020 dari Bab 2.B ke tingkat identifikasi fisik konduktor panel. Sumber: PUIL 2020 (SNI IEC 0225-5-52:2020 Kl. 5210); IEC 60445:2017.</p>
-  <h4>Kesalahan umum</h4><p>Menggunakan kabel warna biru sebagai konduktor fasa lampu atau memakai isolasi hitam berlilit lakban hijau untuk PE.</p>
+  <h4>Definisi &amp; notasi</h4>
+  <p>Cu-ETP (Electrolytic Tough Pitch Copper) ialah tembaga kemurnian ≥ 99,90% (ρ_20 ≈ 1,724 × 10⁻⁸ Ω·m); Al 6101 ialah aluminium paduan khusus busbar (ρ_20 ≈ 2,86 × 10⁻⁸ Ω·m); α adalah koefisien suhu resistivitas (K⁻¹).</p>
+  <h4>Rumus &amp; prosedur</h4>
+  <p>Hitung resistansi DC pada suhu kerja Tc memakai R_dc(Tc) = [ρ_20 × (1 + α(Tc − 20))] / A, dengan A dalam m². Untuk rugi daya Joule yang setara (I²R sama), rasio luas penampang yang dibutuhkan adalah A_Al / A_Cu ≈ ρ_Al / ρ_Cu ≈ 1,66.</p>
+  <h4>Contoh &amp; latihan</h4>
+  <p>Contoh: Busbar sepanjang 1 m berpenampang 60 × 10 mm² (A = 600 mm² = 6 × 10⁻⁴ m²) pada 85 °C. Untuk Cu-ETP: R = [1,724×10⁻⁸ × (1 + 0,00393 × 65)] / (6×10⁻⁴) = 36,1 μΩ/m. Untuk Al 6101: R ≈ 60,2 μΩ/m (sekitar 1,67× lebih besar). Latihan: Hitung penampang busbar aluminium agar memiliki resistansi DC sama dengan batang tembaga 80 × 10 mm².</p>
+  <h4>Batas Cakupan</h4>
+  <p>Tidak mencakup konduktor paduan super atau busbar berpendingin cair khusus laboratorium.</p>
+  <h4>Keterkaitan</h4>
+  <p>Menjadi data material masukan untuk perhitungan termal Bab 5 dan ketahanan hubung singkat Bab 7.</p>
+  <h4>Kesalahan umum</h4>
+  <p>Menyamakan tabel daya hantar arus (KHA) kabel tembaga PVC langsung dengan busbar tembaga telanjang tanpa mempertimbangkan perbedaan pendinginan dan suhu batas.</p>
   </details>
+
   <details>
-  <summary><h3>B. Transisi Kode Warna Baru vs PUIL Lama (Merah-Kuning-Hitam)</h3></summary>
-  <p><strong>Catatan:</strong> Menghindari kesalahan urutan fasa akibat perbedaan antara panel lama dan panel baru.</p>
+  <summary><h3>B. Sifat mekanis, kekuatan luluh, dan modulus elastisitas pada beban gangguan</h3></summary>
+  <p><strong>Catatan:</strong> Kemampuan logam menahan gaya lentur elektrodinamik tanpa mengalami deformasi permanen.</p>
   <p><strong>Brief:</strong></p>
-  <h4>Tujuan</h4><p>Pembaca mampu memetakan risiko transisi dari kode warna PUIL 2000/1987 (merah-kuning-hitam untuk R-S-T) ke PUIL 2020 (cokelat-hitam-abu-abu) dan mendokumentasikannya secara tertulis.</p>
+  <h4>Tujuan</h4>
+  <p>Mampu membandingkan tegangan luluh (Rp0,2) dan modulus elastisitas (E) kedua material untuk evaluasi ketahanan hubung singkat.</p>
   <h4>Poin bahasan</h4>
   <ul>
-    <li>Perbandingan langsung: PUIL lama memakai merah (R), kuning (S), hitam (T), sedangkan PUIL 2020 memakai hitam/cokelat/abu-abu.</li>
-    <li>Penyebab perubahan: harmonisasi internasional IEC 60445 agar warna kuning murni tidak tertukar dengan hijau-kuning PE.</li>
-    <li>Risiko bahaya fatal di lapangan ketika kabel hitam berarti fasa T pada panel lama tetapi fasa L1/L2 pada panel baru.</li>
-    <li>Kewajiban mencantumkan legenda warna tertulis pada spesifikasi proyek dan pintu dalam panel.</li>
-    <li>Prosedur pemeriksaan urutan fasa (phase rotation meter) saat menghubungkan panel baru ke jaringan lama.</li>
+    <li>Tegangan luluh Cu-ETP temper setengah keras (R250: Rp0,2 ≈ 200 MPa) dan lunak</li>
+    <li>Tegangan luluh aluminium 6101-T6 (Rp0,2 ≈ 170–200 MPa) dibanding Al murni</li>
+    <li>Modulus elastisitas Cu (~110–120 GPa) vs Al (~69–70 GPa) terhadap lendutan</li>
+    <li>Risiko mulur (creep) dan pelunakan termal bila suhu melebihi batas temper</li>
+    <li>Sumber: IEC 60865-1:2011 dan datasheet material EN 13601</li>
   </ul>
-  <h4>Definisi &amp; notasi</h4><p>R-S-T = notasi historis tiga fasa; L1-L2-L3 = notasi IEC; Phase sequence = urutan putaran fasa (searah jarum jam / positif).</p>
-  <h4>Rumus &amp; prosedur</h4><p>Prosedur interkoneksi aman: (1) periksa apakah instalasi eksisting memakai warna PUIL lama, (2) pasang label peringatan transisi warna di kompartemen sambungan, (3) ukur tegangan antarfasa dan urutan fasa dengan phase sequence tester sebelum menutup pemutus, (4) catat pemetaan aktual di SLD as-built.</p>
-  <h4>Contoh &amp; latihan</h4><p>Contoh: Feeder baru 400 V (cokelat-hitam-abu-abu) disambungkan ke MDP lama 2005 (merah-kuning-hitam). Tanpa label transisi dan uji putaran fasa, motor pompa berisiko berputar terbalik. Latihan: Tulis teks label peringatan dwibahasa singkat (maksimal 3 baris) untuk ditempel di pintu panel transisi.</p>
-  <h4>Batas Cakupan</h4><p>Tidak membahas prosedur penghentian daya jaringan distribusi luar gedung milik PLN.</p>
-  <h4>Keterkaitan</h4><p>Melanjutkan Subbab 4.A dan menjadi pengaman penting bagi kegiatan komisioning di Bab 19. Sumber: PUIL 2020 (SNI IEC 0225-5-52:2020 Kl. 5210); IEC 60445:2017.</p>
-  <h4>Kesalahan umum</h4><p>Mengasumsikan seluruh panel di Indonesia sudah seragam memakai warna PUIL 2020 tanpa memeriksa langsung di lapangan.</p>
+  <h4>Definisi &amp; notasi</h4>
+  <p>Rp0,2 ialah tegangan luluh pada regangan plastis 0,2% (MPa); E adalah modulus elastisitas Young (GPa); creep adalah deformasi plastis lambat di bawah tekanan baut jangka panjang.</p>
+  <h4>Rumus &amp; prosedur</h4>
+  <p>Bandingkan tegangan lentur puncak saat gangguan (σm) terhadap batas izin material sesuai IEC 60865-1 (σ_adm = q × Rp0,2 dengan faktor penampang plastis q). Modulus E lebih rendah pada aluminium berarti defleksi mekanis lebih besar dan frekuensi resonansi bergeser.</p>
+  <h4>Contoh &amp; latihan</h4>
+  <p>Contoh: Pada bentang tumpuan 600 mm yang menerima gaya gangguan sama, batang aluminium (E = 69 GPa) melendut sekitar 115 / 69 ≈ 1,67 kali lebih besar dibandingkan batang tembaga berpenampang identik. Latihan: Mengapa aluminium murni 1350 jarang dipilih untuk busbar MDP berarus gangguan > 50 kA?</p>
+  <h4>Batas Cakupan</h4>
+  <p>Pemodelan elemen hingga (FEA) non-linier tidak menjadi cakupan utama subbab ini.</p>
+  <h4>Keterkaitan</h4>
+  <p>Menyediakan parameter kekuatan material yang dipakai langsung pada persamaan lentur Bab 7 Subbab C.</p>
+  <h4>Kesalahan umum</h4>
+  <p>Menggunakan nilai Rp0,2 tembaga temper keras (hard-drawn) untuk perhitungan padahal di lapangan yang dipasang adalah tembaga anil lunak.</p>
   </details>
+
   <details>
-  <summary><h3>C. Identifikasi Busbar Telanjang dengan Selongsong Heat-Shrink dan Penandaan</h3></summary>
-  <p><strong>Catatan:</strong> Menerapkan kode warna pada batang busbar tembaga atau aluminium.</p>
+  <summary><h3>C. Massa jenis, rasio massa-terhadap-arus, dan efisiensi struktur rakitan</h3></summary>
+  <p><strong>Catatan:</strong> Evaluasi bobot panel, kemudahan instalasi di gedung tinggi, dan analisis biaya material total.</p>
   <p><strong>Brief:</strong></p>
-  <h4>Tujuan</h4><p>Pembaca mampu memilih metode penandaan warna busbar (heat-shrink sleeve, cat isolasi, atau gelang penanda) sesuai IEC 60445:2017 tanpa mengganggu disipasi panas.</p>
+  <h4>Tujuan</h4>
+  <p>Mampu menghitung penghematan berat dan implikasi logistik ketika beralih dari busbar tembaga ke aluminium pada arus yang sama.</p>
   <h4>Poin bahasan</h4>
   <ul>
-    <li>Ketentuan IEC 60445:2017 bahwa konduktor telanjang wajib diberi identitas warna minimal di titik terminasi dan sambungan.</li>
-    <li>Keunggulan selongsong heat-shrink berwarna tahan panas (kelas 105–125 &deg;C) dibanding pita isolasi PVC biasa.</li>
-    <li>Pengaruh penutupan seluruh panjang busbar oleh selongsong terhadap emisivitas radiasi dan kenaikan suhu.</li>
-    <li>Larangan melapisi bidang kontak sambungan baut dengan cat atau selongsong.</li>
-    <li>Standar penandaan busbar N (biru) dan busbar PE (hijau-kuning garis diagonal/penanda ujung).</li>
+    <li>Massa jenis tembaga (8,96 g/cm³) dibandingkan aluminium (2,70 g/cm³)</li>
+    <li>Pengurangan berat total batang penghantar sekitar 50% pada kapasitas arus setara</li>
+    <li>Dampak pada kekuatan rangka penopang, engsel pintu, dan pengangkutan elevator proyek</li>
+    <li>Perbandingan ruang panel akibat lebar batang aluminium yang lebih besar</li>
+    <li>Sumber: Copper Development Association dan Aluminium Association</li>
   </ul>
-  <h4>Definisi &amp; notasi</h4><p>Heat-shrink = selongsong susut panas; &epsilon; = emisivitas permukaan; T_max = suhu kontinu maksimum material selongsong.</p>
-  <h4>Rumus &amp; prosedur</h4><p>Langkah aplikasi pada busbar: (1) bersihkan permukaan logam dari oksida dan minyak, (2) lindungi area lubang baut dan bidang kontak dengan masking tape sebelum pelapisan, (3) pasang heat-shrink berwarna sesuai fasa pada bagian bebas atau gelang penanda di kedua ujung, (4) pastikan celah aman tidak berkurang oleh ketebalan lapisan.</p>
-  <h4>Contoh &amp; latihan</h4><p>Contoh: Busbar E-Cu 80&times;10 mm pada MDP diberi heat-shrink cokelat, hitam, dan abu-abu hanya pada segmen distribusi antar-isolator dengan area kontak baut dibiarkan terbuka berlapis timah. Latihan: Tentukan bagian mana pada batang busbar L1 sepanjang 1,8 m dengan 4 titik tap-off yang tidak boleh tertutup selongsong.</p>
-  <h4>Batas Cakupan</h4><p>Tidak membahas perhitungan dielektrik isolasi padat tegangan menengah pada busduct resin cor.</p>
-  <h4>Keterkaitan</h4><p>Menghubungkan aturan warna Subbab 4.A dengan sifat fisik material busbar di Bab 5 dan manajemen termal di Bab 6–7. Sumber: PUIL 2020 (SNI IEC 0225-5-52:2020 Kl. 5210); IEC 60445:2017.</p>
-  <h4>Kesalahan umum</h4><p>Memakai lakban isolasi listrik PVC murah pada busbar 80 &deg;C sehingga lem meleleh, mengelupas, dan memicu kotoran penghantar.</p>
+  <h4>Definisi &amp; notasi</h4>
+  <p>Rasio massa spesifik untuk konduktansi setara = (ρ_mass,Al × A_Al) / (ρ_mass,Cu × A_Cu).</p>
+  <h4>Rumus &amp; prosedur</h4>
+  <p>Hitung massa per meter m = ρ_mass × A × L. Untuk beban arus sama (misal A_Al ≈ 1,65 × A_Cu), rasio berat aluminium terhadap tembaga = (2,70 × 1,65) / 8,96 ≈ 0,50 (aluminium kira-kira setengah berat tembaga).</p>
+  <h4>Contoh &amp; latihan</h4>
+  <p>Contoh: Busbar 3 fasa + N sepanjang 3 m berpenampang tembaga 100 × 10 mm² memiliki volume 12.000 cm³ dan massa 12.000 × 8,96 = 107,5 kg. Batang aluminium setara (misal 160 × 10 mm²) bermassa 19.200 × 2,70 = 51,8 kg (hemat 55,7 kg). Latihan: Evaluasi apakah selisih biaya rangka dan ruang panel menguntungkan aluminium pada gedung dengan lebar ruang MDP terbatas.</p>
+  <h4>Batas Cakupan</h4>
+  <p>Fluktuasi harga komoditas pasar harian tidak dimodelkan dalam rumus permanen.</p>
+  <h4>Keterkaitan</h4>
+  <p>Menjadi pertimbangan desain awal sebelum menentukan dimensi akhir busbar di Bab 5.</p>
+  <h4>Kesalahan umum</h4>
+  <p>Mengabaikan penambahan lebar panel akibat penampang aluminium yang lebih besar sehingga ruang gerak teknisi di depan MDP menjadi sempit.</p>
   </details>
+
   <details>
-  <summary><h3>D. Standar Pelabelan Terminal, Kabel, dan Sirkuit Panel</h3></summary>
-  <p><strong>Catatan:</strong> Memastikan keterlacakan kabel secara cepat saat inspeksi dan pemeliharaan.</p>
+  <summary><h3>D. Korosi galvanik pada sambungan tembaga-aluminium dan pelapisan bimetallic</h3></summary>
+  <p><strong>Catatan:</strong> Pencegahan degradasi sambungan akibat perbedaan potensial elektrokimia di lingkungan lembap Indonesia.</p>
   <p><strong>Brief:</strong></p>
-  <h4>Tujuan</h4><p>Pembaca mampu merancang sistem penomoran dan pelabelan (ferrule, cable tag, nameplate feeder) yang konsisten dengan SLD pada panel MDP dan SDP.</p>
+  <h4>Tujuan</h4>
+  <p>Mampu menjelaskan mekanisme korosi galvanik Cu–Al dan menentukan solusi penyambungan aman.</p>
   <h4>Poin bahasan</h4>
   <ul>
-    <li>Penandaan kedua ujung kabel dengan ferrule tahan panas yang mencantumkan nama sirkuit dan fasa.</li>
-    <li>Pembuatan pelat nama (nameplate) akrilik/gravoply pada setiap kompartemen MCCB/ACB dengan kode feeder dan daya.</li>
-    <li>Konsistensi penamaan antara SLD, jadwal beban di pintu panel, terminal blok, dan penanda fisik.</li>
-    <li>Penggunaan label khusus untuk penandaan sumber ganda (PLN / Genset / UPS).</li>
-    <li>Persyaratan ketahanan tinta/ukiran label terhadap kelembapan, suhu ruang panel, dan debu.</li>
+    <li>Perbedaan potensial elektrokimia tembaga dan aluminium (ΔE > 0,6 V)</li>
+    <li>Peran uap air/kondensasi sebagai elektrolit pemicu oksidasi aluminium</li>
+    <li>Penggunaan pelat atau ring bimetallic (Cu-Al clad) dan pelapisan timah</li>
+    <li>Aplikasi pasta inhibitor oksidasi (contact grease) pada sambungan aluminium</li>
+    <li>Sumber: IEEE / IEC praktik sambungan listrik tegangan rendah</li>
   </ul>
-  <h4>Definisi &amp; notasi</h4><p>Ferrule = selongsong penanda bernomor di ujung kabel; Nameplate = pelat identitas permanen; Tag = kode unik sirkuit/peralatan.</p>
-  <h4>Rumus &amp; prosedur</h4><p>Prosedur penamaan sistematis: (1) susun format kode terstruktur [Panel]-[Tingkat]-[Nomor]-[Fasa] (contoh: SDP2-F04-L1), (2) terapkan seragam di SLD dan label fisik, (3) tempelkan legenda urutan warna dan jadwal beban terlaminasi di saku dokumen dalam pintu, (4) periksa silang 100% label sebelum panel dikirim.</p>
-  <h4>Contoh &amp; latihan</h4><p>Contoh: Feeder lampu koridor lantai 2 diberi kode SDP2-L03 dengan MCCB/MCB berlabel 'Penerangan Koridor Lt. 2 — 16 A'. Latihan: Rancang skema kode label untuk 1 incomer, 1 bus coupler, dan 4 feeder lantai pada MDP-1.</p>
-  <h4>Batas Cakupan</h4><p>Tidak membahas skema penomoran titik alamat I/O pada sistem SCADA atau panel PLC.</p>
-  <h4>Keterkaitan</h4><p>Mengacu pada penomoran SLD di Bab 3.A dan menjadi bagian dari uji visual komisioning di Bab 19. Sumber: PUIL 2020 (SNI IEC 0225-5-52:2020 Kl. 5210); IEC 60445:2017.</p>
-  <h4>Kesalahan umum</h4><p>Menulis identitas feeder hanya menggunakan spidol permanen di pintu panel yang cepat pudar dan mudah hilang saat pintu diganti.</p>
+  <h4>Definisi &amp; notasi</h4>
+  <p>Korosi galvanik ialah pelarutan anoda (aluminium) saat berkontak langsung dengan katoda (tembaga) di hadapan elektrolit lembap; Al₂O₃ ialah lapisan oksida aluminium yang bersifat isolator listrik.</p>
+  <h4>Rumus &amp; prosedur</h4>
+  <p>Ikuti aturan tiga lapis untuk sambungan Cu–Al: (1) bersihkan permukaan aluminium dengan sikat baja tahan karat dari oksida tepat sebelum dirakit, (2) olesi tipis pasta anti-oksidasi netral, (3) sisipkan pelat perantara bimetallic (Al menghadap Al, Cu menghadap Cu) atau gunakan pelapisan timah penuh.</p>
+  <h4>Contoh &amp; latihan</h4>
+  <p>Contoh: Menghubungkan langsung lug kabel tembaga ke busbar aluminium telanjang di ruang basement lembap menyebabkan peningkatan resistansi kontak dan pemanasan lokal hingga melampaui 120 °C dalam beberapa tahun. Penambahan washer bimetallic Cu-Al dan heat-shrink penyegel mengatasi celah elektrolit. Latihan: Sebutkan dua jenis pelapis permukaan yang kompatibel untuk menurunkan risiko galvanik.</p>
+  <h4>Batas Cakupan</h4>
+  <p>Tidak mencakup teori elektrokimia korosi air laut atau proteksi katodik pipa bawah tanah.</p>
+  <h4>Keterkaitan</h4>
+  <p>Berhubungan erat dengan teknik pengencangan baut dan torsi sambungan di Bab 8.</p>
+  <h4>Kesalahan umum</h4>
+  <p>Menyambung langsung busbar aluminium telanjang dengan tembaga telanjang hanya mengandalkan torsi baut tinggi tanpa pelapis timah atau bimetallic.</p>
   </details>
+
   <details>
-  <summary><h3>E. Prosedur Retrofit dan Verifikasi Ulang Pewarnaan pada Panel Eksisting</h3></summary>
-  <p><strong>Catatan:</strong> Mengelola pembaruan panel gedung lama agar aman tanpa mengganti seluruh instalasi.</p>
+  <summary><h3>E. Perlakuan permukaan: pelapisan timah, perak, nikel, dan cat termal</h3></summary>
+  <p><strong>Catatan:</strong> Pemilihan lapisan akhir batang penghantar untuk meningkatkan emisivitas termal dan keandalan kontak.</p>
   <p><strong>Brief:</strong></p>
-  <h4>Tujuan</h4><p>Pembaca mampu menyusun langkah aman untuk meretrofit identifikasi warna fasa pada panel eksisting dan mencatat pengecualian secara transparan.</p>
+  <h4>Tujuan</h4>
+  <p>Mampu menentukan jenis coating busbar yang sesuai untuk area sambungan baut maupun bentang terbuka penukar panas.</p>
   <h4>Poin bahasan</h4>
   <ul>
-    <li>Audit kondisi aktual warna kabel dan busbar eksisting sebelum merencanakan modifikasi.</li>
-    <li>Pemasangan marker band atau selongsong warna baru di titik terminasi tanpa mengganggu koneksi kabel yang sehat.</li>
-    <li>Pencatatan deviasi terhadap PUIL 2020 pada laporan inspeksi bila kabel tanam lama belum dapat diganti.</li>
-    <li>Pembaruan dokumen SLD as-built dan jadwal beban di dalam panel pasca-pekerjaan.</li>
-    <li>Verifikasi polaritas, kontinuitas PE, dan urutan fasa setelah pekerjaan retrofit selesai.</li>
+    <li>Pelapisan timah (tin plating) ekonomis untuk mencegah oksidasi dan antarmuka Cu-Al</li>
+    <li>Pelapisan perak (silver plating) untuk resistansi kontak paling rendah pada arus tinggi</li>
+    <li>Pelapisan nikel untuk lingkungan korosif atau bersuhu tinggi</li>
+    <li>Pengecatan hitam matte / heat-shrink guna menaikkan emisivitas radiasi (ε ≈ 0,9)</li>
+    <li>Sumber: DIN 43671 dan IEC 61439-1:2020</li>
   </ul>
-  <h4>Definisi &amp; notasi</h4><p>Retrofit = pembaruan parsial pada peralatan yang sudah terpasang; Marker band = pita/cincin penanda warna di dekat terminasi.</p>
-  <h4>Rumus &amp; prosedur</h4><p>Langkah retrofit aman: (1) lakukan isolasi energi penuh dan LOTO pada panel, (2) verifikasi tidak ada tegangan (test-for-dead), (3) pasang marker band sesuai pemetaan fasa terukur pada kedua ujung konduktor, (4) perbarui tabel pemetaan warna di pintu dalam, (5) lakukan uji urutan fasa sebelum re-energisasi.</p>
-  <h4>Contoh &amp; latihan</h4><p>Contoh: Gedung lama memiliki kabel feeder NYY merah-kuning-hitam tertanam di dinding beton; tim menambahkan sleeve identifikasi cokelat-hitam-abu-abu hanya pada ujung terminasi di MDP baru disertai label peringatan transisi. Latihan: Susun urutan 5 langkah pemeriksaan aman sebelum melepas penutup busbar pada panel eksisting.</p>
-  <h4>Batas Cakupan</h4><p>Tidak mencakup prosedur penggantian total kabel tanam struktur gedung sipil.</p>
-  <h4>Keterkaitan</h4><p>Menutup Bab 4 mengenai identifikasi konduktor dan menyiapkan transisi ke pembahasan teknis busbar di Bab 5. Sumber: PUIL 2020 (SNI IEC 0225-5-52:2020 Kl. 5210); IEC 60445:2017.</p>
-  <h4>Kesalahan umum</h4><p>Mengubah sebagian warna di sisi MDP saja tanpa memasang penanda yang sama di sisi SDP sehingga kedua ujung kabel memiliki warna berbeda.</p>
+  <h4>Definisi &amp; notasi</h4>
+  <p>Emisivitas (ε) adalah rasio daya radiasi permukaan nyata terhadap benda hitam ideal (0 < ε ≤ 1). Tembaga mengilap memiliki ε ≈ 0,10–0,15, sedangkan permukaan bercat hitam matte atau bersleeve mencapai ε ≈ 0,85–0,95.</p>
+  <h4>Rumus &amp; prosedur</h4>
+  <p>Pisahkan perlakuan area sambungan (wajib berlapis konduktif: timah/perak/nikel, bebas cat) dari bentang tengah batang (dapat dicat matte atau dipasang selubung isolasi). Evaluasi kenaikan kapasitas arus akibat peningkatan radiasi pada Bab 5.</p>
+  <h4>Contoh &amp; latihan</h4>
+  <p>Contoh: Pengecatan hitam matte pada busbar tembaga terbuka di ruang panel meningkatkan pelepasan panas radiasi dan lazim menaikkan rating arus sebesar 10–15% dibandingkan batang mengilap. Namun area kontak baut sepanjang 100 mm di tiap ujung wajib dimasking agar bebas cat. Latihan: Pilih lapisan kontak yang tepat untuk panel gardu di area pabrik pupuk yang mengandung gas amonia.</p>
+  <h4>Batas Cakupan</h4>
+  <p>Pengujian ketebalan mikron elektroplating di fasilitas kimia tidak dijelaskan rinci.</p>
+  <h4>Keterkaitan</h4>
+  <p>Menyiapkan data emisivitas permukaan untuk neraca panas Bab 5 Subbab A.</p>
+  <h4>Kesalahan umum</h4>
+  <p>Mengecat atau membungkus seluruh permukaan busbar hingga masuk ke area jepit baut sehingga menciptakan lapisan isolator di titik sambungan.</p>
   </details>
 </details>
 
 <details>
-<summary><h2>Bab 5: Material Konduktor Busbar: Tembaga E-Cu vs Aluminium E-Al</h2></summary>
-<p><strong>Catatan:</strong> Membandingkan karakteristik listrik, termal, mekanis, kimia, serta biaya siklus hidup antara busbar tembaga elektrolitik (E-Cu) dan paduan aluminium (E-Al/6101) untuk panel MDP dan SDP.</p>
+<summary><h2>Bab 5: Perhitungan Ukuran Busbar (Busbar Sizing) dan Keseimbangan Termal</h2></summary>
+<p><strong>Catatan:</strong> Bab ini menguraikan dasar termodinamika penentuan dimensi batang busbar berdasarkan model standar DIN 43671, faktor koreksi lingkungan, serta susunan paralel dan penghantar netral pada sistem berharmonisa.</p>
+
   <details>
-  <summary><h3>A. Sifat Listrik, Termal, dan Mekanis Tembaga E-Cu vs Aluminium 6101</h3></summary>
-  <p><strong>Catatan:</strong> Memahami parameter dasar yang memengaruhi pemilihan logam busbar.</p>
+  <summary><h3>A. Neraca panas tunak: rugi Joule terhadap konveksi dan radiasi</h3></summary>
+  <p><strong>Catatan:</strong> Pemodelan fisis mengapa daya hantar arus busbar merupakan fungsi kesetimbangan termal, bukan angka tabel statis.</p>
   <p><strong>Brief:</strong></p>
-  <h4>Tujuan</h4><p>Pembaca mampu membandingkan konduktivitas, resistivitas, massa jenis, kalor jenis, dan kekuatan luluh antara busbar E-Cu dan E-Al sebagai input kalkulasi desain.</p>
+  <h4>Tujuan</h4>
+  <p>Mampu menuliskan dan menggunakan persamaan keseimbangan panas konveksi dan radiasi untuk mengevaluasi suhu tunak busbar.</p>
   <h4>Poin bahasan</h4>
   <ul>
-    <li>Konduktivitas listrik acuan: tembaga E-Cu sekitar 58 MS/m (&rho; &approx; 0,0172 &Omega;&middot;mm&sup2;/m) dibanding aluminium 6101 sekitar 35 MS/m (&rho; &approx; 0,0286 &Omega;&middot;mm&sup2;/m).</li>
-    <li>Rasio kapasitas arus pada ukuran penampang sama: tembaga sekitar 1,6 kali aluminium (atau aluminium butuh luas penampang &approx; 1,6 kali untuk resistansi sama).</li>
-    <li>Massa jenis tembaga (&approx; 8900 kg/m&sup3;) dibanding aluminium (&approx; 2700 kg/m&sup3;) sehingga aluminium sekitar 3 kali lebih ringan per volume.</li>
-    <li>Perbandingan koefisien muai termal (&alpha;_Al lebih besar dari &alpha;_Cu) dan pengaruhnya pada kekencangan sambungan baut.</li>
-    <li>Kekuatan tarik/luluh (yield strength) R_p0.2 terhadap ketahanan benturan elektrodinamik.</li>
+    <li>Rugi panas Joule per meter: P_loss = I² × R_ac(Tc)</li>
+    <li>Pelepasan panas konveksi alami sebanding dengan (Tc − Ta)^1,25</li>
+    <li>Pelepasan panas radiasi Stefan-Boltzmann: σ × ε × A_rad × (Tc,K⁴ − Ta,K⁴)</li>
+    <li>Pengaruh batas kenaikan suhu ΔT terminal menurut IEC 61439-1:2020 Tabel 6</li>
+    <li>Sumber: DIN 43671 dan IEC 61439-1:2020 klausul 9.2</li>
   </ul>
-  <h4>Definisi &amp; notasi</h4><p>&sigma; = konduktivitas (MS/m); &rho; = resistivitas (&Omega;&middot;m); &rho;_m = massa jenis (kg/m&sup3;); c_p = kalor jenis (J/(kg&middot;K)); R_p0.2 = kuat luluh (MPa).</p>
-  <h4>Rumus &amp; prosedur</h4><p>Perbandingan resistansi DC per meter pada 20 &deg;C: R_dc,20 = &rho;_20 / A. Untuk memperoleh resistansi setara R_Cu = R_Al, diperlukan rasio luas A_Al / A_Cu = &sigma;_Cu / &sigma;_Al &approx; 58 / 35 &approx; 1,66. Langkah analisis: hitung luas setara, bandingkan massa total (m = &rho;_m &times; A &times; L), dan periksa batas ruang selungkup.</p>
-  <h4>Contoh &amp; latihan</h4><p>Contoh: Untuk mengganti busbar tembaga 1&times;40&times;10 mm (A = 400 mm&sup2;, massa &approx; 3,56 kg/m), aluminium setara resistansi membutuhkan A &approx; 664 mm&sup2; (misalnya 1&times;60&times;12 mm = 720 mm&sup2;, massa &approx; 1,94 kg/m — tetap 45% lebih ringan). Latihan: Hitung massa dan resistansi DC per meter pada 20 &deg;C untuk batang E-Cu 50&times;5 mm dan E-Al 60&times;10 mm.</p>
-  <h4>Batas Cakupan</h4><p>Tidak membahas paduan tembaga-berilium atau bahan superkonduktor di luar panel tegangan rendah.</p>
-  <h4>Keterkaitan</h4><p>Menjadi dasar fisika material sebelum menghitung kapasitas arus (Bab 6) dan ketahanan hubung singkat (Bab 8). Sumber: DIN 43671 (E-Cu); DIN 43670 (E-Al).</p>
-  <h4>Kesalahan umum</h4><p>Mengganti busbar tembaga dengan aluminium berukuran penampang persis sama tanpa menghitung kenaikan resistansi dan rugi panas I&sup2;R.</p>
+  <h4>Definisi &amp; notasi</h4>
+  <p>Tc adalah suhu operasi busbar (°C); Ta adalah suhu udara dalam panel (°C); ΔT = Tc − Ta (K); σ = 5,67 × 10⁻⁸ W/(m²·K⁴); S_eff ialah luas permukaan pelepasan panas efektif per meter (m²/m).</p>
+  <h4>Rumus &amp; prosedur</h4>
+  <p>Pada kondisi tunak terapkan I² R_ac(Tc) = W_conv + W_rad. Untuk perkiraan cepat desain awal pada tembaga tertutup, kepadatan arus (J = I / A) lazim dijaga di kisaran 1,2–1,8 A/mm² sebelum verifikasi termal akhir.</p>
+  <h4>Contoh &amp; latihan</h4>
+  <p>Contoh: Busbar tembaga 60 × 10 mm² (A = 600 mm²) beroperasi pada I = 1.000 A (J = 1,67 A/mm²) dengan R_ac = 39 μΩ/m pada 80 °C. Rugi panas per meter P_loss = 1000² × 39×10⁻⁶ = 39 W/m. Energi sebesar ini wajib dibuang oleh luas keliling ~0,14 m²/m melalui konveksi dan radiasi agar suhu stabil. Latihan: Hitung rugi panas per meter jika arus naik 20% menjadi 1.200 A.</p>
+  <h4>Batas Cakupan</h4>
+  <p>Tidak mencakup analisis termal transien durasi milidetik saat hubung singkat (dibahas di Bab 7 Subbab E).</p>
+  <h4>Keterkaitan</h4>
+  <p>Menggunakan nilai R_dc dari Bab 4 dan mendasari perhitungan manajemen termal enklosur di Bab 15.</p>
+  <h4>Kesalahan umum</h4>
+  <p>Menggunakan suhu ambien luar ruang 30 °C langsung sebagai Ta padahal suhu udara di dalam ruang busbar tertutup telah mencapai 50 °C.</p>
   </details>
+
   <details>
-  <summary><h3>B. Pelapisan Permukaan Busbar: Telanjang, Timah, Perak, dan Nikel</h3></summary>
-  <p><strong>Catatan:</strong> Menentukan finishing permukaan busbar sesuai lingkungan operasi dan tipe sambungan.</p>
+  <summary><h3>B. Pengaruh orientasi pemasangan vertikal terhadap horizontal pada pendinginan</h3></summary>
+  <p><strong>Catatan:</strong> Dampak arah lebar penampang busbar terhadap aliran cerobong konveksi alami.</p>
   <p><strong>Brief:</strong></p>
-  <h4>Tujuan</h4><p>Pembaca mampu memilih jenis pelapisan permukaan busbar yang sesuai untuk menekan resistansi kontak dan oksidasi dalam ruang panel lembap atau korosif.</p>
+  <h4>Tujuan</h4>
+  <p>Mampu menghitung perbedaan kapasitas hantar arus busbar yang dipasang tepi vertikal (edge-mounted) dibandingkan datar horizontal (flat-mounted).</p>
   <h4>Poin bahasan</h4>
   <ul>
-    <li>Perilaku oksidasi alami tembaga (oksida menghambat kontak bila tebal) dan aluminium (lapisan Al_2O_3 sangat keras dan bersifat isolator).</li>
-    <li>Pelapisan timah (tin plating) sebagai pilihan ekonomis standar untuk mencegah korosi dan mempermudah sambungan Cu-Al.</li>
-    <li>Pelapisan perak (silver plating) pada kontak berarus sangat besar dan titik sambungan ACB/plug-in.</li>
-    <li>Pelapisan nikel untuk aplikasi suhu kerja tinggi atau atmosfer agresif kimia.</li>
-    <li>Pengaruh kekasaran dan warna permukaan terhadap nilai emisivitas radiasi (&epsilon;) busbar.</li>
+    <li>Pembentukan aliran udara ke atas (buoyancy chimney effect) pada sisi lebar vertikal</li>
+    <li>Penjebakan lapisan udara panas diam di bawah/atas permukaan batang horizontal</li>
+    <li>Faktor koreksi derating sekitar 0,80–0,90 untuk pemasangan horizontal</li>
+    <li>Pengaturan jarak vertikal antar-batang agar aliran udara tidak terhalang</li>
+    <li>Sumber: DIN 43671 dan panduan Copper Development Association</li>
   </ul>
-  <h4>Definisi &amp; notasi</h4><p>Al_2O_3 = lapisan oksida aluminium isolator; &epsilon; = emisivitas permukaan radiasi (mengilap ~0,15; teroksidasi/cat ~0,4–0,9).</p>
-  <h4>Rumus &amp; prosedur</h4><p>Prosedur pemilihan pelapisan: (1) identifikasi derajat polusi dan kelembapan lingkungan panel, (2) tentukan apakah ada sambungan langsung dengan logam berbeda, (3) pilih bare Cu untuk ruang kering bersih terawat atau tin/silver plating untuk keandalan kontak tinggi dan sambungan bimetallik, (4) verifikasi ketebalan pelapisan minimal.</p>
-  <h4>Contoh &amp; latihan</h4><p>Contoh: Pada MDP pabrik makanan di area lembap dan berkadar uap garam, seluruh batang busbar E-Cu dan bidang sambungan dipilih berpelapis timah (tin-plated) agar resistansi kontak stabil. Latihan: Tentukan jenis pelapisan terbaik untuk 3 kondisi: SDP gedung kantor ber-AC, ruang panel pesisir laut, dan busbar utama dalam ruang ber-suhu tinggi 55 &deg;C.</p>
-  <h4>Batas Cakupan</h4><p>Tidak membahas proses kimia elektroplating di lini produksi pabrik logam.</p>
-  <h4>Keterkaitan</h4><p>Menghubungkan sifat material (Subbab 5.A) dengan prosedur sambungan baut di Bab 9 dan radiasi termal di Bab 6. Sumber: DIN 43671 (E-Cu); DIN 43670 (E-Al).</p>
-  <h4>Kesalahan umum</h4><p>Menganggap lapisan oksida hitam pada aluminium sama konduktifnya dengan tembaga teroksidasi tipis sehingga mengabaikan penyikatan dan pelapisan pelindung.</p>
+  <h4>Definisi &amp; notasi</h4>
+  <p>Orientasi vertikal berarti sisi lebar (b) menghadap ke samping sehingga arah vertikal; orientasi horizontal berarti sisi lebar menghadap ke atas-bawah.</p>
+  <h4>Rumus &amp; prosedur</h4>
+  <p>Untuk susunan datar horizontal, kalikan kapasitas rating tabel vertikal standar dengan faktor derating pemasangan horizontal (lazim k_orient ≈ 0,85 tergantung jumlah batang dan jarak). Pastikan tidak ada pelat isolasi rapat langsung di atas busbar.</p>
+  <h4>Contoh &amp; latihan</h4>
+  <p>Contoh: Busbar tembaga tunggal 80 × 10 mm² memiliki rating acuan ~1.740 A pada ΔT = 35 K jika dipasang vertikal di udara tenang. Bila dipasang datar horizontal sehingga konveksi terhambat, rating efektif turun menjadi sekitar 1.740 × 0,85 ≈ 1.479 A (perlu verifikasi pabrikan). Latihan: Rancang orientasi busbar utama dan dropper menuju MCCB agar aliran konveksi tetap lancar.</p>
+  <h4>Batas Cakupan</h4>
+  <p>Pemodelan CFD tiga dimensi tidak diuraikan pada subbab pengantar ini.</p>
+  <h4>Keterkaitan</h4>
+  <p>Menjelaskan pilihan tata letak ruang busbar pada Bab 18 Subbab A.</p>
+  <h4>Kesalahan umum</h4>
+  <p>Memasang tiga lapis busbar utama secara datar horizontal di atas panel yang sempit sehingga terjadi akumulasi panas parah pada fasa tengah.</p>
   </details>
+
   <details>
-  <summary><h3>C. Korosi Galvanik pada Sambungan Bimetallik Cu-Al</h3></summary>
-  <p><strong>Catatan:</strong> Mencegah kerusakan dini sambungan tembaga-aluminium akibat sel elektrokimia.</p>
+  <summary><h3>C. Model DIN 43671 dan faktor koreksi suhu ambien serta kenaikan suhu ΔT</h3></summary>
+  <p><strong>Catatan:</strong> Penyesuaian tabel rating busbar baku agar sesuai dengan iklim tropis Indonesia dan batas suhu isolasi.</p>
   <p><strong>Brief:</strong></p>
-  <h4>Tujuan</h4><p>Pembaca mampu menjelaskan mekanisme korosi galvanik pada antarmuka tembaga-aluminium serta menetapkan komponen sambungan yang mencegah degradasi.</p>
+  <h4>Tujuan</h4>
+  <p>Mampu menerapkan faktor koreksi suhu k_temp pada tabel DIN 43671 untuk memperoleh ampacity aktual di dalam selungkup.</p>
   <h4>Poin bahasan</h4>
   <ul>
-    <li>Perbedaan potensial elektrokimia antara tembaga (katoda mulia) dan aluminium (anoda aktif).</li>
-    <li>Peran kelembapan udara dan kontaminan sebagai elektrolit yang mempercepat korosi pitting pada aluminium.</li>
-    <li>Solusi teknis: pelat bimetallik (bimetallic transition plate/washer), pelapisan timah pada tembaga, dan pasta pelindung kontak (joint compound).</li>
-    <li>Pentingnya ring pegas cakram (Belleville/conical spring washer) untuk menjaga tekanan kontak saat siklus pemuaian termal.</li>
-    <li>Gejala lapangan sambungan bimetallik gagal: kenaikan suhu hot-spot, serbuk putih, dan pelonggaran baut.</li>
+    <li>Kondisi referensi DIN 43671: udara ambien 35 °C, suhu konduktor 65 °C (ΔT = 30 K)</li>
+    <li>Rumus akar koreksi suhu untuk kondisi ΔT desain berbeda</li>
+    <li>Batas kenaikan suhu terminal eksternal (≤ 70 K) dan busbar internal tanpa kontak plastik sensitif</li>
+    <li>Penerapan faktor koreksi gabungan: lingkungan, jumlah batang, dan lapisan cat</li>
+    <li>Sumber: DIN 43671 (tembaga dan aluminium)</li>
   </ul>
-  <h4>Definisi &amp; notasi</h4><p>Bimetallic washer = ring/pelat transisi Cu-Al terikat gesek (friction-welded); Belleville washer = ring pegas penyangga beban tekan.</p>
-  <h4>Rumus &amp; prosedur</h4><p>Prosedur penyambungan aman Cu-Al: (1) bersihkan permukaan aluminium dengan sikat kawat halus sambil mengoleskan joint compound antioksidan, (2) pasang pelat transisi bimetallik atau gunakan lug kabel berlapis timah, (3) susun urutan baut, ring lebar, dan ring pegas sesuai torsi pabrikan, (4) beri tanda garis torsi (torque seal).</p>
-  <h4>Contoh &amp; latihan</h4><p>Contoh: Kabel feeder aluminium 240 mm&sup2; diterminasi pada busbar tembaga MDP; digunakan sepatu kabel bimetallik (Al-Cu) berpelapis timah dan joint compound, bukan lug tembaga biasa. Latihan: Gambarkan urutan susunan lapisan (baut, ring, busbar Cu, pelat transisi, lug Al, ring pegas, mur) dan jelaskan fungsi pencegah korosinya.</p>
-  <h4>Batas Cakupan</h4><p>Tidak membahas metode pengelasan eksotermis untuk elektroda pembumian bawah tanah.</p>
-  <h4>Keterkaitan</h4><p>Menindaklanjuti sifat pelapisan (Subbab 5.B) dan menyiapkan praktik torsi sambungan di Bab 9.B. Sumber: DIN 43671 (E-Cu); DIN 43670 (E-Al).</p>
-  <h4>Kesalahan umum</h4><p>Menyambungkan batang aluminium telanjang langsung menempel ke busbar tembaga telanjang tanpa pelat transisi atau pasta antioksidan di ruang lembap.</p>
+  <h4>Definisi &amp; notasi</h4>
+  <p>I_rated(aktual) = I_ref × k1 × k2 × ...; dengan k_temp ≈ √[(Tc_max − Ta_aktual) / (Tc_ref − Ta_ref)].</p>
+  <h4>Rumus &amp; prosedur</h4>
+  <p>Baca I_ref dari tabel DIN 43671 untuk penampang dan jumlah batang. Hitung faktor koreksi suhu k_temp apabila Ta di dalam panel adalah 45 °C atau 50 °C dengan batas Tc_max disesuaikan material penyangga isolator dan sambungan kabel (biasanya 85–90 °C).</p>
+  <h4>Contoh &amp; latihan</h4>
+  <p>Contoh: Busbar tembaga 100 × 10 mm² pada acuan DIN 43671 memiliki I_ref ≈ 1.810 A (Ta = 35 °C, Tc = 65 °C, ΔT = 30 K) atau ~2.110 A pada ΔT = 35 K. Bila Ta internal panel = 50 °C dan batas Tc diizinkan 85 °C (ΔT = 35 K), maka rating pada kondisi ΔT 35 K masih ~2.110 A; namun jika dibatasi ΔT = 25 K (Tc = 75 °C), faktor k_temp = √(25/30) = 0,913. Latihan: Tentukan ukuran busbar untuk 1.600 A pada Ta = 50 °C dengan batas Tc = 80 °C.</p>
+  <h4>Batas Cakupan</h4>
+  <p>Rating yang dihitung secara analitis tetap wajib dikonfirmasi lewat verifikasi uji kenaikan suhu sesuai IEC 61439-1 klausul 10.10.</p>
+  <h4>Keterkaitan</h4>
+  <p>Berhubungan langsung dengan derating breaker dan termal enklosur di Bab 15.</p>
+  <h4>Kesalahan umum</h4>
+  <p>Membandingkan angka tabel pabrikan yang berbeda basis ΔT (misal ΔT = 30 K vs ΔT = 50 K) seolah-olah keduanya sama.</p>
   </details>
+
   <details>
-  <summary><h3>D. Analisis Biaya Siklus Hidup dan Ruang Selungkup Cu vs Al</h3></summary>
-  <p><strong>Catatan:</strong> Membandingkan kelayakan ekonomi dan dimensi fisik antara dua material busbar.</p>
+  <summary><h3>D. Konfigurasi busbar paralel berjarak dan faktor efisiensi susunan</h3></summary>
+  <p><strong>Catatan:</strong> Strategi membagi arus tinggi ke beberapa batang tipis sejajar dibandingkan satu batang tebal.</p>
   <p><strong>Brief:</strong></p>
-  <h4>Tujuan</h4><p>Pembaca mampu menyusun perbandingan kuantitatif antara biaya awal material, biaya selungkup lebih besar, rugi energi, dan berat angkut untuk E-Cu dan E-Al.</p>
+  <h4>Tujuan</h4>
+  <p>Mampu menghitung ampacity total untuk konfigurasi 2, 3, atau 4 batang paralel per fasa dengan mempertimbangkan celah udara standar.</p>
   <h4>Poin bahasan</h4>
   <ul>
-    <li>Perbedaan harga per kilogram tembaga vs aluminium dan pengaruh fluktuasi komoditas.</li>
-    <li>Penambahan volume selungkup panel (width/depth) akibat penampang aluminium yang lebih lebar.</li>
-    <li>Pengaruh penghematan bobot struktur rangka dan ongkos instalasi menggunakan aluminium pada feeder panjang.</li>
-    <li>Kesesuaian ukuran terminal pemutus MCCB/ACB yang umumnya dioptimalkan untuk dimensi tembaga.</li>
-    <li>Matriks perbandingan keandalan jangka panjang dan kemudahan pemeliharaan gedung.</li>
+    <li>Rekomendasi celah udara antar-batang sama dengan tebal batang (s = d)</li>
+    <li>Alasan dua batang 100×10 lebih besar ampacity-nya dibanding satu batang 100×20</li>
+    <li>Penurunan efisiensi marginal pada batang ke-3 dan ke-4 akibat efek kedekatan</li>
+    <li>Pengaruh susunan berjarak terhadap nilai reaktansi induktif panel</li>
+    <li>Sumber: DIN 43671 dan IEC 61439-1</li>
   </ul>
-  <h4>Definisi &amp; notasi</h4><p>TCO = Total Cost of Ownership (biaya modal awal + biaya instalasi + rugi energi selama masa pakai).</p>
-  <h4>Rumus &amp; prosedur</h4><p>Metode perbandingan: (1) hitung panjang total busbar dan kebutuhan massa E-Cu vs E-Al untuk kapasitas arus sama, (2) kalikan harga per kg saat ini, (3) tambahkan biaya pelat bimetallik/pelapisan dan selungkup lebih besar untuk E-Al, (4) evaluasi kemudahan pemasangan pada terminal ACB/MCCB.</p>
-  <h4>Contoh &amp; latihan</h4><p>Contoh: Pada MDP 1600 A dengan panjang busbar total 18 m, desain E-Al lebih ringan sekitar 40% tetapi memerlukan tambahan lebar selungkup 150 mm dan set adaptor bimetallik pada setiap feeder. Latihan: Susun matriks keputusan berbobot (biaya material 35%, ruang panel 25%, berat 15%, kemudahan terminasi 25%) untuk memilih antara E-Cu dan E-Al pada ruang trafo sempit.</p>
-  <h4>Batas Cakupan</h4><p>Tidak membahas peramalan harga pasar komoditas logam global atau strategi kontrak pembelian.</p>
-  <h4>Keterkaitan</h4><p>Memadukan parameter fisika dan korosi Subbab 5.A–5.C ke dalam keputusan teknik nyata. Sumber: DIN 43671 (E-Cu); DIN 43670 (E-Al).</p>
-  <h4>Kesalahan umum</h4><p>Memilih aluminium hanya karena harga per kilogram jauh lebih murah tanpa menghitung biaya penambahan lebar kabinet dan aksesori bimetallik.</p>
+  <h4>Definisi &amp; notasi</h4>
+  <p>s ialah jarak bersih antar-permukaan batang sejajar (mm); d ialah tebal satu batang (mm); n adalah jumlah batang paralel per fasa.</p>
+  <h4>Rumus &amp; prosedur</h4>
+  <p>Jangan mengalikan rating satu batang secara linier dengan n. Gunakan rasio tabel teruji atau faktor efisiensi tipikal (misal 2 batang ≈ 1,75× hingga 1,85× rating tunggal; 3 batang ≈ 2,3× hingga 2,5×) pada s = d, akibat interaksi radiasi dan efek kedekatan AC.</p>
+  <h4>Contoh &amp; latihan</h4>
+  <p>Contoh: Satu batang tembaga 100 × 10 mm² vertikal mampu menyalurkan ~1.810 A (ΔT = 30 K). Dengan dua batang sejajar berjarak 10 mm (2×100×10 mm²), kapasitas tidak menjadi 3.620 A melainkan sekitar 3.100–3.250 A pada AC 50 Hz. Latihan: Mengapa tiga batang 80×10 lebih efisien secara massa daripada dua batang 80×15 pada sistem AC 50 Hz?</p>
+  <h4>Batas Cakupan</h4>
+  <p>Optimalisasi distribusi arus antar-batang menggunakan penghantar kanal-C dibahas di Bab 6 Subbab D.</p>
+  <h4>Keterkaitan</h4>
+  <p>Mengantarkan pembahasan kuantitatif tentang efek kulit dan kedekatan pada Bab 6.</p>
+  <h4>Kesalahan umum</h4>
+  <p>Menumpuk dua batang busbar paralel saling menempel rapat tanpa celah udara sehingga panas terperangkap di sisi dalam.</p>
   </details>
+
   <details>
-  <summary><h3>E. Kriteria Pemilihan Material Busbar untuk MDP dan SDP</h3></summary>
-  <p><strong>Catatan:</strong> Merumuskan kaidah pemilihan E-Cu atau E-Al berbasis kondisi spesifik gedung.</p>
+  <summary><h3>E. Perhitungan dimensi busbar netral terhadap harmonisa ke-3 dan arus tak seimbang</h3></summary>
+  <p><strong>Catatan:</strong> Penentuan ukuran penghantar netral pada gedung modern yang didominasi beban non-linier LED, komputer, dan VFD.</p>
   <p><strong>Brief:</strong></p>
-  <h4>Tujuan</h4><p>Pembaca mampu menetapkan keputusan material busbar MDP/SDP secara terdokumentasi dengan mempertimbangkan arus rating, ukuran ruang panel, dan lingkungan.</p>
+  <h4>Tujuan</h4>
+  <p>Mampu menentukan kapan busbar netral (N) cukup 50% penampang fasa, wajib 100%, atau bahkan melebihi 100% akibat arus harmonisa triplen.</p>
   <h4>Poin bahasan</h4>
   <ul>
-    <li>Alasan E-Cu mendominasi panel MDP/SDP gedung bertingkat di Indonesia (ruang terbatas, terminasi kompak, keandalan sambungan).</li>
-    <li>Kondisi ideal penggunaan E-Al (rating sangat besar di luar ruang sempit, anggaran ketat, busway/riser panjang).</li>
-    <li>Opsi hibrida: busbar utama E-Cu dengan kabel feeder distribusi aluminium berlug bimetallik.</li>
-    <li>Verifikasi ketersediaan sertifikat komposisi kimia/konduktivitas dari pemasok batang busbar.</li>
-    <li>Standar acuan mutu bahan: E-Cu F30 (DIN 43671) dan E-AlMgSi0.5 / 6101 (DIN 43670).</li>
+    <li>Penjumlahan sefasa arus harmonisa orde 3, 9, 15 (triplen) pada penghantar netral</li>
+    <li>Batas klasik 50% penampang fasa hanya valid untuk beban linier seimbang</li>
+    <li>Kebutuhan busbar N 100% hingga 150% pada gedung IT, perkantoran LED, dan data center</li>
+    <li>Pertimbangan proteksi arus lebih pada penghantar netral (breaker 4P)</li>
+    <li>Sumber: IEC 60364-5-52 Annex E tentang faktor reduksi harmonisa</li>
   </ul>
-  <h4>Definisi &amp; notasi</h4><p>E-Cu F30 = tembaga elektrolitik dengan kuat tarik minimum sekitar 300 MPa (setengah keras); E-AlMgSi0.5 = paduan aluminium konduktor listrik standar (6101).</p>
-  <h4>Rumus &amp; prosedur</h4><p>Alur keputusan pemilihan: (1) periksa keterbatasan lebar/kedalaman ruang listrik, (2) evaluasi ketersediaan tenaga kerja berkeahlian sambungan bimetallik, (3) verifikasi sertifikat konduktivitas pemasok, (4) dokumentasikan spesifikasi lengkap (misalnya Cu-ETP 99,9% purity, &sigma; &ge; 57 MS/m) pada gambar fabrikasi.</p>
-  <h4>Contoh &amp; latihan</h4><p>Contoh: SDP lantai gedung apartemen berlokasi di shaft kecil 800&times;600 mm menetapkan E-Cu berpelapis timah untuk menjaga jarak bebas IEC 61439-1 sekaligus menekan ukuran kabinet. Latihan: Buat rekomendasi material lengkap dengan 3 alasan teknis untuk (a) LVMDP rumah sakit 2500 A dan (b) panel distribusi sementara proyek luar ruangan.</p>
-  <h4>Batas Cakupan</h4><p>Tidak membahas standar pembuatan busduct/busway prefab ber selungkup logam (IEC 61439-6).</p>
-  <h4>Keterkaitan</h4><p>Menutup Bab 5 dan mengalirkan data material menuju kalkulasi ukuran arus kontinu di Bab 6. Sumber: DIN 43671 (E-Cu); DIN 43670 (E-Al).</p>
-  <h4>Kesalahan umum</h4><p>Membeli batang tembaga tanpa sertifikat kemurnian sehingga konduktivitas aktual jauh di bawah 58 MS/m dan memicu panas berlebih.</p>
+  <h4>Definisi &amp; notasi</h4>
+  <p>THDi adalah distorsi harmonisa arus total (%); Ih3 ialah persentase arus harmonisa orde ke-3 terhadap arus fundamental I1; I_N = 3 × I_h3 (untuk beban non-linier seimbang penuh tiga fasa akibat penjumlahan sefasa harmonisa triplen).</p>
+  <h4>Rumus &amp; prosedur</h4>
+  <p>Jika persentase harmonisa ke-3 diketahui, hitung arus netral teoretis I_N ≈ 3 × I_h3. Bila I_N mendekati atau melampaui arus fasa I_L (terjadi saat I_h3 > 33%), wajibkan ukuran busbar netral minimal 100% atau sesuaikan hingga 1,45× beban fasa.</p>
+  <h4>Contoh &amp; latihan</h4>
+  <p>Contoh: Pada SDP lantai kantor dengan dominasi catu daya switching (SMPS) dan lampu LED, arus fasa I_L = 400 A dengan kandungan harmonisa ke-3 sebesar 40% (160 A per fasa). Karena ketiga harmonisa ke-3 sefasa, arus pada busbar netral menjadi I_N = 3 × 160 = 480 A (lebih besar dari arus fasa!). Latihan: Tentukan ukuran busbar N untuk beban 600 A dengan I_h3 = 20%.</p>
+  <h4>Batas Cakupan</h4>
+  <p>Mitigasi harmonisa memakai filter aktif (AHF) dibahas di bidang Sistem Tenaga dan Kualitas Daya.</p>
+  <h4>Keterkaitan</h4>
+  <p>Menghubungkan ukuran busbar Bab 5 dengan pengukuran True-RMS di Bab 13 Subbab D.</p>
+  <h4>Kesalahan umum</h4>
+  <p>Memasang busbar netral ukuran setengah (50%) di gedung perkantoran modern hanya karena kebiasaan desain beban motor simetris masa lalu.</p>
+  </details>
+
+  <details>
+  <summary><h3>F. Tabel acuan dimensi busbar tembaga-aluminium untuk desain cepat</h3></summary>
+  <p><strong>Catatan:</strong> Ringkasan verifikasi awal pemilihan penampang busbar standar dari arus 250 A hingga 2.500 A.</p>
+  <p><strong>Brief:</strong></p>
+  <h4>Tujuan</h4>
+  <p>Mampu melakukan estimasi awal ukuran batang busbar tembaga atau aluminium untuk proyek MDP/SDP sebelum verifikasi termal penuh.</p>
+  <h4>Poin bahasan</h4>
+  <ul>
+    <li>Korelasi rapat arus tipikal panel tertutup (1,2–1,8 A/mm² untuk Cu-ETP)</li>
+    <li>Pemilihan profil 30×5, 40×10, 60×10, 80×10, dan 2×100×10 mm²</li>
+    <li>Verifikasi cepat rasio penampang ekuivalen aluminium terhadap tembaga</li>
+    <li>Penggunaan faktor keamanan untuk ekspansi beban masa depan 20%</li>
+    <li>Sumber: DIN 43671 dan Copper Development Association (data ΔT = 35 K)</li>
+  </ul>
+  <h4>Definisi &amp; notasi</h4>
+  <p>A_est adalah perkiraan luas penampang minimum awal (mm²); J_desain ialah rapat arus target desain di dalam panel tertutup (A/mm²).</p>
+  <h4>Rumus &amp; prosedur</h4>
+  <p>Hitung A_est = I_desain / J_desain (dengan J_desain ≈ 1,5 A/mm² untuk tembaga tertutup). Bulatkan ke ukuran batang standar yang tersedia di pasaran lalu verifikasi ulang faktor suhu, efek kulit, dan ketahanan hubung singkat.</p>
+  <h4>Contoh &amp; latihan</h4>
+  <p>Contoh: Untuk MDP 1.600 A dengan cadangan pertumbuhan 10% (I_desain = 1.760 A), A_est = 1.760 / 1,5 = 1.173 mm². Pilihan standar terdekat ialah dua batang sejajar 60×10 mm² (1.200 mm²) atau satu batang lebar 100×10 mm² bila suhu ruang rendah dan bersirkulasi baik. Latihan: Tentukan opsi ukuran busbar tembaga untuk SDP 630 A.</p>
+  <h4>Batas Cakupan</h4>
+  <p>Tabel estimasi cepat tidak menggantikan verifikasi tipe kenaikan suhu IEC 61439-1 klausul 10.10 untuk panel berarus tinggi.</p>
+  <h4>Keterkaitan</h4>
+  <p>Merangkum seluruh kaidah ukuran busbar Bab 5 dan menyiapkan masukan geometri ke Bab 6.</p>
+  <h4>Kesalahan umum</h4>
+  <p>Memilih ukuran busbar tepat pada batas katalog terpanas tanpa menyisakan ruang untuk kenaikan beban gedung di kemudian hari.</p>
   </details>
 </details>
 
 <details>
-<summary><h2>Bab 6: Busbar Sizing: Kapasitas Hantar Arus Menurut DIN 43671 dan DIN 43670</h2></summary>
-<p><strong>Catatan:</strong> Membahas prinsip keseimbangan termal, pembacaan tabel dasar DIN 43671 (tembaga) dan DIN 43670 (aluminium), koreksi suhu ambien dan kenaikan suhu, serta kepadatan arus acuan.</p>
+<summary><h2>Bab 6: Efek Elektromagnetik: Efek Kulit dan Efek Kedekatan pada Busbar AC</h2></summary>
+<p><strong>Catatan:</strong> Bab ini mengulas mengapa distribusi arus bolak-balik 50 Hz pada batang logam tebal tidak merata, memicu peningkatan resistansi efektif AC serta pemanasan tidak simetris pada sistem paralel.</p>
+
   <details>
-  <summary><h3>A. Keseimbangan Termal Kondisi Tunak: Rugi Joule vs Konveksi dan Radiasi</h3></summary>
-  <p><strong>Catatan:</strong> Memahami dasar fisika penentuan kapasitas hantar arus busbar kontinu.</p>
+  <summary><h3>A. Kedalaman kulit (skin depth) tembaga dan aluminium pada frekuensi 50 Hz</h3></summary>
+  <p><strong>Catatan:</strong> Kuantifikasi fenomena konsentrasi arus menuju permukaan konduktor pada frekuensi jaringan.</p>
   <p><strong>Brief:</strong></p>
-  <h4>Tujuan</h4><p>Pembaca mampu menuliskan dan menafsirkan persamaan keseimbangan panas busbar pada kondisi tunak antara panas internal I&sup2;R_ac dengan pelepasan panas konveksi dan radiasi.</p>
+  <h4>Tujuan</h4>
+  <p>Mampu menghitung skin depth (δ) tembaga dan aluminium pada suhu operasi serta menilai batas ketebalan ekonomis batang.</p>
   <h4>Poin bahasan</h4>
   <ul>
-    <li>Pembangkitan panas internal Joule: P_loss = I&sup2; &times; R_ac per satuan panjang batang.</li>
-    <li>Kenaikan resistansi akibat suhu kerja: R_dc(T_c) = R_dc,20 [1 + &alpha;(T_c &minus; 20)].</li>
-    <li>Mekanisme pelepasan panas melalui konveksi alami udara sekitar (sebanding dengan selisih suhu pangkat 1,25).</li>
-    <li>Mekanisme pelepasan panas melalui radiasi termal Stefan-Boltzmann bergantung pada emisivitas permukaan (&epsilon;).</li>
-    <li>Dampak penempatan busbar di dalam selungkup tertutup yang membatasi pertukaran udara konveksi.</li>
+    <li>Hukum induksi Faraday yang menimbulkan arus pusar penolak arus di inti batang</li>
+    <li>Rumus kedalaman kulit δ terhadap resistivitas suhu kerja dan frekuensi</li>
+    <li>Perbandingan δ tembaga (~10,5 mm pada 85 °C) dan aluminium (~13,5 mm)</li>
+    <li>Konsekuensi ketebalan batang > 15 mm yang menciptakan zona mati elektromagnetik</li>
+    <li>Sumber: prinsip elektromagnetika teknik & model DIN 43671</li>
   </ul>
-  <h4>Definisi &amp; notasi</h4><p>P_loss = rugi daya per meter (W/m); R_ac = resistansi AC pada suhu kerja (&Omega;/m); &alpha; = koefisien suhu resistansi (Cu &approx; 0,00393 /K); &sigma;_SB = konstanta Stefan-Boltzmann (5,67&times;10&minus;&sup8; W/(m&sup2;&middot;K&sup4;)); &epsilon; = emisivitas permukaan.</p>
-  <h4>Rumus &amp; prosedur</h4><p>Persamaan keseimbangan tunak: I&sup2; [R_dc,20 (1 + &alpha;(T_c &minus; 20)) &middot; k_s &middot; k_p] = W_conv + W_rad. Prosedur: (1) tetapkan suhu ambien desain T_a dan batas suhu busbar T_c, (2) hitung R_ac termasuk faktor kulit k_s dan kedekatan k_p, (3) evaluasi permukaan aktif pelepas panas S_eff, (4) selesaikan arus maksimum I sehingga panas masuk sama dengan panas keluar.</p>
-  <h4>Contoh &amp; latihan</h4><p>Contoh: Dua batang tembaga identik 50&times;10 mm membawa 800 A; batang yang dicat hitam/berselongsong dengan emisivitas tinggi (&epsilon; &approx; 0,9) mampu memancarkan energi radiasi lebih besar dibanding batang mengilap (&epsilon; &approx; 0,15), sehingga suhu operasinya lebih rendah. Latihan: Hitung peningkatan rugi daya Joule ketika suhu busbar tembaga naik dari 20 &deg;C ke 85 &deg;C pada arus tetap 1000 A.</p>
-  <h4>Batas Cakupan</h4><p>Tidak membahas simulasi dinamika fluida komputasional (CFD) tiga dimensi di dalam ruang panel.</p>
-  <h4>Keterkaitan</h4><p>Menghubungkan sifat material Bab 5 dengan tabel praktis DIN 43671 pada Subbab 6.B. Sumber: DIN 43671; Rittal Technical Information (35/65 °C).</p>
-  <h4>Kesalahan umum</h4><p>Menganggap kapasitas hantar arus busbar sebagai angka tetap tanpa memperhitungkan suhu lingkungan, ventilasi, dan kondisi permukaan.</p>
+  <h4>Definisi &amp; notasi</h4>
+  <p>δ (skin depth) adalah jarak dari permukaan konduktor tempat rapat arus turun menjadi 1/e (~36,8%) dari nilai di permukaan (m); μ₀ = 4π × 10⁻⁷ H/m; μr ≈ 1 untuk Cu dan Al.</p>
+  <h4>Rumus &amp; prosedur</h4>
+  <p>Gunakan persamaan δ = √[ρ(Tc) / (π × f × μ₀ × μr)]. Substitusi ρ(Tc) pada suhu operasi sebenarnya (bukan 20 °C), karena kenaikan suhu memperbesar δ sedikit tetapi tetap menaikkan resistansi total.</p>
+  <h4>Contoh &amp; latihan</h4>
+  <p>Contoh: Untuk tembaga Cu-ETP pada 85 °C (ρ ≈ 2,16 × 10⁻⁸ Ω·m) pada f = 50 Hz, diperoleh δ = √[2,16×10⁻⁸ / (π × 50 × 4π×10⁻⁷)] ≈ 0,01046 m = 10,5 mm. Pada 20 °C nilai δ sekitar 9,3 mm. Latihan: Hitung kedalaman kulit tembaga pada harmonisa ke-5 (250 Hz) dan jelaskan implikasinya bagi busbar tebal.</p>
+  <h4>Batas Cakupan</h4>
+  <p>Tidak membahas efek kulit frekuensi tinggi radio (MHz/GHz) untuk jalur transmisi PCB RF.</p>
+  <h4>Keterkaitan</h4>
+  <p>Melanjutkan pemodelan resistansi dari Bab 4 dan menjadi masukan faktor k_s di Subbab B.</p>
+  <h4>Kesalahan umum</h4>
+  <p>Memasang satu batang tembaga masif tebal 25 mm dengan asumsi seluruh penampangnya aktif mengalirkan arus 50 Hz secara merata.</p>
   </details>
+
   <details>
-  <summary><h3>B. Pembacaan Tabel Dasar DIN 43671 (E-Cu) dan DIN 43670 (E-Al)</h3></summary>
-  <p><strong>Catatan:</strong> Menggunakan tabel referensi arus dasar sebagai titik awal perancangan busbar.</p>
+  <summary><h3>B. Rasio resistansi AC terhadap DC (Rac/Rdc) pada penampang persegi panjang</h3></summary>
+  <p><strong>Catatan:</strong> Penilaian peningkatan rugi panas AC akibat ketidakseragaman rapat arus pada profil pipih.</p>
   <p><strong>Brief:</strong></p>
-  <h4>Tujuan</h4><p>Pembaca mampu membaca arus kontinu dasar batang persegi panjang E-Cu menurut DIN 43671 dan E-Al menurut DIN 43670 pada kondisi acuan standar.</p>
+  <h4>Tujuan</h4>
+  <p>Mampu mengestimasi faktor efek kulit (k_s = R_ac / R_dc) untuk memilih rasio lebar terhadap tebal busbar.</p>
   <h4>Poin bahasan</h4>
   <ul>
-    <li>Kondisi acuan standar DIN 43671: suhu udara sekitar 35 &deg;C, suhu rata-rata busbar 65 &deg;C (&Delta;T = 30 K), udara diam, posisi sisi lebar vertikal.</li>
-    <li>Nilai emisivitas asumsi pada tabel dasar DIN 43671 (&epsilon; = 0,4 untuk tembaga teroksidasi wajar).</li>
-    <li>Contoh benchmark industri: E-Cu 30&times;10 mm memiliki I_N65 = 573 A pada 35/65 &deg;C (DIN 43671).</li>
-    <li>Perbandingan rasio kapasitas DIN 43670 (aluminium) terhadap DIN 43671 (tembaga) pada dimensi penampang sama.</li>
-    <li>Keterbatasan pembacaan tabel langsung saat busbar dipasang di dalam panel tertutup berderajat IP tinggi.</li>
+    <li>Pengaruh geometri rasio aspek lebar/tebal (b/d) terhadap nilai k_s</li>
+    <li>Mengapa profil pipih lebar (100×10 mm) memiliki k_s lebih kecil daripada batang bujur sangkar</li>
+    <li>Kenaikan kerugian daya nyata P_ac = k_s × I² × R_dc</li>
+    <li>Penerapan kurva koreksi empiris untuk batang paralel tunggal dan ganda</li>
+    <li>Sumber: model termal DIN 43671 dan publikasi Copper Development Association</li>
   </ul>
-  <h4>Definisi &amp; notasi</h4><p>I_N65 = arus kontinu dasar pada T_a = 35 &deg;C dan T_c = 65 &deg;C (A); &Delta;T = T_c &minus; T_a (K); E-Cu = tembaga elektrolitik; E-Al = aluminium konduktor.</p>
-  <h4>Rumus &amp; prosedur</h4><p>Prosedur pemakaian tabel: (1) tentukan arus beban rencana I_B setelah faktor ekspansi, (2) pilih ukuran batang persegi panjang standar (tebal 5 mm atau 10 mm; lebar 20–120 mm), (3) baca I_N65 pada DIN 43671/43670, (4) siapkan nilai ini untuk dikalikan faktor koreksi suhu, orientasi, dan susunan paralel di subbab berikutnya.</p>
-  <h4>Contoh &amp; latihan</h4><p>Contoh: Pada acuan Rittal/DIN 43671, batang E-Cu 30&times;10 mm mempunyai arus dasar I_N65 = 573 A. Untuk busbar telanjang dengan suhu ambien 35 &deg;C dan target 85 &deg;C, faktor k_2 = 1,29 dan koreksi emisivitas +8% memberikan I_N85 = 573 &times; 1,29 &times; 1,08 &approx; 798 A (&approx; 800 A). Latihan: Bandingkan kapasitas batang E-Cu 40&times;5 mm dan 40&times;10 mm serta jelaskan mengapa menggandakan tebal tidak menggandakan arus.</p>
-  <h4>Batas Cakupan</h4><p>Tidak mengutip ulang tabel pabrik lengkap untuk semua merek busbar khusus beralur (Flat-PLS).</p>
-  <h4>Keterkaitan</h4><p>Menerjemahkan persamaan termal Subbab 6.A menjadi prosedur desain praktis menuju koreksi &Delta;T di Subbab 6.C. Sumber: DIN 43671; Rittal Technical Information (35/65 °C).</p>
-  <h4>Kesalahan umum</h4><p>Memakai langsung angka arus tabel ruang terbuka (open air) untuk busbar di dalam panel IP54 tanpa faktor derating.</p>
+  <h4>Definisi &amp; notasi</h4>
+  <p>k_s adalah faktor efek kulit tanpa satuan (k_s ≥ 1); R_ac = k_s × k_p × R_dc adalah resistansi efektif bolak-balik (Ω/m).</p>
+  <h4>Rumus &amp; prosedur</h4>
+  <p>Hitung parameter dimensi p = √(f × b × d / ρ_20) atau gunakan grafik kurva k_s terhadap √(A × f) untuk profil persegi panjang. Pilih ketebalan d ≤ 10 mm untuk tembaga 50 Hz agar k_s tetap moderat (sekitar 1,05–1,20).</p>
+  <h4>Contoh &amp; latihan</h4>
+  <p>Contoh: Batang tembaga bujur sangkar 30 × 30 mm² (A = 900 mm²) pada 50 Hz mengalami peningkatan resistansi AC lebih tinggi dibanding batang pipih 90 × 10 mm² yang luasnya sama persis, karena jarak inti ke permukaan jauh lebih besar pada profil bujur sangkar. Latihan: Evaluasi dua opsi penampang 1.200 mm² antara 120×10 mm dan 60×20 mm.</p>
+  <h4>Batas Cakupan</h4>
+  <p>Perhitungan integral fungsi Bessel presisi penuh berada di luar kebutuhan desain panel praktis.</p>
+  <h4>Keterkaitan</h4>
+  <p>Menggabungkan temuan δ dari Subbab A dengan faktor kedekatan k_p pada Subbab C.</p>
+  <h4>Kesalahan umum</h4>
+  <p>Menggunakan rumus rugi daya DC tanpa faktor k_s ketika mengestimasi pemanasan busbar MDP berarus di atas 2.000 A.</p>
   </details>
+
   <details>
-  <summary><h3>C. Faktor Koreksi Kenaikan Suhu (&Delta;T = 30 K, 35 K, dan 50 K)</h3></summary>
-  <p><strong>Catatan:</strong> Menyesuaikan kapasitas arus busbar terhadap batas suhu terminal perangkat di panel.</p>
+  <summary><h3>C. Efek kedekatan (proximity effect) antar-fasa dan antar-laminasi paralel</h3></summary>
+  <p><strong>Catatan:</strong> Interaksi medan magnet antar-konduktor berdekatan yang menggeser arus ke tepi terluar susunan.</p>
   <p><strong>Brief:</strong></p>
-  <h4>Tujuan</h4><p>Pembaca mampu memilih nilai kenaikan suhu (&Delta;T) yang diizinkan dan menerapkan faktor koreksi k_2 agar tidak melampaui batas termal isolator dan terminal breaker.</p>
+  <h4>Tujuan</h4>
+  <p>Mampu menjelaskan pengaruh jarak antar-fasa dan susunan paralel terhadap faktor kedekatan (k_p) serta ketidakmerataan arus.</p>
   <h4>Poin bahasan</h4>
   <ul>
-    <li>Pilihan patokan kenaikan suhu umum: &Delta;T = 30 K (65 &deg;C pada T_a 35 &deg;C), &Delta;T = 35 K (70 &deg;C pada T_a 35 &deg;C), dan &Delta;T = 50 K (85 &deg;C pada T_a 35 &deg;C).</li>
-    <li>Pendekatan empiris pengaruh &Delta;T: I_max sebanding dengan A^0,62 &times; &Delta;T^0,5 (DIN 43671/43670).</li>
-    <li>Aturan batas penentu: suhu kerja busbar tidak boleh melebihi batas suhu kontinu terendah dari komponen terhubung (terminal MCCB, isolasi kabel keluar, isolator).</li>
-    <li>Mengapa desain aman menyarankan batas maksimum suhu busbar sekitar 85 &deg;C (batas termal reserva).</li>
-    <li>Dampak suhu 90–105 &deg;C terhadap penuaan isolasi PVC kabel yang terhubung langsung ke busbar.</li>
+    <li>Medan magnet dari fasa tetangga yang menembus batang penghantar dan memicu arus pusar</li>
+    <li>Peningkatan nilai k_p saat jarak antar-fasa dipersempit</li>
+    <li>Fenomena pemusatan arus di batang paling luar pada susunan 3 atau 4 laminasi sejajar</li>
+    <li>Pengaruh susunan fasa L1-L2-L3 berjejer terhadap perbedaan induktansi tiap fasa</li>
+    <li>Sumber: DIN 43671 dan IEC 60865-1</li>
   </ul>
-  <h4>Definisi &amp; notasi</h4><p>&Delta;T = kenaikan suhu konduktor di atas udara sekitar dalam selungkup (K atau &deg;C); k_2 = faktor koreksi suhu dari DIN 43671; T_limit = batas suhu komponen terhubung (&deg;C).</p>
-  <h4>Rumus &amp; prosedur</h4><p>Prosedur penentuan &Delta;T desain: (1) identifikasi batas suhu kontinu terendah dari perangkat (misalnya isolasi kabel PVC 70 &deg;C atau terminal ACB), (2) kurangi dengan suhu udara dalam panel T_a,internal, (3) cari faktor k_2 yang sesuai di grafik DIN 43671, (4) hitung I_koreksi = I_N65 &times; k_2.</p>
-  <h4>Contoh &amp; latihan</h4><p>Contoh: Jika busbar E-Cu 30&times;10 mm (I_N65 = 573 A) diizinkan naik hingga 75 &deg;C pada udara sekitar 40 &deg;C (&Delta;T = 35 K), dengan pendekatan akar rasio kenaikan suhu diperoleh skala &radic;(35/30) &approx; 1,08 sehingga kapasitas teoritis &approx; 619 A (wajib verifikasi terhadap tabel k_2 resmi). Latihan: Jelaskan mengapa kenaikan suhu &Delta;T = 50 K tidak boleh digunakan bila kabel keluar PVC berbatas 70 &deg;C diterminasi langsung ke busbar tanpa adaptor.</p>
-  <h4>Batas Cakupan</h4><p>Tidak membahas metode uji lab termokopel pada verifikasi IEC 61439-1 (dibahas di Bab 16 dan 19).</p>
-  <h4>Keterkaitan</h4><p>Melanjutkan pembacaan I_N65 dari Subbab 6.B dan berpasangan dengan derating suhu ambien Subbab 6.D. Sumber: DIN 43671; Rittal Technical Information (35/65 °C).</p>
-  <h4>Kesalahan umum</h4><p>Memaksimalkan arus busbar pada &Delta;T = 50 K demi menghemat tembaga tanpa memeriksa apakah terminal MCCB atau kabel PVC sanggup menahan 90 &deg;C.</p>
+  <h4>Definisi &amp; notasi</h4>
+  <p>k_p (proximity factor) adalah rasio kenaikan resistansi AC akibat induksi medan magnet penghantar tetangga (k_p ≥ 1); a adalah jarak sumbu-ke-sumbu antar-fasa (mm).</p>
+  <h4>Rumus &amp; prosedur</h4>
+  <p>Kurangi dampak k_p dengan menjaga jarak antar-fasa seimbang dan sesuai syarat clearance/elektrodinamik. Pada susunan multi-batang, tempatkan celah bersih s = d antar-batang dan pertimbangkan konfigurasi interleaved (L1-L2-L3-L1-L2-L3) untuk arus sangat besar.</p>
+  <h4>Contoh &amp; latihan</h4>
+  <p>Contoh: Pada busbar 4 × (100×10 mm²) per fasa yang dipasang berjejer rapat, batang paling luar dapat membawa ~35% arus masing-masing sedangkan dua batang tengah hanya ~15% masing-masing, mengakibatkan tepi luar jauh lebih panas. Latihan: Jelaskan perbedaan k_p saat jarak antar-fasa dinaikkan dari 60 mm ke 120 mm.</p>
+  <h4>Batas Cakupan</h4>
+  <p>Tidak mencakup analisis crosstalk sinyal data berkecepatan tinggi.</p>
+  <h4>Keterkaitan</h4>
+  <p>Menjadi alasan teknis di balik penggunaan profil kanal-C pada Subbab D.</p>
+  <h4>Kesalahan umum</h4>
+  <p>Mendesain panel sempit dengan merapatkan jarak antar-fasa demi menghemat ukuran lemari baja tanpa memperhitungkan lonjakan rugi AC dan gaya gangguan.</p>
   </details>
+
   <details>
-  <summary><h3>D. Faktor Koreksi Suhu Ambien Panel (35 &deg;C hingga 60 &deg;C)</h3></summary>
-  <p><strong>Catatan:</strong> Menerapkan derating pada panel yang dipasang di ruang panas tropis atau tanpa pendingin.</p>
+  <summary><h3>D. Optimasi susunan berlapis dan penggunaan kanal-C untuk arus di atas 2500 A</h3></summary>
+  <p><strong>Catatan:</strong> Solusi geometri berongga untuk menekan efek kulit dan meningkatkan kekakuan mekanis.</p>
   <p><strong>Brief:</strong></p>
-  <h4>Tujuan</h4><p>Pembaca mampu menghitung faktor derating suhu ambien untuk ruang panel listrik di Indonesia (40–55 &deg;C di dalam kabinet) dan memperbesar ukuran busbar sesuai kebutuhan.</p>
+  <h4>Tujuan</h4>
+  <p>Mampu membandingkan performa busbar pipih berlapis, susunan kotak (box), dan profil kanal-C ganda pada panel utama berarus besar.</p>
   <h4>Poin bahasan</h4>
   <ul>
-    <li>Perbedaan suhu udara ruangan luar panel (T_amb,ruang) dengan suhu udara internal di dalam kabinet panel (T_amb,panel).</li>
-    <li>Penggunaan referensi suhu ambien acuan 40 &deg;C pada berbagai panduan praktis industri (faktor 1,00).</li>
-    <li>Contoh nilai derating acuan terhadap basis 40 &deg;C: 30 &deg;C (&approx; 1,07), 35 &deg;C (&approx; 1,03), 45 &deg;C (&approx; 0,97), 50 &deg;C (&approx; 0,93), 60 &deg;C (&approx; 0,85).</li>
-    <li>Skenario ruang trafo sempit tanpa AC atau panel outdoor terkena radiasi matahari langsung di iklim tropis.</li>
-    <li>Pengaruh ketinggian pemasangan (altitude &gt; 2000 m) terhadap kerapatan udara dan pendinginan konveksi.</li>
+    <li>Distribusi arus merata pada penampang kotak/kanal karena logam berada di keliling luar</li>
+    <li>Keunggulan momen inersia tinggi profil kanal-C terhadap gaya hubung singkat</li>
+    <li>Efek cerobong pendinginan alami di dalam ruang rongga kanal</li>
+    <li>Pertimbangan pemasangan baut cabang dan aksesori klaim khusus</li>
+    <li>Sumber: IEC 61439-2 dan katalog sistem busbar daya</li>
   </ul>
-  <h4>Definisi &amp; notasi</h4><p>T_amb,panel = suhu udara di dalam kompartemen busbar (&deg;C); k_T = faktor koreksi suhu ambien; T_max = suhu maksimum yang diizinkan (&deg;C).</p>
-  <h4>Rumus &amp; prosedur</h4><p>Rumus pendekatan faktor suhu untuk batas T_max tetap: k_T = &radic;[(T_max &minus; T_baru) / (T_max &minus; T_acuan)]. Prosedur: (1) tetapkan suhu ruang terburuk musim panas/siang hari, (2) tambahkan perkiraan kenaikan suhu internal kabinet (umumnya +10 hingga +15 K untuk panel tertutup), (3) hitung k_T, (4) bagi arus beban dengan k_T untuk mencari kapasitas nominal minimum busbar.</p>
-  <h4>Contoh &amp; latihan</h4><p>Contoh: MDP direncanakan pada beban 1200 A di dalam ruang trafo tidak ber-AC sehingga suhu udara internal busbar mencapai 50 &deg;C (T_max = 85 &deg;C, acuan 40 &deg;C). Faktor k_T = &radic;[(85&minus;50)/(85&minus;40)] = &radic;(35/45) &approx; 0,88. Busbar wajib memiliki rating dasar minimal 1200 / 0,88 &approx; 1364 A. Latihan: Hitung kapasitas minimum yang diperlukan untuk beban SDP 600 A bila suhu internal kabinet outdoor mencapai 55 &deg;C.</p>
-  <h4>Batas Cakupan</h4><p>Tidak membahas perancangan sistem tata udara (HVAC) gedung untuk ruang panel.</p>
-  <h4>Keterkaitan</h4><p>Menyempurnakan faktor koreksi dari Subbab 6.C dan menjadi masukan penting bagi Bab 16 (ventilasi panel). Sumber: DIN 43671; Rittal Technical Information (35/65 °C).</p>
-  <h4>Kesalahan umum</h4><p>Memakai suhu ruang kerja ber-AC (25 &deg;C) sebagai suhu ambien busbar padahal udara di dalam kompartemen tertutup dapat mencapai 45–50 &deg;C.</p>
+  <h4>Definisi &amp; notasi</h4>
+  <p>Profil kanal-C ganda membentuk geometri mendekati tabung persegi berongga sehingga sebagian besar massa logam terletak dalam jangkauan 1×δ dari permukaan.</p>
+  <h4>Rumus &amp; prosedur</h4>
+  <p>Evaluasi tiga parameter ketika InA ≥ 2.500 A: (1) rasio Rac/Rdc, (2) berat tembaga per ampere, dan (3) kekakuan bentang terhadap Icw 65–100 kA. Untuk arus 3.200–6.300 A, profil kanal-C ganda atau susunan interleaved jauh lebih efisien dibanding 5–6 batang datar.</p>
+  <h4>Contoh &amp; latihan</h4>
+  <p>Contoh: MDP 4.000 A yang menggunakan 4 batang datar 120×10 mm² per fasa membutuhkan spacer rapat dan sangat rentan terhadap ketimpangan arus antar-laminasi. Peralihan ke profil kanal-C ganda menurunkan rasio Rac/Rdc dan sekaligus menaikkan kekuatan lentur terhadap arus gangguan 80 kA. Latihan: Identifikasi keterbatasan akses kunci torsi pada susunan kotak tertutup.</p>
+  <h4>Batas Cakupan</h4>
+  <p>Busbar trunking sistem (busduct) prefabrikasi lintas lantai di luar panel dibahas di rumpun terpisah.</p>
+  <h4>Keterkaitan</h4>
+  <p>Menghubungkan fisika elektromagnetik Bab 6 dengan desain mekanis hubung singkat Bab 7.</p>
+  <h4>Kesalahan umum</h4>
+  <p>Memilih lima batang pipih datar sejajar untuk panel 4.000 A tanpa memeriksa apakah batang tengah benar-benar berkontribusi menyalurkan arus.</p>
   </details>
+
   <details>
-  <summary><h3>E. Kepadatan Arus Acuan (A/mm&sup2;) untuk Validasi Cepat</h3></summary>
-  <p><strong>Catatan:</strong> Menggunakan aturan praktis kepadatan arus sebagai pemeriksaan kewajaran awal.</p>
+  <summary><h3>E. Dampak ketidakseimbangan distribusi arus terhadap panas lokal</h3></summary>
+  <p><strong>Catatan:</strong> Identifikasi risiko titik panas (hot spot) akibat ketidaksimetrisan panjang jalur dan resistansi kontak.</p>
   <p><strong>Brief:</strong></p>
-  <h4>Tujuan</h4><p>Pembaca mampu memakai rentang kepadatan arus (J dalam A/mm&sup2;) untuk mengecek kewajaran desain awal busbar tembaga tanpa menggantikan kalkulasi termal resmi.</p>
+  <h4>Tujuan</h4>
+  <p>Mampu mendiagnosis penyebab pembagian arus tidak merata antar-batang paralel memakai pengukuran tang ampere AC dan termografi.</p>
   <h4>Poin bahasan</h4>
   <ul>
-    <li>Rentang acuan kepadatan arus tembaga: 1,2–1,8 A/mm&sup2; untuk switchgear tertutup; 1,8–2,5 A/mm&sup2; untuk busbar terbuka berventilasi baik; hingga 2,0–3,0 A/mm&sup2; untuk ruang luar terbuka.</li>
-    <li>Mengapa batang tebal berarus besar memiliki kepadatan arus efektif lebih rendah daripada batang tipis (rasio luas permukaan/volume dan efek kulit).</li>
-    <li>Penggunaan angka kepadatan arus sebagai sanity check cepat saat meninjau gambar vendor panel.</li>
-    <li>Alasan kepadatan arus aluminium selalu lebih rendah daripada tembaga akibat resistivitas lebih tinggi.</li>
-    <li>Larangan menjadikan aturan praktis tunggal (misalnya '1 A/mm&sup2;' atau '2 A/mm&sup2;') sebagai bukti desain final IEC 61439.</li>
+    <li>Pengaruh perbedaan resistansi kontak baut antar-batang paralel pada arus besar</li>
+    <li>Perbedaan panjang geometri jalur fasa-tengah terhadap fasa-tepi</li>
+    <li>Dampak siklus panas berulang terhadap penuaan isolator terdekat</li>
+    <li>Prosedur balancing dan pengecekan ulang torsi baut saat komisioning</li>
+    <li>Sumber: IEC 61439-1 klausul 10.10 dan standar inspeksi termografi</li>
   </ul>
-  <h4>Definisi &amp; notasi</h4><p>J = kepadatan arus (A/mm&sup2;) = I / A; A = luas penampang total satu fasa (mm&sup2;).</p>
-  <h4>Rumus &amp; prosedur</h4><p>Prosedur sanity check: (1) hitung luas penampang total A (mm&sup2;) dari usulan vendor, (2) bagi arus pengenal panel I dengan A untuk mendapatkan J, (3) bandingkan dengan rentang acuan panel tertutup (1,2–1,8 A/mm&sup2; untuk E-Cu), (4) jika J &gt; 2,0 A/mm&sup2; di dalam panel tertutup tanpa ventilasi paksa, minta bukti uji kenaikan suhu.</p>
-  <h4>Contoh &amp; latihan</h4><p>Contoh: Vendor mengusulkan busbar utama E-Cu 1&times;50&times;10 mm (A = 500 mm&sup2;) untuk LVMDP 1250 A tertutup. Kepadatan arus J = 1250 / 500 = 2,5 A/mm&sup2;, jauh melampaui rentang aman panel tertutup 1,2–1,8 A/mm&sup2; sehingga desain harus ditolak atau diperbesar. Latihan: Evaluasi usulan busbar E-Cu 2&times;80&times;10 mm untuk MDP 2000 A tertutup.</p>
-  <h4>Batas Cakupan</h4><p>Tidak berlaku untuk penghitungan konduktor kabel berisolasi PVC/XLPE (diatur tabel KHA kabel PUIL 2020).</p>
-  <h4>Keterkaitan</h4><p>Melengkapi tabel DIN 43671 Subbab 6.B–6.D dan menyiapkan transisi ke efek kulit serta susunan paralel di Bab 7. Sumber: DIN 43671; Rittal Technical Information (35/65 °C).</p>
-  <h4>Kesalahan umum</h4><p>Meloloskan desain busbar tipis dengan kepadatan 2,8 A/mm&sup2; di dalam panel IP54 hanya karena penampang itu pernah berhasil di ruang terbuka.</p>
-  </details>
-  <details>
-  <summary><h3>F. Prosedur Langkah-demi-Langkah Pemilihan Penampang Awal Busbar</h3></summary>
-  <p><strong>Catatan:</strong> Mengintegrasikan seluruh faktor arus dan suhu menjadi tabel keputusan penampang busbar.</p>
-  <p><strong>Brief:</strong></p>
-  <h4>Tujuan</h4><p>Pembaca mampu menjalankan alur perhitungan pemilihan penampang awal busbar fasa, netral, dan PE untuk panel MDP dan SDP secara sistematis.</p>
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Alur kerja 6 tahap: arus beban I_B, margin ekspansi, faktor suhu k_T, pemilihan batang DIN, pemeriksaan netral (full vs half size), dan pemeriksaan PE.</li>
-    <li>Kapan busbar netral harus berukuran 100% (beban satu fasa/harmonik tinggi) dibanding 50% fasa.</li>
-    <li>Prinsip penampang minimum busbar PE berdasarkan kapasitas termal dan ketentuan IEC 61439-1.</li>
-    <li>Pencatatan asumsi suhu ambien, emisivitas, dan jarak antar-batang pada lembar kerja kalkulasi.</li>
-    <li>Transisi ke tahap pengecekan lanjutan: efek kulit/paralel (Bab 7) dan hubung singkat (Bab 8).</li>
-  </ul>
-  <h4>Definisi &amp; notasi</h4><p>A_fasa = luas penampang fasa (mm&sup2;); A_N = luas penampang netral (mm&sup2;); A_PE = luas penampang pembumian (mm&sup2;); k_par = faktor paralel.</p>
-  <h4>Rumus &amp; prosedur</h4><p>Langkah desain terstruktur: (1) ambil I_B desain pasca-RDF dan ekspansi, (2) koreksi terhadap suhu ambien panel dan &Delta;T target, (3) pilih konfigurasi batang tunggal atau paralel dari tabel DIN 43671/43670, (4) periksa kepadatan arus J, (5) tentukan ukuran N dan PE, (6) serahkan kandidat ke verifikasi efek AC dan hubung singkat.</p>
-  <h4>Contoh &amp; latihan</h4><p>Contoh: MDP 1000 A (T_amb,panel = 45 &deg;C, E-Cu, beban kantor dominan LED/UPS harmonik) memerlukan koreksi suhu sehingga kandidat awal dipilih E-Cu 2&times;50&times;10 mm (A = 1000 mm&sup2;, J = 1,0 A/mm&sup2; nominal) dan netral penuh 2&times;50&times;10 mm atau minimal 100%. Latihan: Susun lembar pemilihan penampang awal untuk SDP 400 A beban campuran AC dan penerangan pada suhu internal 40 &deg;C.</p>
-  <h4>Batas Cakupan</h4><p>Tidak mencakup penentuan torsi baut atau jarak bebas isolator (dibahas di Bab 9).</p>
-  <h4>Keterkaitan</h4><p>Menutup Bab 6 dan mengantarkan pembaca langsung ke analisis efek kulit dan paralelisme pada Bab 7. Sumber: DIN 43671; Rittal Technical Information (35/65 °C).</p>
-  <h4>Kesalahan umum</h4><p>Menyusun busbar netral berukuran setengah fasa (50%) pada gedung perkantoran yang penuh beban non-linier komputer dan lampu LED.</p>
+  <h4>Definisi &amp; notasi</h4>
+  <p>Faktor ketidakseimbangan arus = (I_max − I_min) / I_rata-rata × 100%; hot spot adalah titik dengan selisih suhu > 15 °C terhadap batang paralel pasangannya pada beban tunak.</p>
+  <h4>Rumus &amp; prosedur</h4>
+  <p>Ukur arus tiap batang paralel secara terpisah menggunakan Rogowski coil fleksibel. Jika penyimpangan > 15%, periksa torsi baut, bersihkan oksida kontak, dan pastikan tidak ada jumper yang hanya terhubung ke satu sisi batang.</p>
+  <h4>Contoh &amp; latihan</h4>
+  <p>Contoh: Dua batang paralel 80×10 mm² masing-masing seharusnya membawa 600 A (total 1.200 A). Karena satu baut pada batang B kendur, hambatan kontak naik sehingga batang A membawa 820 A dan batang B hanya 380 A. Daya panas pada batang A melonjak menjadi (820/600)² = 1,87× dari desain! Latihan: Hitung kenaikan relatif rugi Joule jika salah satu dari tiga batang paralel membawa 50% arus total.</p>
+  <h4>Batas Cakupan</h4>
+  <p>Batas ambang tindakan darurat pemeliharaan dirinci dalam program inspeksi termografi Bab 19.</p>
+  <h4>Keterkaitan</h4>
+  <p>Menutup analisis elektromagnetik Bab 6 dan mempersiapkan evaluasi gaya puncak di Bab 7.</p>
+  <h4>Kesalahan umum</h4>
+  <p>Menganggap arus total 1.200 A pada dua batang paralel otomatis terbagi persis 600 A per batang hanya karena ukurannya identik.</p>
   </details>
 </details>
 
 <details>
-<summary><h2>Bab 7: Efek Kulit, Efek Kedekatan, dan Susunan Busbar Paralel</h2></summary>
-<p><strong>Catatan:</strong> Menganalisis fenomena elektromagnetik arus bolak-balik yang memaksa redistribusi arus pada busbar tebal dan susunan multi-batang, serta dampak orientasi pemasangan.</p>
+<summary><h2>Bab 7: Ketahanan Hubung Singkat Busbar menurut IEC 60865-1</h2></summary>
+<p><strong>Catatan:</strong> Bab ini mengaplikasikan standar internasional IEC 60865-1:2011 untuk mengevaluasi gaya mekanis elektrodinamik dan lonjakan suhu adiabatik pada batang busbar kaku akibat gangguan hubung singkat tiga fasa dan fasa-fasa.</p>
+
   <details>
-  <summary><h3>A. Kedalaman Kulit (&delta;) pada 50 Hz dan 60 Hz untuk Cu dan Al</h3></summary>
-  <p><strong>Catatan:</strong> Menghitung seberapa dalam arus AC efektif mengalir pada permukaan batang busbar.</p>
+  <summary><h3>A. Hubungan arus gangguan prospektif (Ik″ dan ip) dari IEC 60909-0 ke busbar</h3></summary>
+  <p><strong>Catatan:</strong> Menurunkan arus puncak asimetris penyebab gaya mekanis tertinggi dari arus simetris trafo.</p>
   <p><strong>Brief:</strong></p>
-  <h4>Tujuan</h4><p>Pembaca mampu menghitung kedalaman kulit (&delta;) untuk tembaga dan aluminium pada frekuensi 50 Hz dan 60 Hz serta menentukan batas ketebalan ekonomis batang busbar.</p>
+  <h4>Tujuan</h4>
+  <p>Mampu menghitung arus puncak hubung singkat (ip) menggunakan faktor κ dari rasio R/X jaringan.</p>
   <h4>Poin bahasan</h4>
   <ul>
-    <li>Mekanisme arus eddy internal yang mendorong kerapatan arus AC menjauhi inti tengah menuju permukaan.</li>
-    <li>Rumus kedalaman kulit: &delta; = &radic;[&rho;(T_c) / (&pi; &middot; f &middot; &mu;_0 &middot; &mu;_r)].</li>
-    <li>Nilai praktis &delta; untuk tembaga pada 50 Hz dan suhu 85 &deg;C (&rho; &approx; 2,16&times;10&minus;&sup8; &Omega;&middot;m) sekitar 10,5 mm, dan lebih tipis pada 60 Hz.</li>
-    <li>Mengapa batang tembaga setebal 20 mm menciptakan zona inti tidak efektif ('dead zone') dan boros material.</li>
-    <li>Alasan industri membatasi ketebalan batang busbar tunggal standar di 5 mm hingga 10 mm.</li>
+    <li>Perbedaan arus gangguan simetris awal (Ik″) dengan arus puncak sesaat (ip)</li>
+    <li>Pengaruh komponen DC peluruh terhadap nilai puncak pada setengah siklus pertama (10 ms)</li>
+    <li>Perhitungan faktor puncak κ = 1,02 + 0,98 × e^(−3 R/X)</li>
+    <li>Peran pembatas arus (current-limiting breaker) dalam memangkas puncak gangguan</li>
+    <li>Sumber: IEC 60909-0 dan IEC 60865-1:2011</li>
   </ul>
-  <h4>Definisi &amp; notasi</h4><p>&delta; = kedalaman kulit (m); &rho;(T_c) = resistivitas pada suhu kerja (&Omega;&middot;m); f = frekuensi (Hz); &mu;_0 = permeabilitas ruang hampa (4&pi;&times;10&minus;&sup7; H/m); &mu;_r &approx; 1,0 (non-magnetik).</p>
-  <h4>Rumus &amp; prosedur</h4><p>Langkah perhitungan: (1) hitung resistivitas logam pada suhu kerja &rho;(T_c) = &rho;_20[1 + &alpha;(T_c&minus;20)], (2) masukkan nilai f (50 Hz atau 60 Hz), (3) hitung &delta;, (4) bandingkan setengah ketebalan batang (d/2) dengan &delta;; bila ketebalan melebihi 2&delta;, gunakan batang paralel tipis berjarak.</p>
-  <h4>Contoh &amp; latihan</h4><p>Contoh: Pada f = 50 Hz dan T_c = 85 &deg;C, &rho;_Cu = 2,16&times;10&minus;&sup8; &Omega;&middot;m menghasilkan &delta; = &radic;[2,16&times;10&minus;&sup8; / (&pi; &times; 50 &times; 4&pi;&times;10&minus;&sup7; &times; 1)] &approx; 0,01046 m = 10,5 mm. Batang tebal 10 mm masih efisien, sedangkan 20 mm memboroskan bagian inti. Latihan: Hitung kedalaman kulit tembaga pada 60 Hz (85 &deg;C) dan aluminium 6101 pada 50 Hz (85 &deg;C, &rho; &approx; 3,6&times;10&minus;&sup8; &Omega;&middot;m).</p>
-  <h4>Batas Cakupan</h4><p>Tidak membahas distribusi medan gelombang mikro atau analisis elemen hingga (FEA) 2D penuh.</p>
-  <h4>Keterkaitan</h4><p>Menjadi penjelasan elektromagnetik di balik kenaikan R_ac pada persamaan keseimbangan termal Bab 6.A. Sumber: DIN 43671; IEEE 605 Thermal/Skin-Proximity Model.</p>
-  <h4>Kesalahan umum</h4><p>Memesan satu batang tembaga sangat tebal (misalnya 25 mm) untuk arus 2500 A alih-alih menggunakan beberapa batang 10 mm paralel.</p>
+  <h4>Definisi &amp; notasi</h4>
+  <p>Ik″ ialah arus hubung singkat simetris awal (kA rms); ip adalah arus puncak asimetris pertama (kA peak); κ adalah faktor puncak tanpa satuan (1 ≤ κ ≤ 2).</p>
+  <h4>Rumus &amp; prosedur</h4>
+  <p>Peroleh impedansi ekivalen sumber R dan X dari data trafo (%Uk dan rugi tembaga). Hitung rasio R/X, peroleh nilai κ, lalu hitung ip = κ × √2 × Ik″. Nilai ip inilah yang memicu gaya elektrodinamik puncak pada busbar.</p>
+  <h4>Contoh &amp; latihan</h4>
+  <p>Contoh: Trafo 1.250 kVA, 400 V, Ik″ = 30 kA, dengan rasio R/X = 0,25. Nilai κ = 1,02 + 0,98 × e^(−0,75) = 1,02 + 0,463 = 1,483. Maka arus puncak ip = 1,483 × 1,414 × 30 = 62,9 kA peak. Latihan: Hitung ip untuk jaringan yang lebih induktif dengan R/X = 0,10 dan Ik″ = 30 kA.</p>
+  <h4>Batas Cakupan</h4>
+  <p>Perhitungan detail impedansi urutan nol untuk gangguan satu fasa ke tanah tidak dibahas mendalam di subbab ini.</p>
+  <h4>Keterkaitan</h4>
+  <p>Menghubungkan data kapasitas trafo dari Bab 1 dengan gaya antar-batang pada Subbab B.</p>
+  <h4>Kesalahan umum</h4>
+  <p>Memasukkan nilai rms Ik″ langsung ke dalam rumus gaya puncak tanpa mengalikannya dengan faktor puncak κ√2 sehingga gaya terhitung terlalu rendah 4–6 kali.</p>
   </details>
+
   <details>
-  <summary><h3>B. Rasio Resistansi AC terhadap DC (R_ac / R_dc) dan Faktor k_s</h3></summary>
-  <p><strong>Catatan:</strong> Mengukur tambahan rugi daya Joule yang muncul pada busbar akibat frekuensi 50/60 Hz.</p>
+  <summary><h3>B. Gaya elektrodinamik puncak antar-fasa pada gangguan tiga fasa dan fasa-fasa</h3></summary>
+  <p><strong>Catatan:</strong> Menghitung beban gaya tarik-tolak magnetik per meter busbar pada jarak antar-fasa tertentu.</p>
   <p><strong>Brief:</strong></p>
-  <h4>Tujuan</h4><p>Pembaca mampu menghitung faktor efek kulit (k_s) dan membandingkan rugi daya AC aktual terhadap prediksi arus searah (DC).</p>
+  <h4>Tujuan</h4>
+  <p>Mampu menghitung gaya puncak Fm3 (gangguan tiga fasa) dan Fm2 (fasa-fasa) menurut IEC 60865-1:2011.</p>
   <h4>Poin bahasan</h4>
   <ul>
-    <li>Definisi faktor efek kulit k_s = R_ac / R_dc (&ge; 1,0).</li>
-    <li>Hubungan k_s terhadap rasio tebal batang dan lebar batang serta frekuensi sistem.</li>
-    <li>Pengaruh ketidakseragaman arus terhadap distribusi panas di tepi lebar batang persegi panjang.</li>
-    <li>Mengapa sistem 60 Hz selalu mengalami penurunan kapasitas lebih besar dibanding 50 Hz pada geometri sama.</li>
-    <li>Dampak beban harmonik (orde 3, 5, 7, dst.) yang menaikkan frekuensi efektif dan memperparah faktor k_s.</li>
+    <li>Konstanta magnetik μ₀/(2π) = 2 × 10⁻⁷ N/A² dalam hukum Biot-Savart / Lorentz</li>
+    <li>Faktor bentuk 0,866 (√3/2) pada gangguan tiga fasa konduktor sejajar</li>
+    <li>Faktor koreksi jarak efektif k1s untuk penampang persegi panjang dekat</li>
+    <li>Pengaruh jarak antar-fasa (am) terhadap lonjakan gaya berbanding terbalik</li>
+    <li>Sumber: IEC 60865-1:2011 klausul 5.2</li>
   </ul>
-  <h4>Definisi &amp; notasi</h4><p>k_s = faktor efek kulit (tanpa satuan); R_dc = resistansi DC (&Omega;/m); R_ac = resistansi efektif AC (&Omega;/m).</p>
-  <h4>Rumus &amp; prosedur</h4><p>Prosedur evaluasi: (1) hitung R_dc pada suhu kerja T_c, (2) tentukan faktor k_s dari rasio geometri penampang terhadap &delta; (tabel/kurva DIN/IEC), (3) hitung R_ac = R_dc &times; k_s, (4) evaluasi rugi daya baru P_loss = I&sup2;R_ac.</p>
-  <h4>Contoh &amp; latihan</h4><p>Contoh: Pada batang E-Cu 100&times;10 mm (DC = 1000 mm&sup2;), efek kulit pada 50 Hz menambah resistansi efektif sekitar beberapa persen hingga belasan persen pada susunan tebal rapat; akibatnya rugi panas meningkat sebanding langsung dengan k_s. Latihan: Jelaskan perubahan kualitatif nilai k_s jika tebal busbar diperbesar dua kali lipat dan jika frekuensi sistem berubah dari 50 Hz ke 250 Hz (harmonik ke-5).</p>
-  <h4>Batas Cakupan</h4><p>Tidak menguraikan solusi fungsi Bessel analitik untuk konduktor silinder berongga.</p>
-  <h4>Keterkaitan</h4><p>Melanjutkan kedalaman kulit Subbab 7.A dan berpasangan dengan efek kedekatan k_p pada Subbab 7.C. Sumber: DIN 43671; IEEE 605 Thermal/Skin-Proximity Model.</p>
-  <h4>Kesalahan umum</h4><p>Menghitung rugi panas panel AC 2000 A hanya menggunakan nilai resistansi DC katalog 20 &deg;C tanpa faktor suhu maupun faktor efek kulit.</p>
+  <h4>Definisi &amp; notasi</h4>
+  <p>Fm3 adalah gaya puncak pada fasa tengah untuk gangguan tiga fasa (N); Fm2 untuk gangguan dua fasa (N); l ialah jarak antar-tumpuan isolator (m); am ialah jarak sumbu antar-fasa efektif (m).</p>
+  <h4>Rumus &amp; prosedur</h4>
+  <p>Untuk tiga konduktor sejajar dalam satu bidang, gunakan Fm3 = (μ₀ / 2π) × (√3 / 2) × (ip3² × l / am), atau dalam bentuk praktis Fm3 = 0,1732 × ip3² × (l / am) [N] apabila ip3 dimasukkan dalam kA serta l dan am dalam m. Gunakan satuan SI murni agar bebas kesalahan eksponen.</p>
+  <h4>Contoh &amp; latihan</h4>
+  <p>Contoh: Busbar 3 fasa sejajar dengan ip3 = 63 kA peak, jarak antar-fasa am = 0,10 m, jarak tumpuan l = 0,60 m. Gaya puncak Fm3 = (2×10⁻⁷) × 0,866 × (63.000)² × (0,60 / 0,10) = 4.125 N (~420 kgf) pada satu bentang 60 cm! Latihan: Hitung gaya Fm3 apabila jarak antar-fasa diperkecil menjadi 0,06 m.</p>
+  <h4>Batas Cakupan</h4>
+  <p>Gaya akibat arus harmonisa non-gangguan dan gaya pada konduktor fleksibel bertegangan tinggi tidak tercakup.</p>
+  <h4>Keterkaitan</h4>
+  <p>Menjadi beban mekanis eksternal untuk uji tegangan lentur di Subbab C dan gaya isolator di Subbab D.</p>
+  <h4>Kesalahan umum</h4>
+  <p>Salah menerapkan konversi satuan kA ke A atau mm ke m sehingga gaya terhitung meleset seribu kali.</p>
   </details>
+
   <details>
-  <summary><h3>C. Faktor Efek Kedekatan (k_p) Antar-Busbar Paralel dan Antar-Fasa</h3></summary>
-  <p><strong>Catatan:</strong> Memahami interaksi fluks magnetik yang membuat pembagian arus tidak merata.</p>
+  <summary><h3>C. Tegangan lentur batang busbar (σm) dan kriteria kekuatan bahan</h3></summary>
+  <p><strong>Catatan:</strong> Memastikan batang tembaga atau aluminium tidak patah atau melengkung permanen saat menerima gaya puncak.</p>
   <p><strong>Brief:</strong></p>
-  <h4>Tujuan</h4><p>Pembaca mampu menjelaskan dan memitigasi efek kedekatan (proximity effect) antar-batang sejajar dalam satu fasa maupun antar-fasa berdekatan.</p>
+  <h4>Tujuan</h4>
+  <p>Mampu menghitung tegangan lentur maksimum (σm) dan membandingkannya terhadap batas kekuatan plastis q × Rp0,2.</p>
   <h4>Poin bahasan</h4>
   <ul>
-    <li>Interaksi medan magnet bolak-balik antar-konduktor berjarak dekat yang menggeser arus ke sisi luar susunan batang.</li>
-    <li>Ketidakseimbangan pembagian arus pada konfigurasi 3 atau 4 batang paralel dalam satu fasa (batang luar menanggung arus jauh lebih besar daripada batang tengah).</li>
-    <li>Pengaruh jarak antar-fasa (phase-to-phase spacing) terhadap besarnya k_p.</li>
-    <li>Pengaruh struktur baja magnetik rangka panel atau pelat penyangga yang berdekatan dengan busbar arus besar.</li>
-    <li>Cara meminimalkan efek kedekatan: menjaga jarak antar-fasa, celah udara sama tebal batang, dan urutan susunan L1-L2-L3 interleaved untuk sistem arus sangat besar.</li>
+    <li>Pemilihan momen tahanan lentur (W) sesuai arah gaya (sumbu lemah vs sumbu kuat)</li>
+    <li>Faktor penampang plastis q (q = 1,5 untuk penampang persegi panjang)</li>
+    <li>Pengaruh konfigurasi tumpuan jepit-jepit dibandingkan sendi-sendi (faktor β)</li>
+    <li>Kriteria penerimaan σm ≤ q × Rp0,2 (sesuai IEC 60865-1 klausul 5.4)</li>
+    <li>Sumber: IEC 60865-1:2011 klausul 5.3–5.4</li>
   </ul>
-  <h4>Definisi &amp; notasi</h4><p>k_p = faktor efek kedekatan (&ge; 1,0); d = ketebalan batang (mm); s = jarak antar-batang atau antar-fasa (mm).</p>
-  <h4>Rumus &amp; prosedur</h4><p>Langkah mitigasi: (1) pastikan jarak bebas antar-batang dalam satu fasa minimal sebesar tebal batang (d) untuk pendinginan sekaligus meredam interaksi, (2) hindari membuat cincin penutup baja feromagnetik penuh mengelilingi satu fasa saja (pemicu rugi eddy besar), (3) evaluasi kebutuhan pelat pemisah non-magnetik (aluminium/stainless 304/316).</p>
-  <h4>Contoh &amp; latihan</h4><p>Contoh: Pada konfigurasi 4 batang E-Cu 100&times;10 mm paralel per fasa tanpa pemisahan fasa optimal, dua batang terluar bisa memikul hingga lebih dari 60% arus total sementara batang tengah relatif dingin. Latihan: Sebutkan 2 perubahan tata letak fisik yang menurunkan ketidakseimbangan arus pada busbar 3 batang paralel per fasa.</p>
-  <h4>Batas Cakupan</h4><p>Tidak membahas perancangan interleaved busduct khusus di atas 5000 A secara detail.</p>
-  <h4>Keterkaitan</h4><p>Melengkapi Subbab 7.B dan mendasari faktor derating susunan paralel pada Subbab 7.E. Sumber: DIN 43671; IEEE 605 Thermal/Skin-Proximity Model.</p>
-  <h4>Kesalahan umum</h4><p>Memasang pelat baja karbon membentuk loop tertutup mengelilingi satu konduktor fasa tunggal 1600 A sehingga pelat tersebut memanas akibat arus eddy.</p>
+  <h4>Definisi &amp; notasi</h4>
+  <p>σm adalah tegangan lentur utama (MPa); W = b × d² / 6 untuk lenturan terhadap sumbu sejajar sisi lebar b (mm³); β ialah koefisien momen tumpuan (β = 1/8 untuk sendi tunggal, β = 1/12 untuk menerus ≥ 3 bentang).</p>
+  <h4>Rumus &amp; prosedur</h4>
+  <p>Tentukan arah gaya (tegak lurus permukaan lebar). Hitung σm = Vσm × Vrm × β × Fm × l / (n × W) × 10³ (dengan σm dalam MPa, Fm dalam N, l dalam m, dan W dalam mm³). Bandingkan hasilnya terhadap q × Rp0,2.</p>
+  <h4>Contoh &amp; latihan</h4>
+  <p>Contoh: Batang tunggal Cu-ETP 80×10 mm² dipasang vertikal (d = 10 mm menahan lentur lateral, b = 80 mm), maka W = 80 × 10² / 6 = 1.333 mm³. Dengan bentang menerus (β = 0,073 hingga 0,083), l = 600 mm, dan gaya Fm = 4.125 N, momen lentur M ≈ 0,083 × 4.125 × 0,6 = 205 N·m = 205.000 N·mm, sehingga σm = 205.000 / 1.333 ≈ 154 MPa ≤ 1,5 × 200 MPa (300 MPa). Latihan: Evaluasi apakah tegangan masih aman bila jarak tumpuan diperpanjang menjadi 1.000 mm.</p>
+  <h4>Batas Cakupan</h4>
+  <p>Perhitungan vibrasi resonansi mekanis terkopel dua-arah (faktor Vr/Vσ) hanya diringkas sebagai peringatan desain.</p>
+  <h4>Keterkaitan</h4>
+  <p>Menggunakan nilai Rp0,2 dari Bab 4 Subbab B dan menentukan batas jarak penyangga pada Subbab D.</p>
+  <h4>Kesalahan umum</h4>
+  <p>Menggunakan modulus penampang sumbu kuat (d×b²/6) padahal gaya antar-fasa menekan sisi lebar batang (sumbu lemah b×d²/6).</p>
   </details>
+
   <details>
-  <summary><h3>D. Orientasi Pemasangan: Vertikal (Edge-to-Edge) vs Horizontal (Flat-Facing)</h3></summary>
-  <p><strong>Catatan:</strong> Memaksimalkan pendinginan konveksi alami melalui posisi geometris batang.</p>
+  <summary><h3>D. Beban gaya tekan-tarik pada penyangga isolator dan jarak tumpuan</h3></summary>
+  <p><strong>Catatan:</strong> Menentukan kekuatan mekanis minimum isolator dan kerapatan pemasangannya di sepanjang busbar.</p>
   <p><strong>Brief:</strong></p>
-  <h4>Tujuan</h4><p>Pembaca mampu memilih orientasi pemasangan vertikal atau horizontal serta mengkuantifikasi penurunan kapasitas akibat posisi horizontal.</p>
+  <h4>Tujuan</h4>
+  <p>Mampu menghitung gaya puncak pada tumpuan isolator (Fd) dan memilih jumlah penyangga sesuai rating mekanis katalog.</p>
   <h4>Poin bahasan</h4>
   <ul>
-    <li>Efek cerobong (chimney effect) pada pemasangan sisi lebar vertikal yang melancarkan aliran naik udara panas.</li>
-    <li>Hambatan lapisan udara stagnan (trapped air bubble) pada pemasangan mendatar (flat horizontal).</li>
-    <li>Besaran penurunan koefisien perpindahan panas konveksi pada pemasangan horizontal (sekitar 28% menurut pemodelan termal standar industri).</li>
-    <li>Keterkaitan orientasi batang terhadap kekakuan mekanis (sumbu kuat vs sumbu lemah) saat menahan gaya hubung singkat.</li>
-    <li>Pertimbangan kemudahan pembuatan lubang baut dan koneksi tap-off MCCB/ACB.</li>
+    <li>Faktor dinamis reaksi tumpuan α (α = 1,0–1,1 untuk bentang menerus)</li>
+    <li>Kapasitas tahan gaya kantilever dan tarik isolator SMC/DMC</li>
+    <li>Dampak penurunan jarak tumpuan l dari 800 mm ke 400 mm (gaya turun separuh, tegangan turun seperempat)</li>
+    <li>Kekuatan baut pengikat dudukan isolator pada rangka baja panel</li>
+    <li>Sumber: IEC 60865-1:2011 klausul 5.6</li>
   </ul>
-  <h4>Definisi &amp; notasi</h4><p>Vertical edge = posisi sisi lebar menghadap samping sehingga udara naik bebas; Horizontal flat = posisi sisi lebar menghadap atas-bawah.</p>
-  <h4>Rumus &amp; prosedur</h4><p>Prosedur evaluasi orientasi: (1) pilih pemasangan vertikal sebagai default untuk busbar utama berarus besar, (2) bila keterbatasan tinggi kompartemen memaksa posisi horizontal, terapkan faktor koreksi penurunan kapasitas sesuai data DIN/IEC, (3) verifikasi bahwa sumbu kuat penampang tetap menghadap arah gaya elektrodinamik utama.</p>
-  <h4>Contoh &amp; latihan</h4><p>Contoh: Busbar E-Cu 80&times;10 mm yang terpasang vertikal mampu memanfaatkan sirkulasi udara ke atas sepanjang wajah 80 mm; jika diputar mendatar, panas terjebak di permukaan atas sehingga arus kontinu harus diturunkan. Latihan: Bandingkan 2 keuntungan dan 1 keterbatasan pemasangan busbar vertikal dibanding horizontal di dalam lemari MDP selebar 800 mm.</p>
-  <h4>Batas Cakupan</h4><p>Tidak membahas desain heat-pipe atau sistem pendinginan cairan pada busbar khusus.</p>
-  <h4>Keterkaitan</h4><p>Mengaitkan pendinginan konveksi Bab 6.A dengan susunan paralel Subbab 7.E dan kekuatan mekanis Bab 8. Sumber: DIN 43671; IEEE 605 Thermal/Skin-Proximity Model.</p>
-  <h4>Kesalahan umum</h4><p>Merancang kapasitas arus panel memakai angka katalog posisi vertikal namun memasang batang secara mendatar di lantai perakitan tanpa derating.</p>
+  <h4>Definisi &amp; notasi</h4>
+  <p>Fd adalah gaya desain pada satu titik penyangga isolator (N); VF adalah faktor gaya dinamis; F_cantilever adalah rating batas patah isolator (N).</p>
+  <h4>Rumus &amp; prosedur</h4>
+  <p>Hitung Fd = VF × α × Fm. Pilih isolator dengan rating mekanis minimum lebih besar dari Fd (lazim menambahkan margin desain ≥ 20% bila tanpa uji tipe). Perpendek jarak tumpuan l bila Fd melampaui kekuatan penyangga.</p>
+  <h4>Contoh &amp; latihan</h4>
+  <p>Contoh: Dari contoh sebelumnya dengan Fm = 4.125 N, anggap VF = 1,0 dan α = 1,1 pada bentang menerus: Fd = 1,1 × 4.125 = 4.538 N. Jika isolator standar yang dipilih hanya mampu menahan 3.000 N gaya lateral, jarak tumpuan harus dipangkas menjadi setengahnya (300 mm) agar gaya per isolator turun menjadi ~2.269 N. Latihan: Tentukan jarak tumpuan maksimum untuk isolator berkekuatan 4.000 N pada Fm/l = 12 kN/m.</p>
+  <h4>Batas Cakupan</h4>
+  <p>Tidak membahas pengencangan baut pondasi lantai tahan gempa untuk seluruh lemari MDP.</p>
+  <h4>Keterkaitan</h4>
+  <p>Menghubungkan beban gangguan di Subbab B dengan spesifikasi material isolator di Bab 9.</p>
+  <h4>Kesalahan umum</h4>
+  <p>Hanya memeriksa kekuatan lentur batang busbar sambil melupakan bahwa penyangga isolator plastik dapat pecah lebih dahulu.</p>
   </details>
+
   <details>
-  <summary><h3>E. Faktor Derating Susunan 2–4 Batang Paralel dan Jarak Antar-Batang</h3></summary>
-  <p><strong>Catatan:</strong> Menghitung kapasitas total aktual ketika beberapa batang dipasang paralel per fasa.</p>
+  <summary><h3>E. Kenaikan suhu adiabatik hubung singkat dan ketahanan termal (I²t)</h3></summary>
+  <p><strong>Catatan:</strong> Verifikasi bahwa busbar tidak meleleh atau merusak isolasi selama durasi gangguan sebelum breaker trip.</p>
   <p><strong>Brief:</strong></p>
-  <h4>Tujuan</h4><p>Pembaca mampu menghitung kapasitas hantar arus gabungan untuk konfigurasi 2, 3, atau 4 batang busbar paralel per fasa dengan mempertimbangkan jarak celah.</p>
+  <h4>Tujuan</h4>
+  <p>Mampu menghitung penampang minimum termal busbar berdasarkan energi lewat (I²t) dan batas suhu akhir konduktor.</p>
   <h4>Poin bahasan</h4>
   <ul>
-    <li>Mengapa dua batang identik paralel tidak memberikan 2,0 kali arus satu batang (lazimnya hanya sekitar 1,6&times; hingga 1,8&times; akibat efek kedekatan dan radiasi saling berhadapan).</li>
-    <li>Aturan jarak celah standar antar-batang paralel: minimal sama dengan ketebalan batang (umumnya celah 10 mm untuk batang tebal 10 mm).</li>
-    <li>Efek penyusutan ruang pendinginan saat jarak antar-batang diperkecil di bawah ketebalan batang.</li>
-    <li>Peningkatan efisiensi susunan dengan spacer konduktor atau isolator berjarak terukur.</li>
-    <li>Verifikasi ulang luas penampang total dan kepadatan arus gabungan untuk setiap fasa.</li>
+    <li>Asumsi proses adiabatik: seluruh energi panas tersimpan di logam tanpa sempat lepas ke udara</li>
+    <li>Rumus rapat arus hubung singkat termal (Ith / A) terhadap durasi gangguan tk</li>
+    <li>Batas suhu akhir standar untuk busbar telanjang (~200–300 °C) vs berlapis isolasi/sambungan baut</li>
+    <li>Hubungan ketahanan termal busbar dengan nilai Icw (misal 50 kA selama 1 detik)</li>
+    <li>Sumber: IEC 60865-1:2011 klausul 7 dan IEC 60949</li>
   </ul>
-  <h4>Definisi &amp; notasi</h4><p>I_total = n &times; k_par &times; I_tunggal; n = jumlah batang paralel per fasa; k_par = faktor efisiensi paralel (&lt; 1).</p>
-  <h4>Rumus &amp; prosedur</h4><p>Prosedur penentuan: (1) tentukan arus target I_req setelah koreksi suhu, (2) pilih dimensi satu batang standar (misalnya 60&times;10 mm atau 80&times;10 mm), (3) uji kombinasi n = 2, 3, atau 4 batang menggunakan tabel resmi kapasitas paralel DIN 43671, (4) pastikan celah udara antar-batang sama dengan ketebalan batang.</p>
-  <h4>Contoh &amp; latihan</h4><p>Contoh: Satu batang E-Cu 40&times;5 mm memiliki kapasitas dasar sekitar 387 A pada acuan tertentu (&Delta;T = 30 K). Jika dua batang dipasang paralel dengan celah 5 mm, kapasitas gabungan tidak mencapai 774 A, melainkan berada di kisaran 1,6–1,8 kali (sekitar 619–697 A). Latihan: Tentukan mengapa 2 batang 80&times;10 mm berjarak 10 mm lebih efisien secara termal daripada 1 batang 80&times;20 mm.</p>
-  <h4>Batas Cakupan</h4><p>Tidak menguraikan tabel lengkap untuk seluruh ukuran khusus pabrikan non-standar.</p>
-  <h4>Keterkaitan</h4><p>Menutup Bab 7 mengenai kapasitas kontinu AC dan menjadi masukan dimensi langsung untuk pengujian hubung singkat di Bab 8. Sumber: DIN 43671; IEEE 605 Thermal/Skin-Proximity Model.</p>
-  <h4>Kesalahan umum</h4><p>Mengalikan arus 1 batang secara linier dengan jumlah batang (n &times; I_1) tanpa menerapkan faktor derating paralel.</p>
+  <h4>Definisi &amp; notasi</h4>
+  <p>Ith ialah arus hubung singkat ekivalen termal (A rms); tk adalah durasi gangguan (s); k_th ialah konstanta material (untuk Cu telanjang ~159–192 A·s^0,5/mm² tergantung suhu awal-akhir).</p>
+  <h4>Rumus &amp; prosedur</h4>
+  <p>Periksa ketahanan termal dengan S_min ≥ (Ith × √tk) / k_th. Untuk perhitungan praktis tembaga dari 80 °C ke 200 °C (sambungan terisolasi), gunakan nilai k konservatif sesuai tabel IEC 60865-1.</p>
+  <h4>Contoh &amp; latihan</h4>
+  <p>Contoh: Panel MDP harus tahan Icw = 50 kA selama tk = 1 s. Bila digunakan faktor k_th = 160 A·s^0,5/mm², penampang minimum termal adalah S_min = 50.000 × √1 / 160 = 312,5 mm² (misal minimal batang 40×10 mm² = 400 mm²). Latihan: Hitung S_min bila durasi gangguan dipercepat oleh relay menjadi tk = 0,25 s.</p>
+  <h4>Batas Cakupan</h4>
+  <p>Perhitungan adiabatik kabel berisolasi XLPE/PVC tidak dirinci di subbab busbar ini.</p>
+  <h4>Keterkaitan</h4>
+  <p>Menutup analisis ketahanan hubung singkat Bab 7 dan terkait langsung dengan setting waktu tunda ACB di Bab 11–12.</p>
+  <h4>Kesalahan umum</h4>
+  <p>Memakai ukuran busbar minimum beban normal tanpa memverifikasi kecukupan penampang termal saat Icw 1 s atau 3 s pada feeder kecil.</p>
   </details>
 </details>
 
 <details>
-<summary><h2>Bab 8: Ketahanan Termal dan Elektrodinamik Hubung Singkat pada Busbar</h2></summary>
-<p><strong>Catatan:</strong> Membahas perhitungan gaya hubung singkat, tegangan lentur, uji resonansi mekanis, dan kenaikan suhu adiabatik busbar menurut IEC 60909-0 dan IEC 60865-1:2011.</p>
+<summary><h2>Bab 8: Teknologi Sambungan Busbar, Torsi Baut, dan Ekspansi Termal</h2></summary>
+<p><strong>Catatan:</strong> Bab ini mengulas titik paling rawan kegagalan pada panel listrik, yakni sambungan baut busbar, pengaturan torsi pengencangan, peredaman getaran fleksibel, serta kompensasi pemuaian termal pada bentang panjang.</p>
+
   <details>
-  <summary><h3>A. Arus Hubung Singkat Puncak (i_p) dan Faktor Kejutan (&kappa;) IEC 60909-0</h3></summary>
-  <p><strong>Catatan:</strong> Menghitung nilai arus sesaat tertinggi yang memicu gaya elektrodinamik terbesar.</p>
+  <summary><h3>A. Resistansi kontak, kekasaran permukaan, dan mekanisme penyambungan baut</h3></summary>
+  <p><strong>Catatan:</strong> Faktor fisik yang mengendalikan kehilangan daya di area tumpang tindih (overlap) dua batang busbar.</p>
   <p><strong>Brief:</strong></p>
-  <h4>Tujuan</h4><p>Pembaca mampu menghitung arus hubung singkat simetris awal (I_k'') dari data trafo dan mengonversinya menjadi arus puncak asimetris (i_p) sesuai IEC 60909-0.</p>
+  <h4>Tujuan</h4>
+  <p>Mampu menentukan panjang tumpang tindih (overlap) ideal, jumlah baut, serta pengaruh tekanan kontak terhadap resistansi sambungan.</p>
   <h4>Poin bahasan</h4>
   <ul>
-    <li>Persamaan arus hubung singkat tiga fasa awal: I_k'' = (c &middot; U_n) / (&radic;3 &middot; |Z_k|).</li>
-    <li>Konsep faktor kejutan &kappa; sebagai fungsi rasio resistansi terhadap reaktansi jaringan (R/X).</li>
-    <li>Rumus pendekatan standar: &kappa; = 1,02 + 0,98 &middot; e^(&minus;3 R/X).</li>
-    <li>Persamaan arus hubung singkat puncak: i_p = &kappa; &middot; &radic;2 &middot; I_k''.</li>
-    <li>Mengapa gangguan di dekat transformator besar memiliki rasio R/X kecil sehingga menghasilkan faktor &kappa; tinggi (hingga &approx; 2,0–2,1 atau lebih pada kasus khusus).</li>
+    <li>Aturan praktis panjang overlap minimum sama dengan lebar batang (L_ov ≈ b)</li>
+    <li>Pembagian arus mikro melalui titik kontak nyata (a-spots) akibat kekasaran mikro</li>
+    <li>Perbedaan pola 2 baut vs 4 baut terhadap pemerataan tekanan bidang</li>
+    <li>Kelebihan baut baja tahan karat / kelas 8.8 dengan ring datar lebar</li>
+    <li>Sumber: DIN 43673 dan panduan teknis Copper Development Association</li>
   </ul>
-  <h4>Definisi &amp; notasi</h4><p>I_k'' = arus hubung singkat simetris awal RMS (kA); i_p = arus hubung singkat puncak (kA); &kappa; = faktor puncak; c = faktor tegangan (IEC 60909-0, umumnya 1,05–1,10 untuk tegangan rendah); Z_k = impedansi gangguan (&Omega;).</p>
-  <h4>Rumus &amp; prosedur</h4><p>Prosedur hitung: (1) peroleh nilai I_k'' tiga fasa dan rasio R/X di titik busbar MDP dari studi aliran daya/hubung singkat, (2) hitung &kappa; = 1,02 + 0,98 e^(&minus;3 R/X), (3) hitung i_p = &kappa; &middot; &radic;2 &middot; I_k'', (4) gunakan i_p sebagai beban puncak perhitungan gaya di Subbab 8.B.</p>
-  <h4>Contoh &amp; latihan</h4><p>Contoh: Pada MDP dengan I_k'' = 50 kA dan rasio R/X = 0,20, diperoleh &kappa; = 1,02 + 0,98 e^(&minus;0,6) &approx; 1,558, sehingga i_p = 1,558 &times; 1,4142 &times; 50 kA &approx; 110,2 kA (nilai puncak dapat mencapai lebih tinggi bila R/X sangat kecil). Latihan: Hitung &kappa; dan i_p untuk panel SDP dengan I_k'' = 25 kA dan R/X = 0,45.</p>
-  <h4>Batas Cakupan</h4><p>Tidak membahas kontribusi arus hubung singkat dari ratusan motor induksi terdistribusi secara terpisah.</p>
-  <h4>Keterkaitan</h4><p>Meneruskan hasil I_k'' dari parameter jaringan ke kalkulasi gaya mekanis IEC 60865-1 pada Subbab 8.B. Sumber: IEC 60865-1:2011 (Ed. 3.0); IEC 60909-0.</p>
-  <h4>Kesalahan umum</h4><p>Menggunakan nilai arus RMS simetris (I_k'') langsung pada rumus gaya tanpa mengalikan &kappa;&radic;2 sehingga gaya puncak terhitung terlalu rendah.</p>
+  <h4>Definisi &amp; notasi</h4>
+  <p>R_k adalah resistansi kontak sambungan (μΩ); L_ov ialah panjang tumpang tindih dua batang (mm); kelas baut 8.8 menunjukkan kuat tarik nominal 800 MPa.</p>
+  <h4>Rumus &amp; prosedur</h4>
+  <p>Gunakan overlap minimum L_ov = lebar batang (untuk b ≤ 100 mm). Atur pola lubang baut simetris dan pastikan jarak pusat baut ke tepi batang ≥ 1,5 kali diameter baut agar tidak melemahkan tahanan mekanis.</p>
+  <h4>Contoh &amp; latihan</h4>
+  <p>Contoh: Menyambung dua batang tembaga 100 × 10 mm² memerlukan panjang tumpang tindih minimal 100 mm dengan empat baut M10 kelas 8.8. Mengurangi panjang overlap menjadi 40 mm dengan satu baut M10 akan memusatkan rapat arus dan memicu panas lokal > 100 °C. Latihan: Tentukan jumlah dan diameter baut ideal untuk sambungan siku busbar 60 × 10 mm².</p>
+  <h4>Batas Cakupan</h4>
+  <p>Tidak membahas teknik pengelasan eksotermik (thermite weld) pembumian di luar panel.</p>
+  <h4>Keterkaitan</h4>
+  <p>Mengaplikasikan perlakuan pelapisan dari Bab 4 Subbab E pada antarmuka baut.</p>
+  <h4>Kesalahan umum</h4>
+  <p>Membuat lubang baut terlalu besar atau slot memanjang sehingga luas bidang tekan efektif di bawah ring berkurang drastis.</p>
   </details>
+
   <details>
-  <summary><h3>B. Gaya Elektrodinamik Antar-Busbar (F_m) Menurut IEC 60865-1:2011</h3></summary>
-  <p><strong>Catatan:</strong> Menghitung gaya tarik atau tolak antar-fasa selama gangguan hubung singkat.</p>
+  <summary><h3>B. Spesifikasi torsi pengencangan, ring pegas Belleville, dan penandaan inspeksi</h3></summary>
+  <p><strong>Catatan:</strong> Standar pengencangan baut terukur guna mencegah sambungan kendur akibat siklus panas (thermal cycling).</p>
   <p><strong>Brief:</strong></p>
-  <h4>Tujuan</h4><p>Pembaca mampu menghitung gaya puncak per satuan panjang (F_m) dan gaya total antar-konduktor utama selama gangguan tiga fasa maupun dua fasa.</p>
+  <h4>Tujuan</h4>
+  <p>Mampu menentukan nilai torsi pengencangan sesuai ukuran baut dan merancang urutan pemakaian ring datar serta ring pegas cakram (Belleville).</p>
   <h4>Poin bahasan</h4>
   <ul>
-    <li>Hukum gaya Ampere/Biot-Savart untuk konduktor sejajar berarus besar.</li>
-    <li>Rumus gaya puncak maksimum per meter (IEC 60865-1): F_m = (&mu;_0 / 2&pi;) &middot; (&radic;3/2) &middot; (i_p&sup2; / a_m) pada gangguan tiga fasa.</li>
-    <li>Peran jarak sumbu antar-fasa efektif (a_m) dalam menekan gaya (gaya berbanding terbalik terhadap jarak).</li>
-    <li>Gaya antara sub-konduktor paralel dalam satu fasa yang menarik batang saling menempel bila tanpa spacer.</li>
-    <li>Perbandingan besar gaya pada gangguan dua fasa terhadap gangguan tiga fasa.</li>
+    <li>Tabel nilai torsi acuan baut M8, M10, M12, dan M16 kelas 8.8 kering/berpelumas</li>
+    <li>Fungsi ring Belleville untuk menjaga gaya tekan saat logam memuai-menyusut</li>
+    <li>Urutan perakitan yang benar: kepala baut – ring datar/Belleville – busbar – ring – mur</li>
+    <li>Praktik penandaan garis cat saksi (torque seal / witness mark) pasca-inspeksi</li>
+    <li>Sumber: DIN 43673 dan instruksi pabrikan switchgear</li>
   </ul>
-  <h4>Definisi &amp; notasi</h4><p>F_m = gaya elektrodinamik puncak per meter (N/m); &mu;_0 = 4&pi;&times;10&minus;&sup7; H/m; a_m = jarak efektif antar-sumbu fasa (m); l = jarak antar-penyangga/span (m).</p>
-  <h4>Rumus &amp; prosedur</h4><p>Prosedur perhitungan gaya: (1) masukkan i_p dalam ampere dan jarak antar-fasa a_m dalam meter, (2) hitung F_m untuk gangguan tiga fasa: F_m &approx; 0,1732 &times; (i_p&sup2; / a_m) &times; 10&minus;&sup6; (dalam N/m dengan i_p dalam A), (3) kalikan dengan panjang span l untuk memperoleh gaya total per bentang F = F_m &middot; l.</p>
-  <h4>Contoh &amp; latihan</h4><p>Contoh: Pada i_p = 100 kA dan jarak antar-sumbu fasa a_m = 0,15 m, gaya puncak per meter sebesar F_m = 2&times;10&minus;&sup7; &times; 0,866 &times; (100.000)&sup2; / 0,15 &approx; 11.547 N/m (&approx; 1,18 ton-gaya setiap meter!). Latihan: Hitung persentase penurunan gaya F_m jika jarak antar-fasa diperbesar dari 120 mm menjadi 180 mm pada arus i_p tetap.</p>
-  <h4>Batas Cakupan</h4><p>Tidak membahas gaya pada konduktor lentur/kabel gantung gardu induk terbuka (Bagian lain IEC 60865-1).</p>
-  <h4>Keterkaitan</h4><p>Memakai nilai i_p Subbab 8.A dan menjadi beban input analisis tegangan lentur Subbab 8.C. Sumber: IEC 60865-1:2011 (Ed. 3.0); IEC 60909-0.</p>
-  <h4>Kesalahan umum</h4><p>Mengabaikan spacer antar-batang paralel dalam satu fasa sehingga saat hubung singkat batang saling menghantam dan merusak isolator.</p>
+  <h4>Definisi &amp; notasi</h4>
+  <p>Torsi pengencangan T (N·m) ≈ K × F_preload × d_baut, dengan K faktor gesekan ulir (tipikal 0,15–0,20 kering) dan F_preload gaya tarik baut (N).</p>
+  <h4>Rumus &amp; prosedur</h4>
+  <p>Gunakan kunci torsi terkalibrasi (bukan kunci pas manual). Kencangkan secara menyilang bertahap hingga torsi target (misal M8 ≈ 20–25 N·m; M10 ≈ 40–50 N·m; M12 ≈ 70–85 N·m sesuai pelapisan & kelas baut pabrikan). Beri garis cat vertikal melintasi mur dan batang sesudah verifikasi.</p>
+  <h4>Contoh &amp; latihan</h4>
+  <p>Contoh: Pada panel SDP 800 A dengan baut M10 kelas 8.8, tim memakai kunci torsi yang diatur ke 45 N·m dan memasang ring pegas Belleville menghadap ke dalam menekan ring datar lebar. Garis cat saksi kuning memudahkan inspeksi visual setahun berikutnya bila ada mur bergeser. Latihan: Mengapa pengencangan berlebihan hingga melampaui batas luluh baut justru merusak sambungan?</p>
+  <h4>Batas Cakupan</h4>
+  <p>Klaim garansi pabrikan baut atau protokol pengencangan struktur baja gedung tinggi tidak dicakup.</p>
+  <h4>Keterkaitan</h4>
+  <p>Mendukung verifikasi FAT dan laporan torsi pada Bab 19 Subbab E.</p>
+  <h4>Kesalahan umum</h4>
+  <p>Mengencangkan baut busbar memakai impact wrench tanpa batas torsi sehingga ulir dol atau merusak pelapis timah batang.</p>
   </details>
+
   <details>
-  <summary><h3>C. Tegangan Lentur, Momen Penampang, dan Batas Plastis Busbar</h3></summary>
-  <p><strong>Catatan:</strong> Memeriksa apakah batang busbar sanggup menahan lenturan akibat gaya hubung singkat.</p>
+  <summary><h3>C. Perancangan sambungan fleksibel (laminated shunt/braid) peredam getaran</h3></summary>
+  <p><strong>Catatan:</strong> Menghubungkan terminal breaker atau trafo dengan busbar kaku tanpa memindahkan beban mekanis.</p>
   <p><strong>Brief:</strong></p>
-  <h4>Tujuan</h4><p>Pembaca mampu menghitung momen inersia (I_tot), modulus penampang (Z_tot), momen lentur (M_m), dan tegangan lentur (&sigma;_m) terhadap batas luluh tembaga atau aluminium.</p>
+  <h4>Tujuan</h4>
+  <p>Mampu memilih penghantar fleksibel tembaga berlapis (laminated copper shunt atau braid) untuk terminasi ACB dan gardu.</p>
   <h4>Poin bahasan</h4>
   <ul>
-    <li>Perbedaan kekuatan sumbu kuat (edge-to-edge) vs sumbu lemah (flat-facing) terhadap arah gaya antar-fasa.</li>
-    <li>Rumus momen inersia penampang persegi panjang: I = d &middot; b&sup3; / 12 dan modulus penampang: Z = d &middot; b&sup2; / 6.</li>
-    <li>Momen lentur maksimum balok menerus: M_m = F_m &middot; l&sup2; / &beta; (misalnya &beta; = 10 atau 12 sesuai jenis tumpuan).</li>
-    <li>Koreksi suhu kuat luluh material (contoh: R_p0.2 tembaga turun sekitar 0,1%/&deg;C di atas 20 &deg;C).</li>
-    <li>Faktor plastisitas q = 1,5 untuk penampang persegi panjang menurut IEC 60865-1 karena gangguan bersifat transien jarang terjadi.</li>
+    <li>Fungsi sambungan fleksibel mengisolasi getaran mekanis trafo dan hentakan buka-tutup ACB</li>
+    <li>Perbedaan laminated flat shunt (foil tembaga tipis) vs braided copper strap</li>
+    <li>Batas radius tekuk minimum dan arah fleksibilitas utama</li>
+    <li>Penyesuaian ampacity shunt berlapis terhadap disipasi udara terbuka</li>
+    <li>Sumber: praktik perakitan IEC 61439-2</li>
   </ul>
-  <h4>Definisi &amp; notasi</h4><p>I_tot = momen inersia (m&sup4;); Z_tot = modulus penampang (m&sup3;); M_m = momen lentur (N&middot;m); &sigma;_m = tegangan lentur (MPa); R_p0.2 = kuat luluh (MPa); q = faktor plastisitas (1,5).</p>
-  <h4>Rumus &amp; prosedur</h4><p>Langkah pemeriksaan kekuatan: (1) hitung Z_tot sesuai arah gaya terhadap orientasi batang, (2) hitung M_m dengan panjang span l, (3) hitung &sigma;_m = V_&sigma; &middot; M_m / Z_tot, (4) hitung batas izin &sigma;_limit = q &middot; R_p0.2(T_op), (5) pastikan &sigma;_m &le; &sigma;_limit; bila tidak, perpendek jarak penyangga l.</p>
-  <h4>Contoh &amp; latihan</h4><p>Contoh: Batang E-Cu 80&times;10 mm (d = 0,01 m, b = 0,08 m) memiliki Z_tot = 0,01 &times; 0,08&sup2; / 6 = 1,067&times;10&minus;&sup5; m&sup3;. Pada R_p0.2(85 &deg;C) = 233,75 MPa dan q = 1,5, batas izin adalah &sigma;_limit = 350,6 MPa. Latihan: Hitung pengaruh memperpendek jarak penyangga l dari 0,8 m menjadi 0,4 m terhadap besarnya momen lentur M_m (turun menjadi 1/4).</p>
-  <h4>Batas Cakupan</h4><p>Tidak membahas kelelahan logam siklik jangka panjang atau deformasi gempa.</p>
-  <h4>Keterkaitan</h4><p>Menghubungkan gaya F_m Subbab 8.B dengan uji resonansi alami Subbab 8.D. Sumber: IEC 60865-1:2011 (Ed. 3.0); IEC 60909-0.</p>
-  <h4>Kesalahan umum</h4><p>Menghitung momen inersia menggunakan sumbu salah sehingga desain tampak aman padahal gagal lentur pada arah sumbu lemah.</p>
+  <h4>Definisi &amp; notasi</h4>
+  <p>Laminated shunt ialah tumpukan lembaran tembaga tipis (0,1–0,3 mm) yang dilas tekan di kedua ujungnya membentuk blok kontak padat.</p>
+  <h4>Rumus &amp; prosedur</h4>
+  <p>Pasang shunt dengan kelengkungan S atau U pendek sehingga memungkinkan pergeseran termal/mekanis ±3–5 mm. Pastikan arah lentur tegak lurus terhadap sumbu lebar lembaran agar lembaran tidak tertekuk menyamping.</p>
+  <h4>Contoh &amp; latihan</h4>
+  <p>Contoh: Koneksi antara bushing tegangan rendah trafo 1.600 kVA dan busbar kaku MDP memakai tiga shunt tembaga fleksibel 100 × 10 mm² berlapis per fasa. Tanpa shunt ini, getaran 100 Hz trafo dapat meretakkan isolator keramik atau mengendurkan baut bushing. Latihan: Pilih konfigurasi pemasangan shunt bila jarak aksial antara terminal ACB dan busbar utama hanya 120 mm.</p>
+  <h4>Batas Cakupan</h4>
+  <p>Tidak merinci desain sambungan fleksibel mekanis pipa pendingin trafo.</p>
+  <h4>Keterkaitan</h4>
+  <p>Melengkapi konfigurasi terminasi ACB pada Bab 11 Subbab A.</p>
+  <h4>Kesalahan umum</h4>
+  <p>Memasang busbar kaku tembaga langsung dari bushing trafo ke MDP tanpa ruang toleransi fleksibel.</p>
   </details>
+
   <details>
-  <summary><h3>D. Frekuensi Alami (f_c) dan Pemeriksaan Resonansi (50 Hz / 100 Hz)</h3></summary>
-  <p><strong>Catatan:</strong> Mencegah amplifikasi getaran yang dapat memecahkan isolator penyangga.</p>
+  <summary><h3>D. Kompensasi pemuaian termal linier pada bentang busbar panjang</h3></summary>
+  <p><strong>Catatan:</strong> Menghitung perpanjangan fisik batang penghantar akibat kenaikan suhu operasi untuk mencegah tekuk mekanis.</p>
   <p><strong>Brief:</strong></p>
-  <h4>Tujuan</h4><p>Pembaca mampu menghitung frekuensi alami fundamental (f_c) bentang busbar dan menilai faktor amplifikasi dinamik (V_F, V_&sigma;) terhadap frekuensi jala 50 Hz dan harmonik gaya 100 Hz.</p>
+  <h4>Tujuan</h4>
+  <p>Mampu menghitung ΔL pemuaian tembaga dan aluminium serta menentukan kebutuhan ekspansi sambungan pada bentang panel panjang.</p>
   <h4>Poin bahasan</h4>
   <ul>
-    <li>Mengapa gaya elektrodinamik berdenyut pada dua kali frekuensi sistem (2f = 100 Hz untuk sistem 50 Hz).</li>
-    <li>Rumus frekuensi alami balok busbar: f_c = (c / l&sup2;) &middot; &radic;(E &middot; I_tot / m').</li>
-    <li>Bahaya resonansi bila rasio frekuensi &eta; = f_c / f mendekati 1,0 (50 Hz) atau 2,0 (100 Hz).</li>
-    <li>Penerapan faktor dinamik V_F (untuk gaya tumpuan) dan V_&sigma; (untuk tegangan lentur) menurut IEC 60865-1.</li>
-    <li>Cara menggeser frekuensi alami menjauhi pita resonansi: memperpendek span l atau menambah kekakuan penampang.</li>
+    <li>Koefisien muai linier tembaga (17 × 10⁻⁶ /K) vs aluminium (23 × 10⁻⁶ /K)</li>
+    <li>Perhitungan perubahan panjang ΔL = α_L × L × ΔT</li>
+    <li>Konsekuensi jepitan kaku di kedua ujung terhadap timbulnya gaya tekan aksial pada isolator</li>
+    <li>Penempatan expansion joint dan lubang baut oval (sliding clamp)</li>
+    <li>Sumber: sifat termal EN 13601 dan IEC 61439-1</li>
   </ul>
-  <h4>Definisi &amp; notasi</h4><p>f_c = frekuensi alami (Hz); c = koefisien kekakuan tumpuan (misal 3,56 untuk balok menerus multi-span); E = modulus elastisitas (Cu &approx; 120 GPa); m' = massa per meter (kg/m); V_F, V_&sigma; = faktor amplifikasi dinamik.</p>
-  <h4>Rumus &amp; prosedur</h4><p>Prosedur cek resonansi: (1) hitung massa per meter m' dan modulus elastisitas E material, (2) hitung f_c untuk jarak tumpuan l rencana, (3) hitung rasio &eta; = f_c / f, (4) bila f_c dekat dengan f atau 2f maka perbesar/perkecil l hingga aman (biasanya f_c &gt; 2f sehingga V_F = V_&sigma; = 1,0).</p>
-  <h4>Contoh &amp; latihan</h4><p>Contoh: Pada bentang l = 0,8 m, E-Cu 80&times;10 mm (E = 120 GPa, I_tot = 4,267&times;10&minus;&sup7; m&sup4;, m' = 7,12 kg/m, c = 3,56) menghasilkan f_c = (3,56/0,64)&middot;&radic;(120&times;10&sup9;&times;4,267&times;10&minus;&sup7;/7,12) &approx; 472 Hz (&eta; = 9,44, bebas resonansi). Latihan: Evaluasi apakah mengubah span menjadi 1,8 m mendekatkan frekuensi alami ke zona bahaya 100 Hz.</p>
-  <h4>Batas Cakupan</h4><p>Tidak membahas analisis modal 3D untuk struktur kabinet lengkap.</p>
-  <h4>Keterkaitan</h4><p>Menyempurnakan analisis tegangan Subbab 8.C dan menjadi syarat kekuatan isolator di Bab 9.A. Sumber: IEC 60865-1:2011 (Ed. 3.0); IEC 60909-0.</p>
-  <h4>Kesalahan umum</h4><p>Memilih jarak penyangga busbar hanya agar hemat jumlah isolator tanpa mengecek apakah frekuensi alaminya jatuh tepat di 100 Hz.</p>
+  <h4>Definisi &amp; notasi</h4>
+  <p>ΔL ialah pertambahan panjang batang (mm); α_L adalah koefisien muai panas linier (K⁻¹); L panjang awal (mm); ΔT selisih suhu operasi terhadap suhu pemasangan (K).</p>
+  <h4>Rumus &amp; prosedur</h4>
+  <p>Hitung ΔL untuk seksi busbar utama lurus ≥ 3 m pada ΔT operasi penuh (misal 25 °C ke 85 °C, ΔT = 60 K). Bila ΔL > 2 mm, pasang satu tumpuan jepit tetap (fixed point) di tengah dan biarkan penyangga ujung berfungsi sebagai dudukan geser atau tambahkan braided expansion link.</p>
+  <h4>Contoh &amp; latihan</h4>
+  <p>Contoh: Deretan 5 kubikel MDP memiliki busbar utama tembaga lurus sepanjang L = 5.000 mm. Saat suhu naik dari 25 °C ke 85 °C (ΔT = 60 K), pemuaian linier ΔL = 17×10⁻⁶ × 5.000 × 60 = 5,1 mm. Untuk aluminium, ΔL = 23×10⁻⁶ × 5.000 × 60 = 6,9 mm. Latihan: Tentukan posisi pemasangan fixed point dan jumlah expansion link pada busbar sepanjang 8 m.</p>
+  <h4>Batas Cakupan</h4>
+  <p>Pemuaian rangka lemari baja panel (α ≈ 12 × 10⁻⁶/K) diperlakukan terpisah sebagai selisih gerak relatif.</p>
+  <h4>Keterkaitan</h4>
+  <p>Terhubung dengan penataan dudukan isolator pada Bab 9 Subbab D.</p>
+  <h4>Kesalahan umum</h4>
+  <p>Membaut mati seluruh klem busbar utama aluminium sepanjang 6 meter tanpa celah geser sehingga isolator ujung retak akibat dorongan termal.</p>
   </details>
+
   <details>
-  <summary><h3>E. Kenaikan Suhu Adiabatik Hubung Singkat dan Batas Termal Busbar</h3></summary>
-  <p><strong>Catatan:</strong> Memastikan busbar tidak meleleh atau merusak isolasi selama durasi pemutusan gangguan.</p>
+  <summary><h3>E. Sambungan bimetallic dan pencegahan relaksasi mulur (creep) pada aluminium</h3></summary>
+  <p><strong>Catatan:</strong> Menjaga keandalan jangka panjang sambungan aluminium agar tekanan baut tidak turun drastis seiring waktu.</p>
   <p><strong>Brief:</strong></p>
-  <h4>Tujuan</h4><p>Pembaca mampu menghitung kenaikan suhu adiabatik (&Delta;T_sc) akibat arus hubung singkat selama durasi t_fault dan memverifikasi suhu akhir terhadap batas maksimum.</p>
+  <h4>Tujuan</h4>
+  <p>Mampu merancang rakitan sambungan Cu-Al yang tahan mulur termal dan korosi lembap.</p>
   <h4>Poin bahasan</h4>
   <ul>
-    <li>Asumsi pemanasan adiabatik selama gangguan singkat (&le; beberapa detik): seluruh energi panas tersimpan di dalam logam tanpa pendinginan konveksi.</li>
-    <li>Rumus kenaikan suhu adiabatik: &Delta;T_sc = (&rho;_res &middot; I_k''&sup2; &middot; t_fault) / (A&sup2; &middot; &rho;_m &middot; c_p).</li>
-    <li>Contoh nilai batas suhu akhir pasca-hubung singkat untuk busbar telanjang (sekitar 200–250 &deg;C tergantung standar/isolasi yang menempel).</li>
-    <li>Pentingnya mencocokkan t_fault dengan waktu pemutusan proteksi maksimum (misalnya 0,5 s atau 1,0 s untuk koordinasi ACB).</li>
-    <li>Rumus ukuran penampang minimum termal: A_min = (I_k'' &middot; &radic;t_fault) / k_material.</li>
+    <li>Sifat aluminium mengalami deformasi mulur plastis pada tekanan kontak berlebih dan suhu tinggi</li>
+    <li>Penggunaan pelat bimetallic Cu-Al yang dibentuk secara explosion/friction welding</li>
+    <li>Peran washer pegas tegangan tinggi untuk mengkompensasi penurunan tebal mikro</li>
+    <li>Jadwal re-torqueing dan audit termografi berkala khusus sambungan aluminium</li>
+    <li>Sumber: panduan teknis sambungan aluminium IEEE/IEC</li>
   </ul>
-  <h4>Definisi &amp; notasi</h4><p>&Delta;T_sc = kenaikan suhu hubung singkat (K); t_fault = durasi gangguan (s); &rho;_m = massa jenis (kg/m&sup3;); c_p = kalor jenis (Cu &approx; 385 J/(kg&middot;K)); T_final = T_op + &Delta;T_sc (&deg;C).</p>
-  <h4>Rumus &amp; prosedur</h4><p>Prosedur verifikasi termal singkat: (1) tetapkan arus gangguan RMS dan durasi t_fault sesuai I_cw sistem, (2) hitung &Delta;T_sc menggunakan resistivitas pada suhu kerja awal T_op, (3) jumlahkan T_final = T_op + &Delta;T_sc, (4) bandingkan dengan batas izin isolasi/penyangga yang bersentuhan dengan busbar.</p>
-  <h4>Contoh &amp; latihan</h4><p>Contoh: Busbar E-Cu A = 800 mm&sup2; (8&times;10&minus;&sup4; m&sup2;) memikul I_k'' = 50 kA selama t_fault = 1,0 s dari suhu awal 85 &deg;C. Dengan &rho;_res = 2,16&times;10&minus;&sup8; &Omega;&middot;m, &rho;_m = 8900 kg/m&sup3;, c_p = 385 J/(kg&middot;K), diperoleh &Delta;T_sc &approx; 24,6 &deg;C sehingga T_final &approx; 109,6 &deg;C (jauh di bawah batas 250 &deg;C). Latihan: Hitung T_final jika penampang dikurangi menjadi hanya 200 mm&sup2; pada kondisi gangguan yang sama.</p>
-  <h4>Batas Cakupan</h4><p>Tidak membahas pemanasan non-adiabatik pada kabel berisolasi tegangan menengah (IEC 60949/60986).</p>
-  <h4>Keterkaitan</h4><p>Menutup verifikasi hubung singkat Bab 8 dan menyediakan beban mekanis bagi pemilihan isolator di Bab 9. Sumber: IEC 60865-1:2011 (Ed. 3.0); IEC 60909-0.</p>
-  <h4>Kesalahan umum</h4><p>Menggunakan waktu trip instan (0,02 s) pada perhitungan termal busbar utama MDP yang sebenarnya ditahan 0,5 s oleh ACB kategori B.</p>
+  <h4>Definisi &amp; notasi</h4>
+  <p>Creep (mulur) adalah pengurangan ketebalan material secara bertahap di bawah tekanan tekan konstan yang menyebabkan gaya jepit baut menurun.</p>
+  <h4>Rumus &amp; prosedur</h4>
+  <p>Pada antarmuka aluminium-ke-tembaga, terapkan: (1) luas bidang kontak lebih besar untuk menekan tekanan spesifik, (2) pelat bimetallic atau pelapisan timah penuh, (3) ring datar ekstra lebar di kedua sisi untuk menyebar beban, dan (4) ring pegas Belleville untuk menjaga gaya tekan sisa.</p>
+  <h4>Contoh &amp; latihan</h4>
+  <p>Contoh: Pada SDP 1.000 A berbusbar aluminium yang menerima kabel incoming tembaga 300 mm², sambungan langsung tanpa washer lebar membuat tekanan melampaui batas luluh lokal aluminium saat beban puncak 80 °C, lalu melonggar saat panel dingin. Pemasangan pelat transisi bimetallic + Belleville washer menstabilkan resistansi kontak. Latihan: Susun urutan komponen mur-baut dari sisi Cu ke sisi Al pada sambungan bimetallic.</p>
+  <h4>Batas Cakupan</h4>
+  <p>Pengujian umur percepatan termal 2.000 siklus di laboratorium tidak diuraikan.</p>
+  <h4>Keterkaitan</h4>
+  <p>Menutup isu keandalan sambungan Bab 8 yang diperkuat oleh sifat korosi di Bab 4 Subbab D.</p>
+  <h4>Kesalahan umum</h4>
+  <p>Menggunakan ring datar kecil standar baja untuk mengencangkan busbar aluminium lunak sehingga ring tenggelam ke dalam permukaan logam.</p>
   </details>
 </details>
 
 <details>
-<summary><h2>Bab 9: Isolator Penyangga, Sambungan Baut, dan Jarak Bebas/Rambat</h2></summary>
-<p><strong>Catatan:</strong> Membahas ketahanan mekanis isolator penyangga, torsi sambungan baut, koordinasi isolasi jarak udara/rambat menurut IEC 61439-1, dan inspeksi termografi.</p>
+<summary><h2>Bab 9: Isolator Busbar, Jarak Udara (Clearance), dan Jarak Rambat (Creepage)</h2></summary>
+<p><strong>Catatan:</strong> Bab ini menguraikan aturan isolasi geometris dan pemilihan material penyangga di dalam panel tegangan rendah berdasarkan IEC 61439-1:2020 agar terhindar dari loncatan bunga api (flashover) maupun kebocoran arus permukaan (tracking).</p>
+
   <details>
-  <summary><h3>A. Pemilihan Isolator Penyangga Busbar dan Kekuatan Kantilever</h3></summary>
-  <p><strong>Catatan:</strong> Memilih tumpuan mekanis yang tahan terhadap gaya hubung singkat dan suhu kerja.</p>
+  <summary><h3>A. Jarak udara minimum berdasarkan tegangan ketahanan impuls Uimp</h3></summary>
+  <p><strong>Catatan:</strong> Menentukan jarak terpendek melalui udara antara dua bagian bertegangan berbeda atau ke bodi panel.</p>
   <p><strong>Brief:</strong></p>
-  <h4>Tujuan</h4><p>Pembaca mampu memilih isolator penyangga (busbar support) berdasarkan gaya reaksi dinamik, kekuatan kantilever, kelas suhu, dan ketahanan api material.</p>
+  <h4>Tujuan</h4>
+  <p>Mampu membaca dan menerapkan Tabel 1 IEC 61439-1:2020 untuk menetapkan jarak udara minimum (clearance) sesuai Uimp.</p>
   <h4>Poin bahasan</h4>
   <ul>
-    <li>Gaya reaksi pada tumpuan perantara: F_d = V_F &middot; &alpha;_react &middot; F_m &middot; l (faktor reaksi &alpha;_react = 1,1 untuk bentang menerus).</li>
-    <li>Pengertian rating kuat lentur kantilever (cantilever strength) isolator resin epoksi atau SMC/DMC.</li>
-    <li>Jarak spasi penyangga maksimum agar nilai F_d tidak melampaui rating mekanis isolator.</li>
-    <li>Sifat ketahanan termal dan retardansi api (UL 94 V-0 / glow wire test) material isolator.</li>
-    <li>Integrasi dudukan sisir (comb support) untuk sistem busbar multi-batang paralel.</li>
+    <li>Hubungan langsung antara nilai Uimp (2,5; 4; 6; 8; 12 kV) dan jarak udara (mm)</li>
+    <li>Perbedaan clearance standar vs ruang di bawah 2.000 mdpl</li>
+    <li>Nilai minimum praktis pada MDP 400 V (Uimp = 8 kV → clearance ≥ 8 mm)</li>
+    <li>Pemeriksaan jarak tersempit di kepala baut, ujung lug kabel, dan belakang breaker</li>
+    <li>Sumber: IEC 61439-1:2020 klausul 8.3.2 dan Tabel 1</li>
   </ul>
-  <h4>Definisi &amp; notasi</h4><p>F_d = gaya desain pada isolator (N); &alpha;_react = faktor reaksi tumpuan (1,1); F_cant = batas kuat kantilever isolator (N); SMC = Sheet Moulding Compound.</p>
-  <h4>Rumus &amp; prosedur</h4><p>Prosedur pemilihan: (1) ambil nilai F_m dan V_F dari Bab 8, (2) hitung gaya desain pada tumpuan tengah F_d, (3) pastikan F_cant &gt; F_d dengan margin keselamatan memadai, (4) periksa kecocokan suhu kontinu dan indeks CTI material isolator.</p>
-  <h4>Contoh &amp; latihan</h4><p>Contoh: Pada bentang l = 0,5 m dengan F_m = 11.547 N/m, V_F = 1,0, dan &alpha;_react = 1,1, gaya desain pada penyangga tengah sekitar 6351 N (6,35 kN); isolator dipilih dengan rating kantilever minimal &ge; 8–10 kN. Latihan: Tentukan jarak bentang maksimum yang aman jika isolator yang tersedia hanya berating kantilever 4,5 kN.</p>
-  <h4>Batas Cakupan</h4><p>Tidak membahas isolator porselen atau komposit gardu induk tegangan tinggi di atas 1 kV.</p>
-  <h4>Keterkaitan</h4><p>Menggunakan hasil beban mekanis dari Bab 8.B–8.D dan menyiapkan parameter material untuk jarak rambat Subbab 9.D. Sumber: IEC 61439-1 Tabel 1–2; IEC 60664-1.</p>
-  <h4>Kesalahan umum</h4><p>Menggunakan penyangga plastik standar berbiaya murah yang mudah patah dan terbakar ketika menerima hentakan gaya 10 kN.</p>
+  <h4>Definisi &amp; notasi</h4>
+  <p>Clearance adalah jarak garis lurus terpendek di udara antara dua bagian konduktif (mm); Uimp ialah tegangan impuls pengenal (kV).</p>
+  <h4>Rumus &amp; prosedur</h4>
+  <p>Identifikasi nilai Uimp panel (misal 8 kV untuk MDP OVC IV atau 6 kV untuk SDP OVC III). Buka Tabel 1 IEC 61439-1 untuk memperoleh jarak minimum (misal 6 kV → 5,5 mm; 8 kV → 8,0 mm; 12 kV → 14,0 mm). Tambahkan margin konstruksi pabrikasi ≥ 2–4 mm untuk toleransi pelat dan baut.</p>
+  <h4>Contoh &amp; latihan</h4>
+  <p>Contoh: Pada MDP dengan Uimp = 8 kV, jarak udara bersih antara kepala baut fasa L1 dan L2 adalah 9 mm, namun ketika ring lebar dipasang jaraknya menyempit menjadi 6 mm. Kondisi ini melanggar syarat 8 mm dan harus diperbaiki dengan memperlebar jarak sumbu atau menyisipkan penghalang isolasi. Latihan: Tentukan clearance minimum panel distribusi dengan Uimp = 6 kV.</p>
+  <h4>Batas Cakupan</h4>
+  <p>Koreksi tekanan udara ekstrem untuk instalasi pegunungan > 2.000 mdpl hanya disinggung sebagai batas penerapan.</p>
+  <h4>Keterkaitan</h4>
+  <p>Mengambil parameter Uimp dari Bab 2 Subbab C dan berpasangan dengan creepage di Subbab B.</p>
+  <h4>Kesalahan umum</h4>
+  <p>Mengukur jarak udara dari sumbu-ke-sumbu baut alih-alih dari tepi logam paling menonjol (ujung mur/ring).</p>
   </details>
+
   <details>
-  <summary><h3>B. Perhitungan Torsi dan Tekanan Kontak Sambungan Baut Busbar</h3></summary>
-  <p><strong>Catatan:</strong> Memastikan resistansi kontak rendah dan stabil tanpa melukai logam busbar.</p>
+  <summary><h3>B. Jarak rambat minimum berdasarkan tegangan Ui, derajat polusi, dan CTI</h3></summary>
+  <p><strong>Catatan:</strong> Mencegah kegagalan isolasi permukaan akibat debu konduktif dan kelembapan yang menempel pada isolator.</p>
   <p><strong>Brief:</strong></p>
-  <h4>Tujuan</h4><p>Pembaca mampu menentukan kelas baut, diameter, torsi pengencangan, susunan ring pegas, dan aturan penandaan torque seal pada sambungan busbar.</p>
+  <h4>Tujuan</h4>
+  <p>Mampu menghitung atau membaca jarak rambat (creepage) minimum menggunakan Ui, tingkat polusi (PD 1–4), dan kelompok bahan isolasi (I–IIIb).</p>
   <h4>Poin bahasan</h4>
   <ul>
-    <li>Geometri overlap sambungan standar: panjang tumpang tindih minimal sama dengan lebar batang terkecil (overlap = lebar).</li>
-    <li>Fungsi ring datar lebar untuk menyebarkan gaya tekan merata dan mencegah deformasi permanen (creep) terutama pada aluminium.</li>
-    <li>Penggunaan ring pegas cakram (Belleville washer) untuk mengompensasi siklus pemuaian dan penyusutan termal.</li>
-    <li>Acuan kelas kekuatan baut (misalnya grade 8.8 baja galvanis atau stainless steel A2-70) dan nilai torsi acuan M8, M10, M12.</li>
-    <li>Pemberian garis cat penanda (torque seal/tamper mark) setelah verifikasi kunci torsi terkalibrasi.</li>
+    <li>Definisi tingkat polusi: PD 2 (perkantoran kering) vs PD 3 (industri/ruang trafo berdebu)</li>
+    <li>Klasifikasi kelompok bahan isolasi menurut Comparative Tracking Index (CTI)</li>
+    <li>Perbedaan creepage terhadap clearance pada lingkungan lembap dan berdebu</li>
+    <li>Penggunaan rusuk/sirip (ribs) pada permukaan isolator untuk memperpanjang lintasan</li>
+    <li>Sumber: IEC 61439-1:2020 klausul 8.3.3 dan Tabel 2</li>
   </ul>
-  <h4>Definisi &amp; notasi</h4><p>M_T = torsi pengencangan (N&middot;m); Overlap = panjang tumpang tindih sambungan (mm); Grade 8.8 = kuat tarik nominal 800 MPa.</p>
-  <h4>Rumus &amp; prosedur</h4><p>Prosedur penyambungan baku: (1) pastikan bidang kontak rata, bersih, dan bebas cat/selongsong, (2) tentukan jumlah baut sesuai lebar batang (misal 2–4 baut untuk lebar 60–100 mm), (3) pasang baut beserta ring lebar dan ring pegas, (4) kencangkan bertahap memakai kunci torsi terkalibrasi hingga nilai M_T pabrikan, (5) beri tanda torque seal.</p>
-  <h4>Contoh &amp; latihan</h4><p>Contoh: Sambungan busbar E-Cu 80&times;10 mm memakai overlap 80 mm dengan 4 baut M10 grade 8.8; torsi tipikal berada pada kisaran sekitar 40–45 N&middot;m sesuai spesifikasi pabrikan/kondisi pelumasan (wajib merujuk tabel pabrikan baut). Latihan: Sebutkan 3 akibat buruk pengencangan berlebih (over-torque) pada sambungan busbar aluminium.</p>
-  <h4>Batas Cakupan</h4><p>Tidak membahas pengelasan laser atau penyambungan brazing industri pada komponen busbar.</p>
-  <h4>Keterkaitan</h4><p>Menindaklanjuti sambungan bimetallik Bab 5.C dan menjadi titik pemeriksaan wajib saat FAT/SAT di Bab 19. Sumber: IEC 61439-1 Tabel 1–2; IEC 60664-1.</p>
-  <h4>Kesalahan umum</h4><p>Mengencangkan baut busbar hanya dengan kunci pas biasa tanpa kunci torsi lalu melewatkan pemberian tanda verifikasi.</p>
+  <h4>Definisi &amp; notasi</h4>
+  <p>Creepage ialah jarak terpendek sepanjang permukaan bahan isolasi antara dua konduktor (mm); CTI adalah indeks ketahanan bahan terhadap jejak karbon permukaan (V); PD (Pollution Degree) tingkat kekotoran udara.</p>
+  <h4>Rumus &amp; prosedur</h4>
+  <p>Tetapkan Ui, pilih PD (umumnya PD 3 untuk panel daya industri dan basement), lalu identifikasi CTI material penyangga (misal Kelompok IIIa: 175 ≤ CTI < 400). Ambil nilai minimum dari Tabel 2 IEC 61439-1 (misal Ui = 690 V, PD 3, IIIa → 10 mm; Ui = 1.000 V, PD 3, IIIa → 16 mm).</p>
+  <h4>Contoh &amp; latihan</h4>
+  <p>Contoh: Pada MDP basement lembap dengan Ui = 690 V dan PD 3, pemakaian isolator CTI Kelompok IIIa mewajibkan jarak rambat ≥ 10 mm. Jika jarak lurus antar-busbar hanya 8 mm, isolator harus memiliki profil beralur/berlekuk agar panjang permukaan rambatnya melampaui 10 mm. Latihan: Mengapa menaikkan kualitas isolator dari CTI 250 ke CTI 600 menurunkan syarat jarak rambat?</p>
+  <h4>Batas Cakupan</h4>
+  <p>Pemodelan pengujian laboratorium CTI IEC 60112 tidak dirinci.</p>
+  <h4>Keterkaitan</h4>
+  <p>Menjadi kriteria seleksi material isolator pada Subbab C.</p>
+  <h4>Kesalahan umum</h4>
+  <p>Menganggap dua benda yang memenuhi jarak udara 8 mm otomatis aman secara jarak rambat di lingkungan pabrik semen (PD 3).</p>
   </details>
+
   <details>
-  <summary><h3>C. Jarak Bebas Udara (Clearance) Berdasarkan U_imp (IEC 61439-1 Tabel 1)</h3></summary>
-  <p><strong>Catatan:</strong> Menentukan celah udara minimum agar tidak terjadi loncatan busur tegangan impuls.</p>
+  <summary><h3>C. Pemilihan bahan isolator (SMC, DMC, epoksi, porselen) dan tahan api</h3></summary>
+  <p><strong>Catatan:</strong> Karakteristik mekanis, suhu kerja, dan ketahanan api penyangga busbar komersial.</p>
   <p><strong>Brief:</strong></p>
-  <h4>Tujuan</h4><p>Pembaca mampu menentukan jarak bebas udara minimum antara bagian bertegangan berlainan fasa atau terhadap rangka tanah berdasarkan tegangan tahan impuls pengenal (U_imp).</p>
+  <h4>Tujuan</h4>
+  <p>Mampu membandingkan keunggulan dan keterbatasan isolator SMC, DMC, resin epoksi, dan porselen untuk panel MDP/SDP.</p>
   <h4>Poin bahasan</h4>
   <ul>
-    <li>Definisi clearance (IEC 61439-1 Klausul 3.6.1): jarak terpendek melalui udara antara dua bagian konduktif.</li>
-    <li>Nilai minimum clearance Tabel 1 IEC 61439-1 (medan tidak homogen, derajat polusi 3, ketinggian &le; 2000 m): U_imp 4 kV &rarr; 3,0 mm; 6 kV &rarr; 5,5 mm; 8 kV &rarr; 8,0 mm; 12 kV &rarr; 14,0 mm.</li>
-    <li>Hubungan tegangan kerja (U_n) dan kategori tegangan lebih (Overvoltage Category III/IV) terhadap U_imp.</li>
-    <li>Pengaruh ketinggian pemasangan di atas 2000 m terhadap faktor koreksi jarak bebas udara.</li>
-    <li>Pentingnya memastikan jarak clearance tidak berkurang oleh kepala baut, mur, atau ujung lug kabel yang menonjol.</li>
+    <li>SMC (Sheet Moulding Compound) dan DMC (Dough Moulding Compound) bertulang serat kaca</li>
+    <li>Resin epoksi cor untuk tegangan tinggi dan kekakuan dielektrik sangat stabil</li>
+    <li>Porselen keramik sebagai bahan tahan panas sangat tinggi namun getas terhadap benturan</li>
+    <li>Syarat ketahanan api uji kawat pijar (glow-wire test IEC 60695-2-10)</li>
+    <li>Sumber: IEC 61439-1 klausul 10.2.3 tentang ketahanan panas abnormal dan api</li>
   </ul>
-  <h4>Definisi &amp; notasi</h4><p>Clearance = jarak bebas di udara (mm); U_imp = tegangan tahan impuls pengenal (kV); Overvoltage Category = tingkat paparan surja petir/pensaklaran.</p>
-  <h4>Rumus &amp; prosedur</h4><p>Prosedur verifikasi: (1) identifikasi nilai U_imp terdeklarasi rangkaian (misalnya 8 kV untuk busbar utama MDP kelas 690–1000 V), (2) baca batas Tabel 1 (8,0 mm untuk 8 kV), (3) ukur jarak terpendek aktual termasuk kepala baut dan pintu panel saat tertutup, (4) beri margin desain lebih besar untuk toleransi fabrikasi.</p>
-  <h4>Contoh &amp; latihan</h4><p>Contoh: Pada MDP dengan ACB/MCCB berating U_imp = 8 kV (seperti kelas 750–800 V U_i), clearance minimum busbar wajib &ge; 8,0 mm (praktik pabrikan sering menjaga &ge; 14 mm di sisi line breaker untuk margin ekstra). Latihan: Tentukan apakah jarak udara 6 mm antara kepala baut fasa L1 dengan rangka baja panel memenuhi syarat U_imp = 8 kV.</p>
-  <h4>Batas Cakupan</h4><p>Tidak membahas uji impuls tegangan tinggi laboratorium secara rinci (ditinjau ringkas pada Bab 19).</p>
-  <h4>Keterkaitan</h4><p>Berpasangan langsung dengan jarak rambat (creepage) pada Subbab 9.D dan tata letak mekanis Bab 15. Sumber: IEC 61439-1 Tabel 1–2; IEC 60664-1.</p>
-  <h4>Kesalahan umum</h4><p>Mengukur jarak bebas hanya di antara dua sisi batang tembaga tanpa memperhitungkan tonjolan kepala baut atau defleksi pintu saat ditekan.</p>
+  <h4>Definisi &amp; notasi</h4>
+  <p>SMC/DMC ialah komposit poliester termoset penguat serat kaca yang tahan panas ~130–155 °C dan mudah dicetak dalam bentuk sisir busbar; UL 94 V-0 menandakan pemadaman api mandiri.</p>
+  <h4>Rumus &amp; prosedur</h4>
+  <p>Pilih material berdasarkan tiga kriteria: suhu kontinu busbar (wajib > 90 °C), gaya kantilever gangguan dari Bab 7, dan syarat self-extinguishing (UL 94 V-0 atau glow-wire 960 °C untuk bagian pendukung komponen berarus).</p>
+  <h4>Contoh &amp; latihan</h4>
+  <p>Contoh: Dudukan sisir busbar utama MDP 2.500 A memakai SMC berperingkat UL 94 V-0 dengan suhu defleksi panas > 200 °C. Bahan termoplastik murah seperti PVC atau akrilik biasa tidak boleh menjadi penyangga mekanis busbar utama karena akan melunak pada beban puncak. Latihan: Evaluasi penggantian isolator porselen dengan DMC di area rawan getaran mekanis.</p>
+  <h4>Batas Cakupan</h4>
+  <p>Sintesis kimia resin polimer tidak termasuk dalam lingkup buku instalasi listrik.</p>
+  <h4>Keterkaitan</h4>
+  <p>Menindaklanjuti perhitungan beban mekanis isolator pada Bab 7 Subbab D.</p>
+  <h4>Kesalahan umum</h4>
+  <p>Menggunakan potongan pipa PVC atau papan kayu lapis/triplek sebagai pengganjal busbar pada modifikasi lapangan.</p>
   </details>
+
   <details>
-  <summary><h3>D. Jarak Rambat (Creepage) Berdasarkan U_i, Derajat Polusi, dan CTI</h3></summary>
-  <p><strong>Catatan:</strong> Mencegah kegagalan tracking permukaan isolator akibat debu dan kelembapan.</p>
+  <summary><h3>D. Penempatan penyangga untuk meminimalkan lendutan mekanis dan resonansi</h3></summary>
+  <p><strong>Catatan:</strong> Menentukan pola distribusi tumpuan agar busbar tidak bergetar dan aman di setiap perubahan arah.</p>
   <p><strong>Brief:</strong></p>
-  <h4>Tujuan</h4><p>Pembaca mampu menentukan jarak rambat minimum sepanjang permukaan isolator berdasarkan tegangan isolasi pengenal (U_i), derajat polusi 3, dan kelompok material CTI.</p>
+  <h4>Tujuan</h4>
+  <p>Mampu merencanakan lokasi penyangga busbar pada bentang lurus, tikungan siku 90°, dan dekat titik beban berat breaker.</p>
   <h4>Poin bahasan</h4>
   <ul>
-    <li>Definisi creepage distance (IEC 61439-1 Klausul 3.6.2): jarak terpendek sepanjang permukaan bahan isolator padat antara dua bagian konduktif.</li>
-    <li>Aturan mutlak: jarak rambat tidak pernah boleh lebih kecil daripada jarak bebas udara (creepage &ge; clearance).</li>
-    <li>Pengelompokan derajat polusi mikro-lingkungan (1 hingga 4); panel industri dan gedung komersial umumnya mengacu Derajat Polusi 3.</li>
-    <li>Klasifikasi kelompok material isolasi menurut Comparative Tracking Index (CTI): Grup I (&ge; 600), Grup II (400–599), Grup IIIa/IIIb (100–399).</li>
-    <li>Catatan bahwa grup material IIIb tidak direkomendasikan pada derajat polusi 3 di atas 630 V.</li>
+    <li>Penempatan isolator tambahan tepat di dekat ujung terminal breaker berat dan sambungan fleksibel</li>
+    <li>Pemasangan klem pengikat antar-batang paralel (inter-phase/spacer) untuk mencegah benturan</li>
+    <li>Menghindari panjang bentang yang memicu frekuensi alami mendekati 100 Hz (2 × f)</li>
+    <li>Pengaturan jarak seragam terhadap tinggi bingkai standar lemari</li>
+    <li>Sumber: IEC 60865-1:2011</li>
   </ul>
-  <h4>Definisi &amp; notasi</h4><p>Creepage = jarak rambat permukaan (mm); U_i = tegangan isolasi pengenal (V); CTI = Comparative Tracking Index (indeks ketahanan pelacakan listrik permukaan).</p>
-  <h4>Rumus &amp; prosedur</h4><p>Langkah penentuan: (1) pastikan U_i rangkaian (misal 690 V atau 800 V), (2) tetapkan derajat polusi (umumnya 3), (3) periksa sertifikat CTI material penyangga, (4) baca Tabel 2 IEC 61439-1, (5) gunakan alur/rusuk (ribs) pada permukaan isolator bila jarak lurus fisik sempit.</p>
-  <h4>Contoh &amp; latihan</h4><p>Contoh: Pada pemutus daya berating U_i = 750–800 V dengan derajat polusi 3, standar IEC 61439-1 Tabel 2 mensyaratkan jarak rambat minimum 12,5 mm (untuk grup material umum yang sesuai). Latihan: Jelaskan mengapa permukaan isolator beralur bergelombang dapat memiliki jarak rambat jauh lebih besar daripada tinggi fisiknya.</p>
-  <h4>Batas Cakupan</h4><p>Tidak membahas metode pengujian tetesan elektrolit laboratorium CTI sesuai IEC 60112.</p>
-  <h4>Keterkaitan</h4><p>Melengkapi koordinasi isolasi udara Subbab 9.C dan diterapkan langsung pada desain kompartemen Bab 15. Sumber: IEC 61439-1 Tabel 1–2; IEC 60664-1.</p>
-  <h4>Kesalahan umum</h4><p>Menggunakan isolator bekas atau berdebu konduktif tebal di ruangan lembap yang secara efektif memangkas jarak rambat dan memicu flashover.</p>
+  <h4>Definisi &amp; notasi</h4>
+  <p>Spacer adalah pengganjal isolasi antar-batang paralel satu fasa yang menjaga jarak s dan membagi beban lentur; frekuensi alami f_c batang harus dihindari agar tidak terjadi resonansi elektromagnetik 2f.</p>
+  <h4>Rumus &amp; prosedur</h4>
+  <p>Tempatkan tumpuan pertama dalam jarak ≤ 200 mm dari titik terminasi MCCB/ACB atau tikungan L, lalu distribusikan sisa bentang merata ≤ jarak maksimum l dari perhitungan Bab 7. Untuk susunan 2–3 batang paralel, sisipkan spacer setiap 300–400 mm.</p>
+  <h4>Contoh &amp; latihan</h4>
+  <p>Contoh: Batang tembaga 100×10 mm² yang membentang 2,4 m dari sisi trafo ke busbar utama ditopang dengan 5 buah isolator (jarak antar-tumpuan 600 mm) dengan penguat tambahan di titik tekukan 90° untuk meredam gaya lateral saat hubung singkat. Latihan: Identifikasi titik lemah pada bentang busbar berbentuk L yang hanya ditumpu di kedua ujung.</p>
+  <h4>Batas Cakupan</h4>
+  <p>Analisis modal dinamis numerik tiga dimensi tidak dicakup.</p>
+  <h4>Keterkaitan</h4>
+  <p>Menghubungkan pemuaian termal Bab 8 Subbab D dengan dukungan fisik isolator.</p>
+  <h4>Kesalahan umum</h4>
+  <p>Meletakkan hanya dua tumpuan isolator di ujung batang panjang sehingga menimbulkan dengungan keras (hum 100 Hz) selama operasi normal.</p>
   </details>
+
   <details>
-  <summary><h3>E. Inspeksi Termografi Inframerah pada Titik Sambungan Busbar</h3></summary>
-  <p><strong>Catatan:</strong> Mendeteksi sambungan baut longgar atau hot-spot sebelum berkembang menjadi kebakaran.</p>
+  <summary><h3>E. Pencegahan tracking permukaan dan pengembunan di daerah tropis lembap</h3></summary>
+  <p><strong>Catatan:</strong> Strategi menjaga kinerja isolasi di iklim berkelembapan relatif tinggi seperti Indonesia (RH 75–95%).</p>
   <p><strong>Brief:</strong></p>
-  <h4>Tujuan</h4><p>Pembaca mampu merencanakan dan menafsirkan inspeksi termografi inframerah (IR) pada sambungan busbar MDP/SDP dalam kondisi berbeban.</p>
+  <h4>Tujuan</h4>
+  <p>Mampu menjelaskan proses terbentuknya jalur karbon (tracking) dan menerapkan langkah pencegahan fisik di ruang panel lembap.</p>
   <h4>Poin bahasan</h4>
   <ul>
-    <li>Alasan teknis sambungan kendor menaikkan resistansi kontak lokal sehingga menciptakan anomali panas (&Delta;T).</li>
-    <li>Pengaturan kamera IR yang benar: nilai emisivitas permukaan (&epsilon; tembaga mengilap vs tape isolasi hitam/pelapis).</li>
-    <li>Pengaruh beban saat inspeksi: evaluasi termografi bermakna dilakukan saat arus minimal sekitar 30–50% beban nominal atau dikoreksi kuadrat beban.</li>
-    <li>Kriteria klasifikasi tingkat keparahan &Delta;T relatif antar-fasa sejenis (misal perbedaan kecil vs kritis yang menuntut perbaikan segera).</li>
-    <li>Penerapan jendela inspeksi IR (IR viewing window) agar teknisi tidak perlu membuka pintu panel bertegangan tinggi.</li>
+    <li>Siklus debu higroskopis + kondensasi malam hari membentuk lapisan elektrolit tipis</li>
+    <li>Arus bocor mikro memanaskan permukaan lokal, mengeringkan jalur, dan memicu percikan karbonisasi</li>
+    <li>Langkah pencegahan: pemanas ruang panel (space heater), gasket pintu utuh, dan filtrasi debu</li>
+    <li>Perawatan pembersihan permukaan isolator kering tanpa pelarut agresif</li>
+    <li>Sumber: IEC 60529 dan praktik operasi ruang switchgear tropis</li>
   </ul>
-  <h4>Definisi &amp; notasi</h4><p>&Delta;T_IR = selisih suhu titik sambungan terhadap fasa referensi atau ambien (&deg;C); &epsilon; = emisivitas yang disetel pada kamera termografi.</p>
-  <h4>Rumus &amp; prosedur</h4><p>Prosedur inspeksi: (1) pastikan kondisi beban stabil dan catat arus tiap fasa dengan tang ampere, (2) bidik sambungan sejenis pada tiga fasa dengan sudut sama, (3) sesuaikan setelan emisivitas (atau tempel target hitam ber-emisivitas dikenal), (4) bandingkan &Delta;T antar-fasa dan dokumentasikan foto termal + foto visual untuk jadwal perbaikan.</p>
-  <h4>Contoh &amp; latihan</h4><p>Contoh: Pada MDP berbeban 60% rata-rata, sambungan baut L1 terbaca 62 &deg;C, L2 64 &deg;C, sedangkan L3 mencapai 104 &deg;C (&Delta;T &approx; +40 &deg;C di atas fasa lain). Kondisi ini diklasifikasikan kritis sehingga dijadwalkan shutdown terencana untuk pengecekan ulang permukaan dan torsi. Latihan: Jelaskan mengapa membidik tembaga mengilap tanpa koreksi emisivitas menghasilkan pembacaan suhu semu yang terlalu rendah.</p>
-  <h4>Batas Cakupan</h4><p>Tidak membahas prosedur pengujian ultrasonik korona tegangan menengah.</p>
-  <h4>Keterkaitan</h4><p>Menutup Bab 9 tentang integritas fisik busbar dan menghubungkannya dengan perawatan pemutus di Bab 11 dan K3 panel di Bab 17. Sumber: IEC 61439-1 Tabel 1–2; IEC 60664-1.</p>
-  <h4>Kesalahan umum</h4><p>Mengukur suhu busbar dengan kamera IR saat panel baru berbeban 5% lalu menyimpulkan seluruh sambungan dalam kondisi sempurna.</p>
+  <h4>Definisi &amp; notasi</h4>
+  <p>Tracking ialah pembentukan lintasan konduktif permanen berupa karbon pada permukaan isolator akibat kombinasi kontaminasi dan kelembapan; RH adalah kelembapan relatif udara (%).</p>
+  <h4>Rumus &amp; prosedur</h4>
+  <p>Jaga suhu internal panel selalu ≥ 3–5 °C di atas titik embun (dew point) ruang sekitar. Gunakan inspeksi visual berkala untuk mendeteksi bercak hitam kecokelatan atau jejak serbuk putih pada permukaan isolator SMC.</p>
+  <h4>Contoh &amp; latihan</h4>
+  <p>Contoh: Pada SDP luar gedung di wilayah pesisir dengan RH 90% dan semprotan garam laut, lapisan debu lembap memicu flashover antar-fasa melalui permukaan isolator dalam 18 bulan. Pemasangan space heater 50 W dengan higrostat disetel 65% RH dan upgrade gasket IP55 mencegah kondensasi. Latihan: Jelaskan mengapa cairan pembersih berminyak justru memperparah laju tracking.</p>
+  <h4>Batas Cakupan</h4>
+  <p>Pemilihan kapasitas pemanas secara kuantitatif dibahas pada Bab 15 Subbab E.</p>
+  <h4>Keterkaitan</h4>
+  <p>Menghubungkan isu isolator Bab 9 dengan proteksi lingkungan IP di Bab 14.</p>
+  <h4>Kesalahan umum</h4>
+  <p>Mematikan space heater panel saat malam hari untuk menghemat listrik padahal suhu ruangan turun melewati titik embun.</p>
   </details>
 </details>
 
 <details>
-<summary><h2>Bab 10: Pemutus Tenaga MCCB: Konstruksi, Rating, dan Kurva Trip</h2></summary>
-<p><strong>Catatan:</strong> Menguraikan spesifikasi teknis Molded Case Circuit Breaker (MCCB) sebagai pengaman feeder dan incomer menengah berdasarkan IEC 60947-2:2024.</p>
+<summary><h2>Bab 10: Pemutus Sirkuit MCCB menurut IEC 60947-2</h2></summary>
+<p><strong>Catatan:</strong> Bab ini mengulas prinsip kerja, parameter rating, serta fungsi unit trip pada Molded Case Circuit Breaker (MCCB) sebagai tulang punggung proteksi pengumpan utama dan cabang pada panel MDP serta SDP.</p>
+
   <details>
-  <summary><h3>A. Arsitektur MCCB, Rentang Arus, dan Fungsi Isolasi Tampak</h3></summary>
-  <p><strong>Catatan:</strong> Mengenali konstruksi fisik MCCB dan perannya pada MDP/SDP.</p>
+  <summary><h3>A. Konstruksi ruang pemadam busur, mekanisme trip, dan kategori utilisasi A</h3></summary>
+  <p><strong>Catatan:</strong> Anatomi internal MCCB dan alasan perbedaan ketahanan hubung singkatnya dari pemutus perumahan.</p>
   <p><strong>Brief:</strong></p>
-  <h4>Tujuan</h4><p>Pembaca mampu mengidentifikasi bagian utama MCCB, rentang arus kerjanya (16 A hingga 1600 A), dan syarat tanda kelayakan isolasi (suitability for isolation) sesuai IEC 60947-2:2024.</p>
+  <h4>Tujuan</h4>
+  <p>Mampu mengidentifikasi bagian utama MCCB (kontak, arc chute, mekanisme toggle, trip unit) serta arti kategori utilisasi A.</p>
   <h4>Poin bahasan</h4>
   <ul>
-    <li>Struktur selungkup cetakan (molded case) kedap yang membungkus kontak, ruang pemadam busur (arc chute), mekanisme operasi, dan unit trip.</li>
-    <li>Rentang arus tipikal MCCB: sekitar 16 A hingga 1600 A sebagai feeder cabang, motor, atau incomer panel menengah.</li>
-    <li>Peran ruang pemadam busur (de-ion plates) dalam memecah dan mendinginkan busur listrik saat pemutusan.</li>
-    <li>Makna tanda kelayakan isolasi tampak: tuas tidak dapat menunjuk posisi OFF jika kontak utama belum terbuka penuh.</li>
-    <li>Pembedaan konstruksi MCCB tersegel (consumable setelah gangguan berat) dibanding ACB yang dapat diservis.</li>
+    <li>Pemisahan kontak cepat menggunakan mekanisme pegas simpanan energi</li>
+    <li>Pelat de-ion (splitter plates) di ruang pemadam busur untuk membagi dan mendinginkan busur</li>
+    <li>Selungkup isolasi cetak (molded case) kompak dan tersegel</li>
+    <li>Kategori utilisasi A: pemutus tidak dirancang untuk penundaan waktu singkat sengaja (tanpa rating Icw tinggi)</li>
+    <li>Sumber: IEC 60947-2:2024 (Ed. 6.0) klausul 4.4</li>
   </ul>
-  <h4>Definisi &amp; notasi</h4><p>MCCB = Molded Case Circuit Breaker; Arc chute = kisi pelat logam pemadam busur listrik; Suitability for isolation = jaminan pemisahan galvanis aman.</p>
-  <h4>Rumus &amp; prosedur</h4><p>Prosedur evaluasi awal: (1) pastikan arus nominal berada dalam rentang MCCB, (2) tentukan apakah MCCB membutuhkan fungsi isolasi untuk pemeliharaan sisi beban, (3) verifikasi simbol isolasi pada pelat nama, (4) periksa apakah instalasi memerlukan versi 3-pole atau 4-pole.</p>
-  <h4>Contoh &amp; latihan</h4><p>Contoh: Feeder utama ke SDP lantai 3 berarus 220 A menggunakan MCCB 4-pole 250 AF dengan tanda isolasi tampak sehingga teknisi dapat mengunci tuas (padlock) saat perawatan panel lantai. Latihan: Sebutkan 3 perbedaan fisik dan perawatan antara MCCB dan ACB pada arus 1000 A.</p>
-  <h4>Batas Cakupan</h4><p>Tidak membahas kontaktor beban motor maupun pemutus miniatur rumah tangga MCB.</p>
-  <h4>Keterkaitan</h4><p>Menerapkan standar IEC 60947-2 Bab 2.C ke komponen fisik yang dipasang pada busbar Bab 6–9. Sumber: IEC 60947-2:2024 (MCCB).</p>
-  <h4>Kesalahan umum</h4><p>Mengira semua sakelar MCCB dapat digunakan sebagai sakelar isolasi aman tanpa memeriksa tanda suitability for isolation.</p>
+  <h4>Definisi &amp; notasi</h4>
+  <p>Arc chute ialah ruang pemadam busur berisi tumpukan pelat baja tipis; Utilization Category A menyatakan pemutus sirkuit yang memutus tanpa jeda sengaja pada hubung singkat (berbeda dengan Category B).</p>
+  <h4>Rumus &amp; prosedur</h4>
+  <p>Saat mengkaji datasheet MCCB, periksa kategori utilisasi (umumnya Cat. A untuk MCCB standar hingga 630 A; beberapa MCCB elektronik besar mendukung Cat. B). Pastikan celah keluar gas panas di sisi atas MCCB memenuhi jarak bebas minimum pabrikan.</p>
+  <h4>Contoh &amp; latihan</h4>
+  <p>Contoh: Pada SDP 400 A, pemasangan dua MCCB bertumpuk tanpa jarak bebas pembuangan gas (arc flash clearance zone) melanggar manual pabrikan sehingga gas terionisasi dapat memicu lompatan busur fasa-fasa ke rangka logam atas. Latihan: Sebutkan fungsi utama pelat de-ion di dalam ruang pemadam MCCB.</p>
+  <h4>Batas Cakupan</h4>
+  <p>Tidak membahas teknik pengujian destruktif ruang busur di laboratorium uji terakreditasi.</p>
+  <h4>Keterkaitan</h4>
+  <p>Menjembatani standar rakitan Bab 2–3 menuju pemilihan rating kA di Subbab B.</p>
+  <h4>Kesalahan umum</h4>
+  <p>Memotong atau menutup ventilasi pelepasan gas busur di bagian atas bodi MCCB demi merapikan jalur kabel daya.</p>
   </details>
+
   <details>
-  <summary><h3>B. Parameter Tegangan Pengenal: U_e, U_i, dan U_imp pada MCCB</h3></summary>
-  <p><strong>Catatan:</strong> Memastikan ketahanan dielektrik MCCB sesuai lingkungan tegangan panel.</p>
+  <summary><h3>B. Pemaknaan nilai pengenal Icu, Ics, Icm, dan batas tegangan kerja Ue</h3></summary>
+  <p><strong>Catatan:</strong> Membaca secara akurat empat angka arus hubung singkat penting pada pelat depan MCCB.</p>
   <p><strong>Brief:</strong></p>
-  <h4>Tujuan</h4><p>Pembaca mampu membedakan tegangan kerja (U_e), tegangan isolasi (U_i), dan tegangan tahan impuls (U_imp) pada datasheet MCCB dan memilih nilainya dengan tepat.</p>
+  <h4>Tujuan</h4>
+  <p>Mampu membedakan Icu, Ics, dan Icm pada tegangan Ue tertentu serta menerapkan aturan seleksi keamanan terhadap arus gangguan titik pasang.</p>
   <h4>Poin bahasan</h4>
   <ul>
-    <li>U_e (Rated Operational Voltage): tegangan kerja kontinu yang menentukan rating I_cu/I_cs pemutus.</li>
-    <li>U_i (Rated Insulation Voltage): tegangan maksimum pengujian isolasi kontinu (contoh: U_i = 800 V untuk U_e = 690 V AC).</li>
-    <li>U_imp (Rated Impulse Withstand Voltage): ketahanan terhadap lonjakan surja sesaat (contoh: 8 kV untuk kelas 690 V).</li>
-    <li>Pengaruh kenaikan tegangan U_e terhadap penurunan nilai I_cu (sebuah MCCB mungkin 50 kA pada 415 V tetapi hanya 10 kA pada 690 V).</li>
-    <li>Persyaratan derajat polusi (umumnya Pollution Degree 3) pada penentuan rating isolasi.</li>
+    <li>Icu (ultimate breaking capacity): batas pemutusan maksimal tanpa jaminan siap pakai ulang</li>
+    <li>Ics (service breaking capacity): batas pemutusan di mana MCCB tetap laik operasi (50%, 75%, atau 100% Icu)</li>
+    <li>Icm (making capacity): kemampuan puncak menutup di atas gangguan (kA peak)</li>
+    <li>Ketergantungan drastis nilai kA terhadap tegangan (Icu pada 230 V jauh lebih besar dari 400 V atau 690 V)</li>
+    <li>Sumber: IEC 60947-2:2024 klausul 4.3.6</li>
   </ul>
-  <h4>Definisi &amp; notasi</h4><p>U_e = tegangan kerja pengenal (V); U_i = tegangan isolasi pengenal (V); U_imp = tegangan tahan impuls pengenal (kV).</p>
-  <h4>Rumus &amp; prosedur</h4><p>Prosedur pembacaan datasheet: (1) pastikan U_e &ge; tegangan antarfasa tertinggi sistem (400 V / 415 V), (2) baca nilai I_cu/I_cs tepat pada baris U_e tersebut, (3) pastikan U_i &ge; U_e dan cocokkan U_imp dengan jarak bebas udara panel (Bab 9.C).</p>
-  <h4>Contoh &amp; latihan</h4><p>Contoh: Sebuah MCCB memiliki spesifikasi U_i = 800 V, U_imp = 8 kV, serta I_cu = 50 kA pada 380/415 V dan 20 kA pada 690 V. Untuk MDP gedung 400 V, nilai pemutusan yang berlaku adalah 50 kA, bukan angka 690 V. Latihan: Mengapa U_i wajib lebih tinggi dari U_e pada spesifikasi pemutus daya?</p>
-  <h4>Batas Cakupan</h4><p>Tidak membahas pengujian dielektrik pabrik tegangan menengah.</p>
-  <h4>Keterkaitan</h4><p>Menyelaraskan U_imp komponen dengan Tabel 1 IEC 61439-1 di Bab 9.C. Sumber: IEC 60947-2:2024 (MCCB).</p>
-  <h4>Kesalahan umum</h4><p>Membaca kapasitas pemutusan I_cu dari kolom tegangan 230 V lalu menggunakannya untuk sistem tiga fasa 400 V.</p>
+  <h4>Definisi &amp; notasi</h4>
+  <p>Icu dan Ics dinyatakan dalam kA rms pada tegangan Ue tertentu; Icm dinyatakan dalam kA peak. Nilai Ics sering ditulis sebagai persentase dari Icu (misal Ics = 100% Icu).</p>
+  <h4>Rumus &amp; prosedur</h4>
+  <p>Cocokkan nilai arus hubung singkat prospektif di lokasi (Ik″) dengan Icu/Ics pada tegangan kerja nyata (400 V AC). Untuk gedung komersial dan fasilitas penting, prioritaskan Ics ≥ Ik″ agar pemutus tetap dapat dioperasikan kembali pasca-gangguan tanpa wajib ganti.</p>
+  <h4>Contoh &amp; latihan</h4>
+  <p>Contoh: Sebuah MCCB memiliki label 'Ue 415 V: Icu = 36 kA, Ics = 25 kA; Ue 690 V: Icu = 10 kA'. Apabila dipasang pada SDP 400 V dengan Ik″ = 22 kA, pemutus aman untuk Icu maupun Ics. Namun bila Ik″ = 30 kA, pemutus hanya lulus batas Icu dan berisiko rusak setelah memutus satu kali gangguan. Latihan: Mengapa membandingkan nilai Icm (peak) langsung dengan Ik″ (rms) merupakan kekeliruan?</p>
+  <h4>Batas Cakupan</h4>
+  <p>Kesesuaian nilai interrupting rating standar Amerika Utara (UL 489) tidak dapat dikonversi satu-ke-satu ke IEC 60947-2.</p>
+  <h4>Keterkaitan</h4>
+  <p>Menggunakan keluaran Ik″ dan ip dari Bab 7 Subbab A untuk seleksi pemutus nyata.</p>
+  <h4>Kesalahan umum</h4>
+  <p>Memilih MCCB berdasarkan harga termurah dengan hanya melihat label 'Icu 50 kA' tanpa sadar angka itu berlaku pada 230 V bukan 400 V.</p>
   </details>
+
   <details>
-  <summary><h3>C. Kapasitas Pemutusan I_cu, I_cs, dan I_cm (O-t-CO vs O-t-CO-t-CO)</h3></summary>
-  <p><strong>Catatan:</strong> Memilih keandalan layanan MCCB setelah menghadapi gangguan hubung singkat.</p>
+  <summary><h3>C. Unit trip termal-magnetik: setelan arus beban Ir dan arus sesaat Ii</h3></summary>
+  <p><strong>Catatan:</strong> Pemahaman karakteristik bimetal (beban lebih) dan solenoid magnetik (hubung singkat) pada MCCB standar.</p>
   <p><strong>Brief:</strong></p>
-  <h4>Tujuan</h4><p>Pembaca mampu membedakan I_cu, I_cs, dan I_cm serta memilih rasio I_cs/I_cu (50%, 75%, atau 100%) sesuai kekritisan beban gedung.</p>
+  <h4>Tujuan</h4>
+  <p>Mampu menentukan setelan tombol pengatur termal (Ir) dan magnetik (Im/Ii) sesuai arus beban dan karakteristik awal motor.</p>
   <h4>Poin bahasan</h4>
   <ul>
-    <li>I_cu (ultimit): arus hubung singkat maksimum yang dapat diputus dengan urutan uji O &ndash; t &ndash; CO (tidak wajib kembali beroperasi normal sesudahnya).</li>
-    <li>I_cs (layanan): arus hubung singkat yang dapat diputus dengan urutan uji O &ndash; t &ndash; CO &ndash; t &ndash; CO dan breaker harus tetap mampu menyalurkan arus normal.</li>
-    <li>Rasio umum I_cs = 50%, 75%, atau 100% dari I_cu; rekomendasi I_cs = 100% I_cu untuk beban kritis seperti rumah sakit dan pusat data.</li>
-    <li>I_cm (making capacity): arus puncak maksimum yang sanggup ditutup saat terjadi gangguan (sebanding dengan I_cu &times; faktor n menurut faktor daya).</li>
-    <li>Pencocokan I_cu/I_cs terhadap arus hubung singkat prospektif maksimum di titik pemasangan.</li>
+    <li>Elemen bimetal merespons kurva inverse-time (I²t) terhadap beban lebih berkepanjangan</li>
+    <li>Elemen magnetik bereaksi dalam hitungan milidetik terhadap arus puncak gangguan</li>
+    <li>Rentang setelan umum: Ir = 0,7–1,0 × In; Ii = 5–10 × In</li>
+    <li>Keterbatasan ketepatan termal akibat pengaruh perubahan suhu udara di dalam panel</li>
+    <li>Sumber: IEC 60947-2:2024 dan kurva trip pabrikan</li>
   </ul>
-  <h4>Definisi &amp; notasi</h4><p>O = Open (buka); CO = Close-Open (tutup-buka); t = jeda waktu standar pengujian; n = pengali faktor daya untuk I_cm (contoh PF 0,5 &rarr; n = 1,7).</p>
-  <h4>Rumus &amp; prosedur</h4><p>Prosedur verifikasi kA: (1) peroleh I_k'' di titik panel dari studi hubung singkat, (2) pilih MCCB dengan I_cu &ge; I_k'' (idealnya I_cs &ge; I_k'' untuk kontinuitas tinggi), (3) periksa kecukupan I_cm terhadap arus puncak i_p jaringan.</p>
-  <h4>Contoh &amp; latihan</h4><p>Contoh: Pada SDP gedung bertingkat dengan I_k'' = 28 kA, pemilihan MCCB I_cu = 36 kA dengan I_cs = 100% I_cu (= 36 kA) menjamin breaker dapat kembali dioperasikan normal pasca-gangguan dibandingkan unit I_cs = 50% (= 18 kA). Latihan: Bandingkan risiko operasional jika feeder lift utama memakai MCCB I_cu = 36 kA / I_cs = 18 kA pada lokasi ber-I_k'' = 25 kA.</p>
-  <h4>Batas Cakupan</h4><p>Tidak menguraikan detail rangkaian uji osilografi laboratorium penguji IEC.</p>
-  <h4>Keterkaitan</h4><p>Menghubungkan nilai I_k'' dan i_p dari Bab 8.A ke pemilihan pemutus feeder dan dilanjutkan ke ACB di Bab 11. Sumber: IEC 60947-2:2024 (MCCB).</p>
-  <h4>Kesalahan umum</h4><p>Memilih MCCB hanya berdasarkan nilai I_cu tanpa memperhatikan rasio I_cs pada instalasi gedung berbeban kritis.</p>
+  <h4>Definisi &amp; notasi</h4>
+  <p>In ialah arus nominal unit trip (A); Ir adalah setelan arus beban lebih (A); Ii (atau Im) ialah ambang arus trip magnetik sesaat (A).</p>
+  <h4>Rumus &amp; prosedur</h4>
+  <p>Setel Ir ≥ IB (arus beban kerja) dan Ir ≤ IZ (KHA kabel terderating). Untuk beban umum seperti penerangan/panel lantai, setel magnetik standar (~8–10× In); untuk beban induktif/motor, pastikan Ii berada di atas arus asutan sesaat (locked-rotor/inrush).</p>
+  <h4>Contoh &amp; latihan</h4>
+  <p>Contoh: MCCB 250AF/200AT menyuplai kabel ber-KHA terderating IZ = 190 A untuk beban IB = 155 A. Setelan Ir = 0,9 × 200 = 180 A memenuhi syarat 155 ≤ 180 ≤ 190 A. Jika disetel 1,0× (200 A), kabel tidak terlindungi terhadap beban lebih kecil. Latihan: Mengapa setelan Ir pada MCCB termal-magnetik harus ditinjau ulang bila suhu dalam panel mencapai 50 °C?</p>
+  <h4>Batas Cakupan</h4>
+  <p>Tidak merinci desain relai termal motor khusus kontaktor IEC 60947-4-1.</p>
+  <h4>Keterkaitan</h4>
+  <p>Berhubungan dengan koordinasi selektivitas kurva TCC pada Bab 12 Subbab A.</p>
+  <h4>Kesalahan umum</h4>
+  <p>Menyetel tombol Ir langsung ke angka maksimum 1,0 × In padahal KHA kabel hasil derating lebih kecil daripada In.</p>
   </details>
+
   <details>
-  <summary><h3>D. Unit Trip Termal-Magnetik vs Elektronik (LSI dan LSIG)</h3></summary>
-  <p><strong>Catatan:</strong> Menyesuaikan karakteristik pemutusan arus lebih dan hubung singkat terhadap jenis beban.</p>
+  <summary><h3>D. Unit trip elektronik MCCB: fungsi LSIG dan akurasi pengukuran</h3></summary>
+  <p><strong>Catatan:</strong> Penggunaan sensor arus solid-state dan mikroprosesor untuk proteksi presisi tinggi di panel utama.</p>
   <p><strong>Brief:</strong></p>
-  <h4>Tujuan</h4><p>Pembaca mampu memilih antara trip unit termal-magnetik dan trip unit elektronik (LSI/LSIG) serta menjelaskan fungsi masing-masing dial penyetelan.</p>
+  <h4>Tujuan</h4>
+  <p>Mampu membaca dan mengkonfigurasi parameter dasar proteksi elektronik L, S, I, dan G pada MCCB.</p>
   <h4>Poin bahasan</h4>
   <ul>
-    <li>Trip unit termal-magnetik: elemen bimetal untuk beban lebih (L) dan koil solenoid magnetik untuk hubung singkat seketika (I).</li>
-    <li>Trip unit elektronik: sensor CT internal dan mikroprosesor untuk akurasi tinggi, kestabilan suhu, serta fitur proteksi lebih lengkap.</li>
-    <li>Empat fungsi proteksi: L (Long-time / overload), S (Short-time delay), I (Instantaneous), dan G (Ground-fault).</li>
-    <li>Kelebihan penyetelan halus (I_r = 0,4&ndash;1,0 &times; I_n) pada trip unit elektronik untuk mengikuti kenaikan beban bertahap.</li>
-    <li>Pengaruh suhu ambien ruang panel terhadap pergeseran kurva trip bimetal (memerlukan derating termal).</li>
+    <li>L (Long-time): proteksi beban lebih presisi tinggi dengan pilihan kelas waktu tr</li>
+    <li>S (Short-time): penundaan singkat (tsd) untuk mendukung koordinasi selektivitas</li>
+    <li>I (Instantaneous): pemutusan cepat pada gangguan berat dekat busbar</li>
+    <li>G (Ground-fault): deteksi arus sisa/gangguan tanah berbasis penjumlahan vektor CT</li>
+    <li>Sumber: IEC 60947-2:2024 klausul 5.7.3 dan Annex</li>
   </ul>
-  <h4>Definisi &amp; notasi</h4><p>I_r = arus setelan beban lebih (A); I_sd = arus setelan tunda singkat; t_sd = waktu tunda singkat (s); I_i = arus setelan seketika; I_g = arus setelan gangguan tanah.</p>
-  <h4>Rumus &amp; prosedur</h4><p>Langkah pemilihan: (1) gunakan termal-magnetik untuk feeder standar tanpa tuntutan selektivitas waktu rumit, (2) pilih elektronik LSI/LSIG bila panel memerlukan penundaan waktu selektivitas, pengaturan arus fleksibel, atau proteksi gangguan tanah, (3) pastikan rasio derating suhu terpasang diterapkan bila suhu kabinet &gt; 40 &deg;C.</p>
-  <h4>Contoh &amp; latihan</h4><p>Contoh: Feeder utama MCCB 400 A untuk panel AC disetel trip unit elektronik I_r = 0,8 &times; 400 A = 320 A, sehingga selaras dengan ukuran kabel 185 mm&sup2;. Latihan: Jelaskan fungsi masing-masing kode huruf L, S, I, dan G pada trip unit MCCB 630 A yang menyuplai ruang server.</p>
-  <h4>Batas Cakupan</h4><p>Tidak membahas perancangan perangkat keras mikroprosesor atau pemrograman firmware di dalam unit trip.</p>
-  <h4>Keterkaitan</h4><p>Menyiapkan pemahaman penyetelan kurva proteksi untuk koordinasi selektivitas di Bab 12. Sumber: IEC 60947-2:2024 (MCCB).</p>
-  <h4>Kesalahan umum</h4><p>Menyetel nilai I_r lebih tinggi daripada KHA kabel feeder yang dilindungi sehingga kabel terbakar sebelum breaker trip.</p>
+  <h4>Definisi &amp; notasi</h4>
+  <p>LSIG ialah singkatan empat fungsi proteksi elektronik: Ir (L), Isd dan tsd (S), Ii (I), serta Ig dan tg (G). Pengukuran internal memakai sensor arus tanpa bergantung pada pembengkokan bimetal.</p>
+  <h4>Rumus &amp; prosedur</h4>
+  <p>Konfigurasikan L sesuai KHA kabel (IB ≤ Ir ≤ IZ). Gunakan S (misal Isd = 4–8× Ir, tsd = 0,1–0,2 s) bila MCCB berperan sebagai induk atas MCB/MCCB kecil. Aktifkan I pada nilai tinggi untuk memberi ruang bagi selektivitas hilir tanpa melebihi batas termal kabel.</p>
+  <h4>Contoh &amp; latihan</h4>
+  <p>Contoh: MCCB elektronik 400 A digunakan sebagai pengumpan SDP dengan kabel 2×120 mm² dan 6 MCB cabang C63. Dengan menyetel tsd = 0,1 s dan Isd = 6× Ir (2.400 A), gangguan hubung singkat ringan di stop kontak lantai diputus oleh MCB tanpa memadamkan seluruh SDP. Latihan: Jelaskan keunggulan stabilitas suhu unit trip elektronik dibanding termal-magnetik.</p>
+  <h4>Batas Cakupan</h4>
+  <p>Pemrograman protokol komunikasi Modbus/IEC 61850 untuk SCADA di luar lingkup dasar subbab ini.</p>
+  <h4>Keterkaitan</h4>
+  <p>Menjadi pengantar langsung menuju unit kontrol elektronik ACB pada Bab 11 Subbab C.</p>
+  <h4>Kesalahan umum</h4>
+  <p>Mengaktifkan fungsi penundaan short-time (S) terlalu lama pada MCCB yang berada langsung di bawah batas Icw rendah tanpa mengecek ketahanan termal kabel.</p>
   </details>
+
   <details>
-  <summary><h3>E. Pemasangan Fixed, Plug-in, dan Aksesori Proteksi Internal MCCB</h3></summary>
-  <p><strong>Catatan:</strong> Memudahkan operasi jarak jauh, sinyal status, dan pemeliharaan cepat pada SDP.</p>
+  <summary><h3>E. Perbedaan mendasar MCCB (IEC 60947-2) dan MCB (IEC 60898-1) di panel SDP</h3></summary>
+  <p><strong>Catatan:</strong> Menghindari kerancuan standar antara pemutus akhir perumahan dan pemutus industri di panel distribusi.</p>
   <p><strong>Brief:</strong></p>
-  <h4>Tujuan</h4><p>Pembaca mampu memilih varian pemasangan fixed atau plug-in serta menentukan aksesori internal MCCB (shunt trip, UVT, kontak bantu, rotary handle).</p>
+  <h4>Tujuan</h4>
+  <p>Mampu memilih secara tepat penggunaan MCB atau MCCB serta menjelaskan mengapa rating Icn tidak identik dengan Icu.</p>
   <h4>Poin bahasan</h4>
   <ul>
-    <li>Konstruksi fixed (baut langsung) vs plug-in (basis terpisah untuk penggantian cepat tanpa membongkar koneksi kabel utama).</li>
-    <li>Aksesori kendali pemutusan: Shunt Trip (MX/SHT) untuk buka jarak jauh (misalnya tombol emergency stop/alarm kebakaran) dan Under-Voltage Release (MN/UVT).</li>
-    <li>Aksesori pemantauan: kontak bantu posisi OF (ON/OFF), SD (Trip), dan SDE (Fault trip).</li>
-    <li>Penggunaan extended rotary handle pada pintu panel dan padlocking untuk keselamatan kerja LOTO.</li>
-    <li>Ruang pemasangan aksesori dan terminasi kabel kontrol terpisah dari jalur daya utama.</li>
+    <li>MCB IEC 60898-1: dioperasikan awam, kurva tetap B/C/D, ≤ 125 A, ≤ 440 V, rating Icn</li>
+    <li>MCCB IEC 60947-2: dioperasikan personel terlatih, rating hingga 1.600 A+, ≤ 1.000 V, rating Icu/Ics</li>
+    <li>Perbedaan batas trip konvensional dan aksesibilitas penggantian pada rel DIN vs baut</li>
+    <li>Penggunaan MCB ganda standar (60898-1 dan 60947-2) pada SDP komersial</li>
+    <li>Sumber: IEC 60898-1:2015+A1:2019 dan IEC 60947-2:2024</li>
   </ul>
-  <h4>Definisi &amp; notasi</h4><p>MX/SHT = Shunt Trip Coil; MN/UVT = Under-Voltage Release; OF = Aux Contact ON/OFF; SD = Alarm Contact Trip.</p>
-  <h4>Rumus &amp; prosedur</h4><p>Prosedur konfigurasi aksesori: (1) tentukan apakah MCCB harus trip otomatis saat sinyal kebakaran aktif (tambah MX), (2) pilih kontak bantu yang diperlukan sistem indikator pintu atau BMS, (3) verifikasi tegangan kontrol aksesori (230 V AC atau 24 V DC), (4) pastikan posisi pemasangan rotary handle menjaga IP rating pintu.</p>
-  <h4>Contoh &amp; latihan</h4><p>Contoh: MCCB incomer SDP lantai dilengkapi shunt trip 230 V AC terhubung ke panel alarm kebakaran gedung dan kontak OF/SD menuju lampu indikator pintu panel. Latihan: Tentukan aksesori yang tepat untuk MCCB yang harus langsung trip saat tegangan suplai turun di bawah 70%.</p>
-  <h4>Batas Cakupan</h4><p>Tidak membahas logika otomasi pemadam kebakaran atau pengkabelan modul input PLC.</p>
-  <h4>Keterkaitan</h4><p>Menutup Bab 10 mengenai MCCB dan membuka transisi menuju Air Circuit Breaker (ACB) di Bab 11. Sumber: IEC 60947-2:2024 (MCCB).</p>
-  <h4>Kesalahan umum</h4><p>Mengabaikan rating tegangan koil shunt trip saat memesan aksesori sehingga koil terbakar saat pertama kali diuji.</p>
+  <h4>Definisi &amp; notasi</h4>
+  <p>Icn adalah kapasitas pemutusan hubung singkat pengenal MCB untuk penggunaan rumah tangga menurut IEC 60898-1 (kA rms); kurva B (3–5×In), C (5–10×In), D (10–20×In).</p>
+  <h4>Rumus &amp; prosedur</h4>
+  <p>Gunakan MCB IEC 60898-1 untuk sirkuit akhir lampu dan kotak kontak (≤ 63 A) dengan nilai Icn melebihi arus gangguan lokal. Gunakan MCCB IEC 60947-2 untuk incoming SDP, feeder motor/AC besar, atau lokasi dengan arus hubung singkat di atas 15–25 kA.</p>
+  <h4>Contoh &amp; latihan</h4>
+  <p>Contoh: Pada SDP lantai gedung tepat di sebelah MDP, arus gangguan prospektif mencapai 18 kA. Memasang MCB murah berlabel 'Icn = 6 kA' akan sangat berbahaya jika terjadi hubung singkat di terminal MCB. Solusinya adalah memakai MCB kelas industri 25 kA (IEC 60947-2) atau memanfaatkan kombinasi cascading teruji dengan MCCB induk. Latihan: Identifikasi tiga perbedaan fisik utama antara MCB rel DIN dan MCCB 250 A.</p>
+  <h4>Batas Cakupan</h4>
+  <p>Pembahasan rinci MCB perumahan di luar papan panel komersial dicakup oleh buku instalasi rumah tangga.</p>
+  <h4>Keterkaitan</h4>
+  <p>Mengantarkan pembahasan pemutus utama ACB di Bab 11 dan koordinasi cascading di Bab 12.</p>
+  <h4>Kesalahan umum</h4>
+  <p>Menganggap label '10 kA' pada MCB rumah tangga memiliki urutan uji dan ketahanan layanan yang sama persis dengan 'Icu 10 kA' pada MCCB industri.</p>
+  </details>
+
+  <details>
+  <summary><h3>F. Aksesori MCCB: kontak bantu, koil trip, dan pengunci mekanis</h3></summary>
+  <p><strong>Catatan:</strong> Kelengkapan indikator status, pemutusan jarak jauh, dan interlock pengaman pada pengumpan SDP.</p>
+  <p><strong>Brief:</strong></p>
+  <h4>Tujuan</h4>
+  <p>Mampu memilih dan menempatkan aksesori internal-eksternal MCCB untuk kebutuhan kendali dan keselamatan operasi.</p>
+  <h4>Poin bahasan</h4>
+  <ul>
+    <li>Kontak bantu (auxiliary contact OF) dan alarm trip (SD) untuk pemantauan status ON/OFF/TRIP</li>
+    <li>Koil pembuka jarak jauh (shunt trip MX) dan undervoltage release (MN)</li>
+    <li>Pegangan putar eksternal (extended rotary handle) dengan gembok pintu</li>
+    <li>Interlock mekanis antar-dua MCCB untuk skema transfer sumber kecil PLN–Genset</li>
+    <li>Sumber: IEC 60947-2:2024 dan katalog aksesori MCCB</li>
+  </ul>
+  <h4>Definisi &amp; notasi</h4>
+  <p>OF (auxiliary contact) melaporkan posisi buka-tutup kontak utama; SD (trip alarm contact) hanya berubah status bila pemutus terbuka akibat gangguan atau tombol test.</p>
+  <h4>Rumus &amp; prosedur</h4>
+  <p>Cocokkan tegangan koil kontrol (24 V DC / 230 V AC) dengan sistem daya kontrol panel. Pasang interlock mekanis pelat geser atau kawat bila dua MCCB melayani dua sumber berbeda yang dilarang paralel.</p>
+  <h4>Contoh &amp; latihan</h4>
+  <p>Contoh: Sebuah MCCB 400 A pada panel pompa kebakaran dilengkapi kontak bantu OF/SD menuju panel alarm gedung serta pegangan putar pintu (rotary handle) dengan gembok padlockable sehingga teknisi dapat mengunci posisi OFF saat merawat pompa. Latihan: Jelaskan perbedaan informasi lampu indikator yang disuplai dari kontak OF dibanding kontak SD.</p>
+  <h4>Batas Cakupan</h4>
+  <p>Integrasi pengawatan alarm ke jaringan SCADA atau PLC dibahas di rumpun Instalasi Industri dan Pusat Kendali Motor.</p>
+  <h4>Keterkaitan</h4>
+  <p>Melengkapi pembahasan pemutus utama MCCB di Bab 10 sebelum beralih ke ACB pada Bab 11.</p>
+  <h4>Kesalahan umum</h4>
+  <p>Memasang lampu indikator TRIP menggunakan kontak bantu biasa (OF) sehingga operator tidak dapat membedakan apakah breaker dimatikan manual atau trip akibat gangguan.</p>
   </details>
 </details>
 
 <details>
-<summary><h2>Bab 11: Pemutus Tenaga ACB: Aplikasi Incomer, Coupler, dan Perawatan</h2></summary>
-<p><strong>Catatan:</strong> Membahas Air Circuit Breaker (ACB) untuk arus besar (630–6300 A) sebagai incomer utama dan bus coupler pada LVMDP berdasarkan IEC 60947-2:2024.</p>
+<summary><h2>Bab 11: Pemutus Sirkuit Udara (ACB) untuk Panel Utama MDP</h2></summary>
+<p><strong>Catatan:</strong> Bab ini membahas konstruksi, kategori selektivitas B, unit kontrol elektronik, aksesori pengoperasian, dan pemeliharaan Air Circuit Breaker (ACB) yang digunakan sebagai pemutus masuk utama serta bus-coupler pada MDP berarus tinggi.</p>
+
   <details>
-  <summary><h3>A. Rentang Arus ACB dan Peran Utamanya pada MDP/LVMDP</h3></summary>
-  <p><strong>Catatan:</strong> Memahami kapan dan mengapa ACB digunakan pada bagian hulu distribusi gedung.</p>
+  <summary><h3>A. Konstruksi tipe fixed dan withdrawable serta posisi connected-test-isolated</h3></summary>
+  <p><strong>Catatan:</strong> Pemilihan dudukan mekanis ACB agar sesuai kebutuhan kemudahan pemeliharaan dan isolasi aman.</p>
   <p><strong>Brief:</strong></p>
-  <h4>Tujuan</h4><p>Pembaca mampu menentukan posisi penerapan ACB (630 A hingga 6300 A) sebagai pemutus utama trafo, genset, bus coupler, dan feeder berdaya sangat besar.</p>
+  <h4>Tujuan</h4>
+  <p>Mampu membedakan ACB tipe fixed terhadap withdrawable serta mengoperasikan tiga posisi mekanis kerangka laci (chassis).</p>
   <h4>Poin bahasan</h4>
   <ul>
-    <li>Rentang arus nominal ACB tipikal dari 630 A sampai 6300 A pada tegangan hingga 1000 V AC.</li>
-    <li>Penggunaan utama pada LVMDP: incomer PLN/trafo, incomer genset, dan bus coupler pemisah dua seksi busbar.</li>
-    <li>Konstruksi terbuka/modular dengan ruang pemadam busur udara berkapasitas besar yang dapat dibersihkan dan diperiksa.</li>
-    <li>Kelebihan ketersediaan suku cadang (kontak utama, arc chute, koil) dibanding pemutus tersegel.</li>
-    <li>Integrasi unit trip elektronik mikroprosesor canggih dengan kemampuan pencatatan gangguan (event log) dan komunikasi.</li>
+    <li>Tipe fixed: terminal langsung dibaut ke busbar, ekonomis namun butuh padam total untuk ganti</li>
+    <li>Tipe withdrawable (draw-out): pemutus ditarik di atas rel laci tanpa melepas baut busbar</li>
+    <li>Tiga posisi standar: Connected (utama & kontrol terhubung), Test (hanya kontrol aktif), Isolated (terpisah aman)</li>
+    <li>Rana otomatis (safety shutters) yang menutup terminal hidup saat ACB ditarik keluar</li>
+    <li>Sumber: IEC 60947-2:2024 klausul 4 dan IEC 61439-2</li>
   </ul>
-  <h4>Definisi &amp; notasi</h4><p>ACB = Air Circuit Breaker; Bus Coupler = pemutus penghubung dua seksi busbar terpisah; Incomer = pemutus masuk utama panel.</p>
-  <h4>Rumus &amp; prosedur</h4><p>Prosedur penempatan pada arsitektur MDP: (1) identifikasi arus sekunder transformator (misal 1000 kVA &approx; 1443 A &rarr; ACB 1600 A), (2) tentukan konfigurasi 1-incomer atau 2-incomer + bus coupler, (3) pastikan akses ruang gerak mekanis draw-out di depan kubikel.</p>
-  <h4>Contoh &amp; latihan</h4><p>Contoh: Gedung dengan 2 trafo 1250 kVA (I_n &approx; 1804 A) menggunakan dua ACB 2000 A sebagai incomer dan satu ACB 2000 A sebagai bus coupler dengan interlock 2-dari-3. Latihan: Tentukan ukuran ACB incomer minimum (standar IEC) untuk transformator distribusi 1600 kVA, 400 V AC, 50 Hz.</p>
-  <h4>Batas Cakupan</h4><p>Tidak membahas pemutus tenaga vakum (VCB) atau SF6 untuk jaringan tegangan menengah 20 kV.</p>
-  <h4>Keterkaitan</h4><p>Melanjutkan pembahasan pemutus MCCB Bab 10 dan menyiapkan spesifikasi selektivitas kategori B pada Subbab 11.B. Sumber: IEC 60947-2:2024 (ACB Kategori B).</p>
-  <h4>Kesalahan umum</h4><p>Memakai MCCB biasa di posisi incomer MDP 2000 A padahal arsitektur menuntut tahanan singkat I_cw tinggi dan servis jangka panjang.</p>
+  <h4>Definisi &amp; notasi</h4>
+  <p>Withdrawable ACB terdiri dari dua bagian: bodi pemutus bergerak dan sasis tetap (cradle); shutter adalah pelat isolasi penutup otomatis rahang kontak tetap bertegangan.</p>
+  <h4>Rumus &amp; prosedur</h4>
+  <p>Gunakan ACB tipe withdrawable pada incoming MDP utama dan bus-coupler gedung bertingkat/rumah sakit. Saat perawatan, posisikan breaker pada OFF, engkol ke posisi Isolated, verifikasi rana tertutup rapat, lalu kunci dengan gembok LOTO.</p>
+  <h4>Contoh &amp; latihan</h4>
+  <p>Contoh: Pada MDP 2.500 A gedung rumah sakit, uji fungsi koil shunt trip tahunan dilakukan dengan memindahkan ACB ke posisi Test sehingga sumber daya 400 V ke busbar terputus aman sementara sirkuit kontrol 24 V DC / 230 V AC tetap aktif. Latihan: Mengapa posisi Test sangat membantu selama komisioning awal panel?</p>
+  <h4>Batas Cakupan</h4>
+  <p>Prosedur LOTO lengkap dan analisis APD arc flash berada di rumpun K3 Kelistrikan dan Bahaya Arc Flash.</p>
+  <h4>Keterkaitan</h4>
+  <p>Melanjutkan arsitektur bus-coupler Bab 1 dan menggunakan sambungan fleksibel dari Bab 8 Subbab C.</p>
+  <h4>Kesalahan umum</h4>
+  <p>Mencoba menarik tuas engkol ACB withdrawable ke luar ketika kontak utamanya masih berada dalam keadaan tertutup (ON) sehingga merusak mekanisme interlock.</p>
   </details>
+
   <details>
-  <summary><h3>B. Kapasitas Tahan Singkat I_cw dan Kategori Pemanfaatan B</h3></summary>
-  <p><strong>Catatan:</strong> Memastikan ACB mampu menunda pemutusan demi selektivitas penuh pada sistem utama.</p>
+  <summary><h3>B. Kategori selektivitas B dan rating ketahanan waktu singkat Icw (1 s / 3 s)</h3></summary>
+  <p><strong>Catatan:</strong> Kemampuan khas ACB menahan arus gangguan besar selama beberapa ratus milidetik demi selektivitas penuh.</p>
   <p><strong>Brief:</strong></p>
-  <h4>Tujuan</h4><p>Pembaca mampu membedakan kategori pemanfaatan A dan B pada IEC 60947-2:2024 serta mencocokkan nilai I_cw dan durasi tunda terhadap arus gangguan MDP.</p>
+  <h4>Tujuan</h4>
+  <p>Mampu mengevaluasi syarat rating Icw (1 s atau 3 s) untuk memastikan ACB tahan menahan gangguan hingga pemutus hilir selesai memutus.</p>
   <h4>Poin bahasan</h4>
   <ul>
-    <li>Definisi Kategori A: tidak dirancang dengan penundaan waktu singkat disengaja untuk selektivitas hubung singkat.</li>
-    <li>Definisi Kategori B: dirancang memiliki penundaan waktu singkat (adjustable short-time delay) dan wajib memiliki rating I_cw.</li>
-    <li>Makna teknis I_cw (misalnya 50 kA selama 1 detik): arus yang sanggup ditahan tanpa repulsi kontak berbahaya maupun kerusakan termal.</li>
-    <li>Hubungan I_cw dengan I_cu (pada banyak ACB kelas atas, nilai I_cw mendekati atau sama dengan I_cu).</li>
-    <li>Pengaruh pengaturan tunda waktu (t_sd) agar tidak melebihi batas ketahanan I&sup2;t busbar dan kabel.</li>
+    <li>Definisi Utilization Category B: mampu menahan arus gangguan dengan tunda sengaja</li>
+    <li>Arti Icw = 65 kA / 1 s dan Icw = 50 kA / 3 s terhadap beban termal/elektrodinamik</li>
+    <li>Perbandingan energi termal I²t untuk Icw 1 s vs 3 s (faktor 3× lipat)</li>
+    <li>Kesesuaian nilai Icw ACB dengan Icw busbar utama MDP</li>
+    <li>Sumber: IEC 60947-2:2024 klausul 4.3.6 dan 4.4</li>
   </ul>
-  <h4>Definisi &amp; notasi</h4><p>I_cw = Rated Short-Time Withstand Current (kA untuk 0,5 s, 1 s, atau 3 s); t_sd = short-time delay (ms).</p>
-  <h4>Rumus &amp; prosedur</h4><p>Prosedur verifikasi I_cw: (1) pastikan ACB berlabel Kategori B, (2) periksa I_cw &ge; I_k'' di titik busbar MDP, (3) pastikan waktu tunda proteksi S (t_sd) &le; durasi deklarasi I_cw (biasanya &le; 0,4–0,5 s pada gedung agar energi busur tetap terkendali), (4) selaraskan dengan I_cw busbar (Bab 8.E).</p>
-  <h4>Contoh &amp; latihan</h4><p>Contoh: ACB 2500 A Kategori B memiliki I_cu = I_cs = 65 kA dan I_cw = 50 kA (1 s). Pada MDP ber-I_k'' = 42 kA, ACB dapat menunda trip selama 200–300 ms agar MCCB hilir memutus gangguan terlebih dahulu. Latihan: Jelaskan mengapa kategori A dan B menunjukkan fungsi koordinasi sistem, bukan sekadar label kualitas pabrik.</p>
-  <h4>Batas Cakupan</h4><p>Tidak menguraikan detail mekanisme gaya elektromagnetik pendorong kontak di dalam ACB.</p>
-  <h4>Keterkaitan</h4><p>Menghubungkan ketahanan hubung singkat busbar Bab 8 dengan koordinasi selektivitas waktu di Bab 12. Sumber: IEC 60947-2:2024 (ACB Kategori B).</p>
-  <h4>Kesalahan umum</h4><p>Menyetel tunda waktu short-time (t_sd) sebesar 1,0 s pada sistem yang busbar atau breaker-nya hanya tersertifikasi untuk 0,5 s.</p>
+  <h4>Definisi &amp; notasi</h4>
+  <p>Icw adalah arus hubung singkat tahan waktu singkat (kA rms) disertai durasi waktu pengenal t (biasanya 1 s atau 3 s); Category B menandakan ketahanan selektivitas waktu penuh.</p>
+  <h4>Rumus &amp; prosedur</h4>
+  <p>Pastikan nilai Icw ACB ≥ arus gangguan prospektif maksimum Ik″ pada busbar utama selama waktu tunda selektivitas tertinggi (umumnya 0,3–0,5 s). Periksa juga kecocokan nilai Icw antara ACB incoming dan konstruksi busbar dari Bab 7.</p>
+  <h4>Contoh &amp; latihan</h4>
+  <p>Contoh: MDP memiliki arus hubung singkat Ik″ = 42 kA. Pemilihan ACB Cat. B dengan Icw = 50 kA / 1 s menjamin pemutus mampu menahan arus gangguan 42 kA sambil menunggu selama 0,4 s bila ada MCCB cabang yang sedang memutus gangguan. Bila disetel tanpa tunda pada MCCB 42 kA, energi termal masih berada di bawah batas Icw²×1 s = 2.500 kA²s. Latihan: Mengapa Icw tanpa penyebutan durasi detik tidak sah sebagai spesifikasi teknis?</p>
+  <h4>Batas Cakupan</h4>
+  <p>Koordinasi rinci dengan pemutus cabang diuraikan secara komprehensif di Bab 12.</p>
+  <h4>Keterkaitan</h4>
+  <p>Menautkan ketahanan busbar Bab 7 Subbab E dengan kinerja pemutus utama.</p>
+  <h4>Kesalahan umum</h4>
+  <p>Memakai pemutus kategori A pada incoming MDP dengan waktu tunda buatan sehingga kontak utama terbakar sebelum sempat membuka.</p>
   </details>
+
   <details>
-  <summary><h3>C. Konstruksi Fixed vs Withdrawable (Posisi Connected, Test, Isolated)</h3></summary>
-  <p><strong>Catatan:</strong> Memaksimalkan keselamatan isolasi fisik dan kecepatan penggantian saat pemeliharaan.</p>
+  <summary><h3>C. Kontrol elektronik ACB: long-time, short-time, instantaneous, dan earth-fault</h3></summary>
+  <p><strong>Catatan:</strong> Konfigurasi otak proteksi digital ACB untuk menyeimbangkan keandalan daya dan kecepatan pemutusan.</p>
   <p><strong>Brief:</strong></p>
-  <h4>Tujuan</h4><p>Pembaca mampu membedakan varian ACB fixed dan withdrawable (draw-out) serta menjelaskan fungsi tiga posisi operasional pada rangka cradle menurut IEC 61439-2:2020.</p>
+  <h4>Tujuan</h4>
+  <p>Mampu menentukan setelan kurva L, S, I, dan G serta opsi kurva I²t ON/OFF pada unit trip ACB.</p>
   <h4>Poin bahasan</h4>
   <ul>
-    <li>Perbedaan ACB fixed (terpasang mati dengan baut) dan withdrawable (unit bergerak di atas cradle/cassette).</li>
-    <li>Tiga posisi baku unit withdrawable (IEC 61439-2:2020 Klausul 3.2.102–3.2.103): Connected, Test (sirkuit utama terbuka, kontrol terhubung), dan Isolated (jarak isolasi tampak pada daya maupun kontrol).</li>
-    <li>Fungsi safety shutter otomatis yang menutup kontak busbar bertegangan saat ACB ditarik keluar.</li>
-    <li>Keunggulan penggantian unit cadangan cepat dalam hitungan menit tanpa mematikan busbar bila arsitektur mengizinkan.</li>
-    <li>Konsekuensi ruang kedalaman panel dan biaya awal yang lebih tinggi pada versi withdrawable.</li>
+    <li>Setelan L (Ir = 0,4–1,0×In) dan tunda tr pada 6×Ir untuk melindungi trafo/busbar</li>
+    <li>Setelan S (Isd = 1,5–10×Ir) dengan pilihan waktu tsd tetap (flat) atau kurva I²t</li>
+    <li>Setelan I (Ii = 2–15×Ir atau OFF) sesuai nilai Icw sistem</li>
+    <li>Fungsi tambahan seperti thermal memory, alarm beban lebih, dan pencatatan riwayat gangguan</li>
+    <li>Sumber: IEC 60947-2:2024 dan manual pabrikan ACB</li>
   </ul>
-  <h4>Definisi &amp; notasi</h4><p>Cradle/Chassis = rangka tetap tempat ACB draw-out masuk; Shutter = penutup isolasi pengaman kontak busbar; Test position = posisi uji sirkuit bantu.</p>
-  <h4>Rumus &amp; prosedur</h4><p>Prosedur pemindahan posisi aman: (1) pastikan ACB dalam posisi OPEN (terputus) dan pegas terlepas bila disyaratkan, (2) masukkan engkol racking untuk memindah ke posisi TEST guna menguji tripping kontrol, (3) lanjutkan ke posisi ISOLATED hingga indikator terkunci sebelum melepas unit, (4) pastikan shutter tertutup penuh.</p>
-  <h4>Contoh &amp; latihan</h4><p>Contoh: LVMDP rumah sakit memakai ACB withdrawable agar pengujian rutin koil shunt trip dan kontak bantu dapat dilakukan pada posisi TEST tanpa menyalakan beban utama. Latihan: Gambarkan perbedaan kondisi rangkaian utama dan rangkaian kontrol pada ketiga posisi: Connected, Test, dan Isolated.</p>
-  <h4>Batas Cakupan</h4><p>Tidak membahas prosedur pengujian isolasi menggunakan alat hi-pot AC pada unit yang sudah dilepas.</p>
-  <h4>Keterkaitan</h4><p>Berkaitan erat dengan konstruksi Form 3b/4b di Bab 13 dan keselamatan kerja LOTO di Bab 17. Sumber: IEC 60947-2:2024 (ACB Kategori B).</p>
-  <h4>Kesalahan umum</h4><p>Mencoba menarik ACB dari cradle saat beban masih terhubung atau tanpa memastikan tombol OPEN telah ditekan.</p>
+  <h4>Definisi &amp; notasi</h4>
+  <p>Thermal memory adalah fitur perangkat lunak yang menyimpan riwayat panas akibat beban lebih berulang sehingga kurva trip berikutnya lebih cepat; kurva I²t memberikan energi tetap di zona short-time.</p>
+  <h4>Rumus &amp; prosedur</h4>
+  <p>Aktifkan fungsi L di bawah kapasitas nominal trafo/busbar. Untuk selektivitas penuh atas MCCB hilir, atur S dengan tsd = 0,2–0,4 s dan sesuaikan Ii di atas arus gangguan ujung jauh feeder. Catat setiap parameter setelan dalam logbook komisioning.</p>
+  <h4>Contoh &amp; latihan</h4>
+  <p>Contoh: Trafo 1.600 kVA (In sekunder ≈ 2.309 A) menyuplai MDP dengan ACB 2.500 A. Setelan Ir = 0,92 × 2.500 = 2.300 A (melindungi trafo 100%). Bila digunakan dua tingkat MCCB di hilir, tsd ACB diatur 0,3 s (dengan I²t OFF) agar memberi jarak aman terhadap tsd MCCB 0,1 s. Latihan: Kapan fungsi Instantaneous (I) pada ACB incoming boleh diatur OFF?</p>
+  <h4>Batas Cakupan</h4>
+  <p>Tidak mencakup proteksi diferensial trafo atau relai tegangan menengah.</p>
+  <h4>Keterkaitan</h4>
+  <p>Menjadi dasar operasional untuk kurva koordinasi TCC pada Bab 12.</p>
+  <h4>Kesalahan umum</h4>
+  <p>Menonaktifkan thermal memory secara sembarangan sehingga ACB mengizinkan arus beban lebih berulang memanaskan busbar tanpa trip.</p>
   </details>
+
   <details>
-  <summary><h3>D. Mekanisme Pengisian Pegas, Motor Charging, dan Koil Kendali</h3></summary>
-  <p><strong>Catatan:</strong> Memahami pengoperasian mekanis dan elektrik ACB secara lokal maupun jarak jauh.</p>
+  <summary><h3>D. Mekanisme penutupan bermotor, koil pembuka (shunt trip), dan undervoltage</h3></summary>
+  <p><strong>Catatan:</strong> Aksesori kendali elektrik yang memungkinkan operasi jarak jauh dan pengamanan otomatis ACB.</p>
   <p><strong>Brief:</strong></p>
-  <h4>Tujuan</h4><p>Pembaca mampu merancang konfigurasi pengoperasian ACB menggunakan tuas manual, motor charging, closing coil (XF), shunt trip (MX), dan UVT (MN).</p>
+  <h4>Tujuan</h4>
+  <p>Mampu merancang koneksi fungsional antara motor charging, closing coil, shunt trip, dan undervoltage release (UVR).</p>
   <h4>Poin bahasan</h4>
   <ul>
-    <li>Prinsip penyimpanan energi pegas (spring-charged mechanism) untuk memastikan kecepatan penutupan kontak konstan.</li>
-    <li>Peran motor charging (MCH) untuk mengisi ulang pegas otomatis setelah penutupan sehingga siap untuk operasi berikutnya.</li>
-    <li>Fungsi closing coil (XF) untuk menutup breaker secara elektrik jarak jauh atau dari sistem transfer daya.</li>
-    <li>Fungsi shunt trip (MX) untuk membuka jarak jauh dan UVT (MN) untuk mencegah penutupan saat tegangan suplai rendah.</li>
-    <li>Indikator mekanis wajib di muka ACB: status kontak (ON/OFF), status pegas (charged/discharged), dan tombol tekan lokal.</li>
+    <li>Motor pengisi pegas (spring charging motor) dan indikator pegas terisi (charged/discharged)</li>
+    <li>Closing coil (XF) untuk menutup kontak dari jarak jauh melalui ATS/AMF</li>
+    <li>Shunt trip (MX) untuk pembukaan cepat dari tombol emergency stop atau relay eksternal</li>
+    <li>Undervoltage release (MN/UVR) untuk trip otomatis saat tegangan suplai hilang atau turun drastis</li>
+    <li>Sumber: IEC 60947-2:2024 dan diagram kontrol ACB</li>
   </ul>
-  <h4>Definisi &amp; notasi</h4><p>MCH = Motor Charging Mechanism; XF = Closing Release Coil; MX = Opening/Shunt Trip Coil; MN = Under-Voltage Release.</p>
-  <h4>Rumus &amp; prosedur</h4><p>Prosedur verifikasi kendali: (1) pastikan sumber tegangan kontrol koil (misal 230 V AC atau 24/110 V DC) sesuai pelat nama, (2) cek urutan keselamatan interlock sebelum memberi sinyal XF, (3) uji fungsi buka darurat lewat MX secara rutin.</p>
-  <h4>Contoh &amp; latihan</h4><p>Contoh: Pada sistem AMF/ATS sederhana, ACB PLN dilengkapi MCH, XF, dan MX agar transfer suplai dari PLN ke genset dapat dieksekusi dengan interlock elektrik-mekanis yang aman. Latihan: Jelaskan mengapa ACB membutuhkan tegangan kontrol DC baterai pada instalasi kritis yang rentan kehilangan tegangan AC utama.</p>
-  <h4>Batas Cakupan</h4><p>Tidak membahas pemrograman pengontrol ATS otomatis berbasis PLC.</p>
-  <h4>Keterkaitan</h4><p>Menghubungkan perangkat keras ACB dengan bahasan interlock di Bab 18.C. Sumber: IEC 60947-2:2024 (ACB Kategori B).</p>
-  <h4>Kesalahan umum</h4><p>Memasang koil UVT pada sistem tanpa catu daya cadangan yang stabil sehingga breaker berulang kali trip saat terjadi kedip tegangan sesaat.</p>
+  <h4>Definisi &amp; notasi</h4>
+  <p>MX (shunt trip) ialah koil pembuka yang bekerja saat diberi tegangan sesaat; MN (undervoltage release) ialah koil pengaman yang menjaga kontak tetap bisa ditutup hanya selama tegangan kontrol normal (> 70–85% Un).</p>
+  <h4>Rumus &amp; prosedur</h4>
+  <p>Pastikan sumber tegangan kontrol (misal 24 V DC dari baterai panel atau 230 V AC UPS) andal. Untuk tombol Emergency Stop dengan koil pembuka jarak jauh (MX), wajibkan suplai kontrol andal berpenyangga baterai (24 V DC) atau UPS. Apabila dikehendaki skema fail-safe (breaker langsung terbuka saat kabel kontrol putus atau daya kontrol hilang), gunakan undervoltage release (MN) dengan pertimbangan kesiapan prosedur penutupan saat cold-start.</p>
+  <h4>Contoh &amp; latihan</h4>
+  <p>Contoh: Pada MDP ruang genset tanpa baterai kontrol 24 V DC terpisah, penggunaan UVR 230 V AC murni sering menyebabkan ACB incoming PLN langsung trip setiap kali terjadi kedip tegangan singkat 150 ms. Menambahkan modul time-delay pada UVR (tunda 0,5 s) mengatasi trip palsu tersebut. Latihan: Bedakan konsekuensi putusnya kabel suplai kontrol terhadap koil MX dibanding koil MN.</p>
+  <h4>Batas Cakupan</h4>
+  <p>Pengawatan PLC logika transfer otomatis penuh berada di rumpun Instalasi Industri dan Pusat Kendali Motor.</p>
+  <h4>Keterkaitan</h4>
+  <p>Berhubungan dengan skema pengumpan ganda PLN-Genset di Bab 1 Subbab C.</p>
+  <h4>Kesalahan umum</h4>
+  <p>Menggabungkan dua tegangan kontrol berbeda (misal AC dan DC) pada satu terminal kumparan koil shunt tanpa memeriksa label rating tegangan.</p>
   </details>
+
   <details>
-  <summary><h3>E. Matriks Keputusan MCCB vs ACB pada Zona Tumpang Tindih 800–1600 A</h3></summary>
-  <p><strong>Catatan:</strong> Memilih pemutus yang paling rasional secara teknis dan ekonomis pada rentang menengah-besar.</p>
+  <summary><h3>E. Pemeliharaan ruang pemadam busur (arc chute) dan pemeriksaan kontak utama</h3></summary>
+  <p><strong>Catatan:</strong> Inspeksi fisik terencana guna memastikan keandalan pemutusan ACB setelah bertahun-tahun operasi.</p>
   <p><strong>Brief:</strong></p>
-  <h4>Tujuan</h4><p>Pembaca mampu mengevaluasi pilihan antara MCCB rangka besar dan ACB rangka kecil pada arus 800 A hingga 1600 A berdasarkan I_cw, selektivitas, dan biaya kepemilikan.</p>
+  <h4>Tujuan</h4>
+  <p>Mampu menyusun daftar periksa inspeksi visual arc chute, keausan kontak utama/busur, dan pelumasan mekanisme pegas.</p>
   <h4>Poin bahasan</h4>
   <ul>
-    <li>Keunggulan MCCB 800–1600 A: ukuran kompak, harga awal lebih rendah, tanpa perawatan mekanis internal.</li>
-    <li>Keunggulan ACB 800–1600 A: kategori B dengan I_cw tinggi, konstruksi withdrawable, dapat diservis pasca-gangguan.</li>
-    <li>Faktor penentu utama: apakah lokasi tersebut menuntut penundaan waktu selektivitas terhadap feeder di bawahnya.</li>
-    <li>Kesesuaian lingkungan: ruang panel sempit vs ruang trafo gedung besar dengan skema sinkronisasi.</li>
-    <li>Pertimbangan masa pakai dan ketersediaan suku cadang jangka panjang (10–20 tahun).</li>
+    <li>Pemeriksaan jelaga karbon, retakan dinding isolasi, dan peleburan pelat de-ion arc chute</li>
+    <li>Pengecekan batas ketebalan kontak utama (main contact) dan kontak busur (arcing contact)</li>
+    <li>Pengukuran resistansi kontak (micro-ohmmeter / Ductor test) tiap fasa</li>
+    <li>Pembersihan debu kering dan larangan melumasi kontak arus listrik dengan gemuk umum</li>
+    <li>Sumber: panduan perawatan pabrikan ACB & NFPA 70B / praktik industri</li>
   </ul>
-  <h4>Definisi &amp; notasi</h4><p>Tumpang tindih frame = zona arus 800–1600 A tempat produk MCCB dan ACB sama-sama tersedia di katalog pabrikan.</p>
-  <h4>Rumus &amp; prosedur</h4><p>Alur keputusan pemilihan: (1) periksa kebutuhan I_cw dan selektivitas penuh terhadap feeder hilir, (2) bila membutuhkan tunda waktu penuh dan posisi withdrawable maka pilih ACB, (3) bila sebagai feeder tunggal berbiaya terbatas dan studi selektivitas energi memadai maka MCCB dapat diterima.</p>
-  <h4>Contoh &amp; latihan</h4><p>Contoh: Incomer MDP gedung kantor 1250 A yang menyuplai 8 MCCB feeder 160–400 A memilih ACB 1250 A Kategori B (withdrawable) demi selektivitas penuh; sementara feeder chiller 1000 A di hilirnya memakai MCCB 1000 A. Latihan: Tentukan pilihan terbaik (MCCB atau ACB) untuk incomer 1000 A gedung data center Tier III beserta 2 alasannya.</p>
-  <h4>Batas Cakupan</h4><p>Tidak membahas perbandingan harga spesifik merek dagang di pasaran.</p>
-  <h4>Keterkaitan</h4><p>Menutup perbandingan dua perangkat proteksi utama (Bab 10–11) sebelum memasuki koordinasi penuh di Bab 12. Sumber: IEC 60947-2:2024 (ACB Kategori B).</p>
-  <h4>Kesalahan umum</h4><p>Memilih pemutus pada arus 1250 A hanya dari harga pembelian termurah tanpa memeriksa konsekuensi pemadaman total (blackout) akibat gagalnya selektivitas.</p>
+  <h4>Definisi &amp; notasi</h4>
+  <p>Resistansi kontak statis ialah hambatan melewati kontak tertutup penuh ACB yang diukur dengan arus uji DC tinggi (≥ 100 A DC) dalam satuan μΩ.</p>
+  <h4>Rumus &amp; prosedur</h4>
+  <p>Setelah trip akibat gangguan hubung singkat berat atau setiap 1–3 tahun pemeliharaan rutin, tarik ACB ke rak perawatan. Buka penutup arc chute, bersihkan residu dengan vakum kering/kain bebas serat, cek indikator keausan kontak, dan ukur resistansi kontak antar-fasa.</p>
+  <h4>Contoh &amp; latihan</h4>
+  <p>Contoh: Pada pengujian micro-ohmmeter tiga fasa sebuah ACB 1.600 A, terbaca L1 = 22 μΩ, L2 = 24 μΩ, dan L3 = 78 μΩ. Perbedaan lebih dari tiga kali lipat pada fasa L3 menandakan keausan parah kontak atau kendurnya baut rahang belakang sehingga memerlukan servis sebelum dioperasikan lagi. Latihan: Mengapa pelumas mineral standar dilarang disemprotkan pada ruang pemadam busur?</p>
+  <h4>Batas Cakupan</h4>
+  <p>Rekondisi pabrik komponen mekanis internal presisi tetap menjadi kewenangan pusat servis resmi.</p>
+  <h4>Keterkaitan</h4>
+  <p>Melengkapi prosedur pengujian lapangan dan termografi pada Bab 19.</p>
+  <h4>Kesalahan umum</h4>
+  <p>Mengamplas kasar permukaan kontak berlapis perak sehingga menghilangkan lapisan konduktif berharga dan mempercepat oksidasi.</p>
   </details>
 </details>
 
 <details>
-<summary><h2>Bab 12: Koordinasi Proteksi, Selektivitas, dan Cascading</h2></summary>
-<p><strong>Catatan:</strong> Membahas prinsip diskriminasi proteksi agar gangguan lokal hanya memutus pemutus terdekat, bukan mematikan seluruh gedung.</p>
+<summary><h2>Bab 12: Koordinasi Proteksi: Selektivitas, Cascading, dan Back-up</h2></summary>
+<p><strong>Catatan:</strong> Bab ini menetapkan prinsip koordinasi antara pemutus hulu (ACB/MCCB) dan pemutus hilir (MCCB/MCB) agar hanya pemutus terdekat dengan titik gangguan yang terbuka, tanpa mengorbankan keselamatan panel.</p>
+
   <details>
-  <summary><h3>A. Jenis Selektivitas: Arus, Waktu, dan Energi</h3></summary>
-  <p><strong>Catatan:</strong> Memahami tiga mekanisme utama agar breaker hulu dan hilir bekerja berurutan.</p>
+  <summary><h3>A. Selektivitas arus berdasarkan perpotongan kurva waktu-arus (TCC)</h3></summary>
+  <p><strong>Catatan:</strong> Metode paling sederhana untuk mencapai diskriminasi pemutusan pada arus gangguan rendah hingga menengah.</p>
   <p><strong>Brief:</strong></p>
-  <h4>Tujuan</h4><p>Pembaca mampu membedakan selektivitas arus, selektivitas waktu, dan selektivitas energi beserta batas keberlakuannya (total vs parsial).</p>
+  <h4>Tujuan</h4>
+  <p>Mampu membaca grafik Time-Current Characteristic (TCC) dan menentukan batas arus selektivitas maksimum (Is) antar-dua pemutus.</p>
   <h4>Poin bahasan</h4>
   <ul>
-    <li>Selektivitas arus (current discrimination): mengandalkan perbedaan ambang pickup sesaat I_i antara pemutus hulu dan hilir.</li>
-    <li>Selektivitas waktu (time discrimination): pemutus hulu Kategori B menunda trip selama t_sd sehingga pemutus hilir memutus lebih dulu.</li>
-    <li>Selektivitas energi (energy discrimination): memanfaatkan karakteristik pembatasan arus (current limiting) MCCB/MCB hilir sehingga energi I&sup2;t tidak cukup memicu unit hulu.</li>
-    <li>Perbedaan selektivitas total (hingga I_k'' maksimum) dan selektivitas parsial (hanya hingga batas arus selektivitas I_s).</li>
-    <li>Penggunaan tabel koordinasi teruji dari pabrikan untuk pasangan pemutus satu merek.</li>
+    <li>Penumpukan kurva termal-magnetik pemutus hulu (Q1) dan hilir (Q2) pada skala log-log</li>
+    <li>Aturan praktis rasio arus nominal In1 / In2 ≥ 1,6 hingga 2,5 untuk beban lebih</li>
+    <li>Titik persimpangan kurva saat arus gangguan melampaui ambang magnetik Ii kedua pemutus</li>
+    <li>Perbedaan antara selektivitas total (full) dan parsial (partial)</li>
+    <li>Sumber: IEC 60947-2 Annex A dan panduan koordinasi pabrikan</li>
   </ul>
-  <h4>Definisi &amp; notasi</h4><p>I_s = batas arus selektivitas (kA); I&sup2;t = energi termal tembus (A&sup2;s); Selektivitas total = hanya pemutus terdekat yang trip sampai batas I_k'' lokasi.</p>
-  <h4>Rumus &amp; prosedur</h4><p>Prosedur penentuan: (1) identifikasi arus hubung singkat maksimum di titik pemutus hilir, (2) periksa tabel koordinasi pabrikan untuk pasangan hulu-hilir, (3) bila nilai selektivitas tabel &ge; I_k'' lokal maka selektivitas total tercapai, (4) jika tidak, pertimbangkan selektivitas waktu memakai breaker Kategori B.</p>
-  <h4>Contoh &amp; latihan</h4><p>Contoh: MCB hilir C16 terhubung di bawah MCCB 160 A dengan batas selektivitas pabrikan I_s = 15 kA; bila I_k'' di panel cabang 10 kA, maka tercapai selektivitas total. Latihan: Jelaskan perbedaan konsekuensi operasional antara selektivitas parsial dan total saat terjadi hubung singkat 22 kA di lantai 2.</p>
-  <h4>Batas Cakupan</h4><p>Tidak membahas perhitungan proteksi jarak jauh (distance relay) transmisi tegangan tinggi.</p>
-  <h4>Keterkaitan</h4><p>Menerapkan parameter kategori A/B dari Bab 10–11 ke sistem panel bertingkat. Sumber: IEC 60947-2:2024; Schneider Electric EIG.</p>
-  <h4>Kesalahan umum</h4><p>Mengasumsikan bahwa selisih rating arus nominal besar (misal 400 A di atas 40 A) otomatis menjamin selektivitas penuh saat hubung singkat besar.</p>
+  <h4>Definisi &amp; notasi</h4>
+  <p>Is adalah batas arus selektivitas (kA), yaitu arus gangguan tertinggi di mana hanya pemutus hilir Q2 yang trip; TCC adalah grafik logaritmik waktu pemutusan (s) terhadap arus (A).</p>
+  <h4>Rumus &amp; prosedur</h4>
+  <p>Plot pita atas kurva Q2 (toleransi maksimum) dan pita bawah kurva Q1 (toleransi minimum) pada grafik log-log yang sama. Area di mana tidak terjadi tumpang tindih adalah rentang selektivitas penuh. Periksa batas arus gangguan nyata (Ik″) terhadap nilai Is.</p>
+  <h4>Contoh &amp; latihan</h4>
+  <p>Contoh: Pada SDP terdapat MCCB induk 250 A (Ii = 2.500 A) dan cabang MCB C32 (Ii = 320 A). Untuk gangguan arus kecil 1.000 A, MCB trip dalam < 10 ms sedangkan MCCB belum merespons magnetik sehingga selektivitas tercapai. Namun bila gangguan 8.000 A terjadi di stop kontak, kedua pemutus sama-sama merasakan > Ii sehingga dapat trip bersamaan tanpa selektivitas energi. Latihan: Gambarkan secara skematis dua pita kurva TCC yang berpotongan pada 3 kA.</p>
+  <h4>Batas Cakupan</h4>
+  <p>Analisis perpotongan kurva TCC motor starter kontaktor-TOR tidak dirinci.</p>
+  <h4>Keterkaitan</h4>
+  <p>Menggunakan kurva trip MCCB dari Bab 10 dan mengantarkan teknik tunda waktu pada Subbab B.</p>
+  <h4>Kesalahan umum</h4>
+  <p>Membandingkan hanya nilai arus nominal (In) antara MCCB dan MCB sambil berasumsi bahwa 'selama lebih besar pasti selektif'.</p>
   </details>
+
   <details>
-  <summary><h3>B. Koordinasi Kategori B terhadap Kategori A dengan Tunda Waktu t_sd</h3></summary>
-  <p><strong>Catatan:</strong> Menyetel tunda waktu bertingkat secara aman tanpa merusak peralatan.</p>
+  <summary><h3>B. Selektivitas waktu melalui penundaan short-time (tsd) pada ACB dan MCCB</h3></summary>
+  <p><strong>Catatan:</strong> Pemisahan vertikal pada kurva TCC untuk menjamin pemutus hulu menunggu gangguan hilir padam lebih dulu.</p>
   <p><strong>Brief:</strong></p>
-  <h4>Tujuan</h4><p>Pembaca mampu menentukan jarak waktu tunda (&Delta;t) antara ACB incomer dan MCCB feeder hilir berdasarkan kurva trip dan batas termal I_cw.</p>
+  <h4>Tujuan</h4>
+  <p>Mampu menyusun tangga waktu tunda (time grading) antar-level MDP, SDP utama, dan sub-panel.</p>
   <h4>Poin bahasan</h4>
   <ul>
-    <li>Alur koordinasi klasik: ACB incomer (Kategori B, LSI) di hulu MCCB feeder (Kategori A) dan MCB akhir.</li>
-    <li>Penetapan rentang selang waktu bertingkat (grading margin) tipikal sekitar 100–200 ms agar pemutus hulu menunggu pemutus hilir tuntas memadamkan busur.</li>
-    <li>Verifikasi agar nilai waktu tunda maksimum tidak melewati batas tahan busbar dan trafo (kurva kerusakan termal).</li>
-    <li>Penggunaan kurva I&sup2;t konstan vs I&sup2;t mati (flat delay) pada setelan short-time unit elektronik.</li>
-    <li>Kapan fungsi Instantaneous (I) pada ACB incomer dapat dimatikan (OFF) atau disetel di atas I_k'' busbar hilir.</li>
+    <li>Langkah waktu (grading margin) tipikal 100–200 ms antar-tingkat elektronik</li>
+    <li>Penggunaan kurva tsd datar (flat) vs I²t untuk menyesuaikan beban hilir</li>
+    <li>Batas maksimum waktu tunda yang dibatasi oleh Icw busbar dan kurva kerusakan trafo</li>
+    <li>Mengapa penundaan hanya valid bagi pemutus yang sanggup menahan arus gangguan sesaat</li>
+    <li>Sumber: IEC 60947-2 Annex A dan IEC 60364-5-53</li>
   </ul>
-  <h4>Definisi &amp; notasi</h4><p>&Delta;t = selang waktu koordinasi antar-tingkat proteksi (ms); t_sd = short-time delay; I_inst = setelan seketika.</p>
-  <h4>Rumus &amp; prosedur</h4><p>Prosedur penyetelan: (1) catat waktu pemutusan total maksimum breaker hilir (sekitar 20–50 ms), (2) tambahkan margin toleransi dan overshoot (sekitar 80–150 ms), (3) tetapkan t_sd hulu (misalnya 0,2 s atau 0,3 s), (4) pastikan I_k'' &le; I_cw untuk durasi tersebut.</p>
-  <h4>Contoh &amp; latihan</h4><p>Contoh: Pada MDP 1600 A, MCCB feeder memutus dalam waktu &lt; 30 ms. ACB incomer disetel I_sd = 6 &times; I_n dan t_sd = 0,2 s (200 ms), memberi ruang aman agar MCCB hilir menyelesaikan gangguan tanpa menyebabkan pemadaman MDP. Latihan: Tentukan mengapa tunda waktu bertingkat 5 tingkat masing-masing 0,3 s berisiko menghasilkan waktu gangguan 1,5 s yang membahayakan busbar.</p>
-  <h4>Batas Cakupan</h4><p>Tidak membahas proteksi relai arah atau diferensial busbar pada gardu induk.</p>
-  <h4>Keterkaitan</h4><p>Memperdalam penerapan I_cw dari Bab 11.B dan berlanjut ke teknik ZSI pada Subbab 12.C. Sumber: IEC 60947-2:2024; Schneider Electric EIG.</p>
-  <h4>Kesalahan umum</h4><p>Membiarkan fungsi Instantaneous (I) pada ACB incomer aktif rendah sehingga tetap trip seketika saat gangguan terjadi di panel lantai.</p>
+  <h4>Definisi &amp; notasi</h4>
+  <p>tsd adalah setelan penundaan waktu pemutusan singkat (s); grading margin Δt adalah selisih waktu total termasuk waktu buka mekanis pemutus hilir dan reset elektronik hulu.</p>
+  <h4>Rumus &amp; prosedur</h4>
+  <p>Susun tangga waktu dari hilir ke hulu: MCB cabang = 0 s (instan) → MCCB SDP = tsd 0,1 s → ACB MDP = tsd 0,25–0,3 s. Verifikasi bahwa energi termal I²t selama 0,3 s masih di bawah batas aman kabel feeder serta rating Icw busbar utama.</p>
+  <h4>Contoh &amp; latihan</h4>
+  <p>Contoh: Tiga tingkat panel gedung memiliki waktu tunda berjenjang: SDP lantai (MCCB elektronik, tsd = 0,1 s), MDP cabang (MCCB Cat. B, tsd = 0,25 s), dan incoming MDP (ACB, tsd = 0,4 s). Jika terjadi gangguan di lantai 3, pemutus SDP memutus total dalam ~120 ms sebelum ACB MDP menyelesaikan hitung mundurnya. Latihan: Apa risikonya jika selisih waktu tsd antar-level hanya disetel 20 ms?</p>
+  <h4>Batas Cakupan</h4>
+  <p>Pemasangan relay proteksi jarak atau diferensial jaringan utilitas dibahas di rumpun Sistem Proteksi dan Relai.</p>
+  <h4>Keterkaitan</h4>
+  <p>Menggunakan fitur Cat. B dan Icw dari Bab 11 Subbab B.</p>
+  <h4>Kesalahan umum</h4>
+  <p>Menumpuk terlalu banyak tingkat tangga waktu tunda sehingga waktu pemutusan total di MDP melampaui 0,8 s dan memicu bahaya busur api ekstrem.</p>
   </details>
+
   <details>
-  <summary><h3>C. Zone-Selective Interlocking (ZSI) pada MDP Multi-Tingkat</h3></summary>
-  <p><strong>Catatan:</strong> Memperoleh selektivitas penuh sekaligus pemutusan gangguan secepat mungkin.</p>
+  <summary><h3>C. Selektivitas energi dan pembatasan arus puncak oleh pemutus pengaman</h3></summary>
+  <p><strong>Catatan:</strong> Memanfaatkan kecepatan pemutusan ultra-cepat (current-limiting) agar gangguan besar di hilir tidak menggerakkan hulu.</p>
   <p><strong>Brief:</strong></p>
-  <h4>Tujuan</h4><p>Pembaca mampu menjelaskan prinsip kerja Zone-Selective Interlocking (ZSI) dan bagaimana kabel sinyal antar-unit trip menurunkan energi busur listrik.</p>
+  <h4>Tujuan</h4>
+  <p>Mampu menjelaskan konsep energi lewat (let-through energy I²t) dan membaca tabel selektivitas energi resmi pabrikan.</p>
   <h4>Poin bahasan</h4>
   <ul>
-    <li>Kelemahan selektivitas waktu murni: gangguan tepat di busbar utama MDP tetap harus menunggu tunda waktu t_sd.</li>
-    <li>Prinsip kerja ZSI: pemutus hilir mengirim sinyal penghambat (restraining signal) ke pemutus hulu bila merasakan gangguan di zonanya.</li>
-    <li>Kondisi gangguan di zona hulu (busbar MDP): tidak ada sinyal penghambat dari hilir sehingga ACB hulu langsung trip cepat (misal ~50 ms).</li>
-    <li>Manfaat ganda ZSI: kontinuitas layanan terjaga dan energi insiden arc flash berkurang drastis.</li>
-    <li>Keterbatasan: membutuhkan pengkabelan sinyal tambahan antar-unit trip elektronik yang kompatibel dan uji fungsi rutin.</li>
+    <li>Prinsip kontak tolak-elektrodinamik (blow-open) pada pemutus pembatas arus</li>
+    <li>Pemangkasan arus puncak sesaat sebelum mencapai nilai penuh ip</li>
+    <li>Mengapa kurva TCC konvensional tidak memadai untuk menilai selektivitas di bawah 10 ms</li>
+    <li>Ketergantungan mutlak pada tabel teruji pabrikan untuk pasangan Q1–Q2</li>
+    <li>Sumber: IEC 60947-2 Annex A dan laporan uji pabrikan</li>
   </ul>
-  <h4>Definisi &amp; notasi</h4><p>ZSI = Zone-Selective Interlocking; Restraining signal = sinyal penahan dari pemutus hilir ke hulu.</p>
-  <h4>Rumus &amp; prosedur</h4><p>Prosedur penerapan ZSI: (1) pastikan ACB hulu dan MCCB hilir berasal dari seri unit trip elektronik yang mendukung ZSI, (2) hubungkan terminal ZSI-out hilir ke ZSI-in hulu sesuai polaritas pabrikan, (3) uji simulasi injeksi arus atau mode test untuk memastikan tidak terjadi kegagalan kabel sinyal (open circuit).</p>
-  <h4>Contoh &amp; latihan</h4><p>Contoh: Gangguan hubung singkat terjadi di busbar utama MDP; karena tidak ada MCCB feeder yang melihat gangguan, sinyal ZSI tidak dikirim dan ACB utama memutus dalam waktu jauh lebih singkat daripada setelan t_sd = 0,4 s. Latihan: Gambarkan arah panah sinyal ZSI pada arsitektur 1 ACB incomer dengan 3 MCCB feeder cabang.</p>
-  <h4>Batas Cakupan</h4><p>Tidak mencakup protokol komunikasi digital IEC 61850 GOOSE untuk sistem gardu induk pintar.</p>
-  <h4>Keterkaitan</h4><p>Mengatasi dilema waktu tunggu Subbab 12.B dan mendukung pengurangan bahaya busur api pada Bab 17. Sumber: IEC 60947-2:2024; Schneider Electric EIG.</p>
-  <h4>Kesalahan umum</h4><p>Menghubungkan terminal ZSI lintas merek yang berbeda level tegangan sinyal tanpa konverter yang disetujui pabrikan.</p>
+  <h4>Definisi &amp; notasi</h4>
+  <p>I²t let-through ialah integral kuadrat arus terhadap waktu selama proses pemutusan (A²·s); current-limiting breaker mampu membuka kontak dalam waktu < 5 ms.</p>
+  <h4>Rumus &amp; prosedur</h4>
+  <p>Ambil datasheet uji selektivitas energi resmi dari pabrikan untuk pasangan persis Q1 dan Q2 (merek, seri, frame, dan tegangan sama). Pastikan nilai arus batas selektivitas Is pada tabel tersebut ≥ arus hubung singkat titik pasang Ik″.</p>
+  <h4>Contoh &amp; latihan</h4>
+  <p>Contoh: Pada SDP 400 V dengan Ik″ = 25 kA, MCCB induk 250 A dan MCCB cabang 100 A sama-sama berjenis current-limiting. Kurva TCC statis tampak tumpang tindih di atas 2 kA, namun tabel uji pabrikan menyatakan pasangan tersebut tetap selektif penuh hingga 36 kA karena pemutus 100 A membatasi I²t jauh di bawah ambang trip hulu. Latihan: Jelaskan mengapa mencampur dua merek breaker berbeda membatalkan klaim selektivitas energi.</p>
+  <h4>Batas Cakupan</h4>
+  <p>Pemodelan fisika busur mikroskopik di dalam kontak pembatas arus tidak dicakup.</p>
+  <h4>Keterkaitan</h4>
+  <p>Melengkapi konsep cascading/back-up pada Subbab D.</p>
+  <h4>Kesalahan umum</h4>
+  <p>Menggambar selektivitas energi dari hasil tebakan manual atau mencampur tabel merek A dengan pemutus merek B.</p>
   </details>
+
   <details>
-  <summary><h3>D. Teknik Back-Up Protection (Cascading) Berbasis Tabel Uji Pabrikan</h3></summary>
-  <p><strong>Catatan:</strong> Mengoptimalkan biaya perangkat hilir secara sah menggunakan pembatasan arus hulu.</p>
+  <summary><h3>D. Penerapan cascading (back-up protection) berbasis tabel teruji pabrikan</h3></summary>
+  <p><strong>Catatan:</strong> Strategi menekan biaya dengan memasang pemutus hilir berkapasitas kA lebih rendah yang dilindungi pemutus hulu.</p>
   <p><strong>Brief:</strong></p>
-  <h4>Tujuan</h4><p>Pembaca mampu mengevaluasi penerapan cascading (back-up protection) secara aman untuk menurunkan syarat I_cu breaker hilir hanya bila dibuktikan tabel uji resmi pabrikan.</p>
+  <h4>Tujuan</h4>
+  <p>Mampu menerapkan prinsip back-up protection (cascading) secara sah sesuai IEC 60947-2 tanpa melanggar aspek keselamatan.</p>
   <h4>Poin bahasan</h4>
   <ul>
-    <li>Definisi cascading (IEC 60947-2): pemanfaatan kemampuan pembatasan arus (current limiting) pemutus hulu untuk membantu pemutus hilir berkapasitas lebih rendah.</li>
-    <li>Syarat wajib: nilai gabungan hanya sah bila berasal dari tabel kombinasi teruji pabrikan yang sama.</li>
-    <li>Dampak biaya: memungkinkan pemakaian MCB/MCCB hilir berating kA lebih hemat pada panel SDP di dekat trafo besar.</li>
-    <li>Konsekuensi operasional: saat gangguan sangat besar melebihi I_cu hilir, kedua breaker (hulu dan hilir) akan trip bersamaan (tidak selektif pada zona tersebut).</li>
-    <li>Alasan cascading tidak dianjurkan untuk beban kritis tunggal seperti peralatan medis penunjang hidup.</li>
+    <li>Syarat utama: pemutus hulu Q1 membatasi arus puncak sehingga Q2 yang lebih kecil selamat</li>
+    <li>Peningkatan kapasitas pemutusan efektif Q2 melampaui nilai Icu mandirinya</li>
+    <li>Perbedaan tujuan cascading (penghematan biaya kA) dibanding selektivitas (kontinuitas)</li>
+    <li>Kewajiban mencantumkan label peringatan cascading pada pintu panel</li>
+    <li>Sumber: IEC 60947-2 Annex A dan tabel koordinasi pabrikan</li>
   </ul>
-  <h4>Definisi &amp; notasi</h4><p>Cascading / Back-up protection = proteksi bantu teruji antara dua pemutus seri; Current-limiting = pemangkasan puncak arus sebelum puncak penuh tercapai.</p>
-  <h4>Rumus &amp; prosedur</h4><p>Prosedur penerapan: (1) pastikan tabel uji pabrikan mencantumkan pasangan seri hulu-hilir pada tegangan sistem 400 V, (2) verifikasi bahwa nilai rating penguatan (enhanced breaking capacity) &ge; I_k'' di panel hilir, (3) catat label peringatan cascading pada pintu panel SDP.</p>
-  <h4>Contoh &amp; latihan</h4><p>Contoh: Pada SDP ber-I_k'' = 16 kA, penggunaan MCCB hulu pembatas arus 36 kA memungkinkan MCB hilir berating 10 kA terpasang sah jika tabel uji pabrikan menyatakan kombinasi tersebut lulus hingga 20 kA. Latihan: Jelaskan mengapa cascading tidak boleh dipakai tanpa dokumen uji resmi hanya karena dua pemutus berbeda merek dipasang seri.</p>
-  <h4>Batas Cakupan</h4><p>Tidak membahas perancangan pemutus sekering (fuse) HRC sebagai pelindung cadangan.</p>
-  <h4>Keterkaitan</h4><p>Melengkapi koordinasi selektivitas Subbab 12.A–12.C dengan opsi optimasi biaya panel. Sumber: IEC 60947-2:2024; Schneider Electric EIG.</p>
-  <h4>Kesalahan umum</h4><p>Menggunakan cascading pada panel utama rumah sakit tanpa menyadari kedua pemutus dapat trip bersamaan saat hubung singkat besar.</p>
+  <h4>Definisi &amp; notasi</h4>
+  <p>Cascading (back-up protection) ialah koordinasi dua pemutus seri di mana pemutus hulu Q1 membantu pemutus hilir Q2 memutus arus gangguan yang melampaui Icu/Icn mandiri Q2.</p>
+  <h4>Rumus &amp; prosedur</h4>
+  <p>Hanya terapkan cascading jika pasangan Q1–Q2 tercantum eksplisit dalam tabel uji resmi pabrikan untuk tegangan Ue yang sama. Dokumentasikan label kombinasi tersebut di dalam SLD dan pelat dalam panel agar teknisi tidak mengganti Q2 dengan merek lain di masa depan.</p>
+  <h4>Contoh &amp; latihan</h4>
+  <p>Contoh: Di dekat trafo terdapat Ik″ = 20 kA. Memasang MCB cabang 20 kA mahal untuk seluruh 24 sirkuit lampu dapat diatasi melalui cascading: satu MCCB pembatas arus hulu Icu 36 kA melindungi deretan MCB Icn 6 kA yang dinyatakan tabel pabrikan lolos uji cascading hingga 25 kA. Latihan: Mengapa cascading sering kali mengorbankan selektivitas saat gangguan berat terjadi?</p>
+  <h4>Batas Cakupan</h4>
+  <p>Koordinasi sekering (fuse) HRC tidak dirinci penuh kecuali sebagai catatan pembanding.</p>
+  <h4>Keterkaitan</h4>
+  <p>Menjawab keterbatasan Icn MCB pada Bab 10 Subbab E.</p>
+  <h4>Kesalahan umum</h4>
+  <p>Menggunakan MCCB merek A sebagai induk dan MCB merek B sebagai cabang lalu mengklaim aman cascading tanpa sertifikat uji kombinasi.</p>
   </details>
+
   <details>
-  <summary><h3>E. Pembacaan dan Analisis Kurva Time-Current Characteristic (TCC)</h3></summary>
-  <p><strong>Catatan:</strong> Memverifikasi koordinasi secara visual melalui grafik log-log waktu terhadap arus.</p>
+  <summary><h3>E. Zone Selective Interlocking (ZSI) untuk mempercepat pemutusan gangguan busbar</h3></summary>
+  <p><strong>Catatan:</strong> Sistem komunikasi sinyal kabel antar-unit trip agar gangguan di dalam MDP diputus cepat tanpa menunggu tsd.</p>
   <p><strong>Brief:</strong></p>
-  <h4>Tujuan</h4><p>Pembaca mampu membaca kurva TCC log-log untuk memastikan tidak terjadi persinggungan (overlap) antara kurva beban lebih dan hubung singkat hulu dengan hilir.</p>
+  <h4>Tujuan</h4>
+  <p>Mampu menggambarkan prinsip kerja sinyal restraint ZSI antara ACB MDP dan MCCB SDP.</p>
   <h4>Poin bahasan</h4>
   <ul>
-    <li>Struktur sumbu log-log pada kurva TCC: arus (A) atau kelipatan I/I_n di sumbu horizontal dan waktu trip (s) di sumbu vertikal.</li>
-    <li>Identifikasi tiga wilayah kurva: long-time (overload), short-time (delay), dan instantaneous (seketika).</li>
-    <li>Makna pita toleransi kurva (kurva batas bawah minimum trip dan batas atas maksimum pemutusan).</li>
-    <li>Pengecekan celah (clearance gap) antara kurva batas atas hilir dan batas bawah hulu pada seluruh rentang arus hingga I_k''.</li>
-    <li>Penyertaan kurva batas kerusakan termal kabel (I&sup2;t = k&sup2;S&sup2;) dan titik arus start motor/trafo.</li>
+    <li>Kabel sinyal ZSI yang menghubungkan pemutus hilir ke hulu</li>
+    <li>Skenario gangguan di hilir (SDP): SDP mengirim sinyal blok/penahan ke MDP agar MDP menunggu tsd</li>
+    <li>Skenario gangguan tepat di busbar MDP: tidak ada sinyal dari SDP, sehingga MDP trip instan</li>
+    <li>Pengurangan drastis energi insiden arc flash pada busbar utama</li>
+    <li>Sumber: IEC 60947-2 dan sistem ZSI pabrikan switchgear</li>
   </ul>
-  <h4>Definisi &amp; notasi</h4><p>TCC = Time-Current Characteristic (kurva waktu-arus); Pita toleransi = rentang penyebaran trip pabrikan akibat suhu dan toleransi mekanis.</p>
-  <h4>Rumus &amp; prosedur</h4><p>Prosedur audit TCC: (1) plot kurva maksimum hilir dan kurva minimum hulu pada skala arus tegangan yang sama, (2) plot garis vertikal arus hubung singkat maksimum I_k'', (3) plot titik inrush beban dan kurva batas termal kabel, (4) pastikan kurva hulu selalu berada di atas/kanan kurva hilir di seluruh rentang hingga I_k''.</p>
-  <h4>Contoh &amp; latihan</h4><p>Contoh: Pada gambar TCC, kurva batas atas MCCB 160 A melampaui kurva batas bawah ACB 1600 A pada arus 18 kA; artinya terjadi overlap dan risiko trip serentak yang harus diperbaiki dengan menaikkan I_sd atau t_sd ACB. Latihan: Identifikasi 3 informasi wajib yang harus tercantum pada legenda grafik TCC dalam laporan studi proteksi.</p>
-  <h4>Batas Cakupan</h4><p>Tidak membahas penggunaan perangkat lunak berlisensi komersial tertentu secara spesifik langkah demi langkah.</p>
-  <h4>Keterkaitan</h4><p>Menutup Bab 12 mengenai koordinasi proteksi dan beralih ke desain konstruksi pemisahan internal panel di Bab 13. Sumber: IEC 60947-2:2024; Schneider Electric EIG.</p>
-  <h4>Kesalahan umum</h4><p>Membandingkan dua kurva TCC dalam satu grafik tanpa menyamakan basis tegangan rujukan (misalnya sisi primer vs sekunder trafo).</p>
+  <h4>Definisi &amp; notasi</h4>
+  <p>ZSI (Zone Selective Interlocking) adalah logika antar-unit trip elektronik menggunakan sinyal listrik tegangan rendah yang meniadakan penundaan waktu saat gangguan terjadi di zona busbar sendiri.</p>
+  <h4>Rumus &amp; prosedur</h4>
+  <p>Hubungkan terminal ZSI-out setiap pemutus cabang SDP ke terminal ZSI-in pemutus induk ACB MDP. Lakukan uji injeksi arus sekunder saat komisioning untuk memastikan sinyal restraint bekerja benar dan kabel terpasang bebas gangguan elektromagnetik (gunakan kabel twisted shielded).</p>
+  <h4>Contoh &amp; latihan</h4>
+  <p>Contoh: Bila terjadi hubung singkat 40 kA langsung di batang busbar MDP dengan ZSI aktif, ACB induk memutus dalam ~50 ms (bukan 350 ms seperti tanpa ZSI). Energi insiden arc flash turun hingga hampir tujuh kali lipat (proporsional waktu). Latihan: Apa yang terjadi jika kabel sinyal ZSI ke salah satu SDP putus secara tidak sengaja?</p>
+  <h4>Batas Cakupan</h4>
+  <p>Tidak mencakup sistem interlocking optik/relai proteksi tegangan menengah IEC 61850 GOOSE.</p>
+  <h4>Keterkaitan</h4>
+  <p>Menyiapkan dasar mitigasi energi gangguan cepat yang dibahas lebih lanjut pada Bab 17.</p>
+  <h4>Kesalahan umum</h4>
+  <p>Memasang ZSI hanya sebagai perangkat lunak aktif tanpa memasang kabel pengunci fisik antar-unit trip di lapangan.</p>
+  </details>
+
+  <details>
+  <summary><h3>F. Prosedur penyusunan laporan studi koordinasi proteksi panel</h3></summary>
+  <p><strong>Catatan:</strong> Standarisasi dokumentasi hasil simulasi TCC, tabel selektivitas, dan rekomendasi setting final untuk serah terima.</p>
+  <p><strong>Brief:</strong></p>
+  <h4>Tujuan</h4>
+  <p>Mampu menyusun struktur laporan koordinasi proteksi panel MDP–SDP yang siap diaudit oleh konsultan pengawas.</p>
+  <h4>Poin bahasan</h4>
+  <ul>
+    <li>Daftar data masukan wajib: daya/impedansi trafo, panjang/ukuran kabel feeder, model pemutus</li>
+    <li>Penyajian grafik kurva TCC berlapis lengkap dengan batas termal kerusakan kabel (I²t)</li>
+    <li>Tabel matriks selektivitas dan cascading antar-pasangan Q1–Q2 lengkap dengan nilai kA</li>
+    <li>Lembar rekap setelan final (setting sheet) seluruh dial Ir, tr, Isd, tsd, Ii, dan Ig</li>
+    <li>Sumber: IEC 60947-2:2024 Annex A dan praktik rekayasa konsultan MEP</li>
+  </ul>
+  <h4>Definisi &amp; notasi</h4>
+  <p>Setting sheet ialah lembar instruksi resmi bernilai numerik yang menjadi acuan teknisi komisioning saat memutar dial unit trip di lapangan.</p>
+  <h4>Rumus &amp; prosedur</h4>
+  <p>Susun laporan dalam lima bagian: (1) SLD dan data impedansi, (2) tabel arus gangguan Ik″ & ip tiap busbar, (3) evaluasi Icu/Ics/Icw, (4) plot TCC + tabel selektivitas/cascading, dan (5) setting sheet bertanda tangan insinyur perancang.</p>
+  <h4>Contoh &amp; latihan</h4>
+  <p>Contoh: Pada serah terima gedung kampus, laporan koordinasi menemukan satu MCCB 630 A memiliki nilai Isd bawaan pabrik 10× sehingga melampaui arus gangguan ujung jauh kabel 150 mm² (4.200 A). Perubahan setting ke Isd = 5× Ir langsung tertulis pada setting sheet dan diverifikasi ulang di panel. Latihan: Sebutkan tiga dokumen minimal yang wajib dilampirkan jika studi mengklaim cascading.</p>
+  <h4>Batas Cakupan</h4>
+  <p>Penggunaan perangkat lunak komersial tertentu (misal ETAP atau DIgSILENT) bersifat agnostik; buku ini fokus pada validitas data dan keputusan teknis.</p>
+  <h4>Keterkaitan</h4>
+  <p>Menutup Bab 12 dan menjadi dokumen acuan langsung pada pengujian fungsi komisioning Bab 19 Subbab C.</p>
+  <h4>Kesalahan umum</h4>
+  <p>Meninggalkan setting unit trip elektronik pada posisi bawaan pabrik (default) karena tidak pernah diterbitkan setting sheet final dari studi koordinasi.</p>
   </details>
 </details>
 
 <details>
-<summary><h2>Bab 13: Formasi Pemisahan Internal Panel (Form 1 hingga Form 4b)</h2></summary>
-<p><strong>Catatan:</strong> Menguraikan klasifikasi sekat fisik internal (internal separation) menurut IEC 61439-2:2020 guna melindungi teknisi dan membatasi perambatan gangguan di dalam panel.</p>
+<summary><h2>Bab 13: Proteksi Arus Gangguan Tanah dan Pengukuran pada Panel</h2></summary>
+<p><strong>Catatan:</strong> Bab ini mengulas sistem deteksi kebocoran arus ke tanah (ground-fault dan RCD), instrumentasi ukur digital (CT/VT/power meter), dampak harmonisa terhadap akurasi RMS, serta penempatan proteksi tegangan surja (SPD) di dalam MDP/SDP.</p>
+
   <details>
-  <summary><h3>A. Tujuan Pemisahan Internal Menurut IEC 61439-2:2020</h3></summary>
-  <p><strong>Catatan:</strong> Memahami dua sasaran keselamatan utama dari sekat internal pada PSC-assembly.</p>
+  <summary><h3>A. Perbedaan proteksi gangguan tanah langsung (ground-fault) dan arus sisa (RCD)</h3></summary>
+  <p><strong>Catatan:</strong> Pemisahan fungsi antara pencegahan kerusakan peralatan busbar akibat gangguan tanah dan keselamatan jiwa terhadap kejut listrik.</p>
   <p><strong>Brief:</strong></p>
-  <h4>Tujuan</h4><p>Pembaca mampu menjelaskan dua fungsi inti pemisahan internal dan membedakannya secara tegas dari withdrawability, IP eksternal, serta ketahanan busur api internal.</p>
+  <h4>Tujuan</h4>
+  <p>Mampu memilih jenis proteksi arus gangguan tanah (G pada breaker vs RCCB/RCBO/ELCB) berdasarkan ambang arus dan tujuan.</p>
   <h4>Poin bahasan</h4>
   <ul>
-    <li>Sasaran pertama: melindungi teknisi dari kontak bagian bertegangan berbahaya (minimal IPXXB) pada kompartemen sebelah saat bekerja.</li>
-    <li>Sasaran kedua: mencegah masuknya benda padat asing (minimal IP2X) dan membatasi penyebaran gangguan antar-kompartemen.</li>
-    <li>Pernyataan tegas IEC 61439-2:2020 bahwa Form BUKAN rating ketahanan internal arc (yang diatur tersendiri oleh IEC TS 61641:2026).</li>
-    <li>Form juga independen dari sistem pemasangan (panel Form 4b bisa memakai komponen fixed, dan withdrawable tidak otomatis Form 4b).</li>
-    <li>Dampak penambahan sekat terhadap disipasi panas internal sehingga wajib selaras dengan verifikasi kenaikan suhu.</li>
+    <li>Proteksi Ground-Fault (fungsi G): ambang 100 A hingga 1.200 A untuk mencegah kebakaran panel pada TN-S</li>
+    <li>RCD (Residual Current Device): ambang 30 mA (proteksi jiwa), 100–300 mA (proteksi kebakaran kabel)</li>
+    <li>Pemilihan tipe AC, A, F, dan B untuk beban berharmonisa atau komponen DC</li>
+    <li>Larangan menempatkan RCD 30 mA langsung sebagai pemutus induk seluruh gedung</li>
+    <li>Sumber: IEC 60364-4-41, IEC 60947-2 Annex B (CBR), dan PUIL 2020</li>
   </ul>
-  <h4>Definisi &amp; notasi</h4><p>IPXXB = proteksi jari uji terhadap kontak bagian bertegangan; IP2X = proteksi benda padat &ge; 12,5 mm; Internal separation = pemisahan fisik internal melalui sekat atau penghalang.</p>
-  <h4>Rumus &amp; prosedur</h4><p>Prosedur penentuan kebutuhan: (1) identifikasi apakah pekerjaan pemeliharaan akan dilakukan saat sebagian panel masih bertegangan, (2) tentukan tingkat pemisahan minimum yang diperlukan, (3) verifikasi apakah konfigurasi sekat tersebut sudah tercakup dalam bukti uji kenaikan suhu OM.</p>
-  <h4>Contoh &amp; latihan</h4><p>Contoh: Tender gedung meminta 'Form 4b agar tahan ledakan internal arc'. Spesifikasi ini keliru karena Form 4b hanya mengatur sekat pemisah fisik, bukan ketahanan busur api. Latihan: Pisahkan 4 klausul spesifikasi berbeda untuk Form pemisahan, withdrawability, IP eksternal, dan ketahanan arc internal.</p>
-  <h4>Batas Cakupan</h4><p>Tidak membahas perancangan katup pelepas tekanan gas panas busur api (dibahas di Bab 17).</p>
-  <h4>Keterkaitan</h4><p>Menerapkan lingkup IEC 61439-2 Bab 2.A ke tata ruang internal panel MDP/SDP. Sumber: IEC 61439-2:2020 (Form 1–4b).</p>
-  <h4>Kesalahan umum</h4><p>Menganggap angka Form yang lebih tinggi selalu lebih baik untuk semua gedung tanpa mempertimbangkan biaya, ruang, dan panas internal.</p>
+  <h4>Definisi &amp; notasi</h4>
+  <p>IΔn ialah arus sisa pengenal pemutusan (mA atau A); CBR adalah circuit-breaker incorporating residual current protection.</p>
+  <h4>Rumus &amp; prosedur</h4>
+  <p>Terapkan prinsip seleksi berjenjang: gunakan fungsi G (atau CBR tunda 0,1–0,3 s) pada MDP untuk melindungi busbar dan mencegah padam total; tempatkan RCD 300 mA tipe S di SDP bila risiko kebakaran tinggi; pasang RCD 30 mA hanya di sirkuit akhir kotak kontak dan area basah.</p>
+  <h4>Contoh &amp; latihan</h4>
+  <p>Contoh: Pada gedung 5 lantai dengan arus bocor kapasitas kabel alami total ~80 mA, memasang RCD 30 mA tunggal di incoming MDP menyebabkan trip terus-menerus setiap saat. Memasang RCD 30 mA secara terdesentralisasi di tiap kelompok stop kontak ruangan menghilangkan trip palsu dan menjaga keselamatan. Latihan: Tentukan tipe RCD (AC vs A vs B) untuk pengisi daya kendaraan listrik (EV charger) di SDP parkir.</p>
+  <h4>Batas Cakupan</h4>
+  <p>Tidak membahas skema pembumian luar panel seperti sumur elektroda batang.</p>
+  <h4>Keterkaitan</h4>
+  <p>Menindaklanjuti konfigurasi TN-S/TN-C-S/TT dari Bab 1 Subbab D.</p>
+  <h4>Kesalahan umum</h4>
+  <p>Memasang satu perangkat RCD 30 mA tanpa tunda di pangkal SDP lantai yang menyuplai puluhan komputer sehingga memicu nuisance tripping.</p>
   </details>
+
   <details>
-  <summary><h3>B. Perbedaan Teknis Form 1, 2a, 2b, 3a, 3b, 4a, dan 4b</h3></summary>
-  <p><strong>Catatan:</strong> Memetakan secara akurat apa saja yang dipisahkan pada setiap klasifikasi Form.</p>
+  <summary><h3>B. Pemilihan sensor CT nol-urutan (core-balance CT) dan risiko saturasi inti</h3></summary>
+  <p><strong>Catatan:</strong> Cara kerja dan aturan pemasangan trafo arus penjumlah vektor (ZCT/CBCT) di dalam ruang kabel panel.</p>
   <p><strong>Brief:</strong></p>
-  <h4>Tujuan</h4><p>Pembaca mampu membedakan pemisahan antara busbar, unit fungsional, dan terminal kabel untuk ketujuh kelas Form dalam IEC 61439-2:2020.</p>
+  <h4>Tujuan</h4>
+  <p>Mampu memasang ketiga fasa dan netral dengan benar melewati jendela ZCT serta menghindari kesalahan lewat penghantar PE.</p>
   <h4>Poin bahasan</h4>
   <ul>
-    <li>Form 1: tanpa pemisahan internal sama sekali (lazim pada DB kecil yang mudah dipadamkan penuh saat servis).</li>
-    <li>Form 2a &amp; 2b: pemisahan busbar dari unit fungsional; pada 2b terminal kabel juga dipisahkan dari busbar.</li>
-    <li>Form 3a &amp; 3b: selain pemisahan busbar, setiap unit fungsional saling dipisahkan satu sama lain; pada 3b terminal dipisahkan dari busbar (tetapi boleh bersama dalam ruang terminal).</li>
-    <li>Form 4a &amp; 4b: pemisahan lengkap hingga tingkat terminal tiap unit fungsional; 4a terminal berada di dalam kompartemen unit sendiri, 4b terminal berada di ruang tertutup terpisah dari unitnya.</li>
-    <li>Kriteria perbandingan biaya fabrikasi, kemudahan penarikan kabel, dan akses pemeliharaan.</li>
+    <li>Semua penghantar aktif (L1, L2, L3, dan N) harus melewati jendela ZCT bersamaan</li>
+    <li>Penghantar PE dilarang masuk melewati jendela ZCT agar arus gangguan dapat terdeteksi</li>
+    <li>Jika kabel berpelindung (screen/armour) melewati ZCT, ikatan pembumiannya harus dilewatkan balik</li>
+    <li>Pemilihan diameter jendela dan rating arus primer terhadap risiko saturasi magnetik saat gangguan besar</li>
+    <li>Sumber: IEC 61869-2 dan panduan aplikasi relay arus sisa</li>
   </ul>
-  <h4>Definisi &amp; notasi</h4><p>Unit fungsional = kesatuan perangkat pemutus/komponen untuk satu sirkit beserta sambungannya; Partisi/Barrier = sekat pembatas fisik antar-kompartemen.</p>
-  <h4>Rumus &amp; prosedur</h4><p>Alur pemilihan kelas Form: (1) periksa apakah busbar harus terlindung dari unit fungsional (tidak &rarr; Form 1; ya &rarr; lanjut), (2) periksa apakah antar-unit fungsional harus terpisah (tidak &rarr; Form 2a/2b; ya &rarr; lanjut), (3) periksa apakah terminal setiap sirkuit wajib terpisah ruangnya (tidak &rarr; Form 3a/3b; ya &rarr; Form 4a/4b).</p>
-  <h4>Contoh &amp; latihan</h4><p>Contoh: MDP gedung perkantoran utama umumnya memilih Form 3b atau Form 4b agar penambahan kabel atau perbaikan satu feeder tidak membuka kompartemen busbar utama maupun feeder lain. Latihan: Isi matriks 3 kolom (Busbar vs Unit, Unit vs Unit, Terminal vs Terminal) untuk membandingkan Form 2b, Form 3b, dan Form 4b.</p>
-  <h4>Batas Cakupan</h4><p>Tidak membahas sub-klasifikasi khusus pabrikan di luar tabel baku IEC 61439-2.</p>
-  <h4>Keterkaitan</h4><p>Menjadi inti teknis Bab 13 dan acuan gambar konstruksi pada Bab 15. Sumber: IEC 61439-2:2020 (Form 1–4b).</p>
-  <h4>Kesalahan umum</h4><p>Menulis 'Form 4' saja dalam spesifikasi tanpa menegaskan varian 4a atau 4b sehingga vendor membangun ruang terminal yang salah.</p>
+  <h4>Definisi &amp; notasi</h4>
+  <p>ZCT (Zero-Sequence Current Transformer) ialah sensor toroidal tunggal yang mengukur penjumlahan vektor arus I_L1 + I_L2 + I_L3 + I_N = I_g (arus gangguan tanah).</p>
+  <h4>Rumus &amp; prosedur</h4>
+  <p>Pastikan jarak belokan kabel masuk ZCT terpusat secara simetris guna menekan efek fluks bocor asimetris akibat arus asutan motor besar. Hubungkan belitan sekunder ZCT ke relay ELR (Earth Leakage Relay) menggunakan kabel terpilin (twisted pair).</p>
+  <h4>Contoh &amp; latihan</h4>
+  <p>Contoh: Pada uji komisioning SDP pompa, relay ELR langsung trip saat motor 55 kW dinyalakan meskipun tidak ada kebocoran tanah. Pemeriksaan menemukan kabel PE hijau-kuning ikut dimasukkan ke lubang ZCT bersama kabel daya sehingga arus gangguan tidak seimbang. Mengeluarkan kabel PE menyelesaikan masalah. Latihan: Gambarkan jalur pengembalian kabel pembumian screen jika gland kabel armour dipasang di atas ZCT.</p>
+  <h4>Batas Cakupan</h4>
+  <p>Perhitungan mendalam kurva magnetisasi B–H baja silikon inti toroid di luar cakupan buku.</p>
+  <h4>Keterkaitan</h4>
+  <p>Mendukung akurasi pengukuran arus sisa pada Subbab A dan penataan ruang kabel Bab 18.</p>
+  <h4>Kesalahan umum</h4>
+  <p>Melewatkan hanya tiga fasa L1-L2-L3 tanpa kabel N ke dalam ZCT pada panel beban satu fasa sehingga arus kerja netral dianggap arus bocor.</p>
   </details>
+
   <details>
-  <summary><h3>C. Syarat Minimum IPXXB pada Bagian Bertegangan di Dalam Kompartemen</h3></summary>
-  <p><strong>Catatan:</strong> Memenuhi perubahan penting IEC 61439-2:2020 tentang keselamatan sentuh di dalam unit.</p>
+  <summary><h3>C. Penempatan power meter digital, CT kelas ukur, dan VT untuk MDP/SDP</h3></summary>
+  <p><strong>Catatan:</strong> Integrasi sistem pemantauan tegangan, arus, daya aktif/reaktif, dan energi di pintu depan panel.</p>
   <p><strong>Brief:</strong></p>
-  <h4>Tujuan</h4><p>Pembaca mampu menerapkan aturan perlindungan IPXXB untuk seluruh bagian bertegangan tersisa di dalam kompartemen unit fungsional ketika unit dimatikan.</p>
+  <h4>Tujuan</h4>
+  <p>Mampu menentukan spesifikasi rasio CT, kelas akurasi, beban sekunder (burden VA), dan perlindungan sekering VT.</p>
   <h4>Poin bahasan</h4>
   <ul>
-    <li>Pembaruan IEC 61439-2:2020: untuk Form lebih tinggi dari Form 1, seluruh bagian yang tetap bertegangan saat unit fungsional dimatikan wajib berproteksi minimal IPXXB.</li>
-    <li>Maksud praktis: ketika teknisi membuka pintu kompartemen feeder untuk mengganti MCCB, terminal sisi suplai/busbar tidak boleh tersentuh jari secara tidak sengaja.</li>
-    <li>Media pelindung praktis: shroud/selubung polikarbonat transparan, penutup terminal insulator, atau shutter mekanis.</li>
-    <li>Keterkaitan antara IP2X (benda padat &ge; 12,5 mm) dan IPXXB (jari uji standar) menurut IEC 60529.</li>
-    <li>Inspeksi fisik bukaan celah di sekitar sekrup pengunci, lubang kabel, dan sambungan sekat.</li>
+    <li>Perbedaan CT kelas ukur (0,2; 0,5; 1,0) vs CT kelas proteksi (5P10 / 10P10)</li>
+    <li>Pemilihan rasio primer CT ~1,2–1,5× arus beban maksimum dan standar sekunder 5 A atau 1 A</li>
+    <li>Perhitungan beban (burden VA) kabel sekunder menuju meter agar akurasi tidak meleset</li>
+    <li>Kewajiban shorting terminal block (uji CT) agar sekunder tidak pernah terbuka saat berarus</li>
+    <li>Sumber: IEC 61869-2 dan IEC 62053</li>
   </ul>
-  <h4>Definisi &amp; notasi</h4><p>IPXXB = perlindungan terhadap akses jari uji berdiameter 12 mm panjang 80 mm; Shroud = pelindung isolasi lepas-pasang pada terminal bertegangan.</p>
-  <h4>Rumus &amp; prosedur</h4><p>Prosedur pemeriksaan internal: (1) identifikasi semua titik yang tetap bertegangan ketika MCCB/ACB dimatikan, (2) periksa keberadaan barrier atau shroud isolasi, (3) pastikan tidak ada celah terbuka melebihi batas uji IPXXB di sisi busbar maupun terminal, (4) perbarui pelat peringatan sisi line bertegangan.</p>
-  <h4>Contoh &amp; latihan</h4><p>Contoh: Pada MDP Form 3b, saat MCCB feeder lantai 4 dimatikan, busbar vertikal dan lug sisi suplai yang tetap hidup tertutup pelat akrilik transparan berlabel peringatan tegangan sehingga memenuhi minimal IPXXB. Latihan: Sebutkan 2 titik rawan gagal uji IPXXB di dalam kompartemen outgoing saat merakit panel Form 2b.</p>
-  <h4>Batas Cakupan</h4><p>Tidak membahas pengujian laboratorium menggunakan jari uji bersendi bertegangan rendah.</p>
-  <h4>Keterkaitan</h4><p>Menghubungkan syarat Form Subbab 13.B dengan definisi derajat proteksi IP pada Bab 14. Sumber: IEC 61439-2:2020 (Form 1–4b).</p>
-  <h4>Kesalahan umum</h4><p>Memasang sekat logam rapi di belakang panel namun membiarkan celah besar di sekitar kabel keluar atau terminal sisi atas MCCB terbuka tanpa penutup.</p>
+  <h4>Definisi &amp; notasi</h4>
+  <p>Burden ialah daya semu total yang terbeban pada sekunder CT (VA); kelas 0,5 menyatakan kesalahan rasio maksimum ±0,5% pada arus pengenal.</p>
+  <h4>Rumus &amp; prosedur</h4>
+  <p>Pasang terminal blok hubung singkat khusus (test terminal block) antara CT dan power meter sehingga meter dapat dilepas aman saat panel bertegangan. Untuk jarak kabel CT > 5 m, gunakan luas penampang ≥ 2,5–4 mm² atau pilih CT sekunder 1 A untuk menekan rugi I²R kabel.</p>
+  <h4>Contoh &amp; latihan</h4>
+  <p>Contoh: Sebuah MDP 1.600 A memakai CT rasio 2.000/5 A kelas 0,5 dengan burden pengenal 15 VA. Power meter memakan 2 VA dan kabel sekunder 4 mm² pulang-pergi 6 m (R ≈ 0,05 Ω) memakan 5² × 0,05 = 1,25 VA. Total burden = 3,25 VA < 15 VA (aman dan akurat). Latihan: Mengapa rangkaian sekunder CT yang terbuka saat panel berbeban dapat menghasilkan tegangan puncak berbahaya ribuan volt?</p>
+  <h4>Batas Cakupan</h4>
+  <p>Pemrograman server BMS/EMS pengumpul data energi berada di luar lingkup buku ini.</p>
+  <h4>Keterkaitan</h4>
+  <p>Berhubungan dengan tata letak pintu ergonomis pada Bab 18 Subbab D.</p>
+  <h4>Kesalahan umum</h4>
+  <p>Memakai MCB cabang atau sekering pemutus di sisi sekunder CT sehingga bila putus langsung menciptakan bahaya rangkaian sekunder terbuka.</p>
   </details>
+
   <details>
-  <summary><h3>D. Pilihan Partisi Metalik vs Non-Metalik dan Dampaknya pada Panas</h3></summary>
-  <p><strong>Catatan:</strong> Memilih material sekat internal yang tepat secara termal, dielektrik, dan mekanis.</p>
+  <summary><h3>D. Pengaruh distorsi harmonisa terhadap pembacaan RMS sejati (True RMS)</h3></summary>
+  <p><strong>Catatan:</strong> Menghindari kesalahan baca arus dan daya pada gedung yang didominasi beban inverter, komputer, dan LED.</p>
   <p><strong>Brief:</strong></p>
-  <h4>Tujuan</h4><p>Pembaca mampu membandingkan sekat baja lembaran terhadap sekat bahan isolasi (polikarbonat/bakelit/SMC) beserta pengaruhnya terhadap kenaikan suhu rakitan.</p>
+  <h4>Tujuan</h4>
+  <p>Mampu menjelaskan perbedaan meter True-RMS terhadap average-sensing serta menafsirkan faktor puncak (crest factor) beban.</p>
   <h4>Poin bahasan</h4>
   <ul>
-    <li>Partisi metalik (baja galvanis 1,0–1,5 mm): kuat secara mekanis, menghantarkan panas lokal ke rangka, tetapi wajib dibumikan dan menjaga clearance udara.</li>
-    <li>Partisi non-metalik (polikarbonat, SMC, FRP): sifat isolasi listrik alami, ringan, mempermudah tata letak ruang sempit, tetapi menghambat perpindahan panas radiasi/konveksi.</li>
-    <li>Kewajiban menyatakan jenis material partisi dalam spesifikasi tender (bukan berasumsi).</li>
-    <li>Pengaruh sekat rapat terhadap kenaikan suhu kompartemen MCCB: panel terverifikasi Form 2 tidak boleh begitu saja diubah menjadi Form 4b tanpa verifikasi ulang.</li>
-    <li>Ketahanan api dan bebas halogen bahan sekat isolasi.</li>
+    <li>Mengapa meter rata-rata (average-sensing) membaca 20–40% lebih rendah pada arus terdistorsi</li>
+    <li>Definisi nilai RMS sejati berbasis integral kuadrat gelombang sesaat</li>
+    <li>Pengaruh bandwidth cuplikan meter hingga harmonisa ke-31 atau ke-50</li>
+    <li>Keterkaitan pembacaan arus netral True-RMS dengan perhitungan dimensi Bab 5 Subbab E</li>
+    <li>Sumber: IEEE 519 dan IEC 61000-4-30</li>
   </ul>
-  <h4>Definisi &amp; notasi</h4><p>FRP = Fiber-Reinforced Plastic; Dielectric barrier = penghalang isolasi padat; Thermal dissipation = pelepasan panas dari komponen ke luar kompartemen.</p>
-  <h4>Rumus &amp; prosedur</h4><p>Prosedur pemilihan material sekat: (1) periksa apakah proyek mensyaratkan sekat logam penuh untuk kekuatan mekanis tinggi, (2) periksa kecukupan ruang bebas udara bila memakai sekat logam, (3) pastikan sifat flame retardant (UL 94 V-0) untuk sekat non-metalik, (4) cocokkan dengan konfigurasi pengujian kenaikan suhu OM.</p>
-  <h4>Contoh &amp; latihan</h4><p>Contoh: Pada MDP 1600 A dengan ruang kabinet rapat, partisi baja antar-kompartemen memakai lubang ventilasi terperisai sesuai batas desain atau jarak lebih besar agar rugi panas MCCB tidak terperangkap. Latihan: Bandingkan 2 kelebihan dan 2 kekurangan partisi baja galvanis dibanding partisi SMC pada panel SDP gedung bertingkat.</p>
-  <h4>Batas Cakupan</h4><p>Tidak membahas rekayasa kimia polimer pembuatan lembaran komposit.</p>
-  <h4>Keterkaitan</h4><p>Berkaitan langsung dengan manajemen termal di Bab 16 dan koordinasi isolasi di Bab 9.C–9.D. Sumber: IEC 61439-2:2020 (Form 1–4b).</p>
-  <h4>Kesalahan umum</h4><p>Mengubah panel yang sudah diuji sebagai Form 2 menjadi Form 4b di bengkel perakitan dengan menambahkan sekat plastik rapat tanpa menilai ulang panasnya.</p>
+  <h4>Definisi &amp; notasi</h4>
+  <p>True-RMS = √[(1/T) ∫ i(t)² dt]; Crest Factor (CF) ialah rasio arus puncak terhadap arus RMS (gelombang sinus murni memiliki CF = 1,414; beban SMPS dapat mencapai CF = 2,5–3,0).</p>
+  <h4>Rumus &amp; prosedur</h4>
+  <p>Wajibkan spesifikasi power meter digital dan tang ampere inspeksi bertanda 'True-RMS' dengan kemampuan analisis minimal hingga harmonisa ke-31. Bandingkan hasil bacaan arus fasa dan netral untuk mendeteksi anomali pemanasan trafo atau busbar.</p>
+  <h4>Contoh &amp; latihan</h4>
+  <p>Contoh: Pada SDP lantai server, alat ukur non-True-RMS membaca arus fasa 85 A, sedangkan meter True-RMS menunjukkan 112 A dengan THDi 48% dan arus netral 135 A. Perencanaan kapasitas hanya memakai bacaan 85 A akan menyebabkan pemutus dan busbar mengalami kelebihan beban tersembunyi. Latihan: Mengapa faktor daya sejati (PF) selalu lebih rendah atau sama dengan cos φ (displacement power factor) pada beban harmonisa?</p>
+  <h4>Batas Cakupan</h4>
+  <p>Perancangan filter pasif dan aktif harmonisa dibahas dalam rumpun kualitas daya terpisah.</p>
+  <h4>Keterkaitan</h4>
+  <p>Memverifikasi beban nyata terhadap ukuran busbar netral di Bab 5 Subbab E.</p>
+  <h4>Kesalahan umum</h4>
+  <p>Mempercayai bacaan multimeter murah tipe average-sensing saat mengaudit masalah tripping panas pada panel distribusi lampu LED.</p>
   </details>
+
   <details>
-  <summary><h3>E. Penentuan Formasi Panel Berdasarkan Kebutuhan Kontinuitas Gedung</h3></summary>
-  <p><strong>Catatan:</strong> Menetapkan tingkat pemisahan internal yang seimbang dengan anggaran dan operasi.</p>
+  <summary><h3>E. Proteksi tegangan surja (SPD) tipe 1 dan tipe 2 di dalam panel distribusi</h3></summary>
+  <p><strong>Catatan:</strong> Tata letak dan pengamanan pemasangan Surge Protective Device agar efektif membuang energi surja petir dan switching.</p>
   <p><strong>Brief:</strong></p>
-  <h4>Tujuan</h4><p>Pembaca mampu merekomendasikan kelas Form yang tepat untuk tipe panel gedung yang berbeda (DB kecil, SDP lantai, LVMDP gedung komersial, LVMDP rumah sakit).</p>
+  <h4>Tujuan</h4>
+  <p>Mampu menempatkan SPD Tipe 1/2 di MDP/SDP serta memenuhi syarat panjang kabel maksimum ≤ 0,5 m.</p>
   <h4>Poin bahasan</h4>
   <ul>
-    <li>DB akhir atau SDP kecil berkapasitas &le; 250 A: Form 1 atau Form 2b umumnya memadai dan ekonomis.</li>
-    <li>LVMDP gedung perkantoran/mall (800–2500 A): Form 3b menawarkan keseimbangan baik antara keamanan, ventilasi, dan biaya.</li>
-    <li>LVMDP fasilitas kritis (rumah sakit, data center, bandara): Form 4b lazim disyaratkan untuk meminimalkan risiko gangguan meluas dan memudahkan terminasi terpisah.</li>
-    <li>Catatan bahwa biaya fabrikasi meningkat signifikan dari Form 1 ke Form 4b karena bertambahnya sekat, pelat baja, dan waktu perakitan.</li>
-    <li>Penyelarasan antara kebutuhan prosedur kerja aman (safe systems of work) dan tingkat Form.</li>
+    <li>SPD Tipe 1 (uji impuls 10/350 μs) pada MDP gedung berpenangkal petir eksternal</li>
+    <li>SPD Tipe 2 (uji gelombang 8/20 μs) pada SDP dan sub-panel</li>
+    <li>Efek induktansi kabel sambungan: setiap 1 m kabel menambah tegangan residu ~1 kV saat arus petir curam</li>
+    <li>Penggunaan gawai proteksi cadangan (fuse/MCCB back-up) seri dengan SPD</li>
+    <li>Sumber: IEC 61643-11 dan IEC 60364-5-53 klausul 534</li>
   </ul>
-  <h4>Definisi &amp; notasi</h4><p>Kontinuitas layanan = kemampuan fasilitas mempertahankan suplai listrik ke beban sehat saat satu cabang diperbaiki.</p>
-  <h4>Rumus &amp; prosedur</h4><p>Langkah rekomendasi: (1) nilai dampak pemadaman bila panel harus di-shutdown penuh selama 2 jam, (2) periksa ketersediaan ruang fisik dan anggaran, (3) pilih Form paling rendah yang sudah memenuhi kebutuhan keselamatan dan kontinuitas operasional secara nyata.</p>
-  <h4>Contoh &amp; latihan</h4><p>Contoh: Gedung sekolah menengah dengan beban 250 A yang dapat dimatikan penuh pada akhir pekan cukup memakai Form 2b, sedangkan ruang server bank dengan operasi 24/7 memilih Form 4b. Latihan: Tentukan rekomendasi Form untuk 3 panel berikut: panel pompa taman, SDP lantai kantor, dan LVMDP ruang operasi rumah sakit.</p>
-  <h4>Batas Cakupan</h4><p>Tidak mencakup analisis keekonomian risiko finansial downtime bisnis secara kuantitatif.</p>
-  <h4>Keterkaitan</h4><p>Menutup Bab 13 dan mengantarkan pembahasan derajat proteksi selungkup luar (IP &amp; IK) pada Bab 14. Sumber: IEC 61439-2:2020 (Form 1–4b).</p>
-  <h4>Kesalahan umum</h4><p>Menyusun spesifikasi seragam Form 4b untuk seluruh panel kecil 63 A sehingga anggaran membengkak tanpa manfaat operasional nyata.</p>
+  <h4>Definisi &amp; notasi</h4>
+  <p>Up adalah tingkat proteksi tegangan SPD (kV); Iimp ialah arus impuls petir puncak Tipe 1 (kA, 10/350 μs); In adalah arus lucut nominal Tipe 2 (kA, 8/20 μs).</p>
+  <h4>Rumus &amp; prosedur</h4>
+  <p>Pasang SPD sedekat mungkin ke busbar utama dan terminal PE sehingga total panjang penghantar (a + b + c) ≤ 0,5 m (disarankan koneksi berbentuk V/Kelvin bila memungkinkan). Pilih Up ≤ 2,5 kV (sistem 400 V) dan koordinasikan jarak minimal 10 m antar SPD Tipe 1 dan Tipe 2 atau gunakan decoupling coil.</p>
+  <h4>Contoh &amp; latihan</h4>
+  <p>Contoh: Sebuah SPD Tipe 2 memiliki Up = 1,5 kV namun dipasang menggunakan kabel 1,5 m menuju busbar PE. Saat terjadi lonjakan arus 20 kA (8/20 μs), jatuh tegangan induktif kabel ≈ 1,5 kV sehingga tegangan efektif yang sampai ke beban melonjak menjadi 3,0 kV dan dapat merusak peralatan sensitif. Latihan: Gambarkan koneksi bentuk V untuk meminimalkan induktansi kabel SPD.</p>
+  <h4>Batas Cakupan</h4>
+  <p>Perancangan terminasi udara penangkal petir atap dibahas di rumpun Pembumian dan Proteksi Petir.</p>
+  <h4>Keterkaitan</h4>
+  <p>Terhubung dengan pilihan tegangan impuls Uimp pada Bab 2 Subbab C dan tata letak internal Bab 18.</p>
+  <h4>Kesalahan umum</h4>
+  <p>Menggulung kabel sisa SPD menjadi lingkaran panjang agar terlihat rapi di dalam panel padahal lilitan itu menambah induktansi penghalang arus surja.</p>
   </details>
 </details>
 
 <details>
-<summary><h2>Bab 14: Derajat Proteksi Selungkup: IP Rating dan IK Rating</h2></summary>
-<p><strong>Catatan:</strong> Membahas klasifikasi perlindungan selungkup panel terhadap debu, air, dan benturan mekanis berdasarkan IEC 60529 dan IEC 62262 beserta pertimbangan pendinginan aktif.</p>
+<summary><h2>Bab 14: Desain Enklosur, Derajat Proteksi IP (IEC 60529), dan IK</h2></summary>
+<p><strong>Catatan:</strong> Bab ini menguraikan klasifikasi perlindungan mekanis dan lingkungan selungkup panel terhadap masuknya benda padat, air, debu korosif, dan benturan fisik sesuai standar IEC 60529 dan IEC 62262.</p>
+
   <details>
-  <summary><h3>A. Pembacaan Kode IP: Digit Pertama (Debu) dan Digit Kedua (Air)</h3></summary>
-  <p><strong>Catatan:</strong> Memahami makna presisi setiap digit kode IP menurut IEC 60529.</p>
+  <summary><h3>A. Pemaknaan digit pertama (benda padat/sentuh) dan digit kedua (air) kode IP</h3></summary>
+  <p><strong>Catatan:</strong> Membaca secara presisi standar penomoran derajat proteksi selungkup panel.</p>
   <p><strong>Brief:</strong></p>
-  <h4>Tujuan</h4><p>Pembaca mampu menafsirkan kode IP lengkap (IP00 hingga IP66/IP69) untuk menentukan perlindungan panel terhadap benda padat, debu, dan cairan.</p>
+  <h4>Tujuan</h4>
+  <p>Mampu menerjemahkan seluruh digit pertama (0–6) dan digit kedua (0–9) kode IP sesuai IEC 60529:1989+AMD2:2013.</p>
   <h4>Poin bahasan</h4>
   <ul>
-    <li>Referensi resmi IEC 60529:1989+AMD1:1999+AMD2:2013 CSV untuk derajat proteksi selungkup.</li>
-    <li>Digit pertama (0–6): 2 = benda &ge; 12,5 mm (jari), 3 = &ge; 2,5 mm, 4 = &ge; 1,0 mm, 5 = terlindung debu terbatas (dust-protected), 6 = kedap debu penuh (dust-tight).</li>
-    <li>Digit kedua (0–9): 1 = tetesan vertikal, 2 = tetesan miring 15&deg;, 3 = semprotan air 60&deg;, 4 = percikan dari segala arah, 5 = semprotan bertekanan rendah, 6 = semprotan kuat.</li>
-    <li>Perbedaan digit 5 (masuknya debu terbatas tidak mengganggu fungsi) vs digit 6 (tidak boleh ada debu masuk sama sekali).</li>
-    <li>Keterbatasan kode IP: tidak menjamin ketahanan terhadap gas korosif, bahan kimia agresif, atau degradasi UV.</li>
+    <li>Digit pertama: 0 (tanpa proteksi) hingga 5 (tahan debu terbatas) dan 6 (kedap debu total)</li>
+    <li>Digit kedua: 0 hingga 4 (percikan), 5 (semprotan jet), 6 (jet kuat), 7–8 (rendam)</li>
+    <li>Keterkaitan IP tinggi dengan berkurangnya ventilasi udara alami</li>
+    <li>Syarat minimum pintu tertutup untuk berlakunya klaim rating IP panel</li>
+    <li>Sumber: IEC 60529:1989+AMD1:1999+AMD2:2013 CSV</li>
   </ul>
-  <h4>Definisi &amp; notasi</h4><p>IP = Ingress Protection; Huruf tambahan opsional (A/B/C/D) = perlindungan akses terhadap bagian berbahaya.</p>
-  <h4>Rumus &amp; prosedur</h4><p>Prosedur penentuan kode IP: (1) identifikasi sumber debu/serbuk di ruang panel, (2) identifikasi risiko tetesan pipa, percikan, hujan, atau pencucian semprot, (3) pilih digit pertama dan kedua yang sesuai tanpa menetapkan IP terlalu tinggi yang menghambat ventilasi.</p>
-  <h4>Contoh &amp; latihan</h4><p>Contoh: Panel kontrol pompa di area parkir bawah tanah lembap dengan risiko pembersihan lantai memakai semprotan air ditetapkan minimal IP55 (terlindung debu dan tahan semprotan air bertekanan rendah). Latihan: Terjemahkan arti teknis dari tiga kode IP berikut: IP31, IP43, dan IP66.</p>
-  <h4>Batas Cakupan</h4><p>Tidak membahas pengujian perendaman kontinu IP68 untuk peralatan bawah laut.</p>
-  <h4>Keterkaitan</h4><p>Memperluas konsep IPXXB internal Bab 13.C ke selungkup luar panel. Sumber: IEC 60529:1989+AMD2:2013; IEC 62262:2002+AMD1:2021.</p>
-  <h4>Kesalahan umum</h4><p>Menganggap IP66 otomatis tahan terhadap uap kimia korosif pabrik atau radiasi UV langsung tanpa spesifikasi material pelapisan khusus.</p>
+  <h4>Definisi &amp; notasi</h4>
+  <p>Kode IP tersusun atas huruf 'IP' diikuti dua angka karakteristik (misal IP54: 5 = perlindungan debu terbatas dan sentuh kawat 1 mm, 4 = percikan air dari segala arah).</p>
+  <h4>Rumus &amp; prosedur</h4>
+  <p>Identifikasi kondisi lingkungan instalasi (dalam ruangan ber-AC, basement lembap, luar ruang terbuka, atau area pencucian bertekanan). Cocokkan nilai IP minimum tanpa melakukan over-specifying berlebihan yang memperparah panas di dalam panel.</p>
+  <h4>Contoh &amp; latihan</h4>
+  <p>Contoh: Panel MDP di ruang trafo dalam gedung berventilasi kering umumnya menggunakan IP42 (terlindung dari benda ≥ 1 mm dan tetesan air miring 15°). Sementara panel pompa luar ruang tanpa kanopi membutuhkan IP55 atau IP65 agar tahan semprotan air hujan berangin. Latihan: Apa perbedaan uji masuk debu antara IP5X dan IP6X?</p>
+  <h4>Batas Cakupan</h4>
+  <p>Tidak mencakup sertifikasi tahan ledakan gas berbahaya zona ATEX/IECEx.</p>
+  <h4>Keterkaitan</h4>
+  <p>Menindaklanjuti syarat internal IPXXB dari Bab 3 Subbab E.</p>
+  <h4>Kesalahan umum</h4>
+  <p>Memasang panel IP65 kedap udara total di ruang panas tanpa sistem pendingin sehingga suhu komponen melonjak tinggi dan breaker sering trip.</p>
   </details>
+
   <details>
-  <summary><h3>B. Penentuan IP Indoor vs Outdoor dan Area Basah</h3></summary>
-  <p><strong>Catatan:</strong> Menyesuaikan kode IP panel terhadap lokasi fisik pemasangan di gedung.</p>
+  <summary><h3>B. Pilihan IP tipikal untuk ruang panel kering, lembap, luar ruang, dan berdebu</h3></summary>
+  <p><strong>Catatan:</strong> Panduan praktis seleksi rating IP berdasarkan zonasi gedung dan lingkungan industri ringan.</p>
   <p><strong>Brief:</strong></p>
-  <h4>Tujuan</h4><p>Pembaca mampu memilih kombinasi IP rating yang tepat antara panel ruang listrik bersih (indoor), ruang mekanikal, basement, dan luar ruangan (outdoor).</p>
+  <h4>Tujuan</h4>
+  <p>Mampu merekomendasikan kode IP optimal lengkap dengan fitur kanopi dan aksesori pernapasan panel.</p>
   <h4>Poin bahasan</h4>
   <ul>
-    <li>Panel ruang listrik bersih ber-AC (indoor): IP31 hingga IP41/IP42 lazim dipakai untuk mengoptimalkan pembuangan panas alami.</li>
-    <li>Panel koridor umum atau ruang utilitas berdebu: IP42 hingga IP54.</li>
-    <li>Panel luar ruangan terkena hujan langsung atau pencucian berkala: IP55, IP65, hingga IP66 lengkap dengan kanopi pelindung matahari/hujan.</li>
-    <li>Risiko kondensasi dalam selungkup kedap (IP65/IP66) akibat fluktuasi suhu siang-malam di iklim tropis.</li>
-    <li>Pemilihan material selungkup pelengkap: baja karbon berlapis powder coating untuk indoor vs stainless steel 304/316L atau aluminium 5052 untuk area pesisir.</li>
+    <li>Ruang MDP ber-AC kering: IP31–IP42 untuk keseimbangan pendinginan dan keamanan</li>
+    <li>Basement / ruang pompa / parkir: IP54 dengan gasket karet penuh</li>
+    <li>Area luar ruang (outdoor): IP55–IP65 ditambah atap miring (sun/rain shield)</li>
+    <li>Ruang penggilingan/industri berdebu tebal: IP55 atau IP65 dengan filter khusus</li>
+    <li>Sumber: IEC 60529 dan praktik standar IEC 61439-2</li>
   </ul>
-  <h4>Definisi &amp; notasi</h4><p>Powder coating = pelapisan cat bubuk panggang tahan gores; AISI 316L = baja tahan karat austenitik tahan korosi laut.</p>
-  <h4>Rumus &amp; prosedur</h4><p>Langkah spesifikasi lokasi: (1) nilai kategori lokasi (indoor bersih, semi-outdoor, outdoor terbuka, pesisir), (2) pilih kode IP dan jenis finishing/material pelindung korosi, (3) untuk IP65/IP66 di luar ruangan tambahkan lubang drainase/breather vent atau heater anti-kondensasi.</p>
-  <h4>Contoh &amp; latihan</h4><p>Contoh: SDP lampu taman luar gedung yang sering tersiram hujan dan penyiraman rumput menggunakan selungkup IP66 berbahan powder-coated galvanis atau aluminium dengan atap miring pencegah genangan air. Latihan: Tentukan kode IP dan rekomendasi material kabinet untuk (a) LVMDP ruang panel ber-AC, (b) SDP dapur restoran, dan (c) panel penerangan dermaga laut.</p>
-  <h4>Batas Cakupan</h4><p>Tidak membahas sertifikasi panel area mudah meledak (Ex d / ATEX / IECEx).</p>
-  <h4>Keterkaitan</h4><p>Berpasangan dengan pembahasan pendinginan aktif Subbab 14.C dan ketahanan benturan IK Subbab 14.D. Sumber: IEC 60529:1989+AMD2:2013; IEC 62262:2002+AMD1:2021.</p>
-  <h4>Kesalahan umum</h4><p>Memasang panel IP41 di luar ruangan hanya dengan menutup atasnya memakai atap seng seadanya sehingga air hujan tetap masuk dari samping.</p>
+  <h4>Definisi &amp; notasi</h4>
+  <p>Double-roof (canopy) ialah atap pelindung sekunder berjarak 30–50 mm di atas panel outdoor guna meredam panas radiasi matahari langsung dan mengarahkan air hujan.</p>
+  <h4>Rumus &amp; prosedur</h4>
+  <p>Tentukan profil lingkungan: (1) sumber air (tetesan/percikan/semprotan/banjir), (2) jenis partikel (serat/debu halus konduktif), (3) paparan sinar UV. Pastikan seluruh aksesoris luar seperti lampu indikator, selektor, dan gland kabel memiliki rating IP minimal setara atau lebih tinggi dari selungkup.</p>
+  <h4>Contoh &amp; latihan</h4>
+  <p>Contoh: SDP lampu taman diletakkan di area terbuka berdebu dan terkena siraman sprinkler otomatis. Penggunaan box IP55 dengan gland kabel karet EPDM dan kanopi miring menjaga bagian dalam tetap kering dan bebas kerak. Latihan: Mengapa satu buah lubang baut kosong tanpa penutup dapat menurunkan status IP55 panel menjadi IP20?</p>
+  <h4>Batas Cakupan</h4>
+  <p>Panel bawah laut atau instalasi dermaga berisiko rendam permanen IP68 memerlukan panduan maritim khusus.</p>
+  <h4>Keterkaitan</h4>
+  <p>Berhubungan erat dengan perhitungan ventilasi dan pemanas pada Bab 15.</p>
+  <h4>Kesalahan umum</h4>
+  <p>Memesan selungkup baja bersertifikat IP65 lalu memotong lubang persegi besar untuk kipas murah tanpa memasang penutup filter IP55.</p>
   </details>
+
   <details>
-  <summary><h3>C. Dampak Pendinginan Aktif (Fan/Filter) terhadap IP Rating</h3></summary>
-  <p><strong>Catatan:</strong> Memahami penurunan derajat proteksi akibat bukaan ventilasi pada kabinet.</p>
+  <summary><h3>C. Huruf tambahan (A–D) dan verifikasi uji masuk debu/semprotan air</h3></summary>
+  <p><strong>Catatan:</strong> Memahami huruf opsional proteksi sentuh operator dan metode pengujian baku selungkup.</p>
   <p><strong>Brief:</strong></p>
-  <h4>Tujuan</h4><p>Pembaca mampu menerapkan ketentuan IEC 61439-2:2020 mengenai kode IP pada panel yang dilengkapi kipas pendingin (fan-filter) dan louvers.</p>
+  <h4>Tujuan</h4>
+  <p>Mampu menjelaskan arti huruf A, B, C, dan D (opsional) serta prinsip verifikasi pengujian debu dan semprotan air IEC 60529.</p>
   <h4>Poin bahasan</h4>
   <ul>
-    <li>Pembaruan penting IEC 61439-2:2020: evaluasi kode IP harus memperhitungkan kondisi pendinginan aktif (kipas menyala dan bukaan udara terbuka).</li>
-    <li>Mengapa selungkup bodi IP65 otomatis turun menjadi IP54 (atau lebih rendah) bila dilubangi untuk memasang fan-filter standar.</li>
-    <li>Solusi untuk mempertahankan IP65/IP66 sambil mendinginkan panel: AC panel tertutup (enclosure air conditioner) atau penukar panas udara-ke-udara (air-to-air heat exchanger).</li>
-    <li>Kewajiban memelihara dan mengganti media filter secara terjadwal agar aliran udara tidak tersumbat debu.</li>
-    <li>Pernyataan IP terpisah pada dokumen spesifikasi jika kabinet dan lubang ventilasi berbeda kelas.</li>
+    <li>Huruf A (punggung tangan 50 mm), B (jari 12 mm), C (alat 2,5 mm), D (kawat 1 mm)</li>
+    <li>Penerapan huruf X bila satu digit tidak dispesifikasikan (misal IPXXB)</li>
+    <li>Uji semprotan air IPX4 (nozel osilasi) vs IPX5 (jet nozel 6,3 mm)</li>
+    <li>Uji ruang debu talkum (talcum powder) pada kondisi tekanan negatif terbatas</li>
+    <li>Sumber: IEC 60529:1989+AMD2:2013 klausul 4.3 dan 13–14</li>
   </ul>
-  <h4>Definisi &amp; notasi</h4><p>Active cooling = pendinginan yang memerlukan energi listrik untuk bekerja (kipas, AC panel, heat exchanger) sesuai IEC 61439-2:2020.</p>
-  <h4>Rumus &amp; prosedur</h4><p>Prosedur evaluasi ventilasi-IP: (1) periksa target IP minimum ruang pemasangan, (2) bandingkan dengan IP rating komponen fan-filter dari katalog, (3) nilai apakah IP terendah dari seluruh bagian tetap memenuhi syarat lingkungan, (4) jika tidak, ganti ke sistem pendinginan tertutup (closed-loop).</p>
-  <h4>Contoh &amp; latihan</h4><p>Contoh: Panel luar ruangan mensyaratkan IP65, namun perakit memasang kipas filter IP54 di sisi pintu. Nilai efektif rakitan turun menjadi IP54 sehingga gagal memenuhi spesifikasi kontrak. Latihan: Sebutkan 2 solusi teknis untuk mendinginkan panel luar ruangan yang wajib mempertahankan rating IP66.</p>
-  <h4>Batas Cakupan</h4><p>Tidak membahas perhitungan beban pendinginan BTU/jam kompresor AC industri.</p>
-  <h4>Keterkaitan</h4><p>Menghubungkan kode IP Subbab 14.A–14.B dengan kalkulasi ventilasi termal di Bab 16. Sumber: IEC 60529:1989+AMD2:2013; IEC 62262:2002+AMD1:2021.</p>
-  <h4>Kesalahan umum</h4><p>Mencantumkan label IP65 pada pelat nama panel yang pintu dan dinding sampingnya dipasang kisi ventilasi berfilter IP54.</p>
+  <h4>Definisi &amp; notasi</h4>
+  <p>Huruf tambahan menandakan batas akses manusia ke bagian berbahaya di dalam selungkup, terutama dipakai bila akses lebih ketat daripada digit pertama.</p>
+  <h4>Rumus &amp; prosedur</h4>
+  <p>Tinjau sertifikat uji laboratorium independen atau laporan verifikasi OM saat menerima panel dengan klaim IP54 ke atas. Pastikan pengujian dilakukan dalam keadaan panel lengkap beserta aksesori pintu, bukan hanya kotak kosong.</p>
+  <h4>Contoh &amp; latihan</h4>
+  <p>Contoh: Pelindung bagian busbar di belakang pintu luar MDP boleh hanya memiliki kode IP20 terhadap benda jatuh miring, namun diwajibkan mencapai IPXXB terhadap jari uji 12 mm yang dimasukkan oleh teknisi. Latihan: Identifikasi arti kode 'IP43W' bila disertai huruf pelengkap cuaca.</p>
+  <h4>Batas Cakupan</h4>
+  <p>Protokol kalibrasi nozel air laboratorium uji resmi tidak dijelaskan.</p>
+  <h4>Keterkaitan</h4>
+  <p>Menguatkan keterkaitan dengan persyaratan Form > 1 di Bab 3 Subbab E.</p>
+  <h4>Kesalahan umum</h4>
+  <p>Mengira rating IPXXD dapat diverifikasi cukup dengan melihat secara kasat mata tanpa memastikan celah pelat tidak bisa ditembus kawat uji 1 mm.</p>
   </details>
+
   <details>
-  <summary><h3>D. Kode Ketahanan Benturan Mekanis IK00–IK11 (IEC 62262)</h3></summary>
-  <p><strong>Catatan:</strong> Melindungi struktur mekanis panel dari benturan alat, troli, atau vandalisme.</p>
+  <summary><h3>D. Ketahanan benturan mekanis kode IK dan ketebalan pelat baja berlapis</h3></summary>
+  <p><strong>Catatan:</strong> Standar ketahanan fisik pintu dan dinding lemari panel terhadap benturan troli, perkakas, atau vandalisme.</p>
   <p><strong>Brief:</strong></p>
-  <h4>Tujuan</h4><p>Pembaca mampu memilih nilai IK rating sesuai IEC 62262:2002+AMD1:2021 untuk mengamankan bodi panel, pintu, dan jendela inspeksi.</p>
+  <h4>Tujuan</h4>
+  <p>Mampu memilih tingkat IK (IK00–IK10) menurut IEC 62262 dan mencocokkannya dengan ketebalan pelat baja lembaran.</p>
   <h4>Poin bahasan</h4>
   <ul>
-    <li>Skala kode IK (IEC 62262): dua belas tingkat dari IK00 (tanpa proteksi) hingga IK10 (20 J) dan IK11 (50 J).</li>
-    <li>Tiga kelompok risiko praktis: rendah (IK00–IK04), sedang (IK05–IK08), tinggi (IK09–IK10).</li>
-    <li>Metode uji palu/pendulum laboratorium dengan dudukan kaku dan kewajiban mempertahankan rating IP pasca-benturan.</li>
-    <li>Ketentuan penting bagian terlemah: jika pintu baja pejal berating IK10 namun diberi jendela kaca/polikarbonat berating IK08, jendela harus dinyatakan terpisah.</li>
-    <li>Keterkaitan ketebalan pelat baja (misal 1,5–2,0 mm) dan pengaku pintu terhadap pencapaian IK08–IK10.</li>
+    <li>Skala energi benturan: IK07 (2 Joule), IK08 (5 Joule), IK09 (10 Joule), IK10 (20 Joule)</li>
+    <li>Ketebalan pelat tipikal: 1,2–1,5 mm untuk SDP dinding; 2,0 mm untuk rangka/pintu MDP</li>
+    <li>Perbedaan kekuatan mekanis panel baja (mild steel) vs polikarbonat vs stainless steel</li>
+    <li>Pengaruh penguatan tekukan bibir pintu (double-fold) terhadap kekakuan struktur</li>
+    <li>Sumber: IEC 62262 dan IEC 61439-1 klausul 10.2.6</li>
   </ul>
-  <h4>Definisi &amp; notasi</h4><p>IK = Impact Protection code (Joule); Post-impact IP retention = syarat bahwa segel dan pintu tetap mempertahankan rating IP setelah menerima uji benturan.</p>
-  <h4>Rumus &amp; prosedur</h4><p>Prosedur pemilihan IK: (1) nilai paparan benturan mekanis lokasi (area terkunci teknisi vs jalur forklift/area publik), (2) pilih IK07–IK08 untuk ruang utilitas normal dan IK10 untuk area publik/parkir/outdoor, (3) verifikasi spesifikasi IK khusus untuk jendela inspeksi atau HMI bila ada.</p>
-  <h4>Contoh &amp; latihan</h4><p>Contoh: Panel penerangan jalan di pinggir area parkir publik berisiko terbentur kendaraan/alat kerja; ditetapkan selungkup baja 2,0 mm berating IK10 (20 J) dengan IP66. Latihan: Mengapa panel di ruang khusus terkunci tetap membutuhkan kode IK sedang (misal IK07–IK08) untuk mengantisipasi jatuhnya perkakas saat perawatan?</p>
-  <h4>Batas Cakupan</h4><p>Tidak membahas pengujian ledakan atau uji balistik antipeluru.</p>
-  <h4>Keterkaitan</h4><p>Melengkapi spesifikasi pelindung luar selungkup dari Subbab 14.A–14.C. Sumber: IEC 60529:1989+AMD2:2013; IEC 62262:2002+AMD1:2021.</p>
-  <h4>Kesalahan umum</h4><p>Menyatakan seluruh panel berating IK10 padahal jendela akrilik transparan besar di pintu depan hanya sanggup menahan benturan setara IK06.</p>
+  <h4>Definisi &amp; notasi</h4>
+  <p>IK ialah indeks ketahanan benturan mekanis dalam satuan Joule (J); IK10 setara jatuhan beban 5 kg dari ketinggian 400 mm (20 J).</p>
+  <h4>Rumus &amp; prosedur</h4>
+  <p>Pilih minimal IK08 untuk panel di koridor umum gedung dan IK10 untuk area parkir basemen, ruang produksi padat lalu lintas forklift, atau instalasi luar ruang rentan vandalisme. Pastikan ketebalan pelat dan profil lipatan pintu terverifikasi uji benturan.</p>
+  <h4>Contoh &amp; latihan</h4>
+  <p>Contoh: Sebuah MDP di lantai parkir B1 rentan tersenggol troli perawatan. Panel dengan pintu pelat baja 2,0 mm dan desain rangka bertekuk mencapai IK10 (20 J), sedangkan box tipis 0,8 mm langsung penyok saat terkena benturan 2 J (IK07). Latihan: Sebutkan hubungan antara tingkat kekakuan rangka panel dan keandalan penguncian gasket pintu IP54.</p>
+  <h4>Batas Cakupan</h4>
+  <p>Uji ketahanan ledakan internal atau uji gempa seismik dibahas secara terpisah.</p>
+  <h4>Keterkaitan</h4>
+  <p>Menunjang kekuatan struktural penempatan breaker berat pada Bab 18.</p>
+  <h4>Kesalahan umum</h4>
+  <p>Menurunkan ketebalan pelat baja pintu MDP besar menjadi 1,0 mm demi penghematan biaya sehingga pintu melengkung dan gagal rapat.</p>
   </details>
+
   <details>
-  <summary><h3>E. Penyelarasan IP Gasket, Pintu, Lubang Kabel, dan Cable Gland</h3></summary>
-  <p><strong>Catatan:</strong> Memastikan tidak ada titik lemah kebocoran pada jalur masuk kabel dan bukaan pintu.</p>
+  <summary><h3>E. Perlindungan korosi selungkup, gasket pintu, dan sistem drainase kondensat</h3></summary>
+  <p><strong>Catatan:</strong> Memastikan keawetan fisik panel sepanjang umur layanan 20–30 tahun di lingkungan tropis lembap.</p>
   <p><strong>Brief:</strong></p>
-  <h4>Tujuan</h4><p>Pembaca mampu menerapkan prinsip 'mata rantai terlemah' pada seluruh aksesori selungkup (gasket PU, kunci kompresi, cable gland, blanking plug) agar rating IP terjaga.</p>
+  <h4>Tujuan</h4>
+  <p>Mampu memilih metode pelapisan anti-korosi, material gasket poliuretan/EPDM, dan titik lubang drainase bernapas.</p>
   <h4>Poin bahasan</h4>
   <ul>
-    <li>Jenis gasket pintu: polyurethane (PU) tuang kontinu (poured-in-place) vs strip busa berlubang sambungan.</li>
-    <li>Kesesuaian rating IP cable gland dan gland plate dasar panel terhadap badan kabinet.</li>
-    <li>Pengaruh pengencangan kunci pintu ganda/kompresi terhadap tekanan merata pada gasket.</li>
-    <li>Kewajiban menutup seluruh lubang cadangan (knock-out/cutout) dengan blanking plug ber-IP setara.</li>
-    <li>Toleransi pemotongan CNC/laser lubang indikator 22,5 mm sebelum pelapisan powder coating guna mencegah karat tepi.</li>
+    <li>Pra-perlakuan fosfat dan pengecatan elektrostatis powder coating (ketebalan 60–80 μm)</li>
+    <li>Pemilihan baja tahan karat SS304 / SS316L untuk lingkungan pesisir dan kimia</li>
+    <li>Gasket busa poliuretan tuang kontinu (formed-in-place) tanpa sambungan lem</li>
+    <li>Pemasangan breather drain plug di dasar panel outdoor untuk membuang kondensat</li>
+    <li>Sumber: IEC 61439-1 klausul 10.2.2 dan standar korosi ISO 12944</li>
   </ul>
-  <h4>Definisi &amp; notasi</h4><p>Cable gland = konektor penjepit kabel kedap masuk ke panel; Gasket = paking perapat elastis antara pintu dan bibir selungkup; Blanking plug = sumbat penutup lubang cadangan.</p>
-  <h4>Rumus &amp; prosedur</h4><p>Prosedur audit kebocoran selungkup: (1) periksa semua aksesori pintu (lampu indikator, meter, kunci, jendela), (2) periksa seluruh cable gland sisi bawah/atas, (3) cek keutuhan gasket melingkar 360&deg;, (4) pastikan rating IP efektif panel tidak melampaui komponen terendah.</p>
-  <h4>Contoh &amp; latihan</h4><p>Contoh: Panel IP65 memakai kabel kontrol tanpa cable gland (hanya lewat karet grommet terbuka); rating IP efektif jatuh menjadi sekitar IP2X/IP4X di area gland plate. Latihan: Buat daftar 5 aksesori pintu/bodi yang wajib diperiksa rating IP-nya sebelum menerima kiriman panel outdoor IP66.</p>
-  <h4>Batas Cakupan</h4><p>Tidak membahas kimia formula karet EPDM atau silikon industri.</p>
-  <h4>Keterkaitan</h4><p>Menutup Bab 14 tentang perlindungan selungkup dan menjadi dasar desain mekanis panel pada Bab 15. Sumber: IEC 60529:1989+AMD2:2013; IEC 62262:2002+AMD1:2021.</p>
-  <h4>Kesalahan umum</h4><p>Membiarkan lubang kabel bawah panel ditutup memakai adukan semen atau busa semprot yang tidak tersertifikasi IP dan mudah rapuh.</p>
+  <h4>Definisi &amp; notasi</h4>
+  <p>Powder coating adalah pengecatan serbuk kering (epoksi-poliester untuk indoor, poliester murni tahan UV untuk outdoor); breather drain memungkinkan uap/air keluar tanpa merusak rating IP.</p>
+  <h4>Rumus &amp; prosedur</h4>
+  <p>Untuk panel dalam ruang berdebu biasa gunakan baja canai dingin berpelapis powder coating RAL 7032/7035. Untuk area pantai (< 5 km dari laut) wajibkan SS316L atau galvanis panas berlapis cat marine-grade. Pasang breather drain di titik terendah dasar panel.</p>
+  <h4>Contoh &amp; latihan</h4>
+  <p>Contoh: Panel SDP outdoor di rooftop menggunakan cat epoksi standar murni indoor; dalam waktu dua tahun warnanya mengapur (chalking) akibat sinar UV dan timbul karat di celah bawah engsel. Penggunaan cat poliester tahan UV disertai drain plug mencegah kerusakan tersebut. Latihan: Mengapa gasket karet yang disambung lem di sudut pintu lebih mudah bocor dibanding gasket tuang?</p>
+  <h4>Batas Cakupan</h4>
+  <p>Prosedur uji semprot garam (salt-spray test) 500–1.000 jam di laboratorium tidak dirinci.</p>
+  <h4>Keterkaitan</h4>
+  <p>Menyiapkan kualitas enklosur sebelum analisis termal lingkungan pada Bab 15.</p>
+  <h4>Kesalahan umum</h4>
+  <p>Menyegel rapat semua lubang bawah panel outdoor tanpa menyediakan katup pernapasan sehingga uap air terjebak dan mengembun di dalam box.</p>
   </details>
 </details>
 
 <details>
-<summary><h2>Bab 15: Tata Letak Mekanis, Ruang Kabel, dan Sistem Pembumian Panel</h2></summary>
-<p><strong>Catatan:</strong> Menguraikan pengaturan kompartemen internal panel MDP/SDP, ruang tekuk kabel minimum, pemisahan jalur kabel, serta busbar N dan PE.</p>
+<summary><h2>Bab 15: Manajemen Termal Panel, Ventilasi, dan Derating Lingkungan</h2></summary>
+<p><strong>Catatan:</strong> Bab ini menguraikan cara menghitung panas total internal selungkup panel, merancang sistem pendinginan pasif maupun aktif, menerapkan faktor derating lingkungan tropis, serta mencegah pengembunan malam hari.</p>
+
   <details>
-  <summary><h3>A. Pengaturan Kompartemen: Incomer, Busbar Chamber, Outgoing, dan Metering</h3></summary>
-  <p><strong>Catatan:</strong> Merancang tata letak panel yang logis, aman, dan mudah dirawat teknisi.</p>
+  <summary><h3>A. Perhitungan total daya rugi panas komponen di dalam selungkup tertutup</h3></summary>
+  <p><strong>Catatan:</strong> Menjumlahkan seluruh sumber panas dari pemutus, busbar, kabel, meter, dan transformator internal.</p>
   <p><strong>Brief:</strong></p>
-  <h4>Tujuan</h4><p>Pembaca mampu menyusun zonasi kubikel panel MDP/SDP sehingga akses pemutus, ruang busbar, dan instrumen ukur tidak saling menghalangi.</p>
+  <h4>Tujuan</h4>
+  <p>Mampu menghitung total disipasi panas internal panel (P_total) dalam Watt sesuai pendekatan IEC TR 60890.</p>
   <h4>Poin bahasan</h4>
   <ul>
-    <li>Pola susunan modular panel free-standing (berdiri lantai) vs wall-mounted (tempel dinding).</li>
-    <li>Penempatan busbar utama di bagian atas atau belakang kubikel (horizontal busbar chamber) lengkap dengan riser vertikal.</li>
-    <li>Pengelompokan panel metering/indikator di bagian atas atau kompartemen terpisah pintu depan yang mudah dibaca setinggi mata.</li>
-    <li>Kesesuaian arah suplai masuk (top entry vs bottom entry) terhadap posisi terminal incomer ACB/MCCB.</li>
-    <li>Penandaan jalur aliran listrik pada layout gambar fabrikasi (front view, side view, section view).</li>
+    <li>Rugi panas breaker (MCCB/ACB) pada arus kerja nyata (sebanding I²/In² × P_rated)</li>
+    <li>Rugi panas busbar tembaga/aluminium berdasarkan R_ac dan panjang jalur</li>
+    <li>Rugi panas kabel internal, power meter, relay bantu, dan SPD</li>
+    <li>Faktor koefisien perpindahan panas permukaan dinding panel (k_env)</li>
+    <li>Sumber: IEC TR 60890 dan IEC 61439-1:2020 klausul 10.10.4.2</li>
   </ul>
-  <h4>Definisi &amp; notasi</h4><p>Free-standing = panel berdiri dengan plinth/base channel; Busbar chamber = kompartemen khusus batang konduktor utama; Dropper/Riser = cabang vertikal dari busbar utama ke feeder.</p>
-  <h4>Rumus &amp; prosedur</h4><p>Prosedur tata letak: (1) tetapkan jumlah kubikel berdasarkan dimensi ACB/MCCB dan formasi pemisahan, (2) letakkan incomer dan bus coupler di tengah atau ujung sesuai lokasi trafo, (3) sisakan ruang ventilasi di puncak panel, (4) verifikasi ketinggian operasi tuas breaker agar ergonomis bagi teknisi (umumnya &approx; 0,6–1,8 m dari lantai).</p>
-  <h4>Contoh &amp; latihan</h4><p>Contoh: LVMDP 1600 A dibagi dalam 4 kolom selebar 800 mm: Kolom 1 (Incomer ACB + Metering), Kolom 2 (Kapasitor/SPD/Aux), Kolom 3 (Outgoing MCCB Besar), Kolom 4 (Outgoing MCCB Cabang + Spare). Latihan: Buat sketsa daftar zonasi 3 kolom untuk SDP 630 A dengan suplai masuk dari bawah.</p>
-  <h4>Batas Cakupan</h4><p>Tidak membahas penempatan modul I/O dan PSU 24 V DC untuk panel PLC.</p>
-  <h4>Keterkaitan</h4><p>Mengintegrasikan Form pemisahan Bab 13 dan dimensi busbar Bab 6–9 ke dalam gambar tata letak. Sumber: IEC 61439-1:2020; PUIL 2020.</p>
-  <h4>Kesalahan umum</h4><p>Memasang tuas pemutus utama terlalu tinggi (&gt; 2 m) atau terlalu rendah (&lt; 0,4 m) sehingga menyulitkan operasi darurat.</p>
+  <h4>Definisi &amp; notasi</h4>
+  <p>P_total = Σ P_komponen (W); k_env adalah koefisien transfer panas dinding panel (lazim ~5,5 W/(m²·K) untuk baja dicat dalam udara tenang); A_eff ialah luas permukaan pembuangan panas efektif (m²).</p>
+  <h4>Rumus &amp; prosedur</h4>
+  <p>Susun tabel inventarisasi rugi panas tiap komponen dari datasheet pabrikan. Perkirakan kenaikan suhu rata-rata internal panel tanpa kipas memakai ΔT = P_total / (k_env × A_eff). Bandingkan hasilnya terhadap batas suhu operasi komponen terlemah (biasanya meter digital atau kapasitor ≤ 55–60 °C).</p>
+  <h4>Contoh &amp; latihan</h4>
+  <p>Contoh: Sebuah SDP tertutup berukuran lebar 0,8 m × tinggi 1,8 m × dalam 0,4 m memiliki luas efektif pembuangan panas A_eff ≈ 3,2 m². Jika total rugi daya MCCB, busbar, dan kabel = 320 W, maka perkiraan ΔT = 320 / (5,5 × 3,2) = 18,2 K. Pada suhu ruangan 35 °C, udara atas panel mencapai ~53,2 °C. Latihan: Hitung ΔT baru bila P_total bertambah menjadi 600 W akibat penambahan beban kontinu.</p>
+  <h4>Batas Cakupan</h4>
+  <p>Metode analitis IEC TR 60890 berlaku untuk panel berarus hingga 1.600 A; di atasnya wajib diverifikasi uji tipe atau pemodelan lanjut.</p>
+  <h4>Keterkaitan</h4>
+  <p>Mengambil rugi daya busbar dari Bab 5 dan menjadi masukan ukuran kipas di Subbab B.</p>
+  <h4>Kesalahan umum</h4>
+  <p>Mengabaikan rugi daya kabel pendek dan sambungan lug internal saat menjumlahkan P_total sehingga estimasi suhu meleset 10–15 °C.</p>
   </details>
+
   <details>
-  <summary><h3>B. Ruang Tekuk Kabel Minimum dan Pemisahan Jalur Kabel Daya/Kontrol</h3></summary>
-  <p><strong>Catatan:</strong> Mencegah stres mekanis pada terminasi kabel dan interferensi sinyal pengukuran.</p>
+  <summary><h3>B. Pendinginan alami konveksi, kisi ventilasi berfilter, dan kipas paksa</h3></summary>
+  <p><strong>Catatan:</strong> Pemilihan strategi aliran udara sederhana untuk menjaga suhu internal tetap di bawah batas komponen.</p>
   <p><strong>Brief:</strong></p>
-  <h4>Tujuan</h4><p>Pembaca mampu menentukan lebar kompartemen kabel (cable alley) berdasarkan radius tekuk minimum kabel serta memisahkan jalur kabel daya dan kontrol.</p>
+  <h4>Tujuan</h4>
+  <p>Mampu menghitung debit aliran udara kipas paksa (m³/jam) untuk membuang kelebihan rugi daya panas panel.</p>
   <h4>Poin bahasan</h4>
   <ul>
-    <li>Kebutuhan ruang tekuk kabel minimum (bending radius umumnya 8&times; hingga 12&times; diameter luar kabel untuk NYY/N2XY tergantung konstruksi pabrikan).</li>
-    <li>Pengaturan lebar cable alley samping (misal 300–400 mm untuk kabel feeder besar) lengkap dengan batang pengikat kabel (cable support bar).</li>
-    <li>Pemisahan fisik wiring duct kabel daya tegangan utama dari duct kabel sekunder CT, meter, dan sinyal kontak bantu.</li>
-    <li>Penggunaan cable gland plate yang dapat dilepas untuk mempermudah pelubangan di lapangan.</li>
-    <li>Pencegahan berat kabel menggantung langsung pada terminal MCCB/ACB.</li>
+    <li>Kisi ventilasi berfilter (louver + filter mat) bawah untuk masuk udara dingin dan atas untuk buang</li>
+    <li>Rumus kebutuhan debit aliran udara kipas paksa V_dot = 3,1 × P_total / ΔT</li>
+    <li>Konsekuensi pemasangan filter kotor terhadap anjloknya aliran udara dan penurunan IP</li>
+    <li>Penataan aliran udara agar tidak mengalami short-circuit langsung dari kipas masuk ke lubang keluar</li>
+    <li>Sumber: IEC TR 60890 dan pedoman termal pabrikan enklosur</li>
   </ul>
-  <h4>Definisi &amp; notasi</h4><p>Bending radius = jari-jari tekuk minimum kabel (mm); Cable alley = kompartemen vertikal khusus penataan kabel masuk/keluar.</p>
-  <h4>Rumus &amp; prosedur</h4><p>Prosedur penentuan ruang kabel: (1) hitung diameter luar kabel terbesar yang diterminasi, (2) tentukan radius tekuk minimum dari datasheet kabel, (3) pastikan jarak dari gland plate ke terminal bawah breaker cukup untuk tekukan tanpa memaksa, (4) sediakan bar penopang mekanis kabel di dalam cable alley.</p>
-  <h4>Contoh &amp; latihan</h4><p>Contoh: Kabel feeder 4&times;1&times;240 mm&sup2; memiliki diameter luar sekitar 28 mm; dengan radius tekuk 12&times;D (&approx; 336 mm), dibutuhkan jarak ruang kabel yang lega di bawah terminal MCCB agar kabel tidak menekan baut terminal. Latihan: Mengapa kabel sinyal komunikasi Modbus meter wajib ditempatkan terpisah dari duct kabel fasa 400 A?</p>
-  <h4>Batas Cakupan</h4><p>Tidak membahas penarikan jalur cable tray di luar ruangan panel.</p>
-  <h4>Keterkaitan</h4><p>Mendukung pemasangan mekanis rapi dari komponen Bab 10–11 dan mengurangi EMI menuju perangkat ukur di Bab 18. Sumber: IEC 61439-1:2020; PUIL 2020.</p>
-  <h4>Kesalahan umum</h4><p>Menekan kabel NYY kaku berukuran besar langsung berbelok tajam 90&deg; di depan terminal MCCB sehingga merusak isolasi dan melonggarkan baut.</p>
+  <h4>Definisi &amp; notasi</h4>
+  <p>V_dot adalah laju aliran volume udara yang dibutuhkan (m³/jam); konstanta 3,1 berasal dari massa jenis dan kalor jenis udara permukaan laut (ρ·cp ≈ 1.160 J/(m³·K) → 3.600/1.160 ≈ 3,1).</p>
+  <h4>Rumus &amp; prosedur</h4>
+  <p>Jika konveksi alami menghasilkan suhu internal melampaui batas desain, tambahkan kipas filter (filter fan). Hitung V_dot = 3,1 × P_eff / ΔT_target (dengan ΔT_target = T_max_internal − T_ruang). Pilih kipas berkapasitas ~30% lebih besar untuk mengantisipasi hambatan filter berdebu.</p>
+  <h4>Contoh &amp; latihan</h4>
+  <p>Contoh: Panel MDP menghasilkan P_total = 1.200 W di ruangan bersuhu 35 °C. Target suhu udara atas maksimum adalah 50 °C (ΔT_target = 15 K). Maka debit udara minimum V_dot = 3,1 × 1.200 / 15 = 248 m³/jam. Pilih kipas teruji minimal 320 m³/jam dengan kisi pembuangan di sisi berlawanan atas. Latihan: Mengapa suhu ruangan ≥ suhu target membuat kipas filter biasa tidak berguna?</p>
+  <h4>Batas Cakupan</h4>
+  <p>Keseimbangan tekanan udara ruang panel HVAC gedung tidak diuraikan.</p>
+  <h4>Keterkaitan</h4>
+  <p>Menjaga kompatibilitas rating IP dari Bab 14 saat merancang lubang kisi udara.</p>
+  <h4>Kesalahan umum</h4>
+  <p>Memasang kipas di bagian atas dan kisi masuk tepat di sampingnya sehingga udara dingin hanya berputar di sudut atas tanpa melewati busbar panas.</p>
   </details>
+
   <details>
-  <summary><h3>C. Konstruksi Busbar Netral (N), Busbar Pembumian (PE), dan Bonding Pintu</h3></summary>
-  <p><strong>Catatan:</strong> Menjamin jalur balik gangguan tanah yang aman dan kontinu di seluruh rangka panel.</p>
+  <summary><h3>C. Penggunaan penukar kalor dan pendingin aktif untuk ruangan bersuhu tinggi</h3></summary>
+  <p><strong>Catatan:</strong> Solusi pendinginan siklus tertutup (closed-loop) ketika udara luar terlalu panas, lembap, atau sarat debu korosif.</p>
   <p><strong>Brief:</strong></p>
-  <h4>Tujuan</h4><p>Pembaca mampu merancang ukuran, posisi, dan koneksi busbar N dan PE serta sistem bonding pintu dan pelat samping sesuai IEC 61439-1.</p>
+  <h4>Tujuan</h4>
+  <p>Mampu memilih antara air-to-air heat exchanger dan enclosure air conditioner ketika panel berada di area lingkungan ekstrem.</p>
   <h4>Poin bahasan</h4>
   <ul>
-    <li>Isolasi busbar netral (N) dari rangka logam panel (duduk di atas isolator) pada sistem pembumian TN-S dan TT.</li>
-    <li>Penghubungan langsung busbar pembumian (PE) ke struktur rangka baja panel di seluruh kolom tanpa cat penghalang (star washer/bare contact).</li>
-    <li>Pemasangan kabel bonding fleksibel (hijau-kuning atau kepang tembaga) antara rangka dengan setiap pintu berengsel dan pelat yang dapat dilepas.</li>
-    <li>Pemisahan tegas antara terminal N dan PE pada sisi beban agar tidak memicu tripping palsu RCD.</li>
-    <li>Penempatan busbar PE di bagian bawah dekat gland plate agar lug pembumian kabel mudah diakses.</li>
+    <li>Skenario tertutup: tidak ada pencampuran udara ruang luar berdebu ke dalam panel (menjaga IP55/65)</li>
+    <li>Air-to-air heat exchanger efektif hanya bila suhu ruang luar < suhu target dalam</li>
+    <li>Enclosure AC (pendingin aktif kompresor) wajib bila T_ruang ≥ 40–45 °C</li>
+    <li>Penanganan pipa pembuangan kondensat AC panel agar tidak menetes ke busbar</li>
+    <li>Sumber: panduan manajemen termal industri & IEC 61439-1</li>
   </ul>
-  <h4>Definisi &amp; notasi</h4><p>TN-S = sistem dengan konduktor N dan PE terpisah sejak sumber; Bonding = penyambungan ekuipotensial semua bagian logam terbuka (BKT).</p>
-  <h4>Rumus &amp; prosedur</h4><p>Prosedur verifikasi kontinuitas PE: (1) pastikan cat pada titik baut grounding rangka dikikis bersih sebelum baut dikencangkan, (2) pasang braided earth strap pada semua pintu yang memuat instrumen/lampu indikator, (3) pastikan resistansi sambungan rangka ke busbar PE memenuhi syarat uji kontinuitas IEC 61439-1.</p>
-  <h4>Contoh &amp; latihan</h4><p>Contoh: Pada pintu depan MDP terpasang 3 lampu indikator dan power meter 230 V; pintu dihubungkan ke rangka menggunakan kabel fleksibel hijau-kuning 6 mm&sup2; atau copper braid sehingga tetap aman bila isolasi kabel pintu mengelupas. Latihan: Jelaskan mengapa baut engsel pintu saja tidak boleh diandalkan sebagai satu-satunya jalur pembumian pintu panel.</p>
-  <h4>Batas Cakupan</h4><p>Tidak membahas perancangan kisi pembumian elektroda batang luar gedung (dibahas di rumpun Pembumian dan Proteksi Petir).</p>
-  <h4>Keterkaitan</h4><p>Melanjutkan kode warna N/PE Bab 4 dan menjadi objek uji wajib kontinuitas PE pada Bab 19.C. Sumber: IEC 61439-1:2020; PUIL 2020.</p>
-  <h4>Kesalahan umum</h4><p>Memasang busbar netral (N) langsung menempel pada rangka baja di dalam SDP sistem TN-S sehingga arus balik bocor mengalir melalui struktur panel.</p>
+  <h4>Definisi &amp; notasi</h4>
+  <p>Closed-loop cooling menjaga sirkulasi udara dalam terisolasi total dari udara lingkungan luar; COP ialah rasio kapasitas pendinginan terhadap daya listrik kompresor.</p>
+  <h4>Rumus &amp; prosedur</h4>
+  <p>Evaluasi dua kondisi: (1) jika lingkungan berdebu/bergaram namun masih sejuk (30 °C), gunakan heat exchanger udara-udara. (2) jika ruang trafo panas mencapai 45–50 °C, wajibkan panel air conditioner dengan kapasitas pendinginan Q_cool ≥ P_total + Q_radiasi_dinding.</p>
+  <h4>Contoh &amp; latihan</h4>
+  <p>Contoh: Panel SDP terletak di dekat tungku pabrik dengan suhu ruang 48 °C dan debu batu bara pekat. Kipas berfilter biasa akan memasukkan debu konduktif dan justru memanaskan panel. Solusinya adalah unit panel AC 1.500 W bertutup IP54 yang menjaga suhu dalam stabil di 32 °C. Latihan: Mengapa daya listrik kondensor AC panel harus diperhitungkan pula dalam beban sirkuit bantu?</p>
+  <h4>Batas Cakupan</h4>
+  <p>Perhitungan termodinamika refrigeran AC tidak masuk cakupan buku distribusi daya.</p>
+  <h4>Keterkaitan</h4>
+  <p>Melengkapi proteksi enklosur lingkungan ekstrem di Bab 14 Subbab E.</p>
+  <h4>Kesalahan umum</h4>
+  <p>Mengatur thermostat AC panel terlalu dingin (misal 18 °C) di lingkungan lembap sehingga memicu kondensasi air langsung di bodi pemutus.</p>
   </details>
+
   <details>
-  <summary><h3>D. Sistem Rangka Baja, Ketebalan Pelat, dan Finishing Cat Tahan Korosi</h3></summary>
-  <p><strong>Catatan:</strong> Memastikan kekakuan mekanis lemari panel untuk menahan beban berat dan pengangkutan.</p>
+  <summary><h3>D. Derating kapasitas arus breaker dan busbar pada suhu ambien di atas 40 °C</h3></summary>
+  <p><strong>Catatan:</strong> Koreksi wajib nilai arus kerja MCCB, ACB, dan busbar di iklim tropis dan kompartemen tertutup.</p>
   <p><strong>Brief:</strong></p>
-  <h4>Tujuan</h4><p>Pembaca mampu menetapkan spesifikasi ketebalan pelat baja (pintu, rangka, pelat dasar), plinth, lifting eye, dan proses pelapisan cat anti-korosi.</p>
+  <h4>Tujuan</h4>
+  <p>Mampu menerapkan tabel derating suhu pabrikan sehingga pemutus tidak mengalami trip prematur akibat panas berlebih.</p>
   <h4>Poin bahasan</h4>
   <ul>
-    <li>Ketebalan pelat acuan panel free-standing: rangka utama 2,0–2,5 mm, pintu 1,5–2,0 mm, dinding samping 1,5 mm, pelat dudukan komponen 2,0 mm.</li>
-    <li>Penggunaan plinth/base channel baja setinggi 100 mm guna melindungi dasar panel dari genangan air lantai dan memudahkan penarikan kabel.</li>
-    <li>Penyediaan lifting eye/bracket pengangkat yang terhubung langsung ke rangka utama (bukan pelat penutup tipis).</li>
-    <li>Tahapan pra-perlakuan logam (degreasing, phosphating) sebelum powder coating epoksi-poliester (ketebalan tipikal 60–80 &mu;m).</li>
-    <li>Warna standar industri tipikal RAL 7032 atau RAL 7035 (semi-gloss/textured).</li>
+    <li>Acuan kalibrasi suhu standar IEC 60947-2 umumnya 40 °C (sebagian MCB 30 °C)</li>
+    <li>Penurunan kapasitas arus MCCB termal-magnetik ~5–15% tiap kenaikan 10 °C di atas referensi</li>
+    <li>Keunggulan MCCB/ACB elektronik yang lebih tahan pergeseran ambang trip termal</li>
+    <li>Pengaruh derating bertingkat: suhu internal + pemasangan rapat bersebelahan</li>
+    <li>Sumber: IEC 60947-2 dan tabel derating termal pabrikan</li>
   </ul>
-  <h4>Definisi &amp; notasi</h4><p>Plinth = dudukan baja dasar panel; Degreasing/Phosphating = pembersihan kimia untuk daya rekat cat; RAL 7035 = kode warna abu-abu terang standar panel.</p>
-  <h4>Rumus &amp; prosedur</h4><p>Prosedur audit fabrikasi mekanis: (1) ukur ketebalan pelat dengan mikrometer sebelum dicat, (2) periksa kekuatan las rangka dan kerataan pintu saat dikunci, (3) ukur ketebalan cat (DFT) di beberapa titik, (4) pastikan posisi lubang angkat seimbang terhadap titik berat ACB dan busbar.</p>
-  <h4>Contoh &amp; latihan</h4><p>Contoh: LVMDP 4 kolom berbobot &approx; 1100 kg dirancang memakai rangka profil C 2,0 mm dengan base channel 100 mm dan 4 titik pengangkatan yang sanggup menahan beban angkat vertikal saat mobilisasi ke ruang trafo. Latihan: Sebutkan 2 risiko jika dinding pelat panel menggunakan ketebalan terlalu tipis (0,8 mm) pada panel ber-rating IP54.</p>
-  <h4>Batas Cakupan</h4><p>Tidak membahas perhitungan beban gempa struktural bangunan bertingkat tinggi.</p>
-  <h4>Keterkaitan</h4><p>Menghubungkan kode IK Bab 14.D dengan detail manufaktur bodi panel. Sumber: IEC 61439-1:2020; PUIL 2020.</p>
-  <h4>Kesalahan umum</h4><p>Mengangkat panel berat dengan tali yang dikaitkan pada pelat atas tipis sehingga selungkup melengkung dan merusak segel pintu IP.</p>
+  <h4>Definisi &amp; notasi</h4>
+  <p>Faktor derating suhu (k_T) ialah angka pengali (≤ 1) terhadap In breaker pada suhu internal aktual panel; In_aktual = In × k_T.</p>
+  <h4>Rumus &amp; prosedur</h4>
+  <p>Gunakan suhu udara internal di dekat pemutus (T_internal, misal 50 °C atau 55 °C), bukan suhu ruang luar. Buka tabel pabrikan untuk seri pemutus persis tersebut. Bila beban kontinu melampaui In_aktual, naikkan satu tingkat ukuran frame atau perbaiki ventilasi panel.</p>
+  <h4>Contoh &amp; latihan</h4>
+  <p>Contoh: Sebuah MCCB termal-magnetik 250 A dikalibrasi pada 40 °C dipasang dalam kompartemen MDP Form 3b bersuhu 55 °C. Menurut kurva derating pabrikan, kapasitas arusnya turun menjadi 0,88 × 250 A = 220 A. Bila arus beban kontinu 235 A, pemutus pasti akan trip palsu dan harus dinaikkan ke rating 300/320 A (atau diganti unit elektronik). Latihan: Bandingkan pengaruh suhu 50 °C terhadap MCB IEC 60898-1 (acuan 30 °C) vs MCCB IEC 60947-2 (acuan 40 °C).</p>
+  <h4>Batas Cakupan</h4>
+  <p>Nilai eksak kurva derating tetap wajib dirujuk dari lembar data resmi pabrikan bersangkutan.</p>
+  <h4>Keterkaitan</h4>
+  <p>Berhubungan langsung dengan koreksi DIN 43671 busbar pada Bab 5 Subbab C.</p>
+  <h4>Kesalahan umum</h4>
+  <p>Memakai ukuran arus nominal katalog pada suhu 40 °C untuk panel yang beroperasi penuh di dalam ruang genset tertutup bersuhu 55 °C.</p>
   </details>
+
   <details>
-  <summary><h3>E. Batas Ruang Distribusi terhadap Kompartemen Panel PLC</h3></summary>
-  <p><strong>Catatan:</strong> Mempertegas larangan mencampurkan perangkat PLC di dalam ruang distribusi daya utama.</p>
+  <summary><h3>E. Pencegahan kondensasi menggunakan space heater terkontrol higrostat</h3></summary>
+  <p><strong>Catatan:</strong> Menjaga udara internal panel tetap hangat di atas titik embun saat beban padam atau malam hari.</p>
   <p><strong>Brief:</strong></p>
-  <h4>Tujuan</h4><p>Pembaca mampu memastikan rancangan tata letak mekanis panel MDP/SDP tetap murni sebagai panel distribusi tenaga tanpa menyusupkan ruang otomasi PLC.</p>
+  <h4>Tujuan</h4>
+  <p>Mampu menghitung kapasitas daya pemanas ruang (space heater) dan mengatur kombinasi kontrol higrostat-thermostat.</p>
   <h4>Poin bahasan</h4>
   <ul>
-    <li>Pembedaan ruang terminal antarmuka (maksimal blok terminal kering status CB dan meter) dari kompartemen penuh modul PLC.</li>
-    <li>Bahaya panas, getaran mekanis dari hentakan ACB, dan medan magnet tinggi bagi perangkat elektronika PLC sensitif.</li>
-    <li>Kewajiban menempatkan panel PLC pada lemari terpisah sesuai standar rumpun Instalasi Industri dan Pusat Kendali Motor.</li>
-    <li>Rute keluar kabel antarmuka melalui duct terisolasi menuju gland plate khusus kontrol.</li>
-    <li>Daftar periksa batas ruang pada tahap review gambar mekanis.</li>
+    <li>Risiko kondensasi akibat penurunan suhu drastis di malam hari atau panel standby</li>
+    <li>Penempatan space heater di dasar panel agar panas naik secara konveksi melewati komponen</li>
+    <li>Penggunaan higrostat (setelan RH 60–70%) dikombinasikan thermostat pengaman</li>
+    <li>Jarak aman pemanas dari kabel daya PVC dan komponen plastik sensitif</li>
+    <li>Sumber: praktik desain enklosur tropis IEC 61439</li>
   </ul>
-  <h4>Definisi &amp; notasi</h4><p>Interface terminal block = blok terminal penghubung pasif untuk sinyal status; Dry contact = kontak bebas tegangan tanpa sumber internal.</p>
-  <h4>Rumus &amp; prosedur</h4><p>Prosedur review gambar: (1) periksa seluruh bill of materials (BOM) panel, (2) pastikan tidak ada CPU PLC, power supply kontrol industri besar, atau rak I/O terpasang di ruang MDP/SDP, (3) jika ada kebutuhan otomasi, tunjuk titik batas di terminal blok dan pisahkan dokumennya.</p>
-  <h4>Contoh &amp; latihan</h4><p>Contoh: MDP menyediakan terminal blok X1 untuk mengirim sinyal status 3 ACB dan keluaran Modbus RTU meter menuju panel monitoring luar ruangan; seluruh kontrol otomasi berada di kabinet terpisah. Latihan: Tinjau daftar komponen sebuah gambar MDP dan tandai 2 perangkat yang harus dipindahkan ke kabinet PLC terpisah.</p>
-  <h4>Batas Cakupan</h4><p>Tidak membahas desain layout DIN rail PLC, penataan I/O, maupun pengkabelan jaringan Profinet/Ethernet industri.</p>
-  <h4>Keterkaitan</h4><p>Menjaga konsistensi batas cakupan Bab 1.E dan menutup aspek tata letak mekanis Bab 15. Sumber: IEC 61439-1:2020; PUIL 2020.</p>
-  <h4>Kesalahan umum</h4><p>Menempelkan modul PLC sensitif tepat di belakang busbar utama 2000 A yang menghasilkan panas tinggi dan interferensi elektromagnetik kuat.</p>
+  <h4>Definisi &amp; notasi</h4>
+  <p>Titik embun (dew point) adalah suhu udara ketika uap air mulai mengembun menjadi tetes air (bergantung suhu dan RH); space heater adalah elemen pemanas PTC terbungkus sirip aluminium.</p>
+  <h4>Rumus &amp; prosedur</h4>
+  <p>Hitung kebutuhan daya pemanas pendekatan untuk menjaga selisih suhu ΔT = 5 K di atas lingkungan lembap memakai rumus P_heat ≈ A_eff × k_env × 5 (atau gunakan aturan praktis 15–30 W per m² luas permukaan panel luar tertutup). Pasang di bagian bawah dengan jarak aman ≥ 50 mm dari kabel.</p>
+  <h4>Contoh &amp; latihan</h4>
+  <p>Contoh: Sebuah kubikel MDP outdoor (A_eff ≈ 5,2 m²) mengalami kelembapan malam 92%. Agar udara di dalam tetap 5 K lebih hangat daripada luar untuk mencegah embun, daya heater ≈ 5,2 × 5,5 × 5 ≈ 143 W → pilih unit pemanas PTC 150 W dikendalikan higrostat 65% RH. Latihan: Mengapa penggunaan higrostat jauh lebih efisien daripada menyalakan heater terus-menerus di siang terik?</p>
+  <h4>Batas Cakupan</h4>
+  <p>Pemodelan dinamika psikrometrik bangunan penuh berada di luar lingkup buku ini.</p>
+  <h4>Keterkaitan</h4>
+  <p>Menutup isu tracking permukaan tropis dari Bab 9 Subbab E.</p>
+  <h4>Kesalahan umum</h4>
+  <p>Memasang space heater tepat di bawah bundel kabel kontrol PVC tanpa pengaman kisi sehingga isolasi kabel meleleh atau terkelupas.</p>
   </details>
 </details>
 
 <details>
-<summary><h2>Bab 16: Manajemen Termal, Rugi Daya, dan Ventilasi Panel</h2></summary>
-<p><strong>Catatan:</strong> Membahas perhitungan disipasi panas internal panel, verifikasi kenaikan suhu menurut IEC 61439-1:2020, perancangan ventilasi alami/paksa, dan pencegahan kondensasi.</p>
+<summary><h2>Bab 16: Pewarnaan Fasa (R-S-T-N-PE) menurut PUIL 2020 dan IEC 60445</h2></summary>
+<p><strong>Catatan:</strong> Bab ini menetapkan aturan baku identifikasi visual penghantar dan busbar fasa L1/R, L2/S, L3/T, netral (N), dan proteksi pembumian (PE) berdasarkan SNI 0225:2020 (PUIL 2020) dan IEC 60445 serta protokol transisi gedung lama.</p>
+
   <details>
-  <summary><h3>A. Perhitungan Rugi Daya Komponen Internal Panel (P_loss Total)</h3></summary>
-  <p><strong>Catatan:</strong> Menghitung beban panas gabungan seluruh peralatan yang aktif di dalam selungkup.</p>
+  <summary><h3>A. Kode warna standar SNI 0225:2020: cokelat, hitam, abu-abu, biru, hijau-kuning</h3></summary>
+  <p><strong>Catatan:</strong> Menghapus kerancuan kode warna lama dan mengunci standar resmi yang berlaku di Indonesia saat ini.</p>
   <p><strong>Brief:</strong></p>
-  <h4>Tujuan</h4><p>Pembaca mampu menjumlahkan rugi daya dari ACB, MCCB, busbar, CT, meter, dan kabel internal menggunakan arus beban terkoreksi RDF.</p>
+  <h4>Tujuan</h4>
+  <p>Mampu menerapkan kombinasi warna baku L1, L2, L3, N, dan PE pada kabel maupun busbar panel distribusi baru.</p>
   <h4>Poin bahasan</h4>
   <ul>
-    <li>Rugi daya pada pemutus daya tiga kutub dari katalog pabrikan: P_cb = P_katalog &times; (I_B / I_n)&sup2;.</li>
-    <li>Rugi daya pada busbar tembaga/aluminium: P_bus = 3 &times; I&sup2; &times; R_ac &times; L_panjang.</li>
-    <li>Rugi daya komponen bantu: trafo arus (CT), power meter, lampu indikator, dan suplai aksesori.</li>
-    <li>Penerapan faktor keserempakan (RDF) pada cabang outgoing agar rugi panas tidak dihitung berlebihan atau terlalu rendah.</li>
-    <li>Penyusunan lembar inventaris rugi daya (heat dissipation sheet) per kompartemen dan total panel.</li>
+    <li>L1 (R) = Cokelat; L2 (S) = Hitam; L3 (T) = Abu-abu (harmonisasi IEC 60445)</li>
+    <li>Netral (N) = Biru (biru muda terang, khusus netral)</li>
+    <li>Penghantar proteksi (PE) = Hijau-Kuning (bicolor bergaris)</li>
+    <li>Posisi urutan standar fasa dari kiri ke kanan, atas ke bawah, dan depan ke belakang</li>
+    <li>Sumber: SNI 0225:2020 (PUIL 2020) dan IEC 60445</li>
   </ul>
-  <h4>Definisi &amp; notasi</h4><p>P_loss,total = total daya panas yang dibangkitkan di dalam panel (W); I_B = arus kerja aktual (A); I_n = arus nominal perangkat (A).</p>
-  <h4>Rumus &amp; prosedur</h4><p>Prosedur perhitungan: (1) tabulasikan seluruh perangkat pembangkit panas di setiap kolom, (2) skala rugi daya katalog kuadratik terhadap rasio beban aktual (I_B/I_n)&sup2;, (3) hitung rugi busbar tiga fasa sepanjang lintasan aktif, (4) jumlahkan P_loss,total dalam satuan watt (W).</p>
-  <h4>Contoh &amp; latihan</h4><p>Contoh: Satu MCCB 400 A dengan rugi daya katalog 45 W pada beban penuh hanya membangkitkan panas 45 &times; (300/400)&sup2; = 25,3 W ketika beroperasi pada 300 A. Jika ada 6 unit identik ditambah busbar 180 W, maka total rugi sekitar 332 W. Latihan: Hitung total rugi daya satu kolom SDP yang memuat 1 MCCB incomer (rugi 60 W pada beban penuh, bekerja 80%) dan 4 MCCB cabang (masing-masing 20 W, bekerja 75%).</p>
-  <h4>Batas Cakupan</h4><p>Tidak membahas rugi daya transformator distribusi atau penggerak VFD berdaya besar.</p>
-  <h4>Keterkaitan</h4><p>Menggunakan hasil arus RDF Bab 1.D dan rugi Joule Bab 6–7 untuk input verifikasi kenaikan suhu di Subbab 16.B–16.C. Sumber: IEC 61439-1:2020; IEC 60890.</p>
-  <h4>Kesalahan umum</h4><p>Menjumlahkan rugi daya seluruh MCCB pada beban 100% tanpa koreksi kuadrat arus kerja maupun menggunakan nilai arus tanpa mempertimbangkan panas busbar.</p>
+  <h4>Definisi &amp; notasi</h4>
+  <p>Notasi fasa modern menggunakan L1–L2–L3 (setara fasa historis R–S–T); bicolor hijau-kuning ialah kode eksklusif penghantar proteksi PE.</p>
+  <h4>Rumus &amp; prosedur</h4>
+  <p>Pada seluruh panel MDP/SDP baru, gunakan urutan warna baku: L1 cokelat, L2 hitam, L3 abu-abu, N biru, dan PE hijau-kuning. Tambahkan penanda huruf alfanumerik (L1/L2/L3/N/PE) agar tetap terbaca jelas oleh teknisi yang mengalami gangguan persepsi warna.</p>
+  <h4>Contoh &amp; latihan</h4>
+  <p>Contoh: Kabel feeder masuk NYY 4×95 mm² + 1×50 mm² ke SDP baru harus dihubungkan ke terminal L1 (cokelat), L2 (hitam), L3 (abu-abu), N (biru), dan PE (hijau-kuning). Latihan: Mengapa sumber artikel blog keliru yang menukar L1 menjadi hitam dan L2 menjadi cokelat berbahaya bagi konsistensi sistem?</p>
+  <h4>Batas Cakupan</h4>
+  <p>Kode warna arus searah (DC: merah/cokelat +, hitam/biru −) dan pengawatan kontrol panel PLC dibahas di luar subbab ini.</p>
+  <h4>Keterkaitan</h4>
+  <p>Melengkapi konfigurasi pembumian TN-S/TT dari Bab 1 Subbab D.</p>
+  <h4>Kesalahan umum</h4>
+  <p>Memakai urutan warna campur-aduk dalam satu gedung (misal MDP memakai cokelat-hitam-abu sedangkan SDP memakai merah-kuning-hitam).</p>
   </details>
+
   <details>
-  <summary><h3>B. Luas Permukaan Efektif Disipasi Panas Selungkup (A_e)</h3></summary>
-  <p><strong>Catatan:</strong> Menilai kemampuan alami dinding lemari panel membuang panas ke ruangan.</p>
+  <summary><h3>B. Penandaan historis merah-kuning-hitam dan protokol transisi retrofit gedung</h3></summary>
+  <p><strong>Catatan:</strong> Penanganan aman ketika panel baru disambungkan ke jaringan instalasi eksisting era PUIL 2000 atau sebelumnya.</p>
   <p><strong>Brief:</strong></p>
-  <h4>Tujuan</h4><p>Pembaca mampu menghitung luas permukaan pendinginan efektif (A_e) selungkup berdasarkan kondisi pemasangan bebas, menempel dinding, atau berderet.</p>
+  <h4>Tujuan</h4>
+  <p>Mampu menyusun prosedur identifikasi dan pelabelan ganda saat melakukan perluasan atau retrofit panel tua.</p>
   <h4>Poin bahasan</h4>
   <ul>
-    <li>Konsep koefisien permukaan efektif (k_eff) menurut metode IEC 60890 / IEC 61439-1.</li>
-    <li>Perbedaan area pembuangan panas efektif: dinding atas (1,4), depan/belakang terbuka (0,9), samping terbuka (0,9), dan sisi tertutup menempel dinding/kolom sebelah (0,5 atau 0).</li>
-    <li>Pengaruh tinggi, lebar, dan kedalaman kubikel terhadap rasio luas permukaan/volume.</li>
-    <li>Batas koefisien perpindahan panas selungkup baja bercat (k_w &approx; 5,5 W/(m&sup2;&middot;K)).</li>
-    <li>Mengapa dinding belakang panel yang menempel rapat ke tembok beton menurunkan kapasitas pendinginan alami secara nyata.</li>
+    <li>Risiko fatal warna hitam: pada standar lama hitam adalah L3, pada standar baru hitam adalah L2</li>
+    <li>Risiko warna merah dan kuning yang tidak lagi dipakai sebagai fasa pada kabel harmonisasi</li>
+    <li>Pemasangan label peringatan transisi dua standar pada pintu dalam panel MDP/SDP</li>
+    <li>Verifikasi urutan fasa memakai phase sequence meter sebelum menyalakan beban motor</li>
+    <li>Sumber: SNI 0225:2020 (PUIL 2020) pedoman transisi instalasi eksisting</li>
   </ul>
-  <h4>Definisi &amp; notasi</h4><p>A_e = luas permukaan efektif selungkup (m&sup2;); k_w = koefisien transfer panas dinding baja bercat (W/(m&sup2;&middot;K)); &Delta;T_int = kenaikan suhu udara dalam kabinet (K).</p>
-  <h4>Rumus &amp; prosedur</h4><p>Persamaan perkiraan kenaikan suhu internal alami: &Delta;T_int &approx; P_loss,total / (k_w &times; A_e). Prosedur: (1) hitung luas masing-masing enam sisi kabinet, (2) kalikan tiap sisi dengan koefisien pemasangan (menempel/terbuka), (3) jumlahkan menjadi A_e, (4) hitung &Delta;T_int dan periksa apakah suhu internal masih di bawah batas perangkat.</p>
-  <h4>Contoh &amp; latihan</h4><p>Contoh: Kabinet tertutup berdimensi 2,0 m (T) &times; 0,8 m (L) &times; 0,6 m (D) berdiri menempel dinding belakang dan diapit panel lain di kedua sisi memiliki A_e efektif lebih kecil dibanding unit berdiri bebas. Dengan P_loss = 400 W dan k_w = 5,5 W/(m&sup2;&middot;K), jika A_e = 4,0 m&sup2; maka &Delta;T_int &approx; 18,2 K. Latihan: Jelaskan mengapa memberi celah 150 mm di belakang panel meningkatkan kapasitas pendinginan alami.</p>
-  <h4>Batas Cakupan</h4><p>Tidak membahas model perpindahan panas selungkup berbahan plastik poliester secara terperinci.</p>
-  <h4>Keterkaitan</h4><p>Melengkapi data rugi daya Subbab 16.A dan menjadi syarat kalkulasi IEC 61439-1 pada Subbab 16.C. Sumber: IEC 61439-1:2020; IEC 60890.</p>
-  <h4>Kesalahan umum</h4><p>Menghitung luas pendinginan memakai seluruh 6 sisi kubikel termasuk lantai bawah dan sisi yang tertutup rapat menempel dinding beton.</p>
+  <h4>Definisi &amp; notasi</h4>
+  <p>Retrofit ialah pekerjaan penambahan atau penggantian sebagian panel pada gedung lama tanpa mengganti seluruh kabel jalur utama.</p>
+  <h4>Rumus &amp; prosedur</h4>
+  <p>Sebelum menggabungkan kabel lama (merah-kuning-hitam) ke busbar baru (cokelat-hitam-abu-abu), lakukan verifikasi urutan fasa aktual memakai alat uji phase rotation. Pasang selongsong heat-shrink berwarna baru di kedua ujung kabel lama serta tempelkan plakat 'PERHATIAN: Instalasi ini memuat warna kabel dari dua versi standar (PUIL lama & PUIL 2020)'.</p>
+  <h4>Contoh &amp; latihan</h4>
+  <p>Contoh: Gedung sekolah dibangun tahun 2005 dengan kabel R-S-T berwarna merah-kuning-hitam. Saat dipasang SDP tambahan tahun 2026 berstandar PUIL 2020, kabel hitam lama (L3) disambungkan keliru ke terminal hitam baru (L2), membalik putaran motor pompa air. Pengujian phase sequence dan pelabelan ulang di ujung terminasi mencegah kejadian tersebut. Latihan: Rancang teks label peringatan dua-warna yang ringkas dan jelas.</p>
+  <h4>Batas Cakupan</h4>
+  <p>Tidak mewajibkan pembongkaran total dinding untuk mengganti kabel lama yang masih sehat secara isolasi.</p>
+  <h4>Keterkaitan</h4>
+  <p>Memperkuat prosedur keselamatan komisioning pada Bab 19.</p>
+  <h4>Kesalahan umum</h4>
+  <p>Mengasumsikan kabel warna hitam pada panel gedung tua pasti selalu fasa yang sama dengan kabel hitam pada kabel baru.</p>
   </details>
+
   <details>
-  <summary><h3>C. Metode Verifikasi Kenaikan Suhu IEC 61439-1 (&le; 1600 A vs &gt; 1600 A)</h3></summary>
-  <p><strong>Catatan:</strong> Memahami jalur legal pembuktian kinerja termal rakitan panel tegangan rendah.</p>
+  <summary><h3>C. Penandaan fasa pada busbar tembaga-aluminium dengan heat-shrink dan pelabelan</h3></summary>
+  <p><strong>Catatan:</strong> Teknik fisik penandaan batang penghantar kaku tanpa mengganggu kinerja sambungan maupun pelepasan panas.</p>
   <p><strong>Brief:</strong></p>
-  <h4>Tujuan</h4><p>Pembaca mampu membedakan tiga jalur verifikasi kenaikan suhu IEC 61439-1:2020 (pengujian, penurunan dari desain teruji, dan kalkulasi) beserta batas arusnya.</p>
+  <h4>Tujuan</h4>
+  <p>Mampu memilih metode penandaan busbar (heat-shrink sleeve, pita warna isolasi, atau cat khusus) secara aman dan tahan lama.</p>
   <h4>Poin bahasan</h4>
   <ul>
-    <li>Tiga jalur sah verifikasi: (1) pengujian laboratorium (testing), (2) derivasi dari referensi teruji (derivation), dan (3) kalkulasi analitis (calculation).</li>
-    <li>Batas arus kalkulasi IEC 60890: umumnya digunakan untuk rakitan berarus &le; 630 A (kompartemen tunggal) atau hingga &le; 1600 A dengan syarat ketat tanpa ventilasi paksa kompleks.</li>
-    <li>Kewajiban verifikasi melalui pengujian atau derivasi terukur untuk rakitan besar di atas 1600 A.</li>
-    <li>Perhatian pada titik panas (hot-spot) di bagian paling atas kompartemen (ketinggian 100%) dibanding suhu tengah panel (50%).</li>
-    <li>Kesesuaian perubahan edisi 2020 mengenai verifikasi kenaikan suhu dengan pendinginan aktif.</li>
+    <li>Pemakaian selongsong susut panas (heat-shrink) berperingkat tegangan dan tahan suhu ≥ 105 °C</li>
+    <li>Jarak wajib area bebas isolasi di sekitar lubang baut sambungan</li>
+    <li>Penandaan ringkas pada ujung batang untuk panel berarus tinggi agar radiasi panas tetap optimal</li>
+    <li>Standar tulisan abadi huruf L1, L2, L3, N, PE yang tidak mudah terkelupas</li>
+    <li>Sumber: DIN 43671 dan praktik IEC 61439-2</li>
   </ul>
-  <h4>Definisi &amp; notasi</h4><p>IEC 60890 = metode penilaian kenaikan suhu melalui kalkulasi untuk rakitan tegangan rendah; Derivation = penurunan aturan dari desain asli yang telah lulus uji.</p>
-  <h4>Rumus &amp; prosedur</h4><p>Alur pemilihan jalur verifikasi: (1) periksa arus pengenal rakitan I_nA, (2) bila I_nA &gt; 1600 A atau menggunakan pendinginan aktif/sekat padat maka wajib memakai data uji/derivasi OM, (3) bila I_nA &le; 1600 A dan memenuhi syarat batas IEC 60890 maka kalkulasi dapat didokumentasikan.</p>
-  <h4>Contoh &amp; latihan</h4><p>Contoh: LVMDP 2500 A dengan Form 4b tidak boleh hanya melampirkan lembar Excel IEC 60890 untuk verifikasi kenaikan suhu; harus menyertakan laporan pengujian desain OM atau aturan derivasi yang valid. Latihan: Tentukan jalur verifikasi kenaikan suhu yang sesuai untuk SDP 250 A Form 1 dan MDP 2000 A Form 3b.</p>
-  <h4>Batas Cakupan</h4><p>Tidak menguraikan protokol pemasangan termokopel tipe K di laboratorium uji resmi.</p>
-  <h4>Keterkaitan</h4><p>Menghubungkan batas tanggung jawab OM/AM (Bab 1.C) dan perhitungan termal (Subbab 16.A–16.B) dengan pengujian di Bab 19. Sumber: IEC 61439-1:2020; IEC 60890.</p>
-  <h4>Kesalahan umum</h4><p>Menggunakan metode kalkulasi sederhana untuk panel 3200 A bersekat penuh padahal berada di luar batas keabsahan rumus analitis.</p>
+  <h4>Definisi &amp; notasi</h4>
+  <p>Heat-shrink busbar sleeve ialah selongsong polimer beralat pemanas yang menyusut rapat mengikuti profil persegi busbar untuk penandaan warna sekaligus perlindungan flashover terbatas.</p>
+  <h4>Rumus &amp; prosedur</h4>
+  <p>Potong selongsong warna tepat di luar zona tumpuk sambungan baut agar tidak mengunci udara atau menjadi isolator di antara bidang kontak. Jika busbar dibiarkan telanjang demi pendinginan maksimum, cukup berikan pita penanda warna selebar 30–50 mm di setiap ujung dan titik percabangan.</p>
+  <h4>Contoh &amp; latihan</h4>
+  <p>Contoh: Busbar MDP 1.600 A dibiarkan terbuka dengan pengecatan hitam matte di bentang tengah untuk memaksimalkan radiasi, lalu diberi gelang heat-shrink 40 mm berwarna cokelat (L1), hitam (L2), abu-abu (L3), biru (N), dan hijau-kuning (PE) tepat sebelum blok isolator dan terminal masuk. Latihan: Evaluasi kesalahan bila seseorang membungkus area baut dengan pita PVC biasa yang mudah getas.</p>
+  <h4>Batas Cakupan</h4>
+  <p>Tidak menggantikan fungsi clearance minimum IEC 61439-1 meskipun seluruh busbar dibungkus sleeve.</p>
+  <h4>Keterkaitan</h4>
+  <p>Berhubungan dengan perlakuan permukaan dan emisivitas di Bab 4 Subbab E.</p>
+  <h4>Kesalahan umum</h4>
+  <p>Memasang selongsong heat-shrink hijau-kuning pada batang fasa atau membiarkan selongsong menutupi sebagian permukaan baut kontak.</p>
   </details>
+
   <details>
-  <summary><h3>D. Ventilasi Alami vs Paksa (Fan-Filter Sizing)</h3></summary>
-  <p><strong>Catatan:</strong> Menentukan kebutuhan laju aliran udara untuk menjaga suhu kerja internal tetap aman.</p>
+  <summary><h3>D. Larangan penggunaan warna biru dan hijau-kuning di luar fungsi N dan PE</h3></summary>
+  <p><strong>Catatan:</strong> Menegakkan disiplin isolasi fungsi keselamatan agar tidak terjadi kesalahan sambung fatal oleh teknisi berikutnya.</p>
   <p><strong>Brief:</strong></p>
-  <h4>Tujuan</h4><p>Pembaca mampu menghitung laju aliran udara (m&sup3;/jam) yang diperlukan oleh kipas filter guna membuang kelebihan panas dari dalam panel MDP/SDP.</p>
+  <h4>Tujuan</h4>
+  <p>Mampu mengidentifikasi dan mengoreksi pelanggaran pemakaian kabel biru atau hijau-kuning pada sirkuit fasa dan sakelar.</p>
   <h4>Poin bahasan</h4>
   <ul>
-    <li>Kapan ventilasi alami (louvers) tidak lagi memadai dan kipas paksa (fan-filter) dibutuhkan.</li>
-    <li>Rumus praktis laju aliran udara kipas: V = (f_alt &times; P_net) / &Delta;T_udara (faktor konstanta udara sekitar 3,1 untuk V dalam m&sup3;/jam, P dalam W, &Delta;T dalam K).</li>
-    <li>Prinsip aliran udara: udara dingin masuk dari sisi bawah (filter intake) dan udara panas dibuang di sisi atas (exhaust/louvers) karena gaya apung termal.</li>
-    <li>Faktor penurunan laju aliran akibat kotoran debu pada filter dan hambatan komponen internal.</li>
-    <li>Dampak penurunan kelas IP selungkup saat menggunakan fan-filter standar (rujuk Bab 14.C).</li>
+    <li>Larangan mutlak memakai kabel hijau-kuning sebagai penghantar fasa balik, netral, atau sinyal kontrol</li>
+    <li>Ketentuan penggunaan kabel biru hanya untuk netral (kecuali kabel multi-inti tanpa netral yang ditandai ulang)</li>
+    <li>Risiko kejut listrik fatal bila konduktor PE dialiri tegangan kerja</li>
+    <li>Audit visual wajib selama FAT dan inspeksi serah terima gedung</li>
+    <li>Sumber: SNI 0225:2020 (PUIL 2020) klausul 514.3</li>
   </ul>
-  <h4>Definisi &amp; notasi</h4><p>V = laju aliran udara (m&sup3;/jam); P_net = selisih panas yang harus dibuang kipas setelah dikurangi disipasi dinding (W); &Delta;T_udara = selisih suhu udara keluar terhadap masuk (K).</p>
-  <h4>Rumus &amp; prosedur</h4><p>Prosedur sizing kipas: (1) hitung total P_loss panel, (2) kurangi panas yang terbuang alami lewat dinding A_e bila relevan, (3) tetapkan kenaikan suhu udara maksimum yang diinginkan (misal &Delta;T = 10 K), (4) hitung V = 3,1 &times; P_net / &Delta;T, (5) tambahkan margin sekitar 25–30% untuk mengompensasi filter mulai kotor.</p>
-  <h4>Contoh &amp; latihan</h4><p>Contoh: Panel SDP membuang kelebihan panas P_net = 500 W dengan suhu udara masuk 35 &deg;C dan batas keluar 45 &deg;C (&Delta;T = 10 K). Laju udara minimal V = 3,1 &times; 500 / 10 = 155 m&sup3;/jam. Dengan margin filter 25%, dipilih kipas berkapasitas &ge; 195 m&sup3;/jam (misal 230 m&sup3;/jam bebas). Latihan: Hitung laju aliran udara untuk P_net = 900 W dan &Delta;T = 12 K.</p>
-  <h4>Batas Cakupan</h4><p>Tidak membahas perancangan saluran ducting udara buang gedung sentral.</p>
-  <h4>Keterkaitan</h4><p>Berhubungan langsung dengan aturan IP pendinginan aktif di Bab 14.C. Sumber: IEC 61439-1:2020; IEC 60890.</p>
-  <h4>Kesalahan umum</h4><p>Memasang kipas di bagian atas dan bawah secara saling berlawanan arah sehingga sirkulasi udara panas berputar kembali (short-circuiting airflow).</p>
+  <h4>Definisi &amp; notasi</h4>
+  <p>Bicolor hijau-kuning dilindungi secara global oleh IEC 60445 dan PUIL sebagai kode warna eksklusif PE (dan PEN dengan tanda biru tambahan di ujungnya).</p>
+  <h4>Rumus &amp; prosedur</h4>
+  <p>Periksa seluruh isi panel dari terminal utama hingga kabel kontrol pintu. Bila ditemukan kabel hijau-kuning digunakan untuk fasa sakelar lampu atau jumper fasa, segera ganti fisiknya dengan kabel warna fasa yang tepat; tidak cukup hanya melilitkan selotip cokelat di ujung kabel hijau-kuning.</p>
+  <h4>Contoh &amp; latihan</h4>
+  <p>Contoh: Dalam inspeksi SDP ruko, teknisi menemukan kabel biru dari NYM 3-inti dipakai sebagai penghantar fasa balik menuju lampu taman karena kekurangan stok kabel. Bila teknisi lain nanti mengira biru tersebut adalah netral, ia berisiko tersengat 230 V. Ganti dengan kabel fasa cokelat atau beri tanda permanen sesuai syarat PUIL bila terpaksa pada kabel multi-inti tanpa N. Latihan: Sebutkan satu-satunya kasus di mana kabel hijau-kuning diberi gelang biru di ujungnya (penghantar PEN).</p>
+  <h4>Batas Cakupan</h4>
+  <p>Penomoran kabel sinyal kontrol sekunder PLC menggunakan ferrule putih tidak dilarang.</p>
+  <h4>Keterkaitan</h4>
+  <p>Mencegah salah sambung pada sensor ZCT di Bab 13 Subbab B.</p>
+  <h4>Kesalahan umum</h4>
+  <p>Memakai potongan kabel hijau-kuning sebagai jumper fasa ke lampu indikator merah di pintu panel karena sisa kabel tersedia.</p>
   </details>
+
   <details>
-  <summary><h3>E. Pencegahan Kondensasi dengan Heater Anti-Kondensasi dan Termostat</h3></summary>
-  <p><strong>Catatan:</strong> Melindungi isolator dan komponen elektronik dari embun air pada panel lembap.</p>
+  <summary><h3>E. Standar pelabelan sirkuit, nama panel, dan tanda peringatan tegangan pada pintu</h3></summary>
+  <p><strong>Catatan:</strong> Memastikan seluruh komponen dan pengumpan dapat dikenali secara instan dalam situasi darurat.</p>
   <p><strong>Brief:</strong></p>
-  <h4>Tujuan</h4><p>Pembaca mampu menentukan kebutuhan daya pemanas ruang panel (space heater) dan penyetelan higrostat/termostat untuk mencegah kondensasi.</p>
+  <h4>Tujuan</h4>
+  <p>Mampu merancang sistem penamaan label sirkuit, direktori panel (panel schedule), dan rambu bahaya listrik sesuai IEC 61439 dan PUIL.</p>
   <h4>Poin bahasan</h4>
   <ul>
-    <li>Penyebab fisik kondensasi: suhu permukaan dalam panel turun di bawah titik embun (dew point) saat beban padam atau malam hari dingin.</li>
-    <li>Risiko tetesan embun: menurunkan tahanan isolasi, memicu karat pelat/baut, dan menyebabkan tracking permukaan isolator busbar.</li>
-    <li>Penempatan space heater di bagian bawah panel agar konveksi udara hangat menyapu naik seluruh komponen.</li>
-    <li>Pengendalian memakai higrostat (umumnya disetel aktif pada kelembapan relatif RH &gt; 65%–70%) atau termostat.</li>
-    <li>Peringatan keselamatan agar kabel daya di sekitar heater tidak menyentuh permukaan panas radiator.</li>
+    <li>Label luar pintu: nama panel (misal SDP-LT2), tegangan kerja (400/230 V), sumber suplai</li>
+    <li>Label dalam setiap breaker: ID sirkuit, fungsi beban, arah tujuan, rating Ir/In</li>
+    <li>Direktori panel (circuit schedule) berlaminasi di dalam kantong dokumen pintu</li>
+    <li>Rambu segitiga peringatan tegangan berbahaya (petir hitam latar kuning) dan batas daya</li>
+    <li>Sumber: IEC 61439-1 klausul 6.2 dan SNI 0225:2020</li>
   </ul>
-  <h4>Definisi &amp; notasi</h4><p>Dew point = titik embun (&deg;C); RH = Relative Humidity (%); Space heater = elemen pemanas daya rendah (umumnya 50–250 W).</p>
-  <h4>Rumus &amp; prosedur</h4><p>Prosedur penerapan: (1) identifikasi panel yang berada di area lembap, outdoor, atau sering dimatikan malam hari, (2) pasang heater pada rel bawah berjarak aman dari kabel dan perangkat plastik, (3) hubungkan melalui MCB proteksi tersendiri dan higrostat/termostat, (4) uji aktivasi otomatis saat kelembapan naik.</p>
-  <h4>Contoh &amp; latihan</h4><p>Contoh: Panel LVMDP gedung perkantoran ber-AC yang beroperasi kosong di akhir pekan dipasang heater 100 W per kolom yang dikontrol higrostat pada RH 65%, sehingga mencegah pengembunan pada permukaan busbar dan isolator. Latihan: Mengapa penggunaan higrostat lebih efisien energi dibanding menyalakan heater panel terus-menerus 24 jam di daerah tropis?</p>
-  <h4>Batas Cakupan</h4><p>Tidak membahas sistem dehumidifier refrigerasi untuk ruangan gardu induk skala besar.</p>
-  <h4>Keterkaitan</h4><p>Menyempurnakan perlindungan lingkungan IP65/IP66 pada Bab 14.B. Sumber: IEC 61439-1:2020; IEC 60890.</p>
-  <h4>Kesalahan umum</h4><p>Memasang heater panel tanpa termostat/higrostat di dalam panel berbeban penuh siang hari sehingga memperparah suhu internal kabinet.</p>
-  </details>
-  <details>
-  <summary><h3>F. Integrasi Batasan Suhu Kabel Keluar dan Perangkat Elektronik</h3></summary>
-  <p><strong>Catatan:</strong> Memastikan batas termal paling rentan menentukan plafon operasi seluruh panel.</p>
-  <p><strong>Brief:</strong></p>
-  <h4>Tujuan</h4><p>Pembaca mampu melakukan audit suhu silang antara busbar utama, terminal MCCB/ACB, isolasi kabel (PVC vs XLPE), dan meter digital.</p>
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Perbandingan batas suhu kontinu tipikal: isolasi kabel PVC (70 &deg;C), kabel XLPE (90 &deg;C), terminal pemutus (umumnya 70–85 &deg;C teruji), layar LCD meter (maks ~55–65 &deg;C).</li>
-    <li>Mengapa penempatan power meter digital tepat di atas lubang buang udara panas ACB memperpendek umur kapasitor dan layar LCD.</li>
-    <li>Pemakaian pelindung panas/jarak tambahan pada sambungan kabel PVC ke busbar bersuhu 85 &deg;C.</li>
-    <li>Evaluasi ulang KHA kabel feeder di dalam panel ketika suhu udara internal mencapai 45–50 &deg;C.</li>
-    <li>Penyusunan profil titik ukur termal untuk inspeksi rutin pasca-energisasi.</li>
-  </ul>
-  <h4>Definisi &amp; notasi</h4><p>PVC = Polyvinyl Chloride (batas 70 &deg;C); XLPE = Cross-linked Polyethylene (batas 90 &deg;C); KHA = Kuat Hantar Arus.</p>
-  <h4>Rumus &amp; prosedur</h4><p>Prosedur audit silang termal: (1) daftar batas suhu operasi maksimum dari tiap komponen dan kabel di dalam kabinet, (2) tentukan suhu puncak internal pada titik pasang masing-masing, (3) terapkan derating pada kabel yang melewati kompartemen panas, (4) pindahkan perangkat sensitif ke zona paling sejuk.</p>
-  <h4>Contoh &amp; latihan</h4><p>Contoh: Kabel NYY (PVC 70 &deg;C) yang diterminasi pada busbar bersuhu kerja 85 &deg;C akan mengalami degradasi isolasi cepat; solusinya adalah menurunkan kenaikan suhu busbar (&Delta;T) atau mengganti segmen koneksi akhir dengan kabel berisolasi lebih tinggi (XLPE/silikon) sesuai verifikasi. Latihan: Susun urutan 4 komponen panel dari yang paling toleran hingga paling rentan terhadap panas berlebih.</p>
-  <h4>Batas Cakupan</h4><p>Tidak membahas perancangan papan sirkuit tercetak (PCB) tahan suhu tinggi.</p>
-  <h4>Keterkaitan</h4><p>Menutup Bab 16 tentang manajemen termal dan mengantarkan pembahasan keselamatan busur api internal di Bab 17. Sumber: IEC 61439-1:2020; IEC 60890.</p>
-  <h4>Kesalahan umum</h4><p>Mengecek suhu busbar saja lalu melupakan bahwa suhu di area atas panel tempat meter digital terpasang dapat 10–15 &deg;C lebih tinggi.</p>
+  <h4>Definisi &amp; notasi</h4>
+  <p>Panel schedule ialah tabel pemetaan permanen yang menghubungkan nomor urut pemutus dengan deskripsi area atau peralatan beban nyata di gedung.</p>
+  <h4>Rumus &amp; prosedur</h4>
+  <p>Gunakan pelat ukir gravoply/lamicoid tahan UV yang dibaut atau direkat industri (hindari stiker cetak tinta biasa yang mudah pudar). Sinkronkan seluruh label fisik di panel dengan gambar as-built terakhir dan tabel beban.</p>
+  <h4>Contoh &amp; latihan</h4>
+  <p>Contoh: Pintu MDP mencantumkan label 'MDP-UTAMA | 400V/230V 3Φ+N+PE | 50 Hz | SUMBER: TRAFO 1 (1250 kVA) | PERINGATAN: TEGANGAN MEMATIKAN'. Di sisi dalam pintu tersimpan direktori lengkap seluruh 14 feeder MCCB menuju tiap lantai dan pompa. Latihan: Mengapa label 'Cadangan' wajib diperbarui menjadi nama beban nyata segera sesudah penambahan sirkuit baru?</p>
+  <h4>Batas Cakupan</h4>
+  <p>Format detail stiker energi insiden cal/cm² mengacu pada standar NFPA 70E / IEEE 1584 di rumpun K3 Kelistrikan.</p>
+  <h4>Keterkaitan</h4>
+  <p>Menutup dokumentasi operasional Bab 16 sebelum beralih ke keselamatan busur api internal di Bab 17.</p>
+  <h4>Kesalahan umum</h4>
+  <p>Menulis keterangan beban dengan spidol di atas selotip kertas pada tutup panel yang luntur dalam hitungan bulan.</p>
   </details>
 </details>
 
 <details>
-<summary><h2>Bab 17: Mitigasi Busur Api Internal (Internal Arc) dan K3 Panel</h2></summary>
-<p><strong>Catatan:</strong> Membahas perbedaan proteksi busur api internal dari Form pemisahan, pembaruan standar IEC TS 61641:2026, proteksi pasif/aktif, serta prosedur kerja aman LOTO.</p>
+<summary><h2>Bab 17: Mitigasi Busur Api Internal (Internal Arc) pada Rakitan Tegangan Rendah</h2></summary>
+<p><strong>Catatan:</strong> Bab ini membahas ancaman pelepasan energi tinggi akibat gangguan busur api di dalam kompartemen panel, prinsip pengujian IEC TS 61641, teknologi mitigasi aktif optik-arus, serta batas rujukan K3 arc flash.</p>
+
   <details>
-  <summary><h3>A. Pembedaan Form Pemisahan Internal dari Ketahanan Internal Arc</h3></summary>
-  <p><strong>Catatan:</strong> Menghindari salah tafsir berbahaya saat menentukan proteksi ledakan busur listrik.</p>
+  <summary><h3>A. Mekanisme pembentukan tekanan dan panas busur api internal di ruang busbar</h3></summary>
+  <p><strong>Catatan:</strong> Fisika ledakan busur listrik tegangan rendah yang memanaskan udara hingga ribuan derajat dalam milidetik.</p>
   <p><strong>Brief:</strong></p>
-  <h4>Tujuan</h4><p>Pembaca mampu menjelaskan secara akurat bahwa Form 4b tidak menjamin ketahanan terhadap gangguan busur api internal dan menyebutkan kriteria terpisah untuk keduanya.</p>
+  <h4>Tujuan</h4>
+  <p>Mampu menjelaskan tahapan timbulnya busur internal, lonjakan tekanan kubikel, dan penyebab paling umum di MDP/SDP.</p>
   <h4>Poin bahasan</h4>
   <ul>
-    <li>Peringatan resmi IEC 61439-2:2020 bahwa Form (1–4b) hanya mengklasifikasikan sekat fisik pemisahan dan bukan rating internal arc.</li>
-    <li>Mengapa gangguan busur api menghasilkan gelombang tekanan tinggi, suhu ekstrem plasma, gas beracun, dan semburan partikel logam.</li>
-    <li>Pernyataan bahwa verifikasi ketahanan busur api harus diuji dan dibuktikan secara terpisah pada desain spesifik.</li>
-    <li>Kondisi saat pemeliharaan: standar ketahanan busur api umumnya menguji kondisi pintu tertutup dan tidak menjamin keselamatan bila pintu terbuka.</li>
-    <li>Pentingnya menyusun klausul spesifikasi terpisah pada dokumen pengadaan MDP.</li>
+    <li>Pemicu utama: kesalahan alat kerja tertinggal, kegagalan isolasi debu lembap, baut kendur</li>
+    <li>Pemanasan plasma busur (> 10.000 °C) memuai udara dan menguapkan logam tembaga/aluminium</li>
+    <li>Gelombang tekanan mekanis pada pintu dan penutup dalam 10–30 ms pertama</li>
+    <li>Perbedaan gangguan hubung singkat logam murni (bolted fault) dibanding gangguan busur (arcing fault)</li>
+    <li>Sumber: IEC TS 61641:2026 dan panduan keselamatan busur IEC 61439</li>
   </ul>
-  <h4>Definisi &amp; notasi</h4><p>Internal arc fault = gangguan busur api listrik di dalam selungkup panel; Arc flash = semburan energi termal dan tekanan akibat busur api.</p>
-  <h4>Rumus &amp; prosedur</h4><p>Prosedur peninjauan spesifikasi: (1) periksa apakah dokumen tender menyebut ketahanan internal arc, (2) pastikan mencantumkan standar uji busur api tersendiri (bukan hanya menyebut 'Form 4b'), (3) minta laporan pengujian desain spesifik lengkap dengan nilai arus (kA) dan durasi (s) yang telah lulus.</p>
-  <h4>Contoh &amp; latihan</h4><p>Contoh: Pada evaluasi vendor LVMDP 2500 A, vendor hanya melampirkan sertifikat IEC 61439-2 Form 4b sebagai klaim 'tahan arc flash'. Klaim ditolak karena tidak ada bukti uji busur api internal. Latihan: Tulis 2 kalimat klausul spesifikasi yang jelas untuk memisahkan kebutuhan Form 3b dan pengujian ketahanan internal arc.</p>
-  <h4>Batas Cakupan</h4><p>Tidak membahas perhitungan energi insiden kalori/cm&sup2; dan pemilihan pakaian APD lengkap (dibahas di rumpun K3 Kelistrikan dan Bahaya Arc Flash).</p>
-  <h4>Keterkaitan</h4><p>Menindaklanjuti peringatan Form di Bab 13.A dan membuka acuan standar baru pada Subbab 17.B. Sumber: IEC TS 61641:2026 (menggantikan TR 61641:2014).</p>
-  <h4>Kesalahan umum</h4><p>Berdiri di depan panel Form 4b berenergi tanpa APD busur api karena mengira sekat tipis internal dapat menahan ledakan 40 kA.</p>
+  <h4>Definisi &amp; notasi</h4>
+  <p>Internal arc ialah pelepasan arus listrik melalui udara terionisasi di dalam selungkup rakitan; bolted fault adalah kontak logam langsung tanpa resistansi busur.</p>
+  <h4>Rumus &amp; prosedur</h4>
+  <p>Identifikasi zona risiko tertinggi pada MDP: area busbar utama terbuka, kompartemen sambungan kabel incoming, dan laci ACB. Minimalkan probabilitas pemicu dengan pemisahan Form 3b/4b, penutup IPXXB, dan disiplin kontrol torsi baut.</p>
+  <h4>Contoh &amp; latihan</h4>
+  <p>Contoh: Sebuah obeng yang terjatuh melintasi dua fasa busbar 400 V di MDP berarus hubung singkat 40 kA memicu busur api berdaya puluhan megawatt. Jika tidak diputus cepat, lonjakan tekanan dapat menghempaskan pintu panel yang tidak terkunci kokoh. Latihan: Mengapa arus gangguan busur (arcing current) sering kali lebih kecil daripada bolted fault sehingga kadang tidak memicu setelan instantaneous?</p>
+  <h4>Batas Cakupan</h4>
+  <p>Pemodelan kalkulasi energi insiden (cal/cm²) dan penentuan batas jarak aman APD dibahas terpisah pada rumpun K3 Kelistrikan dan Bahaya Arc Flash.</p>
+  <h4>Keterkaitan</h4>
+  <p>Menindaklanjuti disiplin proteksi cepat ZSI dari Bab 12 Subbab E.</p>
+  <h4>Kesalahan umum</h4>
+  <p>Meremehkan energi busur tegangan rendah 400 V dengan anggapan bahaya ledakan listrik hanya terjadi di switchgear tegangan menengah 20 kV.</p>
   </details>
+
   <details>
-  <summary><h3>B. Pembaruan Standar IEC TS 61641:2026 terhadap IEC TR 61641:2014</h3></summary>
-  <p><strong>Catatan:</strong> Memahami perkembangan standar internasional terbaru untuk mitigasi busur api panel.</p>
+  <summary><h3>B. Prinsip pengujian tahan busur menurut IEC TS 61641 dan kriteria penerimaan</h3></summary>
+  <p><strong>Catatan:</strong> Mengenal tujuh kriteria kelulusan uji busur internal pada rakitan hubung bagi tegangan rendah.</p>
   <p><strong>Brief:</strong></p>
-  <h4>Tujuan</h4><p>Pembaca mampu mengenali cakupan pembaruan IEC TS 61641:2026 yang menggantikan IEC TR 61641:2014 dan IEC TS 63107:2020 untuk rakitan tegangan rendah.</p>
+  <h4>Tujuan</h4>
+  <p>Mampu menjelaskan parameter uji dan makna kriteria penilaian IEC TS 61641 saat mengevaluasi spesifikasi MDP tahan busur.</p>
   <h4>Poin bahasan</h4>
   <ul>
-    <li>Status standar terkini: IEC TS 61641:2026 (Agustus 2026) menggantikan IEC TR 61641:2014 dan IEC TS 63107:2020.</li>
-    <li>Tiga pendekatan utama yang dicakup: proteksi pasif (konstruksi mekanis), proteksi aktif (sistem mitigasi internal), dan zona proteksi penyalaan busur (arc ignition protected zones).</li>
-    <li>Pengakuan bahwa spesifikasi proyek lama yang masih mengacu dokumen 2014/2020 tetap dapat ditemui di lapangan.</li>
-    <li>Tujuh kriteria evaluasi klasik pengujian internal arc (pintu terkunci, tidak ada bagian terlempar, indikator pakaian katun tidak menyala, kontinuitas PE tetap utuh, dsb.).</li>
-    <li>Keterbatasan: tidak menanggung kondisi kerja ketika pintu atau penutup sedang dibuka untuk perawatan.</li>
+    <li>Pengujian dilakukan di laboratorium terakreditasi pada arus dan durasi tertentu (misal 50 kA / 0,3 s)</li>
+    <li>Tujuh kriteria penerimaan (Kriteria 1–7): pintu tetap tertutup, tidak ada bagian terlontar, tidak ada lubang bakar, indikator kain katun tidak terbakar, dll.</li>
+    <li>Pemisahan perlindungan personel (Kriteria 1–5) vs kelanjutan fungsi rakitan (Kriteria 6–7)</li>
+    <li>Verifikasi batas pemakaian hanya pada desain persis yang diuji pabrikan</li>
+    <li>Sumber: IEC TS 61641:2026 (internal arc-fault protection sesuai seri IEC 61439)</li>
   </ul>
-  <h4>Definisi &amp; notasi</h4><p>IEC TS 61641:2026 = Technical Specification panduan perlindungan gangguan busur api internal pada rakitan switchgear tegangan rendah.</p>
-  <h4>Rumus &amp; prosedur</h4><p>Langkah pemetaan standar dalam proyek: (1) identifikasi edisi standar yang dikutip kontrak, (2) tentukan pendekatan proteksi yang dipilih (pasif, aktif, atau zona bebas penyalaan), (3) pastikan bukti verifikasi sesuai dengan pendekatan yang diklaim.</p>
-  <h4>Contoh &amp; latihan</h4><p>Contoh: Proyek rumah sakit baru tahun 2026 mencantumkan IEC TS 61641:2026 dengan kombinasi proteksi aktif pada busbar utama MDP dan zona terisolasi pada sambungan riser. Latihan: Sebutkan 3 pendekatan perlindungan busur api yang tercakup pada IEC TS 61641:2026.</p>
-  <h4>Batas Cakupan</h4><p>Tidak menguraikan secara detail prosedur pemasangan indikator katun pada ruang uji laboratorium.</p>
-  <h4>Keterkaitan</h4><p>Memperbarui landasan standar Bab 2 dan mengarahkan pilihan desain mitigasi pada Subbab 17.C. Sumber: IEC TS 61641:2026 (menggantikan TR 61641:2014).</p>
-  <h4>Kesalahan umum</h4><p>Menyalin klausul IEC TR 61641:2014 secara otomatis pada proyek baru tanpa memeriksa pembaruan IEC TS 61641:2026.</p>
+  <h4>Definisi &amp; notasi</h4>
+  <p>IEC TS 61641 adalah spesifikasi teknis IEC (sebelumnya IEC TR 61641) yang menetapkan syarat pengujian ketahanan busur internal pada rakitan tegangan rendah seri IEC 61439.</p>
+  <h4>Rumus &amp; prosedur</h4>
+  <p>Saat mengaudit klaim pabrikan 'Arc-Fault Tested', periksa laporan uji lengkap yang mencantumkan: nilai arus uji (kA), durasi (s), kelas perakitan (A/B/C untuk tingkat keberlangsungan layanan pasca-gangguan), serta apakah pintu dilengkapi pengunci khusus berengsel berat.</p>
+  <h4>Contoh &amp; latihan</h4>
+  <p>Contoh: Pada tender rumah sakit, MDP utama 3.200 A dipersyaratkan lolos IEC TS 61641 pada 50 kA selama 0,5 s minimal Kriteria 1–5 (melindungi keselamatan operator di depan pintu). Jika panel disyaratkan tetap dapat dipakai ulang sebagian (kelas kelangsungan fungsi lebih tinggi), wajib ada partisi internal kokoh tahan busur. Latihan: Apa arti indikator kain katun hitam yang ditempatkan di luar panel selama pengujian?</p>
+  <h4>Batas Cakupan</h4>
+  <p>IEC TS 61641 adalah pengujian opsional melengkapi IEC 61439-2 dan tidak menggantikan verifikasi desain wajib.</p>
+  <h4>Keterkaitan</h4>
+  <p>Berhubungan dengan pengujian ketahanan mekanis pintu IK10 pada Bab 14 Subbab D.</p>
+  <h4>Kesalahan umum</h4>
+  <p>Memasang kunci pintu plastik standar pada panel yang diklaim tahan busur api sehingga pintu terbuka paksa saat lonjakan tekanan terjadi.</p>
   </details>
+
   <details>
-  <summary><h3>C. Proteksi Pasif (Konstruksi Mekanis) vs Proteksi Aktif (Mitigasi Cepat)</h3></summary>
-  <p><strong>Catatan:</strong> Membandingkan dua strategi utama untuk membatasi bahaya busur api internal.</p>
+  <summary><h3>C. Sistem mitigasi aktif berbasis deteksi cahaya optik dan arus lebih (IEC TS 63107)</h3></summary>
+  <p><strong>Catatan:</strong> Teknologi pemutusan ultra-cepat (< 5–10 ms) untuk memangkas energi busur sebelum merusak peralatan.</p>
   <p><strong>Brief:</strong></p>
-  <h4>Tujuan</h4><p>Pembaca mampu membandingkan kelebihan, keterbatasan, dan aplikasi proteksi pasif terhadap proteksi aktif pada panel MDP gedung.</p>
+  <h4>Tujuan</h4>
+  <p>Mampu merancang logika kerja dual-criteria (sensor optik + arus lebih) pada sistem proteksi busur aktif di ruang busbar.</p>
   <h4>Poin bahasan</h4>
   <ul>
-    <li>Proteksi pasif: penguatan engsel, kait pintu berat, pelat pelepas tekanan (pressure relief flap) di puncak panel, serta saluran pembuangan gas panas.</li>
-    <li>Proteksi aktif: sistem deteksi cahaya + arus lebih (arc-flash relay) atau perangkat penhubung singkat cepat (quenching device) untuk memutus energi dalam hitungan milidetik.</li>
-    <li>Mengapa sistem pasif tidak menghentikan kerusakan di dalam panel (hanya melindungi personel di luar saat pintu tertutup).</li>
-    <li>Keunggulan sistem aktif dalam menekan kerusakan busbar, waktu henti (downtime), dan energi insiden.</li>
-    <li>Kombinasi ideal pada fasilitas vital: konstruksi kuat pasif ditambah deteksi aktif atau ZSI.</li>
+    <li>Sensor serat optik titik (point sensor) atau kabel kontinu (loop sensor) pemantau kilatan cahaya busur</li>
+    <li>Kombinasi syarat logika AND (cahaya terang + lonjakan arus) guna mencegah trip palsu akibat lampu kilat kamera</li>
+    <li>Pengiriman sinyal trip cepat ke shunt trip ACB atau perangkat quenching/crowbar</li>
+    <li>Pemangkasan durasi gangguan dari > 100 ms menjadi hanya beberapa milidetik</li>
+    <li>Sumber: IEC TS 63107:2020 (integrasi mitigasi busur aktif pada PSC-Assemblies)</li>
   </ul>
-  <h4>Definisi &amp; notasi</h4><p>Pressure relief flap = katup pelepas tekanan di atas kubikel; Arc-flash relay = relai pemutus ultra-cepat berbasis sensor cahaya optik dan arus.</p>
-  <h4>Rumus &amp; prosedur</h4><p>Alur pemilihan strategi: (1) evaluasi arus hubung singkat prospektif di MDP (misal &ge; 25–50 kA), (2) periksa tinggi plafon ruang panel untuk pembuangan gas panas proteksi pasif, (3) nilai apakah pemulihan cepat menuntut proteksi aktif untuk mencegah panel terbakar total.</p>
-  <h4>Contoh &amp; latihan</h4><p>Contoh: Pada LVMDP 2500 A di basement dengan plafon rendah tanpa saluran buang gas keluar, pemasangan sensor optik + relai arc-flash aktif yang men-trip ACB dalam hitungan milidetik secara efektif membatasi energi kerusakan. Latihan: Jelaskan mengapa penempatan pelat pelepas tekanan di atap panel menjadi berbahaya bila ada teknisi atau saluran kabel tepat di atasnya.</p>
-  <h4>Batas Cakupan</h4><p>Tidak membahas perancangan perangkat elektronik internal relai arc-flash atau algoritma pemrosesan optik.</p>
-  <h4>Keterkaitan</h4><p>Melanjutkan konsep mitigasi cepat ZSI Bab 12.C dan menjadi input penandaan bahaya Subbab 17.D. Sumber: IEC TS 61641:2026 (menggantikan TR 61641:2014).</p>
-  <h4>Kesalahan umum</h4><p>Mengunci rapat seluruh permukaan atas panel tanpa saluran pelepas tekanan sehingga pintu depan terhempas keluar saat terjadi busur api.</p>
+  <h4>Definisi &amp; notasi</h4>
+  <p>Arc-flash relay ialah perangkat pengaman yang mendeteksi kombinasi intensitas cahaya ekstrem dan arus lebih untuk memutus pemutus utama dalam waktu total jauh lebih singkat dari ZSI.</p>
+  <h4>Rumus &amp; prosedur</h4>
+  <p>Tempatkan sensor optik di kompartemen busbar utama, ruang sambungan kabel incoming, dan bagian atas tiap pemutus utama. Pastikan relay tetap memeriksa arus lebih sekunder CT agar sinar senter teknisi atau lampu flash kamera saat inspeksi tidak mematikan MDP.</p>
+  <h4>Contoh &amp; latihan</h4>
+  <p>Contoh: Pada MDP 2.500 A dengan arus gangguan 50 kA, pemutusan memakai ACB biasa memakan waktu ~300 ms dan menghasilkan energi besar. Penambahan sistem proteksi busur optik (IEC TS 63107) memicu pembukaan atau pengalihan gangguan dalam < 10–30 ms sehingga kerusakan komponen minimal. Latihan: Jelaskan perbedaan fungsi antara loop optical sensor dan point sensor.</p>
+  <h4>Batas Cakupan</h4>
+  <p>Perawatan dan kalibrasi elektronik relay optik tingkat lanjut mengikuti manual pabrikan terkait.</p>
+  <h4>Keterkaitan</h4>
+  <p>Menyempurnakan kecepatan mitigasi gangguan dari ZSI pada Bab 12 Subbab E.</p>
+  <h4>Kesalahan umum</h4>
+  <p>Memasang sistem deteksi cahaya murni tanpa verifikasi arus lebih (no overcurrent check) sehingga pintu panel yang terbuka terkena cahaya matahari memicu trip.</p>
   </details>
+
   <details>
-  <summary><h3>D. Pelabelan Bahaya Listrik dan Batas Kerja Aman Panel</h3></summary>
-  <p><strong>Catatan:</strong> Menyampaikan informasi risiko kepada setiap personel sebelum membuka panel.</p>
+  <summary><h3>D. Perutean saluran pelepasan gas panas dan penempatan peredam ledakan</h3></summary>
+  <p><strong>Catatan:</strong> Mengendalikan arah pembuangan gas plasma tekanan tinggi menjauhi zona berdiri operator.</p>
   <p><strong>Brief:</strong></p>
-  <h4>Tujuan</h4><p>Pembaca mampu merancang isi label peringatan keselamatan pada pintu luar panel MDP/SDP sesuai praktik K3 kelistrikan.</p>
+  <h4>Tujuan</h4>
+  <p>Mampu merencanakan jalur pelepasan tekanan (venting/arc duct) di bagian atas lemari panel pada ruang panel terbatas.</p>
   <h4>Poin bahasan</h4>
   <ul>
-    <li>Elemen informasi wajib pada label peringatan: simbol petir tegangan tinggi, tegangan nominal (400 V / 230 V), arus hubung singkat terhitung, serta peringatan risiko arc flash.</li>
-    <li>Penempatan label sumber ganda (backfeed warning) jika panel menerima suplai dari PLN, genset, dan/atau sistem surya.</li>
-    <li>Kewajiban mencantumkan batas akses hanya untuk personel listrik kompeten (authorized/qualified personnel).</li>
-    <li>Keterbacaan label dari jarak aman sebelum teknisi mendekati pintu kabinet.</li>
-    <li>Penyelarasan antara label fisik di panel dengan hasil pembaruan studi proteksi/hubung singkat.</li>
+    <li>Pemasangan tutup pelepas tekanan (pressure relief flap) di atap panel</li>
+    <li>Saluran ducting pembuang gas panas menuju luar ruangan atau plenum aman</li>
+    <li>Jarak bebas vertikal minimum antara atap panel dan plafon beton ruang MDP</li>
+    <li>Perlindungan kabel tray di atas panel agar tidak terbakar oleh semburan gas</li>
+    <li>Sumber: IEC TS 61641:2026 dan panduan tata ruang instalasi pabrikan</li>
   </ul>
-  <h4>Definisi &amp; notasi</h4><p>Backfeed = potensi suplai balik dari sumber sekunder/genset/PV; Authorized personnel = teknisi listrik terlatih yang diberi wewenang tertulis.</p>
-  <h4>Rumus &amp; prosedur</h4><p>Prosedur peninjauan pelabelan: (1) identifikasi semua sumber daya masuk yang mungkin menghidupkan panel, (2) susun label peringatan jelas dan tahan lama di muka pintu utama, (3) cantumkan tanggal pembaruan data, (4) periksa keutuhan label setiap inspeksi tahunan.</p>
-  <h4>Contoh &amp; latihan</h4><p>Contoh: Pintu MDP mencantumkan tanda bahaya segitiga kuning 'AWAS TEGANGAN 400 V / 50 Hz — RISIKO BUSUR API — SUMBER GANDA: PLN &amp; GENSET — HANYA PETUGAS BERWENANG'. Latihan: Tambahkan 2 informasi keselamatan yang kurang pada label sederhana bertuliskan hanya 'BAHAYA LISTRIK'.</p>
-  <h4>Batas Cakupan</h4><p>Tidak menggantikan pedoman komprehensif NFPA 70E atau regulasi K3 nasional pada rumpun khusus K3.</p>
-  <h4>Keterkaitan</h4><p>Mendukung kesiapan dokumen K3/SLO Bab 2.D dan prosedur kerja aman Subbab 17.E. Sumber: IEC TS 61641:2026 (menggantikan TR 61641:2014).</p>
-  <h4>Kesalahan umum</h4><p>Membiarkan label peringatan bahaya terlepas atau tertimpa stiker vendor lain sehingga peringatan sumber ganda tidak terlihat.</p>
+  <h4>Definisi &amp; notasi</h4>
+  <p>Arc duct (chimney) ialah saluran baja kokoh di atap panel yang mengarahkan gas panas dan partikel logam cair keluar dari ruang operasi teknisi.</p>
+  <h4>Rumus &amp; prosedur</h4>
+  <p>Ukur tinggi plafon ruangan MDP. Jika jarak bersih di atas flap pelepas tekanan kurang dari syarat pabrikan (lazim ≥ 600–800 mm), wajibkan pemasangan arc duct tertutup menuju area pembuangan luar atau dilengkapi unit peredam penyerap panas (absorber).</p>
+  <h4>Contoh &amp; latihan</h4>
+  <p>Contoh: MDP diletakkan di ruang basement berplafon rendah (jarak atap panel ke balok beton hanya 350 mm). Bila terjadi busur api dan flap atas terbuka, gas panas akan memantul ke depan mengenai wajah operator. Menambahkan absorber peredam tekanan atau saluran buang samping meniadakan pantulan berbahaya tersebut. Latihan: Mengapa kabel feeder masuk dari atas harus dipisahkan dari lubang flap pelepas tekanan?</p>
+  <h4>Batas Cakupan</h4>
+  <p>Rekayasa tahan ledakan struktur dinding sipil bangunan berada di bidang Teknik Sipil.</p>
+  <h4>Keterkaitan</h4>
+  <p>Berkaitan erat dengan desain ruang dan penataan kabel di Bab 18.</p>
+  <h4>Kesalahan umum</h4>
+  <p>Menumpuk dus suku cadang atau panel kabel tambahan langsung di atas atap lemari MDP sehingga memblokir fungsi pelepas tekanan.</p>
   </details>
+
   <details>
-  <summary><h3>E. Prosedur Isolasi Aman dan LOTO saat Pemeliharaan Panel</h3></summary>
-  <p><strong>Catatan:</strong> Menerapkan disiplin pemadaman energi sebelum melakukan inspeksi atau pengencangan baut.</p>
+  <summary><h3>E. Batas bahaya arc flash dan pelabelan APD sebagai rujukan lintas rumpun K3</h3></summary>
+  <p><strong>Catatan:</strong> Menegaskan batas cakupan buku desain panel terhadap prosedur keselamatan kerja dan APD.</p>
   <p><strong>Brief:</strong></p>
-  <h4>Tujuan</h4><p>Pembaca mampu menguraikan tahapan baku Lockout/Tagout (LOTO) dan verifikasi ketiadaan tegangan sebelum membuka panel MDP/SDP untuk servis.</p>
+  <h4>Tujuan</h4>
+  <p>Mampu memahami informasi batas bahaya dasar yang wajib disediakan desainer panel untuk tim K3 kelistrikan.</p>
   <h4>Poin bahasan</h4>
   <ul>
-    <li>Urutan 6 langkah kerja aman: identifikasi sumber, matikan beban dan buka pemutus, kunci &amp; pasang label (LOTO), uji ketiadaan tegangan (prove-test-prove), pasang pembumian sementara bila perlu, serta amankan area kerja.</li>
-    <li>Penggunaan alat penguji tegangan berating CAT IV/CAT III yang sesuai dan teruji sebelum dan sesudah pengukuran.</li>
-    <li>Penguncian mekanis menggunakan hasp, gembok pribadi teknisi, dan tag identitas pemilik kunci.</li>
-    <li>Larangan bekerja sendiri saat melakukan pengukuran pada panel bertegangan tinggi/arus besar.</li>
-    <li>Prosedur pelepasan LOTO dan verifikasi sebelum re-energisasi panel.</li>
+    <li>Kewajiban desainer panel menyediakan data akurat: Ik″, Icw, waktu buka breaker, dan jarak kerja</li>
+    <li>Sinergi buku ini dengan studi arc flash IEEE 1584-2018 dan standar NFPA 70E</li>
+    <li>Pemasangan stiker peringatan bahaya arc flash generik hingga hasil studi resmi selesai</li>
+    <li>Penerapan pengendalian risiko hierarki: rekayasa desain (Form 4, ZSI, optik) sebelum APD</li>
+    <li>Sumber: IEEE 1584-2018 / NFPA 70E (sebagai referensi lintas rumpun)</li>
   </ul>
-  <h4>Definisi &amp; notasi</h4><p>LOTO = Lockout/Tagout; Prove-Test-Prove = uji alat pengukur pada sumber diketahui, ukur sirkuit target, lalu uji ulang pada sumber diketahui.</p>
-  <h4>Rumus &amp; prosedur</h4><p>Prosedur eksekusi pemeliharaan: (1) koordinasikan jadwal shutdown dengan pengelola gedung, (2) buka breaker dari posisi aman (atau remote), (3) pasang gembok dan tag pribadi di tuas padlock/cradle posisi isolated, (4) lakukan prove-test-prove pada seluruh kombinasi fasa-fasa dan fasa-netral/tanah, (5) mulai pekerjaan fisik.</p>
-  <h4>Contoh &amp; latihan</h4><p>Contoh: Sebelum mengencangkan baut busbar pada SDP, teknisi mematikan MCCB hulu di MDP, memasang gembok pribadi + tag 'JANGAN DIHIDUPKAN', lalu memverifikasi nol volt di terminal L1-L2-L3-N-PE memakai voltage tester terkalibrasi. Latihan: Jelaskan mengapa langkah 'uji ulang alat ukur setelah pengukuran' wajib ada dalam prosedur prove-test-prove.</p>
-  <h4>Batas Cakupan</h4><p>Tidak membahas prosedur kerja bertegangan penuh (live working) dengan alat isolasi khusus.</p>
-  <h4>Keterkaitan</h4><p>Menutup aspek keselamatan Bab 17 dan menyiapkan pelaksanaan komponen pendukung Bab 18 serta pengujian Bab 19. Sumber: IEC TS 61641:2026 (menggantikan TR 61641:2014).</p>
-  <h4>Kesalahan umum</h4><p>Hanya memercayai lampu indikator pintu panel padam tanpa mengukur langsung ketiadaan tegangan di terminal dalam.</p>
+  <h4>Definisi &amp; notasi</h4>
+  <p>PPE/APD arc flash adalah perlengkapan pelindung diri tahan panas (cal/cm²) bagi teknisi yang terpaksa bekerja di dekat bagian bertegangan.</p>
+  <h4>Rumus &amp; prosedur</h4>
+  <p>Serahkan paket data teknis MDP/SDP lengkap (SLD, kurva setelan trip L-S-I, arus gangguan, dan jarak antar-busbar) kepada insinyur K3 untuk perhitungan studi arc flash resmi. Utamakan mitigasi rekayasa dari Bab 3, 12, dan 17 agar energi insiden serendah mungkin.</p>
+  <h4>Contoh &amp; latihan</h4>
+  <p>Contoh: Pengaktifan maintenance mode (penyetelan sementara trip cepat tanpa tunda saat panel diservis) pada ACB incoming MDP dapat menurunkan kategori energi insiden dari level berbahaya tinggi menjadi jauh lebih rendah selama inspeksi berlangsung. Latihan: Sebutkan tiga data keluaran desain panel dari buku ini yang wajib diberikan untuk studi IEEE 1584.</p>
+  <h4>Batas Cakupan</h4>
+  <p>Perhitungan detail model persamaan empiris arc flash IEEE 1584-2018 dan seleksi baju tahan busur dibahas khusus di rumpun K3 Kelistrikan dan Bahaya Arc Flash.</p>
+  <h4>Keterkaitan</h4>
+  <p>Menghubungkan seluruh fitur keselamatan Bab 17 dengan dokumentasi akhir di Bab 19.</p>
+  <h4>Kesalahan umum</h4>
+  <p>Menempelkan stiker angka cal/cm² asal-asalan tanpa dasar studi hubung singkat dan waktu pemutusan pemutus aktual.</p>
   </details>
 </details>
 
 <details>
-<summary><h2>Bab 18: Komponen Pendukung: Metering, CT, SPD, dan Interlock</h2></summary>
-<p><strong>Catatan:</strong> Membahas instrumen ukur, trafo arus (CT), pengaman surja (SPD) IEC 61643-11, sistem interlock PLN-genset, serta aksesori kontrol sederhana non-PLC.</p>
+<summary><h2>Bab 18: Tata Letak Mekanis, Pengawatan Kontrol Internal, dan Ergonomi Panel</h2></summary>
+<p><strong>Catatan:</strong> Bab ini menguraikan organisasi ruang fisik internal kubikel panel MDP/SDP agar aman dirawat, bebas interferensi sinyal ukur, memenuhi ruang cadangan ekspansi, serta nyaman dioperasikan teknisi.</p>
+
   <details>
-  <summary><h3>A. Pemasangan Trafo Arus (CT) dan Power Meter pada MDP/SDP</h3></summary>
-  <p><strong>Catatan:</strong> Memastikan ketepatan pembacaan arus, tegangan, daya, dan harmonik panel.</p>
+  <summary><h3>A. Zonasi kompartemen kabel masuk-keluar, busbar utama, dan ruang pemutus</h3></summary>
+  <p><strong>Catatan:</strong> Pembagian tata ruang internal logis sehingga alur daya rapi dari input ke output.</p>
   <p><strong>Brief:</strong></p>
-  <h4>Tujuan</h4><p>Pembaca mampu memilih rasio CT, kelas akurasi, dan rating burden serta memahami keselamatan wajib rangkaian sekunder CT saat pemeliharaan.</p>
+  <h4>Tujuan</h4>
+  <p>Mampu menyusun denah penampang tampak depan dan samping (layout GA) kubikel MDP/SDP multi-kompartemen.</p>
   <h4>Poin bahasan</h4>
   <ul>
-    <li>Pemasangan CT di sisi incoming untuk pemantauan beban total dan di feeder utama untuk alokasi energi gedung.</li>
-    <li>Penentuan rasio CT standar (misal 1500/5 A atau 400/5 A) sedikit di atas arus nominal operasi.</li>
-    <li>Pemilihan kelas akurasi: Kelas 1,0/0,5 untuk metering energi internal, Kelas 0,5S/0,2S untuk audit presisi.</li>
-    <li>Bahaya fatal membuka rangkaian sekunder CT dalam kondisi busbar primer berarus (memicu tegangan puncak sangat tinggi).</li>
-    <li>Penggunaan blok terminal hubung singkat (shorting terminal block) khusus untuk penggantian/kalibrasi meter secara aman.</li>
+    <li>Pemisahan jelas antara zona masuk bawah/atas (cable compartment), ruang busbar utama, dan ruang breaker</li>
+    <li>Pengaturan arah aliran daya vertikal maupun horizontal tanpa persilangan kabel berlebihan</li>
+    <li>Penyesuaian kedalaman panel (600–1.000 mm) terhadap ukuran radius tekuk kabel besar</li>
+    <li>Ketersediaan rel penyangga (cable cleat/support rail) untuk memikul berat kabel daya</li>
+    <li>Sumber: IEC 61439-2 dan praktik General Arrangement (GA) drawing</li>
   </ul>
-  <h4>Definisi &amp; notasi</h4><p>CT = Current Transformer; Burden = beban impedansi maksimum sekunder CT (VA); Shorting block = terminal uji dengan jembatan hubung singkat.</p>
-  <h4>Rumus &amp; prosedur</h4><p>Prosedur pemilihan dan instalasi: (1) pilih rasio CT sesuai arus nominal dan dimensi lubang busbar, (2) hitung total beban VA dari kabel sekunder + meter agar &le; burden CT, (3) pastikan orientasi arah P1&rarr;P2 seragam di ketiga fasa, (4) hubungkan salah satu ujung sekunder (S2) ke bumi bila disyaratkan dan sediakan shorting block.</p>
-  <h4>Contoh &amp; latihan</h4><p>Contoh: Pada MDP 1600 A dipilih tiga CT rasio 1600/5 A kelas 0,5 burden 10 VA. Sebelum melepas power meter digital untuk perbaikan, teknisi wajib menutup sakelar hubung singkat pada shorting block CT. Latihan: Mengapa kebalikan orientasi P1-P2 pada satu CT fasa L2 menyebabkan pembacaan daya aktif (kW) dan faktor daya (cos &phi;) meter menjadi salah?</p>
-  <h4>Batas Cakupan</h4><p>Tidak membahas CT proteksi diferensial kelas P/PX atau pengintegrasian SCADA tingkat gedung.</p>
-  <h4>Keterkaitan</h4><p>Mendukung verifikasi penyeimbangan fasa Bab 3.D dan ditempatkan pada kompartemen metering Bab 15.A. Sumber: IEC 61643-11; IEC 60947-2:2024; PUIL 2020.</p>
-  <h4>Kesalahan umum</h4><p>Memakai kabel sekunder CT yang terlalu kecil dan panjang sehingga melebihi rating VA burden dan menurunkan ketepatan pembacaan.</p>
+  <h4>Definisi &amp; notasi</h4>
+  <p>GA Drawing (General Arrangement) ialah gambar teknis tampak depan, samping, atas, dan dalam panel lengkap dengan dimensi milimeter serta posisi komponen.</p>
+  <h4>Rumus &amp; prosedur</h4>
+  <p>Gunakan ruang kabinet lebar 600–800 mm untuk sel breaker + 300–400 mm khusus jalur kabel (cable alley) pada panel Form 3b/4b. Verifikasi radius tekuk minimum kabel (lazim 10–15 × diameter luar kabel) dari gland plate sampai terminal lug.</p>
+  <h4>Contoh &amp; latihan</h4>
+  <p>Contoh: Kabel incoming NYFGBY 4×300 mm² berdiameter ~65 mm memerlukan ruang bebas tekuk vertikal ≥ 650 mm di bawah terminal MCCB agar isolasi tidak retak dan lug tidak menarik baut pemutus. Jika jarak hanya 300 mm, gunakan kabel berpilin fleksibel atau ubah tinggi plinth dasar panel. Latihan: Sketsakan pembagian tiga kompartemen untuk SDP 800 A masuk bawah keluar atas.</p>
+  <h4>Batas Cakupan</h4>
+  <p>Tidak merinci tata letak ruang pengatur PLC, HMI, atau rak jaringan Ethernet industri.</p>
+  <h4>Keterkaitan</h4>
+  <p>Mengimplementasikan prinsip pemisahan internal Bab 3 dalam gambar mekanis nyata.</p>
+  <h4>Kesalahan umum</h4>
+  <p>Memaksa kabel daya berpenampang besar menekuk tajam 90° tepat di mulut lug MCCB sehingga memicu panas lokal dan tekanan mekanis pada bodi pemutus.</p>
   </details>
+
   <details>
-  <summary><h3>B. Integrasi Surge Protective Device (SPD) Sesuai IEC 61643-11</h3></summary>
-  <p><strong>Catatan:</strong> Melindungi instalasi panel dan beban gedung dari lonjakan tegangan petir dan pensaklaran.</p>
+  <summary><h3>B. Routing kabel daya dan pemisahan kanal kabel ukur-sinyal sekunder</h3></summary>
+  <p><strong>Catatan:</strong> Mencegah gangguan elektromagnetik (EMI) dan kerusakan panas pada kabel kontrol kecil di dalam panel.</p>
   <p><strong>Brief:</strong></p>
-  <h4>Tujuan</h4><p>Pembaca mampu memilih posisi dan tipe SPD (Tipe 1, Tipe 2, atau Tipe 1+2) beserta pemutus cadangan (backup CB/fuse) dan panjang kabel sambungan minimum.</p>
+  <h4>Tujuan</h4>
+  <p>Mampu mengatur pemisahan jalur kabel daya berarus besar dari kabel CT, VT, komunikasi, dan koil kontrol.</p>
   <h4>Poin bahasan</h4>
   <ul>
-    <li>Posisi SPD Tipe 1 pada MDP (untuk gedung bermenara/penangkal petir eksternal) dan Tipe 2 pada SDP/MDP standar.</li>
-    <li>Parameter kunci IEC 61643-11: U_c (tegangan operasi kontinu maks), I_imp (arus impuls 10/350 &mu;s Tipe 1), I_n/I_max (arus 8/20 &mu;s Tipe 2), dan U_p (level proteksi tegangan).</li>
-    <li>Aturan emas panjang kabel sambungan SPD: total panjang lead (a + b) sesingkat mungkin (&le; 0,5 m) agar jatuh tegangan induktif L&middot;di/dt tidak menaikkan tegangan sisa.</li>
-    <li>Kebutuhan pemutus cadangan (backup MCCB/fuse) di hulu SPD untuk memutus arus hubung singkat bila elemen MOV mengalami kegagalan termal.</li>
-    <li>Kontak status indikator kegagalan (remote alarm) dan jendela indikator warna hijau/merah pada modul SPD.</li>
+    <li>Penggunaan trunking PVC berlubang (slotted duct) terpisah untuk kabel kontrol dan sinyal ukur</li>
+    <li>Persilangan kabel kontrol dan kabel daya harus dilakukan tegak lurus (90°)</li>
+    <li>Pemakaian ferrule bernomor permanen dan skun kabel (insulated bootlace/ring lug) di tiap ujung</li>
+    <li>Pengaturan kapasitas pengisian trunking maksimum ~60–70% agar mudah modifikasi</li>
+    <li>Sumber: IEC 61439-1 klausul 8.6 tentang sirkit internal</li>
   </ul>
-  <h4>Definisi &amp; notasi</h4><p>SPD = Surge Protective Device; U_p = voltage protection level (kV); U_c = max continuous operating voltage (V); MOV = Metal Oxide Varistor.</p>
-  <h4>Rumus &amp; prosedur</h4><p>Prosedur instalasi SPD: (1) tentukan tipe SPD berdasarkan risiko petir gedung (Tipe 1+2 pada LVMDP, Tipe 2 pada SDP), (2) pastikan U_c &ge; 1,1 &times; U_n (lazim 275 V–320 V untuk fasa-netral 230 V), (3) pasang backup CB sesuai rekomendasi katalog pabrikan, (4) tarik kabel V-shape sesingkat mungkin (&le; 0,5 m) menuju busbar dan terminal PE.</p>
-  <h4>Contoh &amp; latihan</h4><p>Contoh: LVMDP gedung bertingkat berpenangkal petir eksternal memasang SPD Tipe 1+2 (I_imp = 25 kA/kutub, U_p &le; 1,5 kV) dengan kabel sambungan lurus sepanjang 0,35 m melalui pemutus cadangan khusus. Latihan: Jelaskan mengapa menggulung kelebihan panjang kabel SPD sepanjang 1,5 m di dalam panel merusak efektivitas proteksi surja.</p>
-  <h4>Batas Cakupan</h4><p>Tidak membahas perancangan sistem penangkal petir eksternal bangunan (dibahas di rumpun Pembumian dan Proteksi Petir).</p>
-  <h4>Keterkaitan</h4><p>Melengkapi koordinasi tegangan impuls U_imp Bab 9.C dan terhubung ke busbar PE Bab 15.C. Sumber: IEC 61643-11; IEC 60947-2:2024; PUIL 2020.</p>
-  <h4>Kesalahan umum</h4><p>Memasang SPD langsung pada busbar utama tanpa pemutus cadangan atau jauh di ujung kompartemen dengan kabel sambungan melingkar panjang.</p>
+  <h4>Definisi &amp; notasi</h4>
+  <p>Bootlace ferrule ialah ujung selongsong logam untuk kabel serabut halus; EMI (electromagnetic interference) adalah induksi medan magnetik dari arus besar ke kabel sinyal sensitif.</p>
+  <h4>Rumus &amp; prosedur</h4>
+  <p>Pisahkan kabel daya utama (230/400 V) dari kabel komunikasi Modbus/RS485 atau kabel ZSI dengan jarak ≥ 100 mm atau sekat logam pembumian. Gunakan warna pengawatan kontrol yang konsisten serta label nomor terminal sesuai gambar skematik.</p>
+  <h4>Contoh &amp; latihan</h4>
+  <p>Contoh: Pada MDP 1.600 A, kabel komunikasi RS485 dari power meter diikat bersama-sama di samping busbar utama sepanjang 1,5 m sehingga data pembacaan arus sering terputus akibat derau EMI. Memindahkan kabel berpelindung (shielded twisted pair) ke duct logam samping menghilangkan gangguan. Latihan: Mengapa kabel serabut fleksibel tidak boleh langsung dijepit baut terminal tanpa ferrule atau lug?</p>
+  <h4>Batas Cakupan</h4>
+  <p>Standar pengkabelan fiber optik atau jaringan Ethernet TI di luar lingkup panel daya.</p>
+  <h4>Keterkaitan</h4>
+  <p>Melindungi keakuratan data power meter dan sinyal ZSI dari Bab 12–13.</p>
+  <h4>Kesalahan umum</h4>
+  <p>Memenuhi seluruh ruang kabel duct hingga 100% penuh dan menutupnya paksa sehingga isolasi kabel kontrol terjepit dan terkelupas.</p>
   </details>
+
   <details>
-  <summary><h3>C. Interlock Mekanis dan Elektrik Antar-Incomer PLN-Genset dan Bus Coupler</h3></summary>
-  <p><strong>Catatan:</strong> Mencegah penggabungan dua sumber tidak sinkron yang memicu ledakan panel.</p>
+  <summary><h3>C. Penentuan ruang cadangan (spare space) dan aksesibilitas perawatan depan/belakang</h3></summary>
+  <p><strong>Catatan:</strong> Perencanaan kesiapan ekspansi beban gedung dan kenyamanan pergerakan teknisi selama pemeliharaan.</p>
   <p><strong>Brief:</strong></p>
-  <h4>Tujuan</h4><p>Pembaca mampu merancang prinsip interlock mekanis dan elektrik untuk skema 2-sumber (PLN &amp; Genset) maupun skema 2-incomer + bus coupler (2-dari-3).</p>
+  <h4>Tujuan</h4>
+  <p>Mampu menetapkan persentase ruang cadangan standar serta jarak bebas koridor depan dan belakang panel.</p>
   <h4>Poin bahasan</h4>
   <ul>
-    <li>Alasan keselamatan fatal: menutup bersamaan pemutus PLN dan genset tanpa sinkronisasi menyebabkan gangguan arus hubung singkat dahsyat.</li>
-    <li>Interlock mekanis: menggunakan tuas batang baja, kabel Bowden, atau sistem kunci Castell (key interlock) sebagai lapisan pengaman primer.</li>
-    <li>Interlock elektrik: menggunakan kontak bantu normally-closed (NC) dari pemutus lawan yang dirangkai seri pada koil penutup (closing coil XF).</li>
-    <li>Konfigurasi klasik 2-out-of-3: dari tiga ACB (Incomer 1, Incomer 2, Bus Coupler), maksimal hanya dua pemutus yang boleh tertutup bersamaan.</li>
-    <li>Kewajiban memverifikasi interlock dalam kondisi panel masih belum bertegangan sebelum komisioning.</li>
+    <li>Alokasi ruang cadangan (spare) 20–25% di dalam panel untuk penambahan breaker di masa depan</li>
+    <li>Pembedaan panel akses depan penuh (front access) vs akses depan-belakang (front & rear access)</li>
+    <li>Lebar jalur lintasan perawatan minimum di depan pintu terbuka (≥ 1.000–1.200 mm menurut PUIL/IEC)</li>
+    <li>Tersedianya dua pintu keluar darurat pada ruang MDP berukuran panjang</li>
+    <li>Sumber: SNI 0225:2020 (PUIL 2020) dan IEC 60364-7-729</li>
   </ul>
-  <h4>Definisi &amp; notasi</h4><p>NC = Normally Closed contact; Castell key interlock = sistem penguncian mekanis dengan jumlah kunci fisik terbatas agar tidak mungkin dua pintu/breaker aktif bersama.</p>
-  <h4>Rumus &amp; prosedur</h4><p>Prosedur pengujian interlock: (1) uji skema elektrik dengan memutus koil XF lawan saat satu ACB tertutup, (2) uji tahanan mekanis dengan mencoba memaksa penutupan ACB ketiga pada sistem 2-dari-3, (3) pastikan tidak ada tombol manual override yang mudah ditekan tanpa prosedur khusus.</p>
-  <h4>Contoh &amp; latihan</h4><p>Contoh: Pada LVMDP dengan 2 trafo dan 1 bus coupler, bila Trafo 1 dan Trafo 2 beroperasi melayani busbar masing-masing, kunci mekanis bus coupler terkunci di posisi OFF sehingga dua sumber trafo tidak bisa terhubung paralel secara tidak sengaja. Latihan: Gambarkan tabel kebenaran 8 baris (A, B, C) untuk status yang diizinkan dan dilarang pada interlock 2-dari-3.</p>
-  <h4>Batas Cakupan</h4><p>Tidak mencakup pemrograman otomatis sekuens AMF/ATS atau modul sinkronisasi paralel generator.</p>
-  <h4>Keterkaitan</h4><p>Menerapkan perangkat kontrol ACB (XF/MX/OF) dari Bab 11.D dan menjadi bahan uji fungsi pada Bab 19.D. Sumber: IEC 61643-11; IEC 60947-2:2024; PUIL 2020.</p>
-  <h4>Kesalahan umum</h4><p>Mengandalkan interlock elektrik saja tanpa pengaman mekanis sehingga kesalahan pengawatan atau penekanan tombol manual tetap bisa menggabungkan dua sumber.</p>
+  <h4>Definisi &amp; notasi</h4>
+  <p>Front-access panel dapat dirakit, disambung kabel, dan diservis sepenuhnya dari sisi depan (cocok dirapatkan ke dinding); spare space ialah ruang kosong siap pakai yang sudah dilengkapi rel/dudukan.</p>
+  <h4>Rumus &amp; prosedur</h4>
+  <p>Rencanakan dimensi MDP dengan ruang kosong 20% dan periksa arah bukaan pintu (engsel ≥ 120°–180°). Bila panel dirancang front & rear access, sediakan koridor belakang minimum 700–800 mm bebas hambatan pipa atau rak barang.</p>
+  <h4>Contoh &amp; latihan</h4>
+  <p>Contoh: Ruang panel sempit lebar 2,4 m menampung MDP berkedalaman 800 mm dengan pintu selebar 800 mm. Saat pintu dibuka penuh ke depan, sisa ruang gerak teknisi menjadi 2,4 − 0,8 − 0,8 = 0,8 m (sangat sempit untuk keluar darurat saat gangguan). Peningkatan desain ke panel pintu ganda selebar 400 mm memperluas ruang evakuasi. Latihan: Mengapa panel dengan pintu menempel dinding belakang tidak boleh menggunakan desain terminasi belakang?</p>
+  <h4>Batas Cakupan</h4>
+  <p>Tata ruang arsitektur bangunan gardu beton tegangan menengah di luar cakupan buku.</p>
+  <h4>Keterkaitan</h4>
+  <p>Berhubungan dengan kesiapan pertumbuhan beban di Bab 1.</p>
+  <h4>Kesalahan umum</h4>
+  <p>Mengisi panel MDP hingga 100% padat pada hari pertama sehingga tidak ada ruang aman saat gedung memerlukan satu breaker pompa tambahan.</p>
   </details>
+
   <details>
-  <summary><h3>D. Lampu Indikator Fasa, Push Button, dan Proteksi Rangkaian Kontrol</h3></summary>
-  <p><strong>Catatan:</strong> Menyediakan visualisasi status panel dan pengamanan kabel instrumen internal.</p>
+  <summary><h3>D. Ergonomi tinggi operasi gagang breaker, layar meter, dan pintu berengsel</h3></summary>
+  <p><strong>Catatan:</strong> Penataan elevasi komponen interaksi manusia sesuai kenyamanan visual dan keselamatan jangkauan.</p>
   <p><strong>Brief:</strong></p>
-  <h4>Tujuan</h4><p>Pembaca mampu memilih indikator status pintu panel dan ukuran sekering/MCB pelindung kabel kontrol metering agar aman terhadap gangguan pendek.</p>
+  <h4>Tujuan</h4>
+  <p>Mampu menempatkan layar indikator, gagang pemutus, dan tombol darurat pada rentang tinggi operasi standar.</p>
   <h4>Poin bahasan</h4>
   <ul>
-    <li>Pemasangan tiga lampu indikator fasa (L1, L2, L3) di pintu depan untuk memberi informasi visual keberadaan tegangan masuk.</li>
-    <li>Standar pemilihan warna lampu indikator status (sesuai praktik gedung/IEC 60073: misal ON/OFF/TRIP dibedakan jelas dan diberi label teks).</li>
-    <li>Pemasangan MCB 2–6 A atau sekering (fuse) proteksi tepat setelah tap-off busbar menuju rangkaian lampu indikator, meter tegangan, dan koil kontrol.</li>
-    <li>Penggunaan kabel kontrol fleksibel berisolasi sesuai rating tegangan panel (misal NYAF 1,5 mm&sup2;) dengan ferrule penanda.</li>
-    <li>Pemisahan proteksi sirkuit bantu agar gangguan pendek pada lampu indikator pintu tidak memicu trip ACB utama.</li>
+    <li>Tinggi optimal layar power meter dan lampu indikator: 1.400–1.800 mm dari lantai</li>
+    <li>Tinggi maksimum gagang operasi breaker utama dan emergency stop: ≤ 1.800–2.000 mm</li>
+    <li>Tinggi minimum terminal bawah atau komponen yang sering diakses: ≥ 200–300 mm</li>
+    <li>Kualitas engsel beban berat, tuas pengunci tiga-titik (3-point rod latch), dan penahan pintu</li>
+    <li>Sumber: standar ergonomi IEC 60447 / IEC 61439 dan praktik PUIL</li>
   </ul>
-  <h4>Definisi &amp; notasi</h4><p>NYAF = kabel inti tembaga serabut fleksibel berisolasi PVC; Pilot lamp = lampu indikator status berbahan LED rendah panas.</p>
-  <h4>Rumus &amp; prosedur</h4><p>Prosedur instalasi rangkaian bantu: (1) ambil suplai tegangan referensi sedekat mungkin setelah pemutus incomer atau busbar, (2) pasang langsung MCB/fuse berkapasitas pemutusan (I_cu/I_cn) memadai terhadap I_k'' busbar (sangat penting di dekat busbar MDP!), (3) gunakan kabel fleksibel berpita spiral saat melintasi engsel pintu.</p>
-  <h4>Contoh &amp; latihan</h4><p>Contoh: Pada busbar utama ber-I_k'' = 35 kA, jalur tegangan menuju meter dan lampu indikator pintu dilindungi fuse HRC berkapasitas pemutusan &ge; 50 kA atau MCB khusus ber-rating tinggi agar kabel kontrol tidak meledak bila terjadi hubung singkat di engsel pintu. Latihan: Jelaskan mengapa memasang MCB 6 A berating 4,5 kA langsung menempel ke busbar MDP 35 kA sangat berbahaya.</p>
-  <h4>Batas Cakupan</h4><p>Tidak membahas perancangan panel kontrol HMI atau sistem pencahayaan darurat gedung.</p>
-  <h4>Keterkaitan</h4><p>Melengkapi komponen instrumen Subbab 18.A dan menyiapkan kerapian wiring pada Subbab 18.E. Sumber: IEC 61643-11; IEC 60947-2:2024; PUIL 2020.</p>
-  <h4>Kesalahan umum</h4><p>Menyambung kabel tipis 0,75 mm&sup2; langsung dari busbar utama 1600 A menuju lampu pintu tanpa fuse/MCB berkapasitas pemutusan tinggi.</p>
+  <h4>Definisi &amp; notasi</h4>
+  <p>Plinth (base frame) ialah dudukan baja struktural setinggi 100–200 mm di bawah lemari MDP yang melindungi pintu bawah dari debu lantai dan percikan air pel.</p>
+  <h4>Rumus &amp; prosedur</h4>
+  <p>Susun komponen interaksi secara berurutan pada gambar tampak depan: lampu/meter di zona pandang atas-tengah, gagang breaker utama di zona jangkauan bahu-pinggang, serta terminal kabel di kompartemen bawah yang diberi penutup. Pastikan tombol Emergency Stop berwarna merah latar kuning mudah dijangkau tanpa alat.</p>
+  <h4>Contoh &amp; latihan</h4>
+  <p>Contoh: Pada panel tinggi 2.200 mm tanpa plinth, pemasangan meter digital pada ketinggian 2.100 mm memaksa teknisi bertinggi 165 cm menggunakan tangga kecil hanya untuk membaca nilai ampere. Menurunkan meter ke elevasi 1.650 mm membuat pembacaan harian aman dari permukaan lantai. Latihan: Mengapa pintu panel MDP lebar sebaiknya memakai pengunci batang tiga-titik?</p>
+  <h4>Batas Cakupan</h4>
+  <p>Desain aksesibilitas ruang khusus disabilitas umum gedung tidak dibahas.</p>
+  <h4>Keterkaitan</h4>
+  <p>Menunjang keselamatan kerja harian dan kemudahan pengamatan di Bab 13 dan 19.</p>
+  <h4>Kesalahan umum</h4>
+  <p>Memasang MCB cabang paling bawah sejajar permukaan lantai tanpa plinth sehingga rentan terendam saat pembersihan lantai ruang panel.</p>
   </details>
+
   <details>
-  <summary><h3>E. Standar Wiring Harness Internal Non-PLC dan Kerapian Pintu</h3></summary>
-  <p><strong>Catatan:</strong> Memastikan instalasi kabel kontrol internal rapi, aman saat pintu bergerak, dan mudah dilacak.</p>
+  <summary><h3>E. Manajemen pembumian pintu panel menggunakan pita tembaga fleksibel</h3></summary>
+  <p><strong>Catatan:</strong> Menjaga kontinuitas ikatan proteksi PE pada seluruh bagian logam yang bergerak atau dapat dilepas.</p>
   <p><strong>Brief:</strong></p>
-  <h4>Tujuan</h4><p>Pembaca mampu menerapkan standar penataan kabel kontrol internal pada pintu panel tanpa memasuki skema logika maupun perangkat keras PLC.</p>
+  <h4>Tujuan</h4>
+  <p>Mampu memilih ukuran dan lokasi pemasangan pita tembaga (bonding strap) untuk pintu, pelat dalam, dan rangka modular.</p>
   <h4>Poin bahasan</h4>
   <ul>
-    <li>Penggunaan spiral wrap atau flexible conduit pada lintasan kabel melintasi engsel pintu agar kabel tidak terjepit atau patah tekuk.</li>
-    <li>Penetapan batas pengisian maksimum wiring duct (umumnya &le; 70%–80%) untuk menjaga ventilasi dan kemudahan perbaikan.</li>
-    <li>Pengikatan kabel rapi dengan cable tie yang tidak terlalu kencang hingga mencekik isolasi.</li>
-    <li>Pemasangan skema wiring kontrol singkat di saku dokumen dalam pintu.</li>
-    <li>Kewajiban membatasi desain hanya pada rangkaian bantu MDP/SDP (metering, indikator, shunt trip, interlock keras).</li>
+    <li>Pintu panel yang memuat meter 230/400 V wajib diikat ke rangka utama dengan pita/kabel PE hijau-kuning</li>
+    <li>Luas penampang minimum bonding strap sesuai arus gangguan kontrol/proteksi (lazim ≥ 6–10 mm² atau pita lebar)</li>
+    <li>Pembersihan cat pada baut stud pembumian menggunakan ring bergigi (star/serrated washer)</li>
+    <li>Verifikasi akhir tahanan kontinuitas ≤ 0,1 Ω antara pintu dan terminal PE utama</li>
+    <li>Sumber: IEC 61439-1:2020 klausul 8.4.3.2</li>
   </ul>
-  <h4>Definisi &amp; notasi</h4><p>Wiring duct = kanal pelindung plastik berlubang sisi untuk penataan kabel; Spiral wrap = pembungkus fleksibel pelindung bundel kabel pintu.</p>
-  <h4>Rumus &amp; prosedur</h4><p>Prosedur pemeriksaan akhir wiring: (1) buka-tutup pintu penuh 90&deg;–120&deg; untuk memastikan bundel kabel engsel tidak tertarik atau tergesek tepi logam tajam, (2) periksa seluruh ferrule cocok dengan gambar, (3) pastikan kerapatan sekrup terminal blok tidak mudah lepas saat ditarik ringan (pull test).</p>
-  <h4>Contoh &amp; latihan</h4><p>Contoh: Bundel kabel lampu indikator, tombol emergency stop, dan meter pada pintu kolom Incomer MDP melewati flexible sleeve berpelindung ujung karet sehingga tidak bergesekan dengan tepi tajam rangka pintu. Latihan: Sebutkan 3 titik periksa mekanis wajib pada kabel pintu panel saat melakukan inspeksi FAT di bengkel perakit.</p>
-  <h4>Batas Cakupan</h4><p>Tidak membahas pengkabelan bus komunikasi PLC, pengalamatan IP industri, atau pemrograman logika kontrol.</p>
-  <h4>Keterkaitan</h4><p>Menutup Bab 18 dan mengalirkan panel yang sudah lengkap menuju tahapan pengujian dan komisioning Bab 19. Sumber: IEC 61643-11; IEC 60947-2:2024; PUIL 2020.</p>
-  <h4>Kesalahan umum</h4><p>Menarik kabel instrumen lurus tegang melintasi sudut tajam engsel pintu sehingga isolasi terkelupas akibat buka-tutup berkali-kali.</p>
+  <h4>Definisi &amp; notasi</h4>
+  <p>Bonding strap ialah pita tembaga anyaman fleksibel berujung lug crimp yang menghubungkan dua komponen logam bergerak agar tetap berpotensial sama dengan tanah.</p>
+  <h4>Rumus &amp; prosedur</h4>
+  <p>Pasang minimal satu bonding strap pendek di dekat engsel tengah pada setiap pintu panel yang dilengkapi komponen listrik (meter, lampu, selektor). Gunakan ring bintang bergigi di bawah mur agar menembus lapisan cat bubuk dan menjamin kontak logam murni.</p>
+  <h4>Contoh &amp; latihan</h4>
+  <p>Contoh: Sebuah pintu SDP memiliki tiga lampu indikator fasa 230 V. Ketika salah satu kabel fasa terkelupas dan menyentuh bodi pintu tanpa bonding strap, engsel bercat mengisolasi pintu dari bodi sehingga seluruh gagang pintu bertegangan 230 V! Pemasangan kabel/pita PE 6 mm² dari stud pintu ke rangka langsung mengamankan arus gangguan ke pemutus. Latihan: Sebutkan dua lokasi panel lain yang juga wajib diikat dengan grounding strap.</p>
+  <h4>Batas Cakupan</h4>
+  <p>Tidak mencakup ikatan ekuipotensial pipa air dan struktur gedung di luar panel.</p>
+  <h4>Keterkaitan</h4>
+  <p>Menindaklanjuti syarat Kelas I pada Bab 2 Subbab D dan diverifikasi di Bab 19 Subbab C.</p>
+  <h4>Kesalahan umum</h4>
+  <p>Menganggap engsel baja sudah otomatis menjadi jalur pembumian proteksi yang andal tanpa perlu memasang pita tembaga fleksibel.</p>
   </details>
 </details>
 
 <details>
-<summary><h2>Bab 19: Verifikasi Desain, Pengujian Rutin, dan Komisioning Panel</h2></summary>
-<p><strong>Catatan:</strong> Menguraikan protokol pembuktian mutu akhir panel di pabrik (FAT) dan di lokasi proyek (SAT) berdasarkan IEC 61439-1:2020 dan PUIL 2020.</p>
-  <details>
-  <summary><h3>A. Perbandingan Design Verification (13 Butir) dan Routine Verification</h3></summary>
-  <p><strong>Catatan:</strong> Memahami beda pengujian tipe desain asli dengan pemeriksaan rutin setiap unit produksi.</p>
-  <p><strong>Brief:</strong></p>
-  <h4>Tujuan</h4><p>Pembaca mampu membedakan kelompok verifikasi konstruksi dan kinerja pada design verification (13 butir IEC 61439-1) dari pemeriksaan wajib routine verification pada setiap panel jadi.</p>
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>13 butir design verification IEC 61439-1: mencakup kekuatan material, derajat proteksi, clearance/creepage, perlindungan kejut listrik, rangkaian dalam, terminal, dielektrik, kenaikan suhu, ketahanan hubung singkat, EMC, dan operasi mekanis.</li>
-    <li>Tujuan routine verification: mendeteksi cacat perakitan, kesalahan pengawatan, dan kerusakan komponen pada setiap unit panel sebelum dikirim.</li>
-    <li>Checklist routine verification: derajat proteksi IP visual, jarak bebas/rambat, kontinuitas PE, komponen terpasang, pengawatan, terminal, operasi mekanis, serta uji dielektrik.</li>
-    <li>Pengelompokan siapa yang melaksanakan: OM (design verification) vs AM (routine verification).</li>
-    <li>Pengarsipan sertifikat hasil uji dalam buku manual serah terima.</li>
-  </ul>
-  <h4>Definisi &amp; notasi</h4><p>Design verification = pembuktian kepatuhan desain acuan OM; Routine verification = inspeksi wajib oleh AM pada 100% unit panel jadi.</p>
-  <h4>Rumus &amp; prosedur</h4><p>Prosedur audit dokumen mutu: (1) pastikan setiap unit MDP/SDP memiliki bukti 13 butir design verification dari seri rakitannya, (2) periksa laporan routine verification bernomor seri unik yang ditandatangani inspector AM, (3) tolak pengiriman bila terdapat butir uji rutin bertanda 'N/A' tanpa dasar teknis.</p>
-  <h4>Contoh &amp; latihan</h4><p>Contoh: Panel builder membuat 5 buah SDP identik; seluruh 5 panel cukup memakai satu dasar design verification yang sama, tetapi setiap unit (no. seri 1 s.d. 5) wajib menjalani routine verification sendiri. Latihan: Kelompokkan 6 item berikut ke Design Verification atau Routine Verification: uji hubung singkat busbar, uji kekencangan baut unit ke-3, uji kenaikan suhu penuh, uji fungsi interlock unit jadi, uji dielektrik 1 menit, uji EMC.</p>
-  <h4>Batas Cakupan</h4><p>Tidak membahas prosedur pengujian destruktif laboratorium tegangan tinggi secara teknis.</p>
-  <h4>Keterkaitan</h4><p>Menghubungkan tanggung jawab OM/AM Bab 1.C dengan pengujian listrik spesifik Subbab 19.B–19.D. Sumber: IEC 61439-1:2020; PUIL 2020.</p>
-  <h4>Kesalahan umum</h4><p>Menganggap uji nyala sederhana (power-on test) di bengkel sudah cukup menggantikan seluruh rangkaian routine verification IEC 61439-1.</p>
-  </details>
-  <details>
-  <summary><h3>B. Uji Kekuatan Dielektrik dan Pengukuran Tahanan Isolasi (Megger)</h3></summary>
-  <p><strong>Catatan:</strong> Memastikan tidak ada cacat isolasi atau jarak bebas terlalu dekat sebelum energisasi.</p>
-  <p><strong>Brief:</strong></p>
-  <h4>Tujuan</h4><p>Pembaca mampu menjalankan prosedur uji tahanan isolasi (megger) dan memahami syarat uji tegangan tahan frekuensi daya (power-frequency withstand) sesuai IEC 61439-1.</p>
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pembedaan uji dielektrik tegangan AC 1 menit/singkat (contoh 1890 V AC untuk U_i &le; 690 V menurut tabel IEC 61439-1) dari uji tahanan isolasi DC (megger 500/1000 V DC).</li>
-    <li>Syarat penting sebelum uji: lepas/isolasi komponen elektronik sensitif (meter digital, SPD, trip unit elektronik, kapasitor) agar tidak rusak oleh tegangan uji tinggi.</li>
-    <li>Kombinasi pengukuran antar-fasa (L1-L2, L2-L3, L3-L1), fasa-netral (L-N), dan fasa/netral terhadap bumi/rangka (L/N-PE).</li>
-    <li>Ambang kelulusan praktis tahanan isolasi: umumnya &ge; 100 M&Omega; untuk panel baru pabrik (batas minimum aturan lapangan instalasi &ge; 1 M&Omega; sesuai PUIL pada 500/1000 V DC untuk sistem 400 V).</li>
-    <li>Pencatatan suhu dan kelembapan ruangan saat pengujian karena berpengaruh pada nilai M&Omega;.</li>
-  </ul>
-  <h4>Definisi &amp; notasi</h4><p>IR = Insulation Resistance (M&Omega;); Megger = insulation tester tegangan DC; Hi-Pot = High Potential dielectric withstand test (V AC).</p>
-  <h4>Rumus &amp; prosedur</h4><p>Prosedur pengujian aman: (1) pastikan seluruh SPD, CT/meter sensitif, dan koil elektronik telah dilepas dari busbar, (2) tutup seluruh breaker dalam panel agar jalur utama terhubung, (3) ukur seluruh kombinasi fasa dan PE, (4) buang muatan sisa (discharge) sebelum menyentuh busbar, (5) catat seluruh hasil dalam tabel.</p>
-  <h4>Contoh &amp; latihan</h4><p>Contoh: Sebelum pengiriman SDP 400 V, uji tahanan isolasi 1000 V DC menunjukkan L1-L2 = 420 M&Omega;, L2-L3 = 390 M&Omega;, L1-PE = 350 M&Omega;, serta L1-N = 380 M&Omega; (lulus jauh di atas standar). Latihan: Sebutkan 2 komponen yang wajib diputus koneksinya sebelum menerapkan tegangan uji 1000 V DC pada busbar MDP.</p>
-  <h4>Batas Cakupan</h4><p>Tidak membahas uji impuls petir 1,2/50 &mu;s laboratorium independen.</p>
-  <h4>Keterkaitan</h4><p>Memvalidasi koordinasi isolasi Bab 9.C–9.D secara fisik di bengkel maupun di lapangan. Sumber: IEC 61439-1:2020; PUIL 2020.</p>
-  <h4>Kesalahan umum</h4><p>Menjalankan uji tegangan tinggi 1890 V AC saat modul SPD masih terhubung sehingga varistor terbakar atau hasil uji langsung gagal palsu.</p>
-  </details>
-  <details>
-  <summary><h3>C. Uji Kontinuitas Sirkuit Proteksi PE dan Pengencangan Torsi Baut</h3></summary>
-  <p><strong>Catatan:</strong> Memverifikasi keandalan jalur grounding seluruh panel dan kekencangan mekanis sambungan.</p>
-  <p><strong>Brief:</strong></p>
-  <h4>Tujuan</h4><p>Pembaca mampu melaksanakan pemeriksaan torsi 100% sambungan busbar serta uji kontinuitas pembumian (PE) antar-bagian logam terbuka panel.</p>
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Verifikasi ulang kekencangan baut seluruh sambungan busbar, riser, dan terminal MCCB/ACB memakai kunci torsi terkalibrasi.</li>
-    <li>Pemeriksaan visual garis tanda torque seal pada setiap kepala baut.</li>
-    <li>Pengukuran resistansi kontinuitas PE antara busbar PE utama dengan rangka baja, pintu depan, dinding samping, dan dudukan ACB/MCCB (umumnya &lt; 0,1 &Omega;).</li>
-    <li>Pemeriksaan visual tidak adanya cat yang menghalangi bidang kontak baut pembumian.</li>
-    <li>Pencatatan hasil uji kontinuitas dalam formulir FAT/SAT.</li>
-  </ul>
-  <h4>Definisi &amp; notasi</h4><p>Earth continuity test = uji hambatan rendah antara BKT (rangka/pintu) dan terminal PE utama; Torque seal = cat penanda inspeksi baut.</p>
-  <h4>Rumus &amp; prosedur</h4><p>Prosedur verifikasi: (1) lakukan pemeriksaan acak/menyeluruh memakai kunci torsi terkalibrasi pada titik sambungan utama, (2) konfirmasi keberadaan torque seal utuh, (3) ukur resistansi dengan ohmmeter hambatan rendah (micro-ohmmeter/continuity tester) dari busbar PE ke engsel pintu dan panel samping, (4) perbaiki jika melebihi batas.</p>
-  <h4>Contoh &amp; latihan</h4><p>Contoh: Pengukuran kontinuitas pada MDP 4 kolom menghasilkan resistansi pintu Kolom 1 ke PE = 0,03 &Omega; dan dinding samping ke PE = 0,02 &Omega; (lulus baik), sedangkan Kolom 4 terbaca 1,8 &Omega; karena baut bonding terhalang cat; permukaan dikikis dan dikencangkan ulang hingga turun ke 0,03 &Omega;. Latihan: Mengapa uji torsi dan tanda torque seal harus diulang lagi di lokasi setelah panel menempuh perjalanan truk pengangkutan?</p>
-  <h4>Batas Cakupan</h4><p>Tidak membahas pengujian resistansi tanah elektroda gedung (earth tester 3-kutub).</p>
-  <h4>Keterkaitan</h4><p>Memverifikasi langsung konstruksi baut Bab 9.B dan sistem bonding Bab 15.C. Sumber: IEC 61439-1:2020; PUIL 2020.</p>
-  <h4>Kesalahan umum</h4><p>Melakukan pemeriksaan kekencangan baut dengan tangan atau obeng saja tanpa kunci torsi terkalibrasi.</p>
-  </details>
-  <details>
-  <summary><h3>D. Uji Fungsi Interlock Mekanis/Elektrik dan Injeksi Trip Unit</h3></summary>
-  <p><strong>Catatan:</strong> Memastikan seluruh logika pengamanan perangkat bekerja persis seperti rancangan sebelum berbeban.</p>
-  <p><strong>Brief:</strong></p>
-  <h4>Tujuan</h4><p>Pembaca mampu merencanakan uji operasi mekanis breaker, uji interlock PLN-genset/bus coupler, serta verifikasi setelan unit trip elektronik (LSI/LSIG).</p>
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pengujian siklus buka-tutup mekanis manual dan elektrik (motor charging, XF, MX, UVT) pada semua ACB.</li>
-    <li>Verifikasi menyeluruh seluruh kombinasi terlarang interlock mekanis dan elektrik (misal sistem 2-dari-3).</li>
-    <li>Pengujian verifikasi unit trip elektronik memakai secondary injection test kit (memeriksa kesesuaian waktu trip L, S, I, dan G terhadap kurva TCC).</li>
-    <li>Pengecekan fungsi lampu indikator pintu, meter tegangan/arus, serta alarm trip kontak SD/SDE.</li>
-    <li>Pengecekan kembali nilai akhir penyetelan dial (final setting lock) setelah pengujian selesai.</li>
-  </ul>
-  <h4>Definisi &amp; notasi</h4><p>Secondary injection = pengujian unit trip elektronik menggunakan alat injeksi sinyal arus rendah tanpa membebani arus primer ribuan ampere.</p>
-  <h4>Rumus &amp; prosedur</h4><p>Prosedur uji fungsi: (1) pastikan panel dalam kondisi tanpa tegangan utama (uji kontrol memakai sumber bantu), (2) coba semua kombinasi interlock untuk memastikan pemutus yang dilarang tetap tidak bisa ditutup, (3) jalankan injeksi sekunder pada ACB/MCCB elektronik utama dan bandingkan waktu trip aktual dengan kurva TCC, (4) dokumentasikan setiap angka penyetelan akhir.</p>
-  <h4>Contoh &amp; latihan</h4><p>Contoh: Pada uji interlock 2-dari-3 MDP, saat ACB Incomer 1 dan Bus Coupler sudah posisi ON, teknisi mencoba menekan tombol close ACB Incomer 2 secara elektrik dan mekanis; breaker menolak menutup (lulus). Latihan: Sebutkan 3 titik penyetelan (setting) pada trip unit elektronik LSI yang wajib dicocokkan terhadap studi koordinasi Bab 12 saat SAT.</p>
-  <h4>Batas Cakupan</h4><p>Tidak mencakup uji injeksi arus primer penuh ribuan ampere di lapangan.</p>
-  <h4>Keterkaitan</h4><p>Membuktikan penerapan rancangan koordinasi Bab 12 dan interlock Bab 18.C secara nyata. Sumber: IEC 61439-1:2020; PUIL 2020.</p>
-  <h4>Kesalahan umum</h4><p>Menyerahkan panel dengan dial penyetelan unit trip masih berada pada posisi default pabrik tanpa disesuaikan dengan dokumen studi koordinasi.</p>
-  </details>
-  <details>
-  <summary><h3>E. Dokumentasi FAT, SAT, Berita Acara Komisioning, dan Kesiapan SLO</h3></summary>
-  <p><strong>Catatan:</strong> Menutup proyek panel dengan jejak dokumen lengkap dan sah untuk pengoperasian.</p>
-  <p><strong>Brief:</strong></p>
-  <h4>Tujuan</h4><p>Pembaca mampu menyusun daftar periksa serah terima akhir (punch list) dan kelengkapan dokumen komisioning sebelum MDP/SDP diserahkan ke pengelola gedung.</p>
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pembedaan cakupan FAT (di bengkel perakit sebelum kirim) dan SAT (di lokasi gedung setelah terpasang dan kabel ditarik).</li>
-    <li>Pemeriksaan visual pasca-instalasi: kebersihan dalam panel dari potongan kabel/serbuk bor, penutupan blank plate, dan kecocokan warna fasa PUIL 2020.</li>
-    <li>Pengukuran tegangan antarfasa, fasa-netral, dan urutan putaran fasa (phase sequence) pada saat energisasi pertama tanpa beban.</li>
-    <li>Pengecekan awal termografi inframerah beberapa jam setelah beban normal beroperasi.</li>
-    <li>Bundel serah terima: SLD as-built, jadwal beban, laporan FAT/SAT, buku manual ACB/MCCB, serta daftar suku cadang kritis.</li>
-  </ul>
-  <h4>Definisi &amp; notasi</h4><p>FAT = Factory Acceptance Test; SAT = Site Acceptance Test; Punch list = daftar temuan ketidaksesuaian yang harus dibereskan sebelum serah terima akhir.</p>
-  <h4>Rumus &amp; prosedur</h4><p>Prosedur penutupan komisioning: (1) pastikan seluruh item kritis punch list bernilai tertutup (closed), (2) verifikasi kebersihan ruang dalam busbar chamber dengan vacuum cleaner non-logam, (3) lakukan energisasi bertahap dari incomer menuju feeder kosong, (4) rekam tegangan dan urutan fasa, (5) serahkan bundel dokumen as-built.</p>
-  <h4>Contoh &amp; latihan</h4><p>Contoh: Saat SAT MDP, ditemukan serbuk logam hasil pengeboran gland plate masih tertinggal di atas isolator busbar; energisasi ditunda hingga panel dibersihkan penuh dan diuji ulang tahanan isolasinya. Latihan: Susun 5 poin checklist penutup sebelum memberi tanda persetujuan energisasi pertama panel SDP.</p>
-  <h4>Batas Cakupan</h4><p>Tidak membahas prosedur hukum penagihan termin kontrak atau garansi komersial.</p>
-  <h4>Keterkaitan</h4><p>Menutup seluruh siklus verifikasi Bab 19 dan mengantarkan pembaca ke studi kasus terpadu di Bab 20. Sumber: IEC 61439-1:2020; PUIL 2020.</p>
-  <h4>Kesalahan umum</h4><p>Menyimpan potongan kawat, sekrup cadangan, dan sisa majun di bagian dasar lemari panel yang berisiko memicu hubung singkat saat energisasi.</p>
-  </details>
-</details>
+<summary><h2>Bab 19: Verifikasi Desain, Pengujian Rutin (FAT), dan Komisioning Panel</h2></summary>
+<p><strong>Catatan:</strong> Bab penutup ini mengintegrasikan seluruh tahapan kendali mutu pabrikasi dan lapangan: 13 poin verifikasi desain IEC 61439-1:2020, Factory Acceptance Test (FAT), uji isolasi dan kontinuitas, inspeksi termografi dasar, serta dokumen serah terima.</p>
 
-<details>
-<summary><h2>Bab 20: Studi Kasus Terpadu: Perancangan MDP 1600 A dan SDP Gedung Bertingkat</h2></summary>
-<p><strong>Catatan:</strong> Merangkum seluruh kaidah desain, perhitungan busbar, koordinasi proteksi, pemisahan internal, dan audit mutu dalam satu studi kasus lengkap gedung komersial.</p>
   <details>
-  <summary><h3>A. Profil Beban Gedung Komersial 1600 A, 400/230 V, 50 Hz, I_k'' = 35 kA</h3></summary>
-  <p><strong>Catatan:</strong> Menetapkan data masukan realistis untuk satu rancangan LVMDP dan SDP lantai.</p>
+  <summary><h3>A. Tiga belas jenis verifikasi desain menurut IEC 61439-1:2020</h3></summary>
+  <p><strong>Catatan:</strong> Checklist lengkap kepatuhan pabrikasi tingkat desain sebelum panel diizinkan diproduksi massal atau dikirim.</p>
   <p><strong>Brief:</strong></p>
-  <h4>Tujuan</h4><p>Pembaca mampu menyusun tabel neraca beban, menentukan kapasitas transformator, arus rencana LVMDP, serta parameter arus hubung singkat titik desain.</p>
+  <h4>Tujuan</h4>
+  <p>Mampu mengelompokkan 13 item verifikasi desain IEC 61439-1:2020 menjadi verifikasi konstruksi dan verifikasi kinerja.</p>
   <h4>Poin bahasan</h4>
   <ul>
-    <li>Data sistem: suplai trafo 1000 kVA (20 kV/400 V, 50 Hz, V_LL = 400 V, u_k = 5%–6%) plus genset cadangan 800 kVA.</li>
-    <li>Arus pengenal nominal sekunder trafo: I_n = 1000.000 / (&radic;3 &times; 400) &approx; 1443 A &rarr; dipilih kapasitas panel MDP 1600 A.</li>
-    <li>Arus hubung singkat simetris awal di busbar MDP: I_k'' = 35 kA dengan rasio R/X = 0,25.</li>
-    <li>Daftar 6 kelompok beban utama: 4 SDP lantai (masing-masing 200–250 A), feeder chiller 400 A, dan feeder pompa/lift 250 A.</li>
-    <li>Kondisi ruang panel: ruang listrik indoor berventilasi mekanis tanpa AC (suhu ruang puncak 38 &deg;C, asumsi internal panel 45 &deg;C).</li>
+    <li>Verifikasi konstruksi (1–8): kekuatan bahan, IP, jarak udara, jarak rambat, proteksi kejut, penggabungan komponen, sirkit internal, terminal luar</li>
+    <li>Verifikasi kinerja (9–13): dielektrik, kenaikan suhu, ketahanan hubung singkat, EMC, operasi mekanis</li>
+    <li>Kesesuaian metode uji: pengujian laboratorium vs perbandingan desain vs penilaian perhitungan</li>
+    <li>Pemeriksaan bukti laporan tipe untuk panel proyek strategis</li>
+    <li>Sumber: IEC 61439-1:2020 klausul 10 dan Tabel D.1</li>
   </ul>
-  <h4>Definisi &amp; notasi</h4><p>u_k = impedansi hubung singkat transformator (%); I_k'' = arus hubung singkat simetris awal di titik busbar MDP (kA).</p>
-  <h4>Rumus &amp; prosedur</h4><p>Langkah penyusunan basis desain: (1) hitung arus sekunder trafo, (2) tetapkan arus rencana dan margin ekspansi, (3) terapkan RDF pada beban campuran lantai, (4) rekam parameter I_k'', R/X, suhu ambien, dan batas tanpa panel PLC sebagai dokumen Design Basis.</p>
-  <h4>Contoh &amp; latihan</h4><p>Contoh: Dengan rasio R/X = 0,25 dan I_k'' = 35 kA, faktor puncak &kappa; = 1,02 + 0,98 e^(&minus;0,75) &approx; 1,483 sehingga i_p = 1,483 &times; 1,4142 &times; 35 kA &approx; 73,4 kA (verifikasi terhadap nilai i_p maksimum desain proyek). Latihan: Ulangi perhitungan arus nominal sekunder trafo dan faktor &kappa; jika gedung menggunakan trafo 1250 kVA dengan R/X = 0,20.</p>
-  <h4>Batas Cakupan</h4><p>Tidak membahas perancangan sisi tegangan menengah 20 kV maupun ruang kontrol genset PLC.</p>
-  <h4>Keterkaitan</h4><p>Menyatukan seluruh materi Bab 1–3 menjadi basis data numerik tunggal untuk Subbab 20.B–20.E. Sumber: IEC 61439-2:2020; IEC 60947-2:2024; DIN 43671; IEC 60865-1:2011.</p>
-  <h4>Kesalahan umum</h4><p>Langsung menggambar ukuran busbar dan breaker tanpa menuliskan dokumen basis desain (Design Basis) terlebih dahulu.</p>
+  <h4>Definisi &amp; notasi</h4>
+  <p>Design verification ialah pembuktian bahwa sebuah rancangan sistem rakitan memenuhi syarat standar IEC 61439 sebelum unit dirakit untuk pelanggan.</p>
+  <h4>Rumus &amp; prosedur</h4>
+  <p>Buat lembar audit 13 baris yang memetakan setiap klausul ke nomor dokumen bukti (sertifikat uji tipe OM, lembar kalkulasi IEC TR 60890, atau gambar inspeksi mekanis). Jangan menerima panel utama MDP tanpa kejelasan status kesepuluh hingga tiga belas verifikasi ini.</p>
+  <h4>Contoh &amp; latihan</h4>
+  <p>Contoh: Pada verifikasi desain kenaikan suhu (poin 10), sebuah panel 800 A tanpa uji laboratorium langsung dapat diverifikasi dengan metode perhitungan IEC TR 60890 hanya jika syarat batasnya terpenuhi. Sebaliknya, MDP 3.200 A tidak dapat mengandalkan rumus TR 60890 semata dan wajib mengacu pada uji tipe/perbandingan desain teruji OM. Latihan: Kelompokkan item 'IP rating' dan 'EMC' ke dalam kategori konstruksi atau kinerja.</p>
+  <h4>Batas Cakupan</h4>
+  <p>Prosedur pengujian sertifikasi laboratorium akreditasi pihak ketiga tidak diuraikan langkah demi langkah.</p>
+  <h4>Keterkaitan</h4>
+  <p>Mengikat seluruh bab teknis (Bab 2–18) ke dalam satu daftar kendali mutu formal.</p>
+  <h4>Kesalahan umum</h4>
+  <p>Menganggap pengujian rutin singkat di bengkel perakitan sudah menggantikan seluruh kewajiban verifikasi desain IEC 61439-1.</p>
   </details>
-  <details>
-  <summary><h3>B. Pemilihan ACB Incomer, MCCB Feeder, dan Koordinasi Selektivitas</h3></summary>
-  <p><strong>Catatan:</strong> Menerapkan prinsip IEC 60947-2 dan diskriminasi proteksi pada studi kasus 1600 A.</p>
-  <p><strong>Brief:</strong></p>
-  <h4>Tujuan</h4><p>Pembaca mampu memilih spesifikasi ACB incomer, MCCB feeder utama, serta memverifikasi rasio I_cu/I_cs dan selektivitas waktunya.</p>
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Incomer PLN dan Genset: ACB 1600 A, 4-pole, Withdrawable, Kategori B, U_e = 690 V, I_cu = I_cs = 50 kA, I_cw = 50 kA (1 s), unit trip elektronik LSI/LSIG.</li>
-    <li>Interlock PLN-Genset: kombinasi interlock mekanis dan elektrik agar kedua sumber tidak terhubung paralel.</li>
-    <li>Feeder chiller: MCCB 400 AF/350 AT, I_cu = 50 kA, I_cs = 100% I_cu, unit trip elektronik.</li>
-    <li>Feeder SDP lantai: MCCB 250 AF/225 AT, I_cu = 36 kA (terverifikasi &ge; I_k'' lokal atau memakai tabel koordinasi resmi), I_cs = 75%–100%.</li>
-    <li>Koordinasi selektivitas waktu: ACB incomer disetel t_sd = 0,2 s sehingga MCCB feeder hilir memutus gangguan cabang terlebih dahulu.</li>
-  </ul>
-  <h4>Definisi &amp; notasi</h4><p>LSI = Long-time, Short-time, Instantaneous; Withdrawable = tipe draw-out ber-cradle.</p>
-  <h4>Rumus &amp; prosedur</h4><p>Prosedur audit pilihan pemutus: (1) pastikan I_cu dan I_cs &ge; 35 kA pada seluruh perangkat utama MDP, (2) periksa t_sd incomer jauh di bawah batas I_cw = 1 s, (3) verifikasi kesesuaian kapasitas MCCB dengan KHA kabel feeder masing-masing.</p>
-  <h4>Contoh &amp; latihan</h4><p>Contoh: Gangguan hubung singkat 18 kA terjadi pada feeder SDP lantai 3; MCCB 250 A memutus dalam waktu &lt; 25 ms sementara ACB 1600 A menahan selama 200 ms tanpa trip sehingga 3 lantai lain dan chiller tetap menyala normal. Latihan: Tentukan ukuran MCCB dan kebutuhan I_cs untuk feeder pompa kebakaran darurat (fire pump) pada MDP yang sama.</p>
-  <h4>Batas Cakupan</h4><p>Tidak membahas setelan proteksi khusus motor pompa kebakaran menurut standar terpisah NFPA 20.</p>
-  <h4>Keterkaitan</h4><p>Menerapkan Bab 10, 11, dan 12 secara terpadu pada data kasus Subbab 20.A. Sumber: IEC 61439-2:2020; IEC 60947-2:2024; DIN 43671; IEC 60865-1:2011.</p>
-  <h4>Kesalahan umum</h4><p>Memilih MCCB feeder 250 A berkapasitas 25 kA langsung di busbar MDP 35 kA tanpa bukti uji cascading pabrikan.</p>
-  </details>
-  <details>
-  <summary><h3>C. Sizing Busbar Cu Utama, Uji Dinamik IEC 60865-1, dan Jarak Aman</h3></summary>
-  <p><strong>Catatan:</strong> Memvalidasi ukuran fisik busbar utama terhadap arus kontinu, hubung singkat, dan jarak isolasi.</p>
-  <p><strong>Brief:</strong></p>
-  <h4>Tujuan</h4><p>Pembaca mampu menghitung ukuran batang busbar E-Cu 1600 A terkoreksi suhu, memeriksa kepadatan arus, tegangan lentur singkat, serta clearance/creepage.</p>
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pemilihan awal E-Cu untuk 1600 A pada suhu internal panel 45 &deg;C: kandidat 2&times;(80&times;10) mm paralel per fasa (A = 1600 mm&sup2;, kepadatan arus nominal J = 1,0 A/mm&sup2;).</li>
-    <li>Pemasangan vertikal edge-to-edge dengan celah udara 10 mm antar-batang paralel untuk konveksi maksimal dan penurunan efek kedekatan.</li>
-    <li>Ukuran busbar netral (N) penuh 2&times;(80&times;10) mm (antisipasi beban harmonik lampu LED/komputer kantor) dan busbar PE 1&times;(50&times;5) mm atau sesuai perhitungan termal.</li>
-    <li>Pemeriksaan jarak bebas udara (clearance) &ge; 8,0 mm (untuk U_imp = 8 kV, praktik desain dijaga &ge; 15 mm–25 mm) dan creepage &ge; 12,5 mm (U_i = 800 V, derajat polusi 3).</li>
-    <li>Verifikasi gaya hubung singkat i_p &approx; 73,4 kA (a_m = 0,15 m, F_m &approx; 6226 N/m) dan pemilihan spasi isolator penyangga tiap 0,4–0,5 m.</li>
-  </ul>
-  <h4>Definisi &amp; notasi</h4><p>A_total = 1600 mm&sup2; per fasa (2 batang 80&times;10 mm); F_m = gaya puncak per meter (N/m).</p>
-  <h4>Rumus &amp; prosedur</h4><p>Prosedur verifikasi terpadu: (1) pastikan kepadatan arus 1,0 A/mm&sup2; berada di bawah batas atas acuan panel tertutup (1,2–1,8 A/mm&sup2;) sehingga memiliki margin termal yang sangat aman, (2) hitung gaya puncak F_m = 2&times;10&minus;&sup7; &middot; 0,866 &middot; (73.400)&sup2; / 0,15 &approx; 6226 N/m, (3) pastikan jarak isolator 0,45 m menghasilkan gaya tumpuan &approx; 3082 N (di bawah kuat kantilever isolator 6–8 kN), (4) cek kenaikan suhu adiabatik hubung singkat.</p>
-  <h4>Contoh &amp; latihan</h4><p>Contoh: Pada I_k'' = 35 kA selama t_fault = 0,5 s (A = 1,6&times;10&minus;&sup3; m&sup2;), kenaikan suhu adiabatik &Delta;T_sc = [2,16&times;10&minus;&sup8; &times; (35.000)&sup2; &times; 0,5] / [(1,6&times;10&minus;&sup3;)&sup2; &times; 8900 &times; 385] &approx; 1,5 &deg;C — sangat aman secara termal terhadap gangguan singkat. Latihan: Evaluasi ulang jarak isolator jika arus hubung singkat naik dari 35 kA menjadi 50 kA.</p>
-  <h4>Batas Cakupan</h4><p>Tidak mencakup simulasi FEA elektromagnetik tiga dimensi untuk ujung belokan busbar.</p>
-  <h4>Keterkaitan</h4><p>Menerapkan secara langsung seluruh rumus dari Bab 5, 6, 7, 8, dan 9. Sumber: IEC 61439-2:2020; IEC 60947-2:2024; DIN 43671; IEC 60865-1:2011.</p>
-  <h4>Kesalahan umum</h4><p>Melupakan pemeriksaan spacer antar-dua batang 80&times;10 mm sejajar dalam satu fasa pada bentang sepanjang 2 meter.</p>
-  </details>
-  <details>
-  <summary><h3>D. Penetapan Form 3b, IP42/IK08, Pewarnaan Fasa PUIL 2020, dan Termal</h3></summary>
-  <p><strong>Catatan:</strong> Menyelesaikan spesifikasi konstruksi fisik, pelindung lingkungan, identifikasi warna, dan termal.</p>
-  <p><strong>Brief:</strong></p>
-  <h4>Tujuan</h4><p>Pembaca mampu merangkum keputusan kelas pemisahan internal, kode IP/IK, kode warna konduktor, serta strategi pendinginan ruang MDP 1600 A.</p>
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Form pemisahan internal: Form 3b (busbar dipisahkan dari unit fungsional, tiap unit terpisah satu sama lain, terminal dipisahkan dari busbar) dengan perlindungan internal IPXXB.</li>
-    <li>Derajat proteksi luar: IP42 (terlindung benda padat &ge; 1,0 mm dan tetesan air miring 15&deg;) untuk ruang listrik indoor bersih, serta ketahanan benturan IK08.</li>
-    <li>Pewarnaan fasa sesuai PUIL 2020 (SNI IEC 0225-5-52:2020): cokelat (L1/R), hitam (L2/S), abu-abu (L3/T), biru (N), dan hijau-kuning (PE) dilengkapi legenda tertulis.</li>
-    <li>Integrasi proteksi surja SPD Tipe 1+2 di kolom incoming, CT metering 1600/5 A kelas 0,5 + shorting block, dan heater anti-kondensasi 100 W/kolom berhigrostat.</li>
-    <li>Verifikasi kenaikan suhu wajib mengacu bukti uji desain/derivasi OM (karena arus 1600 A pada batas atas kalkulasi analitis dengan partisi Form 3b).</li>
-  </ul>
-  <h4>Definisi &amp; notasi</h4><p>Form 3b = standar pemisahan internal menengah-tinggi untuk LVMDP gedung komersial; IP42/IK08 = proteksi standar ruang panel indoor.</p>
-  <h4>Rumus &amp; prosedur</h4><p>Prosedur finalisasi spesifikasi: (1) pastikan partisi Form 3b diselaraskan dengan disipasi panas ACB dan MCCB, (2) periksa laju ventilasi udara bila memakai fan-filter (jaga IP efektif sesuai lokasi), (3) verifikasi seluruh legenda warna tercantum di pintu dalam dan SLD.</p>
-  <h4>Contoh &amp; latihan</h4><p>Contoh: Setiap kubikel diberi pelat baja 2,0 mm rangka dan 1,5 mm pintu, finishing RAL 7035, serta label peringatan 'AWAS TEGANGAN 400 V — RISIKO BUSUR API — SUMBER GANDA PLN &amp; GENSET'. Latihan: Jelaskan perubahan spesifikasi IP, IK, dan pendinginan bila MDP yang sama harus dipindahkan ke lokasi semi-outdoor dekat area parkir.</p>
-  <h4>Batas Cakupan</h4><p>Tidak memasukkan rancangan perangkat keras otomasi atau pemrograman kontrol gedung berbasis PLC.</p>
-  <h4>Keterkaitan</h4><p>Menyatukan standar Bab 4, 13, 14, 15, 16, 17, dan 18 pada satu dokumen spesifikasi utuh. Sumber: IEC 61439-2:2020; IEC 60947-2:2024; DIN 43671; IEC 60865-1:2011.</p>
-  <h4>Kesalahan umum</h4><p>Menentukan IP65 rapat untuk MDP 1600 A di ruang ber-AC tanpa AC panel tertutup sehingga suhu dalam melonjak melampaui batas terminal.</p>
-  </details>
-  <details>
-  <summary><h3>E. Daftar Periksa Audit Mutu Gambar Produksi Sebelum Fabrikasi</h3></summary>
-  <p><strong>Catatan:</strong> Menjalankan tinjauan rekayasa akhir untuk mencegah kesalahan mahal saat pemotongan pelat.</p>
-  <p><strong>Brief:</strong></p>
-  <h4>Tujuan</h4><p>Pembaca mampu mengaudit satu set gambar konstruksi MDP/SDP (SLD, layout mekanis, detail busbar, daftar material) sebelum memberi persetujuan fabrikasi (IFA/IFC).</p>
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pemeriksaan konsistensi 1-ke-1 antara SLD, jadwal beban, bill of materials (BOM), dan label nameplate.</li>
-    <li>Audit kecukupan dimensi ruang tekuk kabel, tinggi ergonomi tuas breaker, dan posisi gland plate.</li>
-    <li>Verifikasi seluruh penampang busbar, orientasi vertikal, jarak span isolator, nilai torsi, dan warna selongsong PUIL 2020.</li>
-    <li>Audit pemenuhan batas cakupan (bebas komponen PLC tak terkait) serta kelengkapan interlock mekanis/elektrik.</li>
-    <li>Persetujuan tertulis Issued For Construction (IFC) lengkap dengan tanda tangan perancang dan daftar periksa rencana FAT.</li>
-  </ul>
-  <h4>Definisi &amp; notasi</h4><p>IFA = Issued For Approval; IFC = Issued For Construction; BOM = Bill of Materials.</p>
-  <h4>Rumus &amp; prosedur</h4><p>Prosedur audit akhir 5-gerbang: (1) validasi kelistrikan (arus, I_cu/I_cs, selektivitas), (2) validasi busbar (ukuran, paralel, IEC 60865-1, clearance/creepage), (3) validasi mekanis (Form, IP/IK, ruang kabel, grounding), (4) validasi termal &amp; K3 (rugi panas, IPXXB, label arc flash), (5) validasi dokumentasi (as-built siap, checklist FAT/SAT terlampir).</p>
-  <h4>Contoh &amp; latihan</h4><p>Contoh: Pada tahap IFA, auditor menemukan bahwa gambar mekanis meletakkan kabel kontrol di samping busbar tanpa sekat duct dan warna fasa pada legenda masih menulis merah-kuning-hitam; status ditahan hingga diperbaiki ke standar PUIL 2020 sebelum naik cetak IFC. Latihan: Susun tabel tanda tangan persetujuan gambar 4 kolom (Butir Audit, Standar Acuan, Status Lulus/Perbaiki, Catatan).</p>
-  <h4>Batas Cakupan</h4><p>Tidak membahas manajemen penjadwalan proyek (Gantt chart) maupun penganggaran tenaga kerja bengkel.</p>
-  <h4>Keterkaitan</h4><p>Menutup keseluruhan rancangan studi kasus Bab 20 dan menjadi gerbang mutu praktis menuju fabrikasi dan pengujian Bab 19. Sumber: IEC 61439-2:2020; IEC 60947-2:2024; DIN 43671; IEC 60865-1:2011.</p>
-  <h4>Kesalahan umum</h4><p>Menyetujui gambar IFC secara terburu-buru tanpa memeriksa kecocokan antara lebar kabinet di gambar arsitek dengan dimensi aktual ACB withdrawable.</p>
-  </details>
-</details>
 
-<details>
-<summary><h2>Daftar Pustaka dan Standar Acuan Primer</h2></summary>
-<p>Seluruh spesifikasi, persamaan, batas toleransi, dan prosedur desain pada Blueprint Buku 14 ini mengacu pada standar internasional, standar nasional Indonesia, serta referensi teknis primer berikut:</p>
-<ol>
-  <li><strong>IEC 61439-1:2020 (Edition 3.0)</strong> — <em>Low-voltage switchgear and controlgear assemblies — Part 1: General rules</em>. International Electrotechnical Commission.</li>
-  <li><strong>IEC 61439-2:2020 (Edition 3.0)</strong> — <em>Low-voltage switchgear and controlgear assemblies — Part 2: Power switchgear and controlgear assemblies</em>. International Electrotechnical Commission.</li>
-  <li><strong>IEC 60947-2:2024</strong> — <em>Low-voltage switchgear and controlgear — Part 2: Circuit-breakers</em>. International Electrotechnical Commission.</li>
-  <li><strong>PUIL 2020 — SNI 0225:2020 &amp; SNI IEC 0225-5-52:2020</strong> — <em>Persyaratan Umum Instalasi Listrik 2020</em> (khususnya Bagian 5-52 Klausul 5210 tentang identifikasi konduktor dengan warna). Badan Standardisasi Nasional (BSN).</li>
-  <li><strong>IEC 60445:2017</strong> — <em>Basic and safety principles for man-machine interface, marking and identification — Identification of equipment terminals, conductor terminations and conductors</em>. International Electrotechnical Commission.</li>
-  <li><strong>DIN 43671</strong> — <em>Busbars of copper; design for continuous current</em> &amp; <strong>DIN 43670</strong> — <em>Busbars of aluminium; design for continuous current</em>. Deutsches Institut f&uuml;r Normung (dirujuk pula dalam dokumentasi teknis Rittal Ri4Power / E-Cu F30).</li>
-  <li><strong>IEC 60865-1:2011 (Edition 3.0)</strong> — <em>Short-circuit currents — Calculation of effects — Part 1: Definitions and calculation methods</em>. International Electrotechnical Commission.</li>
-  <li><strong>IEC 60909-0</strong> — <em>Short-circuit currents in three-phase a.c. systems — Part 0: Calculation of currents</em>. International Electrotechnical Commission.</li>
-  <li><strong>IEC 60529:1989+AMD1:1999+AMD2:2013 CSV</strong> — <em>Degrees of protection provided by enclosures (IP Code)</em>. International Electrotechnical Commission.</li>
-  <li><strong>IEC 62262:2002+AMD1:2021 CSV</strong> — <em>Degrees of protection provided by enclosures for electrical equipment against external mechanical impacts (IK code)</em>. International Electrotechnical Commission.</li>
-  <li><strong>IEC TS 61641:2026</strong> — <em>Enclosed low-voltage switchgear and controlgear assemblies — Guide for testing under conditions of arcing due to internal fault</em> (menggantikan IEC TR 61641:2014 dan IEC TS 63107:2020). International Electrotechnical Commission.</li>
-  <li><strong>IEC 61643-11</strong> — <em>Low-voltage surge protective devices — Part 11: Surge protective devices connected to low-voltage power systems — Requirements and test methods</em>. International Electrotechnical Commission.</li>
-  <li><strong>IEC 60890</strong> — <em>A method of temperature-rise verification of low-voltage switchgear and controlgear assemblies by calculation</em>. International Electrotechnical Commission.</li>
-  <li><strong>IEC 60664-1</strong> — <em>Insulation coordination for equipment within low-voltage systems — Part 1: Principles, requirements and tests</em>. International Electrotechnical Commission.</li>
-  <li><strong>Schneider Electric</strong> — <em>Electrical Installation Guide</em> &amp; panduan teknis clearance/creepage serta selektivitas kategori A/B IEC 60947-2.</li>
-</ol>
+  <details>
+  <summary><h3>B. Pengujian rutin pabrik: inspeksi mekanis, uji dielektrik, dan resistansi isolasi</h3></summary>
+  <p><strong>Catatan:</strong> Factory Acceptance Test (FAT) wajib bagi setiap satu unit panel yang keluar dari bengkel perakitan.</p>
+  <p><strong>Brief:</strong></p>
+  <h4>Tujuan</h4>
+  <p>Mampu menyusun protokol uji rutin (routine verification) mencakup cek visual, uji insulasi (Megger), dan uji tegangan tinggi frekuensi daya.</p>
+  <h4>Poin bahasan</h4>
+  <ul>
+    <li>Inspeksi visual: kesesuaian GA/SLD, torsi baut, warna kabel, label, kebersihan sisa potongan tembaga</li>
+    <li>Uji resistansi isolasi (Insulation Resistance/IR) memakai megohmmeter 500 V atau 1.000 V DC (target > 1 MΩ, lazim >> 100 MΩ)</li>
+    <li>Uji dielektrik frekuensi daya (Hi-Pot 50 Hz) sesuai tabel nilai Ui selama 1 detik pada uji rutin (atau 1 menit tipe)</li>
+    <li>Pelepasan wajib perangkat elektronik sensitif (meter, SPD, relay) sebelum uji tegangan tinggi</li>
+    <li>Sumber: IEC 61439-1:2020 klausul 11</li>
+  </ul>
+  <h4>Definisi &amp; notasi</h4>
+  <p>Routine verification ialah pengujian non-destruktif wajib 100% pada setiap panel jadi oleh Assembly Manufacturer untuk mendeteksi cacat bahan dan kesalahan perakitan.</p>
+  <h4>Rumus &amp; prosedur</h4>
+  <p>Lakukan berurutan: (1) pembersihan debu/serpihan logam, (2) verifikasi visual dan pengawatan, (3) lepas konektor SPD dan modul meter sensitif, (4) ukur resistansi isolasi L1–L2, L2–L3, L3–L1, dan fasa–PE/N, (5) jalankan uji dielektrik tegangan tinggi singkat bila disyaratkan, lalu (6) sambungkan kembali semua perangkat.</p>
+  <h4>Contoh &amp; latihan</h4>
+  <p>Contoh: Pada FAT sebuah SDP baru (Ue = 400 V, Ui = 690 V), pengukuran IR awal L1–PE dengan 1.000 V DC hanya membaca 0,08 MΩ. Pemeriksaan teliti menemukan serbuk geram sisa pengeboran pelat gland menempel di kaki isolator busbar. Setelah dibersihkan vakum, pembacaan IR melonjak menjadi > 500 MΩ. Latihan: Sebutkan akibat bila pengujian Hi-Pot dilakukan tanpa mencabut modul SPD terlebih dahulu.</p>
+  <h4>Batas Cakupan</h4>
+  <p>Uji injeksi arus primer penuh 100% kapasitas di bengkel tidak diwajibkan sebagai uji rutin standar.</p>
+  <h4>Keterkaitan</h4>
+  <p>Melanjutkan cek kelengkapan fisik dari Bab 16 dan Bab 18.</p>
+  <h4>Kesalahan umum</h4>
+  <p>Membiarkan potongan serabut tembaga atau mur jatuh di dasar panel setelah uji FAT selesai.</p>
+  </details>
+
+  <details>
+  <summary><h3>C. Pengujian kontinuitas sirkuit proteksi PE dan verifikasi fungsi trip unit</h3></summary>
+  <p><strong>Catatan:</strong> Memastikan seluruh bagian logam terbuka terbumikan aman dan mekanisme proteksi bekerja sesuai rancangan.</p>
+  <p><strong>Brief:</strong></p>
+  <h4>Tujuan</h4>
+  <p>Mampu melaksanakan uji kontinuitas PE, uji mekanis engsel/laci ACB, dan simulasi trip fungsional koil kontrol.</p>
+  <h4>Poin bahasan</h4>
+  <ul>
+    <li>Pengukuran kontinuitas PE dari titik paling jauh (pintu, panel bawah) ke busbar PE utama</li>
+    <li>Pengujian operasi mekanis buka-tutup ACB/MCCB minimal 5 siklus lancar tanpa macet</li>
+    <li>Uji fungsi tombol Trip/Test pada RCD, koil shunt trip (MX), UVR (MN), dan interlock ATS</li>
+    <li>Verifikasi setelan dial unit trip (Ir, Isd, tsd, Ii) sesuai lembar studi koordinasi</li>
+    <li>Sumber: IEC 61439-1:2020 klausul 11.4 dan 11.7–11.8</li>
+  </ul>
+  <h4>Definisi &amp; notasi</h4>
+  <p>Uji kontinuitas proteksi memverifikasi bahwa jalur pengaman dari rangka atau pintu menuju terminal PE memiliki resistansi sangat rendah (praktis < 0,1 Ω).</p>
+  <h4>Rumus &amp; prosedur</h4>
+  <p>Gunakan micro-ohmmeter atau alat uji kontinuitas khusus dengan arus uji memadai. Catat nilai resistansi tiap titik pintu dan rangka. Simulasikan sinyal interlock PLN–Genset–Coupler untuk membuktikan dua sumber tak sinkron tidak pernah bisa ditutup bersamaan.</p>
+  <h4>Contoh &amp; latihan</h4>
+  <p>Contoh: Selama komisioning MDP dual-feeder, teknisi menguji kondisi PLN menyala lalu mencoba menekan tombol penutup ACB Genset secara manual. Interlock mekanis dan elektris menolak perintah tersebut. Ketika tombol Emergency Stop ditekan, koil MX langsung membuka ACB dalam < 50 ms. Latihan: Susun skenario uji fungsi ZSI menggunakan tombol test/injeksi pada unit trip.</p>
+  <h4>Batas Cakupan</h4>
+  <p>Pengujian kalibrasi kurva waktu-arus injeksi primer penuh (primary injection) biasanya dijadwalkan terpisah untuk proyek kritis.</p>
+  <h4>Keterkaitan</h4>
+  <p>Menutup verifikasi mekanis-elektrikal Bab 11, 12, dan 18.</p>
+  <h4>Kesalahan umum</h4>
+  <p>Meluluskan komisioning panel tanpa memverifikasi ulang apakah posisi setelan tombol Ir/Isd di breaker sudah diubah dari posisi bawaan pabrik.</p>
+  </details>
+
+  <details>
+  <summary><h3>D. Inspeksi termografi inframerah awal (baseline) pada kondisi beban operasi</h3></summary>
+  <p><strong>Catatan:</strong> Mencatat profil suhu awal sambungan busbar dan terminal breaker sesudah panel berbeban nyata di lokasi.</p>
+  <p><strong>Brief:</strong></p>
+  <h4>Tujuan</h4>
+  <p>Mampu melaksanakan pemindaian termografi inframerah awal (baseline) dan menafsirkan selisih suhu ΔT antar-fasa.</p>
+  <h4>Poin bahasan</h4>
+  <ul>
+    <li>Waktu pemindaian ideal: minimal 1–2 jam setelah panel berbeban stabil (≥ 40–60% beban desain)</li>
+    <li>Pengaturan emisivitas kamera termal sesuai permukaan (0,90–0,95 untuk cat/baut gelap vs rendah pada tembaga mengilap)</li>
+    <li>Kriteria evaluasi selisih suhu ΔT antar-fasa sejenis (misal < 5 K normal, 5–15 K pantau, > 15–30 K perbaiki segera)</li>
+    <li>Fokus titik kritis: lug kabel masuk-keluar, sambungan tumpang tindih busbar, dan rahang ACB</li>
+    <li>Sumber: NETA MTS / ISO 18434-1 praktik termografi listrik</li>
+  </ul>
+  <h4>Definisi &amp; notasi</h4>
+  <p>Baseline thermography ialah rekaman citra panas perdana pada kondisi sehat yang dipakai sebagai pembanding utama untuk inspeksi berkala tahun-tahun mendatang.</p>
+  <h4>Rumus &amp; prosedur</h4>
+  <p>Lakukan pemindaian saat pintu dalam/partisi dibuka aman dengan APD memadai atau lewat jendela inspeksi inframerah (IR window) yang terpasang di pintu MDP. Catat arus beban aktual tiap fasa saat gambar diambil agar ΔT dapat dievaluasi secara proporsional.</p>
+  <h4>Contoh &amp; latihan</h4>
+  <p>Contoh: Pada pemindaian baseline MDP berbeban 65%, dua sambungan busbar fasa L1 dan L2 menunjukkan suhu 52 °C dan 53 °C, sementara fasa L3 menyentuh 79 °C (ΔT = 26 K!). Pemeriksaan ulang setelah pemadaman menemukan satu ring baut L3 tidak terpasang rata dan torsinya hanya 18 N·m (bukan 45 N·m). Latihan: Mengapa memotret tembaga telanjang mengilap dengan setelan emisivitas 0,95 menghasilkan bacaan suhu jauh di bawah suhu sebenarnya?</p>
+  <h4>Batas Cakupan</h4>
+  <p>Kualifikasi sertifikasi operator kamera termal Level I/II tidak termasuk lingkup buku.</p>
+  <h4>Keterkaitan</h4>
+  <p>Mengonfirmasi efektivitas pengencangan torsi Bab 8 dan pendinginan Bab 15 pada kondisi lapangan.</p>
+  <h4>Kesalahan umum</h4>
+  <p>Mengambil foto termografi ketika panel baru dinyalakan tanpa beban (arus 0 A) sehingga titik sambungan kendur sama sekali tidak tampak.</p>
+  </details>
+
+  <details>
+  <summary><h3>E. Dokumentasi serah terima: gambar as-built, laporan torsi, dan jadwal pemeliharaan</h3></summary>
+  <p><strong>Catatan:</strong> Menghimpun paket arsip hidup (as-built dossier) sebagai panduan operasi selama siklus hidup panel.</p>
+  <p><strong>Brief:</strong></p>
+  <h4>Tujuan</h4>
+  <p>Mampu menyusun daftar dokumen wajib serah terima dan rencana jadwal pemeliharaan preventif tahunan.</p>
+  <h4>Poin bahasan</h4>
+  <ul>
+    <li>Paket as-built: SLD final, gambar GA, skematik kontrol, dan jadwal beban terverifikasi</li>
+    <li>Bukti mutu: laporan FAT, sertifikat uji tipe OM, berita acara torsi baut, dan hasil Megger/termografi</li>
+    <li>Buku manual komponen utama (ACB, MCCB, power meter, SPD, kipas/AC)</li>
+    <li>Jadwal pemeliharaan preventif: pembersihan vakum, cek visual label, re-check torsi aluminium, termografi tahunan</li>
+    <li>Sumber: IEC 61439-1:2020 klausul 6 dan praktik commissioning gedung</li>
+  </ul>
+  <h4>Definisi &amp; notasi</h4>
+  <p>As-built dossier ialah kumpulan dokumentasi final yang mencerminkan kondisi fisik sebenarnya di lapangan termasuk seluruh perubahan selama instalasi dan komisioning.</p>
+  <h4>Rumus &amp; prosedur</h4>
+  <p>Simpan satu salinan cetak laminasi di kantong dokumen pintu panel (minimal SLD dan direktori beban) serta arsip digital lengkap (PDF/CAD) di bagian fasilitas gedung. Tetapkan interval pemeliharaan preventif 6–12 bulan berdasarkan kondisi debu dan kelembapan lingkungan.</p>
+  <h4>Contoh &amp; latihan</h4>
+  <p>Contoh: Sebelum serah terima MDP mal, kontraktor melampirkan berita acara torsi bertanda tangan untuk 120 baut busbar, file hasil termografi baseline, laporan uji dielektrik, dan manual setting LSIG untuk tiap ACB. Lima tahun kemudian saat ada penambahan tenant baru, tim fasilitas dapat mengevaluasi sisa kapasitas tanpa membongkar ulang panel. Latihan: Sebutkan empat dokumen minimal yang harus selalu tersedia di dekat MDP utama gedung.</p>
+  <h4>Batas Cakupan</h4>
+  <p>Manajemen kontrak garansi pemeliharaan dan pengadaan suku cadang berjangka panjang di luar cakupan buku teknis.</p>
+  <h4>Keterkaitan</h4>
+  <p>Menutup seluruh rangkaian 19 bab pembangunan blueprint Panel Listrik dan Busbar secara tuntas.</p>
+  <h4>Kesalahan umum</h4>
+  <p>Menyerahkan gambar desain tender awal sebagai 'as-built' padahal tata letak kabel, rasio CT, dan kapasitas beberapa MCCB sudah berubah di lapangan.</p>
+  </details>
 </details>
