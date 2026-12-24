@@ -94,7 +94,7 @@
 <h4>Poin bahasan</h4><p>Dari hasil relasi Maxwell (Buku 63), untuk gas ideal <strong><code>du = c_v(T) dT</code></strong> dan <strong><code>dh = c_p(T) dT</code></strong>. Artinya, untuk perubahan suhu sama, <code>Δu</code> gas ideal identik entah prosesnya isokorik, isobarik, atau politropik!</p>
 <h4>Definisi &amp; notasi</h4><p><code>Δu = ∫ c_v(T) dT ≈ c_v,avg ΔT</code>; <code>Δh = ∫ c_p(T) dT ≈ c_p,avg ΔT</code> (Cengel et al., 2019).</p>
 <h4>Rumus &amp; prosedur</h4><p>1. Cek apakah <code>ΔT</code> kecil (<code>&lt; 200 K</code> → boleh <code>c_v, c_p</code> konstan). 2. Untuk <code>ΔT</code> besar, pakai <strong><code>c_avg</code></strong> pada suhu rata-rata <code>T_avg = (T_1 + T_2)/2</code> atau tabel gas ideal <code>u(T), h(T)</code>.</p>
-<h4>Contoh &amp; latihan</h4><p>Udara (<code>c_v ≈ 0,718</code>, <code>c_p ≈ 1,005 kJ/kg·K</code>) dipanaskan dari <code>300 K</code> ke <code>500 K</code> (<code>ΔT = 200 K</code>): <strong><code>Δu = 143,6 kJ/kg</code></strong> dan <strong><code>Δh = 201,0 kJ/kg</code></strong>—berlaku untuk <em>semua</em> lintasan proses! Latihan: hitung <code>Δu</code> dan <code>Δh</code> untuk <code>2 kg</code> udara pada <code>ΔT = 100 K</code>. Jawaban: <code>143,6 kJ</code> dan <code>201,0 kJ</code>.</p>
+<h4>Contoh &amp; latihan</h4><p>Udara (<code>c_v ≈ 0,718</code>, <code>c_p ≈ 1,005 kJ/kg·K</code>) dipanaskan dari <code>300 K</code> ke <code>500 K</code> (<code>ΔT = 200 K</code>): <strong><code>Δu = 143,6 kJ/kg</code></strong> dan <strong><code>Δh = 201,0 kJ/kg</code></strong>—berlaku untuk <em>semua</em> lintasan proses! Latihan: hitung <code>ΔU</code> dan <code>ΔH</code> untuk <code>2 kg</code> udara pada <code>ΔT = 100 K</code>. Jawaban: <code>143,6 kJ</code> dan <code>201,0 kJ</code>.</p>
 <h4>Batas Cakupan</h4><p>Khusus gas ideal; tidak berlaku untuk zat berubah fase.</p>
 <h4>Keterkaitan</h4><p>Fondasi hukum pertama seluruh proses Bab 4–8.</p>
 <h4>Kesalahan umum</h4><p>Hanya berani memakai <code>Δu = c_v ΔT</code> pada proses volume konstan.</p>
@@ -497,17 +497,17 @@
 <h4>Kesalahan umum</h4><p>Menggunakan nilai rasio suhu udara untuk memprediksi kompresor <code>CO_2</code> atau helium.</p>
 </details>
 <details>
-<summary><h3>F. Koreksi Kerja Isentropik pada Sistem Tertutup vs Aliran Terbuka</h3></summary>
-<p><strong>Catatan:</strong> Fokus bahasan: Membedakan secara tegas nilai kerja kompresi isentropik sistem tertutup (<code>c_v ΔT</code>) terhadap aliran terbuka (<code>c_p ΔT</code>).</p>
+<summary><h3>F. Representasi Proses Isentropik pada Diagram <code>h–s</code> (Mollier) Gas Ideal</h3></summary>
+<p><strong>Catatan:</strong> Fokus bahasan: Memvisualisasikan perbedaan penurunan entalpi isentropik vs aktual pada diagram <code>h–s</code> untuk gas ideal.</p>
 <p><strong>Brief:</strong></p>
-<h4>Tujuan</h4><p>Membedakan secara tegas nilai kerja kompresi isentropik sistem tertutup (<code>c_v ΔT</code>) terhadap aliran terbuka (<code>c_p ΔT</code>).</p>
-<h4>Poin bahasan</h4><p>Untuk rasio tekanan <code>P_2/P_1</code> yang sama, perbandingan kerja aliran terbuka terhadap kerja sistem tertutup bernilai persis sama dengan <strong><code>k = c_p / c_v</code></strong>, karena aliran terbuka harus menanggung kerja dorong <strong><code>Δ(Pv) = R ΔT</code></strong>!</p>
-<h4>Definisi &amp; notasi</h4><p><code>w_terbuka,s / w_tertutup,s = k = c_p / c_v</code> (Cengel et al., 2019).</p>
-<h4>Rumus &amp; prosedur</h4><p>1. Hitung <code>w_tertutup = c_v (T_2s − T_1)</code>. 2. Kalikan dengan <code>k</code> untuk memperoleh <code>w_terbuka = c_p (T_2s − T_1)</code>. 3. Verifikasi <code>w_terbuka − w_tertutup = R (T_2s − T_1)</code>.</p>
-<h4>Contoh &amp; latihan</h4><p>Pada udara (<code>k = 1,4</code>, <code>T_1 = 300 K</code>, <code>T_2s = 500 K</code>): kerja sistem tertutup <strong><code>w_tertutup = 0,718 × 200 = 143,6 kJ/kg</code></strong>, sedangkan kerja kompresor aliran terbuka <strong><code>w_terbuka = 1,005 × 200 = 201,0 kJ/kg</code></strong> (<code>201,0 / 143,6 = 1,40</code>!). Latihan: ke mana selisih <code>57,4 kJ/kg</code>? Jawaban: kerja aliran <code>R ΔT = 0,287 × 200 = 57,4 kJ/kg</code>.</p>
-<h4>Batas Cakupan</h4><p>Khusus proses isentropik gas ideal dengan kalor jenis konstan.</p>
-<h4>Keterkaitan</h4><p>Mencegah kesalahan klasik tertukar <code>c_v</code> dan <code>c_p</code> saat beralih ke Bab 13.</p>
-<h4>Kesalahan umum</h4><p>Menghitung daya kompresor udara pabrik memakai <code>c_v ΔT</code> alih-alih <code>c_p ΔT</code>.</p>
+<h4>Tujuan</h4><p>Memvisualisasikan perbedaan penurunan entalpi isentropik vs aktual pada diagram <code>h–s</code> untuk gas ideal.</p>
+<h4>Poin bahasan</h4><p>Pada diagram <code>h–s</code> gas ideal, garis isotermal merupakan <strong>garis horizontal</strong> (karena <code>h = h(T)</code>), proses isentropik adalah <strong>garis vertikal</strong> (<code>Δs = 0</code>), dan proses adiabatik aktual selalu bergeser ke <strong>kanan</strong> (<code>Δs &gt; 0</code>).</p>
+<h4>Definisi &amp; notasi</h4><p><code>(∂h/∂s)_P = T</code>; jarak vertikal <code>Δh</code> antara dua tekanan konstan membesar seiring naiknya <code>T</code> (Moran et al., 2018).</p>
+<h4>Rumus &amp; prosedur</h4><p>1. Tarik garis vertikal turun dari <code>(P_1, T_1)</code> ke <code>P_2</code> untuk menemukan <code>h_2s</code>. 2. Geser titik keluar aktual ke kanan sepanjang <code>P_2</code> menuju <code>h_2a &gt; h_2s</code>. 3. Baca rugi gesekan sebagai selisih tinggi vertikal <code>h_2a − h_2s</code>.</p>
+<h4>Contoh &amp; latihan</h4><p>Pada turbin gas (<code>T_1 = 1200 K</code>, <code>P_1 = 800 kPa</code>) ke <code>100 kPa</code> (<code>k = 1,35</code>): penurunan vertikal isentropik <strong><code>Δh_s = 1,10 × (1200 − 700,4) = 549,6 kJ/kg</code></strong>. Dengan <code>η_T = 0,85</code>, titik aktual keluar di <strong><code>h_2a</code></strong> yang <code>82,4 kJ/kg</code> lebih tinggi dari <code>h_2s</code> (<code>Δs = +0,113 kJ/kg·K</code>). Latihan: mengapa garis isobar menyebar ke kanan atas? Jawaban: karena kemiringannya sama dengan <code>T</code>.</p>
+<h4>Batas Cakupan</h4><p>Berlaku pada diagram <code>h–s</code> gas ideal bertekanan rendah-menengah.</p>
+<h4>Keterkaitan</h4><p>Menghubungkan Bab 7 ke analisis entropi Bab 11 dan turbin Bab 13.</p>
+<h4>Kesalahan umum</h4><p>Menggambar garis isotermal gas ideal miring seperti uap basah pada diagram <code>h–s</code>.</p>
 </details>
 </details>
 <details>
@@ -741,7 +741,7 @@
 <h4>Poin bahasan</h4><p>Pada proses isentropik (<code>Δs = 0</code>), suku <code>s°(T_2) − s°(T_1) = R ln(P_2/P_1)</code> melahirkan definisi tekanan relatif <strong><code>P_r = exp(s°/R)</code></strong> yang mempercepat perhitungan tabel udara.</p>
 <h4>Definisi &amp; notasi</h4><p><code>(P_2/P_1)_s = P_r2 / P_r1</code> dan <code>(v_2/v_1)_s = v_r2 / v_r1</code> (Cengel et al., 2019).</p>
 <h4>Rumus &amp; prosedur</h4><p>1. Baca <code>P_r1</code> pada <code>T_1</code>. 2. Hitung <code>P_r2 = P_r1 (P_2/P_1)</code>. 3. Interpolasikan <code>T_2</code> dari tabel udara.</p>
-<h4>Contoh &amp; latihan</h4><p>Kompresi isentropik udara <code>T_1 = 300 K</code> (<code>P_r1 = 1,386</code>) dengan rasio tekanan <code>r_p = 8</code>: <strong><code>P_r2 = 1,386 × 8 = 11,088</code></strong>, yang di tabel udara menghasilkan <code>T_2 ≈ 538 K</code> (versus <code>543 K</code> dengan <code>k = 1,4</code>). Latihan: kapan <code>P_r</code> tidak boleh dipakai? Jawaban: saat proses tidak isentropik.</p>
+<h4>Contoh &amp; latihan</h4><p>Ekspansi isentropik udara panas di silinder dari <code>T_1 = 1400 K</code> (<code>v_r1 = 5,42</code>) dengan rasio volume <code>r = 8</code>: <strong><code>v_r2 = 8 × 5,42 = 43,36</code></strong>, yang di tabel udara menghasilkan <strong><code>T_2 ≈ 690 K</code></strong> (lebih tinggi dari prediksi <code>k = 1,4</code> sebesar <code>610 K</code> karena <code>k</code> turun di suhu tinggi!). Latihan: kapan <code>P_r</code> tidak boleh dipakai? Jawaban: saat proses tidak isentropik.</p>
 <h4>Batas Cakupan</h4><p>Hanya berlaku untuk proses isentropik gas ideal.</p>
 <h4>Keterkaitan</h4><p>Menyiapkan penggunaan tabel udara Bab 14.</p>
 <h4>Kesalahan umum</h4><p>Memakai rasio <code>P_r2/P_r1</code> pada proses politropik atau adiabatik ireversibel.</p>
@@ -797,7 +797,7 @@
 <h4>Poin bahasan</h4><p>Pada kompresor aliran tunak, kerja spesifik sebanding dengan luas <code>∫ v dP</code>. Pendinginan gas ke suhu awal <code>T_1</code> di antara tahap mengecilkan volume spesifik <strong><code>v</code></strong>, sehingga total luas <strong><code>∫ v dP</code></strong> berkurang tajam.</p>
 <h4>Definisi &amp; notasi</h4><p><code>w_comp = ∫_1^2 v dP</code> (untuk proses internal reversibel) (Cengel et al., 2019).</p>
 <h4>Rumus &amp; prosedur</h4><p>1. Gambar jalur kompresi satu tahap pada <code>P-v</code>. 2. Sisipkan garis isobarik pendinginan ke kiri menuju kurva isotermal <code>T_1</code>. 3. Amati area yang terhemat.</p>
-<h4>Contoh &amp; latihan</h4><p>Kompresi udara <code>100 → 900 kPa</code> dari <code>300 K</code> (<code>k = 1,4</code>): satu tahap butuh <strong><code>w = 263,4 kJ/kg</code></strong>, sedangkan dua tahap dengan <em>intercooling</em> sempurna (<code>P_int = 300 kPa</code>) hanya butuh <strong><code>2 × 111,4 = 222,8 kJ/kg</code></strong> (hemat <code>15,4%</code>!). Latihan: kurva ideal apa yang menjadi batas minimum kerja kompresi? Jawaban: kompresi isotermal (<code>n = 1</code>).</p>
+<h4>Contoh &amp; latihan</h4><p>Kompresi udara <code>100 → 900 kPa</code> dari <code>300 K</code> (<code>k = 1,4</code>): satu tahap butuh <strong><code>w = 263,4 kJ/kg</code></strong>, sedangkan dua tahap dengan <em>intercooling</em> sempurna (<code>P_int = 300 kPa</code>) hanya butuh <strong><code>2 × 111,2 = 222,4 kJ/kg</code></strong> (hemat <code>15,4%</code>!). Latihan: kurva ideal apa yang menjadi batas minimum kerja kompresi? Jawaban: kompresi isotermal (<code>n = 1</code>).</p>
 <h4>Batas Cakupan</h4><p>Mengasumsikan <em>intercooler</em> bebas jatuh tekanan pada model dasar.</p>
 <h4>Keterkaitan</h4><p>Menerapkan proses politropik Bab 7–8 pada industri udara bertekanan.</p>
 <h4>Kesalahan umum</h4><p>Mengira pendinginan antar-tahap mengurangi laju aliran massa gas.</p>
@@ -823,7 +823,7 @@
 <h4>Poin bahasan</h4><p>Setelah tahap pertama menaikkan suhu udara ke <code>T_2</code>, <em>intercooler</em> isobarik membuang energi sebesar <strong><code>Q̇_ic = ṁ c_p (T_2 − T_1)</code></strong> ke air pendingin atau udara sekitar.</p>
 <h4>Definisi &amp; notasi</h4><p><code>Q̇_ic = ṁ c_p (T_2 − T_1)</code> (Borgnakke &amp; Sonntag, 2019).</p>
 <h4>Rumus &amp; prosedur</h4><p>1. Hitung <code>T_2</code> keluar tahap 1. 2. Gunakan <code>ΔT = T_2 − T_1</code>. 3. Kalikan dengan <code>ṁ c_p</code>.</p>
-<h4>Contoh &amp; latihan</h4><p>Jika <code>ṁ = 2 kg/s</code>, <code>T_1 = 300 K</code>, dan <code>T_2 = 410,6 K</code> (<code>P_int = 300 kPa</code>), beban kalor <em>intercooler</em> adalah <strong><code>Q̇_ic = 2 × 1,005 × 110,6 = 222,3 kW</code></strong>. Latihan: mengapa angka ini hampir sama dengan kerja kompresor <code>222,8 kW</code>? Jawaban: pada aliran tunak adiabatik, <code>w = c_p (T_2 − T_1)</code>.</p>
+<h4>Contoh &amp; latihan</h4><p>Jika <code>ṁ = 2 kg/s</code>, <code>T_1 = 300 K</code>, dan <code>T_2 = 410,6 K</code> (<code>P_int = 300 kPa</code>), beban kalor <em>intercooler</em> adalah <strong><code>Q̇_ic = 2 × 1,005 × 110,6 = 222,3 kW</code></strong>. Latihan: mengapa angka ini hampir sama dengan kerja kompresor <code>222,3 kW</code>? Jawaban: pada aliran tunak adiabatik, <code>w = c_p (T_2 − T_1)</code>.</p>
 <h4>Batas Cakupan</h4><p>Tidak membahas dimensi sirip atau <em>fouling factor</em> penukar panas.</p>
 <h4>Keterkaitan</h4><p>Menghubungkan proses isobarik Bab 5 ke kompresor bertahap.</p>
 <h4>Kesalahan umum</h4><p>Menggunakan <code>c_v</code> untuk menghitung beban kalor <em>intercooler</em> aliran terbuka.</p>
@@ -905,7 +905,7 @@
 <h4>Poin bahasan</h4><p>Kompresor memerlukan daya luar <strong><code>Ẇ_C</code></strong> untuk menaikkan tekanan gas. Rugi-rugi gesekan memaksa kerja aktual lebih besar daripada kerja isentropik, sehingga <strong><code>η_C = w_s / w_a</code></strong>.</p>
 <h4>Definisi &amp; notasi</h4><p><code>η_C = (T_2s − T_1) / (T_2a − T_1)</code> (Cengel et al., 2019).</p>
 <h4>Rumus &amp; prosedur</h4><p>1. Hitung <code>T_2s = T_1 (P_2/P_1)^((k−1)/k)</code>. 2. Hitung <code>T_2a = T_1 + (T_2s − T_1)/η_C</code>. 3. Hitung <code>Ẇ_C = ṁ c_p (T_2a − T_1)</code>.</p>
-<h4>Contoh &amp; latihan</h4><p>Udara (<code>k = 1,4</code>) <code>300 K, 100 kPa</code> dikompresi ke <code>1000 kPa</code> dengan <code>η_C = 0,85</code>: <code>T_2s = 300 × 10^0,2857 = 579,2 K</code>, sehingga <strong><code>T_2a = 300 + 279,2/0,85 = 628,5 K</code></strong>. Kerja aktual: <strong><code>330,1 kJ/kg</code></strong>. Latihan: berapa daya untuk <code>8 kg/s</code>? Jawaban: <code>2,64 MW</code>.</p>
+<h4>Contoh &amp; latihan</h4><p>Udara (<code>k = 1,4</code>) <code>300 K, 100 kPa</code> dikompresi ke <code>600 kPa</code> (<code>r_p = 6</code>) dengan <code>η_C = 0,82</code>: <code>T_2s = 300 × 6^0,2857 = 500,6 K</code>, sehingga <strong><code>T_2a = 300 + 200,6/0,82 = 544,6 K</code></strong>. Kerja aktual: <strong><code>245,8 kJ/kg</code></strong>. Latihan: berapa daya untuk <code>8 kg/s</code>? Jawaban: <code>1,97 MW</code>.</p>
 <h4>Batas Cakupan</h4><p>Asumsi kompresor adiabatik; pendinginan <em>intercooler</em> ada di Bab 12.</p>
 <h4>Keterkaitan</h4><p>Pasangan langsung dengan turbin Bab 13/C pada mesin turbin gas.</p>
 <h4>Kesalahan umum</h4><p>Menggunakan definisi <code>η_C = w_a / w_s</code> yang tertukar dengan definisi turbin.</p>
@@ -1125,7 +1125,7 @@
 <h4>Poin bahasan</h4><p>Ketika <code>T_4 &gt; T_2</code>, sebagian energi gas buang dapat dipulihkan menggunakan penukar kalor <strong>regenerator</strong>, sehingga kebutuhan bahan bakar <strong><code>q_in</code></strong> turun tanpa mengubah <code>w_net</code>.</p>
 <h4>Definisi &amp; notasi</h4><p><code>ε_reg = (T_5 − T_2) / (T_4 − T_2)</code>; <code>η_reg,ideal = 1 − (T_1/T_3) r_p^((k−1)/k)</code> (Cengel et al., 2019).</p>
 <h4>Rumus &amp; prosedur</h4><p>1. Pastikan <code>T_4 &gt; T_2</code> (syarat regenerasi). 2. Hitung <code>T_5</code> menggunakan efektivitas <code>ε_reg</code>. 3. Hitung ulang <code>q_in = c_p (T_3 − T_5)</code>.</p>
-<h4>Contoh &amp; latihan</h4><p>Pada <code>r_p = 6</code>, <code>T_1 = 300 K</code>, <code>T_3 = 1400 K</code>: <code>T_2 = 500,6 K</code>, <code>T_4 = 839,1 K</code>. Dengan <code>ε_reg = 0,80</code>: <strong><code>T_5 = 500,6 + 0,80(338,5) = 771,4 K</code></strong>, menaikkan efisiensi dari <code>40,1%</code> ke <strong><code>53,9%</code></strong>! Latihan: mengapa regenerasi tidak dipakai pada <code>r_p</code> sangat tinggi (<code>r_p = 30</code>)? Jawaban: karena <code>T_2</code> bisa melampaui <code>T_4</code>.</p>
+<h4>Contoh &amp; latihan</h4><p>Pada <code>r_p = 6</code>, <code>T_1 = 300 K</code>, <code>T_3 = 1400 K</code>: <code>T_2 = 500,6 K</code>, <code>T_4 = 839,1 K</code>. Dengan <code>ε_reg = 0,80</code>: <strong><code>T_5 = 500,6 + 0,80(338,5) = 771,4 K</code></strong>, sehingga <code>w_net = 362,1 kJ/kg</code>, <code>q_in,reg = 631,7 kJ/kg</code>, dan efisiensi naik dari <code>40,1%</code> ke <strong><code>57,3%</code></strong> (<code>362,1/631,7</code>)! Latihan: mengapa regenerasi tidak dipakai pada <code>r_p</code> sangat tinggi (<code>r_p = 30</code>)? Jawaban: karena <code>T_2</code> bisa melampaui <code>T_4</code>.</p>
 <h4>Batas Cakupan</h4><p>Tidak mencakup <em>combined cycle</em> (Brayton + Rankine).</p>
 <h4>Keterkaitan</h4><p>Menunjukkan nilai ekonomi pemulihan panas gas ideal.</p>
 <h4>Kesalahan umum</h4><p>Memasang regenerator secara matematis ketika <code>T_2 &gt; T_4</code>.</p>
@@ -1153,7 +1153,7 @@
 <p><strong>Brief:</strong></p>
 <h4>Tujuan</h4><p>Menentukan batas <code>P_r</code> dan <code>T_r</code> agar galat hukum gas ideal tidak melebihi <code>1–2%</code>.</p>
 <h4>Poin bahasan</h4><p>Faktor kompresibilitas <strong><code>Z</code></strong> mengukur rasio volume nyata terhadap volume gas ideal. Gas ideal akurat (<code>Z ≈ 1</code>) ketika tekanan tereduksi <strong><code>P_r &lt;&lt; 1</code></strong> atau suhu tereduksi <strong><code>T_r &gt;&gt; 2</code></strong>.</p>
-<h4>Definisi &amp; notasi</h4><p><code>P_r = P / P_cr</code>; <code>T_r = T / T_cr</code>; galat <code>= |Z − 1| / Z</code> (Cengel et al., 2019).</p>
+<h4>Definisi &amp; notasi</h4><p><code>P_r = P / P_cr</code>; <code>T_r = T / T_cr</code>; galat <code>= |Z − 1| / Z</code> (Cengel et al., 2019; NIST, 2023).</p>
 <h4>Rumus &amp; prosedur</h4><p>1. Cari <code>P_cr</code> dan <code>T_cr</code> gas. 2. Hitung <code>P_r</code> dan <code>T_r</code>. 3. Bila <code>P_r &lt; 0,1</code> atau <code>T_r &gt; 2</code> (pada <code>P_r</code> sedang), model gas ideal umumnya aman.</p>
 <h4>Contoh &amp; latihan</h4><p>Untuk udara (<code>T_cr = 132,5 K</code>, <code>P_cr = 3,77 MPa</code>), di <code>300 K</code> dan <code>100 kPa</code>: <code>T_r = 2,26</code>, <code>P_r = 0,027</code> (<strong><code>Z = 0,9997</code></strong>). Sebaliknya pada <code>150 K</code> dan <code>5 MPa</code> (<code>T_r = 1,13</code>, <code>P_r = 1,33</code>), <code>Z</code> jatuh ke <strong><code>~0,70</code></strong>! Latihan: bolehkah memakai gas ideal untuk <code>CO_2</code> di <code>30 °C, 7 MPa</code>? Jawaban: tidak, karena <code>CO_2</code> sudah sangat dekat titik kritisnya (<code>31 °C, 7,38 MPa</code>).</p>
 <h4>Batas Cakupan</h4><p>Perhitungan chart <code>Z</code> dan persamaan kubik penuh ada di Buku 63.</p>
