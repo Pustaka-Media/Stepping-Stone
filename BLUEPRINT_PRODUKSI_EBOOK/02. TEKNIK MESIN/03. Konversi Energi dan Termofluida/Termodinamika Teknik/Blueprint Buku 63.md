@@ -38,7 +38,7 @@
 <h4>Poin bahasan</h4><p>Saat zat menerima kalor pada tekanan tetap di dekat transisi fase, seluruh energi digunakan memutus gaya antar-molekul (<strong>kalor laten</strong>), bukan menaikkan kecepatan kinetik sehingga <strong>suhu tetap konstan</strong>.</p>
 <h4>Definisi &amp; notasi</h4><p>Panas sensibel: <code>Q = m c_p ΔT</code>; panas laten penguapan: <code>Q = m h_fg</code> (Moran et al., 2018).</p>
 <h4>Rumus &amp; prosedur</h4><p>1. Identifikasi fase awal dan akhir. 2. Pisahkan segmen pemanasan sensibel dari segmen perubahan fase laten. 3. Jumlahkan keduanya untuk total kalor.</p>
-<h4>Contoh &amp; latihan</h4><p>Air <code>1 kg</code> pada <code>100 kPa</code>: memanaskan cair dari <code>25 °C</code> ke <code>100 °C</code> membutuhkan <code>Q_s = 313 kJ</code>, sedangkan menguapkannya pada <code>100 °C</code> membutuhkan <strong><code>Q_l = 2257 kJ</code></strong> (<code>7,2×</code> lebih besar!). Latihan: hitung kalor laten untuk <code>2,5 kg</code> air pada <code>100 kPa</code>. Jawaban: <code>5643 kJ</code>.</p>
+<h4>Contoh &amp; latihan</h4><p>Air <code>1 kg</code> pada <code>101,3 kPa</code>: memanaskan cair dari <code>25 °C</code> ke <code>100 °C</code> membutuhkan <code>Q_s = 313 kJ</code>, sedangkan menguapkannya pada <code>100 °C</code> membutuhkan <strong><code>Q_l = 2257 kJ</code></strong> (<code>7,2×</code> lebih besar!). Latihan: hitung kalor laten untuk <code>2,5 kg</code> air pada <code>100 kPa</code>. Jawaban: <code>5643 kJ</code>.</p>
 <h4>Batas Cakupan</h4><p>Pengantar fisika fase; entalpi rinci diambil dari tabel uap di Bab 4.</p>
 <h4>Keterkaitan</h4><p>Dasar kurva <code>T–v</code> Bab 2.</p>
 <h4>Kesalahan umum</h4><p>Mengira air yang sedang mendidih terus naik suhunya di atas <code>100 °C</code> pada tekanan atmosfer.</p>
@@ -588,7 +588,7 @@
 <p><strong>Brief:</strong></p>
 <h4>Tujuan</h4><p>Menghitung kalor laten <code>h_fg</code> murni dari data tekanan uap, suhu, dan perubahan volume spesifik.</p>
 <h4>Poin bahasan</h4><p>Di dalam kubah jenuh, tekanan hanya bergantung pada suhu (<code>P = P_sat(T)</code>). Memasukkan <code>s_fg = h_fg / T</code> ke relasi Maxwell ke-3 langsung menghasilkan <strong>persamaan Clapeyron</strong> yang eksak.</p>
-<h4>Definisi &amp; notasi</h4><p><code>(dP/dT)_sat = h_fg / (T · v_fg)</code> (berlaku eksak untuk semua perubahan fase!) (Bergman et al., 2017).</p>
+<h4>Definisi &amp; notasi</h4><p><code>(dP/dT)_sat = h_fg / (T · v_fg)</code> (berlaku eksak untuk semua perubahan fase!) (Cengel et al., 2019).</p>
 <h4>Rumus &amp; prosedur</h4><p>1. Tentukan kemiringan <code>dP/dT</code> kurva jenuh pada suhu <code>T (K)</code>. 2. Baca selisih volume <code>v_fg = v_g − v_f</code>. 3. Hitung <code>h_fg = T · v_fg · (dP/dT)_sat</code>.</p>
 <h4>Contoh &amp; latihan</h4><p>Air pada <code>100 °C</code> (<code>373,15 K</code>), <code>v_fg = 1,672 m³/kg</code>, <code>dP/dT ≈ 3,61 kPa/K</code>: <strong><code>h_fg = 373,15 × 1,672 × 3,61 = 2252 kJ/kg</code></strong> (cocok <code>&lt; 0,2%</code> dengan tabel <code>2256,4 kJ/kg</code>!). Latihan: mengapa <code>dP/dT</code> garis lebur air bernilai <em>negatif</em>? Jawaban: karena es lebih ringan dari cair sehingga <code>v_f − v_s &lt; 0</code>.</p>
 <h4>Batas Cakupan</h4><p>Berlaku eksak untuk peleburan, penguapan, dan sublimasi.</p>
@@ -1192,7 +1192,7 @@
 <p><strong>Brief:</strong></p>
 <h4>Tujuan</h4><p>Menghitung persentase uap kilat (<em>flash steam</em>) yang muncul saat kondensat panas diturunkan tekanannya.</p>
 <h4>Poin bahasan</h4><p>Ketika kondensat jenuh dari <em>heat exchanger</em> (<code>8 bar</code>, <code>h_f = 721 kJ/kg</code>) dilepas ke tangki tekanan atmosfer (<code>1 bar</code>, <code>h_f = 419</code>, <code>h_fg = 2257</code>), kelebihan entalpi seketika menguapkan sebagian cairan menjadi <strong>flash steam</strong> yang bisa dimanfaatkan ulang!</p>
-<h4>Definisi &amp; notasi</h4><p><code>%Flash = (h_f,high − h_f,low) / h_fg,low × 100%</code> (Bergman et al., 2017).</p>
+<h4>Definisi &amp; notasi</h4><p><code>%Flash = (h_f,high − h_f,low) / h_fg,low × 100%</code> (Moran et al., 2018).</p>
 <h4>Rumus &amp; prosedur</h4><p>1. Baca <code>h_f</code> pada tekanan tinggi. 2. Baca <code>h_f</code> dan <code>h_fg</code> pada tekanan rendah tangki <em>flash</em>. 3. Hitung fraksi massa uap kilat yang terbentuk.</p>
 <h4>Contoh &amp; latihan</h4><p>Kondensat <code>8 bar</code> → <code>1 bar</code>: <strong><code>%Flash = (721 − 419) / 2257 = 13,4%</code></strong>! Jika debit kondensat <code>1000 kg/jam</code>, tersedia <code>134 kg/jam</code> uap <code>1 bar</code> gratis untuk memanaskan air umpan! Latihan: berapa <code>%Flash</code> bila turun dari <code>8 bar</code> ke <code>2 bar</code> (<code>h_f = 505</code>, <code>h_fg = 2202</code>)? Jawaban: <code>9,8%</code>.</p>
 <h4>Batas Cakupan</h4><p>Aplikasi industri langsung dari proses isentalpik Bab 5/C.</p>
@@ -1276,7 +1276,7 @@
 <h4>Poin bahasan</h4><p>Bangun skrip Python singkat untuk siklus Rankine sederhana: <code>P_boiler = 8 MPa</code>, <code>T_turb_in = 500 °C</code>, <code>P_cond = 10 kPa</code> (<code>η_t = 0,85</code>, <code>η_p = 0,80</code>). Hitung <code>w_p</code>, <code>q_in</code>, <code>w_t</code>, <code>x_out</code>, <code>η_termal</code>, dan plot diagram <code>T–s</code>-nya.</p>
 <h4>Definisi &amp; notasi</h4><p>Verifikasi seluruh 4 titik menggunakan <code>assert h - (u + P*v) &lt; 1e-2</code> dan cek <code>x_out ≥ 0,88</code> (IAPWS, 2008).</p>
 <h4>Rumus &amp; prosedur</h4><p>1. Hitung titik <code>1</code> (cair jenuh <code>10 kPa</code>) → <code>2</code> (pompa) → <code>3</code> (boiler) → <code>4</code> (turbin). 2. Hitung <code>η_th = (w_t − w_p) / q_in</code>. 3. Gambar kubah jenuh <code>T–s</code>.</p>
-<h4>Contoh &amp; latihan</h4><p>Sebagai angka cek: untuk siklus ideal (<code>η_t = η_p = 100%</code>), diperoleh <code>w_t ≈ 1250 kJ/kg</code>, <code>w_p ≈ 8 kJ/kg</code>, <code>q_in ≈ 3196 kJ/kg</code>, dan efisiensi termal <strong><code>η_th ≈ 38,9%</code></strong>. Latihan: bagaimana efisiensi berubah bila <code>P_cond</code> diturunkan ke <code>5 kPa</code>? Jawaban: naik mendekati <code>~41%</code>.</p>
+<h4>Contoh &amp; latihan</h4><p>Sebagai angka cek: untuk siklus ideal (<code>η_t = η_p = 100%</code>), diperoleh <code>w_t ≈ 1269 kJ/kg</code>, <code>w_p ≈ 8 kJ/kg</code>, <code>q_in ≈ 3200 kJ/kg</code>, dan efisiensi termal <strong><code>η_th ≈ 39,4%</code></strong>. Latihan: bagaimana efisiensi berubah bila <code>P_cond</code> diturunkan ke <code>5 kPa</code>? Jawaban: naik mendekati <code>~41%</code>.</p>
 <h4>Batas Cakupan</h4><p>Evaluasi akhir terpadu Buku 63.</p>
 <h4>Keterkaitan</h4><p>Menutup tuntas Blueprint Buku 63.</p>
 <h4>Kesalahan umum</h4><p>Melupakan kerja pompa atau menganggap <code>h_2 = h_1</code> saat mengaudit efisiensi siklus.</p>
