@@ -133,7 +133,7 @@
 <p>Dalam contoh ini, DN100 adalah ukuran nominal, sedangkan luas pelepasan eksternal dihitung memakai OD = 114,3 mm. T<sub>i</sub> menandai suhu pipa yang digunakan pada perhitungan, T<sub>a</sub> suhu ambien, h<sub>c</sub> koefisien konveksi, dan ε emisivitas permukaan. Angka yang dilaporkan merupakan laju kalor per meter, bukan fluks.</p>
 
 <h4>Rumus &amp; prosedur</h4>
-<p>Untuk konveksi, kalikan h<sub>c</sub> dengan luas luar per meter dan beda suhu: 10 × π × 0,1143 × (180 − 30) = 538,63 W/m. Untuk radiasi dengan ε = 0,80, hasil perhitungan adalah h<sub>rad</sub> = 10,20 W/(m²·K) dan q′<sub>rad</sub> = 549,28 W/m. Jumlah kedua kontribusi memberi q′<sub>total</sub> = 538,63 + 549,28 = 1.087,91 W/m. Contoh dasar ini mengikuti pendekatan kehilangan panas yang dipaparkan Incropera 8e [S4].</p>
+<p>Untuk konveksi, kalikan h<sub>c</sub> dengan luas luar per meter dan beda suhu: 10 × π × 0,1143 × (180 − 30) = 538,63 W/m (basis koefisien permukaan gabungan disederhanakan h_o = 10 W/(m²·K); berbeda dari baseline radiasi terpisah 1.087,91 W/m pada Bab 1/D & 18/B). Untuk radiasi dengan ε = 0,80, hasil perhitungan adalah h<sub>rad</sub> = 10,20 W/(m²·K) dan q′<sub>rad</sub> = 549,28 W/m. Jumlah kedua kontribusi memberi q′<sub>total</sub> = 538,63 + 549,28 = 1.087,91 W/m. Contoh dasar ini mengikuti pendekatan kehilangan panas yang dipaparkan Incropera 8e [S4].</p>
 
 <h4>Contoh &amp; latihan</h4>
 <p>Untuk segmen sepanjang 12 m dengan kondisi seragam yang sama, estimasi langsung dari nilai per meter ialah 1.087,91 × 12 W. Latihan: hitung energi yang hilang selama satu jam dengan asumsi kondisi tetap, lalu tuliskan asumsi yang membuat perkalian waktu tersebut layak digunakan.</p>
@@ -573,7 +573,7 @@
 <p>Gunakan r<sub>1</sub> untuk jari-jari permukaan pipa sebelum diberi insulasi, r<sub>2</sub> untuk jari-jari luar insulasi, k untuk konduktivitas termal insulasi, h<sub>o</sub> untuk koefisien konveksi luar, dan L untuk panjang silinder. Semua jari-jari harus dinyatakan dalam satuan panjang yang sama; k/h<sub>o</sub> berdimensi panjang.</p>
 
 <h4>Rumus &amp; prosedur</h4>
-<p>Untuk silinder panjang, hambatan per panjang dapat ditulis R′ = ln(r<sub>2</sub>/r<sub>1</sub>)/(2πk) + 1/(2πr<sub>2</sub>h<sub>o</sub>). Diferensiasikan terhadap r<sub>2</sub>: dR′/dr<sub>2</sub> = 1/(2πkr<sub>2</sub>) − 1/(2πh<sub>o</sub>r<sub>2</sub><sup>2</sup>). Menyamakan turunan dengan nol menghasilkan r<sub>crit</sub> = k/h<sub>o</sub> [S4] (Incropera 8e). Periksa pula bahwa titik tersebut adalah minimum R′.</p>
+<p>Untuk silinder panjang, hambatan per panjang dapat ditulis R′ = ln(r<sub>2</sub>/r<sub>1</sub>)/(2πk) + 1/(2πr<sub>2</sub>h<sub>o</sub>). Diferensiasikan terhadap r<sub>2</sub>: dR′/dr<sub>2</sub> = 1/(2πkr<sub>2</sub>) − 1/(2πh<sub>o</sub>r<sub>2</sub><sup>2</sup>). Menyamakan turunan dengan nol menghasilkan r<sub>crit</sub> = k/h<sub>o</sub> Incropera 8e [S4]. Periksa pula bahwa titik tersebut adalah minimum R′.</p>
 
 <h4>Contoh &amp; latihan</h4>
 <p>Jika k = 0,035 W/(m·K) dan h<sub>o</sub> = 3,0 W/(m²·K), hitung k/h<sub>o</sub> dan pastikan satuannya meter. Latihan: jelaskan secara kualitatif perubahan masing-masing suku R′ saat r<sub>2</sub> meningkat.</p>
@@ -608,7 +608,7 @@
 <p>OD menandakan diameter luar, sedangkan DN ialah ukuran nominal pipa dan bukan angka diameter luar yang harus digunakan tanpa verifikasi. Dalam perbandingan ini r<sub>1</sub> adalah jari-jari aktual permukaan yang akan diinsulasi. Simbol r<sub>crit</sub> menyatakan radius luar kritis, bukan diameter.</p>
 
 <h4>Rumus &amp; prosedur</h4>
-<p>Bandingkan r<sub>crit</sub> dengan r<sub>1</sub> menggunakan satuan yang seragam. Untuk DN100 mineral wool, fakta acuan ialah r<sub>crit</sub> = 4,50 mm &lt;&lt; r<sub>1</sub> = 57,15 mm; karenanya setiap penambahan ketebalan insulasi dari kondisi tanpa insulasi berada di luar radius kritis dan selalu menurunkan rugi kalor [S4] (Incropera 8e). Sebaliknya, pada tabung kecil OD 15 mm, r<sub>1</sub> = 7,50 mm, sehingga bandingkan lagi nilai r<sub>crit</sub> material dan kondisi konveksi yang benar-benar berlaku.</p>
+<p>Bandingkan r<sub>crit</sub> dengan r<sub>1</sub> menggunakan satuan yang seragam. Untuk DN100 mineral wool, fakta acuan ialah r<sub>crit</sub> = 4,50 mm &lt;&lt; r<sub>1</sub> = 57,15 mm; karenanya setiap penambahan ketebalan insulasi dari kondisi tanpa insulasi berada di luar radius kritis dan selalu menurunkan rugi kalor Incropera 8e [S4]. Sebaliknya, pada tabung kecil OD 15 mm, r<sub>1</sub> = 7,50 mm, sehingga bandingkan lagi nilai r<sub>crit</sub> material dan kondisi konveksi yang benar-benar berlaku.</p>
 
 <h4>Contoh &amp; latihan</h4>
 <p>Untuk DN100, nyatakan hasil perbandingan sebagai 4,50 mm &lt;&lt; 57,15 mm, lalu jelaskan implikasinya tanpa menganggap DN sebagai diameter luar. Latihan: identifikasi informasi tambahan yang diperlukan untuk menguji tabung OD 15 mm.</p>
@@ -643,7 +643,7 @@
 <p>W/m menyatakan laju kalor per satuan panjang pipa, bukan daya total seluruh pipa. k adalah konduktivitas lapisan, h<sub>o</sub> koefisien perpindahan panas konveksi luar, dan r<sub>crit</sub> radius luar pada kondisi kritis. Nilai r<sub>1</sub> merujuk pada permukaan tabung sebelum penambahan insulasi.</p>
 
 <h4>Rumus &amp; prosedur</h4>
-<p>Gunakan r<sub>crit</sub> = k/h<sub>o</sub>. Dengan data contoh, 0,035/3,0 m menghasilkan r<sub>crit</sub> = 0,01167 m = 11,67 mm. Karena 7,50 mm &lt; 11,67 mm, penambahan lapisan menuju radius kritis dapat menaikkan laju kalor. Untuk data kasus yang dirujuk, perubahan 21,21 menjadi 22,88 W/m setara dengan (22,88 − 21,21)/21,21 × 100% = +7,9% [S4] (Incropera 8e).</p>
+<p>Gunakan r<sub>crit</sub> = k/h<sub>o</sub>. Dengan data contoh, 0,035/3,0 m menghasilkan r<sub>crit</sub> = 0,01167 m = 11,67 mm. Karena 7,50 mm &lt; 11,67 mm, penambahan lapisan menuju radius kritis dapat menaikkan laju kalor. Untuk data kasus yang dirujuk, perubahan 21,21 menjadi 22,88 W/m setara dengan (22,88 − 21,21)/21,21 × 100% = +7,9% Incropera 8e [S4].</p>
 
 <h4>Contoh &amp; latihan</h4>
 <p>Periksa tanda perubahan dengan mengurangkan nilai awal dari nilai akhir: hasilnya positif, sehingga kasus ini merupakan kenaikan, bukan penghematan. Latihan: hitung selisih absolut dalam W/m dan jelaskan mengapa angka tersebut tidak langsung menjadi kenaikan daya total tanpa mengetahui panjang pipa.</p>
@@ -678,7 +678,7 @@
 <p>Konduktivitas termal k menyatakan kemampuan bahan menghantarkan panas, sedangkan h<sub>o</sub> menggambarkan perpindahan panas konveksi dari permukaan luar ke lingkungan. Ketebalan insulasi t memenuhi r<sub>2</sub> = r<sub>1</sub> + t. Untuk melewati radius kritis, syarat geometrisnya r<sub>2</sub> &gt; r<sub>crit</sub>.</p>
 
 <h4>Rumus &amp; prosedur</h4>
-<p>Hitung k/h<sub>o</sub> untuk kandidat kondisi desain, lalu bandingkan hasilnya dengan jari-jari aktual pipa. Jika r<sub>crit</sub> &gt; r<sub>1</sub> dan targetnya mengurangi rugi kalor, pertimbangkan material berkonduktivitas lebih rendah atau ketebalan yang membawa r<sub>2</sub> melampaui r<sub>crit</sub>. Verifikasi kembali laju kalor pada geometri akhir; perubahan kondisi permukaan dapat mengubah hasil perbandingan [S4] (Incropera 8e).</p>
+<p>Hitung k/h<sub>o</sub> untuk kandidat kondisi desain, lalu bandingkan hasilnya dengan jari-jari aktual pipa. Jika r<sub>crit</sub> &gt; r<sub>1</sub> dan targetnya mengurangi rugi kalor, pertimbangkan material berkonduktivitas lebih rendah atau ketebalan yang membawa r<sub>2</sub> melampaui r<sub>crit</sub>. Verifikasi kembali laju kalor pada geometri akhir; perubahan kondisi permukaan dapat mengubah hasil perbandingan Incropera 8e [S4].</p>
 
 <h4>Contoh &amp; latihan</h4>
 <p>Pada kasus OD 15 mm, r<sub>1</sub> = 7,50 mm, sedangkan r<sub>crit</sub> = 11,67 mm untuk k = 0,035 W/(m·K) dan h<sub>o</sub> = 3,0 W/(m²·K). Agar r<sub>2</sub> melebihi 11,67 mm, tebal geometris harus melampaui 4,17 mm; ini belum memasukkan toleransi atau pertimbangan praktis.</p>
@@ -713,7 +713,7 @@
 <p>Dalam pembahasan ini, penghantar atau tabung menjadi inti silinder dengan jari-jari awal r<sub>1</sub>; lapisan luar memiliki jari-jari r<sub>2</sub>. Tujuan pelepasan panas berarti mengelola aliran panas ke lingkungan, sedangkan tujuan penahanan panas berarti membatasi laju aliran tersebut. Radius kritis tetap ditentukan oleh k/h<sub>o</sub> dalam model yang digunakan.</p>
 
 <h4>Rumus &amp; prosedur</h4>
-<p>Identifikasi dahulu apakah desain memerlukan pelepasan atau penahanan panas. Tentukan geometri awal, nilai k lapisan, serta h<sub>o</sub> lingkungan; hitung r<sub>crit</sub> = k/h<sub>o</sub>; lalu bandingkan dengan r<sub>1</sub>. Untuk pipa proses, bila r<sub>1</sub> &lt; r<sub>crit</sub>, evaluasi risiko kenaikan rugi pada lapisan awal dan pilihan material. Untuk kabel, jangan menyimpulkan lapisan tertentu tepat tanpa memeriksa kebutuhan elektrik dan termal [S4] (Incropera 8e).</p>
+<p>Identifikasi dahulu apakah desain memerlukan pelepasan atau penahanan panas. Tentukan geometri awal, nilai k lapisan, serta h<sub>o</sub> lingkungan; hitung r<sub>crit</sub> = k/h<sub>o</sub>; lalu bandingkan dengan r<sub>1</sub>. Untuk pipa proses, bila r<sub>1</sub> &lt; r<sub>crit</sub>, evaluasi risiko kenaikan rugi pada lapisan awal dan pilihan material. Untuk kabel, jangan menyimpulkan lapisan tertentu tepat tanpa memeriksa kebutuhan elektrik dan termal Incropera 8e [S4].</p>
 
 <h4>Contoh &amp; latihan</h4>
 <p>Bandingkan secara konseptual tabung OD 15 mm dengan r<sub>1</sub> = 7,50 mm terhadap r<sub>crit</sub> = 11,67 mm pada data contoh. Pada pipa proses, kondisi ini menjelaskan kenaikan rugi yang dilaporkan; untuk kabel, tanyakan apakah pelepasan panas atau pembatasan aliran panas menjadi sasaran sebelum memilih lapisan.</p>
@@ -760,7 +760,7 @@
 <p>Untuk panel baja dengan lapisan mineral wool, susun tabel berisi ketebalan dan konduktivitas masing-masing bahan sebelum menghitung fluks. Latihan: hitung kembali q″ jika ketebalan panel insulasi ditambah, sementara suhu batas dan h_o tetap. Nyatakan hasil dalam W/m² dan jelaskan perubahan relatifnya tanpa mengubah satuan di tengah perhitungan.</p>
 
 <h4>Batas Cakupan</h4>
-<p>Persamaan tidak menggambarkan perubahan suhu theo ketebalan secara transien, aliran panas dua dimensi di tepi, maupun perubahan sifat bahan terhadap suhu. Nilai h_o harus mewakili kondisi sisi luar yang dianalisis.</p>
+<p>Persamaan tidak menggambarkan perubahan suhu terhadap ketebalan secara transien, aliran panas dua dimensi di tepi, maupun perubahan sifat bahan terhadap suhu. Nilai h_o harus mewakili kondisi sisi luar yang dianalisis.</p>
 
 <h4>Keterkaitan</h4>
 <p>Hasil q″ menjadi dasar estimasi daya hilang pada dinding tangki dengan mengalikannya terhadap luas permukaan. Penerapan numerik untuk luas tertentu dibahas pada subbab B.</p>
@@ -1226,7 +1226,7 @@
 <p>Gunakan pemeriksaan sederhana Tₛ &gt; Tdp sebagai sasaran awal pencegahan kondensasi pada permukaan luar. Perancang perlu memperoleh suhu air, suhu dan kelembapan ruang, serta data material; setelah itu, tentukan ketebalan berdasarkan metode perhitungan yang sesuai. Prosedur pemasangan mencakup pemotongan rapi, penutupan sambungan tanpa celah, dan pemeriksaan ulang pada katup serta penyangga yang dapat menjadi titik lemah.</p>
 
 <h4>Contoh &amp; latihan</h4>
-<p>Pada pipa chilled water di atas plafon, suhu permukaan luar terukur 18 °C, sementara titik embun ruang diperkirakan 20 °C. Karena 18 °C lebih rendah daripada 20 °C, permukaan berisiko berkondensasi; sambungan yang terbuka perlu diperiksa dan ketebalan dievaluasi ulang. Latihan: buat daftar tiga lokasi inspeksi prioritas pada cabang pipa berdiameter kecil [S1] Incropera 8e.</p>
+<p>Pada pipa chilled water di atas plafon, suhu permukaan luar terukur 18 °C, sementara titik embun ruang diperkirakan 20 °C. Karena 18 °C lebih rendah daripada 20 °C, permukaan berisiko berkondensasi; sambungan yang terbuka perlu diperiksa dan ketebalan dievaluasi ulang. Latihan: buat daftar tiga lokasi inspeksi prioritas pada cabang pipa berdiameter kecil [S4] Incropera 8e.</p>
 
 <h4>Batas Cakupan</h4>
 <p>Contoh ini merupakan pemeriksaan lapangan awal, bukan desain ketebalan definitif. Kondisi ventilasi, perubahan kelembapan, dan akurasi alat ukur dapat mengubah hasil evaluasi.</p>
@@ -1327,7 +1327,7 @@
 <h4>Poin bahasan</h4>
 <ul>
 <li>Kasus acuan menggunakan DN100 dengan OD=114,3 mm, Ti=180 °C, Ta=30 °C, mineral wool k=0,045, dan h_o=10.</li>
-<li>Rugi pipa tanpa insulasi adalah 538,63 W/m; ketebalan 25 mm memberi 101,55 W/m dan hemat 81,1%.</li>
+<li>Rugi pipa tanpa insulasi adalah 538,63 W/m (basis koefisien permukaan gabungan disederhanakan h_o = 10 W/(m²·K); berbeda dari baseline radiasi terpisah 1.087,91 W/m pada Bab 1/D & 18/B); ketebalan 25 mm memberi 101,55 W/m dan hemat 81,1%.</li>
 <li>Ketebalan 50, 75, dan 100 mm masing-masing menghasilkan 63,25, 48,62, dan 40,77 W/m, dengan penghematan 88,3%, 91,0%, dan 92,4% [S1][S4].</li>
 </ul>
 
@@ -1516,7 +1516,7 @@
 <p>Δq′ adalah selisih laju kehilangan kalor per satuan panjang, dinyatakan dalam W/m. L menyatakan panjang pipa dalam meter, sedangkan H adalah jam operasi tahunan. Energi yang dihindari dihitung dalam kWh_th; indeks “th” menegaskan bahwa besaran tersebut merupakan energi termal, bukan otomatis energi listrik.</p>
 
 <h4>Rumus &amp; prosedur</h4>
-<p>Gunakan Q_simpan = Δq′ × L × H ÷ 1.000 untuk memperoleh kWh_th/tahun. Dengan DN100, t = 50 mm, dan operasi 8.000 jam/tahun, Δq′ = 475,38 W/m; untuk L = 100 m, penghematan yang digunakan dalam studi ini adalah 380.302 kWh_th/tahun. Dasar perbandingan kehilangan kalor dibahas dengan mengacu pada [S4] ASTM C680-23; hasil lapangan tetap bergantung pada suhu, geometri, dan kondisi lingkungan.</p>
+<p>Gunakan Q_simpan = Δq′ × L × H ÷ 1.000 untuk memperoleh kWh_th/tahun. Dengan DN100, t = 50 mm, dan operasi 8.000 jam/tahun, Δq′ = 475,38 W/m; untuk L = 100 m, penghematan yang digunakan dalam studi ini adalah 380.302 kWh_th/tahun. Dasar perbandingan kehilangan kalor dibahas dengan mengacu pada [S1] ASTM C680-23; hasil lapangan tetap bergantung pada suhu, geometri, dan kondisi lingkungan.</p>
 
 <h4>Contoh &amp; latihan</h4>
 <p>Untuk memeriksa skala hasil, kalikan Δq′ dengan 100 m dan 8.000 jam, lalu konversikan Wh menjadi kWh. Latihan: bila jam operasi hanya 6.000 jam dengan kondisi lain tetap, hitung energi tahunan dengan mengalikan hasil acuan dengan 6.000/8.000. Nyatakan bahwa hasil tersebut adalah estimasi, bukan pengukuran meter.</p>
@@ -1548,10 +1548,10 @@
 </ul>
 
 <h4>Definisi &amp; notasi</h4>
-<p>Q_th adalah panas yang tidak lagi hilang dari pipa, dalam kWh_th/tahun. η_b هي efisiensi boiler sebagai rasio tanpa satuan, ditulis dalam perhitungan sebagai η_b. Q_fuel adalah energi bahan bakar yang dapat dihindari. Apabila sistem memakai pemanas listrik langsung, efisiensi konversi dan dasar tarif listrik perlu dinyatakan secara terpisah.</p>
+<p>Q_th adalah panas yang tidak lagi hilang dari pipa, dalam kWh_th/tahun. η_b adalah efisiensi boiler sebagai rasio tanpa satuan, ditulis dalam perhitungan sebagai η_b. Q_fuel adalah energi bahan bakar yang dapat dihindari. Apabila sistem memakai pemanas listrik langsung, efisiensi konversi dan dasar tarif listrik perlu dinyatakan secara terpisah.</p>
 
 <h4>Rumus &amp; prosedur</h4>
-<p>Untuk boiler, pendekatan dasarnya ialah Q_fuel = Q_th ÷ η_b, dengan efisiensi ditulis sebagai pecahan desimal. Dengan demikian, 380.302 kWh_th/tahun merupakan panas berguna yang dihemat; jumlah bahan bakar yang dihindari lebih besar daripada angka tersebut bila η_b kurang dari satu. Gunakan nilai efisiensi aktual atau asumsi yang dijelaskan. [S1] Incropera 8e memberi landasan analisis perpindahan kalor, tetapi efisiensi operasional harus berasal dari data peralatan atau catatan pabrik.</p>
+<p>Untuk boiler, pendekatan dasarnya ialah Q_fuel = Q_th ÷ η_b, dengan efisiensi ditulis sebagai pecahan desimal. Dengan demikian, 380.302 kWh_th/tahun merupakan panas berguna yang dihemat; jumlah bahan bakar yang dihindari lebih besar daripada angka tersebut bila η_b kurang dari satu. Gunakan nilai efisiensi aktual atau asumsi yang dijelaskan. [S4] Incropera 8e memberi landasan analisis perpindahan kalor, tetapi efisiensi operasional harus berasal dari data peralatan atau catatan pabrik.</p>
 
 <h4>Contoh &amp; latihan</h4>
 <p>Misalkan η_b = 0,80 sebagai asumsi latihan, bukan fakta proyek. Masukan bahan bakar yang terkait dengan penghematan 380.302 kWh_th/tahun menjadi 380.302 ÷ 0,80 kWh/tahun pada basis energi bahan bakar yang konsisten. Latihan lanjutan: bandingkan hasil itu dengan kasus boiler berη_b = 0,90 dan jelaskan mengapa panas bergunanya tetap sama.</p>
@@ -1586,7 +1586,7 @@
 <p>Simple payback adalah waktu yang diperlukan agar akumulasi penghematan sederhana menyamai investasi awal, dengan asumsi manfaat tahunan tetap. I adalah biaya investasi dalam rupiah dan S adalah penghematan biaya tahunan dalam rupiah per tahun. Perhitungan ini tidak mendiskontokan arus kas.</p>
 
 <h4>Rumus &amp; prosedur</h4>
-<p>Gunakan T_pb = I ÷ S. Dengan biaya ilustratif Rp 450.000/m untuk L = 100 m, I = Rp 45.000.000. Pada penghematan 380.302 kWh_th/tahun dan tarif ilustratif Rp 1.000/kWh_th, penghematan biaya adalah Rp 380.301.601/tahun; hasil yang ditetapkan untuk studi ini ialah simple payback 0,12 tahun (1,4 bulan). [S1] Incropera 8e mendukung konteks dasar perpindahan kalor, sedangkan tarif dan biaya di sini merupakan asumsi ekonomi.</p>
+<p>Gunakan T_pb = I ÷ S. Dengan biaya ilustratif Rp 450.000/m untuk L = 100 m, I = Rp 45.000.000. Pada penghematan 380.302 kWh_th/tahun dan tarif ilustratif Rp 1.000/kWh_th, penghematan biaya adalah Rp 380.301.601/tahun; hasil yang ditetapkan untuk studi ini ialah simple payback 0,12 tahun (1,4 bulan). [S4] Incropera 8e mendukung konteks dasar perpindahan kalor, sedangkan tarif dan biaya di sini merupakan asumsi ekonomi.</p>
 
 <h4>Contoh &amp; latihan</h4>
 <p>Periksa hasil dengan membagi Rp 45.000.000 oleh Rp 380.301.601/tahun, lalu ubah tahun menjadi bulan menggunakan 12 bulan per tahun. Untuk latihan, hitung payback jika biaya aktual penawaran berbeda; jangan mengubah angka studi ilustratif menjadi harga pasar tanpa bukti pendukung.</p>
@@ -1621,7 +1621,7 @@
 <p>F adalah faktor pemanfaatan, yaitu rasio jam operasi aktual terhadap jam acuan 8.000 jam/tahun. P adalah harga energi dalam Rp/kWh_th. Dengan kondisi termal tetap, penghematan energi berubah sebanding dengan F; penghematan rupiah berubah sebanding dengan F dan P. Biaya investasi dianggap tetap untuk uji awal.</p>
 
 <h4>Rumus &amp; prosedur</h4>
-<p>Hitung Q_skenario = 380.302 × F kWh_th/tahun, lalu S_skenario = Q_skenario × P. Periode balik modal diperoleh dari Rp 45.000.000 ÷ S_skenario. Buat tabel untuk beberapa kombinasi jam operasi dan harga, dan tandai asumsi, bukan ramalan. [S1] Incropera 8e dapat menjadi rujukan bagi dasar perpindahan kalor, sedangkan rentang harga harus disusun dari data kontrak atau skenario keuangan yang sah.</p>
+<p>Hitung Q_skenario = 380.302 × F kWh_th/tahun, lalu S_skenario = Q_skenario × P. Periode balik modal diperoleh dari Rp 45.000.000 ÷ S_skenario. Buat tabel untuk beberapa kombinasi jam operasi dan harga, dan tandai asumsi, bukan ramalan. [S4] Incropera 8e dapat menjadi rujukan bagi dasar perpindahan kalor, sedangkan rentang harga harus disusun dari data kontrak atau skenario keuangan yang sah.</p>
 
 <h4>Contoh &amp; latihan</h4>
 <p>Jika jam operasi turun menjadi 4.000 jam/tahun, maka F = 0,5; pada harga tetap Rp 1.000/kWh_th, penghematan biaya mendekati separuh skenario acuan dan payback menjadi sekitar dua kali lebih lama. Latihan: pertahankan 8.000 jam, lalu uji harga 20% lebih rendah dan 20% lebih tinggi; bandingkan perubahan payback terhadap kasus dasar.</p>
@@ -1656,7 +1656,7 @@
 <p>Ringkasan bisnis adalah dokumen keputusan yang menyajikan kondisi awal, intervensi, biaya, manfaat, risiko, dan metode verifikasi. Beban termal ruang adalah kalor yang dilepas permukaan pipa ke lingkungan dalam batas area yang ditinjau. Emisi CO₂ yang dihindari memerlukan faktor emisi yang sesuai dengan jenis energi dan lokasi.</p>
 
 <h4>Rumus &amp; prosedur</h4>
-<p>Susun urutan: jelaskan panjang dan spesifikasi isolasi; nyatakan energi termal tahunan; tunjukkan tarif, biaya investasi, dan simple payback; kemudian paparkan sensitivitas serta rencana verifikasi. Untuk emisi, gunakan E_CO₂ = energi yang dihindari × faktor emisi dengan satuan konsisten, dan cantumkan sumber faktor tersebut. [S4] ASTM C680-23 relevan bagi estimasi perpindahan kalor; hasil emisi tidak dapat diturunkan dari standar itu saja.</p>
+<p>Susun urutan: jelaskan panjang dan spesifikasi isolasi; nyatakan energi termal tahunan; tunjukkan tarif, biaya investasi, dan simple payback; kemudian paparkan sensitivitas serta rencana verifikasi. Untuk emisi, gunakan E_CO₂ = energi yang dihindari × faktor emisi dengan satuan konsisten, dan cantumkan sumber faktor tersebut. [S1] ASTM C680-23 relevan bagi estimasi perpindahan kalor; hasil emisi tidak dapat diturunkan dari standar itu saja.</p>
 
 <h4>Contoh &amp; latihan</h4>
 <p>Untuk kasus DN100 sepanjang 100 m, sampaikan bahwa asumsi 50 mm dan 8.000 jam/tahun menghasilkan 380.302 kWh_th/tahun; biaya dan penghematan ilustratif masing-masing Rp 45.000.000 dan Rp 380.301.601/tahun, dengan payback 0,12 tahun (1,4 bulan). Tambahkan bahwa manfaat emisi belum dihitung apabila faktor emisi belum divalidasi. Latihan: buat satu halaman ringkasan dengan kolom asumsi, hasil, sumber data, dan pemilik verifikasi.</p>
@@ -2201,7 +2201,7 @@
 <p>Thermal bridge adalah jalur perpindahan kalor yang relatif mudah dibandingkan jalur melalui insulasi sekeliling. Pada tumpuan, jalur ini dapat muncul melalui klem, sepatu pipa, batang penggantung, atau kontak lokal. Konduktivitas bahan dan luas penampang jalur memengaruhi besarnya pengaruh.</p>
 
 <h4>Rumus &amp; prosedur</h4>
-<p>Petakan setiap lokasi penopang pada gambar, lalu tentukan jalur kontak dari lingkungan ke pipa. Pilih blok PIR atau cellular glass yang sesuai spesifikasi beban, suhu operasi, dan kompatibilitas sistem. Pastikan geometri blok menyambungkan insulasi di kedua sisi tumpuan, tanpa celah terbuka; detail segel uap diselesaikan setelah pemasangan mekanis diperiksa. ASTM C533 [S3] dapat menjadi rujukan terkait produk cellular glass. Pemeriksaan termal tumpuan sebaiknya dibedakan dari perhitungan satu dimensi pipa lurus.</p>
+<p>Petakan setiap lokasi penopang pada gambar, lalu tentukan jalur kontak dari lingkungan ke pipa. Pilih blok PIR atau cellular glass yang sesuai spesifikasi beban, suhu operasi, dan kompatibilitas sistem. Pastikan geometri blok menyambungkan insulasi di kedua sisi tumpuan, tanpa celah terbuka; detail segel uap diselesaikan setelah pemasangan mekanis diperiksa. Aspek perpindahan panas pada tumpuan pipa dingin mengacu pada ASTM C680-23 [S1], sedangkan spesifikasi produk cellular glass merujuk standar produk yang relevan di luar daftar pustaka utama. Pemeriksaan termal tumpuan sebaiknya dibedakan dari perhitungan satu dimensi pipa lurus.</p>
 
 <h4>Contoh &amp; latihan</h4>
 <p>Pada pipa LN2 yang dijepit ke struktur baja, kontak langsung melalui klem dapat menciptakan titik dingin dan meningkatkan masuknya kalor lokal. Sebagai latihan, gambar penampang tumpuan berinsulasi, tandai blok pemisah dan jalur penghalang uap, lalu sebutkan bagian yang harus diperiksa sebelum sistem ditutup.</p>
@@ -2242,7 +2242,7 @@
 <p>Katup telanjang ialah katup yang badan dan permukaan terkaitnya tidak ditutup insulasi. Flensa telanjang ialah pasangan flensa dan perangkat pengikat yang masih terpapar lingkungan. Rugi panas dinyatakan sebagai laju kalor <em>Q̇</em> dalam watt; luas permukaan terpapar dinyatakan dengan <em>A</em> dalam meter persegi. Nilainya bergantung pada beda suhu dan perpindahan panas konveksi serta radiasi.</p>
 
 <h4>Rumus &amp; prosedur</h4>
-<p>Untuk penyaringan awal, gunakan <em>Q̇ = U A ΔT</em>, dengan <em>U</em> sebagai koefisien perpindahan panas menyeluruh dan <em>ΔT</em> sebagai beda suhu permukaan terhadap lingkungan. Persamaan ini bukan pengganti evaluasi geometri katup. Catat kondisi operasi, ukur suhu permukaan, identifikasi aksesori telanjang, lalu bandingkan rugi panasnya dengan segmen pipa lurus pada kondisi yang sama. Metode evaluasi perpindahan panas dapat merujuk pada Incropera 8e [S1].</p>
+<p>Untuk penyaringan awal, gunakan <em>Q̇ = U A ΔT</em>, dengan <em>U</em> sebagai koefisien perpindahan panas menyeluruh dan <em>ΔT</em> sebagai beda suhu permukaan terhadap lingkungan. Persamaan ini bukan pengganti evaluasi geometri katup. Catat kondisi operasi, ukur suhu permukaan, identifikasi aksesori telanjang, lalu bandingkan rugi panasnya dengan segmen pipa lurus pada kondisi yang sama. Metode evaluasi perpindahan panas dapat merujuk pada Incropera 8e [S4].</p>
 
 <h4>Contoh &amp; latihan</h4>
 <p>Dalam survei lapangan, sebuah katup panas dicatat memiliki laju rugi 180 W, sedangkan pipa lurus di dekatnya kehilangan 30 W per meter. Perbandingan sederhana menunjukkan katup itu setara dengan rugi 6 m pipa. Latihan: tentukan tindakan pemeriksaan yang diperlukan sebelum memilih penutup, termasuk memastikan katup tetap dapat dioperasikan.</p>
@@ -2277,7 +2277,7 @@
 <p><em>Removable blanket</em> atau <em>jacket</em> adalah selimut insulasi berpenutup yang dirancang untuk dilepas dan dipasang kembali. Suhu desain <em>T<sub>d</sub></em> adalah suhu maksimum yang dijadikan acuan pemilihan bahan pada kondisi layanan yang ditetapkan. Ketahanan suhu kain penutup dan bahan pengisi perlu ditinjau terpisah; kecocokan salah satunya tidak membuktikan kecocokan seluruh rakitan.</p>
 
 <h4>Rumus &amp; prosedur</h4>
-<p>Tentukan suhu dan lingkungan kerja, identifikasi kontur serta kebutuhan pembukaan, lalu pilih bahan dengan batas layanan yang sesuai. Buat pola mengikuti dimensi aktual; sisakan bagian yang memungkinkan penutupan rapat tanpa menekan komponen bergerak. Sebelum pemasangan, periksa jahitan, pengikat, dan label identifikasi. ASTM C680-23 [S2] dapat menjadi rujukan untuk estimasi perpindahan panas pada permukaan berinsulasi, tetapi pemilihan jaket tetap harus mempertimbangkan data produk dan kondisi proyek.</p>
+<p>Tentukan suhu dan lingkungan kerja, identifikasi kontur serta kebutuhan pembukaan, lalu pilih bahan dengan batas layanan yang sesuai. Buat pola mengikuti dimensi aktual; sisakan bagian yang memungkinkan penutupan rapat tanpa menekan komponen bergerak. Sebelum pemasangan, periksa jahitan, pengikat, dan label identifikasi. ASTM C680-23 [S1] dapat menjadi rujukan untuk estimasi perpindahan panas pada permukaan berinsulasi, tetapi pemilihan jaket tetap harus mempertimbangkan data produk dan kondisi proyek.</p>
 
 <h4>Contoh &amp; latihan</h4>
 <p>Katup kontrol pada jalur proses dibuka setiap bulan untuk pemeliharaan. Alih-alih membongkar insulasi pipa permanen, tim membuat jaket berpanel dengan penutup yang dapat dibuka dari sisi aktuator. Latihan: susun tiga pemeriksaan sebelum fabrikasi, termasuk pengukuran ruang gerak tuas dan pencatatan suhu maksimum operasi.</p>
@@ -2347,7 +2347,7 @@
 <p><em>Pipe shoe</em> adalah komponen penyangga yang dipasang pada pipa untuk meneruskan beban ke struktur. Klem gantungan menahan atau menggantung pipa pada sistem penopang. Jembatan termal ialah jalur konduksi yang melewati bagian dengan hambatan panas lebih rendah daripada insulasi di sekitarnya. Laju kalor melalui jalur tersebut dapat dinyatakan sebagai <em>Q̇</em>, tetapi geometri kontak menentukan besarnya.</p>
 
 <h4>Rumus &amp; prosedur</h4>
-<p>Petakan titik tumpuan, identifikasi kontak logam dan konfigurasi insulasi, lalu tinjau detail yang disetujui untuk jenis penyangga tersebut. Periksa apakah elemen pemutus termal atau blok penyangga yang ditentukan tersedia dan terpasang sesuai rancangan. Jangan memotong, mengganjal, atau memindahkan pipe shoe tanpa persetujuan teknis. Evaluasi konduksi dan perpindahan panas dapat dikaji dengan prinsip dalam Incropera 8e [S1], sementara penerapan detail harus mengikuti gambar proyek.</p>
+<p>Petakan titik tumpuan, identifikasi kontak logam dan konfigurasi insulasi, lalu tinjau detail yang disetujui untuk jenis penyangga tersebut. Periksa apakah elemen pemutus termal atau blok penyangga yang ditentukan tersedia dan terpasang sesuai rancangan. Jangan memotong, mengganjal, atau memindahkan pipe shoe tanpa persetujuan teknis. Evaluasi konduksi dan perpindahan panas dapat dikaji dengan prinsip dalam Incropera 8e [S4], sementara penerapan detail harus mengikuti gambar proyek.</p>
 
 <h4>Contoh &amp; latihan</h4>
 <p>Saat inspeksi rak, teknisi menemukan klem logam menyentuh pipa panas melalui celah pada selubung insulasi. Ia mencatat lokasi, suhu permukaan di sekitar klem, dan kondisi penutup, kemudian meminta peninjauan detail penyangga sebelum perbaikan. Latihan: buat daftar informasi yang harus disertakan dalam laporan agar rancangan koreksi dapat ditinjau.</p>
@@ -2382,7 +2382,7 @@
 <p>Checklist serah terima adalah daftar butir pemeriksaan yang diisi dan disahkan sesuai prosedur proyek. Status dapat ditandai <em>L</em> untuk lulus, <em>K</em> untuk koreksi, atau <em>NA</em> untuk tidak berlaku. Aksesibilitas berarti komponen dapat diperiksa atau dioperasikan sesuai kebutuhan tanpa pembongkaran yang tidak direncanakan pada insulasi di sekitarnya.</p>
 
 <h4>Rumus &amp; prosedur</h4>
-<p>Periksa daftar komponen terhadap gambar atau inventaris lapangan. Untuk setiap aksesori, konfirmasi penutupan, akses operasi, kondisi pengikat, dan identifikasi jaket yang dapat dilepas. Uji buka-tutup pada penutup yang dirancang untuk perawatan, lalu pastikan dapat dipasang kembali dengan benar. Foto kondisi akhir dan catat temuan beserta penanggung jawabnya. ASTM C680-23 [S2] dapat mendukung pertimbangan teknis perpindahan panas, tetapi penerimaan pekerjaan harus mengikuti kriteria inspeksi proyek.</p>
+<p>Periksa daftar komponen terhadap gambar atau inventaris lapangan. Untuk setiap aksesori, konfirmasi penutupan, akses operasi, kondisi pengikat, dan identifikasi jaket yang dapat dilepas. Uji buka-tutup pada penutup yang dirancang untuk perawatan, lalu pastikan dapat dipasang kembali dengan benar. Foto kondisi akhir dan catat temuan beserta penanggung jawabnya. ASTM C680-23 [S1] dapat mendukung pertimbangan teknis perpindahan panas, tetapi penerimaan pekerjaan harus mengikuti kriteria inspeksi proyek.</p>
 
 <h4>Contoh &amp; latihan</h4>
 <p>Pada jalur uap, pemeriksa menemukan jaket katup terpasang baik, tetapi akses ke baut drain tertutup oleh penutup yang tidak memiliki bukaan. Catatan diberi status K; kontraktor menyesuaikan panel akses, kemudian pemeriksa mengulang uji akses dan memperbarui status menjadi L. Latihan: susun rekaman minimum untuk menunjukkan urutan temuan, koreksi, dan verifikasi ulang.</p>
@@ -2782,13 +2782,13 @@
 </ul>
 
 <h4>Definisi &amp; notasi</h4>
-<p>Suhu radiometrik, \(T_r\), ialah suhu permukaan yang diperkirakan dari radiasi terukur berdasarkan pengaturan kamera. Emisivitas, \(\varepsilon\), menyatakan kemampuan permukaan memancarkan radiasi dibandingkan pemancar ideal; nilainya tidak boleh diasumsikan sama untuk semua jaket pipa.</p>
+<p>Suhu radiometrik, <em>T_r</em>, ialah suhu permukaan yang diperkirakan dari radiasi terukur berdasarkan pengaturan kamera. Emisivitas, <em>ε</em>, menyatakan kemampuan permukaan memancarkan radiasi dibandingkan pemancar ideal; nilainya tidak boleh diasumsikan sama untuk semua jaket pipa.</p>
 
 <h4>Rumus &amp; prosedur</h4>
-<p>Hubungan dasar pemancaran ideal dinyatakan \(E=\sigma T^4\), dengan \(E\) daya radiasi per satuan luas, \(\sigma\) konstanta Stefan–Boltzmann, dan \(T\) suhu mutlak. Untuk permukaan nyata, emisivitas dan radiasi pantulan turut memengaruhi sinyal. Atur parameter kamera, fokuskan pada area yang cukup besar, catat suhu pantulan yang relevan, lalu simpan termogram beserta kondisi inspeksi.</p>
+<p>Hubungan dasar pemancaran ideal dinyatakan <em>E=σ T^4</em>, dengan <em>E</em> daya radiasi per satuan luas, <em>σ</em> konstanta Stefan–Boltzmann, dan <em>T</em> suhu mutlak. Untuk permukaan nyata, emisivitas dan radiasi pantulan turut memengaruhi sinyal. Atur parameter kamera, fokuskan pada area yang cukup besar, catat suhu pantulan yang relevan, lalu simpan termogram beserta kondisi inspeksi.</p>
 
 <h4>Contoh &amp; latihan</h4>
-<p>Pada satu titik jaket yang stabil, kamera menampilkan \(T_r=62\ ^\circ\mathrm{C}\) setelah emisivitas ditetapkan berdasarkan permukaan. Catat nilai itu sebagai hasil bersyarat, bukan suhu pasti; ulangi pengukuran dari sudut berbeda dan bandingkan konsistensinya.</p>
+<p>Pada satu titik jaket yang stabil, kamera menampilkan <em>T_r=62 ^°C</em> setelah emisivitas ditetapkan berdasarkan permukaan. Catat nilai itu sebagai hasil bersyarat, bukan suhu pasti; ulangi pengukuran dari sudut berbeda dan bandingkan konsistensinya.</p>
 
 <h4>Batas Cakupan</h4>
 <p>Kamera mengukur radiasi permukaan yang terlihat, bukan suhu inti pipa atau ketebalan insulasi secara langsung. Pemeriksaan visual dan data proses tetap diperlukan untuk menafsirkan temuan.</p>
@@ -2811,13 +2811,13 @@
 
 <h4>Poin bahasan</h4>
 <ul>
-<li>Aluminium baru memiliki emisivitas sekitar \(\varepsilon \approx 0{,}10\), sehingga radiasi pantulan dapat dominan.</li>
+<li>Aluminium baru memiliki emisivitas sekitar <em>ε ≈ 0,10</em>, sehingga radiasi pantulan dapat dominan.</li>
 <li>Kamera dapat menangkap pantulan langit, operator, peralatan panas, atau objek lain di seberang pipa.</li>
 <li>Permukaan kusam, teroksidasi, atau dicat dapat memiliki perilaku radiometrik berbeda dari aluminium baru.</li>
 </ul>
 
 <h4>Definisi &amp; notasi</h4>
-<p>Emisivitas, \(\varepsilon\), adalah parameter yang mengaitkan radiasi permukaan dengan radiasi pemancar ideal pada suhu yang sama. Suhu pantulan, \(T_{\mathrm{ref}}\), mewakili pengaruh radiasi lingkungan yang dipantulkan menuju kamera; nilai ini bukan suhu jaket.</p>
+<p>Emisivitas, <em>ε</em>, adalah parameter yang mengaitkan radiasi permukaan dengan radiasi pemancar ideal pada suhu yang sama. Suhu pantulan, <em>T_ref</em>, mewakili pengaruh radiasi lingkungan yang dipantulkan menuju kamera; nilai ini bukan suhu jaket.</p>
 
 <h4>Rumus &amp; prosedur</h4>
 <p>Catat jenis dan kondisi permukaan sebelum pengukuran. Untuk aluminium baru, jangan memakai setelan emisivitas tinggi secara otomatis: gunakan nilai yang sesuai atau metode pembanding yang tervalidasi. Hindari posisi kamera yang memantulkan sumber panas, dan uji beberapa sudut pandang. Bila memakai pita ukur beremisivitas diketahui, tempelkan hanya jika aman dan diizinkan, tunggu kesetimbangan, lalu bandingkan pembacaan pada pita dan logam.</p>
@@ -2852,7 +2852,7 @@
 </ul>
 
 <h4>Definisi &amp; notasi</h4>
-<p>Anomali termal adalah perbedaan pola atau suhu permukaan terhadap area pembanding yang sejenis dalam kondisi serupa. \(T_a\) menyatakan suhu area anomali dan \(T_b\) suhu area pembanding; \(\Delta T=T_a-T_b\) hanya bermakna jika parameter dan kondisi pengukuran sebanding.</p>
+<p>Anomali termal adalah perbedaan pola atau suhu permukaan terhadap area pembanding yang sejenis dalam kondisi serupa. <em>T_a</em> menyatakan suhu area anomali dan <em>T_b</em> suhu area pembanding; <em>Δ T=T_a-T_b</em> hanya bermakna jika parameter dan kondisi pengukuran sebanding.</p>
 
 <h4>Rumus &amp; prosedur</h4>
 <p>Pindai jalur pipa secara berurutan, tandai posisi, ukuran, bentuk, dan orientasi anomali, lalu ambil citra tampak dan termal. Bandingkan dengan bagian pipa serupa yang kondisinya diketahui. Periksa sambungan dan penyangga secara visual dari jarak aman. Jangan menyimpulkan kebocoran uap hanya dari satu titik panas; gunakan pemeriksaan proses atau metode inspeksi lain yang sesuai.</p>
@@ -2887,7 +2887,7 @@
 </ul>
 
 <h4>Definisi &amp; notasi</h4>
-<p>Bias lingkungan adalah perubahan hasil ukur akibat kondisi luar yang bukan berasal dari perbedaan insulasi yang sedang dinilai. \(v\) menyatakan kecepatan angin, \(t\) waktu sejak pembasahan atau penyinaran, dan \(T_s\) suhu permukaan terukur.</p>
+<p>Bias lingkungan adalah perubahan hasil ukur akibat kondisi luar yang bukan berasal dari perbedaan insulasi yang sedang dinilai. <em>v</em> menyatakan kecepatan angin, <em>t</em> waktu sejak pembasahan atau penyinaran, dan <em>T_s</em> suhu permukaan terukur.</p>
 
 <h4>Rumus &amp; prosedur</h4>
 <p>Rencanakan inspeksi saat kondisi relatif stabil, misalnya pagi hari sebelum pemanasan surya kuat atau ketika mendung tanpa hujan. Catat arah dan kondisi angin, cuaca sebelumnya, paparan matahari, serta keadaan permukaan. Hindari membandingkan citra yang diambil sebelum dan sesudah hujan seolah-olah keduanya setara. Jika cuaca berubah selama survei, tandai bagian yang terpengaruh dan jadwalkan pengukuran ulang.</p>
@@ -2922,19 +2922,19 @@
 </ul>
 
 <h4>Definisi &amp; notasi</h4>
-<p>\(q'\) adalah laju perpindahan kalor per satuan panjang pipa, dalam W/m. \(T_s\) ialah suhu permukaan jaket, sedangkan \(T_\infty\) adalah suhu lingkungan. Nilai \(\Delta T=T_s-T_\infty\) membantu pemeriksaan kondisi batas, tetapi tidak cukup sendiri untuk menentukan \(q'\).</p>
+<p><em>q'</em> adalah laju perpindahan kalor per satuan panjang pipa, dalam W/m. <em>T_s</em> ialah suhu permukaan jaket, sedangkan <em>T_infty</em> adalah suhu lingkungan. Nilai <em>Δ T=T_s-T_infty</em> membantu pemeriksaan kondisi batas, tetapi tidak cukup sendiri untuk menentukan <em>q'</em>.</p>
 
 <h4>Rumus &amp; prosedur</h4>
-<p>Gunakan metode dan asumsi yang sesuai dengan ASTM C680-23, dengan geometri serta sifat termal yang terdokumentasi. Masukkan data operasi dan lingkungan, lalu hitung \(q'\) untuk kondisi aktual dan kondisi acuan yang mewakili perbaikan. Termogram dapat membantu memeriksa konsistensi suhu permukaan hasil model. Laporkan panjang segmen, parameter, satuan, asumsi, dan ketidakpastian; jangan mengubah \(\Delta T\) langsung menjadi W/m tanpa model perpindahan panas.</p>
+<p>Gunakan metode dan asumsi yang sesuai dengan ASTM C680-23, dengan geometri serta sifat termal yang terdokumentasi. Masukkan data operasi dan lingkungan, lalu hitung <em>q'</em> untuk kondisi aktual dan kondisi acuan yang mewakili perbaikan. Termogram dapat membantu memeriksa konsistensi suhu permukaan hasil model. Laporkan panjang segmen, parameter, satuan, asumsi, dan ketidakpastian; jangan mengubah <em>Δ T</em> langsung menjadi W/m tanpa model perpindahan panas.</p>
 
 <h4>Contoh &amp; latihan</h4>
-<p>Untuk segmen 10 m, perhitungan terdokumentasi menghasilkan \(q'=120\ \mathrm{W/m}\) pada kondisi saat ini dan \(q'=75\ \mathrm{W/m}\) setelah perbaikan yang dimodelkan. Selisih perkiraan daya ialah \(45\ \mathrm{W/m}\), atau 450 W untuk segmen tersebut. Angka ini adalah hasil model, bukan pembacaan langsung kamera.</p>
+<p>Untuk segmen 10 m, perhitungan terdokumentasi menghasilkan <em>q'=120 W/m</em> pada kondisi saat ini dan <em>q'=75 W/m</em> setelah perbaikan yang dimodelkan. Selisih perkiraan daya ialah <em>45 W/m</em>, atau 450 W untuk segmen tersebut. Angka ini adalah hasil model, bukan pembacaan langsung kamera.</p>
 
 <h4>Batas Cakupan</h4>
 <p>Termogram saja tidak mengungkap konduktivitas, ketebalan, atau kondisi bagian dalam insulasi. Estimasi tidak menggantikan pengukuran operasi dan evaluasi teknis.</p>
 
 <h4>Keterkaitan</h4>
-<p>Prioritas perbaikan dapat menggabungkan pola anomali, tingkat keyakinan inspeksi, dan selisih \(q'\) hasil perhitungan.</p>
+<p>Prioritas perbaikan dapat menggabungkan pola anomali, tingkat keyakinan inspeksi, dan selisih <em>q'</em> hasil perhitungan.</p>
 
 <h4>Kesalahan umum</h4>
 <p>Menghitung rugi kalor hanya dari selisih suhu permukaan mengabaikan resistansi termal dan perpindahan panas konveksi maupun radiasi. Jangan menyajikan angka model sebagai nilai pasti tanpa asumsi serta ketidakpastian.</p>
@@ -3175,7 +3175,7 @@
 <h4>Poin bahasan</h4>
 <ul>
 <li>Pisahkan kontribusi konveksi dari radiasi agar sumber kehilangan panas dapat ditinjau.</li>
-<li>Gunakan baseline telanjang konveksi 538,63 W/m + radiasi 549,28 W/m = 1.087,91 W/m [S4].</li>
+<li>Gunakan baseline telanjang konveksi 538,63 W/m (basis koefisien permukaan gabungan disederhanakan h_o = 10 W/(m²·K); berbeda dari baseline radiasi terpisah 1.087,91 W/m pada Bab 1/D & 18/B) + radiasi 549,28 W/m = 1.087,91 W/m [S4].</li>
 <li>Kalikan laju kehilangan dengan panjang pipa dan waktu operasi untuk memperoleh energi tahunan dalam kondisi asumsi tetap.</li>
 </ul>
 
@@ -3275,7 +3275,7 @@
 <p><strong>Brief:</strong> Kinerja insulasi bergantung pada kondisi lapisan selama masa operasi, bukan hanya mutu pemasangan awal. Inspeksi terencana membantu menemukan kerusakan, indikasi masuknya air, dan penyimpangan suhu yang perlu ditindaklanjuti.</p>
 
 <h4>Tujuan</h4>
-<p>Menetapkan pemantauan pascapemasangan untuk menjaga integritas jaket dan mendeteksi risiko korosi di bawah insulasi. Rencana inspeksi/CUI/termografi [S3] mengikuti prinsip pemeriksaan yang dirujuk ASTM C533 [S3].</p>
+<p>Menetapkan pemantauan pascapemasangan untuk menjaga integritas jaket dan mendeteksi risiko korosi di bawah insulasi. Rencana inspeksi, pemantauan CUI, dan termografi memakai estimasi rugi kalor ASTM C680-23 [S1]; acuan ASTM C533 [S3] hanya relevan apabila material yang diperiksa adalah calcium silicate.</p>
 
 <h4>Poin bahasan</h4>
 <ul>
