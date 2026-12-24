@@ -2,6430 +2,1425 @@
 
 <h2>Daftar Bab Buku 71</h2>
 
-<p><strong>Batas Cakupan:</strong> Kesetimbangan kimia pengantar: konstanta kesetimbangan Kp dan Kc; hubungan dengan Gibbs free energy; persen disosiasi; pengaruh temperatur terhadap kesetimbangan (van 't Hoff equation); kuantitas dalam campuran (mole fraction); aplikasi pada pembakaran (disosiasi CO2/H2O di temperatur tinggi); reaksi homogen dan heterogen pengantar; reaktor kimia sekilas; termokimia dan neraca entalpi pembakaran ada di Buku 69 (Konversi Energi dan Termofluida). TIDAK membahas kinetika reaksi penuh dan desain reaktor (di luar 12 bidang: bidang 07 KIMIA), tidak membahas kimia organik (di luar 12 bidang: bidang 07 KIMIA), dan tidak membahas pemodelan proses lengkap (belum dialokasikan — kandidat buku baru)</p>
+<p><strong>Batas Cakupan:</strong> Kesetimbangan kimia pengantar dari sudut pandang Termodinamika Teknik: kuantitas dalam campuran (fraksi mol, tekanan parsial), kriteria kesetimbangan kimia dan energi bebas Gibbs, konstanta kesetimbangan K_p dan K_c, persen disosiasi, pengaruh suhu terhadap K_p (persamaan van &#x27;t Hoff), pengaruh tekanan dan gas inert, aplikasi pada pembakaran (disosiasi CO2/H2O di suhu tinggi), serta pengantar reaksi homogen, heterogen, dan reaktor kimia sekilas. Termokimia dan neraca entalpi pembakaran dibahas pada Buku 69 (Konversi Energi dan Termofluida). Buku ini TIDAK membahas kinetika reaksi penuh dan desain reaktor industri (milik bidang 07 KIMIA), tidak membahas kimia organik (milik bidang 07 KIMIA), dan tidak membahas pemodelan proses kimia lengkap.</p>
 
 <details>
-<summary><h2>Bab 1: Peta dan kedudukan bahasan: kesetimbangan dan Reaksi Kimia Pengantar</h2></summary>
+<summary><h2>Bab 1: Kuantitas Campuran Gas dan Reaksi Stoikiometrik</h2></summary>
 
-<p><em>Konteks bab:</em> Di dalam susunan buku, bab ini termasuk kelompok bahasan buku "Kesetimbangan dan Reaksi Kimia Pengantar" (Bidang Teknik Mesin, cabang Konversi Energi dan Termofluida, kelompok Termodinamika Teknik). Isi bab bergerak melalui salah tafsir yang lazim mengenai peta dan kedudukan bahasan buku ini; Pertanyaan terbuka terkait peta dan kedudukan bahasan buku ini; Sejarah singkat pemahaman tentang peta dan kedudukan bahasan buku ini; Teknik pengukuran yang terkait dengan peta dan kedudukan bahasan buku ini. Uraian lengkapnya mengikuti Batas Cakupan buku yang tertulis pada awal berkas, dengan peta dan kedudukan bahasan: kesetimbangan dan Reaksi Kimia Pengantar sebagai benang merah bahasannya.</p>
+<p><strong>Catatan:</strong> Bab pembuka menyamakan notasi jumlah mol, fraksi mol, tekanan parsial, dan stoikiometri reaksi sebagai dasar perhitungan K_p.</p>
 
   <details>
-  <summary><h3>A. Salah tafsir yang lazim mengenai peta dan kedudukan bahasan buku ini</h3></summary>
-
+  <summary><h3>A. Jumlah Mol, Massa Molar, dan Fraksi Mol</h3></summary>
+  <p><strong>Catatan:</strong> Subbab 1A mengulas jumlah mol, massa molar, dan fraksi mol dalam kerangka kuantitas campuran gas dan reaksi stoikiometrik.</p>
   <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan peta dan kedudukan bahasan buku ini secara tepat dalam rangkaian peta dan kedudukan bahasan: kesetimbangan dan Reaksi Kimia Pengantar. Tujuan ini terukur dari langkah tertulis yang lengkap pada soal setara mengenai peta — bukan dari jawaban akhir yang ditebak tanpa alasan.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok salah tafsir yang lazim mengenai peta dalam peta dan kedudukan bahasan: kesetimbangan dan Reaksi Kimia Pengantar</li>
-    <li>Pokok kedudukan bahasan buku ini pada subbab ini</li>
-    <li>Kerangka: Hukum I: neraca energi masuk-keluar-ubah simpanan; dimensi hitung terkait: Rankine rasio kerja balik jauh lebih baik dari Carnot uap</li>
-    <li>Fokus bahasan: besaran penentu hasil pada pokok ini</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Definisi kerja yang dipakai sejak subbab ini: peta dan kedudukan bahasan buku ini dipahami mengikuti pakem kelompok Termodinamika Teknik — Hukum I: neraca energi masuk-keluar-ubah simpanan. Istilah penyusunnya — peta; kedudukan bahasan buku ini — didefinisikan satu per satu sebelum dipakai, dan istilah yang mirip tetapi berlainan makna ditegaskan batasnya terhadap pokok tetangga di dalam peta dan kedudukan bahasan: kesetimbangan dan Reaksi Kimia Pengantar. Notasi serta singkatan ditulis lengkap saat pertama kali muncul (nama besaran, simbol, dan satuannya bila ada), kemudian dipakai secara konsisten sampai akhir bab; lambang yang sama tidak dibiarkan bergeser arti antar subbab.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Prosedur pada peta dan kedudukan bahasan buku ini bertumpu pada pakem kelompok ini: entropi generasi selalu &amp;gt;= 0 pada sistem terisolasi. Setiap pemakaiannya ditulis sebagai urutan langkah yang dapat diperiksa ulang oleh pembaca lain.</p>
-  <ul>
-    <li>Tulis ulang soal peta dan kedudukan bahasan buku ini dengan kalimat sendiri: apa datanya, apa yang dicari.</li>
-    <li>Periksa syarat berlakunya pakem pada data tersebut dan tuliskan alasan pemilihan kaidahnya di tepi pengerjaan.</li>
-    <li>Kerjakan substitusi tahap demi tahap tanpa melompat baris, jaga konsistensi satuan dan tanda pada setiap baris.</li>
-    <li>Tutup dengan uji balik: cocokkan hasil terhadap taksiran awal dan terhadap bunyi pertanyaan semula.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Satu contoh penuh membuka subbab ini: dari situasi peta dan kedudukan bahasan: kesetimbangan dan Reaksi Kimia Pengantar diambil kasus yang memuat peta, lalu peta dan kedudukan bahasan buku ini dikerjakan mengikuti pakem tabel uap membedakan cair jenuh, campuran, dan superheat sampai diperoleh hasil yang ditafsirkan maknanya dalam situasi tersebut.</p>
-  <ul>
-    <li>Latihan meniru: selesaikan kasus sejajar dengan mengganti data peta dari contoh, tanpa mengubah urutan langkahnya.</li>
-    <li>Latihan mengubah: susun ulang kasusnya sehingga peta dan kedudukan bahasan buku ini harus dimulai dari besaran yang berbeda, dan jelaskan penyesuaian langkahnya.</li>
-    <li>Latihan menilai: bandingkan dua pengerjaan yang sama-sama sampai ke jawaban; tentukan mana yang alasannya sah dan tulis dasar penilaiannya.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Di sini peta dan kedudukan bahasan: kesetimbangan dan Reaksi Kimia Pengantar dibatasi pada pokok judul subbab ini saja. Ruang subbab berikutnya ("Pertanyaan terbuka terkait peta dan kedudukan bahasan buku ini") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Sebagai subbab pembuka, peta dan kedudukan bahasan buku ini meletakkan bekal bagi seluruh rangkaian peta dan kedudukan bahasan: kesetimbangan dan Reaksi Kimia Pengantar. Ke depan, hasilnya diteruskan ke "Pertanyaan terbuka terkait peta dan kedudukan bahasan buku ini", yang memakai pokok ini sebagai langkah awal pengerjaannya. Dalam susunan cabang Konversi Energi dan Termofluida, subbab ini menempati simpul yang menghubungkan peta dan kedudukan bahasan: kesetimbangan dan Reaksi Kimia Pengantar dengan pakem Rankine rasio kerja balik jauh lebih baik dari Carnot uap; menguasainya membuat pakem-pakem tetangga dalam bab ini terbaca sebagai satu kesatuan.</p>
-
-  <h4>Kesalahan umum</h4>
-  <p>Pada peta dan kedudukan bahasan buku ini, kekeliruan khas pembaca adalah tertukar antara peta dan kedudukan bahasan buku ini, serta lalai menuliskan satuan atau tanda pada hasil antara. Karena itu subbab ini meletakkan dua pengerjaan berdampingan — yang keliru dan yang benar — dan meminta pembaca menemukan baris pertama yang menyimpang sebelum membaca perbaikannya.</p>
-
+  <h4>Tujuan</h4><p>Menghitung komposisi campuran gas pereaksi dan produk dalam satuan mol dan fraksi mol.</p>
+  <h4>Poin bahasan</h4><p>Hubungan N_i = m_i / M_i; N_tot = ΣN_i; fraksi mol y_i = N_i / N_tot; sifat Σy_i = 1; peran koefisien stoikiometri ν_i.</p>
+  <h4>Definisi &amp; notasi</h4><p>N_i = mol komponen-i (kmol); y_i = fraksi mol; M_i = massa molar (kg/kmol); rujukan Cengel et al. (2019).</p>
+  <h4>Rumus &amp; prosedur</h4><p>Langkah 1) tulis seluruh spesies dalam tabel mol, 2) jumlahkan N_tot, 3) bagi tiap N_i dengan N_tot untuk memperoleh y_i dan periksa Σy_i = 1.</p>
+  <h4>Contoh &amp; latihan</h4><p>Contoh: pada disosiasi 1 kmol CO2 sebesar 5% (α = 0,05), terdapat 0,95 kmol CO2, 0,05 kmol CO, dan 0,025 kmol O2 (N_tot = 1,025 kmol) sehingga y_CO2 = 0,9268, y_CO = 0,0488, dan y_O2 = 0,0244. Latihan: cek jumlah ketiga fraksi mol (kunci: 1,0000).</p>
+  <h4>Batas Cakupan</h4><p>Tidak membahas mekanisme reaksi elementer bertahap (bidang 07 KIMIA).</p>
+  <h4>Keterkaitan</h4><p>Menjadi prasyarat kuantitatif untuk seluruh persamaan K_p pada Bab 4–12.</p>
+  <h4>Kesalahan umum</h4><p>Menjumlahkan koefisien mol awal sebagai N_tot saat jumlah mol produk berbeda dari reaktan.</p>
   </details>
 
   <details>
-  <summary><h3>B. Pertanyaan terbuka terkait peta dan kedudukan bahasan buku ini</h3></summary>
-
+  <summary><h3>B. Tekanan Parsial dan Hukum Dalton dalam Campuran</h3></summary>
+  <p><strong>Catatan:</strong> Subbab 1B mengulas tekanan parsial dan hukum dalton dalam campuran dalam kerangka kuantitas campuran gas dan reaksi stoikiometrik.</p>
   <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan peta dan kedudukan bahasan buku ini secara tepat dalam rangkaian peta dan kedudukan bahasan: kesetimbangan dan Reaksi Kimia Pengantar. Pada akhir subbab, pembaca sanggup membedakan peta dari kedudukan bahasan buku ini dan memilih pendekatan yang tepat untuk masing-masing di dalam peta dan kedudukan bahasan: kesetimbangan dan Reaksi Kimia Pengantar.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok pertanyaan terbuka terkait peta dalam peta dan kedudukan bahasan: kesetimbangan dan Reaksi Kimia Pengantar</li>
-    <li>Pokok kedudukan bahasan buku ini pada subbab ini</li>
-    <li>Kerangka: Rankine rasio kerja balik jauh lebih baik dari Carnot uap; dimensi hitung terkait: eksergi mengukur bagian energi yang dapat menjadi kerja</li>
-    <li>Fokus bahasan: cara memeriksa kebenaran hasil pada pokok ini</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Pengertian pokok yang dikunci di subbab ini ialah peta dan kedudukan bahasan buku ini, dibaca persis dalam pakem kelompok Termodinamika Teknik: sistem, lingkungan, dan batas: tiga kata kunci analisis. Unsur istilah yang menyusunnya (peta; kedudukan bahasan buku ini) diurai lebih dulu, sebab kekeliruan pada peta dan kedudukan bahasan: kesetimbangan dan Reaksi Kimia Pengantar umumnya berawal dari istilah yang tertukar. Setiap lambang diperkenalkan bersama nama besaran dan satuannya, lalu dipertahankan maknanya sampai bab berakhir.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Rumus tumpuan subbab ini adalah pakem kelompok berikut: tabel uap membedakan cair jenuh, campuran, dan superheat. Hubungan itu dipakai hanya setelah syarat pada data terpenuhi, bukan dihafal lepas dari konteks peta dan kedudukan bahasan buku ini.</p>
-  <ul>
-    <li>Catat besaran yang diketahui dan yang ditanyakan pada peta dan kedudukan bahasan buku ini, lengkap dengan satuan dan tandanya.</li>
-    <li>Tentukan kaidah dari pakem di atas yang syaratnya cocok dengan data; bila syaratnya tidak terpenuhi, kembali ke definisi pada label sebelumnya.</li>
-    <li>Ganti nilai ke dalam rumus selangkah demi selangkah — satu baris untuk satu operasi — supaya titik kekeliruan mudah dilacak.</li>
-    <li>Periksa hasil dengan taksiran kasar dan dengan memasukkannya kembali ke hubungan awal; hasil baru diterima bila kedua pemeriksaan itu lolos.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Contoh yang dikerjakan sampai tuntas memakai sebuah soal terstruktur tentang peta dan kedudukan bahasan: kesetimbangan dan Reaksi Kimia Pengantar yang memuat peta: diketahui dan ditanyakan ditulis lebih dulu, pakem proses isentropik adalah patokan ideal turbin dan kompresor diterapkan pada peta dan kedudukan bahasan buku ini baris demi baris disertai alasan tiap langkah, dan hasil akhirnya ditafsirkan kembali ke bunyi soal — tidak berhenti pada angka.</p>
-  <ul>
-    <li>Soal tiruan: kerjakan kembali contoh dengan data pada peta diganti; selesaikan sebelum membuka pembahasan.</li>
-    <li>Soal ubahan: tukar besaran yang ditanyakan pada peta dan kedudukan bahasan buku ini, lalu tunjukkan langkah mana yang berubah karenanya.</li>
-    <li>Soal penalaran: periksa pengerjaan teman yang disediakan di subbab ini, temukan baris pertamanya yang keliru, dan perbaiki dengan alasan tertulis.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Di sini peta dan kedudukan bahasan: kesetimbangan dan Reaksi Kimia Pengantar dibatasi pada pokok judul subbab ini saja. Ruang subbab sebelumnya ("Salah tafsir yang lazim mengenai peta dan kedudukan bahasan buku ini") dan subbab berikutnya ("Sejarah singkat pemahaman tentang peta dan kedudukan bahasan buku ini") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Salah tafsir yang lazim mengenai peta dan kedudukan bahasan buku ini" sebagai bekal masuk; tanpa bekal itu, peta dan kedudukan bahasan buku ini kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Sejarah singkat pemahaman tentang peta dan kedudukan bahasan buku ini", yang memakai pokok ini sebagai langkah awal pengerjaannya. Pada peta cabang Konversi Energi dan Termofluida, pokok ini bertumpu pada pakem eksergi mengukur bagian energi yang dapat menjadi kerja dan menjadi prasyarat membaca pakem lain dalam bab yang sama.</p>
-
+  <h4>Tujuan</h4><p>Menghubungkan fraksi mol dengan tekanan parsial gas ideal pada reaksi kesetimbangan.</p>
+  <h4>Poin bahasan</h4><p>Definisi tekanan parsial P_i = y_i · P_tot; asumsi gas ideal campuran Dalton; hubungan ΣP_i = P_tot.</p>
+  <h4>Definisi &amp; notasi</h4><p>P_i = y_i · P (atm atau bar); rujukan Moran et al. (2018).</p>
+  <h4>Rumus &amp; prosedur</h4><p>Langkah 1) hitung y_i pada keadaan setimbang, 2) kalikan dengan tekanan total campuran P, 3) masukkan P_i ke dalam ekspresi K_p.</p>
+  <h4>Contoh &amp; latihan</h4><p>Contoh: pada campuran CO2 terdisosiasi 5% (subbab 1A) pada P = 1 atm, tekanan parsialnya adalah P_CO2 = 0,9268 atm, P_CO = 0,0488 atm, dan P_O2 = 0,0244 atm. Latihan: hitung tekanan parsial bila P_tot naik menjadi 10 atm (kunci: dikalikan 10).</p>
+  <h4>Batas Cakupan</h4><p>Tidak membahas fugacity campuran gas nyata bertekanan sangat tinggi.</p>
+  <h4>Keterkaitan</h4><p>Menjembatani fraksi mol (1A) ke definisi K_p (Bab 4).</p>
+  <h4>Kesalahan umum</h4><p>Memakai tekanan parsial awal sebelum reaksi terjadi saat menghitung konstanta kesetimbangan.</p>
   </details>
 
   <details>
-  <summary><h3>C. Sejarah singkat pemahaman tentang peta dan kedudukan bahasan buku ini</h3></summary>
-
+  <summary><h3>C. Koefisien Stoikiometri dan Perubahan Jumlah Mol (Δn)</h3></summary>
+  <p><strong>Catatan:</strong> Subbab 1C mengulas koefisien stoikiometri dan perubahan jumlah mol (δn) dalam kerangka kuantitas campuran gas dan reaksi stoikiometrik.</p>
   <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan peta dan kedudukan bahasan buku ini secara tepat dalam rangkaian peta dan kedudukan bahasan: kesetimbangan dan Reaksi Kimia Pengantar. Keberhasilan subbab ini tampak ketika pembaca mengerjakan ulang pokok peta tanpa membuka contoh dan mampu menyebutkan syarat yang membuat pengerjaannya sah.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok sejarah singkat pemahaman tentang peta dalam peta dan kedudukan bahasan: kesetimbangan dan Reaksi Kimia Pengantar</li>
-    <li>Pokok kedudukan bahasan buku ini pada subbab ini</li>
-    <li>Kerangka: tabel uap membedakan cair jenuh, campuran, dan superheat; dimensi hitung terkait: proses isentropik adalah patokan ideal turbin dan kompresor</li>
-    <li>Fokus bahasan: butir yang diteruskan dari pokok ini ke subbab berikutnya</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Pengertian pokok yang dikunci di subbab ini ialah peta dan kedudukan bahasan buku ini, dibaca persis dalam pakem kelompok Termodinamika Teknik: Hukum I: neraca energi masuk-keluar-ubah simpanan. Istilah penyusunnya — peta; kedudukan bahasan buku ini — didefinisikan satu per satu sebelum dipakai, dan istilah yang mirip tetapi berlainan makna ditegaskan batasnya terhadap pokok tetangga di dalam peta dan kedudukan bahasan: kesetimbangan dan Reaksi Kimia Pengantar. Notasi serta singkatan ditulis lengkap saat pertama kali muncul (nama besaran, simbol, dan satuannya bila ada), kemudian dipakai secara konsisten sampai akhir bab; lambang yang sama tidak dibiarkan bergeser arti antar subbab.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Rumus tumpuan subbab ini adalah pakem kelompok berikut: sistem, lingkungan, dan batas: tiga kata kunci analisis. Hubungan itu dipakai hanya setelah syarat pada data terpenuhi, bukan dihafal lepas dari konteks peta dan kedudukan bahasan buku ini.</p>
-  <ul>
-    <li>Catat besaran yang diketahui dan yang ditanyakan pada peta dan kedudukan bahasan buku ini, lengkap dengan satuan dan tandanya.</li>
-    <li>Tentukan kaidah dari pakem di atas yang syaratnya cocok dengan data; bila syaratnya tidak terpenuhi, kembali ke definisi pada label sebelumnya.</li>
-    <li>Ganti nilai ke dalam rumus selangkah demi selangkah — satu baris untuk satu operasi — supaya titik kekeliruan mudah dilacak.</li>
-    <li>Periksa hasil dengan taksiran kasar dan dengan memasukkannya kembali ke hubungan awal; hasil baru diterima bila kedua pemeriksaan itu lolos.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Contoh yang dikerjakan sampai tuntas memakai sebuah soal terstruktur tentang peta dan kedudukan bahasan: kesetimbangan dan Reaksi Kimia Pengantar yang memuat peta: diketahui dan ditanyakan ditulis lebih dulu, pakem entropi generasi selalu &amp;gt;= 0 pada sistem terisolasi diterapkan pada peta dan kedudukan bahasan buku ini baris demi baris disertai alasan tiap langkah, dan hasil akhirnya ditafsirkan kembali ke bunyi soal — tidak berhenti pada angka.</p>
-  <ul>
-    <li>Soal tiruan: kerjakan kembali contoh dengan data pada peta diganti; selesaikan sebelum membuka pembahasan.</li>
-    <li>Soal ubahan: tukar besaran yang ditanyakan pada peta dan kedudukan bahasan buku ini, lalu tunjukkan langkah mana yang berubah karenanya.</li>
-    <li>Soal penalaran: periksa pengerjaan teman yang disediakan di subbab ini, temukan baris pertamanya yang keliru, dan perbaiki dengan alasan tertulis.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Ruang lingkup subbab ini ialah pokok judulnya di dalam peta dan kedudukan bahasan: kesetimbangan dan Reaksi Kimia Pengantar. Ruang subbab sebelumnya ("Pertanyaan terbuka terkait peta dan kedudukan bahasan buku ini") dan subbab berikutnya ("Teknik pengukuran yang terkait dengan peta dan kedudukan bahasan buku ini") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Pertanyaan terbuka terkait peta dan kedudukan bahasan buku ini" sebagai bekal masuk; tanpa bekal itu, peta dan kedudukan bahasan buku ini kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Teknik pengukuran yang terkait dengan peta dan kedudukan bahasan buku ini", yang memakai pokok ini sebagai langkah awal pengerjaannya. Pada peta cabang Konversi Energi dan Termofluida, pokok ini bertumpu pada pakem Rankine rasio kerja balik jauh lebih baik dari Carnot uap dan menjadi prasyarat membaca pakem lain dalam bab yang sama.</p>
-
+  <h4>Tujuan</h4><p>Menentukan nilai Δn untuk memprediksi sensitivitas reaksi terhadap tekanan.</p>
+  <h4>Poin bahasan</h4><p>Definisi Δn = Σν_produk − Σν_reaktan (hanya spesies gas); arti Δn positif, nol, dan negatif.</p>
+  <h4>Definisi &amp; notasi</h4><p>Δn = (ν_C + ν_D) − (ν_A + ν_B); rujukan Borgnakke &amp; Sonntag (2019).</p>
+  <h4>Rumus &amp; prosedur</h4><p>Langkah 1) setarakan persamaan reaksi kimia, 2) hitung jumlah koefisien gas di sisi kanan dan kiri, 3) kurangkan kanan minus kiri.</p>
+  <h4>Contoh &amp; latihan</h4><p>Contoh: untuk CO + 0,5 O2 ↔ CO2 nilai Δn = 1 − 1,5 = −0,5; untuk disosiasi CO2 ↔ CO + 0,5 O2 nilai Δn = +0,5; untuk N2 + 3 H2 ↔ 2 NH3 nilai Δn = −2. Latihan: hitung Δn untuk H2 + Cl2 ↔ 2 HCl (kunci: 0).</p>
+  <h4>Batas Cakupan</h4><p>Tidak membahas reaksi polimerisasi makromolekul.</p>
+  <h4>Keterkaitan</h4><p>Menjadi parameter kunci dalam konversi K_p–K_c (Bab 5) dan efek tekanan (Bab 9).</p>
+  <h4>Kesalahan umum</h4><p>Memasukkan fasa padat (C_s) atau cair murni ke dalam perhitungan Δn gas.</p>
   </details>
 
   <details>
-  <summary><h3>D. Teknik pengukuran yang terkait dengan peta dan kedudukan bahasan buku ini</h3></summary>
-
+  <summary><h3>D. Peran Komponen Inert dalam Campuran Reaktif</h3></summary>
+  <p><strong>Catatan:</strong> Subbab 1D mengulas peran komponen inert dalam campuran reaktif dalam kerangka kuantitas campuran gas dan reaksi stoikiometrik.</p>
   <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan peta dan kedudukan bahasan buku ini secara tepat dalam rangkaian peta dan kedudukan bahasan: kesetimbangan dan Reaksi Kimia Pengantar. Pada akhir subbab, pembaca sanggup membedakan peta dari kedudukan bahasan buku ini dan memilih pendekatan yang tepat untuk masing-masing di dalam peta dan kedudukan bahasan: kesetimbangan dan Reaksi Kimia Pengantar.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok teknik pengukuran yang terkait dengan peta dalam peta dan kedudukan bahasan: kesetimbangan dan Reaksi Kimia Pengantar</li>
-    <li>Pokok kedudukan bahasan buku ini pada subbab ini</li>
-    <li>Kerangka: proses isentropik adalah patokan ideal turbin dan kompresor; kerangka kerja terkait: sistem, lingkungan, dan batas: tiga kata kunci analisis</li>
-    <li>Fokus bahasan: pengertian dan kedudukan pokok ini dalam babnya</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Pengertian pokok yang dikunci di subbab ini ialah peta dan kedudukan bahasan buku ini, dibaca persis dalam pakem kelompok Termodinamika Teknik: entropi generasi selalu &amp;gt;= 0 pada sistem terisolasi. Unsur istilah yang menyusunnya (peta; kedudukan bahasan buku ini) diurai lebih dulu, sebab kekeliruan pada peta dan kedudukan bahasan: kesetimbangan dan Reaksi Kimia Pengantar umumnya berawal dari istilah yang tertukar. Setiap lambang diperkenalkan bersama nama besaran dan satuannya, lalu dipertahankan maknanya sampai bab berakhir.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Rumus tumpuan subbab ini adalah pakem kelompok berikut: eksergi mengukur bagian energi yang dapat menjadi kerja. Hubungan itu dipakai hanya setelah syarat pada data terpenuhi, bukan dihafal lepas dari konteks peta dan kedudukan bahasan buku ini.</p>
-  <ul>
-    <li>Catat besaran yang diketahui dan yang ditanyakan pada peta dan kedudukan bahasan buku ini, lengkap dengan satuan dan tandanya.</li>
-    <li>Tentukan kaidah dari pakem di atas yang syaratnya cocok dengan data; bila syaratnya tidak terpenuhi, kembali ke definisi pada label sebelumnya.</li>
-    <li>Ganti nilai ke dalam rumus selangkah demi selangkah — satu baris untuk satu operasi — supaya titik kekeliruan mudah dilacak.</li>
-    <li>Periksa hasil dengan taksiran kasar dan dengan memasukkannya kembali ke hubungan awal; hasil baru diterima bila kedua pemeriksaan itu lolos.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Contoh yang dikerjakan sampai tuntas memakai sebuah soal terstruktur tentang peta dan kedudukan bahasan: kesetimbangan dan Reaksi Kimia Pengantar yang memuat peta: diketahui dan ditanyakan ditulis lebih dulu, pakem Hukum I: neraca energi masuk-keluar-ubah simpanan diterapkan pada peta dan kedudukan bahasan buku ini baris demi baris disertai alasan tiap langkah, dan hasil akhirnya ditafsirkan kembali ke bunyi soal — tidak berhenti pada angka.</p>
-  <ul>
-    <li>Soal tiruan: kerjakan kembali contoh dengan data pada peta diganti; selesaikan sebelum membuka pembahasan.</li>
-    <li>Soal ubahan: tukar besaran yang ditanyakan pada peta dan kedudukan bahasan buku ini, lalu tunjukkan langkah mana yang berubah karenanya.</li>
-    <li>Soal penalaran: periksa pengerjaan teman yang disediakan di subbab ini, temukan baris pertamanya yang keliru, dan perbaiki dengan alasan tertulis.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Ruang lingkup subbab ini ialah pokok judulnya di dalam peta dan kedudukan bahasan: kesetimbangan dan Reaksi Kimia Pengantar. Ruang subbab sebelumnya ("Sejarah singkat pemahaman tentang peta dan kedudukan bahasan buku ini") dan subbab berikutnya ("Perbandingan dengan pendekatan lain dalam peta dan kedudukan bahasan buku ini") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Sejarah singkat pemahaman tentang peta dan kedudukan bahasan buku ini" sebagai bekal masuk; tanpa bekal itu, peta dan kedudukan bahasan buku ini kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Perbandingan dengan pendekatan lain dalam peta dan kedudukan bahasan buku ini", yang memakai pokok ini sebagai langkah awal pengerjaannya. Pada peta cabang Konversi Energi dan Termofluida, pokok ini bertumpu pada pakem Rankine rasio kerja balik jauh lebih baik dari Carnot uap dan menjadi prasyarat membaca pakem lain dalam bab yang sama.</p>
-
-  <h4>Kesalahan umum</h4>
-  <p>Kekeliruan yang paling sering muncul pada peta dan kedudukan bahasan buku ini ialah melompat ke hitungan sebelum memeriksa syarat kaidah yang dipakai (eksergi mengukur bagian energi yang dapat menjadi kerja); hasilnya tampak rapi padahal tidak berlaku. Subbab ini menandai titik periksa syarat itu secara eksplisit dan menampilkan satu pengerjaan keliru yang lalu diperbaiki baris demi baris.</p>
-
+  <h4>Tujuan</h4><p>Membedakan spesies yang tidak ikut bereaksi (seperti N2 dari udara) dari pereaksi aktif.</p>
+  <h4>Poin bahasan</h4><p>N2 pada pembakaran udara tetap utuh secara stoikiometrik namun ikut memperbesar N_tot; penurunan tekanan parsial pereaksi/produk saat gas inert ditambahkan.</p>
+  <h4>Definisi &amp; notasi</h4><p>N_inert = konstan pada neraca mol; N_tot = N_reaktif + N_inert; rujukan Cengel et al. (2019).</p>
+  <h4>Rumus &amp; prosedur</h4><p>Langkah 1) sertakan mol inert pada kolom tabel ICE, 2) pastikan perubahan mol inert = 0, 3) wajib masukkan N_inert dalam penyebut fraksi mol y_i.</p>
+  <h4>Contoh &amp; latihan</h4><p>Contoh: bila 3,76 kmol N2 hadir bersama 1 kmol O2, maka N2 tidak muncul dalam rasio K_p secara langsung, namun mengubah N_tot sehingga menggeser derajat disosiasi. Latihan: jelaskan efek menambah argon ke reaksi CO2 ↔ CO + 0,5 O2 pada tekanan tetap.</p>
+  <h4>Batas Cakupan</h4><p>Tidak membahas pembentukan NO_x termal di suhu ekstrem (pengantar di Bab 12).</p>
+  <h4>Keterkaitan</h4><p>Menyiapkan analisis pembakaran udara nyata pada Bab 11–12.</p>
+  <h4>Kesalahan umum</h4><p>Menghilangkan mol N2 dari penyebut N_tot saat menghitung fraksi mol produk pembakaran.</p>
   </details>
 
   <details>
-  <summary><h3>E. Perbandingan dengan pendekatan lain dalam peta dan kedudukan bahasan buku ini</h3></summary>
-
+  <summary><h3>E. Tabel Neraca Mol Reaksi (ICE Table)</h3></summary>
+  <p><strong>Catatan:</strong> Subbab 1E mengulas tabel neraca mol reaksi (ice table) dalam kerangka kuantitas campuran gas dan reaksi stoikiometrik.</p>
   <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan peta dan kedudukan bahasan buku ini secara tepat dalam rangkaian peta dan kedudukan bahasan: kesetimbangan dan Reaksi Kimia Pengantar. Tujuan ini terukur dari langkah tertulis yang lengkap pada soal setara mengenai peta — bukan dari jawaban akhir yang ditebak tanpa alasan.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok perbandingan dengan pendekatan lain dalam peta dalam peta dan kedudukan bahasan: kesetimbangan dan Reaksi Kimia Pengantar</li>
-    <li>Pokok kedudukan bahasan buku ini pada subbab ini</li>
-    <li>Kerangka: sistem, lingkungan, dan batas: tiga kata kunci analisis; kerangka kerja terkait: Hukum I: neraca energi masuk-keluar-ubah simpanan</li>
-    <li>Fokus bahasan: penerapannya pada contoh dalam bab yang sama</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Definisi kerja yang dipakai sejak subbab ini: peta dan kedudukan bahasan buku ini dipahami mengikuti pakem kelompok Termodinamika Teknik — proses isentropik adalah patokan ideal turbin dan kompresor. Unsur istilah yang menyusunnya (peta; kedudukan bahasan buku ini) diurai lebih dulu, sebab kekeliruan pada peta dan kedudukan bahasan: kesetimbangan dan Reaksi Kimia Pengantar umumnya berawal dari istilah yang tertukar. Setiap lambang diperkenalkan bersama nama besaran dan satuannya, lalu dipertahankan maknanya sampai bab berakhir.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Prosedur pada peta dan kedudukan bahasan buku ini bertumpu pada pakem kelompok ini: entropi generasi selalu &amp;gt;= 0 pada sistem terisolasi. Setiap pemakaiannya ditulis sebagai urutan langkah yang dapat diperiksa ulang oleh pembaca lain.</p>
-  <ul>
-    <li>Tulis ulang soal peta dan kedudukan bahasan buku ini dengan kalimat sendiri: apa datanya, apa yang dicari.</li>
-    <li>Periksa syarat berlakunya pakem pada data tersebut dan tuliskan alasan pemilihan kaidahnya di tepi pengerjaan.</li>
-    <li>Kerjakan substitusi tahap demi tahap tanpa melompat baris, jaga konsistensi satuan dan tanda pada setiap baris.</li>
-    <li>Tutup dengan uji balik: cocokkan hasil terhadap taksiran awal dan terhadap bunyi pertanyaan semula.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Satu contoh penuh membuka subbab ini: dari situasi peta dan kedudukan bahasan: kesetimbangan dan Reaksi Kimia Pengantar diambil kasus yang memuat peta, lalu peta dan kedudukan bahasan buku ini dikerjakan mengikuti pakem eksergi mengukur bagian energi yang dapat menjadi kerja sampai diperoleh hasil yang ditafsirkan maknanya dalam situasi tersebut.</p>
-  <ul>
-    <li>Latihan meniru: selesaikan kasus sejajar dengan mengganti data peta dari contoh, tanpa mengubah urutan langkahnya.</li>
-    <li>Latihan mengubah: susun ulang kasusnya sehingga peta dan kedudukan bahasan buku ini harus dimulai dari besaran yang berbeda, dan jelaskan penyesuaian langkahnya.</li>
-    <li>Latihan menilai: bandingkan dua pengerjaan yang sama-sama sampai ke jawaban; tentukan mana yang alasannya sah dan tulis dasar penilaiannya.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Di sini peta dan kedudukan bahasan: kesetimbangan dan Reaksi Kimia Pengantar dibatasi pada pokok judul subbab ini saja. Ruang subbab sebelumnya ("Teknik pengukuran yang terkait dengan peta dan kedudukan bahasan buku ini") dan subbab berikutnya ("Sintesis sementara mengenai peta dan kedudukan bahasan buku ini") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Teknik pengukuran yang terkait dengan peta dan kedudukan bahasan buku ini" sebagai bekal masuk; tanpa bekal itu, peta dan kedudukan bahasan buku ini kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Sintesis sementara mengenai peta dan kedudukan bahasan buku ini", yang memakai pokok ini sebagai langkah awal pengerjaannya. Dalam susunan cabang Konversi Energi dan Termofluida, subbab ini menempati simpul yang menghubungkan peta dan kedudukan bahasan: kesetimbangan dan Reaksi Kimia Pengantar dengan pakem Hukum I: neraca energi masuk-keluar-ubah simpanan; menguasainya membuat pakem-pakem tetangga dalam bab ini terbaca sebagai satu kesatuan.</p>
-
-  </details>
-
-  <details>
-  <summary><h3>F. Sintesis sementara mengenai peta dan kedudukan bahasan buku ini</h3></summary>
-
-  <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan peta dan kedudukan bahasan buku ini secara tepat dalam rangkaian peta dan kedudukan bahasan: kesetimbangan dan Reaksi Kimia Pengantar. Pembaca dinyatakan tuntas bila sanggup memeriksa kewajaran hasil peta dan menunjukkan letak kekeliruan pada pengerjaan yang sengaja dibuat menyimpang.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok sintesis sementara mengenai peta dalam peta dan kedudukan bahasan: kesetimbangan dan Reaksi Kimia Pengantar</li>
-    <li>Pokok kedudukan bahasan buku ini pada subbab ini</li>
-    <li>Kerangka: tabel uap membedakan cair jenuh, campuran, dan superheat; kerangka kerja terkait: entropi generasi selalu &gt;= 0 pada sistem terisolasi</li>
-    <li>Fokus bahasan: cara memeriksa kebenaran hasil pada pokok ini</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Pengertian pokok yang dikunci di subbab ini ialah peta dan kedudukan bahasan buku ini, dibaca persis dalam pakem kelompok Termodinamika Teknik: sistem, lingkungan, dan batas: tiga kata kunci analisis. Istilah penyusunnya — peta; kedudukan bahasan buku ini — didefinisikan satu per satu sebelum dipakai, dan istilah yang mirip tetapi berlainan makna ditegaskan batasnya terhadap pokok tetangga di dalam peta dan kedudukan bahasan: kesetimbangan dan Reaksi Kimia Pengantar. Notasi serta singkatan ditulis lengkap saat pertama kali muncul (nama besaran, simbol, dan satuannya bila ada), kemudian dipakai secara konsisten sampai akhir bab; lambang yang sama tidak dibiarkan bergeser arti antar subbab.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Rumus tumpuan subbab ini adalah pakem kelompok berikut: eksergi mengukur bagian energi yang dapat menjadi kerja. Hubungan itu dipakai hanya setelah syarat pada data terpenuhi, bukan dihafal lepas dari konteks peta dan kedudukan bahasan buku ini.</p>
-  <ul>
-    <li>Catat besaran yang diketahui dan yang ditanyakan pada peta dan kedudukan bahasan buku ini, lengkap dengan satuan dan tandanya.</li>
-    <li>Tentukan kaidah dari pakem di atas yang syaratnya cocok dengan data; bila syaratnya tidak terpenuhi, kembali ke definisi pada label sebelumnya.</li>
-    <li>Ganti nilai ke dalam rumus selangkah demi selangkah — satu baris untuk satu operasi — supaya titik kekeliruan mudah dilacak.</li>
-    <li>Periksa hasil dengan taksiran kasar dan dengan memasukkannya kembali ke hubungan awal; hasil baru diterima bila kedua pemeriksaan itu lolos.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Contoh yang dikerjakan sampai tuntas memakai sebuah soal terstruktur tentang peta dan kedudukan bahasan: kesetimbangan dan Reaksi Kimia Pengantar yang memuat peta: diketahui dan ditanyakan ditulis lebih dulu, pakem entropi generasi selalu &amp;gt;= 0 pada sistem terisolasi diterapkan pada peta dan kedudukan bahasan buku ini baris demi baris disertai alasan tiap langkah, dan hasil akhirnya ditafsirkan kembali ke bunyi soal — tidak berhenti pada angka.</p>
-  <ul>
-    <li>Soal tiruan: kerjakan kembali contoh dengan data pada peta diganti; selesaikan sebelum membuka pembahasan.</li>
-    <li>Soal ubahan: tukar besaran yang ditanyakan pada peta dan kedudukan bahasan buku ini, lalu tunjukkan langkah mana yang berubah karenanya.</li>
-    <li>Soal penalaran: periksa pengerjaan teman yang disediakan di subbab ini, temukan baris pertamanya yang keliru, dan perbaiki dengan alasan tertulis.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Di sini peta dan kedudukan bahasan: kesetimbangan dan Reaksi Kimia Pengantar dibatasi pada pokok judul subbab ini saja. Ruang subbab sebelumnya ("Perbandingan dengan pendekatan lain dalam peta dan kedudukan bahasan buku ini") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Perbandingan dengan pendekatan lain dalam peta dan kedudukan bahasan buku ini" sebagai bekal masuk; tanpa bekal itu, peta dan kedudukan bahasan buku ini kehilangan titik berangkatnya. Sebagai subbab penutup bab, pokok ini merangkum bekal peta dan kedudukan bahasan: kesetimbangan dan Reaksi Kimia Pengantar untuk dipakai pada bab berikutnya, "Bukti dan data mengenai termokimia dan neraca entalpi pembakaran ada di Buku 69". Pada peta cabang Konversi Energi dan Termofluida, pokok ini bertumpu pada pakem tabel uap membedakan cair jenuh, campuran, dan superheat dan menjadi prasyarat membaca pakem lain dalam bab yang sama.</p>
-
+  <h4>Tujuan</h4><p>Menyusun tabel Initial–Change–Equilibrium untuk menyelesaikan komposisi akhir reaksi.</p>
+  <h4>Poin bahasan</h4><p>Pengenalan parameter derajat reaksi atau derajat disosiasi α; penulisan mol setimbang sebagai fungsi α; verifikasi seluruh mol bernilai non-negatif.</p>
+  <h4>Definisi &amp; notasi</h4><p>N_i,eq = N_i,0 + ν_i · ε; ε = tingkat kemajuan reaksi (kmol); rujukan Moran et al. (2018).</p>
+  <h4>Rumus &amp; prosedur</h4><p>Langkah 1) tulis baris mol awal (I), 2) tulis perubahan proporsional koefisien (C), 3) jumlahkan baris setimbang (E) dan ekspresikan N_tot.</p>
+  <h4>Contoh &amp; latihan</h4><p>Contoh: untuk 1 kmol CO2 ↔ CO + 0,5 O2, baris setimbang adalah (1 − α), α, dan 0,5α dengan N_tot = 1 + 0,5α. Latihan: susun tabel ICE untuk 2 H2O ↔ 2 H2 + O2 dengan derajat disosiasi α.</p>
+  <h4>Batas Cakupan</h4><p>Tidak membahas solusi numerik reaksi simultan multipel secara matriks.</p>
+  <h4>Keterkaitan</h4><p>Menutup Bab 1 dan menjadi alat hitung utama untuk Bab 6–12.</p>
+  <h4>Kesalahan umum</h4><p>Salah tanda positif/negatif pada baris perubahan (C) sehingga mol produk berkurang saat reaktan ikut berkurang.</p>
   </details>
 
 </details>
 
 <details>
-<summary><h2>Bab 2: Bukti dan data mengenai termokimia dan neraca entalpi pembakaran ada di Buku 69</h2></summary>
+<summary><h2>Bab 2: Kesetimbangan Termodinamika dan Kriteria Kesetimbangan Kimia</h2></summary>
 
-<p><em>Konteks bab:</em> Ruang lingkup bab ini adalah bagian dari buku "Kesetimbangan dan Reaksi Kimia Pengantar" (Bidang Teknik Mesin, cabang Konversi Energi dan Termofluida, kelompok Termodinamika Teknik). Isi bab bergerak melalui pengertian termokimia dan neraca entalpi pembakaran ada di Buku 69 dan kedudukannya dalam bab ini; Salah tafsir yang lazim mengenai termokimia dan neraca entalpi pembakaran ada di Buku 69; Pertanyaan terbuka terkait termokimia dan neraca entalpi pembakaran ada di Buku 69; Sejarah singkat pemahaman tentang termokimia dan neraca entalpi pembakaran ada di Buku 69. Uraian lengkapnya mengikuti Batas Cakupan buku yang tertulis pada awal berkas, dengan bukti dan data mengenai termokimia dan neraca entalpi pembakaran ada di Buku 69 sebagai benang merah bahasannya.</p>
+<p><strong>Catatan:</strong> Bab ini menjelaskan syarat fisik tercapainya kesetimbangan kimia menggunakan Hukum II Termodinamika dan fungsi energi bebas Gibbs.</p>
 
   <details>
-  <summary><h3>A. Pengertian termokimia dan neraca entalpi pembakaran ada di Buku 69 dan kedudukannya dalam bab ini</h3></summary>
-
+  <summary><h3>A. Empat Wujud Kesetimbangan dalam Termodinamika</h3></summary>
+  <p><strong>Catatan:</strong> Subbab 2A mengulas empat wujud kesetimbangan dalam termodinamika dalam kerangka kesetimbangan termodinamika dan kriteria kesetimbangan kimia.</p>
   <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan termokimia dan neraca entalpi pembakaran ada di Buku 69 secara tepat dalam rangkaian bukti dan data mengenai termokimia dan neraca entalpi pembakaran ada di Buku 69. Pembaca dinyatakan tuntas bila sanggup memeriksa kewajaran hasil termokimia dan menunjukkan letak kekeliruan pada pengerjaan yang sengaja dibuat menyimpang.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok pengertian termokimia dalam bukti dan data mengenai termokimia dan neraca entalpi pembakaran ada di Buku 69</li>
-    <li>Pokok neraca entalpi pembakaran ada di Buku 69 pada subbab ini</li>
-    <li>Pokok kedudukannya dalam bab ini pada subbab ini</li>
-    <li>Kerangka: entropi generasi selalu &gt;= 0 pada sistem terisolasi; kerangka kerja terkait: proses isentropik adalah patokan ideal turbin dan kompresor</li>
-    <li>Fokus bahasan: penerapannya pada contoh dalam bab yang sama</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Pengertian pokok yang dikunci di subbab ini ialah termokimia dan neraca entalpi pembakaran ada di Buku 69, dibaca persis dalam pakem kelompok Termodinamika Teknik: Hukum I: neraca energi masuk-keluar-ubah simpanan. Unsur istilah yang menyusunnya (termokimia; neraca entalpi pembakaran ada di Buku 69) diurai lebih dulu, sebab kekeliruan pada bukti dan data mengenai termokimia dan neraca entalpi pembakaran ada di Buku 69 umumnya berawal dari istilah yang tertukar. Setiap lambang diperkenalkan bersama nama besaran dan satuannya, lalu dipertahankan maknanya sampai bab berakhir.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Rumus tumpuan subbab ini adalah pakem kelompok berikut: tabel uap membedakan cair jenuh, campuran, dan superheat. Hubungan itu dipakai hanya setelah syarat pada data terpenuhi, bukan dihafal lepas dari konteks termokimia dan neraca entalpi pembakaran ada di Buku 69.</p>
-  <ul>
-    <li>Catat besaran yang diketahui dan yang ditanyakan pada termokimia dan neraca entalpi pembakaran ada di Buku 69, lengkap dengan satuan dan tandanya.</li>
-    <li>Tentukan kaidah dari pakem di atas yang syaratnya cocok dengan data; bila syaratnya tidak terpenuhi, kembali ke definisi pada label sebelumnya.</li>
-    <li>Ganti nilai ke dalam rumus selangkah demi selangkah — satu baris untuk satu operasi — supaya titik kekeliruan mudah dilacak.</li>
-    <li>Periksa hasil dengan taksiran kasar dan dengan memasukkannya kembali ke hubungan awal; hasil baru diterima bila kedua pemeriksaan itu lolos.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Contoh yang dikerjakan sampai tuntas memakai sebuah soal terstruktur tentang bukti dan data mengenai termokimia dan neraca entalpi pembakaran ada di Buku 69 yang memuat termokimia: diketahui dan ditanyakan ditulis lebih dulu, pakem entropi generasi selalu &amp;gt;= 0 pada sistem terisolasi diterapkan pada termokimia dan neraca entalpi pembakaran ada di Buku 69 baris demi baris disertai alasan tiap langkah, dan hasil akhirnya ditafsirkan kembali ke bunyi soal — tidak berhenti pada angka.</p>
-  <ul>
-    <li>Soal tiruan: kerjakan kembali contoh dengan data pada termokimia diganti; selesaikan sebelum membuka pembahasan.</li>
-    <li>Soal ubahan: tukar besaran yang ditanyakan pada termokimia dan neraca entalpi pembakaran ada di Buku 69, lalu tunjukkan langkah mana yang berubah karenanya.</li>
-    <li>Soal penalaran: periksa pengerjaan teman yang disediakan di subbab ini, temukan baris pertamanya yang keliru, dan perbaiki dengan alasan tertulis.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Di sini bukti dan data mengenai termokimia dan neraca entalpi pembakaran ada di Buku 69 dibatasi pada pokok judul subbab ini saja. Ruang subbab berikutnya ("Salah tafsir yang lazim mengenai termokimia dan neraca entalpi pembakaran ada di Buku 69") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Sebagai subbab pembuka, termokimia dan neraca entalpi pembakaran ada di Buku 69 meletakkan bekal bagi seluruh rangkaian bukti dan data mengenai termokimia dan neraca entalpi pembakaran ada di Buku 69. Ke depan, hasilnya diteruskan ke "Salah tafsir yang lazim mengenai termokimia dan neraca entalpi pembakaran ada di Buku 69", yang memakai pokok ini sebagai langkah awal pengerjaannya. Pada peta cabang Konversi Energi dan Termofluida, pokok ini bertumpu pada pakem proses isentropik adalah patokan ideal turbin dan kompresor dan menjadi prasyarat membaca pakem lain dalam bab yang sama.</p>
-
+  <h4>Tujuan</h4><p>Membedakan kesetimbangan termal, mekanis, fasa, dan kimia.</p>
+  <h4>Poin bahasan</h4><p>Syarat ΔT = 0 (termal), ΔP = 0 (mekanis), kesamaan potensial kimia antar-fasa (fasa), serta berhentinya perubahan bersih komposisi (kimia).</p>
+  <h4>Definisi &amp; notasi</h4><p>dS_terisolasi = 0; (dG)_T,P = 0; rujukan Cengel et al. (2019).</p>
+  <h4>Rumus &amp; prosedur</h4><p>Langkah 1) identifikasi variabel yang dijaga konstan (T, P atau U, V), 2) pilih kriteria potensial termodinamika yang tepat (G untuk T,P tetap; A untuk T,V tetap).</p>
+  <h4>Contoh &amp; latihan</h4><p>Contoh: reaksi kimia di dalam ruang bakar bertekanan dan bersuhu konstan mencapai kesetimbangan tepat saat energi bebas Gibbs total mencapai nilai minimum. Latihan: sebutkan syarat agar sebuah sistem berada dalam kesetimbangan termodinamika lengkap.</p>
+  <h4>Batas Cakupan</h4><p>Tidak membahas kesetimbangan metastabil paduan logam.</p>
+  <h4>Keterkaitan</h4><p>Menghubungkan dasar Hukum II menuju penurunan rumus ΔG° pada Bab 3.</p>
+  <h4>Kesalahan umum</h4><p>Mengira kesetimbangan kimia berarti reaksi berhenti total (nyatanya laju maju = laju balik secara dinamis).</p>
   </details>
 
   <details>
-  <summary><h3>B. Salah tafsir yang lazim mengenai termokimia dan neraca entalpi pembakaran ada di Buku 69</h3></summary>
-
+  <summary><h3>B. Penurunan Kriteria dG = 0 pada T dan P Konstan</h3></summary>
+  <p><strong>Catatan:</strong> Subbab 2B mengulas penurunan kriteria dg = 0 pada t dan p konstan dalam kerangka kesetimbangan termodinamika dan kriteria kesetimbangan kimia.</p>
   <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan termokimia dan neraca entalpi pembakaran ada di Buku 69 secara tepat dalam rangkaian bukti dan data mengenai termokimia dan neraca entalpi pembakaran ada di Buku 69. Keberhasilan subbab ini tampak ketika pembaca mengerjakan ulang pokok termokimia tanpa membuka contoh dan mampu menyebutkan syarat yang membuat pengerjaannya sah.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok salah tafsir yang lazim mengenai termokimia dalam bukti dan data mengenai termokimia dan neraca entalpi pembakaran ada di Buku 69</li>
-    <li>Pokok neraca entalpi pembakaran ada di Buku 69 pada subbab ini</li>
-    <li>Kerangka: entropi generasi selalu &gt;= 0 pada sistem terisolasi; kerangka kerja terkait: Rankine rasio kerja balik jauh lebih baik dari Carnot uap</li>
-    <li>Fokus bahasan: besaran penentu hasil pada pokok ini</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Pengertian pokok yang dikunci di subbab ini ialah termokimia dan neraca entalpi pembakaran ada di Buku 69, dibaca persis dalam pakem kelompok Termodinamika Teknik: Hukum I: neraca energi masuk-keluar-ubah simpanan. Pembaca dikenalkan pada kosakata pokoknya — termokimia; neraca entalpi pembakaran ada di Buku 69 — beserta notasi penulisannya sebelum masuk ke pengerjaan. Bila satu lambang muncul dalam dua konteks di bukti dan data mengenai termokimia dan neraca entalpi pembakaran ada di Buku 69, perbedaannya ditandai secara eksplisit agar tidak terbawa keliru ke subbab berikutnya.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Rumus tumpuan subbab ini adalah pakem kelompok berikut: eksergi mengukur bagian energi yang dapat menjadi kerja. Hubungan itu dipakai hanya setelah syarat pada data terpenuhi, bukan dihafal lepas dari konteks termokimia dan neraca entalpi pembakaran ada di Buku 69.</p>
-  <ul>
-    <li>Catat besaran yang diketahui dan yang ditanyakan pada termokimia dan neraca entalpi pembakaran ada di Buku 69, lengkap dengan satuan dan tandanya.</li>
-    <li>Tentukan kaidah dari pakem di atas yang syaratnya cocok dengan data; bila syaratnya tidak terpenuhi, kembali ke definisi pada label sebelumnya.</li>
-    <li>Ganti nilai ke dalam rumus selangkah demi selangkah — satu baris untuk satu operasi — supaya titik kekeliruan mudah dilacak.</li>
-    <li>Periksa hasil dengan taksiran kasar dan dengan memasukkannya kembali ke hubungan awal; hasil baru diterima bila kedua pemeriksaan itu lolos.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Contoh yang dikerjakan sampai tuntas memakai sebuah soal terstruktur tentang bukti dan data mengenai termokimia dan neraca entalpi pembakaran ada di Buku 69 yang memuat termokimia: diketahui dan ditanyakan ditulis lebih dulu, pakem proses isentropik adalah patokan ideal turbin dan kompresor diterapkan pada termokimia dan neraca entalpi pembakaran ada di Buku 69 baris demi baris disertai alasan tiap langkah, dan hasil akhirnya ditafsirkan kembali ke bunyi soal — tidak berhenti pada angka.</p>
-  <ul>
-    <li>Soal tiruan: kerjakan kembali contoh dengan data pada termokimia diganti; selesaikan sebelum membuka pembahasan.</li>
-    <li>Soal ubahan: tukar besaran yang ditanyakan pada termokimia dan neraca entalpi pembakaran ada di Buku 69, lalu tunjukkan langkah mana yang berubah karenanya.</li>
-    <li>Soal penalaran: periksa pengerjaan teman yang disediakan di subbab ini, temukan baris pertamanya yang keliru, dan perbaiki dengan alasan tertulis.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Subbab ini hanya membahas pokok pada judulnya dalam bukti dan data mengenai termokimia dan neraca entalpi pembakaran ada di Buku 69. Ruang subbab sebelumnya ("Pengertian termokimia dan neraca entalpi pembakaran ada di Buku 69 dan kedudukannya dalam bab ini") dan subbab berikutnya ("Pertanyaan terbuka terkait termokimia dan neraca entalpi pembakaran ada di Buku 69") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Pengertian termokimia dan neraca entalpi pembakaran ada di Buku 69 dan kedudukannya dalam bab ini" sebagai bekal masuk; tanpa bekal itu, termokimia dan neraca entalpi pembakaran ada di Buku 69 kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Pertanyaan terbuka terkait termokimia dan neraca entalpi pembakaran ada di Buku 69", yang memakai pokok ini sebagai langkah awal pengerjaannya. Pada peta cabang Konversi Energi dan Termofluida, pokok ini bertumpu pada pakem Rankine rasio kerja balik jauh lebih baik dari Carnot uap dan menjadi prasyarat membaca pakem lain dalam bab yang sama.</p>
-
-  <h4>Kesalahan umum</h4>
-  <p>Kekeliruan yang paling sering muncul pada termokimia dan neraca entalpi pembakaran ada di Buku 69 ialah melompat ke hitungan sebelum memeriksa syarat kaidah yang dipakai (eksergi mengukur bagian energi yang dapat menjadi kerja); hasilnya tampak rapi padahal tidak berlaku. Subbab ini menandai titik periksa syarat itu secara eksplisit dan menampilkan satu pengerjaan keliru yang lalu diperbaiki baris demi baris.</p>
-
+  <h4>Tujuan</h4><p>Membuktikan dari Hukum I dan II mengapa energi bebas Gibbs minimum menentukan titik setimbang.</p>
+  <h4>Poin bahasan</h4><p>Gabungan dU = δQ − δW dan dS ≥ δQ/T menghasilkan d(U + PV − TS) = dG ≤ 0 pada T, P konstan.</p>
+  <h4>Definisi &amp; notasi</h4><p>G = H − T·S; (dG)_T,P ≤ 0; rujukan Moran et al. (2018).</p>
+  <h4>Rumus &amp; prosedur</h4><p>Langkah 1) tulis sifat G = H − TS, 2) diferensialkan pada T dan P konstan, 3) simpulkan arah spontan selalu menuju G yang lebih rendah hingga dG = 0.</p>
+  <h4>Contoh &amp; latihan</h4><p>Contoh: suatu reaksi berjalan spontan ke kanan bila ΔG bernilai negatif, ke kiri bila positif, dan tepat setimbang bila ΔG = 0. Latihan: jelaskan arti fisik perubahan entalpi dan entropi pada persamaan ΔG = ΔH − T·ΔS.</p>
+  <h4>Batas Cakupan</h4><p>Tidak membahas penurunan formal fungsi Helmholtz untuk sistem bom kalorimeter penuh.</p>
+  <h4>Keterkaitan</h4><p>Menjadi landasan matematis pembentukan konstanta kesetimbangan K_p di Bab 3–4.</p>
+  <h4>Kesalahan umum</h4><p>Menyimpulkan reaksi eksotermik (ΔH negatif) pasti selalu spontan pada semua suhu.</p>
   </details>
 
   <details>
-  <summary><h3>C. Pertanyaan terbuka terkait termokimia dan neraca entalpi pembakaran ada di Buku 69</h3></summary>
-
+  <summary><h3>C. Potensial Kimia dan Perubahan Gibbs Reaksi</h3></summary>
+  <p><strong>Catatan:</strong> Subbab 2C mengulas potensial kimia dan perubahan gibbs reaksi dalam kerangka kesetimbangan termodinamika dan kriteria kesetimbangan kimia.</p>
   <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan termokimia dan neraca entalpi pembakaran ada di Buku 69 secara tepat dalam rangkaian bukti dan data mengenai termokimia dan neraca entalpi pembakaran ada di Buku 69. Keberhasilan subbab ini tampak ketika pembaca mengerjakan ulang pokok termokimia tanpa membuka contoh dan mampu menyebutkan syarat yang membuat pengerjaannya sah.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok pertanyaan terbuka terkait termokimia dalam bukti dan data mengenai termokimia dan neraca entalpi pembakaran ada di Buku 69</li>
-    <li>Pokok neraca entalpi pembakaran ada di Buku 69 pada subbab ini</li>
-    <li>Kerangka: entropi generasi selalu &gt;= 0 pada sistem terisolasi; kerangka kerja terkait: sistem, lingkungan, dan batas: tiga kata kunci analisis</li>
-    <li>Fokus bahasan: penerapannya pada contoh dalam bab yang sama</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Pengertian pokok yang dikunci di subbab ini ialah termokimia dan neraca entalpi pembakaran ada di Buku 69, dibaca persis dalam pakem kelompok Termodinamika Teknik: Hukum I: neraca energi masuk-keluar-ubah simpanan. Istilah penyusunnya — termokimia; neraca entalpi pembakaran ada di Buku 69 — didefinisikan satu per satu sebelum dipakai, dan istilah yang mirip tetapi berlainan makna ditegaskan batasnya terhadap pokok tetangga di dalam bukti dan data mengenai termokimia dan neraca entalpi pembakaran ada di Buku 69. Notasi serta singkatan ditulis lengkap saat pertama kali muncul (nama besaran, simbol, dan satuannya bila ada), kemudian dipakai secara konsisten sampai akhir bab; lambang yang sama tidak dibiarkan bergeser arti antar subbab.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Rumus tumpuan subbab ini adalah pakem kelompok berikut: Rankine rasio kerja balik jauh lebih baik dari Carnot uap. Hubungan itu dipakai hanya setelah syarat pada data terpenuhi, bukan dihafal lepas dari konteks termokimia dan neraca entalpi pembakaran ada di Buku 69.</p>
-  <ul>
-    <li>Catat besaran yang diketahui dan yang ditanyakan pada termokimia dan neraca entalpi pembakaran ada di Buku 69, lengkap dengan satuan dan tandanya.</li>
-    <li>Tentukan kaidah dari pakem di atas yang syaratnya cocok dengan data; bila syaratnya tidak terpenuhi, kembali ke definisi pada label sebelumnya.</li>
-    <li>Ganti nilai ke dalam rumus selangkah demi selangkah — satu baris untuk satu operasi — supaya titik kekeliruan mudah dilacak.</li>
-    <li>Periksa hasil dengan taksiran kasar dan dengan memasukkannya kembali ke hubungan awal; hasil baru diterima bila kedua pemeriksaan itu lolos.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Contoh yang dikerjakan sampai tuntas memakai sebuah soal terstruktur tentang bukti dan data mengenai termokimia dan neraca entalpi pembakaran ada di Buku 69 yang memuat termokimia: diketahui dan ditanyakan ditulis lebih dulu, pakem sistem, lingkungan, dan batas: tiga kata kunci analisis diterapkan pada termokimia dan neraca entalpi pembakaran ada di Buku 69 baris demi baris disertai alasan tiap langkah, dan hasil akhirnya ditafsirkan kembali ke bunyi soal — tidak berhenti pada angka.</p>
-  <ul>
-    <li>Soal tiruan: kerjakan kembali contoh dengan data pada termokimia diganti; selesaikan sebelum membuka pembahasan.</li>
-    <li>Soal ubahan: tukar besaran yang ditanyakan pada termokimia dan neraca entalpi pembakaran ada di Buku 69, lalu tunjukkan langkah mana yang berubah karenanya.</li>
-    <li>Soal penalaran: periksa pengerjaan teman yang disediakan di subbab ini, temukan baris pertamanya yang keliru, dan perbaiki dengan alasan tertulis.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Ruang lingkup subbab ini ialah pokok judulnya di dalam bukti dan data mengenai termokimia dan neraca entalpi pembakaran ada di Buku 69. Ruang subbab sebelumnya ("Salah tafsir yang lazim mengenai termokimia dan neraca entalpi pembakaran ada di Buku 69") dan subbab berikutnya ("Sejarah singkat pemahaman tentang termokimia dan neraca entalpi pembakaran ada di Buku 69") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Salah tafsir yang lazim mengenai termokimia dan neraca entalpi pembakaran ada di Buku 69" sebagai bekal masuk; tanpa bekal itu, termokimia dan neraca entalpi pembakaran ada di Buku 69 kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Sejarah singkat pemahaman tentang termokimia dan neraca entalpi pembakaran ada di Buku 69", yang memakai pokok ini sebagai langkah awal pengerjaannya. Pada peta cabang Konversi Energi dan Termofluida, pokok ini bertumpu pada pakem tabel uap membedakan cair jenuh, campuran, dan superheat dan menjadi prasyarat membaca pakem lain dalam bab yang sama.</p>
-
+  <h4>Tujuan</h4><p>Menghubungkan energi bebas Gibbs molar parsial setiap spesies dengan syarat kesetimbangan reaksi.</p>
+  <h4>Poin bahasan</h4><p>Persamaan kesetimbangan kimia Σν_i·μ_i = 0; interpretasi keseimbangan &#x27;tarik-menarik&#x27; antara energi bebas reaktan dan produk.</p>
+  <h4>Definisi &amp; notasi</h4><p>μ_i = (∂G/∂N_i)_T,P,N_j; Σν_P·μ_P = Σν_R·μ_R; rujukan Borgnakke &amp; Sonntag (2019).</p>
+  <h4>Rumus &amp; prosedur</h4><p>Langkah 1) nyatakan μ_i = ḡ_i°(T) + R_u·T·ln(P_i/P_ref) untuk gas ideal, 2) substitusikan ke Σν_i·μ_i = 0, 3) pisahkan suku standar dari suku tekanan.</p>
+  <h4>Contoh &amp; latihan</h4><p>Contoh: untuk reaksi aA + bB ↔ cC + dD, syarat setimbang ditulis sebagai c·μ_C + d·μ_D = a·μ_A + b·μ_B. Latihan: identifikasi tanda suku logaritma bila tekanan parsial P_i di bawah 1 atm.</p>
+  <h4>Batas Cakupan</h4><p>Tidak membahas aktivitas ion dalam larutan elektrolit (bidang 07 KIMIA).</p>
+  <h4>Keterkaitan</h4><p>Menurunkan langsung persamaan inti ΔG° = −R_u·T·ln(K_p) di Bab 3.</p>
+  <h4>Kesalahan umum</h4><p>Menyamakan potensial kimia μ_i dengan entalpi pembentukan h_f°.</p>
   </details>
 
   <details>
-  <summary><h3>D. Sejarah singkat pemahaman tentang termokimia dan neraca entalpi pembakaran ada di Buku 69</h3></summary>
-
+  <summary><h3>D. Batas Kesetimbangan Kimia vs Kecepatan Reaksi (Kinetika)</h3></summary>
+  <p><strong>Catatan:</strong> Subbab 2D mengulas batas kesetimbangan kimia vs kecepatan reaksi (kinetika) dalam kerangka kesetimbangan termodinamika dan kriteria kesetimbangan kimia.</p>
   <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan termokimia dan neraca entalpi pembakaran ada di Buku 69 secara tepat dalam rangkaian bukti dan data mengenai termokimia dan neraca entalpi pembakaran ada di Buku 69. Pembaca dinyatakan tuntas bila sanggup memeriksa kewajaran hasil termokimia dan menunjukkan letak kekeliruan pada pengerjaan yang sengaja dibuat menyimpang.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok sejarah singkat pemahaman tentang termokimia dalam bukti dan data mengenai termokimia dan neraca entalpi pembakaran ada di Buku 69</li>
-    <li>Pokok neraca entalpi pembakaran ada di Buku 69 pada subbab ini</li>
-    <li>Kerangka: eksergi mengukur bagian energi yang dapat menjadi kerja; dimensi hitung terkait: proses isentropik adalah patokan ideal turbin dan kompresor</li>
-    <li>Fokus bahasan: pengertian dan kedudukan pokok ini dalam babnya</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Pengertian pokok yang dikunci di subbab ini ialah termokimia dan neraca entalpi pembakaran ada di Buku 69, dibaca persis dalam pakem kelompok Termodinamika Teknik: Hukum I: neraca energi masuk-keluar-ubah simpanan. Istilah penyusunnya — termokimia; neraca entalpi pembakaran ada di Buku 69 — didefinisikan satu per satu sebelum dipakai, dan istilah yang mirip tetapi berlainan makna ditegaskan batasnya terhadap pokok tetangga di dalam bukti dan data mengenai termokimia dan neraca entalpi pembakaran ada di Buku 69. Notasi serta singkatan ditulis lengkap saat pertama kali muncul (nama besaran, simbol, dan satuannya bila ada), kemudian dipakai secara konsisten sampai akhir bab; lambang yang sama tidak dibiarkan bergeser arti antar subbab.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Rumus tumpuan subbab ini adalah pakem kelompok berikut: tabel uap membedakan cair jenuh, campuran, dan superheat. Hubungan itu dipakai hanya setelah syarat pada data terpenuhi, bukan dihafal lepas dari konteks termokimia dan neraca entalpi pembakaran ada di Buku 69.</p>
-  <ul>
-    <li>Catat besaran yang diketahui dan yang ditanyakan pada termokimia dan neraca entalpi pembakaran ada di Buku 69, lengkap dengan satuan dan tandanya.</li>
-    <li>Tentukan kaidah dari pakem di atas yang syaratnya cocok dengan data; bila syaratnya tidak terpenuhi, kembali ke definisi pada label sebelumnya.</li>
-    <li>Ganti nilai ke dalam rumus selangkah demi selangkah — satu baris untuk satu operasi — supaya titik kekeliruan mudah dilacak.</li>
-    <li>Periksa hasil dengan taksiran kasar dan dengan memasukkannya kembali ke hubungan awal; hasil baru diterima bila kedua pemeriksaan itu lolos.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Contoh yang dikerjakan sampai tuntas memakai sebuah soal terstruktur tentang bukti dan data mengenai termokimia dan neraca entalpi pembakaran ada di Buku 69 yang memuat termokimia: diketahui dan ditanyakan ditulis lebih dulu, pakem Rankine rasio kerja balik jauh lebih baik dari Carnot uap diterapkan pada termokimia dan neraca entalpi pembakaran ada di Buku 69 baris demi baris disertai alasan tiap langkah, dan hasil akhirnya ditafsirkan kembali ke bunyi soal — tidak berhenti pada angka.</p>
-  <ul>
-    <li>Soal tiruan: kerjakan kembali contoh dengan data pada termokimia diganti; selesaikan sebelum membuka pembahasan.</li>
-    <li>Soal ubahan: tukar besaran yang ditanyakan pada termokimia dan neraca entalpi pembakaran ada di Buku 69, lalu tunjukkan langkah mana yang berubah karenanya.</li>
-    <li>Soal penalaran: periksa pengerjaan teman yang disediakan di subbab ini, temukan baris pertamanya yang keliru, dan perbaiki dengan alasan tertulis.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Ruang lingkup subbab ini ialah pokok judulnya di dalam bukti dan data mengenai termokimia dan neraca entalpi pembakaran ada di Buku 69. Ruang subbab sebelumnya ("Pertanyaan terbuka terkait termokimia dan neraca entalpi pembakaran ada di Buku 69") dan subbab berikutnya ("Teknik pengukuran yang terkait dengan termokimia dan neraca entalpi pembakaran ada di Buku 69") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Pertanyaan terbuka terkait termokimia dan neraca entalpi pembakaran ada di Buku 69" sebagai bekal masuk; tanpa bekal itu, termokimia dan neraca entalpi pembakaran ada di Buku 69 kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Teknik pengukuran yang terkait dengan termokimia dan neraca entalpi pembakaran ada di Buku 69", yang memakai pokok ini sebagai langkah awal pengerjaannya. Pada peta cabang Konversi Energi dan Termofluida, pokok ini bertumpu pada pakem proses isentropik adalah patokan ideal turbin dan kompresor dan menjadi prasyarat membaca pakem lain dalam bab yang sama.</p>
-
+  <h4>Tujuan</h4><p>Membedakan apa yang mungkin terjadi (termodinamika) dari seberapa cepat itu terjadi (kinetika).</p>
+  <h4>Poin bahasan</h4><p>Contoh campuran H2 dan O2 di suhu ruang yang secara termodinamika sangat condong membentuk H2O namun tak bereaksi tanpa percikan; peran katalis tidak menggeser nilai K_p.</p>
+  <h4>Definisi &amp; notasi</h4><p>Termodinamika = titik akhir; Kinetika = waktu tempuh; rujukan Cengel et al. (2019).</p>
+  <h4>Rumus &amp; prosedur</h4><p>Langkah 1) gunakan Termodinamika untuk menentukan komposisi maksimum yang mungkin, 2) ketahui bahwa katalis hanya mempercepat jalan menuju titik setimbang yang sama.</p>
+  <h4>Contoh &amp; latihan</h4><p>Contoh: menambahkan katalis pada sintesis amonia (N2 + 3 H2 ↔ 2 NH3) menaikkan laju produksi secara drastis namun tidak mengubah nilai K_p pada suhu tersebut. Latihan: jelaskan mengapa NO_x bisa &#x27;terjebak&#x27; di gas buang mobil meski suhu sudah turun.</p>
+  <h4>Batas Cakupan</h4><p>Tidak membahas persamaan laju reaksi Arrhenius atau teori tumbukan (bidang 07 KIMIA).</p>
+  <h4>Keterkaitan</h4><p>Menjaga batas tegas cakupan terhadap bidang 07 KIMIA.</p>
+  <h4>Kesalahan umum</h4><p>Mengklaim katalis mampu menghasilkan produk melampaui batas kesetimbangan termodinamika.</p>
   </details>
 
   <details>
-  <summary><h3>E. Teknik pengukuran yang terkait dengan termokimia dan neraca entalpi pembakaran ada di Buku 69</h3></summary>
-
+  <summary><h3>E. Visualisasi Kurva Energi Bebas Gibbs terhadap Kemajuan Reaksi</h3></summary>
+  <p><strong>Catatan:</strong> Subbab 2E mengulas visualisasi kurva energi bebas gibbs terhadap kemajuan reaksi dalam kerangka kesetimbangan termodinamika dan kriteria kesetimbangan kimia.</p>
   <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan termokimia dan neraca entalpi pembakaran ada di Buku 69 secara tepat dalam rangkaian bukti dan data mengenai termokimia dan neraca entalpi pembakaran ada di Buku 69. Pembaca dinyatakan tuntas bila sanggup memeriksa kewajaran hasil termokimia dan menunjukkan letak kekeliruan pada pengerjaan yang sengaja dibuat menyimpang.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok teknik pengukuran yang terkait dengan termokimia dalam bukti dan data mengenai termokimia dan neraca entalpi pembakaran ada di Buku 69</li>
-    <li>Pokok neraca entalpi pembakaran ada di Buku 69 pada subbab ini</li>
-    <li>Kerangka: eksergi mengukur bagian energi yang dapat menjadi kerja; kerangka kerja terkait: Rankine rasio kerja balik jauh lebih baik dari Carnot uap</li>
-    <li>Fokus bahasan: butir yang diteruskan dari pokok ini ke subbab berikutnya</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Definisi kerja yang dipakai sejak subbab ini: termokimia dan neraca entalpi pembakaran ada di Buku 69 dipahami mengikuti pakem kelompok Termodinamika Teknik — Hukum I: neraca energi masuk-keluar-ubah simpanan. Pembaca dikenalkan pada kosakata pokoknya — termokimia; neraca entalpi pembakaran ada di Buku 69 — beserta notasi penulisannya sebelum masuk ke pengerjaan. Bila satu lambang muncul dalam dua konteks di bukti dan data mengenai termokimia dan neraca entalpi pembakaran ada di Buku 69, perbedaannya ditandai secara eksplisit agar tidak terbawa keliru ke subbab berikutnya.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Prosedur pada termokimia dan neraca entalpi pembakaran ada di Buku 69 bertumpu pada pakem kelompok ini: Rankine rasio kerja balik jauh lebih baik dari Carnot uap. Setiap pemakaiannya ditulis sebagai urutan langkah yang dapat diperiksa ulang oleh pembaca lain.</p>
-  <ul>
-    <li>Tulis ulang soal termokimia dan neraca entalpi pembakaran ada di Buku 69 dengan kalimat sendiri: apa datanya, apa yang dicari.</li>
-    <li>Periksa syarat berlakunya pakem pada data tersebut dan tuliskan alasan pemilihan kaidahnya di tepi pengerjaan.</li>
-    <li>Kerjakan substitusi tahap demi tahap tanpa melompat baris, jaga konsistensi satuan dan tanda pada setiap baris.</li>
-    <li>Tutup dengan uji balik: cocokkan hasil terhadap taksiran awal dan terhadap bunyi pertanyaan semula.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Satu contoh penuh membuka subbab ini: dari situasi bukti dan data mengenai termokimia dan neraca entalpi pembakaran ada di Buku 69 diambil kasus yang memuat termokimia, lalu termokimia dan neraca entalpi pembakaran ada di Buku 69 dikerjakan mengikuti pakem proses isentropik adalah patokan ideal turbin dan kompresor sampai diperoleh hasil yang ditafsirkan maknanya dalam situasi tersebut.</p>
-  <ul>
-    <li>Latihan meniru: selesaikan kasus sejajar dengan mengganti data termokimia dari contoh, tanpa mengubah urutan langkahnya.</li>
-    <li>Latihan mengubah: susun ulang kasusnya sehingga termokimia dan neraca entalpi pembakaran ada di Buku 69 harus dimulai dari besaran yang berbeda, dan jelaskan penyesuaian langkahnya.</li>
-    <li>Latihan menilai: bandingkan dua pengerjaan yang sama-sama sampai ke jawaban; tentukan mana yang alasannya sah dan tulis dasar penilaiannya.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Subbab ini hanya membahas pokok pada judulnya dalam bukti dan data mengenai termokimia dan neraca entalpi pembakaran ada di Buku 69. Ruang subbab sebelumnya ("Sejarah singkat pemahaman tentang termokimia dan neraca entalpi pembakaran ada di Buku 69") dan subbab berikutnya ("Perbandingan dengan pendekatan lain dalam termokimia dan neraca entalpi pembakaran ada di Buku 69") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Sejarah singkat pemahaman tentang termokimia dan neraca entalpi pembakaran ada di Buku 69" sebagai bekal masuk; tanpa bekal itu, termokimia dan neraca entalpi pembakaran ada di Buku 69 kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Perbandingan dengan pendekatan lain dalam termokimia dan neraca entalpi pembakaran ada di Buku 69", yang memakai pokok ini sebagai langkah awal pengerjaannya. Dalam susunan cabang Konversi Energi dan Termofluida, subbab ini menempati simpul yang menghubungkan bukti dan data mengenai termokimia dan neraca entalpi pembakaran ada di Buku 69 dengan pakem eksergi mengukur bagian energi yang dapat menjadi kerja; menguasainya membuat pakem-pakem tetangga dalam bab ini terbaca sebagai satu kesatuan.</p>
-
-  <h4>Kesalahan umum</h4>
-  <p>Pada termokimia dan neraca entalpi pembakaran ada di Buku 69, kekeliruan khas pembaca adalah tertukar antara termokimia dan neraca entalpi pembakaran ada di Buku 69, serta lalai menuliskan satuan atau tanda pada hasil antara. Karena itu subbab ini meletakkan dua pengerjaan berdampingan — yang keliru dan yang benar — dan meminta pembaca menemukan baris pertama yang menyimpang sebelum membaca perbaikannya.</p>
-
-  </details>
-
-  <details>
-  <summary><h3>F. Perbandingan dengan pendekatan lain dalam termokimia dan neraca entalpi pembakaran ada di Buku 69</h3></summary>
-
-  <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan termokimia dan neraca entalpi pembakaran ada di Buku 69 secara tepat dalam rangkaian bukti dan data mengenai termokimia dan neraca entalpi pembakaran ada di Buku 69. Tujuan ini terukur dari langkah tertulis yang lengkap pada soal setara mengenai termokimia — bukan dari jawaban akhir yang ditebak tanpa alasan.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok perbandingan dengan pendekatan lain dalam termokimia dalam bukti dan data mengenai termokimia dan neraca entalpi pembakaran ada di Buku 69</li>
-    <li>Pokok neraca entalpi pembakaran ada di Buku 69 pada subbab ini</li>
-    <li>Kerangka: entropi generasi selalu &gt;= 0 pada sistem terisolasi; dimensi hitung terkait: sistem, lingkungan, dan batas: tiga kata kunci analisis</li>
-    <li>Fokus bahasan: pengertian dan kedudukan pokok ini dalam babnya</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Subbab ini membuka dengan menegaskan arti termokimia dan neraca entalpi pembakaran ada di Buku 69 sebagaimana dirumuskan pakem kelompok Termodinamika Teknik: Hukum I: neraca energi masuk-keluar-ubah simpanan. Unsur istilah yang menyusunnya (termokimia; neraca entalpi pembakaran ada di Buku 69) diurai lebih dulu, sebab kekeliruan pada bukti dan data mengenai termokimia dan neraca entalpi pembakaran ada di Buku 69 umumnya berawal dari istilah yang tertukar. Setiap lambang diperkenalkan bersama nama besaran dan satuannya, lalu dipertahankan maknanya sampai bab berakhir.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Kaidah hitung yang mengatur termokimia dan neraca entalpi pembakaran ada di Buku 69 diringkas oleh pakem kelompok berikut: proses isentropik adalah patokan ideal turbin dan kompresor. Subbab ini menurunkan kaidah itu dari definisi, lalu memakainya dalam prosedur baku berikut.</p>
-  <ul>
-    <li>Berangkat dari definisi termokimia dan neraca entalpi pembakaran ada di Buku 69 pada label sebelumnya, tuliskan hubungan yang menghubungkan besaran diketahui dengan yang ditanyakan.</li>
-    <li>Susun data ke bentuk yang diminta kaidah (samakan satuan, rapikan tanda, kelompokkan suku sejenis bila ada).</li>
-    <li>Jalankan prosedur baris demi baris; di setiap pergantian baris, sebutkan kaidah yang dipakai agar pengerjaan dapat diaudit.</li>
-    <li>Nilai hasil dengan dua cara: taksiran kewajaran dan pengerjaan balik dari jawaban menuju data awal.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Contoh terpandu pada subbab ini menuntaskan satu kasus termokimia dari awal sampai akhir: rumusan soal, penerapan pakem eksergi mengukur bagian energi yang dapat menjadi kerja pada termokimia dan neraca entalpi pembakaran ada di Buku 69, sampai penafsiran hasil — setiap baris hitungan diberi keterangan kaidah yang sedang dipakai.</p>
-  <ul>
-    <li>Kerjakan soal dengan pola contoh tetapi data termokimia yang baru; kunci hanya memuat hasil akhir, jadi langkah harus ditulis lengkap.</li>
-    <li>Buat satu soal setara tentang termokimia dan neraca entalpi pembakaran ada di Buku 69 dari konteks bab ini, tukarkan dengan pembaca lain, dan nilai pengerjaannya memakai daftar periksa subbab ini.</li>
-    <li>Tutup subbab dengan satu soal campuran yang memadukan subbab ini dengan subbab sebelumnya dalam bab yang sama.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Subbab ini hanya membahas pokok pada judulnya dalam bukti dan data mengenai termokimia dan neraca entalpi pembakaran ada di Buku 69. Ruang subbab sebelumnya ("Teknik pengukuran yang terkait dengan termokimia dan neraca entalpi pembakaran ada di Buku 69") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Teknik pengukuran yang terkait dengan termokimia dan neraca entalpi pembakaran ada di Buku 69" sebagai bekal masuk; tanpa bekal itu, termokimia dan neraca entalpi pembakaran ada di Buku 69 kehilangan titik berangkatnya. Sebagai subbab penutup bab, pokok ini merangkum bekal bukti dan data mengenai termokimia dan neraca entalpi pembakaran ada di Buku 69 untuk dipakai pada bab berikutnya, "Teknik analisis terkait reaksi homogen dan heterogen pengantar". Kedudukan subbab ini pada cabang Konversi Energi dan Termofluida ditopang oleh pakem sistem, lingkungan, dan batas: tiga kata kunci analisis; dari simpul itulah jalur belajar diteruskan ke pokok lain yang memakai hasil termokimia dan neraca entalpi pembakaran ada di Buku 69 sebagai bahan mentahnya.</p>
-
+  <h4>Tujuan</h4><p>Membaca letak titik minimum pada grafik G vs α untuk memahami reaksi sempurna vs parsial.</p>
+  <h4>Poin bahasan</h4><p>Bentuk lembah kurva G(α); mengapa pada suhu sangat tinggi titik minimum bergeser menjauh dari konversi 100% akibat kontribusi entropi pencampuran.</p>
+  <h4>Definisi &amp; notasi</h4><p>α_eq = posisi minimum kurva G(α); rujukan Moran et al. (2018).</p>
+  <h4>Rumus &amp; prosedur</h4><p>Langkah 1) plot G relatif terhadap nilai α dari 0 ke 1, 2) temukan titik bergradien nol (dG/dα = 0), 3) baca fraksi konversi kesetimbangan.</p>
+  <h4>Contoh &amp; latihan</h4><p>Contoh: bahkan pada reaksi sangat kuat seperti pembentukan CO2, pada suhu 2.500 K titik minimum Gibbs berada di sekitar α_disosiasi = 14,24% (bukan 0%!). Latihan: jelaskan mengapa mencampur produk sedikit justru menurunkan nilai G di dekat α = 1.</p>
+  <h4>Batas Cakupan</h4><p>Tidak menurunkan turunan kedua kestabilan termodinamika multi-komponen.</p>
+  <h4>Keterkaitan</h4><p>Menutup Bab 2 dan membuka perhitungan energi bebas Gibbs standar pada Bab 3.</p>
+  <h4>Kesalahan umum</h4><p>Menganggap reaksi kimia selalu berjalan sampai salah satu pereaksi habis tepat 100%.</p>
   </details>
 
 </details>
 
 <details>
-<summary><h2>Bab 3: Teknik analisis terkait reaksi homogen dan heterogen pengantar</h2></summary>
+<summary><h2>Bab 3: Energi Bebas Gibbs Pembentukan dan ΔG° Reaksi</h2></summary>
 
-<p><em>Konteks bab:</em> Di dalam susunan buku, bab ini termasuk kelompok bahasan buku "Kesetimbangan dan Reaksi Kimia Pengantar" (Bidang Teknik Mesin, cabang Konversi Energi dan Termofluida, kelompok Termodinamika Teknik). Isi bab bergerak melalui besaran penentu dan hubungan dasar reaksi homogen dan heterogen pengantar; Penerapan reaksi homogen dan heterogen pengantar pada kasus nyata; Batas keabsahan dan kegagalan model reaksi homogen dan heterogen pengantar; Salah tafsir yang lazim mengenai reaksi homogen dan heterogen pengantar. Uraian lengkapnya mengikuti Batas Cakupan buku yang tertulis pada awal berkas, dengan teknik analisis terkait reaksi homogen dan heterogen pengantar sebagai benang merah bahasannya.</p>
+<p><strong>Catatan:</strong> Bab ini mengajarkan cara menghitung perubahan energi bebas Gibbs standar (ΔG°) pada berbagai suhu dan mengaitkannya dengan konstanta K_p.</p>
 
   <details>
-  <summary><h3>A. Besaran penentu dan hubungan dasar reaksi homogen dan heterogen pengantar</h3></summary>
-
+  <summary><h3>A. Energi Bebas Gibbs Pembentukan Standar (ḡ_f°)</h3></summary>
+  <p><strong>Catatan:</strong> Subbab 3A mengulas energi bebas gibbs pembentukan standar (ḡ_f°) dalam kerangka energi bebas gibbs pembentukan dan δg° reaksi.</p>
   <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan reaksi homogen dan heterogen pengantar secara tepat dalam rangkaian teknik analisis terkait reaksi homogen dan heterogen pengantar. Keberhasilan subbab ini tampak ketika pembaca mengerjakan ulang pokok reaksi homogen tanpa membuka contoh dan mampu menyebutkan syarat yang membuat pengerjaannya sah.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok besaran penentu dalam teknik analisis terkait reaksi homogen dan heterogen pengantar</li>
-    <li>Pokok hubungan dasar reaksi homogen pada subbab ini</li>
-    <li>Pokok heterogen pengantar pada subbab ini</li>
-    <li>Kerangka: Rankine rasio kerja balik jauh lebih baik dari Carnot uap; dimensi hitung terkait: tabel uap membedakan cair jenuh, campuran, dan superheat</li>
-    <li>Fokus bahasan: butir yang diteruskan dari pokok ini ke subbab berikutnya</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Definisi kerja yang dipakai sejak subbab ini: reaksi homogen dan heterogen pengantar dipahami mengikuti pakem kelompok Termodinamika Teknik — sistem, lingkungan, dan batas: tiga kata kunci analisis. Unsur istilah yang menyusunnya (reaksi homogen; heterogen pengantar) diurai lebih dulu, sebab kekeliruan pada teknik analisis terkait reaksi homogen dan heterogen pengantar umumnya berawal dari istilah yang tertukar. Setiap lambang diperkenalkan bersama nama besaran dan satuannya, lalu dipertahankan maknanya sampai bab berakhir.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Prosedur pada reaksi homogen dan heterogen pengantar bertumpu pada pakem kelompok ini: eksergi mengukur bagian energi yang dapat menjadi kerja. Setiap pemakaiannya ditulis sebagai urutan langkah yang dapat diperiksa ulang oleh pembaca lain.</p>
-  <ul>
-    <li>Tulis ulang soal reaksi homogen dan heterogen pengantar dengan kalimat sendiri: apa datanya, apa yang dicari.</li>
-    <li>Periksa syarat berlakunya pakem pada data tersebut dan tuliskan alasan pemilihan kaidahnya di tepi pengerjaan.</li>
-    <li>Kerjakan substitusi tahap demi tahap tanpa melompat baris, jaga konsistensi satuan dan tanda pada setiap baris.</li>
-    <li>Tutup dengan uji balik: cocokkan hasil terhadap taksiran awal dan terhadap bunyi pertanyaan semula.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Satu contoh penuh membuka subbab ini: dari situasi teknik analisis terkait reaksi homogen dan heterogen pengantar diambil kasus yang memuat reaksi homogen, lalu reaksi homogen dan heterogen pengantar dikerjakan mengikuti pakem entropi generasi selalu &amp;gt;= 0 pada sistem terisolasi sampai diperoleh hasil yang ditafsirkan maknanya dalam situasi tersebut.</p>
-  <ul>
-    <li>Latihan meniru: selesaikan kasus sejajar dengan mengganti data reaksi homogen dari contoh, tanpa mengubah urutan langkahnya.</li>
-    <li>Latihan mengubah: susun ulang kasusnya sehingga reaksi homogen dan heterogen pengantar harus dimulai dari besaran yang berbeda, dan jelaskan penyesuaian langkahnya.</li>
-    <li>Latihan menilai: bandingkan dua pengerjaan yang sama-sama sampai ke jawaban; tentukan mana yang alasannya sah dan tulis dasar penilaiannya.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Di sini teknik analisis terkait reaksi homogen dan heterogen pengantar dibatasi pada pokok judul subbab ini saja. Ruang subbab berikutnya ("Penerapan reaksi homogen dan heterogen pengantar pada kasus nyata") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Sebagai subbab pembuka, reaksi homogen dan heterogen pengantar meletakkan bekal bagi seluruh rangkaian teknik analisis terkait reaksi homogen dan heterogen pengantar. Ke depan, hasilnya diteruskan ke "Penerapan reaksi homogen dan heterogen pengantar pada kasus nyata", yang memakai pokok ini sebagai langkah awal pengerjaannya. Dalam susunan cabang Konversi Energi dan Termofluida, subbab ini menempati simpul yang menghubungkan teknik analisis terkait reaksi homogen dan heterogen pengantar dengan pakem tabel uap membedakan cair jenuh, campuran, dan superheat; menguasainya membuat pakem-pakem tetangga dalam bab ini terbaca sebagai satu kesatuan.</p>
-
-  <h4>Kesalahan umum</h4>
-  <p>Pada reaksi homogen dan heterogen pengantar, kekeliruan khas pembaca adalah tertukar antara reaksi homogen dan heterogen pengantar, serta lalai menuliskan satuan atau tanda pada hasil antara. Karena itu subbab ini meletakkan dua pengerjaan berdampingan — yang keliru dan yang benar — dan meminta pembaca menemukan baris pertama yang menyimpang sebelum membaca perbaikannya.</p>
-
+  <h4>Tujuan</h4><p>Membaca nilai ḡ_f° dari tabel referensi dan memahami titik nol bagi unsur murni stabil.</p>
+  <h4>Poin bahasan</h4><p>Referensi T_ref = 298,15 K dan P_ref = 1 atm (atau 1 bar); nilai ḡ_f° = 0 untuk O2, N2, H2, dan C(grafit) pada keadaan standar.</p>
+  <h4>Definisi &amp; notasi</h4><p>ḡ_f° (kJ/kmol atau kJ/mol); ΔG° = Σν_P·ḡ_f,P° − Σν_R·ḡ_f,R°; rujukan Cengel et al. (2019).</p>
+  <h4>Rumus &amp; prosedur</h4><p>Langkah 1) periksa satuan tabel (kJ/kmol vs kJ/mol), 2) kalikan tiap nilai dengan koefisien stoikiometri, 3) kurangkan total reaktan dari total produk.</p>
+  <h4>Contoh &amp; latihan</h4><p>Contoh: pada suhu 298 K, ΔG° bernilai negatif sangat besar untuk reaksi pembakaran karbon atau hidrogen sehingga reaksi berlangsung hampir tuntas ke kanan. Latihan: sebutkan unsur referensi dengan ḡ_f° = 0 pada 25 °C dan 1 atm.</p>
+  <h4>Batas Cakupan</h4><p>Tidak membahas perhitungan fungsi partisi statistik molekuler (fisika statistik).</p>
+  <h4>Keterkaitan</h4><p>Memakai notasi pembentukan yang sejalan dengan Buku 69 (Termokimia).</p>
+  <h4>Kesalahan umum</h4><p>Mencampuradukkan satuan kJ/mol dan kJ/kmol dalam satu penjumlahan ΔG°.</p>
   </details>
 
   <details>
-  <summary><h3>B. Penerapan reaksi homogen dan heterogen pengantar pada kasus nyata</h3></summary>
-
+  <summary><h3>B. Menghitung ΔG° pada Suhu Tinggi Non-Standar</h3></summary>
+  <p><strong>Catatan:</strong> Subbab 3B mengulas menghitung δg° pada suhu tinggi non-standar dalam kerangka energi bebas gibbs pembentukan dan δg° reaksi.</p>
   <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan reaksi homogen dan heterogen pengantar secara tepat dalam rangkaian teknik analisis terkait reaksi homogen dan heterogen pengantar. Pada akhir subbab, pembaca sanggup membedakan reaksi homogen dari heterogen pengantar dan memilih pendekatan yang tepat untuk masing-masing di dalam teknik analisis terkait reaksi homogen dan heterogen pengantar.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok penerapan reaksi homogen dalam teknik analisis terkait reaksi homogen dan heterogen pengantar</li>
-    <li>Pokok heterogen pengantar pada kasus nyata pada subbab ini</li>
-    <li>Kerangka: entropi generasi selalu &gt;= 0 pada sistem terisolasi; dimensi hitung terkait: Rankine rasio kerja balik jauh lebih baik dari Carnot uap</li>
-    <li>Fokus bahasan: penerapannya pada contoh dalam bab yang sama</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Subbab ini membuka dengan menegaskan arti reaksi homogen dan heterogen pengantar sebagaimana dirumuskan pakem kelompok Termodinamika Teknik: sistem, lingkungan, dan batas: tiga kata kunci analisis. Pembaca dikenalkan pada kosakata pokoknya — reaksi homogen; heterogen pengantar — beserta notasi penulisannya sebelum masuk ke pengerjaan. Bila satu lambang muncul dalam dua konteks di teknik analisis terkait reaksi homogen dan heterogen pengantar, perbedaannya ditandai secara eksplisit agar tidak terbawa keliru ke subbab berikutnya.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Kaidah hitung yang mengatur reaksi homogen dan heterogen pengantar diringkas oleh pakem kelompok berikut: Rankine rasio kerja balik jauh lebih baik dari Carnot uap. Subbab ini menurunkan kaidah itu dari definisi, lalu memakainya dalam prosedur baku berikut.</p>
-  <ul>
-    <li>Berangkat dari definisi reaksi homogen dan heterogen pengantar pada label sebelumnya, tuliskan hubungan yang menghubungkan besaran diketahui dengan yang ditanyakan.</li>
-    <li>Susun data ke bentuk yang diminta kaidah (samakan satuan, rapikan tanda, kelompokkan suku sejenis bila ada).</li>
-    <li>Jalankan prosedur baris demi baris; di setiap pergantian baris, sebutkan kaidah yang dipakai agar pengerjaan dapat diaudit.</li>
-    <li>Nilai hasil dengan dua cara: taksiran kewajaran dan pengerjaan balik dari jawaban menuju data awal.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Contoh terpandu pada subbab ini menuntaskan satu kasus reaksi homogen dari awal sampai akhir: rumusan soal, penerapan pakem entropi generasi selalu &amp;gt;= 0 pada sistem terisolasi pada reaksi homogen dan heterogen pengantar, sampai penafsiran hasil — setiap baris hitungan diberi keterangan kaidah yang sedang dipakai.</p>
-  <ul>
-    <li>Kerjakan soal dengan pola contoh tetapi data reaksi homogen yang baru; kunci hanya memuat hasil akhir, jadi langkah harus ditulis lengkap.</li>
-    <li>Buat satu soal setara tentang reaksi homogen dan heterogen pengantar dari konteks bab ini, tukarkan dengan pembaca lain, dan nilai pengerjaannya memakai daftar periksa subbab ini.</li>
-    <li>Tutup subbab dengan satu soal campuran yang memadukan subbab ini dengan subbab sebelumnya dalam bab yang sama.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Ruang lingkup subbab ini ialah pokok judulnya di dalam teknik analisis terkait reaksi homogen dan heterogen pengantar. Ruang subbab sebelumnya ("Besaran penentu dan hubungan dasar reaksi homogen dan heterogen pengantar") dan subbab berikutnya ("Batas keabsahan dan kegagalan model reaksi homogen dan heterogen pengantar") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Besaran penentu dan hubungan dasar reaksi homogen dan heterogen pengantar" sebagai bekal masuk; tanpa bekal itu, reaksi homogen dan heterogen pengantar kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Batas keabsahan dan kegagalan model reaksi homogen dan heterogen pengantar", yang memakai pokok ini sebagai langkah awal pengerjaannya. Kedudukan subbab ini pada cabang Konversi Energi dan Termofluida ditopang oleh pakem eksergi mengukur bagian energi yang dapat menjadi kerja; dari simpul itulah jalur belajar diteruskan ke pokok lain yang memakai hasil reaksi homogen dan heterogen pengantar sebagai bahan mentahnya.</p>
-
-  <h4>Kesalahan umum</h4>
-  <p>Notasi pada reaksi homogen dan heterogen pengantar rawan disalahbaca ketika lambang yang sama dipakai untuk dua makna berbeda saat konteksnya bergeser di dalam teknik analisis terkait reaksi homogen dan heterogen pengantar. Subbab ini menegaskan kembali arti tiap lambang saat pertama muncul, menekankan pakem Rankine rasio kerja balik jauh lebih baik dari Carnot uap, dan menutup dengan daftar kekeliruan tulis yang wajib dihindari pembaca.</p>
-
+  <h4>Tujuan</h4><p>Menghitung perubahan Gibbs standar pada suhu ruang bakar (1.000–3.000 K) menggunakan tabel h̄(T) dan s̄°(T).</p>
+  <h4>Poin bahasan</h4><p>Rumus ΔG°(T) = ΔH°(T) − T·ΔS°(T); cara cepat memanfaatkan tabel JANAF/NIST yang sudah memuat fungsi Gibbs tereduksi.</p>
+  <h4>Definisi &amp; notasi</h4><p>ḡ°(T) = h̄(T) − T·s̄°(T); ΔG°(T) = Σν_P·ḡ_P°(T) − Σν_R·ḡ_R°(T); rujukan Moran et al. (2018).</p>
+  <h4>Rumus &amp; prosedur</h4><p>Langkah 1) ambil h̄_f° dan Δh̄(T) serta s̄°(T) tiap spesies pada suhu T, 2) hitung ΔH°(T) dan ΔS°(T), 3) substitusikan ke ΔG°(T) = ΔH°(T) − T·ΔS°(T).</p>
+  <h4>Contoh &amp; latihan</h4><p>Contoh: untuk reaksi CO + 0,5 O2 ↔ CO2 pada T = 2.000 K, nilai ΔG° ≈ −109,0 MJ/kmol (−109.000 kJ/kmol) yang jauh lebih kecil besarnya dibanding pada 298 K. Latihan: hitung ΔG° saat ΔH° = −283 MJ/kmol, ΔS° = −87 kJ/(kmol·K), dan T = 2.000 K (kunci: −109,0 MJ/kmol).</p>
+  <h4>Batas Cakupan</h4><p>Tidak membahas penyusunan polinom NASA-7 untuk entropi suhu tinggi.</p>
+  <h4>Keterkaitan</h4><p>Menyiapkan nilai ΔG°(T) untuk perhitungan K_p di subbab 3C.</p>
+  <h4>Kesalahan umum</h4><p>Menggunakan nilai ḡ_f° pada suhu 298 K secara langsung untuk menghitung konstanta K_p pada 2.000 K.</p>
   </details>
 
   <details>
-  <summary><h3>C. Batas keabsahan dan kegagalan model reaksi homogen dan heterogen pengantar</h3></summary>
-
+  <summary><h3>C. Hubungan Fundamental ΔG° = −R_u · T · ln(K_p)</h3></summary>
+  <p><strong>Catatan:</strong> Subbab 3C mengulas hubungan fundamental δg° = −r_u · t · ln(k_p) dalam kerangka energi bebas gibbs pembentukan dan δg° reaksi.</p>
   <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan reaksi homogen dan heterogen pengantar secara tepat dalam rangkaian teknik analisis terkait reaksi homogen dan heterogen pengantar. Pembaca dinyatakan tuntas bila sanggup memeriksa kewajaran hasil reaksi homogen dan menunjukkan letak kekeliruan pada pengerjaan yang sengaja dibuat menyimpang.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok batas keabsahan dalam teknik analisis terkait reaksi homogen dan heterogen pengantar</li>
-    <li>Pokok kegagalan model reaksi homogen pada subbab ini</li>
-    <li>Pokok heterogen pengantar pada subbab ini</li>
-    <li>Kerangka: entropi generasi selalu &gt;= 0 pada sistem terisolasi; dimensi hitung terkait: Hukum I: neraca energi masuk-keluar-ubah simpanan</li>
-    <li>Fokus bahasan: cara memeriksa kebenaran hasil pada pokok ini</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Subbab ini membuka dengan menegaskan arti reaksi homogen dan heterogen pengantar sebagaimana dirumuskan pakem kelompok Termodinamika Teknik: sistem, lingkungan, dan batas: tiga kata kunci analisis. Pembaca dikenalkan pada kosakata pokoknya — reaksi homogen; heterogen pengantar — beserta notasi penulisannya sebelum masuk ke pengerjaan. Bila satu lambang muncul dalam dua konteks di teknik analisis terkait reaksi homogen dan heterogen pengantar, perbedaannya ditandai secara eksplisit agar tidak terbawa keliru ke subbab berikutnya.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Kaidah hitung yang mengatur reaksi homogen dan heterogen pengantar diringkas oleh pakem kelompok berikut: tabel uap membedakan cair jenuh, campuran, dan superheat. Subbab ini menurunkan kaidah itu dari definisi, lalu memakainya dalam prosedur baku berikut.</p>
-  <ul>
-    <li>Berangkat dari definisi reaksi homogen dan heterogen pengantar pada label sebelumnya, tuliskan hubungan yang menghubungkan besaran diketahui dengan yang ditanyakan.</li>
-    <li>Susun data ke bentuk yang diminta kaidah (samakan satuan, rapikan tanda, kelompokkan suku sejenis bila ada).</li>
-    <li>Jalankan prosedur baris demi baris; di setiap pergantian baris, sebutkan kaidah yang dipakai agar pengerjaan dapat diaudit.</li>
-    <li>Nilai hasil dengan dua cara: taksiran kewajaran dan pengerjaan balik dari jawaban menuju data awal.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Contoh terpandu pada subbab ini menuntaskan satu kasus reaksi homogen dari awal sampai akhir: rumusan soal, penerapan pakem proses isentropik adalah patokan ideal turbin dan kompresor pada reaksi homogen dan heterogen pengantar, sampai penafsiran hasil — setiap baris hitungan diberi keterangan kaidah yang sedang dipakai.</p>
-  <ul>
-    <li>Kerjakan soal dengan pola contoh tetapi data reaksi homogen yang baru; kunci hanya memuat hasil akhir, jadi langkah harus ditulis lengkap.</li>
-    <li>Buat satu soal setara tentang reaksi homogen dan heterogen pengantar dari konteks bab ini, tukarkan dengan pembaca lain, dan nilai pengerjaannya memakai daftar periksa subbab ini.</li>
-    <li>Tutup subbab dengan satu soal campuran yang memadukan subbab ini dengan subbab sebelumnya dalam bab yang sama.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Ruang lingkup subbab ini ialah pokok judulnya di dalam teknik analisis terkait reaksi homogen dan heterogen pengantar. Ruang subbab sebelumnya ("Penerapan reaksi homogen dan heterogen pengantar pada kasus nyata") dan subbab berikutnya ("Salah tafsir yang lazim mengenai reaksi homogen dan heterogen pengantar") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Penerapan reaksi homogen dan heterogen pengantar pada kasus nyata" sebagai bekal masuk; tanpa bekal itu, reaksi homogen dan heterogen pengantar kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Salah tafsir yang lazim mengenai reaksi homogen dan heterogen pengantar", yang memakai pokok ini sebagai langkah awal pengerjaannya. Kedudukan subbab ini pada cabang Konversi Energi dan Termofluida ditopang oleh pakem eksergi mengukur bagian energi yang dapat menjadi kerja; dari simpul itulah jalur belajar diteruskan ke pokok lain yang memakai hasil reaksi homogen dan heterogen pengantar sebagai bahan mentahnya.</p>
-
+  <h4>Tujuan</h4><p>Menurunkan dan menghitung konstanta kesetimbangan K_p langsung dari nilai energi bebas Gibbs standar.</p>
+  <h4>Poin bahasan</h4><p>Konstanta gas universal R_u = 8,31446 kJ/(kmol·K); konversi dari ln(K_p) ke K_p = exp(−ΔG° / (R_u·T)); sensitivitas eksponensial terhadap galat ΔG°.</p>
+  <h4>Definisi &amp; notasi</h4><p>ln(K_p) = −ΔG°(T) / (R_u · T); rujukan Borgnakke &amp; Sonntag (2019).</p>
+  <h4>Rumus &amp; prosedur</h4><p>Langkah 1) pastikan ΔG° dalam kJ/kmol dan T dalam Kelvin, 2) bagi −ΔG° dengan (8,31446 × T), 3) ambil fungsi eksponensial e^x.</p>
+  <h4>Contoh &amp; latihan</h4><p>Contoh: pada T = 2.000 K dan ΔG° = −109.000 kJ/kmol, diperoleh ln(K_p) = 6,555 sehingga K_p = 702,6. Latihan: hitung nilai K_p tepat ketika ΔG° = 0 (kunci: 1,00).</p>
+  <h4>Batas Cakupan</h4><p>Tidak membahas ketidakpastian data spektroskopi konstanta NIST.</p>
+  <h4>Keterkaitan</h4><p>Menjadi jembatan utama dari Bab 2–3 menuju Bab 4 (Aplikasi K_p).</p>
+  <h4>Kesalahan umum</h4><p>Menggunakan fungsi logaritma basis 10 (log) alih-alih logaritma natural (ln) pada rumus ΔG° = −R_u·T·ln(K_p).</p>
   </details>
 
   <details>
-  <summary><h3>D. Salah tafsir yang lazim mengenai reaksi homogen dan heterogen pengantar</h3></summary>
-
+  <summary><h3>D. Arti Fisik Nilai K_p Sangat Besar, Mendekati 1, dan Sangat Kecil</h3></summary>
+  <p><strong>Catatan:</strong> Subbab 3D mengulas arti fisik nilai k_p sangat besar, mendekati 1, dan sangat kecil dalam kerangka energi bebas gibbs pembentukan dan δg° reaksi.</p>
   <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan reaksi homogen dan heterogen pengantar secara tepat dalam rangkaian teknik analisis terkait reaksi homogen dan heterogen pengantar. Pada akhir subbab, pembaca sanggup membedakan reaksi homogen dari heterogen pengantar dan memilih pendekatan yang tepat untuk masing-masing di dalam teknik analisis terkait reaksi homogen dan heterogen pengantar.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok salah tafsir yang lazim mengenai reaksi homogen dalam teknik analisis terkait reaksi homogen dan heterogen pengantar</li>
-    <li>Pokok heterogen pengantar pada subbab ini</li>
-    <li>Kerangka: entropi generasi selalu &gt;= 0 pada sistem terisolasi; kerangka kerja terkait: proses isentropik adalah patokan ideal turbin dan kompresor</li>
-    <li>Fokus bahasan: pengertian dan kedudukan pokok ini dalam babnya</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Subbab ini membuka dengan menegaskan arti reaksi homogen dan heterogen pengantar sebagaimana dirumuskan pakem kelompok Termodinamika Teknik: sistem, lingkungan, dan batas: tiga kata kunci analisis. Pembaca dikenalkan pada kosakata pokoknya — reaksi homogen; heterogen pengantar — beserta notasi penulisannya sebelum masuk ke pengerjaan. Bila satu lambang muncul dalam dua konteks di teknik analisis terkait reaksi homogen dan heterogen pengantar, perbedaannya ditandai secara eksplisit agar tidak terbawa keliru ke subbab berikutnya.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Kaidah hitung yang mengatur reaksi homogen dan heterogen pengantar diringkas oleh pakem kelompok berikut: tabel uap membedakan cair jenuh, campuran, dan superheat. Subbab ini menurunkan kaidah itu dari definisi, lalu memakainya dalam prosedur baku berikut.</p>
-  <ul>
-    <li>Berangkat dari definisi reaksi homogen dan heterogen pengantar pada label sebelumnya, tuliskan hubungan yang menghubungkan besaran diketahui dengan yang ditanyakan.</li>
-    <li>Susun data ke bentuk yang diminta kaidah (samakan satuan, rapikan tanda, kelompokkan suku sejenis bila ada).</li>
-    <li>Jalankan prosedur baris demi baris; di setiap pergantian baris, sebutkan kaidah yang dipakai agar pengerjaan dapat diaudit.</li>
-    <li>Nilai hasil dengan dua cara: taksiran kewajaran dan pengerjaan balik dari jawaban menuju data awal.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Contoh terpandu pada subbab ini menuntaskan satu kasus reaksi homogen dari awal sampai akhir: rumusan soal, penerapan pakem entropi generasi selalu &amp;gt;= 0 pada sistem terisolasi pada reaksi homogen dan heterogen pengantar, sampai penafsiran hasil — setiap baris hitungan diberi keterangan kaidah yang sedang dipakai.</p>
-  <ul>
-    <li>Kerjakan soal dengan pola contoh tetapi data reaksi homogen yang baru; kunci hanya memuat hasil akhir, jadi langkah harus ditulis lengkap.</li>
-    <li>Buat satu soal setara tentang reaksi homogen dan heterogen pengantar dari konteks bab ini, tukarkan dengan pembaca lain, dan nilai pengerjaannya memakai daftar periksa subbab ini.</li>
-    <li>Tutup subbab dengan satu soal campuran yang memadukan subbab ini dengan subbab sebelumnya dalam bab yang sama.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Subbab ini hanya membahas pokok pada judulnya dalam teknik analisis terkait reaksi homogen dan heterogen pengantar. Ruang subbab sebelumnya ("Batas keabsahan dan kegagalan model reaksi homogen dan heterogen pengantar") dan subbab berikutnya ("Pertanyaan terbuka terkait reaksi homogen dan heterogen pengantar") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Batas keabsahan dan kegagalan model reaksi homogen dan heterogen pengantar" sebagai bekal masuk; tanpa bekal itu, reaksi homogen dan heterogen pengantar kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Pertanyaan terbuka terkait reaksi homogen dan heterogen pengantar", yang memakai pokok ini sebagai langkah awal pengerjaannya. Kedudukan subbab ini pada cabang Konversi Energi dan Termofluida ditopang oleh pakem eksergi mengukur bagian energi yang dapat menjadi kerja; dari simpul itulah jalur belajar diteruskan ke pokok lain yang memakai hasil reaksi homogen dan heterogen pengantar sebagai bahan mentahnya.</p>
-
-  <h4>Kesalahan umum</h4>
-  <p>Notasi pada reaksi homogen dan heterogen pengantar rawan disalahbaca ketika lambang yang sama dipakai untuk dua makna berbeda saat konteksnya bergeser di dalam teknik analisis terkait reaksi homogen dan heterogen pengantar. Subbab ini menegaskan kembali arti tiap lambang saat pertama muncul, menekankan pakem tabel uap membedakan cair jenuh, campuran, dan superheat, dan menutup dengan daftar kekeliruan tulis yang wajib dihindari pembaca.</p>
-
+  <h4>Tujuan</h4><p>Menafsirkan besarnya K_p tanpa harus menyelesaikan persamaan aljabar derajat tinggi.</p>
+  <h4>Poin bahasan</h4><p>K_p sangat besar (produk mendominasi); K_p ≈ 1 (reaktan dan produk sebanding); K_p sangat kecil (reaksi hampir tidak berjalan).</p>
+  <h4>Definisi &amp; notasi</h4><p>ΔG° negatif besar → K_p besar; ΔG° positif besar → K_p kecil; rujukan Cengel et al. (2019).</p>
+  <h4>Rumus &amp; prosedur</h4><p>Langkah 1) perhatikan orde besaran K_p, 2) periksa arah reaksi yang tertulis (reaksi terbalik membalik nilai K_p menjadi 1/K_p).</p>
+  <h4>Contoh &amp; latihan</h4><p>Contoh: pada 2.000 K, pembentukan CO2 memiliki K_p = 702,6 sehingga kebalikannya (disosiasi CO2) memiliki K_p,d = 1/702,6 = 0,00142. Latihan: tentukan nilai K_p bila reaksi CO + 0,5 O2 ↔ CO2 dikalikan dua menjadi 2 CO + O2 ↔ 2 CO2 (kunci: 702,6^2).</p>
+  <h4>Batas Cakupan</h4><p>Tidak membahas mekanisme reaksi berantai radikal bebas.</p>
+  <h4>Keterkaitan</h4><p>Memudahkan pengecekan kewajaran jawaban pada Bab 6–12.</p>
+  <h4>Kesalahan umum</h4><p>Lupa memangkatkan nilai K_p ketika seluruh koefisien reaksi kimia dikalikan dua.</p>
   </details>
 
   <details>
-  <summary><h3>E. Pertanyaan terbuka terkait reaksi homogen dan heterogen pengantar</h3></summary>
-
+  <summary><h3>E. Pengaruh Penulisan Arah Reaksi dan Kelipatan Koefisien</h3></summary>
+  <p><strong>Catatan:</strong> Subbab 3E mengulas pengaruh penulisan arah reaksi dan kelipatan koefisien dalam kerangka energi bebas gibbs pembentukan dan δg° reaksi.</p>
   <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan reaksi homogen dan heterogen pengantar secara tepat dalam rangkaian teknik analisis terkait reaksi homogen dan heterogen pengantar. Tujuan ini terukur dari langkah tertulis yang lengkap pada soal setara mengenai reaksi homogen — bukan dari jawaban akhir yang ditebak tanpa alasan.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok pertanyaan terbuka terkait reaksi homogen dalam teknik analisis terkait reaksi homogen dan heterogen pengantar</li>
-    <li>Pokok heterogen pengantar pada subbab ini</li>
-    <li>Kerangka: proses isentropik adalah patokan ideal turbin dan kompresor; kerangka kerja terkait: Hukum I: neraca energi masuk-keluar-ubah simpanan</li>
-    <li>Fokus bahasan: kesalahan tafsir yang paling sering muncul pada pokok ini</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Definisi kerja yang dipakai sejak subbab ini: reaksi homogen dan heterogen pengantar dipahami mengikuti pakem kelompok Termodinamika Teknik — sistem, lingkungan, dan batas: tiga kata kunci analisis. Istilah penyusunnya — reaksi homogen; heterogen pengantar — didefinisikan satu per satu sebelum dipakai, dan istilah yang mirip tetapi berlainan makna ditegaskan batasnya terhadap pokok tetangga di dalam teknik analisis terkait reaksi homogen dan heterogen pengantar. Notasi serta singkatan ditulis lengkap saat pertama kali muncul (nama besaran, simbol, dan satuannya bila ada), kemudian dipakai secara konsisten sampai akhir bab; lambang yang sama tidak dibiarkan bergeser arti antar subbab.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Prosedur pada reaksi homogen dan heterogen pengantar bertumpu pada pakem kelompok ini: tabel uap membedakan cair jenuh, campuran, dan superheat. Setiap pemakaiannya ditulis sebagai urutan langkah yang dapat diperiksa ulang oleh pembaca lain.</p>
-  <ul>
-    <li>Tulis ulang soal reaksi homogen dan heterogen pengantar dengan kalimat sendiri: apa datanya, apa yang dicari.</li>
-    <li>Periksa syarat berlakunya pakem pada data tersebut dan tuliskan alasan pemilihan kaidahnya di tepi pengerjaan.</li>
-    <li>Kerjakan substitusi tahap demi tahap tanpa melompat baris, jaga konsistensi satuan dan tanda pada setiap baris.</li>
-    <li>Tutup dengan uji balik: cocokkan hasil terhadap taksiran awal dan terhadap bunyi pertanyaan semula.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Satu contoh penuh membuka subbab ini: dari situasi teknik analisis terkait reaksi homogen dan heterogen pengantar diambil kasus yang memuat reaksi homogen, lalu reaksi homogen dan heterogen pengantar dikerjakan mengikuti pakem entropi generasi selalu &amp;gt;= 0 pada sistem terisolasi sampai diperoleh hasil yang ditafsirkan maknanya dalam situasi tersebut.</p>
-  <ul>
-    <li>Latihan meniru: selesaikan kasus sejajar dengan mengganti data reaksi homogen dari contoh, tanpa mengubah urutan langkahnya.</li>
-    <li>Latihan mengubah: susun ulang kasusnya sehingga reaksi homogen dan heterogen pengantar harus dimulai dari besaran yang berbeda, dan jelaskan penyesuaian langkahnya.</li>
-    <li>Latihan menilai: bandingkan dua pengerjaan yang sama-sama sampai ke jawaban; tentukan mana yang alasannya sah dan tulis dasar penilaiannya.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Ruang lingkup subbab ini ialah pokok judulnya di dalam teknik analisis terkait reaksi homogen dan heterogen pengantar. Ruang subbab sebelumnya ("Salah tafsir yang lazim mengenai reaksi homogen dan heterogen pengantar") dan subbab berikutnya ("Sejarah singkat pemahaman tentang reaksi homogen dan heterogen pengantar") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Salah tafsir yang lazim mengenai reaksi homogen dan heterogen pengantar" sebagai bekal masuk; tanpa bekal itu, reaksi homogen dan heterogen pengantar kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Sejarah singkat pemahaman tentang reaksi homogen dan heterogen pengantar", yang memakai pokok ini sebagai langkah awal pengerjaannya. Dalam susunan cabang Konversi Energi dan Termofluida, subbab ini menempati simpul yang menghubungkan teknik analisis terkait reaksi homogen dan heterogen pengantar dengan pakem proses isentropik adalah patokan ideal turbin dan kompresor; menguasainya membuat pakem-pakem tetangga dalam bab ini terbaca sebagai satu kesatuan.</p>
-
-  </details>
-
-  <details>
-  <summary><h3>F. Sejarah singkat pemahaman tentang reaksi homogen dan heterogen pengantar</h3></summary>
-
-  <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan reaksi homogen dan heterogen pengantar secara tepat dalam rangkaian teknik analisis terkait reaksi homogen dan heterogen pengantar. Pembaca dinyatakan tuntas bila sanggup memeriksa kewajaran hasil reaksi homogen dan menunjukkan letak kekeliruan pada pengerjaan yang sengaja dibuat menyimpang.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok sejarah singkat pemahaman tentang reaksi homogen dalam teknik analisis terkait reaksi homogen dan heterogen pengantar</li>
-    <li>Pokok heterogen pengantar pada subbab ini</li>
-    <li>Kerangka: entropi generasi selalu &gt;= 0 pada sistem terisolasi; kerangka kerja terkait: proses isentropik adalah patokan ideal turbin dan kompresor</li>
-    <li>Fokus bahasan: besaran penentu hasil pada pokok ini</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Subbab ini membuka dengan menegaskan arti reaksi homogen dan heterogen pengantar sebagaimana dirumuskan pakem kelompok Termodinamika Teknik: sistem, lingkungan, dan batas: tiga kata kunci analisis. Istilah penyusunnya — reaksi homogen; heterogen pengantar — didefinisikan satu per satu sebelum dipakai, dan istilah yang mirip tetapi berlainan makna ditegaskan batasnya terhadap pokok tetangga di dalam teknik analisis terkait reaksi homogen dan heterogen pengantar. Notasi serta singkatan ditulis lengkap saat pertama kali muncul (nama besaran, simbol, dan satuannya bila ada), kemudian dipakai secara konsisten sampai akhir bab; lambang yang sama tidak dibiarkan bergeser arti antar subbab.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Kaidah hitung yang mengatur reaksi homogen dan heterogen pengantar diringkas oleh pakem kelompok berikut: tabel uap membedakan cair jenuh, campuran, dan superheat. Subbab ini menurunkan kaidah itu dari definisi, lalu memakainya dalam prosedur baku berikut.</p>
-  <ul>
-    <li>Berangkat dari definisi reaksi homogen dan heterogen pengantar pada label sebelumnya, tuliskan hubungan yang menghubungkan besaran diketahui dengan yang ditanyakan.</li>
-    <li>Susun data ke bentuk yang diminta kaidah (samakan satuan, rapikan tanda, kelompokkan suku sejenis bila ada).</li>
-    <li>Jalankan prosedur baris demi baris; di setiap pergantian baris, sebutkan kaidah yang dipakai agar pengerjaan dapat diaudit.</li>
-    <li>Nilai hasil dengan dua cara: taksiran kewajaran dan pengerjaan balik dari jawaban menuju data awal.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Contoh terpandu pada subbab ini menuntaskan satu kasus reaksi homogen dari awal sampai akhir: rumusan soal, penerapan pakem entropi generasi selalu &amp;gt;= 0 pada sistem terisolasi pada reaksi homogen dan heterogen pengantar, sampai penafsiran hasil — setiap baris hitungan diberi keterangan kaidah yang sedang dipakai.</p>
-  <ul>
-    <li>Kerjakan soal dengan pola contoh tetapi data reaksi homogen yang baru; kunci hanya memuat hasil akhir, jadi langkah harus ditulis lengkap.</li>
-    <li>Buat satu soal setara tentang reaksi homogen dan heterogen pengantar dari konteks bab ini, tukarkan dengan pembaca lain, dan nilai pengerjaannya memakai daftar periksa subbab ini.</li>
-    <li>Tutup subbab dengan satu soal campuran yang memadukan subbab ini dengan subbab sebelumnya dalam bab yang sama.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Ruang lingkup subbab ini ialah pokok judulnya di dalam teknik analisis terkait reaksi homogen dan heterogen pengantar. Ruang subbab sebelumnya ("Pertanyaan terbuka terkait reaksi homogen dan heterogen pengantar") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Pertanyaan terbuka terkait reaksi homogen dan heterogen pengantar" sebagai bekal masuk; tanpa bekal itu, reaksi homogen dan heterogen pengantar kehilangan titik berangkatnya. Sebagai subbab penutup bab, pokok ini merangkum bekal teknik analisis terkait reaksi homogen dan heterogen pengantar untuk dipakai pada bab berikutnya, "Parameter penentu dan sensitivitasnya pada persen disosiasi". Kedudukan subbab ini pada cabang Konversi Energi dan Termofluida ditopang oleh pakem proses isentropik adalah patokan ideal turbin dan kompresor; dari simpul itulah jalur belajar diteruskan ke pokok lain yang memakai hasil reaksi homogen dan heterogen pengantar sebagai bahan mentahnya.</p>
-
+  <h4>Tujuan</h4><p>Menerapkan aturan aljabar manipulasi konstanta K_p untuk reaksi bertingkat atau digabungkan.</p>
+  <h4>Poin bahasan</h4><p>Membalik reaksi → K_p baru = 1/K_p; mengalikan koefisien dengan n → K_p baru = (K_p)^n; menjumlahkan dua reaksi → K_p total = K_p1 × K_p2.</p>
+  <h4>Definisi &amp; notasi</h4><p>K_gabungan = K_1 · K_2; K_balik = 1 / K; rujukan Moran et al. (2018).</p>
+  <h4>Rumus &amp; prosedur</h4><p>Langkah 1) periksa apakah persamaan reaksi di tabel persis sama dengan persamaan soal, 2) terapkan aturan pangkat/kebalikan sebelum memasukkan ke tabel ICE, 3) verifikasi satuan.</p>
+  <h4>Contoh &amp; latihan</h4><p>Contoh: mengetahui K_p pembentukan CO2 (702,6) langsung memberi K_p reaksi water-gas shift bila digabung dengan K_p pembentukan H2O. Latihan: hitung K_p untuk 2 CO2 ↔ 2 CO + O2 pada 2.000 K (kunci: 0,00142^2 ≈ 2,02 × 10^-6).</p>
+  <h4>Batas Cakupan</h4><p>Tidak membahas manipulasi matriks stoikiometri reaksi banyak tahap.</p>
+  <h4>Keterkaitan</h4><p>Menutup Bab 3 dan membuka penerapan langsung K_p di Bab 4.</p>
+  <h4>Kesalahan umum</h4><p>Menjumlahkan nilai K_p (bukan mengalikannya) ketika dua persamaan reaksi kimia dijumlahkan.</p>
   </details>
 
 </details>
 
 <details>
-<summary><h2>Bab 4: Parameter penentu dan sensitivitasnya pada persen disosiasi</h2></summary>
+<summary><h2>Bab 4: Konstanta Kesetimbangan Tekanan (K_p)</h2></summary>
 
-<p><em>Konteks bab:</em> Ruang lingkup bab ini adalah bagian dari buku "Kesetimbangan dan Reaksi Kimia Pengantar" (Bidang Teknik Mesin, cabang Konversi Energi dan Termofluida, kelompok Termodinamika Teknik). Isi bab bergerak melalui besaran penentu dan hubungan dasar persen disosiasi; Mekanisme persen disosiasi langkah demi langkah; Bukti, data, dan contoh pendukung persen disosiasi; Salah tafsir yang lazim mengenai persen disosiasi. Uraian lengkapnya mengikuti Batas Cakupan buku yang tertulis pada awal berkas, dengan parameter penentu dan sensitivitasnya pada persen disosiasi sebagai benang merah bahasannya.</p>
+<p><strong>Catatan:</strong> Bab ini menguraikan bentuk operasional hukum aksi massa berbasis tekanan parsial dan fraksi mol untuk menyelesaikan komposisi campuran gas ideal.</p>
 
   <details>
-  <summary><h3>A. Besaran penentu dan hubungan dasar persen disosiasi</h3></summary>
-
+  <summary><h3>A. Hukum Aksi Massa dalam Bentuk Tekanan Parsial</h3></summary>
+  <p><strong>Catatan:</strong> Subbab 4A mengulas hukum aksi massa dalam bentuk tekanan parsial dalam kerangka konstanta kesetimbangan tekanan (k_p).</p>
   <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan persen disosiasi secara tepat dalam rangkaian parameter penentu dan sensitivitasnya pada persen disosiasi. Tujuan ini terukur dari langkah tertulis yang lengkap pada soal setara mengenai persen disosiasi — bukan dari jawaban akhir yang ditebak tanpa alasan.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok besaran penentu dalam parameter penentu dan sensitivitasnya pada persen disosiasi</li>
-    <li>Pokok hubungan dasar persen disosiasi pada subbab ini</li>
-    <li>Kerangka: Rankine rasio kerja balik jauh lebih baik dari Carnot uap; dimensi hitung terkait: eksergi mengukur bagian energi yang dapat menjadi kerja</li>
-    <li>Fokus bahasan: kesalahan tafsir yang paling sering muncul pada pokok ini</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Definisi kerja yang dipakai sejak subbab ini: persen disosiasi dipahami mengikuti pakem kelompok Termodinamika Teknik — Hukum I: neraca energi masuk-keluar-ubah simpanan. Pembaca dikenalkan pada kosakata pokoknya — persen disosiasi — beserta notasi penulisannya sebelum masuk ke pengerjaan. Bila satu lambang muncul dalam dua konteks di parameter penentu dan sensitivitasnya pada persen disosiasi, perbedaannya ditandai secara eksplisit agar tidak terbawa keliru ke subbab berikutnya.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Prosedur pada persen disosiasi bertumpu pada pakem kelompok ini: proses isentropik adalah patokan ideal turbin dan kompresor. Setiap pemakaiannya ditulis sebagai urutan langkah yang dapat diperiksa ulang oleh pembaca lain.</p>
-  <ul>
-    <li>Tulis ulang soal persen disosiasi dengan kalimat sendiri: apa datanya, apa yang dicari.</li>
-    <li>Periksa syarat berlakunya pakem pada data tersebut dan tuliskan alasan pemilihan kaidahnya di tepi pengerjaan.</li>
-    <li>Kerjakan substitusi tahap demi tahap tanpa melompat baris, jaga konsistensi satuan dan tanda pada setiap baris.</li>
-    <li>Tutup dengan uji balik: cocokkan hasil terhadap taksiran awal dan terhadap bunyi pertanyaan semula.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Satu contoh penuh membuka subbab ini: dari situasi parameter penentu dan sensitivitasnya pada persen disosiasi diambil kasus yang memuat persen disosiasi, lalu persen disosiasi dikerjakan mengikuti pakem sistem, lingkungan, dan batas: tiga kata kunci analisis sampai diperoleh hasil yang ditafsirkan maknanya dalam situasi tersebut.</p>
-  <ul>
-    <li>Latihan meniru: selesaikan kasus sejajar dengan mengganti data persen disosiasi dari contoh, tanpa mengubah urutan langkahnya.</li>
-    <li>Latihan mengubah: susun ulang kasusnya sehingga persen disosiasi harus dimulai dari besaran yang berbeda, dan jelaskan penyesuaian langkahnya.</li>
-    <li>Latihan menilai: bandingkan dua pengerjaan yang sama-sama sampai ke jawaban; tentukan mana yang alasannya sah dan tulis dasar penilaiannya.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Subbab ini hanya membahas pokok pada judulnya dalam parameter penentu dan sensitivitasnya pada persen disosiasi. Ruang subbab berikutnya ("Mekanisme persen disosiasi langkah demi langkah") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Sebagai subbab pembuka, persen disosiasi meletakkan bekal bagi seluruh rangkaian parameter penentu dan sensitivitasnya pada persen disosiasi. Ke depan, hasilnya diteruskan ke "Mekanisme persen disosiasi langkah demi langkah", yang memakai pokok ini sebagai langkah awal pengerjaannya. Dalam susunan cabang Konversi Energi dan Termofluida, subbab ini menempati simpul yang menghubungkan parameter penentu dan sensitivitasnya pada persen disosiasi dengan pakem entropi generasi selalu &amp;gt;= 0 pada sistem terisolasi; menguasainya membuat pakem-pakem tetangga dalam bab ini terbaca sebagai satu kesatuan.</p>
-
-  <h4>Kesalahan umum</h4>
-  <p>Pada persen disosiasi, kekeliruan khas pembaca adalah tertukar antara persen disosiasi dan pokok tetangga dalam bab yang sama, serta lalai menuliskan satuan atau tanda pada hasil antara. Karena itu subbab ini meletakkan dua pengerjaan berdampingan — yang keliru dan yang benar — dan meminta pembaca menemukan baris pertama yang menyimpang sebelum membaca perbaikannya.</p>
-
+  <h4>Tujuan</h4><p>Menuliskan ekspresi K_p untuk sebarang reaksi gas ideal secara konsisten.</p>
+  <h4>Poin bahasan</h4><p>Rasio produk terhadap reaktan dipangkatkan koefisien stoikiometri; tekanan referensi standar P_ref = 1 atm sehingga K_p secara formal tidak berdimensi.</p>
+  <h4>Definisi &amp; notasi</h4><p>K_p = [(P_C/P_ref)^c · (P_D/P_ref)^d] / [(P_A/P_ref)^a · (P_B/P_ref)^b]; rujukan Cengel et al. (2019).</p>
+  <h4>Rumus &amp; prosedur</h4><p>Langkah 1) tempatkan produk di pembilang dan reaktan di penyebut, 2) pangkatkan tiap tekanan parsial dengan koefisiennya, 3) pastikan semua P_i memakai satuan atm (sesuai P_ref tabel).</p>
+  <h4>Contoh &amp; latihan</h4><p>Contoh: untuk disosiasi CO2 ↔ CO + 0,5 O2, ditulis K_p = (P_CO · P_O2^0,5) / P_CO2. Latihan: tuliskan rumus K_p untuk reaksi sintesis amonia N2 + 3 H2 ↔ 2 NH3.</p>
+  <h4>Batas Cakupan</h4><p>Tidak membahas rasio aktivitas fugacity untuk gas bertekanan di atas 50 bar.</p>
+  <h4>Keterkaitan</h4><p>Mengaplikasikan hasil ΔG° Bab 3C pada persamaan aljabar campuran.</p>
+  <h4>Kesalahan umum</h4><p>Memasukkan tekanan parsial dalam satuan kPa langsung ke dalam nilai K_p tabel berbasis 1 atm tanpa membagi 101,325.</p>
   </details>
 
   <details>
-  <summary><h3>B. Mekanisme persen disosiasi langkah demi langkah</h3></summary>
-
+  <summary><h3>B. Ekspresi K_p dalam Bentuk Mol Setimbang dan Tekanan Total</h3></summary>
+  <p><strong>Catatan:</strong> Subbab 4B mengulas ekspresi k_p dalam bentuk mol setimbang dan tekanan total dalam kerangka konstanta kesetimbangan tekanan (k_p).</p>
   <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan persen disosiasi secara tepat dalam rangkaian parameter penentu dan sensitivitasnya pada persen disosiasi. Pembaca dinyatakan tuntas bila sanggup memeriksa kewajaran hasil persen disosiasi dan menunjukkan letak kekeliruan pada pengerjaan yang sengaja dibuat menyimpang.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok mekanisme persen disosiasi langkah demi langkah dalam parameter penentu dan sensitivitasnya pada persen disosiasi</li>
-    <li>Kerangka: entropi generasi selalu &gt;= 0 pada sistem terisolasi; kerangka kerja terkait: tabel uap membedakan cair jenuh, campuran, dan superheat</li>
-    <li>Fokus bahasan: besaran penentu hasil pada pokok ini</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Pengertian pokok yang dikunci di subbab ini ialah persen disosiasi, dibaca persis dalam pakem kelompok Termodinamika Teknik: entropi generasi selalu &amp;gt;= 0 pada sistem terisolasi. Unsur istilah yang menyusunnya (persen disosiasi) diurai lebih dulu, sebab kekeliruan pada parameter penentu dan sensitivitasnya pada persen disosiasi umumnya berawal dari istilah yang tertukar. Setiap lambang diperkenalkan bersama nama besaran dan satuannya, lalu dipertahankan maknanya sampai bab berakhir.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Rumus tumpuan subbab ini adalah pakem kelompok berikut: tabel uap membedakan cair jenuh, campuran, dan superheat. Hubungan itu dipakai hanya setelah syarat pada data terpenuhi, bukan dihafal lepas dari konteks persen disosiasi.</p>
-  <ul>
-    <li>Catat besaran yang diketahui dan yang ditanyakan pada persen disosiasi, lengkap dengan satuan dan tandanya.</li>
-    <li>Tentukan kaidah dari pakem di atas yang syaratnya cocok dengan data; bila syaratnya tidak terpenuhi, kembali ke definisi pada label sebelumnya.</li>
-    <li>Ganti nilai ke dalam rumus selangkah demi selangkah — satu baris untuk satu operasi — supaya titik kekeliruan mudah dilacak.</li>
-    <li>Periksa hasil dengan taksiran kasar dan dengan memasukkannya kembali ke hubungan awal; hasil baru diterima bila kedua pemeriksaan itu lolos.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Contoh yang dikerjakan sampai tuntas memakai sebuah soal terstruktur tentang parameter penentu dan sensitivitasnya pada persen disosiasi yang memuat persen disosiasi: diketahui dan ditanyakan ditulis lebih dulu, pakem eksergi mengukur bagian energi yang dapat menjadi kerja diterapkan pada persen disosiasi baris demi baris disertai alasan tiap langkah, dan hasil akhirnya ditafsirkan kembali ke bunyi soal — tidak berhenti pada angka.</p>
-  <ul>
-    <li>Soal tiruan: kerjakan kembali contoh dengan data pada persen disosiasi diganti; selesaikan sebelum membuka pembahasan.</li>
-    <li>Soal ubahan: tukar besaran yang ditanyakan pada persen disosiasi, lalu tunjukkan langkah mana yang berubah karenanya.</li>
-    <li>Soal penalaran: periksa pengerjaan teman yang disediakan di subbab ini, temukan baris pertamanya yang keliru, dan perbaiki dengan alasan tertulis.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Di sini parameter penentu dan sensitivitasnya pada persen disosiasi dibatasi pada pokok judul subbab ini saja. Ruang subbab sebelumnya ("Besaran penentu dan hubungan dasar persen disosiasi") dan subbab berikutnya ("Bukti, data, dan contoh pendukung persen disosiasi") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Besaran penentu dan hubungan dasar persen disosiasi" sebagai bekal masuk; tanpa bekal itu, persen disosiasi kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Bukti, data, dan contoh pendukung persen disosiasi", yang memakai pokok ini sebagai langkah awal pengerjaannya. Pada peta cabang Konversi Energi dan Termofluida, pokok ini bertumpu pada pakem Hukum I: neraca energi masuk-keluar-ubah simpanan dan menjadi prasyarat membaca pakem lain dalam bab yang sama.</p>
-
-  <h4>Kesalahan umum</h4>
-  <p>Kekeliruan yang paling sering muncul pada persen disosiasi ialah melompat ke hitungan sebelum memeriksa syarat kaidah yang dipakai (tabel uap membedakan cair jenuh, campuran, dan superheat); hasilnya tampak rapi padahal tidak berlaku. Subbab ini menandai titik periksa syarat itu secara eksplisit dan menampilkan satu pengerjaan keliru yang lalu diperbaiki baris demi baris.</p>
-
+  <h4>Tujuan</h4><p>Mengubah persamaan tekanan parsial menjadi bentuk praktis berbasis jumlah mol N_i dari tabel ICE.</p>
+  <h4>Poin bahasan</h4><p>Substitusi P_i = (N_i / N_tot) · P; munculnya faktor pengali (P / N_tot)^Δn yang langsung memperlihatkan pengaruh tekanan.</p>
+  <h4>Definisi &amp; notasi</h4><p>K_p = [(N_C^c · N_D^d) / (N_A^a · N_B^b)] × (P / N_tot)^Δn; rujukan Moran et al. (2018).</p>
+  <h4>Rumus &amp; prosedur</h4><p>Langkah 1) salin baris E dari tabel ICE (Bab 1E), 2) hitung Δn, 3) kalikan rasio mol berpangkat koefisien dengan (P / N_tot)^Δn.</p>
+  <h4>Contoh &amp; latihan</h4><p>Contoh: untuk 1 kmol CO2 ↔ CO + 0,5 O2 (Δn = +0,5), K_p = [α·(0,5α)^0,5 / ((1−α)·(1+0,5α)^0,5)] · P^0,5. Latihan: sederhanakan ekspresi K_p saat Δn = 0 (kunci: faktor P/N_tot hilang).</p>
+  <h4>Batas Cakupan</h4><p>Tidak membahas efek volume kondensat cair.</p>
+  <h4>Keterkaitan</h4><p>Menjadi rumus kerja utama untuk menghitung persen disosiasi di Bab 6.</p>
+  <h4>Kesalahan umum</h4><p>Lupa menyertakan faktor (P/N_tot)^Δn ketika menulis K_p langsung dalam variabel mol N_i.</p>
   </details>
 
   <details>
-  <summary><h3>C. Bukti, data, dan contoh pendukung persen disosiasi</h3></summary>
-
+  <summary><h3>C. Mengapa Tekanan Memengaruhi Reaksi Saat Δn ≠ 0</h3></summary>
+  <p><strong>Catatan:</strong> Subbab 4C mengulas mengapa tekanan memengaruhi reaksi saat δn ≠ 0 dalam kerangka konstanta kesetimbangan tekanan (k_p).</p>
   <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan persen disosiasi secara tepat dalam rangkaian parameter penentu dan sensitivitasnya pada persen disosiasi. Pada akhir subbab, pembaca sanggup membedakan persen disosiasi dari pokok tetangga dalam bab yang sama dan memilih pendekatan yang tepat untuk masing-masing di dalam parameter penentu dan sensitivitasnya pada persen disosiasi.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok bukti dalam parameter penentu dan sensitivitasnya pada persen disosiasi</li>
-    <li>Pokok data pada subbab ini</li>
-    <li>Pokok dan contoh pendukung persen disosiasi pada subbab ini</li>
-    <li>Kerangka: entropi generasi selalu &gt;= 0 pada sistem terisolasi; dimensi hitung terkait: eksergi mengukur bagian energi yang dapat menjadi kerja</li>
-    <li>Fokus bahasan: besaran penentu hasil pada pokok ini</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Subbab ini membuka dengan menegaskan arti persen disosiasi sebagaimana dirumuskan pakem kelompok Termodinamika Teknik: entropi generasi selalu &amp;gt;= 0 pada sistem terisolasi. Pembaca dikenalkan pada kosakata pokoknya — persen disosiasi — beserta notasi penulisannya sebelum masuk ke pengerjaan. Bila satu lambang muncul dalam dua konteks di parameter penentu dan sensitivitasnya pada persen disosiasi, perbedaannya ditandai secara eksplisit agar tidak terbawa keliru ke subbab berikutnya.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Kaidah hitung yang mengatur persen disosiasi diringkas oleh pakem kelompok berikut: Hukum I: neraca energi masuk-keluar-ubah simpanan. Subbab ini menurunkan kaidah itu dari definisi, lalu memakainya dalam prosedur baku berikut.</p>
-  <ul>
-    <li>Berangkat dari definisi persen disosiasi pada label sebelumnya, tuliskan hubungan yang menghubungkan besaran diketahui dengan yang ditanyakan.</li>
-    <li>Susun data ke bentuk yang diminta kaidah (samakan satuan, rapikan tanda, kelompokkan suku sejenis bila ada).</li>
-    <li>Jalankan prosedur baris demi baris; di setiap pergantian baris, sebutkan kaidah yang dipakai agar pengerjaan dapat diaudit.</li>
-    <li>Nilai hasil dengan dua cara: taksiran kewajaran dan pengerjaan balik dari jawaban menuju data awal.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Contoh terpandu pada subbab ini menuntaskan satu kasus persen disosiasi dari awal sampai akhir: rumusan soal, penerapan pakem Rankine rasio kerja balik jauh lebih baik dari Carnot uap pada persen disosiasi, sampai penafsiran hasil — setiap baris hitungan diberi keterangan kaidah yang sedang dipakai.</p>
-  <ul>
-    <li>Kerjakan soal dengan pola contoh tetapi data persen disosiasi yang baru; kunci hanya memuat hasil akhir, jadi langkah harus ditulis lengkap.</li>
-    <li>Buat satu soal setara tentang persen disosiasi dari konteks bab ini, tukarkan dengan pembaca lain, dan nilai pengerjaannya memakai daftar periksa subbab ini.</li>
-    <li>Tutup subbab dengan satu soal campuran yang memadukan subbab ini dengan subbab sebelumnya dalam bab yang sama.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Di sini parameter penentu dan sensitivitasnya pada persen disosiasi dibatasi pada pokok judul subbab ini saja. Ruang subbab sebelumnya ("Mekanisme persen disosiasi langkah demi langkah") dan subbab berikutnya ("Salah tafsir yang lazim mengenai persen disosiasi") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Mekanisme persen disosiasi langkah demi langkah" sebagai bekal masuk; tanpa bekal itu, persen disosiasi kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Salah tafsir yang lazim mengenai persen disosiasi", yang memakai pokok ini sebagai langkah awal pengerjaannya. Kedudukan subbab ini pada cabang Konversi Energi dan Termofluida ditopang oleh pakem tabel uap membedakan cair jenuh, campuran, dan superheat; dari simpul itulah jalur belajar diteruskan ke pokok lain yang memakai hasil persen disosiasi sebagai bahan mentahnya.</p>
-
+  <h4>Tujuan</h4><p>Memahami pergeseran komposisi setimbang terhadap tekanan secara aljabar sekaligus sesuai asas Le Chatelier.</p>
+  <h4>Poin bahasan</h4><p>K_p hanya fungsi suhu T (bukan P); untuk menjaga K_p tetap konstan saat P berubah, rasio mol wajib bergeser jika Δn ≠ 0.</p>
+  <h4>Definisi &amp; notasi</h4><p>Δn positif: naikkan P → geser kiri (disosiasi turun); Δn negatif: naikkan P → geser kanan; rujukan Borgnakke &amp; Sonntag (2019).</p>
+  <h4>Rumus &amp; prosedur</h4><p>Langkah 1) periksa nilai Δn, 2) terapkan perubahan P pada faktor (P/N_tot)^Δn, 3) arahkan pergeseran mol untuk mengimbangi perubahan P.</p>
+  <h4>Contoh &amp; latihan</h4><p>Contoh: pada disosiasi CO2 di suhu 2.000 K (K_p,d = 0,00142), menaikkan tekanan dari 1 atm menjadi 10 atm menekan persen disosiasi dari 1,58% turun menjadi 0,74%! Latihan: jelaskan efek menaikkan tekanan pada sintesis amonia (Δn = −2).</p>
+  <h4>Batas Cakupan</h4><p>Tidak membahas perubahan K_p akibat efek Poynting pada tekanan ribuan atmosfer.</p>
+  <h4>Keterkaitan</h4><p>Menunjukkan validitas kuantitatif asas Le Chatelier melalui rumus Bab 4B.</p>
+  <h4>Kesalahan umum</h4><p>Mengira nilai K_p ikut membesar saat tekanan total P dinaikkan.</p>
   </details>
 
   <details>
-  <summary><h3>D. Salah tafsir yang lazim mengenai persen disosiasi</h3></summary>
-
+  <summary><h3>D. Perbedaan Tekanan Referensi 1 atm vs 1 bar</h3></summary>
+  <p><strong>Catatan:</strong> Subbab 4D mengulas perbedaan tekanan referensi 1 atm vs 1 bar dalam kerangka konstanta kesetimbangan tekanan (k_p).</p>
   <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan persen disosiasi secara tepat dalam rangkaian parameter penentu dan sensitivitasnya pada persen disosiasi. Tujuan ini terukur dari langkah tertulis yang lengkap pada soal setara mengenai persen disosiasi — bukan dari jawaban akhir yang ditebak tanpa alasan.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok salah tafsir yang lazim mengenai persen disosiasi dalam parameter penentu dan sensitivitasnya pada persen disosiasi</li>
-    <li>Kerangka: entropi generasi selalu &gt;= 0 pada sistem terisolasi; dimensi hitung terkait: tabel uap membedakan cair jenuh, campuran, dan superheat</li>
-    <li>Fokus bahasan: bagian pembentuknya beserta hubungan antarunsur</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Subbab ini membuka dengan menegaskan arti persen disosiasi sebagaimana dirumuskan pakem kelompok Termodinamika Teknik: entropi generasi selalu &amp;gt;= 0 pada sistem terisolasi. Pembaca dikenalkan pada kosakata pokoknya — persen disosiasi — beserta notasi penulisannya sebelum masuk ke pengerjaan. Bila satu lambang muncul dalam dua konteks di parameter penentu dan sensitivitasnya pada persen disosiasi, perbedaannya ditandai secara eksplisit agar tidak terbawa keliru ke subbab berikutnya.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Kaidah hitung yang mengatur persen disosiasi diringkas oleh pakem kelompok berikut: tabel uap membedakan cair jenuh, campuran, dan superheat. Subbab ini menurunkan kaidah itu dari definisi, lalu memakainya dalam prosedur baku berikut.</p>
-  <ul>
-    <li>Berangkat dari definisi persen disosiasi pada label sebelumnya, tuliskan hubungan yang menghubungkan besaran diketahui dengan yang ditanyakan.</li>
-    <li>Susun data ke bentuk yang diminta kaidah (samakan satuan, rapikan tanda, kelompokkan suku sejenis bila ada).</li>
-    <li>Jalankan prosedur baris demi baris; di setiap pergantian baris, sebutkan kaidah yang dipakai agar pengerjaan dapat diaudit.</li>
-    <li>Nilai hasil dengan dua cara: taksiran kewajaran dan pengerjaan balik dari jawaban menuju data awal.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Contoh terpandu pada subbab ini menuntaskan satu kasus persen disosiasi dari awal sampai akhir: rumusan soal, penerapan pakem proses isentropik adalah patokan ideal turbin dan kompresor pada persen disosiasi, sampai penafsiran hasil — setiap baris hitungan diberi keterangan kaidah yang sedang dipakai.</p>
-  <ul>
-    <li>Kerjakan soal dengan pola contoh tetapi data persen disosiasi yang baru; kunci hanya memuat hasil akhir, jadi langkah harus ditulis lengkap.</li>
-    <li>Buat satu soal setara tentang persen disosiasi dari konteks bab ini, tukarkan dengan pembaca lain, dan nilai pengerjaannya memakai daftar periksa subbab ini.</li>
-    <li>Tutup subbab dengan satu soal campuran yang memadukan subbab ini dengan subbab sebelumnya dalam bab yang sama.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Ruang lingkup subbab ini ialah pokok judulnya di dalam parameter penentu dan sensitivitasnya pada persen disosiasi. Ruang subbab sebelumnya ("Bukti, data, dan contoh pendukung persen disosiasi") dan subbab berikutnya ("Pertanyaan terbuka terkait persen disosiasi") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Bukti, data, dan contoh pendukung persen disosiasi" sebagai bekal masuk; tanpa bekal itu, persen disosiasi kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Pertanyaan terbuka terkait persen disosiasi", yang memakai pokok ini sebagai langkah awal pengerjaannya. Kedudukan subbab ini pada cabang Konversi Energi dan Termofluida ditopang oleh pakem eksergi mengukur bagian energi yang dapat menjadi kerja; dari simpul itulah jalur belajar diteruskan ke pokok lain yang memakai hasil persen disosiasi sebagai bahan mentahnya.</p>
-
-  <h4>Kesalahan umum</h4>
-  <p>Notasi pada persen disosiasi rawan disalahbaca ketika lambang yang sama dipakai untuk dua makna berbeda saat konteksnya bergeser di dalam parameter penentu dan sensitivitasnya pada persen disosiasi. Subbab ini menegaskan kembali arti tiap lambang saat pertama muncul, menekankan pakem tabel uap membedakan cair jenuh, campuran, dan superheat, dan menutup dengan daftar kekeliruan tulis yang wajib dihindari pembaca.</p>
-
+  <h4>Tujuan</h4><p>Menghindari galat kecil (≈ 1,3%) akibat perbedaan standar tekanan pada tabel buku teks berbeda.</p>
+  <h4>Poin bahasan</h4><p>Nilai 1 atm = 101,325 kPa = 1,01325 bar; perbedaan berpengaruh jika Δn ≠ 0 (terutama saat |Δn| ≥ 2).</p>
+  <h4>Definisi &amp; notasi</h4><p>K_p(bar) = K_p(atm) × (1,01325)^Δn; rujukan Cengel et al. (2019).</p>
+  <h4>Rumus &amp; prosedur</h4><p>Langkah 1) cek catatan kaki tabel K_p apakah memakai basis 1 atm atau 1 bar, 2) sesuaikan satuan P dalam perhitungan agar cocok dengan basis tabel.</p>
+  <h4>Contoh &amp; latihan</h4><p>Contoh: untuk reaksi CO2 ↔ CO + 0,5 O2 (Δn = 0,5), perbedaan antara basis atm dan bar hanya faktor √1,01325 ≈ 1,0066 (0,66%). Latihan: hitung rasio konversi bila Δn = −2 (kunci: 0,974).</p>
+  <h4>Batas Cakupan</h4><p>Tidak mengulas standar IUPAC penuh di luar konteks tekanan referensi.</p>
+  <h4>Keterkaitan</h4><p>Menjaga ketelitian data saat menggunakan referensi gabungan NIST dan buku teks.</p>
+  <h4>Kesalahan umum</h4><p>Menggunakan nilai K_p tabel berbasis bar namun memasukkan tekanan dalam atm pada reaksi dengan |Δn| besar.</p>
   </details>
 
   <details>
-  <summary><h3>E. Pertanyaan terbuka terkait persen disosiasi</h3></summary>
-
+  <summary><h3>E. Strategi Menyelesaikan Persamaan Non-Linier K_p</h3></summary>
+  <p><strong>Catatan:</strong> Subbab 4E mengulas strategi menyelesaikan persamaan non-linier k_p dalam kerangka konstanta kesetimbangan tekanan (k_p).</p>
   <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan persen disosiasi secara tepat dalam rangkaian parameter penentu dan sensitivitasnya pada persen disosiasi. Keberhasilan subbab ini tampak ketika pembaca mengerjakan ulang pokok persen disosiasi tanpa membuka contoh dan mampu menyebutkan syarat yang membuat pengerjaannya sah.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok pertanyaan terbuka terkait persen disosiasi dalam parameter penentu dan sensitivitasnya pada persen disosiasi</li>
-    <li>Kerangka: eksergi mengukur bagian energi yang dapat menjadi kerja; kerangka kerja terkait: sistem, lingkungan, dan batas: tiga kata kunci analisis</li>
-    <li>Fokus bahasan: penerapannya pada contoh dalam bab yang sama</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Pengertian pokok yang dikunci di subbab ini ialah persen disosiasi, dibaca persis dalam pakem kelompok Termodinamika Teknik: eksergi mengukur bagian energi yang dapat menjadi kerja. Unsur istilah yang menyusunnya (persen disosiasi) diurai lebih dulu, sebab kekeliruan pada parameter penentu dan sensitivitasnya pada persen disosiasi umumnya berawal dari istilah yang tertukar. Setiap lambang diperkenalkan bersama nama besaran dan satuannya, lalu dipertahankan maknanya sampai bab berakhir.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Rumus tumpuan subbab ini adalah pakem kelompok berikut: tabel uap membedakan cair jenuh, campuran, dan superheat. Hubungan itu dipakai hanya setelah syarat pada data terpenuhi, bukan dihafal lepas dari konteks persen disosiasi.</p>
-  <ul>
-    <li>Catat besaran yang diketahui dan yang ditanyakan pada persen disosiasi, lengkap dengan satuan dan tandanya.</li>
-    <li>Tentukan kaidah dari pakem di atas yang syaratnya cocok dengan data; bila syaratnya tidak terpenuhi, kembali ke definisi pada label sebelumnya.</li>
-    <li>Ganti nilai ke dalam rumus selangkah demi selangkah — satu baris untuk satu operasi — supaya titik kekeliruan mudah dilacak.</li>
-    <li>Periksa hasil dengan taksiran kasar dan dengan memasukkannya kembali ke hubungan awal; hasil baru diterima bila kedua pemeriksaan itu lolos.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Contoh yang dikerjakan sampai tuntas memakai sebuah soal terstruktur tentang parameter penentu dan sensitivitasnya pada persen disosiasi yang memuat persen disosiasi: diketahui dan ditanyakan ditulis lebih dulu, pakem proses isentropik adalah patokan ideal turbin dan kompresor diterapkan pada persen disosiasi baris demi baris disertai alasan tiap langkah, dan hasil akhirnya ditafsirkan kembali ke bunyi soal — tidak berhenti pada angka.</p>
-  <ul>
-    <li>Soal tiruan: kerjakan kembali contoh dengan data pada persen disosiasi diganti; selesaikan sebelum membuka pembahasan.</li>
-    <li>Soal ubahan: tukar besaran yang ditanyakan pada persen disosiasi, lalu tunjukkan langkah mana yang berubah karenanya.</li>
-    <li>Soal penalaran: periksa pengerjaan teman yang disediakan di subbab ini, temukan baris pertamanya yang keliru, dan perbaiki dengan alasan tertulis.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Subbab ini hanya membahas pokok pada judulnya dalam parameter penentu dan sensitivitasnya pada persen disosiasi. Ruang subbab sebelumnya ("Salah tafsir yang lazim mengenai persen disosiasi") dan subbab berikutnya ("Sejarah singkat pemahaman tentang persen disosiasi") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Salah tafsir yang lazim mengenai persen disosiasi" sebagai bekal masuk; tanpa bekal itu, persen disosiasi kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Sejarah singkat pemahaman tentang persen disosiasi", yang memakai pokok ini sebagai langkah awal pengerjaannya. Pada peta cabang Konversi Energi dan Termofluida, pokok ini bertumpu pada pakem entropi generasi selalu &amp;gt;= 0 pada sistem terisolasi dan menjadi prasyarat membaca pakem lain dalam bab yang sama.</p>
-
+  <h4>Tujuan</h4><p>Mengajarkan metode biseksi atau iterasi sederhana untuk mencari akar α pada persamaan berpangkat pecahan.</p>
+  <h4>Poin bahasan</h4><p>Batas fisik domain akar (0 hingga 1); metode coba-banding (trial-and-error) sistematis; validasi kembali hasil ke persamaan K_p awal.</p>
+  <h4>Definisi &amp; notasi</h4><p>f(α) = K_p,hitung(α) − K_p,tabel = 0; rujukan Moran et al. (2018).</p>
+  <h4>Rumus &amp; prosedur</h4><p>Langkah 1) pilih tebakan awal α dalam rentang (0, 1), 2) evaluasi sisi kanan persamaan, 3) persempit interval hingga galat relatif di bawah 0,1%.</p>
+  <h4>Contoh &amp; latihan</h4><p>Contoh: pada disosiasi CO2 di 2.500 K dan 1 atm (K_p,d = 1/23,36 = 0,0428), iterasi numerik memberi α = 14,24%. Latihan: uji tebakan α = 0,10 dan α = 0,15 untuk melihat tanda galatnya.</p>
+  <h4>Batas Cakupan</h4><p>Tidak membahas solver Jacobian Newton-Raphson multi-variabel.</p>
+  <h4>Keterkaitan</h4><p>Mempermudah pengerjaan soal disosiasi Bab 6 dan pembakaran Bab 11.</p>
+  <h4>Kesalahan umum</h4><p>Menggunakan aproksimasi &#x27;α sangat kecil (1−α ≈ 1)&#x27; saat nilai α sebenarnya sudah di atas 10%.</p>
   </details>
 
   <details>
-  <summary><h3>F. Sejarah singkat pemahaman tentang persen disosiasi</h3></summary>
-
+  <summary><h3>F. Contoh Verifikasi Pembacaan K_p terhadap Data Suhu Tinggi</h3></summary>
+  <p><strong>Catatan:</strong> Subbab 4F mengulas contoh verifikasi pembacaan k_p terhadap data suhu tinggi dalam kerangka konstanta kesetimbangan tekanan (k_p).</p>
   <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan persen disosiasi secara tepat dalam rangkaian parameter penentu dan sensitivitasnya pada persen disosiasi. Pada akhir subbab, pembaca sanggup membedakan persen disosiasi dari pokok tetangga dalam bab yang sama dan memilih pendekatan yang tepat untuk masing-masing di dalam parameter penentu dan sensitivitasnya pada persen disosiasi.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok sejarah singkat pemahaman tentang persen disosiasi dalam parameter penentu dan sensitivitasnya pada persen disosiasi</li>
-    <li>Kerangka: tabel uap membedakan cair jenuh, campuran, dan superheat; dimensi hitung terkait: Hukum I: neraca energi masuk-keluar-ubah simpanan</li>
-    <li>Fokus bahasan: cara memeriksa kebenaran hasil pada pokok ini</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Pengertian pokok yang dikunci di subbab ini ialah persen disosiasi, dibaca persis dalam pakem kelompok Termodinamika Teknik: tabel uap membedakan cair jenuh, campuran, dan superheat. Unsur istilah yang menyusunnya (persen disosiasi) diurai lebih dulu, sebab kekeliruan pada parameter penentu dan sensitivitasnya pada persen disosiasi umumnya berawal dari istilah yang tertukar. Setiap lambang diperkenalkan bersama nama besaran dan satuannya, lalu dipertahankan maknanya sampai bab berakhir.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Rumus tumpuan subbab ini adalah pakem kelompok berikut: Rankine rasio kerja balik jauh lebih baik dari Carnot uap. Hubungan itu dipakai hanya setelah syarat pada data terpenuhi, bukan dihafal lepas dari konteks persen disosiasi.</p>
-  <ul>
-    <li>Catat besaran yang diketahui dan yang ditanyakan pada persen disosiasi, lengkap dengan satuan dan tandanya.</li>
-    <li>Tentukan kaidah dari pakem di atas yang syaratnya cocok dengan data; bila syaratnya tidak terpenuhi, kembali ke definisi pada label sebelumnya.</li>
-    <li>Ganti nilai ke dalam rumus selangkah demi selangkah — satu baris untuk satu operasi — supaya titik kekeliruan mudah dilacak.</li>
-    <li>Periksa hasil dengan taksiran kasar dan dengan memasukkannya kembali ke hubungan awal; hasil baru diterima bila kedua pemeriksaan itu lolos.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Contoh yang dikerjakan sampai tuntas memakai sebuah soal terstruktur tentang parameter penentu dan sensitivitasnya pada persen disosiasi yang memuat persen disosiasi: diketahui dan ditanyakan ditulis lebih dulu, pakem entropi generasi selalu &amp;gt;= 0 pada sistem terisolasi diterapkan pada persen disosiasi baris demi baris disertai alasan tiap langkah, dan hasil akhirnya ditafsirkan kembali ke bunyi soal — tidak berhenti pada angka.</p>
-  <ul>
-    <li>Soal tiruan: kerjakan kembali contoh dengan data pada persen disosiasi diganti; selesaikan sebelum membuka pembahasan.</li>
-    <li>Soal ubahan: tukar besaran yang ditanyakan pada persen disosiasi, lalu tunjukkan langkah mana yang berubah karenanya.</li>
-    <li>Soal penalaran: periksa pengerjaan teman yang disediakan di subbab ini, temukan baris pertamanya yang keliru, dan perbaiki dengan alasan tertulis.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Subbab ini hanya membahas pokok pada judulnya dalam parameter penentu dan sensitivitasnya pada persen disosiasi. Ruang subbab sebelumnya ("Pertanyaan terbuka terkait persen disosiasi") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Pertanyaan terbuka terkait persen disosiasi" sebagai bekal masuk; tanpa bekal itu, persen disosiasi kehilangan titik berangkatnya. Sebagai subbab penutup bab, pokok ini merangkum bekal parameter penentu dan sensitivitasnya pada persen disosiasi untuk dipakai pada bab berikutnya, "Studi kasus: reaktor kimia sekilas pada sistem nyata". Pada peta cabang Konversi Energi dan Termofluida, pokok ini bertumpu pada pakem sistem, lingkungan, dan batas: tiga kata kunci analisis dan menjadi prasyarat membaca pakem lain dalam bab yang sama.</p>
-
+  <h4>Tujuan</h4><p>Memeriksa konsistensi hubungan suhu, K_p, dan arah disosiasi pada pasangan data nyata.</p>
+  <h4>Poin bahasan</h4><p>Membandingkan K_p reaksi pembentukan CO2 pada 2.000 K (702,6) dan 2.500 K (23,36); arti fisik bahwa suhu lebih tinggi merusak kestabilan molekul CO2.</p>
+  <h4>Definisi &amp; notasi</h4><p>K_p turun tajam saat T naik pada reaksi eksotermik; rujukan Cengel et al. (2019).</p>
+  <h4>Rumus &amp; prosedur</h4><p>Langkah 1) bandingkan K_p pada dua suhu, 2) pastikan arah perubahan sesuai tanda ΔH°, 3) konversikan ke perubahan persen disosiasi.</p>
+  <h4>Contoh &amp; latihan</h4><p>Contoh: kenaikan suhu dari 2.000 K ke 2.500 K menjatuhkan K_p pembentukan CO2 dari 702,6 ke 23,36 dan melonjakkan disosiasi dari 1,58% menjadi 14,24%. Latihan: prediksi apakah disosiasi H2O akan meningkat atau menurun saat suhu naik.</p>
+  <h4>Batas Cakupan</h4><p>Tidak membahas ionisasi plasma di atas 4.000 K.</p>
+  <h4>Keterkaitan</h4><p>Menutup Bab 4 dan menjadi pengantar K_c pada Bab 5.</p>
+  <h4>Kesalahan umum</h4><p>Menganggap kenaikan suhu selalu mendorong reaksi ke arah pembentukan produk.</p>
   </details>
 
 </details>
 
 <details>
-<summary><h2>Bab 5: Studi kasus: reaktor kimia sekilas pada sistem nyata</h2></summary>
+<summary><h2>Bab 5: Konstanta Kesetimbangan Konsentrasi (K_c) dan Konversi K_p–K_c</h2></summary>
 
-<p><em>Konteks bab:</em> Bab ini berada dalam buku "Kesetimbangan dan Reaksi Kimia Pengantar" (Bidang Teknik Mesin, cabang Konversi Energi dan Termofluida, kelompok Termodinamika Teknik). Isi bab bergerak melalui mekanisme reaktor kimia sekilas langkah demi langkah; Penerapan reaktor kimia sekilas pada kasus nyata; Batas keabsahan dan kegagalan model reaktor kimia sekilas; Salah tafsir yang lazim mengenai reaktor kimia sekilas. Uraian lengkapnya mengikuti Batas Cakupan buku yang tertulis pada awal berkas, dengan studi kasus: reaktor kimia sekilas pada sistem nyata sebagai benang merah bahasannya.</p>
+<p><strong>Catatan:</strong> Bab ini menghubungkan konstanta berbasis tekanan (K_p) dengan konstanta berbasis konsentrasi molar (K_c) yang lazim dipakai pada ilmu kimia dan teknik reaktor.</p>
 
   <details>
-  <summary><h3>A. Mekanisme reaktor kimia sekilas langkah demi langkah</h3></summary>
-
+  <summary><h3>A. Definisi K_c dalam Satuan Konsentrasi Molar</h3></summary>
+  <p><strong>Catatan:</strong> Subbab 5A mengulas definisi k_c dalam satuan konsentrasi molar dalam kerangka konstanta kesetimbangan konsentrasi (k_c) dan konversi k_p–k_c.</p>
   <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan reaktor kimia sekilas secara tepat dalam rangkaian studi kasus: reaktor kimia sekilas pada sistem nyata. Pada akhir subbab, pembaca sanggup membedakan reaktor kimia sekilas dari pokok tetangga dalam bab yang sama dan memilih pendekatan yang tepat untuk masing-masing di dalam studi kasus: reaktor kimia sekilas pada sistem nyata.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok mekanisme reaktor kimia sekilas langkah demi langkah dalam studi kasus: reaktor kimia sekilas pada sistem nyata</li>
-    <li>Kerangka: Hukum I: neraca energi masuk-keluar-ubah simpanan; dimensi hitung terkait: proses isentropik adalah patokan ideal turbin dan kompresor</li>
-    <li>Fokus bahasan: kesalahan tafsir yang paling sering muncul pada pokok ini</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Definisi kerja yang dipakai sejak subbab ini: reaktor kimia sekilas dipahami mengikuti pakem kelompok Termodinamika Teknik — sistem, lingkungan, dan batas: tiga kata kunci analisis. Pembaca dikenalkan pada kosakata pokoknya — reaktor kimia sekilas — beserta notasi penulisannya sebelum masuk ke pengerjaan. Bila satu lambang muncul dalam dua konteks di studi kasus: reaktor kimia sekilas pada sistem nyata, perbedaannya ditandai secara eksplisit agar tidak terbawa keliru ke subbab berikutnya.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Prosedur pada reaktor kimia sekilas bertumpu pada pakem kelompok ini: entropi generasi selalu &amp;gt;= 0 pada sistem terisolasi. Setiap pemakaiannya ditulis sebagai urutan langkah yang dapat diperiksa ulang oleh pembaca lain.</p>
-  <ul>
-    <li>Tulis ulang soal reaktor kimia sekilas dengan kalimat sendiri: apa datanya, apa yang dicari.</li>
-    <li>Periksa syarat berlakunya pakem pada data tersebut dan tuliskan alasan pemilihan kaidahnya di tepi pengerjaan.</li>
-    <li>Kerjakan substitusi tahap demi tahap tanpa melompat baris, jaga konsistensi satuan dan tanda pada setiap baris.</li>
-    <li>Tutup dengan uji balik: cocokkan hasil terhadap taksiran awal dan terhadap bunyi pertanyaan semula.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Satu contoh penuh membuka subbab ini: dari situasi studi kasus: reaktor kimia sekilas pada sistem nyata diambil kasus yang memuat reaktor kimia sekilas, lalu reaktor kimia sekilas dikerjakan mengikuti pakem proses isentropik adalah patokan ideal turbin dan kompresor sampai diperoleh hasil yang ditafsirkan maknanya dalam situasi tersebut.</p>
-  <ul>
-    <li>Latihan meniru: selesaikan kasus sejajar dengan mengganti data reaktor kimia sekilas dari contoh, tanpa mengubah urutan langkahnya.</li>
-    <li>Latihan mengubah: susun ulang kasusnya sehingga reaktor kimia sekilas harus dimulai dari besaran yang berbeda, dan jelaskan penyesuaian langkahnya.</li>
-    <li>Latihan menilai: bandingkan dua pengerjaan yang sama-sama sampai ke jawaban; tentukan mana yang alasannya sah dan tulis dasar penilaiannya.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Di sini studi kasus: reaktor kimia sekilas pada sistem nyata dibatasi pada pokok judul subbab ini saja. Ruang subbab berikutnya ("Penerapan reaktor kimia sekilas pada kasus nyata") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Sebagai subbab pembuka, reaktor kimia sekilas meletakkan bekal bagi seluruh rangkaian studi kasus: reaktor kimia sekilas pada sistem nyata. Ke depan, hasilnya diteruskan ke "Penerapan reaktor kimia sekilas pada kasus nyata", yang memakai pokok ini sebagai langkah awal pengerjaannya. Dalam susunan cabang Konversi Energi dan Termofluida, subbab ini menempati simpul yang menghubungkan studi kasus: reaktor kimia sekilas pada sistem nyata dengan pakem Hukum I: neraca energi masuk-keluar-ubah simpanan; menguasainya membuat pakem-pakem tetangga dalam bab ini terbaca sebagai satu kesatuan.</p>
-
-  <h4>Kesalahan umum</h4>
-  <p>Pada reaktor kimia sekilas, kekeliruan khas pembaca adalah tertukar antara reaktor kimia sekilas dan pokok tetangga dalam bab yang sama, serta lalai menuliskan satuan atau tanda pada hasil antara. Karena itu subbab ini meletakkan dua pengerjaan berdampingan — yang keliru dan yang benar — dan meminta pembaca menemukan baris pertama yang menyimpang sebelum membaca perbaikannya.</p>
-
+  <h4>Tujuan</h4><p>Menuliskan ekspresi hukum aksi massa memakai konsentrasi molar [i] = n_i / V.</p>
+  <h4>Poin bahasan</h4><p>Hubungan [i] = P_i / (R·T) untuk gas ideal; pemakaian mol/L (M) pada literatur kimia; perhatikan satuan konsentrasi eksplisit.</p>
+  <h4>Definisi &amp; notasi</h4><p>K_c = ([C]^c · [D]^d) / ([A]^a · [B]^b); rujukan Cengel et al. (2019).</p>
+  <h4>Rumus &amp; prosedur</h4><p>Langkah 1) konversi jumlah mol tiap spesies menjadi konsentrasi molar dengan membagi volume wadah V (L atau m^3), 2) substitusikan ke rasio produk/reaktan.</p>
+  <h4>Contoh &amp; latihan</h4><p>Contoh: reaksi pada volume wadah tetap V = 10 L lebih mudah ditulis dalam konsentrasi molar [i] = n_i/10 dibanding menghitung tekanan total terlebih dahulu. Latihan: tuliskan rumus K_c untuk N2 + 3 H2 ↔ 2 NH3.</p>
+  <h4>Batas Cakupan</h4><p>Tidak membahas kesetimbangan asam-basa atau kelarutan garam larutan encer (bidang 07 KIMIA).</p>
+  <h4>Keterkaitan</h4><p>Menghubungkan notasi teknik mesin (K_p) dengan notasi kimia umum (K_c).</p>
+  <h4>Kesalahan umum</h4><p>Menghitung K_c memakai jumlah mol langsung tanpa membaginya dengan volume wadah V.</p>
   </details>
 
   <details>
-  <summary><h3>B. Penerapan reaktor kimia sekilas pada kasus nyata</h3></summary>
-
+  <summary><h3>B. Penurunan dan Aplikasi Rumus K_p = K_c · (R_u · T)^Δn</h3></summary>
+  <p><strong>Catatan:</strong> Subbab 5B mengulas penurunan dan aplikasi rumus k_p = k_c · (r_u · t)^δn dalam kerangka konstanta kesetimbangan konsentrasi (k_c) dan konversi k_p–k_c.</p>
   <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan reaktor kimia sekilas secara tepat dalam rangkaian studi kasus: reaktor kimia sekilas pada sistem nyata. Tujuan ini terukur dari langkah tertulis yang lengkap pada soal setara mengenai reaktor kimia sekilas — bukan dari jawaban akhir yang ditebak tanpa alasan.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok penerapan reaktor kimia sekilas pada kasus nyata dalam studi kasus: reaktor kimia sekilas pada sistem nyata</li>
-    <li>Kerangka: sistem, lingkungan, dan batas: tiga kata kunci analisis; dimensi hitung terkait: entropi generasi selalu &gt;= 0 pada sistem terisolasi</li>
-    <li>Fokus bahasan: kesalahan tafsir yang paling sering muncul pada pokok ini</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Pengertian pokok yang dikunci di subbab ini ialah reaktor kimia sekilas, dibaca persis dalam pakem kelompok Termodinamika Teknik: entropi generasi selalu &amp;gt;= 0 pada sistem terisolasi. Unsur istilah yang menyusunnya (reaktor kimia sekilas) diurai lebih dulu, sebab kekeliruan pada studi kasus: reaktor kimia sekilas pada sistem nyata umumnya berawal dari istilah yang tertukar. Setiap lambang diperkenalkan bersama nama besaran dan satuannya, lalu dipertahankan maknanya sampai bab berakhir.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Rumus tumpuan subbab ini adalah pakem kelompok berikut: sistem, lingkungan, dan batas: tiga kata kunci analisis. Hubungan itu dipakai hanya setelah syarat pada data terpenuhi, bukan dihafal lepas dari konteks reaktor kimia sekilas.</p>
-  <ul>
-    <li>Catat besaran yang diketahui dan yang ditanyakan pada reaktor kimia sekilas, lengkap dengan satuan dan tandanya.</li>
-    <li>Tentukan kaidah dari pakem di atas yang syaratnya cocok dengan data; bila syaratnya tidak terpenuhi, kembali ke definisi pada label sebelumnya.</li>
-    <li>Ganti nilai ke dalam rumus selangkah demi selangkah — satu baris untuk satu operasi — supaya titik kekeliruan mudah dilacak.</li>
-    <li>Periksa hasil dengan taksiran kasar dan dengan memasukkannya kembali ke hubungan awal; hasil baru diterima bila kedua pemeriksaan itu lolos.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Contoh yang dikerjakan sampai tuntas memakai sebuah soal terstruktur tentang studi kasus: reaktor kimia sekilas pada sistem nyata yang memuat reaktor kimia sekilas: diketahui dan ditanyakan ditulis lebih dulu, pakem tabel uap membedakan cair jenuh, campuran, dan superheat diterapkan pada reaktor kimia sekilas baris demi baris disertai alasan tiap langkah, dan hasil akhirnya ditafsirkan kembali ke bunyi soal — tidak berhenti pada angka.</p>
-  <ul>
-    <li>Soal tiruan: kerjakan kembali contoh dengan data pada reaktor kimia sekilas diganti; selesaikan sebelum membuka pembahasan.</li>
-    <li>Soal ubahan: tukar besaran yang ditanyakan pada reaktor kimia sekilas, lalu tunjukkan langkah mana yang berubah karenanya.</li>
-    <li>Soal penalaran: periksa pengerjaan teman yang disediakan di subbab ini, temukan baris pertamanya yang keliru, dan perbaiki dengan alasan tertulis.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Ruang lingkup subbab ini ialah pokok judulnya di dalam studi kasus: reaktor kimia sekilas pada sistem nyata. Ruang subbab sebelumnya ("Mekanisme reaktor kimia sekilas langkah demi langkah") dan subbab berikutnya ("Batas keabsahan dan kegagalan model reaktor kimia sekilas") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Mekanisme reaktor kimia sekilas langkah demi langkah" sebagai bekal masuk; tanpa bekal itu, reaktor kimia sekilas kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Batas keabsahan dan kegagalan model reaktor kimia sekilas", yang memakai pokok ini sebagai langkah awal pengerjaannya. Pada peta cabang Konversi Energi dan Termofluida, pokok ini bertumpu pada pakem Rankine rasio kerja balik jauh lebih baik dari Carnot uap dan menjadi prasyarat membaca pakem lain dalam bab yang sama.</p>
-
-  <h4>Kesalahan umum</h4>
-  <p>Kekeliruan yang paling sering muncul pada reaktor kimia sekilas ialah melompat ke hitungan sebelum memeriksa syarat kaidah yang dipakai (sistem, lingkungan, dan batas: tiga kata kunci analisis); hasilnya tampak rapi padahal tidak berlaku. Subbab ini menandai titik periksa syarat itu secara eksplisit dan menampilkan satu pengerjaan keliru yang lalu diperbaiki baris demi baris.</p>
-
+  <h4>Tujuan</h4><p>Mengonversi nilai K_p ke K_c dan sebaliknya dengan disiplin satuan konstanta gas R.</p>
+  <h4>Poin bahasan</h4><p>Pemilihan R = 0,082057 L·atm/(mol·K) bila P dalam atm dan konsentrasi dalam mol/L; kasus khusus Δn = 0 menghasilkan K_p = K_c.</p>
+  <h4>Definisi &amp; notasi</h4><p>K_c = K_p / (R · T)^Δn; rujukan Moran et al. (2018).</p>
+  <h4>Rumus &amp; prosedur</h4><p>Langkah 1) tentukan Δn gas, 2) pilih nilai R yang cocok dengan satuan P dan V, 3) pastikan T dalam Kelvin dan lakukan pemangkatan eksak.</p>
+  <h4>Contoh &amp; latihan</h4><p>Contoh: untuk sintesis amonia (N2 + 3 H2 ↔ 2 NH3, Δn = −2) pada T = 700 K dan K_p = 1,00 × 10^-4 (basis atm), maka K_c = 1,00×10^-4 / (0,082057×700)^−2 = 0,330 (L/mol)^2. Latihan: hitung K_c bila Δn = 0 dan K_p = 12,5 (kunci: 12,5).</p>
+  <h4>Batas Cakupan</h4><p>Tidak membahas konstanta aktivitas termodinamika larutan tak ideal.</p>
+  <h4>Keterkaitan</h4><p>Memakai Δn dari Bab 1C dan K_p dari Bab 4A.</p>
+  <h4>Kesalahan umum</h4><p>Memakai R = 8,314 kJ/(kmol·K) untuk mencampur satuan atm dan mol/L pada rumus K_p = K_c(RT)^Δn.</p>
   </details>
 
   <details>
-  <summary><h3>C. Batas keabsahan dan kegagalan model reaktor kimia sekilas</h3></summary>
-
+  <summary><h3>C. Kapan K_c Lebih Praktis daripada K_p</h3></summary>
+  <p><strong>Catatan:</strong> Subbab 5C mengulas kapan k_c lebih praktis daripada k_p dalam kerangka konstanta kesetimbangan konsentrasi (k_c) dan konversi k_p–k_c.</p>
   <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan reaktor kimia sekilas secara tepat dalam rangkaian studi kasus: reaktor kimia sekilas pada sistem nyata. Tujuan ini terukur dari langkah tertulis yang lengkap pada soal setara mengenai reaktor kimia sekilas — bukan dari jawaban akhir yang ditebak tanpa alasan.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok batas keabsahan dalam studi kasus: reaktor kimia sekilas pada sistem nyata</li>
-    <li>Pokok kegagalan model reaktor kimia sekilas pada subbab ini</li>
-    <li>Kerangka: entropi generasi selalu &gt;= 0 pada sistem terisolasi; dimensi hitung terkait: eksergi mengukur bagian energi yang dapat menjadi kerja</li>
-    <li>Fokus bahasan: penerapannya pada contoh dalam bab yang sama</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Pengertian pokok yang dikunci di subbab ini ialah reaktor kimia sekilas, dibaca persis dalam pakem kelompok Termodinamika Teknik: entropi generasi selalu &amp;gt;= 0 pada sistem terisolasi. Istilah penyusunnya — reaktor kimia sekilas — didefinisikan satu per satu sebelum dipakai, dan istilah yang mirip tetapi berlainan makna ditegaskan batasnya terhadap pokok tetangga di dalam studi kasus: reaktor kimia sekilas pada sistem nyata. Notasi serta singkatan ditulis lengkap saat pertama kali muncul (nama besaran, simbol, dan satuannya bila ada), kemudian dipakai secara konsisten sampai akhir bab; lambang yang sama tidak dibiarkan bergeser arti antar subbab.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Rumus tumpuan subbab ini adalah pakem kelompok berikut: sistem, lingkungan, dan batas: tiga kata kunci analisis. Hubungan itu dipakai hanya setelah syarat pada data terpenuhi, bukan dihafal lepas dari konteks reaktor kimia sekilas.</p>
-  <ul>
-    <li>Catat besaran yang diketahui dan yang ditanyakan pada reaktor kimia sekilas, lengkap dengan satuan dan tandanya.</li>
-    <li>Tentukan kaidah dari pakem di atas yang syaratnya cocok dengan data; bila syaratnya tidak terpenuhi, kembali ke definisi pada label sebelumnya.</li>
-    <li>Ganti nilai ke dalam rumus selangkah demi selangkah — satu baris untuk satu operasi — supaya titik kekeliruan mudah dilacak.</li>
-    <li>Periksa hasil dengan taksiran kasar dan dengan memasukkannya kembali ke hubungan awal; hasil baru diterima bila kedua pemeriksaan itu lolos.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Contoh yang dikerjakan sampai tuntas memakai sebuah soal terstruktur tentang studi kasus: reaktor kimia sekilas pada sistem nyata yang memuat reaktor kimia sekilas: diketahui dan ditanyakan ditulis lebih dulu, pakem Hukum I: neraca energi masuk-keluar-ubah simpanan diterapkan pada reaktor kimia sekilas baris demi baris disertai alasan tiap langkah, dan hasil akhirnya ditafsirkan kembali ke bunyi soal — tidak berhenti pada angka.</p>
-  <ul>
-    <li>Soal tiruan: kerjakan kembali contoh dengan data pada reaktor kimia sekilas diganti; selesaikan sebelum membuka pembahasan.</li>
-    <li>Soal ubahan: tukar besaran yang ditanyakan pada reaktor kimia sekilas, lalu tunjukkan langkah mana yang berubah karenanya.</li>
-    <li>Soal penalaran: periksa pengerjaan teman yang disediakan di subbab ini, temukan baris pertamanya yang keliru, dan perbaiki dengan alasan tertulis.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Di sini studi kasus: reaktor kimia sekilas pada sistem nyata dibatasi pada pokok judul subbab ini saja. Ruang subbab sebelumnya ("Penerapan reaktor kimia sekilas pada kasus nyata") dan subbab berikutnya ("Salah tafsir yang lazim mengenai reaktor kimia sekilas") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Penerapan reaktor kimia sekilas pada kasus nyata" sebagai bekal masuk; tanpa bekal itu, reaktor kimia sekilas kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Salah tafsir yang lazim mengenai reaktor kimia sekilas", yang memakai pokok ini sebagai langkah awal pengerjaannya. Pada peta cabang Konversi Energi dan Termofluida, pokok ini bertumpu pada pakem tabel uap membedakan cair jenuh, campuran, dan superheat dan menjadi prasyarat membaca pakem lain dalam bab yang sama.</p>
-
+  <h4>Tujuan</h4><p>Menentukan pilihan metrik terbaik antara analisis volume tetap (reaktor batch) dan tekanan tetap (ruang bakar aliran).</p>
+  <h4>Poin bahasan</h4><p>Sistem volume tetap (silinder/tangki kaku) → K_c; sistem tekanan tetap (boiler, turbin gas, atmosfer) → K_p.</p>
+  <h4>Definisi &amp; notasi</h4><p>K_c vs K_p berdasarkan variabel kontrol; rujukan Borgnakke &amp; Sonntag (2019).</p>
+  <h4>Rumus &amp; prosedur</h4><p>Langkah 1) periksa apakah soal mengunci tekanan P atau volume V, 2) pilih K_p untuk P konstan dan K_c untuk V konstan.</p>
+  <h4>Contoh &amp; latihan</h4><p>Contoh: pada pembakaran bensin di ruang bakar turbin gas bertekanan konstan 15 atm, K_p jauh lebih alami dipakai karena tekanan parsial langsung terhubung ke P_tot. Latihan: pilih metrik yang paling praktis untuk reaksi di dalam tabung bom kaku.</p>
+  <h4>Batas Cakupan</h4><p>Tidak membahas simulasi kinetika ruang bakar silinder mesin torak.</p>
+  <h4>Keterkaitan</h4><p>Menegaskan efisiensi perhitungan lintas sistem termodinamika.</p>
+  <h4>Kesalahan umum</h4><p>Mengubah bolak-balik K_p ke K_c tanpa kebutuhan sehingga menambah peluang galat satuan.</p>
   </details>
 
   <details>
-  <summary><h3>D. Salah tafsir yang lazim mengenai reaktor kimia sekilas</h3></summary>
-
+  <summary><h3>D. Perbedaan Satuan Tekanan dan Volume pada Konversi K_p–K_c</h3></summary>
+  <p><strong>Catatan:</strong> Subbab 5D mengulas perbedaan satuan tekanan dan volume pada konversi k_p–k_c dalam kerangka konstanta kesetimbangan konsentrasi (k_c) dan konversi k_p–k_c.</p>
   <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan reaktor kimia sekilas secara tepat dalam rangkaian studi kasus: reaktor kimia sekilas pada sistem nyata. Keberhasilan subbab ini tampak ketika pembaca mengerjakan ulang pokok reaktor kimia sekilas tanpa membuka contoh dan mampu menyebutkan syarat yang membuat pengerjaannya sah.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok salah tafsir yang lazim mengenai reaktor kimia sekilas dalam studi kasus: reaktor kimia sekilas pada sistem nyata</li>
-    <li>Kerangka: Hukum I: neraca energi masuk-keluar-ubah simpanan; dimensi hitung terkait: tabel uap membedakan cair jenuh, campuran, dan superheat</li>
-    <li>Fokus bahasan: kesalahan tafsir yang paling sering muncul pada pokok ini</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Pengertian pokok yang dikunci di subbab ini ialah reaktor kimia sekilas, dibaca persis dalam pakem kelompok Termodinamika Teknik: entropi generasi selalu &amp;gt;= 0 pada sistem terisolasi. Pembaca dikenalkan pada kosakata pokoknya — reaktor kimia sekilas — beserta notasi penulisannya sebelum masuk ke pengerjaan. Bila satu lambang muncul dalam dua konteks di studi kasus: reaktor kimia sekilas pada sistem nyata, perbedaannya ditandai secara eksplisit agar tidak terbawa keliru ke subbab berikutnya.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Rumus tumpuan subbab ini adalah pakem kelompok berikut: sistem, lingkungan, dan batas: tiga kata kunci analisis. Hubungan itu dipakai hanya setelah syarat pada data terpenuhi, bukan dihafal lepas dari konteks reaktor kimia sekilas.</p>
-  <ul>
-    <li>Catat besaran yang diketahui dan yang ditanyakan pada reaktor kimia sekilas, lengkap dengan satuan dan tandanya.</li>
-    <li>Tentukan kaidah dari pakem di atas yang syaratnya cocok dengan data; bila syaratnya tidak terpenuhi, kembali ke definisi pada label sebelumnya.</li>
-    <li>Ganti nilai ke dalam rumus selangkah demi selangkah — satu baris untuk satu operasi — supaya titik kekeliruan mudah dilacak.</li>
-    <li>Periksa hasil dengan taksiran kasar dan dengan memasukkannya kembali ke hubungan awal; hasil baru diterima bila kedua pemeriksaan itu lolos.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Contoh yang dikerjakan sampai tuntas memakai sebuah soal terstruktur tentang studi kasus: reaktor kimia sekilas pada sistem nyata yang memuat reaktor kimia sekilas: diketahui dan ditanyakan ditulis lebih dulu, pakem eksergi mengukur bagian energi yang dapat menjadi kerja diterapkan pada reaktor kimia sekilas baris demi baris disertai alasan tiap langkah, dan hasil akhirnya ditafsirkan kembali ke bunyi soal — tidak berhenti pada angka.</p>
-  <ul>
-    <li>Soal tiruan: kerjakan kembali contoh dengan data pada reaktor kimia sekilas diganti; selesaikan sebelum membuka pembahasan.</li>
-    <li>Soal ubahan: tukar besaran yang ditanyakan pada reaktor kimia sekilas, lalu tunjukkan langkah mana yang berubah karenanya.</li>
-    <li>Soal penalaran: periksa pengerjaan teman yang disediakan di subbab ini, temukan baris pertamanya yang keliru, dan perbaiki dengan alasan tertulis.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Ruang lingkup subbab ini ialah pokok judulnya di dalam studi kasus: reaktor kimia sekilas pada sistem nyata. Ruang subbab sebelumnya ("Batas keabsahan dan kegagalan model reaktor kimia sekilas") dan subbab berikutnya ("Perbandingan dengan pendekatan lain dalam reaktor kimia sekilas") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Batas keabsahan dan kegagalan model reaktor kimia sekilas" sebagai bekal masuk; tanpa bekal itu, reaktor kimia sekilas kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Perbandingan dengan pendekatan lain dalam reaktor kimia sekilas", yang memakai pokok ini sebagai langkah awal pengerjaannya. Pada peta cabang Konversi Energi dan Termofluida, pokok ini bertumpu pada pakem proses isentropik adalah patokan ideal turbin dan kompresor dan menjadi prasyarat membaca pakem lain dalam bab yang sama.</p>
-
-  <h4>Kesalahan umum</h4>
-  <p>Kekeliruan yang paling sering muncul pada reaktor kimia sekilas ialah melompat ke hitungan sebelum memeriksa syarat kaidah yang dipakai (sistem, lingkungan, dan batas: tiga kata kunci analisis); hasilnya tampak rapi padahal tidak berlaku. Subbab ini menandai titik periksa syarat itu secara eksplisit dan menampilkan satu pengerjaan keliru yang lalu diperbaiki baris demi baris.</p>
-
+  <h4>Tujuan</h4><p>Memastikan konsistensi dimensi antara mol/L vs kmol/m^3 saat menggunakan tabel internasional.</p>
+  <h4>Poin bahasan</h4><p>Kesetaraan 1 mol/L = 1 kmol/m^3; hubungan 1 bar = 0,08314 L·bar/(mol·K).</p>
+  <h4>Definisi &amp; notasi</h4><p>1 mol/L = 1 kmol/m^3; rujukan Cengel et al. (2019).</p>
+  <h4>Rumus &amp; prosedur</h4><p>Langkah 1) periksa basis tekanan K_p (atm vs bar), 2) pasangkan dengan R yang tepat (0,082057 untuk atm; 0,083145 untuk bar), 3) cek pangkat Δn.</p>
+  <h4>Contoh &amp; latihan</h4><p>Contoh: pada reaksi N2 + 3 H2 ↔ 2 NH3, memakai R = 0,082057 pada K_p basis atm memberi K_c = 0,330 (L/mol)^2, sama nilainya dengan 0,330 (m^3/kmol)^2. Latihan: sebutkan nilai R bila tekanan dinyatakan dalam bar dan volume dalam liter.</p>
+  <h4>Batas Cakupan</h4><p>Tidak membahas konversi ke satuan British (lbmol/ft^3).</p>
+  <h4>Keterkaitan</h4><p>Melengkapi verifikasi satuan Bab 4D.</p>
+  <h4>Kesalahan umum</h4><p>Mengira angka 1 mol/L berbeda nilainya dari 1 kmol/m^3 (keduanya persis sama karena faktor 1.000 saling meniadakan).</p>
   </details>
 
   <details>
-  <summary><h3>E. Perbandingan dengan pendekatan lain dalam reaktor kimia sekilas</h3></summary>
-
+  <summary><h3>E. Latihan Konversi Multi-Reaksi K_p dan K_c</h3></summary>
+  <p><strong>Catatan:</strong> Subbab 5E mengulas latihan konversi multi-reaksi k_p dan k_c dalam kerangka konstanta kesetimbangan konsentrasi (k_c) dan konversi k_p–k_c.</p>
   <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan reaktor kimia sekilas secara tepat dalam rangkaian studi kasus: reaktor kimia sekilas pada sistem nyata. Keberhasilan subbab ini tampak ketika pembaca mengerjakan ulang pokok reaktor kimia sekilas tanpa membuka contoh dan mampu menyebutkan syarat yang membuat pengerjaannya sah.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok perbandingan dengan pendekatan lain dalam reaktor kimia sekilas dalam studi kasus: reaktor kimia sekilas pada sistem nyata</li>
-    <li>Kerangka: proses isentropik adalah patokan ideal turbin dan kompresor; dimensi hitung terkait: Hukum I: neraca energi masuk-keluar-ubah simpanan</li>
-    <li>Fokus bahasan: cara memeriksa kebenaran hasil pada pokok ini</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Pengertian pokok yang dikunci di subbab ini ialah reaktor kimia sekilas, dibaca persis dalam pakem kelompok Termodinamika Teknik: sistem, lingkungan, dan batas: tiga kata kunci analisis. Pembaca dikenalkan pada kosakata pokoknya — reaktor kimia sekilas — beserta notasi penulisannya sebelum masuk ke pengerjaan. Bila satu lambang muncul dalam dua konteks di studi kasus: reaktor kimia sekilas pada sistem nyata, perbedaannya ditandai secara eksplisit agar tidak terbawa keliru ke subbab berikutnya.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Rumus tumpuan subbab ini adalah pakem kelompok berikut: entropi generasi selalu &amp;gt;= 0 pada sistem terisolasi. Hubungan itu dipakai hanya setelah syarat pada data terpenuhi, bukan dihafal lepas dari konteks reaktor kimia sekilas.</p>
-  <ul>
-    <li>Catat besaran yang diketahui dan yang ditanyakan pada reaktor kimia sekilas, lengkap dengan satuan dan tandanya.</li>
-    <li>Tentukan kaidah dari pakem di atas yang syaratnya cocok dengan data; bila syaratnya tidak terpenuhi, kembali ke definisi pada label sebelumnya.</li>
-    <li>Ganti nilai ke dalam rumus selangkah demi selangkah — satu baris untuk satu operasi — supaya titik kekeliruan mudah dilacak.</li>
-    <li>Periksa hasil dengan taksiran kasar dan dengan memasukkannya kembali ke hubungan awal; hasil baru diterima bila kedua pemeriksaan itu lolos.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Contoh yang dikerjakan sampai tuntas memakai sebuah soal terstruktur tentang studi kasus: reaktor kimia sekilas pada sistem nyata yang memuat reaktor kimia sekilas: diketahui dan ditanyakan ditulis lebih dulu, pakem eksergi mengukur bagian energi yang dapat menjadi kerja diterapkan pada reaktor kimia sekilas baris demi baris disertai alasan tiap langkah, dan hasil akhirnya ditafsirkan kembali ke bunyi soal — tidak berhenti pada angka.</p>
-  <ul>
-    <li>Soal tiruan: kerjakan kembali contoh dengan data pada reaktor kimia sekilas diganti; selesaikan sebelum membuka pembahasan.</li>
-    <li>Soal ubahan: tukar besaran yang ditanyakan pada reaktor kimia sekilas, lalu tunjukkan langkah mana yang berubah karenanya.</li>
-    <li>Soal penalaran: periksa pengerjaan teman yang disediakan di subbab ini, temukan baris pertamanya yang keliru, dan perbaiki dengan alasan tertulis.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Di sini studi kasus: reaktor kimia sekilas pada sistem nyata dibatasi pada pokok judul subbab ini saja. Ruang subbab sebelumnya ("Salah tafsir yang lazim mengenai reaktor kimia sekilas") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Salah tafsir yang lazim mengenai reaktor kimia sekilas" sebagai bekal masuk; tanpa bekal itu, reaktor kimia sekilas kehilangan titik berangkatnya. Sebagai subbab penutup bab, pokok ini merangkum bekal studi kasus: reaktor kimia sekilas pada sistem nyata untuk dipakai pada bab berikutnya, "Salah tafsir yang lazim tentang hubungan dengan Gibbs free energy". Pada peta cabang Konversi Energi dan Termofluida, pokok ini bertumpu pada pakem Hukum I: neraca energi masuk-keluar-ubah simpanan dan menjadi prasyarat membaca pakem lain dalam bab yang sama.</p>
-
+  <h4>Tujuan</h4><p>Melatih kecepatan dan ketepatan konversi K_p–K_c pada tiga jenis reaksi berbeda (Δn negatif, nol, positif).</p>
+  <h4>Poin bahasan</h4><p>Reaksi N2+3H2 ↔ 2NH3 (Δn = −2), CO+H2O ↔ CO2+H2 (Δn = 0), dan CO2 ↔ CO+0,5O2 (Δn = +0,5).</p>
+  <h4>Definisi &amp; notasi</h4><p>Uji balik K_p = K_c·(RT)^Δn; rujukan Moran et al. (2018).</p>
+  <h4>Rumus &amp; prosedur</h4><p>Langkah 1) hitung K_c dari K_p, 2) kalikan balik K_c dengan (RT)^Δn untuk memastikan K_p awal kembali tepat.</p>
+  <h4>Contoh &amp; latihan</h4><p>Contoh: pada 2.000 K untuk CO2 ↔ CO + 0,5 O2 (K_p,d = 0,00142, Δn = +0,5), diperoleh K_c = 0,00142 / √(0,082057 × 2.000) = 1,11 × 10^-4 (mol/L)^0,5. Latihan: hitung K_c untuk kebalikan reaksi (CO + 0,5 O2 ↔ CO2) pada suhu yang sama.</p>
+  <h4>Batas Cakupan</h4><p>Tidak membahas kesetimbangan reaksi fase cair.</p>
+  <h4>Keterkaitan</h4><p>Menutup Bab 5 dan menyiapkan penerapan persen disosiasi pada Bab 6.</p>
+  <h4>Kesalahan umum</h4><p>Melupakan tanda minus pada nilai Δn negatif saat menghitung pembagian (RT)^Δn.</p>
   </details>
 
 </details>
 
 <details>
-<summary><h2>Bab 6: Salah tafsir yang lazim tentang hubungan dengan Gibbs free energy</h2></summary>
+<summary><h2>Bab 6: Persen Disosiasi dan Derajat Reaksi</h2></summary>
 
-<p><em>Konteks bab:</em> Di dalam susunan buku, bab ini termasuk kelompok bahasan buku "Kesetimbangan dan Reaksi Kimia Pengantar" (Bidang Teknik Mesin, cabang Konversi Energi dan Termofluida, kelompok Termodinamika Teknik). Isi bab bergerak melalui pengertian hubungan dengan Gibbs free energy dan kedudukannya dalam bab ini; Besaran penentu dan hubungan dasar hubungan dengan Gibbs free energy; Mekanisme hubungan dengan Gibbs free energy langkah demi langkah; Batas keabsahan dan kegagalan model hubungan dengan Gibbs free energy. Uraian lengkapnya mengikuti Batas Cakupan buku yang tertulis pada awal berkas, dengan salah tafsir yang lazim tentang hubungan dengan Gibbs free energy sebagai benang merah bahasannya.</p>
+<p><strong>Catatan:</strong> Bab ini mengkuantifikasi seberapa besar molekul stabil (seperti CO2, H2O, dan N2O4) terurai kembali menjadi produk sederhana pada suhu tinggi atau tekanan rendah.</p>
 
   <details>
-  <summary><h3>A. Pengertian hubungan dengan Gibbs free energy dan kedudukannya dalam bab ini</h3></summary>
-
+  <summary><h3>A. Definisi Derajat Disosiasi (α) dan Persen Disosiasi</h3></summary>
+  <p><strong>Catatan:</strong> Subbab 6A mengulas definisi derajat disosiasi (α) dan persen disosiasi dalam kerangka persen disosiasi dan derajat reaksi.</p>
   <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan hubungan dengan Gibbs free energy secara tepat dalam rangkaian salah tafsir yang lazim tentang hubungan dengan Gibbs free energy. Pada akhir subbab, pembaca sanggup membedakan hubungan dengan Gibbs free energy dari pokok tetangga dalam bab yang sama dan memilih pendekatan yang tepat untuk masing-masing di dalam salah tafsir yang lazim tentang hubungan dengan Gibbs free energy.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok pengertian hubungan dengan Gibbs free energy dalam salah tafsir yang lazim tentang hubungan dengan Gibbs free energy</li>
-    <li>Pokok kedudukannya dalam bab ini pada subbab ini</li>
-    <li>Kerangka: eksergi mengukur bagian energi yang dapat menjadi kerja; dimensi hitung terkait: Rankine rasio kerja balik jauh lebih baik dari Carnot uap</li>
-    <li>Fokus bahasan: pengertian dan kedudukan pokok ini dalam babnya</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Pengertian pokok yang dikunci di subbab ini ialah hubungan dengan Gibbs free energy, dibaca persis dalam pakem kelompok Termodinamika Teknik: entropi generasi selalu &amp;gt;= 0 pada sistem terisolasi. Istilah penyusunnya — hubungan dengan Gibbs free energy — didefinisikan satu per satu sebelum dipakai, dan istilah yang mirip tetapi berlainan makna ditegaskan batasnya terhadap pokok tetangga di dalam salah tafsir yang lazim tentang hubungan dengan Gibbs free energy. Notasi serta singkatan ditulis lengkap saat pertama kali muncul (nama besaran, simbol, dan satuannya bila ada), kemudian dipakai secara konsisten sampai akhir bab; lambang yang sama tidak dibiarkan bergeser arti antar subbab.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Rumus tumpuan subbab ini adalah pakem kelompok berikut: sistem, lingkungan, dan batas: tiga kata kunci analisis. Hubungan itu dipakai hanya setelah syarat pada data terpenuhi, bukan dihafal lepas dari konteks hubungan dengan Gibbs free energy.</p>
-  <ul>
-    <li>Catat besaran yang diketahui dan yang ditanyakan pada hubungan dengan Gibbs free energy, lengkap dengan satuan dan tandanya.</li>
-    <li>Tentukan kaidah dari pakem di atas yang syaratnya cocok dengan data; bila syaratnya tidak terpenuhi, kembali ke definisi pada label sebelumnya.</li>
-    <li>Ganti nilai ke dalam rumus selangkah demi selangkah — satu baris untuk satu operasi — supaya titik kekeliruan mudah dilacak.</li>
-    <li>Periksa hasil dengan taksiran kasar dan dengan memasukkannya kembali ke hubungan awal; hasil baru diterima bila kedua pemeriksaan itu lolos.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Contoh yang dikerjakan sampai tuntas memakai sebuah soal terstruktur tentang salah tafsir yang lazim tentang hubungan dengan Gibbs free energy yang memuat hubungan dengan Gibbs free energy: diketahui dan ditanyakan ditulis lebih dulu, pakem eksergi mengukur bagian energi yang dapat menjadi kerja diterapkan pada hubungan dengan Gibbs free energy baris demi baris disertai alasan tiap langkah, dan hasil akhirnya ditafsirkan kembali ke bunyi soal — tidak berhenti pada angka.</p>
-  <ul>
-    <li>Soal tiruan: kerjakan kembali contoh dengan data pada hubungan dengan Gibbs free energy diganti; selesaikan sebelum membuka pembahasan.</li>
-    <li>Soal ubahan: tukar besaran yang ditanyakan pada hubungan dengan Gibbs free energy, lalu tunjukkan langkah mana yang berubah karenanya.</li>
-    <li>Soal penalaran: periksa pengerjaan teman yang disediakan di subbab ini, temukan baris pertamanya yang keliru, dan perbaiki dengan alasan tertulis.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Ruang lingkup subbab ini ialah pokok judulnya di dalam salah tafsir yang lazim tentang hubungan dengan Gibbs free energy. Ruang subbab berikutnya ("Besaran penentu dan hubungan dasar hubungan dengan Gibbs free energy") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Sebagai subbab pembuka, hubungan dengan Gibbs free energy meletakkan bekal bagi seluruh rangkaian salah tafsir yang lazim tentang hubungan dengan Gibbs free energy. Ke depan, hasilnya diteruskan ke "Besaran penentu dan hubungan dasar hubungan dengan Gibbs free energy", yang memakai pokok ini sebagai langkah awal pengerjaannya. Pada peta cabang Konversi Energi dan Termofluida, pokok ini bertumpu pada pakem Rankine rasio kerja balik jauh lebih baik dari Carnot uap dan menjadi prasyarat membaca pakem lain dalam bab yang sama.</p>
-
+  <h4>Tujuan</h4><p>Menyatakan fraksi mol awal yang terurai dalam bentuk desimal maupun persentase.</p>
+  <h4>Poin bahasan</h4><p>Definisi α = mol terdisosiasi / mol awal (rentang 0 sampai 1); persen disosiasi = α × 100%; hubungan langsung dengan sisa reaktan (1 − α).</p>
+  <h4>Definisi &amp; notasi</h4><p>α = (N_0 − N_eq) / N_0; %disosiasi = 100% × α; rujukan Cengel et al. (2019).</p>
+  <h4>Rumus &amp; prosedur</h4><p>Langkah 1) definisikan α untuk 1 kmol pereaksi awal, 2) susun tabel ICE, 3) masukkan ke rumus K_p dan selesaikan α.</p>
+  <h4>Contoh &amp; latihan</h4><p>Contoh: bila 1 kmol CO2 pada 2.500 K, 1 atm menyisakan 0,8576 kmol CO2 saat setimbang, maka α = 0,1424 atau persen disosiasi 14,24%. Latihan: hitung persen disosiasi jika sisa CO2 adalah 0,9842 kmol (kunci: 1,58%).</p>
+  <h4>Batas Cakupan</h4><p>Tidak membahas mekanisme pemutusan ikatan radikal bebas (bidang 07 KIMIA).</p>
+  <h4>Keterkaitan</h4><p>Menerapkan tabel ICE Bab 1E dan persamaan K_p Bab 4B.</p>
+  <h4>Kesalahan umum</h4><p>Menyamakan persen disosiasi dengan fraksi mol produk y_CO (berbeda karena N_tot ikut berubah!).</p>
   </details>
 
   <details>
-  <summary><h3>B. Besaran penentu dan hubungan dasar hubungan dengan Gibbs free energy</h3></summary>
-
+  <summary><h3>B. Analisis Disosiasi CO2 pada Suhu Ruang Bakar</h3></summary>
+  <p><strong>Catatan:</strong> Subbab 6B mengulas analisis disosiasi co2 pada suhu ruang bakar dalam kerangka persen disosiasi dan derajat reaksi.</p>
   <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan hubungan dengan Gibbs free energy secara tepat dalam rangkaian salah tafsir yang lazim tentang hubungan dengan Gibbs free energy. Pada akhir subbab, pembaca sanggup membedakan hubungan dengan Gibbs free energy dari pokok tetangga dalam bab yang sama dan memilih pendekatan yang tepat untuk masing-masing di dalam salah tafsir yang lazim tentang hubungan dengan Gibbs free energy.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok besaran penentu dalam salah tafsir yang lazim tentang hubungan dengan Gibbs free energy</li>
-    <li>Pokok hubungan dasar hubungan dengan Gibbs free energy pada subbab ini</li>
-    <li>Kerangka: Rankine rasio kerja balik jauh lebih baik dari Carnot uap; kerangka kerja terkait: tabel uap membedakan cair jenuh, campuran, dan superheat</li>
-    <li>Fokus bahasan: pengertian dan kedudukan pokok ini dalam babnya</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Pengertian pokok yang dikunci di subbab ini ialah hubungan dengan Gibbs free energy, dibaca persis dalam pakem kelompok Termodinamika Teknik: proses isentropik adalah patokan ideal turbin dan kompresor. Unsur istilah yang menyusunnya (hubungan dengan Gibbs free energy) diurai lebih dulu, sebab kekeliruan pada salah tafsir yang lazim tentang hubungan dengan Gibbs free energy umumnya berawal dari istilah yang tertukar. Setiap lambang diperkenalkan bersama nama besaran dan satuannya, lalu dipertahankan maknanya sampai bab berakhir.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Rumus tumpuan subbab ini adalah pakem kelompok berikut: Rankine rasio kerja balik jauh lebih baik dari Carnot uap. Hubungan itu dipakai hanya setelah syarat pada data terpenuhi, bukan dihafal lepas dari konteks hubungan dengan Gibbs free energy.</p>
-  <ul>
-    <li>Catat besaran yang diketahui dan yang ditanyakan pada hubungan dengan Gibbs free energy, lengkap dengan satuan dan tandanya.</li>
-    <li>Tentukan kaidah dari pakem di atas yang syaratnya cocok dengan data; bila syaratnya tidak terpenuhi, kembali ke definisi pada label sebelumnya.</li>
-    <li>Ganti nilai ke dalam rumus selangkah demi selangkah — satu baris untuk satu operasi — supaya titik kekeliruan mudah dilacak.</li>
-    <li>Periksa hasil dengan taksiran kasar dan dengan memasukkannya kembali ke hubungan awal; hasil baru diterima bila kedua pemeriksaan itu lolos.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Contoh yang dikerjakan sampai tuntas memakai sebuah soal terstruktur tentang salah tafsir yang lazim tentang hubungan dengan Gibbs free energy yang memuat hubungan dengan Gibbs free energy: diketahui dan ditanyakan ditulis lebih dulu, pakem sistem, lingkungan, dan batas: tiga kata kunci analisis diterapkan pada hubungan dengan Gibbs free energy baris demi baris disertai alasan tiap langkah, dan hasil akhirnya ditafsirkan kembali ke bunyi soal — tidak berhenti pada angka.</p>
-  <ul>
-    <li>Soal tiruan: kerjakan kembali contoh dengan data pada hubungan dengan Gibbs free energy diganti; selesaikan sebelum membuka pembahasan.</li>
-    <li>Soal ubahan: tukar besaran yang ditanyakan pada hubungan dengan Gibbs free energy, lalu tunjukkan langkah mana yang berubah karenanya.</li>
-    <li>Soal penalaran: periksa pengerjaan teman yang disediakan di subbab ini, temukan baris pertamanya yang keliru, dan perbaiki dengan alasan tertulis.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Subbab ini hanya membahas pokok pada judulnya dalam salah tafsir yang lazim tentang hubungan dengan Gibbs free energy. Ruang subbab sebelumnya ("Pengertian hubungan dengan Gibbs free energy dan kedudukannya dalam bab ini") dan subbab berikutnya ("Mekanisme hubungan dengan Gibbs free energy langkah demi langkah") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Pengertian hubungan dengan Gibbs free energy dan kedudukannya dalam bab ini" sebagai bekal masuk; tanpa bekal itu, hubungan dengan Gibbs free energy kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Mekanisme hubungan dengan Gibbs free energy langkah demi langkah", yang memakai pokok ini sebagai langkah awal pengerjaannya. Pada peta cabang Konversi Energi dan Termofluida, pokok ini bertumpu pada pakem eksergi mengukur bagian energi yang dapat menjadi kerja dan menjadi prasyarat membaca pakem lain dalam bab yang sama.</p>
-
-  <h4>Kesalahan umum</h4>
-  <p>Kekeliruan yang paling sering muncul pada hubungan dengan Gibbs free energy ialah melompat ke hitungan sebelum memeriksa syarat kaidah yang dipakai (Rankine rasio kerja balik jauh lebih baik dari Carnot uap); hasilnya tampak rapi padahal tidak berlaku. Subbab ini menandai titik periksa syarat itu secara eksplisit dan menampilkan satu pengerjaan keliru yang lalu diperbaiki baris demi baris.</p>
-
+  <h4>Tujuan</h4><p>Menghitung pengaruh suhu dan tekanan terhadap kestabilan molekul CO2.</p>
+  <h4>Poin bahasan</h4><p>Disosiasi CO2 ↔ CO + 0,5 O2; mengapa kenaikan suhu dari 2.000 K ke 2.500 K menaikkan α hampir sepuluh kali lipat; peran tekanan tinggi menekan α.</p>
+  <h4>Definisi &amp; notasi</h4><p>K_p,d = [α·(0,5α)^0,5 / ((1−α)·(1+0,5α)^0,5)] · P^0,5; rujukan Moran et al. (2018).</p>
+  <h4>Rumus &amp; prosedur</h4><p>Langkah 1) ambil K_p,d dari tabel pada suhu T, 2) masukkan tekanan P (atm), 3) selesaikan α dengan iterasi biseksi.</p>
+  <h4>Contoh &amp; latihan</h4><p>Contoh: pada 2.000 K, α = 1,58% (1 atm) dan turun ke 0,74% (10 atm); saat suhu naik ke 2.500 K pada 1 atm, α melonjak menjadi 14,24%! Latihan: bandingkan dampak kenaikan tekanan 10× pada 2.000 K (α turun lebih dari separuh).</p>
+  <h4>Batas Cakupan</h4><p>Tidak membahas reaksi samping pembentukan jelaga (soot) karbon.</p>
+  <h4>Keterkaitan</h4><p>Menjadi dasar penghitungan kehilangan suhu nyala di Bab 11.</p>
+  <h4>Kesalahan umum</h4><p>Mengabaikan faktor tekanan total P^0,5 saat menyelesaikan disosiasi CO2 di mesin turbin gas bertekanan tinggi.</p>
   </details>
 
   <details>
-  <summary><h3>C. Mekanisme hubungan dengan Gibbs free energy langkah demi langkah</h3></summary>
-
+  <summary><h3>C. Pengantar Disosiasi H2O Menjadi H2 dan O2</h3></summary>
+  <p><strong>Catatan:</strong> Subbab 6C mengulas pengantar disosiasi h2o menjadi h2 dan o2 dalam kerangka persen disosiasi dan derajat reaksi.</p>
   <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan hubungan dengan Gibbs free energy secara tepat dalam rangkaian salah tafsir yang lazim tentang hubungan dengan Gibbs free energy. Tujuan ini terukur dari langkah tertulis yang lengkap pada soal setara mengenai hubungan dengan Gibbs free energy — bukan dari jawaban akhir yang ditebak tanpa alasan.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok mekanisme hubungan dengan Gibbs free energy langkah demi langkah dalam salah tafsir yang lazim tentang hubungan dengan Gibbs free energy</li>
-    <li>Kerangka: entropi generasi selalu &gt;= 0 pada sistem terisolasi; dimensi hitung terkait: Hukum I: neraca energi masuk-keluar-ubah simpanan</li>
-    <li>Fokus bahasan: butir yang diteruskan dari pokok ini ke subbab berikutnya</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Definisi kerja yang dipakai sejak subbab ini: hubungan dengan Gibbs free energy dipahami mengikuti pakem kelompok Termodinamika Teknik — tabel uap membedakan cair jenuh, campuran, dan superheat. Istilah penyusunnya — hubungan dengan Gibbs free energy — didefinisikan satu per satu sebelum dipakai, dan istilah yang mirip tetapi berlainan makna ditegaskan batasnya terhadap pokok tetangga di dalam salah tafsir yang lazim tentang hubungan dengan Gibbs free energy. Notasi serta singkatan ditulis lengkap saat pertama kali muncul (nama besaran, simbol, dan satuannya bila ada), kemudian dipakai secara konsisten sampai akhir bab; lambang yang sama tidak dibiarkan bergeser arti antar subbab.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Prosedur pada hubungan dengan Gibbs free energy bertumpu pada pakem kelompok ini: Hukum I: neraca energi masuk-keluar-ubah simpanan. Setiap pemakaiannya ditulis sebagai urutan langkah yang dapat diperiksa ulang oleh pembaca lain.</p>
-  <ul>
-    <li>Tulis ulang soal hubungan dengan Gibbs free energy dengan kalimat sendiri: apa datanya, apa yang dicari.</li>
-    <li>Periksa syarat berlakunya pakem pada data tersebut dan tuliskan alasan pemilihan kaidahnya di tepi pengerjaan.</li>
-    <li>Kerjakan substitusi tahap demi tahap tanpa melompat baris, jaga konsistensi satuan dan tanda pada setiap baris.</li>
-    <li>Tutup dengan uji balik: cocokkan hasil terhadap taksiran awal dan terhadap bunyi pertanyaan semula.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Satu contoh penuh membuka subbab ini: dari situasi salah tafsir yang lazim tentang hubungan dengan Gibbs free energy diambil kasus yang memuat hubungan dengan Gibbs free energy, lalu hubungan dengan Gibbs free energy dikerjakan mengikuti pakem entropi generasi selalu &amp;gt;= 0 pada sistem terisolasi sampai diperoleh hasil yang ditafsirkan maknanya dalam situasi tersebut.</p>
-  <ul>
-    <li>Latihan meniru: selesaikan kasus sejajar dengan mengganti data hubungan dengan Gibbs free energy dari contoh, tanpa mengubah urutan langkahnya.</li>
-    <li>Latihan mengubah: susun ulang kasusnya sehingga hubungan dengan Gibbs free energy harus dimulai dari besaran yang berbeda, dan jelaskan penyesuaian langkahnya.</li>
-    <li>Latihan menilai: bandingkan dua pengerjaan yang sama-sama sampai ke jawaban; tentukan mana yang alasannya sah dan tulis dasar penilaiannya.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Subbab ini hanya membahas pokok pada judulnya dalam salah tafsir yang lazim tentang hubungan dengan Gibbs free energy. Ruang subbab sebelumnya ("Besaran penentu dan hubungan dasar hubungan dengan Gibbs free energy") dan subbab berikutnya ("Batas keabsahan dan kegagalan model hubungan dengan Gibbs free energy") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Besaran penentu dan hubungan dasar hubungan dengan Gibbs free energy" sebagai bekal masuk; tanpa bekal itu, hubungan dengan Gibbs free energy kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Batas keabsahan dan kegagalan model hubungan dengan Gibbs free energy", yang memakai pokok ini sebagai langkah awal pengerjaannya. Dalam susunan cabang Konversi Energi dan Termofluida, subbab ini menempati simpul yang menghubungkan salah tafsir yang lazim tentang hubungan dengan Gibbs free energy dengan pakem sistem, lingkungan, dan batas: tiga kata kunci analisis; menguasainya membuat pakem-pakem tetangga dalam bab ini terbaca sebagai satu kesatuan.</p>
-
-  <h4>Kesalahan umum</h4>
-  <p>Pada hubungan dengan Gibbs free energy, kekeliruan khas pembaca adalah tertukar antara hubungan dengan Gibbs free energy dan pokok tetangga dalam bab yang sama, serta lalai menuliskan satuan atau tanda pada hasil antara. Karena itu subbab ini meletakkan dua pengerjaan berdampingan — yang keliru dan yang benar — dan meminta pembaca menemukan baris pertama yang menyimpang sebelum membaca perbaikannya.</p>
-
+  <h4>Tujuan</h4><p>Membandingkan kecenderungan disosiasi uap air terhadap CO2 pada suhu yang sama.</p>
+  <h4>Poin bahasan</h4><p>Persamaan H2O ↔ H2 + 0,5 O2; bentuk aljabar identik dengan disosiasi CO2 namun nilai K_p,d H2O lebih kecil pada 2.000 K.</p>
+  <h4>Definisi &amp; notasi</h4><p>K_p,d(H2O) = (P_H2 · P_O2^0,5) / P_H2O; rujukan Borgnakke &amp; Sonntag (2019).</p>
+  <h4>Rumus &amp; prosedur</h4><p>Langkah 1) gunakan struktur tabel ICE yang sama dengan Bab 6B, 2) masukkan K_p,d khusus H2O pada suhu T, 3) bandingkan besar α terhadap CO2.</p>
+  <h4>Contoh &amp; latihan</h4><p>Contoh: pada suhu 2.000 K dan 1 atm, uap air jauh lebih stabil dibanding CO2 sehingga persen disosiasinya lebih kecil daripada 1,58%. Latihan: jelaskan mengapa kedua gas ini tetap menyumbang rugi panas besar pada suhu 2.800 K.</p>
+  <h4>Batas Cakupan</h4><p>Tidak membahas disosiasi menjadi radikal OH secara mendalam (reaksi simultan penuh).</p>
+  <h4>Keterkaitan</h4><p>Melengkapi pasangan disosiasi utama produk pembakaran hidrokarbon.</p>
+  <h4>Kesalahan umum</h4><p>Menganggap disosiasi CO2 dan H2O memiliki angka K_p yang sama karena bentuk stoikiometrinya mirip.</p>
   </details>
 
   <details>
-  <summary><h3>D. Batas keabsahan dan kegagalan model hubungan dengan Gibbs free energy</h3></summary>
-
+  <summary><h3>D. Perhitungan Fraksi Mol Campuran dari Nilai α</h3></summary>
+  <p><strong>Catatan:</strong> Subbab 6D mengulas perhitungan fraksi mol campuran dari nilai α dalam kerangka persen disosiasi dan derajat reaksi.</p>
   <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan hubungan dengan Gibbs free energy secara tepat dalam rangkaian salah tafsir yang lazim tentang hubungan dengan Gibbs free energy. Tujuan ini terukur dari langkah tertulis yang lengkap pada soal setara mengenai hubungan dengan Gibbs free energy — bukan dari jawaban akhir yang ditebak tanpa alasan.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok batas keabsahan dalam salah tafsir yang lazim tentang hubungan dengan Gibbs free energy</li>
-    <li>Pokok kegagalan model hubungan dengan Gibbs free energy pada subbab ini</li>
-    <li>Kerangka: proses isentropik adalah patokan ideal turbin dan kompresor; dimensi hitung terkait: eksergi mengukur bagian energi yang dapat menjadi kerja</li>
-    <li>Fokus bahasan: pengertian dan kedudukan pokok ini dalam babnya</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Subbab ini membuka dengan menegaskan arti hubungan dengan Gibbs free energy sebagaimana dirumuskan pakem kelompok Termodinamika Teknik: Rankine rasio kerja balik jauh lebih baik dari Carnot uap. Istilah penyusunnya — hubungan dengan Gibbs free energy — didefinisikan satu per satu sebelum dipakai, dan istilah yang mirip tetapi berlainan makna ditegaskan batasnya terhadap pokok tetangga di dalam salah tafsir yang lazim tentang hubungan dengan Gibbs free energy. Notasi serta singkatan ditulis lengkap saat pertama kali muncul (nama besaran, simbol, dan satuannya bila ada), kemudian dipakai secara konsisten sampai akhir bab; lambang yang sama tidak dibiarkan bergeser arti antar subbab.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Kaidah hitung yang mengatur hubungan dengan Gibbs free energy diringkas oleh pakem kelompok berikut: tabel uap membedakan cair jenuh, campuran, dan superheat. Subbab ini menurunkan kaidah itu dari definisi, lalu memakainya dalam prosedur baku berikut.</p>
-  <ul>
-    <li>Berangkat dari definisi hubungan dengan Gibbs free energy pada label sebelumnya, tuliskan hubungan yang menghubungkan besaran diketahui dengan yang ditanyakan.</li>
-    <li>Susun data ke bentuk yang diminta kaidah (samakan satuan, rapikan tanda, kelompokkan suku sejenis bila ada).</li>
-    <li>Jalankan prosedur baris demi baris; di setiap pergantian baris, sebutkan kaidah yang dipakai agar pengerjaan dapat diaudit.</li>
-    <li>Nilai hasil dengan dua cara: taksiran kewajaran dan pengerjaan balik dari jawaban menuju data awal.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Contoh terpandu pada subbab ini menuntaskan satu kasus hubungan dengan Gibbs free energy dari awal sampai akhir: rumusan soal, penerapan pakem entropi generasi selalu &amp;gt;= 0 pada sistem terisolasi pada hubungan dengan Gibbs free energy, sampai penafsiran hasil — setiap baris hitungan diberi keterangan kaidah yang sedang dipakai.</p>
-  <ul>
-    <li>Kerjakan soal dengan pola contoh tetapi data hubungan dengan Gibbs free energy yang baru; kunci hanya memuat hasil akhir, jadi langkah harus ditulis lengkap.</li>
-    <li>Buat satu soal setara tentang hubungan dengan Gibbs free energy dari konteks bab ini, tukarkan dengan pembaca lain, dan nilai pengerjaannya memakai daftar periksa subbab ini.</li>
-    <li>Tutup subbab dengan satu soal campuran yang memadukan subbab ini dengan subbab sebelumnya dalam bab yang sama.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Subbab ini hanya membahas pokok pada judulnya dalam salah tafsir yang lazim tentang hubungan dengan Gibbs free energy. Ruang subbab sebelumnya ("Mekanisme hubungan dengan Gibbs free energy langkah demi langkah") dan subbab berikutnya ("Sejarah singkat pemahaman tentang hubungan dengan Gibbs free energy") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Mekanisme hubungan dengan Gibbs free energy langkah demi langkah" sebagai bekal masuk; tanpa bekal itu, hubungan dengan Gibbs free energy kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Sejarah singkat pemahaman tentang hubungan dengan Gibbs free energy", yang memakai pokok ini sebagai langkah awal pengerjaannya. Kedudukan subbab ini pada cabang Konversi Energi dan Termofluida ditopang oleh pakem eksergi mengukur bagian energi yang dapat menjadi kerja; dari simpul itulah jalur belajar diteruskan ke pokok lain yang memakai hasil hubungan dengan Gibbs free energy sebagai bahan mentahnya.</p>
-
+  <h4>Tujuan</h4><p>Mengubah nilai α yang telah ditemukan menjadi komposisi lengkap y_i dan tekanan parsial P_i.</p>
+  <h4>Poin bahasan</h4><p>Substitusi balik α ke N_i dan N_tot; pemeriksaan penjumlahan Σy_i = 1 sebagai bukti konsistensi.</p>
+  <h4>Definisi &amp; notasi</h4><p>y_CO2 = (1−α)/(1+0,5α); y_CO = α/(1+0,5α); y_O2 = 0,5α/(1+0,5α); rujukan Cengel et al. (2019).</p>
+  <h4>Rumus &amp; prosedur</h4><p>Langkah 1) hitung N_tot = 1 + 0,5α, 2) bagi tiap mol setimbang dengan N_tot, 3) verifikasi Σy_i = 1,000.</p>
+  <h4>Contoh &amp; latihan</h4><p>Contoh: untuk α = 0,1424 (2.500 K, 1 atm), N_tot = 1,0712 sehingga y_CO2 = 0,8004, y_CO = 0,1329, dan y_O2 = 0,0665. Latihan: cek jumlah ketiga fraksi mol tersebut (kunci: 0,9998–1,0000 akibat pembulatan).</p>
+  <h4>Batas Cakupan</h4><p>Tidak membahas analisis kromatografi gas buang eksperimental.</p>
+  <h4>Keterkaitan</h4><p>Menyediakan komposisi akhir produk yang siap dipakai untuk neraca entalpi Bab 11.</p>
+  <h4>Kesalahan umum</h4><p>Melaporkan y_CO = α langsung tanpa membagi dengan N_tot = 1 + 0,5α.</p>
   </details>
 
   <details>
-  <summary><h3>E. Sejarah singkat pemahaman tentang hubungan dengan Gibbs free energy</h3></summary>
-
+  <summary><h3>E. Aproksimasi Analitis untuk Derajat Disosiasi Kecil</h3></summary>
+  <p><strong>Catatan:</strong> Subbab 6E mengulas aproksimasi analitis untuk derajat disosiasi kecil dalam kerangka persen disosiasi dan derajat reaksi.</p>
   <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan hubungan dengan Gibbs free energy secara tepat dalam rangkaian salah tafsir yang lazim tentang hubungan dengan Gibbs free energy. Pembaca dinyatakan tuntas bila sanggup memeriksa kewajaran hasil hubungan dengan Gibbs free energy dan menunjukkan letak kekeliruan pada pengerjaan yang sengaja dibuat menyimpang.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok sejarah singkat pemahaman tentang hubungan dengan Gibbs free energy dalam salah tafsir yang lazim tentang hubungan dengan Gibbs free energy</li>
-    <li>Kerangka: entropi generasi selalu &gt;= 0 pada sistem terisolasi; kerangka kerja terkait: Hukum I: neraca energi masuk-keluar-ubah simpanan</li>
-    <li>Fokus bahasan: batas penggunaannya di luar konteks bab ini</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Pengertian pokok yang dikunci di subbab ini ialah hubungan dengan Gibbs free energy, dibaca persis dalam pakem kelompok Termodinamika Teknik: tabel uap membedakan cair jenuh, campuran, dan superheat. Unsur istilah yang menyusunnya (hubungan dengan Gibbs free energy) diurai lebih dulu, sebab kekeliruan pada salah tafsir yang lazim tentang hubungan dengan Gibbs free energy umumnya berawal dari istilah yang tertukar. Setiap lambang diperkenalkan bersama nama besaran dan satuannya, lalu dipertahankan maknanya sampai bab berakhir.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Rumus tumpuan subbab ini adalah pakem kelompok berikut: Hukum I: neraca energi masuk-keluar-ubah simpanan. Hubungan itu dipakai hanya setelah syarat pada data terpenuhi, bukan dihafal lepas dari konteks hubungan dengan Gibbs free energy.</p>
-  <ul>
-    <li>Catat besaran yang diketahui dan yang ditanyakan pada hubungan dengan Gibbs free energy, lengkap dengan satuan dan tandanya.</li>
-    <li>Tentukan kaidah dari pakem di atas yang syaratnya cocok dengan data; bila syaratnya tidak terpenuhi, kembali ke definisi pada label sebelumnya.</li>
-    <li>Ganti nilai ke dalam rumus selangkah demi selangkah — satu baris untuk satu operasi — supaya titik kekeliruan mudah dilacak.</li>
-    <li>Periksa hasil dengan taksiran kasar dan dengan memasukkannya kembali ke hubungan awal; hasil baru diterima bila kedua pemeriksaan itu lolos.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Contoh yang dikerjakan sampai tuntas memakai sebuah soal terstruktur tentang salah tafsir yang lazim tentang hubungan dengan Gibbs free energy yang memuat hubungan dengan Gibbs free energy: diketahui dan ditanyakan ditulis lebih dulu, pakem Rankine rasio kerja balik jauh lebih baik dari Carnot uap diterapkan pada hubungan dengan Gibbs free energy baris demi baris disertai alasan tiap langkah, dan hasil akhirnya ditafsirkan kembali ke bunyi soal — tidak berhenti pada angka.</p>
-  <ul>
-    <li>Soal tiruan: kerjakan kembali contoh dengan data pada hubungan dengan Gibbs free energy diganti; selesaikan sebelum membuka pembahasan.</li>
-    <li>Soal ubahan: tukar besaran yang ditanyakan pada hubungan dengan Gibbs free energy, lalu tunjukkan langkah mana yang berubah karenanya.</li>
-    <li>Soal penalaran: periksa pengerjaan teman yang disediakan di subbab ini, temukan baris pertamanya yang keliru, dan perbaiki dengan alasan tertulis.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Di sini salah tafsir yang lazim tentang hubungan dengan Gibbs free energy dibatasi pada pokok judul subbab ini saja. Ruang subbab sebelumnya ("Batas keabsahan dan kegagalan model hubungan dengan Gibbs free energy") dan subbab berikutnya ("Sintesis sementara mengenai hubungan dengan Gibbs free energy") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Batas keabsahan dan kegagalan model hubungan dengan Gibbs free energy" sebagai bekal masuk; tanpa bekal itu, hubungan dengan Gibbs free energy kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Sintesis sementara mengenai hubungan dengan Gibbs free energy", yang memakai pokok ini sebagai langkah awal pengerjaannya. Pada peta cabang Konversi Energi dan Termofluida, pokok ini bertumpu pada pakem entropi generasi selalu &amp;gt;= 0 pada sistem terisolasi dan menjadi prasyarat membaca pakem lain dalam bab yang sama.</p>
-
-  </details>
-
-  <details>
-  <summary><h3>F. Sintesis sementara mengenai hubungan dengan Gibbs free energy</h3></summary>
-
-  <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan hubungan dengan Gibbs free energy secara tepat dalam rangkaian salah tafsir yang lazim tentang hubungan dengan Gibbs free energy. Pembaca dinyatakan tuntas bila sanggup memeriksa kewajaran hasil hubungan dengan Gibbs free energy dan menunjukkan letak kekeliruan pada pengerjaan yang sengaja dibuat menyimpang.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok sintesis sementara mengenai hubungan dengan Gibbs free energy dalam salah tafsir yang lazim tentang hubungan dengan Gibbs free energy</li>
-    <li>Kerangka: sistem, lingkungan, dan batas: tiga kata kunci analisis; dimensi hitung terkait: Rankine rasio kerja balik jauh lebih baik dari Carnot uap</li>
-    <li>Fokus bahasan: batas penggunaannya di luar konteks bab ini</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Definisi kerja yang dipakai sejak subbab ini: hubungan dengan Gibbs free energy dipahami mengikuti pakem kelompok Termodinamika Teknik — sistem, lingkungan, dan batas: tiga kata kunci analisis. Unsur istilah yang menyusunnya (hubungan dengan Gibbs free energy) diurai lebih dulu, sebab kekeliruan pada salah tafsir yang lazim tentang hubungan dengan Gibbs free energy umumnya berawal dari istilah yang tertukar. Setiap lambang diperkenalkan bersama nama besaran dan satuannya, lalu dipertahankan maknanya sampai bab berakhir.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Prosedur pada hubungan dengan Gibbs free energy bertumpu pada pakem kelompok ini: Rankine rasio kerja balik jauh lebih baik dari Carnot uap. Setiap pemakaiannya ditulis sebagai urutan langkah yang dapat diperiksa ulang oleh pembaca lain.</p>
-  <ul>
-    <li>Tulis ulang soal hubungan dengan Gibbs free energy dengan kalimat sendiri: apa datanya, apa yang dicari.</li>
-    <li>Periksa syarat berlakunya pakem pada data tersebut dan tuliskan alasan pemilihan kaidahnya di tepi pengerjaan.</li>
-    <li>Kerjakan substitusi tahap demi tahap tanpa melompat baris, jaga konsistensi satuan dan tanda pada setiap baris.</li>
-    <li>Tutup dengan uji balik: cocokkan hasil terhadap taksiran awal dan terhadap bunyi pertanyaan semula.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Satu contoh penuh membuka subbab ini: dari situasi salah tafsir yang lazim tentang hubungan dengan Gibbs free energy diambil kasus yang memuat hubungan dengan Gibbs free energy, lalu hubungan dengan Gibbs free energy dikerjakan mengikuti pakem eksergi mengukur bagian energi yang dapat menjadi kerja sampai diperoleh hasil yang ditafsirkan maknanya dalam situasi tersebut.</p>
-  <ul>
-    <li>Latihan meniru: selesaikan kasus sejajar dengan mengganti data hubungan dengan Gibbs free energy dari contoh, tanpa mengubah urutan langkahnya.</li>
-    <li>Latihan mengubah: susun ulang kasusnya sehingga hubungan dengan Gibbs free energy harus dimulai dari besaran yang berbeda, dan jelaskan penyesuaian langkahnya.</li>
-    <li>Latihan menilai: bandingkan dua pengerjaan yang sama-sama sampai ke jawaban; tentukan mana yang alasannya sah dan tulis dasar penilaiannya.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Subbab ini hanya membahas pokok pada judulnya dalam salah tafsir yang lazim tentang hubungan dengan Gibbs free energy. Ruang subbab sebelumnya ("Sejarah singkat pemahaman tentang hubungan dengan Gibbs free energy") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Sejarah singkat pemahaman tentang hubungan dengan Gibbs free energy" sebagai bekal masuk; tanpa bekal itu, hubungan dengan Gibbs free energy kehilangan titik berangkatnya. Sebagai subbab penutup bab, pokok ini merangkum bekal salah tafsir yang lazim tentang hubungan dengan Gibbs free energy untuk dipakai pada bab berikutnya, "Salah tafsir yang lazim tentang reaksi homogen dan heterogen pengantar". Dalam susunan cabang Konversi Energi dan Termofluida, subbab ini menempati simpul yang menghubungkan salah tafsir yang lazim tentang hubungan dengan Gibbs free energy dengan pakem entropi generasi selalu &amp;gt;= 0 pada sistem terisolasi; menguasainya membuat pakem-pakem tetangga dalam bab ini terbaca sebagai satu kesatuan.</p>
-
+  <h4>Tujuan</h4><p>Menyederhanakan persamaan pangkat pecahan saat α sangat kecil (mis. di bawah 5%) agar cepat dihitung manual.</p>
+  <h4>Poin bahasan</h4><p>Mengambil 1 − α ≈ 1 dan 1 + 0,5α ≈ 1 menghasilkan bentuk tertutup α ≈ (√2 · K_p,d / √P)^(2/3); cek syarat validitas.</p>
+  <h4>Definisi &amp; notasi</h4><p>α ≈ (2 · K_p,d^2 / P)^(1/3); rujukan Moran et al. (2018).</p>
+  <h4>Rumus &amp; prosedur</h4><p>Langkah 1) hitung taksiran cepat α menggunakan rumus pendekatan, 2) jika α di bawah 0,05 maka hasilnya akurat dalam ±2%, 3) jika di atas 0,05 wajib ulangi dengan iterasi eksak.</p>
+  <h4>Contoh &amp; latihan</h4><p>Contoh: pada 2.000 K, 1 atm (K_p,d = 0,00142), rumus aproksimasi memberi α ≈ (2×0,00142^2)^(1/3) = 1,59%, sangat dekat dengan solusi eksak 1,58%! Latihan: uji aproksimasi pada 2.500 K (K_p,d = 0,0428) dan bandingkan dengan eksak 14,24%.</p>
+  <h4>Batas Cakupan</h4><p>Tidak membahas ekspansi deret Taylor orde tinggi.</p>
+  <h4>Keterkaitan</h4><p>Menutup Bab 6 dan mengantar hubungan suhu van &#x27;t Hoff di Bab 7.</p>
+  <h4>Kesalahan umum</h4><p>Menggunakan aproksimasi α kecil untuk suhu ekstrem ketika disosiasi sebenarnya telah melampaui 10%–20%.</p>
   </details>
 
 </details>
 
 <details>
-<summary><h2>Bab 7: Salah tafsir yang lazim tentang reaksi homogen dan heterogen pengantar</h2></summary>
+<summary><h2>Bab 7: Pengaruh Suhu terhadap Kesetimbangan: Persamaan van &#x27;t Hoff</h2></summary>
 
-<p><em>Konteks bab:</em> Bab ini merupakan satu rangkaian bahasan dalam buku "Kesetimbangan dan Reaksi Kimia Pengantar" (Bidang Teknik Mesin, cabang Konversi Energi dan Termofluida, kelompok Termodinamika Teknik). Isi bab bergerak melalui pengertian reaksi homogen dan heterogen pengantar dan kedudukannya dalam bab ini; Besaran penentu dan hubungan dasar reaksi homogen dan heterogen pengantar; Mekanisme reaksi homogen dan heterogen pengantar langkah demi langkah; Batas keabsahan dan kegagalan model reaksi homogen dan heterogen pengantar. Uraian lengkapnya mengikuti Batas Cakupan buku yang tertulis pada awal berkas, dengan salah tafsir yang lazim tentang reaksi homogen dan heterogen pengantar sebagai benang merah bahasannya.</p>
+<p><strong>Catatan:</strong> Bab ini menguraikan bagaimana konstanta K_p berubah terhadap suhu dan bagaimana menaksir entalpi reaksi (ΔH°) dari kemiringan kurva ln(K_p) terhadap 1/T.</p>
 
   <details>
-  <summary><h3>A. Pengertian reaksi homogen dan heterogen pengantar dan kedudukannya dalam bab ini</h3></summary>
-
+  <summary><h3>A. Penurunan Persamaan Diferensial van &#x27;t Hoff</h3></summary>
+  <p><strong>Catatan:</strong> Subbab 7A mengulas penurunan persamaan diferensial van &#x27;t hoff dalam kerangka pengaruh suhu terhadap kesetimbangan: persamaan van &#x27;t hoff.</p>
   <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan reaksi homogen dan heterogen pengantar secara tepat dalam rangkaian salah tafsir yang lazim tentang reaksi homogen dan heterogen pengantar. Tujuan ini terukur dari langkah tertulis yang lengkap pada soal setara mengenai reaksi homogen — bukan dari jawaban akhir yang ditebak tanpa alasan.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok pengertian reaksi homogen dalam salah tafsir yang lazim tentang reaksi homogen dan heterogen pengantar</li>
-    <li>Pokok heterogen pengantar pada subbab ini</li>
-    <li>Pokok kedudukannya dalam bab ini pada subbab ini</li>
-    <li>Kerangka: eksergi mengukur bagian energi yang dapat menjadi kerja; dimensi hitung terkait: sistem, lingkungan, dan batas: tiga kata kunci analisis</li>
-    <li>Fokus bahasan: butir yang diteruskan dari pokok ini ke subbab berikutnya</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Pengertian pokok yang dikunci di subbab ini ialah reaksi homogen dan heterogen pengantar, dibaca persis dalam pakem kelompok Termodinamika Teknik: entropi generasi selalu &amp;gt;= 0 pada sistem terisolasi. Pembaca dikenalkan pada kosakata pokoknya — reaksi homogen; heterogen pengantar — beserta notasi penulisannya sebelum masuk ke pengerjaan. Bila satu lambang muncul dalam dua konteks di salah tafsir yang lazim tentang reaksi homogen dan heterogen pengantar, perbedaannya ditandai secara eksplisit agar tidak terbawa keliru ke subbab berikutnya.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Rumus tumpuan subbab ini adalah pakem kelompok berikut: Rankine rasio kerja balik jauh lebih baik dari Carnot uap. Hubungan itu dipakai hanya setelah syarat pada data terpenuhi, bukan dihafal lepas dari konteks reaksi homogen dan heterogen pengantar.</p>
-  <ul>
-    <li>Catat besaran yang diketahui dan yang ditanyakan pada reaksi homogen dan heterogen pengantar, lengkap dengan satuan dan tandanya.</li>
-    <li>Tentukan kaidah dari pakem di atas yang syaratnya cocok dengan data; bila syaratnya tidak terpenuhi, kembali ke definisi pada label sebelumnya.</li>
-    <li>Ganti nilai ke dalam rumus selangkah demi selangkah — satu baris untuk satu operasi — supaya titik kekeliruan mudah dilacak.</li>
-    <li>Periksa hasil dengan taksiran kasar dan dengan memasukkannya kembali ke hubungan awal; hasil baru diterima bila kedua pemeriksaan itu lolos.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Contoh yang dikerjakan sampai tuntas memakai sebuah soal terstruktur tentang salah tafsir yang lazim tentang reaksi homogen dan heterogen pengantar yang memuat reaksi homogen: diketahui dan ditanyakan ditulis lebih dulu, pakem Hukum I: neraca energi masuk-keluar-ubah simpanan diterapkan pada reaksi homogen dan heterogen pengantar baris demi baris disertai alasan tiap langkah, dan hasil akhirnya ditafsirkan kembali ke bunyi soal — tidak berhenti pada angka.</p>
-  <ul>
-    <li>Soal tiruan: kerjakan kembali contoh dengan data pada reaksi homogen diganti; selesaikan sebelum membuka pembahasan.</li>
-    <li>Soal ubahan: tukar besaran yang ditanyakan pada reaksi homogen dan heterogen pengantar, lalu tunjukkan langkah mana yang berubah karenanya.</li>
-    <li>Soal penalaran: periksa pengerjaan teman yang disediakan di subbab ini, temukan baris pertamanya yang keliru, dan perbaiki dengan alasan tertulis.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Di sini salah tafsir yang lazim tentang reaksi homogen dan heterogen pengantar dibatasi pada pokok judul subbab ini saja. Ruang subbab berikutnya ("Besaran penentu dan hubungan dasar reaksi homogen dan heterogen pengantar") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Sebagai subbab pembuka, reaksi homogen dan heterogen pengantar meletakkan bekal bagi seluruh rangkaian salah tafsir yang lazim tentang reaksi homogen dan heterogen pengantar. Ke depan, hasilnya diteruskan ke "Besaran penentu dan hubungan dasar reaksi homogen dan heterogen pengantar", yang memakai pokok ini sebagai langkah awal pengerjaannya. Pada peta cabang Konversi Energi dan Termofluida, pokok ini bertumpu pada pakem eksergi mengukur bagian energi yang dapat menjadi kerja dan menjadi prasyarat membaca pakem lain dalam bab yang sama.</p>
-
+  <h4>Tujuan</h4><p>Menghubungkan laju perubahan ln(K_p) terhadap suhu dengan entalpi reaksi standar ΔH°.</p>
+  <h4>Poin bahasan</h4><p>Turunan dari persamaan Gibbs–Helmholtz dan ΔG° = −R_u·T·ln(K_p); tanda positif pada reaksi endotermik dan negatif pada eksotermik.</p>
+  <h4>Definisi &amp; notasi</h4><p>d(ln K_p) / dT = ΔH° / (R_u · T^2); rujukan Cengel et al. (2019).</p>
+  <h4>Rumus &amp; prosedur</h4><p>Langkah 1) periksa tanda ΔH° (negatif = eksotermik, positif = endotermik), 2) tentukan apakah ln(K_p) naik atau turun saat T naik.</p>
+  <h4>Contoh &amp; latihan</h4><p>Contoh: karena pembentukan CO2 bersifat eksotermik (ΔH° = −283.000 kJ/kmol), kenaikan suhu T membuat turunan d(ln K_p)/dT bernilai negatif sehingga K_p turun tajam. Latihan: prediksi tanda d(ln K_p)/dT untuk reaksi disosiasi CO2 yang endotermik.</p>
+  <h4>Batas Cakupan</h4><p>Tidak menurunkan koreksi entalpi Kirchhoff integral penuh.</p>
+  <h4>Keterkaitan</h4><p>Menjadi dasar matematis bagi prediksi efek suhu di Bab 4F dan 6B.</p>
+  <h4>Kesalahan umum</h4><p>Lupa kuadrat pada suhu T^2 pada bentuk diferensial van &#x27;t Hoff.</p>
   </details>
 
   <details>
-  <summary><h3>B. Besaran penentu dan hubungan dasar reaksi homogen dan heterogen pengantar</h3></summary>
-
+  <summary><h3>B. Bentuk Integral van &#x27;t Hoff (Asumsi ΔH° Konstan)</h3></summary>
+  <p><strong>Catatan:</strong> Subbab 7B mengulas bentuk integral van &#x27;t hoff (asumsi δh° konstan) dalam kerangka pengaruh suhu terhadap kesetimbangan: persamaan van &#x27;t hoff.</p>
   <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan reaksi homogen dan heterogen pengantar secara tepat dalam rangkaian salah tafsir yang lazim tentang reaksi homogen dan heterogen pengantar. Pada akhir subbab, pembaca sanggup membedakan reaksi homogen dari heterogen pengantar dan memilih pendekatan yang tepat untuk masing-masing di dalam salah tafsir yang lazim tentang reaksi homogen dan heterogen pengantar.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok besaran penentu dalam salah tafsir yang lazim tentang reaksi homogen dan heterogen pengantar</li>
-    <li>Pokok hubungan dasar reaksi homogen pada subbab ini</li>
-    <li>Pokok heterogen pengantar pada subbab ini</li>
-    <li>Kerangka: entropi generasi selalu &gt;= 0 pada sistem terisolasi; dimensi hitung terkait: sistem, lingkungan, dan batas: tiga kata kunci analisis</li>
-    <li>Fokus bahasan: bagian pembentuknya beserta hubungan antarunsur</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Subbab ini membuka dengan menegaskan arti reaksi homogen dan heterogen pengantar sebagaimana dirumuskan pakem kelompok Termodinamika Teknik: Hukum I: neraca energi masuk-keluar-ubah simpanan. Unsur istilah yang menyusunnya (reaksi homogen; heterogen pengantar) diurai lebih dulu, sebab kekeliruan pada salah tafsir yang lazim tentang reaksi homogen dan heterogen pengantar umumnya berawal dari istilah yang tertukar. Setiap lambang diperkenalkan bersama nama besaran dan satuannya, lalu dipertahankan maknanya sampai bab berakhir.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Kaidah hitung yang mengatur reaksi homogen dan heterogen pengantar diringkas oleh pakem kelompok berikut: sistem, lingkungan, dan batas: tiga kata kunci analisis. Subbab ini menurunkan kaidah itu dari definisi, lalu memakainya dalam prosedur baku berikut.</p>
-  <ul>
-    <li>Berangkat dari definisi reaksi homogen dan heterogen pengantar pada label sebelumnya, tuliskan hubungan yang menghubungkan besaran diketahui dengan yang ditanyakan.</li>
-    <li>Susun data ke bentuk yang diminta kaidah (samakan satuan, rapikan tanda, kelompokkan suku sejenis bila ada).</li>
-    <li>Jalankan prosedur baris demi baris; di setiap pergantian baris, sebutkan kaidah yang dipakai agar pengerjaan dapat diaudit.</li>
-    <li>Nilai hasil dengan dua cara: taksiran kewajaran dan pengerjaan balik dari jawaban menuju data awal.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Contoh terpandu pada subbab ini menuntaskan satu kasus reaksi homogen dari awal sampai akhir: rumusan soal, penerapan pakem Rankine rasio kerja balik jauh lebih baik dari Carnot uap pada reaksi homogen dan heterogen pengantar, sampai penafsiran hasil — setiap baris hitungan diberi keterangan kaidah yang sedang dipakai.</p>
-  <ul>
-    <li>Kerjakan soal dengan pola contoh tetapi data reaksi homogen yang baru; kunci hanya memuat hasil akhir, jadi langkah harus ditulis lengkap.</li>
-    <li>Buat satu soal setara tentang reaksi homogen dan heterogen pengantar dari konteks bab ini, tukarkan dengan pembaca lain, dan nilai pengerjaannya memakai daftar periksa subbab ini.</li>
-    <li>Tutup subbab dengan satu soal campuran yang memadukan subbab ini dengan subbab sebelumnya dalam bab yang sama.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Subbab ini hanya membahas pokok pada judulnya dalam salah tafsir yang lazim tentang reaksi homogen dan heterogen pengantar. Ruang subbab sebelumnya ("Pengertian reaksi homogen dan heterogen pengantar dan kedudukannya dalam bab ini") dan subbab berikutnya ("Mekanisme reaksi homogen dan heterogen pengantar langkah demi langkah") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Pengertian reaksi homogen dan heterogen pengantar dan kedudukannya dalam bab ini" sebagai bekal masuk; tanpa bekal itu, reaksi homogen dan heterogen pengantar kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Mekanisme reaksi homogen dan heterogen pengantar langkah demi langkah", yang memakai pokok ini sebagai langkah awal pengerjaannya. Kedudukan subbab ini pada cabang Konversi Energi dan Termofluida ditopang oleh pakem proses isentropik adalah patokan ideal turbin dan kompresor; dari simpul itulah jalur belajar diteruskan ke pokok lain yang memakai hasil reaksi homogen dan heterogen pengantar sebagai bahan mentahnya.</p>
-
-  <h4>Kesalahan umum</h4>
-  <p>Notasi pada reaksi homogen dan heterogen pengantar rawan disalahbaca ketika lambang yang sama dipakai untuk dua makna berbeda saat konteksnya bergeser di dalam salah tafsir yang lazim tentang reaksi homogen dan heterogen pengantar. Subbab ini menegaskan kembali arti tiap lambang saat pertama muncul, menekankan pakem sistem, lingkungan, dan batas: tiga kata kunci analisis, dan menutup dengan daftar kekeliruan tulis yang wajib dihindari pembaca.</p>
-
+  <h4>Tujuan</h4><p>Menghitung nilai K_p pada suhu baru T_2 jika diketahui K_p1 pada T_1 dan nilai ΔH° rata-rata.</p>
+  <h4>Poin bahasan</h4><p>Bentuk praktis integrasi pada rentang suhu terbatas: ln(K_p2/K_p1) = −(ΔH°/R_u)·(1/T_2 − 1/T_1); syarat akurasi ΔH° relatif datar.</p>
+  <h4>Definisi &amp; notasi</h4><p>ln(K_p2 / K_p1) = −(ΔH° / R_u) · (1/T_2 − 1/T_1); rujukan Moran et al. (2018).</p>
+  <h4>Rumus &amp; prosedur</h4><p>Langkah 1) pastikan ΔH° dalam kJ/kmol dan R_u = 8,31446 kJ/(kmol·K), 2) masukkan T_1 dan T_2 dalam Kelvin, 3) hitung eksponensial untuk memperoleh K_p2.</p>
+  <h4>Contoh &amp; latihan</h4><p>Contoh: untuk CO + 0,5 O2 ↔ CO2 (ΔH° = −283.000 kJ/kmol), dari T_1 = 2.000 K (K_p1 = 702,6) ke T_2 = 2.500 K diperoleh ln(K_p2/K_p1) = −3,404 sehingga K_p2 = 23,36. Latihan: cek arah perubahan bila T diturunkan dari 2.000 K ke 1.500 K.</p>
+  <h4>Batas Cakupan</h4><p>Tidak membahas integrasi polinomial Δc_p(T) panjang.</p>
+  <h4>Keterkaitan</h4><p>Membuktikan secara kuantitatif lonjakan disosiasi Bab 6B.</p>
+  <h4>Kesalahan umum</h4><p>Salah urutan tanda (1/T_1 − 1/T_2 vs 1/T_2 − 1/T_1) yang membalik arah kenaikan K_p.</p>
   </details>
 
   <details>
-  <summary><h3>C. Mekanisme reaksi homogen dan heterogen pengantar langkah demi langkah</h3></summary>
-
+  <summary><h3>C. Grafik Arrhenius/van &#x27;t Hoff: ln(K_p) vs 1/T</h3></summary>
+  <p><strong>Catatan:</strong> Subbab 7C mengulas grafik arrhenius/van &#x27;t hoff: ln(k_p) vs 1/t dalam kerangka pengaruh suhu terhadap kesetimbangan: persamaan van &#x27;t hoff.</p>
   <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan reaksi homogen dan heterogen pengantar secara tepat dalam rangkaian salah tafsir yang lazim tentang reaksi homogen dan heterogen pengantar. Tujuan ini terukur dari langkah tertulis yang lengkap pada soal setara mengenai reaksi homogen — bukan dari jawaban akhir yang ditebak tanpa alasan.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok mekanisme reaksi homogen dalam salah tafsir yang lazim tentang reaksi homogen dan heterogen pengantar</li>
-    <li>Pokok heterogen pengantar langkah demi langkah pada subbab ini</li>
-    <li>Kerangka: entropi generasi selalu &gt;= 0 pada sistem terisolasi; kerangka kerja terkait: sistem, lingkungan, dan batas: tiga kata kunci analisis</li>
-    <li>Fokus bahasan: cara memeriksa kebenaran hasil pada pokok ini</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Subbab ini membuka dengan menegaskan arti reaksi homogen dan heterogen pengantar sebagaimana dirumuskan pakem kelompok Termodinamika Teknik: Hukum I: neraca energi masuk-keluar-ubah simpanan. Istilah penyusunnya — reaksi homogen; heterogen pengantar — didefinisikan satu per satu sebelum dipakai, dan istilah yang mirip tetapi berlainan makna ditegaskan batasnya terhadap pokok tetangga di dalam salah tafsir yang lazim tentang reaksi homogen dan heterogen pengantar. Notasi serta singkatan ditulis lengkap saat pertama kali muncul (nama besaran, simbol, dan satuannya bila ada), kemudian dipakai secara konsisten sampai akhir bab; lambang yang sama tidak dibiarkan bergeser arti antar subbab.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Kaidah hitung yang mengatur reaksi homogen dan heterogen pengantar diringkas oleh pakem kelompok berikut: entropi generasi selalu &amp;gt;= 0 pada sistem terisolasi. Subbab ini menurunkan kaidah itu dari definisi, lalu memakainya dalam prosedur baku berikut.</p>
-  <ul>
-    <li>Berangkat dari definisi reaksi homogen dan heterogen pengantar pada label sebelumnya, tuliskan hubungan yang menghubungkan besaran diketahui dengan yang ditanyakan.</li>
-    <li>Susun data ke bentuk yang diminta kaidah (samakan satuan, rapikan tanda, kelompokkan suku sejenis bila ada).</li>
-    <li>Jalankan prosedur baris demi baris; di setiap pergantian baris, sebutkan kaidah yang dipakai agar pengerjaan dapat diaudit.</li>
-    <li>Nilai hasil dengan dua cara: taksiran kewajaran dan pengerjaan balik dari jawaban menuju data awal.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Contoh terpandu pada subbab ini menuntaskan satu kasus reaksi homogen dari awal sampai akhir: rumusan soal, penerapan pakem eksergi mengukur bagian energi yang dapat menjadi kerja pada reaksi homogen dan heterogen pengantar, sampai penafsiran hasil — setiap baris hitungan diberi keterangan kaidah yang sedang dipakai.</p>
-  <ul>
-    <li>Kerjakan soal dengan pola contoh tetapi data reaksi homogen yang baru; kunci hanya memuat hasil akhir, jadi langkah harus ditulis lengkap.</li>
-    <li>Buat satu soal setara tentang reaksi homogen dan heterogen pengantar dari konteks bab ini, tukarkan dengan pembaca lain, dan nilai pengerjaannya memakai daftar periksa subbab ini.</li>
-    <li>Tutup subbab dengan satu soal campuran yang memadukan subbab ini dengan subbab sebelumnya dalam bab yang sama.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Di sini salah tafsir yang lazim tentang reaksi homogen dan heterogen pengantar dibatasi pada pokok judul subbab ini saja. Ruang subbab sebelumnya ("Besaran penentu dan hubungan dasar reaksi homogen dan heterogen pengantar") dan subbab berikutnya ("Batas keabsahan dan kegagalan model reaksi homogen dan heterogen pengantar") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Besaran penentu dan hubungan dasar reaksi homogen dan heterogen pengantar" sebagai bekal masuk; tanpa bekal itu, reaksi homogen dan heterogen pengantar kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Batas keabsahan dan kegagalan model reaksi homogen dan heterogen pengantar", yang memakai pokok ini sebagai langkah awal pengerjaannya. Kedudukan subbab ini pada cabang Konversi Energi dan Termofluida ditopang oleh pakem Rankine rasio kerja balik jauh lebih baik dari Carnot uap; dari simpul itulah jalur belajar diteruskan ke pokok lain yang memakai hasil reaksi homogen dan heterogen pengantar sebagai bahan mentahnya.</p>
-
-  <h4>Kesalahan umum</h4>
-  <p>Notasi pada reaksi homogen dan heterogen pengantar rawan disalahbaca ketika lambang yang sama dipakai untuk dua makna berbeda saat konteksnya bergeser di dalam salah tafsir yang lazim tentang reaksi homogen dan heterogen pengantar. Subbab ini menegaskan kembali arti tiap lambang saat pertama muncul, menekankan pakem entropi generasi selalu &amp;gt;= 0 pada sistem terisolasi, dan menutup dengan daftar kekeliruan tulis yang wajib dihindari pembaca.</p>
-
+  <h4>Tujuan</h4><p>Membaca entalpi reaksi rata-rata ΔH° langsung dari kemiringan garis lurus grafik eksperimen.</p>
+  <h4>Poin bahasan</h4><p>Persamaan garis lurus y = m·x + c dengan y = ln(K_p), x = 1/T, dan kemiringan m = −ΔH°/R_u.</p>
+  <h4>Definisi &amp; notasi</h4><p>ΔH° = −R_u · slope; rujukan Borgnakke &amp; Sonntag (2019).</p>
+  <h4>Rumus &amp; prosedur</h4><p>Langkah 1) plot pasangan data ln(K_p) terhadap 1/T (K^-1), 2) hitung kemiringan garis lurus terbaik, 3) kalikan dengan −8,31446 kJ/(kmol·K) untuk memperoleh ΔH°.</p>
+  <h4>Contoh &amp; latihan</h4><p>Contoh: kemiringan positif menandakan reaksi eksotermik (ΔH° negatif), sedangkan kemiringan negatif menandakan reaksi endotermik (ΔH° positif). Latihan: hitung ΔH° jika grafik memiliki slope = +34.000 K (kunci: −282,7 MJ/kmol).</p>
+  <h4>Batas Cakupan</h4><p>Tidak membahas regresi statistik ketidakpastian kemiringan garis.</p>
+  <h4>Keterkaitan</h4><p>Menyediakan alat verifikasi silang antara data tabel K_p dan data kalorimetri Buku 69.</p>
+  <h4>Kesalahan umum</h4><p>Memplot log_10(K_p) terhadap 1/T namun tetap memakai rumus −R_u tanpa faktor ln(10) = 2,3026.</p>
   </details>
 
   <details>
-  <summary><h3>D. Batas keabsahan dan kegagalan model reaksi homogen dan heterogen pengantar</h3></summary>
-
+  <summary><h3>D. Menaksir Batas Kesalahan Asumsi ΔH° Konstan</h3></summary>
+  <p><strong>Catatan:</strong> Subbab 7D mengulas menaksir batas kesalahan asumsi δh° konstan dalam kerangka pengaruh suhu terhadap kesetimbangan: persamaan van &#x27;t hoff.</p>
   <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan reaksi homogen dan heterogen pengantar secara tepat dalam rangkaian salah tafsir yang lazim tentang reaksi homogen dan heterogen pengantar. Tujuan ini terukur dari langkah tertulis yang lengkap pada soal setara mengenai reaksi homogen — bukan dari jawaban akhir yang ditebak tanpa alasan.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok batas keabsahan dalam salah tafsir yang lazim tentang reaksi homogen dan heterogen pengantar</li>
-    <li>Pokok kegagalan model reaksi homogen pada subbab ini</li>
-    <li>Pokok heterogen pengantar pada subbab ini</li>
-    <li>Kerangka: Hukum I: neraca energi masuk-keluar-ubah simpanan; dimensi hitung terkait: Rankine rasio kerja balik jauh lebih baik dari Carnot uap</li>
-    <li>Fokus bahasan: kesalahan tafsir yang paling sering muncul pada pokok ini</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Pengertian pokok yang dikunci di subbab ini ialah reaksi homogen dan heterogen pengantar, dibaca persis dalam pakem kelompok Termodinamika Teknik: proses isentropik adalah patokan ideal turbin dan kompresor. Istilah penyusunnya — reaksi homogen; heterogen pengantar — didefinisikan satu per satu sebelum dipakai, dan istilah yang mirip tetapi berlainan makna ditegaskan batasnya terhadap pokok tetangga di dalam salah tafsir yang lazim tentang reaksi homogen dan heterogen pengantar. Notasi serta singkatan ditulis lengkap saat pertama kali muncul (nama besaran, simbol, dan satuannya bila ada), kemudian dipakai secara konsisten sampai akhir bab; lambang yang sama tidak dibiarkan bergeser arti antar subbab.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Rumus tumpuan subbab ini adalah pakem kelompok berikut: sistem, lingkungan, dan batas: tiga kata kunci analisis. Hubungan itu dipakai hanya setelah syarat pada data terpenuhi, bukan dihafal lepas dari konteks reaksi homogen dan heterogen pengantar.</p>
-  <ul>
-    <li>Catat besaran yang diketahui dan yang ditanyakan pada reaksi homogen dan heterogen pengantar, lengkap dengan satuan dan tandanya.</li>
-    <li>Tentukan kaidah dari pakem di atas yang syaratnya cocok dengan data; bila syaratnya tidak terpenuhi, kembali ke definisi pada label sebelumnya.</li>
-    <li>Ganti nilai ke dalam rumus selangkah demi selangkah — satu baris untuk satu operasi — supaya titik kekeliruan mudah dilacak.</li>
-    <li>Periksa hasil dengan taksiran kasar dan dengan memasukkannya kembali ke hubungan awal; hasil baru diterima bila kedua pemeriksaan itu lolos.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Contoh yang dikerjakan sampai tuntas memakai sebuah soal terstruktur tentang salah tafsir yang lazim tentang reaksi homogen dan heterogen pengantar yang memuat reaksi homogen: diketahui dan ditanyakan ditulis lebih dulu, pakem tabel uap membedakan cair jenuh, campuran, dan superheat diterapkan pada reaksi homogen dan heterogen pengantar baris demi baris disertai alasan tiap langkah, dan hasil akhirnya ditafsirkan kembali ke bunyi soal — tidak berhenti pada angka.</p>
-  <ul>
-    <li>Soal tiruan: kerjakan kembali contoh dengan data pada reaksi homogen diganti; selesaikan sebelum membuka pembahasan.</li>
-    <li>Soal ubahan: tukar besaran yang ditanyakan pada reaksi homogen dan heterogen pengantar, lalu tunjukkan langkah mana yang berubah karenanya.</li>
-    <li>Soal penalaran: periksa pengerjaan teman yang disediakan di subbab ini, temukan baris pertamanya yang keliru, dan perbaiki dengan alasan tertulis.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Ruang lingkup subbab ini ialah pokok judulnya di dalam salah tafsir yang lazim tentang reaksi homogen dan heterogen pengantar. Ruang subbab sebelumnya ("Mekanisme reaksi homogen dan heterogen pengantar langkah demi langkah") dan subbab berikutnya ("Pertanyaan terbuka terkait reaksi homogen dan heterogen pengantar") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Mekanisme reaksi homogen dan heterogen pengantar langkah demi langkah" sebagai bekal masuk; tanpa bekal itu, reaksi homogen dan heterogen pengantar kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Pertanyaan terbuka terkait reaksi homogen dan heterogen pengantar", yang memakai pokok ini sebagai langkah awal pengerjaannya. Pada peta cabang Konversi Energi dan Termofluida, pokok ini bertumpu pada pakem Rankine rasio kerja balik jauh lebih baik dari Carnot uap dan menjadi prasyarat membaca pakem lain dalam bab yang sama.</p>
-
+  <h4>Tujuan</h4><p>Mengetahui kapan persamaan van &#x27;t Hoff dua-titik tetap akurat dan kapan harus memakai nilai ΔH° rata-rata.</p>
+  <h4>Poin bahasan</h4><p>Perbedaan kecil Δc_p reaksi pada rentang suhu sempit; penggunaan ΔH° pada suhu rata-rata T_avg = (T_1+T_2)/2 untuk memperpanjang akurasi.</p>
+  <h4>Definisi &amp; notasi</h4><p>T_avg = 0,5·(T_1 + T_2); rujukan Cengel et al. (2019).</p>
+  <h4>Rumus &amp; prosedur</h4><p>Langkah 1) bandingkan rentang T_2 − T_1, 2) bila selisih suhu di atas 500 K gunakan tabel K_p langsung atau ΔH° pada suhu tengah, 3) laporkan margin ketidakpastian.</p>
+  <h4>Contoh &amp; latihan</h4><p>Contoh: pada selang 2.000→2.500 K untuk CO + 0,5 O2 ↔ CO2, memakai ΔH° = −283 MJ/kmol sudah memberi estimasi orde besaran K_p sangat baik untuk analisis teknik awal. Latihan: sebutkan syarat agar grafik ln(K_p) vs 1/T melengkung tajam.</p>
+  <h4>Batas Cakupan</h4><p>Tidak membahas kalkulus tabel termodinamika presisi tinggi.</p>
+  <h4>Keterkaitan</h4><p>Menjaga disiplin akurasi pemodelan termodinamika.</p>
+  <h4>Kesalahan umum</h4><p>Mengekstrapolasi nilai ΔH° pada suhu 298 K melewati rentang suhu ribuan Kelvin tanpa pemeriksaan.</p>
   </details>
 
   <details>
-  <summary><h3>E. Pertanyaan terbuka terkait reaksi homogen dan heterogen pengantar</h3></summary>
-
+  <summary><h3>E. Ringkasan Pengaruh Suhu (Endotermik vs Eksotermik)</h3></summary>
+  <p><strong>Catatan:</strong> Subbab 7E mengulas ringkasan pengaruh suhu (endotermik vs eksotermik) dalam kerangka pengaruh suhu terhadap kesetimbangan: persamaan van &#x27;t hoff.</p>
   <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan reaksi homogen dan heterogen pengantar secara tepat dalam rangkaian salah tafsir yang lazim tentang reaksi homogen dan heterogen pengantar. Pada akhir subbab, pembaca sanggup membedakan reaksi homogen dari heterogen pengantar dan memilih pendekatan yang tepat untuk masing-masing di dalam salah tafsir yang lazim tentang reaksi homogen dan heterogen pengantar.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok pertanyaan terbuka terkait reaksi homogen dalam salah tafsir yang lazim tentang reaksi homogen dan heterogen pengantar</li>
-    <li>Pokok heterogen pengantar pada subbab ini</li>
-    <li>Kerangka: eksergi mengukur bagian energi yang dapat menjadi kerja; kerangka kerja terkait: sistem, lingkungan, dan batas: tiga kata kunci analisis</li>
-    <li>Fokus bahasan: butir yang diteruskan dari pokok ini ke subbab berikutnya</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Subbab ini membuka dengan menegaskan arti reaksi homogen dan heterogen pengantar sebagaimana dirumuskan pakem kelompok Termodinamika Teknik: tabel uap membedakan cair jenuh, campuran, dan superheat. Pembaca dikenalkan pada kosakata pokoknya — reaksi homogen; heterogen pengantar — beserta notasi penulisannya sebelum masuk ke pengerjaan. Bila satu lambang muncul dalam dua konteks di salah tafsir yang lazim tentang reaksi homogen dan heterogen pengantar, perbedaannya ditandai secara eksplisit agar tidak terbawa keliru ke subbab berikutnya.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Kaidah hitung yang mengatur reaksi homogen dan heterogen pengantar diringkas oleh pakem kelompok berikut: entropi generasi selalu &amp;gt;= 0 pada sistem terisolasi. Subbab ini menurunkan kaidah itu dari definisi, lalu memakainya dalam prosedur baku berikut.</p>
-  <ul>
-    <li>Berangkat dari definisi reaksi homogen dan heterogen pengantar pada label sebelumnya, tuliskan hubungan yang menghubungkan besaran diketahui dengan yang ditanyakan.</li>
-    <li>Susun data ke bentuk yang diminta kaidah (samakan satuan, rapikan tanda, kelompokkan suku sejenis bila ada).</li>
-    <li>Jalankan prosedur baris demi baris; di setiap pergantian baris, sebutkan kaidah yang dipakai agar pengerjaan dapat diaudit.</li>
-    <li>Nilai hasil dengan dua cara: taksiran kewajaran dan pengerjaan balik dari jawaban menuju data awal.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Contoh terpandu pada subbab ini menuntaskan satu kasus reaksi homogen dari awal sampai akhir: rumusan soal, penerapan pakem eksergi mengukur bagian energi yang dapat menjadi kerja pada reaksi homogen dan heterogen pengantar, sampai penafsiran hasil — setiap baris hitungan diberi keterangan kaidah yang sedang dipakai.</p>
-  <ul>
-    <li>Kerjakan soal dengan pola contoh tetapi data reaksi homogen yang baru; kunci hanya memuat hasil akhir, jadi langkah harus ditulis lengkap.</li>
-    <li>Buat satu soal setara tentang reaksi homogen dan heterogen pengantar dari konteks bab ini, tukarkan dengan pembaca lain, dan nilai pengerjaannya memakai daftar periksa subbab ini.</li>
-    <li>Tutup subbab dengan satu soal campuran yang memadukan subbab ini dengan subbab sebelumnya dalam bab yang sama.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Subbab ini hanya membahas pokok pada judulnya dalam salah tafsir yang lazim tentang reaksi homogen dan heterogen pengantar. Ruang subbab sebelumnya ("Batas keabsahan dan kegagalan model reaksi homogen dan heterogen pengantar") dan subbab berikutnya ("Teknik pengukuran yang terkait dengan reaksi homogen dan heterogen pengantar") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Batas keabsahan dan kegagalan model reaksi homogen dan heterogen pengantar" sebagai bekal masuk; tanpa bekal itu, reaksi homogen dan heterogen pengantar kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Teknik pengukuran yang terkait dengan reaksi homogen dan heterogen pengantar", yang memakai pokok ini sebagai langkah awal pengerjaannya. Kedudukan subbab ini pada cabang Konversi Energi dan Termofluida ditopang oleh pakem sistem, lingkungan, dan batas: tiga kata kunci analisis; dari simpul itulah jalur belajar diteruskan ke pokok lain yang memakai hasil reaksi homogen dan heterogen pengantar sebagai bahan mentahnya.</p>
-
-  </details>
-
-  <details>
-  <summary><h3>F. Teknik pengukuran yang terkait dengan reaksi homogen dan heterogen pengantar</h3></summary>
-
-  <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan reaksi homogen dan heterogen pengantar secara tepat dalam rangkaian salah tafsir yang lazim tentang reaksi homogen dan heterogen pengantar. Keberhasilan subbab ini tampak ketika pembaca mengerjakan ulang pokok reaksi homogen tanpa membuka contoh dan mampu menyebutkan syarat yang membuat pengerjaannya sah.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok teknik pengukuran yang terkait dengan reaksi homogen dalam salah tafsir yang lazim tentang reaksi homogen dan heterogen pengantar</li>
-    <li>Pokok heterogen pengantar pada subbab ini</li>
-    <li>Kerangka: Rankine rasio kerja balik jauh lebih baik dari Carnot uap; kerangka kerja terkait: eksergi mengukur bagian energi yang dapat menjadi kerja</li>
-    <li>Fokus bahasan: penerapannya pada contoh dalam bab yang sama</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Pengertian pokok yang dikunci di subbab ini ialah reaksi homogen dan heterogen pengantar, dibaca persis dalam pakem kelompok Termodinamika Teknik: eksergi mengukur bagian energi yang dapat menjadi kerja. Istilah penyusunnya — reaksi homogen; heterogen pengantar — didefinisikan satu per satu sebelum dipakai, dan istilah yang mirip tetapi berlainan makna ditegaskan batasnya terhadap pokok tetangga di dalam salah tafsir yang lazim tentang reaksi homogen dan heterogen pengantar. Notasi serta singkatan ditulis lengkap saat pertama kali muncul (nama besaran, simbol, dan satuannya bila ada), kemudian dipakai secara konsisten sampai akhir bab; lambang yang sama tidak dibiarkan bergeser arti antar subbab.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Rumus tumpuan subbab ini adalah pakem kelompok berikut: entropi generasi selalu &amp;gt;= 0 pada sistem terisolasi. Hubungan itu dipakai hanya setelah syarat pada data terpenuhi, bukan dihafal lepas dari konteks reaksi homogen dan heterogen pengantar.</p>
-  <ul>
-    <li>Catat besaran yang diketahui dan yang ditanyakan pada reaksi homogen dan heterogen pengantar, lengkap dengan satuan dan tandanya.</li>
-    <li>Tentukan kaidah dari pakem di atas yang syaratnya cocok dengan data; bila syaratnya tidak terpenuhi, kembali ke definisi pada label sebelumnya.</li>
-    <li>Ganti nilai ke dalam rumus selangkah demi selangkah — satu baris untuk satu operasi — supaya titik kekeliruan mudah dilacak.</li>
-    <li>Periksa hasil dengan taksiran kasar dan dengan memasukkannya kembali ke hubungan awal; hasil baru diterima bila kedua pemeriksaan itu lolos.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Contoh yang dikerjakan sampai tuntas memakai sebuah soal terstruktur tentang salah tafsir yang lazim tentang reaksi homogen dan heterogen pengantar yang memuat reaksi homogen: diketahui dan ditanyakan ditulis lebih dulu, pakem Rankine rasio kerja balik jauh lebih baik dari Carnot uap diterapkan pada reaksi homogen dan heterogen pengantar baris demi baris disertai alasan tiap langkah, dan hasil akhirnya ditafsirkan kembali ke bunyi soal — tidak berhenti pada angka.</p>
-  <ul>
-    <li>Soal tiruan: kerjakan kembali contoh dengan data pada reaksi homogen diganti; selesaikan sebelum membuka pembahasan.</li>
-    <li>Soal ubahan: tukar besaran yang ditanyakan pada reaksi homogen dan heterogen pengantar, lalu tunjukkan langkah mana yang berubah karenanya.</li>
-    <li>Soal penalaran: periksa pengerjaan teman yang disediakan di subbab ini, temukan baris pertamanya yang keliru, dan perbaiki dengan alasan tertulis.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Subbab ini hanya membahas pokok pada judulnya dalam salah tafsir yang lazim tentang reaksi homogen dan heterogen pengantar. Ruang subbab sebelumnya ("Pertanyaan terbuka terkait reaksi homogen dan heterogen pengantar") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Pertanyaan terbuka terkait reaksi homogen dan heterogen pengantar" sebagai bekal masuk; tanpa bekal itu, reaksi homogen dan heterogen pengantar kehilangan titik berangkatnya. Sebagai subbab penutup bab, pokok ini merangkum bekal salah tafsir yang lazim tentang reaksi homogen dan heterogen pengantar untuk dipakai pada bab berikutnya, "Parameter penentu dan sensitivitasnya pada termokimia dan neraca entalpi pembakaran ada di Buku 69". Pada peta cabang Konversi Energi dan Termofluida, pokok ini bertumpu pada pakem tabel uap membedakan cair jenuh, campuran, dan superheat dan menjadi prasyarat membaca pakem lain dalam bab yang sama.</p>
-
-  <h4>Kesalahan umum</h4>
-  <p>Kekeliruan yang paling sering muncul pada reaksi homogen dan heterogen pengantar ialah melompat ke hitungan sebelum memeriksa syarat kaidah yang dipakai (entropi generasi selalu &amp;gt;= 0 pada sistem terisolasi); hasilnya tampak rapi padahal tidak berlaku. Subbab ini menandai titik periksa syarat itu secara eksplisit dan menampilkan satu pengerjaan keliru yang lalu diperbaiki baris demi baris.</p>
-
+  <h4>Tujuan</h4><p>Merangkum arah pergeseran reaksi akibat pemanasan atau pendinginan dalam satu matriks ringkas.</p>
+  <h4>Poin bahasan</h4><p>Reaksi eksotermik (pembakaran, sintesis amonia): suhu rendah memaksimalkan K_p; reaksi endotermik (disosiasi, reforming): suhu tinggi memaksimalkan K_p.</p>
+  <h4>Definisi &amp; notasi</h4><p>Kaitan van &#x27;t Hoff dan asas Le Chatelier; rujukan Moran et al. (2018).</p>
+  <h4>Rumus &amp; prosedur</h4><p>Langkah 1) identifikasi tanda ΔH°, 2) kaitkan dengan konflik laju kinetika (seperti sintesis amonia yang butuh suhu cukup tinggi agar cepat namun suhu rendah agar K_p tinggi).</p>
+  <h4>Contoh &amp; latihan</h4><p>Contoh: pada sintesis amonia (eksotermik), insinyur memilih suhu kompromi ~700 K disertai tekanan tinggi agar laju reaksi tetap cepat dan konversi ekonomis. Latihan: tentukan apakah pemanasan menguntungkan reaksi reforming metana yang endotermik.</p>
+  <h4>Batas Cakupan</h4><p>Tidak merancang optimasi reaktor amonia Haber–Bosch industri (bidang 07 KIMIA).</p>
+  <h4>Keterkaitan</h4><p>Menutup Bab 7 dan membuka pengaruh tekanan &amp; inert di Bab 8.</p>
+  <h4>Kesalahan umum</h4><p>Menganggap menaikkan suhu selalu memperbesar hasil panen pada setiap reaksi industri.</p>
   </details>
 
 </details>
 
 <details>
-<summary><h2>Bab 8: Parameter penentu dan sensitivitasnya pada termokimia dan neraca entalpi pembakaran ada di Buku 69</h2></summary>
+<summary><h2>Bab 8: Pengaruh Tekanan, Volume, dan Gas Inert</h2></summary>
 
-<p><em>Konteks bab:</em> Bab ini merupakan satu rangkaian bahasan dalam buku "Kesetimbangan dan Reaksi Kimia Pengantar" (Bidang Teknik Mesin, cabang Konversi Energi dan Termofluida, kelompok Termodinamika Teknik). Isi bab bergerak melalui pengertian termokimia dan neraca entalpi pembakaran ada di Buku 69 dan kedudukannya dalam bab ini; Batas keabsahan dan kegagalan model termokimia dan neraca entalpi pembakaran ada di Buku 69; Salah tafsir yang lazim mengenai termokimia dan neraca entalpi pembakaran ada di Buku 69; Teknik pengukuran yang terkait dengan termokimia dan neraca entalpi pembakaran ada di Buku 69. Uraian lengkapnya mengikuti Batas Cakupan buku yang tertulis pada awal berkas, dengan parameter penentu dan sensitivitasnya pada termokimia dan neraca entalpi pembakaran ada di Buku 69 sebagai benang merah bahasannya.</p>
+<p><strong>Catatan:</strong> Bab ini menganalisis pergeseran komposisi kesetimbangan akibat perubahan tekanan total, volume wadah, maupun penambahan gas inert tanpa mengubah nilai K_p.</p>
 
   <details>
-  <summary><h3>A. Pengertian termokimia dan neraca entalpi pembakaran ada di Buku 69 dan kedudukannya dalam bab ini</h3></summary>
-
+  <summary><h3>A. Pergeseran Kesetimbangan akibat Perubahan Tekanan Total</h3></summary>
+  <p><strong>Catatan:</strong> Subbab 8A mengulas pergeseran kesetimbangan akibat perubahan tekanan total dalam kerangka pengaruh tekanan, volume, dan gas inert.</p>
   <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan termokimia dan neraca entalpi pembakaran ada di Buku 69 secara tepat dalam rangkaian parameter penentu dan sensitivitasnya pada termokimia dan neraca entalpi pembakaran ada di Buku 69. Tujuan ini terukur dari langkah tertulis yang lengkap pada soal setara mengenai termokimia — bukan dari jawaban akhir yang ditebak tanpa alasan.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok pengertian termokimia dalam parameter penentu dan sensitivitasnya pada termokimia dan neraca entalpi pembakaran ada di Buku 69</li>
-    <li>Pokok neraca entalpi pembakaran ada di Buku 69 pada subbab ini</li>
-    <li>Pokok kedudukannya dalam bab ini pada subbab ini</li>
-    <li>Kerangka: Hukum I: neraca energi masuk-keluar-ubah simpanan; dimensi hitung terkait: Rankine rasio kerja balik jauh lebih baik dari Carnot uap</li>
-    <li>Fokus bahasan: bagian pembentuknya beserta hubungan antarunsur</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Pengertian pokok yang dikunci di subbab ini ialah termokimia dan neraca entalpi pembakaran ada di Buku 69, dibaca persis dalam pakem kelompok Termodinamika Teknik: Hukum I: neraca energi masuk-keluar-ubah simpanan. Pembaca dikenalkan pada kosakata pokoknya — termokimia; neraca entalpi pembakaran ada di Buku 69 — beserta notasi penulisannya sebelum masuk ke pengerjaan. Bila satu lambang muncul dalam dua konteks di parameter penentu dan sensitivitasnya pada termokimia dan neraca entalpi pembakaran ada di Buku 69, perbedaannya ditandai secara eksplisit agar tidak terbawa keliru ke subbab berikutnya.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Rumus tumpuan subbab ini adalah pakem kelompok berikut: tabel uap membedakan cair jenuh, campuran, dan superheat. Hubungan itu dipakai hanya setelah syarat pada data terpenuhi, bukan dihafal lepas dari konteks termokimia dan neraca entalpi pembakaran ada di Buku 69.</p>
-  <ul>
-    <li>Catat besaran yang diketahui dan yang ditanyakan pada termokimia dan neraca entalpi pembakaran ada di Buku 69, lengkap dengan satuan dan tandanya.</li>
-    <li>Tentukan kaidah dari pakem di atas yang syaratnya cocok dengan data; bila syaratnya tidak terpenuhi, kembali ke definisi pada label sebelumnya.</li>
-    <li>Ganti nilai ke dalam rumus selangkah demi selangkah — satu baris untuk satu operasi — supaya titik kekeliruan mudah dilacak.</li>
-    <li>Periksa hasil dengan taksiran kasar dan dengan memasukkannya kembali ke hubungan awal; hasil baru diterima bila kedua pemeriksaan itu lolos.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Contoh yang dikerjakan sampai tuntas memakai sebuah soal terstruktur tentang parameter penentu dan sensitivitasnya pada termokimia dan neraca entalpi pembakaran ada di Buku 69 yang memuat termokimia: diketahui dan ditanyakan ditulis lebih dulu, pakem proses isentropik adalah patokan ideal turbin dan kompresor diterapkan pada termokimia dan neraca entalpi pembakaran ada di Buku 69 baris demi baris disertai alasan tiap langkah, dan hasil akhirnya ditafsirkan kembali ke bunyi soal — tidak berhenti pada angka.</p>
-  <ul>
-    <li>Soal tiruan: kerjakan kembali contoh dengan data pada termokimia diganti; selesaikan sebelum membuka pembahasan.</li>
-    <li>Soal ubahan: tukar besaran yang ditanyakan pada termokimia dan neraca entalpi pembakaran ada di Buku 69, lalu tunjukkan langkah mana yang berubah karenanya.</li>
-    <li>Soal penalaran: periksa pengerjaan teman yang disediakan di subbab ini, temukan baris pertamanya yang keliru, dan perbaiki dengan alasan tertulis.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Di sini parameter penentu dan sensitivitasnya pada termokimia dan neraca entalpi pembakaran ada di Buku 69 dibatasi pada pokok judul subbab ini saja. Ruang subbab berikutnya ("Batas keabsahan dan kegagalan model termokimia dan neraca entalpi pembakaran ada di Buku 69") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Sebagai subbab pembuka, termokimia dan neraca entalpi pembakaran ada di Buku 69 meletakkan bekal bagi seluruh rangkaian parameter penentu dan sensitivitasnya pada termokimia dan neraca entalpi pembakaran ada di Buku 69. Ke depan, hasilnya diteruskan ke "Batas keabsahan dan kegagalan model termokimia dan neraca entalpi pembakaran ada di Buku 69", yang memakai pokok ini sebagai langkah awal pengerjaannya. Pada peta cabang Konversi Energi dan Termofluida, pokok ini bertumpu pada pakem eksergi mengukur bagian energi yang dapat menjadi kerja dan menjadi prasyarat membaca pakem lain dalam bab yang sama.</p>
-
+  <h4>Tujuan</h4><p>Memprediksi arah pergeseran mol reaksi pada T konstan berdasarkan nilai Δn.</p>
+  <h4>Poin bahasan</h4><p>Tiga kasus: Δn positif (tekanan tinggi menghambat produk), Δn negatif (tekanan tinggi mendukung produk), Δn = 0 (tidak bergantung pada tekanan).</p>
+  <h4>Definisi &amp; notasi</h4><p>P_eff = (P / N_tot)^Δn; rujukan Cengel et al. (2019).</p>
+  <h4>Rumus &amp; prosedur</h4><p>Langkah 1) hitung Δn gas, 2) ingat K_p tetap konstan pada T tetap, 3) geser reaksi ke sisi dengan jumlah mol gas lebih sedikit bila P dinaikkan.</p>
+  <h4>Contoh &amp; latihan</h4><p>Contoh: menaikkan tekanan dari 1 atm ke 10 atm pada disosiasi CO2 (2.000 K, Δn = +0,5) memotong disosiasi dari 1,58% menjadi 0,74%. Latihan: jelaskan efek penurunan tekanan pada reaksi N2 + 3 H2 ↔ 2 NH3 (Δn = −2).</p>
+  <h4>Batas Cakupan</h4><p>Tidak membahas sistem tekanan ekstrem berlian-landasan (GPa).</p>
+  <h4>Keterkaitan</h4><p>Melengkapi verifikasi kuantitatif dari Bab 4C.</p>
+  <h4>Kesalahan umum</h4><p>Mengira reaksi dengan Δn = 0 seperti water-gas shift dapat digeser komposisinya dengan menaikkan tekanan.</p>
   </details>
 
   <details>
-  <summary><h3>B. Batas keabsahan dan kegagalan model termokimia dan neraca entalpi pembakaran ada di Buku 69</h3></summary>
-
+  <summary><h3>B. Penambahan Gas Inert pada Tekanan Tetap vs Volume Tetap</h3></summary>
+  <p><strong>Catatan:</strong> Subbab 8B mengulas penambahan gas inert pada tekanan tetap vs volume tetap dalam kerangka pengaruh tekanan, volume, dan gas inert.</p>
   <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan termokimia dan neraca entalpi pembakaran ada di Buku 69 secara tepat dalam rangkaian parameter penentu dan sensitivitasnya pada termokimia dan neraca entalpi pembakaran ada di Buku 69. Keberhasilan subbab ini tampak ketika pembaca mengerjakan ulang pokok termokimia tanpa membuka contoh dan mampu menyebutkan syarat yang membuat pengerjaannya sah.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok batas keabsahan dalam parameter penentu dan sensitivitasnya pada termokimia dan neraca entalpi pembakaran ada di Buku 69</li>
-    <li>Pokok kegagalan model termokimia pada subbab ini</li>
-    <li>Pokok neraca entalpi pembakaran ada di Buku 69 pada subbab ini</li>
-    <li>Kerangka: Rankine rasio kerja balik jauh lebih baik dari Carnot uap; kerangka kerja terkait: proses isentropik adalah patokan ideal turbin dan kompresor</li>
-    <li>Fokus bahasan: pengertian dan kedudukan pokok ini dalam babnya</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Definisi kerja yang dipakai sejak subbab ini: termokimia dan neraca entalpi pembakaran ada di Buku 69 dipahami mengikuti pakem kelompok Termodinamika Teknik — Hukum I: neraca energi masuk-keluar-ubah simpanan. Istilah penyusunnya — termokimia; neraca entalpi pembakaran ada di Buku 69 — didefinisikan satu per satu sebelum dipakai, dan istilah yang mirip tetapi berlainan makna ditegaskan batasnya terhadap pokok tetangga di dalam parameter penentu dan sensitivitasnya pada termokimia dan neraca entalpi pembakaran ada di Buku 69. Notasi serta singkatan ditulis lengkap saat pertama kali muncul (nama besaran, simbol, dan satuannya bila ada), kemudian dipakai secara konsisten sampai akhir bab; lambang yang sama tidak dibiarkan bergeser arti antar subbab.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Prosedur pada termokimia dan neraca entalpi pembakaran ada di Buku 69 bertumpu pada pakem kelompok ini: proses isentropik adalah patokan ideal turbin dan kompresor. Setiap pemakaiannya ditulis sebagai urutan langkah yang dapat diperiksa ulang oleh pembaca lain.</p>
-  <ul>
-    <li>Tulis ulang soal termokimia dan neraca entalpi pembakaran ada di Buku 69 dengan kalimat sendiri: apa datanya, apa yang dicari.</li>
-    <li>Periksa syarat berlakunya pakem pada data tersebut dan tuliskan alasan pemilihan kaidahnya di tepi pengerjaan.</li>
-    <li>Kerjakan substitusi tahap demi tahap tanpa melompat baris, jaga konsistensi satuan dan tanda pada setiap baris.</li>
-    <li>Tutup dengan uji balik: cocokkan hasil terhadap taksiran awal dan terhadap bunyi pertanyaan semula.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Satu contoh penuh membuka subbab ini: dari situasi parameter penentu dan sensitivitasnya pada termokimia dan neraca entalpi pembakaran ada di Buku 69 diambil kasus yang memuat termokimia, lalu termokimia dan neraca entalpi pembakaran ada di Buku 69 dikerjakan mengikuti pakem entropi generasi selalu &amp;gt;= 0 pada sistem terisolasi sampai diperoleh hasil yang ditafsirkan maknanya dalam situasi tersebut.</p>
-  <ul>
-    <li>Latihan meniru: selesaikan kasus sejajar dengan mengganti data termokimia dari contoh, tanpa mengubah urutan langkahnya.</li>
-    <li>Latihan mengubah: susun ulang kasusnya sehingga termokimia dan neraca entalpi pembakaran ada di Buku 69 harus dimulai dari besaran yang berbeda, dan jelaskan penyesuaian langkahnya.</li>
-    <li>Latihan menilai: bandingkan dua pengerjaan yang sama-sama sampai ke jawaban; tentukan mana yang alasannya sah dan tulis dasar penilaiannya.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Subbab ini hanya membahas pokok pada judulnya dalam parameter penentu dan sensitivitasnya pada termokimia dan neraca entalpi pembakaran ada di Buku 69. Ruang subbab sebelumnya ("Pengertian termokimia dan neraca entalpi pembakaran ada di Buku 69 dan kedudukannya dalam bab ini") dan subbab berikutnya ("Salah tafsir yang lazim mengenai termokimia dan neraca entalpi pembakaran ada di Buku 69") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Pengertian termokimia dan neraca entalpi pembakaran ada di Buku 69 dan kedudukannya dalam bab ini" sebagai bekal masuk; tanpa bekal itu, termokimia dan neraca entalpi pembakaran ada di Buku 69 kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Salah tafsir yang lazim mengenai termokimia dan neraca entalpi pembakaran ada di Buku 69", yang memakai pokok ini sebagai langkah awal pengerjaannya. Dalam susunan cabang Konversi Energi dan Termofluida, subbab ini menempati simpul yang menghubungkan parameter penentu dan sensitivitasnya pada termokimia dan neraca entalpi pembakaran ada di Buku 69 dengan pakem sistem, lingkungan, dan batas: tiga kata kunci analisis; menguasainya membuat pakem-pakem tetangga dalam bab ini terbaca sebagai satu kesatuan.</p>
-
+  <h4>Tujuan</h4><p>Membedakan dua skenario injeksi gas mulia/N2 yang sering menjadi jebakan klasik.</p>
+  <h4>Poin bahasan</h4><p>Pada P konstan: volume membesar, N_tot membesar, sehingga P_i turun — bekerja seperti penurunan tekanan (menggeser ke sisi mol lebih banyak!). Pada V konstan: P_i tidak berubah sehingga komposisi setimbang tidak bergeser.</p>
+  <h4>Definisi &amp; notasi</h4><p>P_const: (P/N_tot)^Δn turun bila N_inert naik; V_const: [i] = n_i/V tetap; rujukan Moran et al. (2018).</p>
+  <h4>Rumus &amp; prosedur</h4><p>Langkah 1) pastikan apakah wadah bertekanan tetap atau kaku (V tetap), 2) jika P tetap hitung N_tot baru termasuk gas inert, 3) jika V tetap simpulkan tidak ada pergeseran.</p>
+  <h4>Contoh &amp; latihan</h4><p>Contoh: pada pembakaran udara (banyak N2 inert) bertekanan tetap 1 atm, penambahan N2 menaikkan N_tot sehingga memperbesar derajat disosiasi CO2 dibanding pembakaran oksigen murni pada suhu sama. Latihan: sebutkan efek menambah helium ke tangki kaku (V tetap) berisi CO2 setimbang.</p>
+  <h4>Batas Cakupan</h4><p>Tidak membahas perubahan suhu adiabatik akibat kapasitas panas gas inert (lihat Bab 11).</p>
+  <h4>Keterkaitan</h4><p>Menjelaskan secara tuntas peran komponen inert yang diperkenalkan di Bab 1D.</p>
+  <h4>Kesalahan umum</h4><p>Mengatakan penambahan gas inert tidak pernah memengaruhi kesetimbangan pada kondisi apa pun.</p>
   </details>
 
   <details>
-  <summary><h3>C. Salah tafsir yang lazim mengenai termokimia dan neraca entalpi pembakaran ada di Buku 69</h3></summary>
-
+  <summary><h3>C. Penambahan Salah Satu Pereaksi (Excess Air)</h3></summary>
+  <p><strong>Catatan:</strong> Subbab 8C mengulas penambahan salah satu pereaksi (excess air) dalam kerangka pengaruh tekanan, volume, dan gas inert.</p>
   <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan termokimia dan neraca entalpi pembakaran ada di Buku 69 secara tepat dalam rangkaian parameter penentu dan sensitivitasnya pada termokimia dan neraca entalpi pembakaran ada di Buku 69. Keberhasilan subbab ini tampak ketika pembaca mengerjakan ulang pokok termokimia tanpa membuka contoh dan mampu menyebutkan syarat yang membuat pengerjaannya sah.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok salah tafsir yang lazim mengenai termokimia dalam parameter penentu dan sensitivitasnya pada termokimia dan neraca entalpi pembakaran ada di Buku 69</li>
-    <li>Pokok neraca entalpi pembakaran ada di Buku 69 pada subbab ini</li>
-    <li>Kerangka: tabel uap membedakan cair jenuh, campuran, dan superheat; kerangka kerja terkait: eksergi mengukur bagian energi yang dapat menjadi kerja</li>
-    <li>Fokus bahasan: butir yang diteruskan dari pokok ini ke subbab berikutnya</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Definisi kerja yang dipakai sejak subbab ini: termokimia dan neraca entalpi pembakaran ada di Buku 69 dipahami mengikuti pakem kelompok Termodinamika Teknik — Hukum I: neraca energi masuk-keluar-ubah simpanan. Pembaca dikenalkan pada kosakata pokoknya — termokimia; neraca entalpi pembakaran ada di Buku 69 — beserta notasi penulisannya sebelum masuk ke pengerjaan. Bila satu lambang muncul dalam dua konteks di parameter penentu dan sensitivitasnya pada termokimia dan neraca entalpi pembakaran ada di Buku 69, perbedaannya ditandai secara eksplisit agar tidak terbawa keliru ke subbab berikutnya.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Prosedur pada termokimia dan neraca entalpi pembakaran ada di Buku 69 bertumpu pada pakem kelompok ini: entropi generasi selalu &amp;gt;= 0 pada sistem terisolasi. Setiap pemakaiannya ditulis sebagai urutan langkah yang dapat diperiksa ulang oleh pembaca lain.</p>
-  <ul>
-    <li>Tulis ulang soal termokimia dan neraca entalpi pembakaran ada di Buku 69 dengan kalimat sendiri: apa datanya, apa yang dicari.</li>
-    <li>Periksa syarat berlakunya pakem pada data tersebut dan tuliskan alasan pemilihan kaidahnya di tepi pengerjaan.</li>
-    <li>Kerjakan substitusi tahap demi tahap tanpa melompat baris, jaga konsistensi satuan dan tanda pada setiap baris.</li>
-    <li>Tutup dengan uji balik: cocokkan hasil terhadap taksiran awal dan terhadap bunyi pertanyaan semula.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Satu contoh penuh membuka subbab ini: dari situasi parameter penentu dan sensitivitasnya pada termokimia dan neraca entalpi pembakaran ada di Buku 69 diambil kasus yang memuat termokimia, lalu termokimia dan neraca entalpi pembakaran ada di Buku 69 dikerjakan mengikuti pakem proses isentropik adalah patokan ideal turbin dan kompresor sampai diperoleh hasil yang ditafsirkan maknanya dalam situasi tersebut.</p>
-  <ul>
-    <li>Latihan meniru: selesaikan kasus sejajar dengan mengganti data termokimia dari contoh, tanpa mengubah urutan langkahnya.</li>
-    <li>Latihan mengubah: susun ulang kasusnya sehingga termokimia dan neraca entalpi pembakaran ada di Buku 69 harus dimulai dari besaran yang berbeda, dan jelaskan penyesuaian langkahnya.</li>
-    <li>Latihan menilai: bandingkan dua pengerjaan yang sama-sama sampai ke jawaban; tentukan mana yang alasannya sah dan tulis dasar penilaiannya.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Di sini parameter penentu dan sensitivitasnya pada termokimia dan neraca entalpi pembakaran ada di Buku 69 dibatasi pada pokok judul subbab ini saja. Ruang subbab sebelumnya ("Batas keabsahan dan kegagalan model termokimia dan neraca entalpi pembakaran ada di Buku 69") dan subbab berikutnya ("Teknik pengukuran yang terkait dengan termokimia dan neraca entalpi pembakaran ada di Buku 69") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Batas keabsahan dan kegagalan model termokimia dan neraca entalpi pembakaran ada di Buku 69" sebagai bekal masuk; tanpa bekal itu, termokimia dan neraca entalpi pembakaran ada di Buku 69 kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Teknik pengukuran yang terkait dengan termokimia dan neraca entalpi pembakaran ada di Buku 69", yang memakai pokok ini sebagai langkah awal pengerjaannya. Dalam susunan cabang Konversi Energi dan Termofluida, subbab ini menempati simpul yang menghubungkan parameter penentu dan sensitivitasnya pada termokimia dan neraca entalpi pembakaran ada di Buku 69 dengan pakem tabel uap membedakan cair jenuh, campuran, dan superheat; menguasainya membuat pakem-pakem tetangga dalam bab ini terbaca sebagai satu kesatuan.</p>
-
-  <h4>Kesalahan umum</h4>
-  <p>Pada termokimia dan neraca entalpi pembakaran ada di Buku 69, kekeliruan khas pembaca adalah tertukar antara termokimia dan neraca entalpi pembakaran ada di Buku 69, serta lalai menuliskan satuan atau tanda pada hasil antara. Karena itu subbab ini meletakkan dua pengerjaan berdampingan — yang keliru dan yang benar — dan meminta pembaca menemukan baris pertama yang menyimpang sebelum membaca perbaikannya.</p>
-
+  <h4>Tujuan</h4><p>Menunjukkan bagaimana udara berlebih (excess air) menekan pembentukan CO akibat disosiasi.</p>
+  <h4>Poin bahasan</h4><p>Kehadiran O2 berlebih di sisi produk disosiasi CO2 ↔ CO + 0,5 O2 menggeser kesetimbangan kembali ke kiri membentuk CO2.</p>
+  <h4>Definisi &amp; notasi</h4><p>N_O2,eq = N_O2,excess + 0,5α; rujukan Borgnakke &amp; Sonntag (2019).</p>
+  <h4>Rumus &amp; prosedur</h4><p>Langkah 1) masukkan mol O2 berlebih ke baris I tabel ICE, 2) perhatikan bahwa mol O2 tidak lagi nol di awal disosiasi, 3) hitung ulang α yang jauh lebih kecil.</p>
+  <h4>Contoh &amp; latihan</h4><p>Contoh: sedikit oksigen berlebih pada ruang bakar boiler tidak hanya mencegah pembakaran tak sempurna fisik, tetapi juga secara termodinamika menekan disosiasi CO2 menjadi CO beracun. Latihan: jelaskan efek penambahan H2 berlebih pada reaksi H2O ↔ H2 + 0,5 O2.</p>
+  <h4>Batas Cakupan</h4><p>Tidak membahas optimasi rasio udara-bahan bakar mesin injeksi modern.</p>
+  <h4>Keterkaitan</h4><p>Menjembatani teori kesetimbangan menuju praktik pembakaran Bab 11–12.</p>
+  <h4>Kesalahan umum</h4><p>Mengabaikan efek pengenceran N2 yang ikut terbawa bersama udara berlebih.</p>
   </details>
 
   <details>
-  <summary><h3>D. Teknik pengukuran yang terkait dengan termokimia dan neraca entalpi pembakaran ada di Buku 69</h3></summary>
-
+  <summary><h3>D. Komparasi Kuantitatif: Tekanan vs Suhu terhadap Disosiasi</h3></summary>
+  <p><strong>Catatan:</strong> Subbab 8D mengulas komparasi kuantitatif: tekanan vs suhu terhadap disosiasi dalam kerangka pengaruh tekanan, volume, dan gas inert.</p>
   <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan termokimia dan neraca entalpi pembakaran ada di Buku 69 secara tepat dalam rangkaian parameter penentu dan sensitivitasnya pada termokimia dan neraca entalpi pembakaran ada di Buku 69. Keberhasilan subbab ini tampak ketika pembaca mengerjakan ulang pokok termokimia tanpa membuka contoh dan mampu menyebutkan syarat yang membuat pengerjaannya sah.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok teknik pengukuran yang terkait dengan termokimia dalam parameter penentu dan sensitivitasnya pada termokimia dan neraca entalpi pembakaran ada di Buku 69</li>
-    <li>Pokok neraca entalpi pembakaran ada di Buku 69 pada subbab ini</li>
-    <li>Kerangka: eksergi mengukur bagian energi yang dapat menjadi kerja; kerangka kerja terkait: tabel uap membedakan cair jenuh, campuran, dan superheat</li>
-    <li>Fokus bahasan: penerapannya pada contoh dalam bab yang sama</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Definisi kerja yang dipakai sejak subbab ini: termokimia dan neraca entalpi pembakaran ada di Buku 69 dipahami mengikuti pakem kelompok Termodinamika Teknik — Hukum I: neraca energi masuk-keluar-ubah simpanan. Unsur istilah yang menyusunnya (termokimia; neraca entalpi pembakaran ada di Buku 69) diurai lebih dulu, sebab kekeliruan pada parameter penentu dan sensitivitasnya pada termokimia dan neraca entalpi pembakaran ada di Buku 69 umumnya berawal dari istilah yang tertukar. Setiap lambang diperkenalkan bersama nama besaran dan satuannya, lalu dipertahankan maknanya sampai bab berakhir.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Prosedur pada termokimia dan neraca entalpi pembakaran ada di Buku 69 bertumpu pada pakem kelompok ini: tabel uap membedakan cair jenuh, campuran, dan superheat. Setiap pemakaiannya ditulis sebagai urutan langkah yang dapat diperiksa ulang oleh pembaca lain.</p>
-  <ul>
-    <li>Tulis ulang soal termokimia dan neraca entalpi pembakaran ada di Buku 69 dengan kalimat sendiri: apa datanya, apa yang dicari.</li>
-    <li>Periksa syarat berlakunya pakem pada data tersebut dan tuliskan alasan pemilihan kaidahnya di tepi pengerjaan.</li>
-    <li>Kerjakan substitusi tahap demi tahap tanpa melompat baris, jaga konsistensi satuan dan tanda pada setiap baris.</li>
-    <li>Tutup dengan uji balik: cocokkan hasil terhadap taksiran awal dan terhadap bunyi pertanyaan semula.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Satu contoh penuh membuka subbab ini: dari situasi parameter penentu dan sensitivitasnya pada termokimia dan neraca entalpi pembakaran ada di Buku 69 diambil kasus yang memuat termokimia, lalu termokimia dan neraca entalpi pembakaran ada di Buku 69 dikerjakan mengikuti pakem Rankine rasio kerja balik jauh lebih baik dari Carnot uap sampai diperoleh hasil yang ditafsirkan maknanya dalam situasi tersebut.</p>
-  <ul>
-    <li>Latihan meniru: selesaikan kasus sejajar dengan mengganti data termokimia dari contoh, tanpa mengubah urutan langkahnya.</li>
-    <li>Latihan mengubah: susun ulang kasusnya sehingga termokimia dan neraca entalpi pembakaran ada di Buku 69 harus dimulai dari besaran yang berbeda, dan jelaskan penyesuaian langkahnya.</li>
-    <li>Latihan menilai: bandingkan dua pengerjaan yang sama-sama sampai ke jawaban; tentukan mana yang alasannya sah dan tulis dasar penilaiannya.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Ruang lingkup subbab ini ialah pokok judulnya di dalam parameter penentu dan sensitivitasnya pada termokimia dan neraca entalpi pembakaran ada di Buku 69. Ruang subbab sebelumnya ("Salah tafsir yang lazim mengenai termokimia dan neraca entalpi pembakaran ada di Buku 69") dan subbab berikutnya ("Sintesis sementara mengenai termokimia dan neraca entalpi pembakaran ada di Buku 69") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Salah tafsir yang lazim mengenai termokimia dan neraca entalpi pembakaran ada di Buku 69" sebagai bekal masuk; tanpa bekal itu, termokimia dan neraca entalpi pembakaran ada di Buku 69 kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Sintesis sementara mengenai termokimia dan neraca entalpi pembakaran ada di Buku 69", yang memakai pokok ini sebagai langkah awal pengerjaannya. Dalam susunan cabang Konversi Energi dan Termofluida, subbab ini menempati simpul yang menghubungkan parameter penentu dan sensitivitasnya pada termokimia dan neraca entalpi pembakaran ada di Buku 69 dengan pakem sistem, lingkungan, dan batas: tiga kata kunci analisis; menguasainya membuat pakem-pakem tetangga dalam bab ini terbaca sebagai satu kesatuan.</p>
-
-  <h4>Kesalahan umum</h4>
-  <p>Pada termokimia dan neraca entalpi pembakaran ada di Buku 69, kekeliruan khas pembaca adalah tertukar antara termokimia dan neraca entalpi pembakaran ada di Buku 69, serta lalai menuliskan satuan atau tanda pada hasil antara. Karena itu subbab ini meletakkan dua pengerjaan berdampingan — yang keliru dan yang benar — dan meminta pembaca menemukan baris pertama yang menyimpang sebelum membaca perbaikannya.</p>
-
+  <h4>Tujuan</h4><p>Membandingkan sensitivitas α terhadap perubahan tekanan 10× dibanding kenaikan suhu 500 K.</p>
+  <h4>Poin bahasan</h4><p>Efek eksponensial suhu (van &#x27;t Hoff) jauh lebih dominan dibanding efek pangkat pecahan tekanan.</p>
+  <h4>Definisi &amp; notasi</h4><p>Sensitivitas T (eksponensial) vs P (aljabar berpangkat Δn); rujukan Cengel et al. (2019).</p>
+  <h4>Rumus &amp; prosedur</h4><p>Langkah 1) susun tabel kecil 2×2 variasi T (2.000/2.500 K) dan P (1/10 atm), 2) bandingkan lonjakan nilai α.</p>
+  <h4>Contoh &amp; latihan</h4><p>Contoh: pada CO2, menaikkan P sebesar 10× menurunkan α dari 1,58% ke 0,74% (selisih −0,84%), sedangkan menaikkan T hanya 25% (2.000→2.500 K) melonjakkan α dari 1,58% ke 14,24% (+12,66%!). Latihan: tarik kesimpulan desain bagi insinyur turbin gas.</p>
+  <h4>Batas Cakupan</h4><p>Tidak membahas perhitungan sensitivitas turunan parsial penuh.</p>
+  <h4>Keterkaitan</h4><p>Menyatukan Bab 7 dan Bab 8 dalam satu perspektif rekayasa.</p>
+  <h4>Kesalahan umum</h4><p>Berupaya menghilangkan disosiasi suhu sangat tinggi semata dengan menaikkan tekanan ruang bakar sedikit.</p>
   </details>
 
   <details>
-  <summary><h3>E. Sintesis sementara mengenai termokimia dan neraca entalpi pembakaran ada di Buku 69</h3></summary>
-
+  <summary><h3>E. Ringkasan Asas Le Chatelier dalam Persamaan Aljabar</h3></summary>
+  <p><strong>Catatan:</strong> Subbab 8E mengulas ringkasan asas le chatelier dalam persamaan aljabar dalam kerangka pengaruh tekanan, volume, dan gas inert.</p>
   <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan termokimia dan neraca entalpi pembakaran ada di Buku 69 secara tepat dalam rangkaian parameter penentu dan sensitivitasnya pada termokimia dan neraca entalpi pembakaran ada di Buku 69. Keberhasilan subbab ini tampak ketika pembaca mengerjakan ulang pokok termokimia tanpa membuka contoh dan mampu menyebutkan syarat yang membuat pengerjaannya sah.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok sintesis sementara mengenai termokimia dalam parameter penentu dan sensitivitasnya pada termokimia dan neraca entalpi pembakaran ada di Buku 69</li>
-    <li>Pokok neraca entalpi pembakaran ada di Buku 69 pada subbab ini</li>
-    <li>Kerangka: sistem, lingkungan, dan batas: tiga kata kunci analisis; dimensi hitung terkait: Rankine rasio kerja balik jauh lebih baik dari Carnot uap</li>
-    <li>Fokus bahasan: cara memeriksa kebenaran hasil pada pokok ini</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Definisi kerja yang dipakai sejak subbab ini: termokimia dan neraca entalpi pembakaran ada di Buku 69 dipahami mengikuti pakem kelompok Termodinamika Teknik — Hukum I: neraca energi masuk-keluar-ubah simpanan. Istilah penyusunnya — termokimia; neraca entalpi pembakaran ada di Buku 69 — didefinisikan satu per satu sebelum dipakai, dan istilah yang mirip tetapi berlainan makna ditegaskan batasnya terhadap pokok tetangga di dalam parameter penentu dan sensitivitasnya pada termokimia dan neraca entalpi pembakaran ada di Buku 69. Notasi serta singkatan ditulis lengkap saat pertama kali muncul (nama besaran, simbol, dan satuannya bila ada), kemudian dipakai secara konsisten sampai akhir bab; lambang yang sama tidak dibiarkan bergeser arti antar subbab.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Prosedur pada termokimia dan neraca entalpi pembakaran ada di Buku 69 bertumpu pada pakem kelompok ini: tabel uap membedakan cair jenuh, campuran, dan superheat. Setiap pemakaiannya ditulis sebagai urutan langkah yang dapat diperiksa ulang oleh pembaca lain.</p>
-  <ul>
-    <li>Tulis ulang soal termokimia dan neraca entalpi pembakaran ada di Buku 69 dengan kalimat sendiri: apa datanya, apa yang dicari.</li>
-    <li>Periksa syarat berlakunya pakem pada data tersebut dan tuliskan alasan pemilihan kaidahnya di tepi pengerjaan.</li>
-    <li>Kerjakan substitusi tahap demi tahap tanpa melompat baris, jaga konsistensi satuan dan tanda pada setiap baris.</li>
-    <li>Tutup dengan uji balik: cocokkan hasil terhadap taksiran awal dan terhadap bunyi pertanyaan semula.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Satu contoh penuh membuka subbab ini: dari situasi parameter penentu dan sensitivitasnya pada termokimia dan neraca entalpi pembakaran ada di Buku 69 diambil kasus yang memuat termokimia, lalu termokimia dan neraca entalpi pembakaran ada di Buku 69 dikerjakan mengikuti pakem proses isentropik adalah patokan ideal turbin dan kompresor sampai diperoleh hasil yang ditafsirkan maknanya dalam situasi tersebut.</p>
-  <ul>
-    <li>Latihan meniru: selesaikan kasus sejajar dengan mengganti data termokimia dari contoh, tanpa mengubah urutan langkahnya.</li>
-    <li>Latihan mengubah: susun ulang kasusnya sehingga termokimia dan neraca entalpi pembakaran ada di Buku 69 harus dimulai dari besaran yang berbeda, dan jelaskan penyesuaian langkahnya.</li>
-    <li>Latihan menilai: bandingkan dua pengerjaan yang sama-sama sampai ke jawaban; tentukan mana yang alasannya sah dan tulis dasar penilaiannya.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Di sini parameter penentu dan sensitivitasnya pada termokimia dan neraca entalpi pembakaran ada di Buku 69 dibatasi pada pokok judul subbab ini saja. Ruang subbab sebelumnya ("Teknik pengukuran yang terkait dengan termokimia dan neraca entalpi pembakaran ada di Buku 69") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Teknik pengukuran yang terkait dengan termokimia dan neraca entalpi pembakaran ada di Buku 69" sebagai bekal masuk; tanpa bekal itu, termokimia dan neraca entalpi pembakaran ada di Buku 69 kehilangan titik berangkatnya. Sebagai subbab penutup bab, pokok ini merangkum bekal parameter penentu dan sensitivitasnya pada termokimia dan neraca entalpi pembakaran ada di Buku 69 untuk dipakai pada bab berikutnya, "Model teoretis untuk reaksi homogen dan heterogen pengantar". Dalam susunan cabang Konversi Energi dan Termofluida, subbab ini menempati simpul yang menghubungkan parameter penentu dan sensitivitasnya pada termokimia dan neraca entalpi pembakaran ada di Buku 69 dengan pakem entropi generasi selalu &amp;gt;= 0 pada sistem terisolasi; menguasainya membuat pakem-pakem tetangga dalam bab ini terbaca sebagai satu kesatuan.</p>
-
+  <h4>Tujuan</h4><p>Menerjemahkan prinsip kualitatif Le Chatelier menjadi aturan matematis yang bebas keraguan.</p>
+  <h4>Poin bahasan</h4><p>Setiap gangguan (T, P, komposisi) selalu direspons sistem untuk menjaga kesamaan sisi kiri (K_p(T)) dan sisi kanan (rasio mol × (P/N_tot)^Δn).</p>
+  <h4>Definisi &amp; notasi</h4><p>K_p(T) = Q_p(N_i, P, N_tot); rujukan Moran et al. (2018).</p>
+  <h4>Rumus &amp; prosedur</h4><p>Langkah 1) evaluasi apakah gangguan mengubah sisi kiri (hanya T!) atau sisi kanan (P, N_inert, N_i), 2) geser komposisi agar persamaan kembali seimbang.</p>
+  <h4>Contoh &amp; latihan</h4><p>Contoh: tidak seperti tekanan dan inert, perubahan suhu selalu memaksa penyesuaian kedua sisi sekaligus karena nilai K_p(T) ikut berganti. Latihan: uji aturan tersebut pada kasus ekstraksi produk uap dari reaktor.</p>
+  <h4>Batas Cakupan</h4><p>Tidak membahas aturan Le Chatelier pada kesetimbangan fase larutan.</p>
+  <h4>Keterkaitan</h4><p>Menutup Bab 8 dan menyiapkan studi aplikasi pembakaran Bab 9–11.</p>
+  <h4>Kesalahan umum</h4><p>Memakai asas Le Chatelier secara verbal tanpa memeriksa apakah Δn bernilai nol atau tidak.</p>
   </details>
 
 </details>
 
 <details>
-<summary><h2>Bab 9: Model teoretis untuk reaksi homogen dan heterogen pengantar</h2></summary>
+<summary><h2>Bab 9: Aplikasi Pembakaran: Disosiasi pada Suhu Nyala Adiabatik</h2></summary>
 
-<p><em>Konteks bab:</em> Bab ini berada dalam buku "Kesetimbangan dan Reaksi Kimia Pengantar" (Bidang Teknik Mesin, cabang Konversi Energi dan Termofluida, kelompok Termodinamika Teknik). Isi bab bergerak melalui batas keabsahan dan kegagalan model reaksi homogen dan heterogen pengantar; Pertanyaan terbuka terkait reaksi homogen dan heterogen pengantar; Sejarah singkat pemahaman tentang reaksi homogen dan heterogen pengantar; Teknik pengukuran yang terkait dengan reaksi homogen dan heterogen pengantar. Uraian lengkapnya mengikuti Batas Cakupan buku yang tertulis pada awal berkas, dengan model teoretis untuk reaksi homogen dan heterogen pengantar sebagai benang merah bahasannya.</p>
+<p><strong>Catatan:</strong> Bab ini menjelaskan mengapa suhu nyala adiabatik aktual di ruang bakar selalu lebih rendah dari perhitungan pembakaran sempurna tanpa disosiasi.</p>
 
   <details>
-  <summary><h3>A. Batas keabsahan dan kegagalan model reaksi homogen dan heterogen pengantar</h3></summary>
-
+  <summary><h3>A. Mengapa Suhu Nyala Aktual Lebih Rendah dari Nilai Teoretis</h3></summary>
+  <p><strong>Catatan:</strong> Subbab 9A mengulas mengapa suhu nyala aktual lebih rendah dari nilai teoretis dalam kerangka aplikasi pembakaran: disosiasi pada suhu nyala adiabatik.</p>
   <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan reaksi homogen dan heterogen pengantar secara tepat dalam rangkaian model teoretis untuk reaksi homogen dan heterogen pengantar. Pembaca dinyatakan tuntas bila sanggup memeriksa kewajaran hasil reaksi homogen dan menunjukkan letak kekeliruan pada pengerjaan yang sengaja dibuat menyimpang.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok batas keabsahan dalam model teoretis untuk reaksi homogen dan heterogen pengantar</li>
-    <li>Pokok kegagalan model reaksi homogen pada subbab ini</li>
-    <li>Pokok heterogen pengantar pada subbab ini</li>
-    <li>Kerangka: proses isentropik adalah patokan ideal turbin dan kompresor; dimensi hitung terkait: sistem, lingkungan, dan batas: tiga kata kunci analisis</li>
-    <li>Fokus bahasan: butir yang diteruskan dari pokok ini ke subbab berikutnya</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Pengertian pokok yang dikunci di subbab ini ialah reaksi homogen dan heterogen pengantar, dibaca persis dalam pakem kelompok Termodinamika Teknik: tabel uap membedakan cair jenuh, campuran, dan superheat. Unsur istilah yang menyusunnya (reaksi homogen; heterogen pengantar) diurai lebih dulu, sebab kekeliruan pada model teoretis untuk reaksi homogen dan heterogen pengantar umumnya berawal dari istilah yang tertukar. Setiap lambang diperkenalkan bersama nama besaran dan satuannya, lalu dipertahankan maknanya sampai bab berakhir.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Rumus tumpuan subbab ini adalah pakem kelompok berikut: eksergi mengukur bagian energi yang dapat menjadi kerja. Hubungan itu dipakai hanya setelah syarat pada data terpenuhi, bukan dihafal lepas dari konteks reaksi homogen dan heterogen pengantar.</p>
-  <ul>
-    <li>Catat besaran yang diketahui dan yang ditanyakan pada reaksi homogen dan heterogen pengantar, lengkap dengan satuan dan tandanya.</li>
-    <li>Tentukan kaidah dari pakem di atas yang syaratnya cocok dengan data; bila syaratnya tidak terpenuhi, kembali ke definisi pada label sebelumnya.</li>
-    <li>Ganti nilai ke dalam rumus selangkah demi selangkah — satu baris untuk satu operasi — supaya titik kekeliruan mudah dilacak.</li>
-    <li>Periksa hasil dengan taksiran kasar dan dengan memasukkannya kembali ke hubungan awal; hasil baru diterima bila kedua pemeriksaan itu lolos.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Contoh yang dikerjakan sampai tuntas memakai sebuah soal terstruktur tentang model teoretis untuk reaksi homogen dan heterogen pengantar yang memuat reaksi homogen: diketahui dan ditanyakan ditulis lebih dulu, pakem proses isentropik adalah patokan ideal turbin dan kompresor diterapkan pada reaksi homogen dan heterogen pengantar baris demi baris disertai alasan tiap langkah, dan hasil akhirnya ditafsirkan kembali ke bunyi soal — tidak berhenti pada angka.</p>
-  <ul>
-    <li>Soal tiruan: kerjakan kembali contoh dengan data pada reaksi homogen diganti; selesaikan sebelum membuka pembahasan.</li>
-    <li>Soal ubahan: tukar besaran yang ditanyakan pada reaksi homogen dan heterogen pengantar, lalu tunjukkan langkah mana yang berubah karenanya.</li>
-    <li>Soal penalaran: periksa pengerjaan teman yang disediakan di subbab ini, temukan baris pertamanya yang keliru, dan perbaiki dengan alasan tertulis.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Subbab ini hanya membahas pokok pada judulnya dalam model teoretis untuk reaksi homogen dan heterogen pengantar. Ruang subbab berikutnya ("Pertanyaan terbuka terkait reaksi homogen dan heterogen pengantar") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Sebagai subbab pembuka, reaksi homogen dan heterogen pengantar meletakkan bekal bagi seluruh rangkaian model teoretis untuk reaksi homogen dan heterogen pengantar. Ke depan, hasilnya diteruskan ke "Pertanyaan terbuka terkait reaksi homogen dan heterogen pengantar", yang memakai pokok ini sebagai langkah awal pengerjaannya. Pada peta cabang Konversi Energi dan Termofluida, pokok ini bertumpu pada pakem Hukum I: neraca energi masuk-keluar-ubah simpanan dan menjadi prasyarat membaca pakem lain dalam bab yang sama.</p>
-
+  <h4>Tujuan</h4><p>Menjelaskan mekanisme penyerapan kalor oleh reaksi disosiasi endotermik di suhu tinggi.</p>
+  <h4>Poin bahasan</h4><p>Energi pembakaran sebagian terpakai memutus ikatan CO2 → CO + 0,5 O2 dan H2O → H2 + 0,5 O2; akibatnya energi termal untuk menaikkan suhu gas berkurang.</p>
+  <h4>Definisi &amp; notasi</h4><p>Q_hilang_disosiasi ≈ α · ΔH_disosiasi; rujukan Cengel et al. (2019).</p>
+  <h4>Rumus &amp; prosedur</h4><p>Langkah 1) hitung suhu nyala ideal tanpa disosiasi (referensi Buku 69), 2) ketahui bahwa pada T di atas 1.800–2.000 K disosiasi mulai memakan kalor, 3) estimasi penurunan suhu nyala.</p>
+  <h4>Contoh &amp; latihan</h4><p>Contoh: pada disosiasi CO2 sebesar 14,24% (2.500 K), energi yang terserap untuk mengurai 1 kmol CO2 sekitar 0,1424 × 283.000 = 40.300 kJ/kmol! Latihan: sebutkan dampak suhu nyala lebih rendah terhadap efisiensi termal turbin gas.</p>
+  <h4>Batas Cakupan</h4><p>Tidak mengulang neraca entalpi pembakaran dasar dari Buku 69.</p>
+  <h4>Keterkaitan</h4><p>Menghubungkan Bab 6–7 dengan topik pembakaran suhu tinggi.</p>
+  <h4>Kesalahan umum</h4><p>Menganggap seluruh energi bahan bakar keluar sebagai panas sensibel pada suhu 3.000 K tanpa memperhitungkan disosiasi.</p>
   </details>
 
   <details>
-  <summary><h3>B. Pertanyaan terbuka terkait reaksi homogen dan heterogen pengantar</h3></summary>
-
+  <summary><h3>B. Konsep Iterasi Kopel Energi dan Kesetimbangan Kimia</h3></summary>
+  <p><strong>Catatan:</strong> Subbab 9B mengulas konsep iterasi kopel energi dan kesetimbangan kimia dalam kerangka aplikasi pembakaran: disosiasi pada suhu nyala adiabatik.</p>
   <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan reaksi homogen dan heterogen pengantar secara tepat dalam rangkaian model teoretis untuk reaksi homogen dan heterogen pengantar. Pada akhir subbab, pembaca sanggup membedakan reaksi homogen dari heterogen pengantar dan memilih pendekatan yang tepat untuk masing-masing di dalam model teoretis untuk reaksi homogen dan heterogen pengantar.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok pertanyaan terbuka terkait reaksi homogen dalam model teoretis untuk reaksi homogen dan heterogen pengantar</li>
-    <li>Pokok heterogen pengantar pada subbab ini</li>
-    <li>Kerangka: entropi generasi selalu &gt;= 0 pada sistem terisolasi; dimensi hitung terkait: Hukum I: neraca energi masuk-keluar-ubah simpanan</li>
-    <li>Fokus bahasan: kesalahan tafsir yang paling sering muncul pada pokok ini</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Subbab ini membuka dengan menegaskan arti reaksi homogen dan heterogen pengantar sebagaimana dirumuskan pakem kelompok Termodinamika Teknik: proses isentropik adalah patokan ideal turbin dan kompresor. Unsur istilah yang menyusunnya (reaksi homogen; heterogen pengantar) diurai lebih dulu, sebab kekeliruan pada model teoretis untuk reaksi homogen dan heterogen pengantar umumnya berawal dari istilah yang tertukar. Setiap lambang diperkenalkan bersama nama besaran dan satuannya, lalu dipertahankan maknanya sampai bab berakhir.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Kaidah hitung yang mengatur reaksi homogen dan heterogen pengantar diringkas oleh pakem kelompok berikut: Hukum I: neraca energi masuk-keluar-ubah simpanan. Subbab ini menurunkan kaidah itu dari definisi, lalu memakainya dalam prosedur baku berikut.</p>
-  <ul>
-    <li>Berangkat dari definisi reaksi homogen dan heterogen pengantar pada label sebelumnya, tuliskan hubungan yang menghubungkan besaran diketahui dengan yang ditanyakan.</li>
-    <li>Susun data ke bentuk yang diminta kaidah (samakan satuan, rapikan tanda, kelompokkan suku sejenis bila ada).</li>
-    <li>Jalankan prosedur baris demi baris; di setiap pergantian baris, sebutkan kaidah yang dipakai agar pengerjaan dapat diaudit.</li>
-    <li>Nilai hasil dengan dua cara: taksiran kewajaran dan pengerjaan balik dari jawaban menuju data awal.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Contoh terpandu pada subbab ini menuntaskan satu kasus reaksi homogen dari awal sampai akhir: rumusan soal, penerapan pakem entropi generasi selalu &amp;gt;= 0 pada sistem terisolasi pada reaksi homogen dan heterogen pengantar, sampai penafsiran hasil — setiap baris hitungan diberi keterangan kaidah yang sedang dipakai.</p>
-  <ul>
-    <li>Kerjakan soal dengan pola contoh tetapi data reaksi homogen yang baru; kunci hanya memuat hasil akhir, jadi langkah harus ditulis lengkap.</li>
-    <li>Buat satu soal setara tentang reaksi homogen dan heterogen pengantar dari konteks bab ini, tukarkan dengan pembaca lain, dan nilai pengerjaannya memakai daftar periksa subbab ini.</li>
-    <li>Tutup subbab dengan satu soal campuran yang memadukan subbab ini dengan subbab sebelumnya dalam bab yang sama.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Subbab ini hanya membahas pokok pada judulnya dalam model teoretis untuk reaksi homogen dan heterogen pengantar. Ruang subbab sebelumnya ("Batas keabsahan dan kegagalan model reaksi homogen dan heterogen pengantar") dan subbab berikutnya ("Sejarah singkat pemahaman tentang reaksi homogen dan heterogen pengantar") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Batas keabsahan dan kegagalan model reaksi homogen dan heterogen pengantar" sebagai bekal masuk; tanpa bekal itu, reaksi homogen dan heterogen pengantar kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Sejarah singkat pemahaman tentang reaksi homogen dan heterogen pengantar", yang memakai pokok ini sebagai langkah awal pengerjaannya. Kedudukan subbab ini pada cabang Konversi Energi dan Termofluida ditopang oleh pakem sistem, lingkungan, dan batas: tiga kata kunci analisis; dari simpul itulah jalur belajar diteruskan ke pokok lain yang memakai hasil reaksi homogen dan heterogen pengantar sebagai bahan mentahnya.</p>
-
+  <h4>Tujuan</h4><p>Menjelaskan alur iterasi untuk menemukan suhu nyala adiabatik dengan disosiasi.</p>
+  <h4>Poin bahasan</h4><p>Ketergantungan melingkar: suhu T menentukan K_p(T) → K_p menentukan komposisi α → komposisi α menentukan H_produk(T) → H_produk harus sama dengan H_reaktan.</p>
+  <h4>Definisi &amp; notasi</h4><p>H_produk(T, α) = H_reaktan(T_in); rujukan Moran et al. (2018).</p>
+  <h4>Rumus &amp; prosedur</h4><p>Langkah 1) tebak suhu nyala T (lebih rendah dari T_ideal tanpa disosiasi), 2) cari K_p(T) dan hitung α, 3) hitung entalpi produk H_produk dan cek kecocokan dengan H_reaktan.</p>
+  <h4>Contoh &amp; latihan</h4><p>Contoh: jika H_produk hasil tebakan masih lebih tinggi dari H_reaktan, turunkan tebakan T dan ulangi hingga selisih energi mendekati nol. Latihan: urutkan 4 langkah iterasi tersebut dalam sebuah diagram alir singkat.</p>
+  <h4>Batas Cakupan</h4><p>Tidak membahas algoritma solver NASA-CEA multi-spesies penuh.</p>
+  <h4>Keterkaitan</h4><p>Memadukan Hukum I (Buku 69) dengan Kesetimbangan Kimia (Buku 71).</p>
+  <h4>Kesalahan umum</h4><p>Menggunakan nilai K_p pada suhu awal T_ideal tanpa memperbarui K_p ketika tebakan suhu T diturunkan.</p>
   </details>
 
   <details>
-  <summary><h3>C. Sejarah singkat pemahaman tentang reaksi homogen dan heterogen pengantar</h3></summary>
-
+  <summary><h3>C. Dampak Disosiasi terhadap Pembentukan CO dan O2 Sisa</h3></summary>
+  <p><strong>Catatan:</strong> Subbab 9C mengulas dampak disosiasi terhadap pembentukan co dan o2 sisa dalam kerangka aplikasi pembakaran: disosiasi pada suhu nyala adiabatik.</p>
   <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan reaksi homogen dan heterogen pengantar secara tepat dalam rangkaian model teoretis untuk reaksi homogen dan heterogen pengantar. Pada akhir subbab, pembaca sanggup membedakan reaksi homogen dari heterogen pengantar dan memilih pendekatan yang tepat untuk masing-masing di dalam model teoretis untuk reaksi homogen dan heterogen pengantar.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok sejarah singkat pemahaman tentang reaksi homogen dalam model teoretis untuk reaksi homogen dan heterogen pengantar</li>
-    <li>Pokok heterogen pengantar pada subbab ini</li>
-    <li>Kerangka: sistem, lingkungan, dan batas: tiga kata kunci analisis; kerangka kerja terkait: eksergi mengukur bagian energi yang dapat menjadi kerja</li>
-    <li>Fokus bahasan: besaran penentu hasil pada pokok ini</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Definisi kerja yang dipakai sejak subbab ini: reaksi homogen dan heterogen pengantar dipahami mengikuti pakem kelompok Termodinamika Teknik — sistem, lingkungan, dan batas: tiga kata kunci analisis. Unsur istilah yang menyusunnya (reaksi homogen; heterogen pengantar) diurai lebih dulu, sebab kekeliruan pada model teoretis untuk reaksi homogen dan heterogen pengantar umumnya berawal dari istilah yang tertukar. Setiap lambang diperkenalkan bersama nama besaran dan satuannya, lalu dipertahankan maknanya sampai bab berakhir.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Prosedur pada reaksi homogen dan heterogen pengantar bertumpu pada pakem kelompok ini: proses isentropik adalah patokan ideal turbin dan kompresor. Setiap pemakaiannya ditulis sebagai urutan langkah yang dapat diperiksa ulang oleh pembaca lain.</p>
-  <ul>
-    <li>Tulis ulang soal reaksi homogen dan heterogen pengantar dengan kalimat sendiri: apa datanya, apa yang dicari.</li>
-    <li>Periksa syarat berlakunya pakem pada data tersebut dan tuliskan alasan pemilihan kaidahnya di tepi pengerjaan.</li>
-    <li>Kerjakan substitusi tahap demi tahap tanpa melompat baris, jaga konsistensi satuan dan tanda pada setiap baris.</li>
-    <li>Tutup dengan uji balik: cocokkan hasil terhadap taksiran awal dan terhadap bunyi pertanyaan semula.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Satu contoh penuh membuka subbab ini: dari situasi model teoretis untuk reaksi homogen dan heterogen pengantar diambil kasus yang memuat reaksi homogen, lalu reaksi homogen dan heterogen pengantar dikerjakan mengikuti pakem Hukum I: neraca energi masuk-keluar-ubah simpanan sampai diperoleh hasil yang ditafsirkan maknanya dalam situasi tersebut.</p>
-  <ul>
-    <li>Latihan meniru: selesaikan kasus sejajar dengan mengganti data reaksi homogen dari contoh, tanpa mengubah urutan langkahnya.</li>
-    <li>Latihan mengubah: susun ulang kasusnya sehingga reaksi homogen dan heterogen pengantar harus dimulai dari besaran yang berbeda, dan jelaskan penyesuaian langkahnya.</li>
-    <li>Latihan menilai: bandingkan dua pengerjaan yang sama-sama sampai ke jawaban; tentukan mana yang alasannya sah dan tulis dasar penilaiannya.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Subbab ini hanya membahas pokok pada judulnya dalam model teoretis untuk reaksi homogen dan heterogen pengantar. Ruang subbab sebelumnya ("Pertanyaan terbuka terkait reaksi homogen dan heterogen pengantar") dan subbab berikutnya ("Teknik pengukuran yang terkait dengan reaksi homogen dan heterogen pengantar") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Pertanyaan terbuka terkait reaksi homogen dan heterogen pengantar" sebagai bekal masuk; tanpa bekal itu, reaksi homogen dan heterogen pengantar kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Teknik pengukuran yang terkait dengan reaksi homogen dan heterogen pengantar", yang memakai pokok ini sebagai langkah awal pengerjaannya. Dalam susunan cabang Konversi Energi dan Termofluida, subbab ini menempati simpul yang menghubungkan model teoretis untuk reaksi homogen dan heterogen pengantar dengan pakem tabel uap membedakan cair jenuh, campuran, dan superheat; menguasainya membuat pakem-pakem tetangga dalam bab ini terbaca sebagai satu kesatuan.</p>
-
+  <h4>Tujuan</h4><p>Menunjukkan mengapa gas buang pembakaran suhu sangat tinggi tetap mengandung CO meski udara cukup.</p>
+  <h4>Poin bahasan</h4><p>Keseimbangan kimia lokal menghasilkan CO dan O2 bersamaan pada suhu tinggi; pendinginan cepat (quenching) dapat membekukan sebagian CO sebelum sempat bereaksi ulang.</p>
+  <h4>Definisi &amp; notasi</h4><p>CO2 ↔ CO + 0,5 O2 (keseimbangan dinamis); rujukan Borgnakke &amp; Sonntag (2019).</p>
+  <h4>Rumus &amp; prosedur</h4><p>Langkah 1) ukur komposisi gas buang suhu tinggi, 2) bandingkan kadar CO terhadap prediksi keseimbangan pada suhu zona api, 3) evaluasi apakah pendinginan terlalu cepat.</p>
+  <h4>Contoh &amp; latihan</h4><p>Contoh: pada pembakaran oksigen murni dengan bahan bakar gas, suhu sangat tinggi (&gt; 2.800 K) membuat sebagian CO2 tetap berada sebagai CO dan O2 bebas. Latihan: jelaskan mengapa membakar dengan udara bertekanan menghasilkan lebih sedikit CO disosiasi daripada membakar pada tekanan atmosfer.</p>
+  <h4>Batas Cakupan</h4><p>Tidak membahas kinetika oksidasi CO lengkap di ruang bakar (bidang 07 KIMIA).</p>
+  <h4>Keterkaitan</h4><p>Menjelaskan asal emisi gas buang dari prinsip termodinamika dasar.</p>
+  <h4>Kesalahan umum</h4><p>Mengira keberadaan CO di gas buang hanya disebabkan kekurangan pasokan udara (campuran kaya).</p>
   </details>
 
   <details>
-  <summary><h3>D. Teknik pengukuran yang terkait dengan reaksi homogen dan heterogen pengantar</h3></summary>
-
+  <summary><h3>D. Pengaruh Pengenceran Nitrogen pada Pembakaran Udara vs Oksigen</h3></summary>
+  <p><strong>Catatan:</strong> Subbab 9D mengulas pengaruh pengenceran nitrogen pada pembakaran udara vs oksigen dalam kerangka aplikasi pembakaran: disosiasi pada suhu nyala adiabatik.</p>
   <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan reaksi homogen dan heterogen pengantar secara tepat dalam rangkaian model teoretis untuk reaksi homogen dan heterogen pengantar. Keberhasilan subbab ini tampak ketika pembaca mengerjakan ulang pokok reaksi homogen tanpa membuka contoh dan mampu menyebutkan syarat yang membuat pengerjaannya sah.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok teknik pengukuran yang terkait dengan reaksi homogen dalam model teoretis untuk reaksi homogen dan heterogen pengantar</li>
-    <li>Pokok heterogen pengantar pada subbab ini</li>
-    <li>Kerangka: eksergi mengukur bagian energi yang dapat menjadi kerja; dimensi hitung terkait: Hukum I: neraca energi masuk-keluar-ubah simpanan</li>
-    <li>Fokus bahasan: penerapannya pada contoh dalam bab yang sama</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Pengertian pokok yang dikunci di subbab ini ialah reaksi homogen dan heterogen pengantar, dibaca persis dalam pakem kelompok Termodinamika Teknik: eksergi mengukur bagian energi yang dapat menjadi kerja. Pembaca dikenalkan pada kosakata pokoknya — reaksi homogen; heterogen pengantar — beserta notasi penulisannya sebelum masuk ke pengerjaan. Bila satu lambang muncul dalam dua konteks di model teoretis untuk reaksi homogen dan heterogen pengantar, perbedaannya ditandai secara eksplisit agar tidak terbawa keliru ke subbab berikutnya.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Rumus tumpuan subbab ini adalah pakem kelompok berikut: tabel uap membedakan cair jenuh, campuran, dan superheat. Hubungan itu dipakai hanya setelah syarat pada data terpenuhi, bukan dihafal lepas dari konteks reaksi homogen dan heterogen pengantar.</p>
-  <ul>
-    <li>Catat besaran yang diketahui dan yang ditanyakan pada reaksi homogen dan heterogen pengantar, lengkap dengan satuan dan tandanya.</li>
-    <li>Tentukan kaidah dari pakem di atas yang syaratnya cocok dengan data; bila syaratnya tidak terpenuhi, kembali ke definisi pada label sebelumnya.</li>
-    <li>Ganti nilai ke dalam rumus selangkah demi selangkah — satu baris untuk satu operasi — supaya titik kekeliruan mudah dilacak.</li>
-    <li>Periksa hasil dengan taksiran kasar dan dengan memasukkannya kembali ke hubungan awal; hasil baru diterima bila kedua pemeriksaan itu lolos.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Contoh yang dikerjakan sampai tuntas memakai sebuah soal terstruktur tentang model teoretis untuk reaksi homogen dan heterogen pengantar yang memuat reaksi homogen: diketahui dan ditanyakan ditulis lebih dulu, pakem Hukum I: neraca energi masuk-keluar-ubah simpanan diterapkan pada reaksi homogen dan heterogen pengantar baris demi baris disertai alasan tiap langkah, dan hasil akhirnya ditafsirkan kembali ke bunyi soal — tidak berhenti pada angka.</p>
-  <ul>
-    <li>Soal tiruan: kerjakan kembali contoh dengan data pada reaksi homogen diganti; selesaikan sebelum membuka pembahasan.</li>
-    <li>Soal ubahan: tukar besaran yang ditanyakan pada reaksi homogen dan heterogen pengantar, lalu tunjukkan langkah mana yang berubah karenanya.</li>
-    <li>Soal penalaran: periksa pengerjaan teman yang disediakan di subbab ini, temukan baris pertamanya yang keliru, dan perbaiki dengan alasan tertulis.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Subbab ini hanya membahas pokok pada judulnya dalam model teoretis untuk reaksi homogen dan heterogen pengantar. Ruang subbab sebelumnya ("Sejarah singkat pemahaman tentang reaksi homogen dan heterogen pengantar") dan subbab berikutnya ("Sintesis sementara mengenai reaksi homogen dan heterogen pengantar") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Sejarah singkat pemahaman tentang reaksi homogen dan heterogen pengantar" sebagai bekal masuk; tanpa bekal itu, reaksi homogen dan heterogen pengantar kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Sintesis sementara mengenai reaksi homogen dan heterogen pengantar", yang memakai pokok ini sebagai langkah awal pengerjaannya. Pada peta cabang Konversi Energi dan Termofluida, pokok ini bertumpu pada pakem Rankine rasio kerja balik jauh lebih baik dari Carnot uap dan menjadi prasyarat membaca pakem lain dalam bab yang sama.</p>
-
-  <h4>Kesalahan umum</h4>
-  <p>Kekeliruan yang paling sering muncul pada reaksi homogen dan heterogen pengantar ialah melompat ke hitungan sebelum memeriksa syarat kaidah yang dipakai (tabel uap membedakan cair jenuh, campuran, dan superheat); hasilnya tampak rapi padahal tidak berlaku. Subbab ini menandai titik periksa syarat itu secara eksplisit dan menampilkan satu pengerjaan keliru yang lalu diperbaiki baris demi baris.</p>
-
+  <h4>Tujuan</h4><p>Membandingkan penurunan suhu nyala akibat gas inert N2 terhadap penurunan akibat disosiasi.</p>
+  <h4>Poin bahasan</h4><p>Pada pembakaran udara, N2 menyerap kalor sehingga suhu turun dari ~3.000 K (O2 murni) ke ~2.200 K (udara) — secara otomatis menekan disosiasi secara drastis.</p>
+  <h4>Definisi &amp; notasi</h4><p>T_flame(udara) jauh lebih rendah dari T_flame(O2 murni); rujukan Cengel et al. (2019).</p>
+  <h4>Rumus &amp; prosedur</h4><p>Langkah 1) bandingkan kapasitas panas gas buang dengan dan tanpa N2, 2) evaluasi persentase disosiasi pada masing-masing suhu nyala.</p>
+  <h4>Contoh &amp; latihan</h4><p>Contoh: pembakaran metana dengan udara menghasilkan suhu nyala lebih rendah daripada dengan oksigen murni sehingga porsi disosiasi CO2 jauh lebih terkendali. Latihan: sebutkan satu kerugian energi dan satu keuntungan termodinamika dari kehadiran N2.</p>
+  <h4>Batas Cakupan</h4><p>Tidak membahas pembentukan NO_x Zeldovich secara kinetik.</p>
+  <h4>Keterkaitan</h4><p>Mengaitkan efek gas inert Bab 8B dengan realitas pembakaran.</p>
+  <h4>Kesalahan umum</h4><p>Mengira pengenceran N2 hanya memperbesar disosiasi tanpa memperhitungkan efek penurunan suhunya yang jauh lebih kuat.</p>
   </details>
 
   <details>
-  <summary><h3>E. Sintesis sementara mengenai reaksi homogen dan heterogen pengantar</h3></summary>
-
+  <summary><h3>E. Ringkasan Peran Kesetimbangan Kimia pada Desain Ruang Bakar</h3></summary>
+  <p><strong>Catatan:</strong> Subbab 9E mengulas ringkasan peran kesetimbangan kimia pada desain ruang bakar dalam kerangka aplikasi pembakaran: disosiasi pada suhu nyala adiabatik.</p>
   <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan reaksi homogen dan heterogen pengantar secara tepat dalam rangkaian model teoretis untuk reaksi homogen dan heterogen pengantar. Keberhasilan subbab ini tampak ketika pembaca mengerjakan ulang pokok reaksi homogen tanpa membuka contoh dan mampu menyebutkan syarat yang membuat pengerjaannya sah.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok sintesis sementara mengenai reaksi homogen dalam model teoretis untuk reaksi homogen dan heterogen pengantar</li>
-    <li>Pokok heterogen pengantar pada subbab ini</li>
-    <li>Kerangka: tabel uap membedakan cair jenuh, campuran, dan superheat; kerangka kerja terkait: entropi generasi selalu &gt;= 0 pada sistem terisolasi</li>
-    <li>Fokus bahasan: penerapannya pada contoh dalam bab yang sama</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Subbab ini membuka dengan menegaskan arti reaksi homogen dan heterogen pengantar sebagaimana dirumuskan pakem kelompok Termodinamika Teknik: tabel uap membedakan cair jenuh, campuran, dan superheat. Istilah penyusunnya — reaksi homogen; heterogen pengantar — didefinisikan satu per satu sebelum dipakai, dan istilah yang mirip tetapi berlainan makna ditegaskan batasnya terhadap pokok tetangga di dalam model teoretis untuk reaksi homogen dan heterogen pengantar. Notasi serta singkatan ditulis lengkap saat pertama kali muncul (nama besaran, simbol, dan satuannya bila ada), kemudian dipakai secara konsisten sampai akhir bab; lambang yang sama tidak dibiarkan bergeser arti antar subbab.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Kaidah hitung yang mengatur reaksi homogen dan heterogen pengantar diringkas oleh pakem kelompok berikut: sistem, lingkungan, dan batas: tiga kata kunci analisis. Subbab ini menurunkan kaidah itu dari definisi, lalu memakainya dalam prosedur baku berikut.</p>
-  <ul>
-    <li>Berangkat dari definisi reaksi homogen dan heterogen pengantar pada label sebelumnya, tuliskan hubungan yang menghubungkan besaran diketahui dengan yang ditanyakan.</li>
-    <li>Susun data ke bentuk yang diminta kaidah (samakan satuan, rapikan tanda, kelompokkan suku sejenis bila ada).</li>
-    <li>Jalankan prosedur baris demi baris; di setiap pergantian baris, sebutkan kaidah yang dipakai agar pengerjaan dapat diaudit.</li>
-    <li>Nilai hasil dengan dua cara: taksiran kewajaran dan pengerjaan balik dari jawaban menuju data awal.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Contoh terpandu pada subbab ini menuntaskan satu kasus reaksi homogen dari awal sampai akhir: rumusan soal, penerapan pakem entropi generasi selalu &amp;gt;= 0 pada sistem terisolasi pada reaksi homogen dan heterogen pengantar, sampai penafsiran hasil — setiap baris hitungan diberi keterangan kaidah yang sedang dipakai.</p>
-  <ul>
-    <li>Kerjakan soal dengan pola contoh tetapi data reaksi homogen yang baru; kunci hanya memuat hasil akhir, jadi langkah harus ditulis lengkap.</li>
-    <li>Buat satu soal setara tentang reaksi homogen dan heterogen pengantar dari konteks bab ini, tukarkan dengan pembaca lain, dan nilai pengerjaannya memakai daftar periksa subbab ini.</li>
-    <li>Tutup subbab dengan satu soal campuran yang memadukan subbab ini dengan subbab sebelumnya dalam bab yang sama.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Subbab ini hanya membahas pokok pada judulnya dalam model teoretis untuk reaksi homogen dan heterogen pengantar. Ruang subbab sebelumnya ("Teknik pengukuran yang terkait dengan reaksi homogen dan heterogen pengantar") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Teknik pengukuran yang terkait dengan reaksi homogen dan heterogen pengantar" sebagai bekal masuk; tanpa bekal itu, reaksi homogen dan heterogen pengantar kehilangan titik berangkatnya. Sebagai subbab penutup bab, pokok ini merangkum bekal model teoretis untuk reaksi homogen dan heterogen pengantar untuk dipakai pada bab berikutnya, "Mekanisme di balik reaktor kimia sekilas". Kedudukan subbab ini pada cabang Konversi Energi dan Termofluida ditopang oleh pakem Rankine rasio kerja balik jauh lebih baik dari Carnot uap; dari simpul itulah jalur belajar diteruskan ke pokok lain yang memakai hasil reaksi homogen dan heterogen pengantar sebagai bahan mentahnya.</p>
-
+  <h4>Tujuan</h4><p>Merangkum mengapa insinyur mesin memakai batas suhu maksimum ruang bakar berbasis kesetimbangan dan material.</p>
+  <h4>Poin bahasan</h4><p>Batas ketahanan material sudu turbin (~1.500–1.700 K), emisi NO_x/CO, serta efisiensi pembakaran aktual.</p>
+  <h4>Definisi &amp; notasi</h4><p>T_operasi = kompromi material, efisiensi, dan emisi; rujukan Moran et al. (2018).</p>
+  <h4>Rumus &amp; prosedur</h4><p>Langkah 1) tetapkan batas suhu maksimum material, 2) rancang pengenceran udara untuk menjaga suhu aman, 3) cek batas kesetimbangan emisi utama.</p>
+  <h4>Contoh &amp; latihan</h4><p>Contoh: membatasi suhu gas masuk turbin gas modern menjaga agar disosiasi rendah dan emisi CO tetap minimal. Latihan: sebutkan dua alasan non-termodinamik mengapa ruang bakar jarang dioperasikan di suhu nyala adiabatik puncak.</p>
+  <h4>Batas Cakupan</h4><p>Tidak membahas metalurgi paduan superalloy sudu turbin.</p>
+  <h4>Keterkaitan</h4><p>Menutup aplikasi pembakaran Bab 9 dan membuka reaksi homogen/heterogen di Bab 10.</p>
+  <h4>Kesalahan umum</h4><p>Mengabaikan efek pendinginan dinding ruang bakar saat membandingkan data lapangan dengan suhu nyala adiabatik.</p>
   </details>
 
 </details>
 
 <details>
-<summary><h2>Bab 10: Mekanisme di balik reaktor kimia sekilas</h2></summary>
+<summary><h2>Bab 10: Reaksi Homogen vs Heterogen Pengantar</h2></summary>
 
-<p><em>Konteks bab:</em> Bab ini merupakan satu rangkaian bahasan dalam buku "Kesetimbangan dan Reaksi Kimia Pengantar" (Bidang Teknik Mesin, cabang Konversi Energi dan Termofluida, kelompok Termodinamika Teknik). Isi bab bergerak melalui mekanisme reaktor kimia sekilas langkah demi langkah; Bukti, data, dan contoh pendukung reaktor kimia sekilas; Pertanyaan terbuka terkait reaktor kimia sekilas; Sejarah singkat pemahaman tentang reaktor kimia sekilas. Uraian lengkapnya mengikuti Batas Cakupan buku yang tertulis pada awal berkas, dengan mekanisme di balik reaktor kimia sekilas sebagai benang merah bahasannya.</p>
+<p><strong>Catatan:</strong> Bab ini membedakan reaksi satu fasa (gas saja) dari reaksi multi-fasa (gas dan padat/cair) serta menjelaskan cara menulis konstanta K_p untuk sistem heterogen.</p>
 
   <details>
-  <summary><h3>A. Mekanisme reaktor kimia sekilas langkah demi langkah</h3></summary>
-
+  <summary><h3>A. Definisi Reaksi Homogen dan Heterogen</h3></summary>
+  <p><strong>Catatan:</strong> Subbab 10A mengulas definisi reaksi homogen dan heterogen dalam kerangka reaksi homogen vs heterogen pengantar.</p>
   <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan reaktor kimia sekilas secara tepat dalam rangkaian mekanisme di balik reaktor kimia sekilas. Pada akhir subbab, pembaca sanggup membedakan reaktor kimia sekilas dari pokok tetangga dalam bab yang sama dan memilih pendekatan yang tepat untuk masing-masing di dalam mekanisme di balik reaktor kimia sekilas.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok mekanisme reaktor kimia sekilas langkah demi langkah dalam mekanisme di balik reaktor kimia sekilas</li>
-    <li>Kerangka: eksergi mengukur bagian energi yang dapat menjadi kerja; kerangka kerja terkait: sistem, lingkungan, dan batas: tiga kata kunci analisis</li>
-    <li>Fokus bahasan: batas penggunaannya di luar konteks bab ini</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Subbab ini membuka dengan menegaskan arti reaktor kimia sekilas sebagaimana dirumuskan pakem kelompok Termodinamika Teknik: Rankine rasio kerja balik jauh lebih baik dari Carnot uap. Istilah penyusunnya — reaktor kimia sekilas — didefinisikan satu per satu sebelum dipakai, dan istilah yang mirip tetapi berlainan makna ditegaskan batasnya terhadap pokok tetangga di dalam mekanisme di balik reaktor kimia sekilas. Notasi serta singkatan ditulis lengkap saat pertama kali muncul (nama besaran, simbol, dan satuannya bila ada), kemudian dipakai secara konsisten sampai akhir bab; lambang yang sama tidak dibiarkan bergeser arti antar subbab.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Kaidah hitung yang mengatur reaktor kimia sekilas diringkas oleh pakem kelompok berikut: Hukum I: neraca energi masuk-keluar-ubah simpanan. Subbab ini menurunkan kaidah itu dari definisi, lalu memakainya dalam prosedur baku berikut.</p>
-  <ul>
-    <li>Berangkat dari definisi reaktor kimia sekilas pada label sebelumnya, tuliskan hubungan yang menghubungkan besaran diketahui dengan yang ditanyakan.</li>
-    <li>Susun data ke bentuk yang diminta kaidah (samakan satuan, rapikan tanda, kelompokkan suku sejenis bila ada).</li>
-    <li>Jalankan prosedur baris demi baris; di setiap pergantian baris, sebutkan kaidah yang dipakai agar pengerjaan dapat diaudit.</li>
-    <li>Nilai hasil dengan dua cara: taksiran kewajaran dan pengerjaan balik dari jawaban menuju data awal.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Contoh terpandu pada subbab ini menuntaskan satu kasus reaktor kimia sekilas dari awal sampai akhir: rumusan soal, penerapan pakem tabel uap membedakan cair jenuh, campuran, dan superheat pada reaktor kimia sekilas, sampai penafsiran hasil — setiap baris hitungan diberi keterangan kaidah yang sedang dipakai.</p>
-  <ul>
-    <li>Kerjakan soal dengan pola contoh tetapi data reaktor kimia sekilas yang baru; kunci hanya memuat hasil akhir, jadi langkah harus ditulis lengkap.</li>
-    <li>Buat satu soal setara tentang reaktor kimia sekilas dari konteks bab ini, tukarkan dengan pembaca lain, dan nilai pengerjaannya memakai daftar periksa subbab ini.</li>
-    <li>Tutup subbab dengan satu soal campuran yang memadukan subbab ini dengan subbab sebelumnya dalam bab yang sama.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Ruang lingkup subbab ini ialah pokok judulnya di dalam mekanisme di balik reaktor kimia sekilas. Ruang subbab berikutnya ("Bukti, data, dan contoh pendukung reaktor kimia sekilas") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Sebagai subbab pembuka, reaktor kimia sekilas meletakkan bekal bagi seluruh rangkaian mekanisme di balik reaktor kimia sekilas. Ke depan, hasilnya diteruskan ke "Bukti, data, dan contoh pendukung reaktor kimia sekilas", yang memakai pokok ini sebagai langkah awal pengerjaannya. Kedudukan subbab ini pada cabang Konversi Energi dan Termofluida ditopang oleh pakem sistem, lingkungan, dan batas: tiga kata kunci analisis; dari simpul itulah jalur belajar diteruskan ke pokok lain yang memakai hasil reaktor kimia sekilas sebagai bahan mentahnya.</p>
-
-  <h4>Kesalahan umum</h4>
-  <p>Notasi pada reaktor kimia sekilas rawan disalahbaca ketika lambang yang sama dipakai untuk dua makna berbeda saat konteksnya bergeser di dalam mekanisme di balik reaktor kimia sekilas. Subbab ini menegaskan kembali arti tiap lambang saat pertama muncul, menekankan pakem Hukum I: neraca energi masuk-keluar-ubah simpanan, dan menutup dengan daftar kekeliruan tulis yang wajib dihindari pembaca.</p>
-
+  <h4>Tujuan</h4><p>Mengklasifikasikan sistem reaksi berdasarkan jumlah fasa yang terlibat di dalam campuran.</p>
+  <h4>Poin bahasan</h4><p>Homogen: semua reaktan dan produk berada pada satu fasa (contoh CO + 0,5 O2 ↔ CO2); Heterogen: melibatkan lebih dari satu fasa (contoh pembakaran karbon padat C_s + O2 ↔ CO2).</p>
+  <h4>Definisi &amp; notasi</h4><p>Jumlah fasa = 1 (homogen) vs lebih dari 1 (heterogen); rujukan Cengel et al. (2019).</p>
+  <h4>Rumus &amp; prosedur</h4><p>Langkah 1) identifikasi label fasa (g, l, s) pada tiap spesies, 2) tentukan apakah seluruh spesies berada di fasa gas yang sama.</p>
+  <h4>Contoh &amp; latihan</h4><p>Contoh: reaksi gasifikasi batubara C(s) + CO2(g) ↔ 2 CO(g) (reaksi Boudouard) adalah reaksi heterogen karena melibatkan fasa padat dan gas. Latihan: klasifikasikan 3 reaksi: H2O(l) ↔ H2O(g), CaCO3(s) ↔ CaO(s) + CO2(g), dan 2 SO2(g) + O2(g) ↔ 2 SO3(g).</p>
+  <h4>Batas Cakupan</h4><p>Tidak membahas perpindahan massa difusi pori dalam partikel padat (bidang 07 KIMIA).</p>
+  <h4>Keterkaitan</h4><p>Memperluas cakupan kesetimbangan gas murni Bab 1–9.</p>
+  <h4>Kesalahan umum</h4><p>Memasukkan konsentrasi padatan murni seperti [C(s)] ke dalam persamaan rasio K_p atau K_c.</p>
   </details>
 
   <details>
-  <summary><h3>B. Bukti, data, dan contoh pendukung reaktor kimia sekilas</h3></summary>
-
+  <summary><h3>B. Aturan Penulisan K_p untuk Reaksi Heterogen (Aktivitas = 1)</h3></summary>
+  <p><strong>Catatan:</strong> Subbab 10B mengulas aturan penulisan k_p untuk reaksi heterogen (aktivitas = 1) dalam kerangka reaksi homogen vs heterogen pengantar.</p>
   <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan reaktor kimia sekilas secara tepat dalam rangkaian mekanisme di balik reaktor kimia sekilas. Pembaca dinyatakan tuntas bila sanggup memeriksa kewajaran hasil reaktor kimia sekilas dan menunjukkan letak kekeliruan pada pengerjaan yang sengaja dibuat menyimpang.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok bukti dalam mekanisme di balik reaktor kimia sekilas</li>
-    <li>Pokok data pada subbab ini</li>
-    <li>Pokok dan contoh pendukung reaktor kimia sekilas pada subbab ini</li>
-    <li>Kerangka: tabel uap membedakan cair jenuh, campuran, dan superheat; dimensi hitung terkait: sistem, lingkungan, dan batas: tiga kata kunci analisis</li>
-    <li>Fokus bahasan: kesalahan tafsir yang paling sering muncul pada pokok ini</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Definisi kerja yang dipakai sejak subbab ini: reaktor kimia sekilas dipahami mengikuti pakem kelompok Termodinamika Teknik — Rankine rasio kerja balik jauh lebih baik dari Carnot uap. Pembaca dikenalkan pada kosakata pokoknya — reaktor kimia sekilas — beserta notasi penulisannya sebelum masuk ke pengerjaan. Bila satu lambang muncul dalam dua konteks di mekanisme di balik reaktor kimia sekilas, perbedaannya ditandai secara eksplisit agar tidak terbawa keliru ke subbab berikutnya.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Prosedur pada reaktor kimia sekilas bertumpu pada pakem kelompok ini: tabel uap membedakan cair jenuh, campuran, dan superheat. Setiap pemakaiannya ditulis sebagai urutan langkah yang dapat diperiksa ulang oleh pembaca lain.</p>
-  <ul>
-    <li>Tulis ulang soal reaktor kimia sekilas dengan kalimat sendiri: apa datanya, apa yang dicari.</li>
-    <li>Periksa syarat berlakunya pakem pada data tersebut dan tuliskan alasan pemilihan kaidahnya di tepi pengerjaan.</li>
-    <li>Kerjakan substitusi tahap demi tahap tanpa melompat baris, jaga konsistensi satuan dan tanda pada setiap baris.</li>
-    <li>Tutup dengan uji balik: cocokkan hasil terhadap taksiran awal dan terhadap bunyi pertanyaan semula.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Satu contoh penuh membuka subbab ini: dari situasi mekanisme di balik reaktor kimia sekilas diambil kasus yang memuat reaktor kimia sekilas, lalu reaktor kimia sekilas dikerjakan mengikuti pakem sistem, lingkungan, dan batas: tiga kata kunci analisis sampai diperoleh hasil yang ditafsirkan maknanya dalam situasi tersebut.</p>
-  <ul>
-    <li>Latihan meniru: selesaikan kasus sejajar dengan mengganti data reaktor kimia sekilas dari contoh, tanpa mengubah urutan langkahnya.</li>
-    <li>Latihan mengubah: susun ulang kasusnya sehingga reaktor kimia sekilas harus dimulai dari besaran yang berbeda, dan jelaskan penyesuaian langkahnya.</li>
-    <li>Latihan menilai: bandingkan dua pengerjaan yang sama-sama sampai ke jawaban; tentukan mana yang alasannya sah dan tulis dasar penilaiannya.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Subbab ini hanya membahas pokok pada judulnya dalam mekanisme di balik reaktor kimia sekilas. Ruang subbab sebelumnya ("Mekanisme reaktor kimia sekilas langkah demi langkah") dan subbab berikutnya ("Pertanyaan terbuka terkait reaktor kimia sekilas") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Mekanisme reaktor kimia sekilas langkah demi langkah" sebagai bekal masuk; tanpa bekal itu, reaktor kimia sekilas kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Pertanyaan terbuka terkait reaktor kimia sekilas", yang memakai pokok ini sebagai langkah awal pengerjaannya. Dalam susunan cabang Konversi Energi dan Termofluida, subbab ini menempati simpul yang menghubungkan mekanisme di balik reaktor kimia sekilas dengan pakem entropi generasi selalu &amp;gt;= 0 pada sistem terisolasi; menguasainya membuat pakem-pakem tetangga dalam bab ini terbaca sebagai satu kesatuan.</p>
-
+  <h4>Tujuan</h4><p>Menjelaskan mengapa padatan dan cairan murni tidak muncul dalam ekspresi konstanta K_p.</p>
+  <h4>Poin bahasan</h4><p>Aktivitas termodinamika fasa padat/cair murni bernilai konstan ≈ 1 pada tekanan moderat; hanya spesies fasa gas yang masuk ke K_p.</p>
+  <h4>Definisi &amp; notasi</h4><p>C(s) + CO2(g) ↔ 2 CO(g) ⇒ K_p = P_CO^2 / P_CO2; rujukan Moran et al. (2018).</p>
+  <h4>Rumus &amp; prosedur</h4><p>Langkah 1) tandai seluruh spesies berfasa padat (s) atau cair murni (l), 2) hilangkan spesies tersebut dari pembilang dan penyebut K_p, 3) pastikan zat padat tetap ada secara fisik agar kesetimbangan tercapai.</p>
+  <h4>Contoh &amp; latihan</h4><p>Contoh: pada dekomposisi kapur CaCO3(s) ↔ CaO(s) + CO2(g), ekspresi kesetimbangannya sangat sederhana yaitu K_p = P_CO2! Latihan: tuliskan ekspresi K_p untuk reaksi C(s) + H2O(g) ↔ CO(g) + H2(g).</p>
+  <h4>Batas Cakupan</h4><p>Tidak membahas koreksi aktivitas larutan padat atau paduan logam.</p>
+  <h4>Keterkaitan</h4><p>Menyambungkan aturan Δn Bab 1C dengan kasus nyata multi-fasa.</p>
+  <h4>Kesalahan umum</h4><p>Menganggap zat padat tidak perlu hadir sama sekali di dalam reaktor karena tidak tertulis pada rumus K_p.</p>
   </details>
 
   <details>
-  <summary><h3>C. Pertanyaan terbuka terkait reaktor kimia sekilas</h3></summary>
-
+  <summary><h3>C. Aplikasi: Reaksi Boudouard dan Gasifikasi Karbon</h3></summary>
+  <p><strong>Catatan:</strong> Subbab 10C mengulas aplikasi: reaksi boudouard dan gasifikasi karbon dalam kerangka reaksi homogen vs heterogen pengantar.</p>
   <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan reaktor kimia sekilas secara tepat dalam rangkaian mekanisme di balik reaktor kimia sekilas. Keberhasilan subbab ini tampak ketika pembaca mengerjakan ulang pokok reaktor kimia sekilas tanpa membuka contoh dan mampu menyebutkan syarat yang membuat pengerjaannya sah.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok pertanyaan terbuka terkait reaktor kimia sekilas dalam mekanisme di balik reaktor kimia sekilas</li>
-    <li>Kerangka: entropi generasi selalu &gt;= 0 pada sistem terisolasi; kerangka kerja terkait: Hukum I: neraca energi masuk-keluar-ubah simpanan</li>
-    <li>Fokus bahasan: besaran penentu hasil pada pokok ini</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Subbab ini membuka dengan menegaskan arti reaktor kimia sekilas sebagaimana dirumuskan pakem kelompok Termodinamika Teknik: Rankine rasio kerja balik jauh lebih baik dari Carnot uap. Istilah penyusunnya — reaktor kimia sekilas — didefinisikan satu per satu sebelum dipakai, dan istilah yang mirip tetapi berlainan makna ditegaskan batasnya terhadap pokok tetangga di dalam mekanisme di balik reaktor kimia sekilas. Notasi serta singkatan ditulis lengkap saat pertama kali muncul (nama besaran, simbol, dan satuannya bila ada), kemudian dipakai secara konsisten sampai akhir bab; lambang yang sama tidak dibiarkan bergeser arti antar subbab.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Kaidah hitung yang mengatur reaktor kimia sekilas diringkas oleh pakem kelompok berikut: proses isentropik adalah patokan ideal turbin dan kompresor. Subbab ini menurunkan kaidah itu dari definisi, lalu memakainya dalam prosedur baku berikut.</p>
-  <ul>
-    <li>Berangkat dari definisi reaktor kimia sekilas pada label sebelumnya, tuliskan hubungan yang menghubungkan besaran diketahui dengan yang ditanyakan.</li>
-    <li>Susun data ke bentuk yang diminta kaidah (samakan satuan, rapikan tanda, kelompokkan suku sejenis bila ada).</li>
-    <li>Jalankan prosedur baris demi baris; di setiap pergantian baris, sebutkan kaidah yang dipakai agar pengerjaan dapat diaudit.</li>
-    <li>Nilai hasil dengan dua cara: taksiran kewajaran dan pengerjaan balik dari jawaban menuju data awal.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Contoh terpandu pada subbab ini menuntaskan satu kasus reaktor kimia sekilas dari awal sampai akhir: rumusan soal, penerapan pakem sistem, lingkungan, dan batas: tiga kata kunci analisis pada reaktor kimia sekilas, sampai penafsiran hasil — setiap baris hitungan diberi keterangan kaidah yang sedang dipakai.</p>
-  <ul>
-    <li>Kerjakan soal dengan pola contoh tetapi data reaktor kimia sekilas yang baru; kunci hanya memuat hasil akhir, jadi langkah harus ditulis lengkap.</li>
-    <li>Buat satu soal setara tentang reaktor kimia sekilas dari konteks bab ini, tukarkan dengan pembaca lain, dan nilai pengerjaannya memakai daftar periksa subbab ini.</li>
-    <li>Tutup subbab dengan satu soal campuran yang memadukan subbab ini dengan subbab sebelumnya dalam bab yang sama.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Ruang lingkup subbab ini ialah pokok judulnya di dalam mekanisme di balik reaktor kimia sekilas. Ruang subbab sebelumnya ("Bukti, data, dan contoh pendukung reaktor kimia sekilas") dan subbab berikutnya ("Sejarah singkat pemahaman tentang reaktor kimia sekilas") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Bukti, data, dan contoh pendukung reaktor kimia sekilas" sebagai bekal masuk; tanpa bekal itu, reaktor kimia sekilas kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Sejarah singkat pemahaman tentang reaktor kimia sekilas", yang memakai pokok ini sebagai langkah awal pengerjaannya. Kedudukan subbab ini pada cabang Konversi Energi dan Termofluida ditopang oleh pakem Hukum I: neraca energi masuk-keluar-ubah simpanan; dari simpul itulah jalur belajar diteruskan ke pokok lain yang memakai hasil reaktor kimia sekilas sebagai bahan mentahnya.</p>
-
+  <h4>Tujuan</h4><p>Memberikan contoh nyata industri tentang pentingnya reaksi heterogen dalam konversi bahan bakar padat.</p>
+  <h4>Poin bahasan</h4><p>Kesetimbangan C(s) + CO2(g) ↔ 2 CO(g) pada tungku dan gasifier; suhu tinggi menggeser reaksi ke kanan menghasilkan gas CO bahan bakar (syngas).</p>
+  <h4>Definisi &amp; notasi</h4><p>Δn = 2 − 1 = +1; reaksi endotermik kuat; rujukan Borgnakke &amp; Sonntag (2019).</p>
+  <h4>Rumus &amp; prosedur</h4><p>Langkah 1) cek pengaruh suhu (tinggi mendorong pembentukan CO) dan tekanan (rendah mendorong pembentukan CO), 2) hitung perbandingan P_CO dan P_CO2 dari K_p.</p>
+  <h4>Contoh &amp; latihan</h4><p>Contoh: pada gasifier suhu tinggi (&gt; 1.000 K), CO mendominasi campuran gas produk, sedangkan di suhu rendah reaksi bergeser ke kiri menghasilkan jelaga karbon padat (deposit karbon). Latihan: sebutkan dampak menaikkan tekanan pada reaksi Boudouard.</p>
+  <h4>Batas Cakupan</h4><p>Tidak merancang dimensi unggun terfluidisasi gasifier (bidang 07 KIMIA).</p>
+  <h4>Keterkaitan</h4><p>Menunjukkan keterkaitan reaksi kimia dengan konversi energi termal.</p>
+  <h4>Kesalahan umum</h4><p>Mengira pembentukan jelaga karbon di saluran buang suhu sedang murni akibat kurang udara.</p>
   </details>
 
   <details>
-  <summary><h3>D. Sejarah singkat pemahaman tentang reaktor kimia sekilas</h3></summary>
-
+  <summary><h3>D. Kesetimbangan Fasa sebagai Kasus Khusus Heterogen</h3></summary>
+  <p><strong>Catatan:</strong> Subbab 10D mengulas kesetimbangan fasa sebagai kasus khusus heterogen dalam kerangka reaksi homogen vs heterogen pengantar.</p>
   <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan reaktor kimia sekilas secara tepat dalam rangkaian mekanisme di balik reaktor kimia sekilas. Tujuan ini terukur dari langkah tertulis yang lengkap pada soal setara mengenai reaktor kimia sekilas — bukan dari jawaban akhir yang ditebak tanpa alasan.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok sejarah singkat pemahaman tentang reaktor kimia sekilas dalam mekanisme di balik reaktor kimia sekilas</li>
-    <li>Kerangka: entropi generasi selalu &gt;= 0 pada sistem terisolasi; dimensi hitung terkait: eksergi mengukur bagian energi yang dapat menjadi kerja</li>
-    <li>Fokus bahasan: penerapannya pada contoh dalam bab yang sama</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Definisi kerja yang dipakai sejak subbab ini: reaktor kimia sekilas dipahami mengikuti pakem kelompok Termodinamika Teknik — Rankine rasio kerja balik jauh lebih baik dari Carnot uap. Unsur istilah yang menyusunnya (reaktor kimia sekilas) diurai lebih dulu, sebab kekeliruan pada mekanisme di balik reaktor kimia sekilas umumnya berawal dari istilah yang tertukar. Setiap lambang diperkenalkan bersama nama besaran dan satuannya, lalu dipertahankan maknanya sampai bab berakhir.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Prosedur pada reaktor kimia sekilas bertumpu pada pakem kelompok ini: eksergi mengukur bagian energi yang dapat menjadi kerja. Setiap pemakaiannya ditulis sebagai urutan langkah yang dapat diperiksa ulang oleh pembaca lain.</p>
-  <ul>
-    <li>Tulis ulang soal reaktor kimia sekilas dengan kalimat sendiri: apa datanya, apa yang dicari.</li>
-    <li>Periksa syarat berlakunya pakem pada data tersebut dan tuliskan alasan pemilihan kaidahnya di tepi pengerjaan.</li>
-    <li>Kerjakan substitusi tahap demi tahap tanpa melompat baris, jaga konsistensi satuan dan tanda pada setiap baris.</li>
-    <li>Tutup dengan uji balik: cocokkan hasil terhadap taksiran awal dan terhadap bunyi pertanyaan semula.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Satu contoh penuh membuka subbab ini: dari situasi mekanisme di balik reaktor kimia sekilas diambil kasus yang memuat reaktor kimia sekilas, lalu reaktor kimia sekilas dikerjakan mengikuti pakem entropi generasi selalu &amp;gt;= 0 pada sistem terisolasi sampai diperoleh hasil yang ditafsirkan maknanya dalam situasi tersebut.</p>
-  <ul>
-    <li>Latihan meniru: selesaikan kasus sejajar dengan mengganti data reaktor kimia sekilas dari contoh, tanpa mengubah urutan langkahnya.</li>
-    <li>Latihan mengubah: susun ulang kasusnya sehingga reaktor kimia sekilas harus dimulai dari besaran yang berbeda, dan jelaskan penyesuaian langkahnya.</li>
-    <li>Latihan menilai: bandingkan dua pengerjaan yang sama-sama sampai ke jawaban; tentukan mana yang alasannya sah dan tulis dasar penilaiannya.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Ruang lingkup subbab ini ialah pokok judulnya di dalam mekanisme di balik reaktor kimia sekilas. Ruang subbab sebelumnya ("Pertanyaan terbuka terkait reaktor kimia sekilas") dan subbab berikutnya ("Perbandingan dengan pendekatan lain dalam reaktor kimia sekilas") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Pertanyaan terbuka terkait reaktor kimia sekilas" sebagai bekal masuk; tanpa bekal itu, reaktor kimia sekilas kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Perbandingan dengan pendekatan lain dalam reaktor kimia sekilas", yang memakai pokok ini sebagai langkah awal pengerjaannya. Dalam susunan cabang Konversi Energi dan Termofluida, subbab ini menempati simpul yang menghubungkan mekanisme di balik reaktor kimia sekilas dengan pakem proses isentropik adalah patokan ideal turbin dan kompresor; menguasainya membuat pakem-pakem tetangga dalam bab ini terbaca sebagai satu kesatuan.</p>
-
+  <h4>Tujuan</h4><p>Menautkan penguapan air (tekanan jenuh P_sat) dengan hukum aksi massa sederhana.</p>
+  <h4>Poin bahasan</h4><p>Proses H2O(l) ↔ H2O(g) memiliki K_p = P_H2O = P_sat(T); menyatukan kembali konsep tabel uap dengan persamaan van &#x27;t Hoff (Clausius–Clapeyron).</p>
+  <h4>Definisi &amp; notasi</h4><p>d(ln P_sat)/dT = h_fg / (R·T^2); rujukan Cengel et al. (2019).</p>
+  <h4>Rumus &amp; prosedur</h4><p>Langkah 1) kenali kesamaan matematis persamaan van &#x27;t Hoff dengan persamaan Clausius–Clapeyron, 2) terapkan untuk menaksir tekanan uap jenuh.</p>
+  <h4>Contoh &amp; latihan</h4><p>Contoh: sifat air mendidih pada 1 atm tepat ketika P_sat(T) = 1 atm adalah wujud sederhana dari reaksi kesetimbangan heterogen dengan ΔG° = 0. Latihan: sebutkan arti fisik kalor penguapan h_fg dalam analogi ΔH° reaksi.</p>
+  <h4>Batas Cakupan</h4><p>Tidak membahas kurva binodal campuran biner destilasi.</p>
+  <h4>Keterkaitan</h4><p>Menyatukan pemahaman Termodinamika Fasa dan Termodinamika Kimia.</p>
+  <h4>Kesalahan umum</h4><p>Memandang hukum kesetimbangan kimia dan hukum tekanan uap jenuh sebagai dua teori yang sama sekali terpisah.</p>
   </details>
 
   <details>
-  <summary><h3>E. Perbandingan dengan pendekatan lain dalam reaktor kimia sekilas</h3></summary>
-
+  <summary><h3>E. Syarat Fisik Keberadaan Seluruh Fasa</h3></summary>
+  <p><strong>Catatan:</strong> Subbab 10E mengulas syarat fisik keberadaan seluruh fasa dalam kerangka reaksi homogen vs heterogen pengantar.</p>
   <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan reaktor kimia sekilas secara tepat dalam rangkaian mekanisme di balik reaktor kimia sekilas. Pembaca dinyatakan tuntas bila sanggup memeriksa kewajaran hasil reaktor kimia sekilas dan menunjukkan letak kekeliruan pada pengerjaan yang sengaja dibuat menyimpang.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok perbandingan dengan pendekatan lain dalam reaktor kimia sekilas dalam mekanisme di balik reaktor kimia sekilas</li>
-    <li>Kerangka: Hukum I: neraca energi masuk-keluar-ubah simpanan; kerangka kerja terkait: sistem, lingkungan, dan batas: tiga kata kunci analisis</li>
-    <li>Fokus bahasan: kesalahan tafsir yang paling sering muncul pada pokok ini</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Definisi kerja yang dipakai sejak subbab ini: reaktor kimia sekilas dipahami mengikuti pakem kelompok Termodinamika Teknik — Rankine rasio kerja balik jauh lebih baik dari Carnot uap. Pembaca dikenalkan pada kosakata pokoknya — reaktor kimia sekilas — beserta notasi penulisannya sebelum masuk ke pengerjaan. Bila satu lambang muncul dalam dua konteks di mekanisme di balik reaktor kimia sekilas, perbedaannya ditandai secara eksplisit agar tidak terbawa keliru ke subbab berikutnya.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Prosedur pada reaktor kimia sekilas bertumpu pada pakem kelompok ini: Hukum I: neraca energi masuk-keluar-ubah simpanan. Setiap pemakaiannya ditulis sebagai urutan langkah yang dapat diperiksa ulang oleh pembaca lain.</p>
-  <ul>
-    <li>Tulis ulang soal reaktor kimia sekilas dengan kalimat sendiri: apa datanya, apa yang dicari.</li>
-    <li>Periksa syarat berlakunya pakem pada data tersebut dan tuliskan alasan pemilihan kaidahnya di tepi pengerjaan.</li>
-    <li>Kerjakan substitusi tahap demi tahap tanpa melompat baris, jaga konsistensi satuan dan tanda pada setiap baris.</li>
-    <li>Tutup dengan uji balik: cocokkan hasil terhadap taksiran awal dan terhadap bunyi pertanyaan semula.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Satu contoh penuh membuka subbab ini: dari situasi mekanisme di balik reaktor kimia sekilas diambil kasus yang memuat reaktor kimia sekilas, lalu reaktor kimia sekilas dikerjakan mengikuti pakem sistem, lingkungan, dan batas: tiga kata kunci analisis sampai diperoleh hasil yang ditafsirkan maknanya dalam situasi tersebut.</p>
-  <ul>
-    <li>Latihan meniru: selesaikan kasus sejajar dengan mengganti data reaktor kimia sekilas dari contoh, tanpa mengubah urutan langkahnya.</li>
-    <li>Latihan mengubah: susun ulang kasusnya sehingga reaktor kimia sekilas harus dimulai dari besaran yang berbeda, dan jelaskan penyesuaian langkahnya.</li>
-    <li>Latihan menilai: bandingkan dua pengerjaan yang sama-sama sampai ke jawaban; tentukan mana yang alasannya sah dan tulis dasar penilaiannya.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Di sini mekanisme di balik reaktor kimia sekilas dibatasi pada pokok judul subbab ini saja. Ruang subbab sebelumnya ("Sejarah singkat pemahaman tentang reaktor kimia sekilas") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Sejarah singkat pemahaman tentang reaktor kimia sekilas" sebagai bekal masuk; tanpa bekal itu, reaktor kimia sekilas kehilangan titik berangkatnya. Sebagai subbab penutup bab, pokok ini merangkum bekal mekanisme di balik reaktor kimia sekilas untuk dipakai pada bab berikutnya, "Keterkaitan kuantitas dalam campuran (mole fraction) dengan bahasan lain di buku ini". Dalam susunan cabang Konversi Energi dan Termofluida, subbab ini menempati simpul yang menghubungkan mekanisme di balik reaktor kimia sekilas dengan pakem entropi generasi selalu &amp;gt;= 0 pada sistem terisolasi; menguasainya membuat pakem-pakem tetangga dalam bab ini terbaca sebagai satu kesatuan.</p>
-
+  <h4>Tujuan</h4><p>Memastikan pembaca mengecek ketersediaan massa zat padat agar rumus heterogen tetap valid.</p>
+  <h4>Poin bahasan</h4><p>Jika seluruh padatan CaCO3 habis terurai, sistem berubah menjadi gas murni dan tidak lagi berada di titik kesetimbangan heterogen.</p>
+  <h4>Definisi &amp; notasi</h4><p>Cek batas neraca mol N_padat tetap di atas 0; rujukan Moran et al. (2018).</p>
+  <h4>Rumus &amp; prosedur</h4><p>Langkah 1) hitung berapa mol gas CO2 maksimum yang terbentuk pada tekanan P_CO2 = K_p, 2) pastikan jumlah mol padatan awal mencukupi kebutuhan tersebut.</p>
+  <h4>Contoh &amp; latihan</h4><p>Contoh: bila wadah terlalu besar sehingga tekanan CO2 gagal mencapai nilai K_p meski seluruh kapur habis terurai, kesetimbangan heterogen tidak akan tercapai. Latihan: sebutkan variabel apa yang menentukan tekanan dekomposisi CaCO3.</p>
+  <h4>Batas Cakupan</h4><p>Tidak membahas diagram fasa terner mineralogi.</p>
+  <h4>Keterkaitan</h4><p>Menutup Bab 10 dan membuka pengantar sekilas reaktor kimia Bab 11.</p>
+  <h4>Kesalahan umum</h4><p>Menyimpulkan tekanan gas CO2 selalu tepat sama dengan K_p meskipun seluruh padatan CaCO3 sudah habis.</p>
   </details>
 
 </details>
 
 <details>
-<summary><h2>Bab 11: Keterkaitan kuantitas dalam campuran (mole fraction) dengan bahasan lain di buku ini</h2></summary>
+<summary><h2>Bab 11: Pengantar Sekilas Reaktor Kimia dan Batas Bidang</h2></summary>
 
-<p><em>Konteks bab:</em> Bab ini merupakan satu rangkaian bahasan dalam buku "Kesetimbangan dan Reaksi Kimia Pengantar" (Bidang Teknik Mesin, cabang Konversi Energi dan Termofluida, kelompok Termodinamika Teknik). Isi bab bergerak melalui pengertian kuantitas dalam campuran (mole fraction) dan kedudukannya dalam bab ini; Bukti, data, dan contoh pendukung kuantitas dalam campuran (mole fraction); Batas keabsahan dan kegagalan model kuantitas dalam campuran (mole fraction); Salah tafsir yang lazim mengenai kuantitas dalam campuran (mole fraction). Uraian lengkapnya mengikuti Batas Cakupan buku yang tertulis pada awal berkas, dengan keterkaitan kuantitas dalam campuran (mole fraction) dengan bahasan lain di buku ini sebagai benang merah bahasannya.</p>
+<p><strong>Catatan:</strong> Bab ini memberi gambaran ringkas jenis reaktor utama (batch, CSTR, PFR) dari sudut neraca massa/energi pengantar tanpa memasuki desain reaktor bidang 07 KIMIA.</p>
 
   <details>
-  <summary><h3>A. Pengertian kuantitas dalam campuran (mole fraction) dan kedudukannya dalam bab ini</h3></summary>
-
+  <summary><h3>A. Gambaran Tiga Jenis Reaktor Dasar (Batch, CSTR, PFR)</h3></summary>
+  <p><strong>Catatan:</strong> Subbab 11A mengulas gambaran tiga jenis reaktor dasar (batch, cstr, pfr) dalam kerangka pengantar sekilas reaktor kimia dan batas bidang.</p>
   <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan kuantitas dalam campuran (mole fraction) secara tepat dalam rangkaian keterkaitan kuantitas dalam campuran (mole fraction) dengan bahasan lain di buku ini. Pembaca dinyatakan tuntas bila sanggup memeriksa kewajaran hasil kuantitas dalam campuran (mole fraction) dan menunjukkan letak kekeliruan pada pengerjaan yang sengaja dibuat menyimpang.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok pengertian kuantitas dalam campuran (mole fraction) dalam keterkaitan kuantitas dalam campuran (mole fraction) dengan bahasan lain di buku ini</li>
-    <li>Pokok kedudukannya dalam bab ini pada subbab ini</li>
-    <li>Kerangka: proses isentropik adalah patokan ideal turbin dan kompresor; kerangka kerja terkait: eksergi mengukur bagian energi yang dapat menjadi kerja</li>
-    <li>Fokus bahasan: cara memeriksa kebenaran hasil pada pokok ini</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Subbab ini membuka dengan menegaskan arti kuantitas dalam campuran (mole fraction) sebagaimana dirumuskan pakem kelompok Termodinamika Teknik: tabel uap membedakan cair jenuh, campuran, dan superheat. Pembaca dikenalkan pada kosakata pokoknya — kuantitas dalam campuran (mole fraction) — beserta notasi penulisannya sebelum masuk ke pengerjaan. Bila satu lambang muncul dalam dua konteks di keterkaitan kuantitas dalam campuran (mole fraction) dengan bahasan lain di buku ini, perbedaannya ditandai secara eksplisit agar tidak terbawa keliru ke subbab berikutnya.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Kaidah hitung yang mengatur kuantitas dalam campuran (mole fraction) diringkas oleh pakem kelompok berikut: entropi generasi selalu &amp;gt;= 0 pada sistem terisolasi. Subbab ini menurunkan kaidah itu dari definisi, lalu memakainya dalam prosedur baku berikut.</p>
-  <ul>
-    <li>Berangkat dari definisi kuantitas dalam campuran (mole fraction) pada label sebelumnya, tuliskan hubungan yang menghubungkan besaran diketahui dengan yang ditanyakan.</li>
-    <li>Susun data ke bentuk yang diminta kaidah (samakan satuan, rapikan tanda, kelompokkan suku sejenis bila ada).</li>
-    <li>Jalankan prosedur baris demi baris; di setiap pergantian baris, sebutkan kaidah yang dipakai agar pengerjaan dapat diaudit.</li>
-    <li>Nilai hasil dengan dua cara: taksiran kewajaran dan pengerjaan balik dari jawaban menuju data awal.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Contoh terpandu pada subbab ini menuntaskan satu kasus kuantitas dalam campuran (mole fraction) dari awal sampai akhir: rumusan soal, penerapan pakem eksergi mengukur bagian energi yang dapat menjadi kerja pada kuantitas dalam campuran (mole fraction), sampai penafsiran hasil — setiap baris hitungan diberi keterangan kaidah yang sedang dipakai.</p>
-  <ul>
-    <li>Kerjakan soal dengan pola contoh tetapi data kuantitas dalam campuran (mole fraction) yang baru; kunci hanya memuat hasil akhir, jadi langkah harus ditulis lengkap.</li>
-    <li>Buat satu soal setara tentang kuantitas dalam campuran (mole fraction) dari konteks bab ini, tukarkan dengan pembaca lain, dan nilai pengerjaannya memakai daftar periksa subbab ini.</li>
-    <li>Tutup subbab dengan satu soal campuran yang memadukan subbab ini dengan subbab sebelumnya dalam bab yang sama.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Di sini keterkaitan kuantitas dalam campuran (mole fraction) dengan bahasan lain di buku ini dibatasi pada pokok judul subbab ini saja. Ruang subbab berikutnya ("Bukti, data, dan contoh pendukung kuantitas dalam campuran (mole fraction)") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Sebagai subbab pembuka, kuantitas dalam campuran (mole fraction) meletakkan bekal bagi seluruh rangkaian keterkaitan kuantitas dalam campuran (mole fraction) dengan bahasan lain di buku ini. Ke depan, hasilnya diteruskan ke "Bukti, data, dan contoh pendukung kuantitas dalam campuran (mole fraction)", yang memakai pokok ini sebagai langkah awal pengerjaannya. Kedudukan subbab ini pada cabang Konversi Energi dan Termofluida ditopang oleh pakem Hukum I: neraca energi masuk-keluar-ubah simpanan; dari simpul itulah jalur belajar diteruskan ke pokok lain yang memakai hasil kuantitas dalam campuran (mole fraction) sebagai bahan mentahnya.</p>
-
+  <h4>Tujuan</h4><p>Mengenali ciri umum tiga model reaktor ideal dalam rekayasa proses.</p>
+  <h4>Poin bahasan</h4><p>Batch (sistem tertutup tanpa aliran masuk-keluar), CSTR (aliran kontinu teraduk sempurna, kondisi seragam), dan PFR (aliran sumbat kontinu dalam pipa).</p>
+  <h4>Definisi &amp; notasi</h4><p>Perbandingan aliran tunak vs tak tunak; rujukan Cengel et al. (2019).</p>
+  <h4>Rumus &amp; prosedur</h4><p>Langkah 1) petakan apakah operasi bersifat kontinu atau terputus (batch), 2) kaitkan model aliran dengan konsep volume atur (Buku 65).</p>
+  <h4>Contoh &amp; latihan</h4><p>Contoh: ruang bakar kontinu pada turbin gas secara konseptual lebih dekat ke model aliran tunak dibanding ruang bakar silinder mesin piston yang bersifat batch siklik. Latihan: pilih jenis reaktor yang sesuai untuk uji laboratorium skala kecil.</p>
+  <h4>Batas Cakupan</h4><p>Tidak menurunkan persamaan desain volume reaktor V = F_A0·∫dX/(−r_A) (bidang 07 KIMIA).</p>
+  <h4>Keterkaitan</h4><p>Menjaga konsistensi batas cakupan dengan bidang 07 KIMIA.</p>
+  <h4>Kesalahan umum</h4><p>Menganggap persamaan desain reaktor industri tercakup penuh di dalam buku Termodinamika Teknik.</p>
   </details>
 
   <details>
-  <summary><h3>B. Bukti, data, dan contoh pendukung kuantitas dalam campuran (mole fraction)</h3></summary>
-
+  <summary><h3>B. Konsep Konversi Maksimum Termodinamika vs Konversi Aktual</h3></summary>
+  <p><strong>Catatan:</strong> Subbab 11B mengulas konsep konversi maksimum termodinamika vs konversi aktual dalam kerangka pengantar sekilas reaktor kimia dan batas bidang.</p>
   <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan kuantitas dalam campuran (mole fraction) secara tepat dalam rangkaian keterkaitan kuantitas dalam campuran (mole fraction) dengan bahasan lain di buku ini. Pembaca dinyatakan tuntas bila sanggup memeriksa kewajaran hasil kuantitas dalam campuran (mole fraction) dan menunjukkan letak kekeliruan pada pengerjaan yang sengaja dibuat menyimpang.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok bukti dalam keterkaitan kuantitas dalam campuran (mole fraction) dengan bahasan lain di buku ini</li>
-    <li>Pokok data pada subbab ini</li>
-    <li>Pokok dan contoh pendukung kuantitas dalam campuran (mole fraction) pada subbab ini</li>
-    <li>Kerangka: sistem, lingkungan, dan batas: tiga kata kunci analisis; kerangka kerja terkait: Hukum I: neraca energi masuk-keluar-ubah simpanan</li>
-    <li>Fokus bahasan: cara memeriksa kebenaran hasil pada pokok ini</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Pengertian pokok yang dikunci di subbab ini ialah kuantitas dalam campuran (mole fraction), dibaca persis dalam pakem kelompok Termodinamika Teknik: tabel uap membedakan cair jenuh, campuran, dan superheat. Unsur istilah yang menyusunnya (kuantitas dalam campuran (mole fraction)) diurai lebih dulu, sebab kekeliruan pada keterkaitan kuantitas dalam campuran (mole fraction) dengan bahasan lain di buku ini umumnya berawal dari istilah yang tertukar. Setiap lambang diperkenalkan bersama nama besaran dan satuannya, lalu dipertahankan maknanya sampai bab berakhir.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Rumus tumpuan subbab ini adalah pakem kelompok berikut: entropi generasi selalu &amp;gt;= 0 pada sistem terisolasi. Hubungan itu dipakai hanya setelah syarat pada data terpenuhi, bukan dihafal lepas dari konteks kuantitas dalam campuran (mole fraction).</p>
-  <ul>
-    <li>Catat besaran yang diketahui dan yang ditanyakan pada kuantitas dalam campuran (mole fraction), lengkap dengan satuan dan tandanya.</li>
-    <li>Tentukan kaidah dari pakem di atas yang syaratnya cocok dengan data; bila syaratnya tidak terpenuhi, kembali ke definisi pada label sebelumnya.</li>
-    <li>Ganti nilai ke dalam rumus selangkah demi selangkah — satu baris untuk satu operasi — supaya titik kekeliruan mudah dilacak.</li>
-    <li>Periksa hasil dengan taksiran kasar dan dengan memasukkannya kembali ke hubungan awal; hasil baru diterima bila kedua pemeriksaan itu lolos.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Contoh yang dikerjakan sampai tuntas memakai sebuah soal terstruktur tentang keterkaitan kuantitas dalam campuran (mole fraction) dengan bahasan lain di buku ini yang memuat kuantitas dalam campuran (mole fraction): diketahui dan ditanyakan ditulis lebih dulu, pakem eksergi mengukur bagian energi yang dapat menjadi kerja diterapkan pada kuantitas dalam campuran (mole fraction) baris demi baris disertai alasan tiap langkah, dan hasil akhirnya ditafsirkan kembali ke bunyi soal — tidak berhenti pada angka.</p>
-  <ul>
-    <li>Soal tiruan: kerjakan kembali contoh dengan data pada kuantitas dalam campuran (mole fraction) diganti; selesaikan sebelum membuka pembahasan.</li>
-    <li>Soal ubahan: tukar besaran yang ditanyakan pada kuantitas dalam campuran (mole fraction), lalu tunjukkan langkah mana yang berubah karenanya.</li>
-    <li>Soal penalaran: periksa pengerjaan teman yang disediakan di subbab ini, temukan baris pertamanya yang keliru, dan perbaiki dengan alasan tertulis.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Di sini keterkaitan kuantitas dalam campuran (mole fraction) dengan bahasan lain di buku ini dibatasi pada pokok judul subbab ini saja. Ruang subbab sebelumnya ("Pengertian kuantitas dalam campuran (mole fraction) dan kedudukannya dalam bab ini") dan subbab berikutnya ("Batas keabsahan dan kegagalan model kuantitas dalam campuran (mole fraction)") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Pengertian kuantitas dalam campuran (mole fraction) dan kedudukannya dalam bab ini" sebagai bekal masuk; tanpa bekal itu, kuantitas dalam campuran (mole fraction) kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Batas keabsahan dan kegagalan model kuantitas dalam campuran (mole fraction)", yang memakai pokok ini sebagai langkah awal pengerjaannya. Pada peta cabang Konversi Energi dan Termofluida, pokok ini bertumpu pada pakem Hukum I: neraca energi masuk-keluar-ubah simpanan dan menjadi prasyarat membaca pakem lain dalam bab yang sama.</p>
-
+  <h4>Tujuan</h4><p>Membedakan batas atas yang diizinkan K_p dari hasil nyata yang dicapai di reaktor.</p>
+  <h4>Poin bahasan</h4><p>Konversi kesetimbangan X_eq sebagai langit-langit termodinamika; konversi aktual X_act ≤ X_eq karena keterbatasan waktu tinggal dan laju reaksi.</p>
+  <h4>Definisi &amp; notasi</h4><p>X_act ≤ X_eq; rujukan Moran et al. (2018).</p>
+  <h4>Rumus &amp; prosedur</h4><p>Langkah 1) hitung batas X_eq menggunakan K_p dari Bab 4–6, 2) bandingkan hasil pengukuran reaktor terhadap batas atas tersebut.</p>
+  <h4>Contoh &amp; latihan</h4><p>Contoh: bila hasil uji sebuah reaktor dilaporkan melebihi batas X_eq pada suhu dan tekanan yang sama, pasti terjadi galat ukur suhu/komposisi atau ada reaksi samping yang belum diperhitungkan. Latihan: sebutkan 2 faktor penyebab X_act jauh di bawah X_eq.</p>
+  <h4>Batas Cakupan</h4><p>Tidak membahas katalisis heterogen maupun keracunan katalis.</p>
+  <h4>Keterkaitan</h4><p>Menyatukan pemahaman Termodinamika (Buku 71) sebagai pagar batas bagi desain Kimia.</p>
+  <h4>Kesalahan umum</h4><p>Merancang reaktor raksasa untuk mengejar konversi 99% padahal batas X_eq termodinamika hanya 65%.</p>
   </details>
 
   <details>
-  <summary><h3>C. Batas keabsahan dan kegagalan model kuantitas dalam campuran (mole fraction)</h3></summary>
-
+  <summary><h3>C. Manajemen Panas Reaksi pada Reaktor (Isotermal vs Adiabatik)</h3></summary>
+  <p><strong>Catatan:</strong> Subbab 11C mengulas manajemen panas reaksi pada reaktor (isotermal vs adiabatik) dalam kerangka pengantar sekilas reaktor kimia dan batas bidang.</p>
   <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan kuantitas dalam campuran (mole fraction) secara tepat dalam rangkaian keterkaitan kuantitas dalam campuran (mole fraction) dengan bahasan lain di buku ini. Tujuan ini terukur dari langkah tertulis yang lengkap pada soal setara mengenai kuantitas dalam campuran (mole fraction) — bukan dari jawaban akhir yang ditebak tanpa alasan.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok batas keabsahan dalam keterkaitan kuantitas dalam campuran (mole fraction) dengan bahasan lain di buku ini</li>
-    <li>Pokok kegagalan model kuantitas dalam campuran (mole fraction) pada subbab ini</li>
-    <li>Kerangka: eksergi mengukur bagian energi yang dapat menjadi kerja; dimensi hitung terkait: sistem, lingkungan, dan batas: tiga kata kunci analisis</li>
-    <li>Fokus bahasan: butir yang diteruskan dari pokok ini ke subbab berikutnya</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Definisi kerja yang dipakai sejak subbab ini: kuantitas dalam campuran (mole fraction) dipahami mengikuti pakem kelompok Termodinamika Teknik — tabel uap membedakan cair jenuh, campuran, dan superheat. Istilah penyusunnya — kuantitas dalam campuran (mole fraction) — didefinisikan satu per satu sebelum dipakai, dan istilah yang mirip tetapi berlainan makna ditegaskan batasnya terhadap pokok tetangga di dalam keterkaitan kuantitas dalam campuran (mole fraction) dengan bahasan lain di buku ini. Notasi serta singkatan ditulis lengkap saat pertama kali muncul (nama besaran, simbol, dan satuannya bila ada), kemudian dipakai secara konsisten sampai akhir bab; lambang yang sama tidak dibiarkan bergeser arti antar subbab.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Prosedur pada kuantitas dalam campuran (mole fraction) bertumpu pada pakem kelompok ini: eksergi mengukur bagian energi yang dapat menjadi kerja. Setiap pemakaiannya ditulis sebagai urutan langkah yang dapat diperiksa ulang oleh pembaca lain.</p>
-  <ul>
-    <li>Tulis ulang soal kuantitas dalam campuran (mole fraction) dengan kalimat sendiri: apa datanya, apa yang dicari.</li>
-    <li>Periksa syarat berlakunya pakem pada data tersebut dan tuliskan alasan pemilihan kaidahnya di tepi pengerjaan.</li>
-    <li>Kerjakan substitusi tahap demi tahap tanpa melompat baris, jaga konsistensi satuan dan tanda pada setiap baris.</li>
-    <li>Tutup dengan uji balik: cocokkan hasil terhadap taksiran awal dan terhadap bunyi pertanyaan semula.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Satu contoh penuh membuka subbab ini: dari situasi keterkaitan kuantitas dalam campuran (mole fraction) dengan bahasan lain di buku ini diambil kasus yang memuat kuantitas dalam campuran (mole fraction), lalu kuantitas dalam campuran (mole fraction) dikerjakan mengikuti pakem Hukum I: neraca energi masuk-keluar-ubah simpanan sampai diperoleh hasil yang ditafsirkan maknanya dalam situasi tersebut.</p>
-  <ul>
-    <li>Latihan meniru: selesaikan kasus sejajar dengan mengganti data kuantitas dalam campuran (mole fraction) dari contoh, tanpa mengubah urutan langkahnya.</li>
-    <li>Latihan mengubah: susun ulang kasusnya sehingga kuantitas dalam campuran (mole fraction) harus dimulai dari besaran yang berbeda, dan jelaskan penyesuaian langkahnya.</li>
-    <li>Latihan menilai: bandingkan dua pengerjaan yang sama-sama sampai ke jawaban; tentukan mana yang alasannya sah dan tulis dasar penilaiannya.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Ruang lingkup subbab ini ialah pokok judulnya di dalam keterkaitan kuantitas dalam campuran (mole fraction) dengan bahasan lain di buku ini. Ruang subbab sebelumnya ("Bukti, data, dan contoh pendukung kuantitas dalam campuran (mole fraction)") dan subbab berikutnya ("Salah tafsir yang lazim mengenai kuantitas dalam campuran (mole fraction)") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Bukti, data, dan contoh pendukung kuantitas dalam campuran (mole fraction)" sebagai bekal masuk; tanpa bekal itu, kuantitas dalam campuran (mole fraction) kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Salah tafsir yang lazim mengenai kuantitas dalam campuran (mole fraction)", yang memakai pokok ini sebagai langkah awal pengerjaannya. Dalam susunan cabang Konversi Energi dan Termofluida, subbab ini menempati simpul yang menghubungkan keterkaitan kuantitas dalam campuran (mole fraction) dengan bahasan lain di buku ini dengan pakem Rankine rasio kerja balik jauh lebih baik dari Carnot uap; menguasainya membuat pakem-pakem tetangga dalam bab ini terbaca sebagai satu kesatuan.</p>
-
+  <h4>Tujuan</h4><p>Menghubungkan tanda ΔH° reaksi dengan kebutuhan pendingin atau pemanas reaktor.</p>
+  <h4>Poin bahasan</h4><p>Reaksi eksotermik menaikkan suhu reaktor adiabatik (risiko runaway atau pergeseran K_p balik); reaksi endotermik mendinginkan campuran sehingga perlu pasokan panas.</p>
+  <h4>Definisi &amp; notasi</h4><p>Q̇ = ΔH° · r_reaksi (pengantar neraca energi); rujukan Borgnakke &amp; Sonntag (2019).</p>
+  <h4>Rumus &amp; prosedur</h4><p>Langkah 1) cek tanda ΔH°, 2) identifikasi apakah sistem butuh jaket pendingin atau tungku pemanas untuk menjaga suhu optimum K_p.</p>
+  <h4>Contoh &amp; latihan</h4><p>Contoh: pada reaksi sintesis amonia (eksotermik), panas dilepas bertahap menggunakan pendingin antar-bed agar suhu tidak naik terlalu tinggi dan menjatuhkan nilai K_p. Latihan: jelaskan efek suhu jika reaksi disosiasi endotermik dijalankan secara adiabatik.</p>
+  <h4>Batas Cakupan</h4><p>Tidak membahas analisis kestabilan termal Semenov maupun runaway safety (bidang 07 KIMIA).</p>
+  <h4>Keterkaitan</h4><p>Menghubungkan neraca entalpi (Buku 69) dengan kendali suhu K_p (Bab 7).</p>
+  <h4>Kesalahan umum</h4><p>Mengabaikan pelepasan panas reaksi saat mengevaluasi pergeseran kesetimbangan di dalam reaktor nyata.</p>
   </details>
 
   <details>
-  <summary><h3>D. Salah tafsir yang lazim mengenai kuantitas dalam campuran (mole fraction)</h3></summary>
-
+  <summary><h3>D. Pendaurulangan Aliran (Recycle) untuk Mengatasi Batas X_eq</h3></summary>
+  <p><strong>Catatan:</strong> Subbab 11D mengulas pendaurulangan aliran (recycle) untuk mengatasi batas x_eq dalam kerangka pengantar sekilas reaktor kimia dan batas bidang.</p>
   <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan kuantitas dalam campuran (mole fraction) secara tepat dalam rangkaian keterkaitan kuantitas dalam campuran (mole fraction) dengan bahasan lain di buku ini. Pada akhir subbab, pembaca sanggup membedakan kuantitas dalam campuran (mole fraction) dari pokok tetangga dalam bab yang sama dan memilih pendekatan yang tepat untuk masing-masing di dalam keterkaitan kuantitas dalam campuran (mole fraction) dengan bahasan lain di buku ini.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok salah tafsir yang lazim mengenai kuantitas dalam campuran (mole fraction) dalam keterkaitan kuantitas dalam campuran (mole fraction) dengan bahasan lain di buku ini</li>
-    <li>Kerangka: Rankine rasio kerja balik jauh lebih baik dari Carnot uap; dimensi hitung terkait: tabel uap membedakan cair jenuh, campuran, dan superheat</li>
-    <li>Fokus bahasan: kesalahan tafsir yang paling sering muncul pada pokok ini</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Definisi kerja yang dipakai sejak subbab ini: kuantitas dalam campuran (mole fraction) dipahami mengikuti pakem kelompok Termodinamika Teknik — tabel uap membedakan cair jenuh, campuran, dan superheat. Istilah penyusunnya — kuantitas dalam campuran (mole fraction) — didefinisikan satu per satu sebelum dipakai, dan istilah yang mirip tetapi berlainan makna ditegaskan batasnya terhadap pokok tetangga di dalam keterkaitan kuantitas dalam campuran (mole fraction) dengan bahasan lain di buku ini. Notasi serta singkatan ditulis lengkap saat pertama kali muncul (nama besaran, simbol, dan satuannya bila ada), kemudian dipakai secara konsisten sampai akhir bab; lambang yang sama tidak dibiarkan bergeser arti antar subbab.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Prosedur pada kuantitas dalam campuran (mole fraction) bertumpu pada pakem kelompok ini: proses isentropik adalah patokan ideal turbin dan kompresor. Setiap pemakaiannya ditulis sebagai urutan langkah yang dapat diperiksa ulang oleh pembaca lain.</p>
-  <ul>
-    <li>Tulis ulang soal kuantitas dalam campuran (mole fraction) dengan kalimat sendiri: apa datanya, apa yang dicari.</li>
-    <li>Periksa syarat berlakunya pakem pada data tersebut dan tuliskan alasan pemilihan kaidahnya di tepi pengerjaan.</li>
-    <li>Kerjakan substitusi tahap demi tahap tanpa melompat baris, jaga konsistensi satuan dan tanda pada setiap baris.</li>
-    <li>Tutup dengan uji balik: cocokkan hasil terhadap taksiran awal dan terhadap bunyi pertanyaan semula.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Satu contoh penuh membuka subbab ini: dari situasi keterkaitan kuantitas dalam campuran (mole fraction) dengan bahasan lain di buku ini diambil kasus yang memuat kuantitas dalam campuran (mole fraction), lalu kuantitas dalam campuran (mole fraction) dikerjakan mengikuti pakem eksergi mengukur bagian energi yang dapat menjadi kerja sampai diperoleh hasil yang ditafsirkan maknanya dalam situasi tersebut.</p>
-  <ul>
-    <li>Latihan meniru: selesaikan kasus sejajar dengan mengganti data kuantitas dalam campuran (mole fraction) dari contoh, tanpa mengubah urutan langkahnya.</li>
-    <li>Latihan mengubah: susun ulang kasusnya sehingga kuantitas dalam campuran (mole fraction) harus dimulai dari besaran yang berbeda, dan jelaskan penyesuaian langkahnya.</li>
-    <li>Latihan menilai: bandingkan dua pengerjaan yang sama-sama sampai ke jawaban; tentukan mana yang alasannya sah dan tulis dasar penilaiannya.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Subbab ini hanya membahas pokok pada judulnya dalam keterkaitan kuantitas dalam campuran (mole fraction) dengan bahasan lain di buku ini. Ruang subbab sebelumnya ("Batas keabsahan dan kegagalan model kuantitas dalam campuran (mole fraction)") dan subbab berikutnya ("Pertanyaan terbuka terkait kuantitas dalam campuran (mole fraction)") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Batas keabsahan dan kegagalan model kuantitas dalam campuran (mole fraction)" sebagai bekal masuk; tanpa bekal itu, kuantitas dalam campuran (mole fraction) kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Pertanyaan terbuka terkait kuantitas dalam campuran (mole fraction)", yang memakai pokok ini sebagai langkah awal pengerjaannya. Dalam susunan cabang Konversi Energi dan Termofluida, subbab ini menempati simpul yang menghubungkan keterkaitan kuantitas dalam campuran (mole fraction) dengan bahasan lain di buku ini dengan pakem Hukum I: neraca energi masuk-keluar-ubah simpanan; menguasainya membuat pakem-pakem tetangga dalam bab ini terbaca sebagai satu kesatuan.</p>
-
-  <h4>Kesalahan umum</h4>
-  <p>Pada kuantitas dalam campuran (mole fraction), kekeliruan khas pembaca adalah tertukar antara kuantitas dalam campuran (mole fraction) dan pokok tetangga dalam bab yang sama, serta lalai menuliskan satuan atau tanda pada hasil antara. Karena itu subbab ini meletakkan dua pengerjaan berdampingan — yang keliru dan yang benar — dan meminta pembaca menemukan baris pertama yang menyimpang sebelum membaca perbaikannya.</p>
-
+  <h4>Tujuan</h4><p>Menjelaskan konsep sederhana bagaimana industri meningkatkan konversi total melampaui batas satu lintasan.</p>
+  <h4>Poin bahasan</h4><p>Pemisahan produk dari reaktan yang belum bereaksi lalu mengembalikan reaktan ke umpan masuk (mis. kondensasi NH3 cair dalam sintesis amonia).</p>
+  <h4>Definisi &amp; notasi</h4><p>Konversi per lintasan vs konversi total; rujukan Cengel et al. (2019).</p>
+  <h4>Rumus &amp; prosedur</h4><p>Langkah 1) hitung konversi satu lintasan X_eq, 2) pisahkan produk setelah keluar reaktor, 3) kembalikan sisa gas ke masukan untuk siklus berikutnya.</p>
+  <h4>Contoh &amp; latihan</h4><p>Contoh: meski konversi satu lintasan sintesis amonia pada suhu industri hanya ~15%–25%, pemisahan produk dan recycle membuat efisiensi bahan baku total mendekati 98%. Latihan: jelaskan mengapa recycle membutuhkan pemisahan produk di setiap putaran.</p>
+  <h4>Batas Cakupan</h4><p>Tidak membahas desain kolom distilasi atau pemisah membran (bidang 07 KIMIA).</p>
+  <h4>Keterkaitan</h4><p>Memberikan gambaran utuh sistem proses secara singkat.</p>
+  <h4>Kesalahan umum</h4><p>Mengira rendahnya nilai X_eq per lintasan selalu berarti suatu reaksi tidak layak secara ekonomi.</p>
   </details>
 
   <details>
-  <summary><h3>E. Pertanyaan terbuka terkait kuantitas dalam campuran (mole fraction)</h3></summary>
-
+  <summary><h3>E. Peta Batas Menuju Bidang 07 Kimia</h3></summary>
+  <p><strong>Catatan:</strong> Subbab 11E mengulas peta batas menuju bidang 07 kimia dalam kerangka pengantar sekilas reaktor kimia dan batas bidang.</p>
   <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan kuantitas dalam campuran (mole fraction) secara tepat dalam rangkaian keterkaitan kuantitas dalam campuran (mole fraction) dengan bahasan lain di buku ini. Pada akhir subbab, pembaca sanggup membedakan kuantitas dalam campuran (mole fraction) dari pokok tetangga dalam bab yang sama dan memilih pendekatan yang tepat untuk masing-masing di dalam keterkaitan kuantitas dalam campuran (mole fraction) dengan bahasan lain di buku ini.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok pertanyaan terbuka terkait kuantitas dalam campuran (mole fraction) dalam keterkaitan kuantitas dalam campuran (mole fraction) dengan bahasan lain di buku ini</li>
-    <li>Kerangka: Hukum I: neraca energi masuk-keluar-ubah simpanan; kerangka kerja terkait: proses isentropik adalah patokan ideal turbin dan kompresor</li>
-    <li>Fokus bahasan: kesalahan tafsir yang paling sering muncul pada pokok ini</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Pengertian pokok yang dikunci di subbab ini ialah kuantitas dalam campuran (mole fraction), dibaca persis dalam pakem kelompok Termodinamika Teknik: tabel uap membedakan cair jenuh, campuran, dan superheat. Pembaca dikenalkan pada kosakata pokoknya — kuantitas dalam campuran (mole fraction) — beserta notasi penulisannya sebelum masuk ke pengerjaan. Bila satu lambang muncul dalam dua konteks di keterkaitan kuantitas dalam campuran (mole fraction) dengan bahasan lain di buku ini, perbedaannya ditandai secara eksplisit agar tidak terbawa keliru ke subbab berikutnya.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Rumus tumpuan subbab ini adalah pakem kelompok berikut: sistem, lingkungan, dan batas: tiga kata kunci analisis. Hubungan itu dipakai hanya setelah syarat pada data terpenuhi, bukan dihafal lepas dari konteks kuantitas dalam campuran (mole fraction).</p>
-  <ul>
-    <li>Catat besaran yang diketahui dan yang ditanyakan pada kuantitas dalam campuran (mole fraction), lengkap dengan satuan dan tandanya.</li>
-    <li>Tentukan kaidah dari pakem di atas yang syaratnya cocok dengan data; bila syaratnya tidak terpenuhi, kembali ke definisi pada label sebelumnya.</li>
-    <li>Ganti nilai ke dalam rumus selangkah demi selangkah — satu baris untuk satu operasi — supaya titik kekeliruan mudah dilacak.</li>
-    <li>Periksa hasil dengan taksiran kasar dan dengan memasukkannya kembali ke hubungan awal; hasil baru diterima bila kedua pemeriksaan itu lolos.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Contoh yang dikerjakan sampai tuntas memakai sebuah soal terstruktur tentang keterkaitan kuantitas dalam campuran (mole fraction) dengan bahasan lain di buku ini yang memuat kuantitas dalam campuran (mole fraction): diketahui dan ditanyakan ditulis lebih dulu, pakem entropi generasi selalu &amp;gt;= 0 pada sistem terisolasi diterapkan pada kuantitas dalam campuran (mole fraction) baris demi baris disertai alasan tiap langkah, dan hasil akhirnya ditafsirkan kembali ke bunyi soal — tidak berhenti pada angka.</p>
-  <ul>
-    <li>Soal tiruan: kerjakan kembali contoh dengan data pada kuantitas dalam campuran (mole fraction) diganti; selesaikan sebelum membuka pembahasan.</li>
-    <li>Soal ubahan: tukar besaran yang ditanyakan pada kuantitas dalam campuran (mole fraction), lalu tunjukkan langkah mana yang berubah karenanya.</li>
-    <li>Soal penalaran: periksa pengerjaan teman yang disediakan di subbab ini, temukan baris pertamanya yang keliru, dan perbaiki dengan alasan tertulis.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Ruang lingkup subbab ini ialah pokok judulnya di dalam keterkaitan kuantitas dalam campuran (mole fraction) dengan bahasan lain di buku ini. Ruang subbab sebelumnya ("Salah tafsir yang lazim mengenai kuantitas dalam campuran (mole fraction)") dan subbab berikutnya ("Sejarah singkat pemahaman tentang kuantitas dalam campuran (mole fraction)") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Salah tafsir yang lazim mengenai kuantitas dalam campuran (mole fraction)" sebagai bekal masuk; tanpa bekal itu, kuantitas dalam campuran (mole fraction) kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Sejarah singkat pemahaman tentang kuantitas dalam campuran (mole fraction)", yang memakai pokok ini sebagai langkah awal pengerjaannya. Pada peta cabang Konversi Energi dan Termofluida, pokok ini bertumpu pada pakem Rankine rasio kerja balik jauh lebih baik dari Carnot uap dan menjadi prasyarat membaca pakem lain dalam bab yang sama.</p>
-
-  </details>
-
-  <details>
-  <summary><h3>F. Sejarah singkat pemahaman tentang kuantitas dalam campuran (mole fraction)</h3></summary>
-
-  <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan kuantitas dalam campuran (mole fraction) secara tepat dalam rangkaian keterkaitan kuantitas dalam campuran (mole fraction) dengan bahasan lain di buku ini. Tujuan ini terukur dari langkah tertulis yang lengkap pada soal setara mengenai kuantitas dalam campuran (mole fraction) — bukan dari jawaban akhir yang ditebak tanpa alasan.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok sejarah singkat pemahaman tentang kuantitas dalam campuran (mole fraction) dalam keterkaitan kuantitas dalam campuran (mole fraction) dengan bahasan lain di buku ini</li>
-    <li>Kerangka: eksergi mengukur bagian energi yang dapat menjadi kerja; kerangka kerja terkait: entropi generasi selalu &gt;= 0 pada sistem terisolasi</li>
-    <li>Fokus bahasan: butir yang diteruskan dari pokok ini ke subbab berikutnya</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Pengertian pokok yang dikunci di subbab ini ialah kuantitas dalam campuran (mole fraction), dibaca persis dalam pakem kelompok Termodinamika Teknik: tabel uap membedakan cair jenuh, campuran, dan superheat. Pembaca dikenalkan pada kosakata pokoknya — kuantitas dalam campuran (mole fraction) — beserta notasi penulisannya sebelum masuk ke pengerjaan. Bila satu lambang muncul dalam dua konteks di keterkaitan kuantitas dalam campuran (mole fraction) dengan bahasan lain di buku ini, perbedaannya ditandai secara eksplisit agar tidak terbawa keliru ke subbab berikutnya.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Rumus tumpuan subbab ini adalah pakem kelompok berikut: sistem, lingkungan, dan batas: tiga kata kunci analisis. Hubungan itu dipakai hanya setelah syarat pada data terpenuhi, bukan dihafal lepas dari konteks kuantitas dalam campuran (mole fraction).</p>
-  <ul>
-    <li>Catat besaran yang diketahui dan yang ditanyakan pada kuantitas dalam campuran (mole fraction), lengkap dengan satuan dan tandanya.</li>
-    <li>Tentukan kaidah dari pakem di atas yang syaratnya cocok dengan data; bila syaratnya tidak terpenuhi, kembali ke definisi pada label sebelumnya.</li>
-    <li>Ganti nilai ke dalam rumus selangkah demi selangkah — satu baris untuk satu operasi — supaya titik kekeliruan mudah dilacak.</li>
-    <li>Periksa hasil dengan taksiran kasar dan dengan memasukkannya kembali ke hubungan awal; hasil baru diterima bila kedua pemeriksaan itu lolos.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Contoh yang dikerjakan sampai tuntas memakai sebuah soal terstruktur tentang keterkaitan kuantitas dalam campuran (mole fraction) dengan bahasan lain di buku ini yang memuat kuantitas dalam campuran (mole fraction): diketahui dan ditanyakan ditulis lebih dulu, pakem entropi generasi selalu &amp;gt;= 0 pada sistem terisolasi diterapkan pada kuantitas dalam campuran (mole fraction) baris demi baris disertai alasan tiap langkah, dan hasil akhirnya ditafsirkan kembali ke bunyi soal — tidak berhenti pada angka.</p>
-  <ul>
-    <li>Soal tiruan: kerjakan kembali contoh dengan data pada kuantitas dalam campuran (mole fraction) diganti; selesaikan sebelum membuka pembahasan.</li>
-    <li>Soal ubahan: tukar besaran yang ditanyakan pada kuantitas dalam campuran (mole fraction), lalu tunjukkan langkah mana yang berubah karenanya.</li>
-    <li>Soal penalaran: periksa pengerjaan teman yang disediakan di subbab ini, temukan baris pertamanya yang keliru, dan perbaiki dengan alasan tertulis.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Ruang lingkup subbab ini ialah pokok judulnya di dalam keterkaitan kuantitas dalam campuran (mole fraction) dengan bahasan lain di buku ini. Ruang subbab sebelumnya ("Pertanyaan terbuka terkait kuantitas dalam campuran (mole fraction)") dan subbab berikutnya ("Teknik pengukuran yang terkait dengan kuantitas dalam campuran (mole fraction)") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Pertanyaan terbuka terkait kuantitas dalam campuran (mole fraction)" sebagai bekal masuk; tanpa bekal itu, kuantitas dalam campuran (mole fraction) kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Teknik pengukuran yang terkait dengan kuantitas dalam campuran (mole fraction)", yang memakai pokok ini sebagai langkah awal pengerjaannya. Pada peta cabang Konversi Energi dan Termofluida, pokok ini bertumpu pada pakem Hukum I: neraca energi masuk-keluar-ubah simpanan dan menjadi prasyarat membaca pakem lain dalam bab yang sama.</p>
-
-  </details>
-
-  <details>
-  <summary><h3>G. Teknik pengukuran yang terkait dengan kuantitas dalam campuran (mole fraction)</h3></summary>
-
-  <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan kuantitas dalam campuran (mole fraction) secara tepat dalam rangkaian keterkaitan kuantitas dalam campuran (mole fraction) dengan bahasan lain di buku ini. Tujuan ini terukur dari langkah tertulis yang lengkap pada soal setara mengenai kuantitas dalam campuran (mole fraction) — bukan dari jawaban akhir yang ditebak tanpa alasan.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok teknik pengukuran yang terkait dengan kuantitas dalam campuran (mole fraction) dalam keterkaitan kuantitas dalam campuran (mole fraction) dengan bahasan lain di buku ini</li>
-    <li>Kerangka: Rankine rasio kerja balik jauh lebih baik dari Carnot uap; dimensi hitung terkait: tabel uap membedakan cair jenuh, campuran, dan superheat</li>
-    <li>Fokus bahasan: butir yang diteruskan dari pokok ini ke subbab berikutnya</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Definisi kerja yang dipakai sejak subbab ini: kuantitas dalam campuran (mole fraction) dipahami mengikuti pakem kelompok Termodinamika Teknik — tabel uap membedakan cair jenuh, campuran, dan superheat. Pembaca dikenalkan pada kosakata pokoknya — kuantitas dalam campuran (mole fraction) — beserta notasi penulisannya sebelum masuk ke pengerjaan. Bila satu lambang muncul dalam dua konteks di keterkaitan kuantitas dalam campuran (mole fraction) dengan bahasan lain di buku ini, perbedaannya ditandai secara eksplisit agar tidak terbawa keliru ke subbab berikutnya.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Prosedur pada kuantitas dalam campuran (mole fraction) bertumpu pada pakem kelompok ini: proses isentropik adalah patokan ideal turbin dan kompresor. Setiap pemakaiannya ditulis sebagai urutan langkah yang dapat diperiksa ulang oleh pembaca lain.</p>
-  <ul>
-    <li>Tulis ulang soal kuantitas dalam campuran (mole fraction) dengan kalimat sendiri: apa datanya, apa yang dicari.</li>
-    <li>Periksa syarat berlakunya pakem pada data tersebut dan tuliskan alasan pemilihan kaidahnya di tepi pengerjaan.</li>
-    <li>Kerjakan substitusi tahap demi tahap tanpa melompat baris, jaga konsistensi satuan dan tanda pada setiap baris.</li>
-    <li>Tutup dengan uji balik: cocokkan hasil terhadap taksiran awal dan terhadap bunyi pertanyaan semula.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Satu contoh penuh membuka subbab ini: dari situasi keterkaitan kuantitas dalam campuran (mole fraction) dengan bahasan lain di buku ini diambil kasus yang memuat kuantitas dalam campuran (mole fraction), lalu kuantitas dalam campuran (mole fraction) dikerjakan mengikuti pakem Hukum I: neraca energi masuk-keluar-ubah simpanan sampai diperoleh hasil yang ditafsirkan maknanya dalam situasi tersebut.</p>
-  <ul>
-    <li>Latihan meniru: selesaikan kasus sejajar dengan mengganti data kuantitas dalam campuran (mole fraction) dari contoh, tanpa mengubah urutan langkahnya.</li>
-    <li>Latihan mengubah: susun ulang kasusnya sehingga kuantitas dalam campuran (mole fraction) harus dimulai dari besaran yang berbeda, dan jelaskan penyesuaian langkahnya.</li>
-    <li>Latihan menilai: bandingkan dua pengerjaan yang sama-sama sampai ke jawaban; tentukan mana yang alasannya sah dan tulis dasar penilaiannya.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Subbab ini hanya membahas pokok pada judulnya dalam keterkaitan kuantitas dalam campuran (mole fraction) dengan bahasan lain di buku ini. Ruang subbab sebelumnya ("Sejarah singkat pemahaman tentang kuantitas dalam campuran (mole fraction)") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Sejarah singkat pemahaman tentang kuantitas dalam campuran (mole fraction)" sebagai bekal masuk; tanpa bekal itu, kuantitas dalam campuran (mole fraction) kehilangan titik berangkatnya. Sebagai subbab penutup bab, pokok ini merangkum bekal keterkaitan kuantitas dalam campuran (mole fraction) dengan bahasan lain di buku ini untuk dipakai pada bab berikutnya, "Mekanisme di balik kesetimbangan kimia pengantar: konstanta kesetimbangan Kp dan Kc". Dalam susunan cabang Konversi Energi dan Termofluida, subbab ini menempati simpul yang menghubungkan keterkaitan kuantitas dalam campuran (mole fraction) dengan bahasan lain di buku ini dengan pakem eksergi mengukur bagian energi yang dapat menjadi kerja; menguasainya membuat pakem-pakem tetangga dalam bab ini terbaca sebagai satu kesatuan.</p>
-
-  <h4>Kesalahan umum</h4>
-  <p>Pada kuantitas dalam campuran (mole fraction), kekeliruan khas pembaca adalah tertukar antara kuantitas dalam campuran (mole fraction) dan pokok tetangga dalam bab yang sama, serta lalai menuliskan satuan atau tanda pada hasil antara. Karena itu subbab ini meletakkan dua pengerjaan berdampingan — yang keliru dan yang benar — dan meminta pembaca menemukan baris pertama yang menyimpang sebelum membaca perbaikannya.</p>
-
+  <h4>Tujuan</h4><p>Menegaskan topik lanjutan mana yang dipelajari pada buku-buku bidang Kimia dan Teknik Kimia.</p>
+  <h4>Poin bahasan</h4><p>Kinetika reaksi penuh, mekanisme katalis, neraca massa pabrik lengkap, kimia organik, dan desain reaktor industri berada di luar cakupan Teknik Mesin/Termodinamika Teknik.</p>
+  <h4>Definisi &amp; notasi</h4><p>Batas kurikulum lintas bidang; rujukan Moran et al. (2018).</p>
+  <h4>Rumus &amp; prosedur</h4><p>Langkah 1) gunakan Buku 71 untuk menetapkan batas termodinamika K_p, K_c, disosiasi, dan ΔG°, 2) lanjutkan ke literatur bidang 07 KIMIA untuk desain reaktor detail.</p>
+  <h4>Contoh &amp; latihan</h4><p>Contoh: insinyur mesin menggunakan Buku 71 untuk menghitung disosiasi CO2 di turbin gas, sementara insinyur kimia melanjutkannya untuk merancang kolom sintesis amonia. Latihan: identifikasi topik mana yang cocok masuk ke buku ini vs bidang 07 KIMIA.</p>
+  <h4>Batas Cakupan</h4><p>Tidak merinci struktur kurikulum nasional teknik kimia.</p>
+  <h4>Keterkaitan</h4><p>Menutup kelompok aplikasi Bab 9–11 dan membuka topik lanjutan ringkas Bab 12–18.</p>
+  <h4>Kesalahan umum</h4><p>Mencoba merancang reaktor industri lengkap hanya menggunakan data kesetimbangan K_p tanpa data kinetika.</p>
   </details>
 
 </details>
 
 <details>
-<summary><h2>Bab 12: Mekanisme di balik kesetimbangan kimia pengantar: konstanta kesetimbangan Kp dan Kc</h2></summary>
+<summary><h2>Bab 12: Pengantar Pembentukan NO_x dan Reaksi Simultan Sederhana</h2></summary>
 
-<p><em>Konteks bab:</em> Ruang lingkup bab ini adalah bagian dari buku "Kesetimbangan dan Reaksi Kimia Pengantar" (Bidang Teknik Mesin, cabang Konversi Energi dan Termofluida, kelompok Termodinamika Teknik). Isi bab bergerak melalui pengertian kesetimbangan kimia pengantar: konstanta kesetimbangan Kp dan Kc dan kedudukannya dalam bab ini; Besaran penentu dan hubungan dasar kesetimbangan kimia pengantar: konstanta kesetimbangan Kp dan Kc; Bukti, data, dan contoh pendukung kesetimbangan kimia pengantar: konstanta kesetimbangan Kp dan Kc; Pertanyaan terbuka terkait kesetimbangan kimia pengantar: konstanta kesetimbangan Kp dan Kc. Uraian lengkapnya mengikuti Batas Cakupan buku yang tertulis pada awal berkas, dengan mekanisme di balik kesetimbangan kimia pengantar: konstanta kesetimbangan Kp dan Kc sebagai benang merah bahasannya.</p>
+<p><strong>Catatan:</strong> Bab ini mengenalkan reaksi suhu tinggi tambahan di ruang bakar (reaksi NO) serta konsep reaksi simultan tanpa memasuki simulasi kimia multipel kompleks.</p>
 
   <details>
-  <summary><h3>A. Pengertian kesetimbangan kimia pengantar: konstanta kesetimbangan Kp dan Kc dan kedudukannya dalam bab ini</h3></summary>
-
+  <summary><h3>A. Kesetimbangan Pembentukan NO di Suhu Tinggi</h3></summary>
+  <p><strong>Catatan:</strong> Subbab 12A mengulas kesetimbangan pembentukan no di suhu tinggi dalam kerangka pengantar pembentukan no_x dan reaksi simultan sederhana.</p>
   <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan kesetimbangan kimia pengantar: konstanta kesetimbangan Kp dan Kc secara tepat dalam rangkaian mekanisme di balik kesetimbangan kimia pengantar: konstanta kesetimbangan Kp dan Kc. Tujuan ini terukur dari langkah tertulis yang lengkap pada soal setara mengenai kesetimbangan kimia pengantar: konstanta kesetimbangan Kp — bukan dari jawaban akhir yang ditebak tanpa alasan.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok pengertian kesetimbangan kimia pengantar: konstanta kesetimbangan Kp dalam mekanisme di balik kesetimbangan kimia pengantar: konstanta kesetimbangan Kp dan Kc</li>
-    <li>Pokok kedudukannya dalam bab ini pada subbab ini</li>
-    <li>Kerangka: tabel uap membedakan cair jenuh, campuran, dan superheat; dimensi hitung terkait: Rankine rasio kerja balik jauh lebih baik dari Carnot uap</li>
-    <li>Fokus bahasan: butir yang diteruskan dari pokok ini ke subbab berikutnya</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Definisi kerja yang dipakai sejak subbab ini: kesetimbangan kimia pengantar: konstanta kesetimbangan Kp dan Kc dipahami mengikuti pakem kelompok Termodinamika Teknik — Rankine rasio kerja balik jauh lebih baik dari Carnot uap. Unsur istilah yang menyusunnya (kesetimbangan kimia pengantar: konstanta kesetimbangan Kp) diurai lebih dulu, sebab kekeliruan pada mekanisme di balik kesetimbangan kimia pengantar: konstanta kesetimbangan Kp dan Kc umumnya berawal dari istilah yang tertukar. Setiap lambang diperkenalkan bersama nama besaran dan satuannya, lalu dipertahankan maknanya sampai bab berakhir.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Prosedur pada kesetimbangan kimia pengantar: konstanta kesetimbangan Kp dan Kc bertumpu pada pakem kelompok ini: tabel uap membedakan cair jenuh, campuran, dan superheat. Setiap pemakaiannya ditulis sebagai urutan langkah yang dapat diperiksa ulang oleh pembaca lain.</p>
-  <ul>
-    <li>Tulis ulang soal kesetimbangan kimia pengantar: konstanta kesetimbangan Kp dan Kc dengan kalimat sendiri: apa datanya, apa yang dicari.</li>
-    <li>Periksa syarat berlakunya pakem pada data tersebut dan tuliskan alasan pemilihan kaidahnya di tepi pengerjaan.</li>
-    <li>Kerjakan substitusi tahap demi tahap tanpa melompat baris, jaga konsistensi satuan dan tanda pada setiap baris.</li>
-    <li>Tutup dengan uji balik: cocokkan hasil terhadap taksiran awal dan terhadap bunyi pertanyaan semula.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Satu contoh penuh membuka subbab ini: dari situasi mekanisme di balik kesetimbangan kimia pengantar: konstanta kesetimbangan Kp dan Kc diambil kasus yang memuat kesetimbangan kimia pengantar: konstanta kesetimbangan Kp, lalu kesetimbangan kimia pengantar: konstanta kesetimbangan Kp dan Kc dikerjakan mengikuti pakem sistem, lingkungan, dan batas: tiga kata kunci analisis sampai diperoleh hasil yang ditafsirkan maknanya dalam situasi tersebut.</p>
-  <ul>
-    <li>Latihan meniru: selesaikan kasus sejajar dengan mengganti data kesetimbangan kimia pengantar: konstanta kesetimbangan Kp dari contoh, tanpa mengubah urutan langkahnya.</li>
-    <li>Latihan mengubah: susun ulang kasusnya sehingga kesetimbangan kimia pengantar: konstanta kesetimbangan Kp dan Kc harus dimulai dari besaran yang berbeda, dan jelaskan penyesuaian langkahnya.</li>
-    <li>Latihan menilai: bandingkan dua pengerjaan yang sama-sama sampai ke jawaban; tentukan mana yang alasannya sah dan tulis dasar penilaiannya.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Di sini mekanisme di balik kesetimbangan kimia pengantar: konstanta kesetimbangan Kp dan Kc dibatasi pada pokok judul subbab ini saja. Ruang subbab berikutnya ("Besaran penentu dan hubungan dasar kesetimbangan kimia pengantar: konstanta kesetimbangan Kp dan Kc") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Sebagai subbab pembuka, kesetimbangan kimia pengantar: konstanta kesetimbangan Kp dan Kc meletakkan bekal bagi seluruh rangkaian mekanisme di balik kesetimbangan kimia pengantar: konstanta kesetimbangan Kp dan Kc. Ke depan, hasilnya diteruskan ke "Besaran penentu dan hubungan dasar kesetimbangan kimia pengantar: konstanta kesetimbangan Kp dan Kc", yang memakai pokok ini sebagai langkah awal pengerjaannya. Dalam susunan cabang Konversi Energi dan Termofluida, subbab ini menempati simpul yang menghubungkan mekanisme di balik kesetimbangan kimia pengantar: konstanta kesetimbangan Kp dan Kc dengan pakem Hukum I: neraca energi masuk-keluar-ubah simpanan; menguasainya membuat pakem-pakem tetangga dalam bab ini terbaca sebagai satu kesatuan.</p>
-
+  <h4>Tujuan</h4><p>Menjelaskan mengapa nitrogen udara mulai bereaksi dengan oksigen saat suhu melampaui 1.800 K.</p>
+  <h4>Poin bahasan</h4><p>Reaksi 0,5 N2 + 0,5 O2 ↔ NO (Δn = 0, endotermik kuat); pengaruh eksponensial suhu terhadap K_p; ketidaktergantungan terhadap tekanan.</p>
+  <h4>Definisi &amp; notasi</h4><p>K_p = P_NO / (P_N2^0,5 · P_O2^0,5); rujukan Cengel et al. (2019).</p>
+  <h4>Rumus &amp; prosedur</h4><p>Langkah 1) cek nilai K_p pembentukan NO pada 2.000 K dan 2.500 K, 2) perhatikan bahwa Δn = 0 sehingga menaikkan tekanan tidak menekan NO secara termodinamika.</p>
+  <h4>Contoh &amp; latihan</h4><p>Contoh: karena pembentukan NO bersifat endotermik, menurunkan suhu puncak ruang bakar adalah strategi utama menekan pembentukan NO kesetimbangan. Latihan: jelaskan mengapa NO tetap sulit dihindari pada mesin diesel bersuhu nyala tinggi.</p>
+  <h4>Batas Cakupan</h4><p>Tidak membahas mekanisme kinetika Zeldovich/prompt NO_x penuh (bidang 07 KIMIA).</p>
+  <h4>Keterkaitan</h4><p>Menghubungkan prinsip van &#x27;t Hoff Bab 7 dengan isu emisi termal.</p>
+  <h4>Kesalahan umum</h4><p>Mengira menaikkan tekanan ruang bakar menurunkan konsentrasi NO sebagaimana menekan disosiasi CO2.</p>
   </details>
 
   <details>
-  <summary><h3>B. Besaran penentu dan hubungan dasar kesetimbangan kimia pengantar: konstanta kesetimbangan Kp dan Kc</h3></summary>
-
+  <summary><h3>B. Konsep Reaksi Simultan (CO2 dan H2O Bersamaan)</h3></summary>
+  <p><strong>Catatan:</strong> Subbab 12B mengulas konsep reaksi simultan (co2 dan h2o bersamaan) dalam kerangka pengantar pembentukan no_x dan reaksi simultan sederhana.</p>
   <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan kesetimbangan kimia pengantar: konstanta kesetimbangan Kp dan Kc secara tepat dalam rangkaian mekanisme di balik kesetimbangan kimia pengantar: konstanta kesetimbangan Kp dan Kc. Tujuan ini terukur dari langkah tertulis yang lengkap pada soal setara mengenai kesetimbangan kimia pengantar: konstanta kesetimbangan Kp — bukan dari jawaban akhir yang ditebak tanpa alasan.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok besaran penentu dalam mekanisme di balik kesetimbangan kimia pengantar: konstanta kesetimbangan Kp dan Kc</li>
-    <li>Pokok hubungan dasar kesetimbangan kimia pengantar: konstanta kesetimbangan Kp pada subbab ini</li>
-    <li>Kerangka: tabel uap membedakan cair jenuh, campuran, dan superheat; kerangka kerja terkait: Rankine rasio kerja balik jauh lebih baik dari Carnot uap</li>
-    <li>Fokus bahasan: besaran penentu hasil pada pokok ini</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Pengertian pokok yang dikunci di subbab ini ialah kesetimbangan kimia pengantar: konstanta kesetimbangan Kp dan Kc, dibaca persis dalam pakem kelompok Termodinamika Teknik: Rankine rasio kerja balik jauh lebih baik dari Carnot uap. Unsur istilah yang menyusunnya (kesetimbangan kimia pengantar: konstanta kesetimbangan Kp) diurai lebih dulu, sebab kekeliruan pada mekanisme di balik kesetimbangan kimia pengantar: konstanta kesetimbangan Kp dan Kc umumnya berawal dari istilah yang tertukar. Setiap lambang diperkenalkan bersama nama besaran dan satuannya, lalu dipertahankan maknanya sampai bab berakhir.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Rumus tumpuan subbab ini adalah pakem kelompok berikut: sistem, lingkungan, dan batas: tiga kata kunci analisis. Hubungan itu dipakai hanya setelah syarat pada data terpenuhi, bukan dihafal lepas dari konteks kesetimbangan kimia pengantar: konstanta kesetimbangan Kp dan Kc.</p>
-  <ul>
-    <li>Catat besaran yang diketahui dan yang ditanyakan pada kesetimbangan kimia pengantar: konstanta kesetimbangan Kp dan Kc, lengkap dengan satuan dan tandanya.</li>
-    <li>Tentukan kaidah dari pakem di atas yang syaratnya cocok dengan data; bila syaratnya tidak terpenuhi, kembali ke definisi pada label sebelumnya.</li>
-    <li>Ganti nilai ke dalam rumus selangkah demi selangkah — satu baris untuk satu operasi — supaya titik kekeliruan mudah dilacak.</li>
-    <li>Periksa hasil dengan taksiran kasar dan dengan memasukkannya kembali ke hubungan awal; hasil baru diterima bila kedua pemeriksaan itu lolos.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Contoh yang dikerjakan sampai tuntas memakai sebuah soal terstruktur tentang mekanisme di balik kesetimbangan kimia pengantar: konstanta kesetimbangan Kp dan Kc yang memuat kesetimbangan kimia pengantar: konstanta kesetimbangan Kp: diketahui dan ditanyakan ditulis lebih dulu, pakem tabel uap membedakan cair jenuh, campuran, dan superheat diterapkan pada kesetimbangan kimia pengantar: konstanta kesetimbangan Kp dan Kc baris demi baris disertai alasan tiap langkah, dan hasil akhirnya ditafsirkan kembali ke bunyi soal — tidak berhenti pada angka.</p>
-  <ul>
-    <li>Soal tiruan: kerjakan kembali contoh dengan data pada kesetimbangan kimia pengantar: konstanta kesetimbangan Kp diganti; selesaikan sebelum membuka pembahasan.</li>
-    <li>Soal ubahan: tukar besaran yang ditanyakan pada kesetimbangan kimia pengantar: konstanta kesetimbangan Kp dan Kc, lalu tunjukkan langkah mana yang berubah karenanya.</li>
-    <li>Soal penalaran: periksa pengerjaan teman yang disediakan di subbab ini, temukan baris pertamanya yang keliru, dan perbaiki dengan alasan tertulis.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Di sini mekanisme di balik kesetimbangan kimia pengantar: konstanta kesetimbangan Kp dan Kc dibatasi pada pokok judul subbab ini saja. Ruang subbab sebelumnya ("Pengertian kesetimbangan kimia pengantar: konstanta kesetimbangan Kp dan Kc dan kedudukannya dalam bab ini") dan subbab berikutnya ("Bukti, data, dan contoh pendukung kesetimbangan kimia pengantar: konstanta kesetimbangan Kp dan Kc") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Pengertian kesetimbangan kimia pengantar: konstanta kesetimbangan Kp dan Kc dan kedudukannya dalam bab ini" sebagai bekal masuk; tanpa bekal itu, kesetimbangan kimia pengantar: konstanta kesetimbangan Kp dan Kc kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Bukti, data, dan contoh pendukung kesetimbangan kimia pengantar: konstanta kesetimbangan Kp dan Kc", yang memakai pokok ini sebagai langkah awal pengerjaannya. Pada peta cabang Konversi Energi dan Termofluida, pokok ini bertumpu pada pakem proses isentropik adalah patokan ideal turbin dan kompresor dan menjadi prasyarat membaca pakem lain dalam bab yang sama.</p>
-
-  <h4>Kesalahan umum</h4>
-  <p>Kekeliruan yang paling sering muncul pada kesetimbangan kimia pengantar: konstanta kesetimbangan Kp dan Kc ialah melompat ke hitungan sebelum memeriksa syarat kaidah yang dipakai (sistem, lingkungan, dan batas: tiga kata kunci analisis); hasilnya tampak rapi padahal tidak berlaku. Subbab ini menandai titik periksa syarat itu secara eksplisit dan menampilkan satu pengerjaan keliru yang lalu diperbaiki baris demi baris.</p>
-
+  <h4>Tujuan</h4><p>Memahami mengapa perhitungan kesetimbangan pembakaran nyata membutuhkan lebih dari satu persamaan K_p.</p>
+  <h4>Poin bahasan</h4><p>Spesies CO2, CO, H2O, H2, dan O2 saling berbagi oksigen bebas yang sama; kebutuhan menyelesaikan dua persamaan K_p secara serentak bersama neraca atom C, H, dan O.</p>
+  <h4>Definisi &amp; notasi</h4><p>Neraca atom: N_C, N_H, N_O konstan; rujukan Moran et al. (2018).</p>
+  <h4>Rumus &amp; prosedur</h4><p>Langkah 1) tulis neraca jumlah atom setiap unsur (C, H, O, N), 2) tulis persamaan K_p independen sejumlah derajat kebebasan reaksi, 3) selesaikan simultan dengan perangkat lunak.</p>
+  <h4>Contoh &amp; latihan</h4><p>Contoh: reaksi water-gas shift (CO + H2O ↔ CO2 + H2) merupakan kombinasi linier dari disosiasi CO2 dan H2O sehingga nilai K_p-nya otomatis diturunkan dari keduanya. Latihan: sebutkan mengapa neraca jumlah atom selalu berlaku meskipun reaksi kimia berjalan bolak-balik.</p>
+  <h4>Batas Cakupan</h4><p>Tidak membangun solver kimia multipel matriks penuh.</p>
+  <h4>Keterkaitan</h4><p>Menutup keterkaitan reaksi disosiasi CO2 (6B) dan H2O (6C).</p>
+  <h4>Kesalahan umum</h4><p>Menyelesaikan disosiasi CO2 dan H2O secara terpisah sepenuhnya tanpa berbagi mol O2 yang sama.</p>
   </details>
 
   <details>
-  <summary><h3>C. Bukti, data, dan contoh pendukung kesetimbangan kimia pengantar: konstanta kesetimbangan Kp dan Kc</h3></summary>
-
+  <summary><h3>C. Reaksi Water-Gas Shift (CO + H2O ↔ CO2 + H2)</h3></summary>
+  <p><strong>Catatan:</strong> Subbab 12C mengulas reaksi water-gas shift (co + h2o ↔ co2 + h2) dalam kerangka pengantar pembentukan no_x dan reaksi simultan sederhana.</p>
   <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan kesetimbangan kimia pengantar: konstanta kesetimbangan Kp dan Kc secara tepat dalam rangkaian mekanisme di balik kesetimbangan kimia pengantar: konstanta kesetimbangan Kp dan Kc. Pembaca dinyatakan tuntas bila sanggup memeriksa kewajaran hasil kesetimbangan kimia pengantar: konstanta kesetimbangan Kp dan menunjukkan letak kekeliruan pada pengerjaan yang sengaja dibuat menyimpang.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok bukti dalam mekanisme di balik kesetimbangan kimia pengantar: konstanta kesetimbangan Kp dan Kc</li>
-    <li>Pokok data pada subbab ini</li>
-    <li>Pokok dan contoh pendukung kesetimbangan kimia pengantar: konstanta kesetimbangan Kp pada subbab ini</li>
-    <li>Kerangka: entropi generasi selalu &gt;= 0 pada sistem terisolasi; kerangka kerja terkait: proses isentropik adalah patokan ideal turbin dan kompresor</li>
-    <li>Fokus bahasan: bagian pembentuknya beserta hubungan antarunsur</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Pengertian pokok yang dikunci di subbab ini ialah kesetimbangan kimia pengantar: konstanta kesetimbangan Kp dan Kc, dibaca persis dalam pakem kelompok Termodinamika Teknik: Rankine rasio kerja balik jauh lebih baik dari Carnot uap. Pembaca dikenalkan pada kosakata pokoknya — kesetimbangan kimia pengantar: konstanta kesetimbangan Kp — beserta notasi penulisannya sebelum masuk ke pengerjaan. Bila satu lambang muncul dalam dua konteks di mekanisme di balik kesetimbangan kimia pengantar: konstanta kesetimbangan Kp dan Kc, perbedaannya ditandai secara eksplisit agar tidak terbawa keliru ke subbab berikutnya.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Rumus tumpuan subbab ini adalah pakem kelompok berikut: tabel uap membedakan cair jenuh, campuran, dan superheat. Hubungan itu dipakai hanya setelah syarat pada data terpenuhi, bukan dihafal lepas dari konteks kesetimbangan kimia pengantar: konstanta kesetimbangan Kp dan Kc.</p>
-  <ul>
-    <li>Catat besaran yang diketahui dan yang ditanyakan pada kesetimbangan kimia pengantar: konstanta kesetimbangan Kp dan Kc, lengkap dengan satuan dan tandanya.</li>
-    <li>Tentukan kaidah dari pakem di atas yang syaratnya cocok dengan data; bila syaratnya tidak terpenuhi, kembali ke definisi pada label sebelumnya.</li>
-    <li>Ganti nilai ke dalam rumus selangkah demi selangkah — satu baris untuk satu operasi — supaya titik kekeliruan mudah dilacak.</li>
-    <li>Periksa hasil dengan taksiran kasar dan dengan memasukkannya kembali ke hubungan awal; hasil baru diterima bila kedua pemeriksaan itu lolos.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Contoh yang dikerjakan sampai tuntas memakai sebuah soal terstruktur tentang mekanisme di balik kesetimbangan kimia pengantar: konstanta kesetimbangan Kp dan Kc yang memuat kesetimbangan kimia pengantar: konstanta kesetimbangan Kp: diketahui dan ditanyakan ditulis lebih dulu, pakem entropi generasi selalu &amp;gt;= 0 pada sistem terisolasi diterapkan pada kesetimbangan kimia pengantar: konstanta kesetimbangan Kp dan Kc baris demi baris disertai alasan tiap langkah, dan hasil akhirnya ditafsirkan kembali ke bunyi soal — tidak berhenti pada angka.</p>
-  <ul>
-    <li>Soal tiruan: kerjakan kembali contoh dengan data pada kesetimbangan kimia pengantar: konstanta kesetimbangan Kp diganti; selesaikan sebelum membuka pembahasan.</li>
-    <li>Soal ubahan: tukar besaran yang ditanyakan pada kesetimbangan kimia pengantar: konstanta kesetimbangan Kp dan Kc, lalu tunjukkan langkah mana yang berubah karenanya.</li>
-    <li>Soal penalaran: periksa pengerjaan teman yang disediakan di subbab ini, temukan baris pertamanya yang keliru, dan perbaiki dengan alasan tertulis.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Subbab ini hanya membahas pokok pada judulnya dalam mekanisme di balik kesetimbangan kimia pengantar: konstanta kesetimbangan Kp dan Kc. Ruang subbab sebelumnya ("Besaran penentu dan hubungan dasar kesetimbangan kimia pengantar: konstanta kesetimbangan Kp dan Kc") dan subbab berikutnya ("Pertanyaan terbuka terkait kesetimbangan kimia pengantar: konstanta kesetimbangan Kp dan Kc") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Besaran penentu dan hubungan dasar kesetimbangan kimia pengantar: konstanta kesetimbangan Kp dan Kc" sebagai bekal masuk; tanpa bekal itu, kesetimbangan kimia pengantar: konstanta kesetimbangan Kp dan Kc kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Pertanyaan terbuka terkait kesetimbangan kimia pengantar: konstanta kesetimbangan Kp dan Kc", yang memakai pokok ini sebagai langkah awal pengerjaannya. Pada peta cabang Konversi Energi dan Termofluida, pokok ini bertumpu pada pakem eksergi mengukur bagian energi yang dapat menjadi kerja dan menjadi prasyarat membaca pakem lain dalam bab yang sama.</p>
-
+  <h4>Tujuan</h4><p>Menggunakan reaksi Δn = 0 ini sebagai contoh ideal reaksi simultan dan penyederhanaan aturan K_p.</p>
+  <h4>Poin bahasan</h4><p>Aturan penggabungan K_p = K_p(CO2) / K_p(H2O); sifat tidak bergantung tekanan (Δn = 0); peran dalam produksi hidrogen dan gasifier.</p>
+  <h4>Definisi &amp; notasi</h4><p>K_p,WGS = (P_CO2 · P_H2) / (P_CO · P_H2O); rujukan Borgnakke &amp; Sonntag (2019).</p>
+  <h4>Rumus &amp; prosedur</h4><p>Langkah 1) kurangkan persamaan H2 + 0,5 O2 ↔ H2O dari CO + 0,5 O2 ↔ CO2, 2) bagi nilai K_p masing-masing, 3) terapkan langsung untuk rasio produk syngas.</p>
+  <h4>Contoh &amp; latihan</h4><p>Contoh: karena Δn = 0, nilai tekanan total P dan gas inert N2 sama-sama saling mencoret di dalam ekspresi K_p reaksi water-gas shift. Latihan: buktikan bahwa perubahan tekanan dari 1 atm ke 20 atm tidak menggeser komposisi WGS.</p>
+  <h4>Batas Cakupan</h4><p>Tidak merancang reaktor shift katalitik bertingkat (bidang 07 KIMIA).</p>
+  <h4>Keterkaitan</h4><p>Mengaplikasikan aturan manipulasi K_p Bab 3E pada reaksi industri nyata.</p>
+  <h4>Kesalahan umum</h4><p>Mengurangkan angka K_p (bukan membaginya) saat mengurangkan satu reaksi dari reaksi lain.</p>
   </details>
 
   <details>
-  <summary><h3>D. Pertanyaan terbuka terkait kesetimbangan kimia pengantar: konstanta kesetimbangan Kp dan Kc</h3></summary>
-
+  <summary><h3>D. Neraca Unsur (Atom Balance) dalam Campuran Reaktif</h3></summary>
+  <p><strong>Catatan:</strong> Subbab 12D mengulas neraca unsur (atom balance) dalam campuran reaktif dalam kerangka pengantar pembentukan no_x dan reaksi simultan sederhana.</p>
   <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan kesetimbangan kimia pengantar: konstanta kesetimbangan Kp dan Kc secara tepat dalam rangkaian mekanisme di balik kesetimbangan kimia pengantar: konstanta kesetimbangan Kp dan Kc. Pembaca dinyatakan tuntas bila sanggup memeriksa kewajaran hasil kesetimbangan kimia pengantar: konstanta kesetimbangan Kp dan menunjukkan letak kekeliruan pada pengerjaan yang sengaja dibuat menyimpang.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok pertanyaan terbuka terkait kesetimbangan kimia pengantar: konstanta kesetimbangan Kp dalam mekanisme di balik kesetimbangan kimia pengantar: konstanta kesetimbangan Kp dan Kc</li>
-    <li>Kerangka: Hukum I: neraca energi masuk-keluar-ubah simpanan; kerangka kerja terkait: entropi generasi selalu &gt;= 0 pada sistem terisolasi</li>
-    <li>Fokus bahasan: besaran penentu hasil pada pokok ini</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Pengertian pokok yang dikunci di subbab ini ialah kesetimbangan kimia pengantar: konstanta kesetimbangan Kp dan Kc, dibaca persis dalam pakem kelompok Termodinamika Teknik: Rankine rasio kerja balik jauh lebih baik dari Carnot uap. Istilah penyusunnya — kesetimbangan kimia pengantar: konstanta kesetimbangan Kp — didefinisikan satu per satu sebelum dipakai, dan istilah yang mirip tetapi berlainan makna ditegaskan batasnya terhadap pokok tetangga di dalam mekanisme di balik kesetimbangan kimia pengantar: konstanta kesetimbangan Kp dan Kc. Notasi serta singkatan ditulis lengkap saat pertama kali muncul (nama besaran, simbol, dan satuannya bila ada), kemudian dipakai secara konsisten sampai akhir bab; lambang yang sama tidak dibiarkan bergeser arti antar subbab.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Rumus tumpuan subbab ini adalah pakem kelompok berikut: Hukum I: neraca energi masuk-keluar-ubah simpanan. Hubungan itu dipakai hanya setelah syarat pada data terpenuhi, bukan dihafal lepas dari konteks kesetimbangan kimia pengantar: konstanta kesetimbangan Kp dan Kc.</p>
-  <ul>
-    <li>Catat besaran yang diketahui dan yang ditanyakan pada kesetimbangan kimia pengantar: konstanta kesetimbangan Kp dan Kc, lengkap dengan satuan dan tandanya.</li>
-    <li>Tentukan kaidah dari pakem di atas yang syaratnya cocok dengan data; bila syaratnya tidak terpenuhi, kembali ke definisi pada label sebelumnya.</li>
-    <li>Ganti nilai ke dalam rumus selangkah demi selangkah — satu baris untuk satu operasi — supaya titik kekeliruan mudah dilacak.</li>
-    <li>Periksa hasil dengan taksiran kasar dan dengan memasukkannya kembali ke hubungan awal; hasil baru diterima bila kedua pemeriksaan itu lolos.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Contoh yang dikerjakan sampai tuntas memakai sebuah soal terstruktur tentang mekanisme di balik kesetimbangan kimia pengantar: konstanta kesetimbangan Kp dan Kc yang memuat kesetimbangan kimia pengantar: konstanta kesetimbangan Kp: diketahui dan ditanyakan ditulis lebih dulu, pakem tabel uap membedakan cair jenuh, campuran, dan superheat diterapkan pada kesetimbangan kimia pengantar: konstanta kesetimbangan Kp dan Kc baris demi baris disertai alasan tiap langkah, dan hasil akhirnya ditafsirkan kembali ke bunyi soal — tidak berhenti pada angka.</p>
-  <ul>
-    <li>Soal tiruan: kerjakan kembali contoh dengan data pada kesetimbangan kimia pengantar: konstanta kesetimbangan Kp diganti; selesaikan sebelum membuka pembahasan.</li>
-    <li>Soal ubahan: tukar besaran yang ditanyakan pada kesetimbangan kimia pengantar: konstanta kesetimbangan Kp dan Kc, lalu tunjukkan langkah mana yang berubah karenanya.</li>
-    <li>Soal penalaran: periksa pengerjaan teman yang disediakan di subbab ini, temukan baris pertamanya yang keliru, dan perbaiki dengan alasan tertulis.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Subbab ini hanya membahas pokok pada judulnya dalam mekanisme di balik kesetimbangan kimia pengantar: konstanta kesetimbangan Kp dan Kc. Ruang subbab sebelumnya ("Bukti, data, dan contoh pendukung kesetimbangan kimia pengantar: konstanta kesetimbangan Kp dan Kc") dan subbab berikutnya ("Sejarah singkat pemahaman tentang kesetimbangan kimia pengantar: konstanta kesetimbangan Kp dan Kc") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Bukti, data, dan contoh pendukung kesetimbangan kimia pengantar: konstanta kesetimbangan Kp dan Kc" sebagai bekal masuk; tanpa bekal itu, kesetimbangan kimia pengantar: konstanta kesetimbangan Kp dan Kc kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Sejarah singkat pemahaman tentang kesetimbangan kimia pengantar: konstanta kesetimbangan Kp dan Kc", yang memakai pokok ini sebagai langkah awal pengerjaannya. Pada peta cabang Konversi Energi dan Termofluida, pokok ini bertumpu pada pakem entropi generasi selalu &amp;gt;= 0 pada sistem terisolasi dan menjadi prasyarat membaca pakem lain dalam bab yang sama.</p>
-
+  <h4>Tujuan</h4><p>Memeriksa kelengkapan stoikiometri reaksi dengan menghitung atom C, H, O, dan N sebelum dan sesudah reaksi.</p>
+  <h4>Poin bahasan</h4><p>Hukum kekekalan massa pada tingkat atom (unsur tidak berubah meski molekul terpecah); menyusun persamaan pembantu selain K_p.</p>
+  <h4>Definisi &amp; notasi</h4><p>Σ(n_i · a_ij)_awal = Σ(n_i · a_ij)_setimbang; rujukan Cengel et al. (2019).</p>
+  <h4>Rumus &amp; prosedur</h4><p>Langkah 1) daftar jumlah atom C, H, O, N dari seluruh reaktan awal, 2) samakan dengan jumlah atom pada seluruh produk setimbang, 3) pakai untuk mengurangi jumlah variabel tak diketahui.</p>
+  <h4>Contoh &amp; latihan</h4><p>Contoh: dalam disosiasi 1 kmol CO2, jumlah atom C selalu tepat 1 dan jumlah atom O selalu tepat 2 terlepas dari berapa pun nilai α. Latihan: verifikasi neraca atom O untuk α = 0,1424 pada CO2 ↔ CO + 0,5 O2.</p>
+  <h4>Batas Cakupan</h4><p>Tidak membahas reaksi nuklir transmutasi unsur.</p>
+  <h4>Keterkaitan</h4><p>Menyediakan alat verifikasi cepat bebas kesalahan pada setiap tabel ICE.</p>
+  <h4>Kesalahan umum</h4><p>Menyusun tabel reaksi kesetimbangan yang jumlah atom oksigennya berbeda antara baris awal dan setimbang.</p>
   </details>
 
   <details>
-  <summary><h3>E. Sejarah singkat pemahaman tentang kesetimbangan kimia pengantar: konstanta kesetimbangan Kp dan Kc</h3></summary>
-
+  <summary><h3>E. Ringkasan Peran Termodinamika dalam Analisis Emisi</h3></summary>
+  <p><strong>Catatan:</strong> Subbab 12E mengulas ringkasan peran termodinamika dalam analisis emisi dalam kerangka pengantar pembentukan no_x dan reaksi simultan sederhana.</p>
   <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan kesetimbangan kimia pengantar: konstanta kesetimbangan Kp dan Kc secara tepat dalam rangkaian mekanisme di balik kesetimbangan kimia pengantar: konstanta kesetimbangan Kp dan Kc. Tujuan ini terukur dari langkah tertulis yang lengkap pada soal setara mengenai kesetimbangan kimia pengantar: konstanta kesetimbangan Kp — bukan dari jawaban akhir yang ditebak tanpa alasan.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok sejarah singkat pemahaman tentang kesetimbangan kimia pengantar: konstanta kesetimbangan Kp dalam mekanisme di balik kesetimbangan kimia pengantar: konstanta kesetimbangan Kp dan Kc</li>
-    <li>Kerangka: Hukum I: neraca energi masuk-keluar-ubah simpanan; dimensi hitung terkait: eksergi mengukur bagian energi yang dapat menjadi kerja</li>
-    <li>Fokus bahasan: pengertian dan kedudukan pokok ini dalam babnya</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Definisi kerja yang dipakai sejak subbab ini: kesetimbangan kimia pengantar: konstanta kesetimbangan Kp dan Kc dipahami mengikuti pakem kelompok Termodinamika Teknik — Rankine rasio kerja balik jauh lebih baik dari Carnot uap. Unsur istilah yang menyusunnya (kesetimbangan kimia pengantar: konstanta kesetimbangan Kp) diurai lebih dulu, sebab kekeliruan pada mekanisme di balik kesetimbangan kimia pengantar: konstanta kesetimbangan Kp dan Kc umumnya berawal dari istilah yang tertukar. Setiap lambang diperkenalkan bersama nama besaran dan satuannya, lalu dipertahankan maknanya sampai bab berakhir.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Prosedur pada kesetimbangan kimia pengantar: konstanta kesetimbangan Kp dan Kc bertumpu pada pakem kelompok ini: sistem, lingkungan, dan batas: tiga kata kunci analisis. Setiap pemakaiannya ditulis sebagai urutan langkah yang dapat diperiksa ulang oleh pembaca lain.</p>
-  <ul>
-    <li>Tulis ulang soal kesetimbangan kimia pengantar: konstanta kesetimbangan Kp dan Kc dengan kalimat sendiri: apa datanya, apa yang dicari.</li>
-    <li>Periksa syarat berlakunya pakem pada data tersebut dan tuliskan alasan pemilihan kaidahnya di tepi pengerjaan.</li>
-    <li>Kerjakan substitusi tahap demi tahap tanpa melompat baris, jaga konsistensi satuan dan tanda pada setiap baris.</li>
-    <li>Tutup dengan uji balik: cocokkan hasil terhadap taksiran awal dan terhadap bunyi pertanyaan semula.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Satu contoh penuh membuka subbab ini: dari situasi mekanisme di balik kesetimbangan kimia pengantar: konstanta kesetimbangan Kp dan Kc diambil kasus yang memuat kesetimbangan kimia pengantar: konstanta kesetimbangan Kp, lalu kesetimbangan kimia pengantar: konstanta kesetimbangan Kp dan Kc dikerjakan mengikuti pakem tabel uap membedakan cair jenuh, campuran, dan superheat sampai diperoleh hasil yang ditafsirkan maknanya dalam situasi tersebut.</p>
-  <ul>
-    <li>Latihan meniru: selesaikan kasus sejajar dengan mengganti data kesetimbangan kimia pengantar: konstanta kesetimbangan Kp dari contoh, tanpa mengubah urutan langkahnya.</li>
-    <li>Latihan mengubah: susun ulang kasusnya sehingga kesetimbangan kimia pengantar: konstanta kesetimbangan Kp dan Kc harus dimulai dari besaran yang berbeda, dan jelaskan penyesuaian langkahnya.</li>
-    <li>Latihan menilai: bandingkan dua pengerjaan yang sama-sama sampai ke jawaban; tentukan mana yang alasannya sah dan tulis dasar penilaiannya.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Subbab ini hanya membahas pokok pada judulnya dalam mekanisme di balik kesetimbangan kimia pengantar: konstanta kesetimbangan Kp dan Kc. Ruang subbab sebelumnya ("Pertanyaan terbuka terkait kesetimbangan kimia pengantar: konstanta kesetimbangan Kp dan Kc") dan subbab berikutnya ("Teknik pengukuran yang terkait dengan kesetimbangan kimia pengantar: konstanta kesetimbangan Kp dan Kc") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Pertanyaan terbuka terkait kesetimbangan kimia pengantar: konstanta kesetimbangan Kp dan Kc" sebagai bekal masuk; tanpa bekal itu, kesetimbangan kimia pengantar: konstanta kesetimbangan Kp dan Kc kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Teknik pengukuran yang terkait dengan kesetimbangan kimia pengantar: konstanta kesetimbangan Kp dan Kc", yang memakai pokok ini sebagai langkah awal pengerjaannya. Dalam susunan cabang Konversi Energi dan Termofluida, subbab ini menempati simpul yang menghubungkan mekanisme di balik kesetimbangan kimia pengantar: konstanta kesetimbangan Kp dan Kc dengan pakem entropi generasi selalu &amp;gt;= 0 pada sistem terisolasi; menguasainya membuat pakem-pakem tetangga dalam bab ini terbaca sebagai satu kesatuan.</p>
-
-  </details>
-
-  <details>
-  <summary><h3>F. Teknik pengukuran yang terkait dengan kesetimbangan kimia pengantar: konstanta kesetimbangan Kp dan Kc</h3></summary>
-
-  <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan kesetimbangan kimia pengantar: konstanta kesetimbangan Kp dan Kc secara tepat dalam rangkaian mekanisme di balik kesetimbangan kimia pengantar: konstanta kesetimbangan Kp dan Kc. Pada akhir subbab, pembaca sanggup membedakan kesetimbangan kimia pengantar: konstanta kesetimbangan Kp dari pokok tetangga dalam bab yang sama dan memilih pendekatan yang tepat untuk masing-masing di dalam mekanisme di balik kesetimbangan kimia pengantar: konstanta kesetimbangan Kp dan Kc.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok teknik pengukuran yang terkait dengan kesetimbangan kimia pengantar: konstanta kesetimbangan Kp dalam mekanisme di balik kesetimbangan kimia pengantar: konstanta kesetimbangan Kp dan Kc</li>
-    <li>Kerangka: proses isentropik adalah patokan ideal turbin dan kompresor; dimensi hitung terkait: sistem, lingkungan, dan batas: tiga kata kunci analisis</li>
-    <li>Fokus bahasan: kesalahan tafsir yang paling sering muncul pada pokok ini</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Pengertian pokok yang dikunci di subbab ini ialah kesetimbangan kimia pengantar: konstanta kesetimbangan Kp dan Kc, dibaca persis dalam pakem kelompok Termodinamika Teknik: Rankine rasio kerja balik jauh lebih baik dari Carnot uap. Pembaca dikenalkan pada kosakata pokoknya — kesetimbangan kimia pengantar: konstanta kesetimbangan Kp — beserta notasi penulisannya sebelum masuk ke pengerjaan. Bila satu lambang muncul dalam dua konteks di mekanisme di balik kesetimbangan kimia pengantar: konstanta kesetimbangan Kp dan Kc, perbedaannya ditandai secara eksplisit agar tidak terbawa keliru ke subbab berikutnya.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Rumus tumpuan subbab ini adalah pakem kelompok berikut: proses isentropik adalah patokan ideal turbin dan kompresor. Hubungan itu dipakai hanya setelah syarat pada data terpenuhi, bukan dihafal lepas dari konteks kesetimbangan kimia pengantar: konstanta kesetimbangan Kp dan Kc.</p>
-  <ul>
-    <li>Catat besaran yang diketahui dan yang ditanyakan pada kesetimbangan kimia pengantar: konstanta kesetimbangan Kp dan Kc, lengkap dengan satuan dan tandanya.</li>
-    <li>Tentukan kaidah dari pakem di atas yang syaratnya cocok dengan data; bila syaratnya tidak terpenuhi, kembali ke definisi pada label sebelumnya.</li>
-    <li>Ganti nilai ke dalam rumus selangkah demi selangkah — satu baris untuk satu operasi — supaya titik kekeliruan mudah dilacak.</li>
-    <li>Periksa hasil dengan taksiran kasar dan dengan memasukkannya kembali ke hubungan awal; hasil baru diterima bila kedua pemeriksaan itu lolos.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Contoh yang dikerjakan sampai tuntas memakai sebuah soal terstruktur tentang mekanisme di balik kesetimbangan kimia pengantar: konstanta kesetimbangan Kp dan Kc yang memuat kesetimbangan kimia pengantar: konstanta kesetimbangan Kp: diketahui dan ditanyakan ditulis lebih dulu, pakem eksergi mengukur bagian energi yang dapat menjadi kerja diterapkan pada kesetimbangan kimia pengantar: konstanta kesetimbangan Kp dan Kc baris demi baris disertai alasan tiap langkah, dan hasil akhirnya ditafsirkan kembali ke bunyi soal — tidak berhenti pada angka.</p>
-  <ul>
-    <li>Soal tiruan: kerjakan kembali contoh dengan data pada kesetimbangan kimia pengantar: konstanta kesetimbangan Kp diganti; selesaikan sebelum membuka pembahasan.</li>
-    <li>Soal ubahan: tukar besaran yang ditanyakan pada kesetimbangan kimia pengantar: konstanta kesetimbangan Kp dan Kc, lalu tunjukkan langkah mana yang berubah karenanya.</li>
-    <li>Soal penalaran: periksa pengerjaan teman yang disediakan di subbab ini, temukan baris pertamanya yang keliru, dan perbaiki dengan alasan tertulis.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Di sini mekanisme di balik kesetimbangan kimia pengantar: konstanta kesetimbangan Kp dan Kc dibatasi pada pokok judul subbab ini saja. Ruang subbab sebelumnya ("Sejarah singkat pemahaman tentang kesetimbangan kimia pengantar: konstanta kesetimbangan Kp dan Kc") dan subbab berikutnya ("Perbandingan dengan pendekatan lain dalam kesetimbangan kimia pengantar: konstanta kesetimbangan Kp dan Kc") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Sejarah singkat pemahaman tentang kesetimbangan kimia pengantar: konstanta kesetimbangan Kp dan Kc" sebagai bekal masuk; tanpa bekal itu, kesetimbangan kimia pengantar: konstanta kesetimbangan Kp dan Kc kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Perbandingan dengan pendekatan lain dalam kesetimbangan kimia pengantar: konstanta kesetimbangan Kp dan Kc", yang memakai pokok ini sebagai langkah awal pengerjaannya. Pada peta cabang Konversi Energi dan Termofluida, pokok ini bertumpu pada pakem entropi generasi selalu &amp;gt;= 0 pada sistem terisolasi dan menjadi prasyarat membaca pakem lain dalam bab yang sama.</p>
-
-  <h4>Kesalahan umum</h4>
-  <p>Kekeliruan yang paling sering muncul pada kesetimbangan kimia pengantar: konstanta kesetimbangan Kp dan Kc ialah melompat ke hitungan sebelum memeriksa syarat kaidah yang dipakai (proses isentropik adalah patokan ideal turbin dan kompresor); hasilnya tampak rapi padahal tidak berlaku. Subbab ini menandai titik periksa syarat itu secara eksplisit dan menampilkan satu pengerjaan keliru yang lalu diperbaiki baris demi baris.</p>
-
-  </details>
-
-  <details>
-  <summary><h3>G. Perbandingan dengan pendekatan lain dalam kesetimbangan kimia pengantar: konstanta kesetimbangan Kp dan Kc</h3></summary>
-
-  <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan kesetimbangan kimia pengantar: konstanta kesetimbangan Kp dan Kc secara tepat dalam rangkaian mekanisme di balik kesetimbangan kimia pengantar: konstanta kesetimbangan Kp dan Kc. Tujuan ini terukur dari langkah tertulis yang lengkap pada soal setara mengenai kesetimbangan kimia pengantar: konstanta kesetimbangan Kp — bukan dari jawaban akhir yang ditebak tanpa alasan.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok perbandingan dengan pendekatan lain dalam kesetimbangan kimia pengantar: konstanta kesetimbangan Kp dalam mekanisme di balik kesetimbangan kimia pengantar: konstanta kesetimbangan Kp dan Kc</li>
-    <li>Kerangka: Hukum I: neraca energi masuk-keluar-ubah simpanan; kerangka kerja terkait: entropi generasi selalu &gt;= 0 pada sistem terisolasi</li>
-    <li>Fokus bahasan: kesalahan tafsir yang paling sering muncul pada pokok ini</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Pengertian pokok yang dikunci di subbab ini ialah kesetimbangan kimia pengantar: konstanta kesetimbangan Kp dan Kc, dibaca persis dalam pakem kelompok Termodinamika Teknik: Rankine rasio kerja balik jauh lebih baik dari Carnot uap. Unsur istilah yang menyusunnya (kesetimbangan kimia pengantar: konstanta kesetimbangan Kp) diurai lebih dulu, sebab kekeliruan pada mekanisme di balik kesetimbangan kimia pengantar: konstanta kesetimbangan Kp dan Kc umumnya berawal dari istilah yang tertukar. Setiap lambang diperkenalkan bersama nama besaran dan satuannya, lalu dipertahankan maknanya sampai bab berakhir.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Rumus tumpuan subbab ini adalah pakem kelompok berikut: eksergi mengukur bagian energi yang dapat menjadi kerja. Hubungan itu dipakai hanya setelah syarat pada data terpenuhi, bukan dihafal lepas dari konteks kesetimbangan kimia pengantar: konstanta kesetimbangan Kp dan Kc.</p>
-  <ul>
-    <li>Catat besaran yang diketahui dan yang ditanyakan pada kesetimbangan kimia pengantar: konstanta kesetimbangan Kp dan Kc, lengkap dengan satuan dan tandanya.</li>
-    <li>Tentukan kaidah dari pakem di atas yang syaratnya cocok dengan data; bila syaratnya tidak terpenuhi, kembali ke definisi pada label sebelumnya.</li>
-    <li>Ganti nilai ke dalam rumus selangkah demi selangkah — satu baris untuk satu operasi — supaya titik kekeliruan mudah dilacak.</li>
-    <li>Periksa hasil dengan taksiran kasar dan dengan memasukkannya kembali ke hubungan awal; hasil baru diterima bila kedua pemeriksaan itu lolos.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Contoh yang dikerjakan sampai tuntas memakai sebuah soal terstruktur tentang mekanisme di balik kesetimbangan kimia pengantar: konstanta kesetimbangan Kp dan Kc yang memuat kesetimbangan kimia pengantar: konstanta kesetimbangan Kp: diketahui dan ditanyakan ditulis lebih dulu, pakem proses isentropik adalah patokan ideal turbin dan kompresor diterapkan pada kesetimbangan kimia pengantar: konstanta kesetimbangan Kp dan Kc baris demi baris disertai alasan tiap langkah, dan hasil akhirnya ditafsirkan kembali ke bunyi soal — tidak berhenti pada angka.</p>
-  <ul>
-    <li>Soal tiruan: kerjakan kembali contoh dengan data pada kesetimbangan kimia pengantar: konstanta kesetimbangan Kp diganti; selesaikan sebelum membuka pembahasan.</li>
-    <li>Soal ubahan: tukar besaran yang ditanyakan pada kesetimbangan kimia pengantar: konstanta kesetimbangan Kp dan Kc, lalu tunjukkan langkah mana yang berubah karenanya.</li>
-    <li>Soal penalaran: periksa pengerjaan teman yang disediakan di subbab ini, temukan baris pertamanya yang keliru, dan perbaiki dengan alasan tertulis.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Subbab ini hanya membahas pokok pada judulnya dalam mekanisme di balik kesetimbangan kimia pengantar: konstanta kesetimbangan Kp dan Kc. Ruang subbab sebelumnya ("Teknik pengukuran yang terkait dengan kesetimbangan kimia pengantar: konstanta kesetimbangan Kp dan Kc") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Teknik pengukuran yang terkait dengan kesetimbangan kimia pengantar: konstanta kesetimbangan Kp dan Kc" sebagai bekal masuk; tanpa bekal itu, kesetimbangan kimia pengantar: konstanta kesetimbangan Kp dan Kc kehilangan titik berangkatnya. Sebagai subbab penutup bab, pokok ini merangkum bekal mekanisme di balik kesetimbangan kimia pengantar: konstanta kesetimbangan Kp dan Kc untuk dipakai pada bab berikutnya, "Teknik analisis terkait termokimia dan neraca entalpi pembakaran ada di Buku 69". Pada peta cabang Konversi Energi dan Termofluida, pokok ini bertumpu pada pakem sistem, lingkungan, dan batas: tiga kata kunci analisis dan menjadi prasyarat membaca pakem lain dalam bab yang sama.</p>
-
+  <h4>Tujuan</h4><p>Merangkum jenis emisi mana yang dapat diprediksi oleh kesetimbangan K_p dan mana yang membutuhkan kinetika.</p>
+  <h4>Poin bahasan</h4><p>Batas atas disosiasi CO/H2/O2 cukup akurat dengan K_p di zona api panas; NO_x dan jelaga sangat dikendalikan kinetika dan waktu tinggal.</p>
+  <h4>Definisi &amp; notasi</h4><p>K_p (batas termodinamika) vs laju pembakaran (kinetika); rujukan Moran et al. (2018).</p>
+  <h4>Rumus &amp; prosedur</h4><p>Langkah 1) hitung prediksi kesetimbangan sebagai batas referensi, 2) bandingkan dengan emisi terukur di cerobong, 3) nilai apakah reaksi sudah mencapai setimbang atau &#x27;membeku&#x27;.</p>
+  <h4>Contoh &amp; latihan</h4><p>Contoh: gas buang turbin yang didinginkan sangat cepat sering menyimpan NO di atas nilai kesetimbangan suhu ruang karena laju reaksi balik terlalu lambat. Latihan: sebutkan satu emisi utama yang diprediksi sangat baik oleh batas suhu nyala.</p>
+  <h4>Batas Cakupan</h4><p>Tidak membahas standar baku mutu emisi nasional secara pasal.</p>
+  <h4>Keterkaitan</h4><p>Menutup Bab 12 dan membuka pembahasan kesalahan umum &amp; verifikasi di Bab 13–14.</p>
+  <h4>Kesalahan umum</h4><p>Mengira seluruh emisi cerobong pabrik dapat dihitung hanya dengan tabel K_p pada suhu cerobong (300–450 K).</p>
   </details>
 
 </details>
 
 <details>
-<summary><h2>Bab 13: Teknik analisis terkait termokimia dan neraca entalpi pembakaran ada di Buku 69</h2></summary>
+<summary><h2>Bab 13: Aplikasi Kesetimbangan pada Proses Energi Terpadu</h2></summary>
 
-<p><em>Konteks bab:</em> Di dalam susunan buku, bab ini termasuk kelompok bahasan buku "Kesetimbangan dan Reaksi Kimia Pengantar" (Bidang Teknik Mesin, cabang Konversi Energi dan Termofluida, kelompok Termodinamika Teknik). Isi bab bergerak melalui pengertian termokimia dan neraca entalpi pembakaran ada di Buku 69 dan kedudukannya dalam bab ini; Besaran penentu dan hubungan dasar termokimia dan neraca entalpi pembakaran ada di Buku 69; Penerapan termokimia dan neraca entalpi pembakaran ada di Buku 69 pada kasus nyata; Teknik pengukuran yang terkait dengan termokimia dan neraca entalpi pembakaran ada di Buku 69. Uraian lengkapnya mengikuti Batas Cakupan buku yang tertulis pada awal berkas, dengan teknik analisis terkait termokimia dan neraca entalpi pembakaran ada di Buku 69 sebagai benang merah bahasannya.</p>
+<p><strong>Catatan:</strong> Bab ini mengulas contoh singkat peran K_p pada teknologi konversi energi modern seperti reforming metana dan gasifikasi biomassa.</p>
 
   <details>
-  <summary><h3>A. Pengertian termokimia dan neraca entalpi pembakaran ada di Buku 69 dan kedudukannya dalam bab ini</h3></summary>
-
+  <summary><h3>A. Steam Methane Reforming (SMR) untuk Produksi Hidrogen</h3></summary>
+  <p><strong>Catatan:</strong> Subbab 13A mengulas steam methane reforming (smr) untuk produksi hidrogen dalam kerangka aplikasi kesetimbangan pada proses energi terpadu.</p>
   <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan termokimia dan neraca entalpi pembakaran ada di Buku 69 secara tepat dalam rangkaian teknik analisis terkait termokimia dan neraca entalpi pembakaran ada di Buku 69. Pembaca dinyatakan tuntas bila sanggup memeriksa kewajaran hasil termokimia dan menunjukkan letak kekeliruan pada pengerjaan yang sengaja dibuat menyimpang.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok pengertian termokimia dalam teknik analisis terkait termokimia dan neraca entalpi pembakaran ada di Buku 69</li>
-    <li>Pokok neraca entalpi pembakaran ada di Buku 69 pada subbab ini</li>
-    <li>Pokok kedudukannya dalam bab ini pada subbab ini</li>
-    <li>Kerangka: Hukum I: neraca energi masuk-keluar-ubah simpanan; dimensi hitung terkait: entropi generasi selalu &gt;= 0 pada sistem terisolasi</li>
-    <li>Fokus bahasan: besaran penentu hasil pada pokok ini</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Subbab ini membuka dengan menegaskan arti termokimia dan neraca entalpi pembakaran ada di Buku 69 sebagaimana dirumuskan pakem kelompok Termodinamika Teknik: sistem, lingkungan, dan batas: tiga kata kunci analisis. Istilah penyusunnya — termokimia; neraca entalpi pembakaran ada di Buku 69 — didefinisikan satu per satu sebelum dipakai, dan istilah yang mirip tetapi berlainan makna ditegaskan batasnya terhadap pokok tetangga di dalam teknik analisis terkait termokimia dan neraca entalpi pembakaran ada di Buku 69. Notasi serta singkatan ditulis lengkap saat pertama kali muncul (nama besaran, simbol, dan satuannya bila ada), kemudian dipakai secara konsisten sampai akhir bab; lambang yang sama tidak dibiarkan bergeser arti antar subbab.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Kaidah hitung yang mengatur termokimia dan neraca entalpi pembakaran ada di Buku 69 diringkas oleh pakem kelompok berikut: Hukum I: neraca energi masuk-keluar-ubah simpanan. Subbab ini menurunkan kaidah itu dari definisi, lalu memakainya dalam prosedur baku berikut.</p>
-  <ul>
-    <li>Berangkat dari definisi termokimia dan neraca entalpi pembakaran ada di Buku 69 pada label sebelumnya, tuliskan hubungan yang menghubungkan besaran diketahui dengan yang ditanyakan.</li>
-    <li>Susun data ke bentuk yang diminta kaidah (samakan satuan, rapikan tanda, kelompokkan suku sejenis bila ada).</li>
-    <li>Jalankan prosedur baris demi baris; di setiap pergantian baris, sebutkan kaidah yang dipakai agar pengerjaan dapat diaudit.</li>
-    <li>Nilai hasil dengan dua cara: taksiran kewajaran dan pengerjaan balik dari jawaban menuju data awal.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Contoh terpandu pada subbab ini menuntaskan satu kasus termokimia dari awal sampai akhir: rumusan soal, penerapan pakem tabel uap membedakan cair jenuh, campuran, dan superheat pada termokimia dan neraca entalpi pembakaran ada di Buku 69, sampai penafsiran hasil — setiap baris hitungan diberi keterangan kaidah yang sedang dipakai.</p>
-  <ul>
-    <li>Kerjakan soal dengan pola contoh tetapi data termokimia yang baru; kunci hanya memuat hasil akhir, jadi langkah harus ditulis lengkap.</li>
-    <li>Buat satu soal setara tentang termokimia dan neraca entalpi pembakaran ada di Buku 69 dari konteks bab ini, tukarkan dengan pembaca lain, dan nilai pengerjaannya memakai daftar periksa subbab ini.</li>
-    <li>Tutup subbab dengan satu soal campuran yang memadukan subbab ini dengan subbab sebelumnya dalam bab yang sama.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Di sini teknik analisis terkait termokimia dan neraca entalpi pembakaran ada di Buku 69 dibatasi pada pokok judul subbab ini saja. Ruang subbab berikutnya ("Besaran penentu dan hubungan dasar termokimia dan neraca entalpi pembakaran ada di Buku 69") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Sebagai subbab pembuka, termokimia dan neraca entalpi pembakaran ada di Buku 69 meletakkan bekal bagi seluruh rangkaian teknik analisis terkait termokimia dan neraca entalpi pembakaran ada di Buku 69. Ke depan, hasilnya diteruskan ke "Besaran penentu dan hubungan dasar termokimia dan neraca entalpi pembakaran ada di Buku 69", yang memakai pokok ini sebagai langkah awal pengerjaannya. Kedudukan subbab ini pada cabang Konversi Energi dan Termofluida ditopang oleh pakem proses isentropik adalah patokan ideal turbin dan kompresor; dari simpul itulah jalur belajar diteruskan ke pokok lain yang memakai hasil termokimia dan neraca entalpi pembakaran ada di Buku 69 sebagai bahan mentahnya.</p>
-
+  <h4>Tujuan</h4><p>Mengidentifikasi peran suhu tinggi dan tekanan sedang dalam memproduksi H2 dari metana dan uap air.</p>
+  <h4>Poin bahasan</h4><p>Reaksi CH4 + H2O ↔ CO + 3 H2 (Δn = +2, endotermik kuat); hubungan arah pergeseran T dan P terhadap hasil H2.</p>
+  <h4>Definisi &amp; notasi</h4><p>K_p = (P_CO · P_H2^3) / (P_CH4 · P_H2O); Δn = +2; rujukan Cengel et al. (2019).</p>
+  <h4>Rumus &amp; prosedur</h4><p>Langkah 1) periksa tanda ΔH° (positif → butuh suhu tinggi) dan Δn (+2 → tekanan rendah menguntungkan K_p), 2) pahami kompromi industri memakai tekanan menengah untuk menghemat ukuran pipa.</p>
+  <h4>Contoh &amp; latihan</h4><p>Contoh: karena Δn = +2 dan endotermik, industri menjalankan reformer pada suhu tinggi (~1.000–1.150 K) agar K_p cukup besar untuk mengonversi metana menjadi hidrogen. Latihan: prediksi dampak menambah uap air berlebih terhadap konversi CH4.</p>
+  <h4>Batas Cakupan</h4><p>Tidak merancang tungku tabung katalis reformer (bidang 07 KIMIA).</p>
+  <h4>Keterkaitan</h4><p>Menerapkan seluruh kaidah Bab 7–8 pada teknologi hidrogen modern.</p>
+  <h4>Kesalahan umum</h4><p>Menyarankan tekanan sangat tinggi untuk meningkatkan K_p reforming padahal Δn bernilai positif (+2).</p>
   </details>
 
   <details>
-  <summary><h3>B. Besaran penentu dan hubungan dasar termokimia dan neraca entalpi pembakaran ada di Buku 69</h3></summary>
-
+  <summary><h3>B. Konsep Awal Gasifikasi Biomassa</h3></summary>
+  <p><strong>Catatan:</strong> Subbab 13B mengulas konsep awal gasifikasi biomassa dalam kerangka aplikasi kesetimbangan pada proses energi terpadu.</p>
   <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan termokimia dan neraca entalpi pembakaran ada di Buku 69 secara tepat dalam rangkaian teknik analisis terkait termokimia dan neraca entalpi pembakaran ada di Buku 69. Pembaca dinyatakan tuntas bila sanggup memeriksa kewajaran hasil termokimia dan menunjukkan letak kekeliruan pada pengerjaan yang sengaja dibuat menyimpang.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok besaran penentu dalam teknik analisis terkait termokimia dan neraca entalpi pembakaran ada di Buku 69</li>
-    <li>Pokok hubungan dasar termokimia pada subbab ini</li>
-    <li>Pokok neraca entalpi pembakaran ada di Buku 69 pada subbab ini</li>
-    <li>Kerangka: sistem, lingkungan, dan batas: tiga kata kunci analisis; dimensi hitung terkait: eksergi mengukur bagian energi yang dapat menjadi kerja</li>
-    <li>Fokus bahasan: bagian pembentuknya beserta hubungan antarunsur</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Definisi kerja yang dipakai sejak subbab ini: termokimia dan neraca entalpi pembakaran ada di Buku 69 dipahami mengikuti pakem kelompok Termodinamika Teknik — Hukum I: neraca energi masuk-keluar-ubah simpanan. Unsur istilah yang menyusunnya (termokimia; neraca entalpi pembakaran ada di Buku 69) diurai lebih dulu, sebab kekeliruan pada teknik analisis terkait termokimia dan neraca entalpi pembakaran ada di Buku 69 umumnya berawal dari istilah yang tertukar. Setiap lambang diperkenalkan bersama nama besaran dan satuannya, lalu dipertahankan maknanya sampai bab berakhir.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Prosedur pada termokimia dan neraca entalpi pembakaran ada di Buku 69 bertumpu pada pakem kelompok ini: sistem, lingkungan, dan batas: tiga kata kunci analisis. Setiap pemakaiannya ditulis sebagai urutan langkah yang dapat diperiksa ulang oleh pembaca lain.</p>
-  <ul>
-    <li>Tulis ulang soal termokimia dan neraca entalpi pembakaran ada di Buku 69 dengan kalimat sendiri: apa datanya, apa yang dicari.</li>
-    <li>Periksa syarat berlakunya pakem pada data tersebut dan tuliskan alasan pemilihan kaidahnya di tepi pengerjaan.</li>
-    <li>Kerjakan substitusi tahap demi tahap tanpa melompat baris, jaga konsistensi satuan dan tanda pada setiap baris.</li>
-    <li>Tutup dengan uji balik: cocokkan hasil terhadap taksiran awal dan terhadap bunyi pertanyaan semula.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Satu contoh penuh membuka subbab ini: dari situasi teknik analisis terkait termokimia dan neraca entalpi pembakaran ada di Buku 69 diambil kasus yang memuat termokimia, lalu termokimia dan neraca entalpi pembakaran ada di Buku 69 dikerjakan mengikuti pakem eksergi mengukur bagian energi yang dapat menjadi kerja sampai diperoleh hasil yang ditafsirkan maknanya dalam situasi tersebut.</p>
-  <ul>
-    <li>Latihan meniru: selesaikan kasus sejajar dengan mengganti data termokimia dari contoh, tanpa mengubah urutan langkahnya.</li>
-    <li>Latihan mengubah: susun ulang kasusnya sehingga termokimia dan neraca entalpi pembakaran ada di Buku 69 harus dimulai dari besaran yang berbeda, dan jelaskan penyesuaian langkahnya.</li>
-    <li>Latihan menilai: bandingkan dua pengerjaan yang sama-sama sampai ke jawaban; tentukan mana yang alasannya sah dan tulis dasar penilaiannya.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Subbab ini hanya membahas pokok pada judulnya dalam teknik analisis terkait termokimia dan neraca entalpi pembakaran ada di Buku 69. Ruang subbab sebelumnya ("Pengertian termokimia dan neraca entalpi pembakaran ada di Buku 69 dan kedudukannya dalam bab ini") dan subbab berikutnya ("Penerapan termokimia dan neraca entalpi pembakaran ada di Buku 69 pada kasus nyata") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Pengertian termokimia dan neraca entalpi pembakaran ada di Buku 69 dan kedudukannya dalam bab ini" sebagai bekal masuk; tanpa bekal itu, termokimia dan neraca entalpi pembakaran ada di Buku 69 kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Penerapan termokimia dan neraca entalpi pembakaran ada di Buku 69 pada kasus nyata", yang memakai pokok ini sebagai langkah awal pengerjaannya. Dalam susunan cabang Konversi Energi dan Termofluida, subbab ini menempati simpul yang menghubungkan teknik analisis terkait termokimia dan neraca entalpi pembakaran ada di Buku 69 dengan pakem tabel uap membedakan cair jenuh, campuran, dan superheat; menguasainya membuat pakem-pakem tetangga dalam bab ini terbaca sebagai satu kesatuan.</p>
-
-  <h4>Kesalahan umum</h4>
-  <p>Pada termokimia dan neraca entalpi pembakaran ada di Buku 69, kekeliruan khas pembaca adalah tertukar antara termokimia dan neraca entalpi pembakaran ada di Buku 69, serta lalai menuliskan satuan atau tanda pada hasil antara. Karena itu subbab ini meletakkan dua pengerjaan berdampingan — yang keliru dan yang benar — dan meminta pembaca menemukan baris pertama yang menyimpang sebelum membaca perbaikannya.</p>
-
+  <h4>Tujuan</h4><p>Menghubungkan reaksi heterogen Boudouard (10C) dan water-gas shift (12C) pada konversi biomassa menjadi syngas.</p>
+  <h4>Poin bahasan</h4><p>Perbedaan pembakaran penuh (pasokan O2 cukup) vs gasifikasi (pasokan O2 terbatas) untuk menghasilkan CO dan H2 sebagai bahan bakar gas.</p>
+  <h4>Definisi &amp; notasi</h4><p>Campuran produk utama: CO, H2, CO2, CH4, H2O, N2; rujukan Moran et al. (2018).</p>
+  <h4>Rumus &amp; prosedur</h4><p>Langkah 1) catat rasio udara terhadap bahan bakar (equivalence ratio), 2) petakan reaksi heterogen utama arang karbon, 3) evaluasi potensi energi gas hasil.</p>
+  <h4>Contoh &amp; latihan</h4><p>Contoh: menjaga suhu gasifier cukup tinggi mendorong reaksi endotermik Boudouard sehingga kadar CO dalam gas mampu-bakar meningkat. Latihan: sebutkan perbedaan tujuan antara tungku boiler biasa dan gasifier.</p>
+  <h4>Batas Cakupan</h4><p>Tidak membahas pembersihan tar dan debu siklon gasifier.</p>
+  <h4>Keterkaitan</h4><p>Menyatukan reaksi heterogen Bab 10 dan WGS Bab 12C.</p>
+  <h4>Kesalahan umum</h4><p>Menganggap rasio udara sedikit pada gasifier selalu menimbulkan kerugian karena tidak semua karbon langsung jadi CO2.</p>
   </details>
 
   <details>
-  <summary><h3>C. Penerapan termokimia dan neraca entalpi pembakaran ada di Buku 69 pada kasus nyata</h3></summary>
-
+  <summary><h3>C. Sel Bahan Bakar (Fuel Cell) sebagai Alternatif Non-Pembakaran</h3></summary>
+  <p><strong>Catatan:</strong> Subbab 13C mengulas sel bahan bakar (fuel cell) sebagai alternatif non-pembakaran dalam kerangka aplikasi kesetimbangan pada proses energi terpadu.</p>
   <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan termokimia dan neraca entalpi pembakaran ada di Buku 69 secara tepat dalam rangkaian teknik analisis terkait termokimia dan neraca entalpi pembakaran ada di Buku 69. Pembaca dinyatakan tuntas bila sanggup memeriksa kewajaran hasil termokimia dan menunjukkan letak kekeliruan pada pengerjaan yang sengaja dibuat menyimpang.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok penerapan termokimia dalam teknik analisis terkait termokimia dan neraca entalpi pembakaran ada di Buku 69</li>
-    <li>Pokok neraca entalpi pembakaran ada di Buku 69 pada kasus nyata pada subbab ini</li>
-    <li>Kerangka: entropi generasi selalu &gt;= 0 pada sistem terisolasi; dimensi hitung terkait: Hukum I: neraca energi masuk-keluar-ubah simpanan</li>
-    <li>Fokus bahasan: pengertian dan kedudukan pokok ini dalam babnya</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Definisi kerja yang dipakai sejak subbab ini: termokimia dan neraca entalpi pembakaran ada di Buku 69 dipahami mengikuti pakem kelompok Termodinamika Teknik — Hukum I: neraca energi masuk-keluar-ubah simpanan. Pembaca dikenalkan pada kosakata pokoknya — termokimia; neraca entalpi pembakaran ada di Buku 69 — beserta notasi penulisannya sebelum masuk ke pengerjaan. Bila satu lambang muncul dalam dua konteks di teknik analisis terkait termokimia dan neraca entalpi pembakaran ada di Buku 69, perbedaannya ditandai secara eksplisit agar tidak terbawa keliru ke subbab berikutnya.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Prosedur pada termokimia dan neraca entalpi pembakaran ada di Buku 69 bertumpu pada pakem kelompok ini: sistem, lingkungan, dan batas: tiga kata kunci analisis. Setiap pemakaiannya ditulis sebagai urutan langkah yang dapat diperiksa ulang oleh pembaca lain.</p>
-  <ul>
-    <li>Tulis ulang soal termokimia dan neraca entalpi pembakaran ada di Buku 69 dengan kalimat sendiri: apa datanya, apa yang dicari.</li>
-    <li>Periksa syarat berlakunya pakem pada data tersebut dan tuliskan alasan pemilihan kaidahnya di tepi pengerjaan.</li>
-    <li>Kerjakan substitusi tahap demi tahap tanpa melompat baris, jaga konsistensi satuan dan tanda pada setiap baris.</li>
-    <li>Tutup dengan uji balik: cocokkan hasil terhadap taksiran awal dan terhadap bunyi pertanyaan semula.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Satu contoh penuh membuka subbab ini: dari situasi teknik analisis terkait termokimia dan neraca entalpi pembakaran ada di Buku 69 diambil kasus yang memuat termokimia, lalu termokimia dan neraca entalpi pembakaran ada di Buku 69 dikerjakan mengikuti pakem eksergi mengukur bagian energi yang dapat menjadi kerja sampai diperoleh hasil yang ditafsirkan maknanya dalam situasi tersebut.</p>
-  <ul>
-    <li>Latihan meniru: selesaikan kasus sejajar dengan mengganti data termokimia dari contoh, tanpa mengubah urutan langkahnya.</li>
-    <li>Latihan mengubah: susun ulang kasusnya sehingga termokimia dan neraca entalpi pembakaran ada di Buku 69 harus dimulai dari besaran yang berbeda, dan jelaskan penyesuaian langkahnya.</li>
-    <li>Latihan menilai: bandingkan dua pengerjaan yang sama-sama sampai ke jawaban; tentukan mana yang alasannya sah dan tulis dasar penilaiannya.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Di sini teknik analisis terkait termokimia dan neraca entalpi pembakaran ada di Buku 69 dibatasi pada pokok judul subbab ini saja. Ruang subbab sebelumnya ("Besaran penentu dan hubungan dasar termokimia dan neraca entalpi pembakaran ada di Buku 69") dan subbab berikutnya ("Teknik pengukuran yang terkait dengan termokimia dan neraca entalpi pembakaran ada di Buku 69") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Besaran penentu dan hubungan dasar termokimia dan neraca entalpi pembakaran ada di Buku 69" sebagai bekal masuk; tanpa bekal itu, termokimia dan neraca entalpi pembakaran ada di Buku 69 kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Teknik pengukuran yang terkait dengan termokimia dan neraca entalpi pembakaran ada di Buku 69", yang memakai pokok ini sebagai langkah awal pengerjaannya. Dalam susunan cabang Konversi Energi dan Termofluida, subbab ini menempati simpul yang menghubungkan teknik analisis terkait termokimia dan neraca entalpi pembakaran ada di Buku 69 dengan pakem tabel uap membedakan cair jenuh, campuran, dan superheat; menguasainya membuat pakem-pakem tetangga dalam bab ini terbaca sebagai satu kesatuan.</p>
-
-  <h4>Kesalahan umum</h4>
-  <p>Pada termokimia dan neraca entalpi pembakaran ada di Buku 69, kekeliruan khas pembaca adalah tertukar antara termokimia dan neraca entalpi pembakaran ada di Buku 69, serta lalai menuliskan satuan atau tanda pada hasil antara. Karena itu subbab ini meletakkan dua pengerjaan berdampingan — yang keliru dan yang benar — dan meminta pembaca menemukan baris pertama yang menyimpang sebelum membaca perbaikannya.</p>
-
+  <h4>Tujuan</h4><p>Menunjukkan hubungan langsung antara energi bebas Gibbs (−ΔG) dengan kerja listrik maksimum sel bahan bakar.</p>
+  <h4>Poin bahasan</h4><p>Perbedaan pembakaran biasa (dibatasi efisiensi Carnot) vs konversi elektrokimia H2 + 0,5 O2 → H2O yang dibatasi langsung oleh ΔG reaksi.</p>
+  <h4>Definisi &amp; notasi</h4><p>W_listrik,max = −ΔG = n · F · E_sel; rujukan Borgnakke &amp; Sonntag (2019).</p>
+  <h4>Rumus &amp; prosedur</h4><p>Langkah 1) ambil ΔG° pembentukan H2O pada suhu kerja sel, 2) bagi dengan (−n·F) untuk mendapat tegangan ideal Nernst, 3) bandingkan dengan efisiensi pembakaran biasa.</p>
+  <h4>Contoh &amp; latihan</h4><p>Contoh: energi bebas Gibbs yang menentukan nilai K_p di Bab 3 ternyata merupakan ukuran langsung kerja listrik maksimum yang bisa dipanen tanpa melalui panas dan turbin! Latihan: sebutkan satu keunggulan termodinamika sel bahan bakar dibanding mesin kalor Carnot.</p>
+  <h4>Batas Cakupan</h4><p>Tidak membahas kinetika overpotensial elektroda maupun desain membran PEMFC.</p>
+  <h4>Keterkaitan</h4><p>Memperluas makna fisis ΔG melampaui reaksi gas.</p>
+  <h4>Kesalahan umum</h4><p>Menganggap efisiensi ideal sel bahan bakar dibatasi oleh rumus efisiensi Carnot (1 − T_L/T_H).</p>
   </details>
 
   <details>
-  <summary><h3>D. Teknik pengukuran yang terkait dengan termokimia dan neraca entalpi pembakaran ada di Buku 69</h3></summary>
-
+  <summary><h3>D. Batas Suhu Kerja pada Reformer dan Desulfurisasi</h3></summary>
+  <p><strong>Catatan:</strong> Subbab 13D mengulas batas suhu kerja pada reformer dan desulfurisasi dalam kerangka aplikasi kesetimbangan pada proses energi terpadu.</p>
   <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan termokimia dan neraca entalpi pembakaran ada di Buku 69 secara tepat dalam rangkaian teknik analisis terkait termokimia dan neraca entalpi pembakaran ada di Buku 69. Pembaca dinyatakan tuntas bila sanggup memeriksa kewajaran hasil termokimia dan menunjukkan letak kekeliruan pada pengerjaan yang sengaja dibuat menyimpang.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok teknik pengukuran yang terkait dengan termokimia dalam teknik analisis terkait termokimia dan neraca entalpi pembakaran ada di Buku 69</li>
-    <li>Pokok neraca entalpi pembakaran ada di Buku 69 pada subbab ini</li>
-    <li>Kerangka: eksergi mengukur bagian energi yang dapat menjadi kerja; dimensi hitung terkait: Rankine rasio kerja balik jauh lebih baik dari Carnot uap</li>
-    <li>Fokus bahasan: kesalahan tafsir yang paling sering muncul pada pokok ini</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Definisi kerja yang dipakai sejak subbab ini: termokimia dan neraca entalpi pembakaran ada di Buku 69 dipahami mengikuti pakem kelompok Termodinamika Teknik — sistem, lingkungan, dan batas: tiga kata kunci analisis. Istilah penyusunnya — termokimia; neraca entalpi pembakaran ada di Buku 69 — didefinisikan satu per satu sebelum dipakai, dan istilah yang mirip tetapi berlainan makna ditegaskan batasnya terhadap pokok tetangga di dalam teknik analisis terkait termokimia dan neraca entalpi pembakaran ada di Buku 69. Notasi serta singkatan ditulis lengkap saat pertama kali muncul (nama besaran, simbol, dan satuannya bila ada), kemudian dipakai secara konsisten sampai akhir bab; lambang yang sama tidak dibiarkan bergeser arti antar subbab.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Prosedur pada termokimia dan neraca entalpi pembakaran ada di Buku 69 bertumpu pada pakem kelompok ini: Hukum I: neraca energi masuk-keluar-ubah simpanan. Setiap pemakaiannya ditulis sebagai urutan langkah yang dapat diperiksa ulang oleh pembaca lain.</p>
-  <ul>
-    <li>Tulis ulang soal termokimia dan neraca entalpi pembakaran ada di Buku 69 dengan kalimat sendiri: apa datanya, apa yang dicari.</li>
-    <li>Periksa syarat berlakunya pakem pada data tersebut dan tuliskan alasan pemilihan kaidahnya di tepi pengerjaan.</li>
-    <li>Kerjakan substitusi tahap demi tahap tanpa melompat baris, jaga konsistensi satuan dan tanda pada setiap baris.</li>
-    <li>Tutup dengan uji balik: cocokkan hasil terhadap taksiran awal dan terhadap bunyi pertanyaan semula.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Satu contoh penuh membuka subbab ini: dari situasi teknik analisis terkait termokimia dan neraca entalpi pembakaran ada di Buku 69 diambil kasus yang memuat termokimia, lalu termokimia dan neraca entalpi pembakaran ada di Buku 69 dikerjakan mengikuti pakem entropi generasi selalu &amp;gt;= 0 pada sistem terisolasi sampai diperoleh hasil yang ditafsirkan maknanya dalam situasi tersebut.</p>
-  <ul>
-    <li>Latihan meniru: selesaikan kasus sejajar dengan mengganti data termokimia dari contoh, tanpa mengubah urutan langkahnya.</li>
-    <li>Latihan mengubah: susun ulang kasusnya sehingga termokimia dan neraca entalpi pembakaran ada di Buku 69 harus dimulai dari besaran yang berbeda, dan jelaskan penyesuaian langkahnya.</li>
-    <li>Latihan menilai: bandingkan dua pengerjaan yang sama-sama sampai ke jawaban; tentukan mana yang alasannya sah dan tulis dasar penilaiannya.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Di sini teknik analisis terkait termokimia dan neraca entalpi pembakaran ada di Buku 69 dibatasi pada pokok judul subbab ini saja. Ruang subbab sebelumnya ("Penerapan termokimia dan neraca entalpi pembakaran ada di Buku 69 pada kasus nyata") dan subbab berikutnya ("Perbandingan dengan pendekatan lain dalam termokimia dan neraca entalpi pembakaran ada di Buku 69") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Penerapan termokimia dan neraca entalpi pembakaran ada di Buku 69 pada kasus nyata" sebagai bekal masuk; tanpa bekal itu, termokimia dan neraca entalpi pembakaran ada di Buku 69 kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Perbandingan dengan pendekatan lain dalam termokimia dan neraca entalpi pembakaran ada di Buku 69", yang memakai pokok ini sebagai langkah awal pengerjaannya. Dalam susunan cabang Konversi Energi dan Termofluida, subbab ini menempati simpul yang menghubungkan teknik analisis terkait termokimia dan neraca entalpi pembakaran ada di Buku 69 dengan pakem Rankine rasio kerja balik jauh lebih baik dari Carnot uap; menguasainya membuat pakem-pakem tetangga dalam bab ini terbaca sebagai satu kesatuan.</p>
-
-  <h4>Kesalahan umum</h4>
-  <p>Pada termokimia dan neraca entalpi pembakaran ada di Buku 69, kekeliruan khas pembaca adalah tertukar antara termokimia dan neraca entalpi pembakaran ada di Buku 69, serta lalai menuliskan satuan atau tanda pada hasil antara. Karena itu subbab ini meletakkan dua pengerjaan berdampingan — yang keliru dan yang benar — dan meminta pembaca menemukan baris pertama yang menyimpang sebelum membaca perbaikannya.</p>
-
+  <h4>Tujuan</h4><p>Menjelaskan secara kualitatif mengapa perubahan suhu kecil memengaruhi kemurnian gas hasil.</p>
+  <h4>Poin bahasan</h4><p>Keseimbangan H2S/oksida logam sebagai penangkap belerang; stabilitas termal katalis; keseimbangan antara efisiensi energi dan perlindungan alat.</p>
+  <h4>Definisi &amp; notasi</h4><p>Analisis sensitivitas suhu berbasis ΔH°; rujukan Cengel et al. (2019).</p>
+  <h4>Rumus &amp; prosedur</h4><p>Langkah 1) identifikasi reaksi utama dan reaksi samping berbahaya, 2) pilih jendela suhu kerja yang menguntungkan reaksi utama.</p>
+  <h4>Contoh &amp; latihan</h4><p>Contoh: menjaga suhu terlalu tinggi pada reformer dapat memicu pengendapan karbon (coking) yang menutup pori katalis. Latihan: sebutkan alasan mengapa suhu operasi reaktor jarang disetel tepat di batas ekstrem teori.</p>
+  <h4>Batas Cakupan</h4><p>Tidak membahas kinetika deaktivasi katalis industri (bidang 07 KIMIA).</p>
+  <h4>Keterkaitan</h4><p>Melengkapi aplikasi Bab 13A–13B.</p>
+  <h4>Kesalahan umum</h4><p>Mengoptimalkan suhu murni berdasarkan nilai K_p satu reaksi tanpa memantau reaksi samping.</p>
   </details>
 
   <details>
-  <summary><h3>E. Perbandingan dengan pendekatan lain dalam termokimia dan neraca entalpi pembakaran ada di Buku 69</h3></summary>
-
+  <summary><h3>E. Sinergi Energi Termodinamika dan Reaksi Kimia</h3></summary>
+  <p><strong>Catatan:</strong> Subbab 13E mengulas sinergi energi termodinamika dan reaksi kimia dalam kerangka aplikasi kesetimbangan pada proses energi terpadu.</p>
   <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan termokimia dan neraca entalpi pembakaran ada di Buku 69 secara tepat dalam rangkaian teknik analisis terkait termokimia dan neraca entalpi pembakaran ada di Buku 69. Pembaca dinyatakan tuntas bila sanggup memeriksa kewajaran hasil termokimia dan menunjukkan letak kekeliruan pada pengerjaan yang sengaja dibuat menyimpang.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok perbandingan dengan pendekatan lain dalam termokimia dalam teknik analisis terkait termokimia dan neraca entalpi pembakaran ada di Buku 69</li>
-    <li>Pokok neraca entalpi pembakaran ada di Buku 69 pada subbab ini</li>
-    <li>Kerangka: Hukum I: neraca energi masuk-keluar-ubah simpanan; dimensi hitung terkait: Rankine rasio kerja balik jauh lebih baik dari Carnot uap</li>
-    <li>Fokus bahasan: besaran penentu hasil pada pokok ini</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Pengertian pokok yang dikunci di subbab ini ialah termokimia dan neraca entalpi pembakaran ada di Buku 69, dibaca persis dalam pakem kelompok Termodinamika Teknik: sistem, lingkungan, dan batas: tiga kata kunci analisis. Pembaca dikenalkan pada kosakata pokoknya — termokimia; neraca entalpi pembakaran ada di Buku 69 — beserta notasi penulisannya sebelum masuk ke pengerjaan. Bila satu lambang muncul dalam dua konteks di teknik analisis terkait termokimia dan neraca entalpi pembakaran ada di Buku 69, perbedaannya ditandai secara eksplisit agar tidak terbawa keliru ke subbab berikutnya.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Rumus tumpuan subbab ini adalah pakem kelompok berikut: Hukum I: neraca energi masuk-keluar-ubah simpanan. Hubungan itu dipakai hanya setelah syarat pada data terpenuhi, bukan dihafal lepas dari konteks termokimia dan neraca entalpi pembakaran ada di Buku 69.</p>
-  <ul>
-    <li>Catat besaran yang diketahui dan yang ditanyakan pada termokimia dan neraca entalpi pembakaran ada di Buku 69, lengkap dengan satuan dan tandanya.</li>
-    <li>Tentukan kaidah dari pakem di atas yang syaratnya cocok dengan data; bila syaratnya tidak terpenuhi, kembali ke definisi pada label sebelumnya.</li>
-    <li>Ganti nilai ke dalam rumus selangkah demi selangkah — satu baris untuk satu operasi — supaya titik kekeliruan mudah dilacak.</li>
-    <li>Periksa hasil dengan taksiran kasar dan dengan memasukkannya kembali ke hubungan awal; hasil baru diterima bila kedua pemeriksaan itu lolos.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Contoh yang dikerjakan sampai tuntas memakai sebuah soal terstruktur tentang teknik analisis terkait termokimia dan neraca entalpi pembakaran ada di Buku 69 yang memuat termokimia: diketahui dan ditanyakan ditulis lebih dulu, pakem tabel uap membedakan cair jenuh, campuran, dan superheat diterapkan pada termokimia dan neraca entalpi pembakaran ada di Buku 69 baris demi baris disertai alasan tiap langkah, dan hasil akhirnya ditafsirkan kembali ke bunyi soal — tidak berhenti pada angka.</p>
-  <ul>
-    <li>Soal tiruan: kerjakan kembali contoh dengan data pada termokimia diganti; selesaikan sebelum membuka pembahasan.</li>
-    <li>Soal ubahan: tukar besaran yang ditanyakan pada termokimia dan neraca entalpi pembakaran ada di Buku 69, lalu tunjukkan langkah mana yang berubah karenanya.</li>
-    <li>Soal penalaran: periksa pengerjaan teman yang disediakan di subbab ini, temukan baris pertamanya yang keliru, dan perbaiki dengan alasan tertulis.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Subbab ini hanya membahas pokok pada judulnya dalam teknik analisis terkait termokimia dan neraca entalpi pembakaran ada di Buku 69. Ruang subbab sebelumnya ("Teknik pengukuran yang terkait dengan termokimia dan neraca entalpi pembakaran ada di Buku 69") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Teknik pengukuran yang terkait dengan termokimia dan neraca entalpi pembakaran ada di Buku 69" sebagai bekal masuk; tanpa bekal itu, termokimia dan neraca entalpi pembakaran ada di Buku 69 kehilangan titik berangkatnya. Sebagai subbab penutup bab, pokok ini merangkum bekal teknik analisis terkait termokimia dan neraca entalpi pembakaran ada di Buku 69 untuk dipakai pada bab berikutnya, "Perbandingan pendekatan dalam memahami reaksi homogen dan heterogen pengantar". Pada peta cabang Konversi Energi dan Termofluida, pokok ini bertumpu pada pakem eksergi mengukur bagian energi yang dapat menjadi kerja dan menjadi prasyarat membaca pakem lain dalam bab yang sama.</p>
-
+  <h4>Tujuan</h4><p>Merangkum mengapa insinyur mesin dan kimia saling memerlukan dalam sistem energi rendah karbon.</p>
+  <h4>Poin bahasan</h4><p>Pemetaan peran: efisiensi siklus &amp; perpindahan panas (mesin) vs kinetika &amp; katalis (kimia) dengan titik temu di energi bebas Gibbs dan neraca massa.</p>
+  <h4>Definisi &amp; notasi</h4><p>Titik temu: ΔH°, ΔG°, K_p; rujukan Moran et al. (2018).</p>
+  <h4>Rumus &amp; prosedur</h4><p>Langkah 1) gunakan bahasa mol dan energi yang konsisten, 2) nyatakan jelas asumsi ideal/setimbang, 3) verifikasi neraca massa dan energi sebelum mendesain alat.</p>
+  <h4>Contoh &amp; latihan</h4><p>Contoh: proyek pembangkit hidrogen membutuhkan baik perhitungan K_p reformer (Buku 71) maupun perhitungan kerja kompresor/penukar kalor (Buku 65). Latihan: sebutkan 2 parameter kunci yang dipakai bersama oleh tim teknik mesin dan kimia.</p>
+  <h4>Batas Cakupan</h4><p>Tidak membahas manajemen proyek EPC pabrik kimia.</p>
+  <h4>Keterkaitan</h4><p>Menutup Bab 13 dan membuka verifikasi numerik di Bab 14.</p>
+  <h4>Kesalahan umum</h4><p>Memperlakukan sistem energi reaktif hanya dari sisi hukum gas tanpa memperhatikan pergeseran komposisi kimia.</p>
   </details>
 
 </details>
 
 <details>
-<summary><h2>Bab 14: Perbandingan pendekatan dalam memahami reaksi homogen dan heterogen pengantar</h2></summary>
+<summary><h2>Bab 14: Verifikasi Numerik, Audit Satuan, dan Jebakan Klasik</h2></summary>
 
-<p><em>Konteks bab:</em> Ruang lingkup bab ini adalah bagian dari buku "Kesetimbangan dan Reaksi Kimia Pengantar" (Bidang Teknik Mesin, cabang Konversi Energi dan Termofluida, kelompok Termodinamika Teknik). Isi bab bergerak melalui pengertian reaksi homogen dan heterogen pengantar dan kedudukannya dalam bab ini; Besaran penentu dan hubungan dasar reaksi homogen dan heterogen pengantar; Mekanisme reaksi homogen dan heterogen pengantar langkah demi langkah; Batas keabsahan dan kegagalan model reaksi homogen dan heterogen pengantar. Uraian lengkapnya mengikuti Batas Cakupan buku yang tertulis pada awal berkas, dengan perbandingan pendekatan dalam memahami reaksi homogen dan heterogen pengantar sebagai benang merah bahasannya.</p>
+<p><strong>Catatan:</strong> Bab ini merangkum seluruh prosedur pengujian mandiri untuk memastikan setiap perhitungan K_p, K_c, α, dan van &#x27;t Hoff bebas dari galat konseptual maupun satuan.</p>
 
   <details>
-  <summary><h3>A. Pengertian reaksi homogen dan heterogen pengantar dan kedudukannya dalam bab ini</h3></summary>
-
+  <summary><h3>A. Audit Konsistensi Satuan R_u, T, dan P</h3></summary>
+  <p><strong>Catatan:</strong> Subbab 14A mengulas audit konsistensi satuan r_u, t, dan p dalam kerangka verifikasi numerik, audit satuan, dan jebakan klasik.</p>
   <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan reaksi homogen dan heterogen pengantar secara tepat dalam rangkaian perbandingan pendekatan dalam memahami reaksi homogen dan heterogen pengantar. Pembaca dinyatakan tuntas bila sanggup memeriksa kewajaran hasil reaksi homogen dan menunjukkan letak kekeliruan pada pengerjaan yang sengaja dibuat menyimpang.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok pengertian reaksi homogen dalam perbandingan pendekatan dalam memahami reaksi homogen dan heterogen pengantar</li>
-    <li>Pokok heterogen pengantar pada subbab ini</li>
-    <li>Pokok kedudukannya dalam bab ini pada subbab ini</li>
-    <li>Kerangka: eksergi mengukur bagian energi yang dapat menjadi kerja; kerangka kerja terkait: proses isentropik adalah patokan ideal turbin dan kompresor</li>
-    <li>Fokus bahasan: kesalahan tafsir yang paling sering muncul pada pokok ini</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Definisi kerja yang dipakai sejak subbab ini: reaksi homogen dan heterogen pengantar dipahami mengikuti pakem kelompok Termodinamika Teknik — tabel uap membedakan cair jenuh, campuran, dan superheat. Istilah penyusunnya — reaksi homogen; heterogen pengantar — didefinisikan satu per satu sebelum dipakai, dan istilah yang mirip tetapi berlainan makna ditegaskan batasnya terhadap pokok tetangga di dalam perbandingan pendekatan dalam memahami reaksi homogen dan heterogen pengantar. Notasi serta singkatan ditulis lengkap saat pertama kali muncul (nama besaran, simbol, dan satuannya bila ada), kemudian dipakai secara konsisten sampai akhir bab; lambang yang sama tidak dibiarkan bergeser arti antar subbab.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Prosedur pada reaksi homogen dan heterogen pengantar bertumpu pada pakem kelompok ini: proses isentropik adalah patokan ideal turbin dan kompresor. Setiap pemakaiannya ditulis sebagai urutan langkah yang dapat diperiksa ulang oleh pembaca lain.</p>
-  <ul>
-    <li>Tulis ulang soal reaksi homogen dan heterogen pengantar dengan kalimat sendiri: apa datanya, apa yang dicari.</li>
-    <li>Periksa syarat berlakunya pakem pada data tersebut dan tuliskan alasan pemilihan kaidahnya di tepi pengerjaan.</li>
-    <li>Kerjakan substitusi tahap demi tahap tanpa melompat baris, jaga konsistensi satuan dan tanda pada setiap baris.</li>
-    <li>Tutup dengan uji balik: cocokkan hasil terhadap taksiran awal dan terhadap bunyi pertanyaan semula.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Satu contoh penuh membuka subbab ini: dari situasi perbandingan pendekatan dalam memahami reaksi homogen dan heterogen pengantar diambil kasus yang memuat reaksi homogen, lalu reaksi homogen dan heterogen pengantar dikerjakan mengikuti pakem eksergi mengukur bagian energi yang dapat menjadi kerja sampai diperoleh hasil yang ditafsirkan maknanya dalam situasi tersebut.</p>
-  <ul>
-    <li>Latihan meniru: selesaikan kasus sejajar dengan mengganti data reaksi homogen dari contoh, tanpa mengubah urutan langkahnya.</li>
-    <li>Latihan mengubah: susun ulang kasusnya sehingga reaksi homogen dan heterogen pengantar harus dimulai dari besaran yang berbeda, dan jelaskan penyesuaian langkahnya.</li>
-    <li>Latihan menilai: bandingkan dua pengerjaan yang sama-sama sampai ke jawaban; tentukan mana yang alasannya sah dan tulis dasar penilaiannya.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Subbab ini hanya membahas pokok pada judulnya dalam perbandingan pendekatan dalam memahami reaksi homogen dan heterogen pengantar. Ruang subbab berikutnya ("Besaran penentu dan hubungan dasar reaksi homogen dan heterogen pengantar") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Sebagai subbab pembuka, reaksi homogen dan heterogen pengantar meletakkan bekal bagi seluruh rangkaian perbandingan pendekatan dalam memahami reaksi homogen dan heterogen pengantar. Ke depan, hasilnya diteruskan ke "Besaran penentu dan hubungan dasar reaksi homogen dan heterogen pengantar", yang memakai pokok ini sebagai langkah awal pengerjaannya. Dalam susunan cabang Konversi Energi dan Termofluida, subbab ini menempati simpul yang menghubungkan perbandingan pendekatan dalam memahami reaksi homogen dan heterogen pengantar dengan pakem sistem, lingkungan, dan batas: tiga kata kunci analisis; menguasainya membuat pakem-pakem tetangga dalam bab ini terbaca sebagai satu kesatuan.</p>
-
+  <h4>Tujuan</h4><p>Mencegah empat galat satuan paling sering terjadi dalam soal kesetimbangan kimia.</p>
+  <h4>Poin bahasan</h4><p>Daftar cek: R_u = 8,31446 kJ/(kmol·K) untuk ΔG° dan van &#x27;t Hoff; R = 0,082057 L·atm/(mol·K) untuk konversi K_p–K_c; T wajib Kelvin; P wajib cocok dengan basis K_p (atm vs bar).</p>
+  <h4>Definisi &amp; notasi</h4><p>Cek dimensi setiap ruas persamaan; rujukan Cengel et al. (2019).</p>
+  <h4>Rumus &amp; prosedur</h4><p>Langkah 1) tulis daftar konstanta beserta satuannya di awal hitungan, 2) pastikan T sudah ditambah 273,15 bila berasal dari °C, 3) samakan basis mol vs kmol.</p>
+  <h4>Contoh &amp; latihan</h4><p>Contoh: memasukkan R = 8,314 ke rumus K_p = K_c(RT)^Δn berbasis atm dan mol/L menghasilkan galat lebih dari 100 kali lipat! Latihan: periksa satuan R yang benar bila ΔG° dinyatakan dalam J/mol (kunci: 8,31446 J/(mol·K)).</p>
+  <h4>Batas Cakupan</h4><p>Tidak membahas tabel konversi satuan British lengkap.</p>
+  <h4>Keterkaitan</h4><p>Menjadi jaring pengaman numerik lintas Bab 3–13.</p>
+  <h4>Kesalahan umum</h4><p>Menggunakan suhu Celsius di dalam persamaan ΔG° = −R_u·T·ln(K_p) atau persamaan van &#x27;t Hoff.</p>
   </details>
 
   <details>
-  <summary><h3>B. Besaran penentu dan hubungan dasar reaksi homogen dan heterogen pengantar</h3></summary>
-
+  <summary><h3>B. Verifikasi Substitusi Balik Nilai α ke Persamaan K_p</h3></summary>
+  <p><strong>Catatan:</strong> Subbab 14B mengulas verifikasi substitusi balik nilai α ke persamaan k_p dalam kerangka verifikasi numerik, audit satuan, dan jebakan klasik.</p>
   <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan reaksi homogen dan heterogen pengantar secara tepat dalam rangkaian perbandingan pendekatan dalam memahami reaksi homogen dan heterogen pengantar. Pembaca dinyatakan tuntas bila sanggup memeriksa kewajaran hasil reaksi homogen dan menunjukkan letak kekeliruan pada pengerjaan yang sengaja dibuat menyimpang.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok besaran penentu dalam perbandingan pendekatan dalam memahami reaksi homogen dan heterogen pengantar</li>
-    <li>Pokok hubungan dasar reaksi homogen pada subbab ini</li>
-    <li>Pokok heterogen pengantar pada subbab ini</li>
-    <li>Kerangka: proses isentropik adalah patokan ideal turbin dan kompresor; kerangka kerja terkait: Rankine rasio kerja balik jauh lebih baik dari Carnot uap</li>
-    <li>Fokus bahasan: penerapannya pada contoh dalam bab yang sama</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Definisi kerja yang dipakai sejak subbab ini: reaksi homogen dan heterogen pengantar dipahami mengikuti pakem kelompok Termodinamika Teknik — proses isentropik adalah patokan ideal turbin dan kompresor. Istilah penyusunnya — reaksi homogen; heterogen pengantar — didefinisikan satu per satu sebelum dipakai, dan istilah yang mirip tetapi berlainan makna ditegaskan batasnya terhadap pokok tetangga di dalam perbandingan pendekatan dalam memahami reaksi homogen dan heterogen pengantar. Notasi serta singkatan ditulis lengkap saat pertama kali muncul (nama besaran, simbol, dan satuannya bila ada), kemudian dipakai secara konsisten sampai akhir bab; lambang yang sama tidak dibiarkan bergeser arti antar subbab.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Prosedur pada reaksi homogen dan heterogen pengantar bertumpu pada pakem kelompok ini: Hukum I: neraca energi masuk-keluar-ubah simpanan. Setiap pemakaiannya ditulis sebagai urutan langkah yang dapat diperiksa ulang oleh pembaca lain.</p>
-  <ul>
-    <li>Tulis ulang soal reaksi homogen dan heterogen pengantar dengan kalimat sendiri: apa datanya, apa yang dicari.</li>
-    <li>Periksa syarat berlakunya pakem pada data tersebut dan tuliskan alasan pemilihan kaidahnya di tepi pengerjaan.</li>
-    <li>Kerjakan substitusi tahap demi tahap tanpa melompat baris, jaga konsistensi satuan dan tanda pada setiap baris.</li>
-    <li>Tutup dengan uji balik: cocokkan hasil terhadap taksiran awal dan terhadap bunyi pertanyaan semula.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Satu contoh penuh membuka subbab ini: dari situasi perbandingan pendekatan dalam memahami reaksi homogen dan heterogen pengantar diambil kasus yang memuat reaksi homogen, lalu reaksi homogen dan heterogen pengantar dikerjakan mengikuti pakem tabel uap membedakan cair jenuh, campuran, dan superheat sampai diperoleh hasil yang ditafsirkan maknanya dalam situasi tersebut.</p>
-  <ul>
-    <li>Latihan meniru: selesaikan kasus sejajar dengan mengganti data reaksi homogen dari contoh, tanpa mengubah urutan langkahnya.</li>
-    <li>Latihan mengubah: susun ulang kasusnya sehingga reaksi homogen dan heterogen pengantar harus dimulai dari besaran yang berbeda, dan jelaskan penyesuaian langkahnya.</li>
-    <li>Latihan menilai: bandingkan dua pengerjaan yang sama-sama sampai ke jawaban; tentukan mana yang alasannya sah dan tulis dasar penilaiannya.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Ruang lingkup subbab ini ialah pokok judulnya di dalam perbandingan pendekatan dalam memahami reaksi homogen dan heterogen pengantar. Ruang subbab sebelumnya ("Pengertian reaksi homogen dan heterogen pengantar dan kedudukannya dalam bab ini") dan subbab berikutnya ("Mekanisme reaksi homogen dan heterogen pengantar langkah demi langkah") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Pengertian reaksi homogen dan heterogen pengantar dan kedudukannya dalam bab ini" sebagai bekal masuk; tanpa bekal itu, reaksi homogen dan heterogen pengantar kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Mekanisme reaksi homogen dan heterogen pengantar langkah demi langkah", yang memakai pokok ini sebagai langkah awal pengerjaannya. Dalam susunan cabang Konversi Energi dan Termofluida, subbab ini menempati simpul yang menghubungkan perbandingan pendekatan dalam memahami reaksi homogen dan heterogen pengantar dengan pakem Rankine rasio kerja balik jauh lebih baik dari Carnot uap; menguasainya membuat pakem-pakem tetangga dalam bab ini terbaca sebagai satu kesatuan.</p>
-
-  <h4>Kesalahan umum</h4>
-  <p>Pada reaksi homogen dan heterogen pengantar, kekeliruan khas pembaca adalah tertukar antara reaksi homogen dan heterogen pengantar, serta lalai menuliskan satuan atau tanda pada hasil antara. Karena itu subbab ini meletakkan dua pengerjaan berdampingan — yang keliru dan yang benar — dan meminta pembaca menemukan baris pertama yang menyimpang sebelum membaca perbaikannya.</p>
-
+  <h4>Tujuan</h4><p>Memastikan akar persamaan derajat disosiasi benar dengan memasukkannya kembali ke hukum aksi massa.</p>
+  <h4>Poin bahasan</h4><p>Menghitung ulang P_i dari α final → memasukkan ke rasio K_p → membandingkan dengan nilai K_p tabel awal (target galat di bawah 0,5%).</p>
+  <h4>Definisi &amp; notasi</h4><p>Galat relatif = |K_p,hitung − K_p,tabel| / K_p,tabel × 100%; rujukan Moran et al. (2018).</p>
+  <h4>Rumus &amp; prosedur</h4><p>Langkah 1) hitung mol setimbang dan N_tot dari α, 2) hitung tekanan parsial P_i, 3) evaluasi ulang rasio produk/reaktan dan cocokkan dengan K_p awal.</p>
+  <h4>Contoh &amp; latihan</h4><p>Contoh: pada CO2 2.000 K, 1 atm (K_p,d = 0,00142), substitusi balik α = 0,0158 memberi rasio 0,00141–0,00142 (selisih pembulatan kecil). Latihan: uji substitusi balik untuk α = 0,1424 pada K_p,d = 0,0428 (P = 1 atm).</p>
+  <h4>Batas Cakupan</h4><p>Tidak membahas metode numerik analisis sensitivitas galat Jacobian.</p>
+  <h4>Keterkaitan</h4><p>Menutup celah kesalahan iterasi pada Bab 4E dan 6B.</p>
+  <h4>Kesalahan umum</h4><p>Berhenti segera setelah mendapat satu angka α tanpa memasukkannya kembali ke persamaan awal.</p>
   </details>
 
   <details>
-  <summary><h3>C. Mekanisme reaksi homogen dan heterogen pengantar langkah demi langkah</h3></summary>
-
+  <summary><h3>C. Uji Konsistensi Neraca Atom dan Jumlah Fraksi Mol</h3></summary>
+  <p><strong>Catatan:</strong> Subbab 14C mengulas uji konsistensi neraca atom dan jumlah fraksi mol dalam kerangka verifikasi numerik, audit satuan, dan jebakan klasik.</p>
   <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan reaksi homogen dan heterogen pengantar secara tepat dalam rangkaian perbandingan pendekatan dalam memahami reaksi homogen dan heterogen pengantar. Pembaca dinyatakan tuntas bila sanggup memeriksa kewajaran hasil reaksi homogen dan menunjukkan letak kekeliruan pada pengerjaan yang sengaja dibuat menyimpang.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok mekanisme reaksi homogen dalam perbandingan pendekatan dalam memahami reaksi homogen dan heterogen pengantar</li>
-    <li>Pokok heterogen pengantar langkah demi langkah pada subbab ini</li>
-    <li>Kerangka: proses isentropik adalah patokan ideal turbin dan kompresor; kerangka kerja terkait: sistem, lingkungan, dan batas: tiga kata kunci analisis</li>
-    <li>Fokus bahasan: besaran penentu hasil pada pokok ini</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Subbab ini membuka dengan menegaskan arti reaksi homogen dan heterogen pengantar sebagaimana dirumuskan pakem kelompok Termodinamika Teknik: Rankine rasio kerja balik jauh lebih baik dari Carnot uap. Pembaca dikenalkan pada kosakata pokoknya — reaksi homogen; heterogen pengantar — beserta notasi penulisannya sebelum masuk ke pengerjaan. Bila satu lambang muncul dalam dua konteks di perbandingan pendekatan dalam memahami reaksi homogen dan heterogen pengantar, perbedaannya ditandai secara eksplisit agar tidak terbawa keliru ke subbab berikutnya.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Kaidah hitung yang mengatur reaksi homogen dan heterogen pengantar diringkas oleh pakem kelompok berikut: tabel uap membedakan cair jenuh, campuran, dan superheat. Subbab ini menurunkan kaidah itu dari definisi, lalu memakainya dalam prosedur baku berikut.</p>
-  <ul>
-    <li>Berangkat dari definisi reaksi homogen dan heterogen pengantar pada label sebelumnya, tuliskan hubungan yang menghubungkan besaran diketahui dengan yang ditanyakan.</li>
-    <li>Susun data ke bentuk yang diminta kaidah (samakan satuan, rapikan tanda, kelompokkan suku sejenis bila ada).</li>
-    <li>Jalankan prosedur baris demi baris; di setiap pergantian baris, sebutkan kaidah yang dipakai agar pengerjaan dapat diaudit.</li>
-    <li>Nilai hasil dengan dua cara: taksiran kewajaran dan pengerjaan balik dari jawaban menuju data awal.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Contoh terpandu pada subbab ini menuntaskan satu kasus reaksi homogen dari awal sampai akhir: rumusan soal, penerapan pakem entropi generasi selalu &amp;gt;= 0 pada sistem terisolasi pada reaksi homogen dan heterogen pengantar, sampai penafsiran hasil — setiap baris hitungan diberi keterangan kaidah yang sedang dipakai.</p>
-  <ul>
-    <li>Kerjakan soal dengan pola contoh tetapi data reaksi homogen yang baru; kunci hanya memuat hasil akhir, jadi langkah harus ditulis lengkap.</li>
-    <li>Buat satu soal setara tentang reaksi homogen dan heterogen pengantar dari konteks bab ini, tukarkan dengan pembaca lain, dan nilai pengerjaannya memakai daftar periksa subbab ini.</li>
-    <li>Tutup subbab dengan satu soal campuran yang memadukan subbab ini dengan subbab sebelumnya dalam bab yang sama.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Ruang lingkup subbab ini ialah pokok judulnya di dalam perbandingan pendekatan dalam memahami reaksi homogen dan heterogen pengantar. Ruang subbab sebelumnya ("Besaran penentu dan hubungan dasar reaksi homogen dan heterogen pengantar") dan subbab berikutnya ("Batas keabsahan dan kegagalan model reaksi homogen dan heterogen pengantar") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Besaran penentu dan hubungan dasar reaksi homogen dan heterogen pengantar" sebagai bekal masuk; tanpa bekal itu, reaksi homogen dan heterogen pengantar kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Batas keabsahan dan kegagalan model reaksi homogen dan heterogen pengantar", yang memakai pokok ini sebagai langkah awal pengerjaannya. Kedudukan subbab ini pada cabang Konversi Energi dan Termofluida ditopang oleh pakem eksergi mengukur bagian energi yang dapat menjadi kerja; dari simpul itulah jalur belajar diteruskan ke pokok lain yang memakai hasil reaksi homogen dan heterogen pengantar sebagai bahan mentahnya.</p>
-
-  <h4>Kesalahan umum</h4>
-  <p>Notasi pada reaksi homogen dan heterogen pengantar rawan disalahbaca ketika lambang yang sama dipakai untuk dua makna berbeda saat konteksnya bergeser di dalam perbandingan pendekatan dalam memahami reaksi homogen dan heterogen pengantar. Subbab ini menegaskan kembali arti tiap lambang saat pertama muncul, menekankan pakem tabel uap membedakan cair jenuh, campuran, dan superheat, dan menutup dengan daftar kekeliruan tulis yang wajib dihindari pembaca.</p>
-
+  <h4>Tujuan</h4><p>Menggunakan dua hukum konservasi dasar untuk memverifikasi hasil komposisi campuran.</p>
+  <h4>Poin bahasan</h4><p>Syarat wajib 1: Σy_i = 1,0000; Syarat wajib 2: jumlah atom tiap unsur C, H, O, N sebelum reaksi tepat sama dengan sesudah reaksi.</p>
+  <h4>Definisi &amp; notasi</h4><p>Σy_i = 1 dan N_atom,awal = N_atom,akhir; rujukan Borgnakke &amp; Sonntag (2019).</p>
+  <h4>Rumus &amp; prosedur</h4><p>Langkah 1) jumlahkan seluruh kolom fraksi mol, 2) hitung ulang total atom O dari seluruh molekul produk, 3) perbaiki segera jika terdapat selisih selain pembulatan.</p>
+  <h4>Contoh &amp; latihan</h4><p>Contoh: bila tabel komposisi menghasilkan Σy_i = 1,05 atau jumlah atom O berkurang, berarti ada kesalahan aljabar pada N_tot atau koefisien ICE. Latihan: cek Σy_i untuk campuran (y_CO2=0,8004; y_CO=0,1329; y_O2=0,0665).</p>
+  <h4>Batas Cakupan</h4><p>Tidak membahas metode pemeriksaan neraca unsur reaksi multi-fasa kompleks.</p>
+  <h4>Keterkaitan</h4><p>Melengkapi verifikasi substitusi balik subbab 14B.</p>
+  <h4>Kesalahan umum</h4><p>Menerima hasil fraksi mol yang jumlahnya melampaui 100% akibat salah membagi N_tot.</p>
   </details>
 
   <details>
-  <summary><h3>D. Batas keabsahan dan kegagalan model reaksi homogen dan heterogen pengantar</h3></summary>
-
+  <summary><h3>D. Menghindari Tanda Minus Terbalik pada Reaksi Balik &amp; van &#x27;t Hoff</h3></summary>
+  <p><strong>Catatan:</strong> Subbab 14D mengulas menghindari tanda minus terbalik pada reaksi balik &amp; van &#x27;t hoff dalam kerangka verifikasi numerik, audit satuan, dan jebakan klasik.</p>
   <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan reaksi homogen dan heterogen pengantar secara tepat dalam rangkaian perbandingan pendekatan dalam memahami reaksi homogen dan heterogen pengantar. Tujuan ini terukur dari langkah tertulis yang lengkap pada soal setara mengenai reaksi homogen — bukan dari jawaban akhir yang ditebak tanpa alasan.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok batas keabsahan dalam perbandingan pendekatan dalam memahami reaksi homogen dan heterogen pengantar</li>
-    <li>Pokok kegagalan model reaksi homogen pada subbab ini</li>
-    <li>Pokok heterogen pengantar pada subbab ini</li>
-    <li>Kerangka: Hukum I: neraca energi masuk-keluar-ubah simpanan; dimensi hitung terkait: entropi generasi selalu &gt;= 0 pada sistem terisolasi</li>
-    <li>Fokus bahasan: bagian pembentuknya beserta hubungan antarunsur</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Definisi kerja yang dipakai sejak subbab ini: reaksi homogen dan heterogen pengantar dipahami mengikuti pakem kelompok Termodinamika Teknik — tabel uap membedakan cair jenuh, campuran, dan superheat. Unsur istilah yang menyusunnya (reaksi homogen; heterogen pengantar) diurai lebih dulu, sebab kekeliruan pada perbandingan pendekatan dalam memahami reaksi homogen dan heterogen pengantar umumnya berawal dari istilah yang tertukar. Setiap lambang diperkenalkan bersama nama besaran dan satuannya, lalu dipertahankan maknanya sampai bab berakhir.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Prosedur pada reaksi homogen dan heterogen pengantar bertumpu pada pakem kelompok ini: Rankine rasio kerja balik jauh lebih baik dari Carnot uap. Setiap pemakaiannya ditulis sebagai urutan langkah yang dapat diperiksa ulang oleh pembaca lain.</p>
-  <ul>
-    <li>Tulis ulang soal reaksi homogen dan heterogen pengantar dengan kalimat sendiri: apa datanya, apa yang dicari.</li>
-    <li>Periksa syarat berlakunya pakem pada data tersebut dan tuliskan alasan pemilihan kaidahnya di tepi pengerjaan.</li>
-    <li>Kerjakan substitusi tahap demi tahap tanpa melompat baris, jaga konsistensi satuan dan tanda pada setiap baris.</li>
-    <li>Tutup dengan uji balik: cocokkan hasil terhadap taksiran awal dan terhadap bunyi pertanyaan semula.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Satu contoh penuh membuka subbab ini: dari situasi perbandingan pendekatan dalam memahami reaksi homogen dan heterogen pengantar diambil kasus yang memuat reaksi homogen, lalu reaksi homogen dan heterogen pengantar dikerjakan mengikuti pakem sistem, lingkungan, dan batas: tiga kata kunci analisis sampai diperoleh hasil yang ditafsirkan maknanya dalam situasi tersebut.</p>
-  <ul>
-    <li>Latihan meniru: selesaikan kasus sejajar dengan mengganti data reaksi homogen dari contoh, tanpa mengubah urutan langkahnya.</li>
-    <li>Latihan mengubah: susun ulang kasusnya sehingga reaksi homogen dan heterogen pengantar harus dimulai dari besaran yang berbeda, dan jelaskan penyesuaian langkahnya.</li>
-    <li>Latihan menilai: bandingkan dua pengerjaan yang sama-sama sampai ke jawaban; tentukan mana yang alasannya sah dan tulis dasar penilaiannya.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Ruang lingkup subbab ini ialah pokok judulnya di dalam perbandingan pendekatan dalam memahami reaksi homogen dan heterogen pengantar. Ruang subbab sebelumnya ("Mekanisme reaksi homogen dan heterogen pengantar langkah demi langkah") dan subbab berikutnya ("Salah tafsir yang lazim mengenai reaksi homogen dan heterogen pengantar") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Mekanisme reaksi homogen dan heterogen pengantar langkah demi langkah" sebagai bekal masuk; tanpa bekal itu, reaksi homogen dan heterogen pengantar kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Salah tafsir yang lazim mengenai reaksi homogen dan heterogen pengantar", yang memakai pokok ini sebagai langkah awal pengerjaannya. Dalam susunan cabang Konversi Energi dan Termofluida, subbab ini menempati simpul yang menghubungkan perbandingan pendekatan dalam memahami reaksi homogen dan heterogen pengantar dengan pakem proses isentropik adalah patokan ideal turbin dan kompresor; menguasainya membuat pakem-pakem tetangga dalam bab ini terbaca sebagai satu kesatuan.</p>
-
+  <h4>Tujuan</h4><p>Mengidentifikasi tanda reaksi eksotermik/endotermik serta konvensi ΔG° dan ΔH° secara konsisten.</p>
+  <h4>Poin bahasan</h4><p>Reaksi eksotermik (ΔH° negatif): suhu naik → K_p turun; disosiasi (endotermik, ΔH° positif): suhu naik → K_p naik; reaksi dibalik → K_p = 1/K_p dan ΔG° berganti tanda.</p>
+  <h4>Definisi &amp; notasi</h4><p>Uji konsistensi tanda ΔH°, ΔG°, dan arah K_p; rujukan Cengel et al. (2019).</p>
+  <h4>Rumus &amp; prosedur</h4><p>Langkah 1) periksa secara intuitif sebelum menghitung eksponensial, 2) pastikan apakah hasil akhir K_p2 lebih besar atau lebih kecil sesuai tanda ΔH°.</p>
+  <h4>Contoh &amp; latihan</h4><p>Contoh: bila untuk reaksi eksotermik CO + 0,5 O2 ↔ CO2 perhitungan Anda malah menghasilkan K_p pada 2.500 K lebih besar dari 2.000 K, pasti ada tanda minus yang hilang pada van &#x27;t Hoff! Latihan: cek tanda ΔG° dan K_p saat membalik reaksi.</p>
+  <h4>Batas Cakupan</h4><p>Tidak membahas penurunan aljabar tanda entropi.</p>
+  <h4>Keterkaitan</h4><p>Menyaring kesalahan umum yang paling merusak pada Bab 3 dan Bab 7.</p>
+  <h4>Kesalahan umum</h4><p>Salah menyalin tanda ΔH° reaksi pembentukan ke reaksi penguraian (disosiasi) kebalikannya.</p>
   </details>
 
   <details>
-  <summary><h3>E. Salah tafsir yang lazim mengenai reaksi homogen dan heterogen pengantar</h3></summary>
-
+  <summary><h3>E. Validasi Cepat dengan Skrip Python 10 Baris</h3></summary>
+  <p><strong>Catatan:</strong> Subbab 14E mengulas validasi cepat dengan skrip python 10 baris dalam kerangka verifikasi numerik, audit satuan, dan jebakan klasik.</p>
   <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan reaksi homogen dan heterogen pengantar secara tepat dalam rangkaian perbandingan pendekatan dalam memahami reaksi homogen dan heterogen pengantar. Keberhasilan subbab ini tampak ketika pembaca mengerjakan ulang pokok reaksi homogen tanpa membuka contoh dan mampu menyebutkan syarat yang membuat pengerjaannya sah.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok salah tafsir yang lazim mengenai reaksi homogen dalam perbandingan pendekatan dalam memahami reaksi homogen dan heterogen pengantar</li>
-    <li>Pokok heterogen pengantar pada subbab ini</li>
-    <li>Kerangka: eksergi mengukur bagian energi yang dapat menjadi kerja; kerangka kerja terkait: tabel uap membedakan cair jenuh, campuran, dan superheat</li>
-    <li>Fokus bahasan: besaran penentu hasil pada pokok ini</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Definisi kerja yang dipakai sejak subbab ini: reaksi homogen dan heterogen pengantar dipahami mengikuti pakem kelompok Termodinamika Teknik — eksergi mengukur bagian energi yang dapat menjadi kerja. Pembaca dikenalkan pada kosakata pokoknya — reaksi homogen; heterogen pengantar — beserta notasi penulisannya sebelum masuk ke pengerjaan. Bila satu lambang muncul dalam dua konteks di perbandingan pendekatan dalam memahami reaksi homogen dan heterogen pengantar, perbedaannya ditandai secara eksplisit agar tidak terbawa keliru ke subbab berikutnya.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Prosedur pada reaksi homogen dan heterogen pengantar bertumpu pada pakem kelompok ini: entropi generasi selalu &amp;gt;= 0 pada sistem terisolasi. Setiap pemakaiannya ditulis sebagai urutan langkah yang dapat diperiksa ulang oleh pembaca lain.</p>
-  <ul>
-    <li>Tulis ulang soal reaksi homogen dan heterogen pengantar dengan kalimat sendiri: apa datanya, apa yang dicari.</li>
-    <li>Periksa syarat berlakunya pakem pada data tersebut dan tuliskan alasan pemilihan kaidahnya di tepi pengerjaan.</li>
-    <li>Kerjakan substitusi tahap demi tahap tanpa melompat baris, jaga konsistensi satuan dan tanda pada setiap baris.</li>
-    <li>Tutup dengan uji balik: cocokkan hasil terhadap taksiran awal dan terhadap bunyi pertanyaan semula.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Satu contoh penuh membuka subbab ini: dari situasi perbandingan pendekatan dalam memahami reaksi homogen dan heterogen pengantar diambil kasus yang memuat reaksi homogen, lalu reaksi homogen dan heterogen pengantar dikerjakan mengikuti pakem tabel uap membedakan cair jenuh, campuran, dan superheat sampai diperoleh hasil yang ditafsirkan maknanya dalam situasi tersebut.</p>
-  <ul>
-    <li>Latihan meniru: selesaikan kasus sejajar dengan mengganti data reaksi homogen dari contoh, tanpa mengubah urutan langkahnya.</li>
-    <li>Latihan mengubah: susun ulang kasusnya sehingga reaksi homogen dan heterogen pengantar harus dimulai dari besaran yang berbeda, dan jelaskan penyesuaian langkahnya.</li>
-    <li>Latihan menilai: bandingkan dua pengerjaan yang sama-sama sampai ke jawaban; tentukan mana yang alasannya sah dan tulis dasar penilaiannya.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Subbab ini hanya membahas pokok pada judulnya dalam perbandingan pendekatan dalam memahami reaksi homogen dan heterogen pengantar. Ruang subbab sebelumnya ("Batas keabsahan dan kegagalan model reaksi homogen dan heterogen pengantar") dan subbab berikutnya ("Sintesis sementara mengenai reaksi homogen dan heterogen pengantar") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Batas keabsahan dan kegagalan model reaksi homogen dan heterogen pengantar" sebagai bekal masuk; tanpa bekal itu, reaksi homogen dan heterogen pengantar kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Sintesis sementara mengenai reaksi homogen dan heterogen pengantar", yang memakai pokok ini sebagai langkah awal pengerjaannya. Dalam susunan cabang Konversi Energi dan Termofluida, subbab ini menempati simpul yang menghubungkan perbandingan pendekatan dalam memahami reaksi homogen dan heterogen pengantar dengan pakem Rankine rasio kerja balik jauh lebih baik dari Carnot uap; menguasainya membuat pakem-pakem tetangga dalam bab ini terbaca sebagai satu kesatuan.</p>
-
-  <h4>Kesalahan umum</h4>
-  <p>Pada reaksi homogen dan heterogen pengantar, kekeliruan khas pembaca adalah tertukar antara reaksi homogen dan heterogen pengantar, serta lalai menuliskan satuan atau tanda pada hasil antara. Karena itu subbab ini meletakkan dua pengerjaan berdampingan — yang keliru dan yang benar — dan meminta pembaca menemukan baris pertama yang menyimpang sebelum membaca perbaikannya.</p>
-
+  <h4>Tujuan</h4><p>Memanfaatkan Python standar untuk menyelesaikan persamaan non-linier K_p dan memeriksa van &#x27;t Hoff secara instan.</p>
+  <h4>Poin bahasan</h4><p>Struktur skrip biseksi sederhana untuk α; fungsi exp/log modul math; pencetakan tabel sensitivitas P dan T otomatis.</p>
+  <h4>Definisi &amp; notasi</h4><p>Pustaka math Python 3; rujukan Moran et al. (2018).</p>
+  <h4>Rumus &amp; prosedur</h4><p>Langkah 1) tuliskan fungsi residu K_p(α) − K_p_target, 2) jalankan loop biseksi 60–80 iterasi pada rentang (1e-8, 0,999), 3) cetak α, N_tot, dan y_i.</p>
+  <h4>Contoh &amp; latihan</h4><p>Contoh: metode biseksi Python menghitung akar eksak disosiasi CO2 pada 2.000 K (1,58% di 1 atm; 0,74% di 10 atm) dan 2.500 K (14,24% di 1 atm) dalam hitungan milidetik. Latihan: ubah nilai tekanan pada skrip menjadi 5 atm dan amati nilai α.</p>
+  <h4>Batas Cakupan</h4><p>Tidak mengajarkan pemrograman ilmiah lanjutan SciPy.</p>
+  <h4>Keterkaitan</h4><p>Membantu otomasi pengecekan pada studi kasus Bab 16.</p>
+  <h4>Kesalahan umum</h4><p>Menghitung persamaan berpangkat 0,5 dan pecahan hanya dengan tebakan kasar sekali coba di kalkulator.</p>
   </details>
 
   <details>
-  <summary><h3>F. Sintesis sementara mengenai reaksi homogen dan heterogen pengantar</h3></summary>
-
+  <summary><h3>F. Daftar Periksa Audit 5 Poin Sebelum Finalisasi Jawaban</h3></summary>
+  <p><strong>Catatan:</strong> Subbab 14F mengulas daftar periksa audit 5 poin sebelum finalisasi jawaban dalam kerangka verifikasi numerik, audit satuan, dan jebakan klasik.</p>
   <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan reaksi homogen dan heterogen pengantar secara tepat dalam rangkaian perbandingan pendekatan dalam memahami reaksi homogen dan heterogen pengantar. Keberhasilan subbab ini tampak ketika pembaca mengerjakan ulang pokok reaksi homogen tanpa membuka contoh dan mampu menyebutkan syarat yang membuat pengerjaannya sah.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok sintesis sementara mengenai reaksi homogen dalam perbandingan pendekatan dalam memahami reaksi homogen dan heterogen pengantar</li>
-    <li>Pokok heterogen pengantar pada subbab ini</li>
-    <li>Kerangka: Hukum I: neraca energi masuk-keluar-ubah simpanan; dimensi hitung terkait: entropi generasi selalu &gt;= 0 pada sistem terisolasi</li>
-    <li>Fokus bahasan: bagian pembentuknya beserta hubungan antarunsur</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Pengertian pokok yang dikunci di subbab ini ialah reaksi homogen dan heterogen pengantar, dibaca persis dalam pakem kelompok Termodinamika Teknik: Rankine rasio kerja balik jauh lebih baik dari Carnot uap. Pembaca dikenalkan pada kosakata pokoknya — reaksi homogen; heterogen pengantar — beserta notasi penulisannya sebelum masuk ke pengerjaan. Bila satu lambang muncul dalam dua konteks di perbandingan pendekatan dalam memahami reaksi homogen dan heterogen pengantar, perbedaannya ditandai secara eksplisit agar tidak terbawa keliru ke subbab berikutnya.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Rumus tumpuan subbab ini adalah pakem kelompok berikut: tabel uap membedakan cair jenuh, campuran, dan superheat. Hubungan itu dipakai hanya setelah syarat pada data terpenuhi, bukan dihafal lepas dari konteks reaksi homogen dan heterogen pengantar.</p>
-  <ul>
-    <li>Catat besaran yang diketahui dan yang ditanyakan pada reaksi homogen dan heterogen pengantar, lengkap dengan satuan dan tandanya.</li>
-    <li>Tentukan kaidah dari pakem di atas yang syaratnya cocok dengan data; bila syaratnya tidak terpenuhi, kembali ke definisi pada label sebelumnya.</li>
-    <li>Ganti nilai ke dalam rumus selangkah demi selangkah — satu baris untuk satu operasi — supaya titik kekeliruan mudah dilacak.</li>
-    <li>Periksa hasil dengan taksiran kasar dan dengan memasukkannya kembali ke hubungan awal; hasil baru diterima bila kedua pemeriksaan itu lolos.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Contoh yang dikerjakan sampai tuntas memakai sebuah soal terstruktur tentang perbandingan pendekatan dalam memahami reaksi homogen dan heterogen pengantar yang memuat reaksi homogen: diketahui dan ditanyakan ditulis lebih dulu, pakem entropi generasi selalu &amp;gt;= 0 pada sistem terisolasi diterapkan pada reaksi homogen dan heterogen pengantar baris demi baris disertai alasan tiap langkah, dan hasil akhirnya ditafsirkan kembali ke bunyi soal — tidak berhenti pada angka.</p>
-  <ul>
-    <li>Soal tiruan: kerjakan kembali contoh dengan data pada reaksi homogen diganti; selesaikan sebelum membuka pembahasan.</li>
-    <li>Soal ubahan: tukar besaran yang ditanyakan pada reaksi homogen dan heterogen pengantar, lalu tunjukkan langkah mana yang berubah karenanya.</li>
-    <li>Soal penalaran: periksa pengerjaan teman yang disediakan di subbab ini, temukan baris pertamanya yang keliru, dan perbaiki dengan alasan tertulis.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Ruang lingkup subbab ini ialah pokok judulnya di dalam perbandingan pendekatan dalam memahami reaksi homogen dan heterogen pengantar. Ruang subbab sebelumnya ("Salah tafsir yang lazim mengenai reaksi homogen dan heterogen pengantar") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Salah tafsir yang lazim mengenai reaksi homogen dan heterogen pengantar" sebagai bekal masuk; tanpa bekal itu, reaksi homogen dan heterogen pengantar kehilangan titik berangkatnya. Sebagai subbab penutup bab, pokok ini merangkum bekal perbandingan pendekatan dalam memahami reaksi homogen dan heterogen pengantar untuk dipakai pada bab berikutnya, "Pendalaman: aplikasi pada pembakaran (disosiasi CO2/H2O di temperatur". Pada peta cabang Konversi Energi dan Termofluida, pokok ini bertumpu pada pakem sistem, lingkungan, dan batas: tiga kata kunci analisis dan menjadi prasyarat membaca pakem lain dalam bab yang sama.</p>
-
+  <h4>Tujuan</h4><p>Menyediakan checklist ringkas bagi mahasiswa dan praktisi untuk menguji kelayakan jawaban kesetimbangan kimia.</p>
+  <h4>Poin bahasan</h4><p>Lima cek: 1) satuan R_u/R cocok? 2) suhu dalam Kelvin? 3) fasa padat dikeluarkan dari K_p? 4) Σy_i = 1 dan α ∈ (0,1)? 5) arah perubahan T/P masuk akal?</p>
+  <h4>Definisi &amp; notasi</h4><p>Checklist 5 langkah; rujukan Cengel et al. (2019).</p>
+  <h4>Rumus &amp; prosedur</h4><p>Langkah 1) beri tanda centang pada kelima cek setiap kali menyelesaikan satu soal, 2) koreksi segera bila satu poin gagal.</p>
+  <h4>Contoh &amp; latihan</h4><p>Contoh: mengecek poin 3 langsung mencegah kesalahan memasukkan padatan karbon C(s) pada rumus K_p reaksi Boudouard. Latihan: terapkan checklist ini untuk mengaudit satu contoh perhitungan Bab 6.</p>
+  <h4>Batas Cakupan</h4><p>Tidak menggantikan tinjauan sejawat teknik kimia penuh.</p>
+  <h4>Keterkaitan</h4><p>Menutup Bab 14 dan menyiapkan panduan bacaan tabel Bab 15.</p>
+  <h4>Kesalahan umum</h4><p>Mengirim laporan perhitungan tanpa memeriksa kelayakan batas fisik 0 hingga 100%.</p>
   </details>
 
 </details>
 
 <details>
-<summary><h2>Bab 15: Pendalaman: aplikasi pada pembakaran (disosiasi CO2/H2O di temperatur</h2></summary>
+<summary><h2>Bab 15: Sumber Data Termodinamika: Tabel K_p dan JANAF/NIST</h2></summary>
 
-<p><em>Konteks bab:</em> Di dalam susunan buku, bab ini termasuk kelompok bahasan buku "Kesetimbangan dan Reaksi Kimia Pengantar" (Bidang Teknik Mesin, cabang Konversi Energi dan Termofluida, kelompok Termodinamika Teknik). Isi bab bergerak melalui pengertian aplikasi pada pembakaran (disosiasi CO2/H2O di temperatur dan kedudukannya dalam bab ini; Besaran penentu dan hubungan dasar aplikasi pada pembakaran (disosiasi CO2/H2O di temperatur; Mekanisme aplikasi pada pembakaran (disosiasi CO2/H2O di temperatur langkah demi langkah; Batas keabsahan dan kegagalan model aplikasi pada pembakaran (disosiasi CO2/H2O di temperatur. Uraian lengkapnya mengikuti Batas Cakupan buku yang tertulis pada awal berkas, dengan pendalaman: aplikasi pada pembakaran (disosiasi CO2/H2O di temperatur sebagai benang merah bahasannya.</p>
+<p><strong>Catatan:</strong> Bab ini membantu pembaca menavigasi dan membaca tabel standar ln(K_p) serta ḡ_f° secara akurat dari buku teks maupun basis data resmi NIST-JANAF.</p>
 
   <details>
-  <summary><h3>A. Pengertian aplikasi pada pembakaran (disosiasi CO2/H2O di temperatur dan kedudukannya dalam bab ini</h3></summary>
-
+  <summary><h3>A. Cara Membaca Tabel ln(K_p) pada Lampiran Buku Teks</h3></summary>
+  <p><strong>Catatan:</strong> Subbab 15A mengulas cara membaca tabel ln(k_p) pada lampiran buku teks dalam kerangka sumber data termodinamika: tabel k_p dan janaf/nist.</p>
   <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan aplikasi pada pembakaran (disosiasi CO2/H2O di temperatur secara tepat dalam rangkaian pendalaman: aplikasi pada pembakaran (disosiasi CO2/H2O di temperatur. Keberhasilan subbab ini tampak ketika pembaca mengerjakan ulang pokok aplikasi pada pembakaran (disosiasi CO2/H2O di temperatur tanpa membuka contoh dan mampu menyebutkan syarat yang membuat pengerjaannya sah.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok pengertian aplikasi pada pembakaran (disosiasi CO2/H2O di temperatur dalam pendalaman: aplikasi pada pembakaran (disosiasi CO2/H2O di temperatur</li>
-    <li>Pokok kedudukannya dalam bab ini pada subbab ini</li>
-    <li>Kerangka: Rankine rasio kerja balik jauh lebih baik dari Carnot uap; dimensi hitung terkait: sistem, lingkungan, dan batas: tiga kata kunci analisis</li>
-    <li>Fokus bahasan: kesalahan tafsir yang paling sering muncul pada pokok ini</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Pengertian pokok yang dikunci di subbab ini ialah aplikasi pada pembakaran (disosiasi CO2/H2O di temperatur, dibaca persis dalam pakem kelompok Termodinamika Teknik: proses isentropik adalah patokan ideal turbin dan kompresor. Pembaca dikenalkan pada kosakata pokoknya — aplikasi pada pembakaran (disosiasi CO2/H2O di temperatur — beserta notasi penulisannya sebelum masuk ke pengerjaan. Bila satu lambang muncul dalam dua konteks di pendalaman: aplikasi pada pembakaran (disosiasi CO2/H2O di temperatur, perbedaannya ditandai secara eksplisit agar tidak terbawa keliru ke subbab berikutnya.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Rumus tumpuan subbab ini adalah pakem kelompok berikut: sistem, lingkungan, dan batas: tiga kata kunci analisis. Hubungan itu dipakai hanya setelah syarat pada data terpenuhi, bukan dihafal lepas dari konteks aplikasi pada pembakaran (disosiasi CO2/H2O di temperatur.</p>
-  <ul>
-    <li>Catat besaran yang diketahui dan yang ditanyakan pada aplikasi pada pembakaran (disosiasi CO2/H2O di temperatur, lengkap dengan satuan dan tandanya.</li>
-    <li>Tentukan kaidah dari pakem di atas yang syaratnya cocok dengan data; bila syaratnya tidak terpenuhi, kembali ke definisi pada label sebelumnya.</li>
-    <li>Ganti nilai ke dalam rumus selangkah demi selangkah — satu baris untuk satu operasi — supaya titik kekeliruan mudah dilacak.</li>
-    <li>Periksa hasil dengan taksiran kasar dan dengan memasukkannya kembali ke hubungan awal; hasil baru diterima bila kedua pemeriksaan itu lolos.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Contoh yang dikerjakan sampai tuntas memakai sebuah soal terstruktur tentang pendalaman: aplikasi pada pembakaran (disosiasi CO2/H2O di temperatur yang memuat aplikasi pada pembakaran (disosiasi CO2/H2O di temperatur: diketahui dan ditanyakan ditulis lebih dulu, pakem Rankine rasio kerja balik jauh lebih baik dari Carnot uap diterapkan pada aplikasi pada pembakaran (disosiasi CO2/H2O di temperatur baris demi baris disertai alasan tiap langkah, dan hasil akhirnya ditafsirkan kembali ke bunyi soal — tidak berhenti pada angka.</p>
-  <ul>
-    <li>Soal tiruan: kerjakan kembali contoh dengan data pada aplikasi pada pembakaran (disosiasi CO2/H2O di temperatur diganti; selesaikan sebelum membuka pembahasan.</li>
-    <li>Soal ubahan: tukar besaran yang ditanyakan pada aplikasi pada pembakaran (disosiasi CO2/H2O di temperatur, lalu tunjukkan langkah mana yang berubah karenanya.</li>
-    <li>Soal penalaran: periksa pengerjaan teman yang disediakan di subbab ini, temukan baris pertamanya yang keliru, dan perbaiki dengan alasan tertulis.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Ruang lingkup subbab ini ialah pokok judulnya di dalam pendalaman: aplikasi pada pembakaran (disosiasi CO2/H2O di temperatur. Ruang subbab berikutnya ("Besaran penentu dan hubungan dasar aplikasi pada pembakaran (disosiasi CO2/H2O di temperatur") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Sebagai subbab pembuka, aplikasi pada pembakaran (disosiasi CO2/H2O di temperatur meletakkan bekal bagi seluruh rangkaian pendalaman: aplikasi pada pembakaran (disosiasi CO2/H2O di temperatur. Ke depan, hasilnya diteruskan ke "Besaran penentu dan hubungan dasar aplikasi pada pembakaran (disosiasi CO2/H2O di temperatur", yang memakai pokok ini sebagai langkah awal pengerjaannya. Pada peta cabang Konversi Energi dan Termofluida, pokok ini bertumpu pada pakem eksergi mengukur bagian energi yang dapat menjadi kerja dan menjadi prasyarat membaca pakem lain dalam bab yang sama.</p>
-
+  <h4>Tujuan</h4><p>Mengonversi data logaritmik tabel (ln K_p atau log_10 K_p) menjadi nilai K_p dengan tepat.</p>
+  <h4>Poin bahasan</h4><p>Perbedaan format tabel: Çengel/Moran memakai ln(K_p) sedangkan beberapa sumber kimia memakai log_10(K_p); pengecekan basis e vs basis 10.</p>
+  <h4>Definisi &amp; notasi</h4><p>K_p = exp(ln K_p) vs K_p = 10^(log_10 K_p); rujukan Cengel et al. (2019).</p>
+  <h4>Rumus &amp; prosedur</h4><p>Langkah 1) periksa judul kolom tabel dengan teliti (ln vs log_10!), 2) pastikan arah reaksi yang ditulis di kepala kolom, 3) hitung K_p dengan basis eksponensial yang sesuai.</p>
+  <h4>Contoh &amp; latihan</h4><p>Contoh: bila tabel menulis ln(K_p) = 6,555 maka K_p = e^6,555 = 702,6; salah membacanya sebagai log_10 akan menghasilkan angka raksasa 3,59 × 10^6! Latihan: konversikan nilai ln(K_p) = −3,404 menjadi rasio K_p (kunci: 0,0332).</p>
+  <h4>Batas Cakupan</h4><p>Tidak menyalin lampiran tabel K_p berhak cipta.</p>
+  <h4>Keterkaitan</h4><p>Menunjang pemakaian tabel secara mandiri pada Bab 3–12.</p>
+  <h4>Kesalahan umum</h4><p>Mengabaikan perbedaan antara logaritma natural (ln) dan logaritma basis 10 (log_10).</p>
   </details>
 
   <details>
-  <summary><h3>B. Besaran penentu dan hubungan dasar aplikasi pada pembakaran (disosiasi CO2/H2O di temperatur</h3></summary>
-
+  <summary><h3>B. Interpolasi Linier pada Nilai ln(K_p) terhadap 1/T</h3></summary>
+  <p><strong>Catatan:</strong> Subbab 15B mengulas interpolasi linier pada nilai ln(k_p) terhadap 1/t dalam kerangka sumber data termodinamika: tabel k_p dan janaf/nist.</p>
   <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan aplikasi pada pembakaran (disosiasi CO2/H2O di temperatur secara tepat dalam rangkaian pendalaman: aplikasi pada pembakaran (disosiasi CO2/H2O di temperatur. Pada akhir subbab, pembaca sanggup membedakan aplikasi pada pembakaran (disosiasi CO2/H2O di temperatur dari pokok tetangga dalam bab yang sama dan memilih pendekatan yang tepat untuk masing-masing di dalam pendalaman: aplikasi pada pembakaran (disosiasi CO2/H2O di temperatur.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok besaran penentu dalam pendalaman: aplikasi pada pembakaran (disosiasi CO2/H2O di temperatur</li>
-    <li>Pokok hubungan dasar aplikasi pada pembakaran (disosiasi CO2/H2O di temperatur pada subbab ini</li>
-    <li>Kerangka: entropi generasi selalu &gt;= 0 pada sistem terisolasi; kerangka kerja terkait: sistem, lingkungan, dan batas: tiga kata kunci analisis</li>
-    <li>Fokus bahasan: pengertian dan kedudukan pokok ini dalam babnya</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Pengertian pokok yang dikunci di subbab ini ialah aplikasi pada pembakaran (disosiasi CO2/H2O di temperatur, dibaca persis dalam pakem kelompok Termodinamika Teknik: tabel uap membedakan cair jenuh, campuran, dan superheat. Unsur istilah yang menyusunnya (aplikasi pada pembakaran (disosiasi CO2/H2O di temperatur) diurai lebih dulu, sebab kekeliruan pada pendalaman: aplikasi pada pembakaran (disosiasi CO2/H2O di temperatur umumnya berawal dari istilah yang tertukar. Setiap lambang diperkenalkan bersama nama besaran dan satuannya, lalu dipertahankan maknanya sampai bab berakhir.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Rumus tumpuan subbab ini adalah pakem kelompok berikut: eksergi mengukur bagian energi yang dapat menjadi kerja. Hubungan itu dipakai hanya setelah syarat pada data terpenuhi, bukan dihafal lepas dari konteks aplikasi pada pembakaran (disosiasi CO2/H2O di temperatur.</p>
-  <ul>
-    <li>Catat besaran yang diketahui dan yang ditanyakan pada aplikasi pada pembakaran (disosiasi CO2/H2O di temperatur, lengkap dengan satuan dan tandanya.</li>
-    <li>Tentukan kaidah dari pakem di atas yang syaratnya cocok dengan data; bila syaratnya tidak terpenuhi, kembali ke definisi pada label sebelumnya.</li>
-    <li>Ganti nilai ke dalam rumus selangkah demi selangkah — satu baris untuk satu operasi — supaya titik kekeliruan mudah dilacak.</li>
-    <li>Periksa hasil dengan taksiran kasar dan dengan memasukkannya kembali ke hubungan awal; hasil baru diterima bila kedua pemeriksaan itu lolos.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Contoh yang dikerjakan sampai tuntas memakai sebuah soal terstruktur tentang pendalaman: aplikasi pada pembakaran (disosiasi CO2/H2O di temperatur yang memuat aplikasi pada pembakaran (disosiasi CO2/H2O di temperatur: diketahui dan ditanyakan ditulis lebih dulu, pakem Hukum I: neraca energi masuk-keluar-ubah simpanan diterapkan pada aplikasi pada pembakaran (disosiasi CO2/H2O di temperatur baris demi baris disertai alasan tiap langkah, dan hasil akhirnya ditafsirkan kembali ke bunyi soal — tidak berhenti pada angka.</p>
-  <ul>
-    <li>Soal tiruan: kerjakan kembali contoh dengan data pada aplikasi pada pembakaran (disosiasi CO2/H2O di temperatur diganti; selesaikan sebelum membuka pembahasan.</li>
-    <li>Soal ubahan: tukar besaran yang ditanyakan pada aplikasi pada pembakaran (disosiasi CO2/H2O di temperatur, lalu tunjukkan langkah mana yang berubah karenanya.</li>
-    <li>Soal penalaran: periksa pengerjaan teman yang disediakan di subbab ini, temukan baris pertamanya yang keliru, dan perbaiki dengan alasan tertulis.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Di sini pendalaman: aplikasi pada pembakaran (disosiasi CO2/H2O di temperatur dibatasi pada pokok judul subbab ini saja. Ruang subbab sebelumnya ("Pengertian aplikasi pada pembakaran (disosiasi CO2/H2O di temperatur dan kedudukannya dalam bab ini") dan subbab berikutnya ("Mekanisme aplikasi pada pembakaran (disosiasi CO2/H2O di temperatur langkah demi langkah") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Pengertian aplikasi pada pembakaran (disosiasi CO2/H2O di temperatur dan kedudukannya dalam bab ini" sebagai bekal masuk; tanpa bekal itu, aplikasi pada pembakaran (disosiasi CO2/H2O di temperatur kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Mekanisme aplikasi pada pembakaran (disosiasi CO2/H2O di temperatur langkah demi langkah", yang memakai pokok ini sebagai langkah awal pengerjaannya. Pada peta cabang Konversi Energi dan Termofluida, pokok ini bertumpu pada pakem proses isentropik adalah patokan ideal turbin dan kompresor dan menjadi prasyarat membaca pakem lain dalam bab yang sama.</p>
-
-  <h4>Kesalahan umum</h4>
-  <p>Kekeliruan yang paling sering muncul pada aplikasi pada pembakaran (disosiasi CO2/H2O di temperatur ialah melompat ke hitungan sebelum memeriksa syarat kaidah yang dipakai (eksergi mengukur bagian energi yang dapat menjadi kerja); hasilnya tampak rapi padahal tidak berlaku. Subbab ini menandai titik periksa syarat itu secara eksplisit dan menampilkan satu pengerjaan keliru yang lalu diperbaiki baris demi baris.</p>
-
+  <h4>Tujuan</h4><p>Menghasilkan nilai K_p antara dua baris suhu tabel dengan ketelitian jauh lebih tinggi dibanding interpolasi biasa.</p>
+  <h4>Poin bahasan</h4><p>Mengingat hubungan van &#x27;t Hoff (ln K_p linier terhadap 1/T!), interpolasi terbaik dilakukan pada ruang (1/T, ln K_p), bukan (T, K_p).</p>
+  <h4>Definisi &amp; notasi</h4><p>ln(K_p) ≈ a + b · (1/T); rujukan Moran et al. (2018).</p>
+  <h4>Rumus &amp; prosedur</h4><p>Langkah 1) ambil dua baris suhu terdekat T_1 dan T_2, 2) hitung 1/T_1, 1/T_2, dan 1/T_target, 3) lakukan interpolasi linier pada nilai ln(K_p).</p>
+  <h4>Contoh &amp; latihan</h4><p>Contoh: menginterpolasi langsung nilai K_p antara 2.000 K (702,6) dan 2.500 K (23,36) secara linier akan memberi kesalahan besar di suhu 2.250 K dibanding menginterpolasi ln(K_p) terhadap 1/T. Latihan: jelaskan mengapa kurva K_p terhadap T sangat melengkung.</p>
+  <h4>Batas Cakupan</h4><p>Tidak membahas fitting spline kubik lanjutan.</p>
+  <h4>Keterkaitan</h4><p>Memanfaatkan hasil Bab 7C untuk mempertinggi akurasi pembacaan tabel.</p>
+  <h4>Kesalahan umum</h4><p>Melakukan interpolasi linier langsung pada nilai K_p (bukan ln K_p) pada rentang suhu lebar.</p>
   </details>
 
   <details>
-  <summary><h3>C. Mekanisme aplikasi pada pembakaran (disosiasi CO2/H2O di temperatur langkah demi langkah</h3></summary>
-
+  <summary><h3>C. Mengenal Basis Data NIST-JANAF Thermochemical Tables</h3></summary>
+  <p><strong>Catatan:</strong> Subbab 15C mengulas mengenal basis data nist-janaf thermochemical tables dalam kerangka sumber data termodinamika: tabel k_p dan janaf/nist.</p>
   <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan aplikasi pada pembakaran (disosiasi CO2/H2O di temperatur secara tepat dalam rangkaian pendalaman: aplikasi pada pembakaran (disosiasi CO2/H2O di temperatur. Tujuan ini terukur dari langkah tertulis yang lengkap pada soal setara mengenai aplikasi pada pembakaran (disosiasi CO2/H2O di temperatur — bukan dari jawaban akhir yang ditebak tanpa alasan.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok mekanisme aplikasi pada pembakaran (disosiasi CO2/H2O di temperatur langkah demi langkah dalam pendalaman: aplikasi pada pembakaran (disosiasi CO2/H2O di temperatur</li>
-    <li>Kerangka: entropi generasi selalu &gt;= 0 pada sistem terisolasi; kerangka kerja terkait: tabel uap membedakan cair jenuh, campuran, dan superheat</li>
-    <li>Fokus bahasan: batas penggunaannya di luar konteks bab ini</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Definisi kerja yang dipakai sejak subbab ini: aplikasi pada pembakaran (disosiasi CO2/H2O di temperatur dipahami mengikuti pakem kelompok Termodinamika Teknik — Hukum I: neraca energi masuk-keluar-ubah simpanan. Istilah penyusunnya — aplikasi pada pembakaran (disosiasi CO2/H2O di temperatur — didefinisikan satu per satu sebelum dipakai, dan istilah yang mirip tetapi berlainan makna ditegaskan batasnya terhadap pokok tetangga di dalam pendalaman: aplikasi pada pembakaran (disosiasi CO2/H2O di temperatur. Notasi serta singkatan ditulis lengkap saat pertama kali muncul (nama besaran, simbol, dan satuannya bila ada), kemudian dipakai secara konsisten sampai akhir bab; lambang yang sama tidak dibiarkan bergeser arti antar subbab.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Prosedur pada aplikasi pada pembakaran (disosiasi CO2/H2O di temperatur bertumpu pada pakem kelompok ini: sistem, lingkungan, dan batas: tiga kata kunci analisis. Setiap pemakaiannya ditulis sebagai urutan langkah yang dapat diperiksa ulang oleh pembaca lain.</p>
-  <ul>
-    <li>Tulis ulang soal aplikasi pada pembakaran (disosiasi CO2/H2O di temperatur dengan kalimat sendiri: apa datanya, apa yang dicari.</li>
-    <li>Periksa syarat berlakunya pakem pada data tersebut dan tuliskan alasan pemilihan kaidahnya di tepi pengerjaan.</li>
-    <li>Kerjakan substitusi tahap demi tahap tanpa melompat baris, jaga konsistensi satuan dan tanda pada setiap baris.</li>
-    <li>Tutup dengan uji balik: cocokkan hasil terhadap taksiran awal dan terhadap bunyi pertanyaan semula.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Satu contoh penuh membuka subbab ini: dari situasi pendalaman: aplikasi pada pembakaran (disosiasi CO2/H2O di temperatur diambil kasus yang memuat aplikasi pada pembakaran (disosiasi CO2/H2O di temperatur, lalu aplikasi pada pembakaran (disosiasi CO2/H2O di temperatur dikerjakan mengikuti pakem eksergi mengukur bagian energi yang dapat menjadi kerja sampai diperoleh hasil yang ditafsirkan maknanya dalam situasi tersebut.</p>
-  <ul>
-    <li>Latihan meniru: selesaikan kasus sejajar dengan mengganti data aplikasi pada pembakaran (disosiasi CO2/H2O di temperatur dari contoh, tanpa mengubah urutan langkahnya.</li>
-    <li>Latihan mengubah: susun ulang kasusnya sehingga aplikasi pada pembakaran (disosiasi CO2/H2O di temperatur harus dimulai dari besaran yang berbeda, dan jelaskan penyesuaian langkahnya.</li>
-    <li>Latihan menilai: bandingkan dua pengerjaan yang sama-sama sampai ke jawaban; tentukan mana yang alasannya sah dan tulis dasar penilaiannya.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Di sini pendalaman: aplikasi pada pembakaran (disosiasi CO2/H2O di temperatur dibatasi pada pokok judul subbab ini saja. Ruang subbab sebelumnya ("Besaran penentu dan hubungan dasar aplikasi pada pembakaran (disosiasi CO2/H2O di temperatur") dan subbab berikutnya ("Batas keabsahan dan kegagalan model aplikasi pada pembakaran (disosiasi CO2/H2O di temperatur") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Besaran penentu dan hubungan dasar aplikasi pada pembakaran (disosiasi CO2/H2O di temperatur" sebagai bekal masuk; tanpa bekal itu, aplikasi pada pembakaran (disosiasi CO2/H2O di temperatur kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Batas keabsahan dan kegagalan model aplikasi pada pembakaran (disosiasi CO2/H2O di temperatur", yang memakai pokok ini sebagai langkah awal pengerjaannya. Dalam susunan cabang Konversi Energi dan Termofluida, subbab ini menempati simpul yang menghubungkan pendalaman: aplikasi pada pembakaran (disosiasi CO2/H2O di temperatur dengan pakem entropi generasi selalu &amp;gt;= 0 pada sistem terisolasi; menguasainya membuat pakem-pakem tetangga dalam bab ini terbaca sebagai satu kesatuan.</p>
-
-  <h4>Kesalahan umum</h4>
-  <p>Pada aplikasi pada pembakaran (disosiasi CO2/H2O di temperatur, kekeliruan khas pembaca adalah tertukar antara aplikasi pada pembakaran (disosiasi CO2/H2O di temperatur dan pokok tetangga dalam bab yang sama, serta lalai menuliskan satuan atau tanda pada hasil antara. Karena itu subbab ini meletakkan dua pengerjaan berdampingan — yang keliru dan yang benar — dan meminta pembaca menemukan baris pertama yang menyimpang sebelum membaca perbaikannya.</p>
-
+  <h4>Tujuan</h4><p>Mengenali sumber primer terbuka untuk data Δ_f H°, S°, Δ_f G°, dan K_f dari 0 hingga 6.000 K.</p>
+  <h4>Poin bahasan</h4><p>Informasi utama pada tabel JANAF: referensi tekanan 1 bar (0,1 MPa), penanda fasa, dan log_10(K_f) pembentukan dari unsur.</p>
+  <h4>Definisi &amp; notasi</h4><p>Basis standar 1 bar; format log_10(K_f); rujukan Borgnakke &amp; Sonntag (2019).</p>
+  <h4>Rumus &amp; prosedur</h4><p>Langkah 1) cari spesies yang dibutuhkan di katalog NIST-JANAF, 2) pastikan fasa gas (g) sesuai, 3) gabungkan nilai log_10(K_f) produk minus reaktan untuk membentuk reaksi apa pun.</p>
+  <h4>Contoh &amp; latihan</h4><p>Contoh: log_10(K_p) reaksi sembarang dapat dihitung instan dengan menjumlahkan ν_P·log_10(K_f,P) − ν_R·log_10(K_f,R) dari tabel pembentukan NIST. Latihan: sebutkan perbedaan basis tekanan tabel NIST-JANAF (1 bar) vs beberapa tabel buku lama (1 atm).</p>
+  <h4>Batas Cakupan</h4><p>Tidak memberikan daftar URL unduhan pihak ketiga tidak resmi.</p>
+  <h4>Keterkaitan</h4><p>Menyediakan sumber rujukan data sekunder yang tepercaya.</p>
+  <h4>Kesalahan umum</h4><p>Memakai tabel JANAF 1 bar tanpa mencatat perbedaan kecil terhadap tabel 1 atm pada reaksi ber-|Δn| besar.</p>
   </details>
 
   <details>
-  <summary><h3>D. Batas keabsahan dan kegagalan model aplikasi pada pembakaran (disosiasi CO2/H2O di temperatur</h3></summary>
-
+  <summary><h3>D. Menjaga Konsistensi Sumber Referensi Data dalam Satu Proyek</h3></summary>
+  <p><strong>Catatan:</strong> Subbab 15D mengulas menjaga konsistensi sumber referensi data dalam satu proyek dalam kerangka sumber data termodinamika: tabel k_p dan janaf/nist.</p>
   <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan aplikasi pada pembakaran (disosiasi CO2/H2O di temperatur secara tepat dalam rangkaian pendalaman: aplikasi pada pembakaran (disosiasi CO2/H2O di temperatur. Pembaca dinyatakan tuntas bila sanggup memeriksa kewajaran hasil aplikasi pada pembakaran (disosiasi CO2/H2O di temperatur dan menunjukkan letak kekeliruan pada pengerjaan yang sengaja dibuat menyimpang.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok batas keabsahan dalam pendalaman: aplikasi pada pembakaran (disosiasi CO2/H2O di temperatur</li>
-    <li>Pokok kegagalan model aplikasi pada pembakaran (disosiasi CO2/H2O di temperatur pada subbab ini</li>
-    <li>Kerangka: Hukum I: neraca energi masuk-keluar-ubah simpanan; kerangka kerja terkait: tabel uap membedakan cair jenuh, campuran, dan superheat</li>
-    <li>Fokus bahasan: butir yang diteruskan dari pokok ini ke subbab berikutnya</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Subbab ini membuka dengan menegaskan arti aplikasi pada pembakaran (disosiasi CO2/H2O di temperatur sebagaimana dirumuskan pakem kelompok Termodinamika Teknik: Rankine rasio kerja balik jauh lebih baik dari Carnot uap. Unsur istilah yang menyusunnya (aplikasi pada pembakaran (disosiasi CO2/H2O di temperatur) diurai lebih dulu, sebab kekeliruan pada pendalaman: aplikasi pada pembakaran (disosiasi CO2/H2O di temperatur umumnya berawal dari istilah yang tertukar. Setiap lambang diperkenalkan bersama nama besaran dan satuannya, lalu dipertahankan maknanya sampai bab berakhir.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Kaidah hitung yang mengatur aplikasi pada pembakaran (disosiasi CO2/H2O di temperatur diringkas oleh pakem kelompok berikut: Hukum I: neraca energi masuk-keluar-ubah simpanan. Subbab ini menurunkan kaidah itu dari definisi, lalu memakainya dalam prosedur baku berikut.</p>
-  <ul>
-    <li>Berangkat dari definisi aplikasi pada pembakaran (disosiasi CO2/H2O di temperatur pada label sebelumnya, tuliskan hubungan yang menghubungkan besaran diketahui dengan yang ditanyakan.</li>
-    <li>Susun data ke bentuk yang diminta kaidah (samakan satuan, rapikan tanda, kelompokkan suku sejenis bila ada).</li>
-    <li>Jalankan prosedur baris demi baris; di setiap pergantian baris, sebutkan kaidah yang dipakai agar pengerjaan dapat diaudit.</li>
-    <li>Nilai hasil dengan dua cara: taksiran kewajaran dan pengerjaan balik dari jawaban menuju data awal.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Contoh terpandu pada subbab ini menuntaskan satu kasus aplikasi pada pembakaran (disosiasi CO2/H2O di temperatur dari awal sampai akhir: rumusan soal, penerapan pakem tabel uap membedakan cair jenuh, campuran, dan superheat pada aplikasi pada pembakaran (disosiasi CO2/H2O di temperatur, sampai penafsiran hasil — setiap baris hitungan diberi keterangan kaidah yang sedang dipakai.</p>
-  <ul>
-    <li>Kerjakan soal dengan pola contoh tetapi data aplikasi pada pembakaran (disosiasi CO2/H2O di temperatur yang baru; kunci hanya memuat hasil akhir, jadi langkah harus ditulis lengkap.</li>
-    <li>Buat satu soal setara tentang aplikasi pada pembakaran (disosiasi CO2/H2O di temperatur dari konteks bab ini, tukarkan dengan pembaca lain, dan nilai pengerjaannya memakai daftar periksa subbab ini.</li>
-    <li>Tutup subbab dengan satu soal campuran yang memadukan subbab ini dengan subbab sebelumnya dalam bab yang sama.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Subbab ini hanya membahas pokok pada judulnya dalam pendalaman: aplikasi pada pembakaran (disosiasi CO2/H2O di temperatur. Ruang subbab sebelumnya ("Mekanisme aplikasi pada pembakaran (disosiasi CO2/H2O di temperatur langkah demi langkah") dan subbab berikutnya ("Teknik pengukuran yang terkait dengan aplikasi pada pembakaran (disosiasi CO2/H2O di temperatur") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Mekanisme aplikasi pada pembakaran (disosiasi CO2/H2O di temperatur langkah demi langkah" sebagai bekal masuk; tanpa bekal itu, aplikasi pada pembakaran (disosiasi CO2/H2O di temperatur kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Teknik pengukuran yang terkait dengan aplikasi pada pembakaran (disosiasi CO2/H2O di temperatur", yang memakai pokok ini sebagai langkah awal pengerjaannya. Kedudukan subbab ini pada cabang Konversi Energi dan Termofluida ditopang oleh pakem proses isentropik adalah patokan ideal turbin dan kompresor; dari simpul itulah jalur belajar diteruskan ke pokok lain yang memakai hasil aplikasi pada pembakaran (disosiasi CO2/H2O di temperatur sebagai bahan mentahnya.</p>
-
+  <h4>Tujuan</h4><p>Mencegah diskontinuitas kecil akibat mencampur tabel entalpi dan Gibbs dari dua buku berbeda.</p>
+  <h4>Poin bahasan</h4><p>Perbedaan kecil kondisi standar dan referensi h_0; praktik baik memilih satu sumber utama yang konsisten untuk satu paket perhitungan.</p>
+  <h4>Definisi &amp; notasi</h4><p>Konsistensi basis data internal; rujukan Cengel et al. (2019).</p>
+  <h4>Rumus &amp; prosedur</h4><p>Langkah 1) catat sumber tabel yang digunakan di bagian awal laporan, 2) gunakan sumber yang sama untuk seluruh spesies dalam satu reaksi.</p>
+  <h4>Contoh &amp; latihan</h4><p>Contoh: mencampur nilai ΔG° pembentukan dari satu publikasi dengan ΔH° dari publikasi lain berisiko menghasilkan nilai ΔS° atau K_p yang sedikit melenceng. Latihan: sebutkan informasi minimum yang wajib ditulis saat mengutip angka K_p.</p>
+  <h4>Batas Cakupan</h4><p>Tidak membahas standar metadata basis data kimia.</p>
+  <h4>Keterkaitan</h4><p>Menjaga keterlacakan bibliografis perhitungan.</p>
+  <h4>Kesalahan umum</h4><p>Mengutip angka ΔG° dari satu sumber blog tanpa mengetahui suhu dan tekanan referensinya.</p>
   </details>
 
   <details>
-  <summary><h3>E. Teknik pengukuran yang terkait dengan aplikasi pada pembakaran (disosiasi CO2/H2O di temperatur</h3></summary>
-
+  <summary><h3>E. Ringkasan Ketersediaan Data Gas Umum Ruang Bakar</h3></summary>
+  <p><strong>Catatan:</strong> Subbab 15E mengulas ringkasan ketersediaan data gas umum ruang bakar dalam kerangka sumber data termodinamika: tabel k_p dan janaf/nist.</p>
   <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan aplikasi pada pembakaran (disosiasi CO2/H2O di temperatur secara tepat dalam rangkaian pendalaman: aplikasi pada pembakaran (disosiasi CO2/H2O di temperatur. Keberhasilan subbab ini tampak ketika pembaca mengerjakan ulang pokok aplikasi pada pembakaran (disosiasi CO2/H2O di temperatur tanpa membuka contoh dan mampu menyebutkan syarat yang membuat pengerjaannya sah.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok teknik pengukuran yang terkait dengan aplikasi pada pembakaran (disosiasi CO2/H2O di temperatur dalam pendalaman: aplikasi pada pembakaran (disosiasi CO2/H2O di temperatur</li>
-    <li>Kerangka: Hukum I: neraca energi masuk-keluar-ubah simpanan; dimensi hitung terkait: tabel uap membedakan cair jenuh, campuran, dan superheat</li>
-    <li>Fokus bahasan: batas penggunaannya di luar konteks bab ini</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Pengertian pokok yang dikunci di subbab ini ialah aplikasi pada pembakaran (disosiasi CO2/H2O di temperatur, dibaca persis dalam pakem kelompok Termodinamika Teknik: proses isentropik adalah patokan ideal turbin dan kompresor. Istilah penyusunnya — aplikasi pada pembakaran (disosiasi CO2/H2O di temperatur — didefinisikan satu per satu sebelum dipakai, dan istilah yang mirip tetapi berlainan makna ditegaskan batasnya terhadap pokok tetangga di dalam pendalaman: aplikasi pada pembakaran (disosiasi CO2/H2O di temperatur. Notasi serta singkatan ditulis lengkap saat pertama kali muncul (nama besaran, simbol, dan satuannya bila ada), kemudian dipakai secara konsisten sampai akhir bab; lambang yang sama tidak dibiarkan bergeser arti antar subbab.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Rumus tumpuan subbab ini adalah pakem kelompok berikut: tabel uap membedakan cair jenuh, campuran, dan superheat. Hubungan itu dipakai hanya setelah syarat pada data terpenuhi, bukan dihafal lepas dari konteks aplikasi pada pembakaran (disosiasi CO2/H2O di temperatur.</p>
-  <ul>
-    <li>Catat besaran yang diketahui dan yang ditanyakan pada aplikasi pada pembakaran (disosiasi CO2/H2O di temperatur, lengkap dengan satuan dan tandanya.</li>
-    <li>Tentukan kaidah dari pakem di atas yang syaratnya cocok dengan data; bila syaratnya tidak terpenuhi, kembali ke definisi pada label sebelumnya.</li>
-    <li>Ganti nilai ke dalam rumus selangkah demi selangkah — satu baris untuk satu operasi — supaya titik kekeliruan mudah dilacak.</li>
-    <li>Periksa hasil dengan taksiran kasar dan dengan memasukkannya kembali ke hubungan awal; hasil baru diterima bila kedua pemeriksaan itu lolos.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Contoh yang dikerjakan sampai tuntas memakai sebuah soal terstruktur tentang pendalaman: aplikasi pada pembakaran (disosiasi CO2/H2O di temperatur yang memuat aplikasi pada pembakaran (disosiasi CO2/H2O di temperatur: diketahui dan ditanyakan ditulis lebih dulu, pakem Hukum I: neraca energi masuk-keluar-ubah simpanan diterapkan pada aplikasi pada pembakaran (disosiasi CO2/H2O di temperatur baris demi baris disertai alasan tiap langkah, dan hasil akhirnya ditafsirkan kembali ke bunyi soal — tidak berhenti pada angka.</p>
-  <ul>
-    <li>Soal tiruan: kerjakan kembali contoh dengan data pada aplikasi pada pembakaran (disosiasi CO2/H2O di temperatur diganti; selesaikan sebelum membuka pembahasan.</li>
-    <li>Soal ubahan: tukar besaran yang ditanyakan pada aplikasi pada pembakaran (disosiasi CO2/H2O di temperatur, lalu tunjukkan langkah mana yang berubah karenanya.</li>
-    <li>Soal penalaran: periksa pengerjaan teman yang disediakan di subbab ini, temukan baris pertamanya yang keliru, dan perbaiki dengan alasan tertulis.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Subbab ini hanya membahas pokok pada judulnya dalam pendalaman: aplikasi pada pembakaran (disosiasi CO2/H2O di temperatur. Ruang subbab sebelumnya ("Batas keabsahan dan kegagalan model aplikasi pada pembakaran (disosiasi CO2/H2O di temperatur") dan subbab berikutnya ("Perbandingan dengan pendekatan lain dalam aplikasi pada pembakaran (disosiasi CO2/H2O di temperatur") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Batas keabsahan dan kegagalan model aplikasi pada pembakaran (disosiasi CO2/H2O di temperatur" sebagai bekal masuk; tanpa bekal itu, aplikasi pada pembakaran (disosiasi CO2/H2O di temperatur kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Perbandingan dengan pendekatan lain dalam aplikasi pada pembakaran (disosiasi CO2/H2O di temperatur", yang memakai pokok ini sebagai langkah awal pengerjaannya. Pada peta cabang Konversi Energi dan Termofluida, pokok ini bertumpu pada pakem eksergi mengukur bagian energi yang dapat menjadi kerja dan menjadi prasyarat membaca pakem lain dalam bab yang sama.</p>
-
-  <h4>Kesalahan umum</h4>
-  <p>Kekeliruan yang paling sering muncul pada aplikasi pada pembakaran (disosiasi CO2/H2O di temperatur ialah melompat ke hitungan sebelum memeriksa syarat kaidah yang dipakai (tabel uap membedakan cair jenuh, campuran, dan superheat); hasilnya tampak rapi padahal tidak berlaku. Subbab ini menandai titik periksa syarat itu secara eksplisit dan menampilkan satu pengerjaan keliru yang lalu diperbaiki baris demi baris.</p>
-
-  </details>
-
-  <details>
-  <summary><h3>F. Perbandingan dengan pendekatan lain dalam aplikasi pada pembakaran (disosiasi CO2/H2O di temperatur</h3></summary>
-
-  <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan aplikasi pada pembakaran (disosiasi CO2/H2O di temperatur secara tepat dalam rangkaian pendalaman: aplikasi pada pembakaran (disosiasi CO2/H2O di temperatur. Pada akhir subbab, pembaca sanggup membedakan aplikasi pada pembakaran (disosiasi CO2/H2O di temperatur dari pokok tetangga dalam bab yang sama dan memilih pendekatan yang tepat untuk masing-masing di dalam pendalaman: aplikasi pada pembakaran (disosiasi CO2/H2O di temperatur.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok perbandingan dengan pendekatan lain dalam aplikasi pada pembakaran (disosiasi CO2/H2O di temperatur dalam pendalaman: aplikasi pada pembakaran (disosiasi CO2/H2O di temperatur</li>
-    <li>Kerangka: eksergi mengukur bagian energi yang dapat menjadi kerja; dimensi hitung terkait: proses isentropik adalah patokan ideal turbin dan kompresor</li>
-    <li>Fokus bahasan: kesalahan tafsir yang paling sering muncul pada pokok ini</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Pengertian pokok yang dikunci di subbab ini ialah aplikasi pada pembakaran (disosiasi CO2/H2O di temperatur, dibaca persis dalam pakem kelompok Termodinamika Teknik: entropi generasi selalu &amp;gt;= 0 pada sistem terisolasi. Istilah penyusunnya — aplikasi pada pembakaran (disosiasi CO2/H2O di temperatur — didefinisikan satu per satu sebelum dipakai, dan istilah yang mirip tetapi berlainan makna ditegaskan batasnya terhadap pokok tetangga di dalam pendalaman: aplikasi pada pembakaran (disosiasi CO2/H2O di temperatur. Notasi serta singkatan ditulis lengkap saat pertama kali muncul (nama besaran, simbol, dan satuannya bila ada), kemudian dipakai secara konsisten sampai akhir bab; lambang yang sama tidak dibiarkan bergeser arti antar subbab.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Rumus tumpuan subbab ini adalah pakem kelompok berikut: sistem, lingkungan, dan batas: tiga kata kunci analisis. Hubungan itu dipakai hanya setelah syarat pada data terpenuhi, bukan dihafal lepas dari konteks aplikasi pada pembakaran (disosiasi CO2/H2O di temperatur.</p>
-  <ul>
-    <li>Catat besaran yang diketahui dan yang ditanyakan pada aplikasi pada pembakaran (disosiasi CO2/H2O di temperatur, lengkap dengan satuan dan tandanya.</li>
-    <li>Tentukan kaidah dari pakem di atas yang syaratnya cocok dengan data; bila syaratnya tidak terpenuhi, kembali ke definisi pada label sebelumnya.</li>
-    <li>Ganti nilai ke dalam rumus selangkah demi selangkah — satu baris untuk satu operasi — supaya titik kekeliruan mudah dilacak.</li>
-    <li>Periksa hasil dengan taksiran kasar dan dengan memasukkannya kembali ke hubungan awal; hasil baru diterima bila kedua pemeriksaan itu lolos.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Contoh yang dikerjakan sampai tuntas memakai sebuah soal terstruktur tentang pendalaman: aplikasi pada pembakaran (disosiasi CO2/H2O di temperatur yang memuat aplikasi pada pembakaran (disosiasi CO2/H2O di temperatur: diketahui dan ditanyakan ditulis lebih dulu, pakem tabel uap membedakan cair jenuh, campuran, dan superheat diterapkan pada aplikasi pada pembakaran (disosiasi CO2/H2O di temperatur baris demi baris disertai alasan tiap langkah, dan hasil akhirnya ditafsirkan kembali ke bunyi soal — tidak berhenti pada angka.</p>
-  <ul>
-    <li>Soal tiruan: kerjakan kembali contoh dengan data pada aplikasi pada pembakaran (disosiasi CO2/H2O di temperatur diganti; selesaikan sebelum membuka pembahasan.</li>
-    <li>Soal ubahan: tukar besaran yang ditanyakan pada aplikasi pada pembakaran (disosiasi CO2/H2O di temperatur, lalu tunjukkan langkah mana yang berubah karenanya.</li>
-    <li>Soal penalaran: periksa pengerjaan teman yang disediakan di subbab ini, temukan baris pertamanya yang keliru, dan perbaiki dengan alasan tertulis.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Ruang lingkup subbab ini ialah pokok judulnya di dalam pendalaman: aplikasi pada pembakaran (disosiasi CO2/H2O di temperatur. Ruang subbab sebelumnya ("Teknik pengukuran yang terkait dengan aplikasi pada pembakaran (disosiasi CO2/H2O di temperatur") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Teknik pengukuran yang terkait dengan aplikasi pada pembakaran (disosiasi CO2/H2O di temperatur" sebagai bekal masuk; tanpa bekal itu, aplikasi pada pembakaran (disosiasi CO2/H2O di temperatur kehilangan titik berangkatnya. Sebagai subbab penutup bab, pokok ini merangkum bekal pendalaman: aplikasi pada pembakaran (disosiasi CO2/H2O di temperatur untuk dipakai pada bab berikutnya, "Mekanisme di balik persen disosiasi". Pada peta cabang Konversi Energi dan Termofluida, pokok ini bertumpu pada pakem Rankine rasio kerja balik jauh lebih baik dari Carnot uap dan menjadi prasyarat membaca pakem lain dalam bab yang sama.</p>
-
+  <h4>Tujuan</h4><p>Memetakan spesies kunci yang umum dipakai pada latihan dan proyek Termodinamika Teknik.</p>
+  <h4>Poin bahasan</h4><p>Spesies utama: CO2, CO, H2O, H2, O2, N2, NO, dan OH beserta reaksi kesetimbangan standarnya.</p>
+  <h4>Definisi &amp; notasi</h4><p>Daftar reaksi standar pembakaran; rujukan Moran et al. (2018).</p>
+  <h4>Rumus &amp; prosedur</h4><p>Langkah 1) pastikan seluruh spesies utama tersedia pada tabel referensi pilihan, 2) verifikasi kelengkapan koefisien stoikiometri reaksi sebelum memulai iterasi.</p>
+  <h4>Contoh &amp; latihan</h4><p>Contoh: cukup dengan tiga data reaksi dasar (CO2, H2O, NO), pembaca sudah dapat menganalisis sebagian besar fenomena kesetimbangan pembakaran pengantar. Latihan: susun daftar 4 reaksi pembentukan utama untuk gas buang hidrokarbon.</p>
+  <h4>Batas Cakupan</h4><p>Tidak memuat ribuan spesies kimia industri kompleks.</p>
+  <h4>Keterkaitan</h4><p>Menutup Bab 15 dan membuka studi kasus terpadu Bab 16.</p>
+  <h4>Kesalahan umum</h4><p>Mencoba menyelesaikan masalah pembakaran tanpa memastikan semua spesies produk berada pada fasa gas.</p>
   </details>
 
 </details>
 
 <details>
-<summary><h2>Bab 16: Mekanisme di balik persen disosiasi</h2></summary>
+<summary><h2>Bab 16: Studi Kasus Terpadu Kesetimbangan Kimia</h2></summary>
 
-<p><em>Konteks bab:</em> Ruang lingkup bab ini adalah bagian dari buku "Kesetimbangan dan Reaksi Kimia Pengantar" (Bidang Teknik Mesin, cabang Konversi Energi dan Termofluida, kelompok Termodinamika Teknik). Isi bab bergerak melalui besaran penentu dan hubungan dasar persen disosiasi; Mekanisme persen disosiasi langkah demi langkah; Salah tafsir yang lazim mengenai persen disosiasi; Sejarah singkat pemahaman tentang persen disosiasi. Uraian lengkapnya mengikuti Batas Cakupan buku yang tertulis pada awal berkas, dengan mekanisme di balik persen disosiasi sebagai benang merah bahasannya.</p>
+<p><strong>Catatan:</strong> Bab ini menyatukan seluruh konsep Bab 1–15 melalui dua kasus numerik utuh: disosiasi CO2 pada suhu &amp; tekanan bervariasi serta sintesis amonia (konversi K_p–K_c).</p>
 
   <details>
-  <summary><h3>A. Besaran penentu dan hubungan dasar persen disosiasi</h3></summary>
-
+  <summary><h3>A. Kasus 1: Matriks Suhu dan Tekanan pada Disosiasi CO2</h3></summary>
+  <p><strong>Catatan:</strong> Subbab 16A mengulas kasus 1: matriks suhu dan tekanan pada disosiasi co2 dalam kerangka studi kasus terpadu kesetimbangan kimia.</p>
   <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan persen disosiasi secara tepat dalam rangkaian mekanisme di balik persen disosiasi. Tujuan ini terukur dari langkah tertulis yang lengkap pada soal setara mengenai persen disosiasi — bukan dari jawaban akhir yang ditebak tanpa alasan.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok besaran penentu dalam mekanisme di balik persen disosiasi</li>
-    <li>Pokok hubungan dasar persen disosiasi pada subbab ini</li>
-    <li>Kerangka: sistem, lingkungan, dan batas: tiga kata kunci analisis; kerangka kerja terkait: tabel uap membedakan cair jenuh, campuran, dan superheat</li>
-    <li>Fokus bahasan: bagian pembentuknya beserta hubungan antarunsur</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Definisi kerja yang dipakai sejak subbab ini: persen disosiasi dipahami mengikuti pakem kelompok Termodinamika Teknik — Rankine rasio kerja balik jauh lebih baik dari Carnot uap. Istilah penyusunnya — persen disosiasi — didefinisikan satu per satu sebelum dipakai, dan istilah yang mirip tetapi berlainan makna ditegaskan batasnya terhadap pokok tetangga di dalam mekanisme di balik persen disosiasi. Notasi serta singkatan ditulis lengkap saat pertama kali muncul (nama besaran, simbol, dan satuannya bila ada), kemudian dipakai secara konsisten sampai akhir bab; lambang yang sama tidak dibiarkan bergeser arti antar subbab.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Prosedur pada persen disosiasi bertumpu pada pakem kelompok ini: Hukum I: neraca energi masuk-keluar-ubah simpanan. Setiap pemakaiannya ditulis sebagai urutan langkah yang dapat diperiksa ulang oleh pembaca lain.</p>
-  <ul>
-    <li>Tulis ulang soal persen disosiasi dengan kalimat sendiri: apa datanya, apa yang dicari.</li>
-    <li>Periksa syarat berlakunya pakem pada data tersebut dan tuliskan alasan pemilihan kaidahnya di tepi pengerjaan.</li>
-    <li>Kerjakan substitusi tahap demi tahap tanpa melompat baris, jaga konsistensi satuan dan tanda pada setiap baris.</li>
-    <li>Tutup dengan uji balik: cocokkan hasil terhadap taksiran awal dan terhadap bunyi pertanyaan semula.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Satu contoh penuh membuka subbab ini: dari situasi mekanisme di balik persen disosiasi diambil kasus yang memuat persen disosiasi, lalu persen disosiasi dikerjakan mengikuti pakem eksergi mengukur bagian energi yang dapat menjadi kerja sampai diperoleh hasil yang ditafsirkan maknanya dalam situasi tersebut.</p>
-  <ul>
-    <li>Latihan meniru: selesaikan kasus sejajar dengan mengganti data persen disosiasi dari contoh, tanpa mengubah urutan langkahnya.</li>
-    <li>Latihan mengubah: susun ulang kasusnya sehingga persen disosiasi harus dimulai dari besaran yang berbeda, dan jelaskan penyesuaian langkahnya.</li>
-    <li>Latihan menilai: bandingkan dua pengerjaan yang sama-sama sampai ke jawaban; tentukan mana yang alasannya sah dan tulis dasar penilaiannya.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Subbab ini hanya membahas pokok pada judulnya dalam mekanisme di balik persen disosiasi. Ruang subbab berikutnya ("Mekanisme persen disosiasi langkah demi langkah") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Sebagai subbab pembuka, persen disosiasi meletakkan bekal bagi seluruh rangkaian mekanisme di balik persen disosiasi. Ke depan, hasilnya diteruskan ke "Mekanisme persen disosiasi langkah demi langkah", yang memakai pokok ini sebagai langkah awal pengerjaannya. Dalam susunan cabang Konversi Energi dan Termofluida, subbab ini menempati simpul yang menghubungkan mekanisme di balik persen disosiasi dengan pakem tabel uap membedakan cair jenuh, campuran, dan superheat; menguasainya membuat pakem-pakem tetangga dalam bab ini terbaca sebagai satu kesatuan.</p>
-
-  <h4>Kesalahan umum</h4>
-  <p>Pada persen disosiasi, kekeliruan khas pembaca adalah tertukar antara persen disosiasi dan pokok tetangga dalam bab yang sama, serta lalai menuliskan satuan atau tanda pada hasil antara. Karena itu subbab ini meletakkan dua pengerjaan berdampingan — yang keliru dan yang benar — dan meminta pembaca menemukan baris pertama yang menyimpang sebelum membaca perbaikannya.</p>
-
+  <h4>Tujuan</h4><p>Menyajikan analisis lengkap efek gabungan T (2.000 K vs 2.500 K) dan P (1 atm vs 10 atm) terhadap α dan komposisi gas.</p>
+  <h4>Poin bahasan</h4><p>Data terverifikasi: K_p pembentukan CO2 = 702,6 (2.000 K) dan 23,36 (2.500 K); K_p disosiasi = 0,00142 (2.000 K) dan 0,0428 (2.500 K).</p>
+  <h4>Definisi &amp; notasi</h4><p>Gabungan Bab 3C, 4B, 6B, dan 7B; rujukan Cengel et al. (2019).</p>
+  <h4>Rumus &amp; prosedur</h4><p>Langkah 1) hitung ΔG° dan ln(K_p) di 2.000 K, 2) proyeksikan ke 2.500 K lewat van &#x27;t Hoff, 3) selesaikan α dan fraksi mol y_i pada tiap kondisi.</p>
+  <h4>Contoh &amp; latihan</h4><p>Contoh: pada 2.000 K, α = 1,58% (1 atm) turun ke 0,74% (10 atm); saat suhu naik ke 2.500 K pada 1 atm, α melonjak menjadi 14,24% (y_CO2 = 0,8004; y_CO = 0,1329; y_O2 = 0,0665). Latihan: simpulkan faktor mana yang lebih menentukan kestabilan CO2 (suhu vs tekanan).</p>
+  <h4>Batas Cakupan</h4><p>Tidak menyertakan disosiasi simultan uap air dalam kasus ini.</p>
+  <h4>Keterkaitan</h4><p>Merangkum inti kuantitatif buku secara terpadu.</p>
+  <h4>Kesalahan umum</h4><p>Mengira perubahan tekanan 10× mampu membatalkan lonjakan disosiasi akibat kenaikan suhu 500 K.</p>
   </details>
 
   <details>
-  <summary><h3>B. Mekanisme persen disosiasi langkah demi langkah</h3></summary>
-
+  <summary><h3>B. Kasus 2: Evaluasi K_p ke K_c pada Sintesis Amonia</h3></summary>
+  <p><strong>Catatan:</strong> Subbab 16B mengulas kasus 2: evaluasi k_p ke k_c pada sintesis amonia dalam kerangka studi kasus terpadu kesetimbangan kimia.</p>
   <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan persen disosiasi secara tepat dalam rangkaian mekanisme di balik persen disosiasi. Keberhasilan subbab ini tampak ketika pembaca mengerjakan ulang pokok persen disosiasi tanpa membuka contoh dan mampu menyebutkan syarat yang membuat pengerjaannya sah.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok mekanisme persen disosiasi langkah demi langkah dalam mekanisme di balik persen disosiasi</li>
-    <li>Kerangka: tabel uap membedakan cair jenuh, campuran, dan superheat; dimensi hitung terkait: entropi generasi selalu &gt;= 0 pada sistem terisolasi</li>
-    <li>Fokus bahasan: besaran penentu hasil pada pokok ini</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Subbab ini membuka dengan menegaskan arti persen disosiasi sebagaimana dirumuskan pakem kelompok Termodinamika Teknik: Rankine rasio kerja balik jauh lebih baik dari Carnot uap. Istilah penyusunnya — persen disosiasi — didefinisikan satu per satu sebelum dipakai, dan istilah yang mirip tetapi berlainan makna ditegaskan batasnya terhadap pokok tetangga di dalam mekanisme di balik persen disosiasi. Notasi serta singkatan ditulis lengkap saat pertama kali muncul (nama besaran, simbol, dan satuannya bila ada), kemudian dipakai secara konsisten sampai akhir bab; lambang yang sama tidak dibiarkan bergeser arti antar subbab.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Kaidah hitung yang mengatur persen disosiasi diringkas oleh pakem kelompok berikut: entropi generasi selalu &amp;gt;= 0 pada sistem terisolasi. Subbab ini menurunkan kaidah itu dari definisi, lalu memakainya dalam prosedur baku berikut.</p>
-  <ul>
-    <li>Berangkat dari definisi persen disosiasi pada label sebelumnya, tuliskan hubungan yang menghubungkan besaran diketahui dengan yang ditanyakan.</li>
-    <li>Susun data ke bentuk yang diminta kaidah (samakan satuan, rapikan tanda, kelompokkan suku sejenis bila ada).</li>
-    <li>Jalankan prosedur baris demi baris; di setiap pergantian baris, sebutkan kaidah yang dipakai agar pengerjaan dapat diaudit.</li>
-    <li>Nilai hasil dengan dua cara: taksiran kewajaran dan pengerjaan balik dari jawaban menuju data awal.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Contoh terpandu pada subbab ini menuntaskan satu kasus persen disosiasi dari awal sampai akhir: rumusan soal, penerapan pakem tabel uap membedakan cair jenuh, campuran, dan superheat pada persen disosiasi, sampai penafsiran hasil — setiap baris hitungan diberi keterangan kaidah yang sedang dipakai.</p>
-  <ul>
-    <li>Kerjakan soal dengan pola contoh tetapi data persen disosiasi yang baru; kunci hanya memuat hasil akhir, jadi langkah harus ditulis lengkap.</li>
-    <li>Buat satu soal setara tentang persen disosiasi dari konteks bab ini, tukarkan dengan pembaca lain, dan nilai pengerjaannya memakai daftar periksa subbab ini.</li>
-    <li>Tutup subbab dengan satu soal campuran yang memadukan subbab ini dengan subbab sebelumnya dalam bab yang sama.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Di sini mekanisme di balik persen disosiasi dibatasi pada pokok judul subbab ini saja. Ruang subbab sebelumnya ("Besaran penentu dan hubungan dasar persen disosiasi") dan subbab berikutnya ("Salah tafsir yang lazim mengenai persen disosiasi") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Besaran penentu dan hubungan dasar persen disosiasi" sebagai bekal masuk; tanpa bekal itu, persen disosiasi kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Salah tafsir yang lazim mengenai persen disosiasi", yang memakai pokok ini sebagai langkah awal pengerjaannya. Kedudukan subbab ini pada cabang Konversi Energi dan Termofluida ditopang oleh pakem proses isentropik adalah patokan ideal turbin dan kompresor; dari simpul itulah jalur belajar diteruskan ke pokok lain yang memakai hasil persen disosiasi sebagai bahan mentahnya.</p>
-
-  <h4>Kesalahan umum</h4>
-  <p>Notasi pada persen disosiasi rawan disalahbaca ketika lambang yang sama dipakai untuk dua makna berbeda saat konteksnya bergeser di dalam mekanisme di balik persen disosiasi. Subbab ini menegaskan kembali arti tiap lambang saat pertama muncul, menekankan pakem entropi generasi selalu &amp;gt;= 0 pada sistem terisolasi, dan menutup dengan daftar kekeliruan tulis yang wajib dihindari pembaca.</p>
-
+  <h4>Tujuan</h4><p>Mengilustrasikan penerapan konstanta kesetimbangan pada reaksi Δn negatif besar (Δn = −2).</p>
+  <h4>Poin bahasan</h4><p>Reaksi N2 + 3 H2 ↔ 2 NH3 pada T = 700 K dan K_p = 1,00 × 10^-4 (basis atm); konversi satuan menjadi K_c = 0,330 (L/mol)^2.</p>
+  <h4>Definisi &amp; notasi</h4><p>Gabungan Bab 1C, 5B, dan 5D; rujukan Moran et al. (2018).</p>
+  <h4>Rumus &amp; prosedur</h4><p>Langkah 1) pastikan Δn = 2 − 4 = −2, 2) gunakan R = 0,082057 L·atm/(mol·K), 3) hitung K_c dan lakukan cek balik ke K_p.</p>
+  <h4>Contoh &amp; latihan</h4><p>Contoh: karena Δn bernilai negatif, nilai numerik K_c (0,330) berbeda lebih dari 3.000 kali lipat dibanding nilai numerik K_p (1,00×10^-4)! Latihan: hitung ulang K_c bila suhu naik ke 800 K (dengan K_p tetap sebagai latihan konversi).</p>
+  <h4>Batas Cakupan</h4><p>Tidak merancang sistem katalis besi maupun kolom kondensasi NH3 (bidang 07 KIMIA).</p>
+  <h4>Keterkaitan</h4><p>Menunjukkan pentingnya disiplin satuan R pada reaksi Δn negatif.</p>
+  <h4>Kesalahan umum</h4><p>Mengasumsikan K_c dan K_p memiliki orde besaran angka yang mirip pada semua reaksi.</p>
   </details>
 
   <details>
-  <summary><h3>C. Salah tafsir yang lazim mengenai persen disosiasi</h3></summary>
-
+  <summary><h3>C. Kasus 3: Perhitungan Komposisi dan Energi Terkait pada Disosiasi 5%</h3></summary>
+  <p><strong>Catatan:</strong> Subbab 16C mengulas kasus 3: perhitungan komposisi dan energi terkait pada disosiasi 5% dalam kerangka studi kasus terpadu kesetimbangan kimia.</p>
   <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan persen disosiasi secara tepat dalam rangkaian mekanisme di balik persen disosiasi. Tujuan ini terukur dari langkah tertulis yang lengkap pada soal setara mengenai persen disosiasi — bukan dari jawaban akhir yang ditebak tanpa alasan.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok salah tafsir yang lazim mengenai persen disosiasi dalam mekanisme di balik persen disosiasi</li>
-    <li>Kerangka: eksergi mengukur bagian energi yang dapat menjadi kerja; dimensi hitung terkait: proses isentropik adalah patokan ideal turbin dan kompresor</li>
-    <li>Fokus bahasan: butir yang diteruskan dari pokok ini ke subbab berikutnya</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Definisi kerja yang dipakai sejak subbab ini: persen disosiasi dipahami mengikuti pakem kelompok Termodinamika Teknik — Rankine rasio kerja balik jauh lebih baik dari Carnot uap. Unsur istilah yang menyusunnya (persen disosiasi) diurai lebih dulu, sebab kekeliruan pada mekanisme di balik persen disosiasi umumnya berawal dari istilah yang tertukar. Setiap lambang diperkenalkan bersama nama besaran dan satuannya, lalu dipertahankan maknanya sampai bab berakhir.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Prosedur pada persen disosiasi bertumpu pada pakem kelompok ini: tabel uap membedakan cair jenuh, campuran, dan superheat. Setiap pemakaiannya ditulis sebagai urutan langkah yang dapat diperiksa ulang oleh pembaca lain.</p>
-  <ul>
-    <li>Tulis ulang soal persen disosiasi dengan kalimat sendiri: apa datanya, apa yang dicari.</li>
-    <li>Periksa syarat berlakunya pakem pada data tersebut dan tuliskan alasan pemilihan kaidahnya di tepi pengerjaan.</li>
-    <li>Kerjakan substitusi tahap demi tahap tanpa melompat baris, jaga konsistensi satuan dan tanda pada setiap baris.</li>
-    <li>Tutup dengan uji balik: cocokkan hasil terhadap taksiran awal dan terhadap bunyi pertanyaan semula.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Satu contoh penuh membuka subbab ini: dari situasi mekanisme di balik persen disosiasi diambil kasus yang memuat persen disosiasi, lalu persen disosiasi dikerjakan mengikuti pakem sistem, lingkungan, dan batas: tiga kata kunci analisis sampai diperoleh hasil yang ditafsirkan maknanya dalam situasi tersebut.</p>
-  <ul>
-    <li>Latihan meniru: selesaikan kasus sejajar dengan mengganti data persen disosiasi dari contoh, tanpa mengubah urutan langkahnya.</li>
-    <li>Latihan mengubah: susun ulang kasusnya sehingga persen disosiasi harus dimulai dari besaran yang berbeda, dan jelaskan penyesuaian langkahnya.</li>
-    <li>Latihan menilai: bandingkan dua pengerjaan yang sama-sama sampai ke jawaban; tentukan mana yang alasannya sah dan tulis dasar penilaiannya.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Di sini mekanisme di balik persen disosiasi dibatasi pada pokok judul subbab ini saja. Ruang subbab sebelumnya ("Mekanisme persen disosiasi langkah demi langkah") dan subbab berikutnya ("Sejarah singkat pemahaman tentang persen disosiasi") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Mekanisme persen disosiasi langkah demi langkah" sebagai bekal masuk; tanpa bekal itu, persen disosiasi kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Sejarah singkat pemahaman tentang persen disosiasi", yang memakai pokok ini sebagai langkah awal pengerjaannya. Dalam susunan cabang Konversi Energi dan Termofluida, subbab ini menempati simpul yang menghubungkan mekanisme di balik persen disosiasi dengan pakem Hukum I: neraca energi masuk-keluar-ubah simpanan; menguasainya membuat pakem-pakem tetangga dalam bab ini terbaca sebagai satu kesatuan.</p>
-
-  <h4>Kesalahan umum</h4>
-  <p>Pada persen disosiasi, kekeliruan khas pembaca adalah tertukar antara persen disosiasi dan pokok tetangga dalam bab yang sama, serta lalai menuliskan satuan atau tanda pada hasil antara. Karena itu subbab ini meletakkan dua pengerjaan berdampingan — yang keliru dan yang benar — dan meminta pembaca menemukan baris pertama yang menyimpang sebelum membaca perbaikannya.</p>
-
+  <h4>Tujuan</h4><p>Menghitung fraksi mol, tekanan parsial, dan perkiraan energi yang terserap ketika 5% CO2 terdisosiasi.</p>
+  <h4>Poin bahasan</h4><p>Data: 1 kmol CO2, α = 0,05, P = 1 atm, ΔH°_diss = +283.000 kJ/kmol; N_tot = 1,025 kmol; y_CO2 = 0,9268, y_CO = 0,0488, y_O2 = 0,0244.</p>
+  <h4>Definisi &amp; notasi</h4><p>Gabungan Bab 1A, 1B, dan 9A; rujukan Borgnakke &amp; Sonntag (2019).</p>
+  <h4>Rumus &amp; prosedur</h4><p>Langkah 1) hitung mol setimbang dan N_tot, 2) hitung y_i dan P_i, 3) kalikan α dengan ΔH°_diss untuk mendapat kalor terserap.</p>
+  <h4>Contoh &amp; latihan</h4><p>Contoh: disosiasi 5% dari 1 kmol CO2 menyerap energi 0,05 × 283.000 = 14.150 kJ (14,15 MJ) yang menahan kenaikan suhu gas buang. Latihan: hitung energi terserap pada disosiasi 14,24% (kunci: 40,30 MJ/kmol).</p>
+  <h4>Batas Cakupan</h4><p>Tidak menghitung perubahan suhu ruang bakar transien secara penuh.</p>
+  <h4>Keterkaitan</h4><p>Mengaitkan komposisi kimia langsung dengan dampak energi termal.</p>
+  <h4>Kesalahan umum</h4><p>Mengalikan y_CO (0,0488) alih-alih α (0,0500) dengan ΔH°_diss untuk menghitung kalor terserap.</p>
   </details>
 
   <details>
-  <summary><h3>D. Sejarah singkat pemahaman tentang persen disosiasi</h3></summary>
-
+  <summary><h3>D. Analisis Sensitivitas terhadap Kesalahan Pembacaan ΔG°</h3></summary>
+  <p><strong>Catatan:</strong> Subbab 16D mengulas analisis sensitivitas terhadap kesalahan pembacaan δg° dalam kerangka studi kasus terpadu kesetimbangan kimia.</p>
   <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan persen disosiasi secara tepat dalam rangkaian mekanisme di balik persen disosiasi. Keberhasilan subbab ini tampak ketika pembaca mengerjakan ulang pokok persen disosiasi tanpa membuka contoh dan mampu menyebutkan syarat yang membuat pengerjaannya sah.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok sejarah singkat pemahaman tentang persen disosiasi dalam mekanisme di balik persen disosiasi</li>
-    <li>Kerangka: entropi generasi selalu &gt;= 0 pada sistem terisolasi; dimensi hitung terkait: sistem, lingkungan, dan batas: tiga kata kunci analisis</li>
-    <li>Fokus bahasan: besaran penentu hasil pada pokok ini</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Pengertian pokok yang dikunci di subbab ini ialah persen disosiasi, dibaca persis dalam pakem kelompok Termodinamika Teknik: Rankine rasio kerja balik jauh lebih baik dari Carnot uap. Pembaca dikenalkan pada kosakata pokoknya — persen disosiasi — beserta notasi penulisannya sebelum masuk ke pengerjaan. Bila satu lambang muncul dalam dua konteks di mekanisme di balik persen disosiasi, perbedaannya ditandai secara eksplisit agar tidak terbawa keliru ke subbab berikutnya.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Rumus tumpuan subbab ini adalah pakem kelompok berikut: Hukum I: neraca energi masuk-keluar-ubah simpanan. Hubungan itu dipakai hanya setelah syarat pada data terpenuhi, bukan dihafal lepas dari konteks persen disosiasi.</p>
-  <ul>
-    <li>Catat besaran yang diketahui dan yang ditanyakan pada persen disosiasi, lengkap dengan satuan dan tandanya.</li>
-    <li>Tentukan kaidah dari pakem di atas yang syaratnya cocok dengan data; bila syaratnya tidak terpenuhi, kembali ke definisi pada label sebelumnya.</li>
-    <li>Ganti nilai ke dalam rumus selangkah demi selangkah — satu baris untuk satu operasi — supaya titik kekeliruan mudah dilacak.</li>
-    <li>Periksa hasil dengan taksiran kasar dan dengan memasukkannya kembali ke hubungan awal; hasil baru diterima bila kedua pemeriksaan itu lolos.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Contoh yang dikerjakan sampai tuntas memakai sebuah soal terstruktur tentang mekanisme di balik persen disosiasi yang memuat persen disosiasi: diketahui dan ditanyakan ditulis lebih dulu, pakem tabel uap membedakan cair jenuh, campuran, dan superheat diterapkan pada persen disosiasi baris demi baris disertai alasan tiap langkah, dan hasil akhirnya ditafsirkan kembali ke bunyi soal — tidak berhenti pada angka.</p>
-  <ul>
-    <li>Soal tiruan: kerjakan kembali contoh dengan data pada persen disosiasi diganti; selesaikan sebelum membuka pembahasan.</li>
-    <li>Soal ubahan: tukar besaran yang ditanyakan pada persen disosiasi, lalu tunjukkan langkah mana yang berubah karenanya.</li>
-    <li>Soal penalaran: periksa pengerjaan teman yang disediakan di subbab ini, temukan baris pertamanya yang keliru, dan perbaiki dengan alasan tertulis.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Subbab ini hanya membahas pokok pada judulnya dalam mekanisme di balik persen disosiasi. Ruang subbab sebelumnya ("Salah tafsir yang lazim mengenai persen disosiasi") dan subbab berikutnya ("Teknik pengukuran yang terkait dengan persen disosiasi") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Salah tafsir yang lazim mengenai persen disosiasi" sebagai bekal masuk; tanpa bekal itu, persen disosiasi kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Teknik pengukuran yang terkait dengan persen disosiasi", yang memakai pokok ini sebagai langkah awal pengerjaannya. Pada peta cabang Konversi Energi dan Termofluida, pokok ini bertumpu pada pakem proses isentropik adalah patokan ideal turbin dan kompresor dan menjadi prasyarat membaca pakem lain dalam bab yang sama.</p>
-
+  <h4>Tujuan</h4><p>Menunjukkan betapa peka nilai K_p terhadap perubahan kecil energi bebas Gibbs karena fungsi eksponensial.</p>
+  <h4>Poin bahasan</h4><p>Dampak selisih 5% pada ΔG° (−109 MJ/kmol vs −103,5 MJ/kmol) di 2.000 K terhadap ln(K_p) dan nilai K_p.</p>
+  <h4>Definisi &amp; notasi</h4><p>δK_p / K_p ≈ −δ(ΔG°) / (R_u · T); rujukan Cengel et al. (2019).</p>
+  <h4>Rumus &amp; prosedur</h4><p>Langkah 1) hitung ln(K_p) dengan dua nilai ΔG° berbeda 5%, 2) bandingkan nilai K_p keduanya, 3) catat pentingnya ketelitian data tabel.</p>
+  <h4>Contoh &amp; latihan</h4><p>Contoh: perubahan ΔG° sebesar +5,5 MJ/kmol di 2.000 K menurunkan ln(K_p) sebesar 0,33 sehingga K_p anjlok sekitar 28% (dari 702,6 ke ~504). Latihan: hitung persentase perubahan K_p jika ΔG° bergeser 1,0 MJ/kmol pada T = 2.000 K.</p>
+  <h4>Batas Cakupan</h4><p>Tidak membahas perambatan ketidakpastian data eksperimen NIST.</p>
+  <h4>Keterkaitan</h4><p>Memperkuat pesan ketelitian sumber data Bab 15D.</p>
+  <h4>Kesalahan umum</h4><p>Membulatkan angka ΔG° secara kasar sebelum memasukkannya ke fungsi eksponensial.</p>
   </details>
 
   <details>
-  <summary><h3>E. Teknik pengukuran yang terkait dengan persen disosiasi</h3></summary>
-
+  <summary><h3>E. Ringkasan Pelajaran dari Tiga Studi Kasus</h3></summary>
+  <p><strong>Catatan:</strong> Subbab 16E mengulas ringkasan pelajaran dari tiga studi kasus dalam kerangka studi kasus terpadu kesetimbangan kimia.</p>
   <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan persen disosiasi secara tepat dalam rangkaian mekanisme di balik persen disosiasi. Tujuan ini terukur dari langkah tertulis yang lengkap pada soal setara mengenai persen disosiasi — bukan dari jawaban akhir yang ditebak tanpa alasan.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok teknik pengukuran yang terkait dengan persen disosiasi dalam mekanisme di balik persen disosiasi</li>
-    <li>Kerangka: Hukum I: neraca energi masuk-keluar-ubah simpanan; dimensi hitung terkait: entropi generasi selalu &gt;= 0 pada sistem terisolasi</li>
-    <li>Fokus bahasan: kesalahan tafsir yang paling sering muncul pada pokok ini</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Definisi kerja yang dipakai sejak subbab ini: persen disosiasi dipahami mengikuti pakem kelompok Termodinamika Teknik — Rankine rasio kerja balik jauh lebih baik dari Carnot uap. Istilah penyusunnya — persen disosiasi — didefinisikan satu per satu sebelum dipakai, dan istilah yang mirip tetapi berlainan makna ditegaskan batasnya terhadap pokok tetangga di dalam mekanisme di balik persen disosiasi. Notasi serta singkatan ditulis lengkap saat pertama kali muncul (nama besaran, simbol, dan satuannya bila ada), kemudian dipakai secara konsisten sampai akhir bab; lambang yang sama tidak dibiarkan bergeser arti antar subbab.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Prosedur pada persen disosiasi bertumpu pada pakem kelompok ini: eksergi mengukur bagian energi yang dapat menjadi kerja. Setiap pemakaiannya ditulis sebagai urutan langkah yang dapat diperiksa ulang oleh pembaca lain.</p>
-  <ul>
-    <li>Tulis ulang soal persen disosiasi dengan kalimat sendiri: apa datanya, apa yang dicari.</li>
-    <li>Periksa syarat berlakunya pakem pada data tersebut dan tuliskan alasan pemilihan kaidahnya di tepi pengerjaan.</li>
-    <li>Kerjakan substitusi tahap demi tahap tanpa melompat baris, jaga konsistensi satuan dan tanda pada setiap baris.</li>
-    <li>Tutup dengan uji balik: cocokkan hasil terhadap taksiran awal dan terhadap bunyi pertanyaan semula.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Satu contoh penuh membuka subbab ini: dari situasi mekanisme di balik persen disosiasi diambil kasus yang memuat persen disosiasi, lalu persen disosiasi dikerjakan mengikuti pakem sistem, lingkungan, dan batas: tiga kata kunci analisis sampai diperoleh hasil yang ditafsirkan maknanya dalam situasi tersebut.</p>
-  <ul>
-    <li>Latihan meniru: selesaikan kasus sejajar dengan mengganti data persen disosiasi dari contoh, tanpa mengubah urutan langkahnya.</li>
-    <li>Latihan mengubah: susun ulang kasusnya sehingga persen disosiasi harus dimulai dari besaran yang berbeda, dan jelaskan penyesuaian langkahnya.</li>
-    <li>Latihan menilai: bandingkan dua pengerjaan yang sama-sama sampai ke jawaban; tentukan mana yang alasannya sah dan tulis dasar penilaiannya.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Subbab ini hanya membahas pokok pada judulnya dalam mekanisme di balik persen disosiasi. Ruang subbab sebelumnya ("Sejarah singkat pemahaman tentang persen disosiasi") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Sejarah singkat pemahaman tentang persen disosiasi" sebagai bekal masuk; tanpa bekal itu, persen disosiasi kehilangan titik berangkatnya. Sebagai subbab penutup bab, pokok ini merangkum bekal mekanisme di balik persen disosiasi untuk dipakai pada bab berikutnya, "Mekanisme di balik kuantitas dalam campuran (mole fraction)". Dalam susunan cabang Konversi Energi dan Termofluida, subbab ini menempati simpul yang menghubungkan mekanisme di balik persen disosiasi dengan pakem entropi generasi selalu &amp;gt;= 0 pada sistem terisolasi; menguasainya membuat pakem-pakem tetangga dalam bab ini terbaca sebagai satu kesatuan.</p>
-
-  <h4>Kesalahan umum</h4>
-  <p>Pada persen disosiasi, kekeliruan khas pembaca adalah tertukar antara persen disosiasi dan pokok tetangga dalam bab yang sama, serta lalai menuliskan satuan atau tanda pada hasil antara. Karena itu subbab ini meletakkan dua pengerjaan berdampingan — yang keliru dan yang benar — dan meminta pembaca menemukan baris pertama yang menyimpang sebelum membaca perbaikannya.</p>
-
+  <h4>Tujuan</h4><p>Menyatukan wawasan utama agar mudah dibawa ke mata kuliah dan proyek rekayasa lanjutan.</p>
+  <h4>Poin bahasan</h4><p>Pelajaran kunci: 1) suhu mengendalikan K_p secara eksponensial, 2) tekanan &amp; gas inert menggeser rasio bila Δn ≠ 0, 3) selalu cek satuan R dan substitusi balik α.</p>
+  <h4>Definisi &amp; notasi</h4><p>Sintesis Bab 1–16; rujukan Moran et al. (2018).</p>
+  <h4>Rumus &amp; prosedur</h4><p>Langkah 1) identifikasi variabel kontrol (T, P, V, N_inert), 2) tulis tabel ICE dan neraca atom, 3) verifikasi hasil dengan substitusi balik.</p>
+  <h4>Contoh &amp; latihan</h4><p>Contoh: ketiga studi kasus di atas menunjukkan bahwa disiplin verifikasi kecil mampu mencegah galat orde besaran ratusan kali lipat. Latihan: pilih satu kasus yang paling relevan dengan bidang studi Anda dan ringkas dalam 3 baris.</p>
+  <h4>Batas Cakupan</h4><p>Tidak menambah rumus baru di subbab penutup kasus.</p>
+  <h4>Keterkaitan</h4><p>Menutup Bab 16 dan membuka sintesis akhir Bab 17–18.</p>
+  <h4>Kesalahan umum</h4><p>Mengandalkan hafalan angka contoh tanpa menguasai struktur aljabar tabel ICE.</p>
   </details>
 
 </details>
 
 <details>
-<summary><h2>Bab 17: Mekanisme di balik kuantitas dalam campuran (mole fraction)</h2></summary>
+<summary><h2>Bab 17: Latihan Terpadu Lintas Konsep</h2></summary>
 
-<p><em>Konteks bab:</em> Di dalam susunan buku, bab ini termasuk kelompok bahasan buku "Kesetimbangan dan Reaksi Kimia Pengantar" (Bidang Teknik Mesin, cabang Konversi Energi dan Termofluida, kelompok Termodinamika Teknik). Isi bab bergerak melalui pengertian kuantitas dalam campuran (mole fraction) dan kedudukannya dalam bab ini; Bukti, data, dan contoh pendukung kuantitas dalam campuran (mole fraction); Penerapan kuantitas dalam campuran (mole fraction) pada kasus nyata; Sejarah singkat pemahaman tentang kuantitas dalam campuran (mole fraction). Uraian lengkapnya mengikuti Batas Cakupan buku yang tertulis pada awal berkas, dengan mekanisme di balik kuantitas dalam campuran (mole fraction) sebagai benang merah bahasannya.</p>
+<p><strong>Catatan:</strong> Bab ini menyediakan kumpulan latihan berjenjang untuk menguji penguasaan siswa dari level dasar (fraksi mol) hingga analisis terpadu (van &#x27;t Hoff + disosiasi).</p>
 
   <details>
-  <summary><h3>A. Pengertian kuantitas dalam campuran (mole fraction) dan kedudukannya dalam bab ini</h3></summary>
-
+  <summary><h3>A. Latihan Tingkat 1: Stoikiometri, Fraksi Mol, dan Δn</h3></summary>
+  <p><strong>Catatan:</strong> Subbab 17A mengulas latihan tingkat 1: stoikiometri, fraksi mol, dan δn dalam kerangka latihan terpadu lintas konsep.</p>
   <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan kuantitas dalam campuran (mole fraction) secara tepat dalam rangkaian mekanisme di balik kuantitas dalam campuran (mole fraction). Pembaca dinyatakan tuntas bila sanggup memeriksa kewajaran hasil kuantitas dalam campuran (mole fraction) dan menunjukkan letak kekeliruan pada pengerjaan yang sengaja dibuat menyimpang.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok pengertian kuantitas dalam campuran (mole fraction) dalam mekanisme di balik kuantitas dalam campuran (mole fraction)</li>
-    <li>Pokok kedudukannya dalam bab ini pada subbab ini</li>
-    <li>Kerangka: Rankine rasio kerja balik jauh lebih baik dari Carnot uap; dimensi hitung terkait: proses isentropik adalah patokan ideal turbin dan kompresor</li>
-    <li>Fokus bahasan: pengertian dan kedudukan pokok ini dalam babnya</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Pengertian pokok yang dikunci di subbab ini ialah kuantitas dalam campuran (mole fraction), dibaca persis dalam pakem kelompok Termodinamika Teknik: tabel uap membedakan cair jenuh, campuran, dan superheat. Pembaca dikenalkan pada kosakata pokoknya — kuantitas dalam campuran (mole fraction) — beserta notasi penulisannya sebelum masuk ke pengerjaan. Bila satu lambang muncul dalam dua konteks di mekanisme di balik kuantitas dalam campuran (mole fraction), perbedaannya ditandai secara eksplisit agar tidak terbawa keliru ke subbab berikutnya.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Rumus tumpuan subbab ini adalah pakem kelompok berikut: Rankine rasio kerja balik jauh lebih baik dari Carnot uap. Hubungan itu dipakai hanya setelah syarat pada data terpenuhi, bukan dihafal lepas dari konteks kuantitas dalam campuran (mole fraction).</p>
-  <ul>
-    <li>Catat besaran yang diketahui dan yang ditanyakan pada kuantitas dalam campuran (mole fraction), lengkap dengan satuan dan tandanya.</li>
-    <li>Tentukan kaidah dari pakem di atas yang syaratnya cocok dengan data; bila syaratnya tidak terpenuhi, kembali ke definisi pada label sebelumnya.</li>
-    <li>Ganti nilai ke dalam rumus selangkah demi selangkah — satu baris untuk satu operasi — supaya titik kekeliruan mudah dilacak.</li>
-    <li>Periksa hasil dengan taksiran kasar dan dengan memasukkannya kembali ke hubungan awal; hasil baru diterima bila kedua pemeriksaan itu lolos.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Contoh yang dikerjakan sampai tuntas memakai sebuah soal terstruktur tentang mekanisme di balik kuantitas dalam campuran (mole fraction) yang memuat kuantitas dalam campuran (mole fraction): diketahui dan ditanyakan ditulis lebih dulu, pakem proses isentropik adalah patokan ideal turbin dan kompresor diterapkan pada kuantitas dalam campuran (mole fraction) baris demi baris disertai alasan tiap langkah, dan hasil akhirnya ditafsirkan kembali ke bunyi soal — tidak berhenti pada angka.</p>
-  <ul>
-    <li>Soal tiruan: kerjakan kembali contoh dengan data pada kuantitas dalam campuran (mole fraction) diganti; selesaikan sebelum membuka pembahasan.</li>
-    <li>Soal ubahan: tukar besaran yang ditanyakan pada kuantitas dalam campuran (mole fraction), lalu tunjukkan langkah mana yang berubah karenanya.</li>
-    <li>Soal penalaran: periksa pengerjaan teman yang disediakan di subbab ini, temukan baris pertamanya yang keliru, dan perbaiki dengan alasan tertulis.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Ruang lingkup subbab ini ialah pokok judulnya di dalam mekanisme di balik kuantitas dalam campuran (mole fraction). Ruang subbab berikutnya ("Bukti, data, dan contoh pendukung kuantitas dalam campuran (mole fraction)") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Sebagai subbab pembuka, kuantitas dalam campuran (mole fraction) meletakkan bekal bagi seluruh rangkaian mekanisme di balik kuantitas dalam campuran (mole fraction). Ke depan, hasilnya diteruskan ke "Bukti, data, dan contoh pendukung kuantitas dalam campuran (mole fraction)", yang memakai pokok ini sebagai langkah awal pengerjaannya. Pada peta cabang Konversi Energi dan Termofluida, pokok ini bertumpu pada pakem entropi generasi selalu &amp;gt;= 0 pada sistem terisolasi dan menjadi prasyarat membaca pakem lain dalam bab yang sama.</p>
-
+  <h4>Tujuan</h4><p>Memantapkan keterampilan menulis reaksi setimbang, tabel ICE, dan menghitung P_i.</p>
+  <h4>Poin bahasan</h4><p>Empat soal singkat: CO2, H2O, N2+3H2, dan reaksi heterogen CaCO3 dengan pemeriksaan Σy_i = 1.</p>
+  <h4>Definisi &amp; notasi</h4><p>Kunci akhir ringkas; rujukan Cengel et al. (2019).</p>
+  <h4>Rumus &amp; prosedur</h4><p>Langkah 1) kerjakan mandiri tanpa membuka Bab 1, 2) cek seluruh koefisien fasa gas vs padat.</p>
+  <h4>Contoh &amp; latihan</h4><p>Contoh: soal 1 meminta menghitung N_tot, y_i, dan P_i untuk disosiasi 8% CO2 pada P = 2 atm. Latihan: verifikasi Σy_i dan neraca atom C serta O pada seluruh soal.</p>
+  <h4>Batas Cakupan</h4><p>Tidak memuat kunci langkah panjang penuh.</p>
+  <h4>Keterkaitan</h4><p>Menguji penguasaan fondasi Bab 1 dan Bab 10A.</p>
+  <h4>Kesalahan umum</h4><p>Melewatkan pencatatan fasa (s)/(g) saat menghitung Δn reaksi heterogen.</p>
   </details>
 
   <details>
-  <summary><h3>B. Bukti, data, dan contoh pendukung kuantitas dalam campuran (mole fraction)</h3></summary>
-
+  <summary><h3>B. Latihan Tingkat 2: ΔG°, K_p, dan K_c</h3></summary>
+  <p><strong>Catatan:</strong> Subbab 17B mengulas latihan tingkat 2: δg°, k_p, dan k_c dalam kerangka latihan terpadu lintas konsep.</p>
   <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan kuantitas dalam campuran (mole fraction) secara tepat dalam rangkaian mekanisme di balik kuantitas dalam campuran (mole fraction). Pada akhir subbab, pembaca sanggup membedakan kuantitas dalam campuran (mole fraction) dari pokok tetangga dalam bab yang sama dan memilih pendekatan yang tepat untuk masing-masing di dalam mekanisme di balik kuantitas dalam campuran (mole fraction).</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok bukti dalam mekanisme di balik kuantitas dalam campuran (mole fraction)</li>
-    <li>Pokok data pada subbab ini</li>
-    <li>Pokok dan contoh pendukung kuantitas dalam campuran (mole fraction) pada subbab ini</li>
-    <li>Kerangka: sistem, lingkungan, dan batas: tiga kata kunci analisis; kerangka kerja terkait: Hukum I: neraca energi masuk-keluar-ubah simpanan</li>
-    <li>Fokus bahasan: pengertian dan kedudukan pokok ini dalam babnya</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Definisi kerja yang dipakai sejak subbab ini: kuantitas dalam campuran (mole fraction) dipahami mengikuti pakem kelompok Termodinamika Teknik — Rankine rasio kerja balik jauh lebih baik dari Carnot uap. Unsur istilah yang menyusunnya (kuantitas dalam campuran (mole fraction)) diurai lebih dulu, sebab kekeliruan pada mekanisme di balik kuantitas dalam campuran (mole fraction) umumnya berawal dari istilah yang tertukar. Setiap lambang diperkenalkan bersama nama besaran dan satuannya, lalu dipertahankan maknanya sampai bab berakhir.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Prosedur pada kuantitas dalam campuran (mole fraction) bertumpu pada pakem kelompok ini: tabel uap membedakan cair jenuh, campuran, dan superheat. Setiap pemakaiannya ditulis sebagai urutan langkah yang dapat diperiksa ulang oleh pembaca lain.</p>
-  <ul>
-    <li>Tulis ulang soal kuantitas dalam campuran (mole fraction) dengan kalimat sendiri: apa datanya, apa yang dicari.</li>
-    <li>Periksa syarat berlakunya pakem pada data tersebut dan tuliskan alasan pemilihan kaidahnya di tepi pengerjaan.</li>
-    <li>Kerjakan substitusi tahap demi tahap tanpa melompat baris, jaga konsistensi satuan dan tanda pada setiap baris.</li>
-    <li>Tutup dengan uji balik: cocokkan hasil terhadap taksiran awal dan terhadap bunyi pertanyaan semula.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Satu contoh penuh membuka subbab ini: dari situasi mekanisme di balik kuantitas dalam campuran (mole fraction) diambil kasus yang memuat kuantitas dalam campuran (mole fraction), lalu kuantitas dalam campuran (mole fraction) dikerjakan mengikuti pakem Hukum I: neraca energi masuk-keluar-ubah simpanan sampai diperoleh hasil yang ditafsirkan maknanya dalam situasi tersebut.</p>
-  <ul>
-    <li>Latihan meniru: selesaikan kasus sejajar dengan mengganti data kuantitas dalam campuran (mole fraction) dari contoh, tanpa mengubah urutan langkahnya.</li>
-    <li>Latihan mengubah: susun ulang kasusnya sehingga kuantitas dalam campuran (mole fraction) harus dimulai dari besaran yang berbeda, dan jelaskan penyesuaian langkahnya.</li>
-    <li>Latihan menilai: bandingkan dua pengerjaan yang sama-sama sampai ke jawaban; tentukan mana yang alasannya sah dan tulis dasar penilaiannya.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Di sini mekanisme di balik kuantitas dalam campuran (mole fraction) dibatasi pada pokok judul subbab ini saja. Ruang subbab sebelumnya ("Pengertian kuantitas dalam campuran (mole fraction) dan kedudukannya dalam bab ini") dan subbab berikutnya ("Penerapan kuantitas dalam campuran (mole fraction) pada kasus nyata") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Pengertian kuantitas dalam campuran (mole fraction) dan kedudukannya dalam bab ini" sebagai bekal masuk; tanpa bekal itu, kuantitas dalam campuran (mole fraction) kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Penerapan kuantitas dalam campuran (mole fraction) pada kasus nyata", yang memakai pokok ini sebagai langkah awal pengerjaannya. Dalam susunan cabang Konversi Energi dan Termofluida, subbab ini menempati simpul yang menghubungkan mekanisme di balik kuantitas dalam campuran (mole fraction) dengan pakem eksergi mengukur bagian energi yang dapat menjadi kerja; menguasainya membuat pakem-pakem tetangga dalam bab ini terbaca sebagai satu kesatuan.</p>
-
+  <h4>Tujuan</h4><p>Melatih konversi bebas galat antara ΔG°, ln(K_p), K_p, dan K_c pada berbagai suhu.</p>
+  <h4>Poin bahasan</h4><p>Tiga soal: ΔG° ke K_p (basis K), pembalikan/pengalian reaksi, dan konversi K_p–K_c dengan Δn = −2 dan +1.</p>
+  <h4>Definisi &amp; notasi</h4><p>Disiplin konstanta R_u vs R; rujukan Moran et al. (2018).</p>
+  <h4>Rumus &amp; prosedur</h4><p>Langkah 1) konfirmasi suhu dalam Kelvin, 2) cek arah panah reaksi, 3) uji balik konversi.</p>
+  <h4>Contoh &amp; latihan</h4><p>Contoh: soal menuntut mengubah K_p pembentukan NH3 menjadi K_c pada 700 K lalu menghitung balik ke K_p. Latihan: cocokkan orde besaran hasil dengan skala fisik.</p>
+  <h4>Batas Cakupan</h4><p>Tidak menyertakan tabel entalpi lengkap.</p>
+  <h4>Keterkaitan</h4><p>Menguji penguasaan Bab 3–5.</p>
+  <h4>Kesalahan umum</h4><p>Salah memilih basis logaritma (ln vs log_10) atau salah tanda Δn.</p>
   </details>
 
   <details>
-  <summary><h3>C. Penerapan kuantitas dalam campuran (mole fraction) pada kasus nyata</h3></summary>
-
+  <summary><h3>C. Latihan Tingkat 3: Persen Disosiasi dan van &#x27;t Hoff</h3></summary>
+  <p><strong>Catatan:</strong> Subbab 17C mengulas latihan tingkat 3: persen disosiasi dan van &#x27;t hoff dalam kerangka latihan terpadu lintas konsep.</p>
   <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan kuantitas dalam campuran (mole fraction) secara tepat dalam rangkaian mekanisme di balik kuantitas dalam campuran (mole fraction). Keberhasilan subbab ini tampak ketika pembaca mengerjakan ulang pokok kuantitas dalam campuran (mole fraction) tanpa membuka contoh dan mampu menyebutkan syarat yang membuat pengerjaannya sah.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok penerapan kuantitas dalam campuran (mole fraction) pada kasus nyata dalam mekanisme di balik kuantitas dalam campuran (mole fraction)</li>
-    <li>Kerangka: sistem, lingkungan, dan batas: tiga kata kunci analisis; kerangka kerja terkait: tabel uap membedakan cair jenuh, campuran, dan superheat</li>
-    <li>Fokus bahasan: batas penggunaannya di luar konteks bab ini</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Definisi kerja yang dipakai sejak subbab ini: kuantitas dalam campuran (mole fraction) dipahami mengikuti pakem kelompok Termodinamika Teknik — Rankine rasio kerja balik jauh lebih baik dari Carnot uap. Istilah penyusunnya — kuantitas dalam campuran (mole fraction) — didefinisikan satu per satu sebelum dipakai, dan istilah yang mirip tetapi berlainan makna ditegaskan batasnya terhadap pokok tetangga di dalam mekanisme di balik kuantitas dalam campuran (mole fraction). Notasi serta singkatan ditulis lengkap saat pertama kali muncul (nama besaran, simbol, dan satuannya bila ada), kemudian dipakai secara konsisten sampai akhir bab; lambang yang sama tidak dibiarkan bergeser arti antar subbab.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Prosedur pada kuantitas dalam campuran (mole fraction) bertumpu pada pakem kelompok ini: tabel uap membedakan cair jenuh, campuran, dan superheat. Setiap pemakaiannya ditulis sebagai urutan langkah yang dapat diperiksa ulang oleh pembaca lain.</p>
-  <ul>
-    <li>Tulis ulang soal kuantitas dalam campuran (mole fraction) dengan kalimat sendiri: apa datanya, apa yang dicari.</li>
-    <li>Periksa syarat berlakunya pakem pada data tersebut dan tuliskan alasan pemilihan kaidahnya di tepi pengerjaan.</li>
-    <li>Kerjakan substitusi tahap demi tahap tanpa melompat baris, jaga konsistensi satuan dan tanda pada setiap baris.</li>
-    <li>Tutup dengan uji balik: cocokkan hasil terhadap taksiran awal dan terhadap bunyi pertanyaan semula.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Satu contoh penuh membuka subbab ini: dari situasi mekanisme di balik kuantitas dalam campuran (mole fraction) diambil kasus yang memuat kuantitas dalam campuran (mole fraction), lalu kuantitas dalam campuran (mole fraction) dikerjakan mengikuti pakem proses isentropik adalah patokan ideal turbin dan kompresor sampai diperoleh hasil yang ditafsirkan maknanya dalam situasi tersebut.</p>
-  <ul>
-    <li>Latihan meniru: selesaikan kasus sejajar dengan mengganti data kuantitas dalam campuran (mole fraction) dari contoh, tanpa mengubah urutan langkahnya.</li>
-    <li>Latihan mengubah: susun ulang kasusnya sehingga kuantitas dalam campuran (mole fraction) harus dimulai dari besaran yang berbeda, dan jelaskan penyesuaian langkahnya.</li>
-    <li>Latihan menilai: bandingkan dua pengerjaan yang sama-sama sampai ke jawaban; tentukan mana yang alasannya sah dan tulis dasar penilaiannya.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Subbab ini hanya membahas pokok pada judulnya dalam mekanisme di balik kuantitas dalam campuran (mole fraction). Ruang subbab sebelumnya ("Bukti, data, dan contoh pendukung kuantitas dalam campuran (mole fraction)") dan subbab berikutnya ("Sejarah singkat pemahaman tentang kuantitas dalam campuran (mole fraction)") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Bukti, data, dan contoh pendukung kuantitas dalam campuran (mole fraction)" sebagai bekal masuk; tanpa bekal itu, kuantitas dalam campuran (mole fraction) kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Sejarah singkat pemahaman tentang kuantitas dalam campuran (mole fraction)", yang memakai pokok ini sebagai langkah awal pengerjaannya. Dalam susunan cabang Konversi Energi dan Termofluida, subbab ini menempati simpul yang menghubungkan mekanisme di balik kuantitas dalam campuran (mole fraction) dengan pakem eksergi mengukur bagian energi yang dapat menjadi kerja; menguasainya membuat pakem-pakem tetangga dalam bab ini terbaca sebagai satu kesatuan.</p>
-
-  <h4>Kesalahan umum</h4>
-  <p>Pada kuantitas dalam campuran (mole fraction), kekeliruan khas pembaca adalah tertukar antara kuantitas dalam campuran (mole fraction) dan pokok tetangga dalam bab yang sama, serta lalai menuliskan satuan atau tanda pada hasil antara. Karena itu subbab ini meletakkan dua pengerjaan berdampingan — yang keliru dan yang benar — dan meminta pembaca menemukan baris pertama yang menyimpang sebelum membaca perbaikannya.</p>
-
+  <h4>Tujuan</h4><p>Menguji kemampuan menggabungkan efek suhu dan tekanan dalam menyelesaikan derajat disosiasi α.</p>
+  <h4>Poin bahasan</h4><p>Dua soal: proyeksi K_p dari 2.000 K ke 2.500 K lalu hitung α pada P = 1 atm dan P = 10 atm; bandingkan dengan aproksimasi α kecil.</p>
+  <h4>Definisi &amp; notasi</h4><p>Metode biseksi dan aproksimasi (Bab 6E); rujukan Borgnakke &amp; Sonntag (2019).</p>
+  <h4>Rumus &amp; prosedur</h4><p>Langkah 1) hitung K_p2 memakai van &#x27;t Hoff, 2) selesaikan α secara numerik, 3) substitusi balik ke K_p2.</p>
+  <h4>Contoh &amp; latihan</h4><p>Contoh: siswa membandingkan galat aproksimasi α kecil pada kondisi disosiasi 1,58% (akurat) vs 14,24% (meleset cukup jauh). Latihan: jelaskan kapan aproksimasi wajib ditinggalkan.</p>
+  <h4>Batas Cakupan</h4><p>Tidak menuntut penggunaan solver komputer komersial.</p>
+  <h4>Keterkaitan</h4><p>Menguji integrasi Bab 6, 7, dan 8.</p>
+  <h4>Kesalahan umum</h4><p>Lupa memperbarui nilai N_tot ketika menghitung persen disosiasi tinggi.</p>
   </details>
 
   <details>
-  <summary><h3>D. Sejarah singkat pemahaman tentang kuantitas dalam campuran (mole fraction)</h3></summary>
-
+  <summary><h3>D. Latihan Konseptual: Gas Inert, Katalis, dan Kinetika</h3></summary>
+  <p><strong>Catatan:</strong> Subbab 17D mengulas latihan konseptual: gas inert, katalis, dan kinetika dalam kerangka latihan terpadu lintas konsep.</p>
   <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan kuantitas dalam campuran (mole fraction) secara tepat dalam rangkaian mekanisme di balik kuantitas dalam campuran (mole fraction). Pada akhir subbab, pembaca sanggup membedakan kuantitas dalam campuran (mole fraction) dari pokok tetangga dalam bab yang sama dan memilih pendekatan yang tepat untuk masing-masing di dalam mekanisme di balik kuantitas dalam campuran (mole fraction).</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok sejarah singkat pemahaman tentang kuantitas dalam campuran (mole fraction) dalam mekanisme di balik kuantitas dalam campuran (mole fraction)</li>
-    <li>Kerangka: sistem, lingkungan, dan batas: tiga kata kunci analisis; dimensi hitung terkait: Hukum I: neraca energi masuk-keluar-ubah simpanan</li>
-    <li>Fokus bahasan: bagian pembentuknya beserta hubungan antarunsur</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Pengertian pokok yang dikunci di subbab ini ialah kuantitas dalam campuran (mole fraction), dibaca persis dalam pakem kelompok Termodinamika Teknik: tabel uap membedakan cair jenuh, campuran, dan superheat. Unsur istilah yang menyusunnya (kuantitas dalam campuran (mole fraction)) diurai lebih dulu, sebab kekeliruan pada mekanisme di balik kuantitas dalam campuran (mole fraction) umumnya berawal dari istilah yang tertukar. Setiap lambang diperkenalkan bersama nama besaran dan satuannya, lalu dipertahankan maknanya sampai bab berakhir.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Rumus tumpuan subbab ini adalah pakem kelompok berikut: Rankine rasio kerja balik jauh lebih baik dari Carnot uap. Hubungan itu dipakai hanya setelah syarat pada data terpenuhi, bukan dihafal lepas dari konteks kuantitas dalam campuran (mole fraction).</p>
-  <ul>
-    <li>Catat besaran yang diketahui dan yang ditanyakan pada kuantitas dalam campuran (mole fraction), lengkap dengan satuan dan tandanya.</li>
-    <li>Tentukan kaidah dari pakem di atas yang syaratnya cocok dengan data; bila syaratnya tidak terpenuhi, kembali ke definisi pada label sebelumnya.</li>
-    <li>Ganti nilai ke dalam rumus selangkah demi selangkah — satu baris untuk satu operasi — supaya titik kekeliruan mudah dilacak.</li>
-    <li>Periksa hasil dengan taksiran kasar dan dengan memasukkannya kembali ke hubungan awal; hasil baru diterima bila kedua pemeriksaan itu lolos.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Contoh yang dikerjakan sampai tuntas memakai sebuah soal terstruktur tentang mekanisme di balik kuantitas dalam campuran (mole fraction) yang memuat kuantitas dalam campuran (mole fraction): diketahui dan ditanyakan ditulis lebih dulu, pakem Hukum I: neraca energi masuk-keluar-ubah simpanan diterapkan pada kuantitas dalam campuran (mole fraction) baris demi baris disertai alasan tiap langkah, dan hasil akhirnya ditafsirkan kembali ke bunyi soal — tidak berhenti pada angka.</p>
-  <ul>
-    <li>Soal tiruan: kerjakan kembali contoh dengan data pada kuantitas dalam campuran (mole fraction) diganti; selesaikan sebelum membuka pembahasan.</li>
-    <li>Soal ubahan: tukar besaran yang ditanyakan pada kuantitas dalam campuran (mole fraction), lalu tunjukkan langkah mana yang berubah karenanya.</li>
-    <li>Soal penalaran: periksa pengerjaan teman yang disediakan di subbab ini, temukan baris pertamanya yang keliru, dan perbaiki dengan alasan tertulis.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Ruang lingkup subbab ini ialah pokok judulnya di dalam mekanisme di balik kuantitas dalam campuran (mole fraction). Ruang subbab sebelumnya ("Penerapan kuantitas dalam campuran (mole fraction) pada kasus nyata") dan subbab berikutnya ("Teknik pengukuran yang terkait dengan kuantitas dalam campuran (mole fraction)") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Penerapan kuantitas dalam campuran (mole fraction) pada kasus nyata" sebagai bekal masuk; tanpa bekal itu, kuantitas dalam campuran (mole fraction) kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Teknik pengukuran yang terkait dengan kuantitas dalam campuran (mole fraction)", yang memakai pokok ini sebagai langkah awal pengerjaannya. Pada peta cabang Konversi Energi dan Termofluida, pokok ini bertumpu pada pakem proses isentropik adalah patokan ideal turbin dan kompresor dan menjadi prasyarat membaca pakem lain dalam bab yang sama.</p>
-
+  <h4>Tujuan</h4><p>Menguji pemahaman kualitatif batas termodinamika agar tidak terjebak miskonsepsi umum.</p>
+  <h4>Poin bahasan</h4><p>Lima pertanyaan benar/salah beralasan mengenai efek gas inert pada V vs P tetap, peran katalis, dan reaksi heterogen tanpa sisa padat.</p>
+  <h4>Definisi &amp; notasi</h4><p>Penalaran berbasis Hukum II dan K_p(T); rujukan Cengel et al. (2019).</p>
+  <h4>Rumus &amp; prosedur</h4><p>Langkah 1) jawab setiap pernyataan dengan merujuk persamaan spesifik (bukan sekadar hafalan verbal), 2) berikan satu contoh tandingan bila pernyataan salah.</p>
+  <h4>Contoh &amp; latihan</h4><p>Contoh: menguji pernyataan &#x27;menambah katalis besi menaikkan nilai K_p sintesis amonia&#x27; (Salah — katalis hanya mempercepat laju menuju K_p yang sama). Latihan: jelaskan perbedaan efek argon pada P konstan vs V konstan.</p>
+  <h4>Batas Cakupan</h4><p>Tidak membahas soal essay sejarah kimia.</p>
+  <h4>Keterkaitan</h4><p>Menguji pemahaman konseptual Bab 2D, 8B, dan 10E.</p>
+  <h4>Kesalahan umum</h4><p>Menjawab berdasarkan intuisi harian tanpa memeriksa ketergantungan persamaan K_p.</p>
   </details>
 
   <details>
-  <summary><h3>E. Teknik pengukuran yang terkait dengan kuantitas dalam campuran (mole fraction)</h3></summary>
-
+  <summary><h3>E. Rubrik Penilaian Mandiri Penyelesaian Soal</h3></summary>
+  <p><strong>Catatan:</strong> Subbab 17E mengulas rubrik penilaian mandiri penyelesaian soal dalam kerangka latihan terpadu lintas konsep.</p>
   <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan kuantitas dalam campuran (mole fraction) secara tepat dalam rangkaian mekanisme di balik kuantitas dalam campuran (mole fraction). Tujuan ini terukur dari langkah tertulis yang lengkap pada soal setara mengenai kuantitas dalam campuran (mole fraction) — bukan dari jawaban akhir yang ditebak tanpa alasan.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok teknik pengukuran yang terkait dengan kuantitas dalam campuran (mole fraction) dalam mekanisme di balik kuantitas dalam campuran (mole fraction)</li>
-    <li>Kerangka: sistem, lingkungan, dan batas: tiga kata kunci analisis; dimensi hitung terkait: Rankine rasio kerja balik jauh lebih baik dari Carnot uap</li>
-    <li>Fokus bahasan: kesalahan tafsir yang paling sering muncul pada pokok ini</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Subbab ini membuka dengan menegaskan arti kuantitas dalam campuran (mole fraction) sebagaimana dirumuskan pakem kelompok Termodinamika Teknik: Rankine rasio kerja balik jauh lebih baik dari Carnot uap. Pembaca dikenalkan pada kosakata pokoknya — kuantitas dalam campuran (mole fraction) — beserta notasi penulisannya sebelum masuk ke pengerjaan. Bila satu lambang muncul dalam dua konteks di mekanisme di balik kuantitas dalam campuran (mole fraction), perbedaannya ditandai secara eksplisit agar tidak terbawa keliru ke subbab berikutnya.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Kaidah hitung yang mengatur kuantitas dalam campuran (mole fraction) diringkas oleh pakem kelompok berikut: tabel uap membedakan cair jenuh, campuran, dan superheat. Subbab ini menurunkan kaidah itu dari definisi, lalu memakainya dalam prosedur baku berikut.</p>
-  <ul>
-    <li>Berangkat dari definisi kuantitas dalam campuran (mole fraction) pada label sebelumnya, tuliskan hubungan yang menghubungkan besaran diketahui dengan yang ditanyakan.</li>
-    <li>Susun data ke bentuk yang diminta kaidah (samakan satuan, rapikan tanda, kelompokkan suku sejenis bila ada).</li>
-    <li>Jalankan prosedur baris demi baris; di setiap pergantian baris, sebutkan kaidah yang dipakai agar pengerjaan dapat diaudit.</li>
-    <li>Nilai hasil dengan dua cara: taksiran kewajaran dan pengerjaan balik dari jawaban menuju data awal.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Contoh terpandu pada subbab ini menuntaskan satu kasus kuantitas dalam campuran (mole fraction) dari awal sampai akhir: rumusan soal, penerapan pakem sistem, lingkungan, dan batas: tiga kata kunci analisis pada kuantitas dalam campuran (mole fraction), sampai penafsiran hasil — setiap baris hitungan diberi keterangan kaidah yang sedang dipakai.</p>
-  <ul>
-    <li>Kerjakan soal dengan pola contoh tetapi data kuantitas dalam campuran (mole fraction) yang baru; kunci hanya memuat hasil akhir, jadi langkah harus ditulis lengkap.</li>
-    <li>Buat satu soal setara tentang kuantitas dalam campuran (mole fraction) dari konteks bab ini, tukarkan dengan pembaca lain, dan nilai pengerjaannya memakai daftar periksa subbab ini.</li>
-    <li>Tutup subbab dengan satu soal campuran yang memadukan subbab ini dengan subbab sebelumnya dalam bab yang sama.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Di sini mekanisme di balik kuantitas dalam campuran (mole fraction) dibatasi pada pokok judul subbab ini saja. Ruang subbab sebelumnya ("Sejarah singkat pemahaman tentang kuantitas dalam campuran (mole fraction)") dan subbab berikutnya ("Perbandingan dengan pendekatan lain dalam kuantitas dalam campuran (mole fraction)") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Sejarah singkat pemahaman tentang kuantitas dalam campuran (mole fraction)" sebagai bekal masuk; tanpa bekal itu, kuantitas dalam campuran (mole fraction) kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Perbandingan dengan pendekatan lain dalam kuantitas dalam campuran (mole fraction)", yang memakai pokok ini sebagai langkah awal pengerjaannya. Kedudukan subbab ini pada cabang Konversi Energi dan Termofluida ditopang oleh pakem entropi generasi selalu &amp;gt;= 0 pada sistem terisolasi; dari simpul itulah jalur belajar diteruskan ke pokok lain yang memakai hasil kuantitas dalam campuran (mole fraction) sebagai bahan mentahnya.</p>
-
-  <h4>Kesalahan umum</h4>
-  <p>Notasi pada kuantitas dalam campuran (mole fraction) rawan disalahbaca ketika lambang yang sama dipakai untuk dua makna berbeda saat konteksnya bergeser di dalam mekanisme di balik kuantitas dalam campuran (mole fraction). Subbab ini menegaskan kembali arti tiap lambang saat pertama muncul, menekankan pakem tabel uap membedakan cair jenuh, campuran, dan superheat, dan menutup dengan daftar kekeliruan tulis yang wajib dihindari pembaca.</p>
-
-  </details>
-
-  <details>
-  <summary><h3>F. Perbandingan dengan pendekatan lain dalam kuantitas dalam campuran (mole fraction)</h3></summary>
-
-  <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan kuantitas dalam campuran (mole fraction) secara tepat dalam rangkaian mekanisme di balik kuantitas dalam campuran (mole fraction). Tujuan ini terukur dari langkah tertulis yang lengkap pada soal setara mengenai kuantitas dalam campuran (mole fraction) — bukan dari jawaban akhir yang ditebak tanpa alasan.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok perbandingan dengan pendekatan lain dalam kuantitas dalam campuran (mole fraction) dalam mekanisme di balik kuantitas dalam campuran (mole fraction)</li>
-    <li>Kerangka: eksergi mengukur bagian energi yang dapat menjadi kerja; dimensi hitung terkait: Rankine rasio kerja balik jauh lebih baik dari Carnot uap</li>
-    <li>Fokus bahasan: penerapannya pada contoh dalam bab yang sama</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Pengertian pokok yang dikunci di subbab ini ialah kuantitas dalam campuran (mole fraction), dibaca persis dalam pakem kelompok Termodinamika Teknik: tabel uap membedakan cair jenuh, campuran, dan superheat. Pembaca dikenalkan pada kosakata pokoknya — kuantitas dalam campuran (mole fraction) — beserta notasi penulisannya sebelum masuk ke pengerjaan. Bila satu lambang muncul dalam dua konteks di mekanisme di balik kuantitas dalam campuran (mole fraction), perbedaannya ditandai secara eksplisit agar tidak terbawa keliru ke subbab berikutnya.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Rumus tumpuan subbab ini adalah pakem kelompok berikut: Rankine rasio kerja balik jauh lebih baik dari Carnot uap. Hubungan itu dipakai hanya setelah syarat pada data terpenuhi, bukan dihafal lepas dari konteks kuantitas dalam campuran (mole fraction).</p>
-  <ul>
-    <li>Catat besaran yang diketahui dan yang ditanyakan pada kuantitas dalam campuran (mole fraction), lengkap dengan satuan dan tandanya.</li>
-    <li>Tentukan kaidah dari pakem di atas yang syaratnya cocok dengan data; bila syaratnya tidak terpenuhi, kembali ke definisi pada label sebelumnya.</li>
-    <li>Ganti nilai ke dalam rumus selangkah demi selangkah — satu baris untuk satu operasi — supaya titik kekeliruan mudah dilacak.</li>
-    <li>Periksa hasil dengan taksiran kasar dan dengan memasukkannya kembali ke hubungan awal; hasil baru diterima bila kedua pemeriksaan itu lolos.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Contoh yang dikerjakan sampai tuntas memakai sebuah soal terstruktur tentang mekanisme di balik kuantitas dalam campuran (mole fraction) yang memuat kuantitas dalam campuran (mole fraction): diketahui dan ditanyakan ditulis lebih dulu, pakem eksergi mengukur bagian energi yang dapat menjadi kerja diterapkan pada kuantitas dalam campuran (mole fraction) baris demi baris disertai alasan tiap langkah, dan hasil akhirnya ditafsirkan kembali ke bunyi soal — tidak berhenti pada angka.</p>
-  <ul>
-    <li>Soal tiruan: kerjakan kembali contoh dengan data pada kuantitas dalam campuran (mole fraction) diganti; selesaikan sebelum membuka pembahasan.</li>
-    <li>Soal ubahan: tukar besaran yang ditanyakan pada kuantitas dalam campuran (mole fraction), lalu tunjukkan langkah mana yang berubah karenanya.</li>
-    <li>Soal penalaran: periksa pengerjaan teman yang disediakan di subbab ini, temukan baris pertamanya yang keliru, dan perbaiki dengan alasan tertulis.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Di sini mekanisme di balik kuantitas dalam campuran (mole fraction) dibatasi pada pokok judul subbab ini saja. Ruang subbab sebelumnya ("Teknik pengukuran yang terkait dengan kuantitas dalam campuran (mole fraction)") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Teknik pengukuran yang terkait dengan kuantitas dalam campuran (mole fraction)" sebagai bekal masuk; tanpa bekal itu, kuantitas dalam campuran (mole fraction) kehilangan titik berangkatnya. Sebagai subbab penutup bab, pokok ini merangkum bekal mekanisme di balik kuantitas dalam campuran (mole fraction) untuk dipakai pada bab berikutnya, "Batas keabsahan uraian tentang aplikasi pada pembakaran (disosiasi CO2/H2O di temperatur". Pada peta cabang Konversi Energi dan Termofluida, pokok ini bertumpu pada pakem proses isentropik adalah patokan ideal turbin dan kompresor dan menjadi prasyarat membaca pakem lain dalam bab yang sama.</p>
-
+  <h4>Tujuan</h4><p>Memberikan standar penilaian sederhana bagi pelajar dan pengajar untuk memeriksa mutu pengerjaan.</p>
+  <h4>Poin bahasan</h4><p>Lima komponen bobot: skema/tabel ICE (20%), asumsi &amp; satuan (20%), rumus tepat (25%), perhitungan numerik (20%), dan verifikasi balik/kewajaran (15%).</p>
+  <h4>Definisi &amp; notasi</h4><p>Skala evaluasi diri 0–100; rujukan Moran et al. (2018).</p>
+  <h4>Rumus &amp; prosedur</h4><p>Langkah 1) nilai pengerjaan Anda sendiri pada tiap komponen, 2) ulangi bab terkait jika total skor di bawah 75.</p>
+  <h4>Contoh &amp; latihan</h4><p>Contoh: jawaban benar tanpa satuan dan tanpa verifikasi substitusi balik tetap kehilangan poin pada rubrik mutu rekayasa. Latihan: gunakan rubrik untuk menilai ulang satu kasus Bab 16.</p>
+  <h4>Batas Cakupan</h4><p>Tidak menggantikan pedoman penilaian resmi perguruan tinggi.</p>
+  <h4>Keterkaitan</h4><p>Menutup Bab 17 dan mengantar ke peta rumus penutup Bab 18.</p>
+  <h4>Kesalahan umum</h4><p>Menilai pekerjaan teknik hanya dari angka akhir tanpa memeriksa ketertiban langkah dan satuan.</p>
   </details>
 
 </details>
 
 <details>
-<summary><h2>Bab 18: Batas keabsahan uraian tentang aplikasi pada pembakaran (disosiasi CO2/H2O di temperatur</h2></summary>
+<summary><h2>Bab 18: Sintesis, Peta Rumus Inti, dan Arah Bacaan Lanjutan</h2></summary>
 
-<p><em>Konteks bab:</em> Di dalam susunan buku, bab ini termasuk kelompok bahasan buku "Kesetimbangan dan Reaksi Kimia Pengantar" (Bidang Teknik Mesin, cabang Konversi Energi dan Termofluida, kelompok Termodinamika Teknik). Isi bab bergerak melalui besaran penentu dan hubungan dasar aplikasi pada pembakaran (disosiasi CO2/H2O di temperatur; Mekanisme aplikasi pada pembakaran (disosiasi CO2/H2O di temperatur langkah demi langkah; Batas keabsahan dan kegagalan model aplikasi pada pembakaran (disosiasi CO2/H2O di temperatur; Salah tafsir yang lazim mengenai aplikasi pada pembakaran (disosiasi CO2/H2O di temperatur. Uraian lengkapnya mengikuti Batas Cakupan buku yang tertulis pada awal berkas, dengan batas keabsahan uraian tentang aplikasi pada pembakaran (disosiasi CO2/H2O di temperatur sebagai benang merah bahasannya.</p>
+<p><strong>Catatan:</strong> Bab penutup merangkum seluruh persamaan kunci Buku 71 dalam satu peta referensi cepat dan menghubungkannya dengan buku lanjutan lintas cabang dan bidang.</p>
 
   <details>
-  <summary><h3>A. Besaran penentu dan hubungan dasar aplikasi pada pembakaran (disosiasi CO2/H2O di temperatur</h3></summary>
-
+  <summary><h3>A. Peta Rumus Inti Kesetimbangan Kimia</h3></summary>
+  <p><strong>Catatan:</strong> Subbab 18A mengulas peta rumus inti kesetimbangan kimia dalam kerangka sintesis, peta rumus inti, dan arah bacaan lanjutan.</p>
   <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan aplikasi pada pembakaran (disosiasi CO2/H2O di temperatur secara tepat dalam rangkaian batas keabsahan uraian tentang aplikasi pada pembakaran (disosiasi CO2/H2O di temperatur. Keberhasilan subbab ini tampak ketika pembaca mengerjakan ulang pokok aplikasi pada pembakaran (disosiasi CO2/H2O di temperatur tanpa membuka contoh dan mampu menyebutkan syarat yang membuat pengerjaannya sah.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok besaran penentu dalam batas keabsahan uraian tentang aplikasi pada pembakaran (disosiasi CO2/H2O di temperatur</li>
-    <li>Pokok hubungan dasar aplikasi pada pembakaran (disosiasi CO2/H2O di temperatur pada subbab ini</li>
-    <li>Kerangka: entropi generasi selalu &gt;= 0 pada sistem terisolasi; dimensi hitung terkait: eksergi mengukur bagian energi yang dapat menjadi kerja</li>
-    <li>Fokus bahasan: kesalahan tafsir yang paling sering muncul pada pokok ini</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Definisi kerja yang dipakai sejak subbab ini: aplikasi pada pembakaran (disosiasi CO2/H2O di temperatur dipahami mengikuti pakem kelompok Termodinamika Teknik — sistem, lingkungan, dan batas: tiga kata kunci analisis. Pembaca dikenalkan pada kosakata pokoknya — aplikasi pada pembakaran (disosiasi CO2/H2O di temperatur — beserta notasi penulisannya sebelum masuk ke pengerjaan. Bila satu lambang muncul dalam dua konteks di batas keabsahan uraian tentang aplikasi pada pembakaran (disosiasi CO2/H2O di temperatur, perbedaannya ditandai secara eksplisit agar tidak terbawa keliru ke subbab berikutnya.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Prosedur pada aplikasi pada pembakaran (disosiasi CO2/H2O di temperatur bertumpu pada pakem kelompok ini: entropi generasi selalu &amp;gt;= 0 pada sistem terisolasi. Setiap pemakaiannya ditulis sebagai urutan langkah yang dapat diperiksa ulang oleh pembaca lain.</p>
-  <ul>
-    <li>Tulis ulang soal aplikasi pada pembakaran (disosiasi CO2/H2O di temperatur dengan kalimat sendiri: apa datanya, apa yang dicari.</li>
-    <li>Periksa syarat berlakunya pakem pada data tersebut dan tuliskan alasan pemilihan kaidahnya di tepi pengerjaan.</li>
-    <li>Kerjakan substitusi tahap demi tahap tanpa melompat baris, jaga konsistensi satuan dan tanda pada setiap baris.</li>
-    <li>Tutup dengan uji balik: cocokkan hasil terhadap taksiran awal dan terhadap bunyi pertanyaan semula.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Satu contoh penuh membuka subbab ini: dari situasi batas keabsahan uraian tentang aplikasi pada pembakaran (disosiasi CO2/H2O di temperatur diambil kasus yang memuat aplikasi pada pembakaran (disosiasi CO2/H2O di temperatur, lalu aplikasi pada pembakaran (disosiasi CO2/H2O di temperatur dikerjakan mengikuti pakem tabel uap membedakan cair jenuh, campuran, dan superheat sampai diperoleh hasil yang ditafsirkan maknanya dalam situasi tersebut.</p>
-  <ul>
-    <li>Latihan meniru: selesaikan kasus sejajar dengan mengganti data aplikasi pada pembakaran (disosiasi CO2/H2O di temperatur dari contoh, tanpa mengubah urutan langkahnya.</li>
-    <li>Latihan mengubah: susun ulang kasusnya sehingga aplikasi pada pembakaran (disosiasi CO2/H2O di temperatur harus dimulai dari besaran yang berbeda, dan jelaskan penyesuaian langkahnya.</li>
-    <li>Latihan menilai: bandingkan dua pengerjaan yang sama-sama sampai ke jawaban; tentukan mana yang alasannya sah dan tulis dasar penilaiannya.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Subbab ini hanya membahas pokok pada judulnya dalam batas keabsahan uraian tentang aplikasi pada pembakaran (disosiasi CO2/H2O di temperatur. Ruang subbab berikutnya ("Mekanisme aplikasi pada pembakaran (disosiasi CO2/H2O di temperatur langkah demi langkah") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Sebagai subbab pembuka, aplikasi pada pembakaran (disosiasi CO2/H2O di temperatur meletakkan bekal bagi seluruh rangkaian batas keabsahan uraian tentang aplikasi pada pembakaran (disosiasi CO2/H2O di temperatur. Ke depan, hasilnya diteruskan ke "Mekanisme aplikasi pada pembakaran (disosiasi CO2/H2O di temperatur langkah demi langkah", yang memakai pokok ini sebagai langkah awal pengerjaannya. Dalam susunan cabang Konversi Energi dan Termofluida, subbab ini menempati simpul yang menghubungkan batas keabsahan uraian tentang aplikasi pada pembakaran (disosiasi CO2/H2O di temperatur dengan pakem Hukum I: neraca energi masuk-keluar-ubah simpanan; menguasainya membuat pakem-pakem tetangga dalam bab ini terbaca sebagai satu kesatuan.</p>
-
-  <h4>Kesalahan umum</h4>
-  <p>Pada aplikasi pada pembakaran (disosiasi CO2/H2O di temperatur, kekeliruan khas pembaca adalah tertukar antara aplikasi pada pembakaran (disosiasi CO2/H2O di temperatur dan pokok tetangga dalam bab yang sama, serta lalai menuliskan satuan atau tanda pada hasil antara. Karena itu subbab ini meletakkan dua pengerjaan berdampingan — yang keliru dan yang benar — dan meminta pembaca menemukan baris pertama yang menyimpang sebelum membaca perbaikannya.</p>
-
+  <h4>Tujuan</h4><p>Menyatukan semua persamaan utama Buku 71 pada satu lembar ringkas untuk referensi belajar dan kerja.</p>
+  <h4>Poin bahasan</h4><p>Daftar persamaan: P_i = y_i·P, ΔG° = ΔH° − T·ΔS°, ΔG° = −R_u·T·ln(K_p), K_p = [(N_prod)/(N_reak)]·(P/N_tot)^Δn, K_c = K_p/(RT)^Δn, dan van &#x27;t Hoff.</p>
+  <h4>Definisi &amp; notasi</h4><p>Ringkasan Bab 1–10; rujukan Cengel et al. (2019).</p>
+  <h4>Rumus &amp; prosedur</h4><p>Langkah 1) pastikan syarat gas ideal/fasa padat dipenuhi sebelum memakai rumus, 2) pasangkan setiap rumus dengan konstanta R yang tepat.</p>
+  <h4>Contoh &amp; latihan</h4><p>Contoh: rumus paling ringkas untuk memeriksa efek suhu adalah van &#x27;t Hoff, sedangkan untuk efek tekanan cukup memeriksa pangkat Δn. Latihan: tulis ulang 6 rumus inti beserta satuan masing-masing variabelnya.</p>
+  <h4>Batas Cakupan</h4><p>Tidak memuat tabel nilai K_p lampiran.</p>
+  <h4>Keterkaitan</h4><p>Menutup seluruh alur matematis Buku 71.</p>
+  <h4>Kesalahan umum</h4><p>Menggabungkan satuan atm, bar, dan kPa tanpa konversi saat memakai lembar rumus ringkas.</p>
   </details>
 
   <details>
-  <summary><h3>B. Mekanisme aplikasi pada pembakaran (disosiasi CO2/H2O di temperatur langkah demi langkah</h3></summary>
-
+  <summary><h3>B. Peta Keterkaitan dengan Buku 69 dan Bidang 07 Kimia</h3></summary>
+  <p><strong>Catatan:</strong> Subbab 18B mengulas peta keterkaitan dengan buku 69 dan bidang 07 kimia dalam kerangka sintesis, peta rumus inti, dan arah bacaan lanjutan.</p>
   <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan aplikasi pada pembakaran (disosiasi CO2/H2O di temperatur secara tepat dalam rangkaian batas keabsahan uraian tentang aplikasi pada pembakaran (disosiasi CO2/H2O di temperatur. Pembaca dinyatakan tuntas bila sanggup memeriksa kewajaran hasil aplikasi pada pembakaran (disosiasi CO2/H2O di temperatur dan menunjukkan letak kekeliruan pada pengerjaan yang sengaja dibuat menyimpang.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok mekanisme aplikasi pada pembakaran (disosiasi CO2/H2O di temperatur langkah demi langkah dalam batas keabsahan uraian tentang aplikasi pada pembakaran (disosiasi CO2/H2O di temperatur</li>
-    <li>Kerangka: Rankine rasio kerja balik jauh lebih baik dari Carnot uap; dimensi hitung terkait: proses isentropik adalah patokan ideal turbin dan kompresor</li>
-    <li>Fokus bahasan: besaran penentu hasil pada pokok ini</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Subbab ini membuka dengan menegaskan arti aplikasi pada pembakaran (disosiasi CO2/H2O di temperatur sebagaimana dirumuskan pakem kelompok Termodinamika Teknik: sistem, lingkungan, dan batas: tiga kata kunci analisis. Pembaca dikenalkan pada kosakata pokoknya — aplikasi pada pembakaran (disosiasi CO2/H2O di temperatur — beserta notasi penulisannya sebelum masuk ke pengerjaan. Bila satu lambang muncul dalam dua konteks di batas keabsahan uraian tentang aplikasi pada pembakaran (disosiasi CO2/H2O di temperatur, perbedaannya ditandai secara eksplisit agar tidak terbawa keliru ke subbab berikutnya.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Kaidah hitung yang mengatur aplikasi pada pembakaran (disosiasi CO2/H2O di temperatur diringkas oleh pakem kelompok berikut: tabel uap membedakan cair jenuh, campuran, dan superheat. Subbab ini menurunkan kaidah itu dari definisi, lalu memakainya dalam prosedur baku berikut.</p>
-  <ul>
-    <li>Berangkat dari definisi aplikasi pada pembakaran (disosiasi CO2/H2O di temperatur pada label sebelumnya, tuliskan hubungan yang menghubungkan besaran diketahui dengan yang ditanyakan.</li>
-    <li>Susun data ke bentuk yang diminta kaidah (samakan satuan, rapikan tanda, kelompokkan suku sejenis bila ada).</li>
-    <li>Jalankan prosedur baris demi baris; di setiap pergantian baris, sebutkan kaidah yang dipakai agar pengerjaan dapat diaudit.</li>
-    <li>Nilai hasil dengan dua cara: taksiran kewajaran dan pengerjaan balik dari jawaban menuju data awal.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Contoh terpandu pada subbab ini menuntaskan satu kasus aplikasi pada pembakaran (disosiasi CO2/H2O di temperatur dari awal sampai akhir: rumusan soal, penerapan pakem Rankine rasio kerja balik jauh lebih baik dari Carnot uap pada aplikasi pada pembakaran (disosiasi CO2/H2O di temperatur, sampai penafsiran hasil — setiap baris hitungan diberi keterangan kaidah yang sedang dipakai.</p>
-  <ul>
-    <li>Kerjakan soal dengan pola contoh tetapi data aplikasi pada pembakaran (disosiasi CO2/H2O di temperatur yang baru; kunci hanya memuat hasil akhir, jadi langkah harus ditulis lengkap.</li>
-    <li>Buat satu soal setara tentang aplikasi pada pembakaran (disosiasi CO2/H2O di temperatur dari konteks bab ini, tukarkan dengan pembaca lain, dan nilai pengerjaannya memakai daftar periksa subbab ini.</li>
-    <li>Tutup subbab dengan satu soal campuran yang memadukan subbab ini dengan subbab sebelumnya dalam bab yang sama.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Ruang lingkup subbab ini ialah pokok judulnya di dalam batas keabsahan uraian tentang aplikasi pada pembakaran (disosiasi CO2/H2O di temperatur. Ruang subbab sebelumnya ("Besaran penentu dan hubungan dasar aplikasi pada pembakaran (disosiasi CO2/H2O di temperatur") dan subbab berikutnya ("Batas keabsahan dan kegagalan model aplikasi pada pembakaran (disosiasi CO2/H2O di temperatur") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Besaran penentu dan hubungan dasar aplikasi pada pembakaran (disosiasi CO2/H2O di temperatur" sebagai bekal masuk; tanpa bekal itu, aplikasi pada pembakaran (disosiasi CO2/H2O di temperatur kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Batas keabsahan dan kegagalan model aplikasi pada pembakaran (disosiasi CO2/H2O di temperatur", yang memakai pokok ini sebagai langkah awal pengerjaannya. Kedudukan subbab ini pada cabang Konversi Energi dan Termofluida ditopang oleh pakem entropi generasi selalu &amp;gt;= 0 pada sistem terisolasi; dari simpul itulah jalur belajar diteruskan ke pokok lain yang memakai hasil aplikasi pada pembakaran (disosiasi CO2/H2O di temperatur sebagai bahan mentahnya.</p>
-
-  <h4>Kesalahan umum</h4>
-  <p>Notasi pada aplikasi pada pembakaran (disosiasi CO2/H2O di temperatur rawan disalahbaca ketika lambang yang sama dipakai untuk dua makna berbeda saat konteksnya bergeser di dalam batas keabsahan uraian tentang aplikasi pada pembakaran (disosiasi CO2/H2O di temperatur. Subbab ini menegaskan kembali arti tiap lambang saat pertama muncul, menekankan pakem tabel uap membedakan cair jenuh, campuran, dan superheat, dan menutup dengan daftar kekeliruan tulis yang wajib dihindari pembaca.</p>
-
+  <h4>Tujuan</h4><p>Menegaskan batas transisi dari Termodinamika Teknik menuju bidang Kimia dan Teknik Kimia.</p>
+  <h4>Poin bahasan</h4><p>Buku 69: Termokimia dan neraca entalpi pembakaran; Buku 71: Kesetimbangan dan disosiasi; Bidang 07 Kimia: kinetika reaksi, mekanisme organik, dan desain reaktor industri.</p>
+  <h4>Definisi &amp; notasi</h4><p>Peta struktur seri Stepping Stone; rujukan Moran et al. (2018).</p>
+  <h4>Rumus &amp; prosedur</h4><p>Langkah 1) identifikasi apakah persoalan menanyakan titik akhir (termodinamika) atau kecepatan/ukuran alat (kinetika/desain reaktor), 2) rujuk buku yang tepat.</p>
+  <h4>Contoh &amp; latihan</h4><p>Contoh: penentuan suhu nyala adiabatik lengkap menggabungkan neraca entalpi (Buku 69) dengan disosiasi K_p (Buku 71). Latihan: sebutkan satu topik yang berada di luar cakupan kedua buku tersebut.</p>
+  <h4>Batas Cakupan</h4><p>Tidak mengulang uraian panjang batas cakupan.</p>
+  <h4>Keterkaitan</h4><p>Menjaga kerapian antarmuka antar-bidang.</p>
+  <h4>Kesalahan umum</h4><p>Mencari penurunan hukum laju reaksi orde dua atau mekanisme katalis di dalam buku pengantar kesetimbangan.</p>
   </details>
 
   <details>
-  <summary><h3>C. Batas keabsahan dan kegagalan model aplikasi pada pembakaran (disosiasi CO2/H2O di temperatur</h3></summary>
-
+  <summary><h3>C. Daftar Periksa Kesiapan Pembaca</h3></summary>
+  <p><strong>Catatan:</strong> Subbab 18C mengulas daftar periksa kesiapan pembaca dalam kerangka sintesis, peta rumus inti, dan arah bacaan lanjutan.</p>
   <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan aplikasi pada pembakaran (disosiasi CO2/H2O di temperatur secara tepat dalam rangkaian batas keabsahan uraian tentang aplikasi pada pembakaran (disosiasi CO2/H2O di temperatur. Pembaca dinyatakan tuntas bila sanggup memeriksa kewajaran hasil aplikasi pada pembakaran (disosiasi CO2/H2O di temperatur dan menunjukkan letak kekeliruan pada pengerjaan yang sengaja dibuat menyimpang.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok batas keabsahan dalam batas keabsahan uraian tentang aplikasi pada pembakaran (disosiasi CO2/H2O di temperatur</li>
-    <li>Pokok kegagalan model aplikasi pada pembakaran (disosiasi CO2/H2O di temperatur pada subbab ini</li>
-    <li>Kerangka: proses isentropik adalah patokan ideal turbin dan kompresor; dimensi hitung terkait: sistem, lingkungan, dan batas: tiga kata kunci analisis</li>
-    <li>Fokus bahasan: batas penggunaannya di luar konteks bab ini</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Pengertian pokok yang dikunci di subbab ini ialah aplikasi pada pembakaran (disosiasi CO2/H2O di temperatur, dibaca persis dalam pakem kelompok Termodinamika Teknik: sistem, lingkungan, dan batas: tiga kata kunci analisis. Unsur istilah yang menyusunnya (aplikasi pada pembakaran (disosiasi CO2/H2O di temperatur) diurai lebih dulu, sebab kekeliruan pada batas keabsahan uraian tentang aplikasi pada pembakaran (disosiasi CO2/H2O di temperatur umumnya berawal dari istilah yang tertukar. Setiap lambang diperkenalkan bersama nama besaran dan satuannya, lalu dipertahankan maknanya sampai bab berakhir.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Rumus tumpuan subbab ini adalah pakem kelompok berikut: proses isentropik adalah patokan ideal turbin dan kompresor. Hubungan itu dipakai hanya setelah syarat pada data terpenuhi, bukan dihafal lepas dari konteks aplikasi pada pembakaran (disosiasi CO2/H2O di temperatur.</p>
-  <ul>
-    <li>Catat besaran yang diketahui dan yang ditanyakan pada aplikasi pada pembakaran (disosiasi CO2/H2O di temperatur, lengkap dengan satuan dan tandanya.</li>
-    <li>Tentukan kaidah dari pakem di atas yang syaratnya cocok dengan data; bila syaratnya tidak terpenuhi, kembali ke definisi pada label sebelumnya.</li>
-    <li>Ganti nilai ke dalam rumus selangkah demi selangkah — satu baris untuk satu operasi — supaya titik kekeliruan mudah dilacak.</li>
-    <li>Periksa hasil dengan taksiran kasar dan dengan memasukkannya kembali ke hubungan awal; hasil baru diterima bila kedua pemeriksaan itu lolos.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Contoh yang dikerjakan sampai tuntas memakai sebuah soal terstruktur tentang batas keabsahan uraian tentang aplikasi pada pembakaran (disosiasi CO2/H2O di temperatur yang memuat aplikasi pada pembakaran (disosiasi CO2/H2O di temperatur: diketahui dan ditanyakan ditulis lebih dulu, pakem Hukum I: neraca energi masuk-keluar-ubah simpanan diterapkan pada aplikasi pada pembakaran (disosiasi CO2/H2O di temperatur baris demi baris disertai alasan tiap langkah, dan hasil akhirnya ditafsirkan kembali ke bunyi soal — tidak berhenti pada angka.</p>
-  <ul>
-    <li>Soal tiruan: kerjakan kembali contoh dengan data pada aplikasi pada pembakaran (disosiasi CO2/H2O di temperatur diganti; selesaikan sebelum membuka pembahasan.</li>
-    <li>Soal ubahan: tukar besaran yang ditanyakan pada aplikasi pada pembakaran (disosiasi CO2/H2O di temperatur, lalu tunjukkan langkah mana yang berubah karenanya.</li>
-    <li>Soal penalaran: periksa pengerjaan teman yang disediakan di subbab ini, temukan baris pertamanya yang keliru, dan perbaiki dengan alasan tertulis.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Ruang lingkup subbab ini ialah pokok judulnya di dalam batas keabsahan uraian tentang aplikasi pada pembakaran (disosiasi CO2/H2O di temperatur. Ruang subbab sebelumnya ("Mekanisme aplikasi pada pembakaran (disosiasi CO2/H2O di temperatur langkah demi langkah") dan subbab berikutnya ("Salah tafsir yang lazim mengenai aplikasi pada pembakaran (disosiasi CO2/H2O di temperatur") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Mekanisme aplikasi pada pembakaran (disosiasi CO2/H2O di temperatur langkah demi langkah" sebagai bekal masuk; tanpa bekal itu, aplikasi pada pembakaran (disosiasi CO2/H2O di temperatur kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Salah tafsir yang lazim mengenai aplikasi pada pembakaran (disosiasi CO2/H2O di temperatur", yang memakai pokok ini sebagai langkah awal pengerjaannya. Pada peta cabang Konversi Energi dan Termofluida, pokok ini bertumpu pada pakem Rankine rasio kerja balik jauh lebih baik dari Carnot uap dan menjadi prasyarat membaca pakem lain dalam bab yang sama.</p>
-
+  <h4>Tujuan</h4><p>Membantu pembaca mengevaluasi penguasaan akhir setelah menyelesaikan seluruh 18 bab.</p>
+  <h4>Poin bahasan</h4><p>Enam indikator: mampu menyusun tabel ICE, mampu menghitung ΔG°→K_p, mampu mengonversi K_p↔K_c, mampu menghitung α disosiasi, mampu memakai van &#x27;t Hoff, dan paham batas reaksi heterogen.</p>
+  <h4>Definisi &amp; notasi</h4><p>Skala evaluasi diri (Belum / Cukup / Mahir); rujukan Borgnakke &amp; Sonntag (2019).</p>
+  <h4>Rumus &amp; prosedur</h4><p>Langkah 1) centang tiap indikator, 2) tinjau ulang subbab terkait untuk setiap indikator yang masih belum mantap.</p>
+  <h4>Contoh &amp; latihan</h4><p>Contoh: bila indikator konversi K_p↔K_c masih ragu, ulangi Bab 5B dan 16B sebelum melanjutkan ke simulasi pembakaran. Latihan: evaluasi skor kesiapan pribadi Anda.</p>
+  <h4>Batas Cakupan</h4><p>Tidak menggantikan sertifikasi kompetensi profesi.</p>
+  <h4>Keterkaitan</h4><p>Melengkapi evaluasi mandiri Bab 17.</p>
+  <h4>Kesalahan umum</h4><p>Melompat ke perangkat lunak kesetimbangan kimia otomatis tanpa memahami konsep dasar di balik angkanya.</p>
   </details>
 
   <details>
-  <summary><h3>D. Salah tafsir yang lazim mengenai aplikasi pada pembakaran (disosiasi CO2/H2O di temperatur</h3></summary>
-
+  <summary><h3>D. Catatan Etika Penggunaan Perangkat Lunak dan Data</h3></summary>
+  <p><strong>Catatan:</strong> Subbab 18D mengulas catatan etika penggunaan perangkat lunak dan data dalam kerangka sintesis, peta rumus inti, dan arah bacaan lanjutan.</p>
   <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan aplikasi pada pembakaran (disosiasi CO2/H2O di temperatur secara tepat dalam rangkaian batas keabsahan uraian tentang aplikasi pada pembakaran (disosiasi CO2/H2O di temperatur. Tujuan ini terukur dari langkah tertulis yang lengkap pada soal setara mengenai aplikasi pada pembakaran (disosiasi CO2/H2O di temperatur — bukan dari jawaban akhir yang ditebak tanpa alasan.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok salah tafsir yang lazim mengenai aplikasi pada pembakaran (disosiasi CO2/H2O di temperatur dalam batas keabsahan uraian tentang aplikasi pada pembakaran (disosiasi CO2/H2O di temperatur</li>
-    <li>Kerangka: Hukum I: neraca energi masuk-keluar-ubah simpanan; dimensi hitung terkait: tabel uap membedakan cair jenuh, campuran, dan superheat</li>
-    <li>Fokus bahasan: besaran penentu hasil pada pokok ini</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Definisi kerja yang dipakai sejak subbab ini: aplikasi pada pembakaran (disosiasi CO2/H2O di temperatur dipahami mengikuti pakem kelompok Termodinamika Teknik — sistem, lingkungan, dan batas: tiga kata kunci analisis. Unsur istilah yang menyusunnya (aplikasi pada pembakaran (disosiasi CO2/H2O di temperatur) diurai lebih dulu, sebab kekeliruan pada batas keabsahan uraian tentang aplikasi pada pembakaran (disosiasi CO2/H2O di temperatur umumnya berawal dari istilah yang tertukar. Setiap lambang diperkenalkan bersama nama besaran dan satuannya, lalu dipertahankan maknanya sampai bab berakhir.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Prosedur pada aplikasi pada pembakaran (disosiasi CO2/H2O di temperatur bertumpu pada pakem kelompok ini: eksergi mengukur bagian energi yang dapat menjadi kerja. Setiap pemakaiannya ditulis sebagai urutan langkah yang dapat diperiksa ulang oleh pembaca lain.</p>
-  <ul>
-    <li>Tulis ulang soal aplikasi pada pembakaran (disosiasi CO2/H2O di temperatur dengan kalimat sendiri: apa datanya, apa yang dicari.</li>
-    <li>Periksa syarat berlakunya pakem pada data tersebut dan tuliskan alasan pemilihan kaidahnya di tepi pengerjaan.</li>
-    <li>Kerjakan substitusi tahap demi tahap tanpa melompat baris, jaga konsistensi satuan dan tanda pada setiap baris.</li>
-    <li>Tutup dengan uji balik: cocokkan hasil terhadap taksiran awal dan terhadap bunyi pertanyaan semula.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Satu contoh penuh membuka subbab ini: dari situasi batas keabsahan uraian tentang aplikasi pada pembakaran (disosiasi CO2/H2O di temperatur diambil kasus yang memuat aplikasi pada pembakaran (disosiasi CO2/H2O di temperatur, lalu aplikasi pada pembakaran (disosiasi CO2/H2O di temperatur dikerjakan mengikuti pakem Rankine rasio kerja balik jauh lebih baik dari Carnot uap sampai diperoleh hasil yang ditafsirkan maknanya dalam situasi tersebut.</p>
-  <ul>
-    <li>Latihan meniru: selesaikan kasus sejajar dengan mengganti data aplikasi pada pembakaran (disosiasi CO2/H2O di temperatur dari contoh, tanpa mengubah urutan langkahnya.</li>
-    <li>Latihan mengubah: susun ulang kasusnya sehingga aplikasi pada pembakaran (disosiasi CO2/H2O di temperatur harus dimulai dari besaran yang berbeda, dan jelaskan penyesuaian langkahnya.</li>
-    <li>Latihan menilai: bandingkan dua pengerjaan yang sama-sama sampai ke jawaban; tentukan mana yang alasannya sah dan tulis dasar penilaiannya.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Ruang lingkup subbab ini ialah pokok judulnya di dalam batas keabsahan uraian tentang aplikasi pada pembakaran (disosiasi CO2/H2O di temperatur. Ruang subbab sebelumnya ("Batas keabsahan dan kegagalan model aplikasi pada pembakaran (disosiasi CO2/H2O di temperatur") dan subbab berikutnya ("Sejarah singkat pemahaman tentang aplikasi pada pembakaran (disosiasi CO2/H2O di temperatur") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Batas keabsahan dan kegagalan model aplikasi pada pembakaran (disosiasi CO2/H2O di temperatur" sebagai bekal masuk; tanpa bekal itu, aplikasi pada pembakaran (disosiasi CO2/H2O di temperatur kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Sejarah singkat pemahaman tentang aplikasi pada pembakaran (disosiasi CO2/H2O di temperatur", yang memakai pokok ini sebagai langkah awal pengerjaannya. Dalam susunan cabang Konversi Energi dan Termofluida, subbab ini menempati simpul yang menghubungkan batas keabsahan uraian tentang aplikasi pada pembakaran (disosiasi CO2/H2O di temperatur dengan pakem proses isentropik adalah patokan ideal turbin dan kompresor; menguasainya membuat pakem-pakem tetangga dalam bab ini terbaca sebagai satu kesatuan.</p>
-
-  <h4>Kesalahan umum</h4>
-  <p>Pada aplikasi pada pembakaran (disosiasi CO2/H2O di temperatur, kekeliruan khas pembaca adalah tertukar antara aplikasi pada pembakaran (disosiasi CO2/H2O di temperatur dan pokok tetangga dalam bab yang sama, serta lalai menuliskan satuan atau tanda pada hasil antara. Karena itu subbab ini meletakkan dua pengerjaan berdampingan — yang keliru dan yang benar — dan meminta pembaca menemukan baris pertama yang menyimpang sebelum membaca perbaikannya.</p>
-
+  <h4>Tujuan</h4><p>Menekankan pentingnya validasi manual sederhana saat memakai solver kimia otomatis atau basis data daring.</p>
+  <h4>Poin bahasan</h4><p>Verifikasi selalu neraca atom, basis tekanan referensi (1 atm vs 1 bar), dan daftar spesies aktif; jangan memperlakukan perangkat lunak sebagai kotak hitam.</p>
+  <h4>Definisi &amp; notasi</h4><p>Prinsip rekayasa bertanggung jawab; rujukan Cengel et al. (2019).</p>
+  <h4>Rumus &amp; prosedur</h4><p>Langkah 1) uji perangkat lunak pada satu kasus sederhana yang sudah diketahui jawabannya (seperti CO2 2.000 K), 2) catat versi basis data termodinamika yang digunakan.</p>
+  <h4>Contoh &amp; latihan</h4><p>Contoh: melupakan spesies CO dan H2 dalam daftar output solver kesetimbangan pembakaran otomatis akan menghasilkan suhu nyala yang terlalu tinggi secara keliru. Latihan: tuliskan 2 cek wajib sebelum mempercayai output simulasi kimia.</p>
+  <h4>Batas Cakupan</h4><p>Tidak mengulas instalasi atau lisensi perangkat lunak komersial.</p>
+  <h4>Keterkaitan</h4><p>Menanamkan disiplin profesional insinyur.</p>
+  <h4>Kesalahan umum</h4><p>Menerima hasil simulasi komputer mentah tanpa memeriksa apakah Δn dan basis tekanan sudah sesuai.</p>
   </details>
 
   <details>
-  <summary><h3>E. Sejarah singkat pemahaman tentang aplikasi pada pembakaran (disosiasi CO2/H2O di temperatur</h3></summary>
-
+  <summary><h3>E. Rujukan Primer dan Daftar Bacaan Lanjutan</h3></summary>
+  <p><strong>Catatan:</strong> Subbab 18E mengulas rujukan primer dan daftar bacaan lanjutan dalam kerangka sintesis, peta rumus inti, dan arah bacaan lanjutan.</p>
   <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan aplikasi pada pembakaran (disosiasi CO2/H2O di temperatur secara tepat dalam rangkaian batas keabsahan uraian tentang aplikasi pada pembakaran (disosiasi CO2/H2O di temperatur. Tujuan ini terukur dari langkah tertulis yang lengkap pada soal setara mengenai aplikasi pada pembakaran (disosiasi CO2/H2O di temperatur — bukan dari jawaban akhir yang ditebak tanpa alasan.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok sejarah singkat pemahaman tentang aplikasi pada pembakaran (disosiasi CO2/H2O di temperatur dalam batas keabsahan uraian tentang aplikasi pada pembakaran (disosiasi CO2/H2O di temperatur</li>
-    <li>Kerangka: Rankine rasio kerja balik jauh lebih baik dari Carnot uap; dimensi hitung terkait: tabel uap membedakan cair jenuh, campuran, dan superheat</li>
-    <li>Fokus bahasan: penerapannya pada contoh dalam bab yang sama</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Pengertian pokok yang dikunci di subbab ini ialah aplikasi pada pembakaran (disosiasi CO2/H2O di temperatur, dibaca persis dalam pakem kelompok Termodinamika Teknik: sistem, lingkungan, dan batas: tiga kata kunci analisis. Pembaca dikenalkan pada kosakata pokoknya — aplikasi pada pembakaran (disosiasi CO2/H2O di temperatur — beserta notasi penulisannya sebelum masuk ke pengerjaan. Bila satu lambang muncul dalam dua konteks di batas keabsahan uraian tentang aplikasi pada pembakaran (disosiasi CO2/H2O di temperatur, perbedaannya ditandai secara eksplisit agar tidak terbawa keliru ke subbab berikutnya.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Rumus tumpuan subbab ini adalah pakem kelompok berikut: entropi generasi selalu &amp;gt;= 0 pada sistem terisolasi. Hubungan itu dipakai hanya setelah syarat pada data terpenuhi, bukan dihafal lepas dari konteks aplikasi pada pembakaran (disosiasi CO2/H2O di temperatur.</p>
-  <ul>
-    <li>Catat besaran yang diketahui dan yang ditanyakan pada aplikasi pada pembakaran (disosiasi CO2/H2O di temperatur, lengkap dengan satuan dan tandanya.</li>
-    <li>Tentukan kaidah dari pakem di atas yang syaratnya cocok dengan data; bila syaratnya tidak terpenuhi, kembali ke definisi pada label sebelumnya.</li>
-    <li>Ganti nilai ke dalam rumus selangkah demi selangkah — satu baris untuk satu operasi — supaya titik kekeliruan mudah dilacak.</li>
-    <li>Periksa hasil dengan taksiran kasar dan dengan memasukkannya kembali ke hubungan awal; hasil baru diterima bila kedua pemeriksaan itu lolos.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Contoh yang dikerjakan sampai tuntas memakai sebuah soal terstruktur tentang batas keabsahan uraian tentang aplikasi pada pembakaran (disosiasi CO2/H2O di temperatur yang memuat aplikasi pada pembakaran (disosiasi CO2/H2O di temperatur: diketahui dan ditanyakan ditulis lebih dulu, pakem Rankine rasio kerja balik jauh lebih baik dari Carnot uap diterapkan pada aplikasi pada pembakaran (disosiasi CO2/H2O di temperatur baris demi baris disertai alasan tiap langkah, dan hasil akhirnya ditafsirkan kembali ke bunyi soal — tidak berhenti pada angka.</p>
-  <ul>
-    <li>Soal tiruan: kerjakan kembali contoh dengan data pada aplikasi pada pembakaran (disosiasi CO2/H2O di temperatur diganti; selesaikan sebelum membuka pembahasan.</li>
-    <li>Soal ubahan: tukar besaran yang ditanyakan pada aplikasi pada pembakaran (disosiasi CO2/H2O di temperatur, lalu tunjukkan langkah mana yang berubah karenanya.</li>
-    <li>Soal penalaran: periksa pengerjaan teman yang disediakan di subbab ini, temukan baris pertamanya yang keliru, dan perbaiki dengan alasan tertulis.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Ruang lingkup subbab ini ialah pokok judulnya di dalam batas keabsahan uraian tentang aplikasi pada pembakaran (disosiasi CO2/H2O di temperatur. Ruang subbab sebelumnya ("Salah tafsir yang lazim mengenai aplikasi pada pembakaran (disosiasi CO2/H2O di temperatur") dan subbab berikutnya ("Teknik pengukuran yang terkait dengan aplikasi pada pembakaran (disosiasi CO2/H2O di temperatur") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Salah tafsir yang lazim mengenai aplikasi pada pembakaran (disosiasi CO2/H2O di temperatur" sebagai bekal masuk; tanpa bekal itu, aplikasi pada pembakaran (disosiasi CO2/H2O di temperatur kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Teknik pengukuran yang terkait dengan aplikasi pada pembakaran (disosiasi CO2/H2O di temperatur", yang memakai pokok ini sebagai langkah awal pengerjaannya. Pada peta cabang Konversi Energi dan Termofluida, pokok ini bertumpu pada pakem Hukum I: neraca energi masuk-keluar-ubah simpanan dan menjadi prasyarat membaca pakem lain dalam bab yang sama.</p>
-
-  </details>
-
-  <details>
-  <summary><h3>F. Teknik pengukuran yang terkait dengan aplikasi pada pembakaran (disosiasi CO2/H2O di temperatur</h3></summary>
-
-  <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan aplikasi pada pembakaran (disosiasi CO2/H2O di temperatur secara tepat dalam rangkaian batas keabsahan uraian tentang aplikasi pada pembakaran (disosiasi CO2/H2O di temperatur. Pada akhir subbab, pembaca sanggup membedakan aplikasi pada pembakaran (disosiasi CO2/H2O di temperatur dari pokok tetangga dalam bab yang sama dan memilih pendekatan yang tepat untuk masing-masing di dalam batas keabsahan uraian tentang aplikasi pada pembakaran (disosiasi CO2/H2O di temperatur.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok teknik pengukuran yang terkait dengan aplikasi pada pembakaran (disosiasi CO2/H2O di temperatur dalam batas keabsahan uraian tentang aplikasi pada pembakaran (disosiasi CO2/H2O di temperatur</li>
-    <li>Kerangka: Hukum I: neraca energi masuk-keluar-ubah simpanan; dimensi hitung terkait: Rankine rasio kerja balik jauh lebih baik dari Carnot uap</li>
-    <li>Fokus bahasan: penerapannya pada contoh dalam bab yang sama</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Definisi kerja yang dipakai sejak subbab ini: aplikasi pada pembakaran (disosiasi CO2/H2O di temperatur dipahami mengikuti pakem kelompok Termodinamika Teknik — sistem, lingkungan, dan batas: tiga kata kunci analisis. Unsur istilah yang menyusunnya (aplikasi pada pembakaran (disosiasi CO2/H2O di temperatur) diurai lebih dulu, sebab kekeliruan pada batas keabsahan uraian tentang aplikasi pada pembakaran (disosiasi CO2/H2O di temperatur umumnya berawal dari istilah yang tertukar. Setiap lambang diperkenalkan bersama nama besaran dan satuannya, lalu dipertahankan maknanya sampai bab berakhir.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Prosedur pada aplikasi pada pembakaran (disosiasi CO2/H2O di temperatur bertumpu pada pakem kelompok ini: Hukum I: neraca energi masuk-keluar-ubah simpanan. Setiap pemakaiannya ditulis sebagai urutan langkah yang dapat diperiksa ulang oleh pembaca lain.</p>
-  <ul>
-    <li>Tulis ulang soal aplikasi pada pembakaran (disosiasi CO2/H2O di temperatur dengan kalimat sendiri: apa datanya, apa yang dicari.</li>
-    <li>Periksa syarat berlakunya pakem pada data tersebut dan tuliskan alasan pemilihan kaidahnya di tepi pengerjaan.</li>
-    <li>Kerjakan substitusi tahap demi tahap tanpa melompat baris, jaga konsistensi satuan dan tanda pada setiap baris.</li>
-    <li>Tutup dengan uji balik: cocokkan hasil terhadap taksiran awal dan terhadap bunyi pertanyaan semula.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Satu contoh penuh membuka subbab ini: dari situasi batas keabsahan uraian tentang aplikasi pada pembakaran (disosiasi CO2/H2O di temperatur diambil kasus yang memuat aplikasi pada pembakaran (disosiasi CO2/H2O di temperatur, lalu aplikasi pada pembakaran (disosiasi CO2/H2O di temperatur dikerjakan mengikuti pakem eksergi mengukur bagian energi yang dapat menjadi kerja sampai diperoleh hasil yang ditafsirkan maknanya dalam situasi tersebut.</p>
-  <ul>
-    <li>Latihan meniru: selesaikan kasus sejajar dengan mengganti data aplikasi pada pembakaran (disosiasi CO2/H2O di temperatur dari contoh, tanpa mengubah urutan langkahnya.</li>
-    <li>Latihan mengubah: susun ulang kasusnya sehingga aplikasi pada pembakaran (disosiasi CO2/H2O di temperatur harus dimulai dari besaran yang berbeda, dan jelaskan penyesuaian langkahnya.</li>
-    <li>Latihan menilai: bandingkan dua pengerjaan yang sama-sama sampai ke jawaban; tentukan mana yang alasannya sah dan tulis dasar penilaiannya.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Di sini batas keabsahan uraian tentang aplikasi pada pembakaran (disosiasi CO2/H2O di temperatur dibatasi pada pokok judul subbab ini saja. Ruang subbab sebelumnya ("Sejarah singkat pemahaman tentang aplikasi pada pembakaran (disosiasi CO2/H2O di temperatur") dan subbab berikutnya ("Perbandingan dengan pendekatan lain dalam aplikasi pada pembakaran (disosiasi CO2/H2O di temperatur") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Sejarah singkat pemahaman tentang aplikasi pada pembakaran (disosiasi CO2/H2O di temperatur" sebagai bekal masuk; tanpa bekal itu, aplikasi pada pembakaran (disosiasi CO2/H2O di temperatur kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Perbandingan dengan pendekatan lain dalam aplikasi pada pembakaran (disosiasi CO2/H2O di temperatur", yang memakai pokok ini sebagai langkah awal pengerjaannya. Dalam susunan cabang Konversi Energi dan Termofluida, subbab ini menempati simpul yang menghubungkan batas keabsahan uraian tentang aplikasi pada pembakaran (disosiasi CO2/H2O di temperatur dengan pakem tabel uap membedakan cair jenuh, campuran, dan superheat; menguasainya membuat pakem-pakem tetangga dalam bab ini terbaca sebagai satu kesatuan.</p>
-
-  <h4>Kesalahan umum</h4>
-  <p>Pada aplikasi pada pembakaran (disosiasi CO2/H2O di temperatur, kekeliruan khas pembaca adalah tertukar antara aplikasi pada pembakaran (disosiasi CO2/H2O di temperatur dan pokok tetangga dalam bab yang sama, serta lalai menuliskan satuan atau tanda pada hasil antara. Karena itu subbab ini meletakkan dua pengerjaan berdampingan — yang keliru dan yang benar — dan meminta pembaca menemukan baris pertama yang menyimpang sebelum membaca perbaikannya.</p>
-
-  </details>
-
-  <details>
-  <summary><h3>G. Perbandingan dengan pendekatan lain dalam aplikasi pada pembakaran (disosiasi CO2/H2O di temperatur</h3></summary>
-
-  <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan aplikasi pada pembakaran (disosiasi CO2/H2O di temperatur secara tepat dalam rangkaian batas keabsahan uraian tentang aplikasi pada pembakaran (disosiasi CO2/H2O di temperatur. Pada akhir subbab, pembaca sanggup membedakan aplikasi pada pembakaran (disosiasi CO2/H2O di temperatur dari pokok tetangga dalam bab yang sama dan memilih pendekatan yang tepat untuk masing-masing di dalam batas keabsahan uraian tentang aplikasi pada pembakaran (disosiasi CO2/H2O di temperatur.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok perbandingan dengan pendekatan lain dalam aplikasi pada pembakaran (disosiasi CO2/H2O di temperatur dalam batas keabsahan uraian tentang aplikasi pada pembakaran (disosiasi CO2/H2O di temperatur</li>
-    <li>Kerangka: Hukum I: neraca energi masuk-keluar-ubah simpanan; kerangka kerja terkait: tabel uap membedakan cair jenuh, campuran, dan superheat</li>
-    <li>Fokus bahasan: cara memeriksa kebenaran hasil pada pokok ini</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Subbab ini membuka dengan menegaskan arti aplikasi pada pembakaran (disosiasi CO2/H2O di temperatur sebagaimana dirumuskan pakem kelompok Termodinamika Teknik: sistem, lingkungan, dan batas: tiga kata kunci analisis. Pembaca dikenalkan pada kosakata pokoknya — aplikasi pada pembakaran (disosiasi CO2/H2O di temperatur — beserta notasi penulisannya sebelum masuk ke pengerjaan. Bila satu lambang muncul dalam dua konteks di batas keabsahan uraian tentang aplikasi pada pembakaran (disosiasi CO2/H2O di temperatur, perbedaannya ditandai secara eksplisit agar tidak terbawa keliru ke subbab berikutnya.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Kaidah hitung yang mengatur aplikasi pada pembakaran (disosiasi CO2/H2O di temperatur diringkas oleh pakem kelompok berikut: eksergi mengukur bagian energi yang dapat menjadi kerja. Subbab ini menurunkan kaidah itu dari definisi, lalu memakainya dalam prosedur baku berikut.</p>
-  <ul>
-    <li>Berangkat dari definisi aplikasi pada pembakaran (disosiasi CO2/H2O di temperatur pada label sebelumnya, tuliskan hubungan yang menghubungkan besaran diketahui dengan yang ditanyakan.</li>
-    <li>Susun data ke bentuk yang diminta kaidah (samakan satuan, rapikan tanda, kelompokkan suku sejenis bila ada).</li>
-    <li>Jalankan prosedur baris demi baris; di setiap pergantian baris, sebutkan kaidah yang dipakai agar pengerjaan dapat diaudit.</li>
-    <li>Nilai hasil dengan dua cara: taksiran kewajaran dan pengerjaan balik dari jawaban menuju data awal.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Contoh terpandu pada subbab ini menuntaskan satu kasus aplikasi pada pembakaran (disosiasi CO2/H2O di temperatur dari awal sampai akhir: rumusan soal, penerapan pakem Hukum I: neraca energi masuk-keluar-ubah simpanan pada aplikasi pada pembakaran (disosiasi CO2/H2O di temperatur, sampai penafsiran hasil — setiap baris hitungan diberi keterangan kaidah yang sedang dipakai.</p>
-  <ul>
-    <li>Kerjakan soal dengan pola contoh tetapi data aplikasi pada pembakaran (disosiasi CO2/H2O di temperatur yang baru; kunci hanya memuat hasil akhir, jadi langkah harus ditulis lengkap.</li>
-    <li>Buat satu soal setara tentang aplikasi pada pembakaran (disosiasi CO2/H2O di temperatur dari konteks bab ini, tukarkan dengan pembaca lain, dan nilai pengerjaannya memakai daftar periksa subbab ini.</li>
-    <li>Tutup subbab dengan satu soal campuran yang memadukan subbab ini dengan subbab sebelumnya dalam bab yang sama.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Ruang lingkup subbab ini ialah pokok judulnya di dalam batas keabsahan uraian tentang aplikasi pada pembakaran (disosiasi CO2/H2O di temperatur. Ruang subbab sebelumnya ("Teknik pengukuran yang terkait dengan aplikasi pada pembakaran (disosiasi CO2/H2O di temperatur") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Teknik pengukuran yang terkait dengan aplikasi pada pembakaran (disosiasi CO2/H2O di temperatur" sebagai bekal masuk; tanpa bekal itu, aplikasi pada pembakaran (disosiasi CO2/H2O di temperatur kehilangan titik berangkatnya. Sebagai subbab penutup bab, pokok ini merangkum bekal batas keabsahan uraian tentang aplikasi pada pembakaran (disosiasi CO2/H2O di temperatur untuk dipakai pada bab berikutnya, "Studi kasus: pengaruh temperatur terhadap kesetimbangan (van 't Hoff pada sistem nyata". Kedudukan subbab ini pada cabang Konversi Energi dan Termofluida ditopang oleh pakem entropi generasi selalu &amp;gt;= 0 pada sistem terisolasi; dari simpul itulah jalur belajar diteruskan ke pokok lain yang memakai hasil aplikasi pada pembakaran (disosiasi CO2/H2O di temperatur sebagai bahan mentahnya.</p>
-
+  <h4>Tujuan</h4><p>Menyediakan bibliografi buku teks klasik ber-ISBN terverifikasi untuk pendalaman lanjutan.</p>
+  <h4>Poin bahasan</h4><p>Sumber utama: Çengel et al. (2019) edisi ke-9, Moran et al. (2018) edisi ke-9, dan Borgnakke &amp; Sonntag (2019) edisi ke-10.</p>
+  <h4>Definisi &amp; notasi</h4><p>Identitas penerbitan resmi terverifikasi; rujukan Cengel et al. (2019).</p>
+  <h4>Rumus &amp; prosedur</h4><p>Langkah 1) baca bab &#x27;Chemical and Phase Equilibrium&#x27; pada ketiga buku teks untuk ratusan soal tambahan, 2) rujuk tabel JANAF resmi NIST untuk data suhu ekstrem.</p>
+  <h4>Contoh &amp; latihan</h4><p>Contoh: Bab 16 pada Çengel et al. (2019) menyajikan pembahasan lengkap K_p, van &#x27;t Hoff, dan disosiasi pembakaran beserta lampiran tabel ln(K_p) yang konsisten. Latihan: bandingkan satu nilai K_p pembentukan CO2 antar dua buku teks tersebut.</p>
+  <h4>Batas Cakupan</h4><p>Tidak menyalin lampiran tabel berhak cipta.</p>
+  <h4>Keterkaitan</h4><p>Menutup seluruh rangkaian Blueprint Buku 71 dengan lengkap.</p>
+  <h4>Kesalahan umum</h4><p>Mengutip angka konstanta kesetimbangan dari laman tidak resmi tanpa mengetahui tahun, basis tekanan, maupun satuan logaritmanya.</p>
   </details>
 
 </details>
 
-<details>
-<summary><h2>Bab 19: Studi kasus: pengaruh temperatur terhadap kesetimbangan (van 't Hoff pada sistem nyata</h2></summary>
-
-<p><em>Konteks bab:</em> Bab ini berada dalam buku "Kesetimbangan dan Reaksi Kimia Pengantar" (Bidang Teknik Mesin, cabang Konversi Energi dan Termofluida, kelompok Termodinamika Teknik). Isi bab bergerak melalui pengertian pengaruh temperatur terhadap kesetimbangan (van 't Hoff dan kedudukannya dalam bab ini; Besaran penentu dan hubungan dasar pengaruh temperatur terhadap kesetimbangan (van 't Hoff; Batas keabsahan dan kegagalan model pengaruh temperatur terhadap kesetimbangan (van 't Hoff; Sejarah singkat pemahaman tentang pengaruh temperatur terhadap kesetimbangan (van 't Hoff. Uraian lengkapnya mengikuti Batas Cakupan buku yang tertulis pada awal berkas, dengan studi kasus: pengaruh temperatur terhadap kesetimbangan (van 't Hoff pada sistem nyata sebagai benang merah bahasannya.</p>
-
-  <details>
-  <summary><h3>A. Pengertian pengaruh temperatur terhadap kesetimbangan (van 't Hoff dan kedudukannya dalam bab ini</h3></summary>
-
-  <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan pengaruh temperatur terhadap kesetimbangan (van 't Hoff secara tepat dalam rangkaian studi kasus: pengaruh temperatur terhadap kesetimbangan (van 't Hoff pada sistem nyata. Tujuan ini terukur dari langkah tertulis yang lengkap pada soal setara mengenai pengaruh temperatur terhadap kesetimbangan (van 't Hoff — bukan dari jawaban akhir yang ditebak tanpa alasan.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok pengertian pengaruh temperatur terhadap kesetimbangan (van 't Hoff dalam studi kasus: pengaruh temperatur terhadap kesetimbangan (van 't Hoff pada sistem nyata</li>
-    <li>Pokok kedudukannya dalam bab ini pada subbab ini</li>
-    <li>Kerangka: tabel uap membedakan cair jenuh, campuran, dan superheat; kerangka kerja terkait: eksergi mengukur bagian energi yang dapat menjadi kerja</li>
-    <li>Fokus bahasan: cara memeriksa kebenaran hasil pada pokok ini</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Pengertian pokok yang dikunci di subbab ini ialah pengaruh temperatur terhadap kesetimbangan (van 't Hoff, dibaca persis dalam pakem kelompok Termodinamika Teknik: sistem, lingkungan, dan batas: tiga kata kunci analisis. Pembaca dikenalkan pada kosakata pokoknya — pengaruh temperatur terhadap kesetimbangan (van 't Hoff — beserta notasi penulisannya sebelum masuk ke pengerjaan. Bila satu lambang muncul dalam dua konteks di studi kasus: pengaruh temperatur terhadap kesetimbangan (van 't Hoff pada sistem nyata, perbedaannya ditandai secara eksplisit agar tidak terbawa keliru ke subbab berikutnya.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Rumus tumpuan subbab ini adalah pakem kelompok berikut: entropi generasi selalu &amp;gt;= 0 pada sistem terisolasi. Hubungan itu dipakai hanya setelah syarat pada data terpenuhi, bukan dihafal lepas dari konteks pengaruh temperatur terhadap kesetimbangan (van 't Hoff.</p>
-  <ul>
-    <li>Catat besaran yang diketahui dan yang ditanyakan pada pengaruh temperatur terhadap kesetimbangan (van 't Hoff, lengkap dengan satuan dan tandanya.</li>
-    <li>Tentukan kaidah dari pakem di atas yang syaratnya cocok dengan data; bila syaratnya tidak terpenuhi, kembali ke definisi pada label sebelumnya.</li>
-    <li>Ganti nilai ke dalam rumus selangkah demi selangkah — satu baris untuk satu operasi — supaya titik kekeliruan mudah dilacak.</li>
-    <li>Periksa hasil dengan taksiran kasar dan dengan memasukkannya kembali ke hubungan awal; hasil baru diterima bila kedua pemeriksaan itu lolos.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Contoh yang dikerjakan sampai tuntas memakai sebuah soal terstruktur tentang studi kasus: pengaruh temperatur terhadap kesetimbangan (van 't Hoff pada sistem nyata yang memuat pengaruh temperatur terhadap kesetimbangan (van 't Hoff: diketahui dan ditanyakan ditulis lebih dulu, pakem tabel uap membedakan cair jenuh, campuran, dan superheat diterapkan pada pengaruh temperatur terhadap kesetimbangan (van 't Hoff baris demi baris disertai alasan tiap langkah, dan hasil akhirnya ditafsirkan kembali ke bunyi soal — tidak berhenti pada angka.</p>
-  <ul>
-    <li>Soal tiruan: kerjakan kembali contoh dengan data pada pengaruh temperatur terhadap kesetimbangan (van 't Hoff diganti; selesaikan sebelum membuka pembahasan.</li>
-    <li>Soal ubahan: tukar besaran yang ditanyakan pada pengaruh temperatur terhadap kesetimbangan (van 't Hoff, lalu tunjukkan langkah mana yang berubah karenanya.</li>
-    <li>Soal penalaran: periksa pengerjaan teman yang disediakan di subbab ini, temukan baris pertamanya yang keliru, dan perbaiki dengan alasan tertulis.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Ruang lingkup subbab ini ialah pokok judulnya di dalam studi kasus: pengaruh temperatur terhadap kesetimbangan (van 't Hoff pada sistem nyata. Ruang subbab berikutnya ("Besaran penentu dan hubungan dasar pengaruh temperatur terhadap kesetimbangan (van 't Hoff") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Sebagai subbab pembuka, pengaruh temperatur terhadap kesetimbangan (van 't Hoff meletakkan bekal bagi seluruh rangkaian studi kasus: pengaruh temperatur terhadap kesetimbangan (van 't Hoff pada sistem nyata. Ke depan, hasilnya diteruskan ke "Besaran penentu dan hubungan dasar pengaruh temperatur terhadap kesetimbangan (van 't Hoff", yang memakai pokok ini sebagai langkah awal pengerjaannya. Pada peta cabang Konversi Energi dan Termofluida, pokok ini bertumpu pada pakem Rankine rasio kerja balik jauh lebih baik dari Carnot uap dan menjadi prasyarat membaca pakem lain dalam bab yang sama.</p>
-
-  </details>
-
-  <details>
-  <summary><h3>B. Besaran penentu dan hubungan dasar pengaruh temperatur terhadap kesetimbangan (van 't Hoff</h3></summary>
-
-  <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan pengaruh temperatur terhadap kesetimbangan (van 't Hoff secara tepat dalam rangkaian studi kasus: pengaruh temperatur terhadap kesetimbangan (van 't Hoff pada sistem nyata. Tujuan ini terukur dari langkah tertulis yang lengkap pada soal setara mengenai pengaruh temperatur terhadap kesetimbangan (van 't Hoff — bukan dari jawaban akhir yang ditebak tanpa alasan.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok besaran penentu dalam studi kasus: pengaruh temperatur terhadap kesetimbangan (van 't Hoff pada sistem nyata</li>
-    <li>Pokok hubungan dasar pengaruh temperatur terhadap kesetimbangan (van 't Hoff pada subbab ini</li>
-    <li>Kerangka: entropi generasi selalu &gt;= 0 pada sistem terisolasi; kerangka kerja terkait: Rankine rasio kerja balik jauh lebih baik dari Carnot uap</li>
-    <li>Fokus bahasan: batas penggunaannya di luar konteks bab ini</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Subbab ini membuka dengan menegaskan arti pengaruh temperatur terhadap kesetimbangan (van 't Hoff sebagaimana dirumuskan pakem kelompok Termodinamika Teknik: sistem, lingkungan, dan batas: tiga kata kunci analisis. Istilah penyusunnya — pengaruh temperatur terhadap kesetimbangan (van 't Hoff — didefinisikan satu per satu sebelum dipakai, dan istilah yang mirip tetapi berlainan makna ditegaskan batasnya terhadap pokok tetangga di dalam studi kasus: pengaruh temperatur terhadap kesetimbangan (van 't Hoff pada sistem nyata. Notasi serta singkatan ditulis lengkap saat pertama kali muncul (nama besaran, simbol, dan satuannya bila ada), kemudian dipakai secara konsisten sampai akhir bab; lambang yang sama tidak dibiarkan bergeser arti antar subbab.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Kaidah hitung yang mengatur pengaruh temperatur terhadap kesetimbangan (van 't Hoff diringkas oleh pakem kelompok berikut: entropi generasi selalu &amp;gt;= 0 pada sistem terisolasi. Subbab ini menurunkan kaidah itu dari definisi, lalu memakainya dalam prosedur baku berikut.</p>
-  <ul>
-    <li>Berangkat dari definisi pengaruh temperatur terhadap kesetimbangan (van 't Hoff pada label sebelumnya, tuliskan hubungan yang menghubungkan besaran diketahui dengan yang ditanyakan.</li>
-    <li>Susun data ke bentuk yang diminta kaidah (samakan satuan, rapikan tanda, kelompokkan suku sejenis bila ada).</li>
-    <li>Jalankan prosedur baris demi baris; di setiap pergantian baris, sebutkan kaidah yang dipakai agar pengerjaan dapat diaudit.</li>
-    <li>Nilai hasil dengan dua cara: taksiran kewajaran dan pengerjaan balik dari jawaban menuju data awal.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Contoh terpandu pada subbab ini menuntaskan satu kasus pengaruh temperatur terhadap kesetimbangan (van 't Hoff dari awal sampai akhir: rumusan soal, penerapan pakem proses isentropik adalah patokan ideal turbin dan kompresor pada pengaruh temperatur terhadap kesetimbangan (van 't Hoff, sampai penafsiran hasil — setiap baris hitungan diberi keterangan kaidah yang sedang dipakai.</p>
-  <ul>
-    <li>Kerjakan soal dengan pola contoh tetapi data pengaruh temperatur terhadap kesetimbangan (van 't Hoff yang baru; kunci hanya memuat hasil akhir, jadi langkah harus ditulis lengkap.</li>
-    <li>Buat satu soal setara tentang pengaruh temperatur terhadap kesetimbangan (van 't Hoff dari konteks bab ini, tukarkan dengan pembaca lain, dan nilai pengerjaannya memakai daftar periksa subbab ini.</li>
-    <li>Tutup subbab dengan satu soal campuran yang memadukan subbab ini dengan subbab sebelumnya dalam bab yang sama.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Ruang lingkup subbab ini ialah pokok judulnya di dalam studi kasus: pengaruh temperatur terhadap kesetimbangan (van 't Hoff pada sistem nyata. Ruang subbab sebelumnya ("Pengertian pengaruh temperatur terhadap kesetimbangan (van 't Hoff dan kedudukannya dalam bab ini") dan subbab berikutnya ("Batas keabsahan dan kegagalan model pengaruh temperatur terhadap kesetimbangan (van 't Hoff") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Pengertian pengaruh temperatur terhadap kesetimbangan (van 't Hoff dan kedudukannya dalam bab ini" sebagai bekal masuk; tanpa bekal itu, pengaruh temperatur terhadap kesetimbangan (van 't Hoff kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Batas keabsahan dan kegagalan model pengaruh temperatur terhadap kesetimbangan (van 't Hoff", yang memakai pokok ini sebagai langkah awal pengerjaannya. Kedudukan subbab ini pada cabang Konversi Energi dan Termofluida ditopang oleh pakem tabel uap membedakan cair jenuh, campuran, dan superheat; dari simpul itulah jalur belajar diteruskan ke pokok lain yang memakai hasil pengaruh temperatur terhadap kesetimbangan (van 't Hoff sebagai bahan mentahnya.</p>
-
-  <h4>Kesalahan umum</h4>
-  <p>Notasi pada pengaruh temperatur terhadap kesetimbangan (van 't Hoff rawan disalahbaca ketika lambang yang sama dipakai untuk dua makna berbeda saat konteksnya bergeser di dalam studi kasus: pengaruh temperatur terhadap kesetimbangan (van 't Hoff pada sistem nyata. Subbab ini menegaskan kembali arti tiap lambang saat pertama muncul, menekankan pakem entropi generasi selalu &amp;gt;= 0 pada sistem terisolasi, dan menutup dengan daftar kekeliruan tulis yang wajib dihindari pembaca.</p>
-
-  </details>
-
-  <details>
-  <summary><h3>C. Batas keabsahan dan kegagalan model pengaruh temperatur terhadap kesetimbangan (van 't Hoff</h3></summary>
-
-  <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan pengaruh temperatur terhadap kesetimbangan (van 't Hoff secara tepat dalam rangkaian studi kasus: pengaruh temperatur terhadap kesetimbangan (van 't Hoff pada sistem nyata. Tujuan ini terukur dari langkah tertulis yang lengkap pada soal setara mengenai pengaruh temperatur terhadap kesetimbangan (van 't Hoff — bukan dari jawaban akhir yang ditebak tanpa alasan.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok batas keabsahan dalam studi kasus: pengaruh temperatur terhadap kesetimbangan (van 't Hoff pada sistem nyata</li>
-    <li>Pokok kegagalan model pengaruh temperatur terhadap kesetimbangan (van 't Hoff pada subbab ini</li>
-    <li>Kerangka: Rankine rasio kerja balik jauh lebih baik dari Carnot uap; kerangka kerja terkait: eksergi mengukur bagian energi yang dapat menjadi kerja</li>
-    <li>Fokus bahasan: penerapannya pada contoh dalam bab yang sama</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Definisi kerja yang dipakai sejak subbab ini: pengaruh temperatur terhadap kesetimbangan (van 't Hoff dipahami mengikuti pakem kelompok Termodinamika Teknik — entropi generasi selalu &amp;gt;= 0 pada sistem terisolasi. Pembaca dikenalkan pada kosakata pokoknya — pengaruh temperatur terhadap kesetimbangan (van 't Hoff — beserta notasi penulisannya sebelum masuk ke pengerjaan. Bila satu lambang muncul dalam dua konteks di studi kasus: pengaruh temperatur terhadap kesetimbangan (van 't Hoff pada sistem nyata, perbedaannya ditandai secara eksplisit agar tidak terbawa keliru ke subbab berikutnya.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Prosedur pada pengaruh temperatur terhadap kesetimbangan (van 't Hoff bertumpu pada pakem kelompok ini: sistem, lingkungan, dan batas: tiga kata kunci analisis. Setiap pemakaiannya ditulis sebagai urutan langkah yang dapat diperiksa ulang oleh pembaca lain.</p>
-  <ul>
-    <li>Tulis ulang soal pengaruh temperatur terhadap kesetimbangan (van 't Hoff dengan kalimat sendiri: apa datanya, apa yang dicari.</li>
-    <li>Periksa syarat berlakunya pakem pada data tersebut dan tuliskan alasan pemilihan kaidahnya di tepi pengerjaan.</li>
-    <li>Kerjakan substitusi tahap demi tahap tanpa melompat baris, jaga konsistensi satuan dan tanda pada setiap baris.</li>
-    <li>Tutup dengan uji balik: cocokkan hasil terhadap taksiran awal dan terhadap bunyi pertanyaan semula.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Satu contoh penuh membuka subbab ini: dari situasi studi kasus: pengaruh temperatur terhadap kesetimbangan (van 't Hoff pada sistem nyata diambil kasus yang memuat pengaruh temperatur terhadap kesetimbangan (van 't Hoff, lalu pengaruh temperatur terhadap kesetimbangan (van 't Hoff dikerjakan mengikuti pakem proses isentropik adalah patokan ideal turbin dan kompresor sampai diperoleh hasil yang ditafsirkan maknanya dalam situasi tersebut.</p>
-  <ul>
-    <li>Latihan meniru: selesaikan kasus sejajar dengan mengganti data pengaruh temperatur terhadap kesetimbangan (van 't Hoff dari contoh, tanpa mengubah urutan langkahnya.</li>
-    <li>Latihan mengubah: susun ulang kasusnya sehingga pengaruh temperatur terhadap kesetimbangan (van 't Hoff harus dimulai dari besaran yang berbeda, dan jelaskan penyesuaian langkahnya.</li>
-    <li>Latihan menilai: bandingkan dua pengerjaan yang sama-sama sampai ke jawaban; tentukan mana yang alasannya sah dan tulis dasar penilaiannya.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Di sini studi kasus: pengaruh temperatur terhadap kesetimbangan (van 't Hoff pada sistem nyata dibatasi pada pokok judul subbab ini saja. Ruang subbab sebelumnya ("Besaran penentu dan hubungan dasar pengaruh temperatur terhadap kesetimbangan (van 't Hoff") dan subbab berikutnya ("Sejarah singkat pemahaman tentang pengaruh temperatur terhadap kesetimbangan (van 't Hoff") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Besaran penentu dan hubungan dasar pengaruh temperatur terhadap kesetimbangan (van 't Hoff" sebagai bekal masuk; tanpa bekal itu, pengaruh temperatur terhadap kesetimbangan (van 't Hoff kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Sejarah singkat pemahaman tentang pengaruh temperatur terhadap kesetimbangan (van 't Hoff", yang memakai pokok ini sebagai langkah awal pengerjaannya. Dalam susunan cabang Konversi Energi dan Termofluida, subbab ini menempati simpul yang menghubungkan studi kasus: pengaruh temperatur terhadap kesetimbangan (van 't Hoff pada sistem nyata dengan pakem eksergi mengukur bagian energi yang dapat menjadi kerja; menguasainya membuat pakem-pakem tetangga dalam bab ini terbaca sebagai satu kesatuan.</p>
-
-  </details>
-
-  <details>
-  <summary><h3>D. Sejarah singkat pemahaman tentang pengaruh temperatur terhadap kesetimbangan (van 't Hoff</h3></summary>
-
-  <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan pengaruh temperatur terhadap kesetimbangan (van 't Hoff secara tepat dalam rangkaian studi kasus: pengaruh temperatur terhadap kesetimbangan (van 't Hoff pada sistem nyata. Keberhasilan subbab ini tampak ketika pembaca mengerjakan ulang pokok pengaruh temperatur terhadap kesetimbangan (van 't Hoff tanpa membuka contoh dan mampu menyebutkan syarat yang membuat pengerjaannya sah.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok sejarah singkat pemahaman tentang pengaruh temperatur terhadap kesetimbangan (van 't Hoff dalam studi kasus: pengaruh temperatur terhadap kesetimbangan (van 't Hoff pada sistem nyata</li>
-    <li>Kerangka: entropi generasi selalu &gt;= 0 pada sistem terisolasi; kerangka kerja terkait: proses isentropik adalah patokan ideal turbin dan kompresor</li>
-    <li>Fokus bahasan: batas penggunaannya di luar konteks bab ini</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Pengertian pokok yang dikunci di subbab ini ialah pengaruh temperatur terhadap kesetimbangan (van 't Hoff, dibaca persis dalam pakem kelompok Termodinamika Teknik: sistem, lingkungan, dan batas: tiga kata kunci analisis. Pembaca dikenalkan pada kosakata pokoknya — pengaruh temperatur terhadap kesetimbangan (van 't Hoff — beserta notasi penulisannya sebelum masuk ke pengerjaan. Bila satu lambang muncul dalam dua konteks di studi kasus: pengaruh temperatur terhadap kesetimbangan (van 't Hoff pada sistem nyata, perbedaannya ditandai secara eksplisit agar tidak terbawa keliru ke subbab berikutnya.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Rumus tumpuan subbab ini adalah pakem kelompok berikut: entropi generasi selalu &amp;gt;= 0 pada sistem terisolasi. Hubungan itu dipakai hanya setelah syarat pada data terpenuhi, bukan dihafal lepas dari konteks pengaruh temperatur terhadap kesetimbangan (van 't Hoff.</p>
-  <ul>
-    <li>Catat besaran yang diketahui dan yang ditanyakan pada pengaruh temperatur terhadap kesetimbangan (van 't Hoff, lengkap dengan satuan dan tandanya.</li>
-    <li>Tentukan kaidah dari pakem di atas yang syaratnya cocok dengan data; bila syaratnya tidak terpenuhi, kembali ke definisi pada label sebelumnya.</li>
-    <li>Ganti nilai ke dalam rumus selangkah demi selangkah — satu baris untuk satu operasi — supaya titik kekeliruan mudah dilacak.</li>
-    <li>Periksa hasil dengan taksiran kasar dan dengan memasukkannya kembali ke hubungan awal; hasil baru diterima bila kedua pemeriksaan itu lolos.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Contoh yang dikerjakan sampai tuntas memakai sebuah soal terstruktur tentang studi kasus: pengaruh temperatur terhadap kesetimbangan (van 't Hoff pada sistem nyata yang memuat pengaruh temperatur terhadap kesetimbangan (van 't Hoff: diketahui dan ditanyakan ditulis lebih dulu, pakem tabel uap membedakan cair jenuh, campuran, dan superheat diterapkan pada pengaruh temperatur terhadap kesetimbangan (van 't Hoff baris demi baris disertai alasan tiap langkah, dan hasil akhirnya ditafsirkan kembali ke bunyi soal — tidak berhenti pada angka.</p>
-  <ul>
-    <li>Soal tiruan: kerjakan kembali contoh dengan data pada pengaruh temperatur terhadap kesetimbangan (van 't Hoff diganti; selesaikan sebelum membuka pembahasan.</li>
-    <li>Soal ubahan: tukar besaran yang ditanyakan pada pengaruh temperatur terhadap kesetimbangan (van 't Hoff, lalu tunjukkan langkah mana yang berubah karenanya.</li>
-    <li>Soal penalaran: periksa pengerjaan teman yang disediakan di subbab ini, temukan baris pertamanya yang keliru, dan perbaiki dengan alasan tertulis.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Subbab ini hanya membahas pokok pada judulnya dalam studi kasus: pengaruh temperatur terhadap kesetimbangan (van 't Hoff pada sistem nyata. Ruang subbab sebelumnya ("Batas keabsahan dan kegagalan model pengaruh temperatur terhadap kesetimbangan (van 't Hoff") dan subbab berikutnya ("Teknik pengukuran yang terkait dengan pengaruh temperatur terhadap kesetimbangan (van 't Hoff") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Batas keabsahan dan kegagalan model pengaruh temperatur terhadap kesetimbangan (van 't Hoff" sebagai bekal masuk; tanpa bekal itu, pengaruh temperatur terhadap kesetimbangan (van 't Hoff kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Teknik pengukuran yang terkait dengan pengaruh temperatur terhadap kesetimbangan (van 't Hoff", yang memakai pokok ini sebagai langkah awal pengerjaannya. Pada peta cabang Konversi Energi dan Termofluida, pokok ini bertumpu pada pakem Rankine rasio kerja balik jauh lebih baik dari Carnot uap dan menjadi prasyarat membaca pakem lain dalam bab yang sama.</p>
-
-  </details>
-
-  <details>
-  <summary><h3>E. Teknik pengukuran yang terkait dengan pengaruh temperatur terhadap kesetimbangan (van 't Hoff</h3></summary>
-
-  <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan pengaruh temperatur terhadap kesetimbangan (van 't Hoff secara tepat dalam rangkaian studi kasus: pengaruh temperatur terhadap kesetimbangan (van 't Hoff pada sistem nyata. Pada akhir subbab, pembaca sanggup membedakan pengaruh temperatur terhadap kesetimbangan (van 't Hoff dari pokok tetangga dalam bab yang sama dan memilih pendekatan yang tepat untuk masing-masing di dalam studi kasus: pengaruh temperatur terhadap kesetimbangan (van 't Hoff pada sistem nyata.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok teknik pengukuran yang terkait dengan pengaruh temperatur terhadap kesetimbangan (van 't Hoff dalam studi kasus: pengaruh temperatur terhadap kesetimbangan (van 't Hoff pada sistem nyata</li>
-    <li>Kerangka: tabel uap membedakan cair jenuh, campuran, dan superheat; kerangka kerja terkait: Hukum I: neraca energi masuk-keluar-ubah simpanan</li>
-    <li>Fokus bahasan: besaran penentu hasil pada pokok ini</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Subbab ini membuka dengan menegaskan arti pengaruh temperatur terhadap kesetimbangan (van 't Hoff sebagaimana dirumuskan pakem kelompok Termodinamika Teknik: entropi generasi selalu &amp;gt;= 0 pada sistem terisolasi. Istilah penyusunnya — pengaruh temperatur terhadap kesetimbangan (van 't Hoff — didefinisikan satu per satu sebelum dipakai, dan istilah yang mirip tetapi berlainan makna ditegaskan batasnya terhadap pokok tetangga di dalam studi kasus: pengaruh temperatur terhadap kesetimbangan (van 't Hoff pada sistem nyata. Notasi serta singkatan ditulis lengkap saat pertama kali muncul (nama besaran, simbol, dan satuannya bila ada), kemudian dipakai secara konsisten sampai akhir bab; lambang yang sama tidak dibiarkan bergeser arti antar subbab.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Kaidah hitung yang mengatur pengaruh temperatur terhadap kesetimbangan (van 't Hoff diringkas oleh pakem kelompok berikut: sistem, lingkungan, dan batas: tiga kata kunci analisis. Subbab ini menurunkan kaidah itu dari definisi, lalu memakainya dalam prosedur baku berikut.</p>
-  <ul>
-    <li>Berangkat dari definisi pengaruh temperatur terhadap kesetimbangan (van 't Hoff pada label sebelumnya, tuliskan hubungan yang menghubungkan besaran diketahui dengan yang ditanyakan.</li>
-    <li>Susun data ke bentuk yang diminta kaidah (samakan satuan, rapikan tanda, kelompokkan suku sejenis bila ada).</li>
-    <li>Jalankan prosedur baris demi baris; di setiap pergantian baris, sebutkan kaidah yang dipakai agar pengerjaan dapat diaudit.</li>
-    <li>Nilai hasil dengan dua cara: taksiran kewajaran dan pengerjaan balik dari jawaban menuju data awal.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Contoh terpandu pada subbab ini menuntaskan satu kasus pengaruh temperatur terhadap kesetimbangan (van 't Hoff dari awal sampai akhir: rumusan soal, penerapan pakem eksergi mengukur bagian energi yang dapat menjadi kerja pada pengaruh temperatur terhadap kesetimbangan (van 't Hoff, sampai penafsiran hasil — setiap baris hitungan diberi keterangan kaidah yang sedang dipakai.</p>
-  <ul>
-    <li>Kerjakan soal dengan pola contoh tetapi data pengaruh temperatur terhadap kesetimbangan (van 't Hoff yang baru; kunci hanya memuat hasil akhir, jadi langkah harus ditulis lengkap.</li>
-    <li>Buat satu soal setara tentang pengaruh temperatur terhadap kesetimbangan (van 't Hoff dari konteks bab ini, tukarkan dengan pembaca lain, dan nilai pengerjaannya memakai daftar periksa subbab ini.</li>
-    <li>Tutup subbab dengan satu soal campuran yang memadukan subbab ini dengan subbab sebelumnya dalam bab yang sama.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Di sini studi kasus: pengaruh temperatur terhadap kesetimbangan (van 't Hoff pada sistem nyata dibatasi pada pokok judul subbab ini saja. Ruang subbab sebelumnya ("Sejarah singkat pemahaman tentang pengaruh temperatur terhadap kesetimbangan (van 't Hoff") dan subbab berikutnya ("Perbandingan dengan pendekatan lain dalam pengaruh temperatur terhadap kesetimbangan (van 't Hoff") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Sejarah singkat pemahaman tentang pengaruh temperatur terhadap kesetimbangan (van 't Hoff" sebagai bekal masuk; tanpa bekal itu, pengaruh temperatur terhadap kesetimbangan (van 't Hoff kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Perbandingan dengan pendekatan lain dalam pengaruh temperatur terhadap kesetimbangan (van 't Hoff", yang memakai pokok ini sebagai langkah awal pengerjaannya. Kedudukan subbab ini pada cabang Konversi Energi dan Termofluida ditopang oleh pakem Hukum I: neraca energi masuk-keluar-ubah simpanan; dari simpul itulah jalur belajar diteruskan ke pokok lain yang memakai hasil pengaruh temperatur terhadap kesetimbangan (van 't Hoff sebagai bahan mentahnya.</p>
-
-  <h4>Kesalahan umum</h4>
-  <p>Notasi pada pengaruh temperatur terhadap kesetimbangan (van 't Hoff rawan disalahbaca ketika lambang yang sama dipakai untuk dua makna berbeda saat konteksnya bergeser di dalam studi kasus: pengaruh temperatur terhadap kesetimbangan (van 't Hoff pada sistem nyata. Subbab ini menegaskan kembali arti tiap lambang saat pertama muncul, menekankan pakem sistem, lingkungan, dan batas: tiga kata kunci analisis, dan menutup dengan daftar kekeliruan tulis yang wajib dihindari pembaca.</p>
-
-  </details>
-
-  <details>
-  <summary><h3>F. Perbandingan dengan pendekatan lain dalam pengaruh temperatur terhadap kesetimbangan (van 't Hoff</h3></summary>
-
-  <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan pengaruh temperatur terhadap kesetimbangan (van 't Hoff secara tepat dalam rangkaian studi kasus: pengaruh temperatur terhadap kesetimbangan (van 't Hoff pada sistem nyata. Tujuan ini terukur dari langkah tertulis yang lengkap pada soal setara mengenai pengaruh temperatur terhadap kesetimbangan (van 't Hoff — bukan dari jawaban akhir yang ditebak tanpa alasan.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok perbandingan dengan pendekatan lain dalam pengaruh temperatur terhadap kesetimbangan (van 't Hoff dalam studi kasus: pengaruh temperatur terhadap kesetimbangan (van 't Hoff pada sistem nyata</li>
-    <li>Kerangka: proses isentropik adalah patokan ideal turbin dan kompresor; kerangka kerja terkait: Hukum I: neraca energi masuk-keluar-ubah simpanan</li>
-    <li>Fokus bahasan: pengertian dan kedudukan pokok ini dalam babnya</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Definisi kerja yang dipakai sejak subbab ini: pengaruh temperatur terhadap kesetimbangan (van 't Hoff dipahami mengikuti pakem kelompok Termodinamika Teknik — entropi generasi selalu &amp;gt;= 0 pada sistem terisolasi. Pembaca dikenalkan pada kosakata pokoknya — pengaruh temperatur terhadap kesetimbangan (van 't Hoff — beserta notasi penulisannya sebelum masuk ke pengerjaan. Bila satu lambang muncul dalam dua konteks di studi kasus: pengaruh temperatur terhadap kesetimbangan (van 't Hoff pada sistem nyata, perbedaannya ditandai secara eksplisit agar tidak terbawa keliru ke subbab berikutnya.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Prosedur pada pengaruh temperatur terhadap kesetimbangan (van 't Hoff bertumpu pada pakem kelompok ini: sistem, lingkungan, dan batas: tiga kata kunci analisis. Setiap pemakaiannya ditulis sebagai urutan langkah yang dapat diperiksa ulang oleh pembaca lain.</p>
-  <ul>
-    <li>Tulis ulang soal pengaruh temperatur terhadap kesetimbangan (van 't Hoff dengan kalimat sendiri: apa datanya, apa yang dicari.</li>
-    <li>Periksa syarat berlakunya pakem pada data tersebut dan tuliskan alasan pemilihan kaidahnya di tepi pengerjaan.</li>
-    <li>Kerjakan substitusi tahap demi tahap tanpa melompat baris, jaga konsistensi satuan dan tanda pada setiap baris.</li>
-    <li>Tutup dengan uji balik: cocokkan hasil terhadap taksiran awal dan terhadap bunyi pertanyaan semula.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Satu contoh penuh membuka subbab ini: dari situasi studi kasus: pengaruh temperatur terhadap kesetimbangan (van 't Hoff pada sistem nyata diambil kasus yang memuat pengaruh temperatur terhadap kesetimbangan (van 't Hoff, lalu pengaruh temperatur terhadap kesetimbangan (van 't Hoff dikerjakan mengikuti pakem Hukum I: neraca energi masuk-keluar-ubah simpanan sampai diperoleh hasil yang ditafsirkan maknanya dalam situasi tersebut.</p>
-  <ul>
-    <li>Latihan meniru: selesaikan kasus sejajar dengan mengganti data pengaruh temperatur terhadap kesetimbangan (van 't Hoff dari contoh, tanpa mengubah urutan langkahnya.</li>
-    <li>Latihan mengubah: susun ulang kasusnya sehingga pengaruh temperatur terhadap kesetimbangan (van 't Hoff harus dimulai dari besaran yang berbeda, dan jelaskan penyesuaian langkahnya.</li>
-    <li>Latihan menilai: bandingkan dua pengerjaan yang sama-sama sampai ke jawaban; tentukan mana yang alasannya sah dan tulis dasar penilaiannya.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Subbab ini hanya membahas pokok pada judulnya dalam studi kasus: pengaruh temperatur terhadap kesetimbangan (van 't Hoff pada sistem nyata. Ruang subbab sebelumnya ("Teknik pengukuran yang terkait dengan pengaruh temperatur terhadap kesetimbangan (van 't Hoff") dan subbab berikutnya ("Sintesis sementara mengenai pengaruh temperatur terhadap kesetimbangan (van 't Hoff") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Teknik pengukuran yang terkait dengan pengaruh temperatur terhadap kesetimbangan (van 't Hoff" sebagai bekal masuk; tanpa bekal itu, pengaruh temperatur terhadap kesetimbangan (van 't Hoff kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Sintesis sementara mengenai pengaruh temperatur terhadap kesetimbangan (van 't Hoff", yang memakai pokok ini sebagai langkah awal pengerjaannya. Dalam susunan cabang Konversi Energi dan Termofluida, subbab ini menempati simpul yang menghubungkan studi kasus: pengaruh temperatur terhadap kesetimbangan (van 't Hoff pada sistem nyata dengan pakem proses isentropik adalah patokan ideal turbin dan kompresor; menguasainya membuat pakem-pakem tetangga dalam bab ini terbaca sebagai satu kesatuan.</p>
-
-  </details>
-
-  <details>
-  <summary><h3>G. Sintesis sementara mengenai pengaruh temperatur terhadap kesetimbangan (van 't Hoff</h3></summary>
-
-  <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan pengaruh temperatur terhadap kesetimbangan (van 't Hoff secara tepat dalam rangkaian studi kasus: pengaruh temperatur terhadap kesetimbangan (van 't Hoff pada sistem nyata. Pembaca dinyatakan tuntas bila sanggup memeriksa kewajaran hasil pengaruh temperatur terhadap kesetimbangan (van 't Hoff dan menunjukkan letak kekeliruan pada pengerjaan yang sengaja dibuat menyimpang.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok sintesis sementara mengenai pengaruh temperatur terhadap kesetimbangan (van 't Hoff dalam studi kasus: pengaruh temperatur terhadap kesetimbangan (van 't Hoff pada sistem nyata</li>
-    <li>Kerangka: eksergi mengukur bagian energi yang dapat menjadi kerja; kerangka kerja terkait: sistem, lingkungan, dan batas: tiga kata kunci analisis</li>
-    <li>Fokus bahasan: bagian pembentuknya beserta hubungan antarunsur</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Pengertian pokok yang dikunci di subbab ini ialah pengaruh temperatur terhadap kesetimbangan (van 't Hoff, dibaca persis dalam pakem kelompok Termodinamika Teknik: entropi generasi selalu &amp;gt;= 0 pada sistem terisolasi. Unsur istilah yang menyusunnya (pengaruh temperatur terhadap kesetimbangan (van 't Hoff) diurai lebih dulu, sebab kekeliruan pada studi kasus: pengaruh temperatur terhadap kesetimbangan (van 't Hoff pada sistem nyata umumnya berawal dari istilah yang tertukar. Setiap lambang diperkenalkan bersama nama besaran dan satuannya, lalu dipertahankan maknanya sampai bab berakhir.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Rumus tumpuan subbab ini adalah pakem kelompok berikut: sistem, lingkungan, dan batas: tiga kata kunci analisis. Hubungan itu dipakai hanya setelah syarat pada data terpenuhi, bukan dihafal lepas dari konteks pengaruh temperatur terhadap kesetimbangan (van 't Hoff.</p>
-  <ul>
-    <li>Catat besaran yang diketahui dan yang ditanyakan pada pengaruh temperatur terhadap kesetimbangan (van 't Hoff, lengkap dengan satuan dan tandanya.</li>
-    <li>Tentukan kaidah dari pakem di atas yang syaratnya cocok dengan data; bila syaratnya tidak terpenuhi, kembali ke definisi pada label sebelumnya.</li>
-    <li>Ganti nilai ke dalam rumus selangkah demi selangkah — satu baris untuk satu operasi — supaya titik kekeliruan mudah dilacak.</li>
-    <li>Periksa hasil dengan taksiran kasar dan dengan memasukkannya kembali ke hubungan awal; hasil baru diterima bila kedua pemeriksaan itu lolos.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Contoh yang dikerjakan sampai tuntas memakai sebuah soal terstruktur tentang studi kasus: pengaruh temperatur terhadap kesetimbangan (van 't Hoff pada sistem nyata yang memuat pengaruh temperatur terhadap kesetimbangan (van 't Hoff: diketahui dan ditanyakan ditulis lebih dulu, pakem proses isentropik adalah patokan ideal turbin dan kompresor diterapkan pada pengaruh temperatur terhadap kesetimbangan (van 't Hoff baris demi baris disertai alasan tiap langkah, dan hasil akhirnya ditafsirkan kembali ke bunyi soal — tidak berhenti pada angka.</p>
-  <ul>
-    <li>Soal tiruan: kerjakan kembali contoh dengan data pada pengaruh temperatur terhadap kesetimbangan (van 't Hoff diganti; selesaikan sebelum membuka pembahasan.</li>
-    <li>Soal ubahan: tukar besaran yang ditanyakan pada pengaruh temperatur terhadap kesetimbangan (van 't Hoff, lalu tunjukkan langkah mana yang berubah karenanya.</li>
-    <li>Soal penalaran: periksa pengerjaan teman yang disediakan di subbab ini, temukan baris pertamanya yang keliru, dan perbaiki dengan alasan tertulis.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Di sini studi kasus: pengaruh temperatur terhadap kesetimbangan (van 't Hoff pada sistem nyata dibatasi pada pokok judul subbab ini saja. Ruang subbab sebelumnya ("Perbandingan dengan pendekatan lain dalam pengaruh temperatur terhadap kesetimbangan (van 't Hoff") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Perbandingan dengan pendekatan lain dalam pengaruh temperatur terhadap kesetimbangan (van 't Hoff" sebagai bekal masuk; tanpa bekal itu, pengaruh temperatur terhadap kesetimbangan (van 't Hoff kehilangan titik berangkatnya. Sebagai subbab penutup bab, pokok ini merangkum bekal studi kasus: pengaruh temperatur terhadap kesetimbangan (van 't Hoff pada sistem nyata untuk dipakai pada bab berikutnya, "Mekanisme di balik pengaruh temperatur terhadap kesetimbangan (van 't Hoff". Pada peta cabang Konversi Energi dan Termofluida, pokok ini bertumpu pada pakem tabel uap membedakan cair jenuh, campuran, dan superheat dan menjadi prasyarat membaca pakem lain dalam bab yang sama.</p>
-
-  </details>
-
-</details>
-
-<details>
-<summary><h2>Bab 20: Mekanisme di balik pengaruh temperatur terhadap kesetimbangan (van 't Hoff</h2></summary>
-
-<p><em>Konteks bab:</em> Bab ini merupakan satu rangkaian bahasan dalam buku "Kesetimbangan dan Reaksi Kimia Pengantar" (Bidang Teknik Mesin, cabang Konversi Energi dan Termofluida, kelompok Termodinamika Teknik). Isi bab bergerak melalui besaran penentu dan hubungan dasar pengaruh temperatur terhadap kesetimbangan (van 't Hoff; Penerapan pengaruh temperatur terhadap kesetimbangan (van 't Hoff pada kasus nyata; Batas keabsahan dan kegagalan model pengaruh temperatur terhadap kesetimbangan (van 't Hoff; Teknik pengukuran yang terkait dengan pengaruh temperatur terhadap kesetimbangan (van 't Hoff. Uraian lengkapnya mengikuti Batas Cakupan buku yang tertulis pada awal berkas, dengan mekanisme di balik pengaruh temperatur terhadap kesetimbangan (van 't Hoff sebagai benang merah bahasannya.</p>
-
-  <details>
-  <summary><h3>A. Besaran penentu dan hubungan dasar pengaruh temperatur terhadap kesetimbangan (van 't Hoff</h3></summary>
-
-  <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan pengaruh temperatur terhadap kesetimbangan (van 't Hoff secara tepat dalam rangkaian mekanisme di balik pengaruh temperatur terhadap kesetimbangan (van 't Hoff. Pembaca dinyatakan tuntas bila sanggup memeriksa kewajaran hasil pengaruh temperatur terhadap kesetimbangan (van 't Hoff dan menunjukkan letak kekeliruan pada pengerjaan yang sengaja dibuat menyimpang.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok besaran penentu dalam mekanisme di balik pengaruh temperatur terhadap kesetimbangan (van 't Hoff</li>
-    <li>Pokok hubungan dasar pengaruh temperatur terhadap kesetimbangan (van 't Hoff pada subbab ini</li>
-    <li>Kerangka: proses isentropik adalah patokan ideal turbin dan kompresor; kerangka kerja terkait: Hukum I: neraca energi masuk-keluar-ubah simpanan</li>
-    <li>Fokus bahasan: pengertian dan kedudukan pokok ini dalam babnya</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Pengertian pokok yang dikunci di subbab ini ialah pengaruh temperatur terhadap kesetimbangan (van 't Hoff, dibaca persis dalam pakem kelompok Termodinamika Teknik: Rankine rasio kerja balik jauh lebih baik dari Carnot uap. Pembaca dikenalkan pada kosakata pokoknya — pengaruh temperatur terhadap kesetimbangan (van 't Hoff — beserta notasi penulisannya sebelum masuk ke pengerjaan. Bila satu lambang muncul dalam dua konteks di mekanisme di balik pengaruh temperatur terhadap kesetimbangan (van 't Hoff, perbedaannya ditandai secara eksplisit agar tidak terbawa keliru ke subbab berikutnya.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Rumus tumpuan subbab ini adalah pakem kelompok berikut: eksergi mengukur bagian energi yang dapat menjadi kerja. Hubungan itu dipakai hanya setelah syarat pada data terpenuhi, bukan dihafal lepas dari konteks pengaruh temperatur terhadap kesetimbangan (van 't Hoff.</p>
-  <ul>
-    <li>Catat besaran yang diketahui dan yang ditanyakan pada pengaruh temperatur terhadap kesetimbangan (van 't Hoff, lengkap dengan satuan dan tandanya.</li>
-    <li>Tentukan kaidah dari pakem di atas yang syaratnya cocok dengan data; bila syaratnya tidak terpenuhi, kembali ke definisi pada label sebelumnya.</li>
-    <li>Ganti nilai ke dalam rumus selangkah demi selangkah — satu baris untuk satu operasi — supaya titik kekeliruan mudah dilacak.</li>
-    <li>Periksa hasil dengan taksiran kasar dan dengan memasukkannya kembali ke hubungan awal; hasil baru diterima bila kedua pemeriksaan itu lolos.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Contoh yang dikerjakan sampai tuntas memakai sebuah soal terstruktur tentang mekanisme di balik pengaruh temperatur terhadap kesetimbangan (van 't Hoff yang memuat pengaruh temperatur terhadap kesetimbangan (van 't Hoff: diketahui dan ditanyakan ditulis lebih dulu, pakem tabel uap membedakan cair jenuh, campuran, dan superheat diterapkan pada pengaruh temperatur terhadap kesetimbangan (van 't Hoff baris demi baris disertai alasan tiap langkah, dan hasil akhirnya ditafsirkan kembali ke bunyi soal — tidak berhenti pada angka.</p>
-  <ul>
-    <li>Soal tiruan: kerjakan kembali contoh dengan data pada pengaruh temperatur terhadap kesetimbangan (van 't Hoff diganti; selesaikan sebelum membuka pembahasan.</li>
-    <li>Soal ubahan: tukar besaran yang ditanyakan pada pengaruh temperatur terhadap kesetimbangan (van 't Hoff, lalu tunjukkan langkah mana yang berubah karenanya.</li>
-    <li>Soal penalaran: periksa pengerjaan teman yang disediakan di subbab ini, temukan baris pertamanya yang keliru, dan perbaiki dengan alasan tertulis.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Di sini mekanisme di balik pengaruh temperatur terhadap kesetimbangan (van 't Hoff dibatasi pada pokok judul subbab ini saja. Ruang subbab berikutnya ("Penerapan pengaruh temperatur terhadap kesetimbangan (van 't Hoff pada kasus nyata") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Sebagai subbab pembuka, pengaruh temperatur terhadap kesetimbangan (van 't Hoff meletakkan bekal bagi seluruh rangkaian mekanisme di balik pengaruh temperatur terhadap kesetimbangan (van 't Hoff. Ke depan, hasilnya diteruskan ke "Penerapan pengaruh temperatur terhadap kesetimbangan (van 't Hoff pada kasus nyata", yang memakai pokok ini sebagai langkah awal pengerjaannya. Pada peta cabang Konversi Energi dan Termofluida, pokok ini bertumpu pada pakem sistem, lingkungan, dan batas: tiga kata kunci analisis dan menjadi prasyarat membaca pakem lain dalam bab yang sama.</p>
-
-  <h4>Kesalahan umum</h4>
-  <p>Kekeliruan yang paling sering muncul pada pengaruh temperatur terhadap kesetimbangan (van 't Hoff ialah melompat ke hitungan sebelum memeriksa syarat kaidah yang dipakai (eksergi mengukur bagian energi yang dapat menjadi kerja); hasilnya tampak rapi padahal tidak berlaku. Subbab ini menandai titik periksa syarat itu secara eksplisit dan menampilkan satu pengerjaan keliru yang lalu diperbaiki baris demi baris.</p>
-
-  </details>
-
-  <details>
-  <summary><h3>B. Penerapan pengaruh temperatur terhadap kesetimbangan (van 't Hoff pada kasus nyata</h3></summary>
-
-  <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan pengaruh temperatur terhadap kesetimbangan (van 't Hoff secara tepat dalam rangkaian mekanisme di balik pengaruh temperatur terhadap kesetimbangan (van 't Hoff. Pembaca dinyatakan tuntas bila sanggup memeriksa kewajaran hasil pengaruh temperatur terhadap kesetimbangan (van 't Hoff dan menunjukkan letak kekeliruan pada pengerjaan yang sengaja dibuat menyimpang.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok penerapan pengaruh temperatur terhadap kesetimbangan (van 't Hoff pada kasus nyata dalam mekanisme di balik pengaruh temperatur terhadap kesetimbangan (van 't Hoff</li>
-    <li>Kerangka: eksergi mengukur bagian energi yang dapat menjadi kerja; dimensi hitung terkait: proses isentropik adalah patokan ideal turbin dan kompresor</li>
-    <li>Fokus bahasan: pengertian dan kedudukan pokok ini dalam babnya</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Definisi kerja yang dipakai sejak subbab ini: pengaruh temperatur terhadap kesetimbangan (van 't Hoff dipahami mengikuti pakem kelompok Termodinamika Teknik — Rankine rasio kerja balik jauh lebih baik dari Carnot uap. Istilah penyusunnya — pengaruh temperatur terhadap kesetimbangan (van 't Hoff — didefinisikan satu per satu sebelum dipakai, dan istilah yang mirip tetapi berlainan makna ditegaskan batasnya terhadap pokok tetangga di dalam mekanisme di balik pengaruh temperatur terhadap kesetimbangan (van 't Hoff. Notasi serta singkatan ditulis lengkap saat pertama kali muncul (nama besaran, simbol, dan satuannya bila ada), kemudian dipakai secara konsisten sampai akhir bab; lambang yang sama tidak dibiarkan bergeser arti antar subbab.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Prosedur pada pengaruh temperatur terhadap kesetimbangan (van 't Hoff bertumpu pada pakem kelompok ini: Hukum I: neraca energi masuk-keluar-ubah simpanan. Setiap pemakaiannya ditulis sebagai urutan langkah yang dapat diperiksa ulang oleh pembaca lain.</p>
-  <ul>
-    <li>Tulis ulang soal pengaruh temperatur terhadap kesetimbangan (van 't Hoff dengan kalimat sendiri: apa datanya, apa yang dicari.</li>
-    <li>Periksa syarat berlakunya pakem pada data tersebut dan tuliskan alasan pemilihan kaidahnya di tepi pengerjaan.</li>
-    <li>Kerjakan substitusi tahap demi tahap tanpa melompat baris, jaga konsistensi satuan dan tanda pada setiap baris.</li>
-    <li>Tutup dengan uji balik: cocokkan hasil terhadap taksiran awal dan terhadap bunyi pertanyaan semula.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Satu contoh penuh membuka subbab ini: dari situasi mekanisme di balik pengaruh temperatur terhadap kesetimbangan (van 't Hoff diambil kasus yang memuat pengaruh temperatur terhadap kesetimbangan (van 't Hoff, lalu pengaruh temperatur terhadap kesetimbangan (van 't Hoff dikerjakan mengikuti pakem sistem, lingkungan, dan batas: tiga kata kunci analisis sampai diperoleh hasil yang ditafsirkan maknanya dalam situasi tersebut.</p>
-  <ul>
-    <li>Latihan meniru: selesaikan kasus sejajar dengan mengganti data pengaruh temperatur terhadap kesetimbangan (van 't Hoff dari contoh, tanpa mengubah urutan langkahnya.</li>
-    <li>Latihan mengubah: susun ulang kasusnya sehingga pengaruh temperatur terhadap kesetimbangan (van 't Hoff harus dimulai dari besaran yang berbeda, dan jelaskan penyesuaian langkahnya.</li>
-    <li>Latihan menilai: bandingkan dua pengerjaan yang sama-sama sampai ke jawaban; tentukan mana yang alasannya sah dan tulis dasar penilaiannya.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Di sini mekanisme di balik pengaruh temperatur terhadap kesetimbangan (van 't Hoff dibatasi pada pokok judul subbab ini saja. Ruang subbab sebelumnya ("Besaran penentu dan hubungan dasar pengaruh temperatur terhadap kesetimbangan (van 't Hoff") dan subbab berikutnya ("Batas keabsahan dan kegagalan model pengaruh temperatur terhadap kesetimbangan (van 't Hoff") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Besaran penentu dan hubungan dasar pengaruh temperatur terhadap kesetimbangan (van 't Hoff" sebagai bekal masuk; tanpa bekal itu, pengaruh temperatur terhadap kesetimbangan (van 't Hoff kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Batas keabsahan dan kegagalan model pengaruh temperatur terhadap kesetimbangan (van 't Hoff", yang memakai pokok ini sebagai langkah awal pengerjaannya. Dalam susunan cabang Konversi Energi dan Termofluida, subbab ini menempati simpul yang menghubungkan mekanisme di balik pengaruh temperatur terhadap kesetimbangan (van 't Hoff dengan pakem tabel uap membedakan cair jenuh, campuran, dan superheat; menguasainya membuat pakem-pakem tetangga dalam bab ini terbaca sebagai satu kesatuan.</p>
-
-  <h4>Kesalahan umum</h4>
-  <p>Pada pengaruh temperatur terhadap kesetimbangan (van 't Hoff, kekeliruan khas pembaca adalah tertukar antara pengaruh temperatur terhadap kesetimbangan (van 't Hoff dan pokok tetangga dalam bab yang sama, serta lalai menuliskan satuan atau tanda pada hasil antara. Karena itu subbab ini meletakkan dua pengerjaan berdampingan — yang keliru dan yang benar — dan meminta pembaca menemukan baris pertama yang menyimpang sebelum membaca perbaikannya.</p>
-
-  </details>
-
-  <details>
-  <summary><h3>C. Batas keabsahan dan kegagalan model pengaruh temperatur terhadap kesetimbangan (van 't Hoff</h3></summary>
-
-  <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan pengaruh temperatur terhadap kesetimbangan (van 't Hoff secara tepat dalam rangkaian mekanisme di balik pengaruh temperatur terhadap kesetimbangan (van 't Hoff. Pada akhir subbab, pembaca sanggup membedakan pengaruh temperatur terhadap kesetimbangan (van 't Hoff dari pokok tetangga dalam bab yang sama dan memilih pendekatan yang tepat untuk masing-masing di dalam mekanisme di balik pengaruh temperatur terhadap kesetimbangan (van 't Hoff.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok batas keabsahan dalam mekanisme di balik pengaruh temperatur terhadap kesetimbangan (van 't Hoff</li>
-    <li>Pokok kegagalan model pengaruh temperatur terhadap kesetimbangan (van 't Hoff pada subbab ini</li>
-    <li>Kerangka: proses isentropik adalah patokan ideal turbin dan kompresor; dimensi hitung terkait: Hukum I: neraca energi masuk-keluar-ubah simpanan</li>
-    <li>Fokus bahasan: cara memeriksa kebenaran hasil pada pokok ini</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Pengertian pokok yang dikunci di subbab ini ialah pengaruh temperatur terhadap kesetimbangan (van 't Hoff, dibaca persis dalam pakem kelompok Termodinamika Teknik: Rankine rasio kerja balik jauh lebih baik dari Carnot uap. Istilah penyusunnya — pengaruh temperatur terhadap kesetimbangan (van 't Hoff — didefinisikan satu per satu sebelum dipakai, dan istilah yang mirip tetapi berlainan makna ditegaskan batasnya terhadap pokok tetangga di dalam mekanisme di balik pengaruh temperatur terhadap kesetimbangan (van 't Hoff. Notasi serta singkatan ditulis lengkap saat pertama kali muncul (nama besaran, simbol, dan satuannya bila ada), kemudian dipakai secara konsisten sampai akhir bab; lambang yang sama tidak dibiarkan bergeser arti antar subbab.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Rumus tumpuan subbab ini adalah pakem kelompok berikut: proses isentropik adalah patokan ideal turbin dan kompresor. Hubungan itu dipakai hanya setelah syarat pada data terpenuhi, bukan dihafal lepas dari konteks pengaruh temperatur terhadap kesetimbangan (van 't Hoff.</p>
-  <ul>
-    <li>Catat besaran yang diketahui dan yang ditanyakan pada pengaruh temperatur terhadap kesetimbangan (van 't Hoff, lengkap dengan satuan dan tandanya.</li>
-    <li>Tentukan kaidah dari pakem di atas yang syaratnya cocok dengan data; bila syaratnya tidak terpenuhi, kembali ke definisi pada label sebelumnya.</li>
-    <li>Ganti nilai ke dalam rumus selangkah demi selangkah — satu baris untuk satu operasi — supaya titik kekeliruan mudah dilacak.</li>
-    <li>Periksa hasil dengan taksiran kasar dan dengan memasukkannya kembali ke hubungan awal; hasil baru diterima bila kedua pemeriksaan itu lolos.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Contoh yang dikerjakan sampai tuntas memakai sebuah soal terstruktur tentang mekanisme di balik pengaruh temperatur terhadap kesetimbangan (van 't Hoff yang memuat pengaruh temperatur terhadap kesetimbangan (van 't Hoff: diketahui dan ditanyakan ditulis lebih dulu, pakem eksergi mengukur bagian energi yang dapat menjadi kerja diterapkan pada pengaruh temperatur terhadap kesetimbangan (van 't Hoff baris demi baris disertai alasan tiap langkah, dan hasil akhirnya ditafsirkan kembali ke bunyi soal — tidak berhenti pada angka.</p>
-  <ul>
-    <li>Soal tiruan: kerjakan kembali contoh dengan data pada pengaruh temperatur terhadap kesetimbangan (van 't Hoff diganti; selesaikan sebelum membuka pembahasan.</li>
-    <li>Soal ubahan: tukar besaran yang ditanyakan pada pengaruh temperatur terhadap kesetimbangan (van 't Hoff, lalu tunjukkan langkah mana yang berubah karenanya.</li>
-    <li>Soal penalaran: periksa pengerjaan teman yang disediakan di subbab ini, temukan baris pertamanya yang keliru, dan perbaiki dengan alasan tertulis.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Di sini mekanisme di balik pengaruh temperatur terhadap kesetimbangan (van 't Hoff dibatasi pada pokok judul subbab ini saja. Ruang subbab sebelumnya ("Penerapan pengaruh temperatur terhadap kesetimbangan (van 't Hoff pada kasus nyata") dan subbab berikutnya ("Teknik pengukuran yang terkait dengan pengaruh temperatur terhadap kesetimbangan (van 't Hoff") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Penerapan pengaruh temperatur terhadap kesetimbangan (van 't Hoff pada kasus nyata" sebagai bekal masuk; tanpa bekal itu, pengaruh temperatur terhadap kesetimbangan (van 't Hoff kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Teknik pengukuran yang terkait dengan pengaruh temperatur terhadap kesetimbangan (van 't Hoff", yang memakai pokok ini sebagai langkah awal pengerjaannya. Pada peta cabang Konversi Energi dan Termofluida, pokok ini bertumpu pada pakem Hukum I: neraca energi masuk-keluar-ubah simpanan dan menjadi prasyarat membaca pakem lain dalam bab yang sama.</p>
-
-  </details>
-
-  <details>
-  <summary><h3>D. Teknik pengukuran yang terkait dengan pengaruh temperatur terhadap kesetimbangan (van 't Hoff</h3></summary>
-
-  <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan pengaruh temperatur terhadap kesetimbangan (van 't Hoff secara tepat dalam rangkaian mekanisme di balik pengaruh temperatur terhadap kesetimbangan (van 't Hoff. Keberhasilan subbab ini tampak ketika pembaca mengerjakan ulang pokok pengaruh temperatur terhadap kesetimbangan (van 't Hoff tanpa membuka contoh dan mampu menyebutkan syarat yang membuat pengerjaannya sah.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok teknik pengukuran yang terkait dengan pengaruh temperatur terhadap kesetimbangan (van 't Hoff dalam mekanisme di balik pengaruh temperatur terhadap kesetimbangan (van 't Hoff</li>
-    <li>Kerangka: tabel uap membedakan cair jenuh, campuran, dan superheat; dimensi hitung terkait: proses isentropik adalah patokan ideal turbin dan kompresor</li>
-    <li>Fokus bahasan: butir yang diteruskan dari pokok ini ke subbab berikutnya</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Definisi kerja yang dipakai sejak subbab ini: pengaruh temperatur terhadap kesetimbangan (van 't Hoff dipahami mengikuti pakem kelompok Termodinamika Teknik — Rankine rasio kerja balik jauh lebih baik dari Carnot uap. Pembaca dikenalkan pada kosakata pokoknya — pengaruh temperatur terhadap kesetimbangan (van 't Hoff — beserta notasi penulisannya sebelum masuk ke pengerjaan. Bila satu lambang muncul dalam dua konteks di mekanisme di balik pengaruh temperatur terhadap kesetimbangan (van 't Hoff, perbedaannya ditandai secara eksplisit agar tidak terbawa keliru ke subbab berikutnya.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Prosedur pada pengaruh temperatur terhadap kesetimbangan (van 't Hoff bertumpu pada pakem kelompok ini: tabel uap membedakan cair jenuh, campuran, dan superheat. Setiap pemakaiannya ditulis sebagai urutan langkah yang dapat diperiksa ulang oleh pembaca lain.</p>
-  <ul>
-    <li>Tulis ulang soal pengaruh temperatur terhadap kesetimbangan (van 't Hoff dengan kalimat sendiri: apa datanya, apa yang dicari.</li>
-    <li>Periksa syarat berlakunya pakem pada data tersebut dan tuliskan alasan pemilihan kaidahnya di tepi pengerjaan.</li>
-    <li>Kerjakan substitusi tahap demi tahap tanpa melompat baris, jaga konsistensi satuan dan tanda pada setiap baris.</li>
-    <li>Tutup dengan uji balik: cocokkan hasil terhadap taksiran awal dan terhadap bunyi pertanyaan semula.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Satu contoh penuh membuka subbab ini: dari situasi mekanisme di balik pengaruh temperatur terhadap kesetimbangan (van 't Hoff diambil kasus yang memuat pengaruh temperatur terhadap kesetimbangan (van 't Hoff, lalu pengaruh temperatur terhadap kesetimbangan (van 't Hoff dikerjakan mengikuti pakem Hukum I: neraca energi masuk-keluar-ubah simpanan sampai diperoleh hasil yang ditafsirkan maknanya dalam situasi tersebut.</p>
-  <ul>
-    <li>Latihan meniru: selesaikan kasus sejajar dengan mengganti data pengaruh temperatur terhadap kesetimbangan (van 't Hoff dari contoh, tanpa mengubah urutan langkahnya.</li>
-    <li>Latihan mengubah: susun ulang kasusnya sehingga pengaruh temperatur terhadap kesetimbangan (van 't Hoff harus dimulai dari besaran yang berbeda, dan jelaskan penyesuaian langkahnya.</li>
-    <li>Latihan menilai: bandingkan dua pengerjaan yang sama-sama sampai ke jawaban; tentukan mana yang alasannya sah dan tulis dasar penilaiannya.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Ruang lingkup subbab ini ialah pokok judulnya di dalam mekanisme di balik pengaruh temperatur terhadap kesetimbangan (van 't Hoff. Ruang subbab sebelumnya ("Batas keabsahan dan kegagalan model pengaruh temperatur terhadap kesetimbangan (van 't Hoff") dan subbab berikutnya ("Perbandingan dengan pendekatan lain dalam pengaruh temperatur terhadap kesetimbangan (van 't Hoff") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Batas keabsahan dan kegagalan model pengaruh temperatur terhadap kesetimbangan (van 't Hoff" sebagai bekal masuk; tanpa bekal itu, pengaruh temperatur terhadap kesetimbangan (van 't Hoff kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Perbandingan dengan pendekatan lain dalam pengaruh temperatur terhadap kesetimbangan (van 't Hoff", yang memakai pokok ini sebagai langkah awal pengerjaannya. Dalam susunan cabang Konversi Energi dan Termofluida, subbab ini menempati simpul yang menghubungkan mekanisme di balik pengaruh temperatur terhadap kesetimbangan (van 't Hoff dengan pakem sistem, lingkungan, dan batas: tiga kata kunci analisis; menguasainya membuat pakem-pakem tetangga dalam bab ini terbaca sebagai satu kesatuan.</p>
-
-  <h4>Kesalahan umum</h4>
-  <p>Pada pengaruh temperatur terhadap kesetimbangan (van 't Hoff, kekeliruan khas pembaca adalah tertukar antara pengaruh temperatur terhadap kesetimbangan (van 't Hoff dan pokok tetangga dalam bab yang sama, serta lalai menuliskan satuan atau tanda pada hasil antara. Karena itu subbab ini meletakkan dua pengerjaan berdampingan — yang keliru dan yang benar — dan meminta pembaca menemukan baris pertama yang menyimpang sebelum membaca perbaikannya.</p>
-
-  </details>
-
-  <details>
-  <summary><h3>E. Perbandingan dengan pendekatan lain dalam pengaruh temperatur terhadap kesetimbangan (van 't Hoff</h3></summary>
-
-  <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan pengaruh temperatur terhadap kesetimbangan (van 't Hoff secara tepat dalam rangkaian mekanisme di balik pengaruh temperatur terhadap kesetimbangan (van 't Hoff. Tujuan ini terukur dari langkah tertulis yang lengkap pada soal setara mengenai pengaruh temperatur terhadap kesetimbangan (van 't Hoff — bukan dari jawaban akhir yang ditebak tanpa alasan.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok perbandingan dengan pendekatan lain dalam pengaruh temperatur terhadap kesetimbangan (van 't Hoff dalam mekanisme di balik pengaruh temperatur terhadap kesetimbangan (van 't Hoff</li>
-    <li>Kerangka: sistem, lingkungan, dan batas: tiga kata kunci analisis; dimensi hitung terkait: proses isentropik adalah patokan ideal turbin dan kompresor</li>
-    <li>Fokus bahasan: kesalahan tafsir yang paling sering muncul pada pokok ini</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Pengertian pokok yang dikunci di subbab ini ialah pengaruh temperatur terhadap kesetimbangan (van 't Hoff, dibaca persis dalam pakem kelompok Termodinamika Teknik: Rankine rasio kerja balik jauh lebih baik dari Carnot uap. Istilah penyusunnya — pengaruh temperatur terhadap kesetimbangan (van 't Hoff — didefinisikan satu per satu sebelum dipakai, dan istilah yang mirip tetapi berlainan makna ditegaskan batasnya terhadap pokok tetangga di dalam mekanisme di balik pengaruh temperatur terhadap kesetimbangan (van 't Hoff. Notasi serta singkatan ditulis lengkap saat pertama kali muncul (nama besaran, simbol, dan satuannya bila ada), kemudian dipakai secara konsisten sampai akhir bab; lambang yang sama tidak dibiarkan bergeser arti antar subbab.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Rumus tumpuan subbab ini adalah pakem kelompok berikut: tabel uap membedakan cair jenuh, campuran, dan superheat. Hubungan itu dipakai hanya setelah syarat pada data terpenuhi, bukan dihafal lepas dari konteks pengaruh temperatur terhadap kesetimbangan (van 't Hoff.</p>
-  <ul>
-    <li>Catat besaran yang diketahui dan yang ditanyakan pada pengaruh temperatur terhadap kesetimbangan (van 't Hoff, lengkap dengan satuan dan tandanya.</li>
-    <li>Tentukan kaidah dari pakem di atas yang syaratnya cocok dengan data; bila syaratnya tidak terpenuhi, kembali ke definisi pada label sebelumnya.</li>
-    <li>Ganti nilai ke dalam rumus selangkah demi selangkah — satu baris untuk satu operasi — supaya titik kekeliruan mudah dilacak.</li>
-    <li>Periksa hasil dengan taksiran kasar dan dengan memasukkannya kembali ke hubungan awal; hasil baru diterima bila kedua pemeriksaan itu lolos.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Contoh yang dikerjakan sampai tuntas memakai sebuah soal terstruktur tentang mekanisme di balik pengaruh temperatur terhadap kesetimbangan (van 't Hoff yang memuat pengaruh temperatur terhadap kesetimbangan (van 't Hoff: diketahui dan ditanyakan ditulis lebih dulu, pakem sistem, lingkungan, dan batas: tiga kata kunci analisis diterapkan pada pengaruh temperatur terhadap kesetimbangan (van 't Hoff baris demi baris disertai alasan tiap langkah, dan hasil akhirnya ditafsirkan kembali ke bunyi soal — tidak berhenti pada angka.</p>
-  <ul>
-    <li>Soal tiruan: kerjakan kembali contoh dengan data pada pengaruh temperatur terhadap kesetimbangan (van 't Hoff diganti; selesaikan sebelum membuka pembahasan.</li>
-    <li>Soal ubahan: tukar besaran yang ditanyakan pada pengaruh temperatur terhadap kesetimbangan (van 't Hoff, lalu tunjukkan langkah mana yang berubah karenanya.</li>
-    <li>Soal penalaran: periksa pengerjaan teman yang disediakan di subbab ini, temukan baris pertamanya yang keliru, dan perbaiki dengan alasan tertulis.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Subbab ini hanya membahas pokok pada judulnya dalam mekanisme di balik pengaruh temperatur terhadap kesetimbangan (van 't Hoff. Ruang subbab sebelumnya ("Teknik pengukuran yang terkait dengan pengaruh temperatur terhadap kesetimbangan (van 't Hoff") dan subbab berikutnya ("Sintesis sementara mengenai pengaruh temperatur terhadap kesetimbangan (van 't Hoff") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Teknik pengukuran yang terkait dengan pengaruh temperatur terhadap kesetimbangan (van 't Hoff" sebagai bekal masuk; tanpa bekal itu, pengaruh temperatur terhadap kesetimbangan (van 't Hoff kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Sintesis sementara mengenai pengaruh temperatur terhadap kesetimbangan (van 't Hoff", yang memakai pokok ini sebagai langkah awal pengerjaannya. Pada peta cabang Konversi Energi dan Termofluida, pokok ini bertumpu pada pakem Hukum I: neraca energi masuk-keluar-ubah simpanan dan menjadi prasyarat membaca pakem lain dalam bab yang sama.</p>
-
-  </details>
-
-  <details>
-  <summary><h3>F. Sintesis sementara mengenai pengaruh temperatur terhadap kesetimbangan (van 't Hoff</h3></summary>
-
-  <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan pengaruh temperatur terhadap kesetimbangan (van 't Hoff secara tepat dalam rangkaian mekanisme di balik pengaruh temperatur terhadap kesetimbangan (van 't Hoff. Keberhasilan subbab ini tampak ketika pembaca mengerjakan ulang pokok pengaruh temperatur terhadap kesetimbangan (van 't Hoff tanpa membuka contoh dan mampu menyebutkan syarat yang membuat pengerjaannya sah.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok sintesis sementara mengenai pengaruh temperatur terhadap kesetimbangan (van 't Hoff dalam mekanisme di balik pengaruh temperatur terhadap kesetimbangan (van 't Hoff</li>
-    <li>Kerangka: Hukum I: neraca energi masuk-keluar-ubah simpanan; kerangka kerja terkait: eksergi mengukur bagian energi yang dapat menjadi kerja</li>
-    <li>Fokus bahasan: kesalahan tafsir yang paling sering muncul pada pokok ini</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Definisi kerja yang dipakai sejak subbab ini: pengaruh temperatur terhadap kesetimbangan (van 't Hoff dipahami mengikuti pakem kelompok Termodinamika Teknik — Rankine rasio kerja balik jauh lebih baik dari Carnot uap. Pembaca dikenalkan pada kosakata pokoknya — pengaruh temperatur terhadap kesetimbangan (van 't Hoff — beserta notasi penulisannya sebelum masuk ke pengerjaan. Bila satu lambang muncul dalam dua konteks di mekanisme di balik pengaruh temperatur terhadap kesetimbangan (van 't Hoff, perbedaannya ditandai secara eksplisit agar tidak terbawa keliru ke subbab berikutnya.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Prosedur pada pengaruh temperatur terhadap kesetimbangan (van 't Hoff bertumpu pada pakem kelompok ini: proses isentropik adalah patokan ideal turbin dan kompresor. Setiap pemakaiannya ditulis sebagai urutan langkah yang dapat diperiksa ulang oleh pembaca lain.</p>
-  <ul>
-    <li>Tulis ulang soal pengaruh temperatur terhadap kesetimbangan (van 't Hoff dengan kalimat sendiri: apa datanya, apa yang dicari.</li>
-    <li>Periksa syarat berlakunya pakem pada data tersebut dan tuliskan alasan pemilihan kaidahnya di tepi pengerjaan.</li>
-    <li>Kerjakan substitusi tahap demi tahap tanpa melompat baris, jaga konsistensi satuan dan tanda pada setiap baris.</li>
-    <li>Tutup dengan uji balik: cocokkan hasil terhadap taksiran awal dan terhadap bunyi pertanyaan semula.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Satu contoh penuh membuka subbab ini: dari situasi mekanisme di balik pengaruh temperatur terhadap kesetimbangan (van 't Hoff diambil kasus yang memuat pengaruh temperatur terhadap kesetimbangan (van 't Hoff, lalu pengaruh temperatur terhadap kesetimbangan (van 't Hoff dikerjakan mengikuti pakem entropi generasi selalu &amp;gt;= 0 pada sistem terisolasi sampai diperoleh hasil yang ditafsirkan maknanya dalam situasi tersebut.</p>
-  <ul>
-    <li>Latihan meniru: selesaikan kasus sejajar dengan mengganti data pengaruh temperatur terhadap kesetimbangan (van 't Hoff dari contoh, tanpa mengubah urutan langkahnya.</li>
-    <li>Latihan mengubah: susun ulang kasusnya sehingga pengaruh temperatur terhadap kesetimbangan (van 't Hoff harus dimulai dari besaran yang berbeda, dan jelaskan penyesuaian langkahnya.</li>
-    <li>Latihan menilai: bandingkan dua pengerjaan yang sama-sama sampai ke jawaban; tentukan mana yang alasannya sah dan tulis dasar penilaiannya.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Di sini mekanisme di balik pengaruh temperatur terhadap kesetimbangan (van 't Hoff dibatasi pada pokok judul subbab ini saja. Ruang subbab sebelumnya ("Perbandingan dengan pendekatan lain dalam pengaruh temperatur terhadap kesetimbangan (van 't Hoff") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Perbandingan dengan pendekatan lain dalam pengaruh temperatur terhadap kesetimbangan (van 't Hoff" sebagai bekal masuk; tanpa bekal itu, pengaruh temperatur terhadap kesetimbangan (van 't Hoff kehilangan titik berangkatnya. Sebagai subbab penutup bab, pokok ini merangkum bekal mekanisme di balik pengaruh temperatur terhadap kesetimbangan (van 't Hoff untuk dipakai pada bab berikutnya, "Keterkaitan termokimia dan neraca entalpi pembakaran ada di Buku 69 dengan bahasan lain di buku ini". Dalam susunan cabang Konversi Energi dan Termofluida, subbab ini menempati simpul yang menghubungkan mekanisme di balik pengaruh temperatur terhadap kesetimbangan (van 't Hoff dengan pakem eksergi mengukur bagian energi yang dapat menjadi kerja; menguasainya membuat pakem-pakem tetangga dalam bab ini terbaca sebagai satu kesatuan.</p>
-
-  </details>
-
-</details>
-
-<details>
-<summary><h2>Bab 21: Keterkaitan termokimia dan neraca entalpi pembakaran ada di Buku 69 dengan bahasan lain di buku ini</h2></summary>
-
-<p><em>Konteks bab:</em> Bab ini berada dalam buku "Kesetimbangan dan Reaksi Kimia Pengantar" (Bidang Teknik Mesin, cabang Konversi Energi dan Termofluida, kelompok Termodinamika Teknik). Isi bab bergerak melalui pengertian termokimia dan neraca entalpi pembakaran ada di Buku 69 dan kedudukannya dalam bab ini; Mekanisme termokimia dan neraca entalpi pembakaran ada di Buku 69 langkah demi langkah; Bukti, data, dan contoh pendukung termokimia dan neraca entalpi pembakaran ada di Buku 69; Penerapan termokimia dan neraca entalpi pembakaran ada di Buku 69 pada kasus nyata. Uraian lengkapnya mengikuti Batas Cakupan buku yang tertulis pada awal berkas, dengan keterkaitan termokimia dan neraca entalpi pembakaran ada di Buku 69 dengan bahasan lain di buku ini sebagai benang merah bahasannya.</p>
-
-  <details>
-  <summary><h3>A. Pengertian termokimia dan neraca entalpi pembakaran ada di Buku 69 dan kedudukannya dalam bab ini</h3></summary>
-
-  <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan termokimia dan neraca entalpi pembakaran ada di Buku 69 secara tepat dalam rangkaian keterkaitan termokimia dan neraca entalpi pembakaran ada di Buku 69 dengan bahasan lain di buku ini. Pada akhir subbab, pembaca sanggup membedakan termokimia dari neraca entalpi pembakaran ada di Buku 69 dan memilih pendekatan yang tepat untuk masing-masing di dalam keterkaitan termokimia dan neraca entalpi pembakaran ada di Buku 69 dengan bahasan lain di buku ini.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok pengertian termokimia dalam keterkaitan termokimia dan neraca entalpi pembakaran ada di Buku 69 dengan bahasan lain di buku ini</li>
-    <li>Pokok neraca entalpi pembakaran ada di Buku 69 pada subbab ini</li>
-    <li>Pokok kedudukannya dalam bab ini pada subbab ini</li>
-    <li>Kerangka: proses isentropik adalah patokan ideal turbin dan kompresor; dimensi hitung terkait: sistem, lingkungan, dan batas: tiga kata kunci analisis</li>
-    <li>Fokus bahasan: cara memeriksa kebenaran hasil pada pokok ini</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Subbab ini membuka dengan menegaskan arti termokimia dan neraca entalpi pembakaran ada di Buku 69 sebagaimana dirumuskan pakem kelompok Termodinamika Teknik: Hukum I: neraca energi masuk-keluar-ubah simpanan. Unsur istilah yang menyusunnya (termokimia; neraca entalpi pembakaran ada di Buku 69) diurai lebih dulu, sebab kekeliruan pada keterkaitan termokimia dan neraca entalpi pembakaran ada di Buku 69 dengan bahasan lain di buku ini umumnya berawal dari istilah yang tertukar. Setiap lambang diperkenalkan bersama nama besaran dan satuannya, lalu dipertahankan maknanya sampai bab berakhir.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Kaidah hitung yang mengatur termokimia dan neraca entalpi pembakaran ada di Buku 69 diringkas oleh pakem kelompok berikut: sistem, lingkungan, dan batas: tiga kata kunci analisis. Subbab ini menurunkan kaidah itu dari definisi, lalu memakainya dalam prosedur baku berikut.</p>
-  <ul>
-    <li>Berangkat dari definisi termokimia dan neraca entalpi pembakaran ada di Buku 69 pada label sebelumnya, tuliskan hubungan yang menghubungkan besaran diketahui dengan yang ditanyakan.</li>
-    <li>Susun data ke bentuk yang diminta kaidah (samakan satuan, rapikan tanda, kelompokkan suku sejenis bila ada).</li>
-    <li>Jalankan prosedur baris demi baris; di setiap pergantian baris, sebutkan kaidah yang dipakai agar pengerjaan dapat diaudit.</li>
-    <li>Nilai hasil dengan dua cara: taksiran kewajaran dan pengerjaan balik dari jawaban menuju data awal.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Contoh terpandu pada subbab ini menuntaskan satu kasus termokimia dari awal sampai akhir: rumusan soal, penerapan pakem proses isentropik adalah patokan ideal turbin dan kompresor pada termokimia dan neraca entalpi pembakaran ada di Buku 69, sampai penafsiran hasil — setiap baris hitungan diberi keterangan kaidah yang sedang dipakai.</p>
-  <ul>
-    <li>Kerjakan soal dengan pola contoh tetapi data termokimia yang baru; kunci hanya memuat hasil akhir, jadi langkah harus ditulis lengkap.</li>
-    <li>Buat satu soal setara tentang termokimia dan neraca entalpi pembakaran ada di Buku 69 dari konteks bab ini, tukarkan dengan pembaca lain, dan nilai pengerjaannya memakai daftar periksa subbab ini.</li>
-    <li>Tutup subbab dengan satu soal campuran yang memadukan subbab ini dengan subbab sebelumnya dalam bab yang sama.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Di sini keterkaitan termokimia dan neraca entalpi pembakaran ada di Buku 69 dengan bahasan lain di buku ini dibatasi pada pokok judul subbab ini saja. Ruang subbab berikutnya ("Mekanisme termokimia dan neraca entalpi pembakaran ada di Buku 69 langkah demi langkah") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Sebagai subbab pembuka, termokimia dan neraca entalpi pembakaran ada di Buku 69 meletakkan bekal bagi seluruh rangkaian keterkaitan termokimia dan neraca entalpi pembakaran ada di Buku 69 dengan bahasan lain di buku ini. Ke depan, hasilnya diteruskan ke "Mekanisme termokimia dan neraca entalpi pembakaran ada di Buku 69 langkah demi langkah", yang memakai pokok ini sebagai langkah awal pengerjaannya. Kedudukan subbab ini pada cabang Konversi Energi dan Termofluida ditopang oleh pakem tabel uap membedakan cair jenuh, campuran, dan superheat; dari simpul itulah jalur belajar diteruskan ke pokok lain yang memakai hasil termokimia dan neraca entalpi pembakaran ada di Buku 69 sebagai bahan mentahnya.</p>
-
-  </details>
-
-  <details>
-  <summary><h3>B. Mekanisme termokimia dan neraca entalpi pembakaran ada di Buku 69 langkah demi langkah</h3></summary>
-
-  <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan termokimia dan neraca entalpi pembakaran ada di Buku 69 secara tepat dalam rangkaian keterkaitan termokimia dan neraca entalpi pembakaran ada di Buku 69 dengan bahasan lain di buku ini. Tujuan ini terukur dari langkah tertulis yang lengkap pada soal setara mengenai termokimia — bukan dari jawaban akhir yang ditebak tanpa alasan.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok mekanisme termokimia dalam keterkaitan termokimia dan neraca entalpi pembakaran ada di Buku 69 dengan bahasan lain di buku ini</li>
-    <li>Pokok neraca entalpi pembakaran ada di Buku 69 langkah demi langkah pada subbab ini</li>
-    <li>Kerangka: proses isentropik adalah patokan ideal turbin dan kompresor; kerangka kerja terkait: eksergi mengukur bagian energi yang dapat menjadi kerja</li>
-    <li>Fokus bahasan: batas penggunaannya di luar konteks bab ini</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Subbab ini membuka dengan menegaskan arti termokimia dan neraca entalpi pembakaran ada di Buku 69 sebagaimana dirumuskan pakem kelompok Termodinamika Teknik: Hukum I: neraca energi masuk-keluar-ubah simpanan. Unsur istilah yang menyusunnya (termokimia; neraca entalpi pembakaran ada di Buku 69) diurai lebih dulu, sebab kekeliruan pada keterkaitan termokimia dan neraca entalpi pembakaran ada di Buku 69 dengan bahasan lain di buku ini umumnya berawal dari istilah yang tertukar. Setiap lambang diperkenalkan bersama nama besaran dan satuannya, lalu dipertahankan maknanya sampai bab berakhir.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Kaidah hitung yang mengatur termokimia dan neraca entalpi pembakaran ada di Buku 69 diringkas oleh pakem kelompok berikut: sistem, lingkungan, dan batas: tiga kata kunci analisis. Subbab ini menurunkan kaidah itu dari definisi, lalu memakainya dalam prosedur baku berikut.</p>
-  <ul>
-    <li>Berangkat dari definisi termokimia dan neraca entalpi pembakaran ada di Buku 69 pada label sebelumnya, tuliskan hubungan yang menghubungkan besaran diketahui dengan yang ditanyakan.</li>
-    <li>Susun data ke bentuk yang diminta kaidah (samakan satuan, rapikan tanda, kelompokkan suku sejenis bila ada).</li>
-    <li>Jalankan prosedur baris demi baris; di setiap pergantian baris, sebutkan kaidah yang dipakai agar pengerjaan dapat diaudit.</li>
-    <li>Nilai hasil dengan dua cara: taksiran kewajaran dan pengerjaan balik dari jawaban menuju data awal.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Contoh terpandu pada subbab ini menuntaskan satu kasus termokimia dari awal sampai akhir: rumusan soal, penerapan pakem Rankine rasio kerja balik jauh lebih baik dari Carnot uap pada termokimia dan neraca entalpi pembakaran ada di Buku 69, sampai penafsiran hasil — setiap baris hitungan diberi keterangan kaidah yang sedang dipakai.</p>
-  <ul>
-    <li>Kerjakan soal dengan pola contoh tetapi data termokimia yang baru; kunci hanya memuat hasil akhir, jadi langkah harus ditulis lengkap.</li>
-    <li>Buat satu soal setara tentang termokimia dan neraca entalpi pembakaran ada di Buku 69 dari konteks bab ini, tukarkan dengan pembaca lain, dan nilai pengerjaannya memakai daftar periksa subbab ini.</li>
-    <li>Tutup subbab dengan satu soal campuran yang memadukan subbab ini dengan subbab sebelumnya dalam bab yang sama.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Subbab ini hanya membahas pokok pada judulnya dalam keterkaitan termokimia dan neraca entalpi pembakaran ada di Buku 69 dengan bahasan lain di buku ini. Ruang subbab sebelumnya ("Pengertian termokimia dan neraca entalpi pembakaran ada di Buku 69 dan kedudukannya dalam bab ini") dan subbab berikutnya ("Bukti, data, dan contoh pendukung termokimia dan neraca entalpi pembakaran ada di Buku 69") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Pengertian termokimia dan neraca entalpi pembakaran ada di Buku 69 dan kedudukannya dalam bab ini" sebagai bekal masuk; tanpa bekal itu, termokimia dan neraca entalpi pembakaran ada di Buku 69 kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Bukti, data, dan contoh pendukung termokimia dan neraca entalpi pembakaran ada di Buku 69", yang memakai pokok ini sebagai langkah awal pengerjaannya. Kedudukan subbab ini pada cabang Konversi Energi dan Termofluida ditopang oleh pakem tabel uap membedakan cair jenuh, campuran, dan superheat; dari simpul itulah jalur belajar diteruskan ke pokok lain yang memakai hasil termokimia dan neraca entalpi pembakaran ada di Buku 69 sebagai bahan mentahnya.</p>
-
-  <h4>Kesalahan umum</h4>
-  <p>Notasi pada termokimia dan neraca entalpi pembakaran ada di Buku 69 rawan disalahbaca ketika lambang yang sama dipakai untuk dua makna berbeda saat konteksnya bergeser di dalam keterkaitan termokimia dan neraca entalpi pembakaran ada di Buku 69 dengan bahasan lain di buku ini. Subbab ini menegaskan kembali arti tiap lambang saat pertama muncul, menekankan pakem sistem, lingkungan, dan batas: tiga kata kunci analisis, dan menutup dengan daftar kekeliruan tulis yang wajib dihindari pembaca.</p>
-
-  </details>
-
-  <details>
-  <summary><h3>C. Bukti, data, dan contoh pendukung termokimia dan neraca entalpi pembakaran ada di Buku 69</h3></summary>
-
-  <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan termokimia dan neraca entalpi pembakaran ada di Buku 69 secara tepat dalam rangkaian keterkaitan termokimia dan neraca entalpi pembakaran ada di Buku 69 dengan bahasan lain di buku ini. Tujuan ini terukur dari langkah tertulis yang lengkap pada soal setara mengenai termokimia — bukan dari jawaban akhir yang ditebak tanpa alasan.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok bukti dalam keterkaitan termokimia dan neraca entalpi pembakaran ada di Buku 69 dengan bahasan lain di buku ini</li>
-    <li>Pokok data pada subbab ini</li>
-    <li>Pokok dan contoh pendukung termokimia pada subbab ini</li>
-    <li>Kerangka: eksergi mengukur bagian energi yang dapat menjadi kerja; kerangka kerja terkait: Rankine rasio kerja balik jauh lebih baik dari Carnot uap</li>
-    <li>Fokus bahasan: besaran penentu hasil pada pokok ini</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Subbab ini membuka dengan menegaskan arti termokimia dan neraca entalpi pembakaran ada di Buku 69 sebagaimana dirumuskan pakem kelompok Termodinamika Teknik: Hukum I: neraca energi masuk-keluar-ubah simpanan. Istilah penyusunnya — termokimia; neraca entalpi pembakaran ada di Buku 69 — didefinisikan satu per satu sebelum dipakai, dan istilah yang mirip tetapi berlainan makna ditegaskan batasnya terhadap pokok tetangga di dalam keterkaitan termokimia dan neraca entalpi pembakaran ada di Buku 69 dengan bahasan lain di buku ini. Notasi serta singkatan ditulis lengkap saat pertama kali muncul (nama besaran, simbol, dan satuannya bila ada), kemudian dipakai secara konsisten sampai akhir bab; lambang yang sama tidak dibiarkan bergeser arti antar subbab.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Kaidah hitung yang mengatur termokimia dan neraca entalpi pembakaran ada di Buku 69 diringkas oleh pakem kelompok berikut: proses isentropik adalah patokan ideal turbin dan kompresor. Subbab ini menurunkan kaidah itu dari definisi, lalu memakainya dalam prosedur baku berikut.</p>
-  <ul>
-    <li>Berangkat dari definisi termokimia dan neraca entalpi pembakaran ada di Buku 69 pada label sebelumnya, tuliskan hubungan yang menghubungkan besaran diketahui dengan yang ditanyakan.</li>
-    <li>Susun data ke bentuk yang diminta kaidah (samakan satuan, rapikan tanda, kelompokkan suku sejenis bila ada).</li>
-    <li>Jalankan prosedur baris demi baris; di setiap pergantian baris, sebutkan kaidah yang dipakai agar pengerjaan dapat diaudit.</li>
-    <li>Nilai hasil dengan dua cara: taksiran kewajaran dan pengerjaan balik dari jawaban menuju data awal.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Contoh terpandu pada subbab ini menuntaskan satu kasus termokimia dari awal sampai akhir: rumusan soal, penerapan pakem Rankine rasio kerja balik jauh lebih baik dari Carnot uap pada termokimia dan neraca entalpi pembakaran ada di Buku 69, sampai penafsiran hasil — setiap baris hitungan diberi keterangan kaidah yang sedang dipakai.</p>
-  <ul>
-    <li>Kerjakan soal dengan pola contoh tetapi data termokimia yang baru; kunci hanya memuat hasil akhir, jadi langkah harus ditulis lengkap.</li>
-    <li>Buat satu soal setara tentang termokimia dan neraca entalpi pembakaran ada di Buku 69 dari konteks bab ini, tukarkan dengan pembaca lain, dan nilai pengerjaannya memakai daftar periksa subbab ini.</li>
-    <li>Tutup subbab dengan satu soal campuran yang memadukan subbab ini dengan subbab sebelumnya dalam bab yang sama.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Ruang lingkup subbab ini ialah pokok judulnya di dalam keterkaitan termokimia dan neraca entalpi pembakaran ada di Buku 69 dengan bahasan lain di buku ini. Ruang subbab sebelumnya ("Mekanisme termokimia dan neraca entalpi pembakaran ada di Buku 69 langkah demi langkah") dan subbab berikutnya ("Penerapan termokimia dan neraca entalpi pembakaran ada di Buku 69 pada kasus nyata") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Mekanisme termokimia dan neraca entalpi pembakaran ada di Buku 69 langkah demi langkah" sebagai bekal masuk; tanpa bekal itu, termokimia dan neraca entalpi pembakaran ada di Buku 69 kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Penerapan termokimia dan neraca entalpi pembakaran ada di Buku 69 pada kasus nyata", yang memakai pokok ini sebagai langkah awal pengerjaannya. Kedudukan subbab ini pada cabang Konversi Energi dan Termofluida ditopang oleh pakem tabel uap membedakan cair jenuh, campuran, dan superheat; dari simpul itulah jalur belajar diteruskan ke pokok lain yang memakai hasil termokimia dan neraca entalpi pembakaran ada di Buku 69 sebagai bahan mentahnya.</p>
-
-  </details>
-
-  <details>
-  <summary><h3>D. Penerapan termokimia dan neraca entalpi pembakaran ada di Buku 69 pada kasus nyata</h3></summary>
-
-  <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan termokimia dan neraca entalpi pembakaran ada di Buku 69 secara tepat dalam rangkaian keterkaitan termokimia dan neraca entalpi pembakaran ada di Buku 69 dengan bahasan lain di buku ini. Pembaca dinyatakan tuntas bila sanggup memeriksa kewajaran hasil termokimia dan menunjukkan letak kekeliruan pada pengerjaan yang sengaja dibuat menyimpang.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok penerapan termokimia dalam keterkaitan termokimia dan neraca entalpi pembakaran ada di Buku 69 dengan bahasan lain di buku ini</li>
-    <li>Pokok neraca entalpi pembakaran ada di Buku 69 pada kasus nyata pada subbab ini</li>
-    <li>Kerangka: tabel uap membedakan cair jenuh, campuran, dan superheat; dimensi hitung terkait: eksergi mengukur bagian energi yang dapat menjadi kerja</li>
-    <li>Fokus bahasan: bagian pembentuknya beserta hubungan antarunsur</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Subbab ini membuka dengan menegaskan arti termokimia dan neraca entalpi pembakaran ada di Buku 69 sebagaimana dirumuskan pakem kelompok Termodinamika Teknik: Hukum I: neraca energi masuk-keluar-ubah simpanan. Unsur istilah yang menyusunnya (termokimia; neraca entalpi pembakaran ada di Buku 69) diurai lebih dulu, sebab kekeliruan pada keterkaitan termokimia dan neraca entalpi pembakaran ada di Buku 69 dengan bahasan lain di buku ini umumnya berawal dari istilah yang tertukar. Setiap lambang diperkenalkan bersama nama besaran dan satuannya, lalu dipertahankan maknanya sampai bab berakhir.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Kaidah hitung yang mengatur termokimia dan neraca entalpi pembakaran ada di Buku 69 diringkas oleh pakem kelompok berikut: sistem, lingkungan, dan batas: tiga kata kunci analisis. Subbab ini menurunkan kaidah itu dari definisi, lalu memakainya dalam prosedur baku berikut.</p>
-  <ul>
-    <li>Berangkat dari definisi termokimia dan neraca entalpi pembakaran ada di Buku 69 pada label sebelumnya, tuliskan hubungan yang menghubungkan besaran diketahui dengan yang ditanyakan.</li>
-    <li>Susun data ke bentuk yang diminta kaidah (samakan satuan, rapikan tanda, kelompokkan suku sejenis bila ada).</li>
-    <li>Jalankan prosedur baris demi baris; di setiap pergantian baris, sebutkan kaidah yang dipakai agar pengerjaan dapat diaudit.</li>
-    <li>Nilai hasil dengan dua cara: taksiran kewajaran dan pengerjaan balik dari jawaban menuju data awal.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Contoh terpandu pada subbab ini menuntaskan satu kasus termokimia dari awal sampai akhir: rumusan soal, penerapan pakem tabel uap membedakan cair jenuh, campuran, dan superheat pada termokimia dan neraca entalpi pembakaran ada di Buku 69, sampai penafsiran hasil — setiap baris hitungan diberi keterangan kaidah yang sedang dipakai.</p>
-  <ul>
-    <li>Kerjakan soal dengan pola contoh tetapi data termokimia yang baru; kunci hanya memuat hasil akhir, jadi langkah harus ditulis lengkap.</li>
-    <li>Buat satu soal setara tentang termokimia dan neraca entalpi pembakaran ada di Buku 69 dari konteks bab ini, tukarkan dengan pembaca lain, dan nilai pengerjaannya memakai daftar periksa subbab ini.</li>
-    <li>Tutup subbab dengan satu soal campuran yang memadukan subbab ini dengan subbab sebelumnya dalam bab yang sama.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Subbab ini hanya membahas pokok pada judulnya dalam keterkaitan termokimia dan neraca entalpi pembakaran ada di Buku 69 dengan bahasan lain di buku ini. Ruang subbab sebelumnya ("Bukti, data, dan contoh pendukung termokimia dan neraca entalpi pembakaran ada di Buku 69") dan subbab berikutnya ("Salah tafsir yang lazim mengenai termokimia dan neraca entalpi pembakaran ada di Buku 69") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Bukti, data, dan contoh pendukung termokimia dan neraca entalpi pembakaran ada di Buku 69" sebagai bekal masuk; tanpa bekal itu, termokimia dan neraca entalpi pembakaran ada di Buku 69 kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Salah tafsir yang lazim mengenai termokimia dan neraca entalpi pembakaran ada di Buku 69", yang memakai pokok ini sebagai langkah awal pengerjaannya. Kedudukan subbab ini pada cabang Konversi Energi dan Termofluida ditopang oleh pakem entropi generasi selalu &amp;gt;= 0 pada sistem terisolasi; dari simpul itulah jalur belajar diteruskan ke pokok lain yang memakai hasil termokimia dan neraca entalpi pembakaran ada di Buku 69 sebagai bahan mentahnya.</p>
-
-  <h4>Kesalahan umum</h4>
-  <p>Notasi pada termokimia dan neraca entalpi pembakaran ada di Buku 69 rawan disalahbaca ketika lambang yang sama dipakai untuk dua makna berbeda saat konteksnya bergeser di dalam keterkaitan termokimia dan neraca entalpi pembakaran ada di Buku 69 dengan bahasan lain di buku ini. Subbab ini menegaskan kembali arti tiap lambang saat pertama muncul, menekankan pakem sistem, lingkungan, dan batas: tiga kata kunci analisis, dan menutup dengan daftar kekeliruan tulis yang wajib dihindari pembaca.</p>
-
-  </details>
-
-  <details>
-  <summary><h3>E. Salah tafsir yang lazim mengenai termokimia dan neraca entalpi pembakaran ada di Buku 69</h3></summary>
-
-  <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan termokimia dan neraca entalpi pembakaran ada di Buku 69 secara tepat dalam rangkaian keterkaitan termokimia dan neraca entalpi pembakaran ada di Buku 69 dengan bahasan lain di buku ini. Pada akhir subbab, pembaca sanggup membedakan termokimia dari neraca entalpi pembakaran ada di Buku 69 dan memilih pendekatan yang tepat untuk masing-masing di dalam keterkaitan termokimia dan neraca entalpi pembakaran ada di Buku 69 dengan bahasan lain di buku ini.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok salah tafsir yang lazim mengenai termokimia dalam keterkaitan termokimia dan neraca entalpi pembakaran ada di Buku 69 dengan bahasan lain di buku ini</li>
-    <li>Pokok neraca entalpi pembakaran ada di Buku 69 pada subbab ini</li>
-    <li>Kerangka: entropi generasi selalu &gt;= 0 pada sistem terisolasi; dimensi hitung terkait: Rankine rasio kerja balik jauh lebih baik dari Carnot uap</li>
-    <li>Fokus bahasan: penerapannya pada contoh dalam bab yang sama</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Pengertian pokok yang dikunci di subbab ini ialah termokimia dan neraca entalpi pembakaran ada di Buku 69, dibaca persis dalam pakem kelompok Termodinamika Teknik: Hukum I: neraca energi masuk-keluar-ubah simpanan. Pembaca dikenalkan pada kosakata pokoknya — termokimia; neraca entalpi pembakaran ada di Buku 69 — beserta notasi penulisannya sebelum masuk ke pengerjaan. Bila satu lambang muncul dalam dua konteks di keterkaitan termokimia dan neraca entalpi pembakaran ada di Buku 69 dengan bahasan lain di buku ini, perbedaannya ditandai secara eksplisit agar tidak terbawa keliru ke subbab berikutnya.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Rumus tumpuan subbab ini adalah pakem kelompok berikut: sistem, lingkungan, dan batas: tiga kata kunci analisis. Hubungan itu dipakai hanya setelah syarat pada data terpenuhi, bukan dihafal lepas dari konteks termokimia dan neraca entalpi pembakaran ada di Buku 69.</p>
-  <ul>
-    <li>Catat besaran yang diketahui dan yang ditanyakan pada termokimia dan neraca entalpi pembakaran ada di Buku 69, lengkap dengan satuan dan tandanya.</li>
-    <li>Tentukan kaidah dari pakem di atas yang syaratnya cocok dengan data; bila syaratnya tidak terpenuhi, kembali ke definisi pada label sebelumnya.</li>
-    <li>Ganti nilai ke dalam rumus selangkah demi selangkah — satu baris untuk satu operasi — supaya titik kekeliruan mudah dilacak.</li>
-    <li>Periksa hasil dengan taksiran kasar dan dengan memasukkannya kembali ke hubungan awal; hasil baru diterima bila kedua pemeriksaan itu lolos.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Contoh yang dikerjakan sampai tuntas memakai sebuah soal terstruktur tentang keterkaitan termokimia dan neraca entalpi pembakaran ada di Buku 69 dengan bahasan lain di buku ini yang memuat termokimia: diketahui dan ditanyakan ditulis lebih dulu, pakem tabel uap membedakan cair jenuh, campuran, dan superheat diterapkan pada termokimia dan neraca entalpi pembakaran ada di Buku 69 baris demi baris disertai alasan tiap langkah, dan hasil akhirnya ditafsirkan kembali ke bunyi soal — tidak berhenti pada angka.</p>
-  <ul>
-    <li>Soal tiruan: kerjakan kembali contoh dengan data pada termokimia diganti; selesaikan sebelum membuka pembahasan.</li>
-    <li>Soal ubahan: tukar besaran yang ditanyakan pada termokimia dan neraca entalpi pembakaran ada di Buku 69, lalu tunjukkan langkah mana yang berubah karenanya.</li>
-    <li>Soal penalaran: periksa pengerjaan teman yang disediakan di subbab ini, temukan baris pertamanya yang keliru, dan perbaiki dengan alasan tertulis.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Di sini keterkaitan termokimia dan neraca entalpi pembakaran ada di Buku 69 dengan bahasan lain di buku ini dibatasi pada pokok judul subbab ini saja. Ruang subbab sebelumnya ("Penerapan termokimia dan neraca entalpi pembakaran ada di Buku 69 pada kasus nyata") dan subbab berikutnya ("Pertanyaan terbuka terkait termokimia dan neraca entalpi pembakaran ada di Buku 69") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Penerapan termokimia dan neraca entalpi pembakaran ada di Buku 69 pada kasus nyata" sebagai bekal masuk; tanpa bekal itu, termokimia dan neraca entalpi pembakaran ada di Buku 69 kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Pertanyaan terbuka terkait termokimia dan neraca entalpi pembakaran ada di Buku 69", yang memakai pokok ini sebagai langkah awal pengerjaannya. Pada peta cabang Konversi Energi dan Termofluida, pokok ini bertumpu pada pakem Rankine rasio kerja balik jauh lebih baik dari Carnot uap dan menjadi prasyarat membaca pakem lain dalam bab yang sama.</p>
-
-  <h4>Kesalahan umum</h4>
-  <p>Kekeliruan yang paling sering muncul pada termokimia dan neraca entalpi pembakaran ada di Buku 69 ialah melompat ke hitungan sebelum memeriksa syarat kaidah yang dipakai (sistem, lingkungan, dan batas: tiga kata kunci analisis); hasilnya tampak rapi padahal tidak berlaku. Subbab ini menandai titik periksa syarat itu secara eksplisit dan menampilkan satu pengerjaan keliru yang lalu diperbaiki baris demi baris.</p>
-
-  </details>
-
-  <details>
-  <summary><h3>F. Pertanyaan terbuka terkait termokimia dan neraca entalpi pembakaran ada di Buku 69</h3></summary>
-
-  <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan termokimia dan neraca entalpi pembakaran ada di Buku 69 secara tepat dalam rangkaian keterkaitan termokimia dan neraca entalpi pembakaran ada di Buku 69 dengan bahasan lain di buku ini. Keberhasilan subbab ini tampak ketika pembaca mengerjakan ulang pokok termokimia tanpa membuka contoh dan mampu menyebutkan syarat yang membuat pengerjaannya sah.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok pertanyaan terbuka terkait termokimia dalam keterkaitan termokimia dan neraca entalpi pembakaran ada di Buku 69 dengan bahasan lain di buku ini</li>
-    <li>Pokok neraca entalpi pembakaran ada di Buku 69 pada subbab ini</li>
-    <li>Kerangka: Rankine rasio kerja balik jauh lebih baik dari Carnot uap; dimensi hitung terkait: entropi generasi selalu &gt;= 0 pada sistem terisolasi</li>
-    <li>Fokus bahasan: pengertian dan kedudukan pokok ini dalam babnya</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Subbab ini membuka dengan menegaskan arti termokimia dan neraca entalpi pembakaran ada di Buku 69 sebagaimana dirumuskan pakem kelompok Termodinamika Teknik: Hukum I: neraca energi masuk-keluar-ubah simpanan. Pembaca dikenalkan pada kosakata pokoknya — termokimia; neraca entalpi pembakaran ada di Buku 69 — beserta notasi penulisannya sebelum masuk ke pengerjaan. Bila satu lambang muncul dalam dua konteks di keterkaitan termokimia dan neraca entalpi pembakaran ada di Buku 69 dengan bahasan lain di buku ini, perbedaannya ditandai secara eksplisit agar tidak terbawa keliru ke subbab berikutnya.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Kaidah hitung yang mengatur termokimia dan neraca entalpi pembakaran ada di Buku 69 diringkas oleh pakem kelompok berikut: tabel uap membedakan cair jenuh, campuran, dan superheat. Subbab ini menurunkan kaidah itu dari definisi, lalu memakainya dalam prosedur baku berikut.</p>
-  <ul>
-    <li>Berangkat dari definisi termokimia dan neraca entalpi pembakaran ada di Buku 69 pada label sebelumnya, tuliskan hubungan yang menghubungkan besaran diketahui dengan yang ditanyakan.</li>
-    <li>Susun data ke bentuk yang diminta kaidah (samakan satuan, rapikan tanda, kelompokkan suku sejenis bila ada).</li>
-    <li>Jalankan prosedur baris demi baris; di setiap pergantian baris, sebutkan kaidah yang dipakai agar pengerjaan dapat diaudit.</li>
-    <li>Nilai hasil dengan dua cara: taksiran kewajaran dan pengerjaan balik dari jawaban menuju data awal.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Contoh terpandu pada subbab ini menuntaskan satu kasus termokimia dari awal sampai akhir: rumusan soal, penerapan pakem entropi generasi selalu &amp;gt;= 0 pada sistem terisolasi pada termokimia dan neraca entalpi pembakaran ada di Buku 69, sampai penafsiran hasil — setiap baris hitungan diberi keterangan kaidah yang sedang dipakai.</p>
-  <ul>
-    <li>Kerjakan soal dengan pola contoh tetapi data termokimia yang baru; kunci hanya memuat hasil akhir, jadi langkah harus ditulis lengkap.</li>
-    <li>Buat satu soal setara tentang termokimia dan neraca entalpi pembakaran ada di Buku 69 dari konteks bab ini, tukarkan dengan pembaca lain, dan nilai pengerjaannya memakai daftar periksa subbab ini.</li>
-    <li>Tutup subbab dengan satu soal campuran yang memadukan subbab ini dengan subbab sebelumnya dalam bab yang sama.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Di sini keterkaitan termokimia dan neraca entalpi pembakaran ada di Buku 69 dengan bahasan lain di buku ini dibatasi pada pokok judul subbab ini saja. Ruang subbab sebelumnya ("Salah tafsir yang lazim mengenai termokimia dan neraca entalpi pembakaran ada di Buku 69") dan subbab berikutnya ("Sejarah singkat pemahaman tentang termokimia dan neraca entalpi pembakaran ada di Buku 69") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Salah tafsir yang lazim mengenai termokimia dan neraca entalpi pembakaran ada di Buku 69" sebagai bekal masuk; tanpa bekal itu, termokimia dan neraca entalpi pembakaran ada di Buku 69 kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Sejarah singkat pemahaman tentang termokimia dan neraca entalpi pembakaran ada di Buku 69", yang memakai pokok ini sebagai langkah awal pengerjaannya. Kedudukan subbab ini pada cabang Konversi Energi dan Termofluida ditopang oleh pakem proses isentropik adalah patokan ideal turbin dan kompresor; dari simpul itulah jalur belajar diteruskan ke pokok lain yang memakai hasil termokimia dan neraca entalpi pembakaran ada di Buku 69 sebagai bahan mentahnya.</p>
-
-  </details>
-
-  <details>
-  <summary><h3>G. Sejarah singkat pemahaman tentang termokimia dan neraca entalpi pembakaran ada di Buku 69</h3></summary>
-
-  <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan termokimia dan neraca entalpi pembakaran ada di Buku 69 secara tepat dalam rangkaian keterkaitan termokimia dan neraca entalpi pembakaran ada di Buku 69 dengan bahasan lain di buku ini. Keberhasilan subbab ini tampak ketika pembaca mengerjakan ulang pokok termokimia tanpa membuka contoh dan mampu menyebutkan syarat yang membuat pengerjaannya sah.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok sejarah singkat pemahaman tentang termokimia dalam keterkaitan termokimia dan neraca entalpi pembakaran ada di Buku 69 dengan bahasan lain di buku ini</li>
-    <li>Pokok neraca entalpi pembakaran ada di Buku 69 pada subbab ini</li>
-    <li>Kerangka: proses isentropik adalah patokan ideal turbin dan kompresor; dimensi hitung terkait: Hukum I: neraca energi masuk-keluar-ubah simpanan</li>
-    <li>Fokus bahasan: butir yang diteruskan dari pokok ini ke subbab berikutnya</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Subbab ini membuka dengan menegaskan arti termokimia dan neraca entalpi pembakaran ada di Buku 69 sebagaimana dirumuskan pakem kelompok Termodinamika Teknik: Hukum I: neraca energi masuk-keluar-ubah simpanan. Istilah penyusunnya — termokimia; neraca entalpi pembakaran ada di Buku 69 — didefinisikan satu per satu sebelum dipakai, dan istilah yang mirip tetapi berlainan makna ditegaskan batasnya terhadap pokok tetangga di dalam keterkaitan termokimia dan neraca entalpi pembakaran ada di Buku 69 dengan bahasan lain di buku ini. Notasi serta singkatan ditulis lengkap saat pertama kali muncul (nama besaran, simbol, dan satuannya bila ada), kemudian dipakai secara konsisten sampai akhir bab; lambang yang sama tidak dibiarkan bergeser arti antar subbab.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Kaidah hitung yang mengatur termokimia dan neraca entalpi pembakaran ada di Buku 69 diringkas oleh pakem kelompok berikut: proses isentropik adalah patokan ideal turbin dan kompresor. Subbab ini menurunkan kaidah itu dari definisi, lalu memakainya dalam prosedur baku berikut.</p>
-  <ul>
-    <li>Berangkat dari definisi termokimia dan neraca entalpi pembakaran ada di Buku 69 pada label sebelumnya, tuliskan hubungan yang menghubungkan besaran diketahui dengan yang ditanyakan.</li>
-    <li>Susun data ke bentuk yang diminta kaidah (samakan satuan, rapikan tanda, kelompokkan suku sejenis bila ada).</li>
-    <li>Jalankan prosedur baris demi baris; di setiap pergantian baris, sebutkan kaidah yang dipakai agar pengerjaan dapat diaudit.</li>
-    <li>Nilai hasil dengan dua cara: taksiran kewajaran dan pengerjaan balik dari jawaban menuju data awal.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Contoh terpandu pada subbab ini menuntaskan satu kasus termokimia dari awal sampai akhir: rumusan soal, penerapan pakem Rankine rasio kerja balik jauh lebih baik dari Carnot uap pada termokimia dan neraca entalpi pembakaran ada di Buku 69, sampai penafsiran hasil — setiap baris hitungan diberi keterangan kaidah yang sedang dipakai.</p>
-  <ul>
-    <li>Kerjakan soal dengan pola contoh tetapi data termokimia yang baru; kunci hanya memuat hasil akhir, jadi langkah harus ditulis lengkap.</li>
-    <li>Buat satu soal setara tentang termokimia dan neraca entalpi pembakaran ada di Buku 69 dari konteks bab ini, tukarkan dengan pembaca lain, dan nilai pengerjaannya memakai daftar periksa subbab ini.</li>
-    <li>Tutup subbab dengan satu soal campuran yang memadukan subbab ini dengan subbab sebelumnya dalam bab yang sama.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Di sini keterkaitan termokimia dan neraca entalpi pembakaran ada di Buku 69 dengan bahasan lain di buku ini dibatasi pada pokok judul subbab ini saja. Ruang subbab sebelumnya ("Pertanyaan terbuka terkait termokimia dan neraca entalpi pembakaran ada di Buku 69") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Pertanyaan terbuka terkait termokimia dan neraca entalpi pembakaran ada di Buku 69" sebagai bekal masuk; tanpa bekal itu, termokimia dan neraca entalpi pembakaran ada di Buku 69 kehilangan titik berangkatnya. Sebagai subbab penutup bab, pokok ini merangkum bekal keterkaitan termokimia dan neraca entalpi pembakaran ada di Buku 69 dengan bahasan lain di buku ini untuk dipakai pada bab berikutnya, "Teknik analisis terkait kuantitas dalam campuran (mole fraction)". Kedudukan subbab ini pada cabang Konversi Energi dan Termofluida ditopang oleh pakem eksergi mengukur bagian energi yang dapat menjadi kerja; dari simpul itulah jalur belajar diteruskan ke pokok lain yang memakai hasil termokimia dan neraca entalpi pembakaran ada di Buku 69 sebagai bahan mentahnya.</p>
-
-  </details>
-
-</details>
-
-<details>
-<summary><h2>Bab 22: Teknik analisis terkait kuantitas dalam campuran (mole fraction)</h2></summary>
-
-<p><em>Konteks bab:</em> Ruang lingkup bab ini adalah bagian dari buku "Kesetimbangan dan Reaksi Kimia Pengantar" (Bidang Teknik Mesin, cabang Konversi Energi dan Termofluida, kelompok Termodinamika Teknik). Isi bab bergerak melalui mekanisme kuantitas dalam campuran (mole fraction) langkah demi langkah; Bukti, data, dan contoh pendukung kuantitas dalam campuran (mole fraction); Penerapan kuantitas dalam campuran (mole fraction) pada kasus nyata; Pertanyaan terbuka terkait kuantitas dalam campuran (mole fraction). Uraian lengkapnya mengikuti Batas Cakupan buku yang tertulis pada awal berkas, dengan teknik analisis terkait kuantitas dalam campuran (mole fraction) sebagai benang merah bahasannya.</p>
-
-  <details>
-  <summary><h3>A. Mekanisme kuantitas dalam campuran (mole fraction) langkah demi langkah</h3></summary>
-
-  <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan kuantitas dalam campuran (mole fraction) secara tepat dalam rangkaian teknik analisis terkait kuantitas dalam campuran (mole fraction). Pembaca dinyatakan tuntas bila sanggup memeriksa kewajaran hasil kuantitas dalam campuran (mole fraction) dan menunjukkan letak kekeliruan pada pengerjaan yang sengaja dibuat menyimpang.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok mekanisme kuantitas dalam campuran (mole fraction) langkah demi langkah dalam teknik analisis terkait kuantitas dalam campuran (mole fraction)</li>
-    <li>Kerangka: tabel uap membedakan cair jenuh, campuran, dan superheat; dimensi hitung terkait: entropi generasi selalu &gt;= 0 pada sistem terisolasi</li>
-    <li>Fokus bahasan: butir yang diteruskan dari pokok ini ke subbab berikutnya</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Pengertian pokok yang dikunci di subbab ini ialah kuantitas dalam campuran (mole fraction), dibaca persis dalam pakem kelompok Termodinamika Teknik: sistem, lingkungan, dan batas: tiga kata kunci analisis. Unsur istilah yang menyusunnya (kuantitas dalam campuran (mole fraction)) diurai lebih dulu, sebab kekeliruan pada teknik analisis terkait kuantitas dalam campuran (mole fraction) umumnya berawal dari istilah yang tertukar. Setiap lambang diperkenalkan bersama nama besaran dan satuannya, lalu dipertahankan maknanya sampai bab berakhir.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Rumus tumpuan subbab ini adalah pakem kelompok berikut: tabel uap membedakan cair jenuh, campuran, dan superheat. Hubungan itu dipakai hanya setelah syarat pada data terpenuhi, bukan dihafal lepas dari konteks kuantitas dalam campuran (mole fraction).</p>
-  <ul>
-    <li>Catat besaran yang diketahui dan yang ditanyakan pada kuantitas dalam campuran (mole fraction), lengkap dengan satuan dan tandanya.</li>
-    <li>Tentukan kaidah dari pakem di atas yang syaratnya cocok dengan data; bila syaratnya tidak terpenuhi, kembali ke definisi pada label sebelumnya.</li>
-    <li>Ganti nilai ke dalam rumus selangkah demi selangkah — satu baris untuk satu operasi — supaya titik kekeliruan mudah dilacak.</li>
-    <li>Periksa hasil dengan taksiran kasar dan dengan memasukkannya kembali ke hubungan awal; hasil baru diterima bila kedua pemeriksaan itu lolos.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Contoh yang dikerjakan sampai tuntas memakai sebuah soal terstruktur tentang teknik analisis terkait kuantitas dalam campuran (mole fraction) yang memuat kuantitas dalam campuran (mole fraction): diketahui dan ditanyakan ditulis lebih dulu, pakem Rankine rasio kerja balik jauh lebih baik dari Carnot uap diterapkan pada kuantitas dalam campuran (mole fraction) baris demi baris disertai alasan tiap langkah, dan hasil akhirnya ditafsirkan kembali ke bunyi soal — tidak berhenti pada angka.</p>
-  <ul>
-    <li>Soal tiruan: kerjakan kembali contoh dengan data pada kuantitas dalam campuran (mole fraction) diganti; selesaikan sebelum membuka pembahasan.</li>
-    <li>Soal ubahan: tukar besaran yang ditanyakan pada kuantitas dalam campuran (mole fraction), lalu tunjukkan langkah mana yang berubah karenanya.</li>
-    <li>Soal penalaran: periksa pengerjaan teman yang disediakan di subbab ini, temukan baris pertamanya yang keliru, dan perbaiki dengan alasan tertulis.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Subbab ini hanya membahas pokok pada judulnya dalam teknik analisis terkait kuantitas dalam campuran (mole fraction). Ruang subbab berikutnya ("Bukti, data, dan contoh pendukung kuantitas dalam campuran (mole fraction)") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Sebagai subbab pembuka, kuantitas dalam campuran (mole fraction) meletakkan bekal bagi seluruh rangkaian teknik analisis terkait kuantitas dalam campuran (mole fraction). Ke depan, hasilnya diteruskan ke "Bukti, data, dan contoh pendukung kuantitas dalam campuran (mole fraction)", yang memakai pokok ini sebagai langkah awal pengerjaannya. Pada peta cabang Konversi Energi dan Termofluida, pokok ini bertumpu pada pakem eksergi mengukur bagian energi yang dapat menjadi kerja dan menjadi prasyarat membaca pakem lain dalam bab yang sama.</p>
-
-  <h4>Kesalahan umum</h4>
-  <p>Kekeliruan yang paling sering muncul pada kuantitas dalam campuran (mole fraction) ialah melompat ke hitungan sebelum memeriksa syarat kaidah yang dipakai (tabel uap membedakan cair jenuh, campuran, dan superheat); hasilnya tampak rapi padahal tidak berlaku. Subbab ini menandai titik periksa syarat itu secara eksplisit dan menampilkan satu pengerjaan keliru yang lalu diperbaiki baris demi baris.</p>
-
-  </details>
-
-  <details>
-  <summary><h3>B. Bukti, data, dan contoh pendukung kuantitas dalam campuran (mole fraction)</h3></summary>
-
-  <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan kuantitas dalam campuran (mole fraction) secara tepat dalam rangkaian teknik analisis terkait kuantitas dalam campuran (mole fraction). Keberhasilan subbab ini tampak ketika pembaca mengerjakan ulang pokok kuantitas dalam campuran (mole fraction) tanpa membuka contoh dan mampu menyebutkan syarat yang membuat pengerjaannya sah.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok bukti dalam teknik analisis terkait kuantitas dalam campuran (mole fraction)</li>
-    <li>Pokok data pada subbab ini</li>
-    <li>Pokok dan contoh pendukung kuantitas dalam campuran (mole fraction) pada subbab ini</li>
-    <li>Kerangka: Rankine rasio kerja balik jauh lebih baik dari Carnot uap; dimensi hitung terkait: Hukum I: neraca energi masuk-keluar-ubah simpanan</li>
-    <li>Fokus bahasan: batas penggunaannya di luar konteks bab ini</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Subbab ini membuka dengan menegaskan arti kuantitas dalam campuran (mole fraction) sebagaimana dirumuskan pakem kelompok Termodinamika Teknik: sistem, lingkungan, dan batas: tiga kata kunci analisis. Istilah penyusunnya — kuantitas dalam campuran (mole fraction) — didefinisikan satu per satu sebelum dipakai, dan istilah yang mirip tetapi berlainan makna ditegaskan batasnya terhadap pokok tetangga di dalam teknik analisis terkait kuantitas dalam campuran (mole fraction). Notasi serta singkatan ditulis lengkap saat pertama kali muncul (nama besaran, simbol, dan satuannya bila ada), kemudian dipakai secara konsisten sampai akhir bab; lambang yang sama tidak dibiarkan bergeser arti antar subbab.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Kaidah hitung yang mengatur kuantitas dalam campuran (mole fraction) diringkas oleh pakem kelompok berikut: tabel uap membedakan cair jenuh, campuran, dan superheat. Subbab ini menurunkan kaidah itu dari definisi, lalu memakainya dalam prosedur baku berikut.</p>
-  <ul>
-    <li>Berangkat dari definisi kuantitas dalam campuran (mole fraction) pada label sebelumnya, tuliskan hubungan yang menghubungkan besaran diketahui dengan yang ditanyakan.</li>
-    <li>Susun data ke bentuk yang diminta kaidah (samakan satuan, rapikan tanda, kelompokkan suku sejenis bila ada).</li>
-    <li>Jalankan prosedur baris demi baris; di setiap pergantian baris, sebutkan kaidah yang dipakai agar pengerjaan dapat diaudit.</li>
-    <li>Nilai hasil dengan dua cara: taksiran kewajaran dan pengerjaan balik dari jawaban menuju data awal.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Contoh terpandu pada subbab ini menuntaskan satu kasus kuantitas dalam campuran (mole fraction) dari awal sampai akhir: rumusan soal, penerapan pakem entropi generasi selalu &amp;gt;= 0 pada sistem terisolasi pada kuantitas dalam campuran (mole fraction), sampai penafsiran hasil — setiap baris hitungan diberi keterangan kaidah yang sedang dipakai.</p>
-  <ul>
-    <li>Kerjakan soal dengan pola contoh tetapi data kuantitas dalam campuran (mole fraction) yang baru; kunci hanya memuat hasil akhir, jadi langkah harus ditulis lengkap.</li>
-    <li>Buat satu soal setara tentang kuantitas dalam campuran (mole fraction) dari konteks bab ini, tukarkan dengan pembaca lain, dan nilai pengerjaannya memakai daftar periksa subbab ini.</li>
-    <li>Tutup subbab dengan satu soal campuran yang memadukan subbab ini dengan subbab sebelumnya dalam bab yang sama.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Di sini teknik analisis terkait kuantitas dalam campuran (mole fraction) dibatasi pada pokok judul subbab ini saja. Ruang subbab sebelumnya ("Mekanisme kuantitas dalam campuran (mole fraction) langkah demi langkah") dan subbab berikutnya ("Penerapan kuantitas dalam campuran (mole fraction) pada kasus nyata") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Mekanisme kuantitas dalam campuran (mole fraction) langkah demi langkah" sebagai bekal masuk; tanpa bekal itu, kuantitas dalam campuran (mole fraction) kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Penerapan kuantitas dalam campuran (mole fraction) pada kasus nyata", yang memakai pokok ini sebagai langkah awal pengerjaannya. Kedudukan subbab ini pada cabang Konversi Energi dan Termofluida ditopang oleh pakem eksergi mengukur bagian energi yang dapat menjadi kerja; dari simpul itulah jalur belajar diteruskan ke pokok lain yang memakai hasil kuantitas dalam campuran (mole fraction) sebagai bahan mentahnya.</p>
-
-  </details>
-
-  <details>
-  <summary><h3>C. Penerapan kuantitas dalam campuran (mole fraction) pada kasus nyata</h3></summary>
-
-  <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan kuantitas dalam campuran (mole fraction) secara tepat dalam rangkaian teknik analisis terkait kuantitas dalam campuran (mole fraction). Pada akhir subbab, pembaca sanggup membedakan kuantitas dalam campuran (mole fraction) dari pokok tetangga dalam bab yang sama dan memilih pendekatan yang tepat untuk masing-masing di dalam teknik analisis terkait kuantitas dalam campuran (mole fraction).</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok penerapan kuantitas dalam campuran (mole fraction) pada kasus nyata dalam teknik analisis terkait kuantitas dalam campuran (mole fraction)</li>
-    <li>Kerangka: entropi generasi selalu &gt;= 0 pada sistem terisolasi; kerangka kerja terkait: Hukum I: neraca energi masuk-keluar-ubah simpanan</li>
-    <li>Fokus bahasan: besaran penentu hasil pada pokok ini</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Subbab ini membuka dengan menegaskan arti kuantitas dalam campuran (mole fraction) sebagaimana dirumuskan pakem kelompok Termodinamika Teknik: tabel uap membedakan cair jenuh, campuran, dan superheat. Pembaca dikenalkan pada kosakata pokoknya — kuantitas dalam campuran (mole fraction) — beserta notasi penulisannya sebelum masuk ke pengerjaan. Bila satu lambang muncul dalam dua konteks di teknik analisis terkait kuantitas dalam campuran (mole fraction), perbedaannya ditandai secara eksplisit agar tidak terbawa keliru ke subbab berikutnya.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Kaidah hitung yang mengatur kuantitas dalam campuran (mole fraction) diringkas oleh pakem kelompok berikut: sistem, lingkungan, dan batas: tiga kata kunci analisis. Subbab ini menurunkan kaidah itu dari definisi, lalu memakainya dalam prosedur baku berikut.</p>
-  <ul>
-    <li>Berangkat dari definisi kuantitas dalam campuran (mole fraction) pada label sebelumnya, tuliskan hubungan yang menghubungkan besaran diketahui dengan yang ditanyakan.</li>
-    <li>Susun data ke bentuk yang diminta kaidah (samakan satuan, rapikan tanda, kelompokkan suku sejenis bila ada).</li>
-    <li>Jalankan prosedur baris demi baris; di setiap pergantian baris, sebutkan kaidah yang dipakai agar pengerjaan dapat diaudit.</li>
-    <li>Nilai hasil dengan dua cara: taksiran kewajaran dan pengerjaan balik dari jawaban menuju data awal.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Contoh terpandu pada subbab ini menuntaskan satu kasus kuantitas dalam campuran (mole fraction) dari awal sampai akhir: rumusan soal, penerapan pakem Rankine rasio kerja balik jauh lebih baik dari Carnot uap pada kuantitas dalam campuran (mole fraction), sampai penafsiran hasil — setiap baris hitungan diberi keterangan kaidah yang sedang dipakai.</p>
-  <ul>
-    <li>Kerjakan soal dengan pola contoh tetapi data kuantitas dalam campuran (mole fraction) yang baru; kunci hanya memuat hasil akhir, jadi langkah harus ditulis lengkap.</li>
-    <li>Buat satu soal setara tentang kuantitas dalam campuran (mole fraction) dari konteks bab ini, tukarkan dengan pembaca lain, dan nilai pengerjaannya memakai daftar periksa subbab ini.</li>
-    <li>Tutup subbab dengan satu soal campuran yang memadukan subbab ini dengan subbab sebelumnya dalam bab yang sama.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Ruang lingkup subbab ini ialah pokok judulnya di dalam teknik analisis terkait kuantitas dalam campuran (mole fraction). Ruang subbab sebelumnya ("Bukti, data, dan contoh pendukung kuantitas dalam campuran (mole fraction)") dan subbab berikutnya ("Pertanyaan terbuka terkait kuantitas dalam campuran (mole fraction)") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Bukti, data, dan contoh pendukung kuantitas dalam campuran (mole fraction)" sebagai bekal masuk; tanpa bekal itu, kuantitas dalam campuran (mole fraction) kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Pertanyaan terbuka terkait kuantitas dalam campuran (mole fraction)", yang memakai pokok ini sebagai langkah awal pengerjaannya. Kedudukan subbab ini pada cabang Konversi Energi dan Termofluida ditopang oleh pakem eksergi mengukur bagian energi yang dapat menjadi kerja; dari simpul itulah jalur belajar diteruskan ke pokok lain yang memakai hasil kuantitas dalam campuran (mole fraction) sebagai bahan mentahnya.</p>
-
-  <h4>Kesalahan umum</h4>
-  <p>Notasi pada kuantitas dalam campuran (mole fraction) rawan disalahbaca ketika lambang yang sama dipakai untuk dua makna berbeda saat konteksnya bergeser di dalam teknik analisis terkait kuantitas dalam campuran (mole fraction). Subbab ini menegaskan kembali arti tiap lambang saat pertama muncul, menekankan pakem sistem, lingkungan, dan batas: tiga kata kunci analisis, dan menutup dengan daftar kekeliruan tulis yang wajib dihindari pembaca.</p>
-
-  </details>
-
-  <details>
-  <summary><h3>D. Pertanyaan terbuka terkait kuantitas dalam campuran (mole fraction)</h3></summary>
-
-  <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan kuantitas dalam campuran (mole fraction) secara tepat dalam rangkaian teknik analisis terkait kuantitas dalam campuran (mole fraction). Pembaca dinyatakan tuntas bila sanggup memeriksa kewajaran hasil kuantitas dalam campuran (mole fraction) dan menunjukkan letak kekeliruan pada pengerjaan yang sengaja dibuat menyimpang.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok pertanyaan terbuka terkait kuantitas dalam campuran (mole fraction) dalam teknik analisis terkait kuantitas dalam campuran (mole fraction)</li>
-    <li>Kerangka: eksergi mengukur bagian energi yang dapat menjadi kerja; kerangka kerja terkait: Hukum I: neraca energi masuk-keluar-ubah simpanan</li>
-    <li>Fokus bahasan: kesalahan tafsir yang paling sering muncul pada pokok ini</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Definisi kerja yang dipakai sejak subbab ini: kuantitas dalam campuran (mole fraction) dipahami mengikuti pakem kelompok Termodinamika Teknik — sistem, lingkungan, dan batas: tiga kata kunci analisis. Unsur istilah yang menyusunnya (kuantitas dalam campuran (mole fraction)) diurai lebih dulu, sebab kekeliruan pada teknik analisis terkait kuantitas dalam campuran (mole fraction) umumnya berawal dari istilah yang tertukar. Setiap lambang diperkenalkan bersama nama besaran dan satuannya, lalu dipertahankan maknanya sampai bab berakhir.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Prosedur pada kuantitas dalam campuran (mole fraction) bertumpu pada pakem kelompok ini: tabel uap membedakan cair jenuh, campuran, dan superheat. Setiap pemakaiannya ditulis sebagai urutan langkah yang dapat diperiksa ulang oleh pembaca lain.</p>
-  <ul>
-    <li>Tulis ulang soal kuantitas dalam campuran (mole fraction) dengan kalimat sendiri: apa datanya, apa yang dicari.</li>
-    <li>Periksa syarat berlakunya pakem pada data tersebut dan tuliskan alasan pemilihan kaidahnya di tepi pengerjaan.</li>
-    <li>Kerjakan substitusi tahap demi tahap tanpa melompat baris, jaga konsistensi satuan dan tanda pada setiap baris.</li>
-    <li>Tutup dengan uji balik: cocokkan hasil terhadap taksiran awal dan terhadap bunyi pertanyaan semula.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Satu contoh penuh membuka subbab ini: dari situasi teknik analisis terkait kuantitas dalam campuran (mole fraction) diambil kasus yang memuat kuantitas dalam campuran (mole fraction), lalu kuantitas dalam campuran (mole fraction) dikerjakan mengikuti pakem entropi generasi selalu &amp;gt;= 0 pada sistem terisolasi sampai diperoleh hasil yang ditafsirkan maknanya dalam situasi tersebut.</p>
-  <ul>
-    <li>Latihan meniru: selesaikan kasus sejajar dengan mengganti data kuantitas dalam campuran (mole fraction) dari contoh, tanpa mengubah urutan langkahnya.</li>
-    <li>Latihan mengubah: susun ulang kasusnya sehingga kuantitas dalam campuran (mole fraction) harus dimulai dari besaran yang berbeda, dan jelaskan penyesuaian langkahnya.</li>
-    <li>Latihan menilai: bandingkan dua pengerjaan yang sama-sama sampai ke jawaban; tentukan mana yang alasannya sah dan tulis dasar penilaiannya.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Subbab ini hanya membahas pokok pada judulnya dalam teknik analisis terkait kuantitas dalam campuran (mole fraction). Ruang subbab sebelumnya ("Penerapan kuantitas dalam campuran (mole fraction) pada kasus nyata") dan subbab berikutnya ("Sejarah singkat pemahaman tentang kuantitas dalam campuran (mole fraction)") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Penerapan kuantitas dalam campuran (mole fraction) pada kasus nyata" sebagai bekal masuk; tanpa bekal itu, kuantitas dalam campuran (mole fraction) kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Sejarah singkat pemahaman tentang kuantitas dalam campuran (mole fraction)", yang memakai pokok ini sebagai langkah awal pengerjaannya. Dalam susunan cabang Konversi Energi dan Termofluida, subbab ini menempati simpul yang menghubungkan teknik analisis terkait kuantitas dalam campuran (mole fraction) dengan pakem proses isentropik adalah patokan ideal turbin dan kompresor; menguasainya membuat pakem-pakem tetangga dalam bab ini terbaca sebagai satu kesatuan.</p>
-
-  </details>
-
-  <details>
-  <summary><h3>E. Sejarah singkat pemahaman tentang kuantitas dalam campuran (mole fraction)</h3></summary>
-
-  <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan kuantitas dalam campuran (mole fraction) secara tepat dalam rangkaian teknik analisis terkait kuantitas dalam campuran (mole fraction). Tujuan ini terukur dari langkah tertulis yang lengkap pada soal setara mengenai kuantitas dalam campuran (mole fraction) — bukan dari jawaban akhir yang ditebak tanpa alasan.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok sejarah singkat pemahaman tentang kuantitas dalam campuran (mole fraction) dalam teknik analisis terkait kuantitas dalam campuran (mole fraction)</li>
-    <li>Kerangka: Rankine rasio kerja balik jauh lebih baik dari Carnot uap; kerangka kerja terkait: proses isentropik adalah patokan ideal turbin dan kompresor</li>
-    <li>Fokus bahasan: besaran penentu hasil pada pokok ini</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Subbab ini membuka dengan menegaskan arti kuantitas dalam campuran (mole fraction) sebagaimana dirumuskan pakem kelompok Termodinamika Teknik: tabel uap membedakan cair jenuh, campuran, dan superheat. Unsur istilah yang menyusunnya (kuantitas dalam campuran (mole fraction)) diurai lebih dulu, sebab kekeliruan pada teknik analisis terkait kuantitas dalam campuran (mole fraction) umumnya berawal dari istilah yang tertukar. Setiap lambang diperkenalkan bersama nama besaran dan satuannya, lalu dipertahankan maknanya sampai bab berakhir.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Kaidah hitung yang mengatur kuantitas dalam campuran (mole fraction) diringkas oleh pakem kelompok berikut: sistem, lingkungan, dan batas: tiga kata kunci analisis. Subbab ini menurunkan kaidah itu dari definisi, lalu memakainya dalam prosedur baku berikut.</p>
-  <ul>
-    <li>Berangkat dari definisi kuantitas dalam campuran (mole fraction) pada label sebelumnya, tuliskan hubungan yang menghubungkan besaran diketahui dengan yang ditanyakan.</li>
-    <li>Susun data ke bentuk yang diminta kaidah (samakan satuan, rapikan tanda, kelompokkan suku sejenis bila ada).</li>
-    <li>Jalankan prosedur baris demi baris; di setiap pergantian baris, sebutkan kaidah yang dipakai agar pengerjaan dapat diaudit.</li>
-    <li>Nilai hasil dengan dua cara: taksiran kewajaran dan pengerjaan balik dari jawaban menuju data awal.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Contoh terpandu pada subbab ini menuntaskan satu kasus kuantitas dalam campuran (mole fraction) dari awal sampai akhir: rumusan soal, penerapan pakem Rankine rasio kerja balik jauh lebih baik dari Carnot uap pada kuantitas dalam campuran (mole fraction), sampai penafsiran hasil — setiap baris hitungan diberi keterangan kaidah yang sedang dipakai.</p>
-  <ul>
-    <li>Kerjakan soal dengan pola contoh tetapi data kuantitas dalam campuran (mole fraction) yang baru; kunci hanya memuat hasil akhir, jadi langkah harus ditulis lengkap.</li>
-    <li>Buat satu soal setara tentang kuantitas dalam campuran (mole fraction) dari konteks bab ini, tukarkan dengan pembaca lain, dan nilai pengerjaannya memakai daftar periksa subbab ini.</li>
-    <li>Tutup subbab dengan satu soal campuran yang memadukan subbab ini dengan subbab sebelumnya dalam bab yang sama.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Ruang lingkup subbab ini ialah pokok judulnya di dalam teknik analisis terkait kuantitas dalam campuran (mole fraction). Ruang subbab sebelumnya ("Pertanyaan terbuka terkait kuantitas dalam campuran (mole fraction)") dan subbab berikutnya ("Teknik pengukuran yang terkait dengan kuantitas dalam campuran (mole fraction)") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Pertanyaan terbuka terkait kuantitas dalam campuran (mole fraction)" sebagai bekal masuk; tanpa bekal itu, kuantitas dalam campuran (mole fraction) kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Teknik pengukuran yang terkait dengan kuantitas dalam campuran (mole fraction)", yang memakai pokok ini sebagai langkah awal pengerjaannya. Kedudukan subbab ini pada cabang Konversi Energi dan Termofluida ditopang oleh pakem entropi generasi selalu &amp;gt;= 0 pada sistem terisolasi; dari simpul itulah jalur belajar diteruskan ke pokok lain yang memakai hasil kuantitas dalam campuran (mole fraction) sebagai bahan mentahnya.</p>
-
-  </details>
-
-  <details>
-  <summary><h3>F. Teknik pengukuran yang terkait dengan kuantitas dalam campuran (mole fraction)</h3></summary>
-
-  <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan kuantitas dalam campuran (mole fraction) secara tepat dalam rangkaian teknik analisis terkait kuantitas dalam campuran (mole fraction). Keberhasilan subbab ini tampak ketika pembaca mengerjakan ulang pokok kuantitas dalam campuran (mole fraction) tanpa membuka contoh dan mampu menyebutkan syarat yang membuat pengerjaannya sah.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok teknik pengukuran yang terkait dengan kuantitas dalam campuran (mole fraction) dalam teknik analisis terkait kuantitas dalam campuran (mole fraction)</li>
-    <li>Kerangka: proses isentropik adalah patokan ideal turbin dan kompresor; dimensi hitung terkait: tabel uap membedakan cair jenuh, campuran, dan superheat</li>
-    <li>Fokus bahasan: butir yang diteruskan dari pokok ini ke subbab berikutnya</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Definisi kerja yang dipakai sejak subbab ini: kuantitas dalam campuran (mole fraction) dipahami mengikuti pakem kelompok Termodinamika Teknik — tabel uap membedakan cair jenuh, campuran, dan superheat. Pembaca dikenalkan pada kosakata pokoknya — kuantitas dalam campuran (mole fraction) — beserta notasi penulisannya sebelum masuk ke pengerjaan. Bila satu lambang muncul dalam dua konteks di teknik analisis terkait kuantitas dalam campuran (mole fraction), perbedaannya ditandai secara eksplisit agar tidak terbawa keliru ke subbab berikutnya.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Prosedur pada kuantitas dalam campuran (mole fraction) bertumpu pada pakem kelompok ini: sistem, lingkungan, dan batas: tiga kata kunci analisis. Setiap pemakaiannya ditulis sebagai urutan langkah yang dapat diperiksa ulang oleh pembaca lain.</p>
-  <ul>
-    <li>Tulis ulang soal kuantitas dalam campuran (mole fraction) dengan kalimat sendiri: apa datanya, apa yang dicari.</li>
-    <li>Periksa syarat berlakunya pakem pada data tersebut dan tuliskan alasan pemilihan kaidahnya di tepi pengerjaan.</li>
-    <li>Kerjakan substitusi tahap demi tahap tanpa melompat baris, jaga konsistensi satuan dan tanda pada setiap baris.</li>
-    <li>Tutup dengan uji balik: cocokkan hasil terhadap taksiran awal dan terhadap bunyi pertanyaan semula.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Satu contoh penuh membuka subbab ini: dari situasi teknik analisis terkait kuantitas dalam campuran (mole fraction) diambil kasus yang memuat kuantitas dalam campuran (mole fraction), lalu kuantitas dalam campuran (mole fraction) dikerjakan mengikuti pakem Rankine rasio kerja balik jauh lebih baik dari Carnot uap sampai diperoleh hasil yang ditafsirkan maknanya dalam situasi tersebut.</p>
-  <ul>
-    <li>Latihan meniru: selesaikan kasus sejajar dengan mengganti data kuantitas dalam campuran (mole fraction) dari contoh, tanpa mengubah urutan langkahnya.</li>
-    <li>Latihan mengubah: susun ulang kasusnya sehingga kuantitas dalam campuran (mole fraction) harus dimulai dari besaran yang berbeda, dan jelaskan penyesuaian langkahnya.</li>
-    <li>Latihan menilai: bandingkan dua pengerjaan yang sama-sama sampai ke jawaban; tentukan mana yang alasannya sah dan tulis dasar penilaiannya.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Ruang lingkup subbab ini ialah pokok judulnya di dalam teknik analisis terkait kuantitas dalam campuran (mole fraction). Ruang subbab sebelumnya ("Sejarah singkat pemahaman tentang kuantitas dalam campuran (mole fraction)") dan subbab berikutnya ("Perbandingan dengan pendekatan lain dalam kuantitas dalam campuran (mole fraction)") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Sejarah singkat pemahaman tentang kuantitas dalam campuran (mole fraction)" sebagai bekal masuk; tanpa bekal itu, kuantitas dalam campuran (mole fraction) kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Perbandingan dengan pendekatan lain dalam kuantitas dalam campuran (mole fraction)", yang memakai pokok ini sebagai langkah awal pengerjaannya. Dalam susunan cabang Konversi Energi dan Termofluida, subbab ini menempati simpul yang menghubungkan teknik analisis terkait kuantitas dalam campuran (mole fraction) dengan pakem eksergi mengukur bagian energi yang dapat menjadi kerja; menguasainya membuat pakem-pakem tetangga dalam bab ini terbaca sebagai satu kesatuan.</p>
-
-  <h4>Kesalahan umum</h4>
-  <p>Pada kuantitas dalam campuran (mole fraction), kekeliruan khas pembaca adalah tertukar antara kuantitas dalam campuran (mole fraction) dan pokok tetangga dalam bab yang sama, serta lalai menuliskan satuan atau tanda pada hasil antara. Karena itu subbab ini meletakkan dua pengerjaan berdampingan — yang keliru dan yang benar — dan meminta pembaca menemukan baris pertama yang menyimpang sebelum membaca perbaikannya.</p>
-
-  </details>
-
-  <details>
-  <summary><h3>G. Perbandingan dengan pendekatan lain dalam kuantitas dalam campuran (mole fraction)</h3></summary>
-
-  <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan kuantitas dalam campuran (mole fraction) secara tepat dalam rangkaian teknik analisis terkait kuantitas dalam campuran (mole fraction). Tujuan ini terukur dari langkah tertulis yang lengkap pada soal setara mengenai kuantitas dalam campuran (mole fraction) — bukan dari jawaban akhir yang ditebak tanpa alasan.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok perbandingan dengan pendekatan lain dalam kuantitas dalam campuran (mole fraction) dalam teknik analisis terkait kuantitas dalam campuran (mole fraction)</li>
-    <li>Kerangka: entropi generasi selalu &gt;= 0 pada sistem terisolasi; dimensi hitung terkait: proses isentropik adalah patokan ideal turbin dan kompresor</li>
-    <li>Fokus bahasan: kesalahan tafsir yang paling sering muncul pada pokok ini</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Pengertian pokok yang dikunci di subbab ini ialah kuantitas dalam campuran (mole fraction), dibaca persis dalam pakem kelompok Termodinamika Teknik: tabel uap membedakan cair jenuh, campuran, dan superheat. Pembaca dikenalkan pada kosakata pokoknya — kuantitas dalam campuran (mole fraction) — beserta notasi penulisannya sebelum masuk ke pengerjaan. Bila satu lambang muncul dalam dua konteks di teknik analisis terkait kuantitas dalam campuran (mole fraction), perbedaannya ditandai secara eksplisit agar tidak terbawa keliru ke subbab berikutnya.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Rumus tumpuan subbab ini adalah pakem kelompok berikut: sistem, lingkungan, dan batas: tiga kata kunci analisis. Hubungan itu dipakai hanya setelah syarat pada data terpenuhi, bukan dihafal lepas dari konteks kuantitas dalam campuran (mole fraction).</p>
-  <ul>
-    <li>Catat besaran yang diketahui dan yang ditanyakan pada kuantitas dalam campuran (mole fraction), lengkap dengan satuan dan tandanya.</li>
-    <li>Tentukan kaidah dari pakem di atas yang syaratnya cocok dengan data; bila syaratnya tidak terpenuhi, kembali ke definisi pada label sebelumnya.</li>
-    <li>Ganti nilai ke dalam rumus selangkah demi selangkah — satu baris untuk satu operasi — supaya titik kekeliruan mudah dilacak.</li>
-    <li>Periksa hasil dengan taksiran kasar dan dengan memasukkannya kembali ke hubungan awal; hasil baru diterima bila kedua pemeriksaan itu lolos.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Contoh yang dikerjakan sampai tuntas memakai sebuah soal terstruktur tentang teknik analisis terkait kuantitas dalam campuran (mole fraction) yang memuat kuantitas dalam campuran (mole fraction): diketahui dan ditanyakan ditulis lebih dulu, pakem Hukum I: neraca energi masuk-keluar-ubah simpanan diterapkan pada kuantitas dalam campuran (mole fraction) baris demi baris disertai alasan tiap langkah, dan hasil akhirnya ditafsirkan kembali ke bunyi soal — tidak berhenti pada angka.</p>
-  <ul>
-    <li>Soal tiruan: kerjakan kembali contoh dengan data pada kuantitas dalam campuran (mole fraction) diganti; selesaikan sebelum membuka pembahasan.</li>
-    <li>Soal ubahan: tukar besaran yang ditanyakan pada kuantitas dalam campuran (mole fraction), lalu tunjukkan langkah mana yang berubah karenanya.</li>
-    <li>Soal penalaran: periksa pengerjaan teman yang disediakan di subbab ini, temukan baris pertamanya yang keliru, dan perbaiki dengan alasan tertulis.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Di sini teknik analisis terkait kuantitas dalam campuran (mole fraction) dibatasi pada pokok judul subbab ini saja. Ruang subbab sebelumnya ("Teknik pengukuran yang terkait dengan kuantitas dalam campuran (mole fraction)") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Teknik pengukuran yang terkait dengan kuantitas dalam campuran (mole fraction)" sebagai bekal masuk; tanpa bekal itu, kuantitas dalam campuran (mole fraction) kehilangan titik berangkatnya. Sebagai subbab penutup bab, pokok ini merangkum bekal teknik analisis terkait kuantitas dalam campuran (mole fraction) untuk dipakai pada bab berikutnya, "Sintesis dan pertanyaan terbuka: kesetimbangan dan Reaksi Kimia Pengantar". Pada peta cabang Konversi Energi dan Termofluida, pokok ini bertumpu pada pakem Rankine rasio kerja balik jauh lebih baik dari Carnot uap dan menjadi prasyarat membaca pakem lain dalam bab yang sama.</p>
-
-  </details>
-
-</details>
-
-<details>
-<summary><h2>Bab 23: Sintesis dan pertanyaan terbuka: kesetimbangan dan Reaksi Kimia Pengantar</h2></summary>
-
-<p><em>Konteks bab:</em> Di dalam susunan buku, bab ini termasuk kelompok bahasan buku "Kesetimbangan dan Reaksi Kimia Pengantar" (Bidang Teknik Mesin, cabang Konversi Energi dan Termofluida, kelompok Termodinamika Teknik). Isi bab bergerak melalui pengertian sintesis dan pertanyaan terbuka buku ini dan kedudukannya dalam bab ini; Besaran penentu dan hubungan dasar sintesis dan pertanyaan terbuka buku ini; Penerapan sintesis dan pertanyaan terbuka buku ini pada kasus nyata; Batas keabsahan dan kegagalan model sintesis dan pertanyaan terbuka buku ini. Uraian lengkapnya mengikuti Batas Cakupan buku yang tertulis pada awal berkas, dengan sintesis dan pertanyaan terbuka: kesetimbangan dan Reaksi Kimia Pengantar sebagai benang merah bahasannya.</p>
-
-  <details>
-  <summary><h3>A. Pengertian sintesis dan pertanyaan terbuka buku ini dan kedudukannya dalam bab ini</h3></summary>
-
-  <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan sintesis dan pertanyaan terbuka buku ini secara tepat dalam rangkaian sintesis dan pertanyaan terbuka: kesetimbangan dan Reaksi Kimia Pengantar. Keberhasilan subbab ini tampak ketika pembaca mengerjakan ulang pokok sintesis tanpa membuka contoh dan mampu menyebutkan syarat yang membuat pengerjaannya sah.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok pengertian sintesis dalam sintesis dan pertanyaan terbuka: kesetimbangan dan Reaksi Kimia Pengantar</li>
-    <li>Pokok pertanyaan terbuka buku ini pada subbab ini</li>
-    <li>Pokok kedudukannya dalam bab ini pada subbab ini</li>
-    <li>Kerangka: Hukum I: neraca energi masuk-keluar-ubah simpanan; kerangka kerja terkait: entropi generasi selalu &gt;= 0 pada sistem terisolasi</li>
-    <li>Fokus bahasan: bagian pembentuknya beserta hubungan antarunsur</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Definisi kerja yang dipakai sejak subbab ini: sintesis dan pertanyaan terbuka buku ini dipahami mengikuti pakem kelompok Termodinamika Teknik — Rankine rasio kerja balik jauh lebih baik dari Carnot uap. Unsur istilah yang menyusunnya (sintesis; pertanyaan terbuka buku ini) diurai lebih dulu, sebab kekeliruan pada sintesis dan pertanyaan terbuka: kesetimbangan dan Reaksi Kimia Pengantar umumnya berawal dari istilah yang tertukar. Setiap lambang diperkenalkan bersama nama besaran dan satuannya, lalu dipertahankan maknanya sampai bab berakhir.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Prosedur pada sintesis dan pertanyaan terbuka buku ini bertumpu pada pakem kelompok ini: entropi generasi selalu &amp;gt;= 0 pada sistem terisolasi. Setiap pemakaiannya ditulis sebagai urutan langkah yang dapat diperiksa ulang oleh pembaca lain.</p>
-  <ul>
-    <li>Tulis ulang soal sintesis dan pertanyaan terbuka buku ini dengan kalimat sendiri: apa datanya, apa yang dicari.</li>
-    <li>Periksa syarat berlakunya pakem pada data tersebut dan tuliskan alasan pemilihan kaidahnya di tepi pengerjaan.</li>
-    <li>Kerjakan substitusi tahap demi tahap tanpa melompat baris, jaga konsistensi satuan dan tanda pada setiap baris.</li>
-    <li>Tutup dengan uji balik: cocokkan hasil terhadap taksiran awal dan terhadap bunyi pertanyaan semula.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Satu contoh penuh membuka subbab ini: dari situasi sintesis dan pertanyaan terbuka: kesetimbangan dan Reaksi Kimia Pengantar diambil kasus yang memuat sintesis, lalu sintesis dan pertanyaan terbuka buku ini dikerjakan mengikuti pakem proses isentropik adalah patokan ideal turbin dan kompresor sampai diperoleh hasil yang ditafsirkan maknanya dalam situasi tersebut.</p>
-  <ul>
-    <li>Latihan meniru: selesaikan kasus sejajar dengan mengganti data sintesis dari contoh, tanpa mengubah urutan langkahnya.</li>
-    <li>Latihan mengubah: susun ulang kasusnya sehingga sintesis dan pertanyaan terbuka buku ini harus dimulai dari besaran yang berbeda, dan jelaskan penyesuaian langkahnya.</li>
-    <li>Latihan menilai: bandingkan dua pengerjaan yang sama-sama sampai ke jawaban; tentukan mana yang alasannya sah dan tulis dasar penilaiannya.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Subbab ini hanya membahas pokok pada judulnya dalam sintesis dan pertanyaan terbuka: kesetimbangan dan Reaksi Kimia Pengantar. Ruang subbab berikutnya ("Besaran penentu dan hubungan dasar sintesis dan pertanyaan terbuka buku ini") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Sebagai subbab pembuka, sintesis dan pertanyaan terbuka buku ini meletakkan bekal bagi seluruh rangkaian sintesis dan pertanyaan terbuka: kesetimbangan dan Reaksi Kimia Pengantar. Ke depan, hasilnya diteruskan ke "Besaran penentu dan hubungan dasar sintesis dan pertanyaan terbuka buku ini", yang memakai pokok ini sebagai langkah awal pengerjaannya. Dalam susunan cabang Konversi Energi dan Termofluida, subbab ini menempati simpul yang menghubungkan sintesis dan pertanyaan terbuka: kesetimbangan dan Reaksi Kimia Pengantar dengan pakem sistem, lingkungan, dan batas: tiga kata kunci analisis; menguasainya membuat pakem-pakem tetangga dalam bab ini terbaca sebagai satu kesatuan.</p>
-
-  </details>
-
-  <details>
-  <summary><h3>B. Besaran penentu dan hubungan dasar sintesis dan pertanyaan terbuka buku ini</h3></summary>
-
-  <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan sintesis dan pertanyaan terbuka buku ini secara tepat dalam rangkaian sintesis dan pertanyaan terbuka: kesetimbangan dan Reaksi Kimia Pengantar. Pada akhir subbab, pembaca sanggup membedakan sintesis dari pertanyaan terbuka buku ini dan memilih pendekatan yang tepat untuk masing-masing di dalam sintesis dan pertanyaan terbuka: kesetimbangan dan Reaksi Kimia Pengantar.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok besaran penentu dalam sintesis dan pertanyaan terbuka: kesetimbangan dan Reaksi Kimia Pengantar</li>
-    <li>Pokok hubungan dasar sintesis pada subbab ini</li>
-    <li>Pokok pertanyaan terbuka buku ini pada subbab ini</li>
-    <li>Kerangka: entropi generasi selalu &gt;= 0 pada sistem terisolasi; kerangka kerja terkait: sistem, lingkungan, dan batas: tiga kata kunci analisis</li>
-    <li>Fokus bahasan: kesalahan tafsir yang paling sering muncul pada pokok ini</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Pengertian pokok yang dikunci di subbab ini ialah sintesis dan pertanyaan terbuka buku ini, dibaca persis dalam pakem kelompok Termodinamika Teknik: sistem, lingkungan, dan batas: tiga kata kunci analisis. Istilah penyusunnya — sintesis; pertanyaan terbuka buku ini — didefinisikan satu per satu sebelum dipakai, dan istilah yang mirip tetapi berlainan makna ditegaskan batasnya terhadap pokok tetangga di dalam sintesis dan pertanyaan terbuka: kesetimbangan dan Reaksi Kimia Pengantar. Notasi serta singkatan ditulis lengkap saat pertama kali muncul (nama besaran, simbol, dan satuannya bila ada), kemudian dipakai secara konsisten sampai akhir bab; lambang yang sama tidak dibiarkan bergeser arti antar subbab.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Rumus tumpuan subbab ini adalah pakem kelompok berikut: entropi generasi selalu &amp;gt;= 0 pada sistem terisolasi. Hubungan itu dipakai hanya setelah syarat pada data terpenuhi, bukan dihafal lepas dari konteks sintesis dan pertanyaan terbuka buku ini.</p>
-  <ul>
-    <li>Catat besaran yang diketahui dan yang ditanyakan pada sintesis dan pertanyaan terbuka buku ini, lengkap dengan satuan dan tandanya.</li>
-    <li>Tentukan kaidah dari pakem di atas yang syaratnya cocok dengan data; bila syaratnya tidak terpenuhi, kembali ke definisi pada label sebelumnya.</li>
-    <li>Ganti nilai ke dalam rumus selangkah demi selangkah — satu baris untuk satu operasi — supaya titik kekeliruan mudah dilacak.</li>
-    <li>Periksa hasil dengan taksiran kasar dan dengan memasukkannya kembali ke hubungan awal; hasil baru diterima bila kedua pemeriksaan itu lolos.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Contoh yang dikerjakan sampai tuntas memakai sebuah soal terstruktur tentang sintesis dan pertanyaan terbuka: kesetimbangan dan Reaksi Kimia Pengantar yang memuat sintesis: diketahui dan ditanyakan ditulis lebih dulu, pakem Hukum I: neraca energi masuk-keluar-ubah simpanan diterapkan pada sintesis dan pertanyaan terbuka buku ini baris demi baris disertai alasan tiap langkah, dan hasil akhirnya ditafsirkan kembali ke bunyi soal — tidak berhenti pada angka.</p>
-  <ul>
-    <li>Soal tiruan: kerjakan kembali contoh dengan data pada sintesis diganti; selesaikan sebelum membuka pembahasan.</li>
-    <li>Soal ubahan: tukar besaran yang ditanyakan pada sintesis dan pertanyaan terbuka buku ini, lalu tunjukkan langkah mana yang berubah karenanya.</li>
-    <li>Soal penalaran: periksa pengerjaan teman yang disediakan di subbab ini, temukan baris pertamanya yang keliru, dan perbaiki dengan alasan tertulis.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Di sini sintesis dan pertanyaan terbuka: kesetimbangan dan Reaksi Kimia Pengantar dibatasi pada pokok judul subbab ini saja. Ruang subbab sebelumnya ("Pengertian sintesis dan pertanyaan terbuka buku ini dan kedudukannya dalam bab ini") dan subbab berikutnya ("Penerapan sintesis dan pertanyaan terbuka buku ini pada kasus nyata") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Pengertian sintesis dan pertanyaan terbuka buku ini dan kedudukannya dalam bab ini" sebagai bekal masuk; tanpa bekal itu, sintesis dan pertanyaan terbuka buku ini kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Penerapan sintesis dan pertanyaan terbuka buku ini pada kasus nyata", yang memakai pokok ini sebagai langkah awal pengerjaannya. Pada peta cabang Konversi Energi dan Termofluida, pokok ini bertumpu pada pakem Rankine rasio kerja balik jauh lebih baik dari Carnot uap dan menjadi prasyarat membaca pakem lain dalam bab yang sama.</p>
-
-  <h4>Kesalahan umum</h4>
-  <p>Kekeliruan yang paling sering muncul pada sintesis dan pertanyaan terbuka buku ini ialah melompat ke hitungan sebelum memeriksa syarat kaidah yang dipakai (entropi generasi selalu &amp;gt;= 0 pada sistem terisolasi); hasilnya tampak rapi padahal tidak berlaku. Subbab ini menandai titik periksa syarat itu secara eksplisit dan menampilkan satu pengerjaan keliru yang lalu diperbaiki baris demi baris.</p>
-
-  </details>
-
-  <details>
-  <summary><h3>C. Penerapan sintesis dan pertanyaan terbuka buku ini pada kasus nyata</h3></summary>
-
-  <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan sintesis dan pertanyaan terbuka buku ini secara tepat dalam rangkaian sintesis dan pertanyaan terbuka: kesetimbangan dan Reaksi Kimia Pengantar. Pembaca dinyatakan tuntas bila sanggup memeriksa kewajaran hasil sintesis dan menunjukkan letak kekeliruan pada pengerjaan yang sengaja dibuat menyimpang.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok penerapan sintesis dalam sintesis dan pertanyaan terbuka: kesetimbangan dan Reaksi Kimia Pengantar</li>
-    <li>Pokok pertanyaan terbuka buku ini pada kasus nyata pada subbab ini</li>
-    <li>Kerangka: proses isentropik adalah patokan ideal turbin dan kompresor; kerangka kerja terkait: Rankine rasio kerja balik jauh lebih baik dari Carnot uap</li>
-    <li>Fokus bahasan: bagian pembentuknya beserta hubungan antarunsur</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Pengertian pokok yang dikunci di subbab ini ialah sintesis dan pertanyaan terbuka buku ini, dibaca persis dalam pakem kelompok Termodinamika Teknik: entropi generasi selalu &amp;gt;= 0 pada sistem terisolasi. Pembaca dikenalkan pada kosakata pokoknya — sintesis; pertanyaan terbuka buku ini — beserta notasi penulisannya sebelum masuk ke pengerjaan. Bila satu lambang muncul dalam dua konteks di sintesis dan pertanyaan terbuka: kesetimbangan dan Reaksi Kimia Pengantar, perbedaannya ditandai secara eksplisit agar tidak terbawa keliru ke subbab berikutnya.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Rumus tumpuan subbab ini adalah pakem kelompok berikut: Rankine rasio kerja balik jauh lebih baik dari Carnot uap. Hubungan itu dipakai hanya setelah syarat pada data terpenuhi, bukan dihafal lepas dari konteks sintesis dan pertanyaan terbuka buku ini.</p>
-  <ul>
-    <li>Catat besaran yang diketahui dan yang ditanyakan pada sintesis dan pertanyaan terbuka buku ini, lengkap dengan satuan dan tandanya.</li>
-    <li>Tentukan kaidah dari pakem di atas yang syaratnya cocok dengan data; bila syaratnya tidak terpenuhi, kembali ke definisi pada label sebelumnya.</li>
-    <li>Ganti nilai ke dalam rumus selangkah demi selangkah — satu baris untuk satu operasi — supaya titik kekeliruan mudah dilacak.</li>
-    <li>Periksa hasil dengan taksiran kasar dan dengan memasukkannya kembali ke hubungan awal; hasil baru diterima bila kedua pemeriksaan itu lolos.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Contoh yang dikerjakan sampai tuntas memakai sebuah soal terstruktur tentang sintesis dan pertanyaan terbuka: kesetimbangan dan Reaksi Kimia Pengantar yang memuat sintesis: diketahui dan ditanyakan ditulis lebih dulu, pakem Hukum I: neraca energi masuk-keluar-ubah simpanan diterapkan pada sintesis dan pertanyaan terbuka buku ini baris demi baris disertai alasan tiap langkah, dan hasil akhirnya ditafsirkan kembali ke bunyi soal — tidak berhenti pada angka.</p>
-  <ul>
-    <li>Soal tiruan: kerjakan kembali contoh dengan data pada sintesis diganti; selesaikan sebelum membuka pembahasan.</li>
-    <li>Soal ubahan: tukar besaran yang ditanyakan pada sintesis dan pertanyaan terbuka buku ini, lalu tunjukkan langkah mana yang berubah karenanya.</li>
-    <li>Soal penalaran: periksa pengerjaan teman yang disediakan di subbab ini, temukan baris pertamanya yang keliru, dan perbaiki dengan alasan tertulis.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Ruang lingkup subbab ini ialah pokok judulnya di dalam sintesis dan pertanyaan terbuka: kesetimbangan dan Reaksi Kimia Pengantar. Ruang subbab sebelumnya ("Besaran penentu dan hubungan dasar sintesis dan pertanyaan terbuka buku ini") dan subbab berikutnya ("Batas keabsahan dan kegagalan model sintesis dan pertanyaan terbuka buku ini") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Besaran penentu dan hubungan dasar sintesis dan pertanyaan terbuka buku ini" sebagai bekal masuk; tanpa bekal itu, sintesis dan pertanyaan terbuka buku ini kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Batas keabsahan dan kegagalan model sintesis dan pertanyaan terbuka buku ini", yang memakai pokok ini sebagai langkah awal pengerjaannya. Pada peta cabang Konversi Energi dan Termofluida, pokok ini bertumpu pada pakem tabel uap membedakan cair jenuh, campuran, dan superheat dan menjadi prasyarat membaca pakem lain dalam bab yang sama.</p>
-
-  <h4>Kesalahan umum</h4>
-  <p>Kekeliruan yang paling sering muncul pada sintesis dan pertanyaan terbuka buku ini ialah melompat ke hitungan sebelum memeriksa syarat kaidah yang dipakai (Rankine rasio kerja balik jauh lebih baik dari Carnot uap); hasilnya tampak rapi padahal tidak berlaku. Subbab ini menandai titik periksa syarat itu secara eksplisit dan menampilkan satu pengerjaan keliru yang lalu diperbaiki baris demi baris.</p>
-
-  </details>
-
-  <details>
-  <summary><h3>D. Batas keabsahan dan kegagalan model sintesis dan pertanyaan terbuka buku ini</h3></summary>
-
-  <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan sintesis dan pertanyaan terbuka buku ini secara tepat dalam rangkaian sintesis dan pertanyaan terbuka: kesetimbangan dan Reaksi Kimia Pengantar. Keberhasilan subbab ini tampak ketika pembaca mengerjakan ulang pokok sintesis tanpa membuka contoh dan mampu menyebutkan syarat yang membuat pengerjaannya sah.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok batas keabsahan dalam sintesis dan pertanyaan terbuka: kesetimbangan dan Reaksi Kimia Pengantar</li>
-    <li>Pokok kegagalan model sintesis pada subbab ini</li>
-    <li>Pokok pertanyaan terbuka buku ini pada subbab ini</li>
-    <li>Kerangka: proses isentropik adalah patokan ideal turbin dan kompresor; kerangka kerja terkait: Rankine rasio kerja balik jauh lebih baik dari Carnot uap</li>
-    <li>Fokus bahasan: kesalahan tafsir yang paling sering muncul pada pokok ini</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Definisi kerja yang dipakai sejak subbab ini: sintesis dan pertanyaan terbuka buku ini dipahami mengikuti pakem kelompok Termodinamika Teknik — Hukum I: neraca energi masuk-keluar-ubah simpanan. Unsur istilah yang menyusunnya (sintesis; pertanyaan terbuka buku ini) diurai lebih dulu, sebab kekeliruan pada sintesis dan pertanyaan terbuka: kesetimbangan dan Reaksi Kimia Pengantar umumnya berawal dari istilah yang tertukar. Setiap lambang diperkenalkan bersama nama besaran dan satuannya, lalu dipertahankan maknanya sampai bab berakhir.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Prosedur pada sintesis dan pertanyaan terbuka buku ini bertumpu pada pakem kelompok ini: proses isentropik adalah patokan ideal turbin dan kompresor. Setiap pemakaiannya ditulis sebagai urutan langkah yang dapat diperiksa ulang oleh pembaca lain.</p>
-  <ul>
-    <li>Tulis ulang soal sintesis dan pertanyaan terbuka buku ini dengan kalimat sendiri: apa datanya, apa yang dicari.</li>
-    <li>Periksa syarat berlakunya pakem pada data tersebut dan tuliskan alasan pemilihan kaidahnya di tepi pengerjaan.</li>
-    <li>Kerjakan substitusi tahap demi tahap tanpa melompat baris, jaga konsistensi satuan dan tanda pada setiap baris.</li>
-    <li>Tutup dengan uji balik: cocokkan hasil terhadap taksiran awal dan terhadap bunyi pertanyaan semula.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Satu contoh penuh membuka subbab ini: dari situasi sintesis dan pertanyaan terbuka: kesetimbangan dan Reaksi Kimia Pengantar diambil kasus yang memuat sintesis, lalu sintesis dan pertanyaan terbuka buku ini dikerjakan mengikuti pakem eksergi mengukur bagian energi yang dapat menjadi kerja sampai diperoleh hasil yang ditafsirkan maknanya dalam situasi tersebut.</p>
-  <ul>
-    <li>Latihan meniru: selesaikan kasus sejajar dengan mengganti data sintesis dari contoh, tanpa mengubah urutan langkahnya.</li>
-    <li>Latihan mengubah: susun ulang kasusnya sehingga sintesis dan pertanyaan terbuka buku ini harus dimulai dari besaran yang berbeda, dan jelaskan penyesuaian langkahnya.</li>
-    <li>Latihan menilai: bandingkan dua pengerjaan yang sama-sama sampai ke jawaban; tentukan mana yang alasannya sah dan tulis dasar penilaiannya.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Subbab ini hanya membahas pokok pada judulnya dalam sintesis dan pertanyaan terbuka: kesetimbangan dan Reaksi Kimia Pengantar. Ruang subbab sebelumnya ("Penerapan sintesis dan pertanyaan terbuka buku ini pada kasus nyata") dan subbab berikutnya ("Salah tafsir yang lazim mengenai sintesis dan pertanyaan terbuka buku ini") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Penerapan sintesis dan pertanyaan terbuka buku ini pada kasus nyata" sebagai bekal masuk; tanpa bekal itu, sintesis dan pertanyaan terbuka buku ini kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Salah tafsir yang lazim mengenai sintesis dan pertanyaan terbuka buku ini", yang memakai pokok ini sebagai langkah awal pengerjaannya. Dalam susunan cabang Konversi Energi dan Termofluida, subbab ini menempati simpul yang menghubungkan sintesis dan pertanyaan terbuka: kesetimbangan dan Reaksi Kimia Pengantar dengan pakem sistem, lingkungan, dan batas: tiga kata kunci analisis; menguasainya membuat pakem-pakem tetangga dalam bab ini terbaca sebagai satu kesatuan.</p>
-
-  </details>
-
-  <details>
-  <summary><h3>E. Salah tafsir yang lazim mengenai sintesis dan pertanyaan terbuka buku ini</h3></summary>
-
-  <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan sintesis dan pertanyaan terbuka buku ini secara tepat dalam rangkaian sintesis dan pertanyaan terbuka: kesetimbangan dan Reaksi Kimia Pengantar. Pembaca dinyatakan tuntas bila sanggup memeriksa kewajaran hasil sintesis dan menunjukkan letak kekeliruan pada pengerjaan yang sengaja dibuat menyimpang.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok salah tafsir yang lazim mengenai sintesis dalam sintesis dan pertanyaan terbuka: kesetimbangan dan Reaksi Kimia Pengantar</li>
-    <li>Pokok pertanyaan terbuka buku ini pada subbab ini</li>
-    <li>Kerangka: tabel uap membedakan cair jenuh, campuran, dan superheat; dimensi hitung terkait: entropi generasi selalu &gt;= 0 pada sistem terisolasi</li>
-    <li>Fokus bahasan: batas penggunaannya di luar konteks bab ini</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Definisi kerja yang dipakai sejak subbab ini: sintesis dan pertanyaan terbuka buku ini dipahami mengikuti pakem kelompok Termodinamika Teknik — eksergi mengukur bagian energi yang dapat menjadi kerja. Unsur istilah yang menyusunnya (sintesis; pertanyaan terbuka buku ini) diurai lebih dulu, sebab kekeliruan pada sintesis dan pertanyaan terbuka: kesetimbangan dan Reaksi Kimia Pengantar umumnya berawal dari istilah yang tertukar. Setiap lambang diperkenalkan bersama nama besaran dan satuannya, lalu dipertahankan maknanya sampai bab berakhir.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Prosedur pada sintesis dan pertanyaan terbuka buku ini bertumpu pada pakem kelompok ini: Rankine rasio kerja balik jauh lebih baik dari Carnot uap. Setiap pemakaiannya ditulis sebagai urutan langkah yang dapat diperiksa ulang oleh pembaca lain.</p>
-  <ul>
-    <li>Tulis ulang soal sintesis dan pertanyaan terbuka buku ini dengan kalimat sendiri: apa datanya, apa yang dicari.</li>
-    <li>Periksa syarat berlakunya pakem pada data tersebut dan tuliskan alasan pemilihan kaidahnya di tepi pengerjaan.</li>
-    <li>Kerjakan substitusi tahap demi tahap tanpa melompat baris, jaga konsistensi satuan dan tanda pada setiap baris.</li>
-    <li>Tutup dengan uji balik: cocokkan hasil terhadap taksiran awal dan terhadap bunyi pertanyaan semula.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Satu contoh penuh membuka subbab ini: dari situasi sintesis dan pertanyaan terbuka: kesetimbangan dan Reaksi Kimia Pengantar diambil kasus yang memuat sintesis, lalu sintesis dan pertanyaan terbuka buku ini dikerjakan mengikuti pakem proses isentropik adalah patokan ideal turbin dan kompresor sampai diperoleh hasil yang ditafsirkan maknanya dalam situasi tersebut.</p>
-  <ul>
-    <li>Latihan meniru: selesaikan kasus sejajar dengan mengganti data sintesis dari contoh, tanpa mengubah urutan langkahnya.</li>
-    <li>Latihan mengubah: susun ulang kasusnya sehingga sintesis dan pertanyaan terbuka buku ini harus dimulai dari besaran yang berbeda, dan jelaskan penyesuaian langkahnya.</li>
-    <li>Latihan menilai: bandingkan dua pengerjaan yang sama-sama sampai ke jawaban; tentukan mana yang alasannya sah dan tulis dasar penilaiannya.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Subbab ini hanya membahas pokok pada judulnya dalam sintesis dan pertanyaan terbuka: kesetimbangan dan Reaksi Kimia Pengantar. Ruang subbab sebelumnya ("Batas keabsahan dan kegagalan model sintesis dan pertanyaan terbuka buku ini") dan subbab berikutnya ("Sejarah singkat pemahaman tentang sintesis dan pertanyaan terbuka buku ini") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Batas keabsahan dan kegagalan model sintesis dan pertanyaan terbuka buku ini" sebagai bekal masuk; tanpa bekal itu, sintesis dan pertanyaan terbuka buku ini kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Sejarah singkat pemahaman tentang sintesis dan pertanyaan terbuka buku ini", yang memakai pokok ini sebagai langkah awal pengerjaannya. Dalam susunan cabang Konversi Energi dan Termofluida, subbab ini menempati simpul yang menghubungkan sintesis dan pertanyaan terbuka: kesetimbangan dan Reaksi Kimia Pengantar dengan pakem Hukum I: neraca energi masuk-keluar-ubah simpanan; menguasainya membuat pakem-pakem tetangga dalam bab ini terbaca sebagai satu kesatuan.</p>
-
-  <h4>Kesalahan umum</h4>
-  <p>Pada sintesis dan pertanyaan terbuka buku ini, kekeliruan khas pembaca adalah tertukar antara sintesis dan pertanyaan terbuka buku ini, serta lalai menuliskan satuan atau tanda pada hasil antara. Karena itu subbab ini meletakkan dua pengerjaan berdampingan — yang keliru dan yang benar — dan meminta pembaca menemukan baris pertama yang menyimpang sebelum membaca perbaikannya.</p>
-
-  </details>
-
-  <details>
-  <summary><h3>F. Sejarah singkat pemahaman tentang sintesis dan pertanyaan terbuka buku ini</h3></summary>
-
-  <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan sintesis dan pertanyaan terbuka buku ini secara tepat dalam rangkaian sintesis dan pertanyaan terbuka: kesetimbangan dan Reaksi Kimia Pengantar. Tujuan ini terukur dari langkah tertulis yang lengkap pada soal setara mengenai sintesis — bukan dari jawaban akhir yang ditebak tanpa alasan.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok sejarah singkat pemahaman tentang sintesis dalam sintesis dan pertanyaan terbuka: kesetimbangan dan Reaksi Kimia Pengantar</li>
-    <li>Pokok pertanyaan terbuka buku ini pada subbab ini</li>
-    <li>Kerangka: proses isentropik adalah patokan ideal turbin dan kompresor; dimensi hitung terkait: Rankine rasio kerja balik jauh lebih baik dari Carnot uap</li>
-    <li>Fokus bahasan: besaran penentu hasil pada pokok ini</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Subbab ini membuka dengan menegaskan arti sintesis dan pertanyaan terbuka buku ini sebagaimana dirumuskan pakem kelompok Termodinamika Teknik: proses isentropik adalah patokan ideal turbin dan kompresor. Istilah penyusunnya — sintesis; pertanyaan terbuka buku ini — didefinisikan satu per satu sebelum dipakai, dan istilah yang mirip tetapi berlainan makna ditegaskan batasnya terhadap pokok tetangga di dalam sintesis dan pertanyaan terbuka: kesetimbangan dan Reaksi Kimia Pengantar. Notasi serta singkatan ditulis lengkap saat pertama kali muncul (nama besaran, simbol, dan satuannya bila ada), kemudian dipakai secara konsisten sampai akhir bab; lambang yang sama tidak dibiarkan bergeser arti antar subbab.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Kaidah hitung yang mengatur sintesis dan pertanyaan terbuka buku ini diringkas oleh pakem kelompok berikut: Hukum I: neraca energi masuk-keluar-ubah simpanan. Subbab ini menurunkan kaidah itu dari definisi, lalu memakainya dalam prosedur baku berikut.</p>
-  <ul>
-    <li>Berangkat dari definisi sintesis dan pertanyaan terbuka buku ini pada label sebelumnya, tuliskan hubungan yang menghubungkan besaran diketahui dengan yang ditanyakan.</li>
-    <li>Susun data ke bentuk yang diminta kaidah (samakan satuan, rapikan tanda, kelompokkan suku sejenis bila ada).</li>
-    <li>Jalankan prosedur baris demi baris; di setiap pergantian baris, sebutkan kaidah yang dipakai agar pengerjaan dapat diaudit.</li>
-    <li>Nilai hasil dengan dua cara: taksiran kewajaran dan pengerjaan balik dari jawaban menuju data awal.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Contoh terpandu pada subbab ini menuntaskan satu kasus sintesis dari awal sampai akhir: rumusan soal, penerapan pakem tabel uap membedakan cair jenuh, campuran, dan superheat pada sintesis dan pertanyaan terbuka buku ini, sampai penafsiran hasil — setiap baris hitungan diberi keterangan kaidah yang sedang dipakai.</p>
-  <ul>
-    <li>Kerjakan soal dengan pola contoh tetapi data sintesis yang baru; kunci hanya memuat hasil akhir, jadi langkah harus ditulis lengkap.</li>
-    <li>Buat satu soal setara tentang sintesis dan pertanyaan terbuka buku ini dari konteks bab ini, tukarkan dengan pembaca lain, dan nilai pengerjaannya memakai daftar periksa subbab ini.</li>
-    <li>Tutup subbab dengan satu soal campuran yang memadukan subbab ini dengan subbab sebelumnya dalam bab yang sama.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Ruang lingkup subbab ini ialah pokok judulnya di dalam sintesis dan pertanyaan terbuka: kesetimbangan dan Reaksi Kimia Pengantar. Ruang subbab sebelumnya ("Salah tafsir yang lazim mengenai sintesis dan pertanyaan terbuka buku ini") dan subbab berikutnya ("Sintesis sementara mengenai sintesis dan pertanyaan terbuka buku ini") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Salah tafsir yang lazim mengenai sintesis dan pertanyaan terbuka buku ini" sebagai bekal masuk; tanpa bekal itu, sintesis dan pertanyaan terbuka buku ini kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Sintesis sementara mengenai sintesis dan pertanyaan terbuka buku ini", yang memakai pokok ini sebagai langkah awal pengerjaannya. Kedudukan subbab ini pada cabang Konversi Energi dan Termofluida ditopang oleh pakem entropi generasi selalu &amp;gt;= 0 pada sistem terisolasi; dari simpul itulah jalur belajar diteruskan ke pokok lain yang memakai hasil sintesis dan pertanyaan terbuka buku ini sebagai bahan mentahnya.</p>
-
-  </details>
-
-  <details>
-  <summary><h3>G. Sintesis sementara mengenai sintesis dan pertanyaan terbuka buku ini</h3></summary>
-
-  <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan sintesis dan pertanyaan terbuka buku ini secara tepat dalam rangkaian sintesis dan pertanyaan terbuka: kesetimbangan dan Reaksi Kimia Pengantar. Tujuan ini terukur dari langkah tertulis yang lengkap pada soal setara mengenai sintesis — bukan dari jawaban akhir yang ditebak tanpa alasan.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok sintesis sementara mengenai sintesis dalam sintesis dan pertanyaan terbuka: kesetimbangan dan Reaksi Kimia Pengantar</li>
-    <li>Pokok pertanyaan terbuka buku ini pada subbab ini</li>
-    <li>Kerangka: sistem, lingkungan, dan batas: tiga kata kunci analisis; kerangka kerja terkait: tabel uap membedakan cair jenuh, campuran, dan superheat</li>
-    <li>Fokus bahasan: butir yang diteruskan dari pokok ini ke subbab berikutnya</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Definisi kerja yang dipakai sejak subbab ini: sintesis dan pertanyaan terbuka buku ini dipahami mengikuti pakem kelompok Termodinamika Teknik — proses isentropik adalah patokan ideal turbin dan kompresor. Istilah penyusunnya — sintesis; pertanyaan terbuka buku ini — didefinisikan satu per satu sebelum dipakai, dan istilah yang mirip tetapi berlainan makna ditegaskan batasnya terhadap pokok tetangga di dalam sintesis dan pertanyaan terbuka: kesetimbangan dan Reaksi Kimia Pengantar. Notasi serta singkatan ditulis lengkap saat pertama kali muncul (nama besaran, simbol, dan satuannya bila ada), kemudian dipakai secara konsisten sampai akhir bab; lambang yang sama tidak dibiarkan bergeser arti antar subbab.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Prosedur pada sintesis dan pertanyaan terbuka buku ini bertumpu pada pakem kelompok ini: Rankine rasio kerja balik jauh lebih baik dari Carnot uap. Setiap pemakaiannya ditulis sebagai urutan langkah yang dapat diperiksa ulang oleh pembaca lain.</p>
-  <ul>
-    <li>Tulis ulang soal sintesis dan pertanyaan terbuka buku ini dengan kalimat sendiri: apa datanya, apa yang dicari.</li>
-    <li>Periksa syarat berlakunya pakem pada data tersebut dan tuliskan alasan pemilihan kaidahnya di tepi pengerjaan.</li>
-    <li>Kerjakan substitusi tahap demi tahap tanpa melompat baris, jaga konsistensi satuan dan tanda pada setiap baris.</li>
-    <li>Tutup dengan uji balik: cocokkan hasil terhadap taksiran awal dan terhadap bunyi pertanyaan semula.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Satu contoh penuh membuka subbab ini: dari situasi sintesis dan pertanyaan terbuka: kesetimbangan dan Reaksi Kimia Pengantar diambil kasus yang memuat sintesis, lalu sintesis dan pertanyaan terbuka buku ini dikerjakan mengikuti pakem tabel uap membedakan cair jenuh, campuran, dan superheat sampai diperoleh hasil yang ditafsirkan maknanya dalam situasi tersebut.</p>
-  <ul>
-    <li>Latihan meniru: selesaikan kasus sejajar dengan mengganti data sintesis dari contoh, tanpa mengubah urutan langkahnya.</li>
-    <li>Latihan mengubah: susun ulang kasusnya sehingga sintesis dan pertanyaan terbuka buku ini harus dimulai dari besaran yang berbeda, dan jelaskan penyesuaian langkahnya.</li>
-    <li>Latihan menilai: bandingkan dua pengerjaan yang sama-sama sampai ke jawaban; tentukan mana yang alasannya sah dan tulis dasar penilaiannya.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Di sini sintesis dan pertanyaan terbuka: kesetimbangan dan Reaksi Kimia Pengantar dibatasi pada pokok judul subbab ini saja. Ruang subbab sebelumnya ("Sejarah singkat pemahaman tentang sintesis dan pertanyaan terbuka buku ini") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Sejarah singkat pemahaman tentang sintesis dan pertanyaan terbuka buku ini" sebagai bekal masuk; tanpa bekal itu, sintesis dan pertanyaan terbuka buku ini kehilangan titik berangkatnya. Sebagai subbab penutup, pokok ini menjadi bekal akhir buku dan jembatan ke buku lain dalam kelompok Termodinamika Teknik. Dalam susunan cabang Konversi Energi dan Termofluida, subbab ini menempati simpul yang menghubungkan sintesis dan pertanyaan terbuka: kesetimbangan dan Reaksi Kimia Pengantar dengan pakem sistem, lingkungan, dan batas: tiga kata kunci analisis; menguasainya membuat pakem-pakem tetangga dalam bab ini terbaca sebagai satu kesatuan.</p>
-
-  </details>
-
-</details>
+<h2>Daftar Pustaka</h2>
+<ul>
+<li>Borgnakke, C., &amp; Sonntag, R. E. (2019). <em>Fundamentals of Thermodynamics</em> (10th ed.). Hoboken, NJ: John Wiley &amp; Sons. ISBN 978-1-119-49496-6.</li>
+<li>Çengel, Y. A., Boles, M. A., &amp; Kanoğlu, M. (2019). <em>Thermodynamics: An Engineering Approach</em> (9th ed.). New York: McGraw-Hill Education. ISBN 978-1-259-82267-4 (edisi SI: ISBN 978-981-315-787-3).</li>
+<li>Moran, M. J., Shapiro, H. N., Boettner, D. D., &amp; Bailey, M. B. (2018). <em>Fundamentals of Engineering Thermodynamics</em> (9th ed.). Hoboken, NJ: John Wiley &amp; Sons. ISBN 978-1-119-39138-8.</li>
+</ul>
