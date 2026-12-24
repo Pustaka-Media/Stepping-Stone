@@ -82,7 +82,7 @@
   <h4>Rumus &amp; prosedur</h4><p>Pastikan konversi 1 cm = 10^7 nm atau 1 m = 10^9 nm saat menghitung densitas teoretis.</p>
   <h4>Contoh &amp; latihan</h4><p>Jari-jari atom besi 0,124 nm = 1,24 Å; volume kubus sisi 0,287 nm adalah 0,0236 nm³ = 2,36×10^-23 cm³. Konversikan 0,361 nm menjadi cm.</p>
   <h4>Batas Cakupan</h4><p>Cacat kristal dibahas di Buku 03 dan difusi di Buku 04.</p>
-  <h4>Keterkaitan</h4><p>Acuan seluruh Bab 2 hingga Bab 19.</p>
+  <h4>Keterkaitan</h4><p>Acuan seluruh Bab 2 hingga Bab 18.</p>
   <h4>Kesalahan umum</h4><p>Lupa pangkat tiga saat mengonversi nm ke cm untuk volume sel satuan.</p>
   </details>
 </details>
@@ -183,7 +183,7 @@
   <h4>Rumus &amp; prosedur</h4><p>Identifikasi jumlah elektron valensi untuk menentukan jumlah ikatan kovalen tetangga (aturan 8-N).</p>
   <h4>Contoh &amp; latihan</h4><p>Intan murni hanya punya ikatan kovalen sp³ sehingga luar biasa keras dan memiliki konduktivitas termal tinggi (lewat getaran fonon), tetapi bersifat isolator listrik karena elektron terkunci rapat. Bandingkan dengan grafit sp².</p>
   <h4>Batas Cakupan</h4><p>Perhitungan orbital molekul LCAO di luar lingkup pengantar.</p>
-  <h4>Keterkaitan</h4><p>Dasar rantai polimer Bab 11.</p>
+  <h4>Keterkaitan</h4><p>Dasar rantai polimer Bab 10.</p>
   <h4>Kesalahan umum</h4><p>Menganggap ikatan kovalen tidak kuat karena banyak polimer bertitik lebur rendah (yang sebenarnya putus adalah ikatan sekunder antar-rantai!).</p>
   </details>
   <details>
@@ -240,7 +240,7 @@
   <h4>Rumus &amp; prosedur</h4><p>Perkirakan kenaikan titik didih seiring bertambahnya massa molekul (luas kontak).</p>
   <h4>Contoh &amp; latihan</h4><p>Gas metana (CH4) mudah menguap pada -161 °C, tetapi rantai panjang polietilena (CH2)_n berupa padatan liat di suhu ruang karena ribuan interaksi van der Waals bekerja serentak! Jelaskan efek panjang rantai.</p>
   <h4>Batas Cakupan</h4><p>Tidak dibahas gaya Casimir kuantum.</p>
-  <h4>Keterkaitan</h4><p>Penting untuk memahami titik lebur polimer Bab 11.</p>
+  <h4>Keterkaitan</h4><p>Penting untuk memahami titik lebur polimer Bab 10.</p>
   <h4>Kesalahan umum</h4><p>Menganggap gaya van der Waals sama sekali tidak berpengaruh pada sifat mekanis plastik.</p>
   </details>
   <details>
@@ -253,7 +253,7 @@
   <h4>Rumus &amp; prosedur</h4><p>Identifikasi gugus amida (-CONH-) atau hidroksil (-OH) pada polimer untuk memprediksi serapan air.</p>
   <h4>Contoh &amp; latihan</h4><p>Nilon (poliamida) memiliki kekuatan tarik dan titik lebur jauh lebih tinggi dari polietilena berkat ikatan hidrogen antar-rantai, tetapi juga lebih mudah menyerap kelembapan udara! Jelaskan mengapa es mengapung di air.</p>
   <h4>Batas Cakupan</h4><p>Tidak membahas pelipatan protein biologis.</p>
-  <h4>Keterkaitan</h4><p>Relevan bagi ketahanan polimer Bab 14.</p>
+  <h4>Keterkaitan</h4><p>Relevan bagi ketahanan polimer Bab 10 dan perbandingan empat kelas pada Bab 14.</p>
   <h4>Kesalahan umum</h4><p>Mengira polimer poliamida bersifat kedap air 100% seperti HDPE.</p>
   </details>
   <details>
@@ -266,7 +266,7 @@
   <h4>Rumus &amp; prosedur</h4><p>Bandingkan k_B·T terhadap energi ikatan sekunder vs kovalen C-C (~347 kJ/mol).</p>
   <h4>Contoh &amp; latihan</h4><p>Ikatan kovalen di tulang punggung polietilena tetap utuh saat plastik dilelehkan pada 130 °C; hanya interaksi lemah antar-rantai yang terbuka sehingga mudah dicetak ulang! Jelaskan bedanya pada termoset epoksi.</p>
   <h4>Batas Cakupan</h4><p>Rincian kinetika relaksasi viskoelastis dibahas di ilmu polimer.</p>
-  <h4>Keterkaitan</h4><p>Jembatan ke Bab 11.</p>
+  <h4>Keterkaitan</h4><p>Jembatan ke Bab 10.</p>
   <h4>Kesalahan umum</h4><p>Mengira melelehkan plastik berarti memutus seluruh ikatan kovalen karbon-karbon.</p>
   </details>
   <details>
@@ -345,7 +345,7 @@
   <p><strong>Brief:</strong></p>
   <h4>Tujuan</h4><p>Menjelaskan bagaimana satu unsur/senyawa sama dapat berganti struktur kristal akibat perubahan suhu atau tekanan.</p>
   <h4>Poin bahasan</h4><p>Alotropi besi (BCC → FCC → BCC) merupakan kunci utama mengapa baja dapat dikeraskan lewat perlakuan panas! (Callister &amp; Rethwisch, 2018)</p>
-  <h4>Definisi &amp; notasi</h4><p>Besi alpha (BCC, < 912 °C) → gamma (FCC, 912-1394 °C) → delta (BCC, > 1394 °C).</p>
+  <h4>Definisi &amp; notasi</h4><p>Besi alpha (BCC, kurang dari 912 °C) → gamma (FCC, 912-1394 °C) → delta (BCC, lebih dari 1394 °C).</p>
   <h4>Rumus &amp; prosedur</h4><p>Perhatikan perubahan volume mendadak saat kristal berpindah fasa (risiko retak quench).</p>
   <h4>Contoh &amp; latihan</h4><p>Karbon menghasilkan paduan baja karena mampu larut jauh lebih banyak di celah kisi FCC besi gamma dibanding BCC besi alpha! Sebutkan contoh alotropi karbon (grafit vs intan).</p>
   <h4>Batas Cakupan</h4><p>Diagram fasa suhu-tekanan lengkap berada pada Metalurgi Fisik.</p>
@@ -516,9 +516,9 @@
   <p><strong>Brief:</strong></p>
   <h4>Tujuan</h4><p>Menerjemahkan koordinat ujung-kurang-pangkal menjadi tiga bilangan bulat terkecil.</p>
   <h4>Poin bahasan</h4><p>Nilai negatif ditulis dengan tanda bar di atas angka dan seluruh indeks diapit kurung siku. (Callister &amp; Rethwisch, 2018)</p>
-  <h4>Definisi &amp; notasi</h4><p>Arah = [u v w]; Keluarga arah ekuivalen = <u v w>.</p>
+  <h4>Definisi &amp; notasi</h4><p>Arah = [u v w]; Keluarga arah ekuivalen = &lt;u v w&gt;.</p>
   <h4>Rumus &amp; prosedur</h4><p>Kurangkan koordinat pangkal dari ujung, bagi faktor persekutuan terkecil, lalu hilangkan pecahan.</p>
-  <h4>Contoh &amp; latihan</h4><p>Diagonal muka pada bidang bawah dari (0,0,0) ke (1,1,0) adalah [1 1 0]. Diagonal ruang kubus memiliki indeks keluarga <1 1 1>. Tentukan arah dari (1,0,0) ke (0,1,1).</p>
+  <h4>Contoh &amp; latihan</h4><p>Diagonal muka pada bidang bawah dari (0,0,0) ke (1,1,0) adalah [1 1 0]. Diagonal ruang kubus memiliki indeks keluarga &lt;1 1 1&gt;. Tentukan arah dari (1,0,0) ke (0,1,1).</p>
   <h4>Batas Cakupan</h4><p>Notasi khusus 4-indeks dipakai pada kristal heksagonal.</p>
   <h4>Keterkaitan</h4><p>Wajib untuk memahami sistem slip Buku 03.</p>
   <h4>Kesalahan umum</h4><p>Menaruh tanda koma di antara angka indeks [u, v, w].</p>
@@ -544,7 +544,7 @@
   <h4>Poin bahasan</h4><p>Dalam sistem kubik, semua permutasi urutan dan tanda positif-negatif saling ekuivalen! (Askeland &amp; Wright, 2016)</p>
   <h4>Definisi &amp; notasi</h4><p>Keluarga {1 0 0} berisi 6 sisi kubus; {1 1 1} berisi 8 bidang diagonal oktant.</p>
   <h4>Rumus &amp; prosedur</h4><p>Hitung kombinasi simetri saat menentukan jumlah sistem slip aktif.</p>
-  <h4>Contoh &amp; latihan</h4><p>Pada FCC, terdapat 4 bidang {1 1 1} tak sejajar dan masing-masing memuat 3 arah <1 1 0>, memberi total 4 × 3 = 12 sistem slip yang sangat mudah aktif! Jelaskan mengapa ini membuat FCC sangat ulet.</p>
+  <h4>Contoh &amp; latihan</h4><p>Pada FCC, terdapat 4 bidang {1 1 1} tak sejajar dan masing-masing memuat 3 arah &lt;1 1 0&gt;, memberi total 4 × 3 = 12 sistem slip yang sangat mudah aktif! Jelaskan mengapa ini membuat FCC sangat ulet.</p>
   <h4>Batas Cakupan</h4><p>Sistem non-kubik memiliki simetri lebih rendah sehingga tidak semua permutasi setara.</p>
   <h4>Keterkaitan</h4><p>Kunci teori deformasi plastis Buku 03.</p>
   <h4>Kesalahan umum</h4><p>Menganggap bidang (100) dan (001) ekuivalen pada kristal tetragonal (a=b≠c).</p>
@@ -628,7 +628,7 @@
   <h4>Definisi &amp; notasi</h4><p>Pembentuk jaringan (SiO2) vs pengubah jaringan (Na2O, CaO) menurunkan titik lebur kaca komersial.</p>
   <h4>Rumus &amp; prosedur</h4><p>Pahami bagaimana penambahan soda (Na2O) memutus jembatan Si-O-Si sehingga kaca mudah dibentuk di suhu lebih rendah.</p>
   <h4>Contoh &amp; latihan</h4><p>Kaca kuarsa murni meleleh di atas 1700 °C, sedangkan penambahan Na2O dan CaO menurunkannya ke sekitar 700-800 °C agar hemat energi tungku! Jelaskan mengapa kaca bersifat isotropik optis.</p>
-  <h4>Batas Cakupan</h4><p>Suhu transisi gelas kaca diulas bersama polimer di Bab 11.</p>
+  <h4>Batas Cakupan</h4><p>Suhu transisi gelas kaca diulas bersama polimer di Bab 10 (khususnya Bab 10C).</p>
   <h4>Keterkaitan</h4><p>Melengkapi pengantar kaca Buku 01 Bab 5B.</p>
   <h4>Kesalahan umum</h4><p>Menganggap kaca adalah cairan super-dingin yang mengalir lambat pada suhu kamar.</p>
   </details>
@@ -792,23 +792,23 @@
 <p><strong>Catatan:</strong> Memperdalam geometri arah dan bidang terpadat sebagai landasan mekanika deformasi di Buku 03.</p>
   <details>
   <summary><h3>A. Identifikasi bidang dan arah rapat pada FCC</h3></summary>
-  <p><strong>Catatan:</strong> Fokus pemeriksaan subbab ini: Menunjukkan bahwa keluarga {111} dan arah <110> menyusun kisi tersusun paling padat di FCC.</p>
+  <p><strong>Catatan:</strong> Fokus pemeriksaan subbab ini: Menunjukkan bahwa keluarga {111} dan arah &lt;110&gt; menyusun kisi tersusun paling padat di FCC.</p>
   <p><strong>Brief:</strong></p>
-  <h4>Tujuan</h4><p>Menunjukkan bahwa keluarga {111} dan arah <110> menyusun kisi tersusun paling padat di FCC.</p>
-  <h4>Poin bahasan</h4><p>Kombinasi 4 bidang {111} dikali 3 arah <110> menghasilkan 12 sistem slip identik. (Callister &amp; Rethwisch, 2018)</p>
+  <h4>Tujuan</h4><p>Menunjukkan bahwa keluarga {111} dan arah &lt;110&gt; menyusun kisi tersusun paling padat di FCC.</p>
+  <h4>Poin bahasan</h4><p>Kombinasi 4 bidang {111} dikali 3 arah &lt;110&gt; menghasilkan 12 sistem slip identik. (Callister &amp; Rethwisch, 2018)</p>
   <h4>Definisi &amp; notasi</h4><p>Jarak antar atom sepanjang arah [110] tepat 2R.</p>
   <h4>Rumus &amp; prosedur</h4><p>Gunakan proyeksi bidang miring untuk memvisualisasikan 3 arah terpadat di satu bidang segitiga (111).</p>
-  <h4>Contoh &amp; latihan</h4><p>Pada tembaga FCC, keempat segitiga diagonal sel membentuk oktahedron tempat geseran atom paling ringan terjadi. Hitung total vektor arah unik dalam keluarga <110>.</p>
+  <h4>Contoh &amp; latihan</h4><p>Pada tembaga FCC, keempat segitiga diagonal sel membentuk oktahedron tempat geseran atom paling ringan terjadi. Hitung total vektor arah unik dalam keluarga &lt;110&gt;.</p>
   <h4>Batas Cakupan</h4><p>Gerakan dislokasi di bidang slip dibahas penuh di Buku 03.</p>
   <h4>Keterkaitan</h4><p>Penghubung langsung Buku 02 ke Buku 03.</p>
   <h4>Kesalahan umum</h4><p>Menganggap bidang (100) adalah bidang paling rapat pada FCC.</p>
   </details>
   <details>
   <summary><h3>B. Identifikasi bidang dan arah rapat pada BCC</h3></summary>
-  <p><strong>Catatan:</strong> Fokus pemeriksaan subbab ini: Menjelaskan ketiadaan bidang truly close-packed di BCC serta peran arah diagonal ruang <111>.</p>
+  <p><strong>Catatan:</strong> Fokus pemeriksaan subbab ini: Menjelaskan ketiadaan bidang truly close-packed di BCC serta peran arah diagonal ruang &lt;111&gt;.</p>
   <p><strong>Brief:</strong></p>
-  <h4>Tujuan</h4><p>Menjelaskan ketiadaan bidang truly close-packed di BCC serta peran arah diagonal ruang <111>.</p>
-  <h4>Poin bahasan</h4><p>BCC memiliki arah terpadat <111> namun terbagi dalam beberapa keluarga bidang ({110}, {112}, {123}). (Hull &amp; Bacon, 2011)</p>
+  <h4>Tujuan</h4><p>Menjelaskan ketiadaan bidang truly close-packed di BCC serta peran arah diagonal ruang &lt;111&gt;.</p>
+  <h4>Poin bahasan</h4><p>BCC memiliki arah terpadat &lt;111&gt; namun terbagi dalam beberapa keluarga bidang ({110}, {112}, {123}). (Hull &amp; Bacon, 2011)</p>
   <h4>Definisi &amp; notasi</h4><p>Total sistem slip potensial BCC hingga 48, namun butuh tegangan geser lebih tinggi di suhu dingin.</p>
   <h4>Rumus &amp; prosedur</h4><p>Bandingkan kerapatan planar (110) BCC dengan (111) FCC.</p>
   <h4>Contoh &amp; latihan</h4><p>Karena atom di bidang (110) BCC tidak serapat (111) FCC, tegangan yang diperlukan untuk menggesernya sensitif terhadap suhu (menjelaskan sifat getas baja di suhu beku). Hitung jumlah bidang dalam keluarga {110}.</p>
@@ -852,7 +852,7 @@
   <h4>Rumus &amp; prosedur</h4><p>Daftar nilai h²+k²+l² puncak pertama: BCC (2, 4, 6, 8) vs FCC (3, 4, 8, 11).</p>
   <h4>Contoh &amp; latihan</h4><p>Dari perbandingan rasio sin²(theta) dua puncak pertama saja (FCC: 3:4 = 0,75 vs BCC: 2:4 = 0,50), jenis kristal langsung teridentifikasi tanpa mengetahui nilai a! Cek apakah bidang (210) muncul pada FCC.</p>
   <h4>Batas Cakupan</h4><p>Tidak membahas pemisahan fasa ganda rumit.</p>
-  <h4>Keterkaitan</h4><p>Menutup aspek analitik kristalografi Bab 13.</p>
+  <h4>Keterkaitan</h4><p>Menutup aspek analitik kristalografi Bab 12.</p>
   <h4>Kesalahan umum</h4><p>Mencari puncak (100) pada pola XRD aluminium FCC.</p>
   </details>
 </details>
@@ -953,7 +953,7 @@
   <h4>Rumus &amp; prosedur</h4><p>Pilih struktur amorf atau kristal tunggal murni untuk jendela optis dan lensa.</p>
   <h4>Contoh &amp; latihan</h4><p>Silikon (E_g=1,1 eV) tampak abu-abu mengkilap karena foton cahaya tampak mampu mengeksitasi elektronnya, namun transparan bagi sinar inframerah! Bandingkan dengan kuarsa (E_g ≈ 9 eV).</p>
   <h4>Batas Cakupan</h4><p>Fenomena refraksi non-linier di luar cakupan.</p>
-  <h4>Keterkaitan</h4><p>Menyambung teori pita energi Bab 12C.</p>
+  <h4>Keterkaitan</h4><p>Menyambung teori pita energi Bab 11C.</p>
   <h4>Kesalahan umum</h4><p>Mengira bahan berpori keramik selalu dapat tembus cahaya jika E_g besar.</p>
   </details>
   <details>
@@ -992,7 +992,7 @@
   <h4>Rumus &amp; prosedur</h4><p>Gunakan tabel ini sebagai latihan verifikasi tiap kali mengenal bahan baru.</p>
   <h4>Contoh &amp; latihan</h4><p>Melihat baris 'SiC: kovalen kuat, tetrahedral, getas, T_m tinggi' langsung memandu pemakaiannya untuk pahat dan pelat tahan aus. Uji pengisian untuk tembaga, Al2O3, dan polietilena.</p>
   <h4>Batas Cakupan</h4><p>Rangkuman puncak komparatif Buku 02.</p>
-  <h4>Keterkaitan</h4><p>Berlanjut ke studi kasus Bab 16-19.</p>
+  <h4>Keterkaitan</h4><p>Berlanjut ke ringkasan dan studi kasus Bab 16-18.</p>
   <h4>Kesalahan umum</h4><p>Menghafal sifat terpisah tanpa mengaitkannya dengan ikatan dan struktur.</p>
   </details>
 </details>
@@ -1023,7 +1023,7 @@
   <h4>Rumus &amp; prosedur</h4><p>Cocokkan spektrum sampel terhadap perpustakaan standar untuk mengenali cepat jenis resin.</p>
   <h4>Contoh &amp; latihan</h4><p>Puncak tajam di sekitar 1720 cm^-1 langsung menandakan keberadaan ikatan karbonil (C=O) seperti pada PET, PMMA, atau polikarbonat, membedakannya dari PE murni. Sebutkan fungsi pemeriksaan kualitas bahan datang.</p>
   <h4>Batas Cakupan</h4><p>Tidak membahas interpretasi spektroskopi NMR.</p>
-  <h4>Keterkaitan</h4><p>Melengkapi uji struktur polimer Bab 11.</p>
+  <h4>Keterkaitan</h4><p>Melengkapi uji struktur polimer Bab 10.</p>
   <h4>Kesalahan umum</h4><p>Mencoba mengukur struktur kristal logam murni dengan FTIR.</p>
   </details>
   <details>
@@ -1036,7 +1036,7 @@
   <h4>Rumus &amp; prosedur</h4><p>Bandingkan luas puncak peleburan terhadap nilai entalpi 100% kristal literatur.</p>
   <h4>Contoh &amp; latihan</h4><p>Jika sampel PP menghasilkan ΔH_m = 104 J/g dibanding nilai 100% kristal ~207 J/g, derajat kristalinitasnya sekitar 50%! Sebutkan beda puncak peleburan vs kristalisasi dingin.</p>
   <h4>Batas Cakupan</h4><p>Analisis TGA penguraian massa tidak diulas.</p>
-  <h4>Keterkaitan</h4><p>Verifikasi lab untuk teori Bab 11C.</p>
+  <h4>Keterkaitan</h4><p>Verifikasi lab untuk teori Bab 10C.</p>
   <h4>Kesalahan umum</h4><p>Mengira puncak eksotermik kristalisasi adalah titik lebur.</p>
   </details>
   <details>
@@ -1061,7 +1061,7 @@
   <h4>Definisi &amp; notasi</h4><p>Cek silang: rho_XRD ≈ rho_Archimedes (dalam batas porositas wajar).</p>
   <h4>Rumus &amp; prosedur</h4><p>Bandingkan hasil hitung manual terhadap basis data resmi kristalografi.</p>
   <h4>Contoh &amp; latihan</h4><p>Untuk tembaga murni, parameter kisi XRD (0,3615 nm) menghasilkan densitas 8,93 g/cm³ yang cocok di bawah 0,2% terhadap timbangan Archimedes (8,94 g/cm³). Jelaskan sebab bila selisih melebihi 5%.</p>
-  <h4>Batas Cakupan</h4><p>Penutup verifikasi Bab 16.</p>
+  <h4>Batas Cakupan</h4><p>Penutup verifikasi Bab 15.</p>
   <h4>Keterkaitan</h4><p>Menyiapkan studi kasus terpadu.</p>
   <h4>Kesalahan umum</h4><p>Mengabaikan uji silang densitas saat melaporkan hasil struktur baru.</p>
   </details>
@@ -1080,7 +1080,7 @@
   <h4>Rumus &amp; prosedur</h4><p>Gambarkan kedua kurva di satu sumbu yang sama lalu tentukan urutan T_m, E, dan alpha.</p>
   <h4>Contoh &amp; latihan</h4><p>Dari dua logam, bila satu punya titik lebur dua kali lebih tinggi, hampir pasti modulus E-nya lebih besar dan koefisien muainya lebih kecil. Cek dengan pasangan Pb vs W.</p>
   <h4>Batas Cakupan</h4><p>Latihan pemahaman konseptual.</p>
-  <h4>Keterkaitan</h4><p>Memantapkan Bab 1E dan Bab 12A-B.</p>
+  <h4>Keterkaitan</h4><p>Memantapkan Bab 1E dan Bab 11A-B.</p>
   <h4>Kesalahan umum</h4><p>Menghubungkan titik lebur tinggi dengan kelengkungan dangkal.</p>
   </details>
   <details>
@@ -1118,7 +1118,7 @@
   <h4>Definisi &amp; notasi</h4><p>SiO2 membentuk jaringan 3D penuh kovalen; PE hanya 1D kovalen + 2D van der Waals lemah.</p>
   <h4>Rumus &amp; prosedur</h4><p>Selalu identifikasi dimensi jaringan ikatan primer (1D, 2D, atau 3D).</p>
   <h4>Contoh &amp; latihan</h4><p>Jaringan 3D intan dan silika tak bisa dilelehkan tanpa memutus ikatan kovalen; rantai 1D plastik mudah bergeser hanya dengan melemahkan ikatan sekunder. Sebutkan status epoksi 3D.</p>
-  <h4>Batas Cakupan</h4><p>Ringkasan Bab 9-11.</p>
+  <h4>Batas Cakupan</h4><p>Ringkasan Bab 9-10.</p>
   <h4>Keterkaitan</h4><p>Menguatkan penalaran lintas kelas.</p>
   <h4>Kesalahan umum</h4><p>Menyimpulkan plastik lemah karena ikatan karbon-karbonnya lemah.</p>
   </details>
@@ -1128,11 +1128,11 @@
   <p><strong>Brief:</strong></p>
   <h4>Tujuan</h4><p>Merangkum seluruh kemampuan yang harus dikuasai sebelum mempelajari cacat kristal dan dislokasi.</p>
   <h4>Poin bahasan</h4><p>Mampu menghitung densitas teoretis, membaca indeks Miller, dan membedakan sistem slip FCC/BCC/HCP. (Hull &amp; Bacon, 2011)</p>
-  <h4>Definisi &amp; notasi</h4><p>Lima cek: E(r), %IC, FCC/BCC/HCP, Miller {hkl}/<uvw>, dan T_g/T_m.</p>
+  <h4>Definisi &amp; notasi</h4><p>Lima cek: E(r), %IC, FCC/BCC/HCP, Miller {hkl}/&lt;uvw&gt;, dan T_g/T_m.</p>
   <h4>Rumus &amp; prosedur</h4><p>Pastikan seluruh 5 cek terpenuhi agar konsep vektor Burgers di Buku 03 mudah dipahami.</p>
-  <h4>Contoh &amp; latihan</h4><p>Dalam Buku 03, vektor Burgers dislokasi dinyatakan langsung memakai indeks arah terpadat <110> FCC dan <111> BCC dari buku ini! Siapkan pemahaman Bab 8 dan Bab 13.</p>
+  <h4>Contoh &amp; latihan</h4><p>Dalam Buku 03, vektor Burgers dislokasi dinyatakan langsung memakai indeks arah terpadat &lt;110&gt; FCC dan &lt;111&gt; BCC dari buku ini! Siapkan pemahaman Bab 8 dan Bab 12.</p>
   <h4>Batas Cakupan</h4><p>Penutup persiapan Bab 17.</p>
-  <h4>Keterkaitan</h4><p>Jembatan ke Bab 18 dan Buku 03.</p>
+  <h4>Keterkaitan</h4><p>Jembatan ke Bab 17 (Studi Kasus) sebelum Bab 18 dan Buku 03.</p>
   <h4>Kesalahan umum</h4><p>Melanjutkan ke cacat dislokasi sebelum mengenal indeks arah kristal.</p>
   </details>
 </details>
@@ -1150,7 +1150,7 @@
   <h4>Rumus &amp; prosedur</h4><p>Tulis tabel perbandingan dasar ketiga material di awal analisis.</p>
   <h4>Contoh &amp; latihan</h4><p>Perbedaan jenis ikatan ini langsung menjadi akar mengapa SiC jauh lebih keras namun getas dibandingkan besi maupun aluminium. Verifikasi %IC SiC.</p>
   <h4>Batas Cakupan</h4><p>Hanya meninjau struktur standar suhu ruang.</p>
-  <h4>Keterkaitan</h4><p>Memulai Bab 18.</p>
+  <h4>Keterkaitan</h4><p>Memulai Bab 17.</p>
   <h4>Kesalahan umum</h4><p>Menganggap SiC adalah paduan logam silikon dan karbon.</p>
   </details>
   <details>
@@ -1176,7 +1176,7 @@
   <h4>Rumus &amp; prosedur</h4><p>Bandingkan rasio E/rho ketiganya: Fe≈26,3; Al≈25,6; SiC≈127,7!</p>
   <h4>Contoh &amp; latihan</h4><p>Aluminium cocok untuk bodi ringan mudah dibentuk, baja untuk rangka tahan lelah ekonomis, dan SiC untuk nosel aus ekstrem bersuhu tinggi. Jelaskan keunggulan rasio kekakuan spesifik SiC.</p>
   <h4>Batas Cakupan</h4><p>Belum memasukkan mekanisme pengerasan paduan (Buku 03).</p>
-  <h4>Keterkaitan</h4><p>Menerapkan Bab 12A, 12B, dan 12E.</p>
+  <h4>Keterkaitan</h4><p>Menerapkan Bab 11A, 11B, dan 11E.</p>
   <h4>Kesalahan umum</h4><p>Menganggap material paling kaku otomatis paling cocok untuk semua rangka mesin.</p>
   </details>
   <details>
@@ -1189,7 +1189,7 @@
   <h4>Rumus &amp; prosedur</h4><p>Pilih bahan berdasar apakah komponen wajib menghantar listrik sekaligus panas atau justru mengisolasi listrik.</p>
   <h4>Contoh &amp; latihan</h4><p>Pada heatsink elektronika daya tinggi, substrat SiC/AlN membuang panas sangat cepat sembari tetap mengisolasi tegangan tinggi dari sasis logam! Jelaskan mengapa SiC tetap bagus menghantar panas.</p>
   <h4>Batas Cakupan</h4><p>Sifat elektronik doping SiC daya dibahas di Bidang 04.</p>
-  <h4>Keterkaitan</h4><p>Menerapkan Bab 12C dan 12D.</p>
+  <h4>Keterkaitan</h4><p>Menerapkan Bab 11C dan 11D.</p>
   <h4>Kesalahan umum</h4><p>Mengira konduktor listrik sedang seperti baja selalu berkonduktivitas termal lebih tinggi dari keramik.</p>
   </details>
   <details>
@@ -1270,7 +1270,7 @@
   <h4>Poin bahasan</h4><p>Buku 03 mengupas kekuatan lewat cacat; Buku 04 menjelaskan bagaimana atom bergerak menembus cacat tersebut. (Callister &amp; Rethwisch, 2018)</p>
   <h4>Definisi &amp; notasi</h4><p>Jalur: Struktur Ideal (02) → Cacat &amp; Dislokasi (03) → Difusi Atom (04).</p>
   <h4>Rumus &amp; prosedur</h4><p>Gunakan seluruh rumus APF, densitas, dan indeks Miller buku ini sebagai alat kerja aktif.</p>
-  <h4>Contoh &amp; latihan</h4><p>Ketika membaca gerak dislokasi pada Buku 03, notasi bidang {111} dan arah <110> akan terus dipakai tanpa diturunkan ulang. Tinjau ulang Bab 8 dan Bab 13 bila diperlukan.</p>
+  <h4>Contoh &amp; latihan</h4><p>Ketika membaca gerak dislokasi pada Buku 03, notasi bidang {111} dan arah &lt;110&gt; akan terus dipakai tanpa diturunkan ulang. Tinjau ulang Bab 8 dan Bab 12 bila diperlukan.</p>
   <h4>Batas Cakupan</h4><p>Penutup resmi Buku 02.</p>
   <h4>Keterkaitan</h4><p>Menghubungkan erat tiga buku inti pertama.</p>
   <h4>Kesalahan umum</h4><p>Melewati latihan indeks Miller sebelum lanjut ke Buku 03.</p>
