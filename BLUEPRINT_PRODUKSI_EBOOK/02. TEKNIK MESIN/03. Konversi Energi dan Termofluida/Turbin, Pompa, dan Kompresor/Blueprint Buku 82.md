@@ -1,5237 +1,1374 @@
-<h1>Memilih dan Mengganti: Studi Kasus Seleksi dan Retrofit</h1>
+<h1>Blueprint Buku 82: Memilih dan Mengganti: Studi Kasus Seleksi dan Retrofit</h1>
+
+<p><strong>Bidang:</strong> 02. Teknik Mesin | <strong>Cabang:</strong> Konversi Energi dan Termofluida | <strong>Rumpun:</strong> Turbin, Pompa, dan Kompresor</p>
+<p><strong>Versi:</strong> v2 (Upgrade Substantif &amp; Verifikasi Perhitungan Python) | <strong>Tanggal:</strong> 2026-12-25</p>
+<p><strong>Cakupan:</strong> 19 bab, 97 subbab. Fokus pada kerangka seleksi, analisis Life Cycle Cost (LCC), retrofit/trimming/VFD, re-rating dan anti-surge, evaluasi lembar data pemasok, empat studi kasus industri (BFP PLTU, kompresor gas pipa, LNG, dan air pendingin), serta komisioning dan audit energi.</p>
+<p><strong>Pengecualian &amp; Batas Cakupan Buku:</strong> Analisis dasar kurva karakteristik pompa dan penentuan titik operasi/BEP dibahas pada Buku 78 sehingga tidak diturunkan ulang di sini. Buku ini tidak membahas manajemen pengadaan atau kontrak EPC secara menyeluruh, tidak mereproduksi pasal standar API/ASME penuh, serta menyerahkan desain sistem kelistrikan (sizing kabel, harmonik VFD, proteksi relai) ke Bidang 04 (Kelistrikan).</p>
+
+<details>
+<summary><h2>Peta Sumber Primer &amp; Daftar Pustaka</h2></summary>
+<ul>
+<li><strong>Karassik, I. J., Messina, J. P., Cooper, P., &amp; Heald, C. C. (2008).</strong> <em>Pump Handbook</em> (4th ed.). New York: McGraw-Hill. ISBN 978-0-07-146044-6 (eBook 978-0-07-159335-9). Digunakan untuk seleksi praktis pompa, trimming, wear ring, NPSH, FAT/SAT, dan metodologi Life Cycle Cost (LCC).</li>
+<li><strong>Dixon, S. L., &amp; Hall, C. A. (2013).</strong> <em>Fluid Mechanics and Thermodynamics of Turbomachinery</em> (7th ed.). Butterworth-Heinemann / Elsevier. ISBN 978-0-12-415954-9. Digunakan untuk termodinamika turbomachinery, head politropik kompresor, batas surge/choke, rasio tekanan, dan kesebangunan kinerja.</li>
+<li><strong>Callister, W. D., Jr., &amp; Rethwisch, D. G. (2018).</strong> <em>Materials Science and Engineering: An Introduction</em> (10th ed.). Hoboken, NJ: John Wiley &amp; Sons. ISBN 978-1-119-32159-0. Digunakan sebagai jembatan ke rumpun Material dan Metalurgi (Bab 19D).</li>
+<li><strong>Gülich, J. F. (2020).</strong> <em>Centrifugal Pumps</em> (4th ed.). Cham: Springer. ISBN 978-3-030-14787-7 (softcover 978-3-030-14790-7). Digunakan untuk kecepatan spesifik, desain hidrolik multi-tingkat, kavitasi, gaya aksial, dan efisiensi volumetrik.</li>
+</ul>
+</details>
 
 <h2>Daftar Bab Buku 82</h2>
 
-<p><strong>Batas Cakupan:</strong> Seleksi dan retrofit turbomachinery: kriteria pemilihan pompa/kompresor/turbin untuk aplikasi (head/flow, pressure ratio, specific speed); LCC (life cycle cost); retrofit — penggantian impeller, re-rating, upgrade anti-surge; revamping vs replacement; analisis kelayakan ekonomi pengantar; spesifikasi pengadaan (vendor data sheet review); studi kasus: PLTU feed pump, gas pipeline compressor, LNG, cooling tower fan drive; commissioning dan performance test (acceptance test); analisis titik operasi dan BEP pompa ada di Buku 78 (Konversi Energi dan Termofluida). TIDAK membahas pengadaan dan manajemen proyek penuh (di luar cakupan seri ini), tidak membahas standar API/ASME penuh [PERLU VERIFIKASI] (di luar cakupan seri ini), dan tidak membahas kelistrikan (milik bidang 04 KELISTRIKAN)</p>
-
 <details>
-<summary><h2>Bab 1: Peta dan kedudukan bahasan: memilih dan Mengganti: Studi Kasus Seleksi dan Retrofit</h2></summary>
-
-<p><em>Konteks bab:</em> Bab ini berada dalam buku "Memilih dan Mengganti: Studi Kasus Seleksi dan Retrofit" (Bidang Teknik Mesin, cabang Konversi Energi dan Termofluida, kelompok Turbin, Pompa, dan Kompresor). Isi bab bergerak melalui pengertian peta dan kedudukan bahasan buku ini dan kedudukannya dalam bab ini; Mekanisme peta dan kedudukan bahasan buku ini langkah demi langkah; Salah tafsir yang lazim mengenai peta dan kedudukan bahasan buku ini; Teknik pengukuran yang terkait dengan peta dan kedudukan bahasan buku ini. Uraian lengkapnya mengikuti Batas Cakupan buku yang tertulis pada awal berkas, dengan peta dan kedudukan bahasan: memilih dan Mengganti: Studi Kasus Seleksi dan Retrofit sebagai benang merah bahasannya.</p>
-
+<summary><h2>Bab 1: Kerangka Kerja Seleksi dan Retrofit Turbomachinery</h2></summary>
+<p><strong>Catatan:</strong> Bab ini menetapkan metodologi pemilihan awal dan evaluasi retrofit pompa, kompresor, serta turbin berdasarkan data kebutuhan proses tanpa mengulang penurunan teori titik operasi pompa.</p>
   <details>
-  <summary><h3>A. Pengertian peta dan kedudukan bahasan buku ini dan kedudukannya dalam bab ini</h3></summary>
-
+  <summary><h3>A. Posisi Buku dalam Rumpun Turbin, Pompa, dan Kompresor</h3></summary>
+  <p><strong>Catatan:</strong> Fokus subbab ini adalah memetakan hubungan antara analisis kurva pompa dan keputusan seleksi atau penggantian peralatan.</p>
   <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan peta dan kedudukan bahasan buku ini secara tepat dalam rangkaian peta dan kedudukan bahasan: memilih dan Mengganti: Studi Kasus Seleksi dan Retrofit. Pembaca dinyatakan tuntas bila sanggup memeriksa kewajaran hasil peta dan menunjukkan letak kekeliruan pada pengerjaan yang sengaja dibuat menyimpang.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok pengertian peta dalam peta dan kedudukan bahasan: memilih dan Mengganti: Studi Kasus Seleksi dan Retrofit</li>
-    <li>Pokok kedudukan bahasan buku ini pada subbab ini</li>
-    <li>Pokok kedudukannya dalam bab ini pada subbab ini</li>
-    <li>Kerangka: NPSHa harus melebihi NPSHr agar tidak kavitasi; dimensi hitung terkait: titik kerja pompa adalah perpotongan kurva pompa dan sistem</li>
-    <li>Fokus bahasan: kesalahan tafsir yang paling sering muncul pada pokok ini</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Subbab ini membuka dengan menegaskan arti peta dan kedudukan bahasan buku ini sebagaimana dirumuskan pakem kelompok Turbin, Pompa, dan Kompresor: kecepatan spesifik memilih jenis mesin untuk duty tertentu. Unsur istilah yang menyusunnya (peta; kedudukan bahasan buku ini) diurai lebih dulu, sebab kekeliruan pada peta dan kedudukan bahasan: memilih dan Mengganti: Studi Kasus Seleksi dan Retrofit umumnya berawal dari istilah yang tertukar. Setiap lambang diperkenalkan bersama nama besaran dan satuannya, lalu dipertahankan maknanya sampai bab berakhir.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Kaidah hitung yang mengatur peta dan kedudukan bahasan buku ini diringkas oleh pakem kelompok berikut: persamaan Euler turbomachine dari segitiga kecepatan. Subbab ini menurunkan kaidah itu dari definisi, lalu memakainya dalam prosedur baku berikut.</p>
-  <ul>
-    <li>Berangkat dari definisi peta dan kedudukan bahasan buku ini pada label sebelumnya, tuliskan hubungan yang menghubungkan besaran diketahui dengan yang ditanyakan.</li>
-    <li>Susun data ke bentuk yang diminta kaidah (samakan satuan, rapikan tanda, kelompokkan suku sejenis bila ada).</li>
-    <li>Jalankan prosedur baris demi baris; di setiap pergantian baris, sebutkan kaidah yang dipakai agar pengerjaan dapat diaudit.</li>
-    <li>Nilai hasil dengan dua cara: taksiran kewajaran dan pengerjaan balik dari jawaban menuju data awal.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Contoh terpandu pada subbab ini menuntaskan satu kasus peta dari awal sampai akhir: rumusan soal, penerapan pakem hukum afinitas: Q sebanding N, H sebanding N kuadrat, P sebanding N pangkat tiga pada peta dan kedudukan bahasan buku ini, sampai penafsiran hasil — setiap baris hitungan diberi keterangan kaidah yang sedang dipakai.</p>
-  <ul>
-    <li>Kerjakan soal dengan pola contoh tetapi data peta yang baru; kunci hanya memuat hasil akhir, jadi langkah harus ditulis lengkap.</li>
-    <li>Buat satu soal setara tentang peta dan kedudukan bahasan buku ini dari konteks bab ini, tukarkan dengan pembaca lain, dan nilai pengerjaannya memakai daftar periksa subbab ini.</li>
-    <li>Tutup subbab dengan satu soal campuran yang memadukan subbab ini dengan subbab sebelumnya dalam bab yang sama.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Subbab ini hanya membahas pokok pada judulnya dalam peta dan kedudukan bahasan: memilih dan Mengganti: Studi Kasus Seleksi dan Retrofit. Ruang subbab berikutnya ("Mekanisme peta dan kedudukan bahasan buku ini langkah demi langkah") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Sebagai subbab pembuka, peta dan kedudukan bahasan buku ini meletakkan bekal bagi seluruh rangkaian peta dan kedudukan bahasan: memilih dan Mengganti: Studi Kasus Seleksi dan Retrofit. Ke depan, hasilnya diteruskan ke "Mekanisme peta dan kedudukan bahasan buku ini langkah demi langkah", yang memakai pokok ini sebagai langkah awal pengerjaannya. Kedudukan subbab ini pada cabang Konversi Energi dan Termofluida ditopang oleh pakem titik kerja pompa adalah perpotongan kurva pompa dan sistem; dari simpul itulah jalur belajar diteruskan ke pokok lain yang memakai hasil peta dan kedudukan bahasan buku ini sebagai bahan mentahnya.</p>
-
+  <h4>Tujuan</h4><p>Memetakan hubungan antara analisis kurva pompa dan keputusan seleksi atau penggantian peralatan.</p>
+  <h4>Poin bahasan</h4><p>Pemanfaatan analisis titik operasi dan BEP dari Buku 78 serta dasar fluida/termodinamika untuk menilai proyek seleksi, re-rating, dan retrofit.</p>
+  <h4>Definisi &amp; notasi</h4><p>BEP = Best Efficiency Point; LCC = Life Cycle Cost; rujukan Karassik et al. (2008).</p>
+  <h4>Rumus &amp; prosedur</h4><p>Langkah 1) pastikan data kebutuhan proses (Q, H atau PR, sifat fluida), 2) rujuk kurva dasar pompa/kompresor dari Buku 78, 3) tentukan apakah kasus berupa seleksi baru, revamping, atau penggantian penuh.</p>
+  <h4>Contoh &amp; latihan</h4><p>Contoh: sebuah proyek pembaruan pompa air umpan PLTU tidak menurunkan ulang kurva H–Q dari nol, melainkan memakai titik operasi Buku 78 untuk mengevaluasi opsi penggantian impeller vs penggantian unit. Latihan: sebutkan tiga perbedaan utama antara keputusan seleksi baru dan keputusan retrofit.</p>
+  <h4>Batas Cakupan</h4><p>Tidak membahas manajemen pengadaan penuh maupun standar API/ASME secara pasal demi pasal.</p>
+  <h4>Keterkaitan</h4><p>Menjadi landasan metodologis seluruh studi kasus Bab 2–19.</p>
+  <h4>Kesalahan umum</h4><p>Menghabiskan waktu memilih merek mesin sebelum mengunci spesifikasi kebutuhan proses Q dan H.</p>
   </details>
-
   <details>
-  <summary><h3>B. Mekanisme peta dan kedudukan bahasan buku ini langkah demi langkah</h3></summary>
-
+  <summary><h3>B. Pemetaan Kebutuhan Proses: Head, Flow, dan Pressure Ratio</h3></summary>
+  <p><strong>Catatan:</strong> Fokus subbab ini adalah menerjemahkan kondisi operasi minimum, normal, dan maksimum menjadi rentang desain peralatan.</p>
   <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan peta dan kedudukan bahasan buku ini secara tepat dalam rangkaian peta dan kedudukan bahasan: memilih dan Mengganti: Studi Kasus Seleksi dan Retrofit. Tujuan ini terukur dari langkah tertulis yang lengkap pada soal setara mengenai peta — bukan dari jawaban akhir yang ditebak tanpa alasan.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok mekanisme peta dalam peta dan kedudukan bahasan: memilih dan Mengganti: Studi Kasus Seleksi dan Retrofit</li>
-    <li>Pokok kedudukan bahasan buku ini langkah demi langkah pada subbab ini</li>
-    <li>Kerangka: surge pada kompresor: aliran balik berkala yang merusak; dimensi hitung terkait: titik kerja pompa adalah perpotongan kurva pompa dan sistem</li>
-    <li>Fokus bahasan: batas penggunaannya di luar konteks bab ini</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Subbab ini membuka dengan menegaskan arti peta dan kedudukan bahasan buku ini sebagaimana dirumuskan pakem kelompok Turbin, Pompa, dan Kompresor: kecepatan spesifik memilih jenis mesin untuk duty tertentu. Pembaca dikenalkan pada kosakata pokoknya — peta; kedudukan bahasan buku ini — beserta notasi penulisannya sebelum masuk ke pengerjaan. Bila satu lambang muncul dalam dua konteks di peta dan kedudukan bahasan: memilih dan Mengganti: Studi Kasus Seleksi dan Retrofit, perbedaannya ditandai secara eksplisit agar tidak terbawa keliru ke subbab berikutnya.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Kaidah hitung yang mengatur peta dan kedudukan bahasan buku ini diringkas oleh pakem kelompok berikut: NPSHa harus melebihi NPSHr agar tidak kavitasi. Subbab ini menurunkan kaidah itu dari definisi, lalu memakainya dalam prosedur baku berikut.</p>
-  <ul>
-    <li>Berangkat dari definisi peta dan kedudukan bahasan buku ini pada label sebelumnya, tuliskan hubungan yang menghubungkan besaran diketahui dengan yang ditanyakan.</li>
-    <li>Susun data ke bentuk yang diminta kaidah (samakan satuan, rapikan tanda, kelompokkan suku sejenis bila ada).</li>
-    <li>Jalankan prosedur baris demi baris; di setiap pergantian baris, sebutkan kaidah yang dipakai agar pengerjaan dapat diaudit.</li>
-    <li>Nilai hasil dengan dua cara: taksiran kewajaran dan pengerjaan balik dari jawaban menuju data awal.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Contoh terpandu pada subbab ini menuntaskan satu kasus peta dari awal sampai akhir: rumusan soal, penerapan pakem titik kerja pompa adalah perpotongan kurva pompa dan sistem pada peta dan kedudukan bahasan buku ini, sampai penafsiran hasil — setiap baris hitungan diberi keterangan kaidah yang sedang dipakai.</p>
-  <ul>
-    <li>Kerjakan soal dengan pola contoh tetapi data peta yang baru; kunci hanya memuat hasil akhir, jadi langkah harus ditulis lengkap.</li>
-    <li>Buat satu soal setara tentang peta dan kedudukan bahasan buku ini dari konteks bab ini, tukarkan dengan pembaca lain, dan nilai pengerjaannya memakai daftar periksa subbab ini.</li>
-    <li>Tutup subbab dengan satu soal campuran yang memadukan subbab ini dengan subbab sebelumnya dalam bab yang sama.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Ruang lingkup subbab ini ialah pokok judulnya di dalam peta dan kedudukan bahasan: memilih dan Mengganti: Studi Kasus Seleksi dan Retrofit. Ruang subbab sebelumnya ("Pengertian peta dan kedudukan bahasan buku ini dan kedudukannya dalam bab ini") dan subbab berikutnya ("Salah tafsir yang lazim mengenai peta dan kedudukan bahasan buku ini") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Pengertian peta dan kedudukan bahasan buku ini dan kedudukannya dalam bab ini" sebagai bekal masuk; tanpa bekal itu, peta dan kedudukan bahasan buku ini kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Salah tafsir yang lazim mengenai peta dan kedudukan bahasan buku ini", yang memakai pokok ini sebagai langkah awal pengerjaannya. Kedudukan subbab ini pada cabang Konversi Energi dan Termofluida ditopang oleh pakem kurva kinerja pompa: head, efisiensi, daya terhadap debit; dari simpul itulah jalur belajar diteruskan ke pokok lain yang memakai hasil peta dan kedudukan bahasan buku ini sebagai bahan mentahnya.</p>
-
-  <h4>Kesalahan umum</h4>
-  <p>Notasi pada peta dan kedudukan bahasan buku ini rawan disalahbaca ketika lambang yang sama dipakai untuk dua makna berbeda saat konteksnya bergeser di dalam peta dan kedudukan bahasan: memilih dan Mengganti: Studi Kasus Seleksi dan Retrofit. Subbab ini menegaskan kembali arti tiap lambang saat pertama muncul, menekankan pakem NPSHa harus melebihi NPSHr agar tidak kavitasi, dan menutup dengan daftar kekeliruan tulis yang wajib dihindari pembaca.</p>
-
+  <h4>Tujuan</h4><p>Menerjemahkan kondisi operasi minimum, normal, dan maksimum menjadi rentang desain peralatan.</p>
+  <h4>Poin bahasan</h4><p>Penggunaan margin operasi yang sehat agar peralatan tidak terlalu besar (oversizing) sehingga jatuh jauh di kiri BEP.</p>
+  <h4>Definisi &amp; notasi</h4><p>Q_norm, Q_min, Q_max; PR = P_2 / P_1 (absolut); rujukan Gülich (2020).</p>
+  <h4>Rumus &amp; prosedur</h4><p>Langkah 1) kumpulkan data beban harian dan musiman, 2) tetapkan titik normal sebagai prioritas efisiensi tertinggi, 3) verifikasi rentang aman Q_min hingga Q_max.</p>
+  <h4>Contoh &amp; latihan</h4><p>Contoh: pompa dengan aliran normal 0,10 m^3/s dan puncak 0,12 m^3/s seharusnya memiliki BEP di dekat 0,10–0,11 m^3/s, bukan 0,16 m^3/s yang memboroskan daya listrik. Latihan: jelaskan risiko getaran dan resirkulasi bila pompa beroperasi kontinu jauh di bawah Q_min.</p>
+  <h4>Batas Cakupan</h4><p>Tidak membahas perhitungan kehilangan gesekan jaringan pipa kompleks (lihat rumpun Mekanika Fluida).</p>
+  <h4>Keterkaitan</h4><p>Menyiapkan data masukan untuk perhitungan kecepatan spesifik pada Bab 2.</p>
+  <h4>Kesalahan umum</h4><p>Menumpuk faktor keamanan berlapis-lapis pada Q dan H hingga unit akhir berukuran jauh melebihi kebutuhan.</p>
   </details>
-
   <details>
-  <summary><h3>C. Salah tafsir yang lazim mengenai peta dan kedudukan bahasan buku ini</h3></summary>
-
+  <summary><h3>C. Prinsip Keputusan: Retrofit vs Revamping vs Replacement</h3></summary>
+  <p><strong>Catatan:</strong> Fokus subbab ini adalah membedakan perbaikan komponen lokal, modifikasi kinerja kapasitas/head, dan penggantian seluruh unit.</p>
   <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan peta dan kedudukan bahasan buku ini secara tepat dalam rangkaian peta dan kedudukan bahasan: memilih dan Mengganti: Studi Kasus Seleksi dan Retrofit. Tujuan ini terukur dari langkah tertulis yang lengkap pada soal setara mengenai peta — bukan dari jawaban akhir yang ditebak tanpa alasan.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok salah tafsir yang lazim mengenai peta dalam peta dan kedudukan bahasan: memilih dan Mengganti: Studi Kasus Seleksi dan Retrofit</li>
-    <li>Pokok kedudukan bahasan buku ini pada subbab ini</li>
-    <li>Kerangka: NPSHa harus melebihi NPSHr agar tidak kavitasi; kerangka kerja terkait: hukum afinitas: Q sebanding N, H sebanding N kuadrat, P sebanding N pangkat tiga</li>
-    <li>Fokus bahasan: kesalahan tafsir yang paling sering muncul pada pokok ini</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Pengertian pokok yang dikunci di subbab ini ialah peta dan kedudukan bahasan buku ini, dibaca persis dalam pakem kelompok Turbin, Pompa, dan Kompresor: kecepatan spesifik memilih jenis mesin untuk duty tertentu. Pembaca dikenalkan pada kosakata pokoknya — peta; kedudukan bahasan buku ini — beserta notasi penulisannya sebelum masuk ke pengerjaan. Bila satu lambang muncul dalam dua konteks di peta dan kedudukan bahasan: memilih dan Mengganti: Studi Kasus Seleksi dan Retrofit, perbedaannya ditandai secara eksplisit agar tidak terbawa keliru ke subbab berikutnya.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Rumus tumpuan subbab ini adalah pakem kelompok berikut: titik kerja pompa adalah perpotongan kurva pompa dan sistem. Hubungan itu dipakai hanya setelah syarat pada data terpenuhi, bukan dihafal lepas dari konteks peta dan kedudukan bahasan buku ini.</p>
-  <ul>
-    <li>Catat besaran yang diketahui dan yang ditanyakan pada peta dan kedudukan bahasan buku ini, lengkap dengan satuan dan tandanya.</li>
-    <li>Tentukan kaidah dari pakem di atas yang syaratnya cocok dengan data; bila syaratnya tidak terpenuhi, kembali ke definisi pada label sebelumnya.</li>
-    <li>Ganti nilai ke dalam rumus selangkah demi selangkah — satu baris untuk satu operasi — supaya titik kekeliruan mudah dilacak.</li>
-    <li>Periksa hasil dengan taksiran kasar dan dengan memasukkannya kembali ke hubungan awal; hasil baru diterima bila kedua pemeriksaan itu lolos.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Contoh yang dikerjakan sampai tuntas memakai sebuah soal terstruktur tentang peta dan kedudukan bahasan: memilih dan Mengganti: Studi Kasus Seleksi dan Retrofit yang memuat peta: diketahui dan ditanyakan ditulis lebih dulu, pakem kurva kinerja pompa: head, efisiensi, daya terhadap debit diterapkan pada peta dan kedudukan bahasan buku ini baris demi baris disertai alasan tiap langkah, dan hasil akhirnya ditafsirkan kembali ke bunyi soal — tidak berhenti pada angka.</p>
-  <ul>
-    <li>Soal tiruan: kerjakan kembali contoh dengan data pada peta diganti; selesaikan sebelum membuka pembahasan.</li>
-    <li>Soal ubahan: tukar besaran yang ditanyakan pada peta dan kedudukan bahasan buku ini, lalu tunjukkan langkah mana yang berubah karenanya.</li>
-    <li>Soal penalaran: periksa pengerjaan teman yang disediakan di subbab ini, temukan baris pertamanya yang keliru, dan perbaiki dengan alasan tertulis.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Di sini peta dan kedudukan bahasan: memilih dan Mengganti: Studi Kasus Seleksi dan Retrofit dibatasi pada pokok judul subbab ini saja. Ruang subbab sebelumnya ("Mekanisme peta dan kedudukan bahasan buku ini langkah demi langkah") dan subbab berikutnya ("Teknik pengukuran yang terkait dengan peta dan kedudukan bahasan buku ini") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Mekanisme peta dan kedudukan bahasan buku ini langkah demi langkah" sebagai bekal masuk; tanpa bekal itu, peta dan kedudukan bahasan buku ini kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Teknik pengukuran yang terkait dengan peta dan kedudukan bahasan buku ini", yang memakai pokok ini sebagai langkah awal pengerjaannya. Pada peta cabang Konversi Energi dan Termofluida, pokok ini bertumpu pada pakem NPSHa harus melebihi NPSHr agar tidak kavitasi dan menjadi prasyarat membaca pakem lain dalam bab yang sama.</p>
-
-  <h4>Kesalahan umum</h4>
-  <p>Kekeliruan yang paling sering muncul pada peta dan kedudukan bahasan buku ini ialah melompat ke hitungan sebelum memeriksa syarat kaidah yang dipakai (titik kerja pompa adalah perpotongan kurva pompa dan sistem); hasilnya tampak rapi padahal tidak berlaku. Subbab ini menandai titik periksa syarat itu secara eksplisit dan menampilkan satu pengerjaan keliru yang lalu diperbaiki baris demi baris.</p>
-
+  <h4>Tujuan</h4><p>Membedakan perbaikan komponen lokal, modifikasi kinerja kapasitas/head, dan penggantian seluruh unit.</p>
+  <h4>Poin bahasan</h4><p>Definisi retrofit (penggantian bagian seperti impeller, seal, atau penambahan VFD), revamping (perubahan konfigurasi/kapasitas proses), dan replacement (ganti casing dan penggerak).</p>
+  <h4>Definisi &amp; notasi</h4><p>ΔLCC = LCC_lama − LCC_baru; rujukan Karassik et al. (2008).</p>
+  <h4>Rumus &amp; prosedur</h4><p>Langkah 1) inspeksi kesehatan mekanis casing dan fondasi yang ada, 2) nilai apakah kapasitas proses baru masih masuk amplop hidrolik casing, 3) bandingkan biaya dan waktu henti tiap opsi.</p>
+  <h4>Contoh &amp; latihan</h4><p>Contoh: jika casing pompa masih utuh tetapi kebutuhan head turun 19%, pemotongan diameter impeller (trimming) ke 90% jauh lebih ekonomis daripada mengganti seluruh pompa dan pondasi. Latihan: sebutkan kondisi teknis yang memaksa opsi penggantian penuh (replacement).</p>
+  <h4>Batas Cakupan</h4><p>Tidak membahas prosedur hukum lelang maupun kontrak konstruksi EPC.</p>
+  <h4>Keterkaitan</h4><p>Mengantar pembaca menuju analisis ekonomi LCC (Bab 4–5).</p>
+  <h4>Kesalahan umum</h4><p>Mengganti seluruh unit pompa baru padahal masalah efisiensi hanya disebabkan impeller aus atau katup throttle berlebih.</p>
   </details>
-
   <details>
-  <summary><h3>D. Teknik pengukuran yang terkait dengan peta dan kedudukan bahasan buku ini</h3></summary>
-
+  <summary><h3>D. Keandalan Data Operasi Eksisting (Baseline)</h3></summary>
+  <p><strong>Catatan:</strong> Fokus subbab ini adalah memastikan data historis tekanan, aliran, getaran, dan arus listrik benar sebelum menyusun kasus retrofit.</p>
   <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan peta dan kedudukan bahasan buku ini secara tepat dalam rangkaian peta dan kedudukan bahasan: memilih dan Mengganti: Studi Kasus Seleksi dan Retrofit. Keberhasilan subbab ini tampak ketika pembaca mengerjakan ulang pokok peta tanpa membuka contoh dan mampu menyebutkan syarat yang membuat pengerjaannya sah.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok teknik pengukuran yang terkait dengan peta dalam peta dan kedudukan bahasan: memilih dan Mengganti: Studi Kasus Seleksi dan Retrofit</li>
-    <li>Pokok kedudukan bahasan buku ini pada subbab ini</li>
-    <li>Kerangka: kecepatan spesifik memilih jenis mesin untuk duty tertentu; kerangka kerja terkait: titik kerja pompa adalah perpotongan kurva pompa dan sistem</li>
-    <li>Fokus bahasan: pengertian dan kedudukan pokok ini dalam babnya</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Pengertian pokok yang dikunci di subbab ini ialah peta dan kedudukan bahasan buku ini, dibaca persis dalam pakem kelompok Turbin, Pompa, dan Kompresor: kecepatan spesifik memilih jenis mesin untuk duty tertentu. Pembaca dikenalkan pada kosakata pokoknya — peta; kedudukan bahasan buku ini — beserta notasi penulisannya sebelum masuk ke pengerjaan. Bila satu lambang muncul dalam dua konteks di peta dan kedudukan bahasan: memilih dan Mengganti: Studi Kasus Seleksi dan Retrofit, perbedaannya ditandai secara eksplisit agar tidak terbawa keliru ke subbab berikutnya.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Rumus tumpuan subbab ini adalah pakem kelompok berikut: NPSHa harus melebihi NPSHr agar tidak kavitasi. Hubungan itu dipakai hanya setelah syarat pada data terpenuhi, bukan dihafal lepas dari konteks peta dan kedudukan bahasan buku ini.</p>
-  <ul>
-    <li>Catat besaran yang diketahui dan yang ditanyakan pada peta dan kedudukan bahasan buku ini, lengkap dengan satuan dan tandanya.</li>
-    <li>Tentukan kaidah dari pakem di atas yang syaratnya cocok dengan data; bila syaratnya tidak terpenuhi, kembali ke definisi pada label sebelumnya.</li>
-    <li>Ganti nilai ke dalam rumus selangkah demi selangkah — satu baris untuk satu operasi — supaya titik kekeliruan mudah dilacak.</li>
-    <li>Periksa hasil dengan taksiran kasar dan dengan memasukkannya kembali ke hubungan awal; hasil baru diterima bila kedua pemeriksaan itu lolos.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Contoh yang dikerjakan sampai tuntas memakai sebuah soal terstruktur tentang peta dan kedudukan bahasan: memilih dan Mengganti: Studi Kasus Seleksi dan Retrofit yang memuat peta: diketahui dan ditanyakan ditulis lebih dulu, pakem titik kerja pompa adalah perpotongan kurva pompa dan sistem diterapkan pada peta dan kedudukan bahasan buku ini baris demi baris disertai alasan tiap langkah, dan hasil akhirnya ditafsirkan kembali ke bunyi soal — tidak berhenti pada angka.</p>
-  <ul>
-    <li>Soal tiruan: kerjakan kembali contoh dengan data pada peta diganti; selesaikan sebelum membuka pembahasan.</li>
-    <li>Soal ubahan: tukar besaran yang ditanyakan pada peta dan kedudukan bahasan buku ini, lalu tunjukkan langkah mana yang berubah karenanya.</li>
-    <li>Soal penalaran: periksa pengerjaan teman yang disediakan di subbab ini, temukan baris pertamanya yang keliru, dan perbaiki dengan alasan tertulis.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Subbab ini hanya membahas pokok pada judulnya dalam peta dan kedudukan bahasan: memilih dan Mengganti: Studi Kasus Seleksi dan Retrofit. Ruang subbab sebelumnya ("Salah tafsir yang lazim mengenai peta dan kedudukan bahasan buku ini") dan subbab berikutnya ("Sintesis sementara mengenai peta dan kedudukan bahasan buku ini") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Salah tafsir yang lazim mengenai peta dan kedudukan bahasan buku ini" sebagai bekal masuk; tanpa bekal itu, peta dan kedudukan bahasan buku ini kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Sintesis sementara mengenai peta dan kedudukan bahasan buku ini", yang memakai pokok ini sebagai langkah awal pengerjaannya. Pada peta cabang Konversi Energi dan Termofluida, pokok ini bertumpu pada pakem surge pada kompresor: aliran balik berkala yang merusak dan menjadi prasyarat membaca pakem lain dalam bab yang sama.</p>
-
-  <h4>Kesalahan umum</h4>
-  <p>Kekeliruan yang paling sering muncul pada peta dan kedudukan bahasan buku ini ialah melompat ke hitungan sebelum memeriksa syarat kaidah yang dipakai (NPSHa harus melebihi NPSHr agar tidak kavitasi); hasilnya tampak rapi padahal tidak berlaku. Subbab ini menandai titik periksa syarat itu secara eksplisit dan menampilkan satu pengerjaan keliru yang lalu diperbaiki baris demi baris.</p>
-
+  <h4>Tujuan</h4><p>Memastikan data historis tekanan, aliran, getaran, dan arus listrik benar sebelum menyusun kasus retrofit.</p>
+  <h4>Poin bahasan</h4><p>Kewajiban memverifikasi umur sensor, kondisi fouling pipa, serta jam operasi tahunan riil.</p>
+  <h4>Definisi &amp; notasi</h4><p>P_el = √3 · V · I · cos φ; rujukan Dixon &amp; Hall (2013).</p>
+  <h4>Rumus &amp; prosedur</h4><p>Langkah 1) catat minimal data operasi stabil selama satu minggu beban normal, 2) bandingkan dengan data uji pabrik (factory test), 3) pisahkan kerugian akibat pipa kotor dari kerugian pompa.</p>
+  <h4>Contoh &amp; latihan</h4><p>Contoh: penurunan aliran yang dikira akibat impeler aus sering kali ternyata disebabkan katup hisap terbuka sebagian atau saringan (strainer) tersumbat. Latihan: sebutkan dua alasan mengapa data nameplate motor tidak boleh dipakai sebagai beban aktual.</p>
+  <h4>Batas Cakupan</h4><p>Tidak merinci protokol kalibrasi sensor metrologi laboratorium.</p>
+  <h4>Keterkaitan</h4><p>Menjamin keakuratan baseline perhitungan LCC pada Bab 4.</p>
+  <h4>Kesalahan umum</h4><p>Merancang proyek retrofit mahal berdasarkan angka tagihan listrik tahunan global tanpa mengukur titik operasi aktual.</p>
   </details>
-
   <details>
-  <summary><h3>E. Sintesis sementara mengenai peta dan kedudukan bahasan buku ini</h3></summary>
-
+  <summary><h3>E. Daftar Periksa Batas Cakupan Teknis dan Keselamatan</h3></summary>
+  <p><strong>Catatan:</strong> Fokus subbab ini adalah menegaskan batas kompetensi disiplin mekanikal versus kelistrikan dan kontrol proses.</p>
   <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan peta dan kedudukan bahasan buku ini secara tepat dalam rangkaian peta dan kedudukan bahasan: memilih dan Mengganti: Studi Kasus Seleksi dan Retrofit. Pembaca dinyatakan tuntas bila sanggup memeriksa kewajaran hasil peta dan menunjukkan letak kekeliruan pada pengerjaan yang sengaja dibuat menyimpang.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok sintesis sementara mengenai peta dalam peta dan kedudukan bahasan: memilih dan Mengganti: Studi Kasus Seleksi dan Retrofit</li>
-    <li>Pokok kedudukan bahasan buku ini pada subbab ini</li>
-    <li>Kerangka: titik kerja pompa adalah perpotongan kurva pompa dan sistem; kerangka kerja terkait: NPSHa harus melebihi NPSHr agar tidak kavitasi</li>
-    <li>Fokus bahasan: bagian pembentuknya beserta hubungan antarunsur</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Subbab ini membuka dengan menegaskan arti peta dan kedudukan bahasan buku ini sebagaimana dirumuskan pakem kelompok Turbin, Pompa, dan Kompresor: kecepatan spesifik memilih jenis mesin untuk duty tertentu. Pembaca dikenalkan pada kosakata pokoknya — peta; kedudukan bahasan buku ini — beserta notasi penulisannya sebelum masuk ke pengerjaan. Bila satu lambang muncul dalam dua konteks di peta dan kedudukan bahasan: memilih dan Mengganti: Studi Kasus Seleksi dan Retrofit, perbedaannya ditandai secara eksplisit agar tidak terbawa keliru ke subbab berikutnya.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Kaidah hitung yang mengatur peta dan kedudukan bahasan buku ini diringkas oleh pakem kelompok berikut: surge pada kompresor: aliran balik berkala yang merusak. Subbab ini menurunkan kaidah itu dari definisi, lalu memakainya dalam prosedur baku berikut.</p>
-  <ul>
-    <li>Berangkat dari definisi peta dan kedudukan bahasan buku ini pada label sebelumnya, tuliskan hubungan yang menghubungkan besaran diketahui dengan yang ditanyakan.</li>
-    <li>Susun data ke bentuk yang diminta kaidah (samakan satuan, rapikan tanda, kelompokkan suku sejenis bila ada).</li>
-    <li>Jalankan prosedur baris demi baris; di setiap pergantian baris, sebutkan kaidah yang dipakai agar pengerjaan dapat diaudit.</li>
-    <li>Nilai hasil dengan dua cara: taksiran kewajaran dan pengerjaan balik dari jawaban menuju data awal.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Contoh terpandu pada subbab ini menuntaskan satu kasus peta dari awal sampai akhir: rumusan soal, penerapan pakem kurva kinerja pompa: head, efisiensi, daya terhadap debit pada peta dan kedudukan bahasan buku ini, sampai penafsiran hasil — setiap baris hitungan diberi keterangan kaidah yang sedang dipakai.</p>
-  <ul>
-    <li>Kerjakan soal dengan pola contoh tetapi data peta yang baru; kunci hanya memuat hasil akhir, jadi langkah harus ditulis lengkap.</li>
-    <li>Buat satu soal setara tentang peta dan kedudukan bahasan buku ini dari konteks bab ini, tukarkan dengan pembaca lain, dan nilai pengerjaannya memakai daftar periksa subbab ini.</li>
-    <li>Tutup subbab dengan satu soal campuran yang memadukan subbab ini dengan subbab sebelumnya dalam bab yang sama.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Subbab ini hanya membahas pokok pada judulnya dalam peta dan kedudukan bahasan: memilih dan Mengganti: Studi Kasus Seleksi dan Retrofit. Ruang subbab sebelumnya ("Teknik pengukuran yang terkait dengan peta dan kedudukan bahasan buku ini") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Teknik pengukuran yang terkait dengan peta dan kedudukan bahasan buku ini" sebagai bekal masuk; tanpa bekal itu, peta dan kedudukan bahasan buku ini kehilangan titik berangkatnya. Sebagai subbab penutup bab, pokok ini merangkum bekal peta dan kedudukan bahasan: memilih dan Mengganti: Studi Kasus Seleksi dan Retrofit untuk dipakai pada bab berikutnya, "Perbandingan pendekatan dalam memahami LCC (life cycle cost)". Kedudukan subbab ini pada cabang Konversi Energi dan Termofluida ditopang oleh pakem persamaan Euler turbomachine dari segitiga kecepatan; dari simpul itulah jalur belajar diteruskan ke pokok lain yang memakai hasil peta dan kedudukan bahasan buku ini sebagai bahan mentahnya.</p>
-
+  <h4>Tujuan</h4><p>Menegaskan batas kompetensi disiplin mekanikal versus kelistrikan dan kontrol proses.</p>
+  <h4>Poin bahasan</h4><p>Identifikasi kebutuhan koordinasi lintas bidang saat memilih penggerak kecepatan variabel (VFD), motor tegangan menengah, atau sistem proteksi anti-surge.</p>
+  <h4>Definisi &amp; notasi</h4><p>Koordinasi disiplin: Mekanikal vs Kelistrikan (Bidang 04); rujukan Gülich (2020).</p>
+  <h4>Rumus &amp; prosedur</h4><p>Langkah 1) petakan lingkup mekanikal dan hidrolik mesin, 2) tandai antarmuka kelistrikan (sizing kabel, VFD, harmonik) untuk diteruskan ke insinyur listrik, 3) verifikasi syarat K3 area berbahaya.</p>
+  <h4>Contoh &amp; latihan</h4><p>Contoh: retrofit pompa berdaya 110 kW menjadi penggerak VFD memerlukan tinjauan sistem isolasi lilitan motor dan harmonik jaringan oleh insinyur kelistrikan. Latihan: sebutkan dua batas teknis yang berada di luar kewenangan insinyur hidrolik pompa.</p>
+  <h4>Batas Cakupan</h4><p>Tidak membahas perancangan panel listrik, inverter, maupun proteksi arus lebih (milik Bidang 04 KELISTRIKAN).</p>
+  <h4>Keterkaitan</h4><p>Menutup kerangka kerja awal sebelum masuk ke kriteria hidrolik (Bab 2).</p>
+  <h4>Kesalahan umum</h4><p>Menambahkan VFD pada motor tua tanpa memeriksa kompatibilitas pendinginan motor pada putaran rendah.</p>
   </details>
-
 </details>
 
 <details>
-<summary><h2>Bab 2: Perbandingan pendekatan dalam memahami LCC (life cycle cost)</h2></summary>
-
-<p><em>Konteks bab:</em> Di dalam susunan buku, bab ini termasuk kelompok bahasan buku "Memilih dan Mengganti: Studi Kasus Seleksi dan Retrofit" (Bidang Teknik Mesin, cabang Konversi Energi dan Termofluida, kelompok Turbin, Pompa, dan Kompresor). Isi bab bergerak melalui pengertian LCC (life cycle cost) dan kedudukannya dalam bab ini; Besaran penentu dan hubungan dasar LCC (life cycle cost); Mekanisme LCC (life cycle cost) langkah demi langkah; Batas keabsahan dan kegagalan model LCC (life cycle cost). Uraian lengkapnya mengikuti Batas Cakupan buku yang tertulis pada awal berkas, dengan perbandingan pendekatan dalam memahami LCC (life cycle cost) sebagai benang merah bahasannya.</p>
-
+<summary><h2>Bab 2: Kriteria Pemilihan Berdasarkan Kecepatan Spesifik (Specific Speed)</h2></summary>
+<p><strong>Catatan:</strong> Bab ini menggunakan bilangan tak berdimensi atau metrik kecepatan spesifik untuk menyaring tipe pompa, kompresor, dan turbin yang paling efisien.</p>
   <details>
-  <summary><h3>A. Pengertian LCC (life cycle cost) dan kedudukannya dalam bab ini</h3></summary>
-
+  <summary><h3>A. Definisi Kecepatan Spesifik Pompa (N_s)</h3></summary>
+  <p><strong>Catatan:</strong> Fokus subbab ini adalah menghubungkan putaran poros, kapasitas aliran, dan head per tingkat ke geometri optimal impeler.</p>
   <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan LCC (life cycle cost) secara tepat dalam rangkaian perbandingan pendekatan dalam memahami LCC (life cycle cost). Pada akhir subbab, pembaca sanggup membedakan LCC (life cycle cost) dari pokok tetangga dalam bab yang sama dan memilih pendekatan yang tepat untuk masing-masing di dalam perbandingan pendekatan dalam memahami LCC (life cycle cost).</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok pengertian LCC (life cycle cost) dalam perbandingan pendekatan dalam memahami LCC (life cycle cost)</li>
-    <li>Pokok kedudukannya dalam bab ini pada subbab ini</li>
-    <li>Kerangka: persamaan Euler turbomachine dari segitiga kecepatan; dimensi hitung terkait: titik kerja pompa adalah perpotongan kurva pompa dan sistem</li>
-    <li>Fokus bahasan: butir yang diteruskan dari pokok ini ke subbab berikutnya</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Definisi kerja yang dipakai sejak subbab ini: LCC (life cycle cost) dipahami mengikuti pakem kelompok Turbin, Pompa, dan Kompresor — surge pada kompresor: aliran balik berkala yang merusak. Istilah penyusunnya — LCC (life cycle cost) — didefinisikan satu per satu sebelum dipakai, dan istilah yang mirip tetapi berlainan makna ditegaskan batasnya terhadap pokok tetangga di dalam perbandingan pendekatan dalam memahami LCC (life cycle cost). Notasi serta singkatan ditulis lengkap saat pertama kali muncul (nama besaran, simbol, dan satuannya bila ada), kemudian dipakai secara konsisten sampai akhir bab; lambang yang sama tidak dibiarkan bergeser arti antar subbab.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Prosedur pada LCC (life cycle cost) bertumpu pada pakem kelompok ini: hukum afinitas: Q sebanding N, H sebanding N kuadrat, P sebanding N pangkat tiga. Setiap pemakaiannya ditulis sebagai urutan langkah yang dapat diperiksa ulang oleh pembaca lain.</p>
-  <ul>
-    <li>Tulis ulang soal LCC (life cycle cost) dengan kalimat sendiri: apa datanya, apa yang dicari.</li>
-    <li>Periksa syarat berlakunya pakem pada data tersebut dan tuliskan alasan pemilihan kaidahnya di tepi pengerjaan.</li>
-    <li>Kerjakan substitusi tahap demi tahap tanpa melompat baris, jaga konsistensi satuan dan tanda pada setiap baris.</li>
-    <li>Tutup dengan uji balik: cocokkan hasil terhadap taksiran awal dan terhadap bunyi pertanyaan semula.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Satu contoh penuh membuka subbab ini: dari situasi perbandingan pendekatan dalam memahami LCC (life cycle cost) diambil kasus yang memuat LCC (life cycle cost), lalu LCC (life cycle cost) dikerjakan mengikuti pakem kecepatan spesifik memilih jenis mesin untuk duty tertentu sampai diperoleh hasil yang ditafsirkan maknanya dalam situasi tersebut.</p>
-  <ul>
-    <li>Latihan meniru: selesaikan kasus sejajar dengan mengganti data LCC (life cycle cost) dari contoh, tanpa mengubah urutan langkahnya.</li>
-    <li>Latihan mengubah: susun ulang kasusnya sehingga LCC (life cycle cost) harus dimulai dari besaran yang berbeda, dan jelaskan penyesuaian langkahnya.</li>
-    <li>Latihan menilai: bandingkan dua pengerjaan yang sama-sama sampai ke jawaban; tentukan mana yang alasannya sah dan tulis dasar penilaiannya.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Subbab ini hanya membahas pokok pada judulnya dalam perbandingan pendekatan dalam memahami LCC (life cycle cost). Ruang subbab berikutnya ("Besaran penentu dan hubungan dasar LCC (life cycle cost)") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Sebagai subbab pembuka, LCC (life cycle cost) meletakkan bekal bagi seluruh rangkaian perbandingan pendekatan dalam memahami LCC (life cycle cost). Ke depan, hasilnya diteruskan ke "Besaran penentu dan hubungan dasar LCC (life cycle cost)", yang memakai pokok ini sebagai langkah awal pengerjaannya. Dalam susunan cabang Konversi Energi dan Termofluida, subbab ini menempati simpul yang menghubungkan perbandingan pendekatan dalam memahami LCC (life cycle cost) dengan pakem NPSHa harus melebihi NPSHr agar tidak kavitasi; menguasainya membuat pakem-pakem tetangga dalam bab ini terbaca sebagai satu kesatuan.</p>
-
+  <h4>Tujuan</h4><p>Menghubungkan putaran poros, kapasitas aliran, dan head per tingkat ke geometri optimal impeler.</p>
+  <h4>Poin bahasan</h4><p>Rumus N_s metrik (rpm, m^3/s, m), transisi bentuk radial, aliran campur (mixed-flow), hingga aksial seiring kenaikan N_s.</p>
+  <h4>Definisi &amp; notasi</h4><p>N_s = N · √Q / H^(3/4); rujukan Karassik et al. (2008).</p>
+  <h4>Rumus &amp; prosedur</h4><p>Langkah 1) pastikan Q adalah aliran per mata hisap dan H adalah head per tingkat, 2) masukkan putaran N (rpm), 3) cocokkan nilai N_s ke peta tipe impeler optimal.</p>
+  <h4>Contoh &amp; latihan</h4><p>Contoh: pompa air umpan boiler (3.000 rpm, Q = 0,15 m^3/s, total H = 1.800 m) memberi N_s = 4,2 bila dianggap satu tingkat (tidak realistis!), tetapi dengan 10 tingkat (H = 180 m/tingkat) menjadi N_s = 23,6 (radial multi-tingkat yang ideal). Latihan: hitung N_s pompa air pendingin (980 rpm, Q = 2,5 m^3/s, H = 18 m) (kunci: 177,3 — tipe aliran campur/aksial).</p>
+  <h4>Batas Cakupan</h4><p>Tidak menurunkan dimensi impeler rinci atau sudut sudu bilah.</p>
+  <h4>Keterkaitan</h4><p>Menjadi alat penyaring pertama untuk studi kasus pompa PLTU dan cooling tower (Bab 12 dan 15).</p>
+  <h4>Kesalahan umum</h4><p>Memasukkan head total seluruh tingkat pada pompa multi-stage ke dalam rumus N_s.</p>
   </details>
-
   <details>
-  <summary><h3>B. Besaran penentu dan hubungan dasar LCC (life cycle cost)</h3></summary>
-
+  <summary><h3>B. Konversi Satuan N_s Metrik, Eropa, dan US Customary</h3></summary>
+  <p><strong>Catatan:</strong> Fokus subbab ini adalah mencegah kesalahan seleksi tipe pompa akibat perbedaan satuan buku ajar dan katalog vendor.</p>
   <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan LCC (life cycle cost) secara tepat dalam rangkaian perbandingan pendekatan dalam memahami LCC (life cycle cost). Keberhasilan subbab ini tampak ketika pembaca mengerjakan ulang pokok LCC (life cycle cost) tanpa membuka contoh dan mampu menyebutkan syarat yang membuat pengerjaannya sah.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok besaran penentu dalam perbandingan pendekatan dalam memahami LCC (life cycle cost)</li>
-    <li>Pokok hubungan dasar LCC (life cycle cost) pada subbab ini</li>
-    <li>Kerangka: kurva kinerja pompa: head, efisiensi, daya terhadap debit; dimensi hitung terkait: hukum afinitas: Q sebanding N, H sebanding N kuadrat, P sebanding N pangkat tiga</li>
-    <li>Fokus bahasan: penerapannya pada contoh dalam bab yang sama</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Definisi kerja yang dipakai sejak subbab ini: LCC (life cycle cost) dipahami mengikuti pakem kelompok Turbin, Pompa, dan Kompresor — hukum afinitas: Q sebanding N, H sebanding N kuadrat, P sebanding N pangkat tiga. Pembaca dikenalkan pada kosakata pokoknya — LCC (life cycle cost) — beserta notasi penulisannya sebelum masuk ke pengerjaan. Bila satu lambang muncul dalam dua konteks di perbandingan pendekatan dalam memahami LCC (life cycle cost), perbedaannya ditandai secara eksplisit agar tidak terbawa keliru ke subbab berikutnya.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Prosedur pada LCC (life cycle cost) bertumpu pada pakem kelompok ini: surge pada kompresor: aliran balik berkala yang merusak. Setiap pemakaiannya ditulis sebagai urutan langkah yang dapat diperiksa ulang oleh pembaca lain.</p>
-  <ul>
-    <li>Tulis ulang soal LCC (life cycle cost) dengan kalimat sendiri: apa datanya, apa yang dicari.</li>
-    <li>Periksa syarat berlakunya pakem pada data tersebut dan tuliskan alasan pemilihan kaidahnya di tepi pengerjaan.</li>
-    <li>Kerjakan substitusi tahap demi tahap tanpa melompat baris, jaga konsistensi satuan dan tanda pada setiap baris.</li>
-    <li>Tutup dengan uji balik: cocokkan hasil terhadap taksiran awal dan terhadap bunyi pertanyaan semula.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Satu contoh penuh membuka subbab ini: dari situasi perbandingan pendekatan dalam memahami LCC (life cycle cost) diambil kasus yang memuat LCC (life cycle cost), lalu LCC (life cycle cost) dikerjakan mengikuti pakem kecepatan spesifik memilih jenis mesin untuk duty tertentu sampai diperoleh hasil yang ditafsirkan maknanya dalam situasi tersebut.</p>
-  <ul>
-    <li>Latihan meniru: selesaikan kasus sejajar dengan mengganti data LCC (life cycle cost) dari contoh, tanpa mengubah urutan langkahnya.</li>
-    <li>Latihan mengubah: susun ulang kasusnya sehingga LCC (life cycle cost) harus dimulai dari besaran yang berbeda, dan jelaskan penyesuaian langkahnya.</li>
-    <li>Latihan menilai: bandingkan dua pengerjaan yang sama-sama sampai ke jawaban; tentukan mana yang alasannya sah dan tulis dasar penilaiannya.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Subbab ini hanya membahas pokok pada judulnya dalam perbandingan pendekatan dalam memahami LCC (life cycle cost). Ruang subbab sebelumnya ("Pengertian LCC (life cycle cost) dan kedudukannya dalam bab ini") dan subbab berikutnya ("Mekanisme LCC (life cycle cost) langkah demi langkah") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Pengertian LCC (life cycle cost) dan kedudukannya dalam bab ini" sebagai bekal masuk; tanpa bekal itu, LCC (life cycle cost) kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Mekanisme LCC (life cycle cost) langkah demi langkah", yang memakai pokok ini sebagai langkah awal pengerjaannya. Dalam susunan cabang Konversi Energi dan Termofluida, subbab ini menempati simpul yang menghubungkan perbandingan pendekatan dalam memahami LCC (life cycle cost) dengan pakem persamaan Euler turbomachine dari segitiga kecepatan; menguasainya membuat pakem-pakem tetangga dalam bab ini terbaca sebagai satu kesatuan.</p>
-
-  <h4>Kesalahan umum</h4>
-  <p>Pada LCC (life cycle cost), kekeliruan khas pembaca adalah tertukar antara LCC (life cycle cost) dan pokok tetangga dalam bab yang sama, serta lalai menuliskan satuan atau tanda pada hasil antara. Karena itu subbab ini meletakkan dua pengerjaan berdampingan — yang keliru dan yang benar — dan meminta pembaca menemukan baris pertama yang menyimpang sebelum membaca perbaikannya.</p>
-
+  <h4>Tujuan</h4><p>Mencegah kesalahan seleksi tipe pompa akibat perbedaan satuan buku ajar dan katalog vendor.</p>
+  <h4>Poin bahasan</h4><p>Faktor konversi antara N_s metrik (rpm, m^3/s, m), N_q, dan N_s US (rpm, gpm, ft) agar perbandingan lintas katalog akurat.</p>
+  <h4>Definisi &amp; notasi</h4><p>N_s(US) ≈ 51,64 × N_s(m^3/s, m); rujukan Gülich (2020).</p>
+  <h4>Rumus &amp; prosedur</h4><p>Langkah 1) periksa satuan Q dan H di judul grafik atau katalog vendor, 2) konversi ke satu sistem baku sebelum membaca peta efisiensi, 3) catat label satuan pada tabel perbandingan.</p>
+  <h4>Contoh &amp; latihan</h4><p>Contoh: nilai N_s = 23,6 dalam satuan (rpm, m^3/s, m) setara dengan sekitar 1.219 dalam satuan US (rpm, gpm, ft) — kedua angka menunjuk impeler radial yang sama. Latihan: sebutkan bahaya membaca grafik US memakai nilai N_s metrik tanpa konversi.</p>
+  <h4>Batas Cakupan</h4><p>Tidak membahas klasifikasi kode historis pompa di luar metrik umum.</p>
+  <h4>Keterkaitan</h4><p>Melengkapi subbab 2A agar bebas salah baca lintas sumber.</p>
+  <h4>Kesalahan umum</h4><p>Membandingkan angka N_s katalog Eropa langsung dengan ambang batas dari buku pegangan Amerika Serikat.</p>
   </details>
-
   <details>
-  <summary><h3>C. Mekanisme LCC (life cycle cost) langkah demi langkah</h3></summary>
-
+  <summary><h3>C. Kecepatan Spesifik Kompresor dan Rasio Tekanan</h3></summary>
+  <p><strong>Catatan:</strong> Fokus subbab ini adalah menentukan batas pemilihan antara kompresor sentrifugal, aksial, dan perpindahan positif.</p>
   <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan LCC (life cycle cost) secara tepat dalam rangkaian perbandingan pendekatan dalam memahami LCC (life cycle cost). Tujuan ini terukur dari langkah tertulis yang lengkap pada soal setara mengenai LCC (life cycle cost) — bukan dari jawaban akhir yang ditebak tanpa alasan.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok mekanisme LCC (life cycle cost) langkah demi langkah dalam perbandingan pendekatan dalam memahami LCC (life cycle cost)</li>
-    <li>Kerangka: hukum afinitas: Q sebanding N, H sebanding N kuadrat, P sebanding N pangkat tiga; kerangka kerja terkait: persamaan Euler turbomachine dari segitiga kecepatan</li>
-    <li>Fokus bahasan: kesalahan tafsir yang paling sering muncul pada pokok ini</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Definisi kerja yang dipakai sejak subbab ini: LCC (life cycle cost) dipahami mengikuti pakem kelompok Turbin, Pompa, dan Kompresor — kurva kinerja pompa: head, efisiensi, daya terhadap debit. Istilah penyusunnya — LCC (life cycle cost) — didefinisikan satu per satu sebelum dipakai, dan istilah yang mirip tetapi berlainan makna ditegaskan batasnya terhadap pokok tetangga di dalam perbandingan pendekatan dalam memahami LCC (life cycle cost). Notasi serta singkatan ditulis lengkap saat pertama kali muncul (nama besaran, simbol, dan satuannya bila ada), kemudian dipakai secara konsisten sampai akhir bab; lambang yang sama tidak dibiarkan bergeser arti antar subbab.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Prosedur pada LCC (life cycle cost) bertumpu pada pakem kelompok ini: surge pada kompresor: aliran balik berkala yang merusak. Setiap pemakaiannya ditulis sebagai urutan langkah yang dapat diperiksa ulang oleh pembaca lain.</p>
-  <ul>
-    <li>Tulis ulang soal LCC (life cycle cost) dengan kalimat sendiri: apa datanya, apa yang dicari.</li>
-    <li>Periksa syarat berlakunya pakem pada data tersebut dan tuliskan alasan pemilihan kaidahnya di tepi pengerjaan.</li>
-    <li>Kerjakan substitusi tahap demi tahap tanpa melompat baris, jaga konsistensi satuan dan tanda pada setiap baris.</li>
-    <li>Tutup dengan uji balik: cocokkan hasil terhadap taksiran awal dan terhadap bunyi pertanyaan semula.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Satu contoh penuh membuka subbab ini: dari situasi perbandingan pendekatan dalam memahami LCC (life cycle cost) diambil kasus yang memuat LCC (life cycle cost), lalu LCC (life cycle cost) dikerjakan mengikuti pakem persamaan Euler turbomachine dari segitiga kecepatan sampai diperoleh hasil yang ditafsirkan maknanya dalam situasi tersebut.</p>
-  <ul>
-    <li>Latihan meniru: selesaikan kasus sejajar dengan mengganti data LCC (life cycle cost) dari contoh, tanpa mengubah urutan langkahnya.</li>
-    <li>Latihan mengubah: susun ulang kasusnya sehingga LCC (life cycle cost) harus dimulai dari besaran yang berbeda, dan jelaskan penyesuaian langkahnya.</li>
-    <li>Latihan menilai: bandingkan dua pengerjaan yang sama-sama sampai ke jawaban; tentukan mana yang alasannya sah dan tulis dasar penilaiannya.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Di sini perbandingan pendekatan dalam memahami LCC (life cycle cost) dibatasi pada pokok judul subbab ini saja. Ruang subbab sebelumnya ("Besaran penentu dan hubungan dasar LCC (life cycle cost)") dan subbab berikutnya ("Batas keabsahan dan kegagalan model LCC (life cycle cost)") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Besaran penentu dan hubungan dasar LCC (life cycle cost)" sebagai bekal masuk; tanpa bekal itu, LCC (life cycle cost) kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Batas keabsahan dan kegagalan model LCC (life cycle cost)", yang memakai pokok ini sebagai langkah awal pengerjaannya. Dalam susunan cabang Konversi Energi dan Termofluida, subbab ini menempati simpul yang menghubungkan perbandingan pendekatan dalam memahami LCC (life cycle cost) dengan pakem hukum afinitas: Q sebanding N, H sebanding N kuadrat, P sebanding N pangkat tiga; menguasainya membuat pakem-pakem tetangga dalam bab ini terbaca sebagai satu kesatuan.</p>
-
-  <h4>Kesalahan umum</h4>
-  <p>Pada LCC (life cycle cost), kekeliruan khas pembaca adalah tertukar antara LCC (life cycle cost) dan pokok tetangga dalam bab yang sama, serta lalai menuliskan satuan atau tanda pada hasil antara. Karena itu subbab ini meletakkan dua pengerjaan berdampingan — yang keliru dan yang benar — dan meminta pembaca menemukan baris pertama yang menyimpang sebelum membaca perbaikannya.</p>
-
+  <h4>Tujuan</h4><p>Menentukan batas pemilihan antara kompresor sentrifugal, aksial, dan perpindahan positif.</p>
+  <h4>Poin bahasan</h4><p>Penggunaan aliran tinggi vs rasio tekanan tinggi untuk memilih kompresor aksial (aliran sangat besar, PR rendah/tahap), sentrifugal (menengah), atau piston/ulir (aliran kecil, PR tinggi).</p>
+  <h4>Definisi &amp; notasi</h4><p>ψ_head = Δh_s / u^2; rujukan Dixon &amp; Hall (2013).</p>
+  <h4>Rumus &amp; prosedur</h4><p>Langkah 1) konversi laju massa ke aliran volume masuk aktual (ACFM atau m^3/h), 2) hitung rasio tekanan PR total, 3) petakan ke zona kompresor piston, ulir, sentrifugal, atau aksial.</p>
+  <h4>Contoh &amp; latihan</h4><p>Contoh: kompresor pipa gas alam dengan aliran volume besar dan rasio tekanan sedang (1,3–1,8 per tingkat) paling cocok memakai kompresor sentrifugal yang kompak dan minim perawatan. Latihan: jelaskan mengapa kompresor piston kurang ekonomis untuk aliran gas sangat besar pada PR rendah.</p>
+  <h4>Batas Cakupan</h4><p>Tidak membahas desain geometri diffuser sudu kompresor sentrifugal.</p>
+  <h4>Keterkaitan</h4><p>Menyiapkan pemilihan mesin pada studi kasus pipa gas dan LNG (Bab 13–14).</p>
+  <h4>Kesalahan umum</h4><p>Menggunakan aliran volume standar (SCFM) alih-alih aliran volume aktual isapan (ACFM) saat memilih ukuran impeller.</p>
   </details>
-
   <details>
-  <summary><h3>D. Batas keabsahan dan kegagalan model LCC (life cycle cost)</h3></summary>
-
+  <summary><h3>D. Kriteria Pemilihan Turbin Uap, Gas, dan Hidrolik</h3></summary>
+  <p><strong>Catatan:</strong> Fokus subbab ini adalah menghubungkan head jatuh air atau ekspansi gas dengan konfigurasi turbin yang paling sesuai.</p>
   <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan LCC (life cycle cost) secara tepat dalam rangkaian perbandingan pendekatan dalam memahami LCC (life cycle cost). Keberhasilan subbab ini tampak ketika pembaca mengerjakan ulang pokok LCC (life cycle cost) tanpa membuka contoh dan mampu menyebutkan syarat yang membuat pengerjaannya sah.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok batas keabsahan dalam perbandingan pendekatan dalam memahami LCC (life cycle cost)</li>
-    <li>Pokok kegagalan model LCC (life cycle cost) pada subbab ini</li>
-    <li>Kerangka: hukum afinitas: Q sebanding N, H sebanding N kuadrat, P sebanding N pangkat tiga; dimensi hitung terkait: surge pada kompresor: aliran balik berkala yang merusak</li>
-    <li>Fokus bahasan: butir yang diteruskan dari pokok ini ke subbab berikutnya</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Definisi kerja yang dipakai sejak subbab ini: LCC (life cycle cost) dipahami mengikuti pakem kelompok Turbin, Pompa, dan Kompresor — titik kerja pompa adalah perpotongan kurva pompa dan sistem. Istilah penyusunnya — LCC (life cycle cost) — didefinisikan satu per satu sebelum dipakai, dan istilah yang mirip tetapi berlainan makna ditegaskan batasnya terhadap pokok tetangga di dalam perbandingan pendekatan dalam memahami LCC (life cycle cost). Notasi serta singkatan ditulis lengkap saat pertama kali muncul (nama besaran, simbol, dan satuannya bila ada), kemudian dipakai secara konsisten sampai akhir bab; lambang yang sama tidak dibiarkan bergeser arti antar subbab.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Prosedur pada LCC (life cycle cost) bertumpu pada pakem kelompok ini: kurva kinerja pompa: head, efisiensi, daya terhadap debit. Setiap pemakaiannya ditulis sebagai urutan langkah yang dapat diperiksa ulang oleh pembaca lain.</p>
-  <ul>
-    <li>Tulis ulang soal LCC (life cycle cost) dengan kalimat sendiri: apa datanya, apa yang dicari.</li>
-    <li>Periksa syarat berlakunya pakem pada data tersebut dan tuliskan alasan pemilihan kaidahnya di tepi pengerjaan.</li>
-    <li>Kerjakan substitusi tahap demi tahap tanpa melompat baris, jaga konsistensi satuan dan tanda pada setiap baris.</li>
-    <li>Tutup dengan uji balik: cocokkan hasil terhadap taksiran awal dan terhadap bunyi pertanyaan semula.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Satu contoh penuh membuka subbab ini: dari situasi perbandingan pendekatan dalam memahami LCC (life cycle cost) diambil kasus yang memuat LCC (life cycle cost), lalu LCC (life cycle cost) dikerjakan mengikuti pakem hukum afinitas: Q sebanding N, H sebanding N kuadrat, P sebanding N pangkat tiga sampai diperoleh hasil yang ditafsirkan maknanya dalam situasi tersebut.</p>
-  <ul>
-    <li>Latihan meniru: selesaikan kasus sejajar dengan mengganti data LCC (life cycle cost) dari contoh, tanpa mengubah urutan langkahnya.</li>
-    <li>Latihan mengubah: susun ulang kasusnya sehingga LCC (life cycle cost) harus dimulai dari besaran yang berbeda, dan jelaskan penyesuaian langkahnya.</li>
-    <li>Latihan menilai: bandingkan dua pengerjaan yang sama-sama sampai ke jawaban; tentukan mana yang alasannya sah dan tulis dasar penilaiannya.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Ruang lingkup subbab ini ialah pokok judulnya di dalam perbandingan pendekatan dalam memahami LCC (life cycle cost). Ruang subbab sebelumnya ("Mekanisme LCC (life cycle cost) langkah demi langkah") dan subbab berikutnya ("Salah tafsir yang lazim mengenai LCC (life cycle cost)") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Mekanisme LCC (life cycle cost) langkah demi langkah" sebagai bekal masuk; tanpa bekal itu, LCC (life cycle cost) kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Salah tafsir yang lazim mengenai LCC (life cycle cost)", yang memakai pokok ini sebagai langkah awal pengerjaannya. Dalam susunan cabang Konversi Energi dan Termofluida, subbab ini menempati simpul yang menghubungkan perbandingan pendekatan dalam memahami LCC (life cycle cost) dengan pakem kecepatan spesifik memilih jenis mesin untuk duty tertentu; menguasainya membuat pakem-pakem tetangga dalam bab ini terbaca sebagai satu kesatuan.</p>
-
+  <h4>Tujuan</h4><p>Menghubungkan head jatuh air atau ekspansi gas dengan konfigurasi turbin yang paling sesuai.</p>
+  <h4>Poin bahasan</h4><p>Peta aplikasi turbin Pelton (head sangat tinggi), Francis (head menengah), Kaplan (head rendah, debit besar), serta turbin uap aksi vs reaksi.</p>
+  <h4>Definisi &amp; notasi</h4><p>P = η · ρ · g · Q · H (hidrolik); rujukan Dixon &amp; Hall (2013).</p>
+  <h4>Rumus &amp; prosedur</h4><p>Langkah 1) evaluasi energi spesifik tersedia per kilogram fluida, 2) nilai laju aliran dan variasi beban, 3) pilih tipe turbin dengan kurva efisiensi paling datar pada rentang operasi.</p>
+  <h4>Contoh &amp; latihan</h4><p>Contoh: pembangkit mikrohidro ber-head tinggi dengan debit musiman berubah drastis lebih sesuai memakai turbin Pelton daripada Francis agar efisiensi beban parsial tetap tinggi. Latihan: sebutkan keunggulan turbin Kaplan saat debit air sungai berubah lebar sepanjang tahun.</p>
+  <h4>Batas Cakupan</h4><p>Tidak membahas desain struktur sipil bendungan atau penstock baja.</p>
+  <h4>Keterkaitan</h4><p>Melengkapi peta seleksi pompa dan kompresor (2A–2C).</p>
+  <h4>Kesalahan umum</h4><p>Memilih turbin efisiensi puncak tertinggi tanpa memperhatikan penurunan tajam efisiensi pada beban parsial.</p>
   </details>
-
   <details>
-  <summary><h3>E. Salah tafsir yang lazim mengenai LCC (life cycle cost)</h3></summary>
-
+  <summary><h3>E. Pemilihan Berdasarkan Sifat Fluida dan Risiko Kavitasi</h3></summary>
+  <p><strong>Catatan:</strong> Fokus subbab ini adalah menyesuaikan tipe mesin terhadap viskositas tinggi, kandungan padatan (slurry), cairan korosif, atau kriogenik.</p>
   <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan LCC (life cycle cost) secara tepat dalam rangkaian perbandingan pendekatan dalam memahami LCC (life cycle cost). Pembaca dinyatakan tuntas bila sanggup memeriksa kewajaran hasil LCC (life cycle cost) dan menunjukkan letak kekeliruan pada pengerjaan yang sengaja dibuat menyimpang.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok salah tafsir yang lazim mengenai LCC (life cycle cost) dalam perbandingan pendekatan dalam memahami LCC (life cycle cost)</li>
-    <li>Kerangka: kurva kinerja pompa: head, efisiensi, daya terhadap debit; kerangka kerja terkait: NPSHa harus melebihi NPSHr agar tidak kavitasi</li>
-    <li>Fokus bahasan: bagian pembentuknya beserta hubungan antarunsur</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Subbab ini membuka dengan menegaskan arti LCC (life cycle cost) sebagaimana dirumuskan pakem kelompok Turbin, Pompa, dan Kompresor: persamaan Euler turbomachine dari segitiga kecepatan. Unsur istilah yang menyusunnya (LCC (life cycle cost)) diurai lebih dulu, sebab kekeliruan pada perbandingan pendekatan dalam memahami LCC (life cycle cost) umumnya berawal dari istilah yang tertukar. Setiap lambang diperkenalkan bersama nama besaran dan satuannya, lalu dipertahankan maknanya sampai bab berakhir.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Kaidah hitung yang mengatur LCC (life cycle cost) diringkas oleh pakem kelompok berikut: kurva kinerja pompa: head, efisiensi, daya terhadap debit. Subbab ini menurunkan kaidah itu dari definisi, lalu memakainya dalam prosedur baku berikut.</p>
-  <ul>
-    <li>Berangkat dari definisi LCC (life cycle cost) pada label sebelumnya, tuliskan hubungan yang menghubungkan besaran diketahui dengan yang ditanyakan.</li>
-    <li>Susun data ke bentuk yang diminta kaidah (samakan satuan, rapikan tanda, kelompokkan suku sejenis bila ada).</li>
-    <li>Jalankan prosedur baris demi baris; di setiap pergantian baris, sebutkan kaidah yang dipakai agar pengerjaan dapat diaudit.</li>
-    <li>Nilai hasil dengan dua cara: taksiran kewajaran dan pengerjaan balik dari jawaban menuju data awal.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Contoh terpandu pada subbab ini menuntaskan satu kasus LCC (life cycle cost) dari awal sampai akhir: rumusan soal, penerapan pakem hukum afinitas: Q sebanding N, H sebanding N kuadrat, P sebanding N pangkat tiga pada LCC (life cycle cost), sampai penafsiran hasil — setiap baris hitungan diberi keterangan kaidah yang sedang dipakai.</p>
-  <ul>
-    <li>Kerjakan soal dengan pola contoh tetapi data LCC (life cycle cost) yang baru; kunci hanya memuat hasil akhir, jadi langkah harus ditulis lengkap.</li>
-    <li>Buat satu soal setara tentang LCC (life cycle cost) dari konteks bab ini, tukarkan dengan pembaca lain, dan nilai pengerjaannya memakai daftar periksa subbab ini.</li>
-    <li>Tutup subbab dengan satu soal campuran yang memadukan subbab ini dengan subbab sebelumnya dalam bab yang sama.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Subbab ini hanya membahas pokok pada judulnya dalam perbandingan pendekatan dalam memahami LCC (life cycle cost). Ruang subbab sebelumnya ("Batas keabsahan dan kegagalan model LCC (life cycle cost)") dan subbab berikutnya ("Teknik pengukuran yang terkait dengan LCC (life cycle cost)") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Batas keabsahan dan kegagalan model LCC (life cycle cost)" sebagai bekal masuk; tanpa bekal itu, LCC (life cycle cost) kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Teknik pengukuran yang terkait dengan LCC (life cycle cost)", yang memakai pokok ini sebagai langkah awal pengerjaannya. Kedudukan subbab ini pada cabang Konversi Energi dan Termofluida ditopang oleh pakem titik kerja pompa adalah perpotongan kurva pompa dan sistem; dari simpul itulah jalur belajar diteruskan ke pokok lain yang memakai hasil LCC (life cycle cost) sebagai bahan mentahnya.</p>
-
-  <h4>Kesalahan umum</h4>
-  <p>Notasi pada LCC (life cycle cost) rawan disalahbaca ketika lambang yang sama dipakai untuk dua makna berbeda saat konteksnya bergeser di dalam perbandingan pendekatan dalam memahami LCC (life cycle cost). Subbab ini menegaskan kembali arti tiap lambang saat pertama muncul, menekankan pakem kurva kinerja pompa: head, efisiensi, daya terhadap debit, dan menutup dengan daftar kekeliruan tulis yang wajib dihindari pembaca.</p>
-
+  <h4>Tujuan</h4><p>Menyesuaikan tipe mesin terhadap viskositas tinggi, kandungan padatan (slurry), cairan korosif, atau kriogenik.</p>
+  <h4>Poin bahasan</h4><p>Alasan fluida kental dan slurry memindahkan pilihan ke pompa perpindahan positif atau pompa impeler terbuka; syarat NPSH_A terhadap NPSH_R.</p>
+  <h4>Definisi &amp; notasi</h4><p>NPSH_A lebih besar dari NPSH_R + margin; rujukan Karassik et al. (2008).</p>
+  <h4>Rumus &amp; prosedur</h4><p>Langkah 1) catat viskositas, densitas, suhu operasi, dan tekanan uap fluida, 2) cek margin NPSH di titik Q_max, 3) sesuaikan material basah (wetted parts) terhadap risiko korosi/erosi.</p>
+  <h4>Contoh &amp; latihan</h4><p>Contoh: pada pompa LNG kriogenik (−162 °C), pemilihan jenis seal dan material tahan getas suhu rendah menjadi syarat mutlak di atas sekadar harga awal rendah. Latihan: jelaskan mengapa pompa sentrifugal mengalami penurunan tajam efisiensi saat memompa minyak berviskositas tinggi.</p>
+  <h4>Batas Cakupan</h4><p>Tidak membahas perincian paduan metalurgi tahan korosi asam kuat.</p>
+  <h4>Keterkaitan</h4><p>Menutup kriteria pemilihan teknis sebelum beralih ke ekonomi biaya siklus hidup (Bab 3–4).</p>
+  <h4>Kesalahan umum</h4><p>Memakai kurva kinerja air bersih dari katalog langsung untuk cairan kental tanpa faktor koreksi viskositas.</p>
   </details>
-
-  <details>
-  <summary><h3>F. Teknik pengukuran yang terkait dengan LCC (life cycle cost)</h3></summary>
-
-  <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan LCC (life cycle cost) secara tepat dalam rangkaian perbandingan pendekatan dalam memahami LCC (life cycle cost). Tujuan ini terukur dari langkah tertulis yang lengkap pada soal setara mengenai LCC (life cycle cost) — bukan dari jawaban akhir yang ditebak tanpa alasan.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok teknik pengukuran yang terkait dengan LCC (life cycle cost) dalam perbandingan pendekatan dalam memahami LCC (life cycle cost)</li>
-    <li>Kerangka: kecepatan spesifik memilih jenis mesin untuk duty tertentu; dimensi hitung terkait: persamaan Euler turbomachine dari segitiga kecepatan</li>
-    <li>Fokus bahasan: pengertian dan kedudukan pokok ini dalam babnya</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Subbab ini membuka dengan menegaskan arti LCC (life cycle cost) sebagaimana dirumuskan pakem kelompok Turbin, Pompa, dan Kompresor: hukum afinitas: Q sebanding N, H sebanding N kuadrat, P sebanding N pangkat tiga. Istilah penyusunnya — LCC (life cycle cost) — didefinisikan satu per satu sebelum dipakai, dan istilah yang mirip tetapi berlainan makna ditegaskan batasnya terhadap pokok tetangga di dalam perbandingan pendekatan dalam memahami LCC (life cycle cost). Notasi serta singkatan ditulis lengkap saat pertama kali muncul (nama besaran, simbol, dan satuannya bila ada), kemudian dipakai secara konsisten sampai akhir bab; lambang yang sama tidak dibiarkan bergeser arti antar subbab.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Kaidah hitung yang mengatur LCC (life cycle cost) diringkas oleh pakem kelompok berikut: kurva kinerja pompa: head, efisiensi, daya terhadap debit. Subbab ini menurunkan kaidah itu dari definisi, lalu memakainya dalam prosedur baku berikut.</p>
-  <ul>
-    <li>Berangkat dari definisi LCC (life cycle cost) pada label sebelumnya, tuliskan hubungan yang menghubungkan besaran diketahui dengan yang ditanyakan.</li>
-    <li>Susun data ke bentuk yang diminta kaidah (samakan satuan, rapikan tanda, kelompokkan suku sejenis bila ada).</li>
-    <li>Jalankan prosedur baris demi baris; di setiap pergantian baris, sebutkan kaidah yang dipakai agar pengerjaan dapat diaudit.</li>
-    <li>Nilai hasil dengan dua cara: taksiran kewajaran dan pengerjaan balik dari jawaban menuju data awal.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Contoh terpandu pada subbab ini menuntaskan satu kasus LCC (life cycle cost) dari awal sampai akhir: rumusan soal, penerapan pakem titik kerja pompa adalah perpotongan kurva pompa dan sistem pada LCC (life cycle cost), sampai penafsiran hasil — setiap baris hitungan diberi keterangan kaidah yang sedang dipakai.</p>
-  <ul>
-    <li>Kerjakan soal dengan pola contoh tetapi data LCC (life cycle cost) yang baru; kunci hanya memuat hasil akhir, jadi langkah harus ditulis lengkap.</li>
-    <li>Buat satu soal setara tentang LCC (life cycle cost) dari konteks bab ini, tukarkan dengan pembaca lain, dan nilai pengerjaannya memakai daftar periksa subbab ini.</li>
-    <li>Tutup subbab dengan satu soal campuran yang memadukan subbab ini dengan subbab sebelumnya dalam bab yang sama.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Di sini perbandingan pendekatan dalam memahami LCC (life cycle cost) dibatasi pada pokok judul subbab ini saja. Ruang subbab sebelumnya ("Salah tafsir yang lazim mengenai LCC (life cycle cost)") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Salah tafsir yang lazim mengenai LCC (life cycle cost)" sebagai bekal masuk; tanpa bekal itu, LCC (life cycle cost) kehilangan titik berangkatnya. Sebagai subbab penutup bab, pokok ini merangkum bekal perbandingan pendekatan dalam memahami LCC (life cycle cost) untuk dipakai pada bab berikutnya, "Contoh penerapan gagasan spesifikasi pengadaan (vendor data sheet review)". Kedudukan subbab ini pada cabang Konversi Energi dan Termofluida ditopang oleh pakem surge pada kompresor: aliran balik berkala yang merusak; dari simpul itulah jalur belajar diteruskan ke pokok lain yang memakai hasil LCC (life cycle cost) sebagai bahan mentahnya.</p>
-
-  <h4>Kesalahan umum</h4>
-  <p>Notasi pada LCC (life cycle cost) rawan disalahbaca ketika lambang yang sama dipakai untuk dua makna berbeda saat konteksnya bergeser di dalam perbandingan pendekatan dalam memahami LCC (life cycle cost). Subbab ini menegaskan kembali arti tiap lambang saat pertama muncul, menekankan pakem kurva kinerja pompa: head, efisiensi, daya terhadap debit, dan menutup dengan daftar kekeliruan tulis yang wajib dihindari pembaca.</p>
-
-  </details>
-
 </details>
 
 <details>
-<summary><h2>Bab 3: Contoh penerapan gagasan spesifikasi pengadaan (vendor data sheet review)</h2></summary>
-
-<p><em>Konteks bab:</em> Bab ini merupakan satu rangkaian bahasan dalam buku "Memilih dan Mengganti: Studi Kasus Seleksi dan Retrofit" (Bidang Teknik Mesin, cabang Konversi Energi dan Termofluida, kelompok Turbin, Pompa, dan Kompresor). Isi bab bergerak melalui mekanisme spesifikasi pengadaan (vendor data sheet review) langkah demi langkah; Pertanyaan terbuka terkait spesifikasi pengadaan (vendor data sheet review); Sejarah singkat pemahaman tentang spesifikasi pengadaan (vendor data sheet review); Teknik pengukuran yang terkait dengan spesifikasi pengadaan (vendor data sheet review). Uraian lengkapnya mengikuti Batas Cakupan buku yang tertulis pada awal berkas, dengan contoh penerapan gagasan spesifikasi pengadaan (vendor data sheet review) sebagai benang merah bahasannya.</p>
-
+<summary><h2>Bab 3: Konsep Dasar Life Cycle Cost (LCC) pada Turbomachinery</h2></summary>
+<p><strong>Catatan:</strong> Bab ini menguraikan delapan komponen biaya siklus hidup (LCC) agar keputusan pemilihan tidak terjebak pada harga beli awal semurah mungkin.</p>
   <details>
-  <summary><h3>A. Mekanisme spesifikasi pengadaan (vendor data sheet review) langkah demi langkah</h3></summary>
-
+  <summary><h3>A. Struktur Delapan Komponen Rumus LCC</h3></summary>
+  <p><strong>Catatan:</strong> Fokus subbab ini adalah menjabarkan seluruh elemen biaya sejak pembelian hingga pembuangan akhir peralatan.</p>
   <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan spesifikasi pengadaan (vendor data sheet review) secara tepat dalam rangkaian contoh penerapan gagasan spesifikasi pengadaan (vendor data sheet review). Pembaca dinyatakan tuntas bila sanggup memeriksa kewajaran hasil spesifikasi pengadaan (vendor data sheet review) dan menunjukkan letak kekeliruan pada pengerjaan yang sengaja dibuat menyimpang.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok mekanisme spesifikasi pengadaan (vendor data sheet review) langkah demi langkah dalam contoh penerapan gagasan spesifikasi pengadaan (vendor data sheet review)</li>
-    <li>Kerangka: kecepatan spesifik memilih jenis mesin untuk duty tertentu; dimensi hitung terkait: surge pada kompresor: aliran balik berkala yang merusak</li>
-    <li>Fokus bahasan: pengertian dan kedudukan pokok ini dalam babnya</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Pengertian pokok yang dikunci di subbab ini ialah spesifikasi pengadaan (vendor data sheet review), dibaca persis dalam pakem kelompok Turbin, Pompa, dan Kompresor: titik kerja pompa adalah perpotongan kurva pompa dan sistem. Unsur istilah yang menyusunnya (spesifikasi pengadaan (vendor data sheet review)) diurai lebih dulu, sebab kekeliruan pada contoh penerapan gagasan spesifikasi pengadaan (vendor data sheet review) umumnya berawal dari istilah yang tertukar. Setiap lambang diperkenalkan bersama nama besaran dan satuannya, lalu dipertahankan maknanya sampai bab berakhir.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Rumus tumpuan subbab ini adalah pakem kelompok berikut: persamaan Euler turbomachine dari segitiga kecepatan. Hubungan itu dipakai hanya setelah syarat pada data terpenuhi, bukan dihafal lepas dari konteks spesifikasi pengadaan (vendor data sheet review).</p>
-  <ul>
-    <li>Catat besaran yang diketahui dan yang ditanyakan pada spesifikasi pengadaan (vendor data sheet review), lengkap dengan satuan dan tandanya.</li>
-    <li>Tentukan kaidah dari pakem di atas yang syaratnya cocok dengan data; bila syaratnya tidak terpenuhi, kembali ke definisi pada label sebelumnya.</li>
-    <li>Ganti nilai ke dalam rumus selangkah demi selangkah — satu baris untuk satu operasi — supaya titik kekeliruan mudah dilacak.</li>
-    <li>Periksa hasil dengan taksiran kasar dan dengan memasukkannya kembali ke hubungan awal; hasil baru diterima bila kedua pemeriksaan itu lolos.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Contoh yang dikerjakan sampai tuntas memakai sebuah soal terstruktur tentang contoh penerapan gagasan spesifikasi pengadaan (vendor data sheet review) yang memuat spesifikasi pengadaan (vendor data sheet review): diketahui dan ditanyakan ditulis lebih dulu, pakem kurva kinerja pompa: head, efisiensi, daya terhadap debit diterapkan pada spesifikasi pengadaan (vendor data sheet review) baris demi baris disertai alasan tiap langkah, dan hasil akhirnya ditafsirkan kembali ke bunyi soal — tidak berhenti pada angka.</p>
-  <ul>
-    <li>Soal tiruan: kerjakan kembali contoh dengan data pada spesifikasi pengadaan (vendor data sheet review) diganti; selesaikan sebelum membuka pembahasan.</li>
-    <li>Soal ubahan: tukar besaran yang ditanyakan pada spesifikasi pengadaan (vendor data sheet review), lalu tunjukkan langkah mana yang berubah karenanya.</li>
-    <li>Soal penalaran: periksa pengerjaan teman yang disediakan di subbab ini, temukan baris pertamanya yang keliru, dan perbaiki dengan alasan tertulis.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Ruang lingkup subbab ini ialah pokok judulnya di dalam contoh penerapan gagasan spesifikasi pengadaan (vendor data sheet review). Ruang subbab berikutnya ("Pertanyaan terbuka terkait spesifikasi pengadaan (vendor data sheet review)") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Sebagai subbab pembuka, spesifikasi pengadaan (vendor data sheet review) meletakkan bekal bagi seluruh rangkaian contoh penerapan gagasan spesifikasi pengadaan (vendor data sheet review). Ke depan, hasilnya diteruskan ke "Pertanyaan terbuka terkait spesifikasi pengadaan (vendor data sheet review)", yang memakai pokok ini sebagai langkah awal pengerjaannya. Pada peta cabang Konversi Energi dan Termofluida, pokok ini bertumpu pada pakem kecepatan spesifik memilih jenis mesin untuk duty tertentu dan menjadi prasyarat membaca pakem lain dalam bab yang sama.</p>
-
-  <h4>Kesalahan umum</h4>
-  <p>Kekeliruan yang paling sering muncul pada spesifikasi pengadaan (vendor data sheet review) ialah melompat ke hitungan sebelum memeriksa syarat kaidah yang dipakai (persamaan Euler turbomachine dari segitiga kecepatan); hasilnya tampak rapi padahal tidak berlaku. Subbab ini menandai titik periksa syarat itu secara eksplisit dan menampilkan satu pengerjaan keliru yang lalu diperbaiki baris demi baris.</p>
-
+  <h4>Tujuan</h4><p>Menjabarkan seluruh elemen biaya sejak pembelian hingga pembuangan akhir peralatan.</p>
+  <h4>Poin bahasan</h4><p>Persamaan LCC standar industri: biaya awal (C_ic), instalasi (C_in), energi (C_e), operasi (C_o), pemeliharaan (C_m), downtime (C_s), lingkungan (C_env), dan dekomisioning (C_d).</p>
+  <h4>Definisi &amp; notasi</h4><p>LCC = C_ic + C_in + C_e + C_o + C_m + C_s + C_env + C_d; rujukan Karassik et al. (2008).</p>
+  <h4>Rumus &amp; prosedur</h4><p>Langkah 1) petakan seluruh pos biaya selama umur proyek (lazimnya 10–20 tahun), 2) pisahkan biaya satu kali di tahun ke-0 dari biaya berulang tahunan, 3) jumlahkan dengan konsisten.</p>
+  <h4>Contoh &amp; latihan</h4><p>Contoh: untuk pompa industri kontinu 6.000 jam/tahun selama 10 tahun, porsi energi C_e dapat mencapai 85%–90% dari total LCC, sedangkan harga beli C_ic sering kali di bawah 5%–10%. Latihan: sebutkan dua komponen LCC yang paling sering diabaikan dalam tender berbasis harga terendah.</p>
+  <h4>Batas Cakupan</h4><p>Tidak membahas detail akuntansi pajak penyusutan aset korporasi.</p>
+  <h4>Keterkaitan</h4><p>Menjadi rumus utama untuk perbandingan numerik pada Bab 4 dan studi kasus Bab 12–15.</p>
+  <h4>Kesalahan umum</h4><p>Memilih pompa berharga beli lebih murah 30% padahal efisiensinya 10 poin persentase lebih rendah.</p>
   </details>
-
   <details>
-  <summary><h3>B. Pertanyaan terbuka terkait spesifikasi pengadaan (vendor data sheet review)</h3></summary>
-
+  <summary><h3>B. Dominasi Biaya Energi (C_e) pada Operasi Kontinu</h3></summary>
+  <p><strong>Catatan:</strong> Fokus subbab ini adalah menghitung biaya listrik tahunan dari daya hidrolik, efisiensi pompa, jam operasi, dan tarif listrik.</p>
   <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan spesifikasi pengadaan (vendor data sheet review) secara tepat dalam rangkaian contoh penerapan gagasan spesifikasi pengadaan (vendor data sheet review). Pembaca dinyatakan tuntas bila sanggup memeriksa kewajaran hasil spesifikasi pengadaan (vendor data sheet review) dan menunjukkan letak kekeliruan pada pengerjaan yang sengaja dibuat menyimpang.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok pertanyaan terbuka terkait spesifikasi pengadaan (vendor data sheet review) dalam contoh penerapan gagasan spesifikasi pengadaan (vendor data sheet review)</li>
-    <li>Kerangka: persamaan Euler turbomachine dari segitiga kecepatan; kerangka kerja terkait: titik kerja pompa adalah perpotongan kurva pompa dan sistem</li>
-    <li>Fokus bahasan: pengertian dan kedudukan pokok ini dalam babnya</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Pengertian pokok yang dikunci di subbab ini ialah spesifikasi pengadaan (vendor data sheet review), dibaca persis dalam pakem kelompok Turbin, Pompa, dan Kompresor: titik kerja pompa adalah perpotongan kurva pompa dan sistem. Unsur istilah yang menyusunnya (spesifikasi pengadaan (vendor data sheet review)) diurai lebih dulu, sebab kekeliruan pada contoh penerapan gagasan spesifikasi pengadaan (vendor data sheet review) umumnya berawal dari istilah yang tertukar. Setiap lambang diperkenalkan bersama nama besaran dan satuannya, lalu dipertahankan maknanya sampai bab berakhir.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Rumus tumpuan subbab ini adalah pakem kelompok berikut: hukum afinitas: Q sebanding N, H sebanding N kuadrat, P sebanding N pangkat tiga. Hubungan itu dipakai hanya setelah syarat pada data terpenuhi, bukan dihafal lepas dari konteks spesifikasi pengadaan (vendor data sheet review).</p>
-  <ul>
-    <li>Catat besaran yang diketahui dan yang ditanyakan pada spesifikasi pengadaan (vendor data sheet review), lengkap dengan satuan dan tandanya.</li>
-    <li>Tentukan kaidah dari pakem di atas yang syaratnya cocok dengan data; bila syaratnya tidak terpenuhi, kembali ke definisi pada label sebelumnya.</li>
-    <li>Ganti nilai ke dalam rumus selangkah demi selangkah — satu baris untuk satu operasi — supaya titik kekeliruan mudah dilacak.</li>
-    <li>Periksa hasil dengan taksiran kasar dan dengan memasukkannya kembali ke hubungan awal; hasil baru diterima bila kedua pemeriksaan itu lolos.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Contoh yang dikerjakan sampai tuntas memakai sebuah soal terstruktur tentang contoh penerapan gagasan spesifikasi pengadaan (vendor data sheet review) yang memuat spesifikasi pengadaan (vendor data sheet review): diketahui dan ditanyakan ditulis lebih dulu, pakem kecepatan spesifik memilih jenis mesin untuk duty tertentu diterapkan pada spesifikasi pengadaan (vendor data sheet review) baris demi baris disertai alasan tiap langkah, dan hasil akhirnya ditafsirkan kembali ke bunyi soal — tidak berhenti pada angka.</p>
-  <ul>
-    <li>Soal tiruan: kerjakan kembali contoh dengan data pada spesifikasi pengadaan (vendor data sheet review) diganti; selesaikan sebelum membuka pembahasan.</li>
-    <li>Soal ubahan: tukar besaran yang ditanyakan pada spesifikasi pengadaan (vendor data sheet review), lalu tunjukkan langkah mana yang berubah karenanya.</li>
-    <li>Soal penalaran: periksa pengerjaan teman yang disediakan di subbab ini, temukan baris pertamanya yang keliru, dan perbaiki dengan alasan tertulis.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Di sini contoh penerapan gagasan spesifikasi pengadaan (vendor data sheet review) dibatasi pada pokok judul subbab ini saja. Ruang subbab sebelumnya ("Mekanisme spesifikasi pengadaan (vendor data sheet review) langkah demi langkah") dan subbab berikutnya ("Sejarah singkat pemahaman tentang spesifikasi pengadaan (vendor data sheet review)") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Mekanisme spesifikasi pengadaan (vendor data sheet review) langkah demi langkah" sebagai bekal masuk; tanpa bekal itu, spesifikasi pengadaan (vendor data sheet review) kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Sejarah singkat pemahaman tentang spesifikasi pengadaan (vendor data sheet review)", yang memakai pokok ini sebagai langkah awal pengerjaannya. Pada peta cabang Konversi Energi dan Termofluida, pokok ini bertumpu pada pakem NPSHa harus melebihi NPSHr agar tidak kavitasi dan menjadi prasyarat membaca pakem lain dalam bab yang sama.</p>
-
+  <h4>Tujuan</h4><p>Menghitung biaya listrik tahunan dari daya hidrolik, efisiensi pompa, jam operasi, dan tarif listrik.</p>
+  <h4>Poin bahasan</h4><p>Hubungan langsung kenaikan efisiensi 1%–10% terhadap penghematan biaya tahunan pada mesin berjam operasi tinggi.</p>
+  <h4>Definisi &amp; notasi</h4><p>P_shaft = (ρ · g · Q · H) / (1.000 · η); C_e,tahun = P_shaft × jam × tarif; rujukan Gülich (2020).</p>
+  <h4>Rumus &amp; prosedur</h4><p>Langkah 1) hitung daya hidrolik fluida, 2) bagi dengan efisiensi pompa (dan motor bila menghitung listrik panel), 3) kalikan jam operasi tahunan dan tarif per kWh.</p>
+  <h4>Contoh &amp; latihan</h4><p>Contoh: pada Q = 0,10 m^3/s dan H = 80 m (P_hyd = 78,48 kW), pompa A (η = 72%) menyerap 109,00 kW ($65.400/tahun pada 6.000 jam dan $0,10/kWh), sedangkan pompa B (η = 82%) hanya 95,71 kW ($57.424/tahun) — menghemat $7.976/tahun! Latihan: hitung selisih biaya energi bila jam operasi hanya 1.000 jam/tahun (kunci: $1.329/tahun).</p>
+  <h4>Batas Cakupan</h4><p>Tidak membahas struktur tarif listrik beban puncak (TOU) kompleks.</p>
+  <h4>Keterkaitan</h4><p>Memperlihatkan mengapa investasi efisiensi tinggi jauh lebih menguntungkan pada peralatan operasi kontinu.</p>
+  <h4>Kesalahan umum</h4><p>Menggunakan efisiensi titik BEP katalog padahal pompa sebenarnya beroperasi jauh di luar BEP.</p>
   </details>
-
   <details>
-  <summary><h3>C. Sejarah singkat pemahaman tentang spesifikasi pengadaan (vendor data sheet review)</h3></summary>
-
+  <summary><h3>C. Biaya Pemeliharaan (C_m) dan Waktu Henti (C_s)</h3></summary>
+  <p><strong>Catatan:</strong> Fokus subbab ini adalah menilai dampak finansial keandalan mesin dan kerugian produksi akibat kerusakan tak terduga.</p>
   <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan spesifikasi pengadaan (vendor data sheet review) secara tepat dalam rangkaian contoh penerapan gagasan spesifikasi pengadaan (vendor data sheet review). Pada akhir subbab, pembaca sanggup membedakan spesifikasi pengadaan (vendor data sheet review) dari pokok tetangga dalam bab yang sama dan memilih pendekatan yang tepat untuk masing-masing di dalam contoh penerapan gagasan spesifikasi pengadaan (vendor data sheet review).</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok sejarah singkat pemahaman tentang spesifikasi pengadaan (vendor data sheet review) dalam contoh penerapan gagasan spesifikasi pengadaan (vendor data sheet review)</li>
-    <li>Kerangka: surge pada kompresor: aliran balik berkala yang merusak; dimensi hitung terkait: kurva kinerja pompa: head, efisiensi, daya terhadap debit</li>
-    <li>Fokus bahasan: cara memeriksa kebenaran hasil pada pokok ini</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Definisi kerja yang dipakai sejak subbab ini: spesifikasi pengadaan (vendor data sheet review) dipahami mengikuti pakem kelompok Turbin, Pompa, dan Kompresor — hukum afinitas: Q sebanding N, H sebanding N kuadrat, P sebanding N pangkat tiga. Pembaca dikenalkan pada kosakata pokoknya — spesifikasi pengadaan (vendor data sheet review) — beserta notasi penulisannya sebelum masuk ke pengerjaan. Bila satu lambang muncul dalam dua konteks di contoh penerapan gagasan spesifikasi pengadaan (vendor data sheet review), perbedaannya ditandai secara eksplisit agar tidak terbawa keliru ke subbab berikutnya.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Prosedur pada spesifikasi pengadaan (vendor data sheet review) bertumpu pada pakem kelompok ini: kecepatan spesifik memilih jenis mesin untuk duty tertentu. Setiap pemakaiannya ditulis sebagai urutan langkah yang dapat diperiksa ulang oleh pembaca lain.</p>
-  <ul>
-    <li>Tulis ulang soal spesifikasi pengadaan (vendor data sheet review) dengan kalimat sendiri: apa datanya, apa yang dicari.</li>
-    <li>Periksa syarat berlakunya pakem pada data tersebut dan tuliskan alasan pemilihan kaidahnya di tepi pengerjaan.</li>
-    <li>Kerjakan substitusi tahap demi tahap tanpa melompat baris, jaga konsistensi satuan dan tanda pada setiap baris.</li>
-    <li>Tutup dengan uji balik: cocokkan hasil terhadap taksiran awal dan terhadap bunyi pertanyaan semula.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Satu contoh penuh membuka subbab ini: dari situasi contoh penerapan gagasan spesifikasi pengadaan (vendor data sheet review) diambil kasus yang memuat spesifikasi pengadaan (vendor data sheet review), lalu spesifikasi pengadaan (vendor data sheet review) dikerjakan mengikuti pakem surge pada kompresor: aliran balik berkala yang merusak sampai diperoleh hasil yang ditafsirkan maknanya dalam situasi tersebut.</p>
-  <ul>
-    <li>Latihan meniru: selesaikan kasus sejajar dengan mengganti data spesifikasi pengadaan (vendor data sheet review) dari contoh, tanpa mengubah urutan langkahnya.</li>
-    <li>Latihan mengubah: susun ulang kasusnya sehingga spesifikasi pengadaan (vendor data sheet review) harus dimulai dari besaran yang berbeda, dan jelaskan penyesuaian langkahnya.</li>
-    <li>Latihan menilai: bandingkan dua pengerjaan yang sama-sama sampai ke jawaban; tentukan mana yang alasannya sah dan tulis dasar penilaiannya.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Ruang lingkup subbab ini ialah pokok judulnya di dalam contoh penerapan gagasan spesifikasi pengadaan (vendor data sheet review). Ruang subbab sebelumnya ("Pertanyaan terbuka terkait spesifikasi pengadaan (vendor data sheet review)") dan subbab berikutnya ("Teknik pengukuran yang terkait dengan spesifikasi pengadaan (vendor data sheet review)") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Pertanyaan terbuka terkait spesifikasi pengadaan (vendor data sheet review)" sebagai bekal masuk; tanpa bekal itu, spesifikasi pengadaan (vendor data sheet review) kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Teknik pengukuran yang terkait dengan spesifikasi pengadaan (vendor data sheet review)", yang memakai pokok ini sebagai langkah awal pengerjaannya. Dalam susunan cabang Konversi Energi dan Termofluida, subbab ini menempati simpul yang menghubungkan contoh penerapan gagasan spesifikasi pengadaan (vendor data sheet review) dengan pakem titik kerja pompa adalah perpotongan kurva pompa dan sistem; menguasainya membuat pakem-pakem tetangga dalam bab ini terbaca sebagai satu kesatuan.</p>
-
+  <h4>Tujuan</h4><p>Menilai dampak finansial keandalan mesin dan kerugian produksi akibat kerusakan tak terduga.</p>
+  <h4>Poin bahasan</h4><p>Pengeluaran suku cadang (mechanical seal, bantalan), tenaga teknisi, serta nilai produksi yang hilang selama mesin berhenti.</p>
+  <h4>Definisi &amp; notasi</h4><p>C_s = jam_downtime × nilai_rugi_produksi/jam; rujukan Karassik et al. (2008).</p>
+  <h4>Rumus &amp; prosedur</h4><p>Langkah 1) kumpulkan catatan MTBF dan MTTR mesin sejenis, 2) hitung biaya perbaikan rata-rata per kejadian, 3) masukkan nilai kehilangan produksi bila tidak ada unit cadangan (standby).</p>
+  <h4>Contoh &amp; latihan</h4><p>Contoh: pada kilang atau PLTU, satu hari downtime pompa utama dapat merugikan ratusan ribu dolar — jauh melampaui harga beli pompa baru itu sendiri. Latihan: sebutkan mengapa desain pompa cadangan (redundancy) memengaruhi besaran C_s dalam perhitungan LCC.</p>
+  <h4>Batas Cakupan</h4><p>Tidak membahas metode pemodelan Monte Carlo keandalan jaringan pabrik.</p>
+  <h4>Keterkaitan</h4><p>Melengkapi komponen energi (3B) dalam model LCC utuh.</p>
+  <h4>Kesalahan umum</h4><p>Menyamakan biaya pemeliharaan mesin berdesain tugas berat (heavy duty) dengan mesin tugas ringan.</p>
   </details>
-
   <details>
-  <summary><h3>D. Teknik pengukuran yang terkait dengan spesifikasi pengadaan (vendor data sheet review)</h3></summary>
-
+  <summary><h3>D. Biaya Lingkungan (C_env) dan Dekomisioning (C_d)</h3></summary>
+  <p><strong>Catatan:</strong> Fokus subbab ini adalah memperhitungkan kepatuhan emisi, kebisingan, pembuangan oli/fluida bekas, dan pembongkaran akhir.</p>
   <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan spesifikasi pengadaan (vendor data sheet review) secara tepat dalam rangkaian contoh penerapan gagasan spesifikasi pengadaan (vendor data sheet review). Keberhasilan subbab ini tampak ketika pembaca mengerjakan ulang pokok spesifikasi pengadaan (vendor data sheet review) tanpa membuka contoh dan mampu menyebutkan syarat yang membuat pengerjaannya sah.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok teknik pengukuran yang terkait dengan spesifikasi pengadaan (vendor data sheet review) dalam contoh penerapan gagasan spesifikasi pengadaan (vendor data sheet review)</li>
-    <li>Kerangka: titik kerja pompa adalah perpotongan kurva pompa dan sistem; dimensi hitung terkait: kecepatan spesifik memilih jenis mesin untuk duty tertentu</li>
-    <li>Fokus bahasan: besaran penentu hasil pada pokok ini</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Definisi kerja yang dipakai sejak subbab ini: spesifikasi pengadaan (vendor data sheet review) dipahami mengikuti pakem kelompok Turbin, Pompa, dan Kompresor — NPSHa harus melebihi NPSHr agar tidak kavitasi. Pembaca dikenalkan pada kosakata pokoknya — spesifikasi pengadaan (vendor data sheet review) — beserta notasi penulisannya sebelum masuk ke pengerjaan. Bila satu lambang muncul dalam dua konteks di contoh penerapan gagasan spesifikasi pengadaan (vendor data sheet review), perbedaannya ditandai secara eksplisit agar tidak terbawa keliru ke subbab berikutnya.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Prosedur pada spesifikasi pengadaan (vendor data sheet review) bertumpu pada pakem kelompok ini: kecepatan spesifik memilih jenis mesin untuk duty tertentu. Setiap pemakaiannya ditulis sebagai urutan langkah yang dapat diperiksa ulang oleh pembaca lain.</p>
-  <ul>
-    <li>Tulis ulang soal spesifikasi pengadaan (vendor data sheet review) dengan kalimat sendiri: apa datanya, apa yang dicari.</li>
-    <li>Periksa syarat berlakunya pakem pada data tersebut dan tuliskan alasan pemilihan kaidahnya di tepi pengerjaan.</li>
-    <li>Kerjakan substitusi tahap demi tahap tanpa melompat baris, jaga konsistensi satuan dan tanda pada setiap baris.</li>
-    <li>Tutup dengan uji balik: cocokkan hasil terhadap taksiran awal dan terhadap bunyi pertanyaan semula.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Satu contoh penuh membuka subbab ini: dari situasi contoh penerapan gagasan spesifikasi pengadaan (vendor data sheet review) diambil kasus yang memuat spesifikasi pengadaan (vendor data sheet review), lalu spesifikasi pengadaan (vendor data sheet review) dikerjakan mengikuti pakem hukum afinitas: Q sebanding N, H sebanding N kuadrat, P sebanding N pangkat tiga sampai diperoleh hasil yang ditafsirkan maknanya dalam situasi tersebut.</p>
-  <ul>
-    <li>Latihan meniru: selesaikan kasus sejajar dengan mengganti data spesifikasi pengadaan (vendor data sheet review) dari contoh, tanpa mengubah urutan langkahnya.</li>
-    <li>Latihan mengubah: susun ulang kasusnya sehingga spesifikasi pengadaan (vendor data sheet review) harus dimulai dari besaran yang berbeda, dan jelaskan penyesuaian langkahnya.</li>
-    <li>Latihan menilai: bandingkan dua pengerjaan yang sama-sama sampai ke jawaban; tentukan mana yang alasannya sah dan tulis dasar penilaiannya.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Subbab ini hanya membahas pokok pada judulnya dalam contoh penerapan gagasan spesifikasi pengadaan (vendor data sheet review). Ruang subbab sebelumnya ("Sejarah singkat pemahaman tentang spesifikasi pengadaan (vendor data sheet review)") dan subbab berikutnya ("Sintesis sementara mengenai spesifikasi pengadaan (vendor data sheet review)") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Sejarah singkat pemahaman tentang spesifikasi pengadaan (vendor data sheet review)" sebagai bekal masuk; tanpa bekal itu, spesifikasi pengadaan (vendor data sheet review) kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Sintesis sementara mengenai spesifikasi pengadaan (vendor data sheet review)", yang memakai pokok ini sebagai langkah awal pengerjaannya. Dalam susunan cabang Konversi Energi dan Termofluida, subbab ini menempati simpul yang menghubungkan contoh penerapan gagasan spesifikasi pengadaan (vendor data sheet review) dengan pakem surge pada kompresor: aliran balik berkala yang merusak; menguasainya membuat pakem-pakem tetangga dalam bab ini terbaca sebagai satu kesatuan.</p>
-
-  <h4>Kesalahan umum</h4>
-  <p>Pada spesifikasi pengadaan (vendor data sheet review), kekeliruan khas pembaca adalah tertukar antara spesifikasi pengadaan (vendor data sheet review) dan pokok tetangga dalam bab yang sama, serta lalai menuliskan satuan atau tanda pada hasil antara. Karena itu subbab ini meletakkan dua pengerjaan berdampingan — yang keliru dan yang benar — dan meminta pembaca menemukan baris pertama yang menyimpang sebelum membaca perbaikannya.</p>
-
+  <h4>Tujuan</h4><p>Memperhitungkan kepatuhan emisi, kebisingan, pembuangan oli/fluida bekas, dan pembongkaran akhir.</p>
+  <h4>Poin bahasan</h4><p>Perbedaan biaya pengelolaan seal bocor pada fluida beracun (penggunaan pompa sealless/magnetic drive) dan biaya daur ulang logam akhir masa pakai.</p>
+  <h4>Definisi &amp; notasi</h4><p>LCC_total = LCC_op + C_env + C_d; rujukan Gülich (2020).</p>
+  <h4>Rumus &amp; prosedur</h4><p>Langkah 1) identifikasi apakah fluida berbahaya atau mudah menguap (VOC), 2) estimasi biaya penanganan limbah atau pemantauan emisi, 3) masukkan biaya pembongkaran dan nilai sisa (salvage value) di akhir umur pakai.</p>
+  <h4>Contoh &amp; latihan</h4><p>Contoh: pada cairan kimia beracun, pompa dengan mechanical seal ganda atau desain magnetic drive memiliki C_env lebih rendah karena meminimalkan risiko tumpahan dan denda lingkungan. Latihan: sebutkan alasan nilai sisa (salvage value) diperlakukan sebagai pengurang C_d.</p>
+  <h4>Batas Cakupan</h4><p>Tidak membahas detail audit dampak lingkungan AMDAL.</p>
+  <h4>Keterkaitan</h4><p>Menutup pengenalan seluruh delapan komponen LCC.</p>
+  <h4>Kesalahan umum</h4><p>Mengabaikan biaya pembuangan akhir refrigeran atau minyak pelumas berbahaya dalam evaluasi umur panjang.</p>
   </details>
-
   <details>
-  <summary><h3>E. Sintesis sementara mengenai spesifikasi pengadaan (vendor data sheet review)</h3></summary>
-
+  <summary><h3>E. Perbandingan Langsung LCC Pompa A vs Pompa B</h3></summary>
+  <p><strong>Catatan:</strong> Fokus subbab ini adalah mengintegrasikan seluruh komponen ke dalam satu tabel keputusan kuantitatif.</p>
   <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan spesifikasi pengadaan (vendor data sheet review) secara tepat dalam rangkaian contoh penerapan gagasan spesifikasi pengadaan (vendor data sheet review). Tujuan ini terukur dari langkah tertulis yang lengkap pada soal setara mengenai spesifikasi pengadaan (vendor data sheet review) — bukan dari jawaban akhir yang ditebak tanpa alasan.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok sintesis sementara mengenai spesifikasi pengadaan (vendor data sheet review) dalam contoh penerapan gagasan spesifikasi pengadaan (vendor data sheet review)</li>
-    <li>Kerangka: titik kerja pompa adalah perpotongan kurva pompa dan sistem; kerangka kerja terkait: kurva kinerja pompa: head, efisiensi, daya terhadap debit</li>
-    <li>Fokus bahasan: besaran penentu hasil pada pokok ini</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Definisi kerja yang dipakai sejak subbab ini: spesifikasi pengadaan (vendor data sheet review) dipahami mengikuti pakem kelompok Turbin, Pompa, dan Kompresor — NPSHa harus melebihi NPSHr agar tidak kavitasi. Pembaca dikenalkan pada kosakata pokoknya — spesifikasi pengadaan (vendor data sheet review) — beserta notasi penulisannya sebelum masuk ke pengerjaan. Bila satu lambang muncul dalam dua konteks di contoh penerapan gagasan spesifikasi pengadaan (vendor data sheet review), perbedaannya ditandai secara eksplisit agar tidak terbawa keliru ke subbab berikutnya.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Prosedur pada spesifikasi pengadaan (vendor data sheet review) bertumpu pada pakem kelompok ini: kecepatan spesifik memilih jenis mesin untuk duty tertentu. Setiap pemakaiannya ditulis sebagai urutan langkah yang dapat diperiksa ulang oleh pembaca lain.</p>
-  <ul>
-    <li>Tulis ulang soal spesifikasi pengadaan (vendor data sheet review) dengan kalimat sendiri: apa datanya, apa yang dicari.</li>
-    <li>Periksa syarat berlakunya pakem pada data tersebut dan tuliskan alasan pemilihan kaidahnya di tepi pengerjaan.</li>
-    <li>Kerjakan substitusi tahap demi tahap tanpa melompat baris, jaga konsistensi satuan dan tanda pada setiap baris.</li>
-    <li>Tutup dengan uji balik: cocokkan hasil terhadap taksiran awal dan terhadap bunyi pertanyaan semula.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Satu contoh penuh membuka subbab ini: dari situasi contoh penerapan gagasan spesifikasi pengadaan (vendor data sheet review) diambil kasus yang memuat spesifikasi pengadaan (vendor data sheet review), lalu spesifikasi pengadaan (vendor data sheet review) dikerjakan mengikuti pakem kurva kinerja pompa: head, efisiensi, daya terhadap debit sampai diperoleh hasil yang ditafsirkan maknanya dalam situasi tersebut.</p>
-  <ul>
-    <li>Latihan meniru: selesaikan kasus sejajar dengan mengganti data spesifikasi pengadaan (vendor data sheet review) dari contoh, tanpa mengubah urutan langkahnya.</li>
-    <li>Latihan mengubah: susun ulang kasusnya sehingga spesifikasi pengadaan (vendor data sheet review) harus dimulai dari besaran yang berbeda, dan jelaskan penyesuaian langkahnya.</li>
-    <li>Latihan menilai: bandingkan dua pengerjaan yang sama-sama sampai ke jawaban; tentukan mana yang alasannya sah dan tulis dasar penilaiannya.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Ruang lingkup subbab ini ialah pokok judulnya di dalam contoh penerapan gagasan spesifikasi pengadaan (vendor data sheet review). Ruang subbab sebelumnya ("Teknik pengukuran yang terkait dengan spesifikasi pengadaan (vendor data sheet review)") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Teknik pengukuran yang terkait dengan spesifikasi pengadaan (vendor data sheet review)" sebagai bekal masuk; tanpa bekal itu, spesifikasi pengadaan (vendor data sheet review) kehilangan titik berangkatnya. Sebagai subbab penutup bab, pokok ini merangkum bekal contoh penerapan gagasan spesifikasi pengadaan (vendor data sheet review) untuk dipakai pada bab berikutnya, "Parameter penentu dan sensitivitasnya pada LCC (life cycle cost)". Dalam susunan cabang Konversi Energi dan Termofluida, subbab ini menempati simpul yang menghubungkan contoh penerapan gagasan spesifikasi pengadaan (vendor data sheet review) dengan pakem persamaan Euler turbomachine dari segitiga kecepatan; menguasainya membuat pakem-pakem tetangga dalam bab ini terbaca sebagai satu kesatuan.</p>
-
+  <h4>Tujuan</h4><p>Mengintegrasikan seluruh komponen ke dalam satu tabel keputusan kuantitatif.</p>
+  <h4>Poin bahasan</h4><p>Data kasus 10 tahun (6.000 jam/tahun, tarif $0,10/kWh): Pompa A (CAPEX $25.000, η = 72%, C_m = $2.000/thn) vs Pompa B (CAPEX $38.000, η = 82%, C_m = $1.500/thn).</p>
+  <h4>Definisi &amp; notasi</h4><p>LCC_10thn = CAPEX + 10 × (C_e + C_m); rujukan Karassik et al. (2008).</p>
+  <h4>Rumus &amp; prosedur</h4><p>Langkah 1) susun dua kolom berdampingan untuk Pompa A dan B, 2) jumlahkan biaya awal dan operasional 10 tahun, 3) hitung selisih bersih dan waktu balik modal sederhana.</p>
+  <h4>Contoh &amp; latihan</h4><p>Contoh: total LCC tak terdiskonto 10 tahun Pompa A mencapai $699.000, sedangkan Pompa B hanya $627.244 — Pompa B menghemat $71.756 meskipun harga belinya $13.000 lebih mahal! Latihan: hitung selisih LCC jika pompa B hanya butuh $13.000 tambahan CAPEX tanpa penghematan biaya perawatan (kunci: hemat $66.756).</p>
+  <h4>Batas Cakupan</h4><p>Belum memperhitungkan nilai waktu uang (diskonto/NPV), yang akan dibahas tuntas pada Bab 4.</p>
+  <h4>Keterkaitan</h4><p>Menjadi jembatan numerik langsung menuju analisis NPV dan sensitivitas Bab 4.</p>
+  <h4>Kesalahan umum</h4><p>Membandingkan dua penawaran hanya dari baris harga pembelian di halaman pertama penawaran vendor.</p>
   </details>
-
 </details>
 
 <details>
-<summary><h2>Bab 4: Parameter penentu dan sensitivitasnya pada LCC (life cycle cost)</h2></summary>
-
-<p><em>Konteks bab:</em> Di dalam susunan buku, bab ini termasuk kelompok bahasan buku "Memilih dan Mengganti: Studi Kasus Seleksi dan Retrofit" (Bidang Teknik Mesin, cabang Konversi Energi dan Termofluida, kelompok Turbin, Pompa, dan Kompresor). Isi bab bergerak melalui mekanisme LCC (life cycle cost) langkah demi langkah; Batas keabsahan dan kegagalan model LCC (life cycle cost); Salah tafsir yang lazim mengenai LCC (life cycle cost); Teknik pengukuran yang terkait dengan LCC (life cycle cost). Uraian lengkapnya mengikuti Batas Cakupan buku yang tertulis pada awal berkas, dengan parameter penentu dan sensitivitasnya pada LCC (life cycle cost) sebagai benang merah bahasannya.</p>
-
+<summary><h2>Bab 4: Analisis Kelayakan Ekonomi Pengantar untuk Seleksi dan Retrofit</h2></summary>
+<p><strong>Catatan:</strong> Bab ini melengkapi perbandingan LCC sederhana dengan memperhitungkan nilai waktu uang melalui NPV, payback period, dan uji sensitivitas.</p>
   <details>
-  <summary><h3>A. Mekanisme LCC (life cycle cost) langkah demi langkah</h3></summary>
-
+  <summary><h3>A. Simple Payback Period (SPP)</h3></summary>
+  <p><strong>Catatan:</strong> Fokus subbab ini adalah menghitung berapa tahun yang diperlukan agar penghematan energi menutup selisih biaya investasi awal.</p>
   <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan LCC (life cycle cost) secara tepat dalam rangkaian parameter penentu dan sensitivitasnya pada LCC (life cycle cost). Keberhasilan subbab ini tampak ketika pembaca mengerjakan ulang pokok LCC (life cycle cost) tanpa membuka contoh dan mampu menyebutkan syarat yang membuat pengerjaannya sah.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok mekanisme LCC (life cycle cost) langkah demi langkah dalam parameter penentu dan sensitivitasnya pada LCC (life cycle cost)</li>
-    <li>Kerangka: NPSHa harus melebihi NPSHr agar tidak kavitasi; dimensi hitung terkait: kurva kinerja pompa: head, efisiensi, daya terhadap debit</li>
-    <li>Fokus bahasan: cara memeriksa kebenaran hasil pada pokok ini</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Definisi kerja yang dipakai sejak subbab ini: LCC (life cycle cost) dipahami mengikuti pakem kelompok Turbin, Pompa, dan Kompresor — surge pada kompresor: aliran balik berkala yang merusak. Istilah penyusunnya — LCC (life cycle cost) — didefinisikan satu per satu sebelum dipakai, dan istilah yang mirip tetapi berlainan makna ditegaskan batasnya terhadap pokok tetangga di dalam parameter penentu dan sensitivitasnya pada LCC (life cycle cost). Notasi serta singkatan ditulis lengkap saat pertama kali muncul (nama besaran, simbol, dan satuannya bila ada), kemudian dipakai secara konsisten sampai akhir bab; lambang yang sama tidak dibiarkan bergeser arti antar subbab.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Prosedur pada LCC (life cycle cost) bertumpu pada pakem kelompok ini: kurva kinerja pompa: head, efisiensi, daya terhadap debit. Setiap pemakaiannya ditulis sebagai urutan langkah yang dapat diperiksa ulang oleh pembaca lain.</p>
-  <ul>
-    <li>Tulis ulang soal LCC (life cycle cost) dengan kalimat sendiri: apa datanya, apa yang dicari.</li>
-    <li>Periksa syarat berlakunya pakem pada data tersebut dan tuliskan alasan pemilihan kaidahnya di tepi pengerjaan.</li>
-    <li>Kerjakan substitusi tahap demi tahap tanpa melompat baris, jaga konsistensi satuan dan tanda pada setiap baris.</li>
-    <li>Tutup dengan uji balik: cocokkan hasil terhadap taksiran awal dan terhadap bunyi pertanyaan semula.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Satu contoh penuh membuka subbab ini: dari situasi parameter penentu dan sensitivitasnya pada LCC (life cycle cost) diambil kasus yang memuat LCC (life cycle cost), lalu LCC (life cycle cost) dikerjakan mengikuti pakem titik kerja pompa adalah perpotongan kurva pompa dan sistem sampai diperoleh hasil yang ditafsirkan maknanya dalam situasi tersebut.</p>
-  <ul>
-    <li>Latihan meniru: selesaikan kasus sejajar dengan mengganti data LCC (life cycle cost) dari contoh, tanpa mengubah urutan langkahnya.</li>
-    <li>Latihan mengubah: susun ulang kasusnya sehingga LCC (life cycle cost) harus dimulai dari besaran yang berbeda, dan jelaskan penyesuaian langkahnya.</li>
-    <li>Latihan menilai: bandingkan dua pengerjaan yang sama-sama sampai ke jawaban; tentukan mana yang alasannya sah dan tulis dasar penilaiannya.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Di sini parameter penentu dan sensitivitasnya pada LCC (life cycle cost) dibatasi pada pokok judul subbab ini saja. Ruang subbab berikutnya ("Batas keabsahan dan kegagalan model LCC (life cycle cost)") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Sebagai subbab pembuka, LCC (life cycle cost) meletakkan bekal bagi seluruh rangkaian parameter penentu dan sensitivitasnya pada LCC (life cycle cost). Ke depan, hasilnya diteruskan ke "Batas keabsahan dan kegagalan model LCC (life cycle cost)", yang memakai pokok ini sebagai langkah awal pengerjaannya. Dalam susunan cabang Konversi Energi dan Termofluida, subbab ini menempati simpul yang menghubungkan parameter penentu dan sensitivitasnya pada LCC (life cycle cost) dengan pakem hukum afinitas: Q sebanding N, H sebanding N kuadrat, P sebanding N pangkat tiga; menguasainya membuat pakem-pakem tetangga dalam bab ini terbaca sebagai satu kesatuan.</p>
-
-  <h4>Kesalahan umum</h4>
-  <p>Pada LCC (life cycle cost), kekeliruan khas pembaca adalah tertukar antara LCC (life cycle cost) dan pokok tetangga dalam bab yang sama, serta lalai menuliskan satuan atau tanda pada hasil antara. Karena itu subbab ini meletakkan dua pengerjaan berdampingan — yang keliru dan yang benar — dan meminta pembaca menemukan baris pertama yang menyimpang sebelum membaca perbaikannya.</p>
-
+  <h4>Tujuan</h4><p>Menghitung berapa tahun yang diperlukan agar penghematan energi menutup selisih biaya investasi awal.</p>
+  <h4>Poin bahasan</h4><p>Rumus cepat penyaring awal proyek retrofit sebelum masuk ke analisis arus kas terdiskonto.</p>
+  <h4>Definisi &amp; notasi</h4><p>SPP = ΔCAPEX / Penghematan_tahunan; rujukan Karassik et al. (2008).</p>
+  <h4>Rumus &amp; prosedur</h4><p>Langkah 1) hitung tambahan modal awal (ΔCAPEX), 2) hitung penghematan energi dan perawatan per tahun, 3) bagi ΔCAPEX dengan penghematan tahunan.</p>
+  <h4>Contoh &amp; latihan</h4><p>Contoh: pada perbandingan Pompa B terhadap Pompa A (Bab 3E), ΔCAPEX = $13.000 dan penghematan tahunan total = $7.976 + $500 = $8.476/tahun, menghasilkan SPP = 1,53 tahun (sekitar 18 bulan). Latihan: berapa tahun SPP bila proyek hanya dijalankan 3.000 jam/tahun dengan ΔCAPEX tetap?</p>
+  <h4>Batas Cakupan</h4><p>SPP tidak memperhitungkan arus kas setelah masa balik modal maupun nilai waktu uang.</p>
+  <h4>Keterkaitan</h4><p>Melanjutkan data Pompa A vs B dari Bab 3E ke metrik finansial standar.</p>
+  <h4>Kesalahan umum</h4><p>Menolak proyek berumur 15 tahun yang memiliki payback 3 tahun padahal setelah itu menghasilkan penghematan 12 tahun bersih.</p>
   </details>
-
   <details>
-  <summary><h3>B. Batas keabsahan dan kegagalan model LCC (life cycle cost)</h3></summary>
-
+  <summary><h3>B. Net Present Value (NPV) dan Faktor Anuitas</h3></summary>
+  <p><strong>Catatan:</strong> Fokus subbab ini adalah mengukur nilai bersih penghematan selama 10 tahun dalam nilai uang hari ini pada tingkat diskonto tertentu.</p>
   <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan LCC (life cycle cost) secara tepat dalam rangkaian parameter penentu dan sensitivitasnya pada LCC (life cycle cost). Pembaca dinyatakan tuntas bila sanggup memeriksa kewajaran hasil LCC (life cycle cost) dan menunjukkan letak kekeliruan pada pengerjaan yang sengaja dibuat menyimpang.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok batas keabsahan dalam parameter penentu dan sensitivitasnya pada LCC (life cycle cost)</li>
-    <li>Pokok kegagalan model LCC (life cycle cost) pada subbab ini</li>
-    <li>Kerangka: kurva kinerja pompa: head, efisiensi, daya terhadap debit; dimensi hitung terkait: NPSHa harus melebihi NPSHr agar tidak kavitasi</li>
-    <li>Fokus bahasan: batas penggunaannya di luar konteks bab ini</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Subbab ini membuka dengan menegaskan arti LCC (life cycle cost) sebagaimana dirumuskan pakem kelompok Turbin, Pompa, dan Kompresor: kecepatan spesifik memilih jenis mesin untuk duty tertentu. Unsur istilah yang menyusunnya (LCC (life cycle cost)) diurai lebih dulu, sebab kekeliruan pada parameter penentu dan sensitivitasnya pada LCC (life cycle cost) umumnya berawal dari istilah yang tertukar. Setiap lambang diperkenalkan bersama nama besaran dan satuannya, lalu dipertahankan maknanya sampai bab berakhir.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Kaidah hitung yang mengatur LCC (life cycle cost) diringkas oleh pakem kelompok berikut: hukum afinitas: Q sebanding N, H sebanding N kuadrat, P sebanding N pangkat tiga. Subbab ini menurunkan kaidah itu dari definisi, lalu memakainya dalam prosedur baku berikut.</p>
-  <ul>
-    <li>Berangkat dari definisi LCC (life cycle cost) pada label sebelumnya, tuliskan hubungan yang menghubungkan besaran diketahui dengan yang ditanyakan.</li>
-    <li>Susun data ke bentuk yang diminta kaidah (samakan satuan, rapikan tanda, kelompokkan suku sejenis bila ada).</li>
-    <li>Jalankan prosedur baris demi baris; di setiap pergantian baris, sebutkan kaidah yang dipakai agar pengerjaan dapat diaudit.</li>
-    <li>Nilai hasil dengan dua cara: taksiran kewajaran dan pengerjaan balik dari jawaban menuju data awal.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Contoh terpandu pada subbab ini menuntaskan satu kasus LCC (life cycle cost) dari awal sampai akhir: rumusan soal, penerapan pakem persamaan Euler turbomachine dari segitiga kecepatan pada LCC (life cycle cost), sampai penafsiran hasil — setiap baris hitungan diberi keterangan kaidah yang sedang dipakai.</p>
-  <ul>
-    <li>Kerjakan soal dengan pola contoh tetapi data LCC (life cycle cost) yang baru; kunci hanya memuat hasil akhir, jadi langkah harus ditulis lengkap.</li>
-    <li>Buat satu soal setara tentang LCC (life cycle cost) dari konteks bab ini, tukarkan dengan pembaca lain, dan nilai pengerjaannya memakai daftar periksa subbab ini.</li>
-    <li>Tutup subbab dengan satu soal campuran yang memadukan subbab ini dengan subbab sebelumnya dalam bab yang sama.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Ruang lingkup subbab ini ialah pokok judulnya di dalam parameter penentu dan sensitivitasnya pada LCC (life cycle cost). Ruang subbab sebelumnya ("Mekanisme LCC (life cycle cost) langkah demi langkah") dan subbab berikutnya ("Salah tafsir yang lazim mengenai LCC (life cycle cost)") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Mekanisme LCC (life cycle cost) langkah demi langkah" sebagai bekal masuk; tanpa bekal itu, LCC (life cycle cost) kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Salah tafsir yang lazim mengenai LCC (life cycle cost)", yang memakai pokok ini sebagai langkah awal pengerjaannya. Kedudukan subbab ini pada cabang Konversi Energi dan Termofluida ditopang oleh pakem surge pada kompresor: aliran balik berkala yang merusak; dari simpul itulah jalur belajar diteruskan ke pokok lain yang memakai hasil LCC (life cycle cost) sebagai bahan mentahnya.</p>
-
+  <h4>Tujuan</h4><p>Mengukur nilai bersih penghematan selama 10 tahun dalam nilai uang hari ini pada tingkat diskonto tertentu.</p>
+  <h4>Poin bahasan</h4><p>Penggunaan faktor nilai sekarang anuitas PVAF pada tingkat diskonto i = 8% dan umur n = 10 tahun.</p>
+  <h4>Definisi &amp; notasi</h4><p>PVAF = [1 − (1 + i)^(-n)] / i; NPV = −ΔCAPEX + A · PVAF; rujukan Gülich (2020).</p>
+  <h4>Rumus &amp; prosedur</h4><p>Langkah 1) tentukan tingkat diskonto (biaya modal perusahaan), 2) hitung PVAF untuk umur proyek, 3) kurangi ΔCAPEX dari nilai sekarang total penghematan.</p>
+  <h4>Contoh &amp; latihan</h4><p>Contoh: pada i = 8% dan n = 10 tahun (PVAF = 6,710), penghematan $8.476/tahun memberi NPV = −$13.000 + $8.476 × 6,710 = +$43.872 (sangat layak!). Latihan: sebutkan arti keputusan apabila nilai NPV suatu opsi retrofit bernilai negatif.</p>
+  <h4>Batas Cakupan</h4><p>Tidak membahas penyusunan laporan arus kas pajak korporat penuh.</p>
+  <h4>Keterkaitan</h4><p>Menyempurnakan analisis SPP (4A) dengan prinsip nilai waktu uang.</p>
+  <h4>Kesalahan umum</h4><p>Menjumlahkan arus kas penghematan selama 20 tahun tanpa mendiskontokan nilai uang masa depan.</p>
   </details>
-
   <details>
-  <summary><h3>C. Salah tafsir yang lazim mengenai LCC (life cycle cost)</h3></summary>
-
+  <summary><h3>C. Uji Sensitivitas Tarif Listrik dan Jam Operasi</h3></summary>
+  <p><strong>Catatan:</strong> Fokus subbab ini adalah menguji ketahanan keputusan retrofit apabila asumsi harga energi atau jadwal pabrik berubah.</p>
   <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan LCC (life cycle cost) secara tepat dalam rangkaian parameter penentu dan sensitivitasnya pada LCC (life cycle cost). Pada akhir subbab, pembaca sanggup membedakan LCC (life cycle cost) dari pokok tetangga dalam bab yang sama dan memilih pendekatan yang tepat untuk masing-masing di dalam parameter penentu dan sensitivitasnya pada LCC (life cycle cost).</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok salah tafsir yang lazim mengenai LCC (life cycle cost) dalam parameter penentu dan sensitivitasnya pada LCC (life cycle cost)</li>
-    <li>Kerangka: kecepatan spesifik memilih jenis mesin untuk duty tertentu; kerangka kerja terkait: titik kerja pompa adalah perpotongan kurva pompa dan sistem</li>
-    <li>Fokus bahasan: kesalahan tafsir yang paling sering muncul pada pokok ini</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Subbab ini membuka dengan menegaskan arti LCC (life cycle cost) sebagaimana dirumuskan pakem kelompok Turbin, Pompa, dan Kompresor: titik kerja pompa adalah perpotongan kurva pompa dan sistem. Istilah penyusunnya — LCC (life cycle cost) — didefinisikan satu per satu sebelum dipakai, dan istilah yang mirip tetapi berlainan makna ditegaskan batasnya terhadap pokok tetangga di dalam parameter penentu dan sensitivitasnya pada LCC (life cycle cost). Notasi serta singkatan ditulis lengkap saat pertama kali muncul (nama besaran, simbol, dan satuannya bila ada), kemudian dipakai secara konsisten sampai akhir bab; lambang yang sama tidak dibiarkan bergeser arti antar subbab.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Kaidah hitung yang mengatur LCC (life cycle cost) diringkas oleh pakem kelompok berikut: persamaan Euler turbomachine dari segitiga kecepatan. Subbab ini menurunkan kaidah itu dari definisi, lalu memakainya dalam prosedur baku berikut.</p>
-  <ul>
-    <li>Berangkat dari definisi LCC (life cycle cost) pada label sebelumnya, tuliskan hubungan yang menghubungkan besaran diketahui dengan yang ditanyakan.</li>
-    <li>Susun data ke bentuk yang diminta kaidah (samakan satuan, rapikan tanda, kelompokkan suku sejenis bila ada).</li>
-    <li>Jalankan prosedur baris demi baris; di setiap pergantian baris, sebutkan kaidah yang dipakai agar pengerjaan dapat diaudit.</li>
-    <li>Nilai hasil dengan dua cara: taksiran kewajaran dan pengerjaan balik dari jawaban menuju data awal.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Contoh terpandu pada subbab ini menuntaskan satu kasus LCC (life cycle cost) dari awal sampai akhir: rumusan soal, penerapan pakem kecepatan spesifik memilih jenis mesin untuk duty tertentu pada LCC (life cycle cost), sampai penafsiran hasil — setiap baris hitungan diberi keterangan kaidah yang sedang dipakai.</p>
-  <ul>
-    <li>Kerjakan soal dengan pola contoh tetapi data LCC (life cycle cost) yang baru; kunci hanya memuat hasil akhir, jadi langkah harus ditulis lengkap.</li>
-    <li>Buat satu soal setara tentang LCC (life cycle cost) dari konteks bab ini, tukarkan dengan pembaca lain, dan nilai pengerjaannya memakai daftar periksa subbab ini.</li>
-    <li>Tutup subbab dengan satu soal campuran yang memadukan subbab ini dengan subbab sebelumnya dalam bab yang sama.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Di sini parameter penentu dan sensitivitasnya pada LCC (life cycle cost) dibatasi pada pokok judul subbab ini saja. Ruang subbab sebelumnya ("Batas keabsahan dan kegagalan model LCC (life cycle cost)") dan subbab berikutnya ("Teknik pengukuran yang terkait dengan LCC (life cycle cost)") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Batas keabsahan dan kegagalan model LCC (life cycle cost)" sebagai bekal masuk; tanpa bekal itu, LCC (life cycle cost) kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Teknik pengukuran yang terkait dengan LCC (life cycle cost)", yang memakai pokok ini sebagai langkah awal pengerjaannya. Kedudukan subbab ini pada cabang Konversi Energi dan Termofluida ditopang oleh pakem kurva kinerja pompa: head, efisiensi, daya terhadap debit; dari simpul itulah jalur belajar diteruskan ke pokok lain yang memakai hasil LCC (life cycle cost) sebagai bahan mentahnya.</p>
-
-  <h4>Kesalahan umum</h4>
-  <p>Notasi pada LCC (life cycle cost) rawan disalahbaca ketika lambang yang sama dipakai untuk dua makna berbeda saat konteksnya bergeser di dalam parameter penentu dan sensitivitasnya pada LCC (life cycle cost). Subbab ini menegaskan kembali arti tiap lambang saat pertama muncul, menekankan pakem persamaan Euler turbomachine dari segitiga kecepatan, dan menutup dengan daftar kekeliruan tulis yang wajib dihindari pembaca.</p>
-
+  <h4>Tujuan</h4><p>Menguji ketahanan keputusan retrofit apabila asumsi harga energi atau jadwal pabrik berubah.</p>
+  <h4>Poin bahasan</h4><p>Pembuatan skenario pesimis, dasar, dan optimis terhadap tiga variabel utama: tarif kWh, jam operasi, dan biaya modal.</p>
+  <h4>Definisi &amp; notasi</h4><p>Diagram spider atau tornado sensitivitas NPV; rujukan Karassik et al. (2008).</p>
+  <h4>Rumus &amp; prosedur</h4><p>Langkah 1) variasikan satu parameter sebesar ±20% saat parameter lain tetap, 2) hitung ulang NPV atau SPP, 3) kenali parameter yang paling mengubah keputusan.</p>
+  <h4>Contoh &amp; latihan</h4><p>Contoh: proyek Pompa B tetap layak bahkan jika tarif listrik turun 20% (penghematan energi turun jadi $6.381/thn + $500 = $6.881/thn, sehingga NPV masih positif sekitar +$33.172). Latihan: sebutkan risiko terbesar bila pabrik beroperasi musiman bukan kontinu.</p>
+  <h4>Batas Cakupan</h4><p>Tidak membahas simulasi probabilistik stokastik harga minyak dunia.</p>
+  <h4>Keterkaitan</h4><p>Melindungi keputusan investasi dari ketidakpastian masa depan.</p>
+  <h4>Kesalahan umum</h4><p>Mengajukan proposal retrofit berbasis satu skenario tunggal yang terlalu optimis.</p>
   </details>
-
   <details>
-  <summary><h3>D. Teknik pengukuran yang terkait dengan LCC (life cycle cost)</h3></summary>
-
+  <summary><h3>D. Menghitung Biaya Kesempatan dan Anggaran Terbatas</h3></summary>
+  <p><strong>Catatan:</strong> Fokus subbab ini adalah menyusun peringkat beberapa kandidat retrofit ketika anggaran modal tahunan perusahaan terbatas.</p>
   <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan LCC (life cycle cost) secara tepat dalam rangkaian parameter penentu dan sensitivitasnya pada LCC (life cycle cost). Keberhasilan subbab ini tampak ketika pembaca mengerjakan ulang pokok LCC (life cycle cost) tanpa membuka contoh dan mampu menyebutkan syarat yang membuat pengerjaannya sah.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok teknik pengukuran yang terkait dengan LCC (life cycle cost) dalam parameter penentu dan sensitivitasnya pada LCC (life cycle cost)</li>
-    <li>Kerangka: hukum afinitas: Q sebanding N, H sebanding N kuadrat, P sebanding N pangkat tiga; kerangka kerja terkait: persamaan Euler turbomachine dari segitiga kecepatan</li>
-    <li>Fokus bahasan: kesalahan tafsir yang paling sering muncul pada pokok ini</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Subbab ini membuka dengan menegaskan arti LCC (life cycle cost) sebagaimana dirumuskan pakem kelompok Turbin, Pompa, dan Kompresor: kecepatan spesifik memilih jenis mesin untuk duty tertentu. Istilah penyusunnya — LCC (life cycle cost) — didefinisikan satu per satu sebelum dipakai, dan istilah yang mirip tetapi berlainan makna ditegaskan batasnya terhadap pokok tetangga di dalam parameter penentu dan sensitivitasnya pada LCC (life cycle cost). Notasi serta singkatan ditulis lengkap saat pertama kali muncul (nama besaran, simbol, dan satuannya bila ada), kemudian dipakai secara konsisten sampai akhir bab; lambang yang sama tidak dibiarkan bergeser arti antar subbab.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Kaidah hitung yang mengatur LCC (life cycle cost) diringkas oleh pakem kelompok berikut: titik kerja pompa adalah perpotongan kurva pompa dan sistem. Subbab ini menurunkan kaidah itu dari definisi, lalu memakainya dalam prosedur baku berikut.</p>
-  <ul>
-    <li>Berangkat dari definisi LCC (life cycle cost) pada label sebelumnya, tuliskan hubungan yang menghubungkan besaran diketahui dengan yang ditanyakan.</li>
-    <li>Susun data ke bentuk yang diminta kaidah (samakan satuan, rapikan tanda, kelompokkan suku sejenis bila ada).</li>
-    <li>Jalankan prosedur baris demi baris; di setiap pergantian baris, sebutkan kaidah yang dipakai agar pengerjaan dapat diaudit.</li>
-    <li>Nilai hasil dengan dua cara: taksiran kewajaran dan pengerjaan balik dari jawaban menuju data awal.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Contoh terpandu pada subbab ini menuntaskan satu kasus LCC (life cycle cost) dari awal sampai akhir: rumusan soal, penerapan pakem persamaan Euler turbomachine dari segitiga kecepatan pada LCC (life cycle cost), sampai penafsiran hasil — setiap baris hitungan diberi keterangan kaidah yang sedang dipakai.</p>
-  <ul>
-    <li>Kerjakan soal dengan pola contoh tetapi data LCC (life cycle cost) yang baru; kunci hanya memuat hasil akhir, jadi langkah harus ditulis lengkap.</li>
-    <li>Buat satu soal setara tentang LCC (life cycle cost) dari konteks bab ini, tukarkan dengan pembaca lain, dan nilai pengerjaannya memakai daftar periksa subbab ini.</li>
-    <li>Tutup subbab dengan satu soal campuran yang memadukan subbab ini dengan subbab sebelumnya dalam bab yang sama.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Ruang lingkup subbab ini ialah pokok judulnya di dalam parameter penentu dan sensitivitasnya pada LCC (life cycle cost). Ruang subbab sebelumnya ("Salah tafsir yang lazim mengenai LCC (life cycle cost)") dan subbab berikutnya ("Perbandingan dengan pendekatan lain dalam LCC (life cycle cost)") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Salah tafsir yang lazim mengenai LCC (life cycle cost)" sebagai bekal masuk; tanpa bekal itu, LCC (life cycle cost) kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Perbandingan dengan pendekatan lain dalam LCC (life cycle cost)", yang memakai pokok ini sebagai langkah awal pengerjaannya. Kedudukan subbab ini pada cabang Konversi Energi dan Termofluida ditopang oleh pakem NPSHa harus melebihi NPSHr agar tidak kavitasi; dari simpul itulah jalur belajar diteruskan ke pokok lain yang memakai hasil LCC (life cycle cost) sebagai bahan mentahnya.</p>
-
-  <h4>Kesalahan umum</h4>
-  <p>Notasi pada LCC (life cycle cost) rawan disalahbaca ketika lambang yang sama dipakai untuk dua makna berbeda saat konteksnya bergeser di dalam parameter penentu dan sensitivitasnya pada LCC (life cycle cost). Subbab ini menegaskan kembali arti tiap lambang saat pertama muncul, menekankan pakem titik kerja pompa adalah perpotongan kurva pompa dan sistem, dan menutup dengan daftar kekeliruan tulis yang wajib dihindari pembaca.</p>
-
+  <h4>Tujuan</h4><p>Menyusun peringkat beberapa kandidat retrofit ketika anggaran modal tahunan perusahaan terbatas.</p>
+  <h4>Poin bahasan</h4><p>Penggunaan Profitability Index (rasio NPV terhadap modal) untuk memaksimalkan total penghematan per dolar investasi.</p>
+  <h4>Definisi &amp; notasi</h4><p>PI = (NPV + CAPEX) / CAPEX; rujukan Dixon &amp; Hall (2013).</p>
+  <h4>Rumus &amp; prosedur</h4><p>Langkah 1) daftar seluruh peluang retrofit pompa/kompresor beserta NPV dan biaya modalnya, 2) hitung rasio penghematan per unit biaya modal, 3) prioritaskan proyek tertinggi.</p>
+  <h4>Contoh &amp; latihan</h4><p>Contoh: jika anggaran hanya $40.000, melaksanakan tiga proyek pemangkasan impeller dan VFD ber-PI tinggi bisa menghemat lebih banyak kWh dibanding membelanjakan seluruh dana pada satu penggantian unit raksasa. Latihan: sebutkan kriteria non-finansial yang tetap dapat mengalahkan peringkat PI (mis. keselamatan kerja).</p>
+  <h4>Batas Cakupan</h4><p>Tidak membahas pemrograman integer optimasi portofolio modal korporat.</p>
+  <h4>Keterkaitan</h4><p>Menghubungkan evaluasi satu mesin (4B) ke keputusan seluruh pabrik.</p>
+  <h4>Kesalahan umum</h4><p>Mengurutkan proyek hanya berdasarkan besar penghematan kW absolut tanpa memperhitungkan biaya modalnya.</p>
   </details>
-
   <details>
-  <summary><h3>E. Perbandingan dengan pendekatan lain dalam LCC (life cycle cost)</h3></summary>
-
+  <summary><h3>E. Ringkasan Kelayakan untuk Presentasi Manajemen</h3></summary>
+  <p><strong>Catatan:</strong> Fokus subbab ini adalah mengemas data teknis hidrolik dan hitungan LCC/NPV menjadi argumen ringkas satu halaman.</p>
   <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan LCC (life cycle cost) secara tepat dalam rangkaian parameter penentu dan sensitivitasnya pada LCC (life cycle cost). Tujuan ini terukur dari langkah tertulis yang lengkap pada soal setara mengenai LCC (life cycle cost) — bukan dari jawaban akhir yang ditebak tanpa alasan.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok perbandingan dengan pendekatan lain dalam LCC (life cycle cost) dalam parameter penentu dan sensitivitasnya pada LCC (life cycle cost)</li>
-    <li>Kerangka: NPSHa harus melebihi NPSHr agar tidak kavitasi; dimensi hitung terkait: surge pada kompresor: aliran balik berkala yang merusak</li>
-    <li>Fokus bahasan: cara memeriksa kebenaran hasil pada pokok ini</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Definisi kerja yang dipakai sejak subbab ini: LCC (life cycle cost) dipahami mengikuti pakem kelompok Turbin, Pompa, dan Kompresor — kurva kinerja pompa: head, efisiensi, daya terhadap debit. Unsur istilah yang menyusunnya (LCC (life cycle cost)) diurai lebih dulu, sebab kekeliruan pada parameter penentu dan sensitivitasnya pada LCC (life cycle cost) umumnya berawal dari istilah yang tertukar. Setiap lambang diperkenalkan bersama nama besaran dan satuannya, lalu dipertahankan maknanya sampai bab berakhir.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Prosedur pada LCC (life cycle cost) bertumpu pada pakem kelompok ini: persamaan Euler turbomachine dari segitiga kecepatan. Setiap pemakaiannya ditulis sebagai urutan langkah yang dapat diperiksa ulang oleh pembaca lain.</p>
-  <ul>
-    <li>Tulis ulang soal LCC (life cycle cost) dengan kalimat sendiri: apa datanya, apa yang dicari.</li>
-    <li>Periksa syarat berlakunya pakem pada data tersebut dan tuliskan alasan pemilihan kaidahnya di tepi pengerjaan.</li>
-    <li>Kerjakan substitusi tahap demi tahap tanpa melompat baris, jaga konsistensi satuan dan tanda pada setiap baris.</li>
-    <li>Tutup dengan uji balik: cocokkan hasil terhadap taksiran awal dan terhadap bunyi pertanyaan semula.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Satu contoh penuh membuka subbab ini: dari situasi parameter penentu dan sensitivitasnya pada LCC (life cycle cost) diambil kasus yang memuat LCC (life cycle cost), lalu LCC (life cycle cost) dikerjakan mengikuti pakem surge pada kompresor: aliran balik berkala yang merusak sampai diperoleh hasil yang ditafsirkan maknanya dalam situasi tersebut.</p>
-  <ul>
-    <li>Latihan meniru: selesaikan kasus sejajar dengan mengganti data LCC (life cycle cost) dari contoh, tanpa mengubah urutan langkahnya.</li>
-    <li>Latihan mengubah: susun ulang kasusnya sehingga LCC (life cycle cost) harus dimulai dari besaran yang berbeda, dan jelaskan penyesuaian langkahnya.</li>
-    <li>Latihan menilai: bandingkan dua pengerjaan yang sama-sama sampai ke jawaban; tentukan mana yang alasannya sah dan tulis dasar penilaiannya.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Ruang lingkup subbab ini ialah pokok judulnya di dalam parameter penentu dan sensitivitasnya pada LCC (life cycle cost). Ruang subbab sebelumnya ("Teknik pengukuran yang terkait dengan LCC (life cycle cost)") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Teknik pengukuran yang terkait dengan LCC (life cycle cost)" sebagai bekal masuk; tanpa bekal itu, LCC (life cycle cost) kehilangan titik berangkatnya. Sebagai subbab penutup bab, pokok ini merangkum bekal parameter penentu dan sensitivitasnya pada LCC (life cycle cost) untuk dipakai pada bab berikutnya, "Studi kasus: retrofit — penggantian impeller, re-rating, upgrade anti-surge pada sistem nyata". Dalam susunan cabang Konversi Energi dan Termofluida, subbab ini menempati simpul yang menghubungkan parameter penentu dan sensitivitasnya pada LCC (life cycle cost) dengan pakem titik kerja pompa adalah perpotongan kurva pompa dan sistem; menguasainya membuat pakem-pakem tetangga dalam bab ini terbaca sebagai satu kesatuan.</p>
-
+  <h4>Tujuan</h4><p>Mengemas data teknis hidrolik dan hitungan LCC/NPV menjadi argumen ringkas satu halaman.</p>
+  <h4>Poin bahasan</h4><p>Pola komunikasi efektif: masalah efisiensi saat ini, opsi solusi, kebutuhan modal, payback, NPV, dan mitigasi risiko downtime.</p>
+  <h4>Definisi &amp; notasi</h4><p>Format ringkasan 1 halaman: CAPEX, OpEx, SPP, NPV, Risiko; rujukan Gülich (2020).</p>
+  <h4>Rumus &amp; prosedur</h4><p>Langkah 1) letakkan angka SPP dan NPV di paragraf pembuka, 2) lampirkan tabel perbandingan asumsi secara transparan, 3) tutup dengan jadwal eksekusi saat turnaround.</p>
+  <h4>Contoh &amp; latihan</h4><p>Contoh: menonjolkan bahwa mengganti pompa boros selama jadwal perawatan rutin (scheduled shutdown) menghindari kehilangan produksi C_s sangat mempercepat persetujuan manajemen. Latihan: sebutkan dua pertanyaan kritis yang biasanya diajukan direktur keuangan terkait proyek retrofit.</p>
+  <h4>Batas Cakupan</h4><p>Tidak membahas prosedur persetujuan CAPEX internal perusahaan tertentu.</p>
+  <h4>Keterkaitan</h4><p>Menutup bagian ekonomi pengantar sebelum masuk ke teknik retrofit fisik (Bab 5–8).</p>
+  <h4>Kesalahan umum</h4><p>Memenuhi proposal investasi dengan grafik kecepatan spesifik tanpa mencantumkan dampak finansialnya.</p>
   </details>
-
 </details>
 
 <details>
-<summary><h2>Bab 5: Studi kasus: retrofit — penggantian impeller, re-rating, upgrade anti-surge pada sistem nyata</h2></summary>
-
-<p><em>Konteks bab:</em> Bab ini berada dalam buku "Memilih dan Mengganti: Studi Kasus Seleksi dan Retrofit" (Bidang Teknik Mesin, cabang Konversi Energi dan Termofluida, kelompok Turbin, Pompa, dan Kompresor). Isi bab bergerak melalui mekanisme retrofit — penggantian impeller, re-rating, upgrade anti-surge langkah demi langkah; Penerapan retrofit — penggantian impeller, re-rating, upgrade anti-surge pada kasus nyata; Batas keabsahan dan kegagalan model retrofit — penggantian impeller, re-rating, upgrade anti-surge; Salah tafsir yang lazim mengenai retrofit — penggantian impeller, re-rating, upgrade anti-surge. Uraian lengkapnya mengikuti Batas Cakupan buku yang tertulis pada awal berkas, dengan studi kasus: retrofit — penggantian impeller, re-rating, upgrade anti-surge pada sistem nyata sebagai benang merah bahasannya.</p>
-
+<summary><h2>Bab 5: Retrofit Hidrolik: Pemangkasan dan Penggantian Impeller</h2></summary>
+<p><strong>Catatan:</strong> Bab ini menganalisis cara paling cepat dan hemat biaya untuk menyesuaikan kapasitas dan head pompa eksisting melalui modifikasi impeller.</p>
   <details>
-  <summary><h3>A. Mekanisme retrofit — penggantian impeller, re-rating, upgrade anti-surge langkah demi langkah</h3></summary>
-
+  <summary><h3>A. Hukum Afinitas pada Pemangkasan Diameter Impeller (Trimming)</h3></summary>
+  <p><strong>Catatan:</strong> Fokus subbab ini adalah menghitung perubahan aliran, head, dan daya poros saat diameter luar impeller dibubut lebih kecil.</p>
   <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan retrofit — penggantian impeller, re-rating, upgrade anti-surge secara tepat dalam rangkaian studi kasus: retrofit — penggantian impeller, re-rating, upgrade anti-surge pada sistem nyata. Keberhasilan subbab ini tampak ketika pembaca mengerjakan ulang pokok retrofit — penggantian impeller tanpa membuka contoh dan mampu menyebutkan syarat yang membuat pengerjaannya sah.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok mekanisme retrofit — penggantian impeller dalam studi kasus: retrofit — penggantian impeller, re-rating, upgrade anti-surge pada sistem nyata</li>
-    <li>Pokok re-rating pada subbab ini</li>
-    <li>Pokok upgrade anti-surge langkah demi langkah pada subbab ini</li>
-    <li>Kerangka: surge pada kompresor: aliran balik berkala yang merusak; kerangka kerja terkait: kecepatan spesifik memilih jenis mesin untuk duty tertentu</li>
-    <li>Fokus bahasan: bagian pembentuknya beserta hubungan antarunsur</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Subbab ini membuka dengan menegaskan arti retrofit — penggantian impeller, re-rating, upgrade anti-surge sebagaimana dirumuskan pakem kelompok Turbin, Pompa, dan Kompresor: titik kerja pompa adalah perpotongan kurva pompa dan sistem. Istilah penyusunnya — retrofit — penggantian impeller; re-rating; upgrade anti-surge — didefinisikan satu per satu sebelum dipakai, dan istilah yang mirip tetapi berlainan makna ditegaskan batasnya terhadap pokok tetangga di dalam studi kasus: retrofit — penggantian impeller, re-rating, upgrade anti-surge pada sistem nyata. Notasi serta singkatan ditulis lengkap saat pertama kali muncul (nama besaran, simbol, dan satuannya bila ada), kemudian dipakai secara konsisten sampai akhir bab; lambang yang sama tidak dibiarkan bergeser arti antar subbab.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Kaidah hitung yang mengatur retrofit — penggantian impeller, re-rating, upgrade anti-surge diringkas oleh pakem kelompok berikut: surge pada kompresor: aliran balik berkala yang merusak. Subbab ini menurunkan kaidah itu dari definisi, lalu memakainya dalam prosedur baku berikut.</p>
-  <ul>
-    <li>Berangkat dari definisi retrofit — penggantian impeller, re-rating, upgrade anti-surge pada label sebelumnya, tuliskan hubungan yang menghubungkan besaran diketahui dengan yang ditanyakan.</li>
-    <li>Susun data ke bentuk yang diminta kaidah (samakan satuan, rapikan tanda, kelompokkan suku sejenis bila ada).</li>
-    <li>Jalankan prosedur baris demi baris; di setiap pergantian baris, sebutkan kaidah yang dipakai agar pengerjaan dapat diaudit.</li>
-    <li>Nilai hasil dengan dua cara: taksiran kewajaran dan pengerjaan balik dari jawaban menuju data awal.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Contoh terpandu pada subbab ini menuntaskan satu kasus retrofit — penggantian impeller dari awal sampai akhir: rumusan soal, penerapan pakem persamaan Euler turbomachine dari segitiga kecepatan pada retrofit — penggantian impeller, re-rating, upgrade anti-surge, sampai penafsiran hasil — setiap baris hitungan diberi keterangan kaidah yang sedang dipakai.</p>
-  <ul>
-    <li>Kerjakan soal dengan pola contoh tetapi data retrofit — penggantian impeller yang baru; kunci hanya memuat hasil akhir, jadi langkah harus ditulis lengkap.</li>
-    <li>Buat satu soal setara tentang retrofit — penggantian impeller, re-rating, upgrade anti-surge dari konteks bab ini, tukarkan dengan pembaca lain, dan nilai pengerjaannya memakai daftar periksa subbab ini.</li>
-    <li>Tutup subbab dengan satu soal campuran yang memadukan subbab ini dengan subbab sebelumnya dalam bab yang sama.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Ruang lingkup subbab ini ialah pokok judulnya di dalam studi kasus: retrofit — penggantian impeller, re-rating, upgrade anti-surge pada sistem nyata. Ruang subbab berikutnya ("Penerapan retrofit — penggantian impeller, re-rating, upgrade anti-surge pada kasus nyata") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Sebagai subbab pembuka, retrofit — penggantian impeller, re-rating, upgrade anti-surge meletakkan bekal bagi seluruh rangkaian studi kasus: retrofit — penggantian impeller, re-rating, upgrade anti-surge pada sistem nyata. Ke depan, hasilnya diteruskan ke "Penerapan retrofit — penggantian impeller, re-rating, upgrade anti-surge pada kasus nyata", yang memakai pokok ini sebagai langkah awal pengerjaannya. Kedudukan subbab ini pada cabang Konversi Energi dan Termofluida ditopang oleh pakem kurva kinerja pompa: head, efisiensi, daya terhadap debit; dari simpul itulah jalur belajar diteruskan ke pokok lain yang memakai hasil retrofit — penggantian impeller, re-rating, upgrade anti-surge sebagai bahan mentahnya.</p>
-
-  <h4>Kesalahan umum</h4>
-  <p>Notasi pada retrofit — penggantian impeller, re-rating, upgrade anti-surge rawan disalahbaca ketika lambang yang sama dipakai untuk dua makna berbeda saat konteksnya bergeser di dalam studi kasus: retrofit — penggantian impeller, re-rating, upgrade anti-surge pada sistem nyata. Subbab ini menegaskan kembali arti tiap lambang saat pertama muncul, menekankan pakem surge pada kompresor: aliran balik berkala yang merusak, dan menutup dengan daftar kekeliruan tulis yang wajib dihindari pembaca.</p>
-
+  <h4>Tujuan</h4><p>Menghitung perubahan aliran, head, dan daya poros saat diameter luar impeller dibubut lebih kecil.</p>
+  <h4>Poin bahasan</h4><p>Pemakaian hubungan proporsional D_2/D_1 untuk memangkas kelebihan head tanpa harus mengganti casing atau motor.</p>
+  <h4>Definisi &amp; notasi</h4><p>Q_2/Q_1 = D_2/D_1; H_2/H_1 = (D_2/D_1)^2; P_2/P_1 = (D_2/D_1)^3; rujukan Karassik et al. (2008).</p>
+  <h4>Rumus &amp; prosedur</h4><p>Langkah 1) tentukan head baru yang diinginkan dibanding head eksisting, 2) hitung rasio pemangkasan diameter yang diperlukan, 3) periksa batas maksimum trimming pabrikan (lazimnya 80%–85% diameter penuh).</p>
+  <h4>Contoh &amp; latihan</h4><p>Contoh: memangkas diameter impeller ke 90% (D_2/D_1 = 0,90) menurunkan aliran relatif menjadi 0,90, head menjadi 0,81 (turun 19%), dan daya poros menjadi 0,729 (hemat 27,1%). Latihan: sebutkan konsekuensi efisiensi bila impeller dipangkas terlalu ekstrem di bawah batas pabrikan.</p>
+  <h4>Batas Cakupan</h4><p>Tidak membahas teknik bubut CNC maupun keseimbangan dinamis (balancing ISO 1940) secara mendetail.</p>
+  <h4>Keterkaitan</h4><p>Mengaplikasikan hukum afinitas pada studi kasus penghematan energi pompa (Bab 12).</p>
+  <h4>Kesalahan umum</h4><p>Menganggap hukum afinitas trimming berlaku akurat sempurna bahkan saat diameter dipotong hingga 60%.</p>
   </details>
-
   <details>
-  <summary><h3>B. Penerapan retrofit — penggantian impeller, re-rating, upgrade anti-surge pada kasus nyata</h3></summary>
-
+  <summary><h3>B. Batas Teknis Pemangkasan Impeller dan Efisiensi</h3></summary>
+  <p><strong>Catatan:</strong> Fokus subbab ini adalah memahami mengapa celah antara ujung impeller dan lidah volute membesar saat diameter dikecilkan.</p>
   <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan retrofit — penggantian impeller, re-rating, upgrade anti-surge secara tepat dalam rangkaian studi kasus: retrofit — penggantian impeller, re-rating, upgrade anti-surge pada sistem nyata. Tujuan ini terukur dari langkah tertulis yang lengkap pada soal setara mengenai retrofit — penggantian impeller — bukan dari jawaban akhir yang ditebak tanpa alasan.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok penerapan retrofit — penggantian impeller dalam studi kasus: retrofit — penggantian impeller, re-rating, upgrade anti-surge pada sistem nyata</li>
-    <li>Pokok re-rating pada subbab ini</li>
-    <li>Pokok upgrade anti-surge pada kasus nyata pada subbab ini</li>
-    <li>Kerangka: titik kerja pompa adalah perpotongan kurva pompa dan sistem; kerangka kerja terkait: kurva kinerja pompa: head, efisiensi, daya terhadap debit</li>
-    <li>Fokus bahasan: cara memeriksa kebenaran hasil pada pokok ini</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Pengertian pokok yang dikunci di subbab ini ialah retrofit — penggantian impeller, re-rating, upgrade anti-surge, dibaca persis dalam pakem kelompok Turbin, Pompa, dan Kompresor: titik kerja pompa adalah perpotongan kurva pompa dan sistem. Istilah penyusunnya — retrofit — penggantian impeller; re-rating; upgrade anti-surge — didefinisikan satu per satu sebelum dipakai, dan istilah yang mirip tetapi berlainan makna ditegaskan batasnya terhadap pokok tetangga di dalam studi kasus: retrofit — penggantian impeller, re-rating, upgrade anti-surge pada sistem nyata. Notasi serta singkatan ditulis lengkap saat pertama kali muncul (nama besaran, simbol, dan satuannya bila ada), kemudian dipakai secara konsisten sampai akhir bab; lambang yang sama tidak dibiarkan bergeser arti antar subbab.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Rumus tumpuan subbab ini adalah pakem kelompok berikut: persamaan Euler turbomachine dari segitiga kecepatan. Hubungan itu dipakai hanya setelah syarat pada data terpenuhi, bukan dihafal lepas dari konteks retrofit — penggantian impeller, re-rating, upgrade anti-surge.</p>
-  <ul>
-    <li>Catat besaran yang diketahui dan yang ditanyakan pada retrofit — penggantian impeller, re-rating, upgrade anti-surge, lengkap dengan satuan dan tandanya.</li>
-    <li>Tentukan kaidah dari pakem di atas yang syaratnya cocok dengan data; bila syaratnya tidak terpenuhi, kembali ke definisi pada label sebelumnya.</li>
-    <li>Ganti nilai ke dalam rumus selangkah demi selangkah — satu baris untuk satu operasi — supaya titik kekeliruan mudah dilacak.</li>
-    <li>Periksa hasil dengan taksiran kasar dan dengan memasukkannya kembali ke hubungan awal; hasil baru diterima bila kedua pemeriksaan itu lolos.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Contoh yang dikerjakan sampai tuntas memakai sebuah soal terstruktur tentang studi kasus: retrofit — penggantian impeller, re-rating, upgrade anti-surge pada sistem nyata yang memuat retrofit — penggantian impeller: diketahui dan ditanyakan ditulis lebih dulu, pakem NPSHa harus melebihi NPSHr agar tidak kavitasi diterapkan pada retrofit — penggantian impeller, re-rating, upgrade anti-surge baris demi baris disertai alasan tiap langkah, dan hasil akhirnya ditafsirkan kembali ke bunyi soal — tidak berhenti pada angka.</p>
-  <ul>
-    <li>Soal tiruan: kerjakan kembali contoh dengan data pada retrofit — penggantian impeller diganti; selesaikan sebelum membuka pembahasan.</li>
-    <li>Soal ubahan: tukar besaran yang ditanyakan pada retrofit — penggantian impeller, re-rating, upgrade anti-surge, lalu tunjukkan langkah mana yang berubah karenanya.</li>
-    <li>Soal penalaran: periksa pengerjaan teman yang disediakan di subbab ini, temukan baris pertamanya yang keliru, dan perbaiki dengan alasan tertulis.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Subbab ini hanya membahas pokok pada judulnya dalam studi kasus: retrofit — penggantian impeller, re-rating, upgrade anti-surge pada sistem nyata. Ruang subbab sebelumnya ("Mekanisme retrofit — penggantian impeller, re-rating, upgrade anti-surge langkah demi langkah") dan subbab berikutnya ("Batas keabsahan dan kegagalan model retrofit — penggantian impeller, re-rating, upgrade anti-surge") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Mekanisme retrofit — penggantian impeller, re-rating, upgrade anti-surge langkah demi langkah" sebagai bekal masuk; tanpa bekal itu, retrofit — penggantian impeller, re-rating, upgrade anti-surge kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Batas keabsahan dan kegagalan model retrofit — penggantian impeller, re-rating, upgrade anti-surge", yang memakai pokok ini sebagai langkah awal pengerjaannya. Pada peta cabang Konversi Energi dan Termofluida, pokok ini bertumpu pada pakem kurva kinerja pompa: head, efisiensi, daya terhadap debit dan menjadi prasyarat membaca pakem lain dalam bab yang sama.</p>
-
-  <h4>Kesalahan umum</h4>
-  <p>Kekeliruan yang paling sering muncul pada retrofit — penggantian impeller, re-rating, upgrade anti-surge ialah melompat ke hitungan sebelum memeriksa syarat kaidah yang dipakai (persamaan Euler turbomachine dari segitiga kecepatan); hasilnya tampak rapi padahal tidak berlaku. Subbab ini menandai titik periksa syarat itu secara eksplisit dan menampilkan satu pengerjaan keliru yang lalu diperbaiki baris demi baris.</p>
-
+  <h4>Tujuan</h4><p>Memahami mengapa celah antara ujung impeller dan lidah volute membesar saat diameter dikecilkan.</p>
+  <h4>Poin bahasan</h4><p>Fenomena kenaikan kerugian resirkulasi internal, penurunan efisiensi pompa 1–4 poin, serta perlunya koreksi kurva empiris.</p>
+  <h4>Definisi &amp; notasi</h4><p>Δη_trim akibat kenaikan celah volute; rujukan Gülich (2020).</p>
+  <h4>Rumus &amp; prosedur</h4><p>Langkah 1) konsultasikan kurva trim resmi pabrikan, 2) perhatikan penurunan efisiensi dan pergeseran BEP, 3) pastikan motor tetap berada di luar zona beban berlebih saat katup dibuka penuh.</p>
+  <h4>Contoh &amp; latihan</h4><p>Contoh: pompa dengan head berlebih tinggi yang sebelumnya dicekik katup kontrol tetap jauh lebih hemat setelah trimming meskipun efisiensi hidrolik pompa turun sedikit 2 poin, karena daya hilang di katup lenyap seluruhnya. Latihan: jelaskan mengapa impeller jenis aliran aksial tidak cocok di-trim seperti impeller radial.</p>
+  <h4>Batas Cakupan</h4><p>Tidak membahas pemodelan CFD kerugian celah ujung sudu (tip clearance).</p>
+  <h4>Keterkaitan</h4><p>Memberi peringatan batas realistis atas perhitungan ideal subbab 5A.</p>
+  <h4>Kesalahan umum</h4><p>Melakukan pemangkasan impeller pompa tanpa menghitung ulang kurva sistem dengan katup terbuka penuh.</p>
   </details>
-
   <details>
-  <summary><h3>C. Batas keabsahan dan kegagalan model retrofit — penggantian impeller, re-rating, upgrade anti-surge</h3></summary>
-
+  <summary><h3>C. Penggantian Impeller ke Desain Geometri Baru (Rerating Impeller)</h3></summary>
+  <p><strong>Catatan:</strong> Fokus subbab ini adalah menjelaskan kapan lebih baik membeli impeller baru berprofil berbeda daripada membubut impeller lama.</p>
   <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan retrofit — penggantian impeller, re-rating, upgrade anti-surge secara tepat dalam rangkaian studi kasus: retrofit — penggantian impeller, re-rating, upgrade anti-surge pada sistem nyata. Pembaca dinyatakan tuntas bila sanggup memeriksa kewajaran hasil retrofit — penggantian impeller dan menunjukkan letak kekeliruan pada pengerjaan yang sengaja dibuat menyimpang.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok batas keabsahan dalam studi kasus: retrofit — penggantian impeller, re-rating, upgrade anti-surge pada sistem nyata</li>
-    <li>Pokok kegagalan model retrofit — penggantian impeller pada subbab ini</li>
-    <li>Pokok re-rating pada subbab ini</li>
-    <li>Kerangka: persamaan Euler turbomachine dari segitiga kecepatan; dimensi hitung terkait: surge pada kompresor: aliran balik berkala yang merusak</li>
-    <li>Fokus bahasan: kesalahan tafsir yang paling sering muncul pada pokok ini</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Pengertian pokok yang dikunci di subbab ini ialah retrofit — penggantian impeller, re-rating, upgrade anti-surge, dibaca persis dalam pakem kelompok Turbin, Pompa, dan Kompresor: titik kerja pompa adalah perpotongan kurva pompa dan sistem. Unsur istilah yang menyusunnya (retrofit — penggantian impeller; re-rating; upgrade anti-surge) diurai lebih dulu, sebab kekeliruan pada studi kasus: retrofit — penggantian impeller, re-rating, upgrade anti-surge pada sistem nyata umumnya berawal dari istilah yang tertukar. Setiap lambang diperkenalkan bersama nama besaran dan satuannya, lalu dipertahankan maknanya sampai bab berakhir.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Rumus tumpuan subbab ini adalah pakem kelompok berikut: surge pada kompresor: aliran balik berkala yang merusak. Hubungan itu dipakai hanya setelah syarat pada data terpenuhi, bukan dihafal lepas dari konteks retrofit — penggantian impeller, re-rating, upgrade anti-surge.</p>
-  <ul>
-    <li>Catat besaran yang diketahui dan yang ditanyakan pada retrofit — penggantian impeller, re-rating, upgrade anti-surge, lengkap dengan satuan dan tandanya.</li>
-    <li>Tentukan kaidah dari pakem di atas yang syaratnya cocok dengan data; bila syaratnya tidak terpenuhi, kembali ke definisi pada label sebelumnya.</li>
-    <li>Ganti nilai ke dalam rumus selangkah demi selangkah — satu baris untuk satu operasi — supaya titik kekeliruan mudah dilacak.</li>
-    <li>Periksa hasil dengan taksiran kasar dan dengan memasukkannya kembali ke hubungan awal; hasil baru diterima bila kedua pemeriksaan itu lolos.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Contoh yang dikerjakan sampai tuntas memakai sebuah soal terstruktur tentang studi kasus: retrofit — penggantian impeller, re-rating, upgrade anti-surge pada sistem nyata yang memuat retrofit — penggantian impeller: diketahui dan ditanyakan ditulis lebih dulu, pakem hukum afinitas: Q sebanding N, H sebanding N kuadrat, P sebanding N pangkat tiga diterapkan pada retrofit — penggantian impeller, re-rating, upgrade anti-surge baris demi baris disertai alasan tiap langkah, dan hasil akhirnya ditafsirkan kembali ke bunyi soal — tidak berhenti pada angka.</p>
-  <ul>
-    <li>Soal tiruan: kerjakan kembali contoh dengan data pada retrofit — penggantian impeller diganti; selesaikan sebelum membuka pembahasan.</li>
-    <li>Soal ubahan: tukar besaran yang ditanyakan pada retrofit — penggantian impeller, re-rating, upgrade anti-surge, lalu tunjukkan langkah mana yang berubah karenanya.</li>
-    <li>Soal penalaran: periksa pengerjaan teman yang disediakan di subbab ini, temukan baris pertamanya yang keliru, dan perbaiki dengan alasan tertulis.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Subbab ini hanya membahas pokok pada judulnya dalam studi kasus: retrofit — penggantian impeller, re-rating, upgrade anti-surge pada sistem nyata. Ruang subbab sebelumnya ("Penerapan retrofit — penggantian impeller, re-rating, upgrade anti-surge pada kasus nyata") dan subbab berikutnya ("Salah tafsir yang lazim mengenai retrofit — penggantian impeller, re-rating, upgrade anti-surge") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Penerapan retrofit — penggantian impeller, re-rating, upgrade anti-surge pada kasus nyata" sebagai bekal masuk; tanpa bekal itu, retrofit — penggantian impeller, re-rating, upgrade anti-surge kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Salah tafsir yang lazim mengenai retrofit — penggantian impeller, re-rating, upgrade anti-surge", yang memakai pokok ini sebagai langkah awal pengerjaannya. Pada peta cabang Konversi Energi dan Termofluida, pokok ini bertumpu pada pakem NPSHa harus melebihi NPSHr agar tidak kavitasi dan menjadi prasyarat membaca pakem lain dalam bab yang sama.</p>
-
+  <h4>Tujuan</h4><p>Menjelaskan kapan lebih baik membeli impeller baru berprofil berbeda daripada membubut impeller lama.</p>
+  <h4>Poin bahasan</h4><p>Opsi impeller aliran rendah (low-flow impeller), perbaikan sudut masuk untuk menekan NPSH_R, atau peningkatan material tahan erosi.</p>
+  <h4>Definisi &amp; notasi</h4><p>Perbandingan biaya impeller baru vs penggantian pompa utuh; rujukan Karassik et al. (2008).</p>
+  <h4>Rumus &amp; prosedur</h4><p>Langkah 1) cek ketersediaan ruang di dalam casing lama, 2) bandingkan biaya impeller baru + seal terhadap penggantian total unit, 3) verifikasi kecocokan poros dan bantalan terhadap gaya aksial baru.</p>
+  <h4>Contoh &amp; latihan</h4><p>Contoh: jika sebuah pabrik menurunkan kapasitas produksinya sebesar 30% permanen, memasang impeller baru berkapasitas kecil di dalam casing lama mengembalikan titik kerja mendekati BEP tanpa membongkar pondasi pipa. Latihan: sebutkan syarat kekuatan poros saat memasang impeller berdiameter lebih besar.</p>
+  <h4>Batas Cakupan</h4><p>Tidak membahas perancangan sudut sudu 3D baru pada perangkat lunak CAD.</p>
+  <h4>Keterkaitan</h4><p>Menghubungkan trimming (5A) dengan revamping casing penuh (Bab 6).</p>
+  <h4>Kesalahan umum</h4><p>Memasang impeller baru berdaya lebih tinggi tanpa memeriksa kemampuan torsi poros dan kapasitas arus motor.</p>
   </details>
-
   <details>
-  <summary><h3>D. Salah tafsir yang lazim mengenai retrofit — penggantian impeller, re-rating, upgrade anti-surge</h3></summary>
-
+  <summary><h3>D. Evaluasi Gaya Aksial, Radial, dan Kebutuhan NPSH Pasca-Retrofit</h3></summary>
+  <p><strong>Catatan:</strong> Fokus subbab ini adalah memeriksa dampak perubahan geometri impeller terhadap umur bantalan dan risiko kavitasi.</p>
   <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan retrofit — penggantian impeller, re-rating, upgrade anti-surge secara tepat dalam rangkaian studi kasus: retrofit — penggantian impeller, re-rating, upgrade anti-surge pada sistem nyata. Tujuan ini terukur dari langkah tertulis yang lengkap pada soal setara mengenai retrofit — penggantian impeller — bukan dari jawaban akhir yang ditebak tanpa alasan.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok salah tafsir yang lazim mengenai retrofit — penggantian impeller dalam studi kasus: retrofit — penggantian impeller, re-rating, upgrade anti-surge pada sistem nyata</li>
-    <li>Pokok re-rating pada subbab ini</li>
-    <li>Pokok upgrade anti-surge pada subbab ini</li>
-    <li>Kerangka: hukum afinitas: Q sebanding N, H sebanding N kuadrat, P sebanding N pangkat tiga; dimensi hitung terkait: NPSHa harus melebihi NPSHr agar tidak kavitasi</li>
-    <li>Fokus bahasan: besaran penentu hasil pada pokok ini</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Subbab ini membuka dengan menegaskan arti retrofit — penggantian impeller, re-rating, upgrade anti-surge sebagaimana dirumuskan pakem kelompok Turbin, Pompa, dan Kompresor: titik kerja pompa adalah perpotongan kurva pompa dan sistem. Unsur istilah yang menyusunnya (retrofit — penggantian impeller; re-rating; upgrade anti-surge) diurai lebih dulu, sebab kekeliruan pada studi kasus: retrofit — penggantian impeller, re-rating, upgrade anti-surge pada sistem nyata umumnya berawal dari istilah yang tertukar. Setiap lambang diperkenalkan bersama nama besaran dan satuannya, lalu dipertahankan maknanya sampai bab berakhir.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Kaidah hitung yang mengatur retrofit — penggantian impeller, re-rating, upgrade anti-surge diringkas oleh pakem kelompok berikut: surge pada kompresor: aliran balik berkala yang merusak. Subbab ini menurunkan kaidah itu dari definisi, lalu memakainya dalam prosedur baku berikut.</p>
-  <ul>
-    <li>Berangkat dari definisi retrofit — penggantian impeller, re-rating, upgrade anti-surge pada label sebelumnya, tuliskan hubungan yang menghubungkan besaran diketahui dengan yang ditanyakan.</li>
-    <li>Susun data ke bentuk yang diminta kaidah (samakan satuan, rapikan tanda, kelompokkan suku sejenis bila ada).</li>
-    <li>Jalankan prosedur baris demi baris; di setiap pergantian baris, sebutkan kaidah yang dipakai agar pengerjaan dapat diaudit.</li>
-    <li>Nilai hasil dengan dua cara: taksiran kewajaran dan pengerjaan balik dari jawaban menuju data awal.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Contoh terpandu pada subbab ini menuntaskan satu kasus retrofit — penggantian impeller dari awal sampai akhir: rumusan soal, penerapan pakem kecepatan spesifik memilih jenis mesin untuk duty tertentu pada retrofit — penggantian impeller, re-rating, upgrade anti-surge, sampai penafsiran hasil — setiap baris hitungan diberi keterangan kaidah yang sedang dipakai.</p>
-  <ul>
-    <li>Kerjakan soal dengan pola contoh tetapi data retrofit — penggantian impeller yang baru; kunci hanya memuat hasil akhir, jadi langkah harus ditulis lengkap.</li>
-    <li>Buat satu soal setara tentang retrofit — penggantian impeller, re-rating, upgrade anti-surge dari konteks bab ini, tukarkan dengan pembaca lain, dan nilai pengerjaannya memakai daftar periksa subbab ini.</li>
-    <li>Tutup subbab dengan satu soal campuran yang memadukan subbab ini dengan subbab sebelumnya dalam bab yang sama.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Subbab ini hanya membahas pokok pada judulnya dalam studi kasus: retrofit — penggantian impeller, re-rating, upgrade anti-surge pada sistem nyata. Ruang subbab sebelumnya ("Batas keabsahan dan kegagalan model retrofit — penggantian impeller, re-rating, upgrade anti-surge") dan subbab berikutnya ("Sejarah singkat pemahaman tentang retrofit — penggantian impeller, re-rating, upgrade anti-surge") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Batas keabsahan dan kegagalan model retrofit — penggantian impeller, re-rating, upgrade anti-surge" sebagai bekal masuk; tanpa bekal itu, retrofit — penggantian impeller, re-rating, upgrade anti-surge kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Sejarah singkat pemahaman tentang retrofit — penggantian impeller, re-rating, upgrade anti-surge", yang memakai pokok ini sebagai langkah awal pengerjaannya. Kedudukan subbab ini pada cabang Konversi Energi dan Termofluida ditopang oleh pakem NPSHa harus melebihi NPSHr agar tidak kavitasi; dari simpul itulah jalur belajar diteruskan ke pokok lain yang memakai hasil retrofit — penggantian impeller, re-rating, upgrade anti-surge sebagai bahan mentahnya.</p>
-
-  <h4>Kesalahan umum</h4>
-  <p>Notasi pada retrofit — penggantian impeller, re-rating, upgrade anti-surge rawan disalahbaca ketika lambang yang sama dipakai untuk dua makna berbeda saat konteksnya bergeser di dalam studi kasus: retrofit — penggantian impeller, re-rating, upgrade anti-surge pada sistem nyata. Subbab ini menegaskan kembali arti tiap lambang saat pertama muncul, menekankan pakem surge pada kompresor: aliran balik berkala yang merusak, dan menutup dengan daftar kekeliruan tulis yang wajib dihindari pembaca.</p>
-
+  <h4>Tujuan</h4><p>Memeriksa dampak perubahan geometri impeller terhadap umur bantalan dan risiko kavitasi.</p>
+  <h4>Poin bahasan</h4><p>Pergeseran distribusi tekanan di depan dan belakang shroud impeller serta pergeseran kurva NPSH_R saat aliran meningkat.</p>
+  <h4>Definisi &amp; notasi</h4><p>F_aksial dan NPSH_R = f(Q, D); rujukan Gülich (2020).</p>
+  <h4>Rumus &amp; prosedur</h4><p>Langkah 1) periksa kurva NPSH_R untuk impeller baru pada titik Q_max, 2) verifikasi kapasitas beban bantalan dorong (thrust bearing), 3) pastikan lubang penyeimbang (balance holes) tidak tersumbat.</p>
+  <h4>Contoh &amp; latihan</h4><p>Contoh: memotong diameter impeller terkadang dapat sedikit menaikkan NPSH_R pada titik aliran tertentu sehingga margin NPSH wajib dicek ulang sebelum pompa dioperasikan kembali. Latihan: jelaskan fungsi cincin aus (wear ring) dan lubang penyeimbang pada impeler tertutup.</p>
+  <h4>Batas Cakupan</h4><p>Tidak membahas analisis elemen hingga (FEA) tegangan poros.</p>
+  <h4>Keterkaitan</h4><p>Menjamin keselamatan mekanis setelah modifikasi hidrolik (5A–5C).</p>
+  <h4>Kesalahan umum</h4><p>Mengubah ukuran impeller berulang kali tanpa memeriksa kenaikan beban bantalan dorong.</p>
   </details>
-
   <details>
-  <summary><h3>E. Sejarah singkat pemahaman tentang retrofit — penggantian impeller, re-rating, upgrade anti-surge</h3></summary>
-
+  <summary><h3>E. Studi Mini: Mengganti Throttling Katup dengan Trimming Impeller</h3></summary>
+  <p><strong>Catatan:</strong> Fokus subbab ini adalah membandingkan secara langsung konsumsi daya tahunan pompa tercekik katup vs pompa hasil trimming.</p>
   <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan retrofit — penggantian impeller, re-rating, upgrade anti-surge secara tepat dalam rangkaian studi kasus: retrofit — penggantian impeller, re-rating, upgrade anti-surge pada sistem nyata. Pembaca dinyatakan tuntas bila sanggup memeriksa kewajaran hasil retrofit — penggantian impeller dan menunjukkan letak kekeliruan pada pengerjaan yang sengaja dibuat menyimpang.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok sejarah singkat pemahaman tentang retrofit — penggantian impeller dalam studi kasus: retrofit — penggantian impeller, re-rating, upgrade anti-surge pada sistem nyata</li>
-    <li>Pokok re-rating pada subbab ini</li>
-    <li>Pokok upgrade anti-surge pada subbab ini</li>
-    <li>Kerangka: hukum afinitas: Q sebanding N, H sebanding N kuadrat, P sebanding N pangkat tiga; kerangka kerja terkait: persamaan Euler turbomachine dari segitiga kecepatan</li>
-    <li>Fokus bahasan: butir yang diteruskan dari pokok ini ke subbab berikutnya</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Subbab ini membuka dengan menegaskan arti retrofit — penggantian impeller, re-rating, upgrade anti-surge sebagaimana dirumuskan pakem kelompok Turbin, Pompa, dan Kompresor: titik kerja pompa adalah perpotongan kurva pompa dan sistem. Istilah penyusunnya — retrofit — penggantian impeller; re-rating; upgrade anti-surge — didefinisikan satu per satu sebelum dipakai, dan istilah yang mirip tetapi berlainan makna ditegaskan batasnya terhadap pokok tetangga di dalam studi kasus: retrofit — penggantian impeller, re-rating, upgrade anti-surge pada sistem nyata. Notasi serta singkatan ditulis lengkap saat pertama kali muncul (nama besaran, simbol, dan satuannya bila ada), kemudian dipakai secara konsisten sampai akhir bab; lambang yang sama tidak dibiarkan bergeser arti antar subbab.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Kaidah hitung yang mengatur retrofit — penggantian impeller, re-rating, upgrade anti-surge diringkas oleh pakem kelompok berikut: NPSHa harus melebihi NPSHr agar tidak kavitasi. Subbab ini menurunkan kaidah itu dari definisi, lalu memakainya dalam prosedur baku berikut.</p>
-  <ul>
-    <li>Berangkat dari definisi retrofit — penggantian impeller, re-rating, upgrade anti-surge pada label sebelumnya, tuliskan hubungan yang menghubungkan besaran diketahui dengan yang ditanyakan.</li>
-    <li>Susun data ke bentuk yang diminta kaidah (samakan satuan, rapikan tanda, kelompokkan suku sejenis bila ada).</li>
-    <li>Jalankan prosedur baris demi baris; di setiap pergantian baris, sebutkan kaidah yang dipakai agar pengerjaan dapat diaudit.</li>
-    <li>Nilai hasil dengan dua cara: taksiran kewajaran dan pengerjaan balik dari jawaban menuju data awal.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Contoh terpandu pada subbab ini menuntaskan satu kasus retrofit — penggantian impeller dari awal sampai akhir: rumusan soal, penerapan pakem kecepatan spesifik memilih jenis mesin untuk duty tertentu pada retrofit — penggantian impeller, re-rating, upgrade anti-surge, sampai penafsiran hasil — setiap baris hitungan diberi keterangan kaidah yang sedang dipakai.</p>
-  <ul>
-    <li>Kerjakan soal dengan pola contoh tetapi data retrofit — penggantian impeller yang baru; kunci hanya memuat hasil akhir, jadi langkah harus ditulis lengkap.</li>
-    <li>Buat satu soal setara tentang retrofit — penggantian impeller, re-rating, upgrade anti-surge dari konteks bab ini, tukarkan dengan pembaca lain, dan nilai pengerjaannya memakai daftar periksa subbab ini.</li>
-    <li>Tutup subbab dengan satu soal campuran yang memadukan subbab ini dengan subbab sebelumnya dalam bab yang sama.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Subbab ini hanya membahas pokok pada judulnya dalam studi kasus: retrofit — penggantian impeller, re-rating, upgrade anti-surge pada sistem nyata. Ruang subbab sebelumnya ("Salah tafsir yang lazim mengenai retrofit — penggantian impeller, re-rating, upgrade anti-surge") dan subbab berikutnya ("Teknik pengukuran yang terkait dengan retrofit — penggantian impeller, re-rating, upgrade anti-surge") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Salah tafsir yang lazim mengenai retrofit — penggantian impeller, re-rating, upgrade anti-surge" sebagai bekal masuk; tanpa bekal itu, retrofit — penggantian impeller, re-rating, upgrade anti-surge kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Teknik pengukuran yang terkait dengan retrofit — penggantian impeller, re-rating, upgrade anti-surge", yang memakai pokok ini sebagai langkah awal pengerjaannya. Kedudukan subbab ini pada cabang Konversi Energi dan Termofluida ditopang oleh pakem persamaan Euler turbomachine dari segitiga kecepatan; dari simpul itulah jalur belajar diteruskan ke pokok lain yang memakai hasil retrofit — penggantian impeller, re-rating, upgrade anti-surge sebagai bahan mentahnya.</p>
-
+  <h4>Tujuan</h4><p>Membandingkan secara langsung konsumsi daya tahunan pompa tercekik katup vs pompa hasil trimming.</p>
+  <h4>Poin bahasan</h4><p>Contoh sistem dengan beban head tetap berlebih 19%: membandingkan rugi gesek katup kontrol terhadap penghematan daya 27,1% dari trimming 90%.</p>
+  <h4>Definisi &amp; notasi</h4><p>ΔP_hemat = P_awal × (1 − 0,90^3); rujukan Karassik et al. (2008).</p>
+  <h4>Rumus &amp; prosedur</h4><p>Langkah 1) ukur beda tekanan melintasi katup kontrol (ΔP_valve), 2) pastikan kebutuhan margin kendali minimum katup, 3) hitung penghematan kW bila kelebihan head dibuang lewat trimming.</p>
+  <h4>Contoh &amp; latihan</h4><p>Contoh: pada pompa 100 kW yang membuang 19% head di katup kontrol, trimming impeller ke 90% berpotensi menurunkan daya menjadi sekitar 72,9 kW (hemat 27,1 kW atau 162.600 kWh/tahun pada 6.000 jam). Latihan: sebutkan satu alasan mengapa pabrik dengan aliran sangat fluktuatif lebih memilih VFD daripada trimming permanen.</p>
+  <h4>Batas Cakupan</h4><p>Tidak membahas dinamika stabilitas kendali PID katup kontrol.</p>
+  <h4>Keterkaitan</h4><p>Menutup bab retrofit impeller dan mengantar ke re-rating &amp; anti-surge (Bab 6).</p>
+  <h4>Kesalahan umum</h4><p>Melakukan trimming permanen pada pompa yang sesekali masih harus memenuhi puncak head darurat.</p>
   </details>
-
-  <details>
-  <summary><h3>F. Teknik pengukuran yang terkait dengan retrofit — penggantian impeller, re-rating, upgrade anti-surge</h3></summary>
-
-  <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan retrofit — penggantian impeller, re-rating, upgrade anti-surge secara tepat dalam rangkaian studi kasus: retrofit — penggantian impeller, re-rating, upgrade anti-surge pada sistem nyata. Pada akhir subbab, pembaca sanggup membedakan retrofit — penggantian impeller dari re-rating dan memilih pendekatan yang tepat untuk masing-masing di dalam studi kasus: retrofit — penggantian impeller, re-rating, upgrade anti-surge pada sistem nyata.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok teknik pengukuran yang terkait dengan retrofit — penggantian impeller dalam studi kasus: retrofit — penggantian impeller, re-rating, upgrade anti-surge pada sistem nyata</li>
-    <li>Pokok re-rating pada subbab ini</li>
-    <li>Pokok upgrade anti-surge pada subbab ini</li>
-    <li>Kerangka: hukum afinitas: Q sebanding N, H sebanding N kuadrat, P sebanding N pangkat tiga; kerangka kerja terkait: surge pada kompresor: aliran balik berkala yang merusak</li>
-    <li>Fokus bahasan: penerapannya pada contoh dalam bab yang sama</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Definisi kerja yang dipakai sejak subbab ini: retrofit — penggantian impeller, re-rating, upgrade anti-surge dipahami mengikuti pakem kelompok Turbin, Pompa, dan Kompresor — titik kerja pompa adalah perpotongan kurva pompa dan sistem. Unsur istilah yang menyusunnya (retrofit — penggantian impeller; re-rating; upgrade anti-surge) diurai lebih dulu, sebab kekeliruan pada studi kasus: retrofit — penggantian impeller, re-rating, upgrade anti-surge pada sistem nyata umumnya berawal dari istilah yang tertukar. Setiap lambang diperkenalkan bersama nama besaran dan satuannya, lalu dipertahankan maknanya sampai bab berakhir.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Prosedur pada retrofit — penggantian impeller, re-rating, upgrade anti-surge bertumpu pada pakem kelompok ini: kurva kinerja pompa: head, efisiensi, daya terhadap debit. Setiap pemakaiannya ditulis sebagai urutan langkah yang dapat diperiksa ulang oleh pembaca lain.</p>
-  <ul>
-    <li>Tulis ulang soal retrofit — penggantian impeller, re-rating, upgrade anti-surge dengan kalimat sendiri: apa datanya, apa yang dicari.</li>
-    <li>Periksa syarat berlakunya pakem pada data tersebut dan tuliskan alasan pemilihan kaidahnya di tepi pengerjaan.</li>
-    <li>Kerjakan substitusi tahap demi tahap tanpa melompat baris, jaga konsistensi satuan dan tanda pada setiap baris.</li>
-    <li>Tutup dengan uji balik: cocokkan hasil terhadap taksiran awal dan terhadap bunyi pertanyaan semula.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Satu contoh penuh membuka subbab ini: dari situasi studi kasus: retrofit — penggantian impeller, re-rating, upgrade anti-surge pada sistem nyata diambil kasus yang memuat retrofit — penggantian impeller, lalu retrofit — penggantian impeller, re-rating, upgrade anti-surge dikerjakan mengikuti pakem persamaan Euler turbomachine dari segitiga kecepatan sampai diperoleh hasil yang ditafsirkan maknanya dalam situasi tersebut.</p>
-  <ul>
-    <li>Latihan meniru: selesaikan kasus sejajar dengan mengganti data retrofit — penggantian impeller dari contoh, tanpa mengubah urutan langkahnya.</li>
-    <li>Latihan mengubah: susun ulang kasusnya sehingga retrofit — penggantian impeller, re-rating, upgrade anti-surge harus dimulai dari besaran yang berbeda, dan jelaskan penyesuaian langkahnya.</li>
-    <li>Latihan menilai: bandingkan dua pengerjaan yang sama-sama sampai ke jawaban; tentukan mana yang alasannya sah dan tulis dasar penilaiannya.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Ruang lingkup subbab ini ialah pokok judulnya di dalam studi kasus: retrofit — penggantian impeller, re-rating, upgrade anti-surge pada sistem nyata. Ruang subbab sebelumnya ("Sejarah singkat pemahaman tentang retrofit — penggantian impeller, re-rating, upgrade anti-surge") dan subbab berikutnya ("Perbandingan dengan pendekatan lain dalam retrofit — penggantian impeller, re-rating, upgrade anti-surge") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Sejarah singkat pemahaman tentang retrofit — penggantian impeller, re-rating, upgrade anti-surge" sebagai bekal masuk; tanpa bekal itu, retrofit — penggantian impeller, re-rating, upgrade anti-surge kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Perbandingan dengan pendekatan lain dalam retrofit — penggantian impeller, re-rating, upgrade anti-surge", yang memakai pokok ini sebagai langkah awal pengerjaannya. Dalam susunan cabang Konversi Energi dan Termofluida, subbab ini menempati simpul yang menghubungkan studi kasus: retrofit — penggantian impeller, re-rating, upgrade anti-surge pada sistem nyata dengan pakem hukum afinitas: Q sebanding N, H sebanding N kuadrat, P sebanding N pangkat tiga; menguasainya membuat pakem-pakem tetangga dalam bab ini terbaca sebagai satu kesatuan.</p>
-
-  <h4>Kesalahan umum</h4>
-  <p>Pada retrofit — penggantian impeller, re-rating, upgrade anti-surge, kekeliruan khas pembaca adalah tertukar antara retrofit — penggantian impeller dan re-rating, serta lalai menuliskan satuan atau tanda pada hasil antara. Karena itu subbab ini meletakkan dua pengerjaan berdampingan — yang keliru dan yang benar — dan meminta pembaca menemukan baris pertama yang menyimpang sebelum membaca perbaikannya.</p>
-
-  </details>
-
-  <details>
-  <summary><h3>G. Perbandingan dengan pendekatan lain dalam retrofit — penggantian impeller, re-rating, upgrade anti-surge</h3></summary>
-
-  <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan retrofit — penggantian impeller, re-rating, upgrade anti-surge secara tepat dalam rangkaian studi kasus: retrofit — penggantian impeller, re-rating, upgrade anti-surge pada sistem nyata. Pada akhir subbab, pembaca sanggup membedakan retrofit — penggantian impeller dari re-rating dan memilih pendekatan yang tepat untuk masing-masing di dalam studi kasus: retrofit — penggantian impeller, re-rating, upgrade anti-surge pada sistem nyata.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok perbandingan dengan pendekatan lain dalam retrofit — penggantian impeller dalam studi kasus: retrofit — penggantian impeller, re-rating, upgrade anti-surge pada sistem nyata</li>
-    <li>Pokok re-rating pada subbab ini</li>
-    <li>Pokok upgrade anti-surge pada subbab ini</li>
-    <li>Kerangka: titik kerja pompa adalah perpotongan kurva pompa dan sistem; kerangka kerja terkait: kecepatan spesifik memilih jenis mesin untuk duty tertentu</li>
-    <li>Fokus bahasan: kesalahan tafsir yang paling sering muncul pada pokok ini</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Subbab ini membuka dengan menegaskan arti retrofit — penggantian impeller, re-rating, upgrade anti-surge sebagaimana dirumuskan pakem kelompok Turbin, Pompa, dan Kompresor: titik kerja pompa adalah perpotongan kurva pompa dan sistem. Unsur istilah yang menyusunnya (retrofit — penggantian impeller; re-rating; upgrade anti-surge) diurai lebih dulu, sebab kekeliruan pada studi kasus: retrofit — penggantian impeller, re-rating, upgrade anti-surge pada sistem nyata umumnya berawal dari istilah yang tertukar. Setiap lambang diperkenalkan bersama nama besaran dan satuannya, lalu dipertahankan maknanya sampai bab berakhir.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Kaidah hitung yang mengatur retrofit — penggantian impeller, re-rating, upgrade anti-surge diringkas oleh pakem kelompok berikut: kecepatan spesifik memilih jenis mesin untuk duty tertentu. Subbab ini menurunkan kaidah itu dari definisi, lalu memakainya dalam prosedur baku berikut.</p>
-  <ul>
-    <li>Berangkat dari definisi retrofit — penggantian impeller, re-rating, upgrade anti-surge pada label sebelumnya, tuliskan hubungan yang menghubungkan besaran diketahui dengan yang ditanyakan.</li>
-    <li>Susun data ke bentuk yang diminta kaidah (samakan satuan, rapikan tanda, kelompokkan suku sejenis bila ada).</li>
-    <li>Jalankan prosedur baris demi baris; di setiap pergantian baris, sebutkan kaidah yang dipakai agar pengerjaan dapat diaudit.</li>
-    <li>Nilai hasil dengan dua cara: taksiran kewajaran dan pengerjaan balik dari jawaban menuju data awal.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Contoh terpandu pada subbab ini menuntaskan satu kasus retrofit — penggantian impeller dari awal sampai akhir: rumusan soal, penerapan pakem NPSHa harus melebihi NPSHr agar tidak kavitasi pada retrofit — penggantian impeller, re-rating, upgrade anti-surge, sampai penafsiran hasil — setiap baris hitungan diberi keterangan kaidah yang sedang dipakai.</p>
-  <ul>
-    <li>Kerjakan soal dengan pola contoh tetapi data retrofit — penggantian impeller yang baru; kunci hanya memuat hasil akhir, jadi langkah harus ditulis lengkap.</li>
-    <li>Buat satu soal setara tentang retrofit — penggantian impeller, re-rating, upgrade anti-surge dari konteks bab ini, tukarkan dengan pembaca lain, dan nilai pengerjaannya memakai daftar periksa subbab ini.</li>
-    <li>Tutup subbab dengan satu soal campuran yang memadukan subbab ini dengan subbab sebelumnya dalam bab yang sama.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Subbab ini hanya membahas pokok pada judulnya dalam studi kasus: retrofit — penggantian impeller, re-rating, upgrade anti-surge pada sistem nyata. Ruang subbab sebelumnya ("Teknik pengukuran yang terkait dengan retrofit — penggantian impeller, re-rating, upgrade anti-surge") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Teknik pengukuran yang terkait dengan retrofit — penggantian impeller, re-rating, upgrade anti-surge" sebagai bekal masuk; tanpa bekal itu, retrofit — penggantian impeller, re-rating, upgrade anti-surge kehilangan titik berangkatnya. Sebagai subbab penutup bab, pokok ini merangkum bekal studi kasus: retrofit — penggantian impeller, re-rating, upgrade anti-surge pada sistem nyata untuk dipakai pada bab berikutnya, "Sejarah perkembangan pemahaman tentang retrofit — penggantian impeller, re-rating, upgrade anti-surge". Kedudukan subbab ini pada cabang Konversi Energi dan Termofluida ditopang oleh pakem surge pada kompresor: aliran balik berkala yang merusak; dari simpul itulah jalur belajar diteruskan ke pokok lain yang memakai hasil retrofit — penggantian impeller, re-rating, upgrade anti-surge sebagai bahan mentahnya.</p>
-
-  </details>
-
 </details>
 
 <details>
-<summary><h2>Bab 6: Sejarah perkembangan pemahaman tentang retrofit — penggantian impeller, re-rating, upgrade anti-surge</h2></summary>
-
-<p><em>Konteks bab:</em> Di dalam susunan buku, bab ini termasuk kelompok bahasan buku "Memilih dan Mengganti: Studi Kasus Seleksi dan Retrofit" (Bidang Teknik Mesin, cabang Konversi Energi dan Termofluida, kelompok Turbin, Pompa, dan Kompresor). Isi bab bergerak melalui pengertian retrofit — penggantian impeller, re-rating, upgrade anti-surge dan kedudukannya dalam bab ini; Bukti, data, dan contoh pendukung retrofit — penggantian impeller, re-rating, upgrade anti-surge; Penerapan retrofit — penggantian impeller, re-rating, upgrade anti-surge pada kasus nyata; Salah tafsir yang lazim mengenai retrofit — penggantian impeller, re-rating, upgrade anti-surge. Uraian lengkapnya mengikuti Batas Cakupan buku yang tertulis pada awal berkas, dengan sejarah perkembangan pemahaman tentang retrofit — penggantian impeller, re-rating, upgrade anti-surge sebagai benang merah bahasannya.</p>
-
+<summary><h2>Bab 6: Re-rating dan Modifikasi Anti-Surge Kompresor</h2></summary>
+<p><strong>Catatan:</strong> Bab ini membahas evaluasi re-rating kompresor sentrifugal, pergeseran batas surge dan choke, serta modifikasi sistem kendali anti-surge pada perubahan komposisi gas atau tekanan operasi.</p>
   <details>
-  <summary><h3>A. Pengertian retrofit — penggantian impeller, re-rating, upgrade anti-surge dan kedudukannya dalam bab ini</h3></summary>
-
+  <summary><h3>A. Pemicu Re-rating: Perubahan Berat Molekul dan Kondisi Gas</h3></summary>
+  <p><strong>Catatan:</strong> Fokus subbab ini adalah mengidentifikasi kapan perubahan komposisi gas atau tekanan hisap menuntut re-rating bundel rotor kompresor.</p>
   <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan retrofit — penggantian impeller, re-rating, upgrade anti-surge secara tepat dalam rangkaian sejarah perkembangan pemahaman tentang retrofit — penggantian impeller, re-rating, upgrade anti-surge. Pada akhir subbab, pembaca sanggup membedakan retrofit — penggantian impeller dari re-rating dan memilih pendekatan yang tepat untuk masing-masing di dalam sejarah perkembangan pemahaman tentang retrofit — penggantian impeller, re-rating, upgrade anti-surge.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok pengertian retrofit — penggantian impeller dalam sejarah perkembangan pemahaman tentang retrofit — penggantian impeller, re-rating, upgrade anti-surge</li>
-    <li>Pokok re-rating pada subbab ini</li>
-    <li>Pokok upgrade anti-surge pada subbab ini</li>
-    <li>Kerangka: surge pada kompresor: aliran balik berkala yang merusak; dimensi hitung terkait: titik kerja pompa adalah perpotongan kurva pompa dan sistem</li>
-    <li>Fokus bahasan: penerapannya pada contoh dalam bab yang sama</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Definisi kerja yang dipakai sejak subbab ini: retrofit — penggantian impeller, re-rating, upgrade anti-surge dipahami mengikuti pakem kelompok Turbin, Pompa, dan Kompresor — kecepatan spesifik memilih jenis mesin untuk duty tertentu. Istilah penyusunnya — retrofit — penggantian impeller; re-rating; upgrade anti-surge — didefinisikan satu per satu sebelum dipakai, dan istilah yang mirip tetapi berlainan makna ditegaskan batasnya terhadap pokok tetangga di dalam sejarah perkembangan pemahaman tentang retrofit — penggantian impeller, re-rating, upgrade anti-surge. Notasi serta singkatan ditulis lengkap saat pertama kali muncul (nama besaran, simbol, dan satuannya bila ada), kemudian dipakai secara konsisten sampai akhir bab; lambang yang sama tidak dibiarkan bergeser arti antar subbab.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Prosedur pada retrofit — penggantian impeller, re-rating, upgrade anti-surge bertumpu pada pakem kelompok ini: titik kerja pompa adalah perpotongan kurva pompa dan sistem. Setiap pemakaiannya ditulis sebagai urutan langkah yang dapat diperiksa ulang oleh pembaca lain.</p>
-  <ul>
-    <li>Tulis ulang soal retrofit — penggantian impeller, re-rating, upgrade anti-surge dengan kalimat sendiri: apa datanya, apa yang dicari.</li>
-    <li>Periksa syarat berlakunya pakem pada data tersebut dan tuliskan alasan pemilihan kaidahnya di tepi pengerjaan.</li>
-    <li>Kerjakan substitusi tahap demi tahap tanpa melompat baris, jaga konsistensi satuan dan tanda pada setiap baris.</li>
-    <li>Tutup dengan uji balik: cocokkan hasil terhadap taksiran awal dan terhadap bunyi pertanyaan semula.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Satu contoh penuh membuka subbab ini: dari situasi sejarah perkembangan pemahaman tentang retrofit — penggantian impeller, re-rating, upgrade anti-surge diambil kasus yang memuat retrofit — penggantian impeller, lalu retrofit — penggantian impeller, re-rating, upgrade anti-surge dikerjakan mengikuti pakem hukum afinitas: Q sebanding N, H sebanding N kuadrat, P sebanding N pangkat tiga sampai diperoleh hasil yang ditafsirkan maknanya dalam situasi tersebut.</p>
-  <ul>
-    <li>Latihan meniru: selesaikan kasus sejajar dengan mengganti data retrofit — penggantian impeller dari contoh, tanpa mengubah urutan langkahnya.</li>
-    <li>Latihan mengubah: susun ulang kasusnya sehingga retrofit — penggantian impeller, re-rating, upgrade anti-surge harus dimulai dari besaran yang berbeda, dan jelaskan penyesuaian langkahnya.</li>
-    <li>Latihan menilai: bandingkan dua pengerjaan yang sama-sama sampai ke jawaban; tentukan mana yang alasannya sah dan tulis dasar penilaiannya.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Subbab ini hanya membahas pokok pada judulnya dalam sejarah perkembangan pemahaman tentang retrofit — penggantian impeller, re-rating, upgrade anti-surge. Ruang subbab berikutnya ("Bukti, data, dan contoh pendukung retrofit — penggantian impeller, re-rating, upgrade anti-surge") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Sebagai subbab pembuka, retrofit — penggantian impeller, re-rating, upgrade anti-surge meletakkan bekal bagi seluruh rangkaian sejarah perkembangan pemahaman tentang retrofit — penggantian impeller, re-rating, upgrade anti-surge. Ke depan, hasilnya diteruskan ke "Bukti, data, dan contoh pendukung retrofit — penggantian impeller, re-rating, upgrade anti-surge", yang memakai pokok ini sebagai langkah awal pengerjaannya. Dalam susunan cabang Konversi Energi dan Termofluida, subbab ini menempati simpul yang menghubungkan sejarah perkembangan pemahaman tentang retrofit — penggantian impeller, re-rating, upgrade anti-surge dengan pakem persamaan Euler turbomachine dari segitiga kecepatan; menguasainya membuat pakem-pakem tetangga dalam bab ini terbaca sebagai satu kesatuan.</p>
-
+  <h4>Tujuan</h4><p>Mengidentifikasi kapan perubahan komposisi gas atau tekanan hisap menuntut re-rating bundel rotor kompresor.</p>
+  <h4>Poin bahasan</h4><p>Dampak penurunan berat molekul gas (MW) terhadap kepala politropik dan rasio tekanan aktual kompresor.</p>
+  <h4>Definisi &amp; notasi</h4><p>H_p = (Z·R·T_1 / MW) · (n_p / (n_p−1)) · [(P_2/P_1)^((n_p−1)/n_p) − 1]; rujukan Dixon &amp; Hall (2013).</p>
+  <h4>Rumus &amp; prosedur</h4><p>Langkah 1) bandingkan komposisi gas desain awal dan gas aktual (MW, k, Z), 2) hitung ulang rasio tekanan yang dapat dicapai pada head politropik sama, 3) putuskan apakah cukup menaikkan putaran atau harus mengganti impeller.</p>
+  <h4>Contoh &amp; latihan</h4><p>Contoh: penurunan berat molekul gas dari 22 menjadi 18 kg/kmol menyebabkan rasio tekanan turun sehingga kompresor gagal mencapai tekanan saluran keluar tanpa kenaikan putaran. Latihan: jelaskan mengapa gas yang lebih ringan membutuhkan head politropik lebih tinggi untuk rasio tekanan yang sama.</p>
+  <h4>Batas Cakupan</h4><p>Tidak membahas pemodelan termodinamika fluida nyata multi-komponen (pengembangan perangkat lunak simulasi proses).</p>
+  <h4>Keterkaitan</h4><p>Menindaklanjuti evaluasi kapasitas dasar dari Bab 1 dan Bab 5.</p>
+  <h4>Kesalahan umum</h4><p>Mengubah set-point tekanan kompresor tanpa memeriksa ulang pengaruh berat molekul dan temperatur hisap aktual.</p>
   </details>
-
   <details>
-  <summary><h3>B. Bukti, data, dan contoh pendukung retrofit — penggantian impeller, re-rating, upgrade anti-surge</h3></summary>
-
+  <summary><h3>B. Evaluasi Batas Surge dan Choke pada Kondisi Baru</h3></summary>
+  <p><strong>Catatan:</strong> Fokus subbab ini adalah memetakan kembali jarak aman (surge margin) dan batas stonewall setelah terjadi perubahan operasi atau modifikasi impeller.</p>
   <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan retrofit — penggantian impeller, re-rating, upgrade anti-surge secara tepat dalam rangkaian sejarah perkembangan pemahaman tentang retrofit — penggantian impeller, re-rating, upgrade anti-surge. Pembaca dinyatakan tuntas bila sanggup memeriksa kewajaran hasil retrofit — penggantian impeller dan menunjukkan letak kekeliruan pada pengerjaan yang sengaja dibuat menyimpang.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok bukti dalam sejarah perkembangan pemahaman tentang retrofit — penggantian impeller, re-rating, upgrade anti-surge</li>
-    <li>Pokok data pada subbab ini</li>
-    <li>Pokok dan contoh pendukung retrofit — penggantian impeller pada subbab ini</li>
-    <li>Kerangka: persamaan Euler turbomachine dari segitiga kecepatan; kerangka kerja terkait: hukum afinitas: Q sebanding N, H sebanding N kuadrat, P sebanding N pangkat tiga</li>
-    <li>Fokus bahasan: bagian pembentuknya beserta hubungan antarunsur</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Definisi kerja yang dipakai sejak subbab ini: retrofit — penggantian impeller, re-rating, upgrade anti-surge dipahami mengikuti pakem kelompok Turbin, Pompa, dan Kompresor — hukum afinitas: Q sebanding N, H sebanding N kuadrat, P sebanding N pangkat tiga. Istilah penyusunnya — retrofit — penggantian impeller; re-rating; upgrade anti-surge — didefinisikan satu per satu sebelum dipakai, dan istilah yang mirip tetapi berlainan makna ditegaskan batasnya terhadap pokok tetangga di dalam sejarah perkembangan pemahaman tentang retrofit — penggantian impeller, re-rating, upgrade anti-surge. Notasi serta singkatan ditulis lengkap saat pertama kali muncul (nama besaran, simbol, dan satuannya bila ada), kemudian dipakai secara konsisten sampai akhir bab; lambang yang sama tidak dibiarkan bergeser arti antar subbab.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Prosedur pada retrofit — penggantian impeller, re-rating, upgrade anti-surge bertumpu pada pakem kelompok ini: surge pada kompresor: aliran balik berkala yang merusak. Setiap pemakaiannya ditulis sebagai urutan langkah yang dapat diperiksa ulang oleh pembaca lain.</p>
-  <ul>
-    <li>Tulis ulang soal retrofit — penggantian impeller, re-rating, upgrade anti-surge dengan kalimat sendiri: apa datanya, apa yang dicari.</li>
-    <li>Periksa syarat berlakunya pakem pada data tersebut dan tuliskan alasan pemilihan kaidahnya di tepi pengerjaan.</li>
-    <li>Kerjakan substitusi tahap demi tahap tanpa melompat baris, jaga konsistensi satuan dan tanda pada setiap baris.</li>
-    <li>Tutup dengan uji balik: cocokkan hasil terhadap taksiran awal dan terhadap bunyi pertanyaan semula.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Satu contoh penuh membuka subbab ini: dari situasi sejarah perkembangan pemahaman tentang retrofit — penggantian impeller, re-rating, upgrade anti-surge diambil kasus yang memuat retrofit — penggantian impeller, lalu retrofit — penggantian impeller, re-rating, upgrade anti-surge dikerjakan mengikuti pakem NPSHa harus melebihi NPSHr agar tidak kavitasi sampai diperoleh hasil yang ditafsirkan maknanya dalam situasi tersebut.</p>
-  <ul>
-    <li>Latihan meniru: selesaikan kasus sejajar dengan mengganti data retrofit — penggantian impeller dari contoh, tanpa mengubah urutan langkahnya.</li>
-    <li>Latihan mengubah: susun ulang kasusnya sehingga retrofit — penggantian impeller, re-rating, upgrade anti-surge harus dimulai dari besaran yang berbeda, dan jelaskan penyesuaian langkahnya.</li>
-    <li>Latihan menilai: bandingkan dua pengerjaan yang sama-sama sampai ke jawaban; tentukan mana yang alasannya sah dan tulis dasar penilaiannya.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Subbab ini hanya membahas pokok pada judulnya dalam sejarah perkembangan pemahaman tentang retrofit — penggantian impeller, re-rating, upgrade anti-surge. Ruang subbab sebelumnya ("Pengertian retrofit — penggantian impeller, re-rating, upgrade anti-surge dan kedudukannya dalam bab ini") dan subbab berikutnya ("Penerapan retrofit — penggantian impeller, re-rating, upgrade anti-surge pada kasus nyata") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Pengertian retrofit — penggantian impeller, re-rating, upgrade anti-surge dan kedudukannya dalam bab ini" sebagai bekal masuk; tanpa bekal itu, retrofit — penggantian impeller, re-rating, upgrade anti-surge kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Penerapan retrofit — penggantian impeller, re-rating, upgrade anti-surge pada kasus nyata", yang memakai pokok ini sebagai langkah awal pengerjaannya. Dalam susunan cabang Konversi Energi dan Termofluida, subbab ini menempati simpul yang menghubungkan sejarah perkembangan pemahaman tentang retrofit — penggantian impeller, re-rating, upgrade anti-surge dengan pakem titik kerja pompa adalah perpotongan kurva pompa dan sistem; menguasainya membuat pakem-pakem tetangga dalam bab ini terbaca sebagai satu kesatuan.</p>
-
+  <h4>Tujuan</h4><p>Memetakan kembali jarak aman (surge margin) dan batas stonewall setelah terjadi perubahan operasi atau modifikasi impeller.</p>
+  <h4>Poin bahasan</h4><p>Hubungan kecepatan suara dalam gas terhadap titik choke serta pergeseran garis surge pada variasi putaran.</p>
+  <h4>Definisi &amp; notasi</h4><p>Surge margin = (Q_op − Q_surge) / Q_op × 100%; rujukan Dixon &amp; Hall (2013).</p>
+  <h4>Rumus &amp; prosedur</h4><p>Langkah 1) plot titik operasi minimum aliran pada peta kinerja kompresor baru, 2) hitung margin surge minimum pada putaran operasi terendah, 3) verifikasi batas aliran maksimum agar tidak masuk zona choke.</p>
+  <h4>Contoh &amp; latihan</h4><p>Contoh: operasi beban rendah yang menghasilkan aliran 11.200 m^3/h dengan garis surge pada 10.500 m^3/h hanya menyisakan margin 6,25%, di bawah praktik aman umum 10%. Latihan: hitung margin surge jika titik operasi dinaikkan menjadi 12.000 m^3/h.</p>
+  <h4>Batas Cakupan</h4><p>Tidak merinci desain bilah diffuser berlubang atau geometri volute 3D.</p>
+  <h4>Keterkaitan</h4><p>Menjadi dasar pengaturan katup daur ulang anti-surge pada subbab 6C.</p>
+  <h4>Kesalahan umum</h4><p>Mengasumsikan garis surge tetap konstan ketika kecepatan putar atau temperatur masuk berubah drastis.</p>
   </details>
-
   <details>
-  <summary><h3>C. Penerapan retrofit — penggantian impeller, re-rating, upgrade anti-surge pada kasus nyata</h3></summary>
-
+  <summary><h3>C. Retrofit Sistem Kendali dan Katup Anti-Surge</h3></summary>
+  <p><strong>Catatan:</strong> Fokus subbab ini adalah menentukan kebutuhan penggantian ukuran katup recycle, aktuator, dan logika pelindung ketika terjadi re-rating kompresor.</p>
   <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan retrofit — penggantian impeller, re-rating, upgrade anti-surge secara tepat dalam rangkaian sejarah perkembangan pemahaman tentang retrofit — penggantian impeller, re-rating, upgrade anti-surge. Pada akhir subbab, pembaca sanggup membedakan retrofit — penggantian impeller dari re-rating dan memilih pendekatan yang tepat untuk masing-masing di dalam sejarah perkembangan pemahaman tentang retrofit — penggantian impeller, re-rating, upgrade anti-surge.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok penerapan retrofit — penggantian impeller dalam sejarah perkembangan pemahaman tentang retrofit — penggantian impeller, re-rating, upgrade anti-surge</li>
-    <li>Pokok re-rating pada subbab ini</li>
-    <li>Pokok upgrade anti-surge pada kasus nyata pada subbab ini</li>
-    <li>Kerangka: NPSHa harus melebihi NPSHr agar tidak kavitasi; dimensi hitung terkait: hukum afinitas: Q sebanding N, H sebanding N kuadrat, P sebanding N pangkat tiga</li>
-    <li>Fokus bahasan: kesalahan tafsir yang paling sering muncul pada pokok ini</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Definisi kerja yang dipakai sejak subbab ini: retrofit — penggantian impeller, re-rating, upgrade anti-surge dipahami mengikuti pakem kelompok Turbin, Pompa, dan Kompresor — kecepatan spesifik memilih jenis mesin untuk duty tertentu. Unsur istilah yang menyusunnya (retrofit — penggantian impeller; re-rating; upgrade anti-surge) diurai lebih dulu, sebab kekeliruan pada sejarah perkembangan pemahaman tentang retrofit — penggantian impeller, re-rating, upgrade anti-surge umumnya berawal dari istilah yang tertukar. Setiap lambang diperkenalkan bersama nama besaran dan satuannya, lalu dipertahankan maknanya sampai bab berakhir.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Prosedur pada retrofit — penggantian impeller, re-rating, upgrade anti-surge bertumpu pada pakem kelompok ini: NPSHa harus melebihi NPSHr agar tidak kavitasi. Setiap pemakaiannya ditulis sebagai urutan langkah yang dapat diperiksa ulang oleh pembaca lain.</p>
-  <ul>
-    <li>Tulis ulang soal retrofit — penggantian impeller, re-rating, upgrade anti-surge dengan kalimat sendiri: apa datanya, apa yang dicari.</li>
-    <li>Periksa syarat berlakunya pakem pada data tersebut dan tuliskan alasan pemilihan kaidahnya di tepi pengerjaan.</li>
-    <li>Kerjakan substitusi tahap demi tahap tanpa melompat baris, jaga konsistensi satuan dan tanda pada setiap baris.</li>
-    <li>Tutup dengan uji balik: cocokkan hasil terhadap taksiran awal dan terhadap bunyi pertanyaan semula.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Satu contoh penuh membuka subbab ini: dari situasi sejarah perkembangan pemahaman tentang retrofit — penggantian impeller, re-rating, upgrade anti-surge diambil kasus yang memuat retrofit — penggantian impeller, lalu retrofit — penggantian impeller, re-rating, upgrade anti-surge dikerjakan mengikuti pakem hukum afinitas: Q sebanding N, H sebanding N kuadrat, P sebanding N pangkat tiga sampai diperoleh hasil yang ditafsirkan maknanya dalam situasi tersebut.</p>
-  <ul>
-    <li>Latihan meniru: selesaikan kasus sejajar dengan mengganti data retrofit — penggantian impeller dari contoh, tanpa mengubah urutan langkahnya.</li>
-    <li>Latihan mengubah: susun ulang kasusnya sehingga retrofit — penggantian impeller, re-rating, upgrade anti-surge harus dimulai dari besaran yang berbeda, dan jelaskan penyesuaian langkahnya.</li>
-    <li>Latihan menilai: bandingkan dua pengerjaan yang sama-sama sampai ke jawaban; tentukan mana yang alasannya sah dan tulis dasar penilaiannya.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Subbab ini hanya membahas pokok pada judulnya dalam sejarah perkembangan pemahaman tentang retrofit — penggantian impeller, re-rating, upgrade anti-surge. Ruang subbab sebelumnya ("Bukti, data, dan contoh pendukung retrofit — penggantian impeller, re-rating, upgrade anti-surge") dan subbab berikutnya ("Salah tafsir yang lazim mengenai retrofit — penggantian impeller, re-rating, upgrade anti-surge") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Bukti, data, dan contoh pendukung retrofit — penggantian impeller, re-rating, upgrade anti-surge" sebagai bekal masuk; tanpa bekal itu, retrofit — penggantian impeller, re-rating, upgrade anti-surge kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Salah tafsir yang lazim mengenai retrofit — penggantian impeller, re-rating, upgrade anti-surge", yang memakai pokok ini sebagai langkah awal pengerjaannya. Dalam susunan cabang Konversi Energi dan Termofluida, subbab ini menempati simpul yang menghubungkan sejarah perkembangan pemahaman tentang retrofit — penggantian impeller, re-rating, upgrade anti-surge dengan pakem kurva kinerja pompa: head, efisiensi, daya terhadap debit; menguasainya membuat pakem-pakem tetangga dalam bab ini terbaca sebagai satu kesatuan.</p>
-
-  <h4>Kesalahan umum</h4>
-  <p>Pada retrofit — penggantian impeller, re-rating, upgrade anti-surge, kekeliruan khas pembaca adalah tertukar antara retrofit — penggantian impeller dan re-rating, serta lalai menuliskan satuan atau tanda pada hasil antara. Karena itu subbab ini meletakkan dua pengerjaan berdampingan — yang keliru dan yang benar — dan meminta pembaca menemukan baris pertama yang menyimpang sebelum membaca perbaikannya.</p>
-
+  <h4>Tujuan</h4><p>Menentukan kebutuhan penggantian ukuran katup recycle, aktuator, dan logika pelindung ketika terjadi re-rating kompresor.</p>
+  <h4>Poin bahasan</h4><p>Waktu respon bukaan katup, kapasitas CV katup recycle, serta peletakan cooler daur ulang untuk mencegah panas berlebih.</p>
+  <h4>Definisi &amp; notasi</h4><p>C_v = kapasitas alir katup; waktu bukaan penuh (stroke time) tipikal 1–2 detik; rujukan Karassik et al. (2008).</p>
+  <h4>Rumus &amp; prosedur</h4><p>Langkah 1) hitung laju aliran daur ulang minimum saat trip beban, 2) cek apakah katup eksisting mampu melewati aliran tersebut pada ΔP minimum, 3) pastikan pendingin recycle membuang panas kompresi agar gas hisap tidak memanas.</p>
+  <h4>Contoh &amp; latihan</h4><p>Contoh: katup anti-surge lama yang memiliki stroke time 5 detik gagal mencegah gelombang surge saat kehilangan beban mendadak sehingga harus di-retrofit dengan booster pneumatik cepat. Latihan: sebutkan dampak membiarkan katup anti-surge terus terbuka sebagian pada efisiensi tahunan.</p>
+  <h4>Batas Cakupan</h4><p>Tidak membahas pemrograman kode PLC atau DCS secara rinci (lihat ranah otomasi/kelistrikan).</p>
+  <h4>Keterkaitan</h4><p>Menghubungkan batas aerodinamika (6B) dengan keselamatan operasional unit kompresor (Bab 10).</p>
+  <h4>Kesalahan umum</h4><p>Memakai katup kontrol proses biasa yang lambat sebagai pengganti katup proteksi anti-surge.</p>
   </details>
-
   <details>
-  <summary><h3>D. Salah tafsir yang lazim mengenai retrofit — penggantian impeller, re-rating, upgrade anti-surge</h3></summary>
-
+  <summary><h3>D. Perubahan Kecepatan Putar dan Kecocokan Motor/Turbin</h3></summary>
+  <p><strong>Catatan:</strong> Fokus subbab ini adalah memeriksa kelayakan menaikkan atau menurunkan RPM kompresor terhadap daya penggerak dan frekuensi kritis rotor.</p>
   <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan retrofit — penggantian impeller, re-rating, upgrade anti-surge secara tepat dalam rangkaian sejarah perkembangan pemahaman tentang retrofit — penggantian impeller, re-rating, upgrade anti-surge. Keberhasilan subbab ini tampak ketika pembaca mengerjakan ulang pokok retrofit — penggantian impeller tanpa membuka contoh dan mampu menyebutkan syarat yang membuat pengerjaannya sah.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok salah tafsir yang lazim mengenai retrofit — penggantian impeller dalam sejarah perkembangan pemahaman tentang retrofit — penggantian impeller, re-rating, upgrade anti-surge</li>
-    <li>Pokok re-rating pada subbab ini</li>
-    <li>Pokok upgrade anti-surge pada subbab ini</li>
-    <li>Kerangka: surge pada kompresor: aliran balik berkala yang merusak; kerangka kerja terkait: hukum afinitas: Q sebanding N, H sebanding N kuadrat, P sebanding N pangkat tiga</li>
-    <li>Fokus bahasan: batas penggunaannya di luar konteks bab ini</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Pengertian pokok yang dikunci di subbab ini ialah retrofit — penggantian impeller, re-rating, upgrade anti-surge, dibaca persis dalam pakem kelompok Turbin, Pompa, dan Kompresor: persamaan Euler turbomachine dari segitiga kecepatan. Istilah penyusunnya — retrofit — penggantian impeller; re-rating; upgrade anti-surge — didefinisikan satu per satu sebelum dipakai, dan istilah yang mirip tetapi berlainan makna ditegaskan batasnya terhadap pokok tetangga di dalam sejarah perkembangan pemahaman tentang retrofit — penggantian impeller, re-rating, upgrade anti-surge. Notasi serta singkatan ditulis lengkap saat pertama kali muncul (nama besaran, simbol, dan satuannya bila ada), kemudian dipakai secara konsisten sampai akhir bab; lambang yang sama tidak dibiarkan bergeser arti antar subbab.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Rumus tumpuan subbab ini adalah pakem kelompok berikut: titik kerja pompa adalah perpotongan kurva pompa dan sistem. Hubungan itu dipakai hanya setelah syarat pada data terpenuhi, bukan dihafal lepas dari konteks retrofit — penggantian impeller, re-rating, upgrade anti-surge.</p>
-  <ul>
-    <li>Catat besaran yang diketahui dan yang ditanyakan pada retrofit — penggantian impeller, re-rating, upgrade anti-surge, lengkap dengan satuan dan tandanya.</li>
-    <li>Tentukan kaidah dari pakem di atas yang syaratnya cocok dengan data; bila syaratnya tidak terpenuhi, kembali ke definisi pada label sebelumnya.</li>
-    <li>Ganti nilai ke dalam rumus selangkah demi selangkah — satu baris untuk satu operasi — supaya titik kekeliruan mudah dilacak.</li>
-    <li>Periksa hasil dengan taksiran kasar dan dengan memasukkannya kembali ke hubungan awal; hasil baru diterima bila kedua pemeriksaan itu lolos.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Contoh yang dikerjakan sampai tuntas memakai sebuah soal terstruktur tentang sejarah perkembangan pemahaman tentang retrofit — penggantian impeller, re-rating, upgrade anti-surge yang memuat retrofit — penggantian impeller: diketahui dan ditanyakan ditulis lebih dulu, pakem NPSHa harus melebihi NPSHr agar tidak kavitasi diterapkan pada retrofit — penggantian impeller, re-rating, upgrade anti-surge baris demi baris disertai alasan tiap langkah, dan hasil akhirnya ditafsirkan kembali ke bunyi soal — tidak berhenti pada angka.</p>
-  <ul>
-    <li>Soal tiruan: kerjakan kembali contoh dengan data pada retrofit — penggantian impeller diganti; selesaikan sebelum membuka pembahasan.</li>
-    <li>Soal ubahan: tukar besaran yang ditanyakan pada retrofit — penggantian impeller, re-rating, upgrade anti-surge, lalu tunjukkan langkah mana yang berubah karenanya.</li>
-    <li>Soal penalaran: periksa pengerjaan teman yang disediakan di subbab ini, temukan baris pertamanya yang keliru, dan perbaiki dengan alasan tertulis.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Ruang lingkup subbab ini ialah pokok judulnya di dalam sejarah perkembangan pemahaman tentang retrofit — penggantian impeller, re-rating, upgrade anti-surge. Ruang subbab sebelumnya ("Penerapan retrofit — penggantian impeller, re-rating, upgrade anti-surge pada kasus nyata") dan subbab berikutnya ("Sejarah singkat pemahaman tentang retrofit — penggantian impeller, re-rating, upgrade anti-surge") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Penerapan retrofit — penggantian impeller, re-rating, upgrade anti-surge pada kasus nyata" sebagai bekal masuk; tanpa bekal itu, retrofit — penggantian impeller, re-rating, upgrade anti-surge kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Sejarah singkat pemahaman tentang retrofit — penggantian impeller, re-rating, upgrade anti-surge", yang memakai pokok ini sebagai langkah awal pengerjaannya. Pada peta cabang Konversi Energi dan Termofluida, pokok ini bertumpu pada pakem kurva kinerja pompa: head, efisiensi, daya terhadap debit dan menjadi prasyarat membaca pakem lain dalam bab yang sama.</p>
-
-  <h4>Kesalahan umum</h4>
-  <p>Kekeliruan yang paling sering muncul pada retrofit — penggantian impeller, re-rating, upgrade anti-surge ialah melompat ke hitungan sebelum memeriksa syarat kaidah yang dipakai (titik kerja pompa adalah perpotongan kurva pompa dan sistem); hasilnya tampak rapi padahal tidak berlaku. Subbab ini menandai titik periksa syarat itu secara eksplisit dan menampilkan satu pengerjaan keliru yang lalu diperbaiki baris demi baris.</p>
-
+  <h4>Tujuan</h4><p>Memeriksa kelayakan menaikkan atau menurunkan RPM kompresor terhadap daya penggerak dan frekuensi kritis rotor.</p>
+  <h4>Poin bahasan</h4><p>Kaitan hukum kesebangunan kompresor dengan torsi poros dan rentang putaran kritis lateral/torsional.</p>
+  <h4>Definisi &amp; notasi</h4><p>P ∝ N^3; margin frekuensi kritis minimal tipikal 15–20%; rujukan Dixon &amp; Hall (2013).</p>
+  <h4>Rumus &amp; prosedur</h4><p>Langkah 1) hitung daya baru akibat kenaikan RPM menggunakan perbandingan kubik, 2) pastikan daya motor atau turbin masih memiliki cadangan, 3) periksa diagram Campbell bersama pabrikan untuk menghindari resonansi.</p>
+  <h4>Contoh &amp; latihan</h4><p>Contoh: menaikkan putaran kompresor 5% dari 10.000 rpm ke 10.500 rpm menaikkan kebutuhan daya sekitar 15,8%, sehingga kapasitas motor dan gearbox wajib diverifikasi ulang. Latihan: hitung kenaikan persentase daya bila putaran dinaikkan 8%.</p>
+  <h4>Batas Cakupan</h4><p>Tidak melakukan analisis rotordinamika elemen hingga lengkap.</p>
+  <h4>Keterkaitan</h4><p>Menyiapkan data kebutuhan penggerak untuk review vendor (Bab 8).</p>
+  <h4>Kesalahan umum</h4><p>Menaikkan putaran melewati batas desain hanya berdasarkan cadangan arus sesaat motor.</p>
   </details>
-
   <details>
-  <summary><h3>E. Sejarah singkat pemahaman tentang retrofit — penggantian impeller, re-rating, upgrade anti-surge</h3></summary>
-
+  <summary><h3>E. Kompromi Aerodinamika: Restaging vs Ganti Rotor Penuh</h3></summary>
+  <p><strong>Catatan:</strong> Fokus subbab ini adalah menilai apakah cukup mengganti beberapa tingkat (stage) impeller atau harus melakukan penggantian seluruh rotor dan diafragma.</p>
   <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan retrofit — penggantian impeller, re-rating, upgrade anti-surge secara tepat dalam rangkaian sejarah perkembangan pemahaman tentang retrofit — penggantian impeller, re-rating, upgrade anti-surge. Pada akhir subbab, pembaca sanggup membedakan retrofit — penggantian impeller dari re-rating dan memilih pendekatan yang tepat untuk masing-masing di dalam sejarah perkembangan pemahaman tentang retrofit — penggantian impeller, re-rating, upgrade anti-surge.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok sejarah singkat pemahaman tentang retrofit — penggantian impeller dalam sejarah perkembangan pemahaman tentang retrofit — penggantian impeller, re-rating, upgrade anti-surge</li>
-    <li>Pokok re-rating pada subbab ini</li>
-    <li>Pokok upgrade anti-surge pada subbab ini</li>
-    <li>Kerangka: hukum afinitas: Q sebanding N, H sebanding N kuadrat, P sebanding N pangkat tiga; kerangka kerja terkait: kecepatan spesifik memilih jenis mesin untuk duty tertentu</li>
-    <li>Fokus bahasan: bagian pembentuknya beserta hubungan antarunsur</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Subbab ini membuka dengan menegaskan arti retrofit — penggantian impeller, re-rating, upgrade anti-surge sebagaimana dirumuskan pakem kelompok Turbin, Pompa, dan Kompresor: persamaan Euler turbomachine dari segitiga kecepatan. Unsur istilah yang menyusunnya (retrofit — penggantian impeller; re-rating; upgrade anti-surge) diurai lebih dulu, sebab kekeliruan pada sejarah perkembangan pemahaman tentang retrofit — penggantian impeller, re-rating, upgrade anti-surge umumnya berawal dari istilah yang tertukar. Setiap lambang diperkenalkan bersama nama besaran dan satuannya, lalu dipertahankan maknanya sampai bab berakhir.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Kaidah hitung yang mengatur retrofit — penggantian impeller, re-rating, upgrade anti-surge diringkas oleh pakem kelompok berikut: titik kerja pompa adalah perpotongan kurva pompa dan sistem. Subbab ini menurunkan kaidah itu dari definisi, lalu memakainya dalam prosedur baku berikut.</p>
-  <ul>
-    <li>Berangkat dari definisi retrofit — penggantian impeller, re-rating, upgrade anti-surge pada label sebelumnya, tuliskan hubungan yang menghubungkan besaran diketahui dengan yang ditanyakan.</li>
-    <li>Susun data ke bentuk yang diminta kaidah (samakan satuan, rapikan tanda, kelompokkan suku sejenis bila ada).</li>
-    <li>Jalankan prosedur baris demi baris; di setiap pergantian baris, sebutkan kaidah yang dipakai agar pengerjaan dapat diaudit.</li>
-    <li>Nilai hasil dengan dua cara: taksiran kewajaran dan pengerjaan balik dari jawaban menuju data awal.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Contoh terpandu pada subbab ini menuntaskan satu kasus retrofit — penggantian impeller dari awal sampai akhir: rumusan soal, penerapan pakem surge pada kompresor: aliran balik berkala yang merusak pada retrofit — penggantian impeller, re-rating, upgrade anti-surge, sampai penafsiran hasil — setiap baris hitungan diberi keterangan kaidah yang sedang dipakai.</p>
-  <ul>
-    <li>Kerjakan soal dengan pola contoh tetapi data retrofit — penggantian impeller yang baru; kunci hanya memuat hasil akhir, jadi langkah harus ditulis lengkap.</li>
-    <li>Buat satu soal setara tentang retrofit — penggantian impeller, re-rating, upgrade anti-surge dari konteks bab ini, tukarkan dengan pembaca lain, dan nilai pengerjaannya memakai daftar periksa subbab ini.</li>
-    <li>Tutup subbab dengan satu soal campuran yang memadukan subbab ini dengan subbab sebelumnya dalam bab yang sama.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Subbab ini hanya membahas pokok pada judulnya dalam sejarah perkembangan pemahaman tentang retrofit — penggantian impeller, re-rating, upgrade anti-surge. Ruang subbab sebelumnya ("Salah tafsir yang lazim mengenai retrofit — penggantian impeller, re-rating, upgrade anti-surge") dan subbab berikutnya ("Perbandingan dengan pendekatan lain dalam retrofit — penggantian impeller, re-rating, upgrade anti-surge") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Salah tafsir yang lazim mengenai retrofit — penggantian impeller, re-rating, upgrade anti-surge" sebagai bekal masuk; tanpa bekal itu, retrofit — penggantian impeller, re-rating, upgrade anti-surge kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Perbandingan dengan pendekatan lain dalam retrofit — penggantian impeller, re-rating, upgrade anti-surge", yang memakai pokok ini sebagai langkah awal pengerjaannya. Kedudukan subbab ini pada cabang Konversi Energi dan Termofluida ditopang oleh pakem kurva kinerja pompa: head, efisiensi, daya terhadap debit; dari simpul itulah jalur belajar diteruskan ke pokok lain yang memakai hasil retrofit — penggantian impeller, re-rating, upgrade anti-surge sebagai bahan mentahnya.</p>
-
+  <h4>Tujuan</h4><p>Menilai apakah cukup mengganti beberapa tingkat (stage) impeller atau harus melakukan penggantian seluruh rotor dan diafragma.</p>
+  <h4>Poin bahasan</h4><p>Perbandingan biaya manufaktur, waktu henti (turnaround), dan potensi efisiensi antara restaging sebagian dan bundel rotor baru.</p>
+  <h4>Definisi &amp; notasi</h4><p>Δη_p = peningkatan efisiensi politropik; waktu henti = hari outage; rujukan Dixon &amp; Hall (2013).</p>
+  <h4>Rumus &amp; prosedur</h4><p>Langkah 1) inventarisasi komponen casing yang masih baik, 2) minta kurva kinerja untuk opsi restaging parsial dan opsi rotor penuh, 3) bandingkan NPV penghematan daya terhadap selisih biaya dan jadwal pengiriman.</p>
+  <h4>Contoh &amp; latihan</h4><p>Contoh: pada kompresor lima tingkat yang hanya kehilangan head akibat dua tingkat pertama aus, penggantian bundel parsial memangkas biaya 40% dibanding unit baru dengan waktu tunggu 4 bulan lebih cepat. Latihan: sebutkan dua kendala ruang fisik yang menghambat restaging di dalam casing lama.</p>
+  <h4>Batas Cakupan</h4><p>Tidak membahas manufaktur pengelasan impeller maupun pengujian balancing laboratorium.</p>
+  <h4>Keterkaitan</h4><p>Menutup opsi modifikasi kompresor sebelum membandingkan revamping vs replacement secara umum (Bab 7).</p>
+  <h4>Kesalahan umum</h4><p>Memilih restaging parsial murah padahal efisiensi politropik jatuh 6 poin dan memicu kenaikan biaya listrik bertahun-tahun.</p>
   </details>
-
   <details>
-  <summary><h3>F. Perbandingan dengan pendekatan lain dalam retrofit — penggantian impeller, re-rating, upgrade anti-surge</h3></summary>
-
+  <summary><h3>F. Verifikasi Sistem Pelumas dan Dry Gas Seal Pasca Re-rating</h3></summary>
+  <p><strong>Catatan:</strong> Fokus subbab ini adalah memastikan kenaikan tekanan buang dan kecepatan keliling tidak melampaui batas operasi segel gas kering serta bantalan jurnal.</p>
   <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan retrofit — penggantian impeller, re-rating, upgrade anti-surge secara tepat dalam rangkaian sejarah perkembangan pemahaman tentang retrofit — penggantian impeller, re-rating, upgrade anti-surge. Pada akhir subbab, pembaca sanggup membedakan retrofit — penggantian impeller dari re-rating dan memilih pendekatan yang tepat untuk masing-masing di dalam sejarah perkembangan pemahaman tentang retrofit — penggantian impeller, re-rating, upgrade anti-surge.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok perbandingan dengan pendekatan lain dalam retrofit — penggantian impeller dalam sejarah perkembangan pemahaman tentang retrofit — penggantian impeller, re-rating, upgrade anti-surge</li>
-    <li>Pokok re-rating pada subbab ini</li>
-    <li>Pokok upgrade anti-surge pada subbab ini</li>
-    <li>Kerangka: kecepatan spesifik memilih jenis mesin untuk duty tertentu; kerangka kerja terkait: titik kerja pompa adalah perpotongan kurva pompa dan sistem</li>
-    <li>Fokus bahasan: bagian pembentuknya beserta hubungan antarunsur</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Subbab ini membuka dengan menegaskan arti retrofit — penggantian impeller, re-rating, upgrade anti-surge sebagaimana dirumuskan pakem kelompok Turbin, Pompa, dan Kompresor: hukum afinitas: Q sebanding N, H sebanding N kuadrat, P sebanding N pangkat tiga. Unsur istilah yang menyusunnya (retrofit — penggantian impeller; re-rating; upgrade anti-surge) diurai lebih dulu, sebab kekeliruan pada sejarah perkembangan pemahaman tentang retrofit — penggantian impeller, re-rating, upgrade anti-surge umumnya berawal dari istilah yang tertukar. Setiap lambang diperkenalkan bersama nama besaran dan satuannya, lalu dipertahankan maknanya sampai bab berakhir.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Kaidah hitung yang mengatur retrofit — penggantian impeller, re-rating, upgrade anti-surge diringkas oleh pakem kelompok berikut: surge pada kompresor: aliran balik berkala yang merusak. Subbab ini menurunkan kaidah itu dari definisi, lalu memakainya dalam prosedur baku berikut.</p>
-  <ul>
-    <li>Berangkat dari definisi retrofit — penggantian impeller, re-rating, upgrade anti-surge pada label sebelumnya, tuliskan hubungan yang menghubungkan besaran diketahui dengan yang ditanyakan.</li>
-    <li>Susun data ke bentuk yang diminta kaidah (samakan satuan, rapikan tanda, kelompokkan suku sejenis bila ada).</li>
-    <li>Jalankan prosedur baris demi baris; di setiap pergantian baris, sebutkan kaidah yang dipakai agar pengerjaan dapat diaudit.</li>
-    <li>Nilai hasil dengan dua cara: taksiran kewajaran dan pengerjaan balik dari jawaban menuju data awal.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Contoh terpandu pada subbab ini menuntaskan satu kasus retrofit — penggantian impeller dari awal sampai akhir: rumusan soal, penerapan pakem kurva kinerja pompa: head, efisiensi, daya terhadap debit pada retrofit — penggantian impeller, re-rating, upgrade anti-surge, sampai penafsiran hasil — setiap baris hitungan diberi keterangan kaidah yang sedang dipakai.</p>
-  <ul>
-    <li>Kerjakan soal dengan pola contoh tetapi data retrofit — penggantian impeller yang baru; kunci hanya memuat hasil akhir, jadi langkah harus ditulis lengkap.</li>
-    <li>Buat satu soal setara tentang retrofit — penggantian impeller, re-rating, upgrade anti-surge dari konteks bab ini, tukarkan dengan pembaca lain, dan nilai pengerjaannya memakai daftar periksa subbab ini.</li>
-    <li>Tutup subbab dengan satu soal campuran yang memadukan subbab ini dengan subbab sebelumnya dalam bab yang sama.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Ruang lingkup subbab ini ialah pokok judulnya di dalam sejarah perkembangan pemahaman tentang retrofit — penggantian impeller, re-rating, upgrade anti-surge. Ruang subbab sebelumnya ("Sejarah singkat pemahaman tentang retrofit — penggantian impeller, re-rating, upgrade anti-surge") dan subbab berikutnya ("Sintesis sementara mengenai retrofit — penggantian impeller, re-rating, upgrade anti-surge") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Sejarah singkat pemahaman tentang retrofit — penggantian impeller, re-rating, upgrade anti-surge" sebagai bekal masuk; tanpa bekal itu, retrofit — penggantian impeller, re-rating, upgrade anti-surge kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Sintesis sementara mengenai retrofit — penggantian impeller, re-rating, upgrade anti-surge", yang memakai pokok ini sebagai langkah awal pengerjaannya. Kedudukan subbab ini pada cabang Konversi Energi dan Termofluida ditopang oleh pakem kecepatan spesifik memilih jenis mesin untuk duty tertentu; dari simpul itulah jalur belajar diteruskan ke pokok lain yang memakai hasil retrofit — penggantian impeller, re-rating, upgrade anti-surge sebagai bahan mentahnya.</p>
-
+  <h4>Tujuan</h4><p>Memastikan kenaikan tekanan buang dan kecepatan keliling tidak melampaui batas operasi segel gas kering serta bantalan jurnal.</p>
+  <h4>Poin bahasan</h4><p>Evaluasi laju aliran gas segel (buffer gas), sistem filtrasi, serta kapasitas pembuangan panas pada tangki minyak pelumas.</p>
+  <h4>Definisi &amp; notasi</h4><p>P_seal dan v_tip = π · D · N / 60; rujukan Gülich (2020).</p>
+  <h4>Rumus &amp; prosedur</h4><p>Langkah 1) periksa tekanan diferensial maksimum yang diizinkan dry gas seal, 2) verifikasi kapasitas aliran pendingin oli pada beban bantalan baru, 3) konfirmasi kebutuhan gas nitrogen purge saat shutdown.</p>
+  <h4>Contoh &amp; latihan</h4><p>Contoh: kenaikan tekanan buang dari 45 bar menjadi 55 bar menuntut penyesuaian regulator tekanan primer dry gas seal agar kebocoran sekunder tetap berada pada batas aman ventilasi suar (flare). Latihan: sebutkan risiko kegagalan dry gas seal jika gas buang kotor masuk tanpa filtrasi memadai.</p>
+  <h4>Batas Cakupan</h4><p>Tidak membahas kimiawi formulasi oli pelumas sintetik.</p>
+  <h4>Keterkaitan</h4><p>Melengkapi prasyarat keselamatan mekanis sebelum pembahasan revamping vs replacement (Bab 7).</p>
+  <h4>Kesalahan umum</h4><p>Berfokus hanya pada kurva performa gas sambil melupakan batas tekanan dan temperatur segel poros.</p>
   </details>
-
-  <details>
-  <summary><h3>G. Sintesis sementara mengenai retrofit — penggantian impeller, re-rating, upgrade anti-surge</h3></summary>
-
-  <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan retrofit — penggantian impeller, re-rating, upgrade anti-surge secara tepat dalam rangkaian sejarah perkembangan pemahaman tentang retrofit — penggantian impeller, re-rating, upgrade anti-surge. Keberhasilan subbab ini tampak ketika pembaca mengerjakan ulang pokok retrofit — penggantian impeller tanpa membuka contoh dan mampu menyebutkan syarat yang membuat pengerjaannya sah.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok sintesis sementara mengenai retrofit — penggantian impeller dalam sejarah perkembangan pemahaman tentang retrofit — penggantian impeller, re-rating, upgrade anti-surge</li>
-    <li>Pokok re-rating pada subbab ini</li>
-    <li>Pokok upgrade anti-surge pada subbab ini</li>
-    <li>Kerangka: surge pada kompresor: aliran balik berkala yang merusak; dimensi hitung terkait: persamaan Euler turbomachine dari segitiga kecepatan</li>
-    <li>Fokus bahasan: besaran penentu hasil pada pokok ini</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Subbab ini membuka dengan menegaskan arti retrofit — penggantian impeller, re-rating, upgrade anti-surge sebagaimana dirumuskan pakem kelompok Turbin, Pompa, dan Kompresor: hukum afinitas: Q sebanding N, H sebanding N kuadrat, P sebanding N pangkat tiga. Pembaca dikenalkan pada kosakata pokoknya — retrofit — penggantian impeller; re-rating; upgrade anti-surge — beserta notasi penulisannya sebelum masuk ke pengerjaan. Bila satu lambang muncul dalam dua konteks di sejarah perkembangan pemahaman tentang retrofit — penggantian impeller, re-rating, upgrade anti-surge, perbedaannya ditandai secara eksplisit agar tidak terbawa keliru ke subbab berikutnya.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Kaidah hitung yang mengatur retrofit — penggantian impeller, re-rating, upgrade anti-surge diringkas oleh pakem kelompok berikut: persamaan Euler turbomachine dari segitiga kecepatan. Subbab ini menurunkan kaidah itu dari definisi, lalu memakainya dalam prosedur baku berikut.</p>
-  <ul>
-    <li>Berangkat dari definisi retrofit — penggantian impeller, re-rating, upgrade anti-surge pada label sebelumnya, tuliskan hubungan yang menghubungkan besaran diketahui dengan yang ditanyakan.</li>
-    <li>Susun data ke bentuk yang diminta kaidah (samakan satuan, rapikan tanda, kelompokkan suku sejenis bila ada).</li>
-    <li>Jalankan prosedur baris demi baris; di setiap pergantian baris, sebutkan kaidah yang dipakai agar pengerjaan dapat diaudit.</li>
-    <li>Nilai hasil dengan dua cara: taksiran kewajaran dan pengerjaan balik dari jawaban menuju data awal.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Contoh terpandu pada subbab ini menuntaskan satu kasus retrofit — penggantian impeller dari awal sampai akhir: rumusan soal, penerapan pakem kecepatan spesifik memilih jenis mesin untuk duty tertentu pada retrofit — penggantian impeller, re-rating, upgrade anti-surge, sampai penafsiran hasil — setiap baris hitungan diberi keterangan kaidah yang sedang dipakai.</p>
-  <ul>
-    <li>Kerjakan soal dengan pola contoh tetapi data retrofit — penggantian impeller yang baru; kunci hanya memuat hasil akhir, jadi langkah harus ditulis lengkap.</li>
-    <li>Buat satu soal setara tentang retrofit — penggantian impeller, re-rating, upgrade anti-surge dari konteks bab ini, tukarkan dengan pembaca lain, dan nilai pengerjaannya memakai daftar periksa subbab ini.</li>
-    <li>Tutup subbab dengan satu soal campuran yang memadukan subbab ini dengan subbab sebelumnya dalam bab yang sama.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Subbab ini hanya membahas pokok pada judulnya dalam sejarah perkembangan pemahaman tentang retrofit — penggantian impeller, re-rating, upgrade anti-surge. Ruang subbab sebelumnya ("Perbandingan dengan pendekatan lain dalam retrofit — penggantian impeller, re-rating, upgrade anti-surge") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Perbandingan dengan pendekatan lain dalam retrofit — penggantian impeller, re-rating, upgrade anti-surge" sebagai bekal masuk; tanpa bekal itu, retrofit — penggantian impeller, re-rating, upgrade anti-surge kehilangan titik berangkatnya. Sebagai subbab penutup bab, pokok ini merangkum bekal sejarah perkembangan pemahaman tentang retrofit — penggantian impeller, re-rating, upgrade anti-surge untuk dipakai pada bab berikutnya, "Besaran dan hubungan kunci pada retrofit — penggantian impeller, re-rating, upgrade anti-surge". Kedudukan subbab ini pada cabang Konversi Energi dan Termofluida ditopang oleh pakem NPSHa harus melebihi NPSHr agar tidak kavitasi; dari simpul itulah jalur belajar diteruskan ke pokok lain yang memakai hasil retrofit — penggantian impeller, re-rating, upgrade anti-surge sebagai bahan mentahnya.</p>
-
-  </details>
-
 </details>
 
 <details>
-<summary><h2>Bab 7: Besaran dan hubungan kunci pada retrofit — penggantian impeller, re-rating, upgrade anti-surge</h2></summary>
-
-<p><em>Konteks bab:</em> Bab ini merupakan satu rangkaian bahasan dalam buku "Memilih dan Mengganti: Studi Kasus Seleksi dan Retrofit" (Bidang Teknik Mesin, cabang Konversi Energi dan Termofluida, kelompok Turbin, Pompa, dan Kompresor). Isi bab bergerak melalui mekanisme retrofit — penggantian impeller, re-rating, upgrade anti-surge langkah demi langkah; Batas keabsahan dan kegagalan model retrofit — penggantian impeller, re-rating, upgrade anti-surge; Salah tafsir yang lazim mengenai retrofit — penggantian impeller, re-rating, upgrade anti-surge; Teknik pengukuran yang terkait dengan retrofit — penggantian impeller, re-rating, upgrade anti-surge. Uraian lengkapnya mengikuti Batas Cakupan buku yang tertulis pada awal berkas, dengan besaran dan hubungan kunci pada retrofit — penggantian impeller, re-rating, upgrade anti-surge sebagai benang merah bahasannya.</p>
-
+<summary><h2>Bab 7: Revamping vs Replacement: Matriks Keputusan Teknis-Ekonomis</h2></summary>
+<p><strong>Catatan:</strong> Bab ini menyusun kerangka perbandingan terstruktur antara meremajakan unit lama (revamping) dan memasang mesin baru penuh (replacement) dengan mempertimbangkan risiko waktu henti serta umur sisa aset.</p>
   <details>
-  <summary><h3>A. Mekanisme retrofit — penggantian impeller, re-rating, upgrade anti-surge langkah demi langkah</h3></summary>
-
+  <summary><h3>A. Kriteria Kelayakan Struktural dan Umur Sisa Aset</h3></summary>
+  <p><strong>Catatan:</strong> Fokus subbab ini adalah menilai apakah casing, pondasi beton, dan pipa induk masih layak dipertahankan untuk satu siklus operasi berikutnya.</p>
   <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan retrofit — penggantian impeller, re-rating, upgrade anti-surge secara tepat dalam rangkaian besaran dan hubungan kunci pada retrofit — penggantian impeller, re-rating, upgrade anti-surge. Pada akhir subbab, pembaca sanggup membedakan retrofit — penggantian impeller dari re-rating dan memilih pendekatan yang tepat untuk masing-masing di dalam besaran dan hubungan kunci pada retrofit — penggantian impeller, re-rating, upgrade anti-surge.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok mekanisme retrofit — penggantian impeller dalam besaran dan hubungan kunci pada retrofit — penggantian impeller, re-rating, upgrade anti-surge</li>
-    <li>Pokok re-rating pada subbab ini</li>
-    <li>Pokok upgrade anti-surge langkah demi langkah pada subbab ini</li>
-    <li>Kerangka: kecepatan spesifik memilih jenis mesin untuk duty tertentu; dimensi hitung terkait: kurva kinerja pompa: head, efisiensi, daya terhadap debit</li>
-    <li>Fokus bahasan: cara memeriksa kebenaran hasil pada pokok ini</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Subbab ini membuka dengan menegaskan arti retrofit — penggantian impeller, re-rating, upgrade anti-surge sebagaimana dirumuskan pakem kelompok Turbin, Pompa, dan Kompresor: surge pada kompresor: aliran balik berkala yang merusak. Istilah penyusunnya — retrofit — penggantian impeller; re-rating; upgrade anti-surge — didefinisikan satu per satu sebelum dipakai, dan istilah yang mirip tetapi berlainan makna ditegaskan batasnya terhadap pokok tetangga di dalam besaran dan hubungan kunci pada retrofit — penggantian impeller, re-rating, upgrade anti-surge. Notasi serta singkatan ditulis lengkap saat pertama kali muncul (nama besaran, simbol, dan satuannya bila ada), kemudian dipakai secara konsisten sampai akhir bab; lambang yang sama tidak dibiarkan bergeser arti antar subbab.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Kaidah hitung yang mengatur retrofit — penggantian impeller, re-rating, upgrade anti-surge diringkas oleh pakem kelompok berikut: NPSHa harus melebihi NPSHr agar tidak kavitasi. Subbab ini menurunkan kaidah itu dari definisi, lalu memakainya dalam prosedur baku berikut.</p>
-  <ul>
-    <li>Berangkat dari definisi retrofit — penggantian impeller, re-rating, upgrade anti-surge pada label sebelumnya, tuliskan hubungan yang menghubungkan besaran diketahui dengan yang ditanyakan.</li>
-    <li>Susun data ke bentuk yang diminta kaidah (samakan satuan, rapikan tanda, kelompokkan suku sejenis bila ada).</li>
-    <li>Jalankan prosedur baris demi baris; di setiap pergantian baris, sebutkan kaidah yang dipakai agar pengerjaan dapat diaudit.</li>
-    <li>Nilai hasil dengan dua cara: taksiran kewajaran dan pengerjaan balik dari jawaban menuju data awal.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Contoh terpandu pada subbab ini menuntaskan satu kasus retrofit — penggantian impeller dari awal sampai akhir: rumusan soal, penerapan pakem hukum afinitas: Q sebanding N, H sebanding N kuadrat, P sebanding N pangkat tiga pada retrofit — penggantian impeller, re-rating, upgrade anti-surge, sampai penafsiran hasil — setiap baris hitungan diberi keterangan kaidah yang sedang dipakai.</p>
-  <ul>
-    <li>Kerjakan soal dengan pola contoh tetapi data retrofit — penggantian impeller yang baru; kunci hanya memuat hasil akhir, jadi langkah harus ditulis lengkap.</li>
-    <li>Buat satu soal setara tentang retrofit — penggantian impeller, re-rating, upgrade anti-surge dari konteks bab ini, tukarkan dengan pembaca lain, dan nilai pengerjaannya memakai daftar periksa subbab ini.</li>
-    <li>Tutup subbab dengan satu soal campuran yang memadukan subbab ini dengan subbab sebelumnya dalam bab yang sama.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Ruang lingkup subbab ini ialah pokok judulnya di dalam besaran dan hubungan kunci pada retrofit — penggantian impeller, re-rating, upgrade anti-surge. Ruang subbab berikutnya ("Batas keabsahan dan kegagalan model retrofit — penggantian impeller, re-rating, upgrade anti-surge") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Sebagai subbab pembuka, retrofit — penggantian impeller, re-rating, upgrade anti-surge meletakkan bekal bagi seluruh rangkaian besaran dan hubungan kunci pada retrofit — penggantian impeller, re-rating, upgrade anti-surge. Ke depan, hasilnya diteruskan ke "Batas keabsahan dan kegagalan model retrofit — penggantian impeller, re-rating, upgrade anti-surge", yang memakai pokok ini sebagai langkah awal pengerjaannya. Kedudukan subbab ini pada cabang Konversi Energi dan Termofluida ditopang oleh pakem titik kerja pompa adalah perpotongan kurva pompa dan sistem; dari simpul itulah jalur belajar diteruskan ke pokok lain yang memakai hasil retrofit — penggantian impeller, re-rating, upgrade anti-surge sebagai bahan mentahnya.</p>
-
-  <h4>Kesalahan umum</h4>
-  <p>Notasi pada retrofit — penggantian impeller, re-rating, upgrade anti-surge rawan disalahbaca ketika lambang yang sama dipakai untuk dua makna berbeda saat konteksnya bergeser di dalam besaran dan hubungan kunci pada retrofit — penggantian impeller, re-rating, upgrade anti-surge. Subbab ini menegaskan kembali arti tiap lambang saat pertama muncul, menekankan pakem NPSHa harus melebihi NPSHr agar tidak kavitasi, dan menutup dengan daftar kekeliruan tulis yang wajib dihindari pembaca.</p>
-
+  <h4>Tujuan</h4><p>Menilai apakah casing, pondasi beton, dan pipa induk masih layak dipertahankan untuk satu siklus operasi berikutnya.</p>
+  <h4>Poin bahasan</h4><p>Evaluasi korosi erosi, riwayat retak las, ketersediaan suku cadang asli (OEM), dan batas tekanan kerja izin (MAWP).</p>
+  <h4>Definisi &amp; notasi</h4><p>Umur sisa = t_desain − t_pakai (diperbarui dengan laju penipisan ultrasonik); rujukan Karassik et al. (2008).</p>
+  <h4>Rumus &amp; prosedur</h4><p>Langkah 1) tinjau laporan inspeksi NDT dinding casing dan baut fondasi, 2) konfirmasi ketersediaan suku cadang selama 10 tahun ke depan, 3) tetapkan status layak revamp atau wajib replacement.</p>
+  <h4>Contoh &amp; latihan</h4><p>Contoh: pompa proses berumur 28 tahun yang telah mengalami penipisan dinding casing hingga mendekati batas minimum korosi tidak lagi ekonomis untuk di-revamp karena berisiko bocor. Latihan: sebutkan tiga bukti fisik yang langsung menggugurkan opsi revamping.</p>
+  <h4>Batas Cakupan</h4><p>Tidak membahas metode metalografi destruktif maupun standar uji tekan hidrostatik penuh.</p>
+  <h4>Keterkaitan</h4><p>Menjadi saringan awal sebelum menghitung biaya modal dan LCC (Bab 4–5 dan 7B).</p>
+  <h4>Kesalahan umum</h4><p>Menghitung penghematan energi revamping pada casing tua yang sudah berstatus usang (obsolete) tanpa suku cadang.</p>
   </details>
-
   <details>
-  <summary><h3>B. Batas keabsahan dan kegagalan model retrofit — penggantian impeller, re-rating, upgrade anti-surge</h3></summary>
-
+  <summary><h3>B. Biaya Tersembunyi Penggantian Penuh: Pipa, Pondasi, dan Alignment</h3></summary>
+  <p><strong>Catatan:</strong> Fokus subbab ini adalah memasukkan seluruh biaya sipil, modifikasi pipa, dan waktu henti yang sering terlupakan saat menawar mesin baru.</p>
   <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan retrofit — penggantian impeller, re-rating, upgrade anti-surge secara tepat dalam rangkaian besaran dan hubungan kunci pada retrofit — penggantian impeller, re-rating, upgrade anti-surge. Pembaca dinyatakan tuntas bila sanggup memeriksa kewajaran hasil retrofit — penggantian impeller dan menunjukkan letak kekeliruan pada pengerjaan yang sengaja dibuat menyimpang.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok batas keabsahan dalam besaran dan hubungan kunci pada retrofit — penggantian impeller, re-rating, upgrade anti-surge</li>
-    <li>Pokok kegagalan model retrofit — penggantian impeller pada subbab ini</li>
-    <li>Pokok re-rating pada subbab ini</li>
-    <li>Kerangka: titik kerja pompa adalah perpotongan kurva pompa dan sistem; kerangka kerja terkait: persamaan Euler turbomachine dari segitiga kecepatan</li>
-    <li>Fokus bahasan: pengertian dan kedudukan pokok ini dalam babnya</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Definisi kerja yang dipakai sejak subbab ini: retrofit — penggantian impeller, re-rating, upgrade anti-surge dipahami mengikuti pakem kelompok Turbin, Pompa, dan Kompresor — kecepatan spesifik memilih jenis mesin untuk duty tertentu. Pembaca dikenalkan pada kosakata pokoknya — retrofit — penggantian impeller; re-rating; upgrade anti-surge — beserta notasi penulisannya sebelum masuk ke pengerjaan. Bila satu lambang muncul dalam dua konteks di besaran dan hubungan kunci pada retrofit — penggantian impeller, re-rating, upgrade anti-surge, perbedaannya ditandai secara eksplisit agar tidak terbawa keliru ke subbab berikutnya.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Prosedur pada retrofit — penggantian impeller, re-rating, upgrade anti-surge bertumpu pada pakem kelompok ini: persamaan Euler turbomachine dari segitiga kecepatan. Setiap pemakaiannya ditulis sebagai urutan langkah yang dapat diperiksa ulang oleh pembaca lain.</p>
-  <ul>
-    <li>Tulis ulang soal retrofit — penggantian impeller, re-rating, upgrade anti-surge dengan kalimat sendiri: apa datanya, apa yang dicari.</li>
-    <li>Periksa syarat berlakunya pakem pada data tersebut dan tuliskan alasan pemilihan kaidahnya di tepi pengerjaan.</li>
-    <li>Kerjakan substitusi tahap demi tahap tanpa melompat baris, jaga konsistensi satuan dan tanda pada setiap baris.</li>
-    <li>Tutup dengan uji balik: cocokkan hasil terhadap taksiran awal dan terhadap bunyi pertanyaan semula.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Satu contoh penuh membuka subbab ini: dari situasi besaran dan hubungan kunci pada retrofit — penggantian impeller, re-rating, upgrade anti-surge diambil kasus yang memuat retrofit — penggantian impeller, lalu retrofit — penggantian impeller, re-rating, upgrade anti-surge dikerjakan mengikuti pakem titik kerja pompa adalah perpotongan kurva pompa dan sistem sampai diperoleh hasil yang ditafsirkan maknanya dalam situasi tersebut.</p>
-  <ul>
-    <li>Latihan meniru: selesaikan kasus sejajar dengan mengganti data retrofit — penggantian impeller dari contoh, tanpa mengubah urutan langkahnya.</li>
-    <li>Latihan mengubah: susun ulang kasusnya sehingga retrofit — penggantian impeller, re-rating, upgrade anti-surge harus dimulai dari besaran yang berbeda, dan jelaskan penyesuaian langkahnya.</li>
-    <li>Latihan menilai: bandingkan dua pengerjaan yang sama-sama sampai ke jawaban; tentukan mana yang alasannya sah dan tulis dasar penilaiannya.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Ruang lingkup subbab ini ialah pokok judulnya di dalam besaran dan hubungan kunci pada retrofit — penggantian impeller, re-rating, upgrade anti-surge. Ruang subbab sebelumnya ("Mekanisme retrofit — penggantian impeller, re-rating, upgrade anti-surge langkah demi langkah") dan subbab berikutnya ("Salah tafsir yang lazim mengenai retrofit — penggantian impeller, re-rating, upgrade anti-surge") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Mekanisme retrofit — penggantian impeller, re-rating, upgrade anti-surge langkah demi langkah" sebagai bekal masuk; tanpa bekal itu, retrofit — penggantian impeller, re-rating, upgrade anti-surge kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Salah tafsir yang lazim mengenai retrofit — penggantian impeller, re-rating, upgrade anti-surge", yang memakai pokok ini sebagai langkah awal pengerjaannya. Dalam susunan cabang Konversi Energi dan Termofluida, subbab ini menempati simpul yang menghubungkan besaran dan hubungan kunci pada retrofit — penggantian impeller, re-rating, upgrade anti-surge dengan pakem hukum afinitas: Q sebanding N, H sebanding N kuadrat, P sebanding N pangkat tiga; menguasainya membuat pakem-pakem tetangga dalam bab ini terbaca sebagai satu kesatuan.</p>
-
+  <h4>Tujuan</h4><p>Memasukkan seluruh biaya sipil, modifikasi pipa, dan waktu henti yang sering terlupakan saat menawar mesin baru.</p>
+  <h4>Poin bahasan</h4><p>Struktur biaya total proyek terpasang (TIC — Total Installed Cost) dibanding harga beli unit kosong (equipment price).</p>
+  <h4>Definisi &amp; notasi</h4><p>TIC = C_unit + C_pipa + C_sipil + C_listrik + C_downtime; rujukan Karassik et al. (2008).</p>
+  <h4>Rumus &amp; prosedur</h4><p>Langkah 1) periksa kesesuaian dimensi jarak flensa (face-to-face) antara unit lama dan baru, 2) estimasi biaya bongkar-pasang pondasi dan grout, 3) tambahkan nilai kehilangan produksi selama mesin mati.</p>
+  <h4>Contoh &amp; latihan</h4><p>Contoh: pompa pengganti baru seharga 35.000 dolar AS terlihat menarik, tetapi modifikasi pipa baja tahan karat dan pengecoran ulang pondasi menambah 40.000 dolar AS sehingga TIC melonjak menjadi 75.000 dolar AS. Latihan: mengapa pompa konfigurasi drop-in replacement bernilai tinggi meski harga unitnya lebih mahal 15%?</p>
+  <h4>Batas Cakupan</h4><p>Tidak membahas perhitungan akuntansi depresiasi pajak.</p>
+  <h4>Keterkaitan</h4><p>Memperkaya perhitungan LCC dari Bab 4 menjadi penilaian proyek menyeluruh.</p>
+  <h4>Kesalahan umum</h4><p>Membandingkan harga katalog pompa baru secara langsung terhadap biaya suku cadang revamping tanpa biaya instalasi.</p>
   </details>
-
   <details>
-  <summary><h3>C. Salah tafsir yang lazim mengenai retrofit — penggantian impeller, re-rating, upgrade anti-surge</h3></summary>
-
+  <summary><h3>C. Analisis Risiko Jadwal Pengiriman dan Waktu Henti (Outage)</h3></summary>
+  <p><strong>Catatan:</strong> Fokus subbab ini adalah menilai keselarasan waktu tunggu manufaktur mesin terhadap jendela pemeliharaan tahunan pabrik (turnaround).</p>
   <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan retrofit — penggantian impeller, re-rating, upgrade anti-surge secara tepat dalam rangkaian besaran dan hubungan kunci pada retrofit — penggantian impeller, re-rating, upgrade anti-surge. Keberhasilan subbab ini tampak ketika pembaca mengerjakan ulang pokok retrofit — penggantian impeller tanpa membuka contoh dan mampu menyebutkan syarat yang membuat pengerjaannya sah.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok salah tafsir yang lazim mengenai retrofit — penggantian impeller dalam besaran dan hubungan kunci pada retrofit — penggantian impeller, re-rating, upgrade anti-surge</li>
-    <li>Pokok re-rating pada subbab ini</li>
-    <li>Pokok upgrade anti-surge pada subbab ini</li>
-    <li>Kerangka: kecepatan spesifik memilih jenis mesin untuk duty tertentu; kerangka kerja terkait: titik kerja pompa adalah perpotongan kurva pompa dan sistem</li>
-    <li>Fokus bahasan: cara memeriksa kebenaran hasil pada pokok ini</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Subbab ini membuka dengan menegaskan arti retrofit — penggantian impeller, re-rating, upgrade anti-surge sebagaimana dirumuskan pakem kelompok Turbin, Pompa, dan Kompresor: kecepatan spesifik memilih jenis mesin untuk duty tertentu. Istilah penyusunnya — retrofit — penggantian impeller; re-rating; upgrade anti-surge — didefinisikan satu per satu sebelum dipakai, dan istilah yang mirip tetapi berlainan makna ditegaskan batasnya terhadap pokok tetangga di dalam besaran dan hubungan kunci pada retrofit — penggantian impeller, re-rating, upgrade anti-surge. Notasi serta singkatan ditulis lengkap saat pertama kali muncul (nama besaran, simbol, dan satuannya bila ada), kemudian dipakai secara konsisten sampai akhir bab; lambang yang sama tidak dibiarkan bergeser arti antar subbab.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Kaidah hitung yang mengatur retrofit — penggantian impeller, re-rating, upgrade anti-surge diringkas oleh pakem kelompok berikut: NPSHa harus melebihi NPSHr agar tidak kavitasi. Subbab ini menurunkan kaidah itu dari definisi, lalu memakainya dalam prosedur baku berikut.</p>
-  <ul>
-    <li>Berangkat dari definisi retrofit — penggantian impeller, re-rating, upgrade anti-surge pada label sebelumnya, tuliskan hubungan yang menghubungkan besaran diketahui dengan yang ditanyakan.</li>
-    <li>Susun data ke bentuk yang diminta kaidah (samakan satuan, rapikan tanda, kelompokkan suku sejenis bila ada).</li>
-    <li>Jalankan prosedur baris demi baris; di setiap pergantian baris, sebutkan kaidah yang dipakai agar pengerjaan dapat diaudit.</li>
-    <li>Nilai hasil dengan dua cara: taksiran kewajaran dan pengerjaan balik dari jawaban menuju data awal.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Contoh terpandu pada subbab ini menuntaskan satu kasus retrofit — penggantian impeller dari awal sampai akhir: rumusan soal, penerapan pakem titik kerja pompa adalah perpotongan kurva pompa dan sistem pada retrofit — penggantian impeller, re-rating, upgrade anti-surge, sampai penafsiran hasil — setiap baris hitungan diberi keterangan kaidah yang sedang dipakai.</p>
-  <ul>
-    <li>Kerjakan soal dengan pola contoh tetapi data retrofit — penggantian impeller yang baru; kunci hanya memuat hasil akhir, jadi langkah harus ditulis lengkap.</li>
-    <li>Buat satu soal setara tentang retrofit — penggantian impeller, re-rating, upgrade anti-surge dari konteks bab ini, tukarkan dengan pembaca lain, dan nilai pengerjaannya memakai daftar periksa subbab ini.</li>
-    <li>Tutup subbab dengan satu soal campuran yang memadukan subbab ini dengan subbab sebelumnya dalam bab yang sama.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Di sini besaran dan hubungan kunci pada retrofit — penggantian impeller, re-rating, upgrade anti-surge dibatasi pada pokok judul subbab ini saja. Ruang subbab sebelumnya ("Batas keabsahan dan kegagalan model retrofit — penggantian impeller, re-rating, upgrade anti-surge") dan subbab berikutnya ("Teknik pengukuran yang terkait dengan retrofit — penggantian impeller, re-rating, upgrade anti-surge") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Batas keabsahan dan kegagalan model retrofit — penggantian impeller, re-rating, upgrade anti-surge" sebagai bekal masuk; tanpa bekal itu, retrofit — penggantian impeller, re-rating, upgrade anti-surge kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Teknik pengukuran yang terkait dengan retrofit — penggantian impeller, re-rating, upgrade anti-surge", yang memakai pokok ini sebagai langkah awal pengerjaannya. Kedudukan subbab ini pada cabang Konversi Energi dan Termofluida ditopang oleh pakem hukum afinitas: Q sebanding N, H sebanding N kuadrat, P sebanding N pangkat tiga; dari simpul itulah jalur belajar diteruskan ke pokok lain yang memakai hasil retrofit — penggantian impeller, re-rating, upgrade anti-surge sebagai bahan mentahnya.</p>
-
-  <h4>Kesalahan umum</h4>
-  <p>Notasi pada retrofit — penggantian impeller, re-rating, upgrade anti-surge rawan disalahbaca ketika lambang yang sama dipakai untuk dua makna berbeda saat konteksnya bergeser di dalam besaran dan hubungan kunci pada retrofit — penggantian impeller, re-rating, upgrade anti-surge. Subbab ini menegaskan kembali arti tiap lambang saat pertama muncul, menekankan pakem NPSHa harus melebihi NPSHr agar tidak kavitasi, dan menutup dengan daftar kekeliruan tulis yang wajib dihindari pembaca.</p>
-
+  <h4>Tujuan</h4><p>Menilai keselarasan waktu tunggu manufaktur mesin terhadap jendela pemeliharaan tahunan pabrik (turnaround).</p>
+  <h4>Poin bahasan</h4><p>Trade-off antara waktu tunggu panjang unit baru (lead time 24–48 minggu) versus kecepatan pengerjaan retrofit lokal (6–12 minggu).</p>
+  <h4>Definisi &amp; notasi</h4><p>Risiko biaya = peluang keterlambatan × kerugian produksi per hari; rujukan Gülich (2020).</p>
+  <h4>Rumus &amp; prosedur</h4><p>Langkah 1) dapatkan konfirmasi lead time realistis dari pemasok, 2) cocokkan dengan jadwal shutdown pabrik yang sudah dikunci, 3) siapkan skema kontinjensi jika pengiriman molor.</p>
+  <h4>Contoh &amp; latihan</h4><p>Contoh: kehilangan produksi kilang 20.000 dolar AS per hari membuat keterlambatan pengiriman unit baru selama 10 hari langsung menghapus keuntungan efisiensi listrik selama dua tahun penuh. Latihan: sebutkan strategi mitigasi agar proyek penggantian tidak memperpanjang durasi turnaround.</p>
+  <h4>Batas Cakupan</h4><p>Tidak membahas metode jalur kritis (CPM) manajemen proyek secara menyeluruh.</p>
+  <h4>Keterkaitan</h4><p>Menghubungkan data pemasok (Bab 8) dengan realitas eksekusi lapangan (Bab 13).</p>
+  <h4>Kesalahan umum</h4><p>Menyusun jadwal instalasi pompa baru tanpa menyisakan buffer waktu pengiriman dan uji coba di pabrik vendor.</p>
   </details>
-
   <details>
-  <summary><h3>D. Teknik pengukuran yang terkait dengan retrofit — penggantian impeller, re-rating, upgrade anti-surge</h3></summary>
-
+  <summary><h3>D. Pembobotan Multi-Kriteria untuk Keputusan Manajemen</h3></summary>
+  <p><strong>Catatan:</strong> Fokus subbab ini adalah mengubah pertimbangan teknis, ekonomi, keselamatan, dan keandalan menjadi skor keputusan yang transparan.</p>
   <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan retrofit — penggantian impeller, re-rating, upgrade anti-surge secara tepat dalam rangkaian besaran dan hubungan kunci pada retrofit — penggantian impeller, re-rating, upgrade anti-surge. Pada akhir subbab, pembaca sanggup membedakan retrofit — penggantian impeller dari re-rating dan memilih pendekatan yang tepat untuk masing-masing di dalam besaran dan hubungan kunci pada retrofit — penggantian impeller, re-rating, upgrade anti-surge.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok teknik pengukuran yang terkait dengan retrofit — penggantian impeller dalam besaran dan hubungan kunci pada retrofit — penggantian impeller, re-rating, upgrade anti-surge</li>
-    <li>Pokok re-rating pada subbab ini</li>
-    <li>Pokok upgrade anti-surge pada subbab ini</li>
-    <li>Kerangka: NPSHa harus melebihi NPSHr agar tidak kavitasi; kerangka kerja terkait: surge pada kompresor: aliran balik berkala yang merusak</li>
-    <li>Fokus bahasan: penerapannya pada contoh dalam bab yang sama</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Pengertian pokok yang dikunci di subbab ini ialah retrofit — penggantian impeller, re-rating, upgrade anti-surge, dibaca persis dalam pakem kelompok Turbin, Pompa, dan Kompresor: kecepatan spesifik memilih jenis mesin untuk duty tertentu. Pembaca dikenalkan pada kosakata pokoknya — retrofit — penggantian impeller; re-rating; upgrade anti-surge — beserta notasi penulisannya sebelum masuk ke pengerjaan. Bila satu lambang muncul dalam dua konteks di besaran dan hubungan kunci pada retrofit — penggantian impeller, re-rating, upgrade anti-surge, perbedaannya ditandai secara eksplisit agar tidak terbawa keliru ke subbab berikutnya.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Rumus tumpuan subbab ini adalah pakem kelompok berikut: titik kerja pompa adalah perpotongan kurva pompa dan sistem. Hubungan itu dipakai hanya setelah syarat pada data terpenuhi, bukan dihafal lepas dari konteks retrofit — penggantian impeller, re-rating, upgrade anti-surge.</p>
-  <ul>
-    <li>Catat besaran yang diketahui dan yang ditanyakan pada retrofit — penggantian impeller, re-rating, upgrade anti-surge, lengkap dengan satuan dan tandanya.</li>
-    <li>Tentukan kaidah dari pakem di atas yang syaratnya cocok dengan data; bila syaratnya tidak terpenuhi, kembali ke definisi pada label sebelumnya.</li>
-    <li>Ganti nilai ke dalam rumus selangkah demi selangkah — satu baris untuk satu operasi — supaya titik kekeliruan mudah dilacak.</li>
-    <li>Periksa hasil dengan taksiran kasar dan dengan memasukkannya kembali ke hubungan awal; hasil baru diterima bila kedua pemeriksaan itu lolos.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Contoh yang dikerjakan sampai tuntas memakai sebuah soal terstruktur tentang besaran dan hubungan kunci pada retrofit — penggantian impeller, re-rating, upgrade anti-surge yang memuat retrofit — penggantian impeller: diketahui dan ditanyakan ditulis lebih dulu, pakem kurva kinerja pompa: head, efisiensi, daya terhadap debit diterapkan pada retrofit — penggantian impeller, re-rating, upgrade anti-surge baris demi baris disertai alasan tiap langkah, dan hasil akhirnya ditafsirkan kembali ke bunyi soal — tidak berhenti pada angka.</p>
-  <ul>
-    <li>Soal tiruan: kerjakan kembali contoh dengan data pada retrofit — penggantian impeller diganti; selesaikan sebelum membuka pembahasan.</li>
-    <li>Soal ubahan: tukar besaran yang ditanyakan pada retrofit — penggantian impeller, re-rating, upgrade anti-surge, lalu tunjukkan langkah mana yang berubah karenanya.</li>
-    <li>Soal penalaran: periksa pengerjaan teman yang disediakan di subbab ini, temukan baris pertamanya yang keliru, dan perbaiki dengan alasan tertulis.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Ruang lingkup subbab ini ialah pokok judulnya di dalam besaran dan hubungan kunci pada retrofit — penggantian impeller, re-rating, upgrade anti-surge. Ruang subbab sebelumnya ("Salah tafsir yang lazim mengenai retrofit — penggantian impeller, re-rating, upgrade anti-surge") dan subbab berikutnya ("Perbandingan dengan pendekatan lain dalam retrofit — penggantian impeller, re-rating, upgrade anti-surge") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Salah tafsir yang lazim mengenai retrofit — penggantian impeller, re-rating, upgrade anti-surge" sebagai bekal masuk; tanpa bekal itu, retrofit — penggantian impeller, re-rating, upgrade anti-surge kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Perbandingan dengan pendekatan lain dalam retrofit — penggantian impeller, re-rating, upgrade anti-surge", yang memakai pokok ini sebagai langkah awal pengerjaannya. Pada peta cabang Konversi Energi dan Termofluida, pokok ini bertumpu pada pakem hukum afinitas: Q sebanding N, H sebanding N kuadrat, P sebanding N pangkat tiga dan menjadi prasyarat membaca pakem lain dalam bab yang sama.</p>
-
-  <h4>Kesalahan umum</h4>
-  <p>Kekeliruan yang paling sering muncul pada retrofit — penggantian impeller, re-rating, upgrade anti-surge ialah melompat ke hitungan sebelum memeriksa syarat kaidah yang dipakai (titik kerja pompa adalah perpotongan kurva pompa dan sistem); hasilnya tampak rapi padahal tidak berlaku. Subbab ini menandai titik periksa syarat itu secara eksplisit dan menampilkan satu pengerjaan keliru yang lalu diperbaiki baris demi baris.</p>
-
+  <h4>Tujuan</h4><p>Mengubah pertimbangan teknis, ekonomi, keselamatan, dan keandalan menjadi skor keputusan yang transparan.</p>
+  <h4>Poin bahasan</h4><p>Penggunaan matriks keputusan berbobot (weighted scoring matrix) untuk membandingkan opsi tanpa perbaikan, revamp, dan replacement.</p>
+  <h4>Definisi &amp; notasi</h4><p>Skor = Σ (bobot_i × nilai_i) dengan Σ bobot_i = 100%; rujukan Karassik et al. (2008).</p>
+  <h4>Rumus &amp; prosedur</h4><p>Langkah 1) sepakati bobot tiap kriteria bersama tim operasi, pemeliharaan, dan keuangan, 2) beri nilai 1–5 berdasarkan data terukur, 3) uji apakah perubahan bobot 10% mengubah peringkat pemenang.</p>
+  <h4>Contoh &amp; latihan</h4><p>Contoh: dengan bobot LCC 35%, keandalan 25%, jadwal 20%, keselamatan 15%, dan kemudahan perawatan 5%, opsi revamp pompa berumur 10 tahun memperoleh skor 4,1 vs replacement 3,6. Latihan: susun ulang peringkat jika kriteria keandalan dinaikkan menjadi 45% akibat riwayat kegagalan berulang.</p>
+  <h4>Batas Cakupan</h4><p>Tidak membahas teori utilitas multi-atribut statistik lanjutan.</p>
+  <h4>Keterkaitan</h4><p>Menjadi template pengambilan keputusan untuk seluruh studi kasus Bab 9–12.</p>
+  <h4>Kesalahan umum</h4><p>Mengisi bobot matriks secara subjektif hanya untuk membenarkan merek mesin yang sudah disukai sebelumnya.</p>
   </details>
-
   <details>
-  <summary><h3>E. Perbandingan dengan pendekatan lain dalam retrofit — penggantian impeller, re-rating, upgrade anti-surge</h3></summary>
-
+  <summary><h3>E. Dampak Standardisasi Suku Cadang di Dalam Pabrik</h3></summary>
+  <p><strong>Catatan:</strong> Fokus subbab ini adalah mempertimbangkan penghematan inventaris gudang bila unit pengganti disamakan dengan populasi mesin yang sudah ada.</p>
   <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan retrofit — penggantian impeller, re-rating, upgrade anti-surge secara tepat dalam rangkaian besaran dan hubungan kunci pada retrofit — penggantian impeller, re-rating, upgrade anti-surge. Tujuan ini terukur dari langkah tertulis yang lengkap pada soal setara mengenai retrofit — penggantian impeller — bukan dari jawaban akhir yang ditebak tanpa alasan.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok perbandingan dengan pendekatan lain dalam retrofit — penggantian impeller dalam besaran dan hubungan kunci pada retrofit — penggantian impeller, re-rating, upgrade anti-surge</li>
-    <li>Pokok re-rating pada subbab ini</li>
-    <li>Pokok upgrade anti-surge pada subbab ini</li>
-    <li>Kerangka: NPSHa harus melebihi NPSHr agar tidak kavitasi; dimensi hitung terkait: surge pada kompresor: aliran balik berkala yang merusak</li>
-    <li>Fokus bahasan: butir yang diteruskan dari pokok ini ke subbab berikutnya</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Pengertian pokok yang dikunci di subbab ini ialah retrofit — penggantian impeller, re-rating, upgrade anti-surge, dibaca persis dalam pakem kelompok Turbin, Pompa, dan Kompresor: kurva kinerja pompa: head, efisiensi, daya terhadap debit. Unsur istilah yang menyusunnya (retrofit — penggantian impeller; re-rating; upgrade anti-surge) diurai lebih dulu, sebab kekeliruan pada besaran dan hubungan kunci pada retrofit — penggantian impeller, re-rating, upgrade anti-surge umumnya berawal dari istilah yang tertukar. Setiap lambang diperkenalkan bersama nama besaran dan satuannya, lalu dipertahankan maknanya sampai bab berakhir.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Rumus tumpuan subbab ini adalah pakem kelompok berikut: persamaan Euler turbomachine dari segitiga kecepatan. Hubungan itu dipakai hanya setelah syarat pada data terpenuhi, bukan dihafal lepas dari konteks retrofit — penggantian impeller, re-rating, upgrade anti-surge.</p>
-  <ul>
-    <li>Catat besaran yang diketahui dan yang ditanyakan pada retrofit — penggantian impeller, re-rating, upgrade anti-surge, lengkap dengan satuan dan tandanya.</li>
-    <li>Tentukan kaidah dari pakem di atas yang syaratnya cocok dengan data; bila syaratnya tidak terpenuhi, kembali ke definisi pada label sebelumnya.</li>
-    <li>Ganti nilai ke dalam rumus selangkah demi selangkah — satu baris untuk satu operasi — supaya titik kekeliruan mudah dilacak.</li>
-    <li>Periksa hasil dengan taksiran kasar dan dengan memasukkannya kembali ke hubungan awal; hasil baru diterima bila kedua pemeriksaan itu lolos.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Contoh yang dikerjakan sampai tuntas memakai sebuah soal terstruktur tentang besaran dan hubungan kunci pada retrofit — penggantian impeller, re-rating, upgrade anti-surge yang memuat retrofit — penggantian impeller: diketahui dan ditanyakan ditulis lebih dulu, pakem surge pada kompresor: aliran balik berkala yang merusak diterapkan pada retrofit — penggantian impeller, re-rating, upgrade anti-surge baris demi baris disertai alasan tiap langkah, dan hasil akhirnya ditafsirkan kembali ke bunyi soal — tidak berhenti pada angka.</p>
-  <ul>
-    <li>Soal tiruan: kerjakan kembali contoh dengan data pada retrofit — penggantian impeller diganti; selesaikan sebelum membuka pembahasan.</li>
-    <li>Soal ubahan: tukar besaran yang ditanyakan pada retrofit — penggantian impeller, re-rating, upgrade anti-surge, lalu tunjukkan langkah mana yang berubah karenanya.</li>
-    <li>Soal penalaran: periksa pengerjaan teman yang disediakan di subbab ini, temukan baris pertamanya yang keliru, dan perbaiki dengan alasan tertulis.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Subbab ini hanya membahas pokok pada judulnya dalam besaran dan hubungan kunci pada retrofit — penggantian impeller, re-rating, upgrade anti-surge. Ruang subbab sebelumnya ("Teknik pengukuran yang terkait dengan retrofit — penggantian impeller, re-rating, upgrade anti-surge") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Teknik pengukuran yang terkait dengan retrofit — penggantian impeller, re-rating, upgrade anti-surge" sebagai bekal masuk; tanpa bekal itu, retrofit — penggantian impeller, re-rating, upgrade anti-surge kehilangan titik berangkatnya. Sebagai subbab penutup bab, pokok ini merangkum bekal besaran dan hubungan kunci pada retrofit — penggantian impeller, re-rating, upgrade anti-surge untuk dipakai pada bab berikutnya, "Besaran dan hubungan kunci pada LCC (life cycle cost)". Pada peta cabang Konversi Energi dan Termofluida, pokok ini bertumpu pada pakem titik kerja pompa adalah perpotongan kurva pompa dan sistem dan menjadi prasyarat membaca pakem lain dalam bab yang sama.</p>
-
+  <h4>Tujuan</h4><p>Mempertimbangkan penghematan inventaris gudang bila unit pengganti disamakan dengan populasi mesin yang sudah ada.</p>
+  <h4>Poin bahasan</h4><p>Konsep interoperabilitas bantalan, mechanical seal, dan kopling dalam satu keluarga pompa di pabrik.</p>
+  <h4>Definisi &amp; notasi</h4><p>Pengurangan stok penyangga (spare parts pooling); rujukan Gülich (2020).</p>
+  <h4>Rumus &amp; prosedur</h4><p>Langkah 1) petakan merek dan ukuran segel mekanis dari pompa sejenis di area pabrik, 2) hitung penghematan modal kerja bila tidak perlu menambah kode suku cadang baru, 3) nilai juga risiko ketergantungan pada satu vendor.</p>
+  <h4>Contoh &amp; latihan</h4><p>Contoh: menyeragamkan mechanical seal ukuran cartridge pada 8 pompa pendingin memangkas biaya simpan suku cadang gudang sekitar 30% dan mempercepat pelatihan teknisi lapangan. Latihan: sebutkan satu risiko utama jika seluruh mesin kritis pabrik bergantung pada satu pemasok tunggal.</p>
+  <h4>Batas Cakupan</h4><p>Tidak membahas manajemen logistik pergudangan ERP.</p>
+  <h4>Keterkaitan</h4><p>Menyempurnakan analisis biaya kepemilikan total (TCO) pada studi kasus pabrik.</p>
+  <h4>Kesalahan umum</h4><p>Membeli unit termurah dari vendor asing yang belum memiliki jaringan suku cadang dan layanan purna jual lokal.</p>
   </details>
-
 </details>
 
 <details>
-<summary><h2>Bab 8: Besaran dan hubungan kunci pada LCC (life cycle cost)</h2></summary>
-
-<p><em>Konteks bab:</em> Bab ini berada dalam buku "Memilih dan Mengganti: Studi Kasus Seleksi dan Retrofit" (Bidang Teknik Mesin, cabang Konversi Energi dan Termofluida, kelompok Turbin, Pompa, dan Kompresor). Isi bab bergerak melalui pengertian LCC (life cycle cost) dan kedudukannya dalam bab ini; Besaran penentu dan hubungan dasar LCC (life cycle cost); Bukti, data, dan contoh pendukung LCC (life cycle cost); Batas keabsahan dan kegagalan model LCC (life cycle cost). Uraian lengkapnya mengikuti Batas Cakupan buku yang tertulis pada awal berkas, dengan besaran dan hubungan kunci pada LCC (life cycle cost) sebagai benang merah bahasannya.</p>
-
+<summary><h2>Bab 8: Membaca dan Meninjau Vendor Data Sheet secara Kritis</h2></summary>
+<p><strong>Catatan:</strong> Bab ini melatih pembaca memverifikasi klaim performa, toleransi uji, dan kelengkapan batas operasi yang tertulis pada lembar data pemasok sebelum menerbitkan pesanan pembelian.</p>
   <details>
-  <summary><h3>A. Pengertian LCC (life cycle cost) dan kedudukannya dalam bab ini</h3></summary>
-
+  <summary><h3>A. Verifikasi Titik Jaminan (Guaranteed Point) dan Toleransi Uji</h3></summary>
+  <p><strong>Catatan:</strong> Fokus subbab ini adalah memastikan titik garansi kinerja sesuai beban normal aktual serta memahami toleransi uji yang diizinkan vendor.</p>
   <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan LCC (life cycle cost) secara tepat dalam rangkaian besaran dan hubungan kunci pada LCC (life cycle cost). Tujuan ini terukur dari langkah tertulis yang lengkap pada soal setara mengenai LCC (life cycle cost) — bukan dari jawaban akhir yang ditebak tanpa alasan.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok pengertian LCC (life cycle cost) dalam besaran dan hubungan kunci pada LCC (life cycle cost)</li>
-    <li>Pokok kedudukannya dalam bab ini pada subbab ini</li>
-    <li>Kerangka: NPSHa harus melebihi NPSHr agar tidak kavitasi; dimensi hitung terkait: titik kerja pompa adalah perpotongan kurva pompa dan sistem</li>
-    <li>Fokus bahasan: penerapannya pada contoh dalam bab yang sama</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Pengertian pokok yang dikunci di subbab ini ialah LCC (life cycle cost), dibaca persis dalam pakem kelompok Turbin, Pompa, dan Kompresor: titik kerja pompa adalah perpotongan kurva pompa dan sistem. Pembaca dikenalkan pada kosakata pokoknya — LCC (life cycle cost) — beserta notasi penulisannya sebelum masuk ke pengerjaan. Bila satu lambang muncul dalam dua konteks di besaran dan hubungan kunci pada LCC (life cycle cost), perbedaannya ditandai secara eksplisit agar tidak terbawa keliru ke subbab berikutnya.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Rumus tumpuan subbab ini adalah pakem kelompok berikut: hukum afinitas: Q sebanding N, H sebanding N kuadrat, P sebanding N pangkat tiga. Hubungan itu dipakai hanya setelah syarat pada data terpenuhi, bukan dihafal lepas dari konteks LCC (life cycle cost).</p>
-  <ul>
-    <li>Catat besaran yang diketahui dan yang ditanyakan pada LCC (life cycle cost), lengkap dengan satuan dan tandanya.</li>
-    <li>Tentukan kaidah dari pakem di atas yang syaratnya cocok dengan data; bila syaratnya tidak terpenuhi, kembali ke definisi pada label sebelumnya.</li>
-    <li>Ganti nilai ke dalam rumus selangkah demi selangkah — satu baris untuk satu operasi — supaya titik kekeliruan mudah dilacak.</li>
-    <li>Periksa hasil dengan taksiran kasar dan dengan memasukkannya kembali ke hubungan awal; hasil baru diterima bila kedua pemeriksaan itu lolos.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Contoh yang dikerjakan sampai tuntas memakai sebuah soal terstruktur tentang besaran dan hubungan kunci pada LCC (life cycle cost) yang memuat LCC (life cycle cost): diketahui dan ditanyakan ditulis lebih dulu, pakem surge pada kompresor: aliran balik berkala yang merusak diterapkan pada LCC (life cycle cost) baris demi baris disertai alasan tiap langkah, dan hasil akhirnya ditafsirkan kembali ke bunyi soal — tidak berhenti pada angka.</p>
-  <ul>
-    <li>Soal tiruan: kerjakan kembali contoh dengan data pada LCC (life cycle cost) diganti; selesaikan sebelum membuka pembahasan.</li>
-    <li>Soal ubahan: tukar besaran yang ditanyakan pada LCC (life cycle cost), lalu tunjukkan langkah mana yang berubah karenanya.</li>
-    <li>Soal penalaran: periksa pengerjaan teman yang disediakan di subbab ini, temukan baris pertamanya yang keliru, dan perbaiki dengan alasan tertulis.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Ruang lingkup subbab ini ialah pokok judulnya di dalam besaran dan hubungan kunci pada LCC (life cycle cost). Ruang subbab berikutnya ("Besaran penentu dan hubungan dasar LCC (life cycle cost)") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Sebagai subbab pembuka, LCC (life cycle cost) meletakkan bekal bagi seluruh rangkaian besaran dan hubungan kunci pada LCC (life cycle cost). Ke depan, hasilnya diteruskan ke "Besaran penentu dan hubungan dasar LCC (life cycle cost)", yang memakai pokok ini sebagai langkah awal pengerjaannya. Pada peta cabang Konversi Energi dan Termofluida, pokok ini bertumpu pada pakem kurva kinerja pompa: head, efisiensi, daya terhadap debit dan menjadi prasyarat membaca pakem lain dalam bab yang sama.</p>
-
+  <h4>Tujuan</h4><p>Memastikan titik garansi kinerja sesuai beban normal aktual serta memahami toleransi uji yang diizinkan vendor.</p>
+  <h4>Poin bahasan</h4><p>Interpretasi nilai efisiensi, head, aliran, dan daya poros pada kurva penawaran terhadap toleransi uji penerimaan pabrik.</p>
+  <h4>Definisi &amp; notasi</h4><p>ΔH, ΔQ, Δη toleransi uji penerimaan (umumnya kelas 1B/2B mengacu pada panduan uji hidrolik industri); rujukan Gülich (2020).</p>
+  <h4>Rumus &amp; prosedur</h4><p>Langkah 1) cocokkan titik jaminan vendor terhadap beban normal proses, 2) cek apakah efisiensi yang dikutip berlaku pada titik normal atau hanya titik BEP, 3) periksa batas toleransi negatif efisiensi yang diperbolehkan kontrak.</p>
+  <h4>Contoh &amp; latihan</h4><p>Contoh: penawaran vendor yang menampilkan efisiensi puncak 84% pada 120 m^3/h ternyata hanya memberikan 76% pada beban normal pabrik sebesar 85 m^3/h sehingga memboroskan daya listrik. Latihan: jelaskan perbedaan antara garansi daya poros maksimum dan garansi efisiensi hidrolik.</p>
+  <h4>Batas Cakupan</h4><p>Tidak membahas pasal hukum denda keterlambatan kontrak maupun rincian standar uji API/ASME penuh.</p>
+  <h4>Keterkaitan</h4><p>Menggunakan persyaratan kebutuhan proses (Bab 1B) untuk menyaring penawaran teknis vendor.</p>
+  <h4>Kesalahan umum</h4><p>Menerima angka efisiensi tertinggi di brosur tanpa memeriksa apakah angka tersebut berada pada titik operasi harian pabrik.</p>
   </details>
-
   <details>
-  <summary><h3>B. Besaran penentu dan hubungan dasar LCC (life cycle cost)</h3></summary>
-
+  <summary><h3>B. Memeriksa Kurva H–Q, Daya, NPSH_R, dan Zona Operasi Minimum</h3></summary>
+  <p><strong>Catatan:</strong> Fokus subbab ini adalah mengidentifikasi bentuk kurva yang stabil serta batas operasi aliran rendah (MCSF) pada data pemasok.</p>
   <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan LCC (life cycle cost) secara tepat dalam rangkaian besaran dan hubungan kunci pada LCC (life cycle cost). Pembaca dinyatakan tuntas bila sanggup memeriksa kewajaran hasil LCC (life cycle cost) dan menunjukkan letak kekeliruan pada pengerjaan yang sengaja dibuat menyimpang.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok besaran penentu dalam besaran dan hubungan kunci pada LCC (life cycle cost)</li>
-    <li>Pokok hubungan dasar LCC (life cycle cost) pada subbab ini</li>
-    <li>Kerangka: hukum afinitas: Q sebanding N, H sebanding N kuadrat, P sebanding N pangkat tiga; dimensi hitung terkait: kecepatan spesifik memilih jenis mesin untuk duty tertentu</li>
-    <li>Fokus bahasan: butir yang diteruskan dari pokok ini ke subbab berikutnya</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Pengertian pokok yang dikunci di subbab ini ialah LCC (life cycle cost), dibaca persis dalam pakem kelompok Turbin, Pompa, dan Kompresor: persamaan Euler turbomachine dari segitiga kecepatan. Istilah penyusunnya — LCC (life cycle cost) — didefinisikan satu per satu sebelum dipakai, dan istilah yang mirip tetapi berlainan makna ditegaskan batasnya terhadap pokok tetangga di dalam besaran dan hubungan kunci pada LCC (life cycle cost). Notasi serta singkatan ditulis lengkap saat pertama kali muncul (nama besaran, simbol, dan satuannya bila ada), kemudian dipakai secara konsisten sampai akhir bab; lambang yang sama tidak dibiarkan bergeser arti antar subbab.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Rumus tumpuan subbab ini adalah pakem kelompok berikut: kurva kinerja pompa: head, efisiensi, daya terhadap debit. Hubungan itu dipakai hanya setelah syarat pada data terpenuhi, bukan dihafal lepas dari konteks LCC (life cycle cost).</p>
-  <ul>
-    <li>Catat besaran yang diketahui dan yang ditanyakan pada LCC (life cycle cost), lengkap dengan satuan dan tandanya.</li>
-    <li>Tentukan kaidah dari pakem di atas yang syaratnya cocok dengan data; bila syaratnya tidak terpenuhi, kembali ke definisi pada label sebelumnya.</li>
-    <li>Ganti nilai ke dalam rumus selangkah demi selangkah — satu baris untuk satu operasi — supaya titik kekeliruan mudah dilacak.</li>
-    <li>Periksa hasil dengan taksiran kasar dan dengan memasukkannya kembali ke hubungan awal; hasil baru diterima bila kedua pemeriksaan itu lolos.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Contoh yang dikerjakan sampai tuntas memakai sebuah soal terstruktur tentang besaran dan hubungan kunci pada LCC (life cycle cost) yang memuat LCC (life cycle cost): diketahui dan ditanyakan ditulis lebih dulu, pakem kecepatan spesifik memilih jenis mesin untuk duty tertentu diterapkan pada LCC (life cycle cost) baris demi baris disertai alasan tiap langkah, dan hasil akhirnya ditafsirkan kembali ke bunyi soal — tidak berhenti pada angka.</p>
-  <ul>
-    <li>Soal tiruan: kerjakan kembali contoh dengan data pada LCC (life cycle cost) diganti; selesaikan sebelum membuka pembahasan.</li>
-    <li>Soal ubahan: tukar besaran yang ditanyakan pada LCC (life cycle cost), lalu tunjukkan langkah mana yang berubah karenanya.</li>
-    <li>Soal penalaran: periksa pengerjaan teman yang disediakan di subbab ini, temukan baris pertamanya yang keliru, dan perbaiki dengan alasan tertulis.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Subbab ini hanya membahas pokok pada judulnya dalam besaran dan hubungan kunci pada LCC (life cycle cost). Ruang subbab sebelumnya ("Pengertian LCC (life cycle cost) dan kedudukannya dalam bab ini") dan subbab berikutnya ("Bukti, data, dan contoh pendukung LCC (life cycle cost)") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Pengertian LCC (life cycle cost) dan kedudukannya dalam bab ini" sebagai bekal masuk; tanpa bekal itu, LCC (life cycle cost) kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Bukti, data, dan contoh pendukung LCC (life cycle cost)", yang memakai pokok ini sebagai langkah awal pengerjaannya. Pada peta cabang Konversi Energi dan Termofluida, pokok ini bertumpu pada pakem hukum afinitas: Q sebanding N, H sebanding N kuadrat, P sebanding N pangkat tiga dan menjadi prasyarat membaca pakem lain dalam bab yang sama.</p>
-
-  <h4>Kesalahan umum</h4>
-  <p>Kekeliruan yang paling sering muncul pada LCC (life cycle cost) ialah melompat ke hitungan sebelum memeriksa syarat kaidah yang dipakai (kurva kinerja pompa: head, efisiensi, daya terhadap debit); hasilnya tampak rapi padahal tidak berlaku. Subbab ini menandai titik periksa syarat itu secara eksplisit dan menampilkan satu pengerjaan keliru yang lalu diperbaiki baris demi baris.</p>
-
+  <h4>Tujuan</h4><p>Mengidentifikasi bentuk kurva yang stabil serta batas operasi aliran rendah (MCSF) pada data pemasok.</p>
+  <h4>Poin bahasan</h4><p>Perbedaan kurva stabil (turun monotonik dari shut-off ke run-out) versus kurva melandai/punuk (drooping curve) yang rawan osilasi paralel.</p>
+  <h4>Definisi &amp; notasi</h4><p>MCSF = Minimum Continuous Stable Flow; Margin NPSH = NPSH_A − NPSH_R; rujukan Karassik et al. (2008).</p>
+  <h4>Rumus &amp; prosedur</h4><p>Langkah 1) pastikan head shut-off selalu lebih tinggi daripada head pada titik BEP, 2) periksa margin NPSH_A terhadap NPSH_R pada titik run-out (bukan hanya BEP), 3) pastikan beban normal berada jauh di atas nilai MCSF.</p>
+  <h4>Contoh &amp; latihan</h4><p>Contoh: pompa dengan kurva drooping berisiko berosilasi parah ketika dioperasikan paralel pada head tinggi karena satu titik head memiliki dua nilai debit berbeda. Latihan: mengapa margin NPSH wajib dicek pada aliran maksimum, bukan sekadar aliran normal?</p>
+  <h4>Batas Cakupan</h4><p>Tidak membahas teori stabilitas dinamika fluida transien.</p>
+  <h4>Keterkaitan</h4><p>Menyambungkan prinsip seleksi kurva (Bab 1–2) dengan evaluasi tender nyata.</p>
+  <h4>Kesalahan umum</h4><p>Hanya membaca tabel satu baris titik desain tanpa memplot atau memeriksa keseluruhan bentuk kurva performa.</p>
   </details>
-
   <details>
-  <summary><h3>C. Bukti, data, dan contoh pendukung LCC (life cycle cost)</h3></summary>
-
+  <summary><h3>C. Validasi Material Bagian Basah (Wetted Parts) dan Segel</h3></summary>
+  <p><strong>Catatan:</strong> Fokus subbab ini adalah memastikan ketahanan korosi dan erosi material casing, impeller, poros, serta elastomer segel terhadap fluida proses.</p>
   <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan LCC (life cycle cost) secara tepat dalam rangkaian besaran dan hubungan kunci pada LCC (life cycle cost). Pembaca dinyatakan tuntas bila sanggup memeriksa kewajaran hasil LCC (life cycle cost) dan menunjukkan letak kekeliruan pada pengerjaan yang sengaja dibuat menyimpang.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok bukti dalam besaran dan hubungan kunci pada LCC (life cycle cost)</li>
-    <li>Pokok data pada subbab ini</li>
-    <li>Pokok dan contoh pendukung LCC (life cycle cost) pada subbab ini</li>
-    <li>Kerangka: titik kerja pompa adalah perpotongan kurva pompa dan sistem; dimensi hitung terkait: hukum afinitas: Q sebanding N, H sebanding N kuadrat, P sebanding N pangkat tiga</li>
-    <li>Fokus bahasan: butir yang diteruskan dari pokok ini ke subbab berikutnya</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Pengertian pokok yang dikunci di subbab ini ialah LCC (life cycle cost), dibaca persis dalam pakem kelompok Turbin, Pompa, dan Kompresor: kecepatan spesifik memilih jenis mesin untuk duty tertentu. Pembaca dikenalkan pada kosakata pokoknya — LCC (life cycle cost) — beserta notasi penulisannya sebelum masuk ke pengerjaan. Bila satu lambang muncul dalam dua konteks di besaran dan hubungan kunci pada LCC (life cycle cost), perbedaannya ditandai secara eksplisit agar tidak terbawa keliru ke subbab berikutnya.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Rumus tumpuan subbab ini adalah pakem kelompok berikut: surge pada kompresor: aliran balik berkala yang merusak. Hubungan itu dipakai hanya setelah syarat pada data terpenuhi, bukan dihafal lepas dari konteks LCC (life cycle cost).</p>
-  <ul>
-    <li>Catat besaran yang diketahui dan yang ditanyakan pada LCC (life cycle cost), lengkap dengan satuan dan tandanya.</li>
-    <li>Tentukan kaidah dari pakem di atas yang syaratnya cocok dengan data; bila syaratnya tidak terpenuhi, kembali ke definisi pada label sebelumnya.</li>
-    <li>Ganti nilai ke dalam rumus selangkah demi selangkah — satu baris untuk satu operasi — supaya titik kekeliruan mudah dilacak.</li>
-    <li>Periksa hasil dengan taksiran kasar dan dengan memasukkannya kembali ke hubungan awal; hasil baru diterima bila kedua pemeriksaan itu lolos.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Contoh yang dikerjakan sampai tuntas memakai sebuah soal terstruktur tentang besaran dan hubungan kunci pada LCC (life cycle cost) yang memuat LCC (life cycle cost): diketahui dan ditanyakan ditulis lebih dulu, pakem persamaan Euler turbomachine dari segitiga kecepatan diterapkan pada LCC (life cycle cost) baris demi baris disertai alasan tiap langkah, dan hasil akhirnya ditafsirkan kembali ke bunyi soal — tidak berhenti pada angka.</p>
-  <ul>
-    <li>Soal tiruan: kerjakan kembali contoh dengan data pada LCC (life cycle cost) diganti; selesaikan sebelum membuka pembahasan.</li>
-    <li>Soal ubahan: tukar besaran yang ditanyakan pada LCC (life cycle cost), lalu tunjukkan langkah mana yang berubah karenanya.</li>
-    <li>Soal penalaran: periksa pengerjaan teman yang disediakan di subbab ini, temukan baris pertamanya yang keliru, dan perbaiki dengan alasan tertulis.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Ruang lingkup subbab ini ialah pokok judulnya di dalam besaran dan hubungan kunci pada LCC (life cycle cost). Ruang subbab sebelumnya ("Besaran penentu dan hubungan dasar LCC (life cycle cost)") dan subbab berikutnya ("Batas keabsahan dan kegagalan model LCC (life cycle cost)") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Besaran penentu dan hubungan dasar LCC (life cycle cost)" sebagai bekal masuk; tanpa bekal itu, LCC (life cycle cost) kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Batas keabsahan dan kegagalan model LCC (life cycle cost)", yang memakai pokok ini sebagai langkah awal pengerjaannya. Pada peta cabang Konversi Energi dan Termofluida, pokok ini bertumpu pada pakem titik kerja pompa adalah perpotongan kurva pompa dan sistem dan menjadi prasyarat membaca pakem lain dalam bab yang sama.</p>
-
+  <h4>Tujuan</h4><p>Memastikan ketahanan korosi dan erosi material casing, impeller, poros, serta elastomer segel terhadap fluida proses.</p>
+  <h4>Poin bahasan</h4><p>Pencocokan kode material standar terhadap temperatur, pH, kadar klorida, dan partikel abrasif fluida.</p>
+  <h4>Definisi &amp; notasi</h4><p>Korosi sumuran (pitting), erosi partikulat, batas temperatur elastomer O-ring; rujukan Karassik et al. (2008).</p>
+  <h4>Rumus &amp; prosedur</h4><p>Langkah 1) konfirmasi keberadaan kontaminan minor fluida (H_2S, Cl^−, pasir), 2) cocokkan kompatibilitas elastomer seal dengan zat kimia pembersih (CIP), 3) pastikan tidak ada pasangan logam yang memicu korosi galvanik.</p>
+  <h4>Contoh &amp; latihan</h4><p>Contoh: pompa air laut yang diberi poros baja karbon biasa dengan impeller perunggu mengalami korosi galvanik cepat sehingga harus diganti menjadi baja tahan karat dupleks. Latihan: sebutkan dua informasi fluida yang paling sering terlewat saat mengirim permintaan penawaran ke vendor.</p>
+  <h4>Batas Cakupan</h4><p>Tidak merinci struktur mikro metalurgi maupun uji korosi laboratorium.</p>
+  <h4>Keterkaitan</h4><p>Menjadi jembatan menuju studi kasus fluida agresif dan kriogenik (Bab 11).</p>
+  <h4>Kesalahan umum</h4><p>Menyalin spesifikasi material air bersih untuk fluida air payau, kondensat asam, atau larutan berpartikel.</p>
   </details>
-
   <details>
-  <summary><h3>D. Batas keabsahan dan kegagalan model LCC (life cycle cost)</h3></summary>
-
+  <summary><h3>D. Pemeriksaan Daya Motor, Batas Poros, dan Kondisi Non-Overloading</h3></summary>
+  <p><strong>Catatan:</strong> Fokus subbab ini adalah memverifikasi kecukupan ukuran motor penggerak pada seluruh rentang aliran, termasuk kondisi start-up fluida dingin.</p>
   <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan LCC (life cycle cost) secara tepat dalam rangkaian besaran dan hubungan kunci pada LCC (life cycle cost). Pembaca dinyatakan tuntas bila sanggup memeriksa kewajaran hasil LCC (life cycle cost) dan menunjukkan letak kekeliruan pada pengerjaan yang sengaja dibuat menyimpang.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok batas keabsahan dalam besaran dan hubungan kunci pada LCC (life cycle cost)</li>
-    <li>Pokok kegagalan model LCC (life cycle cost) pada subbab ini</li>
-    <li>Kerangka: NPSHa harus melebihi NPSHr agar tidak kavitasi; kerangka kerja terkait: kurva kinerja pompa: head, efisiensi, daya terhadap debit</li>
-    <li>Fokus bahasan: cara memeriksa kebenaran hasil pada pokok ini</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Definisi kerja yang dipakai sejak subbab ini: LCC (life cycle cost) dipahami mengikuti pakem kelompok Turbin, Pompa, dan Kompresor — kecepatan spesifik memilih jenis mesin untuk duty tertentu. Istilah penyusunnya — LCC (life cycle cost) — didefinisikan satu per satu sebelum dipakai, dan istilah yang mirip tetapi berlainan makna ditegaskan batasnya terhadap pokok tetangga di dalam besaran dan hubungan kunci pada LCC (life cycle cost). Notasi serta singkatan ditulis lengkap saat pertama kali muncul (nama besaran, simbol, dan satuannya bila ada), kemudian dipakai secara konsisten sampai akhir bab; lambang yang sama tidak dibiarkan bergeser arti antar subbab.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Prosedur pada LCC (life cycle cost) bertumpu pada pakem kelompok ini: surge pada kompresor: aliran balik berkala yang merusak. Setiap pemakaiannya ditulis sebagai urutan langkah yang dapat diperiksa ulang oleh pembaca lain.</p>
-  <ul>
-    <li>Tulis ulang soal LCC (life cycle cost) dengan kalimat sendiri: apa datanya, apa yang dicari.</li>
-    <li>Periksa syarat berlakunya pakem pada data tersebut dan tuliskan alasan pemilihan kaidahnya di tepi pengerjaan.</li>
-    <li>Kerjakan substitusi tahap demi tahap tanpa melompat baris, jaga konsistensi satuan dan tanda pada setiap baris.</li>
-    <li>Tutup dengan uji balik: cocokkan hasil terhadap taksiran awal dan terhadap bunyi pertanyaan semula.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Satu contoh penuh membuka subbab ini: dari situasi besaran dan hubungan kunci pada LCC (life cycle cost) diambil kasus yang memuat LCC (life cycle cost), lalu LCC (life cycle cost) dikerjakan mengikuti pakem NPSHa harus melebihi NPSHr agar tidak kavitasi sampai diperoleh hasil yang ditafsirkan maknanya dalam situasi tersebut.</p>
-  <ul>
-    <li>Latihan meniru: selesaikan kasus sejajar dengan mengganti data LCC (life cycle cost) dari contoh, tanpa mengubah urutan langkahnya.</li>
-    <li>Latihan mengubah: susun ulang kasusnya sehingga LCC (life cycle cost) harus dimulai dari besaran yang berbeda, dan jelaskan penyesuaian langkahnya.</li>
-    <li>Latihan menilai: bandingkan dua pengerjaan yang sama-sama sampai ke jawaban; tentukan mana yang alasannya sah dan tulis dasar penilaiannya.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Di sini besaran dan hubungan kunci pada LCC (life cycle cost) dibatasi pada pokok judul subbab ini saja. Ruang subbab sebelumnya ("Bukti, data, dan contoh pendukung LCC (life cycle cost)") dan subbab berikutnya ("Sejarah singkat pemahaman tentang LCC (life cycle cost)") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Bukti, data, dan contoh pendukung LCC (life cycle cost)" sebagai bekal masuk; tanpa bekal itu, LCC (life cycle cost) kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Sejarah singkat pemahaman tentang LCC (life cycle cost)", yang memakai pokok ini sebagai langkah awal pengerjaannya. Dalam susunan cabang Konversi Energi dan Termofluida, subbab ini menempati simpul yang menghubungkan besaran dan hubungan kunci pada LCC (life cycle cost) dengan pakem hukum afinitas: Q sebanding N, H sebanding N kuadrat, P sebanding N pangkat tiga; menguasainya membuat pakem-pakem tetangga dalam bab ini terbaca sebagai satu kesatuan.</p>
-
+  <h4>Tujuan</h4><p>Memverifikasi kecukupan ukuran motor penggerak pada seluruh rentang aliran, termasuk kondisi start-up fluida dingin.</p>
+  <h4>Poin bahasan</h4><p>Prinsip daya non-overloading untuk impeller sentrifugal dan margin torsi start pada fluida berviskositas tinggi.</p>
+  <h4>Definisi &amp; notasi</h4><p>P_motor ≥ SF_margin × P_maks (dengan SF tipikal 1,10–1,25 sesuai kelas daya); rujukan Gülich (2020).</p>
+  <h4>Rumus &amp; prosedur</h4><p>Langkah 1) baca puncak kurva daya hingga titik run-out, 2) tambahkan koreksi densitas fluida terdingin (misal saat start-up pagi), 3) pastikan kapasitas daya motor tidak terlampaui bila katup terbuka penuh.</p>
+  <h4>Contoh &amp; latihan</h4><p>Contoh: pompa dengan daya normal 80 kW yang menarik 105 kW pada aliran run-out akan memicu trip beban lebih jika dipasangi motor 90 kW saat proses flushing pipa terbuka penuh. Latihan: jelaskan mengapa pompa aliran aksial (Ns tinggi) wajib menghindari start-up dengan katup keluar tertutup.</p>
+  <h4>Batas Cakupan</h4><p>Tidak membahas perhitungan jatuh tegangan kabel maupun koordinasi relai proteksi motor (Bidang 04).</p>
+  <h4>Keterkaitan</h4><p>Menjamin kesiapan penggerak sebelum uji penerimaan (Bab 13).</p>
+  <h4>Kesalahan umum</h4><p>Memilih ukuran motor hanya berdasarkan daya pada titik normal tanpa memeriksa puncak daya sepanjang kurva.</p>
   </details>
-
   <details>
-  <summary><h3>E. Sejarah singkat pemahaman tentang LCC (life cycle cost)</h3></summary>
-
+  <summary><h3>E. Daftar Klarifikasi Teknis (Technical Query) Sebelum Pembelian</h3></summary>
+  <p><strong>Catatan:</strong> Fokus subbab ini adalah menyusun pertanyaan tertulis terstruktur untuk menutup informasi ambigu pada dokumen penawaran vendor.</p>
   <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan LCC (life cycle cost) secara tepat dalam rangkaian besaran dan hubungan kunci pada LCC (life cycle cost). Keberhasilan subbab ini tampak ketika pembaca mengerjakan ulang pokok LCC (life cycle cost) tanpa membuka contoh dan mampu menyebutkan syarat yang membuat pengerjaannya sah.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok sejarah singkat pemahaman tentang LCC (life cycle cost) dalam besaran dan hubungan kunci pada LCC (life cycle cost)</li>
-    <li>Kerangka: kurva kinerja pompa: head, efisiensi, daya terhadap debit; dimensi hitung terkait: titik kerja pompa adalah perpotongan kurva pompa dan sistem</li>
-    <li>Fokus bahasan: pengertian dan kedudukan pokok ini dalam babnya</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Pengertian pokok yang dikunci di subbab ini ialah LCC (life cycle cost), dibaca persis dalam pakem kelompok Turbin, Pompa, dan Kompresor: kecepatan spesifik memilih jenis mesin untuk duty tertentu. Istilah penyusunnya — LCC (life cycle cost) — didefinisikan satu per satu sebelum dipakai, dan istilah yang mirip tetapi berlainan makna ditegaskan batasnya terhadap pokok tetangga di dalam besaran dan hubungan kunci pada LCC (life cycle cost). Notasi serta singkatan ditulis lengkap saat pertama kali muncul (nama besaran, simbol, dan satuannya bila ada), kemudian dipakai secara konsisten sampai akhir bab; lambang yang sama tidak dibiarkan bergeser arti antar subbab.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Rumus tumpuan subbab ini adalah pakem kelompok berikut: titik kerja pompa adalah perpotongan kurva pompa dan sistem. Hubungan itu dipakai hanya setelah syarat pada data terpenuhi, bukan dihafal lepas dari konteks LCC (life cycle cost).</p>
-  <ul>
-    <li>Catat besaran yang diketahui dan yang ditanyakan pada LCC (life cycle cost), lengkap dengan satuan dan tandanya.</li>
-    <li>Tentukan kaidah dari pakem di atas yang syaratnya cocok dengan data; bila syaratnya tidak terpenuhi, kembali ke definisi pada label sebelumnya.</li>
-    <li>Ganti nilai ke dalam rumus selangkah demi selangkah — satu baris untuk satu operasi — supaya titik kekeliruan mudah dilacak.</li>
-    <li>Periksa hasil dengan taksiran kasar dan dengan memasukkannya kembali ke hubungan awal; hasil baru diterima bila kedua pemeriksaan itu lolos.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Contoh yang dikerjakan sampai tuntas memakai sebuah soal terstruktur tentang besaran dan hubungan kunci pada LCC (life cycle cost) yang memuat LCC (life cycle cost): diketahui dan ditanyakan ditulis lebih dulu, pakem hukum afinitas: Q sebanding N, H sebanding N kuadrat, P sebanding N pangkat tiga diterapkan pada LCC (life cycle cost) baris demi baris disertai alasan tiap langkah, dan hasil akhirnya ditafsirkan kembali ke bunyi soal — tidak berhenti pada angka.</p>
-  <ul>
-    <li>Soal tiruan: kerjakan kembali contoh dengan data pada LCC (life cycle cost) diganti; selesaikan sebelum membuka pembahasan.</li>
-    <li>Soal ubahan: tukar besaran yang ditanyakan pada LCC (life cycle cost), lalu tunjukkan langkah mana yang berubah karenanya.</li>
-    <li>Soal penalaran: periksa pengerjaan teman yang disediakan di subbab ini, temukan baris pertamanya yang keliru, dan perbaiki dengan alasan tertulis.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Di sini besaran dan hubungan kunci pada LCC (life cycle cost) dibatasi pada pokok judul subbab ini saja. Ruang subbab sebelumnya ("Batas keabsahan dan kegagalan model LCC (life cycle cost)") dan subbab berikutnya ("Perbandingan dengan pendekatan lain dalam LCC (life cycle cost)") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Batas keabsahan dan kegagalan model LCC (life cycle cost)" sebagai bekal masuk; tanpa bekal itu, LCC (life cycle cost) kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Perbandingan dengan pendekatan lain dalam LCC (life cycle cost)", yang memakai pokok ini sebagai langkah awal pengerjaannya. Pada peta cabang Konversi Energi dan Termofluida, pokok ini bertumpu pada pakem surge pada kompresor: aliran balik berkala yang merusak dan menjadi prasyarat membaca pakem lain dalam bab yang sama.</p>
-
+  <h4>Tujuan</h4><p>Menyusun pertanyaan tertulis terstruktur untuk menutup informasi ambigu pada dokumen penawaran vendor.</p>
+  <h4>Poin bahasan</h4><p>Pemeriksaan kelengkapan aksesori wajib: kopling pengaman, pelat dasar (baseplate), ventilasi, saluran kuras, dan buku manual operasi.</p>
+  <h4>Definisi &amp; notasi</h4><p>TQ = Technical Query; TBE = Technical Bid Evaluation; rujukan Karassik et al. (2008).</p>
+  <h4>Rumus &amp; prosedur</h4><p>Langkah 1) kumpulkan semua penyimpangan vendor terhadap spesifikasi proyek, 2) susun tabel klarifikasi tertulis yang meminta jawaban tegas Ya/Tidak beserta bukti gambar, 3) arsipkan seluruh balasan sebagai bagian dari kontrak pembelian.</p>
+  <h4>Contoh &amp; latihan</h4><p>Contoh: penawaran vendor yang berharga paling murah ternyata mengecualikan biaya pelat dasar baja cor, baut angkur, dan uji performa pabrik (witness test) sehingga harga aslinya melampaui pesaing. Latihan: tulis tiga pertanyaan klarifikasi wajib terkait masa garansi dan ketersediaan suku cadang dua tahun pertama.</p>
+  <h4>Batas Cakupan</h4><p>Tidak membahas negosiasi komersial harga maupun ketentuan pembayaran letter of credit.</p>
+  <h4>Keterkaitan</h4><p>Menutup tahap seleksi dokumen sebelum memasuki studi kasus industri (Bab 9–12).</p>
+  <h4>Kesalahan umum</h4><p>Mengandalkan janji lisan tenaga penjual tanpa mencantumkan pengecualian lingkup pada lembar klarifikasi tertulis.</p>
   </details>
-
   <details>
-  <summary><h3>F. Perbandingan dengan pendekatan lain dalam LCC (life cycle cost)</h3></summary>
-
+  <summary><h3>F. Perbandingan Setara (Apples-to-Apples) Antar Penawaran</h3></summary>
+  <p><strong>Catatan:</strong> Fokus subbab ini adalah menyelaraskan asumsi efisiensi, densitas fluida, dan lingkup aksesori dari beberapa vendor agar perbandingan adil.</p>
   <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan LCC (life cycle cost) secara tepat dalam rangkaian besaran dan hubungan kunci pada LCC (life cycle cost). Tujuan ini terukur dari langkah tertulis yang lengkap pada soal setara mengenai LCC (life cycle cost) — bukan dari jawaban akhir yang ditebak tanpa alasan.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok perbandingan dengan pendekatan lain dalam LCC (life cycle cost) dalam besaran dan hubungan kunci pada LCC (life cycle cost)</li>
-    <li>Kerangka: hukum afinitas: Q sebanding N, H sebanding N kuadrat, P sebanding N pangkat tiga; dimensi hitung terkait: titik kerja pompa adalah perpotongan kurva pompa dan sistem</li>
-    <li>Fokus bahasan: besaran penentu hasil pada pokok ini</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Definisi kerja yang dipakai sejak subbab ini: LCC (life cycle cost) dipahami mengikuti pakem kelompok Turbin, Pompa, dan Kompresor — persamaan Euler turbomachine dari segitiga kecepatan. Pembaca dikenalkan pada kosakata pokoknya — LCC (life cycle cost) — beserta notasi penulisannya sebelum masuk ke pengerjaan. Bila satu lambang muncul dalam dua konteks di besaran dan hubungan kunci pada LCC (life cycle cost), perbedaannya ditandai secara eksplisit agar tidak terbawa keliru ke subbab berikutnya.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Prosedur pada LCC (life cycle cost) bertumpu pada pakem kelompok ini: surge pada kompresor: aliran balik berkala yang merusak. Setiap pemakaiannya ditulis sebagai urutan langkah yang dapat diperiksa ulang oleh pembaca lain.</p>
-  <ul>
-    <li>Tulis ulang soal LCC (life cycle cost) dengan kalimat sendiri: apa datanya, apa yang dicari.</li>
-    <li>Periksa syarat berlakunya pakem pada data tersebut dan tuliskan alasan pemilihan kaidahnya di tepi pengerjaan.</li>
-    <li>Kerjakan substitusi tahap demi tahap tanpa melompat baris, jaga konsistensi satuan dan tanda pada setiap baris.</li>
-    <li>Tutup dengan uji balik: cocokkan hasil terhadap taksiran awal dan terhadap bunyi pertanyaan semula.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Satu contoh penuh membuka subbab ini: dari situasi besaran dan hubungan kunci pada LCC (life cycle cost) diambil kasus yang memuat LCC (life cycle cost), lalu LCC (life cycle cost) dikerjakan mengikuti pakem kurva kinerja pompa: head, efisiensi, daya terhadap debit sampai diperoleh hasil yang ditafsirkan maknanya dalam situasi tersebut.</p>
-  <ul>
-    <li>Latihan meniru: selesaikan kasus sejajar dengan mengganti data LCC (life cycle cost) dari contoh, tanpa mengubah urutan langkahnya.</li>
-    <li>Latihan mengubah: susun ulang kasusnya sehingga LCC (life cycle cost) harus dimulai dari besaran yang berbeda, dan jelaskan penyesuaian langkahnya.</li>
-    <li>Latihan menilai: bandingkan dua pengerjaan yang sama-sama sampai ke jawaban; tentukan mana yang alasannya sah dan tulis dasar penilaiannya.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Subbab ini hanya membahas pokok pada judulnya dalam besaran dan hubungan kunci pada LCC (life cycle cost). Ruang subbab sebelumnya ("Sejarah singkat pemahaman tentang LCC (life cycle cost)") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Sejarah singkat pemahaman tentang LCC (life cycle cost)" sebagai bekal masuk; tanpa bekal itu, LCC (life cycle cost) kehilangan titik berangkatnya. Sebagai subbab penutup bab, pokok ini merangkum bekal besaran dan hubungan kunci pada LCC (life cycle cost) untuk dipakai pada bab berikutnya, "Model teoretis untuk analisis kelayakan ekonomi pengantar". Dalam susunan cabang Konversi Energi dan Termofluida, subbab ini menempati simpul yang menghubungkan besaran dan hubungan kunci pada LCC (life cycle cost) dengan pakem hukum afinitas: Q sebanding N, H sebanding N kuadrat, P sebanding N pangkat tiga; menguasainya membuat pakem-pakem tetangga dalam bab ini terbaca sebagai satu kesatuan.</p>
-
+  <h4>Tujuan</h4><p>Menyelaraskan asumsi efisiensi, densitas fluida, dan lingkup aksesori dari beberapa vendor agar perbandingan adil.</p>
+  <h4>Poin bahasan</h4><p>Normalisasi daya poros menggunakan densitas dan titik operasi identik serta penyertaan biaya barang yang dikecualikan.</p>
+  <h4>Definisi &amp; notasi</h4><p>P_norm = Q · ρ_ref · g · H / η_vendor; rujukan Gülich (2020).</p>
+  <h4>Rumus &amp; prosedur</h4><p>Langkah 1) koreksi angka daya vendor yang memakai densitas air bersih menjadi densitas fluida proses sesungguhnya, 2) tambahkan nilai pasar barang aksesori yang tidak dicantumkan salah satu vendor, 3) susun tabel LCC 10 tahun berdampingan.</p>
+  <h4>Contoh &amp; latihan</h4><p>Contoh: Vendor X mencantumkan daya 92 kW pada fluida densitas 1.000 kg/m^3 sedangkan Vendor Y mencantumkan 98 kW pada densitas 1.080 kg/m^3; setelah dinormalisasi ke 1.080 kg/m^3, daya Vendor X justru lebih tinggi sebesar 99,4 kW. Latihan: hitung ulang daya poros Vendor X bila efisiensi aslinya 0,78 pada Q=0,10 m^3/s dan H=72 m.</p>
+  <h4>Batas Cakupan</h4><p>Tidak membahas prosedur lelang elektronik instansi pemerintah.</p>
+  <h4>Keterkaitan</h4><p>Mengaplikasikan metode LCC (Bab 4) pada evaluasi penawaran vendor nyata.</p>
+  <h4>Kesalahan umum</h4><p>Membandingkan langsung angka daya mentah pada tabel penawaran tanpa menyamakan asumsi densitas atau titik aliran.</p>
   </details>
-
 </details>
 
 <details>
-<summary><h2>Bab 9: Model teoretis untuk analisis kelayakan ekonomi pengantar</h2></summary>
-
-<p><em>Konteks bab:</em> Di dalam susunan buku, bab ini termasuk kelompok bahasan buku "Memilih dan Mengganti: Studi Kasus Seleksi dan Retrofit" (Bidang Teknik Mesin, cabang Konversi Energi dan Termofluida, kelompok Turbin, Pompa, dan Kompresor). Isi bab bergerak melalui mekanisme analisis kelayakan ekonomi pengantar langkah demi langkah; Bukti, data, dan contoh pendukung analisis kelayakan ekonomi pengantar; Salah tafsir yang lazim mengenai analisis kelayakan ekonomi pengantar; Pertanyaan terbuka terkait analisis kelayakan ekonomi pengantar. Uraian lengkapnya mengikuti Batas Cakupan buku yang tertulis pada awal berkas, dengan model teoretis untuk analisis kelayakan ekonomi pengantar sebagai benang merah bahasannya.</p>
-
+<summary><h2>Bab 9: Studi Kasus 1: Pompa Air Umpan Boiler (Boiler Feed Pump) PLTU</h2></summary>
+<p><strong>Catatan:</strong> Bab ini menerapkan konsep kecepatan spesifik, NPSH, efisiensi multi-tingkat, dan retrofit penggerak pada pompa air umpan bertekanan tinggi di pembangkit listrik tenaga uap.</p>
   <details>
-  <summary><h3>A. Mekanisme analisis kelayakan ekonomi pengantar langkah demi langkah</h3></summary>
-
+  <summary><h3>A. Karakteristik Proses dan Tantangan Tekanan Tinggi PLTU</h3></summary>
+  <p><strong>Catatan:</strong> Fokus subbab ini adalah memahami kondisi air umpan bersuhu tinggi dan risiko kavitasi kilat (flashing) pada pompa umpan boiler.</p>
   <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan analisis kelayakan ekonomi pengantar secara tepat dalam rangkaian model teoretis untuk analisis kelayakan ekonomi pengantar. Keberhasilan subbab ini tampak ketika pembaca mengerjakan ulang pokok analisis kelayakan ekonomi pengantar tanpa membuka contoh dan mampu menyebutkan syarat yang membuat pengerjaannya sah.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok mekanisme analisis kelayakan ekonomi pengantar langkah demi langkah dalam model teoretis untuk analisis kelayakan ekonomi pengantar</li>
-    <li>Kerangka: titik kerja pompa adalah perpotongan kurva pompa dan sistem; kerangka kerja terkait: surge pada kompresor: aliran balik berkala yang merusak</li>
-    <li>Fokus bahasan: cara memeriksa kebenaran hasil pada pokok ini</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Pengertian pokok yang dikunci di subbab ini ialah analisis kelayakan ekonomi pengantar, dibaca persis dalam pakem kelompok Turbin, Pompa, dan Kompresor: kurva kinerja pompa: head, efisiensi, daya terhadap debit. Istilah penyusunnya — analisis kelayakan ekonomi pengantar — didefinisikan satu per satu sebelum dipakai, dan istilah yang mirip tetapi berlainan makna ditegaskan batasnya terhadap pokok tetangga di dalam model teoretis untuk analisis kelayakan ekonomi pengantar. Notasi serta singkatan ditulis lengkap saat pertama kali muncul (nama besaran, simbol, dan satuannya bila ada), kemudian dipakai secara konsisten sampai akhir bab; lambang yang sama tidak dibiarkan bergeser arti antar subbab.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Rumus tumpuan subbab ini adalah pakem kelompok berikut: hukum afinitas: Q sebanding N, H sebanding N kuadrat, P sebanding N pangkat tiga. Hubungan itu dipakai hanya setelah syarat pada data terpenuhi, bukan dihafal lepas dari konteks analisis kelayakan ekonomi pengantar.</p>
-  <ul>
-    <li>Catat besaran yang diketahui dan yang ditanyakan pada analisis kelayakan ekonomi pengantar, lengkap dengan satuan dan tandanya.</li>
-    <li>Tentukan kaidah dari pakem di atas yang syaratnya cocok dengan data; bila syaratnya tidak terpenuhi, kembali ke definisi pada label sebelumnya.</li>
-    <li>Ganti nilai ke dalam rumus selangkah demi selangkah — satu baris untuk satu operasi — supaya titik kekeliruan mudah dilacak.</li>
-    <li>Periksa hasil dengan taksiran kasar dan dengan memasukkannya kembali ke hubungan awal; hasil baru diterima bila kedua pemeriksaan itu lolos.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Contoh yang dikerjakan sampai tuntas memakai sebuah soal terstruktur tentang model teoretis untuk analisis kelayakan ekonomi pengantar yang memuat analisis kelayakan ekonomi pengantar: diketahui dan ditanyakan ditulis lebih dulu, pakem titik kerja pompa adalah perpotongan kurva pompa dan sistem diterapkan pada analisis kelayakan ekonomi pengantar baris demi baris disertai alasan tiap langkah, dan hasil akhirnya ditafsirkan kembali ke bunyi soal — tidak berhenti pada angka.</p>
-  <ul>
-    <li>Soal tiruan: kerjakan kembali contoh dengan data pada analisis kelayakan ekonomi pengantar diganti; selesaikan sebelum membuka pembahasan.</li>
-    <li>Soal ubahan: tukar besaran yang ditanyakan pada analisis kelayakan ekonomi pengantar, lalu tunjukkan langkah mana yang berubah karenanya.</li>
-    <li>Soal penalaran: periksa pengerjaan teman yang disediakan di subbab ini, temukan baris pertamanya yang keliru, dan perbaiki dengan alasan tertulis.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Di sini model teoretis untuk analisis kelayakan ekonomi pengantar dibatasi pada pokok judul subbab ini saja. Ruang subbab berikutnya ("Bukti, data, dan contoh pendukung analisis kelayakan ekonomi pengantar") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Sebagai subbab pembuka, analisis kelayakan ekonomi pengantar meletakkan bekal bagi seluruh rangkaian model teoretis untuk analisis kelayakan ekonomi pengantar. Ke depan, hasilnya diteruskan ke "Bukti, data, dan contoh pendukung analisis kelayakan ekonomi pengantar", yang memakai pokok ini sebagai langkah awal pengerjaannya. Pada peta cabang Konversi Energi dan Termofluida, pokok ini bertumpu pada pakem kecepatan spesifik memilih jenis mesin untuk duty tertentu dan menjadi prasyarat membaca pakem lain dalam bab yang sama.</p>
-
-  <h4>Kesalahan umum</h4>
-  <p>Kekeliruan yang paling sering muncul pada analisis kelayakan ekonomi pengantar ialah melompat ke hitungan sebelum memeriksa syarat kaidah yang dipakai (hukum afinitas: Q sebanding N, H sebanding N kuadrat, P sebanding N pangkat tiga); hasilnya tampak rapi padahal tidak berlaku. Subbab ini menandai titik periksa syarat itu secara eksplisit dan menampilkan satu pengerjaan keliru yang lalu diperbaiki baris demi baris.</p>
-
+  <h4>Tujuan</h4><p>Memahami kondisi air umpan bersuhu tinggi dan risiko kavitasi kilat (flashing) pada pompa umpan boiler.</p>
+  <h4>Poin bahasan</h4><p>Hubungan temperatur deaerator terhadap tekanan uap jenuh air serta kebutuhan head total sangat tinggi yang menuntut desain multi-tingkat.</p>
+  <h4>Definisi &amp; notasi</h4><p>Q = 0,15 m^3/s, H_tot = 1.800 m (10 tingkat, 180 m/tingkat), N = 3.000 rpm; rujukan Karassik et al. (2008).</p>
+  <h4>Rumus &amp; prosedur</h4><p>Langkah 1) petakan tekanan dan temperatur air keluar deaerator, 2) verifikasi kecepatan spesifik per tingkat (N_s = 23,6) versus satu tingkat (4,2), 3) pastikan jenis pompa barel ganda (double-case) dipilih untuk keamanan tekanan tinggi.</p>
+  <h4>Contoh &amp; latihan</h4><p>Contoh: karena tekanan total 1.800 m mustahil dilayani efisien oleh satu tingkat (N_s = 4,2), desain 10 tingkat membagi beban menjadi 180 m per tingkat dengan N_s = 23,6 yang berada pada rentang optimal pompa sentrifugal radial. Latihan: hitung N_s per tingkat bila perancang mengubah konfigurasi menjadi 12 tingkat.</p>
+  <h4>Batas Cakupan</h4><p>Tidak membahas siklus Rankine termodinamika boiler dan turbin uap secara lengkap.</p>
+  <h4>Keterkaitan</h4><p>Mengaplikasikan rumus N_s dari Bab 2 pada studi kasus nyata bertekanan tinggi.</p>
+  <h4>Kesalahan umum</h4><p>Mengabaikan margin tekanan hisap saat terjadi penurunan beban mendadak di deaerator (pressure decay).</p>
   </details>
-
   <details>
-  <summary><h3>B. Bukti, data, dan contoh pendukung analisis kelayakan ekonomi pengantar</h3></summary>
-
+  <summary><h3>B. Evaluasi Kehilangan Efisiensi dan Kerusakan Internal BFP</h3></summary>
+  <p><strong>Catatan:</strong> Fokus subbab ini adalah mendiagnosis penurunan head dan kenaikan arus akibat pelebaran celah cincin aus (wear ring) dan kebocoran pipa penyeimbang.</p>
   <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan analisis kelayakan ekonomi pengantar secara tepat dalam rangkaian model teoretis untuk analisis kelayakan ekonomi pengantar. Keberhasilan subbab ini tampak ketika pembaca mengerjakan ulang pokok analisis kelayakan ekonomi pengantar tanpa membuka contoh dan mampu menyebutkan syarat yang membuat pengerjaannya sah.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok bukti dalam model teoretis untuk analisis kelayakan ekonomi pengantar</li>
-    <li>Pokok data pada subbab ini</li>
-    <li>Pokok dan contoh pendukung analisis kelayakan ekonomi pengantar pada subbab ini</li>
-    <li>Kerangka: NPSHa harus melebihi NPSHr agar tidak kavitasi; dimensi hitung terkait: hukum afinitas: Q sebanding N, H sebanding N kuadrat, P sebanding N pangkat tiga</li>
-    <li>Fokus bahasan: batas penggunaannya di luar konteks bab ini</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Pengertian pokok yang dikunci di subbab ini ialah analisis kelayakan ekonomi pengantar, dibaca persis dalam pakem kelompok Turbin, Pompa, dan Kompresor: titik kerja pompa adalah perpotongan kurva pompa dan sistem. Unsur istilah yang menyusunnya (analisis kelayakan ekonomi pengantar) diurai lebih dulu, sebab kekeliruan pada model teoretis untuk analisis kelayakan ekonomi pengantar umumnya berawal dari istilah yang tertukar. Setiap lambang diperkenalkan bersama nama besaran dan satuannya, lalu dipertahankan maknanya sampai bab berakhir.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Rumus tumpuan subbab ini adalah pakem kelompok berikut: kurva kinerja pompa: head, efisiensi, daya terhadap debit. Hubungan itu dipakai hanya setelah syarat pada data terpenuhi, bukan dihafal lepas dari konteks analisis kelayakan ekonomi pengantar.</p>
-  <ul>
-    <li>Catat besaran yang diketahui dan yang ditanyakan pada analisis kelayakan ekonomi pengantar, lengkap dengan satuan dan tandanya.</li>
-    <li>Tentukan kaidah dari pakem di atas yang syaratnya cocok dengan data; bila syaratnya tidak terpenuhi, kembali ke definisi pada label sebelumnya.</li>
-    <li>Ganti nilai ke dalam rumus selangkah demi selangkah — satu baris untuk satu operasi — supaya titik kekeliruan mudah dilacak.</li>
-    <li>Periksa hasil dengan taksiran kasar dan dengan memasukkannya kembali ke hubungan awal; hasil baru diterima bila kedua pemeriksaan itu lolos.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Contoh yang dikerjakan sampai tuntas memakai sebuah soal terstruktur tentang model teoretis untuk analisis kelayakan ekonomi pengantar yang memuat analisis kelayakan ekonomi pengantar: diketahui dan ditanyakan ditulis lebih dulu, pakem kecepatan spesifik memilih jenis mesin untuk duty tertentu diterapkan pada analisis kelayakan ekonomi pengantar baris demi baris disertai alasan tiap langkah, dan hasil akhirnya ditafsirkan kembali ke bunyi soal — tidak berhenti pada angka.</p>
-  <ul>
-    <li>Soal tiruan: kerjakan kembali contoh dengan data pada analisis kelayakan ekonomi pengantar diganti; selesaikan sebelum membuka pembahasan.</li>
-    <li>Soal ubahan: tukar besaran yang ditanyakan pada analisis kelayakan ekonomi pengantar, lalu tunjukkan langkah mana yang berubah karenanya.</li>
-    <li>Soal penalaran: periksa pengerjaan teman yang disediakan di subbab ini, temukan baris pertamanya yang keliru, dan perbaiki dengan alasan tertulis.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Di sini model teoretis untuk analisis kelayakan ekonomi pengantar dibatasi pada pokok judul subbab ini saja. Ruang subbab sebelumnya ("Mekanisme analisis kelayakan ekonomi pengantar langkah demi langkah") dan subbab berikutnya ("Salah tafsir yang lazim mengenai analisis kelayakan ekonomi pengantar") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Mekanisme analisis kelayakan ekonomi pengantar langkah demi langkah" sebagai bekal masuk; tanpa bekal itu, analisis kelayakan ekonomi pengantar kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Salah tafsir yang lazim mengenai analisis kelayakan ekonomi pengantar", yang memakai pokok ini sebagai langkah awal pengerjaannya. Pada peta cabang Konversi Energi dan Termofluida, pokok ini bertumpu pada pakem NPSHa harus melebihi NPSHr agar tidak kavitasi dan menjadi prasyarat membaca pakem lain dalam bab yang sama.</p>
-
+  <h4>Tujuan</h4><p>Mendiagnosis penurunan head dan kenaikan arus akibat pelebaran celah cincin aus (wear ring) dan kebocoran pipa penyeimbang.</p>
+  <h4>Poin bahasan</h4><p>Dampak kebocoran resirkulasi internal pada tekanan 180 bar terhadap penurunan efisiensi volumetrik pompa multi-tingkat.</p>
+  <h4>Definisi &amp; notasi</h4><p>Q_bocor ∝ A_celah · √(2·ΔP/ρ); rujukan Gülich (2020).</p>
+  <h4>Rumus &amp; prosedur</h4><p>Langkah 1) ukur kenaikan aliran pada saluran balance line, 2) bandingkan kurva H–Q aktual terhadap kurva uji komisioning, 3) rencanakan pemulihan celah wear ring dan pemeriksaan balance drum saat overhaul.</p>
+  <h4>Contoh &amp; latihan</h4><p>Contoh: keausan celah cincin aus menjadi dua kali lipat ukuran desain dapat melambungkan rugi resirkulasi internal hingga menurunkan efisiensi pompa sekitar 4–6 poin persen. Latihan: jelaskan mengapa laju getaran aksial dapat membesar saat balance drum mulai aus.</p>
+  <h4>Batas Cakupan</h4><p>Tidak membahas teknik pengelasan pelapisan ulang krom/karbida pada komponen rotor.</p>
+  <h4>Keterkaitan</h4><p>Menghubungkan tanda kerusakan operasi dengan keputusan retrofit internal (Bab 5 dan 7).</p>
+  <h4>Kesalahan umum</h4><p>Membiarkan peningkatan aliran balance line tanpa evaluasi hingga bantalan dorong mengalami panas berlebih.</p>
   </details>
-
   <details>
-  <summary><h3>C. Salah tafsir yang lazim mengenai analisis kelayakan ekonomi pengantar</h3></summary>
-
+  <summary><h3>C. Opsi Penggerak: Penggantian Kopling Fluida dengan VFD atau Turbin Uap</h3></summary>
+  <p><strong>Catatan:</strong> Fokus subbab ini adalah membandingkan efisiensi pengaturan aliran pompa umpan memakai katup, kopling fluida (hydraulic coupling), dan VFD.</p>
   <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan analisis kelayakan ekonomi pengantar secara tepat dalam rangkaian model teoretis untuk analisis kelayakan ekonomi pengantar. Pada akhir subbab, pembaca sanggup membedakan analisis kelayakan ekonomi pengantar dari pokok tetangga dalam bab yang sama dan memilih pendekatan yang tepat untuk masing-masing di dalam model teoretis untuk analisis kelayakan ekonomi pengantar.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok salah tafsir yang lazim mengenai analisis kelayakan ekonomi pengantar dalam model teoretis untuk analisis kelayakan ekonomi pengantar</li>
-    <li>Kerangka: persamaan Euler turbomachine dari segitiga kecepatan; dimensi hitung terkait: kurva kinerja pompa: head, efisiensi, daya terhadap debit</li>
-    <li>Fokus bahasan: bagian pembentuknya beserta hubungan antarunsur</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Pengertian pokok yang dikunci di subbab ini ialah analisis kelayakan ekonomi pengantar, dibaca persis dalam pakem kelompok Turbin, Pompa, dan Kompresor: persamaan Euler turbomachine dari segitiga kecepatan. Unsur istilah yang menyusunnya (analisis kelayakan ekonomi pengantar) diurai lebih dulu, sebab kekeliruan pada model teoretis untuk analisis kelayakan ekonomi pengantar umumnya berawal dari istilah yang tertukar. Setiap lambang diperkenalkan bersama nama besaran dan satuannya, lalu dipertahankan maknanya sampai bab berakhir.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Rumus tumpuan subbab ini adalah pakem kelompok berikut: kecepatan spesifik memilih jenis mesin untuk duty tertentu. Hubungan itu dipakai hanya setelah syarat pada data terpenuhi, bukan dihafal lepas dari konteks analisis kelayakan ekonomi pengantar.</p>
-  <ul>
-    <li>Catat besaran yang diketahui dan yang ditanyakan pada analisis kelayakan ekonomi pengantar, lengkap dengan satuan dan tandanya.</li>
-    <li>Tentukan kaidah dari pakem di atas yang syaratnya cocok dengan data; bila syaratnya tidak terpenuhi, kembali ke definisi pada label sebelumnya.</li>
-    <li>Ganti nilai ke dalam rumus selangkah demi selangkah — satu baris untuk satu operasi — supaya titik kekeliruan mudah dilacak.</li>
-    <li>Periksa hasil dengan taksiran kasar dan dengan memasukkannya kembali ke hubungan awal; hasil baru diterima bila kedua pemeriksaan itu lolos.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Contoh yang dikerjakan sampai tuntas memakai sebuah soal terstruktur tentang model teoretis untuk analisis kelayakan ekonomi pengantar yang memuat analisis kelayakan ekonomi pengantar: diketahui dan ditanyakan ditulis lebih dulu, pakem NPSHa harus melebihi NPSHr agar tidak kavitasi diterapkan pada analisis kelayakan ekonomi pengantar baris demi baris disertai alasan tiap langkah, dan hasil akhirnya ditafsirkan kembali ke bunyi soal — tidak berhenti pada angka.</p>
-  <ul>
-    <li>Soal tiruan: kerjakan kembali contoh dengan data pada analisis kelayakan ekonomi pengantar diganti; selesaikan sebelum membuka pembahasan.</li>
-    <li>Soal ubahan: tukar besaran yang ditanyakan pada analisis kelayakan ekonomi pengantar, lalu tunjukkan langkah mana yang berubah karenanya.</li>
-    <li>Soal penalaran: periksa pengerjaan teman yang disediakan di subbab ini, temukan baris pertamanya yang keliru, dan perbaiki dengan alasan tertulis.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Di sini model teoretis untuk analisis kelayakan ekonomi pengantar dibatasi pada pokok judul subbab ini saja. Ruang subbab sebelumnya ("Bukti, data, dan contoh pendukung analisis kelayakan ekonomi pengantar") dan subbab berikutnya ("Pertanyaan terbuka terkait analisis kelayakan ekonomi pengantar") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Bukti, data, dan contoh pendukung analisis kelayakan ekonomi pengantar" sebagai bekal masuk; tanpa bekal itu, analisis kelayakan ekonomi pengantar kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Pertanyaan terbuka terkait analisis kelayakan ekonomi pengantar", yang memakai pokok ini sebagai langkah awal pengerjaannya. Pada peta cabang Konversi Energi dan Termofluida, pokok ini bertumpu pada pakem titik kerja pompa adalah perpotongan kurva pompa dan sistem dan menjadi prasyarat membaca pakem lain dalam bab yang sama.</p>
-
-  <h4>Kesalahan umum</h4>
-  <p>Kekeliruan yang paling sering muncul pada analisis kelayakan ekonomi pengantar ialah melompat ke hitungan sebelum memeriksa syarat kaidah yang dipakai (kecepatan spesifik memilih jenis mesin untuk duty tertentu); hasilnya tampak rapi padahal tidak berlaku. Subbab ini menandai titik periksa syarat itu secara eksplisit dan menampilkan satu pengerjaan keliru yang lalu diperbaiki baris demi baris.</p>
-
+  <h4>Tujuan</h4><p>Membandingkan efisiensi pengaturan aliran pompa umpan memakai katup, kopling fluida (hydraulic coupling), dan VFD.</p>
+  <h4>Poin bahasan</h4><p>Rugi slip pada kopling fluida saat beban parsial PLTU dibanding efisiensi tinggi VFD pada mode operasi pengikut beban (load following).</p>
+  <h4>Definisi &amp; notasi</h4><p>η_kopling ≈ N_out / N_in; P_VFD pada 75% aliran ≈ 0,422 × P_desain; rujukan Dixon &amp; Hall (2013).</p>
+  <h4>Rumus &amp; prosedur</h4><p>Langkah 1) susun profil jam kerja tahunan PLTU pada beban 100%, 75%, dan 50%, 2) hitung konsumsi listrik masing-masing opsi penggerak, 3) bandingkan waktu balik modal retrofit terhadap sisa umur operasi PLTU.</p>
+  <h4>Contoh &amp; latihan</h4><p>Contoh: pada pembangkit yang sering beroperasi di beban 75%, mengganti pengaturan katup throttling dengan VFD mampu menurunkan konsumsi daya hidrolik relatif ke 0,422 (hemat 57,8% sebelum rugi motor/VFD). Latihan: sebutkan satu tantangan ruang dan pendinginan saat menambah kabinet VFD tegangan menengah.</p>
+  <h4>Batas Cakupan</h4><p>Tidak membahas desain harmonik listrik atau transformator pemisah VFD (Bidang 04).</p>
+  <h4>Keterkaitan</h4><p>Menerapkan analisis beban parsial VFD dari Bab 4 pada pembangkit listrik.</p>
+  <h4>Kesalahan umum</h4><p>Memilih opsi VFD mahal pada unit PLTU beban dasar (baseload) yang hampir selalu berjalan 98–100% beban sepanjang tahun.</p>
   </details>
-
   <details>
-  <summary><h3>D. Pertanyaan terbuka terkait analisis kelayakan ekonomi pengantar</h3></summary>
-
+  <summary><h3>D. Perlindungan Aliran Minimum (ARC Valve) saat Start-Up</h3></summary>
+  <p><strong>Catatan:</strong> Fokus subbab ini adalah memastikan pompa umpan terlindung dari penguapan air akibat pemanasan fluida selama periode aliran rendah.</p>
   <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan analisis kelayakan ekonomi pengantar secara tepat dalam rangkaian model teoretis untuk analisis kelayakan ekonomi pengantar. Pada akhir subbab, pembaca sanggup membedakan analisis kelayakan ekonomi pengantar dari pokok tetangga dalam bab yang sama dan memilih pendekatan yang tepat untuk masing-masing di dalam model teoretis untuk analisis kelayakan ekonomi pengantar.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok pertanyaan terbuka terkait analisis kelayakan ekonomi pengantar dalam model teoretis untuk analisis kelayakan ekonomi pengantar</li>
-    <li>Kerangka: titik kerja pompa adalah perpotongan kurva pompa dan sistem; kerangka kerja terkait: kurva kinerja pompa: head, efisiensi, daya terhadap debit</li>
-    <li>Fokus bahasan: kesalahan tafsir yang paling sering muncul pada pokok ini</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Pengertian pokok yang dikunci di subbab ini ialah analisis kelayakan ekonomi pengantar, dibaca persis dalam pakem kelompok Turbin, Pompa, dan Kompresor: kurva kinerja pompa: head, efisiensi, daya terhadap debit. Pembaca dikenalkan pada kosakata pokoknya — analisis kelayakan ekonomi pengantar — beserta notasi penulisannya sebelum masuk ke pengerjaan. Bila satu lambang muncul dalam dua konteks di model teoretis untuk analisis kelayakan ekonomi pengantar, perbedaannya ditandai secara eksplisit agar tidak terbawa keliru ke subbab berikutnya.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Rumus tumpuan subbab ini adalah pakem kelompok berikut: hukum afinitas: Q sebanding N, H sebanding N kuadrat, P sebanding N pangkat tiga. Hubungan itu dipakai hanya setelah syarat pada data terpenuhi, bukan dihafal lepas dari konteks analisis kelayakan ekonomi pengantar.</p>
-  <ul>
-    <li>Catat besaran yang diketahui dan yang ditanyakan pada analisis kelayakan ekonomi pengantar, lengkap dengan satuan dan tandanya.</li>
-    <li>Tentukan kaidah dari pakem di atas yang syaratnya cocok dengan data; bila syaratnya tidak terpenuhi, kembali ke definisi pada label sebelumnya.</li>
-    <li>Ganti nilai ke dalam rumus selangkah demi selangkah — satu baris untuk satu operasi — supaya titik kekeliruan mudah dilacak.</li>
-    <li>Periksa hasil dengan taksiran kasar dan dengan memasukkannya kembali ke hubungan awal; hasil baru diterima bila kedua pemeriksaan itu lolos.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Contoh yang dikerjakan sampai tuntas memakai sebuah soal terstruktur tentang model teoretis untuk analisis kelayakan ekonomi pengantar yang memuat analisis kelayakan ekonomi pengantar: diketahui dan ditanyakan ditulis lebih dulu, pakem NPSHa harus melebihi NPSHr agar tidak kavitasi diterapkan pada analisis kelayakan ekonomi pengantar baris demi baris disertai alasan tiap langkah, dan hasil akhirnya ditafsirkan kembali ke bunyi soal — tidak berhenti pada angka.</p>
-  <ul>
-    <li>Soal tiruan: kerjakan kembali contoh dengan data pada analisis kelayakan ekonomi pengantar diganti; selesaikan sebelum membuka pembahasan.</li>
-    <li>Soal ubahan: tukar besaran yang ditanyakan pada analisis kelayakan ekonomi pengantar, lalu tunjukkan langkah mana yang berubah karenanya.</li>
-    <li>Soal penalaran: periksa pengerjaan teman yang disediakan di subbab ini, temukan baris pertamanya yang keliru, dan perbaiki dengan alasan tertulis.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Subbab ini hanya membahas pokok pada judulnya dalam model teoretis untuk analisis kelayakan ekonomi pengantar. Ruang subbab sebelumnya ("Salah tafsir yang lazim mengenai analisis kelayakan ekonomi pengantar") dan subbab berikutnya ("Sejarah singkat pemahaman tentang analisis kelayakan ekonomi pengantar") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Salah tafsir yang lazim mengenai analisis kelayakan ekonomi pengantar" sebagai bekal masuk; tanpa bekal itu, analisis kelayakan ekonomi pengantar kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Sejarah singkat pemahaman tentang analisis kelayakan ekonomi pengantar", yang memakai pokok ini sebagai langkah awal pengerjaannya. Pada peta cabang Konversi Energi dan Termofluida, pokok ini bertumpu pada pakem surge pada kompresor: aliran balik berkala yang merusak dan menjadi prasyarat membaca pakem lain dalam bab yang sama.</p>
-
+  <h4>Tujuan</h4><p>Memastikan pompa umpan terlindung dari penguapan air akibat pemanasan fluida selama periode aliran rendah.</p>
+  <h4>Poin bahasan</h4><p>Fungsi Automatic Recirculation Control (ARC) valve yang mengembalikan sebagian air ke deaerator bila aliran boiler turun di bawah MCSF.</p>
+  <h4>Definisi &amp; notasi</h4><p>ΔT = P_rugi / (m_dot · c_p); rujukan Karassik et al. (2008).</p>
+  <h4>Rumus &amp; prosedur</h4><p>Langkah 1) hitung batas kenaikan temperatur air yang aman di dalam casing, 2) tentukan aliran minimum kontinu (biasanya 25–30% BEP), 3) uji mekanisme pembukaan otomatis katup resirkulasi.</p>
+  <h4>Contoh &amp; latihan</h4><p>Contoh: pada daya rugi 200 kW tanpa aliran keluar, air di dalam casing bervolume kecil dapat memanas lebih dari 10 °C per menit sehingga cepat mengalami flashing dan kerusakan total. Latihan: sebutkan tanda kavitasi awal yang dapat didengar atau diukur pada pompa umpan bertekanan tinggi.</p>
+  <h4>Batas Cakupan</h4><p>Tidak membahas spesifikasi pelat orifice multi-tingkat penurun tekanan secara mekanik.</p>
+  <h4>Keterkaitan</h4><p>Melengkapi keselamatan operasional pompa multi-tingkat pada Bab 9A–9C.</p>
+  <h4>Kesalahan umum</h4><p>Menutup atau mengecilkan setting aliran resirkulasi minimum demi mengejar angka efisiensi semu.</p>
   </details>
-
   <details>
-  <summary><h3>E. Sejarah singkat pemahaman tentang analisis kelayakan ekonomi pengantar</h3></summary>
-
+  <summary><h3>E. Rangkuman Keputusan Kasus dan Pelajaran Lintas Industri</h3></summary>
+  <p><strong>Catatan:</strong> Fokus subbab ini adalah menyimpulkan kriteria pemilihan antara overhaul pemulihan celah, retrofit penggerak, dan penggantian bundel rotor.</p>
   <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan analisis kelayakan ekonomi pengantar secara tepat dalam rangkaian model teoretis untuk analisis kelayakan ekonomi pengantar. Pada akhir subbab, pembaca sanggup membedakan analisis kelayakan ekonomi pengantar dari pokok tetangga dalam bab yang sama dan memilih pendekatan yang tepat untuk masing-masing di dalam model teoretis untuk analisis kelayakan ekonomi pengantar.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok sejarah singkat pemahaman tentang analisis kelayakan ekonomi pengantar dalam model teoretis untuk analisis kelayakan ekonomi pengantar</li>
-    <li>Kerangka: titik kerja pompa adalah perpotongan kurva pompa dan sistem; dimensi hitung terkait: kurva kinerja pompa: head, efisiensi, daya terhadap debit</li>
-    <li>Fokus bahasan: pengertian dan kedudukan pokok ini dalam babnya</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Definisi kerja yang dipakai sejak subbab ini: analisis kelayakan ekonomi pengantar dipahami mengikuti pakem kelompok Turbin, Pompa, dan Kompresor — NPSHa harus melebihi NPSHr agar tidak kavitasi. Unsur istilah yang menyusunnya (analisis kelayakan ekonomi pengantar) diurai lebih dulu, sebab kekeliruan pada model teoretis untuk analisis kelayakan ekonomi pengantar umumnya berawal dari istilah yang tertukar. Setiap lambang diperkenalkan bersama nama besaran dan satuannya, lalu dipertahankan maknanya sampai bab berakhir.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Prosedur pada analisis kelayakan ekonomi pengantar bertumpu pada pakem kelompok ini: persamaan Euler turbomachine dari segitiga kecepatan. Setiap pemakaiannya ditulis sebagai urutan langkah yang dapat diperiksa ulang oleh pembaca lain.</p>
-  <ul>
-    <li>Tulis ulang soal analisis kelayakan ekonomi pengantar dengan kalimat sendiri: apa datanya, apa yang dicari.</li>
-    <li>Periksa syarat berlakunya pakem pada data tersebut dan tuliskan alasan pemilihan kaidahnya di tepi pengerjaan.</li>
-    <li>Kerjakan substitusi tahap demi tahap tanpa melompat baris, jaga konsistensi satuan dan tanda pada setiap baris.</li>
-    <li>Tutup dengan uji balik: cocokkan hasil terhadap taksiran awal dan terhadap bunyi pertanyaan semula.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Satu contoh penuh membuka subbab ini: dari situasi model teoretis untuk analisis kelayakan ekonomi pengantar diambil kasus yang memuat analisis kelayakan ekonomi pengantar, lalu analisis kelayakan ekonomi pengantar dikerjakan mengikuti pakem surge pada kompresor: aliran balik berkala yang merusak sampai diperoleh hasil yang ditafsirkan maknanya dalam situasi tersebut.</p>
-  <ul>
-    <li>Latihan meniru: selesaikan kasus sejajar dengan mengganti data analisis kelayakan ekonomi pengantar dari contoh, tanpa mengubah urutan langkahnya.</li>
-    <li>Latihan mengubah: susun ulang kasusnya sehingga analisis kelayakan ekonomi pengantar harus dimulai dari besaran yang berbeda, dan jelaskan penyesuaian langkahnya.</li>
-    <li>Latihan menilai: bandingkan dua pengerjaan yang sama-sama sampai ke jawaban; tentukan mana yang alasannya sah dan tulis dasar penilaiannya.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Subbab ini hanya membahas pokok pada judulnya dalam model teoretis untuk analisis kelayakan ekonomi pengantar. Ruang subbab sebelumnya ("Pertanyaan terbuka terkait analisis kelayakan ekonomi pengantar") dan subbab berikutnya ("Teknik pengukuran yang terkait dengan analisis kelayakan ekonomi pengantar") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Pertanyaan terbuka terkait analisis kelayakan ekonomi pengantar" sebagai bekal masuk; tanpa bekal itu, analisis kelayakan ekonomi pengantar kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Teknik pengukuran yang terkait dengan analisis kelayakan ekonomi pengantar", yang memakai pokok ini sebagai langkah awal pengerjaannya. Dalam susunan cabang Konversi Energi dan Termofluida, subbab ini menempati simpul yang menghubungkan model teoretis untuk analisis kelayakan ekonomi pengantar dengan pakem kecepatan spesifik memilih jenis mesin untuk duty tertentu; menguasainya membuat pakem-pakem tetangga dalam bab ini terbaca sebagai satu kesatuan.</p>
-
+  <h4>Tujuan</h4><p>Menyimpulkan kriteria pemilihan antara overhaul pemulihan celah, retrofit penggerak, dan penggantian bundel rotor.</p>
+  <h4>Poin bahasan</h4><p>Sintesis indikator performa utama (KPI): efisiensi aktual, tekanan balance line, margin NPSH, dan durasi overhaul.</p>
+  <h4>Definisi &amp; notasi</h4><p>LCC 10 tahun dan SPP retrofit BFP; rujukan Gülich (2020).</p>
+  <h4>Rumus &amp; prosedur</h4><p>Langkah 1) konsolidasikan data getaran, suhu bantalan, dan uji kurva pasca-overhaul, 2) dokumentasikan kurva kinerja baru sebagai baseline siklus berikutnya, 3) bagikan temuan ke tim perencanaan pemeliharaan.</p>
+  <h4>Contoh &amp; latihan</h4><p>Contoh: kombinasi pemulihan celah wear ring dan peningkatan kontrol beban parsial mampu memangkas biaya listrik jutaan dolar AS selama sisa umur pembangkit tanpa mengganti casing barel luar. Latihan: sebutkan tiga parameter utama yang wajib dicatat mingguan pasca-retrofit BFP.</p>
+  <h4>Batas Cakupan</h4><p>Tidak menggantikan manual OEM pabrikan pompa air umpan tertentu.</p>
+  <h4>Keterkaitan</h4><p>Menjadi tolok ukur analisis pompa bertekanan tinggi sebelum berpindah ke studi kasus gas (Bab 10).</p>
+  <h4>Kesalahan umum</h4><p>Melakukan perbaikan mekanis BFP tanpa memperbarui dokumen baseline performa untuk pemantauan jangka panjang.</p>
   </details>
-
-  <details>
-  <summary><h3>F. Teknik pengukuran yang terkait dengan analisis kelayakan ekonomi pengantar</h3></summary>
-
-  <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan analisis kelayakan ekonomi pengantar secara tepat dalam rangkaian model teoretis untuk analisis kelayakan ekonomi pengantar. Pembaca dinyatakan tuntas bila sanggup memeriksa kewajaran hasil analisis kelayakan ekonomi pengantar dan menunjukkan letak kekeliruan pada pengerjaan yang sengaja dibuat menyimpang.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok teknik pengukuran yang terkait dengan analisis kelayakan ekonomi pengantar dalam model teoretis untuk analisis kelayakan ekonomi pengantar</li>
-    <li>Kerangka: surge pada kompresor: aliran balik berkala yang merusak; kerangka kerja terkait: titik kerja pompa adalah perpotongan kurva pompa dan sistem</li>
-    <li>Fokus bahasan: besaran penentu hasil pada pokok ini</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Subbab ini membuka dengan menegaskan arti analisis kelayakan ekonomi pengantar sebagaimana dirumuskan pakem kelompok Turbin, Pompa, dan Kompresor: kecepatan spesifik memilih jenis mesin untuk duty tertentu. Unsur istilah yang menyusunnya (analisis kelayakan ekonomi pengantar) diurai lebih dulu, sebab kekeliruan pada model teoretis untuk analisis kelayakan ekonomi pengantar umumnya berawal dari istilah yang tertukar. Setiap lambang diperkenalkan bersama nama besaran dan satuannya, lalu dipertahankan maknanya sampai bab berakhir.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Kaidah hitung yang mengatur analisis kelayakan ekonomi pengantar diringkas oleh pakem kelompok berikut: surge pada kompresor: aliran balik berkala yang merusak. Subbab ini menurunkan kaidah itu dari definisi, lalu memakainya dalam prosedur baku berikut.</p>
-  <ul>
-    <li>Berangkat dari definisi analisis kelayakan ekonomi pengantar pada label sebelumnya, tuliskan hubungan yang menghubungkan besaran diketahui dengan yang ditanyakan.</li>
-    <li>Susun data ke bentuk yang diminta kaidah (samakan satuan, rapikan tanda, kelompokkan suku sejenis bila ada).</li>
-    <li>Jalankan prosedur baris demi baris; di setiap pergantian baris, sebutkan kaidah yang dipakai agar pengerjaan dapat diaudit.</li>
-    <li>Nilai hasil dengan dua cara: taksiran kewajaran dan pengerjaan balik dari jawaban menuju data awal.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Contoh terpandu pada subbab ini menuntaskan satu kasus analisis kelayakan ekonomi pengantar dari awal sampai akhir: rumusan soal, penerapan pakem persamaan Euler turbomachine dari segitiga kecepatan pada analisis kelayakan ekonomi pengantar, sampai penafsiran hasil — setiap baris hitungan diberi keterangan kaidah yang sedang dipakai.</p>
-  <ul>
-    <li>Kerjakan soal dengan pola contoh tetapi data analisis kelayakan ekonomi pengantar yang baru; kunci hanya memuat hasil akhir, jadi langkah harus ditulis lengkap.</li>
-    <li>Buat satu soal setara tentang analisis kelayakan ekonomi pengantar dari konteks bab ini, tukarkan dengan pembaca lain, dan nilai pengerjaannya memakai daftar periksa subbab ini.</li>
-    <li>Tutup subbab dengan satu soal campuran yang memadukan subbab ini dengan subbab sebelumnya dalam bab yang sama.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Di sini model teoretis untuk analisis kelayakan ekonomi pengantar dibatasi pada pokok judul subbab ini saja. Ruang subbab sebelumnya ("Sejarah singkat pemahaman tentang analisis kelayakan ekonomi pengantar") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Sejarah singkat pemahaman tentang analisis kelayakan ekonomi pengantar" sebagai bekal masuk; tanpa bekal itu, analisis kelayakan ekonomi pengantar kehilangan titik berangkatnya. Sebagai subbab penutup bab, pokok ini merangkum bekal model teoretis untuk analisis kelayakan ekonomi pengantar untuk dipakai pada bab berikutnya, "Studi kasus: analisis kelayakan ekonomi pengantar pada sistem nyata". Kedudukan subbab ini pada cabang Konversi Energi dan Termofluida ditopang oleh pakem kurva kinerja pompa: head, efisiensi, daya terhadap debit; dari simpul itulah jalur belajar diteruskan ke pokok lain yang memakai hasil analisis kelayakan ekonomi pengantar sebagai bahan mentahnya.</p>
-
-  <h4>Kesalahan umum</h4>
-  <p>Notasi pada analisis kelayakan ekonomi pengantar rawan disalahbaca ketika lambang yang sama dipakai untuk dua makna berbeda saat konteksnya bergeser di dalam model teoretis untuk analisis kelayakan ekonomi pengantar. Subbab ini menegaskan kembali arti tiap lambang saat pertama muncul, menekankan pakem surge pada kompresor: aliran balik berkala yang merusak, dan menutup dengan daftar kekeliruan tulis yang wajib dihindari pembaca.</p>
-
-  </details>
-
 </details>
 
 <details>
-<summary><h2>Bab 10: Studi kasus: analisis kelayakan ekonomi pengantar pada sistem nyata</h2></summary>
-
-<p><em>Konteks bab:</em> Bab ini merupakan satu rangkaian bahasan dalam buku "Memilih dan Mengganti: Studi Kasus Seleksi dan Retrofit" (Bidang Teknik Mesin, cabang Konversi Energi dan Termofluida, kelompok Turbin, Pompa, dan Kompresor). Isi bab bergerak melalui pengertian analisis kelayakan ekonomi pengantar dan kedudukannya dalam bab ini; Mekanisme analisis kelayakan ekonomi pengantar langkah demi langkah; Penerapan analisis kelayakan ekonomi pengantar pada kasus nyata; Salah tafsir yang lazim mengenai analisis kelayakan ekonomi pengantar. Uraian lengkapnya mengikuti Batas Cakupan buku yang tertulis pada awal berkas, dengan studi kasus: analisis kelayakan ekonomi pengantar pada sistem nyata sebagai benang merah bahasannya.</p>
-
+<summary><h2>Bab 10: Studi Kasus 2: Kompresor Gas Pipa Transmisi</h2></summary>
+<p><strong>Catatan:</strong> Bab ini mengeksplorasi seleksi konfigurasi seri vs paralel, penyesuaian efisiensi penggerak turbin gas, serta dampak penurunan tekanan lapangan sumur gas terhadap operasi kompresor.</p>
   <details>
-  <summary><h3>A. Pengertian analisis kelayakan ekonomi pengantar dan kedudukannya dalam bab ini</h3></summary>
-
+  <summary><h3>A. Dinamika Penurunan Tekanan Sumur Gas (Reservoir Depletion)</h3></summary>
+  <p><strong>Catatan:</strong> Fokus subbab ini adalah merancang strategi bertahap agar kompresor pipa tetap bekerja efisien saat tekanan hisap turun perlahan selama bertahun-tahun.</p>
   <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan analisis kelayakan ekonomi pengantar secara tepat dalam rangkaian studi kasus: analisis kelayakan ekonomi pengantar pada sistem nyata. Pembaca dinyatakan tuntas bila sanggup memeriksa kewajaran hasil analisis kelayakan ekonomi pengantar dan menunjukkan letak kekeliruan pada pengerjaan yang sengaja dibuat menyimpang.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok pengertian analisis kelayakan ekonomi pengantar dalam studi kasus: analisis kelayakan ekonomi pengantar pada sistem nyata</li>
-    <li>Pokok kedudukannya dalam bab ini pada subbab ini</li>
-    <li>Kerangka: hukum afinitas: Q sebanding N, H sebanding N kuadrat, P sebanding N pangkat tiga; kerangka kerja terkait: NPSHa harus melebihi NPSHr agar tidak kavitasi</li>
-    <li>Fokus bahasan: besaran penentu hasil pada pokok ini</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Pengertian pokok yang dikunci di subbab ini ialah analisis kelayakan ekonomi pengantar, dibaca persis dalam pakem kelompok Turbin, Pompa, dan Kompresor: titik kerja pompa adalah perpotongan kurva pompa dan sistem. Pembaca dikenalkan pada kosakata pokoknya — analisis kelayakan ekonomi pengantar — beserta notasi penulisannya sebelum masuk ke pengerjaan. Bila satu lambang muncul dalam dua konteks di studi kasus: analisis kelayakan ekonomi pengantar pada sistem nyata, perbedaannya ditandai secara eksplisit agar tidak terbawa keliru ke subbab berikutnya.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Rumus tumpuan subbab ini adalah pakem kelompok berikut: persamaan Euler turbomachine dari segitiga kecepatan. Hubungan itu dipakai hanya setelah syarat pada data terpenuhi, bukan dihafal lepas dari konteks analisis kelayakan ekonomi pengantar.</p>
-  <ul>
-    <li>Catat besaran yang diketahui dan yang ditanyakan pada analisis kelayakan ekonomi pengantar, lengkap dengan satuan dan tandanya.</li>
-    <li>Tentukan kaidah dari pakem di atas yang syaratnya cocok dengan data; bila syaratnya tidak terpenuhi, kembali ke definisi pada label sebelumnya.</li>
-    <li>Ganti nilai ke dalam rumus selangkah demi selangkah — satu baris untuk satu operasi — supaya titik kekeliruan mudah dilacak.</li>
-    <li>Periksa hasil dengan taksiran kasar dan dengan memasukkannya kembali ke hubungan awal; hasil baru diterima bila kedua pemeriksaan itu lolos.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Contoh yang dikerjakan sampai tuntas memakai sebuah soal terstruktur tentang studi kasus: analisis kelayakan ekonomi pengantar pada sistem nyata yang memuat analisis kelayakan ekonomi pengantar: diketahui dan ditanyakan ditulis lebih dulu, pakem kurva kinerja pompa: head, efisiensi, daya terhadap debit diterapkan pada analisis kelayakan ekonomi pengantar baris demi baris disertai alasan tiap langkah, dan hasil akhirnya ditafsirkan kembali ke bunyi soal — tidak berhenti pada angka.</p>
-  <ul>
-    <li>Soal tiruan: kerjakan kembali contoh dengan data pada analisis kelayakan ekonomi pengantar diganti; selesaikan sebelum membuka pembahasan.</li>
-    <li>Soal ubahan: tukar besaran yang ditanyakan pada analisis kelayakan ekonomi pengantar, lalu tunjukkan langkah mana yang berubah karenanya.</li>
-    <li>Soal penalaran: periksa pengerjaan teman yang disediakan di subbab ini, temukan baris pertamanya yang keliru, dan perbaiki dengan alasan tertulis.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Di sini studi kasus: analisis kelayakan ekonomi pengantar pada sistem nyata dibatasi pada pokok judul subbab ini saja. Ruang subbab berikutnya ("Mekanisme analisis kelayakan ekonomi pengantar langkah demi langkah") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Sebagai subbab pembuka, analisis kelayakan ekonomi pengantar meletakkan bekal bagi seluruh rangkaian studi kasus: analisis kelayakan ekonomi pengantar pada sistem nyata. Ke depan, hasilnya diteruskan ke "Mekanisme analisis kelayakan ekonomi pengantar langkah demi langkah", yang memakai pokok ini sebagai langkah awal pengerjaannya. Pada peta cabang Konversi Energi dan Termofluida, pokok ini bertumpu pada pakem hukum afinitas: Q sebanding N, H sebanding N kuadrat, P sebanding N pangkat tiga dan menjadi prasyarat membaca pakem lain dalam bab yang sama.</p>
-
+  <h4>Tujuan</h4><p>Merancang strategi bertahap agar kompresor pipa tetap bekerja efisien saat tekanan hisap turun perlahan selama bertahun-tahun.</p>
+  <h4>Poin bahasan</h4><p>Perbedaan profil operasi tahun ke-1 (tekanan hisap tinggi, rasio tekanan rendah) dibanding tahun ke-10 (tekanan hisap rendah, rasio tekanan tinggi).</p>
+  <h4>Definisi &amp; notasi</h4><p>PR = P_buang / P_hisap; rujukan Dixon &amp; Hall (2013).</p>
+  <h4>Rumus &amp; prosedur</h4><p>Langkah 1) plot skenario tekanan pipa setiap 2 tahun sepanjang umur proyek, 2) tentukan apakah satu bundel rotor dapat menjangkau seluruh rentang, 3) rencanakan jadwal penggantian rotor masa depan (planned restaging).</p>
+  <h4>Contoh &amp; latihan</h4><p>Contoh: sumur gas dengan tekanan hisap yang turun dari 50 bar ke 30 bar pada tekanan saluran tetap 60 bar mengalami lonjakan rasio tekanan dari 1,2 menjadi 2,0 sehingga melampaui kapasitas satu tingkat kompresor awal. Latihan: jelaskan mengapa mengunci satu desain impeller untuk 15 tahun sering berujung inefisiensi di awal maupun akhir masa pakai.</p>
+  <h4>Batas Cakupan</h4><p>Tidak membahas rekayasa reservoir perminyakan atau pemodelan geologi bawah tanah.</p>
+  <h4>Keterkaitan</h4><p>Menerapkan konsep re-rating dari Bab 6 pada perencanaan investasi pipa transmisi.</p>
+  <h4>Kesalahan umum</h4><p>Memilih kompresor berdasarkan hanya satu titik tekanan hari pertama tanpa memproyeksikan penurunan tekanan sumber gas.</p>
   </details>
-
   <details>
-  <summary><h3>B. Mekanisme analisis kelayakan ekonomi pengantar langkah demi langkah</h3></summary>
-
+  <summary><h3>B. Konfigurasi Seri vs Paralel untuk Stasiun Kompresor</h3></summary>
+  <p><strong>Catatan:</strong> Fokus subbab ini adalah menentukan apakah penambahan unit baru harus disusun seri (mengejar tekanan) atau paralel (mengejar kapasitas aliran).</p>
   <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan analisis kelayakan ekonomi pengantar secara tepat dalam rangkaian studi kasus: analisis kelayakan ekonomi pengantar pada sistem nyata. Pada akhir subbab, pembaca sanggup membedakan analisis kelayakan ekonomi pengantar dari pokok tetangga dalam bab yang sama dan memilih pendekatan yang tepat untuk masing-masing di dalam studi kasus: analisis kelayakan ekonomi pengantar pada sistem nyata.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok mekanisme analisis kelayakan ekonomi pengantar langkah demi langkah dalam studi kasus: analisis kelayakan ekonomi pengantar pada sistem nyata</li>
-    <li>Kerangka: surge pada kompresor: aliran balik berkala yang merusak; kerangka kerja terkait: hukum afinitas: Q sebanding N, H sebanding N kuadrat, P sebanding N pangkat tiga</li>
-    <li>Fokus bahasan: butir yang diteruskan dari pokok ini ke subbab berikutnya</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Definisi kerja yang dipakai sejak subbab ini: analisis kelayakan ekonomi pengantar dipahami mengikuti pakem kelompok Turbin, Pompa, dan Kompresor — titik kerja pompa adalah perpotongan kurva pompa dan sistem. Unsur istilah yang menyusunnya (analisis kelayakan ekonomi pengantar) diurai lebih dulu, sebab kekeliruan pada studi kasus: analisis kelayakan ekonomi pengantar pada sistem nyata umumnya berawal dari istilah yang tertukar. Setiap lambang diperkenalkan bersama nama besaran dan satuannya, lalu dipertahankan maknanya sampai bab berakhir.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Prosedur pada analisis kelayakan ekonomi pengantar bertumpu pada pakem kelompok ini: persamaan Euler turbomachine dari segitiga kecepatan. Setiap pemakaiannya ditulis sebagai urutan langkah yang dapat diperiksa ulang oleh pembaca lain.</p>
-  <ul>
-    <li>Tulis ulang soal analisis kelayakan ekonomi pengantar dengan kalimat sendiri: apa datanya, apa yang dicari.</li>
-    <li>Periksa syarat berlakunya pakem pada data tersebut dan tuliskan alasan pemilihan kaidahnya di tepi pengerjaan.</li>
-    <li>Kerjakan substitusi tahap demi tahap tanpa melompat baris, jaga konsistensi satuan dan tanda pada setiap baris.</li>
-    <li>Tutup dengan uji balik: cocokkan hasil terhadap taksiran awal dan terhadap bunyi pertanyaan semula.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Satu contoh penuh membuka subbab ini: dari situasi studi kasus: analisis kelayakan ekonomi pengantar pada sistem nyata diambil kasus yang memuat analisis kelayakan ekonomi pengantar, lalu analisis kelayakan ekonomi pengantar dikerjakan mengikuti pakem surge pada kompresor: aliran balik berkala yang merusak sampai diperoleh hasil yang ditafsirkan maknanya dalam situasi tersebut.</p>
-  <ul>
-    <li>Latihan meniru: selesaikan kasus sejajar dengan mengganti data analisis kelayakan ekonomi pengantar dari contoh, tanpa mengubah urutan langkahnya.</li>
-    <li>Latihan mengubah: susun ulang kasusnya sehingga analisis kelayakan ekonomi pengantar harus dimulai dari besaran yang berbeda, dan jelaskan penyesuaian langkahnya.</li>
-    <li>Latihan menilai: bandingkan dua pengerjaan yang sama-sama sampai ke jawaban; tentukan mana yang alasannya sah dan tulis dasar penilaiannya.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Subbab ini hanya membahas pokok pada judulnya dalam studi kasus: analisis kelayakan ekonomi pengantar pada sistem nyata. Ruang subbab sebelumnya ("Pengertian analisis kelayakan ekonomi pengantar dan kedudukannya dalam bab ini") dan subbab berikutnya ("Penerapan analisis kelayakan ekonomi pengantar pada kasus nyata") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Pengertian analisis kelayakan ekonomi pengantar dan kedudukannya dalam bab ini" sebagai bekal masuk; tanpa bekal itu, analisis kelayakan ekonomi pengantar kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Penerapan analisis kelayakan ekonomi pengantar pada kasus nyata", yang memakai pokok ini sebagai langkah awal pengerjaannya. Dalam susunan cabang Konversi Energi dan Termofluida, subbab ini menempati simpul yang menghubungkan studi kasus: analisis kelayakan ekonomi pengantar pada sistem nyata dengan pakem NPSHa harus melebihi NPSHr agar tidak kavitasi; menguasainya membuat pakem-pakem tetangga dalam bab ini terbaca sebagai satu kesatuan.</p>
-
-  <h4>Kesalahan umum</h4>
-  <p>Pada analisis kelayakan ekonomi pengantar, kekeliruan khas pembaca adalah tertukar antara analisis kelayakan ekonomi pengantar dan pokok tetangga dalam bab yang sama, serta lalai menuliskan satuan atau tanda pada hasil antara. Karena itu subbab ini meletakkan dua pengerjaan berdampingan — yang keliru dan yang benar — dan meminta pembaca menemukan baris pertama yang menyimpang sebelum membaca perbaikannya.</p>
-
+  <h4>Tujuan</h4><p>Menentukan apakah penambahan unit baru harus disusun seri (mengejar tekanan) atau paralel (mengejar kapasitas aliran).</p>
+  <h4>Poin bahasan</h4><p>Pengaruh susunan pipa dan efisiensi keseluruhan terhadap fleksibilitas pemeliharaan serta cadangan unit (N+1).</p>
+  <h4>Definisi &amp; notasi</h4><p>Seri: PR_tot = PR_1 × PR_2; Paralel: Q_tot = Q_1 + Q_2; rujukan Karassik et al. (2008).</p>
+  <h4>Rumus &amp; prosedur</h4><p>Langkah 1) pastikan hambatan utama adalah kekurangan kapasitas debit atau kekurangan dorongan tekanan, 2) hitung konsumsi bahan bakar kedua opsi pada kondisi beban tahunan, 3) evaluasi keandalan jika satu unit mengalami trip.</p>
+  <h4>Contoh &amp; latihan</h4><p>Contoh: memasang dua kompresor identik secara seri saat kebutuhan utama adalah menaikkan debit harian akan cepat mendorong kedua unit mendekati batas choke tanpa mencapai peningkatan kapasitas yang diinginkan. Latihan: sebutkan satu keunggulan keandalan konfigurasi paralel 2×60% dibanding 1×100%.</p>
+  <h4>Batas Cakupan</h4><p>Tidak membahas desain jaringan perpipaan transmisi lintas kota maupun katup isolasi utama.</p>
+  <h4>Keterkaitan</h4><p>Melengkapi evaluasi strategi ekspansi kapasitas pada Bab 7.</p>
+  <h4>Kesalahan umum</h4><p>Mengabaikan rugi tekanan pada scrubber dan pendingin antar-tingkat (intercooler) saat menyusun kompresor secara seri.</p>
   </details>
-
   <details>
-  <summary><h3>C. Penerapan analisis kelayakan ekonomi pengantar pada kasus nyata</h3></summary>
-
+  <summary><h3>C. Pemilihan Penggerak: Turbin Gas vs Motor Listrik</h3></summary>
+  <p><strong>Catatan:</strong> Fokus subbab ini adalah membandingkan efisiensi, biaya energi bahan bakar gas sendiri, emisi, dan ketersediaan jaringan listrik di lokasi terpencil.</p>
   <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan analisis kelayakan ekonomi pengantar secara tepat dalam rangkaian studi kasus: analisis kelayakan ekonomi pengantar pada sistem nyata. Tujuan ini terukur dari langkah tertulis yang lengkap pada soal setara mengenai analisis kelayakan ekonomi pengantar — bukan dari jawaban akhir yang ditebak tanpa alasan.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok penerapan analisis kelayakan ekonomi pengantar pada kasus nyata dalam studi kasus: analisis kelayakan ekonomi pengantar pada sistem nyata</li>
-    <li>Kerangka: surge pada kompresor: aliran balik berkala yang merusak; kerangka kerja terkait: kecepatan spesifik memilih jenis mesin untuk duty tertentu</li>
-    <li>Fokus bahasan: batas penggunaannya di luar konteks bab ini</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Subbab ini membuka dengan menegaskan arti analisis kelayakan ekonomi pengantar sebagaimana dirumuskan pakem kelompok Turbin, Pompa, dan Kompresor: titik kerja pompa adalah perpotongan kurva pompa dan sistem. Pembaca dikenalkan pada kosakata pokoknya — analisis kelayakan ekonomi pengantar — beserta notasi penulisannya sebelum masuk ke pengerjaan. Bila satu lambang muncul dalam dua konteks di studi kasus: analisis kelayakan ekonomi pengantar pada sistem nyata, perbedaannya ditandai secara eksplisit agar tidak terbawa keliru ke subbab berikutnya.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Kaidah hitung yang mengatur analisis kelayakan ekonomi pengantar diringkas oleh pakem kelompok berikut: hukum afinitas: Q sebanding N, H sebanding N kuadrat, P sebanding N pangkat tiga. Subbab ini menurunkan kaidah itu dari definisi, lalu memakainya dalam prosedur baku berikut.</p>
-  <ul>
-    <li>Berangkat dari definisi analisis kelayakan ekonomi pengantar pada label sebelumnya, tuliskan hubungan yang menghubungkan besaran diketahui dengan yang ditanyakan.</li>
-    <li>Susun data ke bentuk yang diminta kaidah (samakan satuan, rapikan tanda, kelompokkan suku sejenis bila ada).</li>
-    <li>Jalankan prosedur baris demi baris; di setiap pergantian baris, sebutkan kaidah yang dipakai agar pengerjaan dapat diaudit.</li>
-    <li>Nilai hasil dengan dua cara: taksiran kewajaran dan pengerjaan balik dari jawaban menuju data awal.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Contoh terpandu pada subbab ini menuntaskan satu kasus analisis kelayakan ekonomi pengantar dari awal sampai akhir: rumusan soal, penerapan pakem surge pada kompresor: aliran balik berkala yang merusak pada analisis kelayakan ekonomi pengantar, sampai penafsiran hasil — setiap baris hitungan diberi keterangan kaidah yang sedang dipakai.</p>
-  <ul>
-    <li>Kerjakan soal dengan pola contoh tetapi data analisis kelayakan ekonomi pengantar yang baru; kunci hanya memuat hasil akhir, jadi langkah harus ditulis lengkap.</li>
-    <li>Buat satu soal setara tentang analisis kelayakan ekonomi pengantar dari konteks bab ini, tukarkan dengan pembaca lain, dan nilai pengerjaannya memakai daftar periksa subbab ini.</li>
-    <li>Tutup subbab dengan satu soal campuran yang memadukan subbab ini dengan subbab sebelumnya dalam bab yang sama.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Di sini studi kasus: analisis kelayakan ekonomi pengantar pada sistem nyata dibatasi pada pokok judul subbab ini saja. Ruang subbab sebelumnya ("Mekanisme analisis kelayakan ekonomi pengantar langkah demi langkah") dan subbab berikutnya ("Salah tafsir yang lazim mengenai analisis kelayakan ekonomi pengantar") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Mekanisme analisis kelayakan ekonomi pengantar langkah demi langkah" sebagai bekal masuk; tanpa bekal itu, analisis kelayakan ekonomi pengantar kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Salah tafsir yang lazim mengenai analisis kelayakan ekonomi pengantar", yang memakai pokok ini sebagai langkah awal pengerjaannya. Kedudukan subbab ini pada cabang Konversi Energi dan Termofluida ditopang oleh pakem persamaan Euler turbomachine dari segitiga kecepatan; dari simpul itulah jalur belajar diteruskan ke pokok lain yang memakai hasil analisis kelayakan ekonomi pengantar sebagai bahan mentahnya.</p>
-
-  <h4>Kesalahan umum</h4>
-  <p>Notasi pada analisis kelayakan ekonomi pengantar rawan disalahbaca ketika lambang yang sama dipakai untuk dua makna berbeda saat konteksnya bergeser di dalam studi kasus: analisis kelayakan ekonomi pengantar pada sistem nyata. Subbab ini menegaskan kembali arti tiap lambang saat pertama muncul, menekankan pakem hukum afinitas: Q sebanding N, H sebanding N kuadrat, P sebanding N pangkat tiga, dan menutup dengan daftar kekeliruan tulis yang wajib dihindari pembaca.</p>
-
+  <h4>Tujuan</h4><p>Membandingkan efisiensi, biaya energi bahan bakar gas sendiri, emisi, dan ketersediaan jaringan listrik di lokasi terpencil.</p>
+  <h4>Poin bahasan</h4><p>Trade-off kepraktisan turbin gas yang memanfaatkan gas pipa sebagai bahan bakar terhadap efisiensi motor listrik bertenaga jaringan.</p>
+  <h4>Definisi &amp; notasi</h4><p>Heat rate turbin gas (kJ/kWh) vs tarif listrik ($/kWh); rujukan Dixon &amp; Hall (2013).</p>
+  <h4>Rumus &amp; prosedur</h4><p>Langkah 1) periksa keandalan dan biaya tarik jaringan listrik ke stasiun kompresor, 2) nilai harga kesempatan (opportunity cost) gas pipa yang dibakar turbin, 3) masukkan kewajiban batasan emisi gas buang setempat.</p>
+  <h4>Contoh &amp; latihan</h4><p>Contoh: di lokasi terpencil jauh dari gardu induk, turbin gas tetap unggul meski efisiensinya sekitar 32–38% karena menghindari biaya investasi saluran transmisi listrik tegangan tinggi yang sangat mahal. Latihan: sebutkan dua keunggulan operasional motor listrik dibanding turbin gas di daerah dekat pusat industri.</p>
+  <h4>Batas Cakupan</h4><p>Tidak membahas detail regulasi perdagangan karbon maupun desain ruang bakar turbin.</p>
+  <h4>Keterkaitan</h4><p>Menghubungkan keputusan LCC energi (Bab 4) dengan faktor lokasi lapangan.</p>
+  <h4>Kesalahan umum</h4><p>Hanya membandingkan harga beli penggerak tanpa memasukkan biaya kehilangan bahan bakar dan perawatan berkala hot gas path.</p>
   </details>
-
   <details>
-  <summary><h3>D. Salah tafsir yang lazim mengenai analisis kelayakan ekonomi pengantar</h3></summary>
-
+  <summary><h3>D. Evaluasi Efisiensi Pendinginan Antar-Tingkat dan Kebersihan Pipa</h3></summary>
+  <p><strong>Catatan:</strong> Fokus subbab ini adalah mengidentifikasi peran air-cooled heat exchanger dan filter scrubber dalam menekan daya poros kompresor.</p>
   <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan analisis kelayakan ekonomi pengantar secara tepat dalam rangkaian studi kasus: analisis kelayakan ekonomi pengantar pada sistem nyata. Pembaca dinyatakan tuntas bila sanggup memeriksa kewajaran hasil analisis kelayakan ekonomi pengantar dan menunjukkan letak kekeliruan pada pengerjaan yang sengaja dibuat menyimpang.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok salah tafsir yang lazim mengenai analisis kelayakan ekonomi pengantar dalam studi kasus: analisis kelayakan ekonomi pengantar pada sistem nyata</li>
-    <li>Kerangka: NPSHa harus melebihi NPSHr agar tidak kavitasi; kerangka kerja terkait: persamaan Euler turbomachine dari segitiga kecepatan</li>
-    <li>Fokus bahasan: besaran penentu hasil pada pokok ini</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Subbab ini membuka dengan menegaskan arti analisis kelayakan ekonomi pengantar sebagaimana dirumuskan pakem kelompok Turbin, Pompa, dan Kompresor: titik kerja pompa adalah perpotongan kurva pompa dan sistem. Pembaca dikenalkan pada kosakata pokoknya — analisis kelayakan ekonomi pengantar — beserta notasi penulisannya sebelum masuk ke pengerjaan. Bila satu lambang muncul dalam dua konteks di studi kasus: analisis kelayakan ekonomi pengantar pada sistem nyata, perbedaannya ditandai secara eksplisit agar tidak terbawa keliru ke subbab berikutnya.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Kaidah hitung yang mengatur analisis kelayakan ekonomi pengantar diringkas oleh pakem kelompok berikut: kecepatan spesifik memilih jenis mesin untuk duty tertentu. Subbab ini menurunkan kaidah itu dari definisi, lalu memakainya dalam prosedur baku berikut.</p>
-  <ul>
-    <li>Berangkat dari definisi analisis kelayakan ekonomi pengantar pada label sebelumnya, tuliskan hubungan yang menghubungkan besaran diketahui dengan yang ditanyakan.</li>
-    <li>Susun data ke bentuk yang diminta kaidah (samakan satuan, rapikan tanda, kelompokkan suku sejenis bila ada).</li>
-    <li>Jalankan prosedur baris demi baris; di setiap pergantian baris, sebutkan kaidah yang dipakai agar pengerjaan dapat diaudit.</li>
-    <li>Nilai hasil dengan dua cara: taksiran kewajaran dan pengerjaan balik dari jawaban menuju data awal.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Contoh terpandu pada subbab ini menuntaskan satu kasus analisis kelayakan ekonomi pengantar dari awal sampai akhir: rumusan soal, penerapan pakem surge pada kompresor: aliran balik berkala yang merusak pada analisis kelayakan ekonomi pengantar, sampai penafsiran hasil — setiap baris hitungan diberi keterangan kaidah yang sedang dipakai.</p>
-  <ul>
-    <li>Kerjakan soal dengan pola contoh tetapi data analisis kelayakan ekonomi pengantar yang baru; kunci hanya memuat hasil akhir, jadi langkah harus ditulis lengkap.</li>
-    <li>Buat satu soal setara tentang analisis kelayakan ekonomi pengantar dari konteks bab ini, tukarkan dengan pembaca lain, dan nilai pengerjaannya memakai daftar periksa subbab ini.</li>
-    <li>Tutup subbab dengan satu soal campuran yang memadukan subbab ini dengan subbab sebelumnya dalam bab yang sama.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Di sini studi kasus: analisis kelayakan ekonomi pengantar pada sistem nyata dibatasi pada pokok judul subbab ini saja. Ruang subbab sebelumnya ("Penerapan analisis kelayakan ekonomi pengantar pada kasus nyata") dan subbab berikutnya ("Sejarah singkat pemahaman tentang analisis kelayakan ekonomi pengantar") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Penerapan analisis kelayakan ekonomi pengantar pada kasus nyata" sebagai bekal masuk; tanpa bekal itu, analisis kelayakan ekonomi pengantar kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Sejarah singkat pemahaman tentang analisis kelayakan ekonomi pengantar", yang memakai pokok ini sebagai langkah awal pengerjaannya. Kedudukan subbab ini pada cabang Konversi Energi dan Termofluida ditopang oleh pakem hukum afinitas: Q sebanding N, H sebanding N kuadrat, P sebanding N pangkat tiga; dari simpul itulah jalur belajar diteruskan ke pokok lain yang memakai hasil analisis kelayakan ekonomi pengantar sebagai bahan mentahnya.</p>
-
-  <h4>Kesalahan umum</h4>
-  <p>Notasi pada analisis kelayakan ekonomi pengantar rawan disalahbaca ketika lambang yang sama dipakai untuk dua makna berbeda saat konteksnya bergeser di dalam studi kasus: analisis kelayakan ekonomi pengantar pada sistem nyata. Subbab ini menegaskan kembali arti tiap lambang saat pertama muncul, menekankan pakem kecepatan spesifik memilih jenis mesin untuk duty tertentu, dan menutup dengan daftar kekeliruan tulis yang wajib dihindari pembaca.</p>
-
+  <h4>Tujuan</h4><p>Mengidentifikasi peran air-cooled heat exchanger dan filter scrubber dalam menekan daya poros kompresor.</p>
+  <h4>Poin bahasan</h4><p>Pengaruh kenaikan temperatur hisap gas terhadap kerja kompresi spesifik dan risiko korosi atau erosi sudu akibat cairan terbawa.</p>
+  <h4>Definisi &amp; notasi</h4><p>W_c ∝ T_1 (temperatur absolut Kelvin); rujukan Dixon &amp; Hall (2013).</p>
+  <h4>Rumus &amp; prosedur</h4><p>Langkah 1) ukur kenaikan temperatur keluar pendingin selama puncak musim kemarau, 2) hitung tambahan daya poros tiap kenaikan 10 K temperatur masuk, 3) periksa beda tekan (ΔP) pada filter pemisah cairan.</p>
+  <h4>Contoh &amp; latihan</h4><p>Contoh: kenaikan temperatur gas hisap dari 300 K menjadi 330 K (naik 10%) secara langsung menaikkan kebutuhan kerja kompresi politropik sekitar 10% untuk rasio tekanan yang sama. Latihan: sebutkan dampak penumpukan kotoran pada sirip kipas cooler selama musim kemarau.</p>
+  <h4>Batas Cakupan</h4><p>Tidak membahas perhitungan perpindahan panas detail Sirip-Tabung (lihat rumpun Perpindahan Kalor).</p>
+  <h4>Keterkaitan</h4><p>Menunjukkan cara menekan biaya operasi kompresor tanpa membongkar bundel rotor.</p>
+  <h4>Kesalahan umum</h4><p>Merencanakan retrofit impeller mahal padahal pemborosan daya dipicu oleh pendingin gas kotor dan filter tersumbat.</p>
   </details>
-
   <details>
-  <summary><h3>E. Sejarah singkat pemahaman tentang analisis kelayakan ekonomi pengantar</h3></summary>
-
+  <summary><h3>E. Strategi Pemeliharaan dan Kesiapan Suku Cadang Stasiun</h3></summary>
+  <p><strong>Catatan:</strong> Fokus subbab ini adalah menyusun rencana perawatan berbasis kondisi agar waktu henti pipa transmisi nasional tetap minimal.</p>
   <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan analisis kelayakan ekonomi pengantar secara tepat dalam rangkaian studi kasus: analisis kelayakan ekonomi pengantar pada sistem nyata. Keberhasilan subbab ini tampak ketika pembaca mengerjakan ulang pokok analisis kelayakan ekonomi pengantar tanpa membuka contoh dan mampu menyebutkan syarat yang membuat pengerjaannya sah.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok sejarah singkat pemahaman tentang analisis kelayakan ekonomi pengantar dalam studi kasus: analisis kelayakan ekonomi pengantar pada sistem nyata</li>
-    <li>Kerangka: persamaan Euler turbomachine dari segitiga kecepatan; dimensi hitung terkait: surge pada kompresor: aliran balik berkala yang merusak</li>
-    <li>Fokus bahasan: pengertian dan kedudukan pokok ini dalam babnya</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Pengertian pokok yang dikunci di subbab ini ialah analisis kelayakan ekonomi pengantar, dibaca persis dalam pakem kelompok Turbin, Pompa, dan Kompresor: titik kerja pompa adalah perpotongan kurva pompa dan sistem. Unsur istilah yang menyusunnya (analisis kelayakan ekonomi pengantar) diurai lebih dulu, sebab kekeliruan pada studi kasus: analisis kelayakan ekonomi pengantar pada sistem nyata umumnya berawal dari istilah yang tertukar. Setiap lambang diperkenalkan bersama nama besaran dan satuannya, lalu dipertahankan maknanya sampai bab berakhir.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Rumus tumpuan subbab ini adalah pakem kelompok berikut: kecepatan spesifik memilih jenis mesin untuk duty tertentu. Hubungan itu dipakai hanya setelah syarat pada data terpenuhi, bukan dihafal lepas dari konteks analisis kelayakan ekonomi pengantar.</p>
-  <ul>
-    <li>Catat besaran yang diketahui dan yang ditanyakan pada analisis kelayakan ekonomi pengantar, lengkap dengan satuan dan tandanya.</li>
-    <li>Tentukan kaidah dari pakem di atas yang syaratnya cocok dengan data; bila syaratnya tidak terpenuhi, kembali ke definisi pada label sebelumnya.</li>
-    <li>Ganti nilai ke dalam rumus selangkah demi selangkah — satu baris untuk satu operasi — supaya titik kekeliruan mudah dilacak.</li>
-    <li>Periksa hasil dengan taksiran kasar dan dengan memasukkannya kembali ke hubungan awal; hasil baru diterima bila kedua pemeriksaan itu lolos.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Contoh yang dikerjakan sampai tuntas memakai sebuah soal terstruktur tentang studi kasus: analisis kelayakan ekonomi pengantar pada sistem nyata yang memuat analisis kelayakan ekonomi pengantar: diketahui dan ditanyakan ditulis lebih dulu, pakem persamaan Euler turbomachine dari segitiga kecepatan diterapkan pada analisis kelayakan ekonomi pengantar baris demi baris disertai alasan tiap langkah, dan hasil akhirnya ditafsirkan kembali ke bunyi soal — tidak berhenti pada angka.</p>
-  <ul>
-    <li>Soal tiruan: kerjakan kembali contoh dengan data pada analisis kelayakan ekonomi pengantar diganti; selesaikan sebelum membuka pembahasan.</li>
-    <li>Soal ubahan: tukar besaran yang ditanyakan pada analisis kelayakan ekonomi pengantar, lalu tunjukkan langkah mana yang berubah karenanya.</li>
-    <li>Soal penalaran: periksa pengerjaan teman yang disediakan di subbab ini, temukan baris pertamanya yang keliru, dan perbaiki dengan alasan tertulis.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Ruang lingkup subbab ini ialah pokok judulnya di dalam studi kasus: analisis kelayakan ekonomi pengantar pada sistem nyata. Ruang subbab sebelumnya ("Salah tafsir yang lazim mengenai analisis kelayakan ekonomi pengantar") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Salah tafsir yang lazim mengenai analisis kelayakan ekonomi pengantar" sebagai bekal masuk; tanpa bekal itu, analisis kelayakan ekonomi pengantar kehilangan titik berangkatnya. Sebagai subbab penutup bab, pokok ini merangkum bekal studi kasus: analisis kelayakan ekonomi pengantar pada sistem nyata untuk dipakai pada bab berikutnya, "Pendalaman: seleksi dan retrofit turbomachinery: kriteria pemilihan". Pada peta cabang Konversi Energi dan Termofluida, pokok ini bertumpu pada pakem kurva kinerja pompa: head, efisiensi, daya terhadap debit dan menjadi prasyarat membaca pakem lain dalam bab yang sama.</p>
-
+  <h4>Tujuan</h4><p>Menyusun rencana perawatan berbasis kondisi agar waktu henti pipa transmisi nasional tetap minimal.</p>
+  <h4>Poin bahasan</h4><p>Integrasi pemantauan getaran poros, kebocoran dry gas seal, dan efisiensi politropik secara berkala.</p>
+  <h4>Definisi &amp; notasi</h4><p>Ketersediaan unit (availability) dan MTBF; rujukan Gülich (2020).</p>
+  <h4>Rumus &amp; prosedur</h4><p>Langkah 1) tentukan jadwal pengambilan tren efisiensi politropik bulanan, 2) siapkan kontrak pemeliharaan jangka panjang dengan bengkel resmi, 3) simpan satu bundel rotor cadangan siap pasang untuk stasiun vital.</p>
+  <h4>Contoh &amp; latihan</h4><p>Contoh: memiliki satu bundel rotor cadangan (spare cartridge) memangkas waktu henti overhaul besar dari empat minggu menjadi sekitar lima hari kerja saja. Latihan: sebutkan alasan mengapa penurunan efisiensi 3% sudah cukup membenarkan pembersihan atau pencucian offline kompresor.</p>
+  <h4>Batas Cakupan</h4><p>Tidak membahas metode penjadwalan ERP pemeliharaan perusahaan.</p>
+  <h4>Keterkaitan</h4><p>Menyiapkan prinsip operasional menuju studi kasus kompresi suhu sangat rendah (Bab 11).</p>
+  <h4>Kesalahan umum</h4><p>Menjalankan kompresor pipa tanpa pemantauan tren degradasi efisiensi sehingga kerusakan diketahui setelah terjadi trip mendadak.</p>
   </details>
-
 </details>
 
 <details>
-<summary><h2>Bab 11: Pendalaman: seleksi dan retrofit turbomachinery: kriteria pemilihan</h2></summary>
-
-<p><em>Konteks bab:</em> Di dalam susunan buku, bab ini termasuk kelompok bahasan buku "Memilih dan Mengganti: Studi Kasus Seleksi dan Retrofit" (Bidang Teknik Mesin, cabang Konversi Energi dan Termofluida, kelompok Turbin, Pompa, dan Kompresor). Isi bab bergerak melalui pengertian seleksi dan retrofit turbomachinery: kriteria pemilihan dan kedudukannya dalam bab ini; Mekanisme seleksi dan retrofit turbomachinery: kriteria pemilihan langkah demi langkah; Bukti, data, dan contoh pendukung seleksi dan retrofit turbomachinery: kriteria pemilihan; Perbandingan dengan pendekatan lain dalam seleksi dan retrofit turbomachinery: kriteria pemilihan. Uraian lengkapnya mengikuti Batas Cakupan buku yang tertulis pada awal berkas, dengan pendalaman: seleksi dan retrofit turbomachinery: kriteria pemilihan sebagai benang merah bahasannya.</p>
-
+<summary><h2>Bab 11: Studi Kasus 3: Pompa dan Kompresor pada Fasilitas LNG</h2></summary>
+<p><strong>Catatan:</strong> Bab ini mengulas tantangan pemilihan dan modifikasi mesin pada suhu kriogenik sekitar minus 162 °C, bahaya boil-off gas, serta pemilihan material yang tetap tangguh pada suhu ekstrem.</p>
   <details>
-  <summary><h3>A. Pengertian seleksi dan retrofit turbomachinery: kriteria pemilihan dan kedudukannya dalam bab ini</h3></summary>
-
+  <summary><h3>A. Sifat Fluida Kriogenik dan Risiko Boil-Off Gas (BOG)</h3></summary>
+  <p><strong>Catatan:</strong> Fokus subbab ini adalah memahami pengaruh densitas rendah LNG dan titik didih sangat rendah terhadap margin NPSH serta kehilangan panas.</p>
   <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan seleksi dan retrofit turbomachinery: kriteria pemilihan secara tepat dalam rangkaian pendalaman: seleksi dan retrofit turbomachinery: kriteria pemilihan. Pembaca dinyatakan tuntas bila sanggup memeriksa kewajaran hasil seleksi dan menunjukkan letak kekeliruan pada pengerjaan yang sengaja dibuat menyimpang.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok pengertian seleksi dalam pendalaman: seleksi dan retrofit turbomachinery: kriteria pemilihan</li>
-    <li>Pokok retrofit turbomachinery: kriteria pemilihan pada subbab ini</li>
-    <li>Pokok kedudukannya dalam bab ini pada subbab ini</li>
-    <li>Kerangka: kurva kinerja pompa: head, efisiensi, daya terhadap debit; kerangka kerja terkait: persamaan Euler turbomachine dari segitiga kecepatan</li>
-    <li>Fokus bahasan: butir yang diteruskan dari pokok ini ke subbab berikutnya</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Pengertian pokok yang dikunci di subbab ini ialah seleksi dan retrofit turbomachinery: kriteria pemilihan, dibaca persis dalam pakem kelompok Turbin, Pompa, dan Kompresor: persamaan Euler turbomachine dari segitiga kecepatan. Unsur istilah yang menyusunnya (seleksi; retrofit turbomachinery: kriteria pemilihan) diurai lebih dulu, sebab kekeliruan pada pendalaman: seleksi dan retrofit turbomachinery: kriteria pemilihan umumnya berawal dari istilah yang tertukar. Setiap lambang diperkenalkan bersama nama besaran dan satuannya, lalu dipertahankan maknanya sampai bab berakhir.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Rumus tumpuan subbab ini adalah pakem kelompok berikut: NPSHa harus melebihi NPSHr agar tidak kavitasi. Hubungan itu dipakai hanya setelah syarat pada data terpenuhi, bukan dihafal lepas dari konteks seleksi dan retrofit turbomachinery: kriteria pemilihan.</p>
-  <ul>
-    <li>Catat besaran yang diketahui dan yang ditanyakan pada seleksi dan retrofit turbomachinery: kriteria pemilihan, lengkap dengan satuan dan tandanya.</li>
-    <li>Tentukan kaidah dari pakem di atas yang syaratnya cocok dengan data; bila syaratnya tidak terpenuhi, kembali ke definisi pada label sebelumnya.</li>
-    <li>Ganti nilai ke dalam rumus selangkah demi selangkah — satu baris untuk satu operasi — supaya titik kekeliruan mudah dilacak.</li>
-    <li>Periksa hasil dengan taksiran kasar dan dengan memasukkannya kembali ke hubungan awal; hasil baru diterima bila kedua pemeriksaan itu lolos.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Contoh yang dikerjakan sampai tuntas memakai sebuah soal terstruktur tentang pendalaman: seleksi dan retrofit turbomachinery: kriteria pemilihan yang memuat seleksi: diketahui dan ditanyakan ditulis lebih dulu, pakem kecepatan spesifik memilih jenis mesin untuk duty tertentu diterapkan pada seleksi dan retrofit turbomachinery: kriteria pemilihan baris demi baris disertai alasan tiap langkah, dan hasil akhirnya ditafsirkan kembali ke bunyi soal — tidak berhenti pada angka.</p>
-  <ul>
-    <li>Soal tiruan: kerjakan kembali contoh dengan data pada seleksi diganti; selesaikan sebelum membuka pembahasan.</li>
-    <li>Soal ubahan: tukar besaran yang ditanyakan pada seleksi dan retrofit turbomachinery: kriteria pemilihan, lalu tunjukkan langkah mana yang berubah karenanya.</li>
-    <li>Soal penalaran: periksa pengerjaan teman yang disediakan di subbab ini, temukan baris pertamanya yang keliru, dan perbaiki dengan alasan tertulis.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Subbab ini hanya membahas pokok pada judulnya dalam pendalaman: seleksi dan retrofit turbomachinery: kriteria pemilihan. Ruang subbab berikutnya ("Mekanisme seleksi dan retrofit turbomachinery: kriteria pemilihan langkah demi langkah") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Sebagai subbab pembuka, seleksi dan retrofit turbomachinery: kriteria pemilihan meletakkan bekal bagi seluruh rangkaian pendalaman: seleksi dan retrofit turbomachinery: kriteria pemilihan. Ke depan, hasilnya diteruskan ke "Mekanisme seleksi dan retrofit turbomachinery: kriteria pemilihan langkah demi langkah", yang memakai pokok ini sebagai langkah awal pengerjaannya. Pada peta cabang Konversi Energi dan Termofluida, pokok ini bertumpu pada pakem surge pada kompresor: aliran balik berkala yang merusak dan menjadi prasyarat membaca pakem lain dalam bab yang sama.</p>
-
+  <h4>Tujuan</h4><p>Memahami pengaruh densitas rendah LNG dan titik didih sangat rendah terhadap margin NPSH serta kehilangan panas.</p>
+  <h4>Poin bahasan</h4><p>Keseimbangan fasa gas-cair di tangki penyimpanan dan beban panas dari daya poros pompa terendam (submerged motor pump).</p>
+  <h4>Definisi &amp; notasi</h4><p>T_LNG ≈ −162 °C; ρ_LNG ≈ 430–470 kg/m^3; rujukan Karassik et al. (2008).</p>
+  <h4>Rumus &amp; prosedur</h4><p>Langkah 1) gunakan densitas LNG sesuai komposisi aktual (bukan densitas air), 2) perhitungkan panas motor terendam yang menguapkan sebagian cairan menjadi BOG, 3) pastikan margin tekanan cukup agar cairan tidak mendidih di mata impeller.</p>
+  <h4>Contoh &amp; latihan</h4><p>Contoh: karena densitas LNG kurang dari setengah air, pompa dengan head sama membutuhkan daya poros kurang dari separuh daya pompa air, tetapi rentan menguapkan fluida bila terjadi gesekan mekanis berlebih. Latihan: jelaskan mengapa pompa LNG umumnya tidak menggunakan mechanical seal poros yang menembus dinding tangki.</p>
+  <h4>Batas Cakupan</h4><p>Tidak membahas proses pencairan gas alam skala kilang (siklus refrigerasi campuran).</p>
+  <h4>Keterkaitan</h4><p>Melanjutkan prinsip margin NPSH (Bab 2 dan 8) pada kondisi suhu ekstrem.</p>
+  <h4>Kesalahan umum</h4><p>Memakai nilai densitas air 1.000 kg/m^3 atau mengabaikan laju penguapan panas motor saat mengevaluasi performa pompa LNG.</p>
   </details>
-
   <details>
-  <summary><h3>B. Mekanisme seleksi dan retrofit turbomachinery: kriteria pemilihan langkah demi langkah</h3></summary>
-
+  <summary><h3>B. Seleksi Material Tahan Getas Suhu Rendah</h3></summary>
+  <p><strong>Catatan:</strong> Fokus subbab ini adalah memastikan casing, impeller, dan bantalan tidak mengalami patah getas (brittle fracture) saat didinginkan hingga minus 162 °C.</p>
   <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan seleksi dan retrofit turbomachinery: kriteria pemilihan secara tepat dalam rangkaian pendalaman: seleksi dan retrofit turbomachinery: kriteria pemilihan. Tujuan ini terukur dari langkah tertulis yang lengkap pada soal setara mengenai seleksi — bukan dari jawaban akhir yang ditebak tanpa alasan.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok mekanisme seleksi dalam pendalaman: seleksi dan retrofit turbomachinery: kriteria pemilihan</li>
-    <li>Pokok retrofit turbomachinery: kriteria pemilihan langkah demi langkah pada subbab ini</li>
-    <li>Kerangka: surge pada kompresor: aliran balik berkala yang merusak; dimensi hitung terkait: kecepatan spesifik memilih jenis mesin untuk duty tertentu</li>
-    <li>Fokus bahasan: besaran penentu hasil pada pokok ini</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Subbab ini membuka dengan menegaskan arti seleksi dan retrofit turbomachinery: kriteria pemilihan sebagaimana dirumuskan pakem kelompok Turbin, Pompa, dan Kompresor: NPSHa harus melebihi NPSHr agar tidak kavitasi. Pembaca dikenalkan pada kosakata pokoknya — seleksi; retrofit turbomachinery: kriteria pemilihan — beserta notasi penulisannya sebelum masuk ke pengerjaan. Bila satu lambang muncul dalam dua konteks di pendalaman: seleksi dan retrofit turbomachinery: kriteria pemilihan, perbedaannya ditandai secara eksplisit agar tidak terbawa keliru ke subbab berikutnya.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Kaidah hitung yang mengatur seleksi dan retrofit turbomachinery: kriteria pemilihan diringkas oleh pakem kelompok berikut: titik kerja pompa adalah perpotongan kurva pompa dan sistem. Subbab ini menurunkan kaidah itu dari definisi, lalu memakainya dalam prosedur baku berikut.</p>
-  <ul>
-    <li>Berangkat dari definisi seleksi dan retrofit turbomachinery: kriteria pemilihan pada label sebelumnya, tuliskan hubungan yang menghubungkan besaran diketahui dengan yang ditanyakan.</li>
-    <li>Susun data ke bentuk yang diminta kaidah (samakan satuan, rapikan tanda, kelompokkan suku sejenis bila ada).</li>
-    <li>Jalankan prosedur baris demi baris; di setiap pergantian baris, sebutkan kaidah yang dipakai agar pengerjaan dapat diaudit.</li>
-    <li>Nilai hasil dengan dua cara: taksiran kewajaran dan pengerjaan balik dari jawaban menuju data awal.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Contoh terpandu pada subbab ini menuntaskan satu kasus seleksi dari awal sampai akhir: rumusan soal, penerapan pakem surge pada kompresor: aliran balik berkala yang merusak pada seleksi dan retrofit turbomachinery: kriteria pemilihan, sampai penafsiran hasil — setiap baris hitungan diberi keterangan kaidah yang sedang dipakai.</p>
-  <ul>
-    <li>Kerjakan soal dengan pola contoh tetapi data seleksi yang baru; kunci hanya memuat hasil akhir, jadi langkah harus ditulis lengkap.</li>
-    <li>Buat satu soal setara tentang seleksi dan retrofit turbomachinery: kriteria pemilihan dari konteks bab ini, tukarkan dengan pembaca lain, dan nilai pengerjaannya memakai daftar periksa subbab ini.</li>
-    <li>Tutup subbab dengan satu soal campuran yang memadukan subbab ini dengan subbab sebelumnya dalam bab yang sama.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Di sini pendalaman: seleksi dan retrofit turbomachinery: kriteria pemilihan dibatasi pada pokok judul subbab ini saja. Ruang subbab sebelumnya ("Pengertian seleksi dan retrofit turbomachinery: kriteria pemilihan dan kedudukannya dalam bab ini") dan subbab berikutnya ("Bukti, data, dan contoh pendukung seleksi dan retrofit turbomachinery: kriteria pemilihan") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Pengertian seleksi dan retrofit turbomachinery: kriteria pemilihan dan kedudukannya dalam bab ini" sebagai bekal masuk; tanpa bekal itu, seleksi dan retrofit turbomachinery: kriteria pemilihan kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Bukti, data, dan contoh pendukung seleksi dan retrofit turbomachinery: kriteria pemilihan", yang memakai pokok ini sebagai langkah awal pengerjaannya. Kedudukan subbab ini pada cabang Konversi Energi dan Termofluida ditopang oleh pakem kecepatan spesifik memilih jenis mesin untuk duty tertentu; dari simpul itulah jalur belajar diteruskan ke pokok lain yang memakai hasil seleksi dan retrofit turbomachinery: kriteria pemilihan sebagai bahan mentahnya.</p>
-
-  <h4>Kesalahan umum</h4>
-  <p>Notasi pada seleksi dan retrofit turbomachinery: kriteria pemilihan rawan disalahbaca ketika lambang yang sama dipakai untuk dua makna berbeda saat konteksnya bergeser di dalam pendalaman: seleksi dan retrofit turbomachinery: kriteria pemilihan. Subbab ini menegaskan kembali arti tiap lambang saat pertama muncul, menekankan pakem titik kerja pompa adalah perpotongan kurva pompa dan sistem, dan menutup dengan daftar kekeliruan tulis yang wajib dihindari pembaca.</p>
-
+  <h4>Tujuan</h4><p>Memastikan casing, impeller, dan bantalan tidak mengalami patah getas (brittle fracture) saat didinginkan hingga minus 162 °C.</p>
+  <h4>Poin bahasan</h4><p>Pemilihan baja tahan karat austenitik (seri 304/316) atau paduan aluminium kriogenik dibanding baja karbon biasa.</p>
+  <h4>Definisi &amp; notasi</h4><p>Uji ketangguhan impak suhu rendah (Charpy V-notch pada −196 °C); rujukan Gülich (2020).</p>
+  <h4>Rumus &amp; prosedur</h4><p>Langkah 1) larang pemakaian baja karbon standar pada jalur basah LNG, 2) cek kecocokan koefisien muai termal antara poros, casing, dan rumah bantalan, 3) verifikasi sertifikat uji impak material dari pemasok.</p>
+  <h4>Contoh &amp; latihan</h4><p>Contoh: baut pengikat biasa yang digunakan tanpa sengaja pada flensa pompa kriogenik dapat retak tiba-tiba saat proses pendinginan awal (cool-down) berlangsung. Latihan: sebutkan perbedaan perubahan celah (clearance) saat pompa didinginkan jika casing dan impeller berbeda koefisien muai termalnya.</p>
+  <h4>Batas Cakupan</h4><p>Tidak merinci kimiawi paduan logam tingkat lanjut.</p>
+  <h4>Keterkaitan</h4><p>Menindaklanjuti verifikasi material vendor data sheet (Bab 8C).</p>
+  <h4>Kesalahan umum</h4><p>Mengganti suku cadang kecil seperti baut atau ring dengan material umum tanpa memeriksa sertifikat layanan kriogenik.</p>
   </details>
-
   <details>
-  <summary><h3>C. Bukti, data, dan contoh pendukung seleksi dan retrofit turbomachinery: kriteria pemilihan</h3></summary>
-
+  <summary><h3>C. Prosedur Pendinginan Awal (Cool-Down) dan Risiko Kejutan Termal</h3></summary>
+  <p><strong>Catatan:</strong> Fokus subbab ini adalah menghindari deformasi poros, kebocoran flensa, dan macetnya impeller akibat perubahan suhu terlalu cepat saat start-up.</p>
   <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan seleksi dan retrofit turbomachinery: kriteria pemilihan secara tepat dalam rangkaian pendalaman: seleksi dan retrofit turbomachinery: kriteria pemilihan. Pada akhir subbab, pembaca sanggup membedakan seleksi dari retrofit turbomachinery: kriteria pemilihan dan memilih pendekatan yang tepat untuk masing-masing di dalam pendalaman: seleksi dan retrofit turbomachinery: kriteria pemilihan.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok bukti dalam pendalaman: seleksi dan retrofit turbomachinery: kriteria pemilihan</li>
-    <li>Pokok data pada subbab ini</li>
-    <li>Pokok dan contoh pendukung seleksi pada subbab ini</li>
-    <li>Kerangka: hukum afinitas: Q sebanding N, H sebanding N kuadrat, P sebanding N pangkat tiga; kerangka kerja terkait: titik kerja pompa adalah perpotongan kurva pompa dan sistem</li>
-    <li>Fokus bahasan: pengertian dan kedudukan pokok ini dalam babnya</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Subbab ini membuka dengan menegaskan arti seleksi dan retrofit turbomachinery: kriteria pemilihan sebagaimana dirumuskan pakem kelompok Turbin, Pompa, dan Kompresor: titik kerja pompa adalah perpotongan kurva pompa dan sistem. Istilah penyusunnya — seleksi; retrofit turbomachinery: kriteria pemilihan — didefinisikan satu per satu sebelum dipakai, dan istilah yang mirip tetapi berlainan makna ditegaskan batasnya terhadap pokok tetangga di dalam pendalaman: seleksi dan retrofit turbomachinery: kriteria pemilihan. Notasi serta singkatan ditulis lengkap saat pertama kali muncul (nama besaran, simbol, dan satuannya bila ada), kemudian dipakai secara konsisten sampai akhir bab; lambang yang sama tidak dibiarkan bergeser arti antar subbab.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Kaidah hitung yang mengatur seleksi dan retrofit turbomachinery: kriteria pemilihan diringkas oleh pakem kelompok berikut: kecepatan spesifik memilih jenis mesin untuk duty tertentu. Subbab ini menurunkan kaidah itu dari definisi, lalu memakainya dalam prosedur baku berikut.</p>
-  <ul>
-    <li>Berangkat dari definisi seleksi dan retrofit turbomachinery: kriteria pemilihan pada label sebelumnya, tuliskan hubungan yang menghubungkan besaran diketahui dengan yang ditanyakan.</li>
-    <li>Susun data ke bentuk yang diminta kaidah (samakan satuan, rapikan tanda, kelompokkan suku sejenis bila ada).</li>
-    <li>Jalankan prosedur baris demi baris; di setiap pergantian baris, sebutkan kaidah yang dipakai agar pengerjaan dapat diaudit.</li>
-    <li>Nilai hasil dengan dua cara: taksiran kewajaran dan pengerjaan balik dari jawaban menuju data awal.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Contoh terpandu pada subbab ini menuntaskan satu kasus seleksi dari awal sampai akhir: rumusan soal, penerapan pakem kurva kinerja pompa: head, efisiensi, daya terhadap debit pada seleksi dan retrofit turbomachinery: kriteria pemilihan, sampai penafsiran hasil — setiap baris hitungan diberi keterangan kaidah yang sedang dipakai.</p>
-  <ul>
-    <li>Kerjakan soal dengan pola contoh tetapi data seleksi yang baru; kunci hanya memuat hasil akhir, jadi langkah harus ditulis lengkap.</li>
-    <li>Buat satu soal setara tentang seleksi dan retrofit turbomachinery: kriteria pemilihan dari konteks bab ini, tukarkan dengan pembaca lain, dan nilai pengerjaannya memakai daftar periksa subbab ini.</li>
-    <li>Tutup subbab dengan satu soal campuran yang memadukan subbab ini dengan subbab sebelumnya dalam bab yang sama.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Di sini pendalaman: seleksi dan retrofit turbomachinery: kriteria pemilihan dibatasi pada pokok judul subbab ini saja. Ruang subbab sebelumnya ("Mekanisme seleksi dan retrofit turbomachinery: kriteria pemilihan langkah demi langkah") dan subbab berikutnya ("Perbandingan dengan pendekatan lain dalam seleksi dan retrofit turbomachinery: kriteria pemilihan") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Mekanisme seleksi dan retrofit turbomachinery: kriteria pemilihan langkah demi langkah" sebagai bekal masuk; tanpa bekal itu, seleksi dan retrofit turbomachinery: kriteria pemilihan kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Perbandingan dengan pendekatan lain dalam seleksi dan retrofit turbomachinery: kriteria pemilihan", yang memakai pokok ini sebagai langkah awal pengerjaannya. Kedudukan subbab ini pada cabang Konversi Energi dan Termofluida ditopang oleh pakem surge pada kompresor: aliran balik berkala yang merusak; dari simpul itulah jalur belajar diteruskan ke pokok lain yang memakai hasil seleksi dan retrofit turbomachinery: kriteria pemilihan sebagai bahan mentahnya.</p>
-
+  <h4>Tujuan</h4><p>Menghindari deformasi poros, kebocoran flensa, dan macetnya impeller akibat perubahan suhu terlalu cepat saat start-up.</p>
+  <h4>Poin bahasan</h4><p>Pengaturan laju penurunan temperatur terkendali dan verifikasi putaran poros bebas sebelum motor dijalankan penuh.</p>
+  <h4>Definisi &amp; notasi</h4><p>Laju pendinginan tipikal terukur bertahap (misal 1–2 °C/menit atau sesuai panduan OEM); rujukan Karassik et al. (2008).</p>
+  <h4>Rumus &amp; prosedur</h4><p>Langkah 1) alirkan uap dingin atau LNG laju rendah ke dalam kolom pompa, 2) pantau suhu atas dan bawah casing agar perbedaan tetap minimal, 3) pastikan tidak ada pembentukan es dari kelembaban sisa sebelum diisi LNG.</p>
+  <h4>Contoh &amp; latihan</h4><p>Contoh: menjalankan pompa LNG sebelum casing mencapai suhu kerja seragam menyebabkan impeller bagian bawah menyusut lebih cepat dibanding bagian atas sehingga memicu gesekan parah pada cincin aus. Latihan: sebutkan akibat fatal jika uap air sisa pemeliharaan tertinggal di dalam pompa sebelum diisi LNG.</p>
+  <h4>Batas Cakupan</h4><p>Tidak membahas prosedur purging nitrogen skala seluruh jaringan tangki kilang.</p>
+  <h4>Keterkaitan</h4><p>Menyiapkan syarat teknis menuju prosedur komisioning dan uji coba lapangan (Bab 13).</p>
+  <h4>Kesalahan umum</h4><p>Mempercepat tahap pendinginan awal demi mengejar jadwal produksi kapal pengangkut LNG.</p>
   </details>
-
   <details>
-  <summary><h3>D. Perbandingan dengan pendekatan lain dalam seleksi dan retrofit turbomachinery: kriteria pemilihan</h3></summary>
-
+  <summary><h3>D. Evaluasi Retrofit Kompresor Boil-Off Gas (BOG)</h3></summary>
+  <p><strong>Catatan:</strong> Fokus subbab ini adalah menangani beban uap dingin yang berubah drastis antara kondisi penampungan normal dan saat bongkar muat kapal (unloading).</p>
   <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan seleksi dan retrofit turbomachinery: kriteria pemilihan secara tepat dalam rangkaian pendalaman: seleksi dan retrofit turbomachinery: kriteria pemilihan. Tujuan ini terukur dari langkah tertulis yang lengkap pada soal setara mengenai seleksi — bukan dari jawaban akhir yang ditebak tanpa alasan.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok perbandingan dengan pendekatan lain dalam seleksi dalam pendalaman: seleksi dan retrofit turbomachinery: kriteria pemilihan</li>
-    <li>Pokok retrofit turbomachinery: kriteria pemilihan pada subbab ini</li>
-    <li>Kerangka: persamaan Euler turbomachine dari segitiga kecepatan; dimensi hitung terkait: kurva kinerja pompa: head, efisiensi, daya terhadap debit</li>
-    <li>Fokus bahasan: pengertian dan kedudukan pokok ini dalam babnya</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Definisi kerja yang dipakai sejak subbab ini: seleksi dan retrofit turbomachinery: kriteria pemilihan dipahami mengikuti pakem kelompok Turbin, Pompa, dan Kompresor — hukum afinitas: Q sebanding N, H sebanding N kuadrat, P sebanding N pangkat tiga. Pembaca dikenalkan pada kosakata pokoknya — seleksi; retrofit turbomachinery: kriteria pemilihan — beserta notasi penulisannya sebelum masuk ke pengerjaan. Bila satu lambang muncul dalam dua konteks di pendalaman: seleksi dan retrofit turbomachinery: kriteria pemilihan, perbedaannya ditandai secara eksplisit agar tidak terbawa keliru ke subbab berikutnya.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Prosedur pada seleksi dan retrofit turbomachinery: kriteria pemilihan bertumpu pada pakem kelompok ini: kecepatan spesifik memilih jenis mesin untuk duty tertentu. Setiap pemakaiannya ditulis sebagai urutan langkah yang dapat diperiksa ulang oleh pembaca lain.</p>
-  <ul>
-    <li>Tulis ulang soal seleksi dan retrofit turbomachinery: kriteria pemilihan dengan kalimat sendiri: apa datanya, apa yang dicari.</li>
-    <li>Periksa syarat berlakunya pakem pada data tersebut dan tuliskan alasan pemilihan kaidahnya di tepi pengerjaan.</li>
-    <li>Kerjakan substitusi tahap demi tahap tanpa melompat baris, jaga konsistensi satuan dan tanda pada setiap baris.</li>
-    <li>Tutup dengan uji balik: cocokkan hasil terhadap taksiran awal dan terhadap bunyi pertanyaan semula.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Satu contoh penuh membuka subbab ini: dari situasi pendalaman: seleksi dan retrofit turbomachinery: kriteria pemilihan diambil kasus yang memuat seleksi, lalu seleksi dan retrofit turbomachinery: kriteria pemilihan dikerjakan mengikuti pakem NPSHa harus melebihi NPSHr agar tidak kavitasi sampai diperoleh hasil yang ditafsirkan maknanya dalam situasi tersebut.</p>
-  <ul>
-    <li>Latihan meniru: selesaikan kasus sejajar dengan mengganti data seleksi dari contoh, tanpa mengubah urutan langkahnya.</li>
-    <li>Latihan mengubah: susun ulang kasusnya sehingga seleksi dan retrofit turbomachinery: kriteria pemilihan harus dimulai dari besaran yang berbeda, dan jelaskan penyesuaian langkahnya.</li>
-    <li>Latihan menilai: bandingkan dua pengerjaan yang sama-sama sampai ke jawaban; tentukan mana yang alasannya sah dan tulis dasar penilaiannya.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Ruang lingkup subbab ini ialah pokok judulnya di dalam pendalaman: seleksi dan retrofit turbomachinery: kriteria pemilihan. Ruang subbab sebelumnya ("Bukti, data, dan contoh pendukung seleksi dan retrofit turbomachinery: kriteria pemilihan") dan subbab berikutnya ("Sintesis sementara mengenai seleksi dan retrofit turbomachinery: kriteria pemilihan") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Bukti, data, dan contoh pendukung seleksi dan retrofit turbomachinery: kriteria pemilihan" sebagai bekal masuk; tanpa bekal itu, seleksi dan retrofit turbomachinery: kriteria pemilihan kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Sintesis sementara mengenai seleksi dan retrofit turbomachinery: kriteria pemilihan", yang memakai pokok ini sebagai langkah awal pengerjaannya. Dalam susunan cabang Konversi Energi dan Termofluida, subbab ini menempati simpul yang menghubungkan pendalaman: seleksi dan retrofit turbomachinery: kriteria pemilihan dengan pakem titik kerja pompa adalah perpotongan kurva pompa dan sistem; menguasainya membuat pakem-pakem tetangga dalam bab ini terbaca sebagai satu kesatuan.</p>
-
+  <h4>Tujuan</h4><p>Menangani beban uap dingin yang berubah drastis antara kondisi penampungan normal dan saat bongkar muat kapal (unloading).</p>
+  <h4>Poin bahasan</h4><p>Penggunaan panduan baling-baling masuk (inlet guide vane/IGV) dan kontrol putaran untuk menjaga efisiensi pada aliran BOG rendah hingga tinggi.</p>
+  <h4>Definisi &amp; notasi</h4><p>P_BOG = fungsi rasio tekanan dan temperatur hisap (−150 °C hingga −100 °C); rujukan Dixon &amp; Hall (2013).</p>
+  <h4>Rumus &amp; prosedur</h4><p>Langkah 1) petakan profil lonjakan aliran BOG saat operasi kapal sandar, 2) bandingkan opsi IGV vs VFD untuk mengendalikan beban variabel, 3) periksa batas temperatur minimum pelumas dan segel gas kering.</p>
+  <h4>Contoh &amp; latihan</h4><p>Contoh: kompresor BOG yang awalnya dioperasikan dengan throttling katup hisap saat penampungan normal menghemat daya signifikan setelah dipasangi IGV yang menyesuaikan sudut masuk gas secara otomatis. Latihan: mengapa kompresor BOG berpotensi mengalami lonjakan arus motor saat temperatur gas masuk mendadak menjadi lebih dingin?</p>
+  <h4>Batas Cakupan</h4><p>Tidak membahas desain kapal pengangkut LNG maupun lengan pemuatan dermaga.</p>
+  <h4>Keterkaitan</h4><p>Menggabungkan konsep re-rating kompresor (Bab 6) dengan karakteristik fluida kriogenik.</p>
+  <h4>Kesalahan umum</h4><p>Melupakan bahwa gas yang semakin dingin memiliki densitas jauh lebih tinggi sehingga daya poros melonjak.</p>
   </details>
-
   <details>
-  <summary><h3>E. Sintesis sementara mengenai seleksi dan retrofit turbomachinery: kriteria pemilihan</h3></summary>
-
+  <summary><h3>E. Keselamatan Fasilitas Kriogenik dan Manajemen Risiko Kebocoran</h3></summary>
+  <p><strong>Catatan:</strong> Fokus subbab ini adalah mengidentifikasi langkah mitigasi utama terkait risiko kebakaran gas alam dan luka beku (frostbite) saat retrofit.</p>
   <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan seleksi dan retrofit turbomachinery: kriteria pemilihan secara tepat dalam rangkaian pendalaman: seleksi dan retrofit turbomachinery: kriteria pemilihan. Pada akhir subbab, pembaca sanggup membedakan seleksi dari retrofit turbomachinery: kriteria pemilihan dan memilih pendekatan yang tepat untuk masing-masing di dalam pendalaman: seleksi dan retrofit turbomachinery: kriteria pemilihan.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok sintesis sementara mengenai seleksi dalam pendalaman: seleksi dan retrofit turbomachinery: kriteria pemilihan</li>
-    <li>Pokok retrofit turbomachinery: kriteria pemilihan pada subbab ini</li>
-    <li>Kerangka: titik kerja pompa adalah perpotongan kurva pompa dan sistem; dimensi hitung terkait: kecepatan spesifik memilih jenis mesin untuk duty tertentu</li>
-    <li>Fokus bahasan: butir yang diteruskan dari pokok ini ke subbab berikutnya</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Definisi kerja yang dipakai sejak subbab ini: seleksi dan retrofit turbomachinery: kriteria pemilihan dipahami mengikuti pakem kelompok Turbin, Pompa, dan Kompresor — NPSHa harus melebihi NPSHr agar tidak kavitasi. Pembaca dikenalkan pada kosakata pokoknya — seleksi; retrofit turbomachinery: kriteria pemilihan — beserta notasi penulisannya sebelum masuk ke pengerjaan. Bila satu lambang muncul dalam dua konteks di pendalaman: seleksi dan retrofit turbomachinery: kriteria pemilihan, perbedaannya ditandai secara eksplisit agar tidak terbawa keliru ke subbab berikutnya.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Prosedur pada seleksi dan retrofit turbomachinery: kriteria pemilihan bertumpu pada pakem kelompok ini: persamaan Euler turbomachine dari segitiga kecepatan. Setiap pemakaiannya ditulis sebagai urutan langkah yang dapat diperiksa ulang oleh pembaca lain.</p>
-  <ul>
-    <li>Tulis ulang soal seleksi dan retrofit turbomachinery: kriteria pemilihan dengan kalimat sendiri: apa datanya, apa yang dicari.</li>
-    <li>Periksa syarat berlakunya pakem pada data tersebut dan tuliskan alasan pemilihan kaidahnya di tepi pengerjaan.</li>
-    <li>Kerjakan substitusi tahap demi tahap tanpa melompat baris, jaga konsistensi satuan dan tanda pada setiap baris.</li>
-    <li>Tutup dengan uji balik: cocokkan hasil terhadap taksiran awal dan terhadap bunyi pertanyaan semula.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Satu contoh penuh membuka subbab ini: dari situasi pendalaman: seleksi dan retrofit turbomachinery: kriteria pemilihan diambil kasus yang memuat seleksi, lalu seleksi dan retrofit turbomachinery: kriteria pemilihan dikerjakan mengikuti pakem kecepatan spesifik memilih jenis mesin untuk duty tertentu sampai diperoleh hasil yang ditafsirkan maknanya dalam situasi tersebut.</p>
-  <ul>
-    <li>Latihan meniru: selesaikan kasus sejajar dengan mengganti data seleksi dari contoh, tanpa mengubah urutan langkahnya.</li>
-    <li>Latihan mengubah: susun ulang kasusnya sehingga seleksi dan retrofit turbomachinery: kriteria pemilihan harus dimulai dari besaran yang berbeda, dan jelaskan penyesuaian langkahnya.</li>
-    <li>Latihan menilai: bandingkan dua pengerjaan yang sama-sama sampai ke jawaban; tentukan mana yang alasannya sah dan tulis dasar penilaiannya.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Subbab ini hanya membahas pokok pada judulnya dalam pendalaman: seleksi dan retrofit turbomachinery: kriteria pemilihan. Ruang subbab sebelumnya ("Perbandingan dengan pendekatan lain dalam seleksi dan retrofit turbomachinery: kriteria pemilihan") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Perbandingan dengan pendekatan lain dalam seleksi dan retrofit turbomachinery: kriteria pemilihan" sebagai bekal masuk; tanpa bekal itu, seleksi dan retrofit turbomachinery: kriteria pemilihan kehilangan titik berangkatnya. Sebagai subbab penutup bab, pokok ini merangkum bekal pendalaman: seleksi dan retrofit turbomachinery: kriteria pemilihan untuk dipakai pada bab berikutnya, "Perbandingan pendekatan dalam memahami revamping vs replacement". Dalam susunan cabang Konversi Energi dan Termofluida, subbab ini menempati simpul yang menghubungkan pendalaman: seleksi dan retrofit turbomachinery: kriteria pemilihan dengan pakem titik kerja pompa adalah perpotongan kurva pompa dan sistem; menguasainya membuat pakem-pakem tetangga dalam bab ini terbaca sebagai satu kesatuan.</p>
-
+  <h4>Tujuan</h4><p>Mengidentifikasi langkah mitigasi utama terkait risiko kebakaran gas alam dan luka beku (frostbite) saat retrofit.</p>
+  <h4>Poin bahasan</h4><p>Persyaratan pembuangan gas (venting/flaring), klasifikasi zona berbahaya, dan isolasi penuh sebelum pembongkaran.</p>
+  <h4>Definisi &amp; notasi</h4><p>LFL (Lower Flammability Limit) metana sekitar 5% volume di udara; rujukan Karassik et al. (2008).</p>
+  <h4>Rumus &amp; prosedur</h4><p>Langkah 1) pastikan sistem bebas LNG dan sudah dibilas nitrogen hingga kadar oksigen dan hidrokarbon aman, 2) terapkan prosedur LOTO ganda pada motor terendam, 3) siapkan pemantauan detektor gas portabel selama perawatan.</p>
+  <h4>Contoh &amp; latihan</h4><p>Contoh: membuka casing pompa yang tampak kering tanpa verifikasi pembilasan nitrogen masih menyisakan kantong gas mudah terbakar di ruang kabel terminal motor. Latihan: sebutkan dua bahaya utama dari cairan kriogenik bila mengenai kulit atau struktur baja pendukung.</p>
+  <h4>Batas Cakupan</h4><p>Tidak menggantikan dokumen HAZOP atau standar keselamatan kilang resmi.</p>
+  <h4>Keterkaitan</h4><p>Menekankan kehati-hatian keselamatan sebelum studi kasus sistem pendingin menara (Bab 12).</p>
+  <h4>Kesalahan umum</h4><p>Menganggap suhu luar pipa yang sudah tidak berembun sebagai bukti bahwa tidak ada gas sisa di dalam mesin.</p>
   </details>
-
 </details>
 
 <details>
-<summary><h2>Bab 12: Perbandingan pendekatan dalam memahami revamping vs replacement</h2></summary>
-
-<p><em>Konteks bab:</em> Bab ini merupakan satu rangkaian bahasan dalam buku "Memilih dan Mengganti: Studi Kasus Seleksi dan Retrofit" (Bidang Teknik Mesin, cabang Konversi Energi dan Termofluida, kelompok Turbin, Pompa, dan Kompresor). Isi bab bergerak melalui mekanisme revamping vs replacement langkah demi langkah; Bukti, data, dan contoh pendukung revamping vs replacement; Penerapan revamping vs replacement pada kasus nyata; Pertanyaan terbuka terkait revamping vs replacement. Uraian lengkapnya mengikuti Batas Cakupan buku yang tertulis pada awal berkas, dengan perbandingan pendekatan dalam memahami revamping vs replacement sebagai benang merah bahasannya.</p>
-
+<summary><h2>Bab 12: Studi Kasus 4: Pompa Air Pendingin dan Kipas Menara Pendingin</h2></summary>
+<p><strong>Catatan:</strong> Bab ini menerapkan konsep kecepatan spesifik tinggi, pemanfaatan VFD pada beban musiman, serta evaluasi kehilangan efisiensi jaringan distribusi air pendingin skala besar.</p>
   <details>
-  <summary><h3>A. Mekanisme revamping vs replacement langkah demi langkah</h3></summary>
-
+  <summary><h3>A. Karakteristik Aliran Besar–Head Rendah pada Sirkulasi Air Pendingin</h3></summary>
+  <p><strong>Catatan:</strong> Fokus subbab ini adalah memilih konfigurasi pompa aliran campuran atau aksial (Ns tinggi) untuk kebutuhan sirkulasi volume sangat besar.</p>
   <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan revamping vs replacement secara tepat dalam rangkaian perbandingan pendekatan dalam memahami revamping vs replacement. Tujuan ini terukur dari langkah tertulis yang lengkap pada soal setara mengenai revamping vs replacement — bukan dari jawaban akhir yang ditebak tanpa alasan.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok mekanisme revamping vs replacement langkah demi langkah dalam perbandingan pendekatan dalam memahami revamping vs replacement</li>
-    <li>Kerangka: NPSHa harus melebihi NPSHr agar tidak kavitasi; kerangka kerja terkait: hukum afinitas: Q sebanding N, H sebanding N kuadrat, P sebanding N pangkat tiga</li>
-    <li>Fokus bahasan: penerapannya pada contoh dalam bab yang sama</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Pengertian pokok yang dikunci di subbab ini ialah revamping vs replacement, dibaca persis dalam pakem kelompok Turbin, Pompa, dan Kompresor: surge pada kompresor: aliran balik berkala yang merusak. Pembaca dikenalkan pada kosakata pokoknya — revamping vs replacement — beserta notasi penulisannya sebelum masuk ke pengerjaan. Bila satu lambang muncul dalam dua konteks di perbandingan pendekatan dalam memahami revamping vs replacement, perbedaannya ditandai secara eksplisit agar tidak terbawa keliru ke subbab berikutnya.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Rumus tumpuan subbab ini adalah pakem kelompok berikut: kurva kinerja pompa: head, efisiensi, daya terhadap debit. Hubungan itu dipakai hanya setelah syarat pada data terpenuhi, bukan dihafal lepas dari konteks revamping vs replacement.</p>
-  <ul>
-    <li>Catat besaran yang diketahui dan yang ditanyakan pada revamping vs replacement, lengkap dengan satuan dan tandanya.</li>
-    <li>Tentukan kaidah dari pakem di atas yang syaratnya cocok dengan data; bila syaratnya tidak terpenuhi, kembali ke definisi pada label sebelumnya.</li>
-    <li>Ganti nilai ke dalam rumus selangkah demi selangkah — satu baris untuk satu operasi — supaya titik kekeliruan mudah dilacak.</li>
-    <li>Periksa hasil dengan taksiran kasar dan dengan memasukkannya kembali ke hubungan awal; hasil baru diterima bila kedua pemeriksaan itu lolos.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Contoh yang dikerjakan sampai tuntas memakai sebuah soal terstruktur tentang perbandingan pendekatan dalam memahami revamping vs replacement yang memuat revamping vs replacement: diketahui dan ditanyakan ditulis lebih dulu, pakem titik kerja pompa adalah perpotongan kurva pompa dan sistem diterapkan pada revamping vs replacement baris demi baris disertai alasan tiap langkah, dan hasil akhirnya ditafsirkan kembali ke bunyi soal — tidak berhenti pada angka.</p>
-  <ul>
-    <li>Soal tiruan: kerjakan kembali contoh dengan data pada revamping vs replacement diganti; selesaikan sebelum membuka pembahasan.</li>
-    <li>Soal ubahan: tukar besaran yang ditanyakan pada revamping vs replacement, lalu tunjukkan langkah mana yang berubah karenanya.</li>
-    <li>Soal penalaran: periksa pengerjaan teman yang disediakan di subbab ini, temukan baris pertamanya yang keliru, dan perbaiki dengan alasan tertulis.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Ruang lingkup subbab ini ialah pokok judulnya di dalam perbandingan pendekatan dalam memahami revamping vs replacement. Ruang subbab berikutnya ("Bukti, data, dan contoh pendukung revamping vs replacement") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Sebagai subbab pembuka, revamping vs replacement meletakkan bekal bagi seluruh rangkaian perbandingan pendekatan dalam memahami revamping vs replacement. Ke depan, hasilnya diteruskan ke "Bukti, data, dan contoh pendukung revamping vs replacement", yang memakai pokok ini sebagai langkah awal pengerjaannya. Pada peta cabang Konversi Energi dan Termofluida, pokok ini bertumpu pada pakem hukum afinitas: Q sebanding N, H sebanding N kuadrat, P sebanding N pangkat tiga dan menjadi prasyarat membaca pakem lain dalam bab yang sama.</p>
-
-  <h4>Kesalahan umum</h4>
-  <p>Kekeliruan yang paling sering muncul pada revamping vs replacement ialah melompat ke hitungan sebelum memeriksa syarat kaidah yang dipakai (kurva kinerja pompa: head, efisiensi, daya terhadap debit); hasilnya tampak rapi padahal tidak berlaku. Subbab ini menandai titik periksa syarat itu secara eksplisit dan menampilkan satu pengerjaan keliru yang lalu diperbaiki baris demi baris.</p>
-
+  <h4>Tujuan</h4><p>Memilih konfigurasi pompa aliran campuran atau aksial (Ns tinggi) untuk kebutuhan sirkulasi volume sangat besar.</p>
+  <h4>Poin bahasan</h4><p>Evaluasi kecepatan spesifik pompa sirkulasi (CW pump) pada PLTU atau pabrik kimia dibanding pompa sentrifugal radial biasa.</p>
+  <h4>Definisi &amp; notasi</h4><p>Q = 2,5 m^3/s, H = 18 m, N = 980 rpm, N_s = 177,3 (aliran campuran/aksial); rujukan Gülich (2020).</p>
+  <h4>Rumus &amp; prosedur</h4><p>Langkah 1) hitung nilai kecepatan spesifik N_s dari data Q, H, dan putaran motor, 2) pilih tipe pompa vertikal turbin aliran campuran/aksial bila N_s melampaui rentang radial, 3) verifikasi ruang kedalaman sumur hisap (sump).</p>
+  <h4>Contoh &amp; latihan</h4><p>Contoh: pompa CW berkapasitas 2,5 m^3/s pada head 18 m menghasilkan N_s = 177,3 sehingga konstruksi vertikal aliran campuran jauh lebih ringkas dan efisien dibanding pompa radial volute raksasa. Latihan: mengapa pompa CW besar umumnya tidak pernah dijalankan dengan katup buang tertutup rapat?</p>
+  <h4>Batas Cakupan</h4><p>Tidak membahas rekayasa sipil konstruksi beton sumur hisap dan layar saringan ikan.</p>
+  <h4>Keterkaitan</h4><p>Menerapkan klasifikasi kecepatan spesifik (Bab 2) pada ekstrem debit besar.</p>
+  <h4>Kesalahan umum</h4><p>Menggunakan pompa sentrifugal radial standar pada head rendah–debit raksasa sehingga ukuran rumah pompa membengkak dan efisiensi jatuh.</p>
   </details>
-
   <details>
-  <summary><h3>B. Bukti, data, dan contoh pendukung revamping vs replacement</h3></summary>
-
+  <summary><h3>B. Retrofit Pengaturan Kecepatan Kipas Menara Pendingin</h3></summary>
+  <p><strong>Catatan:</strong> Fokus subbab ini adalah menyesuaikan daya kipas menara pendingin terhadap perubahan suhu udara ambien siang-malam dan beban pabrik.</p>
   <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan revamping vs replacement secara tepat dalam rangkaian perbandingan pendekatan dalam memahami revamping vs replacement. Pada akhir subbab, pembaca sanggup membedakan revamping vs replacement dari pokok tetangga dalam bab yang sama dan memilih pendekatan yang tepat untuk masing-masing di dalam perbandingan pendekatan dalam memahami revamping vs replacement.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok bukti dalam perbandingan pendekatan dalam memahami revamping vs replacement</li>
-    <li>Pokok data pada subbab ini</li>
-    <li>Pokok dan contoh pendukung revamping vs replacement pada subbab ini</li>
-    <li>Kerangka: hukum afinitas: Q sebanding N, H sebanding N kuadrat, P sebanding N pangkat tiga; dimensi hitung terkait: kecepatan spesifik memilih jenis mesin untuk duty tertentu</li>
-    <li>Fokus bahasan: butir yang diteruskan dari pokok ini ke subbab berikutnya</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Pengertian pokok yang dikunci di subbab ini ialah revamping vs replacement, dibaca persis dalam pakem kelompok Turbin, Pompa, dan Kompresor: titik kerja pompa adalah perpotongan kurva pompa dan sistem. Unsur istilah yang menyusunnya (revamping vs replacement) diurai lebih dulu, sebab kekeliruan pada perbandingan pendekatan dalam memahami revamping vs replacement umumnya berawal dari istilah yang tertukar. Setiap lambang diperkenalkan bersama nama besaran dan satuannya, lalu dipertahankan maknanya sampai bab berakhir.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Rumus tumpuan subbab ini adalah pakem kelompok berikut: hukum afinitas: Q sebanding N, H sebanding N kuadrat, P sebanding N pangkat tiga. Hubungan itu dipakai hanya setelah syarat pada data terpenuhi, bukan dihafal lepas dari konteks revamping vs replacement.</p>
-  <ul>
-    <li>Catat besaran yang diketahui dan yang ditanyakan pada revamping vs replacement, lengkap dengan satuan dan tandanya.</li>
-    <li>Tentukan kaidah dari pakem di atas yang syaratnya cocok dengan data; bila syaratnya tidak terpenuhi, kembali ke definisi pada label sebelumnya.</li>
-    <li>Ganti nilai ke dalam rumus selangkah demi selangkah — satu baris untuk satu operasi — supaya titik kekeliruan mudah dilacak.</li>
-    <li>Periksa hasil dengan taksiran kasar dan dengan memasukkannya kembali ke hubungan awal; hasil baru diterima bila kedua pemeriksaan itu lolos.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Contoh yang dikerjakan sampai tuntas memakai sebuah soal terstruktur tentang perbandingan pendekatan dalam memahami revamping vs replacement yang memuat revamping vs replacement: diketahui dan ditanyakan ditulis lebih dulu, pakem kecepatan spesifik memilih jenis mesin untuk duty tertentu diterapkan pada revamping vs replacement baris demi baris disertai alasan tiap langkah, dan hasil akhirnya ditafsirkan kembali ke bunyi soal — tidak berhenti pada angka.</p>
-  <ul>
-    <li>Soal tiruan: kerjakan kembali contoh dengan data pada revamping vs replacement diganti; selesaikan sebelum membuka pembahasan.</li>
-    <li>Soal ubahan: tukar besaran yang ditanyakan pada revamping vs replacement, lalu tunjukkan langkah mana yang berubah karenanya.</li>
-    <li>Soal penalaran: periksa pengerjaan teman yang disediakan di subbab ini, temukan baris pertamanya yang keliru, dan perbaiki dengan alasan tertulis.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Ruang lingkup subbab ini ialah pokok judulnya di dalam perbandingan pendekatan dalam memahami revamping vs replacement. Ruang subbab sebelumnya ("Mekanisme revamping vs replacement langkah demi langkah") dan subbab berikutnya ("Penerapan revamping vs replacement pada kasus nyata") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Mekanisme revamping vs replacement langkah demi langkah" sebagai bekal masuk; tanpa bekal itu, revamping vs replacement kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Penerapan revamping vs replacement pada kasus nyata", yang memakai pokok ini sebagai langkah awal pengerjaannya. Pada peta cabang Konversi Energi dan Termofluida, pokok ini bertumpu pada pakem persamaan Euler turbomachine dari segitiga kecepatan dan menjadi prasyarat membaca pakem lain dalam bab yang sama.</p>
-
+  <h4>Tujuan</h4><p>Menyesuaikan daya kipas menara pendingin terhadap perubahan suhu udara ambien siang-malam dan beban pabrik.</p>
+  <h4>Poin bahasan</h4><p>Penghematan daya kubik melalui VFD dibandingkan operasi hidup-mati (on-off) atau pengaturan sudut sudu manual (pitch).</p>
+  <h4>Definisi &amp; notasi</h4><p>P_fan ∝ N^3; pada 75% kecepatan daya turun menjadi sekitar 42,2%; rujukan Dixon &amp; Hall (2013).</p>
+  <h4>Rumus &amp; prosedur</h4><p>Langkah 1) kumpulkan data suhu bola basah (wet-bulb temperature) harian selama setahun, 2) simulasikan jam kerja kecepatan rendah pada malam hari dan musim dingin, 3) hitung penghematan kWh tahunan dan payback period VFD.</p>
+  <h4>Contoh &amp; latihan</h4><p>Contoh: menurunkan kecepatan kipas 100 kW menjadi 75% saat malam hari memangkas daya menjadi sekitar 42,2 kW (hemat 57,8 kW per sel kipas) sambil tetap menjaga suhu air keluar menara. Latihan: sebutkan dampak akustik positif dari penurunan kecepatan kipas menara pendingin di malam hari.</p>
+  <h4>Batas Cakupan</h4><p>Tidak membahas perhitungan keseimbangan termal evaporasi air (lihat rumpun Refrigerasi &amp; Tata Udara).</p>
+  <h4>Keterkaitan</h4><p>Mengonfirmasi hukum kesebangunan daya kubik (Bab 4–5) pada peralatan udara.</p>
+  <h4>Kesalahan umum</h4><p>Memilih kipas kecepatan tunggal tanpa kontrol kecepatan di pabrik yang suhu malam dan siangnya berbeda lebih dari 10 °C.</p>
   </details>
-
   <details>
-  <summary><h3>C. Penerapan revamping vs replacement pada kasus nyata</h3></summary>
-
+  <summary><h3>C. Mengatasi Fouling, Korosi, dan Kenaikan Head Sistem</h3></summary>
+  <p><strong>Catatan:</strong> Fokus subbab ini adalah membedakan penurunan kinerja akibat pompa kotor versus hambatan kerak pipa dan nosel semprot menara pendingin.</p>
   <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan revamping vs replacement secara tepat dalam rangkaian perbandingan pendekatan dalam memahami revamping vs replacement. Pembaca dinyatakan tuntas bila sanggup memeriksa kewajaran hasil revamping vs replacement dan menunjukkan letak kekeliruan pada pengerjaan yang sengaja dibuat menyimpang.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok penerapan revamping vs replacement pada kasus nyata dalam perbandingan pendekatan dalam memahami revamping vs replacement</li>
-    <li>Kerangka: kecepatan spesifik memilih jenis mesin untuk duty tertentu; dimensi hitung terkait: persamaan Euler turbomachine dari segitiga kecepatan</li>
-    <li>Fokus bahasan: besaran penentu hasil pada pokok ini</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Definisi kerja yang dipakai sejak subbab ini: revamping vs replacement dipahami mengikuti pakem kelompok Turbin, Pompa, dan Kompresor — hukum afinitas: Q sebanding N, H sebanding N kuadrat, P sebanding N pangkat tiga. Pembaca dikenalkan pada kosakata pokoknya — revamping vs replacement — beserta notasi penulisannya sebelum masuk ke pengerjaan. Bila satu lambang muncul dalam dua konteks di perbandingan pendekatan dalam memahami revamping vs replacement, perbedaannya ditandai secara eksplisit agar tidak terbawa keliru ke subbab berikutnya.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Prosedur pada revamping vs replacement bertumpu pada pakem kelompok ini: kecepatan spesifik memilih jenis mesin untuk duty tertentu. Setiap pemakaiannya ditulis sebagai urutan langkah yang dapat diperiksa ulang oleh pembaca lain.</p>
-  <ul>
-    <li>Tulis ulang soal revamping vs replacement dengan kalimat sendiri: apa datanya, apa yang dicari.</li>
-    <li>Periksa syarat berlakunya pakem pada data tersebut dan tuliskan alasan pemilihan kaidahnya di tepi pengerjaan.</li>
-    <li>Kerjakan substitusi tahap demi tahap tanpa melompat baris, jaga konsistensi satuan dan tanda pada setiap baris.</li>
-    <li>Tutup dengan uji balik: cocokkan hasil terhadap taksiran awal dan terhadap bunyi pertanyaan semula.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Satu contoh penuh membuka subbab ini: dari situasi perbandingan pendekatan dalam memahami revamping vs replacement diambil kasus yang memuat revamping vs replacement, lalu revamping vs replacement dikerjakan mengikuti pakem titik kerja pompa adalah perpotongan kurva pompa dan sistem sampai diperoleh hasil yang ditafsirkan maknanya dalam situasi tersebut.</p>
-  <ul>
-    <li>Latihan meniru: selesaikan kasus sejajar dengan mengganti data revamping vs replacement dari contoh, tanpa mengubah urutan langkahnya.</li>
-    <li>Latihan mengubah: susun ulang kasusnya sehingga revamping vs replacement harus dimulai dari besaran yang berbeda, dan jelaskan penyesuaian langkahnya.</li>
-    <li>Latihan menilai: bandingkan dua pengerjaan yang sama-sama sampai ke jawaban; tentukan mana yang alasannya sah dan tulis dasar penilaiannya.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Subbab ini hanya membahas pokok pada judulnya dalam perbandingan pendekatan dalam memahami revamping vs replacement. Ruang subbab sebelumnya ("Bukti, data, dan contoh pendukung revamping vs replacement") dan subbab berikutnya ("Pertanyaan terbuka terkait revamping vs replacement") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Bukti, data, dan contoh pendukung revamping vs replacement" sebagai bekal masuk; tanpa bekal itu, revamping vs replacement kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Pertanyaan terbuka terkait revamping vs replacement", yang memakai pokok ini sebagai langkah awal pengerjaannya. Dalam susunan cabang Konversi Energi dan Termofluida, subbab ini menempati simpul yang menghubungkan perbandingan pendekatan dalam memahami revamping vs replacement dengan pakem surge pada kompresor: aliran balik berkala yang merusak; menguasainya membuat pakem-pakem tetangga dalam bab ini terbaca sebagai satu kesatuan.</p>
-
-  <h4>Kesalahan umum</h4>
-  <p>Pada revamping vs replacement, kekeliruan khas pembaca adalah tertukar antara revamping vs replacement dan pokok tetangga dalam bab yang sama, serta lalai menuliskan satuan atau tanda pada hasil antara. Karena itu subbab ini meletakkan dua pengerjaan berdampingan — yang keliru dan yang benar — dan meminta pembaca menemukan baris pertama yang menyimpang sebelum membaca perbaikannya.</p>
-
+  <h4>Tujuan</h4><p>Membedakan penurunan kinerja akibat pompa kotor versus hambatan kerak pipa dan nosel semprot menara pendingin.</p>
+  <h4>Poin bahasan</h4><p>Dampak pertumbuhan lumut dan kerak kalsium terhadap kenaikan kurva gesekan sistem yang menggeser titik kerja pompa.</p>
+  <h4>Definisi &amp; notasi</h4><p>ΔH_sistem = K_fouling · Q^2; rujukan Karassik et al. (2008).</p>
+  <h4>Rumus &amp; prosedur</h4><p>Langkah 1) ukur tekanan di flensa keluar pompa dan ujung terjauh pipa, 2) cek apakah penurunan debit disertai kenaikan atau penurunan tekanan pompa, 3) jadwalkan pembersihan pipa dan nosel sebelum memutuskan penggantian impeller.</p>
+  <h4>Contoh &amp; latihan</h4><p>Contoh: apabila debit air pendingin turun 15% tetapi tekanan keluar pompa justru naik, hambatan terletak di jaringan pipa yang berkerak atau katup tertutup sebagian, bukan karena impeller aus. Latihan: sebutkan dua bahan kimia atau metode mekanis untuk menekan fouling sistem air terbuka.</p>
+  <h4>Batas Cakupan</h4><p>Tidak membahas pengolahan kimia air menara pendingin (cooling water treatment) secara rinci.</p>
+  <h4>Keterkaitan</h4><p>Menerapkan diagnostik baseline (Bab 1D) pada kasus operasional air pendingin.</p>
+  <h4>Kesalahan umum</h4><p>Langsung mengganti pompa atau menaikkan diameter impeller padahal masalah utama adalah nosel distribusi menara yang tersumbat.</p>
   </details>
-
   <details>
-  <summary><h3>D. Pertanyaan terbuka terkait revamping vs replacement</h3></summary>
-
+  <summary><h3>D. Evaluasi Jaringan Paralel Multi-Pompa Saat Beban Turun</h3></summary>
+  <p><strong>Catatan:</strong> Fokus subbab ini adalah memutuskan kapan mematikan satu pompa paralel untuk menghemat listrik dibanding membiarkan semua pompa tercekik katup.</p>
   <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan revamping vs replacement secara tepat dalam rangkaian perbandingan pendekatan dalam memahami revamping vs replacement. Pembaca dinyatakan tuntas bila sanggup memeriksa kewajaran hasil revamping vs replacement dan menunjukkan letak kekeliruan pada pengerjaan yang sengaja dibuat menyimpang.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok pertanyaan terbuka terkait revamping vs replacement dalam perbandingan pendekatan dalam memahami revamping vs replacement</li>
-    <li>Kerangka: kurva kinerja pompa: head, efisiensi, daya terhadap debit; kerangka kerja terkait: kecepatan spesifik memilih jenis mesin untuk duty tertentu</li>
-    <li>Fokus bahasan: kesalahan tafsir yang paling sering muncul pada pokok ini</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Pengertian pokok yang dikunci di subbab ini ialah revamping vs replacement, dibaca persis dalam pakem kelompok Turbin, Pompa, dan Kompresor: kecepatan spesifik memilih jenis mesin untuk duty tertentu. Unsur istilah yang menyusunnya (revamping vs replacement) diurai lebih dulu, sebab kekeliruan pada perbandingan pendekatan dalam memahami revamping vs replacement umumnya berawal dari istilah yang tertukar. Setiap lambang diperkenalkan bersama nama besaran dan satuannya, lalu dipertahankan maknanya sampai bab berakhir.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Rumus tumpuan subbab ini adalah pakem kelompok berikut: hukum afinitas: Q sebanding N, H sebanding N kuadrat, P sebanding N pangkat tiga. Hubungan itu dipakai hanya setelah syarat pada data terpenuhi, bukan dihafal lepas dari konteks revamping vs replacement.</p>
-  <ul>
-    <li>Catat besaran yang diketahui dan yang ditanyakan pada revamping vs replacement, lengkap dengan satuan dan tandanya.</li>
-    <li>Tentukan kaidah dari pakem di atas yang syaratnya cocok dengan data; bila syaratnya tidak terpenuhi, kembali ke definisi pada label sebelumnya.</li>
-    <li>Ganti nilai ke dalam rumus selangkah demi selangkah — satu baris untuk satu operasi — supaya titik kekeliruan mudah dilacak.</li>
-    <li>Periksa hasil dengan taksiran kasar dan dengan memasukkannya kembali ke hubungan awal; hasil baru diterima bila kedua pemeriksaan itu lolos.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Contoh yang dikerjakan sampai tuntas memakai sebuah soal terstruktur tentang perbandingan pendekatan dalam memahami revamping vs replacement yang memuat revamping vs replacement: diketahui dan ditanyakan ditulis lebih dulu, pakem persamaan Euler turbomachine dari segitiga kecepatan diterapkan pada revamping vs replacement baris demi baris disertai alasan tiap langkah, dan hasil akhirnya ditafsirkan kembali ke bunyi soal — tidak berhenti pada angka.</p>
-  <ul>
-    <li>Soal tiruan: kerjakan kembali contoh dengan data pada revamping vs replacement diganti; selesaikan sebelum membuka pembahasan.</li>
-    <li>Soal ubahan: tukar besaran yang ditanyakan pada revamping vs replacement, lalu tunjukkan langkah mana yang berubah karenanya.</li>
-    <li>Soal penalaran: periksa pengerjaan teman yang disediakan di subbab ini, temukan baris pertamanya yang keliru, dan perbaiki dengan alasan tertulis.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Di sini perbandingan pendekatan dalam memahami revamping vs replacement dibatasi pada pokok judul subbab ini saja. Ruang subbab sebelumnya ("Penerapan revamping vs replacement pada kasus nyata") dan subbab berikutnya ("Sejarah singkat pemahaman tentang revamping vs replacement") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Penerapan revamping vs replacement pada kasus nyata" sebagai bekal masuk; tanpa bekal itu, revamping vs replacement kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Sejarah singkat pemahaman tentang revamping vs replacement", yang memakai pokok ini sebagai langkah awal pengerjaannya. Pada peta cabang Konversi Energi dan Termofluida, pokok ini bertumpu pada pakem NPSHa harus melebihi NPSHr agar tidak kavitasi dan menjadi prasyarat membaca pakem lain dalam bab yang sama.</p>
-
+  <h4>Tujuan</h4><p>Memutuskan kapan mematikan satu pompa paralel untuk menghemat listrik dibanding membiarkan semua pompa tercekik katup.</p>
+  <h4>Poin bahasan</h4><p>Interaksi kurva gabungan dua atau tiga pompa paralel dengan kurva sistem serta syarat keseimbangan pembagian beban.</p>
+  <h4>Definisi &amp; notasi</h4><p>Q_tot(H) = Q_1(H) + Q_2(H); rujukan Gülich (2020).</p>
+  <h4>Rumus &amp; prosedur</h4><p>Langkah 1) gambar kurva gabungan 1 pompa vs 2 pompa paralel bersama kurva sistem, 2) cek titik operasi bila 1 pompa dimatikan saat beban pabrik turun 40%, 3) pastikan pompa yang menyala tidak lari ke kanan melampaui batas run-out dan NPSH_R.</p>
+  <h4>Contoh &amp; latihan</h4><p>Contoh: menjalankan satu pompa pada 85% efisiensi saat beban malam turun jauh lebih hemat daripada membiarkan dua pompa berjalan masing-masing pada beban 45% dengan efisiensi anjlok. Latihan: sebutkan bahaya utama yang dapat terjadi jika katup searah (check valve) pompa yang dimatikan mengalami kebocoran balik.</p>
+  <h4>Batas Cakupan</h4><p>Tidak membahas optimasi kontrol penjadwalan PLC otomatis.</p>
+  <h4>Keterkaitan</h4><p>Menutup rangkaian studi kasus industri (Bab 9–12) sebelum masuk ke tahap komisioning lapangan (Bab 13).</p>
+  <h4>Kesalahan umum</h4><p>Membiarkan semua pompa paralel menyala sepanjang tahun demi alasan 'jaga-jaga' meski debit total hanya separuh kapasitas desain.</p>
   </details>
-
   <details>
-  <summary><h3>E. Sejarah singkat pemahaman tentang revamping vs replacement</h3></summary>
-
+  <summary><h3>E. Ringkasan KPI Penghematan Energi Sistem Pendingin Terpadu</h3></summary>
+  <p><strong>Catatan:</strong> Fokus subbab ini adalah menggabungkan indikator performa pompa CW dan kipas menara untuk menilai efisiensi energi total sistem.</p>
   <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan revamping vs replacement secara tepat dalam rangkaian perbandingan pendekatan dalam memahami revamping vs replacement. Pada akhir subbab, pembaca sanggup membedakan revamping vs replacement dari pokok tetangga dalam bab yang sama dan memilih pendekatan yang tepat untuk masing-masing di dalam perbandingan pendekatan dalam memahami revamping vs replacement.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok sejarah singkat pemahaman tentang revamping vs replacement dalam perbandingan pendekatan dalam memahami revamping vs replacement</li>
-    <li>Kerangka: hukum afinitas: Q sebanding N, H sebanding N kuadrat, P sebanding N pangkat tiga; dimensi hitung terkait: persamaan Euler turbomachine dari segitiga kecepatan</li>
-    <li>Fokus bahasan: besaran penentu hasil pada pokok ini</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Definisi kerja yang dipakai sejak subbab ini: revamping vs replacement dipahami mengikuti pakem kelompok Turbin, Pompa, dan Kompresor — kecepatan spesifik memilih jenis mesin untuk duty tertentu. Pembaca dikenalkan pada kosakata pokoknya — revamping vs replacement — beserta notasi penulisannya sebelum masuk ke pengerjaan. Bila satu lambang muncul dalam dua konteks di perbandingan pendekatan dalam memahami revamping vs replacement, perbedaannya ditandai secara eksplisit agar tidak terbawa keliru ke subbab berikutnya.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Prosedur pada revamping vs replacement bertumpu pada pakem kelompok ini: kurva kinerja pompa: head, efisiensi, daya terhadap debit. Setiap pemakaiannya ditulis sebagai urutan langkah yang dapat diperiksa ulang oleh pembaca lain.</p>
-  <ul>
-    <li>Tulis ulang soal revamping vs replacement dengan kalimat sendiri: apa datanya, apa yang dicari.</li>
-    <li>Periksa syarat berlakunya pakem pada data tersebut dan tuliskan alasan pemilihan kaidahnya di tepi pengerjaan.</li>
-    <li>Kerjakan substitusi tahap demi tahap tanpa melompat baris, jaga konsistensi satuan dan tanda pada setiap baris.</li>
-    <li>Tutup dengan uji balik: cocokkan hasil terhadap taksiran awal dan terhadap bunyi pertanyaan semula.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Satu contoh penuh membuka subbab ini: dari situasi perbandingan pendekatan dalam memahami revamping vs replacement diambil kasus yang memuat revamping vs replacement, lalu revamping vs replacement dikerjakan mengikuti pakem hukum afinitas: Q sebanding N, H sebanding N kuadrat, P sebanding N pangkat tiga sampai diperoleh hasil yang ditafsirkan maknanya dalam situasi tersebut.</p>
-  <ul>
-    <li>Latihan meniru: selesaikan kasus sejajar dengan mengganti data revamping vs replacement dari contoh, tanpa mengubah urutan langkahnya.</li>
-    <li>Latihan mengubah: susun ulang kasusnya sehingga revamping vs replacement harus dimulai dari besaran yang berbeda, dan jelaskan penyesuaian langkahnya.</li>
-    <li>Latihan menilai: bandingkan dua pengerjaan yang sama-sama sampai ke jawaban; tentukan mana yang alasannya sah dan tulis dasar penilaiannya.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Subbab ini hanya membahas pokok pada judulnya dalam perbandingan pendekatan dalam memahami revamping vs replacement. Ruang subbab sebelumnya ("Pertanyaan terbuka terkait revamping vs replacement") dan subbab berikutnya ("Sintesis sementara mengenai revamping vs replacement") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Pertanyaan terbuka terkait revamping vs replacement" sebagai bekal masuk; tanpa bekal itu, revamping vs replacement kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Sintesis sementara mengenai revamping vs replacement", yang memakai pokok ini sebagai langkah awal pengerjaannya. Dalam susunan cabang Konversi Energi dan Termofluida, subbab ini menempati simpul yang menghubungkan perbandingan pendekatan dalam memahami revamping vs replacement dengan pakem surge pada kompresor: aliran balik berkala yang merusak; menguasainya membuat pakem-pakem tetangga dalam bab ini terbaca sebagai satu kesatuan.</p>
-
+  <h4>Tujuan</h4><p>Menggabungkan indikator performa pompa CW dan kipas menara untuk menilai efisiensi energi total sistem.</p>
+  <h4>Poin bahasan</h4><p>Pendekatan sistem utuh (kW total sistem per MW panas terbuang) agar penghematan kipas tidak menaikkan beban pompa.</p>
+  <h4>Definisi &amp; notasi</h4><p>E_spesifik = (P_pompa + P_kipas) / Q_panas; rujukan Karassik et al. (2008).</p>
+  <h4>Rumus &amp; prosedur</h4><p>Langkah 1) ukur daya pompa CW dan daya semua kipas pada beberapa titik suhu ambien, 2) cari kombinasi kecepatan pompa dan kipas dengan total kW terendah, 3) pantau konsistensi nilai setiap kuartal.</p>
+  <h4>Contoh &amp; latihan</h4><p>Contoh: mematikan satu kipas memang menghemat 30 kW, namun air pendingin yang naik 3 °C justru memaksa turbin atau kondensor mengonsumsi tambahan energi jauh lebih besar daripada penghematan kipas. Latihan: jelaskan mengapa optimasi lokal satu mesin harus selalu diverifikasi pada total energi sistem.</p>
+  <h4>Batas Cakupan</h4><p>Tidak membahas pemodelan keseluruhan siklus PLTU.</p>
+  <h4>Keterkaitan</h4><p>Menghubungkan pelajaran kasus sistem pendingin menuju tahap uji terima dan komisioning (Bab 13).</p>
+  <h4>Kesalahan umum</h4><p>Mengukur keberhasilan retrofit kipas hanya dari penurunan meteran listrik kipas tanpa memantau suhu balik ke proses utama.</p>
   </details>
-
-  <details>
-  <summary><h3>F. Sintesis sementara mengenai revamping vs replacement</h3></summary>
-
-  <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan revamping vs replacement secara tepat dalam rangkaian perbandingan pendekatan dalam memahami revamping vs replacement. Pembaca dinyatakan tuntas bila sanggup memeriksa kewajaran hasil revamping vs replacement dan menunjukkan letak kekeliruan pada pengerjaan yang sengaja dibuat menyimpang.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok sintesis sementara mengenai revamping vs replacement dalam perbandingan pendekatan dalam memahami revamping vs replacement</li>
-    <li>Kerangka: persamaan Euler turbomachine dari segitiga kecepatan; kerangka kerja terkait: NPSHa harus melebihi NPSHr agar tidak kavitasi</li>
-    <li>Fokus bahasan: bagian pembentuknya beserta hubungan antarunsur</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Pengertian pokok yang dikunci di subbab ini ialah revamping vs replacement, dibaca persis dalam pakem kelompok Turbin, Pompa, dan Kompresor: kecepatan spesifik memilih jenis mesin untuk duty tertentu. Istilah penyusunnya — revamping vs replacement — didefinisikan satu per satu sebelum dipakai, dan istilah yang mirip tetapi berlainan makna ditegaskan batasnya terhadap pokok tetangga di dalam perbandingan pendekatan dalam memahami revamping vs replacement. Notasi serta singkatan ditulis lengkap saat pertama kali muncul (nama besaran, simbol, dan satuannya bila ada), kemudian dipakai secara konsisten sampai akhir bab; lambang yang sama tidak dibiarkan bergeser arti antar subbab.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Rumus tumpuan subbab ini adalah pakem kelompok berikut: kurva kinerja pompa: head, efisiensi, daya terhadap debit. Hubungan itu dipakai hanya setelah syarat pada data terpenuhi, bukan dihafal lepas dari konteks revamping vs replacement.</p>
-  <ul>
-    <li>Catat besaran yang diketahui dan yang ditanyakan pada revamping vs replacement, lengkap dengan satuan dan tandanya.</li>
-    <li>Tentukan kaidah dari pakem di atas yang syaratnya cocok dengan data; bila syaratnya tidak terpenuhi, kembali ke definisi pada label sebelumnya.</li>
-    <li>Ganti nilai ke dalam rumus selangkah demi selangkah — satu baris untuk satu operasi — supaya titik kekeliruan mudah dilacak.</li>
-    <li>Periksa hasil dengan taksiran kasar dan dengan memasukkannya kembali ke hubungan awal; hasil baru diterima bila kedua pemeriksaan itu lolos.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Contoh yang dikerjakan sampai tuntas memakai sebuah soal terstruktur tentang perbandingan pendekatan dalam memahami revamping vs replacement yang memuat revamping vs replacement: diketahui dan ditanyakan ditulis lebih dulu, pakem titik kerja pompa adalah perpotongan kurva pompa dan sistem diterapkan pada revamping vs replacement baris demi baris disertai alasan tiap langkah, dan hasil akhirnya ditafsirkan kembali ke bunyi soal — tidak berhenti pada angka.</p>
-  <ul>
-    <li>Soal tiruan: kerjakan kembali contoh dengan data pada revamping vs replacement diganti; selesaikan sebelum membuka pembahasan.</li>
-    <li>Soal ubahan: tukar besaran yang ditanyakan pada revamping vs replacement, lalu tunjukkan langkah mana yang berubah karenanya.</li>
-    <li>Soal penalaran: periksa pengerjaan teman yang disediakan di subbab ini, temukan baris pertamanya yang keliru, dan perbaiki dengan alasan tertulis.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Subbab ini hanya membahas pokok pada judulnya dalam perbandingan pendekatan dalam memahami revamping vs replacement. Ruang subbab sebelumnya ("Sejarah singkat pemahaman tentang revamping vs replacement") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Sejarah singkat pemahaman tentang revamping vs replacement" sebagai bekal masuk; tanpa bekal itu, revamping vs replacement kehilangan titik berangkatnya. Sebagai subbab penutup bab, pokok ini merangkum bekal perbandingan pendekatan dalam memahami revamping vs replacement untuk dipakai pada bab berikutnya, "Analisis kelayakan ekonomi pengantar". Pada peta cabang Konversi Energi dan Termofluida, pokok ini bertumpu pada pakem NPSHa harus melebihi NPSHr agar tidak kavitasi dan menjadi prasyarat membaca pakem lain dalam bab yang sama.</p>
-
-  </details>
-
 </details>
 
 <details>
-<summary><h2>Bab 13: Analisis kelayakan ekonomi pengantar</h2></summary>
-
-<p><em>Konteks bab:</em> Di dalam susunan buku, bab ini termasuk kelompok bahasan buku "Memilih dan Mengganti: Studi Kasus Seleksi dan Retrofit" (Bidang Teknik Mesin, cabang Konversi Energi dan Termofluida, kelompok Turbin, Pompa, dan Kompresor). Isi bab bergerak melalui besaran penentu dan hubungan dasar analisis kelayakan ekonomi pengantar; Penerapan analisis kelayakan ekonomi pengantar pada kasus nyata; Batas keabsahan dan kegagalan model analisis kelayakan ekonomi pengantar; Salah tafsir yang lazim mengenai analisis kelayakan ekonomi pengantar. Uraian lengkapnya mengikuti Batas Cakupan buku yang tertulis pada awal berkas, dengan analisis kelayakan ekonomi pengantar sebagai benang merah bahasannya.</p>
-
+<summary><h2>Bab 13: Komisioning, Uji Penerimaan Pabrik, dan Validasi Lapangan</h2></summary>
+<p><strong>Catatan:</strong> Bab ini menguraikan prosedur verifikasi performa setelah proses seleksi atau retrofit selesai, mulai dari Factory Acceptance Test (FAT) hingga uji performa stabil di lokasi pabrik.</p>
   <details>
-  <summary><h3>A. Besaran penentu dan hubungan dasar analisis kelayakan ekonomi pengantar</h3></summary>
-
+  <summary><h3>A. Persiapan dan Skenario Factory Acceptance Test (FAT)</h3></summary>
+  <p><strong>Catatan:</strong> Fokus subbab ini adalah menyusun rencana uji pabrik untuk membuktikan kurva H–Q, daya, NPSH_R, dan getaran memenuhi spesifikasi sebelum barang dikirim.</p>
   <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan analisis kelayakan ekonomi pengantar secara tepat dalam rangkaian analisis kelayakan ekonomi pengantar. Keberhasilan subbab ini tampak ketika pembaca mengerjakan ulang pokok analisis kelayakan ekonomi pengantar tanpa membuka contoh dan mampu menyebutkan syarat yang membuat pengerjaannya sah.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok besaran penentu dalam analisis kelayakan ekonomi pengantar</li>
-    <li>Pokok hubungan dasar analisis kelayakan ekonomi pengantar pada subbab ini</li>
-    <li>Kerangka: surge pada kompresor: aliran balik berkala yang merusak; kerangka kerja terkait: titik kerja pompa adalah perpotongan kurva pompa dan sistem</li>
-    <li>Fokus bahasan: cara memeriksa kebenaran hasil pada pokok ini</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Definisi kerja yang dipakai sejak subbab ini: analisis kelayakan ekonomi pengantar dipahami mengikuti pakem kelompok Turbin, Pompa, dan Kompresor — surge pada kompresor: aliran balik berkala yang merusak. Unsur istilah yang menyusunnya (analisis kelayakan ekonomi pengantar) diurai lebih dulu, sebab kekeliruan pada analisis kelayakan ekonomi pengantar umumnya berawal dari istilah yang tertukar. Setiap lambang diperkenalkan bersama nama besaran dan satuannya, lalu dipertahankan maknanya sampai bab berakhir.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Prosedur pada analisis kelayakan ekonomi pengantar bertumpu pada pakem kelompok ini: kurva kinerja pompa: head, efisiensi, daya terhadap debit. Setiap pemakaiannya ditulis sebagai urutan langkah yang dapat diperiksa ulang oleh pembaca lain.</p>
-  <ul>
-    <li>Tulis ulang soal analisis kelayakan ekonomi pengantar dengan kalimat sendiri: apa datanya, apa yang dicari.</li>
-    <li>Periksa syarat berlakunya pakem pada data tersebut dan tuliskan alasan pemilihan kaidahnya di tepi pengerjaan.</li>
-    <li>Kerjakan substitusi tahap demi tahap tanpa melompat baris, jaga konsistensi satuan dan tanda pada setiap baris.</li>
-    <li>Tutup dengan uji balik: cocokkan hasil terhadap taksiran awal dan terhadap bunyi pertanyaan semula.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Satu contoh penuh membuka subbab ini: dari situasi analisis kelayakan ekonomi pengantar diambil kasus yang memuat analisis kelayakan ekonomi pengantar, lalu analisis kelayakan ekonomi pengantar dikerjakan mengikuti pakem titik kerja pompa adalah perpotongan kurva pompa dan sistem sampai diperoleh hasil yang ditafsirkan maknanya dalam situasi tersebut.</p>
-  <ul>
-    <li>Latihan meniru: selesaikan kasus sejajar dengan mengganti data analisis kelayakan ekonomi pengantar dari contoh, tanpa mengubah urutan langkahnya.</li>
-    <li>Latihan mengubah: susun ulang kasusnya sehingga analisis kelayakan ekonomi pengantar harus dimulai dari besaran yang berbeda, dan jelaskan penyesuaian langkahnya.</li>
-    <li>Latihan menilai: bandingkan dua pengerjaan yang sama-sama sampai ke jawaban; tentukan mana yang alasannya sah dan tulis dasar penilaiannya.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Subbab ini hanya membahas pokok pada judulnya dalam analisis kelayakan ekonomi pengantar. Ruang subbab berikutnya ("Penerapan analisis kelayakan ekonomi pengantar pada kasus nyata") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Sebagai subbab pembuka, analisis kelayakan ekonomi pengantar meletakkan bekal bagi seluruh rangkaian analisis kelayakan ekonomi pengantar. Ke depan, hasilnya diteruskan ke "Penerapan analisis kelayakan ekonomi pengantar pada kasus nyata", yang memakai pokok ini sebagai langkah awal pengerjaannya. Dalam susunan cabang Konversi Energi dan Termofluida, subbab ini menempati simpul yang menghubungkan analisis kelayakan ekonomi pengantar dengan pakem persamaan Euler turbomachine dari segitiga kecepatan; menguasainya membuat pakem-pakem tetangga dalam bab ini terbaca sebagai satu kesatuan.</p>
-
-  <h4>Kesalahan umum</h4>
-  <p>Pada analisis kelayakan ekonomi pengantar, kekeliruan khas pembaca adalah tertukar antara analisis kelayakan ekonomi pengantar dan pokok tetangga dalam bab yang sama, serta lalai menuliskan satuan atau tanda pada hasil antara. Karena itu subbab ini meletakkan dua pengerjaan berdampingan — yang keliru dan yang benar — dan meminta pembaca menemukan baris pertama yang menyimpang sebelum membaca perbaikannya.</p>
-
+  <h4>Tujuan</h4><p>Menyusun rencana uji pabrik untuk membuktikan kurva H–Q, daya, NPSH_R, dan getaran memenuhi spesifikasi sebelum barang dikirim.</p>
+  <h4>Poin bahasan</h4><p>Perbedaan uji performa hidrolik (cold water test) versus uji mekanis kecepatan penuh (mechanical run test).</p>
+  <h4>Definisi &amp; notasi</h4><p>Uji multi-titik minimal 5 titik dari shut-off hingga run-out; rujukan Karassik et al. (2008).</p>
+  <h4>Rumus &amp; prosedur</h4><p>Langkah 1) sepakati daftar titik uji dan batas toleransi tertulis sebelum hari uji, 2) verifikasi sertifikat kalibrasi flowmeter, sensor tekanan, dan pengukur torsi, 3) hadir langsung (witness) atau periksa rekaman video uji untuk mesin kritis.</p>
+  <h4>Contoh &amp; latihan</h4><p>Contoh: pada uji FAT pompa baru yang ternyata memicu getaran tinggi pada beban 110% BEP, vendor wajib memperbaiki keseimbangan rotor di bengkelnya sebelum unit diberangkatkan ke lokasi proyek. Latihan: sebutkan dua alasan mengapa uji pabrik tetap tidak bisa menggantikan uji keselarasan pipa di lapangan.</p>
+  <h4>Batas Cakupan</h4><p>Tidak merinci klausul lengkap standar uji penerimaan API/ISO per paragraf.</p>
+  <h4>Keterkaitan</h4><p>Menindaklanjuti titik jaminan pada lembar data pemasok (Bab 8A).</p>
+  <h4>Kesalahan umum</h4><p>Mengabaikan uji saksi (witness test) untuk mesin kritis demi menghemat biaya perjalanan sehingga cacat ditemukan terlambat saat outage.</p>
   </details>
-
   <details>
-  <summary><h3>B. Penerapan analisis kelayakan ekonomi pengantar pada kasus nyata</h3></summary>
-
+  <summary><h3>B. Verifikasi Pemasangan: Grouting, Pipe Strain, dan Alignment</h3></summary>
+  <p><strong>Catatan:</strong> Fokus subbab ini adalah memastikan kesalahan sipil atau tegangan pipa tidak merusak bantalan serta segel mekanis mesin baru atau hasil retrofit.</p>
   <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan analisis kelayakan ekonomi pengantar secara tepat dalam rangkaian analisis kelayakan ekonomi pengantar. Tujuan ini terukur dari langkah tertulis yang lengkap pada soal setara mengenai analisis kelayakan ekonomi pengantar — bukan dari jawaban akhir yang ditebak tanpa alasan.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok penerapan analisis kelayakan ekonomi pengantar pada kasus nyata dalam analisis kelayakan ekonomi pengantar</li>
-    <li>Kerangka: NPSHa harus melebihi NPSHr agar tidak kavitasi; dimensi hitung terkait: hukum afinitas: Q sebanding N, H sebanding N kuadrat, P sebanding N pangkat tiga</li>
-    <li>Fokus bahasan: pengertian dan kedudukan pokok ini dalam babnya</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Pengertian pokok yang dikunci di subbab ini ialah analisis kelayakan ekonomi pengantar, dibaca persis dalam pakem kelompok Turbin, Pompa, dan Kompresor: hukum afinitas: Q sebanding N, H sebanding N kuadrat, P sebanding N pangkat tiga. Pembaca dikenalkan pada kosakata pokoknya — analisis kelayakan ekonomi pengantar — beserta notasi penulisannya sebelum masuk ke pengerjaan. Bila satu lambang muncul dalam dua konteks di analisis kelayakan ekonomi pengantar, perbedaannya ditandai secara eksplisit agar tidak terbawa keliru ke subbab berikutnya.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Rumus tumpuan subbab ini adalah pakem kelompok berikut: persamaan Euler turbomachine dari segitiga kecepatan. Hubungan itu dipakai hanya setelah syarat pada data terpenuhi, bukan dihafal lepas dari konteks analisis kelayakan ekonomi pengantar.</p>
-  <ul>
-    <li>Catat besaran yang diketahui dan yang ditanyakan pada analisis kelayakan ekonomi pengantar, lengkap dengan satuan dan tandanya.</li>
-    <li>Tentukan kaidah dari pakem di atas yang syaratnya cocok dengan data; bila syaratnya tidak terpenuhi, kembali ke definisi pada label sebelumnya.</li>
-    <li>Ganti nilai ke dalam rumus selangkah demi selangkah — satu baris untuk satu operasi — supaya titik kekeliruan mudah dilacak.</li>
-    <li>Periksa hasil dengan taksiran kasar dan dengan memasukkannya kembali ke hubungan awal; hasil baru diterima bila kedua pemeriksaan itu lolos.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Contoh yang dikerjakan sampai tuntas memakai sebuah soal terstruktur tentang analisis kelayakan ekonomi pengantar yang memuat analisis kelayakan ekonomi pengantar: diketahui dan ditanyakan ditulis lebih dulu, pakem surge pada kompresor: aliran balik berkala yang merusak diterapkan pada analisis kelayakan ekonomi pengantar baris demi baris disertai alasan tiap langkah, dan hasil akhirnya ditafsirkan kembali ke bunyi soal — tidak berhenti pada angka.</p>
-  <ul>
-    <li>Soal tiruan: kerjakan kembali contoh dengan data pada analisis kelayakan ekonomi pengantar diganti; selesaikan sebelum membuka pembahasan.</li>
-    <li>Soal ubahan: tukar besaran yang ditanyakan pada analisis kelayakan ekonomi pengantar, lalu tunjukkan langkah mana yang berubah karenanya.</li>
-    <li>Soal penalaran: periksa pengerjaan teman yang disediakan di subbab ini, temukan baris pertamanya yang keliru, dan perbaiki dengan alasan tertulis.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Subbab ini hanya membahas pokok pada judulnya dalam analisis kelayakan ekonomi pengantar. Ruang subbab sebelumnya ("Besaran penentu dan hubungan dasar analisis kelayakan ekonomi pengantar") dan subbab berikutnya ("Batas keabsahan dan kegagalan model analisis kelayakan ekonomi pengantar") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Besaran penentu dan hubungan dasar analisis kelayakan ekonomi pengantar" sebagai bekal masuk; tanpa bekal itu, analisis kelayakan ekonomi pengantar kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Batas keabsahan dan kegagalan model analisis kelayakan ekonomi pengantar", yang memakai pokok ini sebagai langkah awal pengerjaannya. Pada peta cabang Konversi Energi dan Termofluida, pokok ini bertumpu pada pakem kurva kinerja pompa: head, efisiensi, daya terhadap debit dan menjadi prasyarat membaca pakem lain dalam bab yang sama.</p>
-
-  <h4>Kesalahan umum</h4>
-  <p>Kekeliruan yang paling sering muncul pada analisis kelayakan ekonomi pengantar ialah melompat ke hitungan sebelum memeriksa syarat kaidah yang dipakai (persamaan Euler turbomachine dari segitiga kecepatan); hasilnya tampak rapi padahal tidak berlaku. Subbab ini menandai titik periksa syarat itu secara eksplisit dan menampilkan satu pengerjaan keliru yang lalu diperbaiki baris demi baris.</p>
-
+  <h4>Tujuan</h4><p>Memastikan kesalahan sipil atau tegangan pipa tidak merusak bantalan serta segel mekanis mesin baru atau hasil retrofit.</p>
+  <h4>Poin bahasan</h4><p>Pengukuran kelurusan kopling laser (laser shaft alignment), pengecekan kaki pincang (soft foot), dan batas gaya flensa pipa.</p>
+  <h4>Definisi &amp; notasi</h4><p>Batas soft foot tipikal kurang dari 0,05 mm; alignment paralel/angular sesuai toleransi kopling; rujukan Gülich (2020).</p>
+  <h4>Rumus &amp; prosedur</h4><p>Langkah 1) periksa kerataan baseplate setelah grouting mengering sempurna, 2) lepas baut flensa pipa dan pastikan flensa tidak bergeser (bebas pipe strain), 3) lakukan laser alignment dan dokumentasikan hasilnya.</p>
+  <h4>Contoh &amp; latihan</h4><p>Contoh: pipa baja berat yang dipaksa sejajar ke flensa pompa menggunakan baut pengencang akan menekuk casing secara halus sehingga memicu kebocoran seal dan panas bantalan hanya dalam hitungan minggu. Latihan: jelaskan prosedur koreksi jika ditemukan kaki pincang 0,12 mm di bawah kaki motor.</p>
+  <h4>Batas Cakupan</h4><p>Tidak membahas teknik desain penyangga pegas (spring hanger) jaringan pipa.</p>
+  <h4>Keterkaitan</h4><p>Menjadi syarat wajib sebelum penyalaan awal motor penggerak (13C).</p>
+  <h4>Kesalahan umum</h4><p>Menjalankan alignment sebelum pipa induk tersambung penuh dan baut pondasi dikencangkan dengan torsi final.</p>
   </details>
-
   <details>
-  <summary><h3>C. Batas keabsahan dan kegagalan model analisis kelayakan ekonomi pengantar</h3></summary>
-
+  <summary><h3>C. Uji Coba Awal (Start-Up), Flushing, dan Arah Putaran</h3></summary>
+  <p><strong>Catatan:</strong> Fokus subbab ini adalah menjalankan pemeriksaan keselamatan awal untuk mencegah kerusakan fatal saat pompa atau kompresor pertama kali diputar.</p>
   <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan analisis kelayakan ekonomi pengantar secara tepat dalam rangkaian analisis kelayakan ekonomi pengantar. Tujuan ini terukur dari langkah tertulis yang lengkap pada soal setara mengenai analisis kelayakan ekonomi pengantar — bukan dari jawaban akhir yang ditebak tanpa alasan.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok batas keabsahan dalam analisis kelayakan ekonomi pengantar</li>
-    <li>Pokok kegagalan model analisis kelayakan ekonomi pengantar pada subbab ini</li>
-    <li>Kerangka: titik kerja pompa adalah perpotongan kurva pompa dan sistem; dimensi hitung terkait: persamaan Euler turbomachine dari segitiga kecepatan</li>
-    <li>Fokus bahasan: cara memeriksa kebenaran hasil pada pokok ini</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Definisi kerja yang dipakai sejak subbab ini: analisis kelayakan ekonomi pengantar dipahami mengikuti pakem kelompok Turbin, Pompa, dan Kompresor — persamaan Euler turbomachine dari segitiga kecepatan. Unsur istilah yang menyusunnya (analisis kelayakan ekonomi pengantar) diurai lebih dulu, sebab kekeliruan pada analisis kelayakan ekonomi pengantar umumnya berawal dari istilah yang tertukar. Setiap lambang diperkenalkan bersama nama besaran dan satuannya, lalu dipertahankan maknanya sampai bab berakhir.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Prosedur pada analisis kelayakan ekonomi pengantar bertumpu pada pakem kelompok ini: surge pada kompresor: aliran balik berkala yang merusak. Setiap pemakaiannya ditulis sebagai urutan langkah yang dapat diperiksa ulang oleh pembaca lain.</p>
-  <ul>
-    <li>Tulis ulang soal analisis kelayakan ekonomi pengantar dengan kalimat sendiri: apa datanya, apa yang dicari.</li>
-    <li>Periksa syarat berlakunya pakem pada data tersebut dan tuliskan alasan pemilihan kaidahnya di tepi pengerjaan.</li>
-    <li>Kerjakan substitusi tahap demi tahap tanpa melompat baris, jaga konsistensi satuan dan tanda pada setiap baris.</li>
-    <li>Tutup dengan uji balik: cocokkan hasil terhadap taksiran awal dan terhadap bunyi pertanyaan semula.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Satu contoh penuh membuka subbab ini: dari situasi analisis kelayakan ekonomi pengantar diambil kasus yang memuat analisis kelayakan ekonomi pengantar, lalu analisis kelayakan ekonomi pengantar dikerjakan mengikuti pakem kecepatan spesifik memilih jenis mesin untuk duty tertentu sampai diperoleh hasil yang ditafsirkan maknanya dalam situasi tersebut.</p>
-  <ul>
-    <li>Latihan meniru: selesaikan kasus sejajar dengan mengganti data analisis kelayakan ekonomi pengantar dari contoh, tanpa mengubah urutan langkahnya.</li>
-    <li>Latihan mengubah: susun ulang kasusnya sehingga analisis kelayakan ekonomi pengantar harus dimulai dari besaran yang berbeda, dan jelaskan penyesuaian langkahnya.</li>
-    <li>Latihan menilai: bandingkan dua pengerjaan yang sama-sama sampai ke jawaban; tentukan mana yang alasannya sah dan tulis dasar penilaiannya.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Ruang lingkup subbab ini ialah pokok judulnya di dalam analisis kelayakan ekonomi pengantar. Ruang subbab sebelumnya ("Penerapan analisis kelayakan ekonomi pengantar pada kasus nyata") dan subbab berikutnya ("Salah tafsir yang lazim mengenai analisis kelayakan ekonomi pengantar") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Penerapan analisis kelayakan ekonomi pengantar pada kasus nyata" sebagai bekal masuk; tanpa bekal itu, analisis kelayakan ekonomi pengantar kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Salah tafsir yang lazim mengenai analisis kelayakan ekonomi pengantar", yang memakai pokok ini sebagai langkah awal pengerjaannya. Dalam susunan cabang Konversi Energi dan Termofluida, subbab ini menempati simpul yang menghubungkan analisis kelayakan ekonomi pengantar dengan pakem titik kerja pompa adalah perpotongan kurva pompa dan sistem; menguasainya membuat pakem-pakem tetangga dalam bab ini terbaca sebagai satu kesatuan.</p>
-
+  <h4>Tujuan</h4><p>Menjalankan pemeriksaan keselamatan awal untuk mencegah kerusakan fatal saat pompa atau kompresor pertama kali diputar.</p>
+  <h4>Poin bahasan</h4><p>Pembersihan sisa kerak las menggunakan saringan sementara (start-up strainer), pembuangan udara (venting), dan uji putaran motor lepas kopling.</p>
+  <h4>Definisi &amp; notasi</h4><p>ΔP start-up strainer; verifikasi arah rotasi panah casing; rujukan Karassik et al. (2008).</p>
+  <h4>Rumus &amp; prosedur</h4><p>Langkah 1) pastikan motor berputar sesuai arah panah saat kopling masih terlepas, 2) isi penuh casing cairan (priming) dan buka katup buang udara, 3) pantau beda tekan saringan sementara selama 24 jam pertama.</p>
+  <h4>Contoh &amp; latihan</h4><p>Contoh: pompa yang dijalankan kering selama kurang dari dua menit karena lupa melakukan venting langsung menghanguskan permukaan karbon-silikon karbida pada mechanical seal baru. Latihan: sebutkan kapan start-up strainer harus dilepas setelah komisioning berhasil.</p>
+  <h4>Batas Cakupan</h4><p>Tidak membahas pengujian tahanan isolasi gulungan motor listrik (megger test, Bidang 04).</p>
+  <h4>Keterkaitan</h4><p>Menghubungkan instalasi mekanis (13B) dengan pengambilan data kinerja akhir (13D).</p>
+  <h4>Kesalahan umum</h4><p>Memasang kopling langsung dan menyalakan pompa tanpa menguji arah putaran motor terlebih dahulu.</p>
   </details>
-
   <details>
-  <summary><h3>D. Salah tafsir yang lazim mengenai analisis kelayakan ekonomi pengantar</h3></summary>
-
+  <summary><h3>D. Site Acceptance Test (SAT) dan Rekonsiliasi Kurva Kinerja</h3></summary>
+  <p><strong>Catatan:</strong> Fokus subbab ini adalah mengukur kinerja aktual mesin di lokasi kerja untuk membandingkan capaian nyata terhadap janji LCC dan kurva FAT.</p>
   <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan analisis kelayakan ekonomi pengantar secara tepat dalam rangkaian analisis kelayakan ekonomi pengantar. Pembaca dinyatakan tuntas bila sanggup memeriksa kewajaran hasil analisis kelayakan ekonomi pengantar dan menunjukkan letak kekeliruan pada pengerjaan yang sengaja dibuat menyimpang.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok salah tafsir yang lazim mengenai analisis kelayakan ekonomi pengantar dalam analisis kelayakan ekonomi pengantar</li>
-    <li>Kerangka: kecepatan spesifik memilih jenis mesin untuk duty tertentu; dimensi hitung terkait: hukum afinitas: Q sebanding N, H sebanding N kuadrat, P sebanding N pangkat tiga</li>
-    <li>Fokus bahasan: butir yang diteruskan dari pokok ini ke subbab berikutnya</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Subbab ini membuka dengan menegaskan arti analisis kelayakan ekonomi pengantar sebagaimana dirumuskan pakem kelompok Turbin, Pompa, dan Kompresor: kurva kinerja pompa: head, efisiensi, daya terhadap debit. Unsur istilah yang menyusunnya (analisis kelayakan ekonomi pengantar) diurai lebih dulu, sebab kekeliruan pada analisis kelayakan ekonomi pengantar umumnya berawal dari istilah yang tertukar. Setiap lambang diperkenalkan bersama nama besaran dan satuannya, lalu dipertahankan maknanya sampai bab berakhir.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Kaidah hitung yang mengatur analisis kelayakan ekonomi pengantar diringkas oleh pakem kelompok berikut: persamaan Euler turbomachine dari segitiga kecepatan. Subbab ini menurunkan kaidah itu dari definisi, lalu memakainya dalam prosedur baku berikut.</p>
-  <ul>
-    <li>Berangkat dari definisi analisis kelayakan ekonomi pengantar pada label sebelumnya, tuliskan hubungan yang menghubungkan besaran diketahui dengan yang ditanyakan.</li>
-    <li>Susun data ke bentuk yang diminta kaidah (samakan satuan, rapikan tanda, kelompokkan suku sejenis bila ada).</li>
-    <li>Jalankan prosedur baris demi baris; di setiap pergantian baris, sebutkan kaidah yang dipakai agar pengerjaan dapat diaudit.</li>
-    <li>Nilai hasil dengan dua cara: taksiran kewajaran dan pengerjaan balik dari jawaban menuju data awal.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Contoh terpandu pada subbab ini menuntaskan satu kasus analisis kelayakan ekonomi pengantar dari awal sampai akhir: rumusan soal, penerapan pakem surge pada kompresor: aliran balik berkala yang merusak pada analisis kelayakan ekonomi pengantar, sampai penafsiran hasil — setiap baris hitungan diberi keterangan kaidah yang sedang dipakai.</p>
-  <ul>
-    <li>Kerjakan soal dengan pola contoh tetapi data analisis kelayakan ekonomi pengantar yang baru; kunci hanya memuat hasil akhir, jadi langkah harus ditulis lengkap.</li>
-    <li>Buat satu soal setara tentang analisis kelayakan ekonomi pengantar dari konteks bab ini, tukarkan dengan pembaca lain, dan nilai pengerjaannya memakai daftar periksa subbab ini.</li>
-    <li>Tutup subbab dengan satu soal campuran yang memadukan subbab ini dengan subbab sebelumnya dalam bab yang sama.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Di sini analisis kelayakan ekonomi pengantar dibatasi pada pokok judul subbab ini saja. Ruang subbab sebelumnya ("Batas keabsahan dan kegagalan model analisis kelayakan ekonomi pengantar") dan subbab berikutnya ("Pertanyaan terbuka terkait analisis kelayakan ekonomi pengantar") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Batas keabsahan dan kegagalan model analisis kelayakan ekonomi pengantar" sebagai bekal masuk; tanpa bekal itu, analisis kelayakan ekonomi pengantar kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Pertanyaan terbuka terkait analisis kelayakan ekonomi pengantar", yang memakai pokok ini sebagai langkah awal pengerjaannya. Kedudukan subbab ini pada cabang Konversi Energi dan Termofluida ditopang oleh pakem kecepatan spesifik memilih jenis mesin untuk duty tertentu; dari simpul itulah jalur belajar diteruskan ke pokok lain yang memakai hasil analisis kelayakan ekonomi pengantar sebagai bahan mentahnya.</p>
-
-  <h4>Kesalahan umum</h4>
-  <p>Notasi pada analisis kelayakan ekonomi pengantar rawan disalahbaca ketika lambang yang sama dipakai untuk dua makna berbeda saat konteksnya bergeser di dalam analisis kelayakan ekonomi pengantar. Subbab ini menegaskan kembali arti tiap lambang saat pertama muncul, menekankan pakem persamaan Euler turbomachine dari segitiga kecepatan, dan menutup dengan daftar kekeliruan tulis yang wajib dihindari pembaca.</p>
-
+  <h4>Tujuan</h4><p>Mengukur kinerja aktual mesin di lokasi kerja untuk membandingkan capaian nyata terhadap janji LCC dan kurva FAT.</p>
+  <h4>Poin bahasan</h4><p>Prosedur pengujian tunak (steady-state) minimal beberapa jam pada beban normal serta koreksi densitas fluida aktual.</p>
+  <h4>Definisi &amp; notasi</h4><p>P_aktual vs P_garansi; η_aktual = (Q·ρ·g·H) / P_poros; rujukan Dixon &amp; Hall (2013).</p>
+  <h4>Rumus &amp; prosedur</h4><p>Langkah 1) stabilkan suhu dan aliran proses minimal 1 jam sebelum pencatatan, 2) rekam tekanan hisap, tekanan buang, debit, arus, tegangan, dan getaran secara serentak, 3) plot hasilnya di atas kurva FAT.</p>
+  <h4>Contoh &amp; latihan</h4><p>Contoh: jika SAT menunjukkan daya listrik aktual 104 kW sementara janji efisiensi menargetkan 96 kW, lakukan pengecekan ulang pada celah katup bypass, kerak pipa, dan akurasi meter aliran sebelum menerima serah terima proyek. Latihan: sebutkan perbedaan paling umum yang menyebabkan efisiensi SAT sedikit di bawah efisiensi FAT.</p>
+  <h4>Batas Cakupan</h4><p>Tidak membahas metode uji termodinamika fluida kompleks multi-fasa.</p>
+  <h4>Keterkaitan</h4><p>Menjadi bukti kuantitatif penutupan proyek seleksi atau retrofit.</p>
+  <h4>Kesalahan umum</h4><p>Menandatangani berita acara serah terima proyek hanya karena mesin berhasil menyala tanpa menguji efisiensi riil.</p>
   </details>
-
   <details>
-  <summary><h3>E. Pertanyaan terbuka terkait analisis kelayakan ekonomi pengantar</h3></summary>
-
+  <summary><h3>E. Penyerahan Dokumentasi Final (As-Built) dan Pelatihan Operator</h3></summary>
+  <p><strong>Catatan:</strong> Fokus subbab ini adalah menjamin tim operasi dan pemeliharaan memiliki informasi lengkap untuk menjaga hasil retrofit dalam jangka panjang.</p>
   <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan analisis kelayakan ekonomi pengantar secara tepat dalam rangkaian analisis kelayakan ekonomi pengantar. Keberhasilan subbab ini tampak ketika pembaca mengerjakan ulang pokok analisis kelayakan ekonomi pengantar tanpa membuka contoh dan mampu menyebutkan syarat yang membuat pengerjaannya sah.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok pertanyaan terbuka terkait analisis kelayakan ekonomi pengantar dalam analisis kelayakan ekonomi pengantar</li>
-    <li>Kerangka: NPSHa harus melebihi NPSHr agar tidak kavitasi; kerangka kerja terkait: persamaan Euler turbomachine dari segitiga kecepatan</li>
-    <li>Fokus bahasan: besaran penentu hasil pada pokok ini</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Pengertian pokok yang dikunci di subbab ini ialah analisis kelayakan ekonomi pengantar, dibaca persis dalam pakem kelompok Turbin, Pompa, dan Kompresor: hukum afinitas: Q sebanding N, H sebanding N kuadrat, P sebanding N pangkat tiga. Istilah penyusunnya — analisis kelayakan ekonomi pengantar — didefinisikan satu per satu sebelum dipakai, dan istilah yang mirip tetapi berlainan makna ditegaskan batasnya terhadap pokok tetangga di dalam analisis kelayakan ekonomi pengantar. Notasi serta singkatan ditulis lengkap saat pertama kali muncul (nama besaran, simbol, dan satuannya bila ada), kemudian dipakai secara konsisten sampai akhir bab; lambang yang sama tidak dibiarkan bergeser arti antar subbab.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Rumus tumpuan subbab ini adalah pakem kelompok berikut: titik kerja pompa adalah perpotongan kurva pompa dan sistem. Hubungan itu dipakai hanya setelah syarat pada data terpenuhi, bukan dihafal lepas dari konteks analisis kelayakan ekonomi pengantar.</p>
-  <ul>
-    <li>Catat besaran yang diketahui dan yang ditanyakan pada analisis kelayakan ekonomi pengantar, lengkap dengan satuan dan tandanya.</li>
-    <li>Tentukan kaidah dari pakem di atas yang syaratnya cocok dengan data; bila syaratnya tidak terpenuhi, kembali ke definisi pada label sebelumnya.</li>
-    <li>Ganti nilai ke dalam rumus selangkah demi selangkah — satu baris untuk satu operasi — supaya titik kekeliruan mudah dilacak.</li>
-    <li>Periksa hasil dengan taksiran kasar dan dengan memasukkannya kembali ke hubungan awal; hasil baru diterima bila kedua pemeriksaan itu lolos.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Contoh yang dikerjakan sampai tuntas memakai sebuah soal terstruktur tentang analisis kelayakan ekonomi pengantar yang memuat analisis kelayakan ekonomi pengantar: diketahui dan ditanyakan ditulis lebih dulu, pakem kecepatan spesifik memilih jenis mesin untuk duty tertentu diterapkan pada analisis kelayakan ekonomi pengantar baris demi baris disertai alasan tiap langkah, dan hasil akhirnya ditafsirkan kembali ke bunyi soal — tidak berhenti pada angka.</p>
-  <ul>
-    <li>Soal tiruan: kerjakan kembali contoh dengan data pada analisis kelayakan ekonomi pengantar diganti; selesaikan sebelum membuka pembahasan.</li>
-    <li>Soal ubahan: tukar besaran yang ditanyakan pada analisis kelayakan ekonomi pengantar, lalu tunjukkan langkah mana yang berubah karenanya.</li>
-    <li>Soal penalaran: periksa pengerjaan teman yang disediakan di subbab ini, temukan baris pertamanya yang keliru, dan perbaiki dengan alasan tertulis.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Ruang lingkup subbab ini ialah pokok judulnya di dalam analisis kelayakan ekonomi pengantar. Ruang subbab sebelumnya ("Salah tafsir yang lazim mengenai analisis kelayakan ekonomi pengantar") dan subbab berikutnya ("Teknik pengukuran yang terkait dengan analisis kelayakan ekonomi pengantar") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Salah tafsir yang lazim mengenai analisis kelayakan ekonomi pengantar" sebagai bekal masuk; tanpa bekal itu, analisis kelayakan ekonomi pengantar kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Teknik pengukuran yang terkait dengan analisis kelayakan ekonomi pengantar", yang memakai pokok ini sebagai langkah awal pengerjaannya. Pada peta cabang Konversi Energi dan Termofluida, pokok ini bertumpu pada pakem surge pada kompresor: aliran balik berkala yang merusak dan menjadi prasyarat membaca pakem lain dalam bab yang sama.</p>
-
+  <h4>Tujuan</h4><p>Menjamin tim operasi dan pemeliharaan memiliki informasi lengkap untuk menjaga hasil retrofit dalam jangka panjang.</p>
+  <h4>Poin bahasan</h4><p>Isi paket serah terima: gambar as-built, daftar suku cadang dengan nomor seri baru, kurva performa baru, dan SOP start-up revisi.</p>
+  <h4>Definisi &amp; notasi</h4><p>Baseline getaran, suhu bantalan, dan kurva H–Q revisi; rujukan Karassik et al. (2008).</p>
+  <h4>Rumus &amp; prosedur</h4><p>Langkah 1) perbarui papan nama (nameplate) atau tag perubahan bila diameter impeller dipotong atau motor diganti, 2) latih operator mengenai rentang kerja baru (Q_min hingga Q_max), 3) arsipkan seluruh data uji di sistem manajemen aset.</p>
+  <h4>Contoh &amp; latihan</h4><p>Contoh: kegagalan memperbarui catatan pemotongan impeller membuat teknisi pemeliharaan memesan impeller ukuran penuh asli pada overhaul 5 tahun berikutnya sehingga konsumsi listrik kembali melonjak. Latihan: sebutkan tiga dokumen paling penting yang wajib ada di ruang kontrol setelah retrofit VFD selesai.</p>
+  <h4>Batas Cakupan</h4><p>Tidak membahas penyusunan kurikulum pelatihan sumber daya manusia perusahaan.</p>
+  <h4>Keterkaitan</h4><p>Menutup tahap lapangan dan mengantar ke analisis jebakan kegagalan (Bab 14).</p>
+  <h4>Kesalahan umum</h4><p>Menyimpan laporan retrofit hanya di komputer pribadi insinyur proyek tanpa menyerahkannya ke tim pemeliharaan pabrik.</p>
   </details>
-
-  <details>
-  <summary><h3>F. Teknik pengukuran yang terkait dengan analisis kelayakan ekonomi pengantar</h3></summary>
-
-  <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan analisis kelayakan ekonomi pengantar secara tepat dalam rangkaian analisis kelayakan ekonomi pengantar. Pada akhir subbab, pembaca sanggup membedakan analisis kelayakan ekonomi pengantar dari pokok tetangga dalam bab yang sama dan memilih pendekatan yang tepat untuk masing-masing di dalam analisis kelayakan ekonomi pengantar.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok teknik pengukuran yang terkait dengan analisis kelayakan ekonomi pengantar dalam analisis kelayakan ekonomi pengantar</li>
-    <li>Kerangka: kecepatan spesifik memilih jenis mesin untuk duty tertentu; dimensi hitung terkait: hukum afinitas: Q sebanding N, H sebanding N kuadrat, P sebanding N pangkat tiga</li>
-    <li>Fokus bahasan: penerapannya pada contoh dalam bab yang sama</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Pengertian pokok yang dikunci di subbab ini ialah analisis kelayakan ekonomi pengantar, dibaca persis dalam pakem kelompok Turbin, Pompa, dan Kompresor: surge pada kompresor: aliran balik berkala yang merusak. Pembaca dikenalkan pada kosakata pokoknya — analisis kelayakan ekonomi pengantar — beserta notasi penulisannya sebelum masuk ke pengerjaan. Bila satu lambang muncul dalam dua konteks di analisis kelayakan ekonomi pengantar, perbedaannya ditandai secara eksplisit agar tidak terbawa keliru ke subbab berikutnya.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Rumus tumpuan subbab ini adalah pakem kelompok berikut: hukum afinitas: Q sebanding N, H sebanding N kuadrat, P sebanding N pangkat tiga. Hubungan itu dipakai hanya setelah syarat pada data terpenuhi, bukan dihafal lepas dari konteks analisis kelayakan ekonomi pengantar.</p>
-  <ul>
-    <li>Catat besaran yang diketahui dan yang ditanyakan pada analisis kelayakan ekonomi pengantar, lengkap dengan satuan dan tandanya.</li>
-    <li>Tentukan kaidah dari pakem di atas yang syaratnya cocok dengan data; bila syaratnya tidak terpenuhi, kembali ke definisi pada label sebelumnya.</li>
-    <li>Ganti nilai ke dalam rumus selangkah demi selangkah — satu baris untuk satu operasi — supaya titik kekeliruan mudah dilacak.</li>
-    <li>Periksa hasil dengan taksiran kasar dan dengan memasukkannya kembali ke hubungan awal; hasil baru diterima bila kedua pemeriksaan itu lolos.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Contoh yang dikerjakan sampai tuntas memakai sebuah soal terstruktur tentang analisis kelayakan ekonomi pengantar yang memuat analisis kelayakan ekonomi pengantar: diketahui dan ditanyakan ditulis lebih dulu, pakem NPSHa harus melebihi NPSHr agar tidak kavitasi diterapkan pada analisis kelayakan ekonomi pengantar baris demi baris disertai alasan tiap langkah, dan hasil akhirnya ditafsirkan kembali ke bunyi soal — tidak berhenti pada angka.</p>
-  <ul>
-    <li>Soal tiruan: kerjakan kembali contoh dengan data pada analisis kelayakan ekonomi pengantar diganti; selesaikan sebelum membuka pembahasan.</li>
-    <li>Soal ubahan: tukar besaran yang ditanyakan pada analisis kelayakan ekonomi pengantar, lalu tunjukkan langkah mana yang berubah karenanya.</li>
-    <li>Soal penalaran: periksa pengerjaan teman yang disediakan di subbab ini, temukan baris pertamanya yang keliru, dan perbaiki dengan alasan tertulis.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Subbab ini hanya membahas pokok pada judulnya dalam analisis kelayakan ekonomi pengantar. Ruang subbab sebelumnya ("Pertanyaan terbuka terkait analisis kelayakan ekonomi pengantar") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Pertanyaan terbuka terkait analisis kelayakan ekonomi pengantar" sebagai bekal masuk; tanpa bekal itu, analisis kelayakan ekonomi pengantar kehilangan titik berangkatnya. Sebagai subbab penutup bab, pokok ini merangkum bekal analisis kelayakan ekonomi pengantar untuk dipakai pada bab berikutnya, "Pertanyaan terbuka seputar analisis titik operasi dan BEP pompa ada di Buku 78 (Konversi". Pada peta cabang Konversi Energi dan Termofluida, pokok ini bertumpu pada pakem kecepatan spesifik memilih jenis mesin untuk duty tertentu dan menjadi prasyarat membaca pakem lain dalam bab yang sama.</p>
-
-  <h4>Kesalahan umum</h4>
-  <p>Kekeliruan yang paling sering muncul pada analisis kelayakan ekonomi pengantar ialah melompat ke hitungan sebelum memeriksa syarat kaidah yang dipakai (hukum afinitas: Q sebanding N, H sebanding N kuadrat, P sebanding N pangkat tiga); hasilnya tampak rapi padahal tidak berlaku. Subbab ini menandai titik periksa syarat itu secara eksplisit dan menampilkan satu pengerjaan keliru yang lalu diperbaiki baris demi baris.</p>
-
-  </details>
-
 </details>
 
 <details>
-<summary><h2>Bab 14: Pertanyaan terbuka seputar analisis titik operasi dan BEP pompa ada di Buku 78 (Konversi</h2></summary>
-
-<p><em>Konteks bab:</em> Di dalam susunan buku, bab ini termasuk kelompok bahasan buku "Memilih dan Mengganti: Studi Kasus Seleksi dan Retrofit" (Bidang Teknik Mesin, cabang Konversi Energi dan Termofluida, kelompok Turbin, Pompa, dan Kompresor). Isi bab bergerak melalui pengertian analisis titik operasi dan BEP pompa ada di Buku 78 (Konversi dan kedudukannya dalam bab ini; Besaran penentu dan hubungan dasar analisis titik operasi dan BEP pompa ada di Buku 78 (Konversi; Bukti, data, dan contoh pendukung analisis titik operasi dan BEP pompa ada di Buku 78 (Konversi; Penerapan analisis titik operasi dan BEP pompa ada di Buku 78 (Konversi pada kasus nyata. Uraian lengkapnya mengikuti Batas Cakupan buku yang tertulis pada awal berkas, dengan pertanyaan terbuka seputar analisis titik operasi dan BEP pompa ada di Buku 78 (Konversi sebagai benang merah bahasannya.</p>
-
+<summary><h2>Bab 14: Jebakan Umum dan Analisis Kegagalan Proyek Retrofit</h2></summary>
+<p><strong>Catatan:</strong> Bab ini membedah kasus kegagalan nyata pada proyek modifikasi pompa dan kompresor agar pembaca dapat mengenali gejala peringatan dini serta mencegah pengulangan kesalahan yang mahal.</p>
   <details>
-  <summary><h3>A. Pengertian analisis titik operasi dan BEP pompa ada di Buku 78 (Konversi dan kedudukannya dalam bab ini</h3></summary>
-
+  <summary><h3>A. Jebakan Over-Engineering dan Margin Ganda</h3></summary>
+  <p><strong>Catatan:</strong> Fokus subbab ini adalah menunjukkan bagaimana penambahan faktor keamanan berlapis dari proses, vendor, dan pembeli menghancurkan efisiensi energi.</p>
   <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan analisis titik operasi dan BEP pompa ada di Buku 78 (Konversi secara tepat dalam rangkaian pertanyaan terbuka seputar analisis titik operasi dan BEP pompa ada di Buku 78 (Konversi. Pada akhir subbab, pembaca sanggup membedakan analisis titik operasi dari BEP pompa ada di Buku 78 (Konversi dan memilih pendekatan yang tepat untuk masing-masing di dalam pertanyaan terbuka seputar analisis titik operasi dan BEP pompa ada di Buku 78 (Konversi.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok pengertian analisis titik operasi dalam pertanyaan terbuka seputar analisis titik operasi dan BEP pompa ada di Buku 78 (Konversi</li>
-    <li>Pokok BEP pompa ada di Buku 78 (Konversi pada subbab ini</li>
-    <li>Pokok kedudukannya dalam bab ini pada subbab ini</li>
-    <li>Kerangka: hukum afinitas: Q sebanding N, H sebanding N kuadrat, P sebanding N pangkat tiga; dimensi hitung terkait: persamaan Euler turbomachine dari segitiga kecepatan</li>
-    <li>Fokus bahasan: besaran penentu hasil pada pokok ini</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Definisi kerja yang dipakai sejak subbab ini: analisis titik operasi dan BEP pompa ada di Buku 78 (Konversi dipahami mengikuti pakem kelompok Turbin, Pompa, dan Kompresor — titik kerja pompa adalah perpotongan kurva pompa dan sistem. Unsur istilah yang menyusunnya (analisis titik operasi; BEP pompa ada di Buku 78 (Konversi) diurai lebih dulu, sebab kekeliruan pada pertanyaan terbuka seputar analisis titik operasi dan BEP pompa ada di Buku 78 (Konversi umumnya berawal dari istilah yang tertukar. Setiap lambang diperkenalkan bersama nama besaran dan satuannya, lalu dipertahankan maknanya sampai bab berakhir.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Prosedur pada analisis titik operasi dan BEP pompa ada di Buku 78 (Konversi bertumpu pada pakem kelompok ini: kurva kinerja pompa: head, efisiensi, daya terhadap debit. Setiap pemakaiannya ditulis sebagai urutan langkah yang dapat diperiksa ulang oleh pembaca lain.</p>
-  <ul>
-    <li>Tulis ulang soal analisis titik operasi dan BEP pompa ada di Buku 78 (Konversi dengan kalimat sendiri: apa datanya, apa yang dicari.</li>
-    <li>Periksa syarat berlakunya pakem pada data tersebut dan tuliskan alasan pemilihan kaidahnya di tepi pengerjaan.</li>
-    <li>Kerjakan substitusi tahap demi tahap tanpa melompat baris, jaga konsistensi satuan dan tanda pada setiap baris.</li>
-    <li>Tutup dengan uji balik: cocokkan hasil terhadap taksiran awal dan terhadap bunyi pertanyaan semula.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Satu contoh penuh membuka subbab ini: dari situasi pertanyaan terbuka seputar analisis titik operasi dan BEP pompa ada di Buku 78 (Konversi diambil kasus yang memuat analisis titik operasi, lalu analisis titik operasi dan BEP pompa ada di Buku 78 (Konversi dikerjakan mengikuti pakem hukum afinitas: Q sebanding N, H sebanding N kuadrat, P sebanding N pangkat tiga sampai diperoleh hasil yang ditafsirkan maknanya dalam situasi tersebut.</p>
-  <ul>
-    <li>Latihan meniru: selesaikan kasus sejajar dengan mengganti data analisis titik operasi dari contoh, tanpa mengubah urutan langkahnya.</li>
-    <li>Latihan mengubah: susun ulang kasusnya sehingga analisis titik operasi dan BEP pompa ada di Buku 78 (Konversi harus dimulai dari besaran yang berbeda, dan jelaskan penyesuaian langkahnya.</li>
-    <li>Latihan menilai: bandingkan dua pengerjaan yang sama-sama sampai ke jawaban; tentukan mana yang alasannya sah dan tulis dasar penilaiannya.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Subbab ini hanya membahas pokok pada judulnya dalam pertanyaan terbuka seputar analisis titik operasi dan BEP pompa ada di Buku 78 (Konversi. Ruang subbab berikutnya ("Besaran penentu dan hubungan dasar analisis titik operasi dan BEP pompa ada di Buku 78 (Konversi") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Sebagai subbab pembuka, analisis titik operasi dan BEP pompa ada di Buku 78 (Konversi meletakkan bekal bagi seluruh rangkaian pertanyaan terbuka seputar analisis titik operasi dan BEP pompa ada di Buku 78 (Konversi. Ke depan, hasilnya diteruskan ke "Besaran penentu dan hubungan dasar analisis titik operasi dan BEP pompa ada di Buku 78 (Konversi", yang memakai pokok ini sebagai langkah awal pengerjaannya. Dalam susunan cabang Konversi Energi dan Termofluida, subbab ini menempati simpul yang menghubungkan pertanyaan terbuka seputar analisis titik operasi dan BEP pompa ada di Buku 78 (Konversi dengan pakem NPSHa harus melebihi NPSHr agar tidak kavitasi; menguasainya membuat pakem-pakem tetangga dalam bab ini terbaca sebagai satu kesatuan.</p>
-
-  <h4>Kesalahan umum</h4>
-  <p>Pada analisis titik operasi dan BEP pompa ada di Buku 78 (Konversi, kekeliruan khas pembaca adalah tertukar antara analisis titik operasi dan BEP pompa ada di Buku 78 (Konversi, serta lalai menuliskan satuan atau tanda pada hasil antara. Karena itu subbab ini meletakkan dua pengerjaan berdampingan — yang keliru dan yang benar — dan meminta pembaca menemukan baris pertama yang menyimpang sebelum membaca perbaikannya.</p>
-
+  <h4>Tujuan</h4><p>Menunjukkan bagaimana penambahan faktor keamanan berlapis dari proses, vendor, dan pembeli menghancurkan efisiensi energi.</p>
+  <h4>Poin bahasan</h4><p>Efek bola salju (stacking margins) antara insinyur proses (+10% Q, +10% H), tim mekanik (+10% H), dan standar vendor (+5% head).</p>
+  <h4>Definisi &amp; notasi</h4><p>P_boros ≈ (1,10 × 1,21 × 1,05) ≈ 1,40× daya yang dibutuhkan; rujukan Gülich (2020).</p>
+  <h4>Rumus &amp; prosedur</h4><p>Langkah 1) minta tiap disiplin menyebutkan margin keamanan secara terbuka dalam satu tabel, 2) batasi margin hanya di satu lapisan akhir yang disepakati, 3) evaluasi apakah beban puncak jarang terjadi bisa dilayani oleh margin efisiensi motor.</p>
+  <h4>Contoh &amp; latihan</h4><p>Contoh: penambahan tiga lapisan margin terpisah menyebabkan pompa berdaya desain 140 kW dijalankan terus-menerus pada beban aktual 80 kW dengan katup keluar tercekik setengah, membuang puluhan ribu dolar listrik per tahun. Latihan: sebutkan cara terbaik memisahkan kebutuhan normal dan kebutuhan darurat saat menyusun spesifikasi pompa.</p>
+  <h4>Batas Cakupan</h4><p>Tidak membahas dinamika politik organisasi di dalam tim proyek.</p>
+  <h4>Keterkaitan</h4><p>Menyoroti sisi risiko dari pembahasan penentuan margin (Bab 1B).</p>
+  <h4>Kesalahan umum</h4><p>Menyembunyikan faktor keamanan pribadi di dalam angka permintaan data proses tanpa diketahui anggota tim lain.</p>
   </details>
-
   <details>
-  <summary><h3>B. Besaran penentu dan hubungan dasar analisis titik operasi dan BEP pompa ada di Buku 78 (Konversi</h3></summary>
-
+  <summary><h3>B. Resonansi Getaran Pasca-Pemasangan VFD</h3></summary>
+  <p><strong>Catatan:</strong> Fokus subbab ini adalah mengidentifikasi kemunculan frekuensi resonansi struktur atau poros akibat variasi kecepatan putar yang tidak diperiksa sebelumnya.</p>
   <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan analisis titik operasi dan BEP pompa ada di Buku 78 (Konversi secara tepat dalam rangkaian pertanyaan terbuka seputar analisis titik operasi dan BEP pompa ada di Buku 78 (Konversi. Tujuan ini terukur dari langkah tertulis yang lengkap pada soal setara mengenai analisis titik operasi — bukan dari jawaban akhir yang ditebak tanpa alasan.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok besaran penentu dalam pertanyaan terbuka seputar analisis titik operasi dan BEP pompa ada di Buku 78 (Konversi</li>
-    <li>Pokok hubungan dasar analisis titik operasi pada subbab ini</li>
-    <li>Pokok BEP pompa ada di Buku 78 (Konversi pada subbab ini</li>
-    <li>Kerangka: titik kerja pompa adalah perpotongan kurva pompa dan sistem; dimensi hitung terkait: NPSHa harus melebihi NPSHr agar tidak kavitasi</li>
-    <li>Fokus bahasan: kesalahan tafsir yang paling sering muncul pada pokok ini</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Pengertian pokok yang dikunci di subbab ini ialah analisis titik operasi dan BEP pompa ada di Buku 78 (Konversi, dibaca persis dalam pakem kelompok Turbin, Pompa, dan Kompresor: titik kerja pompa adalah perpotongan kurva pompa dan sistem. Istilah penyusunnya — analisis titik operasi; BEP pompa ada di Buku 78 (Konversi — didefinisikan satu per satu sebelum dipakai, dan istilah yang mirip tetapi berlainan makna ditegaskan batasnya terhadap pokok tetangga di dalam pertanyaan terbuka seputar analisis titik operasi dan BEP pompa ada di Buku 78 (Konversi. Notasi serta singkatan ditulis lengkap saat pertama kali muncul (nama besaran, simbol, dan satuannya bila ada), kemudian dipakai secara konsisten sampai akhir bab; lambang yang sama tidak dibiarkan bergeser arti antar subbab.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Rumus tumpuan subbab ini adalah pakem kelompok berikut: kurva kinerja pompa: head, efisiensi, daya terhadap debit. Hubungan itu dipakai hanya setelah syarat pada data terpenuhi, bukan dihafal lepas dari konteks analisis titik operasi dan BEP pompa ada di Buku 78 (Konversi.</p>
-  <ul>
-    <li>Catat besaran yang diketahui dan yang ditanyakan pada analisis titik operasi dan BEP pompa ada di Buku 78 (Konversi, lengkap dengan satuan dan tandanya.</li>
-    <li>Tentukan kaidah dari pakem di atas yang syaratnya cocok dengan data; bila syaratnya tidak terpenuhi, kembali ke definisi pada label sebelumnya.</li>
-    <li>Ganti nilai ke dalam rumus selangkah demi selangkah — satu baris untuk satu operasi — supaya titik kekeliruan mudah dilacak.</li>
-    <li>Periksa hasil dengan taksiran kasar dan dengan memasukkannya kembali ke hubungan awal; hasil baru diterima bila kedua pemeriksaan itu lolos.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Contoh yang dikerjakan sampai tuntas memakai sebuah soal terstruktur tentang pertanyaan terbuka seputar analisis titik operasi dan BEP pompa ada di Buku 78 (Konversi yang memuat analisis titik operasi: diketahui dan ditanyakan ditulis lebih dulu, pakem persamaan Euler turbomachine dari segitiga kecepatan diterapkan pada analisis titik operasi dan BEP pompa ada di Buku 78 (Konversi baris demi baris disertai alasan tiap langkah, dan hasil akhirnya ditafsirkan kembali ke bunyi soal — tidak berhenti pada angka.</p>
-  <ul>
-    <li>Soal tiruan: kerjakan kembali contoh dengan data pada analisis titik operasi diganti; selesaikan sebelum membuka pembahasan.</li>
-    <li>Soal ubahan: tukar besaran yang ditanyakan pada analisis titik operasi dan BEP pompa ada di Buku 78 (Konversi, lalu tunjukkan langkah mana yang berubah karenanya.</li>
-    <li>Soal penalaran: periksa pengerjaan teman yang disediakan di subbab ini, temukan baris pertamanya yang keliru, dan perbaiki dengan alasan tertulis.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Ruang lingkup subbab ini ialah pokok judulnya di dalam pertanyaan terbuka seputar analisis titik operasi dan BEP pompa ada di Buku 78 (Konversi. Ruang subbab sebelumnya ("Pengertian analisis titik operasi dan BEP pompa ada di Buku 78 (Konversi dan kedudukannya dalam bab ini") dan subbab berikutnya ("Bukti, data, dan contoh pendukung analisis titik operasi dan BEP pompa ada di Buku 78 (Konversi") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Pengertian analisis titik operasi dan BEP pompa ada di Buku 78 (Konversi dan kedudukannya dalam bab ini" sebagai bekal masuk; tanpa bekal itu, analisis titik operasi dan BEP pompa ada di Buku 78 (Konversi kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Bukti, data, dan contoh pendukung analisis titik operasi dan BEP pompa ada di Buku 78 (Konversi", yang memakai pokok ini sebagai langkah awal pengerjaannya. Pada peta cabang Konversi Energi dan Termofluida, pokok ini bertumpu pada pakem kecepatan spesifik memilih jenis mesin untuk duty tertentu dan menjadi prasyarat membaca pakem lain dalam bab yang sama.</p>
-
-  <h4>Kesalahan umum</h4>
-  <p>Kekeliruan yang paling sering muncul pada analisis titik operasi dan BEP pompa ada di Buku 78 (Konversi ialah melompat ke hitungan sebelum memeriksa syarat kaidah yang dipakai (kurva kinerja pompa: head, efisiensi, daya terhadap debit); hasilnya tampak rapi padahal tidak berlaku. Subbab ini menandai titik periksa syarat itu secara eksplisit dan menampilkan satu pengerjaan keliru yang lalu diperbaiki baris demi baris.</p>
-
+  <h4>Tujuan</h4><p>Mengidentifikasi kemunculan frekuensi resonansi struktur atau poros akibat variasi kecepatan putar yang tidak diperiksa sebelumnya.</p>
+  <h4>Poin bahasan</h4><p>Kebutuhan memetakan pita frekuensi terlarang (skip frequencies / critical bands) saat mengubah mesin kecepatan tetap menjadi variabel.</p>
+  <h4>Definisi &amp; notasi</h4><p>f_op = N / 60 (Hz); hindari tumpang tindih dengan frekuensi pribadi struktur f_n; rujukan Dixon &amp; Hall (2013).</p>
+  <h4>Rumus &amp; prosedur</h4><p>Langkah 1) lakukan uji bump test atau pemindaian kecepatan perlahan (coast-down / ramp-up test) saat komisioning VFD, 2) catat setiap puncak getaran di rentang 50–100% putaran, 3) program fitur skip frequency pada penggerak bila perlu.</p>
+  <h4>Contoh &amp; latihan</h4><p>Contoh: pompa vertikal yang mulus di 1.480 rpm tiba-tiba bergetar hebat ketika VFD menurunkannya ke 1.150 rpm karena bertepatan dengan frekuensi pribadi alami penyangga pipa; masalah teratasi dengan memasang pengaku pipa dan melewati pita 1.100–1.200 rpm. Latihan: mengapa kipas dan pompa kecepatan tunggal jarang memicu masalah ini?</p>
+  <h4>Batas Cakupan</h4><p>Tidak membahas pemodelan getaran elemen hingga lengkap.</p>
+  <h4>Keterkaitan</h4><p>Melengkapi evaluasi retrofit VFD pada Bab 4, 9, dan 12.</p>
+  <h4>Kesalahan umum</h4><p>Langsung mengizinkan VFD beroperasi bebas di seluruh rentang 20–100% putaran tanpa pemindaian getaran.</p>
   </details>
-
   <details>
-  <summary><h3>C. Bukti, data, dan contoh pendukung analisis titik operasi dan BEP pompa ada di Buku 78 (Konversi</h3></summary>
-
+  <summary><h3>C. Kegagalan Pelumasan dan Pendinginan Motor pada Putaran Rendah</h3></summary>
+  <p><strong>Catatan:</strong> Fokus subbab ini adalah mencegah panas berlebih pada motor berpendingin kipas internal (TEFC) atau bantalan oli saat kecepatan diturunkan drastis.</p>
   <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan analisis titik operasi dan BEP pompa ada di Buku 78 (Konversi secara tepat dalam rangkaian pertanyaan terbuka seputar analisis titik operasi dan BEP pompa ada di Buku 78 (Konversi. Tujuan ini terukur dari langkah tertulis yang lengkap pada soal setara mengenai analisis titik operasi — bukan dari jawaban akhir yang ditebak tanpa alasan.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok bukti dalam pertanyaan terbuka seputar analisis titik operasi dan BEP pompa ada di Buku 78 (Konversi</li>
-    <li>Pokok data pada subbab ini</li>
-    <li>Pokok dan contoh pendukung analisis titik operasi pada subbab ini</li>
-    <li>Kerangka: surge pada kompresor: aliran balik berkala yang merusak; dimensi hitung terkait: hukum afinitas: Q sebanding N, H sebanding N kuadrat, P sebanding N pangkat tiga</li>
-    <li>Fokus bahasan: cara memeriksa kebenaran hasil pada pokok ini</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Pengertian pokok yang dikunci di subbab ini ialah analisis titik operasi dan BEP pompa ada di Buku 78 (Konversi, dibaca persis dalam pakem kelompok Turbin, Pompa, dan Kompresor: titik kerja pompa adalah perpotongan kurva pompa dan sistem. Unsur istilah yang menyusunnya (analisis titik operasi; BEP pompa ada di Buku 78 (Konversi) diurai lebih dulu, sebab kekeliruan pada pertanyaan terbuka seputar analisis titik operasi dan BEP pompa ada di Buku 78 (Konversi umumnya berawal dari istilah yang tertukar. Setiap lambang diperkenalkan bersama nama besaran dan satuannya, lalu dipertahankan maknanya sampai bab berakhir.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Rumus tumpuan subbab ini adalah pakem kelompok berikut: kurva kinerja pompa: head, efisiensi, daya terhadap debit. Hubungan itu dipakai hanya setelah syarat pada data terpenuhi, bukan dihafal lepas dari konteks analisis titik operasi dan BEP pompa ada di Buku 78 (Konversi.</p>
-  <ul>
-    <li>Catat besaran yang diketahui dan yang ditanyakan pada analisis titik operasi dan BEP pompa ada di Buku 78 (Konversi, lengkap dengan satuan dan tandanya.</li>
-    <li>Tentukan kaidah dari pakem di atas yang syaratnya cocok dengan data; bila syaratnya tidak terpenuhi, kembali ke definisi pada label sebelumnya.</li>
-    <li>Ganti nilai ke dalam rumus selangkah demi selangkah — satu baris untuk satu operasi — supaya titik kekeliruan mudah dilacak.</li>
-    <li>Periksa hasil dengan taksiran kasar dan dengan memasukkannya kembali ke hubungan awal; hasil baru diterima bila kedua pemeriksaan itu lolos.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Contoh yang dikerjakan sampai tuntas memakai sebuah soal terstruktur tentang pertanyaan terbuka seputar analisis titik operasi dan BEP pompa ada di Buku 78 (Konversi yang memuat analisis titik operasi: diketahui dan ditanyakan ditulis lebih dulu, pakem surge pada kompresor: aliran balik berkala yang merusak diterapkan pada analisis titik operasi dan BEP pompa ada di Buku 78 (Konversi baris demi baris disertai alasan tiap langkah, dan hasil akhirnya ditafsirkan kembali ke bunyi soal — tidak berhenti pada angka.</p>
-  <ul>
-    <li>Soal tiruan: kerjakan kembali contoh dengan data pada analisis titik operasi diganti; selesaikan sebelum membuka pembahasan.</li>
-    <li>Soal ubahan: tukar besaran yang ditanyakan pada analisis titik operasi dan BEP pompa ada di Buku 78 (Konversi, lalu tunjukkan langkah mana yang berubah karenanya.</li>
-    <li>Soal penalaran: periksa pengerjaan teman yang disediakan di subbab ini, temukan baris pertamanya yang keliru, dan perbaiki dengan alasan tertulis.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Di sini pertanyaan terbuka seputar analisis titik operasi dan BEP pompa ada di Buku 78 (Konversi dibatasi pada pokok judul subbab ini saja. Ruang subbab sebelumnya ("Besaran penentu dan hubungan dasar analisis titik operasi dan BEP pompa ada di Buku 78 (Konversi") dan subbab berikutnya ("Penerapan analisis titik operasi dan BEP pompa ada di Buku 78 (Konversi pada kasus nyata") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Besaran penentu dan hubungan dasar analisis titik operasi dan BEP pompa ada di Buku 78 (Konversi" sebagai bekal masuk; tanpa bekal itu, analisis titik operasi dan BEP pompa ada di Buku 78 (Konversi kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Penerapan analisis titik operasi dan BEP pompa ada di Buku 78 (Konversi pada kasus nyata", yang memakai pokok ini sebagai langkah awal pengerjaannya. Pada peta cabang Konversi Energi dan Termofluida, pokok ini bertumpu pada pakem NPSHa harus melebihi NPSHr agar tidak kavitasi dan menjadi prasyarat membaca pakem lain dalam bab yang sama.</p>
-
-  <h4>Kesalahan umum</h4>
-  <p>Kekeliruan yang paling sering muncul pada analisis titik operasi dan BEP pompa ada di Buku 78 (Konversi ialah melompat ke hitungan sebelum memeriksa syarat kaidah yang dipakai (kurva kinerja pompa: head, efisiensi, daya terhadap debit); hasilnya tampak rapi padahal tidak berlaku. Subbab ini menandai titik periksa syarat itu secara eksplisit dan menampilkan satu pengerjaan keliru yang lalu diperbaiki baris demi baris.</p>
-
+  <h4>Tujuan</h4><p>Mencegah panas berlebih pada motor berpendingin kipas internal (TEFC) atau bantalan oli saat kecepatan diturunkan drastis.</p>
+  <h4>Poin bahasan</h4><p>Penurunan laju aliran udara pendingin sebanding dengan penurunan putaran poros motor dan penurunan tekanan pompa oli poros.</p>
+  <h4>Definisi &amp; notasi</h4><p>Rentang aman motor TEFC standar biasanya di atas 50% RPM (tergantung torsi beban); rujukan Karassik et al. (2008).</p>
+  <h4>Rumus &amp; prosedur</h4><p>Langkah 1) periksa kurva kenaikan temperatur motor dari pabrikan pada kecepatan rendah, 2) gunakan pendingin paksa (forced blower) bila mesin sering berjalan sangat pelan, 3) cek apakah tekanan minyak pelumas mencukupi pada putaran minimum.</p>
+  <h4>Contoh &amp; latihan</h4><p>Contoh: sebuah pompa minyak pelumas mekanis yang digerakkan langsung poros utama kehilangan tekanan di bawah 60% putaran sehingga memicu kerusakan bantalan jurnal ketika VFD diturunkan terlalu rendah. Latihan: sebutkan mengapa beban sentrifugal (torsi kuadratik) lebih ramah terhadap suhu motor di putaran rendah dibanding beban torsi konstan.</p>
+  <h4>Batas Cakupan</h4><p>Tidak membahas perhitungan kelas isolasi lilitan motor listrik (Bidang 04).</p>
+  <h4>Keterkaitan</h4><p>Mengingatkan batas keselamatan mekanis selama operasi hemat energi.</p>
+  <h4>Kesalahan umum</h4><p>Menjalankan motor standar di 30% kecepatan selama berjam-jam tanpa memeriksa kenaikan temperatur lilitan.</p>
   </details>
-
   <details>
-  <summary><h3>D. Penerapan analisis titik operasi dan BEP pompa ada di Buku 78 (Konversi pada kasus nyata</h3></summary>
-
+  <summary><h3>D. Ketidakcocokan Kurva Sistem Setelah Perubahan Beban Pabrik</h3></summary>
+  <p><strong>Catatan:</strong> Fokus subbab ini adalah menganalisis kegagalan penghematan energi akibat perbedaan signifikan antara profil operasi proyeksi dengan realitas produksi.</p>
   <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan analisis titik operasi dan BEP pompa ada di Buku 78 (Konversi secara tepat dalam rangkaian pertanyaan terbuka seputar analisis titik operasi dan BEP pompa ada di Buku 78 (Konversi. Keberhasilan subbab ini tampak ketika pembaca mengerjakan ulang pokok analisis titik operasi tanpa membuka contoh dan mampu menyebutkan syarat yang membuat pengerjaannya sah.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok penerapan analisis titik operasi dalam pertanyaan terbuka seputar analisis titik operasi dan BEP pompa ada di Buku 78 (Konversi</li>
-    <li>Pokok BEP pompa ada di Buku 78 (Konversi pada kasus nyata pada subbab ini</li>
-    <li>Kerangka: kurva kinerja pompa: head, efisiensi, daya terhadap debit; kerangka kerja terkait: NPSHa harus melebihi NPSHr agar tidak kavitasi</li>
-    <li>Fokus bahasan: kesalahan tafsir yang paling sering muncul pada pokok ini</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Pengertian pokok yang dikunci di subbab ini ialah analisis titik operasi dan BEP pompa ada di Buku 78 (Konversi, dibaca persis dalam pakem kelompok Turbin, Pompa, dan Kompresor: titik kerja pompa adalah perpotongan kurva pompa dan sistem. Istilah penyusunnya — analisis titik operasi; BEP pompa ada di Buku 78 (Konversi — didefinisikan satu per satu sebelum dipakai, dan istilah yang mirip tetapi berlainan makna ditegaskan batasnya terhadap pokok tetangga di dalam pertanyaan terbuka seputar analisis titik operasi dan BEP pompa ada di Buku 78 (Konversi. Notasi serta singkatan ditulis lengkap saat pertama kali muncul (nama besaran, simbol, dan satuannya bila ada), kemudian dipakai secara konsisten sampai akhir bab; lambang yang sama tidak dibiarkan bergeser arti antar subbab.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Rumus tumpuan subbab ini adalah pakem kelompok berikut: kurva kinerja pompa: head, efisiensi, daya terhadap debit. Hubungan itu dipakai hanya setelah syarat pada data terpenuhi, bukan dihafal lepas dari konteks analisis titik operasi dan BEP pompa ada di Buku 78 (Konversi.</p>
-  <ul>
-    <li>Catat besaran yang diketahui dan yang ditanyakan pada analisis titik operasi dan BEP pompa ada di Buku 78 (Konversi, lengkap dengan satuan dan tandanya.</li>
-    <li>Tentukan kaidah dari pakem di atas yang syaratnya cocok dengan data; bila syaratnya tidak terpenuhi, kembali ke definisi pada label sebelumnya.</li>
-    <li>Ganti nilai ke dalam rumus selangkah demi selangkah — satu baris untuk satu operasi — supaya titik kekeliruan mudah dilacak.</li>
-    <li>Periksa hasil dengan taksiran kasar dan dengan memasukkannya kembali ke hubungan awal; hasil baru diterima bila kedua pemeriksaan itu lolos.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Contoh yang dikerjakan sampai tuntas memakai sebuah soal terstruktur tentang pertanyaan terbuka seputar analisis titik operasi dan BEP pompa ada di Buku 78 (Konversi yang memuat analisis titik operasi: diketahui dan ditanyakan ditulis lebih dulu, pakem kecepatan spesifik memilih jenis mesin untuk duty tertentu diterapkan pada analisis titik operasi dan BEP pompa ada di Buku 78 (Konversi baris demi baris disertai alasan tiap langkah, dan hasil akhirnya ditafsirkan kembali ke bunyi soal — tidak berhenti pada angka.</p>
-  <ul>
-    <li>Soal tiruan: kerjakan kembali contoh dengan data pada analisis titik operasi diganti; selesaikan sebelum membuka pembahasan.</li>
-    <li>Soal ubahan: tukar besaran yang ditanyakan pada analisis titik operasi dan BEP pompa ada di Buku 78 (Konversi, lalu tunjukkan langkah mana yang berubah karenanya.</li>
-    <li>Soal penalaran: periksa pengerjaan teman yang disediakan di subbab ini, temukan baris pertamanya yang keliru, dan perbaiki dengan alasan tertulis.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Ruang lingkup subbab ini ialah pokok judulnya di dalam pertanyaan terbuka seputar analisis titik operasi dan BEP pompa ada di Buku 78 (Konversi. Ruang subbab sebelumnya ("Bukti, data, dan contoh pendukung analisis titik operasi dan BEP pompa ada di Buku 78 (Konversi") dan subbab berikutnya ("Batas keabsahan dan kegagalan model analisis titik operasi dan BEP pompa ada di Buku 78 (Konversi") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Bukti, data, dan contoh pendukung analisis titik operasi dan BEP pompa ada di Buku 78 (Konversi" sebagai bekal masuk; tanpa bekal itu, analisis titik operasi dan BEP pompa ada di Buku 78 (Konversi kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Batas keabsahan dan kegagalan model analisis titik operasi dan BEP pompa ada di Buku 78 (Konversi", yang memakai pokok ini sebagai langkah awal pengerjaannya. Pada peta cabang Konversi Energi dan Termofluida, pokok ini bertumpu pada pakem persamaan Euler turbomachine dari segitiga kecepatan dan menjadi prasyarat membaca pakem lain dalam bab yang sama.</p>
-
-  <h4>Kesalahan umum</h4>
-  <p>Kekeliruan yang paling sering muncul pada analisis titik operasi dan BEP pompa ada di Buku 78 (Konversi ialah melompat ke hitungan sebelum memeriksa syarat kaidah yang dipakai (kurva kinerja pompa: head, efisiensi, daya terhadap debit); hasilnya tampak rapi padahal tidak berlaku. Subbab ini menandai titik periksa syarat itu secara eksplisit dan menampilkan satu pengerjaan keliru yang lalu diperbaiki baris demi baris.</p>
-
+  <h4>Tujuan</h4><p>Menganalisis kegagalan penghematan energi akibat perbedaan signifikan antara profil operasi proyeksi dengan realitas produksi.</p>
+  <h4>Poin bahasan</h4><p>Dampak perubahan jadwal operasi (misal dari 3 shift menjadi 2 shift atau perubahan viskositas bahan baku) terhadap masa balik modal.</p>
+  <h4>Definisi &amp; notasi</h4><p>Analisis sensitivitas SPP terhadap jam operasi tahunan (H_yr) dan tarif energi; rujukan Gülich (2020).</p>
+  <h4>Rumus &amp; prosedur</h4><p>Langkah 1) hitung ulang payback period pada skenario pesimis (jam operasi −25%), 2) pastikan proyek tetap layak tanpa mengandalkan asumsi beban puncak sepanjang tahun, 3) tinjau ulang parameter VFD jika profil beban berubah permanen.</p>
+  <h4>Contoh &amp; latihan</h4><p>Contoh: proyek retrofit pompa senilai 50.000 dolar AS yang menjanjikan balik modal 2 tahun pada 7.000 jam operasi per tahun membengkak menjadi hampir 5 tahun ketika pabrik turun produksi menjadi 3.000 jam per tahun. Latihan: susun dua skenario uji sensitivitas paling penting sebelum mengajukan anggaran retrofit ke manajemen.</p>
+  <h4>Batas Cakupan</h4><p>Tidak membahas teknik peramalan penjualan bisnis makro.</p>
+  <h4>Keterkaitan</h4><p>Memperkuat disiplin validasi asumsi ekonomi dari Bab 4 dan Bab 7.</p>
+  <h4>Kesalahan umum</h4><p>Menghitung kelayakan investasi memakai data satu bulan produksi tertinggi sepanjang tahun lalu.</p>
   </details>
-
   <details>
-  <summary><h3>E. Batas keabsahan dan kegagalan model analisis titik operasi dan BEP pompa ada di Buku 78 (Konversi</h3></summary>
-
+  <summary><h3>E. Kesalahan Modifikasi Suku Cadang Lokal Tanpa Uji Ulang</h3></summary>
+  <p><strong>Catatan:</strong> Fokus subbab ini adalah menilai risiko pemotongan impeller, pelapisan ulang, atau penggantian bahan seal oleh bengkel lokal tanpa kendali mutu.</p>
   <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan analisis titik operasi dan BEP pompa ada di Buku 78 (Konversi secara tepat dalam rangkaian pertanyaan terbuka seputar analisis titik operasi dan BEP pompa ada di Buku 78 (Konversi. Keberhasilan subbab ini tampak ketika pembaca mengerjakan ulang pokok analisis titik operasi tanpa membuka contoh dan mampu menyebutkan syarat yang membuat pengerjaannya sah.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok batas keabsahan dalam pertanyaan terbuka seputar analisis titik operasi dan BEP pompa ada di Buku 78 (Konversi</li>
-    <li>Pokok kegagalan model analisis titik operasi pada subbab ini</li>
-    <li>Pokok BEP pompa ada di Buku 78 (Konversi pada subbab ini</li>
-    <li>Kerangka: kurva kinerja pompa: head, efisiensi, daya terhadap debit; kerangka kerja terkait: hukum afinitas: Q sebanding N, H sebanding N kuadrat, P sebanding N pangkat tiga</li>
-    <li>Fokus bahasan: besaran penentu hasil pada pokok ini</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Subbab ini membuka dengan menegaskan arti analisis titik operasi dan BEP pompa ada di Buku 78 (Konversi sebagaimana dirumuskan pakem kelompok Turbin, Pompa, dan Kompresor: titik kerja pompa adalah perpotongan kurva pompa dan sistem. Pembaca dikenalkan pada kosakata pokoknya — analisis titik operasi; BEP pompa ada di Buku 78 (Konversi — beserta notasi penulisannya sebelum masuk ke pengerjaan. Bila satu lambang muncul dalam dua konteks di pertanyaan terbuka seputar analisis titik operasi dan BEP pompa ada di Buku 78 (Konversi, perbedaannya ditandai secara eksplisit agar tidak terbawa keliru ke subbab berikutnya.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Kaidah hitung yang mengatur analisis titik operasi dan BEP pompa ada di Buku 78 (Konversi diringkas oleh pakem kelompok berikut: kurva kinerja pompa: head, efisiensi, daya terhadap debit. Subbab ini menurunkan kaidah itu dari definisi, lalu memakainya dalam prosedur baku berikut.</p>
-  <ul>
-    <li>Berangkat dari definisi analisis titik operasi dan BEP pompa ada di Buku 78 (Konversi pada label sebelumnya, tuliskan hubungan yang menghubungkan besaran diketahui dengan yang ditanyakan.</li>
-    <li>Susun data ke bentuk yang diminta kaidah (samakan satuan, rapikan tanda, kelompokkan suku sejenis bila ada).</li>
-    <li>Jalankan prosedur baris demi baris; di setiap pergantian baris, sebutkan kaidah yang dipakai agar pengerjaan dapat diaudit.</li>
-    <li>Nilai hasil dengan dua cara: taksiran kewajaran dan pengerjaan balik dari jawaban menuju data awal.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Contoh terpandu pada subbab ini menuntaskan satu kasus analisis titik operasi dari awal sampai akhir: rumusan soal, penerapan pakem persamaan Euler turbomachine dari segitiga kecepatan pada analisis titik operasi dan BEP pompa ada di Buku 78 (Konversi, sampai penafsiran hasil — setiap baris hitungan diberi keterangan kaidah yang sedang dipakai.</p>
-  <ul>
-    <li>Kerjakan soal dengan pola contoh tetapi data analisis titik operasi yang baru; kunci hanya memuat hasil akhir, jadi langkah harus ditulis lengkap.</li>
-    <li>Buat satu soal setara tentang analisis titik operasi dan BEP pompa ada di Buku 78 (Konversi dari konteks bab ini, tukarkan dengan pembaca lain, dan nilai pengerjaannya memakai daftar periksa subbab ini.</li>
-    <li>Tutup subbab dengan satu soal campuran yang memadukan subbab ini dengan subbab sebelumnya dalam bab yang sama.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Di sini pertanyaan terbuka seputar analisis titik operasi dan BEP pompa ada di Buku 78 (Konversi dibatasi pada pokok judul subbab ini saja. Ruang subbab sebelumnya ("Penerapan analisis titik operasi dan BEP pompa ada di Buku 78 (Konversi pada kasus nyata") dan subbab berikutnya ("Teknik pengukuran yang terkait dengan analisis titik operasi dan BEP pompa ada di Buku 78 (Konversi") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Penerapan analisis titik operasi dan BEP pompa ada di Buku 78 (Konversi pada kasus nyata" sebagai bekal masuk; tanpa bekal itu, analisis titik operasi dan BEP pompa ada di Buku 78 (Konversi kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Teknik pengukuran yang terkait dengan analisis titik operasi dan BEP pompa ada di Buku 78 (Konversi", yang memakai pokok ini sebagai langkah awal pengerjaannya. Kedudukan subbab ini pada cabang Konversi Energi dan Termofluida ditopang oleh pakem kecepatan spesifik memilih jenis mesin untuk duty tertentu; dari simpul itulah jalur belajar diteruskan ke pokok lain yang memakai hasil analisis titik operasi dan BEP pompa ada di Buku 78 (Konversi sebagai bahan mentahnya.</p>
-
-  <h4>Kesalahan umum</h4>
-  <p>Notasi pada analisis titik operasi dan BEP pompa ada di Buku 78 (Konversi rawan disalahbaca ketika lambang yang sama dipakai untuk dua makna berbeda saat konteksnya bergeser di dalam pertanyaan terbuka seputar analisis titik operasi dan BEP pompa ada di Buku 78 (Konversi. Subbab ini menegaskan kembali arti tiap lambang saat pertama muncul, menekankan pakem kurva kinerja pompa: head, efisiensi, daya terhadap debit, dan menutup dengan daftar kekeliruan tulis yang wajib dihindari pembaca.</p>
-
+  <h4>Tujuan</h4><p>Menilai risiko pemotongan impeller, pelapisan ulang, atau penggantian bahan seal oleh bengkel lokal tanpa kendali mutu.</p>
+  <h4>Poin bahasan</h4><p>Pentingnya balancing dinamis pasca-trimming, kehalusan ujung sudu (chamfering/filing), dan verifikasi kesebangunan jarak shroud.</p>
+  <h4>Definisi &amp; notasi</h4><p>Kelas balancing rotor (misal G2,5 untuk mesin putaran menengah-tinggi); rujukan Karassik et al. (2008).</p>
+  <h4>Rumus &amp; prosedur</h4><p>Langkah 1) pastikan gambar kerja trimming mencantumkan sudut potong dan kehalusan tepi keluar sudu, 2) wajibkan sertifikat dynamic balancing setelah pemotongan impeller, 3) periksa konsentrisitas cincin aus sebelum pemasangan ulang.</p>
+  <h4>Contoh &amp; latihan</h4><p>Contoh: pemotongan diameter impeller sebesar 10% di bengkel umum tanpa balancing ulang memicu getaran tinggi 2× kecepatan putar dan menghancurkan mechanical seal dalam dua minggu operasi. Latihan: sebutkan perbedaan hasil hidrolik antara pemotongan shroud lurus vs pemotongan serong (oblique trim) pada impeller tertentu.</p>
+  <h4>Batas Cakupan</h4><p>Tidak membahas teknik pemesinan bubut atau CNC.</p>
+  <h4>Keterkaitan</h4><p>Menjadi peringatan praktis bagi pembaca yang mengelola perbaikan pompa di lapangan (Bab 5).</p>
+  <h4>Kesalahan umum</h4><p>Memasang kembali impeller hasil potongan langsung ke poros tanpa melalui mesin penyeimbang dinamis.</p>
   </details>
-
-  <details>
-  <summary><h3>F. Teknik pengukuran yang terkait dengan analisis titik operasi dan BEP pompa ada di Buku 78 (Konversi</h3></summary>
-
-  <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan analisis titik operasi dan BEP pompa ada di Buku 78 (Konversi secara tepat dalam rangkaian pertanyaan terbuka seputar analisis titik operasi dan BEP pompa ada di Buku 78 (Konversi. Pembaca dinyatakan tuntas bila sanggup memeriksa kewajaran hasil analisis titik operasi dan menunjukkan letak kekeliruan pada pengerjaan yang sengaja dibuat menyimpang.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok teknik pengukuran yang terkait dengan analisis titik operasi dalam pertanyaan terbuka seputar analisis titik operasi dan BEP pompa ada di Buku 78 (Konversi</li>
-    <li>Pokok BEP pompa ada di Buku 78 (Konversi pada subbab ini</li>
-    <li>Kerangka: kurva kinerja pompa: head, efisiensi, daya terhadap debit; dimensi hitung terkait: NPSHa harus melebihi NPSHr agar tidak kavitasi</li>
-    <li>Fokus bahasan: besaran penentu hasil pada pokok ini</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Subbab ini membuka dengan menegaskan arti analisis titik operasi dan BEP pompa ada di Buku 78 (Konversi sebagaimana dirumuskan pakem kelompok Turbin, Pompa, dan Kompresor: titik kerja pompa adalah perpotongan kurva pompa dan sistem. Istilah penyusunnya — analisis titik operasi; BEP pompa ada di Buku 78 (Konversi — didefinisikan satu per satu sebelum dipakai, dan istilah yang mirip tetapi berlainan makna ditegaskan batasnya terhadap pokok tetangga di dalam pertanyaan terbuka seputar analisis titik operasi dan BEP pompa ada di Buku 78 (Konversi. Notasi serta singkatan ditulis lengkap saat pertama kali muncul (nama besaran, simbol, dan satuannya bila ada), kemudian dipakai secara konsisten sampai akhir bab; lambang yang sama tidak dibiarkan bergeser arti antar subbab.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Kaidah hitung yang mengatur analisis titik operasi dan BEP pompa ada di Buku 78 (Konversi diringkas oleh pakem kelompok berikut: kurva kinerja pompa: head, efisiensi, daya terhadap debit. Subbab ini menurunkan kaidah itu dari definisi, lalu memakainya dalam prosedur baku berikut.</p>
-  <ul>
-    <li>Berangkat dari definisi analisis titik operasi dan BEP pompa ada di Buku 78 (Konversi pada label sebelumnya, tuliskan hubungan yang menghubungkan besaran diketahui dengan yang ditanyakan.</li>
-    <li>Susun data ke bentuk yang diminta kaidah (samakan satuan, rapikan tanda, kelompokkan suku sejenis bila ada).</li>
-    <li>Jalankan prosedur baris demi baris; di setiap pergantian baris, sebutkan kaidah yang dipakai agar pengerjaan dapat diaudit.</li>
-    <li>Nilai hasil dengan dua cara: taksiran kewajaran dan pengerjaan balik dari jawaban menuju data awal.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Contoh terpandu pada subbab ini menuntaskan satu kasus analisis titik operasi dari awal sampai akhir: rumusan soal, penerapan pakem persamaan Euler turbomachine dari segitiga kecepatan pada analisis titik operasi dan BEP pompa ada di Buku 78 (Konversi, sampai penafsiran hasil — setiap baris hitungan diberi keterangan kaidah yang sedang dipakai.</p>
-  <ul>
-    <li>Kerjakan soal dengan pola contoh tetapi data analisis titik operasi yang baru; kunci hanya memuat hasil akhir, jadi langkah harus ditulis lengkap.</li>
-    <li>Buat satu soal setara tentang analisis titik operasi dan BEP pompa ada di Buku 78 (Konversi dari konteks bab ini, tukarkan dengan pembaca lain, dan nilai pengerjaannya memakai daftar periksa subbab ini.</li>
-    <li>Tutup subbab dengan satu soal campuran yang memadukan subbab ini dengan subbab sebelumnya dalam bab yang sama.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Di sini pertanyaan terbuka seputar analisis titik operasi dan BEP pompa ada di Buku 78 (Konversi dibatasi pada pokok judul subbab ini saja. Ruang subbab sebelumnya ("Batas keabsahan dan kegagalan model analisis titik operasi dan BEP pompa ada di Buku 78 (Konversi") dan subbab berikutnya ("Sintesis sementara mengenai analisis titik operasi dan BEP pompa ada di Buku 78 (Konversi") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Batas keabsahan dan kegagalan model analisis titik operasi dan BEP pompa ada di Buku 78 (Konversi" sebagai bekal masuk; tanpa bekal itu, analisis titik operasi dan BEP pompa ada di Buku 78 (Konversi kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Sintesis sementara mengenai analisis titik operasi dan BEP pompa ada di Buku 78 (Konversi", yang memakai pokok ini sebagai langkah awal pengerjaannya. Kedudukan subbab ini pada cabang Konversi Energi dan Termofluida ditopang oleh pakem hukum afinitas: Q sebanding N, H sebanding N kuadrat, P sebanding N pangkat tiga; dari simpul itulah jalur belajar diteruskan ke pokok lain yang memakai hasil analisis titik operasi dan BEP pompa ada di Buku 78 (Konversi sebagai bahan mentahnya.</p>
-
-  <h4>Kesalahan umum</h4>
-  <p>Notasi pada analisis titik operasi dan BEP pompa ada di Buku 78 (Konversi rawan disalahbaca ketika lambang yang sama dipakai untuk dua makna berbeda saat konteksnya bergeser di dalam pertanyaan terbuka seputar analisis titik operasi dan BEP pompa ada di Buku 78 (Konversi. Subbab ini menegaskan kembali arti tiap lambang saat pertama muncul, menekankan pakem kurva kinerja pompa: head, efisiensi, daya terhadap debit, dan menutup dengan daftar kekeliruan tulis yang wajib dihindari pembaca.</p>
-
-  </details>
-
-  <details>
-  <summary><h3>G. Sintesis sementara mengenai analisis titik operasi dan BEP pompa ada di Buku 78 (Konversi</h3></summary>
-
-  <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan analisis titik operasi dan BEP pompa ada di Buku 78 (Konversi secara tepat dalam rangkaian pertanyaan terbuka seputar analisis titik operasi dan BEP pompa ada di Buku 78 (Konversi. Tujuan ini terukur dari langkah tertulis yang lengkap pada soal setara mengenai analisis titik operasi — bukan dari jawaban akhir yang ditebak tanpa alasan.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok sintesis sementara mengenai analisis titik operasi dalam pertanyaan terbuka seputar analisis titik operasi dan BEP pompa ada di Buku 78 (Konversi</li>
-    <li>Pokok BEP pompa ada di Buku 78 (Konversi pada subbab ini</li>
-    <li>Kerangka: persamaan Euler turbomachine dari segitiga kecepatan; dimensi hitung terkait: surge pada kompresor: aliran balik berkala yang merusak</li>
-    <li>Fokus bahasan: butir yang diteruskan dari pokok ini ke subbab berikutnya</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Definisi kerja yang dipakai sejak subbab ini: analisis titik operasi dan BEP pompa ada di Buku 78 (Konversi dipahami mengikuti pakem kelompok Turbin, Pompa, dan Kompresor — titik kerja pompa adalah perpotongan kurva pompa dan sistem. Pembaca dikenalkan pada kosakata pokoknya — analisis titik operasi; BEP pompa ada di Buku 78 (Konversi — beserta notasi penulisannya sebelum masuk ke pengerjaan. Bila satu lambang muncul dalam dua konteks di pertanyaan terbuka seputar analisis titik operasi dan BEP pompa ada di Buku 78 (Konversi, perbedaannya ditandai secara eksplisit agar tidak terbawa keliru ke subbab berikutnya.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Prosedur pada analisis titik operasi dan BEP pompa ada di Buku 78 (Konversi bertumpu pada pakem kelompok ini: kurva kinerja pompa: head, efisiensi, daya terhadap debit. Setiap pemakaiannya ditulis sebagai urutan langkah yang dapat diperiksa ulang oleh pembaca lain.</p>
-  <ul>
-    <li>Tulis ulang soal analisis titik operasi dan BEP pompa ada di Buku 78 (Konversi dengan kalimat sendiri: apa datanya, apa yang dicari.</li>
-    <li>Periksa syarat berlakunya pakem pada data tersebut dan tuliskan alasan pemilihan kaidahnya di tepi pengerjaan.</li>
-    <li>Kerjakan substitusi tahap demi tahap tanpa melompat baris, jaga konsistensi satuan dan tanda pada setiap baris.</li>
-    <li>Tutup dengan uji balik: cocokkan hasil terhadap taksiran awal dan terhadap bunyi pertanyaan semula.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Satu contoh penuh membuka subbab ini: dari situasi pertanyaan terbuka seputar analisis titik operasi dan BEP pompa ada di Buku 78 (Konversi diambil kasus yang memuat analisis titik operasi, lalu analisis titik operasi dan BEP pompa ada di Buku 78 (Konversi dikerjakan mengikuti pakem NPSHa harus melebihi NPSHr agar tidak kavitasi sampai diperoleh hasil yang ditafsirkan maknanya dalam situasi tersebut.</p>
-  <ul>
-    <li>Latihan meniru: selesaikan kasus sejajar dengan mengganti data analisis titik operasi dari contoh, tanpa mengubah urutan langkahnya.</li>
-    <li>Latihan mengubah: susun ulang kasusnya sehingga analisis titik operasi dan BEP pompa ada di Buku 78 (Konversi harus dimulai dari besaran yang berbeda, dan jelaskan penyesuaian langkahnya.</li>
-    <li>Latihan menilai: bandingkan dua pengerjaan yang sama-sama sampai ke jawaban; tentukan mana yang alasannya sah dan tulis dasar penilaiannya.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Di sini pertanyaan terbuka seputar analisis titik operasi dan BEP pompa ada di Buku 78 (Konversi dibatasi pada pokok judul subbab ini saja. Ruang subbab sebelumnya ("Teknik pengukuran yang terkait dengan analisis titik operasi dan BEP pompa ada di Buku 78 (Konversi") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Teknik pengukuran yang terkait dengan analisis titik operasi dan BEP pompa ada di Buku 78 (Konversi" sebagai bekal masuk; tanpa bekal itu, analisis titik operasi dan BEP pompa ada di Buku 78 (Konversi kehilangan titik berangkatnya. Sebagai subbab penutup bab, pokok ini merangkum bekal pertanyaan terbuka seputar analisis titik operasi dan BEP pompa ada di Buku 78 (Konversi untuk dipakai pada bab berikutnya, "Salah tafsir yang lazim tentang commissioning dan performance test (acceptance test)". Dalam susunan cabang Konversi Energi dan Termofluida, subbab ini menempati simpul yang menghubungkan pertanyaan terbuka seputar analisis titik operasi dan BEP pompa ada di Buku 78 (Konversi dengan pakem persamaan Euler turbomachine dari segitiga kecepatan; menguasainya membuat pakem-pakem tetangga dalam bab ini terbaca sebagai satu kesatuan.</p>
-
-  <h4>Kesalahan umum</h4>
-  <p>Pada analisis titik operasi dan BEP pompa ada di Buku 78 (Konversi, kekeliruan khas pembaca adalah tertukar antara analisis titik operasi dan BEP pompa ada di Buku 78 (Konversi, serta lalai menuliskan satuan atau tanda pada hasil antara. Karena itu subbab ini meletakkan dua pengerjaan berdampingan — yang keliru dan yang benar — dan meminta pembaca menemukan baris pertama yang menyimpang sebelum membaca perbaikannya.</p>
-
-  </details>
-
 </details>
 
 <details>
-<summary><h2>Bab 15: Salah tafsir yang lazim tentang commissioning dan performance test (acceptance test)</h2></summary>
-
-<p><em>Konteks bab:</em> Bab ini merupakan satu rangkaian bahasan dalam buku "Memilih dan Mengganti: Studi Kasus Seleksi dan Retrofit" (Bidang Teknik Mesin, cabang Konversi Energi dan Termofluida, kelompok Turbin, Pompa, dan Kompresor). Isi bab bergerak melalui pengertian commissioning dan performance test (acceptance test) dan kedudukannya dalam bab ini; Besaran penentu dan hubungan dasar commissioning dan performance test (acceptance test); Bukti, data, dan contoh pendukung commissioning dan performance test (acceptance test); Salah tafsir yang lazim mengenai commissioning dan performance test (acceptance test). Uraian lengkapnya mengikuti Batas Cakupan buku yang tertulis pada awal berkas, dengan salah tafsir yang lazim tentang commissioning dan performance test (acceptance test) sebagai benang merah bahasannya.</p>
-
+<summary><h2>Bab 15: Audit Energi Ringkas dan Identifikasi Peluang Retrofit Cepat</h2></summary>
+<p><strong>Catatan:</strong> Bab ini membantu tim rekayasa melakukan pemetaan awal (walk-through audit) di seluruh area pabrik untuk menyaring daftar pompa dan kompresor paling boros sebelum studi rinci.</p>
   <details>
-  <summary><h3>A. Pengertian commissioning dan performance test (acceptance test) dan kedudukannya dalam bab ini</h3></summary>
-
+  <summary><h3>A. Pemilihan Daftar Mesin Prioritas Berdasarkan Konsumsi Daya (Pareto)</h3></summary>
+  <p><strong>Catatan:</strong> Fokus subbab ini adalah memusatkan waktu audit pada 20% mesin berdaya terbesar yang umumnya menyumbang sekitar 80% tagihan listrik.</p>
   <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan commissioning dan performance test (acceptance test) secara tepat dalam rangkaian salah tafsir yang lazim tentang commissioning dan performance test (acceptance test). Pada akhir subbab, pembaca sanggup membedakan commissioning dari performance test (acceptance test) dan memilih pendekatan yang tepat untuk masing-masing di dalam salah tafsir yang lazim tentang commissioning dan performance test (acceptance test).</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok pengertian commissioning dalam salah tafsir yang lazim tentang commissioning dan performance test (acceptance test)</li>
-    <li>Pokok performance test (acceptance test) pada subbab ini</li>
-    <li>Pokok kedudukannya dalam bab ini pada subbab ini</li>
-    <li>Kerangka: titik kerja pompa adalah perpotongan kurva pompa dan sistem; kerangka kerja terkait: kecepatan spesifik memilih jenis mesin untuk duty tertentu</li>
-    <li>Fokus bahasan: bagian pembentuknya beserta hubungan antarunsur</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Subbab ini membuka dengan menegaskan arti commissioning dan performance test (acceptance test) sebagaimana dirumuskan pakem kelompok Turbin, Pompa, dan Kompresor: titik kerja pompa adalah perpotongan kurva pompa dan sistem. Unsur istilah yang menyusunnya (commissioning; performance test (acceptance test)) diurai lebih dulu, sebab kekeliruan pada salah tafsir yang lazim tentang commissioning dan performance test (acceptance test) umumnya berawal dari istilah yang tertukar. Setiap lambang diperkenalkan bersama nama besaran dan satuannya, lalu dipertahankan maknanya sampai bab berakhir.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Kaidah hitung yang mengatur commissioning dan performance test (acceptance test) diringkas oleh pakem kelompok berikut: kecepatan spesifik memilih jenis mesin untuk duty tertentu. Subbab ini menurunkan kaidah itu dari definisi, lalu memakainya dalam prosedur baku berikut.</p>
-  <ul>
-    <li>Berangkat dari definisi commissioning dan performance test (acceptance test) pada label sebelumnya, tuliskan hubungan yang menghubungkan besaran diketahui dengan yang ditanyakan.</li>
-    <li>Susun data ke bentuk yang diminta kaidah (samakan satuan, rapikan tanda, kelompokkan suku sejenis bila ada).</li>
-    <li>Jalankan prosedur baris demi baris; di setiap pergantian baris, sebutkan kaidah yang dipakai agar pengerjaan dapat diaudit.</li>
-    <li>Nilai hasil dengan dua cara: taksiran kewajaran dan pengerjaan balik dari jawaban menuju data awal.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Contoh terpandu pada subbab ini menuntaskan satu kasus commissioning dari awal sampai akhir: rumusan soal, penerapan pakem kurva kinerja pompa: head, efisiensi, daya terhadap debit pada commissioning dan performance test (acceptance test), sampai penafsiran hasil — setiap baris hitungan diberi keterangan kaidah yang sedang dipakai.</p>
-  <ul>
-    <li>Kerjakan soal dengan pola contoh tetapi data commissioning yang baru; kunci hanya memuat hasil akhir, jadi langkah harus ditulis lengkap.</li>
-    <li>Buat satu soal setara tentang commissioning dan performance test (acceptance test) dari konteks bab ini, tukarkan dengan pembaca lain, dan nilai pengerjaannya memakai daftar periksa subbab ini.</li>
-    <li>Tutup subbab dengan satu soal campuran yang memadukan subbab ini dengan subbab sebelumnya dalam bab yang sama.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Subbab ini hanya membahas pokok pada judulnya dalam salah tafsir yang lazim tentang commissioning dan performance test (acceptance test). Ruang subbab berikutnya ("Besaran penentu dan hubungan dasar commissioning dan performance test (acceptance test)") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Sebagai subbab pembuka, commissioning dan performance test (acceptance test) meletakkan bekal bagi seluruh rangkaian salah tafsir yang lazim tentang commissioning dan performance test (acceptance test). Ke depan, hasilnya diteruskan ke "Besaran penentu dan hubungan dasar commissioning dan performance test (acceptance test)", yang memakai pokok ini sebagai langkah awal pengerjaannya. Kedudukan subbab ini pada cabang Konversi Energi dan Termofluida ditopang oleh pakem NPSHa harus melebihi NPSHr agar tidak kavitasi; dari simpul itulah jalur belajar diteruskan ke pokok lain yang memakai hasil commissioning dan performance test (acceptance test) sebagai bahan mentahnya.</p>
-
+  <h4>Tujuan</h4><p>Memusatkan waktu audit pada 20% mesin berdaya terbesar yang umumnya menyumbang sekitar 80% tagihan listrik.</p>
+  <h4>Poin bahasan</h4><p>Pengelompokan pompa, kompresor, dan kipas berdasarkan peringkat daya motor, jam kerja tahunan, dan tanda kehilangan energi.</p>
+  <h4>Definisi &amp; notasi</h4><p>Konsumsi ≈ P_terukur × Jam/tahun; prioritas Pareto 80/20; rujukan Karassik et al. (2008).</p>
+  <h4>Rumus &amp; prosedur</h4><p>Langkah 1) tarik daftar seluruh motor di atas 30 kW dari inventaris pabrik, 2) urutkan berdasarkan perkiraan jam kerja tahunan kali arus operasi, 3) pilih 5–10 mesin teratas untuk pemeriksaan lapangan mendetail.</p>
+  <h4>Contoh &amp; latihan</h4><p>Contoh: di satu fasilitas pabrik kimia berisi 120 pompa, 12 pompa air pendingin dan air umpan yang berjalan 8.000 jam per tahun menyumbang lebih dari 72% total listrik pemompaan pabrik. Latihan: mengapa pompa kecil berdaya 2 kW yang berjalan sebentar jarang menjadi prioritas studi retrofit energi?</p>
+  <h4>Batas Cakupan</h4><p>Tidak membahas metodologi audit energi gedung ISO 50002 secara menyeluruh.</p>
+  <h4>Keterkaitan</h4><p>Menjadi pintu masuk praktis sebelum menerapkan alat perhitungan LCC Bab 4.</p>
+  <h4>Kesalahan umum</h4><p>Membuang waktu memeriksa puluhan pompa cadangan (standby) sementara pompa utama berdaya besar dibiarkan tercekik katup.</p>
   </details>
-
   <details>
-  <summary><h3>B. Besaran penentu dan hubungan dasar commissioning dan performance test (acceptance test)</h3></summary>
-
+  <summary><h3>B. Indikator Lapangan Cepat Pemborosan Daya Pompa dan Kompresor</h3></summary>
+  <p><strong>Catatan:</strong> Fokus subbab ini adalah mengenali gejala visual, akustik, dan pembacaan alat ukur sederhana yang menandakan mesin tidak efisien.</p>
   <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan commissioning dan performance test (acceptance test) secara tepat dalam rangkaian salah tafsir yang lazim tentang commissioning dan performance test (acceptance test). Keberhasilan subbab ini tampak ketika pembaca mengerjakan ulang pokok commissioning tanpa membuka contoh dan mampu menyebutkan syarat yang membuat pengerjaannya sah.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok besaran penentu dalam salah tafsir yang lazim tentang commissioning dan performance test (acceptance test)</li>
-    <li>Pokok hubungan dasar commissioning pada subbab ini</li>
-    <li>Pokok performance test (acceptance test) pada subbab ini</li>
-    <li>Kerangka: hukum afinitas: Q sebanding N, H sebanding N kuadrat, P sebanding N pangkat tiga; kerangka kerja terkait: titik kerja pompa adalah perpotongan kurva pompa dan sistem</li>
-    <li>Fokus bahasan: kesalahan tafsir yang paling sering muncul pada pokok ini</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Pengertian pokok yang dikunci di subbab ini ialah commissioning dan performance test (acceptance test), dibaca persis dalam pakem kelompok Turbin, Pompa, dan Kompresor: hukum afinitas: Q sebanding N, H sebanding N kuadrat, P sebanding N pangkat tiga. Pembaca dikenalkan pada kosakata pokoknya — commissioning; performance test (acceptance test) — beserta notasi penulisannya sebelum masuk ke pengerjaan. Bila satu lambang muncul dalam dua konteks di salah tafsir yang lazim tentang commissioning dan performance test (acceptance test), perbedaannya ditandai secara eksplisit agar tidak terbawa keliru ke subbab berikutnya.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Rumus tumpuan subbab ini adalah pakem kelompok berikut: NPSHa harus melebihi NPSHr agar tidak kavitasi. Hubungan itu dipakai hanya setelah syarat pada data terpenuhi, bukan dihafal lepas dari konteks commissioning dan performance test (acceptance test).</p>
-  <ul>
-    <li>Catat besaran yang diketahui dan yang ditanyakan pada commissioning dan performance test (acceptance test), lengkap dengan satuan dan tandanya.</li>
-    <li>Tentukan kaidah dari pakem di atas yang syaratnya cocok dengan data; bila syaratnya tidak terpenuhi, kembali ke definisi pada label sebelumnya.</li>
-    <li>Ganti nilai ke dalam rumus selangkah demi selangkah — satu baris untuk satu operasi — supaya titik kekeliruan mudah dilacak.</li>
-    <li>Periksa hasil dengan taksiran kasar dan dengan memasukkannya kembali ke hubungan awal; hasil baru diterima bila kedua pemeriksaan itu lolos.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Contoh yang dikerjakan sampai tuntas memakai sebuah soal terstruktur tentang salah tafsir yang lazim tentang commissioning dan performance test (acceptance test) yang memuat commissioning: diketahui dan ditanyakan ditulis lebih dulu, pakem titik kerja pompa adalah perpotongan kurva pompa dan sistem diterapkan pada commissioning dan performance test (acceptance test) baris demi baris disertai alasan tiap langkah, dan hasil akhirnya ditafsirkan kembali ke bunyi soal — tidak berhenti pada angka.</p>
-  <ul>
-    <li>Soal tiruan: kerjakan kembali contoh dengan data pada commissioning diganti; selesaikan sebelum membuka pembahasan.</li>
-    <li>Soal ubahan: tukar besaran yang ditanyakan pada commissioning dan performance test (acceptance test), lalu tunjukkan langkah mana yang berubah karenanya.</li>
-    <li>Soal penalaran: periksa pengerjaan teman yang disediakan di subbab ini, temukan baris pertamanya yang keliru, dan perbaiki dengan alasan tertulis.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Subbab ini hanya membahas pokok pada judulnya dalam salah tafsir yang lazim tentang commissioning dan performance test (acceptance test). Ruang subbab sebelumnya ("Pengertian commissioning dan performance test (acceptance test) dan kedudukannya dalam bab ini") dan subbab berikutnya ("Bukti, data, dan contoh pendukung commissioning dan performance test (acceptance test)") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Pengertian commissioning dan performance test (acceptance test) dan kedudukannya dalam bab ini" sebagai bekal masuk; tanpa bekal itu, commissioning dan performance test (acceptance test) kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Bukti, data, dan contoh pendukung commissioning dan performance test (acceptance test)", yang memakai pokok ini sebagai langkah awal pengerjaannya. Pada peta cabang Konversi Energi dan Termofluida, pokok ini bertumpu pada pakem kecepatan spesifik memilih jenis mesin untuk duty tertentu dan menjadi prasyarat membaca pakem lain dalam bab yang sama.</p>
-
-  <h4>Kesalahan umum</h4>
-  <p>Kekeliruan yang paling sering muncul pada commissioning dan performance test (acceptance test) ialah melompat ke hitungan sebelum memeriksa syarat kaidah yang dipakai (NPSHa harus melebihi NPSHr agar tidak kavitasi); hasilnya tampak rapi padahal tidak berlaku. Subbab ini menandai titik periksa syarat itu secara eksplisit dan menampilkan satu pengerjaan keliru yang lalu diperbaiki baris demi baris.</p>
-
+  <h4>Tujuan</h4><p>Mengenali gejala visual, akustik, dan pembacaan alat ukur sederhana yang menandakan mesin tidak efisien.</p>
+  <h4>Poin bahasan</h4><p>Deteksi penurunan tekanan besar melintasi katup kontrol (ΔP berlebih), katup bypass terbuka permanen, dan kebisingan kavitasi.</p>
+  <h4>Definisi &amp; notasi</h4><p>Bukaan katup kontrol tipikal kurang dari 50% atau ΔP katup lebih besar dari 25% head pompa; rujukan Gülich (2020).</p>
+  <h4>Rumus &amp; prosedur</h4><p>Langkah 1) catat persentase bukaan katup kontrol saat beban normal, 2) periksa apakah ada katup daur ulang (recirculation) yang terbuka sebagian terus-menerus, 3) dengarkan suara kerikil halus (kavitasi) dan raba getaran pipa.</p>
+  <h4>Contoh &amp; latihan</h4><p>Contoh: sebuah pompa sirkulasi berdaya 75 kW memiliki katup kontrol yang hanya terbuka 35% sepanjang hari dengan rugi beda tekan 3 bar; ini adalah kandidat utama untuk trimming impeller atau pemasangan VFD. Latihan: sebutkan tiga petunjuk cepat bahwa sebuah kompresor udara atau gas mengalami kebocoran atau daur ulang berlebih.</p>
+  <h4>Batas Cakupan</h4><p>Tidak membahas teknik inspeksi termografi inframerah tegangan tinggi (Bidang 04).</p>
+  <h4>Keterkaitan</h4><p>Menyediakan saringan lapangan menuju diagnostik baseline (Bab 1D).</p>
+  <h4>Kesalahan umum</h4><p>Hanya membaca layar SCADA ruang kontrol tanpa melakukan pengamatan langsung ke katup dan pipa di lapangan.</p>
   </details>
-
   <details>
-  <summary><h3>C. Bukti, data, dan contoh pendukung commissioning dan performance test (acceptance test)</h3></summary>
-
+  <summary><h3>C. Estimasi Cepat Potensi Penghematan Energi (Screening Level)</h3></summary>
+  <p><strong>Catatan:</strong> Fokus subbab ini adalah menghitung perkiraan kasar penghematan kW dan dolar AS per tahun untuk menentukan kelayakan studi teknik lebih lanjut.</p>
   <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan commissioning dan performance test (acceptance test) secara tepat dalam rangkaian salah tafsir yang lazim tentang commissioning dan performance test (acceptance test). Tujuan ini terukur dari langkah tertulis yang lengkap pada soal setara mengenai commissioning — bukan dari jawaban akhir yang ditebak tanpa alasan.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok bukti dalam salah tafsir yang lazim tentang commissioning dan performance test (acceptance test)</li>
-    <li>Pokok data pada subbab ini</li>
-    <li>Pokok dan contoh pendukung commissioning pada subbab ini</li>
-    <li>Kerangka: NPSHa harus melebihi NPSHr agar tidak kavitasi; kerangka kerja terkait: kurva kinerja pompa: head, efisiensi, daya terhadap debit</li>
-    <li>Fokus bahasan: batas penggunaannya di luar konteks bab ini</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Pengertian pokok yang dikunci di subbab ini ialah commissioning dan performance test (acceptance test), dibaca persis dalam pakem kelompok Turbin, Pompa, dan Kompresor: kecepatan spesifik memilih jenis mesin untuk duty tertentu. Pembaca dikenalkan pada kosakata pokoknya — commissioning; performance test (acceptance test) — beserta notasi penulisannya sebelum masuk ke pengerjaan. Bila satu lambang muncul dalam dua konteks di salah tafsir yang lazim tentang commissioning dan performance test (acceptance test), perbedaannya ditandai secara eksplisit agar tidak terbawa keliru ke subbab berikutnya.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Rumus tumpuan subbab ini adalah pakem kelompok berikut: NPSHa harus melebihi NPSHr agar tidak kavitasi. Hubungan itu dipakai hanya setelah syarat pada data terpenuhi, bukan dihafal lepas dari konteks commissioning dan performance test (acceptance test).</p>
-  <ul>
-    <li>Catat besaran yang diketahui dan yang ditanyakan pada commissioning dan performance test (acceptance test), lengkap dengan satuan dan tandanya.</li>
-    <li>Tentukan kaidah dari pakem di atas yang syaratnya cocok dengan data; bila syaratnya tidak terpenuhi, kembali ke definisi pada label sebelumnya.</li>
-    <li>Ganti nilai ke dalam rumus selangkah demi selangkah — satu baris untuk satu operasi — supaya titik kekeliruan mudah dilacak.</li>
-    <li>Periksa hasil dengan taksiran kasar dan dengan memasukkannya kembali ke hubungan awal; hasil baru diterima bila kedua pemeriksaan itu lolos.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Contoh yang dikerjakan sampai tuntas memakai sebuah soal terstruktur tentang salah tafsir yang lazim tentang commissioning dan performance test (acceptance test) yang memuat commissioning: diketahui dan ditanyakan ditulis lebih dulu, pakem kurva kinerja pompa: head, efisiensi, daya terhadap debit diterapkan pada commissioning dan performance test (acceptance test) baris demi baris disertai alasan tiap langkah, dan hasil akhirnya ditafsirkan kembali ke bunyi soal — tidak berhenti pada angka.</p>
-  <ul>
-    <li>Soal tiruan: kerjakan kembali contoh dengan data pada commissioning diganti; selesaikan sebelum membuka pembahasan.</li>
-    <li>Soal ubahan: tukar besaran yang ditanyakan pada commissioning dan performance test (acceptance test), lalu tunjukkan langkah mana yang berubah karenanya.</li>
-    <li>Soal penalaran: periksa pengerjaan teman yang disediakan di subbab ini, temukan baris pertamanya yang keliru, dan perbaiki dengan alasan tertulis.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Ruang lingkup subbab ini ialah pokok judulnya di dalam salah tafsir yang lazim tentang commissioning dan performance test (acceptance test). Ruang subbab sebelumnya ("Besaran penentu dan hubungan dasar commissioning dan performance test (acceptance test)") dan subbab berikutnya ("Salah tafsir yang lazim mengenai commissioning dan performance test (acceptance test)") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Besaran penentu dan hubungan dasar commissioning dan performance test (acceptance test)" sebagai bekal masuk; tanpa bekal itu, commissioning dan performance test (acceptance test) kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Salah tafsir yang lazim mengenai commissioning dan performance test (acceptance test)", yang memakai pokok ini sebagai langkah awal pengerjaannya. Pada peta cabang Konversi Energi dan Termofluida, pokok ini bertumpu pada pakem persamaan Euler turbomachine dari segitiga kecepatan dan menjadi prasyarat membaca pakem lain dalam bab yang sama.</p>
-
+  <h4>Tujuan</h4><p>Menghitung perkiraan kasar penghematan kW dan dolar AS per tahun untuk menentukan kelayakan studi teknik lebih lanjut.</p>
+  <h4>Poin bahasan</h4><p>Penggunaan rumus hidrolik cepat dari selisih tekanan katup berlebih atau penurunan efisiensi dibanding tolok ukur kelas mesin.</p>
+  <h4>Definisi &amp; notasi</h4><p>P_terbuang ≈ (Q · ΔP_katup) / η_total; rujukan Dixon &amp; Hall (2013).</p>
+  <h4>Rumus &amp; prosedur</h4><p>Langkah 1) ukur aliran Q dan beda tekanan katup kontrol ΔP_katup yang benar-benar bisa dihilangkan, 2) hitung daya listrik terbuang dengan asumsi efisiensi tipikal, 3) bandingkan dengan estimasi awal biaya trimming atau VFD.</p>
+  <h4>Contoh &amp; latihan</h4><p>Contoh: aliran 0,08 m^3/s yang melewati katup dengan rugi berlebih 200 kPa (2 bar) pada efisiensi total 0,70 membuang sekitar 22,9 kW atau sekitar 13.700 dolar AS per tahun pada 6.000 jam dan 0,10 dolar/kWh. Latihan: hitung potensi penghematan jika ΔP_katup tersebut dipangkas menjadi 50 kPa.</p>
+  <h4>Batas Cakupan</h4><p>Tidak menggantikan kajian rekayasa detail (FEED) untuk persetujuan modal akhir.</p>
+  <h4>Keterkaitan</h4><p>Menghubungkan skrining awal dengan perhitungan resmi LCC dan NPV (Bab 4).</p>
+  <h4>Kesalahan umum</h4><p>Menjanjikan angka penghematan 100% dari hasil skrining kasar ke manajemen tanpa menyisakan rentang ketidakpastian.</p>
   </details>
-
   <details>
-  <summary><h3>D. Salah tafsir yang lazim mengenai commissioning dan performance test (acceptance test)</h3></summary>
-
+  <summary><h3>D. Menyusun Peringkat Proyek (Quick Wins vs Proyek Modal Besar)</h3></summary>
+  <p><strong>Catatan:</strong> Fokus subbab ini adalah memisahkan langkah berbiaya rendah (pembersihan, setel ulang katup, trimming) dari investasi besar (ganti unit, VFD).</p>
   <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan commissioning dan performance test (acceptance test) secara tepat dalam rangkaian salah tafsir yang lazim tentang commissioning dan performance test (acceptance test). Pada akhir subbab, pembaca sanggup membedakan commissioning dari performance test (acceptance test) dan memilih pendekatan yang tepat untuk masing-masing di dalam salah tafsir yang lazim tentang commissioning dan performance test (acceptance test).</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok salah tafsir yang lazim mengenai commissioning dalam salah tafsir yang lazim tentang commissioning dan performance test (acceptance test)</li>
-    <li>Pokok performance test (acceptance test) pada subbab ini</li>
-    <li>Kerangka: surge pada kompresor: aliran balik berkala yang merusak; kerangka kerja terkait: kurva kinerja pompa: head, efisiensi, daya terhadap debit</li>
-    <li>Fokus bahasan: penerapannya pada contoh dalam bab yang sama</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Subbab ini membuka dengan menegaskan arti commissioning dan performance test (acceptance test) sebagaimana dirumuskan pakem kelompok Turbin, Pompa, dan Kompresor: persamaan Euler turbomachine dari segitiga kecepatan. Unsur istilah yang menyusunnya (commissioning; performance test (acceptance test)) diurai lebih dulu, sebab kekeliruan pada salah tafsir yang lazim tentang commissioning dan performance test (acceptance test) umumnya berawal dari istilah yang tertukar. Setiap lambang diperkenalkan bersama nama besaran dan satuannya, lalu dipertahankan maknanya sampai bab berakhir.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Kaidah hitung yang mengatur commissioning dan performance test (acceptance test) diringkas oleh pakem kelompok berikut: NPSHa harus melebihi NPSHr agar tidak kavitasi. Subbab ini menurunkan kaidah itu dari definisi, lalu memakainya dalam prosedur baku berikut.</p>
-  <ul>
-    <li>Berangkat dari definisi commissioning dan performance test (acceptance test) pada label sebelumnya, tuliskan hubungan yang menghubungkan besaran diketahui dengan yang ditanyakan.</li>
-    <li>Susun data ke bentuk yang diminta kaidah (samakan satuan, rapikan tanda, kelompokkan suku sejenis bila ada).</li>
-    <li>Jalankan prosedur baris demi baris; di setiap pergantian baris, sebutkan kaidah yang dipakai agar pengerjaan dapat diaudit.</li>
-    <li>Nilai hasil dengan dua cara: taksiran kewajaran dan pengerjaan balik dari jawaban menuju data awal.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Contoh terpandu pada subbab ini menuntaskan satu kasus commissioning dari awal sampai akhir: rumusan soal, penerapan pakem surge pada kompresor: aliran balik berkala yang merusak pada commissioning dan performance test (acceptance test), sampai penafsiran hasil — setiap baris hitungan diberi keterangan kaidah yang sedang dipakai.</p>
-  <ul>
-    <li>Kerjakan soal dengan pola contoh tetapi data commissioning yang baru; kunci hanya memuat hasil akhir, jadi langkah harus ditulis lengkap.</li>
-    <li>Buat satu soal setara tentang commissioning dan performance test (acceptance test) dari konteks bab ini, tukarkan dengan pembaca lain, dan nilai pengerjaannya memakai daftar periksa subbab ini.</li>
-    <li>Tutup subbab dengan satu soal campuran yang memadukan subbab ini dengan subbab sebelumnya dalam bab yang sama.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Ruang lingkup subbab ini ialah pokok judulnya di dalam salah tafsir yang lazim tentang commissioning dan performance test (acceptance test). Ruang subbab sebelumnya ("Bukti, data, dan contoh pendukung commissioning dan performance test (acceptance test)") dan subbab berikutnya ("Sejarah singkat pemahaman tentang commissioning dan performance test (acceptance test)") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Bukti, data, dan contoh pendukung commissioning dan performance test (acceptance test)" sebagai bekal masuk; tanpa bekal itu, commissioning dan performance test (acceptance test) kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Sejarah singkat pemahaman tentang commissioning dan performance test (acceptance test)", yang memakai pokok ini sebagai langkah awal pengerjaannya. Kedudukan subbab ini pada cabang Konversi Energi dan Termofluida ditopang oleh pakem kurva kinerja pompa: head, efisiensi, daya terhadap debit; dari simpul itulah jalur belajar diteruskan ke pokok lain yang memakai hasil commissioning dan performance test (acceptance test) sebagai bahan mentahnya.</p>
-
-  <h4>Kesalahan umum</h4>
-  <p>Notasi pada commissioning dan performance test (acceptance test) rawan disalahbaca ketika lambang yang sama dipakai untuk dua makna berbeda saat konteksnya bergeser di dalam salah tafsir yang lazim tentang commissioning dan performance test (acceptance test). Subbab ini menegaskan kembali arti tiap lambang saat pertama muncul, menekankan pakem NPSHa harus melebihi NPSHr agar tidak kavitasi, dan menutup dengan daftar kekeliruan tulis yang wajib dihindari pembaca.</p>
-
+  <h4>Tujuan</h4><p>Memisahkan langkah berbiaya rendah (pembersihan, setel ulang katup, trimming) dari investasi besar (ganti unit, VFD).</p>
+  <h4>Poin bahasan</h4><p>Pengelompokan ke dalam tiga kategori: tanpa biaya/biaya rendah, investasi sedang (SPP kurang dari 2 tahun), dan proyek jangka panjang.</p>
+  <h4>Definisi &amp; notasi</h4><p>Indeks prioritas = NPV / CAPEX atau SPP (tahun); rujukan Karassik et al. (2008).</p>
+  <h4>Rumus &amp; prosedur</h4><p>Langkah 1) daftarkan seluruh peluang dari audit lapangan, 2) kelompokkan berdasarkan kebutuhan jadwal outage dan ketersediaan anggaran, 3) jalankan kategori quick wins terlebih dahulu untuk membangun kepercayaan manajemen.</p>
+  <h4>Contoh &amp; latihan</h4><p>Contoh: membersihkan strainer tersumbat dan menutup katup bypass yang lupa dibuka mampu menghemat 5% listrik seketika tanpa biaya modal, jauh lebih mudah disetujui daripada proyek penggantian motor 100.000 dolar AS. Latihan: sebutkan satu alasan mengapa proyek perbaikan cepat sebaiknya dievaluasi dan dipublikasikan hasilnya terlebih dahulu.</p>
+  <h4>Batas Cakupan</h4><p>Tidak membahas teknik pembiayaan kontrak penghematan energi pihak ketiga (ESCO).</p>
+  <h4>Keterkaitan</h4><p>Menyatukan teknik teknis dan strategi prioritas anggaran pabrik.</p>
+  <h4>Kesalahan umum</h4><p>Langsung mengajukan proyek penggantian mesin besar saat perbaikan murah berbiaya nol belum dilakukan.</p>
   </details>
-
   <details>
-  <summary><h3>E. Sejarah singkat pemahaman tentang commissioning dan performance test (acceptance test)</h3></summary>
-
+  <summary><h3>E. Pelaporan Temuan Audit yang Mudah Dipahami Manajemen</h3></summary>
+  <p><strong>Catatan:</strong> Fokus subbab ini adalah mengubah data getaran, head, dan efisiensi menjadi ringkasan satu halaman berisi biaya, penghematan, risiko, dan jadwal.</p>
   <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan commissioning dan performance test (acceptance test) secara tepat dalam rangkaian salah tafsir yang lazim tentang commissioning dan performance test (acceptance test). Pada akhir subbab, pembaca sanggup membedakan commissioning dari performance test (acceptance test) dan memilih pendekatan yang tepat untuk masing-masing di dalam salah tafsir yang lazim tentang commissioning dan performance test (acceptance test).</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok sejarah singkat pemahaman tentang commissioning dalam salah tafsir yang lazim tentang commissioning dan performance test (acceptance test)</li>
-    <li>Pokok performance test (acceptance test) pada subbab ini</li>
-    <li>Kerangka: kecepatan spesifik memilih jenis mesin untuk duty tertentu; kerangka kerja terkait: NPSHa harus melebihi NPSHr agar tidak kavitasi</li>
-    <li>Fokus bahasan: butir yang diteruskan dari pokok ini ke subbab berikutnya</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Definisi kerja yang dipakai sejak subbab ini: commissioning dan performance test (acceptance test) dipahami mengikuti pakem kelompok Turbin, Pompa, dan Kompresor — titik kerja pompa adalah perpotongan kurva pompa dan sistem. Pembaca dikenalkan pada kosakata pokoknya — commissioning; performance test (acceptance test) — beserta notasi penulisannya sebelum masuk ke pengerjaan. Bila satu lambang muncul dalam dua konteks di salah tafsir yang lazim tentang commissioning dan performance test (acceptance test), perbedaannya ditandai secara eksplisit agar tidak terbawa keliru ke subbab berikutnya.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Prosedur pada commissioning dan performance test (acceptance test) bertumpu pada pakem kelompok ini: persamaan Euler turbomachine dari segitiga kecepatan. Setiap pemakaiannya ditulis sebagai urutan langkah yang dapat diperiksa ulang oleh pembaca lain.</p>
-  <ul>
-    <li>Tulis ulang soal commissioning dan performance test (acceptance test) dengan kalimat sendiri: apa datanya, apa yang dicari.</li>
-    <li>Periksa syarat berlakunya pakem pada data tersebut dan tuliskan alasan pemilihan kaidahnya di tepi pengerjaan.</li>
-    <li>Kerjakan substitusi tahap demi tahap tanpa melompat baris, jaga konsistensi satuan dan tanda pada setiap baris.</li>
-    <li>Tutup dengan uji balik: cocokkan hasil terhadap taksiran awal dan terhadap bunyi pertanyaan semula.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Satu contoh penuh membuka subbab ini: dari situasi salah tafsir yang lazim tentang commissioning dan performance test (acceptance test) diambil kasus yang memuat commissioning, lalu commissioning dan performance test (acceptance test) dikerjakan mengikuti pakem NPSHa harus melebihi NPSHr agar tidak kavitasi sampai diperoleh hasil yang ditafsirkan maknanya dalam situasi tersebut.</p>
-  <ul>
-    <li>Latihan meniru: selesaikan kasus sejajar dengan mengganti data commissioning dari contoh, tanpa mengubah urutan langkahnya.</li>
-    <li>Latihan mengubah: susun ulang kasusnya sehingga commissioning dan performance test (acceptance test) harus dimulai dari besaran yang berbeda, dan jelaskan penyesuaian langkahnya.</li>
-    <li>Latihan menilai: bandingkan dua pengerjaan yang sama-sama sampai ke jawaban; tentukan mana yang alasannya sah dan tulis dasar penilaiannya.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Di sini salah tafsir yang lazim tentang commissioning dan performance test (acceptance test) dibatasi pada pokok judul subbab ini saja. Ruang subbab sebelumnya ("Salah tafsir yang lazim mengenai commissioning dan performance test (acceptance test)") dan subbab berikutnya ("Teknik pengukuran yang terkait dengan commissioning dan performance test (acceptance test)") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Salah tafsir yang lazim mengenai commissioning dan performance test (acceptance test)" sebagai bekal masuk; tanpa bekal itu, commissioning dan performance test (acceptance test) kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Teknik pengukuran yang terkait dengan commissioning dan performance test (acceptance test)", yang memakai pokok ini sebagai langkah awal pengerjaannya. Dalam susunan cabang Konversi Energi dan Termofluida, subbab ini menempati simpul yang menghubungkan salah tafsir yang lazim tentang commissioning dan performance test (acceptance test) dengan pakem hukum afinitas: Q sebanding N, H sebanding N kuadrat, P sebanding N pangkat tiga; menguasainya membuat pakem-pakem tetangga dalam bab ini terbaca sebagai satu kesatuan.</p>
-
+  <h4>Tujuan</h4><p>Mengubah data getaran, head, dan efisiensi menjadi ringkasan satu halaman berisi biaya, penghematan, risiko, dan jadwal.</p>
+  <h4>Poin bahasan</h4><p>Struktur laporan ringkas: situasi saat ini, akar masalah, rekomendasi terpilih, estimasi investasi, SPP/NPV, serta dampak risiko jika ditunda.</p>
+  <h4>Definisi &amp; notasi</h4><p>Ringkasan eksekutif teknis-ekonomis; rujukan Gülich (2020).</p>
+  <h4>Rumus &amp; prosedur</h4><p>Langkah 1) tampilkan angka pemborosan tahunan dalam satuan mata uang (bukan hanya kW atau bar), 2) berikan dua opsi perbandingan (perbaikan minimal vs rekomendasi terbaik), 3) tutup dengan langkah tindakan jelas dan jadwal keputusan.</p>
+  <h4>Contoh &amp; latihan</h4><p>Contoh: menulis 'pompa 104 memboroskan 18.000 dolar AS listrik per tahun akibat katup tercekik' jauh lebih cepat dipahami pimpinan pabrik dibandingkan hanya menulis 'ΔP katup 2,4 bar dan efisiensi turun 8 poin'. Latihan: ubah pernyataan teknis tentang rugi NPSH menjadi satu kalimat risiko bisnis yang akurat.</p>
+  <h4>Batas Cakupan</h4><p>Tidak membahas desain presentasi grafis pemasaran.</p>
+  <h4>Keterkaitan</h4><p>Menutup siklus audit energi menuju review antar-sejawat teknis (Bab 16).</p>
+  <h4>Kesalahan umum</h4><p>Mengirimkan berkas spreadsheet berisi puluhan lembar data mentah tanpa satu halaman ringkasan rekomendasi.</p>
   </details>
-
-  <details>
-  <summary><h3>F. Teknik pengukuran yang terkait dengan commissioning dan performance test (acceptance test)</h3></summary>
-
-  <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan commissioning dan performance test (acceptance test) secara tepat dalam rangkaian salah tafsir yang lazim tentang commissioning dan performance test (acceptance test). Pembaca dinyatakan tuntas bila sanggup memeriksa kewajaran hasil commissioning dan menunjukkan letak kekeliruan pada pengerjaan yang sengaja dibuat menyimpang.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok teknik pengukuran yang terkait dengan commissioning dalam salah tafsir yang lazim tentang commissioning dan performance test (acceptance test)</li>
-    <li>Pokok performance test (acceptance test) pada subbab ini</li>
-    <li>Kerangka: titik kerja pompa adalah perpotongan kurva pompa dan sistem; kerangka kerja terkait: kurva kinerja pompa: head, efisiensi, daya terhadap debit</li>
-    <li>Fokus bahasan: butir yang diteruskan dari pokok ini ke subbab berikutnya</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Subbab ini membuka dengan menegaskan arti commissioning dan performance test (acceptance test) sebagaimana dirumuskan pakem kelompok Turbin, Pompa, dan Kompresor: kecepatan spesifik memilih jenis mesin untuk duty tertentu. Istilah penyusunnya — commissioning; performance test (acceptance test) — didefinisikan satu per satu sebelum dipakai, dan istilah yang mirip tetapi berlainan makna ditegaskan batasnya terhadap pokok tetangga di dalam salah tafsir yang lazim tentang commissioning dan performance test (acceptance test). Notasi serta singkatan ditulis lengkap saat pertama kali muncul (nama besaran, simbol, dan satuannya bila ada), kemudian dipakai secara konsisten sampai akhir bab; lambang yang sama tidak dibiarkan bergeser arti antar subbab.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Kaidah hitung yang mengatur commissioning dan performance test (acceptance test) diringkas oleh pakem kelompok berikut: kurva kinerja pompa: head, efisiensi, daya terhadap debit. Subbab ini menurunkan kaidah itu dari definisi, lalu memakainya dalam prosedur baku berikut.</p>
-  <ul>
-    <li>Berangkat dari definisi commissioning dan performance test (acceptance test) pada label sebelumnya, tuliskan hubungan yang menghubungkan besaran diketahui dengan yang ditanyakan.</li>
-    <li>Susun data ke bentuk yang diminta kaidah (samakan satuan, rapikan tanda, kelompokkan suku sejenis bila ada).</li>
-    <li>Jalankan prosedur baris demi baris; di setiap pergantian baris, sebutkan kaidah yang dipakai agar pengerjaan dapat diaudit.</li>
-    <li>Nilai hasil dengan dua cara: taksiran kewajaran dan pengerjaan balik dari jawaban menuju data awal.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Contoh terpandu pada subbab ini menuntaskan satu kasus commissioning dari awal sampai akhir: rumusan soal, penerapan pakem hukum afinitas: Q sebanding N, H sebanding N kuadrat, P sebanding N pangkat tiga pada commissioning dan performance test (acceptance test), sampai penafsiran hasil — setiap baris hitungan diberi keterangan kaidah yang sedang dipakai.</p>
-  <ul>
-    <li>Kerjakan soal dengan pola contoh tetapi data commissioning yang baru; kunci hanya memuat hasil akhir, jadi langkah harus ditulis lengkap.</li>
-    <li>Buat satu soal setara tentang commissioning dan performance test (acceptance test) dari konteks bab ini, tukarkan dengan pembaca lain, dan nilai pengerjaannya memakai daftar periksa subbab ini.</li>
-    <li>Tutup subbab dengan satu soal campuran yang memadukan subbab ini dengan subbab sebelumnya dalam bab yang sama.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Subbab ini hanya membahas pokok pada judulnya dalam salah tafsir yang lazim tentang commissioning dan performance test (acceptance test). Ruang subbab sebelumnya ("Sejarah singkat pemahaman tentang commissioning dan performance test (acceptance test)") dan subbab berikutnya ("Perbandingan dengan pendekatan lain dalam commissioning dan performance test (acceptance test)") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Sejarah singkat pemahaman tentang commissioning dan performance test (acceptance test)" sebagai bekal masuk; tanpa bekal itu, commissioning dan performance test (acceptance test) kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Perbandingan dengan pendekatan lain dalam commissioning dan performance test (acceptance test)", yang memakai pokok ini sebagai langkah awal pengerjaannya. Kedudukan subbab ini pada cabang Konversi Energi dan Termofluida ditopang oleh pakem persamaan Euler turbomachine dari segitiga kecepatan; dari simpul itulah jalur belajar diteruskan ke pokok lain yang memakai hasil commissioning dan performance test (acceptance test) sebagai bahan mentahnya.</p>
-
-  <h4>Kesalahan umum</h4>
-  <p>Notasi pada commissioning dan performance test (acceptance test) rawan disalahbaca ketika lambang yang sama dipakai untuk dua makna berbeda saat konteksnya bergeser di dalam salah tafsir yang lazim tentang commissioning dan performance test (acceptance test). Subbab ini menegaskan kembali arti tiap lambang saat pertama muncul, menekankan pakem kurva kinerja pompa: head, efisiensi, daya terhadap debit, dan menutup dengan daftar kekeliruan tulis yang wajib dihindari pembaca.</p>
-
-  </details>
-
-  <details>
-  <summary><h3>G. Perbandingan dengan pendekatan lain dalam commissioning dan performance test (acceptance test)</h3></summary>
-
-  <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan commissioning dan performance test (acceptance test) secara tepat dalam rangkaian salah tafsir yang lazim tentang commissioning dan performance test (acceptance test). Pembaca dinyatakan tuntas bila sanggup memeriksa kewajaran hasil commissioning dan menunjukkan letak kekeliruan pada pengerjaan yang sengaja dibuat menyimpang.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok perbandingan dengan pendekatan lain dalam commissioning dalam salah tafsir yang lazim tentang commissioning dan performance test (acceptance test)</li>
-    <li>Pokok performance test (acceptance test) pada subbab ini</li>
-    <li>Kerangka: titik kerja pompa adalah perpotongan kurva pompa dan sistem; kerangka kerja terkait: persamaan Euler turbomachine dari segitiga kecepatan</li>
-    <li>Fokus bahasan: pengertian dan kedudukan pokok ini dalam babnya</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Definisi kerja yang dipakai sejak subbab ini: commissioning dan performance test (acceptance test) dipahami mengikuti pakem kelompok Turbin, Pompa, dan Kompresor — persamaan Euler turbomachine dari segitiga kecepatan. Pembaca dikenalkan pada kosakata pokoknya — commissioning; performance test (acceptance test) — beserta notasi penulisannya sebelum masuk ke pengerjaan. Bila satu lambang muncul dalam dua konteks di salah tafsir yang lazim tentang commissioning dan performance test (acceptance test), perbedaannya ditandai secara eksplisit agar tidak terbawa keliru ke subbab berikutnya.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Prosedur pada commissioning dan performance test (acceptance test) bertumpu pada pakem kelompok ini: NPSHa harus melebihi NPSHr agar tidak kavitasi. Setiap pemakaiannya ditulis sebagai urutan langkah yang dapat diperiksa ulang oleh pembaca lain.</p>
-  <ul>
-    <li>Tulis ulang soal commissioning dan performance test (acceptance test) dengan kalimat sendiri: apa datanya, apa yang dicari.</li>
-    <li>Periksa syarat berlakunya pakem pada data tersebut dan tuliskan alasan pemilihan kaidahnya di tepi pengerjaan.</li>
-    <li>Kerjakan substitusi tahap demi tahap tanpa melompat baris, jaga konsistensi satuan dan tanda pada setiap baris.</li>
-    <li>Tutup dengan uji balik: cocokkan hasil terhadap taksiran awal dan terhadap bunyi pertanyaan semula.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Satu contoh penuh membuka subbab ini: dari situasi salah tafsir yang lazim tentang commissioning dan performance test (acceptance test) diambil kasus yang memuat commissioning, lalu commissioning dan performance test (acceptance test) dikerjakan mengikuti pakem kecepatan spesifik memilih jenis mesin untuk duty tertentu sampai diperoleh hasil yang ditafsirkan maknanya dalam situasi tersebut.</p>
-  <ul>
-    <li>Latihan meniru: selesaikan kasus sejajar dengan mengganti data commissioning dari contoh, tanpa mengubah urutan langkahnya.</li>
-    <li>Latihan mengubah: susun ulang kasusnya sehingga commissioning dan performance test (acceptance test) harus dimulai dari besaran yang berbeda, dan jelaskan penyesuaian langkahnya.</li>
-    <li>Latihan menilai: bandingkan dua pengerjaan yang sama-sama sampai ke jawaban; tentukan mana yang alasannya sah dan tulis dasar penilaiannya.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Di sini salah tafsir yang lazim tentang commissioning dan performance test (acceptance test) dibatasi pada pokok judul subbab ini saja. Ruang subbab sebelumnya ("Teknik pengukuran yang terkait dengan commissioning dan performance test (acceptance test)") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Teknik pengukuran yang terkait dengan commissioning dan performance test (acceptance test)" sebagai bekal masuk; tanpa bekal itu, commissioning dan performance test (acceptance test) kehilangan titik berangkatnya. Sebagai subbab penutup bab, pokok ini merangkum bekal salah tafsir yang lazim tentang commissioning dan performance test (acceptance test) untuk dipakai pada bab berikutnya, "Sejarah perkembangan pemahaman tentang seleksi dan retrofit turbomachinery: kriteria pemilihan". Dalam susunan cabang Konversi Energi dan Termofluida, subbab ini menempati simpul yang menghubungkan salah tafsir yang lazim tentang commissioning dan performance test (acceptance test) dengan pakem titik kerja pompa adalah perpotongan kurva pompa dan sistem; menguasainya membuat pakem-pakem tetangga dalam bab ini terbaca sebagai satu kesatuan.</p>
-
-  </details>
-
 </details>
 
 <details>
-<summary><h2>Bab 16: Sejarah perkembangan pemahaman tentang seleksi dan retrofit turbomachinery: kriteria pemilihan</h2></summary>
-
-<p><em>Konteks bab:</em> Bab ini berada dalam buku "Memilih dan Mengganti: Studi Kasus Seleksi dan Retrofit" (Bidang Teknik Mesin, cabang Konversi Energi dan Termofluida, kelompok Turbin, Pompa, dan Kompresor). Isi bab bergerak melalui pengertian seleksi dan retrofit turbomachinery: kriteria pemilihan dan kedudukannya dalam bab ini; Besaran penentu dan hubungan dasar seleksi dan retrofit turbomachinery: kriteria pemilihan; Penerapan seleksi dan retrofit turbomachinery: kriteria pemilihan pada kasus nyata; Salah tafsir yang lazim mengenai seleksi dan retrofit turbomachinery: kriteria pemilihan. Uraian lengkapnya mengikuti Batas Cakupan buku yang tertulis pada awal berkas, dengan sejarah perkembangan pemahaman tentang seleksi dan retrofit turbomachinery: kriteria pemilihan sebagai benang merah bahasannya.</p>
-
+<summary><h2>Bab 16: Prosedur Tinjauan Sejawat (Peer Review) dan Validasi Desain</h2></summary>
+<p><strong>Catatan:</strong> Bab ini menyediakan protokol pemeriksaan independen sebelum dokumen keputusan seleksi atau retrofit dikirimkan ke pemasok maupun manajemen puncak.</p>
   <details>
-  <summary><h3>A. Pengertian seleksi dan retrofit turbomachinery: kriteria pemilihan dan kedudukannya dalam bab ini</h3></summary>
-
+  <summary><h3>A. Pembentukan Tim Tinjauan Lintas Disiplin</h3></summary>
+  <p><strong>Catatan:</strong> Fokus subbab ini adalah memastikan sudut pandang operasi, keandalan, keselamatan, dan listrik ikut memeriksa sebelum desain dikunci.</p>
   <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan seleksi dan retrofit turbomachinery: kriteria pemilihan secara tepat dalam rangkaian sejarah perkembangan pemahaman tentang seleksi dan retrofit turbomachinery: kriteria pemilihan. Pembaca dinyatakan tuntas bila sanggup memeriksa kewajaran hasil seleksi dan menunjukkan letak kekeliruan pada pengerjaan yang sengaja dibuat menyimpang.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok pengertian seleksi dalam sejarah perkembangan pemahaman tentang seleksi dan retrofit turbomachinery: kriteria pemilihan</li>
-    <li>Pokok retrofit turbomachinery: kriteria pemilihan pada subbab ini</li>
-    <li>Pokok kedudukannya dalam bab ini pada subbab ini</li>
-    <li>Kerangka: surge pada kompresor: aliran balik berkala yang merusak; dimensi hitung terkait: hukum afinitas: Q sebanding N, H sebanding N kuadrat, P sebanding N pangkat tiga</li>
-    <li>Fokus bahasan: cara memeriksa kebenaran hasil pada pokok ini</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Definisi kerja yang dipakai sejak subbab ini: seleksi dan retrofit turbomachinery: kriteria pemilihan dipahami mengikuti pakem kelompok Turbin, Pompa, dan Kompresor — kurva kinerja pompa: head, efisiensi, daya terhadap debit. Unsur istilah yang menyusunnya (seleksi; retrofit turbomachinery: kriteria pemilihan) diurai lebih dulu, sebab kekeliruan pada sejarah perkembangan pemahaman tentang seleksi dan retrofit turbomachinery: kriteria pemilihan umumnya berawal dari istilah yang tertukar. Setiap lambang diperkenalkan bersama nama besaran dan satuannya, lalu dipertahankan maknanya sampai bab berakhir.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Prosedur pada seleksi dan retrofit turbomachinery: kriteria pemilihan bertumpu pada pakem kelompok ini: surge pada kompresor: aliran balik berkala yang merusak. Setiap pemakaiannya ditulis sebagai urutan langkah yang dapat diperiksa ulang oleh pembaca lain.</p>
-  <ul>
-    <li>Tulis ulang soal seleksi dan retrofit turbomachinery: kriteria pemilihan dengan kalimat sendiri: apa datanya, apa yang dicari.</li>
-    <li>Periksa syarat berlakunya pakem pada data tersebut dan tuliskan alasan pemilihan kaidahnya di tepi pengerjaan.</li>
-    <li>Kerjakan substitusi tahap demi tahap tanpa melompat baris, jaga konsistensi satuan dan tanda pada setiap baris.</li>
-    <li>Tutup dengan uji balik: cocokkan hasil terhadap taksiran awal dan terhadap bunyi pertanyaan semula.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Satu contoh penuh membuka subbab ini: dari situasi sejarah perkembangan pemahaman tentang seleksi dan retrofit turbomachinery: kriteria pemilihan diambil kasus yang memuat seleksi, lalu seleksi dan retrofit turbomachinery: kriteria pemilihan dikerjakan mengikuti pakem kecepatan spesifik memilih jenis mesin untuk duty tertentu sampai diperoleh hasil yang ditafsirkan maknanya dalam situasi tersebut.</p>
-  <ul>
-    <li>Latihan meniru: selesaikan kasus sejajar dengan mengganti data seleksi dari contoh, tanpa mengubah urutan langkahnya.</li>
-    <li>Latihan mengubah: susun ulang kasusnya sehingga seleksi dan retrofit turbomachinery: kriteria pemilihan harus dimulai dari besaran yang berbeda, dan jelaskan penyesuaian langkahnya.</li>
-    <li>Latihan menilai: bandingkan dua pengerjaan yang sama-sama sampai ke jawaban; tentukan mana yang alasannya sah dan tulis dasar penilaiannya.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Subbab ini hanya membahas pokok pada judulnya dalam sejarah perkembangan pemahaman tentang seleksi dan retrofit turbomachinery: kriteria pemilihan. Ruang subbab berikutnya ("Besaran penentu dan hubungan dasar seleksi dan retrofit turbomachinery: kriteria pemilihan") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Sebagai subbab pembuka, seleksi dan retrofit turbomachinery: kriteria pemilihan meletakkan bekal bagi seluruh rangkaian sejarah perkembangan pemahaman tentang seleksi dan retrofit turbomachinery: kriteria pemilihan. Ke depan, hasilnya diteruskan ke "Besaran penentu dan hubungan dasar seleksi dan retrofit turbomachinery: kriteria pemilihan", yang memakai pokok ini sebagai langkah awal pengerjaannya. Dalam susunan cabang Konversi Energi dan Termofluida, subbab ini menempati simpul yang menghubungkan sejarah perkembangan pemahaman tentang seleksi dan retrofit turbomachinery: kriteria pemilihan dengan pakem titik kerja pompa adalah perpotongan kurva pompa dan sistem; menguasainya membuat pakem-pakem tetangga dalam bab ini terbaca sebagai satu kesatuan.</p>
-
+  <h4>Tujuan</h4><p>Memastikan sudut pandang operasi, keandalan, keselamatan, dan listrik ikut memeriksa sebelum desain dikunci.</p>
+  <h4>Poin bahasan</h4><p>Peran masing-masing peninjau: insinyur proses (data fluida), mekanikal (kurva/material), keandalan (riwayat rusak), dan listrik (daya motor/VFD).</p>
+  <h4>Definisi &amp; notasi</h4><p>Rapat Tinjauan Desain (Design Review Gate); rujukan Karassik et al. (2008).</p>
+  <h4>Rumus &amp; prosedur</h4><p>Langkah 1) distribusikan dokumen dasar desain minimal 3 hari kerja sebelum rapat, 2) minta tiap peninjau menyerahkan pertanyaan tertulis sebelumnya, 3) pastikan tidak ada satu pun disiplin yang melewatkan verifikasi.</p>
+  <h4>Contoh &amp; latihan</h4><p>Contoh: keterlibatan teknisi pemeliharaan dalam rapat tinjauan berhasil mengungkap bahwa posisi pompa baru akan menghalangi jalur angkat kerek (monorail) sehingga tata letak pipa diubah sebelum pekerjaan konstruksi dimulai. Latihan: sebutkan mengapa insinyur listrik wajib hadir saat mengevaluasi opsi VFD pada pompa besar.</p>
+  <h4>Batas Cakupan</h4><p>Tidak membahas prosedur manajemen kualitas ISO 9001 perusahaan.</p>
+  <h4>Keterkaitan</h4><p>Menghubungkan batas cakupan lintas bidang (Bab 1E) dengan kendali mutu nyata.</p>
+  <h4>Kesalahan umum</h4><p>Mengunci keputusan pembelian mesin besar hanya dari diskusi satu insinyur proyek tanpa melibatkan pengguna harian.</p>
   </details>
-
   <details>
-  <summary><h3>B. Besaran penentu dan hubungan dasar seleksi dan retrofit turbomachinery: kriteria pemilihan</h3></summary>
-
+  <summary><h3>B. Daftar Periksa Audit Perhitungan Hidrolik dan LCC</h3></summary>
+  <p><strong>Catatan:</strong> Fokus subbab ini adalah mendeteksi kesalahan satuan, asumsi densitas, serta kekeliruan rumus ekonomi pada berkas kalkulasi seleksi.</p>
   <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan seleksi dan retrofit turbomachinery: kriteria pemilihan secara tepat dalam rangkaian sejarah perkembangan pemahaman tentang seleksi dan retrofit turbomachinery: kriteria pemilihan. Pembaca dinyatakan tuntas bila sanggup memeriksa kewajaran hasil seleksi dan menunjukkan letak kekeliruan pada pengerjaan yang sengaja dibuat menyimpang.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok besaran penentu dalam sejarah perkembangan pemahaman tentang seleksi dan retrofit turbomachinery: kriteria pemilihan</li>
-    <li>Pokok hubungan dasar seleksi pada subbab ini</li>
-    <li>Pokok retrofit turbomachinery: kriteria pemilihan pada subbab ini</li>
-    <li>Kerangka: surge pada kompresor: aliran balik berkala yang merusak; kerangka kerja terkait: persamaan Euler turbomachine dari segitiga kecepatan</li>
-    <li>Fokus bahasan: pengertian dan kedudukan pokok ini dalam babnya</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Subbab ini membuka dengan menegaskan arti seleksi dan retrofit turbomachinery: kriteria pemilihan sebagaimana dirumuskan pakem kelompok Turbin, Pompa, dan Kompresor: surge pada kompresor: aliran balik berkala yang merusak. Istilah penyusunnya — seleksi; retrofit turbomachinery: kriteria pemilihan — didefinisikan satu per satu sebelum dipakai, dan istilah yang mirip tetapi berlainan makna ditegaskan batasnya terhadap pokok tetangga di dalam sejarah perkembangan pemahaman tentang seleksi dan retrofit turbomachinery: kriteria pemilihan. Notasi serta singkatan ditulis lengkap saat pertama kali muncul (nama besaran, simbol, dan satuannya bila ada), kemudian dipakai secara konsisten sampai akhir bab; lambang yang sama tidak dibiarkan bergeser arti antar subbab.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Kaidah hitung yang mengatur seleksi dan retrofit turbomachinery: kriteria pemilihan diringkas oleh pakem kelompok berikut: hukum afinitas: Q sebanding N, H sebanding N kuadrat, P sebanding N pangkat tiga. Subbab ini menurunkan kaidah itu dari definisi, lalu memakainya dalam prosedur baku berikut.</p>
-  <ul>
-    <li>Berangkat dari definisi seleksi dan retrofit turbomachinery: kriteria pemilihan pada label sebelumnya, tuliskan hubungan yang menghubungkan besaran diketahui dengan yang ditanyakan.</li>
-    <li>Susun data ke bentuk yang diminta kaidah (samakan satuan, rapikan tanda, kelompokkan suku sejenis bila ada).</li>
-    <li>Jalankan prosedur baris demi baris; di setiap pergantian baris, sebutkan kaidah yang dipakai agar pengerjaan dapat diaudit.</li>
-    <li>Nilai hasil dengan dua cara: taksiran kewajaran dan pengerjaan balik dari jawaban menuju data awal.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Contoh terpandu pada subbab ini menuntaskan satu kasus seleksi dari awal sampai akhir: rumusan soal, penerapan pakem titik kerja pompa adalah perpotongan kurva pompa dan sistem pada seleksi dan retrofit turbomachinery: kriteria pemilihan, sampai penafsiran hasil — setiap baris hitungan diberi keterangan kaidah yang sedang dipakai.</p>
-  <ul>
-    <li>Kerjakan soal dengan pola contoh tetapi data seleksi yang baru; kunci hanya memuat hasil akhir, jadi langkah harus ditulis lengkap.</li>
-    <li>Buat satu soal setara tentang seleksi dan retrofit turbomachinery: kriteria pemilihan dari konteks bab ini, tukarkan dengan pembaca lain, dan nilai pengerjaannya memakai daftar periksa subbab ini.</li>
-    <li>Tutup subbab dengan satu soal campuran yang memadukan subbab ini dengan subbab sebelumnya dalam bab yang sama.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Subbab ini hanya membahas pokok pada judulnya dalam sejarah perkembangan pemahaman tentang seleksi dan retrofit turbomachinery: kriteria pemilihan. Ruang subbab sebelumnya ("Pengertian seleksi dan retrofit turbomachinery: kriteria pemilihan dan kedudukannya dalam bab ini") dan subbab berikutnya ("Penerapan seleksi dan retrofit turbomachinery: kriteria pemilihan pada kasus nyata") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Pengertian seleksi dan retrofit turbomachinery: kriteria pemilihan dan kedudukannya dalam bab ini" sebagai bekal masuk; tanpa bekal itu, seleksi dan retrofit turbomachinery: kriteria pemilihan kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Penerapan seleksi dan retrofit turbomachinery: kriteria pemilihan pada kasus nyata", yang memakai pokok ini sebagai langkah awal pengerjaannya. Kedudukan subbab ini pada cabang Konversi Energi dan Termofluida ditopang oleh pakem kecepatan spesifik memilih jenis mesin untuk duty tertentu; dari simpul itulah jalur belajar diteruskan ke pokok lain yang memakai hasil seleksi dan retrofit turbomachinery: kriteria pemilihan sebagai bahan mentahnya.</p>
-
-  <h4>Kesalahan umum</h4>
-  <p>Notasi pada seleksi dan retrofit turbomachinery: kriteria pemilihan rawan disalahbaca ketika lambang yang sama dipakai untuk dua makna berbeda saat konteksnya bergeser di dalam sejarah perkembangan pemahaman tentang seleksi dan retrofit turbomachinery: kriteria pemilihan. Subbab ini menegaskan kembali arti tiap lambang saat pertama muncul, menekankan pakem hukum afinitas: Q sebanding N, H sebanding N kuadrat, P sebanding N pangkat tiga, dan menutup dengan daftar kekeliruan tulis yang wajib dihindari pembaca.</p>
-
+  <h4>Tujuan</h4><p>Mendeteksi kesalahan satuan, asumsi densitas, serta kekeliruan rumus ekonomi pada berkas kalkulasi seleksi.</p>
+  <h4>Poin bahasan</h4><p>Pemeriksaan konsistensi satuan SI (m^3/s vs m^3/h, bar vs Pa, kW vs MW), diskon bunga NPV, dan tahun umur proyek.</p>
+  <h4>Definisi &amp; notasi</h4><p>Verifikasi ulang: P_hyd = ρ·g·Q·H / 1.000 (kW); rujukan Gülich (2020).</p>
+  <h4>Rumus &amp; prosedur</h4><p>Langkah 1) lakukan uji kewajaran angka (sanity check) dengan hitungan kasar di luar lembar kerja, 2) periksa apakah rumus referensi mengarah ke sel yang tepat, 3) pastikan tarif listrik dan jam operasi sama untuk semua opsi yang dibandingkan.</p>
+  <h4>Contoh &amp; latihan</h4><p>Contoh: kesalahan satu angka konversi dari m^3/h ke m^3/s pernah membuat perhitungan daya salah hingga 3.600 kali lipat pada draf awal sebelum tertangkap saat peer review. Latihan: lakukan pemeriksaan kewajaran daya hidrolik untuk Q=0,10 m^3/s dan H=80 m pada air bersih.</p>
+  <h4>Batas Cakupan</h4><p>Tidak membahas audit keuangan akuntansi eksternal.</p>
+  <h4>Keterkaitan</h4><p>Memastikan seluruh rumus Bab 2–4 bebas salah hitung sebelum diteruskan ke vendor.</p>
+  <h4>Kesalahan umum</h4><p>Menyalin lembar kerja Excel proyek lama tanpa memeriksa apakah angka densitas dan jam kerja masih tersisa dari kasus sebelumnya.</p>
   </details>
-
   <details>
-  <summary><h3>C. Penerapan seleksi dan retrofit turbomachinery: kriteria pemilihan pada kasus nyata</h3></summary>
-
+  <summary><h3>C. Uji Ketahanan (Stress-Test) Terhadap Skenario Ekstrem</h3></summary>
+  <p><strong>Catatan:</strong> Fokus subbab ini adalah memeriksa apakah pompa atau kompresor hasil seleksi masih aman jika terjadi start-up dingin, aliran rendah, atau trip satu unit.</p>
   <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan seleksi dan retrofit turbomachinery: kriteria pemilihan secara tepat dalam rangkaian sejarah perkembangan pemahaman tentang seleksi dan retrofit turbomachinery: kriteria pemilihan. Pada akhir subbab, pembaca sanggup membedakan seleksi dari retrofit turbomachinery: kriteria pemilihan dan memilih pendekatan yang tepat untuk masing-masing di dalam sejarah perkembangan pemahaman tentang seleksi dan retrofit turbomachinery: kriteria pemilihan.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok penerapan seleksi dalam sejarah perkembangan pemahaman tentang seleksi dan retrofit turbomachinery: kriteria pemilihan</li>
-    <li>Pokok retrofit turbomachinery: kriteria pemilihan pada kasus nyata pada subbab ini</li>
-    <li>Kerangka: titik kerja pompa adalah perpotongan kurva pompa dan sistem; kerangka kerja terkait: persamaan Euler turbomachine dari segitiga kecepatan</li>
-    <li>Fokus bahasan: pengertian dan kedudukan pokok ini dalam babnya</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Pengertian pokok yang dikunci di subbab ini ialah seleksi dan retrofit turbomachinery: kriteria pemilihan, dibaca persis dalam pakem kelompok Turbin, Pompa, dan Kompresor: persamaan Euler turbomachine dari segitiga kecepatan. Pembaca dikenalkan pada kosakata pokoknya — seleksi; retrofit turbomachinery: kriteria pemilihan — beserta notasi penulisannya sebelum masuk ke pengerjaan. Bila satu lambang muncul dalam dua konteks di sejarah perkembangan pemahaman tentang seleksi dan retrofit turbomachinery: kriteria pemilihan, perbedaannya ditandai secara eksplisit agar tidak terbawa keliru ke subbab berikutnya.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Rumus tumpuan subbab ini adalah pakem kelompok berikut: hukum afinitas: Q sebanding N, H sebanding N kuadrat, P sebanding N pangkat tiga. Hubungan itu dipakai hanya setelah syarat pada data terpenuhi, bukan dihafal lepas dari konteks seleksi dan retrofit turbomachinery: kriteria pemilihan.</p>
-  <ul>
-    <li>Catat besaran yang diketahui dan yang ditanyakan pada seleksi dan retrofit turbomachinery: kriteria pemilihan, lengkap dengan satuan dan tandanya.</li>
-    <li>Tentukan kaidah dari pakem di atas yang syaratnya cocok dengan data; bila syaratnya tidak terpenuhi, kembali ke definisi pada label sebelumnya.</li>
-    <li>Ganti nilai ke dalam rumus selangkah demi selangkah — satu baris untuk satu operasi — supaya titik kekeliruan mudah dilacak.</li>
-    <li>Periksa hasil dengan taksiran kasar dan dengan memasukkannya kembali ke hubungan awal; hasil baru diterima bila kedua pemeriksaan itu lolos.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Contoh yang dikerjakan sampai tuntas memakai sebuah soal terstruktur tentang sejarah perkembangan pemahaman tentang seleksi dan retrofit turbomachinery: kriteria pemilihan yang memuat seleksi: diketahui dan ditanyakan ditulis lebih dulu, pakem NPSHa harus melebihi NPSHr agar tidak kavitasi diterapkan pada seleksi dan retrofit turbomachinery: kriteria pemilihan baris demi baris disertai alasan tiap langkah, dan hasil akhirnya ditafsirkan kembali ke bunyi soal — tidak berhenti pada angka.</p>
-  <ul>
-    <li>Soal tiruan: kerjakan kembali contoh dengan data pada seleksi diganti; selesaikan sebelum membuka pembahasan.</li>
-    <li>Soal ubahan: tukar besaran yang ditanyakan pada seleksi dan retrofit turbomachinery: kriteria pemilihan, lalu tunjukkan langkah mana yang berubah karenanya.</li>
-    <li>Soal penalaran: periksa pengerjaan teman yang disediakan di subbab ini, temukan baris pertamanya yang keliru, dan perbaiki dengan alasan tertulis.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Ruang lingkup subbab ini ialah pokok judulnya di dalam sejarah perkembangan pemahaman tentang seleksi dan retrofit turbomachinery: kriteria pemilihan. Ruang subbab sebelumnya ("Besaran penentu dan hubungan dasar seleksi dan retrofit turbomachinery: kriteria pemilihan") dan subbab berikutnya ("Salah tafsir yang lazim mengenai seleksi dan retrofit turbomachinery: kriteria pemilihan") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Besaran penentu dan hubungan dasar seleksi dan retrofit turbomachinery: kriteria pemilihan" sebagai bekal masuk; tanpa bekal itu, seleksi dan retrofit turbomachinery: kriteria pemilihan kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Salah tafsir yang lazim mengenai seleksi dan retrofit turbomachinery: kriteria pemilihan", yang memakai pokok ini sebagai langkah awal pengerjaannya. Pada peta cabang Konversi Energi dan Termofluida, pokok ini bertumpu pada pakem kurva kinerja pompa: head, efisiensi, daya terhadap debit dan menjadi prasyarat membaca pakem lain dalam bab yang sama.</p>
-
-  <h4>Kesalahan umum</h4>
-  <p>Kekeliruan yang paling sering muncul pada seleksi dan retrofit turbomachinery: kriteria pemilihan ialah melompat ke hitungan sebelum memeriksa syarat kaidah yang dipakai (hukum afinitas: Q sebanding N, H sebanding N kuadrat, P sebanding N pangkat tiga); hasilnya tampak rapi padahal tidak berlaku. Subbab ini menandai titik periksa syarat itu secara eksplisit dan menampilkan satu pengerjaan keliru yang lalu diperbaiki baris demi baris.</p>
-
+  <h4>Tujuan</h4><p>Memeriksa apakah pompa atau kompresor hasil seleksi masih aman jika terjadi start-up dingin, aliran rendah, atau trip satu unit.</p>
+  <h4>Poin bahasan</h4><p>Evaluasi tiga kondisi pinggir: beban minimum kontinu, beban puncak run-out, dan kondisi fluida terberat atau paling encer.</p>
+  <h4>Definisi &amp; notasi</h4><p>Q_min ≤ Q_op ≤ Q_max; P_motor ≥ P_runout; rujukan Dixon &amp; Hall (2013).</p>
+  <h4>Rumus &amp; prosedur</h4><p>Langkah 1) plot titik skenario terdingin, terpanas, dan aliran terendah di atas kurva vendor, 2) periksa suhu kenaikan cairan pada MCSF dan risiko kavitasi pada Q_max, 3) catat setiap peringatan yang wajib masuk SOP operasi.</p>
+  <h4>Contoh &amp; latihan</h4><p>Contoh: pompa minyak berat yang lancar pada suhu normal 60 °C dapat membuat motor trip seketika saat start-up dingin 25 °C akibat lonjakan viskositas dan torsi poros. Latihan: sebutkan dampak penurunan level tangki hisap hingga batas terendah terhadap margin NPSH.</p>
+  <h4>Batas Cakupan</h4><p>Tidak membahas simulasi dinamika transien lonjakan air (water hammer) skala jaringan penuh.</p>
+  <h4>Keterkaitan</h4><p>Melengkapi verifikasi lembar data vendor (Bab 8B dan 8D).</p>
+  <h4>Kesalahan umum</h4><p>Hanya memverifikasi satu titik beban normal dan mengabaikan kondisi gangguan sementara atau start-up.</p>
   </details>
-
   <details>
-  <summary><h3>D. Salah tafsir yang lazim mengenai seleksi dan retrofit turbomachinery: kriteria pemilihan</h3></summary>
-
+  <summary><h3>D. Dokumentasi Catatan Keputusan (Decision Log)</h3></summary>
+  <p><strong>Catatan:</strong> Fokus subbab ini adalah menyimpan alasan teknis dan bisnis di balik setiap pemilihan maupun penolakan opsi agar dapat ditelusuri di masa mendatang.</p>
   <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan seleksi dan retrofit turbomachinery: kriteria pemilihan secara tepat dalam rangkaian sejarah perkembangan pemahaman tentang seleksi dan retrofit turbomachinery: kriteria pemilihan. Keberhasilan subbab ini tampak ketika pembaca mengerjakan ulang pokok seleksi tanpa membuka contoh dan mampu menyebutkan syarat yang membuat pengerjaannya sah.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok salah tafsir yang lazim mengenai seleksi dalam sejarah perkembangan pemahaman tentang seleksi dan retrofit turbomachinery: kriteria pemilihan</li>
-    <li>Pokok retrofit turbomachinery: kriteria pemilihan pada subbab ini</li>
-    <li>Kerangka: surge pada kompresor: aliran balik berkala yang merusak; dimensi hitung terkait: kurva kinerja pompa: head, efisiensi, daya terhadap debit</li>
-    <li>Fokus bahasan: bagian pembentuknya beserta hubungan antarunsur</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Subbab ini membuka dengan menegaskan arti seleksi dan retrofit turbomachinery: kriteria pemilihan sebagaimana dirumuskan pakem kelompok Turbin, Pompa, dan Kompresor: kecepatan spesifik memilih jenis mesin untuk duty tertentu. Pembaca dikenalkan pada kosakata pokoknya — seleksi; retrofit turbomachinery: kriteria pemilihan — beserta notasi penulisannya sebelum masuk ke pengerjaan. Bila satu lambang muncul dalam dua konteks di sejarah perkembangan pemahaman tentang seleksi dan retrofit turbomachinery: kriteria pemilihan, perbedaannya ditandai secara eksplisit agar tidak terbawa keliru ke subbab berikutnya.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Kaidah hitung yang mengatur seleksi dan retrofit turbomachinery: kriteria pemilihan diringkas oleh pakem kelompok berikut: hukum afinitas: Q sebanding N, H sebanding N kuadrat, P sebanding N pangkat tiga. Subbab ini menurunkan kaidah itu dari definisi, lalu memakainya dalam prosedur baku berikut.</p>
-  <ul>
-    <li>Berangkat dari definisi seleksi dan retrofit turbomachinery: kriteria pemilihan pada label sebelumnya, tuliskan hubungan yang menghubungkan besaran diketahui dengan yang ditanyakan.</li>
-    <li>Susun data ke bentuk yang diminta kaidah (samakan satuan, rapikan tanda, kelompokkan suku sejenis bila ada).</li>
-    <li>Jalankan prosedur baris demi baris; di setiap pergantian baris, sebutkan kaidah yang dipakai agar pengerjaan dapat diaudit.</li>
-    <li>Nilai hasil dengan dua cara: taksiran kewajaran dan pengerjaan balik dari jawaban menuju data awal.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Contoh terpandu pada subbab ini menuntaskan satu kasus seleksi dari awal sampai akhir: rumusan soal, penerapan pakem surge pada kompresor: aliran balik berkala yang merusak pada seleksi dan retrofit turbomachinery: kriteria pemilihan, sampai penafsiran hasil — setiap baris hitungan diberi keterangan kaidah yang sedang dipakai.</p>
-  <ul>
-    <li>Kerjakan soal dengan pola contoh tetapi data seleksi yang baru; kunci hanya memuat hasil akhir, jadi langkah harus ditulis lengkap.</li>
-    <li>Buat satu soal setara tentang seleksi dan retrofit turbomachinery: kriteria pemilihan dari konteks bab ini, tukarkan dengan pembaca lain, dan nilai pengerjaannya memakai daftar periksa subbab ini.</li>
-    <li>Tutup subbab dengan satu soal campuran yang memadukan subbab ini dengan subbab sebelumnya dalam bab yang sama.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Ruang lingkup subbab ini ialah pokok judulnya di dalam sejarah perkembangan pemahaman tentang seleksi dan retrofit turbomachinery: kriteria pemilihan. Ruang subbab sebelumnya ("Penerapan seleksi dan retrofit turbomachinery: kriteria pemilihan pada kasus nyata") dan subbab berikutnya ("Pertanyaan terbuka terkait seleksi dan retrofit turbomachinery: kriteria pemilihan") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Penerapan seleksi dan retrofit turbomachinery: kriteria pemilihan pada kasus nyata" sebagai bekal masuk; tanpa bekal itu, seleksi dan retrofit turbomachinery: kriteria pemilihan kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Pertanyaan terbuka terkait seleksi dan retrofit turbomachinery: kriteria pemilihan", yang memakai pokok ini sebagai langkah awal pengerjaannya. Kedudukan subbab ini pada cabang Konversi Energi dan Termofluida ditopang oleh pakem kurva kinerja pompa: head, efisiensi, daya terhadap debit; dari simpul itulah jalur belajar diteruskan ke pokok lain yang memakai hasil seleksi dan retrofit turbomachinery: kriteria pemilihan sebagai bahan mentahnya.</p>
-
-  <h4>Kesalahan umum</h4>
-  <p>Notasi pada seleksi dan retrofit turbomachinery: kriteria pemilihan rawan disalahbaca ketika lambang yang sama dipakai untuk dua makna berbeda saat konteksnya bergeser di dalam sejarah perkembangan pemahaman tentang seleksi dan retrofit turbomachinery: kriteria pemilihan. Subbab ini menegaskan kembali arti tiap lambang saat pertama muncul, menekankan pakem hukum afinitas: Q sebanding N, H sebanding N kuadrat, P sebanding N pangkat tiga, dan menutup dengan daftar kekeliruan tulis yang wajib dihindari pembaca.</p>
-
+  <h4>Tujuan</h4><p>Menyimpan alasan teknis dan bisnis di balik setiap pemilihan maupun penolakan opsi agar dapat ditelusuri di masa mendatang.</p>
+  <h4>Poin bahasan</h4><p>Format catatan singkat: opsi yang dievaluasi, asumsi kunci, risiko yang diterima, nama pemberi persetujuan, dan tanggal keputusan.</p>
+  <h4>Definisi &amp; notasi</h4><p>Keterlacakan keputusan teknik (engineering traceability); rujukan Karassik et al. (2008).</p>
+  <h4>Rumus &amp; prosedur</h4><p>Langkah 1) catat setiap alasan teknis mengapa opsi termurah ditolak, 2) lampirkan bukti perhitungan LCC dan surat balasan klarifikasi vendor, 3) simpan di repositori proyek yang mudah diakses oleh generasi insinyur berikutnya.</p>
+  <h4>Contoh &amp; latihan</h4><p>Contoh: tiga tahun setelah retrofit, ketika auditor perusahaan mempertanyakan mengapa Pompa B dibeli lebih mahal 13.000 dolar AS dibanding Pompa A, catatan keputusan langsung membuktikan penghematan LCC sebesar 71.756 dolar AS dalam 10 tahun. Latihan: sebutkan tiga hal yang wajib tertulis bila tim memilih opsi revamp darurat alih-alih replacement.</p>
+  <h4>Batas Cakupan</h4><p>Tidak membahas aspek hukum penyimpanan arsip korporat.</p>
+  <h4>Keterkaitan</h4><p>Menutup tahap validasi desain sebelum menuju pedoman seleksi standar praktis (Bab 17).</p>
+  <h4>Kesalahan umum</h4><p>Menghapus catatan penolakan vendor kalah tender sehingga sulit menjawab pertanyaan audit internal di kemudian hari.</p>
   </details>
-
   <details>
-  <summary><h3>E. Pertanyaan terbuka terkait seleksi dan retrofit turbomachinery: kriteria pemilihan</h3></summary>
-
+  <summary><h3>E. Penutupan Gerbang (Gate Sign-Off) Menuju Eksekusi</h3></summary>
+  <p><strong>Catatan:</strong> Fokus subbab ini adalah memastikan tidak ada item terbuka kritis sebelum kontrak pembelian ditandatangani atau peralatan lama dibongkar.</p>
   <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan seleksi dan retrofit turbomachinery: kriteria pemilihan secara tepat dalam rangkaian sejarah perkembangan pemahaman tentang seleksi dan retrofit turbomachinery: kriteria pemilihan. Keberhasilan subbab ini tampak ketika pembaca mengerjakan ulang pokok seleksi tanpa membuka contoh dan mampu menyebutkan syarat yang membuat pengerjaannya sah.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok pertanyaan terbuka terkait seleksi dalam sejarah perkembangan pemahaman tentang seleksi dan retrofit turbomachinery: kriteria pemilihan</li>
-    <li>Pokok retrofit turbomachinery: kriteria pemilihan pada subbab ini</li>
-    <li>Kerangka: persamaan Euler turbomachine dari segitiga kecepatan; kerangka kerja terkait: hukum afinitas: Q sebanding N, H sebanding N kuadrat, P sebanding N pangkat tiga</li>
-    <li>Fokus bahasan: penerapannya pada contoh dalam bab yang sama</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Subbab ini membuka dengan menegaskan arti seleksi dan retrofit turbomachinery: kriteria pemilihan sebagaimana dirumuskan pakem kelompok Turbin, Pompa, dan Kompresor: titik kerja pompa adalah perpotongan kurva pompa dan sistem. Pembaca dikenalkan pada kosakata pokoknya — seleksi; retrofit turbomachinery: kriteria pemilihan — beserta notasi penulisannya sebelum masuk ke pengerjaan. Bila satu lambang muncul dalam dua konteks di sejarah perkembangan pemahaman tentang seleksi dan retrofit turbomachinery: kriteria pemilihan, perbedaannya ditandai secara eksplisit agar tidak terbawa keliru ke subbab berikutnya.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Kaidah hitung yang mengatur seleksi dan retrofit turbomachinery: kriteria pemilihan diringkas oleh pakem kelompok berikut: kurva kinerja pompa: head, efisiensi, daya terhadap debit. Subbab ini menurunkan kaidah itu dari definisi, lalu memakainya dalam prosedur baku berikut.</p>
-  <ul>
-    <li>Berangkat dari definisi seleksi dan retrofit turbomachinery: kriteria pemilihan pada label sebelumnya, tuliskan hubungan yang menghubungkan besaran diketahui dengan yang ditanyakan.</li>
-    <li>Susun data ke bentuk yang diminta kaidah (samakan satuan, rapikan tanda, kelompokkan suku sejenis bila ada).</li>
-    <li>Jalankan prosedur baris demi baris; di setiap pergantian baris, sebutkan kaidah yang dipakai agar pengerjaan dapat diaudit.</li>
-    <li>Nilai hasil dengan dua cara: taksiran kewajaran dan pengerjaan balik dari jawaban menuju data awal.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Contoh terpandu pada subbab ini menuntaskan satu kasus seleksi dari awal sampai akhir: rumusan soal, penerapan pakem NPSHa harus melebihi NPSHr agar tidak kavitasi pada seleksi dan retrofit turbomachinery: kriteria pemilihan, sampai penafsiran hasil — setiap baris hitungan diberi keterangan kaidah yang sedang dipakai.</p>
-  <ul>
-    <li>Kerjakan soal dengan pola contoh tetapi data seleksi yang baru; kunci hanya memuat hasil akhir, jadi langkah harus ditulis lengkap.</li>
-    <li>Buat satu soal setara tentang seleksi dan retrofit turbomachinery: kriteria pemilihan dari konteks bab ini, tukarkan dengan pembaca lain, dan nilai pengerjaannya memakai daftar periksa subbab ini.</li>
-    <li>Tutup subbab dengan satu soal campuran yang memadukan subbab ini dengan subbab sebelumnya dalam bab yang sama.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Ruang lingkup subbab ini ialah pokok judulnya di dalam sejarah perkembangan pemahaman tentang seleksi dan retrofit turbomachinery: kriteria pemilihan. Ruang subbab sebelumnya ("Salah tafsir yang lazim mengenai seleksi dan retrofit turbomachinery: kriteria pemilihan") dan subbab berikutnya ("Sejarah singkat pemahaman tentang seleksi dan retrofit turbomachinery: kriteria pemilihan") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Salah tafsir yang lazim mengenai seleksi dan retrofit turbomachinery: kriteria pemilihan" sebagai bekal masuk; tanpa bekal itu, seleksi dan retrofit turbomachinery: kriteria pemilihan kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Sejarah singkat pemahaman tentang seleksi dan retrofit turbomachinery: kriteria pemilihan", yang memakai pokok ini sebagai langkah awal pengerjaannya. Kedudukan subbab ini pada cabang Konversi Energi dan Termofluida ditopang oleh pakem hukum afinitas: Q sebanding N, H sebanding N kuadrat, P sebanding N pangkat tiga; dari simpul itulah jalur belajar diteruskan ke pokok lain yang memakai hasil seleksi dan retrofit turbomachinery: kriteria pemilihan sebagai bahan mentahnya.</p>
-
+  <h4>Tujuan</h4><p>Memastikan tidak ada item terbuka kritis sebelum kontrak pembelian ditandatangani atau peralatan lama dibongkar.</p>
+  <h4>Poin bahasan</h4><p>Kriteria lulus gerbang: data proses final, klarifikasi vendor selesai, LCC disetujui, ruang fisik terverifikasi, dan rencana uji FAT/SAT siap.</p>
+  <h4>Definisi &amp; notasi</h4><p>Checklist Go / No-Go proyek seleksi dan retrofit; rujukan Gülich (2020).</p>
+  <h4>Rumus &amp; prosedur</h4><p>Langkah 1) kumpulkan seluruh tanda tangan persetujuan teknis dari pimpinan disiplin, 2) beri tenggat jelas untuk item minor non-kritis yang masih tersisa, 3) terbitkan perintah kerja eksekusi atau pesanan pembelian.</p>
+  <h4>Contoh &amp; latihan</h4><p>Contoh: menahan persetujuan pembelian selama dua hari untuk menyelesaikan pertanyaan margin NPSH menyelamatkan proyek dari risiko kavitasi permanen yang nilainya ratusan kali lipat lebih mahal. Latihan: sebutkan satu item kritis yang mutlak harus menunda penerbitan pesanan pembelian jika belum terjawab vendor.</p>
+  <h4>Batas Cakupan</h4><p>Tidak membahas otorisasi batas nilai finansial dewan direksi.</p>
+  <h4>Keterkaitan</h4><p>Menyiapkan transisi menuju standar alur kerja lengkap di Bab 17–19.</p>
+  <h4>Kesalahan umum</h4><p>Menekan tim teknis menyetujui pembelian dengan catatan 'bisa diperbaiki sambil jalan' untuk parameter hidrolik inti.</p>
   </details>
-
-  <details>
-  <summary><h3>F. Sejarah singkat pemahaman tentang seleksi dan retrofit turbomachinery: kriteria pemilihan</h3></summary>
-
-  <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan seleksi dan retrofit turbomachinery: kriteria pemilihan secara tepat dalam rangkaian sejarah perkembangan pemahaman tentang seleksi dan retrofit turbomachinery: kriteria pemilihan. Pada akhir subbab, pembaca sanggup membedakan seleksi dari retrofit turbomachinery: kriteria pemilihan dan memilih pendekatan yang tepat untuk masing-masing di dalam sejarah perkembangan pemahaman tentang seleksi dan retrofit turbomachinery: kriteria pemilihan.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok sejarah singkat pemahaman tentang seleksi dalam sejarah perkembangan pemahaman tentang seleksi dan retrofit turbomachinery: kriteria pemilihan</li>
-    <li>Pokok retrofit turbomachinery: kriteria pemilihan pada subbab ini</li>
-    <li>Kerangka: persamaan Euler turbomachine dari segitiga kecepatan; dimensi hitung terkait: kurva kinerja pompa: head, efisiensi, daya terhadap debit</li>
-    <li>Fokus bahasan: batas penggunaannya di luar konteks bab ini</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Subbab ini membuka dengan menegaskan arti seleksi dan retrofit turbomachinery: kriteria pemilihan sebagaimana dirumuskan pakem kelompok Turbin, Pompa, dan Kompresor: kurva kinerja pompa: head, efisiensi, daya terhadap debit. Pembaca dikenalkan pada kosakata pokoknya — seleksi; retrofit turbomachinery: kriteria pemilihan — beserta notasi penulisannya sebelum masuk ke pengerjaan. Bila satu lambang muncul dalam dua konteks di sejarah perkembangan pemahaman tentang seleksi dan retrofit turbomachinery: kriteria pemilihan, perbedaannya ditandai secara eksplisit agar tidak terbawa keliru ke subbab berikutnya.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Kaidah hitung yang mengatur seleksi dan retrofit turbomachinery: kriteria pemilihan diringkas oleh pakem kelompok berikut: titik kerja pompa adalah perpotongan kurva pompa dan sistem. Subbab ini menurunkan kaidah itu dari definisi, lalu memakainya dalam prosedur baku berikut.</p>
-  <ul>
-    <li>Berangkat dari definisi seleksi dan retrofit turbomachinery: kriteria pemilihan pada label sebelumnya, tuliskan hubungan yang menghubungkan besaran diketahui dengan yang ditanyakan.</li>
-    <li>Susun data ke bentuk yang diminta kaidah (samakan satuan, rapikan tanda, kelompokkan suku sejenis bila ada).</li>
-    <li>Jalankan prosedur baris demi baris; di setiap pergantian baris, sebutkan kaidah yang dipakai agar pengerjaan dapat diaudit.</li>
-    <li>Nilai hasil dengan dua cara: taksiran kewajaran dan pengerjaan balik dari jawaban menuju data awal.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Contoh terpandu pada subbab ini menuntaskan satu kasus seleksi dari awal sampai akhir: rumusan soal, penerapan pakem surge pada kompresor: aliran balik berkala yang merusak pada seleksi dan retrofit turbomachinery: kriteria pemilihan, sampai penafsiran hasil — setiap baris hitungan diberi keterangan kaidah yang sedang dipakai.</p>
-  <ul>
-    <li>Kerjakan soal dengan pola contoh tetapi data seleksi yang baru; kunci hanya memuat hasil akhir, jadi langkah harus ditulis lengkap.</li>
-    <li>Buat satu soal setara tentang seleksi dan retrofit turbomachinery: kriteria pemilihan dari konteks bab ini, tukarkan dengan pembaca lain, dan nilai pengerjaannya memakai daftar periksa subbab ini.</li>
-    <li>Tutup subbab dengan satu soal campuran yang memadukan subbab ini dengan subbab sebelumnya dalam bab yang sama.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Ruang lingkup subbab ini ialah pokok judulnya di dalam sejarah perkembangan pemahaman tentang seleksi dan retrofit turbomachinery: kriteria pemilihan. Ruang subbab sebelumnya ("Pertanyaan terbuka terkait seleksi dan retrofit turbomachinery: kriteria pemilihan") dan subbab berikutnya ("Sintesis sementara mengenai seleksi dan retrofit turbomachinery: kriteria pemilihan") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Pertanyaan terbuka terkait seleksi dan retrofit turbomachinery: kriteria pemilihan" sebagai bekal masuk; tanpa bekal itu, seleksi dan retrofit turbomachinery: kriteria pemilihan kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Sintesis sementara mengenai seleksi dan retrofit turbomachinery: kriteria pemilihan", yang memakai pokok ini sebagai langkah awal pengerjaannya. Kedudukan subbab ini pada cabang Konversi Energi dan Termofluida ditopang oleh pakem hukum afinitas: Q sebanding N, H sebanding N kuadrat, P sebanding N pangkat tiga; dari simpul itulah jalur belajar diteruskan ke pokok lain yang memakai hasil seleksi dan retrofit turbomachinery: kriteria pemilihan sebagai bahan mentahnya.</p>
-
-  </details>
-
-  <details>
-  <summary><h3>G. Sintesis sementara mengenai seleksi dan retrofit turbomachinery: kriteria pemilihan</h3></summary>
-
-  <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan seleksi dan retrofit turbomachinery: kriteria pemilihan secara tepat dalam rangkaian sejarah perkembangan pemahaman tentang seleksi dan retrofit turbomachinery: kriteria pemilihan. Tujuan ini terukur dari langkah tertulis yang lengkap pada soal setara mengenai seleksi — bukan dari jawaban akhir yang ditebak tanpa alasan.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok sintesis sementara mengenai seleksi dalam sejarah perkembangan pemahaman tentang seleksi dan retrofit turbomachinery: kriteria pemilihan</li>
-    <li>Pokok retrofit turbomachinery: kriteria pemilihan pada subbab ini</li>
-    <li>Kerangka: NPSHa harus melebihi NPSHr agar tidak kavitasi; kerangka kerja terkait: hukum afinitas: Q sebanding N, H sebanding N kuadrat, P sebanding N pangkat tiga</li>
-    <li>Fokus bahasan: penerapannya pada contoh dalam bab yang sama</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Definisi kerja yang dipakai sejak subbab ini: seleksi dan retrofit turbomachinery: kriteria pemilihan dipahami mengikuti pakem kelompok Turbin, Pompa, dan Kompresor — NPSHa harus melebihi NPSHr agar tidak kavitasi. Pembaca dikenalkan pada kosakata pokoknya — seleksi; retrofit turbomachinery: kriteria pemilihan — beserta notasi penulisannya sebelum masuk ke pengerjaan. Bila satu lambang muncul dalam dua konteks di sejarah perkembangan pemahaman tentang seleksi dan retrofit turbomachinery: kriteria pemilihan, perbedaannya ditandai secara eksplisit agar tidak terbawa keliru ke subbab berikutnya.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Prosedur pada seleksi dan retrofit turbomachinery: kriteria pemilihan bertumpu pada pakem kelompok ini: persamaan Euler turbomachine dari segitiga kecepatan. Setiap pemakaiannya ditulis sebagai urutan langkah yang dapat diperiksa ulang oleh pembaca lain.</p>
-  <ul>
-    <li>Tulis ulang soal seleksi dan retrofit turbomachinery: kriteria pemilihan dengan kalimat sendiri: apa datanya, apa yang dicari.</li>
-    <li>Periksa syarat berlakunya pakem pada data tersebut dan tuliskan alasan pemilihan kaidahnya di tepi pengerjaan.</li>
-    <li>Kerjakan substitusi tahap demi tahap tanpa melompat baris, jaga konsistensi satuan dan tanda pada setiap baris.</li>
-    <li>Tutup dengan uji balik: cocokkan hasil terhadap taksiran awal dan terhadap bunyi pertanyaan semula.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Satu contoh penuh membuka subbab ini: dari situasi sejarah perkembangan pemahaman tentang seleksi dan retrofit turbomachinery: kriteria pemilihan diambil kasus yang memuat seleksi, lalu seleksi dan retrofit turbomachinery: kriteria pemilihan dikerjakan mengikuti pakem surge pada kompresor: aliran balik berkala yang merusak sampai diperoleh hasil yang ditafsirkan maknanya dalam situasi tersebut.</p>
-  <ul>
-    <li>Latihan meniru: selesaikan kasus sejajar dengan mengganti data seleksi dari contoh, tanpa mengubah urutan langkahnya.</li>
-    <li>Latihan mengubah: susun ulang kasusnya sehingga seleksi dan retrofit turbomachinery: kriteria pemilihan harus dimulai dari besaran yang berbeda, dan jelaskan penyesuaian langkahnya.</li>
-    <li>Latihan menilai: bandingkan dua pengerjaan yang sama-sama sampai ke jawaban; tentukan mana yang alasannya sah dan tulis dasar penilaiannya.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Di sini sejarah perkembangan pemahaman tentang seleksi dan retrofit turbomachinery: kriteria pemilihan dibatasi pada pokok judul subbab ini saja. Ruang subbab sebelumnya ("Sejarah singkat pemahaman tentang seleksi dan retrofit turbomachinery: kriteria pemilihan") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Sejarah singkat pemahaman tentang seleksi dan retrofit turbomachinery: kriteria pemilihan" sebagai bekal masuk; tanpa bekal itu, seleksi dan retrofit turbomachinery: kriteria pemilihan kehilangan titik berangkatnya. Sebagai subbab penutup bab, pokok ini merangkum bekal sejarah perkembangan pemahaman tentang seleksi dan retrofit turbomachinery: kriteria pemilihan untuk dipakai pada bab berikutnya, "Sejarah perkembangan pemahaman tentang LCC (life cycle cost)". Dalam susunan cabang Konversi Energi dan Termofluida, subbab ini menempati simpul yang menghubungkan sejarah perkembangan pemahaman tentang seleksi dan retrofit turbomachinery: kriteria pemilihan dengan pakem kecepatan spesifik memilih jenis mesin untuk duty tertentu; menguasainya membuat pakem-pakem tetangga dalam bab ini terbaca sebagai satu kesatuan.</p>
-
-  </details>
-
 </details>
 
 <details>
-<summary><h2>Bab 17: Sejarah perkembangan pemahaman tentang LCC (life cycle cost)</h2></summary>
-
-<p><em>Konteks bab:</em> Bab ini merupakan satu rangkaian bahasan dalam buku "Memilih dan Mengganti: Studi Kasus Seleksi dan Retrofit" (Bidang Teknik Mesin, cabang Konversi Energi dan Termofluida, kelompok Turbin, Pompa, dan Kompresor). Isi bab bergerak melalui penerapan LCC (life cycle cost) pada kasus nyata; Batas keabsahan dan kegagalan model LCC (life cycle cost); Salah tafsir yang lazim mengenai LCC (life cycle cost); Pertanyaan terbuka terkait LCC (life cycle cost). Uraian lengkapnya mengikuti Batas Cakupan buku yang tertulis pada awal berkas, dengan sejarah perkembangan pemahaman tentang LCC (life cycle cost) sebagai benang merah bahasannya.</p>
-
+<summary><h2>Bab 17: Panduan Praktis Memilih Kelas Mesin dari Data Cepat</h2></summary>
+<p><strong>Catatan:</strong> Bab ini merangkum pohon keputusan ringkas untuk memetakan parameter debit, head, rasio tekanan, dan sifat fluida ke kandidat jenis pompa atau kompresor yang tepat.</p>
   <details>
-  <summary><h3>A. Penerapan LCC (life cycle cost) pada kasus nyata</h3></summary>
-
+  <summary><h3>A. Peta Pemilihan Pompa Sentrifugal Berdasarkan Kecepatan Spesifik</h3></summary>
+  <p><strong>Catatan:</strong> Fokus subbab ini adalah mengarahkan pemilihan tipe radial, aliran campuran, atau aksial hanya dari perhitungan cepat N_s.</p>
   <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan LCC (life cycle cost) secara tepat dalam rangkaian sejarah perkembangan pemahaman tentang LCC (life cycle cost). Keberhasilan subbab ini tampak ketika pembaca mengerjakan ulang pokok LCC (life cycle cost) tanpa membuka contoh dan mampu menyebutkan syarat yang membuat pengerjaannya sah.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok penerapan LCC (life cycle cost) pada kasus nyata dalam sejarah perkembangan pemahaman tentang LCC (life cycle cost)</li>
-    <li>Kerangka: persamaan Euler turbomachine dari segitiga kecepatan; kerangka kerja terkait: surge pada kompresor: aliran balik berkala yang merusak</li>
-    <li>Fokus bahasan: cara memeriksa kebenaran hasil pada pokok ini</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Pengertian pokok yang dikunci di subbab ini ialah LCC (life cycle cost), dibaca persis dalam pakem kelompok Turbin, Pompa, dan Kompresor: persamaan Euler turbomachine dari segitiga kecepatan. Unsur istilah yang menyusunnya (LCC (life cycle cost)) diurai lebih dulu, sebab kekeliruan pada sejarah perkembangan pemahaman tentang LCC (life cycle cost) umumnya berawal dari istilah yang tertukar. Setiap lambang diperkenalkan bersama nama besaran dan satuannya, lalu dipertahankan maknanya sampai bab berakhir.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Rumus tumpuan subbab ini adalah pakem kelompok berikut: kurva kinerja pompa: head, efisiensi, daya terhadap debit. Hubungan itu dipakai hanya setelah syarat pada data terpenuhi, bukan dihafal lepas dari konteks LCC (life cycle cost).</p>
-  <ul>
-    <li>Catat besaran yang diketahui dan yang ditanyakan pada LCC (life cycle cost), lengkap dengan satuan dan tandanya.</li>
-    <li>Tentukan kaidah dari pakem di atas yang syaratnya cocok dengan data; bila syaratnya tidak terpenuhi, kembali ke definisi pada label sebelumnya.</li>
-    <li>Ganti nilai ke dalam rumus selangkah demi selangkah — satu baris untuk satu operasi — supaya titik kekeliruan mudah dilacak.</li>
-    <li>Periksa hasil dengan taksiran kasar dan dengan memasukkannya kembali ke hubungan awal; hasil baru diterima bila kedua pemeriksaan itu lolos.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Contoh yang dikerjakan sampai tuntas memakai sebuah soal terstruktur tentang sejarah perkembangan pemahaman tentang LCC (life cycle cost) yang memuat LCC (life cycle cost): diketahui dan ditanyakan ditulis lebih dulu, pakem hukum afinitas: Q sebanding N, H sebanding N kuadrat, P sebanding N pangkat tiga diterapkan pada LCC (life cycle cost) baris demi baris disertai alasan tiap langkah, dan hasil akhirnya ditafsirkan kembali ke bunyi soal — tidak berhenti pada angka.</p>
-  <ul>
-    <li>Soal tiruan: kerjakan kembali contoh dengan data pada LCC (life cycle cost) diganti; selesaikan sebelum membuka pembahasan.</li>
-    <li>Soal ubahan: tukar besaran yang ditanyakan pada LCC (life cycle cost), lalu tunjukkan langkah mana yang berubah karenanya.</li>
-    <li>Soal penalaran: periksa pengerjaan teman yang disediakan di subbab ini, temukan baris pertamanya yang keliru, dan perbaiki dengan alasan tertulis.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Di sini sejarah perkembangan pemahaman tentang LCC (life cycle cost) dibatasi pada pokok judul subbab ini saja. Ruang subbab berikutnya ("Batas keabsahan dan kegagalan model LCC (life cycle cost)") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Sebagai subbab pembuka, LCC (life cycle cost) meletakkan bekal bagi seluruh rangkaian sejarah perkembangan pemahaman tentang LCC (life cycle cost). Ke depan, hasilnya diteruskan ke "Batas keabsahan dan kegagalan model LCC (life cycle cost)", yang memakai pokok ini sebagai langkah awal pengerjaannya. Pada peta cabang Konversi Energi dan Termofluida, pokok ini bertumpu pada pakem NPSHa harus melebihi NPSHr agar tidak kavitasi dan menjadi prasyarat membaca pakem lain dalam bab yang sama.</p>
-
-  <h4>Kesalahan umum</h4>
-  <p>Kekeliruan yang paling sering muncul pada LCC (life cycle cost) ialah melompat ke hitungan sebelum memeriksa syarat kaidah yang dipakai (kurva kinerja pompa: head, efisiensi, daya terhadap debit); hasilnya tampak rapi padahal tidak berlaku. Subbab ini menandai titik periksa syarat itu secara eksplisit dan menampilkan satu pengerjaan keliru yang lalu diperbaiki baris demi baris.</p>
-
+  <h4>Tujuan</h4><p>Mengarahkan pemilihan tipe radial, aliran campuran, atau aksial hanya dari perhitungan cepat N_s.</p>
+  <h4>Poin bahasan</h4><p>Hubungan langsung angka N_s terhadap bentuk geometri impeller, bentuk kurva daya, dan prosedur start-up katup.</p>
+  <h4>Definisi &amp; notasi</h4><p>N_s = N · √Q / H^0,75 (rpm, m^3/s, m); rujukan Gülich (2020).</p>
+  <h4>Rumus &amp; prosedur</h4><p>Langkah 1) hitung nilai N_s dari Q, H, dan kecepatan putar standar motor listrik (misal 1.480 atau 2.980 rpm pada 50 Hz), 2) jika N_s di bawah 10 pertimbangkan pompa perpindahan positif atau multi-tingkat, 3) pilih radial, mixed, atau aksial sesuai rentang N_s.</p>
+  <h4>Contoh &amp; latihan</h4><p>Contoh: nilai N_s = 4,2 pada BFP satu tingkat menandakan kebutuhan multi-tingkat (10 tingkat → N_s = 23,6 radial), sementara pompa air pendingin berkapasitas besar menghasilkan N_s = 177,3 (aliran campuran/aksial). Latihan: hitung N_s untuk pompa air bersih Q=0,05 m^3/s, H=40 m, dan N=2.950 rpm.</p>
+  <h4>Batas Cakupan</h4><p>Tidak membahas pompa jet, pompa vakum cincin cair, maupun pompa elektromagnetik khusus.</p>
+  <h4>Keterkaitan</h4><p>Menyederhanakan konsep N_s dari Bab 2 menjadi alat bantu meja kerja.</p>
+  <h4>Kesalahan umum</h4><p>Memilih jumlah tingkat pompa hanya berdasarkan tebakan katalog tanpa memeriksa apakah N_s per tingkat berada di pita efisiensi tinggi.</p>
   </details>
-
   <details>
-  <summary><h3>B. Batas keabsahan dan kegagalan model LCC (life cycle cost)</h3></summary>
-
+  <summary><h3>B. Kapan Memilih Pompa Perpindahan Positif (PD) vs Sentrifugal</h3></summary>
+  <p><strong>Catatan:</strong> Fokus subbab ini adalah menentukan batas aliran kecil, head sangat tinggi, atau viskositas pekat di mana pompa sentrifugal menjadi tidak efisien.</p>
   <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan LCC (life cycle cost) secara tepat dalam rangkaian sejarah perkembangan pemahaman tentang LCC (life cycle cost). Pembaca dinyatakan tuntas bila sanggup memeriksa kewajaran hasil LCC (life cycle cost) dan menunjukkan letak kekeliruan pada pengerjaan yang sengaja dibuat menyimpang.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok batas keabsahan dalam sejarah perkembangan pemahaman tentang LCC (life cycle cost)</li>
-    <li>Pokok kegagalan model LCC (life cycle cost) pada subbab ini</li>
-    <li>Kerangka: NPSHa harus melebihi NPSHr agar tidak kavitasi; dimensi hitung terkait: hukum afinitas: Q sebanding N, H sebanding N kuadrat, P sebanding N pangkat tiga</li>
-    <li>Fokus bahasan: butir yang diteruskan dari pokok ini ke subbab berikutnya</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Subbab ini membuka dengan menegaskan arti LCC (life cycle cost) sebagaimana dirumuskan pakem kelompok Turbin, Pompa, dan Kompresor: titik kerja pompa adalah perpotongan kurva pompa dan sistem. Unsur istilah yang menyusunnya (LCC (life cycle cost)) diurai lebih dulu, sebab kekeliruan pada sejarah perkembangan pemahaman tentang LCC (life cycle cost) umumnya berawal dari istilah yang tertukar. Setiap lambang diperkenalkan bersama nama besaran dan satuannya, lalu dipertahankan maknanya sampai bab berakhir.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Kaidah hitung yang mengatur LCC (life cycle cost) diringkas oleh pakem kelompok berikut: kurva kinerja pompa: head, efisiensi, daya terhadap debit. Subbab ini menurunkan kaidah itu dari definisi, lalu memakainya dalam prosedur baku berikut.</p>
-  <ul>
-    <li>Berangkat dari definisi LCC (life cycle cost) pada label sebelumnya, tuliskan hubungan yang menghubungkan besaran diketahui dengan yang ditanyakan.</li>
-    <li>Susun data ke bentuk yang diminta kaidah (samakan satuan, rapikan tanda, kelompokkan suku sejenis bila ada).</li>
-    <li>Jalankan prosedur baris demi baris; di setiap pergantian baris, sebutkan kaidah yang dipakai agar pengerjaan dapat diaudit.</li>
-    <li>Nilai hasil dengan dua cara: taksiran kewajaran dan pengerjaan balik dari jawaban menuju data awal.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Contoh terpandu pada subbab ini menuntaskan satu kasus LCC (life cycle cost) dari awal sampai akhir: rumusan soal, penerapan pakem NPSHa harus melebihi NPSHr agar tidak kavitasi pada LCC (life cycle cost), sampai penafsiran hasil — setiap baris hitungan diberi keterangan kaidah yang sedang dipakai.</p>
-  <ul>
-    <li>Kerjakan soal dengan pola contoh tetapi data LCC (life cycle cost) yang baru; kunci hanya memuat hasil akhir, jadi langkah harus ditulis lengkap.</li>
-    <li>Buat satu soal setara tentang LCC (life cycle cost) dari konteks bab ini, tukarkan dengan pembaca lain, dan nilai pengerjaannya memakai daftar periksa subbab ini.</li>
-    <li>Tutup subbab dengan satu soal campuran yang memadukan subbab ini dengan subbab sebelumnya dalam bab yang sama.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Di sini sejarah perkembangan pemahaman tentang LCC (life cycle cost) dibatasi pada pokok judul subbab ini saja. Ruang subbab sebelumnya ("Penerapan LCC (life cycle cost) pada kasus nyata") dan subbab berikutnya ("Salah tafsir yang lazim mengenai LCC (life cycle cost)") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Penerapan LCC (life cycle cost) pada kasus nyata" sebagai bekal masuk; tanpa bekal itu, LCC (life cycle cost) kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Salah tafsir yang lazim mengenai LCC (life cycle cost)", yang memakai pokok ini sebagai langkah awal pengerjaannya. Kedudukan subbab ini pada cabang Konversi Energi dan Termofluida ditopang oleh pakem kecepatan spesifik memilih jenis mesin untuk duty tertentu; dari simpul itulah jalur belajar diteruskan ke pokok lain yang memakai hasil LCC (life cycle cost) sebagai bahan mentahnya.</p>
-
+  <h4>Tujuan</h4><p>Menentukan batas aliran kecil, head sangat tinggi, atau viskositas pekat di mana pompa sentrifugal menjadi tidak efisien.</p>
+  <h4>Poin bahasan</h4><p>Perbandingan pompa roda gigi/ulir/piston terhadap pompa sentrifugal pada fluida kental, kebutuhan dosis akurat, dan head berubah.</p>
+  <h4>Definisi &amp; notasi</h4><p>Koreksi viskositas ν (cSt) pada pompa sentrifugal; rujukan Karassik et al. (2008).</p>
+  <h4>Rumus &amp; prosedur</h4><p>Langkah 1) cek nilai viskositas fluida pada suhu operasi terdingin, 2) periksa apakah tekanan sistem sering berubah namun debit wajib tetap konstan, 3) bila debit sangat kecil dan head tinggi, pertimbangkan pompa PD dengan katup pelepas tekanan (relief valve).</p>
+  <h4>Contoh &amp; latihan</h4><p>Contoh: memompa oli pelumas berat berviskositas 300 cSt dengan pompa sentrifugal biasa membuat efisiensi merosot di bawah 30%, sedangkan pompa sekrup (screw pump) mempertahankan aliran stabil dan efisiensi jauh lebih tinggi. Latihan: sebutkan satu perangkat keselamatan wajib yang harus dipasang pada saluran buang pompa PD.</p>
+  <h4>Batas Cakupan</h4><p>Tidak membahas desain katup check bola dan diafragma pompa dosis mikro.</p>
+  <h4>Keterkaitan</h4><p>Melengkapi cabang alternatif seleksi dari Bab 1 dan Bab 17A.</p>
+  <h4>Kesalahan umum</h4><p>Memasang pompa perpindahan positif tanpa katup pengaman tekanan berlebih sehingga pipa pecah saat katup keluar tertutup.</p>
   </details>
-
   <details>
-  <summary><h3>C. Salah tafsir yang lazim mengenai LCC (life cycle cost)</h3></summary>
-
+  <summary><h3>C. Pemetaan Kompresor: Sentrifugal vs Aksial vs Torak (Reciprocating)</h3></summary>
+  <p><strong>Catatan:</strong> Fokus subbab ini adalah memilih keluarga kompresor gas berdasarkan rasio tekanan, laju aliran volumetrik, dan variasi berat molekul gas.</p>
   <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan LCC (life cycle cost) secara tepat dalam rangkaian sejarah perkembangan pemahaman tentang LCC (life cycle cost). Tujuan ini terukur dari langkah tertulis yang lengkap pada soal setara mengenai LCC (life cycle cost) — bukan dari jawaban akhir yang ditebak tanpa alasan.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok salah tafsir yang lazim mengenai LCC (life cycle cost) dalam sejarah perkembangan pemahaman tentang LCC (life cycle cost)</li>
-    <li>Kerangka: NPSHa harus melebihi NPSHr agar tidak kavitasi; dimensi hitung terkait: persamaan Euler turbomachine dari segitiga kecepatan</li>
-    <li>Fokus bahasan: penerapannya pada contoh dalam bab yang sama</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Definisi kerja yang dipakai sejak subbab ini: LCC (life cycle cost) dipahami mengikuti pakem kelompok Turbin, Pompa, dan Kompresor — kurva kinerja pompa: head, efisiensi, daya terhadap debit. Unsur istilah yang menyusunnya (LCC (life cycle cost)) diurai lebih dulu, sebab kekeliruan pada sejarah perkembangan pemahaman tentang LCC (life cycle cost) umumnya berawal dari istilah yang tertukar. Setiap lambang diperkenalkan bersama nama besaran dan satuannya, lalu dipertahankan maknanya sampai bab berakhir.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Prosedur pada LCC (life cycle cost) bertumpu pada pakem kelompok ini: titik kerja pompa adalah perpotongan kurva pompa dan sistem. Setiap pemakaiannya ditulis sebagai urutan langkah yang dapat diperiksa ulang oleh pembaca lain.</p>
-  <ul>
-    <li>Tulis ulang soal LCC (life cycle cost) dengan kalimat sendiri: apa datanya, apa yang dicari.</li>
-    <li>Periksa syarat berlakunya pakem pada data tersebut dan tuliskan alasan pemilihan kaidahnya di tepi pengerjaan.</li>
-    <li>Kerjakan substitusi tahap demi tahap tanpa melompat baris, jaga konsistensi satuan dan tanda pada setiap baris.</li>
-    <li>Tutup dengan uji balik: cocokkan hasil terhadap taksiran awal dan terhadap bunyi pertanyaan semula.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Satu contoh penuh membuka subbab ini: dari situasi sejarah perkembangan pemahaman tentang LCC (life cycle cost) diambil kasus yang memuat LCC (life cycle cost), lalu LCC (life cycle cost) dikerjakan mengikuti pakem surge pada kompresor: aliran balik berkala yang merusak sampai diperoleh hasil yang ditafsirkan maknanya dalam situasi tersebut.</p>
-  <ul>
-    <li>Latihan meniru: selesaikan kasus sejajar dengan mengganti data LCC (life cycle cost) dari contoh, tanpa mengubah urutan langkahnya.</li>
-    <li>Latihan mengubah: susun ulang kasusnya sehingga LCC (life cycle cost) harus dimulai dari besaran yang berbeda, dan jelaskan penyesuaian langkahnya.</li>
-    <li>Latihan menilai: bandingkan dua pengerjaan yang sama-sama sampai ke jawaban; tentukan mana yang alasannya sah dan tulis dasar penilaiannya.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Ruang lingkup subbab ini ialah pokok judulnya di dalam sejarah perkembangan pemahaman tentang LCC (life cycle cost). Ruang subbab sebelumnya ("Batas keabsahan dan kegagalan model LCC (life cycle cost)") dan subbab berikutnya ("Pertanyaan terbuka terkait LCC (life cycle cost)") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Batas keabsahan dan kegagalan model LCC (life cycle cost)" sebagai bekal masuk; tanpa bekal itu, LCC (life cycle cost) kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Pertanyaan terbuka terkait LCC (life cycle cost)", yang memakai pokok ini sebagai langkah awal pengerjaannya. Dalam susunan cabang Konversi Energi dan Termofluida, subbab ini menempati simpul yang menghubungkan sejarah perkembangan pemahaman tentang LCC (life cycle cost) dengan pakem kecepatan spesifik memilih jenis mesin untuk duty tertentu; menguasainya membuat pakem-pakem tetangga dalam bab ini terbaca sebagai satu kesatuan.</p>
-
-  <h4>Kesalahan umum</h4>
-  <p>Pada LCC (life cycle cost), kekeliruan khas pembaca adalah tertukar antara LCC (life cycle cost) dan pokok tetangga dalam bab yang sama, serta lalai menuliskan satuan atau tanda pada hasil antara. Karena itu subbab ini meletakkan dua pengerjaan berdampingan — yang keliru dan yang benar — dan meminta pembaca menemukan baris pertama yang menyimpang sebelum membaca perbaikannya.</p>
-
+  <h4>Tujuan</h4><p>Memilih keluarga kompresor gas berdasarkan rasio tekanan, laju aliran volumetrik, dan variasi berat molekul gas.</p>
+  <h4>Poin bahasan</h4><p>Kelebihan kompresor sentrifugal untuk aliran menengah–besar kontinu, aksial untuk debit raksasa rasio rendah, serta torak untuk debit kecil tekanan ekstrem.</p>
+  <h4>Definisi &amp; notasi</h4><p>Q volumetrik aktual (ACFM/m^3/h) dan rasio tekanan PR; rujukan Dixon &amp; Hall (2013).</p>
+  <h4>Rumus &amp; prosedur</h4><p>Langkah 1) konversi laju aliran massa menjadi laju aliran volumetrik pada kondisi masuk aktual, 2) tentukan rasio tekanan total yang dibutuhkan, 3) evaluasi apakah komposisi gas sering berubah drastis.</p>
+  <h4>Contoh &amp; latihan</h4><p>Contoh: aplikasi pengisian gas CNG bertekanan 250 bar pada debit rendah mutlak lebih cocok menggunakan kompresor torak multi-tingkat dibanding sentrifugal, sedangkan pipa gas alam aliran sangat besar memilih kompresor sentrifugal. Latihan: sebutkan mengapa kompresor aksial jarang dipakai bila pabrik menghadapi variasi aliran harian yang sangat lebar.</p>
+  <h4>Batas Cakupan</h4><p>Tidak membahas kompresor gulir (scroll) atau pendingin domestik skala kecil.</p>
+  <h4>Keterkaitan</h4><p>Menyajikan panduan cepat yang melengkapi studi kasus gas Bab 6 dan Bab 10.</p>
+  <h4>Kesalahan umum</h4><p>Menggunakan laju aliran standar (Nm^3/h) secara mentah alih-alih debit aktual pada kondisi tekanan masuk saat memilih kompresor.</p>
   </details>
-
   <details>
-  <summary><h3>D. Pertanyaan terbuka terkait LCC (life cycle cost)</h3></summary>
-
+  <summary><h3>D. Daftar Pertimbangan Khusus: Turbin Uap dan Turbin Gas Retrofit</h3></summary>
+  <p><strong>Catatan:</strong> Fokus subbab ini adalah mengenali batasan dasar saat mengevaluasi peningkatan efisiensi penggerak mekanis atau penggantian turbin penggerak.</p>
   <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan LCC (life cycle cost) secara tepat dalam rangkaian sejarah perkembangan pemahaman tentang LCC (life cycle cost). Pada akhir subbab, pembaca sanggup membedakan LCC (life cycle cost) dari pokok tetangga dalam bab yang sama dan memilih pendekatan yang tepat untuk masing-masing di dalam sejarah perkembangan pemahaman tentang LCC (life cycle cost).</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok pertanyaan terbuka terkait LCC (life cycle cost) dalam sejarah perkembangan pemahaman tentang LCC (life cycle cost)</li>
-    <li>Kerangka: surge pada kompresor: aliran balik berkala yang merusak; kerangka kerja terkait: kecepatan spesifik memilih jenis mesin untuk duty tertentu</li>
-    <li>Fokus bahasan: butir yang diteruskan dari pokok ini ke subbab berikutnya</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Definisi kerja yang dipakai sejak subbab ini: LCC (life cycle cost) dipahami mengikuti pakem kelompok Turbin, Pompa, dan Kompresor — NPSHa harus melebihi NPSHr agar tidak kavitasi. Pembaca dikenalkan pada kosakata pokoknya — LCC (life cycle cost) — beserta notasi penulisannya sebelum masuk ke pengerjaan. Bila satu lambang muncul dalam dua konteks di sejarah perkembangan pemahaman tentang LCC (life cycle cost), perbedaannya ditandai secara eksplisit agar tidak terbawa keliru ke subbab berikutnya.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Prosedur pada LCC (life cycle cost) bertumpu pada pakem kelompok ini: hukum afinitas: Q sebanding N, H sebanding N kuadrat, P sebanding N pangkat tiga. Setiap pemakaiannya ditulis sebagai urutan langkah yang dapat diperiksa ulang oleh pembaca lain.</p>
-  <ul>
-    <li>Tulis ulang soal LCC (life cycle cost) dengan kalimat sendiri: apa datanya, apa yang dicari.</li>
-    <li>Periksa syarat berlakunya pakem pada data tersebut dan tuliskan alasan pemilihan kaidahnya di tepi pengerjaan.</li>
-    <li>Kerjakan substitusi tahap demi tahap tanpa melompat baris, jaga konsistensi satuan dan tanda pada setiap baris.</li>
-    <li>Tutup dengan uji balik: cocokkan hasil terhadap taksiran awal dan terhadap bunyi pertanyaan semula.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Satu contoh penuh membuka subbab ini: dari situasi sejarah perkembangan pemahaman tentang LCC (life cycle cost) diambil kasus yang memuat LCC (life cycle cost), lalu LCC (life cycle cost) dikerjakan mengikuti pakem kecepatan spesifik memilih jenis mesin untuk duty tertentu sampai diperoleh hasil yang ditafsirkan maknanya dalam situasi tersebut.</p>
-  <ul>
-    <li>Latihan meniru: selesaikan kasus sejajar dengan mengganti data LCC (life cycle cost) dari contoh, tanpa mengubah urutan langkahnya.</li>
-    <li>Latihan mengubah: susun ulang kasusnya sehingga LCC (life cycle cost) harus dimulai dari besaran yang berbeda, dan jelaskan penyesuaian langkahnya.</li>
-    <li>Latihan menilai: bandingkan dua pengerjaan yang sama-sama sampai ke jawaban; tentukan mana yang alasannya sah dan tulis dasar penilaiannya.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Ruang lingkup subbab ini ialah pokok judulnya di dalam sejarah perkembangan pemahaman tentang LCC (life cycle cost). Ruang subbab sebelumnya ("Salah tafsir yang lazim mengenai LCC (life cycle cost)") dan subbab berikutnya ("Teknik pengukuran yang terkait dengan LCC (life cycle cost)") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Salah tafsir yang lazim mengenai LCC (life cycle cost)" sebagai bekal masuk; tanpa bekal itu, LCC (life cycle cost) kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Teknik pengukuran yang terkait dengan LCC (life cycle cost)", yang memakai pokok ini sebagai langkah awal pengerjaannya. Dalam susunan cabang Konversi Energi dan Termofluida, subbab ini menempati simpul yang menghubungkan sejarah perkembangan pemahaman tentang LCC (life cycle cost) dengan pakem surge pada kompresor: aliran balik berkala yang merusak; menguasainya membuat pakem-pakem tetangga dalam bab ini terbaca sebagai satu kesatuan.</p>
-
+  <h4>Tujuan</h4><p>Mengenali batasan dasar saat mengevaluasi peningkatan efisiensi penggerak mekanis atau penggantian turbin penggerak.</p>
+  <h4>Poin bahasan</h4><p>Evaluasi ketersediaan uap sisa proses (back-pressure vs condensing turbine) serta kesesuaian putaran keluar dengan mesin yang digerakkan.</p>
+  <h4>Definisi &amp; notasi</h4><p>Steam rate (kg/kWh) dan heat rate (kJ/kWh); rujukan Dixon &amp; Hall (2013).</p>
+  <h4>Rumus &amp; prosedur</h4><p>Langkah 1) identifikasi apakah pabrik memiliki uap berlebih yang dibuang melalui katup penurun tekanan (PRV), 2) nilai peluang mengganti PRV dengan turbin uap penggerak pompa kritis, 3) periksa kebutuhan gearbox dan keandalan pasokan uap.</p>
+  <h4>Contoh &amp; latihan</h4><p>Contoh: mengganti katup penurun tekanan uap jenuh 15 bar ke 4 bar dengan turbin uap back-pressure mampu menghasilkan daya poros untuk pompa proses sambil tetap memenuhi kebutuhan panas uap pabrik. Latihan: sebutkan satu risiko utama jika pasokan uap proses sering terganggu saat start-up pabrik.</p>
+  <h4>Batas Cakupan</h4><p>Tidak membahas perancangan ruang bakar, material sudu kristal tunggal, maupun pendinginan film turbin gas.</p>
+  <h4>Keterkaitan</h4><p>Menghubungkan opsi penggerak pada Bab 9–10 dengan peluang integrasi energi pabrik.</p>
+  <h4>Kesalahan umum</h4><p>Memasang turbin uap penggerak tunggal tanpa pompa cadangan bermotor listrik saat pasokan boiler sedang pemeliharaan.</p>
   </details>
-
   <details>
-  <summary><h3>E. Teknik pengukuran yang terkait dengan LCC (life cycle cost)</h3></summary>
-
+  <summary><h3>E. Matriks Referensi Cepat Dokumen dan Data Minimum Sebelum Tender</h3></summary>
+  <p><strong>Catatan:</strong> Fokus subbab ini adalah merangkum satu daftar isian standar agar permintaan penawaran (RFQ) ke vendor lengkap sejak pengiriman pertama.</p>
   <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan LCC (life cycle cost) secara tepat dalam rangkaian sejarah perkembangan pemahaman tentang LCC (life cycle cost). Pada akhir subbab, pembaca sanggup membedakan LCC (life cycle cost) dari pokok tetangga dalam bab yang sama dan memilih pendekatan yang tepat untuk masing-masing di dalam sejarah perkembangan pemahaman tentang LCC (life cycle cost).</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok teknik pengukuran yang terkait dengan LCC (life cycle cost) dalam sejarah perkembangan pemahaman tentang LCC (life cycle cost)</li>
-    <li>Kerangka: hukum afinitas: Q sebanding N, H sebanding N kuadrat, P sebanding N pangkat tiga; kerangka kerja terkait: kurva kinerja pompa: head, efisiensi, daya terhadap debit</li>
-    <li>Fokus bahasan: bagian pembentuknya beserta hubungan antarunsur</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Definisi kerja yang dipakai sejak subbab ini: LCC (life cycle cost) dipahami mengikuti pakem kelompok Turbin, Pompa, dan Kompresor — hukum afinitas: Q sebanding N, H sebanding N kuadrat, P sebanding N pangkat tiga. Unsur istilah yang menyusunnya (LCC (life cycle cost)) diurai lebih dulu, sebab kekeliruan pada sejarah perkembangan pemahaman tentang LCC (life cycle cost) umumnya berawal dari istilah yang tertukar. Setiap lambang diperkenalkan bersama nama besaran dan satuannya, lalu dipertahankan maknanya sampai bab berakhir.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Prosedur pada LCC (life cycle cost) bertumpu pada pakem kelompok ini: surge pada kompresor: aliran balik berkala yang merusak. Setiap pemakaiannya ditulis sebagai urutan langkah yang dapat diperiksa ulang oleh pembaca lain.</p>
-  <ul>
-    <li>Tulis ulang soal LCC (life cycle cost) dengan kalimat sendiri: apa datanya, apa yang dicari.</li>
-    <li>Periksa syarat berlakunya pakem pada data tersebut dan tuliskan alasan pemilihan kaidahnya di tepi pengerjaan.</li>
-    <li>Kerjakan substitusi tahap demi tahap tanpa melompat baris, jaga konsistensi satuan dan tanda pada setiap baris.</li>
-    <li>Tutup dengan uji balik: cocokkan hasil terhadap taksiran awal dan terhadap bunyi pertanyaan semula.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Satu contoh penuh membuka subbab ini: dari situasi sejarah perkembangan pemahaman tentang LCC (life cycle cost) diambil kasus yang memuat LCC (life cycle cost), lalu LCC (life cycle cost) dikerjakan mengikuti pakem kecepatan spesifik memilih jenis mesin untuk duty tertentu sampai diperoleh hasil yang ditafsirkan maknanya dalam situasi tersebut.</p>
-  <ul>
-    <li>Latihan meniru: selesaikan kasus sejajar dengan mengganti data LCC (life cycle cost) dari contoh, tanpa mengubah urutan langkahnya.</li>
-    <li>Latihan mengubah: susun ulang kasusnya sehingga LCC (life cycle cost) harus dimulai dari besaran yang berbeda, dan jelaskan penyesuaian langkahnya.</li>
-    <li>Latihan menilai: bandingkan dua pengerjaan yang sama-sama sampai ke jawaban; tentukan mana yang alasannya sah dan tulis dasar penilaiannya.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Subbab ini hanya membahas pokok pada judulnya dalam sejarah perkembangan pemahaman tentang LCC (life cycle cost). Ruang subbab sebelumnya ("Pertanyaan terbuka terkait LCC (life cycle cost)") dan subbab berikutnya ("Sintesis sementara mengenai LCC (life cycle cost)") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Pertanyaan terbuka terkait LCC (life cycle cost)" sebagai bekal masuk; tanpa bekal itu, LCC (life cycle cost) kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Sintesis sementara mengenai LCC (life cycle cost)", yang memakai pokok ini sebagai langkah awal pengerjaannya. Dalam susunan cabang Konversi Energi dan Termofluida, subbab ini menempati simpul yang menghubungkan sejarah perkembangan pemahaman tentang LCC (life cycle cost) dengan pakem NPSHa harus melebihi NPSHr agar tidak kavitasi; menguasainya membuat pakem-pakem tetangga dalam bab ini terbaca sebagai satu kesatuan.</p>
-
-  <h4>Kesalahan umum</h4>
-  <p>Pada LCC (life cycle cost), kekeliruan khas pembaca adalah tertukar antara LCC (life cycle cost) dan pokok tetangga dalam bab yang sama, serta lalai menuliskan satuan atau tanda pada hasil antara. Karena itu subbab ini meletakkan dua pengerjaan berdampingan — yang keliru dan yang benar — dan meminta pembaca menemukan baris pertama yang menyimpang sebelum membaca perbaikannya.</p>
-
+  <h4>Tujuan</h4><p>Merangkum satu daftar isian standar agar permintaan penawaran (RFQ) ke vendor lengkap sejak pengiriman pertama.</p>
+  <h4>Poin bahasan</h4><p>Kelengkapan parameter wajib: fluida, T, P_in, P_out, Q_min/norm/max, NPSH_A, klasifikasi area bahaya, utilitas listrik, dan target umur.</p>
+  <h4>Definisi &amp; notasi</h4><p>RFQ = Request for Quotation; daftar periksa pra-tender; rujukan Karassik et al. (2008).</p>
+  <h4>Rumus &amp; prosedur</h4><p>Langkah 1) isi setiap baris lembar spesifikasi dengan angka berbasis data aktual, 2) tandai dengan jelas bagian mana yang wajib diisi vendor, 3) lampirkan sketsa tata letak ruang dan titik sambung pipa yang ada.</p>
+  <h4>Contoh &amp; latihan</h4><p>Contoh: menyertakan informasi ketinggian permukaan laut lokasi proyek mencegah vendor salah menghitung tekanan atmosfer lokal saat memeriksa margin NPSH dan rasio tekanan kompresor. Latihan: tambahkan dua parameter lingkungan lokal Indonesia yang wajib diinformasikan kepada vendor luar negeri.</p>
+  <h4>Batas Cakupan</h4><p>Tidak menggantikan format standar lembaran data API/ISO resmi.</p>
+  <h4>Keterkaitan</h4><p>Menjadi jembatan penutup sebelum pembahasan manajemen proyek retrofit (Bab 18).</p>
+  <h4>Kesalahan umum</h4><p>Mengirim permintaan penawaran dengan informasi suhu ambien default 20 °C untuk pabrik tropis yang suhu siangnya mencapai 36 °C.</p>
   </details>
-
-  <details>
-  <summary><h3>F. Sintesis sementara mengenai LCC (life cycle cost)</h3></summary>
-
-  <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan LCC (life cycle cost) secara tepat dalam rangkaian sejarah perkembangan pemahaman tentang LCC (life cycle cost). Pembaca dinyatakan tuntas bila sanggup memeriksa kewajaran hasil LCC (life cycle cost) dan menunjukkan letak kekeliruan pada pengerjaan yang sengaja dibuat menyimpang.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok sintesis sementara mengenai LCC (life cycle cost) dalam sejarah perkembangan pemahaman tentang LCC (life cycle cost)</li>
-    <li>Kerangka: titik kerja pompa adalah perpotongan kurva pompa dan sistem; kerangka kerja terkait: hukum afinitas: Q sebanding N, H sebanding N kuadrat, P sebanding N pangkat tiga</li>
-    <li>Fokus bahasan: kesalahan tafsir yang paling sering muncul pada pokok ini</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Definisi kerja yang dipakai sejak subbab ini: LCC (life cycle cost) dipahami mengikuti pakem kelompok Turbin, Pompa, dan Kompresor — kurva kinerja pompa: head, efisiensi, daya terhadap debit. Unsur istilah yang menyusunnya (LCC (life cycle cost)) diurai lebih dulu, sebab kekeliruan pada sejarah perkembangan pemahaman tentang LCC (life cycle cost) umumnya berawal dari istilah yang tertukar. Setiap lambang diperkenalkan bersama nama besaran dan satuannya, lalu dipertahankan maknanya sampai bab berakhir.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Prosedur pada LCC (life cycle cost) bertumpu pada pakem kelompok ini: surge pada kompresor: aliran balik berkala yang merusak. Setiap pemakaiannya ditulis sebagai urutan langkah yang dapat diperiksa ulang oleh pembaca lain.</p>
-  <ul>
-    <li>Tulis ulang soal LCC (life cycle cost) dengan kalimat sendiri: apa datanya, apa yang dicari.</li>
-    <li>Periksa syarat berlakunya pakem pada data tersebut dan tuliskan alasan pemilihan kaidahnya di tepi pengerjaan.</li>
-    <li>Kerjakan substitusi tahap demi tahap tanpa melompat baris, jaga konsistensi satuan dan tanda pada setiap baris.</li>
-    <li>Tutup dengan uji balik: cocokkan hasil terhadap taksiran awal dan terhadap bunyi pertanyaan semula.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Satu contoh penuh membuka subbab ini: dari situasi sejarah perkembangan pemahaman tentang LCC (life cycle cost) diambil kasus yang memuat LCC (life cycle cost), lalu LCC (life cycle cost) dikerjakan mengikuti pakem titik kerja pompa adalah perpotongan kurva pompa dan sistem sampai diperoleh hasil yang ditafsirkan maknanya dalam situasi tersebut.</p>
-  <ul>
-    <li>Latihan meniru: selesaikan kasus sejajar dengan mengganti data LCC (life cycle cost) dari contoh, tanpa mengubah urutan langkahnya.</li>
-    <li>Latihan mengubah: susun ulang kasusnya sehingga LCC (life cycle cost) harus dimulai dari besaran yang berbeda, dan jelaskan penyesuaian langkahnya.</li>
-    <li>Latihan menilai: bandingkan dua pengerjaan yang sama-sama sampai ke jawaban; tentukan mana yang alasannya sah dan tulis dasar penilaiannya.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Subbab ini hanya membahas pokok pada judulnya dalam sejarah perkembangan pemahaman tentang LCC (life cycle cost). Ruang subbab sebelumnya ("Teknik pengukuran yang terkait dengan LCC (life cycle cost)") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Teknik pengukuran yang terkait dengan LCC (life cycle cost)" sebagai bekal masuk; tanpa bekal itu, LCC (life cycle cost) kehilangan titik berangkatnya. Sebagai subbab penutup bab, pokok ini merangkum bekal sejarah perkembangan pemahaman tentang LCC (life cycle cost) untuk dipakai pada bab berikutnya, "Keterkaitan analisis titik operasi dan BEP pompa ada di Buku 78 (Konversi dengan bahasan lain di buku ini". Dalam susunan cabang Konversi Energi dan Termofluida, subbab ini menempati simpul yang menghubungkan sejarah perkembangan pemahaman tentang LCC (life cycle cost) dengan pakem kecepatan spesifik memilih jenis mesin untuk duty tertentu; menguasainya membuat pakem-pakem tetangga dalam bab ini terbaca sebagai satu kesatuan.</p>
-
-  </details>
-
 </details>
 
 <details>
-<summary><h2>Bab 18: Keterkaitan analisis titik operasi dan BEP pompa ada di Buku 78 (Konversi dengan bahasan lain di buku ini</h2></summary>
-
-<p><em>Konteks bab:</em> Bab ini merupakan satu rangkaian bahasan dalam buku "Memilih dan Mengganti: Studi Kasus Seleksi dan Retrofit" (Bidang Teknik Mesin, cabang Konversi Energi dan Termofluida, kelompok Turbin, Pompa, dan Kompresor). Isi bab bergerak melalui bukti, data, dan contoh pendukung analisis titik operasi dan BEP pompa ada di Buku 78 (Konversi; Batas keabsahan dan kegagalan model analisis titik operasi dan BEP pompa ada di Buku 78 (Konversi; Salah tafsir yang lazim mengenai analisis titik operasi dan BEP pompa ada di Buku 78 (Konversi; Pertanyaan terbuka terkait analisis titik operasi dan BEP pompa ada di Buku 78 (Konversi. Uraian lengkapnya mengikuti Batas Cakupan buku yang tertulis pada awal berkas, dengan keterkaitan analisis titik operasi dan BEP pompa ada di Buku 78 (Konversi dengan bahasan lain di buku ini sebagai benang merah bahasannya.</p>
-
+<summary><h2>Bab 18: Perencanaan Eksekusi Lapangan dan Manajemen Transisi Operasi</h2></summary>
+<p><strong>Catatan:</strong> Bab ini menguraikan langkah taktis menyiapkan pembongkaran unit lama, pemasangan peralatan hasil retrofit, serta menjaga kontinuitas produksi selama masa transisi.</p>
   <details>
-  <summary><h3>A. Bukti, data, dan contoh pendukung analisis titik operasi dan BEP pompa ada di Buku 78 (Konversi</h3></summary>
-
+  <summary><h3>A. Pengukuran Lapangan Presisi (As-Built Survey) Sebelum Fabrikasi</h3></summary>
+  <p><strong>Catatan:</strong> Fokus subbab ini adalah memastikan dimensi fondasi, ketinggian poros, dan posisi flensa aktual sesuai gambar proyek sebelum pipa dan baseplate dibuat.</p>
   <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan analisis titik operasi dan BEP pompa ada di Buku 78 (Konversi secara tepat dalam rangkaian keterkaitan analisis titik operasi dan BEP pompa ada di Buku 78 (Konversi dengan bahasan lain di buku ini. Tujuan ini terukur dari langkah tertulis yang lengkap pada soal setara mengenai analisis titik operasi — bukan dari jawaban akhir yang ditebak tanpa alasan.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok bukti dalam keterkaitan analisis titik operasi dan BEP pompa ada di Buku 78 (Konversi dengan bahasan lain di buku ini</li>
-    <li>Pokok data pada subbab ini</li>
-    <li>Pokok dan contoh pendukung analisis titik operasi pada subbab ini</li>
-    <li>Kerangka: persamaan Euler turbomachine dari segitiga kecepatan; dimensi hitung terkait: surge pada kompresor: aliran balik berkala yang merusak</li>
-    <li>Fokus bahasan: batas penggunaannya di luar konteks bab ini</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Subbab ini membuka dengan menegaskan arti analisis titik operasi dan BEP pompa ada di Buku 78 (Konversi sebagaimana dirumuskan pakem kelompok Turbin, Pompa, dan Kompresor: titik kerja pompa adalah perpotongan kurva pompa dan sistem. Istilah penyusunnya — analisis titik operasi; BEP pompa ada di Buku 78 (Konversi — didefinisikan satu per satu sebelum dipakai, dan istilah yang mirip tetapi berlainan makna ditegaskan batasnya terhadap pokok tetangga di dalam keterkaitan analisis titik operasi dan BEP pompa ada di Buku 78 (Konversi dengan bahasan lain di buku ini. Notasi serta singkatan ditulis lengkap saat pertama kali muncul (nama besaran, simbol, dan satuannya bila ada), kemudian dipakai secara konsisten sampai akhir bab; lambang yang sama tidak dibiarkan bergeser arti antar subbab.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Kaidah hitung yang mengatur analisis titik operasi dan BEP pompa ada di Buku 78 (Konversi diringkas oleh pakem kelompok berikut: kurva kinerja pompa: head, efisiensi, daya terhadap debit. Subbab ini menurunkan kaidah itu dari definisi, lalu memakainya dalam prosedur baku berikut.</p>
-  <ul>
-    <li>Berangkat dari definisi analisis titik operasi dan BEP pompa ada di Buku 78 (Konversi pada label sebelumnya, tuliskan hubungan yang menghubungkan besaran diketahui dengan yang ditanyakan.</li>
-    <li>Susun data ke bentuk yang diminta kaidah (samakan satuan, rapikan tanda, kelompokkan suku sejenis bila ada).</li>
-    <li>Jalankan prosedur baris demi baris; di setiap pergantian baris, sebutkan kaidah yang dipakai agar pengerjaan dapat diaudit.</li>
-    <li>Nilai hasil dengan dua cara: taksiran kewajaran dan pengerjaan balik dari jawaban menuju data awal.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Contoh terpandu pada subbab ini menuntaskan satu kasus analisis titik operasi dari awal sampai akhir: rumusan soal, penerapan pakem hukum afinitas: Q sebanding N, H sebanding N kuadrat, P sebanding N pangkat tiga pada analisis titik operasi dan BEP pompa ada di Buku 78 (Konversi, sampai penafsiran hasil — setiap baris hitungan diberi keterangan kaidah yang sedang dipakai.</p>
-  <ul>
-    <li>Kerjakan soal dengan pola contoh tetapi data analisis titik operasi yang baru; kunci hanya memuat hasil akhir, jadi langkah harus ditulis lengkap.</li>
-    <li>Buat satu soal setara tentang analisis titik operasi dan BEP pompa ada di Buku 78 (Konversi dari konteks bab ini, tukarkan dengan pembaca lain, dan nilai pengerjaannya memakai daftar periksa subbab ini.</li>
-    <li>Tutup subbab dengan satu soal campuran yang memadukan subbab ini dengan subbab sebelumnya dalam bab yang sama.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Ruang lingkup subbab ini ialah pokok judulnya di dalam keterkaitan analisis titik operasi dan BEP pompa ada di Buku 78 (Konversi dengan bahasan lain di buku ini. Ruang subbab berikutnya ("Batas keabsahan dan kegagalan model analisis titik operasi dan BEP pompa ada di Buku 78 (Konversi") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Sebagai subbab pembuka, analisis titik operasi dan BEP pompa ada di Buku 78 (Konversi meletakkan bekal bagi seluruh rangkaian keterkaitan analisis titik operasi dan BEP pompa ada di Buku 78 (Konversi dengan bahasan lain di buku ini. Ke depan, hasilnya diteruskan ke "Batas keabsahan dan kegagalan model analisis titik operasi dan BEP pompa ada di Buku 78 (Konversi", yang memakai pokok ini sebagai langkah awal pengerjaannya. Kedudukan subbab ini pada cabang Konversi Energi dan Termofluida ditopang oleh pakem kecepatan spesifik memilih jenis mesin untuk duty tertentu; dari simpul itulah jalur belajar diteruskan ke pokok lain yang memakai hasil analisis titik operasi dan BEP pompa ada di Buku 78 (Konversi sebagai bahan mentahnya.</p>
-
-  <h4>Kesalahan umum</h4>
-  <p>Notasi pada analisis titik operasi dan BEP pompa ada di Buku 78 (Konversi rawan disalahbaca ketika lambang yang sama dipakai untuk dua makna berbeda saat konteksnya bergeser di dalam keterkaitan analisis titik operasi dan BEP pompa ada di Buku 78 (Konversi dengan bahasan lain di buku ini. Subbab ini menegaskan kembali arti tiap lambang saat pertama muncul, menekankan pakem kurva kinerja pompa: head, efisiensi, daya terhadap debit, dan menutup dengan daftar kekeliruan tulis yang wajib dihindari pembaca.</p>
-
+  <h4>Tujuan</h4><p>Memastikan dimensi fondasi, ketinggian poros, dan posisi flensa aktual sesuai gambar proyek sebelum pipa dan baseplate dibuat.</p>
+  <h4>Poin bahasan</h4><p>Penggunaan pengukuran ulang lapangan (laser scan atau pita ukur presisi) untuk mencegah ketidakcocokan dimensi saat hari shutdown.</p>
+  <h4>Definisi &amp; notasi</h4><p>Toleransi jarak flensa (face-to-face) dan centerline pompa; rujukan Karassik et al. (2008).</p>
+  <h4>Rumus &amp; prosedur</h4><p>Langkah 1) bandingkan gambar lama arsip pabrik dengan kondisi fisik aktual, 2) ukur ulang posisi baut angkur, jarak antar flensa, dan ruang bebas di atas pompa, 3) kirim hasil verifikasi final ke bengkel fabrikasi.</p>
+  <h4>Contoh &amp; latihan</h4><p>Contoh: modifikasi pipa kecil bertahun-tahun lalu yang tidak tercatat di gambar lama pernah membuat flensa pompa baru meleset 45 mm sehingga jadwal turnaround molor dua hari penuh. Latihan: sebutkan tiga hal di sekitar mesin yang wajib difoto dan diukur sebelum proyek penggantian dimulai.</p>
+  <h4>Batas Cakupan</h4><p>Tidak membahas teknik survei geodetik atau pemindaian laser 3D tingkat lanjut.</p>
+  <h4>Keterkaitan</h4><p>Menghubungkan persiapan keputusan (Bab 16) dengan eksekusi komisioning (Bab 13).</p>
+  <h4>Kesalahan umum</h4><p>Mempercayai gambar konstruksi awal berusia 20 tahun tanpa melakukan pengukuran langsung di lapangan.</p>
   </details>
-
   <details>
-  <summary><h3>B. Batas keabsahan dan kegagalan model analisis titik operasi dan BEP pompa ada di Buku 78 (Konversi</h3></summary>
-
+  <summary><h3>B. Rencana Kerja Selama Shutdown (Turnaround Execution Plan)</h3></summary>
+  <p><strong>Catatan:</strong> Fokus subbab ini adalah menyusun urutan aktivitas harian mulai dari isolasi energi, pembongkaran, pemasangan, pengelasan pipa, hingga pengujian akhir.</p>
   <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan analisis titik operasi dan BEP pompa ada di Buku 78 (Konversi secara tepat dalam rangkaian keterkaitan analisis titik operasi dan BEP pompa ada di Buku 78 (Konversi dengan bahasan lain di buku ini. Pembaca dinyatakan tuntas bila sanggup memeriksa kewajaran hasil analisis titik operasi dan menunjukkan letak kekeliruan pada pengerjaan yang sengaja dibuat menyimpang.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok batas keabsahan dalam keterkaitan analisis titik operasi dan BEP pompa ada di Buku 78 (Konversi dengan bahasan lain di buku ini</li>
-    <li>Pokok kegagalan model analisis titik operasi pada subbab ini</li>
-    <li>Pokok BEP pompa ada di Buku 78 (Konversi pada subbab ini</li>
-    <li>Kerangka: titik kerja pompa adalah perpotongan kurva pompa dan sistem; kerangka kerja terkait: surge pada kompresor: aliran balik berkala yang merusak</li>
-    <li>Fokus bahasan: pengertian dan kedudukan pokok ini dalam babnya</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Definisi kerja yang dipakai sejak subbab ini: analisis titik operasi dan BEP pompa ada di Buku 78 (Konversi dipahami mengikuti pakem kelompok Turbin, Pompa, dan Kompresor — titik kerja pompa adalah perpotongan kurva pompa dan sistem. Pembaca dikenalkan pada kosakata pokoknya — analisis titik operasi; BEP pompa ada di Buku 78 (Konversi — beserta notasi penulisannya sebelum masuk ke pengerjaan. Bila satu lambang muncul dalam dua konteks di keterkaitan analisis titik operasi dan BEP pompa ada di Buku 78 (Konversi dengan bahasan lain di buku ini, perbedaannya ditandai secara eksplisit agar tidak terbawa keliru ke subbab berikutnya.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Prosedur pada analisis titik operasi dan BEP pompa ada di Buku 78 (Konversi bertumpu pada pakem kelompok ini: kurva kinerja pompa: head, efisiensi, daya terhadap debit. Setiap pemakaiannya ditulis sebagai urutan langkah yang dapat diperiksa ulang oleh pembaca lain.</p>
-  <ul>
-    <li>Tulis ulang soal analisis titik operasi dan BEP pompa ada di Buku 78 (Konversi dengan kalimat sendiri: apa datanya, apa yang dicari.</li>
-    <li>Periksa syarat berlakunya pakem pada data tersebut dan tuliskan alasan pemilihan kaidahnya di tepi pengerjaan.</li>
-    <li>Kerjakan substitusi tahap demi tahap tanpa melompat baris, jaga konsistensi satuan dan tanda pada setiap baris.</li>
-    <li>Tutup dengan uji balik: cocokkan hasil terhadap taksiran awal dan terhadap bunyi pertanyaan semula.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Satu contoh penuh membuka subbab ini: dari situasi keterkaitan analisis titik operasi dan BEP pompa ada di Buku 78 (Konversi dengan bahasan lain di buku ini diambil kasus yang memuat analisis titik operasi, lalu analisis titik operasi dan BEP pompa ada di Buku 78 (Konversi dikerjakan mengikuti pakem persamaan Euler turbomachine dari segitiga kecepatan sampai diperoleh hasil yang ditafsirkan maknanya dalam situasi tersebut.</p>
-  <ul>
-    <li>Latihan meniru: selesaikan kasus sejajar dengan mengganti data analisis titik operasi dari contoh, tanpa mengubah urutan langkahnya.</li>
-    <li>Latihan mengubah: susun ulang kasusnya sehingga analisis titik operasi dan BEP pompa ada di Buku 78 (Konversi harus dimulai dari besaran yang berbeda, dan jelaskan penyesuaian langkahnya.</li>
-    <li>Latihan menilai: bandingkan dua pengerjaan yang sama-sama sampai ke jawaban; tentukan mana yang alasannya sah dan tulis dasar penilaiannya.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Di sini keterkaitan analisis titik operasi dan BEP pompa ada di Buku 78 (Konversi dengan bahasan lain di buku ini dibatasi pada pokok judul subbab ini saja. Ruang subbab sebelumnya ("Bukti, data, dan contoh pendukung analisis titik operasi dan BEP pompa ada di Buku 78 (Konversi") dan subbab berikutnya ("Salah tafsir yang lazim mengenai analisis titik operasi dan BEP pompa ada di Buku 78 (Konversi") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Bukti, data, dan contoh pendukung analisis titik operasi dan BEP pompa ada di Buku 78 (Konversi" sebagai bekal masuk; tanpa bekal itu, analisis titik operasi dan BEP pompa ada di Buku 78 (Konversi kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Salah tafsir yang lazim mengenai analisis titik operasi dan BEP pompa ada di Buku 78 (Konversi", yang memakai pokok ini sebagai langkah awal pengerjaannya. Dalam susunan cabang Konversi Energi dan Termofluida, subbab ini menempati simpul yang menghubungkan keterkaitan analisis titik operasi dan BEP pompa ada di Buku 78 (Konversi dengan bahasan lain di buku ini dengan pakem NPSHa harus melebihi NPSHr agar tidak kavitasi; menguasainya membuat pakem-pakem tetangga dalam bab ini terbaca sebagai satu kesatuan.</p>
-
-  <h4>Kesalahan umum</h4>
-  <p>Pada analisis titik operasi dan BEP pompa ada di Buku 78 (Konversi, kekeliruan khas pembaca adalah tertukar antara analisis titik operasi dan BEP pompa ada di Buku 78 (Konversi, serta lalai menuliskan satuan atau tanda pada hasil antara. Karena itu subbab ini meletakkan dua pengerjaan berdampingan — yang keliru dan yang benar — dan meminta pembaca menemukan baris pertama yang menyimpang sebelum membaca perbaikannya.</p>
-
+  <h4>Tujuan</h4><p>Menyusun urutan aktivitas harian mulai dari isolasi energi, pembongkaran, pemasangan, pengelasan pipa, hingga pengujian akhir.</p>
+  <h4>Poin bahasan</h4><p>Pemisahan aktivitas persiapan awal (pre-turnaround work) dari aktivitas jalur kritis yang hanya bisa dilakukan saat pabrik mati.</p>
+  <h4>Definisi &amp; notasi</h4><p>Daftar tugas kritis: LOTO, drain, lift, grout, alignment, flushing, start-up; rujukan Gülich (2020).</p>
+  <h4>Rumus &amp; prosedur</h4><p>Langkah 1) selesaikan sebanyak mungkin perakitan dan fabrikasi pipa jauh sebelum hari shutdown, 2) pastikan alat angkat (crane/hoist) dan tenaga las terverifikasi siap di lokasi, 3) jadwalkan pergantian shift siang-malam untuk pekerjaan jalur kritis.</p>
+  <h4>Contoh &amp; latihan</h4><p>Contoh: menyambung dan menguji kebocoran spool pipa pengganti di luar lokasi sebelum shutdown memangkas waktu kerja di jalur kritis dari 48 jam menjadi hanya 10 jam. Latihan: sebutkan satu risiko utama jika pengecoran grouting baseplate dijadwalkan terlalu dekat dengan jam start-up pabrik.</p>
+  <h4>Batas Cakupan</h4><p>Tidak membahas pengelolaan kontrak tenaga kerja pihak ketiga maupun jadwal anggaran shutdown keseluruhan.</p>
+  <h4>Keterkaitan</h4><p>Menghindari penundaan outage yang dianalisis secara finansial pada Bab 7C.</p>
+  <h4>Kesalahan umum</h4><p>Menumpuk seluruh pekerjaan pembongkaran, pemeriksaan, dan pengelasan baru di dalam hari pertama shutdown tanpa persiapan pra-kerja.</p>
   </details>
-
   <details>
-  <summary><h3>C. Salah tafsir yang lazim mengenai analisis titik operasi dan BEP pompa ada di Buku 78 (Konversi</h3></summary>
-
+  <summary><h3>C. Isolasi Keselamatan (LOTO), Pengurasan, dan Pembuangan Fluida</h3></summary>
+  <p><strong>Catatan:</strong> Fokus subbab ini adalah melindungi pekerja selama pembongkaran pompa atau kompresor dari energi mekanis, listrik, tekanan, serta fluida berbahaya.</p>
   <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan analisis titik operasi dan BEP pompa ada di Buku 78 (Konversi secara tepat dalam rangkaian keterkaitan analisis titik operasi dan BEP pompa ada di Buku 78 (Konversi dengan bahasan lain di buku ini. Keberhasilan subbab ini tampak ketika pembaca mengerjakan ulang pokok analisis titik operasi tanpa membuka contoh dan mampu menyebutkan syarat yang membuat pengerjaannya sah.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok salah tafsir yang lazim mengenai analisis titik operasi dalam keterkaitan analisis titik operasi dan BEP pompa ada di Buku 78 (Konversi dengan bahasan lain di buku ini</li>
-    <li>Pokok BEP pompa ada di Buku 78 (Konversi pada subbab ini</li>
-    <li>Kerangka: titik kerja pompa adalah perpotongan kurva pompa dan sistem; kerangka kerja terkait: kurva kinerja pompa: head, efisiensi, daya terhadap debit</li>
-    <li>Fokus bahasan: cara memeriksa kebenaran hasil pada pokok ini</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Subbab ini membuka dengan menegaskan arti analisis titik operasi dan BEP pompa ada di Buku 78 (Konversi sebagaimana dirumuskan pakem kelompok Turbin, Pompa, dan Kompresor: titik kerja pompa adalah perpotongan kurva pompa dan sistem. Istilah penyusunnya — analisis titik operasi; BEP pompa ada di Buku 78 (Konversi — didefinisikan satu per satu sebelum dipakai, dan istilah yang mirip tetapi berlainan makna ditegaskan batasnya terhadap pokok tetangga di dalam keterkaitan analisis titik operasi dan BEP pompa ada di Buku 78 (Konversi dengan bahasan lain di buku ini. Notasi serta singkatan ditulis lengkap saat pertama kali muncul (nama besaran, simbol, dan satuannya bila ada), kemudian dipakai secara konsisten sampai akhir bab; lambang yang sama tidak dibiarkan bergeser arti antar subbab.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Kaidah hitung yang mengatur analisis titik operasi dan BEP pompa ada di Buku 78 (Konversi diringkas oleh pakem kelompok berikut: kurva kinerja pompa: head, efisiensi, daya terhadap debit. Subbab ini menurunkan kaidah itu dari definisi, lalu memakainya dalam prosedur baku berikut.</p>
-  <ul>
-    <li>Berangkat dari definisi analisis titik operasi dan BEP pompa ada di Buku 78 (Konversi pada label sebelumnya, tuliskan hubungan yang menghubungkan besaran diketahui dengan yang ditanyakan.</li>
-    <li>Susun data ke bentuk yang diminta kaidah (samakan satuan, rapikan tanda, kelompokkan suku sejenis bila ada).</li>
-    <li>Jalankan prosedur baris demi baris; di setiap pergantian baris, sebutkan kaidah yang dipakai agar pengerjaan dapat diaudit.</li>
-    <li>Nilai hasil dengan dua cara: taksiran kewajaran dan pengerjaan balik dari jawaban menuju data awal.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Contoh terpandu pada subbab ini menuntaskan satu kasus analisis titik operasi dari awal sampai akhir: rumusan soal, penerapan pakem surge pada kompresor: aliran balik berkala yang merusak pada analisis titik operasi dan BEP pompa ada di Buku 78 (Konversi, sampai penafsiran hasil — setiap baris hitungan diberi keterangan kaidah yang sedang dipakai.</p>
-  <ul>
-    <li>Kerjakan soal dengan pola contoh tetapi data analisis titik operasi yang baru; kunci hanya memuat hasil akhir, jadi langkah harus ditulis lengkap.</li>
-    <li>Buat satu soal setara tentang analisis titik operasi dan BEP pompa ada di Buku 78 (Konversi dari konteks bab ini, tukarkan dengan pembaca lain, dan nilai pengerjaannya memakai daftar periksa subbab ini.</li>
-    <li>Tutup subbab dengan satu soal campuran yang memadukan subbab ini dengan subbab sebelumnya dalam bab yang sama.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Di sini keterkaitan analisis titik operasi dan BEP pompa ada di Buku 78 (Konversi dengan bahasan lain di buku ini dibatasi pada pokok judul subbab ini saja. Ruang subbab sebelumnya ("Batas keabsahan dan kegagalan model analisis titik operasi dan BEP pompa ada di Buku 78 (Konversi") dan subbab berikutnya ("Pertanyaan terbuka terkait analisis titik operasi dan BEP pompa ada di Buku 78 (Konversi") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Batas keabsahan dan kegagalan model analisis titik operasi dan BEP pompa ada di Buku 78 (Konversi" sebagai bekal masuk; tanpa bekal itu, analisis titik operasi dan BEP pompa ada di Buku 78 (Konversi kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Pertanyaan terbuka terkait analisis titik operasi dan BEP pompa ada di Buku 78 (Konversi", yang memakai pokok ini sebagai langkah awal pengerjaannya. Kedudukan subbab ini pada cabang Konversi Energi dan Termofluida ditopang oleh pakem hukum afinitas: Q sebanding N, H sebanding N kuadrat, P sebanding N pangkat tiga; dari simpul itulah jalur belajar diteruskan ke pokok lain yang memakai hasil analisis titik operasi dan BEP pompa ada di Buku 78 (Konversi sebagai bahan mentahnya.</p>
-
-  <h4>Kesalahan umum</h4>
-  <p>Notasi pada analisis titik operasi dan BEP pompa ada di Buku 78 (Konversi rawan disalahbaca ketika lambang yang sama dipakai untuk dua makna berbeda saat konteksnya bergeser di dalam keterkaitan analisis titik operasi dan BEP pompa ada di Buku 78 (Konversi dengan bahasan lain di buku ini. Subbab ini menegaskan kembali arti tiap lambang saat pertama muncul, menekankan pakem kurva kinerja pompa: head, efisiensi, daya terhadap debit, dan menutup dengan daftar kekeliruan tulis yang wajib dihindari pembaca.</p>
-
+  <h4>Tujuan</h4><p>Melindungi pekerja selama pembongkaran pompa atau kompresor dari energi mekanis, listrik, tekanan, serta fluida berbahaya.</p>
+  <h4>Poin bahasan</h4><p>Verifikasi isolasi nol energi (zero energy state) pada katup proses, saluran uap/oli bantu, dan pemutus arus listrik motor.</p>
+  <h4>Definisi &amp; notasi</h4><p>LOTO = Lockout/Tagout; uji bebas tekanan dan suhu aman; rujukan Karassik et al. (2008).</p>
+  <h4>Rumus &amp; prosedur</h4><p>Langkah 1) tutup dan kunci seluruh katup hisap/buang serta pasang pelat buta (blind flange/spade) bila perlu, 2) kuras dan bilas fluida panas, korosif, atau mudah terbakar, 3) verifikasi pelepasan daya motor di panel listrik.</p>
+  <h4>Contoh &amp; latihan</h4><p>Contoh: katup isolasi tua yang bocor halus dapat kembali mengisi tekanan casing saat pekerja sedang melepas baut penutup; pemasangan pelat buta memastikan isolasi fisik mutlak. Latihan: sebutkan dua jenis energi tersimpan selain listrik yang wajib dikendalikan sebelum melepas kopling kompresor.</p>
+  <h4>Batas Cakupan</h4><p>Tidak menggantikan SOP K3 dan izin kerja resmi (Permit to Work) masing-masing pabrik.</p>
+  <h4>Keterkaitan</h4><p>Menyempurnakan aspek keselamatan lapangan dari Bab 11E dan Bab 13C.</p>
+  <h4>Kesalahan umum</h4><p>Mengandalkan hanya pada tombol berhenti di panel kendali lokal sebagai bukti aman untuk membongkar mesin.</p>
   </details>
-
   <details>
-  <summary><h3>D. Pertanyaan terbuka terkait analisis titik operasi dan BEP pompa ada di Buku 78 (Konversi</h3></summary>
-
+  <summary><h3>D. Rencana Kontinjensi Jika Peralatan Baru Terlambat atau Gagal Uji</h3></summary>
+  <p><strong>Catatan:</strong> Fokus subbab ini adalah menyiapkan skema cadangan agar produksi tetap berjalan apabila unit retrofit menemui hambatan tak terduga saat pemasangan.</p>
   <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan analisis titik operasi dan BEP pompa ada di Buku 78 (Konversi secara tepat dalam rangkaian keterkaitan analisis titik operasi dan BEP pompa ada di Buku 78 (Konversi dengan bahasan lain di buku ini. Tujuan ini terukur dari langkah tertulis yang lengkap pada soal setara mengenai analisis titik operasi — bukan dari jawaban akhir yang ditebak tanpa alasan.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok pertanyaan terbuka terkait analisis titik operasi dalam keterkaitan analisis titik operasi dan BEP pompa ada di Buku 78 (Konversi dengan bahasan lain di buku ini</li>
-    <li>Pokok BEP pompa ada di Buku 78 (Konversi pada subbab ini</li>
-    <li>Kerangka: surge pada kompresor: aliran balik berkala yang merusak; kerangka kerja terkait: kecepatan spesifik memilih jenis mesin untuk duty tertentu</li>
-    <li>Fokus bahasan: besaran penentu hasil pada pokok ini</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Pengertian pokok yang dikunci di subbab ini ialah analisis titik operasi dan BEP pompa ada di Buku 78 (Konversi, dibaca persis dalam pakem kelompok Turbin, Pompa, dan Kompresor: titik kerja pompa adalah perpotongan kurva pompa dan sistem. Unsur istilah yang menyusunnya (analisis titik operasi; BEP pompa ada di Buku 78 (Konversi) diurai lebih dulu, sebab kekeliruan pada keterkaitan analisis titik operasi dan BEP pompa ada di Buku 78 (Konversi dengan bahasan lain di buku ini umumnya berawal dari istilah yang tertukar. Setiap lambang diperkenalkan bersama nama besaran dan satuannya, lalu dipertahankan maknanya sampai bab berakhir.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Rumus tumpuan subbab ini adalah pakem kelompok berikut: kurva kinerja pompa: head, efisiensi, daya terhadap debit. Hubungan itu dipakai hanya setelah syarat pada data terpenuhi, bukan dihafal lepas dari konteks analisis titik operasi dan BEP pompa ada di Buku 78 (Konversi.</p>
-  <ul>
-    <li>Catat besaran yang diketahui dan yang ditanyakan pada analisis titik operasi dan BEP pompa ada di Buku 78 (Konversi, lengkap dengan satuan dan tandanya.</li>
-    <li>Tentukan kaidah dari pakem di atas yang syaratnya cocok dengan data; bila syaratnya tidak terpenuhi, kembali ke definisi pada label sebelumnya.</li>
-    <li>Ganti nilai ke dalam rumus selangkah demi selangkah — satu baris untuk satu operasi — supaya titik kekeliruan mudah dilacak.</li>
-    <li>Periksa hasil dengan taksiran kasar dan dengan memasukkannya kembali ke hubungan awal; hasil baru diterima bila kedua pemeriksaan itu lolos.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Contoh yang dikerjakan sampai tuntas memakai sebuah soal terstruktur tentang keterkaitan analisis titik operasi dan BEP pompa ada di Buku 78 (Konversi dengan bahasan lain di buku ini yang memuat analisis titik operasi: diketahui dan ditanyakan ditulis lebih dulu, pakem surge pada kompresor: aliran balik berkala yang merusak diterapkan pada analisis titik operasi dan BEP pompa ada di Buku 78 (Konversi baris demi baris disertai alasan tiap langkah, dan hasil akhirnya ditafsirkan kembali ke bunyi soal — tidak berhenti pada angka.</p>
-  <ul>
-    <li>Soal tiruan: kerjakan kembali contoh dengan data pada analisis titik operasi diganti; selesaikan sebelum membuka pembahasan.</li>
-    <li>Soal ubahan: tukar besaran yang ditanyakan pada analisis titik operasi dan BEP pompa ada di Buku 78 (Konversi, lalu tunjukkan langkah mana yang berubah karenanya.</li>
-    <li>Soal penalaran: periksa pengerjaan teman yang disediakan di subbab ini, temukan baris pertamanya yang keliru, dan perbaiki dengan alasan tertulis.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Ruang lingkup subbab ini ialah pokok judulnya di dalam keterkaitan analisis titik operasi dan BEP pompa ada di Buku 78 (Konversi dengan bahasan lain di buku ini. Ruang subbab sebelumnya ("Salah tafsir yang lazim mengenai analisis titik operasi dan BEP pompa ada di Buku 78 (Konversi") dan subbab berikutnya ("Perbandingan dengan pendekatan lain dalam analisis titik operasi dan BEP pompa ada di Buku 78 (Konversi") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Salah tafsir yang lazim mengenai analisis titik operasi dan BEP pompa ada di Buku 78 (Konversi" sebagai bekal masuk; tanpa bekal itu, analisis titik operasi dan BEP pompa ada di Buku 78 (Konversi kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Perbandingan dengan pendekatan lain dalam analisis titik operasi dan BEP pompa ada di Buku 78 (Konversi", yang memakai pokok ini sebagai langkah awal pengerjaannya. Pada peta cabang Konversi Energi dan Termofluida, pokok ini bertumpu pada pakem kecepatan spesifik memilih jenis mesin untuk duty tertentu dan menjadi prasyarat membaca pakem lain dalam bab yang sama.</p>
-
-  <h4>Kesalahan umum</h4>
-  <p>Kekeliruan yang paling sering muncul pada analisis titik operasi dan BEP pompa ada di Buku 78 (Konversi ialah melompat ke hitungan sebelum memeriksa syarat kaidah yang dipakai (kurva kinerja pompa: head, efisiensi, daya terhadap debit); hasilnya tampak rapi padahal tidak berlaku. Subbab ini menandai titik periksa syarat itu secara eksplisit dan menampilkan satu pengerjaan keliru yang lalu diperbaiki baris demi baris.</p>
-
+  <h4>Tujuan</h4><p>Menyiapkan skema cadangan agar produksi tetap berjalan apabila unit retrofit menemui hambatan tak terduga saat pemasangan.</p>
+  <h4>Poin bahasan</h4><p>Penggunaan unit lama sebagai cadangan darurat, pompa sewa sementara, atau mode operasi kapasitas parsial sementara.</p>
+  <h4>Definisi &amp; notasi</h4><p>Waktu pemulihan darurat (fallback time) vs biaya kehilangan produksi; rujukan Gülich (2020).</p>
+  <h4>Rumus &amp; prosedur</h4><p>Langkah 1) jangan membongkar total unit lama sebelum unit pengganti lolos pemeriksaan kedatangan dan kelengkapan, 2) identifikasi batas waktu (point of no return) untuk kembali ke mesin lama bila terjadi kendala, 3) simpan nomor kontak darurat teknisi OEM.</p>
+  <h4>Contoh &amp; latihan</h4><p>Contoh: menjaga pompa lama tetap terpasang dan hanya melepas sambungan saat pompa baru sudah berada tepat di sebelah pondasi memungkinkan pengembalian cepat bila ditemukan kerusakan segel akibat pengiriman. Latihan: sebutkan kriteria jelas yang membuat tim memutuskan membatalkan penggantian sementara selama shutdown.</p>
+  <h4>Batas Cakupan</h4><p>Tidak membahas perlindungan asuransi kerusakan proyek konstruksi.</p>
+  <h4>Keterkaitan</h4><p>Melengkapi mitigasi risiko jadwal (Bab 7C) dengan tindakan operasional lapangan.</p>
+  <h4>Kesalahan umum</h4><p>Memotong pipa dan membuang pompa lama sebelum barang baru tiba dan diperiksa kondisinya di gudang proyek.</p>
   </details>
-
   <details>
-  <summary><h3>E. Perbandingan dengan pendekatan lain dalam analisis titik operasi dan BEP pompa ada di Buku 78 (Konversi</h3></summary>
-
+  <summary><h3>E. Evaluasi Pasca-Proyek (Lessons Learned) dan Audit Manfaat</h3></summary>
+  <p><strong>Catatan:</strong> Fokus subbab ini adalah membandingkan biaya aktual, jadwal, serta penghematan listrik nyata beberapa bulan setelah proyek selesai beroperasi.</p>
   <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan analisis titik operasi dan BEP pompa ada di Buku 78 (Konversi secara tepat dalam rangkaian keterkaitan analisis titik operasi dan BEP pompa ada di Buku 78 (Konversi dengan bahasan lain di buku ini. Pada akhir subbab, pembaca sanggup membedakan analisis titik operasi dari BEP pompa ada di Buku 78 (Konversi dan memilih pendekatan yang tepat untuk masing-masing di dalam keterkaitan analisis titik operasi dan BEP pompa ada di Buku 78 (Konversi dengan bahasan lain di buku ini.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok perbandingan dengan pendekatan lain dalam analisis titik operasi dalam keterkaitan analisis titik operasi dan BEP pompa ada di Buku 78 (Konversi dengan bahasan lain di buku ini</li>
-    <li>Pokok BEP pompa ada di Buku 78 (Konversi pada subbab ini</li>
-    <li>Kerangka: persamaan Euler turbomachine dari segitiga kecepatan; kerangka kerja terkait: surge pada kompresor: aliran balik berkala yang merusak</li>
-    <li>Fokus bahasan: penerapannya pada contoh dalam bab yang sama</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Subbab ini membuka dengan menegaskan arti analisis titik operasi dan BEP pompa ada di Buku 78 (Konversi sebagaimana dirumuskan pakem kelompok Turbin, Pompa, dan Kompresor: titik kerja pompa adalah perpotongan kurva pompa dan sistem. Unsur istilah yang menyusunnya (analisis titik operasi; BEP pompa ada di Buku 78 (Konversi) diurai lebih dulu, sebab kekeliruan pada keterkaitan analisis titik operasi dan BEP pompa ada di Buku 78 (Konversi dengan bahasan lain di buku ini umumnya berawal dari istilah yang tertukar. Setiap lambang diperkenalkan bersama nama besaran dan satuannya, lalu dipertahankan maknanya sampai bab berakhir.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Kaidah hitung yang mengatur analisis titik operasi dan BEP pompa ada di Buku 78 (Konversi diringkas oleh pakem kelompok berikut: kurva kinerja pompa: head, efisiensi, daya terhadap debit. Subbab ini menurunkan kaidah itu dari definisi, lalu memakainya dalam prosedur baku berikut.</p>
-  <ul>
-    <li>Berangkat dari definisi analisis titik operasi dan BEP pompa ada di Buku 78 (Konversi pada label sebelumnya, tuliskan hubungan yang menghubungkan besaran diketahui dengan yang ditanyakan.</li>
-    <li>Susun data ke bentuk yang diminta kaidah (samakan satuan, rapikan tanda, kelompokkan suku sejenis bila ada).</li>
-    <li>Jalankan prosedur baris demi baris; di setiap pergantian baris, sebutkan kaidah yang dipakai agar pengerjaan dapat diaudit.</li>
-    <li>Nilai hasil dengan dua cara: taksiran kewajaran dan pengerjaan balik dari jawaban menuju data awal.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Contoh terpandu pada subbab ini menuntaskan satu kasus analisis titik operasi dari awal sampai akhir: rumusan soal, penerapan pakem kecepatan spesifik memilih jenis mesin untuk duty tertentu pada analisis titik operasi dan BEP pompa ada di Buku 78 (Konversi, sampai penafsiran hasil — setiap baris hitungan diberi keterangan kaidah yang sedang dipakai.</p>
-  <ul>
-    <li>Kerjakan soal dengan pola contoh tetapi data analisis titik operasi yang baru; kunci hanya memuat hasil akhir, jadi langkah harus ditulis lengkap.</li>
-    <li>Buat satu soal setara tentang analisis titik operasi dan BEP pompa ada di Buku 78 (Konversi dari konteks bab ini, tukarkan dengan pembaca lain, dan nilai pengerjaannya memakai daftar periksa subbab ini.</li>
-    <li>Tutup subbab dengan satu soal campuran yang memadukan subbab ini dengan subbab sebelumnya dalam bab yang sama.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Subbab ini hanya membahas pokok pada judulnya dalam keterkaitan analisis titik operasi dan BEP pompa ada di Buku 78 (Konversi dengan bahasan lain di buku ini. Ruang subbab sebelumnya ("Pertanyaan terbuka terkait analisis titik operasi dan BEP pompa ada di Buku 78 (Konversi") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Pertanyaan terbuka terkait analisis titik operasi dan BEP pompa ada di Buku 78 (Konversi" sebagai bekal masuk; tanpa bekal itu, analisis titik operasi dan BEP pompa ada di Buku 78 (Konversi kehilangan titik berangkatnya. Sebagai subbab penutup bab, pokok ini merangkum bekal keterkaitan analisis titik operasi dan BEP pompa ada di Buku 78 (Konversi dengan bahasan lain di buku ini untuk dipakai pada bab berikutnya, "Sintesis dan pertanyaan terbuka: memilih dan Mengganti: Studi Kasus Seleksi dan Retrofit". Kedudukan subbab ini pada cabang Konversi Energi dan Termofluida ditopang oleh pakem persamaan Euler turbomachine dari segitiga kecepatan; dari simpul itulah jalur belajar diteruskan ke pokok lain yang memakai hasil analisis titik operasi dan BEP pompa ada di Buku 78 (Konversi sebagai bahan mentahnya.</p>
-
-  <h4>Kesalahan umum</h4>
-  <p>Notasi pada analisis titik operasi dan BEP pompa ada di Buku 78 (Konversi rawan disalahbaca ketika lambang yang sama dipakai untuk dua makna berbeda saat konteksnya bergeser di dalam keterkaitan analisis titik operasi dan BEP pompa ada di Buku 78 (Konversi dengan bahasan lain di buku ini. Subbab ini menegaskan kembali arti tiap lambang saat pertama muncul, menekankan pakem kurva kinerja pompa: head, efisiensi, daya terhadap debit, dan menutup dengan daftar kekeliruan tulis yang wajib dihindari pembaca.</p>
-
+  <h4>Tujuan</h4><p>Membandingkan biaya aktual, jadwal, serta penghematan listrik nyata beberapa bulan setelah proyek selesai beroperasi.</p>
+  <h4>Poin bahasan</h4><p>Dokumentasi selisih antara estimasi LCC awal terhadap kenyataan operasi 6–12 bulan pertama untuk memperbaiki standar proyek berikutnya.</p>
+  <h4>Definisi &amp; notasi</h4><p>Realisasi SPP dan efisiensi aktual vs baseline pra-retrofit; rujukan Karassik et al. (2008).</p>
+  <h4>Rumus &amp; prosedur</h4><p>Langkah 1) kumpulkan data meteran listrik, tagihan perawatan, dan catatan downtime setelah 6 bulan operasi stabil, 2) bandingkan dengan target proposal awal, 3) adakan rapat evaluasi singkat untuk mencatat hal yang berhasil dan yang harus diperbaiki.</p>
+  <h4>Contoh &amp; latihan</h4><p>Contoh: evaluasi pasca-proyek pada retrofit VFD menara pendingin mengungkap penghematan aktual 12% lebih tinggi dari perkiraan awal karena suhu malam rata-rata lebih rendah; data ini memperkuat persetujuan anggaran retrofit serupa di unit pabrik lain. Latihan: sebutkan dua keuntungan mempublikasikan laporan keberhasilan proyek efisiensi energi kepada manajemen.</p>
+  <h4>Batas Cakupan</h4><p>Tidak membahas proses audit pajak insentif energi pemerintah.</p>
+  <h4>Keterkaitan</h4><p>Menghubungkan hasil lapangan dengan sintesis akhir buku pada Bab 19.</p>
+  <h4>Kesalahan umum</h4><p>Melupakan pengukuran verifikasi penghematan setelah proyek selesai sehingga manfaat ekonomi tidak pernah terbukti di pembukuan pabrik.</p>
   </details>
-
 </details>
 
 <details>
-<summary><h2>Bab 19: Sintesis dan pertanyaan terbuka: memilih dan Mengganti: Studi Kasus Seleksi dan Retrofit</h2></summary>
-
-<p><em>Konteks bab:</em> Ruang lingkup bab ini adalah bagian dari buku "Memilih dan Mengganti: Studi Kasus Seleksi dan Retrofit" (Bidang Teknik Mesin, cabang Konversi Energi dan Termofluida, kelompok Turbin, Pompa, dan Kompresor). Isi bab bergerak melalui bukti, data, dan contoh pendukung sintesis dan pertanyaan terbuka buku ini; Pertanyaan terbuka terkait sintesis dan pertanyaan terbuka buku ini; Sejarah singkat pemahaman tentang sintesis dan pertanyaan terbuka buku ini; Teknik pengukuran yang terkait dengan sintesis dan pertanyaan terbuka buku ini. Uraian lengkapnya mengikuti Batas Cakupan buku yang tertulis pada awal berkas, dengan sintesis dan pertanyaan terbuka: memilih dan Mengganti: Studi Kasus Seleksi dan Retrofit sebagai benang merah bahasannya.</p>
-
+<summary><h2>Bab 19: Sintesis Akhir, Peta Kompetensi, dan Arah Pengembangan Lanjutan</h2></summary>
+<p><strong>Catatan:</strong> Bab penutup ini merangkum seluruh alur kerja seleksi dan retrofit turbomachinery dari evaluasi kebutuhan awal hingga pembuktian manfaat pasca-proyek.</p>
   <details>
-  <summary><h3>A. Bukti, data, dan contoh pendukung sintesis dan pertanyaan terbuka buku ini</h3></summary>
-
+  <summary><h3>A. Integrasi Menyeluruh: Dari Data Proses hingga Keputusan LCC</h3></summary>
+  <p><strong>Catatan:</strong> Fokus subbab ini adalah menyatukan seluruh langkah metodologi dari Bab 1 sampai Bab 18 menjadi satu siklus rekayasa terpadu.</p>
   <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan sintesis dan pertanyaan terbuka buku ini secara tepat dalam rangkaian sintesis dan pertanyaan terbuka: memilih dan Mengganti: Studi Kasus Seleksi dan Retrofit. Pada akhir subbab, pembaca sanggup membedakan sintesis dari pertanyaan terbuka buku ini dan memilih pendekatan yang tepat untuk masing-masing di dalam sintesis dan pertanyaan terbuka: memilih dan Mengganti: Studi Kasus Seleksi dan Retrofit.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok bukti dalam sintesis dan pertanyaan terbuka: memilih dan Mengganti: Studi Kasus Seleksi dan Retrofit</li>
-    <li>Pokok data pada subbab ini</li>
-    <li>Pokok dan contoh pendukung sintesis pada subbab ini</li>
-    <li>Kerangka: titik kerja pompa adalah perpotongan kurva pompa dan sistem; dimensi hitung terkait: kurva kinerja pompa: head, efisiensi, daya terhadap debit</li>
-    <li>Fokus bahasan: cara memeriksa kebenaran hasil pada pokok ini</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Definisi kerja yang dipakai sejak subbab ini: sintesis dan pertanyaan terbuka buku ini dipahami mengikuti pakem kelompok Turbin, Pompa, dan Kompresor — kecepatan spesifik memilih jenis mesin untuk duty tertentu. Pembaca dikenalkan pada kosakata pokoknya — sintesis; pertanyaan terbuka buku ini — beserta notasi penulisannya sebelum masuk ke pengerjaan. Bila satu lambang muncul dalam dua konteks di sintesis dan pertanyaan terbuka: memilih dan Mengganti: Studi Kasus Seleksi dan Retrofit, perbedaannya ditandai secara eksplisit agar tidak terbawa keliru ke subbab berikutnya.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Prosedur pada sintesis dan pertanyaan terbuka buku ini bertumpu pada pakem kelompok ini: kurva kinerja pompa: head, efisiensi, daya terhadap debit. Setiap pemakaiannya ditulis sebagai urutan langkah yang dapat diperiksa ulang oleh pembaca lain.</p>
-  <ul>
-    <li>Tulis ulang soal sintesis dan pertanyaan terbuka buku ini dengan kalimat sendiri: apa datanya, apa yang dicari.</li>
-    <li>Periksa syarat berlakunya pakem pada data tersebut dan tuliskan alasan pemilihan kaidahnya di tepi pengerjaan.</li>
-    <li>Kerjakan substitusi tahap demi tahap tanpa melompat baris, jaga konsistensi satuan dan tanda pada setiap baris.</li>
-    <li>Tutup dengan uji balik: cocokkan hasil terhadap taksiran awal dan terhadap bunyi pertanyaan semula.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Satu contoh penuh membuka subbab ini: dari situasi sintesis dan pertanyaan terbuka: memilih dan Mengganti: Studi Kasus Seleksi dan Retrofit diambil kasus yang memuat sintesis, lalu sintesis dan pertanyaan terbuka buku ini dikerjakan mengikuti pakem NPSHa harus melebihi NPSHr agar tidak kavitasi sampai diperoleh hasil yang ditafsirkan maknanya dalam situasi tersebut.</p>
-  <ul>
-    <li>Latihan meniru: selesaikan kasus sejajar dengan mengganti data sintesis dari contoh, tanpa mengubah urutan langkahnya.</li>
-    <li>Latihan mengubah: susun ulang kasusnya sehingga sintesis dan pertanyaan terbuka buku ini harus dimulai dari besaran yang berbeda, dan jelaskan penyesuaian langkahnya.</li>
-    <li>Latihan menilai: bandingkan dua pengerjaan yang sama-sama sampai ke jawaban; tentukan mana yang alasannya sah dan tulis dasar penilaiannya.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Di sini sintesis dan pertanyaan terbuka: memilih dan Mengganti: Studi Kasus Seleksi dan Retrofit dibatasi pada pokok judul subbab ini saja. Ruang subbab berikutnya ("Pertanyaan terbuka terkait sintesis dan pertanyaan terbuka buku ini") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Sebagai subbab pembuka, sintesis dan pertanyaan terbuka buku ini meletakkan bekal bagi seluruh rangkaian sintesis dan pertanyaan terbuka: memilih dan Mengganti: Studi Kasus Seleksi dan Retrofit. Ke depan, hasilnya diteruskan ke "Pertanyaan terbuka terkait sintesis dan pertanyaan terbuka buku ini", yang memakai pokok ini sebagai langkah awal pengerjaannya. Dalam susunan cabang Konversi Energi dan Termofluida, subbab ini menempati simpul yang menghubungkan sintesis dan pertanyaan terbuka: memilih dan Mengganti: Studi Kasus Seleksi dan Retrofit dengan pakem hukum afinitas: Q sebanding N, H sebanding N kuadrat, P sebanding N pangkat tiga; menguasainya membuat pakem-pakem tetangga dalam bab ini terbaca sebagai satu kesatuan.</p>
-
+  <h4>Tujuan</h4><p>Menyatukan seluruh langkah metodologi dari Bab 1 sampai Bab 18 menjadi satu siklus rekayasa terpadu.</p>
+  <h4>Poin bahasan</h4><p>Urutan terpadu: validasi baseline → N_s &amp; pemilihan kelas → evaluasi opsi revamp/trim/VFD/replace → LCC &amp; NPV → review vendor → komisioning → audit manfaat.</p>
+  <h4>Definisi &amp; notasi</h4><p>Siklus penuh manajemen aset turbomachinery; rujukan Karassik et al. (2008).</p>
+  <h4>Rumus &amp; prosedur</h4><p>Langkah 1) gunakan diagram alur seleksi di setiap proyek baru agar tidak ada tahap yang terlewat, 2) pastikan setiap langkah didukung bukti terukur bukan opini, 3) simpan seluruh berkas perhitungan dan hasil uji secara terpusat.</p>
+  <h4>Contoh &amp; latihan</h4><p>Contoh: seorang insinyur dapat menelusuri proyek pompa air umpan mulai dari penetapan kebutuhan debit, perhitungan N_s = 23,6, evaluasi VFD pada beban 75%, review kurva vendor, hingga uji SAT yang mengonfirmasi penghematan energi. Latihan: susun kembali urutan lima keputusan terpenting dalam proyek retrofit pompa berdaya besar.</p>
+  <h4>Batas Cakupan</h4><p>Tidak menambahkan studi kasus baru atau perhitungan baru di luar lingkup Bab 1–18.</p>
+  <h4>Keterkaitan</h4><p>Merangkum benang merah seluruh buku tanpa mengulang derivasi rinci.</p>
+  <h4>Kesalahan umum</h4><p>Melompat langsung ke negosiasi harga pemasok tanpa melewati validasi baseline dan evaluasi LCC.</p>
   </details>
-
   <details>
-  <summary><h3>B. Pertanyaan terbuka terkait sintesis dan pertanyaan terbuka buku ini</h3></summary>
-
+  <summary><h3>B. Ringkasan Perbandingan Kunci Empat Studi Kasus Industri</h3></summary>
+  <p><strong>Catatan:</strong> Fokus subbab ini adalah membandingkan pelajaran utama dari kasus BFP PLTU, kompresor gas pipa, fasilitas LNG, dan sirkulasi air pendingin.</p>
   <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan sintesis dan pertanyaan terbuka buku ini secara tepat dalam rangkaian sintesis dan pertanyaan terbuka: memilih dan Mengganti: Studi Kasus Seleksi dan Retrofit. Pembaca dinyatakan tuntas bila sanggup memeriksa kewajaran hasil sintesis dan menunjukkan letak kekeliruan pada pengerjaan yang sengaja dibuat menyimpang.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok pertanyaan terbuka terkait sintesis dalam sintesis dan pertanyaan terbuka: memilih dan Mengganti: Studi Kasus Seleksi dan Retrofit</li>
-    <li>Pokok pertanyaan terbuka buku ini pada subbab ini</li>
-    <li>Kerangka: kecepatan spesifik memilih jenis mesin untuk duty tertentu; dimensi hitung terkait: persamaan Euler turbomachine dari segitiga kecepatan</li>
-    <li>Fokus bahasan: batas penggunaannya di luar konteks bab ini</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Subbab ini membuka dengan menegaskan arti sintesis dan pertanyaan terbuka buku ini sebagaimana dirumuskan pakem kelompok Turbin, Pompa, dan Kompresor: kecepatan spesifik memilih jenis mesin untuk duty tertentu. Pembaca dikenalkan pada kosakata pokoknya — sintesis; pertanyaan terbuka buku ini — beserta notasi penulisannya sebelum masuk ke pengerjaan. Bila satu lambang muncul dalam dua konteks di sintesis dan pertanyaan terbuka: memilih dan Mengganti: Studi Kasus Seleksi dan Retrofit, perbedaannya ditandai secara eksplisit agar tidak terbawa keliru ke subbab berikutnya.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Kaidah hitung yang mengatur sintesis dan pertanyaan terbuka buku ini diringkas oleh pakem kelompok berikut: surge pada kompresor: aliran balik berkala yang merusak. Subbab ini menurunkan kaidah itu dari definisi, lalu memakainya dalam prosedur baku berikut.</p>
-  <ul>
-    <li>Berangkat dari definisi sintesis dan pertanyaan terbuka buku ini pada label sebelumnya, tuliskan hubungan yang menghubungkan besaran diketahui dengan yang ditanyakan.</li>
-    <li>Susun data ke bentuk yang diminta kaidah (samakan satuan, rapikan tanda, kelompokkan suku sejenis bila ada).</li>
-    <li>Jalankan prosedur baris demi baris; di setiap pergantian baris, sebutkan kaidah yang dipakai agar pengerjaan dapat diaudit.</li>
-    <li>Nilai hasil dengan dua cara: taksiran kewajaran dan pengerjaan balik dari jawaban menuju data awal.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Contoh terpandu pada subbab ini menuntaskan satu kasus sintesis dari awal sampai akhir: rumusan soal, penerapan pakem persamaan Euler turbomachine dari segitiga kecepatan pada sintesis dan pertanyaan terbuka buku ini, sampai penafsiran hasil — setiap baris hitungan diberi keterangan kaidah yang sedang dipakai.</p>
-  <ul>
-    <li>Kerjakan soal dengan pola contoh tetapi data sintesis yang baru; kunci hanya memuat hasil akhir, jadi langkah harus ditulis lengkap.</li>
-    <li>Buat satu soal setara tentang sintesis dan pertanyaan terbuka buku ini dari konteks bab ini, tukarkan dengan pembaca lain, dan nilai pengerjaannya memakai daftar periksa subbab ini.</li>
-    <li>Tutup subbab dengan satu soal campuran yang memadukan subbab ini dengan subbab sebelumnya dalam bab yang sama.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Di sini sintesis dan pertanyaan terbuka: memilih dan Mengganti: Studi Kasus Seleksi dan Retrofit dibatasi pada pokok judul subbab ini saja. Ruang subbab sebelumnya ("Bukti, data, dan contoh pendukung sintesis dan pertanyaan terbuka buku ini") dan subbab berikutnya ("Sejarah singkat pemahaman tentang sintesis dan pertanyaan terbuka buku ini") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Bukti, data, dan contoh pendukung sintesis dan pertanyaan terbuka buku ini" sebagai bekal masuk; tanpa bekal itu, sintesis dan pertanyaan terbuka buku ini kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Sejarah singkat pemahaman tentang sintesis dan pertanyaan terbuka buku ini", yang memakai pokok ini sebagai langkah awal pengerjaannya. Kedudukan subbab ini pada cabang Konversi Energi dan Termofluida ditopang oleh pakem hukum afinitas: Q sebanding N, H sebanding N kuadrat, P sebanding N pangkat tiga; dari simpul itulah jalur belajar diteruskan ke pokok lain yang memakai hasil sintesis dan pertanyaan terbuka buku ini sebagai bahan mentahnya.</p>
-
+  <h4>Tujuan</h4><p>Membandingkan pelajaran utama dari kasus BFP PLTU, kompresor gas pipa, fasilitas LNG, dan sirkulasi air pendingin.</p>
+  <h4>Poin bahasan</h4><p>Persamaan dan perbedaan penekanan teknis: tekanan tinggi &amp; wear ring (BFP), penurunan tekanan sumur (gas), ketangguhan material kriogenik (LNG), dan optimasi VFD sistem (CW).</p>
+  <h4>Definisi &amp; notasi</h4><p>Pola umum pemilihan mesin lintas sektor; rujukan Dixon &amp; Hall (2013) &amp; Gülich (2020).</p>
+  <h4>Rumus &amp; prosedur</h4><p>Langkah 1) petakan risiko nomor satu dari setiap sektor industri, 2) tandai metode hemat energi paling efektif di masing-masing aplikasi, 3) cocokkan strategi tersebut dengan jenis pabrik tempat pembaca bekerja.</p>
+  <h4>Contoh &amp; latihan</h4><p>Contoh: meski sektornya sangat berbeda, keempat studi kasus membuktikan satu pola sama—biaya energi dan keandalan jangka panjang selalu jauh melampaui selisih harga beli awal unit. Latihan: sebutkan perbedaan prioritas desain terbesar antara pompa air umpan PLTU dan pompa air pendingin CW.</p>
+  <h4>Batas Cakupan</h4><p>Tidak mencakup aplikasi turbomachinery dirgantara atau turbin angin skala besar.</p>
+  <h4>Keterkaitan</h4><p>Menyatukan hasil pembelajaran Bab 9–12.</p>
+  <h4>Kesalahan umum</h4><p>Menerapkan solusi sukses satu industri secara membabi buta ke industri lain tanpa menyesuaikan sifat fluida dan profil beban.</p>
   </details>
-
   <details>
-  <summary><h3>C. Sejarah singkat pemahaman tentang sintesis dan pertanyaan terbuka buku ini</h3></summary>
-
+  <summary><h3>C. Daftar Referensi Inti dan Panduan Pendalaman Mandiri</h3></summary>
+  <p><strong>Catatan:</strong> Fokus subbab ini adalah menyajikan peta rujukan tepercaya bagi pembaca yang ingin mendalami hidrolik lanjut, rotordinamika, atau standar uji industri.</p>
   <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan sintesis dan pertanyaan terbuka buku ini secara tepat dalam rangkaian sintesis dan pertanyaan terbuka: memilih dan Mengganti: Studi Kasus Seleksi dan Retrofit. Pembaca dinyatakan tuntas bila sanggup memeriksa kewajaran hasil sintesis dan menunjukkan letak kekeliruan pada pengerjaan yang sengaja dibuat menyimpang.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok sejarah singkat pemahaman tentang sintesis dalam sintesis dan pertanyaan terbuka: memilih dan Mengganti: Studi Kasus Seleksi dan Retrofit</li>
-    <li>Pokok pertanyaan terbuka buku ini pada subbab ini</li>
-    <li>Kerangka: kecepatan spesifik memilih jenis mesin untuk duty tertentu; kerangka kerja terkait: surge pada kompresor: aliran balik berkala yang merusak</li>
-    <li>Fokus bahasan: pengertian dan kedudukan pokok ini dalam babnya</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Subbab ini membuka dengan menegaskan arti sintesis dan pertanyaan terbuka buku ini sebagaimana dirumuskan pakem kelompok Turbin, Pompa, dan Kompresor: kecepatan spesifik memilih jenis mesin untuk duty tertentu. Istilah penyusunnya — sintesis; pertanyaan terbuka buku ini — didefinisikan satu per satu sebelum dipakai, dan istilah yang mirip tetapi berlainan makna ditegaskan batasnya terhadap pokok tetangga di dalam sintesis dan pertanyaan terbuka: memilih dan Mengganti: Studi Kasus Seleksi dan Retrofit. Notasi serta singkatan ditulis lengkap saat pertama kali muncul (nama besaran, simbol, dan satuannya bila ada), kemudian dipakai secara konsisten sampai akhir bab; lambang yang sama tidak dibiarkan bergeser arti antar subbab.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Kaidah hitung yang mengatur sintesis dan pertanyaan terbuka buku ini diringkas oleh pakem kelompok berikut: surge pada kompresor: aliran balik berkala yang merusak. Subbab ini menurunkan kaidah itu dari definisi, lalu memakainya dalam prosedur baku berikut.</p>
-  <ul>
-    <li>Berangkat dari definisi sintesis dan pertanyaan terbuka buku ini pada label sebelumnya, tuliskan hubungan yang menghubungkan besaran diketahui dengan yang ditanyakan.</li>
-    <li>Susun data ke bentuk yang diminta kaidah (samakan satuan, rapikan tanda, kelompokkan suku sejenis bila ada).</li>
-    <li>Jalankan prosedur baris demi baris; di setiap pergantian baris, sebutkan kaidah yang dipakai agar pengerjaan dapat diaudit.</li>
-    <li>Nilai hasil dengan dua cara: taksiran kewajaran dan pengerjaan balik dari jawaban menuju data awal.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Contoh terpandu pada subbab ini menuntaskan satu kasus sintesis dari awal sampai akhir: rumusan soal, penerapan pakem kurva kinerja pompa: head, efisiensi, daya terhadap debit pada sintesis dan pertanyaan terbuka buku ini, sampai penafsiran hasil — setiap baris hitungan diberi keterangan kaidah yang sedang dipakai.</p>
-  <ul>
-    <li>Kerjakan soal dengan pola contoh tetapi data sintesis yang baru; kunci hanya memuat hasil akhir, jadi langkah harus ditulis lengkap.</li>
-    <li>Buat satu soal setara tentang sintesis dan pertanyaan terbuka buku ini dari konteks bab ini, tukarkan dengan pembaca lain, dan nilai pengerjaannya memakai daftar periksa subbab ini.</li>
-    <li>Tutup subbab dengan satu soal campuran yang memadukan subbab ini dengan subbab sebelumnya dalam bab yang sama.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Ruang lingkup subbab ini ialah pokok judulnya di dalam sintesis dan pertanyaan terbuka: memilih dan Mengganti: Studi Kasus Seleksi dan Retrofit. Ruang subbab sebelumnya ("Pertanyaan terbuka terkait sintesis dan pertanyaan terbuka buku ini") dan subbab berikutnya ("Teknik pengukuran yang terkait dengan sintesis dan pertanyaan terbuka buku ini") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Pertanyaan terbuka terkait sintesis dan pertanyaan terbuka buku ini" sebagai bekal masuk; tanpa bekal itu, sintesis dan pertanyaan terbuka buku ini kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Teknik pengukuran yang terkait dengan sintesis dan pertanyaan terbuka buku ini", yang memakai pokok ini sebagai langkah awal pengerjaannya. Kedudukan subbab ini pada cabang Konversi Energi dan Termofluida ditopang oleh pakem titik kerja pompa adalah perpotongan kurva pompa dan sistem; dari simpul itulah jalur belajar diteruskan ke pokok lain yang memakai hasil sintesis dan pertanyaan terbuka buku ini sebagai bahan mentahnya.</p>
-
+  <h4>Tujuan</h4><p>Menyajikan peta rujukan tepercaya bagi pembaca yang ingin mendalami hidrolik lanjut, rotordinamika, atau standar uji industri.</p>
+  <h4>Poin bahasan</h4><p>Peran masing-masing buku rujukan utama: Karassik et al. (2008) untuk praktik pompa dan LCC, Dixon &amp; Hall (2013) untuk termodinamika turbomachinery, serta Gülich (2020) untuk hidrolik pompa sentrifugal.</p>
+  <h4>Definisi &amp; notasi</h4><p>Daftar pustaka terverifikasi (edisi dan ISBN); lihat bagian Daftar Pustaka di akhir berkas.</p>
+  <h4>Rumus &amp; prosedur</h4><p>Langkah 1) gunakan Karassik et al. (2008) saat memerlukan panduan praktis instalasi dan operasi pompa, 2) rujuk Dixon &amp; Hall (2013) untuk penurunan head politropik kompresor dan turbin, 3) rujuk Gülich (2020) untuk detail kavitasi dan gaya aksial impeller.</p>
+  <h4>Contoh &amp; latihan</h4><p>Contoh: ketika harus memeriksa rumus koreksi viskositas atau batas keausan celah cincin aus secara mendetail, pembaca dapat langsung merujuk bab relevan pada Gülich (2020) atau Karassik et al. (2008). Latihan: tentukan buku rujukan mana yang paling tepat bila Anda ingin menghitung efisiensi politropik kompresor gas.</p>
+  <h4>Batas Cakupan</h4><p>Tidak menggantikan dokumen standar resmi berbayar terbaru dari organisasi API, ASME, atau ISO.</p>
+  <h4>Keterkaitan</h4><p>Menghubungkan pembaca ke sumber primer otoritatif yang dipakai di seluruh blueprint.</p>
+  <h4>Kesalahan umum</h4><p>Mengandalkan brosur promosi pemasok tunggal sebagai satu-satunya referensi desain rekayasa.</p>
   </details>
-
   <details>
-  <summary><h3>D. Teknik pengukuran yang terkait dengan sintesis dan pertanyaan terbuka buku ini</h3></summary>
-
+  <summary><h3>D. Jembatan ke Rumpun Ilmu Berikutnya: Material dan Metalurgi</h3></summary>
+  <p><strong>Catatan:</strong> Fokus subbab ini adalah mengarahkan pembaca menuju pemahaman lebih dalam tentang perilaku korosi, ketangguhan impak, dan paduan logam yang muncul pada studi kasus mesin.</p>
   <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan sintesis dan pertanyaan terbuka buku ini secara tepat dalam rangkaian sintesis dan pertanyaan terbuka: memilih dan Mengganti: Studi Kasus Seleksi dan Retrofit. Keberhasilan subbab ini tampak ketika pembaca mengerjakan ulang pokok sintesis tanpa membuka contoh dan mampu menyebutkan syarat yang membuat pengerjaannya sah.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok teknik pengukuran yang terkait dengan sintesis dalam sintesis dan pertanyaan terbuka: memilih dan Mengganti: Studi Kasus Seleksi dan Retrofit</li>
-    <li>Pokok pertanyaan terbuka buku ini pada subbab ini</li>
-    <li>Kerangka: kurva kinerja pompa: head, efisiensi, daya terhadap debit; dimensi hitung terkait: surge pada kompresor: aliran balik berkala yang merusak</li>
-    <li>Fokus bahasan: cara memeriksa kebenaran hasil pada pokok ini</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Subbab ini membuka dengan menegaskan arti sintesis dan pertanyaan terbuka buku ini sebagaimana dirumuskan pakem kelompok Turbin, Pompa, dan Kompresor: kecepatan spesifik memilih jenis mesin untuk duty tertentu. Istilah penyusunnya — sintesis; pertanyaan terbuka buku ini — didefinisikan satu per satu sebelum dipakai, dan istilah yang mirip tetapi berlainan makna ditegaskan batasnya terhadap pokok tetangga di dalam sintesis dan pertanyaan terbuka: memilih dan Mengganti: Studi Kasus Seleksi dan Retrofit. Notasi serta singkatan ditulis lengkap saat pertama kali muncul (nama besaran, simbol, dan satuannya bila ada), kemudian dipakai secara konsisten sampai akhir bab; lambang yang sama tidak dibiarkan bergeser arti antar subbab.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Kaidah hitung yang mengatur sintesis dan pertanyaan terbuka buku ini diringkas oleh pakem kelompok berikut: hukum afinitas: Q sebanding N, H sebanding N kuadrat, P sebanding N pangkat tiga. Subbab ini menurunkan kaidah itu dari definisi, lalu memakainya dalam prosedur baku berikut.</p>
-  <ul>
-    <li>Berangkat dari definisi sintesis dan pertanyaan terbuka buku ini pada label sebelumnya, tuliskan hubungan yang menghubungkan besaran diketahui dengan yang ditanyakan.</li>
-    <li>Susun data ke bentuk yang diminta kaidah (samakan satuan, rapikan tanda, kelompokkan suku sejenis bila ada).</li>
-    <li>Jalankan prosedur baris demi baris; di setiap pergantian baris, sebutkan kaidah yang dipakai agar pengerjaan dapat diaudit.</li>
-    <li>Nilai hasil dengan dua cara: taksiran kewajaran dan pengerjaan balik dari jawaban menuju data awal.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Contoh terpandu pada subbab ini menuntaskan satu kasus sintesis dari awal sampai akhir: rumusan soal, penerapan pakem kurva kinerja pompa: head, efisiensi, daya terhadap debit pada sintesis dan pertanyaan terbuka buku ini, sampai penafsiran hasil — setiap baris hitungan diberi keterangan kaidah yang sedang dipakai.</p>
-  <ul>
-    <li>Kerjakan soal dengan pola contoh tetapi data sintesis yang baru; kunci hanya memuat hasil akhir, jadi langkah harus ditulis lengkap.</li>
-    <li>Buat satu soal setara tentang sintesis dan pertanyaan terbuka buku ini dari konteks bab ini, tukarkan dengan pembaca lain, dan nilai pengerjaannya memakai daftar periksa subbab ini.</li>
-    <li>Tutup subbab dengan satu soal campuran yang memadukan subbab ini dengan subbab sebelumnya dalam bab yang sama.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Subbab ini hanya membahas pokok pada judulnya dalam sintesis dan pertanyaan terbuka: memilih dan Mengganti: Studi Kasus Seleksi dan Retrofit. Ruang subbab sebelumnya ("Sejarah singkat pemahaman tentang sintesis dan pertanyaan terbuka buku ini") dan subbab berikutnya ("Perbandingan dengan pendekatan lain dalam sintesis dan pertanyaan terbuka buku ini") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Sejarah singkat pemahaman tentang sintesis dan pertanyaan terbuka buku ini" sebagai bekal masuk; tanpa bekal itu, sintesis dan pertanyaan terbuka buku ini kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Perbandingan dengan pendekatan lain dalam sintesis dan pertanyaan terbuka buku ini", yang memakai pokok ini sebagai langkah awal pengerjaannya. Kedudukan subbab ini pada cabang Konversi Energi dan Termofluida ditopang oleh pakem persamaan Euler turbomachine dari segitiga kecepatan; dari simpul itulah jalur belajar diteruskan ke pokok lain yang memakai hasil sintesis dan pertanyaan terbuka buku ini sebagai bahan mentahnya.</p>
-
-  <h4>Kesalahan umum</h4>
-  <p>Notasi pada sintesis dan pertanyaan terbuka buku ini rawan disalahbaca ketika lambang yang sama dipakai untuk dua makna berbeda saat konteksnya bergeser di dalam sintesis dan pertanyaan terbuka: memilih dan Mengganti: Studi Kasus Seleksi dan Retrofit. Subbab ini menegaskan kembali arti tiap lambang saat pertama muncul, menekankan pakem hukum afinitas: Q sebanding N, H sebanding N kuadrat, P sebanding N pangkat tiga, dan menutup dengan daftar kekeliruan tulis yang wajib dihindari pembaca.</p>
-
+  <h4>Tujuan</h4><p>Mengarahkan pembaca menuju pemahaman lebih dalam tentang perilaku korosi, ketangguhan impak, dan paduan logam yang muncul pada studi kasus mesin.</p>
+  <h4>Poin bahasan</h4><p>Kaitan langsung kebutuhan material bagian basah pompa dan baja kriogenik LNG terhadap kajian dasar struktur kristal, korosi, dan seleksi material di bidang teknik mesin.</p>
+  <h4>Definisi &amp; notasi</h4><p>Transisi rumpun: Turbin, Pompa, dan Kompresor → Material dan Metalurgi; rujukan Callister &amp; Rethwisch (2018).</p>
+  <h4>Rumus &amp; prosedur</h4><p>Langkah 1) tinjau ulang temuan korosi galvanik (Bab 8C) dan patah getas kriogenik (Bab 11B), 2) lanjutkan pembacaan ke seri buku Ilmu dan Rekayasa Material untuk memahami mekanisme mikro di balik seleksi logam, 3) integrasikan pengetahuan material ke dalam keputusan keandalan aset.</p>
+  <h4>Contoh &amp; latihan</h4><p>Contoh: memahami diagram fase dan mekanisme pengerasan logam membantu insinyur mesin menilai mengapa baja tahan karat dupleks atau paduan austenitik jauh lebih andal pada air laut maupun LNG dibanding baja karbon standar. Latihan: sebutkan dua sifat mekanik material yang paling sering menentukan keamanan casing pompa bertekanan tinggi.</p>
+  <h4>Batas Cakupan</h4><p>Tidak membahas teori struktur atom atau pengujian korosi laboratorium secara rinci di buku ini.</p>
+  <h4>Keterkaitan</h4><p>Menyambungkan penutup rumpun Turbin, Pompa, dan Kompresor dengan rumpun berikutnya pada Master Tracker Bidang 02.</p>
+  <h4>Kesalahan umum</h4><p>Memperlakukan tabel kode material sebagai daftar hafalan tanpa memahami kondisi lingkungan yang dapat memicu kegagalan logam.</p>
   </details>
-
   <details>
-  <summary><h3>E. Perbandingan dengan pendekatan lain dalam sintesis dan pertanyaan terbuka buku ini</h3></summary>
-
+  <summary><h3>E. Evaluasi Diri Pembaca dan Rencana Tindakan 30 Hari</h3></summary>
+  <p><strong>Catatan:</strong> Fokus subbab ini adalah mendorong penerapan langsung metode seleksi dan audit energi pada satu aset nyata di tempat kerja atau proyek studi.</p>
   <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan sintesis dan pertanyaan terbuka buku ini secara tepat dalam rangkaian sintesis dan pertanyaan terbuka: memilih dan Mengganti: Studi Kasus Seleksi dan Retrofit. Tujuan ini terukur dari langkah tertulis yang lengkap pada soal setara mengenai sintesis — bukan dari jawaban akhir yang ditebak tanpa alasan.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok perbandingan dengan pendekatan lain dalam sintesis dalam sintesis dan pertanyaan terbuka: memilih dan Mengganti: Studi Kasus Seleksi dan Retrofit</li>
-    <li>Pokok pertanyaan terbuka buku ini pada subbab ini</li>
-    <li>Kerangka: hukum afinitas: Q sebanding N, H sebanding N kuadrat, P sebanding N pangkat tiga; kerangka kerja terkait: kecepatan spesifik memilih jenis mesin untuk duty tertentu</li>
-    <li>Fokus bahasan: batas penggunaannya di luar konteks bab ini</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Definisi kerja yang dipakai sejak subbab ini: sintesis dan pertanyaan terbuka buku ini dipahami mengikuti pakem kelompok Turbin, Pompa, dan Kompresor — kecepatan spesifik memilih jenis mesin untuk duty tertentu. Istilah penyusunnya — sintesis; pertanyaan terbuka buku ini — didefinisikan satu per satu sebelum dipakai, dan istilah yang mirip tetapi berlainan makna ditegaskan batasnya terhadap pokok tetangga di dalam sintesis dan pertanyaan terbuka: memilih dan Mengganti: Studi Kasus Seleksi dan Retrofit. Notasi serta singkatan ditulis lengkap saat pertama kali muncul (nama besaran, simbol, dan satuannya bila ada), kemudian dipakai secara konsisten sampai akhir bab; lambang yang sama tidak dibiarkan bergeser arti antar subbab.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Prosedur pada sintesis dan pertanyaan terbuka buku ini bertumpu pada pakem kelompok ini: kurva kinerja pompa: head, efisiensi, daya terhadap debit. Setiap pemakaiannya ditulis sebagai urutan langkah yang dapat diperiksa ulang oleh pembaca lain.</p>
-  <ul>
-    <li>Tulis ulang soal sintesis dan pertanyaan terbuka buku ini dengan kalimat sendiri: apa datanya, apa yang dicari.</li>
-    <li>Periksa syarat berlakunya pakem pada data tersebut dan tuliskan alasan pemilihan kaidahnya di tepi pengerjaan.</li>
-    <li>Kerjakan substitusi tahap demi tahap tanpa melompat baris, jaga konsistensi satuan dan tanda pada setiap baris.</li>
-    <li>Tutup dengan uji balik: cocokkan hasil terhadap taksiran awal dan terhadap bunyi pertanyaan semula.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Satu contoh penuh membuka subbab ini: dari situasi sintesis dan pertanyaan terbuka: memilih dan Mengganti: Studi Kasus Seleksi dan Retrofit diambil kasus yang memuat sintesis, lalu sintesis dan pertanyaan terbuka buku ini dikerjakan mengikuti pakem persamaan Euler turbomachine dari segitiga kecepatan sampai diperoleh hasil yang ditafsirkan maknanya dalam situasi tersebut.</p>
-  <ul>
-    <li>Latihan meniru: selesaikan kasus sejajar dengan mengganti data sintesis dari contoh, tanpa mengubah urutan langkahnya.</li>
-    <li>Latihan mengubah: susun ulang kasusnya sehingga sintesis dan pertanyaan terbuka buku ini harus dimulai dari besaran yang berbeda, dan jelaskan penyesuaian langkahnya.</li>
-    <li>Latihan menilai: bandingkan dua pengerjaan yang sama-sama sampai ke jawaban; tentukan mana yang alasannya sah dan tulis dasar penilaiannya.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Ruang lingkup subbab ini ialah pokok judulnya di dalam sintesis dan pertanyaan terbuka: memilih dan Mengganti: Studi Kasus Seleksi dan Retrofit. Ruang subbab sebelumnya ("Teknik pengukuran yang terkait dengan sintesis dan pertanyaan terbuka buku ini") dan subbab berikutnya ("Sintesis sementara mengenai sintesis dan pertanyaan terbuka buku ini") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Teknik pengukuran yang terkait dengan sintesis dan pertanyaan terbuka buku ini" sebagai bekal masuk; tanpa bekal itu, sintesis dan pertanyaan terbuka buku ini kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Sintesis sementara mengenai sintesis dan pertanyaan terbuka buku ini", yang memakai pokok ini sebagai langkah awal pengerjaannya. Dalam susunan cabang Konversi Energi dan Termofluida, subbab ini menempati simpul yang menghubungkan sintesis dan pertanyaan terbuka: memilih dan Mengganti: Studi Kasus Seleksi dan Retrofit dengan pakem surge pada kompresor: aliran balik berkala yang merusak; menguasainya membuat pakem-pakem tetangga dalam bab ini terbaca sebagai satu kesatuan.</p>
-
+  <h4>Tujuan</h4><p>Mendorong penerapan langsung metode seleksi dan audit energi pada satu aset nyata di tempat kerja atau proyek studi.</p>
+  <h4>Poin bahasan</h4><p>Langkah konkret mingguan: inventarisasi motor besar, pengambilan baseline tekanan/arus, perhitungan LCC sederhana, dan penyusunan memo satu halaman.</p>
+  <h4>Definisi &amp; notasi</h4><p>Rencana aksi 30 hari insinyur turbomachinery; rujukan Karassik et al. (2008).</p>
+  <h4>Rumus &amp; prosedur</h4><p>Langkah 1) minggu 1: pilih 1 pompa atau kipas berdaya besar yang tampak tercekik katup, 2) minggu 2: rekam data Q, P, arus, dan jam kerja, 3) minggu 3: hitung potensi trimming atau VFD dan LCC 10 tahun, 4) minggu 4: susun ringkasan rekomendasi satu halaman untuk tinjauan sejawat.</p>
+  <h4>Contoh &amp; latihan</h4><p>Contoh: menerapkan proyek percontohan kecil pada satu pompa 75 kW di minggu pertama jauh lebih efektif membangun kompetensi rekayasa dibanding sekadar membaca teori tanpa menyentuh data operasi nyata. Latihan: identifikasi satu mesin di lingkungan sekitar Anda yang paling berpotensi hemat listrik bila ditinjau ulang titik operasinya.</p>
+  <h4>Batas Cakupan</h4><p>Tidak menjadi syarat sertifikasi profesi resmi.</p>
+  <h4>Keterkaitan</h4><p>Menutup keseluruhan perjalanan belajar dari Bab 1 sampai Bab 19 dengan tindakan terukur.</p>
+  <h4>Kesalahan umum</h4><p>Berhenti pada pemahaman konseptual di atas kertas tanpa pernah mempraktikkan audit data operasi dan perhitungan LCC secara nyata.</p>
   </details>
-
-  <details>
-  <summary><h3>F. Sintesis sementara mengenai sintesis dan pertanyaan terbuka buku ini</h3></summary>
-
-  <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan sintesis dan pertanyaan terbuka buku ini secara tepat dalam rangkaian sintesis dan pertanyaan terbuka: memilih dan Mengganti: Studi Kasus Seleksi dan Retrofit. Pada akhir subbab, pembaca sanggup membedakan sintesis dari pertanyaan terbuka buku ini dan memilih pendekatan yang tepat untuk masing-masing di dalam sintesis dan pertanyaan terbuka: memilih dan Mengganti: Studi Kasus Seleksi dan Retrofit.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok sintesis sementara mengenai sintesis dalam sintesis dan pertanyaan terbuka: memilih dan Mengganti: Studi Kasus Seleksi dan Retrofit</li>
-    <li>Pokok pertanyaan terbuka buku ini pada subbab ini</li>
-    <li>Kerangka: persamaan Euler turbomachine dari segitiga kecepatan; kerangka kerja terkait: surge pada kompresor: aliran balik berkala yang merusak</li>
-    <li>Fokus bahasan: butir yang diteruskan dari pokok ini ke subbab berikutnya</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Definisi kerja yang dipakai sejak subbab ini: sintesis dan pertanyaan terbuka buku ini dipahami mengikuti pakem kelompok Turbin, Pompa, dan Kompresor — kecepatan spesifik memilih jenis mesin untuk duty tertentu. Pembaca dikenalkan pada kosakata pokoknya — sintesis; pertanyaan terbuka buku ini — beserta notasi penulisannya sebelum masuk ke pengerjaan. Bila satu lambang muncul dalam dua konteks di sintesis dan pertanyaan terbuka: memilih dan Mengganti: Studi Kasus Seleksi dan Retrofit, perbedaannya ditandai secara eksplisit agar tidak terbawa keliru ke subbab berikutnya.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Prosedur pada sintesis dan pertanyaan terbuka buku ini bertumpu pada pakem kelompok ini: hukum afinitas: Q sebanding N, H sebanding N kuadrat, P sebanding N pangkat tiga. Setiap pemakaiannya ditulis sebagai urutan langkah yang dapat diperiksa ulang oleh pembaca lain.</p>
-  <ul>
-    <li>Tulis ulang soal sintesis dan pertanyaan terbuka buku ini dengan kalimat sendiri: apa datanya, apa yang dicari.</li>
-    <li>Periksa syarat berlakunya pakem pada data tersebut dan tuliskan alasan pemilihan kaidahnya di tepi pengerjaan.</li>
-    <li>Kerjakan substitusi tahap demi tahap tanpa melompat baris, jaga konsistensi satuan dan tanda pada setiap baris.</li>
-    <li>Tutup dengan uji balik: cocokkan hasil terhadap taksiran awal dan terhadap bunyi pertanyaan semula.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Satu contoh penuh membuka subbab ini: dari situasi sintesis dan pertanyaan terbuka: memilih dan Mengganti: Studi Kasus Seleksi dan Retrofit diambil kasus yang memuat sintesis, lalu sintesis dan pertanyaan terbuka buku ini dikerjakan mengikuti pakem NPSHa harus melebihi NPSHr agar tidak kavitasi sampai diperoleh hasil yang ditafsirkan maknanya dalam situasi tersebut.</p>
-  <ul>
-    <li>Latihan meniru: selesaikan kasus sejajar dengan mengganti data sintesis dari contoh, tanpa mengubah urutan langkahnya.</li>
-    <li>Latihan mengubah: susun ulang kasusnya sehingga sintesis dan pertanyaan terbuka buku ini harus dimulai dari besaran yang berbeda, dan jelaskan penyesuaian langkahnya.</li>
-    <li>Latihan menilai: bandingkan dua pengerjaan yang sama-sama sampai ke jawaban; tentukan mana yang alasannya sah dan tulis dasar penilaiannya.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Ruang lingkup subbab ini ialah pokok judulnya di dalam sintesis dan pertanyaan terbuka: memilih dan Mengganti: Studi Kasus Seleksi dan Retrofit. Ruang subbab sebelumnya ("Perbandingan dengan pendekatan lain dalam sintesis dan pertanyaan terbuka buku ini") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Perbandingan dengan pendekatan lain dalam sintesis dan pertanyaan terbuka buku ini" sebagai bekal masuk; tanpa bekal itu, sintesis dan pertanyaan terbuka buku ini kehilangan titik berangkatnya. Sebagai subbab penutup, pokok ini menjadi bekal akhir buku dan jembatan ke buku lain dalam kelompok Turbin, Pompa, dan Kompresor. Dalam susunan cabang Konversi Energi dan Termofluida, subbab ini menempati simpul yang menghubungkan sintesis dan pertanyaan terbuka: memilih dan Mengganti: Studi Kasus Seleksi dan Retrofit dengan pakem persamaan Euler turbomachine dari segitiga kecepatan; menguasainya membuat pakem-pakem tetangga dalam bab ini terbaca sebagai satu kesatuan.</p>
-
-  </details>
-
 </details>
