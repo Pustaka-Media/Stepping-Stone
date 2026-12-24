@@ -140,7 +140,7 @@
   <h4>Batas Cakupan</h4>
   <p>Tidak mencakup aliran transien water hammer.</p>
   <h4>Keterkaitan</h4>
-  <p>Landasan langsung persamaan Darcy-Weisbach dan kecepatan gesek $u^*$ Bab 4. Rujukan: White & Xue (2021), Bab 6.</p>
+  <p>Landasan langsung persamaan Darcy-Weisbach dan kecepatan gesek $u^{\ast}$ Bab 4. Rujukan: White & Xue (2021), Bab 6.</p>
   <h4>Kesalahan umum</h4>
   <p>Lupa faktor $4$ pada penyebut ketika menghitung $\tau_w$ dari $\Delta p D / L$.</p>
 </details>
@@ -469,24 +469,24 @@
   <p>Mengira karena $\overline{u'} = 0$ maka tegangan Reynolds juga bernilai nol.</p>
 </details>
 <details>
-<summary><h3>B. Kecepatan gesek ($u^*$) dan koordinat dinding tak berdimensi ($y^+, u^+$)</h3></summary>
+<summary><h3>B. Kecepatan gesek ($u^{\ast}$) dan koordinat dinding tak berdimensi ($y^+, u^+$)</h3></summary>
   <p><strong>Catatan:</strong> Cakupan subbab 4.B: Menormalkan jarak dari dinding dan kecepatan rata-rata memakai tegangan geser dinding $\tau_w$. Batas: Tidak membahas skala Kolmogorov pusaran terkecil.</p>
   <p><strong>Brief:</strong></p>
   <h4>Tujuan</h4>
   <p>Menormalkan jarak dari dinding dan kecepatan rata-rata memakai tegangan geser dinding $\tau_w$.</p>
   <h4>Poin bahasan</h4>
   <ul>
-    <li>Definisi kecepatan gesek: $u^* = \sqrt{\tau_w / \rho}$ (satuan m/s)</li>
-    <li>Jarak dinding tak berdimensi: $y^+ = y u^* / \nu$</li>
-    <li>Kecepatan tak berdimensi: $u^+ = \bar{u} / u^*$</li>
+    <li>Definisi kecepatan gesek: $u^{\ast} = \sqrt{\tau_w / \rho}$ (satuan m/s)</li>
+    <li>Jarak dinding tak berdimensi: $y^+ = y u^{\ast} / \nu$</li>
+    <li>Kecepatan tak berdimensi: $u^+ = \bar{u} / u^{\ast}$</li>
     <li>Makna fisik $y^+$: bilangan Reynolds lokal berbasis jarak dari dinding</li>
   </ul>
   <h4>Definisi &amp; notasi</h4>
   <p>Koordinat $(y^+, u^+)$ menyatukan seluruh profil kecepatan aliran turbulen dari berbagai pipa dan fluida ke dalam satu kurva universal.</p>
   <h4>Rumus &amp; prosedur</h4>
-  <p>$u^<em> = \sqrt{\frac{\tau_w}{\rho}}$; $y^+ = \frac{y u^</em>}{\nu}$; $u^+ = \frac{\bar{u}}{u^*}$.</p>
+  <p>$u^{\ast} = \sqrt{\frac{\tau_w}{\rho}}$; $y^+ = \frac{y u^{\ast}}{\nu}$; $u^+ = \frac{\bar{u}}{u^{\ast}}$.</p>
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh: air ($\rho = 1000, \nu = 10^{-6}$) mengalir dengan $\tau_w = 4,0$ Pa. Maka $u^<em> = \sqrt{4/1000} \approx 0,0632$ m/s. Pada jarak $y = 0,1$ mm dari dinding, $y^+ = 0,0001(0,0632)/10^{-6} = 6,32$. Latihan: apakah $u^</em>$ adalah kecepatan nyata yang dapat diukur dengan tabung Pitot? Jawaban: tidak, ia adalah skala kecepatan matematis berbasis tegangan geser dinding.</p>
+  <p>Contoh: air ($\rho = 1000, \nu = 10^{-6}$) mengalir dengan $\tau_w = 4,0$ Pa. Maka $u^{\ast} = \sqrt{4/1000} \approx 0,0632$ m/s. Pada jarak $y = 0,1$ mm dari dinding, $y^+ = 0,0001(0,0632)/10^{-6} = 6,32$. Latihan: apakah $u^{\ast}$ adalah kecepatan nyata yang dapat diukur dengan tabung Pitot? Jawaban: tidak, ia adalah skala kecepatan matematis berbasis tegangan geser dinding.</p>
   <h4>Batas Cakupan</h4>
   <p>Tidak membahas skala Kolmogorov pusaran terkecil.</p>
   <h4>Keterkaitan</h4>
@@ -512,7 +512,7 @@
   <h4>Rumus &amp; prosedur</h4>
   <p>Log-law (pipa halus): $u^+ = 2,44 \ln y^+ + 5,0$ (atau $\kappa = 0,41, B = 5,0$).</p>
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh: pada $y^+ = 100$, kecepatan tak berdimensi adalah $u^+ = 2,44 \ln(100) + 5,0 \approx 11,24 + 5,0 = 16,24$. Jika $u^* = 0,0632$ m/s, maka kecepatan rata-rata lokal $\bar{u} = 16,24 \times 0,0632 \approx 1,03$ m/s. Latihan: berapa tebal fisik sublapisan viskos ($y^+ = 5$) untuk contoh tersebut? Jawaban: $y = 5 \times 10^{-6} / 0,0632 \approx 0,079$ mm (sangat tipis!).</p>
+  <p>Contoh: pada $y^+ = 100$, kecepatan tak berdimensi adalah $u^+ = 2,44 \ln(100) + 5,0 \approx 11,24 + 5,0 = 16,24$. Jika $u^{\ast} = 0,0632$ m/s, maka kecepatan rata-rata lokal $\bar{u} = 16,24 \times 0,0632 \approx 1,03$ m/s. Latihan: berapa tebal fisik sublapisan viskos ($y^+ = 5$) untuk contoh tersebut? Jawaban: $y = 5 \times 10^{-6} / 0,0632 \approx 0,079$ mm (sangat tipis!).</p>
   <h4>Batas Cakupan</h4>
   <p>Tidak membahas koreksi wake Coles di pusat pipa.</p>
   <h4>Keterkaitan</h4>
@@ -554,7 +554,7 @@
   <p>Menjelaskan secara fisik kapan pipa mulai terasa 'kasar' secara hidrodinamik.</p>
   <h4>Poin bahasan</h4>
   <ul>
-    <li>Kekasaran tak berdimensi: $\varepsilon^+ = \varepsilon u^* / \nu$</li>
+    <li>Kekasaran tak berdimensi: $\varepsilon^+ = \varepsilon u^{\ast} / \nu$</li>
     <li>Hidraulik halus ($\varepsilon^+ < 5$): tonjolan terkubur di dalam sublapisan viskos</li>
     <li>Transisi kasar ($5 \le \varepsilon^+ \le 70$): sebagian tonjolan menembus sublapisan</li>
     <li>Kasar penuh ($\varepsilon^+ > 70$): gesekan dikuasai hambatan bentuk tonjolan (independen $Re$!)</li>
@@ -562,7 +562,7 @@
   <h4>Definisi &amp; notasi</h4>
   <p>Sebuah pipa yang tampak kasar saat diraba tangan bisa tetap bersifat 'halus secara hidrodinamik' pada $Re$ rendah apabila sublapisan viskos masih cukup tebal untuk menutupi seluruh tonjolannya.</p>
   <h4>Rumus &amp; prosedur</h4>
-  <p>$\varepsilon^+ = \frac{\varepsilon u^*}{\nu} = Re \left(\frac{\varepsilon}{D}\right) \sqrt{\frac{f}{8}}$.</p>
+  <p>$\varepsilon^+ = \frac{\varepsilon u^{\ast}}{\nu} = Re \left(\frac{\varepsilon}{D}\right) \sqrt{\frac{f}{8}}$.</p>
   <h4>Contoh &amp; latihan</h4>
   <p>Contoh: pada $Re = 10^4$, sublapisan viskos cukup tebal sehingga pipa ber-kekasaran kecil ($\varepsilon/D = 0,0002$) tetap mengikuti kurva pipa halus. Saat $Re$ dinaikkan menjadi $10^7$, sublapisan viskos menipis drastis sehingga tonjolan sama mencuat keluar dan pipa berubah menjadi kasar penuh! Latihan: mengapa pipa plastik baru pun suatu saat bisa bersifat kasar? Jawaban: bila kecepatan/$Re$ sangat tinggi sehingga $\delta_{\text{sub}} < \varepsilon$.</p>
   <h4>Batas Cakupan</h4>
@@ -806,7 +806,7 @@
   <h4>Rumus &amp; prosedur</h4>
   <p>Efek gabungan: $\Delta p \propto \frac{f(\varepsilon/D)}{D^5}$; bila $D$ turun $10\%$ ($0,9 D$), faktor $1/0,9^5 \approx 1,69$ ($+69\%$!) bahkan sebelum $f$ naik.</p>
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh: pipa baja baru ($\varepsilon = 0,045$ mm, $D = 100$ mm) memiliki $\varepsilon/D = 0,00045$ ($f \approx 0,019$ pada $Re = 2\times 10^5$). Setelah 15 tahun berkarat ($\varepsilon = 0,9$ mm, $D = 90$ mm), $\varepsilon/D = 0,01$ ($f \approx 0,038$, naik $2\times$) dan $1/0,9^5 = 1,69$, sehingga $h_f$ melonjak <strong>$3,4$ kali lipat</strong>! Latihan: mengapa membersihkan kerak pipa sering jauh lebih hemat daripada mengganti pompa? Jawaban: karena memulihkan $D^5$ dan menurunkan $f$ secara drastis.</p>
+  <p>Contoh: pipa baja baru ($\varepsilon = 0,045$ mm, $D = 100$ mm) memiliki $\varepsilon/D = 0,00045$ ($f \approx 0,019$ pada $Re = 2\times 10^5$). Setelah 15 tahun berkarat ($\varepsilon = 0,9$ mm, $D = 90$ mm), $\varepsilon/D = 0,01$ ($f \approx 0,038$, naik $2\times$) dan $1/0,9^5 = 1,69$, sehingga $h_f$ melonjak **$3,4$ kali lipat**! Latihan: mengapa membersihkan kerak pipa sering jauh lebih hemat daripada mengganti pompa? Jawaban: karena memulihkan $D^5$ dan menurunkan $f$ secara drastis.</p>
   <h4>Batas Cakupan</h4>
   <p>Tidak membahas metode kimia descaling atau pigging pipa.</p>
   <h4>Keterkaitan</h4>
@@ -1156,7 +1156,7 @@
   <h4>Rumus &amp; prosedur</h4>
   <p>Laminar: $\frac{\Delta p_{\text{dingin}}}{\Delta p_{\text{panas}}} = \frac{\mu_{\text{dingin}}}{\mu_{\text{panas}}}$ (pada debit tetap).</p>
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh: pipa pelumas ($D = 0,04$ m, $L = 20$ m) bekerja laminar pada $60\,^\circ$C ($\mu = 0,02$ Pa·s) dengan $\Delta p = 15$ kPa. Saat start dingin di $10\,^\circ$C, viskositas naik ke $\mu = 0,20$ Pa·s. Jatuh tekanan langsung melonjak menjadi <strong>$150$ kPa</strong> ($10\times$)! Latihan: bagaimana cara mencegah pipa melebihi tekanan aman saat start dingin? Jawaban: jalankan pompa pada kecepatan rendah (VFD) atau panaskan oli terlebih dahulu.</p>
+  <p>Contoh: pipa pelumas ($D = 0,04$ m, $L = 20$ m) bekerja laminar pada $60\,^\circ$C ($\mu = 0,02$ Pa·s) dengan $\Delta p = 15$ kPa. Saat start dingin di $10\,^\circ$C, viskositas naik ke $\mu = 0,20$ Pa·s. Jatuh tekanan langsung melonjak menjadi **$150$ kPa** ($10\times$)! Latihan: bagaimana cara mencegah pipa melebihi tekanan aman saat start dingin? Jawaban: jalankan pompa pada kecepatan rendah (VFD) atau panaskan oli terlebih dahulu.</p>
   <h4>Batas Cakupan</h4>
   <p>Tidak membahas perhitungan daya kabel heat tracing termal.</p>
   <h4>Keterkaitan</h4>
@@ -1428,7 +1428,7 @@
   <h4>Batas Cakupan</h4>
   <p>Tidak membandingkan rumus Chen, Serghides, atau Zigrang-Sylvester.</p>
   <h4>Keterkaitan</h4>
-  <p>Melengkapi Bab 5.B-5.D. Rujukan: Çengel & Cimbala (2018), Bab 8.</p>
+  <p>Melengkapi Bab 5.B-5.D. Rujukan: Çengel &amp; Cimbala (2018), Bab 8.</p>
   <h4>Kesalahan umum</h4>
   <p>Memakai Blasius pada pipa industri besar dengan $Re = 5 \times 10^6$.</p>
 </details>
@@ -1480,7 +1480,7 @@
   <h4>Batas Cakupan</h4>
   <p>Tidak berlaku jika kerugian minor mendominasi (Buku 08).</p>
   <h4>Keterkaitan</h4>
-  <p>Mempercepat Bab 7.B dan 7.C. Rujukan: Çengel & Cimbala (2018), Bab 8.</p>
+  <p>Mempercepat Bab 7.B dan 7.C. Rujukan: Çengel &amp; Cimbala (2018), Bab 8.</p>
   <h4>Kesalahan umum</h4>
   <p>Salah mengetik tanda kurung atau pangkat pecahan <code>0,04</code> di Excel.</p>
 </details>
@@ -1574,7 +1574,7 @@
   <p>Menentukan kapan rumus Darcy-Weisbach cair boleh dipakai untuk pipa udara atau gas alam.</p>
   <h4>Poin bahasan</h4>
   <ul>
-    <li>Syarat aman: jatuh tekanan relatif $\Delta p / p_1 < 10\%$ dan $Ma < 0,3$</li>
+    <li>Syarat aman: jatuh tekanan relatif $\Delta p / p_1 < 10\%$ dan $Ma &lt; 0,3$</li>
     <li>Pada $\Delta p / p_1 < 10\%$, variasi rapat massa gas kecil sehingga $\rho_{\text{avg}}$ akurat</li>
     <li>Jika $\Delta p / p_1 > 10\text{--}20\%$, wajib memakai korelasi aliran gas isotermal atau adiabatik (Fanno)</li>
     <li>Contoh umum: saluran HVAC dan udara tekan tekanan tinggi pipa pendek</li>
@@ -1588,7 +1588,7 @@
   <h4>Batas Cakupan</h4>
   <p>Tidak membahas penuh persamaan aliran Fanno supersonik.</p>
   <h4>Keterkaitan</h4>
-  <p>Mengaitkan batas $Ma < 0,3$ Buku 06 Bab 7.B dengan pipa. Rujukan: Çengel & Cimbala (2018), Bab 8.</p>
+  <p>Mengaitkan batas $Ma &lt; 0,3$ Buku 06 Bab 7.B dengan pipa. Rujukan: Çengel &amp; Cimbala (2018), Bab 8.</p>
   <h4>Kesalahan umum</h4>
   <p>Memakai rapat massa tekanan masuk pada pipa gas panjang yang tekanannya turun separuh.</p>
 </details>
@@ -1640,7 +1640,7 @@
   <h4>Batas Cakupan</h4>
   <p>Tidak membahas gaya elektro-osmotik (EOF).</p>
   <h4>Keterkaitan</h4>
-  <p>Menghubungkan Buku 06 Bab 9.C ($Kn$) dengan Buku 07. Rujukan: Çengel & Cimbala (2018), Bab 8.</p>
+  <p>Menghubungkan Buku 06 Bab 9.C ($Kn$) dengan Buku 07. Rujukan: Çengel &amp; Cimbala (2018), Bab 8.</p>
   <h4>Kesalahan umum</h4>
   <p>Mencari pencampuran cepat turbulen pada saluran chip mikro ber-Reynolds $10$.</p>
 </details>
@@ -1666,7 +1666,7 @@
   <h4>Rumus &amp; prosedur</h4>
   <p>$h_{f,\text{total}} = \frac{8 Q^2}{\pi^2 g} \sum_{i=1}^n \frac{f_i L_i}{D_i^5}$.</p>
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh: dua pipa sama panjang ($L = 50$ m) dan sama $f = 0,02$ disambung seri: segmen A berdiameter $D_A = 0,10$ m dan segmen B $D_B = 0,05$ m. Karena $(0,10/0,05)^5 = 32$, segmen B menyumbang <strong>$32$ kali lebih besar</strong> head loss daripada segmen A ($97\%$ dari total!). Latihan: bagaimana cara paling cepat memangkas rugi tekan jalur tersebut? Jawaban: ganti segmen B yang sempit terlebih dahulu.</p>
+  <p>Contoh: dua pipa sama panjang ($L = 50$ m) dan sama $f = 0,02$ disambung seri: segmen A berdiameter $D_A = 0,10$ m dan segmen B $D_B = 0,05$ m. Karena $(0,10/0,05)^5 = 32$, segmen B menyumbang **$32$ kali lebih besar** head loss daripada segmen A ($97\%$ dari total!). Latihan: bagaimana cara paling cepat memangkas rugi tekan jalur tersebut? Jawaban: ganti segmen B yang sempit terlebih dahulu.</p>
   <h4>Batas Cakupan</h4>
   <p>Tidak membahas kehilangan minor ekspansi/kontraksi tiba-tiba (Buku 08).</p>
   <h4>Keterkaitan</h4>
@@ -1722,7 +1722,7 @@
   <h4>Batas Cakupan</h4>
   <p>Tidak membahas metode iterasi Hardy-Cross untuk jaringan pipa kota.</p>
   <h4>Keterkaitan</h4>
-  <p>Menutup gambaran aliran pipa majemuk dasar. Rujukan: Çengel & Cimbala (2018), Bab 8.</p>
+  <p>Menutup gambaran aliran pipa majemuk dasar. Rujukan: Çengel &amp; Cimbala (2018), Bab 8.</p>
   <h4>Kesalahan umum</h4>
   <p>Menganggap debit selalu terbagi rata $50:50$ pada dua pipa paralel yang berbeda diameter.</p>
 </details>
@@ -1775,7 +1775,7 @@
   <h4>Batas Cakupan</h4>
   <p>Tidak mencakup analisis tegangan termal dan penyangga pipa (pipe stress analysis).</p>
   <h4>Keterkaitan</h4>
-  <p>Menyiapkan masuk ke studi kasus penuh Bab 14. Rujukan: Çengel & Cimbala (2018), Bab 8.</p>
+  <p>Menyiapkan masuk ke studi kasus penuh Bab 14. Rujukan: Çengel &amp; Cimbala (2018), Bab 8.</p>
   <h4>Kesalahan umum</h4>
   <p>Memesan motor listrik tepat sama persis dengan daya teoritis pipa baru tanpa faktor keamanan.</p>
 </details>
@@ -1805,7 +1805,7 @@
   <h4>Batas Cakupan</h4>
   <p>Tidak mencakup kalkulasi katup/siku (Buku 08).</p>
   <h4>Keterkaitan</h4>
-  <p>Menerapkan alur Bab 13.E secara nyata. Rujukan: Çengel & Cimbala (2018), Bab 8.</p>
+  <p>Menerapkan alur Bab 13.E secara nyata. Rujukan: Çengel &amp; Cimbala (2018), Bab 8.</p>
   <h4>Kesalahan umum</h4>
   <p>Memakai nilai $V_1 = V_2$ berbeda tinggi pada tangki berdiameter sangat besar.</p>
 </details>
@@ -1853,11 +1853,11 @@
   <h4>Rumus &amp; prosedur</h4>
   <p>$P_{\text{shaft}} = \frac{\rho g Q H}{\eta_p}$.</p>
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh: dengan $\rho g Q = 998(9,81)(0,025) = 244,8$ N/s: <strong>DN100</strong> membutuhkan $P = 244,8(38,8)/0,75 \approx 12,66$ kW. <strong>DN125</strong> membutuhkan $P = 244,8(24,55)/0,75 \approx 8,01$ kW (hemat $4,65$ kW!). Dalam $4000$ jam/tahun, penghematan energi mencapai <strong>$18.600$ kWh/tahun</strong>! Latihan: jika tarif listrik Rp $1.500$/kWh, berapa penghematan tahunan? Jawaban: Rp $27,9$ juta setiap tahun.</p>
+  <p>Contoh: dengan $\rho g Q = 998(9,81)(0,025) = 244,8$ N/s: <strong>DN100</strong> membutuhkan $P = 244,8(38,8)/0,75 \approx 12,66$ kW. <strong>DN125</strong> membutuhkan $P = 244,8(24,55)/0,75 \approx 8,01$ kW (hemat $4,65$ kW!). Dalam $4000$ jam/tahun, penghematan energi mencapai **$18.600$ kWh/tahun**! Latihan: jika tarif listrik Rp $1.500$/kWh, berapa penghematan tahunan? Jawaban: Rp $27,9$ juta setiap tahun.</p>
   <h4>Batas Cakupan</h4>
   <p>Tidak membahas suku bunga diskonto NPV.</p>
   <h4>Keterkaitan</h4>
-  <p>Menghubungkan Bab 2.E dan Bab 7.D. Rujukan: Çengel & Cimbala (2018), Bab 8.</p>
+  <p>Menghubungkan Bab 2.E dan Bab 7.D. Rujukan: Çengel &amp; Cimbala (2018), Bab 8.</p>
   <h4>Kesalahan umum</h4>
   <p>Mengabaikan jam operasi pompa per tahun saat membandingkan dua diameter pipa.</p>
 </details>
@@ -1909,7 +1909,7 @@
   <h4>Batas Cakupan</h4>
   <p>Tidak mencakup dokumen tender pengadaan pipa.</p>
   <h4>Keterkaitan</h4>
-  <p>Menutup Studi Kasus 1. Rujukan: Çengel & Cimbala (2018), Bab 8.</p>
+  <p>Menutup Studi Kasus 1. Rujukan: Çengel &amp; Cimbala (2018), Bab 8.</p>
   <h4>Kesalahan umum</h4>
   <p>Menyerahkan angka total head tanpa mencantumkan apakah kerugian minor sudah termasuk.</p>
 </details>
@@ -2224,14 +2224,14 @@
     <li>Air $20\,^\circ$C ($\rho = 998, \mu = 10^{-3}$ Pa·s) mengalir $V = 3,0$ m/s di pipa $D = 0,08$ m, $L = 120$ m</li>
     <li>Kekasaran pipa baja komersial: $\varepsilon = 0,045$ mm</li>
     <li>Hitung $Re_D, \varepsilon/D,$ dan $f$ (Haaland)</li>
-    <li>Hitung $h_f$, $\Delta p$, dan kecepatan gesek $u^*$</li>
+    <li>Hitung $h_f$, $\Delta p$, dan kecepatan gesek $u^{\ast}$</li>
   </ul>
   <h4>Definisi &amp; notasi</h4>
   <p>Latihan ini melatih alur paling umum dalam desain perpipaan industri ketika ukuran pipa dan kecepatan sudah diketahui.</p>
   <h4>Rumus &amp; prosedur</h4>
-  <p>Hitung $u^* = \sqrt{\tau_w / \rho} = V \sqrt{f/8}$.</p>
+  <p>Hitung $u^{\ast} = \sqrt{\tau_w / \rho} = V \sqrt{f/8}$.</p>
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh (penyelesaian): $Re = 998(3)(0,08)/10^{-3} = 2,395\times 10^5$ (turbulen!), $\varepsilon/D = 0,045/80 = 0,0005625$. Haaland memberi $f \approx 0,0194$. Maka $h_f = 0,0194(120/0,08)(9/19,62) \approx 13,35$ m ($\Delta p \approx 130,7$ kPa). Kecepatan gesek: $u^* = 3,0 \sqrt{0,0194/8} \approx 0,148$ m/s. Latihan: cek ketebalan sublapisan viskos ($y^+ = 5$)! Jawaban: $y = 5 \times 10^{-6}/0,148 \approx 33,8\,\mu\text{m}$ (lebih tipis dari $\varepsilon = 45\,\mu\text{m}$, sehingga tonjolan sudah mulai mencuat!).</p>
+  <p>Contoh (penyelesaian): $Re = 998(3)(0,08)/10^{-3} = 2,395\times 10^5$ (turbulen!), $\varepsilon/D = 0,045/80 = 0,0005625$. Haaland memberi $f \approx 0,0194$. Maka $h_f = 0,0194(120/0,08)(9/19,62) \approx 13,35$ m ($\Delta p \approx 130,7$ kPa). Kecepatan gesek: $u^{\ast} = 3,0 \sqrt{0,0194/8} \approx 0,148$ m/s. Latihan: cek ketebalan sublapisan viskos ($y^+ = 5$)! Jawaban: $y = 5 \times 10^{-6}/0,148 \approx 33,8\,\mu\text{m}$ (lebih tipis dari $\varepsilon = 45\,\mu\text{m}$, sehingga tonjolan sudah mulai mencuat!).</p>
   <h4>Batas Cakupan</h4>
   <p>Tidak mencakup kalkulasi fitting (Buku 08).</p>
   <h4>Keterkaitan</h4>
@@ -2360,7 +2360,7 @@
     <li>$Re_D = \rho V D / \mu$; $D_h = 4A/P_w$; $L_{h,\text{lam}} = 0,05 Re D$</li>
     <li>Laminar: $u_{\max} = 2V$; $Q = \pi D^4 \Delta p / (128\mu L)$; $f = 64/Re$; $\alpha = 2$</li>
     <li>Turbulen: $h_f = f(L/D)(V^2/2g)$; Colebrook & Haaland; Blasius $0,316 Re^{-0,25}$</li>
-    <li>Universal: $\tau_w = \Delta p D / (4L) = f \rho V^2 / 8$; $u^<em> = \sqrt{\tau_w/\rho}$; $y^+ = y u^</em> / \nu$</li>
+    <li>Universal: $\tau_w = \Delta p D / (4L) = f \rho V^2 / 8$; $u^{\ast} = \sqrt{\tau_w/\rho}$; $y^+ = y u^{\ast} / \nu$</li>
   </ul>
   <h4>Definisi &amp; notasi</h4>
   <p>Satu halaman rumus terpadu ini mempercepat perhitungan lapangan maupun verifikasi silang keluaran perangkat lunak pipa.</p>
