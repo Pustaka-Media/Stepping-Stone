@@ -2,6007 +2,3043 @@
 
 <h2>Daftar Bab Buku 45</h2>
 
-<p><strong>Batas Cakupan:</strong> Motor listrik untuk aplikasi mesin — gambaran fungsional: induksi AC (satu/tiga fasa, starting DOL/star-delta/soft-start sekilas), motor sinkron, DC (brushed) dan brushless (BLDC/PMSM); motor stepper (unipolar/bipolar, microstepping) dan servo (motor + encoder + drive); sizing torsi–kecepatan untuk aplikasi (load inertia, acceleration torque, duty cycle); pemilihan dalam keluarga motor listrik (stepper versus servo versus induksi); inverter/VSD pengantar. Teori mesin listrik penuh milik cabang Mesin Listrik, Motor, dan Transformator di bidang 04 KELISTRIKAN. Perbandingan lintas teknologi aktuator (motor listrik versus pneumatik versus hidrolik) ada di Buku 47 (Kontrol Mekatronika dan Robotika). TIDAK membahas perancangan motor dan belitan detail (milik cabang Mesin Listrik, Motor, dan Transformator di bidang 04 KELISTRIKAN), tidak membahas desain driver/inverter tingkat rangkaian (milik cabang Elektronika, Semikonduktor, dan Mikroelektronika di bidang 04 KELISTRIKAN), dan tidak membahas kendali motion berkecepatan tinggi mendalam (milik rumpun Teori Sistem Kendali)</p>
+<p><strong>Batas Cakupan:</strong> Buku ini memandu perancang mesin dan teknisi otomasi memahami pemilihan, perhitungan inersia, penggerak daya, pengkabelan, efisiensi, hingga commissioning motor AC induksi, DC sikat, BLDC, stepper, dan servo. Fokus pembahasan adalah aplikasi penggerak mesin industri berbasis standar IEC 60034-1 serta literatur penggerak baku; topik motor linear tubular, solenoid, dan rem magnetik dibahas pada Buku 46.</p>
+
+<p><strong>Rujukan Utama:</strong> IEC 60034-1:2022 (Ed. 14.0, <em>Rotating electrical machines — Part 1: Rating and performance</em>); Hughes &amp; Drury (2019), <em>Electric Motors and Drives</em> (5th ed., Newnes); Kenjo &amp; Sugawara (1994), <em>Stepping Motors and Their Microprocessor Controls</em> (2nd ed., Oxford University Press); Bolton (2019), <em>Mechatronics</em> (7th ed., Pearson).</p>
 
 <details>
-<summary><h2>Bab 1: Peta dan kedudukan bahasan: motor Listrik untuk Mesin: AC, BLDC, Servo, dan Stepper</h2></summary>
+<summary><h2>Bab 1: Peta motor listrik dalam sistem mekatronika</h2></summary>
 
-<p><em>Konteks bab:</em> Bab ini berada dalam buku "Motor Listrik untuk Mesin: AC, BLDC, Servo, dan Stepper" (Bidang Teknik Mesin, cabang Kontrol Mekatronika dan Robotika, kelompok Sensor dan Aktuator). Isi bab bergerak melalui mekanisme peta dan kedudukan bahasan buku ini langkah demi langkah; Bukti, data, dan contoh pendukung peta dan kedudukan bahasan buku ini; Penerapan peta dan kedudukan bahasan buku ini pada kasus nyata; Batas keabsahan dan kegagalan model peta dan kedudukan bahasan buku ini. Uraian lengkapnya mengikuti Batas Cakupan buku yang tertulis pada awal berkas, dengan peta dan kedudukan bahasan: motor Listrik untuk Mesin: AC, BLDC, Servo, dan Stepper sebagai benang merah bahasannya.</p>
+<p><strong>Catatan:</strong> Bab ini membahas Peta motor listrik dalam sistem mekatronika secara runtut melalui: Konversi energi elektromagnetik dan hukum Lorentz, Klasifikasi motor AC, DC sikat, BLDC, servo, dan stepper, Torsi, kecepatan sudut, daya mekanik, dan efisiensi, Kurva torsi-kecepatan dan batas kerja empat kuadran, Duty cycle S1–S9 menurut IEC 60034-1. Seluruh rumus dan contoh mengacu pada standar IEC/ISO dan literatur penggerak mesin baku.</p>
 
   <details>
-  <summary><h3>A. Mekanisme peta dan kedudukan bahasan buku ini langkah demi langkah</h3></summary>
+  <summary><h3>A. Konversi energi elektromagnetik dan hukum Lorentz</h3></summary>
 
+  <p><strong>Catatan:</strong> Lingkup subbab ini meninjau konversi energi elektromagnetik dan hukum lorentz dalam konteks peta motor listrik dalam sistem mekatronika.</p>
   <p><strong>Brief:</strong></p>
 
   <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan peta dan kedudukan bahasan buku ini secara tepat dalam rangkaian peta dan kedudukan bahasan: motor Listrik untuk Mesin: AC, BLDC, Servo, dan Stepper. Tujuan ini terukur dari langkah tertulis yang lengkap pada soal setara mengenai peta — bukan dari jawaban akhir yang ditebak tanpa alasan.</p>
+  <p>Pembaca mampu menjelaskan prinsip konversi daya listrik ke torsi mekanik melalui interaksi arus dan medan magnet.</p>
 
   <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok mekanisme peta dalam peta dan kedudukan bahasan: motor Listrik untuk Mesin: AC, BLDC, Servo, dan Stepper</li>
-    <li>Pokok kedudukan bahasan buku ini langkah demi langkah pada subbab ini</li>
-    <li>Kerangka: sinyal standar 4-20 mA kebal gangguan dan putus terdeteksi; dimensi hitung terkait: aktuator mengubah sinyal kendali menjadi gerak mekanik</li>
-    <li>Fokus bahasan: pengertian dan kedudukan pokok ini dalam babnya</li>
-  </ul>
+  <ul><li>Pokok bahasan utama mengenai konversi energi elektromagnetik dan hukum lorentz.</li><li>Verifikasi teknis: hitung gaya tangensial $F = B I l \sin\theta$.</li><li>Pencegahan kekeliruan: mengabaikan sudut $\theta$ antara arah arus dan medan magnet sehingga torsi dihitung terlalu besar.</li></ul>
 
   <h4>Definisi &amp; notasi</h4>
-  <p>Pengertian pokok yang dikunci di subbab ini ialah peta dan kedudukan bahasan buku ini, dibaca persis dalam pakem kelompok Sensor dan Aktuator: servo berumpan-balik tertutup; stepper umumnya terbuka. Unsur istilah yang menyusunnya (peta; kedudukan bahasan buku ini) diurai lebih dulu, sebab kekeliruan pada peta dan kedudukan bahasan: motor Listrik untuk Mesin: AC, BLDC, Servo, dan Stepper umumnya berawal dari istilah yang tertukar. Setiap lambang diperkenalkan bersama nama besaran dan satuannya, lalu dipertahankan maknanya sampai bab berakhir.</p>
+  <p>Gaya Lorentz $F$ (N) pada konduktor berarus $I$ (A) sepanjang $l$ (m) di dalam kerapatan fluks $B$ (T).</p>
 
   <h4>Rumus &amp; prosedur</h4>
-  <p>Rumus tumpuan subbab ini adalah pakem kelompok berikut: karakteristik statis: linearitas, histeresis, resolusi, sensitivitas. Hubungan itu dipakai hanya setelah syarat pada data terpenuhi, bukan dihafal lepas dari konteks peta dan kedudukan bahasan buku ini.</p>
-  <ul>
-    <li>Catat besaran yang diketahui dan yang ditanyakan pada peta dan kedudukan bahasan buku ini, lengkap dengan satuan dan tandanya.</li>
-    <li>Tentukan kaidah dari pakem di atas yang syaratnya cocok dengan data; bila syaratnya tidak terpenuhi, kembali ke definisi pada label sebelumnya.</li>
-    <li>Ganti nilai ke dalam rumus selangkah demi selangkah — satu baris untuk satu operasi — supaya titik kekeliruan mudah dilacak.</li>
-    <li>Periksa hasil dengan taksiran kasar dan dengan memasukkannya kembali ke hubungan awal; hasil baru diterima bila kedua pemeriksaan itu lolos.</li>
-  </ul>
+  <p>1. Hitung gaya tangensial $F = B I l \sin\theta$; 2. Kalikan dengan lengan rotor $r$ untuk torsi $T = F r$; 3. Evaluasi daya mekanik $P_m = T \omega$.</p>
 
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh yang dikerjakan sampai tuntas memakai sebuah soal terstruktur tentang peta dan kedudukan bahasan: motor Listrik untuk Mesin: AC, BLDC, Servo, dan Stepper yang memuat peta: diketahui dan ditanyakan ditulis lebih dulu, pakem strain gauge: faktor gauge ±2 untuk foil logam diterapkan pada peta dan kedudukan bahasan buku ini baris demi baris disertai alasan tiap langkah, dan hasil akhirnya ditafsirkan kembali ke bunyi soal — tidak berhenti pada angka.</p>
-  <ul>
-    <li>Soal tiruan: kerjakan kembali contoh dengan data pada peta diganti; selesaikan sebelum membuka pembahasan.</li>
-    <li>Soal ubahan: tukar besaran yang ditanyakan pada peta dan kedudukan bahasan buku ini, lalu tunjukkan langkah mana yang berubah karenanya.</li>
-    <li>Soal penalaran: periksa pengerjaan teman yang disediakan di subbab ini, temukan baris pertamanya yang keliru, dan perbaiki dengan alasan tertulis.</li>
-  </ul>
+  <p>Konduktor sepanjang $l=0{,}25$ m dialiri $I=12$ A tegak lurus medan $B=0{,}8$ T pada jari-jari rotor $r=0{,}06$ m. Hitung gaya dan torsi satu konduktor. <em>Kunci singkat:</em> $F=2{,}4$ N; $T=0{,}144$ N·m.</p>
 
   <h4>Batas Cakupan</h4>
-  <p>Ruang lingkup subbab ini ialah pokok judulnya di dalam peta dan kedudukan bahasan: motor Listrik untuk Mesin: AC, BLDC, Servo, dan Stepper. Ruang subbab berikutnya ("Bukti, data, dan contoh pendukung peta dan kedudukan bahasan buku ini") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
+  <p>Tidak mencakup pemodelan elemen hingga (FEA) distribusi fluks stator-rotor.</p>
 
   <h4>Keterkaitan</h4>
-  <p>Sebagai subbab pembuka, peta dan kedudukan bahasan buku ini meletakkan bekal bagi seluruh rangkaian peta dan kedudukan bahasan: motor Listrik untuk Mesin: AC, BLDC, Servo, dan Stepper. Ke depan, hasilnya diteruskan ke "Bukti, data, dan contoh pendukung peta dan kedudukan bahasan buku ini", yang memakai pokok ini sebagai langkah awal pengerjaannya. Pada peta cabang Kontrol Mekatronika dan Robotika, pokok ini bertumpu pada pakem encoder inkremental menghitung pulsa; absolut membaca kode posisi dan menjadi prasyarat membaca pakem lain dalam bab yang sama.</p>
+  <p>Subbab pembuka ini menyiapkan pijakan teknis langsung menuju <em>Klasifikasi motor AC, DC sikat, BLDC, servo, dan stepper</em>. <em>Sumber:</em> Hughes, A., &amp; Drury, B. (2019). <em>Electric Motors and Drives</em> (5th ed.). Newnes.</p>
 
   <h4>Kesalahan umum</h4>
-  <p>Kekeliruan yang paling sering muncul pada peta dan kedudukan bahasan buku ini ialah melompat ke hitungan sebelum memeriksa syarat kaidah yang dipakai (karakteristik statis: linearitas, histeresis, resolusi, sensitivitas); hasilnya tampak rapi padahal tidak berlaku. Subbab ini menandai titik periksa syarat itu secara eksplisit dan menampilkan satu pengerjaan keliru yang lalu diperbaiki baris demi baris.</p>
+  <p>Mengabaikan sudut $\theta$ antara arah arus dan medan magnet sehingga torsi dihitung terlalu besar.</p>
 
   </details>
 
   <details>
-  <summary><h3>B. Bukti, data, dan contoh pendukung peta dan kedudukan bahasan buku ini</h3></summary>
+  <summary><h3>B. Klasifikasi motor AC, DC sikat, BLDC, servo, dan stepper</h3></summary>
 
+  <p><strong>Catatan:</strong> Lingkup subbab ini meninjau klasifikasi motor ac, dc sikat, bldc, servo, dan stepper dalam konteks peta motor listrik dalam sistem mekatronika.</p>
   <p><strong>Brief:</strong></p>
 
   <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan peta dan kedudukan bahasan buku ini secara tepat dalam rangkaian peta dan kedudukan bahasan: motor Listrik untuk Mesin: AC, BLDC, Servo, dan Stepper. Keberhasilan subbab ini tampak ketika pembaca mengerjakan ulang pokok peta tanpa membuka contoh dan mampu menyebutkan syarat yang membuat pengerjaannya sah.</p>
+  <p>Pembaca mampu memetakan lima keluarga motor penggerak mesin berdasarkan konstruksi, komutasi, dan pola beban.</p>
 
   <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok bukti dalam peta dan kedudukan bahasan: motor Listrik untuk Mesin: AC, BLDC, Servo, dan Stepper</li>
-    <li>Pokok data pada subbab ini</li>
-    <li>Pokok dan contoh pendukung peta pada subbab ini</li>
-    <li>Kerangka: encoder inkremental menghitung pulsa; absolut membaca kode posisi; dimensi hitung terkait: strain gauge: faktor gauge ±2 untuk foil logam</li>
-    <li>Fokus bahasan: pengertian dan kedudukan pokok ini dalam babnya</li>
-  </ul>
+  <ul><li>Pokok bahasan utama mengenai klasifikasi motor ac, dc sikat, bldc, servo, dan stepper.</li><li>Verifikasi teknis: petakan kebutuhan torsi-kecepatan kontinu dan puncak.</li><li>Pencegahan kekeliruan: memilih motor DC sikat untuk lingkungan eksplosif atau ruang bersih tanpa memperhitungkan percikan komutator.</li></ul>
 
   <h4>Definisi &amp; notasi</h4>
-  <p>Subbab ini membuka dengan menegaskan arti peta dan kedudukan bahasan buku ini sebagaimana dirumuskan pakem kelompok Sensor dan Aktuator: servo berumpan-balik tertutup; stepper umumnya terbuka. Unsur istilah yang menyusunnya (peta; kedudukan bahasan buku ini) diurai lebih dulu, sebab kekeliruan pada peta dan kedudukan bahasan: motor Listrik untuk Mesin: AC, BLDC, Servo, dan Stepper umumnya berawal dari istilah yang tertukar. Setiap lambang diperkenalkan bersama nama besaran dan satuannya, lalu dipertahankan maknanya sampai bab berakhir.</p>
+  <p>Komutasi mekanik (sikat-komutator) versus komutasi elektronik (inverter tiga fasa) serta operasi loop terbuka dan tertutup.</p>
 
   <h4>Rumus &amp; prosedur</h4>
-  <p>Kaidah hitung yang mengatur peta dan kedudukan bahasan buku ini diringkas oleh pakem kelompok berikut: RTD Pt100 linear; termokopel berjangkauan suhu lebih lebar. Subbab ini menurunkan kaidah itu dari definisi, lalu memakainya dalam prosedur baku berikut.</p>
-  <ul>
-    <li>Berangkat dari definisi peta dan kedudukan bahasan buku ini pada label sebelumnya, tuliskan hubungan yang menghubungkan besaran diketahui dengan yang ditanyakan.</li>
-    <li>Susun data ke bentuk yang diminta kaidah (samakan satuan, rapikan tanda, kelompokkan suku sejenis bila ada).</li>
-    <li>Jalankan prosedur baris demi baris; di setiap pergantian baris, sebutkan kaidah yang dipakai agar pengerjaan dapat diaudit.</li>
-    <li>Nilai hasil dengan dua cara: taksiran kewajaran dan pengerjaan balik dari jawaban menuju data awal.</li>
-  </ul>
+  <p>1. Petakan kebutuhan torsi-kecepatan kontinu dan puncak; 2. Cocokkan toleransi perawatan sikat dan debu karbon; 3. Tentukan perlu tidaknya sensor posisi rotor.</p>
 
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh terpandu pada subbab ini menuntaskan satu kasus peta dari awal sampai akhir: rumusan soal, penerapan pakem aktuator mengubah sinyal kendali menjadi gerak mekanik pada peta dan kedudukan bahasan buku ini, sampai penafsiran hasil — setiap baris hitungan diberi keterangan kaidah yang sedang dipakai.</p>
-  <ul>
-    <li>Kerjakan soal dengan pola contoh tetapi data peta yang baru; kunci hanya memuat hasil akhir, jadi langkah harus ditulis lengkap.</li>
-    <li>Buat satu soal setara tentang peta dan kedudukan bahasan buku ini dari konteks bab ini, tukarkan dengan pembaca lain, dan nilai pengerjaannya memakai daftar periksa subbab ini.</li>
-    <li>Tutup subbab dengan satu soal campuran yang memadukan subbab ini dengan subbab sebelumnya dalam bab yang sama.</li>
-  </ul>
+  <p>Mesin pengemas ruang bersih membutuhkan 4.000 rpm tanpa debu karbon dan posisi berhenti $\pm 0{,}1^\circ$. Pilih arsitektur motor yang sesuai. <em>Kunci singkat:</em> Motor servo/BLDC (komutasi elektronik, bebas sikat, loop tertutup).</p>
 
   <h4>Batas Cakupan</h4>
-  <p>Subbab ini hanya membahas pokok pada judulnya dalam peta dan kedudukan bahasan: motor Listrik untuk Mesin: AC, BLDC, Servo, dan Stepper. Ruang subbab sebelumnya ("Mekanisme peta dan kedudukan bahasan buku ini langkah demi langkah") dan subbab berikutnya ("Penerapan peta dan kedudukan bahasan buku ini pada kasus nyata") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
+  <p>Tidak membahas motor linear tubular atau motor reluktansi tersakelar (SRM).</p>
 
   <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Mekanisme peta dan kedudukan bahasan buku ini langkah demi langkah" sebagai bekal masuk; tanpa bekal itu, peta dan kedudukan bahasan buku ini kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Penerapan peta dan kedudukan bahasan buku ini pada kasus nyata", yang memakai pokok ini sebagai langkah awal pengerjaannya. Kedudukan subbab ini pada cabang Kontrol Mekatronika dan Robotika ditopang oleh pakem karakteristik statis: linearitas, histeresis, resolusi, sensitivitas; dari simpul itulah jalur belajar diteruskan ke pokok lain yang memakai hasil peta dan kedudukan bahasan buku ini sebagai bahan mentahnya.</p>
-
-  </details>
-
-  <details>
-  <summary><h3>C. Penerapan peta dan kedudukan bahasan buku ini pada kasus nyata</h3></summary>
-
-  <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan peta dan kedudukan bahasan buku ini secara tepat dalam rangkaian peta dan kedudukan bahasan: motor Listrik untuk Mesin: AC, BLDC, Servo, dan Stepper. Pada akhir subbab, pembaca sanggup membedakan peta dari kedudukan bahasan buku ini dan memilih pendekatan yang tepat untuk masing-masing di dalam peta dan kedudukan bahasan: motor Listrik untuk Mesin: AC, BLDC, Servo, dan Stepper.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok penerapan peta dalam peta dan kedudukan bahasan: motor Listrik untuk Mesin: AC, BLDC, Servo, dan Stepper</li>
-    <li>Pokok kedudukan bahasan buku ini pada kasus nyata pada subbab ini</li>
-    <li>Kerangka: servo berumpan-balik tertutup; stepper umumnya terbuka; dimensi hitung terkait: strain gauge: faktor gauge ±2 untuk foil logam</li>
-    <li>Fokus bahasan: bagian pembentuknya beserta hubungan antarunsur</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Subbab ini membuka dengan menegaskan arti peta dan kedudukan bahasan buku ini sebagaimana dirumuskan pakem kelompok Sensor dan Aktuator: servo berumpan-balik tertutup; stepper umumnya terbuka. Pembaca dikenalkan pada kosakata pokoknya — peta; kedudukan bahasan buku ini — beserta notasi penulisannya sebelum masuk ke pengerjaan. Bila satu lambang muncul dalam dua konteks di peta dan kedudukan bahasan: motor Listrik untuk Mesin: AC, BLDC, Servo, dan Stepper, perbedaannya ditandai secara eksplisit agar tidak terbawa keliru ke subbab berikutnya.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Kaidah hitung yang mengatur peta dan kedudukan bahasan buku ini diringkas oleh pakem kelompok berikut: sinyal standar 4-20 mA kebal gangguan dan putus terdeteksi. Subbab ini menurunkan kaidah itu dari definisi, lalu memakainya dalam prosedur baku berikut.</p>
-  <ul>
-    <li>Berangkat dari definisi peta dan kedudukan bahasan buku ini pada label sebelumnya, tuliskan hubungan yang menghubungkan besaran diketahui dengan yang ditanyakan.</li>
-    <li>Susun data ke bentuk yang diminta kaidah (samakan satuan, rapikan tanda, kelompokkan suku sejenis bila ada).</li>
-    <li>Jalankan prosedur baris demi baris; di setiap pergantian baris, sebutkan kaidah yang dipakai agar pengerjaan dapat diaudit.</li>
-    <li>Nilai hasil dengan dua cara: taksiran kewajaran dan pengerjaan balik dari jawaban menuju data awal.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Contoh terpandu pada subbab ini menuntaskan satu kasus peta dari awal sampai akhir: rumusan soal, penerapan pakem RTD Pt100 linear; termokopel berjangkauan suhu lebih lebar pada peta dan kedudukan bahasan buku ini, sampai penafsiran hasil — setiap baris hitungan diberi keterangan kaidah yang sedang dipakai.</p>
-  <ul>
-    <li>Kerjakan soal dengan pola contoh tetapi data peta yang baru; kunci hanya memuat hasil akhir, jadi langkah harus ditulis lengkap.</li>
-    <li>Buat satu soal setara tentang peta dan kedudukan bahasan buku ini dari konteks bab ini, tukarkan dengan pembaca lain, dan nilai pengerjaannya memakai daftar periksa subbab ini.</li>
-    <li>Tutup subbab dengan satu soal campuran yang memadukan subbab ini dengan subbab sebelumnya dalam bab yang sama.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Ruang lingkup subbab ini ialah pokok judulnya di dalam peta dan kedudukan bahasan: motor Listrik untuk Mesin: AC, BLDC, Servo, dan Stepper. Ruang subbab sebelumnya ("Bukti, data, dan contoh pendukung peta dan kedudukan bahasan buku ini") dan subbab berikutnya ("Batas keabsahan dan kegagalan model peta dan kedudukan bahasan buku ini") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Bukti, data, dan contoh pendukung peta dan kedudukan bahasan buku ini" sebagai bekal masuk; tanpa bekal itu, peta dan kedudukan bahasan buku ini kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Batas keabsahan dan kegagalan model peta dan kedudukan bahasan buku ini", yang memakai pokok ini sebagai langkah awal pengerjaannya. Kedudukan subbab ini pada cabang Kontrol Mekatronika dan Robotika ditopang oleh pakem aktuator mengubah sinyal kendali menjadi gerak mekanik; dari simpul itulah jalur belajar diteruskan ke pokok lain yang memakai hasil peta dan kedudukan bahasan buku ini sebagai bahan mentahnya.</p>
+  <p>Melanjutkan pembahasan <em>Konversi energi elektromagnetik dan hukum Lorentz</em>, subbab ini menjadi fondasi langsung untuk <em>Torsi, kecepatan sudut, daya mekanik, dan efisiensi</em>. <em>Sumber:</em> Bolton, W. (2019). <em>Mechatronics</em> (7th ed.). Pearson.</p>
 
   <h4>Kesalahan umum</h4>
-  <p>Notasi pada peta dan kedudukan bahasan buku ini rawan disalahbaca ketika lambang yang sama dipakai untuk dua makna berbeda saat konteksnya bergeser di dalam peta dan kedudukan bahasan: motor Listrik untuk Mesin: AC, BLDC, Servo, dan Stepper. Subbab ini menegaskan kembali arti tiap lambang saat pertama muncul, menekankan pakem sinyal standar 4-20 mA kebal gangguan dan putus terdeteksi, dan menutup dengan daftar kekeliruan tulis yang wajib dihindari pembaca.</p>
+  <p>Memilih motor DC sikat untuk lingkungan eksplosif atau ruang bersih tanpa memperhitungkan percikan komutator.</p>
 
   </details>
 
   <details>
-  <summary><h3>D. Batas keabsahan dan kegagalan model peta dan kedudukan bahasan buku ini</h3></summary>
+  <summary><h3>C. Torsi, kecepatan sudut, daya mekanik, dan efisiensi</h3></summary>
 
+  <p><strong>Catatan:</strong> Lingkup subbab ini meninjau torsi, kecepatan sudut, daya mekanik, dan efisiensi dalam konteks peta motor listrik dalam sistem mekatronika.</p>
   <p><strong>Brief:</strong></p>
 
   <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan peta dan kedudukan bahasan buku ini secara tepat dalam rangkaian peta dan kedudukan bahasan: motor Listrik untuk Mesin: AC, BLDC, Servo, dan Stepper. Tujuan ini terukur dari langkah tertulis yang lengkap pada soal setara mengenai peta — bukan dari jawaban akhir yang ditebak tanpa alasan.</p>
+  <p>Pembaca mampu mengonversi besaran daya mekanik, torsi, serta putaran dalam satuan SI secara akurat.</p>
 
   <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok batas keabsahan dalam peta dan kedudukan bahasan: motor Listrik untuk Mesin: AC, BLDC, Servo, dan Stepper</li>
-    <li>Pokok kegagalan model peta pada subbab ini</li>
-    <li>Pokok kedudukan bahasan buku ini pada subbab ini</li>
-    <li>Kerangka: sinyal standar 4-20 mA kebal gangguan dan putus terdeteksi; kerangka kerja terkait: encoder inkremental menghitung pulsa; absolut membaca kode posisi</li>
-    <li>Fokus bahasan: besaran penentu hasil pada pokok ini</li>
-  </ul>
+  <ul><li>Pokok bahasan utama mengenai torsi, kecepatan sudut, daya mekanik, dan efisiensi.</li><li>Verifikasi teknis: ubah rpm ke rad/s memakai $\omega = 2\pi n/60$.</li><li>Pencegahan kekeliruan: mencampur satuan kW dengan N·m tanpa mengalikan faktor $1.000$ sehingga torsi meleset tiga orde.</li></ul>
 
   <h4>Definisi &amp; notasi</h4>
-  <p>Subbab ini membuka dengan menegaskan arti peta dan kedudukan bahasan buku ini sebagaimana dirumuskan pakem kelompok Sensor dan Aktuator: servo berumpan-balik tertutup; stepper umumnya terbuka. Unsur istilah yang menyusunnya (peta; kedudukan bahasan buku ini) diurai lebih dulu, sebab kekeliruan pada peta dan kedudukan bahasan: motor Listrik untuk Mesin: AC, BLDC, Servo, dan Stepper umumnya berawal dari istilah yang tertukar. Setiap lambang diperkenalkan bersama nama besaran dan satuannya, lalu dipertahankan maknanya sampai bab berakhir.</p>
+  <p>Daya mekanik $P_m$ (W), torsi $T$ (N·m), kecepatan sudut $\omega = 2\pi n/60$ (rad/s), efisiensi $\eta = P_m/P_e$.</p>
 
   <h4>Rumus &amp; prosedur</h4>
-  <p>Kaidah hitung yang mengatur peta dan kedudukan bahasan buku ini diringkas oleh pakem kelompok berikut: strain gauge: faktor gauge ±2 untuk foil logam. Subbab ini menurunkan kaidah itu dari definisi, lalu memakainya dalam prosedur baku berikut.</p>
-  <ul>
-    <li>Berangkat dari definisi peta dan kedudukan bahasan buku ini pada label sebelumnya, tuliskan hubungan yang menghubungkan besaran diketahui dengan yang ditanyakan.</li>
-    <li>Susun data ke bentuk yang diminta kaidah (samakan satuan, rapikan tanda, kelompokkan suku sejenis bila ada).</li>
-    <li>Jalankan prosedur baris demi baris; di setiap pergantian baris, sebutkan kaidah yang dipakai agar pengerjaan dapat diaudit.</li>
-    <li>Nilai hasil dengan dua cara: taksiran kewajaran dan pengerjaan balik dari jawaban menuju data awal.</li>
-  </ul>
+  <p>1. Ubah rpm ke rad/s memakai $\omega = 2\pi n/60$; 2. Hitung torsi $T = P_m/\omega$ atau $T \approx 9{,}55\,P_m/n$; 3. Tentukan daya listrik masukan $P_e = P_m/\eta$.</p>
 
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh terpandu pada subbab ini menuntaskan satu kasus peta dari awal sampai akhir: rumusan soal, penerapan pakem encoder inkremental menghitung pulsa; absolut membaca kode posisi pada peta dan kedudukan bahasan buku ini, sampai penafsiran hasil — setiap baris hitungan diberi keterangan kaidah yang sedang dipakai.</p>
-  <ul>
-    <li>Kerjakan soal dengan pola contoh tetapi data peta yang baru; kunci hanya memuat hasil akhir, jadi langkah harus ditulis lengkap.</li>
-    <li>Buat satu soal setara tentang peta dan kedudukan bahasan buku ini dari konteks bab ini, tukarkan dengan pembaca lain, dan nilai pengerjaannya memakai daftar periksa subbab ini.</li>
-    <li>Tutup subbab dengan satu soal campuran yang memadukan subbab ini dengan subbab sebelumnya dalam bab yang sama.</li>
-  </ul>
+  <p>Poros berputar $n=1.500$ rpm menghasilkan daya $P_m=3{,}0$ kW dengan efisiensi $\eta=0{,}88$. Hitung torsi dan daya listrik masukan. <em>Kunci singkat:</em> $T=19{,}1$ N·m; $P_e=3{,}41$ kW.</p>
 
   <h4>Batas Cakupan</h4>
-  <p>Di sini peta dan kedudukan bahasan: motor Listrik untuk Mesin: AC, BLDC, Servo, dan Stepper dibatasi pada pokok judul subbab ini saja. Ruang subbab sebelumnya ("Penerapan peta dan kedudukan bahasan buku ini pada kasus nyata") dan subbab berikutnya ("Salah tafsir yang lazim mengenai peta dan kedudukan bahasan buku ini") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
+  <p>Tidak memasukkan rugi transmisi sabuk atau gearbox eksternal.</p>
 
   <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Penerapan peta dan kedudukan bahasan buku ini pada kasus nyata" sebagai bekal masuk; tanpa bekal itu, peta dan kedudukan bahasan buku ini kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Salah tafsir yang lazim mengenai peta dan kedudukan bahasan buku ini", yang memakai pokok ini sebagai langkah awal pengerjaannya. Kedudukan subbab ini pada cabang Kontrol Mekatronika dan Robotika ditopang oleh pakem RTD Pt100 linear; termokopel berjangkauan suhu lebih lebar; dari simpul itulah jalur belajar diteruskan ke pokok lain yang memakai hasil peta dan kedudukan bahasan buku ini sebagai bahan mentahnya.</p>
-
-  </details>
-
-  <details>
-  <summary><h3>E. Salah tafsir yang lazim mengenai peta dan kedudukan bahasan buku ini</h3></summary>
-
-  <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan peta dan kedudukan bahasan buku ini secara tepat dalam rangkaian peta dan kedudukan bahasan: motor Listrik untuk Mesin: AC, BLDC, Servo, dan Stepper. Tujuan ini terukur dari langkah tertulis yang lengkap pada soal setara mengenai peta — bukan dari jawaban akhir yang ditebak tanpa alasan.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok salah tafsir yang lazim mengenai peta dalam peta dan kedudukan bahasan: motor Listrik untuk Mesin: AC, BLDC, Servo, dan Stepper</li>
-    <li>Pokok kedudukan bahasan buku ini pada subbab ini</li>
-    <li>Kerangka: strain gauge: faktor gauge ±2 untuk foil logam; dimensi hitung terkait: RTD Pt100 linear; termokopel berjangkauan suhu lebih lebar</li>
-    <li>Fokus bahasan: batas penggunaannya di luar konteks bab ini</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Subbab ini membuka dengan menegaskan arti peta dan kedudukan bahasan buku ini sebagaimana dirumuskan pakem kelompok Sensor dan Aktuator: servo berumpan-balik tertutup; stepper umumnya terbuka. Unsur istilah yang menyusunnya (peta; kedudukan bahasan buku ini) diurai lebih dulu, sebab kekeliruan pada peta dan kedudukan bahasan: motor Listrik untuk Mesin: AC, BLDC, Servo, dan Stepper umumnya berawal dari istilah yang tertukar. Setiap lambang diperkenalkan bersama nama besaran dan satuannya, lalu dipertahankan maknanya sampai bab berakhir.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Kaidah hitung yang mengatur peta dan kedudukan bahasan buku ini diringkas oleh pakem kelompok berikut: RTD Pt100 linear; termokopel berjangkauan suhu lebih lebar. Subbab ini menurunkan kaidah itu dari definisi, lalu memakainya dalam prosedur baku berikut.</p>
-  <ul>
-    <li>Berangkat dari definisi peta dan kedudukan bahasan buku ini pada label sebelumnya, tuliskan hubungan yang menghubungkan besaran diketahui dengan yang ditanyakan.</li>
-    <li>Susun data ke bentuk yang diminta kaidah (samakan satuan, rapikan tanda, kelompokkan suku sejenis bila ada).</li>
-    <li>Jalankan prosedur baris demi baris; di setiap pergantian baris, sebutkan kaidah yang dipakai agar pengerjaan dapat diaudit.</li>
-    <li>Nilai hasil dengan dua cara: taksiran kewajaran dan pengerjaan balik dari jawaban menuju data awal.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Contoh terpandu pada subbab ini menuntaskan satu kasus peta dari awal sampai akhir: rumusan soal, penerapan pakem karakteristik statis: linearitas, histeresis, resolusi, sensitivitas pada peta dan kedudukan bahasan buku ini, sampai penafsiran hasil — setiap baris hitungan diberi keterangan kaidah yang sedang dipakai.</p>
-  <ul>
-    <li>Kerjakan soal dengan pola contoh tetapi data peta yang baru; kunci hanya memuat hasil akhir, jadi langkah harus ditulis lengkap.</li>
-    <li>Buat satu soal setara tentang peta dan kedudukan bahasan buku ini dari konteks bab ini, tukarkan dengan pembaca lain, dan nilai pengerjaannya memakai daftar periksa subbab ini.</li>
-    <li>Tutup subbab dengan satu soal campuran yang memadukan subbab ini dengan subbab sebelumnya dalam bab yang sama.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Subbab ini hanya membahas pokok pada judulnya dalam peta dan kedudukan bahasan: motor Listrik untuk Mesin: AC, BLDC, Servo, dan Stepper. Ruang subbab sebelumnya ("Batas keabsahan dan kegagalan model peta dan kedudukan bahasan buku ini") dan subbab berikutnya ("Perbandingan dengan pendekatan lain dalam peta dan kedudukan bahasan buku ini") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Batas keabsahan dan kegagalan model peta dan kedudukan bahasan buku ini" sebagai bekal masuk; tanpa bekal itu, peta dan kedudukan bahasan buku ini kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Perbandingan dengan pendekatan lain dalam peta dan kedudukan bahasan buku ini", yang memakai pokok ini sebagai langkah awal pengerjaannya. Kedudukan subbab ini pada cabang Kontrol Mekatronika dan Robotika ditopang oleh pakem aktuator mengubah sinyal kendali menjadi gerak mekanik; dari simpul itulah jalur belajar diteruskan ke pokok lain yang memakai hasil peta dan kedudukan bahasan buku ini sebagai bahan mentahnya.</p>
+  <p>Melanjutkan pembahasan <em>Klasifikasi motor AC, DC sikat, BLDC, servo, dan stepper</em>, subbab ini menjadi fondasi langsung untuk <em>Kurva torsi-kecepatan dan batas kerja empat kuadran</em>. <em>Sumber:</em> Hughes, A., &amp; Drury, B. (2019). <em>Electric Motors and Drives</em> (5th ed.). Newnes.</p>
 
   <h4>Kesalahan umum</h4>
-  <p>Notasi pada peta dan kedudukan bahasan buku ini rawan disalahbaca ketika lambang yang sama dipakai untuk dua makna berbeda saat konteksnya bergeser di dalam peta dan kedudukan bahasan: motor Listrik untuk Mesin: AC, BLDC, Servo, dan Stepper. Subbab ini menegaskan kembali arti tiap lambang saat pertama muncul, menekankan pakem RTD Pt100 linear; termokopel berjangkauan suhu lebih lebar, dan menutup dengan daftar kekeliruan tulis yang wajib dihindari pembaca.</p>
+  <p>Mencampur satuan kW dengan N·m tanpa mengalikan faktor $1.000$ sehingga torsi meleset tiga orde.</p>
 
   </details>
 
   <details>
-  <summary><h3>F. Perbandingan dengan pendekatan lain dalam peta dan kedudukan bahasan buku ini</h3></summary>
+  <summary><h3>D. Kurva torsi-kecepatan dan batas kerja empat kuadran</h3></summary>
 
+  <p><strong>Catatan:</strong> Lingkup subbab ini meninjau kurva torsi-kecepatan dan batas kerja empat kuadran dalam konteks peta motor listrik dalam sistem mekatronika.</p>
   <p><strong>Brief:</strong></p>
 
   <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan peta dan kedudukan bahasan buku ini secara tepat dalam rangkaian peta dan kedudukan bahasan: motor Listrik untuk Mesin: AC, BLDC, Servo, dan Stepper. Keberhasilan subbab ini tampak ketika pembaca mengerjakan ulang pokok peta tanpa membuka contoh dan mampu menyebutkan syarat yang membuat pengerjaannya sah.</p>
+  <p>Pembaca mampu membaca daerah operasi kontinu, puncak intermiten, dan regenerasi pada empat kuadran gerak.</p>
 
   <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok perbandingan dengan pendekatan lain dalam peta dalam peta dan kedudukan bahasan: motor Listrik untuk Mesin: AC, BLDC, Servo, dan Stepper</li>
-    <li>Pokok kedudukan bahasan buku ini pada subbab ini</li>
-    <li>Kerangka: karakteristik statis: linearitas, histeresis, resolusi, sensitivitas; dimensi hitung terkait: sinyal standar 4-20 mA kebal gangguan dan putus terdeteksi</li>
-    <li>Fokus bahasan: cara memeriksa kebenaran hasil pada pokok ini</li>
-  </ul>
+  <ul><li>Pokok bahasan utama mengenai kurva torsi-kecepatan dan batas kerja empat kuadran.</li><li>Verifikasi teknis: tentukan tanda $T$ dan $\omega$ pada tiap segmen gerak.</li><li>Pencegahan kekeliruan: menyamakan torsi puncak katalog dengan torsi kontinu sehingga motor mengalami overheat saat siklus berat.</li></ul>
 
   <h4>Definisi &amp; notasi</h4>
-  <p>Definisi kerja yang dipakai sejak subbab ini: peta dan kedudukan bahasan buku ini dipahami mengikuti pakem kelompok Sensor dan Aktuator — servo berumpan-balik tertutup; stepper umumnya terbuka. Istilah penyusunnya — peta; kedudukan bahasan buku ini — didefinisikan satu per satu sebelum dipakai, dan istilah yang mirip tetapi berlainan makna ditegaskan batasnya terhadap pokok tetangga di dalam peta dan kedudukan bahasan: motor Listrik untuk Mesin: AC, BLDC, Servo, dan Stepper. Notasi serta singkatan ditulis lengkap saat pertama kali muncul (nama besaran, simbol, dan satuannya bila ada), kemudian dipakai secara konsisten sampai akhir bab; lambang yang sama tidak dibiarkan bergeser arti antar subbab.</p>
+  <p>Kuadran I/III (penggerak/motoring) dan Kuadran II/IV (pengereman regeneratif); kurva $T_{\text{kont}}(n)$ serta $T_{\text{puncak}}(n)$.</p>
 
   <h4>Rumus &amp; prosedur</h4>
-  <p>Prosedur pada peta dan kedudukan bahasan buku ini bertumpu pada pakem kelompok ini: karakteristik statis: linearitas, histeresis, resolusi, sensitivitas. Setiap pemakaiannya ditulis sebagai urutan langkah yang dapat diperiksa ulang oleh pembaca lain.</p>
-  <ul>
-    <li>Tulis ulang soal peta dan kedudukan bahasan buku ini dengan kalimat sendiri: apa datanya, apa yang dicari.</li>
-    <li>Periksa syarat berlakunya pakem pada data tersebut dan tuliskan alasan pemilihan kaidahnya di tepi pengerjaan.</li>
-    <li>Kerjakan substitusi tahap demi tahap tanpa melompat baris, jaga konsistensi satuan dan tanda pada setiap baris.</li>
-    <li>Tutup dengan uji balik: cocokkan hasil terhadap taksiran awal dan terhadap bunyi pertanyaan semula.</li>
-  </ul>
+  <p>1. Tentukan tanda $T$ dan $\omega$ pada tiap segmen gerak; 2. Pastikan titik puncak berada di dalam selubung daya inverter; 3. Evaluasi energi regenerasi ke bus DC.</p>
 
   <h4>Contoh &amp; latihan</h4>
-  <p>Satu contoh penuh membuka subbab ini: dari situasi peta dan kedudukan bahasan: motor Listrik untuk Mesin: AC, BLDC, Servo, dan Stepper diambil kasus yang memuat peta, lalu peta dan kedudukan bahasan buku ini dikerjakan mengikuti pakem aktuator mengubah sinyal kendali menjadi gerak mekanik sampai diperoleh hasil yang ditafsirkan maknanya dalam situasi tersebut.</p>
-  <ul>
-    <li>Latihan meniru: selesaikan kasus sejajar dengan mengganti data peta dari contoh, tanpa mengubah urutan langkahnya.</li>
-    <li>Latihan mengubah: susun ulang kasusnya sehingga peta dan kedudukan bahasan buku ini harus dimulai dari besaran yang berbeda, dan jelaskan penyesuaian langkahnya.</li>
-    <li>Latihan menilai: bandingkan dua pengerjaan yang sama-sama sampai ke jawaban; tentukan mana yang alasannya sah dan tulis dasar penilaiannya.</li>
-  </ul>
+  <p>Hoist menurunkan beban 500 N pada kecepatan $0{,}8$ m/s (torsi menahan berlawanan arah putar). Tentukan kuadran kerja dan daya regeneratif ideal. <em>Kunci singkat:</em> Kuadran IV (regenerasi); $P=400$ W.</p>
 
   <h4>Batas Cakupan</h4>
-  <p>Subbab ini hanya membahas pokok pada judulnya dalam peta dan kedudukan bahasan: motor Listrik untuk Mesin: AC, BLDC, Servo, dan Stepper. Ruang subbab sebelumnya ("Salah tafsir yang lazim mengenai peta dan kedudukan bahasan buku ini") dan subbab berikutnya ("Sintesis sementara mengenai peta dan kedudukan bahasan buku ini") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
+  <p>Tidak mencakup perancangan rinci resistor pengereman dinamis (dynamic braking chopper).</p>
 
   <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Salah tafsir yang lazim mengenai peta dan kedudukan bahasan buku ini" sebagai bekal masuk; tanpa bekal itu, peta dan kedudukan bahasan buku ini kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Sintesis sementara mengenai peta dan kedudukan bahasan buku ini", yang memakai pokok ini sebagai langkah awal pengerjaannya. Dalam susunan cabang Kontrol Mekatronika dan Robotika, subbab ini menempati simpul yang menghubungkan peta dan kedudukan bahasan: motor Listrik untuk Mesin: AC, BLDC, Servo, dan Stepper dengan pakem encoder inkremental menghitung pulsa; absolut membaca kode posisi; menguasainya membuat pakem-pakem tetangga dalam bab ini terbaca sebagai satu kesatuan.</p>
+  <p>Melanjutkan pembahasan <em>Torsi, kecepatan sudut, daya mekanik, dan efisiensi</em>, subbab ini menjadi fondasi langsung untuk <em>Duty cycle S1–S9 menurut IEC 60034-1</em>. <em>Sumber:</em> IEC 60034-1:2022 (Ed. 14.0, <em>Rotating electrical machines — Part 1: Rating and performance</em>).</p>
+
+  <h4>Kesalahan umum</h4>
+  <p>Menyamakan torsi puncak katalog dengan torsi kontinu sehingga motor mengalami overheat saat siklus berat.</p>
 
   </details>
 
   <details>
-  <summary><h3>G. Sintesis sementara mengenai peta dan kedudukan bahasan buku ini</h3></summary>
+  <summary><h3>E. Duty cycle S1–S9 menurut IEC 60034-1</h3></summary>
 
+  <p><strong>Catatan:</strong> Lingkup subbab ini meninjau duty cycle s1–s9 menurut iec 60034-1 dalam konteks peta motor listrik dalam sistem mekatronika.</p>
   <p><strong>Brief:</strong></p>
 
   <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan peta dan kedudukan bahasan buku ini secara tepat dalam rangkaian peta dan kedudukan bahasan: motor Listrik untuk Mesin: AC, BLDC, Servo, dan Stepper. Tujuan ini terukur dari langkah tertulis yang lengkap pada soal setara mengenai peta — bukan dari jawaban akhir yang ditebak tanpa alasan.</p>
+  <p>Pembaca mampu menentukan kelas siklus kerja IEC 60034-1 yang tepat agar ukuran rangka motor tidak terlalu besar atau kecil.</p>
 
   <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok sintesis sementara mengenai peta dalam peta dan kedudukan bahasan: motor Listrik untuk Mesin: AC, BLDC, Servo, dan Stepper</li>
-    <li>Pokok kedudukan bahasan buku ini pada subbab ini</li>
-    <li>Kerangka: LVDT mengukur 0,25 mm sampai 250 mm tanpa gesekan inti; dimensi hitung terkait: encoder inkremental menghitung pulsa; absolut membaca kode posisi</li>
-    <li>Fokus bahasan: batas penggunaannya di luar konteks bab ini</li>
-  </ul>
+  <ul><li>Pokok bahasan utama mengenai duty cycle s1–s9 menurut iec 60034-1.</li><li>Verifikasi teknis: catat durasi kerja beban $t_N$ dan jeda istirahat $t_R$.</li><li>Pencegahan kekeliruan: memilih motor S1 besar untuk mesin berjeda panjang sehingga biaya dan ukuran panel membengkak sia-sia.</li></ul>
 
   <h4>Definisi &amp; notasi</h4>
-  <p>Definisi kerja yang dipakai sejak subbab ini: peta dan kedudukan bahasan buku ini dipahami mengikuti pakem kelompok Sensor dan Aktuator — servo berumpan-balik tertutup; stepper umumnya terbuka. Istilah penyusunnya — peta; kedudukan bahasan buku ini — didefinisikan satu per satu sebelum dipakai, dan istilah yang mirip tetapi berlainan makna ditegaskan batasnya terhadap pokok tetangga di dalam peta dan kedudukan bahasan: motor Listrik untuk Mesin: AC, BLDC, Servo, dan Stepper. Notasi serta singkatan ditulis lengkap saat pertama kali muncul (nama besaran, simbol, dan satuannya bila ada), kemudian dipakai secara konsisten sampai akhir bab; lambang yang sama tidak dibiarkan bergeser arti antar subbab.</p>
+  <p>Tipe duty S1 (kontinu), S2 (durasi pendek), S3 (intermiten periodik dengan faktor siklik $CDF = t_N/(t_N+t_R)$).</p>
 
   <h4>Rumus &amp; prosedur</h4>
-  <p>Prosedur pada peta dan kedudukan bahasan buku ini bertumpu pada pakem kelompok ini: encoder inkremental menghitung pulsa; absolut membaca kode posisi. Setiap pemakaiannya ditulis sebagai urutan langkah yang dapat diperiksa ulang oleh pembaca lain.</p>
-  <ul>
-    <li>Tulis ulang soal peta dan kedudukan bahasan buku ini dengan kalimat sendiri: apa datanya, apa yang dicari.</li>
-    <li>Periksa syarat berlakunya pakem pada data tersebut dan tuliskan alasan pemilihan kaidahnya di tepi pengerjaan.</li>
-    <li>Kerjakan substitusi tahap demi tahap tanpa melompat baris, jaga konsistensi satuan dan tanda pada setiap baris.</li>
-    <li>Tutup dengan uji balik: cocokkan hasil terhadap taksiran awal dan terhadap bunyi pertanyaan semula.</li>
-  </ul>
+  <p>1. Catat durasi kerja beban $t_N$ dan jeda istirahat $t_R$; 2. Hitung rasio $CDF$; 3. Bandingkan pemanasan ekuivalen terhadap rating pelat nama S1.</p>
 
   <h4>Contoh &amp; latihan</h4>
-  <p>Satu contoh penuh membuka subbab ini: dari situasi peta dan kedudukan bahasan: motor Listrik untuk Mesin: AC, BLDC, Servo, dan Stepper diambil kasus yang memuat peta, lalu peta dan kedudukan bahasan buku ini dikerjakan mengikuti pakem karakteristik statis: linearitas, histeresis, resolusi, sensitivitas sampai diperoleh hasil yang ditafsirkan maknanya dalam situasi tersebut.</p>
-  <ul>
-    <li>Latihan meniru: selesaikan kasus sejajar dengan mengganti data peta dari contoh, tanpa mengubah urutan langkahnya.</li>
-    <li>Latihan mengubah: susun ulang kasusnya sehingga peta dan kedudukan bahasan buku ini harus dimulai dari besaran yang berbeda, dan jelaskan penyesuaian langkahnya.</li>
-    <li>Latihan menilai: bandingkan dua pengerjaan yang sama-sama sampai ke jawaban; tentukan mana yang alasannya sah dan tulis dasar penilaiannya.</li>
-  </ul>
+  <p>Motor press bekerja $t_N=15$ s lalu istirahat $t_R=45$ s berulang dalam siklus 60 s. Hitung faktor siklik dan jenis duty IEC. <em>Kunci singkat:</em> $CDF=25\%$; duty S3 25%.</p>
 
   <h4>Batas Cakupan</h4>
-  <p>Subbab ini hanya membahas pokok pada judulnya dalam peta dan kedudukan bahasan: motor Listrik untuk Mesin: AC, BLDC, Servo, dan Stepper. Ruang subbab sebelumnya ("Perbandingan dengan pendekatan lain dalam peta dan kedudukan bahasan buku ini") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
+  <p>Tidak membahas prosedur pengujian kenaikan suhu di laboratorium pabrik motor.</p>
 
   <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Perbandingan dengan pendekatan lain dalam peta dan kedudukan bahasan buku ini" sebagai bekal masuk; tanpa bekal itu, peta dan kedudukan bahasan buku ini kehilangan titik berangkatnya. Sebagai subbab penutup bab, pokok ini merangkum bekal peta dan kedudukan bahasan: motor Listrik untuk Mesin: AC, BLDC, Servo, dan Stepper untuk dipakai pada bab berikutnya, "Pertanyaan terbuka seputar motor stepper (unipolar/bipolar, microstepping) dan servo". Dalam susunan cabang Kontrol Mekatronika dan Robotika, subbab ini menempati simpul yang menghubungkan peta dan kedudukan bahasan: motor Listrik untuk Mesin: AC, BLDC, Servo, dan Stepper dengan pakem strain gauge: faktor gauge ±2 untuk foil logam; menguasainya membuat pakem-pakem tetangga dalam bab ini terbaca sebagai satu kesatuan.</p>
+  <p>Melanjutkan pembahasan <em>Kurva torsi-kecepatan dan batas kerja empat kuadran</em>, subbab ini menjadi fondasi langsung untuk <em>Medan putar stator dan kecepatan sinkron</em>. <em>Sumber:</em> IEC 60034-1:2022 (Ed. 14.0, <em>Rotating electrical machines — Part 1: Rating and performance</em>).</p>
+
+  <h4>Kesalahan umum</h4>
+  <p>Memilih motor S1 besar untuk mesin berjeda panjang sehingga biaya dan ukuran panel membengkak sia-sia.</p>
 
   </details>
 
 </details>
 
 <details>
-<summary><h2>Bab 2: Pertanyaan terbuka seputar motor stepper (unipolar/bipolar, microstepping) dan servo</h2></summary>
+<summary><h2>Bab 2: Motor induksi AC tiga fasa untuk penggerak mesin</h2></summary>
 
-<p><em>Konteks bab:</em> Bab ini merupakan satu rangkaian bahasan dalam buku "Motor Listrik untuk Mesin: AC, BLDC, Servo, dan Stepper" (Bidang Teknik Mesin, cabang Kontrol Mekatronika dan Robotika, kelompok Sensor dan Aktuator). Isi bab bergerak melalui besaran penentu dan hubungan dasar motor stepper (unipolar/bipolar, microstepping) dan servo; Penerapan motor stepper (unipolar/bipolar, microstepping) dan servo pada kasus nyata; Pertanyaan terbuka terkait motor stepper (unipolar/bipolar, microstepping) dan servo; Teknik pengukuran yang terkait dengan motor stepper (unipolar/bipolar, microstepping) dan servo. Uraian lengkapnya mengikuti Batas Cakupan buku yang tertulis pada awal berkas, dengan pertanyaan terbuka seputar motor stepper (unipolar/bipolar, microstepping) dan servo sebagai benang merah bahasannya.</p>
+<p><strong>Catatan:</strong> Bab ini membahas Motor induksi AC tiga fasa untuk penggerak mesin secara runtut melalui: Medan putar stator dan kecepatan sinkron, Slip, frekuensi rotor, dan torsi induksi, Karakteristik start, arus puncak, dan torsi breakdown, Metode starting DOL, star-delta, dan soft starter, Kendali VFD skalar V/f versus kendali vektor. Seluruh rumus dan contoh mengacu pada standar IEC/ISO dan literatur penggerak mesin baku.</p>
 
   <details>
-  <summary><h3>A. Besaran penentu dan hubungan dasar motor stepper (unipolar/bipolar, microstepping) dan servo</h3></summary>
+  <summary><h3>A. Medan putar stator dan kecepatan sinkron</h3></summary>
 
+  <p><strong>Catatan:</strong> Lingkup subbab ini meninjau medan putar stator dan kecepatan sinkron dalam konteks motor induksi ac tiga fasa untuk penggerak mesin.</p>
   <p><strong>Brief:</strong></p>
 
   <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan motor stepper (unipolar/bipolar, microstepping) dan servo secara tepat dalam rangkaian pertanyaan terbuka seputar motor stepper (unipolar/bipolar, microstepping) dan servo. Tujuan ini terukur dari langkah tertulis yang lengkap pada soal setara mengenai motor stepper (unipolar/bipolar — bukan dari jawaban akhir yang ditebak tanpa alasan.</p>
+  <p>Pembaca mampu menghitung kecepatan sinkron medan putar stator dari frekuensi jala-jala dan jumlah kutub.</p>
 
   <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok besaran penentu dalam pertanyaan terbuka seputar motor stepper (unipolar/bipolar, microstepping) dan servo</li>
-    <li>Pokok hubungan dasar motor stepper (unipolar/bipolar pada subbab ini</li>
-    <li>Pokok microstepping) pada subbab ini</li>
-    <li>Kerangka: RTD Pt100 linear; termokopel berjangkauan suhu lebih lebar; kerangka kerja terkait: sinyal standar 4-20 mA kebal gangguan dan putus terdeteksi</li>
-    <li>Fokus bahasan: bagian pembentuknya beserta hubungan antarunsur</li>
-  </ul>
+  <ul><li>Pokok bahasan utama mengenai medan putar stator dan kecepatan sinkron.</li><li>Verifikasi teknis: identifikasi jumlah kutub $p$ dari pelat nama.</li><li>Pencegahan kekeliruan: memakai jumlah pasangan kutub $p/2$ ke dalam rumus $120f/p$ sehingga hasil putaran menjadi dua kali lipat.</li></ul>
 
   <h4>Definisi &amp; notasi</h4>
-  <p>Subbab ini membuka dengan menegaskan arti motor stepper (unipolar/bipolar, microstepping) dan servo sebagaimana dirumuskan pakem kelompok Sensor dan Aktuator: servo berumpan-balik tertutup; stepper umumnya terbuka. Pembaca dikenalkan pada kosakata pokoknya — motor stepper (unipolar/bipolar; microstepping); servo — beserta notasi penulisannya sebelum masuk ke pengerjaan. Bila satu lambang muncul dalam dua konteks di pertanyaan terbuka seputar motor stepper (unipolar/bipolar, microstepping) dan servo, perbedaannya ditandai secara eksplisit agar tidak terbawa keliru ke subbab berikutnya.</p>
+  <p>Kecepatan sinkron $n_s = 120 f / p$ (rpm) dengan $f$ frekuensi suplai (Hz) dan $p$ jumlah kutub magnetik.</p>
 
   <h4>Rumus &amp; prosedur</h4>
-  <p>Kaidah hitung yang mengatur motor stepper (unipolar/bipolar, microstepping) dan servo diringkas oleh pakem kelompok berikut: encoder inkremental menghitung pulsa; absolut membaca kode posisi. Subbab ini menurunkan kaidah itu dari definisi, lalu memakainya dalam prosedur baku berikut.</p>
-  <ul>
-    <li>Berangkat dari definisi motor stepper (unipolar/bipolar, microstepping) dan servo pada label sebelumnya, tuliskan hubungan yang menghubungkan besaran diketahui dengan yang ditanyakan.</li>
-    <li>Susun data ke bentuk yang diminta kaidah (samakan satuan, rapikan tanda, kelompokkan suku sejenis bila ada).</li>
-    <li>Jalankan prosedur baris demi baris; di setiap pergantian baris, sebutkan kaidah yang dipakai agar pengerjaan dapat diaudit.</li>
-    <li>Nilai hasil dengan dua cara: taksiran kewajaran dan pengerjaan balik dari jawaban menuju data awal.</li>
-  </ul>
+  <p>1. Identifikasi jumlah kutub $p$ dari pelat nama; 2. Substitusi frekuensi suplai $f$ (50 atau 60 Hz); 3. Bandingkan $n_s$ dengan putaran poros nominal $n_r$.</p>
 
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh terpandu pada subbab ini menuntaskan satu kasus motor stepper (unipolar/bipolar dari awal sampai akhir: rumusan soal, penerapan pakem LVDT mengukur 0,25 mm sampai 250 mm tanpa gesekan inti pada motor stepper (unipolar/bipolar, microstepping) dan servo, sampai penafsiran hasil — setiap baris hitungan diberi keterangan kaidah yang sedang dipakai.</p>
-  <ul>
-    <li>Kerjakan soal dengan pola contoh tetapi data motor stepper (unipolar/bipolar yang baru; kunci hanya memuat hasil akhir, jadi langkah harus ditulis lengkap.</li>
-    <li>Buat satu soal setara tentang motor stepper (unipolar/bipolar, microstepping) dan servo dari konteks bab ini, tukarkan dengan pembaca lain, dan nilai pengerjaannya memakai daftar periksa subbab ini.</li>
-    <li>Tutup subbab dengan satu soal campuran yang memadukan subbab ini dengan subbab sebelumnya dalam bab yang sama.</li>
-  </ul>
+  <p>Motor induksi 4 kutub dioperasikan pada jala-jala Indonesia $f=50$ Hz. Hitung kecepatan sinkron dan bandingkan jika dipindah ke $60$ Hz. <em>Kunci singkat:</em> $1.500$ rpm (50 Hz); $1.800$ rpm (60 Hz).</p>
 
   <h4>Batas Cakupan</h4>
-  <p>Ruang lingkup subbab ini ialah pokok judulnya di dalam pertanyaan terbuka seputar motor stepper (unipolar/bipolar, microstepping) dan servo. Ruang subbab berikutnya ("Penerapan motor stepper (unipolar/bipolar, microstepping) dan servo pada kasus nyata") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
+  <p>Tidak membahas lilitan kutub ganda tipe Dahlander.</p>
 
   <h4>Keterkaitan</h4>
-  <p>Sebagai subbab pembuka, motor stepper (unipolar/bipolar, microstepping) dan servo meletakkan bekal bagi seluruh rangkaian pertanyaan terbuka seputar motor stepper (unipolar/bipolar, microstepping) dan servo. Ke depan, hasilnya diteruskan ke "Penerapan motor stepper (unipolar/bipolar, microstepping) dan servo pada kasus nyata", yang memakai pokok ini sebagai langkah awal pengerjaannya. Kedudukan subbab ini pada cabang Kontrol Mekatronika dan Robotika ditopang oleh pakem karakteristik statis: linearitas, histeresis, resolusi, sensitivitas; dari simpul itulah jalur belajar diteruskan ke pokok lain yang memakai hasil motor stepper (unipolar/bipolar, microstepping) dan servo sebagai bahan mentahnya.</p>
+  <p>Melanjutkan pembahasan <em>Duty cycle S1–S9 menurut IEC 60034-1</em>, subbab ini menjadi fondasi langsung untuk <em>Slip, frekuensi rotor, dan torsi induksi</em>. <em>Sumber:</em> Hughes, A., &amp; Drury, B. (2019). <em>Electric Motors and Drives</em> (5th ed.). Newnes.</p>
 
   <h4>Kesalahan umum</h4>
-  <p>Notasi pada motor stepper (unipolar/bipolar, microstepping) dan servo rawan disalahbaca ketika lambang yang sama dipakai untuk dua makna berbeda saat konteksnya bergeser di dalam pertanyaan terbuka seputar motor stepper (unipolar/bipolar, microstepping) dan servo. Subbab ini menegaskan kembali arti tiap lambang saat pertama muncul, menekankan pakem encoder inkremental menghitung pulsa; absolut membaca kode posisi, dan menutup dengan daftar kekeliruan tulis yang wajib dihindari pembaca.</p>
+  <p>Memakai jumlah pasangan kutub $p/2$ ke dalam rumus $120f/p$ sehingga hasil putaran menjadi dua kali lipat.</p>
 
   </details>
 
   <details>
-  <summary><h3>B. Penerapan motor stepper (unipolar/bipolar, microstepping) dan servo pada kasus nyata</h3></summary>
+  <summary><h3>B. Slip, frekuensi rotor, dan torsi induksi</h3></summary>
 
+  <p><strong>Catatan:</strong> Lingkup subbab ini meninjau slip, frekuensi rotor, dan torsi induksi dalam konteks motor induksi ac tiga fasa untuk penggerak mesin.</p>
   <p><strong>Brief:</strong></p>
 
   <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan motor stepper (unipolar/bipolar, microstepping) dan servo secara tepat dalam rangkaian pertanyaan terbuka seputar motor stepper (unipolar/bipolar, microstepping) dan servo. Tujuan ini terukur dari langkah tertulis yang lengkap pada soal setara mengenai motor stepper (unipolar/bipolar — bukan dari jawaban akhir yang ditebak tanpa alasan.</p>
+  <p>Pembaca mampu menghitung nilai slip serta dampaknya terhadap torsi dan rugi tembaga rotor.</p>
 
   <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok penerapan motor stepper (unipolar/bipolar dalam pertanyaan terbuka seputar motor stepper (unipolar/bipolar, microstepping) dan servo</li>
-    <li>Pokok microstepping) pada subbab ini</li>
-    <li>Pokok servo pada kasus nyata pada subbab ini</li>
-    <li>Kerangka: LVDT mengukur 0,25 mm sampai 250 mm tanpa gesekan inti; kerangka kerja terkait: strain gauge: faktor gauge ±2 untuk foil logam</li>
-    <li>Fokus bahasan: besaran penentu hasil pada pokok ini</li>
-  </ul>
+  <ul><li>Pokok bahasan utama mengenai slip, frekuensi rotor, dan torsi induksi.</li><li>Verifikasi teknis: tentukan $n_s$ dan ukur kecepatan aktual poros $n_r$.</li><li>Pencegahan kekeliruan: menganggap rotor motor induksi dapat berputar tepat pada $n_s$ sambil tetap menghasilkan torsi penggerak.</li></ul>
 
   <h4>Definisi &amp; notasi</h4>
-  <p>Subbab ini membuka dengan menegaskan arti motor stepper (unipolar/bipolar, microstepping) dan servo sebagaimana dirumuskan pakem kelompok Sensor dan Aktuator: servo berumpan-balik tertutup; stepper umumnya terbuka. Istilah penyusunnya — motor stepper (unipolar/bipolar; microstepping); servo — didefinisikan satu per satu sebelum dipakai, dan istilah yang mirip tetapi berlainan makna ditegaskan batasnya terhadap pokok tetangga di dalam pertanyaan terbuka seputar motor stepper (unipolar/bipolar, microstepping) dan servo. Notasi serta singkatan ditulis lengkap saat pertama kali muncul (nama besaran, simbol, dan satuannya bila ada), kemudian dipakai secara konsisten sampai akhir bab; lambang yang sama tidak dibiarkan bergeser arti antar subbab.</p>
+  <p>Slip $s = (n_s - n_r)/n_s$, frekuensi arus rotor $f_2 = s f_1$, rugi tembaga rotor $P_{cu2} = s P_{ag}$.</p>
 
   <h4>Rumus &amp; prosedur</h4>
-  <p>Kaidah hitung yang mengatur motor stepper (unipolar/bipolar, microstepping) dan servo diringkas oleh pakem kelompok berikut: strain gauge: faktor gauge ±2 untuk foil logam. Subbab ini menurunkan kaidah itu dari definisi, lalu memakainya dalam prosedur baku berikut.</p>
-  <ul>
-    <li>Berangkat dari definisi motor stepper (unipolar/bipolar, microstepping) dan servo pada label sebelumnya, tuliskan hubungan yang menghubungkan besaran diketahui dengan yang ditanyakan.</li>
-    <li>Susun data ke bentuk yang diminta kaidah (samakan satuan, rapikan tanda, kelompokkan suku sejenis bila ada).</li>
-    <li>Jalankan prosedur baris demi baris; di setiap pergantian baris, sebutkan kaidah yang dipakai agar pengerjaan dapat diaudit.</li>
-    <li>Nilai hasil dengan dua cara: taksiran kewajaran dan pengerjaan balik dari jawaban menuju data awal.</li>
-  </ul>
+  <p>1. Tentukan $n_s$ dan ukur kecepatan aktual poros $n_r$; 2. Hitung slip fraksional $s$; 3. Evaluasi frekuensi rotor $f_2$ dan proporsi rugi celah udara.</p>
 
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh terpandu pada subbab ini menuntaskan satu kasus motor stepper (unipolar/bipolar dari awal sampai akhir: rumusan soal, penerapan pakem encoder inkremental menghitung pulsa; absolut membaca kode posisi pada motor stepper (unipolar/bipolar, microstepping) dan servo, sampai penafsiran hasil — setiap baris hitungan diberi keterangan kaidah yang sedang dipakai.</p>
-  <ul>
-    <li>Kerjakan soal dengan pola contoh tetapi data motor stepper (unipolar/bipolar yang baru; kunci hanya memuat hasil akhir, jadi langkah harus ditulis lengkap.</li>
-    <li>Buat satu soal setara tentang motor stepper (unipolar/bipolar, microstepping) dan servo dari konteks bab ini, tukarkan dengan pembaca lain, dan nilai pengerjaannya memakai daftar periksa subbab ini.</li>
-    <li>Tutup subbab dengan satu soal campuran yang memadukan subbab ini dengan subbab sebelumnya dalam bab yang sama.</li>
-  </ul>
+  <p>Motor 4 kutub 50 Hz ($n_s=1.500$ rpm) berputar pada $n_r=1.440$ rpm saat beban penuh. Hitung slip dan frekuensi arus rotor. <em>Kunci singkat:</em> $s=0{,}04$ ($4\%$); $f_2=2{,}0$ Hz.</p>
 
   <h4>Batas Cakupan</h4>
-  <p>Subbab ini hanya membahas pokok pada judulnya dalam pertanyaan terbuka seputar motor stepper (unipolar/bipolar, microstepping) dan servo. Ruang subbab sebelumnya ("Besaran penentu dan hubungan dasar motor stepper (unipolar/bipolar, microstepping) dan servo") dan subbab berikutnya ("Pertanyaan terbuka terkait motor stepper (unipolar/bipolar, microstepping) dan servo") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
+  <p>Tidak mencakup penurunan model rangkaian ekuivalen Steinmetz lengkap.</p>
 
   <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Besaran penentu dan hubungan dasar motor stepper (unipolar/bipolar, microstepping) dan servo" sebagai bekal masuk; tanpa bekal itu, motor stepper (unipolar/bipolar, microstepping) dan servo kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Pertanyaan terbuka terkait motor stepper (unipolar/bipolar, microstepping) dan servo", yang memakai pokok ini sebagai langkah awal pengerjaannya. Kedudukan subbab ini pada cabang Kontrol Mekatronika dan Robotika ditopang oleh pakem RTD Pt100 linear; termokopel berjangkauan suhu lebih lebar; dari simpul itulah jalur belajar diteruskan ke pokok lain yang memakai hasil motor stepper (unipolar/bipolar, microstepping) dan servo sebagai bahan mentahnya.</p>
+  <p>Melanjutkan pembahasan <em>Medan putar stator dan kecepatan sinkron</em>, subbab ini menjadi fondasi langsung untuk <em>Karakteristik start, arus puncak, dan torsi breakdown</em>. <em>Sumber:</em> Hughes, A., &amp; Drury, B. (2019). <em>Electric Motors and Drives</em> (5th ed.). Newnes.</p>
 
   <h4>Kesalahan umum</h4>
-  <p>Notasi pada motor stepper (unipolar/bipolar, microstepping) dan servo rawan disalahbaca ketika lambang yang sama dipakai untuk dua makna berbeda saat konteksnya bergeser di dalam pertanyaan terbuka seputar motor stepper (unipolar/bipolar, microstepping) dan servo. Subbab ini menegaskan kembali arti tiap lambang saat pertama muncul, menekankan pakem strain gauge: faktor gauge ±2 untuk foil logam, dan menutup dengan daftar kekeliruan tulis yang wajib dihindari pembaca.</p>
+  <p>Menganggap rotor motor induksi dapat berputar tepat pada $n_s$ sambil tetap menghasilkan torsi penggerak.</p>
 
   </details>
 
   <details>
-  <summary><h3>C. Pertanyaan terbuka terkait motor stepper (unipolar/bipolar, microstepping) dan servo</h3></summary>
+  <summary><h3>C. Karakteristik start, arus puncak, dan torsi breakdown</h3></summary>
 
+  <p><strong>Catatan:</strong> Lingkup subbab ini meninjau karakteristik start, arus puncak, dan torsi breakdown dalam konteks motor induksi ac tiga fasa untuk penggerak mesin.</p>
   <p><strong>Brief:</strong></p>
 
   <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan motor stepper (unipolar/bipolar, microstepping) dan servo secara tepat dalam rangkaian pertanyaan terbuka seputar motor stepper (unipolar/bipolar, microstepping) dan servo. Pada akhir subbab, pembaca sanggup membedakan motor stepper (unipolar/bipolar dari microstepping) dan memilih pendekatan yang tepat untuk masing-masing di dalam pertanyaan terbuka seputar motor stepper (unipolar/bipolar, microstepping) dan servo.</p>
+  <p>Pembaca mampu menganalisis rasio arus start terhadap arus nominal serta stabilitas torsi puncak beban.</p>
 
   <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok pertanyaan terbuka terkait motor stepper (unipolar/bipolar dalam pertanyaan terbuka seputar motor stepper (unipolar/bipolar, microstepping) dan servo</li>
-    <li>Pokok microstepping) pada subbab ini</li>
-    <li>Pokok servo pada subbab ini</li>
-    <li>Kerangka: sinyal standar 4-20 mA kebal gangguan dan putus terdeteksi; dimensi hitung terkait: karakteristik statis: linearitas, histeresis, resolusi, sensitivitas</li>
-    <li>Fokus bahasan: kesalahan tafsir yang paling sering muncul pada pokok ini</li>
-  </ul>
+  <ul><li>Pokok bahasan utama mengenai karakteristik start, arus puncak, dan torsi breakdown.</li><li>Verifikasi teknis: cek kode huruf NEMA/IEC arus start pada pelat nama.</li><li>Pencegahan kekeliruan: menyalakan motor berdaya besar secara DOL pada jaringan lemah sehingga tegangan drop dan kontaktor terlepas.</li></ul>
 
   <h4>Definisi &amp; notasi</h4>
-  <p>Definisi kerja yang dipakai sejak subbab ini: motor stepper (unipolar/bipolar, microstepping) dan servo dipahami mengikuti pakem kelompok Sensor dan Aktuator — servo berumpan-balik tertutup; stepper umumnya terbuka. Unsur istilah yang menyusunnya (motor stepper (unipolar/bipolar; microstepping); servo) diurai lebih dulu, sebab kekeliruan pada pertanyaan terbuka seputar motor stepper (unipolar/bipolar, microstepping) dan servo umumnya berawal dari istilah yang tertukar. Setiap lambang diperkenalkan bersama nama besaran dan satuannya, lalu dipertahankan maknanya sampai bab berakhir.</p>
+  <p>Arus rotor terkunci $I_{LR}$ (umumnya $5$–$8 \times I_n$), torsi start $T_s$, dan torsi maksimum/breakdown $T_{\text{max}}$.</p>
 
   <h4>Rumus &amp; prosedur</h4>
-  <p>Prosedur pada motor stepper (unipolar/bipolar, microstepping) dan servo bertumpu pada pakem kelompok ini: encoder inkremental menghitung pulsa; absolut membaca kode posisi. Setiap pemakaiannya ditulis sebagai urutan langkah yang dapat diperiksa ulang oleh pembaca lain.</p>
-  <ul>
-    <li>Tulis ulang soal motor stepper (unipolar/bipolar, microstepping) dan servo dengan kalimat sendiri: apa datanya, apa yang dicari.</li>
-    <li>Periksa syarat berlakunya pakem pada data tersebut dan tuliskan alasan pemilihan kaidahnya di tepi pengerjaan.</li>
-    <li>Kerjakan substitusi tahap demi tahap tanpa melompat baris, jaga konsistensi satuan dan tanda pada setiap baris.</li>
-    <li>Tutup dengan uji balik: cocokkan hasil terhadap taksiran awal dan terhadap bunyi pertanyaan semula.</li>
-  </ul>
+  <p>1. Cek kode huruf NEMA/IEC arus start pada pelat nama; 2. Pastikan $T_s > T_{\text{beban awal}}$; 3. Evaluasi jatuh tegangan trafo saat start langsung (DOL).</p>
 
   <h4>Contoh &amp; latihan</h4>
-  <p>Satu contoh penuh membuka subbab ini: dari situasi pertanyaan terbuka seputar motor stepper (unipolar/bipolar, microstepping) dan servo diambil kasus yang memuat motor stepper (unipolar/bipolar, lalu motor stepper (unipolar/bipolar, microstepping) dan servo dikerjakan mengikuti pakem karakteristik statis: linearitas, histeresis, resolusi, sensitivitas sampai diperoleh hasil yang ditafsirkan maknanya dalam situasi tersebut.</p>
-  <ul>
-    <li>Latihan meniru: selesaikan kasus sejajar dengan mengganti data motor stepper (unipolar/bipolar dari contoh, tanpa mengubah urutan langkahnya.</li>
-    <li>Latihan mengubah: susun ulang kasusnya sehingga motor stepper (unipolar/bipolar, microstepping) dan servo harus dimulai dari besaran yang berbeda, dan jelaskan penyesuaian langkahnya.</li>
-    <li>Latihan menilai: bandingkan dua pengerjaan yang sama-sama sampai ke jawaban; tentukan mana yang alasannya sah dan tulis dasar penilaiannya.</li>
-  </ul>
+  <p>Motor 15 kW memiliki $I_n=28$ A dan rasio $I_{LR}/I_n=6{,}5$. Hitung lonjakan arus start saat dinyalakan langsung (DOL). <em>Kunci singkat:</em> $I_{LR}=182$ A.</p>
 
   <h4>Batas Cakupan</h4>
-  <p>Ruang lingkup subbab ini ialah pokok judulnya di dalam pertanyaan terbuka seputar motor stepper (unipolar/bipolar, microstepping) dan servo. Ruang subbab sebelumnya ("Penerapan motor stepper (unipolar/bipolar, microstepping) dan servo pada kasus nyata") dan subbab berikutnya ("Teknik pengukuran yang terkait dengan motor stepper (unipolar/bipolar, microstepping) dan servo") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
+  <p>Tidak membahas perhitungan proteksi hubung singkat gardu induk hulu.</p>
 
   <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Penerapan motor stepper (unipolar/bipolar, microstepping) dan servo pada kasus nyata" sebagai bekal masuk; tanpa bekal itu, motor stepper (unipolar/bipolar, microstepping) dan servo kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Teknik pengukuran yang terkait dengan motor stepper (unipolar/bipolar, microstepping) dan servo", yang memakai pokok ini sebagai langkah awal pengerjaannya. Dalam susunan cabang Kontrol Mekatronika dan Robotika, subbab ini menempati simpul yang menghubungkan pertanyaan terbuka seputar motor stepper (unipolar/bipolar, microstepping) dan servo dengan pakem LVDT mengukur 0,25 mm sampai 250 mm tanpa gesekan inti; menguasainya membuat pakem-pakem tetangga dalam bab ini terbaca sebagai satu kesatuan.</p>
-
-  </details>
-
-  <details>
-  <summary><h3>D. Teknik pengukuran yang terkait dengan motor stepper (unipolar/bipolar, microstepping) dan servo</h3></summary>
-
-  <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan motor stepper (unipolar/bipolar, microstepping) dan servo secara tepat dalam rangkaian pertanyaan terbuka seputar motor stepper (unipolar/bipolar, microstepping) dan servo. Keberhasilan subbab ini tampak ketika pembaca mengerjakan ulang pokok motor stepper (unipolar/bipolar tanpa membuka contoh dan mampu menyebutkan syarat yang membuat pengerjaannya sah.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok teknik pengukuran yang terkait dengan motor stepper (unipolar/bipolar dalam pertanyaan terbuka seputar motor stepper (unipolar/bipolar, microstepping) dan servo</li>
-    <li>Pokok microstepping) pada subbab ini</li>
-    <li>Pokok servo pada subbab ini</li>
-    <li>Kerangka: LVDT mengukur 0,25 mm sampai 250 mm tanpa gesekan inti; kerangka kerja terkait: sinyal standar 4-20 mA kebal gangguan dan putus terdeteksi</li>
-    <li>Fokus bahasan: besaran penentu hasil pada pokok ini</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Definisi kerja yang dipakai sejak subbab ini: motor stepper (unipolar/bipolar, microstepping) dan servo dipahami mengikuti pakem kelompok Sensor dan Aktuator — servo berumpan-balik tertutup; stepper umumnya terbuka. Pembaca dikenalkan pada kosakata pokoknya — motor stepper (unipolar/bipolar; microstepping); servo — beserta notasi penulisannya sebelum masuk ke pengerjaan. Bila satu lambang muncul dalam dua konteks di pertanyaan terbuka seputar motor stepper (unipolar/bipolar, microstepping) dan servo, perbedaannya ditandai secara eksplisit agar tidak terbawa keliru ke subbab berikutnya.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Prosedur pada motor stepper (unipolar/bipolar, microstepping) dan servo bertumpu pada pakem kelompok ini: RTD Pt100 linear; termokopel berjangkauan suhu lebih lebar. Setiap pemakaiannya ditulis sebagai urutan langkah yang dapat diperiksa ulang oleh pembaca lain.</p>
-  <ul>
-    <li>Tulis ulang soal motor stepper (unipolar/bipolar, microstepping) dan servo dengan kalimat sendiri: apa datanya, apa yang dicari.</li>
-    <li>Periksa syarat berlakunya pakem pada data tersebut dan tuliskan alasan pemilihan kaidahnya di tepi pengerjaan.</li>
-    <li>Kerjakan substitusi tahap demi tahap tanpa melompat baris, jaga konsistensi satuan dan tanda pada setiap baris.</li>
-    <li>Tutup dengan uji balik: cocokkan hasil terhadap taksiran awal dan terhadap bunyi pertanyaan semula.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Satu contoh penuh membuka subbab ini: dari situasi pertanyaan terbuka seputar motor stepper (unipolar/bipolar, microstepping) dan servo diambil kasus yang memuat motor stepper (unipolar/bipolar, lalu motor stepper (unipolar/bipolar, microstepping) dan servo dikerjakan mengikuti pakem strain gauge: faktor gauge ±2 untuk foil logam sampai diperoleh hasil yang ditafsirkan maknanya dalam situasi tersebut.</p>
-  <ul>
-    <li>Latihan meniru: selesaikan kasus sejajar dengan mengganti data motor stepper (unipolar/bipolar dari contoh, tanpa mengubah urutan langkahnya.</li>
-    <li>Latihan mengubah: susun ulang kasusnya sehingga motor stepper (unipolar/bipolar, microstepping) dan servo harus dimulai dari besaran yang berbeda, dan jelaskan penyesuaian langkahnya.</li>
-    <li>Latihan menilai: bandingkan dua pengerjaan yang sama-sama sampai ke jawaban; tentukan mana yang alasannya sah dan tulis dasar penilaiannya.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Ruang lingkup subbab ini ialah pokok judulnya di dalam pertanyaan terbuka seputar motor stepper (unipolar/bipolar, microstepping) dan servo. Ruang subbab sebelumnya ("Pertanyaan terbuka terkait motor stepper (unipolar/bipolar, microstepping) dan servo") dan subbab berikutnya ("Perbandingan dengan pendekatan lain dalam motor stepper (unipolar/bipolar, microstepping) dan servo") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Pertanyaan terbuka terkait motor stepper (unipolar/bipolar, microstepping) dan servo" sebagai bekal masuk; tanpa bekal itu, motor stepper (unipolar/bipolar, microstepping) dan servo kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Perbandingan dengan pendekatan lain dalam motor stepper (unipolar/bipolar, microstepping) dan servo", yang memakai pokok ini sebagai langkah awal pengerjaannya. Dalam susunan cabang Kontrol Mekatronika dan Robotika, subbab ini menempati simpul yang menghubungkan pertanyaan terbuka seputar motor stepper (unipolar/bipolar, microstepping) dan servo dengan pakem LVDT mengukur 0,25 mm sampai 250 mm tanpa gesekan inti; menguasainya membuat pakem-pakem tetangga dalam bab ini terbaca sebagai satu kesatuan.</p>
+  <p>Melanjutkan pembahasan <em>Slip, frekuensi rotor, dan torsi induksi</em>, subbab ini menjadi fondasi langsung untuk <em>Metode starting DOL, star-delta, dan soft starter</em>. <em>Sumber:</em> IEC 60034-1:2022 (Ed. 14.0, <em>Rotating electrical machines — Part 1: Rating and performance</em>).</p>
 
   <h4>Kesalahan umum</h4>
-  <p>Pada motor stepper (unipolar/bipolar, microstepping) dan servo, kekeliruan khas pembaca adalah tertukar antara motor stepper (unipolar/bipolar dan microstepping), serta lalai menuliskan satuan atau tanda pada hasil antara. Karena itu subbab ini meletakkan dua pengerjaan berdampingan — yang keliru dan yang benar — dan meminta pembaca menemukan baris pertama yang menyimpang sebelum membaca perbaikannya.</p>
+  <p>Menyalakan motor berdaya besar secara DOL pada jaringan lemah sehingga tegangan drop dan kontaktor terlepas.</p>
 
   </details>
 
   <details>
-  <summary><h3>E. Perbandingan dengan pendekatan lain dalam motor stepper (unipolar/bipolar, microstepping) dan servo</h3></summary>
+  <summary><h3>D. Metode starting DOL, star-delta, dan soft starter</h3></summary>
 
+  <p><strong>Catatan:</strong> Lingkup subbab ini meninjau metode starting dol, star-delta, dan soft starter dalam konteks motor induksi ac tiga fasa untuk penggerak mesin.</p>
   <p><strong>Brief:</strong></p>
 
   <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan motor stepper (unipolar/bipolar, microstepping) dan servo secara tepat dalam rangkaian pertanyaan terbuka seputar motor stepper (unipolar/bipolar, microstepping) dan servo. Pada akhir subbab, pembaca sanggup membedakan motor stepper (unipolar/bipolar dari microstepping) dan memilih pendekatan yang tepat untuk masing-masing di dalam pertanyaan terbuka seputar motor stepper (unipolar/bipolar, microstepping) dan servo.</p>
+  <p>Pembaca mampu memilih metode pengasutan motor induksi berdasarkan kebutuhan torsi awal dan batas arus jala-jala.</p>
 
   <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok perbandingan dengan pendekatan lain dalam motor stepper (unipolar/bipolar dalam pertanyaan terbuka seputar motor stepper (unipolar/bipolar, microstepping) dan servo</li>
-    <li>Pokok microstepping) pada subbab ini</li>
-    <li>Pokok servo pada subbab ini</li>
-    <li>Kerangka: sinyal standar 4-20 mA kebal gangguan dan putus terdeteksi; dimensi hitung terkait: RTD Pt100 linear; termokopel berjangkauan suhu lebih lebar</li>
-    <li>Fokus bahasan: besaran penentu hasil pada pokok ini</li>
-  </ul>
+  <ul><li>Pokok bahasan utama mengenai metode starting dol, star-delta, dan soft starter.</li><li>Verifikasi teknis: bandingkan torsi beban awal (pompa sentrifugal vs konveyor bermuatan).</li><li>Pencegahan kekeliruan: menggunakan star-delta pada beban torsi konstan berat sehingga motor gagal berakselerasi dan trip saat transisi.</li></ul>
 
   <h4>Definisi &amp; notasi</h4>
-  <p>Pengertian pokok yang dikunci di subbab ini ialah motor stepper (unipolar/bipolar, microstepping) dan servo, dibaca persis dalam pakem kelompok Sensor dan Aktuator: servo berumpan-balik tertutup; stepper umumnya terbuka. Istilah penyusunnya — motor stepper (unipolar/bipolar; microstepping); servo — didefinisikan satu per satu sebelum dipakai, dan istilah yang mirip tetapi berlainan makna ditegaskan batasnya terhadap pokok tetangga di dalam pertanyaan terbuka seputar motor stepper (unipolar/bipolar, microstepping) dan servo. Notasi serta singkatan ditulis lengkap saat pertama kali muncul (nama besaran, simbol, dan satuannya bila ada), kemudian dipakai secara konsisten sampai akhir bab; lambang yang sama tidak dibiarkan bergeser arti antar subbab.</p>
+  <p>Rasio star-delta: $V_{\text{star}} = V_\Delta/\sqrt{3}$, arus dan torsi turun menjadi sepertiga ($1/3$) nilai delta.</p>
 
   <h4>Rumus &amp; prosedur</h4>
-  <p>Rumus tumpuan subbab ini adalah pakem kelompok berikut: sinyal standar 4-20 mA kebal gangguan dan putus terdeteksi. Hubungan itu dipakai hanya setelah syarat pada data terpenuhi, bukan dihafal lepas dari konteks motor stepper (unipolar/bipolar, microstepping) dan servo.</p>
-  <ul>
-    <li>Catat besaran yang diketahui dan yang ditanyakan pada motor stepper (unipolar/bipolar, microstepping) dan servo, lengkap dengan satuan dan tandanya.</li>
-    <li>Tentukan kaidah dari pakem di atas yang syaratnya cocok dengan data; bila syaratnya tidak terpenuhi, kembali ke definisi pada label sebelumnya.</li>
-    <li>Ganti nilai ke dalam rumus selangkah demi selangkah — satu baris untuk satu operasi — supaya titik kekeliruan mudah dilacak.</li>
-    <li>Periksa hasil dengan taksiran kasar dan dengan memasukkannya kembali ke hubungan awal; hasil baru diterima bila kedua pemeriksaan itu lolos.</li>
-  </ul>
+  <p>1. Bandingkan torsi beban awal (pompa sentrifugal vs konveyor bermuatan); 2. Terapkan faktor $1/3$ pada start star-delta; 3. Pertimbangkan soft starter untuk ramp tegangan halus.</p>
 
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh yang dikerjakan sampai tuntas memakai sebuah soal terstruktur tentang pertanyaan terbuka seputar motor stepper (unipolar/bipolar, microstepping) dan servo yang memuat motor stepper (unipolar/bipolar: diketahui dan ditanyakan ditulis lebih dulu, pakem encoder inkremental menghitung pulsa; absolut membaca kode posisi diterapkan pada motor stepper (unipolar/bipolar, microstepping) dan servo baris demi baris disertai alasan tiap langkah, dan hasil akhirnya ditafsirkan kembali ke bunyi soal — tidak berhenti pada angka.</p>
-  <ul>
-    <li>Soal tiruan: kerjakan kembali contoh dengan data pada motor stepper (unipolar/bipolar diganti; selesaikan sebelum membuka pembahasan.</li>
-    <li>Soal ubahan: tukar besaran yang ditanyakan pada motor stepper (unipolar/bipolar, microstepping) dan servo, lalu tunjukkan langkah mana yang berubah karenanya.</li>
-    <li>Soal penalaran: periksa pengerjaan teman yang disediakan di subbab ini, temukan baris pertamanya yang keliru, dan perbaiki dengan alasan tertulis.</li>
-  </ul>
+  <p>Jika start DOL menarik $180$ A dan memberi torsi start $120$ N·m, hitung arus saluran dan torsi saat start star-delta. <em>Kunci singkat:</em> $I_{\text{star}}=60$ A; $T_{\text{star}}=40$ N·m.</p>
 
   <h4>Batas Cakupan</h4>
-  <p>Ruang lingkup subbab ini ialah pokok judulnya di dalam pertanyaan terbuka seputar motor stepper (unipolar/bipolar, microstepping) dan servo. Ruang subbab sebelumnya ("Teknik pengukuran yang terkait dengan motor stepper (unipolar/bipolar, microstepping) dan servo") dan subbab berikutnya ("Sintesis sementara mengenai motor stepper (unipolar/bipolar, microstepping) dan servo") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
+  <p>Tidak mencakup desain rangkaian kendali PLC untuk timer transisi bintang-segitiga.</p>
 
   <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Teknik pengukuran yang terkait dengan motor stepper (unipolar/bipolar, microstepping) dan servo" sebagai bekal masuk; tanpa bekal itu, motor stepper (unipolar/bipolar, microstepping) dan servo kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Sintesis sementara mengenai motor stepper (unipolar/bipolar, microstepping) dan servo", yang memakai pokok ini sebagai langkah awal pengerjaannya. Pada peta cabang Kontrol Mekatronika dan Robotika, pokok ini bertumpu pada pakem RTD Pt100 linear; termokopel berjangkauan suhu lebih lebar dan menjadi prasyarat membaca pakem lain dalam bab yang sama.</p>
+  <p>Melanjutkan pembahasan <em>Karakteristik start, arus puncak, dan torsi breakdown</em>, subbab ini menjadi fondasi langsung untuk <em>Kendali VFD skalar V/f versus kendali vektor</em>. <em>Sumber:</em> Hughes, A., &amp; Drury, B. (2019). <em>Electric Motors and Drives</em> (5th ed.). Newnes.</p>
+
+  <h4>Kesalahan umum</h4>
+  <p>Menggunakan star-delta pada beban torsi konstan berat sehingga motor gagal berakselerasi dan trip saat transisi.</p>
 
   </details>
 
   <details>
-  <summary><h3>F. Sintesis sementara mengenai motor stepper (unipolar/bipolar, microstepping) dan servo</h3></summary>
+  <summary><h3>E. Kendali VFD skalar V/f versus kendali vektor</h3></summary>
 
+  <p><strong>Catatan:</strong> Lingkup subbab ini meninjau kendali vfd skalar v/f versus kendali vektor dalam konteks motor induksi ac tiga fasa untuk penggerak mesin.</p>
   <p><strong>Brief:</strong></p>
 
   <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan motor stepper (unipolar/bipolar, microstepping) dan servo secara tepat dalam rangkaian pertanyaan terbuka seputar motor stepper (unipolar/bipolar, microstepping) dan servo. Tujuan ini terukur dari langkah tertulis yang lengkap pada soal setara mengenai motor stepper (unipolar/bipolar — bukan dari jawaban akhir yang ditebak tanpa alasan.</p>
+  <p>Pembaca mampu membedakan pengaturan kecepatan berbasis rasio tegangan-frekuensi dan orientasi fluks (FOC).</p>
 
   <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok sintesis sementara mengenai motor stepper (unipolar/bipolar dalam pertanyaan terbuka seputar motor stepper (unipolar/bipolar, microstepping) dan servo</li>
-    <li>Pokok microstepping) pada subbab ini</li>
-    <li>Pokok servo pada subbab ini</li>
-    <li>Kerangka: aktuator mengubah sinyal kendali menjadi gerak mekanik; dimensi hitung terkait: sinyal standar 4-20 mA kebal gangguan dan putus terdeteksi</li>
-    <li>Fokus bahasan: batas penggunaannya di luar konteks bab ini</li>
-  </ul>
+  <ul><li>Pokok bahasan utama mengenai kendali vfd skalar v/f versus kendali vektor.</li><li>Verifikasi teknis: hitung tegangan ideal $V = V_n (f/f_n)$ untuk operasi di bawah 50 Hz.</li><li>Pencegahan kekeliruan: menaikkan frekuensi jauh di atas 50 Hz dengan asumsi torsi tetap konstan padahal torsi menurun berbanding terbalik dengan frekuensi.</li></ul>
 
   <h4>Definisi &amp; notasi</h4>
-  <p>Pengertian pokok yang dikunci di subbab ini ialah motor stepper (unipolar/bipolar, microstepping) dan servo, dibaca persis dalam pakem kelompok Sensor dan Aktuator: servo berumpan-balik tertutup; stepper umumnya terbuka. Istilah penyusunnya — motor stepper (unipolar/bipolar; microstepping); servo — didefinisikan satu per satu sebelum dipakai, dan istilah yang mirip tetapi berlainan makna ditegaskan batasnya terhadap pokok tetangga di dalam pertanyaan terbuka seputar motor stepper (unipolar/bipolar, microstepping) dan servo. Notasi serta singkatan ditulis lengkap saat pertama kali muncul (nama besaran, simbol, dan satuannya bila ada), kemudian dipakai secara konsisten sampai akhir bab; lambang yang sama tidak dibiarkan bergeser arti antar subbab.</p>
+  <p>Rasio tetap $V/f = \text{konstan}$ di bawah frekuensi dasar; daerah pelemahan medan (field weakening) di atas frekuensi dasar.</p>
 
   <h4>Rumus &amp; prosedur</h4>
-  <p>Rumus tumpuan subbab ini adalah pakem kelompok berikut: karakteristik statis: linearitas, histeresis, resolusi, sensitivitas. Hubungan itu dipakai hanya setelah syarat pada data terpenuhi, bukan dihafal lepas dari konteks motor stepper (unipolar/bipolar, microstepping) dan servo.</p>
-  <ul>
-    <li>Catat besaran yang diketahui dan yang ditanyakan pada motor stepper (unipolar/bipolar, microstepping) dan servo, lengkap dengan satuan dan tandanya.</li>
-    <li>Tentukan kaidah dari pakem di atas yang syaratnya cocok dengan data; bila syaratnya tidak terpenuhi, kembali ke definisi pada label sebelumnya.</li>
-    <li>Ganti nilai ke dalam rumus selangkah demi selangkah — satu baris untuk satu operasi — supaya titik kekeliruan mudah dilacak.</li>
-    <li>Periksa hasil dengan taksiran kasar dan dengan memasukkannya kembali ke hubungan awal; hasil baru diterima bila kedua pemeriksaan itu lolos.</li>
-  </ul>
+  <p>1. Hitung tegangan ideal $V = V_n (f/f_n)$ untuk operasi di bawah 50 Hz; 2. Tambahkan voltage boost untuk frekuensi sangat rendah; 3. Pilih FOC bila butuh torsi penuh pada kecepatan rendah.</p>
 
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh yang dikerjakan sampai tuntas memakai sebuah soal terstruktur tentang pertanyaan terbuka seputar motor stepper (unipolar/bipolar, microstepping) dan servo yang memuat motor stepper (unipolar/bipolar: diketahui dan ditanyakan ditulis lebih dulu, pakem strain gauge: faktor gauge ±2 untuk foil logam diterapkan pada motor stepper (unipolar/bipolar, microstepping) dan servo baris demi baris disertai alasan tiap langkah, dan hasil akhirnya ditafsirkan kembali ke bunyi soal — tidak berhenti pada angka.</p>
-  <ul>
-    <li>Soal tiruan: kerjakan kembali contoh dengan data pada motor stepper (unipolar/bipolar diganti; selesaikan sebelum membuka pembahasan.</li>
-    <li>Soal ubahan: tukar besaran yang ditanyakan pada motor stepper (unipolar/bipolar, microstepping) dan servo, lalu tunjukkan langkah mana yang berubah karenanya.</li>
-    <li>Soal penalaran: periksa pengerjaan teman yang disediakan di subbab ini, temukan baris pertamanya yang keliru, dan perbaiki dengan alasan tertulis.</li>
-  </ul>
+  <p>Motor 400 V / 50 Hz dikendalikan VFD V/f pada $f=25$ Hz tanpa boost. Hitung tegangan keluaran ideal dan daya mekanik maksimum torsi konstan. <em>Kunci singkat:</em> $V=200$ V; daya turun menjadi $50\%$ daya nominal.</p>
 
   <h4>Batas Cakupan</h4>
-  <p>Di sini pertanyaan terbuka seputar motor stepper (unipolar/bipolar, microstepping) dan servo dibatasi pada pokok judul subbab ini saja. Ruang subbab sebelumnya ("Perbandingan dengan pendekatan lain dalam motor stepper (unipolar/bipolar, microstepping) dan servo") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
+  <p>Tidak mencakup tuning otomatis pengamat fluks tak-bersensor (sensorless FOC).</p>
 
   <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Perbandingan dengan pendekatan lain dalam motor stepper (unipolar/bipolar, microstepping) dan servo" sebagai bekal masuk; tanpa bekal itu, motor stepper (unipolar/bipolar, microstepping) dan servo kehilangan titik berangkatnya. Sebagai subbab penutup bab, pokok ini merangkum bekal pertanyaan terbuka seputar motor stepper (unipolar/bipolar, microstepping) dan servo untuk dipakai pada bab berikutnya, "Pendalaman: motor stepper (unipolar/bipolar, microstepping) dan servo". Pada peta cabang Kontrol Mekatronika dan Robotika, pokok ini bertumpu pada pakem encoder inkremental menghitung pulsa; absolut membaca kode posisi dan menjadi prasyarat membaca pakem lain dalam bab yang sama.</p>
+  <p>Melanjutkan pembahasan <em>Metode starting DOL, star-delta, dan soft starter</em>, subbab ini menjadi fondasi langsung untuk <em>Persamaan tegangan balik EMF dan torsi motor DC</em>. <em>Sumber:</em> Hughes, A., &amp; Drury, B. (2019). <em>Electric Motors and Drives</em> (5th ed.). Newnes.</p>
+
+  <h4>Kesalahan umum</h4>
+  <p>Menaikkan frekuensi jauh di atas 50 Hz dengan asumsi torsi tetap konstan padahal torsi menurun berbanding terbalik dengan frekuensi.</p>
 
   </details>
 
 </details>
 
 <details>
-<summary><h2>Bab 3: Pendalaman: motor stepper (unipolar/bipolar, microstepping) dan servo</h2></summary>
+<summary><h2>Bab 3: Motor DC sikat dan motor BLDC</h2></summary>
 
-<p><em>Konteks bab:</em> Bab ini merupakan satu rangkaian bahasan dalam buku "Motor Listrik untuk Mesin: AC, BLDC, Servo, dan Stepper" (Bidang Teknik Mesin, cabang Kontrol Mekatronika dan Robotika, kelompok Sensor dan Aktuator). Isi bab bergerak melalui batas keabsahan dan kegagalan model motor stepper (unipolar/bipolar, microstepping) dan servo; Pertanyaan terbuka terkait motor stepper (unipolar/bipolar, microstepping) dan servo; Sejarah singkat pemahaman tentang motor stepper (unipolar/bipolar, microstepping) dan servo; Perbandingan dengan pendekatan lain dalam motor stepper (unipolar/bipolar, microstepping) dan servo. Uraian lengkapnya mengikuti Batas Cakupan buku yang tertulis pada awal berkas, dengan pendalaman: motor stepper (unipolar/bipolar, microstepping) dan servo sebagai benang merah bahasannya.</p>
+<p><strong>Catatan:</strong> Bab ini membahas Motor DC sikat dan motor BLDC secara runtut melalui: Persamaan tegangan balik EMF dan torsi motor DC, Kecepatan tanpa beban dan arus stall, Arsitektur BLDC inrunner, outrunner, dan komutasi enam langkah, Estimasi back-EMF untuk penggerak BLDC sensorless, Derau riak torsi dan peredaman getaran pada BLDC. Seluruh rumus dan contoh mengacu pada standar IEC/ISO dan literatur penggerak mesin baku.</p>
 
   <details>
-  <summary><h3>A. Batas keabsahan dan kegagalan model motor stepper (unipolar/bipolar, microstepping) dan servo</h3></summary>
+  <summary><h3>A. Persamaan tegangan balik EMF dan torsi motor DC</h3></summary>
 
+  <p><strong>Catatan:</strong> Lingkup subbab ini meninjau persamaan tegangan balik emf dan torsi motor dc dalam konteks motor dc sikat dan motor bldc.</p>
   <p><strong>Brief:</strong></p>
 
   <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan motor stepper (unipolar/bipolar, microstepping) dan servo secara tepat dalam rangkaian pendalaman: motor stepper (unipolar/bipolar, microstepping) dan servo. Pembaca dinyatakan tuntas bila sanggup memeriksa kewajaran hasil motor stepper (unipolar/bipolar dan menunjukkan letak kekeliruan pada pengerjaan yang sengaja dibuat menyimpang.</p>
+  <p>Pembaca mampu memodelkan hubungan linier antara arus, tegangan, kecepatan, dan torsi pada motor DC permanen.</p>
 
   <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok batas keabsahan dalam pendalaman: motor stepper (unipolar/bipolar, microstepping) dan servo</li>
-    <li>Pokok kegagalan model motor stepper (unipolar/bipolar pada subbab ini</li>
-    <li>Pokok microstepping) pada subbab ini</li>
-    <li>Kerangka: karakteristik statis: linearitas, histeresis, resolusi, sensitivitas; kerangka kerja terkait: sinyal standar 4-20 mA kebal gangguan dan putus terdeteksi</li>
-    <li>Fokus bahasan: pengertian dan kedudukan pokok ini dalam babnya</li>
-  </ul>
+  <ul><li>Pokok bahasan utama mengenai persamaan tegangan balik emf dan torsi motor dc.</li><li>Verifikasi teknis: konversi konstanta $K_e$ dari V/krpm ke V·s/rad bila perlu.</li><li>Pencegahan kekeliruan: mencampur satuan $K_e$ (V/rpm) dan $K_t$ (N·m/A) seolah nilainya selalu identik tanpa konversi $2\pi/60$.</li></ul>
 
   <h4>Definisi &amp; notasi</h4>
-  <p>Pengertian pokok yang dikunci di subbab ini ialah motor stepper (unipolar/bipolar, microstepping) dan servo, dibaca persis dalam pakem kelompok Sensor dan Aktuator: servo berumpan-balik tertutup; stepper umumnya terbuka. Unsur istilah yang menyusunnya (motor stepper (unipolar/bipolar; microstepping); servo) diurai lebih dulu, sebab kekeliruan pada pendalaman: motor stepper (unipolar/bipolar, microstepping) dan servo umumnya berawal dari istilah yang tertukar. Setiap lambang diperkenalkan bersama nama besaran dan satuannya, lalu dipertahankan maknanya sampai bab berakhir.</p>
+  <p>Tegangan balik $E_b = K_e \omega$, torsi $T = K_t I_a$, persamaan jangkar $V = I_a R_a + E_b$ (dalam SI $K_e = K_t$).</p>
 
   <h4>Rumus &amp; prosedur</h4>
-  <p>Rumus tumpuan subbab ini adalah pakem kelompok berikut: encoder inkremental menghitung pulsa; absolut membaca kode posisi. Hubungan itu dipakai hanya setelah syarat pada data terpenuhi, bukan dihafal lepas dari konteks motor stepper (unipolar/bipolar, microstepping) dan servo.</p>
-  <ul>
-    <li>Catat besaran yang diketahui dan yang ditanyakan pada motor stepper (unipolar/bipolar, microstepping) dan servo, lengkap dengan satuan dan tandanya.</li>
-    <li>Tentukan kaidah dari pakem di atas yang syaratnya cocok dengan data; bila syaratnya tidak terpenuhi, kembali ke definisi pada label sebelumnya.</li>
-    <li>Ganti nilai ke dalam rumus selangkah demi selangkah — satu baris untuk satu operasi — supaya titik kekeliruan mudah dilacak.</li>
-    <li>Periksa hasil dengan taksiran kasar dan dengan memasukkannya kembali ke hubungan awal; hasil baru diterima bila kedua pemeriksaan itu lolos.</li>
-  </ul>
+  <p>1. Konversi konstanta $K_e$ dari V/krpm ke V·s/rad bila perlu; 2. Hitung $E_b$ pada putaran beban; 3. Selesaikan arus jangkar $I_a = (V - E_b)/R_a$ dan torsi $T$.</p>
 
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh yang dikerjakan sampai tuntas memakai sebuah soal terstruktur tentang pendalaman: motor stepper (unipolar/bipolar, microstepping) dan servo yang memuat motor stepper (unipolar/bipolar: diketahui dan ditanyakan ditulis lebih dulu, pakem karakteristik statis: linearitas, histeresis, resolusi, sensitivitas diterapkan pada motor stepper (unipolar/bipolar, microstepping) dan servo baris demi baris disertai alasan tiap langkah, dan hasil akhirnya ditafsirkan kembali ke bunyi soal — tidak berhenti pada angka.</p>
-  <ul>
-    <li>Soal tiruan: kerjakan kembali contoh dengan data pada motor stepper (unipolar/bipolar diganti; selesaikan sebelum membuka pembahasan.</li>
-    <li>Soal ubahan: tukar besaran yang ditanyakan pada motor stepper (unipolar/bipolar, microstepping) dan servo, lalu tunjukkan langkah mana yang berubah karenanya.</li>
-    <li>Soal penalaran: periksa pengerjaan teman yang disediakan di subbab ini, temukan baris pertamanya yang keliru, dan perbaiki dengan alasan tertulis.</li>
-  </ul>
+  <p>Motor DC $V=24$ V, $R_a=1{,}2\ \Omega$, $K_t=K_e=0{,}10$ N·m/A berputar pada $\omega=180$ rad/s. Hitung $E_b$, $I_a$, dan torsi poros. <em>Kunci singkat:</em> $E_b=18$ V; $I_a=5{,}0$ A; $T=0{,}50$ N·m.</p>
 
   <h4>Batas Cakupan</h4>
-  <p>Ruang lingkup subbab ini ialah pokok judulnya di dalam pendalaman: motor stepper (unipolar/bipolar, microstepping) dan servo. Ruang subbab berikutnya ("Pertanyaan terbuka terkait motor stepper (unipolar/bipolar, microstepping) dan servo") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
+  <p>Tidak membahas reaksi jangkar pada motor DC seri atau kompon tegangan tinggi.</p>
 
   <h4>Keterkaitan</h4>
-  <p>Sebagai subbab pembuka, motor stepper (unipolar/bipolar, microstepping) dan servo meletakkan bekal bagi seluruh rangkaian pendalaman: motor stepper (unipolar/bipolar, microstepping) dan servo. Ke depan, hasilnya diteruskan ke "Pertanyaan terbuka terkait motor stepper (unipolar/bipolar, microstepping) dan servo", yang memakai pokok ini sebagai langkah awal pengerjaannya. Pada peta cabang Kontrol Mekatronika dan Robotika, pokok ini bertumpu pada pakem aktuator mengubah sinyal kendali menjadi gerak mekanik dan menjadi prasyarat membaca pakem lain dalam bab yang sama.</p>
+  <p>Melanjutkan pembahasan <em>Kendali VFD skalar V/f versus kendali vektor</em>, subbab ini menjadi fondasi langsung untuk <em>Kecepatan tanpa beban dan arus stall</em>. <em>Sumber:</em> Hughes, A., &amp; Drury, B. (2019). <em>Electric Motors and Drives</em> (5th ed.). Newnes.</p>
+
+  <h4>Kesalahan umum</h4>
+  <p>Mencampur satuan $K_e$ (V/rpm) dan $K_t$ (N·m/A) seolah nilainya selalu identik tanpa konversi $2\pi/60$.</p>
 
   </details>
 
   <details>
-  <summary><h3>B. Pertanyaan terbuka terkait motor stepper (unipolar/bipolar, microstepping) dan servo</h3></summary>
+  <summary><h3>B. Kecepatan tanpa beban dan arus stall</h3></summary>
 
+  <p><strong>Catatan:</strong> Lingkup subbab ini meninjau kecepatan tanpa beban dan arus stall dalam konteks motor dc sikat dan motor bldc.</p>
   <p><strong>Brief:</strong></p>
 
   <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan motor stepper (unipolar/bipolar, microstepping) dan servo secara tepat dalam rangkaian pendalaman: motor stepper (unipolar/bipolar, microstepping) dan servo. Tujuan ini terukur dari langkah tertulis yang lengkap pada soal setara mengenai motor stepper (unipolar/bipolar — bukan dari jawaban akhir yang ditebak tanpa alasan.</p>
+  <p>Pembaca mampu menentukan titik ujung garis beban torsi-kecepatan motor DC dari data katalog sederhana.</p>
 
   <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok pertanyaan terbuka terkait motor stepper (unipolar/bipolar dalam pendalaman: motor stepper (unipolar/bipolar, microstepping) dan servo</li>
-    <li>Pokok microstepping) pada subbab ini</li>
-    <li>Pokok servo pada subbab ini</li>
-    <li>Kerangka: aktuator mengubah sinyal kendali menjadi gerak mekanik; dimensi hitung terkait: RTD Pt100 linear; termokopel berjangkauan suhu lebih lebar</li>
-    <li>Fokus bahasan: pengertian dan kedudukan pokok ini dalam babnya</li>
-  </ul>
+  <ul><li>Pokok bahasan utama mengenai kecepatan tanpa beban dan arus stall.</li><li>Verifikasi teknis: hitung $I_{\text{stall}}$ pada kondisi rotor terkunci ($\omega=0$).</li><li>Pencegahan kekeliruan: membiarkan motor tertahan stall pada tegangan penuh sehingga lilitan jangkar cepat terbakar akibat rugi $I^2R_a$.</li></ul>
 
   <h4>Definisi &amp; notasi</h4>
-  <p>Definisi kerja yang dipakai sejak subbab ini: motor stepper (unipolar/bipolar, microstepping) dan servo dipahami mengikuti pakem kelompok Sensor dan Aktuator — servo berumpan-balik tertutup; stepper umumnya terbuka. Unsur istilah yang menyusunnya (motor stepper (unipolar/bipolar; microstepping); servo) diurai lebih dulu, sebab kekeliruan pada pendalaman: motor stepper (unipolar/bipolar, microstepping) dan servo umumnya berawal dari istilah yang tertukar. Setiap lambang diperkenalkan bersama nama besaran dan satuannya, lalu dipertahankan maknanya sampai bab berakhir.</p>
+  <p>Arus stall $I_{\text{stall}} = V/R_a$, torsi stall $T_{\text{stall}} = K_t I_{\text{stall}}$, putaran tanpa beban $\omega_0 = V/K_e$.</p>
 
   <h4>Rumus &amp; prosedur</h4>
-  <p>Prosedur pada motor stepper (unipolar/bipolar, microstepping) dan servo bertumpu pada pakem kelompok ini: strain gauge: faktor gauge ±2 untuk foil logam. Setiap pemakaiannya ditulis sebagai urutan langkah yang dapat diperiksa ulang oleh pembaca lain.</p>
-  <ul>
-    <li>Tulis ulang soal motor stepper (unipolar/bipolar, microstepping) dan servo dengan kalimat sendiri: apa datanya, apa yang dicari.</li>
-    <li>Periksa syarat berlakunya pakem pada data tersebut dan tuliskan alasan pemilihan kaidahnya di tepi pengerjaan.</li>
-    <li>Kerjakan substitusi tahap demi tahap tanpa melompat baris, jaga konsistensi satuan dan tanda pada setiap baris.</li>
-    <li>Tutup dengan uji balik: cocokkan hasil terhadap taksiran awal dan terhadap bunyi pertanyaan semula.</li>
-  </ul>
+  <p>1. Hitung $I_{\text{stall}}$ pada kondisi rotor terkunci ($\omega=0$); 2. Tentukan gradien kurva $T(\omega)$; 3. Cek batas daya termal agar operasi jauh di bawah arus stall.</p>
 
   <h4>Contoh &amp; latihan</h4>
-  <p>Satu contoh penuh membuka subbab ini: dari situasi pendalaman: motor stepper (unipolar/bipolar, microstepping) dan servo diambil kasus yang memuat motor stepper (unipolar/bipolar, lalu motor stepper (unipolar/bipolar, microstepping) dan servo dikerjakan mengikuti pakem LVDT mengukur 0,25 mm sampai 250 mm tanpa gesekan inti sampai diperoleh hasil yang ditafsirkan maknanya dalam situasi tersebut.</p>
-  <ul>
-    <li>Latihan meniru: selesaikan kasus sejajar dengan mengganti data motor stepper (unipolar/bipolar dari contoh, tanpa mengubah urutan langkahnya.</li>
-    <li>Latihan mengubah: susun ulang kasusnya sehingga motor stepper (unipolar/bipolar, microstepping) dan servo harus dimulai dari besaran yang berbeda, dan jelaskan penyesuaian langkahnya.</li>
-    <li>Latihan menilai: bandingkan dua pengerjaan yang sama-sama sampai ke jawaban; tentukan mana yang alasannya sah dan tulis dasar penilaiannya.</li>
-  </ul>
+  <p>Motor 12 V memiliki $R_a=0{,}8\ \Omega$ dan $K_t=0{,}04$ N·m/A. Hitung arus dan torsi stall teoretis. <em>Kunci singkat:</em> $I_{\text{stall}}=15$ A; $T_{\text{stall}}=0{,}60$ N·m.</p>
 
   <h4>Batas Cakupan</h4>
-  <p>Di sini pendalaman: motor stepper (unipolar/bipolar, microstepping) dan servo dibatasi pada pokok judul subbab ini saja. Ruang subbab sebelumnya ("Batas keabsahan dan kegagalan model motor stepper (unipolar/bipolar, microstepping) dan servo") dan subbab berikutnya ("Sejarah singkat pemahaman tentang motor stepper (unipolar/bipolar, microstepping) dan servo") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
+  <p>Tidak membahas rugi gesekan bantalan pada kondisi tanpa beban aktual.</p>
 
   <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Batas keabsahan dan kegagalan model motor stepper (unipolar/bipolar, microstepping) dan servo" sebagai bekal masuk; tanpa bekal itu, motor stepper (unipolar/bipolar, microstepping) dan servo kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Sejarah singkat pemahaman tentang motor stepper (unipolar/bipolar, microstepping) dan servo", yang memakai pokok ini sebagai langkah awal pengerjaannya. Dalam susunan cabang Kontrol Mekatronika dan Robotika, subbab ini menempati simpul yang menghubungkan pendalaman: motor stepper (unipolar/bipolar, microstepping) dan servo dengan pakem aktuator mengubah sinyal kendali menjadi gerak mekanik; menguasainya membuat pakem-pakem tetangga dalam bab ini terbaca sebagai satu kesatuan.</p>
+  <p>Melanjutkan pembahasan <em>Persamaan tegangan balik EMF dan torsi motor DC</em>, subbab ini menjadi fondasi langsung untuk <em>Arsitektur BLDC inrunner, outrunner, dan komutasi enam langkah</em>. <em>Sumber:</em> Bolton, W. (2019). <em>Mechatronics</em> (7th ed.). Pearson.</p>
+
+  <h4>Kesalahan umum</h4>
+  <p>Membiarkan motor tertahan stall pada tegangan penuh sehingga lilitan jangkar cepat terbakar akibat rugi $I^2R_a$.</p>
 
   </details>
 
   <details>
-  <summary><h3>C. Sejarah singkat pemahaman tentang motor stepper (unipolar/bipolar, microstepping) dan servo</h3></summary>
+  <summary><h3>C. Arsitektur BLDC inrunner, outrunner, dan komutasi enam langkah</h3></summary>
 
+  <p><strong>Catatan:</strong> Lingkup subbab ini meninjau arsitektur bldc inrunner, outrunner, dan komutasi enam langkah dalam konteks motor dc sikat dan motor bldc.</p>
   <p><strong>Brief:</strong></p>
 
   <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan motor stepper (unipolar/bipolar, microstepping) dan servo secara tepat dalam rangkaian pendalaman: motor stepper (unipolar/bipolar, microstepping) dan servo. Tujuan ini terukur dari langkah tertulis yang lengkap pada soal setara mengenai motor stepper (unipolar/bipolar — bukan dari jawaban akhir yang ditebak tanpa alasan.</p>
+  <p>Pembaca mampu membandingkan geometri rotor dalam/luar serta urutan penyalaan enam sektor pada BLDC.</p>
 
   <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok sejarah singkat pemahaman tentang motor stepper (unipolar/bipolar dalam pendalaman: motor stepper (unipolar/bipolar, microstepping) dan servo</li>
-    <li>Pokok microstepping) pada subbab ini</li>
-    <li>Pokok servo pada subbab ini</li>
-    <li>Kerangka: aktuator mengubah sinyal kendali menjadi gerak mekanik; kerangka kerja terkait: LVDT mengukur 0,25 mm sampai 250 mm tanpa gesekan inti</li>
-    <li>Fokus bahasan: besaran penentu hasil pada pokok ini</li>
-  </ul>
+  <ul><li>Pokok bahasan utama mengenai arsitektur bldc inrunner, outrunner, dan komutasi enam langkah.</li><li>Verifikasi teknis: baca kombinasi 3 bit sensor Hall.</li><li>Pencegahan kekeliruan: membalik urutan kabel fasa motor tanpa menyelaraskan urutan kabel sensor Hall sehingga motor hanya bergetar dan menarik arus tinggi.</li></ul>
 
   <h4>Definisi &amp; notasi</h4>
-  <p>Pengertian pokok yang dikunci di subbab ini ialah motor stepper (unipolar/bipolar, microstepping) dan servo, dibaca persis dalam pakem kelompok Sensor dan Aktuator: servo berumpan-balik tertutup; stepper umumnya terbuka. Istilah penyusunnya — motor stepper (unipolar/bipolar; microstepping); servo — didefinisikan satu per satu sebelum dipakai, dan istilah yang mirip tetapi berlainan makna ditegaskan batasnya terhadap pokok tetangga di dalam pendalaman: motor stepper (unipolar/bipolar, microstepping) dan servo. Notasi serta singkatan ditulis lengkap saat pertama kali muncul (nama besaran, simbol, dan satuannya bila ada), kemudian dipakai secara konsisten sampai akhir bab; lambang yang sama tidak dibiarkan bergeser arti antar subbab.</p>
+  <p>Komutasi trapesium enam langkah berbasis tiga sensor Hall dengan resolusi sektor $60^\circ$ elektrik.</p>
 
   <h4>Rumus &amp; prosedur</h4>
-  <p>Rumus tumpuan subbab ini adalah pakem kelompok berikut: encoder inkremental menghitung pulsa; absolut membaca kode posisi. Hubungan itu dipakai hanya setelah syarat pada data terpenuhi, bukan dihafal lepas dari konteks motor stepper (unipolar/bipolar, microstepping) dan servo.</p>
-  <ul>
-    <li>Catat besaran yang diketahui dan yang ditanyakan pada motor stepper (unipolar/bipolar, microstepping) dan servo, lengkap dengan satuan dan tandanya.</li>
-    <li>Tentukan kaidah dari pakem di atas yang syaratnya cocok dengan data; bila syaratnya tidak terpenuhi, kembali ke definisi pada label sebelumnya.</li>
-    <li>Ganti nilai ke dalam rumus selangkah demi selangkah — satu baris untuk satu operasi — supaya titik kekeliruan mudah dilacak.</li>
-    <li>Periksa hasil dengan taksiran kasar dan dengan memasukkannya kembali ke hubungan awal; hasil baru diterima bila kedua pemeriksaan itu lolos.</li>
-  </ul>
+  <p>1. Baca kombinasi 3 bit sensor Hall; 2. Aktifkan dua fasa aktif (satu high-side, satu low-side) dan biarkan fasa ketiga mengambang; 3. Geser status setiap $60^\circ$ elektrik.</p>
 
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh yang dikerjakan sampai tuntas memakai sebuah soal terstruktur tentang pendalaman: motor stepper (unipolar/bipolar, microstepping) dan servo yang memuat motor stepper (unipolar/bipolar: diketahui dan ditanyakan ditulis lebih dulu, pakem aktuator mengubah sinyal kendali menjadi gerak mekanik diterapkan pada motor stepper (unipolar/bipolar, microstepping) dan servo baris demi baris disertai alasan tiap langkah, dan hasil akhirnya ditafsirkan kembali ke bunyi soal — tidak berhenti pada angka.</p>
-  <ul>
-    <li>Soal tiruan: kerjakan kembali contoh dengan data pada motor stepper (unipolar/bipolar diganti; selesaikan sebelum membuka pembahasan.</li>
-    <li>Soal ubahan: tukar besaran yang ditanyakan pada motor stepper (unipolar/bipolar, microstepping) dan servo, lalu tunjukkan langkah mana yang berubah karenanya.</li>
-    <li>Soal penalaran: periksa pengerjaan teman yang disediakan di subbab ini, temukan baris pertamanya yang keliru, dan perbaiki dengan alasan tertulis.</li>
-  </ul>
+  <p>BLDC 4 pasang kutub ($p_p=4$) menghasilkan 6 transisi Hall per siklus elektrik. Hitung jumlah transisi Hall per satu putaran mekanik penuh. <em>Kunci singkat:</em> $6 \times 4 = 24$ transisi/putaran.</p>
 
   <h4>Batas Cakupan</h4>
-  <p>Subbab ini hanya membahas pokok pada judulnya dalam pendalaman: motor stepper (unipolar/bipolar, microstepping) dan servo. Ruang subbab sebelumnya ("Pertanyaan terbuka terkait motor stepper (unipolar/bipolar, microstepping) dan servo") dan subbab berikutnya ("Perbandingan dengan pendekatan lain dalam motor stepper (unipolar/bipolar, microstepping) dan servo") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
+  <p>Tidak membahas kendali FOC sinusoidal untuk PMSM tegangan tinggi.</p>
 
   <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Pertanyaan terbuka terkait motor stepper (unipolar/bipolar, microstepping) dan servo" sebagai bekal masuk; tanpa bekal itu, motor stepper (unipolar/bipolar, microstepping) dan servo kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Perbandingan dengan pendekatan lain dalam motor stepper (unipolar/bipolar, microstepping) dan servo", yang memakai pokok ini sebagai langkah awal pengerjaannya. Pada peta cabang Kontrol Mekatronika dan Robotika, pokok ini bertumpu pada pakem strain gauge: faktor gauge ±2 untuk foil logam dan menjadi prasyarat membaca pakem lain dalam bab yang sama.</p>
+  <p>Melanjutkan pembahasan <em>Kecepatan tanpa beban dan arus stall</em>, subbab ini menjadi fondasi langsung untuk <em>Estimasi back-EMF untuk penggerak BLDC sensorless</em>. <em>Sumber:</em> Hughes, A., &amp; Drury, B. (2019). <em>Electric Motors and Drives</em> (5th ed.). Newnes.</p>
+
+  <h4>Kesalahan umum</h4>
+  <p>Membalik urutan kabel fasa motor tanpa menyelaraskan urutan kabel sensor Hall sehingga motor hanya bergetar dan menarik arus tinggi.</p>
 
   </details>
 
   <details>
-  <summary><h3>D. Perbandingan dengan pendekatan lain dalam motor stepper (unipolar/bipolar, microstepping) dan servo</h3></summary>
+  <summary><h3>D. Estimasi back-EMF untuk penggerak BLDC sensorless</h3></summary>
 
+  <p><strong>Catatan:</strong> Lingkup subbab ini meninjau estimasi back-emf untuk penggerak bldc sensorless dalam konteks motor dc sikat dan motor bldc.</p>
   <p><strong>Brief:</strong></p>
 
   <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan motor stepper (unipolar/bipolar, microstepping) dan servo secara tepat dalam rangkaian pendalaman: motor stepper (unipolar/bipolar, microstepping) dan servo. Tujuan ini terukur dari langkah tertulis yang lengkap pada soal setara mengenai motor stepper (unipolar/bipolar — bukan dari jawaban akhir yang ditebak tanpa alasan.</p>
+  <p>Pembaca mampu menjelaskan prinsip zero-crossing back-EMF pada fasa mengambang untuk menggantikan sensor Hall.</p>
 
   <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok perbandingan dengan pendekatan lain dalam motor stepper (unipolar/bipolar dalam pendalaman: motor stepper (unipolar/bipolar, microstepping) dan servo</li>
-    <li>Pokok microstepping) pada subbab ini</li>
-    <li>Pokok servo pada subbab ini</li>
-    <li>Kerangka: encoder inkremental menghitung pulsa; absolut membaca kode posisi; dimensi hitung terkait: servo berumpan-balik tertutup; stepper umumnya terbuka</li>
-    <li>Fokus bahasan: kesalahan tafsir yang paling sering muncul pada pokok ini</li>
-  </ul>
+  <ul><li>Pokok bahasan utama mengenai estimasi back-emf untuk penggerak bldc sensorless.</li><li>Verifikasi teknis: mulai dengan open-loop ramp dari diam agar EMF terdeteksi.</li><li>Pencegahan kekeliruan: mengandalkan zero-crossing sensorless untuk start beban tinggi dari diam tanpa urutan open-loop yang memadai.</li></ul>
 
   <h4>Definisi &amp; notasi</h4>
-  <p>Definisi kerja yang dipakai sejak subbab ini: motor stepper (unipolar/bipolar, microstepping) dan servo dipahami mengikuti pakem kelompok Sensor dan Aktuator — servo berumpan-balik tertutup; stepper umumnya terbuka. Pembaca dikenalkan pada kosakata pokoknya — motor stepper (unipolar/bipolar; microstepping); servo — beserta notasi penulisannya sebelum masuk ke pengerjaan. Bila satu lambang muncul dalam dua konteks di pendalaman: motor stepper (unipolar/bipolar, microstepping) dan servo, perbedaannya ditandai secara eksplisit agar tidak terbawa keliru ke subbab berikutnya.</p>
+  <p>Titik nol (zero-crossing) back-EMF terjadi tepat di tengah interval $60^\circ$, sehingga komutasi ditunda $30^\circ$ elektrik.</p>
 
   <h4>Rumus &amp; prosedur</h4>
-  <p>Prosedur pada motor stepper (unipolar/bipolar, microstepping) dan servo bertumpu pada pakem kelompok ini: LVDT mengukur 0,25 mm sampai 250 mm tanpa gesekan inti. Setiap pemakaiannya ditulis sebagai urutan langkah yang dapat diperiksa ulang oleh pembaca lain.</p>
-  <ul>
-    <li>Tulis ulang soal motor stepper (unipolar/bipolar, microstepping) dan servo dengan kalimat sendiri: apa datanya, apa yang dicari.</li>
-    <li>Periksa syarat berlakunya pakem pada data tersebut dan tuliskan alasan pemilihan kaidahnya di tepi pengerjaan.</li>
-    <li>Kerjakan substitusi tahap demi tahap tanpa melompat baris, jaga konsistensi satuan dan tanda pada setiap baris.</li>
-    <li>Tutup dengan uji balik: cocokkan hasil terhadap taksiran awal dan terhadap bunyi pertanyaan semula.</li>
-  </ul>
+  <p>1. Mulai dengan open-loop ramp dari diam agar EMF terdeteksi; 2. Deteksi perpotongan tegangan fasa mengambang terhadap titik netral virtual; 3. Terapkan penundaan $30^\circ$ elektrik.</p>
 
   <h4>Contoh &amp; latihan</h4>
-  <p>Satu contoh penuh membuka subbab ini: dari situasi pendalaman: motor stepper (unipolar/bipolar, microstepping) dan servo diambil kasus yang memuat motor stepper (unipolar/bipolar, lalu motor stepper (unipolar/bipolar, microstepping) dan servo dikerjakan mengikuti pakem strain gauge: faktor gauge ±2 untuk foil logam sampai diperoleh hasil yang ditafsirkan maknanya dalam situasi tersebut.</p>
-  <ul>
-    <li>Latihan meniru: selesaikan kasus sejajar dengan mengganti data motor stepper (unipolar/bipolar dari contoh, tanpa mengubah urutan langkahnya.</li>
-    <li>Latihan mengubah: susun ulang kasusnya sehingga motor stepper (unipolar/bipolar, microstepping) dan servo harus dimulai dari besaran yang berbeda, dan jelaskan penyesuaian langkahnya.</li>
-    <li>Latihan menilai: bandingkan dua pengerjaan yang sama-sama sampai ke jawaban; tentukan mana yang alasannya sah dan tulis dasar penilaiannya.</li>
-  </ul>
+  <p>Pada kecepatan elektrik $f_e=200$ Hz (periode $5$ ms), hitung waktu tunda $30^\circ$ elektrik setelah titik zero-crossing terdeteksi. <em>Kunci singkat:</em> $(30/360)\times 5\text{ ms}=0{,}417$ ms.</p>
 
   <h4>Batas Cakupan</h4>
-  <p>Ruang lingkup subbab ini ialah pokok judulnya di dalam pendalaman: motor stepper (unipolar/bipolar, microstepping) dan servo. Ruang subbab sebelumnya ("Sejarah singkat pemahaman tentang motor stepper (unipolar/bipolar, microstepping) dan servo") dan subbab berikutnya ("Sintesis sementara mengenai motor stepper (unipolar/bipolar, microstepping) dan servo") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
+  <p>Tidak membahas metode injeksi frekuensi tinggi (HFI) untuk kecepatan nol.</p>
 
   <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Sejarah singkat pemahaman tentang motor stepper (unipolar/bipolar, microstepping) dan servo" sebagai bekal masuk; tanpa bekal itu, motor stepper (unipolar/bipolar, microstepping) dan servo kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Sintesis sementara mengenai motor stepper (unipolar/bipolar, microstepping) dan servo", yang memakai pokok ini sebagai langkah awal pengerjaannya. Dalam susunan cabang Kontrol Mekatronika dan Robotika, subbab ini menempati simpul yang menghubungkan pendalaman: motor stepper (unipolar/bipolar, microstepping) dan servo dengan pakem RTD Pt100 linear; termokopel berjangkauan suhu lebih lebar; menguasainya membuat pakem-pakem tetangga dalam bab ini terbaca sebagai satu kesatuan.</p>
+  <p>Melanjutkan pembahasan <em>Arsitektur BLDC inrunner, outrunner, dan komutasi enam langkah</em>, subbab ini menjadi fondasi langsung untuk <em>Derau riak torsi dan peredaman getaran pada BLDC</em>. <em>Sumber:</em> Hughes, A., &amp; Drury, B. (2019). <em>Electric Motors and Drives</em> (5th ed.). Newnes.</p>
+
+  <h4>Kesalahan umum</h4>
+  <p>Mengandalkan zero-crossing sensorless untuk start beban tinggi dari diam tanpa urutan open-loop yang memadai.</p>
 
   </details>
 
   <details>
-  <summary><h3>E. Sintesis sementara mengenai motor stepper (unipolar/bipolar, microstepping) dan servo</h3></summary>
+  <summary><h3>E. Derau riak torsi dan peredaman getaran pada BLDC</h3></summary>
 
+  <p><strong>Catatan:</strong> Lingkup subbab ini meninjau derau riak torsi dan peredaman getaran pada bldc dalam konteks motor dc sikat dan motor bldc.</p>
   <p><strong>Brief:</strong></p>
 
   <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan motor stepper (unipolar/bipolar, microstepping) dan servo secara tepat dalam rangkaian pendalaman: motor stepper (unipolar/bipolar, microstepping) dan servo. Pada akhir subbab, pembaca sanggup membedakan motor stepper (unipolar/bipolar dari microstepping) dan memilih pendekatan yang tepat untuk masing-masing di dalam pendalaman: motor stepper (unipolar/bipolar, microstepping) dan servo.</p>
+  <p>Pembaca mampu mengidentifikasi penyebab riak torsi (torque ripple) serta teknik mitigasinya pada aplikasi presisi.</p>
 
   <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok sintesis sementara mengenai motor stepper (unipolar/bipolar dalam pendalaman: motor stepper (unipolar/bipolar, microstepping) dan servo</li>
-    <li>Pokok microstepping) pada subbab ini</li>
-    <li>Pokok servo pada subbab ini</li>
-    <li>Kerangka: aktuator mengubah sinyal kendali menjadi gerak mekanik; kerangka kerja terkait: sinyal standar 4-20 mA kebal gangguan dan putus terdeteksi</li>
-    <li>Fokus bahasan: butir yang diteruskan dari pokok ini ke subbab berikutnya</li>
-  </ul>
+  <ul><li>Pokok bahasan utama mengenai derau riak torsi dan peredaman getaran pada bldc.</li><li>Verifikasi teknis: pilih konstruksi stator slot-skewed atau motor slotless bila cogging kritis.</li><li>Pencegahan kekeliruan: menggunakan BLDC trapesium enam langkah murah pada sumbu optik presisi lalu mengira getaran berasal dari encoder.</li></ul>
 
   <h4>Definisi &amp; notasi</h4>
-  <p>Definisi kerja yang dipakai sejak subbab ini: motor stepper (unipolar/bipolar, microstepping) dan servo dipahami mengikuti pakem kelompok Sensor dan Aktuator — servo berumpan-balik tertutup; stepper umumnya terbuka. Unsur istilah yang menyusunnya (motor stepper (unipolar/bipolar; microstepping); servo) diurai lebih dulu, sebab kekeliruan pada pendalaman: motor stepper (unipolar/bipolar, microstepping) dan servo umumnya berawal dari istilah yang tertukar. Setiap lambang diperkenalkan bersama nama besaran dan satuannya, lalu dipertahankan maknanya sampai bab berakhir.</p>
+  <p>Cogging torque akibat reluktansi slot stator dan riak komutasi saat perpindahan arus antar-fasa.</p>
 
   <h4>Rumus &amp; prosedur</h4>
-  <p>Prosedur pada motor stepper (unipolar/bipolar, microstepping) dan servo bertumpu pada pakem kelompok ini: encoder inkremental menghitung pulsa; absolut membaca kode posisi. Setiap pemakaiannya ditulis sebagai urutan langkah yang dapat diperiksa ulang oleh pembaca lain.</p>
-  <ul>
-    <li>Tulis ulang soal motor stepper (unipolar/bipolar, microstepping) dan servo dengan kalimat sendiri: apa datanya, apa yang dicari.</li>
-    <li>Periksa syarat berlakunya pakem pada data tersebut dan tuliskan alasan pemilihan kaidahnya di tepi pengerjaan.</li>
-    <li>Kerjakan substitusi tahap demi tahap tanpa melompat baris, jaga konsistensi satuan dan tanda pada setiap baris.</li>
-    <li>Tutup dengan uji balik: cocokkan hasil terhadap taksiran awal dan terhadap bunyi pertanyaan semula.</li>
-  </ul>
+  <p>1. Pilih konstruksi stator slot-skewed atau motor slotless bila cogging kritis; 2. Tingkatkan frekuensi PWM di atas pita audio; 3. Evaluasi transisi dari enam-langkah ke FOC sinusoidal.</p>
 
   <h4>Contoh &amp; latihan</h4>
-  <p>Satu contoh penuh membuka subbab ini: dari situasi pendalaman: motor stepper (unipolar/bipolar, microstepping) dan servo diambil kasus yang memuat motor stepper (unipolar/bipolar, lalu motor stepper (unipolar/bipolar, microstepping) dan servo dikerjakan mengikuti pakem LVDT mengukur 0,25 mm sampai 250 mm tanpa gesekan inti sampai diperoleh hasil yang ditafsirkan maknanya dalam situasi tersebut.</p>
-  <ul>
-    <li>Latihan meniru: selesaikan kasus sejajar dengan mengganti data motor stepper (unipolar/bipolar dari contoh, tanpa mengubah urutan langkahnya.</li>
-    <li>Latihan mengubah: susun ulang kasusnya sehingga motor stepper (unipolar/bipolar, microstepping) dan servo harus dimulai dari besaran yang berbeda, dan jelaskan penyesuaian langkahnya.</li>
-    <li>Latihan menilai: bandingkan dua pengerjaan yang sama-sama sampai ke jawaban; tentukan mana yang alasannya sah dan tulis dasar penilaiannya.</li>
-  </ul>
+  <p>Aplikasi gimbal kamera mengeluhkan getaran pada frekuensi $6 f_e$. Jika putaran 300 rpm dengan 7 pasang kutub, hitung frekuensi gangguan riak. <em>Kunci singkat:</em> $f_e=35$ Hz; riak pada $210$ Hz.</p>
 
   <h4>Batas Cakupan</h4>
-  <p>Ruang lingkup subbab ini ialah pokok judulnya di dalam pendalaman: motor stepper (unipolar/bipolar, microstepping) dan servo. Ruang subbab sebelumnya ("Perbandingan dengan pendekatan lain dalam motor stepper (unipolar/bipolar, microstepping) dan servo") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
+  <p>Tidak mencakup perancangan filter mekanik berbasis elastomer khusus.</p>
 
   <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Perbandingan dengan pendekatan lain dalam motor stepper (unipolar/bipolar, microstepping) dan servo" sebagai bekal masuk; tanpa bekal itu, motor stepper (unipolar/bipolar, microstepping) dan servo kehilangan titik berangkatnya. Sebagai subbab penutup bab, pokok ini merangkum bekal pendalaman: motor stepper (unipolar/bipolar, microstepping) dan servo untuk dipakai pada bab berikutnya, "Sejarah perkembangan pemahaman tentang pemilihan dalam keluarga motor listrik (stepper versus servo". Dalam susunan cabang Kontrol Mekatronika dan Robotika, subbab ini menempati simpul yang menghubungkan pendalaman: motor stepper (unipolar/bipolar, microstepping) dan servo dengan pakem sinyal standar 4-20 mA kebal gangguan dan putus terdeteksi; menguasainya membuat pakem-pakem tetangga dalam bab ini terbaca sebagai satu kesatuan.</p>
+  <p>Melanjutkan pembahasan <em>Estimasi back-EMF untuk penggerak BLDC sensorless</em>, subbab ini menjadi fondasi langsung untuk <em>Sudut langkah penuh, jumlah kutub, dan resolusi mekanik</em>. <em>Sumber:</em> Bolton, W. (2019). <em>Mechatronics</em> (7th ed.). Pearson.</p>
+
+  <h4>Kesalahan umum</h4>
+  <p>Menggunakan BLDC trapesium enam langkah murah pada sumbu optik presisi lalu mengira getaran berasal dari encoder.</p>
 
   </details>
 
 </details>
 
 <details>
-<summary><h2>Bab 4: Sejarah perkembangan pemahaman tentang pemilihan dalam keluarga motor listrik (stepper versus servo</h2></summary>
+<summary><h2>Bab 4: Motor stepper unipolar, bipolar, dan microstepping</h2></summary>
 
-<p><em>Konteks bab:</em> Ruang lingkup bab ini adalah bagian dari buku "Motor Listrik untuk Mesin: AC, BLDC, Servo, dan Stepper" (Bidang Teknik Mesin, cabang Kontrol Mekatronika dan Robotika, kelompok Sensor dan Aktuator). Isi bab bergerak melalui mekanisme pemilihan dalam keluarga motor listrik (stepper versus servo langkah demi langkah; Bukti, data, dan contoh pendukung pemilihan dalam keluarga motor listrik (stepper versus servo; Penerapan pemilihan dalam keluarga motor listrik (stepper versus servo pada kasus nyata; Batas keabsahan dan kegagalan model pemilihan dalam keluarga motor listrik (stepper versus servo. Uraian lengkapnya mengikuti Batas Cakupan buku yang tertulis pada awal berkas, dengan sejarah perkembangan pemahaman tentang pemilihan dalam keluarga motor listrik (stepper versus servo sebagai benang merah bahasannya.</p>
+<p><strong>Catatan:</strong> Bab ini membahas Motor stepper unipolar, bipolar, dan microstepping secara runtut melalui: Sudut langkah penuh, jumlah kutub, dan resolusi mekanik, Topologi lilitan unipolar versus bipolar, Microstepping dan torsi inkremental per mikro-langkah, Resonansi mid-band dan strategi peredaman arus, Kurva pull-in, pull-out, dan pengaruh tegangan bus drive. Seluruh rumus dan contoh mengacu pada standar IEC/ISO dan literatur penggerak mesin baku.</p>
 
   <details>
-  <summary><h3>A. Mekanisme pemilihan dalam keluarga motor listrik (stepper versus servo langkah demi langkah</h3></summary>
+  <summary><h3>A. Sudut langkah penuh, jumlah kutub, dan resolusi mekanik</h3></summary>
 
+  <p><strong>Catatan:</strong> Lingkup subbab ini meninjau sudut langkah penuh, jumlah kutub, dan resolusi mekanik dalam konteks motor stepper unipolar, bipolar, dan microstepping.</p>
   <p><strong>Brief:</strong></p>
 
   <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan pemilihan dalam keluarga motor listrik (stepper versus servo secara tepat dalam rangkaian sejarah perkembangan pemahaman tentang pemilihan dalam keluarga motor listrik (stepper versus servo. Keberhasilan subbab ini tampak ketika pembaca mengerjakan ulang pokok pemilihan dalam keluarga motor listrik (stepper versus servo tanpa membuka contoh dan mampu menyebutkan syarat yang membuat pengerjaannya sah.</p>
+  <p>Pembaca mampu menghitung sudut langkah penuh dan jumlah langkah per putaran dari struktur gigi rotor.</p>
 
   <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok mekanisme pemilihan dalam keluarga motor listrik (stepper versus servo langkah demi langkah dalam sejarah perkembangan pemahaman tentang pemilihan dalam keluarga motor listrik (stepper versus servo</li>
-    <li>Kerangka: RTD Pt100 linear; termokopel berjangkauan suhu lebih lebar; kerangka kerja terkait: servo berumpan-balik tertutup; stepper umumnya terbuka</li>
-    <li>Fokus bahasan: pengertian dan kedudukan pokok ini dalam babnya</li>
-  </ul>
+  <ul><li>Pokok bahasan utama mengenai sudut langkah penuh, jumlah kutub, dan resolusi mekanik.</li><li>Verifikasi teknis: baca sudut langkah pada spesifikasi motor ($1{,}8^\circ$ atau $0{,}9^\circ$).</li><li>Pencegahan kekeliruan: mengasumsikan motor $0{,}9^\circ$ selalu menghasilkan torsi dua kali lebih besar daripada $1{,}8^\circ$ pada ukuran rangka sama.</li></ul>
 
   <h4>Definisi &amp; notasi</h4>
-  <p>Pengertian pokok yang dikunci di subbab ini ialah pemilihan dalam keluarga motor listrik (stepper versus servo, dibaca persis dalam pakem kelompok Sensor dan Aktuator: servo berumpan-balik tertutup; stepper umumnya terbuka. Istilah penyusunnya — pemilihan dalam keluarga motor listrik (stepper versus servo — didefinisikan satu per satu sebelum dipakai, dan istilah yang mirip tetapi berlainan makna ditegaskan batasnya terhadap pokok tetangga di dalam sejarah perkembangan pemahaman tentang pemilihan dalam keluarga motor listrik (stepper versus servo. Notasi serta singkatan ditulis lengkap saat pertama kali muncul (nama besaran, simbol, dan satuannya bila ada), kemudian dipakai secara konsisten sampai akhir bab; lambang yang sama tidak dibiarkan bergeser arti antar subbab.</p>
+  <p>Sudut langkah $\theta_s = 360^\circ / N_{\text{step}}$ dengan $N_{\text{step}} = 200$ untuk stepper hibrida standar $1{,}8^\circ$.</p>
 
   <h4>Rumus &amp; prosedur</h4>
-  <p>Rumus tumpuan subbab ini adalah pakem kelompok berikut: sinyal standar 4-20 mA kebal gangguan dan putus terdeteksi. Hubungan itu dipakai hanya setelah syarat pada data terpenuhi, bukan dihafal lepas dari konteks pemilihan dalam keluarga motor listrik (stepper versus servo.</p>
-  <ul>
-    <li>Catat besaran yang diketahui dan yang ditanyakan pada pemilihan dalam keluarga motor listrik (stepper versus servo, lengkap dengan satuan dan tandanya.</li>
-    <li>Tentukan kaidah dari pakem di atas yang syaratnya cocok dengan data; bila syaratnya tidak terpenuhi, kembali ke definisi pada label sebelumnya.</li>
-    <li>Ganti nilai ke dalam rumus selangkah demi selangkah — satu baris untuk satu operasi — supaya titik kekeliruan mudah dilacak.</li>
-    <li>Periksa hasil dengan taksiran kasar dan dengan memasukkannya kembali ke hubungan awal; hasil baru diterima bila kedua pemeriksaan itu lolos.</li>
-  </ul>
+  <p>1. Baca sudut langkah pada spesifikasi motor ($1{,}8^\circ$ atau $0{,}9^\circ$); 2. Hitung resolusi linear bersama pitch ulir $p_s$: $\Delta x = p_s / N_{\text{step}}$; 3. Verifikasi kebutuhan pengurangan gigi bila kurang halus.</p>
 
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh yang dikerjakan sampai tuntas memakai sebuah soal terstruktur tentang sejarah perkembangan pemahaman tentang pemilihan dalam keluarga motor listrik (stepper versus servo yang memuat pemilihan dalam keluarga motor listrik (stepper versus servo: diketahui dan ditanyakan ditulis lebih dulu, pakem strain gauge: faktor gauge ±2 untuk foil logam diterapkan pada pemilihan dalam keluarga motor listrik (stepper versus servo baris demi baris disertai alasan tiap langkah, dan hasil akhirnya ditafsirkan kembali ke bunyi soal — tidak berhenti pada angka.</p>
-  <ul>
-    <li>Soal tiruan: kerjakan kembali contoh dengan data pada pemilihan dalam keluarga motor listrik (stepper versus servo diganti; selesaikan sebelum membuka pembahasan.</li>
-    <li>Soal ubahan: tukar besaran yang ditanyakan pada pemilihan dalam keluarga motor listrik (stepper versus servo, lalu tunjukkan langkah mana yang berubah karenanya.</li>
-    <li>Soal penalaran: periksa pengerjaan teman yang disediakan di subbab ini, temukan baris pertamanya yang keliru, dan perbaiki dengan alasan tertulis.</li>
-  </ul>
+  <p>Stepper $1{,}8^\circ$ memutar ball screw ber-pitch $p_s=5$ mm secara langsung. Hitung perpindahan linear per langkah penuh. <em>Kunci singkat:</em> $5/200=0{,}025$ mm ($25\ \mu$m/langkah).</p>
 
   <h4>Batas Cakupan</h4>
-  <p>Ruang lingkup subbab ini ialah pokok judulnya di dalam sejarah perkembangan pemahaman tentang pemilihan dalam keluarga motor listrik (stepper versus servo. Ruang subbab berikutnya ("Bukti, data, dan contoh pendukung pemilihan dalam keluarga motor listrik (stepper versus servo") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
+  <p>Tidak membahas motor stepper reluktansi variabel (VR) tiga fasa lama.</p>
 
   <h4>Keterkaitan</h4>
-  <p>Sebagai subbab pembuka, pemilihan dalam keluarga motor listrik (stepper versus servo meletakkan bekal bagi seluruh rangkaian sejarah perkembangan pemahaman tentang pemilihan dalam keluarga motor listrik (stepper versus servo. Ke depan, hasilnya diteruskan ke "Bukti, data, dan contoh pendukung pemilihan dalam keluarga motor listrik (stepper versus servo", yang memakai pokok ini sebagai langkah awal pengerjaannya. Pada peta cabang Kontrol Mekatronika dan Robotika, pokok ini bertumpu pada pakem karakteristik statis: linearitas, histeresis, resolusi, sensitivitas dan menjadi prasyarat membaca pakem lain dalam bab yang sama.</p>
+  <p>Melanjutkan pembahasan <em>Derau riak torsi dan peredaman getaran pada BLDC</em>, subbab ini menjadi fondasi langsung untuk <em>Topologi lilitan unipolar versus bipolar</em>. <em>Sumber:</em> Kenjo, T., &amp; Sugawara, A. (1994). <em>Stepping Motors and Their Microprocessor Controls</em> (2nd ed.). Oxford University Press.</p>
 
   <h4>Kesalahan umum</h4>
-  <p>Kekeliruan yang paling sering muncul pada pemilihan dalam keluarga motor listrik (stepper versus servo ialah melompat ke hitungan sebelum memeriksa syarat kaidah yang dipakai (sinyal standar 4-20 mA kebal gangguan dan putus terdeteksi); hasilnya tampak rapi padahal tidak berlaku. Subbab ini menandai titik periksa syarat itu secara eksplisit dan menampilkan satu pengerjaan keliru yang lalu diperbaiki baris demi baris.</p>
+  <p>Mengasumsikan motor $0{,}9^\circ$ selalu menghasilkan torsi dua kali lebih besar daripada $1{,}8^\circ$ pada ukuran rangka sama.</p>
 
   </details>
 
   <details>
-  <summary><h3>B. Bukti, data, dan contoh pendukung pemilihan dalam keluarga motor listrik (stepper versus servo</h3></summary>
+  <summary><h3>B. Topologi lilitan unipolar versus bipolar</h3></summary>
 
+  <p><strong>Catatan:</strong> Lingkup subbab ini meninjau topologi lilitan unipolar versus bipolar dalam konteks motor stepper unipolar, bipolar, dan microstepping.</p>
   <p><strong>Brief:</strong></p>
 
   <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan pemilihan dalam keluarga motor listrik (stepper versus servo secara tepat dalam rangkaian sejarah perkembangan pemahaman tentang pemilihan dalam keluarga motor listrik (stepper versus servo. Pada akhir subbab, pembaca sanggup membedakan pemilihan dalam keluarga motor listrik (stepper versus servo dari pokok tetangga dalam bab yang sama dan memilih pendekatan yang tepat untuk masing-masing di dalam sejarah perkembangan pemahaman tentang pemilihan dalam keluarga motor listrik (stepper versus servo.</p>
+  <p>Pembaca mampu membandingkan konfigurasi 4-kawat, 6-kawat, dan 8-kawat serta pemanfaatan tembaga stator.</p>
 
   <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok bukti dalam sejarah perkembangan pemahaman tentang pemilihan dalam keluarga motor listrik (stepper versus servo</li>
-    <li>Pokok data pada subbab ini</li>
-    <li>Pokok dan contoh pendukung pemilihan dalam keluarga motor listrik (stepper versus servo pada subbab ini</li>
-    <li>Kerangka: servo berumpan-balik tertutup; stepper umumnya terbuka; kerangka kerja terkait: strain gauge: faktor gauge ±2 untuk foil logam</li>
-    <li>Fokus bahasan: butir yang diteruskan dari pokok ini ke subbab berikutnya</li>
-  </ul>
+  <ul><li>Pokok bahasan utama mengenai topologi lilitan unipolar versus bipolar.</li><li>Verifikasi teknis: identifikasi jumlah kabel dan resistansi antar-ujung.</li><li>Pencegahan kekeliruan: menyambung kabel center-tap stepper 6-kawat ke driver bipolar sehingga setengah lilitan tidak terpakai.</li></ul>
 
   <h4>Definisi &amp; notasi</h4>
-  <p>Pengertian pokok yang dikunci di subbab ini ialah pemilihan dalam keluarga motor listrik (stepper versus servo, dibaca persis dalam pakem kelompok Sensor dan Aktuator: servo berumpan-balik tertutup; stepper umumnya terbuka. Istilah penyusunnya — pemilihan dalam keluarga motor listrik (stepper versus servo — didefinisikan satu per satu sebelum dipakai, dan istilah yang mirip tetapi berlainan makna ditegaskan batasnya terhadap pokok tetangga di dalam sejarah perkembangan pemahaman tentang pemilihan dalam keluarga motor listrik (stepper versus servo. Notasi serta singkatan ditulis lengkap saat pertama kali muncul (nama besaran, simbol, dan satuannya bila ada), kemudian dipakai secara konsisten sampai akhir bab; lambang yang sama tidak dibiarkan bergeser arti antar subbab.</p>
+  <p>Unipolar hanya mengalirkan arus pada setengah lilitan tiap fasa; bipolar menggunakan jembatan-H penuh pada seluruh lilitan.</p>
 
   <h4>Rumus &amp; prosedur</h4>
-  <p>Rumus tumpuan subbab ini adalah pakem kelompok berikut: strain gauge: faktor gauge ±2 untuk foil logam. Hubungan itu dipakai hanya setelah syarat pada data terpenuhi, bukan dihafal lepas dari konteks pemilihan dalam keluarga motor listrik (stepper versus servo.</p>
-  <ul>
-    <li>Catat besaran yang diketahui dan yang ditanyakan pada pemilihan dalam keluarga motor listrik (stepper versus servo, lengkap dengan satuan dan tandanya.</li>
-    <li>Tentukan kaidah dari pakem di atas yang syaratnya cocok dengan data; bila syaratnya tidak terpenuhi, kembali ke definisi pada label sebelumnya.</li>
-    <li>Ganti nilai ke dalam rumus selangkah demi selangkah — satu baris untuk satu operasi — supaya titik kekeliruan mudah dilacak.</li>
-    <li>Periksa hasil dengan taksiran kasar dan dengan memasukkannya kembali ke hubungan awal; hasil baru diterima bila kedua pemeriksaan itu lolos.</li>
-  </ul>
+  <p>1. Identifikasi jumlah kabel dan resistansi antar-ujung; 2. Gunakan jembatan-H ganda (bipolar) untuk torsi lebih tinggi sekitar $\sqrt{2}$ kali pada disipasi daya sama; 3. Sambungkan kumparan 8-kawat seri atau paralel sesuai batas tegangan drive.</p>
 
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh yang dikerjakan sampai tuntas memakai sebuah soal terstruktur tentang sejarah perkembangan pemahaman tentang pemilihan dalam keluarga motor listrik (stepper versus servo yang memuat pemilihan dalam keluarga motor listrik (stepper versus servo: diketahui dan ditanyakan ditulis lebih dulu, pakem RTD Pt100 linear; termokopel berjangkauan suhu lebih lebar diterapkan pada pemilihan dalam keluarga motor listrik (stepper versus servo baris demi baris disertai alasan tiap langkah, dan hasil akhirnya ditafsirkan kembali ke bunyi soal — tidak berhenti pada angka.</p>
-  <ul>
-    <li>Soal tiruan: kerjakan kembali contoh dengan data pada pemilihan dalam keluarga motor listrik (stepper versus servo diganti; selesaikan sebelum membuka pembahasan.</li>
-    <li>Soal ubahan: tukar besaran yang ditanyakan pada pemilihan dalam keluarga motor listrik (stepper versus servo, lalu tunjukkan langkah mana yang berubah karenanya.</li>
-    <li>Soal penalaran: periksa pengerjaan teman yang disediakan di subbab ini, temukan baris pertamanya yang keliru, dan perbaiki dengan alasan tertulis.</li>
-  </ul>
+  <p>Stepper bipolar memiliki resistansi lilitan seri $R=4{,}0\ \Omega$ dan arus rating $1{,}5$ A. Hitung tegangan DC minimum untuk mempertahankan arus statis dan rugi tembaga dua fasa aktif. <em>Kunci singkat:</em> $V_{\text{statis}}=6{,}0$ V; $P=18$ W.</p>
 
   <h4>Batas Cakupan</h4>
-  <p>Subbab ini hanya membahas pokok pada judulnya dalam sejarah perkembangan pemahaman tentang pemilihan dalam keluarga motor listrik (stepper versus servo. Ruang subbab sebelumnya ("Mekanisme pemilihan dalam keluarga motor listrik (stepper versus servo langkah demi langkah") dan subbab berikutnya ("Penerapan pemilihan dalam keluarga motor listrik (stepper versus servo pada kasus nyata") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
+  <p>Tidak mencakup perancangan driver diskrit MOSFET jembatan-H dari komponen dasar.</p>
 
   <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Mekanisme pemilihan dalam keluarga motor listrik (stepper versus servo langkah demi langkah" sebagai bekal masuk; tanpa bekal itu, pemilihan dalam keluarga motor listrik (stepper versus servo kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Penerapan pemilihan dalam keluarga motor listrik (stepper versus servo pada kasus nyata", yang memakai pokok ini sebagai langkah awal pengerjaannya. Pada peta cabang Kontrol Mekatronika dan Robotika, pokok ini bertumpu pada pakem aktuator mengubah sinyal kendali menjadi gerak mekanik dan menjadi prasyarat membaca pakem lain dalam bab yang sama.</p>
-
-  </details>
-
-  <details>
-  <summary><h3>C. Penerapan pemilihan dalam keluarga motor listrik (stepper versus servo pada kasus nyata</h3></summary>
-
-  <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan pemilihan dalam keluarga motor listrik (stepper versus servo secara tepat dalam rangkaian sejarah perkembangan pemahaman tentang pemilihan dalam keluarga motor listrik (stepper versus servo. Tujuan ini terukur dari langkah tertulis yang lengkap pada soal setara mengenai pemilihan dalam keluarga motor listrik (stepper versus servo — bukan dari jawaban akhir yang ditebak tanpa alasan.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok penerapan pemilihan dalam keluarga motor listrik (stepper versus servo pada kasus nyata dalam sejarah perkembangan pemahaman tentang pemilihan dalam keluarga motor listrik (stepper versus servo</li>
-    <li>Kerangka: sinyal standar 4-20 mA kebal gangguan dan putus terdeteksi; dimensi hitung terkait: RTD Pt100 linear; termokopel berjangkauan suhu lebih lebar</li>
-    <li>Fokus bahasan: kesalahan tafsir yang paling sering muncul pada pokok ini</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Definisi kerja yang dipakai sejak subbab ini: pemilihan dalam keluarga motor listrik (stepper versus servo dipahami mengikuti pakem kelompok Sensor dan Aktuator — servo berumpan-balik tertutup; stepper umumnya terbuka. Pembaca dikenalkan pada kosakata pokoknya — pemilihan dalam keluarga motor listrik (stepper versus servo — beserta notasi penulisannya sebelum masuk ke pengerjaan. Bila satu lambang muncul dalam dua konteks di sejarah perkembangan pemahaman tentang pemilihan dalam keluarga motor listrik (stepper versus servo, perbedaannya ditandai secara eksplisit agar tidak terbawa keliru ke subbab berikutnya.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Prosedur pada pemilihan dalam keluarga motor listrik (stepper versus servo bertumpu pada pakem kelompok ini: karakteristik statis: linearitas, histeresis, resolusi, sensitivitas. Setiap pemakaiannya ditulis sebagai urutan langkah yang dapat diperiksa ulang oleh pembaca lain.</p>
-  <ul>
-    <li>Tulis ulang soal pemilihan dalam keluarga motor listrik (stepper versus servo dengan kalimat sendiri: apa datanya, apa yang dicari.</li>
-    <li>Periksa syarat berlakunya pakem pada data tersebut dan tuliskan alasan pemilihan kaidahnya di tepi pengerjaan.</li>
-    <li>Kerjakan substitusi tahap demi tahap tanpa melompat baris, jaga konsistensi satuan dan tanda pada setiap baris.</li>
-    <li>Tutup dengan uji balik: cocokkan hasil terhadap taksiran awal dan terhadap bunyi pertanyaan semula.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Satu contoh penuh membuka subbab ini: dari situasi sejarah perkembangan pemahaman tentang pemilihan dalam keluarga motor listrik (stepper versus servo diambil kasus yang memuat pemilihan dalam keluarga motor listrik (stepper versus servo, lalu pemilihan dalam keluarga motor listrik (stepper versus servo dikerjakan mengikuti pakem LVDT mengukur 0,25 mm sampai 250 mm tanpa gesekan inti sampai diperoleh hasil yang ditafsirkan maknanya dalam situasi tersebut.</p>
-  <ul>
-    <li>Latihan meniru: selesaikan kasus sejajar dengan mengganti data pemilihan dalam keluarga motor listrik (stepper versus servo dari contoh, tanpa mengubah urutan langkahnya.</li>
-    <li>Latihan mengubah: susun ulang kasusnya sehingga pemilihan dalam keluarga motor listrik (stepper versus servo harus dimulai dari besaran yang berbeda, dan jelaskan penyesuaian langkahnya.</li>
-    <li>Latihan menilai: bandingkan dua pengerjaan yang sama-sama sampai ke jawaban; tentukan mana yang alasannya sah dan tulis dasar penilaiannya.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Subbab ini hanya membahas pokok pada judulnya dalam sejarah perkembangan pemahaman tentang pemilihan dalam keluarga motor listrik (stepper versus servo. Ruang subbab sebelumnya ("Bukti, data, dan contoh pendukung pemilihan dalam keluarga motor listrik (stepper versus servo") dan subbab berikutnya ("Batas keabsahan dan kegagalan model pemilihan dalam keluarga motor listrik (stepper versus servo") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Bukti, data, dan contoh pendukung pemilihan dalam keluarga motor listrik (stepper versus servo" sebagai bekal masuk; tanpa bekal itu, pemilihan dalam keluarga motor listrik (stepper versus servo kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Batas keabsahan dan kegagalan model pemilihan dalam keluarga motor listrik (stepper versus servo", yang memakai pokok ini sebagai langkah awal pengerjaannya. Dalam susunan cabang Kontrol Mekatronika dan Robotika, subbab ini menempati simpul yang menghubungkan sejarah perkembangan pemahaman tentang pemilihan dalam keluarga motor listrik (stepper versus servo dengan pakem strain gauge: faktor gauge ±2 untuk foil logam; menguasainya membuat pakem-pakem tetangga dalam bab ini terbaca sebagai satu kesatuan.</p>
+  <p>Melanjutkan pembahasan <em>Sudut langkah penuh, jumlah kutub, dan resolusi mekanik</em>, subbab ini menjadi fondasi langsung untuk <em>Microstepping dan torsi inkremental per mikro-langkah</em>. <em>Sumber:</em> Kenjo, T., &amp; Sugawara, A. (1994). <em>Stepping Motors and Their Microprocessor Controls</em> (2nd ed.). Oxford University Press.</p>
 
   <h4>Kesalahan umum</h4>
-  <p>Pada pemilihan dalam keluarga motor listrik (stepper versus servo, kekeliruan khas pembaca adalah tertukar antara pemilihan dalam keluarga motor listrik (stepper versus servo dan pokok tetangga dalam bab yang sama, serta lalai menuliskan satuan atau tanda pada hasil antara. Karena itu subbab ini meletakkan dua pengerjaan berdampingan — yang keliru dan yang benar — dan meminta pembaca menemukan baris pertama yang menyimpang sebelum membaca perbaikannya.</p>
+  <p>Menyambung kabel center-tap stepper 6-kawat ke driver bipolar sehingga setengah lilitan tidak terpakai.</p>
 
   </details>
 
   <details>
-  <summary><h3>D. Batas keabsahan dan kegagalan model pemilihan dalam keluarga motor listrik (stepper versus servo</h3></summary>
+  <summary><h3>C. Microstepping dan torsi inkremental per mikro-langkah</h3></summary>
 
+  <p><strong>Catatan:</strong> Lingkup subbab ini meninjau microstepping dan torsi inkremental per mikro-langkah dalam konteks motor stepper unipolar, bipolar, dan microstepping.</p>
   <p><strong>Brief:</strong></p>
 
   <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan pemilihan dalam keluarga motor listrik (stepper versus servo secara tepat dalam rangkaian sejarah perkembangan pemahaman tentang pemilihan dalam keluarga motor listrik (stepper versus servo. Tujuan ini terukur dari langkah tertulis yang lengkap pada soal setara mengenai pemilihan dalam keluarga motor listrik (stepper versus servo — bukan dari jawaban akhir yang ditebak tanpa alasan.</p>
+  <p>Pembaca mampu menghitung torsi aktual per mikro-langkah agar tidak terkecoh oleh klaim resolusi tinggi driver.</p>
 
   <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok batas keabsahan dalam sejarah perkembangan pemahaman tentang pemilihan dalam keluarga motor listrik (stepper versus servo</li>
-    <li>Pokok kegagalan model pemilihan dalam keluarga motor listrik (stepper versus servo pada subbab ini</li>
-    <li>Kerangka: encoder inkremental menghitung pulsa; absolut membaca kode posisi; dimensi hitung terkait: LVDT mengukur 0,25 mm sampai 250 mm tanpa gesekan inti</li>
-    <li>Fokus bahasan: pengertian dan kedudukan pokok ini dalam babnya</li>
-  </ul>
+  <ul><li>Pokok bahasan utama mengenai microstepping dan torsi inkremental per mikro-langkah.</li><li>Verifikasi teknis: hitung sudut mikro-langkah $\Delta\theta = \theta_s/\mu$.</li><li>Pencegahan kekeliruan: mengharapkan akurasi posisi absolut sebesar $1/256$ langkah penuh tanpa mempertimbangkan gesekan dan kekakuan beban.</li></ul>
 
   <h4>Definisi &amp; notasi</h4>
-  <p>Definisi kerja yang dipakai sejak subbab ini: pemilihan dalam keluarga motor listrik (stepper versus servo dipahami mengikuti pakem kelompok Sensor dan Aktuator — servo berumpan-balik tertutup; stepper umumnya terbuka. Unsur istilah yang menyusunnya (pemilihan dalam keluarga motor listrik (stepper versus servo) diurai lebih dulu, sebab kekeliruan pada sejarah perkembangan pemahaman tentang pemilihan dalam keluarga motor listrik (stepper versus servo umumnya berawal dari istilah yang tertukar. Setiap lambang diperkenalkan bersama nama besaran dan satuannya, lalu dipertahankan maknanya sampai bab berakhir.</p>
+  <p>Torsi inkremental $T_{\text{inc}} = T_h \sin(\theta_s / \mu)$ dengan $\mu$ faktor microstepping dan $T_h$ holding torque.</p>
 
   <h4>Rumus &amp; prosedur</h4>
-  <p>Prosedur pada pemilihan dalam keluarga motor listrik (stepper versus servo bertumpu pada pakem kelompok ini: aktuator mengubah sinyal kendali menjadi gerak mekanik. Setiap pemakaiannya ditulis sebagai urutan langkah yang dapat diperiksa ulang oleh pembaca lain.</p>
-  <ul>
-    <li>Tulis ulang soal pemilihan dalam keluarga motor listrik (stepper versus servo dengan kalimat sendiri: apa datanya, apa yang dicari.</li>
-    <li>Periksa syarat berlakunya pakem pada data tersebut dan tuliskan alasan pemilihan kaidahnya di tepi pengerjaan.</li>
-    <li>Kerjakan substitusi tahap demi tahap tanpa melompat baris, jaga konsistensi satuan dan tanda pada setiap baris.</li>
-    <li>Tutup dengan uji balik: cocokkan hasil terhadap taksiran awal dan terhadap bunyi pertanyaan semula.</li>
-  </ul>
+  <p>1. Hitung sudut mikro-langkah $\Delta\theta = \theta_s/\mu$; 2. Evaluasi faktor $\sin(\Delta\theta)$ terhadap holding torque; 3. Bandingkan $T_{\text{inc}}$ dengan torsi gesek statis mekanisme.</p>
 
   <h4>Contoh &amp; latihan</h4>
-  <p>Satu contoh penuh membuka subbab ini: dari situasi sejarah perkembangan pemahaman tentang pemilihan dalam keluarga motor listrik (stepper versus servo diambil kasus yang memuat pemilihan dalam keluarga motor listrik (stepper versus servo, lalu pemilihan dalam keluarga motor listrik (stepper versus servo dikerjakan mengikuti pakem LVDT mengukur 0,25 mm sampai 250 mm tanpa gesekan inti sampai diperoleh hasil yang ditafsirkan maknanya dalam situasi tersebut.</p>
-  <ul>
-    <li>Latihan meniru: selesaikan kasus sejajar dengan mengganti data pemilihan dalam keluarga motor listrik (stepper versus servo dari contoh, tanpa mengubah urutan langkahnya.</li>
-    <li>Latihan mengubah: susun ulang kasusnya sehingga pemilihan dalam keluarga motor listrik (stepper versus servo harus dimulai dari besaran yang berbeda, dan jelaskan penyesuaian langkahnya.</li>
-    <li>Latihan menilai: bandingkan dua pengerjaan yang sama-sama sampai ke jawaban; tentukan mana yang alasannya sah dan tulis dasar penilaiannya.</li>
-  </ul>
+  <p>Stepper $1{,}8^\circ$ memiliki $T_h=1{,}2$ N·m dan dijalankan dengan $\mu=16$ microstepping. Hitung torsi inkremental maksimum untuk satu mikro-langkah. <em>Kunci singkat:</em> $T_{\text{inc}}=1{,}2\sin(0{,}1125^\circ)\approx 0{,}00236$ N·m.</p>
 
   <h4>Batas Cakupan</h4>
-  <p>Di sini sejarah perkembangan pemahaman tentang pemilihan dalam keluarga motor listrik (stepper versus servo dibatasi pada pokok judul subbab ini saja. Ruang subbab sebelumnya ("Penerapan pemilihan dalam keluarga motor listrik (stepper versus servo pada kasus nyata") dan subbab berikutnya ("Salah tafsir yang lazim mengenai pemilihan dalam keluarga motor listrik (stepper versus servo") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
+  <p>Tidak membahas kompensasi tabel gelombang sinus non-linier khusus ASIC.</p>
 
   <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Penerapan pemilihan dalam keluarga motor listrik (stepper versus servo pada kasus nyata" sebagai bekal masuk; tanpa bekal itu, pemilihan dalam keluarga motor listrik (stepper versus servo kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Salah tafsir yang lazim mengenai pemilihan dalam keluarga motor listrik (stepper versus servo", yang memakai pokok ini sebagai langkah awal pengerjaannya. Dalam susunan cabang Kontrol Mekatronika dan Robotika, subbab ini menempati simpul yang menghubungkan sejarah perkembangan pemahaman tentang pemilihan dalam keluarga motor listrik (stepper versus servo dengan pakem strain gauge: faktor gauge ±2 untuk foil logam; menguasainya membuat pakem-pakem tetangga dalam bab ini terbaca sebagai satu kesatuan.</p>
-
-  </details>
-
-  <details>
-  <summary><h3>E. Salah tafsir yang lazim mengenai pemilihan dalam keluarga motor listrik (stepper versus servo</h3></summary>
-
-  <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan pemilihan dalam keluarga motor listrik (stepper versus servo secara tepat dalam rangkaian sejarah perkembangan pemahaman tentang pemilihan dalam keluarga motor listrik (stepper versus servo. Pembaca dinyatakan tuntas bila sanggup memeriksa kewajaran hasil pemilihan dalam keluarga motor listrik (stepper versus servo dan menunjukkan letak kekeliruan pada pengerjaan yang sengaja dibuat menyimpang.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok salah tafsir yang lazim mengenai pemilihan dalam keluarga motor listrik (stepper versus servo dalam sejarah perkembangan pemahaman tentang pemilihan dalam keluarga motor listrik (stepper versus servo</li>
-    <li>Kerangka: RTD Pt100 linear; termokopel berjangkauan suhu lebih lebar; kerangka kerja terkait: servo berumpan-balik tertutup; stepper umumnya terbuka</li>
-    <li>Fokus bahasan: cara memeriksa kebenaran hasil pada pokok ini</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Subbab ini membuka dengan menegaskan arti pemilihan dalam keluarga motor listrik (stepper versus servo sebagaimana dirumuskan pakem kelompok Sensor dan Aktuator: servo berumpan-balik tertutup; stepper umumnya terbuka. Unsur istilah yang menyusunnya (pemilihan dalam keluarga motor listrik (stepper versus servo) diurai lebih dulu, sebab kekeliruan pada sejarah perkembangan pemahaman tentang pemilihan dalam keluarga motor listrik (stepper versus servo umumnya berawal dari istilah yang tertukar. Setiap lambang diperkenalkan bersama nama besaran dan satuannya, lalu dipertahankan maknanya sampai bab berakhir.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Kaidah hitung yang mengatur pemilihan dalam keluarga motor listrik (stepper versus servo diringkas oleh pakem kelompok berikut: aktuator mengubah sinyal kendali menjadi gerak mekanik. Subbab ini menurunkan kaidah itu dari definisi, lalu memakainya dalam prosedur baku berikut.</p>
-  <ul>
-    <li>Berangkat dari definisi pemilihan dalam keluarga motor listrik (stepper versus servo pada label sebelumnya, tuliskan hubungan yang menghubungkan besaran diketahui dengan yang ditanyakan.</li>
-    <li>Susun data ke bentuk yang diminta kaidah (samakan satuan, rapikan tanda, kelompokkan suku sejenis bila ada).</li>
-    <li>Jalankan prosedur baris demi baris; di setiap pergantian baris, sebutkan kaidah yang dipakai agar pengerjaan dapat diaudit.</li>
-    <li>Nilai hasil dengan dua cara: taksiran kewajaran dan pengerjaan balik dari jawaban menuju data awal.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Contoh terpandu pada subbab ini menuntaskan satu kasus pemilihan dalam keluarga motor listrik (stepper versus servo dari awal sampai akhir: rumusan soal, penerapan pakem LVDT mengukur 0,25 mm sampai 250 mm tanpa gesekan inti pada pemilihan dalam keluarga motor listrik (stepper versus servo, sampai penafsiran hasil — setiap baris hitungan diberi keterangan kaidah yang sedang dipakai.</p>
-  <ul>
-    <li>Kerjakan soal dengan pola contoh tetapi data pemilihan dalam keluarga motor listrik (stepper versus servo yang baru; kunci hanya memuat hasil akhir, jadi langkah harus ditulis lengkap.</li>
-    <li>Buat satu soal setara tentang pemilihan dalam keluarga motor listrik (stepper versus servo dari konteks bab ini, tukarkan dengan pembaca lain, dan nilai pengerjaannya memakai daftar periksa subbab ini.</li>
-    <li>Tutup subbab dengan satu soal campuran yang memadukan subbab ini dengan subbab sebelumnya dalam bab yang sama.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Di sini sejarah perkembangan pemahaman tentang pemilihan dalam keluarga motor listrik (stepper versus servo dibatasi pada pokok judul subbab ini saja. Ruang subbab sebelumnya ("Batas keabsahan dan kegagalan model pemilihan dalam keluarga motor listrik (stepper versus servo") dan subbab berikutnya ("Pertanyaan terbuka terkait pemilihan dalam keluarga motor listrik (stepper versus servo") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Batas keabsahan dan kegagalan model pemilihan dalam keluarga motor listrik (stepper versus servo" sebagai bekal masuk; tanpa bekal itu, pemilihan dalam keluarga motor listrik (stepper versus servo kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Pertanyaan terbuka terkait pemilihan dalam keluarga motor listrik (stepper versus servo", yang memakai pokok ini sebagai langkah awal pengerjaannya. Kedudukan subbab ini pada cabang Kontrol Mekatronika dan Robotika ditopang oleh pakem encoder inkremental menghitung pulsa; absolut membaca kode posisi; dari simpul itulah jalur belajar diteruskan ke pokok lain yang memakai hasil pemilihan dalam keluarga motor listrik (stepper versus servo sebagai bahan mentahnya.</p>
+  <p>Melanjutkan pembahasan <em>Topologi lilitan unipolar versus bipolar</em>, subbab ini menjadi fondasi langsung untuk <em>Resonansi mid-band dan strategi peredaman arus</em>. <em>Sumber:</em> Kenjo, T., &amp; Sugawara, A. (1994). <em>Stepping Motors and Their Microprocessor Controls</em> (2nd ed.). Oxford University Press.</p>
 
   <h4>Kesalahan umum</h4>
-  <p>Notasi pada pemilihan dalam keluarga motor listrik (stepper versus servo rawan disalahbaca ketika lambang yang sama dipakai untuk dua makna berbeda saat konteksnya bergeser di dalam sejarah perkembangan pemahaman tentang pemilihan dalam keluarga motor listrik (stepper versus servo. Subbab ini menegaskan kembali arti tiap lambang saat pertama muncul, menekankan pakem aktuator mengubah sinyal kendali menjadi gerak mekanik, dan menutup dengan daftar kekeliruan tulis yang wajib dihindari pembaca.</p>
+  <p>Mengharapkan akurasi posisi absolut sebesar $1/256$ langkah penuh tanpa mempertimbangkan gesekan dan kekakuan beban.</p>
 
   </details>
 
   <details>
-  <summary><h3>F. Pertanyaan terbuka terkait pemilihan dalam keluarga motor listrik (stepper versus servo</h3></summary>
+  <summary><h3>D. Resonansi mid-band dan strategi peredaman arus</h3></summary>
 
+  <p><strong>Catatan:</strong> Lingkup subbab ini meninjau resonansi mid-band dan strategi peredaman arus dalam konteks motor stepper unipolar, bipolar, dan microstepping.</p>
   <p><strong>Brief:</strong></p>
 
   <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan pemilihan dalam keluarga motor listrik (stepper versus servo secara tepat dalam rangkaian sejarah perkembangan pemahaman tentang pemilihan dalam keluarga motor listrik (stepper versus servo. Pembaca dinyatakan tuntas bila sanggup memeriksa kewajaran hasil pemilihan dalam keluarga motor listrik (stepper versus servo dan menunjukkan letak kekeliruan pada pengerjaan yang sengaja dibuat menyimpang.</p>
+  <p>Pembaca mampu menganalisis fenomena kehilangan langkah akibat resonansi mekanik stepper pada kecepatan menengah.</p>
 
   <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok pertanyaan terbuka terkait pemilihan dalam keluarga motor listrik (stepper versus servo dalam sejarah perkembangan pemahaman tentang pemilihan dalam keluarga motor listrik (stepper versus servo</li>
-    <li>Kerangka: strain gauge: faktor gauge ±2 untuk foil logam; kerangka kerja terkait: sinyal standar 4-20 mA kebal gangguan dan putus terdeteksi</li>
-    <li>Fokus bahasan: penerapannya pada contoh dalam bab yang sama</li>
-  </ul>
+  <ul><li>Pokok bahasan utama mengenai resonansi mid-band dan strategi peredaman arus.</li><li>Verifikasi teknis: perkirakan pita kecepatan rawan resonansi (umumnya 50–200 step/s).</li><li>Pencegahan kekeliruan: menjalankan stepper pada kecepatan tetap tepat di tengah pita resonansi sehingga motor mendesis keras dan kehilangan langkah.</li></ul>
 
   <h4>Definisi &amp; notasi</h4>
-  <p>Subbab ini membuka dengan menegaskan arti pemilihan dalam keluarga motor listrik (stepper versus servo sebagaimana dirumuskan pakem kelompok Sensor dan Aktuator: servo berumpan-balik tertutup; stepper umumnya terbuka. Pembaca dikenalkan pada kosakata pokoknya — pemilihan dalam keluarga motor listrik (stepper versus servo — beserta notasi penulisannya sebelum masuk ke pengerjaan. Bila satu lambang muncul dalam dua konteks di sejarah perkembangan pemahaman tentang pemilihan dalam keluarga motor listrik (stepper versus servo, perbedaannya ditandai secara eksplisit agar tidak terbawa keliru ke subbab berikutnya.</p>
+  <p>Frekuensi resonansi alami rotor $f_0 = \frac{1}{2\pi}\sqrt{K_t' / J}$ dengan $K_t'$ kekakuan magnetik sudut dan $J$ inersia total.</p>
 
   <h4>Rumus &amp; prosedur</h4>
-  <p>Kaidah hitung yang mengatur pemilihan dalam keluarga motor listrik (stepper versus servo diringkas oleh pakem kelompok berikut: karakteristik statis: linearitas, histeresis, resolusi, sensitivitas. Subbab ini menurunkan kaidah itu dari definisi, lalu memakainya dalam prosedur baku berikut.</p>
-  <ul>
-    <li>Berangkat dari definisi pemilihan dalam keluarga motor listrik (stepper versus servo pada label sebelumnya, tuliskan hubungan yang menghubungkan besaran diketahui dengan yang ditanyakan.</li>
-    <li>Susun data ke bentuk yang diminta kaidah (samakan satuan, rapikan tanda, kelompokkan suku sejenis bila ada).</li>
-    <li>Jalankan prosedur baris demi baris; di setiap pergantian baris, sebutkan kaidah yang dipakai agar pengerjaan dapat diaudit.</li>
-    <li>Nilai hasil dengan dua cara: taksiran kewajaran dan pengerjaan balik dari jawaban menuju data awal.</li>
-  </ul>
+  <p>1. Perkirakan pita kecepatan rawan resonansi (umumnya 50–200 step/s); 2. Terapkan microstepping untuk memperhalus eksitasi; 3. Gunakan peredam elektronik atau atur profil ramp melintasi titik resonansi secara cepat.</p>
 
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh terpandu pada subbab ini menuntaskan satu kasus pemilihan dalam keluarga motor listrik (stepper versus servo dari awal sampai akhir: rumusan soal, penerapan pakem strain gauge: faktor gauge ±2 untuk foil logam pada pemilihan dalam keluarga motor listrik (stepper versus servo, sampai penafsiran hasil — setiap baris hitungan diberi keterangan kaidah yang sedang dipakai.</p>
-  <ul>
-    <li>Kerjakan soal dengan pola contoh tetapi data pemilihan dalam keluarga motor listrik (stepper versus servo yang baru; kunci hanya memuat hasil akhir, jadi langkah harus ditulis lengkap.</li>
-    <li>Buat satu soal setara tentang pemilihan dalam keluarga motor listrik (stepper versus servo dari konteks bab ini, tukarkan dengan pembaca lain, dan nilai pengerjaannya memakai daftar periksa subbab ini.</li>
-    <li>Tutup subbab dengan satu soal campuran yang memadukan subbab ini dengan subbab sebelumnya dalam bab yang sama.</li>
-  </ul>
+  <p>Jika $K_t'=8$ N·m/rad dan inersia rotor+beban $J=2\times 10^{-4}$ kg·m², hitung frekuensi resonansi alami stepper. <em>Kunci singkat:</em> $f_0 \approx 31{,}8$ Hz.</p>
 
   <h4>Batas Cakupan</h4>
-  <p>Subbab ini hanya membahas pokok pada judulnya dalam sejarah perkembangan pemahaman tentang pemilihan dalam keluarga motor listrik (stepper versus servo. Ruang subbab sebelumnya ("Salah tafsir yang lazim mengenai pemilihan dalam keluarga motor listrik (stepper versus servo") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
+  <p>Tidak membahas desain flywheel peredam kental (viscous damper) mekanik kustom.</p>
 
   <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Salah tafsir yang lazim mengenai pemilihan dalam keluarga motor listrik (stepper versus servo" sebagai bekal masuk; tanpa bekal itu, pemilihan dalam keluarga motor listrik (stepper versus servo kehilangan titik berangkatnya. Sebagai subbab penutup bab, pokok ini merangkum bekal sejarah perkembangan pemahaman tentang pemilihan dalam keluarga motor listrik (stepper versus servo untuk dipakai pada bab berikutnya, "Pendalaman: inverter/VSD pengantar. Teori mesin listrik penuh milik cabang". Kedudukan subbab ini pada cabang Kontrol Mekatronika dan Robotika ditopang oleh pakem aktuator mengubah sinyal kendali menjadi gerak mekanik; dari simpul itulah jalur belajar diteruskan ke pokok lain yang memakai hasil pemilihan dalam keluarga motor listrik (stepper versus servo sebagai bahan mentahnya.</p>
+  <p>Melanjutkan pembahasan <em>Microstepping dan torsi inkremental per mikro-langkah</em>, subbab ini menjadi fondasi langsung untuk <em>Kurva pull-in, pull-out, dan pengaruh tegangan bus drive</em>. <em>Sumber:</em> Kenjo, T., &amp; Sugawara, A. (1994). <em>Stepping Motors and Their Microprocessor Controls</em> (2nd ed.). Oxford University Press.</p>
+
+  <h4>Kesalahan umum</h4>
+  <p>Menjalankan stepper pada kecepatan tetap tepat di tengah pita resonansi sehingga motor mendesis keras dan kehilangan langkah.</p>
+
+  </details>
+
+  <details>
+  <summary><h3>E. Kurva pull-in, pull-out, dan pengaruh tegangan bus drive</h3></summary>
+
+  <p><strong>Catatan:</strong> Lingkup subbab ini meninjau kurva pull-in, pull-out, dan pengaruh tegangan bus drive dalam konteks motor stepper unipolar, bipolar, dan microstepping.</p>
+  <p><strong>Brief:</strong></p>
+
+  <h4>Tujuan</h4>
+  <p>Pembaca mampu memanfaatkan chopper arus dan tegangan suplai tinggi untuk memperluas kecepatan kerja stepper.</p>
+
+  <h4>Poin bahasan</h4>
+  <ul><li>Pokok bahasan utama mengenai kurva pull-in, pull-out, dan pengaruh tegangan bus drive.</li><li>Verifikasi teknis: bandingkan konstanta waktu elektrik $L/R$ antar-kandidat motor.</li><li>Pencegahan kekeliruan: memasang tegangan catu sama persis dengan tegangan nominal lilitan sehingga torsi stepper anjlok drastis di atas beberapa ratus rpm.</li></ul>
+
+  <h4>Definisi &amp; notasi</h4>
+  <p>Laju naik arus dibatasi konstanta waktu $L/R$ melalui hubungan $V = L\,di/dt + I R$.</p>
+
+  <h4>Rumus &amp; prosedur</h4>
+  <p>1. Bandingkan konstanta waktu elektrik $L/R$ antar-kandidat motor; 2. Gunakan tegangan suplai chopper $V_{\text{bus}} \approx 10$–$20 \times V_{\text{rated}}$ (tanpa melewati batas isolasi); 3. Jaga kurva operasi di bawah batas pull-out dengan margin minimal $30\%$.</p>
+
+  <h4>Contoh &amp; latihan</h4>
+  <p>Lilitan stepper berinduktansi $L=4$ mH dan arus target $I=2{,}0$ A. Hitung waktu naik arus ideal jika dicatu $V=24$ V dibanding $V=48$ V (abaikan $IR$). <em>Kunci singkat:</em> $0{,}333$ ms (24 V); $0{,}167$ ms (48 V).</p>
+
+  <h4>Batas Cakupan</h4>
+  <p>Tidak mencakup perancangan filter EMI masukan chopper DC.</p>
+
+  <h4>Keterkaitan</h4>
+  <p>Melanjutkan pembahasan <em>Resonansi mid-band dan strategi peredaman arus</em>, subbab ini menjadi fondasi langsung untuk <em>Arsitektur loop bertingkat arus, kecepatan, dan posisi</em>. <em>Sumber:</em> Kenjo, T., &amp; Sugawara, A. (1994). <em>Stepping Motors and Their Microprocessor Controls</em> (2nd ed.). Oxford University Press.</p>
+
+  <h4>Kesalahan umum</h4>
+  <p>Memasang tegangan catu sama persis dengan tegangan nominal lilitan sehingga torsi stepper anjlok drastis di atas beberapa ratus rpm.</p>
 
   </details>
 
 </details>
 
 <details>
-<summary><h2>Bab 5: Pendalaman: inverter/VSD pengantar. Teori mesin listrik penuh milik cabang</h2></summary>
+<summary><h2>Bab 5: Sistem motor servo dan kendali loop tertutup</h2></summary>
 
-<p><em>Konteks bab:</em> Bab ini berada dalam buku "Motor Listrik untuk Mesin: AC, BLDC, Servo, dan Stepper" (Bidang Teknik Mesin, cabang Kontrol Mekatronika dan Robotika, kelompok Sensor dan Aktuator). Isi bab bergerak melalui besaran penentu dan hubungan dasar inverter/VSD pengantar. Teori mesin listrik penuh milik cabang; Bukti, data, dan contoh pendukung inverter/VSD pengantar. Teori mesin listrik penuh milik cabang; Penerapan inverter/VSD pengantar. Teori mesin listrik penuh milik cabang pada kasus nyata; Teknik pengukuran yang terkait dengan inverter/VSD pengantar. Teori mesin listrik penuh milik cabang. Uraian lengkapnya mengikuti Batas Cakupan buku yang tertulis pada awal berkas, dengan pendalaman: inverter/VSD pengantar. Teori mesin listrik penuh milik cabang sebagai benang merah bahasannya.</p>
+<p><strong>Catatan:</strong> Bab ini membahas Sistem motor servo dan kendali loop tertutup secara runtut melalui: Arsitektur loop bertingkat arus, kecepatan, dan posisi, Resolusi encoder, kesalahan kuantisasi, dan homing, Following error, gain proporsional, dan stabilitas, Rasio kekakuan kopling dan resonansi dua-massa, Penanganan kesalahan, batas torsi, dan Safe Torque Off (STO). Seluruh rumus dan contoh mengacu pada standar IEC/ISO dan literatur penggerak mesin baku.</p>
 
   <details>
-  <summary><h3>A. Besaran penentu dan hubungan dasar inverter/VSD pengantar. Teori mesin listrik penuh milik cabang</h3></summary>
+  <summary><h3>A. Arsitektur loop bertingkat arus, kecepatan, dan posisi</h3></summary>
 
+  <p><strong>Catatan:</strong> Lingkup subbab ini meninjau arsitektur loop bertingkat arus, kecepatan, dan posisi dalam konteks sistem motor servo dan kendali loop tertutup.</p>
   <p><strong>Brief:</strong></p>
 
   <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan inverter/VSD pengantar. Teori mesin listrik penuh milik cabang secara tepat dalam rangkaian pendalaman: inverter/VSD pengantar. Teori mesin listrik penuh milik cabang. Pembaca dinyatakan tuntas bila sanggup memeriksa kewajaran hasil inverter/VSD pengantar. Teori mesin listrik penuh milik cabang dan menunjukkan letak kekeliruan pada pengerjaan yang sengaja dibuat menyimpang.</p>
+  <p>Pembaca mampu menjelaskan hierarki tiga loop kontrol pada drive servo modern dan alasan pemisahan pita lebar.</p>
 
   <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok besaran penentu dalam pendalaman: inverter/VSD pengantar. Teori mesin listrik penuh milik cabang</li>
-    <li>Pokok hubungan dasar inverter/VSD pengantar. Teori mesin listrik penuh milik cabang pada subbab ini</li>
-    <li>Kerangka: servo berumpan-balik tertutup; stepper umumnya terbuka; dimensi hitung terkait: karakteristik statis: linearitas, histeresis, resolusi, sensitivitas</li>
-    <li>Fokus bahasan: butir yang diteruskan dari pokok ini ke subbab berikutnya</li>
-  </ul>
+  <ul><li>Pokok bahasan utama mengenai arsitektur loop bertingkat arus, kecepatan, dan posisi.</li><li>Verifikasi teknis: pastikan bandwidth loop dalam $\ge 5$ kali lebih cepat dari loop luarnya.</li><li>Pencegahan kekeliruan: menyetel gain loop posisi terlalu tinggi sebelum loop kecepatan stabil sehingga sumbu berosilasi terus-menerus.</li></ul>
 
   <h4>Definisi &amp; notasi</h4>
-  <p>Subbab ini membuka dengan menegaskan arti inverter/VSD pengantar. Teori mesin listrik penuh milik cabang sebagaimana dirumuskan pakem kelompok Sensor dan Aktuator: servo berumpan-balik tertutup; stepper umumnya terbuka. Unsur istilah yang menyusunnya (inverter/VSD pengantar. Teori mesin listrik penuh milik cabang) diurai lebih dulu, sebab kekeliruan pada pendalaman: inverter/VSD pengantar. Teori mesin listrik penuh milik cabang umumnya berawal dari istilah yang tertukar. Setiap lambang diperkenalkan bersama nama besaran dan satuannya, lalu dipertahankan maknanya sampai bab berakhir.</p>
+  <p>Loop arus/torsi terdalam (tercepat), loop kecepatan di tengah, dan loop posisi terluar (paling lambat).</p>
 
   <h4>Rumus &amp; prosedur</h4>
-  <p>Kaidah hitung yang mengatur inverter/VSD pengantar. Teori mesin listrik penuh milik cabang diringkas oleh pakem kelompok berikut: encoder inkremental menghitung pulsa; absolut membaca kode posisi. Subbab ini menurunkan kaidah itu dari definisi, lalu memakainya dalam prosedur baku berikut.</p>
-  <ul>
-    <li>Berangkat dari definisi inverter/VSD pengantar. Teori mesin listrik penuh milik cabang pada label sebelumnya, tuliskan hubungan yang menghubungkan besaran diketahui dengan yang ditanyakan.</li>
-    <li>Susun data ke bentuk yang diminta kaidah (samakan satuan, rapikan tanda, kelompokkan suku sejenis bila ada).</li>
-    <li>Jalankan prosedur baris demi baris; di setiap pergantian baris, sebutkan kaidah yang dipakai agar pengerjaan dapat diaudit.</li>
-    <li>Nilai hasil dengan dua cara: taksiran kewajaran dan pengerjaan balik dari jawaban menuju data awal.</li>
-  </ul>
+  <p>1. Pastikan bandwidth loop dalam $\ge 5$ kali lebih cepat dari loop luarnya; 2. Tune loop arus terlebih dahulu, lalu kecepatan, lalu posisi; 3. Tambahkan feedforward kecepatan/percepatan bila error ikutan perlu diperkecil.</p>
 
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh terpandu pada subbab ini menuntaskan satu kasus inverter/VSD pengantar. Teori mesin listrik penuh milik cabang dari awal sampai akhir: rumusan soal, penerapan pakem sinyal standar 4-20 mA kebal gangguan dan putus terdeteksi pada inverter/VSD pengantar. Teori mesin listrik penuh milik cabang, sampai penafsiran hasil — setiap baris hitungan diberi keterangan kaidah yang sedang dipakai.</p>
-  <ul>
-    <li>Kerjakan soal dengan pola contoh tetapi data inverter/VSD pengantar. Teori mesin listrik penuh milik cabang yang baru; kunci hanya memuat hasil akhir, jadi langkah harus ditulis lengkap.</li>
-    <li>Buat satu soal setara tentang inverter/VSD pengantar. Teori mesin listrik penuh milik cabang dari konteks bab ini, tukarkan dengan pembaca lain, dan nilai pengerjaannya memakai daftar periksa subbab ini.</li>
-    <li>Tutup subbab dengan satu soal campuran yang memadukan subbab ini dengan subbab sebelumnya dalam bab yang sama.</li>
-  </ul>
+  <p>Jika bandwidth loop posisi ditargetkan $25$ Hz, tentukan rentang bandwidth minimum yang sehat untuk loop kecepatan dan loop arus. <em>Kunci singkat:</em> Kecepatan $\ge 125$ Hz; arus $\ge 625$ Hz.</p>
 
   <h4>Batas Cakupan</h4>
-  <p>Ruang lingkup subbab ini ialah pokok judulnya di dalam pendalaman: inverter/VSD pengantar. Teori mesin listrik penuh milik cabang. Ruang subbab berikutnya ("Bukti, data, dan contoh pendukung inverter/VSD pengantar. Teori mesin listrik penuh milik cabang") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
+  <p>Tidak membahas derivasi ruang keadaan (state-space) MIMO orde tinggi.</p>
 
   <h4>Keterkaitan</h4>
-  <p>Sebagai subbab pembuka, inverter/VSD pengantar. Teori mesin listrik penuh milik cabang meletakkan bekal bagi seluruh rangkaian pendalaman: inverter/VSD pengantar. Teori mesin listrik penuh milik cabang. Ke depan, hasilnya diteruskan ke "Bukti, data, dan contoh pendukung inverter/VSD pengantar. Teori mesin listrik penuh milik cabang", yang memakai pokok ini sebagai langkah awal pengerjaannya. Kedudukan subbab ini pada cabang Kontrol Mekatronika dan Robotika ditopang oleh pakem strain gauge: faktor gauge ±2 untuk foil logam; dari simpul itulah jalur belajar diteruskan ke pokok lain yang memakai hasil inverter/VSD pengantar. Teori mesin listrik penuh milik cabang sebagai bahan mentahnya.</p>
+  <p>Melanjutkan pembahasan <em>Kurva pull-in, pull-out, dan pengaruh tegangan bus drive</em>, subbab ini menjadi fondasi langsung untuk <em>Resolusi encoder, kesalahan kuantisasi, dan homing</em>. <em>Sumber:</em> Bolton, W. (2019). <em>Mechatronics</em> (7th ed.). Pearson.</p>
 
   <h4>Kesalahan umum</h4>
-  <p>Notasi pada inverter/VSD pengantar. Teori mesin listrik penuh milik cabang rawan disalahbaca ketika lambang yang sama dipakai untuk dua makna berbeda saat konteksnya bergeser di dalam pendalaman: inverter/VSD pengantar. Teori mesin listrik penuh milik cabang. Subbab ini menegaskan kembali arti tiap lambang saat pertama muncul, menekankan pakem encoder inkremental menghitung pulsa; absolut membaca kode posisi, dan menutup dengan daftar kekeliruan tulis yang wajib dihindari pembaca.</p>
+  <p>Menyetel gain loop posisi terlalu tinggi sebelum loop kecepatan stabil sehingga sumbu berosilasi terus-menerus.</p>
 
   </details>
 
   <details>
-  <summary><h3>B. Bukti, data, dan contoh pendukung inverter/VSD pengantar. Teori mesin listrik penuh milik cabang</h3></summary>
+  <summary><h3>B. Resolusi encoder, kesalahan kuantisasi, dan homing</h3></summary>
 
+  <p><strong>Catatan:</strong> Lingkup subbab ini meninjau resolusi encoder, kesalahan kuantisasi, dan homing dalam konteks sistem motor servo dan kendali loop tertutup.</p>
   <p><strong>Brief:</strong></p>
 
   <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan inverter/VSD pengantar. Teori mesin listrik penuh milik cabang secara tepat dalam rangkaian pendalaman: inverter/VSD pengantar. Teori mesin listrik penuh milik cabang. Tujuan ini terukur dari langkah tertulis yang lengkap pada soal setara mengenai inverter/VSD pengantar. Teori mesin listrik penuh milik cabang — bukan dari jawaban akhir yang ditebak tanpa alasan.</p>
+  <p>Pembaca mampu menghitung ketelitian pembacaan posisi dari pulsa per putaran (PPR) dan pengalian kuadratur.</p>
 
   <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok bukti dalam pendalaman: inverter/VSD pengantar. Teori mesin listrik penuh milik cabang</li>
-    <li>Pokok data pada subbab ini</li>
-    <li>Pokok dan contoh pendukung inverter/VSD pengantar. Teori mesin listrik penuh milik cabang pada subbab ini</li>
-    <li>Kerangka: aktuator mengubah sinyal kendali menjadi gerak mekanik; dimensi hitung terkait: sinyal standar 4-20 mA kebal gangguan dan putus terdeteksi</li>
-    <li>Fokus bahasan: batas penggunaannya di luar konteks bab ini</li>
-  </ul>
+  <ul><li>Pokok bahasan utama mengenai resolusi encoder, kesalahan kuantisasi, dan homing.</li><li>Verifikasi teknis: tentukan jenis encoder (inkremental vs absolut multi-turn).</li><li>Pencegahan kekeliruan: menggunakan nilai PPR tanpa mengalikan faktor kuadratur $4\times$ sehingga skala posisi elektronik meleset empat kali lipat.</li></ul>
 
   <h4>Definisi &amp; notasi</h4>
-  <p>Definisi kerja yang dipakai sejak subbab ini: inverter/VSD pengantar. Teori mesin listrik penuh milik cabang dipahami mengikuti pakem kelompok Sensor dan Aktuator — RTD Pt100 linear; termokopel berjangkauan suhu lebih lebar. Istilah penyusunnya — inverter/VSD pengantar. Teori mesin listrik penuh milik cabang — didefinisikan satu per satu sebelum dipakai, dan istilah yang mirip tetapi berlainan makna ditegaskan batasnya terhadap pokok tetangga di dalam pendalaman: inverter/VSD pengantar. Teori mesin listrik penuh milik cabang. Notasi serta singkatan ditulis lengkap saat pertama kali muncul (nama besaran, simbol, dan satuannya bila ada), kemudian dipakai secara konsisten sampai akhir bab; lambang yang sama tidak dibiarkan bergeser arti antar subbab.</p>
+  <p>Jumlah hitungan per putaran $CPR = 4 \times PPR$ pada encoder kuadratur A/B; resolusi sudut $\Delta\theta = 360^\circ / CPR$.</p>
 
   <h4>Rumus &amp; prosedur</h4>
-  <p>Prosedur pada inverter/VSD pengantar. Teori mesin listrik penuh milik cabang bertumpu pada pakem kelompok ini: karakteristik statis: linearitas, histeresis, resolusi, sensitivitas. Setiap pemakaiannya ditulis sebagai urutan langkah yang dapat diperiksa ulang oleh pembaca lain.</p>
-  <ul>
-    <li>Tulis ulang soal inverter/VSD pengantar. Teori mesin listrik penuh milik cabang dengan kalimat sendiri: apa datanya, apa yang dicari.</li>
-    <li>Periksa syarat berlakunya pakem pada data tersebut dan tuliskan alasan pemilihan kaidahnya di tepi pengerjaan.</li>
-    <li>Kerjakan substitusi tahap demi tahap tanpa melompat baris, jaga konsistensi satuan dan tanda pada setiap baris.</li>
-    <li>Tutup dengan uji balik: cocokkan hasil terhadap taksiran awal dan terhadap bunyi pertanyaan semula.</li>
-  </ul>
+  <p>1. Tentukan jenis encoder (inkremental vs absolut multi-turn); 2. Hitung resolusi linear sumbu dari $CPR$ dan pitch ulir; 3. Pastikan frekuensi pulsa maksimum tidak melebihi batas kanal input drive.</p>
 
   <h4>Contoh &amp; latihan</h4>
-  <p>Satu contoh penuh membuka subbab ini: dari situasi pendalaman: inverter/VSD pengantar. Teori mesin listrik penuh milik cabang diambil kasus yang memuat inverter/VSD pengantar. Teori mesin listrik penuh milik cabang, lalu inverter/VSD pengantar. Teori mesin listrik penuh milik cabang dikerjakan mengikuti pakem sinyal standar 4-20 mA kebal gangguan dan putus terdeteksi sampai diperoleh hasil yang ditafsirkan maknanya dalam situasi tersebut.</p>
-  <ul>
-    <li>Latihan meniru: selesaikan kasus sejajar dengan mengganti data inverter/VSD pengantar. Teori mesin listrik penuh milik cabang dari contoh, tanpa mengubah urutan langkahnya.</li>
-    <li>Latihan mengubah: susun ulang kasusnya sehingga inverter/VSD pengantar. Teori mesin listrik penuh milik cabang harus dimulai dari besaran yang berbeda, dan jelaskan penyesuaian langkahnya.</li>
-    <li>Latihan menilai: bandingkan dua pengerjaan yang sama-sama sampai ke jawaban; tentukan mana yang alasannya sah dan tulis dasar penilaiannya.</li>
-  </ul>
+  <p>Encoder inkremental $2.500$ PPR dibaca kuadratur $4\times$ pada ball screw pitch $10$ mm. Hitung resolusi linear per hitungan. <em>Kunci singkat:</em> $CPR=10.000$; $\Delta x=1{,}0\ \mu$m/count.</p>
 
   <h4>Batas Cakupan</h4>
-  <p>Di sini pendalaman: inverter/VSD pengantar. Teori mesin listrik penuh milik cabang dibatasi pada pokok judul subbab ini saja. Ruang subbab sebelumnya ("Besaran penentu dan hubungan dasar inverter/VSD pengantar. Teori mesin listrik penuh milik cabang") dan subbab berikutnya ("Penerapan inverter/VSD pengantar. Teori mesin listrik penuh milik cabang pada kasus nyata") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
+  <p>Tidak membahas protokol komunikasi encoder serial BiSS-C atau EnDat tingkat bit.</p>
 
   <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Besaran penentu dan hubungan dasar inverter/VSD pengantar. Teori mesin listrik penuh milik cabang" sebagai bekal masuk; tanpa bekal itu, inverter/VSD pengantar. Teori mesin listrik penuh milik cabang kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Penerapan inverter/VSD pengantar. Teori mesin listrik penuh milik cabang pada kasus nyata", yang memakai pokok ini sebagai langkah awal pengerjaannya. Dalam susunan cabang Kontrol Mekatronika dan Robotika, subbab ini menempati simpul yang menghubungkan pendalaman: inverter/VSD pengantar. Teori mesin listrik penuh milik cabang dengan pakem encoder inkremental menghitung pulsa; absolut membaca kode posisi; menguasainya membuat pakem-pakem tetangga dalam bab ini terbaca sebagai satu kesatuan.</p>
-
-  </details>
-
-  <details>
-  <summary><h3>C. Penerapan inverter/VSD pengantar. Teori mesin listrik penuh milik cabang pada kasus nyata</h3></summary>
-
-  <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan inverter/VSD pengantar. Teori mesin listrik penuh milik cabang secara tepat dalam rangkaian pendalaman: inverter/VSD pengantar. Teori mesin listrik penuh milik cabang. Pada akhir subbab, pembaca sanggup membedakan inverter/VSD pengantar. Teori mesin listrik penuh milik cabang dari pokok tetangga dalam bab yang sama dan memilih pendekatan yang tepat untuk masing-masing di dalam pendalaman: inverter/VSD pengantar. Teori mesin listrik penuh milik cabang.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok penerapan inverter/VSD pengantar. Teori mesin listrik penuh milik cabang pada kasus nyata dalam pendalaman: inverter/VSD pengantar. Teori mesin listrik penuh milik cabang</li>
-    <li>Kerangka: LVDT mengukur 0,25 mm sampai 250 mm tanpa gesekan inti; dimensi hitung terkait: encoder inkremental menghitung pulsa; absolut membaca kode posisi</li>
-    <li>Fokus bahasan: butir yang diteruskan dari pokok ini ke subbab berikutnya</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Definisi kerja yang dipakai sejak subbab ini: inverter/VSD pengantar. Teori mesin listrik penuh milik cabang dipahami mengikuti pakem kelompok Sensor dan Aktuator — strain gauge: faktor gauge ±2 untuk foil logam. Istilah penyusunnya — inverter/VSD pengantar. Teori mesin listrik penuh milik cabang — didefinisikan satu per satu sebelum dipakai, dan istilah yang mirip tetapi berlainan makna ditegaskan batasnya terhadap pokok tetangga di dalam pendalaman: inverter/VSD pengantar. Teori mesin listrik penuh milik cabang. Notasi serta singkatan ditulis lengkap saat pertama kali muncul (nama besaran, simbol, dan satuannya bila ada), kemudian dipakai secara konsisten sampai akhir bab; lambang yang sama tidak dibiarkan bergeser arti antar subbab.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Prosedur pada inverter/VSD pengantar. Teori mesin listrik penuh milik cabang bertumpu pada pakem kelompok ini: aktuator mengubah sinyal kendali menjadi gerak mekanik. Setiap pemakaiannya ditulis sebagai urutan langkah yang dapat diperiksa ulang oleh pembaca lain.</p>
-  <ul>
-    <li>Tulis ulang soal inverter/VSD pengantar. Teori mesin listrik penuh milik cabang dengan kalimat sendiri: apa datanya, apa yang dicari.</li>
-    <li>Periksa syarat berlakunya pakem pada data tersebut dan tuliskan alasan pemilihan kaidahnya di tepi pengerjaan.</li>
-    <li>Kerjakan substitusi tahap demi tahap tanpa melompat baris, jaga konsistensi satuan dan tanda pada setiap baris.</li>
-    <li>Tutup dengan uji balik: cocokkan hasil terhadap taksiran awal dan terhadap bunyi pertanyaan semula.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Satu contoh penuh membuka subbab ini: dari situasi pendalaman: inverter/VSD pengantar. Teori mesin listrik penuh milik cabang diambil kasus yang memuat inverter/VSD pengantar. Teori mesin listrik penuh milik cabang, lalu inverter/VSD pengantar. Teori mesin listrik penuh milik cabang dikerjakan mengikuti pakem sinyal standar 4-20 mA kebal gangguan dan putus terdeteksi sampai diperoleh hasil yang ditafsirkan maknanya dalam situasi tersebut.</p>
-  <ul>
-    <li>Latihan meniru: selesaikan kasus sejajar dengan mengganti data inverter/VSD pengantar. Teori mesin listrik penuh milik cabang dari contoh, tanpa mengubah urutan langkahnya.</li>
-    <li>Latihan mengubah: susun ulang kasusnya sehingga inverter/VSD pengantar. Teori mesin listrik penuh milik cabang harus dimulai dari besaran yang berbeda, dan jelaskan penyesuaian langkahnya.</li>
-    <li>Latihan menilai: bandingkan dua pengerjaan yang sama-sama sampai ke jawaban; tentukan mana yang alasannya sah dan tulis dasar penilaiannya.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Ruang lingkup subbab ini ialah pokok judulnya di dalam pendalaman: inverter/VSD pengantar. Teori mesin listrik penuh milik cabang. Ruang subbab sebelumnya ("Bukti, data, dan contoh pendukung inverter/VSD pengantar. Teori mesin listrik penuh milik cabang") dan subbab berikutnya ("Teknik pengukuran yang terkait dengan inverter/VSD pengantar. Teori mesin listrik penuh milik cabang") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Bukti, data, dan contoh pendukung inverter/VSD pengantar. Teori mesin listrik penuh milik cabang" sebagai bekal masuk; tanpa bekal itu, inverter/VSD pengantar. Teori mesin listrik penuh milik cabang kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Teknik pengukuran yang terkait dengan inverter/VSD pengantar. Teori mesin listrik penuh milik cabang", yang memakai pokok ini sebagai langkah awal pengerjaannya. Dalam susunan cabang Kontrol Mekatronika dan Robotika, subbab ini menempati simpul yang menghubungkan pendalaman: inverter/VSD pengantar. Teori mesin listrik penuh milik cabang dengan pakem servo berumpan-balik tertutup; stepper umumnya terbuka; menguasainya membuat pakem-pakem tetangga dalam bab ini terbaca sebagai satu kesatuan.</p>
+  <p>Melanjutkan pembahasan <em>Arsitektur loop bertingkat arus, kecepatan, dan posisi</em>, subbab ini menjadi fondasi langsung untuk <em>Following error, gain proporsional, dan stabilitas</em>. <em>Sumber:</em> Bolton, W. (2019). <em>Mechatronics</em> (7th ed.). Pearson.</p>
 
   <h4>Kesalahan umum</h4>
-  <p>Pada inverter/VSD pengantar. Teori mesin listrik penuh milik cabang, kekeliruan khas pembaca adalah tertukar antara inverter/VSD pengantar. Teori mesin listrik penuh milik cabang dan pokok tetangga dalam bab yang sama, serta lalai menuliskan satuan atau tanda pada hasil antara. Karena itu subbab ini meletakkan dua pengerjaan berdampingan — yang keliru dan yang benar — dan meminta pembaca menemukan baris pertama yang menyimpang sebelum membaca perbaikannya.</p>
+  <p>Menggunakan nilai PPR tanpa mengalikan faktor kuadratur $4\times$ sehingga skala posisi elektronik meleset empat kali lipat.</p>
 
   </details>
 
   <details>
-  <summary><h3>D. Teknik pengukuran yang terkait dengan inverter/VSD pengantar. Teori mesin listrik penuh milik cabang</h3></summary>
+  <summary><h3>C. Following error, gain proporsional, dan stabilitas</h3></summary>
 
+  <p><strong>Catatan:</strong> Lingkup subbab ini meninjau following error, gain proporsional, dan stabilitas dalam konteks sistem motor servo dan kendali loop tertutup.</p>
   <p><strong>Brief:</strong></p>
 
   <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan inverter/VSD pengantar. Teori mesin listrik penuh milik cabang secara tepat dalam rangkaian pendalaman: inverter/VSD pengantar. Teori mesin listrik penuh milik cabang. Pembaca dinyatakan tuntas bila sanggup memeriksa kewajaran hasil inverter/VSD pengantar. Teori mesin listrik penuh milik cabang dan menunjukkan letak kekeliruan pada pengerjaan yang sengaja dibuat menyimpang.</p>
+  <p>Pembaca mampu menghubungkan gain proporsional posisi $K_p$ dengan selisih posisi dinamis saat sumbu bergerak.</p>
 
   <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok teknik pengukuran yang terkait dengan inverter/VSD pengantar. Teori mesin listrik penuh milik cabang dalam pendalaman: inverter/VSD pengantar. Teori mesin listrik penuh milik cabang</li>
-    <li>Kerangka: LVDT mengukur 0,25 mm sampai 250 mm tanpa gesekan inti; kerangka kerja terkait: aktuator mengubah sinyal kendali menjadi gerak mekanik</li>
-    <li>Fokus bahasan: butir yang diteruskan dari pokok ini ke subbab berikutnya</li>
-  </ul>
+  <ul><li>Pokok bahasan utama mengenai following error, gain proporsional, dan stabilitas.</li><li>Verifikasi teknis: tetapkan kecepatan gerak nominal dan batas kesalahan ikutan yang diizinkan.</li><li>Pencegahan kekeliruan: menghukum error kecil dengan menaikkan $K_p$ tanpa batas sehingga struktur mesin berdering keras pada frekuensi resonansi.</li></ul>
 
   <h4>Definisi &amp; notasi</h4>
-  <p>Subbab ini membuka dengan menegaskan arti inverter/VSD pengantar. Teori mesin listrik penuh milik cabang sebagaimana dirumuskan pakem kelompok Sensor dan Aktuator: sinyal standar 4-20 mA kebal gangguan dan putus terdeteksi. Istilah penyusunnya — inverter/VSD pengantar. Teori mesin listrik penuh milik cabang — didefinisikan satu per satu sebelum dipakai, dan istilah yang mirip tetapi berlainan makna ditegaskan batasnya terhadap pokok tetangga di dalam pendalaman: inverter/VSD pengantar. Teori mesin listrik penuh milik cabang. Notasi serta singkatan ditulis lengkap saat pertama kali muncul (nama besaran, simbol, dan satuannya bila ada), kemudian dipakai secara konsisten sampai akhir bab; lambang yang sama tidak dibiarkan bergeser arti antar subbab.</p>
+  <p>Following error kondisi mantap $e_{\text{ss}} = v / K_p$ (tanpa feedforward kecepatan) dengan $v$ kecepatan gerak.</p>
 
   <h4>Rumus &amp; prosedur</h4>
-  <p>Kaidah hitung yang mengatur inverter/VSD pengantar. Teori mesin listrik penuh milik cabang diringkas oleh pakem kelompok berikut: karakteristik statis: linearitas, histeresis, resolusi, sensitivitas. Subbab ini menurunkan kaidah itu dari definisi, lalu memakainya dalam prosedur baku berikut.</p>
-  <ul>
-    <li>Berangkat dari definisi inverter/VSD pengantar. Teori mesin listrik penuh milik cabang pada label sebelumnya, tuliskan hubungan yang menghubungkan besaran diketahui dengan yang ditanyakan.</li>
-    <li>Susun data ke bentuk yang diminta kaidah (samakan satuan, rapikan tanda, kelompokkan suku sejenis bila ada).</li>
-    <li>Jalankan prosedur baris demi baris; di setiap pergantian baris, sebutkan kaidah yang dipakai agar pengerjaan dapat diaudit.</li>
-    <li>Nilai hasil dengan dua cara: taksiran kewajaran dan pengerjaan balik dari jawaban menuju data awal.</li>
-  </ul>
+  <p>1. Tetapkan kecepatan gerak nominal dan batas kesalahan ikutan yang diizinkan; 2. Hitung $K_p = v / e_{\text{ss}}$; 3. Periksa margin fasa agar respons tangga tidak melampaui batas (overshoot).</p>
 
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh terpandu pada subbab ini menuntaskan satu kasus inverter/VSD pengantar. Teori mesin listrik penuh milik cabang dari awal sampai akhir: rumusan soal, penerapan pakem RTD Pt100 linear; termokopel berjangkauan suhu lebih lebar pada inverter/VSD pengantar. Teori mesin listrik penuh milik cabang, sampai penafsiran hasil — setiap baris hitungan diberi keterangan kaidah yang sedang dipakai.</p>
-  <ul>
-    <li>Kerjakan soal dengan pola contoh tetapi data inverter/VSD pengantar. Teori mesin listrik penuh milik cabang yang baru; kunci hanya memuat hasil akhir, jadi langkah harus ditulis lengkap.</li>
-    <li>Buat satu soal setara tentang inverter/VSD pengantar. Teori mesin listrik penuh milik cabang dari konteks bab ini, tukarkan dengan pembaca lain, dan nilai pengerjaannya memakai daftar periksa subbab ini.</li>
-    <li>Tutup subbab dengan satu soal campuran yang memadukan subbab ini dengan subbab sebelumnya dalam bab yang sama.</li>
-  </ul>
+  <p>Sumbu bergerak pada $v=100$ mm/s dengan gain posisi $K_p=50\ \text{s}^{-1}$ tanpa feedforward. Hitung following error mantap. <em>Kunci singkat:</em> $e_{\text{ss}}=2{,}0$ mm.</p>
 
   <h4>Batas Cakupan</h4>
-  <p>Ruang lingkup subbab ini ialah pokok judulnya di dalam pendalaman: inverter/VSD pengantar. Teori mesin listrik penuh milik cabang. Ruang subbab sebelumnya ("Penerapan inverter/VSD pengantar. Teori mesin listrik penuh milik cabang pada kasus nyata") dan subbab berikutnya ("Perbandingan dengan pendekatan lain dalam inverter/VSD pengantar. Teori mesin listrik penuh milik cabang") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
+  <p>Tidak mencakup perancangan filter notch adaptif untuk banyak modus getaran struktur.</p>
 
   <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Penerapan inverter/VSD pengantar. Teori mesin listrik penuh milik cabang pada kasus nyata" sebagai bekal masuk; tanpa bekal itu, inverter/VSD pengantar. Teori mesin listrik penuh milik cabang kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Perbandingan dengan pendekatan lain dalam inverter/VSD pengantar. Teori mesin listrik penuh milik cabang", yang memakai pokok ini sebagai langkah awal pengerjaannya. Kedudukan subbab ini pada cabang Kontrol Mekatronika dan Robotika ditopang oleh pakem servo berumpan-balik tertutup; stepper umumnya terbuka; dari simpul itulah jalur belajar diteruskan ke pokok lain yang memakai hasil inverter/VSD pengantar. Teori mesin listrik penuh milik cabang sebagai bahan mentahnya.</p>
+  <p>Melanjutkan pembahasan <em>Resolusi encoder, kesalahan kuantisasi, dan homing</em>, subbab ini menjadi fondasi langsung untuk <em>Rasio kekakuan kopling dan resonansi dua-massa</em>. <em>Sumber:</em> Bolton, W. (2019). <em>Mechatronics</em> (7th ed.). Pearson.</p>
 
   <h4>Kesalahan umum</h4>
-  <p>Notasi pada inverter/VSD pengantar. Teori mesin listrik penuh milik cabang rawan disalahbaca ketika lambang yang sama dipakai untuk dua makna berbeda saat konteksnya bergeser di dalam pendalaman: inverter/VSD pengantar. Teori mesin listrik penuh milik cabang. Subbab ini menegaskan kembali arti tiap lambang saat pertama muncul, menekankan pakem karakteristik statis: linearitas, histeresis, resolusi, sensitivitas, dan menutup dengan daftar kekeliruan tulis yang wajib dihindari pembaca.</p>
+  <p>Menghukum error kecil dengan menaikkan $K_p$ tanpa batas sehingga struktur mesin berdering keras pada frekuensi resonansi.</p>
 
   </details>
 
   <details>
-  <summary><h3>E. Perbandingan dengan pendekatan lain dalam inverter/VSD pengantar. Teori mesin listrik penuh milik cabang</h3></summary>
+  <summary><h3>D. Rasio kekakuan kopling dan resonansi dua-massa</h3></summary>
 
+  <p><strong>Catatan:</strong> Lingkup subbab ini meninjau rasio kekakuan kopling dan resonansi dua-massa dalam konteks sistem motor servo dan kendali loop tertutup.</p>
   <p><strong>Brief:</strong></p>
 
   <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan inverter/VSD pengantar. Teori mesin listrik penuh milik cabang secara tepat dalam rangkaian pendalaman: inverter/VSD pengantar. Teori mesin listrik penuh milik cabang. Pembaca dinyatakan tuntas bila sanggup memeriksa kewajaran hasil inverter/VSD pengantar. Teori mesin listrik penuh milik cabang dan menunjukkan letak kekeliruan pada pengerjaan yang sengaja dibuat menyimpang.</p>
+  <p>Pembaca mampu memodelkan efek kopling lentur antara rotor motor dan inersia beban terhadap batas tuning servo.</p>
 
   <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok perbandingan dengan pendekatan lain dalam inverter/VSD pengantar. Teori mesin listrik penuh milik cabang dalam pendalaman: inverter/VSD pengantar. Teori mesin listrik penuh milik cabang</li>
-    <li>Kerangka: karakteristik statis: linearitas, histeresis, resolusi, sensitivitas; kerangka kerja terkait: servo berumpan-balik tertutup; stepper umumnya terbuka</li>
-    <li>Fokus bahasan: kesalahan tafsir yang paling sering muncul pada pokok ini</li>
-  </ul>
+  <ul><li>Pokok bahasan utama mengenai rasio kekakuan kopling dan resonansi dua-massa.</li><li>Verifikasi teknis: estimasi kekakuan torsional kopling $K_c$ (N·m/rad).</li><li>Pencegahan kekeliruan: memakai kopling elastomer sangat lunak pada sumbu servo presisi tinggi lalu gagal menstabilkan loop kecepatan.</li></ul>
 
   <h4>Definisi &amp; notasi</h4>
-  <p>Pengertian pokok yang dikunci di subbab ini ialah inverter/VSD pengantar. Teori mesin listrik penuh milik cabang, dibaca persis dalam pakem kelompok Sensor dan Aktuator: servo berumpan-balik tertutup; stepper umumnya terbuka. Istilah penyusunnya — inverter/VSD pengantar. Teori mesin listrik penuh milik cabang — didefinisikan satu per satu sebelum dipakai, dan istilah yang mirip tetapi berlainan makna ditegaskan batasnya terhadap pokok tetangga di dalam pendalaman: inverter/VSD pengantar. Teori mesin listrik penuh milik cabang. Notasi serta singkatan ditulis lengkap saat pertama kali muncul (nama besaran, simbol, dan satuannya bila ada), kemudian dipakai secara konsisten sampai akhir bab; lambang yang sama tidak dibiarkan bergeser arti antar subbab.</p>
+  <p>Frekuensi anti-resonansi $f_{\text{ar}} = \frac{1}{2\pi}\sqrt{K_c / J_L}$ dan resonansi $f_r = f_{\text{ar}}\sqrt{1 + J_L/J_M}$.</p>
 
   <h4>Rumus &amp; prosedur</h4>
-  <p>Rumus tumpuan subbab ini adalah pakem kelompok berikut: LVDT mengukur 0,25 mm sampai 250 mm tanpa gesekan inti. Hubungan itu dipakai hanya setelah syarat pada data terpenuhi, bukan dihafal lepas dari konteks inverter/VSD pengantar. Teori mesin listrik penuh milik cabang.</p>
-  <ul>
-    <li>Catat besaran yang diketahui dan yang ditanyakan pada inverter/VSD pengantar. Teori mesin listrik penuh milik cabang, lengkap dengan satuan dan tandanya.</li>
-    <li>Tentukan kaidah dari pakem di atas yang syaratnya cocok dengan data; bila syaratnya tidak terpenuhi, kembali ke definisi pada label sebelumnya.</li>
-    <li>Ganti nilai ke dalam rumus selangkah demi selangkah — satu baris untuk satu operasi — supaya titik kekeliruan mudah dilacak.</li>
-    <li>Periksa hasil dengan taksiran kasar dan dengan memasukkannya kembali ke hubungan awal; hasil baru diterima bila kedua pemeriksaan itu lolos.</li>
-  </ul>
+  <p>1. Estimasi kekakuan torsional kopling $K_c$ (N·m/rad); 2. Hitung $f_{\text{ar}}$ dan $f_r$; 3. Tempatkan bandwidth kontrol jauh di bawah $f_{\text{ar}}$ atau terapkan filter notch pada $f_r$.</p>
 
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh yang dikerjakan sampai tuntas memakai sebuah soal terstruktur tentang pendalaman: inverter/VSD pengantar. Teori mesin listrik penuh milik cabang yang memuat inverter/VSD pengantar. Teori mesin listrik penuh milik cabang: diketahui dan ditanyakan ditulis lebih dulu, pakem strain gauge: faktor gauge ±2 untuk foil logam diterapkan pada inverter/VSD pengantar. Teori mesin listrik penuh milik cabang baris demi baris disertai alasan tiap langkah, dan hasil akhirnya ditafsirkan kembali ke bunyi soal — tidak berhenti pada angka.</p>
-  <ul>
-    <li>Soal tiruan: kerjakan kembali contoh dengan data pada inverter/VSD pengantar. Teori mesin listrik penuh milik cabang diganti; selesaikan sebelum membuka pembahasan.</li>
-    <li>Soal ubahan: tukar besaran yang ditanyakan pada inverter/VSD pengantar. Teori mesin listrik penuh milik cabang, lalu tunjukkan langkah mana yang berubah karenanya.</li>
-    <li>Soal penalaran: periksa pengerjaan teman yang disediakan di subbab ini, temukan baris pertamanya yang keliru, dan perbaiki dengan alasan tertulis.</li>
-  </ul>
+  <p>Kopling $K_c=1.200$ N·m/rad menghubungkan motor $J_M=0{,}001$ kg·m² ke beban $J_L=0{,}003$ kg·m². Hitung $f_{\text{ar}}$ dan $f_r$. <em>Kunci singkat:</em> $f_{\text{ar}}=100{,}7$ Hz; $f_r=201{,}3$ Hz.</p>
 
   <h4>Batas Cakupan</h4>
-  <p>Ruang lingkup subbab ini ialah pokok judulnya di dalam pendalaman: inverter/VSD pengantar. Teori mesin listrik penuh milik cabang. Ruang subbab sebelumnya ("Teknik pengukuran yang terkait dengan inverter/VSD pengantar. Teori mesin listrik penuh milik cabang") dan subbab berikutnya ("Sintesis sementara mengenai inverter/VSD pengantar. Teori mesin listrik penuh milik cabang") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
+  <p>Tidak mencakup analisis elemen hingga fleksibilitas rangka mesin penuh.</p>
 
   <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Teknik pengukuran yang terkait dengan inverter/VSD pengantar. Teori mesin listrik penuh milik cabang" sebagai bekal masuk; tanpa bekal itu, inverter/VSD pengantar. Teori mesin listrik penuh milik cabang kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Sintesis sementara mengenai inverter/VSD pengantar. Teori mesin listrik penuh milik cabang", yang memakai pokok ini sebagai langkah awal pengerjaannya. Pada peta cabang Kontrol Mekatronika dan Robotika, pokok ini bertumpu pada pakem aktuator mengubah sinyal kendali menjadi gerak mekanik dan menjadi prasyarat membaca pakem lain dalam bab yang sama.</p>
+  <p>Melanjutkan pembahasan <em>Following error, gain proporsional, dan stabilitas</em>, subbab ini menjadi fondasi langsung untuk <em>Penanganan kesalahan, batas torsi, dan Safe Torque Off (STO)</em>. <em>Sumber:</em> Hughes, A., &amp; Drury, B. (2019). <em>Electric Motors and Drives</em> (5th ed.). Newnes.</p>
+
+  <h4>Kesalahan umum</h4>
+  <p>Memakai kopling elastomer sangat lunak pada sumbu servo presisi tinggi lalu gagal menstabilkan loop kecepatan.</p>
 
   </details>
 
   <details>
-  <summary><h3>F. Sintesis sementara mengenai inverter/VSD pengantar. Teori mesin listrik penuh milik cabang</h3></summary>
+  <summary><h3>E. Penanganan kesalahan, batas torsi, dan Safe Torque Off (STO)</h3></summary>
 
+  <p><strong>Catatan:</strong> Lingkup subbab ini meninjau penanganan kesalahan, batas torsi, dan safe torque off (sto) dalam konteks sistem motor servo dan kendali loop tertutup.</p>
   <p><strong>Brief:</strong></p>
 
   <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan inverter/VSD pengantar. Teori mesin listrik penuh milik cabang secara tepat dalam rangkaian pendalaman: inverter/VSD pengantar. Teori mesin listrik penuh milik cabang. Keberhasilan subbab ini tampak ketika pembaca mengerjakan ulang pokok inverter/VSD pengantar. Teori mesin listrik penuh milik cabang tanpa membuka contoh dan mampu menyebutkan syarat yang membuat pengerjaannya sah.</p>
+  <p>Pembaca mampu merancang lapisan proteksi keselamatan fungsional dasar pada sistem drive servo industri.</p>
 
   <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok sintesis sementara mengenai inverter/VSD pengantar. Teori mesin listrik penuh milik cabang dalam pendalaman: inverter/VSD pengantar. Teori mesin listrik penuh milik cabang</li>
-    <li>Kerangka: LVDT mengukur 0,25 mm sampai 250 mm tanpa gesekan inti; kerangka kerja terkait: karakteristik statis: linearitas, histeresis, resolusi, sensitivitas</li>
-    <li>Fokus bahasan: cara memeriksa kebenaran hasil pada pokok ini</li>
-  </ul>
+  <ul><li>Pokok bahasan utama mengenai penanganan kesalahan, batas torsi, dan safe torque off (sto).</li><li>Verifikasi teknis: hubungkan saluran ganda STO ke relay keselamatan atau PLC safety.</li><li>Pencegahan kekeliruan: menganggap fungsi STO otomatis mengunci posisi poros pada sumbu vertikal saat daya terputus.</li></ul>
 
   <h4>Definisi &amp; notasi</h4>
-  <p>Subbab ini membuka dengan menegaskan arti inverter/VSD pengantar. Teori mesin listrik penuh milik cabang sebagaimana dirumuskan pakem kelompok Sensor dan Aktuator: sinyal standar 4-20 mA kebal gangguan dan putus terdeteksi. Unsur istilah yang menyusunnya (inverter/VSD pengantar. Teori mesin listrik penuh milik cabang) diurai lebih dulu, sebab kekeliruan pada pendalaman: inverter/VSD pengantar. Teori mesin listrik penuh milik cabang umumnya berawal dari istilah yang tertukar. Setiap lambang diperkenalkan bersama nama besaran dan satuannya, lalu dipertahankan maknanya sampai bab berakhir.</p>
+  <p>Fungsi STO memutus suplai energi ke tahap daya IGBT/MOSFET tanpa mematikan logika pemantau encoder.</p>
 
   <h4>Rumus &amp; prosedur</h4>
-  <p>Kaidah hitung yang mengatur inverter/VSD pengantar. Teori mesin listrik penuh milik cabang diringkas oleh pakem kelompok berikut: servo berumpan-balik tertutup; stepper umumnya terbuka. Subbab ini menurunkan kaidah itu dari definisi, lalu memakainya dalam prosedur baku berikut.</p>
-  <ul>
-    <li>Berangkat dari definisi inverter/VSD pengantar. Teori mesin listrik penuh milik cabang pada label sebelumnya, tuliskan hubungan yang menghubungkan besaran diketahui dengan yang ditanyakan.</li>
-    <li>Susun data ke bentuk yang diminta kaidah (samakan satuan, rapikan tanda, kelompokkan suku sejenis bila ada).</li>
-    <li>Jalankan prosedur baris demi baris; di setiap pergantian baris, sebutkan kaidah yang dipakai agar pengerjaan dapat diaudit.</li>
-    <li>Nilai hasil dengan dua cara: taksiran kewajaran dan pengerjaan balik dari jawaban menuju data awal.</li>
-  </ul>
+  <p>1. Hubungkan saluran ganda STO ke relay keselamatan atau PLC safety; 2. Konfigurasikan batas torsi perangkat lunak saat homing; 3. Evaluasi perlu tidaknya rem mekanik fail-safe untuk sumbu vertikal.</p>
 
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh terpandu pada subbab ini menuntaskan satu kasus inverter/VSD pengantar. Teori mesin listrik penuh milik cabang dari awal sampai akhir: rumusan soal, penerapan pakem encoder inkremental menghitung pulsa; absolut membaca kode posisi pada inverter/VSD pengantar. Teori mesin listrik penuh milik cabang, sampai penafsiran hasil — setiap baris hitungan diberi keterangan kaidah yang sedang dipakai.</p>
-  <ul>
-    <li>Kerjakan soal dengan pola contoh tetapi data inverter/VSD pengantar. Teori mesin listrik penuh milik cabang yang baru; kunci hanya memuat hasil akhir, jadi langkah harus ditulis lengkap.</li>
-    <li>Buat satu soal setara tentang inverter/VSD pengantar. Teori mesin listrik penuh milik cabang dari konteks bab ini, tukarkan dengan pembaca lain, dan nilai pengerjaannya memakai daftar periksa subbab ini.</li>
-    <li>Tutup subbab dengan satu soal campuran yang memadukan subbab ini dengan subbab sebelumnya dalam bab yang sama.</li>
-  </ul>
+  <p>Sumbu vertikal mengangkat beban 20 kg dengan ball screw berefisiensi tinggi. Evaluasi apakah STO saja cukup menahan beban saat tombol e-stop ditekan. <em>Kunci singkat:</em> Tidak cukup; wajib rem magnetik spring-applied karena beban akan jatuh oleh gravitasi.</p>
 
   <h4>Batas Cakupan</h4>
-  <p>Ruang lingkup subbab ini ialah pokok judulnya di dalam pendalaman: inverter/VSD pengantar. Teori mesin listrik penuh milik cabang. Ruang subbab sebelumnya ("Perbandingan dengan pendekatan lain dalam inverter/VSD pengantar. Teori mesin listrik penuh milik cabang") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
+  <p>Tidak membahas sertifikasi audit keselamatan SIL 3 / PL e secara penuh.</p>
 
   <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Perbandingan dengan pendekatan lain dalam inverter/VSD pengantar. Teori mesin listrik penuh milik cabang" sebagai bekal masuk; tanpa bekal itu, inverter/VSD pengantar. Teori mesin listrik penuh milik cabang kehilangan titik berangkatnya. Sebagai subbab penutup bab, pokok ini merangkum bekal pendalaman: inverter/VSD pengantar. Teori mesin listrik penuh milik cabang untuk dipakai pada bab berikutnya, "Model teoretis untuk motor stepper (unipolar/bipolar, microstepping) dan servo". Kedudukan subbab ini pada cabang Kontrol Mekatronika dan Robotika ditopang oleh pakem strain gauge: faktor gauge ±2 untuk foil logam; dari simpul itulah jalur belajar diteruskan ke pokok lain yang memakai hasil inverter/VSD pengantar. Teori mesin listrik penuh milik cabang sebagai bahan mentahnya.</p>
+  <p>Melanjutkan pembahasan <em>Rasio kekakuan kopling dan resonansi dua-massa</em>, subbab ini menjadi fondasi langsung untuk <em>Perbandingan kinerja torsi, kecepatan, dan efisiensi</em>. <em>Sumber:</em> IEC 60034-1:2022 (Ed. 14.0, <em>Rotating electrical machines — Part 1: Rating and performance</em>).</p>
+
+  <h4>Kesalahan umum</h4>
+  <p>Menganggap fungsi STO otomatis mengunci posisi poros pada sumbu vertikal saat daya terputus.</p>
 
   </details>
 
 </details>
 
 <details>
-<summary><h2>Bab 6: Model teoretis untuk motor stepper (unipolar/bipolar, microstepping) dan servo</h2></summary>
+<summary><h2>Bab 6: Pemilihan stepper vs servo dan TCO</h2></summary>
 
-<p><em>Konteks bab:</em> Bab ini berada dalam buku "Motor Listrik untuk Mesin: AC, BLDC, Servo, dan Stepper" (Bidang Teknik Mesin, cabang Kontrol Mekatronika dan Robotika, kelompok Sensor dan Aktuator). Isi bab bergerak melalui besaran penentu dan hubungan dasar motor stepper (unipolar/bipolar, microstepping) dan servo; Mekanisme motor stepper (unipolar/bipolar, microstepping) dan servo langkah demi langkah; Penerapan motor stepper (unipolar/bipolar, microstepping) dan servo pada kasus nyata; Batas keabsahan dan kegagalan model motor stepper (unipolar/bipolar, microstepping) dan servo. Uraian lengkapnya mengikuti Batas Cakupan buku yang tertulis pada awal berkas, dengan model teoretis untuk motor stepper (unipolar/bipolar, microstepping) dan servo sebagai benang merah bahasannya.</p>
+<p><strong>Catatan:</strong> Bab ini membahas Pemilihan stepper vs servo dan TCO secara runtut melalui: Perbandingan kinerja torsi, kecepatan, dan efisiensi, Risiko kehilangan langkah dan pemulihan kesalahan, Model biaya total kepemilikan (TCO) motor dan drive, Alternatif closed-loop stepper untuk celah menengah, Matriks keputusan pemilihan teknologi penggerak. Seluruh rumus dan contoh mengacu pada standar IEC/ISO dan literatur penggerak mesin baku.</p>
 
   <details>
-  <summary><h3>A. Besaran penentu dan hubungan dasar motor stepper (unipolar/bipolar, microstepping) dan servo</h3></summary>
+  <summary><h3>A. Perbandingan kinerja torsi, kecepatan, dan efisiensi</h3></summary>
 
+  <p><strong>Catatan:</strong> Lingkup subbab ini meninjau perbandingan kinerja torsi, kecepatan, dan efisiensi dalam konteks pemilihan stepper vs servo dan tco.</p>
   <p><strong>Brief:</strong></p>
 
   <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan motor stepper (unipolar/bipolar, microstepping) dan servo secara tepat dalam rangkaian model teoretis untuk motor stepper (unipolar/bipolar, microstepping) dan servo. Keberhasilan subbab ini tampak ketika pembaca mengerjakan ulang pokok motor stepper (unipolar/bipolar tanpa membuka contoh dan mampu menyebutkan syarat yang membuat pengerjaannya sah.</p>
+  <p>Pembaca mampu membandingkan karakteristik dasar stepper loop terbuka terhadap servo AC/BLDC loop tertutup.</p>
 
   <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok besaran penentu dalam model teoretis untuk motor stepper (unipolar/bipolar, microstepping) dan servo</li>
-    <li>Pokok hubungan dasar motor stepper (unipolar/bipolar pada subbab ini</li>
-    <li>Pokok microstepping) pada subbab ini</li>
-    <li>Kerangka: sinyal standar 4-20 mA kebal gangguan dan putus terdeteksi; dimensi hitung terkait: RTD Pt100 linear; termokopel berjangkauan suhu lebih lebar</li>
-    <li>Fokus bahasan: batas penggunaannya di luar konteks bab ini</li>
-  </ul>
+  <ul><li>Pokok bahasan utama mengenai perbandingan kinerja torsi, kecepatan, dan efisiensi.</li><li>Verifikasi teknis: plot profil torsi-kecepatan target mesin.</li><li>Pencegahan kekeliruan: memilih stepper untuk putaran tinggi kontinu di atas 1.500 rpm karena melihat holding torque yang tampak besar di brosur.</li></ul>
 
   <h4>Definisi &amp; notasi</h4>
-  <p>Subbab ini membuka dengan menegaskan arti motor stepper (unipolar/bipolar, microstepping) dan servo sebagaimana dirumuskan pakem kelompok Sensor dan Aktuator: servo berumpan-balik tertutup; stepper umumnya terbuka. Pembaca dikenalkan pada kosakata pokoknya — motor stepper (unipolar/bipolar; microstepping); servo — beserta notasi penulisannya sebelum masuk ke pengerjaan. Bila satu lambang muncul dalam dua konteks di model teoretis untuk motor stepper (unipolar/bipolar, microstepping) dan servo, perbedaannya ditandai secara eksplisit agar tidak terbawa keliru ke subbab berikutnya.</p>
+  <p>Stepper menghasilkan torsi tinggi pada kecepatan sangat rendah tetapi menurun tajam di atas 600–1.000 rpm; servo mempertahankan torsi kontinu hingga ribuan rpm.</p>
 
   <h4>Rumus &amp; prosedur</h4>
-  <p>Kaidah hitung yang mengatur motor stepper (unipolar/bipolar, microstepping) dan servo diringkas oleh pakem kelompok berikut: karakteristik statis: linearitas, histeresis, resolusi, sensitivitas. Subbab ini menurunkan kaidah itu dari definisi, lalu memakainya dalam prosedur baku berikut.</p>
-  <ul>
-    <li>Berangkat dari definisi motor stepper (unipolar/bipolar, microstepping) dan servo pada label sebelumnya, tuliskan hubungan yang menghubungkan besaran diketahui dengan yang ditanyakan.</li>
-    <li>Susun data ke bentuk yang diminta kaidah (samakan satuan, rapikan tanda, kelompokkan suku sejenis bila ada).</li>
-    <li>Jalankan prosedur baris demi baris; di setiap pergantian baris, sebutkan kaidah yang dipakai agar pengerjaan dapat diaudit.</li>
-    <li>Nilai hasil dengan dua cara: taksiran kewajaran dan pengerjaan balik dari jawaban menuju data awal.</li>
-  </ul>
+  <p>1. Plot profil torsi-kecepatan target mesin; 2. Cek apakah beban sering mengalami lonjakan kejut acak; 3. Bandingkan disipasi panas saat motor diam menahan posisi.</p>
 
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh terpandu pada subbab ini menuntaskan satu kasus motor stepper (unipolar/bipolar dari awal sampai akhir: rumusan soal, penerapan pakem LVDT mengukur 0,25 mm sampai 250 mm tanpa gesekan inti pada motor stepper (unipolar/bipolar, microstepping) dan servo, sampai penafsiran hasil — setiap baris hitungan diberi keterangan kaidah yang sedang dipakai.</p>
-  <ul>
-    <li>Kerjakan soal dengan pola contoh tetapi data motor stepper (unipolar/bipolar yang baru; kunci hanya memuat hasil akhir, jadi langkah harus ditulis lengkap.</li>
-    <li>Buat satu soal setara tentang motor stepper (unipolar/bipolar, microstepping) dan servo dari konteks bab ini, tukarkan dengan pembaca lain, dan nilai pengerjaannya memakai daftar periksa subbab ini.</li>
-    <li>Tutup subbab dengan satu soal campuran yang memadukan subbab ini dengan subbab sebelumnya dalam bab yang sama.</li>
-  </ul>
+  <p>Konveyor indeks berhenti 70% waktu dan berputar singkat pada 2.400 rpm puncak. Tentukan keluarga motor yang lebih hemat energi dan aman. <em>Kunci singkat:</em> Servo AC/BLDC (efisien saat diam, torsi terjaga di 2.400 rpm).</p>
 
   <h4>Batas Cakupan</h4>
-  <p>Subbab ini hanya membahas pokok pada judulnya dalam model teoretis untuk motor stepper (unipolar/bipolar, microstepping) dan servo. Ruang subbab berikutnya ("Mekanisme motor stepper (unipolar/bipolar, microstepping) dan servo langkah demi langkah") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
+  <p>Tidak mencakup perbandingan terhadap aktuator pneumatik atau hidrolik.</p>
 
   <h4>Keterkaitan</h4>
-  <p>Sebagai subbab pembuka, motor stepper (unipolar/bipolar, microstepping) dan servo meletakkan bekal bagi seluruh rangkaian model teoretis untuk motor stepper (unipolar/bipolar, microstepping) dan servo. Ke depan, hasilnya diteruskan ke "Mekanisme motor stepper (unipolar/bipolar, microstepping) dan servo langkah demi langkah", yang memakai pokok ini sebagai langkah awal pengerjaannya. Kedudukan subbab ini pada cabang Kontrol Mekatronika dan Robotika ditopang oleh pakem encoder inkremental menghitung pulsa; absolut membaca kode posisi; dari simpul itulah jalur belajar diteruskan ke pokok lain yang memakai hasil motor stepper (unipolar/bipolar, microstepping) dan servo sebagai bahan mentahnya.</p>
+  <p>Melanjutkan pembahasan <em>Penanganan kesalahan, batas torsi, dan Safe Torque Off (STO)</em>, subbab ini menjadi fondasi langsung untuk <em>Risiko kehilangan langkah dan pemulihan kesalahan</em>. <em>Sumber:</em> Kenjo, T., &amp; Sugawara, A. (1994). <em>Stepping Motors and Their Microprocessor Controls</em> (2nd ed.). Oxford University Press.</p>
 
   <h4>Kesalahan umum</h4>
-  <p>Notasi pada motor stepper (unipolar/bipolar, microstepping) dan servo rawan disalahbaca ketika lambang yang sama dipakai untuk dua makna berbeda saat konteksnya bergeser di dalam model teoretis untuk motor stepper (unipolar/bipolar, microstepping) dan servo. Subbab ini menegaskan kembali arti tiap lambang saat pertama muncul, menekankan pakem karakteristik statis: linearitas, histeresis, resolusi, sensitivitas, dan menutup dengan daftar kekeliruan tulis yang wajib dihindari pembaca.</p>
+  <p>Memilih stepper untuk putaran tinggi kontinu di atas 1.500 rpm karena melihat holding torque yang tampak besar di brosur.</p>
 
   </details>
 
   <details>
-  <summary><h3>B. Mekanisme motor stepper (unipolar/bipolar, microstepping) dan servo langkah demi langkah</h3></summary>
+  <summary><h3>B. Risiko kehilangan langkah dan pemulihan kesalahan</h3></summary>
 
+  <p><strong>Catatan:</strong> Lingkup subbab ini meninjau risiko kehilangan langkah dan pemulihan kesalahan dalam konteks pemilihan stepper vs servo dan tco.</p>
   <p><strong>Brief:</strong></p>
 
   <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan motor stepper (unipolar/bipolar, microstepping) dan servo secara tepat dalam rangkaian model teoretis untuk motor stepper (unipolar/bipolar, microstepping) dan servo. Keberhasilan subbab ini tampak ketika pembaca mengerjakan ulang pokok motor stepper (unipolar/bipolar tanpa membuka contoh dan mampu menyebutkan syarat yang membuat pengerjaannya sah.</p>
+  <p>Pembaca mampu menilai konsekuensi operasional antara stepper loop terbuka, closed-loop stepper, dan servo penuh.</p>
 
   <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok mekanisme motor stepper (unipolar/bipolar dalam model teoretis untuk motor stepper (unipolar/bipolar, microstepping) dan servo</li>
-    <li>Pokok microstepping) pada subbab ini</li>
-    <li>Pokok servo langkah demi langkah pada subbab ini</li>
-    <li>Kerangka: RTD Pt100 linear; termokopel berjangkauan suhu lebih lebar; dimensi hitung terkait: strain gauge: faktor gauge ±2 untuk foil logam</li>
-    <li>Fokus bahasan: penerapannya pada contoh dalam bab yang sama</li>
-  </ul>
+  <ul><li>Pokok bahasan utama mengenai risiko kehilangan langkah dan pemulihan kesalahan.</li><li>Verifikasi teknis: hitung margin torsi minimum (biasanya 1,5–2× untuk stepper terbuka).</li><li>Pencegahan kekeliruan: menurunkan margin torsi stepper terbuka hingga 10% sehingga lonjakan gesekan kecil memicu miss-step tersembunyi.</li></ul>
 
   <h4>Definisi &amp; notasi</h4>
-  <p>Subbab ini membuka dengan menegaskan arti motor stepper (unipolar/bipolar, microstepping) dan servo sebagaimana dirumuskan pakem kelompok Sensor dan Aktuator: servo berumpan-balik tertutup; stepper umumnya terbuka. Istilah penyusunnya — motor stepper (unipolar/bipolar; microstepping); servo — didefinisikan satu per satu sebelum dipakai, dan istilah yang mirip tetapi berlainan makna ditegaskan batasnya terhadap pokok tetangga di dalam model teoretis untuk motor stepper (unipolar/bipolar, microstepping) dan servo. Notasi serta singkatan ditulis lengkap saat pertama kali muncul (nama besaran, simbol, dan satuannya bila ada), kemudian dipakai secara konsisten sampai akhir bab; lambang yang sama tidak dibiarkan bergeser arti antar subbab.</p>
+  <p>Kehilangan langkah pada loop terbuka tidak menghasilkan alarm otomatis hingga produk cacat atau mekanisme menabrak batas.</p>
 
   <h4>Rumus &amp; prosedur</h4>
-  <p>Kaidah hitung yang mengatur motor stepper (unipolar/bipolar, microstepping) dan servo diringkas oleh pakem kelompok berikut: RTD Pt100 linear; termokopel berjangkauan suhu lebih lebar. Subbab ini menurunkan kaidah itu dari definisi, lalu memakainya dalam prosedur baku berikut.</p>
-  <ul>
-    <li>Berangkat dari definisi motor stepper (unipolar/bipolar, microstepping) dan servo pada label sebelumnya, tuliskan hubungan yang menghubungkan besaran diketahui dengan yang ditanyakan.</li>
-    <li>Susun data ke bentuk yang diminta kaidah (samakan satuan, rapikan tanda, kelompokkan suku sejenis bila ada).</li>
-    <li>Jalankan prosedur baris demi baris; di setiap pergantian baris, sebutkan kaidah yang dipakai agar pengerjaan dapat diaudit.</li>
-    <li>Nilai hasil dengan dua cara: taksiran kewajaran dan pengerjaan balik dari jawaban menuju data awal.</li>
-  </ul>
+  <p>1. Hitung margin torsi minimum (biasanya 1,5–2× untuk stepper terbuka); 2. Identifikasi nilai kerugian per unit produk cacat bila posisi meleset; 3. Pilih closed-loop stepper atau servo bila kegagalan tidak dapat ditoleransi.</p>
 
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh terpandu pada subbab ini menuntaskan satu kasus motor stepper (unipolar/bipolar dari awal sampai akhir: rumusan soal, penerapan pakem aktuator mengubah sinyal kendali menjadi gerak mekanik pada motor stepper (unipolar/bipolar, microstepping) dan servo, sampai penafsiran hasil — setiap baris hitungan diberi keterangan kaidah yang sedang dipakai.</p>
-  <ul>
-    <li>Kerjakan soal dengan pola contoh tetapi data motor stepper (unipolar/bipolar yang baru; kunci hanya memuat hasil akhir, jadi langkah harus ditulis lengkap.</li>
-    <li>Buat satu soal setara tentang motor stepper (unipolar/bipolar, microstepping) dan servo dari konteks bab ini, tukarkan dengan pembaca lain, dan nilai pengerjaannya memakai daftar periksa subbab ini.</li>
-    <li>Tutup subbab dengan satu soal campuran yang memadukan subbab ini dengan subbab sebelumnya dalam bab yang sama.</li>
-  </ul>
+  <p>Mesin dispenser obat bekerja 24 jam tanpa sensor posisi produk. Jika satu kesalahan posisi merusak batch senilai tinggi, bandingkan stepper terbuka vs closed-loop. <em>Kunci singkat:</em> Wajib loop tertutup (closed-loop stepper atau servo) agar alarm fault langsung muncul.</p>
 
   <h4>Batas Cakupan</h4>
-  <p>Ruang lingkup subbab ini ialah pokok judulnya di dalam model teoretis untuk motor stepper (unipolar/bipolar, microstepping) dan servo. Ruang subbab sebelumnya ("Besaran penentu dan hubungan dasar motor stepper (unipolar/bipolar, microstepping) dan servo") dan subbab berikutnya ("Penerapan motor stepper (unipolar/bipolar, microstepping) dan servo pada kasus nyata") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
+  <p>Tidak membahas sistem inspeksi visi kamera hilir.</p>
 
   <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Besaran penentu dan hubungan dasar motor stepper (unipolar/bipolar, microstepping) dan servo" sebagai bekal masuk; tanpa bekal itu, motor stepper (unipolar/bipolar, microstepping) dan servo kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Penerapan motor stepper (unipolar/bipolar, microstepping) dan servo pada kasus nyata", yang memakai pokok ini sebagai langkah awal pengerjaannya. Kedudukan subbab ini pada cabang Kontrol Mekatronika dan Robotika ditopang oleh pakem strain gauge: faktor gauge ±2 untuk foil logam; dari simpul itulah jalur belajar diteruskan ke pokok lain yang memakai hasil motor stepper (unipolar/bipolar, microstepping) dan servo sebagai bahan mentahnya.</p>
+  <p>Melanjutkan pembahasan <em>Perbandingan kinerja torsi, kecepatan, dan efisiensi</em>, subbab ini menjadi fondasi langsung untuk <em>Model biaya total kepemilikan (TCO) motor dan drive</em>. <em>Sumber:</em> Kenjo, T., &amp; Sugawara, A. (1994). <em>Stepping Motors and Their Microprocessor Controls</em> (2nd ed.). Oxford University Press.</p>
 
   <h4>Kesalahan umum</h4>
-  <p>Notasi pada motor stepper (unipolar/bipolar, microstepping) dan servo rawan disalahbaca ketika lambang yang sama dipakai untuk dua makna berbeda saat konteksnya bergeser di dalam model teoretis untuk motor stepper (unipolar/bipolar, microstepping) dan servo. Subbab ini menegaskan kembali arti tiap lambang saat pertama muncul, menekankan pakem RTD Pt100 linear; termokopel berjangkauan suhu lebih lebar, dan menutup dengan daftar kekeliruan tulis yang wajib dihindari pembaca.</p>
+  <p>Menurunkan margin torsi stepper terbuka hingga 10% sehingga lonjakan gesekan kecil memicu miss-step tersembunyi.</p>
 
   </details>
 
   <details>
-  <summary><h3>C. Penerapan motor stepper (unipolar/bipolar, microstepping) dan servo pada kasus nyata</h3></summary>
+  <summary><h3>C. Model biaya total kepemilikan (TCO) motor dan drive</h3></summary>
 
+  <p><strong>Catatan:</strong> Lingkup subbab ini meninjau model biaya total kepemilikan (tco) motor dan drive dalam konteks pemilihan stepper vs servo dan tco.</p>
   <p><strong>Brief:</strong></p>
 
   <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan motor stepper (unipolar/bipolar, microstepping) dan servo secara tepat dalam rangkaian model teoretis untuk motor stepper (unipolar/bipolar, microstepping) dan servo. Pada akhir subbab, pembaca sanggup membedakan motor stepper (unipolar/bipolar dari microstepping) dan memilih pendekatan yang tepat untuk masing-masing di dalam model teoretis untuk motor stepper (unipolar/bipolar, microstepping) dan servo.</p>
+  <p>Pembaca mampu menghitung TCO lima tahun yang mencakup investasi awal, energi listrik, perawatan, dan downtime.</p>
 
   <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok penerapan motor stepper (unipolar/bipolar dalam model teoretis untuk motor stepper (unipolar/bipolar, microstepping) dan servo</li>
-    <li>Pokok microstepping) pada subbab ini</li>
-    <li>Pokok servo pada kasus nyata pada subbab ini</li>
-    <li>Kerangka: RTD Pt100 linear; termokopel berjangkauan suhu lebih lebar; kerangka kerja terkait: LVDT mengukur 0,25 mm sampai 250 mm tanpa gesekan inti</li>
-    <li>Fokus bahasan: pengertian dan kedudukan pokok ini dalam babnya</li>
-  </ul>
+  <ul><li>Pokok bahasan utama mengenai model biaya total kepemilikan (tco) motor dan drive.</li><li>Verifikasi teknis: jumlahkan harga motor, drive, kabel encoder, dan aksesori.</li><li>Pencegahan kekeliruan: membandingkan harga motor semata tanpa menghitung harga drive, kabel berpelindung, dan tagihan listrik tahunan.</li></ul>
 
   <h4>Definisi &amp; notasi</h4>
-  <p>Definisi kerja yang dipakai sejak subbab ini: motor stepper (unipolar/bipolar, microstepping) dan servo dipahami mengikuti pakem kelompok Sensor dan Aktuator — servo berumpan-balik tertutup; stepper umumnya terbuka. Pembaca dikenalkan pada kosakata pokoknya — motor stepper (unipolar/bipolar; microstepping); servo — beserta notasi penulisannya sebelum masuk ke pengerjaan. Bila satu lambang muncul dalam dua konteks di model teoretis untuk motor stepper (unipolar/bipolar, microstepping) dan servo, perbedaannya ditandai secara eksplisit agar tidak terbawa keliru ke subbab berikutnya.</p>
+  <p>$\text{TCO} = C_{\text{capex}} + C_{\text{energi}} + C_{\text{perawatan}} + C_{\text{downtime}}$ selama umur pakai $N$ tahun.</p>
 
   <h4>Rumus &amp; prosedur</h4>
-  <p>Prosedur pada motor stepper (unipolar/bipolar, microstepping) dan servo bertumpu pada pakem kelompok ini: encoder inkremental menghitung pulsa; absolut membaca kode posisi. Setiap pemakaiannya ditulis sebagai urutan langkah yang dapat diperiksa ulang oleh pembaca lain.</p>
-  <ul>
-    <li>Tulis ulang soal motor stepper (unipolar/bipolar, microstepping) dan servo dengan kalimat sendiri: apa datanya, apa yang dicari.</li>
-    <li>Periksa syarat berlakunya pakem pada data tersebut dan tuliskan alasan pemilihan kaidahnya di tepi pengerjaan.</li>
-    <li>Kerjakan substitusi tahap demi tahap tanpa melompat baris, jaga konsistensi satuan dan tanda pada setiap baris.</li>
-    <li>Tutup dengan uji balik: cocokkan hasil terhadap taksiran awal dan terhadap bunyi pertanyaan semula.</li>
-  </ul>
+  <p>1. Jumlahkan harga motor, drive, kabel encoder, dan aksesori; 2. Hitung konsumsi energi tahunan $E = P_{\text{rata-rata}} \times t_{\text{operasi}}$; 3. Tambahkan estimasi biaya sikat atau downtime tak terencana.</p>
 
   <h4>Contoh &amp; latihan</h4>
-  <p>Satu contoh penuh membuka subbab ini: dari situasi model teoretis untuk motor stepper (unipolar/bipolar, microstepping) dan servo diambil kasus yang memuat motor stepper (unipolar/bipolar, lalu motor stepper (unipolar/bipolar, microstepping) dan servo dikerjakan mengikuti pakem aktuator mengubah sinyal kendali menjadi gerak mekanik sampai diperoleh hasil yang ditafsirkan maknanya dalam situasi tersebut.</p>
-  <ul>
-    <li>Latihan meniru: selesaikan kasus sejajar dengan mengganti data motor stepper (unipolar/bipolar dari contoh, tanpa mengubah urutan langkahnya.</li>
-    <li>Latihan mengubah: susun ulang kasusnya sehingga motor stepper (unipolar/bipolar, microstepping) dan servo harus dimulai dari besaran yang berbeda, dan jelaskan penyesuaian langkahnya.</li>
-    <li>Latihan menilai: bandingkan dua pengerjaan yang sama-sama sampai ke jawaban; tentukan mana yang alasannya sah dan tulis dasar penilaiannya.</li>
-  </ul>
+  <p>Sistem A (capex rendah) menarik daya diam rata-rata 80 W dan Sistem B (capex lebih tinggi Rp1.500.000) hanya menarik 15 W selama 6.000 jam/tahun dengan tarif Rp1.500/kWh. Hitung penghematan energi per tahun. <em>Kunci singkat:</em> $\Delta E=390$ kWh/thn; hemat Rp585.000/thn (payback $\approx 2{,}56$ thn).</p>
 
   <h4>Batas Cakupan</h4>
-  <p>Subbab ini hanya membahas pokok pada judulnya dalam model teoretis untuk motor stepper (unipolar/bipolar, microstepping) dan servo. Ruang subbab sebelumnya ("Mekanisme motor stepper (unipolar/bipolar, microstepping) dan servo langkah demi langkah") dan subbab berikutnya ("Batas keabsahan dan kegagalan model motor stepper (unipolar/bipolar, microstepping) dan servo") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
+  <p>Tidak memasukkan analisis nilai waktu uang (NPV/IRR) mendalam.</p>
 
   <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Mekanisme motor stepper (unipolar/bipolar, microstepping) dan servo langkah demi langkah" sebagai bekal masuk; tanpa bekal itu, motor stepper (unipolar/bipolar, microstepping) dan servo kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Batas keabsahan dan kegagalan model motor stepper (unipolar/bipolar, microstepping) dan servo", yang memakai pokok ini sebagai langkah awal pengerjaannya. Dalam susunan cabang Kontrol Mekatronika dan Robotika, subbab ini menempati simpul yang menghubungkan model teoretis untuk motor stepper (unipolar/bipolar, microstepping) dan servo dengan pakem sinyal standar 4-20 mA kebal gangguan dan putus terdeteksi; menguasainya membuat pakem-pakem tetangga dalam bab ini terbaca sebagai satu kesatuan.</p>
+  <p>Melanjutkan pembahasan <em>Risiko kehilangan langkah dan pemulihan kesalahan</em>, subbab ini menjadi fondasi langsung untuk <em>Alternatif closed-loop stepper untuk celah menengah</em>. <em>Sumber:</em> Hughes, A., &amp; Drury, B. (2019). <em>Electric Motors and Drives</em> (5th ed.). Newnes.</p>
 
   <h4>Kesalahan umum</h4>
-  <p>Pada motor stepper (unipolar/bipolar, microstepping) dan servo, kekeliruan khas pembaca adalah tertukar antara motor stepper (unipolar/bipolar dan microstepping), serta lalai menuliskan satuan atau tanda pada hasil antara. Karena itu subbab ini meletakkan dua pengerjaan berdampingan — yang keliru dan yang benar — dan meminta pembaca menemukan baris pertama yang menyimpang sebelum membaca perbaikannya.</p>
+  <p>Membandingkan harga motor semata tanpa menghitung harga drive, kabel berpelindung, dan tagihan listrik tahunan.</p>
 
   </details>
 
   <details>
-  <summary><h3>D. Batas keabsahan dan kegagalan model motor stepper (unipolar/bipolar, microstepping) dan servo</h3></summary>
+  <summary><h3>D. Alternatif closed-loop stepper untuk celah menengah</h3></summary>
 
+  <p><strong>Catatan:</strong> Lingkup subbab ini meninjau alternatif closed-loop stepper untuk celah menengah dalam konteks pemilihan stepper vs servo dan tco.</p>
   <p><strong>Brief:</strong></p>
 
   <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan motor stepper (unipolar/bipolar, microstepping) dan servo secara tepat dalam rangkaian model teoretis untuk motor stepper (unipolar/bipolar, microstepping) dan servo. Tujuan ini terukur dari langkah tertulis yang lengkap pada soal setara mengenai motor stepper (unipolar/bipolar — bukan dari jawaban akhir yang ditebak tanpa alasan.</p>
+  <p>Pembaca mampu mengevaluasi kapan closed-loop stepper menjadi kompromi optimal di antara stepper terbuka dan servo.</p>
 
   <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok batas keabsahan dalam model teoretis untuk motor stepper (unipolar/bipolar, microstepping) dan servo</li>
-    <li>Pokok kegagalan model motor stepper (unipolar/bipolar pada subbab ini</li>
-    <li>Pokok microstepping) pada subbab ini</li>
-    <li>Kerangka: sinyal standar 4-20 mA kebal gangguan dan putus terdeteksi; kerangka kerja terkait: strain gauge: faktor gauge ±2 untuk foil logam</li>
-    <li>Fokus bahasan: besaran penentu hasil pada pokok ini</li>
-  </ul>
+  <ul><li>Pokok bahasan utama mengenai alternatif closed-loop stepper untuk celah menengah.</li><li>Verifikasi teknis: periksa kecepatan maksimum (umumnya $\le 1.200$ rpm efektif).</li><li>Pencegahan kekeliruan: mengira closed-loop stepper dapat menyamai kecepatan 5.000 rpm motor servo AC tegangan tinggi.</li></ul>
 
   <h4>Definisi &amp; notasi</h4>
-  <p>Subbab ini membuka dengan menegaskan arti motor stepper (unipolar/bipolar, microstepping) dan servo sebagaimana dirumuskan pakem kelompok Sensor dan Aktuator: servo berumpan-balik tertutup; stepper umumnya terbuka. Istilah penyusunnya — motor stepper (unipolar/bipolar; microstepping); servo — didefinisikan satu per satu sebelum dipakai, dan istilah yang mirip tetapi berlainan makna ditegaskan batasnya terhadap pokok tetangga di dalam model teoretis untuk motor stepper (unipolar/bipolar, microstepping) dan servo. Notasi serta singkatan ditulis lengkap saat pertama kali muncul (nama besaran, simbol, dan satuannya bila ada), kemudian dipakai secara konsisten sampai akhir bab; lambang yang sama tidak dibiarkan bergeser arti antar subbab.</p>
+  <p>Closed-loop stepper menambahkan encoder di belakang motor stepper dengan pengendali arus vektor otomatis.</p>
 
   <h4>Rumus &amp; prosedur</h4>
-  <p>Kaidah hitung yang mengatur motor stepper (unipolar/bipolar, microstepping) dan servo diringkas oleh pakem kelompok berikut: karakteristik statis: linearitas, histeresis, resolusi, sensitivitas. Subbab ini menurunkan kaidah itu dari definisi, lalu memakainya dalam prosedur baku berikut.</p>
-  <ul>
-    <li>Berangkat dari definisi motor stepper (unipolar/bipolar, microstepping) dan servo pada label sebelumnya, tuliskan hubungan yang menghubungkan besaran diketahui dengan yang ditanyakan.</li>
-    <li>Susun data ke bentuk yang diminta kaidah (samakan satuan, rapikan tanda, kelompokkan suku sejenis bila ada).</li>
-    <li>Jalankan prosedur baris demi baris; di setiap pergantian baris, sebutkan kaidah yang dipakai agar pengerjaan dapat diaudit.</li>
-    <li>Nilai hasil dengan dua cara: taksiran kewajaran dan pengerjaan balik dari jawaban menuju data awal.</li>
-  </ul>
+  <p>1. Periksa kecepatan maksimum (umumnya $\le 1.200$ rpm efektif); 2. Manfaatkan reduksi panas saat diam karena arus diturunkan sesuai beban; 3. Bandingkan harga paket lengkap terhadap servo ekonomis.</p>
 
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh terpandu pada subbab ini menuntaskan satu kasus motor stepper (unipolar/bipolar dari awal sampai akhir: rumusan soal, penerapan pakem encoder inkremental menghitung pulsa; absolut membaca kode posisi pada motor stepper (unipolar/bipolar, microstepping) dan servo, sampai penafsiran hasil — setiap baris hitungan diberi keterangan kaidah yang sedang dipakai.</p>
-  <ul>
-    <li>Kerjakan soal dengan pola contoh tetapi data motor stepper (unipolar/bipolar yang baru; kunci hanya memuat hasil akhir, jadi langkah harus ditulis lengkap.</li>
-    <li>Buat satu soal setara tentang motor stepper (unipolar/bipolar, microstepping) dan servo dari konteks bab ini, tukarkan dengan pembaca lain, dan nilai pengerjaannya memakai daftar periksa subbab ini.</li>
-    <li>Tutup subbab dengan satu soal campuran yang memadukan subbab ini dengan subbab sebelumnya dalam bab yang sama.</li>
-  </ul>
+  <p>Mesin label botol bekerja pada 300 rpm dengan beban sesekali tersangkut. Mengapa closed-loop stepper unggul atas stepper terbuka? <em>Kunci singkat:</em> Menurunkan arus panas saat ringan dan memulihkan atau memicu alarm saat tersangkut.</p>
 
   <h4>Batas Cakupan</h4>
-  <p>Ruang lingkup subbab ini ialah pokok judulnya di dalam model teoretis untuk motor stepper (unipolar/bipolar, microstepping) dan servo. Ruang subbab sebelumnya ("Penerapan motor stepper (unipolar/bipolar, microstepping) dan servo pada kasus nyata") dan subbab berikutnya ("Perbandingan dengan pendekatan lain dalam motor stepper (unipolar/bipolar, microstepping) dan servo") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
+  <p>Tidak membahas protokol EtherCAT atau CANopen tingkat paket data.</p>
 
   <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Penerapan motor stepper (unipolar/bipolar, microstepping) dan servo pada kasus nyata" sebagai bekal masuk; tanpa bekal itu, motor stepper (unipolar/bipolar, microstepping) dan servo kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Perbandingan dengan pendekatan lain dalam motor stepper (unipolar/bipolar, microstepping) dan servo", yang memakai pokok ini sebagai langkah awal pengerjaannya. Kedudukan subbab ini pada cabang Kontrol Mekatronika dan Robotika ditopang oleh pakem sinyal standar 4-20 mA kebal gangguan dan putus terdeteksi; dari simpul itulah jalur belajar diteruskan ke pokok lain yang memakai hasil motor stepper (unipolar/bipolar, microstepping) dan servo sebagai bahan mentahnya.</p>
+  <p>Melanjutkan pembahasan <em>Model biaya total kepemilikan (TCO) motor dan drive</em>, subbab ini menjadi fondasi langsung untuk <em>Matriks keputusan pemilihan teknologi penggerak</em>. <em>Sumber:</em> Kenjo, T., &amp; Sugawara, A. (1994). <em>Stepping Motors and Their Microprocessor Controls</em> (2nd ed.). Oxford University Press.</p>
+
+  <h4>Kesalahan umum</h4>
+  <p>Mengira closed-loop stepper dapat menyamai kecepatan 5.000 rpm motor servo AC tegangan tinggi.</p>
 
   </details>
 
   <details>
-  <summary><h3>E. Perbandingan dengan pendekatan lain dalam motor stepper (unipolar/bipolar, microstepping) dan servo</h3></summary>
+  <summary><h3>E. Matriks keputusan pemilihan teknologi penggerak</h3></summary>
 
+  <p><strong>Catatan:</strong> Lingkup subbab ini meninjau matriks keputusan pemilihan teknologi penggerak dalam konteks pemilihan stepper vs servo dan tco.</p>
   <p><strong>Brief:</strong></p>
 
   <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan motor stepper (unipolar/bipolar, microstepping) dan servo secara tepat dalam rangkaian model teoretis untuk motor stepper (unipolar/bipolar, microstepping) dan servo. Keberhasilan subbab ini tampak ketika pembaca mengerjakan ulang pokok motor stepper (unipolar/bipolar tanpa membuka contoh dan mampu menyebutkan syarat yang membuat pengerjaannya sah.</p>
+  <p>Pembaca mampu menyusun rubrik berbobot untuk mendokumentasikan alasan teknis dan ekonomi pemilihan motor.</p>
 
   <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok perbandingan dengan pendekatan lain dalam motor stepper (unipolar/bipolar dalam model teoretis untuk motor stepper (unipolar/bipolar, microstepping) dan servo</li>
-    <li>Pokok microstepping) pada subbab ini</li>
-    <li>Pokok servo pada subbab ini</li>
-    <li>Kerangka: aktuator mengubah sinyal kendali menjadi gerak mekanik; kerangka kerja terkait: LVDT mengukur 0,25 mm sampai 250 mm tanpa gesekan inti</li>
-    <li>Fokus bahasan: besaran penentu hasil pada pokok ini</li>
-  </ul>
+  <ul><li>Pokok bahasan utama mengenai matriks keputusan pemilihan teknologi penggerak.</li><li>Verifikasi teknis: tetapkan kriteria wajib (pass/fail) terlebih dahulu.</li><li>Pencegahan kekeliruan: memberi bobot tinggi pada fitur yang tidak dibutuhkan mesin sehingga selalu mengarah ke opsi paling mahal.</li></ul>
 
   <h4>Definisi &amp; notasi</h4>
-  <p>Pengertian pokok yang dikunci di subbab ini ialah motor stepper (unipolar/bipolar, microstepping) dan servo, dibaca persis dalam pakem kelompok Sensor dan Aktuator: servo berumpan-balik tertutup; stepper umumnya terbuka. Unsur istilah yang menyusunnya (motor stepper (unipolar/bipolar; microstepping); servo) diurai lebih dulu, sebab kekeliruan pada model teoretis untuk motor stepper (unipolar/bipolar, microstepping) dan servo umumnya berawal dari istilah yang tertukar. Setiap lambang diperkenalkan bersama nama besaran dan satuannya, lalu dipertahankan maknanya sampai bab berakhir.</p>
+  <p>Skor berbobot $S = \sum w_i s_i$ dengan $\sum w_i = 1$ mencakup akurasi, kecepatan, biaya, kebisingan, dan perawatan.</p>
 
   <h4>Rumus &amp; prosedur</h4>
-  <p>Rumus tumpuan subbab ini adalah pakem kelompok berikut: strain gauge: faktor gauge ±2 untuk foil logam. Hubungan itu dipakai hanya setelah syarat pada data terpenuhi, bukan dihafal lepas dari konteks motor stepper (unipolar/bipolar, microstepping) dan servo.</p>
-  <ul>
-    <li>Catat besaran yang diketahui dan yang ditanyakan pada motor stepper (unipolar/bipolar, microstepping) dan servo, lengkap dengan satuan dan tandanya.</li>
-    <li>Tentukan kaidah dari pakem di atas yang syaratnya cocok dengan data; bila syaratnya tidak terpenuhi, kembali ke definisi pada label sebelumnya.</li>
-    <li>Ganti nilai ke dalam rumus selangkah demi selangkah — satu baris untuk satu operasi — supaya titik kekeliruan mudah dilacak.</li>
-    <li>Periksa hasil dengan taksiran kasar dan dengan memasukkannya kembali ke hubungan awal; hasil baru diterima bila kedua pemeriksaan itu lolos.</li>
-  </ul>
+  <p>1. Tetapkan kriteria wajib (pass/fail) terlebih dahulu; 2. Beri bobot numerik sesuai prioritas proyek; 3. Hitung skor total tiap kandidat dan lakukan uji sensitivitas bobot.</p>
 
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh yang dikerjakan sampai tuntas memakai sebuah soal terstruktur tentang model teoretis untuk motor stepper (unipolar/bipolar, microstepping) dan servo yang memuat motor stepper (unipolar/bipolar: diketahui dan ditanyakan ditulis lebih dulu, pakem aktuator mengubah sinyal kendali menjadi gerak mekanik diterapkan pada motor stepper (unipolar/bipolar, microstepping) dan servo baris demi baris disertai alasan tiap langkah, dan hasil akhirnya ditafsirkan kembali ke bunyi soal — tidak berhenti pada angka.</p>
-  <ul>
-    <li>Soal tiruan: kerjakan kembali contoh dengan data pada motor stepper (unipolar/bipolar diganti; selesaikan sebelum membuka pembahasan.</li>
-    <li>Soal ubahan: tukar besaran yang ditanyakan pada motor stepper (unipolar/bipolar, microstepping) dan servo, lalu tunjukkan langkah mana yang berubah karenanya.</li>
-    <li>Soal penalaran: periksa pengerjaan teman yang disediakan di subbab ini, temukan baris pertamanya yang keliru, dan perbaiki dengan alasan tertulis.</li>
-  </ul>
+  <p>Dua kandidat meraih skor kedinamisan 8 vs 9 (bobot 0,4) dan skor biaya 9 vs 6 (bobot 0,6). Hitung skor total kedua kandidat. <em>Kunci singkat:</em> Kandidat A $= 8{,}6$; Kandidat B $= 7{,}2$ (A unggul).</p>
 
   <h4>Batas Cakupan</h4>
-  <p>Di sini model teoretis untuk motor stepper (unipolar/bipolar, microstepping) dan servo dibatasi pada pokok judul subbab ini saja. Ruang subbab sebelumnya ("Batas keabsahan dan kegagalan model motor stepper (unipolar/bipolar, microstepping) dan servo") dan subbab berikutnya ("Sintesis sementara mengenai motor stepper (unipolar/bipolar, microstepping) dan servo") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
+  <p>Tidak membahas prosedur tender pengadaan vendor pabrik.</p>
 
   <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Batas keabsahan dan kegagalan model motor stepper (unipolar/bipolar, microstepping) dan servo" sebagai bekal masuk; tanpa bekal itu, motor stepper (unipolar/bipolar, microstepping) dan servo kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Sintesis sementara mengenai motor stepper (unipolar/bipolar, microstepping) dan servo", yang memakai pokok ini sebagai langkah awal pengerjaannya. Pada peta cabang Kontrol Mekatronika dan Robotika, pokok ini bertumpu pada pakem sinyal standar 4-20 mA kebal gangguan dan putus terdeteksi dan menjadi prasyarat membaca pakem lain dalam bab yang sama.</p>
+  <p>Melanjutkan pembahasan <em>Alternatif closed-loop stepper untuk celah menengah</em>, subbab ini menjadi fondasi langsung untuk <em>Momen inersia silinder, poros, dan beban translasi</em>. <em>Sumber:</em> Bolton, W. (2019). <em>Mechatronics</em> (7th ed.). Pearson.</p>
 
-  </details>
-
-  <details>
-  <summary><h3>F. Sintesis sementara mengenai motor stepper (unipolar/bipolar, microstepping) dan servo</h3></summary>
-
-  <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan motor stepper (unipolar/bipolar, microstepping) dan servo secara tepat dalam rangkaian model teoretis untuk motor stepper (unipolar/bipolar, microstepping) dan servo. Pembaca dinyatakan tuntas bila sanggup memeriksa kewajaran hasil motor stepper (unipolar/bipolar dan menunjukkan letak kekeliruan pada pengerjaan yang sengaja dibuat menyimpang.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok sintesis sementara mengenai motor stepper (unipolar/bipolar dalam model teoretis untuk motor stepper (unipolar/bipolar, microstepping) dan servo</li>
-    <li>Pokok microstepping) pada subbab ini</li>
-    <li>Pokok servo pada subbab ini</li>
-    <li>Kerangka: sinyal standar 4-20 mA kebal gangguan dan putus terdeteksi; kerangka kerja terkait: strain gauge: faktor gauge ±2 untuk foil logam</li>
-    <li>Fokus bahasan: batas penggunaannya di luar konteks bab ini</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Pengertian pokok yang dikunci di subbab ini ialah motor stepper (unipolar/bipolar, microstepping) dan servo, dibaca persis dalam pakem kelompok Sensor dan Aktuator: servo berumpan-balik tertutup; stepper umumnya terbuka. Istilah penyusunnya — motor stepper (unipolar/bipolar; microstepping); servo — didefinisikan satu per satu sebelum dipakai, dan istilah yang mirip tetapi berlainan makna ditegaskan batasnya terhadap pokok tetangga di dalam model teoretis untuk motor stepper (unipolar/bipolar, microstepping) dan servo. Notasi serta singkatan ditulis lengkap saat pertama kali muncul (nama besaran, simbol, dan satuannya bila ada), kemudian dipakai secara konsisten sampai akhir bab; lambang yang sama tidak dibiarkan bergeser arti antar subbab.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Rumus tumpuan subbab ini adalah pakem kelompok berikut: strain gauge: faktor gauge ±2 untuk foil logam. Hubungan itu dipakai hanya setelah syarat pada data terpenuhi, bukan dihafal lepas dari konteks motor stepper (unipolar/bipolar, microstepping) dan servo.</p>
-  <ul>
-    <li>Catat besaran yang diketahui dan yang ditanyakan pada motor stepper (unipolar/bipolar, microstepping) dan servo, lengkap dengan satuan dan tandanya.</li>
-    <li>Tentukan kaidah dari pakem di atas yang syaratnya cocok dengan data; bila syaratnya tidak terpenuhi, kembali ke definisi pada label sebelumnya.</li>
-    <li>Ganti nilai ke dalam rumus selangkah demi selangkah — satu baris untuk satu operasi — supaya titik kekeliruan mudah dilacak.</li>
-    <li>Periksa hasil dengan taksiran kasar dan dengan memasukkannya kembali ke hubungan awal; hasil baru diterima bila kedua pemeriksaan itu lolos.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Contoh yang dikerjakan sampai tuntas memakai sebuah soal terstruktur tentang model teoretis untuk motor stepper (unipolar/bipolar, microstepping) dan servo yang memuat motor stepper (unipolar/bipolar: diketahui dan ditanyakan ditulis lebih dulu, pakem aktuator mengubah sinyal kendali menjadi gerak mekanik diterapkan pada motor stepper (unipolar/bipolar, microstepping) dan servo baris demi baris disertai alasan tiap langkah, dan hasil akhirnya ditafsirkan kembali ke bunyi soal — tidak berhenti pada angka.</p>
-  <ul>
-    <li>Soal tiruan: kerjakan kembali contoh dengan data pada motor stepper (unipolar/bipolar diganti; selesaikan sebelum membuka pembahasan.</li>
-    <li>Soal ubahan: tukar besaran yang ditanyakan pada motor stepper (unipolar/bipolar, microstepping) dan servo, lalu tunjukkan langkah mana yang berubah karenanya.</li>
-    <li>Soal penalaran: periksa pengerjaan teman yang disediakan di subbab ini, temukan baris pertamanya yang keliru, dan perbaiki dengan alasan tertulis.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Ruang lingkup subbab ini ialah pokok judulnya di dalam model teoretis untuk motor stepper (unipolar/bipolar, microstepping) dan servo. Ruang subbab sebelumnya ("Perbandingan dengan pendekatan lain dalam motor stepper (unipolar/bipolar, microstepping) dan servo") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Perbandingan dengan pendekatan lain dalam motor stepper (unipolar/bipolar, microstepping) dan servo" sebagai bekal masuk; tanpa bekal itu, motor stepper (unipolar/bipolar, microstepping) dan servo kehilangan titik berangkatnya. Sebagai subbab penutup bab, pokok ini merangkum bekal model teoretis untuk motor stepper (unipolar/bipolar, microstepping) dan servo untuk dipakai pada bab berikutnya, "Salah tafsir yang lazim tentang pemilihan dalam keluarga motor listrik (stepper versus servo". Pada peta cabang Kontrol Mekatronika dan Robotika, pokok ini bertumpu pada pakem LVDT mengukur 0,25 mm sampai 250 mm tanpa gesekan inti dan menjadi prasyarat membaca pakem lain dalam bab yang sama.</p>
+  <h4>Kesalahan umum</h4>
+  <p>Memberi bobot tinggi pada fitur yang tidak dibutuhkan mesin sehingga selalu mengarah ke opsi paling mahal.</p>
 
   </details>
 
 </details>
 
 <details>
-<summary><h2>Bab 7: Salah tafsir yang lazim tentang pemilihan dalam keluarga motor listrik (stepper versus servo</h2></summary>
+<summary><h2>Bab 7: Perhitungan inersia dan profil gerak</h2></summary>
 
-<p><em>Konteks bab:</em> Ruang lingkup bab ini adalah bagian dari buku "Motor Listrik untuk Mesin: AC, BLDC, Servo, dan Stepper" (Bidang Teknik Mesin, cabang Kontrol Mekatronika dan Robotika, kelompok Sensor dan Aktuator). Isi bab bergerak melalui besaran penentu dan hubungan dasar pemilihan dalam keluarga motor listrik (stepper versus servo; Mekanisme pemilihan dalam keluarga motor listrik (stepper versus servo langkah demi langkah; Bukti, data, dan contoh pendukung pemilihan dalam keluarga motor listrik (stepper versus servo; Pertanyaan terbuka terkait pemilihan dalam keluarga motor listrik (stepper versus servo. Uraian lengkapnya mengikuti Batas Cakupan buku yang tertulis pada awal berkas, dengan salah tafsir yang lazim tentang pemilihan dalam keluarga motor listrik (stepper versus servo sebagai benang merah bahasannya.</p>
+<p><strong>Catatan:</strong> Bab ini membahas Perhitungan inersia dan profil gerak secara runtut melalui: Momen inersia silinder, poros, dan beban translasi, Refleksi inersia melalui rasio transmisi, Rasio ketidakcocokan inersia (inertia mismatch ratio), Profil gerak trapesium versus S-curve, Perhitungan torsi puncak dan torsi RMS siklus kerja. Seluruh rumus dan contoh mengacu pada standar IEC/ISO dan literatur penggerak mesin baku.</p>
 
   <details>
-  <summary><h3>A. Besaran penentu dan hubungan dasar pemilihan dalam keluarga motor listrik (stepper versus servo</h3></summary>
+  <summary><h3>A. Momen inersia silinder, poros, dan beban translasi</h3></summary>
 
+  <p><strong>Catatan:</strong> Lingkup subbab ini meninjau momen inersia silinder, poros, dan beban translasi dalam konteks perhitungan inersia dan profil gerak.</p>
   <p><strong>Brief:</strong></p>
 
   <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan pemilihan dalam keluarga motor listrik (stepper versus servo secara tepat dalam rangkaian salah tafsir yang lazim tentang pemilihan dalam keluarga motor listrik (stepper versus servo. Pada akhir subbab, pembaca sanggup membedakan pemilihan dalam keluarga motor listrik (stepper versus servo dari pokok tetangga dalam bab yang sama dan memilih pendekatan yang tepat untuk masing-masing di dalam salah tafsir yang lazim tentang pemilihan dalam keluarga motor listrik (stepper versus servo.</p>
+  <p>Pembaca mampu menghitung inersia rotasi komponen geometris dasar serta inersia ekuivalen beban linear.</p>
 
   <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok besaran penentu dalam salah tafsir yang lazim tentang pemilihan dalam keluarga motor listrik (stepper versus servo</li>
-    <li>Pokok hubungan dasar pemilihan dalam keluarga motor listrik (stepper versus servo pada subbab ini</li>
-    <li>Kerangka: LVDT mengukur 0,25 mm sampai 250 mm tanpa gesekan inti; dimensi hitung terkait: RTD Pt100 linear; termokopel berjangkauan suhu lebih lebar</li>
-    <li>Fokus bahasan: kesalahan tafsir yang paling sering muncul pada pokok ini</li>
-  </ul>
+  <ul><li>Pokok bahasan utama mengenai momen inersia silinder, poros, dan beban translasi.</li><li>Verifikasi teknis: hitung inersia tiap benda berputar terhadap sumbu porosnya.</li><li>Pencegahan kekeliruan: lupa mengonversi pitch ulir dari milimeter ke meter sehingga hasil inersia meleset satu juta kali lipat.</li></ul>
 
   <h4>Definisi &amp; notasi</h4>
-  <p>Subbab ini membuka dengan menegaskan arti pemilihan dalam keluarga motor listrik (stepper versus servo sebagaimana dirumuskan pakem kelompok Sensor dan Aktuator: servo berumpan-balik tertutup; stepper umumnya terbuka. Unsur istilah yang menyusunnya (pemilihan dalam keluarga motor listrik (stepper versus servo) diurai lebih dulu, sebab kekeliruan pada salah tafsir yang lazim tentang pemilihan dalam keluarga motor listrik (stepper versus servo umumnya berawal dari istilah yang tertukar. Setiap lambang diperkenalkan bersama nama besaran dan satuannya, lalu dipertahankan maknanya sampai bab berakhir.</p>
+  <p>Silinder pejal $J = \frac{1}{2} m r^2$; beban translasi lewat ball screw pitch $p_s$: $J_t = m (p_s / 2\pi)^2$.</p>
 
   <h4>Rumus &amp; prosedur</h4>
-  <p>Kaidah hitung yang mengatur pemilihan dalam keluarga motor listrik (stepper versus servo diringkas oleh pakem kelompok berikut: LVDT mengukur 0,25 mm sampai 250 mm tanpa gesekan inti. Subbab ini menurunkan kaidah itu dari definisi, lalu memakainya dalam prosedur baku berikut.</p>
-  <ul>
-    <li>Berangkat dari definisi pemilihan dalam keluarga motor listrik (stepper versus servo pada label sebelumnya, tuliskan hubungan yang menghubungkan besaran diketahui dengan yang ditanyakan.</li>
-    <li>Susun data ke bentuk yang diminta kaidah (samakan satuan, rapikan tanda, kelompokkan suku sejenis bila ada).</li>
-    <li>Jalankan prosedur baris demi baris; di setiap pergantian baris, sebutkan kaidah yang dipakai agar pengerjaan dapat diaudit.</li>
-    <li>Nilai hasil dengan dua cara: taksiran kewajaran dan pengerjaan balik dari jawaban menuju data awal.</li>
-  </ul>
+  <p>1. Hitung inersia tiap benda berputar terhadap sumbu porosnya; 2. Konversi massa translasi ke poros motor dengan faktor $(p_s / 2\pi)^2$; 3. Jumlahkan seluruh komponen pada poros yang sama.</p>
 
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh terpandu pada subbab ini menuntaskan satu kasus pemilihan dalam keluarga motor listrik (stepper versus servo dari awal sampai akhir: rumusan soal, penerapan pakem karakteristik statis: linearitas, histeresis, resolusi, sensitivitas pada pemilihan dalam keluarga motor listrik (stepper versus servo, sampai penafsiran hasil — setiap baris hitungan diberi keterangan kaidah yang sedang dipakai.</p>
-  <ul>
-    <li>Kerjakan soal dengan pola contoh tetapi data pemilihan dalam keluarga motor listrik (stepper versus servo yang baru; kunci hanya memuat hasil akhir, jadi langkah harus ditulis lengkap.</li>
-    <li>Buat satu soal setara tentang pemilihan dalam keluarga motor listrik (stepper versus servo dari konteks bab ini, tukarkan dengan pembaca lain, dan nilai pengerjaannya memakai daftar periksa subbab ini.</li>
-    <li>Tutup subbab dengan satu soal campuran yang memadukan subbab ini dengan subbab sebelumnya dalam bab yang sama.</li>
-  </ul>
+  <p>Massa $m=10$ kg digerakkan oleh ball screw ber-pitch $p_s=0{,}010$ m. Hitung inersia translasi ekuivalen pada poros screw. <em>Kunci singkat:</em> $J_t = 10 \times (0{,}010/2\pi)^2 \approx 2{,}53\times 10^{-5}$ kg·m².</p>
 
   <h4>Batas Cakupan</h4>
-  <p>Di sini salah tafsir yang lazim tentang pemilihan dalam keluarga motor listrik (stepper versus servo dibatasi pada pokok judul subbab ini saja. Ruang subbab berikutnya ("Mekanisme pemilihan dalam keluarga motor listrik (stepper versus servo langkah demi langkah") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
+  <p>Tidak mencakup perhitungan inersia benda tak beraturan menggunakan CAD 3D.</p>
 
   <h4>Keterkaitan</h4>
-  <p>Sebagai subbab pembuka, pemilihan dalam keluarga motor listrik (stepper versus servo meletakkan bekal bagi seluruh rangkaian salah tafsir yang lazim tentang pemilihan dalam keluarga motor listrik (stepper versus servo. Ke depan, hasilnya diteruskan ke "Mekanisme pemilihan dalam keluarga motor listrik (stepper versus servo langkah demi langkah", yang memakai pokok ini sebagai langkah awal pengerjaannya. Kedudukan subbab ini pada cabang Kontrol Mekatronika dan Robotika ditopang oleh pakem aktuator mengubah sinyal kendali menjadi gerak mekanik; dari simpul itulah jalur belajar diteruskan ke pokok lain yang memakai hasil pemilihan dalam keluarga motor listrik (stepper versus servo sebagai bahan mentahnya.</p>
+  <p>Melanjutkan pembahasan <em>Matriks keputusan pemilihan teknologi penggerak</em>, subbab ini menjadi fondasi langsung untuk <em>Refleksi inersia melalui rasio transmisi</em>. <em>Sumber:</em> Hughes, A., &amp; Drury, B. (2019). <em>Electric Motors and Drives</em> (5th ed.). Newnes.</p>
 
   <h4>Kesalahan umum</h4>
-  <p>Notasi pada pemilihan dalam keluarga motor listrik (stepper versus servo rawan disalahbaca ketika lambang yang sama dipakai untuk dua makna berbeda saat konteksnya bergeser di dalam salah tafsir yang lazim tentang pemilihan dalam keluarga motor listrik (stepper versus servo. Subbab ini menegaskan kembali arti tiap lambang saat pertama muncul, menekankan pakem LVDT mengukur 0,25 mm sampai 250 mm tanpa gesekan inti, dan menutup dengan daftar kekeliruan tulis yang wajib dihindari pembaca.</p>
+  <p>Lupa mengonversi pitch ulir dari milimeter ke meter sehingga hasil inersia meleset satu juta kali lipat.</p>
 
   </details>
 
   <details>
-  <summary><h3>B. Mekanisme pemilihan dalam keluarga motor listrik (stepper versus servo langkah demi langkah</h3></summary>
+  <summary><h3>B. Refleksi inersia melalui rasio transmisi</h3></summary>
 
+  <p><strong>Catatan:</strong> Lingkup subbab ini meninjau refleksi inersia melalui rasio transmisi dalam konteks perhitungan inersia dan profil gerak.</p>
   <p><strong>Brief:</strong></p>
 
   <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan pemilihan dalam keluarga motor listrik (stepper versus servo secara tepat dalam rangkaian salah tafsir yang lazim tentang pemilihan dalam keluarga motor listrik (stepper versus servo. Pembaca dinyatakan tuntas bila sanggup memeriksa kewajaran hasil pemilihan dalam keluarga motor listrik (stepper versus servo dan menunjukkan letak kekeliruan pada pengerjaan yang sengaja dibuat menyimpang.</p>
+  <p>Pembaca mampu memindahkan momen inersia beban ke sisi motor melalui rasio reduksi gearbox $i$.</p>
 
   <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok mekanisme pemilihan dalam keluarga motor listrik (stepper versus servo langkah demi langkah dalam salah tafsir yang lazim tentang pemilihan dalam keluarga motor listrik (stepper versus servo</li>
-    <li>Kerangka: karakteristik statis: linearitas, histeresis, resolusi, sensitivitas; dimensi hitung terkait: LVDT mengukur 0,25 mm sampai 250 mm tanpa gesekan inti</li>
-    <li>Fokus bahasan: kesalahan tafsir yang paling sering muncul pada pokok ini</li>
-  </ul>
+  <ul><li>Pokok bahasan utama mengenai refleksi inersia melalui rasio transmisi.</li><li>Verifikasi teknis: tentukan rasio kecepatan $i = \omega_m / \omega_L$.</li><li>Pencegahan kekeliruan: membagi inersia beban dengan $i$ alih-alih $i^2$ sehingga kebutuhan rasio gearbox menjadi terlalu kecil.</li></ul>
 
   <h4>Definisi &amp; notasi</h4>
-  <p>Pengertian pokok yang dikunci di subbab ini ialah pemilihan dalam keluarga motor listrik (stepper versus servo, dibaca persis dalam pakem kelompok Sensor dan Aktuator: servo berumpan-balik tertutup; stepper umumnya terbuka. Unsur istilah yang menyusunnya (pemilihan dalam keluarga motor listrik (stepper versus servo) diurai lebih dulu, sebab kekeliruan pada salah tafsir yang lazim tentang pemilihan dalam keluarga motor listrik (stepper versus servo umumnya berawal dari istilah yang tertukar. Setiap lambang diperkenalkan bersama nama besaran dan satuannya, lalu dipertahankan maknanya sampai bab berakhir.</p>
+  <p>Inersia beban terefleksi $J_{L,\text{ref}} = J_L / i^2$ dan torsi beban terefleksi $T_{L,\text{ref}} = T_L / (i\,\eta_g)$.</p>
 
   <h4>Rumus &amp; prosedur</h4>
-  <p>Rumus tumpuan subbab ini adalah pakem kelompok berikut: sinyal standar 4-20 mA kebal gangguan dan putus terdeteksi. Hubungan itu dipakai hanya setelah syarat pada data terpenuhi, bukan dihafal lepas dari konteks pemilihan dalam keluarga motor listrik (stepper versus servo.</p>
-  <ul>
-    <li>Catat besaran yang diketahui dan yang ditanyakan pada pemilihan dalam keluarga motor listrik (stepper versus servo, lengkap dengan satuan dan tandanya.</li>
-    <li>Tentukan kaidah dari pakem di atas yang syaratnya cocok dengan data; bila syaratnya tidak terpenuhi, kembali ke definisi pada label sebelumnya.</li>
-    <li>Ganti nilai ke dalam rumus selangkah demi selangkah — satu baris untuk satu operasi — supaya titik kekeliruan mudah dilacak.</li>
-    <li>Periksa hasil dengan taksiran kasar dan dengan memasukkannya kembali ke hubungan awal; hasil baru diterima bila kedua pemeriksaan itu lolos.</li>
-  </ul>
+  <p>1. Tentukan rasio kecepatan $i = \omega_m / \omega_L$; 2. Bagi inersia beban dengan kuadrat rasio $i^2$; 3. Tambahkan inersia gearbox $J_g$ dan inersia rotor motor $J_m$.</p>
 
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh yang dikerjakan sampai tuntas memakai sebuah soal terstruktur tentang salah tafsir yang lazim tentang pemilihan dalam keluarga motor listrik (stepper versus servo yang memuat pemilihan dalam keluarga motor listrik (stepper versus servo: diketahui dan ditanyakan ditulis lebih dulu, pakem RTD Pt100 linear; termokopel berjangkauan suhu lebih lebar diterapkan pada pemilihan dalam keluarga motor listrik (stepper versus servo baris demi baris disertai alasan tiap langkah, dan hasil akhirnya ditafsirkan kembali ke bunyi soal — tidak berhenti pada angka.</p>
-  <ul>
-    <li>Soal tiruan: kerjakan kembali contoh dengan data pada pemilihan dalam keluarga motor listrik (stepper versus servo diganti; selesaikan sebelum membuka pembahasan.</li>
-    <li>Soal ubahan: tukar besaran yang ditanyakan pada pemilihan dalam keluarga motor listrik (stepper versus servo, lalu tunjukkan langkah mana yang berubah karenanya.</li>
-    <li>Soal penalaran: periksa pengerjaan teman yang disediakan di subbab ini, temukan baris pertamanya yang keliru, dan perbaiki dengan alasan tertulis.</li>
-  </ul>
+  <p>Inersia beban $J_L=0{,}04$ kg·m² dihubungkan ke motor melalui gearbox rasio $i=10$. Hitung inersia beban yang dirasakan poros motor. <em>Kunci singkat:</em> $J_{L,\text{ref}}=0{,}04/100=4{,}0\times 10^{-4}$ kg·m².</p>
 
   <h4>Batas Cakupan</h4>
-  <p>Ruang lingkup subbab ini ialah pokok judulnya di dalam salah tafsir yang lazim tentang pemilihan dalam keluarga motor listrik (stepper versus servo. Ruang subbab sebelumnya ("Besaran penentu dan hubungan dasar pemilihan dalam keluarga motor listrik (stepper versus servo") dan subbab berikutnya ("Bukti, data, dan contoh pendukung pemilihan dalam keluarga motor listrik (stepper versus servo") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
+  <p>Tidak membahas elastisitas poros atau backlash pada perhitungan inersia.</p>
 
   <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Besaran penentu dan hubungan dasar pemilihan dalam keluarga motor listrik (stepper versus servo" sebagai bekal masuk; tanpa bekal itu, pemilihan dalam keluarga motor listrik (stepper versus servo kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Bukti, data, dan contoh pendukung pemilihan dalam keluarga motor listrik (stepper versus servo", yang memakai pokok ini sebagai langkah awal pengerjaannya. Pada peta cabang Kontrol Mekatronika dan Robotika, pokok ini bertumpu pada pakem aktuator mengubah sinyal kendali menjadi gerak mekanik dan menjadi prasyarat membaca pakem lain dalam bab yang sama.</p>
+  <p>Melanjutkan pembahasan <em>Momen inersia silinder, poros, dan beban translasi</em>, subbab ini menjadi fondasi langsung untuk <em>Rasio ketidakcocokan inersia (inertia mismatch ratio)</em>. <em>Sumber:</em> Bolton, W. (2019). <em>Mechatronics</em> (7th ed.). Pearson.</p>
 
   <h4>Kesalahan umum</h4>
-  <p>Kekeliruan yang paling sering muncul pada pemilihan dalam keluarga motor listrik (stepper versus servo ialah melompat ke hitungan sebelum memeriksa syarat kaidah yang dipakai (sinyal standar 4-20 mA kebal gangguan dan putus terdeteksi); hasilnya tampak rapi padahal tidak berlaku. Subbab ini menandai titik periksa syarat itu secara eksplisit dan menampilkan satu pengerjaan keliru yang lalu diperbaiki baris demi baris.</p>
+  <p>Membagi inersia beban dengan $i$ alih-alih $i^2$ sehingga kebutuhan rasio gearbox menjadi terlalu kecil.</p>
 
   </details>
 
   <details>
-  <summary><h3>C. Bukti, data, dan contoh pendukung pemilihan dalam keluarga motor listrik (stepper versus servo</h3></summary>
+  <summary><h3>C. Rasio ketidakcocokan inersia (inertia mismatch ratio)</h3></summary>
 
+  <p><strong>Catatan:</strong> Lingkup subbab ini meninjau rasio ketidakcocokan inersia (inertia mismatch ratio) dalam konteks perhitungan inersia dan profil gerak.</p>
   <p><strong>Brief:</strong></p>
 
   <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan pemilihan dalam keluarga motor listrik (stepper versus servo secara tepat dalam rangkaian salah tafsir yang lazim tentang pemilihan dalam keluarga motor listrik (stepper versus servo. Keberhasilan subbab ini tampak ketika pembaca mengerjakan ulang pokok pemilihan dalam keluarga motor listrik (stepper versus servo tanpa membuka contoh dan mampu menyebutkan syarat yang membuat pengerjaannya sah.</p>
+  <p>Pembaca mampu mengevaluasi rasio $J_{L,\text{ref}} / J_m$ untuk menjaga respons kontrol yang tajam dan stabil.</p>
 
   <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok bukti dalam salah tafsir yang lazim tentang pemilihan dalam keluarga motor listrik (stepper versus servo</li>
-    <li>Pokok data pada subbab ini</li>
-    <li>Pokok dan contoh pendukung pemilihan dalam keluarga motor listrik (stepper versus servo pada subbab ini</li>
-    <li>Kerangka: aktuator mengubah sinyal kendali menjadi gerak mekanik; kerangka kerja terkait: encoder inkremental menghitung pulsa; absolut membaca kode posisi</li>
-    <li>Fokus bahasan: besaran penentu hasil pada pokok ini</li>
-  </ul>
+  <ul><li>Pokok bahasan utama mengenai rasio ketidakcocokan inersia (inertia mismatch ratio).</li><li>Verifikasi teknis: hitung $R_J$ setelah memilih rasio gearbox kandidat.</li><li>Pencegahan kekeliruan: memaksa $R_J=1$ secara kaku pada mesin lambat berdaya besar sehingga ukuran motor menjadi jauh melampaui kebutuhan torsi.</li></ul>
 
   <h4>Definisi &amp; notasi</h4>
-  <p>Subbab ini membuka dengan menegaskan arti pemilihan dalam keluarga motor listrik (stepper versus servo sebagaimana dirumuskan pakem kelompok Sensor dan Aktuator: servo berumpan-balik tertutup; stepper umumnya terbuka. Istilah penyusunnya — pemilihan dalam keluarga motor listrik (stepper versus servo — didefinisikan satu per satu sebelum dipakai, dan istilah yang mirip tetapi berlainan makna ditegaskan batasnya terhadap pokok tetangga di dalam salah tafsir yang lazim tentang pemilihan dalam keluarga motor listrik (stepper versus servo. Notasi serta singkatan ditulis lengkap saat pertama kali muncul (nama besaran, simbol, dan satuannya bila ada), kemudian dipakai secara konsisten sampai akhir bab; lambang yang sama tidak dibiarkan bergeser arti antar subbab.</p>
+  <p>Rasio inersia $R_J = (J_{L,\text{ref}} + J_g) / J_m$; panduan praktis servo presisi biasanya $R_J \le 5$–$10$.</p>
 
   <h4>Rumus &amp; prosedur</h4>
-  <p>Kaidah hitung yang mengatur pemilihan dalam keluarga motor listrik (stepper versus servo diringkas oleh pakem kelompok berikut: RTD Pt100 linear; termokopel berjangkauan suhu lebih lebar. Subbab ini menurunkan kaidah itu dari definisi, lalu memakainya dalam prosedur baku berikut.</p>
-  <ul>
-    <li>Berangkat dari definisi pemilihan dalam keluarga motor listrik (stepper versus servo pada label sebelumnya, tuliskan hubungan yang menghubungkan besaran diketahui dengan yang ditanyakan.</li>
-    <li>Susun data ke bentuk yang diminta kaidah (samakan satuan, rapikan tanda, kelompokkan suku sejenis bila ada).</li>
-    <li>Jalankan prosedur baris demi baris; di setiap pergantian baris, sebutkan kaidah yang dipakai agar pengerjaan dapat diaudit.</li>
-    <li>Nilai hasil dengan dua cara: taksiran kewajaran dan pengerjaan balik dari jawaban menuju data awal.</li>
-  </ul>
+  <p>1. Hitung $R_J$ setelah memilih rasio gearbox kandidat; 2. Bandingkan terhadap kekakuan mekanisme dan target settling time; 3. Jika $R_J$ terlalu besar, naikkan rasio $i$ atau pilih motor berinersia rotor lebih besar.</p>
 
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh terpandu pada subbab ini menuntaskan satu kasus pemilihan dalam keluarga motor listrik (stepper versus servo dari awal sampai akhir: rumusan soal, penerapan pakem encoder inkremental menghitung pulsa; absolut membaca kode posisi pada pemilihan dalam keluarga motor listrik (stepper versus servo, sampai penafsiran hasil — setiap baris hitungan diberi keterangan kaidah yang sedang dipakai.</p>
-  <ul>
-    <li>Kerjakan soal dengan pola contoh tetapi data pemilihan dalam keluarga motor listrik (stepper versus servo yang baru; kunci hanya memuat hasil akhir, jadi langkah harus ditulis lengkap.</li>
-    <li>Buat satu soal setara tentang pemilihan dalam keluarga motor listrik (stepper versus servo dari konteks bab ini, tukarkan dengan pembaca lain, dan nilai pengerjaannya memakai daftar periksa subbab ini.</li>
-    <li>Tutup subbab dengan satu soal campuran yang memadukan subbab ini dengan subbab sebelumnya dalam bab yang sama.</li>
-  </ul>
+  <p>Motor berinersia $J_m=0{,}8\times 10^{-4}$ kg·m² memikul beban terefleksi plus gearbox $J_{\text{tot}}=1{,}2\times 10^{-3}$ kg·m². Hitung $R_J$ dan nilai apakah ideal untuk sumbu pick-and-place cepat. <em>Kunci singkat:</em> $R_J=15$; terlalu tinggi untuk sumbu dinamis tanpa penyesuaian rasio.</p>
 
   <h4>Batas Cakupan</h4>
-  <p>Ruang lingkup subbab ini ialah pokok judulnya di dalam salah tafsir yang lazim tentang pemilihan dalam keluarga motor listrik (stepper versus servo. Ruang subbab sebelumnya ("Mekanisme pemilihan dalam keluarga motor listrik (stepper versus servo langkah demi langkah") dan subbab berikutnya ("Pertanyaan terbuka terkait pemilihan dalam keluarga motor listrik (stepper versus servo") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
+  <p>Tidak membahas metode autotuning khusus untuk beban inersia sangat tinggi ($R_J > 30$).</p>
 
   <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Mekanisme pemilihan dalam keluarga motor listrik (stepper versus servo langkah demi langkah" sebagai bekal masuk; tanpa bekal itu, pemilihan dalam keluarga motor listrik (stepper versus servo kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Pertanyaan terbuka terkait pemilihan dalam keluarga motor listrik (stepper versus servo", yang memakai pokok ini sebagai langkah awal pengerjaannya. Kedudukan subbab ini pada cabang Kontrol Mekatronika dan Robotika ditopang oleh pakem sinyal standar 4-20 mA kebal gangguan dan putus terdeteksi; dari simpul itulah jalur belajar diteruskan ke pokok lain yang memakai hasil pemilihan dalam keluarga motor listrik (stepper versus servo sebagai bahan mentahnya.</p>
+  <p>Melanjutkan pembahasan <em>Refleksi inersia melalui rasio transmisi</em>, subbab ini menjadi fondasi langsung untuk <em>Profil gerak trapesium versus S-curve</em>. <em>Sumber:</em> Hughes, A., &amp; Drury, B. (2019). <em>Electric Motors and Drives</em> (5th ed.). Newnes.</p>
+
+  <h4>Kesalahan umum</h4>
+  <p>Memaksa $R_J=1$ secara kaku pada mesin lambat berdaya besar sehingga ukuran motor menjadi jauh melampaui kebutuhan torsi.</p>
 
   </details>
 
   <details>
-  <summary><h3>D. Pertanyaan terbuka terkait pemilihan dalam keluarga motor listrik (stepper versus servo</h3></summary>
+  <summary><h3>D. Profil gerak trapesium versus S-curve</h3></summary>
 
+  <p><strong>Catatan:</strong> Lingkup subbab ini meninjau profil gerak trapesium versus s-curve dalam konteks perhitungan inersia dan profil gerak.</p>
   <p><strong>Brief:</strong></p>
 
   <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan pemilihan dalam keluarga motor listrik (stepper versus servo secara tepat dalam rangkaian salah tafsir yang lazim tentang pemilihan dalam keluarga motor listrik (stepper versus servo. Keberhasilan subbab ini tampak ketika pembaca mengerjakan ulang pokok pemilihan dalam keluarga motor listrik (stepper versus servo tanpa membuka contoh dan mampu menyebutkan syarat yang membuat pengerjaannya sah.</p>
+  <p>Pembaca mampu menyusun durasi akselerasi, kecepatan jelajah, dan deselerasi tanpa menimbulkan sentakan berlebih.</p>
 
   <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok pertanyaan terbuka terkait pemilihan dalam keluarga motor listrik (stepper versus servo dalam salah tafsir yang lazim tentang pemilihan dalam keluarga motor listrik (stepper versus servo</li>
-    <li>Kerangka: RTD Pt100 linear; termokopel berjangkauan suhu lebih lebar; dimensi hitung terkait: strain gauge: faktor gauge ±2 untuk foil logam</li>
-    <li>Fokus bahasan: penerapannya pada contoh dalam bab yang sama</li>
-  </ul>
+  <ul><li>Pokok bahasan utama mengenai profil gerak trapesium versus s-curve.</li><li>Verifikasi teknis: hitung jarak sudut total $\theta_{\text{tot}}$.</li><li>Pencegahan kekeliruan: memakai profil trapesium tajam pada lengan panjang pengangkut cairan sehingga terjadi tumpahan dan getaran ujung.</li></ul>
 
   <h4>Definisi &amp; notasi</h4>
-  <p>Definisi kerja yang dipakai sejak subbab ini: pemilihan dalam keluarga motor listrik (stepper versus servo dipahami mengikuti pakem kelompok Sensor dan Aktuator — servo berumpan-balik tertutup; stepper umumnya terbuka. Pembaca dikenalkan pada kosakata pokoknya — pemilihan dalam keluarga motor listrik (stepper versus servo — beserta notasi penulisannya sebelum masuk ke pengerjaan. Bila satu lambang muncul dalam dua konteks di salah tafsir yang lazim tentang pemilihan dalam keluarga motor listrik (stepper versus servo, perbedaannya ditandai secara eksplisit agar tidak terbawa keliru ke subbab berikutnya.</p>
+  <p>Profil trapesium membagi gerak dalam $t_a, t_c, t_d$ dengan percepatan $\alpha = \omega_{\text{max}}/t_a$; S-curve membatasi jerk $j = d\alpha/dt$.</p>
 
   <h4>Rumus &amp; prosedur</h4>
-  <p>Prosedur pada pemilihan dalam keluarga motor listrik (stepper versus servo bertumpu pada pakem kelompok ini: RTD Pt100 linear; termokopel berjangkauan suhu lebih lebar. Setiap pemakaiannya ditulis sebagai urutan langkah yang dapat diperiksa ulang oleh pembaca lain.</p>
-  <ul>
-    <li>Tulis ulang soal pemilihan dalam keluarga motor listrik (stepper versus servo dengan kalimat sendiri: apa datanya, apa yang dicari.</li>
-    <li>Periksa syarat berlakunya pakem pada data tersebut dan tuliskan alasan pemilihan kaidahnya di tepi pengerjaan.</li>
-    <li>Kerjakan substitusi tahap demi tahap tanpa melompat baris, jaga konsistensi satuan dan tanda pada setiap baris.</li>
-    <li>Tutup dengan uji balik: cocokkan hasil terhadap taksiran awal dan terhadap bunyi pertanyaan semula.</li>
-  </ul>
+  <p>1. Hitung jarak sudut total $\theta_{\text{tot}}$; 2. Pilih profil $1/3$-$1/3$-$1/3$ sebagai titik awal untuk torsi puncak terendah; 3. Haluskan sudut percepatan memakai S-curve jika beban cair atau rapuh.</p>
 
   <h4>Contoh &amp; latihan</h4>
-  <p>Satu contoh penuh membuka subbab ini: dari situasi salah tafsir yang lazim tentang pemilihan dalam keluarga motor listrik (stepper versus servo diambil kasus yang memuat pemilihan dalam keluarga motor listrik (stepper versus servo, lalu pemilihan dalam keluarga motor listrik (stepper versus servo dikerjakan mengikuti pakem aktuator mengubah sinyal kendali menjadi gerak mekanik sampai diperoleh hasil yang ditafsirkan maknanya dalam situasi tersebut.</p>
-  <ul>
-    <li>Latihan meniru: selesaikan kasus sejajar dengan mengganti data pemilihan dalam keluarga motor listrik (stepper versus servo dari contoh, tanpa mengubah urutan langkahnya.</li>
-    <li>Latihan mengubah: susun ulang kasusnya sehingga pemilihan dalam keluarga motor listrik (stepper versus servo harus dimulai dari besaran yang berbeda, dan jelaskan penyesuaian langkahnya.</li>
-    <li>Latihan menilai: bandingkan dua pengerjaan yang sama-sama sampai ke jawaban; tentukan mana yang alasannya sah dan tulis dasar penilaiannya.</li>
-  </ul>
+  <p>Sumbu bergerak $\theta_{\text{tot}}=20$ rad dalam $t=1{,}0$ s memakai profil trapesium simetris $t_a=t_c=t_d=1/3$ s. Hitung kecepatan puncak dan percepatan sudut. <em>Kunci singkat:</em> $\omega_{\text{max}}=30$ rad/s; $\alpha=90$ rad/s².</p>
 
   <h4>Batas Cakupan</h4>
-  <p>Subbab ini hanya membahas pokok pada judulnya dalam salah tafsir yang lazim tentang pemilihan dalam keluarga motor listrik (stepper versus servo. Ruang subbab sebelumnya ("Bukti, data, dan contoh pendukung pemilihan dalam keluarga motor listrik (stepper versus servo") dan subbab berikutnya ("Perbandingan dengan pendekatan lain dalam pemilihan dalam keluarga motor listrik (stepper versus servo") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
+  <p>Tidak membahas sintesis lintasan spline polinomial orde kelima untuk robot multi-sendi.</p>
 
   <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Bukti, data, dan contoh pendukung pemilihan dalam keluarga motor listrik (stepper versus servo" sebagai bekal masuk; tanpa bekal itu, pemilihan dalam keluarga motor listrik (stepper versus servo kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Perbandingan dengan pendekatan lain dalam pemilihan dalam keluarga motor listrik (stepper versus servo", yang memakai pokok ini sebagai langkah awal pengerjaannya. Dalam susunan cabang Kontrol Mekatronika dan Robotika, subbab ini menempati simpul yang menghubungkan salah tafsir yang lazim tentang pemilihan dalam keluarga motor listrik (stepper versus servo dengan pakem LVDT mengukur 0,25 mm sampai 250 mm tanpa gesekan inti; menguasainya membuat pakem-pakem tetangga dalam bab ini terbaca sebagai satu kesatuan.</p>
+  <p>Melanjutkan pembahasan <em>Rasio ketidakcocokan inersia (inertia mismatch ratio)</em>, subbab ini menjadi fondasi langsung untuk <em>Perhitungan torsi puncak dan torsi RMS siklus kerja</em>. <em>Sumber:</em> Bolton, W. (2019). <em>Mechatronics</em> (7th ed.). Pearson.</p>
+
+  <h4>Kesalahan umum</h4>
+  <p>Memakai profil trapesium tajam pada lengan panjang pengangkut cairan sehingga terjadi tumpahan dan getaran ujung.</p>
 
   </details>
 
   <details>
-  <summary><h3>E. Perbandingan dengan pendekatan lain dalam pemilihan dalam keluarga motor listrik (stepper versus servo</h3></summary>
+  <summary><h3>E. Perhitungan torsi puncak dan torsi RMS siklus kerja</h3></summary>
 
+  <p><strong>Catatan:</strong> Lingkup subbab ini meninjau perhitungan torsi puncak dan torsi rms siklus kerja dalam konteks perhitungan inersia dan profil gerak.</p>
   <p><strong>Brief:</strong></p>
 
   <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan pemilihan dalam keluarga motor listrik (stepper versus servo secara tepat dalam rangkaian salah tafsir yang lazim tentang pemilihan dalam keluarga motor listrik (stepper versus servo. Pada akhir subbab, pembaca sanggup membedakan pemilihan dalam keluarga motor listrik (stepper versus servo dari pokok tetangga dalam bab yang sama dan memilih pendekatan yang tepat untuk masing-masing di dalam salah tafsir yang lazim tentang pemilihan dalam keluarga motor listrik (stepper versus servo.</p>
+  <p>Pembaca mampu memverifikasi bahwa motor mampu menangani beban puncak mekanik dan panas rata-rata siklus.</p>
 
   <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok perbandingan dengan pendekatan lain dalam pemilihan dalam keluarga motor listrik (stepper versus servo dalam salah tafsir yang lazim tentang pemilihan dalam keluarga motor listrik (stepper versus servo</li>
-    <li>Kerangka: servo berumpan-balik tertutup; stepper umumnya terbuka; dimensi hitung terkait: encoder inkremental menghitung pulsa; absolut membaca kode posisi</li>
-    <li>Fokus bahasan: besaran penentu hasil pada pokok ini</li>
-  </ul>
+  <ul><li>Pokok bahasan utama mengenai perhitungan torsi puncak dan torsi rms siklus kerja.</li><li>Verifikasi teknis: hitung torsi tiap segmen ($T_a = J_{\text{tot}}\alpha + T_L$, $T_c = T_L$, $T_d = -J_{\text{tot}}\alpha + T_L$, $T_r = 0$).</li><li>Pencegahan kekeliruan: menjumlahkan rata-rata aritmetika torsi alih-alih akar kuadrat rata-rata (RMS) sehingga pemanasan $I^2R$ terhitung terlalu rendah.</li></ul>
 
   <h4>Definisi &amp; notasi</h4>
-  <p>Subbab ini membuka dengan menegaskan arti pemilihan dalam keluarga motor listrik (stepper versus servo sebagaimana dirumuskan pakem kelompok Sensor dan Aktuator: servo berumpan-balik tertutup; stepper umumnya terbuka. Unsur istilah yang menyusunnya (pemilihan dalam keluarga motor listrik (stepper versus servo) diurai lebih dulu, sebab kekeliruan pada salah tafsir yang lazim tentang pemilihan dalam keluarga motor listrik (stepper versus servo umumnya berawal dari istilah yang tertukar. Setiap lambang diperkenalkan bersama nama besaran dan satuannya, lalu dipertahankan maknanya sampai bab berakhir.</p>
+  <p>Torsi RMS: $T_{\text{rms}} = \sqrt{\frac{\sum T_i^2 t_i}{\sum t_i}}$, dibandingkan terhadap $T_{\text{kont}}$ motor pada kecepatan rata-rata.</p>
 
   <h4>Rumus &amp; prosedur</h4>
-  <p>Kaidah hitung yang mengatur pemilihan dalam keluarga motor listrik (stepper versus servo diringkas oleh pakem kelompok berikut: karakteristik statis: linearitas, histeresis, resolusi, sensitivitas. Subbab ini menurunkan kaidah itu dari definisi, lalu memakainya dalam prosedur baku berikut.</p>
-  <ul>
-    <li>Berangkat dari definisi pemilihan dalam keluarga motor listrik (stepper versus servo pada label sebelumnya, tuliskan hubungan yang menghubungkan besaran diketahui dengan yang ditanyakan.</li>
-    <li>Susun data ke bentuk yang diminta kaidah (samakan satuan, rapikan tanda, kelompokkan suku sejenis bila ada).</li>
-    <li>Jalankan prosedur baris demi baris; di setiap pergantian baris, sebutkan kaidah yang dipakai agar pengerjaan dapat diaudit.</li>
-    <li>Nilai hasil dengan dua cara: taksiran kewajaran dan pengerjaan balik dari jawaban menuju data awal.</li>
-  </ul>
+  <p>1. Hitung torsi tiap segmen ($T_a = J_{\text{tot}}\alpha + T_L$, $T_c = T_L$, $T_d = -J_{\text{tot}}\alpha + T_L$, $T_r = 0$); 2. Evaluasi $T_{\text{puncak}} = \max |T_i|$; 3. Hitung $T_{\text{rms}}$ selama satu siklus penuh termasuk jeda istirahat.</p>
 
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh terpandu pada subbab ini menuntaskan satu kasus pemilihan dalam keluarga motor listrik (stepper versus servo dari awal sampai akhir: rumusan soal, penerapan pakem strain gauge: faktor gauge ±2 untuk foil logam pada pemilihan dalam keluarga motor listrik (stepper versus servo, sampai penafsiran hasil — setiap baris hitungan diberi keterangan kaidah yang sedang dipakai.</p>
-  <ul>
-    <li>Kerjakan soal dengan pola contoh tetapi data pemilihan dalam keluarga motor listrik (stepper versus servo yang baru; kunci hanya memuat hasil akhir, jadi langkah harus ditulis lengkap.</li>
-    <li>Buat satu soal setara tentang pemilihan dalam keluarga motor listrik (stepper versus servo dari konteks bab ini, tukarkan dengan pembaca lain, dan nilai pengerjaannya memakai daftar periksa subbab ini.</li>
-    <li>Tutup subbab dengan satu soal campuran yang memadukan subbab ini dengan subbab sebelumnya dalam bab yang sama.</li>
-  </ul>
+  <p>Siklus 2,0 s terdiri atas $T_1=6$ N·m (0,5 s), $T_2=2$ N·m (1,0 s), $T_3=0$ N·m (0,5 s). Hitung torsi RMS siklus tersebut. <em>Kunci singkat:</em> $T_{\text{rms}}=\sqrt{(18+4+0)/2}=\sqrt{11}\approx 3{,}32$ N·m.</p>
 
   <h4>Batas Cakupan</h4>
-  <p>Di sini salah tafsir yang lazim tentang pemilihan dalam keluarga motor listrik (stepper versus servo dibatasi pada pokok judul subbab ini saja. Ruang subbab sebelumnya ("Pertanyaan terbuka terkait pemilihan dalam keluarga motor listrik (stepper versus servo") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
+  <p>Tidak memasukkan penurunan kapasitas termal motor akibat pemasangan tertutup.</p>
 
   <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Pertanyaan terbuka terkait pemilihan dalam keluarga motor listrik (stepper versus servo" sebagai bekal masuk; tanpa bekal itu, pemilihan dalam keluarga motor listrik (stepper versus servo kehilangan titik berangkatnya. Sebagai subbab penutup bab, pokok ini merangkum bekal salah tafsir yang lazim tentang pemilihan dalam keluarga motor listrik (stepper versus servo untuk dipakai pada bab berikutnya, "Mekanisme di balik motor listrik untuk aplikasi mesin — gambaran fungsional". Kedudukan subbab ini pada cabang Kontrol Mekatronika dan Robotika ditopang oleh pakem encoder inkremental menghitung pulsa; absolut membaca kode posisi; dari simpul itulah jalur belajar diteruskan ke pokok lain yang memakai hasil pemilihan dalam keluarga motor listrik (stepper versus servo sebagai bahan mentahnya.</p>
+  <p>Melanjutkan pembahasan <em>Profil gerak trapesium versus S-curve</em>, subbab ini menjadi fondasi langsung untuk <em>Gearbox planetari, heliks, dan worm (cacing)</em>. <em>Sumber:</em> Hughes, A., &amp; Drury, B. (2019). <em>Electric Motors and Drives</em> (5th ed.). Newnes.</p>
+
+  <h4>Kesalahan umum</h4>
+  <p>Menjumlahkan rata-rata aritmetika torsi alih-alih akar kuadrat rata-rata (RMS) sehingga pemanasan $I^2R$ terhitung terlalu rendah.</p>
 
   </details>
 
 </details>
 
 <details>
-<summary><h2>Bab 8: Mekanisme di balik motor listrik untuk aplikasi mesin — gambaran fungsional</h2></summary>
+<summary><h2>Bab 8: Pemilihan gearbox dan transmisi</h2></summary>
 
-<p><em>Konteks bab:</em> Ruang lingkup bab ini adalah bagian dari buku "Motor Listrik untuk Mesin: AC, BLDC, Servo, dan Stepper" (Bidang Teknik Mesin, cabang Kontrol Mekatronika dan Robotika, kelompok Sensor dan Aktuator). Isi bab bergerak melalui pengertian motor listrik untuk aplikasi mesin — gambaran fungsional dan kedudukannya dalam bab ini; Besaran penentu dan hubungan dasar motor listrik untuk aplikasi mesin — gambaran fungsional; Bukti, data, dan contoh pendukung motor listrik untuk aplikasi mesin — gambaran fungsional; Penerapan motor listrik untuk aplikasi mesin — gambaran fungsional pada kasus nyata. Uraian lengkapnya mengikuti Batas Cakupan buku yang tertulis pada awal berkas, dengan mekanisme di balik motor listrik untuk aplikasi mesin — gambaran fungsional sebagai benang merah bahasannya.</p>
+<p><strong>Catatan:</strong> Bab ini membahas Pemilihan gearbox dan transmisi secara runtut melalui: Gearbox planetari, heliks, dan worm (cacing), Rasio optimal pencocokan inersia, Pengaruh backlash terhadap akurasi bolak-balik, Sabuk bergigi, pulley, dan kopling fleksibel, Beban radial, aksial, dan umur pakai bantalan gearbox. Seluruh rumus dan contoh mengacu pada standar IEC/ISO dan literatur penggerak mesin baku.</p>
 
   <details>
-  <summary><h3>A. Pengertian motor listrik untuk aplikasi mesin — gambaran fungsional dan kedudukannya dalam bab ini</h3></summary>
+  <summary><h3>A. Gearbox planetari, heliks, dan worm (cacing)</h3></summary>
 
+  <p><strong>Catatan:</strong> Lingkup subbab ini meninjau gearbox planetari, heliks, dan worm (cacing) dalam konteks pemilihan gearbox dan transmisi.</p>
   <p><strong>Brief:</strong></p>
 
   <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan motor listrik untuk aplikasi mesin — gambaran fungsional secara tepat dalam rangkaian mekanisme di balik motor listrik untuk aplikasi mesin — gambaran fungsional. Pada akhir subbab, pembaca sanggup membedakan motor listrik untuk aplikasi mesin — gambaran fungsional dari pokok tetangga dalam bab yang sama dan memilih pendekatan yang tepat untuk masing-masing di dalam mekanisme di balik motor listrik untuk aplikasi mesin — gambaran fungsional.</p>
+  <p>Pembaca mampu memilih arsitektur peredam kecepatan berdasarkan efisiensi, backlash, dan kebutuhan penguncian diri.</p>
 
   <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok pengertian motor listrik untuk aplikasi mesin — gambaran fungsional dalam mekanisme di balik motor listrik untuk aplikasi mesin — gambaran fungsional</li>
-    <li>Pokok kedudukannya dalam bab ini pada subbab ini</li>
-    <li>Kerangka: RTD Pt100 linear; termokopel berjangkauan suhu lebih lebar; kerangka kerja terkait: aktuator mengubah sinyal kendali menjadi gerak mekanik</li>
-    <li>Fokus bahasan: bagian pembentuknya beserta hubungan antarunsur</li>
-  </ul>
+  <ul><li>Pokok bahasan utama mengenai gearbox planetari, heliks, dan worm (cacing).</li><li>Verifikasi teknis: cocokkan torsi keluaran dan batas kecepatan masukan.</li><li>Pencegahan kekeliruan: mengandalkan sifat self-locking gearbox worm pada aplikasi getaran berat tanpa rem pengaman mekanik tambahan.</li></ul>
 
   <h4>Definisi &amp; notasi</h4>
-  <p>Subbab ini membuka dengan menegaskan arti motor listrik untuk aplikasi mesin — gambaran fungsional sebagaimana dirumuskan pakem kelompok Sensor dan Aktuator: LVDT mengukur 0,25 mm sampai 250 mm tanpa gesekan inti. Istilah penyusunnya — motor listrik untuk aplikasi mesin — gambaran fungsional — didefinisikan satu per satu sebelum dipakai, dan istilah yang mirip tetapi berlainan makna ditegaskan batasnya terhadap pokok tetangga di dalam mekanisme di balik motor listrik untuk aplikasi mesin — gambaran fungsional. Notasi serta singkatan ditulis lengkap saat pertama kali muncul (nama besaran, simbol, dan satuannya bila ada), kemudian dipakai secara konsisten sampai akhir bab; lambang yang sama tidak dibiarkan bergeser arti antar subbab.</p>
+  <p>Efisiensi tipikal: planetari/heliks $90$–$97\%$, worm $45$–$85\%$ (tergantung sudut lead dan gesekan).</p>
 
   <h4>Rumus &amp; prosedur</h4>
-  <p>Kaidah hitung yang mengatur motor listrik untuk aplikasi mesin — gambaran fungsional diringkas oleh pakem kelompok berikut: RTD Pt100 linear; termokopel berjangkauan suhu lebih lebar. Subbab ini menurunkan kaidah itu dari definisi, lalu memakainya dalam prosedur baku berikut.</p>
-  <ul>
-    <li>Berangkat dari definisi motor listrik untuk aplikasi mesin — gambaran fungsional pada label sebelumnya, tuliskan hubungan yang menghubungkan besaran diketahui dengan yang ditanyakan.</li>
-    <li>Susun data ke bentuk yang diminta kaidah (samakan satuan, rapikan tanda, kelompokkan suku sejenis bila ada).</li>
-    <li>Jalankan prosedur baris demi baris; di setiap pergantian baris, sebutkan kaidah yang dipakai agar pengerjaan dapat diaudit.</li>
-    <li>Nilai hasil dengan dua cara: taksiran kewajaran dan pengerjaan balik dari jawaban menuju data awal.</li>
-  </ul>
+  <p>1. Cocokkan torsi keluaran dan batas kecepatan masukan; 2. Cek apakah mekanisme butuh self-locking (worm); 3. Pastikan backlash sudut sesuai toleransi posisi ujung beban.</p>
 
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh terpandu pada subbab ini menuntaskan satu kasus motor listrik untuk aplikasi mesin — gambaran fungsional dari awal sampai akhir: rumusan soal, penerapan pakem servo berumpan-balik tertutup; stepper umumnya terbuka pada motor listrik untuk aplikasi mesin — gambaran fungsional, sampai penafsiran hasil — setiap baris hitungan diberi keterangan kaidah yang sedang dipakai.</p>
-  <ul>
-    <li>Kerjakan soal dengan pola contoh tetapi data motor listrik untuk aplikasi mesin — gambaran fungsional yang baru; kunci hanya memuat hasil akhir, jadi langkah harus ditulis lengkap.</li>
-    <li>Buat satu soal setara tentang motor listrik untuk aplikasi mesin — gambaran fungsional dari konteks bab ini, tukarkan dengan pembaca lain, dan nilai pengerjaannya memakai daftar periksa subbab ini.</li>
-    <li>Tutup subbab dengan satu soal campuran yang memadukan subbab ini dengan subbab sebelumnya dalam bab yang sama.</li>
-  </ul>
+  <p>Beban membutuhkan torsi $T_L=90$ N·m pada poros keluaran lewat gearbox $i=10$. Bandingkan torsi motor yang diperlukan antara planetari ($\eta=0{,}95$) dan worm ($\eta=0{,}60$). <em>Kunci singkat:</em> Planetari $9{,}47$ N·m; worm $15{,}0$ N·m.</p>
 
   <h4>Batas Cakupan</h4>
-  <p>Di sini mekanisme di balik motor listrik untuk aplikasi mesin — gambaran fungsional dibatasi pada pokok judul subbab ini saja. Ruang subbab berikutnya ("Besaran penentu dan hubungan dasar motor listrik untuk aplikasi mesin — gambaran fungsional") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
+  <p>Tidak mencakup perancangan geometri profil gigi involut secara mendalam.</p>
 
   <h4>Keterkaitan</h4>
-  <p>Sebagai subbab pembuka, motor listrik untuk aplikasi mesin — gambaran fungsional meletakkan bekal bagi seluruh rangkaian mekanisme di balik motor listrik untuk aplikasi mesin — gambaran fungsional. Ke depan, hasilnya diteruskan ke "Besaran penentu dan hubungan dasar motor listrik untuk aplikasi mesin — gambaran fungsional", yang memakai pokok ini sebagai langkah awal pengerjaannya. Kedudukan subbab ini pada cabang Kontrol Mekatronika dan Robotika ditopang oleh pakem sinyal standar 4-20 mA kebal gangguan dan putus terdeteksi; dari simpul itulah jalur belajar diteruskan ke pokok lain yang memakai hasil motor listrik untuk aplikasi mesin — gambaran fungsional sebagai bahan mentahnya.</p>
-
-  </details>
-
-  <details>
-  <summary><h3>B. Besaran penentu dan hubungan dasar motor listrik untuk aplikasi mesin — gambaran fungsional</h3></summary>
-
-  <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan motor listrik untuk aplikasi mesin — gambaran fungsional secara tepat dalam rangkaian mekanisme di balik motor listrik untuk aplikasi mesin — gambaran fungsional. Pada akhir subbab, pembaca sanggup membedakan motor listrik untuk aplikasi mesin — gambaran fungsional dari pokok tetangga dalam bab yang sama dan memilih pendekatan yang tepat untuk masing-masing di dalam mekanisme di balik motor listrik untuk aplikasi mesin — gambaran fungsional.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok besaran penentu dalam mekanisme di balik motor listrik untuk aplikasi mesin — gambaran fungsional</li>
-    <li>Pokok hubungan dasar motor listrik untuk aplikasi mesin — gambaran fungsional pada subbab ini</li>
-    <li>Kerangka: karakteristik statis: linearitas, histeresis, resolusi, sensitivitas; dimensi hitung terkait: LVDT mengukur 0,25 mm sampai 250 mm tanpa gesekan inti</li>
-    <li>Fokus bahasan: butir yang diteruskan dari pokok ini ke subbab berikutnya</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Pengertian pokok yang dikunci di subbab ini ialah motor listrik untuk aplikasi mesin — gambaran fungsional, dibaca persis dalam pakem kelompok Sensor dan Aktuator: sinyal standar 4-20 mA kebal gangguan dan putus terdeteksi. Unsur istilah yang menyusunnya (motor listrik untuk aplikasi mesin — gambaran fungsional) diurai lebih dulu, sebab kekeliruan pada mekanisme di balik motor listrik untuk aplikasi mesin — gambaran fungsional umumnya berawal dari istilah yang tertukar. Setiap lambang diperkenalkan bersama nama besaran dan satuannya, lalu dipertahankan maknanya sampai bab berakhir.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Rumus tumpuan subbab ini adalah pakem kelompok berikut: encoder inkremental menghitung pulsa; absolut membaca kode posisi. Hubungan itu dipakai hanya setelah syarat pada data terpenuhi, bukan dihafal lepas dari konteks motor listrik untuk aplikasi mesin — gambaran fungsional.</p>
-  <ul>
-    <li>Catat besaran yang diketahui dan yang ditanyakan pada motor listrik untuk aplikasi mesin — gambaran fungsional, lengkap dengan satuan dan tandanya.</li>
-    <li>Tentukan kaidah dari pakem di atas yang syaratnya cocok dengan data; bila syaratnya tidak terpenuhi, kembali ke definisi pada label sebelumnya.</li>
-    <li>Ganti nilai ke dalam rumus selangkah demi selangkah — satu baris untuk satu operasi — supaya titik kekeliruan mudah dilacak.</li>
-    <li>Periksa hasil dengan taksiran kasar dan dengan memasukkannya kembali ke hubungan awal; hasil baru diterima bila kedua pemeriksaan itu lolos.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Contoh yang dikerjakan sampai tuntas memakai sebuah soal terstruktur tentang mekanisme di balik motor listrik untuk aplikasi mesin — gambaran fungsional yang memuat motor listrik untuk aplikasi mesin — gambaran fungsional: diketahui dan ditanyakan ditulis lebih dulu, pakem karakteristik statis: linearitas, histeresis, resolusi, sensitivitas diterapkan pada motor listrik untuk aplikasi mesin — gambaran fungsional baris demi baris disertai alasan tiap langkah, dan hasil akhirnya ditafsirkan kembali ke bunyi soal — tidak berhenti pada angka.</p>
-  <ul>
-    <li>Soal tiruan: kerjakan kembali contoh dengan data pada motor listrik untuk aplikasi mesin — gambaran fungsional diganti; selesaikan sebelum membuka pembahasan.</li>
-    <li>Soal ubahan: tukar besaran yang ditanyakan pada motor listrik untuk aplikasi mesin — gambaran fungsional, lalu tunjukkan langkah mana yang berubah karenanya.</li>
-    <li>Soal penalaran: periksa pengerjaan teman yang disediakan di subbab ini, temukan baris pertamanya yang keliru, dan perbaiki dengan alasan tertulis.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Di sini mekanisme di balik motor listrik untuk aplikasi mesin — gambaran fungsional dibatasi pada pokok judul subbab ini saja. Ruang subbab sebelumnya ("Pengertian motor listrik untuk aplikasi mesin — gambaran fungsional dan kedudukannya dalam bab ini") dan subbab berikutnya ("Bukti, data, dan contoh pendukung motor listrik untuk aplikasi mesin — gambaran fungsional") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Pengertian motor listrik untuk aplikasi mesin — gambaran fungsional dan kedudukannya dalam bab ini" sebagai bekal masuk; tanpa bekal itu, motor listrik untuk aplikasi mesin — gambaran fungsional kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Bukti, data, dan contoh pendukung motor listrik untuk aplikasi mesin — gambaran fungsional", yang memakai pokok ini sebagai langkah awal pengerjaannya. Pada peta cabang Kontrol Mekatronika dan Robotika, pokok ini bertumpu pada pakem aktuator mengubah sinyal kendali menjadi gerak mekanik dan menjadi prasyarat membaca pakem lain dalam bab yang sama.</p>
+  <p>Melanjutkan pembahasan <em>Perhitungan torsi puncak dan torsi RMS siklus kerja</em>, subbab ini menjadi fondasi langsung untuk <em>Rasio optimal pencocokan inersia</em>. <em>Sumber:</em> Bolton, W. (2019). <em>Mechatronics</em> (7th ed.). Pearson.</p>
 
   <h4>Kesalahan umum</h4>
-  <p>Kekeliruan yang paling sering muncul pada motor listrik untuk aplikasi mesin — gambaran fungsional ialah melompat ke hitungan sebelum memeriksa syarat kaidah yang dipakai (encoder inkremental menghitung pulsa; absolut membaca kode posisi); hasilnya tampak rapi padahal tidak berlaku. Subbab ini menandai titik periksa syarat itu secara eksplisit dan menampilkan satu pengerjaan keliru yang lalu diperbaiki baris demi baris.</p>
+  <p>Mengandalkan sifat self-locking gearbox worm pada aplikasi getaran berat tanpa rem pengaman mekanik tambahan.</p>
 
   </details>
 
   <details>
-  <summary><h3>C. Bukti, data, dan contoh pendukung motor listrik untuk aplikasi mesin — gambaran fungsional</h3></summary>
+  <summary><h3>B. Rasio optimal pencocokan inersia</h3></summary>
 
+  <p><strong>Catatan:</strong> Lingkup subbab ini meninjau rasio optimal pencocokan inersia dalam konteks pemilihan gearbox dan transmisi.</p>
   <p><strong>Brief:</strong></p>
 
   <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan motor listrik untuk aplikasi mesin — gambaran fungsional secara tepat dalam rangkaian mekanisme di balik motor listrik untuk aplikasi mesin — gambaran fungsional. Tujuan ini terukur dari langkah tertulis yang lengkap pada soal setara mengenai motor listrik untuk aplikasi mesin — gambaran fungsional — bukan dari jawaban akhir yang ditebak tanpa alasan.</p>
+  <p>Pembaca mampu menghitung rasio reduksi teoretis yang meminimalkan torsi akselerasi pada poros motor.</p>
 
   <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok bukti dalam mekanisme di balik motor listrik untuk aplikasi mesin — gambaran fungsional</li>
-    <li>Pokok data pada subbab ini</li>
-    <li>Pokok dan contoh pendukung motor listrik untuk aplikasi mesin — gambaran fungsional pada subbab ini</li>
-    <li>Kerangka: RTD Pt100 linear; termokopel berjangkauan suhu lebih lebar; kerangka kerja terkait: servo berumpan-balik tertutup; stepper umumnya terbuka</li>
-    <li>Fokus bahasan: bagian pembentuknya beserta hubungan antarunsur</li>
-  </ul>
+  <ul><li>Pokok bahasan utama mengenai rasio optimal pencocokan inersia.</li><li>Verifikasi teknis: hitung $i_{\text{opt}} = \sqrt{J_L / J_m}$.</li><li>Pencegahan kekeliruan: memilih $i_{\text{opt}}$ tanpa mengecek apakah putaran motor yang dibutuhkan melampaui batas maksimum 3.000 rpm.</li></ul>
 
   <h4>Definisi &amp; notasi</h4>
-  <p>Definisi kerja yang dipakai sejak subbab ini: motor listrik untuk aplikasi mesin — gambaran fungsional dipahami mengikuti pakem kelompok Sensor dan Aktuator — encoder inkremental menghitung pulsa; absolut membaca kode posisi. Unsur istilah yang menyusunnya (motor listrik untuk aplikasi mesin — gambaran fungsional) diurai lebih dulu, sebab kekeliruan pada mekanisme di balik motor listrik untuk aplikasi mesin — gambaran fungsional umumnya berawal dari istilah yang tertukar. Setiap lambang diperkenalkan bersama nama besaran dan satuannya, lalu dipertahankan maknanya sampai bab berakhir.</p>
+  <p>Rasio optimal inersia $i_{\text{opt}} = \sqrt{J_L / J_m}$ (abaikan inersia gearbox dan gesekan).</p>
 
   <h4>Rumus &amp; prosedur</h4>
-  <p>Prosedur pada motor listrik untuk aplikasi mesin — gambaran fungsional bertumpu pada pakem kelompok ini: RTD Pt100 linear; termokopel berjangkauan suhu lebih lebar. Setiap pemakaiannya ditulis sebagai urutan langkah yang dapat diperiksa ulang oleh pembaca lain.</p>
-  <ul>
-    <li>Tulis ulang soal motor listrik untuk aplikasi mesin — gambaran fungsional dengan kalimat sendiri: apa datanya, apa yang dicari.</li>
-    <li>Periksa syarat berlakunya pakem pada data tersebut dan tuliskan alasan pemilihan kaidahnya di tepi pengerjaan.</li>
-    <li>Kerjakan substitusi tahap demi tahap tanpa melompat baris, jaga konsistensi satuan dan tanda pada setiap baris.</li>
-    <li>Tutup dengan uji balik: cocokkan hasil terhadap taksiran awal dan terhadap bunyi pertanyaan semula.</li>
-  </ul>
+  <p>1. Hitung $i_{\text{opt}} = \sqrt{J_L / J_m}$; 2. Pilih rasio standar katalog terdekat; 3. Pastikan kecepatan motor $n_m = i \cdot n_L$ tidak melampaui kecepatan maksimum motor atau gearbox.</p>
 
   <h4>Contoh &amp; latihan</h4>
-  <p>Satu contoh penuh membuka subbab ini: dari situasi mekanisme di balik motor listrik untuk aplikasi mesin — gambaran fungsional diambil kasus yang memuat motor listrik untuk aplikasi mesin — gambaran fungsional, lalu motor listrik untuk aplikasi mesin — gambaran fungsional dikerjakan mengikuti pakem servo berumpan-balik tertutup; stepper umumnya terbuka sampai diperoleh hasil yang ditafsirkan maknanya dalam situasi tersebut.</p>
-  <ul>
-    <li>Latihan meniru: selesaikan kasus sejajar dengan mengganti data motor listrik untuk aplikasi mesin — gambaran fungsional dari contoh, tanpa mengubah urutan langkahnya.</li>
-    <li>Latihan mengubah: susun ulang kasusnya sehingga motor listrik untuk aplikasi mesin — gambaran fungsional harus dimulai dari besaran yang berbeda, dan jelaskan penyesuaian langkahnya.</li>
-    <li>Latihan menilai: bandingkan dua pengerjaan yang sama-sama sampai ke jawaban; tentukan mana yang alasannya sah dan tulis dasar penilaiannya.</li>
-  </ul>
+  <p>Motor berinersia $J_m=0{,}5\times 10^{-4}$ kg·m² menggerakkan meja putar $J_L=0{,}018$ kg·m². Hitung rasio optimal teoretis. <em>Kunci singkat:</em> $i_{\text{opt}}=\sqrt{360}\approx 19{,}0$ (pilih rasio standar 20:1).</p>
 
   <h4>Batas Cakupan</h4>
-  <p>Subbab ini hanya membahas pokok pada judulnya dalam mekanisme di balik motor listrik untuk aplikasi mesin — gambaran fungsional. Ruang subbab sebelumnya ("Besaran penentu dan hubungan dasar motor listrik untuk aplikasi mesin — gambaran fungsional") dan subbab berikutnya ("Penerapan motor listrik untuk aplikasi mesin — gambaran fungsional pada kasus nyata") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
+  <p>Tidak mencakup optimasi simultan bersama rasio harga sabuk-pulley bertingkat.</p>
 
   <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Besaran penentu dan hubungan dasar motor listrik untuk aplikasi mesin — gambaran fungsional" sebagai bekal masuk; tanpa bekal itu, motor listrik untuk aplikasi mesin — gambaran fungsional kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Penerapan motor listrik untuk aplikasi mesin — gambaran fungsional pada kasus nyata", yang memakai pokok ini sebagai langkah awal pengerjaannya. Dalam susunan cabang Kontrol Mekatronika dan Robotika, subbab ini menempati simpul yang menghubungkan mekanisme di balik motor listrik untuk aplikasi mesin — gambaran fungsional dengan pakem karakteristik statis: linearitas, histeresis, resolusi, sensitivitas; menguasainya membuat pakem-pakem tetangga dalam bab ini terbaca sebagai satu kesatuan.</p>
-
-  </details>
-
-  <details>
-  <summary><h3>D. Penerapan motor listrik untuk aplikasi mesin — gambaran fungsional pada kasus nyata</h3></summary>
-
-  <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan motor listrik untuk aplikasi mesin — gambaran fungsional secara tepat dalam rangkaian mekanisme di balik motor listrik untuk aplikasi mesin — gambaran fungsional. Pembaca dinyatakan tuntas bila sanggup memeriksa kewajaran hasil motor listrik untuk aplikasi mesin — gambaran fungsional dan menunjukkan letak kekeliruan pada pengerjaan yang sengaja dibuat menyimpang.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok penerapan motor listrik untuk aplikasi mesin — gambaran fungsional pada kasus nyata dalam mekanisme di balik motor listrik untuk aplikasi mesin — gambaran fungsional</li>
-    <li>Kerangka: RTD Pt100 linear; termokopel berjangkauan suhu lebih lebar; dimensi hitung terkait: sinyal standar 4-20 mA kebal gangguan dan putus terdeteksi</li>
-    <li>Fokus bahasan: penerapannya pada contoh dalam bab yang sama</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Pengertian pokok yang dikunci di subbab ini ialah motor listrik untuk aplikasi mesin — gambaran fungsional, dibaca persis dalam pakem kelompok Sensor dan Aktuator: sinyal standar 4-20 mA kebal gangguan dan putus terdeteksi. Istilah penyusunnya — motor listrik untuk aplikasi mesin — gambaran fungsional — didefinisikan satu per satu sebelum dipakai, dan istilah yang mirip tetapi berlainan makna ditegaskan batasnya terhadap pokok tetangga di dalam mekanisme di balik motor listrik untuk aplikasi mesin — gambaran fungsional. Notasi serta singkatan ditulis lengkap saat pertama kali muncul (nama besaran, simbol, dan satuannya bila ada), kemudian dipakai secara konsisten sampai akhir bab; lambang yang sama tidak dibiarkan bergeser arti antar subbab.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Rumus tumpuan subbab ini adalah pakem kelompok berikut: karakteristik statis: linearitas, histeresis, resolusi, sensitivitas. Hubungan itu dipakai hanya setelah syarat pada data terpenuhi, bukan dihafal lepas dari konteks motor listrik untuk aplikasi mesin — gambaran fungsional.</p>
-  <ul>
-    <li>Catat besaran yang diketahui dan yang ditanyakan pada motor listrik untuk aplikasi mesin — gambaran fungsional, lengkap dengan satuan dan tandanya.</li>
-    <li>Tentukan kaidah dari pakem di atas yang syaratnya cocok dengan data; bila syaratnya tidak terpenuhi, kembali ke definisi pada label sebelumnya.</li>
-    <li>Ganti nilai ke dalam rumus selangkah demi selangkah — satu baris untuk satu operasi — supaya titik kekeliruan mudah dilacak.</li>
-    <li>Periksa hasil dengan taksiran kasar dan dengan memasukkannya kembali ke hubungan awal; hasil baru diterima bila kedua pemeriksaan itu lolos.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Contoh yang dikerjakan sampai tuntas memakai sebuah soal terstruktur tentang mekanisme di balik motor listrik untuk aplikasi mesin — gambaran fungsional yang memuat motor listrik untuk aplikasi mesin — gambaran fungsional: diketahui dan ditanyakan ditulis lebih dulu, pakem servo berumpan-balik tertutup; stepper umumnya terbuka diterapkan pada motor listrik untuk aplikasi mesin — gambaran fungsional baris demi baris disertai alasan tiap langkah, dan hasil akhirnya ditafsirkan kembali ke bunyi soal — tidak berhenti pada angka.</p>
-  <ul>
-    <li>Soal tiruan: kerjakan kembali contoh dengan data pada motor listrik untuk aplikasi mesin — gambaran fungsional diganti; selesaikan sebelum membuka pembahasan.</li>
-    <li>Soal ubahan: tukar besaran yang ditanyakan pada motor listrik untuk aplikasi mesin — gambaran fungsional, lalu tunjukkan langkah mana yang berubah karenanya.</li>
-    <li>Soal penalaran: periksa pengerjaan teman yang disediakan di subbab ini, temukan baris pertamanya yang keliru, dan perbaiki dengan alasan tertulis.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Ruang lingkup subbab ini ialah pokok judulnya di dalam mekanisme di balik motor listrik untuk aplikasi mesin — gambaran fungsional. Ruang subbab sebelumnya ("Bukti, data, dan contoh pendukung motor listrik untuk aplikasi mesin — gambaran fungsional") dan subbab berikutnya ("Batas keabsahan dan kegagalan model motor listrik untuk aplikasi mesin — gambaran fungsional") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Bukti, data, dan contoh pendukung motor listrik untuk aplikasi mesin — gambaran fungsional" sebagai bekal masuk; tanpa bekal itu, motor listrik untuk aplikasi mesin — gambaran fungsional kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Batas keabsahan dan kegagalan model motor listrik untuk aplikasi mesin — gambaran fungsional", yang memakai pokok ini sebagai langkah awal pengerjaannya. Pada peta cabang Kontrol Mekatronika dan Robotika, pokok ini bertumpu pada pakem RTD Pt100 linear; termokopel berjangkauan suhu lebih lebar dan menjadi prasyarat membaca pakem lain dalam bab yang sama.</p>
+  <p>Melanjutkan pembahasan <em>Gearbox planetari, heliks, dan worm (cacing)</em>, subbab ini menjadi fondasi langsung untuk <em>Pengaruh backlash terhadap akurasi bolak-balik</em>. <em>Sumber:</em> Hughes, A., &amp; Drury, B. (2019). <em>Electric Motors and Drives</em> (5th ed.). Newnes.</p>
 
   <h4>Kesalahan umum</h4>
-  <p>Kekeliruan yang paling sering muncul pada motor listrik untuk aplikasi mesin — gambaran fungsional ialah melompat ke hitungan sebelum memeriksa syarat kaidah yang dipakai (karakteristik statis: linearitas, histeresis, resolusi, sensitivitas); hasilnya tampak rapi padahal tidak berlaku. Subbab ini menandai titik periksa syarat itu secara eksplisit dan menampilkan satu pengerjaan keliru yang lalu diperbaiki baris demi baris.</p>
+  <p>Memilih $i_{\text{opt}}$ tanpa mengecek apakah putaran motor yang dibutuhkan melampaui batas maksimum 3.000 rpm.</p>
 
   </details>
 
   <details>
-  <summary><h3>E. Batas keabsahan dan kegagalan model motor listrik untuk aplikasi mesin — gambaran fungsional</h3></summary>
+  <summary><h3>C. Pengaruh backlash terhadap akurasi bolak-balik</h3></summary>
 
+  <p><strong>Catatan:</strong> Lingkup subbab ini meninjau pengaruh backlash terhadap akurasi bolak-balik dalam konteks pemilihan gearbox dan transmisi.</p>
   <p><strong>Brief:</strong></p>
 
   <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan motor listrik untuk aplikasi mesin — gambaran fungsional secara tepat dalam rangkaian mekanisme di balik motor listrik untuk aplikasi mesin — gambaran fungsional. Keberhasilan subbab ini tampak ketika pembaca mengerjakan ulang pokok motor listrik untuk aplikasi mesin — gambaran fungsional tanpa membuka contoh dan mampu menyebutkan syarat yang membuat pengerjaannya sah.</p>
+  <p>Pembaca mampu mengonversi spesifikasi celah sudut (arcmin) gearbox menjadi galat posisi linear atau tangensial.</p>
 
   <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok batas keabsahan dalam mekanisme di balik motor listrik untuk aplikasi mesin — gambaran fungsional</li>
-    <li>Pokok kegagalan model motor listrik untuk aplikasi mesin — gambaran fungsional pada subbab ini</li>
-    <li>Kerangka: sinyal standar 4-20 mA kebal gangguan dan putus terdeteksi; dimensi hitung terkait: karakteristik statis: linearitas, histeresis, resolusi, sensitivitas</li>
-    <li>Fokus bahasan: pengertian dan kedudukan pokok ini dalam babnya</li>
-  </ul>
+  <ul><li>Pokok bahasan utama mengenai pengaruh backlash terhadap akurasi bolak-balik.</li><li>Verifikasi teknis: ubah backlash dari arcmin ke radian.</li><li>Pencegahan kekeliruan: mengabaikan backlash saat membalik arah gerakan sehingga ketelitian berulang mesin jauh lebih buruk daripada resolusi encoder.</li></ul>
 
   <h4>Definisi &amp; notasi</h4>
-  <p>Subbab ini membuka dengan menegaskan arti motor listrik untuk aplikasi mesin — gambaran fungsional sebagaimana dirumuskan pakem kelompok Sensor dan Aktuator: aktuator mengubah sinyal kendali menjadi gerak mekanik. Unsur istilah yang menyusunnya (motor listrik untuk aplikasi mesin — gambaran fungsional) diurai lebih dulu, sebab kekeliruan pada mekanisme di balik motor listrik untuk aplikasi mesin — gambaran fungsional umumnya berawal dari istilah yang tertukar. Setiap lambang diperkenalkan bersama nama besaran dan satuannya, lalu dipertahankan maknanya sampai bab berakhir.</p>
+  <p>Galat busur linear $\Delta s = r \cdot \theta_{\text{rad}}$ dengan $1\text{ arcmin} = \frac{\pi}{180 \times 60}$ rad.</p>
 
   <h4>Rumus &amp; prosedur</h4>
-  <p>Kaidah hitung yang mengatur motor listrik untuk aplikasi mesin — gambaran fungsional diringkas oleh pakem kelompok berikut: strain gauge: faktor gauge ±2 untuk foil logam. Subbab ini menurunkan kaidah itu dari definisi, lalu memakainya dalam prosedur baku berikut.</p>
-  <ul>
-    <li>Berangkat dari definisi motor listrik untuk aplikasi mesin — gambaran fungsional pada label sebelumnya, tuliskan hubungan yang menghubungkan besaran diketahui dengan yang ditanyakan.</li>
-    <li>Susun data ke bentuk yang diminta kaidah (samakan satuan, rapikan tanda, kelompokkan suku sejenis bila ada).</li>
-    <li>Jalankan prosedur baris demi baris; di setiap pergantian baris, sebutkan kaidah yang dipakai agar pengerjaan dapat diaudit.</li>
-    <li>Nilai hasil dengan dua cara: taksiran kewajaran dan pengerjaan balik dari jawaban menuju data awal.</li>
-  </ul>
+  <p>1. Ubah backlash dari arcmin ke radian; 2. Kalikan dengan panjang lengan atau jari-jari pulley keluaran; 3. Bandingkan terhadap anggaran toleransi posisi mesin.</p>
 
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh terpandu pada subbab ini menuntaskan satu kasus motor listrik untuk aplikasi mesin — gambaran fungsional dari awal sampai akhir: rumusan soal, penerapan pakem LVDT mengukur 0,25 mm sampai 250 mm tanpa gesekan inti pada motor listrik untuk aplikasi mesin — gambaran fungsional, sampai penafsiran hasil — setiap baris hitungan diberi keterangan kaidah yang sedang dipakai.</p>
-  <ul>
-    <li>Kerjakan soal dengan pola contoh tetapi data motor listrik untuk aplikasi mesin — gambaran fungsional yang baru; kunci hanya memuat hasil akhir, jadi langkah harus ditulis lengkap.</li>
-    <li>Buat satu soal setara tentang motor listrik untuk aplikasi mesin — gambaran fungsional dari konteks bab ini, tukarkan dengan pembaca lain, dan nilai pengerjaannya memakai daftar periksa subbab ini.</li>
-    <li>Tutup subbab dengan satu soal campuran yang memadukan subbab ini dengan subbab sebelumnya dalam bab yang sama.</li>
-  </ul>
+  <p>Lengan robot sepanjang $r=0{,}5$ m memakai gearbox dengan backlash $10$ arcmin. Hitung simpangan posisi maksimum di ujung lengan akibat backlash saja. <em>Kunci singkat:</em> $\theta=0{,}00291$ rad; $\Delta s \approx 1{,}45$ mm.</p>
 
   <h4>Batas Cakupan</h4>
-  <p>Subbab ini hanya membahas pokok pada judulnya dalam mekanisme di balik motor listrik untuk aplikasi mesin — gambaran fungsional. Ruang subbab sebelumnya ("Penerapan motor listrik untuk aplikasi mesin — gambaran fungsional pada kasus nyata") dan subbab berikutnya ("Sejarah singkat pemahaman tentang motor listrik untuk aplikasi mesin — gambaran fungsional") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
+  <p>Tidak mencakup teknik kompensasi backlash perangkat lunak CNC.</p>
 
   <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Penerapan motor listrik untuk aplikasi mesin — gambaran fungsional pada kasus nyata" sebagai bekal masuk; tanpa bekal itu, motor listrik untuk aplikasi mesin — gambaran fungsional kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Sejarah singkat pemahaman tentang motor listrik untuk aplikasi mesin — gambaran fungsional", yang memakai pokok ini sebagai langkah awal pengerjaannya. Kedudukan subbab ini pada cabang Kontrol Mekatronika dan Robotika ditopang oleh pakem encoder inkremental menghitung pulsa; absolut membaca kode posisi; dari simpul itulah jalur belajar diteruskan ke pokok lain yang memakai hasil motor listrik untuk aplikasi mesin — gambaran fungsional sebagai bahan mentahnya.</p>
-
-  </details>
-
-  <details>
-  <summary><h3>F. Sejarah singkat pemahaman tentang motor listrik untuk aplikasi mesin — gambaran fungsional</h3></summary>
-
-  <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan motor listrik untuk aplikasi mesin — gambaran fungsional secara tepat dalam rangkaian mekanisme di balik motor listrik untuk aplikasi mesin — gambaran fungsional. Tujuan ini terukur dari langkah tertulis yang lengkap pada soal setara mengenai motor listrik untuk aplikasi mesin — gambaran fungsional — bukan dari jawaban akhir yang ditebak tanpa alasan.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok sejarah singkat pemahaman tentang motor listrik untuk aplikasi mesin — gambaran fungsional dalam mekanisme di balik motor listrik untuk aplikasi mesin — gambaran fungsional</li>
-    <li>Kerangka: servo berumpan-balik tertutup; stepper umumnya terbuka; kerangka kerja terkait: karakteristik statis: linearitas, histeresis, resolusi, sensitivitas</li>
-    <li>Fokus bahasan: batas penggunaannya di luar konteks bab ini</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Subbab ini membuka dengan menegaskan arti motor listrik untuk aplikasi mesin — gambaran fungsional sebagaimana dirumuskan pakem kelompok Sensor dan Aktuator: servo berumpan-balik tertutup; stepper umumnya terbuka. Pembaca dikenalkan pada kosakata pokoknya — motor listrik untuk aplikasi mesin — gambaran fungsional — beserta notasi penulisannya sebelum masuk ke pengerjaan. Bila satu lambang muncul dalam dua konteks di mekanisme di balik motor listrik untuk aplikasi mesin — gambaran fungsional, perbedaannya ditandai secara eksplisit agar tidak terbawa keliru ke subbab berikutnya.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Kaidah hitung yang mengatur motor listrik untuk aplikasi mesin — gambaran fungsional diringkas oleh pakem kelompok berikut: LVDT mengukur 0,25 mm sampai 250 mm tanpa gesekan inti. Subbab ini menurunkan kaidah itu dari definisi, lalu memakainya dalam prosedur baku berikut.</p>
-  <ul>
-    <li>Berangkat dari definisi motor listrik untuk aplikasi mesin — gambaran fungsional pada label sebelumnya, tuliskan hubungan yang menghubungkan besaran diketahui dengan yang ditanyakan.</li>
-    <li>Susun data ke bentuk yang diminta kaidah (samakan satuan, rapikan tanda, kelompokkan suku sejenis bila ada).</li>
-    <li>Jalankan prosedur baris demi baris; di setiap pergantian baris, sebutkan kaidah yang dipakai agar pengerjaan dapat diaudit.</li>
-    <li>Nilai hasil dengan dua cara: taksiran kewajaran dan pengerjaan balik dari jawaban menuju data awal.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Contoh terpandu pada subbab ini menuntaskan satu kasus motor listrik untuk aplikasi mesin — gambaran fungsional dari awal sampai akhir: rumusan soal, penerapan pakem sinyal standar 4-20 mA kebal gangguan dan putus terdeteksi pada motor listrik untuk aplikasi mesin — gambaran fungsional, sampai penafsiran hasil — setiap baris hitungan diberi keterangan kaidah yang sedang dipakai.</p>
-  <ul>
-    <li>Kerjakan soal dengan pola contoh tetapi data motor listrik untuk aplikasi mesin — gambaran fungsional yang baru; kunci hanya memuat hasil akhir, jadi langkah harus ditulis lengkap.</li>
-    <li>Buat satu soal setara tentang motor listrik untuk aplikasi mesin — gambaran fungsional dari konteks bab ini, tukarkan dengan pembaca lain, dan nilai pengerjaannya memakai daftar periksa subbab ini.</li>
-    <li>Tutup subbab dengan satu soal campuran yang memadukan subbab ini dengan subbab sebelumnya dalam bab yang sama.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Ruang lingkup subbab ini ialah pokok judulnya di dalam mekanisme di balik motor listrik untuk aplikasi mesin — gambaran fungsional. Ruang subbab sebelumnya ("Batas keabsahan dan kegagalan model motor listrik untuk aplikasi mesin — gambaran fungsional") dan subbab berikutnya ("Teknik pengukuran yang terkait dengan motor listrik untuk aplikasi mesin — gambaran fungsional") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Batas keabsahan dan kegagalan model motor listrik untuk aplikasi mesin — gambaran fungsional" sebagai bekal masuk; tanpa bekal itu, motor listrik untuk aplikasi mesin — gambaran fungsional kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Teknik pengukuran yang terkait dengan motor listrik untuk aplikasi mesin — gambaran fungsional", yang memakai pokok ini sebagai langkah awal pengerjaannya. Kedudukan subbab ini pada cabang Kontrol Mekatronika dan Robotika ditopang oleh pakem RTD Pt100 linear; termokopel berjangkauan suhu lebih lebar; dari simpul itulah jalur belajar diteruskan ke pokok lain yang memakai hasil motor listrik untuk aplikasi mesin — gambaran fungsional sebagai bahan mentahnya.</p>
-
-  </details>
-
-  <details>
-  <summary><h3>G. Teknik pengukuran yang terkait dengan motor listrik untuk aplikasi mesin — gambaran fungsional</h3></summary>
-
-  <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan motor listrik untuk aplikasi mesin — gambaran fungsional secara tepat dalam rangkaian mekanisme di balik motor listrik untuk aplikasi mesin — gambaran fungsional. Pembaca dinyatakan tuntas bila sanggup memeriksa kewajaran hasil motor listrik untuk aplikasi mesin — gambaran fungsional dan menunjukkan letak kekeliruan pada pengerjaan yang sengaja dibuat menyimpang.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok teknik pengukuran yang terkait dengan motor listrik untuk aplikasi mesin — gambaran fungsional dalam mekanisme di balik motor listrik untuk aplikasi mesin — gambaran fungsional</li>
-    <li>Kerangka: karakteristik statis: linearitas, histeresis, resolusi, sensitivitas; kerangka kerja terkait: LVDT mengukur 0,25 mm sampai 250 mm tanpa gesekan inti</li>
-    <li>Fokus bahasan: bagian pembentuknya beserta hubungan antarunsur</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Definisi kerja yang dipakai sejak subbab ini: motor listrik untuk aplikasi mesin — gambaran fungsional dipahami mengikuti pakem kelompok Sensor dan Aktuator — aktuator mengubah sinyal kendali menjadi gerak mekanik. Pembaca dikenalkan pada kosakata pokoknya — motor listrik untuk aplikasi mesin — gambaran fungsional — beserta notasi penulisannya sebelum masuk ke pengerjaan. Bila satu lambang muncul dalam dua konteks di mekanisme di balik motor listrik untuk aplikasi mesin — gambaran fungsional, perbedaannya ditandai secara eksplisit agar tidak terbawa keliru ke subbab berikutnya.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Prosedur pada motor listrik untuk aplikasi mesin — gambaran fungsional bertumpu pada pakem kelompok ini: RTD Pt100 linear; termokopel berjangkauan suhu lebih lebar. Setiap pemakaiannya ditulis sebagai urutan langkah yang dapat diperiksa ulang oleh pembaca lain.</p>
-  <ul>
-    <li>Tulis ulang soal motor listrik untuk aplikasi mesin — gambaran fungsional dengan kalimat sendiri: apa datanya, apa yang dicari.</li>
-    <li>Periksa syarat berlakunya pakem pada data tersebut dan tuliskan alasan pemilihan kaidahnya di tepi pengerjaan.</li>
-    <li>Kerjakan substitusi tahap demi tahap tanpa melompat baris, jaga konsistensi satuan dan tanda pada setiap baris.</li>
-    <li>Tutup dengan uji balik: cocokkan hasil terhadap taksiran awal dan terhadap bunyi pertanyaan semula.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Satu contoh penuh membuka subbab ini: dari situasi mekanisme di balik motor listrik untuk aplikasi mesin — gambaran fungsional diambil kasus yang memuat motor listrik untuk aplikasi mesin — gambaran fungsional, lalu motor listrik untuk aplikasi mesin — gambaran fungsional dikerjakan mengikuti pakem servo berumpan-balik tertutup; stepper umumnya terbuka sampai diperoleh hasil yang ditafsirkan maknanya dalam situasi tersebut.</p>
-  <ul>
-    <li>Latihan meniru: selesaikan kasus sejajar dengan mengganti data motor listrik untuk aplikasi mesin — gambaran fungsional dari contoh, tanpa mengubah urutan langkahnya.</li>
-    <li>Latihan mengubah: susun ulang kasusnya sehingga motor listrik untuk aplikasi mesin — gambaran fungsional harus dimulai dari besaran yang berbeda, dan jelaskan penyesuaian langkahnya.</li>
-    <li>Latihan menilai: bandingkan dua pengerjaan yang sama-sama sampai ke jawaban; tentukan mana yang alasannya sah dan tulis dasar penilaiannya.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Di sini mekanisme di balik motor listrik untuk aplikasi mesin — gambaran fungsional dibatasi pada pokok judul subbab ini saja. Ruang subbab sebelumnya ("Sejarah singkat pemahaman tentang motor listrik untuk aplikasi mesin — gambaran fungsional") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Sejarah singkat pemahaman tentang motor listrik untuk aplikasi mesin — gambaran fungsional" sebagai bekal masuk; tanpa bekal itu, motor listrik untuk aplikasi mesin — gambaran fungsional kehilangan titik berangkatnya. Sebagai subbab penutup bab, pokok ini merangkum bekal mekanisme di balik motor listrik untuk aplikasi mesin — gambaran fungsional untuk dipakai pada bab berikutnya, "Sejarah perkembangan pemahaman tentang motor stepper (unipolar/bipolar, microstepping) dan servo". Dalam susunan cabang Kontrol Mekatronika dan Robotika, subbab ini menempati simpul yang menghubungkan mekanisme di balik motor listrik untuk aplikasi mesin — gambaran fungsional dengan pakem encoder inkremental menghitung pulsa; absolut membaca kode posisi; menguasainya membuat pakem-pakem tetangga dalam bab ini terbaca sebagai satu kesatuan.</p>
+  <p>Melanjutkan pembahasan <em>Rasio optimal pencocokan inersia</em>, subbab ini menjadi fondasi langsung untuk <em>Sabuk bergigi, pulley, dan kopling fleksibel</em>. <em>Sumber:</em> Bolton, W. (2019). <em>Mechatronics</em> (7th ed.). Pearson.</p>
 
   <h4>Kesalahan umum</h4>
-  <p>Pada motor listrik untuk aplikasi mesin — gambaran fungsional, kekeliruan khas pembaca adalah tertukar antara motor listrik untuk aplikasi mesin — gambaran fungsional dan pokok tetangga dalam bab yang sama, serta lalai menuliskan satuan atau tanda pada hasil antara. Karena itu subbab ini meletakkan dua pengerjaan berdampingan — yang keliru dan yang benar — dan meminta pembaca menemukan baris pertama yang menyimpang sebelum membaca perbaikannya.</p>
+  <p>Mengabaikan backlash saat membalik arah gerakan sehingga ketelitian berulang mesin jauh lebih buruk daripada resolusi encoder.</p>
+
+  </details>
+
+  <details>
+  <summary><h3>D. Sabuk bergigi, pulley, dan kopling fleksibel</h3></summary>
+
+  <p><strong>Catatan:</strong> Lingkup subbab ini meninjau sabuk bergigi, pulley, dan kopling fleksibel dalam konteks pemilihan gearbox dan transmisi.</p>
+  <p><strong>Brief:</strong></p>
+
+  <h4>Tujuan</h4>
+  <p>Pembaca mampu menerapkan transmisi sabuk timing untuk pergeseran jarak sumbu paralel tanpa selip.</p>
+
+  <h4>Poin bahasan</h4>
+  <ul><li>Pokok bahasan utama mengenai sabuk bergigi, pulley, dan kopling fleksibel.</li><li>Verifikasi teknis: tentukan rasio kecepatan dan jarak sumbu.</li><li>Pencegahan kekeliruan: menarik tegangan sabuk timing terlalu kencang sehingga bantalan depan poros motor cepat aus akibat beban radial berlebih.</li></ul>
+
+  <h4>Definisi &amp; notasi</h4>
+  <p>Rasio kecepatan pulley $i = d_2 / d_1 = z_2 / z_1$ dengan $z$ jumlah gigi pulley.</p>
+
+  <h4>Rumus &amp; prosedur</h4>
+  <p>1. Tentukan rasio kecepatan dan jarak sumbu; 2. Pilih profil sabuk (HTD/GT) sesuai torsi desain dan faktor kejut; 3. Periksa gaya radial terhadap batas bantalan poros motor.</p>
+
+  <h4>Contoh &amp; latihan</h4>
+  <p>Pulley motor memiliki $z_1=20$ gigi dan pulley beban $z_2=60$ gigi. Jika torsi motor $4$ N·m dan efisiensi sabuk $0{,}97$, hitung rasio dan torsi beban. <em>Kunci singkat:</em> $i=3$; $T_L=11{,}64$ N·m.</p>
+
+  <h4>Batas Cakupan</h4>
+  <p>Tidak mencakup desain tegangan awal sabuk-V gesek biasa.</p>
+
+  <h4>Keterkaitan</h4>
+  <p>Melanjutkan pembahasan <em>Pengaruh backlash terhadap akurasi bolak-balik</em>, subbab ini menjadi fondasi langsung untuk <em>Beban radial, aksial, dan umur pakai bantalan gearbox</em>. <em>Sumber:</em> Bolton, W. (2019). <em>Mechatronics</em> (7th ed.). Pearson.</p>
+
+  <h4>Kesalahan umum</h4>
+  <p>Menarik tegangan sabuk timing terlalu kencang sehingga bantalan depan poros motor cepat aus akibat beban radial berlebih.</p>
+
+  </details>
+
+  <details>
+  <summary><h3>E. Beban radial, aksial, dan umur pakai bantalan gearbox</h3></summary>
+
+  <p><strong>Catatan:</strong> Lingkup subbab ini meninjau beban radial, aksial, dan umur pakai bantalan gearbox dalam konteks pemilihan gearbox dan transmisi.</p>
+  <p><strong>Brief:</strong></p>
+
+  <h4>Tujuan</h4>
+  <p>Pembaca mampu memverifikasi bahwa gaya samping dari pulley atau sproket aman bagi poros keluaran.</p>
+
+  <h4>Poin bahasan</h4>
+  <ul><li>Pokok bahasan utama mengenai beban radial, aksial, dan umur pakai bantalan gearbox.</li><li>Verifikasi teknis: hitung gaya radial $F_r = 2 T / d_p$ (dikali faktor tegangan sabuk).</li><li>Pencegahan kekeliruan: memasang pulley tepat di ujung terjauh poros motor sehingga momen lentur melebihi batas katalog.</li></ul>
+
+  <h4>Definisi &amp; notasi</h4>
+  <p>Umur bantalan $L_{10} = (C / P)^3$ dalam juta putaran untuk bantalan bola ($p=3$) dengan $C$ rating dinamis.</p>
+
+  <h4>Rumus &amp; prosedur</h4>
+  <p>1. Hitung gaya radial $F_r = 2 T / d_p$ (dikali faktor tegangan sabuk); 2. Cek titik kerja gaya terhadap jarak aman dari flens; 3. Bandingkan beban ekivalen $P$ terhadap grafik beban poros katalog.</p>
+
+  <h4>Contoh &amp; latihan</h4>
+  <p>Pulley berdiameter pitch $d_p=0{,}08$ m mentransmisikan torsi $T=16$ N·m dengan faktor tarikan sabuk $1{,}5$. Hitung gaya radial pada poros. <em>Kunci singkat:</em> $F_r = (2\times 16/0{,}08)\times 1{,}5 = 600$ N.</p>
+
+  <h4>Batas Cakupan</h4>
+  <p>Tidak membahas perhitungan beban aksial gabungan bantalan rol tirus.</p>
+
+  <h4>Keterkaitan</h4>
+  <p>Melanjutkan pembahasan <em>Sabuk bergigi, pulley, dan kopling fleksibel</em>, subbab ini menjadi fondasi langsung untuk <em>Topologi penyearah, bus DC, dan inverter IGBT/MOSFET</em>. <em>Sumber:</em> Hughes, A., &amp; Drury, B. (2019). <em>Electric Motors and Drives</em> (5th ed.). Newnes.</p>
+
+  <h4>Kesalahan umum</h4>
+  <p>Memasang pulley tepat di ujung terjauh poros motor sehingga momen lentur melebihi batas katalog.</p>
 
   </details>
 
 </details>
 
 <details>
-<summary><h2>Bab 9: Sejarah perkembangan pemahaman tentang motor stepper (unipolar/bipolar, microstepping) dan servo</h2></summary>
+<summary><h2>Bab 9: Penggerak daya (drive), PWM, dan EMI</h2></summary>
 
-<p><em>Konteks bab:</em> Ruang lingkup bab ini adalah bagian dari buku "Motor Listrik untuk Mesin: AC, BLDC, Servo, dan Stepper" (Bidang Teknik Mesin, cabang Kontrol Mekatronika dan Robotika, kelompok Sensor dan Aktuator). Isi bab bergerak melalui mekanisme motor stepper (unipolar/bipolar, microstepping) dan servo langkah demi langkah; Bukti, data, dan contoh pendukung motor stepper (unipolar/bipolar, microstepping) dan servo; Batas keabsahan dan kegagalan model motor stepper (unipolar/bipolar, microstepping) dan servo; Sejarah singkat pemahaman tentang motor stepper (unipolar/bipolar, microstepping) dan servo. Uraian lengkapnya mengikuti Batas Cakupan buku yang tertulis pada awal berkas, dengan sejarah perkembangan pemahaman tentang motor stepper (unipolar/bipolar, microstepping) dan servo sebagai benang merah bahasannya.</p>
+<p><strong>Catatan:</strong> Bab ini membahas Penggerak daya (drive), PWM, dan EMI secara runtut melalui: Topologi penyearah, bus DC, dan inverter IGBT/MOSFET, Modulasi PWM, frekuensi pembawa, dan rugi switching, Pengelolaan energi regeneratif dan resistor pengereman, Arus bocor kapasitif, refleksi tegangan, dan reaktor keluaran, Filter EMI, pentanahan panel, dan pemisahan jalur kabel. Seluruh rumus dan contoh mengacu pada standar IEC/ISO dan literatur penggerak mesin baku.</p>
 
   <details>
-  <summary><h3>A. Mekanisme motor stepper (unipolar/bipolar, microstepping) dan servo langkah demi langkah</h3></summary>
+  <summary><h3>A. Topologi penyearah, bus DC, dan inverter IGBT/MOSFET</h3></summary>
 
+  <p><strong>Catatan:</strong> Lingkup subbab ini meninjau topologi penyearah, bus dc, dan inverter igbt/mosfet dalam konteks penggerak daya (drive), pwm, dan emi.</p>
   <p><strong>Brief:</strong></p>
 
   <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan motor stepper (unipolar/bipolar, microstepping) dan servo secara tepat dalam rangkaian sejarah perkembangan pemahaman tentang motor stepper (unipolar/bipolar, microstepping) dan servo. Pada akhir subbab, pembaca sanggup membedakan motor stepper (unipolar/bipolar dari microstepping) dan memilih pendekatan yang tepat untuk masing-masing di dalam sejarah perkembangan pemahaman tentang motor stepper (unipolar/bipolar, microstepping) dan servo.</p>
+  <p>Pembaca mampu memetakan aliran energi dari suplai AC/DC menuju tiga fasa motor melalui sakelar semikonduktor.</p>
 
   <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok mekanisme motor stepper (unipolar/bipolar dalam sejarah perkembangan pemahaman tentang motor stepper (unipolar/bipolar, microstepping) dan servo</li>
-    <li>Pokok microstepping) pada subbab ini</li>
-    <li>Pokok servo langkah demi langkah pada subbab ini</li>
-    <li>Kerangka: LVDT mengukur 0,25 mm sampai 250 mm tanpa gesekan inti; dimensi hitung terkait: encoder inkremental menghitung pulsa; absolut membaca kode posisi</li>
-    <li>Fokus bahasan: batas penggunaannya di luar konteks bab ini</li>
-  </ul>
+  <ul><li>Pokok bahasan utama mengenai topologi penyearah, bus dc, dan inverter igbt/mosfet.</li><li>Verifikasi teknis: identifikasi tegangan suplai AC saluran.</li><li>Pencegahan kekeliruan: mengasumsikan tegangan bus DC hanya 400 V sehingga salah memilih kapasitor bus dan resistor rem.</li></ul>
 
   <h4>Definisi &amp; notasi</h4>
-  <p>Pengertian pokok yang dikunci di subbab ini ialah motor stepper (unipolar/bipolar, microstepping) dan servo, dibaca persis dalam pakem kelompok Sensor dan Aktuator: servo berumpan-balik tertutup; stepper umumnya terbuka. Unsur istilah yang menyusunnya (motor stepper (unipolar/bipolar; microstepping); servo) diurai lebih dulu, sebab kekeliruan pada sejarah perkembangan pemahaman tentang motor stepper (unipolar/bipolar, microstepping) dan servo umumnya berawal dari istilah yang tertukar. Setiap lambang diperkenalkan bersama nama besaran dan satuannya, lalu dipertahankan maknanya sampai bab berakhir.</p>
+  <p>Tegangan bus DC ideal dari penyearah tiga fasa $V_{dc} \approx \sqrt{2}\,V_{LL} \approx 1{,}35\,V_{LL}$ (rata-rata gelombang penuh).</p>
 
   <h4>Rumus &amp; prosedur</h4>
-  <p>Rumus tumpuan subbab ini adalah pakem kelompok berikut: karakteristik statis: linearitas, histeresis, resolusi, sensitivitas. Hubungan itu dipakai hanya setelah syarat pada data terpenuhi, bukan dihafal lepas dari konteks motor stepper (unipolar/bipolar, microstepping) dan servo.</p>
-  <ul>
-    <li>Catat besaran yang diketahui dan yang ditanyakan pada motor stepper (unipolar/bipolar, microstepping) dan servo, lengkap dengan satuan dan tandanya.</li>
-    <li>Tentukan kaidah dari pakem di atas yang syaratnya cocok dengan data; bila syaratnya tidak terpenuhi, kembali ke definisi pada label sebelumnya.</li>
-    <li>Ganti nilai ke dalam rumus selangkah demi selangkah — satu baris untuk satu operasi — supaya titik kekeliruan mudah dilacak.</li>
-    <li>Periksa hasil dengan taksiran kasar dan dengan memasukkannya kembali ke hubungan awal; hasil baru diterima bila kedua pemeriksaan itu lolos.</li>
-  </ul>
+  <p>1. Identifikasi tegangan suplai AC saluran; 2. Hitung tegangan bus DC nominal tanpa beban ($\sqrt{2}\,V_{LL}$); 3. Pilih peringkat tegangan IGBT/MOSFET dengan margin aman minimal $1{,}5\times V_{dc}$.</p>
 
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh yang dikerjakan sampai tuntas memakai sebuah soal terstruktur tentang sejarah perkembangan pemahaman tentang motor stepper (unipolar/bipolar, microstepping) dan servo yang memuat motor stepper (unipolar/bipolar: diketahui dan ditanyakan ditulis lebih dulu, pakem sinyal standar 4-20 mA kebal gangguan dan putus terdeteksi diterapkan pada motor stepper (unipolar/bipolar, microstepping) dan servo baris demi baris disertai alasan tiap langkah, dan hasil akhirnya ditafsirkan kembali ke bunyi soal — tidak berhenti pada angka.</p>
-  <ul>
-    <li>Soal tiruan: kerjakan kembali contoh dengan data pada motor stepper (unipolar/bipolar diganti; selesaikan sebelum membuka pembahasan.</li>
-    <li>Soal ubahan: tukar besaran yang ditanyakan pada motor stepper (unipolar/bipolar, microstepping) dan servo, lalu tunjukkan langkah mana yang berubah karenanya.</li>
-    <li>Soal penalaran: periksa pengerjaan teman yang disediakan di subbab ini, temukan baris pertamanya yang keliru, dan perbaiki dengan alasan tertulis.</li>
-  </ul>
+  <p>Drive tiga fasa dicatu jala-jala $V_{LL}=400$ V RMS. Hitung tegangan puncak bus DC tanpa beban. <em>Kunci singkat:</em> $V_{dc,\text{peak}} = 400\sqrt{2} \approx 566$ V.</p>
 
   <h4>Batas Cakupan</h4>
-  <p>Ruang lingkup subbab ini ialah pokok judulnya di dalam sejarah perkembangan pemahaman tentang motor stepper (unipolar/bipolar, microstepping) dan servo. Ruang subbab berikutnya ("Bukti, data, dan contoh pendukung motor stepper (unipolar/bipolar, microstepping) dan servo") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
+  <p>Tidak mencakup perancangan topologi inverter multilevel NPC tegangan menengah.</p>
 
   <h4>Keterkaitan</h4>
-  <p>Sebagai subbab pembuka, motor stepper (unipolar/bipolar, microstepping) dan servo meletakkan bekal bagi seluruh rangkaian sejarah perkembangan pemahaman tentang motor stepper (unipolar/bipolar, microstepping) dan servo. Ke depan, hasilnya diteruskan ke "Bukti, data, dan contoh pendukung motor stepper (unipolar/bipolar, microstepping) dan servo", yang memakai pokok ini sebagai langkah awal pengerjaannya. Pada peta cabang Kontrol Mekatronika dan Robotika, pokok ini bertumpu pada pakem strain gauge: faktor gauge ±2 untuk foil logam dan menjadi prasyarat membaca pakem lain dalam bab yang sama.</p>
+  <p>Melanjutkan pembahasan <em>Beban radial, aksial, dan umur pakai bantalan gearbox</em>, subbab ini menjadi fondasi langsung untuk <em>Modulasi PWM, frekuensi pembawa, dan rugi switching</em>. <em>Sumber:</em> Hughes, A., &amp; Drury, B. (2019). <em>Electric Motors and Drives</em> (5th ed.). Newnes.</p>
 
   <h4>Kesalahan umum</h4>
-  <p>Kekeliruan yang paling sering muncul pada motor stepper (unipolar/bipolar, microstepping) dan servo ialah melompat ke hitungan sebelum memeriksa syarat kaidah yang dipakai (karakteristik statis: linearitas, histeresis, resolusi, sensitivitas); hasilnya tampak rapi padahal tidak berlaku. Subbab ini menandai titik periksa syarat itu secara eksplisit dan menampilkan satu pengerjaan keliru yang lalu diperbaiki baris demi baris.</p>
+  <p>Mengasumsikan tegangan bus DC hanya 400 V sehingga salah memilih kapasitor bus dan resistor rem.</p>
 
   </details>
 
   <details>
-  <summary><h3>B. Bukti, data, dan contoh pendukung motor stepper (unipolar/bipolar, microstepping) dan servo</h3></summary>
+  <summary><h3>B. Modulasi PWM, frekuensi pembawa, dan rugi switching</h3></summary>
 
+  <p><strong>Catatan:</strong> Lingkup subbab ini meninjau modulasi pwm, frekuensi pembawa, dan rugi switching dalam konteks penggerak daya (drive), pwm, dan emi.</p>
   <p><strong>Brief:</strong></p>
 
   <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan motor stepper (unipolar/bipolar, microstepping) dan servo secara tepat dalam rangkaian sejarah perkembangan pemahaman tentang motor stepper (unipolar/bipolar, microstepping) dan servo. Tujuan ini terukur dari langkah tertulis yang lengkap pada soal setara mengenai motor stepper (unipolar/bipolar — bukan dari jawaban akhir yang ditebak tanpa alasan.</p>
+  <p>Pembaca mampu menyeimbangkan kehalusan arus motor, kebisingan audio, dan panas switching pada drive.</p>
 
   <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok bukti dalam sejarah perkembangan pemahaman tentang motor stepper (unipolar/bipolar, microstepping) dan servo</li>
-    <li>Pokok data pada subbab ini</li>
-    <li>Pokok dan contoh pendukung motor stepper (unipolar/bipolar pada subbab ini</li>
-    <li>Kerangka: encoder inkremental menghitung pulsa; absolut membaca kode posisi; dimensi hitung terkait: karakteristik statis: linearitas, histeresis, resolusi, sensitivitas</li>
-    <li>Fokus bahasan: penerapannya pada contoh dalam bab yang sama</li>
-  </ul>
+  <ul><li>Pokok bahasan utama mengenai modulasi pwm, frekuensi pembawa, dan rugi switching.</li><li>Verifikasi teknis: tetapkan frekuensi switching di atas 12–16 kHz hanya bila bising audio kritis.</li><li>Pencegahan kekeliruan: menaikkan frekuensi PWM maksimum pada kabel motor panjang sehingga isolasi lilitan cepat rusak oleh lonjakan tegangan.</li></ul>
 
   <h4>Definisi &amp; notasi</h4>
-  <p>Subbab ini membuka dengan menegaskan arti motor stepper (unipolar/bipolar, microstepping) dan servo sebagaimana dirumuskan pakem kelompok Sensor dan Aktuator: servo berumpan-balik tertutup; stepper umumnya terbuka. Unsur istilah yang menyusunnya (motor stepper (unipolar/bipolar; microstepping); servo) diurai lebih dulu, sebab kekeliruan pada sejarah perkembangan pemahaman tentang motor stepper (unipolar/bipolar, microstepping) dan servo umumnya berawal dari istilah yang tertukar. Setiap lambang diperkenalkan bersama nama besaran dan satuannya, lalu dipertahankan maknanya sampai bab berakhir.</p>
+  <p>Rugi switching $P_{\text{sw}} \propto f_{\text{sw}} \cdot V_{dc} \cdot I$; frekuensi pembawa umum 4–16 kHz.</p>
 
   <h4>Rumus &amp; prosedur</h4>
-  <p>Kaidah hitung yang mengatur motor stepper (unipolar/bipolar, microstepping) dan servo diringkas oleh pakem kelompok berikut: LVDT mengukur 0,25 mm sampai 250 mm tanpa gesekan inti. Subbab ini menurunkan kaidah itu dari definisi, lalu memakainya dalam prosedur baku berikut.</p>
-  <ul>
-    <li>Berangkat dari definisi motor stepper (unipolar/bipolar, microstepping) dan servo pada label sebelumnya, tuliskan hubungan yang menghubungkan besaran diketahui dengan yang ditanyakan.</li>
-    <li>Susun data ke bentuk yang diminta kaidah (samakan satuan, rapikan tanda, kelompokkan suku sejenis bila ada).</li>
-    <li>Jalankan prosedur baris demi baris; di setiap pergantian baris, sebutkan kaidah yang dipakai agar pengerjaan dapat diaudit.</li>
-    <li>Nilai hasil dengan dua cara: taksiran kewajaran dan pengerjaan balik dari jawaban menuju data awal.</li>
-  </ul>
+  <p>1. Tetapkan frekuensi switching di atas 12–16 kHz hanya bila bising audio kritis; 2. Terapkan derating arus drive saat frekuensi PWM dinaikkan; 3. Evaluasi panjang kabel terhadap efek refleksi tegangan.</p>
 
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh terpandu pada subbab ini menuntaskan satu kasus motor stepper (unipolar/bipolar dari awal sampai akhir: rumusan soal, penerapan pakem aktuator mengubah sinyal kendali menjadi gerak mekanik pada motor stepper (unipolar/bipolar, microstepping) dan servo, sampai penafsiran hasil — setiap baris hitungan diberi keterangan kaidah yang sedang dipakai.</p>
-  <ul>
-    <li>Kerjakan soal dengan pola contoh tetapi data motor stepper (unipolar/bipolar yang baru; kunci hanya memuat hasil akhir, jadi langkah harus ditulis lengkap.</li>
-    <li>Buat satu soal setara tentang motor stepper (unipolar/bipolar, microstepping) dan servo dari konteks bab ini, tukarkan dengan pembaca lain, dan nilai pengerjaannya memakai daftar periksa subbab ini.</li>
-    <li>Tutup subbab dengan satu soal campuran yang memadukan subbab ini dengan subbab sebelumnya dalam bab yang sama.</li>
-  </ul>
+  <p>Sebuah drive memiliki rugi switching 45 W pada $f_{\text{sw}}=4$ kHz. Perkirakan rugi switching jika dinaikkan menjadi $12$ kHz pada arus dan tegangan sama. <em>Kunci singkat:</em> Sekitar $3 \times 45 = 135$ W.</p>
 
   <h4>Batas Cakupan</h4>
-  <p>Di sini sejarah perkembangan pemahaman tentang motor stepper (unipolar/bipolar, microstepping) dan servo dibatasi pada pokok judul subbab ini saja. Ruang subbab sebelumnya ("Mekanisme motor stepper (unipolar/bipolar, microstepping) dan servo langkah demi langkah") dan subbab berikutnya ("Batas keabsahan dan kegagalan model motor stepper (unipolar/bipolar, microstepping) dan servo") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
+  <p>Tidak mencakup algoritma Space Vector PWM tingkat register DSP.</p>
 
   <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Mekanisme motor stepper (unipolar/bipolar, microstepping) dan servo langkah demi langkah" sebagai bekal masuk; tanpa bekal itu, motor stepper (unipolar/bipolar, microstepping) dan servo kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Batas keabsahan dan kegagalan model motor stepper (unipolar/bipolar, microstepping) dan servo", yang memakai pokok ini sebagai langkah awal pengerjaannya. Kedudukan subbab ini pada cabang Kontrol Mekatronika dan Robotika ditopang oleh pakem strain gauge: faktor gauge ±2 untuk foil logam; dari simpul itulah jalur belajar diteruskan ke pokok lain yang memakai hasil motor stepper (unipolar/bipolar, microstepping) dan servo sebagai bahan mentahnya.</p>
+  <p>Melanjutkan pembahasan <em>Topologi penyearah, bus DC, dan inverter IGBT/MOSFET</em>, subbab ini menjadi fondasi langsung untuk <em>Pengelolaan energi regeneratif dan resistor pengereman</em>. <em>Sumber:</em> Hughes, A., &amp; Drury, B. (2019). <em>Electric Motors and Drives</em> (5th ed.). Newnes.</p>
+
+  <h4>Kesalahan umum</h4>
+  <p>Menaikkan frekuensi PWM maksimum pada kabel motor panjang sehingga isolasi lilitan cepat rusak oleh lonjakan tegangan.</p>
 
   </details>
 
   <details>
-  <summary><h3>C. Batas keabsahan dan kegagalan model motor stepper (unipolar/bipolar, microstepping) dan servo</h3></summary>
+  <summary><h3>C. Pengelolaan energi regeneratif dan resistor pengereman</h3></summary>
 
+  <p><strong>Catatan:</strong> Lingkup subbab ini meninjau pengelolaan energi regeneratif dan resistor pengereman dalam konteks penggerak daya (drive), pwm, dan emi.</p>
   <p><strong>Brief:</strong></p>
 
   <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan motor stepper (unipolar/bipolar, microstepping) dan servo secara tepat dalam rangkaian sejarah perkembangan pemahaman tentang motor stepper (unipolar/bipolar, microstepping) dan servo. Keberhasilan subbab ini tampak ketika pembaca mengerjakan ulang pokok motor stepper (unipolar/bipolar tanpa membuka contoh dan mampu menyebutkan syarat yang membuat pengerjaannya sah.</p>
+  <p>Pembaca mampu menghitung energi kinetik pengereman dan memilih ukuran resistor rem dinamis.</p>
 
   <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok batas keabsahan dalam sejarah perkembangan pemahaman tentang motor stepper (unipolar/bipolar, microstepping) dan servo</li>
-    <li>Pokok kegagalan model motor stepper (unipolar/bipolar pada subbab ini</li>
-    <li>Pokok microstepping) pada subbab ini</li>
-    <li>Kerangka: aktuator mengubah sinyal kendali menjadi gerak mekanik; kerangka kerja terkait: sinyal standar 4-20 mA kebal gangguan dan putus terdeteksi</li>
-    <li>Fokus bahasan: penerapannya pada contoh dalam bab yang sama</li>
-  </ul>
+  <ul><li>Pokok bahasan utama mengenai pengelolaan energi regeneratif dan resistor pengereman.</li><li>Verifikasi teknis: hitung $E_k$ saat deselerasi dari $\omega_{\text{max}}$ ke nol.</li><li>Pencegahan kekeliruan: memasang resistor rem berhambatan lebih kecil dari nilai minimum katalog sehingga transistor chopper langsung rusak.</li></ul>
 
   <h4>Definisi &amp; notasi</h4>
-  <p>Subbab ini membuka dengan menegaskan arti motor stepper (unipolar/bipolar, microstepping) dan servo sebagaimana dirumuskan pakem kelompok Sensor dan Aktuator: servo berumpan-balik tertutup; stepper umumnya terbuka. Pembaca dikenalkan pada kosakata pokoknya — motor stepper (unipolar/bipolar; microstepping); servo — beserta notasi penulisannya sebelum masuk ke pengerjaan. Bila satu lambang muncul dalam dua konteks di sejarah perkembangan pemahaman tentang motor stepper (unipolar/bipolar, microstepping) dan servo, perbedaannya ditandai secara eksplisit agar tidak terbawa keliru ke subbab berikutnya.</p>
+  <p>Energi kinetik rotor+beban $E_k = \frac{1}{2} J_{\text{tot}} \omega^2$; daya rata-rata rem $P_{\text{avg}} = E_k / t_{\text{siklus}}$.</p>
 
   <h4>Rumus &amp; prosedur</h4>
-  <p>Kaidah hitung yang mengatur motor stepper (unipolar/bipolar, microstepping) dan servo diringkas oleh pakem kelompok berikut: RTD Pt100 linear; termokopel berjangkauan suhu lebih lebar. Subbab ini menurunkan kaidah itu dari definisi, lalu memakainya dalam prosedur baku berikut.</p>
-  <ul>
-    <li>Berangkat dari definisi motor stepper (unipolar/bipolar, microstepping) dan servo pada label sebelumnya, tuliskan hubungan yang menghubungkan besaran diketahui dengan yang ditanyakan.</li>
-    <li>Susun data ke bentuk yang diminta kaidah (samakan satuan, rapikan tanda, kelompokkan suku sejenis bila ada).</li>
-    <li>Jalankan prosedur baris demi baris; di setiap pergantian baris, sebutkan kaidah yang dipakai agar pengerjaan dapat diaudit.</li>
-    <li>Nilai hasil dengan dua cara: taksiran kewajaran dan pengerjaan balik dari jawaban menuju data awal.</li>
-  </ul>
+  <p>1. Hitung $E_k$ saat deselerasi dari $\omega_{\text{max}}$ ke nol; 2. Kurangi rugi mekanik yang membantu pengereman; 3. Pilih nilai resistansi dalam rentang minimum-maksimum katalog drive dan rating watt sesuai daya rata-rata siklus.</p>
 
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh terpandu pada subbab ini menuntaskan satu kasus motor stepper (unipolar/bipolar dari awal sampai akhir: rumusan soal, penerapan pakem LVDT mengukur 0,25 mm sampai 250 mm tanpa gesekan inti pada motor stepper (unipolar/bipolar, microstepping) dan servo, sampai penafsiran hasil — setiap baris hitungan diberi keterangan kaidah yang sedang dipakai.</p>
-  <ul>
-    <li>Kerjakan soal dengan pola contoh tetapi data motor stepper (unipolar/bipolar yang baru; kunci hanya memuat hasil akhir, jadi langkah harus ditulis lengkap.</li>
-    <li>Buat satu soal setara tentang motor stepper (unipolar/bipolar, microstepping) dan servo dari konteks bab ini, tukarkan dengan pembaca lain, dan nilai pengerjaannya memakai daftar periksa subbab ini.</li>
-    <li>Tutup subbab dengan satu soal campuran yang memadukan subbab ini dengan subbab sebelumnya dalam bab yang sama.</li>
-  </ul>
+  <p>Inersia total $J=0{,}05$ kg·m² diperlambat dari $\omega=200$ rad/s ke diam setiap 10 detik. Hitung energi kinetik dan daya rata-rata pengereman ideal. <em>Kunci singkat:</em> $E_k=1.000$ J; $P_{\text{avg}}=100$ W.</p>
 
   <h4>Batas Cakupan</h4>
-  <p>Di sini sejarah perkembangan pemahaman tentang motor stepper (unipolar/bipolar, microstepping) dan servo dibatasi pada pokok judul subbab ini saja. Ruang subbab sebelumnya ("Bukti, data, dan contoh pendukung motor stepper (unipolar/bipolar, microstepping) dan servo") dan subbab berikutnya ("Sejarah singkat pemahaman tentang motor stepper (unipolar/bipolar, microstepping) dan servo") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
+  <p>Tidak mencakup desain konverter regeneratif aktif ke jala-jala (AFE).</p>
 
   <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Bukti, data, dan contoh pendukung motor stepper (unipolar/bipolar, microstepping) dan servo" sebagai bekal masuk; tanpa bekal itu, motor stepper (unipolar/bipolar, microstepping) dan servo kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Sejarah singkat pemahaman tentang motor stepper (unipolar/bipolar, microstepping) dan servo", yang memakai pokok ini sebagai langkah awal pengerjaannya. Kedudukan subbab ini pada cabang Kontrol Mekatronika dan Robotika ditopang oleh pakem aktuator mengubah sinyal kendali menjadi gerak mekanik; dari simpul itulah jalur belajar diteruskan ke pokok lain yang memakai hasil motor stepper (unipolar/bipolar, microstepping) dan servo sebagai bahan mentahnya.</p>
+  <p>Melanjutkan pembahasan <em>Modulasi PWM, frekuensi pembawa, dan rugi switching</em>, subbab ini menjadi fondasi langsung untuk <em>Arus bocor kapasitif, refleksi tegangan, dan reaktor keluaran</em>. <em>Sumber:</em> Hughes, A., &amp; Drury, B. (2019). <em>Electric Motors and Drives</em> (5th ed.). Newnes.</p>
+
+  <h4>Kesalahan umum</h4>
+  <p>Memasang resistor rem berhambatan lebih kecil dari nilai minimum katalog sehingga transistor chopper langsung rusak.</p>
 
   </details>
 
   <details>
-  <summary><h3>D. Sejarah singkat pemahaman tentang motor stepper (unipolar/bipolar, microstepping) dan servo</h3></summary>
+  <summary><h3>D. Arus bocor kapasitif, refleksi tegangan, dan reaktor keluaran</h3></summary>
 
+  <p><strong>Catatan:</strong> Lingkup subbab ini meninjau arus bocor kapasitif, refleksi tegangan, dan reaktor keluaran dalam konteks penggerak daya (drive), pwm, dan emi.</p>
   <p><strong>Brief:</strong></p>
 
   <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan motor stepper (unipolar/bipolar, microstepping) dan servo secara tepat dalam rangkaian sejarah perkembangan pemahaman tentang motor stepper (unipolar/bipolar, microstepping) dan servo. Pembaca dinyatakan tuntas bila sanggup memeriksa kewajaran hasil motor stepper (unipolar/bipolar dan menunjukkan letak kekeliruan pada pengerjaan yang sengaja dibuat menyimpang.</p>
+  <p>Pembaca mampu memitigasi lonjakan tegangan $dv/dt$ pada motor yang terhubung dengan kabel panjang.</p>
 
   <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok sejarah singkat pemahaman tentang motor stepper (unipolar/bipolar dalam sejarah perkembangan pemahaman tentang motor stepper (unipolar/bipolar, microstepping) dan servo</li>
-    <li>Pokok microstepping) pada subbab ini</li>
-    <li>Pokok servo pada subbab ini</li>
-    <li>Kerangka: LVDT mengukur 0,25 mm sampai 250 mm tanpa gesekan inti; kerangka kerja terkait: karakteristik statis: linearitas, histeresis, resolusi, sensitivitas</li>
-    <li>Fokus bahasan: besaran penentu hasil pada pokok ini</li>
-  </ul>
+  <ul><li>Pokok bahasan utama mengenai arus bocor kapasitif, refleksi tegangan, dan reaktor keluaran.</li><li>Verifikasi teknis: jaga kabel motor sependek mungkin.</li><li>Pencegahan kekeliruan: mengabaikan panjang kabel motor saat memasang beberapa mesin besar dari satu ruang panel jauh.</li></ul>
 
   <h4>Definisi &amp; notasi</h4>
-  <p>Pengertian pokok yang dikunci di subbab ini ialah motor stepper (unipolar/bipolar, microstepping) dan servo, dibaca persis dalam pakem kelompok Sensor dan Aktuator: servo berumpan-balik tertutup; stepper umumnya terbuka. Istilah penyusunnya — motor stepper (unipolar/bipolar; microstepping); servo — didefinisikan satu per satu sebelum dipakai, dan istilah yang mirip tetapi berlainan makna ditegaskan batasnya terhadap pokok tetangga di dalam sejarah perkembangan pemahaman tentang motor stepper (unipolar/bipolar, microstepping) dan servo. Notasi serta singkatan ditulis lengkap saat pertama kali muncul (nama besaran, simbol, dan satuannya bila ada), kemudian dipakai secara konsisten sampai akhir bab; lambang yang sama tidak dibiarkan bergeser arti antar subbab.</p>
+  <p>Panjang kabel kritis bergantung pada waktu naik pulsa $t_r$ drive modern; refleksi dapat mendekati $2 V_{dc}$ di terminal motor.</p>
 
   <h4>Rumus &amp; prosedur</h4>
-  <p>Rumus tumpuan subbab ini adalah pakem kelompok berikut: sinyal standar 4-20 mA kebal gangguan dan putus terdeteksi. Hubungan itu dipakai hanya setelah syarat pada data terpenuhi, bukan dihafal lepas dari konteks motor stepper (unipolar/bipolar, microstepping) dan servo.</p>
-  <ul>
-    <li>Catat besaran yang diketahui dan yang ditanyakan pada motor stepper (unipolar/bipolar, microstepping) dan servo, lengkap dengan satuan dan tandanya.</li>
-    <li>Tentukan kaidah dari pakem di atas yang syaratnya cocok dengan data; bila syaratnya tidak terpenuhi, kembali ke definisi pada label sebelumnya.</li>
-    <li>Ganti nilai ke dalam rumus selangkah demi selangkah — satu baris untuk satu operasi — supaya titik kekeliruan mudah dilacak.</li>
-    <li>Periksa hasil dengan taksiran kasar dan dengan memasukkannya kembali ke hubungan awal; hasil baru diterima bila kedua pemeriksaan itu lolos.</li>
-  </ul>
+  <p>1. Jaga kabel motor sependek mungkin; 2. Gunakan kabel VFD berpelindung dan motor berisolasi inverter-duty; 3. Tambahkan reaktor keluaran AC atau filter $dv/dt$ bila panjang kabel melebihi batas katalog (umumnya 15–30 m).</p>
 
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh yang dikerjakan sampai tuntas memakai sebuah soal terstruktur tentang sejarah perkembangan pemahaman tentang motor stepper (unipolar/bipolar, microstepping) dan servo yang memuat motor stepper (unipolar/bipolar: diketahui dan ditanyakan ditulis lebih dulu, pakem LVDT mengukur 0,25 mm sampai 250 mm tanpa gesekan inti diterapkan pada motor stepper (unipolar/bipolar, microstepping) dan servo baris demi baris disertai alasan tiap langkah, dan hasil akhirnya ditafsirkan kembali ke bunyi soal — tidak berhenti pada angka.</p>
-  <ul>
-    <li>Soal tiruan: kerjakan kembali contoh dengan data pada motor stepper (unipolar/bipolar diganti; selesaikan sebelum membuka pembahasan.</li>
-    <li>Soal ubahan: tukar besaran yang ditanyakan pada motor stepper (unipolar/bipolar, microstepping) dan servo, lalu tunjukkan langkah mana yang berubah karenanya.</li>
-    <li>Soal penalaran: periksa pengerjaan teman yang disediakan di subbab ini, temukan baris pertamanya yang keliru, dan perbaiki dengan alasan tertulis.</li>
-  </ul>
+  <p>Drive dengan $V_{dc}=566$ V mengirim pulsa tajam ke kabel 40 m tanpa filter. Hitung batas tegangan puncak akibat refleksi gelombang penuh ideal. <em>Kunci singkat:</em> Mendekati $2 \times 566 = 1.132$ V di terminal motor.</p>
 
   <h4>Batas Cakupan</h4>
-  <p>Subbab ini hanya membahas pokok pada judulnya dalam sejarah perkembangan pemahaman tentang motor stepper (unipolar/bipolar, microstepping) dan servo. Ruang subbab sebelumnya ("Batas keabsahan dan kegagalan model motor stepper (unipolar/bipolar, microstepping) dan servo") dan subbab berikutnya ("Sintesis sementara mengenai motor stepper (unipolar/bipolar, microstepping) dan servo") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
+  <p>Tidak membahas perhitungan impedansi karakteristik saluran transmisi frekuensi tinggi.</p>
 
   <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Batas keabsahan dan kegagalan model motor stepper (unipolar/bipolar, microstepping) dan servo" sebagai bekal masuk; tanpa bekal itu, motor stepper (unipolar/bipolar, microstepping) dan servo kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Sintesis sementara mengenai motor stepper (unipolar/bipolar, microstepping) dan servo", yang memakai pokok ini sebagai langkah awal pengerjaannya. Pada peta cabang Kontrol Mekatronika dan Robotika, pokok ini bertumpu pada pakem aktuator mengubah sinyal kendali menjadi gerak mekanik dan menjadi prasyarat membaca pakem lain dalam bab yang sama.</p>
+  <p>Melanjutkan pembahasan <em>Pengelolaan energi regeneratif dan resistor pengereman</em>, subbab ini menjadi fondasi langsung untuk <em>Filter EMI, pentanahan panel, dan pemisahan jalur kabel</em>. <em>Sumber:</em> IEC 60034-1:2022 (Ed. 14.0, <em>Rotating electrical machines — Part 1: Rating and performance</em>).</p>
+
+  <h4>Kesalahan umum</h4>
+  <p>Mengabaikan panjang kabel motor saat memasang beberapa mesin besar dari satu ruang panel jauh.</p>
 
   </details>
 
   <details>
-  <summary><h3>E. Sintesis sementara mengenai motor stepper (unipolar/bipolar, microstepping) dan servo</h3></summary>
+  <summary><h3>E. Filter EMI, pentanahan panel, dan pemisahan jalur kabel</h3></summary>
 
+  <p><strong>Catatan:</strong> Lingkup subbab ini meninjau filter emi, pentanahan panel, dan pemisahan jalur kabel dalam konteks penggerak daya (drive), pwm, dan emi.</p>
   <p><strong>Brief:</strong></p>
 
   <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan motor stepper (unipolar/bipolar, microstepping) dan servo secara tepat dalam rangkaian sejarah perkembangan pemahaman tentang motor stepper (unipolar/bipolar, microstepping) dan servo. Pembaca dinyatakan tuntas bila sanggup memeriksa kewajaran hasil motor stepper (unipolar/bipolar dan menunjukkan letak kekeliruan pada pengerjaan yang sengaja dibuat menyimpang.</p>
+  <p>Pembaca mampu mencegah gangguan elektromagnetik dari drive merusak pembacaan sensor atau komunikasi PLC.</p>
 
   <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok sintesis sementara mengenai motor stepper (unipolar/bipolar dalam sejarah perkembangan pemahaman tentang motor stepper (unipolar/bipolar, microstepping) dan servo</li>
-    <li>Pokok microstepping) pada subbab ini</li>
-    <li>Pokok servo pada subbab ini</li>
-    <li>Kerangka: aktuator mengubah sinyal kendali menjadi gerak mekanik; kerangka kerja terkait: LVDT mengukur 0,25 mm sampai 250 mm tanpa gesekan inti</li>
-    <li>Fokus bahasan: kesalahan tafsir yang paling sering muncul pada pokok ini</li>
-  </ul>
+  <ul><li>Pokok bahasan utama mengenai filter emi, pentanahan panel, dan pemisahan jalur kabel.</li><li>Verifikasi teknis: pasang filter EMI di sisi masukan drive sedekat mungkin dengan titik masuk daya.</li><li>Pencegahan kekeliruan: mengikat kabel motor PWM dan kabel sensor analog bersamaan di dalam satu ducting panjang.</li></ul>
 
   <h4>Definisi &amp; notasi</h4>
-  <p>Definisi kerja yang dipakai sejak subbab ini: motor stepper (unipolar/bipolar, microstepping) dan servo dipahami mengikuti pakem kelompok Sensor dan Aktuator — servo berumpan-balik tertutup; stepper umumnya terbuka. Pembaca dikenalkan pada kosakata pokoknya — motor stepper (unipolar/bipolar; microstepping); servo — beserta notasi penulisannya sebelum masuk ke pengerjaan. Bila satu lambang muncul dalam dua konteks di sejarah perkembangan pemahaman tentang motor stepper (unipolar/bipolar, microstepping) dan servo, perbedaannya ditandai secara eksplisit agar tidak terbawa keliru ke subbab berikutnya.</p>
+  <p>Klasifikasi jalur: daya tinggi (AC/motor), sinyal kontrol 24 V, dan sinyal analog/encoder tegangan rendah.</p>
 
   <h4>Rumus &amp; prosedur</h4>
-  <p>Prosedur pada motor stepper (unipolar/bipolar, microstepping) dan servo bertumpu pada pakem kelompok ini: RTD Pt100 linear; termokopel berjangkauan suhu lebih lebar. Setiap pemakaiannya ditulis sebagai urutan langkah yang dapat diperiksa ulang oleh pembaca lain.</p>
-  <ul>
-    <li>Tulis ulang soal motor stepper (unipolar/bipolar, microstepping) dan servo dengan kalimat sendiri: apa datanya, apa yang dicari.</li>
-    <li>Periksa syarat berlakunya pakem pada data tersebut dan tuliskan alasan pemilihan kaidahnya di tepi pengerjaan.</li>
-    <li>Kerjakan substitusi tahap demi tahap tanpa melompat baris, jaga konsistensi satuan dan tanda pada setiap baris.</li>
-    <li>Tutup dengan uji balik: cocokkan hasil terhadap taksiran awal dan terhadap bunyi pertanyaan semula.</li>
-  </ul>
+  <p>1. Pasang filter EMI di sisi masukan drive sedekat mungkin dengan titik masuk daya; 2. Gunakan pelat belakang (backplate) logam konduktif yang terikat baik ke PE; 3. Pisahkan kabel daya dan kabel sinyal sejajar dengan jarak minimal 20 cm.</p>
 
   <h4>Contoh &amp; latihan</h4>
-  <p>Satu contoh penuh membuka subbab ini: dari situasi sejarah perkembangan pemahaman tentang motor stepper (unipolar/bipolar, microstepping) dan servo diambil kasus yang memuat motor stepper (unipolar/bipolar, lalu motor stepper (unipolar/bipolar, microstepping) dan servo dikerjakan mengikuti pakem aktuator mengubah sinyal kendali menjadi gerak mekanik sampai diperoleh hasil yang ditafsirkan maknanya dalam situasi tersebut.</p>
-  <ul>
-    <li>Latihan meniru: selesaikan kasus sejajar dengan mengganti data motor stepper (unipolar/bipolar dari contoh, tanpa mengubah urutan langkahnya.</li>
-    <li>Latihan mengubah: susun ulang kasusnya sehingga motor stepper (unipolar/bipolar, microstepping) dan servo harus dimulai dari besaran yang berbeda, dan jelaskan penyesuaian langkahnya.</li>
-    <li>Latihan menilai: bandingkan dua pengerjaan yang sama-sama sampai ke jawaban; tentukan mana yang alasannya sah dan tulis dasar penilaiannya.</li>
-  </ul>
+  <p>Jalur kabel encoder terpaksa melintasi jalur kabel motor VFD berdaya tinggi. Tentukan sudut persilangan terbaik dan alasan fisikanya. <em>Kunci singkat:</em> Persilangan tegak lurus $90^\circ$ untuk meminimalkan kopling induktif timbal balik.</p>
 
   <h4>Batas Cakupan</h4>
-  <p>Di sini sejarah perkembangan pemahaman tentang motor stepper (unipolar/bipolar, microstepping) dan servo dibatasi pada pokok judul subbab ini saja. Ruang subbab sebelumnya ("Sejarah singkat pemahaman tentang motor stepper (unipolar/bipolar, microstepping) dan servo") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
+  <p>Tidak membahas uji kepatuhan ruang anechoic CISPR 11 lengkap.</p>
 
   <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Sejarah singkat pemahaman tentang motor stepper (unipolar/bipolar, microstepping) dan servo" sebagai bekal masuk; tanpa bekal itu, motor stepper (unipolar/bipolar, microstepping) dan servo kehilangan titik berangkatnya. Sebagai subbab penutup bab, pokok ini merangkum bekal sejarah perkembangan pemahaman tentang motor stepper (unipolar/bipolar, microstepping) dan servo untuk dipakai pada bab berikutnya, "Batas keabsahan uraian tentang pemilihan dalam keluarga motor listrik (stepper versus servo". Dalam susunan cabang Kontrol Mekatronika dan Robotika, subbab ini menempati simpul yang menghubungkan sejarah perkembangan pemahaman tentang motor stepper (unipolar/bipolar, microstepping) dan servo dengan pakem strain gauge: faktor gauge ±2 untuk foil logam; menguasainya membuat pakem-pakem tetangga dalam bab ini terbaca sebagai satu kesatuan.</p>
+  <p>Melanjutkan pembahasan <em>Arus bocor kapasitif, refleksi tegangan, dan reaktor keluaran</em>, subbab ini menjadi fondasi langsung untuk <em>Pensinyalan diferensial RS-422 vs single-ended HTL</em>. <em>Sumber:</em> Hughes, A., &amp; Drury, B. (2019). <em>Electric Motors and Drives</em> (5th ed.). Newnes.</p>
+
+  <h4>Kesalahan umum</h4>
+  <p>Mengikat kabel motor PWM dan kabel sensor analog bersamaan di dalam satu ducting panjang.</p>
 
   </details>
 
 </details>
 
 <details>
-<summary><h2>Bab 10: Batas keabsahan uraian tentang pemilihan dalam keluarga motor listrik (stepper versus servo</h2></summary>
+<summary><h2>Bab 10: Pengkabelan umpan balik kebal derau</h2></summary>
 
-<p><em>Konteks bab:</em> Ruang lingkup bab ini adalah bagian dari buku "Motor Listrik untuk Mesin: AC, BLDC, Servo, dan Stepper" (Bidang Teknik Mesin, cabang Kontrol Mekatronika dan Robotika, kelompok Sensor dan Aktuator). Isi bab bergerak melalui penerapan pemilihan dalam keluarga motor listrik (stepper versus servo pada kasus nyata; Batas keabsahan dan kegagalan model pemilihan dalam keluarga motor listrik (stepper versus servo; Salah tafsir yang lazim mengenai pemilihan dalam keluarga motor listrik (stepper versus servo; Teknik pengukuran yang terkait dengan pemilihan dalam keluarga motor listrik (stepper versus servo. Uraian lengkapnya mengikuti Batas Cakupan buku yang tertulis pada awal berkas, dengan batas keabsahan uraian tentang pemilihan dalam keluarga motor listrik (stepper versus servo sebagai benang merah bahasannya.</p>
+<p><strong>Catatan:</strong> Bab ini membahas Pengkabelan umpan balik kebal derau secara runtut melalui: Pensinyalan diferensial RS-422 vs single-ended HTL, Terminasi perisai 360 derajat dan pencegahan ground loop, Jatuh tegangan kabel daya motor dan sensor Hall, Manajemen konektor, strain relief, dan kabel drag-chain, Verifikasi sinyal umpan balik dengan osiloskop. Seluruh rumus dan contoh mengacu pada standar IEC/ISO dan literatur penggerak mesin baku.</p>
 
   <details>
-  <summary><h3>A. Penerapan pemilihan dalam keluarga motor listrik (stepper versus servo pada kasus nyata</h3></summary>
+  <summary><h3>A. Pensinyalan diferensial RS-422 vs single-ended HTL</h3></summary>
 
+  <p><strong>Catatan:</strong> Lingkup subbab ini meninjau pensinyalan diferensial rs-422 vs single-ended htl dalam konteks pengkabelan umpan balik kebal derau.</p>
   <p><strong>Brief:</strong></p>
 
   <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan pemilihan dalam keluarga motor listrik (stepper versus servo secara tepat dalam rangkaian batas keabsahan uraian tentang pemilihan dalam keluarga motor listrik (stepper versus servo. Pembaca dinyatakan tuntas bila sanggup memeriksa kewajaran hasil pemilihan dalam keluarga motor listrik (stepper versus servo dan menunjukkan letak kekeliruan pada pengerjaan yang sengaja dibuat menyimpang.</p>
+  <p>Pembaca mampu memilih antarmuka elektrik encoder yang tahan terhadap gangguan tegangan mode bersama.</p>
 
   <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok penerapan pemilihan dalam keluarga motor listrik (stepper versus servo pada kasus nyata dalam batas keabsahan uraian tentang pemilihan dalam keluarga motor listrik (stepper versus servo</li>
-    <li>Kerangka: sinyal standar 4-20 mA kebal gangguan dan putus terdeteksi; dimensi hitung terkait: aktuator mengubah sinyal kendali menjadi gerak mekanik</li>
-    <li>Fokus bahasan: cara memeriksa kebenaran hasil pada pokok ini</li>
-  </ul>
+  <ul><li>Pokok bahasan utama mengenai pensinyalan diferensial rs-422 vs single-ended htl.</li><li>Verifikasi teknis: pilih RS-422 untuk kabel di atas 2 m atau lingkungan VFD.</li><li>Pencegahan kekeliruan: memasang kabel single-ended panjang pada frekuensi pulsa tinggi sehingga hitungan posisi melenceng diam-diam.</li></ul>
 
   <h4>Definisi &amp; notasi</h4>
-  <p>Definisi kerja yang dipakai sejak subbab ini: pemilihan dalam keluarga motor listrik (stepper versus servo dipahami mengikuti pakem kelompok Sensor dan Aktuator — servo berumpan-balik tertutup; stepper umumnya terbuka. Pembaca dikenalkan pada kosakata pokoknya — pemilihan dalam keluarga motor listrik (stepper versus servo — beserta notasi penulisannya sebelum masuk ke pengerjaan. Bila satu lambang muncul dalam dua konteks di batas keabsahan uraian tentang pemilihan dalam keluarga motor listrik (stepper versus servo, perbedaannya ditandai secara eksplisit agar tidak terbawa keliru ke subbab berikutnya.</p>
+  <p>Diferensial RS-422 ($A/\bar{A}, B/\bar{B}, Z/\bar{Z}$) menolak derau mode bersama melalui pengurangan tegangan pasangan terpilin.</p>
 
   <h4>Rumus &amp; prosedur</h4>
-  <p>Prosedur pada pemilihan dalam keluarga motor listrik (stepper versus servo bertumpu pada pakem kelompok ini: LVDT mengukur 0,25 mm sampai 250 mm tanpa gesekan inti. Setiap pemakaiannya ditulis sebagai urutan langkah yang dapat diperiksa ulang oleh pembaca lain.</p>
-  <ul>
-    <li>Tulis ulang soal pemilihan dalam keluarga motor listrik (stepper versus servo dengan kalimat sendiri: apa datanya, apa yang dicari.</li>
-    <li>Periksa syarat berlakunya pakem pada data tersebut dan tuliskan alasan pemilihan kaidahnya di tepi pengerjaan.</li>
-    <li>Kerjakan substitusi tahap demi tahap tanpa melompat baris, jaga konsistensi satuan dan tanda pada setiap baris.</li>
-    <li>Tutup dengan uji balik: cocokkan hasil terhadap taksiran awal dan terhadap bunyi pertanyaan semula.</li>
-  </ul>
+  <p>1. Pilih RS-422 untuk kabel di atas 2 m atau lingkungan VFD; 2. Gunakan pasangan terpilin (twisted pair) untuk tiap pasang sinyal; 3. Pasang resistor terminasi $120\ \Omega$ di ujung penerima drive.</p>
 
   <h4>Contoh &amp; latihan</h4>
-  <p>Satu contoh penuh membuka subbab ini: dari situasi batas keabsahan uraian tentang pemilihan dalam keluarga motor listrik (stepper versus servo diambil kasus yang memuat pemilihan dalam keluarga motor listrik (stepper versus servo, lalu pemilihan dalam keluarga motor listrik (stepper versus servo dikerjakan mengikuti pakem RTD Pt100 linear; termokopel berjangkauan suhu lebih lebar sampai diperoleh hasil yang ditafsirkan maknanya dalam situasi tersebut.</p>
-  <ul>
-    <li>Latihan meniru: selesaikan kasus sejajar dengan mengganti data pemilihan dalam keluarga motor listrik (stepper versus servo dari contoh, tanpa mengubah urutan langkahnya.</li>
-    <li>Latihan mengubah: susun ulang kasusnya sehingga pemilihan dalam keluarga motor listrik (stepper versus servo harus dimulai dari besaran yang berbeda, dan jelaskan penyesuaian langkahnya.</li>
-    <li>Latihan menilai: bandingkan dua pengerjaan yang sama-sama sampai ke jawaban; tentukan mana yang alasannya sah dan tulis dasar penilaiannya.</li>
-  </ul>
+  <p>Kabel encoder 15 m membentang di dekat panel servo 5 kW. Antarmuka mana yang lebih aman dibanding open-collector 24 V? <em>Kunci singkat:</em> RS-422 diferensial dengan pasangan terpilin berpelindung.</p>
 
   <h4>Batas Cakupan</h4>
-  <p>Ruang lingkup subbab ini ialah pokok judulnya di dalam batas keabsahan uraian tentang pemilihan dalam keluarga motor listrik (stepper versus servo. Ruang subbab berikutnya ("Batas keabsahan dan kegagalan model pemilihan dalam keluarga motor listrik (stepper versus servo") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
+  <p>Tidak mencakup desain sirkuit penerima diferensial diskrit pada PCB.</p>
 
   <h4>Keterkaitan</h4>
-  <p>Sebagai subbab pembuka, pemilihan dalam keluarga motor listrik (stepper versus servo meletakkan bekal bagi seluruh rangkaian batas keabsahan uraian tentang pemilihan dalam keluarga motor listrik (stepper versus servo. Ke depan, hasilnya diteruskan ke "Batas keabsahan dan kegagalan model pemilihan dalam keluarga motor listrik (stepper versus servo", yang memakai pokok ini sebagai langkah awal pengerjaannya. Dalam susunan cabang Kontrol Mekatronika dan Robotika, subbab ini menempati simpul yang menghubungkan batas keabsahan uraian tentang pemilihan dalam keluarga motor listrik (stepper versus servo dengan pakem encoder inkremental menghitung pulsa; absolut membaca kode posisi; menguasainya membuat pakem-pakem tetangga dalam bab ini terbaca sebagai satu kesatuan.</p>
+  <p>Melanjutkan pembahasan <em>Filter EMI, pentanahan panel, dan pemisahan jalur kabel</em>, subbab ini menjadi fondasi langsung untuk <em>Terminasi perisai 360 derajat dan pencegahan ground loop</em>. <em>Sumber:</em> Bolton, W. (2019). <em>Mechatronics</em> (7th ed.). Pearson.</p>
 
   <h4>Kesalahan umum</h4>
-  <p>Pada pemilihan dalam keluarga motor listrik (stepper versus servo, kekeliruan khas pembaca adalah tertukar antara pemilihan dalam keluarga motor listrik (stepper versus servo dan pokok tetangga dalam bab yang sama, serta lalai menuliskan satuan atau tanda pada hasil antara. Karena itu subbab ini meletakkan dua pengerjaan berdampingan — yang keliru dan yang benar — dan meminta pembaca menemukan baris pertama yang menyimpang sebelum membaca perbaikannya.</p>
+  <p>Memasang kabel single-ended panjang pada frekuensi pulsa tinggi sehingga hitungan posisi melenceng diam-diam.</p>
 
   </details>
 
   <details>
-  <summary><h3>B. Batas keabsahan dan kegagalan model pemilihan dalam keluarga motor listrik (stepper versus servo</h3></summary>
+  <summary><h3>B. Terminasi perisai 360 derajat dan pencegahan ground loop</h3></summary>
 
+  <p><strong>Catatan:</strong> Lingkup subbab ini meninjau terminasi perisai 360 derajat dan pencegahan ground loop dalam konteks pengkabelan umpan balik kebal derau.</p>
   <p><strong>Brief:</strong></p>
 
   <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan pemilihan dalam keluarga motor listrik (stepper versus servo secara tepat dalam rangkaian batas keabsahan uraian tentang pemilihan dalam keluarga motor listrik (stepper versus servo. Tujuan ini terukur dari langkah tertulis yang lengkap pada soal setara mengenai pemilihan dalam keluarga motor listrik (stepper versus servo — bukan dari jawaban akhir yang ditebak tanpa alasan.</p>
+  <p>Pembaca mampu menerapkan pengikatan perisai (shield) yang benar agar tidak menciptakan arus sirkulasi tanah.</p>
 
   <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok batas keabsahan dalam batas keabsahan uraian tentang pemilihan dalam keluarga motor listrik (stepper versus servo</li>
-    <li>Pokok kegagalan model pemilihan dalam keluarga motor listrik (stepper versus servo pada subbab ini</li>
-    <li>Kerangka: strain gauge: faktor gauge ±2 untuk foil logam; kerangka kerja terkait: servo berumpan-balik tertutup; stepper umumnya terbuka</li>
-    <li>Fokus bahasan: pengertian dan kedudukan pokok ini dalam babnya</li>
-  </ul>
+  <ul><li>Pokok bahasan utama mengenai terminasi perisai 360 derajat dan pencegahan ground loop.</li><li>Verifikasi teknis: gunakan klem perisai 360° (bukan pigtail panjang) pada sisi drive.</li><li>Pencegahan kekeliruan: menghubungkan kedua ujung perisai kabel encoder analog tanpa menyamakan potensial ground panel dan rangka mesin.</li></ul>
 
   <h4>Definisi &amp; notasi</h4>
-  <p>Subbab ini membuka dengan menegaskan arti pemilihan dalam keluarga motor listrik (stepper versus servo sebagaimana dirumuskan pakem kelompok Sensor dan Aktuator: servo berumpan-balik tertutup; stepper umumnya terbuka. Pembaca dikenalkan pada kosakata pokoknya — pemilihan dalam keluarga motor listrik (stepper versus servo — beserta notasi penulisannya sebelum masuk ke pengerjaan. Bila satu lambang muncul dalam dua konteks di batas keabsahan uraian tentang pemilihan dalam keluarga motor listrik (stepper versus servo, perbedaannya ditandai secara eksplisit agar tidak terbawa keliru ke subbab berikutnya.</p>
+  <p>Ground loop terjadi saat kedua ujung perisai terhubung ke potensi tanah berbeda sehingga mengalirkan arus pengganggu.</p>
 
   <h4>Rumus &amp; prosedur</h4>
-  <p>Kaidah hitung yang mengatur pemilihan dalam keluarga motor listrik (stepper versus servo diringkas oleh pakem kelompok berikut: LVDT mengukur 0,25 mm sampai 250 mm tanpa gesekan inti. Subbab ini menurunkan kaidah itu dari definisi, lalu memakainya dalam prosedur baku berikut.</p>
-  <ul>
-    <li>Berangkat dari definisi pemilihan dalam keluarga motor listrik (stepper versus servo pada label sebelumnya, tuliskan hubungan yang menghubungkan besaran diketahui dengan yang ditanyakan.</li>
-    <li>Susun data ke bentuk yang diminta kaidah (samakan satuan, rapikan tanda, kelompokkan suku sejenis bila ada).</li>
-    <li>Jalankan prosedur baris demi baris; di setiap pergantian baris, sebutkan kaidah yang dipakai agar pengerjaan dapat diaudit.</li>
-    <li>Nilai hasil dengan dua cara: taksiran kewajaran dan pengerjaan balik dari jawaban menuju data awal.</li>
-  </ul>
+  <p>1. Gunakan klem perisai 360° (bukan pigtail panjang) pada sisi drive; 2. Pada kabel frekuensi rendah, ikat perisai di satu ujung saja (sisi drive); 3. Pastikan bodi motor memiliki ikatan PE kuat yang terpisah.</p>
 
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh terpandu pada subbab ini menuntaskan satu kasus pemilihan dalam keluarga motor listrik (stepper versus servo dari awal sampai akhir: rumusan soal, penerapan pakem aktuator mengubah sinyal kendali menjadi gerak mekanik pada pemilihan dalam keluarga motor listrik (stepper versus servo, sampai penafsiran hasil — setiap baris hitungan diberi keterangan kaidah yang sedang dipakai.</p>
-  <ul>
-    <li>Kerjakan soal dengan pola contoh tetapi data pemilihan dalam keluarga motor listrik (stepper versus servo yang baru; kunci hanya memuat hasil akhir, jadi langkah harus ditulis lengkap.</li>
-    <li>Buat satu soal setara tentang pemilihan dalam keluarga motor listrik (stepper versus servo dari konteks bab ini, tukarkan dengan pembaca lain, dan nilai pengerjaannya memakai daftar periksa subbab ini.</li>
-    <li>Tutup subbab dengan satu soal campuran yang memadukan subbab ini dengan subbab sebelumnya dalam bab yang sama.</li>
-  </ul>
+  <p>Teknisi memelintir anyaman perisai sepanjang 15 cm (pigtail) sebelum masuk ke terminal PE. Apa dampak utamanya terhadap noise frekuensi tinggi? <em>Kunci singkat:</em> Induktansi pigtail memperburuk impedansi perisai sehingga derau PWM tetap lolos.</p>
 
   <h4>Batas Cakupan</h4>
-  <p>Ruang lingkup subbab ini ialah pokok judulnya di dalam batas keabsahan uraian tentang pemilihan dalam keluarga motor listrik (stepper versus servo. Ruang subbab sebelumnya ("Penerapan pemilihan dalam keluarga motor listrik (stepper versus servo pada kasus nyata") dan subbab berikutnya ("Salah tafsir yang lazim mengenai pemilihan dalam keluarga motor listrik (stepper versus servo") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
+  <p>Tidak mencakup uji impedansi transfer kabel menurut IEC 62153.</p>
 
   <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Penerapan pemilihan dalam keluarga motor listrik (stepper versus servo pada kasus nyata" sebagai bekal masuk; tanpa bekal itu, pemilihan dalam keluarga motor listrik (stepper versus servo kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Salah tafsir yang lazim mengenai pemilihan dalam keluarga motor listrik (stepper versus servo", yang memakai pokok ini sebagai langkah awal pengerjaannya. Kedudukan subbab ini pada cabang Kontrol Mekatronika dan Robotika ditopang oleh pakem RTD Pt100 linear; termokopel berjangkauan suhu lebih lebar; dari simpul itulah jalur belajar diteruskan ke pokok lain yang memakai hasil pemilihan dalam keluarga motor listrik (stepper versus servo sebagai bahan mentahnya.</p>
-
-  </details>
-
-  <details>
-  <summary><h3>C. Salah tafsir yang lazim mengenai pemilihan dalam keluarga motor listrik (stepper versus servo</h3></summary>
-
-  <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan pemilihan dalam keluarga motor listrik (stepper versus servo secara tepat dalam rangkaian batas keabsahan uraian tentang pemilihan dalam keluarga motor listrik (stepper versus servo. Tujuan ini terukur dari langkah tertulis yang lengkap pada soal setara mengenai pemilihan dalam keluarga motor listrik (stepper versus servo — bukan dari jawaban akhir yang ditebak tanpa alasan.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok salah tafsir yang lazim mengenai pemilihan dalam keluarga motor listrik (stepper versus servo dalam batas keabsahan uraian tentang pemilihan dalam keluarga motor listrik (stepper versus servo</li>
-    <li>Kerangka: strain gauge: faktor gauge ±2 untuk foil logam; dimensi hitung terkait: encoder inkremental menghitung pulsa; absolut membaca kode posisi</li>
-    <li>Fokus bahasan: batas penggunaannya di luar konteks bab ini</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Definisi kerja yang dipakai sejak subbab ini: pemilihan dalam keluarga motor listrik (stepper versus servo dipahami mengikuti pakem kelompok Sensor dan Aktuator — servo berumpan-balik tertutup; stepper umumnya terbuka. Unsur istilah yang menyusunnya (pemilihan dalam keluarga motor listrik (stepper versus servo) diurai lebih dulu, sebab kekeliruan pada batas keabsahan uraian tentang pemilihan dalam keluarga motor listrik (stepper versus servo umumnya berawal dari istilah yang tertukar. Setiap lambang diperkenalkan bersama nama besaran dan satuannya, lalu dipertahankan maknanya sampai bab berakhir.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Prosedur pada pemilihan dalam keluarga motor listrik (stepper versus servo bertumpu pada pakem kelompok ini: sinyal standar 4-20 mA kebal gangguan dan putus terdeteksi. Setiap pemakaiannya ditulis sebagai urutan langkah yang dapat diperiksa ulang oleh pembaca lain.</p>
-  <ul>
-    <li>Tulis ulang soal pemilihan dalam keluarga motor listrik (stepper versus servo dengan kalimat sendiri: apa datanya, apa yang dicari.</li>
-    <li>Periksa syarat berlakunya pakem pada data tersebut dan tuliskan alasan pemilihan kaidahnya di tepi pengerjaan.</li>
-    <li>Kerjakan substitusi tahap demi tahap tanpa melompat baris, jaga konsistensi satuan dan tanda pada setiap baris.</li>
-    <li>Tutup dengan uji balik: cocokkan hasil terhadap taksiran awal dan terhadap bunyi pertanyaan semula.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Satu contoh penuh membuka subbab ini: dari situasi batas keabsahan uraian tentang pemilihan dalam keluarga motor listrik (stepper versus servo diambil kasus yang memuat pemilihan dalam keluarga motor listrik (stepper versus servo, lalu pemilihan dalam keluarga motor listrik (stepper versus servo dikerjakan mengikuti pakem strain gauge: faktor gauge ±2 untuk foil logam sampai diperoleh hasil yang ditafsirkan maknanya dalam situasi tersebut.</p>
-  <ul>
-    <li>Latihan meniru: selesaikan kasus sejajar dengan mengganti data pemilihan dalam keluarga motor listrik (stepper versus servo dari contoh, tanpa mengubah urutan langkahnya.</li>
-    <li>Latihan mengubah: susun ulang kasusnya sehingga pemilihan dalam keluarga motor listrik (stepper versus servo harus dimulai dari besaran yang berbeda, dan jelaskan penyesuaian langkahnya.</li>
-    <li>Latihan menilai: bandingkan dua pengerjaan yang sama-sama sampai ke jawaban; tentukan mana yang alasannya sah dan tulis dasar penilaiannya.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Subbab ini hanya membahas pokok pada judulnya dalam batas keabsahan uraian tentang pemilihan dalam keluarga motor listrik (stepper versus servo. Ruang subbab sebelumnya ("Batas keabsahan dan kegagalan model pemilihan dalam keluarga motor listrik (stepper versus servo") dan subbab berikutnya ("Teknik pengukuran yang terkait dengan pemilihan dalam keluarga motor listrik (stepper versus servo") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Batas keabsahan dan kegagalan model pemilihan dalam keluarga motor listrik (stepper versus servo" sebagai bekal masuk; tanpa bekal itu, pemilihan dalam keluarga motor listrik (stepper versus servo kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Teknik pengukuran yang terkait dengan pemilihan dalam keluarga motor listrik (stepper versus servo", yang memakai pokok ini sebagai langkah awal pengerjaannya. Dalam susunan cabang Kontrol Mekatronika dan Robotika, subbab ini menempati simpul yang menghubungkan batas keabsahan uraian tentang pemilihan dalam keluarga motor listrik (stepper versus servo dengan pakem LVDT mengukur 0,25 mm sampai 250 mm tanpa gesekan inti; menguasainya membuat pakem-pakem tetangga dalam bab ini terbaca sebagai satu kesatuan.</p>
+  <p>Melanjutkan pembahasan <em>Pensinyalan diferensial RS-422 vs single-ended HTL</em>, subbab ini menjadi fondasi langsung untuk <em>Jatuh tegangan kabel daya motor dan sensor Hall</em>. <em>Sumber:</em> Hughes, A., &amp; Drury, B. (2019). <em>Electric Motors and Drives</em> (5th ed.). Newnes.</p>
 
   <h4>Kesalahan umum</h4>
-  <p>Pada pemilihan dalam keluarga motor listrik (stepper versus servo, kekeliruan khas pembaca adalah tertukar antara pemilihan dalam keluarga motor listrik (stepper versus servo dan pokok tetangga dalam bab yang sama, serta lalai menuliskan satuan atau tanda pada hasil antara. Karena itu subbab ini meletakkan dua pengerjaan berdampingan — yang keliru dan yang benar — dan meminta pembaca menemukan baris pertama yang menyimpang sebelum membaca perbaikannya.</p>
+  <p>Menghubungkan kedua ujung perisai kabel encoder analog tanpa menyamakan potensial ground panel dan rangka mesin.</p>
 
   </details>
 
   <details>
-  <summary><h3>D. Teknik pengukuran yang terkait dengan pemilihan dalam keluarga motor listrik (stepper versus servo</h3></summary>
+  <summary><h3>C. Jatuh tegangan kabel daya motor dan sensor Hall</h3></summary>
 
+  <p><strong>Catatan:</strong> Lingkup subbab ini meninjau jatuh tegangan kabel daya motor dan sensor hall dalam konteks pengkabelan umpan balik kebal derau.</p>
   <p><strong>Brief:</strong></p>
 
   <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan pemilihan dalam keluarga motor listrik (stepper versus servo secara tepat dalam rangkaian batas keabsahan uraian tentang pemilihan dalam keluarga motor listrik (stepper versus servo. Tujuan ini terukur dari langkah tertulis yang lengkap pada soal setara mengenai pemilihan dalam keluarga motor listrik (stepper versus servo — bukan dari jawaban akhir yang ditebak tanpa alasan.</p>
+  <p>Pembaca mampu menghitung luas penampang kabel agar tegangan terminal motor tetap dalam toleransi kerja.</p>
 
   <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok teknik pengukuran yang terkait dengan pemilihan dalam keluarga motor listrik (stepper versus servo dalam batas keabsahan uraian tentang pemilihan dalam keluarga motor listrik (stepper versus servo</li>
-    <li>Kerangka: RTD Pt100 linear; termokopel berjangkauan suhu lebih lebar; dimensi hitung terkait: strain gauge: faktor gauge ±2 untuk foil logam</li>
-    <li>Fokus bahasan: batas penggunaannya di luar konteks bab ini</li>
-  </ul>
+  <ul><li>Pokok bahasan utama mengenai jatuh tegangan kabel daya motor dan sensor hall.</li><li>Verifikasi teknis: hitung panjang lintasan satu arah $L$.</li><li>Pencegahan kekeliruan: memakai panjang satu arah saja tanpa faktor $2$ untuk jalur pergi-pulang kabel DC.</li></ul>
 
   <h4>Definisi &amp; notasi</h4>
-  <p>Subbab ini membuka dengan menegaskan arti pemilihan dalam keluarga motor listrik (stepper versus servo sebagaimana dirumuskan pakem kelompok Sensor dan Aktuator: servo berumpan-balik tertutup; stepper umumnya terbuka. Unsur istilah yang menyusunnya (pemilihan dalam keluarga motor listrik (stepper versus servo) diurai lebih dulu, sebab kekeliruan pada batas keabsahan uraian tentang pemilihan dalam keluarga motor listrik (stepper versus servo umumnya berawal dari istilah yang tertukar. Setiap lambang diperkenalkan bersama nama besaran dan satuannya, lalu dipertahankan maknanya sampai bab berakhir.</p>
+  <p>Jatuh tegangan DC dua arah: $\Delta V = 2 I R_{\text{kabel}} = 2 I \rho L / A$ dengan $\rho_{\text{Cu}} \approx 0{,}0175\ \Omega\cdot\text{mm}^2/\text{m}$.</p>
 
   <h4>Rumus &amp; prosedur</h4>
-  <p>Kaidah hitung yang mengatur pemilihan dalam keluarga motor listrik (stepper versus servo diringkas oleh pakem kelompok berikut: RTD Pt100 linear; termokopel berjangkauan suhu lebih lebar. Subbab ini menurunkan kaidah itu dari definisi, lalu memakainya dalam prosedur baku berikut.</p>
-  <ul>
-    <li>Berangkat dari definisi pemilihan dalam keluarga motor listrik (stepper versus servo pada label sebelumnya, tuliskan hubungan yang menghubungkan besaran diketahui dengan yang ditanyakan.</li>
-    <li>Susun data ke bentuk yang diminta kaidah (samakan satuan, rapikan tanda, kelompokkan suku sejenis bila ada).</li>
-    <li>Jalankan prosedur baris demi baris; di setiap pergantian baris, sebutkan kaidah yang dipakai agar pengerjaan dapat diaudit.</li>
-    <li>Nilai hasil dengan dua cara: taksiran kewajaran dan pengerjaan balik dari jawaban menuju data awal.</li>
-  </ul>
+  <p>1. Hitung panjang lintasan satu arah $L$; 2. Gunakan resistivitas tembaga untuk luas penampang kandidat $A$; 3. Jaga $\Delta V \le 3$–$5\%$ dari tegangan suplai nominal pada arus beban penuh.</p>
 
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh terpandu pada subbab ini menuntaskan satu kasus pemilihan dalam keluarga motor listrik (stepper versus servo dari awal sampai akhir: rumusan soal, penerapan pakem strain gauge: faktor gauge ±2 untuk foil logam pada pemilihan dalam keluarga motor listrik (stepper versus servo, sampai penafsiran hasil — setiap baris hitungan diberi keterangan kaidah yang sedang dipakai.</p>
-  <ul>
-    <li>Kerjakan soal dengan pola contoh tetapi data pemilihan dalam keluarga motor listrik (stepper versus servo yang baru; kunci hanya memuat hasil akhir, jadi langkah harus ditulis lengkap.</li>
-    <li>Buat satu soal setara tentang pemilihan dalam keluarga motor listrik (stepper versus servo dari konteks bab ini, tukarkan dengan pembaca lain, dan nilai pengerjaannya memakai daftar periksa subbab ini.</li>
-    <li>Tutup subbab dengan satu soal campuran yang memadukan subbab ini dengan subbab sebelumnya dalam bab yang sama.</li>
-  </ul>
+  <p>Motor DC 24 V menarik 10 A melalui kabel sepanjang $L=10$ m dengan $A=1{,}5\ \text{mm}^2$. Hitung jatuh tegangan bolak-balik. <em>Kunci singkat:</em> $\Delta V = 2\times 10\times 0{,}0175\times 10/1{,}5 \approx 2{,}33$ V ($9{,}7\%$, terlalu besar).</p>
 
   <h4>Batas Cakupan</h4>
-  <p>Ruang lingkup subbab ini ialah pokok judulnya di dalam batas keabsahan uraian tentang pemilihan dalam keluarga motor listrik (stepper versus servo. Ruang subbab sebelumnya ("Salah tafsir yang lazim mengenai pemilihan dalam keluarga motor listrik (stepper versus servo") dan subbab berikutnya ("Perbandingan dengan pendekatan lain dalam pemilihan dalam keluarga motor listrik (stepper versus servo") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
+  <p>Tidak membahas penurunan ampacity kabel akibat suhu ambien tinggi di dalam bundel.</p>
 
   <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Salah tafsir yang lazim mengenai pemilihan dalam keluarga motor listrik (stepper versus servo" sebagai bekal masuk; tanpa bekal itu, pemilihan dalam keluarga motor listrik (stepper versus servo kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Perbandingan dengan pendekatan lain dalam pemilihan dalam keluarga motor listrik (stepper versus servo", yang memakai pokok ini sebagai langkah awal pengerjaannya. Kedudukan subbab ini pada cabang Kontrol Mekatronika dan Robotika ditopang oleh pakem karakteristik statis: linearitas, histeresis, resolusi, sensitivitas; dari simpul itulah jalur belajar diteruskan ke pokok lain yang memakai hasil pemilihan dalam keluarga motor listrik (stepper versus servo sebagai bahan mentahnya.</p>
+  <p>Melanjutkan pembahasan <em>Terminasi perisai 360 derajat dan pencegahan ground loop</em>, subbab ini menjadi fondasi langsung untuk <em>Manajemen konektor, strain relief, dan kabel drag-chain</em>. <em>Sumber:</em> Hughes, A., &amp; Drury, B. (2019). <em>Electric Motors and Drives</em> (5th ed.). Newnes.</p>
 
   <h4>Kesalahan umum</h4>
-  <p>Notasi pada pemilihan dalam keluarga motor listrik (stepper versus servo rawan disalahbaca ketika lambang yang sama dipakai untuk dua makna berbeda saat konteksnya bergeser di dalam batas keabsahan uraian tentang pemilihan dalam keluarga motor listrik (stepper versus servo. Subbab ini menegaskan kembali arti tiap lambang saat pertama muncul, menekankan pakem RTD Pt100 linear; termokopel berjangkauan suhu lebih lebar, dan menutup dengan daftar kekeliruan tulis yang wajib dihindari pembaca.</p>
+  <p>Memakai panjang satu arah saja tanpa faktor $2$ untuk jalur pergi-pulang kabel DC.</p>
 
   </details>
 
   <details>
-  <summary><h3>E. Perbandingan dengan pendekatan lain dalam pemilihan dalam keluarga motor listrik (stepper versus servo</h3></summary>
+  <summary><h3>D. Manajemen konektor, strain relief, dan kabel drag-chain</h3></summary>
 
+  <p><strong>Catatan:</strong> Lingkup subbab ini meninjau manajemen konektor, strain relief, dan kabel drag-chain dalam konteks pengkabelan umpan balik kebal derau.</p>
   <p><strong>Brief:</strong></p>
 
   <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan pemilihan dalam keluarga motor listrik (stepper versus servo secara tepat dalam rangkaian batas keabsahan uraian tentang pemilihan dalam keluarga motor listrik (stepper versus servo. Pada akhir subbab, pembaca sanggup membedakan pemilihan dalam keluarga motor listrik (stepper versus servo dari pokok tetangga dalam bab yang sama dan memilih pendekatan yang tepat untuk masing-masing di dalam batas keabsahan uraian tentang pemilihan dalam keluarga motor listrik (stepper versus servo.</p>
+  <p>Pembaca mampu menentukan spesifikasi kabel lentur untuk sumbu bergerak berulang agar inti tembaga tidak patah.</p>
 
   <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok perbandingan dengan pendekatan lain dalam pemilihan dalam keluarga motor listrik (stepper versus servo dalam batas keabsahan uraian tentang pemilihan dalam keluarga motor listrik (stepper versus servo</li>
-    <li>Kerangka: aktuator mengubah sinyal kendali menjadi gerak mekanik; kerangka kerja terkait: sinyal standar 4-20 mA kebal gangguan dan putus terdeteksi</li>
-    <li>Fokus bahasan: pengertian dan kedudukan pokok ini dalam babnya</li>
-  </ul>
+  <ul><li>Pokok bahasan utama mengenai manajemen konektor, strain relief, dan kabel drag-chain.</li><li>Verifikasi teknis: bedakan kabel instalasi tetap dan kabel rantai energi (drag chain).</li><li>Pencegahan kekeliruan: menggunakan kabel NYAF kaku biasa di dalam rantai kabel CNC sehingga putus di tengah operasi dalam hitungan bulan.</li></ul>
 
   <h4>Definisi &amp; notasi</h4>
-  <p>Subbab ini membuka dengan menegaskan arti pemilihan dalam keluarga motor listrik (stepper versus servo sebagaimana dirumuskan pakem kelompok Sensor dan Aktuator: servo berumpan-balik tertutup; stepper umumnya terbuka. Istilah penyusunnya — pemilihan dalam keluarga motor listrik (stepper versus servo — didefinisikan satu per satu sebelum dipakai, dan istilah yang mirip tetapi berlainan makna ditegaskan batasnya terhadap pokok tetangga di dalam batas keabsahan uraian tentang pemilihan dalam keluarga motor listrik (stepper versus servo. Notasi serta singkatan ditulis lengkap saat pertama kali muncul (nama besaran, simbol, dan satuannya bila ada), kemudian dipakai secara konsisten sampai akhir bab; lambang yang sama tidak dibiarkan bergeser arti antar subbab.</p>
+  <p>Kabel continuous-flex memakai untaian kawat sangat halus dan jaket PUR/TPE dengan radius tekuk minimum ($R_{\text{min}} \approx 7{,}5$–$10 \times D$).</p>
 
   <h4>Rumus &amp; prosedur</h4>
-  <p>Kaidah hitung yang mengatur pemilihan dalam keluarga motor listrik (stepper versus servo diringkas oleh pakem kelompok berikut: LVDT mengukur 0,25 mm sampai 250 mm tanpa gesekan inti. Subbab ini menurunkan kaidah itu dari definisi, lalu memakainya dalam prosedur baku berikut.</p>
-  <ul>
-    <li>Berangkat dari definisi pemilihan dalam keluarga motor listrik (stepper versus servo pada label sebelumnya, tuliskan hubungan yang menghubungkan besaran diketahui dengan yang ditanyakan.</li>
-    <li>Susun data ke bentuk yang diminta kaidah (samakan satuan, rapikan tanda, kelompokkan suku sejenis bila ada).</li>
-    <li>Jalankan prosedur baris demi baris; di setiap pergantian baris, sebutkan kaidah yang dipakai agar pengerjaan dapat diaudit.</li>
-    <li>Nilai hasil dengan dua cara: taksiran kewajaran dan pengerjaan balik dari jawaban menuju data awal.</li>
-  </ul>
+  <p>1. Bedakan kabel instalasi tetap dan kabel rantai energi (drag chain); 2. Pastikan radius tekuk rantai melebihi batas minimum kabel; 3. Pasang klem pelepas regangan (strain relief) tepat di kedua ujung diam.</p>
 
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh terpandu pada subbab ini menuntaskan satu kasus pemilihan dalam keluarga motor listrik (stepper versus servo dari awal sampai akhir: rumusan soal, penerapan pakem karakteristik statis: linearitas, histeresis, resolusi, sensitivitas pada pemilihan dalam keluarga motor listrik (stepper versus servo, sampai penafsiran hasil — setiap baris hitungan diberi keterangan kaidah yang sedang dipakai.</p>
-  <ul>
-    <li>Kerjakan soal dengan pola contoh tetapi data pemilihan dalam keluarga motor listrik (stepper versus servo yang baru; kunci hanya memuat hasil akhir, jadi langkah harus ditulis lengkap.</li>
-    <li>Buat satu soal setara tentang pemilihan dalam keluarga motor listrik (stepper versus servo dari konteks bab ini, tukarkan dengan pembaca lain, dan nilai pengerjaannya memakai daftar periksa subbab ini.</li>
-    <li>Tutup subbab dengan satu soal campuran yang memadukan subbab ini dengan subbab sebelumnya dalam bab yang sama.</li>
-  </ul>
+  <p>Kabel encoder berdiameter luar $D=8$ mm dipasang pada drag-chain dengan faktor radius minimum $10D$. Hitung radius tekuk minimum rantai. <em>Kunci singkat:</em> $R_{\text{min}} = 80$ mm.</p>
 
   <h4>Batas Cakupan</h4>
-  <p>Di sini batas keabsahan uraian tentang pemilihan dalam keluarga motor listrik (stepper versus servo dibatasi pada pokok judul subbab ini saja. Ruang subbab sebelumnya ("Teknik pengukuran yang terkait dengan pemilihan dalam keluarga motor listrik (stepper versus servo") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
+  <p>Tidak mencakup pengujian siklus lentur jutaan kali di pabrik kabel.</p>
 
   <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Teknik pengukuran yang terkait dengan pemilihan dalam keluarga motor listrik (stepper versus servo" sebagai bekal masuk; tanpa bekal itu, pemilihan dalam keluarga motor listrik (stepper versus servo kehilangan titik berangkatnya. Sebagai subbab penutup bab, pokok ini merangkum bekal batas keabsahan uraian tentang pemilihan dalam keluarga motor listrik (stepper versus servo untuk dipakai pada bab berikutnya, "Contoh penerapan gagasan sizing torsi–kecepatan untuk aplikasi (load inertia". Kedudukan subbab ini pada cabang Kontrol Mekatronika dan Robotika ditopang oleh pakem encoder inkremental menghitung pulsa; absolut membaca kode posisi; dari simpul itulah jalur belajar diteruskan ke pokok lain yang memakai hasil pemilihan dalam keluarga motor listrik (stepper versus servo sebagai bahan mentahnya.</p>
+  <p>Melanjutkan pembahasan <em>Jatuh tegangan kabel daya motor dan sensor Hall</em>, subbab ini menjadi fondasi langsung untuk <em>Verifikasi sinyal umpan balik dengan osiloskop</em>. <em>Sumber:</em> Bolton, W. (2019). <em>Mechatronics</em> (7th ed.). Pearson.</p>
+
+  <h4>Kesalahan umum</h4>
+  <p>Menggunakan kabel NYAF kaku biasa di dalam rantai kabel CNC sehingga putus di tengah operasi dalam hitungan bulan.</p>
+
+  </details>
+
+  <details>
+  <summary><h3>E. Verifikasi sinyal umpan balik dengan osiloskop</h3></summary>
+
+  <p><strong>Catatan:</strong> Lingkup subbab ini meninjau verifikasi sinyal umpan balik dengan osiloskop dalam konteks pengkabelan umpan balik kebal derau.</p>
+  <p><strong>Brief:</strong></p>
+
+  <h4>Tujuan</h4>
+  <p>Pembaca mampu mendiagnosis kualitas gelombang kuadratur dan keberadaan lonjakan transien saat motor berbeban.</p>
+
+  <h4>Poin bahasan</h4>
+  <ul><li>Pokok bahasan utama mengenai verifikasi sinyal umpan balik dengan osiloskop.</li><li>Verifikasi teknis: rekam kanal A dan B saat motor diputar lambat tanpa beban lalu saat drive aktif.</li><li>Pencegahan kekeliruan: menguji encoder hanya saat motor mati sehingga gangguan akibat pensaklaran drive tidak pernah terlihat.</li></ul>
+
+  <h4>Definisi &amp; notasi</h4>
+  <p>Sinyal A dan B ideal memiliki duty cycle $50\%$ dan beda fasa tepat $90^\circ$ elektrik.</p>
+
+  <h4>Rumus &amp; prosedur</h4>
+  <p>1. Rekam kanal A dan B saat motor diputar lambat tanpa beban lalu saat drive aktif; 2. Periksa tinggi amplitudo, waktu naik, dan derau ringing; 3. Pastikan pulsa indeks Z muncul tepat satu kali per putaran mekanik.</p>
+
+  <h4>Contoh &amp; latihan</h4>
+  <p>Pada tampilan osiloskop, pulsa A memiliki amplitudo 5 V saat drive idle tetapi muncul lonjakan spike 3 V saat PWM aktif. Apa dugaan penyebab utama? <em>Kunci singkat:</em> Kopling EMI dari kabel motor PWM atau terminasi perisai yang buruk.</p>
+
+  <h4>Batas Cakupan</h4>
+  <p>Tidak membahas analisis protokol digital dengan logic analyzer lanjutan.</p>
+
+  <h4>Keterkaitan</h4>
+  <p>Melanjutkan pembahasan <em>Manajemen konektor, strain relief, dan kabel drag-chain</em>, subbab ini menjadi fondasi langsung untuk <em>Standar kelas efisiensi IEC 60034-30-1 (IE1–IE4)</em>. <em>Sumber:</em> Bolton, W. (2019). <em>Mechatronics</em> (7th ed.). Pearson.</p>
+
+  <h4>Kesalahan umum</h4>
+  <p>Menguji encoder hanya saat motor mati sehingga gangguan akibat pensaklaran drive tidak pernah terlihat.</p>
 
   </details>
 
 </details>
 
 <details>
-<summary><h2>Bab 11: Contoh penerapan gagasan sizing torsi–kecepatan untuk aplikasi (load inertia</h2></summary>
+<summary><h2>Bab 11: Efisiensi energi dan kelas IE1–IE4</h2></summary>
 
-<p><em>Konteks bab:</em> Di dalam susunan buku, bab ini termasuk kelompok bahasan buku "Motor Listrik untuk Mesin: AC, BLDC, Servo, dan Stepper" (Bidang Teknik Mesin, cabang Kontrol Mekatronika dan Robotika, kelompok Sensor dan Aktuator). Isi bab bergerak melalui pengertian sizing torsi–kecepatan untuk aplikasi (load inertia dan kedudukannya dalam bab ini; Mekanisme sizing torsi–kecepatan untuk aplikasi (load inertia langkah demi langkah; Bukti, data, dan contoh pendukung sizing torsi–kecepatan untuk aplikasi (load inertia; Batas keabsahan dan kegagalan model sizing torsi–kecepatan untuk aplikasi (load inertia. Uraian lengkapnya mengikuti Batas Cakupan buku yang tertulis pada awal berkas, dengan contoh penerapan gagasan sizing torsi–kecepatan untuk aplikasi (load inertia sebagai benang merah bahasannya.</p>
+<p><strong>Catatan:</strong> Bab ini membahas Efisiensi energi dan kelas IE1–IE4 secara runtut melalui: Standar kelas efisiensi IEC 60034-30-1 (IE1–IE4), Penghematan energi beban torsi kuadratik dengan VFD, Pengaruh faktor beban dan faktor daya ($\cos\varphi$), Audit rugi energi pada transmisi dan pengereman mekanik, Perhitungan payback period penggantian motor efisiensi tinggi. Seluruh rumus dan contoh mengacu pada standar IEC/ISO dan literatur penggerak mesin baku.</p>
 
   <details>
-  <summary><h3>A. Pengertian sizing torsi–kecepatan untuk aplikasi (load inertia dan kedudukannya dalam bab ini</h3></summary>
+  <summary><h3>A. Standar kelas efisiensi IEC 60034-30-1 (IE1–IE4)</h3></summary>
 
+  <p><strong>Catatan:</strong> Lingkup subbab ini meninjau standar kelas efisiensi iec 60034-30-1 (ie1–ie4) dalam konteks efisiensi energi dan kelas ie1–ie4.</p>
   <p><strong>Brief:</strong></p>
 
   <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan sizing torsi–kecepatan untuk aplikasi (load inertia secara tepat dalam rangkaian contoh penerapan gagasan sizing torsi–kecepatan untuk aplikasi (load inertia. Pembaca dinyatakan tuntas bila sanggup memeriksa kewajaran hasil sizing torsi–kecepatan untuk aplikasi (load inertia dan menunjukkan letak kekeliruan pada pengerjaan yang sengaja dibuat menyimpang.</p>
+  <p>Pembaca mampu menafsirkan klasifikasi efisiensi motor induksi tiga fasa dari IE1 hingga super-premium IE4.</p>
 
   <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok pengertian sizing torsi–kecepatan untuk aplikasi (load inertia dalam contoh penerapan gagasan sizing torsi–kecepatan untuk aplikasi (load inertia</li>
-    <li>Pokok kedudukannya dalam bab ini pada subbab ini</li>
-    <li>Kerangka: karakteristik statis: linearitas, histeresis, resolusi, sensitivitas; kerangka kerja terkait: RTD Pt100 linear; termokopel berjangkauan suhu lebih lebar</li>
-    <li>Fokus bahasan: batas penggunaannya di luar konteks bab ini</li>
-  </ul>
+  <ul><li>Pokok bahasan utama mengenai standar kelas efisiensi iec 60034-30-1 (ie1–ie4).</li><li>Verifikasi teknis: cek daya nominal dan jumlah kutub motor pada pelat nama.</li><li>Pencegahan kekeliruan: menganggap motor IE4 selalu memberi penghematan besar pada aplikasi yang hanya menyala 100 jam per tahun.</li></ul>
 
   <h4>Definisi &amp; notasi</h4>
-  <p>Definisi kerja yang dipakai sejak subbab ini: sizing torsi–kecepatan untuk aplikasi (load inertia dipahami mengikuti pakem kelompok Sensor dan Aktuator — sinyal standar 4-20 mA kebal gangguan dan putus terdeteksi. Istilah penyusunnya — sizing torsi–kecepatan untuk aplikasi (load inertia — didefinisikan satu per satu sebelum dipakai, dan istilah yang mirip tetapi berlainan makna ditegaskan batasnya terhadap pokok tetangga di dalam contoh penerapan gagasan sizing torsi–kecepatan untuk aplikasi (load inertia. Notasi serta singkatan ditulis lengkap saat pertama kali muncul (nama besaran, simbol, dan satuannya bila ada), kemudian dipakai secara konsisten sampai akhir bab; lambang yang sama tidak dibiarkan bergeser arti antar subbab.</p>
+  <p>Rugi total motor $P_{\text{loss}} = P_{cu1} + P_{cu2} + P_{\text{fe}} + P_{\text{fw}} + P_{\text{stray}}$ menentukan efisiensi $\eta = P_{\text{out}}/(P_{\text{out}}+P_{\text{loss}})$.</p>
 
   <h4>Rumus &amp; prosedur</h4>
-  <p>Prosedur pada sizing torsi–kecepatan untuk aplikasi (load inertia bertumpu pada pakem kelompok ini: LVDT mengukur 0,25 mm sampai 250 mm tanpa gesekan inti. Setiap pemakaiannya ditulis sebagai urutan langkah yang dapat diperiksa ulang oleh pembaca lain.</p>
-  <ul>
-    <li>Tulis ulang soal sizing torsi–kecepatan untuk aplikasi (load inertia dengan kalimat sendiri: apa datanya, apa yang dicari.</li>
-    <li>Periksa syarat berlakunya pakem pada data tersebut dan tuliskan alasan pemilihan kaidahnya di tepi pengerjaan.</li>
-    <li>Kerjakan substitusi tahap demi tahap tanpa melompat baris, jaga konsistensi satuan dan tanda pada setiap baris.</li>
-    <li>Tutup dengan uji balik: cocokkan hasil terhadap taksiran awal dan terhadap bunyi pertanyaan semula.</li>
-  </ul>
+  <p>1. Cek daya nominal dan jumlah kutub motor pada pelat nama; 2. Bandingkan efisiensi katalog terhadap ambang IE3/IE4 untuk ukuran tersebut; 3. Prioritaskan kelas lebih tinggi untuk motor yang beroperasi $>4.000$ jam/tahun.</p>
 
   <h4>Contoh &amp; latihan</h4>
-  <p>Satu contoh penuh membuka subbab ini: dari situasi contoh penerapan gagasan sizing torsi–kecepatan untuk aplikasi (load inertia diambil kasus yang memuat sizing torsi–kecepatan untuk aplikasi (load inertia, lalu sizing torsi–kecepatan untuk aplikasi (load inertia dikerjakan mengikuti pakem strain gauge: faktor gauge ±2 untuk foil logam sampai diperoleh hasil yang ditafsirkan maknanya dalam situasi tersebut.</p>
-  <ul>
-    <li>Latihan meniru: selesaikan kasus sejajar dengan mengganti data sizing torsi–kecepatan untuk aplikasi (load inertia dari contoh, tanpa mengubah urutan langkahnya.</li>
-    <li>Latihan mengubah: susun ulang kasusnya sehingga sizing torsi–kecepatan untuk aplikasi (load inertia harus dimulai dari besaran yang berbeda, dan jelaskan penyesuaian langkahnya.</li>
-    <li>Latihan menilai: bandingkan dua pengerjaan yang sama-sama sampai ke jawaban; tentukan mana yang alasannya sah dan tulis dasar penilaiannya.</li>
-  </ul>
+  <p>Motor 11 kW meningkat efisiensinya dari $89{,}0\%$ (IE1) ke $92{,}6\%$ (IE3). Hitung penurunan rugi daya listrik pada beban penuh. <em>Kunci singkat:</em> $P_{\text{in}}$ turun dari $12{,}36$ kW ke $11{,}88$ kW (hemat $0{,}48$ kW).</p>
 
   <h4>Batas Cakupan</h4>
-  <p>Ruang lingkup subbab ini ialah pokok judulnya di dalam contoh penerapan gagasan sizing torsi–kecepatan untuk aplikasi (load inertia. Ruang subbab berikutnya ("Mekanisme sizing torsi–kecepatan untuk aplikasi (load inertia langkah demi langkah") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
+  <p>Tidak mencakup prosedur uji rugi tambahan di laboratorium dinamometer.</p>
 
   <h4>Keterkaitan</h4>
-  <p>Sebagai subbab pembuka, sizing torsi–kecepatan untuk aplikasi (load inertia meletakkan bekal bagi seluruh rangkaian contoh penerapan gagasan sizing torsi–kecepatan untuk aplikasi (load inertia. Ke depan, hasilnya diteruskan ke "Mekanisme sizing torsi–kecepatan untuk aplikasi (load inertia langkah demi langkah", yang memakai pokok ini sebagai langkah awal pengerjaannya. Dalam susunan cabang Kontrol Mekatronika dan Robotika, subbab ini menempati simpul yang menghubungkan contoh penerapan gagasan sizing torsi–kecepatan untuk aplikasi (load inertia dengan pakem karakteristik statis: linearitas, histeresis, resolusi, sensitivitas; menguasainya membuat pakem-pakem tetangga dalam bab ini terbaca sebagai satu kesatuan.</p>
-
-  </details>
-
-  <details>
-  <summary><h3>B. Mekanisme sizing torsi–kecepatan untuk aplikasi (load inertia langkah demi langkah</h3></summary>
-
-  <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan sizing torsi–kecepatan untuk aplikasi (load inertia secara tepat dalam rangkaian contoh penerapan gagasan sizing torsi–kecepatan untuk aplikasi (load inertia. Pada akhir subbab, pembaca sanggup membedakan sizing torsi–kecepatan untuk aplikasi (load inertia dari pokok tetangga dalam bab yang sama dan memilih pendekatan yang tepat untuk masing-masing di dalam contoh penerapan gagasan sizing torsi–kecepatan untuk aplikasi (load inertia.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok mekanisme sizing torsi–kecepatan untuk aplikasi (load inertia langkah demi langkah dalam contoh penerapan gagasan sizing torsi–kecepatan untuk aplikasi (load inertia</li>
-    <li>Kerangka: sinyal standar 4-20 mA kebal gangguan dan putus terdeteksi; kerangka kerja terkait: servo berumpan-balik tertutup; stepper umumnya terbuka</li>
-    <li>Fokus bahasan: besaran penentu hasil pada pokok ini</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Pengertian pokok yang dikunci di subbab ini ialah sizing torsi–kecepatan untuk aplikasi (load inertia, dibaca persis dalam pakem kelompok Sensor dan Aktuator: sinyal standar 4-20 mA kebal gangguan dan putus terdeteksi. Pembaca dikenalkan pada kosakata pokoknya — sizing torsi–kecepatan untuk aplikasi (load inertia — beserta notasi penulisannya sebelum masuk ke pengerjaan. Bila satu lambang muncul dalam dua konteks di contoh penerapan gagasan sizing torsi–kecepatan untuk aplikasi (load inertia, perbedaannya ditandai secara eksplisit agar tidak terbawa keliru ke subbab berikutnya.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Rumus tumpuan subbab ini adalah pakem kelompok berikut: aktuator mengubah sinyal kendali menjadi gerak mekanik. Hubungan itu dipakai hanya setelah syarat pada data terpenuhi, bukan dihafal lepas dari konteks sizing torsi–kecepatan untuk aplikasi (load inertia.</p>
-  <ul>
-    <li>Catat besaran yang diketahui dan yang ditanyakan pada sizing torsi–kecepatan untuk aplikasi (load inertia, lengkap dengan satuan dan tandanya.</li>
-    <li>Tentukan kaidah dari pakem di atas yang syaratnya cocok dengan data; bila syaratnya tidak terpenuhi, kembali ke definisi pada label sebelumnya.</li>
-    <li>Ganti nilai ke dalam rumus selangkah demi selangkah — satu baris untuk satu operasi — supaya titik kekeliruan mudah dilacak.</li>
-    <li>Periksa hasil dengan taksiran kasar dan dengan memasukkannya kembali ke hubungan awal; hasil baru diterima bila kedua pemeriksaan itu lolos.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Contoh yang dikerjakan sampai tuntas memakai sebuah soal terstruktur tentang contoh penerapan gagasan sizing torsi–kecepatan untuk aplikasi (load inertia yang memuat sizing torsi–kecepatan untuk aplikasi (load inertia: diketahui dan ditanyakan ditulis lebih dulu, pakem servo berumpan-balik tertutup; stepper umumnya terbuka diterapkan pada sizing torsi–kecepatan untuk aplikasi (load inertia baris demi baris disertai alasan tiap langkah, dan hasil akhirnya ditafsirkan kembali ke bunyi soal — tidak berhenti pada angka.</p>
-  <ul>
-    <li>Soal tiruan: kerjakan kembali contoh dengan data pada sizing torsi–kecepatan untuk aplikasi (load inertia diganti; selesaikan sebelum membuka pembahasan.</li>
-    <li>Soal ubahan: tukar besaran yang ditanyakan pada sizing torsi–kecepatan untuk aplikasi (load inertia, lalu tunjukkan langkah mana yang berubah karenanya.</li>
-    <li>Soal penalaran: periksa pengerjaan teman yang disediakan di subbab ini, temukan baris pertamanya yang keliru, dan perbaiki dengan alasan tertulis.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Ruang lingkup subbab ini ialah pokok judulnya di dalam contoh penerapan gagasan sizing torsi–kecepatan untuk aplikasi (load inertia. Ruang subbab sebelumnya ("Pengertian sizing torsi–kecepatan untuk aplikasi (load inertia dan kedudukannya dalam bab ini") dan subbab berikutnya ("Bukti, data, dan contoh pendukung sizing torsi–kecepatan untuk aplikasi (load inertia") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Pengertian sizing torsi–kecepatan untuk aplikasi (load inertia dan kedudukannya dalam bab ini" sebagai bekal masuk; tanpa bekal itu, sizing torsi–kecepatan untuk aplikasi (load inertia kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Bukti, data, dan contoh pendukung sizing torsi–kecepatan untuk aplikasi (load inertia", yang memakai pokok ini sebagai langkah awal pengerjaannya. Pada peta cabang Kontrol Mekatronika dan Robotika, pokok ini bertumpu pada pakem karakteristik statis: linearitas, histeresis, resolusi, sensitivitas dan menjadi prasyarat membaca pakem lain dalam bab yang sama.</p>
+  <p>Melanjutkan pembahasan <em>Verifikasi sinyal umpan balik dengan osiloskop</em>, subbab ini menjadi fondasi langsung untuk <em>Penghematan energi beban torsi kuadratik dengan VFD</em>. <em>Sumber:</em> IEC 60034-1:2022 (Ed. 14.0, <em>Rotating electrical machines — Part 1: Rating and performance</em>).</p>
 
   <h4>Kesalahan umum</h4>
-  <p>Kekeliruan yang paling sering muncul pada sizing torsi–kecepatan untuk aplikasi (load inertia ialah melompat ke hitungan sebelum memeriksa syarat kaidah yang dipakai (aktuator mengubah sinyal kendali menjadi gerak mekanik); hasilnya tampak rapi padahal tidak berlaku. Subbab ini menandai titik periksa syarat itu secara eksplisit dan menampilkan satu pengerjaan keliru yang lalu diperbaiki baris demi baris.</p>
+  <p>Menganggap motor IE4 selalu memberi penghematan besar pada aplikasi yang hanya menyala 100 jam per tahun.</p>
 
   </details>
 
   <details>
-  <summary><h3>C. Bukti, data, dan contoh pendukung sizing torsi–kecepatan untuk aplikasi (load inertia</h3></summary>
+  <summary><h3>B. Penghematan energi beban torsi kuadratik dengan VFD</h3></summary>
 
+  <p><strong>Catatan:</strong> Lingkup subbab ini meninjau penghematan energi beban torsi kuadratik dengan vfd dalam konteks efisiensi energi dan kelas ie1–ie4.</p>
   <p><strong>Brief:</strong></p>
 
   <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan sizing torsi–kecepatan untuk aplikasi (load inertia secara tepat dalam rangkaian contoh penerapan gagasan sizing torsi–kecepatan untuk aplikasi (load inertia. Pada akhir subbab, pembaca sanggup membedakan sizing torsi–kecepatan untuk aplikasi (load inertia dari pokok tetangga dalam bab yang sama dan memilih pendekatan yang tepat untuk masing-masing di dalam contoh penerapan gagasan sizing torsi–kecepatan untuk aplikasi (load inertia.</p>
+  <p>Pembaca mampu menerapkan hukum afinitas pompa dan kipas untuk menghitung potensi penghematan daya VFD.</p>
 
   <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok bukti dalam contoh penerapan gagasan sizing torsi–kecepatan untuk aplikasi (load inertia</li>
-    <li>Pokok data pada subbab ini</li>
-    <li>Pokok dan contoh pendukung sizing torsi–kecepatan untuk aplikasi (load inertia pada subbab ini</li>
-    <li>Kerangka: sinyal standar 4-20 mA kebal gangguan dan putus terdeteksi; dimensi hitung terkait: LVDT mengukur 0,25 mm sampai 250 mm tanpa gesekan inti</li>
-    <li>Fokus bahasan: penerapannya pada contoh dalam bab yang sama</li>
-  </ul>
+  <ul><li>Pokok bahasan utama mengenai penghematan energi beban torsi kuadratik dengan vfd.</li><li>Verifikasi teknis: konfirmasi jenis beban (torsi kuadratik seperti kipas/pompa sentrifugal).</li><li>Pencegahan kekeliruan: menerapkan rumus pangkat tiga ($n^3$) pada beban torsi konstan seperti konveyor atau lift.</li></ul>
 
   <h4>Definisi &amp; notasi</h4>
-  <p>Pengertian pokok yang dikunci di subbab ini ialah sizing torsi–kecepatan untuk aplikasi (load inertia, dibaca persis dalam pakem kelompok Sensor dan Aktuator: LVDT mengukur 0,25 mm sampai 250 mm tanpa gesekan inti. Pembaca dikenalkan pada kosakata pokoknya — sizing torsi–kecepatan untuk aplikasi (load inertia — beserta notasi penulisannya sebelum masuk ke pengerjaan. Bila satu lambang muncul dalam dua konteks di contoh penerapan gagasan sizing torsi–kecepatan untuk aplikasi (load inertia, perbedaannya ditandai secara eksplisit agar tidak terbawa keliru ke subbab berikutnya.</p>
+  <p>Hukum afinitas ideal: $Q \propto n$, $H \propto n^2$, dan daya poros $P \propto n^3$.</p>
 
   <h4>Rumus &amp; prosedur</h4>
-  <p>Rumus tumpuan subbab ini adalah pakem kelompok berikut: aktuator mengubah sinyal kendali menjadi gerak mekanik. Hubungan itu dipakai hanya setelah syarat pada data terpenuhi, bukan dihafal lepas dari konteks sizing torsi–kecepatan untuk aplikasi (load inertia.</p>
-  <ul>
-    <li>Catat besaran yang diketahui dan yang ditanyakan pada sizing torsi–kecepatan untuk aplikasi (load inertia, lengkap dengan satuan dan tandanya.</li>
-    <li>Tentukan kaidah dari pakem di atas yang syaratnya cocok dengan data; bila syaratnya tidak terpenuhi, kembali ke definisi pada label sebelumnya.</li>
-    <li>Ganti nilai ke dalam rumus selangkah demi selangkah — satu baris untuk satu operasi — supaya titik kekeliruan mudah dilacak.</li>
-    <li>Periksa hasil dengan taksiran kasar dan dengan memasukkannya kembali ke hubungan awal; hasil baru diterima bila kedua pemeriksaan itu lolos.</li>
-  </ul>
+  <p>1. Konfirmasi jenis beban (torsi kuadratik seperti kipas/pompa sentrifugal); 2. Tentukan rasio kecepatan operasi $n_2/n_1$; 3. Hitung daya baru $P_2 = P_1 (n_2/n_1)^3$ lalu kurangi rugi VFD sekitar 2–4%.</p>
 
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh yang dikerjakan sampai tuntas memakai sebuah soal terstruktur tentang contoh penerapan gagasan sizing torsi–kecepatan untuk aplikasi (load inertia yang memuat sizing torsi–kecepatan untuk aplikasi (load inertia: diketahui dan ditanyakan ditulis lebih dulu, pakem encoder inkremental menghitung pulsa; absolut membaca kode posisi diterapkan pada sizing torsi–kecepatan untuk aplikasi (load inertia baris demi baris disertai alasan tiap langkah, dan hasil akhirnya ditafsirkan kembali ke bunyi soal — tidak berhenti pada angka.</p>
-  <ul>
-    <li>Soal tiruan: kerjakan kembali contoh dengan data pada sizing torsi–kecepatan untuk aplikasi (load inertia diganti; selesaikan sebelum membuka pembahasan.</li>
-    <li>Soal ubahan: tukar besaran yang ditanyakan pada sizing torsi–kecepatan untuk aplikasi (load inertia, lalu tunjukkan langkah mana yang berubah karenanya.</li>
-    <li>Soal penalaran: periksa pengerjaan teman yang disediakan di subbab ini, temukan baris pertamanya yang keliru, dan perbaiki dengan alasan tertulis.</li>
-  </ul>
+  <p>Kipas 10 kW dijalankan pada $80\%$ kecepatan nominal melalui VFD menggantikan peredam damper mekanik. Hitung perkiraan daya poros ideal baru. <em>Kunci singkat:</em> $P_2 = 10 \times 0{,}8^3 = 5{,}12$ kW (hemat hampir $49\%$).</p>
 
   <h4>Batas Cakupan</h4>
-  <p>Di sini contoh penerapan gagasan sizing torsi–kecepatan untuk aplikasi (load inertia dibatasi pada pokok judul subbab ini saja. Ruang subbab sebelumnya ("Mekanisme sizing torsi–kecepatan untuk aplikasi (load inertia langkah demi langkah") dan subbab berikutnya ("Batas keabsahan dan kegagalan model sizing torsi–kecepatan untuk aplikasi (load inertia") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
+  <p>Tidak membahas sistem pompa dengan static head tinggi yang menggeser kurva efisiensi.</p>
 
   <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Mekanisme sizing torsi–kecepatan untuk aplikasi (load inertia langkah demi langkah" sebagai bekal masuk; tanpa bekal itu, sizing torsi–kecepatan untuk aplikasi (load inertia kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Batas keabsahan dan kegagalan model sizing torsi–kecepatan untuk aplikasi (load inertia", yang memakai pokok ini sebagai langkah awal pengerjaannya. Pada peta cabang Kontrol Mekatronika dan Robotika, pokok ini bertumpu pada pakem karakteristik statis: linearitas, histeresis, resolusi, sensitivitas dan menjadi prasyarat membaca pakem lain dalam bab yang sama.</p>
-
-  </details>
-
-  <details>
-  <summary><h3>D. Batas keabsahan dan kegagalan model sizing torsi–kecepatan untuk aplikasi (load inertia</h3></summary>
-
-  <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan sizing torsi–kecepatan untuk aplikasi (load inertia secara tepat dalam rangkaian contoh penerapan gagasan sizing torsi–kecepatan untuk aplikasi (load inertia. Keberhasilan subbab ini tampak ketika pembaca mengerjakan ulang pokok sizing torsi–kecepatan untuk aplikasi (load inertia tanpa membuka contoh dan mampu menyebutkan syarat yang membuat pengerjaannya sah.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok batas keabsahan dalam contoh penerapan gagasan sizing torsi–kecepatan untuk aplikasi (load inertia</li>
-    <li>Pokok kegagalan model sizing torsi–kecepatan untuk aplikasi (load inertia pada subbab ini</li>
-    <li>Kerangka: aktuator mengubah sinyal kendali menjadi gerak mekanik; dimensi hitung terkait: servo berumpan-balik tertutup; stepper umumnya terbuka</li>
-    <li>Fokus bahasan: butir yang diteruskan dari pokok ini ke subbab berikutnya</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Definisi kerja yang dipakai sejak subbab ini: sizing torsi–kecepatan untuk aplikasi (load inertia dipahami mengikuti pakem kelompok Sensor dan Aktuator — karakteristik statis: linearitas, histeresis, resolusi, sensitivitas. Istilah penyusunnya — sizing torsi–kecepatan untuk aplikasi (load inertia — didefinisikan satu per satu sebelum dipakai, dan istilah yang mirip tetapi berlainan makna ditegaskan batasnya terhadap pokok tetangga di dalam contoh penerapan gagasan sizing torsi–kecepatan untuk aplikasi (load inertia. Notasi serta singkatan ditulis lengkap saat pertama kali muncul (nama besaran, simbol, dan satuannya bila ada), kemudian dipakai secara konsisten sampai akhir bab; lambang yang sama tidak dibiarkan bergeser arti antar subbab.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Prosedur pada sizing torsi–kecepatan untuk aplikasi (load inertia bertumpu pada pakem kelompok ini: strain gauge: faktor gauge ±2 untuk foil logam. Setiap pemakaiannya ditulis sebagai urutan langkah yang dapat diperiksa ulang oleh pembaca lain.</p>
-  <ul>
-    <li>Tulis ulang soal sizing torsi–kecepatan untuk aplikasi (load inertia dengan kalimat sendiri: apa datanya, apa yang dicari.</li>
-    <li>Periksa syarat berlakunya pakem pada data tersebut dan tuliskan alasan pemilihan kaidahnya di tepi pengerjaan.</li>
-    <li>Kerjakan substitusi tahap demi tahap tanpa melompat baris, jaga konsistensi satuan dan tanda pada setiap baris.</li>
-    <li>Tutup dengan uji balik: cocokkan hasil terhadap taksiran awal dan terhadap bunyi pertanyaan semula.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Satu contoh penuh membuka subbab ini: dari situasi contoh penerapan gagasan sizing torsi–kecepatan untuk aplikasi (load inertia diambil kasus yang memuat sizing torsi–kecepatan untuk aplikasi (load inertia, lalu sizing torsi–kecepatan untuk aplikasi (load inertia dikerjakan mengikuti pakem RTD Pt100 linear; termokopel berjangkauan suhu lebih lebar sampai diperoleh hasil yang ditafsirkan maknanya dalam situasi tersebut.</p>
-  <ul>
-    <li>Latihan meniru: selesaikan kasus sejajar dengan mengganti data sizing torsi–kecepatan untuk aplikasi (load inertia dari contoh, tanpa mengubah urutan langkahnya.</li>
-    <li>Latihan mengubah: susun ulang kasusnya sehingga sizing torsi–kecepatan untuk aplikasi (load inertia harus dimulai dari besaran yang berbeda, dan jelaskan penyesuaian langkahnya.</li>
-    <li>Latihan menilai: bandingkan dua pengerjaan yang sama-sama sampai ke jawaban; tentukan mana yang alasannya sah dan tulis dasar penilaiannya.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Ruang lingkup subbab ini ialah pokok judulnya di dalam contoh penerapan gagasan sizing torsi–kecepatan untuk aplikasi (load inertia. Ruang subbab sebelumnya ("Bukti, data, dan contoh pendukung sizing torsi–kecepatan untuk aplikasi (load inertia") dan subbab berikutnya ("Salah tafsir yang lazim mengenai sizing torsi–kecepatan untuk aplikasi (load inertia") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Bukti, data, dan contoh pendukung sizing torsi–kecepatan untuk aplikasi (load inertia" sebagai bekal masuk; tanpa bekal itu, sizing torsi–kecepatan untuk aplikasi (load inertia kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Salah tafsir yang lazim mengenai sizing torsi–kecepatan untuk aplikasi (load inertia", yang memakai pokok ini sebagai langkah awal pengerjaannya. Dalam susunan cabang Kontrol Mekatronika dan Robotika, subbab ini menempati simpul yang menghubungkan contoh penerapan gagasan sizing torsi–kecepatan untuk aplikasi (load inertia dengan pakem aktuator mengubah sinyal kendali menjadi gerak mekanik; menguasainya membuat pakem-pakem tetangga dalam bab ini terbaca sebagai satu kesatuan.</p>
-
-  </details>
-
-  <details>
-  <summary><h3>E. Salah tafsir yang lazim mengenai sizing torsi–kecepatan untuk aplikasi (load inertia</h3></summary>
-
-  <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan sizing torsi–kecepatan untuk aplikasi (load inertia secara tepat dalam rangkaian contoh penerapan gagasan sizing torsi–kecepatan untuk aplikasi (load inertia. Keberhasilan subbab ini tampak ketika pembaca mengerjakan ulang pokok sizing torsi–kecepatan untuk aplikasi (load inertia tanpa membuka contoh dan mampu menyebutkan syarat yang membuat pengerjaannya sah.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok salah tafsir yang lazim mengenai sizing torsi–kecepatan untuk aplikasi (load inertia dalam contoh penerapan gagasan sizing torsi–kecepatan untuk aplikasi (load inertia</li>
-    <li>Kerangka: servo berumpan-balik tertutup; stepper umumnya terbuka; dimensi hitung terkait: strain gauge: faktor gauge ±2 untuk foil logam</li>
-    <li>Fokus bahasan: pengertian dan kedudukan pokok ini dalam babnya</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Pengertian pokok yang dikunci di subbab ini ialah sizing torsi–kecepatan untuk aplikasi (load inertia, dibaca persis dalam pakem kelompok Sensor dan Aktuator: strain gauge: faktor gauge ±2 untuk foil logam. Istilah penyusunnya — sizing torsi–kecepatan untuk aplikasi (load inertia — didefinisikan satu per satu sebelum dipakai, dan istilah yang mirip tetapi berlainan makna ditegaskan batasnya terhadap pokok tetangga di dalam contoh penerapan gagasan sizing torsi–kecepatan untuk aplikasi (load inertia. Notasi serta singkatan ditulis lengkap saat pertama kali muncul (nama besaran, simbol, dan satuannya bila ada), kemudian dipakai secara konsisten sampai akhir bab; lambang yang sama tidak dibiarkan bergeser arti antar subbab.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Rumus tumpuan subbab ini adalah pakem kelompok berikut: LVDT mengukur 0,25 mm sampai 250 mm tanpa gesekan inti. Hubungan itu dipakai hanya setelah syarat pada data terpenuhi, bukan dihafal lepas dari konteks sizing torsi–kecepatan untuk aplikasi (load inertia.</p>
-  <ul>
-    <li>Catat besaran yang diketahui dan yang ditanyakan pada sizing torsi–kecepatan untuk aplikasi (load inertia, lengkap dengan satuan dan tandanya.</li>
-    <li>Tentukan kaidah dari pakem di atas yang syaratnya cocok dengan data; bila syaratnya tidak terpenuhi, kembali ke definisi pada label sebelumnya.</li>
-    <li>Ganti nilai ke dalam rumus selangkah demi selangkah — satu baris untuk satu operasi — supaya titik kekeliruan mudah dilacak.</li>
-    <li>Periksa hasil dengan taksiran kasar dan dengan memasukkannya kembali ke hubungan awal; hasil baru diterima bila kedua pemeriksaan itu lolos.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Contoh yang dikerjakan sampai tuntas memakai sebuah soal terstruktur tentang contoh penerapan gagasan sizing torsi–kecepatan untuk aplikasi (load inertia yang memuat sizing torsi–kecepatan untuk aplikasi (load inertia: diketahui dan ditanyakan ditulis lebih dulu, pakem sinyal standar 4-20 mA kebal gangguan dan putus terdeteksi diterapkan pada sizing torsi–kecepatan untuk aplikasi (load inertia baris demi baris disertai alasan tiap langkah, dan hasil akhirnya ditafsirkan kembali ke bunyi soal — tidak berhenti pada angka.</p>
-  <ul>
-    <li>Soal tiruan: kerjakan kembali contoh dengan data pada sizing torsi–kecepatan untuk aplikasi (load inertia diganti; selesaikan sebelum membuka pembahasan.</li>
-    <li>Soal ubahan: tukar besaran yang ditanyakan pada sizing torsi–kecepatan untuk aplikasi (load inertia, lalu tunjukkan langkah mana yang berubah karenanya.</li>
-    <li>Soal penalaran: periksa pengerjaan teman yang disediakan di subbab ini, temukan baris pertamanya yang keliru, dan perbaiki dengan alasan tertulis.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Subbab ini hanya membahas pokok pada judulnya dalam contoh penerapan gagasan sizing torsi–kecepatan untuk aplikasi (load inertia. Ruang subbab sebelumnya ("Batas keabsahan dan kegagalan model sizing torsi–kecepatan untuk aplikasi (load inertia") dan subbab berikutnya ("Sejarah singkat pemahaman tentang sizing torsi–kecepatan untuk aplikasi (load inertia") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Batas keabsahan dan kegagalan model sizing torsi–kecepatan untuk aplikasi (load inertia" sebagai bekal masuk; tanpa bekal itu, sizing torsi–kecepatan untuk aplikasi (load inertia kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Sejarah singkat pemahaman tentang sizing torsi–kecepatan untuk aplikasi (load inertia", yang memakai pokok ini sebagai langkah awal pengerjaannya. Pada peta cabang Kontrol Mekatronika dan Robotika, pokok ini bertumpu pada pakem encoder inkremental menghitung pulsa; absolut membaca kode posisi dan menjadi prasyarat membaca pakem lain dalam bab yang sama.</p>
+  <p>Melanjutkan pembahasan <em>Standar kelas efisiensi IEC 60034-30-1 (IE1–IE4)</em>, subbab ini menjadi fondasi langsung untuk <em>Pengaruh faktor beban dan faktor daya ($\cos\varphi$)</em>. <em>Sumber:</em> Hughes, A., &amp; Drury, B. (2019). <em>Electric Motors and Drives</em> (5th ed.). Newnes.</p>
 
   <h4>Kesalahan umum</h4>
-  <p>Kekeliruan yang paling sering muncul pada sizing torsi–kecepatan untuk aplikasi (load inertia ialah melompat ke hitungan sebelum memeriksa syarat kaidah yang dipakai (LVDT mengukur 0,25 mm sampai 250 mm tanpa gesekan inti); hasilnya tampak rapi padahal tidak berlaku. Subbab ini menandai titik periksa syarat itu secara eksplisit dan menampilkan satu pengerjaan keliru yang lalu diperbaiki baris demi baris.</p>
+  <p>Menerapkan rumus pangkat tiga ($n^3$) pada beban torsi konstan seperti konveyor atau lift.</p>
 
   </details>
 
   <details>
-  <summary><h3>F. Sejarah singkat pemahaman tentang sizing torsi–kecepatan untuk aplikasi (load inertia</h3></summary>
+  <summary><h3>C. Pengaruh faktor beban dan faktor daya ($\cos\varphi$)</h3></summary>
 
+  <p><strong>Catatan:</strong> Lingkup subbab ini meninjau pengaruh faktor beban dan faktor daya ($\cos\varphi$) dalam konteks efisiensi energi dan kelas ie1–ie4.</p>
   <p><strong>Brief:</strong></p>
 
   <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan sizing torsi–kecepatan untuk aplikasi (load inertia secara tepat dalam rangkaian contoh penerapan gagasan sizing torsi–kecepatan untuk aplikasi (load inertia. Keberhasilan subbab ini tampak ketika pembaca mengerjakan ulang pokok sizing torsi–kecepatan untuk aplikasi (load inertia tanpa membuka contoh dan mampu menyebutkan syarat yang membuat pengerjaannya sah.</p>
+  <p>Pembaca mampu mengevaluasi dampak motor berukuran terlalu besar terhadap penurunan efisiensi dan faktor daya.</p>
 
   <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok sejarah singkat pemahaman tentang sizing torsi–kecepatan untuk aplikasi (load inertia dalam contoh penerapan gagasan sizing torsi–kecepatan untuk aplikasi (load inertia</li>
-    <li>Kerangka: karakteristik statis: linearitas, histeresis, resolusi, sensitivitas; dimensi hitung terkait: servo berumpan-balik tertutup; stepper umumnya terbuka</li>
-    <li>Fokus bahasan: cara memeriksa kebenaran hasil pada pokok ini</li>
-  </ul>
+  <ul><li>Pokok bahasan utama mengenai pengaruh faktor beban dan faktor daya ($\cos\varphi$).</li><li>Verifikasi teknis: ukur arus aktual dan daya nyata saat proses berjalan normal.</li><li>Pencegahan kekeliruan: selalu menggandakan rating motor demi rasa aman berlebih tanpa memikirkan penurunan faktor daya.</li></ul>
 
   <h4>Definisi &amp; notasi</h4>
-  <p>Subbab ini membuka dengan menegaskan arti sizing torsi–kecepatan untuk aplikasi (load inertia sebagaimana dirumuskan pakem kelompok Sensor dan Aktuator: RTD Pt100 linear; termokopel berjangkauan suhu lebih lebar. Istilah penyusunnya — sizing torsi–kecepatan untuk aplikasi (load inertia — didefinisikan satu per satu sebelum dipakai, dan istilah yang mirip tetapi berlainan makna ditegaskan batasnya terhadap pokok tetangga di dalam contoh penerapan gagasan sizing torsi–kecepatan untuk aplikasi (load inertia. Notasi serta singkatan ditulis lengkap saat pertama kali muncul (nama besaran, simbol, dan satuannya bila ada), kemudian dipakai secara konsisten sampai akhir bab; lambang yang sama tidak dibiarkan bergeser arti antar subbab.</p>
+  <p>Faktor daya $\cos\varphi = P / S$ turun drastis bila motor induksi bekerja di bawah $40$–$50\%$ beban penuh.</p>
 
   <h4>Rumus &amp; prosedur</h4>
-  <p>Kaidah hitung yang mengatur sizing torsi–kecepatan untuk aplikasi (load inertia diringkas oleh pakem kelompok berikut: LVDT mengukur 0,25 mm sampai 250 mm tanpa gesekan inti. Subbab ini menurunkan kaidah itu dari definisi, lalu memakainya dalam prosedur baku berikut.</p>
-  <ul>
-    <li>Berangkat dari definisi sizing torsi–kecepatan untuk aplikasi (load inertia pada label sebelumnya, tuliskan hubungan yang menghubungkan besaran diketahui dengan yang ditanyakan.</li>
-    <li>Susun data ke bentuk yang diminta kaidah (samakan satuan, rapikan tanda, kelompokkan suku sejenis bila ada).</li>
-    <li>Jalankan prosedur baris demi baris; di setiap pergantian baris, sebutkan kaidah yang dipakai agar pengerjaan dapat diaudit.</li>
-    <li>Nilai hasil dengan dua cara: taksiran kewajaran dan pengerjaan balik dari jawaban menuju data awal.</li>
-  </ul>
+  <p>1. Ukur arus aktual dan daya nyata saat proses berjalan normal; 2. Hitung rasio beban $LF = P_{\text{aktual}}/P_{\text{rated}}$; 3. Evaluasi penggantian ke ukuran lebih sesuai bila $LF < 0{,}4$ secara permanen.</p>
 
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh terpandu pada subbab ini menuntaskan satu kasus sizing torsi–kecepatan untuk aplikasi (load inertia dari awal sampai akhir: rumusan soal, penerapan pakem karakteristik statis: linearitas, histeresis, resolusi, sensitivitas pada sizing torsi–kecepatan untuk aplikasi (load inertia, sampai penafsiran hasil — setiap baris hitungan diberi keterangan kaidah yang sedang dipakai.</p>
-  <ul>
-    <li>Kerjakan soal dengan pola contoh tetapi data sizing torsi–kecepatan untuk aplikasi (load inertia yang baru; kunci hanya memuat hasil akhir, jadi langkah harus ditulis lengkap.</li>
-    <li>Buat satu soal setara tentang sizing torsi–kecepatan untuk aplikasi (load inertia dari konteks bab ini, tukarkan dengan pembaca lain, dan nilai pengerjaannya memakai daftar periksa subbab ini.</li>
-    <li>Tutup subbab dengan satu soal campuran yang memadukan subbab ini dengan subbab sebelumnya dalam bab yang sama.</li>
-  </ul>
+  <p>Motor 30 kW dipasang untuk beban kontinu hanya 9 kW ($LF=0{,}30$). Mengapa kondisi ini merugikan instalasi listrik pabrik? <em>Kunci singkat:</em> Rugi inti relatif tetap tinggi, efisiensi turun, dan faktor daya rendah menambah arus reaktif saluran.</p>
 
   <h4>Batas Cakupan</h4>
-  <p>Ruang lingkup subbab ini ialah pokok judulnya di dalam contoh penerapan gagasan sizing torsi–kecepatan untuk aplikasi (load inertia. Ruang subbab sebelumnya ("Salah tafsir yang lazim mengenai sizing torsi–kecepatan untuk aplikasi (load inertia") dan subbab berikutnya ("Perbandingan dengan pendekatan lain dalam sizing torsi–kecepatan untuk aplikasi (load inertia") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
+  <p>Tidak mencakup perancangan bank kapasitor otomatis (APFC) gardu pabrik.</p>
 
   <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Salah tafsir yang lazim mengenai sizing torsi–kecepatan untuk aplikasi (load inertia" sebagai bekal masuk; tanpa bekal itu, sizing torsi–kecepatan untuk aplikasi (load inertia kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Perbandingan dengan pendekatan lain dalam sizing torsi–kecepatan untuk aplikasi (load inertia", yang memakai pokok ini sebagai langkah awal pengerjaannya. Kedudukan subbab ini pada cabang Kontrol Mekatronika dan Robotika ditopang oleh pakem aktuator mengubah sinyal kendali menjadi gerak mekanik; dari simpul itulah jalur belajar diteruskan ke pokok lain yang memakai hasil sizing torsi–kecepatan untuk aplikasi (load inertia sebagai bahan mentahnya.</p>
+  <p>Melanjutkan pembahasan <em>Penghematan energi beban torsi kuadratik dengan VFD</em>, subbab ini menjadi fondasi langsung untuk <em>Audit rugi energi pada transmisi dan pengereman mekanik</em>. <em>Sumber:</em> Hughes, A., &amp; Drury, B. (2019). <em>Electric Motors and Drives</em> (5th ed.). Newnes.</p>
+
+  <h4>Kesalahan umum</h4>
+  <p>Selalu menggandakan rating motor demi rasa aman berlebih tanpa memikirkan penurunan faktor daya.</p>
 
   </details>
 
   <details>
-  <summary><h3>G. Perbandingan dengan pendekatan lain dalam sizing torsi–kecepatan untuk aplikasi (load inertia</h3></summary>
+  <summary><h3>D. Audit rugi energi pada transmisi dan pengereman mekanik</h3></summary>
 
+  <p><strong>Catatan:</strong> Lingkup subbab ini meninjau audit rugi energi pada transmisi dan pengereman mekanik dalam konteks efisiensi energi dan kelas ie1–ie4.</p>
   <p><strong>Brief:</strong></p>
 
   <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan sizing torsi–kecepatan untuk aplikasi (load inertia secara tepat dalam rangkaian contoh penerapan gagasan sizing torsi–kecepatan untuk aplikasi (load inertia. Pada akhir subbab, pembaca sanggup membedakan sizing torsi–kecepatan untuk aplikasi (load inertia dari pokok tetangga dalam bab yang sama dan memilih pendekatan yang tepat untuk masing-masing di dalam contoh penerapan gagasan sizing torsi–kecepatan untuk aplikasi (load inertia.</p>
+  <p>Pembaca mampu mengidentifikasi titik pemborosan daya di luar motor seperti sabuk selip dan pengereman berulang.</p>
 
   <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok perbandingan dengan pendekatan lain dalam sizing torsi–kecepatan untuk aplikasi (load inertia dalam contoh penerapan gagasan sizing torsi–kecepatan untuk aplikasi (load inertia</li>
-    <li>Kerangka: sinyal standar 4-20 mA kebal gangguan dan putus terdeteksi; dimensi hitung terkait: RTD Pt100 linear; termokopel berjangkauan suhu lebih lebar</li>
-    <li>Fokus bahasan: batas penggunaannya di luar konteks bab ini</li>
-  </ul>
+  <ul><li>Pokok bahasan utama mengenai audit rugi energi pada transmisi dan pengereman mekanik.</li><li>Verifikasi teknis: kalikan efisiensi tiap elemen sepanjang rantai daya.</li><li>Pencegahan kekeliruan: berfokus mengejar tambahan 1% efisiensi motor sambil membiarkan gearbox worm membuang 40% energi sebagai panas.</li></ul>
 
   <h4>Definisi &amp; notasi</h4>
-  <p>Definisi kerja yang dipakai sejak subbab ini: sizing torsi–kecepatan untuk aplikasi (load inertia dipahami mengikuti pakem kelompok Sensor dan Aktuator — aktuator mengubah sinyal kendali menjadi gerak mekanik. Istilah penyusunnya — sizing torsi–kecepatan untuk aplikasi (load inertia — didefinisikan satu per satu sebelum dipakai, dan istilah yang mirip tetapi berlainan makna ditegaskan batasnya terhadap pokok tetangga di dalam contoh penerapan gagasan sizing torsi–kecepatan untuk aplikasi (load inertia. Notasi serta singkatan ditulis lengkap saat pertama kali muncul (nama besaran, simbol, dan satuannya bila ada), kemudian dipakai secara konsisten sampai akhir bab; lambang yang sama tidak dibiarkan bergeser arti antar subbab.</p>
+  <p>Efisiensi sistem total $\eta_{\text{sys}} = \eta_{\text{drive}} \times \eta_{\text{motor}} \times \eta_{\text{transmisi}}$.</p>
 
   <h4>Rumus &amp; prosedur</h4>
-  <p>Prosedur pada sizing torsi–kecepatan untuk aplikasi (load inertia bertumpu pada pakem kelompok ini: strain gauge: faktor gauge ±2 untuk foil logam. Setiap pemakaiannya ditulis sebagai urutan langkah yang dapat diperiksa ulang oleh pembaca lain.</p>
-  <ul>
-    <li>Tulis ulang soal sizing torsi–kecepatan untuk aplikasi (load inertia dengan kalimat sendiri: apa datanya, apa yang dicari.</li>
-    <li>Periksa syarat berlakunya pakem pada data tersebut dan tuliskan alasan pemilihan kaidahnya di tepi pengerjaan.</li>
-    <li>Kerjakan substitusi tahap demi tahap tanpa melompat baris, jaga konsistensi satuan dan tanda pada setiap baris.</li>
-    <li>Tutup dengan uji balik: cocokkan hasil terhadap taksiran awal dan terhadap bunyi pertanyaan semula.</li>
-  </ul>
+  <p>1. Kalikan efisiensi tiap elemen sepanjang rantai daya; 2. Cari mata rantai dengan efisiensi terendah (sering kali gearbox worm atau katup throttling); 3. Kuantifikasi potensi perbaikan per tahun.</p>
 
   <h4>Contoh &amp; latihan</h4>
-  <p>Satu contoh penuh membuka subbab ini: dari situasi contoh penerapan gagasan sizing torsi–kecepatan untuk aplikasi (load inertia diambil kasus yang memuat sizing torsi–kecepatan untuk aplikasi (load inertia, lalu sizing torsi–kecepatan untuk aplikasi (load inertia dikerjakan mengikuti pakem encoder inkremental menghitung pulsa; absolut membaca kode posisi sampai diperoleh hasil yang ditafsirkan maknanya dalam situasi tersebut.</p>
-  <ul>
-    <li>Latihan meniru: selesaikan kasus sejajar dengan mengganti data sizing torsi–kecepatan untuk aplikasi (load inertia dari contoh, tanpa mengubah urutan langkahnya.</li>
-    <li>Latihan mengubah: susun ulang kasusnya sehingga sizing torsi–kecepatan untuk aplikasi (load inertia harus dimulai dari besaran yang berbeda, dan jelaskan penyesuaian langkahnya.</li>
-    <li>Latihan menilai: bandingkan dua pengerjaan yang sama-sama sampai ke jawaban; tentukan mana yang alasannya sah dan tulis dasar penilaiannya.</li>
-  </ul>
+  <p>Sistem memakai VFD ($\eta=0{,}97$), motor IE3 ($\eta=0{,}92$), dan gearbox worm ($\eta=0{,}58$). Hitung efisiensi sistem total. <em>Kunci singkat:</em> $\eta_{\text{sys}} = 0{,}97 \times 0{,}92 \times 0{,}58 \approx 51{,}8\%$.</p>
 
   <h4>Batas Cakupan</h4>
-  <p>Subbab ini hanya membahas pokok pada judulnya dalam contoh penerapan gagasan sizing torsi–kecepatan untuk aplikasi (load inertia. Ruang subbab sebelumnya ("Sejarah singkat pemahaman tentang sizing torsi–kecepatan untuk aplikasi (load inertia") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
+  <p>Tidak membahas audit kebocoran udara terkompresi pabrik.</p>
 
   <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Sejarah singkat pemahaman tentang sizing torsi–kecepatan untuk aplikasi (load inertia" sebagai bekal masuk; tanpa bekal itu, sizing torsi–kecepatan untuk aplikasi (load inertia kehilangan titik berangkatnya. Sebagai subbab penutup bab, pokok ini merangkum bekal contoh penerapan gagasan sizing torsi–kecepatan untuk aplikasi (load inertia untuk dipakai pada bab berikutnya, "Contoh penerapan gagasan pemilihan dalam keluarga motor listrik (stepper versus servo". Dalam susunan cabang Kontrol Mekatronika dan Robotika, subbab ini menempati simpul yang menghubungkan contoh penerapan gagasan sizing torsi–kecepatan untuk aplikasi (load inertia dengan pakem servo berumpan-balik tertutup; stepper umumnya terbuka; menguasainya membuat pakem-pakem tetangga dalam bab ini terbaca sebagai satu kesatuan.</p>
+  <p>Melanjutkan pembahasan <em>Pengaruh faktor beban dan faktor daya ($\cos\varphi$)</em>, subbab ini menjadi fondasi langsung untuk <em>Perhitungan payback period penggantian motor efisiensi tinggi</em>. <em>Sumber:</em> Hughes, A., &amp; Drury, B. (2019). <em>Electric Motors and Drives</em> (5th ed.). Newnes.</p>
+
+  <h4>Kesalahan umum</h4>
+  <p>Berfokus mengejar tambahan 1% efisiensi motor sambil membiarkan gearbox worm membuang 40% energi sebagai panas.</p>
+
+  </details>
+
+  <details>
+  <summary><h3>E. Perhitungan payback period penggantian motor efisiensi tinggi</h3></summary>
+
+  <p><strong>Catatan:</strong> Lingkup subbab ini meninjau perhitungan payback period penggantian motor efisiensi tinggi dalam konteks efisiensi energi dan kelas ie1–ie4.</p>
+  <p><strong>Brief:</strong></p>
+
+  <h4>Tujuan</h4>
+  <p>Pembaca mampu menentukan kelayakan finansial retrofit motor IE1 ke IE3/IE4 atau penambahan VFD.</p>
+
+  <h4>Poin bahasan</h4>
+  <ul><li>Pokok bahasan utama mengenai perhitungan payback period penggantian motor efisiensi tinggi.</li><li>Verifikasi teknis: hitung selisih harga beli dan biaya instalasi $\Delta C$.</li><li>Pencegahan kekeliruan: lupa memasukkan biaya pemasangan ulang mekanik dan penyelarasan poros (alignment) dalam total investasi retrofit.</li></ul>
+
+  <h4>Definisi &amp; notasi</h4>
+  <p>Periode balik modal sederhana $PB = \Delta C_{\text{investasi}} / \Delta C_{\text{energi/tahun}}$ (dalam tahun).</p>
+
+  <h4>Rumus &amp; prosedur</h4>
+  <p>1. Hitung selisih harga beli dan biaya instalasi $\Delta C$; 2. Kalikan penghematan kW dengan jam kerja tahunan dan tarif listrik; 3. Evaluasi apakah $PB$ berada di bawah batas kebijakan pabrik (umumnya 2–3 tahun).</p>
+
+  <h4>Contoh &amp; latihan</h4>
+  <p>Selisih biaya upgrade ke motor IE3 adalah Rp4.000.000 dengan penghematan daya $0{,}5$ kW selama $5.000$ jam/tahun pada tarif Rp1.500/kWh. Hitung payback sederhana. <em>Kunci singkat:</em> Hemat Rp3.750.000/thn; $PB \approx 1{,}07$ tahun.</p>
+
+  <h4>Batas Cakupan</h4>
+  <p>Tidak mencakup skema insentif efisiensi energi pemerintah atau pajak karbon.</p>
+
+  <h4>Keterkaitan</h4>
+  <p>Melanjutkan pembahasan <em>Audit rugi energi pada transmisi dan pengereman mekanik</em>, subbab ini menjadi fondasi langsung untuk <em>Metode pendinginan IC411, IC416, dan IC01 menurut IEC</em>. <em>Sumber:</em> IEC 60034-1:2022 (Ed. 14.0, <em>Rotating electrical machines — Part 1: Rating and performance</em>).</p>
+
+  <h4>Kesalahan umum</h4>
+  <p>Lupa memasukkan biaya pemasangan ulang mekanik dan penyelarasan poros (alignment) dalam total investasi retrofit.</p>
 
   </details>
 
 </details>
 
 <details>
-<summary><h2>Bab 12: Contoh penerapan gagasan pemilihan dalam keluarga motor listrik (stepper versus servo</h2></summary>
+<summary><h2>Bab 12: Pendinginan dan derating ketinggian</h2></summary>
 
-<p><em>Konteks bab:</em> Di dalam susunan buku, bab ini termasuk kelompok bahasan buku "Motor Listrik untuk Mesin: AC, BLDC, Servo, dan Stepper" (Bidang Teknik Mesin, cabang Kontrol Mekatronika dan Robotika, kelompok Sensor dan Aktuator). Isi bab bergerak melalui pengertian pemilihan dalam keluarga motor listrik (stepper versus servo dan kedudukannya dalam bab ini; Besaran penentu dan hubungan dasar pemilihan dalam keluarga motor listrik (stepper versus servo; Bukti, data, dan contoh pendukung pemilihan dalam keluarga motor listrik (stepper versus servo; Pertanyaan terbuka terkait pemilihan dalam keluarga motor listrik (stepper versus servo. Uraian lengkapnya mengikuti Batas Cakupan buku yang tertulis pada awal berkas, dengan contoh penerapan gagasan pemilihan dalam keluarga motor listrik (stepper versus servo sebagai benang merah bahasannya.</p>
+<p><strong>Catatan:</strong> Bab ini membahas Pendinginan dan derating ketinggian secara runtut melalui: Metode pendinginan IC411, IC416, dan IC01 menurut IEC, Kelas isolasi B, F, dan H serta batas kenaikan suhu, Derating suhu ambien dan ketinggian lokasi instalasi, Tingkat proteksi debu dan air (IP Rating), Resistansi termal dan konstanta waktu pemanasan motor. Seluruh rumus dan contoh mengacu pada standar IEC/ISO dan literatur penggerak mesin baku.</p>
 
   <details>
-  <summary><h3>A. Pengertian pemilihan dalam keluarga motor listrik (stepper versus servo dan kedudukannya dalam bab ini</h3></summary>
+  <summary><h3>A. Metode pendinginan IC411, IC416, dan IC01 menurut IEC</h3></summary>
 
+  <p><strong>Catatan:</strong> Lingkup subbab ini meninjau metode pendinginan ic411, ic416, dan ic01 menurut iec dalam konteks pendinginan dan derating ketinggian.</p>
   <p><strong>Brief:</strong></p>
 
   <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan pemilihan dalam keluarga motor listrik (stepper versus servo secara tepat dalam rangkaian contoh penerapan gagasan pemilihan dalam keluarga motor listrik (stepper versus servo. Keberhasilan subbab ini tampak ketika pembaca mengerjakan ulang pokok pemilihan dalam keluarga motor listrik (stepper versus servo tanpa membuka contoh dan mampu menyebutkan syarat yang membuat pengerjaannya sah.</p>
+  <p>Pembaca mampu memilih sistem pendinginan motor yang sesuai saat dioperasikan pada kecepatan rendah atau beban berat.</p>
 
   <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok pengertian pemilihan dalam keluarga motor listrik (stepper versus servo dalam contoh penerapan gagasan pemilihan dalam keluarga motor listrik (stepper versus servo</li>
-    <li>Pokok kedudukannya dalam bab ini pada subbab ini</li>
-    <li>Kerangka: strain gauge: faktor gauge ±2 untuk foil logam; dimensi hitung terkait: LVDT mengukur 0,25 mm sampai 250 mm tanpa gesekan inti</li>
-    <li>Fokus bahasan: pengertian dan kedudukan pokok ini dalam babnya</li>
-  </ul>
+  <ul><li>Pokok bahasan utama mengenai metode pendinginan ic411, ic416, dan ic01 menurut iec.</li><li>Verifikasi teknis: evaluasi apakah motor sering bekerja di bawah 50% kecepatan nominal dengan torsi tinggi.</li><li>Pencegahan kekeliruan: mengasumsikan motor VFD dapat berjalan 5 Hz torsi 100% terus-menerus tanpa kipas bantu terpisah.</li></ul>
 
   <h4>Definisi &amp; notasi</h4>
-  <p>Definisi kerja yang dipakai sejak subbab ini: pemilihan dalam keluarga motor listrik (stepper versus servo dipahami mengikuti pakem kelompok Sensor dan Aktuator — servo berumpan-balik tertutup; stepper umumnya terbuka. Istilah penyusunnya — pemilihan dalam keluarga motor listrik (stepper versus servo — didefinisikan satu per satu sebelum dipakai, dan istilah yang mirip tetapi berlainan makna ditegaskan batasnya terhadap pokok tetangga di dalam contoh penerapan gagasan pemilihan dalam keluarga motor listrik (stepper versus servo. Notasi serta singkatan ditulis lengkap saat pertama kali muncul (nama besaran, simbol, dan satuannya bila ada), kemudian dipakai secara konsisten sampai akhir bab; lambang yang sama tidak dibiarkan bergeser arti antar subbab.</p>
+  <p>IC411 (TEFC, kipas terpasang di poros), IC416 (kipas bantu listrik independen), IC410 (tanpa kipas, konveksi alami).</p>
 
   <h4>Rumus &amp; prosedur</h4>
-  <p>Prosedur pada pemilihan dalam keluarga motor listrik (stepper versus servo bertumpu pada pakem kelompok ini: encoder inkremental menghitung pulsa; absolut membaca kode posisi. Setiap pemakaiannya ditulis sebagai urutan langkah yang dapat diperiksa ulang oleh pembaca lain.</p>
-  <ul>
-    <li>Tulis ulang soal pemilihan dalam keluarga motor listrik (stepper versus servo dengan kalimat sendiri: apa datanya, apa yang dicari.</li>
-    <li>Periksa syarat berlakunya pakem pada data tersebut dan tuliskan alasan pemilihan kaidahnya di tepi pengerjaan.</li>
-    <li>Kerjakan substitusi tahap demi tahap tanpa melompat baris, jaga konsistensi satuan dan tanda pada setiap baris.</li>
-    <li>Tutup dengan uji balik: cocokkan hasil terhadap taksiran awal dan terhadap bunyi pertanyaan semula.</li>
-  </ul>
+  <p>1. Evaluasi apakah motor sering bekerja di bawah 50% kecepatan nominal dengan torsi tinggi; 2. Jika kipas poros IC411 melambat, aliran udara turun tajam; 3. Tambahkan forced ventilation IC416 untuk operasi torsi penuh kecepatan rendah.</p>
 
   <h4>Contoh &amp; latihan</h4>
-  <p>Satu contoh penuh membuka subbab ini: dari situasi contoh penerapan gagasan pemilihan dalam keluarga motor listrik (stepper versus servo diambil kasus yang memuat pemilihan dalam keluarga motor listrik (stepper versus servo, lalu pemilihan dalam keluarga motor listrik (stepper versus servo dikerjakan mengikuti pakem aktuator mengubah sinyal kendali menjadi gerak mekanik sampai diperoleh hasil yang ditafsirkan maknanya dalam situasi tersebut.</p>
-  <ul>
-    <li>Latihan meniru: selesaikan kasus sejajar dengan mengganti data pemilihan dalam keluarga motor listrik (stepper versus servo dari contoh, tanpa mengubah urutan langkahnya.</li>
-    <li>Latihan mengubah: susun ulang kasusnya sehingga pemilihan dalam keluarga motor listrik (stepper versus servo harus dimulai dari besaran yang berbeda, dan jelaskan penyesuaian langkahnya.</li>
-    <li>Latihan menilai: bandingkan dua pengerjaan yang sama-sama sampai ke jawaban; tentukan mana yang alasannya sah dan tulis dasar penilaiannya.</li>
-  </ul>
+  <p>Motor induksi IC411 dijalankan terus-menerus pada 15 Hz dengan torsi penuh untuk menggerakkan mixer kental. Apa risiko termal utamanya? <em>Kunci singkat:</em> Aliran udara kipas poros turun drastis sehingga motor overheat; perlu IC416 atau derating torsi.</p>
 
   <h4>Batas Cakupan</h4>
-  <p>Ruang lingkup subbab ini ialah pokok judulnya di dalam contoh penerapan gagasan pemilihan dalam keluarga motor listrik (stepper versus servo. Ruang subbab berikutnya ("Besaran penentu dan hubungan dasar pemilihan dalam keluarga motor listrik (stepper versus servo") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
+  <p>Tidak membahas motor berpendingin cairan (water jacket) khusus spindle CNC besar.</p>
 
   <h4>Keterkaitan</h4>
-  <p>Sebagai subbab pembuka, pemilihan dalam keluarga motor listrik (stepper versus servo meletakkan bekal bagi seluruh rangkaian contoh penerapan gagasan pemilihan dalam keluarga motor listrik (stepper versus servo. Ke depan, hasilnya diteruskan ke "Besaran penentu dan hubungan dasar pemilihan dalam keluarga motor listrik (stepper versus servo", yang memakai pokok ini sebagai langkah awal pengerjaannya. Dalam susunan cabang Kontrol Mekatronika dan Robotika, subbab ini menempati simpul yang menghubungkan contoh penerapan gagasan pemilihan dalam keluarga motor listrik (stepper versus servo dengan pakem strain gauge: faktor gauge ±2 untuk foil logam; menguasainya membuat pakem-pakem tetangga dalam bab ini terbaca sebagai satu kesatuan.</p>
-
-  </details>
-
-  <details>
-  <summary><h3>B. Besaran penentu dan hubungan dasar pemilihan dalam keluarga motor listrik (stepper versus servo</h3></summary>
-
-  <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan pemilihan dalam keluarga motor listrik (stepper versus servo secara tepat dalam rangkaian contoh penerapan gagasan pemilihan dalam keluarga motor listrik (stepper versus servo. Keberhasilan subbab ini tampak ketika pembaca mengerjakan ulang pokok pemilihan dalam keluarga motor listrik (stepper versus servo tanpa membuka contoh dan mampu menyebutkan syarat yang membuat pengerjaannya sah.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok besaran penentu dalam contoh penerapan gagasan pemilihan dalam keluarga motor listrik (stepper versus servo</li>
-    <li>Pokok hubungan dasar pemilihan dalam keluarga motor listrik (stepper versus servo pada subbab ini</li>
-    <li>Kerangka: strain gauge: faktor gauge ±2 untuk foil logam; kerangka kerja terkait: LVDT mengukur 0,25 mm sampai 250 mm tanpa gesekan inti</li>
-    <li>Fokus bahasan: besaran penentu hasil pada pokok ini</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Pengertian pokok yang dikunci di subbab ini ialah pemilihan dalam keluarga motor listrik (stepper versus servo, dibaca persis dalam pakem kelompok Sensor dan Aktuator: servo berumpan-balik tertutup; stepper umumnya terbuka. Unsur istilah yang menyusunnya (pemilihan dalam keluarga motor listrik (stepper versus servo) diurai lebih dulu, sebab kekeliruan pada contoh penerapan gagasan pemilihan dalam keluarga motor listrik (stepper versus servo umumnya berawal dari istilah yang tertukar. Setiap lambang diperkenalkan bersama nama besaran dan satuannya, lalu dipertahankan maknanya sampai bab berakhir.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Rumus tumpuan subbab ini adalah pakem kelompok berikut: strain gauge: faktor gauge ±2 untuk foil logam. Hubungan itu dipakai hanya setelah syarat pada data terpenuhi, bukan dihafal lepas dari konteks pemilihan dalam keluarga motor listrik (stepper versus servo.</p>
-  <ul>
-    <li>Catat besaran yang diketahui dan yang ditanyakan pada pemilihan dalam keluarga motor listrik (stepper versus servo, lengkap dengan satuan dan tandanya.</li>
-    <li>Tentukan kaidah dari pakem di atas yang syaratnya cocok dengan data; bila syaratnya tidak terpenuhi, kembali ke definisi pada label sebelumnya.</li>
-    <li>Ganti nilai ke dalam rumus selangkah demi selangkah — satu baris untuk satu operasi — supaya titik kekeliruan mudah dilacak.</li>
-    <li>Periksa hasil dengan taksiran kasar dan dengan memasukkannya kembali ke hubungan awal; hasil baru diterima bila kedua pemeriksaan itu lolos.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Contoh yang dikerjakan sampai tuntas memakai sebuah soal terstruktur tentang contoh penerapan gagasan pemilihan dalam keluarga motor listrik (stepper versus servo yang memuat pemilihan dalam keluarga motor listrik (stepper versus servo: diketahui dan ditanyakan ditulis lebih dulu, pakem aktuator mengubah sinyal kendali menjadi gerak mekanik diterapkan pada pemilihan dalam keluarga motor listrik (stepper versus servo baris demi baris disertai alasan tiap langkah, dan hasil akhirnya ditafsirkan kembali ke bunyi soal — tidak berhenti pada angka.</p>
-  <ul>
-    <li>Soal tiruan: kerjakan kembali contoh dengan data pada pemilihan dalam keluarga motor listrik (stepper versus servo diganti; selesaikan sebelum membuka pembahasan.</li>
-    <li>Soal ubahan: tukar besaran yang ditanyakan pada pemilihan dalam keluarga motor listrik (stepper versus servo, lalu tunjukkan langkah mana yang berubah karenanya.</li>
-    <li>Soal penalaran: periksa pengerjaan teman yang disediakan di subbab ini, temukan baris pertamanya yang keliru, dan perbaiki dengan alasan tertulis.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Di sini contoh penerapan gagasan pemilihan dalam keluarga motor listrik (stepper versus servo dibatasi pada pokok judul subbab ini saja. Ruang subbab sebelumnya ("Pengertian pemilihan dalam keluarga motor listrik (stepper versus servo dan kedudukannya dalam bab ini") dan subbab berikutnya ("Bukti, data, dan contoh pendukung pemilihan dalam keluarga motor listrik (stepper versus servo") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Pengertian pemilihan dalam keluarga motor listrik (stepper versus servo dan kedudukannya dalam bab ini" sebagai bekal masuk; tanpa bekal itu, pemilihan dalam keluarga motor listrik (stepper versus servo kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Bukti, data, dan contoh pendukung pemilihan dalam keluarga motor listrik (stepper versus servo", yang memakai pokok ini sebagai langkah awal pengerjaannya. Pada peta cabang Kontrol Mekatronika dan Robotika, pokok ini bertumpu pada pakem karakteristik statis: linearitas, histeresis, resolusi, sensitivitas dan menjadi prasyarat membaca pakem lain dalam bab yang sama.</p>
+  <p>Melanjutkan pembahasan <em>Perhitungan payback period penggantian motor efisiensi tinggi</em>, subbab ini menjadi fondasi langsung untuk <em>Kelas isolasi B, F, dan H serta batas kenaikan suhu</em>. <em>Sumber:</em> IEC 60034-1:2022 (Ed. 14.0, <em>Rotating electrical machines — Part 1: Rating and performance</em>).</p>
 
   <h4>Kesalahan umum</h4>
-  <p>Kekeliruan yang paling sering muncul pada pemilihan dalam keluarga motor listrik (stepper versus servo ialah melompat ke hitungan sebelum memeriksa syarat kaidah yang dipakai (strain gauge: faktor gauge ±2 untuk foil logam); hasilnya tampak rapi padahal tidak berlaku. Subbab ini menandai titik periksa syarat itu secara eksplisit dan menampilkan satu pengerjaan keliru yang lalu diperbaiki baris demi baris.</p>
+  <p>Mengasumsikan motor VFD dapat berjalan 5 Hz torsi 100% terus-menerus tanpa kipas bantu terpisah.</p>
 
   </details>
 
   <details>
-  <summary><h3>C. Bukti, data, dan contoh pendukung pemilihan dalam keluarga motor listrik (stepper versus servo</h3></summary>
+  <summary><h3>B. Kelas isolasi B, F, dan H serta batas kenaikan suhu</h3></summary>
 
+  <p><strong>Catatan:</strong> Lingkup subbab ini meninjau kelas isolasi b, f, dan h serta batas kenaikan suhu dalam konteks pendinginan dan derating ketinggian.</p>
   <p><strong>Brief:</strong></p>
 
   <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan pemilihan dalam keluarga motor listrik (stepper versus servo secara tepat dalam rangkaian contoh penerapan gagasan pemilihan dalam keluarga motor listrik (stepper versus servo. Tujuan ini terukur dari langkah tertulis yang lengkap pada soal setara mengenai pemilihan dalam keluarga motor listrik (stepper versus servo — bukan dari jawaban akhir yang ditebak tanpa alasan.</p>
+  <p>Pembaca mampu menghubungkan kelas isolasi lilitan stator dengan margin umur pakai termal isolasi.</p>
 
   <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok bukti dalam contoh penerapan gagasan pemilihan dalam keluarga motor listrik (stepper versus servo</li>
-    <li>Pokok data pada subbab ini</li>
-    <li>Pokok dan contoh pendukung pemilihan dalam keluarga motor listrik (stepper versus servo pada subbab ini</li>
-    <li>Kerangka: RTD Pt100 linear; termokopel berjangkauan suhu lebih lebar; kerangka kerja terkait: servo berumpan-balik tertutup; stepper umumnya terbuka</li>
-    <li>Fokus bahasan: kesalahan tafsir yang paling sering muncul pada pokok ini</li>
-  </ul>
+  <ul><li>Pokok bahasan utama mengenai kelas isolasi b, f, dan h serta batas kenaikan suhu.</li><li>Verifikasi teknis: identifikasi kelas isolasi dan kelas kenaikan suhu ($\Delta T$) pada pelat nama.</li><li>Pencegahan kekeliruan: mengabaikan suhu ambien di dalam ruang mesin tertutup yang mencapai $50$–$55^\circ\text{C}$ saat musim kemarau.</li></ul>
 
   <h4>Definisi &amp; notasi</h4>
-  <p>Subbab ini membuka dengan menegaskan arti pemilihan dalam keluarga motor listrik (stepper versus servo sebagaimana dirumuskan pakem kelompok Sensor dan Aktuator: servo berumpan-balik tertutup; stepper umumnya terbuka. Istilah penyusunnya — pemilihan dalam keluarga motor listrik (stepper versus servo — didefinisikan satu per satu sebelum dipakai, dan istilah yang mirip tetapi berlainan makna ditegaskan batasnya terhadap pokok tetangga di dalam contoh penerapan gagasan pemilihan dalam keluarga motor listrik (stepper versus servo. Notasi serta singkatan ditulis lengkap saat pertama kali muncul (nama besaran, simbol, dan satuannya bila ada), kemudian dipakai secara konsisten sampai akhir bab; lambang yang sama tidak dibiarkan bergeser arti antar subbab.</p>
+  <p>Batas suhu maksimum isolasi: Kelas B ($130^\circ\text{C}$), Kelas F ($155^\circ\text{C}$), Kelas H ($180^\circ\text{C}$) pada ambien $40^\circ\text{C}$.</p>
 
   <h4>Rumus &amp; prosedur</h4>
-  <p>Kaidah hitung yang mengatur pemilihan dalam keluarga motor listrik (stepper versus servo diringkas oleh pakem kelompok berikut: strain gauge: faktor gauge ±2 untuk foil logam. Subbab ini menurunkan kaidah itu dari definisi, lalu memakainya dalam prosedur baku berikut.</p>
-  <ul>
-    <li>Berangkat dari definisi pemilihan dalam keluarga motor listrik (stepper versus servo pada label sebelumnya, tuliskan hubungan yang menghubungkan besaran diketahui dengan yang ditanyakan.</li>
-    <li>Susun data ke bentuk yang diminta kaidah (samakan satuan, rapikan tanda, kelompokkan suku sejenis bila ada).</li>
-    <li>Jalankan prosedur baris demi baris; di setiap pergantian baris, sebutkan kaidah yang dipakai agar pengerjaan dapat diaudit.</li>
-    <li>Nilai hasil dengan dua cara: taksiran kewajaran dan pengerjaan balik dari jawaban menuju data awal.</li>
-  </ul>
+  <p>1. Identifikasi kelas isolasi dan kelas kenaikan suhu ($\Delta T$) pada pelat nama; 2. Jaga margin termal (motor kelas F yang dirancang untuk kenaikan suhu kelas B lebih awet); 3. Ingat aturan praktis: setiap kenaikan $10^\circ\text{C}$ di atas batas memotong umur isolasi setengahnya.</p>
 
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh terpandu pada subbab ini menuntaskan satu kasus pemilihan dalam keluarga motor listrik (stepper versus servo dari awal sampai akhir: rumusan soal, penerapan pakem aktuator mengubah sinyal kendali menjadi gerak mekanik pada pemilihan dalam keluarga motor listrik (stepper versus servo, sampai penafsiran hasil — setiap baris hitungan diberi keterangan kaidah yang sedang dipakai.</p>
-  <ul>
-    <li>Kerjakan soal dengan pola contoh tetapi data pemilihan dalam keluarga motor listrik (stepper versus servo yang baru; kunci hanya memuat hasil akhir, jadi langkah harus ditulis lengkap.</li>
-    <li>Buat satu soal setara tentang pemilihan dalam keluarga motor listrik (stepper versus servo dari konteks bab ini, tukarkan dengan pembaca lain, dan nilai pengerjaannya memakai daftar periksa subbab ini.</li>
-    <li>Tutup subbab dengan satu soal campuran yang memadukan subbab ini dengan subbab sebelumnya dalam bab yang sama.</li>
-  </ul>
+  <p>Motor isolasi kelas F dijalankan dengan suhu hot-spot aktual $165^\circ\text{C}$ ($10^\circ\text{C}$ di atas batas). Bagaimana dampaknya terhadap umur isolasi? <em>Kunci singkat:</em> Umur pakai isolasi turun kira-kira menjadi $50\%$ dari umur desain.</p>
 
   <h4>Batas Cakupan</h4>
-  <p>Ruang lingkup subbab ini ialah pokok judulnya di dalam contoh penerapan gagasan pemilihan dalam keluarga motor listrik (stepper versus servo. Ruang subbab sebelumnya ("Besaran penentu dan hubungan dasar pemilihan dalam keluarga motor listrik (stepper versus servo") dan subbab berikutnya ("Pertanyaan terbuka terkait pemilihan dalam keluarga motor listrik (stepper versus servo") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
+  <p>Tidak membahas analisis Arrhenius kimiawi pernis isolasi tingkat lanjut.</p>
 
   <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Besaran penentu dan hubungan dasar pemilihan dalam keluarga motor listrik (stepper versus servo" sebagai bekal masuk; tanpa bekal itu, pemilihan dalam keluarga motor listrik (stepper versus servo kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Pertanyaan terbuka terkait pemilihan dalam keluarga motor listrik (stepper versus servo", yang memakai pokok ini sebagai langkah awal pengerjaannya. Kedudukan subbab ini pada cabang Kontrol Mekatronika dan Robotika ditopang oleh pakem LVDT mengukur 0,25 mm sampai 250 mm tanpa gesekan inti; dari simpul itulah jalur belajar diteruskan ke pokok lain yang memakai hasil pemilihan dalam keluarga motor listrik (stepper versus servo sebagai bahan mentahnya.</p>
-
-  </details>
-
-  <details>
-  <summary><h3>D. Pertanyaan terbuka terkait pemilihan dalam keluarga motor listrik (stepper versus servo</h3></summary>
-
-  <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan pemilihan dalam keluarga motor listrik (stepper versus servo secara tepat dalam rangkaian contoh penerapan gagasan pemilihan dalam keluarga motor listrik (stepper versus servo. Keberhasilan subbab ini tampak ketika pembaca mengerjakan ulang pokok pemilihan dalam keluarga motor listrik (stepper versus servo tanpa membuka contoh dan mampu menyebutkan syarat yang membuat pengerjaannya sah.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok pertanyaan terbuka terkait pemilihan dalam keluarga motor listrik (stepper versus servo dalam contoh penerapan gagasan pemilihan dalam keluarga motor listrik (stepper versus servo</li>
-    <li>Kerangka: encoder inkremental menghitung pulsa; absolut membaca kode posisi; dimensi hitung terkait: karakteristik statis: linearitas, histeresis, resolusi, sensitivitas</li>
-    <li>Fokus bahasan: cara memeriksa kebenaran hasil pada pokok ini</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Definisi kerja yang dipakai sejak subbab ini: pemilihan dalam keluarga motor listrik (stepper versus servo dipahami mengikuti pakem kelompok Sensor dan Aktuator — servo berumpan-balik tertutup; stepper umumnya terbuka. Unsur istilah yang menyusunnya (pemilihan dalam keluarga motor listrik (stepper versus servo) diurai lebih dulu, sebab kekeliruan pada contoh penerapan gagasan pemilihan dalam keluarga motor listrik (stepper versus servo umumnya berawal dari istilah yang tertukar. Setiap lambang diperkenalkan bersama nama besaran dan satuannya, lalu dipertahankan maknanya sampai bab berakhir.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Prosedur pada pemilihan dalam keluarga motor listrik (stepper versus servo bertumpu pada pakem kelompok ini: RTD Pt100 linear; termokopel berjangkauan suhu lebih lebar. Setiap pemakaiannya ditulis sebagai urutan langkah yang dapat diperiksa ulang oleh pembaca lain.</p>
-  <ul>
-    <li>Tulis ulang soal pemilihan dalam keluarga motor listrik (stepper versus servo dengan kalimat sendiri: apa datanya, apa yang dicari.</li>
-    <li>Periksa syarat berlakunya pakem pada data tersebut dan tuliskan alasan pemilihan kaidahnya di tepi pengerjaan.</li>
-    <li>Kerjakan substitusi tahap demi tahap tanpa melompat baris, jaga konsistensi satuan dan tanda pada setiap baris.</li>
-    <li>Tutup dengan uji balik: cocokkan hasil terhadap taksiran awal dan terhadap bunyi pertanyaan semula.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Satu contoh penuh membuka subbab ini: dari situasi contoh penerapan gagasan pemilihan dalam keluarga motor listrik (stepper versus servo diambil kasus yang memuat pemilihan dalam keluarga motor listrik (stepper versus servo, lalu pemilihan dalam keluarga motor listrik (stepper versus servo dikerjakan mengikuti pakem karakteristik statis: linearitas, histeresis, resolusi, sensitivitas sampai diperoleh hasil yang ditafsirkan maknanya dalam situasi tersebut.</p>
-  <ul>
-    <li>Latihan meniru: selesaikan kasus sejajar dengan mengganti data pemilihan dalam keluarga motor listrik (stepper versus servo dari contoh, tanpa mengubah urutan langkahnya.</li>
-    <li>Latihan mengubah: susun ulang kasusnya sehingga pemilihan dalam keluarga motor listrik (stepper versus servo harus dimulai dari besaran yang berbeda, dan jelaskan penyesuaian langkahnya.</li>
-    <li>Latihan menilai: bandingkan dua pengerjaan yang sama-sama sampai ke jawaban; tentukan mana yang alasannya sah dan tulis dasar penilaiannya.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Subbab ini hanya membahas pokok pada judulnya dalam contoh penerapan gagasan pemilihan dalam keluarga motor listrik (stepper versus servo. Ruang subbab sebelumnya ("Bukti, data, dan contoh pendukung pemilihan dalam keluarga motor listrik (stepper versus servo") dan subbab berikutnya ("Sejarah singkat pemahaman tentang pemilihan dalam keluarga motor listrik (stepper versus servo") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Bukti, data, dan contoh pendukung pemilihan dalam keluarga motor listrik (stepper versus servo" sebagai bekal masuk; tanpa bekal itu, pemilihan dalam keluarga motor listrik (stepper versus servo kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Sejarah singkat pemahaman tentang pemilihan dalam keluarga motor listrik (stepper versus servo", yang memakai pokok ini sebagai langkah awal pengerjaannya. Dalam susunan cabang Kontrol Mekatronika dan Robotika, subbab ini menempati simpul yang menghubungkan contoh penerapan gagasan pemilihan dalam keluarga motor listrik (stepper versus servo dengan pakem strain gauge: faktor gauge ±2 untuk foil logam; menguasainya membuat pakem-pakem tetangga dalam bab ini terbaca sebagai satu kesatuan.</p>
-
-  </details>
-
-  <details>
-  <summary><h3>E. Sejarah singkat pemahaman tentang pemilihan dalam keluarga motor listrik (stepper versus servo</h3></summary>
-
-  <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan pemilihan dalam keluarga motor listrik (stepper versus servo secara tepat dalam rangkaian contoh penerapan gagasan pemilihan dalam keluarga motor listrik (stepper versus servo. Tujuan ini terukur dari langkah tertulis yang lengkap pada soal setara mengenai pemilihan dalam keluarga motor listrik (stepper versus servo — bukan dari jawaban akhir yang ditebak tanpa alasan.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok sejarah singkat pemahaman tentang pemilihan dalam keluarga motor listrik (stepper versus servo dalam contoh penerapan gagasan pemilihan dalam keluarga motor listrik (stepper versus servo</li>
-    <li>Kerangka: RTD Pt100 linear; termokopel berjangkauan suhu lebih lebar; kerangka kerja terkait: sinyal standar 4-20 mA kebal gangguan dan putus terdeteksi</li>
-    <li>Fokus bahasan: penerapannya pada contoh dalam bab yang sama</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Subbab ini membuka dengan menegaskan arti pemilihan dalam keluarga motor listrik (stepper versus servo sebagaimana dirumuskan pakem kelompok Sensor dan Aktuator: servo berumpan-balik tertutup; stepper umumnya terbuka. Unsur istilah yang menyusunnya (pemilihan dalam keluarga motor listrik (stepper versus servo) diurai lebih dulu, sebab kekeliruan pada contoh penerapan gagasan pemilihan dalam keluarga motor listrik (stepper versus servo umumnya berawal dari istilah yang tertukar. Setiap lambang diperkenalkan bersama nama besaran dan satuannya, lalu dipertahankan maknanya sampai bab berakhir.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Kaidah hitung yang mengatur pemilihan dalam keluarga motor listrik (stepper versus servo diringkas oleh pakem kelompok berikut: strain gauge: faktor gauge ±2 untuk foil logam. Subbab ini menurunkan kaidah itu dari definisi, lalu memakainya dalam prosedur baku berikut.</p>
-  <ul>
-    <li>Berangkat dari definisi pemilihan dalam keluarga motor listrik (stepper versus servo pada label sebelumnya, tuliskan hubungan yang menghubungkan besaran diketahui dengan yang ditanyakan.</li>
-    <li>Susun data ke bentuk yang diminta kaidah (samakan satuan, rapikan tanda, kelompokkan suku sejenis bila ada).</li>
-    <li>Jalankan prosedur baris demi baris; di setiap pergantian baris, sebutkan kaidah yang dipakai agar pengerjaan dapat diaudit.</li>
-    <li>Nilai hasil dengan dua cara: taksiran kewajaran dan pengerjaan balik dari jawaban menuju data awal.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Contoh terpandu pada subbab ini menuntaskan satu kasus pemilihan dalam keluarga motor listrik (stepper versus servo dari awal sampai akhir: rumusan soal, penerapan pakem aktuator mengubah sinyal kendali menjadi gerak mekanik pada pemilihan dalam keluarga motor listrik (stepper versus servo, sampai penafsiran hasil — setiap baris hitungan diberi keterangan kaidah yang sedang dipakai.</p>
-  <ul>
-    <li>Kerjakan soal dengan pola contoh tetapi data pemilihan dalam keluarga motor listrik (stepper versus servo yang baru; kunci hanya memuat hasil akhir, jadi langkah harus ditulis lengkap.</li>
-    <li>Buat satu soal setara tentang pemilihan dalam keluarga motor listrik (stepper versus servo dari konteks bab ini, tukarkan dengan pembaca lain, dan nilai pengerjaannya memakai daftar periksa subbab ini.</li>
-    <li>Tutup subbab dengan satu soal campuran yang memadukan subbab ini dengan subbab sebelumnya dalam bab yang sama.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Subbab ini hanya membahas pokok pada judulnya dalam contoh penerapan gagasan pemilihan dalam keluarga motor listrik (stepper versus servo. Ruang subbab sebelumnya ("Pertanyaan terbuka terkait pemilihan dalam keluarga motor listrik (stepper versus servo") dan subbab berikutnya ("Teknik pengukuran yang terkait dengan pemilihan dalam keluarga motor listrik (stepper versus servo") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Pertanyaan terbuka terkait pemilihan dalam keluarga motor listrik (stepper versus servo" sebagai bekal masuk; tanpa bekal itu, pemilihan dalam keluarga motor listrik (stepper versus servo kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Teknik pengukuran yang terkait dengan pemilihan dalam keluarga motor listrik (stepper versus servo", yang memakai pokok ini sebagai langkah awal pengerjaannya. Kedudukan subbab ini pada cabang Kontrol Mekatronika dan Robotika ditopang oleh pakem RTD Pt100 linear; termokopel berjangkauan suhu lebih lebar; dari simpul itulah jalur belajar diteruskan ke pokok lain yang memakai hasil pemilihan dalam keluarga motor listrik (stepper versus servo sebagai bahan mentahnya.</p>
-
-  </details>
-
-  <details>
-  <summary><h3>F. Teknik pengukuran yang terkait dengan pemilihan dalam keluarga motor listrik (stepper versus servo</h3></summary>
-
-  <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan pemilihan dalam keluarga motor listrik (stepper versus servo secara tepat dalam rangkaian contoh penerapan gagasan pemilihan dalam keluarga motor listrik (stepper versus servo. Pembaca dinyatakan tuntas bila sanggup memeriksa kewajaran hasil pemilihan dalam keluarga motor listrik (stepper versus servo dan menunjukkan letak kekeliruan pada pengerjaan yang sengaja dibuat menyimpang.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok teknik pengukuran yang terkait dengan pemilihan dalam keluarga motor listrik (stepper versus servo dalam contoh penerapan gagasan pemilihan dalam keluarga motor listrik (stepper versus servo</li>
-    <li>Kerangka: sinyal standar 4-20 mA kebal gangguan dan putus terdeteksi; kerangka kerja terkait: encoder inkremental menghitung pulsa; absolut membaca kode posisi</li>
-    <li>Fokus bahasan: kesalahan tafsir yang paling sering muncul pada pokok ini</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Pengertian pokok yang dikunci di subbab ini ialah pemilihan dalam keluarga motor listrik (stepper versus servo, dibaca persis dalam pakem kelompok Sensor dan Aktuator: servo berumpan-balik tertutup; stepper umumnya terbuka. Pembaca dikenalkan pada kosakata pokoknya — pemilihan dalam keluarga motor listrik (stepper versus servo — beserta notasi penulisannya sebelum masuk ke pengerjaan. Bila satu lambang muncul dalam dua konteks di contoh penerapan gagasan pemilihan dalam keluarga motor listrik (stepper versus servo, perbedaannya ditandai secara eksplisit agar tidak terbawa keliru ke subbab berikutnya.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Rumus tumpuan subbab ini adalah pakem kelompok berikut: karakteristik statis: linearitas, histeresis, resolusi, sensitivitas. Hubungan itu dipakai hanya setelah syarat pada data terpenuhi, bukan dihafal lepas dari konteks pemilihan dalam keluarga motor listrik (stepper versus servo.</p>
-  <ul>
-    <li>Catat besaran yang diketahui dan yang ditanyakan pada pemilihan dalam keluarga motor listrik (stepper versus servo, lengkap dengan satuan dan tandanya.</li>
-    <li>Tentukan kaidah dari pakem di atas yang syaratnya cocok dengan data; bila syaratnya tidak terpenuhi, kembali ke definisi pada label sebelumnya.</li>
-    <li>Ganti nilai ke dalam rumus selangkah demi selangkah — satu baris untuk satu operasi — supaya titik kekeliruan mudah dilacak.</li>
-    <li>Periksa hasil dengan taksiran kasar dan dengan memasukkannya kembali ke hubungan awal; hasil baru diterima bila kedua pemeriksaan itu lolos.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Contoh yang dikerjakan sampai tuntas memakai sebuah soal terstruktur tentang contoh penerapan gagasan pemilihan dalam keluarga motor listrik (stepper versus servo yang memuat pemilihan dalam keluarga motor listrik (stepper versus servo: diketahui dan ditanyakan ditulis lebih dulu, pakem sinyal standar 4-20 mA kebal gangguan dan putus terdeteksi diterapkan pada pemilihan dalam keluarga motor listrik (stepper versus servo baris demi baris disertai alasan tiap langkah, dan hasil akhirnya ditafsirkan kembali ke bunyi soal — tidak berhenti pada angka.</p>
-  <ul>
-    <li>Soal tiruan: kerjakan kembali contoh dengan data pada pemilihan dalam keluarga motor listrik (stepper versus servo diganti; selesaikan sebelum membuka pembahasan.</li>
-    <li>Soal ubahan: tukar besaran yang ditanyakan pada pemilihan dalam keluarga motor listrik (stepper versus servo, lalu tunjukkan langkah mana yang berubah karenanya.</li>
-    <li>Soal penalaran: periksa pengerjaan teman yang disediakan di subbab ini, temukan baris pertamanya yang keliru, dan perbaiki dengan alasan tertulis.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Di sini contoh penerapan gagasan pemilihan dalam keluarga motor listrik (stepper versus servo dibatasi pada pokok judul subbab ini saja. Ruang subbab sebelumnya ("Sejarah singkat pemahaman tentang pemilihan dalam keluarga motor listrik (stepper versus servo") dan subbab berikutnya ("Perbandingan dengan pendekatan lain dalam pemilihan dalam keluarga motor listrik (stepper versus servo") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Sejarah singkat pemahaman tentang pemilihan dalam keluarga motor listrik (stepper versus servo" sebagai bekal masuk; tanpa bekal itu, pemilihan dalam keluarga motor listrik (stepper versus servo kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Perbandingan dengan pendekatan lain dalam pemilihan dalam keluarga motor listrik (stepper versus servo", yang memakai pokok ini sebagai langkah awal pengerjaannya. Pada peta cabang Kontrol Mekatronika dan Robotika, pokok ini bertumpu pada pakem aktuator mengubah sinyal kendali menjadi gerak mekanik dan menjadi prasyarat membaca pakem lain dalam bab yang sama.</p>
+  <p>Melanjutkan pembahasan <em>Metode pendinginan IC411, IC416, dan IC01 menurut IEC</em>, subbab ini menjadi fondasi langsung untuk <em>Derating suhu ambien dan ketinggian lokasi instalasi</em>. <em>Sumber:</em> IEC 60034-1:2022 (Ed. 14.0, <em>Rotating electrical machines — Part 1: Rating and performance</em>).</p>
 
   <h4>Kesalahan umum</h4>
-  <p>Kekeliruan yang paling sering muncul pada pemilihan dalam keluarga motor listrik (stepper versus servo ialah melompat ke hitungan sebelum memeriksa syarat kaidah yang dipakai (karakteristik statis: linearitas, histeresis, resolusi, sensitivitas); hasilnya tampak rapi padahal tidak berlaku. Subbab ini menandai titik periksa syarat itu secara eksplisit dan menampilkan satu pengerjaan keliru yang lalu diperbaiki baris demi baris.</p>
+  <p>Mengabaikan suhu ambien di dalam ruang mesin tertutup yang mencapai $50$–$55^\circ\text{C}$ saat musim kemarau.</p>
 
   </details>
 
   <details>
-  <summary><h3>G. Perbandingan dengan pendekatan lain dalam pemilihan dalam keluarga motor listrik (stepper versus servo</h3></summary>
+  <summary><h3>C. Derating suhu ambien dan ketinggian lokasi instalasi</h3></summary>
 
+  <p><strong>Catatan:</strong> Lingkup subbab ini meninjau derating suhu ambien dan ketinggian lokasi instalasi dalam konteks pendinginan dan derating ketinggian.</p>
   <p><strong>Brief:</strong></p>
 
   <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan pemilihan dalam keluarga motor listrik (stepper versus servo secara tepat dalam rangkaian contoh penerapan gagasan pemilihan dalam keluarga motor listrik (stepper versus servo. Pada akhir subbab, pembaca sanggup membedakan pemilihan dalam keluarga motor listrik (stepper versus servo dari pokok tetangga dalam bab yang sama dan memilih pendekatan yang tepat untuk masing-masing di dalam contoh penerapan gagasan pemilihan dalam keluarga motor listrik (stepper versus servo.</p>
+  <p>Pembaca mampu menerapkan faktor penurunan kapasitas daya saat motor dipasang di tempat panas atau dataran tinggi.</p>
 
   <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok perbandingan dengan pendekatan lain dalam pemilihan dalam keluarga motor listrik (stepper versus servo dalam contoh penerapan gagasan pemilihan dalam keluarga motor listrik (stepper versus servo</li>
-    <li>Kerangka: sinyal standar 4-20 mA kebal gangguan dan putus terdeteksi; dimensi hitung terkait: aktuator mengubah sinyal kendali menjadi gerak mekanik</li>
-    <li>Fokus bahasan: besaran penentu hasil pada pokok ini</li>
-  </ul>
+  <ul><li>Pokok bahasan utama mengenai derating suhu ambien dan ketinggian lokasi instalasi.</li><li>Verifikasi teknis: ukur suhu ruang operasi aktual maksimum.</li><li>Pencegahan kekeliruan: memasang motor standar tanpa derating di area oven panas atau pabrik dataran tinggi.</li></ul>
 
   <h4>Definisi &amp; notasi</h4>
-  <p>Subbab ini membuka dengan menegaskan arti pemilihan dalam keluarga motor listrik (stepper versus servo sebagaimana dirumuskan pakem kelompok Sensor dan Aktuator: servo berumpan-balik tertutup; stepper umumnya terbuka. Pembaca dikenalkan pada kosakata pokoknya — pemilihan dalam keluarga motor listrik (stepper versus servo — beserta notasi penulisannya sebelum masuk ke pengerjaan. Bila satu lambang muncul dalam dua konteks di contoh penerapan gagasan pemilihan dalam keluarga motor listrik (stepper versus servo, perbedaannya ditandai secara eksplisit agar tidak terbawa keliru ke subbab berikutnya.</p>
+  <p>Ambien standar IEC 60034-1 adalah $40^\circ\text{C}$ dan ketinggian $\le 1.000$ mdpl; di atas itu udara tipis menurunkan pendinginan.</p>
 
   <h4>Rumus &amp; prosedur</h4>
-  <p>Kaidah hitung yang mengatur pemilihan dalam keluarga motor listrik (stepper versus servo diringkas oleh pakem kelompok berikut: strain gauge: faktor gauge ±2 untuk foil logam. Subbab ini menurunkan kaidah itu dari definisi, lalu memakainya dalam prosedur baku berikut.</p>
-  <ul>
-    <li>Berangkat dari definisi pemilihan dalam keluarga motor listrik (stepper versus servo pada label sebelumnya, tuliskan hubungan yang menghubungkan besaran diketahui dengan yang ditanyakan.</li>
-    <li>Susun data ke bentuk yang diminta kaidah (samakan satuan, rapikan tanda, kelompokkan suku sejenis bila ada).</li>
-    <li>Jalankan prosedur baris demi baris; di setiap pergantian baris, sebutkan kaidah yang dipakai agar pengerjaan dapat diaudit.</li>
-    <li>Nilai hasil dengan dua cara: taksiran kewajaran dan pengerjaan balik dari jawaban menuju data awal.</li>
-  </ul>
+  <p>1. Ukur suhu ruang operasi aktual maksimum; 2. Terapkan faktor derating ambien (sekitar $0{,}92$ pada $50^\circ\text{C}$) dan ketinggian (sekitar $-1\%$ per $100$ m di atas $1.000$ mdpl); 3. Kalikan kedua faktor untuk daya kontinu efektif.</p>
 
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh terpandu pada subbab ini menuntaskan satu kasus pemilihan dalam keluarga motor listrik (stepper versus servo dari awal sampai akhir: rumusan soal, penerapan pakem sinyal standar 4-20 mA kebal gangguan dan putus terdeteksi pada pemilihan dalam keluarga motor listrik (stepper versus servo, sampai penafsiran hasil — setiap baris hitungan diberi keterangan kaidah yang sedang dipakai.</p>
-  <ul>
-    <li>Kerjakan soal dengan pola contoh tetapi data pemilihan dalam keluarga motor listrik (stepper versus servo yang baru; kunci hanya memuat hasil akhir, jadi langkah harus ditulis lengkap.</li>
-    <li>Buat satu soal setara tentang pemilihan dalam keluarga motor listrik (stepper versus servo dari konteks bab ini, tukarkan dengan pembaca lain, dan nilai pengerjaannya memakai daftar periksa subbab ini.</li>
-    <li>Tutup subbab dengan satu soal campuran yang memadukan subbab ini dengan subbab sebelumnya dalam bab yang sama.</li>
-  </ul>
+  <p>Motor 10 kW dipasang pada ambien $50^\circ\text{C}$ ($k_T=0{,}92$) dan ketinggian $2.000$ mdpl ($k_h=0{,}90$). Hitung daya keluaran maksimum aman. <em>Kunci singkat:</em> $P_{\text{eff}} = 10 \times 0{,}92 \times 0{,}90 = 8{,}28$ kW.</p>
 
   <h4>Batas Cakupan</h4>
-  <p>Ruang lingkup subbab ini ialah pokok judulnya di dalam contoh penerapan gagasan pemilihan dalam keluarga motor listrik (stepper versus servo. Ruang subbab sebelumnya ("Teknik pengukuran yang terkait dengan pemilihan dalam keluarga motor listrik (stepper versus servo") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
+  <p>Tidak mencakup perancangan ruang panel ber-AC atau heat exchanger eksternal.</p>
 
   <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Teknik pengukuran yang terkait dengan pemilihan dalam keluarga motor listrik (stepper versus servo" sebagai bekal masuk; tanpa bekal itu, pemilihan dalam keluarga motor listrik (stepper versus servo kehilangan titik berangkatnya. Sebagai subbab penutup bab, pokok ini merangkum bekal contoh penerapan gagasan pemilihan dalam keluarga motor listrik (stepper versus servo untuk dipakai pada bab berikutnya, "Contoh penerapan gagasan inverter/VSD pengantar. Teori mesin listrik penuh milik cabang". Kedudukan subbab ini pada cabang Kontrol Mekatronika dan Robotika ditopang oleh pakem aktuator mengubah sinyal kendali menjadi gerak mekanik; dari simpul itulah jalur belajar diteruskan ke pokok lain yang memakai hasil pemilihan dalam keluarga motor listrik (stepper versus servo sebagai bahan mentahnya.</p>
+  <p>Melanjutkan pembahasan <em>Kelas isolasi B, F, dan H serta batas kenaikan suhu</em>, subbab ini menjadi fondasi langsung untuk <em>Tingkat proteksi debu dan air (IP Rating)</em>. <em>Sumber:</em> IEC 60034-1:2022 (Ed. 14.0, <em>Rotating electrical machines — Part 1: Rating and performance</em>).</p>
+
+  <h4>Kesalahan umum</h4>
+  <p>Memasang motor standar tanpa derating di area oven panas atau pabrik dataran tinggi.</p>
+
+  </details>
+
+  <details>
+  <summary><h3>D. Tingkat proteksi debu dan air (IP Rating)</h3></summary>
+
+  <p><strong>Catatan:</strong> Lingkup subbab ini meninjau tingkat proteksi debu dan air (ip rating) dalam konteks pendinginan dan derating ketinggian.</p>
+  <p><strong>Brief:</strong></p>
+
+  <h4>Tujuan</h4>
+  <p>Pembaca mampu memilih kode IP casing motor sesuai paparan lingkungan kerja industri.</p>
+
+  <h4>Poin bahasan</h4>
+  <ul><li>Pokok bahasan utama mengenai tingkat proteksi debu dan air (ip rating).</li><li>Verifikasi teknis: nilai paparan debu konduktif, serbuk kayu, atau pencucian bertekanan (washdown).</li><li>Pencegahan kekeliruan: menempatkan motor IP20 terbuka di area bengkel gerinda logam yang penuh debu besi konduktif.</li></ul>
+
+  <h4>Definisi &amp; notasi</h4>
+  <p>IP54 (tahan debu terbatas dan percikan air), IP55 (semprotan air ringan), IP65/IP66 (kedap debu dan semprotan kuat).</p>
+
+  <h4>Rumus &amp; prosedur</h4>
+  <p>1. Nilai paparan debu konduktif, serbuk kayu, atau pencucian bertekanan (washdown); 2. Pilih IP55 minimum untuk area luar ruangan; 3. Pastikan lubang drainase kondensasi terbuka di titik terendah bila lokasi lembap.</p>
+
+  <h4>Contoh &amp; latihan</h4>
+  <p>Pabrik makanan melakukan pencucian mesin setiap malam dengan semprotan air bertekanan. Apakah motor IP44 memadai? <em>Kunci singkat:</em> Tidak; minimum IP65/IP66 dengan bodi baja tahan karat atau pelapis anti-korosi.</p>
+
+  <h4>Batas Cakupan</h4>
+  <p>Tidak membahas sertifikasi ATEX/IECEx untuk atmosfer gas eksplosif.</p>
+
+  <h4>Keterkaitan</h4>
+  <p>Melanjutkan pembahasan <em>Derating suhu ambien dan ketinggian lokasi instalasi</em>, subbab ini menjadi fondasi langsung untuk <em>Resistansi termal dan konstanta waktu pemanasan motor</em>. <em>Sumber:</em> IEC 60034-1:2022 (Ed. 14.0, <em>Rotating electrical machines — Part 1: Rating and performance</em>).</p>
+
+  <h4>Kesalahan umum</h4>
+  <p>Menempatkan motor IP20 terbuka di area bengkel gerinda logam yang penuh debu besi konduktif.</p>
+
+  </details>
+
+  <details>
+  <summary><h3>E. Resistansi termal dan konstanta waktu pemanasan motor</h3></summary>
+
+  <p><strong>Catatan:</strong> Lingkup subbab ini meninjau resistansi termal dan konstanta waktu pemanasan motor dalam konteks pendinginan dan derating ketinggian.</p>
+  <p><strong>Brief:</strong></p>
+
+  <h4>Tujuan</h4>
+  <p>Pembaca mampu memperkirakan waktu yang dibutuhkan suhu lilitan untuk mencapai kesetimbangan termal.</p>
+
+  <h4>Poin bahasan</h4>
+  <ul><li>Pokok bahasan utama mengenai resistansi termal dan konstanta waktu pemanasan motor.</li><li>Verifikasi teknis: gunakan nilai konstanta waktu termal $\tau_{\text{th}}$ katalog (umumnya 15–60 menit untuk motor rangka menengah).</li><li>Pencegahan kekeliruan: menguji beban puncak selama 5 menit lalu menyimpulkan motor aman untuk operasi kontinu 8 jam.</li></ul>
+
+  <h4>Definisi &amp; notasi</h4>
+  <p>Model orde satu: $\Delta T(t) = \Delta T_{\text{ss}} (1 - e^{-t/\tau_{\text{th}}})$ dengan $\tau_{\text{th}} = C_{\text{th}} R_{\text{th}}$.</p>
+
+  <h4>Rumus &amp; prosedur</h4>
+  <p>1. Gunakan nilai konstanta waktu termal $\tau_{\text{th}}$ katalog (umumnya 15–60 menit untuk motor rangka menengah); 2. Ketahui bahwa pada $t=3\tau_{\text{th}}$ suhu sudah mencapai $95\%$ kondisi mantap; 3. Gunakan untuk memvalidasi durasi beban singkat S2.</p>
+
+  <h4>Contoh &amp; latihan</h4>
+  <p>Motor memiliki $\tau_{\text{th}}=20$ menit dan kenaikan suhu mantap $\Delta T_{\text{ss}}=80^\circ\text{C}$. Hitung kenaikan suhu setelah menyala $20$ menit dari dingin. <em>Kunci singkat:</em> $\Delta T(20)=80(1-e^{-1})\approx 50{,}6^\circ\text{C}$.</p>
+
+  <h4>Batas Cakupan</h4>
+  <p>Tidak mencakup pemodelan jaringan termal multi-simpul (end-winding vs core vs bearing).</p>
+
+  <h4>Keterkaitan</h4>
+  <p>Melanjutkan pembahasan <em>Tingkat proteksi debu dan air (IP Rating)</em>, subbab ini menjadi fondasi langsung untuk <em>Relay beban lebih termal, bimetal, dan kelas trip</em>. <em>Sumber:</em> Hughes, A., &amp; Drury, B. (2019). <em>Electric Motors and Drives</em> (5th ed.). Newnes.</p>
+
+  <h4>Kesalahan umum</h4>
+  <p>Menguji beban puncak selama 5 menit lalu menyimpulkan motor aman untuk operasi kontinu 8 jam.</p>
 
   </details>
 
 </details>
 
 <details>
-<summary><h2>Bab 13: Contoh penerapan gagasan inverter/VSD pengantar. Teori mesin listrik penuh milik cabang</h2></summary>
+<summary><h2>Bab 13: Proteksi beban lebih dan termal</h2></summary>
 
-<p><em>Konteks bab:</em> Di dalam susunan buku, bab ini termasuk kelompok bahasan buku "Motor Listrik untuk Mesin: AC, BLDC, Servo, dan Stepper" (Bidang Teknik Mesin, cabang Kontrol Mekatronika dan Robotika, kelompok Sensor dan Aktuator). Isi bab bergerak melalui pengertian inverter/VSD pengantar. Teori mesin listrik penuh milik cabang dan kedudukannya dalam bab ini; Besaran penentu dan hubungan dasar inverter/VSD pengantar. Teori mesin listrik penuh milik cabang; Mekanisme inverter/VSD pengantar. Teori mesin listrik penuh milik cabang langkah demi langkah; Bukti, data, dan contoh pendukung inverter/VSD pengantar. Teori mesin listrik penuh milik cabang. Uraian lengkapnya mengikuti Batas Cakupan buku yang tertulis pada awal berkas, dengan contoh penerapan gagasan inverter/VSD pengantar. Teori mesin listrik penuh milik cabang sebagai benang merah bahasannya.</p>
+<p><strong>Catatan:</strong> Bab ini membahas Proteksi beban lebih dan termal secara runtut melalui: Relay beban lebih termal, bimetal, dan kelas trip, Sensor suhu lilitan PTC, NTC, dan PT100, Model termal elektronik $I^2t$ di dalam drive, Deteksi kehilangan fasa, ketidakseimbangan tegangan, dan arus tanah, Pemutus daya motor (MPCB), sekering, dan koordinasi tipe 1/2. Seluruh rumus dan contoh mengacu pada standar IEC/ISO dan literatur penggerak mesin baku.</p>
 
   <details>
-  <summary><h3>A. Pengertian inverter/VSD pengantar. Teori mesin listrik penuh milik cabang dan kedudukannya dalam bab ini</h3></summary>
+  <summary><h3>A. Relay beban lebih termal, bimetal, dan kelas trip</h3></summary>
 
+  <p><strong>Catatan:</strong> Lingkup subbab ini meninjau relay beban lebih termal, bimetal, dan kelas trip dalam konteks proteksi beban lebih dan termal.</p>
   <p><strong>Brief:</strong></p>
 
   <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan inverter/VSD pengantar. Teori mesin listrik penuh milik cabang secara tepat dalam rangkaian contoh penerapan gagasan inverter/VSD pengantar. Teori mesin listrik penuh milik cabang. Pembaca dinyatakan tuntas bila sanggup memeriksa kewajaran hasil inverter/VSD pengantar. Teori mesin listrik penuh milik cabang dan menunjukkan letak kekeliruan pada pengerjaan yang sengaja dibuat menyimpang.</p>
+  <p>Pembaca mampu menyetel arus proteksi beban lebih motor sesuai karakteristik waktu akselerasi beban.</p>
 
   <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok pengertian inverter/VSD pengantar. Teori mesin listrik penuh milik cabang dalam contoh penerapan gagasan inverter/VSD pengantar. Teori mesin listrik penuh milik cabang</li>
-    <li>Pokok kedudukannya dalam bab ini pada subbab ini</li>
-    <li>Kerangka: LVDT mengukur 0,25 mm sampai 250 mm tanpa gesekan inti; dimensi hitung terkait: strain gauge: faktor gauge ±2 untuk foil logam</li>
-    <li>Fokus bahasan: pengertian dan kedudukan pokok ini dalam babnya</li>
-  </ul>
+  <ul><li>Pokok bahasan utama mengenai relay beban lebih termal, bimetal, dan kelas trip.</li><li>Verifikasi teknis: atur dial arus relay tepat pada arus nominal pelat nama $I_n$ (bukan arus start).</li><li>Pencegahan kekeliruan: menaikkan setelan overload jauh di atas $I_n$ agar motor berhenti trip padahal beban mekanik sebenarnya macet.</li></ul>
 
   <h4>Definisi &amp; notasi</h4>
-  <p>Pengertian pokok yang dikunci di subbab ini ialah inverter/VSD pengantar. Teori mesin listrik penuh milik cabang, dibaca persis dalam pakem kelompok Sensor dan Aktuator: servo berumpan-balik tertutup; stepper umumnya terbuka. Istilah penyusunnya — inverter/VSD pengantar. Teori mesin listrik penuh milik cabang — didefinisikan satu per satu sebelum dipakai, dan istilah yang mirip tetapi berlainan makna ditegaskan batasnya terhadap pokok tetangga di dalam contoh penerapan gagasan inverter/VSD pengantar. Teori mesin listrik penuh milik cabang. Notasi serta singkatan ditulis lengkap saat pertama kali muncul (nama besaran, simbol, dan satuannya bila ada), kemudian dipakai secara konsisten sampai akhir bab; lambang yang sama tidak dibiarkan bergeser arti antar subbab.</p>
+  <p>Kelas trip IEC 60947-4-1: Kelas 10 (trip $\le 10$ s pada $7{,}2\times I_n$), Kelas 20, dan Kelas 30 untuk beban inersia besar.</p>
 
   <h4>Rumus &amp; prosedur</h4>
-  <p>Rumus tumpuan subbab ini adalah pakem kelompok berikut: aktuator mengubah sinyal kendali menjadi gerak mekanik. Hubungan itu dipakai hanya setelah syarat pada data terpenuhi, bukan dihafal lepas dari konteks inverter/VSD pengantar. Teori mesin listrik penuh milik cabang.</p>
-  <ul>
-    <li>Catat besaran yang diketahui dan yang ditanyakan pada inverter/VSD pengantar. Teori mesin listrik penuh milik cabang, lengkap dengan satuan dan tandanya.</li>
-    <li>Tentukan kaidah dari pakem di atas yang syaratnya cocok dengan data; bila syaratnya tidak terpenuhi, kembali ke definisi pada label sebelumnya.</li>
-    <li>Ganti nilai ke dalam rumus selangkah demi selangkah — satu baris untuk satu operasi — supaya titik kekeliruan mudah dilacak.</li>
-    <li>Periksa hasil dengan taksiran kasar dan dengan memasukkannya kembali ke hubungan awal; hasil baru diterima bila kedua pemeriksaan itu lolos.</li>
-  </ul>
+  <p>1. Atur dial arus relay tepat pada arus nominal pelat nama $I_n$ (bukan arus start); 2. Pilih kelas 10 untuk beban normal dan kelas 20/30 untuk kipas berat berinersia tinggi; 3. Verifikasi kompensasi suhu ambien panel.</p>
 
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh yang dikerjakan sampai tuntas memakai sebuah soal terstruktur tentang contoh penerapan gagasan inverter/VSD pengantar. Teori mesin listrik penuh milik cabang yang memuat inverter/VSD pengantar. Teori mesin listrik penuh milik cabang: diketahui dan ditanyakan ditulis lebih dulu, pakem RTD Pt100 linear; termokopel berjangkauan suhu lebih lebar diterapkan pada inverter/VSD pengantar. Teori mesin listrik penuh milik cabang baris demi baris disertai alasan tiap langkah, dan hasil akhirnya ditafsirkan kembali ke bunyi soal — tidak berhenti pada angka.</p>
-  <ul>
-    <li>Soal tiruan: kerjakan kembali contoh dengan data pada inverter/VSD pengantar. Teori mesin listrik penuh milik cabang diganti; selesaikan sebelum membuka pembahasan.</li>
-    <li>Soal ubahan: tukar besaran yang ditanyakan pada inverter/VSD pengantar. Teori mesin listrik penuh milik cabang, lalu tunjukkan langkah mana yang berubah karenanya.</li>
-    <li>Soal penalaran: periksa pengerjaan teman yang disediakan di subbab ini, temukan baris pertamanya yang keliru, dan perbaiki dengan alasan tertulis.</li>
-  </ul>
+  <p>Kipas sentrifugal besar memerlukan waktu start $16$ detik hingga putaran penuh. Kelas trip mana yang wajib dipilih agar tidak nuisance trip saat start? <em>Kunci singkat:</em> Kelas 20 atau Kelas 30.</p>
 
   <h4>Batas Cakupan</h4>
-  <p>Ruang lingkup subbab ini ialah pokok judulnya di dalam contoh penerapan gagasan inverter/VSD pengantar. Teori mesin listrik penuh milik cabang. Ruang subbab berikutnya ("Besaran penentu dan hubungan dasar inverter/VSD pengantar. Teori mesin listrik penuh milik cabang") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
+  <p>Tidak mencakup perhitungan kurva koordinasi proteksi selektif hubung singkat hulu.</p>
 
   <h4>Keterkaitan</h4>
-  <p>Sebagai subbab pembuka, inverter/VSD pengantar. Teori mesin listrik penuh milik cabang meletakkan bekal bagi seluruh rangkaian contoh penerapan gagasan inverter/VSD pengantar. Teori mesin listrik penuh milik cabang. Ke depan, hasilnya diteruskan ke "Besaran penentu dan hubungan dasar inverter/VSD pengantar. Teori mesin listrik penuh milik cabang", yang memakai pokok ini sebagai langkah awal pengerjaannya. Pada peta cabang Kontrol Mekatronika dan Robotika, pokok ini bertumpu pada pakem strain gauge: faktor gauge ±2 untuk foil logam dan menjadi prasyarat membaca pakem lain dalam bab yang sama.</p>
-
-  </details>
-
-  <details>
-  <summary><h3>B. Besaran penentu dan hubungan dasar inverter/VSD pengantar. Teori mesin listrik penuh milik cabang</h3></summary>
-
-  <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan inverter/VSD pengantar. Teori mesin listrik penuh milik cabang secara tepat dalam rangkaian contoh penerapan gagasan inverter/VSD pengantar. Teori mesin listrik penuh milik cabang. Tujuan ini terukur dari langkah tertulis yang lengkap pada soal setara mengenai inverter/VSD pengantar. Teori mesin listrik penuh milik cabang — bukan dari jawaban akhir yang ditebak tanpa alasan.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok besaran penentu dalam contoh penerapan gagasan inverter/VSD pengantar. Teori mesin listrik penuh milik cabang</li>
-    <li>Pokok hubungan dasar inverter/VSD pengantar. Teori mesin listrik penuh milik cabang pada subbab ini</li>
-    <li>Kerangka: sinyal standar 4-20 mA kebal gangguan dan putus terdeteksi; kerangka kerja terkait: karakteristik statis: linearitas, histeresis, resolusi, sensitivitas</li>
-    <li>Fokus bahasan: penerapannya pada contoh dalam bab yang sama</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Pengertian pokok yang dikunci di subbab ini ialah inverter/VSD pengantar. Teori mesin listrik penuh milik cabang, dibaca persis dalam pakem kelompok Sensor dan Aktuator: karakteristik statis: linearitas, histeresis, resolusi, sensitivitas. Istilah penyusunnya — inverter/VSD pengantar. Teori mesin listrik penuh milik cabang — didefinisikan satu per satu sebelum dipakai, dan istilah yang mirip tetapi berlainan makna ditegaskan batasnya terhadap pokok tetangga di dalam contoh penerapan gagasan inverter/VSD pengantar. Teori mesin listrik penuh milik cabang. Notasi serta singkatan ditulis lengkap saat pertama kali muncul (nama besaran, simbol, dan satuannya bila ada), kemudian dipakai secara konsisten sampai akhir bab; lambang yang sama tidak dibiarkan bergeser arti antar subbab.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Rumus tumpuan subbab ini adalah pakem kelompok berikut: LVDT mengukur 0,25 mm sampai 250 mm tanpa gesekan inti. Hubungan itu dipakai hanya setelah syarat pada data terpenuhi, bukan dihafal lepas dari konteks inverter/VSD pengantar. Teori mesin listrik penuh milik cabang.</p>
-  <ul>
-    <li>Catat besaran yang diketahui dan yang ditanyakan pada inverter/VSD pengantar. Teori mesin listrik penuh milik cabang, lengkap dengan satuan dan tandanya.</li>
-    <li>Tentukan kaidah dari pakem di atas yang syaratnya cocok dengan data; bila syaratnya tidak terpenuhi, kembali ke definisi pada label sebelumnya.</li>
-    <li>Ganti nilai ke dalam rumus selangkah demi selangkah — satu baris untuk satu operasi — supaya titik kekeliruan mudah dilacak.</li>
-    <li>Periksa hasil dengan taksiran kasar dan dengan memasukkannya kembali ke hubungan awal; hasil baru diterima bila kedua pemeriksaan itu lolos.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Contoh yang dikerjakan sampai tuntas memakai sebuah soal terstruktur tentang contoh penerapan gagasan inverter/VSD pengantar. Teori mesin listrik penuh milik cabang yang memuat inverter/VSD pengantar. Teori mesin listrik penuh milik cabang: diketahui dan ditanyakan ditulis lebih dulu, pakem RTD Pt100 linear; termokopel berjangkauan suhu lebih lebar diterapkan pada inverter/VSD pengantar. Teori mesin listrik penuh milik cabang baris demi baris disertai alasan tiap langkah, dan hasil akhirnya ditafsirkan kembali ke bunyi soal — tidak berhenti pada angka.</p>
-  <ul>
-    <li>Soal tiruan: kerjakan kembali contoh dengan data pada inverter/VSD pengantar. Teori mesin listrik penuh milik cabang diganti; selesaikan sebelum membuka pembahasan.</li>
-    <li>Soal ubahan: tukar besaran yang ditanyakan pada inverter/VSD pengantar. Teori mesin listrik penuh milik cabang, lalu tunjukkan langkah mana yang berubah karenanya.</li>
-    <li>Soal penalaran: periksa pengerjaan teman yang disediakan di subbab ini, temukan baris pertamanya yang keliru, dan perbaiki dengan alasan tertulis.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Subbab ini hanya membahas pokok pada judulnya dalam contoh penerapan gagasan inverter/VSD pengantar. Teori mesin listrik penuh milik cabang. Ruang subbab sebelumnya ("Pengertian inverter/VSD pengantar. Teori mesin listrik penuh milik cabang dan kedudukannya dalam bab ini") dan subbab berikutnya ("Mekanisme inverter/VSD pengantar. Teori mesin listrik penuh milik cabang langkah demi langkah") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Pengertian inverter/VSD pengantar. Teori mesin listrik penuh milik cabang dan kedudukannya dalam bab ini" sebagai bekal masuk; tanpa bekal itu, inverter/VSD pengantar. Teori mesin listrik penuh milik cabang kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Mekanisme inverter/VSD pengantar. Teori mesin listrik penuh milik cabang langkah demi langkah", yang memakai pokok ini sebagai langkah awal pengerjaannya. Pada peta cabang Kontrol Mekatronika dan Robotika, pokok ini bertumpu pada pakem sinyal standar 4-20 mA kebal gangguan dan putus terdeteksi dan menjadi prasyarat membaca pakem lain dalam bab yang sama.</p>
+  <p>Melanjutkan pembahasan <em>Resistansi termal dan konstanta waktu pemanasan motor</em>, subbab ini menjadi fondasi langsung untuk <em>Sensor suhu lilitan PTC, NTC, dan PT100</em>. <em>Sumber:</em> IEC 60034-1:2022 (Ed. 14.0, <em>Rotating electrical machines — Part 1: Rating and performance</em>).</p>
 
   <h4>Kesalahan umum</h4>
-  <p>Kekeliruan yang paling sering muncul pada inverter/VSD pengantar. Teori mesin listrik penuh milik cabang ialah melompat ke hitungan sebelum memeriksa syarat kaidah yang dipakai (LVDT mengukur 0,25 mm sampai 250 mm tanpa gesekan inti); hasilnya tampak rapi padahal tidak berlaku. Subbab ini menandai titik periksa syarat itu secara eksplisit dan menampilkan satu pengerjaan keliru yang lalu diperbaiki baris demi baris.</p>
+  <p>Menaikkan setelan overload jauh di atas $I_n$ agar motor berhenti trip padahal beban mekanik sebenarnya macet.</p>
 
   </details>
 
   <details>
-  <summary><h3>C. Mekanisme inverter/VSD pengantar. Teori mesin listrik penuh milik cabang langkah demi langkah</h3></summary>
+  <summary><h3>B. Sensor suhu lilitan PTC, NTC, dan PT100</h3></summary>
 
+  <p><strong>Catatan:</strong> Lingkup subbab ini meninjau sensor suhu lilitan ptc, ntc, dan pt100 dalam konteks proteksi beban lebih dan termal.</p>
   <p><strong>Brief:</strong></p>
 
   <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan inverter/VSD pengantar. Teori mesin listrik penuh milik cabang secara tepat dalam rangkaian contoh penerapan gagasan inverter/VSD pengantar. Teori mesin listrik penuh milik cabang. Pada akhir subbab, pembaca sanggup membedakan inverter/VSD pengantar. Teori mesin listrik penuh milik cabang dari pokok tetangga dalam bab yang sama dan memilih pendekatan yang tepat untuk masing-masing di dalam contoh penerapan gagasan inverter/VSD pengantar. Teori mesin listrik penuh milik cabang.</p>
+  <p>Pembaca mampu mengintegrasikan proteksi termal langsung di dalam slot stator untuk mendeteksi panas berlebih aktual.</p>
 
   <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok mekanisme inverter/VSD pengantar. Teori mesin listrik penuh milik cabang langkah demi langkah dalam contoh penerapan gagasan inverter/VSD pengantar. Teori mesin listrik penuh milik cabang</li>
-    <li>Kerangka: RTD Pt100 linear; termokopel berjangkauan suhu lebih lebar; kerangka kerja terkait: sinyal standar 4-20 mA kebal gangguan dan putus terdeteksi</li>
-    <li>Fokus bahasan: bagian pembentuknya beserta hubungan antarunsur</li>
-  </ul>
+  <ul><li>Pokok bahasan utama mengenai sensor suhu lilitan ptc, ntc, dan pt100.</li><li>Verifikasi teknis: pilih PTC bila hanya butuh sinyal trip alarm/stop lewat relay termistor.</li><li>Pencegahan kekeliruan: mengandalkan overload arus saja untuk melindungi motor yang sering mengalami penyumbatan kipas pendingin.</li></ul>
 
   <h4>Definisi &amp; notasi</h4>
-  <p>Subbab ini membuka dengan menegaskan arti inverter/VSD pengantar. Teori mesin listrik penuh milik cabang sebagaimana dirumuskan pakem kelompok Sensor dan Aktuator: karakteristik statis: linearitas, histeresis, resolusi, sensitivitas. Istilah penyusunnya — inverter/VSD pengantar. Teori mesin listrik penuh milik cabang — didefinisikan satu per satu sebelum dipakai, dan istilah yang mirip tetapi berlainan makna ditegaskan batasnya terhadap pokok tetangga di dalam contoh penerapan gagasan inverter/VSD pengantar. Teori mesin listrik penuh milik cabang. Notasi serta singkatan ditulis lengkap saat pertama kali muncul (nama besaran, simbol, dan satuannya bila ada), kemudian dipakai secara konsisten sampai akhir bab; lambang yang sama tidak dibiarkan bergeser arti antar subbab.</p>
+  <p>Termistor PTC melonjak resistansinya secara tajam di sekitar suhu ambang (mis. $130^\circ\text{C}$ atau $150^\circ\text{C}$); PT100 linier untuk pemantauan kontinu.</p>
 
   <h4>Rumus &amp; prosedur</h4>
-  <p>Kaidah hitung yang mengatur inverter/VSD pengantar. Teori mesin listrik penuh milik cabang diringkas oleh pakem kelompok berikut: strain gauge: faktor gauge ±2 untuk foil logam. Subbab ini menurunkan kaidah itu dari definisi, lalu memakainya dalam prosedur baku berikut.</p>
-  <ul>
-    <li>Berangkat dari definisi inverter/VSD pengantar. Teori mesin listrik penuh milik cabang pada label sebelumnya, tuliskan hubungan yang menghubungkan besaran diketahui dengan yang ditanyakan.</li>
-    <li>Susun data ke bentuk yang diminta kaidah (samakan satuan, rapikan tanda, kelompokkan suku sejenis bila ada).</li>
-    <li>Jalankan prosedur baris demi baris; di setiap pergantian baris, sebutkan kaidah yang dipakai agar pengerjaan dapat diaudit.</li>
-    <li>Nilai hasil dengan dua cara: taksiran kewajaran dan pengerjaan balik dari jawaban menuju data awal.</li>
-  </ul>
+  <p>1. Pilih PTC bila hanya butuh sinyal trip alarm/stop lewat relay termistor; 2. Pilih PT100 bila butuh pencatatan tren suhu di PLC/SCADA; 3. Pastikan kabel sensor memiliki isolasi memadai terhadap tegangan lilitan.</p>
 
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh terpandu pada subbab ini menuntaskan satu kasus inverter/VSD pengantar. Teori mesin listrik penuh milik cabang dari awal sampai akhir: rumusan soal, penerapan pakem aktuator mengubah sinyal kendali menjadi gerak mekanik pada inverter/VSD pengantar. Teori mesin listrik penuh milik cabang, sampai penafsiran hasil — setiap baris hitungan diberi keterangan kaidah yang sedang dipakai.</p>
-  <ul>
-    <li>Kerjakan soal dengan pola contoh tetapi data inverter/VSD pengantar. Teori mesin listrik penuh milik cabang yang baru; kunci hanya memuat hasil akhir, jadi langkah harus ditulis lengkap.</li>
-    <li>Buat satu soal setara tentang inverter/VSD pengantar. Teori mesin listrik penuh milik cabang dari konteks bab ini, tukarkan dengan pembaca lain, dan nilai pengerjaannya memakai daftar periksa subbab ini.</li>
-    <li>Tutup subbab dengan satu soal campuran yang memadukan subbab ini dengan subbab sebelumnya dalam bab yang sama.</li>
-  </ul>
+  <p>Motor bekerja di ruang ventilasi tersumbat meski arusnya tidak melebihi $I_n$. Sensor mana yang tetap berhasil mendeteksi bahaya overheat? <em>Kunci singkat:</em> Sensor suhu internal lilitan (PTC/NTC/PT100), bukan relay arus semata.</p>
 
   <h4>Batas Cakupan</h4>
-  <p>Ruang lingkup subbab ini ialah pokok judulnya di dalam contoh penerapan gagasan inverter/VSD pengantar. Teori mesin listrik penuh milik cabang. Ruang subbab sebelumnya ("Besaran penentu dan hubungan dasar inverter/VSD pengantar. Teori mesin listrik penuh milik cabang") dan subbab berikutnya ("Bukti, data, dan contoh pendukung inverter/VSD pengantar. Teori mesin listrik penuh milik cabang") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
+  <p>Tidak membahas kalibrasi jembatan Wheatstone presisi tinggi untuk PT100.</p>
 
   <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Besaran penentu dan hubungan dasar inverter/VSD pengantar. Teori mesin listrik penuh milik cabang" sebagai bekal masuk; tanpa bekal itu, inverter/VSD pengantar. Teori mesin listrik penuh milik cabang kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Bukti, data, dan contoh pendukung inverter/VSD pengantar. Teori mesin listrik penuh milik cabang", yang memakai pokok ini sebagai langkah awal pengerjaannya. Kedudukan subbab ini pada cabang Kontrol Mekatronika dan Robotika ditopang oleh pakem LVDT mengukur 0,25 mm sampai 250 mm tanpa gesekan inti; dari simpul itulah jalur belajar diteruskan ke pokok lain yang memakai hasil inverter/VSD pengantar. Teori mesin listrik penuh milik cabang sebagai bahan mentahnya.</p>
+  <p>Melanjutkan pembahasan <em>Relay beban lebih termal, bimetal, dan kelas trip</em>, subbab ini menjadi fondasi langsung untuk <em>Model termal elektronik $I^2t$ di dalam drive</em>. <em>Sumber:</em> IEC 60034-1:2022 (Ed. 14.0, <em>Rotating electrical machines — Part 1: Rating and performance</em>).</p>
 
   <h4>Kesalahan umum</h4>
-  <p>Notasi pada inverter/VSD pengantar. Teori mesin listrik penuh milik cabang rawan disalahbaca ketika lambang yang sama dipakai untuk dua makna berbeda saat konteksnya bergeser di dalam contoh penerapan gagasan inverter/VSD pengantar. Teori mesin listrik penuh milik cabang. Subbab ini menegaskan kembali arti tiap lambang saat pertama muncul, menekankan pakem strain gauge: faktor gauge ±2 untuk foil logam, dan menutup dengan daftar kekeliruan tulis yang wajib dihindari pembaca.</p>
+  <p>Mengandalkan overload arus saja untuk melindungi motor yang sering mengalami penyumbatan kipas pendingin.</p>
 
   </details>
 
   <details>
-  <summary><h3>D. Bukti, data, dan contoh pendukung inverter/VSD pengantar. Teori mesin listrik penuh milik cabang</h3></summary>
+  <summary><h3>C. Model termal elektronik $I^2t$ di dalam drive</h3></summary>
 
+  <p><strong>Catatan:</strong> Lingkup subbab ini meninjau model termal elektronik $i^2t$ di dalam drive dalam konteks proteksi beban lebih dan termal.</p>
   <p><strong>Brief:</strong></p>
 
   <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan inverter/VSD pengantar. Teori mesin listrik penuh milik cabang secara tepat dalam rangkaian contoh penerapan gagasan inverter/VSD pengantar. Teori mesin listrik penuh milik cabang. Tujuan ini terukur dari langkah tertulis yang lengkap pada soal setara mengenai inverter/VSD pengantar. Teori mesin listrik penuh milik cabang — bukan dari jawaban akhir yang ditebak tanpa alasan.</p>
+  <p>Pembaca mampu memahami cara drive menghitung akumulasi panas virtual dan mengaktifkan alarm overload.</p>
 
   <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok bukti dalam contoh penerapan gagasan inverter/VSD pengantar. Teori mesin listrik penuh milik cabang</li>
-    <li>Pokok data pada subbab ini</li>
-    <li>Pokok dan contoh pendukung inverter/VSD pengantar. Teori mesin listrik penuh milik cabang pada subbab ini</li>
-    <li>Kerangka: karakteristik statis: linearitas, histeresis, resolusi, sensitivitas; dimensi hitung terkait: encoder inkremental menghitung pulsa; absolut membaca kode posisi</li>
-    <li>Fokus bahasan: cara memeriksa kebenaran hasil pada pokok ini</li>
-  </ul>
+  <ul><li>Pokok bahasan utama mengenai model termal elektronik $i^2t$ di dalam drive.</li><li>Verifikasi teknis: masukkan nilai arus nominal motor $I_n$ dengan tepat ke parameter drive.</li><li>Pencegahan kekeliruan: mematikan proteksi $I^2t$ drive saat commissioning lalu lupa mengaktifkannya kembali.</li></ul>
 
   <h4>Definisi &amp; notasi</h4>
-  <p>Definisi kerja yang dipakai sejak subbab ini: inverter/VSD pengantar. Teori mesin listrik penuh milik cabang dipahami mengikuti pakem kelompok Sensor dan Aktuator — karakteristik statis: linearitas, histeresis, resolusi, sensitivitas. Pembaca dikenalkan pada kosakata pokoknya — inverter/VSD pengantar. Teori mesin listrik penuh milik cabang — beserta notasi penulisannya sebelum masuk ke pengerjaan. Bila satu lambang muncul dalam dua konteks di contoh penerapan gagasan inverter/VSD pengantar. Teori mesin listrik penuh milik cabang, perbedaannya ditandai secara eksplisit agar tidak terbawa keliru ke subbab berikutnya.</p>
+  <p>Integrasi energi termal proporsional terhadap $\int (I(t)^2 - I_{\text{kont}}^2)\,dt$ dengan batas kapasitas $I^2t$ katalog.</p>
 
   <h4>Rumus &amp; prosedur</h4>
-  <p>Prosedur pada inverter/VSD pengantar. Teori mesin listrik penuh milik cabang bertumpu pada pakem kelompok ini: aktuator mengubah sinyal kendali menjadi gerak mekanik. Setiap pemakaiannya ditulis sebagai urutan langkah yang dapat diperiksa ulang oleh pembaca lain.</p>
-  <ul>
-    <li>Tulis ulang soal inverter/VSD pengantar. Teori mesin listrik penuh milik cabang dengan kalimat sendiri: apa datanya, apa yang dicari.</li>
-    <li>Periksa syarat berlakunya pakem pada data tersebut dan tuliskan alasan pemilihan kaidahnya di tepi pengerjaan.</li>
-    <li>Kerjakan substitusi tahap demi tahap tanpa melompat baris, jaga konsistensi satuan dan tanda pada setiap baris.</li>
-    <li>Tutup dengan uji balik: cocokkan hasil terhadap taksiran awal dan terhadap bunyi pertanyaan semula.</li>
-  </ul>
+  <p>1. Masukkan nilai arus nominal motor $I_n$ dengan tepat ke parameter drive; 2. Atur faktor kurva kecepatan rendah untuk motor IC411; 3. Simpan riwayat alarm trip untuk analisis akar masalah.</p>
 
   <h4>Contoh &amp; latihan</h4>
-  <p>Satu contoh penuh membuka subbab ini: dari situasi contoh penerapan gagasan inverter/VSD pengantar. Teori mesin listrik penuh milik cabang diambil kasus yang memuat inverter/VSD pengantar. Teori mesin listrik penuh milik cabang, lalu inverter/VSD pengantar. Teori mesin listrik penuh milik cabang dikerjakan mengikuti pakem strain gauge: faktor gauge ±2 untuk foil logam sampai diperoleh hasil yang ditafsirkan maknanya dalam situasi tersebut.</p>
-  <ul>
-    <li>Latihan meniru: selesaikan kasus sejajar dengan mengganti data inverter/VSD pengantar. Teori mesin listrik penuh milik cabang dari contoh, tanpa mengubah urutan langkahnya.</li>
-    <li>Latihan mengubah: susun ulang kasusnya sehingga inverter/VSD pengantar. Teori mesin listrik penuh milik cabang harus dimulai dari besaran yang berbeda, dan jelaskan penyesuaian langkahnya.</li>
-    <li>Latihan menilai: bandingkan dua pengerjaan yang sama-sama sampai ke jawaban; tentukan mana yang alasannya sah dan tulis dasar penilaiannya.</li>
-  </ul>
+  <p>Servo dengan arus kontinu $I_n=5$ A dipaksa menarik arus puncak $10$ A ($2\times I_n$). Berapa kali lebih cepat akumulasi panas $I^2R$ dibanding kondisi nominal? <em>Kunci singkat:</em> Empat kali lipat ($2^2 = 4\times$).</p>
 
   <h4>Batas Cakupan</h4>
-  <p>Di sini contoh penerapan gagasan inverter/VSD pengantar. Teori mesin listrik penuh milik cabang dibatasi pada pokok judul subbab ini saja. Ruang subbab sebelumnya ("Mekanisme inverter/VSD pengantar. Teori mesin listrik penuh milik cabang langkah demi langkah") dan subbab berikutnya ("Penerapan inverter/VSD pengantar. Teori mesin listrik penuh milik cabang pada kasus nyata") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
+  <p>Tidak membahas algoritma estimasi suhu magnet permanen rotor tingkat lanjut.</p>
 
   <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Mekanisme inverter/VSD pengantar. Teori mesin listrik penuh milik cabang langkah demi langkah" sebagai bekal masuk; tanpa bekal itu, inverter/VSD pengantar. Teori mesin listrik penuh milik cabang kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Penerapan inverter/VSD pengantar. Teori mesin listrik penuh milik cabang pada kasus nyata", yang memakai pokok ini sebagai langkah awal pengerjaannya. Dalam susunan cabang Kontrol Mekatronika dan Robotika, subbab ini menempati simpul yang menghubungkan contoh penerapan gagasan inverter/VSD pengantar. Teori mesin listrik penuh milik cabang dengan pakem encoder inkremental menghitung pulsa; absolut membaca kode posisi; menguasainya membuat pakem-pakem tetangga dalam bab ini terbaca sebagai satu kesatuan.</p>
-
-  </details>
-
-  <details>
-  <summary><h3>E. Penerapan inverter/VSD pengantar. Teori mesin listrik penuh milik cabang pada kasus nyata</h3></summary>
-
-  <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan inverter/VSD pengantar. Teori mesin listrik penuh milik cabang secara tepat dalam rangkaian contoh penerapan gagasan inverter/VSD pengantar. Teori mesin listrik penuh milik cabang. Pembaca dinyatakan tuntas bila sanggup memeriksa kewajaran hasil inverter/VSD pengantar. Teori mesin listrik penuh milik cabang dan menunjukkan letak kekeliruan pada pengerjaan yang sengaja dibuat menyimpang.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok penerapan inverter/VSD pengantar. Teori mesin listrik penuh milik cabang pada kasus nyata dalam contoh penerapan gagasan inverter/VSD pengantar. Teori mesin listrik penuh milik cabang</li>
-    <li>Kerangka: sinyal standar 4-20 mA kebal gangguan dan putus terdeteksi; dimensi hitung terkait: LVDT mengukur 0,25 mm sampai 250 mm tanpa gesekan inti</li>
-    <li>Fokus bahasan: butir yang diteruskan dari pokok ini ke subbab berikutnya</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Subbab ini membuka dengan menegaskan arti inverter/VSD pengantar. Teori mesin listrik penuh milik cabang sebagaimana dirumuskan pakem kelompok Sensor dan Aktuator: RTD Pt100 linear; termokopel berjangkauan suhu lebih lebar. Istilah penyusunnya — inverter/VSD pengantar. Teori mesin listrik penuh milik cabang — didefinisikan satu per satu sebelum dipakai, dan istilah yang mirip tetapi berlainan makna ditegaskan batasnya terhadap pokok tetangga di dalam contoh penerapan gagasan inverter/VSD pengantar. Teori mesin listrik penuh milik cabang. Notasi serta singkatan ditulis lengkap saat pertama kali muncul (nama besaran, simbol, dan satuannya bila ada), kemudian dipakai secara konsisten sampai akhir bab; lambang yang sama tidak dibiarkan bergeser arti antar subbab.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Kaidah hitung yang mengatur inverter/VSD pengantar. Teori mesin listrik penuh milik cabang diringkas oleh pakem kelompok berikut: sinyal standar 4-20 mA kebal gangguan dan putus terdeteksi. Subbab ini menurunkan kaidah itu dari definisi, lalu memakainya dalam prosedur baku berikut.</p>
-  <ul>
-    <li>Berangkat dari definisi inverter/VSD pengantar. Teori mesin listrik penuh milik cabang pada label sebelumnya, tuliskan hubungan yang menghubungkan besaran diketahui dengan yang ditanyakan.</li>
-    <li>Susun data ke bentuk yang diminta kaidah (samakan satuan, rapikan tanda, kelompokkan suku sejenis bila ada).</li>
-    <li>Jalankan prosedur baris demi baris; di setiap pergantian baris, sebutkan kaidah yang dipakai agar pengerjaan dapat diaudit.</li>
-    <li>Nilai hasil dengan dua cara: taksiran kewajaran dan pengerjaan balik dari jawaban menuju data awal.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Contoh terpandu pada subbab ini menuntaskan satu kasus inverter/VSD pengantar. Teori mesin listrik penuh milik cabang dari awal sampai akhir: rumusan soal, penerapan pakem encoder inkremental menghitung pulsa; absolut membaca kode posisi pada inverter/VSD pengantar. Teori mesin listrik penuh milik cabang, sampai penafsiran hasil — setiap baris hitungan diberi keterangan kaidah yang sedang dipakai.</p>
-  <ul>
-    <li>Kerjakan soal dengan pola contoh tetapi data inverter/VSD pengantar. Teori mesin listrik penuh milik cabang yang baru; kunci hanya memuat hasil akhir, jadi langkah harus ditulis lengkap.</li>
-    <li>Buat satu soal setara tentang inverter/VSD pengantar. Teori mesin listrik penuh milik cabang dari konteks bab ini, tukarkan dengan pembaca lain, dan nilai pengerjaannya memakai daftar periksa subbab ini.</li>
-    <li>Tutup subbab dengan satu soal campuran yang memadukan subbab ini dengan subbab sebelumnya dalam bab yang sama.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Ruang lingkup subbab ini ialah pokok judulnya di dalam contoh penerapan gagasan inverter/VSD pengantar. Teori mesin listrik penuh milik cabang. Ruang subbab sebelumnya ("Bukti, data, dan contoh pendukung inverter/VSD pengantar. Teori mesin listrik penuh milik cabang") dan subbab berikutnya ("Batas keabsahan dan kegagalan model inverter/VSD pengantar. Teori mesin listrik penuh milik cabang") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Bukti, data, dan contoh pendukung inverter/VSD pengantar. Teori mesin listrik penuh milik cabang" sebagai bekal masuk; tanpa bekal itu, inverter/VSD pengantar. Teori mesin listrik penuh milik cabang kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Batas keabsahan dan kegagalan model inverter/VSD pengantar. Teori mesin listrik penuh milik cabang", yang memakai pokok ini sebagai langkah awal pengerjaannya. Kedudukan subbab ini pada cabang Kontrol Mekatronika dan Robotika ditopang oleh pakem aktuator mengubah sinyal kendali menjadi gerak mekanik; dari simpul itulah jalur belajar diteruskan ke pokok lain yang memakai hasil inverter/VSD pengantar. Teori mesin listrik penuh milik cabang sebagai bahan mentahnya.</p>
+  <p>Melanjutkan pembahasan <em>Sensor suhu lilitan PTC, NTC, dan PT100</em>, subbab ini menjadi fondasi langsung untuk <em>Deteksi kehilangan fasa, ketidakseimbangan tegangan, dan arus tanah</em>. <em>Sumber:</em> Hughes, A., &amp; Drury, B. (2019). <em>Electric Motors and Drives</em> (5th ed.). Newnes.</p>
 
   <h4>Kesalahan umum</h4>
-  <p>Notasi pada inverter/VSD pengantar. Teori mesin listrik penuh milik cabang rawan disalahbaca ketika lambang yang sama dipakai untuk dua makna berbeda saat konteksnya bergeser di dalam contoh penerapan gagasan inverter/VSD pengantar. Teori mesin listrik penuh milik cabang. Subbab ini menegaskan kembali arti tiap lambang saat pertama muncul, menekankan pakem sinyal standar 4-20 mA kebal gangguan dan putus terdeteksi, dan menutup dengan daftar kekeliruan tulis yang wajib dihindari pembaca.</p>
+  <p>Mematikan proteksi $I^2t$ drive saat commissioning lalu lupa mengaktifkannya kembali.</p>
 
   </details>
 
   <details>
-  <summary><h3>F. Batas keabsahan dan kegagalan model inverter/VSD pengantar. Teori mesin listrik penuh milik cabang</h3></summary>
+  <summary><h3>D. Deteksi kehilangan fasa, ketidakseimbangan tegangan, dan arus tanah</h3></summary>
 
+  <p><strong>Catatan:</strong> Lingkup subbab ini meninjau deteksi kehilangan fasa, ketidakseimbangan tegangan, dan arus tanah dalam konteks proteksi beban lebih dan termal.</p>
   <p><strong>Brief:</strong></p>
 
   <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan inverter/VSD pengantar. Teori mesin listrik penuh milik cabang secara tepat dalam rangkaian contoh penerapan gagasan inverter/VSD pengantar. Teori mesin listrik penuh milik cabang. Pada akhir subbab, pembaca sanggup membedakan inverter/VSD pengantar. Teori mesin listrik penuh milik cabang dari pokok tetangga dalam bab yang sama dan memilih pendekatan yang tepat untuk masing-masing di dalam contoh penerapan gagasan inverter/VSD pengantar. Teori mesin listrik penuh milik cabang.</p>
+  <p>Pembaca mampu mencegah kerusakan motor tiga fasa akibat gangguan kualitas daya jala-jala.</p>
 
   <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok batas keabsahan dalam contoh penerapan gagasan inverter/VSD pengantar. Teori mesin listrik penuh milik cabang</li>
-    <li>Pokok kegagalan model inverter/VSD pengantar. Teori mesin listrik penuh milik cabang pada subbab ini</li>
-    <li>Kerangka: sinyal standar 4-20 mA kebal gangguan dan putus terdeteksi; kerangka kerja terkait: aktuator mengubah sinyal kendali menjadi gerak mekanik</li>
-    <li>Fokus bahasan: kesalahan tafsir yang paling sering muncul pada pokok ini</li>
-  </ul>
+  <ul><li>Pokok bahasan utama mengenai deteksi kehilangan fasa, ketidakseimbangan tegangan, dan arus tanah.</li><li>Verifikasi teknis: ukur ketiga tegangan fasa-ke-fasa di terminal motor.</li><li>Pencegahan kekeliruan: membiarkan motor tiga fasa berjalan pada kondisi satu fasa putus karena beban sedang ringan.</li></ul>
 
   <h4>Definisi &amp; notasi</h4>
-  <p>Pengertian pokok yang dikunci di subbab ini ialah inverter/VSD pengantar. Teori mesin listrik penuh milik cabang, dibaca persis dalam pakem kelompok Sensor dan Aktuator: aktuator mengubah sinyal kendali menjadi gerak mekanik. Istilah penyusunnya — inverter/VSD pengantar. Teori mesin listrik penuh milik cabang — didefinisikan satu per satu sebelum dipakai, dan istilah yang mirip tetapi berlainan makna ditegaskan batasnya terhadap pokok tetangga di dalam contoh penerapan gagasan inverter/VSD pengantar. Teori mesin listrik penuh milik cabang. Notasi serta singkatan ditulis lengkap saat pertama kali muncul (nama besaran, simbol, dan satuannya bila ada), kemudian dipakai secara konsisten sampai akhir bab; lambang yang sama tidak dibiarkan bergeser arti antar subbab.</p>
+  <p>Ketidakseimbangan tegangan sebesar $2\%$ dapat menimbulkan ketidakseimbangan arus $10$–$15\%$ dan lonjakan panas rotor.</p>
 
   <h4>Rumus &amp; prosedur</h4>
-  <p>Rumus tumpuan subbab ini adalah pakem kelompok berikut: LVDT mengukur 0,25 mm sampai 250 mm tanpa gesekan inti. Hubungan itu dipakai hanya setelah syarat pada data terpenuhi, bukan dihafal lepas dari konteks inverter/VSD pengantar. Teori mesin listrik penuh milik cabang.</p>
-  <ul>
-    <li>Catat besaran yang diketahui dan yang ditanyakan pada inverter/VSD pengantar. Teori mesin listrik penuh milik cabang, lengkap dengan satuan dan tandanya.</li>
-    <li>Tentukan kaidah dari pakem di atas yang syaratnya cocok dengan data; bila syaratnya tidak terpenuhi, kembali ke definisi pada label sebelumnya.</li>
-    <li>Ganti nilai ke dalam rumus selangkah demi selangkah — satu baris untuk satu operasi — supaya titik kekeliruan mudah dilacak.</li>
-    <li>Periksa hasil dengan taksiran kasar dan dengan memasukkannya kembali ke hubungan awal; hasil baru diterima bila kedua pemeriksaan itu lolos.</li>
-  </ul>
+  <p>1. Ukur ketiga tegangan fasa-ke-fasa di terminal motor; 2. Hitung persentase ketidakseimbangan terhadap rata-rata; 3. Aktifkan relay phase-failure atau proteksi phase-loss pada drive.</p>
 
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh yang dikerjakan sampai tuntas memakai sebuah soal terstruktur tentang contoh penerapan gagasan inverter/VSD pengantar. Teori mesin listrik penuh milik cabang yang memuat inverter/VSD pengantar. Teori mesin listrik penuh milik cabang: diketahui dan ditanyakan ditulis lebih dulu, pakem karakteristik statis: linearitas, histeresis, resolusi, sensitivitas diterapkan pada inverter/VSD pengantar. Teori mesin listrik penuh milik cabang baris demi baris disertai alasan tiap langkah, dan hasil akhirnya ditafsirkan kembali ke bunyi soal — tidak berhenti pada angka.</p>
-  <ul>
-    <li>Soal tiruan: kerjakan kembali contoh dengan data pada inverter/VSD pengantar. Teori mesin listrik penuh milik cabang diganti; selesaikan sebelum membuka pembahasan.</li>
-    <li>Soal ubahan: tukar besaran yang ditanyakan pada inverter/VSD pengantar. Teori mesin listrik penuh milik cabang, lalu tunjukkan langkah mana yang berubah karenanya.</li>
-    <li>Soal penalaran: periksa pengerjaan teman yang disediakan di subbab ini, temukan baris pertamanya yang keliru, dan perbaiki dengan alasan tertulis.</li>
-  </ul>
+  <p>Tegangan saluran terukur $390$ V, $402$ V, dan $408$ V (rata-rata $400$ V). Hitung deviasi maksimum dan persentase ketidakseimbangannya. <em>Kunci singkat:</em> Deviasi $10$ V; ketidakseimbangan $2{,}5\%$ (waspada pemanasan berlebih).</p>
 
   <h4>Batas Cakupan</h4>
-  <p>Di sini contoh penerapan gagasan inverter/VSD pengantar. Teori mesin listrik penuh milik cabang dibatasi pada pokok judul subbab ini saja. Ruang subbab sebelumnya ("Penerapan inverter/VSD pengantar. Teori mesin listrik penuh milik cabang pada kasus nyata") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
+  <p>Tidak mencakup perancangan filter harmonisa aktif gardu distribusi.</p>
 
   <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Penerapan inverter/VSD pengantar. Teori mesin listrik penuh milik cabang pada kasus nyata" sebagai bekal masuk; tanpa bekal itu, inverter/VSD pengantar. Teori mesin listrik penuh milik cabang kehilangan titik berangkatnya. Sebagai subbab penutup bab, pokok ini merangkum bekal contoh penerapan gagasan inverter/VSD pengantar. Teori mesin listrik penuh milik cabang untuk dipakai pada bab berikutnya, "Keterkaitan motor stepper (unipolar/bipolar, microstepping) dan servo dengan bahasan lain di buku ini". Pada peta cabang Kontrol Mekatronika dan Robotika, pokok ini bertumpu pada pakem sinyal standar 4-20 mA kebal gangguan dan putus terdeteksi dan menjadi prasyarat membaca pakem lain dalam bab yang sama.</p>
+  <p>Melanjutkan pembahasan <em>Model termal elektronik $I^2t$ di dalam drive</em>, subbab ini menjadi fondasi langsung untuk <em>Pemutus daya motor (MPCB), sekering, dan koordinasi tipe 1/2</em>. <em>Sumber:</em> IEC 60034-1:2022 (Ed. 14.0, <em>Rotating electrical machines — Part 1: Rating and performance</em>).</p>
+
+  <h4>Kesalahan umum</h4>
+  <p>Membiarkan motor tiga fasa berjalan pada kondisi satu fasa putus karena beban sedang ringan.</p>
+
+  </details>
+
+  <details>
+  <summary><h3>E. Pemutus daya motor (MPCB), sekering, dan koordinasi tipe 1/2</h3></summary>
+
+  <p><strong>Catatan:</strong> Lingkup subbab ini meninjau pemutus daya motor (mpcb), sekering, dan koordinasi tipe 1/2 dalam konteks proteksi beban lebih dan termal.</p>
+  <p><strong>Brief:</strong></p>
+
+  <h4>Tujuan</h4>
+  <p>Pembaca mampu memilih perangkat proteksi hubung singkat sesuai tingkat keselamatan pasca-gangguan.</p>
+
+  <h4>Poin bahasan</h4>
+  <ul><li>Pokok bahasan utama mengenai pemutus daya motor (mpcb), sekering, dan koordinasi tipe 1/2.</li><li>Verifikasi teknis: cek kapasitas pemutusan (Icu/Ics) di titik pemasangan panel.</li><li>Pencegahan kekeliruan: memakai MCB penerangan kurva B biasa untuk pengasutan motor induksi sehingga selalu trip sesaat.</li></ul>
+
+  <h4>Definisi &amp; notasi</h4>
+  <p>Koordinasi Tipe 1 mengizinkan kerusakan komponen proteksi saat hubung singkat; Tipe 2 menjaga kontaktor tetap layak pakai setelah gangguan dibersihkan.</p>
+
+  <h4>Rumus &amp; prosedur</h4>
+  <p>1. Cek kapasitas pemutusan (Icu/Ics) di titik pemasangan panel; 2. Pilih koordinasi Tipe 2 untuk lini produksi kritis guna meminimalkan downtime; 3. Pasangkan MPCB dan kontaktor sesuai tabel koordinasi vendor.</p>
+
+  <h4>Contoh &amp; latihan</h4>
+  <p>Lini bottling otomatis menuntut pemulihan cepat dalam hitungan menit jika terjadi hubung singkat kabel motor. Koordinasi mana yang direkomendasikan? <em>Kunci singkat:</em> Koordinasi Tipe 2.</p>
+
+  <h4>Batas Cakupan</h4>
+  <p>Tidak mencakup perhitungan energi busur api (arc flash) NFPA 70E.</p>
+
+  <h4>Keterkaitan</h4>
+  <p>Melanjutkan pembahasan <em>Deteksi kehilangan fasa, ketidakseimbangan tegangan, dan arus tanah</em>, subbab ini menjadi fondasi langsung untuk <em>Kesalahan memilih ukuran motor hanya dari daya nominal</em>. <em>Sumber:</em> IEC 60034-1:2022 (Ed. 14.0, <em>Rotating electrical machines — Part 1: Rating and performance</em>).</p>
+
+  <h4>Kesalahan umum</h4>
+  <p>Memakai MCB penerangan kurva B biasa untuk pengasutan motor induksi sehingga selalu trip sesaat.</p>
 
   </details>
 
 </details>
 
 <details>
-<summary><h2>Bab 14: Keterkaitan motor stepper (unipolar/bipolar, microstepping) dan servo dengan bahasan lain di buku ini</h2></summary>
+<summary><h2>Bab 14: Kesalahan umum perancangan motor</h2></summary>
 
-<p><em>Konteks bab:</em> Bab ini merupakan satu rangkaian bahasan dalam buku "Motor Listrik untuk Mesin: AC, BLDC, Servo, dan Stepper" (Bidang Teknik Mesin, cabang Kontrol Mekatronika dan Robotika, kelompok Sensor dan Aktuator). Isi bab bergerak melalui pengertian motor stepper (unipolar/bipolar, microstepping) dan servo dan kedudukannya dalam bab ini; Besaran penentu dan hubungan dasar motor stepper (unipolar/bipolar, microstepping) dan servo; Penerapan motor stepper (unipolar/bipolar, microstepping) dan servo pada kasus nyata; Sejarah singkat pemahaman tentang motor stepper (unipolar/bipolar, microstepping) dan servo. Uraian lengkapnya mengikuti Batas Cakupan buku yang tertulis pada awal berkas, dengan keterkaitan motor stepper (unipolar/bipolar, microstepping) dan servo dengan bahasan lain di buku ini sebagai benang merah bahasannya.</p>
+<p><strong>Catatan:</strong> Bab ini membahas Kesalahan umum perancangan motor secara runtut melalui: Kesalahan memilih ukuran motor hanya dari daya nominal, Kesalahan mengabaikan gaya samping dan ketidaksejajaran poros, Kesalahan arus balik regeneratif dan overvoltage bus DC, Kesalahan kompatibilitas tegangan, frekuensi, dan fasa suplai, Kesalahan salah kaprah pada motor tanpa ventilasi dan debu. Seluruh rumus dan contoh mengacu pada standar IEC/ISO dan literatur penggerak mesin baku.</p>
 
   <details>
-  <summary><h3>A. Pengertian motor stepper (unipolar/bipolar, microstepping) dan servo dan kedudukannya dalam bab ini</h3></summary>
+  <summary><h3>A. Kesalahan memilih ukuran motor hanya dari daya nominal</h3></summary>
 
+  <p><strong>Catatan:</strong> Lingkup subbab ini meninjau kesalahan memilih ukuran motor hanya dari daya nominal dalam konteks kesalahan umum perancangan motor.</p>
   <p><strong>Brief:</strong></p>
 
   <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan motor stepper (unipolar/bipolar, microstepping) dan servo secara tepat dalam rangkaian keterkaitan motor stepper (unipolar/bipolar, microstepping) dan servo dengan bahasan lain di buku ini. Keberhasilan subbab ini tampak ketika pembaca mengerjakan ulang pokok motor stepper (unipolar/bipolar tanpa membuka contoh dan mampu menyebutkan syarat yang membuat pengerjaannya sah.</p>
+  <p>Pembaca mampu mengoreksi kebiasaan mengabaikan torsi start, kecepatan dasar, dan faktor siklus kerja.</p>
 
   <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok pengertian motor stepper (unipolar/bipolar dalam keterkaitan motor stepper (unipolar/bipolar, microstepping) dan servo dengan bahasan lain di buku ini</li>
-    <li>Pokok microstepping) pada subbab ini</li>
-    <li>Pokok servo pada subbab ini</li>
-    <li>Kerangka: sinyal standar 4-20 mA kebal gangguan dan putus terdeteksi; dimensi hitung terkait: RTD Pt100 linear; termokopel berjangkauan suhu lebih lebar</li>
-    <li>Fokus bahasan: bagian pembentuknya beserta hubungan antarunsur</li>
-  </ul>
+  <ul><li>Pokok bahasan utama mengenai kesalahan memilih ukuran motor hanya dari daya nominal.</li><li>Verifikasi teknis: mulai selalu dari kebutuhan torsi dan kecepatan di sisi beban.</li><li>Pencegahan kekeliruan: menganggap label watt katalog sudah cukup menjamin motor mampu menggerakkan beban torsi tinggi berkecepatan rendah.</li></ul>
 
   <h4>Definisi &amp; notasi</h4>
-  <p>Subbab ini membuka dengan menegaskan arti motor stepper (unipolar/bipolar, microstepping) dan servo sebagaimana dirumuskan pakem kelompok Sensor dan Aktuator: servo berumpan-balik tertutup; stepper umumnya terbuka. Pembaca dikenalkan pada kosakata pokoknya — motor stepper (unipolar/bipolar; microstepping); servo — beserta notasi penulisannya sebelum masuk ke pengerjaan. Bila satu lambang muncul dalam dua konteks di keterkaitan motor stepper (unipolar/bipolar, microstepping) dan servo dengan bahasan lain di buku ini, perbedaannya ditandai secara eksplisit agar tidak terbawa keliru ke subbab berikutnya.</p>
+  <p>Dua motor sama-sama berdaya 1 kW memiliki torsi sangat berbeda jika satu berputar 3.000 rpm ($3{,}18$ N·m) dan lainnya 750 rpm ($12{,}7$ N·m).</p>
 
   <h4>Rumus &amp; prosedur</h4>
-  <p>Kaidah hitung yang mengatur motor stepper (unipolar/bipolar, microstepping) dan servo diringkas oleh pakem kelompok berikut: sinyal standar 4-20 mA kebal gangguan dan putus terdeteksi. Subbab ini menurunkan kaidah itu dari definisi, lalu memakainya dalam prosedur baku berikut.</p>
-  <ul>
-    <li>Berangkat dari definisi motor stepper (unipolar/bipolar, microstepping) dan servo pada label sebelumnya, tuliskan hubungan yang menghubungkan besaran diketahui dengan yang ditanyakan.</li>
-    <li>Susun data ke bentuk yang diminta kaidah (samakan satuan, rapikan tanda, kelompokkan suku sejenis bila ada).</li>
-    <li>Jalankan prosedur baris demi baris; di setiap pergantian baris, sebutkan kaidah yang dipakai agar pengerjaan dapat diaudit.</li>
-    <li>Nilai hasil dengan dua cara: taksiran kewajaran dan pengerjaan balik dari jawaban menuju data awal.</li>
-  </ul>
+  <p>1. Mulai selalu dari kebutuhan torsi dan kecepatan di sisi beban; 2. Evaluasi duty cycle dan suhu ambien; 3. Baru konversi ke daya mekanik sebagai cek silang akhir.</p>
 
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh terpandu pada subbab ini menuntaskan satu kasus motor stepper (unipolar/bipolar dari awal sampai akhir: rumusan soal, penerapan pakem aktuator mengubah sinyal kendali menjadi gerak mekanik pada motor stepper (unipolar/bipolar, microstepping) dan servo, sampai penafsiran hasil — setiap baris hitungan diberi keterangan kaidah yang sedang dipakai.</p>
-  <ul>
-    <li>Kerjakan soal dengan pola contoh tetapi data motor stepper (unipolar/bipolar yang baru; kunci hanya memuat hasil akhir, jadi langkah harus ditulis lengkap.</li>
-    <li>Buat satu soal setara tentang motor stepper (unipolar/bipolar, microstepping) dan servo dari konteks bab ini, tukarkan dengan pembaca lain, dan nilai pengerjaannya memakai daftar periksa subbab ini.</li>
-    <li>Tutup subbab dengan satu soal campuran yang memadukan subbab ini dengan subbab sebelumnya dalam bab yang sama.</li>
-  </ul>
+  <p>Motor 1,5 kW / 3.000 rpm diganti dengan motor 1,5 kW / 1.500 rpm tanpa mengubah pulley. Apa yang berubah pada torsi dan kecepatan beban? <em>Kunci singkat:</em> Torsi ganda ($9{,}55$ N·m vs $4{,}77$ N·m) dan kecepatan turun setengah.</p>
 
   <h4>Batas Cakupan</h4>
-  <p>Subbab ini hanya membahas pokok pada judulnya dalam keterkaitan motor stepper (unipolar/bipolar, microstepping) dan servo dengan bahasan lain di buku ini. Ruang subbab berikutnya ("Besaran penentu dan hubungan dasar motor stepper (unipolar/bipolar, microstepping) dan servo") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
+  <p>Tidak membahas modifikasi desain mekanik gearbox ulang.</p>
 
   <h4>Keterkaitan</h4>
-  <p>Sebagai subbab pembuka, motor stepper (unipolar/bipolar, microstepping) dan servo meletakkan bekal bagi seluruh rangkaian keterkaitan motor stepper (unipolar/bipolar, microstepping) dan servo dengan bahasan lain di buku ini. Ke depan, hasilnya diteruskan ke "Besaran penentu dan hubungan dasar motor stepper (unipolar/bipolar, microstepping) dan servo", yang memakai pokok ini sebagai langkah awal pengerjaannya. Kedudukan subbab ini pada cabang Kontrol Mekatronika dan Robotika ditopang oleh pakem encoder inkremental menghitung pulsa; absolut membaca kode posisi; dari simpul itulah jalur belajar diteruskan ke pokok lain yang memakai hasil motor stepper (unipolar/bipolar, microstepping) dan servo sebagai bahan mentahnya.</p>
-
-  </details>
-
-  <details>
-  <summary><h3>B. Besaran penentu dan hubungan dasar motor stepper (unipolar/bipolar, microstepping) dan servo</h3></summary>
-
-  <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan motor stepper (unipolar/bipolar, microstepping) dan servo secara tepat dalam rangkaian keterkaitan motor stepper (unipolar/bipolar, microstepping) dan servo dengan bahasan lain di buku ini. Pembaca dinyatakan tuntas bila sanggup memeriksa kewajaran hasil motor stepper (unipolar/bipolar dan menunjukkan letak kekeliruan pada pengerjaan yang sengaja dibuat menyimpang.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok besaran penentu dalam keterkaitan motor stepper (unipolar/bipolar, microstepping) dan servo dengan bahasan lain di buku ini</li>
-    <li>Pokok hubungan dasar motor stepper (unipolar/bipolar pada subbab ini</li>
-    <li>Pokok microstepping) pada subbab ini</li>
-    <li>Kerangka: strain gauge: faktor gauge ±2 untuk foil logam; kerangka kerja terkait: servo berumpan-balik tertutup; stepper umumnya terbuka</li>
-    <li>Fokus bahasan: penerapannya pada contoh dalam bab yang sama</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Subbab ini membuka dengan menegaskan arti motor stepper (unipolar/bipolar, microstepping) dan servo sebagaimana dirumuskan pakem kelompok Sensor dan Aktuator: servo berumpan-balik tertutup; stepper umumnya terbuka. Istilah penyusunnya — motor stepper (unipolar/bipolar; microstepping); servo — didefinisikan satu per satu sebelum dipakai, dan istilah yang mirip tetapi berlainan makna ditegaskan batasnya terhadap pokok tetangga di dalam keterkaitan motor stepper (unipolar/bipolar, microstepping) dan servo dengan bahasan lain di buku ini. Notasi serta singkatan ditulis lengkap saat pertama kali muncul (nama besaran, simbol, dan satuannya bila ada), kemudian dipakai secara konsisten sampai akhir bab; lambang yang sama tidak dibiarkan bergeser arti antar subbab.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Kaidah hitung yang mengatur motor stepper (unipolar/bipolar, microstepping) dan servo diringkas oleh pakem kelompok berikut: sinyal standar 4-20 mA kebal gangguan dan putus terdeteksi. Subbab ini menurunkan kaidah itu dari definisi, lalu memakainya dalam prosedur baku berikut.</p>
-  <ul>
-    <li>Berangkat dari definisi motor stepper (unipolar/bipolar, microstepping) dan servo pada label sebelumnya, tuliskan hubungan yang menghubungkan besaran diketahui dengan yang ditanyakan.</li>
-    <li>Susun data ke bentuk yang diminta kaidah (samakan satuan, rapikan tanda, kelompokkan suku sejenis bila ada).</li>
-    <li>Jalankan prosedur baris demi baris; di setiap pergantian baris, sebutkan kaidah yang dipakai agar pengerjaan dapat diaudit.</li>
-    <li>Nilai hasil dengan dua cara: taksiran kewajaran dan pengerjaan balik dari jawaban menuju data awal.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Contoh terpandu pada subbab ini menuntaskan satu kasus motor stepper (unipolar/bipolar dari awal sampai akhir: rumusan soal, penerapan pakem karakteristik statis: linearitas, histeresis, resolusi, sensitivitas pada motor stepper (unipolar/bipolar, microstepping) dan servo, sampai penafsiran hasil — setiap baris hitungan diberi keterangan kaidah yang sedang dipakai.</p>
-  <ul>
-    <li>Kerjakan soal dengan pola contoh tetapi data motor stepper (unipolar/bipolar yang baru; kunci hanya memuat hasil akhir, jadi langkah harus ditulis lengkap.</li>
-    <li>Buat satu soal setara tentang motor stepper (unipolar/bipolar, microstepping) dan servo dari konteks bab ini, tukarkan dengan pembaca lain, dan nilai pengerjaannya memakai daftar periksa subbab ini.</li>
-    <li>Tutup subbab dengan satu soal campuran yang memadukan subbab ini dengan subbab sebelumnya dalam bab yang sama.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Subbab ini hanya membahas pokok pada judulnya dalam keterkaitan motor stepper (unipolar/bipolar, microstepping) dan servo dengan bahasan lain di buku ini. Ruang subbab sebelumnya ("Pengertian motor stepper (unipolar/bipolar, microstepping) dan servo dan kedudukannya dalam bab ini") dan subbab berikutnya ("Penerapan motor stepper (unipolar/bipolar, microstepping) dan servo pada kasus nyata") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Pengertian motor stepper (unipolar/bipolar, microstepping) dan servo dan kedudukannya dalam bab ini" sebagai bekal masuk; tanpa bekal itu, motor stepper (unipolar/bipolar, microstepping) dan servo kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Penerapan motor stepper (unipolar/bipolar, microstepping) dan servo pada kasus nyata", yang memakai pokok ini sebagai langkah awal pengerjaannya. Kedudukan subbab ini pada cabang Kontrol Mekatronika dan Robotika ditopang oleh pakem RTD Pt100 linear; termokopel berjangkauan suhu lebih lebar; dari simpul itulah jalur belajar diteruskan ke pokok lain yang memakai hasil motor stepper (unipolar/bipolar, microstepping) dan servo sebagai bahan mentahnya.</p>
+  <p>Melanjutkan pembahasan <em>Pemutus daya motor (MPCB), sekering, dan koordinasi tipe 1/2</em>, subbab ini menjadi fondasi langsung untuk <em>Kesalahan mengabaikan gaya samping dan ketidaksejajaran poros</em>. <em>Sumber:</em> Hughes, A., &amp; Drury, B. (2019). <em>Electric Motors and Drives</em> (5th ed.). Newnes.</p>
 
   <h4>Kesalahan umum</h4>
-  <p>Notasi pada motor stepper (unipolar/bipolar, microstepping) dan servo rawan disalahbaca ketika lambang yang sama dipakai untuk dua makna berbeda saat konteksnya bergeser di dalam keterkaitan motor stepper (unipolar/bipolar, microstepping) dan servo dengan bahasan lain di buku ini. Subbab ini menegaskan kembali arti tiap lambang saat pertama muncul, menekankan pakem sinyal standar 4-20 mA kebal gangguan dan putus terdeteksi, dan menutup dengan daftar kekeliruan tulis yang wajib dihindari pembaca.</p>
+  <p>Menganggap label watt katalog sudah cukup menjamin motor mampu menggerakkan beban torsi tinggi berkecepatan rendah.</p>
 
   </details>
 
   <details>
-  <summary><h3>C. Penerapan motor stepper (unipolar/bipolar, microstepping) dan servo pada kasus nyata</h3></summary>
+  <summary><h3>B. Kesalahan mengabaikan gaya samping dan ketidaksejajaran poros</h3></summary>
 
+  <p><strong>Catatan:</strong> Lingkup subbab ini meninjau kesalahan mengabaikan gaya samping dan ketidaksejajaran poros dalam konteks kesalahan umum perancangan motor.</p>
   <p><strong>Brief:</strong></p>
 
   <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan motor stepper (unipolar/bipolar, microstepping) dan servo secara tepat dalam rangkaian keterkaitan motor stepper (unipolar/bipolar, microstepping) dan servo dengan bahasan lain di buku ini. Pembaca dinyatakan tuntas bila sanggup memeriksa kewajaran hasil motor stepper (unipolar/bipolar dan menunjukkan letak kekeliruan pada pengerjaan yang sengaja dibuat menyimpang.</p>
+  <p>Pembaca mampu menjelaskan mengapa misalignment kopling dan sabuk terlalu kencang merusak bantalan secara dini.</p>
 
   <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok penerapan motor stepper (unipolar/bipolar dalam keterkaitan motor stepper (unipolar/bipolar, microstepping) dan servo dengan bahasan lain di buku ini</li>
-    <li>Pokok microstepping) pada subbab ini</li>
-    <li>Pokok servo pada kasus nyata pada subbab ini</li>
-    <li>Kerangka: strain gauge: faktor gauge ±2 untuk foil logam; dimensi hitung terkait: karakteristik statis: linearitas, histeresis, resolusi, sensitivitas</li>
-    <li>Fokus bahasan: kesalahan tafsir yang paling sering muncul pada pokok ini</li>
-  </ul>
+  <ul><li>Pokok bahasan utama mengenai kesalahan mengabaikan gaya samping dan ketidaksejajaran poros.</li><li>Verifikasi teknis: gunakan dial indicator atau laser shaft alignment untuk kopling langsung.</li><li>Pencegahan kekeliruan: mengira kopling elastomer bisa menyerap kesalahan pemasangan poros beberapa milimeter secara permanen.</li></ul>
 
   <h4>Definisi &amp; notasi</h4>
-  <p>Subbab ini membuka dengan menegaskan arti motor stepper (unipolar/bipolar, microstepping) dan servo sebagaimana dirumuskan pakem kelompok Sensor dan Aktuator: servo berumpan-balik tertutup; stepper umumnya terbuka. Pembaca dikenalkan pada kosakata pokoknya — motor stepper (unipolar/bipolar; microstepping); servo — beserta notasi penulisannya sebelum masuk ke pengerjaan. Bila satu lambang muncul dalam dua konteks di keterkaitan motor stepper (unipolar/bipolar, microstepping) dan servo dengan bahasan lain di buku ini, perbedaannya ditandai secara eksplisit agar tidak terbawa keliru ke subbab berikutnya.</p>
+  <p>Misalignment sudut dan paralel menghasilkan gaya siklik $1\times$ dan $2\times$ frekuensi putaran poros.</p>
 
   <h4>Rumus &amp; prosedur</h4>
-  <p>Kaidah hitung yang mengatur motor stepper (unipolar/bipolar, microstepping) dan servo diringkas oleh pakem kelompok berikut: karakteristik statis: linearitas, histeresis, resolusi, sensitivitas. Subbab ini menurunkan kaidah itu dari definisi, lalu memakainya dalam prosedur baku berikut.</p>
-  <ul>
-    <li>Berangkat dari definisi motor stepper (unipolar/bipolar, microstepping) dan servo pada label sebelumnya, tuliskan hubungan yang menghubungkan besaran diketahui dengan yang ditanyakan.</li>
-    <li>Susun data ke bentuk yang diminta kaidah (samakan satuan, rapikan tanda, kelompokkan suku sejenis bila ada).</li>
-    <li>Jalankan prosedur baris demi baris; di setiap pergantian baris, sebutkan kaidah yang dipakai agar pengerjaan dapat diaudit.</li>
-    <li>Nilai hasil dengan dua cara: taksiran kewajaran dan pengerjaan balik dari jawaban menuju data awal.</li>
-  </ul>
+  <p>1. Gunakan dial indicator atau laser shaft alignment untuk kopling langsung; 2. Pilih kopling fleksibel yang cocok (bukan pengganti alignment buruk); 3. Atur defleksi sabuk sesuai rekomendasi pabrik.</p>
 
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh terpandu pada subbab ini menuntaskan satu kasus motor stepper (unipolar/bipolar dari awal sampai akhir: rumusan soal, penerapan pakem LVDT mengukur 0,25 mm sampai 250 mm tanpa gesekan inti pada motor stepper (unipolar/bipolar, microstepping) dan servo, sampai penafsiran hasil — setiap baris hitungan diberi keterangan kaidah yang sedang dipakai.</p>
-  <ul>
-    <li>Kerjakan soal dengan pola contoh tetapi data motor stepper (unipolar/bipolar yang baru; kunci hanya memuat hasil akhir, jadi langkah harus ditulis lengkap.</li>
-    <li>Buat satu soal setara tentang motor stepper (unipolar/bipolar, microstepping) dan servo dari konteks bab ini, tukarkan dengan pembaca lain, dan nilai pengerjaannya memakai daftar periksa subbab ini.</li>
-    <li>Tutup subbab dengan satu soal campuran yang memadukan subbab ini dengan subbab sebelumnya dalam bab yang sama.</li>
-  </ul>
+  <p>Poros motor bergetar dominan pada frekuensi $2\times$ rpm tepat setelah penggantian kopling kaku. Apa pemeriksaan pertama yang paling tepat? <em>Kunci singkat:</em> Periksa ketidaksejajaran (misalignment) paralel atau sudut poros.</p>
 
   <h4>Batas Cakupan</h4>
-  <p>Subbab ini hanya membahas pokok pada judulnya dalam keterkaitan motor stepper (unipolar/bipolar, microstepping) dan servo dengan bahasan lain di buku ini. Ruang subbab sebelumnya ("Besaran penentu dan hubungan dasar motor stepper (unipolar/bipolar, microstepping) dan servo") dan subbab berikutnya ("Sejarah singkat pemahaman tentang motor stepper (unipolar/bipolar, microstepping) dan servo") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
+  <p>Tidak mencakup analisis spektrum vibrasi FFT tingkat lanjut pada bantalan rol.</p>
 
   <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Besaran penentu dan hubungan dasar motor stepper (unipolar/bipolar, microstepping) dan servo" sebagai bekal masuk; tanpa bekal itu, motor stepper (unipolar/bipolar, microstepping) dan servo kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Sejarah singkat pemahaman tentang motor stepper (unipolar/bipolar, microstepping) dan servo", yang memakai pokok ini sebagai langkah awal pengerjaannya. Kedudukan subbab ini pada cabang Kontrol Mekatronika dan Robotika ditopang oleh pakem sinyal standar 4-20 mA kebal gangguan dan putus terdeteksi; dari simpul itulah jalur belajar diteruskan ke pokok lain yang memakai hasil motor stepper (unipolar/bipolar, microstepping) dan servo sebagai bahan mentahnya.</p>
+  <p>Melanjutkan pembahasan <em>Kesalahan memilih ukuran motor hanya dari daya nominal</em>, subbab ini menjadi fondasi langsung untuk <em>Kesalahan arus balik regeneratif dan overvoltage bus DC</em>. <em>Sumber:</em> Bolton, W. (2019). <em>Mechatronics</em> (7th ed.). Pearson.</p>
 
   <h4>Kesalahan umum</h4>
-  <p>Notasi pada motor stepper (unipolar/bipolar, microstepping) dan servo rawan disalahbaca ketika lambang yang sama dipakai untuk dua makna berbeda saat konteksnya bergeser di dalam keterkaitan motor stepper (unipolar/bipolar, microstepping) dan servo dengan bahasan lain di buku ini. Subbab ini menegaskan kembali arti tiap lambang saat pertama muncul, menekankan pakem karakteristik statis: linearitas, histeresis, resolusi, sensitivitas, dan menutup dengan daftar kekeliruan tulis yang wajib dihindari pembaca.</p>
+  <p>Mengira kopling elastomer bisa menyerap kesalahan pemasangan poros beberapa milimeter secara permanen.</p>
 
   </details>
 
   <details>
-  <summary><h3>D. Sejarah singkat pemahaman tentang motor stepper (unipolar/bipolar, microstepping) dan servo</h3></summary>
+  <summary><h3>C. Kesalahan arus balik regeneratif dan overvoltage bus DC</h3></summary>
 
+  <p><strong>Catatan:</strong> Lingkup subbab ini meninjau kesalahan arus balik regeneratif dan overvoltage bus dc dalam konteks kesalahan umum perancangan motor.</p>
   <p><strong>Brief:</strong></p>
 
   <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan motor stepper (unipolar/bipolar, microstepping) dan servo secara tepat dalam rangkaian keterkaitan motor stepper (unipolar/bipolar, microstepping) dan servo dengan bahasan lain di buku ini. Tujuan ini terukur dari langkah tertulis yang lengkap pada soal setara mengenai motor stepper (unipolar/bipolar — bukan dari jawaban akhir yang ditebak tanpa alasan.</p>
+  <p>Pembaca mampu mengidentifikasi mengapa drive menampilkan alarm OV saat deselerasi beban berinersia besar.</p>
 
   <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok sejarah singkat pemahaman tentang motor stepper (unipolar/bipolar dalam keterkaitan motor stepper (unipolar/bipolar, microstepping) dan servo dengan bahasan lain di buku ini</li>
-    <li>Pokok microstepping) pada subbab ini</li>
-    <li>Pokok servo pada subbab ini</li>
-    <li>Kerangka: strain gauge: faktor gauge ±2 untuk foil logam; kerangka kerja terkait: LVDT mengukur 0,25 mm sampai 250 mm tanpa gesekan inti</li>
-    <li>Fokus bahasan: bagian pembentuknya beserta hubungan antarunsur</li>
-  </ul>
+  <ul><li>Pokok bahasan utama mengenai kesalahan arus balik regeneratif dan overvoltage bus dc.</li><li>Verifikasi teknis: perpanjang waktu ramp deselerasi bila diizinkan siklus.</li><li>Pencegahan kekeliruan: menaikkan batas trip tegangan bus DC secara manual di parameter drive.</li></ul>
 
   <h4>Definisi &amp; notasi</h4>
-  <p>Subbab ini membuka dengan menegaskan arti motor stepper (unipolar/bipolar, microstepping) dan servo sebagaimana dirumuskan pakem kelompok Sensor dan Aktuator: servo berumpan-balik tertutup; stepper umumnya terbuka. Istilah penyusunnya — motor stepper (unipolar/bipolar; microstepping); servo — didefinisikan satu per satu sebelum dipakai, dan istilah yang mirip tetapi berlainan makna ditegaskan batasnya terhadap pokok tetangga di dalam keterkaitan motor stepper (unipolar/bipolar, microstepping) dan servo dengan bahasan lain di buku ini. Notasi serta singkatan ditulis lengkap saat pertama kali muncul (nama besaran, simbol, dan satuannya bila ada), kemudian dipakai secara konsisten sampai akhir bab; lambang yang sama tidak dibiarkan bergeser arti antar subbab.</p>
+  <p>Saat deselerasi cepat, motor menjadi generator dan memompa energi kinetik kembali ke kapasitor bus DC.</p>
 
   <h4>Rumus &amp; prosedur</h4>
-  <p>Kaidah hitung yang mengatur motor stepper (unipolar/bipolar, microstepping) dan servo diringkas oleh pakem kelompok berikut: sinyal standar 4-20 mA kebal gangguan dan putus terdeteksi. Subbab ini menurunkan kaidah itu dari definisi, lalu memakainya dalam prosedur baku berikut.</p>
-  <ul>
-    <li>Berangkat dari definisi motor stepper (unipolar/bipolar, microstepping) dan servo pada label sebelumnya, tuliskan hubungan yang menghubungkan besaran diketahui dengan yang ditanyakan.</li>
-    <li>Susun data ke bentuk yang diminta kaidah (samakan satuan, rapikan tanda, kelompokkan suku sejenis bila ada).</li>
-    <li>Jalankan prosedur baris demi baris; di setiap pergantian baris, sebutkan kaidah yang dipakai agar pengerjaan dapat diaudit.</li>
-    <li>Nilai hasil dengan dua cara: taksiran kewajaran dan pengerjaan balik dari jawaban menuju data awal.</li>
-  </ul>
+  <p>1. Perpanjang waktu ramp deselerasi bila diizinkan siklus; 2. Pastikan resistor pengereman terpasang dan kabelnya tidak putus; 3. Cek nilai ambang tegangan chopper pengereman.</p>
 
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh terpandu pada subbab ini menuntaskan satu kasus motor stepper (unipolar/bipolar dari awal sampai akhir: rumusan soal, penerapan pakem LVDT mengukur 0,25 mm sampai 250 mm tanpa gesekan inti pada motor stepper (unipolar/bipolar, microstepping) dan servo, sampai penafsiran hasil — setiap baris hitungan diberi keterangan kaidah yang sedang dipakai.</p>
-  <ul>
-    <li>Kerjakan soal dengan pola contoh tetapi data motor stepper (unipolar/bipolar yang baru; kunci hanya memuat hasil akhir, jadi langkah harus ditulis lengkap.</li>
-    <li>Buat satu soal setara tentang motor stepper (unipolar/bipolar, microstepping) dan servo dari konteks bab ini, tukarkan dengan pembaca lain, dan nilai pengerjaannya memakai daftar periksa subbab ini.</li>
-    <li>Tutup subbab dengan satu soal campuran yang memadukan subbab ini dengan subbab sebelumnya dalam bab yang sama.</li>
-  </ul>
+  <p>Sebuah flywheel berhenti dengan alarm Overvoltage (OV) hanya saat waktu deselerasi dipersingkat dari 5 s menjadi 1 s. Jelaskan penyebab dan solusi tercepat. <em>Kunci singkat:</em> Energi regeneratif membanjiri kapasitor bus; perpanjang ramp atau pasang resistor rem.</p>
 
   <h4>Batas Cakupan</h4>
-  <p>Ruang lingkup subbab ini ialah pokok judulnya di dalam keterkaitan motor stepper (unipolar/bipolar, microstepping) dan servo dengan bahasan lain di buku ini. Ruang subbab sebelumnya ("Penerapan motor stepper (unipolar/bipolar, microstepping) dan servo pada kasus nyata") dan subbab berikutnya ("Teknik pengukuran yang terkait dengan motor stepper (unipolar/bipolar, microstepping) dan servo") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
+  <p>Tidak membahas topologi shared DC bus multi-drive lengkap.</p>
 
   <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Penerapan motor stepper (unipolar/bipolar, microstepping) dan servo pada kasus nyata" sebagai bekal masuk; tanpa bekal itu, motor stepper (unipolar/bipolar, microstepping) dan servo kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Teknik pengukuran yang terkait dengan motor stepper (unipolar/bipolar, microstepping) dan servo", yang memakai pokok ini sebagai langkah awal pengerjaannya. Kedudukan subbab ini pada cabang Kontrol Mekatronika dan Robotika ditopang oleh pakem aktuator mengubah sinyal kendali menjadi gerak mekanik; dari simpul itulah jalur belajar diteruskan ke pokok lain yang memakai hasil motor stepper (unipolar/bipolar, microstepping) dan servo sebagai bahan mentahnya.</p>
-
-  </details>
-
-  <details>
-  <summary><h3>E. Teknik pengukuran yang terkait dengan motor stepper (unipolar/bipolar, microstepping) dan servo</h3></summary>
-
-  <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan motor stepper (unipolar/bipolar, microstepping) dan servo secara tepat dalam rangkaian keterkaitan motor stepper (unipolar/bipolar, microstepping) dan servo dengan bahasan lain di buku ini. Pada akhir subbab, pembaca sanggup membedakan motor stepper (unipolar/bipolar dari microstepping) dan memilih pendekatan yang tepat untuk masing-masing di dalam keterkaitan motor stepper (unipolar/bipolar, microstepping) dan servo dengan bahasan lain di buku ini.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok teknik pengukuran yang terkait dengan motor stepper (unipolar/bipolar dalam keterkaitan motor stepper (unipolar/bipolar, microstepping) dan servo dengan bahasan lain di buku ini</li>
-    <li>Pokok microstepping) pada subbab ini</li>
-    <li>Pokok servo pada subbab ini</li>
-    <li>Kerangka: strain gauge: faktor gauge ±2 untuk foil logam; dimensi hitung terkait: LVDT mengukur 0,25 mm sampai 250 mm tanpa gesekan inti</li>
-    <li>Fokus bahasan: penerapannya pada contoh dalam bab yang sama</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Subbab ini membuka dengan menegaskan arti motor stepper (unipolar/bipolar, microstepping) dan servo sebagaimana dirumuskan pakem kelompok Sensor dan Aktuator: servo berumpan-balik tertutup; stepper umumnya terbuka. Unsur istilah yang menyusunnya (motor stepper (unipolar/bipolar; microstepping); servo) diurai lebih dulu, sebab kekeliruan pada keterkaitan motor stepper (unipolar/bipolar, microstepping) dan servo dengan bahasan lain di buku ini umumnya berawal dari istilah yang tertukar. Setiap lambang diperkenalkan bersama nama besaran dan satuannya, lalu dipertahankan maknanya sampai bab berakhir.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Kaidah hitung yang mengatur motor stepper (unipolar/bipolar, microstepping) dan servo diringkas oleh pakem kelompok berikut: karakteristik statis: linearitas, histeresis, resolusi, sensitivitas. Subbab ini menurunkan kaidah itu dari definisi, lalu memakainya dalam prosedur baku berikut.</p>
-  <ul>
-    <li>Berangkat dari definisi motor stepper (unipolar/bipolar, microstepping) dan servo pada label sebelumnya, tuliskan hubungan yang menghubungkan besaran diketahui dengan yang ditanyakan.</li>
-    <li>Susun data ke bentuk yang diminta kaidah (samakan satuan, rapikan tanda, kelompokkan suku sejenis bila ada).</li>
-    <li>Jalankan prosedur baris demi baris; di setiap pergantian baris, sebutkan kaidah yang dipakai agar pengerjaan dapat diaudit.</li>
-    <li>Nilai hasil dengan dua cara: taksiran kewajaran dan pengerjaan balik dari jawaban menuju data awal.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Contoh terpandu pada subbab ini menuntaskan satu kasus motor stepper (unipolar/bipolar dari awal sampai akhir: rumusan soal, penerapan pakem LVDT mengukur 0,25 mm sampai 250 mm tanpa gesekan inti pada motor stepper (unipolar/bipolar, microstepping) dan servo, sampai penafsiran hasil — setiap baris hitungan diberi keterangan kaidah yang sedang dipakai.</p>
-  <ul>
-    <li>Kerjakan soal dengan pola contoh tetapi data motor stepper (unipolar/bipolar yang baru; kunci hanya memuat hasil akhir, jadi langkah harus ditulis lengkap.</li>
-    <li>Buat satu soal setara tentang motor stepper (unipolar/bipolar, microstepping) dan servo dari konteks bab ini, tukarkan dengan pembaca lain, dan nilai pengerjaannya memakai daftar periksa subbab ini.</li>
-    <li>Tutup subbab dengan satu soal campuran yang memadukan subbab ini dengan subbab sebelumnya dalam bab yang sama.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Ruang lingkup subbab ini ialah pokok judulnya di dalam keterkaitan motor stepper (unipolar/bipolar, microstepping) dan servo dengan bahasan lain di buku ini. Ruang subbab sebelumnya ("Sejarah singkat pemahaman tentang motor stepper (unipolar/bipolar, microstepping) dan servo") dan subbab berikutnya ("Perbandingan dengan pendekatan lain dalam motor stepper (unipolar/bipolar, microstepping) dan servo") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Sejarah singkat pemahaman tentang motor stepper (unipolar/bipolar, microstepping) dan servo" sebagai bekal masuk; tanpa bekal itu, motor stepper (unipolar/bipolar, microstepping) dan servo kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Perbandingan dengan pendekatan lain dalam motor stepper (unipolar/bipolar, microstepping) dan servo", yang memakai pokok ini sebagai langkah awal pengerjaannya. Kedudukan subbab ini pada cabang Kontrol Mekatronika dan Robotika ditopang oleh pakem aktuator mengubah sinyal kendali menjadi gerak mekanik; dari simpul itulah jalur belajar diteruskan ke pokok lain yang memakai hasil motor stepper (unipolar/bipolar, microstepping) dan servo sebagai bahan mentahnya.</p>
+  <p>Melanjutkan pembahasan <em>Kesalahan mengabaikan gaya samping dan ketidaksejajaran poros</em>, subbab ini menjadi fondasi langsung untuk <em>Kesalahan kompatibilitas tegangan, frekuensi, dan fasa suplai</em>. <em>Sumber:</em> Hughes, A., &amp; Drury, B. (2019). <em>Electric Motors and Drives</em> (5th ed.). Newnes.</p>
 
   <h4>Kesalahan umum</h4>
-  <p>Notasi pada motor stepper (unipolar/bipolar, microstepping) dan servo rawan disalahbaca ketika lambang yang sama dipakai untuk dua makna berbeda saat konteksnya bergeser di dalam keterkaitan motor stepper (unipolar/bipolar, microstepping) dan servo dengan bahasan lain di buku ini. Subbab ini menegaskan kembali arti tiap lambang saat pertama muncul, menekankan pakem karakteristik statis: linearitas, histeresis, resolusi, sensitivitas, dan menutup dengan daftar kekeliruan tulis yang wajib dihindari pembaca.</p>
+  <p>Menaikkan batas trip tegangan bus DC secara manual di parameter drive.</p>
 
   </details>
 
   <details>
-  <summary><h3>F. Perbandingan dengan pendekatan lain dalam motor stepper (unipolar/bipolar, microstepping) dan servo</h3></summary>
+  <summary><h3>D. Kesalahan kompatibilitas tegangan, frekuensi, dan fasa suplai</h3></summary>
 
+  <p><strong>Catatan:</strong> Lingkup subbab ini meninjau kesalahan kompatibilitas tegangan, frekuensi, dan fasa suplai dalam konteks kesalahan umum perancangan motor.</p>
   <p><strong>Brief:</strong></p>
 
   <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan motor stepper (unipolar/bipolar, microstepping) dan servo secara tepat dalam rangkaian keterkaitan motor stepper (unipolar/bipolar, microstepping) dan servo dengan bahasan lain di buku ini. Pembaca dinyatakan tuntas bila sanggup memeriksa kewajaran hasil motor stepper (unipolar/bipolar dan menunjukkan letak kekeliruan pada pengerjaan yang sengaja dibuat menyimpang.</p>
+  <p>Pembaca mampu mencegah salah pengkabelan delta/bintang pada papan terminal motor tiga fasa.</p>
 
   <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok perbandingan dengan pendekatan lain dalam motor stepper (unipolar/bipolar dalam keterkaitan motor stepper (unipolar/bipolar, microstepping) dan servo dengan bahasan lain di buku ini</li>
-    <li>Pokok microstepping) pada subbab ini</li>
-    <li>Pokok servo pada subbab ini</li>
-    <li>Kerangka: encoder inkremental menghitung pulsa; absolut membaca kode posisi; dimensi hitung terkait: LVDT mengukur 0,25 mm sampai 250 mm tanpa gesekan inti</li>
-    <li>Fokus bahasan: butir yang diteruskan dari pokok ini ke subbab berikutnya</li>
-  </ul>
+  <ul><li>Pokok bahasan utama mengenai kesalahan kompatibilitas tegangan, frekuensi, dan fasa suplai.</li><li>Verifikasi teknis: baca pelat nama motor dan pastikan tegangan suplai jaringan.</li><li>Pencegahan kekeliruan: menyalin posisi pelat jumper dari motor lama tanpa memeriksa tegangan pelat nama motor pengganti.</li></ul>
 
   <h4>Definisi &amp; notasi</h4>
-  <p>Pengertian pokok yang dikunci di subbab ini ialah motor stepper (unipolar/bipolar, microstepping) dan servo, dibaca persis dalam pakem kelompok Sensor dan Aktuator: servo berumpan-balik tertutup; stepper umumnya terbuka. Pembaca dikenalkan pada kosakata pokoknya — motor stepper (unipolar/bipolar; microstepping); servo — beserta notasi penulisannya sebelum masuk ke pengerjaan. Bila satu lambang muncul dalam dua konteks di keterkaitan motor stepper (unipolar/bipolar, microstepping) dan servo dengan bahasan lain di buku ini, perbedaannya ditandai secara eksplisit agar tidak terbawa keliru ke subbab berikutnya.</p>
+  <p>Motor 230/400 V terhubung Delta untuk jala-jala 230 V tiga fasa dan terhubung Bintang (Star) untuk jala-jala 400 V tiga fasa.</p>
 
   <h4>Rumus &amp; prosedur</h4>
-  <p>Rumus tumpuan subbab ini adalah pakem kelompok berikut: RTD Pt100 linear; termokopel berjangkauan suhu lebih lebar. Hubungan itu dipakai hanya setelah syarat pada data terpenuhi, bukan dihafal lepas dari konteks motor stepper (unipolar/bipolar, microstepping) dan servo.</p>
-  <ul>
-    <li>Catat besaran yang diketahui dan yang ditanyakan pada motor stepper (unipolar/bipolar, microstepping) dan servo, lengkap dengan satuan dan tandanya.</li>
-    <li>Tentukan kaidah dari pakem di atas yang syaratnya cocok dengan data; bila syaratnya tidak terpenuhi, kembali ke definisi pada label sebelumnya.</li>
-    <li>Ganti nilai ke dalam rumus selangkah demi selangkah — satu baris untuk satu operasi — supaya titik kekeliruan mudah dilacak.</li>
-    <li>Periksa hasil dengan taksiran kasar dan dengan memasukkannya kembali ke hubungan awal; hasil baru diterima bila kedua pemeriksaan itu lolos.</li>
-  </ul>
+  <p>1. Baca pelat nama motor dan pastikan tegangan suplai jaringan; 2. Konfigurasi pelat jumper U-V-W menjadi Bintang atau Delta secara benar; 3. Verifikasi arah putaran sesaat sebelum kopling beban dipasang.</p>
 
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh yang dikerjakan sampai tuntas memakai sebuah soal terstruktur tentang keterkaitan motor stepper (unipolar/bipolar, microstepping) dan servo dengan bahasan lain di buku ini yang memuat motor stepper (unipolar/bipolar: diketahui dan ditanyakan ditulis lebih dulu, pakem aktuator mengubah sinyal kendali menjadi gerak mekanik diterapkan pada motor stepper (unipolar/bipolar, microstepping) dan servo baris demi baris disertai alasan tiap langkah, dan hasil akhirnya ditafsirkan kembali ke bunyi soal — tidak berhenti pada angka.</p>
-  <ul>
-    <li>Soal tiruan: kerjakan kembali contoh dengan data pada motor stepper (unipolar/bipolar diganti; selesaikan sebelum membuka pembahasan.</li>
-    <li>Soal ubahan: tukar besaran yang ditanyakan pada motor stepper (unipolar/bipolar, microstepping) dan servo, lalu tunjukkan langkah mana yang berubah karenanya.</li>
-    <li>Soal penalaran: periksa pengerjaan teman yang disediakan di subbab ini, temukan baris pertamanya yang keliru, dan perbaiki dengan alasan tertulis.</li>
-  </ul>
+  <p>Motor berlabel 230/400 V ($\Delta/\text{Y}$) dihubungkan secara Delta langsung ke jala-jala 400 V. Apa yang segera terjadi? <em>Kunci singkat:</em> Tiap lilitan menerima tegangan $\sqrt{3}$ kali berlebih, arus melonjak, dan isolasi cepat terbakar.</p>
 
   <h4>Batas Cakupan</h4>
-  <p>Ruang lingkup subbab ini ialah pokok judulnya di dalam keterkaitan motor stepper (unipolar/bipolar, microstepping) dan servo dengan bahasan lain di buku ini. Ruang subbab sebelumnya ("Teknik pengukuran yang terkait dengan motor stepper (unipolar/bipolar, microstepping) dan servo") dan subbab berikutnya ("Sintesis sementara mengenai motor stepper (unipolar/bipolar, microstepping) dan servo") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
+  <p>Tidak membahas penggunaan auto-transformer step-up atau step-down.</p>
 
   <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Teknik pengukuran yang terkait dengan motor stepper (unipolar/bipolar, microstepping) dan servo" sebagai bekal masuk; tanpa bekal itu, motor stepper (unipolar/bipolar, microstepping) dan servo kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Sintesis sementara mengenai motor stepper (unipolar/bipolar, microstepping) dan servo", yang memakai pokok ini sebagai langkah awal pengerjaannya. Pada peta cabang Kontrol Mekatronika dan Robotika, pokok ini bertumpu pada pakem sinyal standar 4-20 mA kebal gangguan dan putus terdeteksi dan menjadi prasyarat membaca pakem lain dalam bab yang sama.</p>
+  <p>Melanjutkan pembahasan <em>Kesalahan arus balik regeneratif dan overvoltage bus DC</em>, subbab ini menjadi fondasi langsung untuk <em>Kesalahan salah kaprah pada motor tanpa ventilasi dan debu</em>. <em>Sumber:</em> Hughes, A., &amp; Drury, B. (2019). <em>Electric Motors and Drives</em> (5th ed.). Newnes.</p>
+
+  <h4>Kesalahan umum</h4>
+  <p>Menyalin posisi pelat jumper dari motor lama tanpa memeriksa tegangan pelat nama motor pengganti.</p>
 
   </details>
 
   <details>
-  <summary><h3>G. Sintesis sementara mengenai motor stepper (unipolar/bipolar, microstepping) dan servo</h3></summary>
+  <summary><h3>E. Kesalahan salah kaprah pada motor tanpa ventilasi dan debu</h3></summary>
 
+  <p><strong>Catatan:</strong> Lingkup subbab ini meninjau kesalahan salah kaprah pada motor tanpa ventilasi dan debu dalam konteks kesalahan umum perancangan motor.</p>
   <p><strong>Brief:</strong></p>
 
   <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan motor stepper (unipolar/bipolar, microstepping) dan servo secara tepat dalam rangkaian keterkaitan motor stepper (unipolar/bipolar, microstepping) dan servo dengan bahasan lain di buku ini. Pembaca dinyatakan tuntas bila sanggup memeriksa kewajaran hasil motor stepper (unipolar/bipolar dan menunjukkan letak kekeliruan pada pengerjaan yang sengaja dibuat menyimpang.</p>
+  <p>Pembaca mampu mengevaluasi konsekuensi isolasi panas akibat penumpukan debu dan penutup kabinet yang terlalu rapat.</p>
 
   <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok sintesis sementara mengenai motor stepper (unipolar/bipolar dalam keterkaitan motor stepper (unipolar/bipolar, microstepping) dan servo dengan bahasan lain di buku ini</li>
-    <li>Pokok microstepping) pada subbab ini</li>
-    <li>Pokok servo pada subbab ini</li>
-    <li>Kerangka: encoder inkremental menghitung pulsa; absolut membaca kode posisi; kerangka kerja terkait: servo berumpan-balik tertutup; stepper umumnya terbuka</li>
-    <li>Fokus bahasan: kesalahan tafsir yang paling sering muncul pada pokok ini</li>
-  </ul>
+  <ul><li>Pokok bahasan utama mengenai kesalahan salah kaprah pada motor tanpa ventilasi dan debu.</li><li>Verifikasi teknis: jaga jarak bebas minimal di belakang tutup kipas (umumnya $\ge 100$ mm).</li><li>Pencegahan kekeliruan: mengecat ulang bodi motor berulang kali dengan lapisan cat tebal atau menutupinya dengan kotak kedap tanpa ventilasi.</li></ul>
 
   <h4>Definisi &amp; notasi</h4>
-  <p>Subbab ini membuka dengan menegaskan arti motor stepper (unipolar/bipolar, microstepping) dan servo sebagaimana dirumuskan pakem kelompok Sensor dan Aktuator: servo berumpan-balik tertutup; stepper umumnya terbuka. Unsur istilah yang menyusunnya (motor stepper (unipolar/bipolar; microstepping); servo) diurai lebih dulu, sebab kekeliruan pada keterkaitan motor stepper (unipolar/bipolar, microstepping) dan servo dengan bahasan lain di buku ini umumnya berawal dari istilah yang tertukar. Setiap lambang diperkenalkan bersama nama besaran dan satuannya, lalu dipertahankan maknanya sampai bab berakhir.</p>
+  <p>Lapisan debu tebal bertindak sebagai selimut termal yang meningkatkan resistansi termal casing ke udara $R_{\text{th,ca}}$.</p>
 
   <h4>Rumus &amp; prosedur</h4>
-  <p>Kaidah hitung yang mengatur motor stepper (unipolar/bipolar, microstepping) dan servo diringkas oleh pakem kelompok berikut: karakteristik statis: linearitas, histeresis, resolusi, sensitivitas. Subbab ini menurunkan kaidah itu dari definisi, lalu memakainya dalam prosedur baku berikut.</p>
-  <ul>
-    <li>Berangkat dari definisi motor stepper (unipolar/bipolar, microstepping) dan servo pada label sebelumnya, tuliskan hubungan yang menghubungkan besaran diketahui dengan yang ditanyakan.</li>
-    <li>Susun data ke bentuk yang diminta kaidah (samakan satuan, rapikan tanda, kelompokkan suku sejenis bila ada).</li>
-    <li>Jalankan prosedur baris demi baris; di setiap pergantian baris, sebutkan kaidah yang dipakai agar pengerjaan dapat diaudit.</li>
-    <li>Nilai hasil dengan dua cara: taksiran kewajaran dan pengerjaan balik dari jawaban menuju data awal.</li>
-  </ul>
+  <p>1. Jaga jarak bebas minimal di belakang tutup kipas (umumnya $\ge 100$ mm); 2. Jadwalkan pembersihan sirip pendingin secara berkala; 3. Pantau suhu casing saat audit perawatan rutin.</p>
 
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh terpandu pada subbab ini menuntaskan satu kasus motor stepper (unipolar/bipolar dari awal sampai akhir: rumusan soal, penerapan pakem encoder inkremental menghitung pulsa; absolut membaca kode posisi pada motor stepper (unipolar/bipolar, microstepping) dan servo, sampai penafsiran hasil — setiap baris hitungan diberi keterangan kaidah yang sedang dipakai.</p>
-  <ul>
-    <li>Kerjakan soal dengan pola contoh tetapi data motor stepper (unipolar/bipolar yang baru; kunci hanya memuat hasil akhir, jadi langkah harus ditulis lengkap.</li>
-    <li>Buat satu soal setara tentang motor stepper (unipolar/bipolar, microstepping) dan servo dari konteks bab ini, tukarkan dengan pembaca lain, dan nilai pengerjaannya memakai daftar periksa subbab ini.</li>
-    <li>Tutup subbab dengan satu soal campuran yang memadukan subbab ini dengan subbab sebelumnya dalam bab yang sama.</li>
-  </ul>
+  <p>Sirip motor berdebu tebal menaikkan suhu casing sebesar $18^\circ\text{C}$ di atas kondisi bersih. Mengapa hal ini kritis meski arus beban normal? <em>Kunci singkat:</em> Suhu lilitan internal ikut naik melampaui kelas isolasi sehingga umur pakai turun tajam.</p>
 
   <h4>Batas Cakupan</h4>
-  <p>Di sini keterkaitan motor stepper (unipolar/bipolar, microstepping) dan servo dengan bahasan lain di buku ini dibatasi pada pokok judul subbab ini saja. Ruang subbab sebelumnya ("Perbandingan dengan pendekatan lain dalam motor stepper (unipolar/bipolar, microstepping) dan servo") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
+  <p>Tidak membahas desain sistem pembersih udara bertekanan otomatis.</p>
 
   <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Perbandingan dengan pendekatan lain dalam motor stepper (unipolar/bipolar, microstepping) dan servo" sebagai bekal masuk; tanpa bekal itu, motor stepper (unipolar/bipolar, microstepping) dan servo kehilangan titik berangkatnya. Sebagai subbab penutup bab, pokok ini merangkum bekal keterkaitan motor stepper (unipolar/bipolar, microstepping) dan servo dengan bahasan lain di buku ini untuk dipakai pada bab berikutnya, "Model teoretis untuk sizing torsi–kecepatan untuk aplikasi (load inertia". Kedudukan subbab ini pada cabang Kontrol Mekatronika dan Robotika ditopang oleh pakem strain gauge: faktor gauge ±2 untuk foil logam; dari simpul itulah jalur belajar diteruskan ke pokok lain yang memakai hasil motor stepper (unipolar/bipolar, microstepping) dan servo sebagai bahan mentahnya.</p>
+  <p>Melanjutkan pembahasan <em>Kesalahan kompatibilitas tegangan, frekuensi, dan fasa suplai</em>, subbab ini menjadi fondasi langsung untuk <em>Sizing konveyor sabuk horizontal bermuatan</em>. <em>Sumber:</em> IEC 60034-1:2022 (Ed. 14.0, <em>Rotating electrical machines — Part 1: Rating and performance</em>).</p>
+
+  <h4>Kesalahan umum</h4>
+  <p>Mengecat ulang bodi motor berulang kali dengan lapisan cat tebal atau menutupinya dengan kotak kedap tanpa ventilasi.</p>
 
   </details>
 
 </details>
 
 <details>
-<summary><h2>Bab 15: Model teoretis untuk sizing torsi–kecepatan untuk aplikasi (load inertia</h2></summary>
+<summary><h2>Bab 15: Latihan sizing motor dan drive terhitung</h2></summary>
 
-<p><em>Konteks bab:</em> Ruang lingkup bab ini adalah bagian dari buku "Motor Listrik untuk Mesin: AC, BLDC, Servo, dan Stepper" (Bidang Teknik Mesin, cabang Kontrol Mekatronika dan Robotika, kelompok Sensor dan Aktuator). Isi bab bergerak melalui mekanisme sizing torsi–kecepatan untuk aplikasi (load inertia langkah demi langkah; Batas keabsahan dan kegagalan model sizing torsi–kecepatan untuk aplikasi (load inertia; Pertanyaan terbuka terkait sizing torsi–kecepatan untuk aplikasi (load inertia; Teknik pengukuran yang terkait dengan sizing torsi–kecepatan untuk aplikasi (load inertia. Uraian lengkapnya mengikuti Batas Cakupan buku yang tertulis pada awal berkas, dengan model teoretis untuk sizing torsi–kecepatan untuk aplikasi (load inertia sebagai benang merah bahasannya.</p>
+<p><strong>Catatan:</strong> Bab ini membahas Latihan sizing motor dan drive terhitung secara runtut melalui: Sizing konveyor sabuk horizontal bermuatan, Sizing sumbu vertikal (lift ringan) dengan rem pengaman, Sizing meja putar pengindeks (rotary indexing table), Sizing pompa sentrifugal dan verifikasi VFD, Daftar periksa verifikasi pemilihan drive dan aksesori. Seluruh rumus dan contoh mengacu pada standar IEC/ISO dan literatur penggerak mesin baku.</p>
 
   <details>
-  <summary><h3>A. Mekanisme sizing torsi–kecepatan untuk aplikasi (load inertia langkah demi langkah</h3></summary>
+  <summary><h3>A. Sizing konveyor sabuk horizontal bermuatan</h3></summary>
 
+  <p><strong>Catatan:</strong> Lingkup subbab ini meninjau sizing konveyor sabuk horizontal bermuatan dalam konteks latihan sizing motor dan drive terhitung.</p>
   <p><strong>Brief:</strong></p>
 
   <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan sizing torsi–kecepatan untuk aplikasi (load inertia secara tepat dalam rangkaian model teoretis untuk sizing torsi–kecepatan untuk aplikasi (load inertia. Pembaca dinyatakan tuntas bila sanggup memeriksa kewajaran hasil sizing torsi–kecepatan untuk aplikasi (load inertia dan menunjukkan letak kekeliruan pada pengerjaan yang sengaja dibuat menyimpang.</p>
+  <p>Pembaca mampu melakukan perhitungan lengkap daya, torsi, dan rasio gearbox untuk konveyor beban konstan.</p>
 
   <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok mekanisme sizing torsi–kecepatan untuk aplikasi (load inertia langkah demi langkah dalam model teoretis untuk sizing torsi–kecepatan untuk aplikasi (load inertia</li>
-    <li>Kerangka: encoder inkremental menghitung pulsa; absolut membaca kode posisi; kerangka kerja terkait: strain gauge: faktor gauge ±2 untuk foil logam</li>
-    <li>Fokus bahasan: besaran penentu hasil pada pokok ini</li>
-  </ul>
+  <ul><li>Pokok bahasan utama mengenai sizing konveyor sabuk horizontal bermuatan.</li><li>Verifikasi teknis: hitung gaya gesek beban dan sabuk.</li><li>Pencegahan kekeliruan: lupa memasukkan faktor efisiensi gearbox dan bantalan saat memilih ukuran motor.</li></ul>
 
   <h4>Definisi &amp; notasi</h4>
-  <p>Subbab ini membuka dengan menegaskan arti sizing torsi–kecepatan untuk aplikasi (load inertia sebagaimana dirumuskan pakem kelompok Sensor dan Aktuator: strain gauge: faktor gauge ±2 untuk foil logam. Pembaca dikenalkan pada kosakata pokoknya — sizing torsi–kecepatan untuk aplikasi (load inertia — beserta notasi penulisannya sebelum masuk ke pengerjaan. Bila satu lambang muncul dalam dua konteks di model teoretis untuk sizing torsi–kecepatan untuk aplikasi (load inertia, perbedaannya ditandai secara eksplisit agar tidak terbawa keliru ke subbab berikutnya.</p>
+  <p>Gaya gesek total $F_f = \mu (m_b + m_L) g$; torsi rol $T_r = F_f (D_r / 2)$; daya $P = F_f v / \eta$.</p>
 
   <h4>Rumus &amp; prosedur</h4>
-  <p>Kaidah hitung yang mengatur sizing torsi–kecepatan untuk aplikasi (load inertia diringkas oleh pakem kelompok berikut: servo berumpan-balik tertutup; stepper umumnya terbuka. Subbab ini menurunkan kaidah itu dari definisi, lalu memakainya dalam prosedur baku berikut.</p>
-  <ul>
-    <li>Berangkat dari definisi sizing torsi–kecepatan untuk aplikasi (load inertia pada label sebelumnya, tuliskan hubungan yang menghubungkan besaran diketahui dengan yang ditanyakan.</li>
-    <li>Susun data ke bentuk yang diminta kaidah (samakan satuan, rapikan tanda, kelompokkan suku sejenis bila ada).</li>
-    <li>Jalankan prosedur baris demi baris; di setiap pergantian baris, sebutkan kaidah yang dipakai agar pengerjaan dapat diaudit.</li>
-    <li>Nilai hasil dengan dua cara: taksiran kewajaran dan pengerjaan balik dari jawaban menuju data awal.</li>
-  </ul>
+  <p>1. Hitung gaya gesek beban dan sabuk; 2. Tentukan kecepatan sudut rol penggerak $n_r$; 3. Pilih rasio gearbox agar motor bekerja mendekati 1.400–1.500 rpm (50 Hz) lalu tambah margin 20–30%.</p>
 
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh terpandu pada subbab ini menuntaskan satu kasus sizing torsi–kecepatan untuk aplikasi (load inertia dari awal sampai akhir: rumusan soal, penerapan pakem encoder inkremental menghitung pulsa; absolut membaca kode posisi pada sizing torsi–kecepatan untuk aplikasi (load inertia, sampai penafsiran hasil — setiap baris hitungan diberi keterangan kaidah yang sedang dipakai.</p>
-  <ul>
-    <li>Kerjakan soal dengan pola contoh tetapi data sizing torsi–kecepatan untuk aplikasi (load inertia yang baru; kunci hanya memuat hasil akhir, jadi langkah harus ditulis lengkap.</li>
-    <li>Buat satu soal setara tentang sizing torsi–kecepatan untuk aplikasi (load inertia dari konteks bab ini, tukarkan dengan pembaca lain, dan nilai pengerjaannya memakai daftar periksa subbab ini.</li>
-    <li>Tutup subbab dengan satu soal campuran yang memadukan subbab ini dengan subbab sebelumnya dalam bab yang sama.</li>
-  </ul>
+  <p>Konveyor $m=200$ kg, $\mu=0{,}15$, kecepatan $v=0{,}5$ m/s, rol $D_r=0{,}16$ m, efisiensi total $\eta=0{,}75$. Hitung gaya gesek, daya motor minimum, dan putaran rol. <em>Kunci singkat:</em> $F_f=294{,}3$ N; $P_m=196{,}2$ W (pilih 0,37 kW); $n_r=59{,}7$ rpm.</p>
 
   <h4>Batas Cakupan</h4>
-  <p>Subbab ini hanya membahas pokok pada judulnya dalam model teoretis untuk sizing torsi–kecepatan untuk aplikasi (load inertia. Ruang subbab berikutnya ("Batas keabsahan dan kegagalan model sizing torsi–kecepatan untuk aplikasi (load inertia") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
+  <p>Tidak membahas perhitungan kekencangan awal sabuk konveyor panjang.</p>
 
   <h4>Keterkaitan</h4>
-  <p>Sebagai subbab pembuka, sizing torsi–kecepatan untuk aplikasi (load inertia meletakkan bekal bagi seluruh rangkaian model teoretis untuk sizing torsi–kecepatan untuk aplikasi (load inertia. Ke depan, hasilnya diteruskan ke "Batas keabsahan dan kegagalan model sizing torsi–kecepatan untuk aplikasi (load inertia", yang memakai pokok ini sebagai langkah awal pengerjaannya. Kedudukan subbab ini pada cabang Kontrol Mekatronika dan Robotika ditopang oleh pakem RTD Pt100 linear; termokopel berjangkauan suhu lebih lebar; dari simpul itulah jalur belajar diteruskan ke pokok lain yang memakai hasil sizing torsi–kecepatan untuk aplikasi (load inertia sebagai bahan mentahnya.</p>
+  <p>Melanjutkan pembahasan <em>Kesalahan salah kaprah pada motor tanpa ventilasi dan debu</em>, subbab ini menjadi fondasi langsung untuk <em>Sizing sumbu vertikal (lift ringan) dengan rem pengaman</em>. <em>Sumber:</em> Hughes, A., &amp; Drury, B. (2019). <em>Electric Motors and Drives</em> (5th ed.). Newnes.</p>
 
   <h4>Kesalahan umum</h4>
-  <p>Notasi pada sizing torsi–kecepatan untuk aplikasi (load inertia rawan disalahbaca ketika lambang yang sama dipakai untuk dua makna berbeda saat konteksnya bergeser di dalam model teoretis untuk sizing torsi–kecepatan untuk aplikasi (load inertia. Subbab ini menegaskan kembali arti tiap lambang saat pertama muncul, menekankan pakem servo berumpan-balik tertutup; stepper umumnya terbuka, dan menutup dengan daftar kekeliruan tulis yang wajib dihindari pembaca.</p>
+  <p>Lupa memasukkan faktor efisiensi gearbox dan bantalan saat memilih ukuran motor.</p>
 
   </details>
 
   <details>
-  <summary><h3>B. Batas keabsahan dan kegagalan model sizing torsi–kecepatan untuk aplikasi (load inertia</h3></summary>
+  <summary><h3>B. Sizing sumbu vertikal (lift ringan) dengan rem pengaman</h3></summary>
 
+  <p><strong>Catatan:</strong> Lingkup subbab ini meninjau sizing sumbu vertikal (lift ringan) dengan rem pengaman dalam konteks latihan sizing motor dan drive terhitung.</p>
   <p><strong>Brief:</strong></p>
 
   <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan sizing torsi–kecepatan untuk aplikasi (load inertia secara tepat dalam rangkaian model teoretis untuk sizing torsi–kecepatan untuk aplikasi (load inertia. Keberhasilan subbab ini tampak ketika pembaca mengerjakan ulang pokok sizing torsi–kecepatan untuk aplikasi (load inertia tanpa membuka contoh dan mampu menyebutkan syarat yang membuat pengerjaannya sah.</p>
+  <p>Pembaca mampu menghitung torsi angkat gravitasi, torsi akselerasi, dan kebutuhan torsi rem penahan.</p>
 
   <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok batas keabsahan dalam model teoretis untuk sizing torsi–kecepatan untuk aplikasi (load inertia</li>
-    <li>Pokok kegagalan model sizing torsi–kecepatan untuk aplikasi (load inertia pada subbab ini</li>
-    <li>Kerangka: servo berumpan-balik tertutup; stepper umumnya terbuka; kerangka kerja terkait: strain gauge: faktor gauge ±2 untuk foil logam</li>
-    <li>Fokus bahasan: pengertian dan kedudukan pokok ini dalam babnya</li>
-  </ul>
+  <ul><li>Pokok bahasan utama mengenai sizing sumbu vertikal (lift ringan) dengan rem pengaman.</li><li>Verifikasi teknis: hitung torsi statis untuk menahan gravitasi penuh $m g$.</li><li>Pencegahan kekeliruan: hanya menghitung torsi akselerasi tanpa memperhitungkan berat gravitasi $mg$ pada sumbu vertikal.</li></ul>
 
   <h4>Definisi &amp; notasi</h4>
-  <p>Definisi kerja yang dipakai sejak subbab ini: sizing torsi–kecepatan untuk aplikasi (load inertia dipahami mengikuti pakem kelompok Sensor dan Aktuator — karakteristik statis: linearitas, histeresis, resolusi, sensitivitas. Unsur istilah yang menyusunnya (sizing torsi–kecepatan untuk aplikasi (load inertia) diurai lebih dulu, sebab kekeliruan pada model teoretis untuk sizing torsi–kecepatan untuk aplikasi (load inertia umumnya berawal dari istilah yang tertukar. Setiap lambang diperkenalkan bersama nama besaran dan satuannya, lalu dipertahankan maknanya sampai bab berakhir.</p>
+  <p>Gaya angkat $F = m(g + a) + F_f$; torsi ulir $T = F p_s / (2\pi \eta)$.</p>
 
   <h4>Rumus &amp; prosedur</h4>
-  <p>Prosedur pada sizing torsi–kecepatan untuk aplikasi (load inertia bertumpu pada pakem kelompok ini: encoder inkremental menghitung pulsa; absolut membaca kode posisi. Setiap pemakaiannya ditulis sebagai urutan langkah yang dapat diperiksa ulang oleh pembaca lain.</p>
-  <ul>
-    <li>Tulis ulang soal sizing torsi–kecepatan untuk aplikasi (load inertia dengan kalimat sendiri: apa datanya, apa yang dicari.</li>
-    <li>Periksa syarat berlakunya pakem pada data tersebut dan tuliskan alasan pemilihan kaidahnya di tepi pengerjaan.</li>
-    <li>Kerjakan substitusi tahap demi tahap tanpa melompat baris, jaga konsistensi satuan dan tanda pada setiap baris.</li>
-    <li>Tutup dengan uji balik: cocokkan hasil terhadap taksiran awal dan terhadap bunyi pertanyaan semula.</li>
-  </ul>
+  <p>1. Hitung torsi statis untuk menahan gravitasi penuh $m g$; 2. Tambahkan komponen percepatan $m a$; 3. Pilih rem fail-safe dengan faktor keamanan minimal $1{,}5$–$2{,}0 \times T_{\text{statis}}$.</p>
 
   <h4>Contoh &amp; latihan</h4>
-  <p>Satu contoh penuh membuka subbab ini: dari situasi model teoretis untuk sizing torsi–kecepatan untuk aplikasi (load inertia diambil kasus yang memuat sizing torsi–kecepatan untuk aplikasi (load inertia, lalu sizing torsi–kecepatan untuk aplikasi (load inertia dikerjakan mengikuti pakem aktuator mengubah sinyal kendali menjadi gerak mekanik sampai diperoleh hasil yang ditafsirkan maknanya dalam situasi tersebut.</p>
-  <ul>
-    <li>Latihan meniru: selesaikan kasus sejajar dengan mengganti data sizing torsi–kecepatan untuk aplikasi (load inertia dari contoh, tanpa mengubah urutan langkahnya.</li>
-    <li>Latihan mengubah: susun ulang kasusnya sehingga sizing torsi–kecepatan untuk aplikasi (load inertia harus dimulai dari besaran yang berbeda, dan jelaskan penyesuaian langkahnya.</li>
-    <li>Latihan menilai: bandingkan dua pengerjaan yang sama-sama sampai ke jawaban; tentukan mana yang alasannya sah dan tulis dasar penilaiannya.</li>
-  </ul>
+  <p>Beban vertikal $m=30$ kg naik dengan percepatan $a=1{,}0\ \text{m/s}^2$ lewat ball screw $p_s=0{,}010$ m ($\eta=0{,}85$, abaikan gesekan luar). Hitung torsi motor puncak. <em>Kunci singkat:</em> $F=324{,}3$ N; $T=0{,}607$ N·m.</p>
 
   <h4>Batas Cakupan</h4>
-  <p>Subbab ini hanya membahas pokok pada judulnya dalam model teoretis untuk sizing torsi–kecepatan untuk aplikasi (load inertia. Ruang subbab sebelumnya ("Mekanisme sizing torsi–kecepatan untuk aplikasi (load inertia langkah demi langkah") dan subbab berikutnya ("Pertanyaan terbuka terkait sizing torsi–kecepatan untuk aplikasi (load inertia") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
+  <p>Tidak membahas desain counterweight mekanik untuk beban sangat berat.</p>
 
   <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Mekanisme sizing torsi–kecepatan untuk aplikasi (load inertia langkah demi langkah" sebagai bekal masuk; tanpa bekal itu, sizing torsi–kecepatan untuk aplikasi (load inertia kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Pertanyaan terbuka terkait sizing torsi–kecepatan untuk aplikasi (load inertia", yang memakai pokok ini sebagai langkah awal pengerjaannya. Dalam susunan cabang Kontrol Mekatronika dan Robotika, subbab ini menempati simpul yang menghubungkan model teoretis untuk sizing torsi–kecepatan untuk aplikasi (load inertia dengan pakem sinyal standar 4-20 mA kebal gangguan dan putus terdeteksi; menguasainya membuat pakem-pakem tetangga dalam bab ini terbaca sebagai satu kesatuan.</p>
-
-  </details>
-
-  <details>
-  <summary><h3>C. Pertanyaan terbuka terkait sizing torsi–kecepatan untuk aplikasi (load inertia</h3></summary>
-
-  <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan sizing torsi–kecepatan untuk aplikasi (load inertia secara tepat dalam rangkaian model teoretis untuk sizing torsi–kecepatan untuk aplikasi (load inertia. Pada akhir subbab, pembaca sanggup membedakan sizing torsi–kecepatan untuk aplikasi (load inertia dari pokok tetangga dalam bab yang sama dan memilih pendekatan yang tepat untuk masing-masing di dalam model teoretis untuk sizing torsi–kecepatan untuk aplikasi (load inertia.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok pertanyaan terbuka terkait sizing torsi–kecepatan untuk aplikasi (load inertia dalam model teoretis untuk sizing torsi–kecepatan untuk aplikasi (load inertia</li>
-    <li>Kerangka: sinyal standar 4-20 mA kebal gangguan dan putus terdeteksi; dimensi hitung terkait: aktuator mengubah sinyal kendali menjadi gerak mekanik</li>
-    <li>Fokus bahasan: bagian pembentuknya beserta hubungan antarunsur</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Subbab ini membuka dengan menegaskan arti sizing torsi–kecepatan untuk aplikasi (load inertia sebagaimana dirumuskan pakem kelompok Sensor dan Aktuator: sinyal standar 4-20 mA kebal gangguan dan putus terdeteksi. Istilah penyusunnya — sizing torsi–kecepatan untuk aplikasi (load inertia — didefinisikan satu per satu sebelum dipakai, dan istilah yang mirip tetapi berlainan makna ditegaskan batasnya terhadap pokok tetangga di dalam model teoretis untuk sizing torsi–kecepatan untuk aplikasi (load inertia. Notasi serta singkatan ditulis lengkap saat pertama kali muncul (nama besaran, simbol, dan satuannya bila ada), kemudian dipakai secara konsisten sampai akhir bab; lambang yang sama tidak dibiarkan bergeser arti antar subbab.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Kaidah hitung yang mengatur sizing torsi–kecepatan untuk aplikasi (load inertia diringkas oleh pakem kelompok berikut: LVDT mengukur 0,25 mm sampai 250 mm tanpa gesekan inti. Subbab ini menurunkan kaidah itu dari definisi, lalu memakainya dalam prosedur baku berikut.</p>
-  <ul>
-    <li>Berangkat dari definisi sizing torsi–kecepatan untuk aplikasi (load inertia pada label sebelumnya, tuliskan hubungan yang menghubungkan besaran diketahui dengan yang ditanyakan.</li>
-    <li>Susun data ke bentuk yang diminta kaidah (samakan satuan, rapikan tanda, kelompokkan suku sejenis bila ada).</li>
-    <li>Jalankan prosedur baris demi baris; di setiap pergantian baris, sebutkan kaidah yang dipakai agar pengerjaan dapat diaudit.</li>
-    <li>Nilai hasil dengan dua cara: taksiran kewajaran dan pengerjaan balik dari jawaban menuju data awal.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Contoh terpandu pada subbab ini menuntaskan satu kasus sizing torsi–kecepatan untuk aplikasi (load inertia dari awal sampai akhir: rumusan soal, penerapan pakem aktuator mengubah sinyal kendali menjadi gerak mekanik pada sizing torsi–kecepatan untuk aplikasi (load inertia, sampai penafsiran hasil — setiap baris hitungan diberi keterangan kaidah yang sedang dipakai.</p>
-  <ul>
-    <li>Kerjakan soal dengan pola contoh tetapi data sizing torsi–kecepatan untuk aplikasi (load inertia yang baru; kunci hanya memuat hasil akhir, jadi langkah harus ditulis lengkap.</li>
-    <li>Buat satu soal setara tentang sizing torsi–kecepatan untuk aplikasi (load inertia dari konteks bab ini, tukarkan dengan pembaca lain, dan nilai pengerjaannya memakai daftar periksa subbab ini.</li>
-    <li>Tutup subbab dengan satu soal campuran yang memadukan subbab ini dengan subbab sebelumnya dalam bab yang sama.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Subbab ini hanya membahas pokok pada judulnya dalam model teoretis untuk sizing torsi–kecepatan untuk aplikasi (load inertia. Ruang subbab sebelumnya ("Batas keabsahan dan kegagalan model sizing torsi–kecepatan untuk aplikasi (load inertia") dan subbab berikutnya ("Teknik pengukuran yang terkait dengan sizing torsi–kecepatan untuk aplikasi (load inertia") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Batas keabsahan dan kegagalan model sizing torsi–kecepatan untuk aplikasi (load inertia" sebagai bekal masuk; tanpa bekal itu, sizing torsi–kecepatan untuk aplikasi (load inertia kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Teknik pengukuran yang terkait dengan sizing torsi–kecepatan untuk aplikasi (load inertia", yang memakai pokok ini sebagai langkah awal pengerjaannya. Kedudukan subbab ini pada cabang Kontrol Mekatronika dan Robotika ditopang oleh pakem servo berumpan-balik tertutup; stepper umumnya terbuka; dari simpul itulah jalur belajar diteruskan ke pokok lain yang memakai hasil sizing torsi–kecepatan untuk aplikasi (load inertia sebagai bahan mentahnya.</p>
-
-  </details>
-
-  <details>
-  <summary><h3>D. Teknik pengukuran yang terkait dengan sizing torsi–kecepatan untuk aplikasi (load inertia</h3></summary>
-
-  <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan sizing torsi–kecepatan untuk aplikasi (load inertia secara tepat dalam rangkaian model teoretis untuk sizing torsi–kecepatan untuk aplikasi (load inertia. Pada akhir subbab, pembaca sanggup membedakan sizing torsi–kecepatan untuk aplikasi (load inertia dari pokok tetangga dalam bab yang sama dan memilih pendekatan yang tepat untuk masing-masing di dalam model teoretis untuk sizing torsi–kecepatan untuk aplikasi (load inertia.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok teknik pengukuran yang terkait dengan sizing torsi–kecepatan untuk aplikasi (load inertia dalam model teoretis untuk sizing torsi–kecepatan untuk aplikasi (load inertia</li>
-    <li>Kerangka: karakteristik statis: linearitas, histeresis, resolusi, sensitivitas; dimensi hitung terkait: servo berumpan-balik tertutup; stepper umumnya terbuka</li>
-    <li>Fokus bahasan: besaran penentu hasil pada pokok ini</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Subbab ini membuka dengan menegaskan arti sizing torsi–kecepatan untuk aplikasi (load inertia sebagaimana dirumuskan pakem kelompok Sensor dan Aktuator: LVDT mengukur 0,25 mm sampai 250 mm tanpa gesekan inti. Istilah penyusunnya — sizing torsi–kecepatan untuk aplikasi (load inertia — didefinisikan satu per satu sebelum dipakai, dan istilah yang mirip tetapi berlainan makna ditegaskan batasnya terhadap pokok tetangga di dalam model teoretis untuk sizing torsi–kecepatan untuk aplikasi (load inertia. Notasi serta singkatan ditulis lengkap saat pertama kali muncul (nama besaran, simbol, dan satuannya bila ada), kemudian dipakai secara konsisten sampai akhir bab; lambang yang sama tidak dibiarkan bergeser arti antar subbab.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Kaidah hitung yang mengatur sizing torsi–kecepatan untuk aplikasi (load inertia diringkas oleh pakem kelompok berikut: sinyal standar 4-20 mA kebal gangguan dan putus terdeteksi. Subbab ini menurunkan kaidah itu dari definisi, lalu memakainya dalam prosedur baku berikut.</p>
-  <ul>
-    <li>Berangkat dari definisi sizing torsi–kecepatan untuk aplikasi (load inertia pada label sebelumnya, tuliskan hubungan yang menghubungkan besaran diketahui dengan yang ditanyakan.</li>
-    <li>Susun data ke bentuk yang diminta kaidah (samakan satuan, rapikan tanda, kelompokkan suku sejenis bila ada).</li>
-    <li>Jalankan prosedur baris demi baris; di setiap pergantian baris, sebutkan kaidah yang dipakai agar pengerjaan dapat diaudit.</li>
-    <li>Nilai hasil dengan dua cara: taksiran kewajaran dan pengerjaan balik dari jawaban menuju data awal.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Contoh terpandu pada subbab ini menuntaskan satu kasus sizing torsi–kecepatan untuk aplikasi (load inertia dari awal sampai akhir: rumusan soal, penerapan pakem aktuator mengubah sinyal kendali menjadi gerak mekanik pada sizing torsi–kecepatan untuk aplikasi (load inertia, sampai penafsiran hasil — setiap baris hitungan diberi keterangan kaidah yang sedang dipakai.</p>
-  <ul>
-    <li>Kerjakan soal dengan pola contoh tetapi data sizing torsi–kecepatan untuk aplikasi (load inertia yang baru; kunci hanya memuat hasil akhir, jadi langkah harus ditulis lengkap.</li>
-    <li>Buat satu soal setara tentang sizing torsi–kecepatan untuk aplikasi (load inertia dari konteks bab ini, tukarkan dengan pembaca lain, dan nilai pengerjaannya memakai daftar periksa subbab ini.</li>
-    <li>Tutup subbab dengan satu soal campuran yang memadukan subbab ini dengan subbab sebelumnya dalam bab yang sama.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Ruang lingkup subbab ini ialah pokok judulnya di dalam model teoretis untuk sizing torsi–kecepatan untuk aplikasi (load inertia. Ruang subbab sebelumnya ("Pertanyaan terbuka terkait sizing torsi–kecepatan untuk aplikasi (load inertia") dan subbab berikutnya ("Perbandingan dengan pendekatan lain dalam sizing torsi–kecepatan untuk aplikasi (load inertia") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Pertanyaan terbuka terkait sizing torsi–kecepatan untuk aplikasi (load inertia" sebagai bekal masuk; tanpa bekal itu, sizing torsi–kecepatan untuk aplikasi (load inertia kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Perbandingan dengan pendekatan lain dalam sizing torsi–kecepatan untuk aplikasi (load inertia", yang memakai pokok ini sebagai langkah awal pengerjaannya. Kedudukan subbab ini pada cabang Kontrol Mekatronika dan Robotika ditopang oleh pakem strain gauge: faktor gauge ±2 untuk foil logam; dari simpul itulah jalur belajar diteruskan ke pokok lain yang memakai hasil sizing torsi–kecepatan untuk aplikasi (load inertia sebagai bahan mentahnya.</p>
+  <p>Melanjutkan pembahasan <em>Sizing konveyor sabuk horizontal bermuatan</em>, subbab ini menjadi fondasi langsung untuk <em>Sizing meja putar pengindeks (rotary indexing table)</em>. <em>Sumber:</em> Bolton, W. (2019). <em>Mechatronics</em> (7th ed.). Pearson.</p>
 
   <h4>Kesalahan umum</h4>
-  <p>Notasi pada sizing torsi–kecepatan untuk aplikasi (load inertia rawan disalahbaca ketika lambang yang sama dipakai untuk dua makna berbeda saat konteksnya bergeser di dalam model teoretis untuk sizing torsi–kecepatan untuk aplikasi (load inertia. Subbab ini menegaskan kembali arti tiap lambang saat pertama muncul, menekankan pakem sinyal standar 4-20 mA kebal gangguan dan putus terdeteksi, dan menutup dengan daftar kekeliruan tulis yang wajib dihindari pembaca.</p>
+  <p>Hanya menghitung torsi akselerasi tanpa memperhitungkan berat gravitasi $mg$ pada sumbu vertikal.</p>
 
   </details>
 
   <details>
-  <summary><h3>E. Perbandingan dengan pendekatan lain dalam sizing torsi–kecepatan untuk aplikasi (load inertia</h3></summary>
+  <summary><h3>C. Sizing meja putar pengindeks (rotary indexing table)</h3></summary>
 
+  <p><strong>Catatan:</strong> Lingkup subbab ini meninjau sizing meja putar pengindeks (rotary indexing table) dalam konteks latihan sizing motor dan drive terhitung.</p>
   <p><strong>Brief:</strong></p>
 
   <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan sizing torsi–kecepatan untuk aplikasi (load inertia secara tepat dalam rangkaian model teoretis untuk sizing torsi–kecepatan untuk aplikasi (load inertia. Pembaca dinyatakan tuntas bila sanggup memeriksa kewajaran hasil sizing torsi–kecepatan untuk aplikasi (load inertia dan menunjukkan letak kekeliruan pada pengerjaan yang sengaja dibuat menyimpang.</p>
+  <p>Pembaca mampu memilih servo dan rasio gearbox untuk gerakan berhenti-jalan berulang berkecepatan tinggi.</p>
 
   <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok perbandingan dengan pendekatan lain dalam sizing torsi–kecepatan untuk aplikasi (load inertia dalam model teoretis untuk sizing torsi–kecepatan untuk aplikasi (load inertia</li>
-    <li>Kerangka: RTD Pt100 linear; termokopel berjangkauan suhu lebih lebar; kerangka kerja terkait: servo berumpan-balik tertutup; stepper umumnya terbuka</li>
-    <li>Fokus bahasan: bagian pembentuknya beserta hubungan antarunsur</li>
-  </ul>
+  <ul><li>Pokok bahasan utama mengenai sizing meja putar pengindeks (rotary indexing table).</li><li>Verifikasi teknis: hitung inersia meja dan seluruh fixture/produk.</li><li>Pencegahan kekeliruan: menghitung inersia meja kosong saja tanpa menambahkan berat fixture dan benda kerja di radius terluar.</li></ul>
 
   <h4>Definisi &amp; notasi</h4>
-  <p>Definisi kerja yang dipakai sejak subbab ini: sizing torsi–kecepatan untuk aplikasi (load inertia dipahami mengikuti pakem kelompok Sensor dan Aktuator — servo berumpan-balik tertutup; stepper umumnya terbuka. Unsur istilah yang menyusunnya (sizing torsi–kecepatan untuk aplikasi (load inertia) diurai lebih dulu, sebab kekeliruan pada model teoretis untuk sizing torsi–kecepatan untuk aplikasi (load inertia umumnya berawal dari istilah yang tertukar. Setiap lambang diperkenalkan bersama nama besaran dan satuannya, lalu dipertahankan maknanya sampai bab berakhir.</p>
+  <p>Inersia cakram $J_d = \frac{1}{2} m_d R^2$; indeks $90^\circ$ ($\pi/2$ rad) dalam profil trapesium simetris.</p>
 
   <h4>Rumus &amp; prosedur</h4>
-  <p>Prosedur pada sizing torsi–kecepatan untuk aplikasi (load inertia bertumpu pada pakem kelompok ini: RTD Pt100 linear; termokopel berjangkauan suhu lebih lebar. Setiap pemakaiannya ditulis sebagai urutan langkah yang dapat diperiksa ulang oleh pembaca lain.</p>
-  <ul>
-    <li>Tulis ulang soal sizing torsi–kecepatan untuk aplikasi (load inertia dengan kalimat sendiri: apa datanya, apa yang dicari.</li>
-    <li>Periksa syarat berlakunya pakem pada data tersebut dan tuliskan alasan pemilihan kaidahnya di tepi pengerjaan.</li>
-    <li>Kerjakan substitusi tahap demi tahap tanpa melompat baris, jaga konsistensi satuan dan tanda pada setiap baris.</li>
-    <li>Tutup dengan uji balik: cocokkan hasil terhadap taksiran awal dan terhadap bunyi pertanyaan semula.</li>
-  </ul>
+  <p>1. Hitung inersia meja dan seluruh fixture/produk; 2. Tentukan percepatan sudut $\alpha$ dari waktu indeks; 3. Evaluasi rasio $i$ untuk menyeimbangkan torsi puncak, RMS, dan rasio inersia $R_J$.</p>
 
   <h4>Contoh &amp; latihan</h4>
-  <p>Satu contoh penuh membuka subbab ini: dari situasi model teoretis untuk sizing torsi–kecepatan untuk aplikasi (load inertia diambil kasus yang memuat sizing torsi–kecepatan untuk aplikasi (load inertia, lalu sizing torsi–kecepatan untuk aplikasi (load inertia dikerjakan mengikuti pakem LVDT mengukur 0,25 mm sampai 250 mm tanpa gesekan inti sampai diperoleh hasil yang ditafsirkan maknanya dalam situasi tersebut.</p>
-  <ul>
-    <li>Latihan meniru: selesaikan kasus sejajar dengan mengganti data sizing torsi–kecepatan untuk aplikasi (load inertia dari contoh, tanpa mengubah urutan langkahnya.</li>
-    <li>Latihan mengubah: susun ulang kasusnya sehingga sizing torsi–kecepatan untuk aplikasi (load inertia harus dimulai dari besaran yang berbeda, dan jelaskan penyesuaian langkahnya.</li>
-    <li>Latihan menilai: bandingkan dua pengerjaan yang sama-sama sampai ke jawaban; tentukan mana yang alasannya sah dan tulis dasar penilaiannya.</li>
-  </ul>
+  <p>Meja berinersia $J_L=0{,}20$ kg·m² diindeks $\pi/2$ rad dalam $0{,}4$ s (profil $1/3$-$1/3$-$1/3$). Hitung percepatan sudut dan torsi akselerasi sisi beban. <em>Kunci singkat:</em> $\alpha \approx 44{,}2\ \text{rad/s}^2$; $T_a \approx 8{,}84$ N·m.</p>
 
   <h4>Batas Cakupan</h4>
-  <p>Ruang lingkup subbab ini ialah pokok judulnya di dalam model teoretis untuk sizing torsi–kecepatan untuk aplikasi (load inertia. Ruang subbab sebelumnya ("Teknik pengukuran yang terkait dengan sizing torsi–kecepatan untuk aplikasi (load inertia") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
+  <p>Tidak mencakup perancangan cam indexer mekanik.</p>
 
   <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Teknik pengukuran yang terkait dengan sizing torsi–kecepatan untuk aplikasi (load inertia" sebagai bekal masuk; tanpa bekal itu, sizing torsi–kecepatan untuk aplikasi (load inertia kehilangan titik berangkatnya. Sebagai subbab penutup bab, pokok ini merangkum bekal model teoretis untuk sizing torsi–kecepatan untuk aplikasi (load inertia untuk dipakai pada bab berikutnya, "Contoh penerapan gagasan motor stepper (unipolar/bipolar, microstepping) dan servo". Dalam susunan cabang Kontrol Mekatronika dan Robotika, subbab ini menempati simpul yang menghubungkan model teoretis untuk sizing torsi–kecepatan untuk aplikasi (load inertia dengan pakem strain gauge: faktor gauge ±2 untuk foil logam; menguasainya membuat pakem-pakem tetangga dalam bab ini terbaca sebagai satu kesatuan.</p>
+  <p>Melanjutkan pembahasan <em>Sizing sumbu vertikal (lift ringan) dengan rem pengaman</em>, subbab ini menjadi fondasi langsung untuk <em>Sizing pompa sentrifugal dan verifikasi VFD</em>. <em>Sumber:</em> Bolton, W. (2019). <em>Mechatronics</em> (7th ed.). Pearson.</p>
+
+  <h4>Kesalahan umum</h4>
+  <p>Menghitung inersia meja kosong saja tanpa menambahkan berat fixture dan benda kerja di radius terluar.</p>
+
+  </details>
+
+  <details>
+  <summary><h3>D. Sizing pompa sentrifugal dan verifikasi VFD</h3></summary>
+
+  <p><strong>Catatan:</strong> Lingkup subbab ini meninjau sizing pompa sentrifugal dan verifikasi vfd dalam konteks latihan sizing motor dan drive terhitung.</p>
+  <p><strong>Brief:</strong></p>
+
+  <h4>Tujuan</h4>
+  <p>Pembaca mampu menentukan daya hidrolik, daya poros, serta ukuran drive untuk operasi variasi laju alir.</p>
+
+  <h4>Poin bahasan</h4>
+  <ul><li>Pokok bahasan utama mengenai sizing pompa sentrifugal dan verifikasi vfd.</li><li>Verifikasi teknis: konversi debit $Q$ ke $\text{m}^3/\text{s}$.</li><li>Pencegahan kekeliruan: memakai rating efisiensi titik desain terbaik (BEP) padahal pompa beroperasi jauh di luar BEP.</li></ul>
+
+  <h4>Definisi &amp; notasi</h4>
+  <p>Daya hidrolik $P_h = \rho g Q H$; daya poros $P_s = P_h / \eta_p$ dengan $Q$ dalam $\text{m}^3/\text{s}$ dan $H$ dalam meter.</p>
+
+  <h4>Rumus &amp; prosedur</h4>
+  <p>1. Konversi debit $Q$ ke $\text{m}^3/\text{s}$; 2. Hitung $P_h$ dan bagi efisiensi pompa $\eta_p$; 3. Pilih motor dan VFD dengan rating normal-duty sedikit di atas $P_s$ pada titik debit maksimum.</p>
+
+  <h4>Contoh &amp; latihan</h4>
+  <p>Pompa air ($\rho=1.000\ \text{kg/m}^3$) mengalirkan $Q=0{,}01\ \text{m}^3/\text{s}$ pada head $H=30$ m dengan $\eta_p=0{,}70$. Hitung daya poros minimum. <em>Kunci singkat:</em> $P_h=2{,}943$ kW; $P_s=4{,}20$ kW (pilih motor 5,5 kW).</p>
+
+  <h4>Batas Cakupan</h4>
+  <p>Tidak membahas perhitungan NPSH untuk mencegah kavitasi hisap.</p>
+
+  <h4>Keterkaitan</h4>
+  <p>Melanjutkan pembahasan <em>Sizing meja putar pengindeks (rotary indexing table)</em>, subbab ini menjadi fondasi langsung untuk <em>Daftar periksa verifikasi pemilihan drive dan aksesori</em>. <em>Sumber:</em> Hughes, A., &amp; Drury, B. (2019). <em>Electric Motors and Drives</em> (5th ed.). Newnes.</p>
+
+  <h4>Kesalahan umum</h4>
+  <p>Memakai rating efisiensi titik desain terbaik (BEP) padahal pompa beroperasi jauh di luar BEP.</p>
+
+  </details>
+
+  <details>
+  <summary><h3>E. Daftar periksa verifikasi pemilihan drive dan aksesori</h3></summary>
+
+  <p><strong>Catatan:</strong> Lingkup subbab ini meninjau daftar periksa verifikasi pemilihan drive dan aksesori dalam konteks latihan sizing motor dan drive terhitung.</p>
+  <p><strong>Brief:</strong></p>
+
+  <h4>Tujuan</h4>
+  <p>Pembaca mampu memastikan kompatibilitas arus, tegangan, resistor rem, dan filter sebelum pembelian.</p>
+
+  <h4>Poin bahasan</h4>
+  <ul><li>Pokok bahasan utama mengenai daftar periksa verifikasi pemilihan drive dan aksesori.</li><li>Verifikasi teknis: cocokkan arus kontinu dan puncak drive terhadap motor.</li><li>Pencegahan kekeliruan: membeli motor dan drive dari dua merek berbeda tanpa mengecek kompatibilitas protokol serial encoder.</li></ul>
+
+  <h4>Definisi &amp; notasi</h4>
+  <p>Pemeriksaan akhir mencakup $I_{\text{drive}} \ge I_{\text{motor}}$, tegangan suplai cocok, kompatibilitas encoder, dan ruang panel.</p>
+
+  <h4>Rumus &amp; prosedur</h4>
+  <p>1. Cocokkan arus kontinu dan puncak drive terhadap motor; 2. Pastikan tipe encoder didukung port umpan balik; 3. Cantumkan kode aksesori wajib (kabel berpelindung, resistor rem, filter EMI, chokes).</p>
+
+  <h4>Contoh &amp; latihan</h4>
+  <p>Motor servo menarik arus kontinu $4{,}2$ A dan puncak $12{,}0$ A. Drive kandidat berating kontinu $4{,}5$ A tetapi puncak hanya $10{,}0$ A. Evaluasi kecocokannya. <em>Kunci singkat:</em> Tidak memadai untuk siklus akselerasi puncak; pilih drive dengan puncak $\ge 12$ A.</p>
+
+  <h4>Batas Cakupan</h4>
+  <p>Tidak mencakup prosedur administrasi tender pengadaan komponen.</p>
+
+  <h4>Keterkaitan</h4>
+  <p>Melanjutkan pembahasan <em>Sizing pompa sentrifugal dan verifikasi VFD</em>, subbab ini menjadi fondasi langsung untuk <em>Arsitektur mekanik sumbu-X router CNC meja bergerak</em>. <em>Sumber:</em> Bolton, W. (2019). <em>Mechatronics</em> (7th ed.). Pearson.</p>
+
+  <h4>Kesalahan umum</h4>
+  <p>Membeli motor dan drive dari dua merek berbeda tanpa mengecek kompatibilitas protokol serial encoder.</p>
 
   </details>
 
 </details>
 
 <details>
-<summary><h2>Bab 16: Contoh penerapan gagasan motor stepper (unipolar/bipolar, microstepping) dan servo</h2></summary>
+<summary><h2>Bab 16: Kajian kasus sumbu linier CNC</h2></summary>
 
-<p><em>Konteks bab:</em> Ruang lingkup bab ini adalah bagian dari buku "Motor Listrik untuk Mesin: AC, BLDC, Servo, dan Stepper" (Bidang Teknik Mesin, cabang Kontrol Mekatronika dan Robotika, kelompok Sensor dan Aktuator). Isi bab bergerak melalui besaran penentu dan hubungan dasar motor stepper (unipolar/bipolar, microstepping) dan servo; Mekanisme motor stepper (unipolar/bipolar, microstepping) dan servo langkah demi langkah; Pertanyaan terbuka terkait motor stepper (unipolar/bipolar, microstepping) dan servo; Sejarah singkat pemahaman tentang motor stepper (unipolar/bipolar, microstepping) dan servo. Uraian lengkapnya mengikuti Batas Cakupan buku yang tertulis pada awal berkas, dengan contoh penerapan gagasan motor stepper (unipolar/bipolar, microstepping) dan servo sebagai benang merah bahasannya.</p>
+<p><strong>Catatan:</strong> Bab ini membahas Kajian kasus sumbu linier CNC secara runtut melalui: Arsitektur mekanik sumbu-X router CNC meja bergerak, Pemilihan motor servo dan perhitungan torsi puncak vs RMS, Integrasi drive, STO, dan sakelar batas (limit switch), Tuning awal loop posisi dan pengujian lingkaran (ballbar), Ringkasan dokumentasi commissioning dan BOM sumbu-X. Seluruh rumus dan contoh mengacu pada standar IEC/ISO dan literatur penggerak mesin baku.</p>
 
   <details>
-  <summary><h3>A. Besaran penentu dan hubungan dasar motor stepper (unipolar/bipolar, microstepping) dan servo</h3></summary>
+  <summary><h3>A. Arsitektur mekanik sumbu-X router CNC meja bergerak</h3></summary>
 
+  <p><strong>Catatan:</strong> Lingkup subbab ini meninjau arsitektur mekanik sumbu-x router cnc meja bergerak dalam konteks kajian kasus sumbu linier cnc.</p>
   <p><strong>Brief:</strong></p>
 
   <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan motor stepper (unipolar/bipolar, microstepping) dan servo secara tepat dalam rangkaian contoh penerapan gagasan motor stepper (unipolar/bipolar, microstepping) dan servo. Pembaca dinyatakan tuntas bila sanggup memeriksa kewajaran hasil motor stepper (unipolar/bipolar dan menunjukkan letak kekeliruan pada pengerjaan yang sengaja dibuat menyimpang.</p>
+  <p>Pembaca mampu memetakan spesifikasi gaya potong, kecepatan gerak cepat (rapid), dan massa gantry.</p>
 
   <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok besaran penentu dalam contoh penerapan gagasan motor stepper (unipolar/bipolar, microstepping) dan servo</li>
-    <li>Pokok hubungan dasar motor stepper (unipolar/bipolar pada subbab ini</li>
-    <li>Pokok microstepping) pada subbab ini</li>
-    <li>Kerangka: sinyal standar 4-20 mA kebal gangguan dan putus terdeteksi; dimensi hitung terkait: aktuator mengubah sinyal kendali menjadi gerak mekanik</li>
-    <li>Fokus bahasan: butir yang diteruskan dari pokok ini ke subbab berikutnya</li>
-  </ul>
+  <ul><li>Pokok bahasan utama mengenai arsitektur mekanik sumbu-x router cnc meja bergerak.</li><li>Verifikasi teknis: data massa gantry bergerak, gaya pemotongan maksimum, dan percepatan target.</li><li>Pencegahan kekeliruan: mengabaikan batas kecepatan kritis ball screw saat mengejar kecepatan rapid tinggi pada sumbu panjang.</li></ul>
 
   <h4>Definisi &amp; notasi</h4>
-  <p>Subbab ini membuka dengan menegaskan arti motor stepper (unipolar/bipolar, microstepping) dan servo sebagaimana dirumuskan pakem kelompok Sensor dan Aktuator: servo berumpan-balik tertutup; stepper umumnya terbuka. Pembaca dikenalkan pada kosakata pokoknya — motor stepper (unipolar/bipolar; microstepping); servo — beserta notasi penulisannya sebelum masuk ke pengerjaan. Bila satu lambang muncul dalam dua konteks di contoh penerapan gagasan motor stepper (unipolar/bipolar, microstepping) dan servo, perbedaannya ditandai secara eksplisit agar tidak terbawa keliru ke subbab berikutnya.</p>
+  <p>Gaya total sumbu $F_x = m a + F_{\text{potong}} + F_{\text{gesek}}$ dengan rel pemandu linier dan ball screw.</p>
 
   <h4>Rumus &amp; prosedur</h4>
-  <p>Kaidah hitung yang mengatur motor stepper (unipolar/bipolar, microstepping) dan servo diringkas oleh pakem kelompok berikut: LVDT mengukur 0,25 mm sampai 250 mm tanpa gesekan inti. Subbab ini menurunkan kaidah itu dari definisi, lalu memakainya dalam prosedur baku berikut.</p>
-  <ul>
-    <li>Berangkat dari definisi motor stepper (unipolar/bipolar, microstepping) dan servo pada label sebelumnya, tuliskan hubungan yang menghubungkan besaran diketahui dengan yang ditanyakan.</li>
-    <li>Susun data ke bentuk yang diminta kaidah (samakan satuan, rapikan tanda, kelompokkan suku sejenis bila ada).</li>
-    <li>Jalankan prosedur baris demi baris; di setiap pergantian baris, sebutkan kaidah yang dipakai agar pengerjaan dapat diaudit.</li>
-    <li>Nilai hasil dengan dua cara: taksiran kewajaran dan pengerjaan balik dari jawaban menuju data awal.</li>
-  </ul>
+  <p>1. Data massa gantry bergerak, gaya pemotongan maksimum, dan percepatan target; 2. Hitung batas kecepatan kritis ulir (whirling speed) dari panjang dan diameter; 3. Pilih pitch ball screw yang menyelaraskan kecepatan rapid dan torsi.</p>
 
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh terpandu pada subbab ini menuntaskan satu kasus motor stepper (unipolar/bipolar dari awal sampai akhir: rumusan soal, penerapan pakem encoder inkremental menghitung pulsa; absolut membaca kode posisi pada motor stepper (unipolar/bipolar, microstepping) dan servo, sampai penafsiran hasil — setiap baris hitungan diberi keterangan kaidah yang sedang dipakai.</p>
-  <ul>
-    <li>Kerjakan soal dengan pola contoh tetapi data motor stepper (unipolar/bipolar yang baru; kunci hanya memuat hasil akhir, jadi langkah harus ditulis lengkap.</li>
-    <li>Buat satu soal setara tentang motor stepper (unipolar/bipolar, microstepping) dan servo dari konteks bab ini, tukarkan dengan pembaca lain, dan nilai pengerjaannya memakai daftar periksa subbab ini.</li>
-    <li>Tutup subbab dengan satu soal campuran yang memadukan subbab ini dengan subbab sebelumnya dalam bab yang sama.</li>
-  </ul>
+  <p>Gantry bermassa $80$ kg butuh percepatan $2{,}5\ \text{m/s}^2$, gaya potong $400$ N, dan gesekan $50$ N. Hitung gaya akselerasi puncak sumbu-X. <em>Kunci singkat:</em> $F_x = 80(2{,}5)+400+50 = 650$ N.</p>
 
   <h4>Batas Cakupan</h4>
-  <p>Subbab ini hanya membahas pokok pada judulnya dalam contoh penerapan gagasan motor stepper (unipolar/bipolar, microstepping) dan servo. Ruang subbab berikutnya ("Mekanisme motor stepper (unipolar/bipolar, microstepping) dan servo langkah demi langkah") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
+  <p>Tidak mencakup analisis lendutan struktural gantry aluminium.</p>
 
   <h4>Keterkaitan</h4>
-  <p>Sebagai subbab pembuka, motor stepper (unipolar/bipolar, microstepping) dan servo meletakkan bekal bagi seluruh rangkaian contoh penerapan gagasan motor stepper (unipolar/bipolar, microstepping) dan servo. Ke depan, hasilnya diteruskan ke "Mekanisme motor stepper (unipolar/bipolar, microstepping) dan servo langkah demi langkah", yang memakai pokok ini sebagai langkah awal pengerjaannya. Kedudukan subbab ini pada cabang Kontrol Mekatronika dan Robotika ditopang oleh pakem sinyal standar 4-20 mA kebal gangguan dan putus terdeteksi; dari simpul itulah jalur belajar diteruskan ke pokok lain yang memakai hasil motor stepper (unipolar/bipolar, microstepping) dan servo sebagai bahan mentahnya.</p>
+  <p>Melanjutkan pembahasan <em>Daftar periksa verifikasi pemilihan drive dan aksesori</em>, subbab ini menjadi fondasi langsung untuk <em>Pemilihan motor servo dan perhitungan torsi puncak vs RMS</em>. <em>Sumber:</em> Bolton, W. (2019). <em>Mechatronics</em> (7th ed.). Pearson.</p>
 
   <h4>Kesalahan umum</h4>
-  <p>Notasi pada motor stepper (unipolar/bipolar, microstepping) dan servo rawan disalahbaca ketika lambang yang sama dipakai untuk dua makna berbeda saat konteksnya bergeser di dalam contoh penerapan gagasan motor stepper (unipolar/bipolar, microstepping) dan servo. Subbab ini menegaskan kembali arti tiap lambang saat pertama muncul, menekankan pakem LVDT mengukur 0,25 mm sampai 250 mm tanpa gesekan inti, dan menutup dengan daftar kekeliruan tulis yang wajib dihindari pembaca.</p>
+  <p>Mengabaikan batas kecepatan kritis ball screw saat mengejar kecepatan rapid tinggi pada sumbu panjang.</p>
 
   </details>
 
   <details>
-  <summary><h3>B. Mekanisme motor stepper (unipolar/bipolar, microstepping) dan servo langkah demi langkah</h3></summary>
+  <summary><h3>B. Pemilihan motor servo dan perhitungan torsi puncak vs RMS</h3></summary>
 
+  <p><strong>Catatan:</strong> Lingkup subbab ini meninjau pemilihan motor servo dan perhitungan torsi puncak vs rms dalam konteks kajian kasus sumbu linier cnc.</p>
   <p><strong>Brief:</strong></p>
 
   <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan motor stepper (unipolar/bipolar, microstepping) dan servo secara tepat dalam rangkaian contoh penerapan gagasan motor stepper (unipolar/bipolar, microstepping) dan servo. Pembaca dinyatakan tuntas bila sanggup memeriksa kewajaran hasil motor stepper (unipolar/bipolar dan menunjukkan letak kekeliruan pada pengerjaan yang sengaja dibuat menyimpang.</p>
+  <p>Pembaca mampu memilih motor servo AC untuk profil pemotongan bergantian dengan gerakan rapid cepat.</p>
 
   <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok mekanisme motor stepper (unipolar/bipolar dalam contoh penerapan gagasan motor stepper (unipolar/bipolar, microstepping) dan servo</li>
-    <li>Pokok microstepping) pada subbab ini</li>
-    <li>Pokok servo langkah demi langkah pada subbab ini</li>
-    <li>Kerangka: encoder inkremental menghitung pulsa; absolut membaca kode posisi; dimensi hitung terkait: aktuator mengubah sinyal kendali menjadi gerak mekanik</li>
-    <li>Fokus bahasan: cara memeriksa kebenaran hasil pada pokok ini</li>
-  </ul>
+  <ul><li>Pokok bahasan utama mengenai pemilihan motor servo dan perhitungan torsi puncak vs rms.</li><li>Verifikasi teknis: ubah gaya linier menjadi torsi motor memakai pitch ball screw.</li><li>Pencegahan kekeliruan: memilih motor semata berdasarkan torsi potong lambat tanpa mengecek torsi akselerasi rapid.</li></ul>
 
   <h4>Definisi &amp; notasi</h4>
-  <p>Pengertian pokok yang dikunci di subbab ini ialah motor stepper (unipolar/bipolar, microstepping) dan servo, dibaca persis dalam pakem kelompok Sensor dan Aktuator: servo berumpan-balik tertutup; stepper umumnya terbuka. Istilah penyusunnya — motor stepper (unipolar/bipolar; microstepping); servo — didefinisikan satu per satu sebelum dipakai, dan istilah yang mirip tetapi berlainan makna ditegaskan batasnya terhadap pokok tetangga di dalam contoh penerapan gagasan motor stepper (unipolar/bipolar, microstepping) dan servo. Notasi serta singkatan ditulis lengkap saat pertama kali muncul (nama besaran, simbol, dan satuannya bila ada), kemudian dipakai secara konsisten sampai akhir bab; lambang yang sama tidak dibiarkan bergeser arti antar subbab.</p>
+  <p>Evaluasi dua titik ekstrem: torsi puncak saat akselerasi rapid dan torsi RMS selama siklus pemotongan penuh.</p>
 
   <h4>Rumus &amp; prosedur</h4>
-  <p>Rumus tumpuan subbab ini adalah pakem kelompok berikut: RTD Pt100 linear; termokopel berjangkauan suhu lebih lebar. Hubungan itu dipakai hanya setelah syarat pada data terpenuhi, bukan dihafal lepas dari konteks motor stepper (unipolar/bipolar, microstepping) dan servo.</p>
-  <ul>
-    <li>Catat besaran yang diketahui dan yang ditanyakan pada motor stepper (unipolar/bipolar, microstepping) dan servo, lengkap dengan satuan dan tandanya.</li>
-    <li>Tentukan kaidah dari pakem di atas yang syaratnya cocok dengan data; bila syaratnya tidak terpenuhi, kembali ke definisi pada label sebelumnya.</li>
-    <li>Ganti nilai ke dalam rumus selangkah demi selangkah — satu baris untuk satu operasi — supaya titik kekeliruan mudah dilacak.</li>
-    <li>Periksa hasil dengan taksiran kasar dan dengan memasukkannya kembali ke hubungan awal; hasil baru diterima bila kedua pemeriksaan itu lolos.</li>
-  </ul>
+  <p>1. Ubah gaya linier menjadi torsi motor memakai pitch ball screw; 2. Hitung inersia translasi, screw, dan kopling; 3. Verifikasi rasio $R_J$ dan margin torsi RMS minimal $25\%$.</p>
 
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh yang dikerjakan sampai tuntas memakai sebuah soal terstruktur tentang contoh penerapan gagasan motor stepper (unipolar/bipolar, microstepping) dan servo yang memuat motor stepper (unipolar/bipolar: diketahui dan ditanyakan ditulis lebih dulu, pakem aktuator mengubah sinyal kendali menjadi gerak mekanik diterapkan pada motor stepper (unipolar/bipolar, microstepping) dan servo baris demi baris disertai alasan tiap langkah, dan hasil akhirnya ditafsirkan kembali ke bunyi soal — tidak berhenti pada angka.</p>
-  <ul>
-    <li>Soal tiruan: kerjakan kembali contoh dengan data pada motor stepper (unipolar/bipolar diganti; selesaikan sebelum membuka pembahasan.</li>
-    <li>Soal ubahan: tukar besaran yang ditanyakan pada motor stepper (unipolar/bipolar, microstepping) dan servo, lalu tunjukkan langkah mana yang berubah karenanya.</li>
-    <li>Soal penalaran: periksa pengerjaan teman yang disediakan di subbab ini, temukan baris pertamanya yang keliru, dan perbaiki dengan alasan tertulis.</li>
-  </ul>
+  <p>Gaya puncak $650$ N pada ball screw pitch $10$ mm ($\eta=0{,}90$) membutuhkan torsi berapa? <em>Kunci singkat:</em> $T = 650 \times 0{,}010 / (2\pi \times 0{,}90) \approx 1{,}15$ N·m.</p>
 
   <h4>Batas Cakupan</h4>
-  <p>Ruang lingkup subbab ini ialah pokok judulnya di dalam contoh penerapan gagasan motor stepper (unipolar/bipolar, microstepping) dan servo. Ruang subbab sebelumnya ("Besaran penentu dan hubungan dasar motor stepper (unipolar/bipolar, microstepping) dan servo") dan subbab berikutnya ("Pertanyaan terbuka terkait motor stepper (unipolar/bipolar, microstepping) dan servo") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
+  <p>Tidak membahas optimasi jalur pahat CAM.</p>
 
   <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Besaran penentu dan hubungan dasar motor stepper (unipolar/bipolar, microstepping) dan servo" sebagai bekal masuk; tanpa bekal itu, motor stepper (unipolar/bipolar, microstepping) dan servo kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Pertanyaan terbuka terkait motor stepper (unipolar/bipolar, microstepping) dan servo", yang memakai pokok ini sebagai langkah awal pengerjaannya. Pada peta cabang Kontrol Mekatronika dan Robotika, pokok ini bertumpu pada pakem LVDT mengukur 0,25 mm sampai 250 mm tanpa gesekan inti dan menjadi prasyarat membaca pakem lain dalam bab yang sama.</p>
+  <p>Melanjutkan pembahasan <em>Arsitektur mekanik sumbu-X router CNC meja bergerak</em>, subbab ini menjadi fondasi langsung untuk <em>Integrasi drive, STO, dan sakelar batas (limit switch)</em>. <em>Sumber:</em> Bolton, W. (2019). <em>Mechatronics</em> (7th ed.). Pearson.</p>
 
   <h4>Kesalahan umum</h4>
-  <p>Kekeliruan yang paling sering muncul pada motor stepper (unipolar/bipolar, microstepping) dan servo ialah melompat ke hitungan sebelum memeriksa syarat kaidah yang dipakai (RTD Pt100 linear; termokopel berjangkauan suhu lebih lebar); hasilnya tampak rapi padahal tidak berlaku. Subbab ini menandai titik periksa syarat itu secara eksplisit dan menampilkan satu pengerjaan keliru yang lalu diperbaiki baris demi baris.</p>
+  <p>Memilih motor semata berdasarkan torsi potong lambat tanpa mengecek torsi akselerasi rapid.</p>
 
   </details>
 
   <details>
-  <summary><h3>C. Pertanyaan terbuka terkait motor stepper (unipolar/bipolar, microstepping) dan servo</h3></summary>
+  <summary><h3>C. Integrasi drive, STO, dan sakelar batas (limit switch)</h3></summary>
 
+  <p><strong>Catatan:</strong> Lingkup subbab ini meninjau integrasi drive, sto, dan sakelar batas (limit switch) dalam konteks kajian kasus sumbu linier cnc.</p>
   <p><strong>Brief:</strong></p>
 
   <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan motor stepper (unipolar/bipolar, microstepping) dan servo secara tepat dalam rangkaian contoh penerapan gagasan motor stepper (unipolar/bipolar, microstepping) dan servo. Pada akhir subbab, pembaca sanggup membedakan motor stepper (unipolar/bipolar dari microstepping) dan memilih pendekatan yang tepat untuk masing-masing di dalam contoh penerapan gagasan motor stepper (unipolar/bipolar, microstepping) dan servo.</p>
+  <p>Pembaca mampu merancang arsitektur pengkabelan daya, sinyal step/dir atau EtherCAT, dan batas aman mekanik.</p>
 
   <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok pertanyaan terbuka terkait motor stepper (unipolar/bipolar dalam contoh penerapan gagasan motor stepper (unipolar/bipolar, microstepping) dan servo</li>
-    <li>Pokok microstepping) pada subbab ini</li>
-    <li>Pokok servo pada subbab ini</li>
-    <li>Kerangka: karakteristik statis: linearitas, histeresis, resolusi, sensitivitas; kerangka kerja terkait: strain gauge: faktor gauge ±2 untuk foil logam</li>
-    <li>Fokus bahasan: batas penggunaannya di luar konteks bab ini</li>
-  </ul>
+  <ul><li>Pokok bahasan utama mengenai integrasi drive, sto, dan sakelar batas (limit switch).</li><li>Verifikasi teknis: gunakan sakelar NC agar kabel putus langsung memicu kondisi aman.</li><li>Pencegahan kekeliruan: menaruh sakelar batas NO yang gagal menghentikan gantry saat kabel tertarik putus.</li></ul>
 
   <h4>Definisi &amp; notasi</h4>
-  <p>Pengertian pokok yang dikunci di subbab ini ialah motor stepper (unipolar/bipolar, microstepping) dan servo, dibaca persis dalam pakem kelompok Sensor dan Aktuator: servo berumpan-balik tertutup; stepper umumnya terbuka. Pembaca dikenalkan pada kosakata pokoknya — motor stepper (unipolar/bipolar; microstepping); servo — beserta notasi penulisannya sebelum masuk ke pengerjaan. Bila satu lambang muncul dalam dua konteks di contoh penerapan gagasan motor stepper (unipolar/bipolar, microstepping) dan servo, perbedaannya ditandai secara eksplisit agar tidak terbawa keliru ke subbab berikutnya.</p>
+  <p>Batas gerak berlapis: soft-limit perangkat lunak, limit switch hardware NC (normally closed), dan bumper mekanik akhir.</p>
 
   <h4>Rumus &amp; prosedur</h4>
-  <p>Rumus tumpuan subbab ini adalah pakem kelompok berikut: aktuator mengubah sinyal kendali menjadi gerak mekanik. Hubungan itu dipakai hanya setelah syarat pada data terpenuhi, bukan dihafal lepas dari konteks motor stepper (unipolar/bipolar, microstepping) dan servo.</p>
-  <ul>
-    <li>Catat besaran yang diketahui dan yang ditanyakan pada motor stepper (unipolar/bipolar, microstepping) dan servo, lengkap dengan satuan dan tandanya.</li>
-    <li>Tentukan kaidah dari pakem di atas yang syaratnya cocok dengan data; bila syaratnya tidak terpenuhi, kembali ke definisi pada label sebelumnya.</li>
-    <li>Ganti nilai ke dalam rumus selangkah demi selangkah — satu baris untuk satu operasi — supaya titik kekeliruan mudah dilacak.</li>
-    <li>Periksa hasil dengan taksiran kasar dan dengan memasukkannya kembali ke hubungan awal; hasil baru diterima bila kedua pemeriksaan itu lolos.</li>
-  </ul>
+  <p>1. Gunakan sakelar NC agar kabel putus langsung memicu kondisi aman; 2. Sambungkan tombol e-stop ke rangkaian STO ganda drive; 3. Tempatkan sakelar homing terpisah dari batas darurat atau atur logika homing dengan teliti.</p>
 
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh yang dikerjakan sampai tuntas memakai sebuah soal terstruktur tentang contoh penerapan gagasan motor stepper (unipolar/bipolar, microstepping) dan servo yang memuat motor stepper (unipolar/bipolar: diketahui dan ditanyakan ditulis lebih dulu, pakem LVDT mengukur 0,25 mm sampai 250 mm tanpa gesekan inti diterapkan pada motor stepper (unipolar/bipolar, microstepping) dan servo baris demi baris disertai alasan tiap langkah, dan hasil akhirnya ditafsirkan kembali ke bunyi soal — tidak berhenti pada angka.</p>
-  <ul>
-    <li>Soal tiruan: kerjakan kembali contoh dengan data pada motor stepper (unipolar/bipolar diganti; selesaikan sebelum membuka pembahasan.</li>
-    <li>Soal ubahan: tukar besaran yang ditanyakan pada motor stepper (unipolar/bipolar, microstepping) dan servo, lalu tunjukkan langkah mana yang berubah karenanya.</li>
-    <li>Soal penalaran: periksa pengerjaan teman yang disediakan di subbab ini, temukan baris pertamanya yang keliru, dan perbaiki dengan alasan tertulis.</li>
-  </ul>
+  <p>Mengapa limit switch NC lebih aman secara fungsional dibandingkan NO pada sumbu CNC? <em>Kunci singkat:</em> Putusnya kabel atau konektor longgar langsung terbaca sebagai batas aktif sehingga sumbu berhenti.</p>
 
   <h4>Batas Cakupan</h4>
-  <p>Subbab ini hanya membahas pokok pada judulnya dalam contoh penerapan gagasan motor stepper (unipolar/bipolar, microstepping) dan servo. Ruang subbab sebelumnya ("Mekanisme motor stepper (unipolar/bipolar, microstepping) dan servo langkah demi langkah") dan subbab berikutnya ("Sejarah singkat pemahaman tentang motor stepper (unipolar/bipolar, microstepping) dan servo") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
+  <p>Tidak membahas pembuatan antarmuka layar HMI mesin CNC.</p>
 
   <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Mekanisme motor stepper (unipolar/bipolar, microstepping) dan servo langkah demi langkah" sebagai bekal masuk; tanpa bekal itu, motor stepper (unipolar/bipolar, microstepping) dan servo kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Sejarah singkat pemahaman tentang motor stepper (unipolar/bipolar, microstepping) dan servo", yang memakai pokok ini sebagai langkah awal pengerjaannya. Pada peta cabang Kontrol Mekatronika dan Robotika, pokok ini bertumpu pada pakem sinyal standar 4-20 mA kebal gangguan dan putus terdeteksi dan menjadi prasyarat membaca pakem lain dalam bab yang sama.</p>
-
-  </details>
-
-  <details>
-  <summary><h3>D. Sejarah singkat pemahaman tentang motor stepper (unipolar/bipolar, microstepping) dan servo</h3></summary>
-
-  <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan motor stepper (unipolar/bipolar, microstepping) dan servo secara tepat dalam rangkaian contoh penerapan gagasan motor stepper (unipolar/bipolar, microstepping) dan servo. Pembaca dinyatakan tuntas bila sanggup memeriksa kewajaran hasil motor stepper (unipolar/bipolar dan menunjukkan letak kekeliruan pada pengerjaan yang sengaja dibuat menyimpang.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok sejarah singkat pemahaman tentang motor stepper (unipolar/bipolar dalam contoh penerapan gagasan motor stepper (unipolar/bipolar, microstepping) dan servo</li>
-    <li>Pokok microstepping) pada subbab ini</li>
-    <li>Pokok servo pada subbab ini</li>
-    <li>Kerangka: strain gauge: faktor gauge ±2 untuk foil logam; kerangka kerja terkait: RTD Pt100 linear; termokopel berjangkauan suhu lebih lebar</li>
-    <li>Fokus bahasan: kesalahan tafsir yang paling sering muncul pada pokok ini</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Subbab ini membuka dengan menegaskan arti motor stepper (unipolar/bipolar, microstepping) dan servo sebagaimana dirumuskan pakem kelompok Sensor dan Aktuator: servo berumpan-balik tertutup; stepper umumnya terbuka. Pembaca dikenalkan pada kosakata pokoknya — motor stepper (unipolar/bipolar; microstepping); servo — beserta notasi penulisannya sebelum masuk ke pengerjaan. Bila satu lambang muncul dalam dua konteks di contoh penerapan gagasan motor stepper (unipolar/bipolar, microstepping) dan servo, perbedaannya ditandai secara eksplisit agar tidak terbawa keliru ke subbab berikutnya.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Kaidah hitung yang mengatur motor stepper (unipolar/bipolar, microstepping) dan servo diringkas oleh pakem kelompok berikut: karakteristik statis: linearitas, histeresis, resolusi, sensitivitas. Subbab ini menurunkan kaidah itu dari definisi, lalu memakainya dalam prosedur baku berikut.</p>
-  <ul>
-    <li>Berangkat dari definisi motor stepper (unipolar/bipolar, microstepping) dan servo pada label sebelumnya, tuliskan hubungan yang menghubungkan besaran diketahui dengan yang ditanyakan.</li>
-    <li>Susun data ke bentuk yang diminta kaidah (samakan satuan, rapikan tanda, kelompokkan suku sejenis bila ada).</li>
-    <li>Jalankan prosedur baris demi baris; di setiap pergantian baris, sebutkan kaidah yang dipakai agar pengerjaan dapat diaudit.</li>
-    <li>Nilai hasil dengan dua cara: taksiran kewajaran dan pengerjaan balik dari jawaban menuju data awal.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Contoh terpandu pada subbab ini menuntaskan satu kasus motor stepper (unipolar/bipolar dari awal sampai akhir: rumusan soal, penerapan pakem LVDT mengukur 0,25 mm sampai 250 mm tanpa gesekan inti pada motor stepper (unipolar/bipolar, microstepping) dan servo, sampai penafsiran hasil — setiap baris hitungan diberi keterangan kaidah yang sedang dipakai.</p>
-  <ul>
-    <li>Kerjakan soal dengan pola contoh tetapi data motor stepper (unipolar/bipolar yang baru; kunci hanya memuat hasil akhir, jadi langkah harus ditulis lengkap.</li>
-    <li>Buat satu soal setara tentang motor stepper (unipolar/bipolar, microstepping) dan servo dari konteks bab ini, tukarkan dengan pembaca lain, dan nilai pengerjaannya memakai daftar periksa subbab ini.</li>
-    <li>Tutup subbab dengan satu soal campuran yang memadukan subbab ini dengan subbab sebelumnya dalam bab yang sama.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Di sini contoh penerapan gagasan motor stepper (unipolar/bipolar, microstepping) dan servo dibatasi pada pokok judul subbab ini saja. Ruang subbab sebelumnya ("Pertanyaan terbuka terkait motor stepper (unipolar/bipolar, microstepping) dan servo") dan subbab berikutnya ("Teknik pengukuran yang terkait dengan motor stepper (unipolar/bipolar, microstepping) dan servo") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Pertanyaan terbuka terkait motor stepper (unipolar/bipolar, microstepping) dan servo" sebagai bekal masuk; tanpa bekal itu, motor stepper (unipolar/bipolar, microstepping) dan servo kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Teknik pengukuran yang terkait dengan motor stepper (unipolar/bipolar, microstepping) dan servo", yang memakai pokok ini sebagai langkah awal pengerjaannya. Kedudukan subbab ini pada cabang Kontrol Mekatronika dan Robotika ditopang oleh pakem RTD Pt100 linear; termokopel berjangkauan suhu lebih lebar; dari simpul itulah jalur belajar diteruskan ke pokok lain yang memakai hasil motor stepper (unipolar/bipolar, microstepping) dan servo sebagai bahan mentahnya.</p>
-
-  </details>
-
-  <details>
-  <summary><h3>E. Teknik pengukuran yang terkait dengan motor stepper (unipolar/bipolar, microstepping) dan servo</h3></summary>
-
-  <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan motor stepper (unipolar/bipolar, microstepping) dan servo secara tepat dalam rangkaian contoh penerapan gagasan motor stepper (unipolar/bipolar, microstepping) dan servo. Tujuan ini terukur dari langkah tertulis yang lengkap pada soal setara mengenai motor stepper (unipolar/bipolar — bukan dari jawaban akhir yang ditebak tanpa alasan.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok teknik pengukuran yang terkait dengan motor stepper (unipolar/bipolar dalam contoh penerapan gagasan motor stepper (unipolar/bipolar, microstepping) dan servo</li>
-    <li>Pokok microstepping) pada subbab ini</li>
-    <li>Pokok servo pada subbab ini</li>
-    <li>Kerangka: aktuator mengubah sinyal kendali menjadi gerak mekanik; kerangka kerja terkait: strain gauge: faktor gauge ±2 untuk foil logam</li>
-    <li>Fokus bahasan: penerapannya pada contoh dalam bab yang sama</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Subbab ini membuka dengan menegaskan arti motor stepper (unipolar/bipolar, microstepping) dan servo sebagaimana dirumuskan pakem kelompok Sensor dan Aktuator: servo berumpan-balik tertutup; stepper umumnya terbuka. Pembaca dikenalkan pada kosakata pokoknya — motor stepper (unipolar/bipolar; microstepping); servo — beserta notasi penulisannya sebelum masuk ke pengerjaan. Bila satu lambang muncul dalam dua konteks di contoh penerapan gagasan motor stepper (unipolar/bipolar, microstepping) dan servo, perbedaannya ditandai secara eksplisit agar tidak terbawa keliru ke subbab berikutnya.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Kaidah hitung yang mengatur motor stepper (unipolar/bipolar, microstepping) dan servo diringkas oleh pakem kelompok berikut: RTD Pt100 linear; termokopel berjangkauan suhu lebih lebar. Subbab ini menurunkan kaidah itu dari definisi, lalu memakainya dalam prosedur baku berikut.</p>
-  <ul>
-    <li>Berangkat dari definisi motor stepper (unipolar/bipolar, microstepping) dan servo pada label sebelumnya, tuliskan hubungan yang menghubungkan besaran diketahui dengan yang ditanyakan.</li>
-    <li>Susun data ke bentuk yang diminta kaidah (samakan satuan, rapikan tanda, kelompokkan suku sejenis bila ada).</li>
-    <li>Jalankan prosedur baris demi baris; di setiap pergantian baris, sebutkan kaidah yang dipakai agar pengerjaan dapat diaudit.</li>
-    <li>Nilai hasil dengan dua cara: taksiran kewajaran dan pengerjaan balik dari jawaban menuju data awal.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Contoh terpandu pada subbab ini menuntaskan satu kasus motor stepper (unipolar/bipolar dari awal sampai akhir: rumusan soal, penerapan pakem karakteristik statis: linearitas, histeresis, resolusi, sensitivitas pada motor stepper (unipolar/bipolar, microstepping) dan servo, sampai penafsiran hasil — setiap baris hitungan diberi keterangan kaidah yang sedang dipakai.</p>
-  <ul>
-    <li>Kerjakan soal dengan pola contoh tetapi data motor stepper (unipolar/bipolar yang baru; kunci hanya memuat hasil akhir, jadi langkah harus ditulis lengkap.</li>
-    <li>Buat satu soal setara tentang motor stepper (unipolar/bipolar, microstepping) dan servo dari konteks bab ini, tukarkan dengan pembaca lain, dan nilai pengerjaannya memakai daftar periksa subbab ini.</li>
-    <li>Tutup subbab dengan satu soal campuran yang memadukan subbab ini dengan subbab sebelumnya dalam bab yang sama.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Subbab ini hanya membahas pokok pada judulnya dalam contoh penerapan gagasan motor stepper (unipolar/bipolar, microstepping) dan servo. Ruang subbab sebelumnya ("Sejarah singkat pemahaman tentang motor stepper (unipolar/bipolar, microstepping) dan servo") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Sejarah singkat pemahaman tentang motor stepper (unipolar/bipolar, microstepping) dan servo" sebagai bekal masuk; tanpa bekal itu, motor stepper (unipolar/bipolar, microstepping) dan servo kehilangan titik berangkatnya. Sebagai subbab penutup bab, pokok ini merangkum bekal contoh penerapan gagasan motor stepper (unipolar/bipolar, microstepping) dan servo untuk dipakai pada bab berikutnya, "Mekanisme di balik motor stepper (unipolar/bipolar, microstepping) dan servo". Kedudukan subbab ini pada cabang Kontrol Mekatronika dan Robotika ditopang oleh pakem sinyal standar 4-20 mA kebal gangguan dan putus terdeteksi; dari simpul itulah jalur belajar diteruskan ke pokok lain yang memakai hasil motor stepper (unipolar/bipolar, microstepping) dan servo sebagai bahan mentahnya.</p>
+  <p>Melanjutkan pembahasan <em>Pemilihan motor servo dan perhitungan torsi puncak vs RMS</em>, subbab ini menjadi fondasi langsung untuk <em>Tuning awal loop posisi dan pengujian lingkaran (ballbar)</em>. <em>Sumber:</em> IEC 60034-1:2022 (Ed. 14.0, <em>Rotating electrical machines — Part 1: Rating and performance</em>).</p>
 
   <h4>Kesalahan umum</h4>
-  <p>Notasi pada motor stepper (unipolar/bipolar, microstepping) dan servo rawan disalahbaca ketika lambang yang sama dipakai untuk dua makna berbeda saat konteksnya bergeser di dalam contoh penerapan gagasan motor stepper (unipolar/bipolar, microstepping) dan servo. Subbab ini menegaskan kembali arti tiap lambang saat pertama muncul, menekankan pakem RTD Pt100 linear; termokopel berjangkauan suhu lebih lebar, dan menutup dengan daftar kekeliruan tulis yang wajib dihindari pembaca.</p>
+  <p>Menaruh sakelar batas NO yang gagal menghentikan gantry saat kabel tertarik putus.</p>
+
+  </details>
+
+  <details>
+  <summary><h3>D. Tuning awal loop posisi dan pengujian lingkaran (ballbar)</h3></summary>
+
+  <p><strong>Catatan:</strong> Lingkup subbab ini meninjau tuning awal loop posisi dan pengujian lingkaran (ballbar) dalam konteks kajian kasus sumbu linier cnc.</p>
+  <p><strong>Brief:</strong></p>
+
+  <h4>Tujuan</h4>
+  <p>Pembaca mampu meminimalkan galat kuadran dan backlash mekanik selama pengujian gerak melingkar.</p>
+
+  <h4>Poin bahasan</h4>
+  <ul><li>Pokok bahasan utama mengenai tuning awal loop posisi dan pengujian lingkaran (ballbar).</li><li>Verifikasi teknis: lakukan autotuning awal lalu sempurnakan kekakuan loop kecepatan.</li><li>Pencegahan kekeliruan: menutupi baut dudukan ball screw yang longgar dengan menaikkan gain kontrol perangkat lunak.</li></ul>
+
+  <h4>Definisi &amp; notasi</h4>
+  <p>Kesalahan pembalikan arah (reversal spike) pada kuadran lingkaran menunjukkan backlash atau gesekan statis (stiction).</p>
+
+  <h4>Rumus &amp; prosedur</h4>
+  <p>1. Lakukan autotuning awal lalu sempurnakan kekakuan loop kecepatan; 2. Rekam respons langkah dan following error; 3. Gunakan kompensasi backlash perangkat lunak hanya setelah pengencangan mekanik tuntas.</p>
+
+  <h4>Contoh &amp; latihan</h4>
+  <p>Saat menguji pola lingkaran, muncul lonjakan datar kecil setiap transisi kuadran $90^\circ$. Apa dua penyebab paling umum? <em>Kunci singkat:</em> Backlash mekanik ulir/kopling atau kompensasi gesekan balik yang belum disetel.</p>
+
+  <h4>Batas Cakupan</h4>
+  <p>Tidak mencakup kalibrasi interferometer laser penuh.</p>
+
+  <h4>Keterkaitan</h4>
+  <p>Melanjutkan pembahasan <em>Integrasi drive, STO, dan sakelar batas (limit switch)</em>, subbab ini menjadi fondasi langsung untuk <em>Ringkasan dokumentasi commissioning dan BOM sumbu-X</em>. <em>Sumber:</em> Bolton, W. (2019). <em>Mechatronics</em> (7th ed.). Pearson.</p>
+
+  <h4>Kesalahan umum</h4>
+  <p>Menutupi baut dudukan ball screw yang longgar dengan menaikkan gain kontrol perangkat lunak.</p>
+
+  </details>
+
+  <details>
+  <summary><h3>E. Ringkasan dokumentasi commissioning dan BOM sumbu-X</h3></summary>
+
+  <p><strong>Catatan:</strong> Lingkup subbab ini meninjau ringkasan dokumentasi commissioning dan bom sumbu-x dalam konteks kajian kasus sumbu linier cnc.</p>
+  <p><strong>Brief:</strong></p>
+
+  <h4>Tujuan</h4>
+  <p>Pembaca mampu menyusun daftar komponen, parameter drive, dan metrik uji terima mesin CNC.</p>
+
+  <h4>Poin bahasan</h4>
+  <ul><li>Pokok bahasan utama mengenai ringkasan dokumentasi commissioning dan bom sumbu-x.</li><li>Verifikasi teknis: arsipkan file parameter digital drive lengkap beserta versi firmware.</li><li>Pencegahan kekeliruan: menyerahkan mesin ke produksi tanpa menyimpan salinan cadangan parameter tuning drive.</li></ul>
+
+  <h4>Definisi &amp; notasi</h4>
+  <p>Dokumen serah terima wajib memuat skema kabel, backup parameter drive, kurva error, dan prosedur homing.</p>
+
+  <h4>Rumus &amp; prosedur</h4>
+  <p>1. Arsipkan file parameter digital drive lengkap beserta versi firmware; 2. Catat arus tanpa beban dan suhu motor setelah 1 jam operasi; 3. Simpan kode suku cadang motor, kopling, dan sabuk.</p>
+
+  <h4>Contoh &amp; latihan</h4>
+  <p>Saat motor sumbu-X perlu diganti darurat setahun kemudian, dokumen apa yang paling memangkas waktu henti mesin? <em>Kunci singkat:</em> Backup file parameter drive, diagram pinout encoder, dan BOM spesifikasi kopling.</p>
+
+  <h4>Batas Cakupan</h4>
+  <p>Tidak membahas manual operasi operator pemesinan.</p>
+
+  <h4>Keterkaitan</h4>
+  <p>Melanjutkan pembahasan <em>Tuning awal loop posisi dan pengujian lingkaran (ballbar)</em>, subbab ini menjadi fondasi langsung untuk <em>Profil beban sistem pemompaan pabrik existing</em>. <em>Sumber:</em> Bolton, W. (2019). <em>Mechatronics</em> (7th ed.). Pearson.</p>
+
+  <h4>Kesalahan umum</h4>
+  <p>Menyerahkan mesin ke produksi tanpa menyimpan salinan cadangan parameter tuning drive.</p>
 
   </details>
 
 </details>
 
 <details>
-<summary><h2>Bab 17: Mekanisme di balik motor stepper (unipolar/bipolar, microstepping) dan servo</h2></summary>
+<summary><h2>Bab 17: Kajian kasus pompa dan kipas hemat energi</h2></summary>
 
-<p><em>Konteks bab:</em> Ruang lingkup bab ini adalah bagian dari buku "Motor Listrik untuk Mesin: AC, BLDC, Servo, dan Stepper" (Bidang Teknik Mesin, cabang Kontrol Mekatronika dan Robotika, kelompok Sensor dan Aktuator). Isi bab bergerak melalui pengertian motor stepper (unipolar/bipolar, microstepping) dan servo dan kedudukannya dalam bab ini; Bukti, data, dan contoh pendukung motor stepper (unipolar/bipolar, microstepping) dan servo; Batas keabsahan dan kegagalan model motor stepper (unipolar/bipolar, microstepping) dan servo; Teknik pengukuran yang terkait dengan motor stepper (unipolar/bipolar, microstepping) dan servo. Uraian lengkapnya mengikuti Batas Cakupan buku yang tertulis pada awal berkas, dengan mekanisme di balik motor stepper (unipolar/bipolar, microstepping) dan servo sebagai benang merah bahasannya.</p>
+<p><strong>Catatan:</strong> Bab ini membahas Kajian kasus pompa dan kipas hemat energi secara runtut melalui: Profil beban sistem pemompaan pabrik existing, Strategi retrofit VFD dengan mempertahankan motor eksisting, Pengendalian tekanan konstan PID pada VFD, Evaluasi penghematan energi tahunan dan payback, Pemantauan vibrasi dan frekuensi terlarang (skip frequency). Seluruh rumus dan contoh mengacu pada standar IEC/ISO dan literatur penggerak mesin baku.</p>
 
   <details>
-  <summary><h3>A. Pengertian motor stepper (unipolar/bipolar, microstepping) dan servo dan kedudukannya dalam bab ini</h3></summary>
+  <summary><h3>A. Profil beban sistem pemompaan pabrik existing</h3></summary>
 
+  <p><strong>Catatan:</strong> Lingkup subbab ini meninjau profil beban sistem pemompaan pabrik existing dalam konteks kajian kasus pompa dan kipas hemat energi.</p>
   <p><strong>Brief:</strong></p>
 
   <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan motor stepper (unipolar/bipolar, microstepping) dan servo secara tepat dalam rangkaian mekanisme di balik motor stepper (unipolar/bipolar, microstepping) dan servo. Pada akhir subbab, pembaca sanggup membedakan motor stepper (unipolar/bipolar dari microstepping) dan memilih pendekatan yang tepat untuk masing-masing di dalam mekanisme di balik motor stepper (unipolar/bipolar, microstepping) dan servo.</p>
+  <p>Pembaca mampu mengumpulkan data debit, tekanan, bukaan katup, dan konsumsi listrik sebelum retrofit.</p>
 
   <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok pengertian motor stepper (unipolar/bipolar dalam mekanisme di balik motor stepper (unipolar/bipolar, microstepping) dan servo</li>
-    <li>Pokok microstepping) pada subbab ini</li>
-    <li>Pokok servo pada subbab ini</li>
-    <li>Kerangka: LVDT mengukur 0,25 mm sampai 250 mm tanpa gesekan inti; dimensi hitung terkait: aktuator mengubah sinyal kendali menjadi gerak mekanik</li>
-    <li>Fokus bahasan: besaran penentu hasil pada pokok ini</li>
-  </ul>
+  <ul><li>Pokok bahasan utama mengenai profil beban sistem pemompaan pabrik existing.</li><li>Verifikasi teknis: ukur arus, daya nyata, dan faktor daya selama satu minggu operasi.</li><li>Pencegahan kekeliruan: menghitung proyeksi penghematan hanya dari daya pelat nama motor tanpa melakukan pengukuran profil nyata.</li></ul>
 
   <h4>Definisi &amp; notasi</h4>
-  <p>Subbab ini membuka dengan menegaskan arti motor stepper (unipolar/bipolar, microstepping) dan servo sebagaimana dirumuskan pakem kelompok Sensor dan Aktuator: servo berumpan-balik tertutup; stepper umumnya terbuka. Istilah penyusunnya — motor stepper (unipolar/bipolar; microstepping); servo — didefinisikan satu per satu sebelum dipakai, dan istilah yang mirip tetapi berlainan makna ditegaskan batasnya terhadap pokok tetangga di dalam mekanisme di balik motor stepper (unipolar/bipolar, microstepping) dan servo. Notasi serta singkatan ditulis lengkap saat pertama kali muncul (nama besaran, simbol, dan satuannya bila ada), kemudian dipakai secara konsisten sampai akhir bab; lambang yang sama tidak dibiarkan bergeser arti antar subbab.</p>
+  <p>Pengendalian aliran memakai katup throttling mempertahankan daya motor hampir penuh meski aliran diturunkan.</p>
 
   <h4>Rumus &amp; prosedur</h4>
-  <p>Kaidah hitung yang mengatur motor stepper (unipolar/bipolar, microstepping) dan servo diringkas oleh pakem kelompok berikut: sinyal standar 4-20 mA kebal gangguan dan putus terdeteksi. Subbab ini menurunkan kaidah itu dari definisi, lalu memakainya dalam prosedur baku berikut.</p>
-  <ul>
-    <li>Berangkat dari definisi motor stepper (unipolar/bipolar, microstepping) dan servo pada label sebelumnya, tuliskan hubungan yang menghubungkan besaran diketahui dengan yang ditanyakan.</li>
-    <li>Susun data ke bentuk yang diminta kaidah (samakan satuan, rapikan tanda, kelompokkan suku sejenis bila ada).</li>
-    <li>Jalankan prosedur baris demi baris; di setiap pergantian baris, sebutkan kaidah yang dipakai agar pengerjaan dapat diaudit.</li>
-    <li>Nilai hasil dengan dua cara: taksiran kewajaran dan pengerjaan balik dari jawaban menuju data awal.</li>
-  </ul>
+  <p>1. Ukur arus, daya nyata, dan faktor daya selama satu minggu operasi; 2. Catat pola jam beban penuh vs beban parsial; 3. Identifikasi rugi jatuh tekanan di seberang katup kendali.</p>
 
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh terpandu pada subbab ini menuntaskan satu kasus motor stepper (unipolar/bipolar dari awal sampai akhir: rumusan soal, penerapan pakem RTD Pt100 linear; termokopel berjangkauan suhu lebih lebar pada motor stepper (unipolar/bipolar, microstepping) dan servo, sampai penafsiran hasil — setiap baris hitungan diberi keterangan kaidah yang sedang dipakai.</p>
-  <ul>
-    <li>Kerjakan soal dengan pola contoh tetapi data motor stepper (unipolar/bipolar yang baru; kunci hanya memuat hasil akhir, jadi langkah harus ditulis lengkap.</li>
-    <li>Buat satu soal setara tentang motor stepper (unipolar/bipolar, microstepping) dan servo dari konteks bab ini, tukarkan dengan pembaca lain, dan nilai pengerjaannya memakai daftar periksa subbab ini.</li>
-    <li>Tutup subbab dengan satu soal campuran yang memadukan subbab ini dengan subbab sebelumnya dalam bab yang sama.</li>
-  </ul>
+  <p>Pompa 22 kW bekerja 70% waktu pada aliran 70% dengan katup dicekik. Mengapa potensi penghematannya sangat besar bila diubah ke VFD? <em>Kunci singkat:</em> VFD menurunkan kecepatan sehingga daya turun mendekati $0{,}7^3 \approx 34\%$ dibanding throttling yang tetap tinggi.</p>
 
   <h4>Batas Cakupan</h4>
-  <p>Subbab ini hanya membahas pokok pada judulnya dalam mekanisme di balik motor stepper (unipolar/bipolar, microstepping) dan servo. Ruang subbab berikutnya ("Bukti, data, dan contoh pendukung motor stepper (unipolar/bipolar, microstepping) dan servo") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
+  <p>Tidak mencakup perancangan ulang sistem perpipaan utama gedung.</p>
 
   <h4>Keterkaitan</h4>
-  <p>Sebagai subbab pembuka, motor stepper (unipolar/bipolar, microstepping) dan servo meletakkan bekal bagi seluruh rangkaian mekanisme di balik motor stepper (unipolar/bipolar, microstepping) dan servo. Ke depan, hasilnya diteruskan ke "Bukti, data, dan contoh pendukung motor stepper (unipolar/bipolar, microstepping) dan servo", yang memakai pokok ini sebagai langkah awal pengerjaannya. Kedudukan subbab ini pada cabang Kontrol Mekatronika dan Robotika ditopang oleh pakem aktuator mengubah sinyal kendali menjadi gerak mekanik; dari simpul itulah jalur belajar diteruskan ke pokok lain yang memakai hasil motor stepper (unipolar/bipolar, microstepping) dan servo sebagai bahan mentahnya.</p>
-
-  </details>
-
-  <details>
-  <summary><h3>B. Bukti, data, dan contoh pendukung motor stepper (unipolar/bipolar, microstepping) dan servo</h3></summary>
-
-  <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan motor stepper (unipolar/bipolar, microstepping) dan servo secara tepat dalam rangkaian mekanisme di balik motor stepper (unipolar/bipolar, microstepping) dan servo. Keberhasilan subbab ini tampak ketika pembaca mengerjakan ulang pokok motor stepper (unipolar/bipolar tanpa membuka contoh dan mampu menyebutkan syarat yang membuat pengerjaannya sah.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok bukti dalam mekanisme di balik motor stepper (unipolar/bipolar, microstepping) dan servo</li>
-    <li>Pokok data pada subbab ini</li>
-    <li>Pokok dan contoh pendukung motor stepper (unipolar/bipolar pada subbab ini</li>
-    <li>Kerangka: strain gauge: faktor gauge ±2 untuk foil logam; kerangka kerja terkait: encoder inkremental menghitung pulsa; absolut membaca kode posisi</li>
-    <li>Fokus bahasan: pengertian dan kedudukan pokok ini dalam babnya</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Subbab ini membuka dengan menegaskan arti motor stepper (unipolar/bipolar, microstepping) dan servo sebagaimana dirumuskan pakem kelompok Sensor dan Aktuator: servo berumpan-balik tertutup; stepper umumnya terbuka. Pembaca dikenalkan pada kosakata pokoknya — motor stepper (unipolar/bipolar; microstepping); servo — beserta notasi penulisannya sebelum masuk ke pengerjaan. Bila satu lambang muncul dalam dua konteks di mekanisme di balik motor stepper (unipolar/bipolar, microstepping) dan servo, perbedaannya ditandai secara eksplisit agar tidak terbawa keliru ke subbab berikutnya.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Kaidah hitung yang mengatur motor stepper (unipolar/bipolar, microstepping) dan servo diringkas oleh pakem kelompok berikut: strain gauge: faktor gauge ±2 untuk foil logam. Subbab ini menurunkan kaidah itu dari definisi, lalu memakainya dalam prosedur baku berikut.</p>
-  <ul>
-    <li>Berangkat dari definisi motor stepper (unipolar/bipolar, microstepping) dan servo pada label sebelumnya, tuliskan hubungan yang menghubungkan besaran diketahui dengan yang ditanyakan.</li>
-    <li>Susun data ke bentuk yang diminta kaidah (samakan satuan, rapikan tanda, kelompokkan suku sejenis bila ada).</li>
-    <li>Jalankan prosedur baris demi baris; di setiap pergantian baris, sebutkan kaidah yang dipakai agar pengerjaan dapat diaudit.</li>
-    <li>Nilai hasil dengan dua cara: taksiran kewajaran dan pengerjaan balik dari jawaban menuju data awal.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Contoh terpandu pada subbab ini menuntaskan satu kasus motor stepper (unipolar/bipolar dari awal sampai akhir: rumusan soal, penerapan pakem RTD Pt100 linear; termokopel berjangkauan suhu lebih lebar pada motor stepper (unipolar/bipolar, microstepping) dan servo, sampai penafsiran hasil — setiap baris hitungan diberi keterangan kaidah yang sedang dipakai.</p>
-  <ul>
-    <li>Kerjakan soal dengan pola contoh tetapi data motor stepper (unipolar/bipolar yang baru; kunci hanya memuat hasil akhir, jadi langkah harus ditulis lengkap.</li>
-    <li>Buat satu soal setara tentang motor stepper (unipolar/bipolar, microstepping) dan servo dari konteks bab ini, tukarkan dengan pembaca lain, dan nilai pengerjaannya memakai daftar periksa subbab ini.</li>
-    <li>Tutup subbab dengan satu soal campuran yang memadukan subbab ini dengan subbab sebelumnya dalam bab yang sama.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Ruang lingkup subbab ini ialah pokok judulnya di dalam mekanisme di balik motor stepper (unipolar/bipolar, microstepping) dan servo. Ruang subbab sebelumnya ("Pengertian motor stepper (unipolar/bipolar, microstepping) dan servo dan kedudukannya dalam bab ini") dan subbab berikutnya ("Batas keabsahan dan kegagalan model motor stepper (unipolar/bipolar, microstepping) dan servo") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Pengertian motor stepper (unipolar/bipolar, microstepping) dan servo dan kedudukannya dalam bab ini" sebagai bekal masuk; tanpa bekal itu, motor stepper (unipolar/bipolar, microstepping) dan servo kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Batas keabsahan dan kegagalan model motor stepper (unipolar/bipolar, microstepping) dan servo", yang memakai pokok ini sebagai langkah awal pengerjaannya. Kedudukan subbab ini pada cabang Kontrol Mekatronika dan Robotika ditopang oleh pakem encoder inkremental menghitung pulsa; absolut membaca kode posisi; dari simpul itulah jalur belajar diteruskan ke pokok lain yang memakai hasil motor stepper (unipolar/bipolar, microstepping) dan servo sebagai bahan mentahnya.</p>
-
-  </details>
-
-  <details>
-  <summary><h3>C. Batas keabsahan dan kegagalan model motor stepper (unipolar/bipolar, microstepping) dan servo</h3></summary>
-
-  <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan motor stepper (unipolar/bipolar, microstepping) dan servo secara tepat dalam rangkaian mekanisme di balik motor stepper (unipolar/bipolar, microstepping) dan servo. Pada akhir subbab, pembaca sanggup membedakan motor stepper (unipolar/bipolar dari microstepping) dan memilih pendekatan yang tepat untuk masing-masing di dalam mekanisme di balik motor stepper (unipolar/bipolar, microstepping) dan servo.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok batas keabsahan dalam mekanisme di balik motor stepper (unipolar/bipolar, microstepping) dan servo</li>
-    <li>Pokok kegagalan model motor stepper (unipolar/bipolar pada subbab ini</li>
-    <li>Pokok microstepping) pada subbab ini</li>
-    <li>Kerangka: encoder inkremental menghitung pulsa; absolut membaca kode posisi; kerangka kerja terkait: servo berumpan-balik tertutup; stepper umumnya terbuka</li>
-    <li>Fokus bahasan: batas penggunaannya di luar konteks bab ini</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Pengertian pokok yang dikunci di subbab ini ialah motor stepper (unipolar/bipolar, microstepping) dan servo, dibaca persis dalam pakem kelompok Sensor dan Aktuator: servo berumpan-balik tertutup; stepper umumnya terbuka. Istilah penyusunnya — motor stepper (unipolar/bipolar; microstepping); servo — didefinisikan satu per satu sebelum dipakai, dan istilah yang mirip tetapi berlainan makna ditegaskan batasnya terhadap pokok tetangga di dalam mekanisme di balik motor stepper (unipolar/bipolar, microstepping) dan servo. Notasi serta singkatan ditulis lengkap saat pertama kali muncul (nama besaran, simbol, dan satuannya bila ada), kemudian dipakai secara konsisten sampai akhir bab; lambang yang sama tidak dibiarkan bergeser arti antar subbab.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Rumus tumpuan subbab ini adalah pakem kelompok berikut: sinyal standar 4-20 mA kebal gangguan dan putus terdeteksi. Hubungan itu dipakai hanya setelah syarat pada data terpenuhi, bukan dihafal lepas dari konteks motor stepper (unipolar/bipolar, microstepping) dan servo.</p>
-  <ul>
-    <li>Catat besaran yang diketahui dan yang ditanyakan pada motor stepper (unipolar/bipolar, microstepping) dan servo, lengkap dengan satuan dan tandanya.</li>
-    <li>Tentukan kaidah dari pakem di atas yang syaratnya cocok dengan data; bila syaratnya tidak terpenuhi, kembali ke definisi pada label sebelumnya.</li>
-    <li>Ganti nilai ke dalam rumus selangkah demi selangkah — satu baris untuk satu operasi — supaya titik kekeliruan mudah dilacak.</li>
-    <li>Periksa hasil dengan taksiran kasar dan dengan memasukkannya kembali ke hubungan awal; hasil baru diterima bila kedua pemeriksaan itu lolos.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Contoh yang dikerjakan sampai tuntas memakai sebuah soal terstruktur tentang mekanisme di balik motor stepper (unipolar/bipolar, microstepping) dan servo yang memuat motor stepper (unipolar/bipolar: diketahui dan ditanyakan ditulis lebih dulu, pakem encoder inkremental menghitung pulsa; absolut membaca kode posisi diterapkan pada motor stepper (unipolar/bipolar, microstepping) dan servo baris demi baris disertai alasan tiap langkah, dan hasil akhirnya ditafsirkan kembali ke bunyi soal — tidak berhenti pada angka.</p>
-  <ul>
-    <li>Soal tiruan: kerjakan kembali contoh dengan data pada motor stepper (unipolar/bipolar diganti; selesaikan sebelum membuka pembahasan.</li>
-    <li>Soal ubahan: tukar besaran yang ditanyakan pada motor stepper (unipolar/bipolar, microstepping) dan servo, lalu tunjukkan langkah mana yang berubah karenanya.</li>
-    <li>Soal penalaran: periksa pengerjaan teman yang disediakan di subbab ini, temukan baris pertamanya yang keliru, dan perbaiki dengan alasan tertulis.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Subbab ini hanya membahas pokok pada judulnya dalam mekanisme di balik motor stepper (unipolar/bipolar, microstepping) dan servo. Ruang subbab sebelumnya ("Bukti, data, dan contoh pendukung motor stepper (unipolar/bipolar, microstepping) dan servo") dan subbab berikutnya ("Teknik pengukuran yang terkait dengan motor stepper (unipolar/bipolar, microstepping) dan servo") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Bukti, data, dan contoh pendukung motor stepper (unipolar/bipolar, microstepping) dan servo" sebagai bekal masuk; tanpa bekal itu, motor stepper (unipolar/bipolar, microstepping) dan servo kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Teknik pengukuran yang terkait dengan motor stepper (unipolar/bipolar, microstepping) dan servo", yang memakai pokok ini sebagai langkah awal pengerjaannya. Pada peta cabang Kontrol Mekatronika dan Robotika, pokok ini bertumpu pada pakem RTD Pt100 linear; termokopel berjangkauan suhu lebih lebar dan menjadi prasyarat membaca pakem lain dalam bab yang sama.</p>
-
-  </details>
-
-  <details>
-  <summary><h3>D. Teknik pengukuran yang terkait dengan motor stepper (unipolar/bipolar, microstepping) dan servo</h3></summary>
-
-  <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan motor stepper (unipolar/bipolar, microstepping) dan servo secara tepat dalam rangkaian mekanisme di balik motor stepper (unipolar/bipolar, microstepping) dan servo. Pembaca dinyatakan tuntas bila sanggup memeriksa kewajaran hasil motor stepper (unipolar/bipolar dan menunjukkan letak kekeliruan pada pengerjaan yang sengaja dibuat menyimpang.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok teknik pengukuran yang terkait dengan motor stepper (unipolar/bipolar dalam mekanisme di balik motor stepper (unipolar/bipolar, microstepping) dan servo</li>
-    <li>Pokok microstepping) pada subbab ini</li>
-    <li>Pokok servo pada subbab ini</li>
-    <li>Kerangka: aktuator mengubah sinyal kendali menjadi gerak mekanik; dimensi hitung terkait: LVDT mengukur 0,25 mm sampai 250 mm tanpa gesekan inti</li>
-    <li>Fokus bahasan: butir yang diteruskan dari pokok ini ke subbab berikutnya</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Pengertian pokok yang dikunci di subbab ini ialah motor stepper (unipolar/bipolar, microstepping) dan servo, dibaca persis dalam pakem kelompok Sensor dan Aktuator: servo berumpan-balik tertutup; stepper umumnya terbuka. Pembaca dikenalkan pada kosakata pokoknya — motor stepper (unipolar/bipolar; microstepping); servo — beserta notasi penulisannya sebelum masuk ke pengerjaan. Bila satu lambang muncul dalam dua konteks di mekanisme di balik motor stepper (unipolar/bipolar, microstepping) dan servo, perbedaannya ditandai secara eksplisit agar tidak terbawa keliru ke subbab berikutnya.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Rumus tumpuan subbab ini adalah pakem kelompok berikut: aktuator mengubah sinyal kendali menjadi gerak mekanik. Hubungan itu dipakai hanya setelah syarat pada data terpenuhi, bukan dihafal lepas dari konteks motor stepper (unipolar/bipolar, microstepping) dan servo.</p>
-  <ul>
-    <li>Catat besaran yang diketahui dan yang ditanyakan pada motor stepper (unipolar/bipolar, microstepping) dan servo, lengkap dengan satuan dan tandanya.</li>
-    <li>Tentukan kaidah dari pakem di atas yang syaratnya cocok dengan data; bila syaratnya tidak terpenuhi, kembali ke definisi pada label sebelumnya.</li>
-    <li>Ganti nilai ke dalam rumus selangkah demi selangkah — satu baris untuk satu operasi — supaya titik kekeliruan mudah dilacak.</li>
-    <li>Periksa hasil dengan taksiran kasar dan dengan memasukkannya kembali ke hubungan awal; hasil baru diterima bila kedua pemeriksaan itu lolos.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Contoh yang dikerjakan sampai tuntas memakai sebuah soal terstruktur tentang mekanisme di balik motor stepper (unipolar/bipolar, microstepping) dan servo yang memuat motor stepper (unipolar/bipolar: diketahui dan ditanyakan ditulis lebih dulu, pakem sinyal standar 4-20 mA kebal gangguan dan putus terdeteksi diterapkan pada motor stepper (unipolar/bipolar, microstepping) dan servo baris demi baris disertai alasan tiap langkah, dan hasil akhirnya ditafsirkan kembali ke bunyi soal — tidak berhenti pada angka.</p>
-  <ul>
-    <li>Soal tiruan: kerjakan kembali contoh dengan data pada motor stepper (unipolar/bipolar diganti; selesaikan sebelum membuka pembahasan.</li>
-    <li>Soal ubahan: tukar besaran yang ditanyakan pada motor stepper (unipolar/bipolar, microstepping) dan servo, lalu tunjukkan langkah mana yang berubah karenanya.</li>
-    <li>Soal penalaran: periksa pengerjaan teman yang disediakan di subbab ini, temukan baris pertamanya yang keliru, dan perbaiki dengan alasan tertulis.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Subbab ini hanya membahas pokok pada judulnya dalam mekanisme di balik motor stepper (unipolar/bipolar, microstepping) dan servo. Ruang subbab sebelumnya ("Batas keabsahan dan kegagalan model motor stepper (unipolar/bipolar, microstepping) dan servo") dan subbab berikutnya ("Perbandingan dengan pendekatan lain dalam motor stepper (unipolar/bipolar, microstepping) dan servo") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Batas keabsahan dan kegagalan model motor stepper (unipolar/bipolar, microstepping) dan servo" sebagai bekal masuk; tanpa bekal itu, motor stepper (unipolar/bipolar, microstepping) dan servo kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Perbandingan dengan pendekatan lain dalam motor stepper (unipolar/bipolar, microstepping) dan servo", yang memakai pokok ini sebagai langkah awal pengerjaannya. Pada peta cabang Kontrol Mekatronika dan Robotika, pokok ini bertumpu pada pakem RTD Pt100 linear; termokopel berjangkauan suhu lebih lebar dan menjadi prasyarat membaca pakem lain dalam bab yang sama.</p>
+  <p>Melanjutkan pembahasan <em>Ringkasan dokumentasi commissioning dan BOM sumbu-X</em>, subbab ini menjadi fondasi langsung untuk <em>Strategi retrofit VFD dengan mempertahankan motor eksisting</em>. <em>Sumber:</em> Hughes, A., &amp; Drury, B. (2019). <em>Electric Motors and Drives</em> (5th ed.). Newnes.</p>
 
   <h4>Kesalahan umum</h4>
-  <p>Kekeliruan yang paling sering muncul pada motor stepper (unipolar/bipolar, microstepping) dan servo ialah melompat ke hitungan sebelum memeriksa syarat kaidah yang dipakai (aktuator mengubah sinyal kendali menjadi gerak mekanik); hasilnya tampak rapi padahal tidak berlaku. Subbab ini menandai titik periksa syarat itu secara eksplisit dan menampilkan satu pengerjaan keliru yang lalu diperbaiki baris demi baris.</p>
+  <p>Menghitung proyeksi penghematan hanya dari daya pelat nama motor tanpa melakukan pengukuran profil nyata.</p>
 
   </details>
 
   <details>
-  <summary><h3>E. Perbandingan dengan pendekatan lain dalam motor stepper (unipolar/bipolar, microstepping) dan servo</h3></summary>
+  <summary><h3>B. Strategi retrofit VFD dengan mempertahankan motor eksisting</h3></summary>
 
+  <p><strong>Catatan:</strong> Lingkup subbab ini meninjau strategi retrofit vfd dengan mempertahankan motor eksisting dalam konteks kajian kasus pompa dan kipas hemat energi.</p>
   <p><strong>Brief:</strong></p>
 
   <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan motor stepper (unipolar/bipolar, microstepping) dan servo secara tepat dalam rangkaian mekanisme di balik motor stepper (unipolar/bipolar, microstepping) dan servo. Pada akhir subbab, pembaca sanggup membedakan motor stepper (unipolar/bipolar dari microstepping) dan memilih pendekatan yang tepat untuk masing-masing di dalam mekanisme di balik motor stepper (unipolar/bipolar, microstepping) dan servo.</p>
+  <p>Pembaca mampu memverifikasi kelayakan isolasi, pendinginan, dan panjang kabel motor lama saat dipasangkan ke VFD.</p>
 
   <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok perbandingan dengan pendekatan lain dalam motor stepper (unipolar/bipolar dalam mekanisme di balik motor stepper (unipolar/bipolar, microstepping) dan servo</li>
-    <li>Pokok microstepping) pada subbab ini</li>
-    <li>Pokok servo pada subbab ini</li>
-    <li>Kerangka: LVDT mengukur 0,25 mm sampai 250 mm tanpa gesekan inti; dimensi hitung terkait: aktuator mengubah sinyal kendali menjadi gerak mekanik</li>
-    <li>Fokus bahasan: kesalahan tafsir yang paling sering muncul pada pokok ini</li>
-  </ul>
+  <ul><li>Pokok bahasan utama mengenai strategi retrofit vfd dengan mempertahankan motor eksisting.</li><li>Verifikasi teknis: periksa kondisi isolasi lilitan dengan megohmmeter (insulation tester).</li><li>Pencegahan kekeliruan: langsung memasang VFD tanpa menguji resistansi isolasi motor lama yang sudah lembap.</li></ul>
 
   <h4>Definisi &amp; notasi</h4>
-  <p>Definisi kerja yang dipakai sejak subbab ini: motor stepper (unipolar/bipolar, microstepping) dan servo dipahami mengikuti pakem kelompok Sensor dan Aktuator — servo berumpan-balik tertutup; stepper umumnya terbuka. Unsur istilah yang menyusunnya (motor stepper (unipolar/bipolar; microstepping); servo) diurai lebih dulu, sebab kekeliruan pada mekanisme di balik motor stepper (unipolar/bipolar, microstepping) dan servo umumnya berawal dari istilah yang tertukar. Setiap lambang diperkenalkan bersama nama besaran dan satuannya, lalu dipertahankan maknanya sampai bab berakhir.</p>
+  <p>Motor lama non-inverter-duty rentan terhadap lonjakan $dv/dt$ dan panas berlebih bila dijalankan sangat lambat.</p>
 
   <h4>Rumus &amp; prosedur</h4>
-  <p>Prosedur pada motor stepper (unipolar/bipolar, microstepping) dan servo bertumpu pada pakem kelompok ini: encoder inkremental menghitung pulsa; absolut membaca kode posisi. Setiap pemakaiannya ditulis sebagai urutan langkah yang dapat diperiksa ulang oleh pembaca lain.</p>
-  <ul>
-    <li>Tulis ulang soal motor stepper (unipolar/bipolar, microstepping) dan servo dengan kalimat sendiri: apa datanya, apa yang dicari.</li>
-    <li>Periksa syarat berlakunya pakem pada data tersebut dan tuliskan alasan pemilihan kaidahnya di tepi pengerjaan.</li>
-    <li>Kerjakan substitusi tahap demi tahap tanpa melompat baris, jaga konsistensi satuan dan tanda pada setiap baris.</li>
-    <li>Tutup dengan uji balik: cocokkan hasil terhadap taksiran awal dan terhadap bunyi pertanyaan semula.</li>
-  </ul>
+  <p>1. Periksa kondisi isolasi lilitan dengan megohmmeter (insulation tester); 2. Pasang reaktor keluaran bila kabel panjang; 3. Tetapkan batas frekuensi minimum (mis. 25–30 Hz) agar kipas poros tetap mendinginkan motor.</p>
 
   <h4>Contoh &amp; latihan</h4>
-  <p>Satu contoh penuh membuka subbab ini: dari situasi mekanisme di balik motor stepper (unipolar/bipolar, microstepping) dan servo diambil kasus yang memuat motor stepper (unipolar/bipolar, lalu motor stepper (unipolar/bipolar, microstepping) dan servo dikerjakan mengikuti pakem LVDT mengukur 0,25 mm sampai 250 mm tanpa gesekan inti sampai diperoleh hasil yang ditafsirkan maknanya dalam situasi tersebut.</p>
-  <ul>
-    <li>Latihan meniru: selesaikan kasus sejajar dengan mengganti data motor stepper (unipolar/bipolar dari contoh, tanpa mengubah urutan langkahnya.</li>
-    <li>Latihan mengubah: susun ulang kasusnya sehingga motor stepper (unipolar/bipolar, microstepping) dan servo harus dimulai dari besaran yang berbeda, dan jelaskan penyesuaian langkahnya.</li>
-    <li>Latihan menilai: bandingkan dua pengerjaan yang sama-sama sampai ke jawaban; tentukan mana yang alasannya sah dan tulis dasar penilaiannya.</li>
-  </ul>
+  <p>Motor pompa lama memiliki panjang kabel 45 m ke panel VFD baru. Perangkat tambahan apa yang disarankan dipasang di keluaran VFD? <em>Kunci singkat:</em> Reaktor keluaran AC atau filter $dv/dt$ untuk menekan refleksi tegangan.</p>
 
   <h4>Batas Cakupan</h4>
-  <p>Subbab ini hanya membahas pokok pada judulnya dalam mekanisme di balik motor stepper (unipolar/bipolar, microstepping) dan servo. Ruang subbab sebelumnya ("Teknik pengukuran yang terkait dengan motor stepper (unipolar/bipolar, microstepping) dan servo") dan subbab berikutnya ("Sintesis sementara mengenai motor stepper (unipolar/bipolar, microstepping) dan servo") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
+  <p>Tidak mencakup audit struktur pondasi pompa.</p>
 
   <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Teknik pengukuran yang terkait dengan motor stepper (unipolar/bipolar, microstepping) dan servo" sebagai bekal masuk; tanpa bekal itu, motor stepper (unipolar/bipolar, microstepping) dan servo kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Sintesis sementara mengenai motor stepper (unipolar/bipolar, microstepping) dan servo", yang memakai pokok ini sebagai langkah awal pengerjaannya. Dalam susunan cabang Kontrol Mekatronika dan Robotika, subbab ini menempati simpul yang menghubungkan mekanisme di balik motor stepper (unipolar/bipolar, microstepping) dan servo dengan pakem karakteristik statis: linearitas, histeresis, resolusi, sensitivitas; menguasainya membuat pakem-pakem tetangga dalam bab ini terbaca sebagai satu kesatuan.</p>
+  <p>Melanjutkan pembahasan <em>Profil beban sistem pemompaan pabrik existing</em>, subbab ini menjadi fondasi langsung untuk <em>Pengendalian tekanan konstan PID pada VFD</em>. <em>Sumber:</em> Hughes, A., &amp; Drury, B. (2019). <em>Electric Motors and Drives</em> (5th ed.). Newnes.</p>
+
+  <h4>Kesalahan umum</h4>
+  <p>Langsung memasang VFD tanpa menguji resistansi isolasi motor lama yang sudah lembap.</p>
 
   </details>
 
   <details>
-  <summary><h3>F. Sintesis sementara mengenai motor stepper (unipolar/bipolar, microstepping) dan servo</h3></summary>
+  <summary><h3>C. Pengendalian tekanan konstan PID pada VFD</h3></summary>
 
+  <p><strong>Catatan:</strong> Lingkup subbab ini meninjau pengendalian tekanan konstan pid pada vfd dalam konteks kajian kasus pompa dan kipas hemat energi.</p>
   <p><strong>Brief:</strong></p>
 
   <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan motor stepper (unipolar/bipolar, microstepping) dan servo secara tepat dalam rangkaian mekanisme di balik motor stepper (unipolar/bipolar, microstepping) dan servo. Keberhasilan subbab ini tampak ketika pembaca mengerjakan ulang pokok motor stepper (unipolar/bipolar tanpa membuka contoh dan mampu menyebutkan syarat yang membuat pengerjaannya sah.</p>
+  <p>Pembaca mampu menggunakan loop PID internal drive dengan umpan balik pemancar tekanan 4–20 mA.</p>
 
   <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok sintesis sementara mengenai motor stepper (unipolar/bipolar dalam mekanisme di balik motor stepper (unipolar/bipolar, microstepping) dan servo</li>
-    <li>Pokok microstepping) pada subbab ini</li>
-    <li>Pokok servo pada subbab ini</li>
-    <li>Kerangka: aktuator mengubah sinyal kendali menjadi gerak mekanik; dimensi hitung terkait: LVDT mengukur 0,25 mm sampai 250 mm tanpa gesekan inti</li>
-    <li>Fokus bahasan: bagian pembentuknya beserta hubungan antarunsur</li>
-  </ul>
+  <ul><li>Pokok bahasan utama mengenai pengendalian tekanan konstan pid pada vfd.</li><li>Verifikasi teknis: hubungkan pemancar tekanan ke kanal analog arus VFD.</li><li>Pencegahan kekeliruan: menyetel waktu integral PID terlalu pendek sehingga pompa berosilasi dan menimbulkan pukulan air (water hammer).</li></ul>
 
   <h4>Definisi &amp; notasi</h4>
-  <p>Definisi kerja yang dipakai sejak subbab ini: motor stepper (unipolar/bipolar, microstepping) dan servo dipahami mengikuti pakem kelompok Sensor dan Aktuator — servo berumpan-balik tertutup; stepper umumnya terbuka. Pembaca dikenalkan pada kosakata pokoknya — motor stepper (unipolar/bipolar; microstepping); servo — beserta notasi penulisannya sebelum masuk ke pengerjaan. Bila satu lambang muncul dalam dua konteks di mekanisme di balik motor stepper (unipolar/bipolar, microstepping) dan servo, perbedaannya ditandai secara eksplisit agar tidak terbawa keliru ke subbab berikutnya.</p>
+  <p>Sensor tekanan mengubah tekanan pipa menjadi sinyal 4–20 mA yang dibandingkannya dengan setpoint VFD.</p>
 
   <h4>Rumus &amp; prosedur</h4>
-  <p>Prosedur pada motor stepper (unipolar/bipolar, microstepping) dan servo bertumpu pada pakem kelompok ini: sinyal standar 4-20 mA kebal gangguan dan putus terdeteksi. Setiap pemakaiannya ditulis sebagai urutan langkah yang dapat diperiksa ulang oleh pembaca lain.</p>
-  <ul>
-    <li>Tulis ulang soal motor stepper (unipolar/bipolar, microstepping) dan servo dengan kalimat sendiri: apa datanya, apa yang dicari.</li>
-    <li>Periksa syarat berlakunya pakem pada data tersebut dan tuliskan alasan pemilihan kaidahnya di tepi pengerjaan.</li>
-    <li>Kerjakan substitusi tahap demi tahap tanpa melompat baris, jaga konsistensi satuan dan tanda pada setiap baris.</li>
-    <li>Tutup dengan uji balik: cocokkan hasil terhadap taksiran awal dan terhadap bunyi pertanyaan semula.</li>
-  </ul>
+  <p>1. Hubungkan pemancar tekanan ke kanal analog arus VFD; 2. Aktifkan PID internal dengan batas frekuensi min/maks; 3. Aktifkan mode sleep saat konsumsi aliran nol untuk menghemat listrik tambahan.</p>
 
   <h4>Contoh &amp; latihan</h4>
-  <p>Satu contoh penuh membuka subbab ini: dari situasi mekanisme di balik motor stepper (unipolar/bipolar, microstepping) dan servo diambil kasus yang memuat motor stepper (unipolar/bipolar, lalu motor stepper (unipolar/bipolar, microstepping) dan servo dikerjakan mengikuti pakem aktuator mengubah sinyal kendali menjadi gerak mekanik sampai diperoleh hasil yang ditafsirkan maknanya dalam situasi tersebut.</p>
-  <ul>
-    <li>Latihan meniru: selesaikan kasus sejajar dengan mengganti data motor stepper (unipolar/bipolar dari contoh, tanpa mengubah urutan langkahnya.</li>
-    <li>Latihan mengubah: susun ulang kasusnya sehingga motor stepper (unipolar/bipolar, microstepping) dan servo harus dimulai dari besaran yang berbeda, dan jelaskan penyesuaian langkahnya.</li>
-    <li>Latihan menilai: bandingkan dua pengerjaan yang sama-sama sampai ke jawaban; tentukan mana yang alasannya sah dan tulis dasar penilaiannya.</li>
-  </ul>
+  <p>Pada pemancar tekanan 0–10 bar (4–20 mA), arus terbaca $12$ mA. Hitung tekanan pipa aktual yang diterima PID VFD. <em>Kunci singkat:</em> $P = 10 \times (12-4)/16 = 5{,}0$ bar.</p>
 
   <h4>Batas Cakupan</h4>
-  <p>Di sini mekanisme di balik motor stepper (unipolar/bipolar, microstepping) dan servo dibatasi pada pokok judul subbab ini saja. Ruang subbab sebelumnya ("Perbandingan dengan pendekatan lain dalam motor stepper (unipolar/bipolar, microstepping) dan servo") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
+  <p>Tidak mencakup integrasi jaringan SCADA Modbus antar-banyak pompa.</p>
 
   <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Perbandingan dengan pendekatan lain dalam motor stepper (unipolar/bipolar, microstepping) dan servo" sebagai bekal masuk; tanpa bekal itu, motor stepper (unipolar/bipolar, microstepping) dan servo kehilangan titik berangkatnya. Sebagai subbab penutup bab, pokok ini merangkum bekal mekanisme di balik motor stepper (unipolar/bipolar, microstepping) dan servo untuk dipakai pada bab berikutnya, "Perbandingan pendekatan dalam memahami motor stepper (unipolar/bipolar, microstepping) dan servo". Dalam susunan cabang Kontrol Mekatronika dan Robotika, subbab ini menempati simpul yang menghubungkan mekanisme di balik motor stepper (unipolar/bipolar, microstepping) dan servo dengan pakem RTD Pt100 linear; termokopel berjangkauan suhu lebih lebar; menguasainya membuat pakem-pakem tetangga dalam bab ini terbaca sebagai satu kesatuan.</p>
+  <p>Melanjutkan pembahasan <em>Strategi retrofit VFD dengan mempertahankan motor eksisting</em>, subbab ini menjadi fondasi langsung untuk <em>Evaluasi penghematan energi tahunan dan payback</em>. <em>Sumber:</em> Hughes, A., &amp; Drury, B. (2019). <em>Electric Motors and Drives</em> (5th ed.). Newnes.</p>
+
+  <h4>Kesalahan umum</h4>
+  <p>Menyetel waktu integral PID terlalu pendek sehingga pompa berosilasi dan menimbulkan pukulan air (water hammer).</p>
+
+  </details>
+
+  <details>
+  <summary><h3>D. Evaluasi penghematan energi tahunan dan payback</h3></summary>
+
+  <p><strong>Catatan:</strong> Lingkup subbab ini meninjau evaluasi penghematan energi tahunan dan payback dalam konteks kajian kasus pompa dan kipas hemat energi.</p>
+  <p><strong>Brief:</strong></p>
+
+  <h4>Tujuan</h4>
+  <p>Pembaca mampu memvalidasi angka penghematan aktual menggunakan perbandingan kWh sebelum dan sesudah retrofit.</p>
+
+  <h4>Poin bahasan</h4>
+  <ul><li>Pokok bahasan utama mengenai evaluasi penghematan energi tahunan dan payback.</li><li>Verifikasi teknis: catat meteran kWh selama periode representatif yang sama.</li><li>Pencegahan kekeliruan: mengabaikan musim atau perubahan jadwal produksi saat membandingkan tagihan bulanan.</li></ul>
+
+  <h4>Definisi &amp; notasi</h4>
+  <p>Penghematan tahunan $\Delta E = \sum (P_{\text{awal},i} - P_{\text{VFD},i}) \times t_i$ (kWh).</p>
+
+  <h4>Rumus &amp; prosedur</h4>
+  <p>1. Catat meteran kWh selama periode representatif yang sama; 2. Kalikan selisih kWh dengan tarif listrik rata-rata; 3. Bandingkan hasil aktual terhadap proyeksi awal untuk memverifikasi kelayakan.</p>
+
+  <h4>Contoh &amp; latihan</h4>
+  <p>Daya rata-rata turun dari 18 kW menjadi 9,5 kW selama 6.000 jam/tahun (tarif Rp1.500/kWh). Jika total biaya VFD+instalasi Rp42.000.000, hitung payback. <em>Kunci singkat:</em> Hemat $51.000$ kWh/thn (Rp76.500.000/thn); $PB \approx 0{,}55$ tahun (~6,6 bulan).</p>
+
+  <h4>Batas Cakupan</h4>
+  <p>Tidak mencakup analisis dampak pengurangan biaya permintaan puncak (kVA) gardu.</p>
+
+  <h4>Keterkaitan</h4>
+  <p>Melanjutkan pembahasan <em>Pengendalian tekanan konstan PID pada VFD</em>, subbab ini menjadi fondasi langsung untuk <em>Pemantauan vibrasi dan frekuensi terlarang (skip frequency)</em>. <em>Sumber:</em> Hughes, A., &amp; Drury, B. (2019). <em>Electric Motors and Drives</em> (5th ed.). Newnes.</p>
+
+  <h4>Kesalahan umum</h4>
+  <p>Mengabaikan musim atau perubahan jadwal produksi saat membandingkan tagihan bulanan.</p>
+
+  </details>
+
+  <details>
+  <summary><h3>E. Pemantauan vibrasi dan frekuensi terlarang (skip frequency)</h3></summary>
+
+  <p><strong>Catatan:</strong> Lingkup subbab ini meninjau pemantauan vibrasi dan frekuensi terlarang (skip frequency) dalam konteks kajian kasus pompa dan kipas hemat energi.</p>
+  <p><strong>Brief:</strong></p>
+
+  <h4>Tujuan</h4>
+  <p>Pembaca mampu mencegah resonansi pipa atau dudukan kipas pada pita kecepatan tertentu selama operasi VFD.</p>
+
+  <h4>Poin bahasan</h4>
+  <ul><li>Pokok bahasan utama mengenai pemantauan vibrasi dan frekuensi terlarang (skip frequency).</li><li>Verifikasi teknis: lakukan sapuan frekuensi dari 25–50 Hz sambil mencatat titik getaran tertinggi.</li><li>Pencegahan kekeliruan: membiarkan PID menahan kecepatan tepat di titik resonansi mekanik kipas selama berjam-jam.</li></ul>
+
+  <h4>Definisi &amp; notasi</h4>
+  <p>Fitur skip frequency pada VFD membuat drive melompati pita kecepatan resonansi struktural dengan cepat.</p>
+
+  <h4>Rumus &amp; prosedur</h4>
+  <p>1. Lakukan sapuan frekuensi dari 25–50 Hz sambil mencatat titik getaran tertinggi; 2. Masukkan pita frekuensi resonansi ke parameter skip frequency VFD; 3. Jadwalkan pemeriksaan bantalan secara berkala.</p>
+
+  <h4>Contoh &amp; latihan</h4>
+  <p>Kipas besar bergetar hebat hanya antara 34–36 Hz saat diuji sapuan kecepatan. Pengaturan VFD mana yang segera menyelesaikan masalah operasional ini? <em>Kunci singkat:</em> Aktifkan skip frequency pada rentang 33–37 Hz.</p>
+
+  <h4>Batas Cakupan</h4>
+  <p>Tidak membahas penyeimbangan dinamis (dynamic balancing) impeler di lapangan.</p>
+
+  <h4>Keterkaitan</h4>
+  <p>Melanjutkan pembahasan <em>Evaluasi penghematan energi tahunan dan payback</em>, subbab ini menjadi fondasi langsung untuk <em>Inspeksi pra-penyalaan dan uji resistansi isolasi</em>. <em>Sumber:</em> Hughes, A., &amp; Drury, B. (2019). <em>Electric Motors and Drives</em> (5th ed.). Newnes.</p>
+
+  <h4>Kesalahan umum</h4>
+  <p>Membiarkan PID menahan kecepatan tepat di titik resonansi mekanik kipas selama berjam-jam.</p>
 
   </details>
 
 </details>
 
 <details>
-<summary><h2>Bab 18: Perbandingan pendekatan dalam memahami motor stepper (unipolar/bipolar, microstepping) dan servo</h2></summary>
+<summary><h2>Bab 18: Commissioning dan perawatan motor</h2></summary>
 
-<p><em>Konteks bab:</em> Di dalam susunan buku, bab ini termasuk kelompok bahasan buku "Motor Listrik untuk Mesin: AC, BLDC, Servo, dan Stepper" (Bidang Teknik Mesin, cabang Kontrol Mekatronika dan Robotika, kelompok Sensor dan Aktuator). Isi bab bergerak melalui mekanisme motor stepper (unipolar/bipolar, microstepping) dan servo langkah demi langkah; Salah tafsir yang lazim mengenai motor stepper (unipolar/bipolar, microstepping) dan servo; Pertanyaan terbuka terkait motor stepper (unipolar/bipolar, microstepping) dan servo; Sejarah singkat pemahaman tentang motor stepper (unipolar/bipolar, microstepping) dan servo. Uraian lengkapnya mengikuti Batas Cakupan buku yang tertulis pada awal berkas, dengan perbandingan pendekatan dalam memahami motor stepper (unipolar/bipolar, microstepping) dan servo sebagai benang merah bahasannya.</p>
+<p><strong>Catatan:</strong> Bab ini membahas Commissioning dan perawatan motor secara runtut melalui: Inspeksi pra-penyalaan dan uji resistansi isolasi, Verifikasi parameter motor dan prosedur autotuning drive, Pengukuran suhu, arus fasa, dan getaran baseline, Pelumasan bantalan dan pencegahan arus poros, Diagnostik cepat kerusakan umum di lapangan, Penyusunan jadwal pemeliharaan preventif tahunan. Seluruh rumus dan contoh mengacu pada standar IEC/ISO dan literatur penggerak mesin baku.</p>
 
   <details>
-  <summary><h3>A. Mekanisme motor stepper (unipolar/bipolar, microstepping) dan servo langkah demi langkah</h3></summary>
+  <summary><h3>A. Inspeksi pra-penyalaan dan uji resistansi isolasi</h3></summary>
 
+  <p><strong>Catatan:</strong> Lingkup subbab ini meninjau inspeksi pra-penyalaan dan uji resistansi isolasi dalam konteks commissioning dan perawatan motor.</p>
   <p><strong>Brief:</strong></p>
 
   <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan motor stepper (unipolar/bipolar, microstepping) dan servo secara tepat dalam rangkaian perbandingan pendekatan dalam memahami motor stepper (unipolar/bipolar, microstepping) dan servo. Pembaca dinyatakan tuntas bila sanggup memeriksa kewajaran hasil motor stepper (unipolar/bipolar dan menunjukkan letak kekeliruan pada pengerjaan yang sengaja dibuat menyimpang.</p>
+  <p>Pembaca mampu menjalankan daftar periksa keselamatan listrik dan mekanik sebelum memberi daya pertama kali.</p>
 
   <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok mekanisme motor stepper (unipolar/bipolar dalam perbandingan pendekatan dalam memahami motor stepper (unipolar/bipolar, microstepping) dan servo</li>
-    <li>Pokok microstepping) pada subbab ini</li>
-    <li>Pokok servo langkah demi langkah pada subbab ini</li>
-    <li>Kerangka: sinyal standar 4-20 mA kebal gangguan dan putus terdeteksi; dimensi hitung terkait: LVDT mengukur 0,25 mm sampai 250 mm tanpa gesekan inti</li>
-    <li>Fokus bahasan: butir yang diteruskan dari pokok ini ke subbab berikutnya</li>
-  </ul>
+  <ul><li>Pokok bahasan utama mengenai inspeksi pra-penyalaan dan uji resistansi isolasi.</li><li>Verifikasi teknis: pastikan suplai daya terkunci (LOTO) dan putuskan kabel dari drive/elektronik sensitif.</li><li>Pencegahan kekeliruan: langsung menekan tombol start tanpa memutus beban kopling atau memeriksa arah putaran awal.</li></ul>
 
   <h4>Definisi &amp; notasi</h4>
-  <p>Subbab ini membuka dengan menegaskan arti motor stepper (unipolar/bipolar, microstepping) dan servo sebagaimana dirumuskan pakem kelompok Sensor dan Aktuator: servo berumpan-balik tertutup; stepper umumnya terbuka. Pembaca dikenalkan pada kosakata pokoknya — motor stepper (unipolar/bipolar; microstepping); servo — beserta notasi penulisannya sebelum masuk ke pengerjaan. Bila satu lambang muncul dalam dua konteks di perbandingan pendekatan dalam memahami motor stepper (unipolar/bipolar, microstepping) dan servo, perbedaannya ditandai secara eksplisit agar tidak terbawa keliru ke subbab berikutnya.</p>
+  <p>Uji megger (insulation resistance) menilai kondisi isolasi stator ke rangka bodi PE; nilai sehat umumnya $>10$–$100\ \text{M}\Omega$ pada motor tegangan rendah kering.</p>
 
   <h4>Rumus &amp; prosedur</h4>
-  <p>Kaidah hitung yang mengatur motor stepper (unipolar/bipolar, microstepping) dan servo diringkas oleh pakem kelompok berikut: encoder inkremental menghitung pulsa; absolut membaca kode posisi. Subbab ini menurunkan kaidah itu dari definisi, lalu memakainya dalam prosedur baku berikut.</p>
-  <ul>
-    <li>Berangkat dari definisi motor stepper (unipolar/bipolar, microstepping) dan servo pada label sebelumnya, tuliskan hubungan yang menghubungkan besaran diketahui dengan yang ditanyakan.</li>
-    <li>Susun data ke bentuk yang diminta kaidah (samakan satuan, rapikan tanda, kelompokkan suku sejenis bila ada).</li>
-    <li>Jalankan prosedur baris demi baris; di setiap pergantian baris, sebutkan kaidah yang dipakai agar pengerjaan dapat diaudit.</li>
-    <li>Nilai hasil dengan dua cara: taksiran kewajaran dan pengerjaan balik dari jawaban menuju data awal.</li>
-  </ul>
+  <p>1. Pastikan suplai daya terkunci (LOTO) dan putuskan kabel dari drive/elektronik sensitif; 2. Ukur resistansi isolasi fasa-ke-tanah memakai tegangan uji sesuai rating motor; 3. Putar poros dengan tangan untuk memastikan tidak ada gesekan atau macet.</p>
 
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh terpandu pada subbab ini menuntaskan satu kasus motor stepper (unipolar/bipolar dari awal sampai akhir: rumusan soal, penerapan pakem sinyal standar 4-20 mA kebal gangguan dan putus terdeteksi pada motor stepper (unipolar/bipolar, microstepping) dan servo, sampai penafsiran hasil — setiap baris hitungan diberi keterangan kaidah yang sedang dipakai.</p>
-  <ul>
-    <li>Kerjakan soal dengan pola contoh tetapi data motor stepper (unipolar/bipolar yang baru; kunci hanya memuat hasil akhir, jadi langkah harus ditulis lengkap.</li>
-    <li>Buat satu soal setara tentang motor stepper (unipolar/bipolar, microstepping) dan servo dari konteks bab ini, tukarkan dengan pembaca lain, dan nilai pengerjaannya memakai daftar periksa subbab ini.</li>
-    <li>Tutup subbab dengan satu soal campuran yang memadukan subbab ini dengan subbab sebelumnya dalam bab yang sama.</li>
-  </ul>
+  <p>Teknisi hendak menguji megger 500 V DC pada kabel motor yang masih terpasang ke terminal keluaran VFD. Apa bahayanya? <em>Kunci singkat:</em> Tegangan tinggi megger dapat merusak semikonduktor IGBT dan sensor tegangan di dalam drive.</p>
 
   <h4>Batas Cakupan</h4>
-  <p>Di sini perbandingan pendekatan dalam memahami motor stepper (unipolar/bipolar, microstepping) dan servo dibatasi pada pokok judul subbab ini saja. Ruang subbab berikutnya ("Salah tafsir yang lazim mengenai motor stepper (unipolar/bipolar, microstepping) dan servo") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
+  <p>Tidak membahas uji indeks polarisasi (PI) motor tegangan menengah 6 kV.</p>
 
   <h4>Keterkaitan</h4>
-  <p>Sebagai subbab pembuka, motor stepper (unipolar/bipolar, microstepping) dan servo meletakkan bekal bagi seluruh rangkaian perbandingan pendekatan dalam memahami motor stepper (unipolar/bipolar, microstepping) dan servo. Ke depan, hasilnya diteruskan ke "Salah tafsir yang lazim mengenai motor stepper (unipolar/bipolar, microstepping) dan servo", yang memakai pokok ini sebagai langkah awal pengerjaannya. Kedudukan subbab ini pada cabang Kontrol Mekatronika dan Robotika ditopang oleh pakem RTD Pt100 linear; termokopel berjangkauan suhu lebih lebar; dari simpul itulah jalur belajar diteruskan ke pokok lain yang memakai hasil motor stepper (unipolar/bipolar, microstepping) dan servo sebagai bahan mentahnya.</p>
+  <p>Melanjutkan pembahasan <em>Pemantauan vibrasi dan frekuensi terlarang (skip frequency)</em>, subbab ini menjadi fondasi langsung untuk <em>Verifikasi parameter motor dan prosedur autotuning drive</em>. <em>Sumber:</em> IEC 60034-1:2022 (Ed. 14.0, <em>Rotating electrical machines — Part 1: Rating and performance</em>).</p>
 
   <h4>Kesalahan umum</h4>
-  <p>Notasi pada motor stepper (unipolar/bipolar, microstepping) dan servo rawan disalahbaca ketika lambang yang sama dipakai untuk dua makna berbeda saat konteksnya bergeser di dalam perbandingan pendekatan dalam memahami motor stepper (unipolar/bipolar, microstepping) dan servo. Subbab ini menegaskan kembali arti tiap lambang saat pertama muncul, menekankan pakem encoder inkremental menghitung pulsa; absolut membaca kode posisi, dan menutup dengan daftar kekeliruan tulis yang wajib dihindari pembaca.</p>
+  <p>Langsung menekan tombol start tanpa memutus beban kopling atau memeriksa arah putaran awal.</p>
 
   </details>
 
   <details>
-  <summary><h3>B. Salah tafsir yang lazim mengenai motor stepper (unipolar/bipolar, microstepping) dan servo</h3></summary>
+  <summary><h3>B. Verifikasi parameter motor dan prosedur autotuning drive</h3></summary>
 
+  <p><strong>Catatan:</strong> Lingkup subbab ini meninjau verifikasi parameter motor dan prosedur autotuning drive dalam konteks commissioning dan perawatan motor.</p>
   <p><strong>Brief:</strong></p>
 
   <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan motor stepper (unipolar/bipolar, microstepping) dan servo secara tepat dalam rangkaian perbandingan pendekatan dalam memahami motor stepper (unipolar/bipolar, microstepping) dan servo. Tujuan ini terukur dari langkah tertulis yang lengkap pada soal setara mengenai motor stepper (unipolar/bipolar — bukan dari jawaban akhir yang ditebak tanpa alasan.</p>
+  <p>Pembaca mampu memasukkan seluruh angka pelat nama secara presisi agar model fluks drive akurat.</p>
 
   <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok salah tafsir yang lazim mengenai motor stepper (unipolar/bipolar dalam perbandingan pendekatan dalam memahami motor stepper (unipolar/bipolar, microstepping) dan servo</li>
-    <li>Pokok microstepping) pada subbab ini</li>
-    <li>Pokok servo pada subbab ini</li>
-    <li>Kerangka: karakteristik statis: linearitas, histeresis, resolusi, sensitivitas; dimensi hitung terkait: LVDT mengukur 0,25 mm sampai 250 mm tanpa gesekan inti</li>
-    <li>Fokus bahasan: bagian pembentuknya beserta hubungan antarunsur</li>
-  </ul>
+  <ul><li>Pokok bahasan utama mengenai verifikasi parameter motor dan prosedur autotuning drive.</li><li>Verifikasi teknis: salin seluruh angka pelat nama motor ke grup parameter drive.</li><li>Pencegahan kekeliruan: membiarkan parameter default pabrik drive pada motor yang daya dan arusnya berbeda jauh.</li></ul>
 
   <h4>Definisi &amp; notasi</h4>
-  <p>Pengertian pokok yang dikunci di subbab ini ialah motor stepper (unipolar/bipolar, microstepping) dan servo, dibaca persis dalam pakem kelompok Sensor dan Aktuator: servo berumpan-balik tertutup; stepper umumnya terbuka. Unsur istilah yang menyusunnya (motor stepper (unipolar/bipolar; microstepping); servo) diurai lebih dulu, sebab kekeliruan pada perbandingan pendekatan dalam memahami motor stepper (unipolar/bipolar, microstepping) dan servo umumnya berawal dari istilah yang tertukar. Setiap lambang diperkenalkan bersama nama besaran dan satuannya, lalu dipertahankan maknanya sampai bab berakhir.</p>
+  <p>Parameter wajib: tegangan nominal, arus nominal, frekuensi dasar, kecepatan nominal, jumlah kutub, dan daya kW.</p>
 
   <h4>Rumus &amp; prosedur</h4>
-  <p>Rumus tumpuan subbab ini adalah pakem kelompok berikut: sinyal standar 4-20 mA kebal gangguan dan putus terdeteksi. Hubungan itu dipakai hanya setelah syarat pada data terpenuhi, bukan dihafal lepas dari konteks motor stepper (unipolar/bipolar, microstepping) dan servo.</p>
-  <ul>
-    <li>Catat besaran yang diketahui dan yang ditanyakan pada motor stepper (unipolar/bipolar, microstepping) dan servo, lengkap dengan satuan dan tandanya.</li>
-    <li>Tentukan kaidah dari pakem di atas yang syaratnya cocok dengan data; bila syaratnya tidak terpenuhi, kembali ke definisi pada label sebelumnya.</li>
-    <li>Ganti nilai ke dalam rumus selangkah demi selangkah — satu baris untuk satu operasi — supaya titik kekeliruan mudah dilacak.</li>
-    <li>Periksa hasil dengan taksiran kasar dan dengan memasukkannya kembali ke hubungan awal; hasil baru diterima bila kedua pemeriksaan itu lolos.</li>
-  </ul>
+  <p>1. Salin seluruh angka pelat nama motor ke grup parameter drive; 2. Jalankan autotuning statis (bila terhubung beban) atau rotasional (tanpa beban) jika didukung; 3. Uji jalan perlahan 10% sambil memantau arus tanpa beban.</p>
 
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh yang dikerjakan sampai tuntas memakai sebuah soal terstruktur tentang perbandingan pendekatan dalam memahami motor stepper (unipolar/bipolar, microstepping) dan servo yang memuat motor stepper (unipolar/bipolar: diketahui dan ditanyakan ditulis lebih dulu, pakem aktuator mengubah sinyal kendali menjadi gerak mekanik diterapkan pada motor stepper (unipolar/bipolar, microstepping) dan servo baris demi baris disertai alasan tiap langkah, dan hasil akhirnya ditafsirkan kembali ke bunyi soal — tidak berhenti pada angka.</p>
-  <ul>
-    <li>Soal tiruan: kerjakan kembali contoh dengan data pada motor stepper (unipolar/bipolar diganti; selesaikan sebelum membuka pembahasan.</li>
-    <li>Soal ubahan: tukar besaran yang ditanyakan pada motor stepper (unipolar/bipolar, microstepping) dan servo, lalu tunjukkan langkah mana yang berubah karenanya.</li>
-    <li>Soal penalaran: periksa pengerjaan teman yang disediakan di subbab ini, temukan baris pertamanya yang keliru, dan perbaiki dengan alasan tertulis.</li>
-  </ul>
+  <p>Saat autotuning, arus tanpa beban motor induksi terbaca sama dengan arus beban penuh. Apa penyebab paling mungkin? <em>Kunci singkat:</em> Salah memasukkan tegangan/frekuensi nominal atau pengkabelan bintang/delta terbalik.</p>
 
   <h4>Batas Cakupan</h4>
-  <p>Subbab ini hanya membahas pokok pada judulnya dalam perbandingan pendekatan dalam memahami motor stepper (unipolar/bipolar, microstepping) dan servo. Ruang subbab sebelumnya ("Mekanisme motor stepper (unipolar/bipolar, microstepping) dan servo langkah demi langkah") dan subbab berikutnya ("Pertanyaan terbuka terkait motor stepper (unipolar/bipolar, microstepping) dan servo") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
+  <p>Tidak membahas tuning pengamat fluks kustom untuk motor sinkron langka.</p>
 
   <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Mekanisme motor stepper (unipolar/bipolar, microstepping) dan servo langkah demi langkah" sebagai bekal masuk; tanpa bekal itu, motor stepper (unipolar/bipolar, microstepping) dan servo kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Pertanyaan terbuka terkait motor stepper (unipolar/bipolar, microstepping) dan servo", yang memakai pokok ini sebagai langkah awal pengerjaannya. Pada peta cabang Kontrol Mekatronika dan Robotika, pokok ini bertumpu pada pakem LVDT mengukur 0,25 mm sampai 250 mm tanpa gesekan inti dan menjadi prasyarat membaca pakem lain dalam bab yang sama.</p>
+  <p>Melanjutkan pembahasan <em>Inspeksi pra-penyalaan dan uji resistansi isolasi</em>, subbab ini menjadi fondasi langsung untuk <em>Pengukuran suhu, arus fasa, dan getaran baseline</em>. <em>Sumber:</em> Hughes, A., &amp; Drury, B. (2019). <em>Electric Motors and Drives</em> (5th ed.). Newnes.</p>
 
   <h4>Kesalahan umum</h4>
-  <p>Kekeliruan yang paling sering muncul pada motor stepper (unipolar/bipolar, microstepping) dan servo ialah melompat ke hitungan sebelum memeriksa syarat kaidah yang dipakai (sinyal standar 4-20 mA kebal gangguan dan putus terdeteksi); hasilnya tampak rapi padahal tidak berlaku. Subbab ini menandai titik periksa syarat itu secara eksplisit dan menampilkan satu pengerjaan keliru yang lalu diperbaiki baris demi baris.</p>
+  <p>Membiarkan parameter default pabrik drive pada motor yang daya dan arusnya berbeda jauh.</p>
 
   </details>
 
   <details>
-  <summary><h3>C. Pertanyaan terbuka terkait motor stepper (unipolar/bipolar, microstepping) dan servo</h3></summary>
+  <summary><h3>C. Pengukuran suhu, arus fasa, dan getaran baseline</h3></summary>
 
+  <p><strong>Catatan:</strong> Lingkup subbab ini meninjau pengukuran suhu, arus fasa, dan getaran baseline dalam konteks commissioning dan perawatan motor.</p>
   <p><strong>Brief:</strong></p>
 
   <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan motor stepper (unipolar/bipolar, microstepping) dan servo secara tepat dalam rangkaian perbandingan pendekatan dalam memahami motor stepper (unipolar/bipolar, microstepping) dan servo. Tujuan ini terukur dari langkah tertulis yang lengkap pada soal setara mengenai motor stepper (unipolar/bipolar — bukan dari jawaban akhir yang ditebak tanpa alasan.</p>
+  <p>Pembaca mampu merekam sidik jari operasi sehat sebagai pembanding pemeliharaan prediktif masa depan.</p>
 
   <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok pertanyaan terbuka terkait motor stepper (unipolar/bipolar dalam perbandingan pendekatan dalam memahami motor stepper (unipolar/bipolar, microstepping) dan servo</li>
-    <li>Pokok microstepping) pada subbab ini</li>
-    <li>Pokok servo pada subbab ini</li>
-    <li>Kerangka: servo berumpan-balik tertutup; stepper umumnya terbuka; dimensi hitung terkait: aktuator mengubah sinyal kendali menjadi gerak mekanik</li>
-    <li>Fokus bahasan: bagian pembentuknya beserta hubungan antarunsur</li>
-  </ul>
+  <ul><li>Pokok bahasan utama mengenai pengukuran suhu, arus fasa, dan getaran baseline.</li><li>Verifikasi teknis: jalankan motor hingga mencapai suhu stabil (biasanya 1–2 jam beban normal).</li><li>Pencegahan kekeliruan: menunggu motor terbakar atau berbunyi keras baru mengambil data getaran pertama.</li></ul>
 
   <h4>Definisi &amp; notasi</h4>
-  <p>Definisi kerja yang dipakai sejak subbab ini: motor stepper (unipolar/bipolar, microstepping) dan servo dipahami mengikuti pakem kelompok Sensor dan Aktuator — servo berumpan-balik tertutup; stepper umumnya terbuka. Istilah penyusunnya — motor stepper (unipolar/bipolar; microstepping); servo — didefinisikan satu per satu sebelum dipakai, dan istilah yang mirip tetapi berlainan makna ditegaskan batasnya terhadap pokok tetangga di dalam perbandingan pendekatan dalam memahami motor stepper (unipolar/bipolar, microstepping) dan servo. Notasi serta singkatan ditulis lengkap saat pertama kali muncul (nama besaran, simbol, dan satuannya bila ada), kemudian dipakai secara konsisten sampai akhir bab; lambang yang sama tidak dibiarkan bergeser arti antar subbab.</p>
+  <p>Baseline meliputi arus tiap fasa, suhu bantalan depan/belakang, suhu casing, dan kecepatan getaran RMS (mm/s).</p>
 
   <h4>Rumus &amp; prosedur</h4>
-  <p>Prosedur pada motor stepper (unipolar/bipolar, microstepping) dan servo bertumpu pada pakem kelompok ini: sinyal standar 4-20 mA kebal gangguan dan putus terdeteksi. Setiap pemakaiannya ditulis sebagai urutan langkah yang dapat diperiksa ulang oleh pembaca lain.</p>
-  <ul>
-    <li>Tulis ulang soal motor stepper (unipolar/bipolar, microstepping) dan servo dengan kalimat sendiri: apa datanya, apa yang dicari.</li>
-    <li>Periksa syarat berlakunya pakem pada data tersebut dan tuliskan alasan pemilihan kaidahnya di tepi pengerjaan.</li>
-    <li>Kerjakan substitusi tahap demi tahap tanpa melompat baris, jaga konsistensi satuan dan tanda pada setiap baris.</li>
-    <li>Tutup dengan uji balik: cocokkan hasil terhadap taksiran awal dan terhadap bunyi pertanyaan semula.</li>
-  </ul>
+  <p>1. Jalankan motor hingga mencapai suhu stabil (biasanya 1–2 jam beban normal); 2. Ukur ketiga arus fasa dan cek kesetimbangannya; 3. Rekam titik ukur vibrasi dan suhu di buku log aset.</p>
 
   <h4>Contoh &amp; latihan</h4>
-  <p>Satu contoh penuh membuka subbab ini: dari situasi perbandingan pendekatan dalam memahami motor stepper (unipolar/bipolar, microstepping) dan servo diambil kasus yang memuat motor stepper (unipolar/bipolar, lalu motor stepper (unipolar/bipolar, microstepping) dan servo dikerjakan mengikuti pakem strain gauge: faktor gauge ±2 untuk foil logam sampai diperoleh hasil yang ditafsirkan maknanya dalam situasi tersebut.</p>
-  <ul>
-    <li>Latihan meniru: selesaikan kasus sejajar dengan mengganti data motor stepper (unipolar/bipolar dari contoh, tanpa mengubah urutan langkahnya.</li>
-    <li>Latihan mengubah: susun ulang kasusnya sehingga motor stepper (unipolar/bipolar, microstepping) dan servo harus dimulai dari besaran yang berbeda, dan jelaskan penyesuaian langkahnya.</li>
-    <li>Latihan menilai: bandingkan dua pengerjaan yang sama-sama sampai ke jawaban; tentukan mana yang alasannya sah dan tulis dasar penilaiannya.</li>
-  </ul>
+  <p>Enam bulan pasca-commissioning, getaran bantalan depan melonjak dari $1{,}2$ mm/s menjadi $5{,}5$ mm/s meski arus normal. Apa tindakan yang paling tepat? <em>Kunci singkat:</em> Jadwalkan inspeksi pelumasan, alignment, atau penggantian bantalan sebelum macet total.</p>
 
   <h4>Batas Cakupan</h4>
-  <p>Di sini perbandingan pendekatan dalam memahami motor stepper (unipolar/bipolar, microstepping) dan servo dibatasi pada pokok judul subbab ini saja. Ruang subbab sebelumnya ("Salah tafsir yang lazim mengenai motor stepper (unipolar/bipolar, microstepping) dan servo") dan subbab berikutnya ("Sejarah singkat pemahaman tentang motor stepper (unipolar/bipolar, microstepping) dan servo") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
+  <p>Tidak mencakup diagnostik analisis oli pelumas laboratorium.</p>
 
   <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Salah tafsir yang lazim mengenai motor stepper (unipolar/bipolar, microstepping) dan servo" sebagai bekal masuk; tanpa bekal itu, motor stepper (unipolar/bipolar, microstepping) dan servo kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Sejarah singkat pemahaman tentang motor stepper (unipolar/bipolar, microstepping) dan servo", yang memakai pokok ini sebagai langkah awal pengerjaannya. Dalam susunan cabang Kontrol Mekatronika dan Robotika, subbab ini menempati simpul yang menghubungkan perbandingan pendekatan dalam memahami motor stepper (unipolar/bipolar, microstepping) dan servo dengan pakem RTD Pt100 linear; termokopel berjangkauan suhu lebih lebar; menguasainya membuat pakem-pakem tetangga dalam bab ini terbaca sebagai satu kesatuan.</p>
-
-  </details>
-
-  <details>
-  <summary><h3>D. Sejarah singkat pemahaman tentang motor stepper (unipolar/bipolar, microstepping) dan servo</h3></summary>
-
-  <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan motor stepper (unipolar/bipolar, microstepping) dan servo secara tepat dalam rangkaian perbandingan pendekatan dalam memahami motor stepper (unipolar/bipolar, microstepping) dan servo. Pada akhir subbab, pembaca sanggup membedakan motor stepper (unipolar/bipolar dari microstepping) dan memilih pendekatan yang tepat untuk masing-masing di dalam perbandingan pendekatan dalam memahami motor stepper (unipolar/bipolar, microstepping) dan servo.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok sejarah singkat pemahaman tentang motor stepper (unipolar/bipolar dalam perbandingan pendekatan dalam memahami motor stepper (unipolar/bipolar, microstepping) dan servo</li>
-    <li>Pokok microstepping) pada subbab ini</li>
-    <li>Pokok servo pada subbab ini</li>
-    <li>Kerangka: RTD Pt100 linear; termokopel berjangkauan suhu lebih lebar; dimensi hitung terkait: sinyal standar 4-20 mA kebal gangguan dan putus terdeteksi</li>
-    <li>Fokus bahasan: cara memeriksa kebenaran hasil pada pokok ini</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Definisi kerja yang dipakai sejak subbab ini: motor stepper (unipolar/bipolar, microstepping) dan servo dipahami mengikuti pakem kelompok Sensor dan Aktuator — servo berumpan-balik tertutup; stepper umumnya terbuka. Istilah penyusunnya — motor stepper (unipolar/bipolar; microstepping); servo — didefinisikan satu per satu sebelum dipakai, dan istilah yang mirip tetapi berlainan makna ditegaskan batasnya terhadap pokok tetangga di dalam perbandingan pendekatan dalam memahami motor stepper (unipolar/bipolar, microstepping) dan servo. Notasi serta singkatan ditulis lengkap saat pertama kali muncul (nama besaran, simbol, dan satuannya bila ada), kemudian dipakai secara konsisten sampai akhir bab; lambang yang sama tidak dibiarkan bergeser arti antar subbab.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Prosedur pada motor stepper (unipolar/bipolar, microstepping) dan servo bertumpu pada pakem kelompok ini: strain gauge: faktor gauge ±2 untuk foil logam. Setiap pemakaiannya ditulis sebagai urutan langkah yang dapat diperiksa ulang oleh pembaca lain.</p>
-  <ul>
-    <li>Tulis ulang soal motor stepper (unipolar/bipolar, microstepping) dan servo dengan kalimat sendiri: apa datanya, apa yang dicari.</li>
-    <li>Periksa syarat berlakunya pakem pada data tersebut dan tuliskan alasan pemilihan kaidahnya di tepi pengerjaan.</li>
-    <li>Kerjakan substitusi tahap demi tahap tanpa melompat baris, jaga konsistensi satuan dan tanda pada setiap baris.</li>
-    <li>Tutup dengan uji balik: cocokkan hasil terhadap taksiran awal dan terhadap bunyi pertanyaan semula.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Satu contoh penuh membuka subbab ini: dari situasi perbandingan pendekatan dalam memahami motor stepper (unipolar/bipolar, microstepping) dan servo diambil kasus yang memuat motor stepper (unipolar/bipolar, lalu motor stepper (unipolar/bipolar, microstepping) dan servo dikerjakan mengikuti pakem LVDT mengukur 0,25 mm sampai 250 mm tanpa gesekan inti sampai diperoleh hasil yang ditafsirkan maknanya dalam situasi tersebut.</p>
-  <ul>
-    <li>Latihan meniru: selesaikan kasus sejajar dengan mengganti data motor stepper (unipolar/bipolar dari contoh, tanpa mengubah urutan langkahnya.</li>
-    <li>Latihan mengubah: susun ulang kasusnya sehingga motor stepper (unipolar/bipolar, microstepping) dan servo harus dimulai dari besaran yang berbeda, dan jelaskan penyesuaian langkahnya.</li>
-    <li>Latihan menilai: bandingkan dua pengerjaan yang sama-sama sampai ke jawaban; tentukan mana yang alasannya sah dan tulis dasar penilaiannya.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Ruang lingkup subbab ini ialah pokok judulnya di dalam perbandingan pendekatan dalam memahami motor stepper (unipolar/bipolar, microstepping) dan servo. Ruang subbab sebelumnya ("Pertanyaan terbuka terkait motor stepper (unipolar/bipolar, microstepping) dan servo") dan subbab berikutnya ("Perbandingan dengan pendekatan lain dalam motor stepper (unipolar/bipolar, microstepping) dan servo") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Pertanyaan terbuka terkait motor stepper (unipolar/bipolar, microstepping) dan servo" sebagai bekal masuk; tanpa bekal itu, motor stepper (unipolar/bipolar, microstepping) dan servo kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Perbandingan dengan pendekatan lain dalam motor stepper (unipolar/bipolar, microstepping) dan servo", yang memakai pokok ini sebagai langkah awal pengerjaannya. Dalam susunan cabang Kontrol Mekatronika dan Robotika, subbab ini menempati simpul yang menghubungkan perbandingan pendekatan dalam memahami motor stepper (unipolar/bipolar, microstepping) dan servo dengan pakem aktuator mengubah sinyal kendali menjadi gerak mekanik; menguasainya membuat pakem-pakem tetangga dalam bab ini terbaca sebagai satu kesatuan.</p>
-
-  </details>
-
-  <details>
-  <summary><h3>E. Perbandingan dengan pendekatan lain dalam motor stepper (unipolar/bipolar, microstepping) dan servo</h3></summary>
-
-  <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan motor stepper (unipolar/bipolar, microstepping) dan servo secara tepat dalam rangkaian perbandingan pendekatan dalam memahami motor stepper (unipolar/bipolar, microstepping) dan servo. Pembaca dinyatakan tuntas bila sanggup memeriksa kewajaran hasil motor stepper (unipolar/bipolar dan menunjukkan letak kekeliruan pada pengerjaan yang sengaja dibuat menyimpang.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok perbandingan dengan pendekatan lain dalam motor stepper (unipolar/bipolar dalam perbandingan pendekatan dalam memahami motor stepper (unipolar/bipolar, microstepping) dan servo</li>
-    <li>Pokok microstepping) pada subbab ini</li>
-    <li>Pokok servo pada subbab ini</li>
-    <li>Kerangka: strain gauge: faktor gauge ±2 untuk foil logam; dimensi hitung terkait: sinyal standar 4-20 mA kebal gangguan dan putus terdeteksi</li>
-    <li>Fokus bahasan: bagian pembentuknya beserta hubungan antarunsur</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Definisi kerja yang dipakai sejak subbab ini: motor stepper (unipolar/bipolar, microstepping) dan servo dipahami mengikuti pakem kelompok Sensor dan Aktuator — servo berumpan-balik tertutup; stepper umumnya terbuka. Pembaca dikenalkan pada kosakata pokoknya — motor stepper (unipolar/bipolar; microstepping); servo — beserta notasi penulisannya sebelum masuk ke pengerjaan. Bila satu lambang muncul dalam dua konteks di perbandingan pendekatan dalam memahami motor stepper (unipolar/bipolar, microstepping) dan servo, perbedaannya ditandai secara eksplisit agar tidak terbawa keliru ke subbab berikutnya.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Prosedur pada motor stepper (unipolar/bipolar, microstepping) dan servo bertumpu pada pakem kelompok ini: aktuator mengubah sinyal kendali menjadi gerak mekanik. Setiap pemakaiannya ditulis sebagai urutan langkah yang dapat diperiksa ulang oleh pembaca lain.</p>
-  <ul>
-    <li>Tulis ulang soal motor stepper (unipolar/bipolar, microstepping) dan servo dengan kalimat sendiri: apa datanya, apa yang dicari.</li>
-    <li>Periksa syarat berlakunya pakem pada data tersebut dan tuliskan alasan pemilihan kaidahnya di tepi pengerjaan.</li>
-    <li>Kerjakan substitusi tahap demi tahap tanpa melompat baris, jaga konsistensi satuan dan tanda pada setiap baris.</li>
-    <li>Tutup dengan uji balik: cocokkan hasil terhadap taksiran awal dan terhadap bunyi pertanyaan semula.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Satu contoh penuh membuka subbab ini: dari situasi perbandingan pendekatan dalam memahami motor stepper (unipolar/bipolar, microstepping) dan servo diambil kasus yang memuat motor stepper (unipolar/bipolar, lalu motor stepper (unipolar/bipolar, microstepping) dan servo dikerjakan mengikuti pakem LVDT mengukur 0,25 mm sampai 250 mm tanpa gesekan inti sampai diperoleh hasil yang ditafsirkan maknanya dalam situasi tersebut.</p>
-  <ul>
-    <li>Latihan meniru: selesaikan kasus sejajar dengan mengganti data motor stepper (unipolar/bipolar dari contoh, tanpa mengubah urutan langkahnya.</li>
-    <li>Latihan mengubah: susun ulang kasusnya sehingga motor stepper (unipolar/bipolar, microstepping) dan servo harus dimulai dari besaran yang berbeda, dan jelaskan penyesuaian langkahnya.</li>
-    <li>Latihan menilai: bandingkan dua pengerjaan yang sama-sama sampai ke jawaban; tentukan mana yang alasannya sah dan tulis dasar penilaiannya.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Di sini perbandingan pendekatan dalam memahami motor stepper (unipolar/bipolar, microstepping) dan servo dibatasi pada pokok judul subbab ini saja. Ruang subbab sebelumnya ("Sejarah singkat pemahaman tentang motor stepper (unipolar/bipolar, microstepping) dan servo") dan subbab berikutnya ("Sintesis sementara mengenai motor stepper (unipolar/bipolar, microstepping) dan servo") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Sejarah singkat pemahaman tentang motor stepper (unipolar/bipolar, microstepping) dan servo" sebagai bekal masuk; tanpa bekal itu, motor stepper (unipolar/bipolar, microstepping) dan servo kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Sintesis sementara mengenai motor stepper (unipolar/bipolar, microstepping) dan servo", yang memakai pokok ini sebagai langkah awal pengerjaannya. Dalam susunan cabang Kontrol Mekatronika dan Robotika, subbab ini menempati simpul yang menghubungkan perbandingan pendekatan dalam memahami motor stepper (unipolar/bipolar, microstepping) dan servo dengan pakem sinyal standar 4-20 mA kebal gangguan dan putus terdeteksi; menguasainya membuat pakem-pakem tetangga dalam bab ini terbaca sebagai satu kesatuan.</p>
-
-  </details>
-
-  <details>
-  <summary><h3>F. Sintesis sementara mengenai motor stepper (unipolar/bipolar, microstepping) dan servo</h3></summary>
-
-  <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan motor stepper (unipolar/bipolar, microstepping) dan servo secara tepat dalam rangkaian perbandingan pendekatan dalam memahami motor stepper (unipolar/bipolar, microstepping) dan servo. Tujuan ini terukur dari langkah tertulis yang lengkap pada soal setara mengenai motor stepper (unipolar/bipolar — bukan dari jawaban akhir yang ditebak tanpa alasan.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok sintesis sementara mengenai motor stepper (unipolar/bipolar dalam perbandingan pendekatan dalam memahami motor stepper (unipolar/bipolar, microstepping) dan servo</li>
-    <li>Pokok microstepping) pada subbab ini</li>
-    <li>Pokok servo pada subbab ini</li>
-    <li>Kerangka: strain gauge: faktor gauge ±2 untuk foil logam; kerangka kerja terkait: encoder inkremental menghitung pulsa; absolut membaca kode posisi</li>
-    <li>Fokus bahasan: cara memeriksa kebenaran hasil pada pokok ini</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Pengertian pokok yang dikunci di subbab ini ialah motor stepper (unipolar/bipolar, microstepping) dan servo, dibaca persis dalam pakem kelompok Sensor dan Aktuator: servo berumpan-balik tertutup; stepper umumnya terbuka. Pembaca dikenalkan pada kosakata pokoknya — motor stepper (unipolar/bipolar; microstepping); servo — beserta notasi penulisannya sebelum masuk ke pengerjaan. Bila satu lambang muncul dalam dua konteks di perbandingan pendekatan dalam memahami motor stepper (unipolar/bipolar, microstepping) dan servo, perbedaannya ditandai secara eksplisit agar tidak terbawa keliru ke subbab berikutnya.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Rumus tumpuan subbab ini adalah pakem kelompok berikut: LVDT mengukur 0,25 mm sampai 250 mm tanpa gesekan inti. Hubungan itu dipakai hanya setelah syarat pada data terpenuhi, bukan dihafal lepas dari konteks motor stepper (unipolar/bipolar, microstepping) dan servo.</p>
-  <ul>
-    <li>Catat besaran yang diketahui dan yang ditanyakan pada motor stepper (unipolar/bipolar, microstepping) dan servo, lengkap dengan satuan dan tandanya.</li>
-    <li>Tentukan kaidah dari pakem di atas yang syaratnya cocok dengan data; bila syaratnya tidak terpenuhi, kembali ke definisi pada label sebelumnya.</li>
-    <li>Ganti nilai ke dalam rumus selangkah demi selangkah — satu baris untuk satu operasi — supaya titik kekeliruan mudah dilacak.</li>
-    <li>Periksa hasil dengan taksiran kasar dan dengan memasukkannya kembali ke hubungan awal; hasil baru diterima bila kedua pemeriksaan itu lolos.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Contoh yang dikerjakan sampai tuntas memakai sebuah soal terstruktur tentang perbandingan pendekatan dalam memahami motor stepper (unipolar/bipolar, microstepping) dan servo yang memuat motor stepper (unipolar/bipolar: diketahui dan ditanyakan ditulis lebih dulu, pakem karakteristik statis: linearitas, histeresis, resolusi, sensitivitas diterapkan pada motor stepper (unipolar/bipolar, microstepping) dan servo baris demi baris disertai alasan tiap langkah, dan hasil akhirnya ditafsirkan kembali ke bunyi soal — tidak berhenti pada angka.</p>
-  <ul>
-    <li>Soal tiruan: kerjakan kembali contoh dengan data pada motor stepper (unipolar/bipolar diganti; selesaikan sebelum membuka pembahasan.</li>
-    <li>Soal ubahan: tukar besaran yang ditanyakan pada motor stepper (unipolar/bipolar, microstepping) dan servo, lalu tunjukkan langkah mana yang berubah karenanya.</li>
-    <li>Soal penalaran: periksa pengerjaan teman yang disediakan di subbab ini, temukan baris pertamanya yang keliru, dan perbaiki dengan alasan tertulis.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Ruang lingkup subbab ini ialah pokok judulnya di dalam perbandingan pendekatan dalam memahami motor stepper (unipolar/bipolar, microstepping) dan servo. Ruang subbab sebelumnya ("Perbandingan dengan pendekatan lain dalam motor stepper (unipolar/bipolar, microstepping) dan servo") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Perbandingan dengan pendekatan lain dalam motor stepper (unipolar/bipolar, microstepping) dan servo" sebagai bekal masuk; tanpa bekal itu, motor stepper (unipolar/bipolar, microstepping) dan servo kehilangan titik berangkatnya. Sebagai subbab penutup bab, pokok ini merangkum bekal perbandingan pendekatan dalam memahami motor stepper (unipolar/bipolar, microstepping) dan servo untuk dipakai pada bab berikutnya, "Sejarah perkembangan pemahaman tentang motor listrik untuk aplikasi mesin — gambaran fungsional". Pada peta cabang Kontrol Mekatronika dan Robotika, pokok ini bertumpu pada pakem RTD Pt100 linear; termokopel berjangkauan suhu lebih lebar dan menjadi prasyarat membaca pakem lain dalam bab yang sama.</p>
-
-  </details>
-
-</details>
-
-<details>
-<summary><h2>Bab 19: Sejarah perkembangan pemahaman tentang motor listrik untuk aplikasi mesin — gambaran fungsional</h2></summary>
-
-<p><em>Konteks bab:</em> Bab ini berada dalam buku "Motor Listrik untuk Mesin: AC, BLDC, Servo, dan Stepper" (Bidang Teknik Mesin, cabang Kontrol Mekatronika dan Robotika, kelompok Sensor dan Aktuator). Isi bab bergerak melalui mekanisme motor listrik untuk aplikasi mesin — gambaran fungsional langkah demi langkah; Salah tafsir yang lazim mengenai motor listrik untuk aplikasi mesin — gambaran fungsional; Pertanyaan terbuka terkait motor listrik untuk aplikasi mesin — gambaran fungsional; Sejarah singkat pemahaman tentang motor listrik untuk aplikasi mesin — gambaran fungsional. Uraian lengkapnya mengikuti Batas Cakupan buku yang tertulis pada awal berkas, dengan sejarah perkembangan pemahaman tentang motor listrik untuk aplikasi mesin — gambaran fungsional sebagai benang merah bahasannya.</p>
-
-  <details>
-  <summary><h3>A. Mekanisme motor listrik untuk aplikasi mesin — gambaran fungsional langkah demi langkah</h3></summary>
-
-  <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan motor listrik untuk aplikasi mesin — gambaran fungsional secara tepat dalam rangkaian sejarah perkembangan pemahaman tentang motor listrik untuk aplikasi mesin — gambaran fungsional. Pembaca dinyatakan tuntas bila sanggup memeriksa kewajaran hasil motor listrik untuk aplikasi mesin — gambaran fungsional dan menunjukkan letak kekeliruan pada pengerjaan yang sengaja dibuat menyimpang.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok mekanisme motor listrik untuk aplikasi mesin — gambaran fungsional langkah demi langkah dalam sejarah perkembangan pemahaman tentang motor listrik untuk aplikasi mesin — gambaran fungsional</li>
-    <li>Kerangka: strain gauge: faktor gauge ±2 untuk foil logam; dimensi hitung terkait: sinyal standar 4-20 mA kebal gangguan dan putus terdeteksi</li>
-    <li>Fokus bahasan: pengertian dan kedudukan pokok ini dalam babnya</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Definisi kerja yang dipakai sejak subbab ini: motor listrik untuk aplikasi mesin — gambaran fungsional dipahami mengikuti pakem kelompok Sensor dan Aktuator — encoder inkremental menghitung pulsa; absolut membaca kode posisi. Unsur istilah yang menyusunnya (motor listrik untuk aplikasi mesin — gambaran fungsional) diurai lebih dulu, sebab kekeliruan pada sejarah perkembangan pemahaman tentang motor listrik untuk aplikasi mesin — gambaran fungsional umumnya berawal dari istilah yang tertukar. Setiap lambang diperkenalkan bersama nama besaran dan satuannya, lalu dipertahankan maknanya sampai bab berakhir.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Prosedur pada motor listrik untuk aplikasi mesin — gambaran fungsional bertumpu pada pakem kelompok ini: strain gauge: faktor gauge ±2 untuk foil logam. Setiap pemakaiannya ditulis sebagai urutan langkah yang dapat diperiksa ulang oleh pembaca lain.</p>
-  <ul>
-    <li>Tulis ulang soal motor listrik untuk aplikasi mesin — gambaran fungsional dengan kalimat sendiri: apa datanya, apa yang dicari.</li>
-    <li>Periksa syarat berlakunya pakem pada data tersebut dan tuliskan alasan pemilihan kaidahnya di tepi pengerjaan.</li>
-    <li>Kerjakan substitusi tahap demi tahap tanpa melompat baris, jaga konsistensi satuan dan tanda pada setiap baris.</li>
-    <li>Tutup dengan uji balik: cocokkan hasil terhadap taksiran awal dan terhadap bunyi pertanyaan semula.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Satu contoh penuh membuka subbab ini: dari situasi sejarah perkembangan pemahaman tentang motor listrik untuk aplikasi mesin — gambaran fungsional diambil kasus yang memuat motor listrik untuk aplikasi mesin — gambaran fungsional, lalu motor listrik untuk aplikasi mesin — gambaran fungsional dikerjakan mengikuti pakem servo berumpan-balik tertutup; stepper umumnya terbuka sampai diperoleh hasil yang ditafsirkan maknanya dalam situasi tersebut.</p>
-  <ul>
-    <li>Latihan meniru: selesaikan kasus sejajar dengan mengganti data motor listrik untuk aplikasi mesin — gambaran fungsional dari contoh, tanpa mengubah urutan langkahnya.</li>
-    <li>Latihan mengubah: susun ulang kasusnya sehingga motor listrik untuk aplikasi mesin — gambaran fungsional harus dimulai dari besaran yang berbeda, dan jelaskan penyesuaian langkahnya.</li>
-    <li>Latihan menilai: bandingkan dua pengerjaan yang sama-sama sampai ke jawaban; tentukan mana yang alasannya sah dan tulis dasar penilaiannya.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Ruang lingkup subbab ini ialah pokok judulnya di dalam sejarah perkembangan pemahaman tentang motor listrik untuk aplikasi mesin — gambaran fungsional. Ruang subbab berikutnya ("Salah tafsir yang lazim mengenai motor listrik untuk aplikasi mesin — gambaran fungsional") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Sebagai subbab pembuka, motor listrik untuk aplikasi mesin — gambaran fungsional meletakkan bekal bagi seluruh rangkaian sejarah perkembangan pemahaman tentang motor listrik untuk aplikasi mesin — gambaran fungsional. Ke depan, hasilnya diteruskan ke "Salah tafsir yang lazim mengenai motor listrik untuk aplikasi mesin — gambaran fungsional", yang memakai pokok ini sebagai langkah awal pengerjaannya. Dalam susunan cabang Kontrol Mekatronika dan Robotika, subbab ini menempati simpul yang menghubungkan sejarah perkembangan pemahaman tentang motor listrik untuk aplikasi mesin — gambaran fungsional dengan pakem aktuator mengubah sinyal kendali menjadi gerak mekanik; menguasainya membuat pakem-pakem tetangga dalam bab ini terbaca sebagai satu kesatuan.</p>
+  <p>Melanjutkan pembahasan <em>Verifikasi parameter motor dan prosedur autotuning drive</em>, subbab ini menjadi fondasi langsung untuk <em>Pelumasan bantalan dan pencegahan arus poros</em>. <em>Sumber:</em> Bolton, W. (2019). <em>Mechatronics</em> (7th ed.). Pearson.</p>
 
   <h4>Kesalahan umum</h4>
-  <p>Pada motor listrik untuk aplikasi mesin — gambaran fungsional, kekeliruan khas pembaca adalah tertukar antara motor listrik untuk aplikasi mesin — gambaran fungsional dan pokok tetangga dalam bab yang sama, serta lalai menuliskan satuan atau tanda pada hasil antara. Karena itu subbab ini meletakkan dua pengerjaan berdampingan — yang keliru dan yang benar — dan meminta pembaca menemukan baris pertama yang menyimpang sebelum membaca perbaikannya.</p>
+  <p>Menunggu motor terbakar atau berbunyi keras baru mengambil data getaran pertama.</p>
 
   </details>
 
   <details>
-  <summary><h3>B. Salah tafsir yang lazim mengenai motor listrik untuk aplikasi mesin — gambaran fungsional</h3></summary>
+  <summary><h3>D. Pelumasan bantalan dan pencegahan arus poros</h3></summary>
 
+  <p><strong>Catatan:</strong> Lingkup subbab ini meninjau pelumasan bantalan dan pencegahan arus poros dalam konteks commissioning dan perawatan motor.</p>
   <p><strong>Brief:</strong></p>
 
   <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan motor listrik untuk aplikasi mesin — gambaran fungsional secara tepat dalam rangkaian sejarah perkembangan pemahaman tentang motor listrik untuk aplikasi mesin — gambaran fungsional. Tujuan ini terukur dari langkah tertulis yang lengkap pada soal setara mengenai motor listrik untuk aplikasi mesin — gambaran fungsional — bukan dari jawaban akhir yang ditebak tanpa alasan.</p>
+  <p>Pembaca mampu menjaga umur pakai bantalan melalui takaran pelumas tepat serta proteksi terhadap EDM.</p>
 
   <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok salah tafsir yang lazim mengenai motor listrik untuk aplikasi mesin — gambaran fungsional dalam sejarah perkembangan pemahaman tentang motor listrik untuk aplikasi mesin — gambaran fungsional</li>
-    <li>Kerangka: LVDT mengukur 0,25 mm sampai 250 mm tanpa gesekan inti; kerangka kerja terkait: strain gauge: faktor gauge ±2 untuk foil logam</li>
-    <li>Fokus bahasan: bagian pembentuknya beserta hubungan antarunsur</li>
-  </ul>
+  <ul><li>Pokok bahasan utama mengenai pelumasan bantalan dan pencegahan arus poros.</li><li>Verifikasi teknis: ikuti interval dan gram pelumas dari pelat nama motor.</li><li>Pencegahan kekeliruan: memompa gemuk hingga meluap ke dalam lilitan stator sehingga isolasi cepat rusak dan memerangkap panas.</li></ul>
 
   <h4>Definisi &amp; notasi</h4>
-  <p>Subbab ini membuka dengan menegaskan arti motor listrik untuk aplikasi mesin — gambaran fungsional sebagaimana dirumuskan pakem kelompok Sensor dan Aktuator: servo berumpan-balik tertutup; stepper umumnya terbuka. Unsur istilah yang menyusunnya (motor listrik untuk aplikasi mesin — gambaran fungsional) diurai lebih dulu, sebab kekeliruan pada sejarah perkembangan pemahaman tentang motor listrik untuk aplikasi mesin — gambaran fungsional umumnya berawal dari istilah yang tertukar. Setiap lambang diperkenalkan bersama nama besaran dan satuannya, lalu dipertahankan maknanya sampai bab berakhir.</p>
+  <p>Pelumasan berlebih (over-greasing) menaikkan suhu gesek dalam bantalan sama bahayanya dengan kurang pelumas.</p>
 
   <h4>Rumus &amp; prosedur</h4>
-  <p>Kaidah hitung yang mengatur motor listrik untuk aplikasi mesin — gambaran fungsional diringkas oleh pakem kelompok berikut: aktuator mengubah sinyal kendali menjadi gerak mekanik. Subbab ini menurunkan kaidah itu dari definisi, lalu memakainya dalam prosedur baku berikut.</p>
-  <ul>
-    <li>Berangkat dari definisi motor listrik untuk aplikasi mesin — gambaran fungsional pada label sebelumnya, tuliskan hubungan yang menghubungkan besaran diketahui dengan yang ditanyakan.</li>
-    <li>Susun data ke bentuk yang diminta kaidah (samakan satuan, rapikan tanda, kelompokkan suku sejenis bila ada).</li>
-    <li>Jalankan prosedur baris demi baris; di setiap pergantian baris, sebutkan kaidah yang dipakai agar pengerjaan dapat diaudit.</li>
-    <li>Nilai hasil dengan dua cara: taksiran kewajaran dan pengerjaan balik dari jawaban menuju data awal.</li>
-  </ul>
+  <p>1. Ikuti interval dan gram pelumas dari pelat nama motor; 2. Bersihkan nipel gemuk sebelum mengisi; 3. Untuk motor besar pada VFD, pertimbangkan cincin pentanahan poros (shaft grounding ring) guna mencegah erosi listrik (fluting).</p>
 
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh terpandu pada subbab ini menuntaskan satu kasus motor listrik untuk aplikasi mesin — gambaran fungsional dari awal sampai akhir: rumusan soal, penerapan pakem LVDT mengukur 0,25 mm sampai 250 mm tanpa gesekan inti pada motor listrik untuk aplikasi mesin — gambaran fungsional, sampai penafsiran hasil — setiap baris hitungan diberi keterangan kaidah yang sedang dipakai.</p>
-  <ul>
-    <li>Kerjakan soal dengan pola contoh tetapi data motor listrik untuk aplikasi mesin — gambaran fungsional yang baru; kunci hanya memuat hasil akhir, jadi langkah harus ditulis lengkap.</li>
-    <li>Buat satu soal setara tentang motor listrik untuk aplikasi mesin — gambaran fungsional dari konteks bab ini, tukarkan dengan pembaca lain, dan nilai pengerjaannya memakai daftar periksa subbab ini.</li>
-    <li>Tutup subbab dengan satu soal campuran yang memadukan subbab ini dengan subbab sebelumnya dalam bab yang sama.</li>
-  </ul>
+  <p>Bantalan motor VFD besar menunjukkan pola alur teratur (fluting) di lintasan bola saat dibongkar. Apa penyebab utamanya? <em>Kunci singkat:</em> Arus poros frekuensi tinggi (bearing current) dari tegangan mode bersama PWM.</p>
 
   <h4>Batas Cakupan</h4>
-  <p>Subbab ini hanya membahas pokok pada judulnya dalam sejarah perkembangan pemahaman tentang motor listrik untuk aplikasi mesin — gambaran fungsional. Ruang subbab sebelumnya ("Mekanisme motor listrik untuk aplikasi mesin — gambaran fungsional langkah demi langkah") dan subbab berikutnya ("Pertanyaan terbuka terkait motor listrik untuk aplikasi mesin — gambaran fungsional") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
+  <p>Tidak mencakup desain sistem pelumasan sentral otomatis pabrik.</p>
 
   <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Mekanisme motor listrik untuk aplikasi mesin — gambaran fungsional langkah demi langkah" sebagai bekal masuk; tanpa bekal itu, motor listrik untuk aplikasi mesin — gambaran fungsional kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Pertanyaan terbuka terkait motor listrik untuk aplikasi mesin — gambaran fungsional", yang memakai pokok ini sebagai langkah awal pengerjaannya. Kedudukan subbab ini pada cabang Kontrol Mekatronika dan Robotika ditopang oleh pakem karakteristik statis: linearitas, histeresis, resolusi, sensitivitas; dari simpul itulah jalur belajar diteruskan ke pokok lain yang memakai hasil motor listrik untuk aplikasi mesin — gambaran fungsional sebagai bahan mentahnya.</p>
+  <p>Melanjutkan pembahasan <em>Pengukuran suhu, arus fasa, dan getaran baseline</em>, subbab ini menjadi fondasi langsung untuk <em>Diagnostik cepat kerusakan umum di lapangan</em>. <em>Sumber:</em> Hughes, A., &amp; Drury, B. (2019). <em>Electric Motors and Drives</em> (5th ed.). Newnes.</p>
 
   <h4>Kesalahan umum</h4>
-  <p>Notasi pada motor listrik untuk aplikasi mesin — gambaran fungsional rawan disalahbaca ketika lambang yang sama dipakai untuk dua makna berbeda saat konteksnya bergeser di dalam sejarah perkembangan pemahaman tentang motor listrik untuk aplikasi mesin — gambaran fungsional. Subbab ini menegaskan kembali arti tiap lambang saat pertama muncul, menekankan pakem aktuator mengubah sinyal kendali menjadi gerak mekanik, dan menutup dengan daftar kekeliruan tulis yang wajib dihindari pembaca.</p>
+  <p>Memompa gemuk hingga meluap ke dalam lilitan stator sehingga isolasi cepat rusak dan memerangkap panas.</p>
 
   </details>
 
   <details>
-  <summary><h3>C. Pertanyaan terbuka terkait motor listrik untuk aplikasi mesin — gambaran fungsional</h3></summary>
+  <summary><h3>E. Diagnostik cepat kerusakan umum di lapangan</h3></summary>
 
+  <p><strong>Catatan:</strong> Lingkup subbab ini meninjau diagnostik cepat kerusakan umum di lapangan dalam konteks commissioning dan perawatan motor.</p>
   <p><strong>Brief:</strong></p>
 
   <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan motor listrik untuk aplikasi mesin — gambaran fungsional secara tepat dalam rangkaian sejarah perkembangan pemahaman tentang motor listrik untuk aplikasi mesin — gambaran fungsional. Pembaca dinyatakan tuntas bila sanggup memeriksa kewajaran hasil motor listrik untuk aplikasi mesin — gambaran fungsional dan menunjukkan letak kekeliruan pada pengerjaan yang sengaja dibuat menyimpang.</p>
+  <p>Pembaca mampu memetakan gejala alarm drive dan kelainan fisik ke langkah uji isolasi akar masalah.</p>
 
   <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok pertanyaan terbuka terkait motor listrik untuk aplikasi mesin — gambaran fungsional dalam sejarah perkembangan pemahaman tentang motor listrik untuk aplikasi mesin — gambaran fungsional</li>
-    <li>Kerangka: servo berumpan-balik tertutup; stepper umumnya terbuka; dimensi hitung terkait: aktuator mengubah sinyal kendali menjadi gerak mekanik</li>
-    <li>Fokus bahasan: pengertian dan kedudukan pokok ini dalam babnya</li>
-  </ul>
+  <ul><li>Pokok bahasan utama mengenai diagnostik cepat kerusakan umum di lapangan.</li><li>Verifikasi teknis: catat kode kesalahan aktif sebelum menekan reset.</li><li>Pencegahan kekeliruan: menekan tombol reset drive berulang kali tanpa mencari penyebab trip OC sehingga modul IGBT ikut rusak.</li></ul>
 
   <h4>Definisi &amp; notasi</h4>
-  <p>Definisi kerja yang dipakai sejak subbab ini: motor listrik untuk aplikasi mesin — gambaran fungsional dipahami mengikuti pakem kelompok Sensor dan Aktuator — strain gauge: faktor gauge ±2 untuk foil logam. Istilah penyusunnya — motor listrik untuk aplikasi mesin — gambaran fungsional — didefinisikan satu per satu sebelum dipakai, dan istilah yang mirip tetapi berlainan makna ditegaskan batasnya terhadap pokok tetangga di dalam sejarah perkembangan pemahaman tentang motor listrik untuk aplikasi mesin — gambaran fungsional. Notasi serta singkatan ditulis lengkap saat pertama kali muncul (nama besaran, simbol, dan satuannya bila ada), kemudian dipakai secara konsisten sampai akhir bab; lambang yang sama tidak dibiarkan bergeser arti antar subbab.</p>
+  <p>Klasifikasi gangguan: motor tidak mau berputar, trip overcurrent, trip overvoltage, overheat, dan suara abnormal.</p>
 
   <h4>Rumus &amp; prosedur</h4>
-  <p>Prosedur pada motor listrik untuk aplikasi mesin — gambaran fungsional bertumpu pada pakem kelompok ini: sinyal standar 4-20 mA kebal gangguan dan putus terdeteksi. Setiap pemakaiannya ditulis sebagai urutan langkah yang dapat diperiksa ulang oleh pembaca lain.</p>
-  <ul>
-    <li>Tulis ulang soal motor listrik untuk aplikasi mesin — gambaran fungsional dengan kalimat sendiri: apa datanya, apa yang dicari.</li>
-    <li>Periksa syarat berlakunya pakem pada data tersebut dan tuliskan alasan pemilihan kaidahnya di tepi pengerjaan.</li>
-    <li>Kerjakan substitusi tahap demi tahap tanpa melompat baris, jaga konsistensi satuan dan tanda pada setiap baris.</li>
-    <li>Tutup dengan uji balik: cocokkan hasil terhadap taksiran awal dan terhadap bunyi pertanyaan semula.</li>
-  </ul>
+  <p>1. Catat kode kesalahan aktif sebelum menekan reset; 2. Pisahkan antara masalah listrik (kabel, fasa, drive) dan mekanik (macet, kopling); 3. Ukur keseimbangan resistansi lilitan fasa-ke-fasa saat daya mati.</p>
 
   <h4>Contoh &amp; latihan</h4>
-  <p>Satu contoh penuh membuka subbab ini: dari situasi sejarah perkembangan pemahaman tentang motor listrik untuk aplikasi mesin — gambaran fungsional diambil kasus yang memuat motor listrik untuk aplikasi mesin — gambaran fungsional, lalu motor listrik untuk aplikasi mesin — gambaran fungsional dikerjakan mengikuti pakem aktuator mengubah sinyal kendali menjadi gerak mekanik sampai diperoleh hasil yang ditafsirkan maknanya dalam situasi tersebut.</p>
-  <ul>
-    <li>Latihan meniru: selesaikan kasus sejajar dengan mengganti data motor listrik untuk aplikasi mesin — gambaran fungsional dari contoh, tanpa mengubah urutan langkahnya.</li>
-    <li>Latihan mengubah: susun ulang kasusnya sehingga motor listrik untuk aplikasi mesin — gambaran fungsional harus dimulai dari besaran yang berbeda, dan jelaskan penyesuaian langkahnya.</li>
-    <li>Latihan menilai: bandingkan dua pengerjaan yang sama-sama sampai ke jawaban; tentukan mana yang alasannya sah dan tulis dasar penilaiannya.</li>
-  </ul>
+  <p>Drive langsung trip Overcurrent (OC) tepat saat perintah start diberikan. Urutan pemeriksaan cepat mana yang paling logis? <em>Kunci singkat:</em> Cek hubung singkat kabel motor/lilitan, lepas kopling untuk uji mekanik macet, lalu cek rem gagal melepas.</p>
 
   <h4>Batas Cakupan</h4>
-  <p>Ruang lingkup subbab ini ialah pokok judulnya di dalam sejarah perkembangan pemahaman tentang motor listrik untuk aplikasi mesin — gambaran fungsional. Ruang subbab sebelumnya ("Salah tafsir yang lazim mengenai motor listrik untuk aplikasi mesin — gambaran fungsional") dan subbab berikutnya ("Sejarah singkat pemahaman tentang motor listrik untuk aplikasi mesin — gambaran fungsional") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
+  <p>Tidak mencakup prosedur rewinding ulang kumparan stator di bengkel motor.</p>
 
   <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Salah tafsir yang lazim mengenai motor listrik untuk aplikasi mesin — gambaran fungsional" sebagai bekal masuk; tanpa bekal itu, motor listrik untuk aplikasi mesin — gambaran fungsional kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Sejarah singkat pemahaman tentang motor listrik untuk aplikasi mesin — gambaran fungsional", yang memakai pokok ini sebagai langkah awal pengerjaannya. Dalam susunan cabang Kontrol Mekatronika dan Robotika, subbab ini menempati simpul yang menghubungkan sejarah perkembangan pemahaman tentang motor listrik untuk aplikasi mesin — gambaran fungsional dengan pakem LVDT mengukur 0,25 mm sampai 250 mm tanpa gesekan inti; menguasainya membuat pakem-pakem tetangga dalam bab ini terbaca sebagai satu kesatuan.</p>
-
-  </details>
-
-  <details>
-  <summary><h3>D. Sejarah singkat pemahaman tentang motor listrik untuk aplikasi mesin — gambaran fungsional</h3></summary>
-
-  <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan motor listrik untuk aplikasi mesin — gambaran fungsional secara tepat dalam rangkaian sejarah perkembangan pemahaman tentang motor listrik untuk aplikasi mesin — gambaran fungsional. Tujuan ini terukur dari langkah tertulis yang lengkap pada soal setara mengenai motor listrik untuk aplikasi mesin — gambaran fungsional — bukan dari jawaban akhir yang ditebak tanpa alasan.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok sejarah singkat pemahaman tentang motor listrik untuk aplikasi mesin — gambaran fungsional dalam sejarah perkembangan pemahaman tentang motor listrik untuk aplikasi mesin — gambaran fungsional</li>
-    <li>Kerangka: sinyal standar 4-20 mA kebal gangguan dan putus terdeteksi; kerangka kerja terkait: encoder inkremental menghitung pulsa; absolut membaca kode posisi</li>
-    <li>Fokus bahasan: butir yang diteruskan dari pokok ini ke subbab berikutnya</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Pengertian pokok yang dikunci di subbab ini ialah motor listrik untuk aplikasi mesin — gambaran fungsional, dibaca persis dalam pakem kelompok Sensor dan Aktuator: aktuator mengubah sinyal kendali menjadi gerak mekanik. Pembaca dikenalkan pada kosakata pokoknya — motor listrik untuk aplikasi mesin — gambaran fungsional — beserta notasi penulisannya sebelum masuk ke pengerjaan. Bila satu lambang muncul dalam dua konteks di sejarah perkembangan pemahaman tentang motor listrik untuk aplikasi mesin — gambaran fungsional, perbedaannya ditandai secara eksplisit agar tidak terbawa keliru ke subbab berikutnya.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Rumus tumpuan subbab ini adalah pakem kelompok berikut: LVDT mengukur 0,25 mm sampai 250 mm tanpa gesekan inti. Hubungan itu dipakai hanya setelah syarat pada data terpenuhi, bukan dihafal lepas dari konteks motor listrik untuk aplikasi mesin — gambaran fungsional.</p>
-  <ul>
-    <li>Catat besaran yang diketahui dan yang ditanyakan pada motor listrik untuk aplikasi mesin — gambaran fungsional, lengkap dengan satuan dan tandanya.</li>
-    <li>Tentukan kaidah dari pakem di atas yang syaratnya cocok dengan data; bila syaratnya tidak terpenuhi, kembali ke definisi pada label sebelumnya.</li>
-    <li>Ganti nilai ke dalam rumus selangkah demi selangkah — satu baris untuk satu operasi — supaya titik kekeliruan mudah dilacak.</li>
-    <li>Periksa hasil dengan taksiran kasar dan dengan memasukkannya kembali ke hubungan awal; hasil baru diterima bila kedua pemeriksaan itu lolos.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Contoh yang dikerjakan sampai tuntas memakai sebuah soal terstruktur tentang sejarah perkembangan pemahaman tentang motor listrik untuk aplikasi mesin — gambaran fungsional yang memuat motor listrik untuk aplikasi mesin — gambaran fungsional: diketahui dan ditanyakan ditulis lebih dulu, pakem encoder inkremental menghitung pulsa; absolut membaca kode posisi diterapkan pada motor listrik untuk aplikasi mesin — gambaran fungsional baris demi baris disertai alasan tiap langkah, dan hasil akhirnya ditafsirkan kembali ke bunyi soal — tidak berhenti pada angka.</p>
-  <ul>
-    <li>Soal tiruan: kerjakan kembali contoh dengan data pada motor listrik untuk aplikasi mesin — gambaran fungsional diganti; selesaikan sebelum membuka pembahasan.</li>
-    <li>Soal ubahan: tukar besaran yang ditanyakan pada motor listrik untuk aplikasi mesin — gambaran fungsional, lalu tunjukkan langkah mana yang berubah karenanya.</li>
-    <li>Soal penalaran: periksa pengerjaan teman yang disediakan di subbab ini, temukan baris pertamanya yang keliru, dan perbaiki dengan alasan tertulis.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Ruang lingkup subbab ini ialah pokok judulnya di dalam sejarah perkembangan pemahaman tentang motor listrik untuk aplikasi mesin — gambaran fungsional. Ruang subbab sebelumnya ("Pertanyaan terbuka terkait motor listrik untuk aplikasi mesin — gambaran fungsional") dan subbab berikutnya ("Perbandingan dengan pendekatan lain dalam motor listrik untuk aplikasi mesin — gambaran fungsional") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Pertanyaan terbuka terkait motor listrik untuk aplikasi mesin — gambaran fungsional" sebagai bekal masuk; tanpa bekal itu, motor listrik untuk aplikasi mesin — gambaran fungsional kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Perbandingan dengan pendekatan lain dalam motor listrik untuk aplikasi mesin — gambaran fungsional", yang memakai pokok ini sebagai langkah awal pengerjaannya. Pada peta cabang Kontrol Mekatronika dan Robotika, pokok ini bertumpu pada pakem servo berumpan-balik tertutup; stepper umumnya terbuka dan menjadi prasyarat membaca pakem lain dalam bab yang sama.</p>
-
-  </details>
-
-  <details>
-  <summary><h3>E. Perbandingan dengan pendekatan lain dalam motor listrik untuk aplikasi mesin — gambaran fungsional</h3></summary>
-
-  <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan motor listrik untuk aplikasi mesin — gambaran fungsional secara tepat dalam rangkaian sejarah perkembangan pemahaman tentang motor listrik untuk aplikasi mesin — gambaran fungsional. Pembaca dinyatakan tuntas bila sanggup memeriksa kewajaran hasil motor listrik untuk aplikasi mesin — gambaran fungsional dan menunjukkan letak kekeliruan pada pengerjaan yang sengaja dibuat menyimpang.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok perbandingan dengan pendekatan lain dalam motor listrik untuk aplikasi mesin — gambaran fungsional dalam sejarah perkembangan pemahaman tentang motor listrik untuk aplikasi mesin — gambaran fungsional</li>
-    <li>Kerangka: LVDT mengukur 0,25 mm sampai 250 mm tanpa gesekan inti; dimensi hitung terkait: RTD Pt100 linear; termokopel berjangkauan suhu lebih lebar</li>
-    <li>Fokus bahasan: kesalahan tafsir yang paling sering muncul pada pokok ini</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Subbab ini membuka dengan menegaskan arti motor listrik untuk aplikasi mesin — gambaran fungsional sebagaimana dirumuskan pakem kelompok Sensor dan Aktuator: aktuator mengubah sinyal kendali menjadi gerak mekanik. Pembaca dikenalkan pada kosakata pokoknya — motor listrik untuk aplikasi mesin — gambaran fungsional — beserta notasi penulisannya sebelum masuk ke pengerjaan. Bila satu lambang muncul dalam dua konteks di sejarah perkembangan pemahaman tentang motor listrik untuk aplikasi mesin — gambaran fungsional, perbedaannya ditandai secara eksplisit agar tidak terbawa keliru ke subbab berikutnya.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Kaidah hitung yang mengatur motor listrik untuk aplikasi mesin — gambaran fungsional diringkas oleh pakem kelompok berikut: servo berumpan-balik tertutup; stepper umumnya terbuka. Subbab ini menurunkan kaidah itu dari definisi, lalu memakainya dalam prosedur baku berikut.</p>
-  <ul>
-    <li>Berangkat dari definisi motor listrik untuk aplikasi mesin — gambaran fungsional pada label sebelumnya, tuliskan hubungan yang menghubungkan besaran diketahui dengan yang ditanyakan.</li>
-    <li>Susun data ke bentuk yang diminta kaidah (samakan satuan, rapikan tanda, kelompokkan suku sejenis bila ada).</li>
-    <li>Jalankan prosedur baris demi baris; di setiap pergantian baris, sebutkan kaidah yang dipakai agar pengerjaan dapat diaudit.</li>
-    <li>Nilai hasil dengan dua cara: taksiran kewajaran dan pengerjaan balik dari jawaban menuju data awal.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Contoh terpandu pada subbab ini menuntaskan satu kasus motor listrik untuk aplikasi mesin — gambaran fungsional dari awal sampai akhir: rumusan soal, penerapan pakem strain gauge: faktor gauge ±2 untuk foil logam pada motor listrik untuk aplikasi mesin — gambaran fungsional, sampai penafsiran hasil — setiap baris hitungan diberi keterangan kaidah yang sedang dipakai.</p>
-  <ul>
-    <li>Kerjakan soal dengan pola contoh tetapi data motor listrik untuk aplikasi mesin — gambaran fungsional yang baru; kunci hanya memuat hasil akhir, jadi langkah harus ditulis lengkap.</li>
-    <li>Buat satu soal setara tentang motor listrik untuk aplikasi mesin — gambaran fungsional dari konteks bab ini, tukarkan dengan pembaca lain, dan nilai pengerjaannya memakai daftar periksa subbab ini.</li>
-    <li>Tutup subbab dengan satu soal campuran yang memadukan subbab ini dengan subbab sebelumnya dalam bab yang sama.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Ruang lingkup subbab ini ialah pokok judulnya di dalam sejarah perkembangan pemahaman tentang motor listrik untuk aplikasi mesin — gambaran fungsional. Ruang subbab sebelumnya ("Sejarah singkat pemahaman tentang motor listrik untuk aplikasi mesin — gambaran fungsional") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Sejarah singkat pemahaman tentang motor listrik untuk aplikasi mesin — gambaran fungsional" sebagai bekal masuk; tanpa bekal itu, motor listrik untuk aplikasi mesin — gambaran fungsional kehilangan titik berangkatnya. Sebagai subbab penutup bab, pokok ini merangkum bekal sejarah perkembangan pemahaman tentang motor listrik untuk aplikasi mesin — gambaran fungsional untuk dipakai pada bab berikutnya, "Teknik analisis terkait pemilihan dalam keluarga motor listrik (stepper versus servo". Kedudukan subbab ini pada cabang Kontrol Mekatronika dan Robotika ditopang oleh pakem LVDT mengukur 0,25 mm sampai 250 mm tanpa gesekan inti; dari simpul itulah jalur belajar diteruskan ke pokok lain yang memakai hasil motor listrik untuk aplikasi mesin — gambaran fungsional sebagai bahan mentahnya.</p>
-
-  </details>
-
-</details>
-
-<details>
-<summary><h2>Bab 20: Teknik analisis terkait pemilihan dalam keluarga motor listrik (stepper versus servo</h2></summary>
-
-<p><em>Konteks bab:</em> Bab ini berada dalam buku "Motor Listrik untuk Mesin: AC, BLDC, Servo, dan Stepper" (Bidang Teknik Mesin, cabang Kontrol Mekatronika dan Robotika, kelompok Sensor dan Aktuator). Isi bab bergerak melalui pengertian pemilihan dalam keluarga motor listrik (stepper versus servo dan kedudukannya dalam bab ini; Bukti, data, dan contoh pendukung pemilihan dalam keluarga motor listrik (stepper versus servo; Penerapan pemilihan dalam keluarga motor listrik (stepper versus servo pada kasus nyata; Pertanyaan terbuka terkait pemilihan dalam keluarga motor listrik (stepper versus servo. Uraian lengkapnya mengikuti Batas Cakupan buku yang tertulis pada awal berkas, dengan teknik analisis terkait pemilihan dalam keluarga motor listrik (stepper versus servo sebagai benang merah bahasannya.</p>
-
-  <details>
-  <summary><h3>A. Pengertian pemilihan dalam keluarga motor listrik (stepper versus servo dan kedudukannya dalam bab ini</h3></summary>
-
-  <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan pemilihan dalam keluarga motor listrik (stepper versus servo secara tepat dalam rangkaian teknik analisis terkait pemilihan dalam keluarga motor listrik (stepper versus servo. Pada akhir subbab, pembaca sanggup membedakan pemilihan dalam keluarga motor listrik (stepper versus servo dari pokok tetangga dalam bab yang sama dan memilih pendekatan yang tepat untuk masing-masing di dalam teknik analisis terkait pemilihan dalam keluarga motor listrik (stepper versus servo.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok pengertian pemilihan dalam keluarga motor listrik (stepper versus servo dalam teknik analisis terkait pemilihan dalam keluarga motor listrik (stepper versus servo</li>
-    <li>Pokok kedudukannya dalam bab ini pada subbab ini</li>
-    <li>Kerangka: servo berumpan-balik tertutup; stepper umumnya terbuka; dimensi hitung terkait: sinyal standar 4-20 mA kebal gangguan dan putus terdeteksi</li>
-    <li>Fokus bahasan: cara memeriksa kebenaran hasil pada pokok ini</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Definisi kerja yang dipakai sejak subbab ini: pemilihan dalam keluarga motor listrik (stepper versus servo dipahami mengikuti pakem kelompok Sensor dan Aktuator — servo berumpan-balik tertutup; stepper umumnya terbuka. Unsur istilah yang menyusunnya (pemilihan dalam keluarga motor listrik (stepper versus servo) diurai lebih dulu, sebab kekeliruan pada teknik analisis terkait pemilihan dalam keluarga motor listrik (stepper versus servo umumnya berawal dari istilah yang tertukar. Setiap lambang diperkenalkan bersama nama besaran dan satuannya, lalu dipertahankan maknanya sampai bab berakhir.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Prosedur pada pemilihan dalam keluarga motor listrik (stepper versus servo bertumpu pada pakem kelompok ini: RTD Pt100 linear; termokopel berjangkauan suhu lebih lebar. Setiap pemakaiannya ditulis sebagai urutan langkah yang dapat diperiksa ulang oleh pembaca lain.</p>
-  <ul>
-    <li>Tulis ulang soal pemilihan dalam keluarga motor listrik (stepper versus servo dengan kalimat sendiri: apa datanya, apa yang dicari.</li>
-    <li>Periksa syarat berlakunya pakem pada data tersebut dan tuliskan alasan pemilihan kaidahnya di tepi pengerjaan.</li>
-    <li>Kerjakan substitusi tahap demi tahap tanpa melompat baris, jaga konsistensi satuan dan tanda pada setiap baris.</li>
-    <li>Tutup dengan uji balik: cocokkan hasil terhadap taksiran awal dan terhadap bunyi pertanyaan semula.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Satu contoh penuh membuka subbab ini: dari situasi teknik analisis terkait pemilihan dalam keluarga motor listrik (stepper versus servo diambil kasus yang memuat pemilihan dalam keluarga motor listrik (stepper versus servo, lalu pemilihan dalam keluarga motor listrik (stepper versus servo dikerjakan mengikuti pakem sinyal standar 4-20 mA kebal gangguan dan putus terdeteksi sampai diperoleh hasil yang ditafsirkan maknanya dalam situasi tersebut.</p>
-  <ul>
-    <li>Latihan meniru: selesaikan kasus sejajar dengan mengganti data pemilihan dalam keluarga motor listrik (stepper versus servo dari contoh, tanpa mengubah urutan langkahnya.</li>
-    <li>Latihan mengubah: susun ulang kasusnya sehingga pemilihan dalam keluarga motor listrik (stepper versus servo harus dimulai dari besaran yang berbeda, dan jelaskan penyesuaian langkahnya.</li>
-    <li>Latihan menilai: bandingkan dua pengerjaan yang sama-sama sampai ke jawaban; tentukan mana yang alasannya sah dan tulis dasar penilaiannya.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Ruang lingkup subbab ini ialah pokok judulnya di dalam teknik analisis terkait pemilihan dalam keluarga motor listrik (stepper versus servo. Ruang subbab berikutnya ("Bukti, data, dan contoh pendukung pemilihan dalam keluarga motor listrik (stepper versus servo") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Sebagai subbab pembuka, pemilihan dalam keluarga motor listrik (stepper versus servo meletakkan bekal bagi seluruh rangkaian teknik analisis terkait pemilihan dalam keluarga motor listrik (stepper versus servo. Ke depan, hasilnya diteruskan ke "Bukti, data, dan contoh pendukung pemilihan dalam keluarga motor listrik (stepper versus servo", yang memakai pokok ini sebagai langkah awal pengerjaannya. Dalam susunan cabang Kontrol Mekatronika dan Robotika, subbab ini menempati simpul yang menghubungkan teknik analisis terkait pemilihan dalam keluarga motor listrik (stepper versus servo dengan pakem karakteristik statis: linearitas, histeresis, resolusi, sensitivitas; menguasainya membuat pakem-pakem tetangga dalam bab ini terbaca sebagai satu kesatuan.</p>
-
-  </details>
-
-  <details>
-  <summary><h3>B. Bukti, data, dan contoh pendukung pemilihan dalam keluarga motor listrik (stepper versus servo</h3></summary>
-
-  <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan pemilihan dalam keluarga motor listrik (stepper versus servo secara tepat dalam rangkaian teknik analisis terkait pemilihan dalam keluarga motor listrik (stepper versus servo. Tujuan ini terukur dari langkah tertulis yang lengkap pada soal setara mengenai pemilihan dalam keluarga motor listrik (stepper versus servo — bukan dari jawaban akhir yang ditebak tanpa alasan.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok bukti dalam teknik analisis terkait pemilihan dalam keluarga motor listrik (stepper versus servo</li>
-    <li>Pokok data pada subbab ini</li>
-    <li>Pokok dan contoh pendukung pemilihan dalam keluarga motor listrik (stepper versus servo pada subbab ini</li>
-    <li>Kerangka: encoder inkremental menghitung pulsa; absolut membaca kode posisi; dimensi hitung terkait: LVDT mengukur 0,25 mm sampai 250 mm tanpa gesekan inti</li>
-    <li>Fokus bahasan: penerapannya pada contoh dalam bab yang sama</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Subbab ini membuka dengan menegaskan arti pemilihan dalam keluarga motor listrik (stepper versus servo sebagaimana dirumuskan pakem kelompok Sensor dan Aktuator: servo berumpan-balik tertutup; stepper umumnya terbuka. Unsur istilah yang menyusunnya (pemilihan dalam keluarga motor listrik (stepper versus servo) diurai lebih dulu, sebab kekeliruan pada teknik analisis terkait pemilihan dalam keluarga motor listrik (stepper versus servo umumnya berawal dari istilah yang tertukar. Setiap lambang diperkenalkan bersama nama besaran dan satuannya, lalu dipertahankan maknanya sampai bab berakhir.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Kaidah hitung yang mengatur pemilihan dalam keluarga motor listrik (stepper versus servo diringkas oleh pakem kelompok berikut: karakteristik statis: linearitas, histeresis, resolusi, sensitivitas. Subbab ini menurunkan kaidah itu dari definisi, lalu memakainya dalam prosedur baku berikut.</p>
-  <ul>
-    <li>Berangkat dari definisi pemilihan dalam keluarga motor listrik (stepper versus servo pada label sebelumnya, tuliskan hubungan yang menghubungkan besaran diketahui dengan yang ditanyakan.</li>
-    <li>Susun data ke bentuk yang diminta kaidah (samakan satuan, rapikan tanda, kelompokkan suku sejenis bila ada).</li>
-    <li>Jalankan prosedur baris demi baris; di setiap pergantian baris, sebutkan kaidah yang dipakai agar pengerjaan dapat diaudit.</li>
-    <li>Nilai hasil dengan dua cara: taksiran kewajaran dan pengerjaan balik dari jawaban menuju data awal.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Contoh terpandu pada subbab ini menuntaskan satu kasus pemilihan dalam keluarga motor listrik (stepper versus servo dari awal sampai akhir: rumusan soal, penerapan pakem strain gauge: faktor gauge ±2 untuk foil logam pada pemilihan dalam keluarga motor listrik (stepper versus servo, sampai penafsiran hasil — setiap baris hitungan diberi keterangan kaidah yang sedang dipakai.</p>
-  <ul>
-    <li>Kerjakan soal dengan pola contoh tetapi data pemilihan dalam keluarga motor listrik (stepper versus servo yang baru; kunci hanya memuat hasil akhir, jadi langkah harus ditulis lengkap.</li>
-    <li>Buat satu soal setara tentang pemilihan dalam keluarga motor listrik (stepper versus servo dari konteks bab ini, tukarkan dengan pembaca lain, dan nilai pengerjaannya memakai daftar periksa subbab ini.</li>
-    <li>Tutup subbab dengan satu soal campuran yang memadukan subbab ini dengan subbab sebelumnya dalam bab yang sama.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Ruang lingkup subbab ini ialah pokok judulnya di dalam teknik analisis terkait pemilihan dalam keluarga motor listrik (stepper versus servo. Ruang subbab sebelumnya ("Pengertian pemilihan dalam keluarga motor listrik (stepper versus servo dan kedudukannya dalam bab ini") dan subbab berikutnya ("Penerapan pemilihan dalam keluarga motor listrik (stepper versus servo pada kasus nyata") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Pengertian pemilihan dalam keluarga motor listrik (stepper versus servo dan kedudukannya dalam bab ini" sebagai bekal masuk; tanpa bekal itu, pemilihan dalam keluarga motor listrik (stepper versus servo kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Penerapan pemilihan dalam keluarga motor listrik (stepper versus servo pada kasus nyata", yang memakai pokok ini sebagai langkah awal pengerjaannya. Kedudukan subbab ini pada cabang Kontrol Mekatronika dan Robotika ditopang oleh pakem sinyal standar 4-20 mA kebal gangguan dan putus terdeteksi; dari simpul itulah jalur belajar diteruskan ke pokok lain yang memakai hasil pemilihan dalam keluarga motor listrik (stepper versus servo sebagai bahan mentahnya.</p>
-
-  </details>
-
-  <details>
-  <summary><h3>C. Penerapan pemilihan dalam keluarga motor listrik (stepper versus servo pada kasus nyata</h3></summary>
-
-  <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan pemilihan dalam keluarga motor listrik (stepper versus servo secara tepat dalam rangkaian teknik analisis terkait pemilihan dalam keluarga motor listrik (stepper versus servo. Pada akhir subbab, pembaca sanggup membedakan pemilihan dalam keluarga motor listrik (stepper versus servo dari pokok tetangga dalam bab yang sama dan memilih pendekatan yang tepat untuk masing-masing di dalam teknik analisis terkait pemilihan dalam keluarga motor listrik (stepper versus servo.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok penerapan pemilihan dalam keluarga motor listrik (stepper versus servo pada kasus nyata dalam teknik analisis terkait pemilihan dalam keluarga motor listrik (stepper versus servo</li>
-    <li>Kerangka: encoder inkremental menghitung pulsa; absolut membaca kode posisi; kerangka kerja terkait: servo berumpan-balik tertutup; stepper umumnya terbuka</li>
-    <li>Fokus bahasan: kesalahan tafsir yang paling sering muncul pada pokok ini</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Definisi kerja yang dipakai sejak subbab ini: pemilihan dalam keluarga motor listrik (stepper versus servo dipahami mengikuti pakem kelompok Sensor dan Aktuator — servo berumpan-balik tertutup; stepper umumnya terbuka. Istilah penyusunnya — pemilihan dalam keluarga motor listrik (stepper versus servo — didefinisikan satu per satu sebelum dipakai, dan istilah yang mirip tetapi berlainan makna ditegaskan batasnya terhadap pokok tetangga di dalam teknik analisis terkait pemilihan dalam keluarga motor listrik (stepper versus servo. Notasi serta singkatan ditulis lengkap saat pertama kali muncul (nama besaran, simbol, dan satuannya bila ada), kemudian dipakai secara konsisten sampai akhir bab; lambang yang sama tidak dibiarkan bergeser arti antar subbab.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Prosedur pada pemilihan dalam keluarga motor listrik (stepper versus servo bertumpu pada pakem kelompok ini: encoder inkremental menghitung pulsa; absolut membaca kode posisi. Setiap pemakaiannya ditulis sebagai urutan langkah yang dapat diperiksa ulang oleh pembaca lain.</p>
-  <ul>
-    <li>Tulis ulang soal pemilihan dalam keluarga motor listrik (stepper versus servo dengan kalimat sendiri: apa datanya, apa yang dicari.</li>
-    <li>Periksa syarat berlakunya pakem pada data tersebut dan tuliskan alasan pemilihan kaidahnya di tepi pengerjaan.</li>
-    <li>Kerjakan substitusi tahap demi tahap tanpa melompat baris, jaga konsistensi satuan dan tanda pada setiap baris.</li>
-    <li>Tutup dengan uji balik: cocokkan hasil terhadap taksiran awal dan terhadap bunyi pertanyaan semula.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Satu contoh penuh membuka subbab ini: dari situasi teknik analisis terkait pemilihan dalam keluarga motor listrik (stepper versus servo diambil kasus yang memuat pemilihan dalam keluarga motor listrik (stepper versus servo, lalu pemilihan dalam keluarga motor listrik (stepper versus servo dikerjakan mengikuti pakem LVDT mengukur 0,25 mm sampai 250 mm tanpa gesekan inti sampai diperoleh hasil yang ditafsirkan maknanya dalam situasi tersebut.</p>
-  <ul>
-    <li>Latihan meniru: selesaikan kasus sejajar dengan mengganti data pemilihan dalam keluarga motor listrik (stepper versus servo dari contoh, tanpa mengubah urutan langkahnya.</li>
-    <li>Latihan mengubah: susun ulang kasusnya sehingga pemilihan dalam keluarga motor listrik (stepper versus servo harus dimulai dari besaran yang berbeda, dan jelaskan penyesuaian langkahnya.</li>
-    <li>Latihan menilai: bandingkan dua pengerjaan yang sama-sama sampai ke jawaban; tentukan mana yang alasannya sah dan tulis dasar penilaiannya.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Ruang lingkup subbab ini ialah pokok judulnya di dalam teknik analisis terkait pemilihan dalam keluarga motor listrik (stepper versus servo. Ruang subbab sebelumnya ("Bukti, data, dan contoh pendukung pemilihan dalam keluarga motor listrik (stepper versus servo") dan subbab berikutnya ("Pertanyaan terbuka terkait pemilihan dalam keluarga motor listrik (stepper versus servo") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Bukti, data, dan contoh pendukung pemilihan dalam keluarga motor listrik (stepper versus servo" sebagai bekal masuk; tanpa bekal itu, pemilihan dalam keluarga motor listrik (stepper versus servo kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Pertanyaan terbuka terkait pemilihan dalam keluarga motor listrik (stepper versus servo", yang memakai pokok ini sebagai langkah awal pengerjaannya. Dalam susunan cabang Kontrol Mekatronika dan Robotika, subbab ini menempati simpul yang menghubungkan teknik analisis terkait pemilihan dalam keluarga motor listrik (stepper versus servo dengan pakem strain gauge: faktor gauge ±2 untuk foil logam; menguasainya membuat pakem-pakem tetangga dalam bab ini terbaca sebagai satu kesatuan.</p>
+  <p>Melanjutkan pembahasan <em>Pelumasan bantalan dan pencegahan arus poros</em>, subbab ini menjadi fondasi langsung untuk <em>Penyusunan jadwal pemeliharaan preventif tahunan</em>. <em>Sumber:</em> Bolton, W. (2019). <em>Mechatronics</em> (7th ed.). Pearson.</p>
 
   <h4>Kesalahan umum</h4>
-  <p>Pada pemilihan dalam keluarga motor listrik (stepper versus servo, kekeliruan khas pembaca adalah tertukar antara pemilihan dalam keluarga motor listrik (stepper versus servo dan pokok tetangga dalam bab yang sama, serta lalai menuliskan satuan atau tanda pada hasil antara. Karena itu subbab ini meletakkan dua pengerjaan berdampingan — yang keliru dan yang benar — dan meminta pembaca menemukan baris pertama yang menyimpang sebelum membaca perbaikannya.</p>
+  <p>Menekan tombol reset drive berulang kali tanpa mencari penyebab trip OC sehingga modul IGBT ikut rusak.</p>
 
   </details>
 
   <details>
-  <summary><h3>D. Pertanyaan terbuka terkait pemilihan dalam keluarga motor listrik (stepper versus servo</h3></summary>
+  <summary><h3>F. Penyusunan jadwal pemeliharaan preventif tahunan</h3></summary>
 
+  <p><strong>Catatan:</strong> Lingkup subbab ini meninjau penyusunan jadwal pemeliharaan preventif tahunan dalam konteks commissioning dan perawatan motor.</p>
   <p><strong>Brief:</strong></p>
 
   <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan pemilihan dalam keluarga motor listrik (stepper versus servo secara tepat dalam rangkaian teknik analisis terkait pemilihan dalam keluarga motor listrik (stepper versus servo. Pembaca dinyatakan tuntas bila sanggup memeriksa kewajaran hasil pemilihan dalam keluarga motor listrik (stepper versus servo dan menunjukkan letak kekeliruan pada pengerjaan yang sengaja dibuat menyimpang.</p>
+  <p>Pembaca mampu merangkum kegiatan inspeksi berkala untuk menjaga keandalan sistem penggerak mesin.</p>
 
   <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok pertanyaan terbuka terkait pemilihan dalam keluarga motor listrik (stepper versus servo dalam teknik analisis terkait pemilihan dalam keluarga motor listrik (stepper versus servo</li>
-    <li>Kerangka: strain gauge: faktor gauge ±2 untuk foil logam; kerangka kerja terkait: aktuator mengubah sinyal kendali menjadi gerak mekanik</li>
-    <li>Fokus bahasan: bagian pembentuknya beserta hubungan antarunsur</li>
-  </ul>
+  <ul><li>Pokok bahasan utama mengenai penyusunan jadwal pemeliharaan preventif tahunan.</li><li>Verifikasi teknis: tetapkan daftar tugas singkat sesuai kekritisan lini produksi.</li><li>Pencegahan kekeliruan: membuat jadwal perawatan identik untuk motor penggerak utama kritis dan kipas cadangan yang jarang menyala.</li></ul>
 
   <h4>Definisi &amp; notasi</h4>
-  <p>Pengertian pokok yang dikunci di subbab ini ialah pemilihan dalam keluarga motor listrik (stepper versus servo, dibaca persis dalam pakem kelompok Sensor dan Aktuator: servo berumpan-balik tertutup; stepper umumnya terbuka. Pembaca dikenalkan pada kosakata pokoknya — pemilihan dalam keluarga motor listrik (stepper versus servo — beserta notasi penulisannya sebelum masuk ke pengerjaan. Bila satu lambang muncul dalam dua konteks di teknik analisis terkait pemilihan dalam keluarga motor listrik (stepper versus servo, perbedaannya ditandai secara eksplisit agar tidak terbawa keliru ke subbab berikutnya.</p>
+  <p>Frekuensi tugas: harian (suara/alarm), bulanan (kebersihan filter/sirip), semesteran (kencangkan terminal/suhu), tahunan (insulasi/alignment).</p>
 
   <h4>Rumus &amp; prosedur</h4>
-  <p>Rumus tumpuan subbab ini adalah pakem kelompok berikut: karakteristik statis: linearitas, histeresis, resolusi, sensitivitas. Hubungan itu dipakai hanya setelah syarat pada data terpenuhi, bukan dihafal lepas dari konteks pemilihan dalam keluarga motor listrik (stepper versus servo.</p>
-  <ul>
-    <li>Catat besaran yang diketahui dan yang ditanyakan pada pemilihan dalam keluarga motor listrik (stepper versus servo, lengkap dengan satuan dan tandanya.</li>
-    <li>Tentukan kaidah dari pakem di atas yang syaratnya cocok dengan data; bila syaratnya tidak terpenuhi, kembali ke definisi pada label sebelumnya.</li>
-    <li>Ganti nilai ke dalam rumus selangkah demi selangkah — satu baris untuk satu operasi — supaya titik kekeliruan mudah dilacak.</li>
-    <li>Periksa hasil dengan taksiran kasar dan dengan memasukkannya kembali ke hubungan awal; hasil baru diterima bila kedua pemeriksaan itu lolos.</li>
-  </ul>
+  <p>1. Tetapkan daftar tugas singkat sesuai kekritisan lini produksi; 2. Kaitkan tiap tugas dengan alat ukur dan batas penerimaan jelas; 3. Tinjau ulang riwayat alarm setahun sekali untuk perbaikan desain permanen.</p>
 
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh yang dikerjakan sampai tuntas memakai sebuah soal terstruktur tentang teknik analisis terkait pemilihan dalam keluarga motor listrik (stepper versus servo yang memuat pemilihan dalam keluarga motor listrik (stepper versus servo: diketahui dan ditanyakan ditulis lebih dulu, pakem sinyal standar 4-20 mA kebal gangguan dan putus terdeteksi diterapkan pada pemilihan dalam keluarga motor listrik (stepper versus servo baris demi baris disertai alasan tiap langkah, dan hasil akhirnya ditafsirkan kembali ke bunyi soal — tidak berhenti pada angka.</p>
-  <ul>
-    <li>Soal tiruan: kerjakan kembali contoh dengan data pada pemilihan dalam keluarga motor listrik (stepper versus servo diganti; selesaikan sebelum membuka pembahasan.</li>
-    <li>Soal ubahan: tukar besaran yang ditanyakan pada pemilihan dalam keluarga motor listrik (stepper versus servo, lalu tunjukkan langkah mana yang berubah karenanya.</li>
-    <li>Soal penalaran: periksa pengerjaan teman yang disediakan di subbab ini, temukan baris pertamanya yang keliru, dan perbaiki dengan alasan tertulis.</li>
-  </ul>
+  <p>Mengapa pengencangan ulang baut terminal daya di dalam panel perlu dilakukan berkala setelah pemasangan baru? <em>Kunci singkat:</em> Siklus panas-dingin dan getaran melonggarkan koneksi sehingga memicu resistansi kontak tinggi dan panas lokal.</p>
 
   <h4>Batas Cakupan</h4>
-  <p>Ruang lingkup subbab ini ialah pokok judulnya di dalam teknik analisis terkait pemilihan dalam keluarga motor listrik (stepper versus servo. Ruang subbab sebelumnya ("Penerapan pemilihan dalam keluarga motor listrik (stepper versus servo pada kasus nyata") dan subbab berikutnya ("Sejarah singkat pemahaman tentang pemilihan dalam keluarga motor listrik (stepper versus servo") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
+  <p>Tidak mencakup implementasi perangkat lunak CMMS perusahaan penuh.</p>
 
   <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Penerapan pemilihan dalam keluarga motor listrik (stepper versus servo pada kasus nyata" sebagai bekal masuk; tanpa bekal itu, pemilihan dalam keluarga motor listrik (stepper versus servo kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Sejarah singkat pemahaman tentang pemilihan dalam keluarga motor listrik (stepper versus servo", yang memakai pokok ini sebagai langkah awal pengerjaannya. Pada peta cabang Kontrol Mekatronika dan Robotika, pokok ini bertumpu pada pakem strain gauge: faktor gauge ±2 untuk foil logam dan menjadi prasyarat membaca pakem lain dalam bab yang sama.</p>
-
-  </details>
-
-  <details>
-  <summary><h3>E. Sejarah singkat pemahaman tentang pemilihan dalam keluarga motor listrik (stepper versus servo</h3></summary>
-
-  <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan pemilihan dalam keluarga motor listrik (stepper versus servo secara tepat dalam rangkaian teknik analisis terkait pemilihan dalam keluarga motor listrik (stepper versus servo. Pembaca dinyatakan tuntas bila sanggup memeriksa kewajaran hasil pemilihan dalam keluarga motor listrik (stepper versus servo dan menunjukkan letak kekeliruan pada pengerjaan yang sengaja dibuat menyimpang.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok sejarah singkat pemahaman tentang pemilihan dalam keluarga motor listrik (stepper versus servo dalam teknik analisis terkait pemilihan dalam keluarga motor listrik (stepper versus servo</li>
-    <li>Kerangka: RTD Pt100 linear; termokopel berjangkauan suhu lebih lebar; kerangka kerja terkait: servo berumpan-balik tertutup; stepper umumnya terbuka</li>
-    <li>Fokus bahasan: butir yang diteruskan dari pokok ini ke subbab berikutnya</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Pengertian pokok yang dikunci di subbab ini ialah pemilihan dalam keluarga motor listrik (stepper versus servo, dibaca persis dalam pakem kelompok Sensor dan Aktuator: servo berumpan-balik tertutup; stepper umumnya terbuka. Pembaca dikenalkan pada kosakata pokoknya — pemilihan dalam keluarga motor listrik (stepper versus servo — beserta notasi penulisannya sebelum masuk ke pengerjaan. Bila satu lambang muncul dalam dua konteks di teknik analisis terkait pemilihan dalam keluarga motor listrik (stepper versus servo, perbedaannya ditandai secara eksplisit agar tidak terbawa keliru ke subbab berikutnya.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Rumus tumpuan subbab ini adalah pakem kelompok berikut: aktuator mengubah sinyal kendali menjadi gerak mekanik. Hubungan itu dipakai hanya setelah syarat pada data terpenuhi, bukan dihafal lepas dari konteks pemilihan dalam keluarga motor listrik (stepper versus servo.</p>
-  <ul>
-    <li>Catat besaran yang diketahui dan yang ditanyakan pada pemilihan dalam keluarga motor listrik (stepper versus servo, lengkap dengan satuan dan tandanya.</li>
-    <li>Tentukan kaidah dari pakem di atas yang syaratnya cocok dengan data; bila syaratnya tidak terpenuhi, kembali ke definisi pada label sebelumnya.</li>
-    <li>Ganti nilai ke dalam rumus selangkah demi selangkah — satu baris untuk satu operasi — supaya titik kekeliruan mudah dilacak.</li>
-    <li>Periksa hasil dengan taksiran kasar dan dengan memasukkannya kembali ke hubungan awal; hasil baru diterima bila kedua pemeriksaan itu lolos.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Contoh yang dikerjakan sampai tuntas memakai sebuah soal terstruktur tentang teknik analisis terkait pemilihan dalam keluarga motor listrik (stepper versus servo yang memuat pemilihan dalam keluarga motor listrik (stepper versus servo: diketahui dan ditanyakan ditulis lebih dulu, pakem strain gauge: faktor gauge ±2 untuk foil logam diterapkan pada pemilihan dalam keluarga motor listrik (stepper versus servo baris demi baris disertai alasan tiap langkah, dan hasil akhirnya ditafsirkan kembali ke bunyi soal — tidak berhenti pada angka.</p>
-  <ul>
-    <li>Soal tiruan: kerjakan kembali contoh dengan data pada pemilihan dalam keluarga motor listrik (stepper versus servo diganti; selesaikan sebelum membuka pembahasan.</li>
-    <li>Soal ubahan: tukar besaran yang ditanyakan pada pemilihan dalam keluarga motor listrik (stepper versus servo, lalu tunjukkan langkah mana yang berubah karenanya.</li>
-    <li>Soal penalaran: periksa pengerjaan teman yang disediakan di subbab ini, temukan baris pertamanya yang keliru, dan perbaiki dengan alasan tertulis.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Subbab ini hanya membahas pokok pada judulnya dalam teknik analisis terkait pemilihan dalam keluarga motor listrik (stepper versus servo. Ruang subbab sebelumnya ("Pertanyaan terbuka terkait pemilihan dalam keluarga motor listrik (stepper versus servo") dan subbab berikutnya ("Teknik pengukuran yang terkait dengan pemilihan dalam keluarga motor listrik (stepper versus servo") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Pertanyaan terbuka terkait pemilihan dalam keluarga motor listrik (stepper versus servo" sebagai bekal masuk; tanpa bekal itu, pemilihan dalam keluarga motor listrik (stepper versus servo kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Teknik pengukuran yang terkait dengan pemilihan dalam keluarga motor listrik (stepper versus servo", yang memakai pokok ini sebagai langkah awal pengerjaannya. Pada peta cabang Kontrol Mekatronika dan Robotika, pokok ini bertumpu pada pakem encoder inkremental menghitung pulsa; absolut membaca kode posisi dan menjadi prasyarat membaca pakem lain dalam bab yang sama.</p>
-
-  </details>
-
-  <details>
-  <summary><h3>F. Teknik pengukuran yang terkait dengan pemilihan dalam keluarga motor listrik (stepper versus servo</h3></summary>
-
-  <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan pemilihan dalam keluarga motor listrik (stepper versus servo secara tepat dalam rangkaian teknik analisis terkait pemilihan dalam keluarga motor listrik (stepper versus servo. Tujuan ini terukur dari langkah tertulis yang lengkap pada soal setara mengenai pemilihan dalam keluarga motor listrik (stepper versus servo — bukan dari jawaban akhir yang ditebak tanpa alasan.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok teknik pengukuran yang terkait dengan pemilihan dalam keluarga motor listrik (stepper versus servo dalam teknik analisis terkait pemilihan dalam keluarga motor listrik (stepper versus servo</li>
-    <li>Kerangka: encoder inkremental menghitung pulsa; absolut membaca kode posisi; dimensi hitung terkait: strain gauge: faktor gauge ±2 untuk foil logam</li>
-    <li>Fokus bahasan: pengertian dan kedudukan pokok ini dalam babnya</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Subbab ini membuka dengan menegaskan arti pemilihan dalam keluarga motor listrik (stepper versus servo sebagaimana dirumuskan pakem kelompok Sensor dan Aktuator: servo berumpan-balik tertutup; stepper umumnya terbuka. Unsur istilah yang menyusunnya (pemilihan dalam keluarga motor listrik (stepper versus servo) diurai lebih dulu, sebab kekeliruan pada teknik analisis terkait pemilihan dalam keluarga motor listrik (stepper versus servo umumnya berawal dari istilah yang tertukar. Setiap lambang diperkenalkan bersama nama besaran dan satuannya, lalu dipertahankan maknanya sampai bab berakhir.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Kaidah hitung yang mengatur pemilihan dalam keluarga motor listrik (stepper versus servo diringkas oleh pakem kelompok berikut: sinyal standar 4-20 mA kebal gangguan dan putus terdeteksi. Subbab ini menurunkan kaidah itu dari definisi, lalu memakainya dalam prosedur baku berikut.</p>
-  <ul>
-    <li>Berangkat dari definisi pemilihan dalam keluarga motor listrik (stepper versus servo pada label sebelumnya, tuliskan hubungan yang menghubungkan besaran diketahui dengan yang ditanyakan.</li>
-    <li>Susun data ke bentuk yang diminta kaidah (samakan satuan, rapikan tanda, kelompokkan suku sejenis bila ada).</li>
-    <li>Jalankan prosedur baris demi baris; di setiap pergantian baris, sebutkan kaidah yang dipakai agar pengerjaan dapat diaudit.</li>
-    <li>Nilai hasil dengan dua cara: taksiran kewajaran dan pengerjaan balik dari jawaban menuju data awal.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Contoh terpandu pada subbab ini menuntaskan satu kasus pemilihan dalam keluarga motor listrik (stepper versus servo dari awal sampai akhir: rumusan soal, penerapan pakem RTD Pt100 linear; termokopel berjangkauan suhu lebih lebar pada pemilihan dalam keluarga motor listrik (stepper versus servo, sampai penafsiran hasil — setiap baris hitungan diberi keterangan kaidah yang sedang dipakai.</p>
-  <ul>
-    <li>Kerjakan soal dengan pola contoh tetapi data pemilihan dalam keluarga motor listrik (stepper versus servo yang baru; kunci hanya memuat hasil akhir, jadi langkah harus ditulis lengkap.</li>
-    <li>Buat satu soal setara tentang pemilihan dalam keluarga motor listrik (stepper versus servo dari konteks bab ini, tukarkan dengan pembaca lain, dan nilai pengerjaannya memakai daftar periksa subbab ini.</li>
-    <li>Tutup subbab dengan satu soal campuran yang memadukan subbab ini dengan subbab sebelumnya dalam bab yang sama.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Di sini teknik analisis terkait pemilihan dalam keluarga motor listrik (stepper versus servo dibatasi pada pokok judul subbab ini saja. Ruang subbab sebelumnya ("Sejarah singkat pemahaman tentang pemilihan dalam keluarga motor listrik (stepper versus servo") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Sejarah singkat pemahaman tentang pemilihan dalam keluarga motor listrik (stepper versus servo" sebagai bekal masuk; tanpa bekal itu, pemilihan dalam keluarga motor listrik (stepper versus servo kehilangan titik berangkatnya. Sebagai subbab penutup bab, pokok ini merangkum bekal teknik analisis terkait pemilihan dalam keluarga motor listrik (stepper versus servo untuk dipakai pada bab berikutnya, "Teknik analisis terkait motor stepper (unipolar/bipolar, microstepping) dan servo". Kedudukan subbab ini pada cabang Kontrol Mekatronika dan Robotika ditopang oleh pakem strain gauge: faktor gauge ±2 untuk foil logam; dari simpul itulah jalur belajar diteruskan ke pokok lain yang memakai hasil pemilihan dalam keluarga motor listrik (stepper versus servo sebagai bahan mentahnya.</p>
+  <p>Subbab penutup ini merangkum alur sejak <em>Diagnostik cepat kerusakan umum di lapangan</em> sebagai panduan aplikasi mesin. <em>Sumber:</em> Bolton, W. (2019). <em>Mechatronics</em> (7th ed.). Pearson.</p>
 
   <h4>Kesalahan umum</h4>
-  <p>Notasi pada pemilihan dalam keluarga motor listrik (stepper versus servo rawan disalahbaca ketika lambang yang sama dipakai untuk dua makna berbeda saat konteksnya bergeser di dalam teknik analisis terkait pemilihan dalam keluarga motor listrik (stepper versus servo. Subbab ini menegaskan kembali arti tiap lambang saat pertama muncul, menekankan pakem sinyal standar 4-20 mA kebal gangguan dan putus terdeteksi, dan menutup dengan daftar kekeliruan tulis yang wajib dihindari pembaca.</p>
-
-  </details>
-
-</details>
-
-<details>
-<summary><h2>Bab 21: Teknik analisis terkait motor stepper (unipolar/bipolar, microstepping) dan servo</h2></summary>
-
-<p><em>Konteks bab:</em> Bab ini merupakan satu rangkaian bahasan dalam buku "Motor Listrik untuk Mesin: AC, BLDC, Servo, dan Stepper" (Bidang Teknik Mesin, cabang Kontrol Mekatronika dan Robotika, kelompok Sensor dan Aktuator). Isi bab bergerak melalui pengertian motor stepper (unipolar/bipolar, microstepping) dan servo dan kedudukannya dalam bab ini; Besaran penentu dan hubungan dasar motor stepper (unipolar/bipolar, microstepping) dan servo; Mekanisme motor stepper (unipolar/bipolar, microstepping) dan servo langkah demi langkah; Pertanyaan terbuka terkait motor stepper (unipolar/bipolar, microstepping) dan servo. Uraian lengkapnya mengikuti Batas Cakupan buku yang tertulis pada awal berkas, dengan teknik analisis terkait motor stepper (unipolar/bipolar, microstepping) dan servo sebagai benang merah bahasannya.</p>
-
-  <details>
-  <summary><h3>A. Pengertian motor stepper (unipolar/bipolar, microstepping) dan servo dan kedudukannya dalam bab ini</h3></summary>
-
-  <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan motor stepper (unipolar/bipolar, microstepping) dan servo secara tepat dalam rangkaian teknik analisis terkait motor stepper (unipolar/bipolar, microstepping) dan servo. Tujuan ini terukur dari langkah tertulis yang lengkap pada soal setara mengenai motor stepper (unipolar/bipolar — bukan dari jawaban akhir yang ditebak tanpa alasan.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok pengertian motor stepper (unipolar/bipolar dalam teknik analisis terkait motor stepper (unipolar/bipolar, microstepping) dan servo</li>
-    <li>Pokok microstepping) pada subbab ini</li>
-    <li>Pokok servo pada subbab ini</li>
-    <li>Kerangka: karakteristik statis: linearitas, histeresis, resolusi, sensitivitas; kerangka kerja terkait: encoder inkremental menghitung pulsa; absolut membaca kode posisi</li>
-    <li>Fokus bahasan: bagian pembentuknya beserta hubungan antarunsur</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Pengertian pokok yang dikunci di subbab ini ialah motor stepper (unipolar/bipolar, microstepping) dan servo, dibaca persis dalam pakem kelompok Sensor dan Aktuator: servo berumpan-balik tertutup; stepper umumnya terbuka. Istilah penyusunnya — motor stepper (unipolar/bipolar; microstepping); servo — didefinisikan satu per satu sebelum dipakai, dan istilah yang mirip tetapi berlainan makna ditegaskan batasnya terhadap pokok tetangga di dalam teknik analisis terkait motor stepper (unipolar/bipolar, microstepping) dan servo. Notasi serta singkatan ditulis lengkap saat pertama kali muncul (nama besaran, simbol, dan satuannya bila ada), kemudian dipakai secara konsisten sampai akhir bab; lambang yang sama tidak dibiarkan bergeser arti antar subbab.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Rumus tumpuan subbab ini adalah pakem kelompok berikut: sinyal standar 4-20 mA kebal gangguan dan putus terdeteksi. Hubungan itu dipakai hanya setelah syarat pada data terpenuhi, bukan dihafal lepas dari konteks motor stepper (unipolar/bipolar, microstepping) dan servo.</p>
-  <ul>
-    <li>Catat besaran yang diketahui dan yang ditanyakan pada motor stepper (unipolar/bipolar, microstepping) dan servo, lengkap dengan satuan dan tandanya.</li>
-    <li>Tentukan kaidah dari pakem di atas yang syaratnya cocok dengan data; bila syaratnya tidak terpenuhi, kembali ke definisi pada label sebelumnya.</li>
-    <li>Ganti nilai ke dalam rumus selangkah demi selangkah — satu baris untuk satu operasi — supaya titik kekeliruan mudah dilacak.</li>
-    <li>Periksa hasil dengan taksiran kasar dan dengan memasukkannya kembali ke hubungan awal; hasil baru diterima bila kedua pemeriksaan itu lolos.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Contoh yang dikerjakan sampai tuntas memakai sebuah soal terstruktur tentang teknik analisis terkait motor stepper (unipolar/bipolar, microstepping) dan servo yang memuat motor stepper (unipolar/bipolar: diketahui dan ditanyakan ditulis lebih dulu, pakem strain gauge: faktor gauge ±2 untuk foil logam diterapkan pada motor stepper (unipolar/bipolar, microstepping) dan servo baris demi baris disertai alasan tiap langkah, dan hasil akhirnya ditafsirkan kembali ke bunyi soal — tidak berhenti pada angka.</p>
-  <ul>
-    <li>Soal tiruan: kerjakan kembali contoh dengan data pada motor stepper (unipolar/bipolar diganti; selesaikan sebelum membuka pembahasan.</li>
-    <li>Soal ubahan: tukar besaran yang ditanyakan pada motor stepper (unipolar/bipolar, microstepping) dan servo, lalu tunjukkan langkah mana yang berubah karenanya.</li>
-    <li>Soal penalaran: periksa pengerjaan teman yang disediakan di subbab ini, temukan baris pertamanya yang keliru, dan perbaiki dengan alasan tertulis.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Di sini teknik analisis terkait motor stepper (unipolar/bipolar, microstepping) dan servo dibatasi pada pokok judul subbab ini saja. Ruang subbab berikutnya ("Besaran penentu dan hubungan dasar motor stepper (unipolar/bipolar, microstepping) dan servo") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Sebagai subbab pembuka, motor stepper (unipolar/bipolar, microstepping) dan servo meletakkan bekal bagi seluruh rangkaian teknik analisis terkait motor stepper (unipolar/bipolar, microstepping) dan servo. Ke depan, hasilnya diteruskan ke "Besaran penentu dan hubungan dasar motor stepper (unipolar/bipolar, microstepping) dan servo", yang memakai pokok ini sebagai langkah awal pengerjaannya. Pada peta cabang Kontrol Mekatronika dan Robotika, pokok ini bertumpu pada pakem karakteristik statis: linearitas, histeresis, resolusi, sensitivitas dan menjadi prasyarat membaca pakem lain dalam bab yang sama.</p>
-
-  </details>
-
-  <details>
-  <summary><h3>B. Besaran penentu dan hubungan dasar motor stepper (unipolar/bipolar, microstepping) dan servo</h3></summary>
-
-  <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan motor stepper (unipolar/bipolar, microstepping) dan servo secara tepat dalam rangkaian teknik analisis terkait motor stepper (unipolar/bipolar, microstepping) dan servo. Pembaca dinyatakan tuntas bila sanggup memeriksa kewajaran hasil motor stepper (unipolar/bipolar dan menunjukkan letak kekeliruan pada pengerjaan yang sengaja dibuat menyimpang.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok besaran penentu dalam teknik analisis terkait motor stepper (unipolar/bipolar, microstepping) dan servo</li>
-    <li>Pokok hubungan dasar motor stepper (unipolar/bipolar pada subbab ini</li>
-    <li>Pokok microstepping) pada subbab ini</li>
-    <li>Kerangka: aktuator mengubah sinyal kendali menjadi gerak mekanik; dimensi hitung terkait: sinyal standar 4-20 mA kebal gangguan dan putus terdeteksi</li>
-    <li>Fokus bahasan: batas penggunaannya di luar konteks bab ini</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Subbab ini membuka dengan menegaskan arti motor stepper (unipolar/bipolar, microstepping) dan servo sebagaimana dirumuskan pakem kelompok Sensor dan Aktuator: servo berumpan-balik tertutup; stepper umumnya terbuka. Istilah penyusunnya — motor stepper (unipolar/bipolar; microstepping); servo — didefinisikan satu per satu sebelum dipakai, dan istilah yang mirip tetapi berlainan makna ditegaskan batasnya terhadap pokok tetangga di dalam teknik analisis terkait motor stepper (unipolar/bipolar, microstepping) dan servo. Notasi serta singkatan ditulis lengkap saat pertama kali muncul (nama besaran, simbol, dan satuannya bila ada), kemudian dipakai secara konsisten sampai akhir bab; lambang yang sama tidak dibiarkan bergeser arti antar subbab.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Kaidah hitung yang mengatur motor stepper (unipolar/bipolar, microstepping) dan servo diringkas oleh pakem kelompok berikut: RTD Pt100 linear; termokopel berjangkauan suhu lebih lebar. Subbab ini menurunkan kaidah itu dari definisi, lalu memakainya dalam prosedur baku berikut.</p>
-  <ul>
-    <li>Berangkat dari definisi motor stepper (unipolar/bipolar, microstepping) dan servo pada label sebelumnya, tuliskan hubungan yang menghubungkan besaran diketahui dengan yang ditanyakan.</li>
-    <li>Susun data ke bentuk yang diminta kaidah (samakan satuan, rapikan tanda, kelompokkan suku sejenis bila ada).</li>
-    <li>Jalankan prosedur baris demi baris; di setiap pergantian baris, sebutkan kaidah yang dipakai agar pengerjaan dapat diaudit.</li>
-    <li>Nilai hasil dengan dua cara: taksiran kewajaran dan pengerjaan balik dari jawaban menuju data awal.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Contoh terpandu pada subbab ini menuntaskan satu kasus motor stepper (unipolar/bipolar dari awal sampai akhir: rumusan soal, penerapan pakem encoder inkremental menghitung pulsa; absolut membaca kode posisi pada motor stepper (unipolar/bipolar, microstepping) dan servo, sampai penafsiran hasil — setiap baris hitungan diberi keterangan kaidah yang sedang dipakai.</p>
-  <ul>
-    <li>Kerjakan soal dengan pola contoh tetapi data motor stepper (unipolar/bipolar yang baru; kunci hanya memuat hasil akhir, jadi langkah harus ditulis lengkap.</li>
-    <li>Buat satu soal setara tentang motor stepper (unipolar/bipolar, microstepping) dan servo dari konteks bab ini, tukarkan dengan pembaca lain, dan nilai pengerjaannya memakai daftar periksa subbab ini.</li>
-    <li>Tutup subbab dengan satu soal campuran yang memadukan subbab ini dengan subbab sebelumnya dalam bab yang sama.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Di sini teknik analisis terkait motor stepper (unipolar/bipolar, microstepping) dan servo dibatasi pada pokok judul subbab ini saja. Ruang subbab sebelumnya ("Pengertian motor stepper (unipolar/bipolar, microstepping) dan servo dan kedudukannya dalam bab ini") dan subbab berikutnya ("Mekanisme motor stepper (unipolar/bipolar, microstepping) dan servo langkah demi langkah") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Pengertian motor stepper (unipolar/bipolar, microstepping) dan servo dan kedudukannya dalam bab ini" sebagai bekal masuk; tanpa bekal itu, motor stepper (unipolar/bipolar, microstepping) dan servo kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Mekanisme motor stepper (unipolar/bipolar, microstepping) dan servo langkah demi langkah", yang memakai pokok ini sebagai langkah awal pengerjaannya. Kedudukan subbab ini pada cabang Kontrol Mekatronika dan Robotika ditopang oleh pakem strain gauge: faktor gauge ±2 untuk foil logam; dari simpul itulah jalur belajar diteruskan ke pokok lain yang memakai hasil motor stepper (unipolar/bipolar, microstepping) dan servo sebagai bahan mentahnya.</p>
-
-  <h4>Kesalahan umum</h4>
-  <p>Notasi pada motor stepper (unipolar/bipolar, microstepping) dan servo rawan disalahbaca ketika lambang yang sama dipakai untuk dua makna berbeda saat konteksnya bergeser di dalam teknik analisis terkait motor stepper (unipolar/bipolar, microstepping) dan servo. Subbab ini menegaskan kembali arti tiap lambang saat pertama muncul, menekankan pakem RTD Pt100 linear; termokopel berjangkauan suhu lebih lebar, dan menutup dengan daftar kekeliruan tulis yang wajib dihindari pembaca.</p>
-
-  </details>
-
-  <details>
-  <summary><h3>C. Mekanisme motor stepper (unipolar/bipolar, microstepping) dan servo langkah demi langkah</h3></summary>
-
-  <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan motor stepper (unipolar/bipolar, microstepping) dan servo secara tepat dalam rangkaian teknik analisis terkait motor stepper (unipolar/bipolar, microstepping) dan servo. Pembaca dinyatakan tuntas bila sanggup memeriksa kewajaran hasil motor stepper (unipolar/bipolar dan menunjukkan letak kekeliruan pada pengerjaan yang sengaja dibuat menyimpang.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok mekanisme motor stepper (unipolar/bipolar dalam teknik analisis terkait motor stepper (unipolar/bipolar, microstepping) dan servo</li>
-    <li>Pokok microstepping) pada subbab ini</li>
-    <li>Pokok servo langkah demi langkah pada subbab ini</li>
-    <li>Kerangka: LVDT mengukur 0,25 mm sampai 250 mm tanpa gesekan inti; dimensi hitung terkait: karakteristik statis: linearitas, histeresis, resolusi, sensitivitas</li>
-    <li>Fokus bahasan: pengertian dan kedudukan pokok ini dalam babnya</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Subbab ini membuka dengan menegaskan arti motor stepper (unipolar/bipolar, microstepping) dan servo sebagaimana dirumuskan pakem kelompok Sensor dan Aktuator: servo berumpan-balik tertutup; stepper umumnya terbuka. Istilah penyusunnya — motor stepper (unipolar/bipolar; microstepping); servo — didefinisikan satu per satu sebelum dipakai, dan istilah yang mirip tetapi berlainan makna ditegaskan batasnya terhadap pokok tetangga di dalam teknik analisis terkait motor stepper (unipolar/bipolar, microstepping) dan servo. Notasi serta singkatan ditulis lengkap saat pertama kali muncul (nama besaran, simbol, dan satuannya bila ada), kemudian dipakai secara konsisten sampai akhir bab; lambang yang sama tidak dibiarkan bergeser arti antar subbab.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Kaidah hitung yang mengatur motor stepper (unipolar/bipolar, microstepping) dan servo diringkas oleh pakem kelompok berikut: sinyal standar 4-20 mA kebal gangguan dan putus terdeteksi. Subbab ini menurunkan kaidah itu dari definisi, lalu memakainya dalam prosedur baku berikut.</p>
-  <ul>
-    <li>Berangkat dari definisi motor stepper (unipolar/bipolar, microstepping) dan servo pada label sebelumnya, tuliskan hubungan yang menghubungkan besaran diketahui dengan yang ditanyakan.</li>
-    <li>Susun data ke bentuk yang diminta kaidah (samakan satuan, rapikan tanda, kelompokkan suku sejenis bila ada).</li>
-    <li>Jalankan prosedur baris demi baris; di setiap pergantian baris, sebutkan kaidah yang dipakai agar pengerjaan dapat diaudit.</li>
-    <li>Nilai hasil dengan dua cara: taksiran kewajaran dan pengerjaan balik dari jawaban menuju data awal.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Contoh terpandu pada subbab ini menuntaskan satu kasus motor stepper (unipolar/bipolar dari awal sampai akhir: rumusan soal, penerapan pakem aktuator mengubah sinyal kendali menjadi gerak mekanik pada motor stepper (unipolar/bipolar, microstepping) dan servo, sampai penafsiran hasil — setiap baris hitungan diberi keterangan kaidah yang sedang dipakai.</p>
-  <ul>
-    <li>Kerjakan soal dengan pola contoh tetapi data motor stepper (unipolar/bipolar yang baru; kunci hanya memuat hasil akhir, jadi langkah harus ditulis lengkap.</li>
-    <li>Buat satu soal setara tentang motor stepper (unipolar/bipolar, microstepping) dan servo dari konteks bab ini, tukarkan dengan pembaca lain, dan nilai pengerjaannya memakai daftar periksa subbab ini.</li>
-    <li>Tutup subbab dengan satu soal campuran yang memadukan subbab ini dengan subbab sebelumnya dalam bab yang sama.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Ruang lingkup subbab ini ialah pokok judulnya di dalam teknik analisis terkait motor stepper (unipolar/bipolar, microstepping) dan servo. Ruang subbab sebelumnya ("Besaran penentu dan hubungan dasar motor stepper (unipolar/bipolar, microstepping) dan servo") dan subbab berikutnya ("Pertanyaan terbuka terkait motor stepper (unipolar/bipolar, microstepping) dan servo") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Besaran penentu dan hubungan dasar motor stepper (unipolar/bipolar, microstepping) dan servo" sebagai bekal masuk; tanpa bekal itu, motor stepper (unipolar/bipolar, microstepping) dan servo kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Pertanyaan terbuka terkait motor stepper (unipolar/bipolar, microstepping) dan servo", yang memakai pokok ini sebagai langkah awal pengerjaannya. Kedudukan subbab ini pada cabang Kontrol Mekatronika dan Robotika ditopang oleh pakem strain gauge: faktor gauge ±2 untuk foil logam; dari simpul itulah jalur belajar diteruskan ke pokok lain yang memakai hasil motor stepper (unipolar/bipolar, microstepping) dan servo sebagai bahan mentahnya.</p>
-
-  <h4>Kesalahan umum</h4>
-  <p>Notasi pada motor stepper (unipolar/bipolar, microstepping) dan servo rawan disalahbaca ketika lambang yang sama dipakai untuk dua makna berbeda saat konteksnya bergeser di dalam teknik analisis terkait motor stepper (unipolar/bipolar, microstepping) dan servo. Subbab ini menegaskan kembali arti tiap lambang saat pertama muncul, menekankan pakem sinyal standar 4-20 mA kebal gangguan dan putus terdeteksi, dan menutup dengan daftar kekeliruan tulis yang wajib dihindari pembaca.</p>
-
-  </details>
-
-  <details>
-  <summary><h3>D. Pertanyaan terbuka terkait motor stepper (unipolar/bipolar, microstepping) dan servo</h3></summary>
-
-  <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan motor stepper (unipolar/bipolar, microstepping) dan servo secara tepat dalam rangkaian teknik analisis terkait motor stepper (unipolar/bipolar, microstepping) dan servo. Pada akhir subbab, pembaca sanggup membedakan motor stepper (unipolar/bipolar dari microstepping) dan memilih pendekatan yang tepat untuk masing-masing di dalam teknik analisis terkait motor stepper (unipolar/bipolar, microstepping) dan servo.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok pertanyaan terbuka terkait motor stepper (unipolar/bipolar dalam teknik analisis terkait motor stepper (unipolar/bipolar, microstepping) dan servo</li>
-    <li>Pokok microstepping) pada subbab ini</li>
-    <li>Pokok servo pada subbab ini</li>
-    <li>Kerangka: sinyal standar 4-20 mA kebal gangguan dan putus terdeteksi; kerangka kerja terkait: karakteristik statis: linearitas, histeresis, resolusi, sensitivitas</li>
-    <li>Fokus bahasan: kesalahan tafsir yang paling sering muncul pada pokok ini</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Definisi kerja yang dipakai sejak subbab ini: motor stepper (unipolar/bipolar, microstepping) dan servo dipahami mengikuti pakem kelompok Sensor dan Aktuator — servo berumpan-balik tertutup; stepper umumnya terbuka. Istilah penyusunnya — motor stepper (unipolar/bipolar; microstepping); servo — didefinisikan satu per satu sebelum dipakai, dan istilah yang mirip tetapi berlainan makna ditegaskan batasnya terhadap pokok tetangga di dalam teknik analisis terkait motor stepper (unipolar/bipolar, microstepping) dan servo. Notasi serta singkatan ditulis lengkap saat pertama kali muncul (nama besaran, simbol, dan satuannya bila ada), kemudian dipakai secara konsisten sampai akhir bab; lambang yang sama tidak dibiarkan bergeser arti antar subbab.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Prosedur pada motor stepper (unipolar/bipolar, microstepping) dan servo bertumpu pada pakem kelompok ini: sinyal standar 4-20 mA kebal gangguan dan putus terdeteksi. Setiap pemakaiannya ditulis sebagai urutan langkah yang dapat diperiksa ulang oleh pembaca lain.</p>
-  <ul>
-    <li>Tulis ulang soal motor stepper (unipolar/bipolar, microstepping) dan servo dengan kalimat sendiri: apa datanya, apa yang dicari.</li>
-    <li>Periksa syarat berlakunya pakem pada data tersebut dan tuliskan alasan pemilihan kaidahnya di tepi pengerjaan.</li>
-    <li>Kerjakan substitusi tahap demi tahap tanpa melompat baris, jaga konsistensi satuan dan tanda pada setiap baris.</li>
-    <li>Tutup dengan uji balik: cocokkan hasil terhadap taksiran awal dan terhadap bunyi pertanyaan semula.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Satu contoh penuh membuka subbab ini: dari situasi teknik analisis terkait motor stepper (unipolar/bipolar, microstepping) dan servo diambil kasus yang memuat motor stepper (unipolar/bipolar, lalu motor stepper (unipolar/bipolar, microstepping) dan servo dikerjakan mengikuti pakem RTD Pt100 linear; termokopel berjangkauan suhu lebih lebar sampai diperoleh hasil yang ditafsirkan maknanya dalam situasi tersebut.</p>
-  <ul>
-    <li>Latihan meniru: selesaikan kasus sejajar dengan mengganti data motor stepper (unipolar/bipolar dari contoh, tanpa mengubah urutan langkahnya.</li>
-    <li>Latihan mengubah: susun ulang kasusnya sehingga motor stepper (unipolar/bipolar, microstepping) dan servo harus dimulai dari besaran yang berbeda, dan jelaskan penyesuaian langkahnya.</li>
-    <li>Latihan menilai: bandingkan dua pengerjaan yang sama-sama sampai ke jawaban; tentukan mana yang alasannya sah dan tulis dasar penilaiannya.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Di sini teknik analisis terkait motor stepper (unipolar/bipolar, microstepping) dan servo dibatasi pada pokok judul subbab ini saja. Ruang subbab sebelumnya ("Mekanisme motor stepper (unipolar/bipolar, microstepping) dan servo langkah demi langkah") dan subbab berikutnya ("Sintesis sementara mengenai motor stepper (unipolar/bipolar, microstepping) dan servo") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Mekanisme motor stepper (unipolar/bipolar, microstepping) dan servo langkah demi langkah" sebagai bekal masuk; tanpa bekal itu, motor stepper (unipolar/bipolar, microstepping) dan servo kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Sintesis sementara mengenai motor stepper (unipolar/bipolar, microstepping) dan servo", yang memakai pokok ini sebagai langkah awal pengerjaannya. Dalam susunan cabang Kontrol Mekatronika dan Robotika, subbab ini menempati simpul yang menghubungkan teknik analisis terkait motor stepper (unipolar/bipolar, microstepping) dan servo dengan pakem karakteristik statis: linearitas, histeresis, resolusi, sensitivitas; menguasainya membuat pakem-pakem tetangga dalam bab ini terbaca sebagai satu kesatuan.</p>
-
-  </details>
-
-  <details>
-  <summary><h3>E. Sintesis sementara mengenai motor stepper (unipolar/bipolar, microstepping) dan servo</h3></summary>
-
-  <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan motor stepper (unipolar/bipolar, microstepping) dan servo secara tepat dalam rangkaian teknik analisis terkait motor stepper (unipolar/bipolar, microstepping) dan servo. Tujuan ini terukur dari langkah tertulis yang lengkap pada soal setara mengenai motor stepper (unipolar/bipolar — bukan dari jawaban akhir yang ditebak tanpa alasan.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok sintesis sementara mengenai motor stepper (unipolar/bipolar dalam teknik analisis terkait motor stepper (unipolar/bipolar, microstepping) dan servo</li>
-    <li>Pokok microstepping) pada subbab ini</li>
-    <li>Pokok servo pada subbab ini</li>
-    <li>Kerangka: sinyal standar 4-20 mA kebal gangguan dan putus terdeteksi; dimensi hitung terkait: servo berumpan-balik tertutup; stepper umumnya terbuka</li>
-    <li>Fokus bahasan: bagian pembentuknya beserta hubungan antarunsur</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Definisi kerja yang dipakai sejak subbab ini: motor stepper (unipolar/bipolar, microstepping) dan servo dipahami mengikuti pakem kelompok Sensor dan Aktuator — servo berumpan-balik tertutup; stepper umumnya terbuka. Unsur istilah yang menyusunnya (motor stepper (unipolar/bipolar; microstepping); servo) diurai lebih dulu, sebab kekeliruan pada teknik analisis terkait motor stepper (unipolar/bipolar, microstepping) dan servo umumnya berawal dari istilah yang tertukar. Setiap lambang diperkenalkan bersama nama besaran dan satuannya, lalu dipertahankan maknanya sampai bab berakhir.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Prosedur pada motor stepper (unipolar/bipolar, microstepping) dan servo bertumpu pada pakem kelompok ini: RTD Pt100 linear; termokopel berjangkauan suhu lebih lebar. Setiap pemakaiannya ditulis sebagai urutan langkah yang dapat diperiksa ulang oleh pembaca lain.</p>
-  <ul>
-    <li>Tulis ulang soal motor stepper (unipolar/bipolar, microstepping) dan servo dengan kalimat sendiri: apa datanya, apa yang dicari.</li>
-    <li>Periksa syarat berlakunya pakem pada data tersebut dan tuliskan alasan pemilihan kaidahnya di tepi pengerjaan.</li>
-    <li>Kerjakan substitusi tahap demi tahap tanpa melompat baris, jaga konsistensi satuan dan tanda pada setiap baris.</li>
-    <li>Tutup dengan uji balik: cocokkan hasil terhadap taksiran awal dan terhadap bunyi pertanyaan semula.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Satu contoh penuh membuka subbab ini: dari situasi teknik analisis terkait motor stepper (unipolar/bipolar, microstepping) dan servo diambil kasus yang memuat motor stepper (unipolar/bipolar, lalu motor stepper (unipolar/bipolar, microstepping) dan servo dikerjakan mengikuti pakem encoder inkremental menghitung pulsa; absolut membaca kode posisi sampai diperoleh hasil yang ditafsirkan maknanya dalam situasi tersebut.</p>
-  <ul>
-    <li>Latihan meniru: selesaikan kasus sejajar dengan mengganti data motor stepper (unipolar/bipolar dari contoh, tanpa mengubah urutan langkahnya.</li>
-    <li>Latihan mengubah: susun ulang kasusnya sehingga motor stepper (unipolar/bipolar, microstepping) dan servo harus dimulai dari besaran yang berbeda, dan jelaskan penyesuaian langkahnya.</li>
-    <li>Latihan menilai: bandingkan dua pengerjaan yang sama-sama sampai ke jawaban; tentukan mana yang alasannya sah dan tulis dasar penilaiannya.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Di sini teknik analisis terkait motor stepper (unipolar/bipolar, microstepping) dan servo dibatasi pada pokok judul subbab ini saja. Ruang subbab sebelumnya ("Pertanyaan terbuka terkait motor stepper (unipolar/bipolar, microstepping) dan servo") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Pertanyaan terbuka terkait motor stepper (unipolar/bipolar, microstepping) dan servo" sebagai bekal masuk; tanpa bekal itu, motor stepper (unipolar/bipolar, microstepping) dan servo kehilangan titik berangkatnya. Sebagai subbab penutup bab, pokok ini merangkum bekal teknik analisis terkait motor stepper (unipolar/bipolar, microstepping) dan servo untuk dipakai pada bab berikutnya, "Sintesis dan pertanyaan terbuka: motor Listrik untuk Mesin: AC, BLDC, Servo, dan Stepper". Dalam susunan cabang Kontrol Mekatronika dan Robotika, subbab ini menempati simpul yang menghubungkan teknik analisis terkait motor stepper (unipolar/bipolar, microstepping) dan servo dengan pakem aktuator mengubah sinyal kendali menjadi gerak mekanik; menguasainya membuat pakem-pakem tetangga dalam bab ini terbaca sebagai satu kesatuan.</p>
-
-  </details>
-
-</details>
-
-<details>
-<summary><h2>Bab 22: Sintesis dan pertanyaan terbuka: motor Listrik untuk Mesin: AC, BLDC, Servo, dan Stepper</h2></summary>
-
-<p><em>Konteks bab:</em> Ruang lingkup bab ini adalah bagian dari buku "Motor Listrik untuk Mesin: AC, BLDC, Servo, dan Stepper" (Bidang Teknik Mesin, cabang Kontrol Mekatronika dan Robotika, kelompok Sensor dan Aktuator). Isi bab bergerak melalui mekanisme sintesis dan pertanyaan terbuka buku ini langkah demi langkah; Bukti, data, dan contoh pendukung sintesis dan pertanyaan terbuka buku ini; Penerapan sintesis dan pertanyaan terbuka buku ini pada kasus nyata; Sejarah singkat pemahaman tentang sintesis dan pertanyaan terbuka buku ini. Uraian lengkapnya mengikuti Batas Cakupan buku yang tertulis pada awal berkas, dengan sintesis dan pertanyaan terbuka: motor Listrik untuk Mesin: AC, BLDC, Servo, dan Stepper sebagai benang merah bahasannya.</p>
-
-  <details>
-  <summary><h3>A. Mekanisme sintesis dan pertanyaan terbuka buku ini langkah demi langkah</h3></summary>
-
-  <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan sintesis dan pertanyaan terbuka buku ini secara tepat dalam rangkaian sintesis dan pertanyaan terbuka: motor Listrik untuk Mesin: AC, BLDC, Servo, dan Stepper. Pembaca dinyatakan tuntas bila sanggup memeriksa kewajaran hasil sintesis dan menunjukkan letak kekeliruan pada pengerjaan yang sengaja dibuat menyimpang.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok mekanisme sintesis dalam sintesis dan pertanyaan terbuka: motor Listrik untuk Mesin: AC, BLDC, Servo, dan Stepper</li>
-    <li>Pokok pertanyaan terbuka buku ini langkah demi langkah pada subbab ini</li>
-    <li>Kerangka: RTD Pt100 linear; termokopel berjangkauan suhu lebih lebar; kerangka kerja terkait: LVDT mengukur 0,25 mm sampai 250 mm tanpa gesekan inti</li>
-    <li>Fokus bahasan: penerapannya pada contoh dalam bab yang sama</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Definisi kerja yang dipakai sejak subbab ini: sintesis dan pertanyaan terbuka buku ini dipahami mengikuti pakem kelompok Sensor dan Aktuator — servo berumpan-balik tertutup; stepper umumnya terbuka. Pembaca dikenalkan pada kosakata pokoknya — sintesis; pertanyaan terbuka buku ini — beserta notasi penulisannya sebelum masuk ke pengerjaan. Bila satu lambang muncul dalam dua konteks di sintesis dan pertanyaan terbuka: motor Listrik untuk Mesin: AC, BLDC, Servo, dan Stepper, perbedaannya ditandai secara eksplisit agar tidak terbawa keliru ke subbab berikutnya.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Prosedur pada sintesis dan pertanyaan terbuka buku ini bertumpu pada pakem kelompok ini: sinyal standar 4-20 mA kebal gangguan dan putus terdeteksi. Setiap pemakaiannya ditulis sebagai urutan langkah yang dapat diperiksa ulang oleh pembaca lain.</p>
-  <ul>
-    <li>Tulis ulang soal sintesis dan pertanyaan terbuka buku ini dengan kalimat sendiri: apa datanya, apa yang dicari.</li>
-    <li>Periksa syarat berlakunya pakem pada data tersebut dan tuliskan alasan pemilihan kaidahnya di tepi pengerjaan.</li>
-    <li>Kerjakan substitusi tahap demi tahap tanpa melompat baris, jaga konsistensi satuan dan tanda pada setiap baris.</li>
-    <li>Tutup dengan uji balik: cocokkan hasil terhadap taksiran awal dan terhadap bunyi pertanyaan semula.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Satu contoh penuh membuka subbab ini: dari situasi sintesis dan pertanyaan terbuka: motor Listrik untuk Mesin: AC, BLDC, Servo, dan Stepper diambil kasus yang memuat sintesis, lalu sintesis dan pertanyaan terbuka buku ini dikerjakan mengikuti pakem aktuator mengubah sinyal kendali menjadi gerak mekanik sampai diperoleh hasil yang ditafsirkan maknanya dalam situasi tersebut.</p>
-  <ul>
-    <li>Latihan meniru: selesaikan kasus sejajar dengan mengganti data sintesis dari contoh, tanpa mengubah urutan langkahnya.</li>
-    <li>Latihan mengubah: susun ulang kasusnya sehingga sintesis dan pertanyaan terbuka buku ini harus dimulai dari besaran yang berbeda, dan jelaskan penyesuaian langkahnya.</li>
-    <li>Latihan menilai: bandingkan dua pengerjaan yang sama-sama sampai ke jawaban; tentukan mana yang alasannya sah dan tulis dasar penilaiannya.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Di sini sintesis dan pertanyaan terbuka: motor Listrik untuk Mesin: AC, BLDC, Servo, dan Stepper dibatasi pada pokok judul subbab ini saja. Ruang subbab berikutnya ("Bukti, data, dan contoh pendukung sintesis dan pertanyaan terbuka buku ini") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Sebagai subbab pembuka, sintesis dan pertanyaan terbuka buku ini meletakkan bekal bagi seluruh rangkaian sintesis dan pertanyaan terbuka: motor Listrik untuk Mesin: AC, BLDC, Servo, dan Stepper. Ke depan, hasilnya diteruskan ke "Bukti, data, dan contoh pendukung sintesis dan pertanyaan terbuka buku ini", yang memakai pokok ini sebagai langkah awal pengerjaannya. Dalam susunan cabang Kontrol Mekatronika dan Robotika, subbab ini menempati simpul yang menghubungkan sintesis dan pertanyaan terbuka: motor Listrik untuk Mesin: AC, BLDC, Servo, dan Stepper dengan pakem LVDT mengukur 0,25 mm sampai 250 mm tanpa gesekan inti; menguasainya membuat pakem-pakem tetangga dalam bab ini terbaca sebagai satu kesatuan.</p>
-
-  <h4>Kesalahan umum</h4>
-  <p>Pada sintesis dan pertanyaan terbuka buku ini, kekeliruan khas pembaca adalah tertukar antara sintesis dan pertanyaan terbuka buku ini, serta lalai menuliskan satuan atau tanda pada hasil antara. Karena itu subbab ini meletakkan dua pengerjaan berdampingan — yang keliru dan yang benar — dan meminta pembaca menemukan baris pertama yang menyimpang sebelum membaca perbaikannya.</p>
-
-  </details>
-
-  <details>
-  <summary><h3>B. Bukti, data, dan contoh pendukung sintesis dan pertanyaan terbuka buku ini</h3></summary>
-
-  <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan sintesis dan pertanyaan terbuka buku ini secara tepat dalam rangkaian sintesis dan pertanyaan terbuka: motor Listrik untuk Mesin: AC, BLDC, Servo, dan Stepper. Tujuan ini terukur dari langkah tertulis yang lengkap pada soal setara mengenai sintesis — bukan dari jawaban akhir yang ditebak tanpa alasan.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok bukti dalam sintesis dan pertanyaan terbuka: motor Listrik untuk Mesin: AC, BLDC, Servo, dan Stepper</li>
-    <li>Pokok data pada subbab ini</li>
-    <li>Pokok dan contoh pendukung sintesis pada subbab ini</li>
-    <li>Kerangka: sinyal standar 4-20 mA kebal gangguan dan putus terdeteksi; kerangka kerja terkait: aktuator mengubah sinyal kendali menjadi gerak mekanik</li>
-    <li>Fokus bahasan: butir yang diteruskan dari pokok ini ke subbab berikutnya</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Subbab ini membuka dengan menegaskan arti sintesis dan pertanyaan terbuka buku ini sebagaimana dirumuskan pakem kelompok Sensor dan Aktuator: servo berumpan-balik tertutup; stepper umumnya terbuka. Istilah penyusunnya — sintesis; pertanyaan terbuka buku ini — didefinisikan satu per satu sebelum dipakai, dan istilah yang mirip tetapi berlainan makna ditegaskan batasnya terhadap pokok tetangga di dalam sintesis dan pertanyaan terbuka: motor Listrik untuk Mesin: AC, BLDC, Servo, dan Stepper. Notasi serta singkatan ditulis lengkap saat pertama kali muncul (nama besaran, simbol, dan satuannya bila ada), kemudian dipakai secara konsisten sampai akhir bab; lambang yang sama tidak dibiarkan bergeser arti antar subbab.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Kaidah hitung yang mengatur sintesis dan pertanyaan terbuka buku ini diringkas oleh pakem kelompok berikut: strain gauge: faktor gauge ±2 untuk foil logam. Subbab ini menurunkan kaidah itu dari definisi, lalu memakainya dalam prosedur baku berikut.</p>
-  <ul>
-    <li>Berangkat dari definisi sintesis dan pertanyaan terbuka buku ini pada label sebelumnya, tuliskan hubungan yang menghubungkan besaran diketahui dengan yang ditanyakan.</li>
-    <li>Susun data ke bentuk yang diminta kaidah (samakan satuan, rapikan tanda, kelompokkan suku sejenis bila ada).</li>
-    <li>Jalankan prosedur baris demi baris; di setiap pergantian baris, sebutkan kaidah yang dipakai agar pengerjaan dapat diaudit.</li>
-    <li>Nilai hasil dengan dua cara: taksiran kewajaran dan pengerjaan balik dari jawaban menuju data awal.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Contoh terpandu pada subbab ini menuntaskan satu kasus sintesis dari awal sampai akhir: rumusan soal, penerapan pakem sinyal standar 4-20 mA kebal gangguan dan putus terdeteksi pada sintesis dan pertanyaan terbuka buku ini, sampai penafsiran hasil — setiap baris hitungan diberi keterangan kaidah yang sedang dipakai.</p>
-  <ul>
-    <li>Kerjakan soal dengan pola contoh tetapi data sintesis yang baru; kunci hanya memuat hasil akhir, jadi langkah harus ditulis lengkap.</li>
-    <li>Buat satu soal setara tentang sintesis dan pertanyaan terbuka buku ini dari konteks bab ini, tukarkan dengan pembaca lain, dan nilai pengerjaannya memakai daftar periksa subbab ini.</li>
-    <li>Tutup subbab dengan satu soal campuran yang memadukan subbab ini dengan subbab sebelumnya dalam bab yang sama.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Ruang lingkup subbab ini ialah pokok judulnya di dalam sintesis dan pertanyaan terbuka: motor Listrik untuk Mesin: AC, BLDC, Servo, dan Stepper. Ruang subbab sebelumnya ("Mekanisme sintesis dan pertanyaan terbuka buku ini langkah demi langkah") dan subbab berikutnya ("Penerapan sintesis dan pertanyaan terbuka buku ini pada kasus nyata") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Mekanisme sintesis dan pertanyaan terbuka buku ini langkah demi langkah" sebagai bekal masuk; tanpa bekal itu, sintesis dan pertanyaan terbuka buku ini kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Penerapan sintesis dan pertanyaan terbuka buku ini pada kasus nyata", yang memakai pokok ini sebagai langkah awal pengerjaannya. Kedudukan subbab ini pada cabang Kontrol Mekatronika dan Robotika ditopang oleh pakem encoder inkremental menghitung pulsa; absolut membaca kode posisi; dari simpul itulah jalur belajar diteruskan ke pokok lain yang memakai hasil sintesis dan pertanyaan terbuka buku ini sebagai bahan mentahnya.</p>
-
-  </details>
-
-  <details>
-  <summary><h3>C. Penerapan sintesis dan pertanyaan terbuka buku ini pada kasus nyata</h3></summary>
-
-  <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan sintesis dan pertanyaan terbuka buku ini secara tepat dalam rangkaian sintesis dan pertanyaan terbuka: motor Listrik untuk Mesin: AC, BLDC, Servo, dan Stepper. Pada akhir subbab, pembaca sanggup membedakan sintesis dari pertanyaan terbuka buku ini dan memilih pendekatan yang tepat untuk masing-masing di dalam sintesis dan pertanyaan terbuka: motor Listrik untuk Mesin: AC, BLDC, Servo, dan Stepper.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok penerapan sintesis dalam sintesis dan pertanyaan terbuka: motor Listrik untuk Mesin: AC, BLDC, Servo, dan Stepper</li>
-    <li>Pokok pertanyaan terbuka buku ini pada kasus nyata pada subbab ini</li>
-    <li>Kerangka: encoder inkremental menghitung pulsa; absolut membaca kode posisi; kerangka kerja terkait: strain gauge: faktor gauge ±2 untuk foil logam</li>
-    <li>Fokus bahasan: besaran penentu hasil pada pokok ini</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Definisi kerja yang dipakai sejak subbab ini: sintesis dan pertanyaan terbuka buku ini dipahami mengikuti pakem kelompok Sensor dan Aktuator — servo berumpan-balik tertutup; stepper umumnya terbuka. Pembaca dikenalkan pada kosakata pokoknya — sintesis; pertanyaan terbuka buku ini — beserta notasi penulisannya sebelum masuk ke pengerjaan. Bila satu lambang muncul dalam dua konteks di sintesis dan pertanyaan terbuka: motor Listrik untuk Mesin: AC, BLDC, Servo, dan Stepper, perbedaannya ditandai secara eksplisit agar tidak terbawa keliru ke subbab berikutnya.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Prosedur pada sintesis dan pertanyaan terbuka buku ini bertumpu pada pakem kelompok ini: LVDT mengukur 0,25 mm sampai 250 mm tanpa gesekan inti. Setiap pemakaiannya ditulis sebagai urutan langkah yang dapat diperiksa ulang oleh pembaca lain.</p>
-  <ul>
-    <li>Tulis ulang soal sintesis dan pertanyaan terbuka buku ini dengan kalimat sendiri: apa datanya, apa yang dicari.</li>
-    <li>Periksa syarat berlakunya pakem pada data tersebut dan tuliskan alasan pemilihan kaidahnya di tepi pengerjaan.</li>
-    <li>Kerjakan substitusi tahap demi tahap tanpa melompat baris, jaga konsistensi satuan dan tanda pada setiap baris.</li>
-    <li>Tutup dengan uji balik: cocokkan hasil terhadap taksiran awal dan terhadap bunyi pertanyaan semula.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Satu contoh penuh membuka subbab ini: dari situasi sintesis dan pertanyaan terbuka: motor Listrik untuk Mesin: AC, BLDC, Servo, dan Stepper diambil kasus yang memuat sintesis, lalu sintesis dan pertanyaan terbuka buku ini dikerjakan mengikuti pakem encoder inkremental menghitung pulsa; absolut membaca kode posisi sampai diperoleh hasil yang ditafsirkan maknanya dalam situasi tersebut.</p>
-  <ul>
-    <li>Latihan meniru: selesaikan kasus sejajar dengan mengganti data sintesis dari contoh, tanpa mengubah urutan langkahnya.</li>
-    <li>Latihan mengubah: susun ulang kasusnya sehingga sintesis dan pertanyaan terbuka buku ini harus dimulai dari besaran yang berbeda, dan jelaskan penyesuaian langkahnya.</li>
-    <li>Latihan menilai: bandingkan dua pengerjaan yang sama-sama sampai ke jawaban; tentukan mana yang alasannya sah dan tulis dasar penilaiannya.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Ruang lingkup subbab ini ialah pokok judulnya di dalam sintesis dan pertanyaan terbuka: motor Listrik untuk Mesin: AC, BLDC, Servo, dan Stepper. Ruang subbab sebelumnya ("Bukti, data, dan contoh pendukung sintesis dan pertanyaan terbuka buku ini") dan subbab berikutnya ("Sejarah singkat pemahaman tentang sintesis dan pertanyaan terbuka buku ini") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Bukti, data, dan contoh pendukung sintesis dan pertanyaan terbuka buku ini" sebagai bekal masuk; tanpa bekal itu, sintesis dan pertanyaan terbuka buku ini kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Sejarah singkat pemahaman tentang sintesis dan pertanyaan terbuka buku ini", yang memakai pokok ini sebagai langkah awal pengerjaannya. Dalam susunan cabang Kontrol Mekatronika dan Robotika, subbab ini menempati simpul yang menghubungkan sintesis dan pertanyaan terbuka: motor Listrik untuk Mesin: AC, BLDC, Servo, dan Stepper dengan pakem aktuator mengubah sinyal kendali menjadi gerak mekanik; menguasainya membuat pakem-pakem tetangga dalam bab ini terbaca sebagai satu kesatuan.</p>
-
-  <h4>Kesalahan umum</h4>
-  <p>Pada sintesis dan pertanyaan terbuka buku ini, kekeliruan khas pembaca adalah tertukar antara sintesis dan pertanyaan terbuka buku ini, serta lalai menuliskan satuan atau tanda pada hasil antara. Karena itu subbab ini meletakkan dua pengerjaan berdampingan — yang keliru dan yang benar — dan meminta pembaca menemukan baris pertama yang menyimpang sebelum membaca perbaikannya.</p>
-
-  </details>
-
-  <details>
-  <summary><h3>D. Sejarah singkat pemahaman tentang sintesis dan pertanyaan terbuka buku ini</h3></summary>
-
-  <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan sintesis dan pertanyaan terbuka buku ini secara tepat dalam rangkaian sintesis dan pertanyaan terbuka: motor Listrik untuk Mesin: AC, BLDC, Servo, dan Stepper. Keberhasilan subbab ini tampak ketika pembaca mengerjakan ulang pokok sintesis tanpa membuka contoh dan mampu menyebutkan syarat yang membuat pengerjaannya sah.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok sejarah singkat pemahaman tentang sintesis dalam sintesis dan pertanyaan terbuka: motor Listrik untuk Mesin: AC, BLDC, Servo, dan Stepper</li>
-    <li>Pokok pertanyaan terbuka buku ini pada subbab ini</li>
-    <li>Kerangka: sinyal standar 4-20 mA kebal gangguan dan putus terdeteksi; kerangka kerja terkait: servo berumpan-balik tertutup; stepper umumnya terbuka</li>
-    <li>Fokus bahasan: kesalahan tafsir yang paling sering muncul pada pokok ini</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Definisi kerja yang dipakai sejak subbab ini: sintesis dan pertanyaan terbuka buku ini dipahami mengikuti pakem kelompok Sensor dan Aktuator — servo berumpan-balik tertutup; stepper umumnya terbuka. Unsur istilah yang menyusunnya (sintesis; pertanyaan terbuka buku ini) diurai lebih dulu, sebab kekeliruan pada sintesis dan pertanyaan terbuka: motor Listrik untuk Mesin: AC, BLDC, Servo, dan Stepper umumnya berawal dari istilah yang tertukar. Setiap lambang diperkenalkan bersama nama besaran dan satuannya, lalu dipertahankan maknanya sampai bab berakhir.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Prosedur pada sintesis dan pertanyaan terbuka buku ini bertumpu pada pakem kelompok ini: strain gauge: faktor gauge ±2 untuk foil logam. Setiap pemakaiannya ditulis sebagai urutan langkah yang dapat diperiksa ulang oleh pembaca lain.</p>
-  <ul>
-    <li>Tulis ulang soal sintesis dan pertanyaan terbuka buku ini dengan kalimat sendiri: apa datanya, apa yang dicari.</li>
-    <li>Periksa syarat berlakunya pakem pada data tersebut dan tuliskan alasan pemilihan kaidahnya di tepi pengerjaan.</li>
-    <li>Kerjakan substitusi tahap demi tahap tanpa melompat baris, jaga konsistensi satuan dan tanda pada setiap baris.</li>
-    <li>Tutup dengan uji balik: cocokkan hasil terhadap taksiran awal dan terhadap bunyi pertanyaan semula.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Satu contoh penuh membuka subbab ini: dari situasi sintesis dan pertanyaan terbuka: motor Listrik untuk Mesin: AC, BLDC, Servo, dan Stepper diambil kasus yang memuat sintesis, lalu sintesis dan pertanyaan terbuka buku ini dikerjakan mengikuti pakem karakteristik statis: linearitas, histeresis, resolusi, sensitivitas sampai diperoleh hasil yang ditafsirkan maknanya dalam situasi tersebut.</p>
-  <ul>
-    <li>Latihan meniru: selesaikan kasus sejajar dengan mengganti data sintesis dari contoh, tanpa mengubah urutan langkahnya.</li>
-    <li>Latihan mengubah: susun ulang kasusnya sehingga sintesis dan pertanyaan terbuka buku ini harus dimulai dari besaran yang berbeda, dan jelaskan penyesuaian langkahnya.</li>
-    <li>Latihan menilai: bandingkan dua pengerjaan yang sama-sama sampai ke jawaban; tentukan mana yang alasannya sah dan tulis dasar penilaiannya.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Di sini sintesis dan pertanyaan terbuka: motor Listrik untuk Mesin: AC, BLDC, Servo, dan Stepper dibatasi pada pokok judul subbab ini saja. Ruang subbab sebelumnya ("Penerapan sintesis dan pertanyaan terbuka buku ini pada kasus nyata") dan subbab berikutnya ("Teknik pengukuran yang terkait dengan sintesis dan pertanyaan terbuka buku ini") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Penerapan sintesis dan pertanyaan terbuka buku ini pada kasus nyata" sebagai bekal masuk; tanpa bekal itu, sintesis dan pertanyaan terbuka buku ini kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Teknik pengukuran yang terkait dengan sintesis dan pertanyaan terbuka buku ini", yang memakai pokok ini sebagai langkah awal pengerjaannya. Dalam susunan cabang Kontrol Mekatronika dan Robotika, subbab ini menempati simpul yang menghubungkan sintesis dan pertanyaan terbuka: motor Listrik untuk Mesin: AC, BLDC, Servo, dan Stepper dengan pakem aktuator mengubah sinyal kendali menjadi gerak mekanik; menguasainya membuat pakem-pakem tetangga dalam bab ini terbaca sebagai satu kesatuan.</p>
-
-  </details>
-
-  <details>
-  <summary><h3>E. Teknik pengukuran yang terkait dengan sintesis dan pertanyaan terbuka buku ini</h3></summary>
-
-  <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan sintesis dan pertanyaan terbuka buku ini secara tepat dalam rangkaian sintesis dan pertanyaan terbuka: motor Listrik untuk Mesin: AC, BLDC, Servo, dan Stepper. Tujuan ini terukur dari langkah tertulis yang lengkap pada soal setara mengenai sintesis — bukan dari jawaban akhir yang ditebak tanpa alasan.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok teknik pengukuran yang terkait dengan sintesis dalam sintesis dan pertanyaan terbuka: motor Listrik untuk Mesin: AC, BLDC, Servo, dan Stepper</li>
-    <li>Pokok pertanyaan terbuka buku ini pada subbab ini</li>
-    <li>Kerangka: encoder inkremental menghitung pulsa; absolut membaca kode posisi; kerangka kerja terkait: sinyal standar 4-20 mA kebal gangguan dan putus terdeteksi</li>
-    <li>Fokus bahasan: batas penggunaannya di luar konteks bab ini</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Subbab ini membuka dengan menegaskan arti sintesis dan pertanyaan terbuka buku ini sebagaimana dirumuskan pakem kelompok Sensor dan Aktuator: servo berumpan-balik tertutup; stepper umumnya terbuka. Unsur istilah yang menyusunnya (sintesis; pertanyaan terbuka buku ini) diurai lebih dulu, sebab kekeliruan pada sintesis dan pertanyaan terbuka: motor Listrik untuk Mesin: AC, BLDC, Servo, dan Stepper umumnya berawal dari istilah yang tertukar. Setiap lambang diperkenalkan bersama nama besaran dan satuannya, lalu dipertahankan maknanya sampai bab berakhir.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Kaidah hitung yang mengatur sintesis dan pertanyaan terbuka buku ini diringkas oleh pakem kelompok berikut: aktuator mengubah sinyal kendali menjadi gerak mekanik. Subbab ini menurunkan kaidah itu dari definisi, lalu memakainya dalam prosedur baku berikut.</p>
-  <ul>
-    <li>Berangkat dari definisi sintesis dan pertanyaan terbuka buku ini pada label sebelumnya, tuliskan hubungan yang menghubungkan besaran diketahui dengan yang ditanyakan.</li>
-    <li>Susun data ke bentuk yang diminta kaidah (samakan satuan, rapikan tanda, kelompokkan suku sejenis bila ada).</li>
-    <li>Jalankan prosedur baris demi baris; di setiap pergantian baris, sebutkan kaidah yang dipakai agar pengerjaan dapat diaudit.</li>
-    <li>Nilai hasil dengan dua cara: taksiran kewajaran dan pengerjaan balik dari jawaban menuju data awal.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Contoh terpandu pada subbab ini menuntaskan satu kasus sintesis dari awal sampai akhir: rumusan soal, penerapan pakem LVDT mengukur 0,25 mm sampai 250 mm tanpa gesekan inti pada sintesis dan pertanyaan terbuka buku ini, sampai penafsiran hasil — setiap baris hitungan diberi keterangan kaidah yang sedang dipakai.</p>
-  <ul>
-    <li>Kerjakan soal dengan pola contoh tetapi data sintesis yang baru; kunci hanya memuat hasil akhir, jadi langkah harus ditulis lengkap.</li>
-    <li>Buat satu soal setara tentang sintesis dan pertanyaan terbuka buku ini dari konteks bab ini, tukarkan dengan pembaca lain, dan nilai pengerjaannya memakai daftar periksa subbab ini.</li>
-    <li>Tutup subbab dengan satu soal campuran yang memadukan subbab ini dengan subbab sebelumnya dalam bab yang sama.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Subbab ini hanya membahas pokok pada judulnya dalam sintesis dan pertanyaan terbuka: motor Listrik untuk Mesin: AC, BLDC, Servo, dan Stepper. Ruang subbab sebelumnya ("Sejarah singkat pemahaman tentang sintesis dan pertanyaan terbuka buku ini") dan subbab berikutnya ("Sintesis sementara mengenai sintesis dan pertanyaan terbuka buku ini") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Sejarah singkat pemahaman tentang sintesis dan pertanyaan terbuka buku ini" sebagai bekal masuk; tanpa bekal itu, sintesis dan pertanyaan terbuka buku ini kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Sintesis sementara mengenai sintesis dan pertanyaan terbuka buku ini", yang memakai pokok ini sebagai langkah awal pengerjaannya. Kedudukan subbab ini pada cabang Kontrol Mekatronika dan Robotika ditopang oleh pakem encoder inkremental menghitung pulsa; absolut membaca kode posisi; dari simpul itulah jalur belajar diteruskan ke pokok lain yang memakai hasil sintesis dan pertanyaan terbuka buku ini sebagai bahan mentahnya.</p>
-
-  <h4>Kesalahan umum</h4>
-  <p>Notasi pada sintesis dan pertanyaan terbuka buku ini rawan disalahbaca ketika lambang yang sama dipakai untuk dua makna berbeda saat konteksnya bergeser di dalam sintesis dan pertanyaan terbuka: motor Listrik untuk Mesin: AC, BLDC, Servo, dan Stepper. Subbab ini menegaskan kembali arti tiap lambang saat pertama muncul, menekankan pakem aktuator mengubah sinyal kendali menjadi gerak mekanik, dan menutup dengan daftar kekeliruan tulis yang wajib dihindari pembaca.</p>
-
-  </details>
-
-  <details>
-  <summary><h3>F. Sintesis sementara mengenai sintesis dan pertanyaan terbuka buku ini</h3></summary>
-
-  <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan sintesis dan pertanyaan terbuka buku ini secara tepat dalam rangkaian sintesis dan pertanyaan terbuka: motor Listrik untuk Mesin: AC, BLDC, Servo, dan Stepper. Tujuan ini terukur dari langkah tertulis yang lengkap pada soal setara mengenai sintesis — bukan dari jawaban akhir yang ditebak tanpa alasan.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok sintesis sementara mengenai sintesis dalam sintesis dan pertanyaan terbuka: motor Listrik untuk Mesin: AC, BLDC, Servo, dan Stepper</li>
-    <li>Pokok pertanyaan terbuka buku ini pada subbab ini</li>
-    <li>Kerangka: LVDT mengukur 0,25 mm sampai 250 mm tanpa gesekan inti; kerangka kerja terkait: sinyal standar 4-20 mA kebal gangguan dan putus terdeteksi</li>
-    <li>Fokus bahasan: kesalahan tafsir yang paling sering muncul pada pokok ini</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Pengertian pokok yang dikunci di subbab ini ialah sintesis dan pertanyaan terbuka buku ini, dibaca persis dalam pakem kelompok Sensor dan Aktuator: servo berumpan-balik tertutup; stepper umumnya terbuka. Unsur istilah yang menyusunnya (sintesis; pertanyaan terbuka buku ini) diurai lebih dulu, sebab kekeliruan pada sintesis dan pertanyaan terbuka: motor Listrik untuk Mesin: AC, BLDC, Servo, dan Stepper umumnya berawal dari istilah yang tertukar. Setiap lambang diperkenalkan bersama nama besaran dan satuannya, lalu dipertahankan maknanya sampai bab berakhir.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Rumus tumpuan subbab ini adalah pakem kelompok berikut: sinyal standar 4-20 mA kebal gangguan dan putus terdeteksi. Hubungan itu dipakai hanya setelah syarat pada data terpenuhi, bukan dihafal lepas dari konteks sintesis dan pertanyaan terbuka buku ini.</p>
-  <ul>
-    <li>Catat besaran yang diketahui dan yang ditanyakan pada sintesis dan pertanyaan terbuka buku ini, lengkap dengan satuan dan tandanya.</li>
-    <li>Tentukan kaidah dari pakem di atas yang syaratnya cocok dengan data; bila syaratnya tidak terpenuhi, kembali ke definisi pada label sebelumnya.</li>
-    <li>Ganti nilai ke dalam rumus selangkah demi selangkah — satu baris untuk satu operasi — supaya titik kekeliruan mudah dilacak.</li>
-    <li>Periksa hasil dengan taksiran kasar dan dengan memasukkannya kembali ke hubungan awal; hasil baru diterima bila kedua pemeriksaan itu lolos.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Contoh yang dikerjakan sampai tuntas memakai sebuah soal terstruktur tentang sintesis dan pertanyaan terbuka: motor Listrik untuk Mesin: AC, BLDC, Servo, dan Stepper yang memuat sintesis: diketahui dan ditanyakan ditulis lebih dulu, pakem aktuator mengubah sinyal kendali menjadi gerak mekanik diterapkan pada sintesis dan pertanyaan terbuka buku ini baris demi baris disertai alasan tiap langkah, dan hasil akhirnya ditafsirkan kembali ke bunyi soal — tidak berhenti pada angka.</p>
-  <ul>
-    <li>Soal tiruan: kerjakan kembali contoh dengan data pada sintesis diganti; selesaikan sebelum membuka pembahasan.</li>
-    <li>Soal ubahan: tukar besaran yang ditanyakan pada sintesis dan pertanyaan terbuka buku ini, lalu tunjukkan langkah mana yang berubah karenanya.</li>
-    <li>Soal penalaran: periksa pengerjaan teman yang disediakan di subbab ini, temukan baris pertamanya yang keliru, dan perbaiki dengan alasan tertulis.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Ruang lingkup subbab ini ialah pokok judulnya di dalam sintesis dan pertanyaan terbuka: motor Listrik untuk Mesin: AC, BLDC, Servo, dan Stepper. Ruang subbab sebelumnya ("Teknik pengukuran yang terkait dengan sintesis dan pertanyaan terbuka buku ini") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Teknik pengukuran yang terkait dengan sintesis dan pertanyaan terbuka buku ini" sebagai bekal masuk; tanpa bekal itu, sintesis dan pertanyaan terbuka buku ini kehilangan titik berangkatnya. Sebagai subbab penutup, pokok ini menjadi bekal akhir buku dan jembatan ke buku lain dalam kelompok Sensor dan Aktuator. Pada peta cabang Kontrol Mekatronika dan Robotika, pokok ini bertumpu pada pakem RTD Pt100 linear; termokopel berjangkauan suhu lebih lebar dan menjadi prasyarat membaca pakem lain dalam bab yang sama.</p>
+  <p>Membuat jadwal perawatan identik untuk motor penggerak utama kritis dan kipas cadangan yang jarang menyala.</p>
 
   </details>
 
