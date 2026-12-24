@@ -45,7 +45,7 @@
   <p><strong>Brief:</strong></p>
   <h4>Tujuan</h4><p>Pembaca dapat menjelaskan alasan desain <em>water jacket</em> lebih rapat di kepala silinder daripada di bagian bawah blok.</p>
   <h4>Poin bahasan</h4><p>Fluks panas lokal di puncak langkah (dekat TMA) bisa > 1 MW/m<sup>2</sup> sedangkan di TMB jauh lebih kecil; peran katup buang dan mahkota piston sebagai komponen terpanas.</p>
-  <h4>Definisi &amp; notasi</h4><p>Konduksi dinding: q'' = k T<sub>dalam</sub> - T<sub>luar</sub>δ<sub>w</sub>. Untuk dinding aluminium (k ≈ 160 W/(m·K)) tebal 8 mm dengan q'' = 0,6 MW/m<sup>2</sup>, beda suhu dinding Δ T = (6× 10<sup>5</sup>)(0,008)/160 = 30 °C.</p>
+  <h4>Definisi &amp; notasi</h4><p>Konduksi dinding: q'' = k (T<sub>dalam</sub> − T<sub>luar</sub>) / δ<sub>w</sub>. Untuk dinding aluminium (k ≈ 160 W/(m·K)) tebal 8 mm dengan q'' = 0,6 MW/m<sup>2</sup>, beda suhu dinding Δ T = (6× 10<sup>5</sup>)(0,008)/160 = 30 °C.</p>
   <h4>Rumus &amp; prosedur</h4><p>Tentukan fluks lokal -> hitung Δ T konduksi dinding -> pastikan sisi luar dinding berada aman di bawah batas <em>film boiling</em> pendingin.</p>
   <h4>Contoh &amp; latihan</h4><p>Untuk material besi cor (k ≈ 50 W/(m·K)) pada ketebalan dan fluks yang sama (8 mm, 0,6 MW/m<sup>2</sup>), beda suhu dinding melonjak menjadi (6× 10<sup>5</sup>)(0,008)/50 = 96 °C! Latihan: jelaskan mengapa kepala silinder aluminium mengurangi kecenderungan <em>knock</em> dibanding besi cor.</p>
   <h4>Batas Cakupan</h4><p>Tidak membahas analisis CFD <em>conjugate heat transfer</em>. Rujukan: Heywood (2018), bab 12.</p>
@@ -124,7 +124,7 @@
   <h4>Poin bahasan</h4><p>Area sempit berkecepatan tinggi di dekat dudukan katup buang; lubang <em>bleed</em> pada titik tertinggi; bahaya pendidihan lokal (<em>nucleate boiling</em> terkendali vs <em>film boiling</em> berbahaya).</p>
   <h4>Definisi &amp; notasi</h4><p>Koefisien konveksi paksa turbulen naik kira-kira sebagai h ∝ V<sup>0,8</sup> (korelasi Dittus-Boelter konseptual).</p>
   <h4>Rumus &amp; prosedur</h4><p>Pastikan seluruh bagian atas kepala silinder memiliki jalur buang udara ke tangki ekspansi -> jaga kecepatan lokal di atas ambang stagnasi.</p>
-  <h4>Contoh &amp; latihan</h4><p>Jika kecepatan lokal <em>coolant</em> di dekat busi turun menjadi separuh akibat endapan kerak, koefisien konveksi h turun menjadi (0,5)<sup>0,8</sup> = 0,574 (-42,6%!), memicu kenaikan suhu logam drastis. Latihan: jelaskan efek <em>bleding</em> udara yang tidak tuntas pasca-penggantian cairan pendingin.</p>
+  <h4>Contoh &amp; latihan</h4><p>Jika kecepatan lokal <em>coolant</em> di dekat busi turun menjadi separuh akibat endapan kerak, koefisien konveksi h turun menjadi (0,5)<sup>0,8</sup> = 0,574 (-42,6%!), memicu kenaikan suhu logam drastis. Latihan: jelaskan efek <em>bleeding</em> udara yang tidak tuntas pasca-penggantian cairan pendingin.</p>
   <h4>Batas Cakupan</h4><p>Pemetaan detail <em>nozzle jet</em> balap tidak dibahas. Rujukan: Heywood (2018), bab 12.</p>
   <h4>Keterkaitan</h4><p>Melengkapi Bab 1C (fluks panas lokal).</p>
   <h4>Kesalahan umum</h4><p>Mengisi radiator penuh lalu langsung menutup tanpa membiarkan gelembung udara keluar dari kepala silinder.</p>
@@ -164,7 +164,7 @@
   <p><strong>Brief:</strong></p>
   <h4>Tujuan</h4><p>Pembaca dapat menaksir kebutuhan laju alir pompa pendingin dan kapasitas dasar radiator.</p>
   <h4>Poin bahasan</h4><p>Input: BP<sub>maks</sub>, η<sub>f,b</sub>, fraksi Q̇<sub>w</sub>/Q̇<sub>in</sub>, jenis <em>coolant</em>, dan batas Δ T radiator (8–10 °C).</p>
-  <h4>Definisi &amp; notasi</h4><p>ṁ<sub>c</sub> = (Q̇<sub>w</sub>)/(c<sub>p,c) Δ T<sub>c</sub></sub>, lalu V̇<sub>c</sub> = ṁ<sub>c</sub> / ρ<sub>c</sub>.</p>
+  <h4>Definisi &amp; notasi</h4><p>ṁ<sub>c</sub> = Q̇<sub>w</sub> / (c<sub>p,c</sub> ΔT<sub>c</sub>), lalu V̇<sub>c</sub> = ṁ<sub>c</sub> / ρ<sub>c</sub>.</p>
   <h4>Rumus &amp; prosedur</h4><p>Hitung Q̇<sub>w</sub> dari daya mesin -> tentukan c<sub>p,c</sub> dan ρ<sub>c</sub> -> hitung debit L/min pompa.</p>
   <h4>Contoh &amp; latihan</h4><p>Mesin 90 kW, η<sub>f,b</sub> = 0,30 (Q̇<sub>in</sub> = 300 kW), fraksi pendingin 24% (Q̇<sub>w</sub> = 72 kW), glikol 50/50 (c<sub>p</sub> = 3,55, ρ = 1.050 kg/m<sup>3</sup>), Δ T<sub>c</sub> = 10 °C: ṁ<sub>c</sub> = 72/(3,55 × 10) = 2,03 kg/s, atau V̇<sub>c</sub> = 1,93 L/s = 115,9 L/min. Latihan: hitung ulang jika Δ T<sub>c</sub> dibatasi menjadi 7 °C.</p>
   <h4>Batas Cakupan</h4><p>Mengabaikan kontribusi perpindahan panas langsung dari permukaan luar blok. Rujukan: Pulkrabek (2014), bab 10.</p>
@@ -241,7 +241,7 @@
   <p><strong>Brief:</strong></p>
   <h4>Tujuan</h4><p>Pembaca dapat membedakan gejala penyumbatan eksternal dari penyumbatan internal.</p>
   <h4>Poin bahasan</h4><p>Sisi udara: serangga, lumpur, sirip rebah (<em>bent fins</em>); sisi cairan: endapan kerak kapur, karat, atau campuran <em>coolant</em> tidak cocok yang mengental (<em>gel</em>); tahanan fouling R<sub>f</sub>.</p>
-  <h4>Definisi &amp; notasi</h4><p>Penambahan tahanan fouling mengubah (1)/(UA<sub>kotor)</sub> = (1)/(UA<sub>bersih)</sub> + R<sub>f</sub>. Bila UA turun 30%, beda suhu air–udara harus naik tajam untuk membuang Q̇<sub>w</sub> yang sama.</p>
+  <h4>Definisi &amp; notasi</h4><p>Penambahan tahanan fouling mengubah 1 / UA<sub>kotor</sub> = 1 / UA<sub>bersih</sub> + R<sub>f</sub>. Bila UA turun 30%, beda suhu air–udara harus naik tajam untuk membuang Q̇<sub>w</sub> yang sama.</p>
   <h4>Rumus &amp; prosedur</h4><p>Gunakan <em>infrared thermometer</em> untuk memetakan suhu permukaan radiator: area bawah/tengah dingin saat bagian atas mendidih menandakan pipa internal tersumbat -> periksa kebersihan sirip luar terlebih dahulu.</p>
   <h4>Contoh &amp; latihan</h4><p>Jika radiator bersih memiliki UA = 1,40 kW/K dan kerak/debu menurunkan nilai tersebut sebesar 35% (UA = 0,91 kW/K), maka pada beban Q̇<sub>w</sub> = 50 kW, beda suhu rata-rata yang dibutuhkan melonjak dari 35,7 °C ke 54,9 °C! Latihan: sebutkan risiko menyemprot sirip aluminium radiator memakai <em>pressure washer</em> bertekanan terlalu tinggi.</p>
   <h4>Batas Cakupan</h4><p>Prosedur pembersihan kimia asam korosif tidak disarankan tanpa panduan pabrik. Rujukan: Heywood (2018), bab 12.</p>
@@ -262,7 +262,7 @@
   <p><strong>Brief:</strong></p>
   <h4>Tujuan</h4><p>Pembaca memahami alasan sirip di kepala silinder dibuat lebih lebar dan rapat daripada di blok bawah.</p>
   <h4>Poin bahasan</h4><p>Konduksi radial/aksial sepanjang sirip; konveksi paksa udara; definisi efisiensi sirip η<sub>f</sub>; parameter m = √(2h/(k t)) (untuk sirip tipis lurus).</p>
-  <h4>Definisi &amp; notasi</h4><p>Laju panas per sirip: q<sub>f</sub> = η<sub>f</sub> h A<sub>f</sub> (T<sub>b</sub> - T_∞), dengan efisiensi tipikal η<sub>f</sub> = (tanh(m L<sub>c</sub>))/(m L<sub>c</sub>).</p>
+  <h4>Definisi &amp; notasi</h4><p>Laju panas per sirip: q<sub>f</sub> = η<sub>f</sub> h A<sub>f</sub> (T<sub>b</sub> − T<sub>∞</sub>), dengan efisiensi tipikal η<sub>f</sub> = (tanh(m L<sub>c</sub>))/(m L<sub>c</sub>).</p>
   <h4>Rumus &amp; prosedur</h4><p>Evaluasi jarak antar-sirip (<em>pitch</em>) agar lapisan batas termal kedua sisi tidak bertabrakan -> periksa material (aluminium k ≈ 160 vs besi cor k ≈ 50).</p>
   <h4>Contoh &amp; latihan</h4><p>Sebuah silinder menggunakan sirip aluminium (k = 160 W/(m·K)) setebal t = 3 mm (0,003 m), panjang L<sub>c</sub> = 40 mm (0,04 m), h = 80 W/(m<sup>2</sup>K). Maka m = √(2(80)/(160× 0,003)) = 18,26 m<sup>-1</sup>, m L<sub>c</sub> = 0,730, dan η<sub>f</sub> = tanh(0,730)/0,730 = 0,853 (85,3%). Latihan: hitung ulang efisiensi jika sirip diganti besi cor (k = 50).</p>
   <h4>Batas Cakupan</h4><p>Analisis optimalisasi berat sirip profil parabola berada di Perpindahan Kalor. Rujukan: Pulkrabek (2014), bab 10.</p>
@@ -398,7 +398,7 @@
   <h4>Definisi &amp; notasi</h4><p>Mengaktifkan <em>heater core</em> dapat membuang tambahan ≈ 3–6 kW panas untuk sedikit meredam lonjakan suhu saat darurat.</p>
   <h4>Rumus &amp; prosedur</h4><p>Jangan pernah menuangkan air dingin ke blok mesin aluminium yang sangat panas saat mendidih (risiko <em>thermal shock</em> retak/melengkung).</p>
   <h4>Contoh &amp; latihan</h4><p>Membuka tutup radiator saat suhu 110 °C menghilangkan tekanan seketika sehingga seluruh cairan berubah menjadi uap (<em>flash boiling</em>) dan menyemburkan air mendidih ke wajah/tangan. Latihan: urutkan empat langkah penyelamatan paling aman saat selang atas radiator pecah di jalan tol.</p>
-  <h4>Batas Cakupan</h4><p>Protokol keselamatan umum; rujuk manual kendaraan masing-masing. Rujukan: Heywood (2018); SAE J1349 (2025).</p>
+  <h4>Batas Cakupan</h4><p>Protokol keselamatan umum; rujuk manual kendaraan masing-masing. Rujukan: Heywood (2018); Bosch (2022).</p>
   <h4>Keterkaitan</h4><p>Menutup Bab 5 dan mengantar ke kontrol temperatur Bab 6.</p>
   <h4>Kesalahan umum</h4><p>Langsung menyiram radiator atau mengisi air dingin ke dalam mesin yang sedang berasap panas.</p>
   </details>
@@ -570,7 +570,7 @@
   <p><strong>Brief:</strong></p>
   <h4>Tujuan</h4><p>Pembaca memahami kompromi antara kehalusan pori filtrasi (mikron) dan penurunan tekanan (Δ p).</p>
   <h4>Poin bahasan</h4><p>Media selulosa vs sintetis (<em>glass-fiber blend</em>); peringkat filtrasi nominal vs absolut (β-ratio); kisaran umum filter otomotif (15–35 μm untuk menangkap partikel abrasif seukuran celah bantalan).</p>
-  <h4>Definisi &amp; notasi</h4><p>Rasio beta: β<sub>x</sub> = fracN<sub>masuk ≥ x μm</sub>N<sub>keluar ≥ x μm</sub>. Efisiensi filtrasi = (1 - 1/β<sub>x</sub>)× 100%. Contoh: β<sub>20</sub> = 20 berarti efisiensi 95% pada partikel ≥ 20 μm.</p>
+  <h4>Definisi &amp; notasi</h4><p>Rasio beta: β<sub>x</sub> = N<sub>masuk ≥ x μm</sub> / N<sub>keluar ≥ x μm</sub>. Efisiensi filtrasi = (1 - 1/β<sub>x</sub>)× 100%. Contoh: β<sub>20</sub> = 20 berarti efisiensi 95% pada partikel ≥ 20 μm.</p>
   <h4>Rumus &amp; prosedur</h4><p>Pilih filter sesuai spesifikasi pabrikan (ulir, ukuran <em>gasket</em>, dan nilai tekan <em>bypass</em>) -> ganti bersamaan dengan oli -> cek kebocoran <em>seal</em> saat start pertama.</p>
   <h4>Contoh &amp; latihan</h4><p>Jika sebuah filter memiliki β<sub>20</sub> = 50, maka hanya 1 dari 50 partikel berukuran ≥ 20 μm yang lolos (efisiensi 98%). Memakai filter dengan pori terlalu rapat tanpa memperluas area lipatan (<em>pleats</em>) membuat Δ p naik cepat! Latihan: hitung efisiensi filtrasi untuk β<sub>15</sub> = 10.</p>
   <h4>Batas Cakupan</h4><p>Tidak membahas filtrasi sentrifugal truk besar secara rinci. Rujukan: Pulkrabek (2014), bab 10.</p>
@@ -793,7 +793,7 @@
 <details>
 <summary><h2>Bab 11: Pengaruh Temperatur Mesin terhadap Kinerja dan Emisi</h2></summary>
 
-<p><strong>Catatan:</strong> Bab ini menutup Buku 18 dengan mengaitkan kembali seluruh materi pendinginan dan pelumasan terhadap parameter kinerja Buku 17 (η<sub>v</sub>, FMEP, extBSFC, extknock) dan emisi gas buang.</p>
+<p><strong>Catatan:</strong> Bab ini menutup Buku 18 dengan mengaitkan kembali seluruh materi pendinginan dan pelumasan terhadap parameter kinerja Buku 17 (η<sub>v</sub>, FMEP, BSFC, <em>knock</em>) dan emisi gas buang.</p>
 
   <details>
   <summary><h3>A. Pengaruh temperatur terhadap efisiensi volumetrik dan daya rem</h3></summary>
@@ -847,7 +847,7 @@
   <h4>Rumus &amp; prosedur</h4><p>Lakukan audit butir 1–10 saat penerimaan mesin bekas, persiapan perjalanan berat, atau evaluasi pasca-<em>overheat</em>.</p>
   <h4>Contoh &amp; latihan</h4><p>Audit cepat pada mobil yang sering panas menemukan dua cacat sekaligus: <em>fan shroud</em> hilang (Butir 4) dan tutup radiator bocor di 0,4 bar (Butir 2). Perbaikan kedua item murah tersebut langsung menormalkan suhu tanpa perlu mengganti radiator! Latihan: jalankan audit butir 1–5 pada sistem pendingin kendaraan terdekat.</p>
   <h4>Batas Cakupan</h4><p>Selalu utamakan prosedur keselamatan (mesin dingin, APD mata/tangan). Rujukan: Heywood (2018); SAE J300 (2024).</p>
-  <h4>Keterkaitan</h4><p>Menutup Buku 18 sebagai panduan kendali mutu praktis.</p>
+  <h4>Keterkaitan</h4><p>Menjembatani bab evaluasi kinerja menuju bab pemeliharaan, cold-start, dan keandalan lanjutan (Bab 12–17).</p>
   <h4>Kesalahan umum</h4><p>Melakukan perbaikan satu per satu secara acak (<em>parts cannon</em>) tanpa menjalankan daftar periksa sistematis.</p>
   </details>
 
@@ -861,7 +861,7 @@
   <h4>Rumus &amp; prosedur</h4><p>Verifikasi seluruh angka -> periksa kecukupan <em>oil cooler</em> tambahan untuk Q̇<sub>oil</sub> = 18,75 kW -> tetapkan spesifikasi <code>SAE 5W-30 API SQ</code> (2025) untuk proteksi LSPI mesin <em>turbo</em>.</p>
   <h4>Contoh &amp; latihan</h4><p>Pada beban puncak terus-menerus, kebutuhan aliran udara radiator 2,32 m<sup>3</sup>/s menunjukkan mengapa <em>fan shroud</em> rapat dan celah <em>condenser</em> bersih sangat krusial di iklim tropis. Latihan: hitung laju alir oli minimum (L/min) bila Δ T<sub>oil</sub> = 18 °C (c<sub>p</sub> = 2,1, ρ = 850).</p>
   <h4>Batas Cakupan</h4><p>Contoh dibatasi pada estimasi rekayasa sistem, bukan perancangan CAD rinci. Rujukan: Heywood (2018); SAE J300 (2024); API (2025).</p>
-  <h4>Keterkaitan</h4><p>Sintesis penuh Buku 18 dan penghubung ke Buku 17.</p>
+  <h4>Keterkaitan</h4><p>Rangkuman transisi paruh buku menuju Bab 12–17 dan sintesis akhir pada Bab 18 dan penghubung ke Buku 17.</p>
   <h4>Kesalahan umum</h4><p>Merancang kapasitas radiator hanya dari daya rem (100 kW) tanpa membagi efisiensi termal dan menghitung panas masuk.</p>
   </details>
 
@@ -1046,7 +1046,7 @@
   <p><strong>Brief:</strong></p>
   <h4>Tujuan</h4><p>Pembaca dapat menjelaskan keunggulan <em>water-to-air intercooler</em> untuk kemasan mesin kompak.</p>
   <h4>Poin bahasan</h4><p><em>Air-to-air</em> (ringan, sederhana, dipasang di bumper depan, jalur pipa panjang); <em>air-to-water</em> (memakai sirkuit pendingin suhu rendah terpisah <em>low-temp radiator</em>, jalur pendek, respons <em>throttle</em> cepat).</p>
-  <h4>Definisi &amp; notasi</h4><p>Efektivitas intercooler: ε<sub>IC</sub> = T<sub>in</sub> - T<sub>out</sub>T<sub>in</sub> - T<sub>ref</sub> (umumnya 0,65–0,85).</p>
+  <h4>Definisi &amp; notasi</h4><p>Efektivitas intercooler: ε<sub>IC</sub> = (T<sub>in</sub> − T<sub>out</sub>) / (T<sub>in</sub> − T<sub>ref</sub>) (umumnya 0,65–0,85).</p>
   <h4>Rumus &amp; prosedur</h4><p>Periksa kebocoran pipa <em>boost</em> dan kebersihan kisi <em>intercooler</em> -> cek suhu udara keluar <em>intercooler</em> via sensor IAT.</p>
   <h4>Contoh &amp; latihan</h4><p>Udara keluar turbo T<sub>in</sub> = 130 °C pada udara luar T<sub>ref</sub> = 30 °C dengan ε<sub>IC</sub> = 0,75 didinginkan hingga T<sub>out</sub> = 130 - 0,75(100) = 55 °C (menaikkan kerapatan udara secara drastis!). Latihan: hitung T<sub>out</sub> jika efektivitas turun ke 0,55 akibat sirip tertutup lumpur.</p>
   <h4>Batas Cakupan</h4><p>Perhitungan luas sirip penukar panas di luar cakupan buku ini. Rujukan: Ferguson & Kirkpatrick (2015), bab 8.</p>
@@ -1185,8 +1185,8 @@
   <p><strong>Catatan:</strong> Menjelaskan kurva hambatan-temperatur negatif pada sensor ECT dan dampaknya bila sinyal rusak.</p>
   <p><strong>Brief:</strong></p>
   <h4>Tujuan</h4><p>Pembaca mampu memverifikasi kesehatan sensor ECT dengan multimeter atau <em>scan tool</em>.</p>
-  <h4>Poin bahasan</h4><p>Termistor <em>Negative Temperature Coefficient</em> (NTC): suhu naik → hambatan (Omega) turun; rangkaian pembagi tegangan 5 V ke ECU; sinyal untuk kontrol kipas, <em>cold enrichment</em>, dan indikator dashboard.</p>
-  <h4>Definisi &amp; notasi</h4><p>Pada 20 °C, hambatan ECT khas ≈ 2,2–2,8 kOmega; pada 90 °C, turun ke ≈ 200–300 Omega (tergantung pabrikan).</p>
+  <h4>Poin bahasan</h4><p>Termistor <em>Negative Temperature Coefficient</em> (NTC): suhu naik → hambatan (Ω) turun; rangkaian pembagi tegangan 5 V ke ECU; sinyal untuk kontrol kipas, <em>cold enrichment</em>, dan indikator dashboard.</p>
+  <h4>Definisi &amp; notasi</h4><p>Pada 20 °C, hambatan ECT khas ≈ 2,2–2,8 kΩ; pada 90 °C, turun ke ≈ 200–300 Ω (tergantung pabrikan).</p>
   <h4>Rumus &amp; prosedur</h4><p>Bandingkan pembacaan ECT di <em>scan tool</em> saat pagi dingin dengan suhu udara luar (harus selisih < 3 °C) -> periksa kabel dan konektor dari korosi.</p>
   <h4>Contoh &amp; latihan</h4><p>Jika konektor ECT putus (<em>open circuit</em>, hambatan tak terhingga), ECU membaca suhu ekstrem -40 °C, menyemprotkan bahan bakar berlebih dan langsung menyalakan kipas radiator kecepatan penuh sebagai mode gagal aman (<em>fail-safe</em>). Latihan: jelaskan efek <em>short circuit</em> pada kabel sensor ECT.</p>
   <h4>Batas Cakupan</h4><p>Kalibrasi detail kurva pabrikan mengacu buku servis kendaraan. Rujukan: Pulkrabek (2014), bab 10.</p>
