@@ -1477,7 +1477,7 @@
   <p>Sebelum menghitung, cocokkan jenis geometri dan definisi koefisien dengan korelasi. Selanjutnya bandingkan Re, Sc, dan L/d kasus dengan rentang yang diuji; tentukan apakah sifat berubah nyata sepanjang sistem; lalu gunakan sifat pada kondisi yang mewakili perpindahan atau koreksi yang diizinkan sumber. Jangan menambahkan faktor koreksi tanpa dasar terverifikasi [S2] (Cussler 3e).</p>
 
   <h4>Contoh &amp; latihan</h4>
-  <p>Misalkan korelasi yang dipilih diuji pada rentang Sc tertentu, sedangkan campuran yang dianalisis memiliki Sc di luar rentang itu. Jawaban yang dapat dipertanggungjawabkan bukanlah mengekstrapolasi Sh tanpa penjelasan, melainkan menandai prediksi sebagai tidak tervalidasi dan mencari data atau model yang lebih sesuai. Latihan: susun daftar Re, Sc, rasio L/d, temperatur, dan geometri yang perlu dilaporkan bersama hasil.</p>
+  <p>Misalkan korelasi yang dipilih diuji pada rentang Sc tertentu, sedangkan campuran yang dianalisis memiliki Sc di luar rentang itu. Jawaban yang dapat dipertanggungjawabkan bukanlah mengekstrapolasi Sh tanpa penjelasan, melainkan menandai prediksi sebagai tidak tervalidasi dan mencari data atau model yang lebih sesuai. Latihan: susun daftar Re, Sc, rasio L/d, temperatur, dan geometri yang perlu dilaporkan bersama hasil. <em>Contoh numerik batas Sc:</em> Untuk fluida cair dengan <em>ν</em> = 1,0×10<sup>−6</sup> m²/s dan <em>D<sub>AB</sub></em> = 2,0×10<sup>−10</sup> m²/s, diperoleh <em>Sc</em> = <em>ν/D<sub>AB</sub></em> = <strong>5.000</strong>, yang melampaui rentang validasi 0,6 &lt; <em>Sc</em> &lt; 3.000 sehingga diklasifikasikan sebagai ekstrapolasi tidak tervalidasi.</p>
 
   <h4>Batas Cakupan</h4>
   <p>Tidak ada satu koreksi universal yang mengatasi seluruh variasi temperatur, tekanan, komposisi, atau geometri. Evaluasi sifat dan faktor koreksi harus mengikuti batas eksperimen atau teori yang dinyatakan secara jelas oleh sumber.</p>
@@ -1987,7 +1987,7 @@
 <p>Hitung dahulu beban kalor dari sisi air. Kemudian, sebagai neraca energi awal, bandingkan dengan kenaikan entalpi udara lembap, <em>Q≈ṁ<sub>da</sub>(H_out-H_in)</em>, dengan <em>ṁ<sub>da</sub></em> laju massa udara kering dan <em>H</em> entalpi per massa udara kering. Menara nyata memerlukan data kondisi sepanjang kontak dan rugi-rugi. Prinsip humidifikasi serta perpindahan kalor ini diperkenalkan dalam Treybal 3e [S4].</p>
 
 <h4>Contoh &amp; latihan</h4>
-<p>Air bersirkulasi pada <em>10 kg/s</em>, didinginkan dari 40 °C menjadi 30 °C, dengan <em>c_p=4,18 kJ/(kg·K)</em>. Beban kalor yang dilepas ialah <em>10(4,18)(40-30)=418 kW</em>. Jika aliran udara kering <em>20 kg,s^-1</em>, kenaikan entalpi rata-rata yang diperlukan adalah <em>418/20=20,9 kJ/kg</em> udara kering. Latihan: jika laju air menjadi 8 kg/s pada penurunan suhu sama, beban kalor ialah 334,4 kW.</p>
+<p>Air bersirkulasi pada <em>10 kg/s</em>, didinginkan dari 40 °C menjadi 30 °C, dengan <em>c_p=4,18 kJ/(kg·K)</em>. Beban kalor yang dilepas ialah <em>10(4,18)(40-30)=418 kW</em>. Jika aliran udara kering <em>20 kg/s</em>, kenaikan entalpi rata-rata yang diperlukan adalah <em>418/20=20,9 kJ/kg</em> udara kering. Latihan: jika laju air menjadi 8 kg/s pada penurunan suhu sama, beban kalor ialah 334,4 kW.</p>
 
 <h4>Batas Cakupan</h4>
 <p>Bab ini tidak merancang dimensi menara, distribusi pengisi, kipas, maupun sistem pengendalian hanyutan tetes.</p>
@@ -2316,7 +2316,7 @@
   <p>Dalam pendekatan difusi sederhana untuk lempeng setebal <em>2L</em>, skala waktu internal adalah <em>t<sub>d</sub> ~ L<sup>2</sup>/D<sub>eff</sub></em>. Untuk estimasi orde pertama, <em>t≈ (L^2/D_eff)ln[(X_i-X_e)/(X_f-X_e)]</em>, dengan asumsi geometri tetap dan difusivitas konstan. Tentukan <em>L</em> dan <em>D_eff</em>, pastikan <em>X_f&gt;X_e</em>, lalu hitung skala waktunya. Model ini bukan pengganti solusi difusi lengkap.</p>
 
   <h4>Contoh &amp; latihan</h4>
-  <p>Untuk <em>L=0,005</em> m, <em>D_eff=10^-9</em> m²/s, <em>X_i=0,20</em>, <em>X_f=0,05</em>, dan <em>X_e=0,01</em>, diperoleh <em>L^2/D_eff=25,000</em> s dan faktor logaritmik <em>ln(0,19/0,04)=1,558</em>. Maka <em>t≈38,950</em> s atau 10,8 jam. Ini ilustrasi metode difusi internal, bukan nilai rancangan universal; lihat pembahasan perpindahan massa Cussler 3e [S2].</p>
+  <p>Untuk <em>L=0,005</em> m, <em>D_eff=10^-9</em> m²/s, <em>X_i=0,20</em>, <em>X_f=0,05</em>, dan <em>X_e=0,01</em>, diperoleh <em>L^2/D_eff=25.000</em> s dan faktor logaritmik <em>ln(0,19/0,04)=1,558</em>. Maka <em>t≈38.950</em> s atau 10,8 jam. Ini ilustrasi metode difusi internal, bukan nilai rancangan universal; lihat pembahasan perpindahan massa Cussler 3e [S2].</p>
 
   <h4>Batas Cakupan</h4>
   <p>Estimasi mengandaikan parameter efektif yang diketahui dan bentuk sederhana. Bahan berpori dapat mengalami penyusutan, perubahan porositas, atau distribusi suhu dan kadar air yang tidak seragam.</p>
@@ -2351,7 +2351,7 @@
   <p>Untuk udara ideal, <em>Y=0,622p_v/(P-p_v)</em>, dengan <em>p_v=(RH/100)p_sat(T_infty)</em> dan tekanan total <em>P</em>. Tetapkan tekanan, suhu, serta RH; hitung <em>p_v</em> dan <em>Y</em>; lalu bandingkan <em>Y_s-Y_infty</em>. Kecepatan memengaruhi koefisien perpindahan, tetapi hubungannya perlu korelasi sesuai alat dan geometri. Pilih kondisi dengan memperhatikan batas suhu produk.</p>
 
   <h4>Contoh &amp; latihan</h4>
-  <p>Pada <em>T_infty=40^°</em>C, ambil <em>p_sat≈7,38</em> kPa, RH 30%, dan <em>P=101,3</em> kPa. Maka <em>p_v=2,214</em> kPa dan <em>Y=0,622(2,214)/(101,3-2,214)≈0,0139</em> kg/kg udara kering. Nilai ini dapat dibandingkan dengan <em>Y_s</em> untuk menilai gaya pendorong; prinsip pengeringan udara dibahas Treybal 3e [S4].</p>
+  <p>Pada <em>T</em><sub>∞</sub> = 40 °C, ambil <em>p_sat≈7,38</em> kPa, RH 30%, dan <em>P=101,3</em> kPa. Maka <em>p_v=2,214</em> kPa dan <em>Y=0,622(2,214)/(101,3-2,214)≈0,0139</em> kg/kg udara kering. Nilai ini dapat dibandingkan dengan <em>Y_s</em> untuk menilai gaya pendorong; prinsip pengeringan udara dibahas Treybal 3e [S4].</p>
 
   <h4>Batas Cakupan</h4>
   <p>Contoh menganggap udara sebagai campuran gas ideal dan mengabaikan perubahan kondisi sepanjang pengering. Sifat produk, batas suhu, serta kebutuhan mutu harus ditentukan melalui data bahan.</p>
@@ -3038,10 +3038,10 @@
 <p>Sc = ν/D<sub>AB</sub> = μ/(ρD<sub>AB</sub>), sedangkan Pr = ν/α. Di sini ν adalah difusivitas momentum, D<sub>AB</sub> difusivitas massa, α difusivitas termal, μ viskositas dinamik, dan ρ densitas. Sh = k<sub>m</sub>L/D<sub>AB</sub> merupakan bilangan Sherwood; Nu = hL/k merupakan bilangan Nusselt.</p>
 
 <h4>Rumus &amp; prosedur</h4>
-<p>Gunakan bentuk korelasi yang diberikan untuk sistem bersangkutan, misalnya Sh = c Re<sup>m</sup>Sc<sup>n</sup>; jangan mengganti Sc dengan Pr hanya karena analogi kalor tersedia. Contoh ilustratif: untuk c = 0,60, Re = 1000, m = 0,5, Sc = 0,70, dan n = 1/3, diperoleh Sh ≈ 0,60(31,62)(0,888) = 16,85. Jika L = 0,10 m dan D<sub>AB</sub> = 2,0 × 10<sup>−5</sup> m²/s, k<sub>m</sub> = ShD<sub>AB</sub>/L ≈ 3,38 × 10<sup>−3</sup> m/s.</p>
+<p>Gunakan bentuk korelasi yang diberikan untuk sistem bersangkutan, misalnya Sh = c Re<sup>m</sup>Sc<sup>n</sup>; jangan mengganti Sc dengan Pr hanya karena analogi kalor tersedia. Contoh ilustratif: untuk c = 0,60, Re = 1000, m = 0,5, Sc = 0,70, dan n = 1/3, diperoleh Sh ≈ 0,60(31,62)(0,888) = 16,85. Jika L = 0,10 m dan D<sub>AB</sub> = 2,0 × 10<sup>−5</sup> m²/s, k<sub>m</sub> = ShD<sub>AB</sub>/L ≈ 3,37 × 10<sup>−3</sup> m/s.</p>
 
 <h4>Contoh &amp; latihan</h4>
-<p>Ulangi hitungan dengan nilai Sc yang dihitung dari sifat campuran pada suhu operasi. Jawaban latihan harus menyebutkan korelasi sumber dan rentang berlaku, bukan hanya angka Sh.</p>
+<p>Ulangi hitungan dengan nilai Sc yang dihitung dari sifat campuran pada suhu operasi. Jawaban latihan harus menyebutkan korelasi sumber dan rentang berlaku, bukan hanya angka Sh. <em>Contoh terhitung:</em> Untuk <em>Sc</em> = 0,60 dengan parameter yang sama (<em>c</em> = 0,60, <em>Re</em> = 1.000, <em>m</em> = 0,5, <em>n</em> = 1/3, <em>L</em> = 0,10 m, <em>D<sub>AB</sub></em> = 2,0×10<sup>−5</sup> m²/s), diperoleh <em>Sh</em> = 0,60 × 1.000<sup>0,5</sup> × 0,60<sup>1/3</sup> = <strong>16,00</strong> dan <em>k<sub>m</sub></em> = 16,00 × 2,0×10<sup>−5</sup> / 0,10 = <strong>3,20×10<sup>−3</sup> m/s</strong>.</p>
 
 <h4>Batas Cakupan</h4>
 <p>Korelasi contoh bersifat ilustratif, bukan persamaan umum untuk semua geometri atau rejim aliran.</p>
@@ -3076,7 +3076,7 @@
 <p>Lima langkah: (1) gambar geometri, koordinat, dan arah fluks; (2) nyatakan tunak atau tak tunak; (3) tentukan fasa pengendali serta kondisi batas; (4) pilih D<sub>AB</sub> pada kondisi relevan dan periksa satuannya; (5) cocokkan korelasi dengan geometri, rejim aliran, dan rentang berlakunya. Contoh, untuk film gas tunak setebal 2 mm, A berdifusi melalui B stagnan, D<sub>AB</sub> = 2 × 10<sup>−5</sup> m²/s, pilih koordinat tegak lurus film dan evaluasi model Stefan bila y<sub>A</sub> tidak kecil. Langkah ini menetapkan model sebelum mencari fluks.</p>
 
 <h4>Contoh &amp; latihan</h4>
-<p>Untuk latihan, tulis kelima keputusan bagi pengeringan tetesan. Jawaban yang baik menyebutkan fasa pengendali berdasarkan data atau asumsi yang dinyatakan, bukan menebaknya dari nama proses.</p>
+<p>Untuk latihan, tulis kelima keputusan bagi pengeringan tetesan. Jawaban yang baik menyebutkan fasa pengendali berdasarkan data atau asumsi yang dinyatakan, bukan menebaknya dari nama proses. <em>Contoh terhitung:</em> Untuk film gas tebal <em>L</em> = 2,0 mm (0,002 m), <em>D<sub>AB</sub></em> = 2,5×10<sup>−5</sup> m²/s, konsentrasi total <em>c</em> = 40,9 mol/m³, dan beda fraksi mol Δ<em>x<sub>A</sub></em> = 0,03, fluks difusi molar <em>N<sub>A</sub></em> = <em>cD<sub>AB</sub>Δx<sub>A</sub>/L</em> = <strong>0,0153 mol/(m²·s)</strong>.</p>
 
 <h4>Batas Cakupan</h4>
 <p>Daftar ini mengarahkan pemodelan, tetapi tidak menggantikan neraca massa, kondisi batas, ataupun validasi data properti.</p>
