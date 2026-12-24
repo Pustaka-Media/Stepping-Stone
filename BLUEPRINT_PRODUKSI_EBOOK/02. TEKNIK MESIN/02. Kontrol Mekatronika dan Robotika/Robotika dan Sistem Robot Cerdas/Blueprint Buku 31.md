@@ -2105,7 +2105,7 @@
   <p>Jika galat sudut belok 90 derajat sebesar +2 derajat (belok berlebihan/over-steering), berarti L_nominal terlalu besar dibanding L_aktual sehingga nilai L di firmware perlu diturunkan: L_aktual = L_nominal * (theta_perintah / theta_aktual).</p>
   <ul>
     <li>Evaluasi arah kecenderungan putar berlebih atau kurang.</li>
-    <li>Hitung faktor koreksi sudut aktual / sudut perintah.</li>
+    <li>Hitung faktor koreksi sudut perintah / sudut aktual.</li>
     <li>Sesuaikan nilai L_aktual dan uji ulang.</li>
   </ul>
 
