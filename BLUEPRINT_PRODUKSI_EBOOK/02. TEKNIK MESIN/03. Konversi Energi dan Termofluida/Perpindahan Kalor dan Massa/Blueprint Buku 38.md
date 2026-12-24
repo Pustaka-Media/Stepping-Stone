@@ -72,7 +72,7 @@
   <h4>Tujuan</h4><p>Memetakan hubungan Buku 38 terhadap Buku 37 (konduksi), Buku 41 (radiasi), dan Buku 47 (heat sink elektronik).</p>
   <h4>Poin bahasan</h4><p>Cakupan dalam: persamaan sirip 1D, parameter m, 4 kondisi ujung, efisiensi, efektivitas, sirip tabung, susunan array, contact resistance sirip-basis.</p>
   <h4>Definisi &amp; notasi</h4><p>Scope Alignment: analisis analitik 1D tanpa optimasi CFD 3D.</p>
-  <h4>Rumus &amp; prosedur</h4><p>Alur belajar: Asumsi &amp; Persamaan 1D (Bab 2-3) -&gt; Parameter m &amp; Kondisi Ujung (Bab 4-6) -&gt; Profil Meruncing &amp; Tabung (Bab 7-9) -&gt; Efisiensi &amp; Efektivitas (Bab 10-12) -&gt; Array, Kontak &amp; Studi Kasus (Bab 13-18).</p>
+  <h4>Rumus &amp; prosedur</h4><p>Alur belajar: Asumsi &amp; Persamaan 1D (Bab 2-3) -&gt; Parameter m &amp; Kondisi Ujung (Bab 4-6) -&gt; Profil Meruncing &amp; Tabung (Bab 7-8) -&gt; Efisiensi &amp; Efektivitas (Bab 9-10) -&gt; Array, Kontak &amp; Heat Sink (Bab 11-13) -&gt; Lingkungan, Kesalahan Umum &amp; Studi Kasus (Bab 14-18).</p>
   <h4>Contoh &amp; latihan</h4><p>Contoh: perhitungan laju panas sirip aluminium termasuk cakupan Buku 38, sementara perancangan sistem termal server penuh ada di Buku 47. Latihan: sebutkan 2 topik di luar cakupan Buku 38 (kunci: manufaktur sirip dan radiasi sirip mendalam).</p>
   <h4>Batas Cakupan</h4><p>Tidak membahas proses pengecoran atau pemesinan sirip.</p>
   <h4>Keterkaitan</h4><p>Menutup bab orientasi menuju asumsi 1D Bab 2. Sumber: Bergman dkk. (2020), ed. ke-8, Bab 3.</p>
@@ -140,7 +140,7 @@
   <h4>Rumus &amp; prosedur</h4><p>Untuk pelat ber-sirip N buah (tebal t, panjang L, lebar w): A_f = 2wL + wt (ujung terbuka) atau 2wL_c.</p>
   <h4>Contoh &amp; latihan</h4><p>Contoh terhitung: pelat 0,1 x 0,1 m (0,01 m^2) diberi 10 sirip pelat L=0,03 m, w=0,1 m -&gt; luas sisi sirip saja = 10 x 2 x 0,1 x 0,03 = 0,06 m^2 (6x lipat luas semula!). Latihan: jika tebal tiap sirip 2 mm, berapa luas dasar terbuka A_b tersisa (kunci: 0,01 - 10*0,002*0,1 = 0,008 m^2).</p>
   <h4>Batas Cakupan</h4><p>Bukan performa aktual karena belum dikalikan efisiensi sirip (Bab 10).</p>
-  <h4>Keterkaitan</h4><p>Menyiapkan rumus efisiensi keseluruhan array Bab 13. Sumber: Çengel &amp; Ghajar (2020), ed. ke-6, Bab 3.</p>
+  <h4>Keterkaitan</h4><p>Menyiapkan rumus efisiensi keseluruhan array Bab 11. Sumber: Çengel &amp; Ghajar (2020), ed. ke-6, Bab 3.</p>
   </details>
 </details>
 
@@ -257,7 +257,7 @@
   <h4>Definisi &amp; notasi</h4><p>Fin Thermal Resistance (R_f): hambatan konduksi-konveksi gabungan satu buah sirip tunggal.</p>
   <h4>Rumus &amp; prosedur</h4><p>R_f = 1 / (eta_f x h x A_f); untuk N sirip paralel: R_f,array = R_f / N.</p>
   <h4>Contoh &amp; latihan</h4><p>Contoh terhitung: dari 4C (M = 28,3 W, theta_b = 50 K), sirip panjang memiliki R_f = 50 / 28,3 = 1,77 K/W; 10 sirip paralel memiliki R_array = 0,177 K/W. Latihan: hitung R_f bila q_f = 10 W dan theta_b = 40 K (kunci: 4,0 K/W).</p>
-  <h4>Batas Cakupan</h4><p>Mempermudah integrasi dengan contact resistance Bab 14.</p>
+  <h4>Batas Cakupan</h4><p>Mempermudah integrasi dengan contact resistance Bab 12.</p>
   <h4>Keterkaitan</h4><p>Menyambungkan Buku 38 kembali ke analogi listrik Buku 37 Bab 4. Sumber: Bergman dkk. (2020), ed. ke-8, Bab 3.</p>
   </details>
   <details>
@@ -364,7 +364,7 @@
   <h4>Rumus &amp; prosedur</h4><p>L_c = L + t/2; A_f = 2 w L_c; m = sqrt(2h / (kt)); q_f = M tanh(m L_c).</p>
   <h4>Contoh &amp; latihan</h4><p>Contoh terhitung: sirip Al (k=200, w=0,2 m, L=0,04 m, t=0,002 m, h=30, theta_b=50 K) -&gt; m = 12,25 m^-1; L_c = 0,041 m; mL_c = 0,502; M = 0,2*sqrt(24)*50 = 49,0 W; q_f = 49,0 x 0,464 = 22,7 W. Latihan: berapa efisiensi sirip tersebut (kunci: tanh(0,502)/0,502 = 92,4%).</p>
   <h4>Batas Cakupan</h4><p>Asumsi lebar w &gt;&gt; t.</p>
-  <h4>Keterkaitan</h4><p>Menjadi dasar array pelat Bab 13. Sumber: Çengel &amp; Ghajar (2020), ed. ke-6, Bab 3.</p>
+  <h4>Keterkaitan</h4><p>Menjadi dasar array pelat Bab 11 (serta heat sink Bab 13). Sumber: Çengel &amp; Ghajar (2020), ed. ke-6, Bab 3.</p>
   </details>
   <details>
   <summary><h3>B. Analisis Pin Fin Silinder (Circular Pin Fin)</h3></summary>
@@ -374,7 +374,7 @@
   <h4>Poin bahasan</h4><p>Keunggulan omnidirectional (tahan arah angin acak); perbandingan massa terhadap pelat.</p>
   <h4>Definisi &amp; notasi</h4><p>Circular Pin Fin: sirip silinder berpenampang lingkaran yang cocok untuk aliran udara dari segala arah.</p>
   <h4>Rumus &amp; prosedur</h4><p>A_c = pi D^2/4; P = pi D; L_c = L + D/4; q_f = M tanh(m L_c).</p>
-  <h4>Contoh &amp; latihan</h4><p>Contoh terhitung: pin Al (D=4 mm, L=30 mm, k=200, h=50, theta_b=60 K) -&gt; m = sqrt(200/0,8) = 15,81 m^-1; L_c = 0,031 m; mL_c = 0,490; tanh = 0,454; M = 0,0158*60 = 0,949... gunakan sqrt(h P k A_c) langsung. Latihan: tulis nilai L_c untuk pin D = 8 mm dan L = 40 mm (kunci: 42 mm).</p>
+  <h4>Contoh &amp; latihan</h4><p>Contoh terhitung: pin Al (D=4 mm, L=30 mm, k=200, h=50, theta_b=60 K) -&gt; m = sqrt(200/0,8) = 15,81 m^-1; L_c = 0,031 m; mL_c = 0,490; tanh = 0,454; P = pi x 0,004 = 0,01257 m; A_c = pi x (0,004)^2 / 4 = 1,257e-5 m^2; sqrt(h P k A_c) = 0,03974 W/K; M = 0,03974 x 60 = 2,38 W; q_f = M tanh(0,490) = 2,38 x 0,454 = 1,08 W. Latihan: tulis nilai L_c untuk pin D = 8 mm dan L = 40 mm (kunci: 42 mm).</p>
   <h4>Batas Cakupan</h4><p>Tidak mencakup gangguan wake antar pin rapat (di Buku 39/47).</p>
   <h4>Keterkaitan</h4><p>Melengkapi sirip pelat 6A. Sumber: Bergman dkk. (2020), ed. ke-8, Bab 3.</p>
   </details>
@@ -441,7 +441,7 @@
   <h4>Rumus &amp; prosedur</h4><p>eta_f = (1 / (mL)) x [I_1(2 mL) / I_0(2 mL)] (nilai fungsi Bessel dapat dibaca dari tabel/grafik buku teks).</p>
   <h4>Contoh &amp; latihan</h4><p>Contoh: pada mL = 1,0, efisiensi sirip pelat lurus adalah 76,2%, sedangkan sirip segitiga berketebalan pangkal sama adalah ~69,7% namun memakai logam TEPAT SEPARUH (50% lebih ringan!). Latihan: berapa penghematan massa sirip segitiga dibanding persegi panjang pada tebal pangkal dan panjang sama (kunci: 50%).</p>
   <h4>Batas Cakupan</h4><p>Detail penurunan deret Bessel tidak diwajibkan.</p>
-  <h4>Keterkaitan</h4><p>Perbandingan langsung dengan efisiensi Bab 10. Sumber: Bergman dkk. (2020), ed. ke-8, Bab 3; Çengel &amp; Ghajar (2020), ed. ke-6, Bab 3.</p>
+  <h4>Keterkaitan</h4><p>Perbandingan langsung dengan efisiensi Bab 9. Sumber: Bergman dkk. (2020), ed. ke-8, Bab 3; Çengel &amp; Ghajar (2020), ed. ke-6, Bab 3.</p>
   </details>
   <details>
   <summary><h3>C. Efisiensi Sirip Profil Parabolik (Parabolic Fin)</h3></summary>
@@ -506,7 +506,7 @@
   <h4>Rumus &amp; prosedur</h4><p>q_f = eta_f x h x A_f x theta_b.</p>
   <h4>Contoh &amp; latihan</h4><p>Contoh terhitung: jika A_f = 0,01383 m^2, h = 50 W/m^2.K, theta_b = 60 K, dan dari grafik terbaca eta_f = 0,80 -&gt; q_f = 0,80 x 50 x 0,01383 x 60 = 33,2 W per sirip. Latihan: mengapa kurva r2c/r1 besar memiliki efisiensi lebih rendah dari pelat lurus (kunci: luas konveksi luar membesar cepat sementara luas konduksi pangkal terbatas).</p>
   <h4>Batas Cakupan</h4><p>Untuk otomasi spreadsheet dapat dipakai rumus Bessel atau aproksimasi polinomial.</p>
-  <h4>Keterkaitan</h4><p>Langsung dipakai pada perhitungan radiator/kompresor Bab 16. Sumber: Bergman dkk. (2020), ed. ke-8, Bab 3; Çengel &amp; Ghajar (2020), ed. ke-6, Bab 3.</p>
+  <h4>Keterkaitan</h4><p>Menjadi rujukan analisis tabung bersirip pada kompresor dan radiator. Sumber: Bergman dkk. (2020), ed. ke-8, Bab 3; Çengel &amp; Ghajar (2020), ed. ke-6, Bab 3.</p>
   </details>
   <details>
   <summary><h3>C. Sirip Longitudinal pada Tabung</h3></summary>
@@ -530,7 +530,7 @@
   <h4>Rumus &amp; prosedur</h4><p>Pada konveksi alami udara, jarak optimal sering sekitar 6-12 mm; pada konveksi paksa kipas bisa jauh lebih rapat (2-4 mm).</p>
   <h4>Contoh &amp; latihan</h4><p>Contoh: pada silinder motor berpendingin angin jalan, sirip dibuat agak jarang (8-10 mm) agar tetap bekerja baik saat motor berhenti di lampu merah. Latihan: mengapa radiator mobil bisa memakai sirip sangat rapat ~1-2 mm (kunci: karena dibantu kipas dan laju angin tinggi/konveksi paksa).</p>
   <h4>Batas Cakupan</h4><p>Optimasi jarak tepat konveksi alami dibahas di Buku 39.</p>
-  <h4>Keterkaitan</h4><p>Menjaga realitas praktis susunan array Bab 13. Sumber: Çengel &amp; Ghajar (2020), ed. ke-6, Bab 3.</p>
+  <h4>Keterkaitan</h4><p>Menjaga realitas praktis susunan array Bab 11. Sumber: Çengel &amp; Ghajar (2020), ed. ke-6, Bab 3.</p>
   </details>
   <details>
   <summary><h3>E. Contoh Terhitung Tabung Bersirip Anular 1 Meter</h3></summary>
@@ -541,7 +541,7 @@
   <h4>Definisi &amp; notasi</h4><p>Finned Tube Output: tolok ukur utama katalog penukar kalor gas-cair komersial (W/m).</p>
   <h4>Rumus &amp; prosedur</h4><p>Periksa bahwa N x t &lt; 1 m (ketebalan total sirip tidak melebihi panjang tabung!).</p>
   <h4>Contoh &amp; latihan</h4><p>Contoh terhitung: jika pitch s = 0,01 m (N = 100 sirip/m), tiap sirip membuang 33,2 W (dari 8B) -&gt; kontribusi sirip = 3.320 W/m ditambah luas tabung terbuka. Latihan: berapa jumlah sirip per meter jika pitch s = 5 mm (kunci: 200 sirip/m).</p>
-  <h4>Batas Cakupan</h4><p>Belum memasukkan resistansi kontak sirip-tabung (ditambah di Bab 14).</p>
+  <h4>Batas Cakupan</h4><p>Belum memasukkan resistansi kontak sirip-tabung (ditambah di Bab 12).</p>
   <h4>Keterkaitan</h4><p>Menjadi dasar pemodelan heat exchanger bersirip. Sumber: Bergman dkk. (2020), ed. ke-8, Bab 3.</p>
   </details>
 </details>
@@ -559,7 +559,7 @@
   <h4>Rumus &amp; prosedur</h4><p>eta_f = q_f / (h x A_f x theta_b); pelat seragam: eta_f = tanh(m L_c) / (m L_c).</p>
   <h4>Contoh &amp; latihan</h4><p>Contoh terhitung: pada m L_c = 0,5, eta_f = tanh(0,5)/0,5 = 0,4621/0,5 = 0,924 (92,4%). Pada m L_c = 2,0, eta_f = 0,964/2,0 = 48,2%. Latihan: hitung eta_f pelat seragam pada m L_c = 1,0 (kunci: 76,2%).</p>
   <h4>Batas Cakupan</h4><p>Efisiensi tinggi tidak otomatis berarti daya q_f paling besar!</p>
-  <h4>Keterkaitan</h4><p>Fondasi efisiensi keseluruhan array Bab 13. Sumber: Bergman dkk. (2020), ed. ke-8, Bab 3; Çengel &amp; Ghajar (2020), ed. ke-6, Bab 3.</p>
+  <h4>Keterkaitan</h4><p>Fondasi efisiensi keseluruhan array Bab 11. Sumber: Bergman dkk. (2020), ed. ke-8, Bab 3; Çengel &amp; Ghajar (2020), ed. ke-6, Bab 3.</p>
   </details>
   <details>
   <summary><h3>B. Jebakan Nilai eta_f: Sirip Sangat Pendek vs Sangat Panjang</h3></summary>
@@ -605,7 +605,7 @@
   <h4>Poin bahasan</h4><p>Persegi panjang: tanh(m L_c)/(m L_c); Parabolik cekung: 2/[1+sqrt(4(mL)^2+1)]; Anular: grafik xi &amp; r2c/r1.</p>
   <h4>Definisi &amp; notasi</h4><p>Quick Efficiency Sheet: panduan hitung cepat tanpa perlu mencari ulang tiap bab.</p>
   <h4>Rumus &amp; prosedur</h4><p>Pastikan mL memakai L_c saat menghitung sirip lurus berujung terbuka.</p>
-  <h4>Contoh &amp; latihan</h4><p>Contoh: pada mL = 0,8, persegi panjang memberi 83,0% dan parabolik cekung memberi 71,3%. Latihan: hitung eta_f persegi panjang pada mL_c = 0,2 (kunci: 98,7%).</p>
+  <h4>Contoh &amp; latihan</h4><p>Contoh: pada mL = 0,8, persegi panjang memberi 83,0% dan parabolik cekung memberi 69,3%. Latihan: hitung eta_f persegi panjang pada mL_c = 0,2 (kunci: 98,7%).</p>
   <h4>Batas Cakupan</h4><p>Menutup bab efisiensi menuju efektivitas Bab 10.</p>
   <h4>Keterkaitan</h4><p>Dasar kuat bagi keputusan memasang sirip di Bab 10. Sumber: Bergman dkk. (2020), ed. ke-8, Bab 3.</p>
   </details>
@@ -878,7 +878,7 @@
   <h4>Definisi &amp; notasi</h4><p>Scope Hand-off: Buku 38 fokus pada fisika sirip 1D; Buku 47 fokus pada integrasi pendinginan elektronik menyeluruh.</p>
   <h4>Rumus &amp; prosedur</h4><p>Gunakan perhitungan Buku 38 untuk estimasi awal ukuran sirip.</p>
   <h4>Contoh &amp; latihan</h4><p>Contoh: pemilihan jumlah dan panjang sirip aluminium untuk blok pendingin motor masih ranah Buku 38. Latihan: sebutkan 1 teknologi pendingin lanjut yang berada di luar Buku 38 (kunci: heat pipe atau vapor chamber di Buku 47).</p>
-  <h4>Batas Cakupan</h4><p>Menutup pengantar heat sink menuju studi kasus Bab 14-16.</p>
+  <h4>Batas Cakupan</h4><p>Menutup pengantar heat sink menuju Bab 14-16 (lingkungan, kesalahan umum, dan studi kasus).</p>
   <h4>Keterkaitan</h4><p>Menjaga batasan jelas terhadap Buku 47. Sumber: Bergman dkk. (2020), ed. ke-8, Bab 3.</p>
   </details>
 </details>
@@ -1015,7 +1015,7 @@
 
 <details>
 <summary><h2>Bab 16: Studi Kasus Terpadu Extended Surface</h2></summary>
-<p><strong>Catatan:</strong> Tiga perhitungan penuh sirip pelat, pin fin, dan tabung bersirip anular.</p>
+<p><strong>Catatan:</strong> Tiga perhitungan penuh sirip pelat lurus, pin fin, dan dampak resistansi kontak.</p>
   <details>
   <summary><h3>A. Studi Kasus 1: Pendingin Aluminium 12 Sirip Pelat Lurus</h3></summary>
   <p><strong>Catatan:</strong> Menghitung daya total array sirip lengkap dengan efisiensi eta_f, eta_o, dan efektivitas.</p>
@@ -1137,7 +1137,7 @@
   <h4>Poin bahasan</h4><p>Plot L dari 5 mm hingga 200 mm -> amati kurva q_f melandai sementara eta_f turun.</p>
   <h4>Definisi &amp; notasi</h4><p>Interactive Fin Plotter: cara tercepat memahami hubungan efisiensi, efektivitas, dan panjang optimal.</p>
   <h4>Rumus &amp; prosedur</h4><p>Tambahkan kolom otomatis cek Bi_fin &lt; 0,1 dan epsilon_f &gt;= 2.</p>
-  <h4>Contoh &amp; latihan</h4><p>Contoh: pada grafik, perancang langsung melihat titik belok mL ~ 2 di mana biaya tambahan panjang tidak lagi sepadan. Latihan: uji perbedaan kurva Al vs baja pada spreadsheet yang sama.</p>
+  <h4>Contoh &amp; latihan</h4><p>Untuk sirip lurus L = 50 mm, t = 2 mm, w = 1 m, h = 40 W/m^2.K, theta_b = 50 K: aluminium (k = 200 W/m.K) memiliki m = sqrt(2x40/(200x0,002)) = 14,14 m^-1, mL = 0,707, eta_f = 86,2%, q_f = 172 W; sedangkan baja tahan karat (k = 15 W/m.K) memiliki m = 51,64 m^-1, mL = 2,58, eta_f = 38,3%, q_f = 76,6 W. Latihan: ulangi pada L = 30 mm dan verifikasi kenaikan eta_f baja (kunci: mL = 1,55, eta_f = 58,9%).</p>
   <h4>Batas Cakupan</h4><p>Menutup bab referensi cepat menuju sintesis Bab 18.</p>
   <h4>Keterkaitan</h4><p>Memperkuat intuisi Bab 4-10. Sumber: Lienhard &amp; Lienhard (2024), ed. ke-6, Bab 4.</p>
   </details>
