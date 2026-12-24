@@ -6,11 +6,11 @@
   <li><strong>SNI 0225:2011 (PUIL 2011), Bagian 4-41 &amp; 5-54:</strong> BSN / Ditjen Gatrik ESDM (2011). Persyaratan Umum Instalasi Listrik 2011 (SNI 0225:2011), Bagian 4-41 (Proteksi dari kejut listrik) dan Bagian 5-54 (Susunan pembumian, konduktor proteksi, dan ikatan proteksi). <a href="https://atlas.awh.co.id/awhp003/sgt/29/uploads/media_upload_1660019527c1d8baa9667b2a68d878ed2ae19d9027.pdf">https://atlas.awh.co.id/awhp003/sgt/29/uploads/media_upload_1660019527c1d8baa9667b2a68d878ed2ae19d9027.pdf</a></li>
   <li><strong>Panduan Keselamatan dan Pemasangan Instalasi Listrik Voltase Rendah (Ditjen Gatrik ESDM):</strong> Direktorat Jenderal Ketenagalistrikan, Kementerian ESDM. Buku Panduan PUIL: Keselamatan dan Pemasangan Instalasi Listrik Voltase Rendah. <a href="https://gatrik.esdm.go.id/gatrik/gatrik-api//storage/migrasi/download_index/files/c0cdc-buku-puil-keselamatan-dan-pemasangan-instalasi-listrik-voltase-rendah.pdf">https://gatrik.esdm.go.id/gatrik/gatrik-api//storage/migrasi/download_index/files/c0cdc-buku-puil-keselamatan-dan-pemasangan-instalasi-listrik-voltase-rendah.pdf</a></li>
   <li><strong>IEC 60364-5-54:2011:</strong> IEC (2011). IEC 60364-5-54 — Low-voltage electrical installations: Part 5-54: Selection and erection of electrical equipment — Earthing arrangements and protective conductors.</li>
-  <li><strong>IEC 60364-4-41:</strong> IEC. IEC 60364-4-41 — Low-voltage electrical installations: Part 4-41: Protection for safety — Protection against electric shock.</li>
-  <li><strong>IEC 61008-1 / SNI IEC 61008-1:</strong> IEC / BSN. IEC 61008-1 — Residual current operated circuit-breakers without integral overcurrent protection (RCCB) for household and similar uses.</li>
-  <li><strong>IEC 61009-1 / SNI IEC 61009-1:</strong> IEC / BSN. IEC 61009-1 — Residual current operated circuit-breakers with integral overcurrent protection (RCBO) for household and similar uses.</li>
-  <li><strong>IEEE Std 81:</strong> IEEE. IEEE Guide for Measuring Earth Resistivity, Ground Impedance, and Earth Surface Potentials of a Grounding System.</li>
-  <li><strong>IEC 60445:</strong> IEC. IEC 60445 — Basic and safety principles for man-machine interface, marking and identification — Identification of equipment terminals, conductor terminations and conductors (warna hijau-kuning PE).</li>
+  <li><strong>IEC 60364-4-41:</strong> IEC (2005). IEC 60364-4-41 — Low-voltage electrical installations: Part 4-41: Protection for safety — Protection against electric shock.</li>
+  <li><strong>IEC 61008-1 / SNI IEC 61008-1:</strong> IEC / BSN (2010). IEC 61008-1 — Residual current operated circuit-breakers without integral overcurrent protection (RCCB) for household and similar uses.</li>
+  <li><strong>IEC 61009-1 / SNI IEC 61009-1:</strong> IEC / BSN (2010). IEC 61009-1 — Residual current operated circuit-breakers with integral overcurrent protection (RCBO) for household and similar uses.</li>
+  <li><strong>IEEE Std 81:</strong> IEEE (2012). IEEE Std 81-2012 — IEEE Guide for Measuring Earth Resistivity, Ground Impedance, and Earth Surface Potentials of a Grounding System.</li>
+  <li><strong>IEC 60445:</strong> IEC (2017). IEC 60445 — Basic and safety principles for man-machine interface, marking and identification — Identification of equipment terminals, conductor terminations and conductors (warna hijau-kuning PE).</li>
 </ul>
 <h2>Daftar Bab Buku 12</h2>
 <details>
@@ -579,7 +579,7 @@
   <h4>Rumus &amp; prosedur</h4>
   <p>Langkah pemasangan:<br>1. Gali lubang inspeksi awal 30 × 30 × 30 cm.<br>2. Pasang driving head dan tancapkan batang tegak lurus.<br>3. Lakukan uji tahanan R_E sebelum memotong atau menutup bak kontrol.<br>4. Pasang klem dan konduktor PE.</p>
   <h4>Contoh &amp; latihan</h4>
-  <p><strong>Contoh:</strong> Dengan dua batang 1,5 m disambung vertikal memakai coupler menjadi L = 3,0 m (d = 0,016 m) pada tanah ρ = 40 Ω·m, diperoleh R_1 = 11,93 Ω — cukup memenuhi target ≤ 5 Ω dengan margin yang baik.</p>
+  <p><strong>Contoh:</strong> Dengan dua batang 1,5 m disambung vertikal memakai coupler menjadi L = 3,0 m (d = 0,016 m) pada tanah lempung basah/rawa ρ = 15 Ω·m, diperoleh R_1 = 4,47 Ω — memenuhi target ≤ 5 Ω dengan margin yang baik.</p>
   <p><strong>Latihan 4.4:</strong> Jelaskan 2 alasan mengapa menyambung dua batang 1,5 m secara vertikal menjadi 3,0 m pada tanah berbatu dangkal perlu dibandingkan dengan pemasangan dua batang paralel.</p>
   <h4>Batas Cakupan</h4>
   <p>Membatasi pembahasan pada elektroda batang vertikal berbahan tembaga/baja berlapis tembaga; tidak membahas elektroda petir rangka baja gedung.</p>
@@ -751,7 +751,7 @@
   <h4>Rumus &amp; prosedur</h4>
   <p>Estimasi kombinasi paralel sederhana (konservatif):<br>1. Hitung R_batang dan R_pita secara terpisah.<br>2. Gabungkan dengan rumus paralel R_gab = 1 / (1/R_batang + 1/R_pita) × faktor interaksi ~1,15.</p>
   <h4>Contoh &amp; latihan</h4>
-  <p><strong>Contoh:</strong> Dua batang dengan R_batang = 7,2 Ω dihubungkan oleh pita tembaga telanjang 4 m (R_pita = 14,0 Ω). Dengan faktor interaksi 1,15, resistansi sistem hibrida ≈ (1 / (1/7,2 + 1/14,0)) × 1,15 = 5,47 Ω — lolos ≤ 5 Ω tanpa menambah batang ketiga.</p>
+  <p><strong>Contoh:</strong> Dua batang dengan R_batang = 6,2 Ω dihubungkan oleh pita tembaga telanjang 4 m (R_pita = 12,0 Ω). Dengan faktor interaksi 1,15, resistansi sistem hibrida ≈ (1 / (1/6,2 + 1/12,0)) × 1,15 = 4,70 Ω — lolos ≤ 5 Ω tanpa menambah batang ketiga.</p>
   <p><strong>Latihan 5.5:</strong> Hitung perkiraan R_gab jika satu elektroda batang (R = 8 Ω) dikombinasikan dengan pita telanjang horizontal (R = 12 Ω) memakai faktor interaksi 1,2.</p>
   <h4>Batas Cakupan</h4>
   <p>Membatasi pembahasan pada elektroda pelat dan pita dangkal untuk rumah tinggal; tidak membahas grid gardu induk tegangan tinggi.</p>
@@ -867,7 +867,7 @@
   <h4>Rumus &amp; prosedur</h4>
   <p>Evaluasi tata letak:<br>1. Ukur panjang sisi depan dan samping kavling.<br>2. Pilih geometri yang menghasilkan jarak antar-batang terdekat terbesar.<br>3. Pastikan minimal satu titik utama berada di bak kontrol dekat PHB.</p>
   <h4>Contoh &amp; latihan</h4>
-  <p><strong>Contoh:</strong> Kavling sudut memiliki area 4,5 m × 4,5 m. Pola segaris hanya memberi jarak 2,25 m untuk 3 batang, tetapi pola segitiga di tiga sudut memberi jarak sisi 4,0 m (diagonal 4,0 m) sehingga efisiensi paralel naik signifikan.</p>
+  <p><strong>Contoh:</strong> Kavling sudut memiliki area 4,5 m × 4,5 m. Pola segaris hanya memberi jarak 2,25 m untuk 3 batang, tetapi pola segitiga di tiga sudut memberi jarak sisi 4,0 m (jarak antar-titik minimal 4,0 m) sehingga efisiensi paralel naik signifikan.</p>
   <p><strong>Latihan 6.3:</strong> Rancang penempatan 3 batang L = 2,0 m pada halaman berbentuk L (panjang depan 5 m, samping 4,5 m) agar setiap pasangan batang memenuhi jarak ≥ 4 m.</p>
   <h4>Batas Cakupan</h4>
   <p>Membatasi pembahasan pada susunan paralel 2–6 batang dan metode peningkatan konduktivitas tanah; tidak membahas proteksi katodik pipa bawah tanah.</p>
