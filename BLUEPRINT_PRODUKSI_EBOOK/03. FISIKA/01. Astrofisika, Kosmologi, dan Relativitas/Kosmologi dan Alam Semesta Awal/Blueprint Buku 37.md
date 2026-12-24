@@ -239,7 +239,7 @@
   <h4>Definisi &amp; notasi</h4>
   <p>$T_\gamma/T_\nu = (11/4)^{1/3} \approx 1{,}4010$; $T_{\nu,0} = 2{,}7255/1{,}4010 \approx 1{,}945\,\mathrm{K}$; $N_{\mathrm{eff}}^{\mathrm{SM}} = 3{,}044$.</p>
   <h4>Rumus &amp; prosedur</h4>
-  <p>Langkah derivasi: (1) nyatakan $g_{\astS,\mathrm{em}}^{\mathrm{awal}} = 2 + \frac{7}{8}(4) = \frac{11}{2}$; (2) $g_{\astS,\mathrm{em}}^{\mathrm{akhir}} = 2$; (3) kekekalan $s_{\mathrm{em}} a^3$ menghasilkan $(aT_\gamma)^3_{\mathrm{akhir}} / (aT_\gamma)^3_{\mathrm{awal}} = 11/4$; (4) karena $aT_\nu$ tetap konstan, diperoleh $(T_\gamma/T_\nu)^3 = 11/4$.</p>
+  <p>Langkah derivasi: (1) nyatakan $g_{\ast S,\mathrm{em}}^{\mathrm{awal}} = 2 + \frac{7}{8}(4) = \frac{11}{2}$; (2) $g_{\ast S,\mathrm{em}}^{\mathrm{akhir}} = 2$; (3) kekekalan $s_{\mathrm{em}} a^3$ menghasilkan $(aT_\gamma)^3_{\mathrm{akhir}} / (aT_\gamma)^3_{\mathrm{awal}} = 11/4$; (4) karena $aT_\nu$ tetap konstan, diperoleh $(T_\gamma/T_\nu)^3 = 11/4$.</p>
   <h4>Contoh &amp; latihan</h4>
   <p>Contoh: dengan $T_{\gamma,0} = 2{,}7255\,\mathrm{K}$, diperoleh $T_{\nu,0} = 1{,}9454\,\mathrm{K}$. Latihan: hitung rasio energi radiasi $\rho_\nu/\rho_\gamma$ pasca-anihilasi menggunakan nilai $T_\nu/T_\gamma$ eksak dan bandingkan bila seseorang lupa faktor $(4/11)^{4/3}$.</p>
   <h4>Batas Cakupan</h4>
@@ -344,14 +344,14 @@
   <h4>Poin bahasan</h4>
   <ul>
     <li>Input eksternal SBBN (3 generasi neutrino $N_{\mathrm{eff}}=3{,}044$, waktu paruh neutron $\tau_n$, penampang reaksi inti, dan $\eta$ dari CMB)</li>
-    <li>kekuatan prediktif mutlak tanpa parameter penyesuaian (\astfitting\ast).</li>
+    <li>kekuatan prediktif mutlak tanpa parameter penyesuaian (<em>fitting</em>).</li>
   </ul>
   <h4>Definisi &amp; notasi</h4>
   <p>SBBN (Standard Big Bang Nucleosynthesis); $\sigma(\Omega_b h^2)/\Omega_b h^2 \approx 0{,}67\%$ (Planck 2018).</p>
   <h4>Rumus &amp; prosedur</h4>
-  <p>Bandingkan dua mode analisis: (1) \astBBN-only\ast ($\eta$ dicari lewat minimisasi $\chi^2$ terhadap observasi $D/H$ dan $Y_p$); (2) \astBBN+CMB\ast ($\eta$ ditetapkan dari prior CMB lalu kelimpahan diprediksi secara langsung).</p>
+  <p>Bandingkan dua mode analisis: (1) <em>BBN-only</em> ($\eta$ dicari lewat minimisasi $\chi^2$ terhadap observasi $D/H$ dan $Y_p$); (2) <em>BBN+CMB</em> ($\eta$ ditetapkan dari prior CMB lalu kelimpahan diprediksi secara langsung).</p>
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh: dengan $\Omega_b h^2$ dari Planck 2018, SBBN memprediksi $Y_p$, $D/H$, $^3\mathrm{He}/\mathrm{H}$, dan $^7\mathrm{Li}/\mathrm{H}$ secara simultan; ketidaksesuaian pada $^7\mathrm{Li}$ langsung menandai anomali nyata. Latihan: uraikan mengapa ketidakpastian pada $D(p,\gamma)^3\mathrm{He}$ sangat mengganggu mode \astBBN+CMB\ast.</p>
+  <p>Contoh: dengan $\Omega_b h^2$ dari Planck 2018, SBBN memprediksi $Y_p$, $D/H$, $^3\mathrm{He}/\mathrm{H}$, dan $^7\mathrm{Li}/\mathrm{H}$ secara simultan; ketidaksesuaian pada $^7\mathrm{Li}$ langsung menandai anomali nyata. Latihan: uraikan mengapa ketidakpastian pada $D(p,\gamma)^3\mathrm{He}$ sangat mengganggu mode <em>BBN+CMB</em>.</p>
   <h4>Batas Cakupan</h4>
   <p>Tidak memasukkan model kosmologi dengan parameter tambahan seperti potensial kimia neutrino $\xi_\nu \neq 0$ (dirujuk ke Bab 17).</p>
   <h4>Keterkaitan</h4>
@@ -418,7 +418,7 @@
 
 <details>
 <summary><h2>Bab 4: Interaksi Lemah dan Pembekuan Rasio Neutron terhadap Proton</h2></summary>
-<p><strong>Catatan:</strong> Bab ini membedah mekanisme konversi silang neutron–proton oleh interaksi lemah hingga keluar dari kesetimbangan termal (\astfreeze-out\ast) sekitar satu detik pertama.</p>
+<p><strong>Catatan:</strong> Bab ini membedah mekanisme konversi silang neutron–proton oleh interaksi lemah hingga keluar dari kesetimbangan termal (<em>freeze-out</em>) sekitar satu detik pertama.</p>
   <details>
   <summary><h3>A. Tiga Kanal Interaksi Lemah Pengatur Konversi $n \leftrightarrow p$</h3></summary>
   <p><strong>Catatan:</strong> Mengidentifikasi proses hamburan dan peluruhan yang menjaga kesetimbangan kimia antara neutron dan proton.</p>
@@ -435,7 +435,7 @@
   <h4>Definisi &amp; notasi</h4>
   <p>Selisih massa $Q = m_n - m_p = 1{,}2933\,\mathrm{MeV}$; laju maju $\Lambda_{np}(T)$ dan laju balik $\Lambda_{pn}(T)$; konstanta Fermi $G_F = 1{,}1664\times 10^{-5}\,\mathrm{GeV}^{-2}$.</p>
   <h4>Rumus &amp; prosedur</h4>
-  <p>Gunakan prinsip keseimbangan rinci (\astdetailed balance\ast) untuk menghubungkan laju total: $\Lambda_{pn}(T) = e^{-Q/T} \Lambda_{np}(T)$, valid selama elektron dan neutrino masih berbagi suhu sama $T$.</p>
+  <p>Gunakan prinsip keseimbangan rinci (<em>detailed balance</em>) untuk menghubungkan laju total: $\Lambda_{pn}(T) = e^{-Q/T} \Lambda_{np}(T)$, valid selama elektron dan neutrino masih berbagi suhu sama $T$.</p>
   <h4>Contoh &amp; latihan</h4>
   <p>Contoh: periksa konservasi bilangan lepton dan muatan listrik pada ketiga kanal. Latihan: jelaskan mengapa interaksi melibatkan $\nu_\mu$ atau $\nu_\tau$ tidak ikut mengonversi $n \leftrightarrow p$ pada epoch $T \sim 1\,\mathrm{MeV}$.</p>
   <h4>Batas Cakupan</h4>
@@ -530,12 +530,12 @@
   <p><strong>Catatan:</strong> Merangkum koreksi halus yang diperlukan untuk menekan galat teoretis $Y_p$ di bawah $0{,}0002$.</p>
   <p><strong>Brief:</strong></p>
   <h4>Tujuan</h4>
-  <p>Pembaca mampu menyebutkan empat koreksi utama melampaui aproksimasi pohon (\asttree-level\ast) pada $\Lambda(T)$ beserta tanda pergeserannya pada $Y_p$.</p>
+  <p>Pembaca mampu menyebutkan empat koreksi utama melampaui aproksimasi pohon (<em>tree-level</em>) pada $\Lambda(T)$ beserta tanda pergeserannya pada $Y_p$.</p>
   <h4>Poin bahasan</h4>
   <ul>
     <li>Empat koreksi: (1) koreksi radiatif QED suhu nol dan bremsstrahlung</li>
     <li>(2) koreksi Coulomb untuk pasangan proton–elektron</li>
-    <li>(3) koreksi massa nukleon hingga (\astfinite nucleon mass\ast / recoil)</li>
+    <li>(3) koreksi massa nukleon hingga (<em>finite nucleon mass</em> / recoil)</li>
     <li>(4) koreksi QED suhu hingga dan pemanasan neutrino tak instan.</li>
   </ul>
   <h4>Definisi &amp; notasi</h4>
@@ -562,7 +562,7 @@
   <p><strong>Catatan:</strong> Mengevaluasi status eksperimental $\tau_n$ yang menjadi salah satu input utama paling sensitif bagi prediksi $Y_p$.</p>
   <p><strong>Brief:</strong></p>
   <h4>Tujuan</h4>
-  <p>Pembaca mampu membedakan prinsip pengukuran botol (\astbottle\ast) dan berkas (\astbeam\ast) serta menjelaskan implikasi nilai rata-rata PDG terbaru.</p>
+  <p>Pembaca mampu membedakan prinsip pengukuran botol (<em>bottle</em>) dan berkas (<em>beam</em>) serta menjelaskan implikasi nilai rata-rata PDG terbaru.</p>
   <h4>Poin bahasan</h4>
   <ul>
     <li>Metode botol (menyimpan UCN lalu menghitung neutron tersisa, memberikan nilai lebih pendek $\approx 878\,\mathrm{s}$)</li>
@@ -570,7 +570,7 @@
     <li>nilai rekomendasi PDG 2024/2025 $\tau_n = 878{,}4 \pm 0{,}5\,\mathrm{s}$.</li>
   </ul>
   <h4>Definisi &amp; notasi</h4>
-  <p>$\tau_n$ (waktu hidup rata-rata neutron); $T_{1/2} = \tau_n \ln 2 \approx 608{,}9\,\mathrm{s}$; UCN (\astUltracold Neutrons\ast).</p>
+  <p>$\tau_n$ (waktu hidup rata-rata neutron); $T_{1/2} = \tau_n \ln 2 \approx 608{,}9\,\mathrm{s}$; UCN (<em>Ultracold Neutrons</em>).</p>
   <h4>Rumus &amp; prosedur</h4>
   <p>Konversikan $\tau_n$ ke waktu paruh $T_{1/2}$ dan evaluasi selisih persentase antara rata-rata botol dan berkas ($\Delta \tau_n \approx 9\text{–}10\,\mathrm{s}$ atau $\sim 1\%$).</p>
   <h4>Contoh &amp; latihan</h4>
@@ -807,7 +807,7 @@
   <h4>Definisi &amp; notasi</h4>
   <p>Kurva evolusi waktu $X_d(t)$ mencapai puncak lokal sekitar $X_d \sim 10^{-3}\text{–}10^{-2}$ di $t\sim 200\,\mathrm{s}$ sebelum turun ke $\sim 2{,}5\times 10^{-5}$.</p>
   <h4>Rumus &amp; prosedur</h4>
-  <p>Tandai tiga rezim kurva $X_d(t)$: (1) kesetimbangan Saha ($t < 150\,\mathrm{s}$); (2) terbakar cepat ke $^4\mathrm{He}$ ($200 < t < 600\,\mathrm{s}$); (3) pembekuan kinetik (\astfreeze-out\ast) deuterium sisa ($t > 1000\,\mathrm{s}$).</p>
+  <p>Tandai tiga rezim kurva $X_d(t)$: (1) kesetimbangan Saha ($t < 150\,\mathrm{s}$); (2) terbakar cepat ke $^4\mathrm{He}$ ($200 < t < 600\,\mathrm{s}$); (3) pembekuan kinetik (<em>freeze-out</em>) deuterium sisa ($t > 1000\,\mathrm{s}$).</p>
   <h4>Contoh &amp; latihan</h4>
   <p>Contoh: di sekitar $T \approx 0{,}07\,\mathrm{MeV}$, laju penghancuran deuterium oleh neutron/proton/deuteron sebanding dengan laju ekspansi sehingga deuterium langsung mengalir ke $^4\mathrm{He}$. Latihan: jelaskan mengapa sebagian kecil deuterium berhasil selamat dari pembakaran sempurna.</p>
   <h4>Batas Cakupan</h4>
@@ -914,7 +914,7 @@
   <h4>Poin bahasan</h4>
   <ul>
     <li>Integral Maxwellian $N_A \langle\sigma v\rangle$</li>
-    <li>kompilasi standar NACRE-II (Xu et al. 2013) dan evaluasi statistik \astlog-normal\ast Cyburt–Fields–Olive (2001/2016)</li>
+    <li>kompilasi standar NACRE-II (Xu et al. 2013) dan evaluasi statistik <em>log-normal</em> Cyburt–Fields–Olive (2001/2016)</li>
     <li>perbandingan kecocokan model potensial vs data murni.</li>
   </ul>
   <h4>Definisi &amp; notasi</h4>
@@ -972,7 +972,7 @@
   <h4>Definisi &amp; notasi</h4>
   <p>$B({}^4\mathrm{He}) = 28{,}30\,\mathrm{MeV}$; fraksi neutron yang lolos dari pengikatan $^4\mathrm{He}$ hanya $\sim 10^{-4}$.</p>
   <h4>Rumus &amp; prosedur</h4>
-  <p>Bandingkan laju konsumsi deuterium melalui $d(d,n/p)$ vs laju pengubahan $t,{}^3\mathrm{He}$ menjadi $^4\mathrm{He}$; identifikasi hambatan (\astbottleneck\ast) terakhir sebelum sintesis berhenti.</p>
+  <p>Bandingkan laju konsumsi deuterium melalui $d(d,n/p)$ vs laju pengubahan $t,{}^3\mathrm{He}$ menjadi $^4\mathrm{He}$; identifikasi hambatan (<em>bottleneck</em>) terakhir sebelum sintesis berhenti.</p>
   <h4>Contoh &amp; latihan</h4>
   <p>Contoh: segera setelah satu inti tritium terbentuk, ia hampir seketika disapu oleh deuterium melalui $t(d,n)^4\mathrm{He}$ sehingga kelimpahan sisa tritium jauh di bawah $^3\mathrm{He}$. Latihan: hitung perbandingan rasio energi ikat per nukleon $^4\mathrm{He}$ terhadap $d$, $t$, dan $^3\mathrm{He}$.</p>
   <h4>Batas Cakupan</h4>
@@ -1141,7 +1141,7 @@
   <h4>Contoh &amp; latihan</h4>
   <p>Contoh: galat $1{,}2\%$ pada pengukuran $D/H$ (Cooke et al. 2018) langsung diterjemahkan menjadi galat $\approx 1{,}2\% / 1{,}6 \approx 0{,}75\%$ pada $\eta_{10}$ (bila ketidakpastian inti diabaikan). Latihan: hitung nilai $D/H$ perkiraan bila $\eta_{10} = 4{,}0$ dan $\eta_{10} = 8{,}0$.</p>
   <h4>Batas Cakupan</h4>
-  <p>Aspek astrofisika evolusi kimia galaksi dan \astastration\ast dibahas pada Subbab 9B dan Bab 13.</p>
+  <p>Aspek astrofisika evolusi kimia galaksi dan <em>astration</em> dibahas pada Subbab 9B dan Bab 13.</p>
   <h4>Keterkaitan</h4>
   <p>Menjadi landasan teoretis bagi penentuan $\Omega_b h^2$ dari data absorpsi kuasar Bab 13.</p>
   <h4>Kesalahan umum</h4>
@@ -1216,7 +1216,7 @@
   <h4>Rumus &amp; prosedur</h4>
   <p>Hitung signifikansi statistik selisih $|\mu_1 - \mu_2| / \sqrt{\sigma_1^2 + \sigma_2^2}$ antara dua nilai $\Omega_b h^2$ atau $(D/H)$.</p>
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh: antara $(\Omega_b h^2)_{\mathrm{SBBN}} = 0{,}02205 \pm 0{,}00043$ dan Planck $0{,}02237 \pm 0{,}00015$, selisih $0{,}00032$ dibagi galat gabungan $0{,}00046$ memberi ketegangan hanya $0{,}70\sigma$ (sangat konsisten). Latihan: uji bagaimana kesimpulan berubah bila galat $(D/H)$ teoretis dipangkas menjadi separuhnya tanpa mengubah nilai tengah.</p>
+  <p>Contoh: jika prediksi <code>PRIMAT</code> pasca-LUNA ($D/H \approx 2{,}459\times 10^{-5}$ dengan galat teori $\approx 0{,}034\times 10^{-5}$) dibandingkan langsung dengan nilai observasi Cooke et al. (2018) $(2{,}527 \pm 0{,}030)\times 10^{-5}$, diperoleh selisih $0{,}068\times 10^{-5}$ dibagi galat gabungan $\sqrt{0{,}034^2 + 0{,}030^2}\times 10^{-5} \approx 0{,}045\times 10^{-5}$, yaitu ketegangan moderat $\approx 1{,}5\sigma$ (tidak signifikan untuk menuntut fisika baru). Latihan: uji bagaimana kesimpulan berubah bila galat $(D/H)$ teoretis dipangkas menjadi separuhnya tanpa mengubah nilai tengah.</p>
   <h4>Batas Cakupan</h4>
   <p>Tidak mengklaim adanya fisika baru dari ketegangan kecil di bawah $3\sigma$.</p>
   <h4>Keterkaitan</h4>
@@ -1332,10 +1332,10 @@
   </details>
   <details>
   <summary><h3>D. Plateau Helium-3 Galaktik: Studi Bania, Rood, dan Balser (2002)</h3></summary>
-  <p><strong>Catatan:</strong> Mengkaji metode pengamatan radio garis \asthyperfine\ast $^3\mathrm{He}^+$ pada $8{,}665\,\mathrm{GHz}$ di daerah H II Bima Sakti.</p>
+  <p><strong>Catatan:</strong> Mengkaji metode pengamatan radio garis <em>hyperfine</em> $^3\mathrm{He}^+$ pada $8{,}665\,\mathrm{GHz}$ di daerah H II Bima Sakti.</p>
   <p><strong>Brief:</strong></p>
   <h4>Tujuan</h4>
-  <p>Pembaca dapat menjelaskan bagaimana $^3\mathrm{He}/\mathrm{H}$ diukur secara radio dan apa makna batas atas dari \astplateau\ast metalisitas rendah.</p>
+  <p>Pembaca dapat menjelaskan bagaimana $^3\mathrm{He}/\mathrm{H}$ diukur secara radio dan apa makna batas atas dari <em>plateau</em> metalisitas rendah.</p>
   <h4>Poin bahasan</h4>
   <ul>
     <li>Transisi spin-flip $3{,}46\,\mathrm{cm}$ ($8{,}665\,\mathrm{GHz}$) pada ion $^3\mathrm{He}^+$ (hanya ada pada isotop ganjil $^3\mathrm{He}$, bukan $^4\mathrm{He}$)</li>
@@ -1345,7 +1345,7 @@
   <h4>Definisi &amp; notasi</h4>
   <p>Frekuensi transisi $\nu = 8{,}665\,\mathrm{GHz}$ ($\lambda = 3{,}46\,\mathrm{cm}$); koreksi ionisasi $\mathrm{He}^+/\mathrm{H}^+$.</p>
   <h4>Rumus &amp; prosedur</h4>
-  <p>Bandingkan nilai prediksi SBBN ($\approx 1{,}04\times 10^{-5}$) dengan rentang batas atas \astplateau\ast Bania–Rood–Balser (2002) untuk mengecek konsistensi urutan besaran.</p>
+  <p>Bandingkan nilai prediksi SBBN ($\approx 1{,}04\times 10^{-5}$) dengan rentang batas atas <em>plateau</em> Bania–Rood–Balser (2002) untuk mengecek konsistensi urutan besaran.</p>
   <h4>Contoh &amp; latihan</h4>
   <p>Contoh: ketiadaan momen magnetik inti pada $^4\mathrm{He}$ (spin-0) membuat garis $8{,}665\,\mathrm{GHz}$ unik milik $^3\mathrm{He}^+$. Latihan: diskusikan mengapa teknik ini belum dapat dilakukan pada kuasar redshift tinggi seperti pengamatan deuterium Lyman-$\alpha$.</p>
   <h4>Batas Cakupan</h4>
@@ -1366,7 +1366,7 @@
   <ul>
     <li>Konversi $D \to {}^3\mathrm{He}$ pada fase pre-main-sequence bintang bermassa rendah ($1\text{–}2\,M_\odot$)</li>
     <li>pembakaran neto $^3\mathrm{He}$ di bintang masif</li>
-    <li>hipotesis pencampuran ekstra (\astextra mixing\ast / thermohaline) untuk menjelaskan tidak teramatinya lonjakan $^3\mathrm{He}$ di Tata Surya dan ISM lokal</li>
+    <li>hipotesis pencampuran ekstra (<em>extra mixing</em> / thermohaline) untuk menjelaskan tidak teramatinya lonjakan $^3\mathrm{He}$ di Tata Surya dan ISM lokal</li>
     <li>status $^3\mathrm{He}$ sebagai uji konsistensi pendukung, bukan baryometer primer.</li>
   </ul>
   <h4>Definisi &amp; notasi</h4>
@@ -1374,7 +1374,7 @@
   <h4>Rumus &amp; prosedur</h4>
   <p>Gunakan diagram tren terhadap metalisitas $[\mathrm{O}/\mathrm{H}]$ untuk menjelaskan mengapa regresi nol-logam berhasil untuk $^4\mathrm{He}$, tidak perlu untuk $D/H$ di DLA purba, tetapi gagal secara presisi untuk $^3\mathrm{He}$.</p>
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh: pengukuran tata surya menunjukkan rasio $(D+{}^3\mathrm{He})/\mathrm{H}$ purba awan pramatahari tetap selaras dengan BBN bila seluruh $D$ terbakar menjadi $^3\mathrm{He}$ sebelum bintang masuk deret utama. Latihan: uraikan mengapa ketidakteraturan $^3\mathrm{He}$ pada nebula planet mendorong gagasan \astextra mixing\ast di bintang raksasa merah.</p>
+  <p>Contoh: pengukuran tata surya menunjukkan rasio $(D+{}^3\mathrm{He})/\mathrm{H}$ purba awan pramatahari tetap selaras dengan BBN bila seluruh $D$ terbakar menjadi $^3\mathrm{He}$ sebelum bintang masuk deret utama. Latihan: uraikan mengapa ketidakteraturan $^3\mathrm{He}$ pada nebula planet mendorong gagasan <em>extra mixing</em> di bintang raksasa merah.</p>
   <h4>Batas Cakupan</h4>
   <p>Detail hidrodinamika pencampuran dalam bintang berada di luar cakupan buku BBN.</p>
   <h4>Keterkaitan</h4>
@@ -1531,7 +1531,7 @@
   <ul>
     <li>Definisi fraksi molar $Y_i \equiv X_i/A_i = n_i/n_b$ (kebal terhadap dilusi ekspansi $a^{-3}$)</li>
     <li>bentuk umum $\dot{Y}_i = \sum_{j,k} \Gamma_{jk\to i} Y_j Y_k - \sum_l \Gamma_{il} Y_i Y_l$</li>
-    <li>sifat kekakuan (\aststiffness\ast) akibat perbedaan skala waktu interaksi kuat ($10^{-2}\,\mathrm{s}$) vs ekspansi ($10^3\,\mathrm{s}$).</li>
+    <li>sifat kekakuan (<em>stiffness</em>) akibat perbedaan skala waktu interaksi kuat ($10^{-2}\,\mathrm{s}$) vs ekspansi ($10^3\,\mathrm{s}$).</li>
   </ul>
   <h4>Definisi &amp; notasi</h4>
   <p>$\dot{Y}_i = \sum \frac{Y_k^{N_k} Y_l^{N_l}}{N_k! N_l!} \rho_b N_A \langle\sigma v\rangle_{kl\to ij} - \text{suku balik}$.</p>
@@ -1544,7 +1544,7 @@
   <h4>Keterkaitan</h4>
   <p>Menjadi mesin komputasi di balik seluruh hasil prediksi Bab 8–11.</p>
   <h4>Kesalahan umum</h4>
-  <p>Mencoba mengintegrasikan jaringan reaksi nuklir menggunakan metode Euler eksplisit tanpa mengendalikan kestabilan kekakuan (\aststiffness\ast).</p>
+  <p>Mencoba mengintegrasikan jaringan reaksi nuklir menggunakan metode Euler eksplisit tanpa mengendalikan kestabilan kekakuan (<em>stiffness</em>).</p>
   <p><strong>Sumber:</strong> Pitrou, C., Coc, A., Uzan, J.-P., & Vangioni, E. (2018; rev. 2025). Physics Reports, 754, 1–66.</p>
   </details>
   <details>
@@ -1563,7 +1563,7 @@
   <h4>Definisi &amp; notasi</h4>
   <p>Skala presisi perbandingan: kesepakatan $Y_p$ pada tingkat $\sim 0{,}0002$ dan $D/H$ pada tingkat $1\text{–}3\%$ bergantung kompilasi laju reaksi yang dipilih.</p>
   <h4>Rumus &amp; prosedur</h4>
-  <p>Susun matriks pemilihan kode berdasarkan 3 kriteria: (1) bahasa/ekosistem komputasi; (2) tujuan riset (presisi laju inti vs BSM); (3) sumber kompilasi laju reaksi (\astbuilt-in\ast).</p>
+  <p>Susun matriks pemilihan kode berdasarkan 3 kriteria: (1) bahasa/ekosistem komputasi; (2) tujuan riset (presisi laju inti vs BSM); (3) sumber kompilasi laju reaksi (<em>built-in</em>).</p>
   <h4>Contoh &amp; latihan</h4>
   <p>Contoh: dengan galat $Y_p$ observasi sebesar $0{,}0033$ (Aver et al. 2021) dan selisih antar-kode `PRIMAT` vs `PArthENoPE` sekitar $0{,}0002$, perbedaan numerik antar-kode hanya bernilai $0{,}0002 / 0{,}0033 \approx 6{,}1\%$ dari galat observasi, sehingga `PRIMAT` cukup tajam untuk menguji koreksi lemah orde keempat desimal. Latihan: identifikasi skenario riset ketika `AlterBBN` lebih efisien daripada `PRIMAT`.</p>
   <h4>Batas Cakupan</h4>
@@ -1617,7 +1617,7 @@
   <h4>Rumus &amp; prosedur</h4>
   <p>Langkah algoritma: (1) bangkitkan sampel acak seluruh input inti; (2) jalankan integrasi ODE BBN untuk tiap sampel pada grid $\eta$; (3) hitung nilai rata-rata, varians, dan korelasi antar-kelimpahan; (4) marginalisasi atas ketidakpastian inti untuk mendapatkan posterior $\Omega_b h^2$.</p>
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh: korelasi kuat antara $D/H$ dan $^3\mathrm{He}$ terjadi karena keduanya sensitif terhadap $d(p,\gamma)^3\mathrm{He}$ dan $d(d,n/p)$, namun $D/H$ mendominasi likelihood $\Omega_b h^2$. Latihan: jelaskan perbedaan antara menggunakan \asterror bar\ast kuadratur sederhana vs sampling Monte Carlo penuh ketika distribusi tidak simetris.</p>
+  <p>Contoh: korelasi kuat antara $D/H$ dan $^3\mathrm{He}$ terjadi karena keduanya sensitif terhadap $d(p,\gamma)^3\mathrm{He}$ dan $d(d,n/p)$, namun $D/H$ mendominasi likelihood $\Omega_b h^2$. Latihan: jelaskan perbedaan antara menggunakan <em>error bar</em> kuadratur sederhana vs sampling Monte Carlo penuh ketika distribusi tidak simetris.</p>
   <h4>Batas Cakupan</h4>
   <p>Tidak membahas teknik MCMC tingkat lanjut seperti Metropolis–Hastings secara pemrograman mendalam.</p>
   <h4>Keterkaitan</h4>
@@ -1631,12 +1631,12 @@
   <p><strong>Catatan:</strong> Menetapkan uji verifikasi dasar agar hasil simulasi BBN bebas dari artefak integrasi numerik.</p>
   <p><strong>Brief:</strong></p>
   <h4>Tujuan</h4>
-  <p>Pembaca mampu menyusun tiga tes kewajaran (\astsanity checks\ast) wajib sebelum mempublikasikan atau mempercayai hasil kode BBN.</p>
+  <p>Pembaca mampu menyusun tiga tes kewajaran (<em>sanity checks</em>) wajib sebelum mempublikasikan atau mempercayai hasil kode BBN.</p>
   <h4>Poin bahasan</h4>
   <ul>
     <li>Tiga tes: (1) kekekalan jumlah nukleon $\sum_i A_i Y_i = 1$ dengan toleransi $< 10^{-8}$</li>
     <li>(2) kekekalan muatan listrik $\sum_i Z_i Y_i = Y_e$</li>
-    <li>(3) uji konvergensi toleransi langkah waktu (\aststep-size halving\ast).</li>
+    <li>(3) uji konvergensi toleransi langkah waktu (<em>step-size halving</em>).</li>
   </ul>
   <h4>Definisi &amp; notasi</h4>
   <p>Kriteria galat numerik $\left|\sum A_i Y_i - 1\right| < 10^{-8}$ sepanjang $t \in [10^{-2}, 10^4]\,\mathrm{s}$.</p>
@@ -1680,7 +1680,7 @@
   <h4>Keterkaitan</h4>
   <p>Menjadi dasar fisika spektroskopi bagi pemilihan target awan gas di Subbab 13B.</p>
   <h4>Kesalahan umum</h4>
-  <p>Menghitung pergeseran kecepatan dengan mengira rasio massa inti $2:1$ menggeser garis dua kali lipat; energi tingkat atom bergantung pada massa \asttereduksi\ast elektron.</p>
+  <p>Menghitung pergeseran kecepatan dengan mengira rasio massa inti $2:1$ menggeser garis dua kali lipat; energi tingkat atom bergantung pada massa <em>tereduksi</em> elektron.</p>
   <p><strong>Sumber:</strong> Cooke, R. J., Pettini, M., & Steidel, C. C. (2018). One percent determination of the primordial deuterium abundance. ApJ, 855, 102.</p>
   </details>
   <details>
@@ -1692,7 +1692,7 @@
   <h4>Poin bahasan</h4>
   <ul>
     <li>Kerapatan kolom netral tinggi $N(\mathrm{H\,I}) \ge 10^{20{,}3}\,\mathrm{cm}^{-2}$ (menampilkan sayap peredaman Lorentzian yang akurat untuk mengukur $N(\mathrm{H\,I})$)</li>
-    <li>metalisitas sangat rendah $[\mathrm{O}/\mathrm{H}] < -2$ (minim proses \astastration\ast deuterium)</li>
+    <li>metalisitas sangat rendah $[\mathrm{O}/\mathrm{H}] < -2$ (minim proses <em>astration</em> deuterium)</li>
     <li>struktur kecepatan sederhana (sedikit komponen awan agar profil D I tidak kabur)</li>
     <li>bebas dari kontaminasi debu.</li>
   </ul>
@@ -1707,24 +1707,24 @@
   <h4>Keterkaitan</h4>
   <p>Memastikan keabsahan data yang digunakan dalam hasil presisi 1% di Subbab 13D.</p>
   <h4>Kesalahan umum</h4>
-  <p>Menggabungkan pengukuran sistem \astLyman-limit\ast bermetalisitas tinggi atau profil yang tidak terurai ke dalam rata-rata primordial.</p>
+  <p>Menggabungkan pengukuran sistem <em>Lyman-limit</em> bermetalisitas tinggi atau profil yang tidak terurai ke dalam rata-rata primordial.</p>
   <p><strong>Sumber:</strong> Cooke, R. J., Pettini, M., & Steidel, C. C. (2018). ApJ, 855, 102. arXiv:1710.11129.</p>
   </details>
   <details>
   <summary><h3>C. Dekontaminasi Hutan Lyman-$\alpha$ dan Pemodelan Profil Voigt</h3></summary>
-  <p><strong>Catatan:</strong> Menguraikan metode memisahkan garis D I lemah dari gangguan garis hidrogen acak (\astinterlopers\ast) di sepanjang garis pandang.</p>
+  <p><strong>Catatan:</strong> Menguraikan metode memisahkan garis D I lemah dari gangguan garis hidrogen acak (<em>interlopers</em>) di sepanjang garis pandang.</p>
   <p><strong>Brief:</strong></p>
   <h4>Tujuan</h4>
   <p>Pembaca mampu menjelaskan mengapa pengamatan serentak beberapa transisi seri Lyman (Ly-$\alpha$ hingga Ly-$n$) krusial untuk mencegah bias sistematis.</p>
   <h4>Poin bahasan</h4>
   <ul>
-    <li>Kontaminasi \astLyman-$\alpha$ forest\ast (awan H I lain di redshift sedikit lebih rendah kebetulan jatuh di $-81{,}6\,\mathrm{km/s}$)</li>
+    <li>Kontaminasi <em>Lyman-$\alpha$ forest</em> (awan H I lain di redshift sedikit lebih rendah kebetulan jatuh di $-81{,}6\,\mathrm{km/s}$)</li>
     <li>teknik pemodelan profil Voigt simultan menggunakan garis logam tipis (mis. O I, Si II, Fe II) untuk mengunci parameter pelebaran termal/turbulensi ($b$-parameter).</li>
   </ul>
   <h4>Definisi &amp; notasi</h4>
   <p>Lebar garis termal $b_{\mathrm{th}} = \sqrt{2 k_B T / m}$ (untuk D lebih sempit $1/\sqrt{2}$ dibanding H); dekomposisi $b^2 = b_{\mathrm{th}}^2 + b_{\mathrm{turb}}^2$.</p>
   <h4>Rumus &amp; prosedur</h4>
-  <p>Langkah analisis: (1) kunci profil kecepatan dengan garis logam; (2) cocokkan profil Voigt secara serentak pada beberapa garis seri Lyman; (3) periksa konsistensi rasio kedalaman optis untuk menyingkirkan \astinterloper\ast.</p>
+  <p>Langkah analisis: (1) kunci profil kecepatan dengan garis logam; (2) cocokkan profil Voigt secara serentak pada beberapa garis seri Lyman; (3) periksa konsistensi rasio kedalaman optis untuk menyingkirkan <em>interloper</em>.</p>
   <h4>Contoh &amp; latihan</h4>
   <p>Contoh: bila garis pengganggu adalah H I di redshift lain, ia tidak akan muncul dengan rasio kekuatan osilator yang cocok pada seluruh deret Ly-$\alpha$, Ly-$\beta$, dan Ly-$\gamma$. Latihan: hitung rasio lebar termal $b_{\mathrm{th}}(\mathrm{D}) / b_{\mathrm{th}}(\mathrm{H})$ jika turbulensi diabaikan, dan jelaskan dampaknya terhadap ketajaman profil D I.</p>
   <h4>Batas Cakupan</h4>
@@ -1800,7 +1800,7 @@
   <p>Pembaca mampu menjelaskan mengapa daerah H II pada galaksi kerdil berkecepatan pembentukan bintang baru dipilih alih-alih nebula di Bima Sakti.</p>
   <h4>Poin bahasan</h4>
   <ul>
-    <li>Galaksi kerdil biru kompak (\astBlue Compact Dwarf\ast, mis. Leo P, I Zw 18) dengan metalisitas sangat rendah $12 + \log(\mathrm{O}/\mathrm{H}) \approx 7{,}0\text{–}7{,}8$</li>
+    <li>Galaksi kerdil biru kompak (<em>Blue Compact Dwarf</em>, mis. Leo P, I Zw 18) dengan metalisitas sangat rendah $12 + \log(\mathrm{O}/\mathrm{H}) \approx 7{,}0\text{–}7{,}8$</li>
     <li>spektrum didominasi garis emisi rekombinasi H I (deret Balmer) dan He I (optik & NIR) dari gas terionisasi bintang muda O/B.</li>
   </ul>
   <h4>Definisi &amp; notasi</h4>
@@ -1850,10 +1850,10 @@
   <p>Pembaca dapat mengidentifikasi empat efek sistematis utama dalam pemodelan rasio emisi He I/H I.</p>
   <h4>Poin bahasan</h4>
   <ul>
-    <li>Keempat efek: (1) penyerapan balmer/helium oleh atmosfer bintang muda di latar belakang (\astunderlying stellar absorption\ast)</li>
+    <li>Keempat efek: (1) penyerapan balmer/helium oleh atmosfer bintang muda di latar belakang (<em>underlying stellar absorption</em>)</li>
     <li>(2) kedalaman optis $\tau$ dan hamburan resonansi pada garis triplet He I</li>
-    <li>(3) peredaman debu (\astinterstellar reddening\ast $c(\mathrm{H}\beta)$)</li>
-    <li>(4) koreksi struktur ionisasi helium netral ($\mathrm{He}^0$) menggunakan parameter ICF (\astIonization Correction Factor\ast).</li>
+    <li>(3) peredaman debu (<em>interstellar reddening</em> $c(\mathrm{H}\beta)$)</li>
+    <li>(4) koreksi struktur ionisasi helium netral ($\mathrm{He}^0$) menggunakan parameter ICF (<em>Ionization Correction Factor</em>).</li>
   </ul>
   <h4>Definisi &amp; notasi</h4>
   <p>Faktor koreksi ionisasi $\mathrm{ICF}$; model minimisasi $\chi^2$ / MCMC simultan untuk seluruh parameter fisik.</p>
@@ -1925,13 +1925,13 @@
 
 <details>
 <summary><h2>Bab 15: Observasi Litium pada Bintang Halo dan Masalah Litium Kosmologis</h2></summary>
-<p><strong>Catatan:</strong> Bab ini membedah secara seimbang bukti pengamatan \astSpite plateau\ast, besarnya diskrepansi faktor $\sim 3\text{–}4$ dengan prediksi SBBN+Planck, serta evaluasi kritis tiga kelompok solusi utama.</p>
+<p><strong>Catatan:</strong> Bab ini membedah secara seimbang bukti pengamatan <em> Spite plateau</em>, besarnya diskrepansi faktor $\sim 3\text{–}4$ dengan prediksi SBBN+Planck, serta evaluasi kritis tiga kelompok solusi utama.</p>
   <details>
   <summary><h3>A. Spektroskopi Bintang Halo Populasi II dan Penemuan Spite Plateau</h3></summary>
   <p><strong>Catatan:</strong> Menguraikan bagaimana kelimpahan litium purba disimpulkan dari garis resonansi Li I $\lambda 6708\,\text{\AA}$ pada bintang tertua Bima Sakti.</p>
   <p><strong>Brief:</strong></p>
   <h4>Tujuan</h4>
-  <p>Pembaca dapat menjelaskan definisi \astSpite plateau\ast dan mengapa bintang kerdil halo bermetalisitas rendah digunakan sebagai arsip litium awal.</p>
+  <p>Pembaca dapat menjelaskan definisi <em> Spite plateau</em> dan mengapa bintang kerdil halo bermetalisitas rendah digunakan sebagai arsip litium awal.</p>
   <h4>Poin bahasan</h4>
   <ul>
     <li>Garis resonansi doublet Li I $\lambda 6707{,}8\,\text{\AA}$</li>
@@ -1954,22 +1954,22 @@
   </details>
   <details>
   <summary><h3>B. Formulasi Masalah Litium Kosmologis dan Pelebaran pada $[\mathrm{Fe}/\mathrm{H}] < -3$</h3></summary>
-  <p><strong>Catatan:</strong> Mengkuantifikasi diskrepansi paling tajam dalam BBN Standar sekaligus fenomena \astmeltdown\ast pada bintang ultra-miskin logam.</p>
+  <p><strong>Catatan:</strong> Mengkuantifikasi diskrepansi paling tajam dalam BBN Standar sekaligus fenomena <em>meltdown</em> pada bintang ultra-miskin logam.</p>
   <p><strong>Brief:</strong></p>
   <h4>Tujuan</h4>
-  <p>Pembaca mampu menyatakan besar perbedaan antara prediksi SBBN+CMB dan observasi \astSpite plateau\ast serta menjelaskan arti sebaran rendah pada bintang paling miskin logam.</p>
+  <p>Pembaca mampu menyatakan besar perbedaan antara prediksi SBBN+CMB dan observasi <em> Spite plateau</em> serta menjelaskan arti sebaran rendah pada bintang paling miskin logam.</p>
   <h4>Poin bahasan</h4>
   <ul>
     <li>Diskrepansi faktor $3\text{–}4$ ($\sim 4\text{–}5\sigma$) antara prediksi SBBN+Planck dan Sbordone et al. (2010)</li>
-    <li>fenomena \astmeltdown\ast di bawah $[\mathrm{Fe}/\mathrm{H}] \approx -2{,}8$ (penurunan dan penyebaran besar $A(\mathrm{Li})$, mis. beberapa bintang menunjukkan $A(\mathrm{Li}) < 1{,}0$)</li>
-    <li>keseragaman \astplateau\ast di galaksi kerdil satelit seperti Sculptor dan Sagittarius.</li>
+    <li>fenomena <em>meltdown</em> di bawah $[\mathrm{Fe}/\mathrm{H}] \approx -2{,}8$ (penurunan dan penyebaran besar $A(\mathrm{Li})$, mis. beberapa bintang menunjukkan $A(\mathrm{Li}) < 1{,}0$)</li>
+    <li>keseragaman <em>plateau</em> di galaksi kerdil satelit seperti Sculptor dan Sagittarius.</li>
   </ul>
   <h4>Definisi &amp; notasi</h4>
-  <p>Rasio diskrepansi $\sim 3\text{–}4\times$; ambang \astmeltdown\ast $[\mathrm{Fe}/\mathrm{H}] \lesssim -2{,}8$.</p>
+  <p>Rasio diskrepansi $\sim 3\text{–}4\times$; ambang <em>meltdown</em> $[\mathrm{Fe}/\mathrm{H}] \lesssim -2{,}8$.</p>
   <h4>Rumus &amp; prosedur</h4>
   <p>Uji signifikansi perbedaan $\Delta A(\mathrm{Li}) = A_{\mathrm{SBBN}} - A_{\mathrm{obs}} \approx 0{,}47\text{–}0{,}52\,\mathrm{dex}$ terhadap kombinasi galat atmosfer bintang ($\sim 0{,}08\,\mathrm{dex}$) dan teori BBN ($\sim 0{,}04\,\mathrm{dex}$).</p>
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh: fakta bahwa galaksi kerdil eksternal seperti Sculptor juga menunjukkan \astSpite plateau\ast yang mirip menandakan fenomena ini bersifat universal, bukan keanehan lokal Bima Sakti. Latihan: jelaskan mengapa munculnya bintang dengan $A(\mathrm{Li}) < 1{,}0$ pada $[\mathrm{Fe}/\mathrm{H}] < -3$ memperkuat dugaan adanya penghancuran litium di permukaan bintang.</p>
+  <p>Contoh: fakta bahwa galaksi kerdil eksternal seperti Sculptor juga menunjukkan <em> Spite plateau</em> yang mirip menandakan fenomena ini bersifat universal, bukan keanehan lokal Bima Sakti. Latihan: jelaskan mengapa munculnya bintang dengan $A(\mathrm{Li}) < 1{,}0$ pada $[\mathrm{Fe}/\mathrm{H}] < -3$ memperkuat dugaan adanya penghancuran litium di permukaan bintang.</p>
   <h4>Batas Cakupan</h4>
   <p>Tidak membahas asal-usul litium berlebih pada bintang raksasa kaya litium modern.</p>
   <h4>Keterkaitan</h4>
@@ -1983,18 +1983,18 @@
   <p><strong>Catatan:</strong> Mengevaluasi kemungkinan bahwa litium awal sebenarnya sesuai SBBN tetapi telah turun di permukaan bintang selama miliaran tahun.</p>
   <p><strong>Brief:</strong></p>
   <h4>Tujuan</h4>
-  <p>Pembaca mampu menjelaskan mekanisme difusi atom, turbulensi, dan pencampuran rotasi dalam bintang serta tantangan terbesarnya (mempertahankan \astplateau\ast yang rata).</p>
+  <p>Pembaca mampu menjelaskan mekanisme difusi atom, turbulensi, dan pencampuran rotasi dalam bintang serta tantangan terbesarnya (mempertahankan <em>plateau</em> yang rata).</p>
   <h4>Poin bahasan</h4>
   <ul>
     <li>Proses pembakaran litium di dasar zona konveksi ($T \gtrsim 2{,}5\times 10^6\,\mathrm{K}$)</li>
     <li>difusi gravitasi ke dalam bintang diimbangi turbulensi lemah (model Richard–Michaud–Richer)</li>
     <li>bukti dari gugus bola (mis. NGC 6397) yang menunjukkan perbedaan $A(\mathrm{Li})$ antara bintang deret utama dan sub-raksasa</li>
-    <li>tantangan menjelaskan mengapa deplesi menghasilkan \astplateau\ast datar tanpa sebaran besar.</li>
+    <li>tantangan menjelaskan mengapa deplesi menghasilkan <em>plateau</em> datar tanpa sebaran besar.</li>
   </ul>
   <h4>Definisi &amp; notasi</h4>
   <p>Suhu pembakaran proton–litium di interior bintang $T_{\mathrm{burn}}(\mathrm{Li}) \approx 2{,}5\times 10^6\,\mathrm{K}$.</p>
   <h4>Rumus &amp; prosedur</h4>
-  <p>Bandingkan bukti pendukung (adanya variasi antar-fase evolusi di gugus bola, \astmeltdown\ast di $[\mathrm{Fe}/\mathrm{H}] < -2{,}8$) vs bukti penolak (kerataan luar biasa \astSpite plateau\ast di berbagai massa dan suhu efektif).</p>
+  <p>Bandingkan bukti pendukung (adanya variasi antar-fase evolusi di gugus bola, <em>meltdown</em> di $[\mathrm{Fe}/\mathrm{H}] < -2{,}8$) vs bukti penolak (kerataan luar biasa <em> Spite plateau</em> di berbagai massa dan suhu efektif).</p>
   <h4>Contoh &amp; latihan</h4>
   <p>Contoh: di gugus bola NGC 6397, bintang <em>turnoff</em> memiliki $A(\mathrm{Li})$ lebih rendah dibandingkan bintang <em>subgiant</em>; agar deplesi bintang dapat menjembatani prediksi SBBN $A(\mathrm{Li}) = 2{,}67$ ke <em>Spite plateau</em> $2{,}20$, diperlukan penurunan kelimpahan permukaan sebesar $\Delta A = -0{,}47\,\mathrm{dex}$ atau faktor $10^{-0{,}47} \approx 0{,}339$ (sekitar $66\%$ litium permukaan harus berkurang). Latihan: mengapa model astrofisika bintang masih harus menjelaskan mengapa penurunan selalu mendekati faktor $3$ dan bukan faktor $2$ atau $10$?</p>
   <h4>Batas Cakupan</h4>
@@ -2085,7 +2085,7 @@
   <h4>Keterkaitan</h4>
   <p>Mengintegrasikan hasil Bab 3, Bab 13, dan Bab 14 ke dalam kerangka uji global $\Lambda$CDM.</p>
   <h4>Kesalahan umum</h4>
-  <p>Mengira pengukuran CMB sudah menyertakan prior BBN ketika membandingkan nilai mandiri; wajib menggunakan rantai \astPlanck-only\ast vs \astBBN-only\ast.</p>
+  <p>Mengira pengukuran CMB sudah menyertakan prior BBN ketika membandingkan nilai mandiri; wajib menggunakan rantai <em>Planck-only</em> vs <em>BBN-only</em>.</p>
   <p><strong>Sumber:</strong> Planck Collaboration et al. (2020). A&A, 641, A6; Fields, B. D., Molaro, P., & Sarkar, S. (2025). PDG 2025 Review 24.</p>
   </details>
   <details>
@@ -2097,7 +2097,7 @@
   <h4>Poin bahasan</h4>
   <ul>
     <li>Apabila suatu partikel masif meluruh menjadi foton di antara BBN dan CMB, jumlah foton $n_\gamma a^3$ naik sehingga $\eta$ turun ($\eta_{\mathrm{CMB}} < \eta_{\mathrm{BBN}}$)</li>
-    <li>kesesuaian kedua nilai dalam batas $\sim 2\text{–}3\%$ mengekang kuat seluruh model pemanasan ulang akhir (\astlate reheating\ast).</li>
+    <li>kesesuaian kedua nilai dalam batas $\sim 2\text{–}3\%$ mengekang kuat seluruh model pemanasan ulang akhir (<em>late reheating</em>).</li>
   </ul>
   <h4>Definisi &amp; notasi</h4>
   <p>$\frac{\Delta s}{s} = \frac{\eta_{\mathrm{BBN}}}{\eta_{\mathrm{CMB}}} - 1 \le \text{batas } 2\sigma$.</p>
@@ -2110,7 +2110,7 @@
   <h4>Keterkaitan</h4>
   <p>Menunjukkan konsekuensi kosmologis mendalam dari kesepakatan sederhana di Subbab 16A.</p>
   <h4>Kesalahan umum</h4>
-  <p>Mengabaikan tanda ketidaksetaraan; injeksi foton pasca-BBN selalu \astmenurunkan\ast nilai $\eta$ (tidak pernah menaikkannya).</p>
+  <p>Mengabaikan tanda ketidaksetaraan; injeksi foton pasca-BBN selalu <em>menurunkan</em> nilai $\eta$ (tidak pernah menaikkannya).</p>
   <p><strong>Sumber:</strong> Cyburt, R. H., Fields, B. D., Olive, K. A., & Yeh, T.-H. (2016). Reviews of Modern Physics, 88, 015004.</p>
   </details>
   <details>
@@ -2128,7 +2128,7 @@
   <h4>Definisi &amp; notasi</h4>
   <p>$n_e \propto (1 - Y_p) \Omega_b h^2$; skala peredaman Silk $r_d \propto n_e^{-1/2}$.</p>
   <h4>Rumus &amp; prosedur</h4>
-  <p>Identifikasi apakah analisis parameter kosmologis CMB menggunakan $Y_p$ sebagai \astprior\ast konsistensi BBN ($Y_p^{\mathrm{BBN}}(\Omega_b h^2, N_{\mathrm{eff}})$) atau membiarkannya bebas.</p>
+  <p>Identifikasi apakah analisis parameter kosmologis CMB menggunakan $Y_p$ sebagai <em>prior</em> konsistensi BBN ($Y_p^{\mathrm{BBN}}(\Omega_b h^2, N_{\mathrm{eff}})$) atau membiarkannya bebas.</p>
   <h4>Contoh &amp; latihan</h4>
   <p>Contoh: dengan membiarkan $Y_p$ bebas, Planck 2018 mampu mengukur $Y_p$ secara tidak langsung dari ekor peredaman CMB dengan nilai yang konsisten terhadap Aver et al. (2021) meski galatnya lebih besar ($\sim 0{,}013\text{–}0{,}02$). Latihan: jelaskan mengapa mengunci $Y_p$ menggunakan SBBN meningkatkan ketajaman penentuan indeks spektral $n_s$ di analisis CMB.</p>
   <h4>Batas Cakupan</h4>
@@ -2204,20 +2204,20 @@
   <h4>Poin bahasan</h4>
   <ul>
     <li>Pengaruh derajat kebebasan tambahan terhadap $H(T)$ pada $T\sim 1\,\mathrm{MeV}$</li>
-    <li>efek dilusi entropi oleh anihilasi partikel Model Standar bila spesies baru sudah \astdecouple\ast dini (mis. $T_d > 100\,\mathrm{MeV}$).</li>
+    <li>efek dilusi entropi oleh anihilasi partikel Model Standar bila spesies baru sudah <em>decouple</em> dini (mis. $T_d > 100\,\mathrm{MeV}$).</li>
   </ul>
   <h4>Definisi &amp; notasi</h4>
   <p>$\Delta N_{\mathrm{eff}} = \frac{4}{7}\,g_X\left(\frac{T_X}{T_\nu}\right)^4$ (boson; kalikan $7/8$ untuk fermion).</p>
   <h4>Rumus &amp; prosedur</h4>
   <p>Langkah evaluasi: (1) identifikasi spin ($g_X$) dan sifat partikel (boson/fermion); (2) hitung rasio suhu $T_X/T_\nu = (10{,}75/g_{\ast S}(T_d))^{1/3}$; (3) masukkan ke rumus $\Delta N_{\mathrm{eff}}$ dan uji terhadap batas BBN ($\Delta N_{\mathrm{eff}} \lesssim 0{,}3\text{–}0{,}5$).</p>
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh: satu boson Goldstone skalar ($g_X = 1$) yang masih setimbang pada $T \sim 1\,\mathrm{MeV}$ menyumbang $\Delta N_{\mathrm{eff}} = 4/7 \approx 0{,}57$ (tertekan oleh batas modern), tetapi bila sudah terlepas di atas transisi QCD ($g_{\ast S} \approx 61{,}75$), sumbangannya merosot menjadi $\Delta N_{\mathrm{eff}} \approx 0{,}05$. Latihan: hitung $\Delta N_{\mathrm{eff}}$ untuk satu neutrino steril Mayorana ($g=2$) yang terlepas sebelum anihilasi muon ($g_{\ast S} = 14{,}25$).</p>
+  <p>Contoh: satu boson Goldstone skalar ($g_X = 1$) yang masih setimbang pada $T \sim 1\,\mathrm{MeV}$ menyumbang $\Delta N_{\mathrm{eff}} = 4/7 \approx 0{,}57$ (tertekan oleh batas modern), tetapi bila sudah terlepas di atas transisi QCD ($g_{\ast S} \approx 61{,}75$), sumbangannya merosot menjadi $\Delta N_{\mathrm{eff}} \approx 0{,}056$. Latihan: hitung $\Delta N_{\mathrm{eff}}$ untuk satu neutrino steril Mayorana ($g=2$) yang terlepas sebelum anihilasi muon ($g_{\ast S} = 14{,}25$).</p>
   <h4>Batas Cakupan</h4>
   <p>Tidak membahas model produksi radiasi gelap non-termal secara terperinci.</p>
   <h4>Keterkaitan</h4>
   <p>Memperluas hasil $N_{\mathrm{eff}}$ dari Bab 8 dan Bab 16 menjadi alat uji fisika partikel.</p>
   <h4>Kesalahan umum</h4>
-  <p>Menyimpulkan semua partikel ringan baru pasti memberi $\Delta N_{\mathrm{eff}} \ge 0{,}57$ tanpa memperhitungkan faktor pendinginan $T_X/T_\nu$ akibat \astdecoupling\ast dini.</p>
+  <p>Menyimpulkan semua partikel ringan baru pasti memberi $\Delta N_{\mathrm{eff}} \ge 0{,}57$ tanpa memperhitungkan faktor pendinginan $T_X/T_\nu$ akibat <em>decoupling</em> dini.</p>
   <p><strong>Sumber:</strong> Fields, B. D., Molaro, P., & Sarkar, S. (2025). 24. Big Bang Nucleosynthesis. Review of Particle Physics (PDG 2025).</p>
   </details>
   <details>
@@ -2303,7 +2303,7 @@
   <p><strong>Catatan:</strong> Menguji asumsi homogenitas ruang pada BBN terhadap model kantong baryon padat atau antimateri lokal.</p>
   <p><strong>Brief:</strong></p>
   <h4>Tujuan</h4>
-  <p>Pembaca mampu menjelaskan mengapa perbedaan difusi neutron vs proton menciptakan zonasi kelimpahan pada model BBN tidak homogen (\astinhomogeneous BBN\ast).</p>
+  <p>Pembaca mampu menjelaskan mengapa perbedaan difusi neutron vs proton menciptakan zonasi kelimpahan pada model BBN tidak homogen (<em>inhomogeneous BBN</em>).</p>
   <h4>Poin bahasan</h4>
   <ul>
     <li>Karena neutron netral tidak terhambat hamburan Coulomb elektron, panjang difusi neutron jauh melampaui proton saat $T \sim 1\text{–}0{,}1\,\mathrm{MeV}$</li>
@@ -2397,7 +2397,7 @@
   <h4>Definisi &amp; notasi</h4>
   <p>Target ketidakpastian eksperimental: $1\text{–}2\%$ untuk $d(d,n)^3\mathrm{He}$ dan $d(d,p)t$; $< 0{,}2\,\mathrm{s}$ dan konvergensi metode untuk $\tau_n$.</p>
   <h4>Rumus &amp; prosedur</h4>
-  <p>Urutkan reaksi berdasarkan rasio \ast(kontribusi terhadap varians $D/H$ saat ini) / (presisi data yang tersedia)\ast untuk merumuskan peta prioritas eksperimen.</p>
+  <p>Urutkan reaksi berdasarkan rasio <em>(kontribusi terhadap varians $D/H$ saat ini) / (presisi data yang tersedia)</em> untuk merumuskan peta prioritas eksperimen.</p>
   <h4>Contoh &amp; latihan</h4>
   <p>Contoh: menyelesaikan perbedaan $9\text{–}10\,\mathrm{s}$ antara metode botol dan berkas pada $\tau_n$ tidak hanya penting bagi BBN ($\Delta Y_p \approx 0{,}002$), tetapi juga bagi fisika lemah dan unitaritas matriks CKM. Latihan: jelaskan mengapa fasilitas bawah tanah seperti LUNA-MV dan Jinping sangat dibutuhkan untuk pengukuran penampang reaksi BBN.</p>
   <h4>Batas Cakupan</h4>
@@ -2417,7 +2417,7 @@
   <h4>Poin bahasan</h4>
   <ul>
     <li>Teleskop kelas 30–40 meter (ELT, TMT, GMT) akan menambah puluhan sistem DLA bersih bermetalisitas sangat rendah sehingga menekan $\sigma(D/H)$ ke bawah $0{,}5\%$</li>
-    <li>pengamatan bintang ultra-miskin logam baru ($[\mathrm{Fe}/\mathrm{H}] < -4$) untuk menguji \astmeltdown\ast litium</li>
+    <li>pengamatan bintang ultra-miskin logam baru ($[\mathrm{Fe}/\mathrm{H}] < -4$) untuk menguji <em>meltdown</em> litium</li>
     <li>pengamatan He I $\lambda 10830$ lebih luas dengan JWST/instrumen NIR darat</li>
     <li>survei CMB-S4 menargetkan $\sigma(N_{\mathrm{eff}}) \approx 0{,}03$.</li>
   </ul>
