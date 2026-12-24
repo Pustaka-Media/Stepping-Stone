@@ -30,7 +30,7 @@
   <p>1. Hitung (A × B)·(A × C) = |A × B||A × C| cos A = sin b sin c cos A. 2. Terapkan identitas Binet–Cauchy (A·A)(B·C) − (A·C)(B·A) = cos a − cos b cos c. 3. Samakan kedua ruas untuk memperoleh cos a = cos b cos c + sin b sin c cos A.</p>
 
   <h4>Contoh &amp; latihan</h4>
-  <p>Jika b = 60°, c = 60°, dan A = 60°: cos a = (0,5)(0,5) + (0,866)(0,866)(0,5) = 0,25 + 0,375 = 0,625 ⇒ a ≈ 51,32°!. Latihan: Tuliskan dua variasi siklis hukum kosinus sisi untuk mencari cos b dan cos c.</p>
+  <p>Jika b = 60°, c = 60°, dan A = 60°: cos a = (0,5)(0,5) + (0,866)(0,866)(0,5) = 0,25 + 0,375 = 0,625 ⇒ a ≈ 51,32°. Latihan: Tuliskan dua variasi siklis hukum kosinus sisi untuk mencari cos b dan cos c.</p>
 
   <h4>Batas Cakupan</h4>
   <p>Lingkup 1A: penurunan vektor di R³ untuk hukum kosinus sisi; hukum kosinus sudut dual diturunkan di Bab 2A.</p>
@@ -158,7 +158,7 @@
   <p>1. Ganti a, b, c dengan s_a/R, s_b/R, s_c/R. 2. Ekspansi cos dan sin sampai orde 1/R². 3. Kalikan kedua ruas dengan −2R² dan ambil limit R → ∞.</p>
 
   <h4>Contoh &amp; latihan</h4>
-  <p>Untuk s_b = 3 km, s_c = 4 km, A = 60°: hukum kosinus datar memberi √13 ≈ 3,60555 km; di Bumi sferis cocok hingga 6 desimal!. Latihan: Bandingkan nilai sisi a sferis vs datar untuk b = 0,1 rad, c = 0,15 rad, dan A = 60°.</p>
+  <p>Untuk s_b = 3 km, s_c = 4 km, A = 60°: hukum kosinus datar memberi √13 ≈ 3,60555 km; di Bumi sferis cocok hingga 6 desimal. Latihan: Bandingkan nilai sisi a sferis vs datar untuk b = 0,1 rad, c = 0,15 rad, dan A = 60°.</p>
 
   <h4>Batas Cakupan</h4>
   <p>Lingkup 1E: pembuktian limit lokal; koreksi praktis Legendre sudah dibahas di Buku 20 Bab 12.</p>
@@ -229,7 +229,7 @@
   <p>1. Hitung pembilang cos A + cos B cos C. 2. Bagi dengan penyebut sin B sin C. 3. Terapkan arccos untuk memperoleh sisi a ∈ (0°, 180°).</p>
 
   <h4>Contoh &amp; latihan</h4>
-  <p>Untuk A = B = C = 70,53° (cos ≈ 1/3, sin ≈ 0,9428): cos a = (1/3 + 1/9) / (8/9) = (4/9)/(8/9) = 0,5 ⇒ a = 60,00°!. Latihan: Hitung sisi a untuk segitiga dengan sudut A = 95°, B = 75°, dan C = 65°.</p>
+  <p>Untuk A = B = C = 70,53° (cos ≈ 1/3, sin ≈ 0,9428): cos a = (1/3 + 1/9) / (8/9) = (4/9)/(8/9) = 0,5 ⇒ a = 60,00°. Latihan: Hitung sisi a untuk segitiga dengan sudut A = 95°, B = 75°, dan C = 65°.</p>
 
   <h4>Batas Cakupan</h4>
   <p>Lingkup 2B: pencarian satu sisi pada AAA; uji validitas penuh AAA dibahas di Bab 8A.</p>
@@ -293,7 +293,7 @@
   <p>1. Ambil limit a → 0 sehingga cos a → 1. 2. Gunakan identitas jumlah sudut kosinus cos(B + C). 3. Ubah −cos(B + C) menjadi cos(180° − (B + C)).</p>
 
   <h4>Contoh &amp; latihan</h4>
-  <p>Untuk B = 50°, C = 60°, a → 0: cos A → −cos 110° = cos 70° ⇒ A → 70°!. Latihan: Uji seberapa dekat nilai A eksak terhadap 180° − (60° + 70°) = 50° ketika sisi a = 5°.</p>
+  <p>Untuk B = 50°, C = 60°, a → 0: cos A → −cos 110° = cos 70° ⇒ A → 70°. Latihan: Uji seberapa dekat nilai A eksak terhadap 180° − (60° + 70°) = 50° ketika sisi a = 5°.</p>
 
   <h4>Batas Cakupan</h4>
   <p>Lingkup 2D: verifikasi limit datar dari hukum kosinus sudut.</p>
@@ -492,7 +492,7 @@
   <p>1. Hitung k_a = sin a / sin A. 2. Hitung k_b = sin b / sin B dan k_c = sin c / sin C. 3. Periksa selisih maksimum |k_i − k_j| sebagai indikator akurasi.</p>
 
   <h4>Contoh &amp; latihan</h4>
-  <p>Pada segitiga siku-siku C = 90°, nilai konstanta k tepat sama dengan sin c!. Latihan: Hitung konstanta k untuk segitiga siku-siku sferis dengan c = 75°, C = 90°.</p>
+  <p>Pada segitiga siku-siku C = 90°, nilai konstanta k tepat sama dengan sin c. Latihan: Hitung konstanta k untuk segitiga siku-siku sferis dengan c = 75°, C = 90°.</p>
 
   <h4>Batas Cakupan</h4>
   <p>Lingkup 3E: pemanfaatan k sebagai alat verifikasi residu, bukan mencari jari-jari lingkaran luar datar.</p>
@@ -531,7 +531,7 @@
   <p>1. Urutkan empat elemen berurutan: sisi luar (a), sudut dalam (C), sisi dalam (b), sudut luar (A). 2. Tulis cos(sisi dalam) cos(sudut dalam) pada ruas kiri. 3. Tulis sin(sisi dalam) cot(sisi luar) − sin(sudut dalam) cot(sudut luar) di ruas kanan.</p>
 
   <h4>Contoh &amp; latihan</h4>
-  <p>Pada b = 60°, c = 60°, A = 60° (berurutan b, A, c, B): cos b cos A = sin b cot c − sin A cot B ⇒ 0,25 = 0,866(0,5774) − 0,866 cot B ⇒ cot B = 0,2887 ⇒ B ≈ 73,90°!. Latihan: Gunakan formula empat bagian untuk mencari cot A jika a = 55°, b = 65°, dan C = 80°.</p>
+  <p>Pada b = 60°, c = 60°, A = 60° (berurutan b, A, c, B): cos b cos A = sin b cot c − sin A cot B ⇒ 0,25 = 0,866(0,5774) − 0,866 cot B ⇒ cot B = 0,2887 ⇒ B ≈ 73,90°. Latihan: Gunakan formula empat bagian untuk mencari cot A jika a = 55°, b = 65°, dan C = 80°.</p>
 
   <h4>Batas Cakupan</h4>
   <p>Lingkup 4A: bentuk standar formula empat bagian; penerapan pada azimut dibahas di Bab 14C.</p>
@@ -659,7 +659,7 @@
   <p>1. Susun empat unsur berurutan (a, C, b, A). 2. Isolasi cot A = (sin b cot a − cos b cos C)/sin C. 3. Ambil acot (atau atan2) untuk memperoleh A tunggal di (0°, 180°).</p>
 
   <h4>Contoh &amp; latihan</h4>
-  <p>Substitusi b = 60°, c = 40°, A = 80°: cot B ≈ (0,6428·0,5774 − 0,7660·0,1736) / 0,9848 ≈ 0,2418 ⇒ B ≈ 76,41°!. Latihan: Hitung langsung sudut A pada kasus SAS a = 45°, b = 70°, dan C = 60° memakai formula empat bagian.</p>
+  <p>Substitusi b = 60°, c = 40°, A = 80°: cot B ≈ (0,6428·0,5774 − 0,7660·0,1736) / 0,9848 ≈ 0,2418 ⇒ B ≈ 76,41°. Latihan: Hitung langsung sudut A pada kasus SAS a = 45°, b = 70°, dan C = 60° memakai formula empat bagian.</p>
 
   <h4>Batas Cakupan</h4>
   <p>Lingkup 4E: pemanfaatan efisiensi satu langkah formula empat bagian untuk kasus SAS.</p>
@@ -698,7 +698,7 @@
   <p>1. Hitung s = (a + b + c)/2 serta selisih s − b dan s − c. 2. Hitung rasio sin(s − b) sin(s − c)/(sin b sin c). 3. Tarik akar kuadrat, ambil arcsin, lalu kalikan 2 untuk memperoleh A.</p>
 
   <h4>Contoh &amp; latihan</h4>
-  <p>Untuk segitiga sama sisi a = b = c = 60°: s = 90°, s − b = 30° ⇒ sin(A/2) = √(0,25 / 0,75) = 1/√3 ⇒ A/2 ≈ 35,26° ⇒ A ≈ 70,53°!. Latihan: Hitung sudut A memakai sin(A/2) untuk segitiga bersisi a = 50°, b = 70°, c = 80° (s = 100°).</p>
+  <p>Untuk segitiga sama sisi a = b = c = 60°: s = 90°, s − b = 30° ⇒ sin(A/2) = √(0,25 / 0,75) = 1/√3 ⇒ A/2 ≈ 35,26° ⇒ A ≈ 70,53°. Latihan: Hitung sudut A memakai sin(A/2) untuk segitiga bersisi a = 50°, b = 70°, c = 80° (s = 100°).</p>
 
   <h4>Batas Cakupan</h4>
   <p>Lingkup 5A: rumus sin(A/2) untuk SSS; perbandingan stabilitas terhadap tan(A/2) dibahas di Bab 15B.</p>
@@ -730,7 +730,7 @@
   <p>1. Hitung s, s − a, s − b, s − c. 2. Bagi sin(s − b) sin(s − c) oleh sin s sin(s − a). 3. Tarik akar kuadrat, hitung arctan, dan kalikan 2.</p>
 
   <h4>Contoh &amp; latihan</h4>
-  <p>Pada a = b = c = 60° (s = 90°): tan(A/2) = √(0,25 / (1 · 0,5)) = 1/√2 ⇒ A/2 ≈ 35,26° ⇒ A ≈ 70,53°!. Latihan: Hitung sudut B memakai tan(B/2) pada segitiga bersisi a = 45°, b = 65°, dan c = 80°.</p>
+  <p>Pada a = b = c = 60° (s = 90°): tan(A/2) = √(0,25 / (1 · 0,5)) = 1/√2 ⇒ A/2 ≈ 35,26° ⇒ A ≈ 70,53°. Latihan: Hitung sudut B memakai tan(B/2) pada segitiga bersisi a = 45°, b = 65°, dan c = 80°.</p>
 
   <h4>Batas Cakupan</h4>
   <p>Lingkup 5B: pengenalan rumus cos(A/2) dan tan(A/2); implementasi penuh SSS ada di Bab 7C.</p>
@@ -762,7 +762,7 @@
   <p>1. Hitung S = (A + B + C)/2 serta S − A, S − B, S − C. 2. Substitusi ke tan(a/2) = √(−cos S cos(S − A)/(cos(S − B) cos(S − C))). 3. Ambil arctan lalu kalikan 2 untuk mendapatkan sisi a.</p>
 
   <h4>Contoh &amp; latihan</h4>
-  <p>Untuk tri-kuadranal A = B = C = 90°: S = 135°, S − A = 45° ⇒ tan(a/2) = √[ −(−1/√2)(1/√2) / (1/2) ] = 1 ⇒ a/2 = 45° ⇒ a = 90°!. Latihan: Hitung sisi a memakai tan(a/2) untuk segitiga AAA dengan A = 85°, B = 75°, C = 60° (S = 110°).</p>
+  <p>Untuk tri-kuadranal A = B = C = 90°: S = 135°, S − A = 45° ⇒ tan(a/2) = √[ −(−1/√2)(1/√2) / (1/2) ] = 1 ⇒ a/2 = 45° ⇒ a = 90°. Latihan: Hitung sisi a memakai tan(a/2) untuk segitiga AAA dengan A = 85°, B = 75°, C = 60° (S = 110°).</p>
 
   <h4>Batas Cakupan</h4>
   <p>Lingkup 5C: rumus setengah sisi untuk kasus AAA.</p>
@@ -794,7 +794,7 @@
   <p>1. Hitung s = (a + b + c)/2 serta selisih s − a, s − b, s − c. 2. Evaluasi tan r = √(sin(s − a) sin(s − b) sin(s − c) / sin s). 3. Ambil arctan untuk memperoleh jari-jari sudut r.</p>
 
   <h4>Contoh &amp; latihan</h4>
-  <p>Pada a = b = c = 60° (s = 90°): tan r = √(0,5³ / 1) = √0,125 ≈ 0,3536 ⇒ r ≈ 19,47°!. Latihan: Hitung jari-jari sudut lingkaran dalam r untuk segitiga bersisi a = 40°, b = 50°, c = 60° (s = 75°).</p>
+  <p>Pada a = b = c = 60° (s = 90°): tan r = √(0,5³ / 1) = √0,125 ≈ 0,3536 ⇒ r ≈ 19,47°. Latihan: Hitung jari-jari sudut lingkaran dalam r untuk segitiga bersisi a = 40°, b = 50°, c = 60° (s = 75°).</p>
 
   <h4>Batas Cakupan</h4>
   <p>Lingkup 5D: hubungan rumus setengah sudut terhadap r dan R_s; geometri dasar kedua lingkaran sudah di Buku 20 Bab 15.</p>
@@ -826,7 +826,7 @@
   <p>1. Hitung s = (a + b + c)/2 dan keempat setengah selisih s/2, (s−a)/2, (s−b)/2, (s−c)/2. 2. Kalikan keempat nilai tangennya. 3. Tarik akar, hitung arctan, lalu kalikan 4 untuk memperoleh E.</p>
 
   <h4>Contoh &amp; latihan</h4>
-  <p>Pada segitiga tri-kuadranal (a = b = c = 90°, s = 135°): tan(s/2) = tan 67,5° = √2 + 1, tan((s−a)/2) = tan 22,5° = √2 − 1 ⇒ tan(E/4) = √[(√2+1)(√2−1)³] = √[(√2−1)²] = √2 − 1 = tan 22,5° ⇒ E = 90°!. Latihan: Hitung lebihan sferis E (derajat) memakai L'Huilier untuk a = 40°, b = 50°, c = 60°.</p>
+  <p>Pada segitiga tri-kuadranal (a = b = c = 90°, s = 135°): tan(s/2) = tan 67,5° = √2 + 1, tan((s−a)/2) = tan 22,5° = √2 − 1 ⇒ tan(E/4) = √[(√2+1)(√2−1)³] = √[(√2−1)²] = √2 − 1 = tan 22,5° ⇒ E = 90°. Latihan: Hitung lebihan sferis E (derajat) memakai L'Huilier untuk a = 40°, b = 50°, c = 60°.</p>
 
   <h4>Batas Cakupan</h4>
   <p>Lingkup 5E: rumus L'Huilier untuk SSS; rumus Cagnoli untuk SAS ada di Bab 16D.</p>
@@ -897,7 +897,7 @@
   <p>1. Hitung (A+B)/2 dan (A−B)/2 dari dua Analogi Napier. 2. Tentukan A dan B dengan penjumlahan dan pengurangan. 3. Cari sisi c memakai tan(c/2) atau hukum kosinus.</p>
 
   <h4>Contoh &amp; latihan</h4>
-  <p>Untuk a = 70°, b = 50°, C = 60°: (a+b)/2 = 60°, (a−b)/2 = 10° ⇒ tan((A+B)/2) = (cos 10°/cos 60°) cot 30° ≈ 3,411 ⇒ (A+B)/2 ≈ 73,66°!. Latihan: Selesaikan penuh kasus SAS a = 55°, b = 40°, C = 80° memakai Analogi Napier.</p>
+  <p>Untuk a = 70°, b = 50°, C = 60°: (a+b)/2 = 60°, (a−b)/2 = 10° ⇒ tan((A+B)/2) = (cos 10°/cos 60°) cot 30° ≈ 3,411 ⇒ (A+B)/2 ≈ 73,66°. Latihan: Selesaikan penuh kasus SAS a = 55°, b = 40°, C = 80° memakai Analogi Napier.</p>
 
   <h4>Batas Cakupan</h4>
   <p>Lingkup 6B: alur lengkap SAS memakai Analogi Napier.</p>
@@ -961,7 +961,7 @@
   <p>1. Hitung setengah jumlah/selisih semua sisi dan sudut hasil penyelesaian. 2. Substitusi ke salah satu persamaan Delambre, misalnya sin((A+B)/2) sin(c/2) = cos((a−b)/2) cos(C/2). 3. Verifikasi selisih ruas kiri dan kanan mendekati 0.</p>
 
   <h4>Contoh &amp; latihan</h4>
-  <p>Uji pada segitiga tri-kuadranal: sin 90° / cos 45° = 1/(1/√2) = √2; cos 0° / cos 45° = √2 — cocok tepat!. Latihan: Uji satu Persamaan Delambre pada segitiga sama sisi a = b = c = 60°, A = B = C = 70,53°.</p>
+  <p>Uji pada segitiga tri-kuadranal: sin 90° / cos 45° = 1/(1/√2) = √2; cos 0° / cos 45° = √2 — cocok tepat. Latihan: Uji satu Persamaan Delambre pada segitiga sama sisi a = b = c = 60°, A = B = C = 70,53°.</p>
 
   <h4>Batas Cakupan</h4>
   <p>Lingkup 6D: fungsi Persamaan Delambre sebagai uji residu simultan keenam unsur.</p>
@@ -1032,7 +1032,7 @@
   <p>1. Periksa 0° &lt; a, b, c &lt; 180°. 2. Periksa a + b &gt; c, b + c &gt; a, c + a &gt; b. 3. Periksa a + b + c &lt; 360°.</p>
 
   <h4>Contoh &amp; latihan</h4>
-  <p>Sisi (100°, 110°, 160°): keliling = 370° &gt; 360° ⇒ TIDAK ADA SEGITIGA!. Latihan: Tentukan mana yang valid sebagai SSS: (1) 120°, 130°, 140°; (2) 60°, 70°, 140°; (3) 60°, 70°, 80°.</p>
+  <p>Sisi (100°, 110°, 160°): keliling = 370° &gt; 360° ⇒ TIDAK ADA SEGITIGA. Latihan: Tentukan mana yang valid sebagai SSS: (1) 120°, 130°, 140°; (2) 60°, 70°, 140°; (3) 60°, 70°, 80°.</p>
 
   <h4>Batas Cakupan</h4>
   <p>Lingkup 7A: uji validitas awal SSS sebelum memakai rumus Bab 7B atau 7C.</p>
@@ -1096,7 +1096,7 @@
   <p>1. Hitung s, s − a, s − b, s − c. 2. Hitung faktor konstan k = √(sin(s−a)sin(s−b)sin(s−c)/sin s). 3. Hitung tan(A/2) = k/sin(s−a), tan(B/2) = k/sin(s−b), tan(C/2) = k/sin(s−c).</p>
 
   <h4>Contoh &amp; latihan</h4>
-  <p>Untuk a = 70°, b = 60°, c = 50°: s = 90°, s−a = 20°, s−b = 30°, s−c = 40° ⇒ tan(A/2) = √[(0,5·0,6428)/(1·0,3420)] ≈ 0,9694 ⇒ A ≈ 88,22°!. Latihan: Gunakan rumus faktor k untuk mencari A, B, dan C pada SSS a = 45°, b = 55°, c = 65°.</p>
+  <p>Untuk a = 70°, b = 60°, c = 50°: s = 90°, s−a = 20°, s−b = 30°, s−c = 40° ⇒ tan(A/2) = √[(0,5·0,6428)/(1·0,3420)] ≈ 0,9694 ⇒ A ≈ 88,22°. Latihan: Gunakan rumus faktor k untuk mencari A, B, dan C pada SSS a = 45°, b = 55°, c = 65°.</p>
 
   <h4>Batas Cakupan</h4>
   <p>Lingkup 7C: algoritma k yang efisien untuk SSS.</p>
@@ -1263,7 +1263,7 @@
   <p>1. Bentuk sisi segitiga kutub a' = 180° − A, b' = 180° − B, c' = 180° − C. 2. Selesaikan sudut A', B', C' memakai metode SSS. 3. Konversi balik sisi asal: a = 180° − A', b = 180° − B', c = 180° − C'.</p>
 
   <h4>Contoh &amp; latihan</h4>
-  <p>Untuk (100°, 90°, 80°), sisi kutubnya adalah (80°, 90°, 100°) — sangat mudah dicek!. Latihan: Selesaikan AAA (100°, 90°, 80°) dengan mengonversinya menjadi SSS (80°, 90°, 100°).</p>
+  <p>Untuk (100°, 90°, 80°), sisi kutubnya adalah (80°, 90°, 100°) — sangat mudah dicek. Latihan: Selesaikan AAA (100°, 90°, 80°) dengan mengonversinya menjadi SSS (80°, 90°, 100°).</p>
 
   <h4>Batas Cakupan</h4>
   <p>Lingkup 8C: metode alternatif polar untuk kasus AAA.</p>
@@ -1565,7 +1565,7 @@
   <p>1. Evaluasi tanda (a − b). 2. Evaluasi tanda (A − B_1) dan (A − B_2). 3. Terima cabang B_i hanya jika hasil kali (a − b)(A − B_i) &gt; 0 (atau = 0 saat a = b).</p>
 
   <h4>Contoh &amp; latihan</h4>
-  <p>Pada contoh (a = 40°, b = 50°, A = 35°): karena a &lt; b (40° &lt; 50°), wajib A &lt; B! Cek B_1: 35° &lt; 43,12° (SAH!). Cek B_2: 35° &lt; 136,88° (SAH!). Jadi ADA 2 SOLUSI!. Latihan: Uji mana cabang yang valid untuk a = 55°, b = 45°, A = 65° bila B_1 ≈ 51,0° dan B_2 ≈ 129,0°.</p>
+  <p>Pada contoh (a = 40°, b = 50°, A = 35°): karena a &lt; b (40° &lt; 50°), wajib A &lt; B! Cek B_1: 35° &lt; 43,12° (SAH!). Cek B_2: 35° &lt; 136,88° (SAH!). Jadi ADA 2 SOLUSI. Latihan: Uji mana cabang yang valid untuk a = 55°, b = 45°, A = 65° bila B_1 ≈ 51,0° dan B_2 ≈ 129,0°.</p>
 
   <h4>Batas Cakupan</h4>
   <p>Lingkup 10B: aturan seleksi cabang valid khusus SSA.</p>
@@ -1732,7 +1732,7 @@
   <p>1. Hitung x = (sin a sin B)/sin A. 2. Bila x ≤ 1, tentukan b_1 = arcsin(x) dan b_2 = 180° − b_1. 3. Saring memakai syarat (A − B)(a − b_i) &gt; 0.</p>
 
   <h4>Contoh &amp; latihan</h4>
-  <p>Untuk A = 50°, B = 65°, a = 40°: sin b = sin 40° sin 65° / sin 50° ≈ 0,7605 ⇒ b_1 ≈ 49,51°, b_2 ≈ 130,49°. Karena A &lt; B, wajib a &lt; b: keduanya &gt; 40° ⇒ 2 solusi!. Latihan: Cari nilai b_1 dan b_2 lalu uji validitasnya untuk AAS A = 75°, B = 55°, a = 60°.</p>
+  <p>Untuk A = 50°, B = 65°, a = 40°: sin b = sin 40° sin 65° / sin 50° ≈ 0,7605 ⇒ b_1 ≈ 49,51°, b_2 ≈ 130,49°. Karena A &lt; B, wajib a &lt; b: keduanya &gt; 40° ⇒ 2 solusi. Latihan: Cari nilai b_1 dan b_2 lalu uji validitasnya untuk AAS A = 75°, B = 55°, a = 60°.</p>
 
   <h4>Batas Cakupan</h4>
   <p>Lingkup 11B: seleksi kandidat sisi b pada kasus AAS.</p>
@@ -1867,7 +1867,7 @@
   <p>1. Petakan input ke salah satu dari 6 kategori. 2. Baca jumlah solusi yang mungkin. 3. Pilih urutan rumus terbaik bebas ambiguitas dari kolom rumus utama.</p>
 
   <h4>Contoh &amp; latihan</h4>
-  <p>Diberikan tiga sisi a = 40°, b = 50°, c = 60°: langsung pilih hukum kosinus sisi untuk memperoleh sudut A (cos A = 0,6830 ⇒ A ≈ 46,92°), lalu B dan C. Latihan: Kelompokkan input (a=60°, B=50°, C=75°) dan (a=40°, b=50°, A=35°) ke dalam kategori tabel 12A.</p>
+  <p>Diberikan tiga sisi a = 40°, b = 50°, c = 60°: langsung pilih hukum kosinus sisi untuk memperoleh sudut A (cos A ≈ 0,6702 ⇒ A ≈ 47,91°), lalu B dan C. Latihan: Kelompokkan input (a=60°, B=50°, C=75°) dan (a=40°, b=50°, A=35°) ke dalam kategori tabel 12A.</p>
 
   <h4>Batas Cakupan</h4>
   <p>Lingkup 12A: peta ringkas seluruh 6 kasus Buku 22 Bab 7–11.</p>
@@ -2034,7 +2034,7 @@
   <p>1. Hitung kolatitude a = 90° − φ_1 dan b = 90° − φ_2. 2. Hitung beda bujur terpendek Δλ ∈ [0°, 180°]. 3. Masukkan (a, b, Δλ) ke alur SAS.</p>
 
   <h4>Contoh &amp; latihan</h4>
-  <p>Untuk A(0°, 0°) dan B(0°, 90°T): cos d = 0 + 1·1·0 = 0 ⇒ d = 90° = 5.400 mil laut ≈ 10.008 km!. Latihan: Tuliskan data SAS segitiga kutub untuk rute Singapura (1,3°U, 103,8°T) ke Sydney (−33,9°S, 151,2°T).</p>
+  <p>Untuk A(0°, 0°) dan B(0°, 90°T): cos d = 0 + 1·1·0 = 0 ⇒ d = 90° = 5.400 mil laut ≈ 10.008 km. Latihan: Tuliskan data SAS segitiga kutub untuk rute Singapura (1,3°U, 103,8°T) ke Sydney (−33,9°S, 151,2°T).</p>
 
   <h4>Batas Cakupan</h4>
   <p>Lingkup 13A: pemodelan SAS rute dua kota; rincian navigasi penuh dibahas di Buku 23.</p>
@@ -2066,7 +2066,7 @@
   <p>1. Hitung Δφ dan Δλ dalam radian. 2. Evaluasi hav(d) = hav(Δφ) + cos φ_1 cos φ_2 hav(Δλ). 3. Hitung d = 2 arcsin(√hav(d)) dan kalikan R.</p>
 
   <h4>Contoh &amp; latihan</h4>
-  <p>Pada jarak 1 km, cos d ≈ 0,999999988, sedangkan sin²(d/2) tetap tajam dan bebas kehilangan digit!. Latihan: Hitung jarak antara dua titik dekat (φ_1 = 0°, λ_1 = 0°) dan (φ_2 = 0,01°, λ_2 = 0,01°) memakai haversine.</p>
+  <p>Pada jarak 1 km, cos d ≈ 0,999999988, sedangkan sin²(d/2) tetap tajam dan bebas kehilangan digit. Latihan: Hitung jarak antara dua titik dekat (φ_1 = 0°, λ_1 = 0°) dan (φ_2 = 0,01°, λ_2 = 0,01°) memakai haversine.</p>
 
   <h4>Batas Cakupan</h4>
   <p>Lingkup 13B: motivasi numerik rumus haversine; optimasi dan implementasi kode ada di Buku 23.</p>
@@ -2201,7 +2201,7 @@
   <p>1. Identifikasi lintang pengamat φ dan deklinasi bintang δ. 2. Hitung sisi PZ = 90° − φ dan PS = 90° − δ. 3. Gunakan sudut jam H di kutub P untuk mencari tinggi h dan azimut A.</p>
 
   <h4>Contoh &amp; latihan</h4>
-  <p>Pada meridian atas (H = 0°): sin h = sin φ sin δ + cos φ cos δ = cos(φ − δ) ⇒ h = 90° − |φ − δ|!. Latihan: Tuliskan panjang sisi PZ dan PS untuk pengamat di φ = 45°U yang mengamati bintang berdeklinasi δ = +25°.</p>
+  <p>Pada meridian atas (H = 0°): sin h = sin φ sin δ + cos φ cos δ = cos(φ − δ) ⇒ h = 90° − |φ − δ|. Latihan: Tuliskan panjang sisi PZ dan PS untuk pengamat di φ = 45°U yang mengamati bintang berdeklinasi δ = +25°.</p>
 
   <h4>Batas Cakupan</h4>
   <p>Lingkup 14A: pratinjau struktur segitiga P–Z–S; koordinat ekuatorial/ekliptika lengkap ada di Buku 24.</p>
@@ -2233,7 +2233,7 @@
   <p>1. Tentukan selisih mutlak |φ − δ|. 2. Kurangkan dari 90° untuk memperoleh tinggi kulminasi atas h_max. 3. Pastikan hasilnya berada dalam rentang [0°, 90°].</p>
 
   <h4>Contoh &amp; latihan</h4>
-  <p>Saat matahari tepat di atas kepala (zenit), φ = δ sehingga h = 90°!. Latihan: Hitung tinggi maksimum matahari saat kulminasi atas di Jakarta (φ = −6,2°S) ketika solstis δ = −23,44°.</p>
+  <p>Saat matahari tepat di atas kepala (zenit), φ = δ sehingga h = 90°. Latihan: Hitung tinggi maksimum matahari saat kulminasi atas di Jakarta (φ = −6,2°S) ketika solstis δ = −23,44°.</p>
 
   <h4>Batas Cakupan</h4>
   <p>Lingkup 14B: kasus degenerat H = 0° pada segitiga P–Z–S.</p>
@@ -2631,7 +2631,7 @@
   <p>1. Hitung sisi ketiga c dari hukum kosinus SAS. 2. Substitusi a/2, b/2, c/2, dan C ke rumus Cagnoli. 3. Ambil arcsin lalu kalikan 2 untuk memperoleh lebihan sferis E.</p>
 
   <h4>Contoh &amp; latihan</h4>
-  <p>Pada segitiga tri-kuadranal (b = c = 90°, A = 90°): tan(E/2) = 1 / 1 = 1 ⇒ E/2 = 45° ⇒ E = 90°!. Latihan: Hitung lebihan sferis E memakai Cagnoli untuk a = 60°, b = 60°, C = 90° (c ≈ 75,52°).</p>
+  <p>Pada segitiga tri-kuadranal (b = c = 90°, A = 90°): tan(E/2) = 1 / 1 = 1 ⇒ E/2 = 45° ⇒ E = 90°. Latihan: Hitung lebihan sferis E memakai Cagnoli untuk a = 60°, b = 60°, C = 90° (c ≈ 75,52°).</p>
 
   <h4>Batas Cakupan</h4>
   <p>Lingkup 16D: rumus Cagnoli untuk SAS; L'Huilier untuk SSS sudah di Bab 5E.</p>
@@ -2702,7 +2702,7 @@
   <p>1. Bandingkan tanda suku cos B cos C di pembilang. 2. Pastikan bernilai + pada AAA dan − pada ASA. 3. Cek kewajaran: sudut tumpul harus menghasilkan sisi terpanjang.</p>
 
   <h4>Contoh &amp; latihan</h4>
-  <p>Uji kesalahan tanda: untuk A = 60°, B = 70°, C = 80°, rumus salah cos a = (cos A − cos B cos C)/(sin B sin C) memberi cos a ≈ 0,468 ⇒ a ≈ 62,1°, berbeda jauh dari rumus benar cos a = (cos A + cos B cos C)/(sin B sin C) ≈ 0,605 ⇒ a ≈ 52,8°. Latihan: Hitung selisih sisi a akibat salah tanda pada segitiga A = 100°, B = 70°, C = 60°.</p>
+  <p>Uji kesalahan tanda: untuk A = 60°, B = 70°, C = 80°, rumus salah cos a = (cos A − cos B cos C)/(sin B sin C) memberi cos a ≈ 0,476 ⇒ a ≈ 61,6°, berbeda jauh dari rumus benar cos a = (cos A + cos B cos C)/(sin B sin C) ≈ 0,604 ⇒ a ≈ 52,8°. Latihan: Hitung selisih sisi a akibat salah tanda pada segitiga A = 100°, B = 70°, C = 60°.</p>
 
   <h4>Batas Cakupan</h4>
   <p>Lingkup 17A: studi kasus kesalahan tanda hukum kosinus sudut.</p>
