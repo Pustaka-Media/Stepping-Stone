@@ -2,1388 +2,1277 @@
 
 <h2>Daftar Bab Buku 25</h2>
 
-<p><strong>Identitas Buku:</strong> Bidang 03 (Fisika) &mdash; Cabang Astrofisika, Kosmologi, dan Relativitas &mdash; Rumpun Galaksi dan Medium Antarbintang &mdash; Buku 25. Edisi terstruktur berbasis riset primer dan standar taksonomi ekstragalaksi modern.</p>
-
-<p><strong>Batas Cakupan:</strong> Kelas galaksi: elliptical (E0&ndash;E7), spiral (Sa&ndash;Sd), barred (SBa&ndash;SBd), lenticular (S0/SB0), irreguler (Irr I/II), dan sistem kerdil; urutan Hubble dan perluasan de Vaucouleurs/RC3 serta DDO/Yerkes; sifat morfologis dan parameter fotometrik-kinematik terintegrasi; profil Sérsic dan dekomposisi tonjolan&ndash;cakram; morfologi non-parametrik (CAS, Gini&ndash;M<sub>20</sub>); fungsi luminosity Schechter; Populasi I versus Populasi II dan diagram warna&ndash;magnitudo; galaksi cD dan BCG; klasifikasi warga (Galaxy Zoo) dan pembelajaran mesin; serta morfologi redshift tinggi JWST. TIDAK membahas dinamika internal galaksi secara rinci (persamaan Jeans, teori orbit 3D, gelombang kerapatan Lin&ndash;Shu penuh, dan pemodelan halo materi gelap &mdash; milik Buku 26), tidak membahas evolusi galaksi kosmologis jangka panjang maupun simulasi sejarah merger/pembentukan bintang (milik Buku 27).</p>
-
-<ol>
-  <li>Bab 1: Sejarah Resolusi Nebula Ekstragalaksi dan Lahirnya Urutan Hubble (5 subbab)</li>
-  <li>Bab 2: Morfologi dan Klasifikasi Galaksi Eliptis (E0–E7) (6 subbab)</li>
-  <li>Bab 3: Galaksi Lentikular (S0 dan SB0) serta Posisi Transisi (5 subbab)</li>
-  <li>Bab 4: Galaksi Spiral Normal (Sa–Sd) (5 subbab)</li>
-  <li>Bab 5: Galaksi Spiral Berbatang (SBa–SBd) dan Struktur Cincin (6 subbab)</li>
-  <li>Bab 6: Galaksi Tak Beraturan (Irr I, Irr II) dan Sistem Kerdil (5 subbab)</li>
-  <li>Bab 7: Perluasan Sistem Klasifikasi de Vaucouleurs dan Katalog RC3 (5 subbab)</li>
-  <li>Bab 8: Klasifikasi Luminositas van den Bergh (DDO) dan Sistem Yerkes (6 subbab)</li>
-  <li>Bab 9: Profil Kecerahan Permukaan dan Hukum Sérsic (5 subbab)</li>
-  <li>Bab 10: Fotometri Isofotal dan Dekomposisi Tonjolan–Cakram (5 subbab)</li>
-  <li>Bab 11: Morfologi Kuantitatif Non-Parametrik: CAS, Gini, dan M20 (5 subbab)</li>
-  <li>Bab 12: Populasi Bintang I versus Populasi II dalam Konteks Morfologi (6 subbab)</li>
-  <li>Bab 13: Diagram Warna–Magnitudo Galaksi dan Bimodalitas Populasi (5 subbab)</li>
-  <li>Bab 14: Galaksi Raksasa cD dan Galaksi Paling Terang Gugus (BCG) (5 subbab)</li>
-  <li>Bab 15: Fungsi Luminositas Galaksi dan Parameterisasi Schechter (5 subbab)</li>
-  <li>Bab 16: Relasi Skala Observasional sebagai Indeks Pendamping Klasifikasi (6 subbab)</li>
-  <li>Bab 17: Klasifikasi Warga (Galaxy Zoo) dan Otomatisasi Pembelajaran Mesin (5 subbab)</li>
-  <li>Bab 18: Morfologi Galaksi pada Redshift Tinggi dan Tantangan Urutan Hubble (5 subbab)</li>
-</ol>
+<p><strong>Batas Cakupan:</strong> Kelas galaksi: elliptical (E0-E7), spiral (Sa-Sd), barred (SBa-SBd), lenticular (S0), irreguler (Irr I/II, Im), galaksi cD, serta sistem peculiar; urutan Hubble dan sistem revisi de Vaucouleurs/Yerkes/DDO/Kormendy-Bender; fotometri permukaan parametrik dan non-parametrik (CAS, Gini-M20, GMB); sifat morfologis dan dinamis teramati (V/σ, λ_R, fast/slow rotators); hubungan penskalaan empiris; Populasi I versus Populasi II; kandungan gas, debu, dan SFR menurut tipe; fungsi luminositas Schechter dan SMF; relasi morfologi-densitas; efek panjang gelombang/redshift; serta klasifikasi skala besar (Galaxy Zoo, CNN/Zoobot). TIDAK membahas dinamika internal galaksi secara mendalam (potensial gravitasi, persamaan Jeans/Boltzmann, teori gelombang densitas spiral, kurva rotasi materi gelap adalah milik Buku 26 (Astrofisika, Kosmologi, dan Relativitas)), dan tidak membahas evolusi galaksi jangka panjang (skenario merger, quenching, sejarah pembentukan bintang kosmik, simulasi kosmologis adalah milik Buku 27 (Astrofisika, Kosmologi, dan Relativitas)).</p>
 
 <details>
-<summary><h2>Bab 1: Sejarah Resolusi Nebula Ekstragalaksi dan Lahirnya Urutan Hubble</h2></summary>
-<p><strong>Catatan:</strong> Bab ini memetakan fondasi historis pergeseran status nebula spiral menjadi sistem bintang terpisah di luar Bima Sakti hingga perumusan skema klasifikasi morfologis Hubble 1926 dan penyempurnaannya pada 1936.</p>
+<summary><h2>Bab 1: Fondasi Klasifikasi Galaksi dan Sejarah Urutan Hubble</h2></summary>
+<p><strong>Catatan:</strong> Bab ini meletakkan landasan historis dan konseptual klasifikasi morfologi galaksi mulai dari Debat Besar Shapley-Curtis hingga sistem revisi de Vaucouleurs, atlas Sandage, Yerkes, DDO, serta survei digital modern.</p>
   <details>
-  <summary><h3>A. Debat Besar 1920 mengenai skala Bima Sakti dan nebula spiral</h3></summary>
-  <p><strong>Catatan:</strong> Perbandingan argumen observasional Harlow Shapley dan Heber Curtis tentang jarak nebula spiral.</p>
-  <p><strong>Brief:</strong></p>
-  <h4>Tujuan</h4><p>Membedakan bukti empiris yang digunakan Shapley dan Curtis untuk menempatkan nebula spiral di dalam atau di luar Bima Sakti.</p>
-  <h4>Poin bahasan</h4><p>Estimasi diameter Bima Sakti berbasis gugus bola; pengamatan nova pada M31 oleh Curtis; kontradiksi pengukuran gerak internal van Maanen pada M33 dan M101; dampak ketidakpastian ekstingsi antarbintang pada kalibrasi jarak.</p>
-  <h4>Definisi &amp; notasi</h4><p>Nebula spiral (sebutan awal galaksi cakram); gugus bola (gugus bintang padat berumur tua); nova (ledakan kataklysmik bintang katai putih yang berfungsi sebagai indikator jarak kasar pada 1920); ekstingsi antarbintang (pelemahan cahaya oleh debu).</p>
-  <h4>Rumus &amp; prosedur</h4><p>Modulus jarak fotometrik sederhana: m − M = 5 log10(d / 10 pc). Bandingkan d jika M_nova diasumsikan −7 mag dengan m_tampak = +17 mag; evaluasi sensitivitas kesalahan M sebesar ±1 mag terhadap rasio jarak 10^(ΔM/5).</p>
-  <h4>Contoh &amp; latihan</h4><p>Nova dengan magnitudo tampak m = 17,0 mag dan perkiraan M = −7,0 mag menghasilkan d = 10^((17 + 7 + 5)/5) = 631 kpc, melampaui ukuran Bima Sakti model Shapley (~100 kpc). Latihan: hitung ulang jarak M31 apabila M_nova keliru ditetapkan −5,0 mag.</p>
-  <h4>Batas Cakupan</h4><p>Tidak membahas fisika ledakan bintang ganda kataklysmik secara rinci maupun sejarah spektroskopi bintang variabel modern di luar konteks debat 1920. Sumber: Hubble, E. P. (1926), ApJ 64, 321–369; Cambridge University Press, Edwin Hubble and the Interplay of Observation, Theory, and Interpretation.</p>
-  <h4>Keterkaitan</h4><p>Menjadi titik tolak sebelum resolusi jarak Cepheid pada subbab B dan penyusunan skema nebula ekstragalaksi pada subbab C.</p>
-  <h4>Kesalahan umum</h4><p>Menganggap debat 1920 selesai hanya oleh argumen logis Curtis tanpa menunggu pengurangan kesesatan gerak tepat van Maanen dan pengukuran Cepheid.</p>
+  <summary><h3>A. Debat Besar Shapley-Curtis dan Penemuan Nebula Ekstragalaktik</h3></summary>
+  <p><strong>Brief:</strong> Memetakan argumentasi observasional yang memisahkan nebula ekstragalaktik dari awan gas di dalam Bima Sakti.</p>
+  <h4>Tujuan</h4><p>Pembaca mampu menjelaskan perbedaan pandangan Shapley dan Curtis mengenai skala Bima Sakti serta peran variabel Cepheid Hubble pada penentuan jarak M31.</p>
+  <h4>Poin bahasan</h4><p>Ringkasan Debat Besar 1920 di Washington, D.C.; pengamatan nova di M31 oleh Curtis; pengukuran jarak M31 menggunakan relasi periode-luminositas Cepheid oleh Hubble (1925); konsekuensi langsung terhadap perlunya taksonomi sistem bintang ekstragalaktik.</p>
+  <h4>Definisi &amp; notasi</h4><p>Modulus jarak μ = m - M = 5 log10(d / 10 pc); magnitudo tampak m; magnitudo mutlak M; jarak d (pc); periode pulsasi Cepheid P (hari); definisi nebula spiral sebagai sistem bintang terpisah (island universe).</p>
+  <h4>Rumus &amp; prosedur</h4><p>Hitung jarak dari modulus jarak d = 10 × 10^((m - M)/5) pc; koreksi secara kualitatif pengaruh ekstingsi antarbintang A_V terhadap jarak semu; bandingkan skala diameter sudut θ dengan diameter fisik D = θ × d (θ dalam radian).</p>
+  <h4>Contoh &amp; latihan</h4><p>Contoh: Dengan μ = 24,4 mag untuk M31 (nilai modern), d = 10^(1 + 24,4/5) = 10^5,88 ≈ 7,59 × 10^5 pc (759 kpc). Latihan: Jika estimasi awal Hubble menghasilkan μ ≈ 22,2 mag (sekitar 275 kpc akibat kekeliruan kalibrasi nol Cepheid), hitung faktor kesalahan jarak serta rasio diameter fisik semu M31 dibandingkan nilai modern.</p>
+  <h4>Batas Cakupan</h4><p>Tidak membahas kalibrasi modern tangga jarak kosmik secara rinci maupun penurunan fisis mekanisme pulsasi Cepheid (milik buku astrofisika bintang dan kosmologi).</p>
+  <h4>Keterkaitan</h4><p>Menjadi pembuka historis sebelum Subbab 1B (sistem klasifikasi fotografis Hubble 1926) dan memberi konteks mengapa morfologi dapat dibandingkan antar-sistem pada jarak berbeda.</p>
+  <h4>Kesalahan umum</h4><p>Menganggap Hubble langsung memperoleh jarak M31 yang akurat sejak 1925; pada kenyataannya kesalahan kalibrasi Populasi I vs II menyebabkan jaraknya terlalu kecil sekitar faktor 2,7.</p>
+  <p><strong>Sumber:</strong> Hubble, E. P. (1926), ApJ, 64, 321-369 (doi:10.1086/143018); Baade, W. (1944), ApJ, 100, 137.</p>
   </details>
   <details>
-  <summary><h3>B. Resolusi bintang variabel Cepheid di M31 dan batas ekstragalaksi</h3></summary>
-  <p><strong>Catatan:</strong> Bagaimana penemuan Cepheid pada pelat 100 inci Mount Wilson mengakhiri ambiguitas jarak.</p>
-  <p><strong>Brief:</strong></p>
-  <h4>Tujuan</h4><p>Menjelaskan prosedur kalibrasi relasi periode–luminositas Leavitt untuk menetapkan jarak ekstragalaksi M31 dan NGC 6822.</p>
-  <h4>Poin bahasan</h4><p>Identifikasi variabel V1 di M31 oleh Edwin Hubble (1923–1924); penggunaan teleskop reflektor 100 inci Hooker di Mount Wilson; perbedaan skala jarak akibat belum terpisahnya Cepheid Populasi I dan II hingga revisi Baade 1952.</p>
-  <h4>Definisi &amp; notasi</h4><p>Bintang variabel Cepheid (bintang raksasa berdenyut radial); periode pulsasi P dalam hari; relasi periode–luminositas (PL): M = a log10(P) + b; M31 (Galaksi Andromeda).</p>
-  <h4>Rumus &amp; prosedur</h4><p>Langkah penentuan jarak: (1) ukur kurva cahaya untuk memperoleh P dan m rata-rata; (2) hitung M_V menggunakan kalibrasi PL era 1920-an; (3) tentukan d = 10^((m − M_V + 5)/5) pc; (4) laporkan galat sistematis kalibrasi titik nol.</p>
-  <h4>Contoh &amp; latihan</h4><p>Jika variabel Cepheid memiliki P = 31,4 hari, m_pg ≈ 19,0 mag, dan kalibrasi lama menghasilkan M_pg ≈ −3,0 mag, maka diperoleh d ≈ 251 kpc (sekitar sepertiga jarak modern 778 kpc karena bias Populasi I/II). Latihan: hitung rasio faktor jarak apabila M revisi lebih terang 1,5 mag.</p>
-  <h4>Batas Cakupan</h4><p>Tidak menguraikan mekanisme katup kappa (κ-mechanism) pulsasi bintang atau kalibrasi parallax Gaia modern. Sumber: Hubble, E. P. (1936), The Realm of the Nebulae, Yale University Press; Baade, W. (1944), ApJ 100, 137–146.</p>
-  <h4>Keterkaitan</h4><p>Menyambung keraguan jarak pada subbab A dan membuka dasar sampel ekstragalaksi murni yang diklasifikasi pada subbab C.</p>
-  <h4>Kesalahan umum</h4><p>Menyamakan nilai jarak 285 kpc publikasi awal Hubble dengan jarak modern 778 kpc tanpa menjelaskan koreksi nol-poin Baade tahun 1952.</p>
+  <summary><h3>B. Sistem Asli Hubble (1926): Kriteria Fotografis dan Statistik 400 Objek</h3></summary>
+  <p><strong>Brief:</strong> Menguraikan struktur, kriteria morfologis visual, dan statistik sampel awal klasifikasi ekstragalaktik Hubble (1926).</p>
+  <h4>Tujuan</h4><p>Pembaca mampu membedakan kategori asli Hubble (E, S, SB, Irr) berdasarkan citra fotografis dan menafsirkan proporsi statistik 400 nebula terang.</p>
+  <h4>Poin bahasan</h4><p>Basis data 400 nebula ekstragalaktik terang (daftar Holetschek hingga m ≈ 12,5 mag); pembagian tiga kelompok utama (eliptikal, spiral normal/berbatang, irreguler); tiga dimensi visual spiral (keterbukaan lengan, ukuran inti, resolusi knot); statistik awal ~74% spiral, ~20% eliptikal, dan ~3% irreguler pada sampel terang.</p>
+  <h4>Definisi &amp; notasi</h4><p>E0-E7 (eliptisitas n = 10(a - b)/a); Sa, Sb, Sc; SBa, SBb, SBc; Irr; magnitudo tampak visual m_v; sumbu semimayor a dan semiminor b pada citra pelat biru fotografis.</p>
+  <h4>Rumus &amp; prosedur</h4><p>Tentukan indeks eliptisitas E_n dari pengukuran a dan b menggunakan n = pembulatan(10(1 - b/a)); evaluasi urutan spiral dari inti dominan dan lengan rapat (Sa) menuju inti kecil dan lengan terbuka penuh knot (Sc); pisahkan spiral dengan batang tengah (SB).</p>
+  <h4>Contoh &amp; latihan</h4><p>Contoh: Nebula NGC 3115 memiliki profil elips luar yang pipih; untuk b/a = 0,40, diperoleh n = 10(1 - 0,40) = 6 (kelas E6 sebelum nantinya dikenali sebagai S0 pipih). Latihan: Dari sampel 400 objek dengan ~3% irreguler, hitung jumlah objek irreguler dan diskusikan mengapa sampel terbatas magnitudo (flux-limited) mendongkrak fraksi spiral terang.</p>
+  <h4>Batas Cakupan</h4><p>Tidak menguraikan detail fotometri CCD modern maupun sejarah evolusi instrumen teleskop Mount Wilson di luar pengaruhnya pada pelat fotografis biru.</p>
+  <h4>Keterkaitan</h4><p>Melanjutkan konteks penemuan ekstragalaktik di Subbab 1A dan menjadi dasar penyusunan diagram garpu tala di Subbab 1C.</p>
+  <h4>Kesalahan umum</h4><p>Mengira kelas S0 sudah tercantum penuh pada makalah Hubble 1926; kelas S0 baru diperkenalkan secara resmi sebagai jembatan pada publikasi berikutnya (Hubble 1936).</p>
+  <p><strong>Sumber:</strong> Hubble, E. P. (1926), ApJ, 64, 321-369 (doi:10.1086/143018).</p>
   </details>
   <details>
-  <summary><h3>C. Makalah klasik Hubble 1926 pada sampel 400 nebula ekstragalaksi</h3></summary>
-  <p><strong>Catatan:</strong> Klasifikasi sistematis pelat fotografi pertama dan korelasi statistik kecerahan serta ukuran sudut.</p>
-  <p><strong>Brief:</strong></p>
-  <h4>Tujuan</h4><p>Merangkum prinsip pengelompokan 400 nebula ekstragalaksi pada makalah Hubble 1926 beserta hubungan statistik kecerahan–diameter yang ditemukannya.</p>
-  <h4>Poin bahasan</h4><p>Pemisahan nebula galaktik (difus dan planetari) versus ekstragalaksi; subkelas eliptis E0–E7, spiral normal Sa–Sc, spiral berbatang SBa–SBc, dan tak beraturan Irr; hubungan kecerahan total m_T dengan diameter sudut log d.</p>
-  <h4>Definisi &amp; notasi</h4><p>Katalog 400 nebula ekstragalaksi; magnitudo total fotografis m_T; diameter sudut terbesar d (menit busur); hubungan kecerahan permukaan konstan rata-rata per kelas.</p>
-  <h4>Rumus &amp; prosedur</h4><p>Persamaan empiris Hubble 1926: m_T = C − 5 log10(d), dengan C konstanta kecerahan permukaan khas masing-masing tipe morfologis (koefisien −5 menandakan fluks sebanding luas tampak d²).</p>
-  <h4>Contoh &amp; latihan</h4><p>Dua galaksi Sc dengan diameter sudut masing-masing d1 = 2′ dan d2 = 8′ memenuhi selisih magnitudo Δm = −5 log10(8/2) ≈ −3,01 mag bila kecerahan permukaan rata-ratanya serupa. Latihan: tentukan nilai C jika galaksi Sb dengan d = 4′ memiliki m_T = 11,5 mag.</p>
-  <h4>Batas Cakupan</h4><p>Dibatasi pada analisis pelat fotografi biru awal (tanpa koreksi K atau dekomposisi PSF digital CCD modern). Sumber: Hubble, E. P. (1926), Extra-galactic nebulae, Astrophysical Journal 64, 321–369, doi:10.1086/143018.</p>
-  <h4>Keterkaitan</h4><p>Meneruskan konfirmasi status ekstragalaksi subbab B ke perumusan taksonomi diagram garpu tala di subbab D.</p>
-  <h4>Kesalahan umum</h4><p>Mengira Hubble 1926 sudah memasukkan tipe lentikular S0 secara empiris penuh; padahal S0 baru dikonfirmasi kemudian sebagai kelas transisi.</p>
+  <summary><h3>C. Diagram Garpu Tala (Tuning Fork) dan Koreksi Istilah Early/Late Type</h3></summary>
+  <p><strong>Brief:</strong> Menjelaskan geometri diagram garpu tala Hubble (1936) serta meluruskan miskonsepsi evolusioner di balik istilah early-type dan late-type.</p>
+  <h4>Tujuan</h4><p>Pembaca mampu menggambar struktur garpu tala Hubble beserta letak E, S0, Sa-Sc, SBa-SBc, serta menjelaskan mengapa istilah early/late bersifat murni morfologis.</p>
+  <h4>Poin bahasan</h4><p>Penambahan kelas transisi S0 (armless spiral) pada titik percabangan; cabang atas spiral normal dan cabang bawah spiral berbatang; asal-usul penamaan early (E/S0/Sa) dan late (Sc/Irr) dari dugaan spekulatif evolusi Jeans; koreksi bahwa istilah tersebut kini dipakai semata sebagai label morfologi dan warna populasi bintang.</p>
+  <h4>Definisi &amp; notasi</h4><p>ETG (Early-Type Galaxies: E dan S0); LTG (Late-Type Galaxies: S dan Irr); cabang normal S; cabang berbatang SB; jembatan lentikular S0/SB0.</p>
+  <h4>Rumus &amp; prosedur</h4><p>Petakan setiap galaksi ke simpul garpu tala berdasarkan keberadaan piringan, batang, dan lengan spiral; pisahkan pelabelan morfologi dari klaim usia bintang atau urutan evolusi waktu kosmik; catat bahwa galaksi ETG modern justru umumnya didominasi bintang tua.</p>
+  <h4>Contoh &amp; latihan</h4><p>Contoh: Galaksi NGC 1300 memiliki batang jelas dan lengan terbuka sedang sehingga ditempatkan di cabang bawah pada simpul SBb. Latihan: Jelaskan dalam satu paragraf analitis mengapa pernyataan 'galaksi E berusia lebih muda daripada galaksi Sc karena disebut early-type' keliru secara astrofisika.</p>
+  <h4>Batas Cakupan</h4><p>Tidak membahas jalur evolusi fisik galaksi dari z tinggi ke z rendah maupun merger mayor-minor (milik Buku 27).</p>
+  <h4>Keterkaitan</h4><p>Memperluas sistem 1926 (Subbab 1B) dan mempersiapkan revisi multiparameter de Vaucouleurs di Subbab 1D.</p>
+  <h4>Kesalahan umum</h4><p>Menafsirkan sumbu kiri-ke-kanan garpu tala sebagai garis waktu evolusi dari galaksi eliptikal ke spiral.</p>
+  <p><strong>Sumber:</strong> Hubble, E. P. (1936), The Realm of the Nebulae, Yale University Press; Sandage, A. (1961), The Hubble Atlas of Galaxies, Carnegie Institution of Washington.</p>
   </details>
   <details>
-  <summary><h3>D. The Realm of the Nebulae 1936 dan lahirnya diagram garpu tala</h3></summary>
-  <p><strong>Catatan:</strong> Transformasi tabel klasifikasi menjadi visualisasi ikonik garpu tala dengan kelas hipotetis S0.</p>
-  <p><strong>Brief:</strong></p>
-  <h4>Tujuan</h4><p>Memetakan letak seluruh kelas morfologis utama beserta percabangan spiral normal dan berbatang pada diagram garpu tala Hubble 1936.</p>
-  <h4>Poin bahasan</h4><p>Batang utama E0 hingga E7; percabangan hipotetis S0 di titik temu eliptis dan spiral; cabang atas spiral normal Sa–Sb–Sc; cabang bawah spiral berbatang SBa–SBb–SBc; posisi Irr di luar urutan reguler.</p>
-  <h4>Definisi &amp; notasi</h4><p>Diagram garpu tala (tuning fork diagram); titik persimpangan S0; spiral normal (S); spiral berbatang (SB); urutan morfologis satu dimensi.</p>
-  <h4>Rumus &amp; prosedur</h4><p>Prosedur pemetaan taksonomi visual: (1) uji keberadaan cakram rata dan struktur lengan; (2) bila tanpa cakram terstruktur, tetapkan E berdasarkan eliptisitas; (3) bila bercakram tanpa lengan, tetapkan S0/SB0; (4) bila berlengan, pisahkan S/SB dan tentukan tahap a–c.</p>
-  <h4>Contoh &amp; latihan</h4><p>NGC 4594 ditempatkan sebagai Sa klasik bertonjolan dominan, sedangkan NGC 2859 sebagai contoh historis transisi berbatang awal (SB0/SBa). Latihan: susun pohon keputusan biner empat tahap untuk mengklasifikasi citra monokromatik sebuah galaksi lokal.</p>
-  <h4>Batas Cakupan</h4><p>Tidak membahas pemodelan dinamika pembentukan batang atau evolusi sekuler jangka panjang dari Sc menuju Sa. Sumber: Hubble, E. P. (1936/1982), The Realm of the Nebulae, Yale University Press; Binney, J. & Merrifield, M. (1998), Galactic Astronomy, Princeton University Press.</p>
-  <h4>Keterkaitan</h4><p>Menyempurnakan tabel subbab C dan menjadi acuan konvensi bahasa tipe awal versus tipe akhir pada subbab E.</p>
-  <h4>Kesalahan umum</h4><p>Membaca diagram garpu tala dari kiri ke kanan sebagai alur evolusi temporal dari E0 menuju Sc; ini adalah salah tafsir historis yang paling sering terjadi.</p>
+  <summary><h3>D. Sistem Revisi de Vaucouleurs (1959): Keluarga, Varietas, dan Indeks Tahap T</h3></summary>
+  <p><strong>Brief:</strong> Menguraikan ekstensi tiga dimensi de Vaucouleurs (1959) terhadap sistem Hubble serta pengkodean numerik tahap morfologi T untuk katalog komputasi.</p>
+  <h4>Tujuan</h4><p>Pembaca mampu menerjemahkan notasi lengkap de Vaucouleurs seperti SAB(rs)bc menjadi deskripsi struktural dan menentukan indeks numerik tahap T.</p>
+  <h4>Poin bahasan</h4><p>Empat elemen notasi: kelas (E, S0, S, I), keluarga batang (SA, SAB, SB), varietas cincin dalam ((r), (rs), (s)), dan tahap (0, a, ab, b, bc, c, cd, d, dm, m); penambahan cincin luar (R) dan (R'); skala numerik T dari -6 (cE) dan -5 (E) hingga -2 (S0), 1 (Sa), 3 (Sb), 5 (Sc), 8 (Sdm), 9 (Sm), dan 10 (Im).</p>
+  <h4>Definisi &amp; notasi</h4><p>Notasi R/R', SA/SAB/SB, (r)/(rs)/(s), a-m; indeks numerik tahap T ∈ [-6, +10] (skema RC3); kelas antara seperti ab, bc, cd, dm.</p>
+  <h4>Rumus &amp; prosedur</h4><p>Urai label de Vaucouleurs dari kiri ke kanan: (1) identifikasi cincin luar R atau pseudo-ring R', (2) kelas dan kekuatan batang, (3) varietas cincin dalam, (4) sub-tahap keterbukaan lengan; konversikan tahap ke bilangan T untuk keperluan regresi statistik terhadap warna atau rasio gas.</p>
+  <h4>Contoh &amp; latihan</h4><p>Contoh: M81 memiliki notasi SA(s)ab, artinya spiral tanpa batang, lengan dimulai langsung dari inti/bulge tanpa cincin dalam (s), dan tahap antara Sa-Sb (T = 2). Latihan: Terjemahkan notasi SB(rs)bc (misalnya NGC 1073 atau tipe sejenis) dan tentukan nilai indeks T = 4.</p>
+  <h4>Batas Cakupan</h4><p>Tidak menguraikan secara rinci mekanisme pembentukan resonansi Lindblad yang menghasilkan cincin (r) dan (R) (milik Buku 26).</p>
+  <h4>Keterkaitan</h4><p>Melengkapi garpu tala Hubble (Subbab 1C) dan menjadi format baku katalog RC3, NED, serta HyperLeda pada Bab 18.</p>
+  <h4>Kesalahan umum</h4><p>Tertukar antara huruf kecil (s) untuk spiral tanpa cincin dalam dan huruf kapital S untuk kelas utama spiral.</p>
+  <p><strong>Sumber:</strong> de Vaucouleurs, G. (1959), Handbuch der Physik, 53, 275-310; de Vaucouleurs, G. et al. (1991), RC3, Springer.</p>
   </details>
   <details>
-  <summary><h3>E. Konvensi istilah tipe awal versus tipe akhir dan miskonsepsi evolusi</h3></summary>
-  <p><strong>Catatan:</strong> Pelurusan terminologi warisan astronomi yang tidak lagi menyiratkan usia kosmis maupun arah evolusi.</p>
-  <p><strong>Brief:</strong></p>
-  <h4>Tujuan</h4><p>Mengkritisi makna terminologi early-type (ETG) dan late-type (LTG) berdasarkan sifat fisik populasi bintang dan kandungan gas modern.</p>
-  <h4>Poin bahasan</h4><p>Asal-usul istilah awal/akhir dari analogi evolusi Jeans–Hubble; fakta empiris bahwa ETG (E, S0) justru didominasi bintang lebih tua dan miskin gas dingin dibanding LTG (Sc, Sd, Irr); keberlanjutan penggunaan istilah sebagai label morfologis murni.</p>
-  <h4>Definisi &amp; notasi</h4><p>Early-type galaxy / ETG (galaksi eliptis dan lentikular); late-type galaxy / LTG (galaksi spiral akhir dan tak beraturan); kesalahpahaman evolusioner linier.</p>
-  <h4>Rumus &amp; prosedur</h4><p>Kriteria pemisahan konvensional pada katalog modern (indeks tahap RC3 T): ETG untuk T ≤ 0 (E dan S0), LTG untuk T ≥ 1 (Sa–Sd dan Irr). Verifikasi silang selalu disarankan memakai warna optik dan morfologi struktural secara terpisah.</p>
-  <h4>Contoh &amp; latihan</h4><p>Sebuah galaksi eliptis E2 pada gugus Virgo memiliki usia bintang rata-rata >10 Gyr dan rasio massa gas terhadap bintang <0,01, berlawanan dengan makna harfiah 'muda/awal'. Latihan: klasifikasikan lima galaksi hipotetis berdasarkan T ke kelompok ETG atau LTG dan identifikasi anomali warna bila ada.</p>
-  <h4>Batas Cakupan</h4><p>Tidak membahas skenario merger hierarkis ΛCDM yang merupakan cakupan buku evolusi galaksi (Buku 27). Sumber: Sandage, A. (1975), Galaxies and the Universe; Emsellem, E. et al. (2011), MNRAS 414, 888–912.</p>
-  <h4>Keterkaitan</h4><p>Menutup Bab 1 dan menetapkan konvensi istilah baku untuk analisis eliptis (Bab 2), lentikular (Bab 3), dan spiral (Bab 4–5).</p>
-  <h4>Kesalahan umum</h4><p>Menulis dalam analisis ilmiah bahwa galaksi tipe awal berumur lebih muda daripada galaksi tipe akhir hanya karena label 'awal'.</p>
+  <summary><h3>E. Atlas Hubble (Sandage 1961), Sistem Yerkes (Morgan 1958), dan Skema DDO (van den Bergh 1976)</h3></summary>
+  <p><strong>Brief:</strong> Membandingkan tiga sistem klasifikasi pelengkap yang menekankan konsentrasi cahaya, spektrum terintegrasi, dan lingkungan gugus.</p>
+  <h4>Tujuan</h4><p>Pembaca mampu membedakan kriteria dasar klasifikasi Sandage, sistem Yerkes (Morgan), dan urutan paralel DDO (van den Bergh).</p>
+  <h4>Poin bahasan</h4><p>Hubble Atlas (Sandage 1961) sebagai standar visual pelat Mount Wilson/Palomar; sistem Yerkes (Morgan 1958) berbasis konsentrasi sentral (a, af, f, fg, g, gk, k) dan bentuk (E, S, B, D, N, cD) yang berkorelasi erat dengan spektrum terintegrasi; skema DDO van den Bergh (1976) yang memperkenalkan kelas luminositas I-V dan menempatkan S0 sejajar dengan spiral (A/B/C).</p>
+  <h4>Definisi &amp; notasi</h4><p>Kelas konsentrasi Yerkes (k hingga a); tipe D dan cD; kelas luminositas van den Bergh (I supergiant hingga V dwarf); galaksi anemic (A).</p>
+  <h4>Rumus &amp; prosedur</h4><p>Bandingkan ketiga skema pada satu tabel konseptual: (1) masukan observasi (citra biru vs spektrum terintegrasi), (2) posisi S0 (jembatan vs urutan paralel), (3) pengenalan selubung difus cD dan galaksi kerdil.</p>
+  <h4>Contoh &amp; latihan</h4><p>Contoh: Galaksi raksasa pusat gugus NGC 6166 mendapat tipe cD dalam sistem Yerkes karena selubung difus ekstensifnya tidak tertampung dalam kelas E0-E7 Hubble murni. Latihan: Tentukan kelebihan utama sistem Yerkes dibandingkan Hubble 1926 ketika mengklasifikasikan objek ekstrem pada gugus galaksi kaya.</p>
+  <h4>Batas Cakupan</h4><p>Tidak membahas detail kelas spectral bintang MK satu per satu selain kegunaannya sebagai indikator populasi di sistem Yerkes.</p>
+  <h4>Keterkaitan</h4><p>Mengaitkan sejarah awal (Subbab 1C-1D) langsung ke pembahasan S0 paralel (Bab 3) dan galaksi cD (Bab 7).</p>
+  <h4>Kesalahan umum</h4><p>Menganggap semua sistem pasca-Hubble hanya mengganti nama kelas tanpa menambah parameter fisis baru seperti konsentrasi sentral atau luminositas.</p>
+  <p><strong>Sumber:</strong> Morgan, W. W. (1958), PASP, 70, 364; Sandage, A. (1961), The Hubble Atlas of Galaxies; van den Bergh, S. (1976), ApJ, 206, 883.</p>
+  </details>
+  <details>
+  <summary><h3>F. Peran Survei Digital Modern (SDSS, UKIDSS, JWST) dalam Klasifikasi Morfologi</h3></summary>
+  <p><strong>Brief:</strong> Menganalisis pergeseran paradigma dari atlas fotografis puluhan objek menuju katalog digital ratusan ribu hingga jutaan galaksi.</p>
+  <h4>Tujuan</h4><p>Pembaca mampu membandingkan jangkauan pita panjang gelombang, kedalaman fotometri, dan skala sampel survei SDSS, UKIDSS, serta JWST terhadap klasifikasi klasik.</p>
+  <h4>Poin bahasan</h4><p>Survei optik digital SDSS (pita u, g, r, i, z; batas kecerahan permukaan dan magnitudo m_r < 17,77 pada sampel utama); survei inframerah dekat UKIDSS (menembus debu dan menyorot massa bintang tua); resolusi sub-detik busur JWST NIRCam pada galaksi z > 1; pergeseran dari label visual pakar ke metrik kuantitatif, citizen science, dan pembelajaran mesin.</p>
+  <h4>Definisi &amp; notasi</h4><p>Pita fotometri u, g, r, i, z dan Y, J, H, K; batas magnitudo sampel (flux limit); resolusi sudut PSF (FWHM dalam arcsec); katalog morfologi digital.</p>
+  <h4>Rumus &amp; prosedur</h4><p>Evaluasi kelayakan klasifikasi visual berdasarkan rasio diameter sudut terhadap FWHM PSF (minimal beberapa elemen resolusi untuk membedakan bulge, batang, dan lengan); bandingkan kedalaman citra survei terhadap fitur pasang surut ber-kecerahan permukaan rendah.</p>
+  <h4>Contoh &amp; latihan</h4><p>Contoh: Sampel Galaxy Zoo 2 (Willett et al. 2013) mengambil 25% galaksi paling terang dari SDSS Main Galaxy Sample dengan syarat m_r < 17 dan petroR90_r > 3 arcsec agar detail batang dan lengan masih terselesaikan. Latihan: Jika PSF memiliki FWHM = 1,4 arcsec, hitung rasio diameter/PSF minimal bagi galaksi berdiameter 2 × petroR90 = 6 arcsec dan nilai keterbacaan fitur spiralnya.</p>
+  <h4>Batas Cakupan</h4><p>Tidak membahas arsitektur teknis jaringan saraf tiruan CNN secara mendalam (diserahkan ke Bab 17) maupun instrumen teleskop JWST (milik buku instrumentasi).</p>
+  <h4>Keterkaitan</h4><p>Menutup Bab 1 dan menjembatani landasan klasik ke analisis detail morfologi setiap kelas pada Bab 2-7 serta survei skala besar di Bab 17.</p>
+  <h4>Kesalahan umum</h4><p>Menganggap indeks morfologi optik dari SDSS otomatis sama dengan morfologi inframerah dekat pada galaksi berdebu tebal.</p>
+  <p><strong>Sumber:</strong> Lintott, C. J. et al. (2008), MNRAS, 389, 1179; Willett, K. W. et al. (2013), MNRAS, 435, 2835; Masters, K. L. et al. (2024), Galaxy Zoo UKIDSS.</p>
   </details>
 </details>
 
 <details>
-<summary><h2>Bab 2: Morfologi dan Klasifikasi Galaksi Eliptis (E0–E7)</h2></summary>
-<p><strong>Catatan:</strong> Bab ini menguraikan parameter geometris, struktur isofotal halus, batas pengamatan eliptisitas, serta sifat fisis penciri kelas E0 hingga E7 dalam taksonomi Hubble.</p>
+<summary><h2>Bab 2: Galaksi Eliptikal (E0-E7): Geometri, Isophote, dan Profil Cahaya</h2></summary>
+<p><strong>Catatan:</strong> Bab ini membedah morfologi, proyeksi geometri tiga dimensi, hukum kecerahan permukaan, serta struktur isophote galaksi eliptikal dari sistem raksasa hingga kerdil.</p>
   <details>
-  <summary><h3>A. Rasio sumbu tampak dan definisi indeks eliptisitas E0–E7</h3></summary>
-  <p><strong>Catatan:</strong> Aturan matematis penentuan subkelas eliptis dari citra proyeksi dua dimensi.</p>
-  <p><strong>Brief:</strong></p>
-  <h4>Tujuan</h4><p>Menghitung eliptisitas tampak dan menetapkan indeks klasifikasi E0 sampai E7 dari pengukuran sumbu semi-mayor dan semi-minor isofot.</p>
-  <h4>Poin bahasan</h4><p>Pengukuran sumbu mayor a dan minor b pada isofot standar (umumnya μ_B = 25 mag arcsec⁻²); rumus pembulatan indeks n = 10(1 − b/a); perbedaan eliptisitas tampak versus eliptisitas intrinsik tiga dimensi.</p>
-  <h4>Definisi &amp; notasi</h4><p>Sumbu semi-mayor a; sumbu semi-minor b; rasio sumbu q = b/a; eliptisitas ε = 1 − b/a; indeks kelas E_n dengan n = bulat(10ε).</p>
-  <h4>Rumus &amp; prosedur</h4><p>ε = 1 − (b/a), dan n = round(10 × ε). Untuk ellipsoid pipih (oblate) dengan rasio intrinsik q_0 yang dilihat pada sudut inklinasi i (i = 0° tampak muka, 90° tampak sisi): q² = cos²(i) + q_0² sin²(i).</p>
-  <h4>Contoh &amp; latihan</h4><p>Galaksi eliptis dengan sumbu mayor 2a = 120″ dan sumbu minor 2b = 72″ memiliki q = 0,60, ε = 0,40, sehingga diklasifikasi sebagai E4. Latihan: jika ellipsoid oblate intrinsik E5 (q_0 = 0,5) diamati pada i = 45°, tentukan kelas tampak E_n-nya.</p>
-  <h4>Batas Cakupan</h4><p>Pembahasan dinamika orbit ellipsoid triaksial (potensial Stäckel) diserahkan ke buku dinamika galaksi (Buku 26). Sumber: Hubble, E. P. (1926), ApJ 64, 321–369; Binney, J. & Merrifield, M. (1998), Galactic Astronomy, Princeton University Press.</p>
-  <h4>Keterkaitan</h4><p>Menjadi prasyarat langsung untuk memahami mengapa tidak ada galaksi E8–E9 pada subbab B dan variasi proyeksi.</p>
-  <h4>Kesalahan umum</h4><p>Memakai perbandingan a/b terbalik sehingga menghasilkan eliptisitas negatif, atau membulatkan tanpa mencantumkan isofot acuan tempat a dan b diukur.</p>
+  <summary><h3>A. Definisi Eliptisitas Tampak ε = 1 - b/a dan Kelas E0-E7</h3></summary>
+  <p><strong>Brief:</strong> Merumuskan definisi kuantitatif eliptisitas tampak dan batas observasional kelas E0 hingga E7.</p>
+  <h4>Tujuan</h4><p>Pembaca mampu menghitung eliptisitas ε serta menentukan kelas E_n dari parameter isophote luar galaksi eliptikal.</p>
+  <h4>Poin bahasan</h4><p>Definisi sumbu semimayor a dan semiminor b pada isophote tertentu (umumnya pada R_e atau batas isophote μ_B = 25 mag arcsec^-2); rumus ε = 1 - b/a dan n = 10 ε; fakta observasional mengapa tidak ditemukan galaksi eliptikal sejati lebih pipih daripada E7 (ε > 0,7).</p>
+  <h4>Definisi &amp; notasi</h4><p>ε = 1 - b/a; rasio sumbu q = b/a; kelas E_n dengan n = round(10 ε) ∈ {0, 1, ..., 7}; sudut posisi (position angle, PA).</p>
+  <h4>Rumus &amp; prosedur</h4><p>Ukur panjang a dan b pada kontur isophote stabil bebas PSF sentral; hitung q = b/a lalu ε = 1 - q; konversikan ke label E_n; periksa apakah eliptisitas berubah menurut radius (ellipticity gradient).</p>
+  <h4>Contoh &amp; latihan</h4><p>Contoh: Galaksi eliptikal dengan a = 12,0 kpc dan b = 7,8 kpc memiliki q = 7,8 / 12,0 = 0,65, sehingga ε = 0,35 dan diklasifikasikan sebagai E3/E4 (dibulatkan ke E4). Latihan: Tentukan rentang rasio sumbu q = b/a agar sebuah galaksi tergolong E5.</p>
+  <h4>Batas Cakupan</h4><p>Tidak membahas batas kestabilan dinamika bending instability yang membatasi kepepatan intrinsik eliptikal (milik Buku 26).</p>
+  <h4>Keterkaitan</h4><p>Menggunakan kembali definisi dasar Hubble 1926 (Bab 1B) dan menjadi input geometri proyeksi di Subbab 2B.</p>
+  <h4>Kesalahan umum</h4><p>Menganggap galaksi E0 pasti berbentuk bola sempurna di ruang tiga dimensi padahal bisa berupa ellipsoid pipih yang terlihat tepat dari kutub (face-on).</p>
+  <p><strong>Sumber:</strong> Hubble, E. P. (1926), ApJ, 64, 321-369; Binney, J. &amp; Merrifield, M. (1998), Galactic Astronomy, Princeton University Press.</p>
   </details>
   <details>
-  <summary><h3>B. Batas pengamatan E7 dan efek proyeksi sudut pandang</h3></summary>
-  <p><strong>Catatan:</strong> Mengapa populasi galaksi eliptis sejati berhenti pada E7 serta peran proyeksi acak.</p>
-  <p><strong>Brief:</strong></p>
-  <h4>Tujuan</h4><p>Menganalisis distribusi frekuensi kelas E0–E7 berdasarkan geometri proyeksi orientasi acak dan batas kestabilan sferoid.</p>
-  <h4>Poin bahasan</h4><p>Distribusi sudut pandang cos(i) yang seragam pada bola langit; peluang tinggi sistem intrinsik datar tampak lebih bulat (E0–E2); penemuan modern bahwa banyak sistem E6–E7 ternyata mengandung cakram bintang tersembunyi (lentikular miring).</p>
-  <h4>Definisi &amp; notasi</h4><p>Batas eliptisitas pengamatan (ε ≤ 0,7); probabilitas proyeksi P(i) di = sin(i) di; misidentifikasi S0 tampak sisi sebagai E7.</p>
-  <h4>Rumus &amp; prosedur</h4><p>Untuk populasi intrinsik seragam berasio q_0 yang terorientasi acak: fungsi kerapatan probabilitas rasio sumbu tampak q memenuhi p(q) = q / [sqrt(1 − q_0²) × sqrt(q² − q_0²)] pada rentang q_0 ≤ q ≤ 1.</p>
-  <h4>Contoh &amp; latihan</h4><p>Pada q_0 = 0,30 (E7 intrinsik), fraksi sistem yang tampak dengan q ≥ 0,70 (tampak sebagai E0–E3) melebihi 50% hanya karena efek proyeksi 3D ke bidang langit. Latihan: hitung nilai q tampak minimum dan maksimum bagi populasi intrinsik E4.</p>
-  <h4>Batas Cakupan</h4><p>Tidak membahas kriteria instabilitas selang-api (fire-hose instability) kuantitatif di ruang fase penuh. Sumber: Binney, J. & Merrifield, M. (1998), Galactic Astronomy; Krajnović, D. et al. (2013), MNRAS 432, 1768–1795.</p>
-  <h4>Keterkaitan</h4><p>Menghubungkan definisi E0–E7 di subbab A dengan diagnostik komponen cakram tersembunyi via isofot disky pada subbab C.</p>
-  <h4>Kesalahan umum</h4><p>Menyimpulkan bahwa banyaknya galaksi E0–E1 di langit berarti mayoritas galaksi eliptis secara tiga dimensi berbentuk bola sempurna.</p>
+  <summary><h3>B. Geometri Proyeksi Triaksial dan Ambiguitas Bentuk Intrinsik</h3></summary>
+  <p><strong>Brief:</strong> Menjelaskan degenerasi inversi antara distribusi bentuk 3D (oblate, prolate, triaksial) dan distribusi eliptisitas tampak 2D di langit.</p>
+  <h4>Tujuan</h4><p>Pembaca mampu menghitung eliptisitas tampak untuk model oblate terproyeksi serta menjelaskan mengapa citra 2D tunggal tidak menentukan bentuk 3D secara unik.</p>
+  <h4>Poin bahasan</h4><p>Definisi rasio sumbu intrinsik 1 ≥ ζ ≥ ξ (oblate: ζ = 1, ξ < 1; prolate: ζ = ξ < 1; triaksial: 1 > ζ > ξ); proyeksi sudut inklinasi i untuk benda oblate; fenomena isophote twist sebagai tanda kuat triaksialitas intrinsik.</p>
+  <h4>Definisi &amp; notasi</h4><p>Rasio sumbu intrinsik q_0 = c/a (untuk oblate); sudut inklinasi i (i = 0 face-on, i = 90° edge-on); eliptisitas tampak ε = 1 - q; q^2 = cos^2 i + q_0^2 sin^2 i.</p>
+  <h4>Rumus &amp; prosedur</h4><p>Substitusikan rasio sumbu intrinsik q_0 dan inklinasi i ke dalam q = sqrt(cos^2 i + q_0^2 sin^2 i); periksa apakah distribusi empiris ε galaksi eliptikal cocok dengan hipotesis murni oblate atau memerlukan komponen triaksial; deteksi pergeseran sudut posisi PA(R) > 10° sebagai indikator isophote twist.</p>
+  <h4>Contoh &amp; latihan</h4><p>Contoh: Sebuah galaksi oblate intrinsik E6 (q_0 = 0,40) yang diamati pada inklinasi i = 45° memiliki q = sqrt(0,5 + 0,16 × 0,5) = sqrt(0,58) ≈ 0,762, sehingga ε ≈ 0,24 (tampak seperti E2). Latihan: Hitung sudut inklinasi minimum agar galaksi oblate dengan q_0 = 0,30 tampak setidaknya sepipih E4 (q ≤ 0,60).</p>
+  <h4>Batas Cakupan</h4><p>Tidak menurunkan persamaan tensor inersia dan integral potensial ellipsoid triaksial secara penuh (milik Buku 26).</p>
+  <h4>Keterkaitan</h4><p>Melanjutkan definisi E0-E7 (Subbab 2A) dan menjadi dasar pemahaman perbedaan proyeksi pada S0 (Bab 3) serta fast/slow rotators (Bab 10).</p>
+  <h4>Kesalahan umum</h4><p>Menyimpulkan bahwa puncak distribusi galaksi eliptikal di sekitar E3 membuktikan mayoritas eliptikal berbentuk E3 secara intrinsik.</p>
+  <p><strong>Sumber:</strong> Binney, J. (1985), MNRAS, 212, 767; Statler, T. S. (1994), ApJ, 425, 500.</p>
   </details>
   <details>
-  <summary><h3>C. Deviasi isofotal boxy versus disky dan parameter harmonik a4/a</h3></summary>
-  <p><strong>Catatan:</strong> Pembedaan morfologis generasi baru di dalam kelas eliptis melalui analisis Fourier kontur cahaya.</p>
-  <p><strong>Brief:</strong></p>
-  <h4>Tujuan</h4><p>Menjelaskan arti tanda dan besar koefisien Fourier a_4/a dalam memisahkan galaksi eliptis boxy dan disky.</p>
-  <h4>Poin bahasan</h4><p>Penyimpangan halus kontur kecerahan konstan dari elips murni; ekspansi Fourier deviasi radial δR(θ) sebagai fungsi sudut azimutal θ; korelasi eliptis disky dengan rotasi lebih cepat dan eliptis boxy dengan inti rata serta luminositas tinggi.</p>
-  <h4>Definisi &amp; notasi</h4><p>Isofot disky (a_4/a > 0, bentuk meruncing di sumbu mayor); isofot boxy (a_4/a < 0, bentuk persegi tumpul); amplitudo harmonik keempat ternormalisasi a_4/a.</p>
-  <h4>Rumus &amp; prosedur</h4><p>Ekspansi deviasi radial terhadap elips terbaik: ΔR(θ) = Σ [a_n cos(nθ) + b_n sin(nθ)], dengan θ = 0° di sumbu mayor. Amplitudo khas |a_4/a| berada pada kisaran 0,005–0,03 (0,5%–3%).</p>
-  <h4>Contoh &amp; latihan</h4><p>Jika galaksi eliptis pada r = 10″ memiliki sumbu semi-mayor a = 10,0″ dan a_4 = +0,18″, maka a_4/a = +0,018 (+1,8%), menandakan struktur disky kuat yang mengindikasikan cakram bintang lemah. Latihan: tafsirkan galaksi dengan a_4/a = −0,012 disertai profil inti datar.</p>
-  <h4>Batas Cakupan</h4><p>Tidak menurunkan persamaan dinamika orbit box dan tube yang membentuk deviasi a_4 (dibahas di Buku 26). Sumber: Liller, M. (1966), ApJ 146, 28; Emsellem, E. et al. (2011), MNRAS 414, 888–912.</p>
-  <h4>Keterkaitan</h4><p>Menyambung ambiguitas E6–E7 subbab B dan mendasari dikotomi rotasi cepat–lambat pada subbab D.</p>
-  <h4>Kesalahan umum</h4><p>Menetapkan batas klasifikasi boxy/disky tanpa menyertakan error bar rasio sinyal terhadap derau (S/N) isofot.</p>
+  <summary><h3>C. Hukum de Vaucouleurs (R^(1/4)) dan Generalisasi Profil Sérsic (n)</h3></summary>
+  <p><strong>Brief:</strong> Menurunkan dan membandingkan profil kecerahan permukaan klasik R^(1/4) dengan generalisasi profil Sérsic untuk galaksi eliptikal.</p>
+  <h4>Tujuan</h4><p>Pembaca mampu mengevaluasi kecerahan permukaan I(R) dan μ(R) menggunakan profil de Vaucouleurs maupun Sérsic serta menginterpretasikan tren indeks n.</p>
+  <h4>Poin bahasan</h4><p>Bentuk radial intensitas de Vaucouleurs (1948) I(R) = I_e exp(-7,669 [(R/R_e)^(1/4) - 1]); generalisasi Sérsic (1963) I(R) = I_e exp(-b_n [(R/R_e)^(1/n) - 1]); fakta empiris bahwa eliptikal raksasa cenderung memiliki n > 4 (bahkan n = 6-10), eliptikal sedang n ≈ 4, dan galaksi kerdil spheroidal n ≈ 1-2.</p>
+  <h4>Definisi &amp; notasi</h4><p>I(R) (intensitas linear); μ(R) = μ_e + 1,0857 b_n [(R/R_e)^(1/n) - 1] (mag arcsec^-2); radius efektif R_e (memuat 50% fluks); indeks Sérsic n; konstanta b_n ≈ 2n - 1/3 + 4/(405n) (Ciotti &amp; Bertin 1999).</p>
+  <h4>Rumus &amp; prosedur</h4><p>Gunakan ekspresi aproksimasi b_n untuk n ≥ 0,5; hitung selisih kecerahan permukaan μ(R) - μ_e pada R/R_e tertentu; cocokkan kurva radial dalam ruang log(I) terhadap R^(1/4) untuk menilai apakah profil menyimpang ke atas (halo berlebih) atau ke bawah (kurang cahaya).</p>
+  <h4>Contoh &amp; latihan</h4><p>Contoh: Untuk n = 4 (de Vaucouleurs), b_4 ≈ 7,669; pada R = 4 R_e, (4)^(1/4) = 1,414, sehingga μ(4 R_e) - μ_e = 1,0857 × 7,669 × 0,414 ≈ 3,45 mag arcsec^-2. Latihan: Hitung μ(0) - μ_e (pusat terhadap radius efektif) untuk profil de Vaucouleurs (n = 4) dan bandingkan dengan piringan eksponensial (n = 1, b_1 = 1,678).</p>
+  <h4>Batas Cakupan</h4><p>Tidak membahas detail metode pencocokan 2D GALFIT dan dekonvolusi PSF yang dipusatkan pada Bab 8E.</p>
+  <h4>Keterkaitan</h4><p>Menyediakan fondasi profil cahaya galaksi eliptikal sebelum integrasi analitik penuh Sérsic di Bab 8B dan perbandingan profil cD di Bab 7D.</p>
+  <h4>Kesalahan umum</h4><p>Menghitung konversi I ke μ menggunakan faktor 1,0857 namun lupa tanda plus sehingga nilai magnitudo pusat tampak lebih redup daripada R_e.</p>
+  <p><strong>Sumber:</strong> de Vaucouleurs, G. (1948), Ann. d'Astrophys., 11, 247; Sérsic, J. L. (1963), BAAA, 6, 41; Graham, A. W. &amp; Driver, S. P. (2005), PASA, 22, 118-127.</p>
   </details>
   <details>
-  <summary><h3>D. Dukungan tekanan anisotropik dan klasifikasi rotator cepat–lambat</h3></summary>
-  <p><strong>Catatan:</strong> Kontribusi hasil spektroskopi medan integral ATLAS3D terhadap pemisahan galaksi eliptis modern.</p>
-  <p><strong>Brief:</strong></p>
-  <h4>Tujuan</h4><p>Menjelaskan parameter momentum sudut bintang terproyeksi λ_R dan rasio V/σ untuk membedakan rotator cepat dan lambat di kelas E.</p>
-  <h4>Poin bahasan</h4><p>Kegagalan korelasi tunggal antara eliptisitas tampak dan kecepatan rotasi; survei Integral Field Spectroscopy (IFS) ATLAS3D; pembagian eliptis menjadi rotator cepat (regular rotator, mayoritas sistem luminositas menengah) dan rotator lambat (galaksi raksasa boxy).</p>
-  <h4>Definisi &amp; notasi</h4><p>Parameter λ_R = ⟨R|V|⟩ / ⟨R√(V² + σ²)⟩; kecepatan rotasi terproyeksi V; dispersi kecepatan bintang σ; batas pemisahan λ_R(ε) = 0,31√ε.</p>
-  <h4>Rumus &amp; prosedur</h4><p>Parameter momentum sudut terproyeksi pada bukaan radius efektif R_e: λ_R = [Σ F_i R_i |V_i|] / [Σ F_i R_i √(V_i² + σ_i²)], dengan F_i fluks spaksel ke-i. Rotator lambat memenuhi λ_R < 0,31√ε.</p>
-  <h4>Contoh &amp; latihan</h4><p>Galaksi E3 (ε = 0,30) memiliki ambang 0,31√0,30 = 0,170. Bila terukur λ_R = 0,08, sistem diklasifikasi sebagai rotator lambat yang didukung tekanan anisotropik. Latihan: tentukan ambang λ_R untuk galaksi E5 dan evaluasi status sistem dengan λ_R = 0,34.</p>
-  <h4>Batas Cakupan</h4><p>Hanya digunakan sebagai indeks taksonomi observasional; penurunan tensor dispersi dan model Schwarzschild berada di Buku 26. Sumber: Emsellem, E. et al. (2011), The ATLAS3D project – III, MNRAS 414(2), 888–912, doi:10.1111/j.1365-2966.2011.18496.x.</p>
-  <h4>Keterkaitan</h4><p>Menyambung sifat isofot disky–boxy subbab C dan menjadi jembatan menuju properti fisis populasi bintang subbab E.</p>
-  <h4>Kesalahan umum</h4><p>Menyamakan seluruh galaksi eliptis dengan sistem tanpa rotasi sama sekali; hasil ATLAS3D menunjukkan sekitar 86% galaksi tipe awal merupakan rotator cepat.</p>
+  <summary><h3>D. Deviasi Isophote: Disky (a4 > 0) versus Boxy (a4 < 0) dan Kaitannya dengan Luminositas</h3></summary>
+  <p><strong>Brief:</strong> Menguraikan ekspansi Fourier kontur isophote eliptikal untuk mengidentifikasi deviasi halus disky dan boxy.</p>
+  <h4>Tujuan</h4><p>Pembaca mampu menafsirkan tanda dan besar koefisien a_4/a serta mengaitkannya dengan luminositas dan dukungan kinematis galaksi eliptikal.</p>
+  <h4>Poin bahasan</h4><p>Ekspansi deviasi radial ΔR(θ) dari elips terbaik dalam deret cos(kθ) dan sin(kθ); makna fisik a_4 > 0 (isophote runcing seperti piringan tertanam / disky) dan a_4 < 0 (isophote kotak / boxy); korelasi empiris Bender et al. (1988, 1989) antara sifat boxy dengan eliptikal terang (M_B < -20,5) yang didukung anisotropi kecepatan dan emisi radio/X-ray kuat.</p>
+  <h4>Definisi &amp; notasi</h4><p>a_4/a (koefisien Fourier orde ke-4 ternormalisasi oleh sumbu semimayor a); sudut azimuth θ dari sumbu mayor; kecerahan mutlak pita B (M_B).</p>
+  <h4>Rumus &amp; prosedur</h4><p>Ekstrak residual radial isophote setelah pencocokan elips; proyeksikan pada fungsi cos(4θ) untuk menghitung a_4/a; evaluasi tanda a_4/a pada rentang 0,2 R_e hingga 1,5 R_e guna menghindari artefak PSF atau debu sentral.</p>
+  <h4>Contoh &amp; latihan</h4><p>Contoh: Jika galaksi eliptikal NGC 4472 menunjukkan nilai karakteristik a_4/a ≈ -0,005 (-0,5%), galaksi tersebut digolongkan sebagai boxy ringan dan sesuai dengan sifatnya sebagai eliptikal raksasa luminositas tinggi. Latihan: Gambarkan secara skematis bentuk penyimpangan kontur elips pada θ = 0°, 45°, 90°, 135° ketika a_4/a = +0,03 (disky).</p>
+  <h4>Batas Cakupan</h4><p>Tidak membahas detail algoritma iteratif pencocokan elips Jedrzejewski (diserahkan ke Bab 8D) maupun model orbit kotak triaksial (milik Buku 26).</p>
+  <h4>Keterkaitan</h4><p>Menghubungkan geometri 2D (Subbab 2A-2B) dengan dikotomi rotasi fast vs slow rotator pada Bab 10C.</p>
+  <h4>Kesalahan umum</h4><p>Menganggap nilai a_4/a harus berorde puluhan persen untuk signifikan; deviasi isophote eliptikal yang nyata biasanya hanya berkisar ±0,5% hingga ±3%.</p>
+  <p><strong>Sumber:</strong> Bender, R. et al. (1988), A&amp;AS, 74, 385; Bender, R. et al. (1989), A&amp;A, 217, 35; Kormendy, J. &amp; Bender, R. (1996), ApJ, 464, L119.</p>
   </details>
   <details>
-  <summary><h3>E. Kandungan gas, debu, dan populasi bintang penciri galaksi eliptis</h3></summary>
-  <p><strong>Catatan:</strong> Karakterisasi lintas panjang gelombang dari sinar-X panas hingga optik merah pada kelas E.</p>
-  <p><strong>Brief:</strong></p>
-  <h4>Tujuan</h4><p>Merangkum spektrum ciri fisis kelas E di luar bentuk geometris, mencakup gas korona panas, kelangkaan H I, dan bintang tua kaya logam.</p>
-  <h4>Poin bahasan</h4><p>Dominasi bintang deret utama bermassa rendah dan raksasa merah (warna B−V ≈ 0,9–1,0); sangat sedikitnya gas molekul/atom dingin dibanding cakram spiral; keberadaan halo gas terionisasi panas (T ~ 10^6–10^7 K) pemancar sinar-X; jalur debu nuklear halus pada sebagian kecil eliptis.</p>
-  <h4>Definisi &amp; notasi</h4><p>Medium antarbintang panas (hot ISM); indeks warna B−V terintegrasi; fraksi gas dingin M_HI / M_*; rasio kelimpahan [α/Fe] atau [Mg/Fe].</p>
-  <h4>Rumus &amp; prosedur</h4><p>Perkiraan suhu virial halo gas panas dari dispersi kecepatan bintang σ: k_B T ≈ μ m_p σ², dengan μ ≈ 0,6 untuk plasma terionisasi penuh, m_p massa proton, dan k_B konstanta Boltzmann.</p>
-  <h4>Contoh &amp; latihan</h4><p>Pada eliptis raksasa dengan σ = 250 km s⁻¹, energi kinetik tipikal menghasilkan T ≈ (0,6 × 1,67×10⁻²⁷ × (2,5×10⁵)²) / 1,38×10⁻²³ ≈ 4,5×10⁶ K (suhu plasma ~0,39 keV). Latihan: hitung suhu virial gas bagi galaksi eliptis menengah dengan σ = 160 km s⁻¹.</p>
-  <h4>Batas Cakupan</h4><p>Tidak membahas laju pendinginan radiatif detail maupun siklus umpan balik inti galaksi aktif (AGN feedback). Sumber: Binney, J. & Merrifield, M. (1998), Galactic Astronomy; Conselice, C. J. (2003), ApJS 147, 1–28.</p>
-  <h4>Keterkaitan</h4><p>Menyambung struktur kinematik subbab D dan mendasari pembahasan barisan merah pada Bab 13 serta populasi bintang Bab 12.</p>
-  <h4>Kesalahan umum</h4><p>Menyatakan galaksi eliptis 'benar-benar hampa gas'; galaksi E memiliki massa gas panas sinar-X yang besar meskipun miskin gas hidrogen netral dingin.</p>
-  </details>
-  <details>
-  <summary><h3>F. Transisi geometris di tepi kelas E7 menuju sistem lentikular</h3></summary>
-  <p><strong>Catatan:</strong> Pemeriksaan wilayah tumpang tindih taksonomi antara eliptis sangat pipih dan S0 tampak sisi.</p>
-  <p><strong>Brief:</strong></p>
-  <h4>Tujuan</h4><p>Menyusun daftar uji observasional untuk memisahkan galaksi E6–E7 sejati dari galaksi S0 tampak sisi (edge-on).</p>
-  <h4>Poin bahasan</h4><p>Kesamaan rasio sumbu tampak ε ≈ 0,6–0,7; kriteria pembeda berupa keberadaan komponen cakram eksponensial terpisah, tanda bahu (shoulder) pada profil radial, deviasi a_4/a positif kuat, dan tanda lajur debu khatulistiwa.</p>
-  <h4>Definisi &amp; notasi</h4><p>Batas morfologis E/S0; efek degenarasi profil kecerahan tampak sisi; parameter rasio tonjolan terhadap total (B/T).</p>
-  <h4>Rumus &amp; prosedur</h4><p>Prosedur diagnostik 4 langkah: (1) uji apakah profil 1D sumbu mayor membutuhkan satu fungsi Sérsic atau dua komponen (Sérsic + eksponensial); (2) periksa a_4/a > +0,01; (3) periksa distribusi λ_R di peta IFS; (4) evaluasi galat Δχ² model.</p>
-  <h4>Contoh &amp; latihan</h4><p>Sebuah sistem dengan ε = 0,68 memiliki residu sistematik besar ketika dipasang profil Sérsic tunggal, tetapi χ²_red turun drastis setelah ditambahkan cakram eksponensial dengan B/T = 0,45 sehingga direklasifikasi menjadi S0. Latihan: rancang kriteria ambang Δχ² dan nilai a_4/a untuk menyortir sampel 50 galaksi ETG miring.</p>
-  <h4>Batas Cakupan</h4><p>Dekomposisi dua dimensi rinci menggunakan kode otomatis dibahas lebih dalam pada Bab 10. Sumber: Krajnović, D. et al. (2013), MNRAS 432, 1768–1795; Graham, A. & Worley, C. (2008), MNRAS 388, 1708–1728.</p>
-  <h4>Keterkaitan</h4><p>Menutup Bab 2 dan membuka pembahasan khusus galaksi lentikular (S0 dan SB0) di Bab 3.</p>
-  <h4>Kesalahan umum</h4><p>Menggunakan rasio sumbu b/a saja sebagai satu-satunya pemisah antara eliptis pipih E7 dan lentikular S0 tampak sisi.</p>
+  <summary><h3>E. Struktur Inti (Core vs Cusp) dan Klasifikasi Eliptikal Raksasa vs Kerdil</h3></summary>
+  <p><strong>Brief:</strong> Membedakan struktur kecerahan sentral pada resolusi tinggi serta garis pemisah fotometrik antara eliptikal raksasa dan galaksi kerdil.</p>
+  <h4>Tujuan</h4><p>Pembaca mampu membedakan profil core (inti datar) dari cusp (profil curam/power-law) dan mengenali perbedaan morfologis antara giant E dan dwarf E/Sph.</p>
+  <h4>Poin bahasan</h4><p>Klasifikasi profil inti HST: core galaxies (kemiringan logaritmik terdalam γ < 0,3, umumnya M_B < -20,5) versus power-law/cusp galaxies (γ > 0,5, umumnya M_B > -20,5); perbandingan eliptikal raksasa (gE, indeks Sérsic tinggi, kecerahan permukaan pusat tinggi) terhadap dwarf elliptical/spheroidal (dE/Sph, n ≈ 1-2, μ_e meredup seiring redupnya M_V untuk M_V > -18).</p>
+  <h4>Definisi &amp; notasi</h4><p>Kemiringan logaritmik dalam γ = -d(log I)/d(log r) pada r ~ 0,1 arcsec; radius break r_b; magnitudo mutlak M_B dan M_V.</p>
+  <h4>Rumus &amp; prosedur</h4><p>Hitung kemiringan log-log profil cahaya setelah dekonvolusi PSF pada pusat galaksi; bandingkan nilai γ terhadap ambang 0,3 dan 0,5; tempatkan galaksi pada bidang (M_V, μ_e) untuk menilai apakah ia mengikuti cabang gE atau cabang dE/Sph.</p>
+  <h4>Contoh &amp; latihan</h4><p>Contoh: Profil inti datar dengan I(r) ∝ r^(-0,1) memiliki γ = 0,1 (< 0,3) sehingga tergolong core elliptical (konsisten dengan eliptikal sangat terang seperti M87). Latihan: Bandingkan perbedaan nilai indeks Sérsic dan profil inti antara NGC 4486 (M87) dan galaksi kerdil M32 (compact elliptical).</p>
+  <h4>Batas Cakupan</h4><p>Tidak membahas detail teori pengosongan inti oleh penggabungan lubang hitam supermasif biner secara mekanis (milik Buku 27/28).</p>
+  <h4>Keterkaitan</h4><p>Menutup Bab 2 dengan menjembatani eliptikal ke cabang Sph pada urutan paralel S0 di Bab 3E dan galaksi cD di Bab 7.</p>
+  <h4>Kesalahan umum</h4><p>Menyamakan galaksi compact elliptical (seperti M32) dengan dwarf spheroidal (dSph) biasa; keduanya berada pada cabang relasi skala yang berbeda.</p>
+  <p><strong>Sumber:</strong> Kormendy, J. &amp; Bender, R. (2012), ApJS, 198, 2; Graham, A. W. et al. (2003), AJ, 125, 2951; Kormendy, J. et al. (2009), ApJS, 182, 216.</p>
   </details>
 </details>
 
 <details>
-<summary><h2>Bab 3: Galaksi Lentikular (S0 dan SB0) serta Posisi Transisi</h2></summary>
-<p><strong>Catatan:</strong> Bab ini mengupas secara spesifik morfologi galaksi lentikular sebagai jembatan struktural antara sistem sferoidal eliptis dan sistem bercakram spiral.</p>
+<summary><h2>Bab 3: Galaksi Lentikular (S0) dan Transisi Morfologis</h2></summary>
+<p><strong>Catatan:</strong> Bab ini menempatkan galaksi lentikular (S0) di antara eliptikal dan spiral pada diagram klasik, sekaligus membedahnya melalui sudut pandang modern sebagai urutan paralel.</p>
   <details>
-  <summary><h3>A. Ciri morfologis utama: tonjolan dominan dan cakram tanpa lengan spiral</h3></summary>
-  <p><strong>Catatan:</strong> Definisi operasional S0 yang memisahkannya secara tegas dari E maupun Sa.</p>
-  <p><strong>Brief:</strong></p>
-  <h4>Tujuan</h4><p>Mengidentifikasi tiga ciri visual utama galaksi lentikular pada citra optik dalam kondisi tampak muka maupun tampak sisi.</p>
-  <h4>Poin bahasan</h4><p>Tonjolan (bulge) sferoidal terang di pusat; selubung cakram pipih luas tanpa pola lengan spiral yang koheren; transisi tajam kemiringan kecerahan permukaan antara inti dan cakram luar; rasio B/T tipikal lebih rendah daripada E namun lebih tinggi daripada Sb–Sd.</p>
-  <h4>Definisi &amp; notasi</h4><p>Galaksi lentikular (S0); tonjolan pusat; selubung cakram polos; batas kelas S0 dalam indeks tahap RC3 (−3 ≤ T ≤ −1).</p>
-  <h4>Rumus &amp; prosedur</h4><p>Kriteria dekomposisi morfologis tipikal S0: keberadaan dua komponen fotometrik nyata dengan rentang fraksi fluks tonjolan terhadap total 0,35 ≤ B/T ≤ 0,80 serta tidak adanya struktur lengan spiral terukur secara Fourier m = 2 di cakram.</p>
-  <h4>Contoh &amp; latihan</h4><p>NGC 4526 tampak sebagai S0 dengan profil kecerahan tajam dan piringan datar tanpa kantong H II biru terang (nilai Gini G = 0,59). Latihan: bandingkan profil B/T sebuah E0 (B/T ≈ 1,0), S0 (B/T ≈ 0,55), dan Sc (B/T ≈ 0,10).</p>
-  <h4>Batas Cakupan</h4><p>Tidak membahas pemodelan analitik potensial cakram tipis Miyamoto–Nagai yang dibahas di Buku 26. Sumber: de Vaucouleurs, G. et al. (1991), RC3, Springer-Verlag; Lotz, J. M. et al. (2004), AJ 128, 163–182.</p>
-  <h4>Keterkaitan</h4><p>Melanjutkan batas transisi E7 pada akhir Bab 2 menuju rincian subkelas S0₁–S0₃ pada subbab B.</p>
-  <h4>Kesalahan umum</h4><p>Menganggap ketiadaan lengan spiral berarti ketiadaan cakram bintang sama sekali.</p>
+  <summary><h3>A. Posisi S0 pada Garpu Tala Hubble vs Urutan Paralel Kormendy-Bender (2012)</h3></summary>
+  <p><strong>Brief:</strong> Membandingkan dua paradigma klasifikasi S0: sebagai jembatan tunggal antara E dan S atau sebagai barisan paralel terhadap spiral.</p>
+  <h4>Tujuan</h4><p>Pembaca mampu menjelaskan alasan observasional yang mendorong pergeseran dari garpu tala Hubble menuju urutan paralel van den Bergh (1976) dan Kormendy-Bender (2012).</p>
+  <h4>Poin bahasan</h4><p>Kelemahan model jembatan S0 Hubble 1936 (tidak semua S0 ber-bulge besar; rentang rasio B/T pada S0 membentang dari ~0 hingga mendekati 1 seperti spiral Sa-Sc); skema trisula van den Bergh (1976) dan revisi paralel Kormendy-Bender (2012) yang menempatkan S0a, S0b, S0c sejajar dengan Sa, Sb, Sc.</p>
+  <h4>Definisi &amp; notasi</h4><p>Rasio cahaya Bulge-to-Total (B/T); disk-to-total (D/T = 1 - B/T); urutan paralel S0a-S0b-S0c-Sph.</p>
+  <h4>Rumus &amp; prosedur</h4><p>Bandingkan nilai B/T galaksi S0 dari dekomposisi 2D terhadap sebaran B/T galaksi spiral Sa-Sc; evaluasi apakah S0 yang diamati memiliki padanan spiral dengan B/T serupa namun tanpa lengan spiral dan gas dingin.</p>
+  <h4>Contoh &amp; latihan</h4><p>Contoh: Jika sebuah galaksi S0 memiliki B/T = 0,25 tanpa lengan spiral jelas, posisinya pada urutan paralel Kormendy-Bender lebih dekat sejajar dengan spiral Sb/Sc (kelas S0b/S0c) daripada tepat di antara E dan Sa. Latihan: Susun matriks perbandingan dua kolom antara model jembatan Hubble 1936 dan model urutan paralel Kormendy-Bender 2012.</p>
+  <h4>Batas Cakupan</h4><p>Tidak membahas mekanisme pelucutan gas ram-pressure stripping atau strangulation secara dinamis-hidrodinamis (milik Buku 27).</p>
+  <h4>Keterkaitan</h4><p>Mengacu pada diagram trisula (Subbab 1E) dan menjadi dasar pemahaman subtipe fotometrik S0 di Subbab 3B-3C.</p>
+  <h4>Kesalahan umum</h4><p>Menganggap semua galaksi S0 pasti memiliki bulge yang sangat dominan (B/T > 0,6).</p>
+  <p><strong>Sumber:</strong> van den Bergh, S. (1976), ApJ, 206, 883; Kormendy, J. &amp; Bender, R. (2012), ApJS, 198, 2; Laurikainen, E. et al. (2010), MNRAS, 405, 1089.</p>
   </details>
   <details>
-  <summary><h3>B. Subkelas S01, S02, dan S03 berbasis distribusi debu dan lensa</h3></summary>
-  <p><strong>Catatan:</strong> Sistem klasifikasi Sandage untuk membedakan tingkat struktur halus internal pada galaksi lentikular.</p>
-  <p><strong>Brief:</strong></p>
-  <h4>Tujuan</h4><p>Membedakan subkelas S0₁, S0₂, dan S0₃ menurut keberadaan zona debu, pita serapan, dan undakan kecerahan lensa.</p>
-  <h4>Poin bahasan</h4><p>S0₁ (cakram halus tanpa tanda debu); S0₂ (munculnya sabuk atau zona penyerapan debu tipis di daerah tengah); S0₃ (pita debu gelap tajam melingkar menyerupai tepi gelap di antara tonjolan dan cakram luar).</p>
-  <h4>Definisi &amp; notasi</h4><p>Klasifikasi Sandage (S0₁–S0₃); pita debu konsentris; zona transisi kecerahan (undakan/shelf).</p>
-  <h4>Rumus &amp; prosedur</h4><p>Aturan urutan deskriptif kualitatif–kuantitatif: hitung amplitudo anomali optik Δμ_debu = μ_pita − μ_sekitar sepanjang profil radial minor/mayor; S0₁ jika Δμ_debu ≈ 0 mag, S0₂ jika ada infleksi kecil, S0₃ jika pita gelap konsentris jelas (>0,3 mag).</p>
-  <h4>Contoh &amp; latihan</h4><p>Galaksi lentikular tampak miring NGC 4710 menunjukkan pita debu tebal tipis di sepanjang bidang khatulistiwa, menjadikannya contoh klasik S0₃. Latihan: susun lembar pengkodean tiga indikator untuk mengelompokkan 20 citra S0 berdasarkan derajat kontras debu.</p>
-  <h4>Batas Cakupan</h4><p>Pembentukan kimiawi butir debu karbon/silikat serta koagulasi di medium antarbintang berada di luar lingkup buku ini. Sumber: Sandage, A. (1975), Galaxies and the Universe; Binney, J. & Merrifield, M. (1998), Galactic Astronomy.</p>
-  <h4>Keterkaitan</h4><p>Menyambung ciri dasar subbab A dan paralel dengan variasi berbatang SB0 pada subbab C.</p>
-  <h4>Kesalahan umum</h4><p>Menyamakan pita debu S0₃ dengan lengan spiral Sa yang memuat gugus bintang muda OB dan emisi Hα terang.</p>
+  <summary><h3>B. Ciri Fotometrik S0: Piringan Halus Tanpa Lengan, Bulge, dan Rasio B/T</h3></summary>
+  <p><strong>Brief:</strong> Menguraikan indikator fotometrik utama yang membedakan S0 dari eliptikal pipih maupun spiral halus.</p>
+  <h4>Tujuan</h4><p>Pembaca mampu mengenali tanda piringan luar eksponensial pada profil radial galaksi S0 dan menghitung kontribusi fraksional B/T.</p>
+  <h4>Poin bahasan</h4><p>Profil komposit S0: komponen dalam mengikuti Sérsic (bulge) sementara selubung luar meluruh secara eksponensial (piringan); ketiadaan pola lengan spiral terang dan jalur debu masif; tantangan membedakan S0 face-on dari E0 (yang sering memerlukan profil radial, kinematika, atau warna).</p>
+  <h4>Definisi &amp; notasi</h4><p>I(R) = I_bulge(R) + I_disk(R); rasio fluks B/T = L_bulge / (L_bulge + L_disk); skala panjang piringan R_d.</p>
+  <h4>Rumus &amp; prosedur</h4><p>Evaluasi kecocokan profil radial tunggal (Sérsic) vs dua komponen (Sérsic + eksponensial); hitung B/T dari integrasi masing-masing komponen; periksa residual 2D setelah pengurangan model tunggal untuk menemukan piringan sisa atau lensa.</p>
+  <h4>Contoh &amp; latihan</h4><p>Contoh: Sebuah galaksi dengan L_bulge = 1,8 × 10^10 L_⊙ dan L_disk = 1,2 × 10^10 L_⊙ memiliki B/T = 1,8 / 3,0 = 0,60 (D/T = 0,40). Latihan: Jelaskan mengapa galaksi S0 yang dilihat tepat edge-on jauh lebih mudah diidentifikasi secara visual daripada S0 yang dilihat face-on.</p>
+  <h4>Batas Cakupan</h4><p>Tidak membahas detail algoritma fitting 2D multi-komponen (dibahas terfokus di Bab 8E).</p>
+  <h4>Keterkaitan</h4><p>Melanjutkan kerangka paralel (Subbab 3A) dan mempersiapkan pembagian subtipe S0_1 hingga SB0 di Subbab 3C.</p>
+  <h4>Kesalahan umum</h4><p>Mengklasifikasikan semua galaksi berpenampakan bundar dan halus sebagai E0 tanpa memeriksa apakah terdapat dua komponen profil cahaya (bulge+disk).</p>
+  <p><strong>Sumber:</strong> Sandage, A. (1961), The Hubble Atlas of Galaxies; Laurikainen, E. et al. (2010), MNRAS, 405, 1089.</p>
   </details>
   <details>
-  <summary><h3>C. Galaksi lentikular berbatang (SB0) dan struktur lensa interior</h3></summary>
-  <p><strong>Catatan:</strong> Variasi morfologi berbatang tanpa lengan spiral serta pengenalannya pada berbagai sudut orientasi.</p>
-  <p><strong>Brief:</strong></p>
-  <h4>Tujuan</h4><p>Mengenali fitur batang pusat dan lensa eliptis pada galaksi SB0₁–SB0₃ serta memahami ketergantungan bentuk pada sudut proyeksi.</p>
-  <h4>Poin bahasan</h4><p>Keberadaan batang lurus tanpa lengan biru di ujungnya; struktur lensa (lapisan eliptis berkecerahan seragam dengan tepi luar tajam); pembagian SB0₁ (batang lembut), SB0₂ (batang jelas di ujung), dan SB0₃ (batang menonjol dengan cincin luar tipis).</p>
-  <h4>Definisi &amp; notasi</h4><p>SB0 (lentikular berbatang); lensa interior (interior lens); rasio panjang batang terhadap radius cakram R_bar / R_25.</p>
-  <h4>Rumus &amp; prosedur</h4><p>Kriteria pemetaan batang dari profil eliptisitas ε(R) dan sudut posisi PA(R): batang teridentifikasi bila ε(R) naik mencapai puncak lokal ≥ 0,4 lalu turun tajam ≥ 0,1 pada R_bar saat PA(R) tetap konstan dalam rentang ±10°.</p>
-  <h4>Contoh &amp; latihan</h4><p>NGC 2859 memperlihatkan batang oval terang di pusat dikelilingi cincin luar samar yang tidak terpecah menjadi bintik H II muda, khas SB0/SBa awal. Latihan: tafsirkan kurva ε(R) yang meningkat dari 0,1 ke 0,55 di R = 12″ lalu jatuh ke 0,15 di R = 20″ dengan PA konstan 42°.</p>
-  <h4>Batas Cakupan</h4><p>Mekanisme dinamika resonansi pembentuk batang dan pertumbuhan pseudobulge dibahas secara khusus pada Bab 5. Sumber: de Vaucouleurs, G. et al. (1991), RC3; Graham, A. W. (2024), MNRAS 531, 230–250.</p>
-  <h4>Keterkaitan</h4><p>Melengkapi spektrum S0 subbab B dan menyiapkan pemahaman paralel terhadap SBa pada Bab 5.</p>
-  <h4>Kesalahan umum</h4><p>Menganggap SB0 tampak muka yang memiliki cincin luar sebagai galaksi spiral Sa jika tidak memeriksa ketiadaan pola lengan terbuka.</p>
+  <summary><h3>C. Subtipe Lentikular: S0_1, S0_2, S0_3, serta S0 Berbatang (SB0)</h3></summary>
+  <p><strong>Brief:</strong> Menguraikan pembagian halus galaksi lentikular berdasarkan pita debu dan keberadaan struktur batang tengah.</p>
+  <h4>Tujuan</h4><p>Pembaca mampu membedakan kelas S0_1, S0_2, S0_3 (Sandage 1961) dan varian berbatang SB0_1-SB0_3.</p>
+  <h4>Poin bahasan</h4><p>Kriteria Sandage (1961): S0_1 (piringan halus tanpa struktur debu), S0_2 (jejak debu tipis/cincin samar pada piringan), S0_3 (jalur debu konsentris yang lebih jelas di zona antara); versi berbatang SB0_1 (batang lemah/samar), SB0_2 (batang tegas dengan lensa), dan SB0_3 (batang kuat dikelilingi cincin luar jelas).</p>
+  <h4>Definisi &amp; notasi</h4><p>S0_1, S0_2, S0_3; SB0_1, SB0_2, SB0_3; S0/a (tahap transisi awal menuju spiral Sa); indeks tahap de Vaucouleurs T = -3 hingga 0.</p>
+  <h4>Rumus &amp; prosedur</h4><p>Inspeksi citra residual (unsharp masking atau pengurangan model halus) pada piringan S0 untuk mendeteksi pita debu konsentris dan batang; pisahkan S0_3 dari Sa berdasarkan ketiadaan knot H II biru dan ketidakputusan lengan spiral.</p>
+  <h4>Contoh &amp; latihan</h4><p>Contoh: Galaksi NGC 3115 (edge-on klasik) dikategorikan sebagai S0_1 (atau S0- dalam RC3) karena piringannya tajam, tipis, dan hampir bersih dari debu. Latihan: Jika suatu galaksi memiliki batang terang di dalam lensa tanpa lengan spiral tetapi memuat cincin debu gelap jelas, tentukan klasifikasi subtipe SB0 menurut Sandage.</p>
+  <h4>Batas Cakupan</h4><p>Tidak membahas detail morfologi lensa (barlens) pada simulasi dinamika batang (milik Buku 26).</p>
+  <h4>Keterkaitan</h4><p>Memperinci ciri fotometrik S0 (Subbab 3B) dan menjadi pengantar perbandingan S0 vs spiral anemic (Subbab 3D).</p>
+  <h4>Kesalahan umum</h4><p>Menganggap adanya sedikit debu di sebuah galaksi otomatis menggugurkan statusnya sebagai S0 dan menjadikannya spiral Sa.</p>
+  <p><strong>Sumber:</strong> Sandage, A. (1961), The Hubble Atlas of Galaxies; de Vaucouleurs, G. et al. (1991), RC3.</p>
   </details>
   <details>
-  <summary><h3>D. Posisi transisi S0–Sa dan klasifikasi morfologi lintas gugus serta lapangan</h3></summary>
-  <p><strong>Catatan:</strong> Kontras lingkungan galaksi lentikular dan batas kabur dengan spiral awal Sa.</p>
-  <p><strong>Brief:</strong></p>
-  <h4>Tujuan</h4><p>Menjelaskan bagaimana rasio populasi S0 berubah terhadap kerapatan lingkungan lokal dan cara mengatasi batas abu-abu S0/a–Sa.</p>
-  <h4>Poin bahasan</h4><p>Kelimpahan tinggi S0 di dalam gugus galaksi kaya (relasi morfologi–kerapatan Dressler); ciri kelas menengah S0/a pada katalog RC3 (T = 0); perbedaan warna dan keberadaan debu kaya pada S0 lapangan versus S0 gugus.</p>
-  <h4>Definisi &amp; notasi</h4><p>Relasi morfologi–kerapatan (morphology–density relation); galaksi transisi S0/a (T = 0); galaksi S0 lapangan (field S0).</p>
-  <h4>Rumus &amp; prosedur</h4><p>Perhitungan fraksi lokal f_S0 = N_S0 / (N_E + N_S0 + N_Sp) pada bin kerapatan proyeksi galaksi Σ (galaksi Mpc⁻²). Pada gugus rapat (log Σ > 1,5), fraksi ETG (E+S0) meningkat melampaui 60–80%.</p>
-  <h4>Contoh &amp; latihan</h4><p>Pada suatu daerah gugus dengan N_E = 18, N_S0 = 32, dan N_Sp = 25, diperoleh f_S0 = 32/75 = 42,7% dan f_ETG = 66,7%. Latihan: hitung perbandingan f_S0 gugus terhadap lapangan bila lapangan memiliki N_E = 5, N_S0 = 10, N_Sp = 60.</p>
-  <h4>Batas Cakupan</h4><p>Analisis fisika lengkap ram-pressure stripping dan pencekikan gas (*strangulation*) di gugus menjadi pokok Buku 27. Sumber: Graham, A. W. (2024), MNRAS 531(1), 230–250; Strateva, I. et al. (2001), AJ 122, 1861.</p>
-  <h4>Keterkaitan</h4><p>Menyambung keragaman SB0 subbab C dan menjadi konteks atas temuan *green mountain* debu pada Bab 13.</p>
-  <h4>Kesalahan umum</h4><p>Menyangka seluruh galaksi S0 berada eksklusif di pusat gugus besar dan tidak mungkin ditemukan di lingkungan kelompok kecil atau terisolasi.</p>
+  <summary><h3>D. Perbedaan S0 dan Spiral Anemic serta Indikator Kandungan Gas/Debu</h3></summary>
+  <p><strong>Brief:</strong> Menentukan batas pembeda antara galaksi lentikular sejati (S0) dan galaksi spiral anemic (seperti kelas Aa-Ac pada sistem DDO).</p>
+  <h4>Tujuan</h4><p>Pembaca mampu membedakan S0 dari spiral anemic menggunakan kontras lengan, indeks warna optik, dan fraksi gas atomik M_HI/L_B.</p>
+  <h4>Poin bahasan</h4><p>Konsep galaksi spiral anemic (van den Bergh 1976): sistem piringan yang masih menyimpan siluet lengan spiral lebar dan difus namun kekurangan daerah H II aktif; perbandingan rasio M_HI/L_B (S0 tipikal < 0,01-0,05 M_⊙/L_⊙, spiral normal ~0,1-0,5 M_⊙/L_⊙, anemic berada di zona transisi); warna B-V merah pucat.</p>
+  <h4>Definisi &amp; notasi</h4><p>Rasio massa gas atomik terhadap luminositas M_HI / L_B (M_⊙ / L_⊙); indeks warna B - V; lebar ekivalen emisi Hα (EW[Hα] dalam Å).</p>
+  <h4>Rumus &amp; prosedur</h4><p>Evaluasi tiga metrik secara bersama: (1) kontras lengan spiral pada citra pita B/g, (2) nilai M_HI/L_B dari pengamatan garis 21 cm, dan (3) emisi Hα sentral/piringan; hindari klasifikasi tunggal berdasarkan warna merah yang bisa dipicu debu.</p>
+  <h4>Contoh &amp; latihan</h4><p>Contoh: Galaksi NGC 4569 (M90) di Gugus Virgo memperlihatkan struktur spiral halus namun kekurangan gas H I dan pembentukan bintang aktif di bagian luar piringan, menjadikannya contoh klasik spiral anemic. Latihan: Jika suatu galaksi piringan memiliki M_HI/L_B = 0,008 M_⊙/L_⊙ dan EW[Hα] < 2 Å tanpa lengan terdefinisi, golongkan ia sebagai S0 atau spiral anemic.</p>
+  <h4>Batas Cakupan</h4><p>Tidak membahas detail fisika pelucutan gas ram-pressure di gugus Virgo (milik Buku 27).</p>
+  <h4>Keterkaitan</h4><p>Menghubungkan sistem DDO (Subbab 1E) dan S0_3 (Subbab 3C) dengan pembahasan tren gas sepanjang urutan Hubble pada Bab 13A.</p>
+  <h4>Kesalahan umum</h4><p>Mengklasifikasikan semua galaksi piringan berwarna kemerahan sebagai S0 tanpa mengecek apakah sebenarnya merupakan spiral anemic atau spiral berdebu tebal.</p>
+  <p><strong>Sumber:</strong> van den Bergh, S. (1976), ApJ, 206, 883; van den Bergh, S. (2009), ApJ, 694, L120.</p>
   </details>
   <details>
-  <summary><h3>E. Hipotesis asal-usul S0 dalam perspektif taksonomi observasional</h3></summary>
-  <p><strong>Catatan:</strong> Tinjauan singkat mengapa S0 menampung dua keluarga fisik berbeda berdasarkan bukti fotometrik.</p>
-  <p><strong>Brief:</strong></p>
-  <h4>Tujuan</h4><p>Membandingkan hipotesis S0 sebagai spiral terlucuti gas versus hasil penggabungan cakram hanya berdasarkan indikator morfologi dan B/T.</p>
-  <h4>Poin bahasan</h4><p>Bukti mendukung jalur spiral pudar (*faded spiral*): rasio B/T serupa dengan Sa–Sb dan keberadaan cakram tipis; bukti mendukung jalur penggabungan atau akresi: keberadaan S0 terisolasi, cincin polar, dan tonjolan sangat besar; implikasi bahwa kelas S0 bukan satu kelas tunggal yang homogen.</p>
-  <h4>Definisi &amp; notasi</h4><p>Heterogenitas morfologis S0; jalur *faded spiral*; S0 kaya debu (green mountain); indeks konsentrasi cahaya.</p>
-  <h4>Rumus &amp; prosedur</h4><p>Prosedur evaluasi dualitas taksonomi: plot nilai indeks Sérsic tonjolan n_bulge, rasio B/T, dan warna (g−r) atau massa debu per bintang M_debu/M_*; bandingkan sebaran S0 gugus versus S0 lapangan dengan uji dua sampel (Kolmogorov–Smirnov).</p>
-  <h4>Contoh &amp; latihan</h4><p>Studi Graham (2024) menunjukkan banyak galaksi S0 kaya debu justru menempati daerah tengah diagram warna–massa bintang (*green mountain*), bukan murni barisan merah kering. Latihan: rancang kriteria pemisahan sampel S0 berbasis M_debu/M_* dan B/T untuk menguji apakah dua subpopulasi terpisah.</p>
-  <h4>Batas Cakupan</h4><p>Tidak menjalankan simulasi hidrodinamika merger ataupun sejarah pembentukan bintang kosmologis (cakupan Buku 27). Sumber: Graham, A. W. (2024), MNRAS 531, 230–250, arXiv:2405.00944; Eales, S. (2018), MNRAS 481, 1183–1199.</p>
-  <h4>Keterkaitan</h4><p>Menutup Bab 3 sekaligus menyiapkan peralihan ke sistem bercakram aktif pembentuk bintang (spiral Sa–Sd) pada Bab 4.</p>
-  <h4>Kesalahan umum</h4><p>Menjelaskan seluruh galaksi lentikular hanya melalui satu mekanisme tunggal tanpa mempertimbangkan heterogenitas S0 lapangan dan gugus.</p>
-  </details>
-</details>
-
-<details>
-<summary><h2>Bab 4: Galaksi Spiral Normal (Sa–Sd)</h2></summary>
-<p><strong>Catatan:</strong> Bab ini membedah sistem klasifikasi spiral normal (tanpa batang dominan), parameter geometris lengan spiral, variasi kandungan fisis sepanjang Sa–Sd, serta koreksi observasional kemiringan.</p>
-  <details>
-  <summary><h3>A. Tiga kriteria klasik Hubble: tonjolan–cakram, lilitan lengan, dan resolusi bintang</h3></summary>
-  <p><strong>Catatan:</strong> Pondasi klasifikasi visual Sa, Sb, dan Sc beserta keterbatasan saat kriteria saling bertentangan.</p>
-  <p><strong>Brief:</strong></p>
-  <h4>Tujuan</h4><p>Menerapkan ketiga kriteria klasik Hubble secara terpadu untuk menetapkan subkelas spiral normal Sa, Sb, Sc, dan Sd.</p>
-  <h4>Poin bahasan</h4><p>Rasio luminositas tonjolan terhadap cakram (menurun dari Sa ke Sd); derajat keterbukaan atau kelonggaran lilitan lengan (makin terbuka dari Sa ke Sd); derajat resolusi gumpalan bintang muda dan daerah H II di lengan (makin kasar dan berbintik ke Sd).</p>
-  <h4>Definisi &amp; notasi</h4><p>Rasio B/D (bulge-to-disk); B/T (bulge-to-total); daerah H II; resolusi gumpalan lengan.</p>
-  <h4>Rumus &amp; prosedur</h4><p>Aturan konversi sederhana B/T = (B/D) / (1 + B/D). Sebagai acuan observasional tipikal (Graham & Worley 2008): Sa memiliki B/T rata-rata ~0,25–0,35, Sb ~0,15–0,25, Sc ~0,05–0,12, dan Sd < 0,05 (nilai bervariasi dengan pita panjang gelombang).</p>
-  <h4>Contoh &amp; latihan</h4><p>Jika pengukuran dekomposisi pita K sebuah spiral menghasilkan B/D = 0,25, maka B/T = 0,25/1,25 = 0,20, konsisten dengan rentang tipikal Sb. Latihan: klasifikasikan galaksi dengan B/T = 0,06, lengan sangat terbuka, dan gumpalan H II sangat terang.</p>
-  <h4>Batas Cakupan</h4><p>Tidak membahas teori gelombang kerapatan Lin–Shu atau asal-usul dinamika lengan spiral (cakupan Buku 26). Sumber: Graham, A. & Worley, C. (2008), MNRAS 388(4), 1708–1728; Sandage, A. (1975), Galaxies and the Universe.</p>
-  <h4>Keterkaitan</h4><p>Menjadi fondasi kualitatif sebelum kuantifikasi sudut ulir logaritmik pada subbab B.</p>
-  <h4>Kesalahan umum</h4><p>Memakai satu kriteria saja (misalnya hanya B/T) padahal ada spiral ber-tonjolan kecil namun berlengan rapat (sering dikenal sebagai ketidaksepakatan antar-kriteria).</p>
-  </details>
-  <details>
-  <summary><h3>B. Geometri spiral logaritmik dan pengukuran sudut ulir (pitch angle)</h3></summary>
-  <p><strong>Catatan:</strong> Kuantifikasi derajat keterbukaan lengan spiral dari citra deproyeksi.</p>
-  <p><strong>Brief:</strong></p>
-  <h4>Tujuan</h4><p>Menghitung sudut ulir (pitch angle) ψ suatu lengan spiral menggunakan persamaan logaritmik pada koordinat polar deproyeksi.</p>
-  <h4>Poin bahasan</h4><p>Persamaan polar r(θ) = r_0 exp(b θ); hubungan langsung tan(ψ) = b; metode transformasi Fourier dua dimensi (2DFFT) dan pemasangan manual pada lengan utama; korelasi statistik ψ kecil (Sa ~6–10°) menuju ψ besar (Sc–Sd ~20–35°).</p>
-  <h4>Definisi &amp; notasi</h4><p>Sudut ulir ψ (sudut antara garis singgung lengan spiral dan lingkaran konstan radius); parameter kemiringan logaritmik b = d(ln r)/dθ; citra deproyeksi tampak muka.</p>
-  <h4>Rumus &amp; prosedur</h4><p>tan(ψ) = |d(ln r) / dθ| = ln(r_2 / r_1) / (θ_2 − θ_1), dengan θ dinyatakan dalam radian. Setelah deproyeksi dengan sudut inklinasi i dan sudut posisi PA, sudut ulir terukur dalam derajat adalah ψ = arctan(b) × (180/π).</p>
-  <h4>Contoh &amp; latihan</h4><p>Sebuah lengan spiral bertambah radiusnya dari r_1 = 3,0 kpc ke r_2 = 6,0 kpc dalam satu putaran penuh (Δθ = 2π rad). Maka b = ln(2)/(2π) ≈ 0,1103 dan ψ = arctan(0,1103) ≈ 6,3°, khas spiral rapat tipe Sa. Latihan: hitung ψ bila radius berlipat tiga dalam Δθ = π rad.</p>
-  <h4>Batas Cakupan</h4><p>Tidak menurunkan kestabilan gelombang kerapatan terhadap parameter Toomre Q (dibahas di Buku 26). Sumber: Binney, J. & Merrifield, M. (1998), Galactic Astronomy; de Vaucouleurs, G. (1959), Handbuch der Physik 53, 275–310.</p>
-  <h4>Keterkaitan</h4><p>Mengkuantifikasi kriteria kedua dari subbab A dan digunakan sebagai parameter pembanding di subbab C.</p>
-  <h4>Kesalahan umum</h4><p>Mengukur sudut ulir langsung dari citra galaksi miring tanpa deproyeksi terlebih dahulu, yang menimbulkan bias azimutal besar.</p>
-  </details>
-  <details>
-  <summary><h3>C. Rentang subkelas Sa, Sb, Sc, dan perluasan ke spiral lanjut Sd</h3></summary>
-  <p><strong>Catatan:</strong> Pemetaan profil komparatif lintas subkelas termasuk galaksi lokal acuan.</p>
-  <p><strong>Brief:</strong></p>
-  <h4>Tujuan</h4><p>Membandingkan parameter fisik dan morfologis utama mulai dari Sa hingga Sd menggunakan contoh galaksi lokal terverifikasi.</p>
-  <h4>Poin bahasan</h4><p>Sa (tonjolan besar, lengan halus erat, warna relatif merah, mis. NGC 4594/M104); Sb (keseimbangan tonjolan–cakram, debu nyata, mis. M31 dan Bima Sakti sebagai transisi Sbc); Sc (lengan terbuka tajam dan berbintik, mis. M101); Sd (nyaris tanpa tonjolan, lengan tidak koheren, transisi menuju Sm/Im).</p>
-  <h4>Definisi &amp; notasi</h4><p>Subkelas lanjutan Sd (diperkenalkan untuk galaksi sangat lanjut); spiral grand-design versus flocculent; indeks tahap T dari 1 (Sa) hingga 7 (Sd).</p>
-  <h4>Rumus &amp; prosedur</h4><p>Prosedur pembandingan sistematis 5 dimensi: susun tabel matriks (1) tahap T; (2) B/T khas; (3) sudut ulir ψ tipikal; (4) rasio massa gas H I / M_*; (5) indeks warna terintegrasi (B−V) setelah koreksi debu.</p>
-  <h4>Contoh &amp; latihan</h4><p>Bandingkan M31 (Sb, T=3, ψ kecil, B/T lebih tinggi) terhadap M101 (Sc, T=6, lengan bercabang lebar, daerah H II raksasa). Latihan: tempatkan galaksi baru dengan T = 7, B/T = 0,02, dan ψ = 28° ke dalam matriks perbandingan tersebut.</p>
-  <h4>Batas Cakupan</h4><p>Tidak membahas pemodelan dinamika bintang dan evolusi kimiawi disk Bima Sakti secara terperinci. Sumber: de Vaucouleurs, G. et al. (1991), RC3; Frei, Z. et al. (1996), AJ 111, 174.</p>
-  <h4>Keterkaitan</h4><p>Menyempurnakan kriteria subbab A–B dan memberi latar empiris untuk properti gas serta debu di subbab D.</p>
-  <h4>Kesalahan umum</h4><p>Mengasumsikan seluruh galaksi spiral memiliki struktur dua lengan simetris *grand-design*; sebagian besar spiral lanjut berpola *flocculent*.</p>
-  </details>
-  <details>
-  <summary><h3>D. Kandungan gas H I, debu, dan laju pembentukan bintang sepanjang Sa–Sd</h3></summary>
-  <p><strong>Catatan:</strong> Tren sistematis sifat fisis medium antarbintang dan warna di sepanjang urutan spiral normal.</p>
-  <p><strong>Brief:</strong></p>
-  <h4>Tujuan</h4><p>Menjelaskan korelasi antara tahap morfologis Sa–Sd, fraksi massa gas atom hidrogen netral, dan laju pembentukan bintang spesifik (sSFR).</p>
-  <h4>Poin bahasan</h4><p>Peningkatan sistematis rasio M_HI / L_B dari ~0,05–0,1 (Sa) hingga >0,5–1,0 (Sd–Sm); penurunan indeks warna B−V dari ~0,75 (Sa) menuju ~0,40 (Sd); hubungan laju pembentukan bintang per satuan massa bintang dengan dominasi populasi muda biru di lengan.</p>
-  <h4>Definisi &amp; notasi</h4><p>Fraksi gas H I; laju pembentukan bintang spesifik sSFR = SFR / M_* (yr⁻¹); indeks warna B−V bebas debu.</p>
-  <h4>Rumus &amp; prosedur</h4><p>Estimasi kasar fraksi gas atom: f_gas = M_HI / (M_* + 1,36 M_HI), faktor 1,36 memperhitungkan kelimpahan helium primordial. sSFR diukur dari rasio fluks Hα atau UV terhadap massa bintang inframerah.</p>
-  <h4>Contoh &amp; latihan</h4><p>Galaksi Sd dengan M_* = 2,0×10⁹ M_☉ dan M_HI = 2,5×10⁹ M_☉ memiliki f_gas ≈ 2,5 / (2,0 + 3,4) ≈ 0,46 (46%). Bandingkan dengan Sa ber-M_* = 5×10¹⁰ M_☉ dan M_HI = 3×10⁹ M_☉ (f_gas ≈ 0,06). Latihan: hitung sSFR jika SFR = 0,8 M_☉ yr⁻¹ pada galaksi Sd tersebut.</p>
-  <h4>Batas Cakupan</h4><p>Fisika terperinci hukum Schmidt–Kennicutt dan struktur awan molekul berada pada buku medium antarbintang (Buku 29–30). Sumber: Binney, J. & Merrifield, M. (1998), Galactic Astronomy; Kauffmann, G. et al. (2003a), dalam ulasan arXiv:1501.01963.</p>
-  <h4>Keterkaitan</h4><p>Menyambung perbandingan subbab C dan menjadi acuan observasional untuk bimodalitas warna Bab 13.</p>
-  <h4>Kesalahan umum</h4><p>Membandingkan massa total H I tanpa menormalisasikannya terhadap luminositas atau massa bintang galaksi.</p>
-  </details>
-  <details>
-  <summary><h3>E. Efek kemiringan inklinasi dan atenuasi debu internal pada klasifikasi</h3></summary>
-  <p><strong>Catatan:</strong> Bagaimana orientasi pandang mengubah tampilan warna, rasio sumbu, dan keterbacaan lengan spiral.</p>
-  <p><strong>Brief:</strong></p>
-  <h4>Tujuan</h4><p>Menghitung sudut inklinasi i sebuah cakram spiral dan mengoreksi pengaruh ekstingsi debu internal terhadap magnitudo tampak.</p>
-  <h4>Poin bahasan</h4><p>Pengukuran inklinasi dari rasio sumbu tampak q = b/a dengan asumsi ketebalan intrinsik q_0 ≈ 0,2; kegagalan deteksi lengan pada sudut pandang tampak sisi (i > 75°); pemadaman cahaya bintang muda biru sehingga galaksi spiral miring tampak seolah-olah lebih merah.</p>
-  <h4>Definisi &amp; notasi</h4><p>Inklinasi cakram i (0° muka penuh, 90° sisi penuh); ketebalan intrinsik cakram q_0; atenuasi debu internal A_λ(i).</p>
-  <h4>Rumus &amp; prosedur</h4><p>cos²(i) = (q² − q_0²) / (1 − q_0²), berlaku untuk q ≥ q_0. Dalam sistem RC3 dan studi luminositas, koreksi magnitudo internal sering dimodelkan sebagai Δm_int = γ log10(a/b), dengan γ bergantung pita panjang gelombang (lebih besar di pita B daripada K).</p>
-  <h4>Contoh &amp; latihan</h4><p>Galaksi spiral dengan q = b/a = 0,50 dan q_0 = 0,20 memiliki cos²(i) = (0,25 − 0,04)/(1 − 0,04) = 0,2188, sehingga i ≈ 62,1°. Jika γ_B = 1,0, koreksi debu ≈ 1,0 × log10(2) ≈ 0,30 mag. Latihan: hitung inklinasi apabila q = 0,30 dan evaluasi bahaya klasifikasi spiral tampak sisi.</p>
-  <h4>Batas Cakupan</h4><p>Tidak menurunkan transfer radiatif Monte Carlo butir debu tiga dimensi di cakram. Sumber: de Vaucouleurs, G. et al. (1991), RC3; Tully, R. B. & Fisher, J. R. (1977), A&A 54, 661.</p>
-  <h4>Keterkaitan</h4><p>Menutup Bab 4 dan menjadi syarat koreksi wajib sebelum memakai Tully–Fisher di Bab 16 maupun analisis diagram warna Bab 13.</p>
-  <h4>Kesalahan umum</h4><p>Memakai rumus cos(i) = b/a secara naif untuk galaksi tebal; untuk i tinggi hal ini melebih-lebihkan inklinasi hingga mendekati 90° lebih cepat.</p>
+  <summary><h3>E. Bukti Klasifikasi Spheroidal (Sph) sebagai Ujung Bawah Urutan S0</h3></summary>
+  <p><strong>Brief:</strong> Menyajikan dasar fotometrik dan empiris yang menempatkan galaksi kerdil spheroidal (Sph/dE) sebagai kelanjutan tanpa-bulge dari piringan S0.</p>
+  <h4>Tujuan</h4><p>Pembaca mampu menjelaskan kontinuitas hubungan (M_V, μ_e) dan profil indeks Sérsic antara piringan S0 dan galaksi Sph.</p>
+  <h4>Poin bahasan</h4><p>Argumen Kormendy &amp; Bender (2012): diskontinuitas tajam antara eliptikal sejati (E) dan spheroidal (Sph) pada diagram (M_V, μ_e), namun terdapat kontinuitas mulus antara sifat fotometrik piringan S0 (ketika B/T → 0) dengan galaksi Sph; peranan indeks Sérsic rendah (n ≈ 0,8-1,5) yang identik dengan piringan eksponensial.</p>
+  <h4>Definisi &amp; notasi</h4><p>M_V (magnitudo mutlak pita V); μ_e (kecerahan permukaan efektif V mag arcsec^-2); indeks Sérsic n; B/T → 0.</p>
+  <h4>Rumus &amp; prosedur</h4><p>Plotkan data galaksi E, bulge S0, piringan S0, dan Sph secara terpisah pada bidang parameter (M_V, μ_e) dan (M_V, R_e); amati apakah titik Sph menyambung mulus ke sebaran piringan S0 atau ke eliptikal raksasa.</p>
+  <h4>Contoh &amp; latihan</h4><p>Contoh: Pada M_V ≈ -16, sebuah galaksi Sph khas memiliki profil mendekati eksponensial (n ≈ 1,0) dan μ_e ≈ 23 V mag arcsec^-2, mengikuti tren redup piringan S0 ke luminositas rendah. Latihan: Jelaskan mengapa penamaan lama 'dwarf elliptical' (dE) bagi sistem seperti NGC 205 dinilai menyesatkan oleh Kormendy &amp; Bender (2012).</p>
+  <h4>Batas Cakupan</h4><p>Tidak membahas detail sejarah kehilangan gas akibat angin supernova atau pasang surut gugus pada galaksi Sph (milik Buku 27).</p>
+  <h4>Keterkaitan</h4><p>Menutup Bab 3 dengan mengaitkan kembali eliptikal kerdil di Bab 2E ke piringan tak berlengan di akhir urutan paralel S0.</p>
+  <h4>Kesalahan umum</h4><p>Menganggap galaksi Sph merupakan versi mini yang identik secara struktur dari galaksi eliptikal raksasa (gE).</p>
+  <p><strong>Sumber:</strong> Kormendy, J. &amp; Bender, R. (2012), ApJS, 198, 2; Kormendy, J. &amp; Freeman, K. C. (2014), ApJ, 784, 34.</p>
   </details>
 </details>
 
 <details>
-<summary><h2>Bab 5: Galaksi Spiral Berbatang (SBa–SBd) dan Struktur Cincin</h2></summary>
-<p><strong>Catatan:</strong> Bab ini mengupas secara khusus morfologi batang pusat, cabang SB dalam diagram Hubble, transisi SAB, cincin resonansi, serta perbedaan deteksi batang di pita optik dan inframerah dekat.</p>
+<summary><h2>Bab 4: Galaksi Spiral Normal (Sa-Sd): Bulge, Lengan, dan Struktur Piringan</h2></summary>
+<p><strong>Catatan:</strong> Bab ini menguraikan klasifikasi halus galaksi spiral tak berbatang (SA) berdasarkan hukum piringan eksponensial, rasio bulge-to-total, sifat lengan spiral, dan ekstensi late-type.</p>
   <details>
-  <summary><h3>A. Morfologi batang pusat dan parameterisasi rasio panjang batang</h3></summary>
-  <p><strong>Catatan:</strong> Definisi operasional batang bintang serta metode kuantifikasi ukuran dan kekuatannya.</p>
-  <p><strong>Brief:</strong></p>
-  <h4>Tujuan</h4><p>Mengukur panjang, eliptisitas maksimum, dan kekuatan fotometrik batang bintang dalam galaksi spiral berbatang.</p>
-  <h4>Poin bahasan</h4><p>Ciri visual batang bintang memanjang lurus melewati nukleus; rasio panjang batang R_bar terhadap radius isofotal R_25 atau panjang skala cakram h; profil kecerahan permukaan datar (*flat*) pada batang awal versus eksponensial pada batang lanjut.</p>
-  <h4>Definisi &amp; notasi</h4><p>Rasio panjang batang R_bar / R_25; eliptisitas puncak batang ε_max; indeks kekuatan batang A_2 (amplitudo Fourier m = 2).</p>
-  <h4>Rumus &amp; prosedur</h4><p>Dekomposisi Fourier intensitas azimutal pada radius R: I(R, θ) = A_0(R) + Σ A_m(R) cos[m(θ − φ_m(R))]. Batang kuat umumnya menunjukkan puncak rasio A_2 / A_0 > 0,4 disertai fase φ_2(R) hampir konstan di sepanjang batang.</p>
-  <h4>Contoh &amp; latihan</h4><p>Sebuah galaksi SBb dengan R_25 = 120″ memiliki puncak ε_max = 0,62 di R = 36″ dengan fase PA tetap 15°; maka R_bar / R_25 = 0,30, menandakan batang berukuran menengah. Latihan: bedakan batang murni dari lengan spiral berdasarkan kestabilan sudut fase φ_2(R).</p>
-  <h4>Batas Cakupan</h4><p>Tidak menurunkan persamaan dinamika pembentukan instabilitas batang dari halo materi gelap (cakupan Buku 26). Sumber: de Vaucouleurs, G. et al. (1991), RC3; Binney, J. & Merrifield, M. (1998), Galactic Astronomy.</p>
-  <h4>Keterkaitan</h4><p>Menyambung geometri lengan spiral Bab 4 dan mendasari pembagian subkelas SBa–SBd pada subbab B.</p>
-  <h4>Kesalahan umum</h4><p>Menyamakan pita bintang eliptis nuklear akibat inklinasi proyeksi cakram sebagai batang bintang sejati.</p>
+  <summary><h3>A. Tiga Kriteria Klasik Hubble untuk Spiral (Rasio B/T, Keterbukaan Lengan, Resolusi Knot)</h3></summary>
+  <p><strong>Brief:</strong> Merumuskan tiga indikator visual utama yang membedakan kelas Sa, Sb, Sc, hingga Sd beserta sudut gulung (pitch angle) lengan spiral.</p>
+  <h4>Tujuan</h4><p>Pembaca mampu menentukan kelas spiral dari kombinasi rasio B/T, sudut pitch ψ, dan derajat resolusi daerah H II.</p>
+  <h4>Poin bahasan</h4><p>Tiga sumbu klasifikasi klasik: (1) ukuran relatif bulge (Sa: B/T ~0,3-0,5; Sb: ~0,15-0,3; Sc: <0,15; Sd: ~0), (2) keterbukaan lengan melalui pitch angle ψ (Sa: ~5°-10°; Sb: ~10°-20°; Sc/Sd: ~20°-35°), dan (3) tingkat fragmentasi/resolusi knot bintang muda dan nebula emisi; kasus ketidakkonsistenan antar-kriteria di alam nyata.</p>
+  <h4>Definisi &amp; notasi</h4><p>Pitch angle ψ dengan r(θ) = r_0 exp(θ tan ψ) untuk spiral logaritmik; rasio B/T; resolusi knot H II.</p>
+  <h4>Rumus &amp; prosedur</h4><p>Ukur perubahan radius lengan r(θ) pada citra yang sudah dideproyeksikan (face-on); hitung tan ψ = (1/r)(dr/dθ) dalam derajat; bandingkan ψ dengan estimasi B/T serta kerapatan knot H II untuk menetapkan kelas akhir.</p>
+  <h4>Contoh &amp; latihan</h4><p>Contoh: Lengan spiral logaritmik yang radiusnya berlipat ganda (r/r_0 = 2) setiap setengah putaran (θ = π rad) memiliki tan ψ = ln(2)/π ≈ 0,221, sehingga ψ ≈ 12,4° (tipikal kelas Sa/Sb awal). Latihan: Hitung sudut pitch ψ untuk lengan spiral yang radiusnya bertambah faktor 3 dalam satu putaran penuh (θ = 2π rad).</p>
+  <h4>Batas Cakupan</h4><p>Tidak membahas penurunan dinamika gelombang densitas Lin-Shu yang menjelaskan asal sudut pitch (milik Buku 26).</p>
+  <h4>Keterkaitan</h4><p>Melanjutkan definisi dasar Hubble 1926 (Bab 1B) dan membedakan spiral normal dari spiral berbatang (Bab 5).</p>
+  <h4>Kesalahan umum</h4><p>Mengasumsikan ketiga kriteria Hubble selalu selaras 100%; di alam terdapat galaksi dengan bulge besar tetapi lengan terbuka, atau bulge kecil dengan lengan rapat.</p>
+  <p><strong>Sumber:</strong> Hubble, E. P. (1926), ApJ, 64, 321-369; Kennicutt, R. C. (1981), AJ, 86, 1847; Binney, J. &amp; Merrifield, M. (1998), Galactic Astronomy.</p>
   </details>
   <details>
-  <summary><h3>B. Subkelas SBa–SBd dan keberadaan famili transisi SAB</h3></summary>
-  <p><strong>Catatan:</strong> Kontinuitas morfologis dari galaksi tak berbatang (SA) melalui batang lemah (SAB) ke batang kuat (SB).</p>
-  <p><strong>Brief:</strong></p>
-  <h4>Tujuan</h4><p>Membedakan subkelas SBa, SBb, SBc, dan SBd serta mengidentifikasi famili perantara SAB dalam klasifikasi galaksi.</p>
-  <h4>Poin bahasan</h4><p>SBa (tonjolan terang, batang halus, lengan rapat hampir melingkar); SBb (batang tajam dengan jalur debu lurus, lengan terbuka sedang); SBc (batang ramping berbintik muda, lengan longgar); SBd (batang asimetris bergeser dari pusat fotometrik); famili SAB sebagai jembatan kontinu.</p>
-  <h4>Definisi &amp; notasi</h4><p>Famili SA (tanpa batang); famili SAB (batang lemah/transisi); famili SB (batang kuat); batang ofset pada SBd/SBm.</p>
-  <h4>Rumus &amp; prosedur</h4><p>Aturan pemetaan famili berdasarkan eliptisitas maksimum batang deproyeksi ε_bar atau indeks kekuatan batang Q_b: SA jika Q_b < 0,1; SAB jika 0,1 ≤ Q_b ≤ 0,3; SB jika Q_b > 0,3.</p>
-  <h4>Contoh &amp; latihan</h4><p>NGC 1300 adalah prototipe klasik SBb(rs)bc dengan batang tegas dan jalur debu berujung pada pangkal dua lengan utama, sedangkan M101 sering diklasifikasi sebagai SAB(rs)cd. Latihan: tentukan famili tiga galaksi dengan Q_b = 0,04, 0,21, dan 0,48.</p>
-  <h4>Batas Cakupan</h4><p>Tidak membahas simulasi pertukaran momentum sudut antara batang dan halo materi gelap. Sumber: de Vaucouleurs, G. (1959), Handbuch der Physik 53, 275–310; Willett, K. W. et al. (2013), MNRAS 435, 2835.</p>
-  <h4>Keterkaitan</h4><p>Memperluas subbab A dan menjadi dasar untuk memahami asosiasi cincin resonansi pada subbab C.</p>
-  <h4>Kesalahan umum</h4><p>Menganggap cabang SA dan SB sebagai dua spesies terpisah yang tidak memiliki bentuk perantara; data inframerah menunjukkan distribusi kekuatan batang bersifat kontinu.</p>
+  <summary><h3>B. Hukum Piringan Eksponensial (Freeman 1970) dan Skala Panjang R_d</h3></summary>
+  <p><strong>Brief:</strong> Menguraikan hukum profil radial eksponensial bagi piringan galaksi spiral dan temuan statistik kecerahan permukaan pusat Freeman.</p>
+  <h4>Tujuan</h4><p>Pembaca mampu menghitung skala panjang R_d serta kecerahan permukaan pusat μ_0 dari kurva cahaya piringan spiral.</p>
+  <h4>Poin bahasan</h4><p>Hukum Freeman (1970): I(R) = I_0 exp(-R/R_d), atau dalam magnitudo μ(R) = μ_0 + 1,0857 (R/R_d); nilai khas kecerahan permukaan pusat piringan spiral terang μ_0 ≈ 21,65 ± 0,30 B mag arcsec^-2 (hukum Freeman) beserta koreksi modern adanya populasi LSB; klasifikasi pemotongan luar piringan Tipe I (murni eksponensial), Tipe II (down-bending), dan Tipe III (up-bending).</p>
+  <h4>Definisi &amp; notasi</h4><p>I_0 (intensitas pusat piringan); μ_0 (mag arcsec^-2); skala panjang R_d (kpc atau arcsec); kecerahan total L_disk = 2π I_0 R_d^2.</p>
+  <h4>Rumus &amp; prosedur</h4><p>Ambil bagian linier dari plot μ(R) terhadap R di luar dominasi bulge; hitung kemiringan s = dμ/dR sehingga R_d = 1,0857 / s; periksa apakah profil luar mengalami patahan ke bawah (truncation Tipe II) atau ke atas (anti-truncation Tipe III).</p>
+  <h4>Contoh &amp; latihan</h4><p>Contoh: Jika sebuah piringan spiral memiliki μ(R) yang meredup 1,0857 mag setiap 3,2 kpc, maka skala panjang piringannya adalah R_d = 3,2 kpc. Dengan μ_0 = 21,65 mag arcsec^-2, kecerahan pada R = 2 R_d adalah μ = 23,82 mag arcsec^-2. Latihan: Tunjukkan bahwa fluks total piringan eksponensial hingga tak terhingga sama dengan 2π I_0 R_d^2 dan 50% fluks berada dalam R_e ≈ 1,678 R_d.</p>
+  <h4>Batas Cakupan</h4><p>Tidak membahas asal-usul momentum sudut dari halo materi gelap yang menentukan R_d (milik Buku 27).</p>
+  <h4>Keterkaitan</h4><p>Menjadi bagian dasar profil piringan pada S0 (Bab 3B) dan dekomposisi 2D penuh pada Bab 8E.</p>
+  <h4>Kesalahan umum</h4><p>Menyamakan skala panjang R_d dengan radius efektif R_e; untuk profil eksponensial, R_e ≈ 1,678 R_d.</p>
+  <p><strong>Sumber:</strong> Freeman, K. C. (1970), ApJ, 160, 811; Pohlen, M. &amp; Trujillo, I. (2006), A&amp;A, 454, 759.</p>
   </details>
   <details>
-  <summary><h3>C. Kait morfologis resonansi Lindblad dengan lokasi cincin dan ujung batang</h3></summary>
-  <p><strong>Catatan:</strong> Pemetaan posisi relatif cincin nuklear, cincin dalam, dan cincin luar terhadap panjang batang.</p>
-  <p><strong>Brief:</strong></p>
-  <h4>Tujuan</h4><p>Mengaitkan secara kualitatif dan geometris lokasi cincin nuklear, dalam, dan luar terhadap radius resonansi Lindblad batin (ILR), korotasi (CR), dan luar (OLR).</p>
-  <h4>Poin bahasan</h4><p>Rasio radius cincin terhadap panjang batang: cincin nuklear (di dekat ILR, r_n/R_bar ~ 0,1–0,2); cincin dalam (mengelilingi ujung batang, r_in/R_bar ≈ 1,0–1,2); cincin luar (dekat OLR, R_out/R_bar ≈ 2,0–2,4).</p>
-  <h4>Definisi &amp; notasi</h4><p>Frekuensi sudut batang Ω_p; frekuensi episiklik κ; syarat resonansi ILR (Ω − κ/2 = Ω_p), korotasi CR (Ω = Ω_p), dan OLR (Ω + κ/2 = Ω_p).</p>
-  <h4>Rumus &amp; prosedur</h4><p>Untuk kurva rotasi datar (V = konstan, sehingga Ω = V/R dan κ = √2 Ω): rasio teoretis radius OLR terhadap CR adalah R_OLR / R_CR = 1 + √2/2 ≈ 1,71. Bila batang berakhir pada R_bar ≈ R_CR/1,2 (batang cepat), maka R_OLR / R_bar ≈ 2,05.</p>
-  <h4>Contoh &amp; latihan</h4><p>Pada galaksi berbatang dengan panjang batang terukur R_bar = 4,0 kpc, prediksi sederhana menempatkan cincin dalam di sekitar 4,0–4,8 kpc dan cincin luar di dekat 8,2 kpc. Latihan: evaluasi apakah sebuah cincin pada radius 1,8 kpc di galaksi yang sama lebih mungkin merupakan cincin nuklear/ILR atau OLR.</p>
-  <h4>Batas Cakupan</h4><p>Tidak menurunkan persamaan gerak linier episiklik maupun perhitungan torsi gravitasi batang secara penuh (cakupan Buku 26). Sumber: de Vaucouleurs, G. et al. (1991), RC3; Binney, J. & Merrifield, M. (1998), Galactic Astronomy.</p>
-  <h4>Keterkaitan</h4><p>Menyambung geometri SBb subbab B dan langsung menjelaskan notasi cincin (r), (s), dan (R) di subbab D dan Bab 7.</p>
-  <h4>Kesalahan umum</h4><p>Menyangka cincin bintang luar (R) selalu terbentuk akibat tabrakan galaksi *head-on*; mayoritas cincin luar di SB berasal dari resonansi batang.</p>
+  <summary><h3>C. Dekomposisi Bulge-Piringan (Classical Bulge vs Pseudobulge)</h3></summary>
+  <p><strong>Brief:</strong> Membedakan dua kategori struktural bulge pada pusat galaksi spiral berdasarkan profil Sérsic dan morfologi internalnya.</p>
+  <h4>Tujuan</h4><p>Pembaca mampu membedakan classical bulge dan pseudobulge menggunakan indeks Sérsic, bentuk kontur, serta fitur sub-struktur nuklear.</p>
+  <h4>Poin bahasan</h4><p>Classical bulge: menyerupai eliptikal kecil (indeks Sérsic n ≥ 2, dominan bintang tua, sedikit gas/pembentukan bintang); Pseudobulge (Kormendy &amp; Kennicutt 2004): terbentuk secara sekuler melalui piringan (indeks Sérsic n < 2, lebih pipih, sering memuat lengan spiral nuklear, cincin nuklear, atau batang kecil).</p>
+  <h4>Definisi &amp; notasi</h4><p>Indeks Sérsic bulge n_b; ambang empiris n_b = 2 (Fisher &amp; Drory 2008); rasio B/T; warna optik inti.</p>
+  <h4>Rumus &amp; prosedur</h4><p>Jalankan dekomposisi Sérsic(bulge) + eksponensial(disk); evaluasi apakah n_b > 2 atau n_b < 2; konfirmasi silang menggunakan keberadaan lengan spiral/debu nuklear pada citra resolusi tinggi.</p>
+  <h4>Contoh &amp; latihan</h4><p>Contoh: Galaksi spiral M31 didominasi classical bulge dengan n_b ≈ 2,2-3, sedangkan galaksi late-type seperti NGC 4565 atau M101 sering menampakkan pseudobulge (n_b ≈ 1,0-1,6) yang relatif pipih. Latihan: Mengapa menggunakan indeks Sérsic tunggal n_b = 2 sebagai pemisah mutlak memiliki zona tumpang tindih pada bulge campuran?</p>
+  <h4>Batas Cakupan</h4><p>Tidak membahas detail instabilitas batang yang membentuk pseudobulge secara dinamis (milik Buku 26 dan Buku 27).</p>
+  <h4>Keterkaitan</h4><p>Melengkapi parameter profil Sérsic (Bab 2C) dan menjadi input penting bagi klasifikasi batang/lensa pada Bab 5E.</p>
+  <h4>Kesalahan umum</h4><p>Menganggap semua tonjolan cahaya terang di pusat galaksi spiral adalah classical bulge yang identik secara sifat dengan galaksi eliptikal.</p>
+  <p><strong>Sumber:</strong> Kormendy, J. &amp; Kennicutt, R. C. (2004), ARA&amp;A, 42, 603-683; Fisher, D. B. &amp; Drory, N. (2008), AJ, 136, 773.</p>
   </details>
   <details>
-  <summary><h3>D. Varietas cincin dalam (r), spiral berbentuk S (s), dan cincin luar (R)</h3></summary>
-  <p><strong>Catatan:</strong> Pengodean morfologis struktur transisi antara ujung batang dan pangkal lengan spiral.</p>
-  <p><strong>Brief:</strong></p>
-  <h4>Tujuan</h4><p>Mengklasifikasi varietas cincin dalam murni (r), pseudo-cincin dalam (rs), lengan langsung (s), dan cincin luar (R) serta (R').</p>
-  <h4>Poin bahasan</h4><p>Varietas (r): lengan keluar tangensial dari cincin tertutup lengkap di sekeliling batang; varietas (s): lengan melengkung langsung dari ujung batang tanpa cincin; varietas (rs): cincin sebagian atau tidak tertutup; cincin luar (R) tertutup versus pseudo-cincin (R') dari lengan yang melilit kembali.</p>
-  <h4>Definisi &amp; notasi</h4><p>Kode varietas de Vaucouleurs: (r), (rs), (s); kode cincin luar: (R), (R'), (R_1), (R_2).</p>
-  <h4>Rumus &amp; prosedur</h4><p>Aturan pembacaan notasi gabungan: [cincin luar]S[famili]([varietas])[tahap]. Contoh: (R)SB(r)a berarti galaksi spiral berbatang kuat tahap awal yang memiliki cincin luar tertutup serta cincin dalam tertutup.</p>
-  <h4>Contoh &amp; latihan</h4><p>NGC 1433 merupakan prototipe terkenal (R')SB(r)ab dengan cincin dalam jelas melingkari batang dan lengan luar yang hampir membentuk cincin luar. Latihan: uraikan seluruh elemen morfologis dari kode (R)SAB(rs)b.</p>
-  <h4>Batas Cakupan</h4><p>Tidak membahas katalog lengkap cincin kolisional (*collisional ring galaxies*) seperti Galaksi Cartwheel. Sumber: de Vaucouleurs, G. et al. (1991), RC3 (kode klasifikasi Buta); Buta dalam dokumentasi HEASARC RC3.</p>
-  <h4>Keterkaitan</h4><p>Menjembatani struktur batang Bab 5 ke notasi tiga dimensi penuh RC3 pada Bab 7.</p>
-  <h4>Kesalahan umum</h4><p>Menukar simbol (r) huruf kecil (cincin dalam) dengan (R) huruf besar (cincin luar) dalam penulisan kode morfologis.</p>
+  <summary><h3>D. Kelas Lengan Spiral: Grand-Design, Flocculent, dan Multi-Arm (Elmegreen &amp; Elmegreen 1982)</h3></summary>
+  <p><strong>Brief:</strong> Mengklasifikasikan struktur global pola lengan spiral di luar sekadar sudut gulung Hubble.</p>
+  <h4>Tujuan</h4><p>Pembaca mampu membedakan galaksi spiral grand-design, flocculent, dan multi-arm berdasarkan simetri, kelanjutan, serta jumlah lengan.</p>
+  <h4>Poin bahasan</h4><p>Skala lengan Elmegreen &amp; Elmegreen (1982, 1987) AC 1-12: Flocculent (AC 1-3: potongan lengan pendek tak teratur, banyak fragmen); Multi-arm (AC 4-8: lebih dari dua lengan utama atau cabang bercabang); Grand-design (AC 9-12: dua lengan panjang simetris kontinu dari dalam hingga tepi luar piringan, contoh klasik M51 dan M81).</p>
+  <h4>Definisi &amp; notasi</h4><p>Kelas lengan AC 1-12 (Arm Class); fraksi energi harmonik m = 2 (A_2) dari transformasi Fourier azimutal; koherensi lengan.</p>
+  <h4>Rumus &amp; prosedur</h4><p>Lakukan deproyeksi citra ke orientasi face-on; hitung spektrum daya Fourier azimutal Σ_m |A_m|^2; bandingkan dominasi mode m = 2 (tinggi pada grand-design) terhadap mode orde tinggi m ≥ 3 (multi-arm/flocculent).</p>
+  <h4>Contoh &amp; latihan</h4><p>Contoh: Galaksi M51 (NGC 5194) tergolong AC 12 (grand-design ekstrem) karena dua lengan simetrisnya membentang lebih dari satu putaran penuh, sedangkan NGC 2841 tergolong flocculent (AC 3). Latihan: Kelompokkan tiga citra hipotetis galaksi spiral jika rasio amplitudo mode A_2/A_0 masing-masing adalah 0,65, 0,25, dan 0,08.</p>
+  <h4>Batas Cakupan</h4><p>Tidak membahas detail teori swing amplification dan perambatan gelombang densitas (milik Buku 26).</p>
+  <h4>Keterkaitan</h4><p>Melengkapi kriteria keterbukaan lengan Hubble (Subbab 4A) dan dipakai langsung pada analisis Fourier batang di Bab 5D.</p>
+  <h4>Kesalahan umum</h4><p>Menganggap semua galaksi grand-design merupakan spiral kelas Sa/Sb dan semua flocculent pasti kelas Sc/Sd; kelas lengan tidak identik dengan tahap Hubble.</p>
+  <p><strong>Sumber:</strong> Elmegreen, D. M. &amp; Elmegreen, B. G. (1982), MNRAS, 201, 1021; Elmegreen, D. M. &amp; Elmegreen, B. G. (1987), ApJ, 314, 3.</p>
   </details>
   <details>
-  <summary><h3>E. Fraksi galaksi berbatang di pita optik dibandingkan inframerah dekat</h3></summary>
-  <p><strong>Catatan:</strong> Dampak debu dan bintang muda terhadap bias deteksi batang pada survei fotografi klasik.</p>
-  <p><strong>Brief:</strong></p>
-  <h4>Tujuan</h4><p>Menjelaskan mengapa fraksi galaksi spiral yang diklasifikasi berbatang meningkat tajam dari citra optik biru menuju inframerah dekat (1,6–2,2 μm).</p>
-  <h4>Poin bahasan</h4><p>Aturan visual klasik (pita B) hanya mendeteksi sekitar 30–40% spiral sebagai SB kuat (atau ~50–60% bila memasukkan SAB); pengamatan inframerah dekat (H, K) menembus selubung debu dan melacak populasi bintang tua dominan massa sehingga fraksi batang melonjak menjadi ~65–70%; variasi fraksi batang terhadap tahap Hubble.</p>
-  <h4>Definisi &amp; notasi</h4><p>Fraksi batang f_bar; pita optik B (λ ≈ 440 nm); pita inframerah dekat K (λ ≈ 2,2 μm); ekstingsi debu relatif A_K / A_V ≈ 0,11.</p>
-  <h4>Rumus &amp; prosedur</h4><p>Perhitungan selang kepercayaan binomial fraksi batang teramati: f_bar = N_bar / N_total dengan simpangan baku σ_f = √[f_bar(1 − f_bar)/N_total].</p>
-  <h4>Contoh &amp; latihan</h4><p>Dari sampel N = 200 galaksi spiral lokal, citra pita B menemukan 76 berbatang (f_bar = 38,0% ± 3,4%), sedangkan citra pita K mengungkap 136 berbatang (f_bar = 68,0% ± 3,3%). Latihan: hitung selisih signifikansi statistik z-score antara kedua proporsi tersebut.</p>
-  <h4>Batas Cakupan</h4><p>Tidak membahas pemodelan spektral sintesis populasi untuk emisi debu PAH di inframerah menengah. Sumber: Binney, J. & Merrifield, M. (1998), Galactic Astronomy; Willett, K. W. et al. (2013), MNRAS 435, 2835.</p>
-  <h4>Keterkaitan</h4><p>Menyambung varietas SAB di subbab B dan relevan untuk interpretasi perubahan morfologi redshift tinggi dengan JWST pada Bab 18.</p>
-  <h4>Kesalahan umum</h4><p>Menyimpulkan bahwa galaksi spiral tanpa batang di foto optik biru tidak memiliki potensi batang struktural pada distribusi massa bintang tuanya.</p>
-  </details>
-  <details>
-  <summary><h3>F. Pseudobulge dan penebalan nuklear pada sistem berbatang</h3></summary>
-  <p><strong>Catatan:</strong> Pembedaan morfologis antara tonjolan klasik sferoidal dan tonjolan cakram (pseudobulge).</p>
-  <p><strong>Brief:</strong></p>
-  <h4>Tujuan</h4><p>Membedakan ciri morfologis dan profil fotometrik antara tonjolan klasik dan pseudobulge yang berasosiasi dengan batang.</p>
-  <h4>Poin bahasan</h4><p>Tonjolan klasik: profil Sérsic n > 2 (sering ~3–4), tampak mulus membulat, populasi bintang tua; pseudobulge: profil Sérsic n < 2 (mirip cakram), tampak bertekstur spiral nuklear atau bentuk kacang (*boxy/peanut*), kerap menunjukkan pembentukan bintang aktif.</p>
-  <h4>Definisi &amp; notasi</h4><p>Tonjolan klasik (classical bulge); pseudobulge; bentuk kacang (*boxy/peanut bulge*) bila tampak sisi; indeks Sérsic tonjolan n_b.</p>
-  <h4>Rumus &amp; prosedur</h4><p>Kriteria fotometrik pemisahan kasar dua kelas tonjolan (dengan ketidakpastian tumpang tindih): apabila n_b < 2,0 dan eliptisitas mendekati cakram luar, cenderung pseudobulge; apabila n_b > 2,5 dan lebih bundar daripada cakram, cenderung tonjolan klasik.</p>
-  <h4>Contoh &amp; latihan</h4><p>Sebuah spiral SBb memiliki hasil dekomposisi tonjolan n_b = 1,35, ε_b = 0,48 (cakram ε_d = 0,52), dan cincin pembentuk bintang nuklear — ciri kuat pseudobulge. Latihan: evaluasi dua kandidat tonjolan dengan n_b = 3,4 (halus, merah) dan n_b = 1,5 (memiliki lengan kecil).</p>
-  <h4>Batas Cakupan</h4><p>Tidak menurunkan instabilitas tekukan (*buckling instability*) tiga dimensi pembentuk tonjolan kacang (cakupan Buku 26). Sumber: Graham, A. W. & Driver, S. P. (2005), arXiv:astro-ph/0503176; Graham, A. & Worley, C. (2008), MNRAS 388, 1708–1728.</p>
-  <h4>Keterkaitan</h4><p>Menutup Bab 5 dan menyiapkan fondasi untuk dekomposisi Sérsic dua komponen pada Bab 9–10.</p>
-  <h4>Kesalahan umum</h4><p>Menganggap seluruh tonjolan pusat di galaksi spiral adalah miniatur galaksi eliptis sejati.</p>
+  <summary><h3>E. Perpanjangan Kelas Late-Type: Sdm, Sm, dan Galaksi Bulgeless</h3></summary>
+  <p><strong>Brief:</strong> Menguraikan ujung paling akhir urutan spiral di mana bulge menghilang dan simetri rotasional mulai memudar menuju irreguler.</p>
+  <h4>Tujuan</h4><p>Pembaca mampu mengidentifikasi transisi morfologis dari Sd menuju Sdm, Sm, dan bulgeless disk.</p>
+  <h4>Poin bahasan</h4><p>Ciri kelas Sd (bulge hampir nol, lengan terbuka lebar, knot H II mendominasi); transisi Sdm (lengan sangat asimetris, kadang hanya satu lengan dominan); Sm (tipe Magellanic spiral dengan sedikit sisa pola spiral dan kemungkinan batang tak simetris off-center); konsekuensi ketiadaan bulge (B/T ≈ 0) pada pemisahan Sdm/Sm dari Im.</p>
+  <h4>Definisi &amp; notasi</h4><p>Kelas Sd, Sdm, Sm; indeks tahap T = 7 (Sd), 8 (Sdm), 9 (Sm); rasio B/T ≈ 0.</p>
+  <h4>Rumus &amp; prosedur</h4><p>Nilai simetri 180° (asimetri A) dan rasio B/T pada galaksi late-type; bedakan Sm dari Im berdasarkan keberadaan satu struktur lengan utama yang masih bisa diikuti secara kontinu.</p>
+  <h4>Contoh &amp; latihan</h4><p>Contoh: Galaksi M101 (NGC 5457) merupakan SAB(rs)cd (T = 6) yang masih memiliki beberapa lengan tegas namun inti sangat kecil, sedangkan Awan Magellan Besar (LMC) diklasifikasikan SB(s)m (T = 9) karena batangnya bergeser dari pusat fotometrik piringan. Latihan: Susun daftar periksa 4 poin untuk memisahkan galaksi kelas Sd dari Sm pada citra pita g.</p>
+  <h4>Batas Cakupan</h4><p>Tidak membahas batas massa halo atau mekanisme pembentukan galaksi tanpa bulge dalam simulasi kosmologis (milik Buku 27).</p>
+  <h4>Keterkaitan</h4><p>Menutup Bab 4 dan menjadi jembatan alami menuju galaksi irreguler tipe Magellanic (Im) pada Bab 6B.</p>
+  <h4>Kesalahan umum</h4><p>Menganggap tidak adanya bulge berarti galaksi kehilangan piringan rotasi; galaksi bulgeless tetap dapat memiliki piringan tipis yang stabil dan berotasi teratur.</p>
+  <p><strong>Sumber:</strong> de Vaucouleurs, G. et al. (1991), RC3; Kormendy, J. et al. (2010), ApJ, 723, 54.</p>
   </details>
 </details>
 
 <details>
-<summary><h2>Bab 6: Galaksi Tak Beraturan (Irr I, Irr II) dan Sistem Kerdil</h2></summary>
-<p><strong>Catatan:</strong> Bab ini memetakan galaksi di luar cabang reguler garpu tala Hubble, mulai dari sistem tak beraturan hingga berbagai famili galaksi kerdil yang mendominasi populasi jumlah di alam semesta.</p>
+<summary><h2>Bab 5: Galaksi Spiral Berbatang (SBa-SBd) dan Struktur Resonansi</h2></summary>
+<p><strong>Catatan:</strong> Bab ini mengkhususkan diri pada morfologi galaksi spiral berbatang (SB dan SAB), struktur cincin/lensa yang menyertainya, serta pengukuran kuantitatif kekuatan batang.</p>
   <details>
-  <summary><h3>A. Klasifikasi Irr I tipe Magellan dan Irr II peculiar</h3></summary>
-  <p><strong>Catatan:</strong> Perbedaan struktural mendasar antara galaksi tak beraturan kaya gas muda dan sistem terganggu.</p>
-  <p><strong>Brief:</strong></p>
-  <h4>Tujuan</h4><p>Membedakan galaksi Irr I (Im) yang didominasi daerah H II biru muda dari Irr II (IO) yang tampak terganggu oleh interaksi atau debu acak.</p>
-  <h4>Poin bahasan</h4><p>Irr I / Im: tidak memiliki simetri rotasi klasik maupun nukleus terang, namun dapat diurai menjadi bintang biru muda dan daerah H II; Irr II / IO: struktur kacaunya tidak terurai menjadi bintang superraksasa biasa, sering ditandai filamen debu gelap dan ekor pasang surut (mis. M82).</p>
-  <h4>Definisi &amp; notasi</h4><p>Irr I / Sm / Im (tipe Magellan); Irr II / IO (amorf/terganggu); galaksi *peculiar* (Pec).</p>
-  <h4>Rumus &amp; prosedur</h4><p>Kriteria pemisahan observasional: (1) uji keberadaan indeks warna sangat biru (B−V ≤ 0,4) dan emisi Hα tersebar merata (Irr I); (2) uji pita serapan debu tak beraturan, ekor pasang surut, dan asimetri tinggi A > 0,35 (Irr II / interaksi).</p>
-  <h4>Contoh &amp; latihan</h4><p>NGC 4449 merupakan prototipe historis Irr I (IBm) yang kaya daerah pembentukan bintang biru, sedangkan M82 memperlihatkan filamen debu dan aliran keluar yang secara klasik menempatkannya dekat Irr II. Latihan: klasifikasikan galaksi tak teratur dengan B−V = 0,85, warna merah tak merata, dan jembatan materi menuju tetangganya.</p>
-  <h4>Batas Cakupan</h4><p>Fisika aliran angin galaksi super (*superwind*) pada M82 dan pemodelan hidrodinamika merger tidak dibahas rinci. Sumber: Hubble, E. P. (1926), ApJ 64, 321–369; de Vaucouleurs, G. et al. (1991), RC3.</p>
-  <h4>Keterkaitan</h4><p>Menyambung ujung kanan cabang spiral Bab 4–5 dan mengantar ke taksonomi galaksi kerdil pada subbab B–C.</p>
-  <h4>Kesalahan umum</h4><p>Memasukkan seluruh galaksi yang gagal diklasifikasi sebagai E/S0/S ke dalam satu kategori tunggal tanpa membedakan galaksi muda alami (Im) dan galaksi interaksi (Pec).</p>
+  <summary><h3>A. Kriteria Morfologis Batang (Bar) pada Urutan SBa-SBd dan SAB</h3></summary>
+  <p><strong>Brief:</strong> Menjelaskan kriteria visual dan struktural pemisahan spiral normal (SA), berbatang lemah (SAB), dan berbatang kuat (SB).</p>
+  <h4>Tujuan</h4><p>Pembaca mampu membedakan keluarga SA, SAB, dan SB serta memetakan sub-tahap SBa hingga SBd pada diagram garpu tala.</p>
+  <h4>Poin bahasan</h4><p>Bentuk batang lurus memanjang yang melintasi pusat galaksi dengan lengan spiral muncul dari kedua ujung batang; gradasi dari batang kuat tegas (SB) hingga batang lemah/oval (SAB) dan tanpa batang (SA); analogi paralel tahapan SBa (bulge besar, lengan rapat), SBb (sedang), SBc (bulge kecil, lengan terbuka), hingga SBd.</p>
+  <h4>Definisi &amp; notasi</h4><p>Keluarga SA, SAB, SB; tahap SBa-SBd; rasio panjang batang terhadap radius piringan R_bar / R_25.</p>
+  <h4>Rumus &amp; prosedur</h4><p>Amati apakah isophote bagian dalam menunjukkan eliptisitas tinggi yang konstan sudut posisinya sebelum turun mendadak saat memasuki piringan luar; bedakan batang sejati dari piringan edge-on atau bulge yang sedikit miring.</p>
+  <h4>Contoh &amp; latihan</h4><p>Contoh: Galaksi NGC 1300 (SB(rs)bc) memperlihatkan batang lurus dominan yang ujungnya terhubung langsung ke dua lengan spiral utama. Latihan: Jelaskan dua ciri visual yang membedakan galaksi SAB (seperti M83) dari SA (seperti M81).</p>
+  <h4>Batas Cakupan</h4><p>Tidak membahas detail teori orbit keluarga x_1 dan x_2 di dalam potensial batang (milik Buku 26).</p>
+  <h4>Keterkaitan</h4><p>Melengkapi sistem revisi de Vaucouleurs (Subbab 1D) dan mengaitkan spiral berbatang dengan spiral normal pada Bab 4.</p>
+  <h4>Kesalahan umum</h4><p>Mengklasifikasikan semua galaksi spiral terang yang memiliki garis tengah sempit di citra edge-on sebagai SB.</p>
+  <p><strong>Sumber:</strong> de Vaucouleurs, G. (1959), Handbuch der Physik, 53, 275; Sandage, A. (1961), The Hubble Atlas of Galaxies; Buta, R. J. (2013), Planets, Stars and Stellar Systems, Vol. 6.</p>
   </details>
   <details>
-  <summary><h3>B. Galaksi kerdil eliptis (dE) dan sferoidal kerdil (dSph)</h3></summary>
-  <p><strong>Catatan:</strong> Populasi paling melimpah secara jumlah di dalam gugus galaksi dan Grup Lokal.</p>
-  <p><strong>Brief:</strong></p>
-  <h4>Tujuan</h4><p>Membedakan sifat morfologis dan rentang kecerahan permukaan antara galaksi kerdil eliptis (dE), sferoidal kerdil (dSph), dan eliptis kompak (cE).</p>
-  <h4>Poin bahasan</h4><p>dE (magnitudo mutlak −18 < M_B < −14, kecerahan permukaan pusat rendah, umum di gugus Virgo/Fornax); dSph (lebih redup lagi, M_V > −14, nyaris tanpa gas, bintang tua, mendominasi satelit Grup Lokal); cE (eliptis kompak bermassa kecil tetapi kecerahan permukaan sangat tinggi seperti M32).</p>
-  <h4>Definisi &amp; notasi</h4><p>dE (dwarf elliptical); dSph (dwarf spheroidal); cE (compact elliptical); indeks nukleasi dE,N versus tanpa nukleus dE,noN.</p>
-  <h4>Rumus &amp; prosedur</h4><p>Perhitungan luminositas mutlak dalam satuan matahari dari magnitudo mutlak: L / L_☉ = 10^(−0,4 × (M − M_☉)), dengan M_B,☉ ≈ +5,44 dan M_V,☉ ≈ +4,83.</p>
-  <h4>Contoh &amp; latihan</h4><p>Galaksi dSph khas memiliki M_V = −10,0 mag sehingga L_V ≈ 10^(−0,4 × (−14,83)) ≈ 8,6×10⁵ L_☉, jauh lebih redup dibanding dE terang (M_V = −16,5 mag, L_V ≈ 3,4×10⁸ L_☉). Latihan: hitung rasio luminositas antara dE (M_B = −16) dan eliptis raksasa (M_B = −21).</p>
-  <h4>Batas Cakupan</h4><p>Tidak membahas pemodelan dinamika rasio massa-terhadap-cahaya tinggi materi gelap pada dSph (cakupan Buku 26). Sumber: Graham, A. W. & Driver, S. P. (2005), arXiv:astro-ph/0503176; Binney, J. & Merrifield, M. (1998), Galactic Astronomy.</p>
-  <h4>Keterkaitan</h4><p>Melengkapi spektrum objek redup di luar eliptis raksasa Bab 2 dan diperbandingkan dengan dIrr pada subbab C.</p>
-  <h4>Kesalahan umum</h4><p>Menganggap dE hanyalah miniatur berskala kecil dari eliptis raksasa dengan profil Sérsic n = 4 yang sama.</p>
+  <summary><h3>B. Fraksi Batang di Panjang Gelombang Optik vs Inframerah Dekat (NIR)</h3></summary>
+  <p><strong>Brief:</strong> Menganalisis perbedaan statistik keberadaan batang yang diamati pada cahaya biru/optik dibandingkan cahaya inframerah dekat.</p>
+  <h4>Tujuan</h4><p>Pembaca mampu menjelaskan mengapa fraksi galaksi berbatang teramati lebih tinggi pada pita NIR (J/H/K/3,6 μm) daripada pada pita B/g optik.</p>
+  <h4>Poin bahasan</h4><p>Statistik lokal: di pita optik biru sekitar ~30% spiral diklasifikasikan berbatang kuat (SB) dan ~50-60% termasuk SAB; di pita inframerah dekat (Eskridge et al. 2000; Menéndez-Delmestre et al. 2007), total fraksi batang (SB+SAB) mencapai ~65-70%; penyebab fisik: debu dan cahaya bintang muda biru mengaburkan batang bintang tua merah.</p>
+  <h4>Definisi &amp; notasi</h4><p>Fraksi batang f_bar = N(SB + SAB) / N_total; pita optik B/g vs pita NIR K_s / 3,6 μm.</p>
+  <h4>Rumus &amp; prosedur</h4><p>Bandingkan nilai f_bar pada sampel galaksi yang sama di dua pita panjang gelombang; periksa pengaruh efek inklinasi (bias terhadap batang pada galaksi miring i > 60°); gunakan citra pita NIR sebagai acuan utama bila tersedia.</p>
+  <h4>Contoh &amp; latihan</h4><p>Contoh: Dalam sampel Eskridge et al. (2000) terhadap 186 spiral dekat pada pita H, 56% tergolong berbatang kuat (SB) dan 16% berbatang lemah (SAB), total ~72%, dibandingkan ~56% di optik. Latihan: Mengapa penentuan f_bar pada galaksi z > 1 menggunakan pita optik rest-frame rentan mengalami underestimate?</p>
+  <h4>Batas Cakupan</h4><p>Tidak membahas detail sejarah kosmik evolusi fraksi batang dari z = 2 ke z = 0 (milik Buku 27).</p>
+  <h4>Keterkaitan</h4><p>Menyiapkan dasar efek panjang gelombang (Bab 16A) dan bias klasifikasi visual di Galaxy Zoo (Bab 17E).</p>
+  <h4>Kesalahan umum</h4><p>Menganggap batang hanya muncul pada galaksi yang memiliki label SB di katalog optik lama seperti RC3.</p>
+  <p><strong>Sumber:</strong> Eskridge, P. B. et al. (2000), AJ, 119, 536; Menéndez-Delmestre, K. et al. (2007), ApJ, 657, 790.</p>
   </details>
   <details>
-  <summary><h3>C. Galaksi kerdil tak beraturan (dIrr) dan kerdil biru kompak (BCD)</h3></summary>
-  <p><strong>Catatan:</strong> Klasifikasi galaksi kerdil pembentuk bintang yang kaya gas dan bermetalisitas rendah.</p>
-  <p><strong>Brief:</strong></p>
-  <h4>Tujuan</h4><p>Membandingkan kecerahan permukaan, ukuran efektif, dan ciri morfologis antara dIrr difus dan BCD yang sangat padat.</p>
-  <h4>Poin bahasan</h4><p>dIrr: kaya gas atom H I (rasio massa gas terhadap bintang dapat >1), kecerahan permukaan rendah, warna biru; BCD (Blue Compact Dwarf): daerah ledakan bintang sangat terang di pusat dikelilingi selubung redup tua, garis emisi tajam, metalisitas rendah.</p>
-  <h4>Definisi &amp; notasi</h4><p>dIrr (dwarf irregular); BCD (blue compact dwarf); H II galaxy; kecerahan permukaan pusat μ_0,B.</p>
-  <h4>Rumus &amp; prosedur</h4><p>Ambang batas fotometrik empiris: BCD umumnya dicirikan oleh M_B ≥ −18 mag dan kecerahan permukaan pusat tinggi μ_0,B < 20,5–21 mag arcsec⁻², sedangkan dIrr khas memiliki μ_0,B > 22 mag arcsec⁻².</p>
-  <h4>Contoh &amp; latihan</h4><p>I Zw 18 adalah prototipe BCD ekstrem yang tampak sangat biru kompak dalam citra optik, kontras dengan dIrr Grup Lokal seperti WLM yang sangat tersebar. Latihan: klasifikasikan dua kerdil kaya gas bermagnitudo M_B = −15,5 bila μ_0,B masing-masing 19,8 dan 23,1 mag arcsec⁻².</p>
-  <h4>Batas Cakupan</h4><p>Tidak menguraikan sintesis unsur primordial helium atau proses ledakan supernova penguras gas. Sumber: Binney, J. & Merrifield, M. (1998), Galactic Astronomy; de Vaucouleurs, G. et al. (1991), RC3.</p>
-  <h4>Keterkaitan</h4><p>Menyambung dE/dSph di subbab B dan menjadi pengantar dikotomi profil kecerahan pada subbab D.</p>
-  <h4>Kesalahan umum</h4><p>Menyamakan BCD dengan quasar atau inti galaksi aktif semata karena ukurannya yang tampak bintang pada citra resolusi rendah.</p>
+  <summary><h3>C. Struktur Ring Dalam (r), Ring Luar (R), Pseudo-ring (s/rs), dan Lens</h3></summary>
+  <p><strong>Brief:</strong> Menguraikan morfologi fitur cincin dan lensa yang sering menyertai galaksi berbatang dan menjadi petunjuk resonansi orbit.</p>
+  <h4>Tujuan</h4><p>Pembaca mampu membedakan cincin dalam (r), cincin luar (R dan R'), pseudo-ring (rs), cincin nuklear, dan lensa fotometrik.</p>
+  <h4>Poin bahasan</h4><p>Cincin dalam (r) yang mengelilingi ujung batang; cincin luar (R) tertutup penuh dan pseudo-ring luar (R') yang terbentuk dari ujung lengan spiral saling menyatu; varietas (rs) sebagai cincin dalam tak lengkap; lensa sebagai dataran kecerahan permukaan konstan bertepi tajam yang umumnya menyelubungi batang pada S0/Sa.</p>
+  <h4>Definisi &amp; notasi</h4><p>Notasi R, R', (r), (rs), (s); radius cincin relatif terhadap radius batang (R_inner/R_bar ≈ 1,0; R_outer/R_bar ≈ 2,2).</p>
+  <h4>Rumus &amp; prosedur</h4><p>Identifikasi rasio radius cincin terhadap panjang batang pada citra terdeproyeksi; periksa apakah kontur cincin tertutup sempurna (R atau r) atau masih memiliki celah bukaan spiral (R' atau rs).</p>
+  <h4>Contoh &amp; latihan</h4><p>Contoh: Galaksi NGC 1291 memiliki struktur ganda klasik (R)SB(s)0/a dengan cincin luar R sangat jelas pada jarak sekitar dua kali radius batang utamanya. Latihan: Berikan arti morfologis lengkap dari label (R')SAB(rs)ab.</p>
+  <h4>Batas Cakupan</h4><p>Tidak menurunkan lokasi radius resonansi Lindblad dalam/luar (ILR, CR, OLR) dari kurva rotasi (milik Buku 26).</p>
+  <h4>Keterkaitan</h4><p>Memperinci varietas cincin dalam sistem de Vaucouleurs (Subbab 1D) serta hubungannya dengan SB0_2/SB0_3 (Subbab 3C).</p>
+  <h4>Kesalahan umum</h4><p>Menyamakan cincin resonansi (r)/(R) dengan cincin tumbukan (collisional ring seperti Cartwheel Galaxy) yang berasal dari interaksi ekstrinsik.</p>
+  <p><strong>Sumber:</strong> Buta, R. (1995), ApJS, 96, 39; Buta, R. &amp; Combes, F. (1996), Fundamentals of Cosmic Physics, 17, 95.</p>
   </details>
   <details>
-  <summary><h3>D. Kontinuitas versus dikotomi profil kecerahan dE dan E raksasa</h3></summary>
-  <p><strong>Catatan:</strong> Perdebatan klasik apakah dE membentuk kelas fisik terpisah atau kelanjutan kontinu E.</p>
-  <p><strong>Brief:</strong></p>
-  <h4>Tujuan</h4><p>Mengevaluasi bukti grafik kecerahan permukaan pusat μ_0 terhadap magnitudo mutlak M_B dalam memisahkan dE dari eliptis klasik.</p>
-  <h4>Poin bahasan</h4><p>Tren berlawanan: pada eliptis raksasa terang, μ_0 menjadi lebih redup saat luminositas bertambah; pada dE, μ_0 justru menjadi lebih terang saat luminositas bertambah; interpretasi Sérsic kontinu (Graham) versus dikotomi fisik (Kormendy).</p>
-  <h4>Definisi &amp; notasi</h4><p>Relasi μ_0–M_B; profil inti (core) pada E raksasa versus profil Sérsic mulus (n ≈ 1–2) pada dE.</p>
-  <h4>Rumus &amp; prosedur</h4><p>Prosedur uji kurva kontinu: plot indeks Sérsic n terhadap M_B dan radius efektif log R_e; amati apakah terjadi patahan kemiringan atau perpindahan mulus dari n ≈ 1 (M_B = −14) menuju n ≈ 4–8 (M_B = −22).</p>
-  <h4>Contoh &amp; latihan</h4><p>Sebuah dE dengan n = 1,2 dan R_e = 1,1 kpc terletak di ujung redup kurva n–M_B yang miring mulus menuju eliptis raksasa dengan n = 5,5 dan R_e = 12 kpc. Latihan: tafsirkan mengapa perbandingan memakai μ_0 tampak mematahkan tren dibandingkan memakai μ_e rata-rata.</p>
-  <h4>Batas Cakupan</h4><p>Pembahasan mendalam relasi Kormendy disajikan di Bab 16 sebagai indeks pendamping klasifikasi. Sumber: Graham, A. W. & Driver, S. P. (2005), arXiv:astro-ph/0503176; Trujillo, I. et al. (2004), dikutip dalam Graham & Driver 2005.</p>
-  <h4>Keterkaitan</h4><p>Menyambung subbab B–C dan menjadi pijakan langsung bagi definisi Sérsic pada Bab 9.</p>
-  <h4>Kesalahan umum</h4><p>Memperlakukan eliptis raksasa dan dE seolah memiliki tren kecerahan pusat monoton linier pada seluruh rentang 10 magnitudo.</p>
+  <summary><h3>D. Pengukuran Kuantitatif Kekuatan Batang (A2, Eliptisitas Batang, Panjang R_bar)</h3></summary>
+  <p><strong>Brief:</strong> Merumuskan metode objektif untuk mengukur panjang dan kekuatan batang guna menggantikan penilaian visual subjektif.</p>
+  <h4>Tujuan</h4><p>Pembaca mampu menghitung parameter amplitudo Fourier A_2/A_0 dan eliptisitas maksimum e_bar untuk mengklasifikasikan kekuatan batang.</p>
+  <h4>Poin bahasan</h4><p>Metode Fourier azimutal: rasio amplitudo mode m = 2 terhadap komponen simetris m = 0 (I_2/I_0 atau A_2/A_0); metode pencocokan elips: batang ditandai puncak eliptisitas e_max (umumnya e_max ≥ 0,25) diikuti penurunan tajam Δe ≥ 0,1 dan pergeseran sudut posisi PA di ujung batang; panjang batang R_bar.</p>
+  <h4>Definisi &amp; notasi</h4><p>A_2/A_0 (amplitudo Fourier m = 2 ternormalisasi); eliptisitas maksimum batang e_bar = 1 - b/a; perubahan sudut posisi ΔPA.</p>
+  <h4>Rumus &amp; prosedur</h4><p>Deproyeksikan citra ke face-on; jalankan pencocokan elips dan dekomposisi Fourier per cincin radial; tetapkan R_bar di lokasi puncak e_bar atau tempat A_2/A_0 turun setengah dari puncak; klasifikasikan batang kuat bila e_bar ≥ 0,4.</p>
+  <h4>Contoh &amp; latihan</h4><p>Contoh: Jika suatu galaksi spiral memiliki puncak eliptisitas e_bar = 0,62 pada R = 14 arcsec dengan PA konstan (variasi < 5°) lalu turun ke 0,15 pada R = 20 arcsec, galaksi tersebut tergolong berbatang kuat (SB) dengan R_bar ≈ 14 arcsec. Latihan: Jelaskan mengapa galaksi dengan lengan grand-design yang kuat bisa memberikan puncak A_2/A_0 tinggi di luar wilayah batang.</p>
+  <h4>Batas Cakupan</h4><p>Tidak membahas torsi gravitasi Q_b yang memerlukan model potensial massa lengkap (milik Buku 26).</p>
+  <h4>Keterkaitan</h4><p>Mengkuantifikasi batas antara SA, SAB, dan SB (Subbab 5A) dan selaras dengan analisis elips pada Bab 8D.</p>
+  <h4>Kesalahan umum</h4><p>Mengambil nilai e_max langsung tanpa melakukan deproyeksi orientasi piringan sehingga galaksi spiral miring tampak seolah memiliki batang kuat.</p>
+  <p><strong>Sumber:</strong> Aguerri, J. A. L. et al. (2009), A&amp;A, 495, 491; Laurikainen, E. et al. (2004), MNRAS, 355, 1251.</p>
   </details>
   <details>
-  <summary><h3>E. Awan Magellan Besar dan Kecil sebagai prototipe sistem tak beraturan terdekat</h3></summary>
-  <p><strong>Catatan:</strong> Kajian kasus dua satelit Grup Lokal paling dekat dalam mengkalibrasi kelas Sm, SBm, dan Im.</p>
-  <p><strong>Brief:</strong></p>
-  <h4>Tujuan</h4><p>Menguraikan fitur morfologis LMC dan SMC yang membuat de Vaucouleurs menambahkan tipe Sm/SBm/Im ke ujung urutan Hubble.</p>
-  <h4>Poin bahasan</h4><p>Awan Magellan Besar (LMC): batang pusat asimetris yang bergeser dari pusat cakram, satu lengan spiral utama dominan (SB(s)m); Awan Magellan Kecil (SMC): lebih kecil, kurang rata, kaya gas (IB(s)m); peran penting sebagai kalibrator jarak lokal.</p>
-  <h4>Definisi &amp; notasi</h4><p>Klasifikasi Magellan (SBm, Sm, Im); galaksi satelit Grup Lokal; batang ofset asimetris.</p>
-  <h4>Rumus &amp; prosedur</h4><p>Evaluasi indeks asimetri morfologis akibat pergeseran batang (offset) d_off = |r_bar − r_disk| / R_25. Pada sistem Magellan, offset dapat mencapai 0,1–0,3 radius cakram sehingga merusak simetri rotasi 180°.</p>
-  <h4>Contoh &amp; latihan</h4><p>Di katalog RC3, LMC diklasifikasi resmi sebagai SB(s)m dengan tahap T = 9 dan SMC sebagai IB(s)m dengan tahap T = 9–10. Latihan: identifikasi tiga alasan mengapa LMC tidak dapat ditempatkan rapi pada SBc klasik Hubble.</p>
-  <h4>Batas Cakupan</h4><p>Tidak membahas dinamika interaksi pasang surut Aliran Magellan dengan Bima Sakti. Sumber: de Vaucouleurs, G. et al. (1991), RC3; Binney, J. & Merrifield, M. (1998), Galactic Astronomy.</p>
-  <h4>Keterkaitan</h4><p>Menutup Bab 6 dan menjadi pengantar penting untuk perluasan tahap numerik T = 8–10 pada sistem de Vaucouleurs di Bab 7.</p>
-  <h4>Kesalahan umum</h4><p>Menyebut LMC sebagai galaksi eliptis atau tak beraturan murni tanpa mencatat adanya batang dan struktur cakram yang nyata.</p>
-  </details>
-</details>
-
-<details>
-<summary><h2>Bab 7: Perluasan Sistem Klasifikasi de Vaucouleurs dan Katalog RC3</h2></summary>
-<p><strong>Catatan:</strong> Bab ini menguraikan transformasi garpu tala dua dimensi Hubble menjadi ruang tiga dimensi de Vaucouleurs serta standarisasi katalog referensi RC3 untuk ribuan galaksi terang.</p>
-  <details>
-  <summary><h3>A. Notasi tiga dimensi: tahap, famili batang, dan varietas cincin</h3></summary>
-  <p><strong>Catatan:</strong> Arsitektur sintaks klasifikasi revisi de Vaucouleurs yang mampu merinci fitur halus spiral.</p>
-  <p><strong>Brief:</strong></p>
-  <h4>Tujuan</h4><p>Membaca dan menulis kode morfologis lengkap de Vaucouleurs yang menggabungkan tahap, famili (A/AB/B), varietas (r/rs/s), dan fitur cincin luar.</p>
-  <h4>Poin bahasan</h4><p>Sumbu utama tahap (E, S0, Sa, Sab, Sb, Sbc, Sc, Scd, Sd, Sm, Im); sumbu famili kekuatan batang (SA, SAB, SB); sumbu varietas cincin dalam (r, rs, s); pengali huruf besar untuk cincin luar (R) dan (R').</p>
-  <h4>Definisi &amp; notasi</h4><p>Sistem revisi Hubble–de Vaucouleurs (Handbuch der Physik 1959); sintaks berjenjang famili–varietas–tahap; subkelas antara (Sab, Sbc, Scd).</p>
-  <h4>Rumus &amp; prosedur</h4><p>Aturan penyusunan kode: [R/R'] + [S atau I] + [A/AB/B] + [(r)/(rs)/(s)] + [tahap] + [pec bila terganggu]. Misalnya, (R)SB(r)b mewakili spiral berbatang kuat dengan cincin luar dan dalam tertutup pada tahap b.</p>
-  <h4>Contoh &amp; latihan</h4><p>Galaksi NGC 1365 ditulis sebagai SB(s)b (batang kuat, lengan langsung keluar dari batang, tahap b), sedangkan M95 adalah SB(r)b. Latihan: tafsirkan secara verbal seluruh komponen morfologis dari kode (R')SAB(rs)bc.</p>
-  <h4>Batas Cakupan</h4><p>Tidak membahas pemodelan dinamika pembentukan struktur sub-cincin atau lengan ganda resonansi. Sumber: de Vaucouleurs, G. (1959), Handbuch der Physik 53, 275–310; de Vaucouleurs, G. et al. (1991), RC3, Springer-Verlag.</p>
-  <h4>Keterkaitan</h4><p>Menyatukan fitur batang dan cincin Bab 5 ke sistem pengodean standar katalog RC3 pada subbab B–D.</p>
-  <h4>Kesalahan umum</h4><p>Menghilangkan tanda kurung pada varietas (r)/(s) atau menukar penempatan famili sebelum varietas.</p>
-  </details>
-  <details>
-  <summary><h3>B. Indeks numerik tahap Hubble T dari minus enam hingga plus sebelas</h3></summary>
-  <p><strong>Catatan:</strong> Pemetaan simbol kualitatif ke skala bilangan bulat untuk keperluan analisis statistik modern.</p>
-  <p><strong>Brief:</strong></p>
-  <h4>Tujuan</h4><p>Mengonversi kelas morfologis standar menjadi indeks numerik tahap T dalam sistem RC2/RC3 serta menghitung rerata dan galat klasifikasi.</p>
-  <h4>Poin bahasan</h4><p>Rentang resmi RC3: cE = −6, E = −5, E+ = −4, S0− = −3, S0° = −2, S0+ = −1, S0/a = 0, Sa = +1, Sab = +2, Sb = +3, Sbc = +4, Sc = +5, Scd = +6, Sd = +7, Sdm = +8, Sm = +9, Im = +10, non-Magellanic Irr/cI = +11; penggunaan rata-rata berbobot untuk mengurangi bias pengklasifikasi.</p>
-  <h4>Definisi &amp; notasi</h4><p>Indeks numerik tahap T (Hubble Stage); galat rata-rata klasifikasi T_err; pemisahan biner ETG (T ≤ 0) dan LTG (T > 0).</p>
-  <h4>Rumus &amp; prosedur</h4><p>Perhitungan rata-rata tahap berbobot dari k pengamat: T̄ = [Σ w_i T_i] / [Σ w_i], dengan bobot w_i mencerminkan kualitas resolusi pelat/citra pengamat ke-i.</p>
-  <h4>Contoh &amp; latihan</h4><p>Pada katalog Frei et al. (1996) berbasis RC3, 113 galaksi terang mencakup T = −5 dan −4 (eliptis), T = −3 s.d. −1 (lentikular), T = 0 s.d. 9 (spiral), dan satu objek bertipe T = 10 (tak beraturan). Latihan: hitung rata-rata T untuk galaksi yang dinilai +3 (bobot 2), +4 (bobot 1), dan +3 (bobot 2).</p>
-  <h4>Batas Cakupan</h4><p>Tidak membahas regresi pembelajaran mesin otomatis untuk memprediksi T secara langsung (dibahas di Bab 17). Sumber: de Vaucouleurs, G. et al. (1991), RC3 (Section 3.3c); Frei, Z. et al. (1996), AJ 111, 174.</p>
-  <h4>Keterkaitan</h4><p>Menyambung kode teks subbab A dan menyediakan variabel sumbu numerik untuk fungsi luminositas per tipe pada Bab 15.</p>
-  <h4>Kesalahan umum</h4><p>Memperlakukan selisih ΔT = 1 di seluruh skala sebagai jarak fisik yang identik padahal perbedaan fisis antar tahap tidak selalu linier.</p>
-  </details>
-  <details>
-  <summary><h3>C. Diameter isofotal D25 pada kecerahan permukaan dua puluh lima</h3></summary>
-  <p><strong>Catatan:</strong> Standarisasi ukuran tampak galaksi lintas katalog fotografi menggunakan batas kontur kecerahan tetap.</p>
-  <p><strong>Brief:</strong></p>
-  <h4>Tujuan</h4><p>Menghitung diameter isofotal D_25 dan diameter linier fisik galaksi dari entri log D_25 dalam katalog RC3.</p>
-  <h4>Poin bahasan</h4><p>Definisi ambang kontur standar μ_B = 25,0 B-mag arcsec⁻²; satuan log D_25 di RC3 (dalam 0,1 menit busur); koreksi ekstingsi Galaksi dan kemiringan terhadap log D_25; konversi menjadi radius isofotal R_25 = D_25 / 2.</p>
-  <h4>Definisi &amp; notasi</h4><p>Diameter isofotal mayor D_25; kecerahan permukaan acuan μ_B = 25,0 mag arcsec⁻²; rasio sumbu isofotal R_25 = log(a/b).</p>
-  <h4>Rumus &amp; prosedur</h4><p>Jika nilai katalog tercatat log_D25 (satuan 0,1′): maka D_25 (menit busur) = 0,1 × 10^(log_D25). Diameter fisik dalam kpc (aproksimasi sudut kecil untuk jarak d dalam Mpc): D_kpc ≈ d × D_rad = d_Mpc × 10³ × (D_25_arcmin × π / 10800).</p>
-  <h4>Contoh &amp; latihan</h4><p>Sebuah galaksi memiliki log_D25 = 2,00 di RC3, artinya D_25 = 0,1 × 100 = 10,0′. Pada jarak d = 15 Mpc, diameter fisiknya adalah D ≈ 15000 × (10 × 2,9089×10⁻⁴) ≈ 43,6 kpc. Latihan: tentukan diameter fisik bila log_D25 = 1,70 dan d = 24 Mpc.</p>
-  <h4>Batas Cakupan</h4><p>Tidak membahas definisi radius Petrosian atau radius Kron survei CCD digital modern (dibahas pada Bab 11). Sumber: HEASARC RC3 Documentation (Section 3.4a), https://heasarc.gsfc.nasa.gov/w3browse/all/rc3.html.</p>
-  <h4>Keterkaitan</h4><p>Menyambung variabel katalog RC3 subbab B dan menjadi pembilang/penyebut rasio panjang batang pada Bab 5.</p>
-  <h4>Kesalahan umum</h4><p>Lupa mengalikan 10^(log_D25) dengan faktor 0,1 sehingga ukuran galaksi menjadi sepuluh kali lipat terlalu besar.</p>
-  </details>
-  <details>
-  <summary><h3>D. Struktur entri katalog RC3 dan standarisasi identifikasi lintas survei</h3></summary>
-  <p><strong>Catatan:</strong> Anatomi praktis basis data RC3 beserta pemetaan silang NGC, IC, UGC, ESO, MCG, dan PGC.</p>
-  <p><strong>Brief:</strong></p>
-  <h4>Tujuan</h4><p>Menelusuri dan menafsirkan kolom utama katalog RC3 termasuk koordinat supergalaksi, identifikasi silang, dan kode referensi tipe morfologis.</p>
-  <h4>Poin bahasan</h4><p>Identifikasi utama (NGC, IC, LMC, SMC) dan nama alternatif (UGC Nilson 1973, ESO Lauberts 1982, MCG Vorontsov-Velyaminov, CGCG Zwicky, PGC Paturel 1989); koordinat ekuatorial, galaksi, dan supergalaksi (kutub utara supergalaksi di l = 47,37°, b = +6,32°); kode referensi morfologi seperti 'V' (de Vaucouleurs) dan '4' (Buta).</p>
-  <h4>Definisi &amp; notasi</h4><p>RC3 (Third Reference Catalogue of Bright Galaxies); PGC (Principal Galaxies Catalogue); bidang supergalaksi.</p>
-  <h4>Rumus &amp; prosedur</h4><p>Prosedur verifikasi silang entri: (1) cocokkan koordinat RA/Dec (epoch J2000) dengan toleransi <10″; (2) periksa nama PGC unik; (3) catat nilai Morph_Type, Hubble_Stage T beserta galatnya; (4) simpan kode sumber klasifikasi.</p>
-  <h4>Contoh &amp; latihan</h4><p>Pada satu baris RC3, kode sumber 'V' menegaskan klasifikasi ulang langsung oleh de Vaucouleurs, sementara kode '4' menandai galaksi cincin yang diklasifikasi Buta pada pelat teleskop 4 meter. Latihan: rancang skema CSV pemetaan 6 kolom penting dari RC3 untuk sampel 15 galaksi lokal.</p>
-  <h4>Batas Cakupan</h4><p>Tidak menguraikan kueri SQL atau pemrosesan TAP ADQL server basis data VizieR secara teknis. Sumber: de Vaucouleurs, G. et al. (1991), RC3, Springer-Verlag; HEASARC RC3 Overview.</p>
-  <h4>Keterkaitan</h4><p>Menyempurnakan penggunaan teknis RC3 dari subbab A–C dan membuka perbandingan dengan katalog lain di subbab E.</p>
-  <h4>Kesalahan umum</h4><p>Mencampuradukkan koordinat epoch B1950 katalog MCG lama dengan koordinat J2000 tanpa presesi terlebih dahulu.</p>
-  </details>
-  <details>
-  <summary><h3>E. Perbandingan skema de Vaucouleurs terhadap Carnegie Atlas Sandage–Bedke</h3></summary>
-  <p><strong>Catatan:</strong> Dua mazhab klasifikasi morfologis visual paling berpengaruh sepanjang abad ke-20.</p>
-  <p><strong>Brief:</strong></p>
-  <h4>Tujuan</h4><p>Membandingkan kelebihan, keterbatasan, dan perbedaan penekanan antara sistem de Vaucouleurs (RC3) dan sistem Sandage–Tammann–Bedke (RSA/Carnegie Atlas).</p>
-  <h4>Poin bahasan</h4><p>RC3 menekankan kontinuitas tiga dimensi, subkelas halus (Sab, Sbc), cincin/lensa, dan indeks numerik T; Sandage–Bedke menekankan kemurnian fotografis pelat besar Mount Wilson/Palomar, kelas luminositas DDO eksplisit, serta menghindari pengodean terlalu padat pada objek redup.</p>
-  <h4>Definisi &amp; notasi</h4><p>RSA (Revised Shapley–Ames Catalog); Carnegie Atlas of Galaxies; konsistensi antar-pengklasifikasi.</p>
-  <h4>Rumus &amp; prosedur</h4><p>Uji kesepakatan klasifikasi antar-katalog: hitung selisih tahap ΔT = T_RC3 − T_RSA, bias rata-rata ⟨ΔT⟩, dan simpangan baku σ_ΔT. Pada galaksi terang, σ_ΔT tipikal berkisar 1,0–1,5 tahap.</p>
-  <h4>Contoh &amp; latihan</h4><p>Sebuah spiral menengah dapat ditulis SA(rs)bc (T=4) di RC3 sementara disebut Sc(s) I–II di RSA karena perbedaan bobot antara keketatan lengan dan dominasi tonjolan. Latihan: evaluasi implikasi selisih σ_ΔT = 1,2 tahap saat memisahkan populasi Sa dan Sb.</p>
-  <h4>Batas Cakupan</h4><p>Tidak membahas katalog morfologi generasi modern survei digital penuh seperti SDSS atau Euclid. Sumber: Sandage, A. (1975), Galaxies and the Universe; de Vaucouleurs, G. et al. (1991), RC3.</p>
-  <h4>Keterkaitan</h4><p>Menutup Bab 7 dan menyiapkan peralihan ke sistem kelas luminositas van den Bergh pada Bab 8.</p>
-  <h4>Kesalahan umum</h4><p>Menganggap salah satu katalog 'salah' ketika label dua galaksi berbeda satu subkelas; perbedaan mencerminkan konvensi bobot kriteria visual.</p>
+  <summary><h3>E. Batang Sekunder (Double Bars) dan Bentuk Boxy/Peanut (X-shaped Bulge)</h3></summary>
+  <p><strong>Brief:</strong> Menguraikan morfologi kompleks sistem batang bersarang dan penampakan bulge berbentuk kotak/kacang pada galaksi berbatang edge-on.</p>
+  <h4>Tujuan</h4><p>Pembaca mampu mengenali double bar pada citra resolusi tinggi dan mengaitkan bulge boxy/peanut dengan penampakan samping batang yang menebal.</p>
+  <h4>Poin bahasan</h4><p>Batang sekunder (inner/nuclear bar) yang tertanam di dalam batang primer dengan sudut posisi acak berbeda (skala ~0,1-0,2 panjang batang primer); penampakan boxy/peanut (B/P) atau struktur X-shaped yang terlihat jelas ketika galaksi berbatang diamati hampir edge-on (i > 70°), termasuk fitur serupa pada Bima Sakti.</p>
+  <h4>Definisi &amp; notasi</h4><p>Rasio panjang batang sekunder terhadap primer R_in/R_out; sudut posisi relatif ΔPA_bar; kelas bulge boxy/peanut (B/P).</p>
+  <h4>Rumus &amp; prosedur</h4><p>Periksa peta residual 2D setelah pengurangan model piringan simetris; identifikasi kontur ganda di inti (double bar) pada galaksi face-on, atau lobus berbentuk huruf X/kacang di atas bidang piringan pada galaksi edge-on.</p>
+  <h4>Contoh &amp; latihan</h4><p>Contoh: Galaksi NGC 4371 dan NGC 1291 menunjukkan bukti klasik adanya struktur batang sekunder/inti di dalam lensa primer; pada orientasi edge-on, NGC 4565 menampilkan profil bulge peanut yang tegas. Latihan: Mengapa fitur X-shaped bulge sulit dibedakan dari batang primer ketika galaksi diamati pada inklinasi moderat (i ≈ 40°)?</p>
+  <h4>Batas Cakupan</h4><p>Tidak membahas mekanisme instabilitas buckling vertikal yang menebalkan batang (milik Buku 26).</p>
+  <h4>Keterkaitan</h4><p>Menutup Bab 5 dan menghubungkan kembali deviasi isophote boxy (Bab 2D) dengan proyeksi batang pada piringan spiral.</p>
+  <h4>Kesalahan umum</h4><p>Menganggap bulge boxy/peanut selalu menunjukkan bukti merger mayor terkini; mayoritas terbentuk dari penebalan vertikal batang piringan itu sendiri.</p>
+  <p><strong>Sumber:</strong> Erwin, P. (2004), A&amp;A, 415, 941; Lütticke, R. et al. (2000), A&amp;AS, 145, 405; Bureau, M. et al. (2006), MNRAS, 370, 753.</p>
   </details>
 </details>
 
 <details>
-<summary><h2>Bab 8: Klasifikasi Luminositas van den Bergh (DDO) dan Sistem Yerkes</h2></summary>
-<p><strong>Catatan:</strong> Bab ini mengulas dua skema taksonomi pelengkap di luar Hubble yang menggunakan ketajaman lengan spiral (DDO) dan spektrum terintegrasi/konsentrasi cahaya (Yerkes).</p>
+<summary><h2>Bab 6: Galaksi Irreguler (Irr I, Irr II, Im) dan Kelas Peculiar</h2></summary>
+<p><strong>Catatan:</strong> Bab ini membahas populasi galaksi tanpa simetri rotasi teratur, mulai dari sistem Magellanic kaya gas hingga galaksi terganggu pasang surut, katalog peculiar Arp, BCD, dan LSB.</p>
   <details>
-  <summary><h3>A. Prinsip kelas luminositas DDO I hingga V pada galaksi spiral</h3></summary>
-  <p><strong>Catatan:</strong> Pengukuran tingkat perkembangan lengan spiral sebagai indikator luminositas mutlak intrinsik.</p>
-  <p><strong>Brief:</strong></p>
-  <h4>Tujuan</h4><p>Mengklasifikasi galaksi spiral ke dalam kelas luminositas van den Bergh I (superraksasa) sampai V (kerdil) dari ketajaman dan keteraturan lengan.</p>
-  <h4>Poin bahasan</h4><p>Kelas I: lengan panjang, tajam, berstruktur tinggi dan bercabang indah (mis. M101, NGC 1232); Kelas II: lengan kuat namun sedikit lebih pendek; Kelas III: lengan normal sedang; Kelas IV: lengan kabur dan tak beraturan; Kelas V: objek redup hampir tanpa pola lengan.</p>
-  <h4>Definisi &amp; notasi</h4><p>Sistem DDO (David Dunlap Observatory, van den Bergh 1960); indeks luminositas I, I–II, II, ..., V; kode numerik RC3 L (1 hingga 9).</p>
-  <h4>Rumus &amp; prosedur</h4><p>Aturan konversi kode numerik DDO di RC3: L = 1 untuk I, L = 2 untuk I–II, L = 3 untuk II, ..., L = 9 untuk V. Kelas luminositas yang lebih kecil (angka L kecil) berkorelasi dengan luminositas mutlak lebih terang.</p>
-  <h4>Contoh &amp; latihan</h4><p>Spiral Sc I (L = 1) rata-rata jauh lebih terang (~2–3 mag) dibandingkan Sc III (L = 5) meskipun keduanya menempati tahap Hubble Sc (T = 5) yang sama. Latihan: tentukan kode numerik RC3 untuk galaksi Sb II–III dan Sc IV.</p>
-  <h4>Batas Cakupan</h4><p>Tidak digunakan sebagai pengganti indikator jarak primer (Cepheid/TRGB) karena sebaran magnitudo intrinsiknya besar. Sumber: van den Bergh, S. (1960), Publ. David Dunlap Obs. 2, 159–199; HEASARC RC3 Documentation.</p>
-  <h4>Keterkaitan</h4><p>Menyambung perbandingan RSA–RC3 di akhir Bab 7 dan mendasari hubungan kuantitatif magnitudo pada subbab B.</p>
-  <h4>Kesalahan umum</h4><p>Menyamakan notasi angka Romawi kelas luminositas galaksi (I–V) dengan kelas luminositas bintang Morgan–Keenan (I–V superraksasa–deret utama) secara harfiah.</p>
+  <summary><h3>A. Definisi dan Proporsi Galaksi Irreguler dalam Populasi Lokal</h3></summary>
+  <p><strong>Brief:</strong> Menjelaskan kriteria utama galaksi irreguler serta perbedaan proporsinya antara sampel terang terbatas-fluks dan sampel terbatas-volume.</p>
+  <h4>Tujuan</h4><p>Pembaca mampu menjelaskan mengapa galaksi irreguler tampak jarang (~3%) pada survei terang Hubble namun jauh lebih melimpah dalam volume ruang lokal.</p>
+  <h4>Poin bahasan</h4><p>Ciri definisi Hubble (1926): ketiadaan inti dominan dan simetri rotasional; proporsi ~3% dalam daftar terang Holetschek vs proporsi sangat tinggi (>20-30% bila memasukkan kerdil irreguler dIrr) dalam volume 10 Mpc lokal akibat luminositas mutlaknya yang rendah (M_B > -17).</p>
+  <h4>Definisi &amp; notasi</h4><p>Kelas Irr, dIrr; bias seleksi volume vs bias terbatas-fluks (Malmquist bias); magnitudo mutlak M_B.</p>
+  <h4>Rumus &amp; prosedur</h4><p>Bandingkan jumlah galaksi irreguler pada katalog terbatas magnitudo semu (m < 13) terhadap katalog lokal terbatas jarak (D < 10 Mpc); perhitungkan efek volume sampel V ∝ L^(3/2).</p>
+  <h4>Contoh &amp; latihan</h4><p>Contoh: Jika suatu galaksi spiral terang (M_B = -20) dapat diamati hingga 100 Mpc sementara galaksi kerdil irreguler (M_B = -15) hanya hingga 10 Mpc pada batas magnitudo sama, volume pencarian spiral lebih besar faktor (100/10)^3 = 1.000 kali. Latihan: Hitung rasio volume pencarian untuk selisih luminositas ΔM = 3,5 mag.</p>
+  <h4>Batas Cakupan</h4><p>Tidak membahas detail pembentukan bintang berdenyut (bursty star formation) dalam simulasi hidrodinamika (milik Buku 27).</p>
+  <h4>Keterkaitan</h4><p>Menyambung statistik awal Hubble 1926 (Bab 1B) dan mempersiapkan pembahasan bias fungsi luminositas (Bab 14D).</p>
+  <h4>Kesalahan umum</h4><p>Menyimpulkan bahwa galaksi irreguler benar-benar langka di alam semesta berdasarkan jumlahnya yang kecil pada atlas fotografi terang.</p>
+  <p><strong>Sumber:</strong> Hubble, E. P. (1926), ApJ, 64, 321-369; Karachentsev, I. D. et al. (2013), AJ, 145, 101.</p>
   </details>
   <details>
-  <summary><h3>B. Korelasi empiris kelas DDO dengan magnitudo mutlak biru</h3></summary>
-  <p><strong>Catatan:</strong> Kalibrasi kasar magnitudo mutlak rata-rata dan sumber sebaran intrinsiknya.</p>
-  <p><strong>Brief:</strong></p>
-  <h4>Tujuan</h4><p>Memperkirakan jarak fotometrik kasar dari kelas luminositas DDO dan menilai rentang ketidakpastian galatnya.</p>
-  <h4>Poin bahasan</h4><p>Kecenderungan monotonik magnitudo mutlak M_B terhadap kelas I–V (dari sekitar −21 mag pada Sc I hingga −16 mag pada Ir V); penyebab fisis berupa keteraturan gelombang kerapatan yang lebih kuat pada cakram bermassa besar; besar simpangan baku σ_M ≈ 0,5–0,8 mag.</p>
-  <h4>Definisi &amp; notasi</h4><p>Magnitudo mutlak kalibrasi M_B(L); simpangan baku intrinsik σ_M; galat jarak fraksional σ_d / d.</p>
-  <h4>Rumus &amp; prosedur</h4><p>Perambatan galat jarak dari ketidakpastian magnitudo: σ_d / d ≈ (ln 10 / 5) × σ_M ≈ 0,461 × σ_M.</p>
-  <h4>Contoh &amp; latihan</h4><p>Apabila σ_M = 0,60 mag pada kalibrasi Sc II, maka ketidakpastian jarak relatif adalah σ_d / d ≈ 0,461 × 0,60 ≈ 27,7%. Latihan: hitung rentang jarak (dalam Mpc) bagi galaksi dengan m_B = 12,0 dan M_B = −20,0 ± 0,7 mag.</p>
-  <h4>Batas Cakupan</h4><p>Tidak membahas penentuan konstanta Hubble H_0 modern berbasis SN Ia atau Tully–Fisher (lihat Bab 16). Sumber: van den Bergh, S. (1960), Publ. David Dunlap Obs. 2, 159–199; Sandage, A. (1975), Galaxies and the Universe.</p>
-  <h4>Keterkaitan</h4><p>Menyambung definisi kualitatif subbab A dan dipakai saat menilai batas indikator morfologis pada subbab E.</p>
-  <h4>Kesalahan umum</h4><p>Melaporkan estimasi jarak berbasis kelas DDO tanpa menyertakan galat relatif ±25–35%.</p>
+  <summary><h3>B. Irr I / Tipe Magellanic (Im, IBm, Sm) dan Daerah H II Raksasa</h3></summary>
+  <p><strong>Brief:</strong> Menguraikan kelas irreguler tipe I (kaya gas dan bintang muda biru) serta perannya sebagai perpanjangan alami ujung urutan spiral.</p>
+  <h4>Tujuan</h4><p>Pembaca mampu membedakan ciri visual Irr I (Im dan IBm), mendeteksi daerah H II raksasa, dan mengaitkannya dengan warna biru keseluruhan.</p>
+  <h4>Poin bahasan</h4><p>Irr I dalam skema Sandage / Im dan IBm dalam skema de Vaucouleurs (T = 10); didominasi bintang muda Populasi I dan kompleks H II raksasa (contoh 30 Doradus pada LMC); keberadaan batang off-center pada tipe IBm (seperti LMC dan NGC 4449); indeks warna sangat biru (B-V ≈ 0,3-0,5) dan fraksi gas H I tinggi.</p>
+  <h4>Definisi &amp; notasi</h4><p>Kelas Im, IBm (T = 10); daerah H II raksasa; indeks warna B - V; rasio massa gas terhadap bintang.</p>
+  <h4>Rumus &amp; prosedur</h4><p>Evaluasi citra pita biru/Hα untuk memetakan konsentrasi gugus bintang muda dan gelembung emisi; periksa ketiadaan bulge simetris dan pergeseran pusat batang terhadap pusat isophote luar.</p>
+  <h4>Contoh &amp; latihan</h4><p>Contoh: Awan Magellan Kecil (SMC) sering diklasifikasikan Im/IB(s)m (T = 9-10) karena bentuk asimetrisnya yang didominasi daerah H II aktif dan absennya lengan spiral koheren. Latihan: Sebutkan dua perbedaan visual utama antara galaksi tipe Sm dan Im.</p>
+  <h4>Batas Cakupan</h4><p>Tidak membahas proses fisika ionisasi nebula H II secara kuantitatif maupun dinamika pasang surut Bima Sakti-LMC-SMC (milik Buku 26/28).</p>
+  <h4>Keterkaitan</h4><p>Meneruskan ujung urutan late-type (Bab 4E) dan kontras langsung dengan Irr II yang terganggu (Subbab 6C).</p>
+  <h4>Kesalahan umum</h4><p>Menganggap semua galaksi irreguler mesti mengalami tabrakan; mayoritas Im/dIrr adalah sistem kerdil terisolasi dengan pembentukan bintang tak merata.</p>
+  <p><strong>Sumber:</strong> Sandage, A. (1961), The Hubble Atlas of Galaxies; de Vaucouleurs, G. et al. (1991), RC3.</p>
   </details>
   <details>
-  <summary><h3>C. Galaksi spiral anemik (Aa–Ac) dan transisi lingkungan gugus</h3></summary>
-  <p><strong>Catatan:</strong> Perluasan paralel van den Bergh untuk spiral berkontras lengan rendah di dalam gugus galaksi padat.</p>
-  <p><strong>Brief:</strong></p>
-  <h4>Tujuan</h4><p>Menjelaskan ciri morfologis galaksi spiral anemik (Aa, Ab, Ac) dan perbedaannya terhadap lentikular S0 maupun spiral normal.</p>
-  <h4>Poin bahasan</h4><p>Lengan spiral tipis, redup, dan kurang berbintik H II dibandingkan spiral normal setahap; kemiskinan relatif gas H I akibat interaksi lingkungan gugus; posisi di antara S0 dan spiral normal dalam diagram paralel (trident/garputala sejajar) van den Bergh.</p>
-  <h4>Definisi &amp; notasi</h4><p>Spiral anemik (A, Aa–Ac); kekurangan gas H I (H I deficiency); diagram klasifikasi paralel S0–S–A.</p>
-  <h4>Rumus &amp; prosedur</h4><p>Definisi indeks defisiensi gas H I secara observasional: Def_HI = log10(M_HI,prediksi) − log10(M_HI,teramati). Nilai Def_HI > 0,3–0,4 menandakan kehilangan gas signifikan, umum dijumpai pada spiral anemik gugus Virgo.</p>
-  <h4>Contoh &amp; latihan</h4><p>Jika galaksi spiral lapangan seukuran D_25 yang sama diprediksi memiliki M_HI = 5,0×10⁹ M_☉ tetapi galaksi anemik gugus hanya menyimpan 1,0×10⁹ M_☉, maka Def_HI = log10(5) ≈ +0,70. Latihan: klasifikasikan kembali spiral dengan lengan pudar dan Def_HI = 0,85 pada sistem paralel van den Bergh.</p>
-  <h4>Batas Cakupan</h4><p>Tidak membahas simulasi hidrodinamika tekanan ram secara mendetail (cakupan Buku 27). Sumber: Binney, J. & Merrifield, M. (1998), Galactic Astronomy; de Vaucouleurs, G. et al. (1991), RC3.</p>
-  <h4>Keterkaitan</h4><p>Menghubungkan sistem DDO dengan posisi transisi S0 di gugus yang telah diulas pada Bab 3.</p>
-  <h4>Kesalahan umum</h4><p>Menyamakan spiral anemik dengan galaksi S0 murni padahal masih terlihat struktur lengan samar.</p>
+  <summary><h3>C. Irr II / I0 dan Sistem Terganggu (Tidal Tails, Shells, Polar Rings)</h3></summary>
+  <p><strong>Brief:</strong> Membedakan galaksi irreguler tipe II (I0) yang didominasi gangguan morfologis eksternal, pita debu kacau, dan ekor pasang surut.</p>
+  <h4>Tujuan</h4><p>Pembaca mampu mengenali tanda morfologis interaksi/merger seperti tidal tails, jembatan materi, shells, dan polar rings.</p>
+  <h4>Poin bahasan</h4><p>Definisi klasik Irr II / I0 (M82, NGC 3077): bentuk tidak beraturan disertai pita debu tak beraturan atau warna relatif lebih merah/campuran; taksonomi fitur gangguan: tidal tails panjang tipis (hasil interaksi piringan), shells/ripples konsentris (tanda merger minor/kering pada tipe awal), dan polar rings (cincin gas/bintang tegak lurus piringan induk, seperti NGC 4650A).</p>
+  <h4>Definisi &amp; notasi</h4><p>Kelas Irr II / I0; tidal tails; stellar shells; polar ring galaxies (PRG); parameter asimetri A (dibahas kuantitatif di Bab 9A).</p>
+  <h4>Rumus &amp; prosedur</h4><p>Inspeksi citra dalam (kecerahan permukaan rendah μ > 25 mag arcsec^-2) untuk menyingkap ekor pasang surut dan cangkang tipis; bedakan gangguan gravitasi nyata dari ilusi proyeksi dua galaksi latar belakang/depan.</p>
+  <h4>Contoh &amp; latihan</h4><p>Contoh: Galaksi M82 (NGC 3034) diklasifikasikan I0 karena struktur pita debu filamenter gelap dan ledakan pembentukan bintangnya yang dipicu interaksi dengan M81. Latihan: Jelaskan mengapa fitur shells pada galaksi eliptikal jauh lebih mudah dilihat setelah dikurangi model Sérsic halus.</p>
+  <h4>Batas Cakupan</h4><p>Tidak membahas simulasi N-body pembentukan ekor pasang surut Toomre &amp; Toomre (milik Buku 27).</p>
+  <h4>Keterkaitan</h4><p>Melengkapi Irr I (Subbab 6B) dan terhubung langsung ke katalog Arp (Subbab 6D) serta indeks asimetri A (Bab 9A).</p>
+  <h4>Kesalahan umum</h4><p>Menganggap galaksi Irr II hanyalah versi lebih redup dari Irr I; secara fisis Irr II sangat heterogen dan banyak di antaranya merupakan galaksi terang yang terganggu.</p>
+  <p><strong>Sumber:</strong> Holmberg, E. (1958), Medd. Lunds Astron. Obs., 136, 1; Whitmore, B. C. et al. (1990), AJ, 100, 1489; Malin, D. F. &amp; Carter, D. (1983), ApJ, 274, 534.</p>
   </details>
   <details>
-  <summary><h3>D. Sistem klasifikasi Yerkes (Morgan) berbasis spektrum dan konsentrasi cahaya</h3></summary>
-  <p><strong>Catatan:</strong> Pendekatan morfologi unik yang menyatukan kelas spektral terintegrasi dengan derajat pemusatan cahaya.</p>
-  <p><strong>Brief:</strong></p>
-  <h4>Tujuan</h4><p>Menjelaskan struktur kode klasifikasi Morgan/Yerkes (tipe spektral a, f, g, k dan kode bentuk E, D, S, B, I) serta perbedaannya terhadap Hubble.</p>
-  <h4>Poin bahasan</h4><p>Penggunaan tipe spektral terintegrasi pusat (a, af, f, fg, g, gk, k) sebagai ukuran rasio bintang muda terhadap tua; korelasi kuat konsentrasi cahaya pusat dengan tipe spektral (kE dan kD sangat terkonsentrasi dan merah; aI dan fS tersebar dan biru); kelahiran istilah tipe 'D' dan cikal bakal 'cD'.</p>
-  <h4>Definisi &amp; notasi</h4><p>Sistem Yerkes (Morgan 1958); indeks bentuk D (eliptis berselubung luas), S (spiral), B (berbatang), E (eliptis), I (tak beraturan); indeks inklinasi 1–7.</p>
-  <h4>Rumus &amp; prosedur</h4><p>Aturan pembacaan kode Yerkes: [tipe spektral] + [bentuk] + [indeks inklinasi]. Contoh: kE1 berarti galaksi eliptis hampir bulat dengan spektrum terintegrasi tipe K; fS5 berarti spiral miring menengah dengan spektrum tipe F.</p>
-  <h4>Contoh &amp; latihan</h4><p>Banyak galaksi eliptis raksasa di gugus muncul sebagai kE atau kD dalam sistem Yerkes, yang kelak diperluas menjadi kelas cD pada makalah Matthews, Morgan, & Schmidt (1964). Latihan: bandingkan urutan kE–kS–gS–fS–aI dengan urutan Hubble E–Sa–Sb–Sc–Irr.</p>
-  <h4>Batas Cakupan</h4><p>Tidak membahas pemodelan sintesis spektral resolusi tinggi (Bruzual–Charlot). Sumber: Matthews, T. A., Morgan, W. W., & Schmidt, M. (1964), ApJ 140, 35; Binney, J. & Merrifield, M. (1998), Galactic Astronomy.</p>
-  <h4>Keterkaitan</h4><p>Menjadi jembatan langsung dari taksonomi klasik menuju definisi galaksi cD pada Bab 14.</p>
-  <h4>Kesalahan umum</h4><p>Menganggap tipe spektral k pada kE berarti galaksi tersusun semata-mata dari satu jenis bintang K tanpa campuran populasi raksasa merah dan deret utama.</p>
+  <summary><h3>D. Katalog Galaksi Peculiar (Arp 1966) dan Cincin Tumbukan (Collisional Ring)</h3></summary>
+  <p><strong>Brief:</strong> Menguraikan struktur Atlas of Peculiar Galaxies (Arp 1966) sebagai pelengkap urutan Hubble untuk objek ekstrem dan berinteraksi.</p>
+  <h4>Tujuan</h4><p>Pembaca mampu mengenali kategori utama dalam katalog Arp dan membedakan cincin tumbukan dari cincin resonansi galaksi berbatang.</p>
+  <h4>Poin bahasan</h4><p>Struktur Arp (1966): 338 sistem yang dikelompokkan bukan menurut urutan Hubble melainkan berdasarkan pola anomali visual (lengan terdistorsi, cincin, selubung difus, pasangan berinteraksi, rantai, dan jet); contoh ikonik Galaksi Antennae (Arp 244 / NGC 4038-4039) dan Galaksi Cartwheel (cincin tumbukan kepala-ke-kepala).</p>
+  <h4>Definisi &amp; notasi</h4><p>Nomor katalog Arp (1-338); cincin tumbukan (collisional ring) yang melebar radial disertai jari-jari (spokes) menuju inti yang tergeser.</p>
+  <h4>Rumus &amp; prosedur</h4><p>Periksa posisi inti galaksi cincin: jika inti tergeser dari pusat cincin dan tidak terdapat batang melainkan jari-jari materi, klasifikasikan sebagai cincin tumbukan; cocokkan fitur visual terhadap kategori Arp.</p>
+  <h4>Contoh &amp; latihan</h4><p>Contoh: Galaksi Cartwheel (ESO 350-40) memperlihatkan cincin biru luar terang penuh pembentukan bintang akibat lintasan cepat galaksi pendamping menembus pusat piringan asalnya. Latihan: Sebutkan dua perbedaan morfologis yang memisahkan cincin tumbukan (seperti Cartwheel) dari cincin resonansi luar R (seperti NGC 1291).</p>
+  <h4>Batas Cakupan</h4><p>Tidak membahas detail dinamika hidrodinamika gelombang kejut pada tabrakan galaksi cincin (milik Buku 27).</p>
+  <h4>Keterkaitan</h4><p>Memperluas diskusi fitur gangguan (Subbab 6C) dan menegaskan batas penerapan urutan Hubble klasik.</p>
+  <h4>Kesalahan umum</h4><p>Mengira katalog Arp hanya berisi galaksi spiral rusak; katalog ini juga mencakup eliptikal dengan jet (M87 / Arp 152) dan kelompok padat.</p>
+  <p><strong>Sumber:</strong> Arp, H. (1966), ApJS, 14, 1; Appleton, P. N. &amp; Struck-Marcell, C. (1996), Fundamentals of Cosmic Physics, 16, 111.</p>
   </details>
   <details>
-  <summary><h3>E. Kelebihan dan keterbatasan indikator luminositas morfologis terhadap bias jarak</h3></summary>
-  <p><strong>Catatan:</strong> Evaluasi keandalan klasifikasi DDO dan Yerkes ketika diterapkan pada galaksi yang makin jauh.</p>
-  <p><strong>Brief:</strong></p>
-  <h4>Tujuan</h4><p>Mengidentifikasi bagaimana penurunan resolusi sudut dan pergeseran merah memengaruhi akurasi penetapan kelas luminositas DDO dan kode Yerkes.</p>
-  <h4>Poin bahasan</h4><p>Lengan spiral tipis kelas I dan II mengabur menjadi kelas III atau IV saat ukuran sudut menyusut; kemiringan cakram menyembunyikan kontras lengan; efek K-correction menggeser warna spektrum Yerkes menjadi tampak lebih merah pada redshift menengah.</p>
-  <h4>Definisi &amp; notasi</h4><p>Bias resolusi morfologis (morphological K-correction dan efek PSF); batas kelengkapan sampel.</p>
-  <h4>Rumus &amp; prosedur</h4><p>Perkiraan diameter linier resolusi minimum pada jarak angular diameter D_A dan resolusi sudut θ (arcsec): s_min = D_A × (θ / 206265). Untuk θ = 1″ pada D_A = 100 Mpc, s_min ≈ 0,48 kpc (gumpalan H II halus mulai tidak terurai).</p>
-  <h4>Contoh &amp; latihan</h4><p>Sebuah galaksi Sc I berdiameter 40 kpc tampak sangat rinci pada jarak 20 Mpc (θ ≈ 1″ → 97 pc), tetapi terlihat kabur pada jarak 200 Mpc (θ ≈ 1″ → 970 pc). Latihan: hitung resolusi fisik (pc) untuk teleskop ruang angkasa θ = 0,05″ pada jarak D_A = 500 Mpc.</p>
-  <h4>Batas Cakupan</h4><p>Tidak membahas simulasi *redshifting* citra piksel demi piksel secara komputasional (disentuh pada Bab 18). Sumber: van den Bergh, S. (1960), Publ. David Dunlap Obs. 2, 159–199; Lintott, C. J. et al. (2008), MNRAS 389, 1179–1189.</p>
-  <h4>Keterkaitan</h4><p>Menyambung sifat bias jarak subbab B dan relevan untuk diskusi bias Galaxy Zoo pada Bab 17.</p>
-  <h4>Kesalahan umum</h4><p>Memakai distribusi kelas DDO mentah dari sampel magnitudo-terbatas tanpa mengoreksi efek bias Malmquist.</p>
-  </details>
-  <details>
-  <summary><h3>F. Harmonisasi indeks DDO dan tahap Hubble T dalam basis data RC3</h3></summary>
-  <p><strong>Catatan:</strong> Integrasi praktis dua sumbu klasifikasi (bentuk–tahap dan luminositas) pada penelitian survei.</p>
-  <p><strong>Brief:</strong></p>
-  <h4>Tujuan</h4><p>Menyusun pemetaan dua dimensi gabungan antara tahap T dan kelas luminositas L dalam katalog RC3 untuk analisis sampel.</p>
-  <h4>Poin bahasan</h4><p>Kolom `Hubble_Stage` (T) dan `Lum_Class` (L) beserta galat masing-masing (`Hubble_Stage_Error`, `Lum_Class_Error`) dan jumlah estimasi (`Num_Lum_Class_Estimates`); keterbatasan bahwa L tidak didefinisikan untuk E dan S0 murni.</p>
-  <h4>Definisi &amp; notasi</h4><p>Klasifikasi dua dimensi (T, L); galaksi spiral tak terpetakan L (missing value pada ETG); jumlah penilai independen N_est.</p>
-  <h4>Rumus &amp; prosedur</h4><p>Aturan penyaringan kualitas sampel: pilih objek dengan N_est ≥ 2 dan galat `Lum_Class_Error` ≤ 1,0 agar penentuan kelas luminositas cukup stabil.</p>
-  <h4>Contoh &amp; latihan</h4><p>Pada tabel RC3, galaksi NGC 5457 (M101) memiliki T = 6 (Scd) dan L = 1 (kelas I), sedangkan M33 memiliki T = 6 dan L = 4 (kelas II–III). Latihan: buat matriks kontingensi (T, L) untuk mengelompokkan 40 galaksi spiral lokal.</p>
-  <h4>Batas Cakupan</h4><p>Tidak mencakup pengolahan skrip Python atau SQL basis data katalog secara teknis. Sumber: HEASARC RC3 Documentation (Sections 3.3c); de Vaucouleurs, G. et al. (1991), RC3.</p>
-  <h4>Keterkaitan</h4><p>Menutup Bab 8 dan merampungkan pembahasan seluruh sistem klasifikasi visual sebelum masuk ke morfologi kuantitatif parametrik di Bab 9.</p>
-  <h4>Kesalahan umum</h4><p>Mengisi nilai L = 0 atau L = 1 secara sembarang untuk galaksi eliptis yang tidak memiliki kelas luminositas DDO.</p>
+  <summary><h3>E. Galaksi Kerdil Padat Biru (BCD) dan Galaksi Low Surface Brightness (LSB)</h3></summary>
+  <p><strong>Brief:</strong> Mengenali dua populasi ekstrem pada ujung kecerahan permukaan tinggi-padat dan sangat rendah yang sering luput dari klasifikasi klasik.</p>
+  <h4>Tujuan</h4><p>Pembaca mampu membedakan BCD (Blue Compact Dwarf) dari LSB (Low Surface Brightness) berdasarkan kecerahan permukaan pusat μ_0, warna, dan ukuran.</p>
+  <h4>Poin bahasan</h4><p>BCD (Zwicky): inti sangat terang dan biru akibat lonjakan pembentukan bintang kompak di dalam selubung eliptikal/irreguler redup (ukuran beberapa kpc, μ_0 sangat terang); LSB (seperti Malin 1): piringan eksponensial dengan μ_0(B) > 23 mag arcsec^-2 (jauh lebih redup dari nilai Freeman 21,65), warna biru-netral, kaya gas H I namun kerapatan permukaan rendah.</p>
+  <h4>Definisi &amp; notasi</h4><p>μ_0(B) > 23 mag arcsec^-2 (definisi praktis LSB); radius skala besar R_d pada LSB raksasa; M_B khas BCD (-12 hingga -17).</p>
+  <h4>Rumus &amp; prosedur</h4><p>Plotkan kecerahan permukaan pusat μ_0 terhadap skala panjang R_d; identifikasi LSB dari μ_0 redup ekstrem dan BCD dari inti kompak tinggi kontras dengan rasio fluks inti/selubung besar.</p>
+  <h4>Contoh &amp; latihan</h4><p>Contoh: Malin 1 memiliki piringan sangat luas dengan skala panjang puluhan kpc tetapi kecerahan permukaan pusat sangat redup (μ_0,B > 25 mag arcsec^-2) sehingga hanya inti terangnya yang mudah tampak pada survei dangkal. Latihan: Jelaskan mengapa survei dangkal di masa lalu secara sistematis melewatkan populasi galaksi LSB.</p>
+  <h4>Batas Cakupan</h4><p>Tidak membahas detail rasio materi gelap dominan pada kurva rotasi LSB (milik Buku 26).</p>
+  <h4>Keterkaitan</h4><p>Menutup Bab 6 dengan melengkapi spektrum ekstrem morfologi galaksi di luar urutan Hubble standar.</p>
+  <h4>Kesalahan umum</h4><p>Menganggap semua galaksi LSB berukuran kerdil; contoh seperti Malin 1 merupakan galaksi piringan terbesar yang dikenal di alam semesta.</p>
+  <p><strong>Sumber:</strong> Impey, C. &amp; Bothun, G. (1997), ARA&amp;A, 35, 267; Thuan, T. X. &amp; Martin, G. E. (1981), ApJ, 247, 823.</p>
   </details>
 </details>
 
 <details>
-<summary><h2>Bab 9: Profil Kecerahan Permukaan dan Hukum Sérsic</h2></summary>
-<p><strong>Catatan:</strong> Bab ini memindahkan klasifikasi dari inspeksi kualitatif mata menuju pemodelan matematis profil intensitas cahaya radial satu dimensi yang menjadi tulang punggung astrofisika galaksi kuantitatif.</p>
+<summary><h2>Bab 7: Galaksi cD, BCG, dan Galaksi Ekstrem di Pusat Gugus</h2></summary>
+<p><strong>Catatan:</strong> Bab ini mengupas tuntas morfologi dan sifat fotometrik unik galaksi tipe cD serta Brightest Cluster Galaxies (BCG) yang menempati dasar sumur potensial gugus galaksi.</p>
   <details>
-  <summary><h3>A. Definisi kecerahan permukaan dan independensi semu terhadap jarak Euclidean</h3></summary>
-  <p><strong>Catatan:</strong> Sifat unik besaran energi per satuan luas sudut pada ruang Euclidean statis.</p>
-  <p><strong>Brief:</strong></p>
-  <h4>Tujuan</h4><p>Membuktikan secara matematis mengapa kecerahan permukaan tampak μ(R) tidak bergantung pada jarak di alam semesta statis lokal.</p>
-  <h4>Poin bahasan</h4><p>Hubungan intensitas I (fluks per satuan sudut ruang steradian atau arcsec²); konversi ke magnitudo per detik busur persegi μ = −2,5 log10(I) + ZP; pembatalan faktor 1/d² oleh pertumbuhan luas fisik per arcsec² sebesar d²; catatan bahwa hukum ini tidak lagi berlaku pada redshift tinggi akibat peredupan (1+z)⁻⁴.</p>
-  <h4>Definisi &amp; notasi</h4><p>Kecerahan permukaan I(R) dan μ(R) (mag arcsec⁻²); titik nol fotometrik ZP; radius efektif R_e.</p>
-  <h4>Rumus &amp; prosedur</h4><p>Fluks dari elemen luas fisik dA pada jarak d adalah dF = (L_A dA) / (4π d²), sedangkan sudut ruangnya dΩ = dA / d². Maka I = dF/dΩ = L_A / (4π), bebas dari d. Dalam magnitudo: μ = −2,5 log10(I) + C.</p>
-  <h4>Contoh &amp; latihan</h4><p>Sebuah daerah dengan I = 10⁻⁴ kali fluks titik nol ZP = 25,0 mag arcsec⁻² memiliki μ = 25,0 − 2,5(−4) = 35,0 mag arcsec⁻² (sangat redup). Latihan: hitung perbandingan kecerahan permukaan μ_A − μ_B apabila I_A = 100 I_B.</p>
-  <h4>Batas Cakupan</h4><p>Tidak menurunkan peredupan Tolman kosmologis penuh dalam metrik FLRW (dibahas ringkas di Bab 18). Sumber: Binney, J. & Merrifield, M. (1998), Galactic Astronomy; Graham, A. W. & Driver, S. P. (2005), arXiv:astro-ph/0503176.</p>
-  <h4>Keterkaitan</h4><p>Menjadi definisi dasar untuk hukum de Vaucouleurs (subbab B), Freeman (subbab C), dan Sérsic (subbab D).</p>
-  <h4>Kesalahan umum</h4><p>Mengira kecerahan permukaan galaksi di jarak 100 Mpc lebih redup 100 kali daripada galaksi identik di jarak 10 Mpc di ruang lokal.</p>
+  <summary><h3>A. Definisi Yerkes Tipe cD (Morgan 1958) dan Brightest Cluster Galaxies (BCG)</h3></summary>
+  <p><strong>Brief:</strong> Menjelaskan asal-usul klasifikasi cD dalam sistem Yerkes serta perbedaannya secara konsep dari istilah BCG.</p>
+  <h4>Tujuan</h4><p>Pembaca mampu membedakan definisi morfologis galaksi cD dari definisi statistik-lingkungan Brightest Cluster Galaxy (BCG).</p>
+  <h4>Poin bahasan</h4><p>Asal notasi Yerkes (Morgan 1958; Matthews, Morgan &amp; Schmidt 1964): huruf 'D' menandakan inti mirip eliptikal dengan selubung difus luas, awalan 'c' merujuk pada analogi bintang supergiant c pada spektrum MK; definisi BCG sebagai galaksi paling terang di dalam sebuah gugus galaksi; fakta bahwa tidak semua BCG adalah cD dan sebagian cD berada di sub-gugus.</p>
+  <h4>Definisi &amp; notasi</h4><p>Notasi cD, D, gE; BCG (Brightest Cluster Galaxy); luminositas tipikal M_V ≈ -22 hingga -23,5 mag.</p>
+  <h4>Rumus &amp; prosedur</h4><p>Pisahkan dua pertanyaan observasi: (1) apakah galaksi memiliki magnitudo paling terang di gugusnya (BCG), dan (2) apakah profil permukaannya memiliki selubung berlebih di luar R^(1/4) (cD).</p>
+  <h4>Contoh &amp; latihan</h4><p>Contoh: NGC 6166 di gugus Abell 2199 merupakan prototipe sekaligus BCG dan cD, sedangkan beberapa BCG pada gugus muda berinteraksi masih menampakkan morfologi eliptikal biasa tanpa selubung simetris penuh. Latihan: Jelaskan mengapa penamaan 'cD' dipinjam dari klasifikasi kecerahan bintang supergiant.</p>
+  <h4>Batas Cakupan</h4><p>Tidak membahas detail pendinginan aliran gas (cooling flows) sinar-X pada medium intragugus (milik Buku 28).</p>
+  <h4>Keterkaitan</h4><p>Menghubungkan kembali sistem Yerkes (Subbab 1E) dengan pembahasan spesifik morfologi pusat gugus.</p>
+  <h4>Kesalahan umum</h4><p>Menganggap istilah BCG dan cD adalah sinonim sempurna tanpa memeriksa keberadaan selubung cahaya berlebih pada profil fotometri.</p>
+  <p><strong>Sumber:</strong> Morgan, W. W. (1958), PASP, 70, 364; Matthews, T. A. et al. (1964), ApJ, 140, 35; Oemler, A. (1976), ApJ, 209, 693.</p>
   </details>
   <details>
-  <summary><h3>B. Hukum de Vaucouleurs R^(1/4) untuk galaksi eliptis klasik dan tonjolan</h3></summary>
-  <p><strong>Catatan:</strong> Model empiris satu skala yang sangat sukses mendeskripsikan sferoid terang selama puluhan tahun.</p>
-  <p><strong>Brief:</strong></p>
-  <h4>Tujuan</h4><p>Menghitung profil intensitas, magnitudo permukaan, dan fluks terintegrasi menggunakan hukum R^(1/4) de Vaucouleurs.</p>
-  <h4>Poin bahasan</h4><p>Persamaan klasik μ(R) = μ_e + 8,327 [(R/R_e)^(1/4) − 1]; hubungan kecerahan pusat μ_0 = μ_e − 8,327; kecerahan permukaan rata-rata di dalam R_e yaitu ⟨μ⟩_e = μ_e − 1,393; keterbatasan hukum R^(1/4) pada galaksi kerdil maupun eliptis superraksasa.</p>
-  <h4>Definisi &amp; notasi</h4><p>Radius efektif R_e (radius yang melingkupi tepat 50% total fluks cahaya); intensitas efektif I_e = I(R_e); profil de Vaucouleurs (kasus khusus Sérsic n = 4).</p>
-  <h4>Rumus &amp; prosedur</h4><p>I(R) = I_e exp{−7,669 [(R/R_e)^(1/4) − 1]}. Dalam satuan magnitudo: μ(R) = μ_e + 8,327 [(R/R_e)^(1/4) − 1]. Perhatikan 2,5 × 7,669 / ln(10) = 8,327.</p>
-  <h4>Contoh &amp; latihan</h4><p>Jika galaksi eliptis memiliki μ_e = 20,0 mag arcsec⁻² dan R_e = 10″, maka pada pusat R = 0 diperoleh μ_0 = 20,0 − 8,327 = 11,67 mag arcsec⁻², sementara pada R = 160″ (R/R_e = 16, sehingga 16^(1/4) = 2), μ(160″) = 20,0 + 8,327 = 28,33 mag arcsec⁻². Latihan: hitung ⟨μ⟩_e dan selisih μ(2R_e) − μ_e.</p>
-  <h4>Batas Cakupan</h4><p>Tidak membahas penyimpangan inti datar (core depletion) pada eliptis masif yang memerlukan profil core-Sérsic (lihat Bab 10). Sumber: Graham, A. W. & Driver, S. P. (2005), arXiv:astro-ph/0503176 (Eq. 7 & 9).</p>
-  <h4>Keterkaitan</h4><p>Menyambung definisi μ(R) subbab A dan merupakan kasus n = 4 dari perumuman Sérsic pada subbab D.</p>
-  <h4>Kesalahan umum</h4><p>Menggunakan koefisien 7,669 langsung di persamaan magnitudo tanpa mengonversinya dengan faktor 2,5 / ln(10) menjadi 8,327.</p>
+  <summary><h3>B. Selubung Difus Diperluas (Extended Envelope) di Luar Profil R^(1/4)</h3></summary>
+  <p><strong>Brief:</strong> Mengkuantifikasi tanda fotometrik utama galaksi cD yaitu kelebihan cahaya di radius luar dibandingkan ekstrapolasi hukum de Vaucouleurs.</p>
+  <h4>Tujuan</h4><p>Pembaca mampu mengenali deviasi positif profil radial cD terhadap hukum R^(1/4) dan melakukan dekomposisi dua komponen (inti + selubung).</p>
+  <h4>Poin bahasan</h4><p>Profil cD menurut Schombert (1986, 1988): di bagian dalam (r < 20-50 kpc) mengikuti R^(1/4) atau Sérsic n ≈ 4, namun pada radius luar (r > 50-100 kpc) kurva μ(r) melandai lebih lambat dari ekstrapolasi R^(1/4) (kelebihan kecerahan permukaan); skala ukuran selubung yang dapat melampaui 100-300 kpc.</p>
+  <h4>Definisi &amp; notasi</h4><p>Deviasi profil Δμ = μ_obs - μ_R1/4 < 0 (lebih terang pada magnitudo); radius break r_break (kpc); indeks Sérsic luar.</p>
+  <h4>Rumus &amp; prosedur</h4><p>Cocokkan profil de Vaucouleurs atau Sérsic pada rentang dalam (1-30 kpc); kurangkan model tersebut dari profil teramati pada radius besar; tandai selubung cD apabila terdapat kelebihan fluks sistematis lebih dari 0,3-0,5 mag arcsec^-2 pada μ > 24-25 mag arcsec^-2.</p>
+  <h4>Contoh &amp; latihan</h4><p>Contoh: Jika model R^(1/4) memprediksi μ = 26,0 mag arcsec^-2 pada r = 80 kpc namun observasi dalam mengukur μ = 24,8 mag arcsec^-2, terdapat kelebihan cahaya sebesar 1,2 mag arcsec^-2 yang mengindikasikan selubung cD kuat. Latihan: Mengapa pengurangan langit (sky subtraction) yang terlalu tinggi sebesar 1% saja dapat menghapus sinyal selubung cD pada μ = 26 mag arcsec^-2?</p>
+  <h4>Batas Cakupan</h4><p>Tidak membahas detail teknik pemrosesan citra langit khusus survei LSB secara mendalam (milik buku instrumentasi/observasi).</p>
+  <h4>Keterkaitan</h4><p>Menggunakan hukum de Vaucouleurs (Bab 2C) sebagai garis dasar pengukur deviasi luar pada galaksi cD.</p>
+  <h4>Kesalahan umum</h4><p>Mengklasifikasikan galaksi eliptikal raksasa berindeks Sérsic n = 8 sebagai cD hanya karena kurva luarnya landai tanpa membandingkannya dengan fit dua komponen.</p>
+  <p><strong>Sumber:</strong> Oemler, A. (1976), ApJ, 209, 693; Schombert, J. M. (1986), ApJS, 60, 603; Schombert, J. M. (1988), ApJ, 328, 475.</p>
   </details>
   <details>
-  <summary><h3>C. Profil cakram eksponensial Freeman dan panjang skala h</h3></summary>
-  <p><strong>Catatan:</strong> Model baku untuk distribusi cahaya radial cakram spiral dan galaksi kerdil tipe lanjut.</p>
-  <p><strong>Brief:</strong></p>
-  <h4>Tujuan</h4><p>Menentukan panjang skala cakram h, radius efektif R_e, dan total luminositas dari profil eksponensial dua dimensi.</p>
-  <h4>Poin bahasan</h4><p>Persamaan I(R) = I_0 exp(−R/h); sifat linier plot μ(R) terhadap R dengan kemiringan 1,086/h; hubungan tepat R_e = 1,678 h; penemuan hukum Freeman (1970) tentang μ_0,B ≈ 21,65 mag arcsec⁻² beserta bias seleksi kecerahan permukaan rendah.</p>
-  <h4>Definisi &amp; notasi</h4><p>Panjang skala cakram h; kecerahan permukaan pusat I_0 dan μ_0; profil eksponensial (kasus khusus Sérsic n = 1).</p>
-  <h4>Rumus &amp; prosedur</h4><p>I(R) = I_0 exp(−R/h) atau μ(R) = μ_0 + 1,0857 (R/h). Luminositas total cakram tak terbatas: L_tot = 2π I_0 h². Radius efektif memenuhi 1,678 h = R_e, sehingga μ_e = μ_0 + 1,822 dan ⟨μ⟩_e = μ_e − 0,699.</p>
-  <h4>Contoh &amp; latihan</h4><p>Sebuah cakram spiral dengan μ_0 = 21,0 mag arcsec⁻² dan h = 3,0 kpc memiliki R_e = 1,678 × 3,0 = 5,03 kpc, μ_e = 22,82 mag arcsec⁻², dan ⟨μ⟩_e = 22,12 mag arcsec⁻². Latihan: tentukan nilai h dari dua titik ukur μ(2 kpc) = 21,72 dan μ(6 kpc) = 23,17 mag arcsec⁻².</p>
-  <h4>Batas Cakupan</h4><p>Tidak membahas pemotongan tepi luar (*truncation/break*) cakram Tipe II/III pada radius sangat besar. Sumber: Graham, A. W. & Driver, S. P. (2005), arXiv:astro-ph/0503176 (Eq. 7, 9, 19); Binney, J. & Merrifield, M. (1998), Galactic Astronomy.</p>
-  <h4>Keterkaitan</h4><p>Menjadi pasangan komplementer hukum R^(1/4) subbab B untuk membangun dekomposisi tonjolan–cakram di Bab 10.</p>
-  <h4>Kesalahan umum</h4><p>Menyamakan panjang skala h dengan radius setengah-cahaya R_e padahal R_e lebih besar 67,8% daripada h.</p>
+  <summary><h3>C. Multi-Inti (Multiple Nuclei) dan Indikasi Fotometrik Cannibalism</h3></summary>
+  <p><strong>Brief:</strong> Menguraikan fitur morfologis khas berupa beberapa inti sekunder di dalam selubung utama galaksi cD.</p>
+  <h4>Tujuan</h4><p>Pembaca mampu mengevaluasi fraksi multi-inti pada galaksi cD dan membedakan pendamping nyata yang menyatu dari proyeksi galaksi gugus lain.</p>
+  <h4>Poin bahasan</h4><p>Pengamatan Tonry (1985) &amp; Hoessel (1980): sekitar ~30-50% galaksi cD/BCG memiliki satu atau lebih inti sekunder di dalam proyeksi r < 10-20 kpc; metode pemisahan proyeksi acak vs interaksi nyata menggunakan selisih kecepatan radial (Δv < 300-500 km s^-1 untuk kandidat terikat/merger vs Δv > 1.000 km s^-1 untuk proyeksi anggota gugus cepat).</p>
+  <h4>Definisi &amp; notasi</h4><p>Fraksi multi-inti f_MN; jarak proyeksi Δr_proj (kpc); selisih kecepatan radial Δv = c Δz / (1+z) (km s^-1).</p>
+  <h4>Rumus &amp; prosedur</h4><p>Identifikasi puncak kecerahan sekunder di dalam selubung cD menggunakan citra setelah pengurangan model halus; bandingkan kecepatan radial tiap inti untuk memisahkan pasangan yang benar-benar terikat.</p>
+  <h4>Contoh &amp; latihan</h4><p>Contoh: Galaksi cD NGC 6166 memiliki tiga komponen nuklear dekat dalam proyeksi; pengukuran spektroskopi menunjukkan beberapa di antaranya memiliki selisih kecepatan besar sehingga sebagian merupakan proyeksi/lintasan cepat di pusat Abell 2199. Latihan: Jelaskan mengapa tingginya kepadatan galaksi di pusat gugus memperbesar peluang proyeksi semu inti ganda.</p>
+  <h4>Batas Cakupan</h4><p>Tidak membahas detail penurunan matematis gesekan dinamis Chandrasekhar yang menyebabkan orbital decay (milik Buku 26 dan Buku 27).</p>
+  <h4>Keterkaitan</h4><p>Melengkapi ciri morfologi selubung cD (Subbab 7B) dan mempersiapkan perbandingan sifat lingkungan gugus (Bab 15).</p>
+  <h4>Kesalahan umum</h4><p>Menganggap setiap titik terang kedua di dalam selubung cD pasti merupakan inti galaksi yang sedang berada pada tahap akhir fusi.</p>
+  <p><strong>Sumber:</strong> Hausman, M. A. &amp; Ostriker, J. P. (1978), ApJ, 224, 320; Tonry, J. L. (1985), AJ, 90, 2431.</p>
   </details>
   <details>
-  <summary><h3>D. Perumuman profil Sérsic I(R) dan makna fisis indeks n</h3></summary>
-  <p><strong>Catatan:</strong> Kerangka kerja terpadu yang menyatukan profil Gaussian, eksponensial, de Vaucouleurs, dan eliptis superraksasa.</p>
-  <p><strong>Brief:</strong></p>
-  <h4>Tujuan</h4><p>Menjelaskan peran ketiga parameter bebas (I_e, R_e, n) pada profil Sérsic dan menafsirkan variasi kelengkungan radial terhadap indeks n.</p>
-  <h4>Poin bahasan</h4><p>Persamaan Sérsic (1963; 1968): I(R) = I_e exp{−b_n [(R/R_e)^(1/n) − 1]}; kasus khusus: n = 0,5 (Gaussian), n = 1 (cakram eksponensial), n = 4 (de Vaucouleurs); korelasi n besar dengan puncak pusat tajam dan sayap luar luas.</p>
-  <h4>Definisi &amp; notasi</h4><p>Indeks Sérsic n (parameter bentuk); konstanta normalisasi b_n; fungsi gamma tak lengkap γ(2n, b_n) = Γ(2n)/2.</p>
-  <h4>Rumus &amp; prosedur</h4><p>Definisi eksak b_n memastikan separuh fluks berada di dalam R_e: Γ(2n) = 2 γ(2n, b_n). Aproksimasi analitik Ciotti & Bertin (1999) akurat untuk n > 0,5: b_n ≈ 2n − 1/3 + 4/(405n) + 46/(25515n²).</p>
-  <h4>Contoh &amp; latihan</h4><p>Untuk n = 1: b_1 ≈ 2 − 0,333 + 0,010 = 1,677 (eksak 1,678). Untuk n = 4: b_4 ≈ 8 − 0,333 + 0,002 = 7,669 (eksak 7,669). Untuk n = 2: b_2 ≈ 3,672. Latihan: hitung b_3 menggunakan aproksimasi Ciotti–Bertin hingga tiga desimal.</p>
-  <h4>Batas Cakupan</h4><p>Tidak membahas penurunan statistik entropi non-ekstensif Tsallis yang mencoba menjelaskan asal-usul profil Sérsic. Sumber: Graham, A. W. & Driver, S. P. (2005), arXiv:astro-ph/0503176 (Sérsic 1963; 1968).</p>
-  <h4>Keterkaitan</h4><p>Menyintesis subbab B dan C dan dipakai langsung untuk analisis konsentrasi cahaya pada subbab E.</p>
-  <h4>Kesalahan umum</h4><p>Memakai aproksimasi linier b_n ≈ 2n − 0,33 tanpa syarat domain saat memasang profil dengan indeks n sangat kecil (<0,5).</p>
+  <summary><h3>D. Perbedaan cD dari Eliptikal Raksasa Biasa (gE) melalui Profil Kecerahan Permukaan</h3></summary>
+  <p><strong>Brief:</strong> Menyajikan perbandingan kuantitatif sistematis antara galaksi cD dan eliptikal raksasa normal (gE) di luar selubung.</p>
+  <h4>Tujuan</h4><p>Pembaca mampu membedakan profil, kemiringan logaritmik, ukuran efektif, dan posisi pada relasi skala antara cD dan gE.</p>
+  <h4>Poin bahasan</h4><p>Perbedaan utama: (1) profil tunggal Sérsic sering gagal di r > 50 kpc pada cD (membutuhkan dua komponen); (2) ukuran efektif R_e dan luminositas cD lebih tinggi daripada tren gE standar; (3) pada bidang Kormendy (R_e, μ_e), cD bergeser ke kecerahan permukaan efektif rata-rata lebih redup pada R_e sangat besar; (4) rasio massa-terhadap-cahaya dan dispersi kecepatan luar yang meningkat (rising σ(r)).</p>
+  <h4>Definisi &amp; notasi</h4><p>Profil ganda Sérsic; R_e (kpc); kemiringan profil luar β = -d(log I)/d(log r); profil dispersi kecepatan radial σ(r).</p>
+  <h4>Rumus &amp; prosedur</h4><p>Lakukan uji komparasi fit tunggal (Sérsic) vs ganda (Sérsic dalam + eksponensial/Sérsic luar) menggunakan Δχ^2 atau kriteria informasi BIC; plotkan titik galaksi pada diagram Kormendy (log R_e vs ⟨μ⟩_e).</p>
+  <h4>Contoh &amp; latihan</h4><p>Contoh: Eliptikal raksasa terisolasi NGC 4472 dapat dimodelkan cukup baik oleh satu profil Sérsic n ≈ 5-6 hingga radius besar, sedangkan NGC 6166 menunjukkan patahan jelas dan selubung datar meluas hingga ratusan kpc. Latihan: Sebutkan tiga metrik observasional yang bersama-sama memisahkan cD dari gE.</p>
+  <h4>Batas Cakupan</h4><p>Tidak membahas detail dinamika potensial halo materi gelap gugus di sekitar cD (milik Buku 26).</p>
+  <h4>Keterkaitan</h4><p>Menghubungkan sifat eliptikal standar (Bab 2C) dengan anomali posisi cD pada hubungan penskalaan (Bab 11C).</p>
+  <h4>Kesalahan umum</h4><p>Menganggap setiap galaksi eliptikal paling terang di lapangan (field) dengan M_V < -22 otomatis memiliki selubung cD.</p>
+  <p><strong>Sumber:</strong> Schombert, J. M. (1988), ApJ, 328, 475; Graham, A. W. et al. (1996), ApJ, 465, 534.</p>
   </details>
   <details>
-  <summary><h3>E. Konsentrasi cahaya, fungsi Petrosian, dan gradien logaritmik Sérsic</h3></summary>
-  <p><strong>Catatan:</strong> Kaitan analitik antara parameter parametrik n dan ukuran konsentrasi cahaya non-parametrik.</p>
-  <p><strong>Brief:</strong></p>
-  <h4>Tujuan</h4><p>Menghitung rasio konsentrasi cahaya analitik C_Re(α) dan menafsirkan bentuk fungsi Petrosian η(R) untuk berbagai nilai n.</p>
-  <h4>Poin bahasan</h4><p>Persamaan konsentrasi analitik Trujillo, Graham, & Caon (2001): C_Re(α) = γ(2n, b α^(1/n)) / γ(2n, b); sifat monotonik meningkatnya konsentrasi terhadap indeks n; fungsi Petrosian 2,5 log[η(R)] = μ(R) − ⟨μ⟩_R untuk menentukan bukaan fotometri bebas redshift.</p>
-  <h4>Definisi &amp; notasi</h4><p>Konsentrasi cahaya C_Re(α) (rasio fluks di dalam radius αR_e terhadap fluks di dalam R_e); rasio Petrosian η(R) = I(R) / ⟨I⟩_R.</p>
-  <h4>Rumus &amp; prosedur</h4><p>η(R) = I(R) / [2/R² ∫_0^R I(r) r dr]. Pada survei SDSS, radius Petrosian R_P ditetapkan di titik saat η(R_P) = 0,2 (atau 2,5 log η = +1,75 mag).</p>
-  <h4>Contoh &amp; latihan</h4><p>Pada profil Sérsic n = 1, aperture 2R_P melingkupi >99% total cahaya, sedangkan pada profil n = 4 (de Vaucouleurs), karena sayap luar sangat panjang, aperture 2R_P hanya menangkap sekitar 82% total cahaya. Latihan: jelaskan konsekuensi bias magnitudo total pada eliptis bila memakai fotometri Petrosian tanpa koreksi.</p>
-  <h4>Batas Cakupan</h4><p>Algoritma pengukuran piksel CAS berbasis Petrosian dibahas lengkap pada Bab 11. Sumber: Graham, A. W. & Driver, S. P. (2005), arXiv:astro-ph/0503176 (Eq. 23, 28, 31).</p>
-  <h4>Keterkaitan</h4><p>Menutup Bab 9 dan menjadi jembatan analitik ke pengukuran dekomposisi 2D (Bab 10) dan indeks non-parametrik (Bab 11).</p>
-  <h4>Kesalahan umum</h4><p>Mengasumsikan bukaan 2R_P selalu menangkap 100% cahaya galaksi untuk seluruh nilai indeks Sérsic n.</p>
-  </details>
-</details>
-
-<details>
-<summary><h2>Bab 10: Fotometri Isofotal dan Dekomposisi Tonjolan–Cakram</h2></summary>
-<p><strong>Catatan:</strong> Bab ini menerangkan alur teknis ekstraksi parameter morfologis dari citra CCD digital nyata, mulai dari reduksi langit hingga pemodelan dua dimensi dan pengendalian galat PSF.</p>
-  <details>
-  <summary><h3>A. Kalibrasi citra, pemotongan bintang latar depan, dan estimasi langit</h3></summary>
-  <p><strong>Catatan:</strong> Pra-pemrosesan krusial sebelum melakukan fitting isofotal atau pemodelan galaksi.</p>
-  <p><strong>Brief:</strong></p>
-  <h4>Tujuan</h4><p>Menyusun langkah kalibrasi fotometrik dan masking sumber pencemar untuk mencegah bias sistematis pada profil radial luar galaksi.</p>
-  <h4>Poin bahasan</h4><p>Pengurangan bias/dark dan koreksi flat-field; deteksi dan penutupan (*masking*) bintang latar depan maupun galaksi tetangga; estimasi nilai latar belakang langit (modus/median dengan sigma-clipping); dampak kesalahan 1% pada langit terhadap sayap luar Sérsic n besar.</p>
-  <h4>Definisi &amp; notasi</h4><p>Masking sumber pencemar; sigma-clipping; latar langit lokal S_sky; derau pembacaan dan derau Poisson.</p>
-  <h4>Rumus &amp; prosedur</h4><p>Ketidakpastian kecerahan permukaan akibat galat pengurangan langit δS_sky: δμ = −2,5 log10(1 ± δS_sky / I(R)) ≈ ±1,086 × (δS_sky / I(R)). Bila I(R) mendekati nilai δS_sky, galat magnitudo membengkak tak terbatas.</p>
-  <h4>Contoh &amp; latihan</h4><p>Pada kontur luar μ = 27 mag arcsec⁻² di mana I(R) hanya dua kali lebih besar daripada δS_sky, galat kecerahan permukaan mencapai ≈ ±0,54 mag arcsec⁻². Latihan: tentukan batas maksimum radius pengukuran yang reliabel bila disyaratkan δμ ≤ 0,2 mag.</p>
-  <h4>Batas Cakupan</h4><p>Tidak membahas instrumentasi teknis detektor CCD, pengurangan sinar kosmik kompleks, atau pipeline teleskop tertentu. Sumber: Frei, Z. et al. (1996), AJ 111, 174; Graham, A. W. & Driver, S. P. (2005), arXiv:astro-ph/0503176.</p>
-  <h4>Keterkaitan</h4><p>Menjadi prasyarat kualitas data sebelum ekstraksi elips isofotal pada subbab B.</p>
-  <h4>Kesalahan umum</h4><p>Membiarkan nilai langit ditentukan terlalu dekat dengan tepi galaksi eliptis raksasa sehingga sayap luar galaksi ikut terpotong sebagai langit (oversubtraction).</p>
-  </details>
-  <details>
-  <summary><h3>B. Pemasangan elips isofotal, pergeseran sudut posisi, dan harmonik Fourier</h3></summary>
-  <p><strong>Catatan:</strong> Ekstraksi kurva radial geometri elips menggunakan algoritma iteratif Jedrzejewski.</p>
-  <p><strong>Brief:</strong></p>
-  <h4>Tujuan</h4><p>Menafsirkan profil radial eliptisitas ε(R), sudut posisi PA(R), pergeseran pusat (x_0, y_0), dan harmonik a_4/a dalam mendeteksi fitur internal.</p>
-  <h4>Poin bahasan</h4><p>Pemasangan elips konsentris berbasis pengambilan sampel harmonik intensitas sepanjang kontur; interpretasi *isophote twist* (perubahan PA(R) akibat triaksialitas atau interaksi); tanda bintang/cakram tipis (a_4 > 0) versus kotak/boxy (a_4 < 0).</p>
-  <h4>Definisi &amp; notasi</h4><p>Isophote twist ΔPA(R); koefisien a_3, b_3 (asimetri), a_4, b_4 (bentuk kotak/cakram); langkah radius logaritmik.</p>
-  <h4>Rumus &amp; prosedur</h4><p>Intensitas sepanjang elips percobaan didekomposisi menjadi I(θ) = I_0 + Σ [A_n sin(nθ) + B_n cos(nθ)]. Elips optimal tercapai ketika |A_1|, |B_1|, |A_2|, |B_2| diminimalkan di bawah ambang toleransi.</p>
-  <h4>Contoh &amp; latihan</h4><p>Pergeseran PA sebesar 35° dari R = 5″ ke R = 30″ disertai lonjakan ε dari 0,15 ke 0,55 di R = 18″ umumnya menandakan keberadaan batang bintang miring terhadap sumbu mayor cakram. Latihan: tafsirkan fungsi profil yang memperlihatkan puncak B_3/a besar pada satu sisi radius.</p>
-  <h4>Batas Cakupan</h4><p>Tidak menurunkan pembuktian matematika konvergensi algoritma Newton–Raphson Jedrzejewski. Sumber: Binney, J. & Merrifield, M. (1998), Galactic Astronomy; Emsellem, E. et al. (2011), MNRAS 414, 888.</p>
-  <h4>Keterkaitan</h4><p>Menghubungkan data mentah subbab A ke parameter boxy/disky Bab 2 serta dekomposisi dua komponen pada subbab C.</p>
-  <h4>Kesalahan umum</h4><p>Memaksa sudut posisi dan pusat elips tetap konstan saat memindai galaksi berbatang atau galaksi yang mengalami *isophote twist* kuat.</p>
-  </details>
-  <details>
-  <summary><h3>C. Dekomposisi dua komponen Sérsic–eksponensial dan penentuan B/T</h3></summary>
-  <p><strong>Catatan:</strong> Pemisahan fluks cahaya tonjolan pusat dan cakram luar untuk klasifikasi morfologi kuantitatif.</p>
-  <p><strong>Brief:</strong></p>
-  <h4>Tujuan</h4><p>Menghitung rasio luminositas tonjolan terhadap total (B/T) dengan memadukan komponen Sérsic dan cakram eksponensial.</p>
-  <h4>Poin bahasan</h4><p>Model gabungan I(R) = I_bulge(R; I_e, R_e, n) + I_disk(R; I_0, h); integrasi fluks total masing-masing komponen; degenerasi antara nilai n_bulge dan rasio B/T bila fitting dilakukan hanya pada profil 1D tanpa informasi bentuk 2D; perbandingan fitting 1D versus 2D (GALFIT/IMFIT).</p>
-  <h4>Definisi &amp; notasi</h4><p>Rasio B/T = L_B / (L_B + L_D); jumlah komponen fotometrik (N = 2 atau 3 dengan batang); degenerasi parameter n–B/T.</p>
-  <h4>Rumus &amp; prosedur</h4><p>Fluks total cakram eksponensial: L_D = 2π I_0 h². Fluks total tonjolan Sérsic: L_B = 2π n I_e R_e² e^(b_n) Γ(2n) / b_n^(2n). Rasio fotometrik B/T = L_B / (L_B + L_D).</p>
-  <h4>Contoh &amp; latihan</h4><p>Sebuah galaksi spiral memiliki L_B = 1,5×10¹⁰ L_☉ dan L_D = 4,5×10¹⁰ L_☉; maka B/T = 1,5/6,0 = 0,25 (khas transisi Sa/Sb). Latihan: hitung rasio perubahan B/T apabila penambahan komponen batang menyerap 15% fluks yang semula dikira milik tonjolan.</p>
-  <h4>Batas Cakupan</h4><p>Tidak mengoperasikan manual kode perangkat lunak GALFIT atau Peng et al. secara baris demi baris. Sumber: Graham, A. W. & Driver, S. P. (2005), arXiv:astro-ph/0503176 (Eq. 19); Graham, A. & Worley, C. (2008), MNRAS 388, 1708.</p>
-  <h4>Keterkaitan</h4><p>Menggunakan fungsi Sérsic dan eksponensial Bab 9 serta menyediakan angka B/T objektif untuk klasifikasi Sa–Sd Bab 4.</p>
-  <h4>Kesalahan umum</h4><p>Memasukkan seluruh cahaya batang pusat ke dalam komponen tonjolan sehingga menaksir B/T dan indeks n secara berlebihan.</p>
-  </details>
-  <details>
-  <summary><h3>D. Pengaruh Point Spread Function (PSF) seeing dan koreksi konvolusi</h3></summary>
-  <p><strong>Catatan:</strong> Bagaimana kaburnya atmosfer atau difraksi teleskop mendistorsi profil pusat galaksi.</p>
-  <p><strong>Brief:</strong></p>
-  <h4>Tujuan</h4><p>Memodelkan efek konvolusi PSF terhadap profil Sérsic dan menjelaskan mengapa perbandingan model harus dilakukan di ruang citra terkonvolusi.</p>
-  <h4>Poin bahasan</h4><p>Penyebaran cahaya puncak pusat ke radius lebih besar akibat *seeing* atmosfer atau difraksi; penurunan semu indeks Sérsic n dan perbesaran semu R_e bila PSF diabaikan; kebutuhan bintang referensi tak jenuh untuk mengukur FWHM dan profil Moffat PSF.</p>
-  <h4>Definisi &amp; notasi</h4><p>Point Spread Function (PSF); Full Width at Half Maximum (FWHM); konvolusi dua dimensi I_obs = I_true ⊗ PSF.</p>
-  <h4>Rumus &amp; prosedur</h4><p>Aturan pemodelan maju (*forward modeling*): daripada mendekonvolusi citra berderau, konvolusikan model analitik M(x, y; θ) dengan citra PSF empiris lalu minimalkan χ² = Σ [(I_obs − (M ⊗ PSF)) / σ_pix]².</p>
-  <h4>Contoh &amp; latihan</h4><p>Pada citra dengan FWHM = 1,2″, sebuah tonjolan kompak ber-R_e = 0,6″ akan terlihat lebih melebar dan tampak seperti profil n ≈ 1,5 padahal nilai intrinsiknya n = 4,0. Latihan: hitung perbandingan FWHM/R_e dan tentukan apakah profil nukleus masih dapat diresolusi.</p>
-  <h4>Batas Cakupan</h4><p>Tidak mengulas teknik optika adaptif (AO) atau rekonstruksi citra interferometri radio. Sumber: Graham, A. W. & Driver, S. P. (2005), arXiv:astro-ph/0503176; Lotz, J. M. et al. (2004), AJ 128, 163.</p>
-  <h4>Keterkaitan</h4><p>Menyambung dekomposisi subbab C dan menjadi syarat wajib pada pengukuran CAS redshift tinggi di Bab 11 dan 18.</p>
-  <h4>Kesalahan umum</h4><p>Memasang fungsi Sérsic langsung ke profil pusat tanpa melakukan konvolusi PSF.</p>
-  </details>
-  <details>
-  <summary><h3>E. Model core-Sérsic, evaluasi residu dua dimensi, dan uji kelebihan parameter</h3></summary>
-  <p><strong>Catatan:</strong> Diagnostik lanjutan ketika model Sérsic tunggal atau dua komponen gagal menjelaskan pusat galaksi.</p>
-  <p><strong>Brief:</strong></p>
-  <h4>Tujuan</h4><p>Menggunakan peta residu dua dimensi dan kriteria informasi statistik untuk memutuskan perlunya komponen core-Sérsic, batang, atau lensa tambahan.</p>
-  <h4>Poin bahasan</h4><p>Profil *core-Sérsic* untuk eliptis raksasa berinti datar (defisit cahaya akibat pengosongan oleh lubang hitam ganda); pembacaan pola residu 2D (tanda silang batang, spiral tersembunyi, cincin); pencegahan *overfitting* menggunakan kriteria BIC/AIC atau uji F.</p>
-  <h4>Definisi &amp; notasi</h4><p>Core-Sérsic (Trujillo et al. 2004); radius patah R_b; residu ternormalisasi (Data − Model)/σ; overfitting.</p>
-  <h4>Rumus &amp; prosedur</h4><p>Kriteria Informasi Bayesian untuk perbandingan dua model: BIC = χ² + k ln(N), dengan k jumlah parameter bebas dan N jumlah piksel efektif. Model lebih rumit diterima jika menurunkan BIC secara bermakna (ΔBIC ≥ 10).</p>
-  <h4>Contoh &amp; latihan</h4><p>Penambahan komponen batang (6 parameter baru) pada citra N = 5000 piksel menambah penalti 6 ln(5000) ≈ 51,1. Bila χ² hanya turun sebesar 20, maka model lebih rumit ditolak oleh BIC. Latihan: tafsirkan peta residu 2D yang menunjukkan cincin biru konsentris setelah pengurangan tonjolan–cakram.</p>
-  <h4>Batas Cakupan</h4><p>Tidak membahas fisika dinamis pelemparkan bintang oleh lubang hitam biner supermasif (cakupan Buku 26/27). Sumber: Graham, A. W. & Driver, S. P. (2005), arXiv:astro-ph/0503176 (Sec. 2.7).</p>
-  <h4>Keterkaitan</h4><p>Menutup Bab 10 dan membandingkan pendekatan parametrik dengan morfologi non-parametrik Bab 11.</p>
-  <h4>Kesalahan umum</h4><p>Memilih model dengan parameter paling banyak hanya karena nilai χ² absolutnya paling kecil.</p>
+  <summary><h3>E. Hubungan cD dengan Cahaya Intragugus (Intracluster Light / ICL)</h3></summary>
+  <p><strong>Brief:</strong> Menjelaskan batas morfologis dan fotometrik yang kabur antara selubung luar galaksi cD dan cahaya intragugus difus (ICL).</p>
+  <h4>Tujuan</h4><p>Pembaca mampu membedakan definisi operasional selubung cD vs ICL berdasarkan ambang kecerahan permukaan dan kinematika bintang luar.</p>
+  <h4>Poin bahasan</h4><p>ICL sebagai populasi bintang yang tidak terikat pada galaksi individu melainkan pada potensial global gugus; peranan ambang fotometri praktis (sering μ_V ≈ 26,5 mag arcsec^-2 sebagai batas pemisah semu BCG vs ICL); transisi gradien dispersi kecepatan σ(r) dari nilai khas galaksi (~300 km s^-1) naik menuju dispersi gugus (~700-1.000 km s^-1).</p>
+  <h4>Definisi &amp; notasi</h4><p>μ_V ≈ 26,5 mag arcsec^-2 (ambang operasional); fraksi cahaya ICL terhadap total cahaya gugus (f_ICL ~ 10-40%); dispersi kecepatan bintang luar σ(r).</p>
+  <h4>Rumus &amp; prosedur</h4><p>Evaluasi dua pendekatan pemisahan: (1) pemotongan ambang kecerahan permukaan tetap dan (2) dekomposisi dua profil (komponen dalam BCG + komponen luar ICL ber-σ tinggi); nyatakan ketidakpastian pemisahan secara eksplisit.</p>
+  <h4>Contoh &amp; latihan</h4><p>Contoh: Jika σ bintang pada r = 10 kpc adalah 310 km s^-1 lalu naik tajam menjadi 650 km s^-1 pada r = 70 kpc (mendekati σ gugus 720 km s^-1), bintang luar tersebut lebih tepat diperlakukan sebagai ICL yang terikat potensial gugus. Latihan: Jelaskan mengapa mendefinisikan ICL semata dari ambang μ_V = 26,5 mag arcsec^-2 sensitif terhadap pita panjang gelombang dan peredupan redshift.</p>
+  <h4>Batas Cakupan</h4><p>Tidak membahas detail simulasi pelucutan bintang pasang surut penyebab ICL (milik Buku 27).</p>
+  <h4>Keterkaitan</h4><p>Menutup Bab 7 dan menjadi penutup blok deskripsi kelas morfologi utama (Bab 2-7) sebelum masuk ke pengukuran fotometri kuantitatif (Bab 8).</p>
+  <h4>Kesalahan umum</h4><p>Menganggap terdapat dinding batas fotometrik yang tajam tempat selubung cD berakhir dan ICL dimulai.</p>
+  <p><strong>Sumber:</strong> Mihos, J. C. et al. (2005), ApJ, 631, L41; Montes, M. (2022), Nature Astronomy, 6, 308; Bender, R. et al. (2015), ApJ, 807, 56.</p>
   </details>
 </details>
 
 <details>
-<summary><h2>Bab 11: Morfologi Kuantitatif Non-Parametrik: CAS, Gini, dan M20</h2></summary>
-<p><strong>Catatan:</strong> Bab ini menguraikan metode pengukuran bentuk galaksi tanpa mengasumsikan model analitik Sérsic atau eksponensial tertentu, sangat vital untuk survei masif dan galaksi tak beraturan.</p>
+<summary><h2>Bab 8: Fotometri Permukaan dan Dekomposisi Profil Cahaya Galaksi</h2></summary>
+<p><strong>Catatan:</strong> Bab ini meletakkan landasan matematis dan operasional pengukuran morfologi parametrik galaksi: kecerahan permukaan, integrasi Sérsic, Petrosian/Kron, isophote elips, dan pemodelan 2D.</p>
   <details>
-  <summary><h3>A. Indeks konsentrasi cahaya C berbasis radius Petrosian</h3></summary>
-  <p><strong>Catatan:</strong> Ukuran derajat pemusatan fluks bintang ke pusat galaksi yang korelatif dengan rasio B/T dan indeks n.</p>
-  <p><strong>Brief:</strong></p>
-  <h4>Tujuan</h4><p>Menghitung indeks konsentrasi Conselice C dari radius aperture 80% dan 20% fluks total serta memetakan rentang tipikal tiap kelas Hubble.</p>
-  <h4>Poin bahasan</h4><p>Definisi C = 5 log10(r_80 / r_20) di dalam radius 1,5 r_Petrosian; korelasi kuat dengan indeks Sérsic n; nilai khas C ≈ 4,0–4,5 untuk eliptis, ~3,0–3,8 untuk spiral awal, dan ~2,5–3,0 untuk spiral akhir/tak beraturan.</p>
-  <h4>Definisi &amp; notasi</h4><p>Indeks konsentrasi C; radius aperture melingkupi 20% fluks (r_20) dan 80% fluks (r_80); batas aperture Petrosian.</p>
-  <h4>Rumus &amp; prosedur</h4><p>C = 5 × log10(r_80 / r_20). Evaluasi ketergantungan pada PSF: bila r_20 ≤ FWHM, nilai C yang terukur akan tertekan lebih rendah dari nilai intrinsiknya.</p>
-  <h4>Contoh &amp; latihan</h4><p>Sebuah galaksi eliptis memiliki r_80 = 15,0″ dan r_20 = 2,0″; maka C = 5 log10(7,5) ≈ 4,38. Bandingkan dengan spiral lanjut (r_80 = 12,0″, r_20 = 3,2″) yang menghasilkan C ≈ 2,87. Latihan: hitung C untuk cakram eksponensial murni.</p>
-  <h4>Batas Cakupan</h4><p>Tidak digunakan sebagai satu-satunya penentu merger karena merger juga dapat memiliki konsentrasi sedang–rendah. Sumber: Conselice, C. J. (2003), ApJS 147(1), 1–28, doi:10.1086/375001.</p>
-  <h4>Keterkaitan</h4><p>Menjembatani konsentrasi analitik Bab 9 dengan dimensi asimetri dan kekasaran di subbab B–C.</p>
-  <h4>Kesalahan umum</h4><p>Membandingkan nilai C yang diukur dari citra definisi r_80/r_20 berbeda tanpa menyeragamkan aperture total.</p>
+  <summary><h3>A. Kecerahan Permukaan μ (mag arcsec^-2), Invariansi Jarak, dan Peredupan (1+z)^4</h3></summary>
+  <p><strong>Brief:</strong> Merumuskan konsep kecerahan permukaan astronomis serta membuktikan mengapa besaran ini independen terhadap jarak pada ruang Euklides statis.</p>
+  <h4>Tujuan</h4><p>Pembaca mampu menurunkan independensi jarak kecerahan permukaan dan menerapkan koreksi peredupan Tolman pada redshift kosmologis.</p>
+  <h4>Poin bahasan</h4><p>Definisi μ = -2,5 log10(F / Ω) + C (dalam mag arcsec^-2); pembuktian pembatalan jarak (F ∝ d^-2 dan Ω ∝ d^-2 sehingga F/Ω = konstan di ruang statis); efek ekspansi alam semesta Tolman surface brightness dimming I_obs ∝ (1 + z)^(-4) sehingga Δμ = 10 log10(1 + z) mag arcsec^-2 untuk fluks bolometrik.</p>
+  <h4>Definisi &amp; notasi</h4><p>I (fluks per satuan sudut ruang, misalnya L_⊙ pc^-2); μ (mag arcsec^-2); faktor Tolman (1+z)^(-4); konversi μ_V ≈ 21,57 - 2,5 log10(I / L_⊙ pc^-2) (dengan M_⊙,V = 4,83).</p>
+  <h4>Rumus &amp; prosedur</h4><p>Konversikan intensitas fisik I ke μ menggunakan konstanta zero-point pita terkait; pada galaksi ber-redshift z, kurangkan efek peredupan bolometrik Δμ = 10 log10(1 + z) sebelum membandingkannya dengan galaksi z ≈ 0.</p>
+  <h4>Contoh &amp; latihan</h4><p>Contoh: Untuk galaksi pada z = 1,0, peredupan Tolman bolometrik adalah Δμ = 10 log10(2) ≈ 3,01 mag arcsec^-2; sebuah fitur piringan z = 0 dengan μ = 23,5 mag arcsec^-2 akan meredup ke 26,51 mag arcsec^-2 (sebelum K-correction pita). Latihan: Hitung peredupan Tolman bolometrik pada z = 0,5 dan z = 2,0.</p>
+  <h4>Batas Cakupan</h4><p>Tidak membahas penurunan metrik FLRW dari relativitas umum yang melahirkan faktor (1+z)^4 (milik buku kosmologi).</p>
+  <h4>Keterkaitan</h4><p>Menjadi fondasi seluruh parameter kecerahan permukaan pada Bab 2-7 dan efek redshift di Bab 16B.</p>
+  <h4>Kesalahan umum</h4><p>Menganggap peredupan Tolman hanya berlaku faktor (1+z)^2 (seperti fluks dari sumber titik) alih-alih (1+z)^4 untuk sumber diperluas.</p>
+  <p><strong>Sumber:</strong> Tolman, R. C. (1930), PNAS, 16, 511; Binney, J. &amp; Merrifield, M. (1998), Galactic Astronomy; Graham, A. W. &amp; Driver, S. P. (2005), PASA, 22, 118.</p>
   </details>
   <details>
-  <summary><h3>B. Indeks asimetri rotasional A dan koreksi derau latar belakang</h3></summary>
-  <p><strong>Catatan:</strong> Deteksi kuantitatif gangguan pasang surut, merger, maupun ketidakseimbangan lengan spiral.</p>
-  <p><strong>Brief:</strong></p>
-  <h4>Tujuan</h4><p>Merumuskan perhitungan indeks asimetri A melalui rotasi 180° dan mengoreksi kontribusi derau latar langit A_bgr.</p>
-  <h4>Poin bahasan</h4><p>Prosedur memutar citra galaksi 180° terhadap pusat yang meminimalkan residu; pengurangan citra asli dengan citra putar; pengurangan wajib suku derau latar belakang pada petak langit kosong; ambang empiris merger besar A ≥ 0,35.</p>
-  <h4>Definisi &amp; notasi</h4><p>Indeks asimetri A; citra putar I_180; suku koreksi derau langit A_bgr; pusat asimetri minimum.</p>
-  <h4>Rumus &amp; prosedur</h4><p>A = min[ Σ |I_0 − I_180| / Σ |I_0| ] − A_bgr, dengan penjumlahan dalam aperture 1,5 r_Petrosian. Rentang nilai fisis tipikal: E/S0 (~0,02–0,10), spiral normal (~0,10–0,25), merger besar (≥0,35).</p>
-  <h4>Contoh &amp; latihan</h4><p>Apabila jumlah residu absolut adalah 1800, jumlah fluks absolut galaksi 5000, dan koreksi derau latar A_bgr = 0,04, maka A = 1800/5000 − 0,04 = 0,32 (terganggu sedang, mendekati ambang merger). Latihan: jelaskan mengapa penghilangan suku A_bgr menyebabkan galaksi redup selalu tampak lebih asimetris.</p>
-  <h4>Batas Cakupan</h4><p>Tidak menurunkan evolusi laju merger kosmis dN_merger/dz (cakupan Buku 27). Sumber: Conselice, C. J. (2003), ApJS 147, 1–28, arXiv:astro-ph/0303065.</p>
-  <h4>Keterkaitan</h4><p>Melengkapi C pada subbab A dan dipakai bersama S dalam ruang tiga dimensi CAS Conselice (subbab C).</p>
-  <h4>Kesalahan umum</h4><p>Memutar citra terhadap puncak kecerahan tunggal piksel tanpa melakukan pencarian sub-piksel pusat minimum asimetri.</p>
+  <summary><h3>B. Integrasi Analitik Profil Sérsic: Faktor b_n, Radius Efektif R_e, dan Indeks Konsentrasi</h3></summary>
+  <p><strong>Brief:</strong> Menurunkan luminositas total dan fungsi fraksi fluks dalam radius R untuk profil Sérsic umum.</p>
+  <h4>Tujuan</h4><p>Pembaca mampu menghitung fluks total Sérsic menggunakan fungsi Gamma Γ(2n) dan menentukan nilai b_n dari definisi radius efektif.</p>
+  <h4>Poin bahasan</h4><p>Persamaan integral L(<R) = 2π I_e R_e^2 n e^(b_n) b_n^(-2n) γ(2n, x) dengan x = b_n (R/R_e)^(1/n); definisi eksak b_n dari Γ(2n) = 2 γ(2n, b_n); bentuk luminositas total L_tot saat R → ∞; rasio kecerahan permukaan efektif rata-rata ⟨μ⟩_e terhadap μ_e (⟨μ⟩_e = μ_e - 2,5 log10[n e^(b_n) b_n^(-2n) Γ(2n)]).</p>
+  <h4>Definisi &amp; notasi</h4><p>Fungsi Gamma lengkap Γ(2n) dan tak lengkap bawah γ(2n, x); variabel integrasi x = b_n (R/R_e)^(1/n); faktor geometris f(n) = n e^(b_n) b_n^(-2n) Γ(2n); kecerahan permukaan efektif rata-rata ⟨μ⟩_e di dalam R_e.</p>
+  <h4>Rumus &amp; prosedur</h4><p>Hitung b_n menggunakan deret asimtotik Ciotti &amp; Bertin (1999) dari syarat Γ(2n) = 2 γ(2n, b_n); substitusikan ke rumus L_tot = 2π I_e R_e^2 f(n); karena separuh cahaya total berada di dalam π R_e^2, maka ⟨I⟩_e = (0,5 L_tot)/(π R_e^2) = f(n) I_e sehingga ⟨μ⟩_e - μ_e = -2,5 log10(f(n)) (selisih -0,698 mag untuk n = 1 dan -1,393 mag untuk n = 4).</p>
+  <h4>Contoh &amp; latihan</h4><p>Contoh: Untuk piringan eksponensial (n = 1), Γ(2) = 1 dan b_1 ≈ 1,6783; diperoleh f(1) = 1 × e^(1,6783) × 1,6783^(-2) × 1 ≈ 1,902, sehingga ⟨μ⟩_e - μ_e = -2,5 log10(1,902) ≈ -0,698 mag. Latihan: Verifikasi nilai b_n, f(n), dan selisih ⟨μ⟩_e - μ_e untuk profil Gaussian (n = 0,5) dengan Γ(1) = 1 dan b_0,5 = ln(2) ≈ 0,6931 (hasil acuan: f(0,5) ≈ 1,443 dan ⟨μ⟩_e - μ_e ≈ -0,398 mag).</p>
+  <h4>Batas Cakupan</h4><p>Tidak membahas solusi numerik quadrature 2D untuk galaksi berbentuk elips terkonvolusi PSF.</p>
+  <h4>Keterkaitan</h4><p>Memperdalam secara analitik hukum Sérsic yang diperkenalkan di Bab 2C.</p>
+  <h4>Kesalahan umum</h4><p>Lupa faktor 2π dalam integral azimutal atau salah memakai radius skala R_d sebagai R_e saat menghitung L_tot.</p>
+  <p><strong>Sumber:</strong> Ciotti, L. &amp; Bertin, G. (1999), A&amp;A, 352, 447; Graham, A. W. &amp; Driver, S. P. (2005), PASA, 22, 118-127.</p>
   </details>
   <details>
-  <summary><h3>C. Indeks kekasaran atau clumpiness S untuk gumpalan pembentukan bintang</h3></summary>
-  <p><strong>Catatan:</strong> Pengukuran fraksi cahaya yang berasal dari struktur berfrekuensi spasial tinggi seperti daerah H II.</p>
-  <p><strong>Brief:</strong></p>
-  <h4>Tujuan</h4><p>Menghitung indeks kekasaran S menggunakan pengurangan citra yang telah diperhalus (boxcar smoothing) serta menafsirkan hubungannya dengan pembentukan bintang aktif.</p>
-  <h4>Poin bahasan</h4><p>Pembuatan citra halus I_S memakai kernel berlebar ~0,25 r_Petrosian; penjumlahan hanya piksel residu positif (I_0 − I_S > 0); pembuangan daerah pusat (r < 0,25 r_P) agar tidak didominasi puncak nukleus eliptis; koreksi derau S_bgr.</p>
-  <h4>Definisi &amp; notasi</h4><p>Indeks kekasaran/clumpiness S; kernel penghalus boxcar atau Gaussian; penapisan daerah nukleus pusat.</p>
-  <h4>Rumus &amp; prosedur</h4><p>S = 10 × [ Σ (I_0 − I_S)_+ / Σ I_0 − S_bgr ], hanya dihitung untuk selisih positif di luar radius nukleus. Eliptis mulus memiliki S ≈ 0,0–0,1, sedangkan spiral aktif dan merger berbintik memiliki S > 0,3–0,8.</p>
-  <h4>Contoh &amp; latihan</h4><p>Sebuah spiral Sc memiliki rasio fluks residu positif 0,042 dan S_bgr = 0,008; maka S = 10 × (0,042 − 0,008) = 0,34. Latihan: mengapa eliptis akan menghasilkan nilai S positif palsu jika piksel pusat tidak ditutup sebelum penjumlahan?</p>
-  <h4>Batas Cakupan</h4><p>Tidak membahas pemisahan emisi gas Hα dari kontinu bintang memakai filter sempit. Sumber: Conselice, C. J. (2003), ApJS 147, 1–28.</p>
-  <h4>Keterkaitan</h4><p>Menyempurnakan triad CAS bersama subbab A–B sebelum beralih ke metode Gini–M20 pada subbab D.</p>
-  <h4>Kesalahan umum</h4><p>Memasukkan residu bernilai negatif ke dalam penjumlahan sehingga gumpalan terang dan gelap saling meniadakan.</p>
+  <summary><h3>C. Kurva Pertumbuhan, Magnitudo Kron, dan Radius Petrosian (R_P, R_50, R_90)</h3></summary>
+  <p><strong>Brief:</strong> Menguraikan metode fotometri apertur independen-model untuk mengukur ukuran galaksi dan fluks total pada survei besar.</p>
+  <h4>Tujuan</h4><p>Pembaca mampu menghitung indeks Petrosian η(R), radius Kron, dan indeks konsentrasi R_90/R_50 dari kurva pertumbuhan fluks.</p>
+  <h4>Poin bahasan</h4><p>Definisi rasio Petrosian η(R) = I(R) / ⟨I⟩(<R) (SDSS memakai kebalikannya, mencari R_P saat η = 0,2); radius Kron r_1 = Σ r I(r) / Σ I(r) dan magnitudo Kron (dalam 2,5 r_1, memuat >90% fluks tipikal); radius R_50 dan R_90 (memuat 50% dan 90% fluks Petrosian); rasio konsentrasi SDSS C_r = R_90 / R_50 (pemisah kasar ETG vs LTG di C_r ≈ 2,6).</p>
+  <h4>Definisi &amp; notasi</h4><p>η(R) (rasio Petrosian); R_P, R_50, R_90; radius Kron r_1; indeks konsentrasi C_r = R_90 / R_50.</p>
+  <h4>Rumus &amp; prosedur</h4><p>Bangun kurva pertumbuhan F(<R) dari cincin konsentris; cari R_P tempat kecerahan permukaan lokal turun menjadi 20% dari rata-rata dalam R_P; hitung fluks total dalam 2 R_P lalu tentukan R_50 dan R_90; evaluasi C_r = R_90/R_50.</p>
+  <h4>Contoh &amp; latihan</h4><p>Contoh: Untuk profil eksponensial murni (n = 1), nilai teoritis C_r = R_90 / R_50 ≈ 2,29; sedangkan untuk profil de Vaucouleurs (n = 4), nilai teoritisnya C_r ≈ 3,32 (keduanya terpisah jelas di sekitar ambang SDSS 2,6). Latihan: Hitung nilai rasio C_r dari profil hipotetis dengan R_50 = 3,0 arcsec dan R_90 = 8,7 arcsec lalu tafsirkan jenis morfologinya.</p>
+  <h4>Batas Cakupan</h4><p>Tidak membahas detail kalibrasi fotometri filter dan koreksi bintang bidang pandang (milik buku astrofisika observasional).</p>
+  <h4>Keterkaitan</h4><p>Menjadi jembatan langsung antara ukuran parametrik Sérsic (Subbab 8B) dan indeks konsentrasi non-parametrik CAS (Bab 9A).</p>
+  <h4>Kesalahan umum</h4><p>Menganggap magnitudo dalam 2 R_P SDSS menangkap 100% cahaya pada galaksi de Vaucouleurs; faktanya fluks Petrosian kehilangan sekitar ~18-20% cahaya sayap luar profil n = 4.</p>
+  <p><strong>Sumber:</strong> Petrosian, V. (1976), ApJ, 209, L1; Kron, R. G. (1980), ApJS, 43, 305; Strateva, I. et al. (2001), AJ, 122, 1861.</p>
   </details>
   <details>
-  <summary><h3>D. Koefisien Gini G dan distribusi ketidakmerataan fluks piksel</h3></summary>
-  <p><strong>Catatan:</strong> Adaptasi statistik ketimpangan ekonomi (kurva Lorenz) untuk mengukur konsentrasi cahaya tanpa bergantung pada pusat simetri.</p>
-  <p><strong>Brief:</strong></p>
-  <h4>Tujuan</h4><p>Menghitung koefisien Gini G dari daftar fluks piksel galaksi yang diurutkan menaik dan membandingkannya dengan indeks C.</p>
-  <h4>Poin bahasan</h4><p>Pengurutan nilai fluks absolut piksel |f_i| pada peta segmentasi galaksi; konstruksi kurva Lorenz; interpretasi G = 0 (cahaya merata sempurna di seluruh piksel) hingga G = 1 (seluruh cahaya pada satu piksel); keunggulan Gini untuk galaksi berinti ganda atau tak beraturan.</p>
-  <h4>Definisi &amp; notasi</h4><p>Koefisien Gini G; kurva Lorenz piksel; peta segmentasi berbasis kontur kecerahan permukaan.</p>
-  <h4>Rumus &amp; prosedur</h4><p>Untuk n piksel terurut f_1 ≤ f_2 ≤ ... ≤ f_n dengan rata-rata f̄: G = [1 / (f̄ n(n−1))] × Σ_{i=1}^n (2i − n − 1) f_i. Nilai khas: eliptis/S0 tinggi (G ≈ 0,55–0,65), spiral sedang (~0,45–0,55), difus rendah (<0,45).</p>
-  <h4>Contoh &amp; latihan</h4><p>Misalkan 4 piksel memiliki fluks terurut [1, 1, 2, 12], n = 4, f̄ = 4. Suku penjumlahan: (−3)(1) + (−1)(1) + (1)(2) + (3)(12) = 34. Maka G = 34 / (4 × 4 × 3) = 34/48 ≈ 0,708. Latihan: hitung nilai G untuk distribusi seragam [4, 4, 4, 4] dan distribusi sangat timpang [0, 0, 0, 16].</p>
-  <h4>Batas Cakupan</h4><p>Sensitivitas tinggi terhadap piksel langit bila peta segmentasi terlalu luas dibahas di subbab E. Sumber: Lotz, J. M., Primack, J., & Madau, P. (2004), AJ 128(1), 163–182, doi:10.1086/421849.</p>
-  <h4>Keterkaitan</h4><p>Menyambung CAS subbab A–C dan dipasangkan langsung dengan momen M_20 pada subbab E.</p>
-  <h4>Kesalahan umum</h4><p>Menghitung G pada kotak segi empat berlatar langit luas yang menambahkan ribuan piksel nol sehingga mendongkrak G secara artifisial.</p>
+  <summary><h3>D. Analisis Isophote Elips (Metode Jedrzejewski 1987) dan Harmonik Fourier a4, b4</h3></summary>
+  <p><strong>Brief:</strong> Menjelaskan algoritma iteratif pencocokan elips pada citra galaksi untuk mengekstrak profil radial μ(R), eliptisitas ε(R), sudut posisi PA(R), dan deviasi orde tinggi.</p>
+  <h4>Tujuan</h4><p>Pembaca mampu menguraikan langkah iterasi metode Jedrzejewski dan menafsirkan koefisien harmonik Fourier orde 3 dan 4.</p>
+  <h4>Poin bahasan</h4><p>Prinsip algoritma Jedrzejewski (1987) / photutils.isophote: sampling intensitas I(θ) di sepanjang elips percobaan lalu fitting I(θ) = I_0 + A_1 sin θ + B_1 cos θ + A_2 sin 2θ + B_2 cos 2θ; koreksi iteratif pusat (x_0, y_0), eliptisitas ε, dan sudut posisi PA hingga harmonik ke-1 dan ke-2 mendekati nol; ekstraksi a_3, b_3 (asimetri/debu) dan a_4, b_4 (disky/boxy).</p>
+  <h4>Definisi &amp; notasi</h4><p>Harmonik A_1, B_1 (kesalahan pusat), A_2, B_2 (kesalahan ε dan PA); harmonik ter-normalisasi a_4/a = B_4 / (a |dI/da|).</p>
+  <h4>Rumus &amp; prosedur</h4><p>Tentukan tebakan awal pusat dan ukuran; jalankan pencocokan elips keluar-masuk secara logaritmik; hentikan iterasi bila amplitudo harmonik orde 1-2 lebih kecil dari galat fotometrik; lakukan masking bintang latar dan pita debu tebal.</p>
+  <h4>Contoh &amp; latihan</h4><p>Contoh: Jika nilai B_4 positif dominan dan terukur stabil pada beberapa isophote berturut-turut di luar PSF dengan nilai a_4/a = +0,02, maka isophote galaksi tersebut memiliki profil disky 2%. Latihan: Jelaskan mengapa keberadaan bintang depan yang tidak dimask dapat merusak nilai B_1 dan B_4 pada sebuah cincin isophote.</p>
+  <h4>Batas Cakupan</h4><p>Tidak membahas detail optimasi komputasi paralel Python untuk pengolahan jutaan galaksi.</p>
+  <h4>Keterkaitan</h4><p>Memberikan dasar algoritmik untuk analisis disky/boxy (Bab 2D) serta eliptisitas batang (Bab 5D).</p>
+  <h4>Kesalahan umum</h4><p>Mengabaikan gradien radial |dI/da| saat menormalisasi koefisien B_4 sehingga hasilnya bergantung pada satuan kecerahan citra.</p>
+  <p><strong>Sumber:</strong> Jedrzejewski, R. I. (1987), MNRAS, 226, 747; Bender, R. et al. (1988), A&amp;AS, 74, 385.</p>
   </details>
   <details>
-  <summary><h3>E. Momen spasial kedua M20, ruang G–M20, dan batas rasio sinyal-terhadap-derau</h3></summary>
-  <p><strong>Catatan:</strong> Pemisahan efektif antara E/S0, spiral normal, dan merger ganda berbasis fluks terjauh 20%.</p>
-  <p><strong>Brief:</strong></p>
-  <h4>Tujuan</h4><p>Menghitung momen spasial kedua ternormalisasi M_20 dan memetakan objek ke bidang pemisah morfologis G–M_20.</p>
-  <h4>Poin bahasan</h4><p>Definisi momen total M_tot = Σ f_i [(x_i − x_c)² + (y_i − y_c)²]; penjumlahan momen piksel paling terang yang mewakili 20% fluks total; M_20 selalu bernilai negatif (lebih negatif berarti lebih terkonsentrasi di pusat, mis. E ~ −2,0 hingga −2,5; merger ~ −1,0); syarat minimum S/N per piksel > 2–3.</p>
-  <h4>Definisi &amp; notasi</h4><p>Momen M_20 = log10(Σ_i M_i / M_tot) dengan Σ_i f_i < 0,2 f_tot; bidang klasifikasi G–M_20; batas reliabilitas S/N.</p>
-  <h4>Rumus &amp; prosedur</h4><p>Aturan garis pemisah empiris Lotz et al. (2004/2008) pada galaksi lokal: merger teridentifikasi ketika G > −0,14 M_20 + 0,33; di bawah batas tersebut, E/S0/Sa terpisah dari Sb–Sd/Irr sekitar garis G ≈ 0,14 M_20 + 0,80.</p>
-  <h4>Contoh &amp; latihan</h4><p>Sebuah galaksi memiliki G = 0,59 dan M_20 = −2,15 (khas S0 seperti NGC 4526). Ambang merger adalah −0,14(−2,15) + 0,33 = 0,631; karena G = 0,59 < 0,631, ia bukan merger. Latihan: klasifikasikan kandidat dengan G = 0,62 dan M_20 = −1,20.</p>
-  <h4>Batas Cakupan</h4><p>Tidak mengulas penerapan ekstensi MEGG/entropi Shannon secara detail (disinggung di Bab 17). Sumber: Lotz, J. M., Primack, J., & Madau, P. (2004), AJ 128, 163–182; arXiv:2603.04040 (DECaLS/MEGG).</p>
-  <h4>Keterkaitan</h4><p>Menutup Bab 11 dan dipakai kembali sebagai fitur masukan klasifikasi pembelajaran mesin pada Bab 17.</p>
-  <h4>Kesalahan umum</h4><p>Mempercayai nilai Gini dan M_20 dari citra ber-S/N sangat rendah tanpa memperhitungkan bias sistematis penurunan/peningkatan indeks.</p>
-  </details>
-</details>
-
-<details>
-<summary><h2>Bab 12: Populasi Bintang I versus Populasi II dalam Konteks Morfologi</h2></summary>
-<p><strong>Catatan:</strong> Bab ini menghubungkan bentuk luar galaksi dengan komposisi bintang penyusunnya, sejak penemuan Baade 1944 hingga indikator spektral dan gradien populasi radial.</p>
-  <details>
-  <summary><h3>A. Resolusi Baade 1944 pada M32, NGC 205, dan pusat Andromeda</h3></summary>
-  <p><strong>Catatan:</strong> Terobosan observasional masa Perang Dunia II yang melahirkan dikotomi Populasi I dan II.</p>
-  <p><strong>Brief:</strong></p>
-  <h4>Tujuan</h4><p>Menjelaskan metode pengamatan pelat merah oleh Walter Baade pada 1944 yang berhasil mengurai inti M31 serta satelit eliptisnya.</p>
-  <h4>Poin bahasan</h4><p>Penggunaan teleskop 100 inci Mount Wilson saat kota Los Angeles padam lampu (blackout); pelat fotografi peka merah yang mengurai bintang raksasa merah terterang di inti M31, M32, dan NGC 205; perumusan dua tipe populasi bintang berbeda.</p>
-  <h4>Definisi &amp; notasi</h4><p>Populasi I (bintang muda kaya logam di lengan spiral dan cakram); Populasi II (bintang tua miskin logam di tonjolan, halo, dan galaksi eliptis).</p>
-  <h4>Rumus &amp; prosedur</h4><p>Kontras magnitudo tampak dan indeks warna: bintang superraksasa biru Populasi I mencapai M_V ≈ −7 mag dengan B−V ≈ 0, sedangkan raksasa merah terterang Populasi II di ujung cabang raksasa merah (TRGB) berada pada M_I ≈ −4,0 mag.</p>
-  <h4>Contoh &amp; latihan</h4><p>Pada jarak M31 (modulus jarak ≈ 24,4 mag), bintang TRGB Populasi II memiliki m_I ≈ 20,4 mag sehingga sulit terlihat pada pelat biru lama namun muncul tajam pada pelat peka merah. Latihan: hitung magnitudo tampak bintang superraksasa biru M_V = −6,5 mag di M31.</p>
-  <h4>Batas Cakupan</h4><p>Tidak membahas teori evolusi bintang di dalam diagram HR ataupun nukleosintesis bintang Populasi III. Sumber: Baade, W. (1944), The Resolution of Messier 32, NGC 205, and the Central Region of the Andromeda Nebula, ApJ 100, 137–146.</p>
-  <h4>Keterkaitan</h4><p>Menyambung sejarah awal Bab 1 dan menjadi landasan komposisi bintang untuk Bab 12 dan 13.</p>
-  <h4>Kesalahan umum</h4><p>Menyamakan seluruh bintang di inti galaksi eliptis sebagai miskin logam ekstrem; inti E masif sebenarnya tua tetapi kaya logam.</p>
-  </details>
-  <details>
-  <summary><h3>B. Perbedaan metalisitas [Fe/H], usia bintang, dan indeks warna integral</h3></summary>
-  <p><strong>Catatan:</strong> Kuantifikasi parameter kimia dan kronologis pembeda Populasi I dan II di sepanjang urutan Hubble.</p>
-  <p><strong>Brief:</strong></p>
-  <h4>Tujuan</h4><p>Membandingkan rentang [Fe/H], [α/Fe], dan usia rata-rata bintang pada galaksi eliptis, tonjolan spiral, dan cakram luar.</p>
-  <h4>Poin bahasan</h4><p>Notasi logaritmik kelimpahan relatif terhadap Matahari [Fe/H]; rasio unsur alfa [Mg/Fe] sebagai penanda skala waktu pembentukan bintang singkat pada ETG; hubungan usia–metalisitas–warna (age–metallicity degeneracy) pada fotometri optik.</p>
-  <h4>Definisi &amp; notasi</h4><p>Metalisitas [Fe/H] = log10(N_Fe/N_H)_* − log10(N_Fe/N_H)_☉; pengayaan unsur alfa [α/Fe]; degenerasi usia–metalisitas.</p>
-  <h4>Rumus &amp; prosedur</h4><p>Aturan skala rasio besi: bila [Fe/H] = −1,0, kelimpahan besi bintang adalah 10^(−1) = 0,1 kali (10%) Matahari. Pada populasi tunggal, aturan kasar Worthey: perubahan Δ(B−V) oleh faktor 3× dalam usia setara dengan perubahan 2× dalam metalisitas Z.</p>
-  <h4>Contoh &amp; latihan</h4><p>Sebuah gugus bola halo tua memiliki [Fe/H] = −1,5 (3,2% kelimpahan besi matahari), sementara inti galaksi eliptis masif dapat mencapai [Fe/H] = +0,2 (158% matahari) disertai [Mg/Fe] ≈ +0,3. Latihan: hitung perbandingan Z/Z_☉ untuk dua populasi dengan [Fe/H] = −0,3 dan +0,3.</p>
-  <h4>Batas Cakupan</h4><p>Tidak membahas simulasi pengayaan kimia supernova Tipe Ia versus Tipe II secara mendetail. Sumber: Binney, J. & Merrifield, M. (1998), Galactic Astronomy; Conselice, C. J. (2003), ApJS 147, 1.</p>
-  <h4>Keterkaitan</h4><p>Menyambung subbab A dan membantu menghindari kesalahan tafsir warna merah pada Bab 13.</p>
-  <h4>Kesalahan umum</h4><p>Mengasumsikan warna optik merah selalu berarti usia bintang sangat tua tanpa memperhitungkan kemungkinan metalisitas tinggi atau atenuasi debu.</p>
-  </details>
-  <details>
-  <summary><h3>C. Distribusi spasial Populasi I di cakram dan Populasi II di sferoid</h3></summary>
-  <p><strong>Catatan:</strong> Pemetaan tempat tinggal utama kedua populasi di dalam morfologi spiral, lentikular, dan eliptis.</p>
-  <p><strong>Brief:</strong></p>
-  <h4>Tujuan</h4><p>Memetakan dominasi fraksi cahaya Populasi I versus II pada komponen struktural tonjolan, cakram tipis, cakram tebal, dan halo.</p>
-  <h4>Poin bahasan</h4><p>Cakram tipis spiral didominasi Populasi I (usia <5–8 Gyr, berasosiasi dengan gas dingin dan debu); halo bintang dan gugus bola didominasi Populasi II miskin logam; galaksi eliptis hampir seluruhnya tersusun dari bintang tua tetapi memiliki spektrum metalisitas dari inti kaya logam ke halo miskin logam.</p>
-  <h4>Definisi &amp; notasi</h4><p>Cakram tipis (thin disk); cakram tebal (thick disk); halo sferoidal; gradien kerapatan vertikal.</p>
-  <h4>Rumus &amp; prosedur</h4><p>Estimasi perubahan rasio fluks cahaya biru terhadap inframerah dekat: pada pita UV/U/B, bintang muda Populasi I mendominasi (kontribusi >70% di Sc), sedangkan pada pita K (2,2 μm), bintang tua raksasa merah menyumbang mayoritas massa bintang (>80%).</p>
-  <h4>Contoh &amp; latihan</h4><p>Pada galaksi spiral seperti M51, peta Hα dan UV melacak tepat lengan spiral Populasi I, sedangkan peta inframerah dekat menampilkan struktur tulang punggung massa yang jauh lebih mulus. Latihan: bandingkan kenampakan morfologi sebuah spiral Sab bila dipotret di filter FUV (150 nm) dibandingkan filter K (2200 nm).</p>
-  <h4>Batas Cakupan</h4><p>Tidak membahas kinematika kecepatan dispersi cakram tipis versus tebal Bima Sakti (cakupan Buku 26). Sumber: Binney, J. & Merrifield, M. (1998), Galactic Astronomy; Baade, W. (1944), ApJ 100, 137.</p>
-  <h4>Keterkaitan</h4><p>Menyambung subbab B dan menjadi alasan teknis pergeseran morfologi berdasarkan filter panjang gelombang pada subbab E.</p>
-  <h4>Kesalahan umum</h4><p>Menganggap galaksi spiral hanya berisi Populasi I tanpa memiliki bintang Populasi II di halo dan gugus bola.</p>
-  </details>
-  <details>
-  <summary><h3>D. Diagnostik spektroskopi: Hα, [O II], dan indeks patahan Balmer Dn(4000)</h3></summary>
-  <p><strong>Catatan:</strong> Penggunaan garis emisi dan bentuk kontinu untuk memverifikasi status aktivitas bintang antar kelas morfologis.</p>
-  <p><strong>Brief:</strong></p>
-  <h4>Tujuan</h4><p>Menggunakan indeks patahan 4000 Å (D_n(4000)) dan lebar ekuivalen Hα untuk membedakan populasi pasif tua dari populasi pembentuk bintang muda.</p>
-  <h4>Poin bahasan</h4><p>Patahan spektrum 4000 Å akibat selimut garis logam pada bintang dingin; indeks D_n(4000) tinggi (>1,6) menandakan populasi tua pasif (khas E/S0), sedangkan D_n(4000) rendah (<1,4) menandakan dominasi bintang muda (khas Sc/Sd/Irr); garis emisi nebular Hα (6563 Å) dan [O II] (3727 Å).</p>
-  <h4>Definisi &amp; notasi</h4><p>Indeks patahan D_n(4000); lebar ekuivalen garis emisi EW(Hα); batas kontinu biru (3850–3950 Å) dan merah (4000–4100 Å).</p>
-  <h4>Rumus &amp; prosedur</h4><p>D_n(4000) = ⟨F_ν(4000–4100 Å)⟩ / ⟨F_ν(3850–3950 Å)⟩. Semakin tua populasi bintang, kontras patahan semakin curam dan nilai D_n(4000) membesar dari ~1,0 ke ~2,1.</p>
-  <h4>Contoh &amp; latihan</h4><p>Sebuah galaksi dengan D_n(4000) = 1,85 dan EW(Hα) < 1 Å konsisten dengan populasi bintang pasif tua khas eliptis barisan merah. Latihan: tafsirkan sebuah galaksi bermorfologi E/S0 yang justru memiliki D_n(4000) = 1,25 dan garis emisi Hα kuat.</p>
-  <h4>Batas Cakupan</h4><p>Tidak membahas diagram klasifikasi BPT untuk memisahkan ionisasi starburst dari inti galaksi aktif (AGN). Sumber: Kauffmann et al. (2003a), dikutip dalam ulasan arXiv:1501.01963; Baldry et al. (2004), dikutip dalam arXiv:1501.01963.</p>
-  <h4>Keterkaitan</h4><p>Menyambung subbab C dan menjadi jembatan spektroskopi menuju definisi lembah hijau di Bab 13.</p>
-  <h4>Kesalahan umum</h4><p>Menafsirkan garis emisi Hα kuat di pusat galaksi sebagai bukti mutlak pembentukan bintang muda tanpa memeriksa kontaminasi AGN.</p>
-  </details>
-  <details>
-  <summary><h3>E. Gradien populasi bintang radial dan pergeseran kelas lintas filter</h3></summary>
-  <p><strong>Catatan:</strong> Bagaimana warna dan metalisitas berubah dari pusat ke tepi luar galaksi dan memengaruhi morfologi.</p>
-  <p><strong>Brief:</strong></p>
-  <h4>Tujuan</h4><p>Menjelaskan implikasi gradien warna radial negatif (pusat lebih merah, tepi lebih biru) terhadap konsistensi klasifikasi morfologis di berbagai panjang gelombang.</p>
-  <h4>Poin bahasan</h4><p>Pada galaksi eliptis, gradien negatif terutama dipicu penurunan metalisitas ke arah luar; pada spiral, gradien dipicu kombinasi tonjolan tua merah di pusat dan cakram muda biru di luar; efek pergeseran morfologis (*morphological K-correction*): spiral tampak lebih bertipe awal di inframerah dibandingkan di UV.</p>
-  <h4>Definisi &amp; notasi</h4><p>Gradien warna d(B−V)/d(log R); morphological K-correction; variasi radius efektif R_e(λ) terhadap panjang gelombang.</p>
-  <h4>Rumus &amp; prosedur</h4><p>Ukuran gradien logaritmik: ∇_(g−r) = [(g−r)_R2 − (g−r)_R1] / log10(R_2 / R_1). Nilai negatif khas pada hampir semua galaksi reguler lokal.</p>
-  <h4>Contoh &amp; latihan</h4><p>Pada suatu spiral Sb, warna terukur (g−r) = 0,78 di R = 0,2 R_e dan turun menjadi 0,48 di R = 2,0 R_e; maka ∇_(g−r) = (0,48 − 0,78)/log10(10) = −0,30 mag dex⁻¹. Latihan: tafsirkan gradien warna positif pada galaksi BCD yang memiliki ledakan bintang di pusat.</p>
-  <h4>Batas Cakupan</h4><p>Tidak membahas rekonstruksi *resolved star formation history* dengan model penguraian kode pPXF. Sumber: Conselice, C. J. (2003), ApJS 147, 1; Ferreira, L. et al. (2023), ApJ 955, 94.</p>
-  <h4>Keterkaitan</h4><p>Menyambung subbab D dan menjadi prasyarat kritis untuk memahami pengamatan *rest-frame* UV versus optik JWST pada Bab 18.</p>
-  <h4>Kesalahan umum</h4><p>Membandingkan indeks morfologi galaksi z = 0 pita optik secara langsung dengan galaksi z = 3 yang diamati di pita optik (sebenarnya rest-frame UV).</p>
-  </details>
-  <details>
-  <summary><h3>F. Cabang horizontal ekstrem dan fenomena UV-upturn pada eliptis tua</h3></summary>
-  <p><strong>Catatan:</strong> Anomali spektral ultraviolet yang menegaskan bahwa populasi tua tidak selalu gelap total di panjang gelombang pendek.</p>
-  <p><strong>Brief:</strong></p>
-  <h4>Tujuan</h4><p>Menjelaskan asal-usul kelebihan fluks UV jauh (UV-upturn) pada galaksi eliptis raksasa tanpa harus melibatkan pembentukan bintang muda.</p>
-  <h4>Poin bahasan</h4><p>Peningkatan tak terduga spektrum galaksi eliptis di bawah λ ≈ 2500 Å; penyebab utama berupa bintang cabang horizontal ekstrem (EHB) dan bintang pasca-AGB bermassa selubung tipis dari Populasi II tua; implikasi agar tidak salah melabeli eliptis tua sebagai galaksi pembentuk bintang berdasarkan warna UV saja.</p>
-  <h4>Definisi &amp; notasi</h4><p>UV-upturn / UV-excess; bintang cabang horizontal ekstrem (EHB); warna FUV−V dan NUV−r.</p>
-  <h4>Rumus &amp; prosedur</h4><p>Prosedur verifikasi anomali UV: jika galaksi eliptis memperlihatkan kelebihan FUV, periksa apakah ada daerah H II diskrit di citra resolusi tinggi dan cek indeks D_n(4000) serta emisi Hα; UV-upturn klasik memiliki spektrum kontinu halus tanpa garis emisi.</p>
-  <h4>Contoh &amp; latihan</h4><p>Galaksi eliptis raksasa seperti M87 dan NGC 1399 menunjukkan kenaikan fluks tajam di λ < 2000 Å meskipun populasi dominannya berumur >10 Gyr dan miskin gas dingin. Latihan: bedakan dua galaksi dengan NUV−r = 4,5 menggunakan citra resolusi tinggi dan data garis emisi.</p>
-  <h4>Batas Cakupan</h4><p>Tidak membahas evolusi bintang biner pembentuk subdwarf B secara terperinci. Sumber: arXiv:1501.01963 (Green Valley Galaxies); Binney, J. & Merrifield, M. (1998), Galactic Astronomy.</p>
-  <h4>Keterkaitan</h4><p>Menutup Bab 12 dan menjadi peringatan interpretasi penting saat membaca diagram NUV−r di Bab 13.</p>
-  <h4>Kesalahan umum</h4><p>Menggunakan warna UV−optik biru sebagai bukti tunggal adanya pembentukan bintang baru pada eliptis masif.</p>
+  <summary><h3>E. Pemodelan 2D Multikomponen (GALFIT / Bulge+Disk+Bar) dan Konvolusi PSF</h3></summary>
+  <p><strong>Brief:</strong> Menguraikan metodologi pemodelan profil 2D penuh citra galaksi secara simultan beserta penanganan konvolusi PSF.</p>
+  <h4>Tujuan</h4><p>Pembaca mampu merancang skema fitting 2D (bulge Sérsic + piringan eksponensial + batang) dan mengevaluasi kualitas model dari peta residual.</p>
+  <h4>Poin bahasan</h4><p>Keunggulan fitting 2D (GALFIT, Peng et al. 2002; Imfit) dibanding fitting 1D: memisahkan komponen dengan sudut posisi PA dan eliptisitas berbeda secara simultan serta menangani konvolusi PSF dua dimensi secara eksak; fungsi objektif χ^2 terbobot varians piksel (σ_map); evaluasi overfitting dan degenerasi parameter (seperti pasangan n_b dan R_e,b).</p>
+  <h4>Definisi &amp; notasi</h4><p>χ^2_ν = χ^2 / dof (reduced chi-square); PSF (Point Spread Function); residual image = I_data - I_model; komponen Sérsic, eksponensial, Ferrer (batang).</p>
+  <h4>Rumus &amp; prosedur</h4><p>Siapkan citra sains, sigma map, mask objek latar, dan PSF empiris; mulai dari model tunggal (1 Sérsic); tambahkan komponen piringan atau batang hanya bila residual memperlihatkan struktur simetris jelas dan BIC menurun signifikan.</p>
+  <h4>Contoh &amp; latihan</h4><p>Contoh: Jika galaksi S0 menunjukkan pola 'butterfly' atau 'cross' di pusat pada citra residual fitting tunggal Sérsic, penambahan komponen piringan eksponensial sering memangkas χ^2_ν dari >3 mendekati ~1,1. Latihan: Sebutkan dua risiko fisis apabila analis menambahkan 5 komponen analitik bebas pada galaksi ber-SNR rendah tanpa uji signifikansi statistik.</p>
+  <h4>Batas Cakupan</h4><p>Tidak membahas detail penurunan algoritma optimasi Levenberg-Marquardt di balik kode GALFIT (milik buku komputasi numerik).</p>
+  <h4>Keterkaitan</h4><p>Menutup Bab 8 dengan menjadi prosedur baku pemisahan bulge/disk untuk Bab 3B, Bab 4C, dan Bab 5A.</p>
+  <h4>Kesalahan umum</h4><p>Menghitung konvolusi PSF secara terpisah pada profil 1D lalu menganggapnya setara dengan konvolusi 2D pada galaksi ber-eliptisitas tinggi.</p>
+  <p><strong>Sumber:</strong> Peng, C. Y. et al. (2002), AJ, 124, 266; Peng, C. Y. et al. (2010), AJ, 139, 2097.</p>
   </details>
 </details>
 
 <details>
-<summary><h2>Bab 13: Diagram Warna–Magnitudo Galaksi dan Bimodalitas Populasi</h2></summary>
-<p><strong>Catatan:</strong> Bab ini menganalisis analog galaktik diagram Hertzsprung–Russell yang menyingkap pemisahan tajam populasi galaksi ke dalam barisan merah, awan biru, dan wilayah transisi lembah hijau.</p>
+<summary><h2>Bab 9: Indikator Sifat Morfologis Non-Parametrik</h2></summary>
+<p><strong>Catatan:</strong> Bab ini memperkenalkan metrik kuantitatif bebas-model (CAS, Gini, M20, GMB) yang memungkinkan klasifikasi otomatis galaksi teratur maupun galaksi terganggu pada survei luas.</p>
   <details>
-  <summary><h3>A. Penemuan bimodalitas warna optik dalam survei SDSS</h3></summary>
-  <p><strong>Catatan:</strong> Bagaimana data fotometri lima pita ratusan ribu galaksi mengubah pandangan taksonomi kontinu menjadi dua puncak utama.</p>
-  <p><strong>Brief:</strong></p>
-  <h4>Tujuan</h4><p>Menjelaskan bukti empiris distribusi bimodal pada indeks warna optik (u−r) dan (g−r) dari survei SDSS beserta pemodelan dua fungsi Gaussian.</p>
-  <h4>Poin bahasan</h4><p>Makalah Strateva et al. (2001) dan Baldry et al. (2004); pemisahan klasik pada (u−r) = 2,22 mag di SDSS; pemodelan distribusi warna pada setiap irisan magnitudo mutlak M_r sebagai jumlah dua kurva Gaussian (merah sempit, biru lebar); dominasi puncak merah pada massa bintang log(M_*/M_☉) > 10,5.</p>
-  <h4>Definisi &amp; notasi</h4><p>Bimodalitas warna; diagram warna–magnitudo (CMD); pemisah warna (u−r) = 2,22 mag; populasi pasif versus aktif.</p>
-  <h4>Rumus &amp; prosedur</h4><p>Model dua Gaussian untuk distribusi warna C pada irisan magnitudo tetap: P(C) = [f_r / (√(2π) σ_r)] exp[−(C−μ_r)²/(2σ_r²)] + [f_b / (√(2π) σ_b)] exp[−(C−μ_b)²/(2σ_b)²], dengan f_r + f_b = 1.</p>
-  <h4>Contoh &amp; latihan</h4><p>Pada suatu sampel SDSS, irisan M_r = −21,0 menunjukkan puncak merah tajam (μ_r ≈ 2,45, σ_r ≈ 0,15) dan puncak biru lebih lebar (μ_b ≈ 1,65, σ_b ≈ 0,32). Latihan: hitung rasio kemungkinan suatu galaksi bermassa tinggi dengan (u−r) = 2,22 termasuk puncak merah atau biru.</p>
-  <h4>Batas Cakupan</h4><p>Tidak membahas simulasi kosmologis yang mereproduksi batas massa transisi quenching 3×10¹⁰ M_☉ (cakupan Buku 27). Sumber: Strateva, I. et al. (2001), AJ 122, 1861; Baldry, I. K. et al. (2004), dikutip dalam ulasan arXiv:1501.01963.</p>
-  <h4>Keterkaitan</h4><p>Menyambung sifat warna Populasi I/II Bab 12 dan menjadi latar untuk membedah ketiga zona CMD pada subbab B–D.</p>
-  <h4>Kesalahan umum</h4><p>Menggunakan batas warna tunggal (u−r) = 2,22 tanpa memperhatikan kemiringan barisan merah terhadap magnitudo mutlak.</p>
+  <summary><h3>A. Sistem CAS (Conselice 2003): Konsentrasi (C), Asimetri (A), dan Clumpiness (S)</h3></summary>
+  <p><strong>Brief:</strong> Merumuskan tiga indikator morfologis klasik Conselice (2003) beserta makna fisisnya terhadap tipe Hubble dan interaksi.</p>
+  <h4>Tujuan</h4><p>Pembaca mampu menghitung C, A, dan S secara konseptual maupun numerik serta menggunakannya untuk memisahkan ETG, LTG, dan merger.</p>
+  <h4>Poin bahasan</h4><p>Konsentrasi C = 5 log10(R_80 / R_20); Asimetri A = min(Σ|I_0 - I_180| / Σ|I_0|) - A_bkg (rotasi 180° terhadap pusat yang meminimalkan residual); Clumpiness/Smoothness S = 10 × (Σ|I_0 - I_σ| / Σ|I_0|) - S_bkg (mengukur struktur frekuensi tinggi seperti daerah H II); nilai khas: E (C ~ 4,0-4,5; A < 0,1; S ~ 0), S (C ~ 3,0-3,8; A ~ 0,1-0,25), merger kuat (A > 0,35).</p>
+  <h4>Definisi &amp; notasi</h4><p>C = 5 log10(R_80/R_20); A (0 hingga ~2); S; A_bkg dan S_bkg (koreksi derau latar langit).</p>
+  <h4>Rumus &amp; prosedur</h4><p>Hitung pusat rotasi optimal pada piksel sub-piksel untuk meminimalkan A; ukur dan kurangkan kontribusi asimetri latar langit A_bkg dari area kosong; evaluasi S dengan menghaluskan citra pada skala σ = 0,25 R_P lalu memotong inti sentral.</p>
+  <h4>Contoh &amp; latihan</h4><p>Contoh: Jika sebuah galaksi memiliki R_80 = 12,0 arcsec dan R_20 = 2,0 arcsec, maka C = 5 log10(12/2) = 5 × 0,778 ≈ 3,89 (mendekati batas atas spiral awal / eliptikal). Latihan: Hitung nilai C ketika R_80 = 9,0 arcsec dan R_20 = 3,0 arcsec, lalu tafsirkan posisinya pada sistem CAS.</p>
+  <h4>Batas Cakupan</h4><p>Tidak membahas detail optimasi implementasi Python/C pada pustaka statmorph (dibahas di Subbab 9E).</p>
+  <h4>Keterkaitan</h4><p>Melanjutkan indeks konsentrasi Petrosian (Bab 8C) dan menjadi pasangan langsung metrik Gini-M20 di Subbab 9B.</p>
+  <h4>Kesalahan umum</h4><p>Lupa mengurangkan suku derau latar langit A_bkg sehingga galaksi redup ber-SNR rendah secara keliru teridentifikasi sebagai merger ber-asimetri tinggi.</p>
+  <p><strong>Sumber:</strong> Conselice, C. J. (2003), ApJS, 147, 1; Bershady, M. A. et al. (2000), AJ, 119, 2645.</p>
   </details>
   <details>
-  <summary><h3>B. Barisan merah (red sequence) dan kemiringan warna–magnitudo eliptis</h3></summary>
-  <p><strong>Catatan:</strong> Karakterisasi populasi galaksi merah rapat yang didominasi tipe awal E dan S0.</p>
-  <p><strong>Brief:</strong></p>
-  <h4>Tujuan</h4><p>Menjelaskan sebab fisis munculnya kemiringan negatif pada barisan merah (galaksi lebih terang cenderung lebih merah) dan kerapatannya yang sempit.</p>
-  <h4>Poin bahasan</h4><p>Keberadaan barisan merah sejak gugus galaksi lokal hingga survei medan luas; kemiringan warna–magnitudo terutama dipicu relasi massa–metalisitas (galaksi eliptis lebih masif menahan logam lebih efisien); ketebalan tipis sebaran menunjukkan usia populasi bintang tua yang relatif seragam.</p>
-  <h4>Definisi &amp; notasi</h4><p>Barisan merah (red sequence); kemiringan relasi warna–magnitudo; kontaminan spiral merah berdebu.</p>
-  <h4>Rumus &amp; prosedur</h4><p>Persamaan garis regresi empiris barisan merah tipikal dalam bidang warna–magnitudo: C_RS(M_r) = a + b (M_r + 20), dengan kemiringan b < 0 (makin negatif M_r atau makin terang, makin merah nilai C_RS).</p>
-  <h4>Contoh &amp; latihan</h4><p>Pada suatu gugus lokal, garis barisan merah mengikuti (g−r) = 0,72 − 0,025(M_r + 20). Galaksi E terang bermagnitudo M_r = −22 memiliki rata-rata (g−r) = 0,77, sedangkan E/S0 redup M_r = −18 memiliki (g−r) = 0,67. Latihan: evaluasi penyimpangan residual Δ(g−r) untuk galaksi M_r = −21 dengan warna terukur 0,62.</p>
-  <h4>Batas Cakupan</h4><p>Tidak membahas evolusi pergeseran titik nol barisan merah sejak z = 1 (Bell et al. 2004, cakupan Buku 27). Sumber: Bell, E. F. et al. (2004), ApJ 608, 752–767; Lintott, C. J. et al. (2008), MNRAS 389, 1179–1189.</p>
-  <h4>Keterkaitan</h4><p>Menyambung subbab A dan diperbandingkan langsung dengan awan biru pada subbab C.</p>
-  <h4>Kesalahan umum</h4><p>Mengira seluruh galaksi yang jatuh di barisan merah pasti berjenis morfologis eliptis murni (E); data Galaxy Zoo mengungkap adanya populasi spiral merah.</p>
+  <summary><h3>B. Koefisien Gini (G) dan Momen Orde Kedua M20 (Lotz et al. 2004)</h3></summary>
+  <p><strong>Brief:</strong> Merumuskan koefisien Gini (ketidakmerataan distribusi fluks) dan M20 (penyebaran spasial 20% cahaya paling terang) sebagai pelengkap CAS.</p>
+  <h4>Tujuan</h4><p>Pembaca mampu menghitung koefisien Gini G dan momen M_20 serta menginterpretasikan maknanya bagi galaksi berinti tunggal vs ganda.</p>
+  <h4>Poin bahasan</h4><p>Definisi Gini G = [1 / (|X̄| n(n-1))] Σ (2i - n - 1) |X_i| (X_i terurut naik; G = 0 seragam, G = 1 seluruh cahaya di satu piksel); momen orde kedua total M_tot = Σ f_i [(x_i - x_c)^2 + (y_i - y_c)^2]; M_20 = log10(Σ_20 M_i / M_tot) dihitung atas 20% fluks paling terang; keunggulan tidak memerlukan asumsi pusat simetri tunggal.</p>
+  <h4>Definisi &amp; notasi</h4><p>G ∈ [0, 1]; M_20 (umumnya negatif, -2,5 untuk eliptikal terpusat hingga -0,8 untuk merger inti ganda); segmentation map (L(x,y)).</p>
+  <h4>Rumus &amp; prosedur</h4><p>Bangun peta segmentasi galaksi menggunakan radius elips Petrosian yang dihaluskan; urutkan nilai fluks piksel X_i secara naik untuk menghitung G; urutkan piksel dari paling terang lalu jumlahkan momen hingga mencapai 20% fluks total untuk memperoleh M_20.</p>
+  <h4>Contoh &amp; latihan</h4><p>Contoh: Sebuah sistem dengan 3 piksel berfluks [1, 2, 9] (X̄ = 4, n = 3) menghasilkan jumlah bobot = (-2)(1) + (0)(2) + (2)(9) = 16, sehingga G = 16 / (4 × 3 × 2) = 16/24 ≈ 0,667 (konsentrasi tinggi). Latihan: Hitung koefisien G untuk 4 piksel seragam [5, 5, 5, 5] dan bandingkan dengan distribusi timpang [1, 1, 1, 17].</p>
+  <h4>Batas Cakupan</h4><p>Tidak membahas asal-usul historis koefisien Gini di bidang ilmu ekonomi.</p>
+  <h4>Keterkaitan</h4><p>Melengkapi metrik CAS (Subbab 9A) dan menjadi masukan bidang klasifikasi G-M20 di Subbab 9C.</p>
+  <h4>Kesalahan umum</h4><p>Menghitung koefisien Gini langsung pada seluruh kotak gambar termasuk jutaan piksel langit kosong sehingga nilai G melonjak semu mendekati 1.</p>
+  <p><strong>Sumber:</strong> Abraham, R. G. et al. (2003), ApJ, 588, 218; Lotz, J. M. et al. (2004), AJ, 128, 163.</p>
   </details>
   <details>
-  <summary><h3>C. Awan biru (blue cloud) dan populasi cakram pembentuk bintang aktif</h3></summary>
-  <p><strong>Catatan:</strong> Sebaran lebar galaksi spiral dan tak beraturan yang terus membentuk bintang baru di sepanjang deret utama galaksi.</p>
-  <p><strong>Brief:</strong></p>
-  <h4>Tujuan</h4><p>Memetakan ciri morfologis, sebaran warna, dan korelasi dengan laju pembentukan bintang spesifik bagi penghuni awan biru.</p>
-  <h4>Poin bahasan</h4><p>Dominasi galaksi spiral (Sa–Sd) dan tak beraturan (Im/dIrr); lebar sebaran warna yang lebih besar dibanding barisan merah akibat variasi rasio pembentukan bintang, kandungan debu, dan orientasi inklinasi; keberadaan anomali langka galaksi eliptis biru (*blue ellipticals*).</p>
-  <h4>Definisi &amp; notasi</h4><p>Awan biru (blue cloud); deret utama pembentuk bintang (star-forming main sequence); eliptis biru.</p>
-  <h4>Rumus &amp; prosedur</h4><p>Estimasi posisi di bidang laju pembentukan bintang spesifik: galaksi awan biru lokal umumnya memiliki log(sSFR / yr⁻¹) > −10,8, dengan ketergantungan lemah pada massa bintang.</p>
-  <h4>Contoh &amp; latihan</h4><p>Sebuah spiral Sc bermassa bintang M_* = 1,0×10¹⁰ M_☉ dengan SFR = 1,5 M_☉ yr⁻¹ memiliki log(sSFR) = log(1,5×10⁻¹⁰) ≈ −9,82 yr⁻¹, menempatkannya mantap di awan biru. Latihan: tentukan batas minimum SFR agar galaksi bermassa 5×10¹⁰ M_☉ tidak jatuh di bawah batas −10,8 yr⁻¹.</p>
-  <h4>Batas Cakupan</h4><p>Tidak membahas pemodelan stokastik letupan bintang (*burstiness*) di alam semesta awal. Sumber: arXiv:1501.01963 (Green Valley Galaxies); Kauffmann et al. (2003a).</p>
-  <h4>Keterkaitan</h4><p>Menyambung subbab B dan menjadi sisi asal bagi transisi menuju lembah hijau pada subbab D.</p>
-  <h4>Kesalahan umum</h4><p>Menyebut warna biru galaksi secara harfiah sebagai warna visual biru pekat di mata manusia; dalam cahaya tampak nyata, galaksi tetap cenderung putih kekuningan atau putih terang.</p>
+  <summary><h3>C. Garis Pemisah Morfologi dan Indeks Bulge G-M20 (GMB, Rodriguez-Gomez et al. 2019)</h3></summary>
+  <p><strong>Brief:</strong> Menjelaskan pemetaan bidang dua dimensi (G, M20) ke kelas morfologi utama (E/S0/Sa, Sb-Irr, Merger) dan statistik bulge kontinu.</p>
+  <h4>Tujuan</h4><p>Pembaca mampu menentukan klasifikasi morfologi dari pasangan (G, M20) dan menghitung indeks G-M20 bulge (GMB).</p>
+  <h4>Poin bahasan</h4><p>Garis pemisah klasik Lotz et al. (2004, 2008): Merger berada di atas garis G > -0,14 M_20 + 0,33; pemisah early-type (E/S0/Sa) dari late-type (Sb/Sc/Irr) pada garis G = 0,14 M_20 + 0,80 (disesuaikan dalam Rodriguez-Gomez et al. 2019 menjadi statistik kontinu GMB = -0,693 M_20 + 4,95 G - 3,96 dan statistik merger GMM).</p>
+  <h4>Definisi &amp; notasi</h4><p>GMB = -0,693 M_20 + 4,95 G - 3,96; GMM = -0,115 M_20 + 3,84 G - 2,65 (statmorph); ambang klasifikasi E/S0 vs S vs Merger.</p>
+  <h4>Rumus &amp; prosedur</h4><p>Plotkan nilai terukur (M_20, G) pada bidang G-M20; hitung jarak tegak lurus bertanda terhadap garis pemisah early/late (GMB) dan garis merger (GMM); nilai GMB > 0 condong ke early-type/ber-bulge dominan.</p>
+  <h4>Contoh &amp; latihan</h4><p>Contoh: Galaksi dengan G = 0,58 dan M_20 = -2,10 menghasilkan GMB = -0,693(-2,10) + 4,95(0,58) - 3,96 = 1,455 + 2,871 - 3,96 ≈ +0,37 (tergolong early-type/E-S0-Sa). Latihan: Hitung nilai GMB untuk galaksi dengan G = 0,46 dan M_20 = -1,45 lalu tafsirkan kategorinya.</p>
+  <h4>Batas Cakupan</h4><p>Tidak membahas detail pelatihan sampel simulasi kosmologis IllustrisTNG untuk mengkalibrasi batas GMM (milik Buku 27).</p>
+  <h4>Keterkaitan</h4><p>Menggabungkan nilai G dan M_20 (Subbab 9B) menjadi indeks numerik klasifikasi yang dapat dibandingkan dengan tahap T de Vaucouleurs.</p>
+  <h4>Kesalahan umum</h4><p>Menerapkan koefisien garis batas dari survei ber-PSF tajam (HST) mentah-mentah ke citra survei darat ber-seeing lebar tanpa kalibrasi ulang.</p>
+  <p><strong>Sumber:</strong> Lotz, J. M. et al. (2008), ApJ, 672, 177; Rodriguez-Gomez, V. et al. (2019), MNRAS, 483, 4140.</p>
   </details>
   <details>
-  <summary><h3>D. Lembah hijau (green valley) dalam warna NUV−r dan galaksi transisi</h3></summary>
-  <p><strong>Catatan:</strong> Penggunaan warna ultraviolet–optik untuk menajamkan pemisahan populasi menengah di antara aktif dan pasif.</p>
-  <p><strong>Brief:</strong></p>
-  <h4>Tujuan</h4><p>Mendefinisikan lembah hijau memakai warna NUV−r serta laju pembentukan bintang spesifik sSFR untuk mengidentifikasi galaksi transisi.</p>
-  <h4>Poin bahasan</h4><p>Mengapa pita optik (g−r, u−r) tumpang tindih karena warna merah mengalami saturasi; pelebaran jarak dua puncak saat menggunakan NUV−r (Wyder et al. 2007); kriteria baku lembah hijau: 4 < NUV−r < 5 dan −11,8 < log(SFR/M_*) < −10,8 yr⁻¹; posisi Bima Sakti dan Andromeda di zona ini.</p>
-  <h4>Definisi &amp; notasi</h4><p>Lembah hijau (green valley); warna NUV−r; saturasi warna optik; dua jalur pemadaman morfologis (Schawinski et al. 2014).</p>
-  <h4>Rumus &amp; prosedur</h4><p>Definisi operasional terpadu lembah hijau lokal: (1) 4,0 < NUV − r < 5,0 mag (setelah koreksi debu); (2) −11,8 < log10(SFR / M_*) < −10,8 yr⁻¹.</p>
-  <h4>Contoh &amp; latihan</h4><p>Studi Mutch, Croton, & Poole (2011) menempatkan Bima Sakti dan M31 di wilayah lembah hijau karena laju pembentukan bintangnya mulai melambat dibandingkan spiral muda tipikal. Latihan: uji status sebuah galaksi dengan NUV−r = 4,4, M_* = 3×10¹⁰ M_☉, dan SFR = 0,2 M_☉ yr⁻¹.</p>
-  <h4>Batas Cakupan</h4><p>Pembahasan rinci mekanisme astrofisika quenching (AGN feedback, halo heating) diserahkan ke Buku 27. Sumber: Schawinski, K. et al. (2014), MNRAS 440, 889; arXiv:1501.01963 (Green Valley Galaxies); Mutch, S. J. et al. (2011), ApJ 736, 84.</p>
-  <h4>Keterkaitan</h4><p>Menyambung subbab B–C dan menjadi landasan untuk evaluasi bias debu di subbab E.</p>
-  <h4>Kesalahan umum</h4><p>Menganggap seluruh galaksi lembah hijau sedang bergerak cepat satu arah dengan kecepatan sama dari biru ke merah tanpa membedakan ETG dan LTG.</p>
+  <summary><h3>D. Ketergantungan Parameter Non-Parametrik pada Signal-to-Noise, Resolusi Spasial, dan PSF</h3></summary>
+  <p><strong>Brief:</strong> Mengevaluasi batas keabsahan dan bias sistematis parameter CAS, G, dan M20 ketika kualitas data menurun.</p>
+  <h4>Tujuan</h4><p>Pembaca mampu menentukan syarat minimum SNR per piksel dan ukuran sudut terhadap FWHM PSF agar metrik non-parametrik tetap andal.</p>
+  <h4>Poin bahasan</h4><p>Ambang keandalan Lotz et al. (2004, 2006): rata-rata SNR per piksel di dalam peta segmentasi ⟨S/N⟩ ≥ 2,5-3,0 (di bawah ini nilai G dan A melenceng drastis); efek pengaburan PSF menurunkan nilai C dan S secara sistematis (mengurangi kontras inti dan menghaluskan clump); bias jarak fisik akibat penurunan resolusi (kpc/piksel).</p>
+  <h4>Definisi &amp; notasi</h4><p>⟨S/N⟩ per piksel; rasio ukuran R_e / FWHM_PSF; skala resolusi fisik (kpc piksel^-1); bias sistematis ΔC, ΔA, ΔG.</p>
+  <h4>Rumus &amp; prosedur</h4><p>Lakukan uji simulasi pemburukan resolusi/derau (redshifting simulation) dengan menambahkan PSF dan noise Gauss ke citra lokal berkualitas tinggi; petakan batas penurunan nilai C, A, G, M_20 terhadap ⟨S/N⟩.</p>
+  <h4>Contoh &amp; latihan</h4><p>Contoh: Galaksi spiral yang diamati pada ⟨S/N⟩ = 1,5 akan mengalami bias kenaikan A dan penurunan C karena fluktuasi derau langit di tepi peta segmentasi mulai mendominasi sinyal piringan. Latihan: Mengapa nilai clumpiness S jauh lebih rentan terhadap penurunan resolusi PSF dibandingkan koefisien Gini G?</p>
+  <h4>Batas Cakupan</h4><p>Tidak membahas detail metode dekonvolusi citra seperti Richardson-Lucy (milik buku pemrosesan citra astronomi).</p>
+  <h4>Keterkaitan</h4><p>Memberikan peringatan keandalan sebelum metrik diterapkan pada galaksi redshift tinggi di Bab 16C.</p>
+  <h4>Kesalahan umum</h4><p>Membandingkan angka C dan S dari dua survei berbeda tanpa menyamakan ukuran PSF maupun batas SNR piksel.</p>
+  <p><strong>Sumber:</strong> Lotz, J. M. et al. (2004), AJ, 128, 163; Rodriguez-Gomez, V. et al. (2019), MNRAS, 483, 4140; Conselice, C. J. (2003), ApJS, 147, 1.</p>
   </details>
   <details>
-  <summary><h3>E. Kontaminasi debu cakram miring dan perdebatan green mountain</h3></summary>
-  <p><strong>Catatan:</strong> Tinjauan kritis terbaru apakah bimodalitas dan lembah hijau benar-benar kosong atau bias warna akibat debu.</p>
-  <p><strong>Brief:</strong></p>
-  <h4>Tujuan</h4><p>Mengevaluasi pengaruh pemerahan debu pada spiral miring dan galaksi S0 kaya debu terhadap penafsiran lembah hijau dan perdebatan *green mountain*.</p>
-  <h4>Poin bahasan</h4><p>Galaksi spiral tampak sisi (*edge-on*) yang aktif membentuk bintang sering terlempar ke wilayah merah atau lembah hijau hanya karena atenuasi debu; argumen kontinum Eales (2018) bahwa lembah hijau tidak benar-benar kosong; penemuan Graham (2024) tentang populasi S0 kaya debu (*green mountain*) pada diagram warna–massa.</p>
-  <h4>Definisi &amp; notasi</h4><p>Pemerahan debu (dust reddening); green mountain (Graham 2024); diagram warna–massa bebas debu (mis. UVJ atau koreksi WISE).</p>
-  <h4>Rumus &amp; prosedur</h4><p>Prosedur pembersihan sampel lembah hijau: hitung koreksi warna akibat debu menggunakan rasio fluks inframerah jauh terhadap UV (L_IR / L_UV) atau pilih hanya galaksi miring rendah (b/a > 0,5) agar spiral aktif berdebu tidak menyamar sebagai galaksi transisi.</p>
-  <h4>Contoh &amp; latihan</h4><p>Jika sebuah spiral aktif miring memiliki warna tampak (NUV−r)_obs = 4,6 akibat atenuasi A_NUV − A_r = 1,4 mag, warna intrinsiknya sebenarnya 3,2 mag (jelas di awan biru). Latihan: rancang kriteria tambahan menggunakan pita warna inframerah dekat–optik untuk memisahkan S0 kering dari spiral berdebu.</p>
-  <h4>Batas Cakupan</h4><p>Tidak mengulas model komputasi transfer radiatif debu multi-fasa. Sumber: Graham, A. W. (2024), MNRAS 531(1), 230–250; Eales, S. (2018), MNRAS 481(1), 1183–1199.</p>
-  <h4>Keterkaitan</h4><p>Menutup Bab 13 dan mengonfirmasi kembali perlunya pemisahan tegas antara warna dan morfologi struktural (relevan untuk Bab 17).</p>
-  <h4>Kesalahan umum</h4><p>Memakai irisan warna optik tunggal sebagai pengganti morfologi galaksi dalam studi statistik tanpa membersihkan kontaminasi debu.</p>
-  </details>
-</details>
-
-<details>
-<summary><h2>Bab 14: Galaksi Raksasa cD dan Galaksi Paling Terang Gugus (BCG)</h2></summary>
-<p><strong>Catatan:</strong> Bab ini mengupas tuntas kelas ekstrem di ujung terang urutan eliptis, yaitu galaksi cD dan BCG yang menghuni dasar sumur potensial gugus galaksi kaya.</p>
-  <details>
-  <summary><h3>A. Definisi morfologis cD oleh Matthews, Morgan, dan Schmidt (1964)</h3></summary>
-  <p><strong>Catatan:</strong> Asal-usul notasi huruf 'c' (superraksasa) dan 'D' (eliptis berselubung difus sangat luas).</p>
-  <p><strong>Brief:</strong></p>
-  <h4>Tujuan</h4><p>Mengidentifikasi ciri morfologis unik yang membedakan galaksi cD sejati dari galaksi eliptis raksasa biasa pada citra optik dalam.</p>
-  <h4>Poin bahasan</h4><p>Inti mirip eliptis terang dikelilingi selubung bintang difus ekstensif (envelope) hingga ratusan kiloparsek; asal-usul penamaan 'c' dari analogi kelas luminositas superraksasa bintang MK dan 'D' dari sistem Yerkes Morgan; lokasi hampir eksklusif di pusat gugus galaksi kaya.</p>
-  <h4>Definisi &amp; notasi</h4><p>Galaksi cD; selubung difus luar (diffuse outer envelope); BCG (Brightest Cluster Galaxy).</p>
-  <h4>Rumus &amp; prosedur</h4><p>Aturan identifikasi morfologis dua lapis: (1) pastikan galaksi berada dekat pusat distribusi sinar-X/dinamik gugus; (2) periksa keberadaan selubung difus luar yang memperlihatkan perubahan kemiringan (upward inflection) pada profil kecerahan permukaan pada μ_V ≈ 24–26 mag arcsec⁻².</p>
-  <h4>Contoh &amp; latihan</h4><p>NGC 4889 dan NGC 4874 di pusat gugus Coma serta NGC 6166 di Abell 2199 merupakan contoh klasik galaksi cD/BCG. Latihan: uraikan perbedaan visual citra dalam versus citra eksposur pendek pada suatu galaksi cD.</p>
-  <h4>Batas Cakupan</h4><p>Tidak membahas pembentukan kosmologis cahaya intragugus (ICL) secara rinci (cakupan Buku 27). Sumber: Matthews, T. A., Morgan, W. W., & Schmidt, M. (1964), ApJ 140, 35; Oemler, A. (1976), dikutip dalam arXiv:0712.0927.</p>
-  <h4>Keterkaitan</h4><p>Menyambung kelas Yerkes D dari Bab 8 dan memperdalam analisis profil radial ekses cahaya di subbab B.</p>
-  <h4>Kesalahan umum</h4><p>Menyebut setiap galaksi paling terang di suatu gugus (BCG) pasti berjenis cD; tidak semua BCG memiliki selubung ekses cD yang nyata.</p>
-  </details>
-  <details>
-  <summary><h3>B. Profil kecerahan permukaan dua komponen dan ekses cahaya di radius besar</h3></summary>
-  <p><strong>Catatan:</strong> Kuantifikasi selubung cD melalui deviasi sistematis ke atas dari hukum R^(1/4) tunggal.</p>
-  <p><strong>Brief:</strong></p>
-  <h4>Tujuan</h4><p>Memisahkan komponen inti BCG dari selubung luar cD/ICL menggunakan profil dua komponen Sérsic–Sérsic atau de Vaucouleurs ganda.</p>
-  <h4>Poin bahasan</h4><p>Profil dalam mengikuti hukum de Vaucouleurs/Sérsic dengan n ≈ 3–5; di luar radius ~30–100 kpc muncul ekses kecerahan permukaan yang tidak dapat dijelaskan satu fungsi R^(1/4); penafsiran selubung sebagai komponen cahaya intragugus (ICL) yang terkait potensial gugus.</p>
-  <h4>Definisi &amp; notasi</h4><p>Ekses cahaya luar (outer light excess); dua komponen Sérsic; radius transisi selubung R_env.</p>
-  <h4>Rumus &amp; prosedur</h4><p>Model profil ganda BCG+envelope: I(R) = I_e1 exp{−b_n1[(R/R_e1)^(1/n1)−1]} + I_e2 exp{−b_n2[(R/R_e2)^(1/n2)−1]}, dengan R_e2 ≫ R_e1 dan μ_e2 lebih redup daripada μ_e1.</p>
-  <h4>Contoh &amp; latihan</h4><p>Pada studi profil cD Schombert (1988), banyak galaksi cD menunjukkan deviasi terang >0,5–1,5 mag di atas ekstrapolasi hukum R^(1/4) pada radius R > 50 kpc. Latihan: evaluasi dua kandidat model profil 1D dan tentukan apakah penambahan komponen kedua signifikan secara ΔBIC.</p>
-  <h4>Batas Cakupan</h4><p>Tidak membahas pemisahan kinematik kecepatan dispersi selubung luar versus inti BCG (cakupan Buku 26). Sumber: Oemler, A. (1976); Gonzalez et al. (2005) & Seigar et al. (2007), dikutip dalam NWU repository; arXiv:0712.0927.</p>
-  <h4>Keterkaitan</h4><p>Menggunakan teknik dekomposisi Bab 10 dan menjelaskan konteks morfologis atas anomali ukuran besar cD.</p>
-  <h4>Kesalahan umum</h4><p>Memasang satu profil Sérsic tunggal pada cD sehingga indeks n membengkak tak wajar (n > 10–15) hanya karena dipaksa menyerap selubung luar.</p>
-  </details>
-  <details>
-  <summary><h3>C. Struktur multi-nukleus dan asimetri isofotal di inti gugus kaya</h3></summary>
-  <p><strong>Catatan:</strong> Fenomena unik ditemukannya beberapa inti terang yang tertanam di dalam selubung tunggal galaksi cD.</p>
-  <p><strong>Brief:</strong></p>
-  <h4>Tujuan</h4><p>Membedakan multi-nukleus fisik yang sedang bergabung dari proyeksi kebetulan galaksi gugus latar depan/belakang menggunakan data kecepatan radial.</p>
-  <h4>Poin bahasan</h4><p>Fraksi tinggi (~30–50%) galaksi cD memperlihatkan dua atau lebih puncak kecerahan nuklear di dalam radius proyeksi ~10–20 kpc; pengukuran pergeseran kecepatan radial Δv terhadap inti utama; pembedaan pasangan terikat sejati (Δv < 300–500 km s⁻¹) dari proyeksi kebetulan (Δv ~ 1000 km s⁻¹).</p>
-  <h4>Definisi &amp; notasi</h4><p>Sistem multi-nukleus; kecepatan relatif Δv = |v_sekunder − v_utama|; kanibalisme galaksi (secara deskriptif).</p>
-  <h4>Rumus &amp; prosedur</h4><p>Kriteria pengikatan proyeksi sederhana: bandingkan Δv terhadap dispersi kecepatan gugus σ_cl. Pasangan dengan Δv < 0,5 σ_cl dan tanda gangguan pasang surut/selubung bersama berpeluang lebih besar merupakan sistem berinteraksi.</p>
-  <h4>Contoh &amp; latihan</h4><p>Pada suatu gugus dengan σ_cl = 900 km s⁻¹, nukleus sekunder berjarak 12 kpc dari pusat memiliki Δv = 180 km s⁻¹ (0,2 σ_cl), mengindikasikan keterikatan gravitasi kuat. Latihan: tafsirkan dua nukleus sekunder dengan Δv = 150 km s⁻¹ dan Δv = 1400 km s⁻¹.</p>
-  <h4>Batas Cakupan</h4><p>Tidak menghitung skala waktu gesekan dinamik Chandrasekhar secara rinci (dibahas di Buku 26). Sumber: Matthews, T. A., Morgan, W. W., & Schmidt, M. (1964), ApJ 140, 35; arXiv:0712.0927.</p>
-  <h4>Keterkaitan</h4><p>Menyambung sifat profil luar subbab B dan menjadi alasan mengapa cD berada di pusat dinamik pada subbab D.</p>
-  <h4>Kesalahan umum</h4><p>Menganggap setiap bintik terang di atas citra cD otomatis merupakan inti yang sedang dimangsa tanpa memverifikasi kecepatan spektroskopi.</p>
-  </details>
-  <details>
-  <summary><h3>D. Kedudukan BCG di dasar sumur potensial gugus dan anomali kecepatan</h3></summary>
-  <p><strong>Catatan:</strong> Kaitan antara posisi spasial cD/BCG, distribusi sinar-X intragugus, dan kecepatannya terhadap rerata gugus.</p>
-  <p><strong>Brief:</strong></p>
-  <h4>Tujuan</h4><p>Menjelaskan parameter offset spasial dan offset kecepatan BCG terhadap pusat gugus sebagai kriteria verifikasi taksonomi cD.</p>
-  <h4>Poin bahasan</h4><p>Kecenderungan BCG duduk tepat di puncak emisi sinar-X plasma intragugus (jarak offset < 20–50 kpc); kecepatan radial BCG sering hampir berimpit dengan rata-rata gugus (|v_BCG − v_cl| / σ_cl kecil); kasus pengecualian gugus belum terelaksasi (mis. Coma dengan dua BCG).</p>
-  <h4>Definisi &amp; notasi</h4><p>Offset spasial ΔR_X; offset kecepatan ternormalisasi |Δv| / σ_cl; gugus terelaksasi versus sedang bergabung.</p>
-  <h4>Rumus &amp; prosedur</h4><p>Ukuran deviasi kinematik BCG: η_v = |v_BCG − ⟨v_gugus⟩| / σ_gugus. Pada gugus terelaksasi tua, η_v tipikal < 0,3, jauh lebih kecil dibandingkan anggota gugus acak.</p>
-  <h4>Contoh &amp; latihan</h4><p>Gugus kaya Abell memiliki ⟨v_cl⟩ = 15200 km s⁻¹, σ_cl = 850 km s⁻¹, dan BCG utama berada pada v_BCG = 15320 km s⁻¹ (η_v = 0,14), tepat di puncak sinar-X. Latihan: tafsirkan gugus yang memiliki dua kandidat BCG dengan η_v = 0,65 dan offset spasial 300 kpc.</p>
-  <h4>Batas Cakupan</h4><p>Tidak membahas pemodelan profil kerapatan gas beta-model sinar-X intragugus secara penuh. Sumber: MNRAS 391, 1009 (Radial kinematics of brightest cluster galaxies); Oemler, A. (1976).</p>
-  <h4>Keterkaitan</h4><p>Menyambung subbab C dan menjadi kriteria pembeda taksonomi terhadap E raksasa biasa pada subbab E.</p>
-  <h4>Kesalahan umum</h4><p>Menggunakan kecepatan BCG saja sebagai definisi eksak kecepatan sistemik gugus ketika gugus tersebut jelas merupakan hasil merger ganda.</p>
-  </details>
-  <details>
-  <summary><h3>E. Pembedaan taksonomi antara cD, E raksasa biasa, dan galaksi grup terang</h3></summary>
-  <p><strong>Catatan:</strong> Daftar uji sistematis agar tidak mencampuradukkan ketiga sistem sferoidal paling terang di alam semesta.</p>
-  <p><strong>Brief:</strong></p>
-  <h4>Tujuan</h4><p>Membandingkan sifat morfologis, ukuran efektif, lingkungan, dan profil fotometrik antara galaksi cD, gE biasa, dan BGG (Brightest Group Galaxies).</p>
-  <h4>Poin bahasan</h4><p>gE (eliptis raksasa biasa): R_e ~ 10–25 kpc, satu profil Sérsic/core-Sérsic rapi, dapat hidup di luar pusat gugus; cD: dikelilingi selubung difus hingga >100–300 kpc, M_V dapat mencapai −23 hingga −24 mag, khas pusat gugus kaya; BGG: lebih redup dan selubung lebih tipis di grup miskin.</p>
-  <h4>Definisi &amp; notasi</h4><p>gE (giant elliptical); BGG (Brightest Group Galaxy); batas luminositas M_B ≈ −22 sampai −23 mag.</p>
-  <h4>Rumus &amp; prosedur</h4><p>Matriks pemisahan 4 kriteria: (1) keberadaan selubung ekses di μ_V > 24,5 mag arcsec⁻²; (2) magnitudo mutlak M_V; (3) kekayaan gugus induk (jumlah anggota N_200 atau L_X); (4) frekuensi multi-nukleus.</p>
-  <h4>Contoh &amp; latihan</h4><p>Galaksi dengan M_V = −23,4, selubung ekses di 80 kpc, dan bersemayam di pusat gugus dengan L_X > 10⁴⁴ erg s⁻¹ memenuhi syarat cD. Bandingkan dengan gE terisolasi bermagnitudo −21,5 tanpa selubung. Latihan: klasifikasikan tiga objek sferoidal terang menggunakan matriks 4 kriteria tersebut.</p>
-  <h4>Batas Cakupan</h4><p>Tidak membahas penentuan massa lubang hitam supermasif di inti BCG melalui relasi M_BH–σ. Sumber: Matthews, T. A., Morgan, W. W., & Schmidt, M. (1964), ApJ 140, 35; arXiv:0712.0927.</p>
-  <h4>Keterkaitan</h4><p>Menutup Bab 14 dan menyediakan konteks khusus bagi ujung terang fungsi luminositas Schechter di Bab 15.</p>
-  <h4>Kesalahan umum</h4><p>Memasukkan seluruh eliptis masif ke dalam kelas cD hanya karena magnitudo mutlaknya melampaui −22 mag.</p>
+  <summary><h3>E. Paket Komputasi Modern (statmorph) dan Perbandingan terhadap Klasifikasi Visual</h3></summary>
+  <p><strong>Brief:</strong> Menjelaskan alur pemrosesan perangkat lunak standar statmorph serta keunggulan dan keterbatasannya dibanding inspeksi mata manusia.</p>
+  <h4>Tujuan</h4><p>Pembaca mampu menyusun alur analisis otomatis menggunakan statmorph dan memverifikasi hasil terhadap label visual pakar atau Galaxy Zoo.</p>
+  <h4>Poin bahasan</h4><p>Masukan statmorph (Rodriguez-Gomez et al. 2019): citra 2D, peta segmentasi (SExtractor/photutils), gain/peta bobot, dan opsional PSF; keluaran terintegrasi dalam satu pemanggilan (CAS, MID, Gini, M20, GMB, GMM, plus fit Sérsic 2D); evaluasi flag kualitas (`flag == 0` untuk hasil bersih); perbandingan tingkat kesepakatan dengan label visual (tinggi untuk E vs S, sedang untuk membedakan S0 vs E atau SB vs SA).</p>
+  <h4>Definisi &amp; notasi</h4><p>flag kualitas (0 = baik, ≥1 = peringatan); statistik MID (Multimode, Intensity, Deviation); tingkat kesepakatan / akurasi klasifikasi.</p>
+  <h4>Rumus &amp; prosedur</h4><p>Jalankan pipeline: (1) deteksi dan segmentasi sumber, (2) masking bintang pengganggu, (3) panggil `source_morphology` dari statmorph, (4) saring objek dengan `flag == 0` dan ⟨S/N⟩ ≥ 2,5, (5) validasi silang sampel acak 5-10% secara visual.</p>
+  <h4>Contoh &amp; latihan</h4><p>Contoh: Pada survei KiDS/GAMA, ekstraksi statmorph otomatis berhasil memetakan tren C, G, dan M_20 puluhan ribu galaksi dengan tingkat kecocokan >85% terhadap pemisahan tipe awal vs akhir secara visual, namun tetap tidak langsung mengenali batang lemah SAB. Latihan: Sebutkan dua fitur morfologis halus yang lebih andal dikenali mata manusia/CNN dibanding parameter CAS saja.</p>
+  <h4>Batas Cakupan</h4><p>Tidak membahas detail instalasi kode atau sintaks pustaka Python versi spesifik.</p>
+  <h4>Keterkaitan</h4><p>Menutup Bab 9 dengan menjembatani indeks non-parametrik ke pendekatan machine learning pada Bab 17.</p>
+  <h4>Kesalahan umum</h4><p>Menerima mentah-mentah seluruh baris keluaran statmorph tanpa memfilter flag kualitas maupun memeriksa adanya artefak bintang dekat.</p>
+  <p><strong>Sumber:</strong> Rodriguez-Gomez, V. et al. (2019), MNRAS, 483, 4140; Pearson, W. J. et al. (2021), A&amp;A, 646, A151.</p>
   </details>
 </details>
 
 <details>
-<summary><h2>Bab 15: Fungsi Luminositas Galaksi dan Parameterisasi Schechter</h2></summary>
-<p><strong>Catatan:</strong> Bab ini menguraikan statistika kerapatan jumlah galaksi per satuan volume dan magnitudo sebagai representasi kuantitatif populasi lintas seluruh tipe morfologis.</p>
+<summary><h2>Bab 10: Klasifikasi Kinematis dan Sifat Dinamis Teramati</h2></summary>
+<p><strong>Catatan:</strong> Bab ini memperkenalkan cara klasifikasi modern yang melengkapi morfologi citra 2D dengan medan kecepatan bintang dari spektroskopi medan integral (IFS) seperti SAURON dan ATLAS3D.</p>
   <details>
-  <summary><h3>A. Definisi fungsi luminositas dan koreksi bias seleksi Malmquist</h3></summary>
-  <p><strong>Catatan:</strong> Konsep dasar penghitungan kerapatan ruang galaksi Φ(M) dari survei magnitudo-terbatas.</p>
-  <p><strong>Brief:</strong></p>
-  <h4>Tujuan</h4><p>Mendefinisikan fungsi luminositas galaksi Φ(M) beserta satuan standarnya dan menjelaskan koreksi volume terhadap bias Malmquist.</p>
-  <h4>Poin bahasan</h4><p>Φ(M) dM adalah jumlah galaksi per satuan volume kosmis (h³ Mpc⁻³) pada selang magnitudo mutlak [M, M+dM]; efek Malmquist menyebabkan galaksi terang teramati pada volume jauh lebih besar dibandingkan galaksi redup pada survei batas magnitudo tampak m_lim.</p>
-  <h4>Definisi &amp; notasi</h4><p>Fungsi luminositas Φ(M) atau Φ(L); bias Malmquist; volume maksimum dapat terdeteksi V_max.</p>
-  <h4>Rumus &amp; prosedur</h4><p>Dalam ruang Euclidean lokal untuk survei bersudut ruang Ω dan batas magnitudo tampak m_lim, jarak maksimum deteksi galaksi bermagnitudo mutlak M adalah d_max = 10^((m_lim − M − 25)/5) Mpc, sehingga V_max = (Ω/3) d_max³.</p>
-  <h4>Contoh &amp; latihan</h4><p>Jika galaksi A (M = −21) dan B (M = −16) disurvei hingga batas m_lim = 17,0 mag, maka d_max,A = 398 Mpc sedangkan d_max,B = 39,8 Mpc; volume deteksi A seribu kali lebih besar daripada B. Latihan: hitung rasio V_max untuk selisih ΔM = 2,5 mag.</p>
-  <h4>Batas Cakupan</h4><p>Tidak menurunkan koreksi volume komoving FLRW pada redshift tinggi z > 0,5. Sumber: Schechter, P. (1976), ApJ 203, 297–306; arXiv:1705.10567.</p>
-  <h4>Keterkaitan</h4><p>Menyambung statistik populasi galaksi dari Bab 6 dan 14 ke bentuk analitik Schechter di subbab B.</p>
-  <h4>Kesalahan umum</h4><p>Membuat histogram jumlah galaksi mentah terhadap M langsung dari katalog magnitudo-terbatas tanpa membagi dengan volume V_max.</p>
+  <summary><h3>A. Parameter V/σ vs Eliptisitas ε pada Diagram Binney</h3></summary>
+  <p><strong>Brief:</strong> Menjelaskan hubungan antara dukungan rotasi vs gerak acak dan bentuk tampak pipih galaksi tipe awal melalui diagram anisotropi Binney.</p>
+  <h4>Tujuan</h4><p>Pembaca mampu menghitung rasio (V/σ) dan membandingkannya terhadap prediksi model rotator isotropik oblate pada diagram (ε, V/σ).</p>
+  <h4>Poin bahasan</h4><p>Perbandingan kecepatan rotasi teramati V terhadap dispersi kecepatan sentral σ; kurva aproksimasi rotator isotropik oblate (V/σ)_iso ≈ sqrt(ε / (1 - ε)) (Binney 1978, 2005); fakta klasik Illingworth (1977) dan Davies et al. (1983) bahwa eliptikal terang (M_B < -20,5) berotasi jauh lebih lambat dari prediksi isotropik, sedangkan eliptikal redup dan bulge spiral mendekati garis rotator isotropik.</p>
+  <h4>Definisi &amp; notasi</h4><p>Rasio V/σ; parameter anisotropi (V/σ)* = (V/σ)_obs / (V/σ)_iso; eliptisitas tampak ε = 1 - b/a.</p>
+  <h4>Rumus &amp; prosedur</h4><p>Ukur kecepatan rotasi maksimum atau terbobot fluks V serta dispersi kecepatan σ dari spektroskopi celah panjang atau IFS; bandingkan dengan sqrt(ε/(1-ε)); klasifikasikan sistem sebagai didukung rotasi bila (V/σ)* ≈ 1 dan didukung anisotropi bila (V/σ)* << 1.</p>
+  <h4>Contoh &amp; latihan</h4><p>Contoh: Untuk galaksi eliptikal E3 (ε = 0,30), model rotator isotropik oblate memprediksi (V/σ)_iso ≈ sqrt(0,30 / 0,70) ≈ 0,655. Jika pengukuran spektroskopi hanya menemukan V/σ = 0,15, maka (V/σ)* ≈ 0,23 (dukungan rotasi lemah, dominan anisotropi). Latihan: Hitung nilai (V/σ)_iso untuk galaksi E5 (ε = 0,50) dan tafsirkan apabila terukur V/σ = 0,95.</p>
+  <h4>Batas Cakupan</h4><p>Tidak menurunkan tensor teorema virial yang menghasilkan kurva Binney dari persamaan Jeans (milik Buku 26).</p>
+  <h4>Keterkaitan</h4><p>Menghubungkan sifat boxy/disky (Bab 2D) langsung dengan parameter momentum sudut spesifik λ_R pada Subbab 10B.</p>
+  <h4>Kesalahan umum</h4><p>Menganggap semua galaksi eliptikal berotasi sangat lambat; mayoritas eliptikal ber-luminositas menengah/rendah justru berotasi cukup cepat.</p>
+  <p><strong>Sumber:</strong> Binney, J. (1978), MNRAS, 183, 501; Illingworth, G. (1977), ApJ, 218, L43; Binney, J. (2005), MNRAS, 363, 937.</p>
   </details>
   <details>
-  <summary><h3>B. Bentuk analitik Schechter: parameter Φ*, M*, dan kemiringan ujung redup α</h3></summary>
-  <p><strong>Catatan:</strong> Rumus empiris klasik yang merangkum perilaku pemotongan eksponensial terang dan hukum pangkat redup.</p>
-  <p><strong>Brief:</strong></p>
-  <h4>Tujuan</h4><p>Menghitung nilai Φ(L) dan Φ(M) memakai fungsi Schechter serta menafsirkan makna fisik ketiga parameternya.</p>
-  <h4>Poin bahasan</h4><p>Pemotongan eksponensial tajam di atas luminositas karakteristik L* (M*); hukum pangkat dengan kemiringan α pada ujung redup (L ≪ L*); normalisasi kerapatan Φ*; nilai lokal tipikal pita B/r sekitar α ≈ −1,0 hingga −1,3 dan M* ≈ −20,4 sampai −20,8 mag (bergantung h dan filter).</p>
-  <h4>Definisi &amp; notasi</h4><p>Parameter normalisasi Φ* (Mpc⁻³); luminositas karakteristik L* / magnitudo karakteristik M*; kemiringan ujung redup α.</p>
-  <h4>Rumus &amp; prosedur</h4><p>Bentuk luminositas: Φ(L) dL = Φ* (L/L*)^α exp(−L/L*) d(L/L*). Bentuk magnitudo: Φ(M) dM = 0,4 ln(10) Φ* [10^(0,4(M*−M))]^(α+1) exp[−10^(0,4(M*−M))] dM.</p>
-  <h4>Contoh &amp; latihan</h4><p>Pada titik karakteristik M = M*, faktor eksponensial bernilai e⁻¹ ≈ 0,368 sehingga Φ(M*) = 0,4 ln(10) e⁻¹ Φ* ≈ 0,339 Φ*. Untuk Φ* = 0,012 Mpc⁻³, diperoleh Φ(M*) ≈ 4,07×10⁻³ Mpc⁻³ mag⁻¹. Latihan: hitung rasio Φ(M*−2) / Φ(M*) saat α = −1,2.</p>
-  <h4>Batas Cakupan</h4><p>Tidak membahas pemodelan fungsi massa halo materi gelap Press–Schechter kosmologis. Sumber: Schechter, P. (1976), An analytic expression for the luminosity function for galaxies, ApJ 203, 297–306.</p>
-  <h4>Keterkaitan</h4><p>Menyambung definisi Φ(M) subbab A dan dipakai untuk menghitung total kerapatan luminositas pada subbab D.</p>
-  <h4>Kesalahan umum</h4><p>Menulis eksponen (α) alih-alih (α + 1) saat mengonversi fungsi Schechter dari variabel dL menjadi dM.</p>
+  <summary><h3>B. Momentum Sudut Spesifik Terproyeksi λ_R (Emsellem et al. 2007, 2011)</h3></summary>
+  <p><strong>Brief:</strong> Merumuskan parameter integral-field λ_R yang lebih kebal terhadap gangguan lokal dibanding V/σ tunggal.</p>
+  <h4>Tujuan</h4><p>Pembaca mampu menghitung λ_R dari data bin Voronoi spektroskopi IFS dan membedakan perilakunya dari rasio V/σ.</p>
+  <h4>Poin bahasan</h4><p>Definisi Emsellem et al. (2007): λ_R = (Σ F_n R_n |V_n|) / (Σ F_n R_n sqrt(V_n^2 + σ_n^2)) dijumlahkan atas bin spasial n dalam radius apertur R (biasanya 1 R_e); sifat normalisasi λ_R ∈ [0, 1] (0 untuk nol rotasi teratur, mendekati 1 untuk piringan dingin murni berotasi).</p>
+  <h4>Definisi &amp; notasi</h4><p>F_n (fluks bin ke-n); R_n (jarak proyeksi ke pusat); V_n (kecepatan rata-rata garis pandang); σ_n (dispersi kecepatan garis pandang); λ_R ∈ [0, 1].</p>
+  <h4>Rumus &amp; prosedur</h4><p>Buat bin Voronoi pada data kubus IFS agar SNR seragam; hitung F_n, R_n, V_n, dan σ_n tiap bin di dalam isophote R_e; masukkan ke jumlah pembilang dan penyebut λ_R; periksa profil radial λ_R(R) hingga R_e.</p>
+  <h4>Contoh &amp; latihan</h4><p>Contoh: Jika sebuah galaksi diwakili oleh dua bin simetris dengan F_n sama, R_n sama, |V_n| = 120 km s^-1, dan σ_n = 160 km s^-1, maka sqrt(V^2 + σ^2) = 200 km s^-1 sehingga λ_R = 120 / 200 = 0,60 (rotator cepat). Latihan: Hitung nilai λ_R untuk dua bin serupa dengan |V_n| = 30 km s^-1 dan σ_n = 250 km s^-1.</p>
+  <h4>Batas Cakupan</h4><p>Tidak membahas detail teknis ekstraksi spektrum penyerapan pPXF dari kubus data IFS (milik buku spektroskopi observasional).</p>
+  <h4>Keterkaitan</h4><p>Menjadi penyempurnaan langsung V/σ (Subbab 10A) dan dasar pemisahan fast vs slow rotator pada Subbab 10C.</p>
+  <h4>Kesalahan umum</h4><p>Mengabaikan bobot radius R_n dan fluks F_n sehingga piksel tepi yang bising mendominasi hasil λ_R.</p>
+  <p><strong>Sumber:</strong> Emsellem, E. et al. (2007), MNRAS, 379, 401; Emsellem, E. et al. (2011), MNRAS, 414, 888.</p>
   </details>
   <details>
-  <summary><h3>C. Estimasi fungsi luminositas dengan metode 1/Vmax dan STY</h3></summary>
-  <p><strong>Catatan:</strong> Dua algoritma baku penentuan parameter Schechter dari data survei spektroskopi nyata.</p>
-  <p><strong>Brief:</strong></p>
-  <h4>Tujuan</h4><p>Membandingkan prosedur estimator non-parametrik 1/V_max (Schmidt) dan estimator parametrik kemungkinan maksimum STY (Sandage–Tammann–Yahil).</p>
-  <h4>Poin bahasan</h4><p>Metode 1/V_max: sederhana dan tanpa asumsi bentuk analitik tetapi sensitif terhadap struktur skala besar (void/gugus lokal); metode STY: bebas bias variasi kerapatan lokal dengan memaksimalkan probabilitas bersyarat p(M_i | z_i) namun memerlukan bentuk fungsional awal dan tidak langsung memberikan Φ*.</p>
-  <h4>Definisi &amp; notasi</h4><p>Estimator Schmidt 1/V_max; likelihood bersyarat STY; ketidakpastian Poisson √(Σ 1/V_max²).</p>
-  <h4>Rumus &amp; prosedur</h4><p>Estimator kerapatan bin magnitudo ΔM: Φ(M_k) = (1/ΔM) Σ_{i ∈ bin k} (1 / V_max,i), dengan variansi σ²_k = (1/ΔM²) Σ (1 / V_max,i²).</p>
-  <h4>Contoh &amp; latihan</h4><p>Jika sebuah bin lebar ΔM = 1,0 memuat tiga galaksi dengan volume maksimum masing-masing 100, 200, dan 200 Mpc³, maka Φ = 0,01 + 0,005 + 0,005 = 0,020 Mpc⁻³ mag⁻¹ dan σ = √(0,0001 + 0,000025 + 0,000025) ≈ 0,0122 Mpc⁻³ mag⁻¹. Latihan: sebutkan dua skenario survei di mana STY lebih unggul dibanding 1/V_max.</p>
-  <h4>Batas Cakupan</h4><p>Tidak menurunkan turunan kovarians matriks informasi Fisher untuk estimasi error elips (α, M*). Sumber: Binney, J. & Merrifield, M. (1998), Galactic Astronomy; Schechter, P. (1976), ApJ 203, 297.</p>
-  <h4>Keterkaitan</h4><p>Menyambung subbab B dan menjadi dasar pembangunan fungsi luminositas bersyarat per tipe morfologis di subbab C–D.</p>
-  <h4>Kesalahan umum</h4><p>Memakai 1/V_max pada sampel sangat kecil di sekitar gugus Virgo tanpa mengoreksi efek kepadatan berlebih lokal.</p>
+  <summary><h3>C. Fast Rotators vs Slow Rotators dan Kriteria λ_Re = 0,31 sqrt(ε_e) (ATLAS3D)</h3></summary>
+  <p><strong>Brief:</strong> Menguraikan dikotomi kinematis modern ATLAS3D yang menggantikan pemisahan visual E vs S0 semata.</p>
+  <h4>Tujuan</h4><p>Pembaca mampu mengklasifikasikan galaksi tipe awal (ETG) menjadi fast rotator atau slow rotator menggunakan ambang Emsellem et al. (2011).</p>
+  <h4>Poin bahasan</h4><p>Hasil survei 260 ETG lokal ATLAS3D: sekitar ~86% ETG merupakan fast rotators (medan kecepatan dipolar teratur, mirip piringan/S0) dan hanya ~14% merupakan slow rotators (umumnya bulat ε_e < 0,4, masif M_dyn > 10^10,5 M_⊙, sering memuat KDC); kriteria pemisah pada 1 R_e: fast rotator bila λ_Re > 0,31 sqrt(ε_e), slow rotator bila λ_Re < 0,31 sqrt(ε_e).</p>
+  <h4>Definisi &amp; notasi</h4><p>λ_Re (λ_R di dalam 1 R_e); ε_e (eliptisitas pada 1 R_e); koefisien k_FS = 0,31.</p>
+  <h4>Rumus &amp; prosedur</h4><p>Ukur ε_e dan λ_Re pada apertur 1 R_e; hitung ambang batas 0,31 sqrt(ε_e); klasifikasikan sebagai fast rotator atau slow rotator; periksa apakah terdapat pengecualian pipih seperti galaksi piringan kontra-rotasi.</p>
+  <h4>Contoh &amp; latihan</h4><p>Contoh: Untuk galaksi dengan ε_e = 0,25, nilai ambang adalah 0,31 × sqrt(0,25) = 0,31 × 0,5 = 0,155. Galaksi dengan λ_Re = 0,42 digolongkan fast rotator, sedangkan galaksi dengan λ_Re = 0,09 digolongkan slow rotator. Latihan: Tentukan batas λ_Re untuk ε_e = 0,09 dan ε_e = 0,49.</p>
+  <h4>Batas Cakupan</h4><p>Tidak membahas detail skenario merger kering/basah yang membentuk slow vs fast rotator (milik Buku 27).</p>
+  <h4>Keterkaitan</h4><p>Menerapkan rumus λ_R (Subbab 10B) langsung ke sampel ATLAS3D dan menjadi dasar diagram sisir Cappellari di Subbab 10E.</p>
+  <h4>Kesalahan umum</h4><p>Menyimpulkan bahwa semua galaksi yang terlihat bulat (E0) di langit pasti tergolong slow rotator; sebagian galaksi E0 adalah fast rotator yang diamati tepat dari kutub (face-on).</p>
+  <p><strong>Sumber:</strong> Emsellem, E. et al. (2011), MNRAS, 414, 888 (arXiv:1102.4444); Cappellari, M. et al. (2011), MNRAS, 416, 1680.</p>
   </details>
   <details>
-  <summary><h3>D. Fungsi luminositas bersyarat per tipe morfologis dan kerapatan luminositas total</h3></summary>
-  <p><strong>Catatan:</strong> Kontribusi terpisah galaksi eliptis, lentikular, spiral, dan kerdil terhadap cahaya total alam semesta.</p>
-  <p><strong>Brief:</strong></p>
-  <h4>Tujuan</h4><p>Membandingkan bentuk parameter (α, M*, Φ*) antar tipe E, S0, S, dan dIrr/dE serta menghitung kerapatan luminositas total j_tot.</p>
-  <h4>Poin bahasan</h4><p>Eliptis dan lentikular mendominasi ujung paling terang (M < M*) tetapi memiliki ujung redup relatif landai; spiral mendominasi daerah sekitar M*; galaksi kerdil (dE/dIrr) menyumbang lonjakan curam di ujung redup (α < −1,3 sampai −1,5); konvergensi integral luminositas total selama α > −2.</p>
-  <h4>Definisi &amp; notasi</h4><p>Kerapatan luminositas total j_tot = ∫ L Φ(L) dL; fungsi gamma lengkap Γ(α + 2); divergensi jumlah total galaksi.</p>
-  <h4>Rumus &amp; prosedur</h4><p>Integral analitik luminositas total Schechter: j_tot = Φ* L* Γ(α + 2). Sedangkan integral jumlah galaksi total N_tot = Φ* Γ(α + 1) divergen untuk α ≤ −1 sehingga menuntut batas potong bawah M_faint.</p>
-  <h4>Contoh &amp; latihan</h4><p>Bila α = −1,0, maka Γ(α + 2) = Γ(1) = 1 sehingga j_tot = Φ* L*. Bila α = −1,25, maka Γ(0,75) ≈ 1,225 sehingga j_tot ≈ 1,225 Φ* L* (tambahan 22,5% cahaya dari populasi redup). Latihan: mengapa j_tot tetap bernilai hingga meskipun jumlah galaksi kerdil menuju tak hingga saat α = −1,3?</p>
-  <h4>Batas Cakupan</h4><p>Tidak membahas rekonstruksi sejarah evolusi kerapatan bintang kosmik Madau–Dickinson. Sumber: Schechter, P. (1976), ApJ 203, 297; Binney, J. & Merrifield, M. (1998), Galactic Astronomy.</p>
-  <h4>Keterkaitan</h4><p>Menyambung seluruh kelas morfologis Bab 2–6 dan diakhiri oleh model gabungan double-Schechter pada subbab E.</p>
-  <h4>Kesalahan umum</h4><p>Menyimpulkan bahwa karena galaksi kerdil paling banyak jumlahnya, mereka juga menyumbang mayoritas cahaya total alam semesta.</p>
+  <summary><h3>D. Pengukuran Kinematic Misalignment, Kinematically Distinct Cores (KDC), dan Piringan Kontra-Rotasi</h3></summary>
+  <p><strong>Brief:</strong> Menguraikan fitur anomali pada peta kecepatan bintang 2D yang menyingkap struktur tersembunyi di luar citra fotometri.</p>
+  <h4>Tujuan</h4><p>Pembaca mampu menghitung sudut ketidaksejajaran kinematis Ψ_mis dan mengenali ciri KDC serta sistem 2σ (piringan kontra-rotasi).</p>
+  <h4>Poin bahasan</h4><p>Definisi sudut misalignment Ψ_mis = |PA_kin - PA_phot| (rentang 0°-90°; mendekati 0° pada sistem oblate axisymmetric, signifikan pada triaksialitas/slow rotator); KDC (inti berotasi dengan sumbu berbeda atau berlawanan dari selubung luar, ditemui pada >50% slow rotator masif); sistem 2σ (seperti NGC 4550) yang memuat dua piringan bintang berputar berlawanan arah sehingga menimbulkan dua puncak σ di luar pusat.</p>
+  <h4>Definisi &amp; notasi</h4><p>Ψ_mis = |PA_kin - PA_phot| (derajat); PA_kin (sudut posisi sumbu rotasi maksimum); KDC; profil dua puncak σ (2σ galaxy).</p>
+  <h4>Rumus &amp; prosedur</h4><p>Tentukan PA_phot dari fitting isophote citra (Bab 8D) dan PA_kin dari pemodelan medan kecepatan bintang (kinemetry); hitung Ψ_mis; periksa apakah peta σ menunjukkan dua puncak simetris di sumbu mayor (tanda piringan kontra-rotasi).</p>
+  <h4>Contoh &amp; latihan</h4><p>Contoh: Galaksi S0 NGC 4550 tampak sangat pipih (>E4) namun terukur sebagai slow rotator (λ_Re rendah) karena dua piringan bintangnya yang bermassa hampir setara saling berotasi berlawanan sehingga meniadakan kecepatan rata-rata V_n. Latihan: Jika PA_phot = 42° dan PA_kin = 105°, hitung Ψ_mis dan simpulkan apakah galaksi tersebut konsisten dengan model oblate simetris sumbu murni.</p>
+  <h4>Batas Cakupan</h4><p>Tidak membahas detail stabilitas orbit bintang pada dua piringan kontra-rotasi (milik Buku 26).</p>
+  <h4>Keterkaitan</h4><p>Melengkapi klasifikasi fast/slow rotator (Subbab 10C) dan menjadi bahan studi kasus NGC 4550 di Bab 18D.</p>
+  <h4>Kesalahan umum</h4><p>Menyangka nilai λ_Re rendah pada NGC 4550 menandakan ketiadaan piringan atau ketiadaan rotasi bintang sama sekali.</p>
+  <p><strong>Sumber:</strong> Krajnović, D. et al. (2011), MNRAS, 414, 2923; Emsellem, E. et al. (2011), MNRAS, 414, 888; Rubin, V. C. et al. (1992), ApJ, 394, L9.</p>
   </details>
   <details>
-  <summary><h3>E. Model double-Schechter modern dan ketergantungan terhadap lingkungan</h3></summary>
-  <p><strong>Catatan:</strong> Mengapa fungsi Schechter tunggal gagal menjelaskan ujung redup curam dalam survei dalam seperti SDSS dan GAMA.</p>
-  <p><strong>Brief:</strong></p>
-  <h4>Tujuan</h4><p>Menjelaskan perlunya fungsi double-Schechter dan mengaitkan perubahan α dan M* antara lingkungan lapangan versus gugus kaya.</p>
-  <h4>Poin bahasan</h4><p>Driver & Phillipps (1996) dan Blanton et al. (2005) menunjukkan satu fungsi Schechter gagal memodelkan lonjakan galaksi kerdil di bawah M_r ≈ −17 mag; formulasi double-Schechter (dua suku dengan nilai M* bersama atau berbeda); kecenderungan ujung terang (M*) lebih terang dan α lebih curam di gugus kaya.</p>
-  <h4>Definisi &amp; notasi</h4><p>Double-Schechter (Blanton et al. 2005); ekses galaksi kerdil; efek lingkungan pada LF.</p>
-  <h4>Rumus &amp; prosedur</h4><p>Bentuk double-Schechter untuk satu M*: Φ(L) dL = [Φ_1* (L/L*)^(α_1) + Φ_2* (L/L*)^(α_2)] exp(−L/L*) d(L/L*), biasanya dengan α_1 ≈ −0,5 (suku terang) dan α_2 ≈ −1,5 (suku redup).</p>
-  <h4>Contoh &amp; latihan</h4><p>Pada suatu gugus kaya, komponen galaksi E/cD menggeser M* lebih terang ~0,5 mag dibanding lapangan, sementara banyaknya dE menajamkan α_2 menjadi −1,55. Latihan: tafsirkan implikasi fisik bila komponen kedua memiliki normalisasi Φ_2* naik dua kali lipat di gugus.</p>
-  <h4>Batas Cakupan</h4><p>Tidak membahas fungsi luminositas quasar (QSO) atau galaksi aktif yang mengikuti hukum pangkat ganda. Sumber: Blanton et al. (2005) & Driver & Phillipps (1996), dikutip dalam arXiv:1705.10567.</p>
-  <h4>Keterkaitan</h4><p>Menutup Bab 15 dan menjadi pijakan kuantitatif populasi menuju relasi skala di Bab 16.</p>
-  <h4>Kesalahan umum</h4><p>Memaksakan fungsi Schechter tunggal pada data survei dalam berrentang 10 magnitudo sehingga parameter α dan M* saling bias.</p>
-  </details>
-</details>
-
-<details>
-<summary><h2>Bab 16: Relasi Skala Observasional sebagai Indeks Pendamping Klasifikasi</h2></summary>
-<p><strong>Catatan:</strong> Bab ini memaparkan relasi empiris antara ukuran, kecerahan, dan kinematika terintegrasi sebagai penunjang pemisahan kelas morfologis tanpa masuk ke teori dinamika orbit tiga dimensi (milik Buku 26).</p>
-  <details>
-  <summary><h3>A. Relasi Faber–Jackson untuk galaksi eliptis yang didukung tekanan</h3></summary>
-  <p><strong>Catatan:</strong> Korelasi pangkat empat antara luminositas total dan dispersi kecepatan bintang pusat.</p>
-  <p><strong>Brief:</strong></p>
-  <h4>Tujuan</h4><p>Menggunakan relasi Faber–Jackson L ∝ σ^4 untuk memverifikasi kesesuaian kelas eliptis dan menaksir batas magnitudo mutlak.</p>
-  <h4>Poin bahasan</h4><p>Penemuan Faber & Jackson (1976); penurunan heuristik dari teorema virial dengan asumsi rasio massa-terhadap-cahaya M/L dan kecerahan permukaan rata-rata ⟨I⟩_e konstan; besar sebaran residual (~0,7–1,0 mag) yang menandakan perlunya parameter ketiga.</p>
-  <h4>Definisi &amp; notasi</h4><p>Dispersi kecepatan bintang pusat σ (km s⁻¹); indeks eksponen Faber–Jackson γ ≈ 4; galaksi didukung tekanan.</p>
-  <h4>Rumus &amp; prosedur</h4><p>L ∝ σ^4, atau dalam bentuk magnitudo: M = a − 10 log10(σ / 200 km s⁻¹). Penurunan sederhana: σ² ∝ GM/R_e dan M = (M/L) L = (M/L) 4π R_e² ⟨I⟩_e menghasilkan L ∝ σ^4 / [(M/L)² ⟨I⟩_e].</p>
-  <h4>Contoh &amp; latihan</h4><p>Jika dua galaksi eliptis memiliki dispersi kecepatan σ_1 = 200 km s⁻¹ dan σ_2 = 300 km s⁻¹, maka rasio luminositas prediksi Faber–Jackson adalah L_2/L_1 = (300/200)^4 = 5,06 (ΔM ≈ −1,76 mag). Latihan: hitung perkiraan σ untuk eliptis yang 10 kali lebih terang daripada acuan σ = 150 km s⁻¹.</p>
-  <h4>Batas Cakupan</h4><p>Tidak menurunkan persamaan Jeans sferis atau model orbit Schwarzschild (cakupan Buku 26). Sumber: Faber, S. M. & Jackson, R. E. (1976), ApJ 204, 668; kuliah Astroweb Case Western ASTR328.</p>
-  <h4>Keterkaitan</h4><p>Menyambung sifat tekanan anisotropik Bab 2 dan diperluas menjadi Bidang Fundamental pada subbab B.</p>
-  <h4>Kesalahan umum</h4><p>Menerapkan eksponen γ = 4 mentah pada galaksi eliptis kerdil (dE) yang menunjukkan kemiringan jauh lebih landai (L ∝ σ^2).</p>
-  </details>
-  <details>
-  <summary><h3>B. Bidang Fundamental (Fundamental Plane) dalam ruang tiga parameter</h3></summary>
-  <p><strong>Catatan:</strong> Penyempitan sebaran Faber–Jackson melalui penyertaan radius efektif R_e dan kecerahan permukaan.</p>
-  <p><strong>Brief:</strong></p>
-  <h4>Tujuan</h4><p>Menuliskan persamaan Bidang Fundamental galaksi eliptis dan menjelaskan asal-usul kemiringannya (*tilt*) terhadap prediksi virial sederhana.</p>
-  <h4>Poin bahasan</h4><p>Ruang tiga dimensi (log R_e, log σ, log ⟨I⟩_e); penurunan tajam sebaran residu dibanding Faber–Jackson; ekspresi klasik R_e ∝ σ^(1,2–1,4) ⟨I⟩_e^(−0,8); penyimpangan eksponen dari virial murni (σ² ⟨I⟩_e^(−1)) sebagai petunjuk variasi sistematis rasio M/L terhadap massa.</p>
-  <h4>Definisi &amp; notasi</h4><p>Bidang Fundamental (FP); kecerahan permukaan rata-rata ⟨I⟩_e = L/(2π R_e²); kemiringan (tilt) FP.</p>
-  <h4>Rumus &amp; prosedur</h4><p>log10(R_e) = a log10(σ) + b log10(⟨I⟩_e) + c. Prediksi teorema virial murni (M/L konstan, homologi): a = 2,0 dan b = −1,0. Pengamatan pita optik/NIR memberi a ≈ 1,24–1,49 dan b ≈ −0,76 hingga −0,83.</p>
-  <h4>Contoh &amp; latihan</h4><p>Jika a = 1,4 dan b = −0,8, maka peningkatan σ sebesar 10% pada ⟨I⟩_e tetap berhubungan dengan kenaikan R_e sebesar 1,10^(1,4) − 1 ≈ 14,3%. Latihan: hitung prediksi perubahan R_e apabila ⟨I⟩_e berkurang menjadi separuhnya pada σ konstan.</p>
-  <h4>Batas Cakupan</h4><p>Tidak membahas pemodelan dinamika kemiringan non-homologi struktur sferoid secara rinci (Buku 26). Sumber: Astroweb Case Western ASTR328 (Class11.pdf); RIT spiff.rit.edu (Tully-Fisher, Faber-Jackson, FP).</p>
-  <h4>Keterkaitan</h4><p>Menyempurnakan subbab A dan paralel dengan relasi ukuran–luminositas Kormendy pada subbab E.</p>
-  <h4>Kesalahan umum</h4><p>Memakai magnitudo permukaan ⟨μ⟩_e langsung tanpa mengganti tanda koefisien b (karena ⟨μ⟩_e = −2,5 log⟨I⟩_e + konstanta).</p>
-  </details>
-  <details>
-  <summary><h3>C. Relasi Tully–Fisher untuk galaksi spiral berotasi</h3></summary>
-  <p><strong>Catatan:</strong> Korelasi ketat antara luminositas total dan kecepatan rotasi maksimum bagi pemetaan spiral dan jarak sekunder.</p>
-  <p><strong>Brief:</strong></p>
-  <h4>Tujuan</h4><p>Menghitung luminositas mutlak dan jarak indikatif spiral memakai relasi Tully–Fisher beserta koreksi sudut inklinasi garis H I.</p>
-  <h4>Poin bahasan</h4><p>Penemuan Tully & Fisher (1977) dari lebar garis emisi 21 cm H I; syarat pemilihan sampel inklinasi i ≥ 45° untuk menekan galat deproyeksi kecepatan; ketergantungan kemiringan relasi pada filter (pita B lebih terpengaruh debu dibanding pita I/K); ketegangan antara kebutuhan *edge-on* untuk kecepatan dan *face-on* untuk fotometri bebas debu.</p>
-  <h4>Definisi &amp; notasi</h4><p>Lebar garis H I (W_20 atau W_50); kecepatan rotasi deproyeksi V_rot = W / (2 sin i); kemiringan Tully–Fisher γ.</p>
-  <h4>Rumus &amp; prosedur</h4><p>L ∝ V_rot^γ (γ ≈ 3–4 bergantung pita), atau M = A − B [log10(W_corr) − 2,5]. Koreksi inklinasi wajib: W_corr = W_obs / sin(i).</p>
-  <h4>Contoh &amp; latihan</h4><p>Galaksi spiral dengan i = 60° (sin i = 0,866) memiliki lebar garis H I teramati W_obs = 320 km s⁻¹; maka W_corr = 320/0,866 ≈ 369,5 km s⁻¹ dan V_rot ≈ 184,8 km s⁻¹. Latihan: evaluasi besar galat relatif ΔV/V jika galaksi memiliki inklinasi rendah i = 20° dan ketidakpastian Δi = ±5°.</p>
-  <h4>Batas Cakupan</h4><p>Tidak membahas penurunan profil halo materi gelap dari bentuk kurva rotasi (cakupan Buku 26). Sumber: Tully, R. B. & Fisher, J. R. (1977), A&A 54, 661; RIT spiff.rit.edu; Astroweb Case Western ASTR328.</p>
-  <h4>Keterkaitan</h4><p>Menyambung koreksi inklinasi Bab 4 dan menjadi pengantar versi baryonik pada subbab D.</p>
-  <h4>Kesalahan umum</h4><p>Memasukkan galaksi spiral hampir tampak muka (i < 30°) ke dalam sampel Tully–Fisher sehingga memicu galat tak terkendali pada V_rot.</p>
-  </details>
-  <details>
-  <summary><h3>D. Relasi Tully–Fisher baryonik (BTFR) untuk spiral lanjut dan kerdil kaya gas</h3></summary>
-  <p><strong>Catatan:</strong> Perluasan universal yang mengganti luminositas bintang dengan total massa bintang ditambah gas dingin.</p>
-  <p><strong>Brief:</strong></p>
-  <h4>Tujuan</h4><p>Menjelaskan mengapa galaksi kerdil kaya gas (dIrr/Sd) menyimpang di bawah Tully–Fisher optik tetapi kembali lurus ke BTFR.</p>
-  <h4>Poin bahasan</h4><p>Pada galaksi kerdil berkecepatan rendah, massa gas H I dapat melebihi massa bintang sehingga luminositas optik meremehkan massa baryon; penjumlahan massa baryon M_bar = M_* + 1,33 M_HI memulihkan hubungan pangkat empat sangat rapat lintas lebih dari lima dekade massa (Schombert, McGaugh, & Lelli 2020).</p>
-  <h4>Definisi &amp; notasi</h4><p>Massa baryonik total M_bar = M_* + M_gas; kecepatan rotasi datar V_flat; sebaran intrinsik BTFR.</p>
-  <h4>Rumus &amp; prosedur</h4><p>M_bar = A × V_flat^4 (dengan eksponen empiris dekat 4,0). Koreksi gas: M_gas ≈ 1,33–1,36 M_HI untuk memperhitungkan helium primordial dan sedikit gas molekul.</p>
-  <h4>Contoh &amp; latihan</h4><p>Sebuah dIrr memiliki M_* = 2,0×10⁷ M_☉ dan M_HI = 8,0×10⁷ M_☉; massa baryon totalnya adalah M_bar = 2,0×10⁷ + 1,33×8,0×10⁷ = 1,26×10⁸ M_☉ (~6,3 kali lipat massa bintangnya). Latihan: jelaskan konsekuensi penolakan kontribusi gas bagi posisi dIrr pada diagram L–V_rot.</p>
-  <h4>Batas Cakupan</h4><p>Tidak membahas perdebatan teoretis antara kosmologi ΛCDM dan gravitasi termodifikasi (MOND). Sumber: Schombert, J., McGaugh, S., & Lelli, F. (2020), AJ 160, 71, dikutip dalam Astroweb Case Western ASTR328.</p>
-  <h4>Keterkaitan</h4><p>Menyempurnakan subbab C dan menyatukan properti fisis spiral lanjut (Bab 4) dengan dIrr (Bab 6).</p>
-  <h4>Kesalahan umum</h4><p>Menghitung BTFR dengan kecepatan rotasi maksimum di puncak tonjolan alih-alih kecepatan datar V_flat pada radius luar.</p>
-  </details>
-  <details>
-  <summary><h3>E. Relasi Kormendy dan pemisahan morfologis eliptis terang dari kerdil</h3></summary>
-  <p><strong>Catatan:</strong> Proyeksi Bidang Fundamental yang hanya membutuhkan parameter fotometrik tanpa data spektroskopi mahal.</p>
-  <p><strong>Brief:</strong></p>
-  <h4>Tujuan</h4><p>Menggunakan grafik ⟨μ⟩_e terhadap log R_e (relasi Kormendy) untuk memisahkan E normal, dE, dan galaksi kompak.</p>
-  <h4>Poin bahasan</h4><p>Proyeksi empiris ⟨μ⟩_e = α + β log10(R_e) dengan β ≈ 3,0 untuk eliptis normal terang (sistem makin besar tampak makin redup kecerahan permukaan rata-ratanya); lokasi menyimpang galaksi cE (seperti M32, sangat kompak dan terang) serta dE (kecerahan permukaan rendah).</p>
-  <h4>Definisi &amp; notasi</h4><p>Relasi Kormendy; radius efektif R_e (kpc); kecerahan permukaan rata-rata ⟨μ⟩_e di dalam R_e.</p>
-  <h4>Rumus &amp; prosedur</h4><p>⟨μ⟩_e = α + β log10(R_e / kpc), dengan β ≈ 2,9–3,1 dalam pita B/V untuk eliptis normal. Galaksi dE menempati wilayah jauh di bawah garis normal (lebih redup pada ukuran yang sama).</p>
-  <h4>Contoh &amp; latihan</h4><p>Apabila suatu galaksi eliptis normal memiliki ⟨μ⟩_e = 20,0 pada R_e = 3 kpc (β = 3,0), maka eliptis normal ber-R_e = 30 kpc diperkirakan memiliki ⟨μ⟩_e ≈ 23,0 mag arcsec⁻². Latihan: tempatkan dua galaksi ber-R_e = 1,0 kpc dengan ⟨μ⟩_e = 17,0 (cE) dan ⟨μ⟩_e = 24,5 (dE) relatif terhadap garis normal.</p>
-  <h4>Batas Cakupan</h4><p>Tidak mengulas mekanisme pengosongan bintang yang menyebabkan penyimpangan inti galaksi eliptis raksasa. Sumber: Graham, A. W. & Driver, S. P. (2005), arXiv:astro-ph/0503176; Binney, J. & Merrifield, M. (1998), Galactic Astronomy.</p>
-  <h4>Keterkaitan</h4><p>Menghubungkan dikotomi dE/E Bab 6 dan profil Sérsic Bab 9 dengan kerangka Bidang Fundamental subbab B.</p>
-  <h4>Kesalahan umum</h4><p>Membandingkan grafik Kormendy memakai ⟨μ⟩_e pita filter berbeda tanpa melakukan transformasi warna yang tepat.</p>
-  </details>
-  <details>
-  <summary><h3>F. Batas cakupan relasi skala dalam buku klasifikasi morfologis</h3></summary>
-  <p><strong>Catatan:</strong> Penegasan garis pemisah antara pemanfaatan indeks empiris pendamping dan analisis dinamika penuh.</p>
-  <p><strong>Brief:</strong></p>
-  <h4>Tujuan</h4><p>Menjelaskan sejauh mana parameter σ, V_rot, dan FP dipakai dalam buku ini untuk membantu taksonomi tanpa melanggar batas materi dinamika galaksi.</p>
-  <h4>Poin bahasan</h4><p>Penggunaan relasi skala di sini terbatas sebagai *sanity check* klasifikasi, verifikasi tipe E vs S0 vs dE, dan pembedaan rotator/dukungan tekanan; dinamika internal mendalam (kurva rotasi 2D, potensial gravitasi halo, stabilitas cakram, teori orbit) secara resmi diserahkan ke Buku 26.</p>
-  <h4>Definisi &amp; notasi</h4><p>Batas disiplin klasifikasi versus dinamika internal; indeks observasional terintegrasi.</p>
-  <h4>Rumus &amp; prosedur</h4><p>Daftar periksa pemanfaatan relasi skala: gunakan hanya besaran global terintegrasi (L, R_e, ⟨μ⟩_e, σ, V_flat) dengan menuliskan ketidakpastian pengukuran dan koreksi jarak/inklinasi secara terbuka.</p>
-  <h4>Contoh &amp; latihan</h4><p>Sebuah objek ber-M_B = −19 yang meragukan antara E atau dE dapat segera diuji melalui posisinya di grafik Kormendy dan rasio λ_R tanpa perlu memodelkan distribusi energi orbit 6D. Latihan: identifikasi tiga pertanyaan riset yang termasuk cakupan Buku 25 versus Buku 26.</p>
-  <h4>Batas Cakupan</h4><p>Menegaskan tidak adanya penurunan persamaan Boltzmann tanpa tumbukan ataupun tensor virial orde tinggi di seluruh bab buku ini. Sumber: Emsellem, E. et al. (2011), MNRAS 414, 888; Astroweb Case Western ASTR328.</p>
-  <h4>Keterkaitan</h4><p>Menutup Bab 16 dan membuka era klasifikasi survei raksasa berbasis kerumunan dan AI di Bab 17.</p>
-  <h4>Kesalahan umum</h4><p>Menyimpulkan mekanisme gravitasi internal rinci semata dari kemiringan garis regresi skala empiris.</p>
+  <summary><h3>E. Diagram Sisir (Comb Diagram) Cappellari et al. (2011) sebagai Jembatan Morfologi-Kinematika</h3></summary>
+  <p><strong>Brief:</strong> Mensintesis transisi paradigma dari garpu tala Hubble menuju diagram sisir ATLAS3D yang menyatukan ETG fast/slow rotator dengan galaksi spiral.</p>
+  <h4>Tujuan</h4><p>Pembaca mampu menjelaskan struktur diagram sisir Cappellari et al. (2011) dan membandingkannya dengan garpu tala Hubble serta urutan paralel Kormendy-Bender.</p>
+  <h4>Poin bahasan</h4><p>Struktur diagram sisir (comb diagram): deretan atas diisi oleh keluarga spiral berdasarkan rasio bulge/disk (Sa, Sb, Sc, Sd); gigi sisir paralel di bawahnya diisi oleh ETG fast rotators yang juga tersusun kontinu menurut B/T (dari E/S0 masif hingga S0 tipis); slow rotators menempati gagang terpisah di kiri sebagai keluarga berbeda.</p>
+  <h4>Definisi &amp; notasi</h4><p>Diagram sisir ATLAS3D; rasio B/T; pemisahan topologi E(slow rotator) vs E/S0(fast rotator) vs S.</p>
+  <h4>Rumus &amp; prosedur</h4><p>Bandingkan tiga diagram taksonomi besar (Hubble 1936, Kormendy-Bender 2012, Cappellari et al. 2011) dalam memetakan galaksi yang memiliki B/T = 0,4, tidak memiliki lengan spiral, dan berotasi cepat.</p>
+  <h4>Contoh &amp; latihan</h4><p>Contoh: Dua galaksi dengan rasio B/T = 0,5 dan tampak sama-sama tanpa lengan spiral bisa berada pada cabang terpisah di diagram sisir bila satu merupakan fast rotator (gigi S0) dan satunya slow rotator (gagang E bulat masif). Latihan: Buat bagan teks perbandingan posisi E, S0, dan Sa-Sc pada ketiga diagram klasifikasi utama.</p>
+  <h4>Batas Cakupan</h4><p>Tidak membahas detail hubungan morfologi-densitas kinematis yang ditempatkan khusus di Bab 15C.</p>
+  <h4>Keterkaitan</h4><p>Menutup Bab 10 dan merangkum evolusi skema klasifikasi sejak Bab 1C dan Bab 3A.</p>
+  <h4>Kesalahan umum</h4><p>Mengira diagram sisir membuang seluruh label Hubble; diagram ini tetap mempertahankan kelas visual sambil menambahkan sumbu fisika kinematika.</p>
+  <p><strong>Sumber:</strong> Cappellari, M. et al. (2011), MNRAS, 416, 1680 (doi:10.1111/j.1365-2966.2011.18600.x).</p>
   </details>
 </details>
 
 <details>
-<summary><h2>Bab 17: Klasifikasi Warga (Galaxy Zoo) dan Otomatisasi Pembelajaran Mesin</h2></summary>
-<p><strong>Catatan:</strong> Bab ini mengulas lonjakan skala katalogisasi morfologi dari ratusan objek menuju ratusan ribu hingga jutaan galaksi melalui ilmu warga dan kecerdasan buatan terkalibrasi.</p>
+<summary><h2>Bab 11: Hubungan Penskalaan Empiris pada Galaksi</h2></summary>
+<p><strong>Catatan:</strong> Bab ini memetakan keteraturan statistik lintas parameter (warna, luminositas, ukuran, kecerahan permukaan, kecepatan rotasi, dan dispersi kecepatan) yang memisahkan keluarga galaksi.</p>
   <details>
-  <summary><h3>A. Desain Galaxy Zoo 1 dan konsensus visual ratusan ribu sukarelawan</h3></summary>
-  <p><strong>Catatan:</strong> Proyek perintis sains warga yang berhasil mengklasifikasi sampel utama SDSS DR6.</p>
-  <p><strong>Brief:</strong></p>
-  <h4>Tujuan</h4><p>Menjelaskan arsitektur pertanyaan visual Galaxy Zoo 1, jumlah partisipan, serta metode pembobotan konsensus untuk menghasilkan katalog morfologi reliabel.</p>
-  <h4>Poin bahasan</h4><p>Penggunaan citra komposit warna SDSS (g, r, i) pada sampel utama magnitudo Petrosian r < 17,77; keterlibatan lebih dari 100.000 sukarelawan; klasifikasi enam pilihan (eliptis, spiral searah jarum jam, berlawanan, tampak sisi, merger, artefak/bintang); kecocokan tinggi (>90%) dengan pakar astronomi.</p>
-  <h4>Definisi &amp; notasi</h4><p>Galaxy Zoo 1 (Lintott et al. 2008); fraksi suara p_el, p_sp; pembobotan konsistensi sukarelawan (weighted sample).</p>
-  <h4>Rumus &amp; prosedur</h4><p>Fraksi suara terbobot untuk kelas c: p_c = [Σ w_u I(jawaban_u = c)] / [Σ w_u], dengan bobot w_u mengukur konsistensi historis pengguna u terhadap mayoritas pada galaksi acuan. Klasifikasi bersih (clean sample) umumnya menuntut p_c ≥ 0,80.</p>
-  <h4>Contoh &amp; latihan</h4><p>Dari 40 penilai pada sebuah citra galaksi, bila bobot totalnya 38,5 dan jumlah bobot pemilih eliptis adalah 32,7, maka p_el = 32,7/38,5 ≈ 0,849 (memenuhi syarat sampel bersih eliptis). Latihan: bandingkan dampak penurunan ambang dari p ≥ 0,80 ke p ≥ 0,50 terhadap kemurnian dan kelengkapan katalog.</p>
-  <h4>Batas Cakupan</h4><p>Tidak membahas aspek manajemen komunitas daring atau rekayasa antarmuka web Zooniverse. Sumber: Lintott, C. J. et al. (2008), MNRAS 389(3), 1179–1189, doi:10.1111/j.1365-2966.2008.13689.x.</p>
-  <h4>Keterkaitan</h4><p>Menyambung kebutuhan pemisahan morfologi dari warna pada Bab 13 dan diperdalam ke fitur rinci di subbab C.</p>
-  <h4>Kesalahan umum</h4><p>Menganggap suara seluruh sukarelawan selalu diperlakukan setara tanpa sistem deteksi dan pembobotan terhadap penebak acak.</p>
+  <summary><h3>A. Hubungan Warna-Magnitudo: Red Sequence, Blue Cloud, dan Green Valley</h3></summary>
+  <p><strong>Brief:</strong> Menguraikan bimodalitas distribusi warna galaksi lokal pada diagram warna-magnitudo (CMD) dan kaitannya dengan kelas morfologi.</p>
+  <h4>Tujuan</h4><p>Pembaca mampu memetakan kelas E/S0, Sa/Sb, Sc/Irr pada diagram warna-magnitudo dan mengenali ciri populasi Red Sequence, Blue Cloud, serta Green Valley.</p>
+  <h4>Poin bahasan</h4><p>Temuan bimodalitas SDSS (Strateva et al. 2001; Baldry et al. 2004): ambang warna u - r ≈ 2,22 mag memisahkan Red Sequence (didominasi E/S0 tua miskin gas dengan kemiringan akibat relasi massa-metalitas) dari Blue Cloud (didominasi spiral/irreguler pembentuk bintang); zona antara tipis yang disebut Green Valley (banyak memuat spiral awal, anemic, dan AGN).</p>
+  <h4>Definisi &amp; notasi</h4><p>Indeks warna u - r, g - r; magnitudo mutlak M_r; batas bimodalitas u - r ≈ 2,22.</p>
+  <h4>Rumus &amp; prosedur</h4><p>Koreksi warna terhadap ekstingsi Galaktik dan K-correction redshift; plotkan (u - r) terhadap M_r; tandai apakah galaksi berada di Red Sequence, Green Valley, atau Blue Cloud lalu periksa kesesuaiannya dengan kelas morfologi.</p>
+  <h4>Contoh &amp; latihan</h4><p>Contoh: Jika sebuah galaksi di SDSS memiliki warna terkoreksi u - r = 2,65 dan M_r = -21,2, ia berada kuat pada Red Sequence (konsisten dengan ETG/eliptikal masif). Latihan: Sebutkan satu contoh situasi fisis di mana galaksi spiral late-type (Sc) dapat tampil di Red Sequence (clue: debu dan inklinasi).</p>
+  <h4>Batas Cakupan</h4><p>Tidak membahas detail teori quenching yang menggerakkan galaksi melintasi Green Valley (milik Buku 27).</p>
+  <h4>Keterkaitan</h4><p>Menyiapkan dasar pemisahan sifat fotometrik-spektral bagi diskusi Populasi I vs II (Bab 12).</p>
+  <h4>Kesalahan umum</h4><p>Menganggap setiap galaksi di Red Sequence pasti berbentuk eliptikal tanpa piringan; sekitar 20-30% galaksi merah di SDSS adalah spiral miring/berdebu.</p>
+  <p><strong>Sumber:</strong> Strateva, I. et al. (2001), AJ, 122, 1861; Baldry, I. K. et al. (2004), ApJ, 600, 681; Blanton, M. R. &amp; Moustakas, J. (2009), ARA&amp;A, 47, 159.</p>
   </details>
   <details>
-  <summary><h3>B. Koreksi bias jarak, ukuran sudut, dan kecerahan permukaan pada klasifikasi visual</h3></summary>
-  <p><strong>Catatan:</strong> Evaluasi mengapa galaksi spiral tampak berubah menjadi eliptis seiring bertambahnya redshift.</p>
-  <p><strong>Brief:</strong></p>
-  <h4>Tujuan</h4><p>Mengidentifikasi mekanisme bias klasifikasi terkait jarak dan menguraikan protokol *de-biasing* statistik.</p>
-  <h4>Poin bahasan</h4><p>Pada jarak lebih jauh, lengan spiral yang redup dan tipis lenyap di bawah derau latar dan *seeing* sehingga sukarelawan lebih sering mengklik 'eliptis'; metode pengujian dengan menggeser citra galaksi dekat ke redshift lebih tinggi; pembentukan kurva koreksi probabilitas de-biased sebagai fungsi M_r, R_e, dan z.</p>
-  <h4>Definisi &amp; notasi</h4><p>Bias klasifikasi terkait jarak (classification bias); probabilitas de-biased p_el,db, p_sp,db; sampel terbatas volume (volume-limited).</p>
-  <h4>Rumus &amp; prosedur</h4><p>Aturan pengujian bias dasar: bagi sampel pada irisan luminositas dan ukuran fisik tetap (M_r, R_e konstan); bila fraksi eliptis p_el tampak naik secara artifisial terhadap redshift z pada skala waktu terlalu pendek untuk evolusi nyata, maka kenaikan tersebut menandakan bias resolusi.</p>
-  <h4>Contoh &amp; latihan</h4><p>Sebuah survei mendapati fraksi eliptis meningkat dari 30% di z = 0,03 menjadi 55% di z = 0,08 pada magnitudo mutlak yang sama; hal ini terutama berasal dari kaburnya lengan spiral tipis dan harus dikoreksi sebelum analisis lingkungan. Latihan: rancang metode kontrol menggunakan simulasi citra ter-blur PSF.</p>
-  <h4>Batas Cakupan</h4><p>Tidak membahas simulasi evolusi kosmologis laju transformasi morfologis sejati. Sumber: Lintott, C. J. et al. (2008), MNRAS 389, 1179–1189 (Sec. 4.1).</p>
-  <h4>Keterkaitan</h4><p>Menyambung subbab A dan paralel dengan keterbatasan resolusi DDO pada Bab 8.</p>
-  <h4>Kesalahan umum</h4><p>Menggunakan rasio mentah eliptis-terhadap-spiral dari sampel Galaxy Zoo tanpa menerapkan koreksi bias jarak.</p>
+  <summary><h3>B. Relasi Faber-Jackson (L ∝ σ^γ) untuk Galaksi Tipe Awal</h3></summary>
+  <p><strong>Brief:</strong> Merumuskan hubungan daya empiris antara luminositas dan dispersi kecepatan bintang pada galaksi eliptikal dan bulge klasik.</p>
+  <h4>Tujuan</h4><p>Pembaca mampu menerapkan relasi Faber-Jackson untuk mengestimasi luminositas/jarak kasar atau dispersi kecepatan tipikal galaksi eliptikal.</p>
+  <h4>Poin bahasan</h4><p>Relasi Faber &amp; Jackson (1976): L ∝ σ^γ dengan γ ≈ 4 untuk eliptikal terang (sehingga M ≈ M_0 - 10 log10(σ / σ_0)); dispersi intrinsik yang cukup lebar (~0,6-0,8 mag) sebagai motivasi ditemukannya parameter ketiga (Fundamental Plane).</p>
+  <h4>Definisi &amp; notasi</h4><p>Luminositas L (L_⊙); dispersi kecepatan sentral σ (km s^-1); eksponen γ ≈ 4 (bervariasi ~3-5 bergantung pita dan rentang massa).</p>
+  <h4>Rumus &amp; prosedur</h4><p>Gunakan persamaan log L = log L_0 + 4 log(σ/σ_0) dalam bentuk magnitudo ΔM = -10 log10(σ_2 / σ_1); catat besarnya ketidakpastian jarak bila digunakan tanpa parameter ukuran/kecerahan permukaan.</p>
+  <h4>Contoh &amp; latihan</h4><p>Contoh: Jika galaksi eliptikal B memiliki dispersi kecepatan dua kali lipat galaksi eliptikal A (σ_B / σ_A = 2), maka relasi Faber-Jackson (γ = 4) memprediksi L_B / L_A = 2^4 = 16, atau ΔM = -2,5 log10(16) ≈ -3,01 mag lebih terang. Latihan: Hitung perkiraan selisih magnitudo ΔM jika σ_B = 250 km s^-1 dan σ_A = 150 km s^-1.</p>
+  <h4>Batas Cakupan</h4><p>Tidak membahas detail kalibrasi absolut sebagai indikator jarak kosmik presisi (milik buku kosmologi).</p>
+  <h4>Keterkaitan</h4><p>Menjadi satu proyeksi 2D menuju Fundamental Plane 3D pada Subbab 11C.</p>
+  <h4>Kesalahan umum</h4><p>Menganggap relasi Faber-Jackson eksak untuk galaksi kerdil spheroidal (dE/Sph) tanpa menyadari kemiringannya berubah drastis (γ ≈ 2) pada massa rendah.</p>
+  <p><strong>Sumber:</strong> Faber, S. M. &amp; Jackson, R. E. (1976), ApJ, 204, 668; Davies, R. L. et al. (1983), ApJ, 266, 41.</p>
   </details>
   <details>
-  <summary><h3>C. Perluasan rinci Galaxy Zoo 2 untuk batang, cincin, dan jumlah lengan</h3></summary>
-  <p><strong>Catatan:</strong> Peralihan dari pemisahan biner kasar menuju pohon keputusan bercabang yang menangkap detail skala de Vaucouleurs.</p>
-  <p><strong>Brief:</strong></p>
-  <h4>Tujuan</h4><p>Menavigasi struktur pohon keputusan Galaxy Zoo 2 untuk mengekstrak probabilitas bersyarat keberadaan batang, tonjolan, cincin, dan struktur lengan.</p>
-  <h4>Poin bahasan</h4><p>Pelebaran katalog menjadi 304.122 galaksi SDSS terang; 11 tugas berjenjang (halus vs berfitur, tampak sisi, batang, pola lengan, kejelasan tonjolan, objek ganjil seperti cincin atau lensa); penerapan ambang berurutan agar penilai tidak menjawab fitur batang pada galaksi yang sudah dikategorikan halus.</p>
-  <h4>Definisi &amp; notasi</h4><p>Galaxy Zoo 2 (Willett et al. 2013); pohon keputusan bersyarat; fraksi fitur f_features dan fraksi batang bersyarat f_bar.</p>
-  <h4>Rumus &amp; prosedur</h4><p>Aturan pemilihan sampel berbatang murni di GZ2: syaratkan minimal jumlah suara N_bar ≥ 20, fraksi fitur f_features ≥ 0,43, fraksi tidak tampak sisi f_not_edgeon ≥ 0,71, dan fraksi batang f_bar ≥ 0,50 (sesuaikan ambang kemurnian riset).</p>
-  <h4>Contoh &amp; latihan</h4><p>Pada satu galaksi spiral, jika 85% sukarelawan menjawab 'berfitur', 90% menjawab 'tidak tampak sisi', dan 72% menjawab 'ada batang', ia lolos mantap sebagai kandidat galaksi berbatang untuk studi statistik. Latihan: hitung fraksi gabungan bersyarat p(berbatang ∩ tidak miring ∩ berfitur) dari ketiga nilai tersebut.</p>
-  <h4>Batas Cakupan</h4><p>Tidak membahas versi Galaxy Zoo lanjutan seperti Hubble, CANDELS, atau Cosmic Dawn. Sumber: Willett, K. W. et al. (2013), Galaxy Zoo 2: detailed morphological classifications for 304 122 galaxies, MNRAS 435(4), 2835.</p>
-  <h4>Keterkaitan</h4><p>Menyambung subbab A dan menyediakan dataset berlabel kaya untuk melatih model pembelajaran mesin di subbab D.</p>
-  <h4>Kesalahan umum</h4><p>Memakai kolom fraksi suara f_bar secara langsung untuk galaksi yang hanya memiliki N_bar = 2 atau 3 karena pembagian cabang pohon sebelumnya.</p>
+  <summary><h3>C. Fundamental Plane (log R_e = a log σ + b log I_e + c) dan Proyeksi Kormendy Relation</h3></summary>
+  <p><strong>Brief:</strong> Menguraikan hubungan bidang tiga dimensi yang sangat ketat untuk galaksi eliptikal dan bulge klasik serta proyeksi fotometrik Kormendy.</p>
+  <h4>Tujuan</h4><p>Pembaca mampu menghitung prediksi radius efektif R_e dari σ dan I_e pada Fundamental Plane serta mengenali deviasi akibat rasio M/L (tilt).</p>
+  <h4>Poin bahasan</h4><p>Bentuk Fundamental Plane (Djorgovski &amp; Davis 1987; Dressler et al. 1987): log R_e = a log σ + b log I_e + c dengan nilai tipikal pita r/B a ≈ 1,2-1,4 dan b ≈ -0,8 (dibandingkan prediksi virial murni dengan M/L konstan: a = 2, b = -1); proyeksi 2D tanpa spektroskopi dikenal sebagai Kormendy Relation (⟨μ⟩_e = α log R_e + β).</p>
+  <h4>Definisi &amp; notasi</h4><p>R_e (kpc); σ (km s^-1); I_e (L_⊙ pc^-2) atau ⟨μ⟩_e (mag arcsec^-2); tilt Fundamental Plane (M/L ∝ M^~0,2).</p>
+  <h4>Rumus &amp; prosedur</h4><p>Konversikan ⟨μ⟩_e ke log I_e menggunakan log I_e = -0,4 ⟨μ⟩_e + konstanta; terapkan koefisien a dan b Fundamental Plane untuk memprediksi log R_e; amati posisi cD dan dE yang menyimpang dari garis Kormendy eliptikal normal.</p>
+  <h4>Contoh &amp; latihan</h4><p>Contoh: Dengan aproksimasi pita B/V (a = 1,24; b = -0,82), jika σ naik faktor 1,5 (Δ log σ = +0,176) pada I_e tetap, maka Δ log R_e = 1,24 × 0,176 ≈ +0,218 (R_e membesar faktor ~1,65). Latihan: Jelaskan secara fisis mengapa eksponen teramati a ≈ 1,24 lebih kecil dari prediksi teorema virial murni a = 2.</p>
+  <h4>Batas Cakupan</h4><p>Tidak membahas detail penurunan dinamika tensor virial dan pemodelan M/L bintang vs materi gelap (milik Buku 26).</p>
+  <h4>Keterkaitan</h4><p>Menyempurnakan Faber-Jackson (Subbab 11B) dan membandingkan posisi anomali galaksi cD (Bab 7D) serta Sph (Bab 3E).</p>
+  <h4>Kesalahan umum</h4><p>Menghitung Fundamental Plane dengan memasukkan μ_e dalam satuan magnitudo namun tetap memakai koefisien b ≈ -0,82 (untuk I_e linear); dalam magnitudo, koefisiennya ≈ +0,33.</p>
+  <p><strong>Sumber:</strong> Djorgovski, S. &amp; Davis, M. (1987), ApJ, 313, 59; Dressler, A. et al. (1987), ApJ, 313, 42; Kormendy, J. (1977), ApJ, 218, 333.</p>
   </details>
   <details>
-  <summary><h3>D. Integrasi fitur non-parametrik dengan algoritma pembelajaran mesin</h3></summary>
-  <p><strong>Catatan:</strong> Penggunaan CAS, Gini, M20, entropi Shannon, serta model pohon dan jaringan saraf tiruan pada survei modern.</p>
-  <p><strong>Brief:</strong></p>
-  <h4>Tujuan</h4><p>Merancang alur kerja pemisahan morfologis probabilistik memakai gabungan indeks non-parametrik (CA[AS]S+MEGG) dan pengklasifikasi berbasis pohon (LightGBM).</p>
-  <h4>Poin bahasan</h4><p>Pembagian dataset tidak seimbang (pool 60%, kalibrasi 15%, uji 25%); penanganan ketimpangan kelas spiral vs eliptis dengan penyesuaian rasio/SMOTE; kombinasi fitur non-parametrik (Konsentrasi, Asimetri, Kekasaran, M_20, Entropi Shannon, Gini, Asimetri Pola Gradien G_2); kelebihan interpretabilitas fitur dibandingkan *black-box* CNN.</p>
-  <h4>Definisi &amp; notasi</h4><p>Sistem fitur MEGG (M_20, Entropy, Gini, G_2); pembagian latih–kalibrasi–uji; ketidakseimbangan kelas (class imbalance).</p>
-  <h4>Rumus &amp; prosedur</h4><p>Prosedur evaluasi kalibrasi probabilitas memakai Skor Brier: BS = (1/N) Σ_{i=1}^N (p_i − y_i)², dengan y_i ∈ {0, 1}. Nilai BS = 0 menandakan kalibrasi dan ketepatan sempurna.</p>
-  <h4>Contoh &amp; latihan</h4><p>Pada penerapan terbaru survei DECaLS (arXiv:2603.04040), model LightGBM berbasis fitur CA[AS]S+MEGG mencapai skor Brier 0,020 ± 0,002 dan AUC = 0,995 ± 0,001 untuk memisahkan spiral dan eliptis di z ≤ 0,15. Latihan: tafsirkan arti skor Brier 0,020 dibandingkan tebakan acak 0,25 pada kelas seimbang.</p>
-  <h4>Batas Cakupan</h4><p>Tidak mengulas penulisan kode PyTorch/TensorFlow arsitektur konvolusi Vision Transformer secara teknis. Sumber: Morphologies for DECaLS Galaxies (2026), arXiv:2603.04040v1.</p>
-  <h4>Keterkaitan</h4><p>Menyatukan indeks Bab 11 dengan data berlabel Galaxy Zoo subbab A–C.</p>
-  <h4>Kesalahan umum</h4><p>Melakukan oversampling SMOTE sebelum membagi data latih dan data uji sehingga memicu kebocoran data (*data leakage*) dan metrik terlalu optimis.</p>
+  <summary><h3>D. Relasi Tully-Fisher (L ∝ V_max^α) dan Versi Barionik (BTFR)</h3></summary>
+  <p><strong>Brief:</strong> Merumuskan hubungan daya empiris utama untuk galaksi spiral/piringan antara luminositas (atau massa barionik) dan kecepatan rotasi datar.</p>
+  <h4>Tujuan</h4><p>Pembaca mampu menerapkan relasi Tully-Fisher dan BTFR untuk mengestimasi luminositas/massa barionik dari kecepatan rotasi V_rot serta koreksi inklinasi.</p>
+  <h4>Poin bahasan</h4><p>Relasi Tully &amp; Fisher (1977): L ∝ V_max^α dengan α ≈ 3-4 bergantung panjang gelombang (sebaran paling kecil pada inframerah dekat karena kebal debu dan fluktuasi bintang muda); Baryonic Tully-Fisher Relation (BTFR, McGaugh et al. 2000): M_bar = M_star + M_gas ∝ V_flat^~4 yang tetap linier bahkan hingga galaksi kerdil kaya gas.</p>
+  <h4>Definisi &amp; notasi</h4><p>V_rot = V_obs / sin i (km s^-1); sudut inklinasi i dari cos i ≈ sqrt((q^2 - q_0^2)/(1 - q_0^2)); massa barionik M_bar (M_⊙).</p>
+  <h4>Rumus &amp; prosedur</h4><p>Hitung koreksi inklinasi kecepatan rotasi dari lebar garis H I 21 cm (W_20 atau W_50) dibagi 2 sin i; substitusikan V_rot ke relasi Tully-Fisher atau BTFR; pastikan i tidak terlalu kecil (umumnya i > 35°-45°) agar galat sin i tidak meledak.</p>
+  <h4>Contoh &amp; latihan</h4><p>Contoh: Jika sebuah galaksi spiral memiliki rasio sumbu tampak q = 0,50 (dengan q_0 = 0,20), maka cos i = sqrt((0,25 - 0,04)/(1 - 0,04)) = sqrt(0,21875) ≈ 0,468 (i ≈ 62°, sin i ≈ 0,884). Untuk kecepatan teramati V_obs = 177 km s^-1, diperoleh V_rot = 177 / 0,884 ≈ 200 km s^-1. Latihan: Jika galaksi kerdil memiliki kecepatan datar 50 km s^-1 dibandingkan spiral masif 200 km s^-1, hitung rasio massa barionik keduanya berdasarkan BTFR (α = 4).</p>
+  <h4>Batas Cakupan</h4><p>Tidak membahas detail implikasi BTFR terhadap teori halo materi gelap vs modifikasi gravitasi (milik Buku 26 dan kosmologi).</p>
+  <h4>Keterkaitan</h4><p>Melengkapi Faber-Jackson/FP pada tipe awal (Subbab 11B-11C) dengan hukum skala utama galaksi piringan.</p>
+  <h4>Kesalahan umum</h4><p>Menggunakan relasi Tully-Fisher optik murni untuk galaksi kerdil kaya gas (yang menyimpang jatuh ke bawah kurva) alih-alih menggunakan BTFR.</p>
+  <p><strong>Sumber:</strong> Tully, R. B. &amp; Fisher, J. R. (1977), A&amp;A, 54, 661; McGaugh, S. S. et al. (2000), ApJ, 533, L99.</p>
   </details>
   <details>
-  <summary><h3>E. Evaluasi metrik klasifikasi: ROC AUC, matriks konfusi, dan kebingungan kelas S0/E</h3></summary>
-  <p><strong>Catatan:</strong> Interpretasi jujur galat klasifikasi otomatis terutama pada perbatasan tipis eliptis dan lentikular.</p>
-  <p><strong>Brief:</strong></p>
-  <h4>Tujuan</h4><p>Menilai mutu pengklasifikasi morfologis biner maupun multi-kelas memakai kurva ROC, kurva presisi–recall (PR), dan matriks konfusi ternormalisasi baris.</p>
-  <h4>Poin bahasan</h4><p>Trade-off laju positif benar (TPR) vs positif palsu (FPR) pada AUC-ROC; mengapa kurva PR sangat penting saat jumlah kelas timpang; matriks konfusi pada survei DECaLS: ~98,6% spiral benar, ~87,5% eliptis benar, dan ~12,5% eliptis terklasifikasi spiral akibat keberadaan S0 di dalam label E Galaxy Zoo 1.</p>
-  <h4>Definisi &amp; notasi</h4><p>Area Under the Curve (AUC); Average Precision (AP); matriks konfusi ternormalisasi baris; kebingungan label S0/E.</p>
-  <h4>Rumus &amp; prosedur</h4><p>Definisi dasar dari matriks konfusi: Presisi = TP / (TP + FP); Recall (TPR) = TP / (TP + FN); F1 = 2 × (Presisi × Recall) / (Presisi + Recall).</p>
-  <h4>Contoh &amp; latihan</h4><p>Jika dari 1000 galaksi berlabel eliptis pada uji model, 875 diprediksi eliptis dan 125 diprediksi spiral, maka recall eliptis adalah 87,5% dengan laju kesalahan 12,5%. Latihan: hitung nilai presisi dan F1 apabila di samping 875 TP terdapat 14 FP spiral yang salah masuk ke kelas eliptis.</p>
-  <h4>Batas Cakupan</h4><p>Tidak membahas metode ketidakpastian Bayesian Neural Networks secara mendalam. Sumber: Morphologies for DECaLS Galaxies (2026), arXiv:2603.04040v1; Lintott, C. J. et al. (2008), MNRAS 389, 1179.</p>
-  <h4>Keterkaitan</h4><p>Menutup Bab 17 dan menyiapkan pijakan kritis ketika klasifikasi otomatis diterapkan pada citra redshift tinggi JWST di Bab 18.</p>
-  <h4>Kesalahan umum</h4><p>Melaporkan angka akurasi global saja pada sampel yang didominasi 85% spiral tanpa menyertakan matriks konfusi per kelas.</p>
+  <summary><h3>E. Diagram M★-R_e (Shen et al. 2003) dan Pemisahan Populasi Early- vs Late-Type</h3></summary>
+  <p><strong>Brief:</strong> Membandingkan hubungan massa bintang terhadap ukuran fisik untuk dua keluarga utama galaksi berdasarkan sampel besar SDSS.</p>
+  <h4>Tujuan</h4><p>Pembaca mampu menafsirkan perbedaan kemiringan dan normalisasi relasi ukuran-massa antara ETG dan LTG.</p>
+  <h4>Poin bahasan</h4><p>Temuan Shen et al. (2003) dan van der Wel et al. (2014): pada massa bintang yang sama (misal M_★ = 3 × 10^10 M_⊙), galaksi tipe awal (ETG, n ≥ 2,5) berukuran lebih kompak (R_e lebih kecil) dan memiliki kemiringan lebih curam (R_e ∝ M_★^~0,56) dibanding galaksi tipe akhir (LTG, n < 2,5) yang lebih luas dan landai (R_e ∝ M_★^~0,14-0,22 di bawah M_★ ~10^10,5 M_⊙).</p>
+  <h4>Definisi &amp; notasi</h4><p>Massa bintang M_★ (M_⊙); radius efektif R_e (kpc); indeks Sérsic n = 2,5 sebagai pemisah praktis sampel SDSS.</p>
+  <h4>Rumus &amp; prosedur</h4><p>Hitung prediksi R_e dari fungsi pangkat sesuai kelas morfologi; periksa bahwa perbandingan R_e antar-sampel harus dilakukan pada pita rest-frame yang sama untuk menghindari gradien warna radial.</p>
+  <h4>Contoh &amp; latihan</h4><p>Contoh: Pada M_★ = 10^11 M_⊙, sebuah galaksi eliptikal lokal khas memiliki R_e ≈ 4-6 kpc, dan bila massanya naik 10 kali (10^12 M_⊙), kemiringan 0,56 memprediksi R_e membesar faktor 10^0,56 ≈ 3,6 kali. Latihan: Jelaskan mengapa pada massa sangat rendah (~10^9 M_⊙), ukuran LTG justru jauh lebih besar daripada ETG kompak (bukan Sph).</p>
+  <h4>Batas Cakupan</h4><p>Tidak membahas detail evolusi pertumbuhan ukuran (size growth) galaksi pasif sejak z = 2 (milik Buku 27).</p>
+  <h4>Keterkaitan</h4><p>Menutup Bab 11 dengan memadukan ukuran parametrik (Bab 8B) dan tipe morfologi utama.</p>
+  <h4>Kesalahan umum</h4><p>Menggabungkan kedua populasi ETG dan LTG dalam satu garis regresi ukuran-massa tunggal sehingga menyembunyikan sifat bimodal galaksi.</p>
+  <p><strong>Sumber:</strong> Shen, S. et al. (2003), MNRAS, 343, 978; van der Wel, A. et al. (2014), ApJ, 788, 28.</p>
   </details>
 </details>
 
 <details>
-<summary><h2>Bab 18: Morfologi Galaksi pada Redshift Tinggi dan Tantangan Urutan Hubble</h2></summary>
-<p><strong>Catatan:</strong> Bab penutup ini menguji kebertahanan klasifikasi urutan Hubble di alam semesta muda berdasarkan terobosan resolusi dan panjang gelombang inframerah Teleskop Ruang Angkasa James Webb (JWST).</p>
+<summary><h2>Bab 12: Populasi Bintang I versus Populasi Bintang II</h2></summary>
+<p><strong>Catatan:</strong> Bab ini membahas landasan klasik dan modern pemisahan populasi bintang yang menjelaskan perbedaan warna, spektrum, serta struktur internal di sepanjang urutan Hubble.</p>
   <details>
-  <summary><h3>A. Pergeseran pita rest-frame optik dan keterbatasan HST pada z > 2,5</h3></summary>
-  <p><strong>Catatan:</strong> Mengapa survei Hubble Space Telescope terdahulu menyimpulkan mayoritas galaksi jauh berbentuk ganjil (*peculiar*).</p>
-  <p><strong>Brief:</strong></p>
-  <h4>Tujuan</h4><p>Menghitung panjang gelombang teramati λ_obs bagi cahaya rest-frame optik pada berbagai redshift z dan menjelaskan batas pengamatan kamera WFC3-IR HST.</p>
-  <h4>Poin bahasan</h4><p>Peregangan panjang gelombang kosmologis λ_obs = λ_rest (1 + z); filter terpanjang HST WFC3-IR/F160W (~1,6 μm) hanya menjangkau cahaya rest-frame optik (V-band ~0,55 μm) hingga z ≈ 1,9–2,5; di atas z = 2,5, HST memotret cahaya UV jauh yang didominasi daerah H II bergumpal sehingga galaksi tampak *peculiar*.</p>
-  <h4>Definisi &amp; notasi</h4><p>Redshift kosmologis z; rest-frame optical versus rest-frame UV; batas filter F160W HST (1,6 μm) vs F444W JWST (4,4 μm).</p>
-  <h4>Rumus &amp; prosedur</h4><p>λ_obs = λ_rest × (1 + z). Batas redshift untuk memantau pita R-band rest-frame (0,65 μm) menggunakan filter tertentu: z_max = (λ_filter / 0,65 μm) − 1.</p>
-  <h4>Contoh &amp; latihan</h4><p>Pada filter F160W HST (1,60 μm), cahaya rest-frame 0,55 μm hanya terpantau hingga z = (1,60/0,55) − 1 ≈ 1,91. Sebaliknya, filter F444W JWST (4,44 μm) menjangkau cahaya 0,55 μm hingga z = (4,44/0,55) − 1 ≈ 7,07. Latihan: hitung pada redshift berapa filter F277W JWST memantau cahaya pita B rest-frame (0,44 μm).</p>
-  <h4>Batas Cakupan</h4><p>Tidak membahas pemodelan transfer energi debu di galaksi submilimeter (SMG) z > 4. Sumber: Ferreira, L. et al. (2023), ApJ 955(2), 94, doi:10.3847/1538-4357/acec76; arXiv:2312.04899v3.</p>
-  <h4>Keterkaitan</h4><p>Menghubungkan gradien populasi/filter Bab 12 dengan hasil survei JWST pada subbab B.</p>
-  <h4>Kesalahan umum</h4><p>Menafsirkan citra HST z = 3 yang sangat bergumpal sebagai bukti mutlak bahwa seluruh galaksi cakram belum terbentuk sama sekali sebelum z = 2.</p>
+  <summary><h3>A. Klasifikasi Asli Baade (1944) pada M31 dan Hubungannya dengan Diagram HR</h3></summary>
+  <p><strong>Brief:</strong> Menjelaskan penemuan historis dua populasi bintang oleh Walter Baade saat pengamatan resolusi bintang di M31.</p>
+  <h4>Tujuan</h4><p>Pembaca mampu menjelaskan konteks observasional pemisahan Populasi I dan II oleh Baade (1944) beserta penanda utamanya pada diagram HR.</p>
+  <h4>Poin bahasan</h4><p>Pengamatan Baade (1944) dengan teleskop 100-inci Mount Wilson selama pemadaman lampu Los Angeles: bintang paling terang di lengan spiral M31 adalah raksasa biru panas (Populasi I, mirip gugus terbuka), sedangkan bintang paling terang di bulge M31 dan satelit eliptikalnya (M32, NGC 205) adalah raksasa merah terang (Populasi II, mirip gugus bola); dampak perbaikan kalibrasi Cepheid (revisi skala jarak alam semesta tahun 1952).</p>
+  <h4>Definisi &amp; notasi</h4><p>Populasi I (muda, kaya logam, biru); Populasi II (tua, miskin logam, merah); diagram Hertzsprung-Russell (HR) / Color-Magnitude Diagram (CMD).</p>
+  <h4>Rumus &amp; prosedur</h4><p>Bandingkan bentuk ujung cabang raksasa merah (TRGB) dan deret utama atas pada CMD dua populasi: Populasi I menampilkan deret utama biru terang O/B sementara Populasi II menampilkan turn-off redup dan cabang horizontal jelas.</p>
+  <h4>Contoh &amp; latihan</h4><p>Contoh: Resolusi bintang raksasa merah pada puncak cabang raksasa (M_I ≈ -4,0) di halo M31 memungkinkan Baade mendeteksi Populasi II yang sebelumnya tampak kabur menyatu di pelat biru. Latihan: Jelaskan hubungan antara penemuan dua jenis Cepheid (Populasi I klasik vs Populasi II W Virginis) dengan penggandaan jarak alam semesta pada awal dekade 1950-an.</p>
+  <h4>Batas Cakupan</h4><p>Tidak membahas detail fisika evolusi nuklir di interior bintang masing-masing populasi (milik buku fisika bintang).</p>
+  <h4>Keterkaitan</h4><p>Mengaitkan kembali revisi jarak M31 (Bab 1A) dengan sifat fisik warna galaksi pada Bab 11A.</p>
+  <h4>Kesalahan umum</h4><p>Mengira pembedaan Populasi I dan II hanya soal lokasi spasial tanpa kaitan dengan usia dan kelimpahan unsur berat.</p>
+  <p><strong>Sumber:</strong> Baade, W. (1944), ApJ, 100, 137; Baade, W. (1944), ApJ, 100, 147.</p>
   </details>
   <details>
-  <summary><h3>B. Observasi JWST CEERS dan temuan awal fraksi cakram tinggi hingga z ~ 6</h3></summary>
-  <p><strong>Catatan:</strong> Bagaimana data JWST NIRCam membalik anggapan lama dan mendorong kembali asal-usul urutan Hubble jauh ke masa lalu.</p>
-  <p><strong>Brief:</strong></p>
-  <h4>Tujuan</h4><p>Merangkum temuan kunci klasifikasi visual ribuan galaksi JWST (Ferreira et al. 2023 dan Kartaltepe et al. 2023) mengenai fraksi cakram di 1,5 < z < 6,5.</p>
-  <h4>Poin bahasan</h4><p>Sampel besar 3.956 galaksi CEERS (Ferreira et al. 2023) dan 850 galaksi (Kartaltepe et al. 2023) pada panjang gelombang rest-frame optik; penemuan fraksi galaksi cakram reguler yang jauh lebih tinggi daripada prediksi HST (~60% pada z ~ 3 dan ~30% pada z > 6 pada Kartaltepe et al.); perdebatan terbuka apakah mayoritasnya berupa cakram pipih sejati atau sistem prolate/triaksial (Pandya et al.).</p>
-  <h4>Definisi &amp; notasi</h4><p>Survei JWST CEERS; morfologi cakram di redshift tinggi; debat prolate vs oblate.</p>
-  <h4>Rumus &amp; prosedur</h4><p>Prosedur perbandingan proporsi morfologi antar-z: kelompokkan objek ke dalam bin massa bintang tetap (mis. log(M_*/M_☉) > 9,5) dan bin redshift Δz = 1; hitung fraksi cakram f_disk, sferoid f_sph, dan peculiar f_pec beserta selang kepercayaan binomialnya.</p>
-  <h4>Contoh &amp; latihan</h4><p>Jika dalam suatu bin redshift 3 < z < 4 terdapat 400 galaksi bermassa serupa, di mana 210 diklasifikasi cakram, 70 sferoid, dan 120 peculiar, maka f_disk = 52,5% ± 2,5%. Latihan: bandingkan simpangan signifikansi bila studi sebelumnya dengan HST hanya mencatat f_disk = 15% ± 3% pada bin yang sama.</p>
-  <h4>Batas Cakupan</h4><p>Tidak membahas simulasi kosmologis pembentuk cakram dingin seperti HR5 atau IllustrisTNG secara terperinci (Buku 27). Sumber: Ferreira, L. et al. (2023), ApJ 955, 94; Kartaltepe et al. (2023), dikutip dalam arXiv:2312.04899v3; arXiv:2604.08682v1.</p>
-  <h4>Keterkaitan</h4><p>Menyambung subbab A dan diimbangi oleh tinjauan kelas ganjil serta bias peredupan di subbab C–D.</p>
-  <h4>Kesalahan umum</h4><p>Menyatakan perdebatan mengenai sifat 3D cakram di z > 4 telah tuntas sepenuhnya tanpa mencatat hipotesis bentuk prolate yang masih aktif diuji.</p>
+  <summary><h3>B. Perbedaan Metalitas ([Fe/H]), Usia, Warna (U-B, B-V), dan Kinematika Piringan vs Halo</h3></summary>
+  <p><strong>Brief:</strong> Mengkuantifikasi sifat fisis pembeda antara Populasi I dan II serta penambahan konsep sub-populasi antara (thick disk).</p>
+  <h4>Tujuan</h4><p>Pembaca mampu membandingkan rentang [Fe/H], usia, indeks warna U-B/B-V, serta kinematika orbit Populasi I dan II.</p>
+  <h4>Poin bahasan</h4><p>Skala logaritmik kelimpahan besi [Fe/H] = log10(N_Fe/N_H) - log10(N_Fe/N_H)_⊙; Populasi I tipis ([Fe/H] ~ -0,3 hingga +0,3, usia <1-8 Gyr, gerak melingkar teratur di bidang piringan dengan dispersi kecil); Populasi II halo ([Fe/H] ~ -3 hingga -1, usia ~10-13 Gyr, orbit eksentrik acak); komponen Populasi I tua/thick disk sebagai jembatan kontinu.</p>
+  <h4>Definisi &amp; notasi</h4><p>[Fe/H] (dex); rasio fraksi massa logam Z (Z_⊙ ≈ 0,014-0,02); indeks warna B - V dan U - B; dispersi kecepatan σ_z.</p>
+  <h4>Rumus &amp; prosedur</h4><p>Hitung fraksi logam relatif terhadap Matahari dari nilai [Fe/H] menggunakan Z/Z_⊙ ≈ 10^([Fe/H]); perhatikan bahwa bintang miskin logam tampak lebih biru pada suhu efektif sama akibat berkurangnya line blanketing di pita U/B.</p>
+  <h4>Contoh &amp; latihan</h4><p>Contoh: Bintang halo Populasi II dengan [Fe/H] = -2,0 memiliki kelimpahan besi 10^(-2) = 1% dari nilai Matahari, sedangkan bintang muda Populasi I dengan [Fe/H] = +0,2 memiliki sekitar 1,58 kali kelimpahan besi Matahari. Latihan: Mengapa sebuah gugus bintang tua (12 Gyr) di eliptikal raksasa kaya logam ([Fe/H] ≈ +0,1) tetap berwarna jauh lebih merah dibanding bintang muda piringan?</p>
+  <h4>Batas Cakupan</h4><p>Tidak membahas nukleosintesis unsur α dan r-process di supernova Tipe Ia vs II (milik buku astrofisika nuklir).</p>
+  <h4>Keterkaitan</h4><p>Menyediakan parameter kuantitatif [Fe/H] dan usia yang dipakai untuk membedah distribusi populasi pada Bab 12C dan degenerasi usia-metalitas.</p>
+  <h4>Kesalahan umum</h4><p>Menganggap semua bintang Populasi II yang tua selalu miskin logam; bintang di pusat/bulge galaksi eliptikal raksasa justru berusia tua namun kaya logam.</p>
+  <p><strong>Sumber:</strong> Binney, J. &amp; Merrifield, M. (1998), Galactic Astronomy; Worthey, G. (1994), ApJS, 95, 107.</p>
   </details>
   <details>
-  <summary><h3>C. Taksonomi galaksi peculiar, clumpy, chain, dan tadpole di alam semesta dini</h3></summary>
-  <p><strong>Catatan:</strong> Klasifikasi bentuk-bentuk sementara non-Hubble yang kerap ditemukan pada era pembentukan puncak galaksi.</p>
-  <p><strong>Brief:</strong></p>
-  <h4>Tujuan</h4><p>Membedakan kelas morfologis khusus redshift tinggi (*chain*, *clump-cluster*, *tadpole*, dan *double*) dari kelas Irr I/II lokal.</p>
-  <h4>Poin bahasan</h4><p>Galaksi *chain*: barisan lurus gumpalan bintang terang (sering ditafsirkan sebagai cakram bergumpal tampak sisi); *clump-cluster*: kumpulan beberapa gumpalan raksasa tanpa tonjolan pusat jelas; *tadpole*: satu inti padat terang dengan ekor memanjang; ketahanan komponen sferoid dan tidak beraturan di seluruh z.</p>
-  <h4>Definisi &amp; notasi</h4><p>Galaksi rantai (*chain galaxy*); *clump-cluster*; *tadpole*; gumpalan pembentuk bintang raksasa (~10⁸–10⁹ M_☉).</p>
-  <h4>Rumus &amp; prosedur</h4><p>Aturan diagnostik geometris sederhana dari rasio sumbu q = b/a dan jumlah puncak lokal N_clump: *tadpole* memiliki N_clump = 1 dominan dengan pusat fluks bergeser kuat terhadap sumbu geometri total; *chain* memiliki q < 0,3 dan N_clump ≥ 3 sejajar.</p>
-  <h4>Contoh &amp; latihan</h4><p>Sebuah objek z = 3,5 dengan b/a = 0,22 dan empat gumpalan biru sejajar sepanjang 8 kpc diklasifikasi sementara sebagai *chain galaxy*. Latihan: susun alasan observasional mengapa banyak *chain* di pita UV berubah tampak seperti cakram normal pada pita rest-frame inframerah dekat.</p>
-  <h4>Batas Cakupan</h4><p>Tidak membahas instabilitas gravitasi gas pemicu gumpalan raksasa (cakupan Buku 26/27). Sumber: Ferreira, L. et al. (2023), ApJ 955, 94; Conselice, C. J. (2003), ApJS 147, 1.</p>
-  <h4>Keterkaitan</h4><p>Menyambung keragaman Irr Bab 6 dan konteks pergeseran visual di subbab B.</p>
-  <h4>Kesalahan umum</h4><p>Memasukkan seluruh *chain galaxy* ke dalam kategori merger besar tanpa menguji kemungkinan proyeksi tampak sisi dari cakram bergumpal.</p>
+  <summary><h3>C. Sebaran Spasial Populasi I dan II di Sepanjang Urutan Hubble (E hingga Irr)</h3></summary>
+  <p><strong>Brief:</strong> Memetakan proporsi relatif Populasi I dan II pada setiap komponen struktural galaksi dari E0 hingga Im.</p>
+  <h4>Tujuan</h4><p>Pembaca mampu memprediksi dominasi Populasi I vs II pada komponen bulge, halo, piringan tipis, dan lengan spiral sepanjang urutan Hubble.</p>
+  <h4>Poin bahasan</h4><p>Distribusi morfologis: E (dominan bintang tua, kaya logam di pusat, lebih miskin logam di halo); S0 (bintang tua di bulge dan piringan, jarang Populasi I); Sa-Sc (campuran: bulge/halo didominasi bintang tua, piringan dan terutama lengan spiral dipenuhi Populasi I muda); Sd/Sm/Im (didominasi bintang muda Populasi I yang bercampur populasi dasar lebih tua).</p>
+  <h4>Definisi &amp; notasi</h4><p>Gradien warna radial Δ(B-V)/Δ(log R); fraksi massa bintang muda; degenerasi usia-metalitas pada spektrum terintegrasi.</p>
+  <h4>Rumus &amp; prosedur</h4><p>Analisis gradien warna dari inti ke tepi luar: gradien merah-ke-biru di spiral disebabkan meningkatnya fraksi Populasi I di piringan luar, sedangkan gradien merah-ke-sedikit-lebih-biru pada eliptikal terutama disebabkan penurunan metalitas radial.</p>
+  <h4>Contoh &amp; latihan</h4><p>Contoh: Dalam galaksi spiral Sb seperti M31, wilayah inti (r < 2 kpc) berwarna kemerahan (B-V ≈ 0,95, dominan bintang tua kaya logam) sedangkan cincin lengan spiral (r ≈ 10 kpc) berwarna lebih biru (B-V ≈ 0,6-0,7, kaya Populasi I). Latihan: Jelaskan mengapa pengamatan galaksi spiral di pita UV jauh hanya menyorot lokasi Populasi I muda dan membuat bulge tampak menghilang.</p>
+  <h4>Batas Cakupan</h4><p>Tidak membahas detail penurunan model sintesis populasi bintang (SPS) seperti BC03 (milik Buku 27).</p>
+  <h4>Keterkaitan</h4><p>Menghubungkan sifat dasar Populasi I/II (Subbab 12A-12B) langsung ke perubahan morfologi lintas panjang gelombang di Bab 16A.</p>
+  <h4>Kesalahan umum</h4><p>Menyamakan warna merah pada bintang tua eliptikal (E) dengan anggapan bintang tersebut miskin logam seperti bintang halo Populasi II Bima Sakti.</p>
+  <p><strong>Sumber:</strong> Roberts, M. S. &amp; Haynes, M. P. (1994), ARA&amp;A, 32, 115; de Jong, R. S. (1996), A&amp;A, 313, 377.</p>
   </details>
   <details>
-  <summary><h3>D. Peredupan kecerahan permukaan Tolman (1+z)^(-4) dan bias kedalaman citra</h3></summary>
-  <p><strong>Catatan:</strong> Efek kosmologis dramatis yang menghapus sayap luar galaksi redup pada pengamatan jarak sangat jauh.</p>
-  <p><strong>Brief:</strong></p>
-  <h4>Tujuan</h4><p>Menghitung faktor pelemahan kecerahan permukaan bolometrik pada redshift z serta merancang protokol penyamaan kedalaman citra antar-epoch.</p>
-  <h4>Poin bahasan</h4><p>Di alam semesta mengembang (metrik FLRW), kecerahan permukaan bolometrik meredup sebagai I_obs = I_rest / (1 + z)^4 (atau μ bertambah sebesar +10 log10(1 + z) mag); hilangnya sayap luar cakram dan selubung cD sehingga galaksi tampak lebih kompak; kebutuhan simulasi pencocokan kedalaman dan evolusi luminositas L(z) = L_0 (1+z)^α.</p>
-  <h4>Definisi &amp; notasi</h4><p>Peredupan permukaan Tolman (Tolman dimming); evolusi luminositas intrinsik L(z); pemrosesan hot/cold deblending.</p>
-  <h4>Rumus &amp; prosedur</h4><p>Δμ_Tolman = +10 × log10(1 + z) mag arcsec⁻². Untuk I_ν (pita filter tetap), berlaku skala (1+z)⁻³ setelah memperhitungkan penyempitan bandwidth, ditambah koreksi K.</p>
-  <h4>Contoh &amp; latihan</h4><p>Pada z = 3, faktor (1 + z)⁴ = 4⁴ = 256, sehingga peredupan bolometrik mencapai Δμ = 10 log10(4) ≈ +6,02 mag arcsec⁻²! Bagian cakram luar yang lokalnya μ = 23 mag turun menjadi 29 mag arcsec⁻². Latihan: hitung Δμ_Tolman pada z = 6 dan evaluasi dampaknya terhadap deteksi cincin luar (R).</p>
-  <h4>Batas Cakupan</h4><p>Tidak menurunkan persamaan jarak luminositas kosmologis untuk berbagai parameter Ω_m dan Ω_Λ. Sumber: arXiv:2604.08682v1 (The Hubble Sequence in JWST CEERS); Ferreira, L. et al. (2023), ApJ 955, 94.</p>
-  <h4>Keterkaitan</h4><p>Menjelaskan batas hukum independensi jarak Euclidean di Bab 9 dan memberi peringatan metodologis terhadap interpretasi Bab 18B.</p>
-  <h4>Kesalahan umum</h4><p>Menyimpulkan bahwa galaksi di z = 5 berukuran fisik jauh lebih kecil semata-mata dari hilangnya cahaya luar pada citra batas kecerahan permukaan dangkal.</p>
+  <summary><h3>D. Fungsi Massa Awal (Initial Mass Function / IMF): Salpeter (1955) vs Chabrier (2003)</h3></summary>
+  <p><strong>Brief:</strong> Menguraikan bentuk distribusi massa bintang saat lahir yang diperlukan untuk mengubah cahaya menjadi massa bintang (M_★) di berbagai tipe galaksi.</p>
+  <h4>Tujuan</h4><p>Pembaca mampu membedakan bentuk matematis IMF Salpeter dan Chabrier serta menjelaskan dampaknya pada estimasi massa bintang total galaksi.</p>
+  <h4>Poin bahasan</h4><p>IMF Salpeter (1955): dN/dM ∝ M^(-2,35) (valid di atas ~0,5 M_⊙, cenderung melebihkan jumlah bintang bermassa sangat rendah bila diekstrapolasi ke 0,1 M_⊙); IMF Chabrier (2003) / Kroupa (2001): menggabungkan hukum pangkat di M > 1 M_⊙ dengan log-normal/datar di bawah 1 M_⊙; faktor konversi praktis M_★(Chabrier) ≈ 0,55-0,60 × M_★(Salpeter).</p>
+  <h4>Definisi &amp; notasi</h4><p>IMF ξ(M) = dN/dM; indeks Salpeter α = 2,35; konstanta konversi ~0,25 dex antara Salpeter dan Chabrier.</p>
+  <h4>Rumus &amp; prosedur</h4><p>Gunakan faktor pergeseran tetap sekitar -0,24 dex (dibagi ~1,74) saat membandingkan massa bintang dari katalog berbasis Salpeter ke katalog berbasis Chabrier; catat bahwa IMF tetap memengaruhi rasio massa-terhadap-cahaya (M/L).</p>
+  <h4>Contoh &amp; latihan</h4><p>Contoh: Jika sebuah galaksi spiral diestimasi bermassa bintang 1,0 × 10^11 M_⊙ menggunakan IMF Salpeter (ekstrapolasi hingga 0,1 M_⊙), nilai setaranya di bawah IMF Chabrier berada sekitar 5,8 × 10^10 M_⊙. Latihan: Mengapa bintang bermassa tinggi (>10 M_⊙) mendominasi luminositas namun hanya menyumbang fraksi sangat kecil terhadap massa total populasi bintang?</p>
+  <h4>Batas Cakupan</h4><p>Tidak membahas debat variasi IMF non-universal pada inti eliptikal raksasa secara mendalam (milik Buku 27).</p>
+  <h4>Keterkaitan</h4><p>Menyiapkan dasar konversi luminositas ke massa bintang pada Bab 12E dan SMF di Bab 14E.</p>
+  <h4>Kesalahan umum</h4><p>Membandingkan dua nilai massa bintang M_★ dari jurnal berbeda secara langsung tanpa menyamakan asumsi IMF yang digunakan.</p>
+  <p><strong>Sumber:</strong> Salpeter, E. E. (1955), ApJ, 121, 161; Chabrier, G. (2003), PASP, 115, 763; Kroupa, P. (2001), MNRAS, 322, 231.</p>
   </details>
   <details>
-  <summary><h3>E. Sintesis masa depan taksonomi galaksi multi-panjang gelombang</h3></summary>
-  <p><strong>Catatan:</strong> Integrasi klasifikasi klasik Hubble–de Vaucouleurs dengan pengukuran non-parametrik, AI probabilistik, dan survei langit luas.</p>
-  <p><strong>Brief:</strong></p>
-  <h4>Tujuan</h4><p>Merumuskan kerangka taksonomi galaksi modern yang memadukan citra resolusi tinggi (JWST/Euclid/Roman), parameter struktural, dan kinematika IFS.</p>
-  <h4>Poin bahasan</h4><p>Urutan Hubble tetap relevan sebagai bahasa deskriptif cepat pada z ≈ 0 hingga z ~ 5, tetapi tidak lagi cukup sebagai klasifikasi fisik tunggal; kebutuhan vektor multivariat berisi (T/probabilitas fitur, n_Sérsic, B/T, CAS, G–M_20, λ_R, sSFR bebas debu); penegasan kembali batas disiplin menuju buku dinamika internal (Buku 26) dan evolusi galaksi (Buku 27).</p>
-  <h4>Definisi &amp; notasi</h4><p>Taksonomi multivariat; keterpaduan morfologi–kinematika–spektroskopi; transisi ke survei masa depan.</p>
-  <h4>Rumus &amp; prosedur</h4><p>Desain protokol klasifikasi buku ajar/riset masa kini: (1) definisikan pita rest-frame dan kedalaman μ_lim; (2) dokumentasikan kode visual (Hubble/RC3/GZ2); (3) lampirkan parameter parametrik (Sérsic, B/T) dan non-parametrik (C, A, S, G, M_20); (4) pisahkan label bentuk dari warna dan status quenching.</p>
-  <h4>Contoh &amp; latihan</h4><p>Satu entri katalog sintesis modern untuk galaksi lokal seperti NGC 4526 memuat kode S0 (RC3 T = −2), G = 0,59, M_20 = −2,15, rotator cepat (ATLAS3D), dan NUV−r pasif. Latihan: rancang kartu profil taksonomi 8 kolom lengkap untuk membandingkan satu galaksi lokal (M31) dan satu galaksi kandidat cakram z = 4.</p>
-  <h4>Batas Cakupan</h4><p>Menjadi penutup resmi Buku 25; seluruh pemodelan dinamika internal (Buku 26) dan evolusi kosmologis (Buku 27) dibahas pada volume terpisah. Sumber: arXiv:2604.08682v1; arXiv:2603.04040v1; de Vaucouleurs, G. et al. (1991), RC3; Ferreira, L. et al. (2023), ApJ 955, 94.</p>
-  <h4>Keterkaitan</h4><p>Menyintesis seluruh alur Bab 1 hingga Bab 18 dan menghubungkan seri Astrofisika menuju Buku 26 dan 27.</p>
-  <h4>Kesalahan umum</h4><p>Memilih satu paradigma klasifikasi tunggal (hanya visual atau hanya ML) tanpa melampirkan ketidakpastian, filter panjang gelombang, dan batas resolusi.</p>
+  <summary><h3>E. Rasio Massa-terhadap-Cahaya (M/L) dan Perbedaan Indeks Spektral (D4000, Hα)</h3></summary>
+  <p><strong>Brief:</strong> Menjelaskan bagaimana perbedaan populasi bintang tercermin pada rasio M/L dan fitur diagnostik spektral utama.</p>
+  <h4>Tujuan</h4><p>Pembaca mampu menghitung M_★/L dari warna optik menggunakan relasi Bell et al. (2003) serta menafsirkan nilai D4000 dan EW[Hα].</p>
+  <h4>Poin bahasan</h4><p>Rasio M_★/L sebagai fungsi warna (Bell et al. 2003): log10(M_★/L_r) = a_r + b_r (g - r) (nilai tipikal M_★/L_V ~0,5-2 untuk LTG muda vs ~3-8 M_⊙/L_⊙ untuk ETG tua); indeks spektral D_n(4000) (diskontinuitas Balmer/logam di 4000 Å; <1,4 pada galaksi aktif membentuk bintang vs >1,6 pada galaksi pasif); lebar ekivalen emisi Hα.</p>
+  <h4>Definisi &amp; notasi</h4><p>M_★/L (M_⊙ / L_⊙); D_n(4000); EW[Hα] (Å); log10(M_★/L_r) = -0,306 + 1,097(g - r) (Bell et al. 2003).</p>
+  <h4>Rumus &amp; prosedur</h4><p>Substitusikan warna terkoreksi debu (g - r) ke dalam rumus linier log(M_★/L_r); hitung massa bintang M_★ = (M_★/L_r) × L_r; periksa nilai D_n(4000) untuk memastikan tidak ada bias debu kuat.</p>
+  <h4>Contoh &amp; latihan</h4><p>Contoh: Dengan relasi Bell et al. (2003) untuk pita r, galaksi biru (g - r = 0,40) memiliki log(M_★/L_r) = -0,306 + 0,439 = +0,133 (M_★/L_r ≈ 1,36), sedangkan galaksi merah (g - r = 0,80) memiliki log(M_★/L_r) = +0,572 (M_★/L_r ≈ 3,73). Latihan: Bandingkan kedua rasio tersebut dan jelaskan mengapa galaksi E jauh lebih berat per satuan cahaya optik dibanding galaksi Sc.</p>
+  <h4>Batas Cakupan</h4><p>Tidak membahas detail rasio M/L dinamis yang mencakup materi gelap (milik Buku 26).</p>
+  <h4>Keterkaitan</h4><p>Menutup Bab 12 dan menjadi alat praktis untuk memperkirakan SFR/sSFR dan SMF di Bab 13-14.</p>
+  <h4>Kesalahan umum</h4><p>Menganggap indeks D_n(4000) bergantung kuat pada ekstingsi debu seperti halnya warna U-V; karena rentang panjang gelombangnya sempit, D_n(4000) relatif kebal debu.</p>
+  <p><strong>Sumber:</strong> Bell, E. F. et al. (2003), ApJS, 149, 289; Kauffmann, G. et al. (2003), MNRAS, 341, 33.</p>
   </details>
 </details>
 
-<h2>Daftar Pustaka Utama</h2>
-<ul>
-  <li>Baade, W. (1944). "The Resolution of Messier 32, NGC 205, and the Central Region of the Andromeda Nebula." <em>Astrophysical Journal</em>, 100, 137&ndash;146.</li>
-  <li>Bell, E. F., et al. (2004). "Nearly 5000 Distant Early-Type Galaxies in COMBO-17: A Red Sequence and Its Evolution since z=1." <em>Astrophysical Journal</em>, 608, 752&ndash;767.</li>
-  <li>Binney, J., &amp; Merrifield, M. (1998). <em>Galactic Astronomy</em>. Princeton University Press. ISBN 978-0-691-02565-0.</li>
-  <li>Conselice, C. J. (2003). "The Relationship between Stellar Light Distributions of Galaxies and Their Formation Histories." <em>ApJS</em>, 147(1), 1&ndash;28. doi:10.1086/375001.</li>
-  <li>de Vaucouleurs, G. (1959). "Classification and Morphology of External Galaxies." <em>Handbuch der Physik</em>, 53, 275&ndash;310. doi:10.1007/978-3-642-45932-0_7.</li>
-  <li>de Vaucouleurs, G., de Vaucouleurs, A., Corwin, H. G., Buta, R. J., Paturel, G., &amp; Fouqu&eacute;, P. (1991). <em>Third Reference Catalogue of Bright Galaxies (RC3)</em>. Springer-Verlag, New York. Dokumentasi: https://heasarc.gsfc.nasa.gov/w3browse/all/rc3.html.</li>
-  <li>Eales, S. (2018). "The Causes of the Red Sequence, the Blue Cloud, the Green Valley and the Green Mountain." <em>MNRAS</em>, 481(1), 1183&ndash;1199. doi:10.1093/mnras/sty2186.</li>
-  <li>Emsellem, E., et al. (2011). "The ATLAS<sup>3D</sup> project &ndash; III. A census of the stellar angular momentum within the effective radius of early-type galaxies." <em>MNRAS</em>, 414(2), 888&ndash;912. doi:10.1111/j.1365-2966.2011.18496.x.</li>
-  <li>Faber, S. M., &amp; Jackson, R. E. (1976). "Velocity dispersions and mass-to-light ratios for elliptical galaxies." <em>Astrophysical Journal</em>, 204, 668.</li>
-  <li>Ferreira, L., et al. (2023). "The JWST Hubble Sequence: The Rest-frame Optical Evolution of Galaxy Structure at 1.5 &lt; z &lt; 6.5." <em>Astrophysical Journal</em>, 955(2), 94. doi:10.3847/1538-4357/acec76.</li>
-  <li>Frei, Z., et al. (1996). "A Catalog of Digital Images of 113 Nearby Galaxies." <em>Astronomical Journal</em>, 111, 174.</li>
-  <li>Graham, A. W., &amp; Driver, S. P. (2005). "A Concise Reference to (Projected) S&eacute;rsic R<sup>1/n</sup> Quantities." arXiv:astro-ph/0503176.</li>
-  <li>Graham, A. W., &amp; Worley, C. (2008). "Inclination- and dust-corrected galaxy parameters: bulge-to-disc ratios and size-luminosity relations." <em>MNRAS</em>, 388(4), 1708&ndash;1728.</li>
-  <li>Graham, A. W. (2024). "Repainting the colour&ndash;mass diagrams by unearthing the green mountain." <em>MNRAS</em>, 531(1), 230&ndash;250. doi:10.1093/mnras/stae1193.</li>
-  <li>Hubble, E. P. (1926). "Extra-galactic nebulae." <em>Astrophysical Journal</em>, 64, 321&ndash;369. doi:10.1086/143018.</li>
-  <li>Hubble, E. P. (1936/1982). <em>The Realm of the Nebulae</em>. Yale University Press.</li>
-  <li>Krajnovi&cacute;, D., et al. (2013). "The ATLAS<sup>3D</sup> project &ndash; XVII. Linking photometric and kinematic signatures of stellar discs in early-type galaxies." <em>MNRAS</em>, 432(3), 1768&ndash;1795.</li>
-  <li>Liller, M. (1966). "The distribution of intensity in elliptical galaxies of the Virgo cluster. II." <em>Astrophysical Journal</em>, 146, 28.</li>
-  <li>Lintott, C. J., et al. (2008). "Galaxy Zoo: morphologies derived from visual inspection of galaxies from the Sloan Digital Sky Survey." <em>MNRAS</em>, 389(3), 1179&ndash;1189. doi:10.1111/j.1365-2966.2008.13689.x.</li>
-  <li>Lotz, J. M., Primack, J., &amp; Madau, P. (2004). "A New Nonparametric Approach to Galaxy Morphological Classification." <em>Astronomical Journal</em>, 128(1), 163&ndash;182. doi:10.1086/421849.</li>
-  <li>Matthews, T. A., Morgan, W. W., &amp; Schmidt, M. (1964). "A Discussion of Galaxies Identified with Radio Sources." <em>Astrophysical Journal</em>, 140, 35.</li>
-  <li>Mutch, S. J., Croton, D. J., &amp; Poole, G. B. (2011). "The Mid-life Crisis of the Milky Way and M31." <em>Astrophysical Journal</em>, 736(2), 84.</li>
-  <li>Sandage, A. (1975). "Classification and stellar content of galaxies obtained from direct photography." Dalam <em>Galaxies and the Universe</em>.</li>
-  <li>Schawinski, K., et al. (2014). "The Green Valley is a Red Herring." <em>MNRAS</em>, 440(1), 889. doi:10.1093/mnras/stu327.</li>
-  <li>Schechter, P. (1976). "An analytic expression for the luminosity function for galaxies." <em>Astrophysical Journal</em>, 203, 297&ndash;306.</li>
-  <li>Strateva, I., et al. (2001). "Color Separation of Galaxy Types in the Sloan Digital Sky Survey Imaging Data." <em>Astronomical Journal</em>, 122, 1861.</li>
-  <li>Tully, R. B., &amp; Fisher, J. R. (1977). "A new method of determining distances to galaxies." <em>Astronomy &amp; Astrophysics</em>, 54, 661.</li>
-  <li>van den Bergh, S. (1960). "A reclassification of the northern Shapley-Ames galaxies." <em>Publ. David Dunlap Obs.</em>, 2, 159&ndash;199.</li>
-  <li>Willett, K. W., et al. (2013). "Galaxy Zoo 2: detailed morphological classifications for 304 122 galaxies." <em>MNRAS</em>, 435(4), 2835.</li>
-  <li>Green Valley Galaxies Review (2015). arXiv:1501.01963.</li>
-  <li>Morphologies for DECaLS Galaxies through CA[AS]S+MEGG (2026). arXiv:2603.04040v1.</li>
-  <li>The Hubble Sequence in JWST CEERS (2026). arXiv:2604.08682v1.</li>
-</ul>
+<details>
+<summary><h2>Bab 13: Kandungan Gas, Debu, dan Pembentukan Bintang Menurut Tipe Morfologis</h2></summary>
+<p><strong>Catatan:</strong> Bab ini memetakan korelasi erat antara morfologi visual urutan Hubble dan isi medium antarbintang (gas atomik, molekul, debu) serta aktivitas pembentukan bintangnya.</p>
+  <details>
+  <summary><h3>A. Tren Fraksi Gas Atomik (H I 21 cm) dan Gas Molekul (H2/CO) sepanjang Urutan Hubble</h3></summary>
+  <p><strong>Brief:</strong> Menguraikan perubahan sistematis massa dan fraksi gas dingin dari galaksi eliptikal hingga irreguler.</p>
+  <h4>Tujuan</h4><p>Pembaca mampu menghitung massa gas atomik M_HI dari fluks terintegrasi garis 21 cm dan menafsirkan tren M_HI/M_★ serta M_H2/M_HI sepanjang urutan Hubble.</p>
+  <h4>Poin bahasan</h4><p>Statistik klasik Roberts &amp; Haynes (1994): fraksi massa gas atomik terhadap luminositas/massa meningkat tajam dari E/S0 (M_HI/L_B < 0,01-0,05 M_⊙/L_⊙) ke Sa/Sb (~0,1-0,2) hingga Sc/Sd/Im (~0,5-1,0+); sebaliknya rasio gas molekul terhadap atomik (M_H2/M_HI) justru cenderung tertinggi pada spiral awal (Sa/Sb) dan menurun di spiral akhir/irreguler akibat berkurangnya tekanan dan metalitas.</p>
+  <h4>Definisi &amp; notasi</h4><p>M_HI = 2,356 × 10^5 D^2 ∫ S_ν dv (M_⊙, D dalam Mpc, ∫ S_ν dv dalam Jy km s^-1); faktor konversi CO-ke-H2 α_CO.</p>
+  <h4>Rumus &amp; prosedur</h4><p>Masukkan jarak D dan fluks terintegrasi garis 21 cm ke rumus M_HI; bagi dengan luminositas L_B atau massa bintang M_★; bandingkan tren gas atomik vs molekul pada tipe morfologi target.</p>
+  <h4>Contoh &amp; latihan</h4><p>Contoh: Sebuah galaksi spiral pada jarak D = 10 Mpc dengan fluks garis H I terintegrasi sebesar 40 Jy km s^-1 memiliki massa atomik M_HI = 2,356 × 10^5 × 100 × 40 ≈ 9,42 × 10^8 M_⊙. Latihan: Hitung massa M_HI untuk galaksi kerdil di D = 4 Mpc dengan fluks 12 Jy km s^-1.</p>
+  <h4>Batas Cakupan</h4><p>Tidak membahas mekanisme eksitasi radiatif spin-flip 21 cm maupun kimia pembentukan CO di awan molekul (milik Buku 29/30).</p>
+  <h4>Keterkaitan</h4><p>Melanjutkan perbandingan S0 vs anemic (Bab 3D) dan menyediakan input untuk laju pembentukan bintang pada Subbab 13B.</p>
+  <h4>Kesalahan umum</h4><p>Menganggap seluruh galaksi eliptikal/S0 100% bebas gas dingin; survei modern seperti ATLAS3D mendeteksi gas H I/CO dalam jumlah kecil pada sekitar ~20-40% ETG.</p>
+  <p><strong>Sumber:</strong> Roberts, M. S. &amp; Haynes, M. P. (1994), ARA&amp;A, 32, 115; Young, J. S. &amp; Scoville, N. Z. (1991), ARA&amp;A, 29, 581; Serra, P. et al. (2012), MNRAS, 422, 1835.</p>
+  </details>
+  <details>
+  <summary><h3>B. Laju Pembentukan Bintang (SFR, Kennicutt 1998) dan Specific SFR (sSFR) per Kelas</h3></summary>
+  <p><strong>Brief:</strong> Merumuskan indikator kuantitatif laju pembentukan bintang global dan trennya di sepanjang urutan Hubble.</p>
+  <h4>Tujuan</h4><p>Pembaca mampu menghitung SFR dari luminositas Hα atau UV serta menghitung specific SFR (sSFR = SFR/M_★).</p>
+  <h4>Poin bahasan</h4><p>Kalibrasi Kennicutt (1998) (untuk IMF Salpeter): SFR(Hα) [M_⊙ yr^-1] = 7,9 × 10^(-42) L_Hα [erg s^-1] dan SFR(FIR) = 4,5 × 10^(-44) L_FIR [erg s^-1]; koreksi ke IMF Chabrier membagi hasil dengan ~1,7; definisi sSFR = SFR / M_★ (yr^-1) dan waktu penggandaan massa 1/sSFR; tren: E/S0 pasif (log sSFR < -11 yr^-1) vs spiral aktif (log sSFR ~ -10 hingga -9 yr^-1).</p>
+  <h4>Definisi &amp; notasi</h4><p>SFR (M_⊙ yr^-1); sSFR (yr^-1); L_Hα dan L_FIR (erg s^-1); batas praktis galaksi star-forming vs quiescent (sSFR ~ 10^(-11) yr^-1).</p>
+  <h4>Rumus &amp; prosedur</h4><p>Koreksi luminositas Hα terhadap debu terlebih dahulu; substitusikan ke koefisien Kennicutt (1998); bagi SFR dengan M_★ untuk memperoleh sSFR dan konversikan ke waktu penggandaan τ_double = 1 / sSFR.</p>
+  <h4>Contoh &amp; latihan</h4><p>Contoh: Galaksi spiral dengan L_Hα terkoreksi 2,5 × 10^41 erg s^-1 memiliki SFR(Salpeter) = 7,9 × 10^(-42) × 2,5 × 10^41 ≈ 1,98 M_⊙ yr^-1. Bila M_★ = 2 × 10^10 M_⊙, maka sSFR ≈ 1,0 × 10^(-10) yr^-1 (waktu penggandaan ~10 Gyr). Latihan: Hitung perkiraan SFR(FIR) untuk starburst L_FIR = 10^11 L_⊙ (1 L_⊙ = 3,828 × 10^33 erg s^-1).</p>
+  <h4>Batas Cakupan</h4><p>Tidak membahas detail hukum Schmidt-Kennicutt lokal (Σ_SFR vs Σ_gas) di skala awan molekul (milik Buku 27 dan Buku 30).</p>
+  <h4>Keterkaitan</h4><p>Menggabungkan M_★ (Bab 12E) dengan kandungan gas (Subbab 13A) untuk membedakan sifat fisis ETG vs LTG.</p>
+  <h4>Kesalahan umum</h4><p>Menggunakan koefisien Kennicutt (1998) langsung pada galaksi tanpa memeriksa apakah luminositas Hα berasal dari AGN/LINER atau pembentukan bintang.</p>
+  <p><strong>Sumber:</strong> Kennicutt, R. C. (1998), ARA&amp;A, 36, 189-231; Kennicutt, R. C. &amp; Evans, N. J. (2012), ARA&amp;A, 50, 531.</p>
+  </details>
+  <details>
+  <summary><h3>C. Koreksi Ekstingsi Debu Internal (Hukum Calzetti / Cardelli) dan Efek Inklinasi</h3></summary>
+  <p><strong>Brief:</strong> Menguraikan bagaimana debu antarbintang di dalam piringan spiral mengaburkan cahaya biru dan mendistorsi warna serta klasifikasi visual.</p>
+  <h4>Tujuan</h4><p>Pembaca mampu menerapkan metode Balmer decrement (Hα/Hβ) untuk menghitung ekstingsi A_V dan menjelaskan efek inklinasi pada warna spiral.</p>
+  <h4>Poin bahasan</h4><p>Hukum redaman debu Milky Way (Cardelli et al. 1989, R_V = 3,1) vs galaksi starburst (Calzetti et al. 2000, R_V = 4,05); metode Balmer decrement (rasio intrinsik Case B Hα/Hβ = 2,86 untuk T = 10^4 K); pengaruh ketebalan optik debu pada galaksi spiral edge-on (membuat warna B-V lebih merah ~0,2-0,4 mag sehingga menggeser galaksi ke Green Valley/Red Sequence).</p>
+  <h4>Definisi &amp; notasi</h4><p>E(B - V) = A_V / R_V; rasio Hα/Hβ teramati vs intrinsik 2,86; A_Hα ≈ 2,53 E(B - V) untuk hukum Cardelli.</p>
+  <h4>Rumus &amp; prosedur</h4><p>Ukur rasio fluks Hα/Hβ; hitung ekses warna E(B - V) = 1,97 log10[(Hα/Hβ)_obs / 2,86] (pendekatan Calzetti); hitung koreksi A_V dan A_Hα lalu pulihkan luminositas intrinsik L_int = L_obs × 10^(0,4 A_λ).</p>
+  <h4>Contoh &amp; latihan</h4><p>Contoh: Jika rasio Hα/Hβ teramati pada daerah H II adalah 4,0, maka dengan aproksimasi Calzetti E(B - V) = 1,97 log10(4,0 / 2,86) = 1,97 × 0,146 ≈ 0,287 mag, sehingga A_V ≈ 4,05 × 0,287 ≈ 1,16 mag. Latihan: Mengapa spiral edge-on seperti NGC 4565 memperlihatkan jalur debu gelap membelah tengah piringan?</p>
+  <h4>Batas Cakupan</h4><p>Tidak membahas detail komposisi kimia butiran silikat dan grafit debu antarbintang (milik Buku 29).</p>
+  <h4>Keterkaitan</h4><p>Menjelaskan bias debu pada warna (Bab 11A) dan pentingnya pengamatan inframerah dekat di Bab 5B serta Bab 16A.</p>
+  <h4>Kesalahan umum</h4><p>Menyamakan warna merah intrinsik populasi bintang tua dengan warna merah akibat ekstingsi debu piringan miring.</p>
+  <p><strong>Sumber:</strong> Cardelli, J. A. et al. (1989), ApJ, 345, 245; Calzetti, D. et al. (2000), ApJ, 533, 682.</p>
+  </details>
+  <details>
+  <summary><h3>D. Emisi Inframerah Jauh (FIR), PAH, dan Rasio Debu-terhadap-Gas</h3></summary>
+  <p><strong>Brief:</strong> Menguraikan jejak emisi debu hangat dan molekul hidrokarbon aromatik polisiklik (PAH) sebagai indikator morfologi tak tampak di optik.</p>
+  <h4>Tujuan</h4><p>Pembaca mampu membedakan kontribusi emisi termal debu (FIR) dan pita PAH (3,3-11,3 μm) pada galaksi E/S0 vs spiral/starburst.</p>
+  <h4>Poin bahasan</h4><p>Energi UV bintang muda diserap debu lalu dipancarkan ulang sebagai emisi termal abu-abu di FIR (puncak ~60-160 μm); fitur emisi mid-IR PAH (6,2; 7,7; 8,6; 11,3 μm) yang kuat pada piringan spiral kaya gas/logam namun lemah pada eliptikal miskin gas dan galaksi kerdil miskin logam; korelasi rasio debu-terhadap-gas (D/G) dengan metalitas.</p>
+  <h4>Definisi &amp; notasi</h4><p>Emisi termal FIR (λ ≈ 40-500 μm); pita PAH; rasio debu-terhadap-gas M_dust / M_gas (sekitar ~0,01 pada metalitas Matahari).</p>
+  <h4>Rumus &amp; prosedur</h4><p>Evaluasi kecerahan rasio L_FIR/L_B: sangat rendah pada eliptikal normal (<<0,1), moderat pada spiral normal (~0,1-1), dan ekstrem (>1-10) pada LIRG/ULIRG yang umumnya bermorfologi merger/terganggu.</p>
+  <h4>Contoh &amp; latihan</h4><p>Contoh: Galaksi ULIRG (L_IR > 10^12 L_⊙) hampir selalu menunjukkan morfologi terganggu/merger berat karena debu tebal menyelubungi ledakan pembentukan bintang di pusatnya. Latihan: Jelaskan mengapa fitur pita PAH 7,7 μm dapat hilang atau sangat lemah pada galaksi kerdil biru kompak (BCD) miskin logam.</p>
+  <h4>Batas Cakupan</h4><p>Tidak membahas detail model modifikasi blackbody untuk penentuan suhu debu tepat (milik Buku 29).</p>
+  <h4>Keterkaitan</h4><p>Melengkapi koreksi debu optik (Subbab 13C) dan menghubungkan fitur merger dengan emisi IR ekstrem.</p>
+  <h4>Kesalahan umum</h4><p>Menganggap absennya cahaya UV terang membuktikan galaksi tidak membentuk bintang; bintang muda bisa tersembunyi seluruhnya oleh debu dan bersinar terang di FIR.</p>
+  <p><strong>Sumber:</strong> Draine, B. T. et al. (2007), ApJ, 663, 866; Sanders, D. B. &amp; Mirabel, I. F. (1996), ARA&amp;A, 34, 749.</p>
+  </details>
+  <details>
+  <summary><h3>E. Diagram BPT dan Perbedaan Aktivitas Star-Forming vs LINER/AGN pada Tipe Awal vs Akhir</h3></summary>
+  <p><strong>Brief:</strong> Membedakan sumber ionisasi gas optik inti galaksi menggunakan diagram rasio garis emisi BPT dan hubungannya dengan kelas morfologi.</p>
+  <h4>Tujuan</h4><p>Pembaca mampu memetakan posisi galaksi pada diagram BPT ([O III]/Hβ vs [N II]/Hα) untuk memisahkan daerah H II, komposit, Seyfert, dan LINER.</p>
+  <h4>Poin bahasan</h4><p>Diagram Baldwin, Phillips &amp; Terlevich (1981): garis pemisah teoritis Kewley et al. (2001) dan empiris Kauffmann et al. (2003); keterkaitan morfologis: galaksi spiral akhir/irreguler dominan terletak di cabang star-forming (H II), sedangkan galaksi tipe awal (E/S0) dan spiral awal (Sa/Sb) yang terdeteksi garis emisi cenderung dominan berada di wilayah LINER atau Seyfert/LIER.</p>
+  <h4>Definisi &amp; notasi</h4><p>log([O III]λ5007 / Hβ); log([N II]λ6584 / Hα); cabang H II, komposit, Seyfert, dan LINER.</p>
+  <h4>Rumus &amp; prosedur</h4><p>Hitung logaritma kedua rasio garis emisi sempit (bebas kontaminasi bintang melalui pengurangan spektrum kontinu); plotkan pada diagram BPT dan tentukan posisi relatifnya terhadap garis batas Kewley (2001) dan Kauffmann (2003).</p>
+  <h4>Contoh &amp; latihan</h4><p>Contoh: Jika sebuah galaksi spiral Sc memiliki log([N II]/Hα) = -0,6 dan log([O III]/Hβ) = -0,1, ia berada kokoh di cabang star-forming (H II). Sebaliknya, nilai log([N II]/Hα) = +0,1 dan log([O III]/Hβ) = +0,2 menempatkannya di zona LINER (sering dijumpai pada E/S0/Sa). Latihan: Mengapa garis emisi ber-rasio LINER pada galaksi eliptikal pasif tidak selalu berasal dari lubang hitam supermasif aktif (AGN)?</p>
+  <h4>Batas Cakupan</h4><p>Tidak membahas detail fisika piringan akresi lubang hitam supermasif dan torus AGN (milik Buku 28).</p>
+  <h4>Keterkaitan</h4><p>Menutup Bab 13 dengan memverifikasi sumber emisi Hα sebelum mengaitkannya dengan SFR (Subbab 13B).</p>
+  <h4>Kesalahan umum</h4><p>Menganggap semua titik di atas garis Kewley otomatis merupakan quasar/AGN aktif; banyak galaksi ETG pasif menunjukkan emisi mirip LINER dari bintang pasca-AGB (LIER).</p>
+  <p><strong>Sumber:</strong> Baldwin, J. A. et al. (1981), PASP, 93, 5; Kewley, L. J. et al. (2001), ApJ, 556, 121; Kauffmann, G. et al. (2003), MNRAS, 346, 1055.</p>
+  </details>
+</details>
+
+<details>
+<summary><h2>Bab 14: Fungsi Luminositas Galaksi (Schechter 1976)</h2></summary>
+<p><strong>Catatan:</strong> Bab ini membahas bentuk analitik, makna fisis parameter, pengukuran observasional, dan pemisahan per tipe morfologi dari distribusi statistik luminositas galaksi.</p>
+  <details>
+  <summary><h3>A. Definisi dan Bentuk Analitik Fungsi Schechter Φ(L) dL serta Bentuk Magnitudo Φ(M) dM</h3></summary>
+  <p><strong>Brief:</strong> Menurunkan bentuk baku fungsi luminositas Schechter dan transformasi eksaknya ke ruang magnitudo mutlak.</p>
+  <h4>Tujuan</h4><p>Pembaca mampu menulis rumus Φ(L) dL dan Φ(M) dM secara konsisten beserta satuan kepadatan ruangnya.</p>
+  <h4>Poin bahasan</h4><p>Bentuk luminositas Schechter (1976): Φ(L) dL = φ* (L / L*)^α exp(-L / L*) d(L / L*); bentuk magnitudo menggunakan L/L* = 10^(-0,4(M - M*)) dan d(L/L*) = -0,4 ln(10) (L/L*) dM sehingga Φ(M) dM = 0,4 ln(10) φ* 10^(0,4(α+1)(M*-M)) exp(-10^(0,4(M*-M))) dM.</p>
+  <h4>Definisi &amp; notasi</h4><p>Φ(L) (Mpc^-3 L^-1); Φ(M) (Mpc^-3 mag^-1); φ* (normalisasi densitas, Mpc^-3); L* atau M* (luminositas/magnitudo karakteristik); α (kemiringan ujung redup).</p>
+  <h4>Rumus &amp; prosedur</h4><p>Konversikan parameter antara ruang luminositas dan magnitudo menggunakan 0,4 ln(10) ≈ 0,921; pastikan tanda eksponen α+1 dan urutan (M* - M) tepat sehingga peluruhan eksponensial tajam terjadi pada galaksi sangat terang (M < M*).</p>
+  <h4>Contoh &amp; latihan</h4><p>Contoh: Pada M = M*, nilai 10^(0,4(M*-M)) = 1, sehingga kepadatan Φ(M*) = 0,4 ln(10) φ* e^(-1) ≈ 0,339 φ*. Untuk φ* = 0,015 h^3 Mpc^-3, diperoleh Φ(M*) ≈ 5,08 × 10^(-3) h^3 Mpc^-3 mag^-1. Latihan: Tunjukkan bahwa apabila α < -1, jumlah total galaksi per satuan volume ∫_0^∞ Φ(L) dL akan divergen di ujung redup.</p>
+  <h4>Batas Cakupan</h4><p>Tidak membahas detail derivasi Press-Schechter untuk fungsi massa halo materi gelap kosmologis (milik buku kosmologi).</p>
+  <h4>Keterkaitan</h4><p>Menyiapkan dasar matematis untuk makna parameter (Subbab 14B) dan kontribusi per tipe morfologi (Subbab 14C).</p>
+  <h4>Kesalahan umum</h4><p>Lupa faktor 0,4 ln(10) ≈ 0,921 atau membalik tanda (M - M*) sehingga ujung terang justru meledak secara eksponensial.</p>
+  <p><strong>Sumber:</strong> Schechter, P. (1976), ApJ, 203, 297 (doi:10.1086/154079); Blanton, M. R. et al. (2003), ApJ, 592, 819.</p>
+  </details>
+  <details>
+  <summary><h3>B. Makna Fisik Parameter φ*, L* (atau M*), dan Kemiringan Ujung Redup α</h3></summary>
+  <p><strong>Brief:</strong> Menjelaskan peran masing-masing parameter Schechter serta nilai empiris lokal dari survei SDSS dan 2dFGRS.</p>
+  <h4>Tujuan</h4><p>Pembaca mampu menginterpretasikan nilai empiris φ*, M*, dan α serta menghitung kerapatan luminositas total j = ∫ L Φ(L) dL.</p>
+  <h4>Poin bahasan</h4><p>Nilai empiris pita r lokal (SDSS, Blanton et al. 2003, h = 1): φ* ≈ 1,49 × 10^(-2) h^3 Mpc^-3, M*_r - 5 log10 h ≈ -20,44, α ≈ -1,05; kerapatan luminositas total j = φ* L* Γ(α + 2) (berhingga selama α > -2); makna fisis pemotongan eksponensial di atas L* (kelangkaan galaksi sangat terang) dan kemiringan ujung redup α (kelimpahan galaksi kerdil).</p>
+  <h4>Definisi &amp; notasi</h4><p>h = H_0 / (100 km s^-1 Mpc^-1); Γ(α + 2); kerapatan luminositas total j (L_⊙ h Mpc^-3).</p>
+  <h4>Rumus &amp; prosedur</h4><p>Gunakan j = φ* L* Γ(α + 2) untuk menghitung total cahaya alam semesta lokal per Mpc^3; ubah M* ke L* menggunakan L*/L_⊙ = 10^(-0,4(M* - M_⊙)); perhatikan ketergantungan pada parameter h.</p>
+  <h4>Contoh &amp; latihan</h4><p>Contoh: Dengan α = -1,05, Γ(α + 2) = Γ(0,95) ≈ 1,032. Untuk φ* = 0,0149 h^3 Mpc^-3 dan M*_r = -20,44 (dengan M_⊙,r = 4,67, L*_r ≈ 1,11 × 10^10 h^-2 L_⊙), diperoleh j_r ≈ 0,0149 × 1,11 × 10^10 × 1,032 ≈ 1,7 × 10^8 h L_⊙ Mpc^-3. Latihan: Jika α berubah menjadi -1,30, apa dampak kualitatifnya terhadap fraksi cahaya yang berasal dari galaksi redup (L < 0,1 L*)?</p>
+  <h4>Batas Cakupan</h4><p>Tidak membahas pergeseran redshift L*(z) dan evolusi kosmik kepadatan bintang (milik Buku 27).</p>
+  <h4>Keterkaitan</h4><p>Melanjutkan bentuk analitik (Subbab 14A) menuju dekomposisi tipe morfologi pada Subbab 14C.</p>
+  <h4>Kesalahan umum</h4><p>Menganggap nilai M* = -20,44 berlaku untuk semua pita panjang gelombang; nilai M* berbeda beberapa magnitudo antara pita B, r, dan K.</p>
+  <p><strong>Sumber:</strong> Blanton, M. R. et al. (2003), ApJ, 592, 819; Norberg, P. et al. (2002), MNRAS, 336, 907.</p>
+  </details>
+  <details>
+  <summary><h3>C. Fungsi Luminositas Spesifik-Tipe (E/S0, Spiral, Irreguler) dan Kontribusi Densitas Cahaya Total</h3></summary>
+  <p><strong>Brief:</strong> Memecah fungsi luminositas global ke dalam kontribusi masing-masing kelas Hubble untuk menjelaskan siapa yang mendominasi di tiap magnitudo.</p>
+  <h4>Tujuan</h4><p>Pembaca mampu membandingkan bentuk fungsi luminositas E/S0, Spiral, dan Irreguler pada berbagai rentang luminositas.</p>
+  <h4>Poin bahasan</h4><p>Dekomposisi klasik (Binggeli et al. 1988; Madgwick et al. 2002; Nakamura et al. 2003): ujung sangat terang (M < M*) didominasi oleh galaksi E/S0 (dan sedikit spiral raksasa); rentang menengah (~M*) didominasi oleh spiral Sa-Sc; ujung redup (M > -17) didominasi oleh galaksi kerdil (dIrr/Im dan Sph/dE) sehingga α global merupakan penjumlahan berbagai kurva bertipe (E/S0 cenderung memiliki α datar/positif seperti -0,5 hingga -0,8, sementara Im/dIrr sangat curam α ≈ -1,3 hingga -1,6).</p>
+  <h4>Definisi &amp; notasi</h4><p>Φ_total(M) = Σ_tipe Φ_tipe(M); kemiringan spesifik tipe α_E, α_S, α_Irr.</p>
+  <h4>Rumus &amp; prosedur</h4><p>Tumpang-tindihkan kurva Schechter tiap kelas morfologi pada satu sumbu M; hitung fraksi jumlah N_tipe / N_total pada tiga titik (M* - 1, M*, dan M* + 3) untuk mengonfirmasi pergeseran dominasi.</p>
+  <h4>Contoh &amp; latihan</h4><p>Contoh: Dalam survei SDSS (Nakamura et al. 2003), kelas E/S0 menyumbang proporsi terbesar densitas cahaya pada luminositas sangat tinggi (M_r < -21,5), namun total cahaya terintegrasi di alam semesta lokal lebih banyak disumbang populasi spiral dan S0 menengah. Latihan: Mengapa fungsi luminositas gabungan seluruh galaksi sering kali tidak pas sempurna dengan satu kurva Schechter tunggal (memerlukan double Schechter)?</p>
+  <h4>Batas Cakupan</h4><p>Tidak membahas detail umpan balik supernova vs AGN yang membentuk kedua ujung fungsi Schechter (milik Buku 27).</p>
+  <h4>Keterkaitan</h4><p>Menghubungkan secara langsung distribusi kelas Hubble (Bab 2-6) dengan kerangka statistik Schechter (Subbab 14A-14B).</p>
+  <h4>Kesalahan umum</h4><p>Mengasumsikan bahwa kurva Schechter memiliki nilai α ≈ -1,1 yang seragam untuk semua tipe morfologi galaksi.</p>
+  <p><strong>Sumber:</strong> Binggeli, B. et al. (1988), ARA&amp;A, 26, 509; Madgwick, D. S. et al. (2002), MNRAS, 333, 133; Nakamura, O. et al. (2003), AJ, 125, 1682.</p>
+  </details>
+  <details>
+  <summary><h3>D. Metode Pengukuran Observasional: Koreksi Malmquist Bias, 1/V_max, dan SWML</h3></summary>
+  <p><strong>Brief:</strong> Menjelaskan bagaimana estimator statistik mengoreksi bias seleksi fluks saat membangun fungsi luminositas dari survei langit.</p>
+  <h4>Tujuan</h4><p>Pembaca mampu menerapkan metode bobot 1/V_max (Schmidt 1968) dan membedakannya dari estimator maksimum likelihood bertahap (SWML).</p>
+  <h4>Poin bahasan</h4><p>Bias Malmquist (galaksi terang terdeteksi hingga volume jauh lebih besar V_max ∝ L^(3/2) sehingga mendominasi hitungan mentah); estimator 1/V_max: Φ(M_k) ΔM = Σ (1 / V_max,i) untuk setiap galaksi di bin magnitudo M_k; kekurangan 1/V_max (rentan fluktuasi densitas struktur skala besar); estimator SWML (Efstathiou et al. 1988) yang tidak bergantung pada inhomogenitas densitas ruang.</p>
+  <h4>Definisi &amp; notasi</h4><p>V_max = (Ω / 3) d_max^3 (untuk jarak Euklides dekat); Ω (luas sudut survei dalam steradian); estimator Φ(M) = Σ (1 / V_max,i).</p>
+  <h4>Rumus &amp; prosedur</h4><p>Hitung jarak maksimum d_max = 10 × 10^((m_lim - M)/5) pc untuk tiap galaksi pada batas magnitudo survei m_lim; hitung volume V_max sesuai cakupan sudut Ω; jumlahkan 1/V_max di tiap bin M; cek apakah terdapat supergugus lokal yang mendistorsi hasil.</p>
+  <h4>Contoh &amp; latihan</h4><p>Contoh: Jika sebuah survei mencakup 1 steradian dengan batas m_lim = 17,0, galaksi dengan M = -18 memiliki d_max = 10^((17 + 18 + 5)/5) = 10^8 pc = 100 Mpc, sehingga V_max = (1/3)(100)^3 ≈ 3,33 × 10^5 Mpc^3 (bobotnya 1/V_max ≈ 3,0 × 10^(-6) Mpc^-3). Latihan: Bandingkan bobot 1/V_max antara galaksi M = -18 dan galaksi M = -20,5 pada survei yang sama.</p>
+  <h4>Batas Cakupan</h4><p>Tidak membahas detail penurunan iteratif matriks kovarians metode STY parametrik secara penuh.</p>
+  <h4>Keterkaitan</h4><p>Mengkuantifikasi secara eksak bias seleksi yang pertama kali disebut di Bab 6A.</p>
+  <h4>Kesalahan umum</h4><p>Memplot histogram mentah jumlah galaksi N(M) dari katalog terbatas-fluks lalu langsung menamakannya fungsi luminositas Φ(M).</p>
+  <p><strong>Sumber:</strong> Schmidt, M. (1968), ApJ, 151, 393; Efstathiou, G. et al. (1988), MNRAS, 232, 431.</p>
+  </details>
+  <details>
+  <summary><h3>E. Perbedaan Fungsi Luminositas pada Gugus Kaya vs Medan (Field) serta Fungsi Massa Bintang (SMF)</h3></summary>
+  <p><strong>Brief:</strong> Membandingkan bentuk fungsi luminositas antar-lingkungan dan konversinya menjadi fungsi massa bintang (SMF).</p>
+  <h4>Tujuan</h4><p>Pembaca mampu menjelaskan perbedaan M* dan α antara lingkungan gugus kaya dan medan serta perbedaan LF terhadap SMF.</p>
+  <h4>Poin bahasan</h4><p>Perbedaan LF lingkungan: gugus kaya (seperti Virgo/Coma) menunjukkan kelebihan galaksi sangat terang (cD/BCG) dan sering memiliki kemiringan ujung redup lebih curam (α ≈ -1,3 hingga -1,6 karena melimpahnya dE/Sph); fungsi massa bintang (SMF, Baldry et al. 2012) yang lebih baik dimodelkan oleh fungsi double Schechter karena kombinasi populasi biru (late-type) dan merah (early-type).</p>
+  <h4>Definisi &amp; notasi</h4><p>Double Schechter SMF: Φ(M_★) = e^(-M_★/M*) [φ*_1 (M_★/M*)^(α_1) + φ*_2 (M_★/M*)^(α_2)]; massa karakteristik M* ≈ 10^10,66 M_⊙.</p>
+  <h4>Rumus &amp; prosedur</h4><p>Bandingkan parameter α dan keberadaan bump ujung terang antara katalog gugus dan katalog medan; gunakan M_★/L dari Bab 12E untuk memetakan LF menjadi SMF.</p>
+  <h4>Contoh &amp; latihan</h4><p>Contoh: Dalam survei GAMA (Baldry et al. 2012), SMF lokal menunjukkan patahan jelas di sekitar M_★ ≈ 10^10,6 M_⊙ di mana komponen pasif (dominan ETG) mulai mengungguli komponen pembentuk bintang (dominan LTG). Latihan: Mengapa fungsi massa bintang (SMF) lebih bersifat fundamental secara astrofisika daripada fungsi luminositas pita B?</p>
+  <h4>Batas Cakupan</h4><p>Tidak membahas detail ketidaksesuaian ujung redup SMF terhadap fungsi massa halo (missing satellites problem) (milik Buku 27).</p>
+  <h4>Keterkaitan</h4><p>Menutup Bab 14 dengan menjadi jembatan alami ke pengaruh lingkungan gugus di Bab 15.</p>
+  <h4>Kesalahan umum</h4><p>Mengira rasio M_★/L konstan sehingga bentuk kurva SMF selalu identik secara eksak dengan kurva LF pita B.</p>
+  <p><strong>Sumber:</strong> Baldry, I. K. et al. (2012), MNRAS, 421, 621; Blanton, M. R. &amp; Moustakas, J. (2009), ARA&amp;A, 47, 159.</p>
+  </details>
+</details>
+
+<details>
+<summary><h2>Bab 15: Lingkungan Galaksi dan Relasi Morfologi-Densitas</h2></summary>
+<p><strong>Catatan:</strong> Bab ini membedah hubungan kuat antara proporsi kelas morfologi galaksi dan kepadatan lingkungan lokalnya dari medan kosong hingga inti gugus kaya.</p>
+  <details>
+  <summary><h3>A. Relasi Morfologi-Densitas Dressler (1980) pada 55 Gugus Kaya</h3></summary>
+  <p><strong>Brief:</strong> Menguraikan studi pionir Alan Dressler pada 55 gugus galaksi kaya yang menetapkan keterkaitan logaritmik antara tipe Hubble dan densitas proyeksi lokal.</p>
+  <h4>Tujuan</h4><p>Pembaca mampu menafsirkan grafik fraksi E, S0, dan S+Irr terhadap kepadatan proyeksi galaksi Σ_10 dan menyatakan tren utamanya.</p>
+  <h4>Poin bahasan</h4><p>Studi Dressler (1980) atas ~6.000 galaksi di 55 gugus kaya: menggunakan densitas proyeksi 10 tetangga terdekat (Σ_10, satuan galaksi Mpc^-2); hasil fundamental: seiring meningkatnya log Σ_10 dari ~0 ke ~2,5, fraksi spiral+irreguler turun drastis dari ~60-70% menjadi <15%, sementara fraksi S0 naik dari ~25% ke ~45-50% dan fraksi eliptikal naik dari ~10% ke ~40%.</p>
+  <h4>Definisi &amp; notasi</h4><p>Kepadatan proyeksi lokal Σ_N = N / (π r_N^2) (galaksi Mpc^-2, biasanya N = 10 atau N = 5); fraksi morfologi f_E, f_S0, f_Sp.</p>
+  <h4>Rumus &amp; prosedur</h4><p>Hitung jarak proyeksi r_10 menuju tetangga ke-10 yang lebih terang dari batas magnitudo mutlak seragam; hitung Σ_10 = 10 / (π r_10^2); kelompokkan sampel ke bin log Σ_10 dan hitung fraksi f_E, f_S0, f_Sp beserta galat binomialnya.</p>
+  <h4>Contoh &amp; latihan</h4><p>Contoh: Jika tetangga ke-10 suatu galaksi di dalam gugus berada pada jarak proyeksi r_10 = 0,25 Mpc, maka kepadatan proyeksinya adalah Σ_10 = 10 / (π × 0,0625) ≈ 50,9 galaksi Mpc^-2 (log Σ_10 ≈ 1,71), yang berada pada rezim inti gugus padat dominan E/S0. Latihan: Hitung nilai Σ_10 jika r_10 = 1,5 Mpc dan perkirakan tipe morfologi dominannya.</p>
+  <h4>Batas Cakupan</h4><p>Tidak membahas detail mekanisme transformasi fisik seperti pelecehan gravitasi (galaxy harassment) atau ram-pressure (milik Buku 27).</p>
+  <h4>Keterkaitan</h4><p>Menjadi tolok ukur klasik lingkungan sebelum diperluas ke medan (Subbab 15B) dan kinematika (Subbab 15C).</p>
+  <h4>Kesalahan umum</h4><p>Menyimpulkan bahwa relasi Dressler berarti galaksi spiral sama sekali tidak dapat ditemukan di gugus kaya; spiral masih ada namun proporsinya rendah.</p>
+  <p><strong>Sumber:</strong> Dressler, A. (1980), ApJ, 236, 351 (doi:10.1086/157753); Dressler, A. (1984), ARA&amp;A, 22, 185.</p>
+  </details>
+  <details>
+  <summary><h3>B. Perpanjangan Relasi ke Lingkungan Medan dan Grup (Postman &amp; Geller 1984)</h3></summary>
+  <p><strong>Brief:</strong> Memperluas relasi Dressler melampaui gugus kaya hingga melintasi 5-6 orde besaran kepadatan ruang (dari field ke inti gugus).</p>
+  <h4>Tujuan</h4><p>Pembaca mampu menjelaskan sifat kontinu dan lambat (logaritmik) relasi morfologi-densitas dari lingkungan terisolasi hingga gugus padat.</p>
+  <h4>Poin bahasan</h4><p>Studi Postman &amp; Geller (1984): membuktikan relasi tetap berlaku secara kontinu pada densitas ruang tiga dimensi ρ (galaksi Mpc^-3) hingga lingkungan medan sangat jarang; di daerah medan rendah, 80-90% galaksi terang adalah spiral/irreguler dan hanya ~10-20% berupa E/S0; di inti gugus padat, proporsinya terbalik (~80-90% E/S0).</p>
+  <h4>Definisi &amp; notasi</h4><p>Kepadatan ruang 3D ρ (galaksi Mpc^-3); perbedaan lingkungan medan (field), grup kecil (group), dan gugus kaya (rich cluster).</p>
+  <h4>Rumus &amp; prosedur</h4><p>Bandingkan definisi densitas proyeksi 2D (Σ_10, rentan kontaminasi proyeksi latar) dengan densitas 3D (ρ, memerlukan data redshift untuk membuang objek non-anggota).</p>
+  <h4>Contoh &amp; latihan</h4><p>Contoh: Grup Lokal (seperti Bima Sakti dan M31) memiliki kepadatan ruang rendah dan didominasi galaksi spiral serta irreguler, selaras dengan tren medan Postman &amp; Geller. Latihan: Mengapa relasi morfologi-densitas lebih kuat muncul di grup kecil saat memakai densitas lokal ρ dibanding sekadar menghitung massa total grup?</p>
+  <h4>Batas Cakupan</h4><p>Tidak membahas detail struktur jejaring kosmik (filamen, void, dinding) pada skala ratusan Mpc (milik buku kosmologi).</p>
+  <h4>Keterkaitan</h4><p>Melengkapi Dressler 1980 (Subbab 15A) dan memberi dasar pemisahan E/S0 medan vs gugus pada Subbab 15D.</p>
+  <h4>Kesalahan umum</h4><p>Menganggap relasi morfologi-densitas hanya terjadi akibat kondisi ekstrem di gugus kaya saja.</p>
+  <p><strong>Sumber:</strong> Postman, M. &amp; Geller, M. J. (1984), ApJ, 281, 95; Bhavsar, S. P. (1981), ApJ, 246, L5.</p>
+  </details>
+  <details>
+  <summary><h3>C. Relasi Morfologi-Densitas Kinematis (Fast vs Slow Rotator, Cappellari et al. 2011)</h3></summary>
+  <p><strong>Brief:</strong> Memperbarui relasi Dressler klasik dengan mengganti klasifikasi visual E/S0 menjadi dikotomi kinematis fast/slow rotator.</p>
+  <h4>Tujuan</h4><p>Pembaca mampu menjelaskan perubahan drastis penafsiran relasi Dressler ketika dilihat melalui parameter λ_Re dari ATLAS3D.</p>
+  <h4>Poin bahasan</h4><p>Temuan kunci Cappellari et al. (2011, ATLAS3D VII): banyak galaksi yang secara visual dilabeli 'E' sebenarnya adalah fast rotators (serupa S0 miring face-on); saat memakai pemisahan kinematis, fraksi slow rotators tetap sangat rendah (~10-15%) hampir di semua kepadatan kecuali melonjak tajam hanya di inti gugus paling padat (contoh Gugus Virgo pusat), sedangkan transisi utama di densitas menengah justru terjadi dari spiral menuju fast-rotator ETG.</p>
+  <h4>Definisi &amp; notasi</h4><p>Fraksi slow rotator f_SR; fraksi fast rotator f_FR; kepadatan proyeksi lokal Σ_3 (ATLAS3D).</p>
+  <h4>Rumus &amp; prosedur</h4><p>Ganti klasifikasi visual (E vs S0 vs Sp) menjadi tiga kelas kinematis-morfologis (SR vs FR vs Sp); evaluasi apakah kurva kenaikan E visual sebenarnya menyembunyikan kontaminasi fast rotator yang tampak bulat.</p>
+  <h4>Contoh &amp; latihan</h4><p>Contoh: Di lingkungan gugus padat (log Σ_3 > 2,5 Mpc^-2), fraksi spiral anjlok, namun mayoritas galaksi penggantinya adalah fast rotator (terkait erat dengan piringan S0) sementara slow rotator sejati tetap terkonsentrasi di puncak kepadatan lokal. Latihan: Jelaskan mengapa penemuan ini memperkuat model urutan paralel (Bab 3A) daripada jembatan E-ke-S klasik.</p>
+  <h4>Batas Cakupan</h4><p>Tidak membahas mekanisme penggabungan berulang yang meningkatkan fraksi slow rotator di inti gugus (milik Buku 27).</p>
+  <h4>Keterkaitan</h4><p>Menyatukan secara langsung kinematika ATLAS3D (Bab 10C-10E) dengan lingkungan gugus (Subbab 15A).</p>
+  <h4>Kesalahan umum</h4><p>Menyangka semua 40% galaksi 'eliptikal' di inti gugus kaya Dressler merupakan slow rotator bulat triaksial.</p>
+  <p><strong>Sumber:</strong> Cappellari, M. et al. (2011), MNRAS, 416, 1680 (doi:10.1111/j.1365-2966.2011.18600.x).</p>
+  </details>
+  <details>
+  <summary><h3>D. Perbedaan Sifat Fotometrik E/S0 Gugus vs E/S0 Terisolasi (Field)</h3></summary>
+  <p><strong>Brief:</strong> Membandingkan detail halus morfologi, tanda interaksi, warna, dan rasio gas antara galaksi tipe awal di gugus dan yang terisolasi.</p>
+  <h4>Tujuan</h4><p>Pembaca mampu mengenali perbedaan tanda fotometrik halus (seperti cangkang tipis, pita debu, dan warna biru sisa) antara ETG terisolasi dan ETG gugus.</p>
+  <h4>Poin bahasan</h4><p>Observasi perbandingan lingkungan: eliptikal terisolasi (field E) lebih sering menyimpan jejak pembentukan bintang muda residu, warna sedikit lebih biru pada massa sama, pita debu/gas H I lebih sering terdeteksi, serta fitur pasang surut/cangkang (shells) yang lebih awet; sementara ETG gugus kaya cenderung lebih homogen merah tua dan dapat berkembang menjadi cD di inti.</p>
+  <h4>Definisi &amp; notasi</h4><p>Fitur residu (shells, dust lanes); warna intrinsik; deteksi gas H I pada ETG.</p>
+  <h4>Rumus &amp; prosedur</h4><p>Bandingkan dua sampel ETG bermassa bintang setara (misal 10^10,5 < M_★ < 10^11 M_⊙) di lingkungan kontras (gugus vs terisolasi); evaluasi fraksi objek dengan warna biru residu dan jejak gangguan.</p>
+  <h4>Contoh &amp; latihan</h4><p>Contoh: Eliptikal terisolasi seperti NGC 5018 memperlihatkan selubung cangkang luas dan jalur debu kontras akibat fusi baru-baru ini, hal yang lebih cepat terlucuti oleh pasang surut di inti gugus kaya. Latihan: Sebutkan dua sifat yang harus disamakan (controlled) ketika membandingkan morfologi ETG gugus vs lapangan.</p>
+  <h4>Batas Cakupan</h4><p>Tidak membahas detail teori downsizing yang menggeser usia populasi ETG (milik Buku 27).</p>
+  <h4>Keterkaitan</h4><p>Melengkapi profil cD (Bab 7) dan nuansa perbedaan relasi lingkungan (Subbab 15A-15B).</p>
+  <h4>Kesalahan umum</h4><p>Menganggap sifat fisis galaksi E sepenuhnya bebas dari pengaruh lingkungan lokal.</p>
+  <p><strong>Sumber:</strong> Thomas, D. et al. (2005), ApJ, 621, 673; Colbert, J. W. et al. (2001), AJ, 121, 808.</p>
+  </details>
+  <details>
+  <summary><h3>E. Bias Seleksi Lingkungan dalam Sampel Klasifikasi Lokal</h3></summary>
+  <p><strong>Brief:</strong> Menganalisis bagaimana dominasi struktur lokal (seperti Supergugus Virgo) memengaruhi statistik klasifikasi katalog lokal.</p>
+  <h4>Tujuan</h4><p>Pembaca mampu mengenali potensi bias lingkungan dalam katalog lokal dan merancang strategi pengambilan sampel berimbang.</p>
+  <h4>Poin bahasan</h4><p>Posisi Bima Sakti di pinggiran Supergugus Virgo (Laniakea): katalog sangat terang/dekat dipengaruhi kepadatan berlebih gugus Virgo dan Grup Lokal; efek bias morfologi-densitas membuat perbandingan antar-katalog harus mencantumkan definisi volume dan kepadatan lingkungan; korelasi tersembunyi antara massa galaksi dan densitas lingkungan (efek kovariat).</p>
+  <h4>Definisi &amp; notasi</h4><p>Covariate confounding (massa M_★ vs densitas Σ); sampel terbatas-volume (volume-limited).</p>
+  <h4>Rumus &amp; prosedur</h4><p>Lakukan pencocokan massa bintang (mass-matching) saat menguji apakah lingkungan memengaruhi morfologi; pastikan tidak membandingkan galaksi gugus terang (M_r < -21) dengan sampel medan redup.</p>
+  <h4>Contoh &amp; latihan</h4><p>Contoh: Jika sampel gugus memiliki rata-rata massa bintang tiga kali lebih tinggi dari sampel medan, kenaikan fraksi ETG yang diamati merupakan gabungan efek massa dan efek lingkungan, sehingga harus dipisahkan melalui bin massa tetap. Latihan: Jelaskan mengapa survei satu gugus saja (seperti hanya Virgo) tidak cukup untuk merepresentasikan rasio global E/S0/S di alam semesta.</p>
+  <h4>Batas Cakupan</h4><p>Tidak membahas statistik fungsi korelasi dua titik ξ(r) galaksi skala besar (milik buku kosmologi).</p>
+  <h4>Keterkaitan</h4><p>Menutup Bab 15 dan menjadi pengingat metodologis sebelum membahas efek jarak/redshift pada Bab 16.</p>
+  <h4>Kesalahan umum</h4><p>Mengambil rasio E:S0:S dari katalog gugus Virgo lalu menjadikannya angka baku bagi seluruh populasi galaksi lokal.</p>
+  <p><strong>Sumber:</strong> Dressler, A. (1980), ApJ, 236, 351; Bamford, S. P. et al. (2009), MNRAS, 393, 1324.</p>
+  </details>
+</details>
+
+<details>
+<summary><h2>Bab 16: Efek Panjang Gelombang, Redshift, dan K-Correction pada Klasifikasi</h2></summary>
+<p><strong>Catatan:</strong> Bab ini mengevaluasi bagaimana penampakan suatu galaksi berubah secara dramatis ketika diamati pada pita panjang gelombang berbeda atau pada jarak kosmologis tinggi.</p>
+  <details>
+  <summary><h3>A. Pergeseran Morfologis (Morphological K-correction) dari UV ke Optik dan NIR</h3></summary>
+  <p><strong>Brief:</strong> Menjelaskan perubahan struktur tampak galaksi yang sama ketika berpindah pita observasi dari ultraviolet rest-frame ke inframerah dekat.</p>
+  <h4>Tujuan</h4><p>Pembaca mampu memprediksi perubahan kelas morfologi tampak suatu galaksi akibat efek morphological K-correction pada pergeseran pita.</p>
+  <h4>Poin bahasan</h4><p>Penyebab fisis: pita UV menyorot bintang muda panas O/B (menonjolkan gumpalan H II dan lengan spiral luar, melemahkan bulge); pita optik menampilkan campuran seimbang; pita NIR (J/H/K/3,6 μm) menembus debu dan menyorot massa bintang tua (menonjolkan bulge dan batang, melemahkan knot spiral); akibatnya galaksi spiral awal pada z ≈ 1 yang diamati di optik (rest-frame UV) dapat tampak keliru seperti galaksi irreguler.</p>
+  <h4>Definisi &amp; notasi</h4><p>Morphological K-correction; λ_rest = λ_obs / (1 + z); pita UV rest-frame (< 3000 Å) vs optik rest-frame (~5000 Å).</p>
+  <h4>Rumus &amp; prosedur</h4><p>Hitung panjang gelombang rest-frame yang sesungguhnya masuk ke filter teleskop pada redshift z menggunakan λ_rest = λ_obs / (1 + z); pastikan perbandingan morfologi lintas redshift dilakukan pada λ_rest yang seragam.</p>
+  <h4>Contoh &amp; latihan</h4><p>Contoh: Jika sebuah galaksi pada z = 1,5 diamati menggunakan filter pita V optik (λ_obs ≈ 5500 Å), maka panjang gelombang rest-frame yang tertangkap adalah λ_rest = 5500 / 2,5 = 2200 Å (ultraviolet jauh!). Spiral normal pun akan tampak terpecah-pecah seperti irreguler di citra tersebut. Latihan: Tentukan filter pengamatan yang dibutuhkan untuk melihat cahaya pita r rest-frame (λ_rest ≈ 6200 Å) bagi galaksi pada z = 2,0.</p>
+  <h4>Batas Cakupan</h4><p>Tidak membahas detail penurunan K-correction fotometrik total untuk magnitudo (milik buku kosmologi observasional).</p>
+  <h4>Keterkaitan</h4><p>Menghubungkan sebaran populasi bintang (Bab 12C) dan fraksi batang NIR (Bab 5B) langsung dengan tantangan survei z tinggi.</p>
+  <h4>Kesalahan umum</h4><p>Membandingkan klasifikasi visual galaksi z = 1 di filter pita I optik (rest-frame UV/B) langsung terhadap galaksi z = 0 di pita I (rest-frame merah).</p>
+  <p><strong>Sumber:</strong> Papovich, C. et al. (2003), ApJ, 598, 827; Kuchinski, L. E. et al. (2000), ApJS, 131, 441.</p>
+  </details>
+  <details>
+  <summary><h3>B. Peredupan Kecerahan Permukaan Tolman (1+z)^(-4) dan Visibilitas Fitur Redup</h3></summary>
+  <p><strong>Brief:</strong> Menganalisis dampak praktis peredupan kosmologis terhadap hilangnya piringan luar, lengan samar, dan fitur pasang surut pada galaksi jauh.</p>
+  <h4>Tujuan</h4><p>Pembaca mampu menghitung kehilangan kecerahan permukaan akibat redshift dan menilai visibilitas lengan spiral atau selubung cD pada z > 0,5.</p>
+  <h4>Poin bahasan</h4><p>Penggabungan efek Tolman bolometrik Δμ = 10 log10(1 + z) (diperkenalkan di Bab 8A) dengan batas deteksi derau langit inframerah/optik; konsekuensi selektif: hanya inti/gumpalan ber-kecerahan permukaan tinggi yang tetap terlihat di atas batas derau, sementara piringan eksponensial luar, lengan tipis, dan tidal tails tenggelam di dalam derau latar.</p>
+  <h4>Definisi &amp; notasi</h4><p>Δμ_Tolman = 10 log10(1 + z) mag arcsec^-2; batas deteksi kecerahan permukaan μ_lim (mag arcsec^-2).</p>
+  <h4>Rumus &amp; prosedur</h4><p>Tambahkan Δμ_Tolman ke nilai μ lokal suatu fitur; bandingkan dengan batas kedalaman citra survei μ_lim; nyatakan batas jarak/redshift di mana fitur tersebut tak lagi terdeteksi.</p>
+  <h4>Contoh &amp; latihan</h4><p>Contoh: Ekor pasang surut (tidal tail) dengan μ = 25,0 mag arcsec^-2 pada z = 0 akan mengalami peredupan Tolman sebesar 10 log10(1 + 1,5) ≈ 3,98 mag pada z = 1,5 sehingga menjadi μ ≈ 28,98 mag arcsec^-2 (tenggelam di bawah batas deteksi survei dangkal). Latihan: Hitung peredupan Tolman untuk galaksi pada z = 3,0.</p>
+  <h4>Batas Cakupan</h4><p>Tidak membahas evolusi luminositas instrinsik populasi bintang muda yang sebagian mengkompensasi peredupan Tolman pada z tinggi (milik Buku 27).</p>
+  <h4>Keterkaitan</h4><p>Menerapkan rumus Bab 8A secara operasional pada klasifikasi survei langit dalam.</p>
+  <h4>Kesalahan umum</h4><p>Menyimpulkan bahwa kelangkaan fitur pasang surut yang terlihat pada survei dangkal z = 1 membuktikan rendahnya laju merger di alam semesta awal.</p>
+  <p><strong>Sumber:</strong> Tolman, R. C. (1930), PNAS, 16, 511; Lotz, J. M. et al. (2006), ApJ, 636, 592.</p>
+  </details>
+  <details>
+  <summary><h3>C. Klasifikasi Galaksi pada High-Redshift (z > 1): Galaksi Clumpy vs Grand-Design</h3></summary>
+  <p><strong>Brief:</strong> Menguraikan taksonomi morfologis khas yang ditemukan survei HST/JWST pada masa puncak pembentukan bintang kosmik (z ~ 1-3).</p>
+  <h4>Tujuan</h4><p>Pembaca mampu membedakan kategori morfologi high-z seperti chain galaxies, clump-clusters, tadpoles, dan proto-disks dari urutan Hubble lokal.</p>
+  <h4>Poin bahasan</h4><p>Hasil survei medan dalam HST (HUDF, CANDELS): peningkatan drastis fraksi galaksi asimetris dan bergumpal (clumpy, chain, clump-cluster, tadpole) dibanding spiral grand-design teratur pada z > 1,5; diskusi pengaruh penurunan resolusi vs perubahan struktur fisik nyata (fraksi gas jauh lebih tinggi dan ketidakstabilan gravitasi lokal).</p>
+  <h4>Definisi &amp; notasi</h4><p>Chain galaxy, clump-cluster, tadpole galaxy; fraksi galaksi peculiar f_pec(z).</p>
+  <h4>Rumus &amp; prosedur</h4><p>Gunakan simulasi pemburukan citra (redshifting lokal ke z target) untuk memisahkan mana perubahan morfologi yang murni artefak PSF/SNR dan mana yang nyata secara fisik.</p>
+  <h4>Contoh &amp; latihan</h4><p>Contoh: Sebuah galaksi tadpole memperlihatkan satu gumpalan kepala sangat terang disertai ekor memanjang yang tampak pada pita optik rest-frame di z ≈ 2. Latihan: Mengapa penamaan morfologi HST seperti 'chain galaxy' mungkin merepresentasikan piringan clumpy yang dilihat hampir edge-on?</p>
+  <h4>Batas Cakupan</h4><p>Tidak membahas detail fragmentasi instabilitas Toomre Q < 1 pada piringan kaya gas z = 2 (milik Buku 27).</p>
+  <h4>Keterkaitan</h4><p>Melengkapi batas parameter non-parametrik (Bab 9D) dan efek K-correction (Subbab 16A).</p>
+  <h4>Kesalahan umum</h4><p>Mencoba memaksakan label Sa/Sb/Sc secara ketat pada semua galaksi clumpy tak teratur di z = 2.</p>
+  <p><strong>Sumber:</strong> Elmegreen, D. M. et al. (2005), ApJ, 631, 85; Conselice, C. J. et al. (2008), MNRAS, 386, 909.</p>
+  </details>
+  <details>
+  <summary><h3>D. Keterbatasan Urutan Hubble Klasik pada Era JWST (NIRCam Rest-Frame Optik/NIR)</h3></summary>
+  <p><strong>Brief:</strong> Mengevaluasi temuan revolusioner JWST yang menunjukkan populasi galaksi piringan (disk) dan batang (bar) muncul lebih awal dari dugaan era HST.</p>
+  <h4>Tujuan</h4><p>Pembaca mampu menjelaskan mengapa pengamatan JWST NIRCam (1-5 μm) mengubah proporsi galaksi piringan vs peculiar pada z > 1,5 dibanding HST.</p>
+  <h4>Poin bahasan</h4><p>Keunggulan JWST NIRCam: resolusi tinggi dan cakupan hingga ~4,4 μm yang mengintip cahaya rest-frame optik/NIR bahkan pada z = 3-6 (menghindari jebakan rest-frame UV HST); temuan Ferreira et al. (2022, 2023) dan Guo et al. (2023): fraksi piringan teratur jauh lebih tinggi dari perkiraan lama HST (mencapai ~40-50% pada z ~ 2-3), termasuk deteksi dini galaksi berbatang pada z > 2.</p>
+  <h4>Definisi &amp; notasi</h4><p>JWST NIRCam (filter F150W, F200W, F277W, F356W, F444W); fraksi disk f_disk(z); fraksi batang f_bar(z).</p>
+  <h4>Rumus &amp; prosedur</h4><p>Cocokkan redshift sumber dengan filter NIRCam yang menangkap rest-frame λ ≈ 0,8-1,6 μm; bandingkan peta morfologi F150W (lebih biru) dengan F444W (lebih merah) pada objek yang sama.</p>
+  <h4>Contoh &amp; latihan</h4><p>Contoh: Galaksi pada z = 2,5 yang tampak terpecah-pecah di filter pendek (HST/F814W, λ_rest ≈ 2300 Å) sering menampakkan piringan simetris rapi beserta bulge merah di filter JWST F444W (λ_rest ≈ 1,27 μm). Latihan: Hitung panjang gelombang rest-frame filter F356W (3,56 μm) untuk galaksi pada z = 3,0.</p>
+  <h4>Batas Cakupan</h4><p>Tidak membahas detail teknis optik cermin bersegmen JWST maupun kalibrasi instrumen NIRCam (milik buku instrumentasi).</p>
+  <h4>Keterkaitan</h4><p>Mengintegrasikan seluruh konsep efek panjang gelombang (Subbab 16A) ke frontera riset modern saat ini.</p>
+  <h4>Kesalahan umum</h4><p>Menganggap semua galaksi di z > 3 masih berupa gumpalan tak berbentuk akibat mengacu semata pada hasil lama era HST UV.</p>
+  <p><strong>Sumber:</strong> Ferreira, L. et al. (2022), ApJ, 938, L2; Ferreira, L. et al. (2023), ApJ, 955, 94; Guo, Y. et al. (2023), ApJ, 945, L10.</p>
+  </details>
+  <details>
+  <summary><h3>E. Kalibrasi Konsistensi Indeks Tahap T Lintas Panjang Gelombang</h3></summary>
+  <p><strong>Brief:</strong> Merumuskan protokol untuk menjaga konsistensi numerik tahap morfologi de Vaucouleurs T ketika membandingkan survei multi-pita.</p>
+  <h4>Tujuan</h4><p>Pembaca mampu menerapkan protokol penyesuaian sistematis indeks T dan melaporkan pita acuan pada tabel katalog morfologi.</p>
+  <h4>Poin bahasan</h4><p>Aturan pelaporan standar: selalu sertakan pita panjang gelombang rest-frame bersama label kelas atau nilai T (misal T_r, T_K, T_3.6μm); kecenderungan sistematis di mana galaksi yang tampak sebagai Sb/Sc di pita biru dapat bergeser setengah hingga satu tahap lebih awal (Sa/Sab) di pita NIR karena bulge lebih menonjol.</p>
+  <h4>Definisi &amp; notasi</h4><p>Indeks tahap T_λ; pergeseran sistematis ΔT = T_NIR - T_opt (umumnya negatif ~-0,5 hingga -1,0 tahap).</p>
+  <h4>Rumus &amp; prosedur</h4><p>Ambil subsampel kalibrasi yang diamati pada kedua pita; hitung rata-rata dan sebaran ΔT sebagai fungsi dari warna dan inklinasi; sertakan pita referensi secara eksplisit dalam metadata katalog.</p>
+  <h4>Contoh &amp; latihan</h4><p>Contoh: Jika galaksi spiral berdebu dinilai Sc (T = 5) pada citra pita B namun menampakkan bulge cukup besar dan lengan rapat di pita 3,6 μm sehingga dinilai Sb (T = 3), tercatat ΔT = -2 akibat pengaburan debu dan kontras bintang tua. Latihan: Susun spesifikasi kolom katalog untuk melaporkan klasifikasi morfologi multi-pita yang tidak ambigu.</p>
+  <h4>Batas Cakupan</h4><p>Tidak membahas metode transfer pembelajaran (transfer learning) antar-pita untuk jaringan saraf tiruan (dibahas umum di Bab 17C).</p>
+  <h4>Keterkaitan</h4><p>Menutup Bab 16 dan menyiapkan kerangka perbandingan katalog optik vs NIR pada Galaxy Zoo UKIDSS di Bab 17B.</p>
+  <h4>Kesalahan umum</h4><p>Menggabungkan nilai T dari citra pita B dan pita K ke dalam satu kolom tanpa menandai asal pita panjang gelombangnya.</p>
+  <p><strong>Sumber:</strong> Buta, R. J. et al. (2015), ApJS, 217, 32; Kelvin, L. S. et al. (2012), MNRAS, 421, 1007.</p>
+  </details>
+</details>
+
+<details>
+<summary><h2>Bab 17: Klasifikasi Skala Besar: Citizen Science dan Machine Learning</h2></summary>
+<p><strong>Catatan:</strong> Bab ini membahas revolusi metodologi klasifikasi jutaan galaksi melalui crowdsourcing sukarelawan (Galaxy Zoo) dan kecerdasan buatan (CNN/Zoobot).</p>
+  <details>
+  <summary><h3>A. Proyek Galaxy Zoo 1 &amp; 2 (Lintott et al. 2008; Willett et al. 2013): Pohon Keputusan dan Pembobotan Suara</h3></summary>
+  <p><strong>Brief:</strong> Menguraikan desain pohon keputusan klasifikasi visual massal dan pengolahan statistik suara sukarelawan pada Galaxy Zoo.</p>
+  <h4>Tujuan</h4><p>Pembaca mampu menghitung fraksi suara berbobot (vote fraction p_feature) dan menafsirkan ambang keandalan untuk klasifikasi Galaxy Zoo 2.</p>
+  <h4>Poin bahasan</h4><p>Arsitektur Galaxy Zoo 1 (memisahkan E vs S/CW/ACW/edge-on/merger untuk ~900.000 galaksi SDSS) dan Galaxy Zoo 2 (pohon keputusan bertingkat untuk 304.122 galaksi paling terang: kehalusan, disk edge-on, batang, lengan spiral, ketegasan bulge, dan anomali); pembobotan konsistensi pengguna (user weighting) dan koreksi bias jarak (debiasing).</p>
+  <h4>Definisi &amp; notasi</h4><p>Fraksi suara berbobot p_features, p_bar, p_spiral; ambang keandalan klasik p ≥ 0,8 untuk sampel murni (clean sample).</p>
+  <h4>Rumus &amp; prosedur</h4><p>Telusuri pohon keputusan dari atas ke bawah; hitung probabilitas bersyarat fitur (misal p_bar hanya bermakna jika p_features_or_disk × p_not_edge_on cukup tinggi); terapkan ambang konservatif (p ≥ 0,8) untuk sampel kemurnian tinggi.</p>
+  <h4>Contoh &amp; latihan</h4><p>Contoh: Jika 40 suara berbobot menilai galaksi sebagai non-edge-on disk, dan 28 di antaranya menjawab 'ya' ada batang, maka fraksi suara batang adalah p_bar = 28 / 40 = 0,70 (kandidat kuat berbatang). Latihan: Jelaskan mengapa pohon keputusan bertingkat diperlukan untuk mencegah sukarelawan menjawab pertanyaan tentang jumlah lengan spiral pada galaksi eliptikal halus.</p>
+  <h4>Batas Cakupan</h4><p>Tidak membahas detail teknis platform web antarmuka pengguna Zooniverse.</p>
+  <h4>Keterkaitan</h4><p>Menghubungkan survei SDSS (Bab 1F) dengan perluasan inframerah dekat di Subbab 17B dan pelatihan CNN di Subbab 17C.</p>
+  <h4>Kesalahan umum</h4><p>Mengambil nilai mentah fraksi suara p_bar tanpa mensyaratkan galaksi terlebih dahulu teridentifikasi sebagai disk face-on.</p>
+  <p><strong>Sumber:</strong> Lintott, C. J. et al. (2008), MNRAS, 389, 1179; Willett, K. W. et al. (2013), MNRAS, 435, 2835.</p>
+  </details>
+  <details>
+  <summary><h3>B. Galaxy Zoo UKIDSS (Masters et al. 2024): Perbandingan Morfologi Optik vs Inframerah Dekat</h3></summary>
+  <p><strong>Brief:</strong> Menganalisis katalog klasifikasi morfologi inframerah dekat skala besar untuk 71.052 galaksi dan perbedaannya terhadap optik GZ2.</p>
+  <h4>Tujuan</h4><p>Pembaca mampu menjelaskan desain sampel Galaxy Zoo UKIDSS dan menginterpretasikan perbedaan fraksi fitur (batang, bulge, lengan) antara optik dan NIR.</p>
+  <h4>Poin bahasan</h4><p>Sampel Galaxy Zoo UKIDSS (Masters et al. 2024): 71.052 galaksi yang juga berada dalam GZ2 (dipilih dari SDSS Main Galaxy Sample dengan m_r < 17 dan petroR90_r > 3 arcsec); pohon keputusan dan pembobotan identik dengan GZ2 guna memungkinkan perbandingan langsung optik (SDSS gri) vs inframerah dekat (UKIDSS); penekanan pada lebih sedikitnya efek debu dan sorotan struktur massa bintang tua.</p>
+  <h4>Definisi &amp; notasi</h4><p>UKIDSS LAS; sampel tumpang tindih 71.052 galaksi; perbandingan suara Δp = p_NIR - p_opt.</p>
+  <h4>Rumus &amp; prosedur</h4><p>Cocokkan objek lintas katalog dengan ID SDSS; bandingkan distribusi p_bar, p_smooth, dan p_spiral pada pita optik vs NIR; perhatikan apakah objek berdebu berubah dari 'irregular/featureless' ke 'smooth/barred'.</p>
+  <h4>Contoh &amp; latihan</h4><p>Contoh: Galaksi spiral yang sebagian lengannya tertutup pita debu optik sering memperlihatkan batang lebih tegas dan rasio bulge lebih dominan pada citra UKIDSS NIR. Latihan: Sebutkan satu keuntungan utama menggunakan pohon keputusan yang persis sama antara GZ2 dan GZ UKIDSS.</p>
+  <h4>Batas Cakupan</h4><p>Tidak membahas detail pengolahan citra mentah survei UKIDSS (milik buku astrofisika observasional).</p>
+  <h4>Keterkaitan</h4><p>Menjadi bukti modern skala besar atas prinsip morphological K-correction (Bab 16A) dan fraksi batang NIR (Bab 5B).</p>
+  <h4>Kesalahan umum</h4><p>Menganggap sampel GZ UKIDSS merupakan katalog independen seluruh langit tanpa menyadari asalnya merupakan irisan dari GZ2 SDSS.</p>
+  <p><strong>Sumber:</strong> Masters, K. L. et al. (2024), Galaxy Zoo: Morphologies based on UKIDSS NIR Imaging for 71,052 Galaxies (ORA Oxford / Zoobot dataset).</p>
+  </details>
+  <details>
+  <summary><h3>C. Pengenalan Pola Otomatis: Convolutional Neural Networks (CNN) dan Zoobot (Walmsley et al. 2023)</h3></summary>
+  <p><strong>Brief:</strong> Menguraikan peran pembelajaran mendalam (deep learning) dan model fondasi Zoobot dalam mengotomatiskan klasifikasi morfologi jutaan galaksi.</p>
+  <h4>Tujuan</h4><p>Pembaca mampu menjelaskan alur pelatihan CNN terawasi berbasis label Galaxy Zoo dan keunggulan model fondasi pretrained seperti Zoobot.</p>
+  <h4>Poin bahasan</h4><p>Alur kerja CNN untuk citra galaksi: lapisan konvolusi mengekstrak fitur lokal (gradien pusat, batang, lengkungan lengan), pooling mengurangi dimensi, dan lapisan akhir memprediksi distribusi probabilitas kelas atau fraksi suara; konsep Zoobot (Walmsley et al. 2023) yang dilatih di jutaan suara multi-kampanye Galaxy Zoo (termasuk GZ2 dan UKIDSS) sehingga mudah di-fine-tune pada survei baru (Euclid, Rubin/LSST, JWST) dengan data latih jauh lebih sedikit.</p>
+  <h4>Definisi &amp; notasi</h4><p>CNN; transfer learning / fine-tuning; prediksi distribusi Dirichlet-Multinomial untuk fraksi suara Galaxy Zoo.</p>
+  <h4>Rumus &amp; prosedur</h4><p>Bagi dataset menjadi train/validation/test bebas kebocoran objek duplikat; terapkan augmentasi data simetri rotasi acak (0°-360°) dan pencerminan karena orientasi langit bersifat sembarang; latih model lalu kalibrasi keluarannya.</p>
+  <h4>Contoh &amp; latihan</h4><p>Contoh: Dengan memanfaatkan representasi fitur yang sudah dipelajari Zoobot, tim survei baru dapat menyesuaikan model agar mengenali galaksi berbatang di JWST hanya dengan melabeli ulang beberapa ribu citra alih-alih ratusan ribu citra dari nol. Latihan: Jelaskan mengapa augmentasi rotasi acak 0°-360° dan pencerminan sangat sah dilakukan pada citra morfologi galaksi.</p>
+  <h4>Batas Cakupan</h4><p>Tidak membahas detail penurunan backpropagation dan arsitektur matematis tensor CNN (milik bidang ilmu komputer).</p>
+  <h4>Keterkaitan</h4><p>Melengkapi metrik non-parametrik (Bab 9E) dan bergantung langsung pada evaluasi kuantitatif di Subbab 17D.</p>
+  <h4>Kesalahan umum</h4><p>Menggunakan model CNN yang dilatih pada survei ber-PSF tajam lalu menerapkannya langsung ke survei ber-seeing buruk tanpa fine-tuning (domain shift).</p>
+  <p><strong>Sumber:</strong> Dieleman, S. et al. (2015), MNRAS, 450, 1441; Walmsley, M. et al. (2023), JOSS, 8, 5312; Walmsley, M. et al. (2022), MNRAS, 509, 3966.</p>
+  </details>
+  <details>
+  <summary><h3>D. Metrik Evaluasi Klasifikasi: Confusion Matrix, Precision-Recall, dan Kalibrasi Probabilitas</h3></summary>
+  <p><strong>Brief:</strong> Merumuskan alat evaluasi statistik baku untuk mengukur keandalan algoritma klasifikasi morfologi pada kelas yang tidak seimbang.</p>
+  <h4>Tujuan</h4><p>Pembaca mampu menghitung Precision, Recall, F1-score, dan membaca Confusion Matrix untuk evaluasi klasifikasi galaksi.</p>
+  <h4>Poin bahasan</h4><p>Definisi dari Confusion Matrix: True Positive (TP), False Positive (FP), False Negative (FN), True Negative (TN); Precision = TP / (TP + FP); Recall = TP / (TP + FN); F1-score = 2 × (Precision × Recall) / (Precision + Recall); mengapa akurasi mentah menyesatkan pada kelas langka (misalnya merger atau galaksi cincin yang hanya ~1-3% dari populasi).</p>
+  <h4>Definisi &amp; notasi</h4><p>TP, FP, FN, TN; Precision; Recall; F1-score; ROC-AUC dan kalibrasi probabilitas.</p>
+  <h4>Rumus &amp; prosedur</h4><p>Bangun Confusion Matrix dari data uji (test set) independen; hitung Precision dan Recall untuk tiap kelas morfologi secara terpisah (terutama kelas minoritas seperti SB atau Merger); sesuaikan ambang probabilitas sesuai kebutuhan sains (kemurnian tinggi vs kelengkapan tinggi).</p>
+  <h4>Contoh &amp; latihan</h4><p>Contoh: Dalam pencarian galaksi merger (200 objek dalam sampel 10.000), bila model menandai 160 objek sebagai merger dan 120 di antaranya benar (TP = 120, FP = 40, FN = 80), maka Precision = 120/160 = 0,75, Recall = 120/200 = 0,60, dan F1 = 2(0,75×0,60)/(0,75+0,60) ≈ 0,667. Latihan: Jelaskan mengapa model malas yang menebak 'bukan merger' untuk semua 10.000 galaksi tetap meraih akurasi 98% namun tidak berguna.</p>
+  <h4>Batas Cakupan</h4><p>Tidak membahas detail penurunan statistik uji hipotesis Bayesian tingkat lanjut (milik bidang statistika).</p>
+  <h4>Keterkaitan</h4><p>Menjadi gerbang verifikasi mutu bagi keluaran CNN/Zoobot (Subbab 17C) dan statmorph (Bab 9E).</p>
+  <h4>Kesalahan umum</h4><p>Hanya melaporkan satu angka akurasi global untuk memvalidasi algoritma klasifikasi pada kelas yang sangat tidak seimbang.</p>
+  <p><strong>Sumber:</strong> Huertas-Company, M. et al. (2015), ApJS, 221, 8; Walmsley, M. et al. (2022), MNRAS, 509, 3966.</p>
+  </details>
+  <details>
+  <summary><h3>E. Bias Kognitif Manusia, Bias Inklinasi (Edge-on vs Face-on), dan Label Noise</h3></summary>
+  <p><strong>Brief:</strong> Mengidentifikasi sumber ketidakpastian dan bias sistematis yang melekat pada pelabelan visual baik oleh pakar maupun sukarelawan.</p>
+  <h4>Tujuan</h4><p>Pembaca mampu mengenali bias inklinasi, bias resolusi/redshift, dan efek label noise serta merancang mitigasi praktisnya.</p>
+  <h4>Poin bahasan</h4><p>Sumber bias utama: (1) bias jarak/resolusi (galaksi spiral jauh tampak lebih halus sehingga cenderung salah dikelompokkan ke E); (2) bias inklinasi (sulit melihat lengan/batang pada i > 65° dan bias salah mengira piringan edge-on tipis sebagai batang); (3) label noise dan ketidakkonsistenan antar-pakar (kesepakatan E vs S >90%, namun Sa vs Sb atau E vs S0 sering hanya ~60-75%).</p>
+  <h4>Definisi &amp; notasi</h4><p>Koreksi debiasing terhadap redshift (Hart et al. 2016); statistik kesepakatan antar-penilai (inter-rater agreement).</p>
+  <h4>Rumus &amp; prosedur</h4><p>Gunakan sampel kontrol galaksi dekat yang di-redshift secara artifisial untuk mengestimasi probabilitas pergeseran kelas; batasi statistik fraksi batang dan kelas lengan spiral pada sampel mendekati face-on (rasio sumbu b/a > 0,5).</p>
+  <h4>Contoh &amp; latihan</h4><p>Contoh: Dalam studi fraksi batang optik, memasukkan galaksi miring (b/a < 0,5) secara sistematis menurunkan fraksi batang terukur karena geometri proyeksi menyamarkan batas batang dari piringan. Latihan: Sebutkan dua cara menguji tingkat konsistensi (label noise) seorang pengklasifikasi manusia atau kelompok sukarelawan.</p>
+  <h4>Batas Cakupan</h4><p>Tidak membahas aspek psikologi persepsi visual secara klinis.</p>
+  <h4>Keterkaitan</h4><p>Menutup Bab 17 dengan memberikan kehati-hatian metodologis sebelum masuk ke protokol terpadu di Bab 18.</p>
+  <h4>Kesalahan umum</h4><p>Menganggap label pakar tunggal sebagai kebenaran mutlak (ground truth 100%) tanpa batas ketidakpastian antar-penilai.</p>
+  <p><strong>Sumber:</strong> Hart, R. E. et al. (2016), MNRAS, 461, 3663; Nair, P. B. &amp; Abraham, R. G. (2010), ApJS, 186, 427.</p>
+  </details>
+</details>
+
+<details>
+<summary><h2>Bab 18: Protokol Klasifikasi Terpadu dan Studi Kasus Katalog Klasik</h2></summary>
+<p><strong>Catatan:</strong> Bab penutup ini merangkum seluruh kerangka buku menjadi satu alur kerja operasional terpadu serta mengaplikasikannya pada studi kasus galaksi ikonik dan format katalog baku.</p>
+  <details>
+  <summary><h3>A. Alur Kerja Klasifikasi Terpadu: Inspeksi Visual + Fotometri 2D + Non-Parametrik + Kinematika</h3></summary>
+  <p><strong>Brief:</strong> Menyusun prosedur operasional standar (SOP) berurutan untuk mengklasifikasikan galaksi secara akurat, reproduktif, dan bebas ambiguitas.</p>
+  <h4>Tujuan</h4><p>Pembaca mampu menjalankan alur kerja lima tahap klasifikasi dari pra-pemrosesan citra hingga penetapan label morfologi dan kinematis akhir.</p>
+  <h4>Poin bahasan</h4><p>Lima tahap terpadu: (1) kendali kualitas data (pita rest-frame, FWHM PSF, ⟨S/N⟩, masking bintang, pengurangan langit); (2) inspeksi visual awal untuk keluarga/fitur anomali (de Vaucouleurs &amp; Arp); (3) dekomposisi fotometri 2D (Sérsic/eksponensial/batang untuk n, B/T, R_e, a_4/a); (4) ekstraksi non-parametrik (CAS, Gini-M20, GMB); (5) verifikasi kinematika/gas (λ_Re, M_HI/L_B, warna) bila tersedia.</p>
+  <h4>Definisi &amp; notasi</h4><p>Checklist 5 tahap; label terpadu (Hubble, de Vaucouleurs T, B/T, n, GMB, status fast/slow rotator).</p>
+  <h4>Rumus &amp; prosedur</h4><p>Ikuti urutan tahap 1 sampai 5 tanpa melompati pemeriksaan kualitas PSF dan redshift; dokumentasikan ketidaksesuaian antar-indikator (misal fotometri bulat namun λ_Re tinggi) sebagai petunjuk penting orientasi atau struktur tersembunyi.</p>
+  <h4>Contoh &amp; latihan</h4><p>Contoh: Galaksi S0 face-on pada awalnya tampak seperti E0 di tahap 2, namun pada tahap 3 terungkap profil dua komponen (bulge+disk) dan pada tahap 5 terkonfirmasi sebagai fast rotator (λ_Re > 0,31 sqrt(ε_e)), sehingga label akhirnya adalah S0(face-on) alih-alih E0. Latihan: Terapkan 5 tahap ini secara tertulis untuk membedakan spiral anemic dari galaksi S0_3.</p>
+  <h4>Batas Cakupan</h4><p>Tidak mencakup pemodelan dinamika orbit 3D (Schwarzschild modeling) yang masuk ranah Buku 26.</p>
+  <h4>Keterkaitan</h4><p>Mengintegrasikan seluruh metode dari Bab 1 hingga Bab 17 menjadi satu prosedur siap pakai untuk studi kasus Subbab 18B-18D.</p>
+  <h4>Kesalahan umum</h4><p>Menetapkan klasifikasi final dari satu indikator tunggal (misalnya warna merah saja atau indeks Sérsic saja) tanpa pemeriksaan silang.</p>
+  <p><strong>Sumber:</strong> Sandage, A. (1961), The Hubble Atlas of Galaxies; Cappellari, M. et al. (2011), MNRAS, 416, 1680; Rodriguez-Gomez, V. et al. (2019), MNRAS, 483, 4140.</p>
+  </details>
+  <details>
+  <summary><h3>B. Studi Kasus Galaksi Elips dan cD: M87 (NGC 4486, E0/E+0-1 pec) dan NGC 6166 (cD)</h3></summary>
+  <p><strong>Brief:</strong> Menerapkan protokol klasifikasi pada dua sistem tipe awal ekstrem yang berdiam di inti gugus galaksi kaya (Virgo dan Abell 2199).</p>
+  <h4>Tujuan</h4><p>Pembaca mampu menguraikan perbedaan profil cahaya, inti, dan selubung antara eliptikal raksasa M87 dan galaksi cD klasik NGC 6166.</p>
+  <h4>Poin bahasan</h4><p>M87 (NGC 4486, E+0-1 pec / Arp 152, T ≈ -4): eliptikal raksasa inti datar (core), nyaris bulat (ε < 0,1), jet relativistik optik/radio, slow rotator pada ATLAS3D, profil luar sangat luas mendekati selubung difus; NGC 6166 (cD, Abell 2199): prototipe Yerkes cD dengan selubung difus ekstensif jauh melampaui profil R^(1/4), multi-inti dalam proyeksi, dan profil dispersi kecepatan meningkat menuju dispersi gugus.</p>
+  <h4>Definisi &amp; notasi</h4><p>M87 (NGC 4486); NGC 6166 (Abell 2199); profil core; selubung cD; status slow rotator.</p>
+  <h4>Rumus &amp; prosedur</h4><p>Bandingkan kedua objek berdasarkan lima parameter: (1) eliptisitas ε, (2) deviasi profil luar dari R^(1/4), (3) keberadaan multi-inti, (4) status kinematis (λ_Re), dan (5) fitur peculiar (jet vs selubung ICL).</p>
+  <h4>Contoh &amp; latihan</h4><p>Contoh: Meskipun keduanya sama-sama menempati dasar potensial gugus kaya, M87 menonjol karena fitur jet relativistik sepanjang ~1,5 kpc dalam proyeksi optik (sehingga berlabel 'pec' di RC3/Arp 152), sedangkan NGC 6166 menjadi tolok ukur kelebihan cahaya selubung cD luar di r > 50 kpc. Latihan: Mengapa M87 tetap mendapat label E0/E+0-1 meskipun memiliki profil sangat luas di luar 50 kpc?</p>
+  <h4>Batas Cakupan</h4><p>Tidak membahas detail fisika akselerasi partikel dalam jet relativistik M87 maupun bayangan lubang hitam EHT (milik Buku 28).</p>
+  <h4>Keterkaitan</h4><p>Menguji konsep Bab 2 (eliptikal/core), Bab 7 (cD/ICL), dan Bab 10C (slow rotator) pada objek nyata.</p>
+  <h4>Kesalahan umum</h4><p>Mengira status 'pec' pada M87 disebabkan tabrakan spiral berantakan; label peculiar berasal dari jet optik relativistiknya.</p>
+  <p><strong>Sumber:</strong> de Vaucouleurs, G. et al. (1991), RC3; Kormendy, J. et al. (2009), ApJS, 182, 216; Bender, R. et al. (2015), ApJ, 807, 56.</p>
+  </details>
+  <details>
+  <summary><h3>C. Studi Kasus Spiral Normal &amp; Berbatang: M51 (SA(s)bc), M81 (SA(s)ab), dan NGC 1300 (SB(rs)bc)</h3></summary>
+  <p><strong>Brief:</strong> Menerapkan protokol klasifikasi pada tiga galaksi spiral paling ikonik yang masing-masing mewakili arketipe grand-design dan spiral berbatang kuat.</p>
+  <h4>Tujuan</h4><p>Pembaca mampu menerjemahkan seluruh elemen notasi RC3 serta karakteristik B/T, pitch angle, dan kelas lengan dari M51, M81, dan NGC 1300.</p>
+  <h4>Poin bahasan</h4><p>M51 (NGC 5194, SA(s)bc pec, T = 4): grand-design AC 12 ekstrem tanpa batang, dua lengan terbuka terpicu interaksi pasang surut dengan pendamping NGC 5195 (I0 pec); M81 (NGC 3031, SA(s)ab, T = 2): spiral awal-menengah ber-bulge besar klasik, lengan rapat, warna inti kemerahan; NGC 1300 (SB(rs)bc, T = 4): prototipe spiral berbatang kuat dengan pseudo-ring dalam (rs) dan dua lengan spiral simetris dari ujung batang.</p>
+  <h4>Definisi &amp; notasi</h4><p>SA(s)bc (M51), SA(s)ab (M81), SB(rs)bc (NGC 1300); kelas lengan AC 12; indeks T = 2 dan T = 4.</p>
+  <h4>Rumus &amp; prosedur</h4><p>Susun perbandingan tiga kolom untuk ketiga galaksi meliputi: notasi de Vaucouleurs, indeks tahap T, perkiraan rasio B/T, kelas lengan Elmegreen, dan keberadaan fitur interaksi/resonansi.</p>
+  <h4>Contoh &amp; latihan</h4><p>Contoh: Meskipun M51 dan NGC 1300 sama-sama memiliki indeks tahap T = 4 (kelas bc), struktur interiornya sangat berbeda: M51 bertipe SA(s) akibat tanpa batang dan terpicu interaksi NGC 5195, sedangkan NGC 1300 bertipe SB(rs) dengan batang kuat simetris terisolasi. Latihan: Jelaskan mengapa M81 memiliki B/T lebih tinggi dan pitch angle lebih kecil dibandingkan M51.</p>
+  <h4>Batas Cakupan</h4><p>Tidak membahas detail simulasi interaksi pasang surut M51-NGC 5195 (milik Buku 27).</p>
+  <h4>Keterkaitan</h4><p>Mengaplikasikan Bab 4 (spiral normal), Bab 5 (spiral berbatang/cincin), dan Bab 6C (interaksi) dalam satu perbandingan utuh.</p>
+  <h4>Kesalahan umum</h4><p>Menyamakan tahap T = 4 pada M51 dan NGC 1300 sebagai bukti kesamaan mekanisme pembentuk lengan spiral keduanya.</p>
+  <p><strong>Sumber:</strong> de Vaucouleurs, G. et al. (1991), RC3; Elmegreen, D. M. &amp; Elmegreen, B. G. (1987), ApJ, 314, 3; Sandage, A. (1961), The Hubble Atlas of Galaxies.</p>
+  </details>
+  <details>
+  <summary><h3>D. Studi Kasus Lentikular, Irreguler, dan Transisi: NGC 3115 (S0-), LMC (SB(s)m), dan NGC 4550 (S0 kontra-rotasi)</h3></summary>
+  <p><strong>Brief:</strong> Menerapkan klasifikasi terpadu pada tiga objek transisi penting yang kerap menguji batas skema Hubble klasik.</p>
+  <h4>Tujuan</h4><p>Pembaca mampu menjelaskan alasan historis dan modern di balik klasifikasi NGC 3115, LMC, dan NGC 4550.</p>
+  <h4>Poin bahasan</h4><p>NGC 3115 (S0- edge-on, T = -3): klasik transisi yang dahulu sering disalahpahami sebagai E6/E7 sebelum piringan luar tajamnya dipisahkan jelas dari bulge/halo; LMC (SB(s)m, T = 9): prototipe tipe Magellanic dengan batang asimetris off-center, satu lengan utama samar, dan kompleks H II raksasa 30 Doradus; NGC 4550 (S0/E7 edge-on): anomali kinematis klasik ATLAS3D yang terukur sebagai slow rotator akibat dua piringan bintang kontra-rotasi bermassa setara.</p>
+  <h4>Definisi &amp; notasi</h4><p>S0- (T = -3); SB(s)m (T = 9); sistem 2σ (piringan kontra-rotasi).</p>
+  <h4>Rumus &amp; prosedur</h4><p>Identifikasi pada tiap kasus alasan mengapa inspeksi visual 2D saja dapat menyesatkan: (1) NGC 3115 memerlukan profil radial bulge+disk, (2) LMC memerlukan batas tegas antara Sm vs Im, dan (3) NGC 4550 memerlukan peta kecepatan IFS.</p>
+  <h4>Contoh &amp; latihan</h4><p>Contoh: Jika diklasifikasikan hanya memakai eliptisitas tampak dan nilai λ_Re tunggal tanpa memeriksa peta dispersi σ, NGC 4550 akan tampak seperti kontradiksi misterius (sangat pipih tetapi berotasi lambat). Latihan: Mengapa LMC sering kali disebut spiral berbatang (SB(s)m) oleh sebagian katalog dan irreguler (Irr I) oleh katalog lainnya?</p>
+  <h4>Batas Cakupan</h4><p>Tidak membahas detail dinamika gravitasi pasang surut antara Bima Sakti dan LMC (milik Buku 26 dan Buku 28).</p>
+  <h4>Keterkaitan</h4><p>Mengintegrasikan Bab 2A, Bab 3C, Bab 4E, Bab 6B, dan Bab 10D pada studi kasus nyata.</p>
+  <h4>Kesalahan umum</h4><p>Mengklasifikasikan NGC 3115 tetap sebagai E7 padahal profil radialnya menunjukkan dua komponen bulge dan piringan S0 yang nyata.</p>
+  <p><strong>Sumber:</strong> de Vaucouleurs, G. et al. (1991), RC3; Cappellari, M. et al. (2011), MNRAS, 416, 1680; Rubin, V. C. et al. (1992), ApJ, 394, L9.</p>
+  </details>
+  <details>
+  <summary><h3>E. Penyusunan Tabel Parameter Katalog (RC3, NED, HyperLeda) dan Kesiapan ke Buku 26</h3></summary>
+  <p><strong>Brief:</strong> Membekali pembaca dengan praktik baku membaca, menyilang, dan menyusun tabel katalog morfologi dari basis data astronomi utama.</p>
+  <h4>Tujuan</h4><p>Pembaca mampu mengakses parameter utama dari RC3, NED, dan HyperLeda serta memetakan kesiapan data menuju studi dinamika internal galaksi di Buku 26.</p>
+  <h4>Poin bahasan</h4><p>Tiga pangkalan data standar: RC3 (de Vaucouleurs et al. 1991, acuan historis klasifikasi T dan diameter D_25); NED (NASA/IPAC Extragalactic Database, kompilasi lintas survei); HyperLeda (Makarov et al. 2014, parameter terhomogenisasi: t, logd25, log r25, v_rot, σ); jembatan menuju Buku 26 (Dinamika Internal Galaksi): bagaimana klasifikasi morfologi, profil Sérsic/eksponensial, B/T, dan inklinasi menjadi syarat awal pemodelan potensial gravitasi dan persamaan Jeans.</p>
+  <h4>Definisi &amp; notasi</h4><p>D_25 (diameter isophote pada μ_B = 25 mag arcsec^-2); log r25 = log10(a/b); t (indeks numerik tahap HyperLeda); pa (sudut posisi).</p>
+  <h4>Rumus &amp; prosedur</h4><p>Cross-match objek menggunakan koordinat J2000 (RA, Dec) dengan radius pencarian kecil (< 5 arcsec); tarik dan homogenkan parameter jarak, D_25, rasio sumbu r25, kelas T, dan ketidakpastiannya; dokumentasikan rujukan asli setiap entri.</p>
+  <h4>Contoh &amp; latihan</h4><p>Contoh: Dalam HyperLeda, nilai log r25 = 0,30 berarti rasio sumbu a/b = 10^0,30 ≈ 2,00 (sehingga b/a = 0,50 dan eliptisitas ε = 0,50). Latihan: Susun satu baris skema tabel katalog siap ekspor untuk galaksi NGC 1300 yang memuat identitas, tipe T, D_25, inklinasi, pita acuan, dan sumber katalognya.</p>
+  <h4>Batas Cakupan</h4><p>Tidak membahas kueri SQL/TAP tingkat lanjut atau dinamika internal galaksi (potensial gravitasi, kurva rotasi massa gelap, persamaan Jeans diserahkan penuh ke Buku 26).</p>
+  <h4>Keterkaitan</h4><p>Menutup seluruh rangkaian Blueprint Buku 25 dan menyerahkan input struktural galaksi terstandar ke Buku 26 (Dinamika Internal Galaksi) serta konteks lingkungan ke Buku 27 (Evolusi Galaksi).</p>
+  <h4>Kesalahan umum</h4><p>Mencampur nilai D_25 yang diukur pada pita berbeda (misalnya B vs r) atau mengabaikan perbedaan konvensi sumbu mayor/minor antar-katalog.</p>
+  <p><strong>Sumber:</strong> de Vaucouleurs, G. et al. (1991), RC3; Makarov, D. et al. (2014), A&amp;A, 570, A13 (HyperLeda).</p>
+  </details>
+</details>
