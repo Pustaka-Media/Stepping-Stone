@@ -606,7 +606,7 @@
   <h4>Poin bahasan</h4><p>Filter adaptif dua masukan (sinyal referensi dan sinyal error mikrofon); algoritma LMS meminimalkan galat kuadrat rata-rata; peran parameter ukuran langkah mu (step size) terhadap kecepatan konvergensi dan kestabilan (Smith, 1999; Zölzer, 2011).</p>
   <h4>Definisi &amp; notasi</h4><p>e[n] = d[n] - y[n]; w[n+1] = w[n] + mu * e[n] * x[n].</p>
   <h4>Rumus &amp; prosedur</h4><p>1. Siapkan sinyal referensi jauh x[n] (misalnya suara speaker lawan bicara) dan sinyal mikrofon lokal d[n]. 2. Hitung perkiraan gema y[n] menggunakan filter FIR adaptif w[n]. 3. Hitung sisa error bersih e[n] = d[n] - y[n]. 4. Perbarui bobot w[n] searah gradien error dengan langkah kecil mu.</p>
-  <h4>Contoh &amp; latihan</h4><p>Pada konferensi video tanpa headphone, suara lawan bicara dari speaker masuk kembali ke mikrofon. Filter adaptif LMS (atau Normalized LMS) mempelajari jalur pantul ruangan dalam hitungan detik sehingga lawan bicara tidak lagi mendengar gemanya sendiri. Latihan: jelaskan apa yang terjadi jika nilai step size mu dipilih terlalu besar.</p>
+  <h4>Contoh &amp; latihan</h4><p>Pada konferensi video tanpa headphone, suara lawan bicara dari speaker masuk kembali ke mikrofon. Filter adaptif LMS (atau Normalized LMS) mempelajari jalur pantul ruangan dalam hitungan detik sehingga lawan bicara tidak lagi mendengar gemanya sendiri. Contoh satu langkah pembaruan bobot: jika w[0] = 0,2, masukan referensi x[n] = 0,5, sisa error e[n] = 0,4, dan mu = 0,1, maka bobot baru w[1] = 0,2 + 0,1 * 0,4 * 0,5 = 0,22. Latihan: jelaskan apa yang terjadi jika nilai step size mu dipilih terlalu besar.</p>
   <h4>Batas Cakupan</h4><p>Implementasi detektor double-talk pada sistem VoIP produksi dibahas di dokumentasi WebRTC.</p>
   <h4>Keterkaitan</h4><p>Menutup rangkaian bab filter linier/adaptif sebelum beralih ke crossover di Bab 9.</p>
   <h4>Kesalahan umum</h4><p>Membiarkan koefisien LMS tetap belajar secara agresif saat pengguna lokal dan lawan bicara sama-sama berbicara keras (double-talk).</p>
@@ -729,7 +729,7 @@
   <summary><h3>D. Deteksi Branching vs Decoupled Peak Detector</h3></summary>
   <p><strong>Catatan:</strong> Membandingkan dua struktur penempatan pemulus waktu (gain computer sebelum vs sesudah smoothing) dalam kode DSP.</p>
   <p><strong>Brief:</strong></p>
-  <h4>Tujuan</h4><p>Pembaca mampu menjelaskan keunggulan arsitektur decoupled smoothed peak detector (Giannoulis dkk.) untuk menghindari artefak.</p>
+  <h4>Tujuan</h4><p>Pembaca mampu menjelaskan keunggulan arsitektur decoupled smoothed peak detector untuk menghindari artefak.</p>
   <h4>Poin bahasan</h4><p>Penempatan pengurangan gain di domain logaritmik (gain computer) diikuti pemulusan bercabang (attack/release) menghasilkan peluruhan eksponensial dB yang lebih konsisten musikal dibandingkan smoothing di domain linear (Zölzer, 2011).</p>
   <h4>Definisi &amp; notasi</h4><p>y_rel[n] = max(x_target[n], alpha_rel * y_rel[n-1] + (1-alpha_rel)*x_target[n]); smoothing terpadu: y[n] = alpha_att * y[n-1] + (1-alpha_att) * y_rel[n].</p>
   <h4>Rumus &amp; prosedur</h4><p>1. Konversi level sinyal detektor menjadi dB. 2. Lewatkan ke kurva transfer statis (threshold, ratio, knee) untuk menghitung target pengurangan gain (GR dalam dB). 3. Haluskan angka GR tersebut dengan detektor decoupled attack dan release. 4. Ubah GR kembali ke pengali linear untuk dikalikan ke sinyal audio.</p>
@@ -777,7 +777,7 @@
   <h4>Poin bahasan</h4><p>Lebar knee W (dB), biasanya 3–12 dB; kurva kuadratik menjembatani daerah rasio 1:1 menuju R:1 tepat antara T - W/2 dan T + W/2 (Zölzer, 2011).</p>
   <h4>Definisi &amp; notasi</h4><p>Pada rentang |x_dB - T| ≤ W/2: y_dB = x_dB + (1/R - 1) * (x_dB - T + W/2)^2 / (2 * W).</p>
   <h4>Rumus &amp; prosedur</h4><p>1. Tetapkan lebar knee W dalam dB (misalnya 6 dB). 2. Jika x_dB kurang dari T - W/2, output = input. 3. Jika x_dB berada di zona transisi, gunakan rumus kuadratik halus. 4. Jika x_dB lebih dari T + W/2, gunakan rumus hard knee penuh.</p>
-  <h4>Contoh &amp; latihan</h4><p>Pada T = -18 dBFS, R = 4:1, dan W = 6 dB, kompresi mulai aktif lembut di -21 dBFS dan mencapai rasio 4:1 penuh di -15 dBFS. Tepat di -18 dBFS, pengurangan gain sudah sekitar -1,125 dB sehingga terasa lebih luwes pada vokal balada. Latihan: hitung posisi batas bawah dan atas zona transisi jika T = -20 dBFS dan W = 8 dB.</p>
+  <h4>Contoh &amp; latihan</h4><p>Pada T = -18 dBFS, R = 4:1, dan W = 6 dB, kompresi mulai aktif lembut di -21 dBFS dan mencapai rasio 4:1 penuh di -15 dBFS. Tepat di -18 dBFS, pengurangan gain tepat sebesar -0,5625 dB (hasil (-0,75) * 9 / 12) sehingga terasa lebih luwes pada vokal balada. Latihan: hitung posisi batas bawah dan atas zona transisi jika T = -20 dBFS dan W = 8 dB.</p>
   <h4>Batas Cakupan</h4><p>Evaluasi persepsi estetis hard vs soft knee pada genre musik tertentu dibahas pada Buku 30.</p>
   <h4>Keterkaitan</h4><p>Melengkapi fungsi gain computer dari Subbab A.</p>
   <h4>Kesalahan umum</h4><p>Memasang soft knee sangat lebar pada brickwall limiter sehingga puncak ekstrem sempat lewat di atas batas aman.</p>
@@ -1184,7 +1184,7 @@
   <h4>Poin bahasan</h4><p>Dekomposisi divide-and-conquer Cooley-Tukey pada ukuran blok pangkat dua (N = 2^k); pengenalan struktur kupu-kupu (butterfly) dan bit-reversal indexing (Smith, 1999; Zölzer, 2011).</p>
   <h4>Definisi &amp; notasi</h4><p>Rasio penghematan perkiraan ≈ N / log2(N); untuk N = 1.024, DFT butuh ~1.048.576 operasi sedangkan FFT butuh ~10.240 operasi (sekitar 100x lebih cepat).</p>
   <h4>Rumus &amp; prosedur</h4><p>1. Pilih panjang blok N berupa pangkat dua (256, 512, 1.024, 2.048, atau 4.096). 2. Kalikan blok input dengan fungsi jendela (Hann/Blackman) guna mengurangi spectral leakage. 3. Jalankan pustaka FFT teruji (seperti FFTW atau Accelerate). 4. Hitung magnitudo = akar(re^2 + im^2) dan fase = atan2(im, re).</p>
-  <h4>Contoh &amp; latihan</h4><p>Penganalisis spektrum real-time padaplugin DAW umumnya memakai N = 2.048 atau 4.096 pada 48 kHz untuk menampilkan kurva frekuensi akurat hingga di bawah 100 Hz tanpa membebani CPU lebih dari 1%. Latihan: hitung rasio perbandingan operasi N / log2(N) untuk N = 4.096.</p>
+  <h4>Contoh &amp; latihan</h4><p>Penganalisis spektrum real-time pada plugin DAW umumnya memakai N = 2.048 atau 4.096 pada 48 kHz untuk menampilkan kurva frekuensi akurat hingga di bawah 100 Hz tanpa membebani CPU lebih dari 1%. Latihan: hitung rasio perbandingan operasi N / log2(N) untuk N = 4.096.</p>
   <h4>Batas Cakupan</h4><p>Penggunaan MDCT dalam kompresi audio telah dibahas khusus pada Buku 28.</p>
   <h4>Keterkaitan</h4><p>Menjadi mesin hitung utama bagi STFT (Subbab B) dan konvolusi cepat (Bab 2).</p>
   <h4>Kesalahan umum</h4><p>Mengambil FFT langsung dari potongan audio persegi tanpa jendela sehingga muncul pita kebocoran spektral (leakage) lebar di sekitar nada.</p>
@@ -1391,6 +1391,5 @@
 <li>Pohlmann, K. C. (2011). Principles of Digital Audio, Sixth Edition. McGraw-Hill Education TAB. ISBN 978-0-07-166346-5. https://www.mheducation.com/highered/mhp/product/principles-digital-audio-sixth-edition.html</li>
 <li>Katz, B. (2015). Mastering Audio: The Art and the Science, Third Edition. Focal Press. ISBN 978-0-240-81896-2. https://www.halleonard.com/product/141445/mastering-audio-the-art-and-the-science</li>
 <li>ITU-R Recommendation BS.1770-5 (2023). Algorithms to measure audio programme loudness and true-peak audio level. https://www.itu.int/rec/R-REC-BS.1770</li>
-<li>Shannon, C. E. (1949). Communication in the Presence of Noise. Proceedings of the IRE, 37(1), 10–21. https://webusers.imj-prg.fr/~antoine.chambert-loir/enseignement/2020-21/shannon/shannon1949.pdf</li>
 </ol>
 </details>
