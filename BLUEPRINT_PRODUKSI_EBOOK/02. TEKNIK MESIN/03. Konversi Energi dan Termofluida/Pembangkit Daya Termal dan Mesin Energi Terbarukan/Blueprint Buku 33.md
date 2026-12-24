@@ -6,7 +6,7 @@
 <ol>
   <li>Twidell, J. (2021). <em>Renewable Energy Resources</em> (ed. ke-4). Routledge. ISBN 978-0-415-63358-1. (Rujukan utama Bab 11 Wave power, Bab 12 Tidal power, dan Bab 13 Ocean thermal energy conversion). https://www.routledge.com/Renewable-Energy-Resources/Twidell/p/book/9780415633581</li>
   <li>Peake, S. (Ed.). (2018). <em>Renewable Energy: Power for a Sustainable Future</em> (ed. ke-4). Oxford University Press. ISBN 978-0-19-875975-1. (Rujukan komparatif potensi energi laut global, faktor kapasitas, dan dampak lingkungan).</li>
-  <li>IEC TC 114. <em>IEC TS 62600 Series: Marine Energy ,  Wave, Tidal and Other Water Current Converters</em>. International Electrotechnical Commission. (Standar terminologi, asesmen sumber daya, desain mekanik, dan uji kinerja WEC/TEC).</li>
+  <li>IEC TC 114. (2015–2023). <em>IEC TS 62600 Series: Marine Energy: Wave, Tidal and Other Water Current Converters</em>. International Electrotechnical Commission. (Standar terminologi, asesmen sumber daya, desain mekanik, dan uji kinerja WEC/TEC).</li>
 </ol>
 
 <h2>Daftar Bab Buku 33</h2>
@@ -75,7 +75,7 @@
   <h4>Poin bahasan</h4>
   <ul>
     <li>Bentang garis pantai panjang dengan selat-selat sempit berarus kuat (Selat Alas, Larantuka, Lombok, Pantar).</li>
-    <li>Tunggang pasang surut (<em>tidal range</em>) umumnya sedang (<3 m), kecuali beberapa teluk khusus di Indonesia timur.</li>
+    <li>Tunggang pasang surut (<em>tidal range</em>) umumnya sedang (&lt;3 m), kecuali beberapa teluk khusus di Indonesia timur.</li>
     <li>Potensi gelombang samudra terbuka tinggi di pantai selatan Jawa, barat Sumatra, dan selatan Bali–Nusa Tenggara.</li>
     <li>Keberadaan palung laut dalam dekat pantai yang mendukung OTEC tropis.</li>
   </ul>
@@ -94,7 +94,7 @@
 </details>
 <details>
 <summary><h3>D. Sifat Fisik Air Laut yang Memengaruhi Mesin</h3></summary>
-  <p><strong>Catatan:</strong> Cakupan subbab 1.D: Meninjau sifat fluida dasar air laut seperti massa jenis, salinitas, viskositas, tekanan hidrostatik, dan variasi suhu terhadap kedalaman. Batas: Mengabaikan kompresibilitas kecil air laut untuk kedalaman dangkal dan menengah (<1000 m).</p>
+  <p><strong>Catatan:</strong> Cakupan subbab 1.D: Meninjau sifat fluida dasar air laut seperti massa jenis, salinitas, viskositas, tekanan hidrostatik, dan variasi suhu terhadap kedalaman. Batas: Mengabaikan kompresibilitas kecil air laut untuk kedalaman dangkal dan menengah (&lt;1000 m).</p>
   <p><strong>Brief:</strong></p>
   <h4>Tujuan</h4>
   <p>Meninjau sifat fluida dasar air laut seperti massa jenis, salinitas, viskositas, tekanan hidrostatik, dan variasi suhu terhadap kedalaman.</p>
@@ -112,7 +112,7 @@
   <h4>Contoh &amp; latihan</h4>
   <p>Pada kedalaman $z = 50\text{ m}$, tekanan mutlak adalah $101\,325 + 1025 \times 9{,}81 \times 50 \approx 604\,100\text{ Pa}$ (~6,04 bar atau 5,96 atm).</p>
   <h4>Batas Cakupan</h4>
-  <p>Mengabaikan kompresibilitas kecil air laut untuk kedalaman dangkal dan menengah (<1000 m).</p>
+  <p>Mengabaikan kompresibilitas kecil air laut untuk kedalaman dangkal dan menengah (&lt;1000 m).</p>
   <h4>Keterkaitan</h4>
   <p>Menjadi input dasar bagi seluruh persamaan tekanan dan daya di Bab 2–13. [Rujukan: Twidell (2021), Bab 11–13; Peake (2018)]</p>
   <h4>Kesalahan umum</h4>
@@ -166,7 +166,7 @@
   <h4>Batas Cakupan</h4>
   <p>Tidak menyajikan isi pasal lengkap standar berhak cipta IEC TS 62600.</p>
   <h4>Keterkaitan</h4>
-  <p>Menghubungkan pengantar Bab 1 ke seluruh bab teknis 2 hingga 18. [Rujukan: IEC TC 114, IEC TS 62600-1 & -200]</p>
+  <p>Menghubungkan pengantar Bab 1 ke seluruh bab teknis 2 hingga 18. [Rujukan: Twidell (2021), Bab 11–13; Peake (2018), Bab 8; IEC TC 114 (2015–2023), IEC TS 62600-1 & -200]</p>
   <h4>Kesalahan umum</h4>
   <p>Melompat langsung ke perancangan perangkat tanpa mengikuti urutan karakterisasi sumber daya baku.</p>
 </details>
@@ -378,7 +378,7 @@
   <h4>Rumus &amp; prosedur</h4>
   <p>Jumlah unit turbin dan pintu air dihitung agar seluruh volume cekungan dapat terisi dan terkuras dalam siklus 12,42 jam.</p>
   <h4>Contoh &amp; latihan</h4>
-  <p>PLTSur La Rance di Prancis mengoperasikan 24 unit turbin bulb masing-masing 10 MW (total 240 MW) sejak tahun 1966.</p>
+  <p>PLT Pasang Surut La Rance di Prancis mengoperasikan 24 unit turbin bulb masing-masing 10 MW (total 240 MW) sejak tahun 1966.</p>
   <h4>Batas Cakupan</h4>
   <p>Tidak membahas desain detail segel poros kedap air laut di dalam nacelle bulb.</p>
   <h4>Keterkaitan</h4>
@@ -564,7 +564,7 @@
   <h4>Rumus &amp; prosedur</h4>
   <p>$$E_{\text{thn}} = 8760 \sum_{i} f_i P(v_i) \times AF \times (1 - L_{\text{kabel}})$$</p>
   <h4>Contoh &amp; latihan</h4>
-  <p>Jika sebuah turbin berdaya nominal 1 MW memiliki kecepatan <em>rated</em> $2{,}5\text{ m/s}$, arus sebesar $3{,}5\text{ m/s}$ tetap hanya menghasilkan 1 MW karena dibatasi sistem <em>pitch</em> sudu.</p>
+  <p>Jika sebuah turbin berdaya nominal 1 MW memiliki kecepatan <em>rated</em> $2{,}5\text{ m/s}$, arus sebesar $3{,}5\text{ m/s}$ tetap hanya menghasilkan 1 MW karena dibatasi sistem <em>pitch</em> sudu. Contoh hitung distribusi 3 kelas ($AF = 0{,}95$, $L_{\text{kabel}} = 0{,}03$): jika $v_1 = 1{,}0\text{ m/s}$ ($f_1 = 0{,}30$, $P = 0{,}08\text{ MW}$), $v_2 = 1{,}8\text{ m/s}$ ($f_2 = 0{,}45$, $P = 0{,}40\text{ MW}$), dan $v_3 = 2{,}6\text{ m/s}$ ($f_3 = 0{,}25$, $P = 1{,}00\text{ MW}$), maka $\sum f_i P_i = 0{,}024 + 0{,}180 + 0{,}250 = 0{,}454\text{ MW}$ dan $E_{\text{thn}} = 8760 \times 0{,}454 \times 0{,}95 \times 0{,}97 \approx 3665\text{ MWh/tahun}$. Latihan: jika $AF$ turun menjadi $0{,}90$, berapa $E_{\text{thn}}$? Jawaban: $\approx 3472\text{ MWh/tahun}$.</p>
   <h4>Batas Cakupan</h4>
   <p>Tidak menyajikan perangkat lunak simulasi optimasi tata letak larik.</p>
   <h4>Keterkaitan</h4>
@@ -663,7 +663,7 @@
   <h4>Poin bahasan</h4>
   <ul>
     <li>Fondasi gravitasi beton, <em>monopile</em>, atau <em>tripod</em> untuk perairan dangkal (25–50 m).</li>
-    <li>Struktur terapung bertambat untuk perairan lebih dalam (>50 m).</li>
+    <li>Struktur terapung bertambat untuk perairan lebih dalam (&gt;50 m).</li>
     <li>Kemudahan perawatan: sistem terapung dapat ditarik ke pelabuhan tanpa kapal derek raksasa.</li>
     <li>Tantangan arus kuat dan jendela waktu kerja singkat saat <em>slack water</em>.</li>
   </ul>
@@ -760,7 +760,7 @@
   <h4>Keterkaitan</h4>
   <p>Menjelaskan mengapa hampir semua mesin konversi gelombang (WEC) berada di dekat permukaan laut. [Rujukan: Twidell (2021), Bab 11; IEC TS 62600-100]</p>
   <h4>Kesalahan umum</h4>
-  <p>Memasang perangkat penangkap gelombang di dasar perairan dalam (>50 m) dengan mengharapkan gerak orbital penuh.</p>
+  <p>Memasang perangkat penangkap gelombang di dasar perairan dalam (&gt;50 m) dengan mengharapkan gerak orbital penuh.</p>
 </details>
 <details>
 <summary><h3>C. Daya Gelombang per Meter Garis Muka Gelombang</h3></summary>
@@ -806,7 +806,7 @@
   <h4>Rumus &amp; prosedur</h4>
   <p>$$E_{\text{thn}} = 8760 \sum_{i} \sum_{j} p_{ij} P_{\text{WEC}}(H_{s,i}, T_{e,j})$$</p>
   <h4>Contoh &amp; latihan</h4>
-  <p>Gelombang <em>swell</em> berperiode panjang (10–14 s) sangat disukai karena membawa kerapatan energi lebih besar dan relatif lebih teratur dibanding gelombang angin lokal pendek (4–6 s).</p>
+  <p>Gelombang <em>swell</em> berperiode panjang (10–14 s) lebih teratur dibanding gelombang angin lokal (4–6 s). Contoh 2 sel matriks $(H_s, T_e)$: sel 1 ($1{,}5\text{ m}, 8\text{ s}$) memiliki $p_{11} = 0{,}30$ dan $P_{\text{WEC}} = 120\text{ kW}$, sel 2 ($2{,}5\text{ m}, 10\text{ s}$) memiliki $p_{22} = 0{,}20$ dan $P_{\text{WEC}} = 350\text{ kW}$; kontribusi kedua sel tersebut adalah $8760 \times (0{,}30 \times 120 + 0{,}20 \times 350) = 8760 \times 106 \approx 928{,}6\text{ MWh/tahun}$. Latihan: tambahkan sel 3 ($p = 0{,}10$, $P = 500\text{ kW}$). Jawaban: $+438\text{ MWh/tahun}$.</p>
   <h4>Batas Cakupan</h4>
   <p>Tidak membahas fungsi matematis spektrum Pierson–Moskowitz atau JONSWAP secara mendalam.</p>
   <h4>Keterkaitan</h4>
@@ -1054,7 +1054,7 @@
   <h4>Keterkaitan</h4>
   <p>Melengkapi ketiga arsitektur besar WEC (point absorber, attenuator, terminator). [Rujukan: Twidell (2021), Bab 11; IEC TS 62600-100]</p>
   <h4>Kesalahan umum</h4>
-  <p>Memasang konsep OWSC di perairan sangat dalam (>50 m) di mana gerak horizontal <em>surge</em> dekat dasar sudah melemah drastis.</p>
+  <p>Memasang konsep OWSC di perairan sangat dalam (&gt;50 m) di mana gerak horizontal <em>surge</em> dekat dasar sudah melemah drastis.</p>
 </details>
 <details>
 <summary><h3>D. Konverter Perbedaan Tekanan Bawah Air dan Fleksibel</h3></summary>
@@ -1120,7 +1120,7 @@
   <p>Menjelaskan mengapa gerak gelombang yang lambat, bolak-balik, dan berdenyut sangat sulit dikonversi langsung oleh generator putaran tinggi standar.</p>
   <h4>Poin bahasan</h4>
   <ul>
-    <li>Karakteristik input gelombang: kecepatan sangat rendah (<1 m/s) dan gaya sangat besar (puluhan–ratusan ton).</li>
+    <li>Karakteristik input gelombang: kecepatan sangat rendah (&lt;1 m/s) dan gaya sangat besar (puluhan–ratusan ton).</li>
     <li>Fluktuasi daya puncak terhadap daya rata-rata (<em>peak-to-average power ratio</em>) mencapai 5–10 kali.</li>
     <li>Fungsi PTO sebagai perantara peredam, penyimpan sesaat, dan penyearah gerak.</li>
     <li>Empat keluarga utama PTO: hidrolik, pneumatik (udara), mekanik langsung, dan linear elektrik.</li>
@@ -1316,7 +1316,7 @@
   <h4>Rumus &amp; prosedur</h4>
   <p>Luas penukar panas: $A = \frac{\dot{Q}}{U \Delta T_{\text{lm}}}$.</p>
   <h4>Contoh &amp; latihan</h4>
-  <p>Karena $\Delta T$ total sangat sempit, nilai beda suhu rata-rata logaritmik ($\Delta T_{\text{lm}}$) kecil sehingga luas penukar panas titanium atau aluminium yang dibutuhkan sangat besar dan mahal.</p>
+  <p>Karena $\Delta T$ total sangat sempit, nilai beda suhu rata-rata logaritmik ($\Delta T_{\text{lm}}$) kecil sehingga luas penukar panas titanium atau aluminium yang dibutuhkan sangat besar. Contoh hitung: untuk $\dot{Q} = 40\text{ MW}_{\text{th}}$ ($4 \times 10^7\text{ W}$), koefisien $U = 3500\text{ W/(m}^2\cdot\text{K)}$, dan $\Delta T_{\text{lm}} = 4\text{ K}$, dibutuhkan luas $A = 4 \times 10^7 / (3500 \times 4) \approx 2857\text{ m}^2$. Latihan: jika endapan menurunkan $U$ menjadi $2500\text{ W/(m}^2\cdot\text{K)}$, berapa luas baru? Jawaban: $4000\text{ m}^2$.</p>
   <h4>Batas Cakupan</h4>
   <p>Tidak membahas analisis tekuk dinamis (<em>vortex-induced vibration</em>) pipa air dingin sepanjang 1 km.</p>
   <h4>Keterkaitan</h4>
@@ -1388,7 +1388,7 @@
   <p>Menjelaskan bagaimana pencampuran alami air tawar sungai dan air laut asin melepaskan energi potensial kimia yang dapat diubah menjadi listrik.</p>
   <h4>Poin bahasan</h4>
   <ul>
-    <li>Perbedaan kadar garam antara air tawar (<0,5 ppt) dan air laut (~35 ppt).</li>
+    <li>Perbedaan kadar garam antara air tawar (&lt;0,5 ppt) dan air laut (~35 ppt).</li>
     <li>Konsep membran semipermeabel: air tawar menembus ke sisi air laut, garam tertahan.</li>
     <li>Tekanan osmosis teoretis ($\pi$) antara air tawar dan air laut sekitar 24–27 bar.</li>
     <li>Dua teknologi utama: PRO (<em>Pressure Retarded Osmosis</em>) dan RED (<em>Reverse Electrodialysis</em>).</li>
@@ -1424,7 +1424,7 @@
   <h4>Rumus &amp; prosedur</h4>
   <p>Daya per satuan luas membran: $p_{\text{osm}} = J_w \Delta p$ dengan $J_w$ fluks air menembus membran.</p>
   <h4>Contoh &amp; latihan</h4>
-  <p>Untuk mencapai kelayakan komersial, riset membran umumnya menargetkan kerapatan daya di atas $5\text{ W/m}^2$ secara stabil terhadap kotoran lumpur sungai.</p>
+  <p>Untuk mencapai kelayakan komersial, riset membran menargetkan kerapatan daya di atas $5\text{ W/m}^2$. Contoh hitung: jika fluks air $J_w = 4 \times 10^{-6}\text{ m}^3/(\text{m}^2\cdot\text{s})$ dan tekanan balik $\Delta p = 12{,}5\text{ bar}$ ($1{,}25 \times 10^6\text{ Pa}$), maka $p_{\text{osm}} = 4 \times 10^{-6} \times 1{,}25 \times 10^6 = 5{,}0\text{ W/m}^2$; untuk daya bruto $100\text{ kW}$ dibutuhkan luas membran $100\,000/5 = 20\,000\text{ m}^2$. Latihan: jika $p_{\text{osm}}$ naik menjadi $8\text{ W/m}^2$, berapa luas membran untuk $100\text{ kW}$? Jawaban: $12\,500\text{ m}^2$.</p>
   <h4>Batas Cakupan</h4>
   <p>Tidak membahas sintesis polimer membran <em>thin-film composite</em>.</p>
   <h4>Keterkaitan</h4>
@@ -1558,7 +1558,7 @@
   <h4>Rumus &amp; prosedur</h4>
   <p>Aturan akumulasi kerusakan Miner: $D_f = \sum_{i} \frac{n_i}{N_i} &lt; 1$ (umumnya memakai faktor keamanan tinggi $D_f \le 0{,}1\text{–}0{,}3$).</p>
   <h4>Contoh &amp; latihan</h4>
-  <p>Pada komponen bawah laut yang sulit diperbaiki, sambungan las merupakan titik paling rawan retak lelah sehingga harus diberi margin desain jauh lebih konservatif dibanding struktur darat.</p>
+  <p>Pada komponen bawah laut yang sulit diperbaiki, sambungan las merupakan titik paling rawan retak lelah. Contoh aturan Miner dua tingkat beban: tingkat 1 memiliki $n_1 = 2 \times 10^7$ siklus terhadap umur gagal $N_1 = 2 \times 10^8$ siklus, tingkat 2 memiliki $n_2 = 5 \times 10^5$ terhadap $N_2 = 1 \times 10^7$, maka $D_f = 2 \times 10^7/(2 \times 10^8) + 5 \times 10^5/10^7 = 0{,}10 + 0{,}05 = 0{,}15$ (aman terhadap batas $D_f \le 0{,}20$). Latihan: jika $n_2$ berlipat dua menjadi $10^6$, apakah masih aman di batas $0{,}20$? Jawaban: tepat di batas $D_f = 0{,}20$.</p>
   <h4>Batas Cakupan</h4>
   <p>Tidak menghitung tegangan puncak lokal (<em>hot-spot stress</em>) menggunakan elemen hingga.</p>
   <h4>Keterkaitan</h4>
@@ -2012,7 +2012,7 @@
   <h4>Rumus &amp; prosedur</h4>
   <p>$$\text{EPBT} = \frac{E_{\text{terkandung (manufaktur+instalasi)}}}{E_{\text{listrik tahunan}}}$$</p>
   <h4>Contoh &amp; latihan</h4>
-  <p>Perangkat gelombang dengan desain modular berumur pakai panjang dan bobot baja lebih ringan memberikan EPBT jauh lebih singkat (sering di bawah 2–3 tahun).</p>
+  <p>Perangkat gelombang modular berumur panjang memberi EPBT singkat. Contoh hitung: jika energi terkandung manufaktur dan instalasi $E_{\text{terkandung}} = 12\text{ GWh}_{\text{eq}}$ dan produksi listrik bersih tahunan $E_{\text{listrik}} = 5\text{ GWh/thn}$, maka $\text{EPBT} = 12/5 = 2{,}4\text{ tahun}$. Latihan: jika pemakaian komposit memangkas energi terkandung menjadi $8{,}5\text{ GWh}_{\text{eq}}$, berapa EPBT baru? Jawaban: $1{,}7\text{ tahun}$.</p>
   <h4>Batas Cakupan</h4>
   <p>Tidak menyusun inventarisasi daur hidup (LCI) terperinci standar ISO 14040.</p>
   <h4>Keterkaitan</h4>
@@ -2388,7 +2388,7 @@
   <h4>Rumus &amp; prosedur</h4>
   <p>Desalinasi <em>reverse osmosis</em> umumnya memerlukan energi sekitar 3–4 kWh untuk memproduksi $1\text{ m}^3$ air tawar dari air laut.</p>
   <h4>Contoh &amp; latihan</h4>
-  <p>Satu unit konverter gelombang berdaya rata-rata 50 kW secara konseptual mampu menopang sistem desalinasi untuk memproduksi lebih dari $250\text{–}350\text{ m}^3$ air tawar per hari.</p>
+  <p>Satu unit konverter gelombang berdaya rata-rata 50 kW menghasilkan energi harian $E_{\text{hari}} = 50 \times 24 = 1200\text{ kWh/hari}$. Dengan kebutuhan spesifik RO sebesar $3{,}5\text{–}4{,}0\text{ kWh/m}^3$, produksi air tawar mencapai $1200/4{,}0 = 300$ hingga $1200/3{,}5 \approx 343\text{ m}^3/\text{hari}$. Latihan: berapa produksi per hari pada kebutuhan spesifik $3{,}0\text{ kWh/m}^3$? Jawaban: $400\text{ m}^3/\text{hari}$.</p>
   <h4>Batas Cakupan</h4>
   <p>Tidak membahas desain detail sel elektroliser PEM atau kompresor hidrogen.</p>
   <h4>Keterkaitan</h4>
