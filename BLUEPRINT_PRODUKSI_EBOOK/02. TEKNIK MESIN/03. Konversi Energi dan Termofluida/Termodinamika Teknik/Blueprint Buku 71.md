@@ -11,7 +11,7 @@
 
   <details>
   <summary><h3>A. Jumlah Mol, Massa Molar, dan Fraksi Mol</h3></summary>
-  <p><strong>Catatan:</strong> Subbab 1A mengulas jumlah mol, massa molar, dan fraksi mol dalam kerangka kuantitas campuran gas dan reaksi stoikiometrik.</p>
+  <p><strong>Catatan:</strong> Subbab 1A mengulas Jumlah Mol, Massa Molar, dan Fraksi Mol dalam kerangka kuantitas campuran gas dan reaksi stoikiometrik.</p>
   <p><strong>Brief:</strong></p>
   <h4>Tujuan</h4><p>Menghitung komposisi campuran gas pereaksi dan produk dalam satuan mol dan fraksi mol.</p>
   <h4>Poin bahasan</h4><p>Hubungan N_i = m_i / M_i; N_tot = ΣN_i; fraksi mol y_i = N_i / N_tot; sifat Σy_i = 1; peran koefisien stoikiometri ν_i.</p>
@@ -25,7 +25,7 @@
 
   <details>
   <summary><h3>B. Tekanan Parsial dan Hukum Dalton dalam Campuran</h3></summary>
-  <p><strong>Catatan:</strong> Subbab 1B mengulas tekanan parsial dan hukum dalton dalam campuran dalam kerangka kuantitas campuran gas dan reaksi stoikiometrik.</p>
+  <p><strong>Catatan:</strong> Subbab 1B mengulas Tekanan Parsial dan Hukum Dalton dalam Campuran dalam kerangka kuantitas campuran gas dan reaksi stoikiometrik.</p>
   <p><strong>Brief:</strong></p>
   <h4>Tujuan</h4><p>Menghubungkan fraksi mol dengan tekanan parsial gas ideal pada reaksi kesetimbangan.</p>
   <h4>Poin bahasan</h4><p>Definisi tekanan parsial P_i = y_i · P_tot; asumsi gas ideal campuran Dalton; hubungan ΣP_i = P_tot.</p>
@@ -39,7 +39,7 @@
 
   <details>
   <summary><h3>C. Koefisien Stoikiometri dan Perubahan Jumlah Mol (Δn)</h3></summary>
-  <p><strong>Catatan:</strong> Subbab 1C mengulas koefisien stoikiometri dan perubahan jumlah mol (δn) dalam kerangka kuantitas campuran gas dan reaksi stoikiometrik.</p>
+  <p><strong>Catatan:</strong> Subbab 1C mengulas Koefisien Stoikiometri dan Perubahan Jumlah Mol (Δn) dalam kerangka kuantitas campuran gas dan reaksi stoikiometrik.</p>
   <p><strong>Brief:</strong></p>
   <h4>Tujuan</h4><p>Menentukan nilai Δn untuk memprediksi sensitivitas reaksi terhadap tekanan.</p>
   <h4>Poin bahasan</h4><p>Definisi Δn = Σν_produk − Σν_reaktan (hanya spesies gas); arti Δn positif, nol, dan negatif.</p>
@@ -53,7 +53,7 @@
 
   <details>
   <summary><h3>D. Peran Komponen Inert dalam Campuran Reaktif</h3></summary>
-  <p><strong>Catatan:</strong> Subbab 1D mengulas peran komponen inert dalam campuran reaktif dalam kerangka kuantitas campuran gas dan reaksi stoikiometrik.</p>
+  <p><strong>Catatan:</strong> Subbab 1D mengulas Peran Komponen Inert dalam Campuran Reaktif dalam kerangka kuantitas campuran gas dan reaksi stoikiometrik.</p>
   <p><strong>Brief:</strong></p>
   <h4>Tujuan</h4><p>Membedakan spesies yang tidak ikut bereaksi (seperti N2 dari udara) dari pereaksi aktif.</p>
   <h4>Poin bahasan</h4><p>N2 pada pembakaran udara tetap utuh secara stoikiometrik namun ikut memperbesar N_tot; penurunan tekanan parsial pereaksi/produk saat gas inert ditambahkan.</p>
@@ -61,13 +61,13 @@
   <h4>Rumus &amp; prosedur</h4><p>Langkah 1) sertakan mol inert pada kolom tabel ICE, 2) pastikan perubahan mol inert = 0, 3) wajib masukkan N_inert dalam penyebut fraksi mol y_i.</p>
   <h4>Contoh &amp; latihan</h4><p>Contoh: bila 3,76 kmol N2 hadir bersama 1 kmol O2, maka N2 tidak muncul dalam rasio K_p secara langsung, namun mengubah N_tot sehingga menggeser derajat disosiasi. Latihan: jelaskan efek menambah argon ke reaksi CO2 ↔ CO + 0,5 O2 pada tekanan tetap.</p>
   <h4>Batas Cakupan</h4><p>Tidak membahas pembentukan NO_x termal di suhu ekstrem (pengantar di Bab 12).</p>
-  <h4>Keterkaitan</h4><p>Menyiapkan analisis pembakaran udara nyata pada Bab 11–12.</p>
+  <h4>Keterkaitan</h4><p>Menyiapkan analisis pembakaran udara nyata pada Bab 9.</p>
   <h4>Kesalahan umum</h4><p>Menghilangkan mol N2 dari penyebut N_tot saat menghitung fraksi mol produk pembakaran.</p>
   </details>
 
   <details>
   <summary><h3>E. Tabel Neraca Mol Reaksi (ICE Table)</h3></summary>
-  <p><strong>Catatan:</strong> Subbab 1E mengulas tabel neraca mol reaksi (ice table) dalam kerangka kuantitas campuran gas dan reaksi stoikiometrik.</p>
+  <p><strong>Catatan:</strong> Subbab 1E mengulas Tabel Neraca Mol Reaksi (ICE Table) dalam kerangka kuantitas campuran gas dan reaksi stoikiometrik.</p>
   <p><strong>Brief:</strong></p>
   <h4>Tujuan</h4><p>Menyusun tabel Initial–Change–Equilibrium untuk menyelesaikan komposisi akhir reaksi.</p>
   <h4>Poin bahasan</h4><p>Pengenalan parameter derajat reaksi atau derajat disosiasi α; penulisan mol setimbang sebagai fungsi α; verifikasi seluruh mol bernilai non-negatif.</p>
@@ -88,7 +88,7 @@
 
   <details>
   <summary><h3>A. Empat Wujud Kesetimbangan dalam Termodinamika</h3></summary>
-  <p><strong>Catatan:</strong> Subbab 2A mengulas empat wujud kesetimbangan dalam termodinamika dalam kerangka kesetimbangan termodinamika dan kriteria kesetimbangan kimia.</p>
+  <p><strong>Catatan:</strong> Subbab 2A mengulas Empat Wujud Kesetimbangan dalam Termodinamika dalam kerangka kesetimbangan termodinamika dan kriteria kesetimbangan kimia.</p>
   <p><strong>Brief:</strong></p>
   <h4>Tujuan</h4><p>Membedakan kesetimbangan termal, mekanis, fasa, dan kimia.</p>
   <h4>Poin bahasan</h4><p>Syarat ΔT = 0 (termal), ΔP = 0 (mekanis), kesamaan potensial kimia antar-fasa (fasa), serta berhentinya perubahan bersih komposisi (kimia).</p>
@@ -102,7 +102,7 @@
 
   <details>
   <summary><h3>B. Penurunan Kriteria dG = 0 pada T dan P Konstan</h3></summary>
-  <p><strong>Catatan:</strong> Subbab 2B mengulas penurunan kriteria dg = 0 pada t dan p konstan dalam kerangka kesetimbangan termodinamika dan kriteria kesetimbangan kimia.</p>
+  <p><strong>Catatan:</strong> Subbab 2B mengulas Penurunan Kriteria dG = 0 pada T dan P Konstan dalam kerangka kesetimbangan termodinamika dan kriteria kesetimbangan kimia.</p>
   <p><strong>Brief:</strong></p>
   <h4>Tujuan</h4><p>Membuktikan dari Hukum I dan II mengapa energi bebas Gibbs minimum menentukan titik setimbang.</p>
   <h4>Poin bahasan</h4><p>Gabungan dU = δQ − δW dan dS ≥ δQ/T menghasilkan d(U + PV − TS) = dG ≤ 0 pada T, P konstan.</p>
@@ -116,7 +116,7 @@
 
   <details>
   <summary><h3>C. Potensial Kimia dan Perubahan Gibbs Reaksi</h3></summary>
-  <p><strong>Catatan:</strong> Subbab 2C mengulas potensial kimia dan perubahan gibbs reaksi dalam kerangka kesetimbangan termodinamika dan kriteria kesetimbangan kimia.</p>
+  <p><strong>Catatan:</strong> Subbab 2C mengulas Potensial Kimia dan Perubahan Gibbs Reaksi dalam kerangka kesetimbangan termodinamika dan kriteria kesetimbangan kimia.</p>
   <p><strong>Brief:</strong></p>
   <h4>Tujuan</h4><p>Menghubungkan energi bebas Gibbs molar parsial setiap spesies dengan syarat kesetimbangan reaksi.</p>
   <h4>Poin bahasan</h4><p>Persamaan kesetimbangan kimia Σν_i·μ_i = 0; interpretasi keseimbangan &#x27;tarik-menarik&#x27; antara energi bebas reaktan dan produk.</p>
@@ -130,7 +130,7 @@
 
   <details>
   <summary><h3>D. Batas Kesetimbangan Kimia vs Kecepatan Reaksi (Kinetika)</h3></summary>
-  <p><strong>Catatan:</strong> Subbab 2D mengulas batas kesetimbangan kimia vs kecepatan reaksi (kinetika) dalam kerangka kesetimbangan termodinamika dan kriteria kesetimbangan kimia.</p>
+  <p><strong>Catatan:</strong> Subbab 2D mengulas Batas Kesetimbangan Kimia vs Kecepatan Reaksi (Kinetika) dalam kerangka kesetimbangan termodinamika dan kriteria kesetimbangan kimia.</p>
   <p><strong>Brief:</strong></p>
   <h4>Tujuan</h4><p>Membedakan apa yang mungkin terjadi (termodinamika) dari seberapa cepat itu terjadi (kinetika).</p>
   <h4>Poin bahasan</h4><p>Contoh campuran H2 dan O2 di suhu ruang yang secara termodinamika sangat condong membentuk H2O namun tak bereaksi tanpa percikan; peran katalis tidak menggeser nilai K_p.</p>
@@ -144,7 +144,7 @@
 
   <details>
   <summary><h3>E. Visualisasi Kurva Energi Bebas Gibbs terhadap Kemajuan Reaksi</h3></summary>
-  <p><strong>Catatan:</strong> Subbab 2E mengulas visualisasi kurva energi bebas gibbs terhadap kemajuan reaksi dalam kerangka kesetimbangan termodinamika dan kriteria kesetimbangan kimia.</p>
+  <p><strong>Catatan:</strong> Subbab 2E mengulas Visualisasi Kurva Energi Bebas Gibbs terhadap Kemajuan Reaksi dalam kerangka kesetimbangan termodinamika dan kriteria kesetimbangan kimia.</p>
   <p><strong>Brief:</strong></p>
   <h4>Tujuan</h4><p>Membaca letak titik minimum pada grafik G vs α untuk memahami reaksi sempurna vs parsial.</p>
   <h4>Poin bahasan</h4><p>Bentuk lembah kurva G(α); mengapa pada suhu sangat tinggi titik minimum bergeser menjauh dari konversi 100% akibat kontribusi entropi pencampuran.</p>
@@ -165,7 +165,7 @@
 
   <details>
   <summary><h3>A. Energi Bebas Gibbs Pembentukan Standar (ḡ_f°)</h3></summary>
-  <p><strong>Catatan:</strong> Subbab 3A mengulas energi bebas gibbs pembentukan standar (ḡ_f°) dalam kerangka energi bebas gibbs pembentukan dan δg° reaksi.</p>
+  <p><strong>Catatan:</strong> Subbab 3A mengulas Energi Bebas Gibbs Pembentukan Standar (ḡ_f°) dalam kerangka energi bebas gibbs pembentukan dan δg° reaksi.</p>
   <p><strong>Brief:</strong></p>
   <h4>Tujuan</h4><p>Membaca nilai ḡ_f° dari tabel referensi dan memahami titik nol bagi unsur murni stabil.</p>
   <h4>Poin bahasan</h4><p>Referensi T_ref = 298,15 K dan P_ref = 1 atm (atau 1 bar); nilai ḡ_f° = 0 untuk O2, N2, H2, dan C(grafit) pada keadaan standar.</p>
@@ -179,7 +179,7 @@
 
   <details>
   <summary><h3>B. Menghitung ΔG° pada Suhu Tinggi Non-Standar</h3></summary>
-  <p><strong>Catatan:</strong> Subbab 3B mengulas menghitung δg° pada suhu tinggi non-standar dalam kerangka energi bebas gibbs pembentukan dan δg° reaksi.</p>
+  <p><strong>Catatan:</strong> Subbab 3B mengulas Menghitung ΔG° pada Suhu Tinggi Non-Standar dalam kerangka energi bebas gibbs pembentukan dan δg° reaksi.</p>
   <p><strong>Brief:</strong></p>
   <h4>Tujuan</h4><p>Menghitung perubahan Gibbs standar pada suhu ruang bakar (1.000–3.000 K) menggunakan tabel h̄(T) dan s̄°(T).</p>
   <h4>Poin bahasan</h4><p>Rumus ΔG°(T) = ΔH°(T) − T·ΔS°(T); cara cepat memanfaatkan tabel JANAF/NIST yang sudah memuat fungsi Gibbs tereduksi.</p>
@@ -193,7 +193,7 @@
 
   <details>
   <summary><h3>C. Hubungan Fundamental ΔG° = −R_u · T · ln(K_p)</h3></summary>
-  <p><strong>Catatan:</strong> Subbab 3C mengulas hubungan fundamental δg° = −r_u · t · ln(k_p) dalam kerangka energi bebas gibbs pembentukan dan δg° reaksi.</p>
+  <p><strong>Catatan:</strong> Subbab 3C mengulas Hubungan Fundamental ΔG° = −R_u · T · ln(K_p) dalam kerangka energi bebas gibbs pembentukan dan δg° reaksi.</p>
   <p><strong>Brief:</strong></p>
   <h4>Tujuan</h4><p>Menurunkan dan menghitung konstanta kesetimbangan K_p langsung dari nilai energi bebas Gibbs standar.</p>
   <h4>Poin bahasan</h4><p>Konstanta gas universal R_u = 8,31446 kJ/(kmol·K); konversi dari ln(K_p) ke K_p = exp(−ΔG° / (R_u·T)); sensitivitas eksponensial terhadap galat ΔG°.</p>
@@ -207,7 +207,7 @@
 
   <details>
   <summary><h3>D. Arti Fisik Nilai K_p Sangat Besar, Mendekati 1, dan Sangat Kecil</h3></summary>
-  <p><strong>Catatan:</strong> Subbab 3D mengulas arti fisik nilai k_p sangat besar, mendekati 1, dan sangat kecil dalam kerangka energi bebas gibbs pembentukan dan δg° reaksi.</p>
+  <p><strong>Catatan:</strong> Subbab 3D mengulas Arti Fisik Nilai K_p Sangat Besar, Mendekati 1, dan Sangat Kecil dalam kerangka energi bebas gibbs pembentukan dan δg° reaksi.</p>
   <p><strong>Brief:</strong></p>
   <h4>Tujuan</h4><p>Menafsirkan besarnya K_p tanpa harus menyelesaikan persamaan aljabar derajat tinggi.</p>
   <h4>Poin bahasan</h4><p>K_p sangat besar (produk mendominasi); K_p ≈ 1 (reaktan dan produk sebanding); K_p sangat kecil (reaksi hampir tidak berjalan).</p>
@@ -221,7 +221,7 @@
 
   <details>
   <summary><h3>E. Pengaruh Penulisan Arah Reaksi dan Kelipatan Koefisien</h3></summary>
-  <p><strong>Catatan:</strong> Subbab 3E mengulas pengaruh penulisan arah reaksi dan kelipatan koefisien dalam kerangka energi bebas gibbs pembentukan dan δg° reaksi.</p>
+  <p><strong>Catatan:</strong> Subbab 3E mengulas Pengaruh Penulisan Arah Reaksi dan Kelipatan Koefisien dalam kerangka energi bebas gibbs pembentukan dan δg° reaksi.</p>
   <p><strong>Brief:</strong></p>
   <h4>Tujuan</h4><p>Menerapkan aturan aljabar manipulasi konstanta K_p untuk reaksi bertingkat atau digabungkan.</p>
   <h4>Poin bahasan</h4><p>Membalik reaksi → K_p baru = 1/K_p; mengalikan koefisien dengan n → K_p baru = (K_p)^n; menjumlahkan dua reaksi → K_p total = K_p1 × K_p2.</p>
@@ -242,7 +242,7 @@
 
   <details>
   <summary><h3>A. Hukum Aksi Massa dalam Bentuk Tekanan Parsial</h3></summary>
-  <p><strong>Catatan:</strong> Subbab 4A mengulas hukum aksi massa dalam bentuk tekanan parsial dalam kerangka konstanta kesetimbangan tekanan (k_p).</p>
+  <p><strong>Catatan:</strong> Subbab 4A mengulas Hukum Aksi Massa dalam Bentuk Tekanan Parsial dalam kerangka konstanta kesetimbangan tekanan (k_p).</p>
   <p><strong>Brief:</strong></p>
   <h4>Tujuan</h4><p>Menuliskan ekspresi K_p untuk sebarang reaksi gas ideal secara konsisten.</p>
   <h4>Poin bahasan</h4><p>Rasio produk terhadap reaktan dipangkatkan koefisien stoikiometri; tekanan referensi standar P_ref = 1 atm sehingga K_p secara formal tidak berdimensi.</p>
@@ -256,7 +256,7 @@
 
   <details>
   <summary><h3>B. Ekspresi K_p dalam Bentuk Mol Setimbang dan Tekanan Total</h3></summary>
-  <p><strong>Catatan:</strong> Subbab 4B mengulas ekspresi k_p dalam bentuk mol setimbang dan tekanan total dalam kerangka konstanta kesetimbangan tekanan (k_p).</p>
+  <p><strong>Catatan:</strong> Subbab 4B mengulas Ekspresi K_p dalam Bentuk Mol Setimbang dan Tekanan Total dalam kerangka konstanta kesetimbangan tekanan (k_p).</p>
   <p><strong>Brief:</strong></p>
   <h4>Tujuan</h4><p>Mengubah persamaan tekanan parsial menjadi bentuk praktis berbasis jumlah mol N_i dari tabel ICE.</p>
   <h4>Poin bahasan</h4><p>Substitusi P_i = (N_i / N_tot) · P; munculnya faktor pengali (P / N_tot)^Δn yang langsung memperlihatkan pengaruh tekanan.</p>
@@ -270,7 +270,7 @@
 
   <details>
   <summary><h3>C. Mengapa Tekanan Memengaruhi Reaksi Saat Δn ≠ 0</h3></summary>
-  <p><strong>Catatan:</strong> Subbab 4C mengulas mengapa tekanan memengaruhi reaksi saat δn ≠ 0 dalam kerangka konstanta kesetimbangan tekanan (k_p).</p>
+  <p><strong>Catatan:</strong> Subbab 4C mengulas Mengapa Tekanan Memengaruhi Reaksi Saat Δn ≠ 0 dalam kerangka konstanta kesetimbangan tekanan (k_p).</p>
   <p><strong>Brief:</strong></p>
   <h4>Tujuan</h4><p>Memahami pergeseran komposisi setimbang terhadap tekanan secara aljabar sekaligus sesuai asas Le Chatelier.</p>
   <h4>Poin bahasan</h4><p>K_p hanya fungsi suhu T (bukan P); untuk menjaga K_p tetap konstan saat P berubah, rasio mol wajib bergeser jika Δn ≠ 0.</p>
@@ -284,7 +284,7 @@
 
   <details>
   <summary><h3>D. Perbedaan Tekanan Referensi 1 atm vs 1 bar</h3></summary>
-  <p><strong>Catatan:</strong> Subbab 4D mengulas perbedaan tekanan referensi 1 atm vs 1 bar dalam kerangka konstanta kesetimbangan tekanan (k_p).</p>
+  <p><strong>Catatan:</strong> Subbab 4D mengulas Perbedaan Tekanan Referensi 1 atm vs 1 bar dalam kerangka konstanta kesetimbangan tekanan (k_p).</p>
   <p><strong>Brief:</strong></p>
   <h4>Tujuan</h4><p>Menghindari galat kecil (≈ 1,3%) akibat perbedaan standar tekanan pada tabel buku teks berbeda.</p>
   <h4>Poin bahasan</h4><p>Nilai 1 atm = 101,325 kPa = 1,01325 bar; perbedaan berpengaruh jika Δn ≠ 0 (terutama saat |Δn| ≥ 2).</p>
@@ -298,7 +298,7 @@
 
   <details>
   <summary><h3>E. Strategi Menyelesaikan Persamaan Non-Linier K_p</h3></summary>
-  <p><strong>Catatan:</strong> Subbab 4E mengulas strategi menyelesaikan persamaan non-linier k_p dalam kerangka konstanta kesetimbangan tekanan (k_p).</p>
+  <p><strong>Catatan:</strong> Subbab 4E mengulas Strategi Menyelesaikan Persamaan Non-Linier K_p dalam kerangka konstanta kesetimbangan tekanan (k_p).</p>
   <p><strong>Brief:</strong></p>
   <h4>Tujuan</h4><p>Mengajarkan metode biseksi atau iterasi sederhana untuk mencari akar α pada persamaan berpangkat pecahan.</p>
   <h4>Poin bahasan</h4><p>Batas fisik domain akar (0 hingga 1); metode coba-banding (trial-and-error) sistematis; validasi kembali hasil ke persamaan K_p awal.</p>
@@ -312,7 +312,7 @@
 
   <details>
   <summary><h3>F. Contoh Verifikasi Pembacaan K_p terhadap Data Suhu Tinggi</h3></summary>
-  <p><strong>Catatan:</strong> Subbab 4F mengulas contoh verifikasi pembacaan k_p terhadap data suhu tinggi dalam kerangka konstanta kesetimbangan tekanan (k_p).</p>
+  <p><strong>Catatan:</strong> Subbab 4F mengulas Contoh Verifikasi Pembacaan K_p terhadap Data Suhu Tinggi dalam kerangka konstanta kesetimbangan tekanan (k_p).</p>
   <p><strong>Brief:</strong></p>
   <h4>Tujuan</h4><p>Memeriksa konsistensi hubungan suhu, K_p, dan arah disosiasi pada pasangan data nyata.</p>
   <h4>Poin bahasan</h4><p>Membandingkan K_p reaksi pembentukan CO2 pada 2.000 K (702,6) dan 2.500 K (23,36); arti fisik bahwa suhu lebih tinggi merusak kestabilan molekul CO2.</p>
@@ -333,7 +333,7 @@
 
   <details>
   <summary><h3>A. Definisi K_c dalam Satuan Konsentrasi Molar</h3></summary>
-  <p><strong>Catatan:</strong> Subbab 5A mengulas definisi k_c dalam satuan konsentrasi molar dalam kerangka konstanta kesetimbangan konsentrasi (k_c) dan konversi k_p–k_c.</p>
+  <p><strong>Catatan:</strong> Subbab 5A mengulas Definisi K_c dalam Satuan Konsentrasi Molar dalam kerangka konstanta kesetimbangan konsentrasi (k_c) dan konversi k_p–k_c.</p>
   <p><strong>Brief:</strong></p>
   <h4>Tujuan</h4><p>Menuliskan ekspresi hukum aksi massa memakai konsentrasi molar [i] = n_i / V.</p>
   <h4>Poin bahasan</h4><p>Hubungan [i] = P_i / (R·T) untuk gas ideal; pemakaian mol/L (M) pada literatur kimia; perhatikan satuan konsentrasi eksplisit.</p>
@@ -347,7 +347,7 @@
 
   <details>
   <summary><h3>B. Penurunan dan Aplikasi Rumus K_p = K_c · (R_u · T)^Δn</h3></summary>
-  <p><strong>Catatan:</strong> Subbab 5B mengulas penurunan dan aplikasi rumus k_p = k_c · (r_u · t)^δn dalam kerangka konstanta kesetimbangan konsentrasi (k_c) dan konversi k_p–k_c.</p>
+  <p><strong>Catatan:</strong> Subbab 5B mengulas Penurunan dan Aplikasi Rumus K_p = K_c · (R_u · T)^Δn dalam kerangka konstanta kesetimbangan konsentrasi (k_c) dan konversi k_p–k_c.</p>
   <p><strong>Brief:</strong></p>
   <h4>Tujuan</h4><p>Mengonversi nilai K_p ke K_c dan sebaliknya dengan disiplin satuan konstanta gas R.</p>
   <h4>Poin bahasan</h4><p>Pemilihan R = 0,082057 L·atm/(mol·K) bila P dalam atm dan konsentrasi dalam mol/L; kasus khusus Δn = 0 menghasilkan K_p = K_c.</p>
@@ -361,7 +361,7 @@
 
   <details>
   <summary><h3>C. Kapan K_c Lebih Praktis daripada K_p</h3></summary>
-  <p><strong>Catatan:</strong> Subbab 5C mengulas kapan k_c lebih praktis daripada k_p dalam kerangka konstanta kesetimbangan konsentrasi (k_c) dan konversi k_p–k_c.</p>
+  <p><strong>Catatan:</strong> Subbab 5C mengulas Kapan K_c Lebih Praktis daripada K_p dalam kerangka konstanta kesetimbangan konsentrasi (k_c) dan konversi k_p–k_c.</p>
   <p><strong>Brief:</strong></p>
   <h4>Tujuan</h4><p>Menentukan pilihan metrik terbaik antara analisis volume tetap (reaktor batch) dan tekanan tetap (ruang bakar aliran).</p>
   <h4>Poin bahasan</h4><p>Sistem volume tetap (silinder/tangki kaku) → K_c; sistem tekanan tetap (boiler, turbin gas, atmosfer) → K_p.</p>
@@ -375,7 +375,7 @@
 
   <details>
   <summary><h3>D. Perbedaan Satuan Tekanan dan Volume pada Konversi K_p–K_c</h3></summary>
-  <p><strong>Catatan:</strong> Subbab 5D mengulas perbedaan satuan tekanan dan volume pada konversi k_p–k_c dalam kerangka konstanta kesetimbangan konsentrasi (k_c) dan konversi k_p–k_c.</p>
+  <p><strong>Catatan:</strong> Subbab 5D mengulas Perbedaan Satuan Tekanan dan Volume pada Konversi K_p–K_c dalam kerangka konstanta kesetimbangan konsentrasi (k_c) dan konversi k_p–k_c.</p>
   <p><strong>Brief:</strong></p>
   <h4>Tujuan</h4><p>Memastikan konsistensi dimensi antara mol/L vs kmol/m^3 saat menggunakan tabel internasional.</p>
   <h4>Poin bahasan</h4><p>Kesetaraan 1 mol/L = 1 kmol/m^3; hubungan 1 bar = 0,08314 L·bar/(mol·K).</p>
@@ -389,7 +389,7 @@
 
   <details>
   <summary><h3>E. Latihan Konversi Multi-Reaksi K_p dan K_c</h3></summary>
-  <p><strong>Catatan:</strong> Subbab 5E mengulas latihan konversi multi-reaksi k_p dan k_c dalam kerangka konstanta kesetimbangan konsentrasi (k_c) dan konversi k_p–k_c.</p>
+  <p><strong>Catatan:</strong> Subbab 5E mengulas Latihan Konversi Multi-Reaksi K_p dan K_c dalam kerangka konstanta kesetimbangan konsentrasi (k_c) dan konversi k_p–k_c.</p>
   <p><strong>Brief:</strong></p>
   <h4>Tujuan</h4><p>Melatih kecepatan dan ketepatan konversi K_p–K_c pada tiga jenis reaksi berbeda (Δn negatif, nol, positif).</p>
   <h4>Poin bahasan</h4><p>Reaksi N2+3H2 ↔ 2NH3 (Δn = −2), CO+H2O ↔ CO2+H2 (Δn = 0), dan CO2 ↔ CO+0,5O2 (Δn = +0,5).</p>
@@ -410,7 +410,7 @@
 
   <details>
   <summary><h3>A. Definisi Derajat Disosiasi (α) dan Persen Disosiasi</h3></summary>
-  <p><strong>Catatan:</strong> Subbab 6A mengulas definisi derajat disosiasi (α) dan persen disosiasi dalam kerangka persen disosiasi dan derajat reaksi.</p>
+  <p><strong>Catatan:</strong> Subbab 6A mengulas Definisi Derajat Disosiasi (α) dan Persen Disosiasi dalam kerangka persen disosiasi dan derajat reaksi.</p>
   <p><strong>Brief:</strong></p>
   <h4>Tujuan</h4><p>Menyatakan fraksi mol awal yang terurai dalam bentuk desimal maupun persentase.</p>
   <h4>Poin bahasan</h4><p>Definisi α = mol terdisosiasi / mol awal (rentang 0 sampai 1); persen disosiasi = α × 100%; hubungan langsung dengan sisa reaktan (1 − α).</p>
@@ -424,7 +424,7 @@
 
   <details>
   <summary><h3>B. Analisis Disosiasi CO2 pada Suhu Ruang Bakar</h3></summary>
-  <p><strong>Catatan:</strong> Subbab 6B mengulas analisis disosiasi co2 pada suhu ruang bakar dalam kerangka persen disosiasi dan derajat reaksi.</p>
+  <p><strong>Catatan:</strong> Subbab 6B mengulas Analisis Disosiasi CO2 pada Suhu Ruang Bakar dalam kerangka persen disosiasi dan derajat reaksi.</p>
   <p><strong>Brief:</strong></p>
   <h4>Tujuan</h4><p>Menghitung pengaruh suhu dan tekanan terhadap kestabilan molekul CO2.</p>
   <h4>Poin bahasan</h4><p>Disosiasi CO2 ↔ CO + 0,5 O2; mengapa kenaikan suhu dari 2.000 K ke 2.500 K menaikkan α hampir sepuluh kali lipat; peran tekanan tinggi menekan α.</p>
@@ -438,7 +438,7 @@
 
   <details>
   <summary><h3>C. Pengantar Disosiasi H2O Menjadi H2 dan O2</h3></summary>
-  <p><strong>Catatan:</strong> Subbab 6C mengulas pengantar disosiasi h2o menjadi h2 dan o2 dalam kerangka persen disosiasi dan derajat reaksi.</p>
+  <p><strong>Catatan:</strong> Subbab 6C mengulas Pengantar Disosiasi H2O Menjadi H2 dan O2 dalam kerangka persen disosiasi dan derajat reaksi.</p>
   <p><strong>Brief:</strong></p>
   <h4>Tujuan</h4><p>Membandingkan kecenderungan disosiasi uap air terhadap CO2 pada suhu yang sama.</p>
   <h4>Poin bahasan</h4><p>Persamaan H2O ↔ H2 + 0,5 O2; bentuk aljabar identik dengan disosiasi CO2 namun nilai K_p,d H2O lebih kecil pada 2.000 K.</p>
@@ -452,13 +452,13 @@
 
   <details>
   <summary><h3>D. Perhitungan Fraksi Mol Campuran dari Nilai α</h3></summary>
-  <p><strong>Catatan:</strong> Subbab 6D mengulas perhitungan fraksi mol campuran dari nilai α dalam kerangka persen disosiasi dan derajat reaksi.</p>
+  <p><strong>Catatan:</strong> Subbab 6D mengulas Perhitungan Fraksi Mol Campuran dari Nilai α dalam kerangka persen disosiasi dan derajat reaksi.</p>
   <p><strong>Brief:</strong></p>
   <h4>Tujuan</h4><p>Mengubah nilai α yang telah ditemukan menjadi komposisi lengkap y_i dan tekanan parsial P_i.</p>
   <h4>Poin bahasan</h4><p>Substitusi balik α ke N_i dan N_tot; pemeriksaan penjumlahan Σy_i = 1 sebagai bukti konsistensi.</p>
   <h4>Definisi &amp; notasi</h4><p>y_CO2 = (1−α)/(1+0,5α); y_CO = α/(1+0,5α); y_O2 = 0,5α/(1+0,5α); rujukan Cengel et al. (2019).</p>
   <h4>Rumus &amp; prosedur</h4><p>Langkah 1) hitung N_tot = 1 + 0,5α, 2) bagi tiap mol setimbang dengan N_tot, 3) verifikasi Σy_i = 1,000.</p>
-  <h4>Contoh &amp; latihan</h4><p>Contoh: untuk α = 0,1424 (2.500 K, 1 atm), N_tot = 1,0712 sehingga y_CO2 = 0,8004, y_CO = 0,1329, dan y_O2 = 0,0665. Latihan: cek jumlah ketiga fraksi mol tersebut (kunci: 0,9998–1,0000 akibat pembulatan).</p>
+  <h4>Contoh &amp; latihan</h4><p>Contoh: untuk α = 0,1424 (2.500 K, 1 atm), N_tot = 1,0712 sehingga y_CO2 = 0,8006, y_CO = 0,1329, dan y_O2 = 0,0665. Latihan: cek jumlah ketiga fraksi mol tersebut (kunci: tepat 1,0000).</p>
   <h4>Batas Cakupan</h4><p>Tidak membahas analisis kromatografi gas buang eksperimental.</p>
   <h4>Keterkaitan</h4><p>Menyediakan komposisi akhir produk yang siap dipakai untuk neraca entalpi Bab 11.</p>
   <h4>Kesalahan umum</h4><p>Melaporkan y_CO = α langsung tanpa membagi dengan N_tot = 1 + 0,5α.</p>
@@ -466,7 +466,7 @@
 
   <details>
   <summary><h3>E. Aproksimasi Analitis untuk Derajat Disosiasi Kecil</h3></summary>
-  <p><strong>Catatan:</strong> Subbab 6E mengulas aproksimasi analitis untuk derajat disosiasi kecil dalam kerangka persen disosiasi dan derajat reaksi.</p>
+  <p><strong>Catatan:</strong> Subbab 6E mengulas Aproksimasi Analitis untuk Derajat Disosiasi Kecil dalam kerangka persen disosiasi dan derajat reaksi.</p>
   <p><strong>Brief:</strong></p>
   <h4>Tujuan</h4><p>Menyederhanakan persamaan pangkat pecahan saat α sangat kecil (mis. di bawah 5%) agar cepat dihitung manual.</p>
   <h4>Poin bahasan</h4><p>Mengambil 1 − α ≈ 1 dan 1 + 0,5α ≈ 1 menghasilkan bentuk tertutup α ≈ (√2 · K_p,d / √P)^(2/3); cek syarat validitas.</p>
@@ -487,7 +487,7 @@
 
   <details>
   <summary><h3>A. Penurunan Persamaan Diferensial van &#x27;t Hoff</h3></summary>
-  <p><strong>Catatan:</strong> Subbab 7A mengulas penurunan persamaan diferensial van &#x27;t hoff dalam kerangka pengaruh suhu terhadap kesetimbangan: persamaan van &#x27;t hoff.</p>
+  <p><strong>Catatan:</strong> Subbab 7A mengulas Penurunan Persamaan Diferensial van &#x27;t Hoff dalam kerangka pengaruh suhu terhadap kesetimbangan: persamaan van &#x27;t hoff.</p>
   <p><strong>Brief:</strong></p>
   <h4>Tujuan</h4><p>Menghubungkan laju perubahan ln(K_p) terhadap suhu dengan entalpi reaksi standar ΔH°.</p>
   <h4>Poin bahasan</h4><p>Turunan dari persamaan Gibbs–Helmholtz dan ΔG° = −R_u·T·ln(K_p); tanda positif pada reaksi endotermik dan negatif pada eksotermik.</p>
@@ -501,7 +501,7 @@
 
   <details>
   <summary><h3>B. Bentuk Integral van &#x27;t Hoff (Asumsi ΔH° Konstan)</h3></summary>
-  <p><strong>Catatan:</strong> Subbab 7B mengulas bentuk integral van &#x27;t hoff (asumsi δh° konstan) dalam kerangka pengaruh suhu terhadap kesetimbangan: persamaan van &#x27;t hoff.</p>
+  <p><strong>Catatan:</strong> Subbab 7B mengulas Bentuk Integral van &#x27;t Hoff (Asumsi ΔH° Konstan) dalam kerangka pengaruh suhu terhadap kesetimbangan: persamaan van &#x27;t hoff.</p>
   <p><strong>Brief:</strong></p>
   <h4>Tujuan</h4><p>Menghitung nilai K_p pada suhu baru T_2 jika diketahui K_p1 pada T_1 dan nilai ΔH° rata-rata.</p>
   <h4>Poin bahasan</h4><p>Bentuk praktis integrasi pada rentang suhu terbatas: ln(K_p2/K_p1) = −(ΔH°/R_u)·(1/T_2 − 1/T_1); syarat akurasi ΔH° relatif datar.</p>
@@ -515,7 +515,7 @@
 
   <details>
   <summary><h3>C. Grafik Arrhenius/van &#x27;t Hoff: ln(K_p) vs 1/T</h3></summary>
-  <p><strong>Catatan:</strong> Subbab 7C mengulas grafik arrhenius/van &#x27;t hoff: ln(k_p) vs 1/t dalam kerangka pengaruh suhu terhadap kesetimbangan: persamaan van &#x27;t hoff.</p>
+  <p><strong>Catatan:</strong> Subbab 7C mengulas Grafik Arrhenius/van &#x27;t Hoff: ln(K_p) vs 1/T dalam kerangka pengaruh suhu terhadap kesetimbangan: persamaan van &#x27;t hoff.</p>
   <p><strong>Brief:</strong></p>
   <h4>Tujuan</h4><p>Membaca entalpi reaksi rata-rata ΔH° langsung dari kemiringan garis lurus grafik eksperimen.</p>
   <h4>Poin bahasan</h4><p>Persamaan garis lurus y = m·x + c dengan y = ln(K_p), x = 1/T, dan kemiringan m = −ΔH°/R_u.</p>
@@ -529,7 +529,7 @@
 
   <details>
   <summary><h3>D. Menaksir Batas Kesalahan Asumsi ΔH° Konstan</h3></summary>
-  <p><strong>Catatan:</strong> Subbab 7D mengulas menaksir batas kesalahan asumsi δh° konstan dalam kerangka pengaruh suhu terhadap kesetimbangan: persamaan van &#x27;t hoff.</p>
+  <p><strong>Catatan:</strong> Subbab 7D mengulas Menaksir Batas Kesalahan Asumsi ΔH° Konstan dalam kerangka pengaruh suhu terhadap kesetimbangan: persamaan van &#x27;t hoff.</p>
   <p><strong>Brief:</strong></p>
   <h4>Tujuan</h4><p>Mengetahui kapan persamaan van &#x27;t Hoff dua-titik tetap akurat dan kapan harus memakai nilai ΔH° rata-rata.</p>
   <h4>Poin bahasan</h4><p>Perbedaan kecil Δc_p reaksi pada rentang suhu sempit; penggunaan ΔH° pada suhu rata-rata T_avg = (T_1+T_2)/2 untuk memperpanjang akurasi.</p>
@@ -543,7 +543,7 @@
 
   <details>
   <summary><h3>E. Ringkasan Pengaruh Suhu (Endotermik vs Eksotermik)</h3></summary>
-  <p><strong>Catatan:</strong> Subbab 7E mengulas ringkasan pengaruh suhu (endotermik vs eksotermik) dalam kerangka pengaruh suhu terhadap kesetimbangan: persamaan van &#x27;t hoff.</p>
+  <p><strong>Catatan:</strong> Subbab 7E mengulas Ringkasan Pengaruh Suhu (Endotermik vs Eksotermik) dalam kerangka pengaruh suhu terhadap kesetimbangan: persamaan van &#x27;t hoff.</p>
   <p><strong>Brief:</strong></p>
   <h4>Tujuan</h4><p>Merangkum arah pergeseran reaksi akibat pemanasan atau pendinginan dalam satu matriks ringkas.</p>
   <h4>Poin bahasan</h4><p>Reaksi eksotermik (pembakaran, sintesis amonia): suhu rendah memaksimalkan K_p; reaksi endotermik (disosiasi, reforming): suhu tinggi memaksimalkan K_p.</p>
@@ -564,7 +564,7 @@
 
   <details>
   <summary><h3>A. Pergeseran Kesetimbangan akibat Perubahan Tekanan Total</h3></summary>
-  <p><strong>Catatan:</strong> Subbab 8A mengulas pergeseran kesetimbangan akibat perubahan tekanan total dalam kerangka pengaruh tekanan, volume, dan gas inert.</p>
+  <p><strong>Catatan:</strong> Subbab 8A mengulas Pergeseran Kesetimbangan akibat Perubahan Tekanan Total dalam kerangka pengaruh tekanan, volume, dan gas inert.</p>
   <p><strong>Brief:</strong></p>
   <h4>Tujuan</h4><p>Memprediksi arah pergeseran mol reaksi pada T konstan berdasarkan nilai Δn.</p>
   <h4>Poin bahasan</h4><p>Tiga kasus: Δn positif (tekanan tinggi menghambat produk), Δn negatif (tekanan tinggi mendukung produk), Δn = 0 (tidak bergantung pada tekanan).</p>
@@ -578,21 +578,21 @@
 
   <details>
   <summary><h3>B. Penambahan Gas Inert pada Tekanan Tetap vs Volume Tetap</h3></summary>
-  <p><strong>Catatan:</strong> Subbab 8B mengulas penambahan gas inert pada tekanan tetap vs volume tetap dalam kerangka pengaruh tekanan, volume, dan gas inert.</p>
+  <p><strong>Catatan:</strong> Subbab 8B mengulas Penambahan Gas Inert pada Tekanan Tetap vs Volume Tetap dalam kerangka pengaruh tekanan, volume, dan gas inert.</p>
   <p><strong>Brief:</strong></p>
   <h4>Tujuan</h4><p>Membedakan dua skenario injeksi gas mulia/N2 yang sering menjadi jebakan klasik.</p>
   <h4>Poin bahasan</h4><p>Pada P konstan: volume membesar, N_tot membesar, sehingga P_i turun — bekerja seperti penurunan tekanan (menggeser ke sisi mol lebih banyak!). Pada V konstan: P_i tidak berubah sehingga komposisi setimbang tidak bergeser.</p>
   <h4>Definisi &amp; notasi</h4><p>P_const: (P/N_tot)^Δn turun bila N_inert naik; V_const: [i] = n_i/V tetap; rujukan Moran et al. (2018).</p>
   <h4>Rumus &amp; prosedur</h4><p>Langkah 1) pastikan apakah wadah bertekanan tetap atau kaku (V tetap), 2) jika P tetap hitung N_tot baru termasuk gas inert, 3) jika V tetap simpulkan tidak ada pergeseran.</p>
   <h4>Contoh &amp; latihan</h4><p>Contoh: pada pembakaran udara (banyak N2 inert) bertekanan tetap 1 atm, penambahan N2 menaikkan N_tot sehingga memperbesar derajat disosiasi CO2 dibanding pembakaran oksigen murni pada suhu sama. Latihan: sebutkan efek menambah helium ke tangki kaku (V tetap) berisi CO2 setimbang.</p>
-  <h4>Batas Cakupan</h4><p>Tidak membahas perubahan suhu adiabatik akibat kapasitas panas gas inert (lihat Bab 11).</p>
+  <h4>Batas Cakupan</h4><p>Tidak membahas perubahan suhu adiabatik akibat kapasitas panas gas inert (lihat Bab 9D).</p>
   <h4>Keterkaitan</h4><p>Menjelaskan secara tuntas peran komponen inert yang diperkenalkan di Bab 1D.</p>
   <h4>Kesalahan umum</h4><p>Mengatakan penambahan gas inert tidak pernah memengaruhi kesetimbangan pada kondisi apa pun.</p>
   </details>
 
   <details>
   <summary><h3>C. Penambahan Salah Satu Pereaksi (Excess Air)</h3></summary>
-  <p><strong>Catatan:</strong> Subbab 8C mengulas penambahan salah satu pereaksi (excess air) dalam kerangka pengaruh tekanan, volume, dan gas inert.</p>
+  <p><strong>Catatan:</strong> Subbab 8C mengulas Penambahan Salah Satu Pereaksi (Excess Air) dalam kerangka pengaruh tekanan, volume, dan gas inert.</p>
   <p><strong>Brief:</strong></p>
   <h4>Tujuan</h4><p>Menunjukkan bagaimana udara berlebih (excess air) menekan pembentukan CO akibat disosiasi.</p>
   <h4>Poin bahasan</h4><p>Kehadiran O2 berlebih di sisi produk disosiasi CO2 ↔ CO + 0,5 O2 menggeser kesetimbangan kembali ke kiri membentuk CO2.</p>
@@ -600,13 +600,13 @@
   <h4>Rumus &amp; prosedur</h4><p>Langkah 1) masukkan mol O2 berlebih ke baris I tabel ICE, 2) perhatikan bahwa mol O2 tidak lagi nol di awal disosiasi, 3) hitung ulang α yang jauh lebih kecil.</p>
   <h4>Contoh &amp; latihan</h4><p>Contoh: sedikit oksigen berlebih pada ruang bakar boiler tidak hanya mencegah pembakaran tak sempurna fisik, tetapi juga secara termodinamika menekan disosiasi CO2 menjadi CO beracun. Latihan: jelaskan efek penambahan H2 berlebih pada reaksi H2O ↔ H2 + 0,5 O2.</p>
   <h4>Batas Cakupan</h4><p>Tidak membahas optimasi rasio udara-bahan bakar mesin injeksi modern.</p>
-  <h4>Keterkaitan</h4><p>Menjembatani teori kesetimbangan menuju praktik pembakaran Bab 11–12.</p>
+  <h4>Keterkaitan</h4><p>Menjembatani teori kesetimbangan menuju praktik pembakaran Bab 9 dan kontrol NO_x pada Bab 12.</p>
   <h4>Kesalahan umum</h4><p>Mengabaikan efek pengenceran N2 yang ikut terbawa bersama udara berlebih.</p>
   </details>
 
   <details>
   <summary><h3>D. Komparasi Kuantitatif: Tekanan vs Suhu terhadap Disosiasi</h3></summary>
-  <p><strong>Catatan:</strong> Subbab 8D mengulas komparasi kuantitatif: tekanan vs suhu terhadap disosiasi dalam kerangka pengaruh tekanan, volume, dan gas inert.</p>
+  <p><strong>Catatan:</strong> Subbab 8D mengulas Komparasi Kuantitatif: Tekanan vs Suhu terhadap Disosiasi dalam kerangka pengaruh tekanan, volume, dan gas inert.</p>
   <p><strong>Brief:</strong></p>
   <h4>Tujuan</h4><p>Membandingkan sensitivitas α terhadap perubahan tekanan 10× dibanding kenaikan suhu 500 K.</p>
   <h4>Poin bahasan</h4><p>Efek eksponensial suhu (van &#x27;t Hoff) jauh lebih dominan dibanding efek pangkat pecahan tekanan.</p>
@@ -620,7 +620,7 @@
 
   <details>
   <summary><h3>E. Ringkasan Asas Le Chatelier dalam Persamaan Aljabar</h3></summary>
-  <p><strong>Catatan:</strong> Subbab 8E mengulas ringkasan asas le chatelier dalam persamaan aljabar dalam kerangka pengaruh tekanan, volume, dan gas inert.</p>
+  <p><strong>Catatan:</strong> Subbab 8E mengulas Ringkasan Asas Le Chatelier dalam Persamaan Aljabar dalam kerangka pengaruh tekanan, volume, dan gas inert.</p>
   <p><strong>Brief:</strong></p>
   <h4>Tujuan</h4><p>Menerjemahkan prinsip kualitatif Le Chatelier menjadi aturan matematis yang bebas keraguan.</p>
   <h4>Poin bahasan</h4><p>Setiap gangguan (T, P, komposisi) selalu direspons sistem untuk menjaga kesamaan sisi kiri (K_p(T)) dan sisi kanan (rasio mol × (P/N_tot)^Δn).</p>
@@ -628,7 +628,7 @@
   <h4>Rumus &amp; prosedur</h4><p>Langkah 1) evaluasi apakah gangguan mengubah sisi kiri (hanya T!) atau sisi kanan (P, N_inert, N_i), 2) geser komposisi agar persamaan kembali seimbang.</p>
   <h4>Contoh &amp; latihan</h4><p>Contoh: tidak seperti tekanan dan inert, perubahan suhu selalu memaksa penyesuaian kedua sisi sekaligus karena nilai K_p(T) ikut berganti. Latihan: uji aturan tersebut pada kasus ekstraksi produk uap dari reaktor.</p>
   <h4>Batas Cakupan</h4><p>Tidak membahas aturan Le Chatelier pada kesetimbangan fase larutan.</p>
-  <h4>Keterkaitan</h4><p>Menutup Bab 8 dan menyiapkan studi aplikasi pembakaran Bab 9–11.</p>
+  <h4>Keterkaitan</h4><p>Menutup Bab 8 dan menyiapkan studi aplikasi pembakaran Bab 9 dan Bab 12.</p>
   <h4>Kesalahan umum</h4><p>Memakai asas Le Chatelier secara verbal tanpa memeriksa apakah Δn bernilai nol atau tidak.</p>
   </details>
 
@@ -641,7 +641,7 @@
 
   <details>
   <summary><h3>A. Mengapa Suhu Nyala Aktual Lebih Rendah dari Nilai Teoretis</h3></summary>
-  <p><strong>Catatan:</strong> Subbab 9A mengulas mengapa suhu nyala aktual lebih rendah dari nilai teoretis dalam kerangka aplikasi pembakaran: disosiasi pada suhu nyala adiabatik.</p>
+  <p><strong>Catatan:</strong> Subbab 9A mengulas Mengapa Suhu Nyala Aktual Lebih Rendah dari Nilai Teoretis dalam kerangka aplikasi pembakaran: disosiasi pada suhu nyala adiabatik.</p>
   <p><strong>Brief:</strong></p>
   <h4>Tujuan</h4><p>Menjelaskan mekanisme penyerapan kalor oleh reaksi disosiasi endotermik di suhu tinggi.</p>
   <h4>Poin bahasan</h4><p>Energi pembakaran sebagian terpakai memutus ikatan CO2 → CO + 0,5 O2 dan H2O → H2 + 0,5 O2; akibatnya energi termal untuk menaikkan suhu gas berkurang.</p>
@@ -655,7 +655,7 @@
 
   <details>
   <summary><h3>B. Konsep Iterasi Kopel Energi dan Kesetimbangan Kimia</h3></summary>
-  <p><strong>Catatan:</strong> Subbab 9B mengulas konsep iterasi kopel energi dan kesetimbangan kimia dalam kerangka aplikasi pembakaran: disosiasi pada suhu nyala adiabatik.</p>
+  <p><strong>Catatan:</strong> Subbab 9B mengulas Konsep Iterasi Kopel Energi dan Kesetimbangan Kimia dalam kerangka aplikasi pembakaran: disosiasi pada suhu nyala adiabatik.</p>
   <p><strong>Brief:</strong></p>
   <h4>Tujuan</h4><p>Menjelaskan alur iterasi untuk menemukan suhu nyala adiabatik dengan disosiasi.</p>
   <h4>Poin bahasan</h4><p>Ketergantungan melingkar: suhu T menentukan K_p(T) → K_p menentukan komposisi α → komposisi α menentukan H_produk(T) → H_produk harus sama dengan H_reaktan.</p>
@@ -669,7 +669,7 @@
 
   <details>
   <summary><h3>C. Dampak Disosiasi terhadap Pembentukan CO dan O2 Sisa</h3></summary>
-  <p><strong>Catatan:</strong> Subbab 9C mengulas dampak disosiasi terhadap pembentukan co dan o2 sisa dalam kerangka aplikasi pembakaran: disosiasi pada suhu nyala adiabatik.</p>
+  <p><strong>Catatan:</strong> Subbab 9C mengulas Dampak Disosiasi terhadap Pembentukan CO dan O2 Sisa dalam kerangka aplikasi pembakaran: disosiasi pada suhu nyala adiabatik.</p>
   <p><strong>Brief:</strong></p>
   <h4>Tujuan</h4><p>Menunjukkan mengapa gas buang pembakaran suhu sangat tinggi tetap mengandung CO meski udara cukup.</p>
   <h4>Poin bahasan</h4><p>Keseimbangan kimia lokal menghasilkan CO dan O2 bersamaan pada suhu tinggi; pendinginan cepat (quenching) dapat membekukan sebagian CO sebelum sempat bereaksi ulang.</p>
@@ -683,7 +683,7 @@
 
   <details>
   <summary><h3>D. Pengaruh Pengenceran Nitrogen pada Pembakaran Udara vs Oksigen</h3></summary>
-  <p><strong>Catatan:</strong> Subbab 9D mengulas pengaruh pengenceran nitrogen pada pembakaran udara vs oksigen dalam kerangka aplikasi pembakaran: disosiasi pada suhu nyala adiabatik.</p>
+  <p><strong>Catatan:</strong> Subbab 9D mengulas Pengaruh Pengenceran Nitrogen pada Pembakaran Udara vs Oksigen dalam kerangka aplikasi pembakaran: disosiasi pada suhu nyala adiabatik.</p>
   <p><strong>Brief:</strong></p>
   <h4>Tujuan</h4><p>Membandingkan penurunan suhu nyala akibat gas inert N2 terhadap penurunan akibat disosiasi.</p>
   <h4>Poin bahasan</h4><p>Pada pembakaran udara, N2 menyerap kalor sehingga suhu turun dari ~3.000 K (O2 murni) ke ~2.200 K (udara) — secara otomatis menekan disosiasi secara drastis.</p>
@@ -697,7 +697,7 @@
 
   <details>
   <summary><h3>E. Ringkasan Peran Kesetimbangan Kimia pada Desain Ruang Bakar</h3></summary>
-  <p><strong>Catatan:</strong> Subbab 9E mengulas ringkasan peran kesetimbangan kimia pada desain ruang bakar dalam kerangka aplikasi pembakaran: disosiasi pada suhu nyala adiabatik.</p>
+  <p><strong>Catatan:</strong> Subbab 9E mengulas Ringkasan Peran Kesetimbangan Kimia pada Desain Ruang Bakar dalam kerangka aplikasi pembakaran: disosiasi pada suhu nyala adiabatik.</p>
   <p><strong>Brief:</strong></p>
   <h4>Tujuan</h4><p>Merangkum mengapa insinyur mesin memakai batas suhu maksimum ruang bakar berbasis kesetimbangan dan material.</p>
   <h4>Poin bahasan</h4><p>Batas ketahanan material sudu turbin (~1.500–1.700 K), emisi NO_x/CO, serta efisiensi pembakaran aktual.</p>
@@ -718,7 +718,7 @@
 
   <details>
   <summary><h3>A. Definisi Reaksi Homogen dan Heterogen</h3></summary>
-  <p><strong>Catatan:</strong> Subbab 10A mengulas definisi reaksi homogen dan heterogen dalam kerangka reaksi homogen vs heterogen pengantar.</p>
+  <p><strong>Catatan:</strong> Subbab 10A mengulas Definisi Reaksi Homogen dan Heterogen dalam kerangka reaksi homogen vs heterogen pengantar.</p>
   <p><strong>Brief:</strong></p>
   <h4>Tujuan</h4><p>Mengklasifikasikan sistem reaksi berdasarkan jumlah fasa yang terlibat di dalam campuran.</p>
   <h4>Poin bahasan</h4><p>Homogen: semua reaktan dan produk berada pada satu fasa (contoh CO + 0,5 O2 ↔ CO2); Heterogen: melibatkan lebih dari satu fasa (contoh pembakaran karbon padat C_s + O2 ↔ CO2).</p>
@@ -732,7 +732,7 @@
 
   <details>
   <summary><h3>B. Aturan Penulisan K_p untuk Reaksi Heterogen (Aktivitas = 1)</h3></summary>
-  <p><strong>Catatan:</strong> Subbab 10B mengulas aturan penulisan k_p untuk reaksi heterogen (aktivitas = 1) dalam kerangka reaksi homogen vs heterogen pengantar.</p>
+  <p><strong>Catatan:</strong> Subbab 10B mengulas Aturan Penulisan K_p untuk Reaksi Heterogen (Aktivitas = 1) dalam kerangka reaksi homogen vs heterogen pengantar.</p>
   <p><strong>Brief:</strong></p>
   <h4>Tujuan</h4><p>Menjelaskan mengapa padatan dan cairan murni tidak muncul dalam ekspresi konstanta K_p.</p>
   <h4>Poin bahasan</h4><p>Aktivitas termodinamika fasa padat/cair murni bernilai konstan ≈ 1 pada tekanan moderat; hanya spesies fasa gas yang masuk ke K_p.</p>
@@ -746,7 +746,7 @@
 
   <details>
   <summary><h3>C. Aplikasi: Reaksi Boudouard dan Gasifikasi Karbon</h3></summary>
-  <p><strong>Catatan:</strong> Subbab 10C mengulas aplikasi: reaksi boudouard dan gasifikasi karbon dalam kerangka reaksi homogen vs heterogen pengantar.</p>
+  <p><strong>Catatan:</strong> Subbab 10C mengulas Aplikasi: Reaksi Boudouard dan Gasifikasi Karbon dalam kerangka reaksi homogen vs heterogen pengantar.</p>
   <p><strong>Brief:</strong></p>
   <h4>Tujuan</h4><p>Memberikan contoh nyata industri tentang pentingnya reaksi heterogen dalam konversi bahan bakar padat.</p>
   <h4>Poin bahasan</h4><p>Kesetimbangan C(s) + CO2(g) ↔ 2 CO(g) pada tungku dan gasifier; suhu tinggi menggeser reaksi ke kanan menghasilkan gas CO bahan bakar (syngas).</p>
@@ -760,7 +760,7 @@
 
   <details>
   <summary><h3>D. Kesetimbangan Fasa sebagai Kasus Khusus Heterogen</h3></summary>
-  <p><strong>Catatan:</strong> Subbab 10D mengulas kesetimbangan fasa sebagai kasus khusus heterogen dalam kerangka reaksi homogen vs heterogen pengantar.</p>
+  <p><strong>Catatan:</strong> Subbab 10D mengulas Kesetimbangan Fasa sebagai Kasus Khusus Heterogen dalam kerangka reaksi homogen vs heterogen pengantar.</p>
   <p><strong>Brief:</strong></p>
   <h4>Tujuan</h4><p>Menautkan penguapan air (tekanan jenuh P_sat) dengan hukum aksi massa sederhana.</p>
   <h4>Poin bahasan</h4><p>Proses H2O(l) ↔ H2O(g) memiliki K_p = P_H2O = P_sat(T); menyatukan kembali konsep tabel uap dengan persamaan van &#x27;t Hoff (Clausius–Clapeyron).</p>
@@ -774,7 +774,7 @@
 
   <details>
   <summary><h3>E. Syarat Fisik Keberadaan Seluruh Fasa</h3></summary>
-  <p><strong>Catatan:</strong> Subbab 10E mengulas syarat fisik keberadaan seluruh fasa dalam kerangka reaksi homogen vs heterogen pengantar.</p>
+  <p><strong>Catatan:</strong> Subbab 10E mengulas Syarat Fisik Keberadaan Seluruh Fasa dalam kerangka reaksi homogen vs heterogen pengantar.</p>
   <p><strong>Brief:</strong></p>
   <h4>Tujuan</h4><p>Memastikan pembaca mengecek ketersediaan massa zat padat agar rumus heterogen tetap valid.</p>
   <h4>Poin bahasan</h4><p>Jika seluruh padatan CaCO3 habis terurai, sistem berubah menjadi gas murni dan tidak lagi berada di titik kesetimbangan heterogen.</p>
@@ -795,7 +795,7 @@
 
   <details>
   <summary><h3>A. Gambaran Tiga Jenis Reaktor Dasar (Batch, CSTR, PFR)</h3></summary>
-  <p><strong>Catatan:</strong> Subbab 11A mengulas gambaran tiga jenis reaktor dasar (batch, cstr, pfr) dalam kerangka pengantar sekilas reaktor kimia dan batas bidang.</p>
+  <p><strong>Catatan:</strong> Subbab 11A mengulas Gambaran Tiga Jenis Reaktor Dasar (Batch, CSTR, PFR) dalam kerangka pengantar sekilas reaktor kimia dan batas bidang.</p>
   <p><strong>Brief:</strong></p>
   <h4>Tujuan</h4><p>Mengenali ciri umum tiga model reaktor ideal dalam rekayasa proses.</p>
   <h4>Poin bahasan</h4><p>Batch (sistem tertutup tanpa aliran masuk-keluar), CSTR (aliran kontinu teraduk sempurna, kondisi seragam), dan PFR (aliran sumbat kontinu dalam pipa).</p>
@@ -809,7 +809,7 @@
 
   <details>
   <summary><h3>B. Konsep Konversi Maksimum Termodinamika vs Konversi Aktual</h3></summary>
-  <p><strong>Catatan:</strong> Subbab 11B mengulas konsep konversi maksimum termodinamika vs konversi aktual dalam kerangka pengantar sekilas reaktor kimia dan batas bidang.</p>
+  <p><strong>Catatan:</strong> Subbab 11B mengulas Konsep Konversi Maksimum Termodinamika vs Konversi Aktual dalam kerangka pengantar sekilas reaktor kimia dan batas bidang.</p>
   <p><strong>Brief:</strong></p>
   <h4>Tujuan</h4><p>Membedakan batas atas yang diizinkan K_p dari hasil nyata yang dicapai di reaktor.</p>
   <h4>Poin bahasan</h4><p>Konversi kesetimbangan X_eq sebagai langit-langit termodinamika; konversi aktual X_act ≤ X_eq karena keterbatasan waktu tinggal dan laju reaksi.</p>
@@ -823,7 +823,7 @@
 
   <details>
   <summary><h3>C. Manajemen Panas Reaksi pada Reaktor (Isotermal vs Adiabatik)</h3></summary>
-  <p><strong>Catatan:</strong> Subbab 11C mengulas manajemen panas reaksi pada reaktor (isotermal vs adiabatik) dalam kerangka pengantar sekilas reaktor kimia dan batas bidang.</p>
+  <p><strong>Catatan:</strong> Subbab 11C mengulas Manajemen Panas Reaksi pada Reaktor (Isotermal vs Adiabatik) dalam kerangka pengantar sekilas reaktor kimia dan batas bidang.</p>
   <p><strong>Brief:</strong></p>
   <h4>Tujuan</h4><p>Menghubungkan tanda ΔH° reaksi dengan kebutuhan pendingin atau pemanas reaktor.</p>
   <h4>Poin bahasan</h4><p>Reaksi eksotermik menaikkan suhu reaktor adiabatik (risiko runaway atau pergeseran K_p balik); reaksi endotermik mendinginkan campuran sehingga perlu pasokan panas.</p>
@@ -837,7 +837,7 @@
 
   <details>
   <summary><h3>D. Pendaurulangan Aliran (Recycle) untuk Mengatasi Batas X_eq</h3></summary>
-  <p><strong>Catatan:</strong> Subbab 11D mengulas pendaurulangan aliran (recycle) untuk mengatasi batas x_eq dalam kerangka pengantar sekilas reaktor kimia dan batas bidang.</p>
+  <p><strong>Catatan:</strong> Subbab 11D mengulas Pendaurulangan Aliran (Recycle) untuk Mengatasi Batas X_eq dalam kerangka pengantar sekilas reaktor kimia dan batas bidang.</p>
   <p><strong>Brief:</strong></p>
   <h4>Tujuan</h4><p>Menjelaskan konsep sederhana bagaimana industri meningkatkan konversi total melampaui batas satu lintasan.</p>
   <h4>Poin bahasan</h4><p>Pemisahan produk dari reaktan yang belum bereaksi lalu mengembalikan reaktan ke umpan masuk (mis. kondensasi NH3 cair dalam sintesis amonia).</p>
@@ -851,7 +851,7 @@
 
   <details>
   <summary><h3>E. Peta Batas Menuju Bidang 07 Kimia</h3></summary>
-  <p><strong>Catatan:</strong> Subbab 11E mengulas peta batas menuju bidang 07 kimia dalam kerangka pengantar sekilas reaktor kimia dan batas bidang.</p>
+  <p><strong>Catatan:</strong> Subbab 11E mengulas Peta Batas Menuju Bidang 07 Kimia dalam kerangka pengantar sekilas reaktor kimia dan batas bidang.</p>
   <p><strong>Brief:</strong></p>
   <h4>Tujuan</h4><p>Menegaskan topik lanjutan mana yang dipelajari pada buku-buku bidang Kimia dan Teknik Kimia.</p>
   <h4>Poin bahasan</h4><p>Kinetika reaksi penuh, mekanisme katalis, neraca massa pabrik lengkap, kimia organik, dan desain reaktor industri berada di luar cakupan Teknik Mesin/Termodinamika Teknik.</p>
@@ -872,7 +872,7 @@
 
   <details>
   <summary><h3>A. Kesetimbangan Pembentukan NO di Suhu Tinggi</h3></summary>
-  <p><strong>Catatan:</strong> Subbab 12A mengulas kesetimbangan pembentukan no di suhu tinggi dalam kerangka pengantar pembentukan no_x dan reaksi simultan sederhana.</p>
+  <p><strong>Catatan:</strong> Subbab 12A mengulas Kesetimbangan Pembentukan NO di Suhu Tinggi dalam kerangka pengantar pembentukan no_x dan reaksi simultan sederhana.</p>
   <p><strong>Brief:</strong></p>
   <h4>Tujuan</h4><p>Menjelaskan mengapa nitrogen udara mulai bereaksi dengan oksigen saat suhu melampaui 1.800 K.</p>
   <h4>Poin bahasan</h4><p>Reaksi 0,5 N2 + 0,5 O2 ↔ NO (Δn = 0, endotermik kuat); pengaruh eksponensial suhu terhadap K_p; ketidaktergantungan terhadap tekanan.</p>
@@ -886,7 +886,7 @@
 
   <details>
   <summary><h3>B. Konsep Reaksi Simultan (CO2 dan H2O Bersamaan)</h3></summary>
-  <p><strong>Catatan:</strong> Subbab 12B mengulas konsep reaksi simultan (co2 dan h2o bersamaan) dalam kerangka pengantar pembentukan no_x dan reaksi simultan sederhana.</p>
+  <p><strong>Catatan:</strong> Subbab 12B mengulas Konsep Reaksi Simultan (CO2 dan H2O Bersamaan) dalam kerangka pengantar pembentukan no_x dan reaksi simultan sederhana.</p>
   <p><strong>Brief:</strong></p>
   <h4>Tujuan</h4><p>Memahami mengapa perhitungan kesetimbangan pembakaran nyata membutuhkan lebih dari satu persamaan K_p.</p>
   <h4>Poin bahasan</h4><p>Spesies CO2, CO, H2O, H2, dan O2 saling berbagi oksigen bebas yang sama; kebutuhan menyelesaikan dua persamaan K_p secara serentak bersama neraca atom C, H, dan O.</p>
@@ -900,7 +900,7 @@
 
   <details>
   <summary><h3>C. Reaksi Water-Gas Shift (CO + H2O ↔ CO2 + H2)</h3></summary>
-  <p><strong>Catatan:</strong> Subbab 12C mengulas reaksi water-gas shift (co + h2o ↔ co2 + h2) dalam kerangka pengantar pembentukan no_x dan reaksi simultan sederhana.</p>
+  <p><strong>Catatan:</strong> Subbab 12C mengulas Reaksi Water-Gas Shift (CO + H2O ↔ CO2 + H2) dalam kerangka pengantar pembentukan no_x dan reaksi simultan sederhana.</p>
   <p><strong>Brief:</strong></p>
   <h4>Tujuan</h4><p>Menggunakan reaksi Δn = 0 ini sebagai contoh ideal reaksi simultan dan penyederhanaan aturan K_p.</p>
   <h4>Poin bahasan</h4><p>Aturan penggabungan K_p = K_p(CO2) / K_p(H2O); sifat tidak bergantung tekanan (Δn = 0); peran dalam produksi hidrogen dan gasifier.</p>
@@ -914,7 +914,7 @@
 
   <details>
   <summary><h3>D. Neraca Unsur (Atom Balance) dalam Campuran Reaktif</h3></summary>
-  <p><strong>Catatan:</strong> Subbab 12D mengulas neraca unsur (atom balance) dalam campuran reaktif dalam kerangka pengantar pembentukan no_x dan reaksi simultan sederhana.</p>
+  <p><strong>Catatan:</strong> Subbab 12D mengulas Neraca Unsur (Atom Balance) dalam Campuran Reaktif dalam kerangka pengantar pembentukan no_x dan reaksi simultan sederhana.</p>
   <p><strong>Brief:</strong></p>
   <h4>Tujuan</h4><p>Memeriksa kelengkapan stoikiometri reaksi dengan menghitung atom C, H, O, dan N sebelum dan sesudah reaksi.</p>
   <h4>Poin bahasan</h4><p>Hukum kekekalan massa pada tingkat atom (unsur tidak berubah meski molekul terpecah); menyusun persamaan pembantu selain K_p.</p>
@@ -928,7 +928,7 @@
 
   <details>
   <summary><h3>E. Ringkasan Peran Termodinamika dalam Analisis Emisi</h3></summary>
-  <p><strong>Catatan:</strong> Subbab 12E mengulas ringkasan peran termodinamika dalam analisis emisi dalam kerangka pengantar pembentukan no_x dan reaksi simultan sederhana.</p>
+  <p><strong>Catatan:</strong> Subbab 12E mengulas Ringkasan Peran Termodinamika dalam Analisis Emisi dalam kerangka pengantar pembentukan no_x dan reaksi simultan sederhana.</p>
   <p><strong>Brief:</strong></p>
   <h4>Tujuan</h4><p>Merangkum jenis emisi mana yang dapat diprediksi oleh kesetimbangan K_p dan mana yang membutuhkan kinetika.</p>
   <h4>Poin bahasan</h4><p>Batas atas disosiasi CO/H2/O2 cukup akurat dengan K_p di zona api panas; NO_x dan jelaga sangat dikendalikan kinetika dan waktu tinggal.</p>
@@ -949,7 +949,7 @@
 
   <details>
   <summary><h3>A. Steam Methane Reforming (SMR) untuk Produksi Hidrogen</h3></summary>
-  <p><strong>Catatan:</strong> Subbab 13A mengulas steam methane reforming (smr) untuk produksi hidrogen dalam kerangka aplikasi kesetimbangan pada proses energi terpadu.</p>
+  <p><strong>Catatan:</strong> Subbab 13A mengulas Steam Methane Reforming (SMR) untuk Produksi Hidrogen dalam kerangka aplikasi kesetimbangan pada proses energi terpadu.</p>
   <p><strong>Brief:</strong></p>
   <h4>Tujuan</h4><p>Mengidentifikasi peran suhu tinggi dan tekanan sedang dalam memproduksi H2 dari metana dan uap air.</p>
   <h4>Poin bahasan</h4><p>Reaksi CH4 + H2O ↔ CO + 3 H2 (Δn = +2, endotermik kuat); hubungan arah pergeseran T dan P terhadap hasil H2.</p>
@@ -963,7 +963,7 @@
 
   <details>
   <summary><h3>B. Konsep Awal Gasifikasi Biomassa</h3></summary>
-  <p><strong>Catatan:</strong> Subbab 13B mengulas konsep awal gasifikasi biomassa dalam kerangka aplikasi kesetimbangan pada proses energi terpadu.</p>
+  <p><strong>Catatan:</strong> Subbab 13B mengulas Konsep Awal Gasifikasi Biomassa dalam kerangka aplikasi kesetimbangan pada proses energi terpadu.</p>
   <p><strong>Brief:</strong></p>
   <h4>Tujuan</h4><p>Menghubungkan reaksi heterogen Boudouard (10C) dan water-gas shift (12C) pada konversi biomassa menjadi syngas.</p>
   <h4>Poin bahasan</h4><p>Perbedaan pembakaran penuh (pasokan O2 cukup) vs gasifikasi (pasokan O2 terbatas) untuk menghasilkan CO dan H2 sebagai bahan bakar gas.</p>
@@ -977,7 +977,7 @@
 
   <details>
   <summary><h3>C. Sel Bahan Bakar (Fuel Cell) sebagai Alternatif Non-Pembakaran</h3></summary>
-  <p><strong>Catatan:</strong> Subbab 13C mengulas sel bahan bakar (fuel cell) sebagai alternatif non-pembakaran dalam kerangka aplikasi kesetimbangan pada proses energi terpadu.</p>
+  <p><strong>Catatan:</strong> Subbab 13C mengulas Sel Bahan Bakar (Fuel Cell) sebagai Alternatif Non-Pembakaran dalam kerangka aplikasi kesetimbangan pada proses energi terpadu.</p>
   <p><strong>Brief:</strong></p>
   <h4>Tujuan</h4><p>Menunjukkan hubungan langsung antara energi bebas Gibbs (−ΔG) dengan kerja listrik maksimum sel bahan bakar.</p>
   <h4>Poin bahasan</h4><p>Perbedaan pembakaran biasa (dibatasi efisiensi Carnot) vs konversi elektrokimia H2 + 0,5 O2 → H2O yang dibatasi langsung oleh ΔG reaksi.</p>
@@ -991,7 +991,7 @@
 
   <details>
   <summary><h3>D. Batas Suhu Kerja pada Reformer dan Desulfurisasi</h3></summary>
-  <p><strong>Catatan:</strong> Subbab 13D mengulas batas suhu kerja pada reformer dan desulfurisasi dalam kerangka aplikasi kesetimbangan pada proses energi terpadu.</p>
+  <p><strong>Catatan:</strong> Subbab 13D mengulas Batas Suhu Kerja pada Reformer dan Desulfurisasi dalam kerangka aplikasi kesetimbangan pada proses energi terpadu.</p>
   <p><strong>Brief:</strong></p>
   <h4>Tujuan</h4><p>Menjelaskan secara kualitatif mengapa perubahan suhu kecil memengaruhi kemurnian gas hasil.</p>
   <h4>Poin bahasan</h4><p>Keseimbangan H2S/oksida logam sebagai penangkap belerang; stabilitas termal katalis; keseimbangan antara efisiensi energi dan perlindungan alat.</p>
@@ -1005,7 +1005,7 @@
 
   <details>
   <summary><h3>E. Sinergi Energi Termodinamika dan Reaksi Kimia</h3></summary>
-  <p><strong>Catatan:</strong> Subbab 13E mengulas sinergi energi termodinamika dan reaksi kimia dalam kerangka aplikasi kesetimbangan pada proses energi terpadu.</p>
+  <p><strong>Catatan:</strong> Subbab 13E mengulas Sinergi Energi Termodinamika dan Reaksi Kimia dalam kerangka aplikasi kesetimbangan pada proses energi terpadu.</p>
   <p><strong>Brief:</strong></p>
   <h4>Tujuan</h4><p>Merangkum mengapa insinyur mesin dan kimia saling memerlukan dalam sistem energi rendah karbon.</p>
   <h4>Poin bahasan</h4><p>Pemetaan peran: efisiensi siklus &amp; perpindahan panas (mesin) vs kinetika &amp; katalis (kimia) dengan titik temu di energi bebas Gibbs dan neraca massa.</p>
@@ -1026,7 +1026,7 @@
 
   <details>
   <summary><h3>A. Audit Konsistensi Satuan R_u, T, dan P</h3></summary>
-  <p><strong>Catatan:</strong> Subbab 14A mengulas audit konsistensi satuan r_u, t, dan p dalam kerangka verifikasi numerik, audit satuan, dan jebakan klasik.</p>
+  <p><strong>Catatan:</strong> Subbab 14A mengulas Audit Konsistensi Satuan R_u, T, dan P dalam kerangka verifikasi numerik, audit satuan, dan jebakan klasik.</p>
   <p><strong>Brief:</strong></p>
   <h4>Tujuan</h4><p>Mencegah empat galat satuan paling sering terjadi dalam soal kesetimbangan kimia.</p>
   <h4>Poin bahasan</h4><p>Daftar cek: R_u = 8,31446 kJ/(kmol·K) untuk ΔG° dan van &#x27;t Hoff; R = 0,082057 L·atm/(mol·K) untuk konversi K_p–K_c; T wajib Kelvin; P wajib cocok dengan basis K_p (atm vs bar).</p>
@@ -1040,7 +1040,7 @@
 
   <details>
   <summary><h3>B. Verifikasi Substitusi Balik Nilai α ke Persamaan K_p</h3></summary>
-  <p><strong>Catatan:</strong> Subbab 14B mengulas verifikasi substitusi balik nilai α ke persamaan k_p dalam kerangka verifikasi numerik, audit satuan, dan jebakan klasik.</p>
+  <p><strong>Catatan:</strong> Subbab 14B mengulas Verifikasi Substitusi Balik Nilai α ke Persamaan K_p dalam kerangka verifikasi numerik, audit satuan, dan jebakan klasik.</p>
   <p><strong>Brief:</strong></p>
   <h4>Tujuan</h4><p>Memastikan akar persamaan derajat disosiasi benar dengan memasukkannya kembali ke hukum aksi massa.</p>
   <h4>Poin bahasan</h4><p>Menghitung ulang P_i dari α final → memasukkan ke rasio K_p → membandingkan dengan nilai K_p tabel awal (target galat di bawah 0,5%).</p>
@@ -1054,13 +1054,13 @@
 
   <details>
   <summary><h3>C. Uji Konsistensi Neraca Atom dan Jumlah Fraksi Mol</h3></summary>
-  <p><strong>Catatan:</strong> Subbab 14C mengulas uji konsistensi neraca atom dan jumlah fraksi mol dalam kerangka verifikasi numerik, audit satuan, dan jebakan klasik.</p>
+  <p><strong>Catatan:</strong> Subbab 14C mengulas Uji Konsistensi Neraca Atom dan Jumlah Fraksi Mol dalam kerangka verifikasi numerik, audit satuan, dan jebakan klasik.</p>
   <p><strong>Brief:</strong></p>
   <h4>Tujuan</h4><p>Menggunakan dua hukum konservasi dasar untuk memverifikasi hasil komposisi campuran.</p>
   <h4>Poin bahasan</h4><p>Syarat wajib 1: Σy_i = 1,0000; Syarat wajib 2: jumlah atom tiap unsur C, H, O, N sebelum reaksi tepat sama dengan sesudah reaksi.</p>
   <h4>Definisi &amp; notasi</h4><p>Σy_i = 1 dan N_atom,awal = N_atom,akhir; rujukan Borgnakke &amp; Sonntag (2019).</p>
   <h4>Rumus &amp; prosedur</h4><p>Langkah 1) jumlahkan seluruh kolom fraksi mol, 2) hitung ulang total atom O dari seluruh molekul produk, 3) perbaiki segera jika terdapat selisih selain pembulatan.</p>
-  <h4>Contoh &amp; latihan</h4><p>Contoh: bila tabel komposisi menghasilkan Σy_i = 1,05 atau jumlah atom O berkurang, berarti ada kesalahan aljabar pada N_tot atau koefisien ICE. Latihan: cek Σy_i untuk campuran (y_CO2=0,8004; y_CO=0,1329; y_O2=0,0665).</p>
+  <h4>Contoh &amp; latihan</h4><p>Contoh: bila tabel komposisi menghasilkan Σy_i = 1,05 atau jumlah atom O berkurang, berarti ada kesalahan aljabar pada N_tot atau koefisien ICE. Latihan: cek Σy_i untuk campuran (y_CO2=0,8006; y_CO=0,1329; y_O2=0,0665).</p>
   <h4>Batas Cakupan</h4><p>Tidak membahas metode pemeriksaan neraca unsur reaksi multi-fasa kompleks.</p>
   <h4>Keterkaitan</h4><p>Melengkapi verifikasi substitusi balik subbab 14B.</p>
   <h4>Kesalahan umum</h4><p>Menerima hasil fraksi mol yang jumlahnya melampaui 100% akibat salah membagi N_tot.</p>
@@ -1068,7 +1068,7 @@
 
   <details>
   <summary><h3>D. Menghindari Tanda Minus Terbalik pada Reaksi Balik &amp; van &#x27;t Hoff</h3></summary>
-  <p><strong>Catatan:</strong> Subbab 14D mengulas menghindari tanda minus terbalik pada reaksi balik &amp; van &#x27;t hoff dalam kerangka verifikasi numerik, audit satuan, dan jebakan klasik.</p>
+  <p><strong>Catatan:</strong> Subbab 14D mengulas Menghindari Tanda Minus Terbalik pada Reaksi Balik &amp; van &#x27;t Hoff dalam kerangka verifikasi numerik, audit satuan, dan jebakan klasik.</p>
   <p><strong>Brief:</strong></p>
   <h4>Tujuan</h4><p>Mengidentifikasi tanda reaksi eksotermik/endotermik serta konvensi ΔG° dan ΔH° secara konsisten.</p>
   <h4>Poin bahasan</h4><p>Reaksi eksotermik (ΔH° negatif): suhu naik → K_p turun; disosiasi (endotermik, ΔH° positif): suhu naik → K_p naik; reaksi dibalik → K_p = 1/K_p dan ΔG° berganti tanda.</p>
@@ -1082,7 +1082,7 @@
 
   <details>
   <summary><h3>E. Validasi Cepat dengan Skrip Python 10 Baris</h3></summary>
-  <p><strong>Catatan:</strong> Subbab 14E mengulas validasi cepat dengan skrip python 10 baris dalam kerangka verifikasi numerik, audit satuan, dan jebakan klasik.</p>
+  <p><strong>Catatan:</strong> Subbab 14E mengulas Validasi Cepat dengan Skrip Python 10 Baris dalam kerangka verifikasi numerik, audit satuan, dan jebakan klasik.</p>
   <p><strong>Brief:</strong></p>
   <h4>Tujuan</h4><p>Memanfaatkan Python standar untuk menyelesaikan persamaan non-linier K_p dan memeriksa van &#x27;t Hoff secara instan.</p>
   <h4>Poin bahasan</h4><p>Struktur skrip biseksi sederhana untuk α; fungsi exp/log modul math; pencetakan tabel sensitivitas P dan T otomatis.</p>
@@ -1096,7 +1096,7 @@
 
   <details>
   <summary><h3>F. Daftar Periksa Audit 5 Poin Sebelum Finalisasi Jawaban</h3></summary>
-  <p><strong>Catatan:</strong> Subbab 14F mengulas daftar periksa audit 5 poin sebelum finalisasi jawaban dalam kerangka verifikasi numerik, audit satuan, dan jebakan klasik.</p>
+  <p><strong>Catatan:</strong> Subbab 14F mengulas Daftar Periksa Audit 5 Poin Sebelum Finalisasi Jawaban dalam kerangka verifikasi numerik, audit satuan, dan jebakan klasik.</p>
   <p><strong>Brief:</strong></p>
   <h4>Tujuan</h4><p>Menyediakan checklist ringkas bagi mahasiswa dan praktisi untuk menguji kelayakan jawaban kesetimbangan kimia.</p>
   <h4>Poin bahasan</h4><p>Lima cek: 1) satuan R_u/R cocok? 2) suhu dalam Kelvin? 3) fasa padat dikeluarkan dari K_p? 4) Σy_i = 1 dan α ∈ (0,1)? 5) arah perubahan T/P masuk akal?</p>
@@ -1117,7 +1117,7 @@
 
   <details>
   <summary><h3>A. Cara Membaca Tabel ln(K_p) pada Lampiran Buku Teks</h3></summary>
-  <p><strong>Catatan:</strong> Subbab 15A mengulas cara membaca tabel ln(k_p) pada lampiran buku teks dalam kerangka sumber data termodinamika: tabel k_p dan janaf/nist.</p>
+  <p><strong>Catatan:</strong> Subbab 15A mengulas Cara Membaca Tabel ln(K_p) pada Lampiran Buku Teks dalam kerangka sumber data termodinamika: tabel k_p dan janaf/nist.</p>
   <p><strong>Brief:</strong></p>
   <h4>Tujuan</h4><p>Mengonversi data logaritmik tabel (ln K_p atau log_10 K_p) menjadi nilai K_p dengan tepat.</p>
   <h4>Poin bahasan</h4><p>Perbedaan format tabel: Çengel/Moran memakai ln(K_p) sedangkan beberapa sumber kimia memakai log_10(K_p); pengecekan basis e vs basis 10.</p>
@@ -1131,7 +1131,7 @@
 
   <details>
   <summary><h3>B. Interpolasi Linier pada Nilai ln(K_p) terhadap 1/T</h3></summary>
-  <p><strong>Catatan:</strong> Subbab 15B mengulas interpolasi linier pada nilai ln(k_p) terhadap 1/t dalam kerangka sumber data termodinamika: tabel k_p dan janaf/nist.</p>
+  <p><strong>Catatan:</strong> Subbab 15B mengulas Interpolasi Linier pada Nilai ln(K_p) terhadap 1/T dalam kerangka sumber data termodinamika: tabel k_p dan janaf/nist.</p>
   <p><strong>Brief:</strong></p>
   <h4>Tujuan</h4><p>Menghasilkan nilai K_p antara dua baris suhu tabel dengan ketelitian jauh lebih tinggi dibanding interpolasi biasa.</p>
   <h4>Poin bahasan</h4><p>Mengingat hubungan van &#x27;t Hoff (ln K_p linier terhadap 1/T!), interpolasi terbaik dilakukan pada ruang (1/T, ln K_p), bukan (T, K_p).</p>
@@ -1145,7 +1145,7 @@
 
   <details>
   <summary><h3>C. Mengenal Basis Data NIST-JANAF Thermochemical Tables</h3></summary>
-  <p><strong>Catatan:</strong> Subbab 15C mengulas mengenal basis data nist-janaf thermochemical tables dalam kerangka sumber data termodinamika: tabel k_p dan janaf/nist.</p>
+  <p><strong>Catatan:</strong> Subbab 15C mengulas Mengenal Basis Data NIST-JANAF Thermochemical Tables dalam kerangka sumber data termodinamika: tabel k_p dan janaf/nist.</p>
   <p><strong>Brief:</strong></p>
   <h4>Tujuan</h4><p>Mengenali sumber primer terbuka untuk data Δ_f H°, S°, Δ_f G°, dan K_f dari 0 hingga 6.000 K.</p>
   <h4>Poin bahasan</h4><p>Informasi utama pada tabel JANAF: referensi tekanan 1 bar (0,1 MPa), penanda fasa, dan log_10(K_f) pembentukan dari unsur.</p>
@@ -1159,7 +1159,7 @@
 
   <details>
   <summary><h3>D. Menjaga Konsistensi Sumber Referensi Data dalam Satu Proyek</h3></summary>
-  <p><strong>Catatan:</strong> Subbab 15D mengulas menjaga konsistensi sumber referensi data dalam satu proyek dalam kerangka sumber data termodinamika: tabel k_p dan janaf/nist.</p>
+  <p><strong>Catatan:</strong> Subbab 15D mengulas Menjaga Konsistensi Sumber Referensi Data dalam Satu Proyek dalam kerangka sumber data termodinamika: tabel k_p dan janaf/nist.</p>
   <p><strong>Brief:</strong></p>
   <h4>Tujuan</h4><p>Mencegah diskontinuitas kecil akibat mencampur tabel entalpi dan Gibbs dari dua buku berbeda.</p>
   <h4>Poin bahasan</h4><p>Perbedaan kecil kondisi standar dan referensi h_0; praktik baik memilih satu sumber utama yang konsisten untuk satu paket perhitungan.</p>
@@ -1173,7 +1173,7 @@
 
   <details>
   <summary><h3>E. Ringkasan Ketersediaan Data Gas Umum Ruang Bakar</h3></summary>
-  <p><strong>Catatan:</strong> Subbab 15E mengulas ringkasan ketersediaan data gas umum ruang bakar dalam kerangka sumber data termodinamika: tabel k_p dan janaf/nist.</p>
+  <p><strong>Catatan:</strong> Subbab 15E mengulas Ringkasan Ketersediaan Data Gas Umum Ruang Bakar dalam kerangka sumber data termodinamika: tabel k_p dan janaf/nist.</p>
   <p><strong>Brief:</strong></p>
   <h4>Tujuan</h4><p>Memetakan spesies kunci yang umum dipakai pada latihan dan proyek Termodinamika Teknik.</p>
   <h4>Poin bahasan</h4><p>Spesies utama: CO2, CO, H2O, H2, O2, N2, NO, dan OH beserta reaksi kesetimbangan standarnya.</p>
@@ -1194,13 +1194,13 @@
 
   <details>
   <summary><h3>A. Kasus 1: Matriks Suhu dan Tekanan pada Disosiasi CO2</h3></summary>
-  <p><strong>Catatan:</strong> Subbab 16A mengulas kasus 1: matriks suhu dan tekanan pada disosiasi co2 dalam kerangka studi kasus terpadu kesetimbangan kimia.</p>
+  <p><strong>Catatan:</strong> Subbab 16A mengulas Kasus 1: Matriks Suhu dan Tekanan pada Disosiasi CO2 dalam kerangka studi kasus terpadu kesetimbangan kimia.</p>
   <p><strong>Brief:</strong></p>
   <h4>Tujuan</h4><p>Menyajikan analisis lengkap efek gabungan T (2.000 K vs 2.500 K) dan P (1 atm vs 10 atm) terhadap α dan komposisi gas.</p>
   <h4>Poin bahasan</h4><p>Data terverifikasi: K_p pembentukan CO2 = 702,6 (2.000 K) dan 23,36 (2.500 K); K_p disosiasi = 0,00142 (2.000 K) dan 0,0428 (2.500 K).</p>
   <h4>Definisi &amp; notasi</h4><p>Gabungan Bab 3C, 4B, 6B, dan 7B; rujukan Cengel et al. (2019).</p>
   <h4>Rumus &amp; prosedur</h4><p>Langkah 1) hitung ΔG° dan ln(K_p) di 2.000 K, 2) proyeksikan ke 2.500 K lewat van &#x27;t Hoff, 3) selesaikan α dan fraksi mol y_i pada tiap kondisi.</p>
-  <h4>Contoh &amp; latihan</h4><p>Contoh: pada 2.000 K, α = 1,58% (1 atm) turun ke 0,74% (10 atm); saat suhu naik ke 2.500 K pada 1 atm, α melonjak menjadi 14,24% (y_CO2 = 0,8004; y_CO = 0,1329; y_O2 = 0,0665). Latihan: simpulkan faktor mana yang lebih menentukan kestabilan CO2 (suhu vs tekanan).</p>
+  <h4>Contoh &amp; latihan</h4><p>Contoh: pada 2.000 K, α = 1,58% (1 atm) turun ke 0,74% (10 atm); saat suhu naik ke 2.500 K pada 1 atm, α melonjak menjadi 14,24% (y_CO2 = 0,8006; y_CO = 0,1329; y_O2 = 0,0665). Latihan: simpulkan faktor mana yang lebih menentukan kestabilan CO2 (suhu vs tekanan).</p>
   <h4>Batas Cakupan</h4><p>Tidak menyertakan disosiasi simultan uap air dalam kasus ini.</p>
   <h4>Keterkaitan</h4><p>Merangkum inti kuantitatif buku secara terpadu.</p>
   <h4>Kesalahan umum</h4><p>Mengira perubahan tekanan 10× mampu membatalkan lonjakan disosiasi akibat kenaikan suhu 500 K.</p>
@@ -1208,7 +1208,7 @@
 
   <details>
   <summary><h3>B. Kasus 2: Evaluasi K_p ke K_c pada Sintesis Amonia</h3></summary>
-  <p><strong>Catatan:</strong> Subbab 16B mengulas kasus 2: evaluasi k_p ke k_c pada sintesis amonia dalam kerangka studi kasus terpadu kesetimbangan kimia.</p>
+  <p><strong>Catatan:</strong> Subbab 16B mengulas Kasus 2: Evaluasi K_p ke K_c pada Sintesis Amonia dalam kerangka studi kasus terpadu kesetimbangan kimia.</p>
   <p><strong>Brief:</strong></p>
   <h4>Tujuan</h4><p>Mengilustrasikan penerapan konstanta kesetimbangan pada reaksi Δn negatif besar (Δn = −2).</p>
   <h4>Poin bahasan</h4><p>Reaksi N2 + 3 H2 ↔ 2 NH3 pada T = 700 K dan K_p = 1,00 × 10^-4 (basis atm); konversi satuan menjadi K_c = 0,330 (L/mol)^2.</p>
@@ -1222,7 +1222,7 @@
 
   <details>
   <summary><h3>C. Kasus 3: Perhitungan Komposisi dan Energi Terkait pada Disosiasi 5%</h3></summary>
-  <p><strong>Catatan:</strong> Subbab 16C mengulas kasus 3: perhitungan komposisi dan energi terkait pada disosiasi 5% dalam kerangka studi kasus terpadu kesetimbangan kimia.</p>
+  <p><strong>Catatan:</strong> Subbab 16C mengulas Kasus 3: Perhitungan Komposisi dan Energi Terkait pada Disosiasi 5% dalam kerangka studi kasus terpadu kesetimbangan kimia.</p>
   <p><strong>Brief:</strong></p>
   <h4>Tujuan</h4><p>Menghitung fraksi mol, tekanan parsial, dan perkiraan energi yang terserap ketika 5% CO2 terdisosiasi.</p>
   <h4>Poin bahasan</h4><p>Data: 1 kmol CO2, α = 0,05, P = 1 atm, ΔH°_diss = +283.000 kJ/kmol; N_tot = 1,025 kmol; y_CO2 = 0,9268, y_CO = 0,0488, y_O2 = 0,0244.</p>
@@ -1236,7 +1236,7 @@
 
   <details>
   <summary><h3>D. Analisis Sensitivitas terhadap Kesalahan Pembacaan ΔG°</h3></summary>
-  <p><strong>Catatan:</strong> Subbab 16D mengulas analisis sensitivitas terhadap kesalahan pembacaan δg° dalam kerangka studi kasus terpadu kesetimbangan kimia.</p>
+  <p><strong>Catatan:</strong> Subbab 16D mengulas Analisis Sensitivitas terhadap Kesalahan Pembacaan ΔG° dalam kerangka studi kasus terpadu kesetimbangan kimia.</p>
   <p><strong>Brief:</strong></p>
   <h4>Tujuan</h4><p>Menunjukkan betapa peka nilai K_p terhadap perubahan kecil energi bebas Gibbs karena fungsi eksponensial.</p>
   <h4>Poin bahasan</h4><p>Dampak selisih 5% pada ΔG° (−109 MJ/kmol vs −103,5 MJ/kmol) di 2.000 K terhadap ln(K_p) dan nilai K_p.</p>
@@ -1250,7 +1250,7 @@
 
   <details>
   <summary><h3>E. Ringkasan Pelajaran dari Tiga Studi Kasus</h3></summary>
-  <p><strong>Catatan:</strong> Subbab 16E mengulas ringkasan pelajaran dari tiga studi kasus dalam kerangka studi kasus terpadu kesetimbangan kimia.</p>
+  <p><strong>Catatan:</strong> Subbab 16E mengulas Ringkasan Pelajaran dari Tiga Studi Kasus dalam kerangka studi kasus terpadu kesetimbangan kimia.</p>
   <p><strong>Brief:</strong></p>
   <h4>Tujuan</h4><p>Menyatukan wawasan utama agar mudah dibawa ke mata kuliah dan proyek rekayasa lanjutan.</p>
   <h4>Poin bahasan</h4><p>Pelajaran kunci: 1) suhu mengendalikan K_p secara eksponensial, 2) tekanan &amp; gas inert menggeser rasio bila Δn ≠ 0, 3) selalu cek satuan R dan substitusi balik α.</p>
@@ -1271,7 +1271,7 @@
 
   <details>
   <summary><h3>A. Latihan Tingkat 1: Stoikiometri, Fraksi Mol, dan Δn</h3></summary>
-  <p><strong>Catatan:</strong> Subbab 17A mengulas latihan tingkat 1: stoikiometri, fraksi mol, dan δn dalam kerangka latihan terpadu lintas konsep.</p>
+  <p><strong>Catatan:</strong> Subbab 17A mengulas Latihan Tingkat 1: Stoikiometri, Fraksi Mol, dan Δn dalam kerangka latihan terpadu lintas konsep.</p>
   <p><strong>Brief:</strong></p>
   <h4>Tujuan</h4><p>Memantapkan keterampilan menulis reaksi setimbang, tabel ICE, dan menghitung P_i.</p>
   <h4>Poin bahasan</h4><p>Empat soal singkat: CO2, H2O, N2+3H2, dan reaksi heterogen CaCO3 dengan pemeriksaan Σy_i = 1.</p>
@@ -1285,7 +1285,7 @@
 
   <details>
   <summary><h3>B. Latihan Tingkat 2: ΔG°, K_p, dan K_c</h3></summary>
-  <p><strong>Catatan:</strong> Subbab 17B mengulas latihan tingkat 2: δg°, k_p, dan k_c dalam kerangka latihan terpadu lintas konsep.</p>
+  <p><strong>Catatan:</strong> Subbab 17B mengulas Latihan Tingkat 2: ΔG°, K_p, dan K_c dalam kerangka latihan terpadu lintas konsep.</p>
   <p><strong>Brief:</strong></p>
   <h4>Tujuan</h4><p>Melatih konversi bebas galat antara ΔG°, ln(K_p), K_p, dan K_c pada berbagai suhu.</p>
   <h4>Poin bahasan</h4><p>Tiga soal: ΔG° ke K_p (basis K), pembalikan/pengalian reaksi, dan konversi K_p–K_c dengan Δn = −2 dan +1.</p>
@@ -1299,7 +1299,7 @@
 
   <details>
   <summary><h3>C. Latihan Tingkat 3: Persen Disosiasi dan van &#x27;t Hoff</h3></summary>
-  <p><strong>Catatan:</strong> Subbab 17C mengulas latihan tingkat 3: persen disosiasi dan van &#x27;t hoff dalam kerangka latihan terpadu lintas konsep.</p>
+  <p><strong>Catatan:</strong> Subbab 17C mengulas Latihan Tingkat 3: Persen Disosiasi dan van &#x27;t Hoff dalam kerangka latihan terpadu lintas konsep.</p>
   <p><strong>Brief:</strong></p>
   <h4>Tujuan</h4><p>Menguji kemampuan menggabungkan efek suhu dan tekanan dalam menyelesaikan derajat disosiasi α.</p>
   <h4>Poin bahasan</h4><p>Dua soal: proyeksi K_p dari 2.000 K ke 2.500 K lalu hitung α pada P = 1 atm dan P = 10 atm; bandingkan dengan aproksimasi α kecil.</p>
@@ -1313,7 +1313,7 @@
 
   <details>
   <summary><h3>D. Latihan Konseptual: Gas Inert, Katalis, dan Kinetika</h3></summary>
-  <p><strong>Catatan:</strong> Subbab 17D mengulas latihan konseptual: gas inert, katalis, dan kinetika dalam kerangka latihan terpadu lintas konsep.</p>
+  <p><strong>Catatan:</strong> Subbab 17D mengulas Latihan Konseptual: Gas Inert, Katalis, dan Kinetika dalam kerangka latihan terpadu lintas konsep.</p>
   <p><strong>Brief:</strong></p>
   <h4>Tujuan</h4><p>Menguji pemahaman kualitatif batas termodinamika agar tidak terjebak miskonsepsi umum.</p>
   <h4>Poin bahasan</h4><p>Lima pertanyaan benar/salah beralasan mengenai efek gas inert pada V vs P tetap, peran katalis, dan reaksi heterogen tanpa sisa padat.</p>
@@ -1327,7 +1327,7 @@
 
   <details>
   <summary><h3>E. Rubrik Penilaian Mandiri Penyelesaian Soal</h3></summary>
-  <p><strong>Catatan:</strong> Subbab 17E mengulas rubrik penilaian mandiri penyelesaian soal dalam kerangka latihan terpadu lintas konsep.</p>
+  <p><strong>Catatan:</strong> Subbab 17E mengulas Rubrik Penilaian Mandiri Penyelesaian Soal dalam kerangka latihan terpadu lintas konsep.</p>
   <p><strong>Brief:</strong></p>
   <h4>Tujuan</h4><p>Memberikan standar penilaian sederhana bagi pelajar dan pengajar untuk memeriksa mutu pengerjaan.</p>
   <h4>Poin bahasan</h4><p>Lima komponen bobot: skema/tabel ICE (20%), asumsi &amp; satuan (20%), rumus tepat (25%), perhitungan numerik (20%), dan verifikasi balik/kewajaran (15%).</p>
@@ -1348,7 +1348,7 @@
 
   <details>
   <summary><h3>A. Peta Rumus Inti Kesetimbangan Kimia</h3></summary>
-  <p><strong>Catatan:</strong> Subbab 18A mengulas peta rumus inti kesetimbangan kimia dalam kerangka sintesis, peta rumus inti, dan arah bacaan lanjutan.</p>
+  <p><strong>Catatan:</strong> Subbab 18A mengulas Peta Rumus Inti Kesetimbangan Kimia dalam kerangka sintesis, peta rumus inti, dan arah bacaan lanjutan.</p>
   <p><strong>Brief:</strong></p>
   <h4>Tujuan</h4><p>Menyatukan semua persamaan utama Buku 71 pada satu lembar ringkas untuk referensi belajar dan kerja.</p>
   <h4>Poin bahasan</h4><p>Daftar persamaan: P_i = y_i·P, ΔG° = ΔH° − T·ΔS°, ΔG° = −R_u·T·ln(K_p), K_p = [(N_prod)/(N_reak)]·(P/N_tot)^Δn, K_c = K_p/(RT)^Δn, dan van &#x27;t Hoff.</p>
@@ -1362,7 +1362,7 @@
 
   <details>
   <summary><h3>B. Peta Keterkaitan dengan Buku 69 dan Bidang 07 Kimia</h3></summary>
-  <p><strong>Catatan:</strong> Subbab 18B mengulas peta keterkaitan dengan buku 69 dan bidang 07 kimia dalam kerangka sintesis, peta rumus inti, dan arah bacaan lanjutan.</p>
+  <p><strong>Catatan:</strong> Subbab 18B mengulas Peta Keterkaitan dengan Buku 69 dan Bidang 07 Kimia dalam kerangka sintesis, peta rumus inti, dan arah bacaan lanjutan.</p>
   <p><strong>Brief:</strong></p>
   <h4>Tujuan</h4><p>Menegaskan batas transisi dari Termodinamika Teknik menuju bidang Kimia dan Teknik Kimia.</p>
   <h4>Poin bahasan</h4><p>Buku 69: Termokimia dan neraca entalpi pembakaran; Buku 71: Kesetimbangan dan disosiasi; Bidang 07 Kimia: kinetika reaksi, mekanisme organik, dan desain reaktor industri.</p>
@@ -1376,7 +1376,7 @@
 
   <details>
   <summary><h3>C. Daftar Periksa Kesiapan Pembaca</h3></summary>
-  <p><strong>Catatan:</strong> Subbab 18C mengulas daftar periksa kesiapan pembaca dalam kerangka sintesis, peta rumus inti, dan arah bacaan lanjutan.</p>
+  <p><strong>Catatan:</strong> Subbab 18C mengulas Daftar Periksa Kesiapan Pembaca dalam kerangka sintesis, peta rumus inti, dan arah bacaan lanjutan.</p>
   <p><strong>Brief:</strong></p>
   <h4>Tujuan</h4><p>Membantu pembaca mengevaluasi penguasaan akhir setelah menyelesaikan seluruh 18 bab.</p>
   <h4>Poin bahasan</h4><p>Enam indikator: mampu menyusun tabel ICE, mampu menghitung ΔG°→K_p, mampu mengonversi K_p↔K_c, mampu menghitung α disosiasi, mampu memakai van &#x27;t Hoff, dan paham batas reaksi heterogen.</p>
@@ -1390,7 +1390,7 @@
 
   <details>
   <summary><h3>D. Catatan Etika Penggunaan Perangkat Lunak dan Data</h3></summary>
-  <p><strong>Catatan:</strong> Subbab 18D mengulas catatan etika penggunaan perangkat lunak dan data dalam kerangka sintesis, peta rumus inti, dan arah bacaan lanjutan.</p>
+  <p><strong>Catatan:</strong> Subbab 18D mengulas Catatan Etika Penggunaan Perangkat Lunak dan Data dalam kerangka sintesis, peta rumus inti, dan arah bacaan lanjutan.</p>
   <p><strong>Brief:</strong></p>
   <h4>Tujuan</h4><p>Menekankan pentingnya validasi manual sederhana saat memakai solver kimia otomatis atau basis data daring.</p>
   <h4>Poin bahasan</h4><p>Verifikasi selalu neraca atom, basis tekanan referensi (1 atm vs 1 bar), dan daftar spesies aktif; jangan memperlakukan perangkat lunak sebagai kotak hitam.</p>
@@ -1404,7 +1404,7 @@
 
   <details>
   <summary><h3>E. Rujukan Primer dan Daftar Bacaan Lanjutan</h3></summary>
-  <p><strong>Catatan:</strong> Subbab 18E mengulas rujukan primer dan daftar bacaan lanjutan dalam kerangka sintesis, peta rumus inti, dan arah bacaan lanjutan.</p>
+  <p><strong>Catatan:</strong> Subbab 18E mengulas Rujukan Primer dan Daftar Bacaan Lanjutan dalam kerangka sintesis, peta rumus inti, dan arah bacaan lanjutan.</p>
   <p><strong>Brief:</strong></p>
   <h4>Tujuan</h4><p>Menyediakan bibliografi buku teks klasik ber-ISBN terverifikasi untuk pendalaman lanjutan.</p>
   <h4>Poin bahasan</h4><p>Sumber utama: Çengel et al. (2019) edisi ke-9, Moran et al. (2018) edisi ke-9, dan Borgnakke &amp; Sonntag (2019) edisi ke-10.</p>
