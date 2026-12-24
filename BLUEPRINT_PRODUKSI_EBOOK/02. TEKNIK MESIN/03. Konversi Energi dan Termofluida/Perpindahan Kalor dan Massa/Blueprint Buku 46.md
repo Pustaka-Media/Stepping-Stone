@@ -2,5926 +2,4056 @@
 
 <h2>Daftar Bab Buku 46</h2>
 
-<p><strong>Batas Cakupan:</strong> Solusi numerik: finite difference untuk konduksi (explicit/implicit, meshing, boundary nodes); konvergensi dan stabilitas; contoh 2-D steady conduction (insulation design); pengantar finite element di perangkat lunak (sama seperti FEA struktur — milik rumpun Gambar Teknik, CAD, dan Simulasi); verifikasi solusi numerik vs analitik; keterbatasan perangkat lunak. TIDAK membahas FEA terstruktur (milik rumpun Gambar Teknik, CAD, dan Simulasi di Konstruksi dan Perancangan Mekanikal), tidak membahas CFD dan pemodelan turbulensi (milik Buku 12 (Konversi Energi dan Termofluida)), dan tidak membahas optimasi mesh otomatis (di luar cakupan seri ini)</p>
+<p><strong>Batas Cakupan:</strong> Buku ini membahas solusi numerik perpindahan kalor konduksi tingkat sarjana dan insinyur terapan, mencakup: transisi dari persamaan diferensial parsial ke persamaan aljabar diskret; pembuatan grid (<em>meshing</em>) seragam dan tak seragam; metode beda hingga (<em>finite difference method</em> / FDM) untuk konduksi 1-D dan 2-D tunak; perlakuan node batas Dirichlet, Neumann, konveksi (Robin), sudut, dan simetri; metode penyelesaian sistem persamaan linear (eliminasi langsung, Gauss-Seidel, SOR, dan TDMA); metode volume hingga (<em>finite volume method</em> / FVM) pengantar untuk konservasi energi; formulasi transien eksplisit (FTCS), implisit penuh (BTCS), dan Crank-Nicolson beserta syarat kestabilan Fourier dan analisis von Neumann; studi kasus desain isolasi konduksi 2-D tunak; pengantar metode elemen hingga (FEM) dalam perangkat lunak komersial; verifikasi solusi numerik terhadap solusi analitik dan estimasi ketidakpastian grid (GCI mengacu ASME V&amp;V 20-2009); serta keterbatasan perangkat lunak simulasi. Buku ini <strong>TIDAK</strong> membahas analisis elemen hingga (FEA) terstruktur (milik rumpun Gambar Teknik, CAD, dan Simulasi di cabang Konstruksi dan Perancangan Mekanikal), <strong>TIDAK</strong> membahas CFD dan pemodelan turbulensi (milik <strong>Buku 12</strong> pada cabang Konversi Energi dan Termofluida), serta <strong>TIDAK</strong> membahas optimasi mesh otomatis dan <em>adaptive mesh refinement</em> lanjutan (di luar cakupan seri ini).</p>
+
+<p><strong>Standar Rujukan Utama:</strong> Seluruh satuan menggunakan Sistem Internasional (SI). Formulasi dasar mengacu pada Bergman, Lavine, Incropera &amp; DeWitt (2018, ed. ke-8, ISBN 978-1-119-35388-1), Çengel &amp; Ghajar (2020, ed. ke-6 SI, ISBN 978-1-260-57000-7), Patankar (1980, ISBN 978-0-89116-522-4), Özişik, Orlande, Colaço &amp; Cotta (2017, ed. ke-2, ISBN 978-1-4822-4345-1), serta standar verifikasi dan validasi ASME V&amp;V 20-2009. Seluruh nilai numerik pada contoh terhitung telah diverifikasi menggunakan skrip perhitungan numerik Python.</p>
 
 <details>
-<summary><h2>Bab 1: Peta dan kedudukan bahasan: angka untuk Panas: Metode Numerik Konduksi Pengantar</h2></summary>
+<summary><h2>Bab 1: Mengapa Metode Numerik Dibutuhkan dalam Konduksi Panas</h2></summary>
 
-<p><em>Konteks bab:</em> Bab ini merupakan satu rangkaian bahasan dalam buku "Angka untuk Panas: Metode Numerik Konduksi Pengantar" (Bidang Teknik Mesin, cabang Konversi Energi dan Termofluida, kelompok Perpindahan Kalor dan Massa). Isi bab bergerak melalui mekanisme peta dan kedudukan bahasan buku ini langkah demi langkah; Penerapan peta dan kedudukan bahasan buku ini pada kasus nyata; Batas keabsahan dan kegagalan model peta dan kedudukan bahasan buku ini; Salah tafsir yang lazim mengenai peta dan kedudukan bahasan buku ini. Uraian lengkapnya mengikuti Batas Cakupan buku yang tertulis pada awal berkas, dengan peta dan kedudukan bahasan: angka untuk Panas: Metode Numerik Konduksi Pengantar sebagai benang merah bahasannya.</p>
+<p><strong>Catatan:</strong> Bab ini memperkenalkan peran solusi numerik melengkapi solusi analitik pada persoalan konduksi panas nyata, memetakan rantai pemodelan fisis-matematis-komputasional, serta menetapkan kerangka kerja verifikasi dasar.</p>
 
   <details>
-  <summary><h3>A. Mekanisme peta dan kedudukan bahasan buku ini langkah demi langkah</h3></summary>
+  <summary><h3>A. Keterbatasan Solusi Analitik pada Geometri dan Kondisi Batas Nyata</h3></summary>
 
   <p><strong>Brief:</strong></p>
 
   <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan peta dan kedudukan bahasan buku ini secara tepat dalam rangkaian peta dan kedudukan bahasan: angka untuk Panas: Metode Numerik Konduksi Pengantar. Tujuan ini terukur dari langkah tertulis yang lengkap pada soal setara mengenai peta — bukan dari jawaban akhir yang ditebak tanpa alasan.</p>
+  <p>Menjelaskan secara terukur kapan solusi analitik tertutup tidak lagi praktis dan mengapa diskretisasi numerik diperlukan pada sistem konduksi teknik.</p>
 
   <h4>Poin bahasan</h4>
   <ul>
-    <li>Pokok mekanisme peta dalam peta dan kedudukan bahasan: angka untuk Panas: Metode Numerik Konduksi Pengantar</li>
-    <li>Pokok kedudukan bahasan buku ini langkah demi langkah pada subbab ini</li>
-    <li>Kerangka: sirip memperluas luas; efisiensinya di bawah 100%; dimensi hitung terkait: Fourier: q = -k A dT/dx pada konduksi tunak</li>
-    <li>Fokus bahasan: pengertian dan kedudukan pokok ini dalam babnya</li>
+    <li>Syarat keberadaan solusi analitik tertutup: geometri sederhana, sifat termal konstan, dan kondisi batas linear. Sumber: Bergman, Lavine, Incropera &amp; DeWitt (2018), Bab 4.</li>
+    <li>Kompleksitas rekayasa nyata: geometri sudut tak beraturan, komposit multi-lapis, konduktivitas bergantung temperatur $k(T)$, dan radiasi permukaan nonlinear. Sumber: Çengel &amp; Ghajar (2020), Bab 5.</li>
+    <li>Keunggulan metode numerik: menggantikan persamaan diferensial parsial (PDP) kontinu dengan sistem persamaan aljabar di titik-titik diskret (node). Sumber: Özişik et al. (2017), Bab 1.</li>
+    <li>Biaya komputasi versus akurasi: kompromi antara ukuran langkah grid, jumlah node, dan toleransi iterasi. Sumber: Patankar (1980), Bab 1.</li>
   </ul>
 
   <h4>Definisi &amp; notasi</h4>
-  <p>Definisi kerja yang dipakai sejak subbab ini: peta dan kedudukan bahasan buku ini dipahami mengikuti pakem kelompok Perpindahan Kalor dan Massa — LMTD lawan metode NTU-effectiveness pada penukar kalor. Istilah penyusunnya — peta; kedudukan bahasan buku ini — didefinisikan satu per satu sebelum dipakai, dan istilah yang mirip tetapi berlainan makna ditegaskan batasnya terhadap pokok tetangga di dalam peta dan kedudukan bahasan: angka untuk Panas: Metode Numerik Konduksi Pengantar. Notasi serta singkatan ditulis lengkap saat pertama kali muncul (nama besaran, simbol, dan satuannya bila ada), kemudian dipakai secara konsisten sampai akhir bab; lambang yang sama tidak dibiarkan bergeser arti antar subbab.</p>
+  <p>$T(x,y,z,t)$ menyatakan medan temperatur kontinu dalam satuan $\mathrm{K}$ atau $^\circ\mathrm{C}$; $N$ menyatakan jumlah total node diskret; $k(T)$ adalah konduktivitas termal bergantung temperatur ($\mathrm{W/(m\cdot K)}$).</p>
 
   <h4>Rumus &amp; prosedur</h4>
-  <p>Prosedur pada peta dan kedudukan bahasan buku ini bertumpu pada pakem kelompok ini: Nusselt Nu = h L/k; Nu = 1 berarti konduksi murni. Setiap pemakaiannya ditulis sebagai urutan langkah yang dapat diperiksa ulang oleh pembaca lain.</p>
   <ul>
-    <li>Tulis ulang soal peta dan kedudukan bahasan buku ini dengan kalimat sendiri: apa datanya, apa yang dicari.</li>
-    <li>Periksa syarat berlakunya pakem pada data tersebut dan tuliskan alasan pemilihan kaidahnya di tepi pengerjaan.</li>
-    <li>Kerjakan substitusi tahap demi tahap tanpa melompat baris, jaga konsistensi satuan dan tanda pada setiap baris.</li>
-    <li>Tutup dengan uji balik: cocokkan hasil terhadap taksiran awal dan terhadap bunyi pertanyaan semula.</li>
+    <li>Persamaan konduksi umum 3-D: $\nabla \cdot (k \nabla T) + \dot{q} = \rho c_p \frac{\partial T}{\partial t}$.</li>
+    <li>Pemetaan kontinu ke diskret: $T(x,y,t) \approx T_{i,j}^{p}$ pada koordinat $(x_i, y_j)$ dan tingkat waktu $t^p = p\,\Delta t$.</li>
   </ul>
 
   <h4>Contoh &amp; latihan</h4>
-  <p>Satu contoh penuh membuka subbab ini: dari situasi peta dan kedudukan bahasan: angka untuk Panas: Metode Numerik Konduksi Pengantar diambil kasus yang memuat peta, lalu peta dan kedudukan bahasan buku ini dikerjakan mengikuti pakem Fourier: q = -k A dT/dx pada konduksi tunak sampai diperoleh hasil yang ditafsirkan maknanya dalam situasi tersebut.</p>
   <ul>
-    <li>Latihan meniru: selesaikan kasus sejajar dengan mengganti data peta dari contoh, tanpa mengubah urutan langkahnya.</li>
-    <li>Latihan mengubah: susun ulang kasusnya sehingga peta dan kedudukan bahasan buku ini harus dimulai dari besaran yang berbeda, dan jelaskan penyesuaian langkahnya.</li>
-    <li>Latihan menilai: bandingkan dua pengerjaan yang sama-sama sampai ke jawaban; tentukan mana yang alasannya sah dan tulis dasar penilaiannya.</li>
+    <li>Contoh konseptual: membandingkan analisis dinding datar 1-D ($k$ konstan) yang memiliki solusi analitik linear terhadap sambungan sudut isolasi tangki bersirip 2-D yang memerlukan diskretisasi beda hingga.</li>
+    <li>Latihan: identifikasi tiga fitur fisis pada blok silinder mesin yang mencegah penggunaan solusi pemisahan variabel sederhana.</li>
   </ul>
 
   <h4>Batas Cakupan</h4>
-  <p>Di sini peta dan kedudukan bahasan: angka untuk Panas: Metode Numerik Konduksi Pengantar dibatasi pada pokok judul subbab ini saja. Ruang subbab berikutnya ("Penerapan peta dan kedudukan bahasan buku ini pada kasus nyata") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
+  <p>Hanya membahas motivasi dan klasifikasi umum konduksi numerik; penurunan skema diskretisasi dimulai pada Bab 2 dan Bab 3.</p>
 
   <h4>Keterkaitan</h4>
-  <p>Sebagai subbab pembuka, peta dan kedudukan bahasan buku ini meletakkan bekal bagi seluruh rangkaian peta dan kedudukan bahasan: angka untuk Panas: Metode Numerik Konduksi Pengantar. Ke depan, hasilnya diteruskan ke "Penerapan peta dan kedudukan bahasan buku ini pada kasus nyata", yang memakai pokok ini sebagai langkah awal pengerjaannya. Dalam susunan cabang Konversi Energi dan Termofluida, subbab ini menempati simpul yang menghubungkan peta dan kedudukan bahasan: angka untuk Panas: Metode Numerik Konduksi Pengantar dengan pakem korelasi Dittus-Boelter untuk aliran turbulen dalam pipa; menguasainya membuat pakem-pakem tetangga dalam bab ini terbaca sebagai satu kesatuan.</p>
+  <p>Berlandaskan teori dasar konduksi pada buku pengantar perpindahan kalor dan menjadi fondasi pemilihan metode pada seluruh bab selanjutnya.</p>
 
   <h4>Kesalahan umum</h4>
-  <p>Pada peta dan kedudukan bahasan buku ini, kekeliruan khas pembaca adalah tertukar antara peta dan kedudukan bahasan buku ini, serta lalai menuliskan satuan atau tanda pada hasil antara. Karena itu subbab ini meletakkan dua pengerjaan berdampingan — yang keliru dan yang benar — dan meminta pembaca menemukan baris pertama yang menyimpang sebelum membaca perbaikannya.</p>
+  <ul>
+    <li>Menganggap metode numerik selalu menghasilkan jawaban eksak tanpa memeriksa galat pemotongan dan galat pembulatan.</li>
+    <li>Mengabaikan solusi analitik sederhana yang tetap penting sebagai tolok ukur verifikasi kode.</li>
+  </ul>
 
   </details>
 
   <details>
-  <summary><h3>B. Penerapan peta dan kedudukan bahasan buku ini pada kasus nyata</h3></summary>
+  <summary><h3>B. Rantai Pemodelan: Fisis, Matematis, Diskret, dan Komputasional</h3></summary>
 
   <p><strong>Brief:</strong></p>
 
   <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan peta dan kedudukan bahasan buku ini secara tepat dalam rangkaian peta dan kedudukan bahasan: angka untuk Panas: Metode Numerik Konduksi Pengantar. Keberhasilan subbab ini tampak ketika pembaca mengerjakan ulang pokok peta tanpa membuka contoh dan mampu menyebutkan syarat yang membuat pengerjaannya sah.</p>
+  <p>Menyusun alur kerja terstruktur dari sistem fisis hingga interpretasi hasil simulasi konduksi numerik secara bertanggung jawab.</p>
 
   <h4>Poin bahasan</h4>
   <ul>
-    <li>Pokok penerapan peta dalam peta dan kedudukan bahasan: angka untuk Panas: Metode Numerik Konduksi Pengantar</li>
-    <li>Pokok kedudukan bahasan buku ini pada kasus nyata pada subbab ini</li>
-    <li>Kerangka: faktor pengotoran menurunkan kinerja penukar kalor berjalan; dimensi hitung terkait: korelasi Dittus-Boelter untuk aliran turbulen dalam pipa</li>
-    <li>Fokus bahasan: bagian pembentuknya beserta hubungan antarunsur</li>
+    <li>Tahap 1 (Model Fisis): penyederhanaan geometri, penetapan dimensi (1-D/2-D/3-D), dan identifikasi mekanisme batas. Sumber: Patankar (1980), Bab 1.</li>
+    <li>Tahap 2 (Model Matematis): perumusan PDP pengatur, syarat awal (IC), dan syarat batas (BC). Sumber: Özişik et al. (2017), Bab 1.</li>
+    <li>Tahap 3 (Model Diskret): pemilihan metode FDM/FVM/FEM, pembangkitan mesh, dan formulasi persamaan node. Sumber: Bergman et al. (2018), Bab 4.</li>
+    <li>Tahap 4 (Solusi dan Verifikasi): penyelesaian matriks, uji konvergensi grid, dan pemeriksaan neraca energi global. Sumber: ASME V&amp;V 20-2009.</li>
   </ul>
 
   <h4>Definisi &amp; notasi</h4>
-  <p>Definisi kerja yang dipakai sejak subbab ini: peta dan kedudukan bahasan buku ini dipahami mengikuti pakem kelompok Perpindahan Kalor dan Massa — Nusselt Nu = h L/k; Nu = 1 berarti konduksi murni. Istilah penyusunnya — peta; kedudukan bahasan buku ini — didefinisikan satu per satu sebelum dipakai, dan istilah yang mirip tetapi berlainan makna ditegaskan batasnya terhadap pokok tetangga di dalam peta dan kedudukan bahasan: angka untuk Panas: Metode Numerik Konduksi Pengantar. Notasi serta singkatan ditulis lengkap saat pertama kali muncul (nama besaran, simbol, dan satuannya bila ada), kemudian dipakai secara konsisten sampai akhir bab; lambang yang sama tidak dibiarkan bergeser arti antar subbab.</p>
+  <p>IC adalah kondisi awal ($t=0$); BC adalah kondisi batas pada $\partial\Omega$; galat pemodelan adalah selisih antara model matematis dan realitas fisis; galat numerik adalah selisih antara solusi diskret dan solusi eksak PDP.</p>
 
   <h4>Rumus &amp; prosedur</h4>
-  <p>Prosedur pada peta dan kedudukan bahasan buku ini bertumpu pada pakem kelompok ini: LMTD lawan metode NTU-effectiveness pada penukar kalor. Setiap pemakaiannya ditulis sebagai urutan langkah yang dapat diperiksa ulang oleh pembaca lain.</p>
   <ul>
-    <li>Tulis ulang soal peta dan kedudukan bahasan buku ini dengan kalimat sendiri: apa datanya, apa yang dicari.</li>
-    <li>Periksa syarat berlakunya pakem pada data tersebut dan tuliskan alasan pemilihan kaidahnya di tepi pengerjaan.</li>
-    <li>Kerjakan substitusi tahap demi tahap tanpa melompat baris, jaga konsistensi satuan dan tanda pada setiap baris.</li>
-    <li>Tutup dengan uji balik: cocokkan hasil terhadap taksiran awal dan terhadap bunyi pertanyaan semula.</li>
+    <li>Neraca energi global tunak: $\sum Q_{\mathrm{masuk}} + \dot{q}\,V - \sum Q_{\mathrm{keluar}} = 0$ (target residu relatif $\lt 10^{-3}$ atau lebih ketat).</li>
+    <li>Hierarki galat: $e_{\mathrm{total}} = e_{\mathrm{pemodelan}} + e_{\mathrm{diskretisasi}} + e_{\mathrm{iterasi}} + e_{\mathrm{pembulatan}}$.</li>
   </ul>
 
   <h4>Contoh &amp; latihan</h4>
-  <p>Satu contoh penuh membuka subbab ini: dari situasi peta dan kedudukan bahasan: angka untuk Panas: Metode Numerik Konduksi Pengantar diambil kasus yang memuat peta, lalu peta dan kedudukan bahasan buku ini dikerjakan mengikuti pakem Fourier: q = -k A dT/dx pada konduksi tunak sampai diperoleh hasil yang ditafsirkan maknanya dalam situasi tersebut.</p>
   <ul>
-    <li>Latihan meniru: selesaikan kasus sejajar dengan mengganti data peta dari contoh, tanpa mengubah urutan langkahnya.</li>
-    <li>Latihan mengubah: susun ulang kasusnya sehingga peta dan kedudukan bahasan buku ini harus dimulai dari besaran yang berbeda, dan jelaskan penyesuaian langkahnya.</li>
-    <li>Latihan menilai: bandingkan dua pengerjaan yang sama-sama sampai ke jawaban; tentukan mana yang alasannya sah dan tulis dasar penilaiannya.</li>
+    <li>Contoh: merumuskan rantai empat tahap untuk dinding tungku berlapis refraktori dan isolasi wol mineral dengan panas hilang konveksi ke udara ruang.</li>
+    <li>Latihan: bedakan galat pemodelan dari galat diskretisasi pada kasus pelat tipis yang diasumsikan adiabatik pada tepi atasnya.</li>
   </ul>
 
   <h4>Batas Cakupan</h4>
-  <p>Subbab ini hanya membahas pokok pada judulnya dalam peta dan kedudukan bahasan: angka untuk Panas: Metode Numerik Konduksi Pengantar. Ruang subbab sebelumnya ("Mekanisme peta dan kedudukan bahasan buku ini langkah demi langkah") dan subbab berikutnya ("Batas keabsahan dan kegagalan model peta dan kedudukan bahasan buku ini") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
+  <p>Tidak membahas validasi eksperimen berbasis instrumen laboratorium secara rinci; fokus pada disiplin verifikasi numerik.</p>
 
   <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Mekanisme peta dan kedudukan bahasan buku ini langkah demi langkah" sebagai bekal masuk; tanpa bekal itu, peta dan kedudukan bahasan buku ini kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Batas keabsahan dan kegagalan model peta dan kedudukan bahasan buku ini", yang memakai pokok ini sebagai langkah awal pengerjaannya. Dalam susunan cabang Konversi Energi dan Termofluida, subbab ini menempati simpul yang menghubungkan peta dan kedudukan bahasan: angka untuk Panas: Metode Numerik Konduksi Pengantar dengan pakem faktor pengotoran menurunkan kinerja penukar kalor berjalan; menguasainya membuat pakem-pakem tetangga dalam bab ini terbaca sebagai satu kesatuan.</p>
+  <p>Terhubung erat dengan Bab 16 tentang verifikasi solusi numerik vs analitik dan Bab 18 tentang keterbatasan perangkat lunak.</p>
 
   <h4>Kesalahan umum</h4>
-  <p>Pada peta dan kedudukan bahasan buku ini, kekeliruan khas pembaca adalah tertukar antara peta dan kedudukan bahasan buku ini, serta lalai menuliskan satuan atau tanda pada hasil antara. Karena itu subbab ini meletakkan dua pengerjaan berdampingan — yang keliru dan yang benar — dan meminta pembaca menemukan baris pertama yang menyimpang sebelum membaca perbaikannya.</p>
+  <ul>
+    <li>Langsung memasukkan geometri CAD kompleks ke perangkat lunak tanpa menyusun perkiraan tangan (<em>back-of-the-envelope</em>) terlebih dahulu.</li>
+    <li>Mencampuradukkan konvergensi iterasi dengan kebenaran fisis model.</li>
+  </ul>
 
   </details>
 
   <details>
-  <summary><h3>C. Batas keabsahan dan kegagalan model peta dan kedudukan bahasan buku ini</h3></summary>
+  <summary><h3>C. Klasifikasi PDP Perpindahan Kalor: Eliptik, Parabolik, dan Hiperbolik</h3></summary>
 
   <p><strong>Brief:</strong></p>
 
   <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan peta dan kedudukan bahasan buku ini secara tepat dalam rangkaian peta dan kedudukan bahasan: angka untuk Panas: Metode Numerik Konduksi Pengantar. Pembaca dinyatakan tuntas bila sanggup memeriksa kewajaran hasil peta dan menunjukkan letak kekeliruan pada pengerjaan yang sengaja dibuat menyimpang.</p>
+  <p>Mengklasifikasikan persamaan konduksi tunak dan transien untuk menentukan sifat propagasi informasi serta pemilihan metode numerik yang tepat.</p>
 
   <h4>Poin bahasan</h4>
   <ul>
-    <li>Pokok batas keabsahan dalam peta dan kedudukan bahasan: angka untuk Panas: Metode Numerik Konduksi Pengantar</li>
-    <li>Pokok kegagalan model peta pada subbab ini</li>
-    <li>Pokok kedudukan bahasan buku ini pada subbab ini</li>
-    <li>Kerangka: Fourier: q = -k A dT/dx pada konduksi tunak; dimensi hitung terkait: LMTD lawan metode NTU-effectiveness pada penukar kalor</li>
-    <li>Fokus bahasan: cara memeriksa kebenaran hasil pada pokok ini</li>
+    <li>Persamaan eliptik (konduksi tunak Laplace/Poisson): setiap node dipengaruhi oleh seluruh batas secara serentak. Sumber: Özişik et al. (2017), Bab 2.</li>
+    <li>Persamaan parabolik (konduksi transien difusi Fourier): solusi maju dalam waktu (<em>marching</em>) dari kondisi awal tertentu. Sumber: Özişik et al. (2017), Bab 2.</li>
+    <li>Implikasi pada syarat batas: masalah eliptik menuntut BC tertutup pada seluruh keliling domain; masalah parabolik menuntut IC plus BC. Sumber: Patankar (1980), Bab 2.</li>
   </ul>
 
   <h4>Definisi &amp; notasi</h4>
-  <p>Pengertian pokok yang dikunci di subbab ini ialah peta dan kedudukan bahasan buku ini, dibaca persis dalam pakem kelompok Perpindahan Kalor dan Massa: LMTD lawan metode NTU-effectiveness pada penukar kalor. Istilah penyusunnya — peta; kedudukan bahasan buku ini — didefinisikan satu per satu sebelum dipakai, dan istilah yang mirip tetapi berlainan makna ditegaskan batasnya terhadap pokok tetangga di dalam peta dan kedudukan bahasan: angka untuk Panas: Metode Numerik Konduksi Pengantar. Notasi serta singkatan ditulis lengkap saat pertama kali muncul (nama besaran, simbol, dan satuannya bila ada), kemudian dipakai secara konsisten sampai akhir bab; lambang yang sama tidak dibiarkan bergeser arti antar subbab.</p>
+  <p>Untuk bentuk umum $A u_{xx} + B u_{xy} + C u_{yy} = F$: diskriminan $\Delta = B^2 - 4AC$. Eliptik jika $\Delta \lt 0$; parabolik jika $\Delta = 0$; hiperbolik jika $\Delta \gt 0$.</p>
 
   <h4>Rumus &amp; prosedur</h4>
-  <p>Rumus tumpuan subbab ini adalah pakem kelompok berikut: Fourier: q = -k A dT/dx pada konduksi tunak. Hubungan itu dipakai hanya setelah syarat pada data terpenuhi, bukan dihafal lepas dari konteks peta dan kedudukan bahasan buku ini.</p>
   <ul>
-    <li>Catat besaran yang diketahui dan yang ditanyakan pada peta dan kedudukan bahasan buku ini, lengkap dengan satuan dan tandanya.</li>
-    <li>Tentukan kaidah dari pakem di atas yang syaratnya cocok dengan data; bila syaratnya tidak terpenuhi, kembali ke definisi pada label sebelumnya.</li>
-    <li>Ganti nilai ke dalam rumus selangkah demi selangkah — satu baris untuk satu operasi — supaya titik kekeliruan mudah dilacak.</li>
-    <li>Periksa hasil dengan taksiran kasar dan dengan memasukkannya kembali ke hubungan awal; hasil baru diterima bila kedua pemeriksaan itu lolos.</li>
+    <li>Konduksi 2-D tunak (eliptik): $\frac{\partial^2 T}{\partial x^2} + \frac{\partial^2 T}{\partial y^2} + \frac{\dot{q}}{k} = 0$ ($A=1, B=0, C=1 \Rightarrow \Delta = -4 \lt 0$).</li>
+    <li>Konduksi 1-D transien (parabolik): $\frac{\partial T}{\partial t} = \alpha \frac{\partial^2 T}{\partial x^2}$ ($A=\alpha, B=0, C=0 \Rightarrow \Delta = 0$).</li>
   </ul>
 
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh yang dikerjakan sampai tuntas memakai sebuah soal terstruktur tentang peta dan kedudukan bahasan: angka untuk Panas: Metode Numerik Konduksi Pengantar yang memuat peta: diketahui dan ditanyakan ditulis lebih dulu, pakem Nusselt Nu = h L/k; Nu = 1 berarti konduksi murni diterapkan pada peta dan kedudukan bahasan buku ini baris demi baris disertai alasan tiap langkah, dan hasil akhirnya ditafsirkan kembali ke bunyi soal — tidak berhenti pada angka.</p>
   <ul>
-    <li>Soal tiruan: kerjakan kembali contoh dengan data pada peta diganti; selesaikan sebelum membuka pembahasan.</li>
-    <li>Soal ubahan: tukar besaran yang ditanyakan pada peta dan kedudukan bahasan buku ini, lalu tunjukkan langkah mana yang berubah karenanya.</li>
-    <li>Soal penalaran: periksa pengerjaan teman yang disediakan di subbab ini, temukan baris pertamanya yang keliru, dan perbaiki dengan alasan tertulis.</li>
+    <li>Contoh: mengklasifikasikan persamaan difusi panas transien 2-D sebagai parabolik dalam waktu dan eliptik pada bidang ruang $(x,y)$.</li>
+    <li>Latihan: jelaskan mengapa perubahan suhu pada satu sisi dinding tunak langsung memengaruhi seluruh domain interior dalam sistem aljabar eliptik.</li>
   </ul>
 
   <h4>Batas Cakupan</h4>
-  <p>Di sini peta dan kedudukan bahasan: angka untuk Panas: Metode Numerik Konduksi Pengantar dibatasi pada pokok judul subbab ini saja. Ruang subbab sebelumnya ("Penerapan peta dan kedudukan bahasan buku ini pada kasus nyata") dan subbab berikutnya ("Salah tafsir yang lazim mengenai peta dan kedudukan bahasan buku ini") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
+  <p>Persamaan hiperbolik (konduksi non-Fourier / gelombang panas Cattaneo) tidak menjadi fokus buku pengantar ini.</p>
 
   <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Penerapan peta dan kedudukan bahasan buku ini pada kasus nyata" sebagai bekal masuk; tanpa bekal itu, peta dan kedudukan bahasan buku ini kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Salah tafsir yang lazim mengenai peta dan kedudukan bahasan buku ini", yang memakai pokok ini sebagai langkah awal pengerjaannya. Pada peta cabang Konversi Energi dan Termofluida, pokok ini bertumpu pada pakem sirip memperluas luas; efisiensinya di bawah 100% dan menjadi prasyarat membaca pakem lain dalam bab yang sama.</p>
-
-  </details>
-
-  <details>
-  <summary><h3>D. Salah tafsir yang lazim mengenai peta dan kedudukan bahasan buku ini</h3></summary>
-
-  <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan peta dan kedudukan bahasan buku ini secara tepat dalam rangkaian peta dan kedudukan bahasan: angka untuk Panas: Metode Numerik Konduksi Pengantar. Pada akhir subbab, pembaca sanggup membedakan peta dari kedudukan bahasan buku ini dan memilih pendekatan yang tepat untuk masing-masing di dalam peta dan kedudukan bahasan: angka untuk Panas: Metode Numerik Konduksi Pengantar.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok salah tafsir yang lazim mengenai peta dalam peta dan kedudukan bahasan: angka untuk Panas: Metode Numerik Konduksi Pengantar</li>
-    <li>Pokok kedudukan bahasan buku ini pada subbab ini</li>
-    <li>Kerangka: LMTD lawan metode NTU-effectiveness pada penukar kalor; kerangka kerja terkait: faktor pengotoran menurunkan kinerja penukar kalor berjalan</li>
-    <li>Fokus bahasan: kesalahan tafsir yang paling sering muncul pada pokok ini</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Definisi kerja yang dipakai sejak subbab ini: peta dan kedudukan bahasan buku ini dipahami mengikuti pakem kelompok Perpindahan Kalor dan Massa — Nusselt Nu = h L/k; Nu = 1 berarti konduksi murni. Pembaca dikenalkan pada kosakata pokoknya — peta; kedudukan bahasan buku ini — beserta notasi penulisannya sebelum masuk ke pengerjaan. Bila satu lambang muncul dalam dua konteks di peta dan kedudukan bahasan: angka untuk Panas: Metode Numerik Konduksi Pengantar, perbedaannya ditandai secara eksplisit agar tidak terbawa keliru ke subbab berikutnya.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Prosedur pada peta dan kedudukan bahasan buku ini bertumpu pada pakem kelompok ini: LMTD lawan metode NTU-effectiveness pada penukar kalor. Setiap pemakaiannya ditulis sebagai urutan langkah yang dapat diperiksa ulang oleh pembaca lain.</p>
-  <ul>
-    <li>Tulis ulang soal peta dan kedudukan bahasan buku ini dengan kalimat sendiri: apa datanya, apa yang dicari.</li>
-    <li>Periksa syarat berlakunya pakem pada data tersebut dan tuliskan alasan pemilihan kaidahnya di tepi pengerjaan.</li>
-    <li>Kerjakan substitusi tahap demi tahap tanpa melompat baris, jaga konsistensi satuan dan tanda pada setiap baris.</li>
-    <li>Tutup dengan uji balik: cocokkan hasil terhadap taksiran awal dan terhadap bunyi pertanyaan semula.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Satu contoh penuh membuka subbab ini: dari situasi peta dan kedudukan bahasan: angka untuk Panas: Metode Numerik Konduksi Pengantar diambil kasus yang memuat peta, lalu peta dan kedudukan bahasan buku ini dikerjakan mengikuti pakem Fourier: q = -k A dT/dx pada konduksi tunak sampai diperoleh hasil yang ditafsirkan maknanya dalam situasi tersebut.</p>
-  <ul>
-    <li>Latihan meniru: selesaikan kasus sejajar dengan mengganti data peta dari contoh, tanpa mengubah urutan langkahnya.</li>
-    <li>Latihan mengubah: susun ulang kasusnya sehingga peta dan kedudukan bahasan buku ini harus dimulai dari besaran yang berbeda, dan jelaskan penyesuaian langkahnya.</li>
-    <li>Latihan menilai: bandingkan dua pengerjaan yang sama-sama sampai ke jawaban; tentukan mana yang alasannya sah dan tulis dasar penilaiannya.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Di sini peta dan kedudukan bahasan: angka untuk Panas: Metode Numerik Konduksi Pengantar dibatasi pada pokok judul subbab ini saja. Ruang subbab sebelumnya ("Batas keabsahan dan kegagalan model peta dan kedudukan bahasan buku ini") dan subbab berikutnya ("Sejarah singkat pemahaman tentang peta dan kedudukan bahasan buku ini") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Batas keabsahan dan kegagalan model peta dan kedudukan bahasan buku ini" sebagai bekal masuk; tanpa bekal itu, peta dan kedudukan bahasan buku ini kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Sejarah singkat pemahaman tentang peta dan kedudukan bahasan buku ini", yang memakai pokok ini sebagai langkah awal pengerjaannya. Dalam susunan cabang Konversi Energi dan Termofluida, subbab ini menempati simpul yang menghubungkan peta dan kedudukan bahasan: angka untuk Panas: Metode Numerik Konduksi Pengantar dengan pakem faktor pengotoran menurunkan kinerja penukar kalor berjalan; menguasainya membuat pakem-pakem tetangga dalam bab ini terbaca sebagai satu kesatuan.</p>
+  <p>Menentukan pemisahan struktur buku: Bab 4–8 membahas masalah eliptik (tunak) dan Bab 10–13 membahas masalah parabolik (transien).</p>
 
   <h4>Kesalahan umum</h4>
-  <p>Pada peta dan kedudukan bahasan buku ini, kekeliruan khas pembaca adalah tertukar antara peta dan kedudukan bahasan buku ini, serta lalai menuliskan satuan atau tanda pada hasil antara. Karena itu subbab ini meletakkan dua pengerjaan berdampingan — yang keliru dan yang benar — dan meminta pembaca menemukan baris pertama yang menyimpang sebelum membaca perbaikannya.</p>
+  <ul>
+    <li>Lupa menetapkan kondisi batas pada salah satu sisi domain tertutup untuk persoalan konduksi tunak eliptik sehingga matriks menjadi singular.</li>
+    <li>Mencoba menyelesaikan persamaan parabolik mundur dalam waktu tanpa teknik regularisasi inversi khusus.</li>
+  </ul>
 
   </details>
 
   <details>
-  <summary><h3>E. Sejarah singkat pemahaman tentang peta dan kedudukan bahasan buku ini</h3></summary>
+  <summary><h3>D. Perbandingan Ringkas FDM, FVM, dan FEM</h3></summary>
 
   <p><strong>Brief:</strong></p>
 
   <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan peta dan kedudukan bahasan buku ini secara tepat dalam rangkaian peta dan kedudukan bahasan: angka untuk Panas: Metode Numerik Konduksi Pengantar. Pembaca dinyatakan tuntas bila sanggup memeriksa kewajaran hasil peta dan menunjukkan letak kekeliruan pada pengerjaan yang sengaja dibuat menyimpang.</p>
+  <p>Membandingkan prinsip dasar, kelebihan, dan keterbatasan metode beda hingga (FDM), volume hingga (FVM), dan elemen hingga (FEM) untuk konduksi panas.</p>
 
   <h4>Poin bahasan</h4>
   <ul>
-    <li>Pokok sejarah singkat pemahaman tentang peta dalam peta dan kedudukan bahasan: angka untuk Panas: Metode Numerik Konduksi Pengantar</li>
-    <li>Pokok kedudukan bahasan buku ini pada subbab ini</li>
-    <li>Kerangka: radiasi mengikuti Stefan-Boltzmann epsilon sigma A T^4; dimensi hitung terkait: korelasi Dittus-Boelter untuk aliran turbulen dalam pipa</li>
-    <li>Fokus bahasan: besaran penentu hasil pada pokok ini</li>
+    <li>FDM: aproksimasi turunan langsung dari deret Taylor pada grid terstruktur; paling mudah diturunkan untuk pemula. Sumber: Bergman et al. (2018), Bab 4.</li>
+    <li>FVM: integrasi hukum konservasi energi pada setiap volume kontrol (CV); menjamin konservasi fluks lokal dan global secara alami. Sumber: Patankar (1980), Bab 3.</li>
+    <li>FEM: aproksimasi variational/residu berbobot pada elemen segitiga/segiempat tak terstruktur; unggul pada geometri lengkung rumit. Sumber: Çengel &amp; Ghajar (2020), Bab 5.</li>
   </ul>
 
   <h4>Definisi &amp; notasi</h4>
-  <p>Definisi kerja yang dipakai sejak subbab ini: peta dan kedudukan bahasan buku ini dipahami mengikuti pakem kelompok Perpindahan Kalor dan Massa — Fourier: q = -k A dT/dx pada konduksi tunak. Istilah penyusunnya — peta; kedudukan bahasan buku ini — didefinisikan satu per satu sebelum dipakai, dan istilah yang mirip tetapi berlainan makna ditegaskan batasnya terhadap pokok tetangga di dalam peta dan kedudukan bahasan: angka untuk Panas: Metode Numerik Konduksi Pengantar. Notasi serta singkatan ditulis lengkap saat pertama kali muncul (nama besaran, simbol, dan satuannya bila ada), kemudian dipakai secara konsisten sampai akhir bab; lambang yang sama tidak dibiarkan bergeser arti antar subbab.</p>
+  <p>FDM bekerja pada bentuk diferensial kuat; FVM pada bentuk integral konservasi; FEM pada bentuk lemah (<em>weak form</em>) menggunakan fungsi bentuk $N_k(x,y)$.</p>
 
   <h4>Rumus &amp; prosedur</h4>
-  <p>Prosedur pada peta dan kedudukan bahasan buku ini bertumpu pada pakem kelompok ini: Nusselt Nu = h L/k; Nu = 1 berarti konduksi murni. Setiap pemakaiannya ditulis sebagai urutan langkah yang dapat diperiksa ulang oleh pembaca lain.</p>
   <ul>
-    <li>Tulis ulang soal peta dan kedudukan bahasan buku ini dengan kalimat sendiri: apa datanya, apa yang dicari.</li>
-    <li>Periksa syarat berlakunya pakem pada data tersebut dan tuliskan alasan pemilihan kaidahnya di tepi pengerjaan.</li>
-    <li>Kerjakan substitusi tahap demi tahap tanpa melompat baris, jaga konsistensi satuan dan tanda pada setiap baris.</li>
-    <li>Tutup dengan uji balik: cocokkan hasil terhadap taksiran awal dan terhadap bunyi pertanyaan semula.</li>
+    <li>Bentuk integral FVM pada volume kontrol $\Delta V$: $\int_{\partial(\Delta V)} (-k \nabla T)\cdot \mathbf{n}\,dA = \int_{\Delta V} \dot{q}\,dV$.</li>
+    <li>Pemilihan praktis: gunakan FDM untuk studi konsep grid terstruktur; FVM untuk kode konservasi panas multi-material; FEM pada paket CAD/CAE industri.</li>
   </ul>
 
   <h4>Contoh &amp; latihan</h4>
-  <p>Satu contoh penuh membuka subbab ini: dari situasi peta dan kedudukan bahasan: angka untuk Panas: Metode Numerik Konduksi Pengantar diambil kasus yang memuat peta, lalu peta dan kedudukan bahasan buku ini dikerjakan mengikuti pakem LMTD lawan metode NTU-effectiveness pada penukar kalor sampai diperoleh hasil yang ditafsirkan maknanya dalam situasi tersebut.</p>
   <ul>
-    <li>Latihan meniru: selesaikan kasus sejajar dengan mengganti data peta dari contoh, tanpa mengubah urutan langkahnya.</li>
-    <li>Latihan mengubah: susun ulang kasusnya sehingga peta dan kedudukan bahasan buku ini harus dimulai dari besaran yang berbeda, dan jelaskan penyesuaian langkahnya.</li>
-    <li>Latihan menilai: bandingkan dua pengerjaan yang sama-sama sampai ke jawaban; tentukan mana yang alasannya sah dan tulis dasar penilaiannya.</li>
+    <li>Contoh: membandingkan penerapan metode FDM dan FVM pada dinding komposit dua lapis dengan perbedaan konduktivitas termal besar ($k_1 = 45\ \mathrm{W/(m\cdot K)}$, $k_2 = 0{,}04\ \mathrm{W/(m\cdot K)}$).</li>
+    <li>Latihan: jelaskan mengapa FVM tetap mempertahankan kekekalan energi bahkan pada mesh yang relatif kasar.</li>
   </ul>
 
   <h4>Batas Cakupan</h4>
-  <p>Subbab ini hanya membahas pokok pada judulnya dalam peta dan kedudukan bahasan: angka untuk Panas: Metode Numerik Konduksi Pengantar. Ruang subbab sebelumnya ("Salah tafsir yang lazim mengenai peta dan kedudukan bahasan buku ini") dan subbab berikutnya ("Teknik pengukuran yang terkait dengan peta dan kedudukan bahasan buku ini") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
+  <p>Tidak membahas perumusan matriks kekakuan FEM struktural maupun algoritma CFD turbulensi.</p>
 
   <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Salah tafsir yang lazim mengenai peta dan kedudukan bahasan buku ini" sebagai bekal masuk; tanpa bekal itu, peta dan kedudukan bahasan buku ini kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Teknik pengukuran yang terkait dengan peta dan kedudukan bahasan buku ini", yang memakai pokok ini sebagai langkah awal pengerjaannya. Dalam susunan cabang Konversi Energi dan Termofluida, subbab ini menempati simpul yang menghubungkan peta dan kedudukan bahasan: angka untuk Panas: Metode Numerik Konduksi Pengantar dengan pakem sirip memperluas luas; efisiensinya di bawah 100%; menguasainya membuat pakem-pakem tetangga dalam bab ini terbaca sebagai satu kesatuan.</p>
-
-  </details>
-
-  <details>
-  <summary><h3>F. Teknik pengukuran yang terkait dengan peta dan kedudukan bahasan buku ini</h3></summary>
-
-  <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan peta dan kedudukan bahasan buku ini secara tepat dalam rangkaian peta dan kedudukan bahasan: angka untuk Panas: Metode Numerik Konduksi Pengantar. Tujuan ini terukur dari langkah tertulis yang lengkap pada soal setara mengenai peta — bukan dari jawaban akhir yang ditebak tanpa alasan.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok teknik pengukuran yang terkait dengan peta dalam peta dan kedudukan bahasan: angka untuk Panas: Metode Numerik Konduksi Pengantar</li>
-    <li>Pokok kedudukan bahasan buku ini pada subbab ini</li>
-    <li>Kerangka: Nusselt Nu = h L/k; Nu = 1 berarti konduksi murni; kerangka kerja terkait: korelasi Dittus-Boelter untuk aliran turbulen dalam pipa</li>
-    <li>Fokus bahasan: cara memeriksa kebenaran hasil pada pokok ini</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Pengertian pokok yang dikunci di subbab ini ialah peta dan kedudukan bahasan buku ini, dibaca persis dalam pakem kelompok Perpindahan Kalor dan Massa: LMTD lawan metode NTU-effectiveness pada penukar kalor. Istilah penyusunnya — peta; kedudukan bahasan buku ini — didefinisikan satu per satu sebelum dipakai, dan istilah yang mirip tetapi berlainan makna ditegaskan batasnya terhadap pokok tetangga di dalam peta dan kedudukan bahasan: angka untuk Panas: Metode Numerik Konduksi Pengantar. Notasi serta singkatan ditulis lengkap saat pertama kali muncul (nama besaran, simbol, dan satuannya bila ada), kemudian dipakai secara konsisten sampai akhir bab; lambang yang sama tidak dibiarkan bergeser arti antar subbab.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Rumus tumpuan subbab ini adalah pakem kelompok berikut: Nusselt Nu = h L/k; Nu = 1 berarti konduksi murni. Hubungan itu dipakai hanya setelah syarat pada data terpenuhi, bukan dihafal lepas dari konteks peta dan kedudukan bahasan buku ini.</p>
-  <ul>
-    <li>Catat besaran yang diketahui dan yang ditanyakan pada peta dan kedudukan bahasan buku ini, lengkap dengan satuan dan tandanya.</li>
-    <li>Tentukan kaidah dari pakem di atas yang syaratnya cocok dengan data; bila syaratnya tidak terpenuhi, kembali ke definisi pada label sebelumnya.</li>
-    <li>Ganti nilai ke dalam rumus selangkah demi selangkah — satu baris untuk satu operasi — supaya titik kekeliruan mudah dilacak.</li>
-    <li>Periksa hasil dengan taksiran kasar dan dengan memasukkannya kembali ke hubungan awal; hasil baru diterima bila kedua pemeriksaan itu lolos.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Contoh yang dikerjakan sampai tuntas memakai sebuah soal terstruktur tentang peta dan kedudukan bahasan: angka untuk Panas: Metode Numerik Konduksi Pengantar yang memuat peta: diketahui dan ditanyakan ditulis lebih dulu, pakem Fourier: q = -k A dT/dx pada konduksi tunak diterapkan pada peta dan kedudukan bahasan buku ini baris demi baris disertai alasan tiap langkah, dan hasil akhirnya ditafsirkan kembali ke bunyi soal — tidak berhenti pada angka.</p>
-  <ul>
-    <li>Soal tiruan: kerjakan kembali contoh dengan data pada peta diganti; selesaikan sebelum membuka pembahasan.</li>
-    <li>Soal ubahan: tukar besaran yang ditanyakan pada peta dan kedudukan bahasan buku ini, lalu tunjukkan langkah mana yang berubah karenanya.</li>
-    <li>Soal penalaran: periksa pengerjaan teman yang disediakan di subbab ini, temukan baris pertamanya yang keliru, dan perbaiki dengan alasan tertulis.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Ruang lingkup subbab ini ialah pokok judulnya di dalam peta dan kedudukan bahasan: angka untuk Panas: Metode Numerik Konduksi Pengantar. Ruang subbab sebelumnya ("Sejarah singkat pemahaman tentang peta dan kedudukan bahasan buku ini") dan subbab berikutnya ("Sintesis sementara mengenai peta dan kedudukan bahasan buku ini") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Sejarah singkat pemahaman tentang peta dan kedudukan bahasan buku ini" sebagai bekal masuk; tanpa bekal itu, peta dan kedudukan bahasan buku ini kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Sintesis sementara mengenai peta dan kedudukan bahasan buku ini", yang memakai pokok ini sebagai langkah awal pengerjaannya. Pada peta cabang Konversi Energi dan Termofluida, pokok ini bertumpu pada pakem faktor pengotoran menurunkan kinerja penukar kalor berjalan dan menjadi prasyarat membaca pakem lain dalam bab yang sama.</p>
+  <p>Menyiapkan pembaca memahami FVM pada Bab 9 dan pengantar FEM di perangkat lunak pada Bab 15.</p>
 
   <h4>Kesalahan umum</h4>
-  <p>Kekeliruan yang paling sering muncul pada peta dan kedudukan bahasan buku ini ialah melompat ke hitungan sebelum memeriksa syarat kaidah yang dipakai (Nusselt Nu = h L/k; Nu = 1 berarti konduksi murni); hasilnya tampak rapi padahal tidak berlaku. Subbab ini menandai titik periksa syarat itu secara eksplisit dan menampilkan satu pengerjaan keliru yang lalu diperbaiki baris demi baris.</p>
+  <ul>
+    <li>Menganggap perangkat lunak FEM selalu lebih akurat daripada FDM tanpa memedulikan kualitas mesh atau konvergensi.</li>
+    <li>Menggunakan FDM langsung pada antarmuka dua material berbeda tanpa merata-ratakan konduktivitas secara harmonik atau memakai neraca energi.</li>
+  </ul>
 
   </details>
 
   <details>
-  <summary><h3>G. Sintesis sementara mengenai peta dan kedudukan bahasan buku ini</h3></summary>
+  <summary><h3>E. Satuan SI, Notasi Indeks, dan Disiplin Komputasi Rekayasa</h3></summary>
 
   <p><strong>Brief:</strong></p>
 
   <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan peta dan kedudukan bahasan buku ini secara tepat dalam rangkaian peta dan kedudukan bahasan: angka untuk Panas: Metode Numerik Konduksi Pengantar. Tujuan ini terukur dari langkah tertulis yang lengkap pada soal setara mengenai peta — bukan dari jawaban akhir yang ditebak tanpa alasan.</p>
+  <p>Menetapkan konvensi satuan SI konsisten, notasi indeks ruang-waktu standar, dan kebiasaan verifikasi angka dalam perhitungan numerik konduksi.</p>
 
   <h4>Poin bahasan</h4>
   <ul>
-    <li>Pokok sintesis sementara mengenai peta dalam peta dan kedudukan bahasan: angka untuk Panas: Metode Numerik Konduksi Pengantar</li>
-    <li>Pokok kedudukan bahasan buku ini pada subbab ini</li>
-    <li>Kerangka: faktor pengotoran menurunkan kinerja penukar kalor berjalan; kerangka kerja terkait: sirip memperluas luas; efisiensinya di bawah 100%</li>
-    <li>Fokus bahasan: cara memeriksa kebenaran hasil pada pokok ini</li>
+    <li>Konsistensi satuan SI: panjang ($\mathrm{m}$), waktu ($\mathrm{s}$), temperatur ($\mathrm{K}$ atau $^\circ\mathrm{C}$ untuk beda), kalor ($W$), fluks ($\mathrm{W/m^2}$), konduktivitas ($\mathrm{W/(m\cdot K)}$), difusivitas ($\mathrm{m^2/s}$). Sumber: Bergman et al. (2018), Bab 1.</li>
+    <li>Notasi indeks node: indeks $i$ pada sumbu-$x$, $j$ pada sumbu-$y$, serta superskrip $p$ untuk tingkat waktu ($t^p = p\,\Delta t$). Sumber: Bergman et al. (2018), Bab 4 &amp; 5.</li>
+    <li>Presisi bilangan floating-point: gunakan presisi ganda (IEEE 754 <em>float64</em>, ~15–17 digit signifikan) untuk menghindari galat pembulatan akumulatif.</li>
   </ul>
 
   <h4>Definisi &amp; notasi</h4>
-  <p>Definisi kerja yang dipakai sejak subbab ini: peta dan kedudukan bahasan buku ini dipahami mengikuti pakem kelompok Perpindahan Kalor dan Massa — LMTD lawan metode NTU-effectiveness pada penukar kalor. Istilah penyusunnya — peta; kedudukan bahasan buku ini — didefinisikan satu per satu sebelum dipakai, dan istilah yang mirip tetapi berlainan makna ditegaskan batasnya terhadap pokok tetangga di dalam peta dan kedudukan bahasan: angka untuk Panas: Metode Numerik Konduksi Pengantar. Notasi serta singkatan ditulis lengkap saat pertama kali muncul (nama besaran, simbol, dan satuannya bila ada), kemudian dipakai secara konsisten sampai akhir bab; lambang yang sama tidak dibiarkan bergeser arti antar subbab.</p>
+  <p>Difusivitas termal $\alpha = \frac{k}{\rho c_p}$ ($\mathrm{m^2/s}$); laju pembangkitan kalor volumetrik $\dot{q}$ ($\mathrm{W/m^3}$); koefisien konveksi $h$ ($\mathrm{W/(m^2\cdot K)}$).</p>
 
   <h4>Rumus &amp; prosedur</h4>
-  <p>Prosedur pada peta dan kedudukan bahasan buku ini bertumpu pada pakem kelompok ini: Fourier: q = -k A dT/dx pada konduksi tunak. Setiap pemakaiannya ditulis sebagai urutan langkah yang dapat diperiksa ulang oleh pembaca lain.</p>
   <ul>
-    <li>Tulis ulang soal peta dan kedudukan bahasan buku ini dengan kalimat sendiri: apa datanya, apa yang dicari.</li>
-    <li>Periksa syarat berlakunya pakem pada data tersebut dan tuliskan alasan pemilihan kaidahnya di tepi pengerjaan.</li>
-    <li>Kerjakan substitusi tahap demi tahap tanpa melompat baris, jaga konsistensi satuan dan tanda pada setiap baris.</li>
-    <li>Tutup dengan uji balik: cocokkan hasil terhadap taksiran awal dan terhadap bunyi pertanyaan semula.</li>
+    <li>Konversi suhu aman: selisih $\Delta T\ (\mathrm{K}) = \Delta T\ (^\circ\mathrm{C})$; untuk radiasi wajib pakai Kelvin mutlak ($T[\mathrm{K}] = T[^\circ\mathrm{C}] + 273{,}15$).</li>
+    <li>Pengecekan dimensi suku diskret: satuan $\frac{k\,\Delta T}{\Delta x^2}$ harus sama dengan $\dot{q}$ dan $\rho c_p \frac{\Delta T}{\Delta t}$, yaitu $\mathrm{W/m^3}$.</li>
   </ul>
 
   <h4>Contoh &amp; latihan</h4>
-  <p>Satu contoh penuh membuka subbab ini: dari situasi peta dan kedudukan bahasan: angka untuk Panas: Metode Numerik Konduksi Pengantar diambil kasus yang memuat peta, lalu peta dan kedudukan bahasan buku ini dikerjakan mengikuti pakem Nusselt Nu = h L/k; Nu = 1 berarti konduksi murni sampai diperoleh hasil yang ditafsirkan maknanya dalam situasi tersebut.</p>
   <ul>
-    <li>Latihan meniru: selesaikan kasus sejajar dengan mengganti data peta dari contoh, tanpa mengubah urutan langkahnya.</li>
-    <li>Latihan mengubah: susun ulang kasusnya sehingga peta dan kedudukan bahasan buku ini harus dimulai dari besaran yang berbeda, dan jelaskan penyesuaian langkahnya.</li>
-    <li>Latihan menilai: bandingkan dua pengerjaan yang sama-sama sampai ke jawaban; tentukan mana yang alasannya sah dan tulis dasar penilaiannya.</li>
+    <li>Contoh verifikasi: untuk baja karbon ($k=45\ \mathrm{W/(m\cdot K)}$, $\rho=7850\ \mathrm{kg/m^3}$, $c_p=460\ \mathrm{J/(kg\cdot K)}$), diperoleh $\alpha = \frac{45}{7850 \times 460} = 1{,}246192\times 10^{-5}\ \mathrm{m^2/s}$.</li>
+    <li>Latihan: periksa apakah pencampuran tebal dinding dalam $\mathrm{cm}$ dengan $k$ dalam $\mathrm{W/(m\cdot K)}$ mengacaukan bilangan Biot dan Fourier.</li>
   </ul>
 
   <h4>Batas Cakupan</h4>
-  <p>Subbab ini hanya membahas pokok pada judulnya dalam peta dan kedudukan bahasan: angka untuk Panas: Metode Numerik Konduksi Pengantar. Ruang subbab sebelumnya ("Teknik pengukuran yang terkait dengan peta dan kedudukan bahasan buku ini") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
+  <p>Tidak membahas pemrograman paralel GPU maupun optimasi kompiler tingkat lanjut.</p>
 
   <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Teknik pengukuran yang terkait dengan peta dan kedudukan bahasan buku ini" sebagai bekal masuk; tanpa bekal itu, peta dan kedudukan bahasan buku ini kehilangan titik berangkatnya. Sebagai subbab penutup bab, pokok ini merangkum bekal peta dan kedudukan bahasan: angka untuk Panas: Metode Numerik Konduksi Pengantar untuk dipakai pada bab berikutnya, "Besaran dan hubungan kunci pada keterbatasan perangkat lunak". Dalam susunan cabang Konversi Energi dan Termofluida, subbab ini menempati simpul yang menghubungkan peta dan kedudukan bahasan: angka untuk Panas: Metode Numerik Konduksi Pengantar dengan pakem faktor pengotoran menurunkan kinerja penukar kalor berjalan; menguasainya membuat pakem-pakem tetangga dalam bab ini terbaca sebagai satu kesatuan.</p>
+  <p>Menjadi standar notasi seragam bagi Bab 2 hingga Bab 18.</p>
+
+  <h4>Kesalahan umum</h4>
+  <ul>
+    <li>Memasukkan temperatur dalam Celsius ke dalam hukum radiasi Stefan-Boltzmann $\sigma T^4$.</li>
+    <li>Lupa mengonversi $\Delta x$ dari $\mathrm{mm}$ atau $\mathrm{cm}$ ke $\mathrm{m}$ sebelum menghitung bilangan Fourier $\mathrm{Fo} = \alpha\Delta t / \Delta x^2$.</li>
+  </ul>
 
   </details>
 
 </details>
 
 <details>
-<summary><h2>Bab 2: Besaran dan hubungan kunci pada keterbatasan perangkat lunak</h2></summary>
+<summary><h2>Bab 2: Aproksimasi Beda Hingga dari Deret Taylor</h2></summary>
 
-<p><em>Konteks bab:</em> Di dalam susunan buku, bab ini termasuk kelompok bahasan buku "Angka untuk Panas: Metode Numerik Konduksi Pengantar" (Bidang Teknik Mesin, cabang Konversi Energi dan Termofluida, kelompok Perpindahan Kalor dan Massa). Isi bab bergerak melalui pengertian keterbatasan perangkat lunak dan kedudukannya dalam bab ini; Penerapan keterbatasan perangkat lunak pada kasus nyata; Salah tafsir yang lazim mengenai keterbatasan perangkat lunak; Pertanyaan terbuka terkait keterbatasan perangkat lunak. Uraian lengkapnya mengikuti Batas Cakupan buku yang tertulis pada awal berkas, dengan besaran dan hubungan kunci pada keterbatasan perangkat lunak sebagai benang merah bahasannya.</p>
+<p><strong>Catatan:</strong> Bab ini menurunkan rumus beda maju, beda mundur, beda pusat orde dua untuk turunan pertama dan kedua, serta memperkenalkan analisis orde galat pemotongan lokal.</p>
 
   <details>
-  <summary><h3>A. Pengertian keterbatasan perangkat lunak dan kedudukannya dalam bab ini</h3></summary>
+  <summary><h3>A. Ekspansi Deret Taylor dan Galat Pemotongan Lokal</h3></summary>
 
   <p><strong>Brief:</strong></p>
 
   <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan keterbatasan perangkat lunak secara tepat dalam rangkaian besaran dan hubungan kunci pada keterbatasan perangkat lunak. Pada akhir subbab, pembaca sanggup membedakan keterbatasan perangkat lunak dari pokok tetangga dalam bab yang sama dan memilih pendekatan yang tepat untuk masing-masing di dalam besaran dan hubungan kunci pada keterbatasan perangkat lunak.</p>
+  <p>Menurunkan ekspansi Taylor di sekitar node $i$ untuk mengukur ketelitian aproksimasi turunan diskret secara analitik.</p>
 
   <h4>Poin bahasan</h4>
   <ul>
-    <li>Pokok pengertian keterbatasan perangkat lunak dalam besaran dan hubungan kunci pada keterbatasan perangkat lunak</li>
-    <li>Pokok kedudukannya dalam bab ini pada subbab ini</li>
-    <li>Kerangka: radiasi mengikuti Stefan-Boltzmann epsilon sigma A T^4; kerangka kerja terkait: Fourier: q = -k A dT/dx pada konduksi tunak</li>
-    <li>Fokus bahasan: batas penggunaannya di luar konteks bab ini</li>
+    <li>Ekspansi Taylor maju dan mundur untuk fungsi mulus $T(x)$ dengan langkah seragam $\Delta x$. Sumber: Özişik et al. (2017), Bab 2.</li>
+    <li>Makna notasi Big-O: $\mathcal{O}(\Delta x^n)$ menyatakan bahwa galat pemotongan menyusut sebanding dengan pangkat $n$ ukuran grid. Sumber: Özişik et al. (2017), Bab 2.</li>
+    <li>Hubungan kehalusan fungsi dengan keabsahan deret Taylor pada bidang batas atau antarmuka material.</li>
   </ul>
 
   <h4>Definisi &amp; notasi</h4>
-  <p>Pengertian pokok yang dikunci di subbab ini ialah keterbatasan perangkat lunak, dibaca persis dalam pakem kelompok Perpindahan Kalor dan Massa: radiasi mengikuti Stefan-Boltzmann epsilon sigma A T^4. Pembaca dikenalkan pada kosakata pokoknya — keterbatasan perangkat lunak — beserta notasi penulisannya sebelum masuk ke pengerjaan. Bila satu lambang muncul dalam dua konteks di besaran dan hubungan kunci pada keterbatasan perangkat lunak, perbedaannya ditandai secara eksplisit agar tidak terbawa keliru ke subbab berikutnya.</p>
+  <p>$T_{i+1} = T(x_i + \Delta x)$, $T_{i-1} = T(x_i - \Delta x)$, dan $\tau$ adalah galat pemotongan lokal (<em>local truncation error</em>).</p>
 
   <h4>Rumus &amp; prosedur</h4>
-  <p>Rumus tumpuan subbab ini adalah pakem kelompok berikut: sirip memperluas luas; efisiensinya di bawah 100%. Hubungan itu dipakai hanya setelah syarat pada data terpenuhi, bukan dihafal lepas dari konteks keterbatasan perangkat lunak.</p>
   <ul>
-    <li>Catat besaran yang diketahui dan yang ditanyakan pada keterbatasan perangkat lunak, lengkap dengan satuan dan tandanya.</li>
-    <li>Tentukan kaidah dari pakem di atas yang syaratnya cocok dengan data; bila syaratnya tidak terpenuhi, kembali ke definisi pada label sebelumnya.</li>
-    <li>Ganti nilai ke dalam rumus selangkah demi selangkah — satu baris untuk satu operasi — supaya titik kekeliruan mudah dilacak.</li>
-    <li>Periksa hasil dengan taksiran kasar dan dengan memasukkannya kembali ke hubungan awal; hasil baru diterima bila kedua pemeriksaan itu lolos.</li>
+    <li>Deret Taylor maju: $T_{i+1} = T_i + \Delta x\,T'_i + \frac{\Delta x^2}{2!}T''_i + \frac{\Delta x^3}{3!}T'''_i + \frac{\Delta x^4}{4!}T^{(4)}_i + \cdots$.</li>
+    <li>Deret Taylor mundur: $T_{i-1} = T_i - \Delta x\,T'_i + \frac{\Delta x^2}{2!}T''_i - \frac{\Delta x^3}{3!}T'''_i + \frac{\Delta x^4}{4!}T^{(4)}_i - \cdots$.</li>
   </ul>
 
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh yang dikerjakan sampai tuntas memakai sebuah soal terstruktur tentang besaran dan hubungan kunci pada keterbatasan perangkat lunak yang memuat keterbatasan perangkat lunak: diketahui dan ditanyakan ditulis lebih dulu, pakem korelasi Dittus-Boelter untuk aliran turbulen dalam pipa diterapkan pada keterbatasan perangkat lunak baris demi baris disertai alasan tiap langkah, dan hasil akhirnya ditafsirkan kembali ke bunyi soal — tidak berhenti pada angka.</p>
   <ul>
-    <li>Soal tiruan: kerjakan kembali contoh dengan data pada keterbatasan perangkat lunak diganti; selesaikan sebelum membuka pembahasan.</li>
-    <li>Soal ubahan: tukar besaran yang ditanyakan pada keterbatasan perangkat lunak, lalu tunjukkan langkah mana yang berubah karenanya.</li>
-    <li>Soal penalaran: periksa pengerjaan teman yang disediakan di subbab ini, temukan baris pertamanya yang keliru, dan perbaiki dengan alasan tertulis.</li>
+    <li>Contoh: mengestimasi suku dominan galat jika deret dipotong pada suku $\Delta x^2$ ketika grid diperhalus separuh ($\Delta x \to \Delta x/2$ membuat galat turun faktor $4$).</li>
+    <li>Latihan: tuliskan ekspansi Taylor untuk $T_{i+2}$ hingga suku orde empat.</li>
   </ul>
 
   <h4>Batas Cakupan</h4>
-  <p>Ruang lingkup subbab ini ialah pokok judulnya di dalam besaran dan hubungan kunci pada keterbatasan perangkat lunak. Ruang subbab berikutnya ("Penerapan keterbatasan perangkat lunak pada kasus nyata") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
+  <p>Hanya mengasumsikan fungsi temperatur terdiferensialkan secukupnya di dalam domain homogen.</p>
 
   <h4>Keterkaitan</h4>
-  <p>Sebagai subbab pembuka, keterbatasan perangkat lunak meletakkan bekal bagi seluruh rangkaian besaran dan hubungan kunci pada keterbatasan perangkat lunak. Ke depan, hasilnya diteruskan ke "Penerapan keterbatasan perangkat lunak pada kasus nyata", yang memakai pokok ini sebagai langkah awal pengerjaannya. Pada peta cabang Konversi Energi dan Termofluida, pokok ini bertumpu pada pakem Fourier: q = -k A dT/dx pada konduksi tunak dan menjadi prasyarat membaca pakem lain dalam bab yang sama.</p>
-
-  </details>
-
-  <details>
-  <summary><h3>B. Penerapan keterbatasan perangkat lunak pada kasus nyata</h3></summary>
-
-  <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan keterbatasan perangkat lunak secara tepat dalam rangkaian besaran dan hubungan kunci pada keterbatasan perangkat lunak. Pada akhir subbab, pembaca sanggup membedakan keterbatasan perangkat lunak dari pokok tetangga dalam bab yang sama dan memilih pendekatan yang tepat untuk masing-masing di dalam besaran dan hubungan kunci pada keterbatasan perangkat lunak.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok penerapan keterbatasan perangkat lunak pada kasus nyata dalam besaran dan hubungan kunci pada keterbatasan perangkat lunak</li>
-    <li>Kerangka: faktor pengotoran menurunkan kinerja penukar kalor berjalan; kerangka kerja terkait: LMTD lawan metode NTU-effectiveness pada penukar kalor</li>
-    <li>Fokus bahasan: cara memeriksa kebenaran hasil pada pokok ini</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Pengertian pokok yang dikunci di subbab ini ialah keterbatasan perangkat lunak, dibaca persis dalam pakem kelompok Perpindahan Kalor dan Massa: radiasi mengikuti Stefan-Boltzmann epsilon sigma A T^4. Unsur istilah yang menyusunnya (keterbatasan perangkat lunak) diurai lebih dulu, sebab kekeliruan pada besaran dan hubungan kunci pada keterbatasan perangkat lunak umumnya berawal dari istilah yang tertukar. Setiap lambang diperkenalkan bersama nama besaran dan satuannya, lalu dipertahankan maknanya sampai bab berakhir.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Rumus tumpuan subbab ini adalah pakem kelompok berikut: sirip memperluas luas; efisiensinya di bawah 100%. Hubungan itu dipakai hanya setelah syarat pada data terpenuhi, bukan dihafal lepas dari konteks keterbatasan perangkat lunak.</p>
-  <ul>
-    <li>Catat besaran yang diketahui dan yang ditanyakan pada keterbatasan perangkat lunak, lengkap dengan satuan dan tandanya.</li>
-    <li>Tentukan kaidah dari pakem di atas yang syaratnya cocok dengan data; bila syaratnya tidak terpenuhi, kembali ke definisi pada label sebelumnya.</li>
-    <li>Ganti nilai ke dalam rumus selangkah demi selangkah — satu baris untuk satu operasi — supaya titik kekeliruan mudah dilacak.</li>
-    <li>Periksa hasil dengan taksiran kasar dan dengan memasukkannya kembali ke hubungan awal; hasil baru diterima bila kedua pemeriksaan itu lolos.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Contoh yang dikerjakan sampai tuntas memakai sebuah soal terstruktur tentang besaran dan hubungan kunci pada keterbatasan perangkat lunak yang memuat keterbatasan perangkat lunak: diketahui dan ditanyakan ditulis lebih dulu, pakem korelasi Dittus-Boelter untuk aliran turbulen dalam pipa diterapkan pada keterbatasan perangkat lunak baris demi baris disertai alasan tiap langkah, dan hasil akhirnya ditafsirkan kembali ke bunyi soal — tidak berhenti pada angka.</p>
-  <ul>
-    <li>Soal tiruan: kerjakan kembali contoh dengan data pada keterbatasan perangkat lunak diganti; selesaikan sebelum membuka pembahasan.</li>
-    <li>Soal ubahan: tukar besaran yang ditanyakan pada keterbatasan perangkat lunak, lalu tunjukkan langkah mana yang berubah karenanya.</li>
-    <li>Soal penalaran: periksa pengerjaan teman yang disediakan di subbab ini, temukan baris pertamanya yang keliru, dan perbaiki dengan alasan tertulis.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Ruang lingkup subbab ini ialah pokok judulnya di dalam besaran dan hubungan kunci pada keterbatasan perangkat lunak. Ruang subbab sebelumnya ("Pengertian keterbatasan perangkat lunak dan kedudukannya dalam bab ini") dan subbab berikutnya ("Salah tafsir yang lazim mengenai keterbatasan perangkat lunak") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Pengertian keterbatasan perangkat lunak dan kedudukannya dalam bab ini" sebagai bekal masuk; tanpa bekal itu, keterbatasan perangkat lunak kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Salah tafsir yang lazim mengenai keterbatasan perangkat lunak", yang memakai pokok ini sebagai langkah awal pengerjaannya. Pada peta cabang Konversi Energi dan Termofluida, pokok ini bertumpu pada pakem Nusselt Nu = h L/k; Nu = 1 berarti konduksi murni dan menjadi prasyarat membaca pakem lain dalam bab yang sama.</p>
+  <p>Menjadi dasar matematis bagi penurunan beda hingga turunan pertama (Subbab B) dan turunan kedua (Subbab C).</p>
 
   <h4>Kesalahan umum</h4>
-  <p>Kekeliruan yang paling sering muncul pada keterbatasan perangkat lunak ialah melompat ke hitungan sebelum memeriksa syarat kaidah yang dipakai (sirip memperluas luas; efisiensinya di bawah 100%); hasilnya tampak rapi padahal tidak berlaku. Subbab ini menandai titik periksa syarat itu secara eksplisit dan menampilkan satu pengerjaan keliru yang lalu diperbaiki baris demi baris.</p>
+  <ul>
+    <li>Menghilangkan suku sisa tanpa memverifikasi pangkat terendah $\Delta x$ yang tersisa.</li>
+    <li>Menganggap galat kecil pada satu titik berarti seluruh domain bebas galat.</li>
+  </ul>
 
   </details>
 
   <details>
-  <summary><h3>C. Salah tafsir yang lazim mengenai keterbatasan perangkat lunak</h3></summary>
+  <summary><h3>B. Beda Maju, Beda Mundur, dan Beda Pusat untuk Turunan Pertama</h3></summary>
 
   <p><strong>Brief:</strong></p>
 
   <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan keterbatasan perangkat lunak secara tepat dalam rangkaian besaran dan hubungan kunci pada keterbatasan perangkat lunak. Pada akhir subbab, pembaca sanggup membedakan keterbatasan perangkat lunak dari pokok tetangga dalam bab yang sama dan memilih pendekatan yang tepat untuk masing-masing di dalam besaran dan hubungan kunci pada keterbatasan perangkat lunak.</p>
+  <p>Menghitung aproksimasi gradien temperatur $\frac{\partial T}{\partial x}$ menggunakan tiga skema dasar dan membandingkan orde akurasinya.</p>
 
   <h4>Poin bahasan</h4>
   <ul>
-    <li>Pokok salah tafsir yang lazim mengenai keterbatasan perangkat lunak dalam besaran dan hubungan kunci pada keterbatasan perangkat lunak</li>
-    <li>Kerangka: radiasi mengikuti Stefan-Boltzmann epsilon sigma A T^4; kerangka kerja terkait: sirip memperluas luas; efisiensinya di bawah 100%</li>
-    <li>Fokus bahasan: bagian pembentuknya beserta hubungan antarunsur</li>
+    <li>Beda maju (<em>forward difference</em>) dan beda mundur (<em>backward difference</em>) berorde akurasi satu $\mathcal{O}(\Delta x)$. Sumber: Özişik et al. (2017), Bab 2.</li>
+    <li>Beda pusat (<em>central difference</em>) meniadakan suku genap sehingga mencapai orde akurasi dua $\mathcal{O}(\Delta x^2)$. Sumber: Bergman et al. (2018), Bab 4.</li>
+    <li>Pemakaian praktis: beda maju/mundur lazim dipakai untuk menghitung fluks di permukaan batas $q''_s = -k(\partial T/\partial x)_s$.</li>
   </ul>
 
   <h4>Definisi &amp; notasi</h4>
-  <p>Pengertian pokok yang dikunci di subbab ini ialah keterbatasan perangkat lunak, dibaca persis dalam pakem kelompok Perpindahan Kalor dan Massa: korelasi Dittus-Boelter untuk aliran turbulen dalam pipa. Istilah penyusunnya — keterbatasan perangkat lunak — didefinisikan satu per satu sebelum dipakai, dan istilah yang mirip tetapi berlainan makna ditegaskan batasnya terhadap pokok tetangga di dalam besaran dan hubungan kunci pada keterbatasan perangkat lunak. Notasi serta singkatan ditulis lengkap saat pertama kali muncul (nama besaran, simbol, dan satuannya bila ada), kemudian dipakai secara konsisten sampai akhir bab; lambang yang sama tidak dibiarkan bergeser arti antar subbab.</p>
+  <p>$T'_i = \left(\frac{\partial T}{\partial x}\right)_i$ ($\mathrm{K/m}$). Indeks $i$ berada pada node evaluasi.</p>
 
   <h4>Rumus &amp; prosedur</h4>
-  <p>Rumus tumpuan subbab ini adalah pakem kelompok berikut: Fourier: q = -k A dT/dx pada konduksi tunak. Hubungan itu dipakai hanya setelah syarat pada data terpenuhi, bukan dihafal lepas dari konteks keterbatasan perangkat lunak.</p>
   <ul>
-    <li>Catat besaran yang diketahui dan yang ditanyakan pada keterbatasan perangkat lunak, lengkap dengan satuan dan tandanya.</li>
-    <li>Tentukan kaidah dari pakem di atas yang syaratnya cocok dengan data; bila syaratnya tidak terpenuhi, kembali ke definisi pada label sebelumnya.</li>
-    <li>Ganti nilai ke dalam rumus selangkah demi selangkah — satu baris untuk satu operasi — supaya titik kekeliruan mudah dilacak.</li>
-    <li>Periksa hasil dengan taksiran kasar dan dengan memasukkannya kembali ke hubungan awal; hasil baru diterima bila kedua pemeriksaan itu lolos.</li>
+    <li>Beda maju: $T'_i = \frac{T_{i+1} - T_i}{\Delta x} + \mathcal{O}(\Delta x)$.</li>
+    <li>Beda mundur: $T'_i = \frac{T_i - T_{i-1}}{\Delta x} + \mathcal{O}(\Delta x)$.</li>
+    <li>Beda pusat: $T'_i = \frac{T_{i+1} - T_{i-1}}{2\Delta x} + \mathcal{O}(\Delta x^2)$.</li>
   </ul>
 
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh yang dikerjakan sampai tuntas memakai sebuah soal terstruktur tentang besaran dan hubungan kunci pada keterbatasan perangkat lunak yang memuat keterbatasan perangkat lunak: diketahui dan ditanyakan ditulis lebih dulu, pakem radiasi mengikuti Stefan-Boltzmann epsilon sigma A T^4 diterapkan pada keterbatasan perangkat lunak baris demi baris disertai alasan tiap langkah, dan hasil akhirnya ditafsirkan kembali ke bunyi soal — tidak berhenti pada angka.</p>
   <ul>
-    <li>Soal tiruan: kerjakan kembali contoh dengan data pada keterbatasan perangkat lunak diganti; selesaikan sebelum membuka pembahasan.</li>
-    <li>Soal ubahan: tukar besaran yang ditanyakan pada keterbatasan perangkat lunak, lalu tunjukkan langkah mana yang berubah karenanya.</li>
-    <li>Soal penalaran: periksa pengerjaan teman yang disediakan di subbab ini, temukan baris pertamanya yang keliru, dan perbaiki dengan alasan tertulis.</li>
+    <li>Contoh: menguji $T(x)=100+400x-2000x^2$ di $x=0{,}05\ \mathrm{m}$ dengan $\Delta x=0{,}025\ \mathrm{m}$ menunjukkan beda pusat memberikan turunan eksak karena $T'''=0$.</li>
+    <li>Latihan: hitung galat relatif beda maju versus beda pusat pada profil temperatur eksponensial.</li>
   </ul>
 
   <h4>Batas Cakupan</h4>
-  <p>Di sini besaran dan hubungan kunci pada keterbatasan perangkat lunak dibatasi pada pokok judul subbab ini saja. Ruang subbab sebelumnya ("Penerapan keterbatasan perangkat lunak pada kasus nyata") dan subbab berikutnya ("Pertanyaan terbuka terkait keterbatasan perangkat lunak") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
+  <p>Skema satu-sisi orde dua (tiga titik) dijelaskan terpisah pada Subbab D.</p>
 
   <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Penerapan keterbatasan perangkat lunak pada kasus nyata" sebagai bekal masuk; tanpa bekal itu, keterbatasan perangkat lunak kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Pertanyaan terbuka terkait keterbatasan perangkat lunak", yang memakai pokok ini sebagai langkah awal pengerjaannya. Pada peta cabang Konversi Energi dan Termofluida, pokok ini bertumpu pada pakem faktor pengotoran menurunkan kinerja penukar kalor berjalan dan menjadi prasyarat membaca pakem lain dalam bab yang sama.</p>
+  <p>Dipakai untuk mengevaluasi fluks kalor pasca-pemrosesan dan syarat batas Neumann/Robin pada Bab 5.</p>
 
   <h4>Kesalahan umum</h4>
-  <p>Kekeliruan yang paling sering muncul pada keterbatasan perangkat lunak ialah melompat ke hitungan sebelum memeriksa syarat kaidah yang dipakai (Fourier: q = -k A dT/dx pada konduksi tunak); hasilnya tampak rapi padahal tidak berlaku. Subbab ini menandai titik periksa syarat itu secara eksplisit dan menampilkan satu pengerjaan keliru yang lalu diperbaiki baris demi baris.</p>
+  <ul>
+    <li>Memakai pembagi $\Delta x$ bukannya $2\Delta x$ pada rumus beda pusat.</li>
+    <li>Salah tanda saat menghitung fluks masuk/keluar menurut hukum Fourier $q'' = -k\nabla T$.</li>
+  </ul>
 
   </details>
 
   <details>
-  <summary><h3>D. Pertanyaan terbuka terkait keterbatasan perangkat lunak</h3></summary>
+  <summary><h3>C. Aproksimasi Beda Pusat untuk Turunan Kedua</h3></summary>
 
   <p><strong>Brief:</strong></p>
 
   <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan keterbatasan perangkat lunak secara tepat dalam rangkaian besaran dan hubungan kunci pada keterbatasan perangkat lunak. Pada akhir subbab, pembaca sanggup membedakan keterbatasan perangkat lunak dari pokok tetangga dalam bab yang sama dan memilih pendekatan yang tepat untuk masing-masing di dalam besaran dan hubungan kunci pada keterbatasan perangkat lunak.</p>
+  <p>Menurunkan rumus tiga titik orde dua bagi turunan kedua $\frac{\partial^2 T}{\partial x^2}$ yang menjadi inti persamaan difusi konduksi.</p>
 
   <h4>Poin bahasan</h4>
   <ul>
-    <li>Pokok pertanyaan terbuka terkait keterbatasan perangkat lunak dalam besaran dan hubungan kunci pada keterbatasan perangkat lunak</li>
-    <li>Kerangka: radiasi mengikuti Stefan-Boltzmann epsilon sigma A T^4; dimensi hitung terkait: Nusselt Nu = h L/k; Nu = 1 berarti konduksi murni</li>
-    <li>Fokus bahasan: batas penggunaannya di luar konteks bab ini</li>
+    <li>Penjumlahan deret Taylor maju dan mundur meniadakan suku ganjil $T'_i$ dan $T'''_i$. Sumber: Özişik et al. (2017), Bab 2.</li>
+    <li>Interpretasi fisis: selisih rata-rata tetangga terhadap node pusat mencerminkan kelengkungan profil temperatur lokal. Sumber: Bergman et al. (2018), Bab 4.</li>
+    <li>Orde pemotongan adalah $\mathcal{O}(\Delta x^2)$ pada grid seragam.</li>
   </ul>
 
   <h4>Definisi &amp; notasi</h4>
-  <p>Subbab ini membuka dengan menegaskan arti keterbatasan perangkat lunak sebagaimana dirumuskan pakem kelompok Perpindahan Kalor dan Massa: radiasi mengikuti Stefan-Boltzmann epsilon sigma A T^4. Istilah penyusunnya — keterbatasan perangkat lunak — didefinisikan satu per satu sebelum dipakai, dan istilah yang mirip tetapi berlainan makna ditegaskan batasnya terhadap pokok tetangga di dalam besaran dan hubungan kunci pada keterbatasan perangkat lunak. Notasi serta singkatan ditulis lengkap saat pertama kali muncul (nama besaran, simbol, dan satuannya bila ada), kemudian dipakai secara konsisten sampai akhir bab; lambang yang sama tidak dibiarkan bergeser arti antar subbab.</p>
+  <p>$T''_i = \left(\frac{\partial^2 T}{\partial x^2}\right)_i$ ($\mathrm{K/m^2}$).</p>
 
   <h4>Rumus &amp; prosedur</h4>
-  <p>Kaidah hitung yang mengatur keterbatasan perangkat lunak diringkas oleh pakem kelompok berikut: LMTD lawan metode NTU-effectiveness pada penukar kalor. Subbab ini menurunkan kaidah itu dari definisi, lalu memakainya dalam prosedur baku berikut.</p>
   <ul>
-    <li>Berangkat dari definisi keterbatasan perangkat lunak pada label sebelumnya, tuliskan hubungan yang menghubungkan besaran diketahui dengan yang ditanyakan.</li>
-    <li>Susun data ke bentuk yang diminta kaidah (samakan satuan, rapikan tanda, kelompokkan suku sejenis bila ada).</li>
-    <li>Jalankan prosedur baris demi baris; di setiap pergantian baris, sebutkan kaidah yang dipakai agar pengerjaan dapat diaudit.</li>
-    <li>Nilai hasil dengan dua cara: taksiran kewajaran dan pengerjaan balik dari jawaban menuju data awal.</li>
+    <li>Turunan kedua beda pusat: $T''_i = \frac{T_{i+1} - 2T_i + T_{i-1}}{\Delta x^2} - \frac{\Delta x^2}{12}T^{(4)}_i + \cdots = \frac{T_{i+1} - 2T_i + T_{i-1}}{\Delta x^2} + \mathcal{O}(\Delta x^2)$.</li>
+    <li>Uji tanda fisis: tanpa pembangkitan kalor tunak 1-D ($T''=0$), diperoleh $T_i = \frac{T_{i+1}+T_{i-1}}{2}$.</li>
   </ul>
 
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh terpandu pada subbab ini menuntaskan satu kasus keterbatasan perangkat lunak dari awal sampai akhir: rumusan soal, penerapan pakem faktor pengotoran menurunkan kinerja penukar kalor berjalan pada keterbatasan perangkat lunak, sampai penafsiran hasil — setiap baris hitungan diberi keterangan kaidah yang sedang dipakai.</p>
   <ul>
-    <li>Kerjakan soal dengan pola contoh tetapi data keterbatasan perangkat lunak yang baru; kunci hanya memuat hasil akhir, jadi langkah harus ditulis lengkap.</li>
-    <li>Buat satu soal setara tentang keterbatasan perangkat lunak dari konteks bab ini, tukarkan dengan pembaca lain, dan nilai pengerjaannya memakai daftar periksa subbab ini.</li>
-    <li>Tutup subbab dengan satu soal campuran yang memadukan subbab ini dengan subbab sebelumnya dalam bab yang sama.</li>
+    <li>Contoh: untuk konduksi 1-D dengan $\dot{q}=10^6\ \mathrm{W/m^3}$, $k=20\ \mathrm{W/(m\cdot K)}$, $\Delta x=0{,}025\ \mathrm{m}$, suku $\dot{q}\Delta x^2/k = 31{,}25\ \mathrm{K}$.</li>
+    <li>Latihan: buktikan secara aljabar bahwa kombinasi linear $(T_{i+1}-2T_i+T_{i-1})/\Delta x^2$ eksak untuk semua polinomial hingga derajat 3.</li>
   </ul>
 
   <h4>Batas Cakupan</h4>
-  <p>Ruang lingkup subbab ini ialah pokok judulnya di dalam besaran dan hubungan kunci pada keterbatasan perangkat lunak. Ruang subbab sebelumnya ("Salah tafsir yang lazim mengenai keterbatasan perangkat lunak") dan subbab berikutnya ("Teknik pengukuran yang terkait dengan keterbatasan perangkat lunak") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
+  <p>Fokus pada grid seragam; grid tak seragam dibahas pada Bab 3.</p>
 
   <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Salah tafsir yang lazim mengenai keterbatasan perangkat lunak" sebagai bekal masuk; tanpa bekal itu, keterbatasan perangkat lunak kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Teknik pengukuran yang terkait dengan keterbatasan perangkat lunak", yang memakai pokok ini sebagai langkah awal pengerjaannya. Kedudukan subbab ini pada cabang Konversi Energi dan Termofluida ditopang oleh pakem Fourier: q = -k A dT/dx pada konduksi tunak; dari simpul itulah jalur belajar diteruskan ke pokok lain yang memakai hasil keterbatasan perangkat lunak sebagai bahan mentahnya.</p>
-
-  </details>
-
-  <details>
-  <summary><h3>E. Teknik pengukuran yang terkait dengan keterbatasan perangkat lunak</h3></summary>
-
-  <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan keterbatasan perangkat lunak secara tepat dalam rangkaian besaran dan hubungan kunci pada keterbatasan perangkat lunak. Pada akhir subbab, pembaca sanggup membedakan keterbatasan perangkat lunak dari pokok tetangga dalam bab yang sama dan memilih pendekatan yang tepat untuk masing-masing di dalam besaran dan hubungan kunci pada keterbatasan perangkat lunak.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok teknik pengukuran yang terkait dengan keterbatasan perangkat lunak dalam besaran dan hubungan kunci pada keterbatasan perangkat lunak</li>
-    <li>Kerangka: korelasi Dittus-Boelter untuk aliran turbulen dalam pipa; dimensi hitung terkait: radiasi mengikuti Stefan-Boltzmann epsilon sigma A T^4</li>
-    <li>Fokus bahasan: kesalahan tafsir yang paling sering muncul pada pokok ini</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Subbab ini membuka dengan menegaskan arti keterbatasan perangkat lunak sebagaimana dirumuskan pakem kelompok Perpindahan Kalor dan Massa: faktor pengotoran menurunkan kinerja penukar kalor berjalan. Pembaca dikenalkan pada kosakata pokoknya — keterbatasan perangkat lunak — beserta notasi penulisannya sebelum masuk ke pengerjaan. Bila satu lambang muncul dalam dua konteks di besaran dan hubungan kunci pada keterbatasan perangkat lunak, perbedaannya ditandai secara eksplisit agar tidak terbawa keliru ke subbab berikutnya.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Kaidah hitung yang mengatur keterbatasan perangkat lunak diringkas oleh pakem kelompok berikut: sirip memperluas luas; efisiensinya di bawah 100%. Subbab ini menurunkan kaidah itu dari definisi, lalu memakainya dalam prosedur baku berikut.</p>
-  <ul>
-    <li>Berangkat dari definisi keterbatasan perangkat lunak pada label sebelumnya, tuliskan hubungan yang menghubungkan besaran diketahui dengan yang ditanyakan.</li>
-    <li>Susun data ke bentuk yang diminta kaidah (samakan satuan, rapikan tanda, kelompokkan suku sejenis bila ada).</li>
-    <li>Jalankan prosedur baris demi baris; di setiap pergantian baris, sebutkan kaidah yang dipakai agar pengerjaan dapat diaudit.</li>
-    <li>Nilai hasil dengan dua cara: taksiran kewajaran dan pengerjaan balik dari jawaban menuju data awal.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Contoh terpandu pada subbab ini menuntaskan satu kasus keterbatasan perangkat lunak dari awal sampai akhir: rumusan soal, penerapan pakem Fourier: q = -k A dT/dx pada konduksi tunak pada keterbatasan perangkat lunak, sampai penafsiran hasil — setiap baris hitungan diberi keterangan kaidah yang sedang dipakai.</p>
-  <ul>
-    <li>Kerjakan soal dengan pola contoh tetapi data keterbatasan perangkat lunak yang baru; kunci hanya memuat hasil akhir, jadi langkah harus ditulis lengkap.</li>
-    <li>Buat satu soal setara tentang keterbatasan perangkat lunak dari konteks bab ini, tukarkan dengan pembaca lain, dan nilai pengerjaannya memakai daftar periksa subbab ini.</li>
-    <li>Tutup subbab dengan satu soal campuran yang memadukan subbab ini dengan subbab sebelumnya dalam bab yang sama.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Subbab ini hanya membahas pokok pada judulnya dalam besaran dan hubungan kunci pada keterbatasan perangkat lunak. Ruang subbab sebelumnya ("Pertanyaan terbuka terkait keterbatasan perangkat lunak") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Pertanyaan terbuka terkait keterbatasan perangkat lunak" sebagai bekal masuk; tanpa bekal itu, keterbatasan perangkat lunak kehilangan titik berangkatnya. Sebagai subbab penutup bab, pokok ini merangkum bekal besaran dan hubungan kunci pada keterbatasan perangkat lunak untuk dipakai pada bab berikutnya, "Batas keabsahan uraian tentang konvergensi dan stabilitas". Kedudukan subbab ini pada cabang Konversi Energi dan Termofluida ditopang oleh pakem korelasi Dittus-Boelter untuk aliran turbulen dalam pipa; dari simpul itulah jalur belajar diteruskan ke pokok lain yang memakai hasil keterbatasan perangkat lunak sebagai bahan mentahnya.</p>
+  <p>Langsung membentuk molekul lima titik 2-D pada Bab 4 dan persamaan transien pada Bab 10.</p>
 
   <h4>Kesalahan umum</h4>
-  <p>Notasi pada keterbatasan perangkat lunak rawan disalahbaca ketika lambang yang sama dipakai untuk dua makna berbeda saat konteksnya bergeser di dalam besaran dan hubungan kunci pada keterbatasan perangkat lunak. Subbab ini menegaskan kembali arti tiap lambang saat pertama muncul, menekankan pakem sirip memperluas luas; efisiensinya di bawah 100%, dan menutup dengan daftar kekeliruan tulis yang wajib dihindari pembaca.</p>
+  <ul>
+    <li>Menggunakan $\Delta x$ bukannya $\Delta x^2$ di penyebut turunan kedua.</li>
+    <li>Lupa faktor koefisien $-2$ pada node pusat $T_i$.</li>
+  </ul>
+
+  </details>
+
+  <details>
+  <summary><h3>D. Beda Satu-Sisi Orde Dua untuk Evaluasi Gradien Batas</h3></summary>
+
+  <p><strong>Brief:</strong></p>
+
+  <h4>Tujuan</h4>
+  <p>Menurunkan rumus tiga titik satu-sisi guna mempertahankan akurasi orde dua $\mathcal{O}(\Delta x^2)$ di dinding batas domain.</p>
+
+  <h4>Poin bahasan</h4>
+  <ul>
+    <li>Kelemahan beda maju/mundur dua titik di batas: menurunkan akurasi global gradien batas ke $\mathcal{O}(\Delta x)$. Sumber: Özişik et al. (2017), Bab 2.</li>
+    <li>Kombinasi node $i$, $i+1$, $i+2$ mengeliminasi suku orde kedua dalam ekspansi Taylor. Sumber: Özişik et al. (2017), Bab 2.</li>
+  </ul>
+
+  <h4>Definisi &amp; notasi</h4>
+  <p>Node $i=0$ adalah batas kiri domain; node $i=N$ adalah batas kanan domain.</p>
+
+  <h4>Rumus &amp; prosedur</h4>
+  <ul>
+    <li>Beda maju orde dua (batas kiri): $T'_0 = \frac{-3T_0 + 4T_1 - T_2}{2\Delta x} + \mathcal{O}(\Delta x^2)$.</li>
+    <li>Beda mundur orde dua (batas kanan): $T'_N = \frac{3T_N - 4T_{N-1} + T_{N-2}}{2\Delta x} + \mathcal{O}(\Delta x^2)$.</li>
+  </ul>
+
+  <h4>Contoh &amp; latihan</h4>
+  <ul>
+    <li>Contoh: menghitung fluks dinding pada profil parabola $T(x)$ dengan tiga node batas menghasilkan nilai fluks dinding identik dengan turunan analitik.</li>
+    <li>Latihan: turunkan koefisien $(-3, 4, -1)$ dari sistem persamaan linear dua ekspansi Taylor untuk $T_1$ dan $T_2$.</li>
+  </ul>
+
+  <h4>Batas Cakupan</h4>
+  <p>Hanya berlaku bila ukuran dua interval terdekat seragam ($\Delta x$).</p>
+
+  <h4>Keterkaitan</h4>
+  <p>Melengkapi perlakuan syarat batas fluks (Neumann) dan konveksi (Robin) pada Bab 5.</p>
+
+  <h4>Kesalahan umum</h4>
+  <ul>
+    <li>Tertukar tanda antara batas kiri dan batas kanan sehingga fluks kalor berbalik arah.</li>
+    <li>Menerapkan rumus ini melintasi batas antarmuka dua material dengan konduktivitas berbeda.</li>
+  </ul>
+
+  </details>
+
+  <details>
+  <summary><h3>E. Konsistensi, Galat Pembulatan, dan Batas Minimum Ukuran Langkah</h3></summary>
+
+  <p><strong>Brief:</strong></p>
+
+  <h4>Tujuan</h4>
+  <p>Menganalisis interaksi antara galat pemotongan yang turun saat $\Delta x \to 0$ dan galat pembulatan yang naik pada langkah grid ekstrem kecil.</p>
+
+  <h4>Poin bahasan</h4>
+  <ul>
+    <li>Syarat konsistensi skema: galat pemotongan lokal $\tau \to 0$ ketika $\Delta x \to 0$ (dan $\Delta t \to 0$ untuk transien). Sumber: Özişik et al. (2017), Bab 2.</li>
+    <li>Fenomena pembatalan angka (<em>catastrophic cancellation</em>): pengurangan $T_{i+1}-T_i$ yang sangat berdekatan memperbesar galat mesin $\varepsilon_m \approx 2{,}22\times 10^{-16}$. Sumber: Özişik et al. (2017), Bab 2.</li>
+  </ul>
+
+  <h4>Definisi &amp; notasi</h4>
+  <p>$\varepsilon_m$ adalah epsilon mesin IEEE 754 presisi ganda; $h_{\mathrm{opt}}$ adalah ukuran langkah optimal yang meminimalkan jumlah galat pemotongan dan pembulatan.</p>
+
+  <h4>Rumus &amp; prosedur</h4>
+  <ul>
+    <li>Model total galat beda pusat orde dua: $E_{\mathrm{tot}}(\Delta x) \approx C_1 \Delta x^2 + \frac{C_2 \varepsilon_m}{\Delta x}$.</li>
+    <li>Skala optimum teoretis: $\Delta x_{\mathrm{opt}} \sim \varepsilon_m^{1/3} \approx 6\times 10^{-6}$ (dalam variabel tak berdimensi orde satu).</li>
+  </ul>
+
+  <h4>Contoh &amp; latihan</h4>
+  <ul>
+    <li>Contoh: membandingkan grafik galat log-log untuk mengidentifikasi rezim dominasi galat pemotongan (kemiringan $+2$) versus rezim pembulatan.</li>
+    <li>Latihan: jelaskan mengapa dalam praktik rekayasa konduksi ukuran mesh jarang perlu lebih kecil dari $10^{-4}\ \mathrm{m}$ kecuali pada lapisan tipis mikro.</li>
+  </ul>
+
+  <h4>Batas Cakupan</h4>
+  <p>Tidak membahas aritmetika presisi kuadrupel atau simbolik.</p>
+
+  <h4>Keterkaitan</h4>
+  <p>Berhubungan langsung dengan studi independensi grid dan metode Richardson/GCI pada Bab 16.</p>
+
+  <h4>Kesalahan umum</h4>
+  <ul>
+    <li>Memaksa $\Delta x = 10^{-12}\ \mathrm{m}$ dengan asumsi selalu lebih akurat.</li>
+    <li>Mengabaikan verifikasi kemiringan orde konvergensi pada grafik galat.</li>
+  </ul>
 
   </details>
 
 </details>
 
 <details>
-<summary><h2>Bab 3: Batas keabsahan uraian tentang konvergensi dan stabilitas</h2></summary>
+<summary><h2>Bab 3: Konstruksi Grid (Meshing) dan Geometri Diskretisasi</h2></summary>
 
-<p><em>Konteks bab:</em> Ruang lingkup bab ini adalah bagian dari buku "Angka untuk Panas: Metode Numerik Konduksi Pengantar" (Bidang Teknik Mesin, cabang Konversi Energi dan Termofluida, kelompok Perpindahan Kalor dan Massa). Isi bab bergerak melalui besaran penentu dan hubungan dasar konvergensi dan stabilitas; Mekanisme konvergensi dan stabilitas langkah demi langkah; Bukti, data, dan contoh pendukung konvergensi dan stabilitas; Penerapan konvergensi dan stabilitas pada kasus nyata. Uraian lengkapnya mengikuti Batas Cakupan buku yang tertulis pada awal berkas, dengan batas keabsahan uraian tentang konvergensi dan stabilitas sebagai benang merah bahasannya.</p>
+<p><strong>Catatan:</strong> Bab ini menjelaskan cara membagi domain konduksi menjadi jaringan titik node, merawat grid tak seragam, serta memetakan material komposit dan geometri simetris.</p>
 
   <details>
-  <summary><h3>A. Besaran penentu dan hubungan dasar konvergensi dan stabilitas</h3></summary>
+  <summary><h3>A. Grid Seragam, Rasio Aspek, dan Orientasi Koordinat</h3></summary>
 
   <p><strong>Brief:</strong></p>
 
   <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan konvergensi dan stabilitas secara tepat dalam rangkaian batas keabsahan uraian tentang konvergensi dan stabilitas. Pada akhir subbab, pembaca sanggup membedakan konvergensi dari stabilitas dan memilih pendekatan yang tepat untuk masing-masing di dalam batas keabsahan uraian tentang konvergensi dan stabilitas.</p>
+  <p>Merancang jaringan node seragam 1-D dan 2-D dengan rasio aspek terkendali agar matriks persamaan tetap berkondisi baik.</p>
 
   <h4>Poin bahasan</h4>
   <ul>
-    <li>Pokok besaran penentu dalam batas keabsahan uraian tentang konvergensi dan stabilitas</li>
-    <li>Pokok hubungan dasar konvergensi pada subbab ini</li>
-    <li>Pokok stabilitas pada subbab ini</li>
-    <li>Kerangka: Fourier: q = -k A dT/dx pada konduksi tunak; dimensi hitung terkait: sirip memperluas luas; efisiensinya di bawah 100%</li>
-    <li>Fokus bahasan: batas penggunaannya di luar konteks bab ini</li>
+    <li>Definisi grid terstruktur $(i,j)$ dengan jarak $\Delta x$ dan $\Delta y$. Sumber: Bergman et al. (2018), Bab 4.</li>
+    <li>Pengaruh rasio aspek $AR = \Delta x / \Delta y$: rasio mendekati $1$ meminimalkan anisotropi galat dan mempercepat konvergensi iteratif. Sumber: Patankar (1980), Bab 4.</li>
+    <li>Penyelarasan sumbu grid dengan permukaan batas datar untuk menghindari aproksimasi tangga (<em>stair-stepping</em>).</li>
   </ul>
 
   <h4>Definisi &amp; notasi</h4>
-  <p>Subbab ini membuka dengan menegaskan arti konvergensi dan stabilitas sebagaimana dirumuskan pakem kelompok Perpindahan Kalor dan Massa: Fourier: q = -k A dT/dx pada konduksi tunak. Unsur istilah yang menyusunnya (konvergensi; stabilitas) diurai lebih dulu, sebab kekeliruan pada batas keabsahan uraian tentang konvergensi dan stabilitas umumnya berawal dari istilah yang tertukar. Setiap lambang diperkenalkan bersama nama besaran dan satuannya, lalu dipertahankan maknanya sampai bab berakhir.</p>
+  <p>$N_x, N_y$ adalah jumlah node sepanjang sumbu-$x$ dan $y$; $M = (N_x-2)(N_y-2)$ adalah jumlah node interior pada batas Dirichlet penuh.</p>
 
   <h4>Rumus &amp; prosedur</h4>
-  <p>Kaidah hitung yang mengatur konvergensi dan stabilitas diringkas oleh pakem kelompok berikut: sirip memperluas luas; efisiensinya di bawah 100%. Subbab ini menurunkan kaidah itu dari definisi, lalu memakainya dalam prosedur baku berikut.</p>
   <ul>
-    <li>Berangkat dari definisi konvergensi dan stabilitas pada label sebelumnya, tuliskan hubungan yang menghubungkan besaran diketahui dengan yang ditanyakan.</li>
-    <li>Susun data ke bentuk yang diminta kaidah (samakan satuan, rapikan tanda, kelompokkan suku sejenis bila ada).</li>
-    <li>Jalankan prosedur baris demi baris; di setiap pergantian baris, sebutkan kaidah yang dipakai agar pengerjaan dapat diaudit.</li>
-    <li>Nilai hasil dengan dua cara: taksiran kewajaran dan pengerjaan balik dari jawaban menuju data awal.</li>
+    <li>Jumlah node dari ukuran langkah: $N_x = \frac{L_x}{\Delta x} + 1$, $N_y = \frac{L_y}{\Delta y} + 1$.</li>
+    <li>Rasio aspek sel: $AR = \max(\Delta x/\Delta y,\, \Delta y/\Delta x)$ (idealnya $AR \le 3$ pada daerah gradien tinggi).</li>
   </ul>
 
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh terpandu pada subbab ini menuntaskan satu kasus konvergensi dari awal sampai akhir: rumusan soal, penerapan pakem faktor pengotoran menurunkan kinerja penukar kalor berjalan pada konvergensi dan stabilitas, sampai penafsiran hasil — setiap baris hitungan diberi keterangan kaidah yang sedang dipakai.</p>
   <ul>
-    <li>Kerjakan soal dengan pola contoh tetapi data konvergensi yang baru; kunci hanya memuat hasil akhir, jadi langkah harus ditulis lengkap.</li>
-    <li>Buat satu soal setara tentang konvergensi dan stabilitas dari konteks bab ini, tukarkan dengan pembaca lain, dan nilai pengerjaannya memakai daftar periksa subbab ini.</li>
-    <li>Tutup subbab dengan satu soal campuran yang memadukan subbab ini dengan subbab sebelumnya dalam bab yang sama.</li>
+    <li>Contoh: pelat $0{,}2\ \mathrm{m} \times 0{,}2\ \mathrm{m}$ dengan $\Delta x = \Delta y = 0{,}05\ \mathrm{m}$ memiliki $N_x = N_y = 5$ (25 node total, 9 node interior).</li>
+    <li>Latihan: hitung jumlah node interior jika grid diperhalus dua kali lipat menjadi $\Delta x = \Delta y = 0{,}025\ \mathrm{m}$.</li>
   </ul>
 
   <h4>Batas Cakupan</h4>
-  <p>Ruang lingkup subbab ini ialah pokok judulnya di dalam batas keabsahan uraian tentang konvergensi dan stabilitas. Ruang subbab berikutnya ("Mekanisme konvergensi dan stabilitas langkah demi langkah") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
+  <p>Hanya membahas grid Kartesius terstruktur; mesh segitiga tak terstruktur diulas secara konseptual pada Bab 15.</p>
 
   <h4>Keterkaitan</h4>
-  <p>Sebagai subbab pembuka, konvergensi dan stabilitas meletakkan bekal bagi seluruh rangkaian batas keabsahan uraian tentang konvergensi dan stabilitas. Ke depan, hasilnya diteruskan ke "Mekanisme konvergensi dan stabilitas langkah demi langkah", yang memakai pokok ini sebagai langkah awal pengerjaannya. Kedudukan subbab ini pada cabang Konversi Energi dan Termofluida ditopang oleh pakem Nusselt Nu = h L/k; Nu = 1 berarti konduksi murni; dari simpul itulah jalur belajar diteruskan ke pokok lain yang memakai hasil konvergensi dan stabilitas sebagai bahan mentahnya.</p>
+  <p>Menyiapkan tata letak node untuk persamaan 2-D Bab 4 dan kasus isolasi Bab 14.</p>
 
   <h4>Kesalahan umum</h4>
-  <p>Notasi pada konvergensi dan stabilitas rawan disalahbaca ketika lambang yang sama dipakai untuk dua makna berbeda saat konteksnya bergeser di dalam batas keabsahan uraian tentang konvergensi dan stabilitas. Subbab ini menegaskan kembali arti tiap lambang saat pertama muncul, menekankan pakem sirip memperluas luas; efisiensinya di bawah 100%, dan menutup dengan daftar kekeliruan tulis yang wajib dihindari pembaca.</p>
+  <ul>
+    <li>Menyamakan jumlah segmen ($L/\Delta x$) dengan jumlah titik node ($L/\Delta x + 1$).</li>
+    <li>Menggunakan sel sangat pipih ($AR \gt 10$) tanpa alasan fisis gradien satu arah.</li>
+  </ul>
 
   </details>
 
   <details>
-  <summary><h3>B. Mekanisme konvergensi dan stabilitas langkah demi langkah</h3></summary>
+  <summary><h3>B. Grid Tak Seragam dan Strategi Pemadatan Lokal</h3></summary>
 
   <p><strong>Brief:</strong></p>
 
   <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan konvergensi dan stabilitas secara tepat dalam rangkaian batas keabsahan uraian tentang konvergensi dan stabilitas. Tujuan ini terukur dari langkah tertulis yang lengkap pada soal setara mengenai konvergensi — bukan dari jawaban akhir yang ditebak tanpa alasan.</p>
+  <p>Menurunkan rumus beda hingga untuk jarak node tak seragam $\Delta x_W \ne \Delta x_E$ guna menghemat node di daerah gradien rendah.</p>
 
   <h4>Poin bahasan</h4>
   <ul>
-    <li>Pokok mekanisme konvergensi dalam batas keabsahan uraian tentang konvergensi dan stabilitas</li>
-    <li>Pokok stabilitas langkah demi langkah pada subbab ini</li>
-    <li>Kerangka: korelasi Dittus-Boelter untuk aliran turbulen dalam pipa; dimensi hitung terkait: sirip memperluas luas; efisiensinya di bawah 100%</li>
-    <li>Fokus bahasan: butir yang diteruskan dari pokok ini ke subbab berikutnya</li>
+    <li>Kebutuhan pemadatan mesh dekat permukaan konveksi kuat, sudut tajam, atau sumber panas lokal. Sumber: Patankar (1980), Bab 4.</li>
+    <li>Ekspansi Taylor pada dua interval berbeda $\Delta x_+$ dan $\Delta x_-$. Sumber: Özişik et al. (2017), Bab 2.</li>
+    <li>Batas rasio ekspansi antar sel bertetangga ($r_e = \Delta x_{i+1}/\Delta x_i \le 1{,}2\text{--}1{,}3$) untuk menjaga akurasi orde efektif.</li>
   </ul>
 
   <h4>Definisi &amp; notasi</h4>
-  <p>Subbab ini membuka dengan menegaskan arti konvergensi dan stabilitas sebagaimana dirumuskan pakem kelompok Perpindahan Kalor dan Massa: sirip memperluas luas; efisiensinya di bawah 100%. Pembaca dikenalkan pada kosakata pokoknya — konvergensi; stabilitas — beserta notasi penulisannya sebelum masuk ke pengerjaan. Bila satu lambang muncul dalam dua konteks di batas keabsahan uraian tentang konvergensi dan stabilitas, perbedaannya ditandai secara eksplisit agar tidak terbawa keliru ke subbab berikutnya.</p>
+  <p>$\Delta x_+ = x_{i+1}-x_i$ dan $\Delta x_- = x_i - x_{i-1}$; $r_e$ adalah faktor pertumbuhan (<em>expansion ratio</em>).</p>
 
   <h4>Rumus &amp; prosedur</h4>
-  <p>Kaidah hitung yang mengatur konvergensi dan stabilitas diringkas oleh pakem kelompok berikut: korelasi Dittus-Boelter untuk aliran turbulen dalam pipa. Subbab ini menurunkan kaidah itu dari definisi, lalu memakainya dalam prosedur baku berikut.</p>
   <ul>
-    <li>Berangkat dari definisi konvergensi dan stabilitas pada label sebelumnya, tuliskan hubungan yang menghubungkan besaran diketahui dengan yang ditanyakan.</li>
-    <li>Susun data ke bentuk yang diminta kaidah (samakan satuan, rapikan tanda, kelompokkan suku sejenis bila ada).</li>
-    <li>Jalankan prosedur baris demi baris; di setiap pergantian baris, sebutkan kaidah yang dipakai agar pengerjaan dapat diaudit.</li>
-    <li>Nilai hasil dengan dua cara: taksiran kewajaran dan pengerjaan balik dari jawaban menuju data awal.</li>
+    <li>Turunan kedua grid tak seragam: $T''_i \approx \frac{2}{\Delta x_+ + \Delta x_-}\left(\frac{T_{i+1}-T_i}{\Delta x_+} - \frac{T_i - T_{i-1}}{\Delta x_-}\right)$.</li>
+    <li>Uji reduksi: jika $\Delta x_+ = \Delta x_- = \Delta x$, rumus kembali tepat menjadi $\frac{T_{i+1}-2T_i+T_{i-1}}{\Delta x^2}$.</li>
   </ul>
 
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh terpandu pada subbab ini menuntaskan satu kasus konvergensi dari awal sampai akhir: rumusan soal, penerapan pakem Nusselt Nu = h L/k; Nu = 1 berarti konduksi murni pada konvergensi dan stabilitas, sampai penafsiran hasil — setiap baris hitungan diberi keterangan kaidah yang sedang dipakai.</p>
   <ul>
-    <li>Kerjakan soal dengan pola contoh tetapi data konvergensi yang baru; kunci hanya memuat hasil akhir, jadi langkah harus ditulis lengkap.</li>
-    <li>Buat satu soal setara tentang konvergensi dan stabilitas dari konteks bab ini, tukarkan dengan pembaca lain, dan nilai pengerjaannya memakai daftar periksa subbab ini.</li>
-    <li>Tutup subbab dengan satu soal campuran yang memadukan subbab ini dengan subbab sebelumnya dalam bab yang sama.</li>
+    <li>Contoh: menghitung koefisien node pada sambungan $\Delta x_- = 0{,}01\ \mathrm{m}$ dan $\Delta x_+ = 0{,}02\ \mathrm{m}$ dan memeriksa bahwa jumlah bobot tetangga sama dengan bobot pusat.</li>
+    <li>Latihan: rancang deret geometrik 6 interval untuk tebal dinding $0{,}1\ \mathrm{m}$ dengan pemadatan di dinding kiri.</li>
   </ul>
 
   <h4>Batas Cakupan</h4>
-  <p>Ruang lingkup subbab ini ialah pokok judulnya di dalam batas keabsahan uraian tentang konvergensi dan stabilitas. Ruang subbab sebelumnya ("Besaran penentu dan hubungan dasar konvergensi dan stabilitas") dan subbab berikutnya ("Bukti, data, dan contoh pendukung konvergensi dan stabilitas") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
+  <p>Tidak membahas pembangkitan grid kurvilinier eliptik maupun pemetaan konformal.</p>
 
   <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Besaran penentu dan hubungan dasar konvergensi dan stabilitas" sebagai bekal masuk; tanpa bekal itu, konvergensi dan stabilitas kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Bukti, data, dan contoh pendukung konvergensi dan stabilitas", yang memakai pokok ini sebagai langkah awal pengerjaannya. Kedudukan subbab ini pada cabang Konversi Energi dan Termofluida ditopang oleh pakem faktor pengotoran menurunkan kinerja penukar kalor berjalan; dari simpul itulah jalur belajar diteruskan ke pokok lain yang memakai hasil konvergensi dan stabilitas sebagai bahan mentahnya.</p>
+  <p>Relevan untuk analisis antarmuka material pada Subbab C dan FVM Bab 9.</p>
 
   <h4>Kesalahan umum</h4>
-  <p>Notasi pada konvergensi dan stabilitas rawan disalahbaca ketika lambang yang sama dipakai untuk dua makna berbeda saat konteksnya bergeser di dalam batas keabsahan uraian tentang konvergensi dan stabilitas. Subbab ini menegaskan kembali arti tiap lambang saat pertama muncul, menekankan pakem korelasi Dittus-Boelter untuk aliran turbulen dalam pipa, dan menutup dengan daftar kekeliruan tulis yang wajib dihindari pembaca.</p>
+  <ul>
+    <li>Memakai rasio pertumbuhan sel terlalu besar ($r_e \gt 2$) sehingga memicu osilasi dan penurunan orde akurasi.</li>
+    <li>Menggunakan rumus grid seragam secara keliru pada tabel node tak seragam.</li>
+  </ul>
 
   </details>
 
   <details>
-  <summary><h3>C. Bukti, data, dan contoh pendukung konvergensi dan stabilitas</h3></summary>
+  <summary><h3>C. Antarmuka Material Komposit dan Konduktivitas Harmonik</h3></summary>
 
   <p><strong>Brief:</strong></p>
 
   <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan konvergensi dan stabilitas secara tepat dalam rangkaian batas keabsahan uraian tentang konvergensi dan stabilitas. Pembaca dinyatakan tuntas bila sanggup memeriksa kewajaran hasil konvergensi dan menunjukkan letak kekeliruan pada pengerjaan yang sengaja dibuat menyimpang.</p>
+  <p>Menangani lompatan konduktivitas termal $k_1 \ne k_2$ di antara dua lapisan material dengan benar agar fluks kalor kekal.</p>
 
   <h4>Poin bahasan</h4>
   <ul>
-    <li>Pokok bukti dalam batas keabsahan uraian tentang konvergensi dan stabilitas</li>
-    <li>Pokok data pada subbab ini</li>
-    <li>Pokok dan contoh pendukung konvergensi pada subbab ini</li>
-    <li>Kerangka: Nusselt Nu = h L/k; Nu = 1 berarti konduksi murni; kerangka kerja terkait: sirip memperluas luas; efisiensinya di bawah 100%</li>
-    <li>Fokus bahasan: besaran penentu hasil pada pokok ini</li>
+    <li>Syarat fisis di antarmuka kontak sempurna: kontinuitas temperatur $T_1 = T_2$ dan kontinuitas fluks $-k_1 \partial T_1/\partial x = -k_2 \partial T_2/\partial x$. Sumber: Bergman et al. (2018), Bab 3.</li>
+    <li>Mengapa rata-rata harmonik wajib digunakan untuk hambatan konduksi seri antar node melintasi antarmuka. Sumber: Patankar (1980), Bab 4.</li>
+    <li>Perlakuan resistansi kontak termal $R''_{t,c}$ ($\mathrm{m^2\cdot K/W}$) sebagai node/tahanan tambahan di antara permukaan.</li>
   </ul>
 
   <h4>Definisi &amp; notasi</h4>
-  <p>Definisi kerja yang dipakai sejak subbab ini: konvergensi dan stabilitas dipahami mengikuti pakem kelompok Perpindahan Kalor dan Massa — LMTD lawan metode NTU-effectiveness pada penukar kalor. Unsur istilah yang menyusunnya (konvergensi; stabilitas) diurai lebih dulu, sebab kekeliruan pada batas keabsahan uraian tentang konvergensi dan stabilitas umumnya berawal dari istilah yang tertukar. Setiap lambang diperkenalkan bersama nama besaran dan satuannya, lalu dipertahankan maknanya sampai bab berakhir.</p>
+  <p>$k_e$ adalah konduktivitas efektif antarmuka timur ($e$); $f_e = \delta x_{e+}/\Delta x_e$ adalah faktor interpolasi jarak antarmuka.</p>
 
   <h4>Rumus &amp; prosedur</h4>
-  <p>Prosedur pada konvergensi dan stabilitas bertumpu pada pakem kelompok ini: radiasi mengikuti Stefan-Boltzmann epsilon sigma A T^4. Setiap pemakaiannya ditulis sebagai urutan langkah yang dapat diperiksa ulang oleh pembaca lain.</p>
   <ul>
-    <li>Tulis ulang soal konvergensi dan stabilitas dengan kalimat sendiri: apa datanya, apa yang dicari.</li>
-    <li>Periksa syarat berlakunya pakem pada data tersebut dan tuliskan alasan pemilihan kaidahnya di tepi pengerjaan.</li>
-    <li>Kerjakan substitusi tahap demi tahap tanpa melompat baris, jaga konsistensi satuan dan tanda pada setiap baris.</li>
-    <li>Tutup dengan uji balik: cocokkan hasil terhadap taksiran awal dan terhadap bunyi pertanyaan semula.</li>
+    <li>Rata-rata harmonik (jarak sama): $k_e = \frac{2 k_P k_E}{k_P + k_E}$.</li>
+    <li>Bentuk umum jarak tak sama: $k_e = \left(\frac{1-f_e}{k_P} + \frac{f_e}{k_E}\right)^{-1}$.</li>
   </ul>
 
   <h4>Contoh &amp; latihan</h4>
-  <p>Satu contoh penuh membuka subbab ini: dari situasi batas keabsahan uraian tentang konvergensi dan stabilitas diambil kasus yang memuat konvergensi, lalu konvergensi dan stabilitas dikerjakan mengikuti pakem sirip memperluas luas; efisiensinya di bawah 100% sampai diperoleh hasil yang ditafsirkan maknanya dalam situasi tersebut.</p>
   <ul>
-    <li>Latihan meniru: selesaikan kasus sejajar dengan mengganti data konvergensi dari contoh, tanpa mengubah urutan langkahnya.</li>
-    <li>Latihan mengubah: susun ulang kasusnya sehingga konvergensi dan stabilitas harus dimulai dari besaran yang berbeda, dan jelaskan penyesuaian langkahnya.</li>
-    <li>Latihan menilai: bandingkan dua pengerjaan yang sama-sama sampai ke jawaban; tentukan mana yang alasannya sah dan tulis dasar penilaiannya.</li>
+    <li>Contoh: baja ($k_P = 45\ \mathrm{W/(m\cdot K)}$) bertemu isolasi ($k_E = 0{,}04\ \mathrm{W/(m\cdot K)}$): rata-rata aritmetika memberi $22{,}52$ (salah fatal!), sedangkan harmonik memberi $0{,}0799\ \mathrm{W/(m\cdot K)}$ yang mencerminkan dominasi hambatan isolasi.</li>
+    <li>Latihan: hitung fluks tunak dua lapis menggunakan $k_e$ harmonik dan bandingkan dengan rangkaian hambatan termal seri analitik.</li>
   </ul>
 
   <h4>Batas Cakupan</h4>
-  <p>Di sini batas keabsahan uraian tentang konvergensi dan stabilitas dibatasi pada pokok judul subbab ini saja. Ruang subbab sebelumnya ("Mekanisme konvergensi dan stabilitas langkah demi langkah") dan subbab berikutnya ("Penerapan konvergensi dan stabilitas pada kasus nyata") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
+  <p>Mengasumsikan kontak sempurna kecuali dinyatakan terdapat resistansi kontak $R''_{t,c}$.</p>
 
   <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Mekanisme konvergensi dan stabilitas langkah demi langkah" sebagai bekal masuk; tanpa bekal itu, konvergensi dan stabilitas kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Penerapan konvergensi dan stabilitas pada kasus nyata", yang memakai pokok ini sebagai langkah awal pengerjaannya. Dalam susunan cabang Konversi Energi dan Termofluida, subbab ini menempati simpul yang menghubungkan batas keabsahan uraian tentang konvergensi dan stabilitas dengan pakem Fourier: q = -k A dT/dx pada konduksi tunak; menguasainya membuat pakem-pakem tetangga dalam bab ini terbaca sebagai satu kesatuan.</p>
-
-  </details>
-
-  <details>
-  <summary><h3>D. Penerapan konvergensi dan stabilitas pada kasus nyata</h3></summary>
-
-  <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan konvergensi dan stabilitas secara tepat dalam rangkaian batas keabsahan uraian tentang konvergensi dan stabilitas. Keberhasilan subbab ini tampak ketika pembaca mengerjakan ulang pokok konvergensi tanpa membuka contoh dan mampu menyebutkan syarat yang membuat pengerjaannya sah.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok penerapan konvergensi dalam batas keabsahan uraian tentang konvergensi dan stabilitas</li>
-    <li>Pokok stabilitas pada kasus nyata pada subbab ini</li>
-    <li>Kerangka: Nusselt Nu = h L/k; Nu = 1 berarti konduksi murni; dimensi hitung terkait: korelasi Dittus-Boelter untuk aliran turbulen dalam pipa</li>
-    <li>Fokus bahasan: cara memeriksa kebenaran hasil pada pokok ini</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Subbab ini membuka dengan menegaskan arti konvergensi dan stabilitas sebagaimana dirumuskan pakem kelompok Perpindahan Kalor dan Massa: Nusselt Nu = h L/k; Nu = 1 berarti konduksi murni. Unsur istilah yang menyusunnya (konvergensi; stabilitas) diurai lebih dulu, sebab kekeliruan pada batas keabsahan uraian tentang konvergensi dan stabilitas umumnya berawal dari istilah yang tertukar. Setiap lambang diperkenalkan bersama nama besaran dan satuannya, lalu dipertahankan maknanya sampai bab berakhir.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Kaidah hitung yang mengatur konvergensi dan stabilitas diringkas oleh pakem kelompok berikut: LMTD lawan metode NTU-effectiveness pada penukar kalor. Subbab ini menurunkan kaidah itu dari definisi, lalu memakainya dalam prosedur baku berikut.</p>
-  <ul>
-    <li>Berangkat dari definisi konvergensi dan stabilitas pada label sebelumnya, tuliskan hubungan yang menghubungkan besaran diketahui dengan yang ditanyakan.</li>
-    <li>Susun data ke bentuk yang diminta kaidah (samakan satuan, rapikan tanda, kelompokkan suku sejenis bila ada).</li>
-    <li>Jalankan prosedur baris demi baris; di setiap pergantian baris, sebutkan kaidah yang dipakai agar pengerjaan dapat diaudit.</li>
-    <li>Nilai hasil dengan dua cara: taksiran kewajaran dan pengerjaan balik dari jawaban menuju data awal.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Contoh terpandu pada subbab ini menuntaskan satu kasus konvergensi dari awal sampai akhir: rumusan soal, penerapan pakem faktor pengotoran menurunkan kinerja penukar kalor berjalan pada konvergensi dan stabilitas, sampai penafsiran hasil — setiap baris hitungan diberi keterangan kaidah yang sedang dipakai.</p>
-  <ul>
-    <li>Kerjakan soal dengan pola contoh tetapi data konvergensi yang baru; kunci hanya memuat hasil akhir, jadi langkah harus ditulis lengkap.</li>
-    <li>Buat satu soal setara tentang konvergensi dan stabilitas dari konteks bab ini, tukarkan dengan pembaca lain, dan nilai pengerjaannya memakai daftar periksa subbab ini.</li>
-    <li>Tutup subbab dengan satu soal campuran yang memadukan subbab ini dengan subbab sebelumnya dalam bab yang sama.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Di sini batas keabsahan uraian tentang konvergensi dan stabilitas dibatasi pada pokok judul subbab ini saja. Ruang subbab sebelumnya ("Bukti, data, dan contoh pendukung konvergensi dan stabilitas") dan subbab berikutnya ("Pertanyaan terbuka terkait konvergensi dan stabilitas") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Bukti, data, dan contoh pendukung konvergensi dan stabilitas" sebagai bekal masuk; tanpa bekal itu, konvergensi dan stabilitas kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Pertanyaan terbuka terkait konvergensi dan stabilitas", yang memakai pokok ini sebagai langkah awal pengerjaannya. Kedudukan subbab ini pada cabang Konversi Energi dan Termofluida ditopang oleh pakem korelasi Dittus-Boelter untuk aliran turbulen dalam pipa; dari simpul itulah jalur belajar diteruskan ke pokok lain yang memakai hasil konvergensi dan stabilitas sebagai bahan mentahnya.</p>
+  <p>Dipakai pada desain isolasi multi-lapis Bab 14 dan konservasi volume hingga Bab 9.</p>
 
   <h4>Kesalahan umum</h4>
-  <p>Notasi pada konvergensi dan stabilitas rawan disalahbaca ketika lambang yang sama dipakai untuk dua makna berbeda saat konteksnya bergeser di dalam batas keabsahan uraian tentang konvergensi dan stabilitas. Subbab ini menegaskan kembali arti tiap lambang saat pertama muncul, menekankan pakem LMTD lawan metode NTU-effectiveness pada penukar kalor, dan menutup dengan daftar kekeliruan tulis yang wajib dihindari pembaca.</p>
+  <ul>
+    <li>Memakai rata-rata aritmetika $(k_P + k_E)/2$ melintasi batas logam–isolasi sehingga melebih-lebihkan laju panas ratusan kali lipat.</li>
+    <li>Menempatkan lompatan material tanpa menempelkan batas sel tepat pada permukaan antarmuka.</li>
+  </ul>
 
   </details>
 
   <details>
-  <summary><h3>E. Pertanyaan terbuka terkait konvergensi dan stabilitas</h3></summary>
+  <summary><h3>D. Eksploitasi Bidang Simetri untuk Efisiensi Komputasi</h3></summary>
 
   <p><strong>Brief:</strong></p>
 
   <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan konvergensi dan stabilitas secara tepat dalam rangkaian batas keabsahan uraian tentang konvergensi dan stabilitas. Pada akhir subbab, pembaca sanggup membedakan konvergensi dari stabilitas dan memilih pendekatan yang tepat untuk masing-masing di dalam batas keabsahan uraian tentang konvergensi dan stabilitas.</p>
+  <p>Mengurangi ukuran domain dan jumlah node secara drastis dengan memanfaatkan simetri geometri, material, dan kondisi batas.</p>
 
   <h4>Poin bahasan</h4>
   <ul>
-    <li>Pokok pertanyaan terbuka terkait konvergensi dalam batas keabsahan uraian tentang konvergensi dan stabilitas</li>
-    <li>Pokok stabilitas pada subbab ini</li>
-    <li>Kerangka: faktor pengotoran menurunkan kinerja penukar kalor berjalan; kerangka kerja terkait: Nusselt Nu = h L/k; Nu = 1 berarti konduksi murni</li>
-    <li>Fokus bahasan: besaran penentu hasil pada pokok ini</li>
+    <li>Prinsip simetri termal: pada bidang simetri tidak ada perpindahan kalor melintang sehingga berlaku kondisi adiabatik $\partial T/\partial n = 0$. Sumber: Bergman et al. (2018), Bab 4.</li>
+    <li>Penghematan biaya: membelah pelat persegi bersimetri dua sumbu menjadi seperempat memangkas node hingga 75% dan waktu iterasi jauh lebih banyak. Sumber: Çengel &amp; Ghajar (2020), Bab 5.</li>
   </ul>
 
   <h4>Definisi &amp; notasi</h4>
-  <p>Subbab ini membuka dengan menegaskan arti konvergensi dan stabilitas sebagaimana dirumuskan pakem kelompok Perpindahan Kalor dan Massa: LMTD lawan metode NTU-effectiveness pada penukar kalor. Istilah penyusunnya — konvergensi; stabilitas — didefinisikan satu per satu sebelum dipakai, dan istilah yang mirip tetapi berlainan makna ditegaskan batasnya terhadap pokok tetangga di dalam batas keabsahan uraian tentang konvergensi dan stabilitas. Notasi serta singkatan ditulis lengkap saat pertama kali muncul (nama besaran, simbol, dan satuannya bila ada), kemudian dipakai secara konsisten sampai akhir bab; lambang yang sama tidak dibiarkan bergeser arti antar subbab.</p>
+  <p>$\mathbf{n}$ adalah vektor satuan normal luar pada bidang simetri; kondisi simetri ekuivalen dengan fluks nol ($q''_n = 0$).</p>
 
   <h4>Rumus &amp; prosedur</h4>
-  <p>Kaidah hitung yang mengatur konvergensi dan stabilitas diringkas oleh pakem kelompok berikut: radiasi mengikuti Stefan-Boltzmann epsilon sigma A T^4. Subbab ini menurunkan kaidah itu dari definisi, lalu memakainya dalam prosedur baku berikut.</p>
   <ul>
-    <li>Berangkat dari definisi konvergensi dan stabilitas pada label sebelumnya, tuliskan hubungan yang menghubungkan besaran diketahui dengan yang ditanyakan.</li>
-    <li>Susun data ke bentuk yang diminta kaidah (samakan satuan, rapikan tanda, kelompokkan suku sejenis bila ada).</li>
-    <li>Jalankan prosedur baris demi baris; di setiap pergantian baris, sebutkan kaidah yang dipakai agar pengerjaan dapat diaudit.</li>
-    <li>Nilai hasil dengan dua cara: taksiran kewajaran dan pengerjaan balik dari jawaban menuju data awal.</li>
+    <li>Syarat batas simetri: $\left.\frac{\partial T}{\partial n}\right|_{\mathrm{sim}} = 0 \Rightarrow T_{\mathrm{bayangan}} = T_{\mathrm{tetangga\ dalam}}$.</li>
+    <li>Pemulihan laju kalor total: $Q_{\mathrm{total}} = m \cdot Q_{\mathrm{domain\ reduksi}}$ dengan $m$ faktor kelipatan simetri (2, 4, atau 8).</li>
   </ul>
 
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh terpandu pada subbab ini menuntaskan satu kasus konvergensi dari awal sampai akhir: rumusan soal, penerapan pakem faktor pengotoran menurunkan kinerja penukar kalor berjalan pada konvergensi dan stabilitas, sampai penafsiran hasil — setiap baris hitungan diberi keterangan kaidah yang sedang dipakai.</p>
   <ul>
-    <li>Kerjakan soal dengan pola contoh tetapi data konvergensi yang baru; kunci hanya memuat hasil akhir, jadi langkah harus ditulis lengkap.</li>
-    <li>Buat satu soal setara tentang konvergensi dan stabilitas dari konteks bab ini, tukarkan dengan pembaca lain, dan nilai pengerjaannya memakai daftar periksa subbab ini.</li>
-    <li>Tutup subbab dengan satu soal campuran yang memadukan subbab ini dengan subbab sebelumnya dalam bab yang sama.</li>
+    <li>Contoh: pada pelat $5\times 5$ Bab 4 dengan sisi atas $200^\circ\mathrm{C}$ dan tiga sisi lain $20^\circ\mathrm{C}$, simetri kiri-kanan membuat $T_{1,1}=T_{1,3}$, $T_{2,1}=T_{2,3}$, $T_{3,1}=T_{3,3}$, memangkas variabel dari 9 menjadi 6.</li>
+    <li>Latihan: identifikasi faktor reduksi simetri pada potongan melintang cerobong persegi berinsulasi seragam.</li>
   </ul>
 
   <h4>Batas Cakupan</h4>
-  <p>Di sini batas keabsahan uraian tentang konvergensi dan stabilitas dibatasi pada pokok judul subbab ini saja. Ruang subbab sebelumnya ("Penerapan konvergensi dan stabilitas pada kasus nyata") dan subbab berikutnya ("Teknik pengukuran yang terkait dengan konvergensi dan stabilitas") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
+  <p>Simetri hanya sah bila geometri, sifat material, sumber panas, dan kondisi batas seluruhnya simetris.</p>
 
   <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Penerapan konvergensi dan stabilitas pada kasus nyata" sebagai bekal masuk; tanpa bekal itu, konvergensi dan stabilitas kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Teknik pengukuran yang terkait dengan konvergensi dan stabilitas", yang memakai pokok ini sebagai langkah awal pengerjaannya. Kedudukan subbab ini pada cabang Konversi Energi dan Termofluida ditopang oleh pakem korelasi Dittus-Boelter untuk aliran turbulen dalam pipa; dari simpul itulah jalur belajar diteruskan ke pokok lain yang memakai hasil konvergensi dan stabilitas sebagai bahan mentahnya.</p>
-
-  </details>
-
-  <details>
-  <summary><h3>F. Teknik pengukuran yang terkait dengan konvergensi dan stabilitas</h3></summary>
-
-  <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan konvergensi dan stabilitas secara tepat dalam rangkaian batas keabsahan uraian tentang konvergensi dan stabilitas. Tujuan ini terukur dari langkah tertulis yang lengkap pada soal setara mengenai konvergensi — bukan dari jawaban akhir yang ditebak tanpa alasan.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok teknik pengukuran yang terkait dengan konvergensi dalam batas keabsahan uraian tentang konvergensi dan stabilitas</li>
-    <li>Pokok stabilitas pada subbab ini</li>
-    <li>Kerangka: faktor pengotoran menurunkan kinerja penukar kalor berjalan; dimensi hitung terkait: Fourier: q = -k A dT/dx pada konduksi tunak</li>
-    <li>Fokus bahasan: butir yang diteruskan dari pokok ini ke subbab berikutnya</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Subbab ini membuka dengan menegaskan arti konvergensi dan stabilitas sebagaimana dirumuskan pakem kelompok Perpindahan Kalor dan Massa: radiasi mengikuti Stefan-Boltzmann epsilon sigma A T^4. Pembaca dikenalkan pada kosakata pokoknya — konvergensi; stabilitas — beserta notasi penulisannya sebelum masuk ke pengerjaan. Bila satu lambang muncul dalam dua konteks di batas keabsahan uraian tentang konvergensi dan stabilitas, perbedaannya ditandai secara eksplisit agar tidak terbawa keliru ke subbab berikutnya.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Kaidah hitung yang mengatur konvergensi dan stabilitas diringkas oleh pakem kelompok berikut: korelasi Dittus-Boelter untuk aliran turbulen dalam pipa. Subbab ini menurunkan kaidah itu dari definisi, lalu memakainya dalam prosedur baku berikut.</p>
-  <ul>
-    <li>Berangkat dari definisi konvergensi dan stabilitas pada label sebelumnya, tuliskan hubungan yang menghubungkan besaran diketahui dengan yang ditanyakan.</li>
-    <li>Susun data ke bentuk yang diminta kaidah (samakan satuan, rapikan tanda, kelompokkan suku sejenis bila ada).</li>
-    <li>Jalankan prosedur baris demi baris; di setiap pergantian baris, sebutkan kaidah yang dipakai agar pengerjaan dapat diaudit.</li>
-    <li>Nilai hasil dengan dua cara: taksiran kewajaran dan pengerjaan balik dari jawaban menuju data awal.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Contoh terpandu pada subbab ini menuntaskan satu kasus konvergensi dari awal sampai akhir: rumusan soal, penerapan pakem LMTD lawan metode NTU-effectiveness pada penukar kalor pada konvergensi dan stabilitas, sampai penafsiran hasil — setiap baris hitungan diberi keterangan kaidah yang sedang dipakai.</p>
-  <ul>
-    <li>Kerjakan soal dengan pola contoh tetapi data konvergensi yang baru; kunci hanya memuat hasil akhir, jadi langkah harus ditulis lengkap.</li>
-    <li>Buat satu soal setara tentang konvergensi dan stabilitas dari konteks bab ini, tukarkan dengan pembaca lain, dan nilai pengerjaannya memakai daftar periksa subbab ini.</li>
-    <li>Tutup subbab dengan satu soal campuran yang memadukan subbab ini dengan subbab sebelumnya dalam bab yang sama.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Ruang lingkup subbab ini ialah pokok judulnya di dalam batas keabsahan uraian tentang konvergensi dan stabilitas. Ruang subbab sebelumnya ("Pertanyaan terbuka terkait konvergensi dan stabilitas") dan subbab berikutnya ("Perbandingan dengan pendekatan lain dalam konvergensi dan stabilitas") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Pertanyaan terbuka terkait konvergensi dan stabilitas" sebagai bekal masuk; tanpa bekal itu, konvergensi dan stabilitas kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Perbandingan dengan pendekatan lain dalam konvergensi dan stabilitas", yang memakai pokok ini sebagai langkah awal pengerjaannya. Kedudukan subbab ini pada cabang Konversi Energi dan Termofluida ditopang oleh pakem Nusselt Nu = h L/k; Nu = 1 berarti konduksi murni; dari simpul itulah jalur belajar diteruskan ke pokok lain yang memakai hasil konvergensi dan stabilitas sebagai bahan mentahnya.</p>
+  <p>Berkaitan dengan perlakuan node batas Neumann pada Bab 5 dan penghematan solusi linear Bab 7.</p>
 
   <h4>Kesalahan umum</h4>
-  <p>Notasi pada konvergensi dan stabilitas rawan disalahbaca ketika lambang yang sama dipakai untuk dua makna berbeda saat konteksnya bergeser di dalam batas keabsahan uraian tentang konvergensi dan stabilitas. Subbab ini menegaskan kembali arti tiap lambang saat pertama muncul, menekankan pakem korelasi Dittus-Boelter untuk aliran turbulen dalam pipa, dan menutup dengan daftar kekeliruan tulis yang wajib dihindari pembaca.</p>
+  <ul>
+    <li>Memakai simetri geometri padahal temperatur batas kiri dan kanan berbeda.</li>
+    <li>Lupa mengalikan laju kalor hasil domain reduksi dengan faktor kelipatan $m$.</li>
+  </ul>
 
   </details>
 
   <details>
-  <summary><h3>G. Perbandingan dengan pendekatan lain dalam konvergensi dan stabilitas</h3></summary>
+  <summary><h3>E. Penomoran Node dan Struktur Pita Matriks</h3></summary>
 
   <p><strong>Brief:</strong></p>
 
   <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan konvergensi dan stabilitas secara tepat dalam rangkaian batas keabsahan uraian tentang konvergensi dan stabilitas. Pembaca dinyatakan tuntas bila sanggup memeriksa kewajaran hasil konvergensi dan menunjukkan letak kekeliruan pada pengerjaan yang sengaja dibuat menyimpang.</p>
+  <p>Memetakan koordinat 2-D $(i,j)$ ke vektor indeks 1-D $k$ secara sistematis untuk meminimalkan lebar pita (<em>bandwidth</em>) matriks.</p>
 
   <h4>Poin bahasan</h4>
   <ul>
-    <li>Pokok perbandingan dengan pendekatan lain dalam konvergensi dalam batas keabsahan uraian tentang konvergensi dan stabilitas</li>
-    <li>Pokok stabilitas pada subbab ini</li>
-    <li>Kerangka: Fourier: q = -k A dT/dx pada konduksi tunak; dimensi hitung terkait: radiasi mengikuti Stefan-Boltzmann epsilon sigma A T^4</li>
-    <li>Fokus bahasan: besaran penentu hasil pada pokok ini</li>
+    <li>Pemetaan leksikografis baris-per-baris: $k(i,j) = (j-1)N_x^{\mathrm{int}} + i$. Sumber: Özişik et al. (2017), Bab 5.</li>
+    <li>Pengaruh arah penomoran terhadap lebar pita matriks $b_w$: selalu nomori sepanjang sumbu dengan jumlah node interior lebih sedikit. Sumber: Özişik et al. (2017), Bab 5.</li>
   </ul>
 
   <h4>Definisi &amp; notasi</h4>
-  <p>Definisi kerja yang dipakai sejak subbab ini: konvergensi dan stabilitas dipahami mengikuti pakem kelompok Perpindahan Kalor dan Massa — radiasi mengikuti Stefan-Boltzmann epsilon sigma A T^4. Pembaca dikenalkan pada kosakata pokoknya — konvergensi; stabilitas — beserta notasi penulisannya sebelum masuk ke pengerjaan. Bila satu lambang muncul dalam dua konteks di batas keabsahan uraian tentang konvergensi dan stabilitas, perbedaannya ditandai secara eksplisit agar tidak terbawa keliru ke subbab berikutnya.</p>
+  <p>$[A]\{T\} = \{b\}$ adalah bentuk matriks global; $b_w$ adalah setengah lebar pita matriks yang menampung entri tak nol.</p>
 
   <h4>Rumus &amp; prosedur</h4>
-  <p>Prosedur pada konvergensi dan stabilitas bertumpu pada pakem kelompok ini: LMTD lawan metode NTU-effectiveness pada penukar kalor. Setiap pemakaiannya ditulis sebagai urutan langkah yang dapat diperiksa ulang oleh pembaca lain.</p>
   <ul>
-    <li>Tulis ulang soal konvergensi dan stabilitas dengan kalimat sendiri: apa datanya, apa yang dicari.</li>
-    <li>Periksa syarat berlakunya pakem pada data tersebut dan tuliskan alasan pemilihan kaidahnya di tepi pengerjaan.</li>
-    <li>Kerjakan substitusi tahap demi tahap tanpa melompat baris, jaga konsistensi satuan dan tanda pada setiap baris.</li>
-    <li>Tutup dengan uji balik: cocokkan hasil terhadap taksiran awal dan terhadap bunyi pertanyaan semula.</li>
+    <li>Lebar pita maksimum (penomoran baris): $b_w \approx \min(N_x^{\mathrm{int}}, N_y^{\mathrm{int}})$.</li>
+    <li>Jumlah entri matriks penuh $M^2$ vs matriks pita $M(2b_w + 1)$.</li>
   </ul>
 
   <h4>Contoh &amp; latihan</h4>
-  <p>Satu contoh penuh membuka subbab ini: dari situasi batas keabsahan uraian tentang konvergensi dan stabilitas diambil kasus yang memuat konvergensi, lalu konvergensi dan stabilitas dikerjakan mengikuti pakem sirip memperluas luas; efisiensinya di bawah 100% sampai diperoleh hasil yang ditafsirkan maknanya dalam situasi tersebut.</p>
   <ul>
-    <li>Latihan meniru: selesaikan kasus sejajar dengan mengganti data konvergensi dari contoh, tanpa mengubah urutan langkahnya.</li>
-    <li>Latihan mengubah: susun ulang kasusnya sehingga konvergensi dan stabilitas harus dimulai dari besaran yang berbeda, dan jelaskan penyesuaian langkahnya.</li>
-    <li>Latihan menilai: bandingkan dua pengerjaan yang sama-sama sampai ke jawaban; tentukan mana yang alasannya sah dan tulis dasar penilaiannya.</li>
+    <li>Contoh: domain memanjang $100 \times 10$ node interior memiliki $M=1000$. Penomoran sepanjang sisi pendek memberi $b_w=10$ (jauh lebih hemat memori dibanding $b_w=100$).</li>
+    <li>Latihan: susun tabel pemetaan $(i,j) \mapsto k$ untuk grid interior $3\times 3$ pada pelat persegi.</li>
   </ul>
 
   <h4>Batas Cakupan</h4>
-  <p>Ruang lingkup subbab ini ialah pokok judulnya di dalam batas keabsahan uraian tentang konvergensi dan stabilitas. Ruang subbab sebelumnya ("Teknik pengukuran yang terkait dengan konvergensi dan stabilitas") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
+  <p>Penomoran tak terstruktur seperti algoritma Cuthill-McKee hanya disinggung sebagai catatan pengayaan.</p>
 
   <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Teknik pengukuran yang terkait dengan konvergensi dan stabilitas" sebagai bekal masuk; tanpa bekal itu, konvergensi dan stabilitas kehilangan titik berangkatnya. Sebagai subbab penutup bab, pokok ini merangkum bekal batas keabsahan uraian tentang konvergensi dan stabilitas untuk dipakai pada bab berikutnya, "Sejarah perkembangan pemahaman tentang pengantar finite element di perangkat lunak (sama seperti FEA". Dalam susunan cabang Konversi Energi dan Termofluida, subbab ini menempati simpul yang menghubungkan batas keabsahan uraian tentang konvergensi dan stabilitas dengan pakem Fourier: q = -k A dT/dx pada konduksi tunak; menguasainya membuat pakem-pakem tetangga dalam bab ini terbaca sebagai satu kesatuan.</p>
+  <p>Langsung mendukung implementasi penyelesai matriks langsung dan pita pada Bab 7.</p>
+
+  <h4>Kesalahan umum</h4>
+  <ul>
+    <li>Menyimpan matriks besar sebagai larik padat (<em>dense</em>) padahal 95%+ entrinya adalah nol.</li>
+    <li>Salah indeks batas antara penomoran berbasis-0 (Python/C) dan berbasis-1 (MATLAB/buku teks).</li>
+  </ul>
 
   </details>
 
 </details>
 
 <details>
-<summary><h2>Bab 4: Sejarah perkembangan pemahaman tentang pengantar finite element di perangkat lunak (sama seperti FEA</h2></summary>
+<summary><h2>Bab 4: Konduksi 1-D dan 2-D Tunak dengan Metode Beda Hingga</h2></summary>
 
-<p><em>Konteks bab:</em> Di dalam susunan buku, bab ini termasuk kelompok bahasan buku "Angka untuk Panas: Metode Numerik Konduksi Pengantar" (Bidang Teknik Mesin, cabang Konversi Energi dan Termofluida, kelompok Perpindahan Kalor dan Massa). Isi bab bergerak melalui besaran penentu dan hubungan dasar pengantar finite element di perangkat lunak (sama seperti FEA; Mekanisme pengantar finite element di perangkat lunak (sama seperti FEA langkah demi langkah; Bukti, data, dan contoh pendukung pengantar finite element di perangkat lunak (sama seperti FEA; Penerapan pengantar finite element di perangkat lunak (sama seperti FEA pada kasus nyata. Uraian lengkapnya mengikuti Batas Cakupan buku yang tertulis pada awal berkas, dengan sejarah perkembangan pemahaman tentang pengantar finite element di perangkat lunak (sama seperti FEA sebagai benang merah bahasannya.</p>
+<p><strong>Catatan:</strong> Bab ini merumuskan persamaan diskret untuk konduksi 1-D (dengan dan tanpa pembangkitan kalor) serta persamaan Laplace dan Poisson 2-D tunak pada grid Kartesius seragam.</p>
 
   <details>
-  <summary><h3>A. Besaran penentu dan hubungan dasar pengantar finite element di perangkat lunak (sama seperti FEA</h3></summary>
+  <summary><h3>A. Konduksi 1-D Tunak tanpa Pembangkitan Kalor</h3></summary>
 
   <p><strong>Brief:</strong></p>
 
   <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan pengantar finite element di perangkat lunak (sama seperti FEA secara tepat dalam rangkaian sejarah perkembangan pemahaman tentang pengantar finite element di perangkat lunak (sama seperti FEA. Tujuan ini terukur dari langkah tertulis yang lengkap pada soal setara mengenai pengantar finite element di perangkat lunak (sama seperti FEA — bukan dari jawaban akhir yang ditebak tanpa alasan.</p>
+  <p>Menyusun persamaan beda hingga untuk dinding datar 1-D tunak dan memverifikasi bahwa solusi numeriknya mereproduksi profil linear eksak.</p>
 
   <h4>Poin bahasan</h4>
   <ul>
-    <li>Pokok besaran penentu dalam sejarah perkembangan pemahaman tentang pengantar finite element di perangkat lunak (sama seperti FEA</li>
-    <li>Pokok hubungan dasar pengantar finite element di perangkat lunak (sama seperti FEA pada subbab ini</li>
-    <li>Kerangka: LMTD lawan metode NTU-effectiveness pada penukar kalor; kerangka kerja terkait: faktor pengotoran menurunkan kinerja penukar kalor berjalan</li>
-    <li>Fokus bahasan: butir yang diteruskan dari pokok ini ke subbab berikutnya</li>
+    <li>Persamaan pengatur: $d^2T/dx^2 = 0$ pada $k$ konstan. Sumber: Bergman et al. (2018), Bab 3.</li>
+    <li>Sifat nilai rata-rata: temperatur tiap node interior adalah rata-rata aritmetika kedua tetangganya. Sumber: Bergman et al. (2018), Bab 4.</li>
   </ul>
 
   <h4>Definisi &amp; notasi</h4>
-  <p>Definisi kerja yang dipakai sejak subbab ini: pengantar finite element di perangkat lunak (sama seperti FEA dipahami mengikuti pakem kelompok Perpindahan Kalor dan Massa — LMTD lawan metode NTU-effectiveness pada penukar kalor. Istilah penyusunnya — pengantar finite element di perangkat lunak (sama seperti FEA — didefinisikan satu per satu sebelum dipakai, dan istilah yang mirip tetapi berlainan makna ditegaskan batasnya terhadap pokok tetangga di dalam sejarah perkembangan pemahaman tentang pengantar finite element di perangkat lunak (sama seperti FEA. Notasi serta singkatan ditulis lengkap saat pertama kali muncul (nama besaran, simbol, dan satuannya bila ada), kemudian dipakai secara konsisten sampai akhir bab; lambang yang sama tidak dibiarkan bergeser arti antar subbab.</p>
+  <p>$T_i$ temperatur node ke-$i$ ($^\circ\mathrm{C}$); $T_0$ dan $T_N$ temperatur batas kiri dan kanan.</p>
 
   <h4>Rumus &amp; prosedur</h4>
-  <p>Prosedur pada pengantar finite element di perangkat lunak (sama seperti FEA bertumpu pada pakem kelompok ini: radiasi mengikuti Stefan-Boltzmann epsilon sigma A T^4. Setiap pemakaiannya ditulis sebagai urutan langkah yang dapat diperiksa ulang oleh pembaca lain.</p>
   <ul>
-    <li>Tulis ulang soal pengantar finite element di perangkat lunak (sama seperti FEA dengan kalimat sendiri: apa datanya, apa yang dicari.</li>
-    <li>Periksa syarat berlakunya pakem pada data tersebut dan tuliskan alasan pemilihan kaidahnya di tepi pengerjaan.</li>
-    <li>Kerjakan substitusi tahap demi tahap tanpa melompat baris, jaga konsistensi satuan dan tanda pada setiap baris.</li>
-    <li>Tutup dengan uji balik: cocokkan hasil terhadap taksiran awal dan terhadap bunyi pertanyaan semula.</li>
+    <li>Persamaan node interior: $T_{i-1} - 2T_i + T_{i+1} = 0 \iff T_i = \frac{T_{i-1}+T_{i+1}}{2}$.</li>
+    <li>Sistem tridiagonal simetris dominan diagonal untuk $i = 1, \dots, N-1$.</li>
   </ul>
 
   <h4>Contoh &amp; latihan</h4>
-  <p>Satu contoh penuh membuka subbab ini: dari situasi sejarah perkembangan pemahaman tentang pengantar finite element di perangkat lunak (sama seperti FEA diambil kasus yang memuat pengantar finite element di perangkat lunak (sama seperti FEA, lalu pengantar finite element di perangkat lunak (sama seperti FEA dikerjakan mengikuti pakem Nusselt Nu = h L/k; Nu = 1 berarti konduksi murni sampai diperoleh hasil yang ditafsirkan maknanya dalam situasi tersebut.</p>
   <ul>
-    <li>Latihan meniru: selesaikan kasus sejajar dengan mengganti data pengantar finite element di perangkat lunak (sama seperti FEA dari contoh, tanpa mengubah urutan langkahnya.</li>
-    <li>Latihan mengubah: susun ulang kasusnya sehingga pengantar finite element di perangkat lunak (sama seperti FEA harus dimulai dari besaran yang berbeda, dan jelaskan penyesuaian langkahnya.</li>
-    <li>Latihan menilai: bandingkan dua pengerjaan yang sama-sama sampai ke jawaban; tentukan mana yang alasannya sah dan tulis dasar penilaiannya.</li>
+    <li>Contoh: dinding tebal $0{,}2\ \mathrm{m}$ dengan $T_0 = 200^\circ\mathrm{C}$, $T_4 = 40^\circ\mathrm{C}$ ($\Delta x = 0{,}05\ \mathrm{m}$) menghasilkan tepat $T_1 = 160^\circ\mathrm{C}$, $T_2 = 120^\circ\mathrm{C}$, $T_3 = 80^\circ\mathrm{C}$.</li>
+    <li>Latihan: hitung fluks kalor tiap segmen bila $k=15\ \mathrm{W/(m\cdot K)}$ dan pastikan bernilai sama di seluruh segmen.</li>
   </ul>
 
   <h4>Batas Cakupan</h4>
-  <p>Di sini sejarah perkembangan pemahaman tentang pengantar finite element di perangkat lunak (sama seperti FEA dibatasi pada pokok judul subbab ini saja. Ruang subbab berikutnya ("Mekanisme pengantar finite element di perangkat lunak (sama seperti FEA langkah demi langkah") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
+  <p>Fokus pada geometri dinding datar 1-D dengan $k$ konstan.</p>
 
   <h4>Keterkaitan</h4>
-  <p>Sebagai subbab pembuka, pengantar finite element di perangkat lunak (sama seperti FEA meletakkan bekal bagi seluruh rangkaian sejarah perkembangan pemahaman tentang pengantar finite element di perangkat lunak (sama seperti FEA. Ke depan, hasilnya diteruskan ke "Mekanisme pengantar finite element di perangkat lunak (sama seperti FEA langkah demi langkah", yang memakai pokok ini sebagai langkah awal pengerjaannya. Dalam susunan cabang Konversi Energi dan Termofluida, subbab ini menempati simpul yang menghubungkan sejarah perkembangan pemahaman tentang pengantar finite element di perangkat lunak (sama seperti FEA dengan pakem Fourier: q = -k A dT/dx pada konduksi tunak; menguasainya membuat pakem-pakem tetangga dalam bab ini terbaca sebagai satu kesatuan.</p>
+  <p>Menjadi uji tolok ukur dasar sebelum menambahkan suku sumber kalor pada Subbab B.</p>
 
   <h4>Kesalahan umum</h4>
-  <p>Pada pengantar finite element di perangkat lunak (sama seperti FEA, kekeliruan khas pembaca adalah tertukar antara pengantar finite element di perangkat lunak (sama seperti FEA dan pokok tetangga dalam bab yang sama, serta lalai menuliskan satuan atau tanda pada hasil antara. Karena itu subbab ini meletakkan dua pengerjaan berdampingan — yang keliru dan yang benar — dan meminta pembaca menemukan baris pertama yang menyimpang sebelum membaca perbaikannya.</p>
+  <ul>
+    <li>Lupa bahwa ketiadaan selisih antara solusi numerik dan analitik terjadi karena turunan ke-4 fungsi linear bernilai nol.</li>
+    <li>Salah memasang nilai batas di ruas kanan vektor $\{b\}$.</li>
+  </ul>
 
   </details>
 
   <details>
-  <summary><h3>B. Mekanisme pengantar finite element di perangkat lunak (sama seperti FEA langkah demi langkah</h3></summary>
+  <summary><h3>B. Konduksi 1-D Tunak dengan Pembangkitan Kalor Seragam</h3></summary>
 
   <p><strong>Brief:</strong></p>
 
   <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan pengantar finite element di perangkat lunak (sama seperti FEA secara tepat dalam rangkaian sejarah perkembangan pemahaman tentang pengantar finite element di perangkat lunak (sama seperti FEA. Pada akhir subbab, pembaca sanggup membedakan pengantar finite element di perangkat lunak (sama seperti FEA dari pokok tetangga dalam bab yang sama dan memilih pendekatan yang tepat untuk masing-masing di dalam sejarah perkembangan pemahaman tentang pengantar finite element di perangkat lunak (sama seperti FEA.</p>
+  <p>Memasukkan suku sumber panas volumetrik $\dot{q}$ ke dalam persamaan diskret 1-D dan membandingkannya dengan solusi parabola analitik.</p>
 
   <h4>Poin bahasan</h4>
   <ul>
-    <li>Pokok mekanisme pengantar finite element di perangkat lunak (sama seperti FEA langkah demi langkah dalam sejarah perkembangan pemahaman tentang pengantar finite element di perangkat lunak (sama seperti FEA</li>
-    <li>Kerangka: radiasi mengikuti Stefan-Boltzmann epsilon sigma A T^4; dimensi hitung terkait: korelasi Dittus-Boelter untuk aliran turbulen dalam pipa</li>
-    <li>Fokus bahasan: batas penggunaannya di luar konteks bab ini</li>
+    <li>Sumber fisis $\dot{q}$: pemanasan Joule listrik, reaksi kimia eksotermik, atau peluruhan panas nuklir. Sumber: Çengel &amp; Ghajar (2020), Bab 2.</li>
+    <li>Pengaruh terhadap vektor sumber $\{b\}$ tanpa mengubah matriks koefisien $[A]$. Sumber: Bergman et al. (2018), Bab 4.</li>
   </ul>
 
   <h4>Definisi &amp; notasi</h4>
-  <p>Subbab ini membuka dengan menegaskan arti pengantar finite element di perangkat lunak (sama seperti FEA sebagaimana dirumuskan pakem kelompok Perpindahan Kalor dan Massa: Nusselt Nu = h L/k; Nu = 1 berarti konduksi murni. Pembaca dikenalkan pada kosakata pokoknya — pengantar finite element di perangkat lunak (sama seperti FEA — beserta notasi penulisannya sebelum masuk ke pengerjaan. Bila satu lambang muncul dalam dua konteks di sejarah perkembangan pemahaman tentang pengantar finite element di perangkat lunak (sama seperti FEA, perbedaannya ditandai secara eksplisit agar tidak terbawa keliru ke subbab berikutnya.</p>
+  <p>$\dot{q}$ laju pembangkitan kalor volumetrik ($\mathrm{W/m^3}$); $L$ tebal dinding ($\mathrm{m}$).</p>
 
   <h4>Rumus &amp; prosedur</h4>
-  <p>Kaidah hitung yang mengatur pengantar finite element di perangkat lunak (sama seperti FEA diringkas oleh pakem kelompok berikut: sirip memperluas luas; efisiensinya di bawah 100%. Subbab ini menurunkan kaidah itu dari definisi, lalu memakainya dalam prosedur baku berikut.</p>
   <ul>
-    <li>Berangkat dari definisi pengantar finite element di perangkat lunak (sama seperti FEA pada label sebelumnya, tuliskan hubungan yang menghubungkan besaran diketahui dengan yang ditanyakan.</li>
-    <li>Susun data ke bentuk yang diminta kaidah (samakan satuan, rapikan tanda, kelompokkan suku sejenis bila ada).</li>
-    <li>Jalankan prosedur baris demi baris; di setiap pergantian baris, sebutkan kaidah yang dipakai agar pengerjaan dapat diaudit.</li>
-    <li>Nilai hasil dengan dua cara: taksiran kewajaran dan pengerjaan balik dari jawaban menuju data awal.</li>
+    <li>Persamaan diskret node interior: $T_{i-1} - 2T_i + T_{i+1} + \frac{\dot{q}\,\Delta x^2}{k} = 0$.</li>
+    <li>Solusi analitik batas simetris $T(0)=T(L)=T_s$: $T(x) = T_s + \frac{\dot{q}L^2}{2k}\frac{x}{L}\left(1 - \frac{x}{L}\right)$, maksimum di $x=L/2$.</li>
   </ul>
 
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh terpandu pada subbab ini menuntaskan satu kasus pengantar finite element di perangkat lunak (sama seperti FEA dari awal sampai akhir: rumusan soal, penerapan pakem LMTD lawan metode NTU-effectiveness pada penukar kalor pada pengantar finite element di perangkat lunak (sama seperti FEA, sampai penafsiran hasil — setiap baris hitungan diberi keterangan kaidah yang sedang dipakai.</p>
   <ul>
-    <li>Kerjakan soal dengan pola contoh tetapi data pengantar finite element di perangkat lunak (sama seperti FEA yang baru; kunci hanya memuat hasil akhir, jadi langkah harus ditulis lengkap.</li>
-    <li>Buat satu soal setara tentang pengantar finite element di perangkat lunak (sama seperti FEA dari konteks bab ini, tukarkan dengan pembaca lain, dan nilai pengerjaannya memakai daftar periksa subbab ini.</li>
-    <li>Tutup subbab dengan satu soal campuran yang memadukan subbab ini dengan subbab sebelumnya dalam bab yang sama.</li>
+    <li>Contoh terverifikasi: untuk $L=0{,}1\ \mathrm{m}$, $k=20\ \mathrm{W/(m\cdot K)}$, $\dot{q}=10^6\ \mathrm{W/m^3}$, $T_s=100^\circ\mathrm{C}$, dan $\Delta x=0{,}025\ \mathrm{m}$ (3 node interior), diperoleh $T_1 = T_3 = 146{,}8750^\circ\mathrm{C}$ dan $T_2 = 162{,}5000^\circ\mathrm{C}$ dengan galat $0{,}000000^\circ\mathrm{C}$ terhadap analitik.</li>
+    <li>Latihan: hitung kenaikan temperatur puncak jika konduktivitas $k$ turun separuh menjadi $10\ \mathrm{W/(m\cdot K)}$.</li>
   </ul>
 
   <h4>Batas Cakupan</h4>
-  <p>Di sini sejarah perkembangan pemahaman tentang pengantar finite element di perangkat lunak (sama seperti FEA dibatasi pada pokok judul subbab ini saja. Ruang subbab sebelumnya ("Besaran penentu dan hubungan dasar pengantar finite element di perangkat lunak (sama seperti FEA") dan subbab berikutnya ("Bukti, data, dan contoh pendukung pengantar finite element di perangkat lunak (sama seperti FEA") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
+  <p>Hanya membahas $\dot{q}$ konstan dan seragam di dalam domain.</p>
 
   <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Besaran penentu dan hubungan dasar pengantar finite element di perangkat lunak (sama seperti FEA" sebagai bekal masuk; tanpa bekal itu, pengantar finite element di perangkat lunak (sama seperti FEA kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Bukti, data, dan contoh pendukung pengantar finite element di perangkat lunak (sama seperti FEA", yang memakai pokok ini sebagai langkah awal pengerjaannya. Kedudukan subbab ini pada cabang Konversi Energi dan Termofluida ditopang oleh pakem korelasi Dittus-Boelter untuk aliran turbulen dalam pipa; dari simpul itulah jalur belajar diteruskan ke pokok lain yang memakai hasil pengantar finite element di perangkat lunak (sama seperti FEA sebagai bahan mentahnya.</p>
+  <p>Berlanjut ke metode matriks tridiagonal (TDMA) pada Bab 7 dan konservasi volume hingga Bab 9.</p>
 
   <h4>Kesalahan umum</h4>
-  <p>Notasi pada pengantar finite element di perangkat lunak (sama seperti FEA rawan disalahbaca ketika lambang yang sama dipakai untuk dua makna berbeda saat konteksnya bergeser di dalam sejarah perkembangan pemahaman tentang pengantar finite element di perangkat lunak (sama seperti FEA. Subbab ini menegaskan kembali arti tiap lambang saat pertama muncul, menekankan pakem sirip memperluas luas; efisiensinya di bawah 100%, dan menutup dengan daftar kekeliruan tulis yang wajib dihindari pembaca.</p>
+  <ul>
+    <li>Salah tanda memindahkan suku $\dot{q}\Delta x^2/k$ ke ruas kanan persamaan matriks.</li>
+    <li>Menghilangkan faktor $2$ dalam rumus kenaikan temperatur maksimum $\Delta T_{\max} = \dot{q}(L/2)^2/(2k)$.</li>
+  </ul>
 
   </details>
 
   <details>
-  <summary><h3>C. Bukti, data, dan contoh pendukung pengantar finite element di perangkat lunak (sama seperti FEA</h3></summary>
+  <summary><h3>C. Persamaan Laplace 2-D Tunak dan Molekul Lima Titik</h3></summary>
 
   <p><strong>Brief:</strong></p>
 
   <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan pengantar finite element di perangkat lunak (sama seperti FEA secara tepat dalam rangkaian sejarah perkembangan pemahaman tentang pengantar finite element di perangkat lunak (sama seperti FEA. Pembaca dinyatakan tuntas bila sanggup memeriksa kewajaran hasil pengantar finite element di perangkat lunak (sama seperti FEA dan menunjukkan letak kekeliruan pada pengerjaan yang sengaja dibuat menyimpang.</p>
+  <p>Menurunkan persamaan beda hingga 2-D untuk konduksi tunak tanpa pembangkitan kalor pada grid persegi seragam ($\Delta x = \Delta y$).</p>
 
   <h4>Poin bahasan</h4>
   <ul>
-    <li>Pokok bukti dalam sejarah perkembangan pemahaman tentang pengantar finite element di perangkat lunak (sama seperti FEA</li>
-    <li>Pokok data pada subbab ini</li>
-    <li>Pokok dan contoh pendukung pengantar finite element di perangkat lunak (sama seperti FEA pada subbab ini</li>
-    <li>Kerangka: Fourier: q = -k A dT/dx pada konduksi tunak; kerangka kerja terkait: radiasi mengikuti Stefan-Boltzmann epsilon sigma A T^4</li>
-    <li>Fokus bahasan: penerapannya pada contoh dalam bab yang sama</li>
+    <li>Penjumlahan aproksimasi turunan kedua arah-$x$ dan arah-$y$ menghasilkan stensil lima titik (<em>five-point stencil</em>). Sumber: Bergman et al. (2018), Bab 4.</li>
+    <li>Interpretasi rata-rata: temperatur node pusat tepat sama dengan rata-rata empat tetangga terdekat (utara, selatan, timur, barat). Sumber: Çengel &amp; Ghajar (2020), Bab 5.</li>
   </ul>
 
   <h4>Definisi &amp; notasi</h4>
-  <p>Pengertian pokok yang dikunci di subbab ini ialah pengantar finite element di perangkat lunak (sama seperti FEA, dibaca persis dalam pakem kelompok Perpindahan Kalor dan Massa: Fourier: q = -k A dT/dx pada konduksi tunak. Istilah penyusunnya — pengantar finite element di perangkat lunak (sama seperti FEA — didefinisikan satu per satu sebelum dipakai, dan istilah yang mirip tetapi berlainan makna ditegaskan batasnya terhadap pokok tetangga di dalam sejarah perkembangan pemahaman tentang pengantar finite element di perangkat lunak (sama seperti FEA. Notasi serta singkatan ditulis lengkap saat pertama kali muncul (nama besaran, simbol, dan satuannya bila ada), kemudian dipakai secara konsisten sampai akhir bab; lambang yang sama tidak dibiarkan bergeser arti antar subbab.</p>
+  <p>Notasi kompas: $T_{i,j}$ (pusat), $T_{i+1,j}$ (timur), $T_{i-1,j}$ (barat), $T_{i,j+1}$ (utara/bawah sesuai orientasi indeks), $T_{i,j-1}$ (selatan/atas).</p>
 
   <h4>Rumus &amp; prosedur</h4>
-  <p>Rumus tumpuan subbab ini adalah pakem kelompok berikut: LMTD lawan metode NTU-effectiveness pada penukar kalor. Hubungan itu dipakai hanya setelah syarat pada data terpenuhi, bukan dihafal lepas dari konteks pengantar finite element di perangkat lunak (sama seperti FEA.</p>
   <ul>
-    <li>Catat besaran yang diketahui dan yang ditanyakan pada pengantar finite element di perangkat lunak (sama seperti FEA, lengkap dengan satuan dan tandanya.</li>
-    <li>Tentukan kaidah dari pakem di atas yang syaratnya cocok dengan data; bila syaratnya tidak terpenuhi, kembali ke definisi pada label sebelumnya.</li>
-    <li>Ganti nilai ke dalam rumus selangkah demi selangkah — satu baris untuk satu operasi — supaya titik kekeliruan mudah dilacak.</li>
-    <li>Periksa hasil dengan taksiran kasar dan dengan memasukkannya kembali ke hubungan awal; hasil baru diterima bila kedua pemeriksaan itu lolos.</li>
+    <li>Grid tak sama: $\frac{T_{i+1,j}-2T_{i,j}+T_{i-1,j}}{\Delta x^2} + \frac{T_{i,j+1}-2T_{i,j}+T_{i,j-1}}{\Delta y^2} = 0$.</li>
+    <li>Grid persegi ($\Delta x = \Delta y$): $T_{i+1,j} + T_{i-1,j} + T_{i,j+1} + T_{i,j-1} - 4T_{i,j} = 0$.</li>
   </ul>
 
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh yang dikerjakan sampai tuntas memakai sebuah soal terstruktur tentang sejarah perkembangan pemahaman tentang pengantar finite element di perangkat lunak (sama seperti FEA yang memuat pengantar finite element di perangkat lunak (sama seperti FEA: diketahui dan ditanyakan ditulis lebih dulu, pakem sirip memperluas luas; efisiensinya di bawah 100% diterapkan pada pengantar finite element di perangkat lunak (sama seperti FEA baris demi baris disertai alasan tiap langkah, dan hasil akhirnya ditafsirkan kembali ke bunyi soal — tidak berhenti pada angka.</p>
   <ul>
-    <li>Soal tiruan: kerjakan kembali contoh dengan data pada pengantar finite element di perangkat lunak (sama seperti FEA diganti; selesaikan sebelum membuka pembahasan.</li>
-    <li>Soal ubahan: tukar besaran yang ditanyakan pada pengantar finite element di perangkat lunak (sama seperti FEA, lalu tunjukkan langkah mana yang berubah karenanya.</li>
-    <li>Soal penalaran: periksa pengerjaan teman yang disediakan di subbab ini, temukan baris pertamanya yang keliru, dan perbaiki dengan alasan tertulis.</li>
+    <li>Contoh terverifikasi: pelat persegi $0{,}2\times 0{,}2\ \mathrm{m}$ ($\Delta x=\Delta y=0{,}05\ \mathrm{m}$, grid $5\times 5$, 9 node interior) dengan sisi atas $200^\circ\mathrm{C}$ dan tiga sisi lain $20^\circ\mathrm{C}$ menghasilkan: $T_{1,1}=T_{1,3}=97{,}1429^\circ\mathrm{C}$, $T_{1,2}=114{,}8214^\circ\mathrm{C}$, $T_{2,1}=T_{2,3}=53{,}7500^\circ\mathrm{C}$, $T_{2,2}=65{,}0000^\circ\mathrm{C}$, $T_{3,1}=T_{3,3}=32{,}8571^\circ\mathrm{C}$, dan $T_{3,2}=37{,}6786^\circ\mathrm{C}$.</li>
+    <li>Latihan: periksa apakah node tengah $T_{2,2} = 65{,}0000^\circ\mathrm{C}$ tepat merupakan rata-rata dari $(T_{1,2}+T_{3,2}+T_{2,1}+T_{2,3})/4$.</li>
   </ul>
 
   <h4>Batas Cakupan</h4>
-  <p>Ruang lingkup subbab ini ialah pokok judulnya di dalam sejarah perkembangan pemahaman tentang pengantar finite element di perangkat lunak (sama seperti FEA. Ruang subbab sebelumnya ("Mekanisme pengantar finite element di perangkat lunak (sama seperti FEA langkah demi langkah") dan subbab berikutnya ("Penerapan pengantar finite element di perangkat lunak (sama seperti FEA pada kasus nyata") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
+  <p>Berlaku pada media homogen isotropik tanpa sumber kalor.</p>
 
   <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Mekanisme pengantar finite element di perangkat lunak (sama seperti FEA langkah demi langkah" sebagai bekal masuk; tanpa bekal itu, pengantar finite element di perangkat lunak (sama seperti FEA kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Penerapan pengantar finite element di perangkat lunak (sama seperti FEA pada kasus nyata", yang memakai pokok ini sebagai langkah awal pengerjaannya. Pada peta cabang Konversi Energi dan Termofluida, pokok ini bertumpu pada pakem radiasi mengikuti Stefan-Boltzmann epsilon sigma A T^4 dan menjadi prasyarat membaca pakem lain dalam bab yang sama.</p>
-
-  </details>
-
-  <details>
-  <summary><h3>D. Penerapan pengantar finite element di perangkat lunak (sama seperti FEA pada kasus nyata</h3></summary>
-
-  <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan pengantar finite element di perangkat lunak (sama seperti FEA secara tepat dalam rangkaian sejarah perkembangan pemahaman tentang pengantar finite element di perangkat lunak (sama seperti FEA. Pada akhir subbab, pembaca sanggup membedakan pengantar finite element di perangkat lunak (sama seperti FEA dari pokok tetangga dalam bab yang sama dan memilih pendekatan yang tepat untuk masing-masing di dalam sejarah perkembangan pemahaman tentang pengantar finite element di perangkat lunak (sama seperti FEA.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok penerapan pengantar finite element di perangkat lunak (sama seperti FEA pada kasus nyata dalam sejarah perkembangan pemahaman tentang pengantar finite element di perangkat lunak (sama seperti FEA</li>
-    <li>Kerangka: Fourier: q = -k A dT/dx pada konduksi tunak; kerangka kerja terkait: Nusselt Nu = h L/k; Nu = 1 berarti konduksi murni</li>
-    <li>Fokus bahasan: butir yang diteruskan dari pokok ini ke subbab berikutnya</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Definisi kerja yang dipakai sejak subbab ini: pengantar finite element di perangkat lunak (sama seperti FEA dipahami mengikuti pakem kelompok Perpindahan Kalor dan Massa — LMTD lawan metode NTU-effectiveness pada penukar kalor. Unsur istilah yang menyusunnya (pengantar finite element di perangkat lunak (sama seperti FEA) diurai lebih dulu, sebab kekeliruan pada sejarah perkembangan pemahaman tentang pengantar finite element di perangkat lunak (sama seperti FEA umumnya berawal dari istilah yang tertukar. Setiap lambang diperkenalkan bersama nama besaran dan satuannya, lalu dipertahankan maknanya sampai bab berakhir.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Prosedur pada pengantar finite element di perangkat lunak (sama seperti FEA bertumpu pada pakem kelompok ini: sirip memperluas luas; efisiensinya di bawah 100%. Setiap pemakaiannya ditulis sebagai urutan langkah yang dapat diperiksa ulang oleh pembaca lain.</p>
-  <ul>
-    <li>Tulis ulang soal pengantar finite element di perangkat lunak (sama seperti FEA dengan kalimat sendiri: apa datanya, apa yang dicari.</li>
-    <li>Periksa syarat berlakunya pakem pada data tersebut dan tuliskan alasan pemilihan kaidahnya di tepi pengerjaan.</li>
-    <li>Kerjakan substitusi tahap demi tahap tanpa melompat baris, jaga konsistensi satuan dan tanda pada setiap baris.</li>
-    <li>Tutup dengan uji balik: cocokkan hasil terhadap taksiran awal dan terhadap bunyi pertanyaan semula.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Satu contoh penuh membuka subbab ini: dari situasi sejarah perkembangan pemahaman tentang pengantar finite element di perangkat lunak (sama seperti FEA diambil kasus yang memuat pengantar finite element di perangkat lunak (sama seperti FEA, lalu pengantar finite element di perangkat lunak (sama seperti FEA dikerjakan mengikuti pakem Fourier: q = -k A dT/dx pada konduksi tunak sampai diperoleh hasil yang ditafsirkan maknanya dalam situasi tersebut.</p>
-  <ul>
-    <li>Latihan meniru: selesaikan kasus sejajar dengan mengganti data pengantar finite element di perangkat lunak (sama seperti FEA dari contoh, tanpa mengubah urutan langkahnya.</li>
-    <li>Latihan mengubah: susun ulang kasusnya sehingga pengantar finite element di perangkat lunak (sama seperti FEA harus dimulai dari besaran yang berbeda, dan jelaskan penyesuaian langkahnya.</li>
-    <li>Latihan menilai: bandingkan dua pengerjaan yang sama-sama sampai ke jawaban; tentukan mana yang alasannya sah dan tulis dasar penilaiannya.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Di sini sejarah perkembangan pemahaman tentang pengantar finite element di perangkat lunak (sama seperti FEA dibatasi pada pokok judul subbab ini saja. Ruang subbab sebelumnya ("Bukti, data, dan contoh pendukung pengantar finite element di perangkat lunak (sama seperti FEA") dan subbab berikutnya ("Sejarah singkat pemahaman tentang pengantar finite element di perangkat lunak (sama seperti FEA") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Bukti, data, dan contoh pendukung pengantar finite element di perangkat lunak (sama seperti FEA" sebagai bekal masuk; tanpa bekal itu, pengantar finite element di perangkat lunak (sama seperti FEA kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Sejarah singkat pemahaman tentang pengantar finite element di perangkat lunak (sama seperti FEA", yang memakai pokok ini sebagai langkah awal pengerjaannya. Dalam susunan cabang Konversi Energi dan Termofluida, subbab ini menempati simpul yang menghubungkan sejarah perkembangan pemahaman tentang pengantar finite element di perangkat lunak (sama seperti FEA dengan pakem korelasi Dittus-Boelter untuk aliran turbulen dalam pipa; menguasainya membuat pakem-pakem tetangga dalam bab ini terbaca sebagai satu kesatuan.</p>
+  <p>Diperluas ke persamaan Poisson (Subbab D) dan solusi iteratif Gauss-Seidel/SOR (Bab 7).</p>
 
   <h4>Kesalahan umum</h4>
-  <p>Pada pengantar finite element di perangkat lunak (sama seperti FEA, kekeliruan khas pembaca adalah tertukar antara pengantar finite element di perangkat lunak (sama seperti FEA dan pokok tetangga dalam bab yang sama, serta lalai menuliskan satuan atau tanda pada hasil antara. Karena itu subbab ini meletakkan dua pengerjaan berdampingan — yang keliru dan yang benar — dan meminta pembaca menemukan baris pertama yang menyimpang sebelum membaca perbaikannya.</p>
+  <ul>
+    <li>Tertukar indeks baris-kolom antara sumbu-$y$ (j) dan sumbu-$x$ (i) saat mengisi matriks batas.</li>
+    <li>Menganggap nilai temperatur maksimum boleh muncul di interior pada persamaan Laplace (melanggar prinsip maksimum harmonik).</li>
+  </ul>
 
   </details>
 
   <details>
-  <summary><h3>E. Sejarah singkat pemahaman tentang pengantar finite element di perangkat lunak (sama seperti FEA</h3></summary>
+  <summary><h3>D. Persamaan Poisson 2-D dengan Pembangkitan Kalor</h3></summary>
 
   <p><strong>Brief:</strong></p>
 
   <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan pengantar finite element di perangkat lunak (sama seperti FEA secara tepat dalam rangkaian sejarah perkembangan pemahaman tentang pengantar finite element di perangkat lunak (sama seperti FEA. Pada akhir subbab, pembaca sanggup membedakan pengantar finite element di perangkat lunak (sama seperti FEA dari pokok tetangga dalam bab yang sama dan memilih pendekatan yang tepat untuk masing-masing di dalam sejarah perkembangan pemahaman tentang pengantar finite element di perangkat lunak (sama seperti FEA.</p>
+  <p>Memperluas molekul lima titik Laplace untuk memasukkan sumber panas volumetrik $\dot{q}$ pada pelat 2-D tunak.</p>
 
   <h4>Poin bahasan</h4>
   <ul>
-    <li>Pokok sejarah singkat pemahaman tentang pengantar finite element di perangkat lunak (sama seperti FEA dalam sejarah perkembangan pemahaman tentang pengantar finite element di perangkat lunak (sama seperti FEA</li>
-    <li>Kerangka: faktor pengotoran menurunkan kinerja penukar kalor berjalan; dimensi hitung terkait: Fourier: q = -k A dT/dx pada konduksi tunak</li>
-    <li>Fokus bahasan: bagian pembentuknya beserta hubungan antarunsur</li>
+    <li>Bentuk aljabar node interior dengan $\dot{q}$ konstan atau fungsi posisi $\dot{q}(x,y)$. Sumber: Özişik et al. (2017), Bab 5.</li>
+    <li>Pendekatan neraca energi pada sel seluas $\Delta x \Delta y$ per satuan kedalaman untuk memudahkan generalisasi batas. Sumber: Bergman et al. (2018), Bab 4.</li>
   </ul>
 
   <h4>Definisi &amp; notasi</h4>
-  <p>Pengertian pokok yang dikunci di subbab ini ialah pengantar finite element di perangkat lunak (sama seperti FEA, dibaca persis dalam pakem kelompok Perpindahan Kalor dan Massa: LMTD lawan metode NTU-effectiveness pada penukar kalor. Unsur istilah yang menyusunnya (pengantar finite element di perangkat lunak (sama seperti FEA) diurai lebih dulu, sebab kekeliruan pada sejarah perkembangan pemahaman tentang pengantar finite element di perangkat lunak (sama seperti FEA umumnya berawal dari istilah yang tertukar. Setiap lambang diperkenalkan bersama nama besaran dan satuannya, lalu dipertahankan maknanya sampai bab berakhir.</p>
+  <p>$\Delta x = \Delta y$ menghasilkan suku sumber $\dot{q}\,\Delta x^2/k$ ($\mathrm{K}$).</p>
 
   <h4>Rumus &amp; prosedur</h4>
-  <p>Rumus tumpuan subbab ini adalah pakem kelompok berikut: korelasi Dittus-Boelter untuk aliran turbulen dalam pipa. Hubungan itu dipakai hanya setelah syarat pada data terpenuhi, bukan dihafal lepas dari konteks pengantar finite element di perangkat lunak (sama seperti FEA.</p>
   <ul>
-    <li>Catat besaran yang diketahui dan yang ditanyakan pada pengantar finite element di perangkat lunak (sama seperti FEA, lengkap dengan satuan dan tandanya.</li>
-    <li>Tentukan kaidah dari pakem di atas yang syaratnya cocok dengan data; bila syaratnya tidak terpenuhi, kembali ke definisi pada label sebelumnya.</li>
-    <li>Ganti nilai ke dalam rumus selangkah demi selangkah — satu baris untuk satu operasi — supaya titik kekeliruan mudah dilacak.</li>
-    <li>Periksa hasil dengan taksiran kasar dan dengan memasukkannya kembali ke hubungan awal; hasil baru diterima bila kedua pemeriksaan itu lolos.</li>
+    <li>Persamaan Poisson diskret ($\Delta x = \Delta y$): $T_{i+1,j} + T_{i-1,j} + T_{i,j+1} + T_{i,j-1} - 4T_{i,j} + \frac{\dot{q}\,\Delta x^2}{k} = 0$.</li>
+    <li>Bentuk iteratif Gauss-Seidel: $T_{i,j} = \frac{1}{4}\left(T_{i+1,j} + T_{i-1,j} + T_{i,j+1} + T_{i,j-1} + \frac{\dot{q}\,\Delta x^2}{k}\right)$.</li>
   </ul>
 
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh yang dikerjakan sampai tuntas memakai sebuah soal terstruktur tentang sejarah perkembangan pemahaman tentang pengantar finite element di perangkat lunak (sama seperti FEA yang memuat pengantar finite element di perangkat lunak (sama seperti FEA: diketahui dan ditanyakan ditulis lebih dulu, pakem sirip memperluas luas; efisiensinya di bawah 100% diterapkan pada pengantar finite element di perangkat lunak (sama seperti FEA baris demi baris disertai alasan tiap langkah, dan hasil akhirnya ditafsirkan kembali ke bunyi soal — tidak berhenti pada angka.</p>
   <ul>
-    <li>Soal tiruan: kerjakan kembali contoh dengan data pada pengantar finite element di perangkat lunak (sama seperti FEA diganti; selesaikan sebelum membuka pembahasan.</li>
-    <li>Soal ubahan: tukar besaran yang ditanyakan pada pengantar finite element di perangkat lunak (sama seperti FEA, lalu tunjukkan langkah mana yang berubah karenanya.</li>
-    <li>Soal penalaran: periksa pengerjaan teman yang disediakan di subbab ini, temukan baris pertamanya yang keliru, dan perbaiki dengan alasan tertulis.</li>
+    <li>Contoh: menghitung pergeseran temperatur node pusat pelat jika dibangkitkan kalor merata $\dot{q}=5\times 10^4\ \mathrm{W/m^3}$ dengan $k=10\ \mathrm{W/(m\cdot K)}$ dan $\Delta x = 0{,}05\ \mathrm{m}$ ($\dot{q}\Delta x^2/k = 12{,}5\ \mathrm{K}$).</li>
+    <li>Latihan: modifikasi persamaan node jika pembangkitan panas hanya aktif di setengah area kiri pelat.</li>
   </ul>
 
   <h4>Batas Cakupan</h4>
-  <p>Di sini sejarah perkembangan pemahaman tentang pengantar finite element di perangkat lunak (sama seperti FEA dibatasi pada pokok judul subbab ini saja. Ruang subbab sebelumnya ("Penerapan pengantar finite element di perangkat lunak (sama seperti FEA pada kasus nyata") dan subbab berikutnya ("Perbandingan dengan pendekatan lain dalam pengantar finite element di perangkat lunak (sama seperti FEA") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
+  <p>Sumber panas nonlinear bergantung suhu $\dot{q}(T)$ dibahas melalui linearisasi pada Bab 9.</p>
 
   <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Penerapan pengantar finite element di perangkat lunak (sama seperti FEA pada kasus nyata" sebagai bekal masuk; tanpa bekal itu, pengantar finite element di perangkat lunak (sama seperti FEA kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Perbandingan dengan pendekatan lain dalam pengantar finite element di perangkat lunak (sama seperti FEA", yang memakai pokok ini sebagai langkah awal pengerjaannya. Pada peta cabang Konversi Energi dan Termofluida, pokok ini bertumpu pada pakem faktor pengotoran menurunkan kinerja penukar kalor berjalan dan menjadi prasyarat membaca pakem lain dalam bab yang sama.</p>
+  <p>Menyiapkan perlakuan node batas dengan pembangkitan kalor pada Bab 5.</p>
+
+  <h4>Kesalahan umum</h4>
+  <ul>
+    <li>Lupa membagi suku sumber dengan $4$ saat menulis ulang rumus iteratif eksplisit $T_{i,j}$.</li>
+    <li>Salah satuan ketika mengonversi daya total $P$ ($\mathrm{W}$) menjadi $\dot{q}$ ($\mathrm{W/m^3}$) untuk pelat setebal $w$.</li>
+  </ul>
 
   </details>
 
   <details>
-  <summary><h3>F. Perbandingan dengan pendekatan lain dalam pengantar finite element di perangkat lunak (sama seperti FEA</h3></summary>
+  <summary><h3>E. Perhitungan Laju Kalor dan Fluks Lokal dari Medan Temperatur</h3></summary>
 
   <p><strong>Brief:</strong></p>
 
   <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan pengantar finite element di perangkat lunak (sama seperti FEA secara tepat dalam rangkaian sejarah perkembangan pemahaman tentang pengantar finite element di perangkat lunak (sama seperti FEA. Keberhasilan subbab ini tampak ketika pembaca mengerjakan ulang pokok pengantar finite element di perangkat lunak (sama seperti FEA tanpa membuka contoh dan mampu menyebutkan syarat yang membuat pengerjaannya sah.</p>
+  <p>Menghitung fluks kalor lokal dan laju perpindahan kalor total dari distribusi temperatur diskret yang telah diperoleh.</p>
 
   <h4>Poin bahasan</h4>
   <ul>
-    <li>Pokok perbandingan dengan pendekatan lain dalam pengantar finite element di perangkat lunak (sama seperti FEA dalam sejarah perkembangan pemahaman tentang pengantar finite element di perangkat lunak (sama seperti FEA</li>
-    <li>Kerangka: faktor pengotoran menurunkan kinerja penukar kalor berjalan; dimensi hitung terkait: LMTD lawan metode NTU-effectiveness pada penukar kalor</li>
-    <li>Fokus bahasan: batas penggunaannya di luar konteks bab ini</li>
+    <li>Hukum Fourier diskret untuk fluks di antara dua node dan di permukaan batas. Sumber: Bergman et al. (2018), Bab 4.</li>
+    <li>Aturan trapesium untuk mengintegrasikan fluks sepanjang batas domain menjadi laju kalor per satuan panjang $Q/L$ ($\mathrm{W/m}$). Sumber: Çengel &amp; Ghajar (2020), Bab 5.</li>
   </ul>
 
   <h4>Definisi &amp; notasi</h4>
-  <p>Pengertian pokok yang dikunci di subbab ini ialah pengantar finite element di perangkat lunak (sama seperti FEA, dibaca persis dalam pakem kelompok Perpindahan Kalor dan Massa: Fourier: q = -k A dT/dx pada konduksi tunak. Pembaca dikenalkan pada kosakata pokoknya — pengantar finite element di perangkat lunak (sama seperti FEA — beserta notasi penulisannya sebelum masuk ke pengerjaan. Bila satu lambang muncul dalam dua konteks di sejarah perkembangan pemahaman tentang pengantar finite element di perangkat lunak (sama seperti FEA, perbedaannya ditandai secara eksplisit agar tidak terbawa keliru ke subbab berikutnya.</p>
+  <p>$q''_x, q''_y$ adalah komponen fluks kalor ($\mathrm{W/m^2}$); $Q'$ adalah laju kalor per satuan kedalaman ($\mathrm{W/m}$).</p>
 
   <h4>Rumus &amp; prosedur</h4>
-  <p>Rumus tumpuan subbab ini adalah pakem kelompok berikut: sirip memperluas luas; efisiensinya di bawah 100%. Hubungan itu dipakai hanya setelah syarat pada data terpenuhi, bukan dihafal lepas dari konteks pengantar finite element di perangkat lunak (sama seperti FEA.</p>
   <ul>
-    <li>Catat besaran yang diketahui dan yang ditanyakan pada pengantar finite element di perangkat lunak (sama seperti FEA, lengkap dengan satuan dan tandanya.</li>
-    <li>Tentukan kaidah dari pakem di atas yang syaratnya cocok dengan data; bila syaratnya tidak terpenuhi, kembali ke definisi pada label sebelumnya.</li>
-    <li>Ganti nilai ke dalam rumus selangkah demi selangkah — satu baris untuk satu operasi — supaya titik kekeliruan mudah dilacak.</li>
-    <li>Periksa hasil dengan taksiran kasar dan dengan memasukkannya kembali ke hubungan awal; hasil baru diterima bila kedua pemeriksaan itu lolos.</li>
+    <li>Fluks segmen batas kiri: $q''_{x,0} \approx -k \frac{T_{1,j} - T_{0,j}}{\Delta x}$ (atau gunakan beda satu-sisi orde dua untuk akurasi lebih tinggi).</li>
+    <li>Total laju kalor sepanjang sisi batas: $Q' = \sum_{j} q''_j\,\Delta y_j$ dengan bobot $\Delta y/2$ pada node sudut.</li>
   </ul>
 
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh yang dikerjakan sampai tuntas memakai sebuah soal terstruktur tentang sejarah perkembangan pemahaman tentang pengantar finite element di perangkat lunak (sama seperti FEA yang memuat pengantar finite element di perangkat lunak (sama seperti FEA: diketahui dan ditanyakan ditulis lebih dulu, pakem Nusselt Nu = h L/k; Nu = 1 berarti konduksi murni diterapkan pada pengantar finite element di perangkat lunak (sama seperti FEA baris demi baris disertai alasan tiap langkah, dan hasil akhirnya ditafsirkan kembali ke bunyi soal — tidak berhenti pada angka.</p>
   <ul>
-    <li>Soal tiruan: kerjakan kembali contoh dengan data pada pengantar finite element di perangkat lunak (sama seperti FEA diganti; selesaikan sebelum membuka pembahasan.</li>
-    <li>Soal ubahan: tukar besaran yang ditanyakan pada pengantar finite element di perangkat lunak (sama seperti FEA, lalu tunjukkan langkah mana yang berubah karenanya.</li>
-    <li>Soal penalaran: periksa pengerjaan teman yang disediakan di subbab ini, temukan baris pertamanya yang keliru, dan perbaiki dengan alasan tertulis.</li>
+    <li>Contoh: menghitung laju kalor keluar pada sisi atas, kiri, kanan, dan bawah pelat $5\times 5$ pada Subbab C dan memeriksa bahwa $Q'_{\mathrm{masuk}}$ mendekati $Q'_{\mathrm{keluar}}$ (keseimbangan energi).</li>
+    <li>Latihan: bandingkan hasil laju kalor batas atas menggunakan beda maju orde satu versus beda maju orde dua.</li>
   </ul>
 
   <h4>Batas Cakupan</h4>
-  <p>Di sini sejarah perkembangan pemahaman tentang pengantar finite element di perangkat lunak (sama seperti FEA dibatasi pada pokok judul subbab ini saja. Ruang subbab sebelumnya ("Sejarah singkat pemahaman tentang pengantar finite element di perangkat lunak (sama seperti FEA") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
+  <p>Hanya berlaku untuk pasca-pemrosesan medan temperatur tunak 2-D.</p>
 
   <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Sejarah singkat pemahaman tentang pengantar finite element di perangkat lunak (sama seperti FEA" sebagai bekal masuk; tanpa bekal itu, pengantar finite element di perangkat lunak (sama seperti FEA kehilangan titik berangkatnya. Sebagai subbab penutup bab, pokok ini merangkum bekal sejarah perkembangan pemahaman tentang pengantar finite element di perangkat lunak (sama seperti FEA untuk dipakai pada bab berikutnya, "Contoh penerapan gagasan keterbatasan perangkat lunak". Pada peta cabang Konversi Energi dan Termofluida, pokok ini bertumpu pada pakem radiasi mengikuti Stefan-Boltzmann epsilon sigma A T^4 dan menjadi prasyarat membaca pakem lain dalam bab yang sama.</p>
+  <p>Alat utama verifikasi neraca energi global pada Bab 14 dan Bab 16.</p>
+
+  <h4>Kesalahan umum</h4>
+  <ul>
+    <li>Memberi bobot penuh $\Delta y$ pada node sudut alih-alih $\Delta y/2$ saat menghitung integral kalor.</li>
+    <li>Mengabaikan uji keseimbangan energi total ($Q'_{\mathrm{masuk}} \approx Q'_{\mathrm{keluar}}$) setelah solusi konvergen.</li>
+  </ul>
 
   </details>
 
 </details>
 
 <details>
-<summary><h2>Bab 5: Contoh penerapan gagasan keterbatasan perangkat lunak</h2></summary>
+<summary><h2>Bab 5: Perlakuan Node Batas: Dirichlet, Neumann, Robin, dan Sudut</h2></summary>
 
-<p><em>Konteks bab:</em> Bab ini merupakan satu rangkaian bahasan dalam buku "Angka untuk Panas: Metode Numerik Konduksi Pengantar" (Bidang Teknik Mesin, cabang Konversi Energi dan Termofluida, kelompok Perpindahan Kalor dan Massa). Isi bab bergerak melalui pengertian keterbatasan perangkat lunak dan kedudukannya dalam bab ini; Besaran penentu dan hubungan dasar keterbatasan perangkat lunak; Bukti, data, dan contoh pendukung keterbatasan perangkat lunak; Salah tafsir yang lazim mengenai keterbatasan perangkat lunak. Uraian lengkapnya mengikuti Batas Cakupan buku yang tertulis pada awal berkas, dengan contoh penerapan gagasan keterbatasan perangkat lunak sebagai benang merah bahasannya.</p>
+<p><strong>Catatan:</strong> Bab ini menyajikan metode neraca energi dan titik bayangan untuk menurunkan persamaan node di seluruh jenis batas domain konduksi 2-D tanpa kehilangan sifat konservasi.</p>
 
   <details>
-  <summary><h3>A. Pengertian keterbatasan perangkat lunak dan kedudukannya dalam bab ini</h3></summary>
+  <summary><h3>A. Kondisi Batas Dirichlet (Temperatur Diketahui)</h3></summary>
 
   <p><strong>Brief:</strong></p>
 
   <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan keterbatasan perangkat lunak secara tepat dalam rangkaian contoh penerapan gagasan keterbatasan perangkat lunak. Pada akhir subbab, pembaca sanggup membedakan keterbatasan perangkat lunak dari pokok tetangga dalam bab yang sama dan memilih pendekatan yang tepat untuk masing-masing di dalam contoh penerapan gagasan keterbatasan perangkat lunak.</p>
+  <p>Memasukkan batas isotermal secara akurat ke dalam matriks sistem linear tanpa mengubah simetri sistem persamaan.</p>
 
   <h4>Poin bahasan</h4>
   <ul>
-    <li>Pokok pengertian keterbatasan perangkat lunak dalam contoh penerapan gagasan keterbatasan perangkat lunak</li>
-    <li>Pokok kedudukannya dalam bab ini pada subbab ini</li>
-    <li>Kerangka: radiasi mengikuti Stefan-Boltzmann epsilon sigma A T^4; kerangka kerja terkait: sirip memperluas luas; efisiensinya di bawah 100%</li>
-    <li>Fokus bahasan: pengertian dan kedudukan pokok ini dalam babnya</li>
+    <li>Definisi batas jenis pertama (Dirichlet): $T(x_s, y_s) = T_s$. Sumber: Özişik et al. (2017), Bab 2.</li>
+    <li>Teknik eliminasi ke ruas kanan $\{b\}$ versus teknik modifikasi baris identitas matriks. Sumber: Bergman et al. (2018), Bab 4.</li>
   </ul>
 
   <h4>Definisi &amp; notasi</h4>
-  <p>Pengertian pokok yang dikunci di subbab ini ialah keterbatasan perangkat lunak, dibaca persis dalam pakem kelompok Perpindahan Kalor dan Massa: Fourier: q = -k A dT/dx pada konduksi tunak. Pembaca dikenalkan pada kosakata pokoknya — keterbatasan perangkat lunak — beserta notasi penulisannya sebelum masuk ke pengerjaan. Bila satu lambang muncul dalam dua konteks di contoh penerapan gagasan keterbatasan perangkat lunak, perbedaannya ditandai secara eksplisit agar tidak terbawa keliru ke subbab berikutnya.</p>
+  <p>$T_s$ temperatur permukaan yang ditetapkan ($\mathrm{K}$ atau $^\circ\mathrm{C}$).</p>
 
   <h4>Rumus &amp; prosedur</h4>
-  <p>Rumus tumpuan subbab ini adalah pakem kelompok berikut: radiasi mengikuti Stefan-Boltzmann epsilon sigma A T^4. Hubungan itu dipakai hanya setelah syarat pada data terpenuhi, bukan dihafal lepas dari konteks keterbatasan perangkat lunak.</p>
   <ul>
-    <li>Catat besaran yang diketahui dan yang ditanyakan pada keterbatasan perangkat lunak, lengkap dengan satuan dan tandanya.</li>
-    <li>Tentukan kaidah dari pakem di atas yang syaratnya cocok dengan data; bila syaratnya tidak terpenuhi, kembali ke definisi pada label sebelumnya.</li>
-    <li>Ganti nilai ke dalam rumus selangkah demi selangkah — satu baris untuk satu operasi — supaya titik kekeliruan mudah dilacak.</li>
-    <li>Periksa hasil dengan taksiran kasar dan dengan memasukkannya kembali ke hubungan awal; hasil baru diterima bila kedua pemeriksaan itu lolos.</li>
+    <li>Eliminasi untuk node interior tetangga batas kiri ($T_{0,j}=T_s$): $-4T_{1,j} + T_{2,j} + T_{1,j+1} + T_{1,j-1} = -T_s$.</li>
+    <li>Keuntungan eliminasi: mempertahankan matriks koefisien tetap simetris dan definit positif.</li>
   </ul>
 
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh yang dikerjakan sampai tuntas memakai sebuah soal terstruktur tentang contoh penerapan gagasan keterbatasan perangkat lunak yang memuat keterbatasan perangkat lunak: diketahui dan ditanyakan ditulis lebih dulu, pakem korelasi Dittus-Boelter untuk aliran turbulen dalam pipa diterapkan pada keterbatasan perangkat lunak baris demi baris disertai alasan tiap langkah, dan hasil akhirnya ditafsirkan kembali ke bunyi soal — tidak berhenti pada angka.</p>
   <ul>
-    <li>Soal tiruan: kerjakan kembali contoh dengan data pada keterbatasan perangkat lunak diganti; selesaikan sebelum membuka pembahasan.</li>
-    <li>Soal ubahan: tukar besaran yang ditanyakan pada keterbatasan perangkat lunak, lalu tunjukkan langkah mana yang berubah karenanya.</li>
-    <li>Soal penalaran: periksa pengerjaan teman yang disediakan di subbab ini, temukan baris pertamanya yang keliru, dan perbaiki dengan alasan tertulis.</li>
+    <li>Contoh: menyusun vektor $\{b\}$ untuk 9 node interior pelat $5\times 5$ di mana sisi atas $T_s=200^\circ\mathrm{C}$ masuk dengan bobot $-200$ ke tiga node baris teratas.</li>
+    <li>Latihan: modifikasi baris matriks identitas jika node batas tetap dipertahankan sebagai variabel dalam vektor $\{T\}$.</li>
   </ul>
 
   <h4>Batas Cakupan</h4>
-  <p>Subbab ini hanya membahas pokok pada judulnya dalam contoh penerapan gagasan keterbatasan perangkat lunak. Ruang subbab berikutnya ("Besaran penentu dan hubungan dasar keterbatasan perangkat lunak") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
+  <p>Berlaku untuk batas isotermal tetap maupun fungsi posisi $T_s(x)$ yang diketahui.</p>
 
   <h4>Keterkaitan</h4>
-  <p>Sebagai subbab pembuka, keterbatasan perangkat lunak meletakkan bekal bagi seluruh rangkaian contoh penerapan gagasan keterbatasan perangkat lunak. Ke depan, hasilnya diteruskan ke "Besaran penentu dan hubungan dasar keterbatasan perangkat lunak", yang memakai pokok ini sebagai langkah awal pengerjaannya. Pada peta cabang Konversi Energi dan Termofluida, pokok ini bertumpu pada pakem LMTD lawan metode NTU-effectiveness pada penukar kalor dan menjadi prasyarat membaca pakem lain dalam bab yang sama.</p>
-
-  </details>
-
-  <details>
-  <summary><h3>B. Besaran penentu dan hubungan dasar keterbatasan perangkat lunak</h3></summary>
-
-  <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan keterbatasan perangkat lunak secara tepat dalam rangkaian contoh penerapan gagasan keterbatasan perangkat lunak. Tujuan ini terukur dari langkah tertulis yang lengkap pada soal setara mengenai keterbatasan perangkat lunak — bukan dari jawaban akhir yang ditebak tanpa alasan.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok besaran penentu dalam contoh penerapan gagasan keterbatasan perangkat lunak</li>
-    <li>Pokok hubungan dasar keterbatasan perangkat lunak pada subbab ini</li>
-    <li>Kerangka: radiasi mengikuti Stefan-Boltzmann epsilon sigma A T^4; kerangka kerja terkait: Fourier: q = -k A dT/dx pada konduksi tunak</li>
-    <li>Fokus bahasan: kesalahan tafsir yang paling sering muncul pada pokok ini</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Pengertian pokok yang dikunci di subbab ini ialah keterbatasan perangkat lunak, dibaca persis dalam pakem kelompok Perpindahan Kalor dan Massa: radiasi mengikuti Stefan-Boltzmann epsilon sigma A T^4. Unsur istilah yang menyusunnya (keterbatasan perangkat lunak) diurai lebih dulu, sebab kekeliruan pada contoh penerapan gagasan keterbatasan perangkat lunak umumnya berawal dari istilah yang tertukar. Setiap lambang diperkenalkan bersama nama besaran dan satuannya, lalu dipertahankan maknanya sampai bab berakhir.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Rumus tumpuan subbab ini adalah pakem kelompok berikut: faktor pengotoran menurunkan kinerja penukar kalor berjalan. Hubungan itu dipakai hanya setelah syarat pada data terpenuhi, bukan dihafal lepas dari konteks keterbatasan perangkat lunak.</p>
-  <ul>
-    <li>Catat besaran yang diketahui dan yang ditanyakan pada keterbatasan perangkat lunak, lengkap dengan satuan dan tandanya.</li>
-    <li>Tentukan kaidah dari pakem di atas yang syaratnya cocok dengan data; bila syaratnya tidak terpenuhi, kembali ke definisi pada label sebelumnya.</li>
-    <li>Ganti nilai ke dalam rumus selangkah demi selangkah — satu baris untuk satu operasi — supaya titik kekeliruan mudah dilacak.</li>
-    <li>Periksa hasil dengan taksiran kasar dan dengan memasukkannya kembali ke hubungan awal; hasil baru diterima bila kedua pemeriksaan itu lolos.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Contoh yang dikerjakan sampai tuntas memakai sebuah soal terstruktur tentang contoh penerapan gagasan keterbatasan perangkat lunak yang memuat keterbatasan perangkat lunak: diketahui dan ditanyakan ditulis lebih dulu, pakem korelasi Dittus-Boelter untuk aliran turbulen dalam pipa diterapkan pada keterbatasan perangkat lunak baris demi baris disertai alasan tiap langkah, dan hasil akhirnya ditafsirkan kembali ke bunyi soal — tidak berhenti pada angka.</p>
-  <ul>
-    <li>Soal tiruan: kerjakan kembali contoh dengan data pada keterbatasan perangkat lunak diganti; selesaikan sebelum membuka pembahasan.</li>
-    <li>Soal ubahan: tukar besaran yang ditanyakan pada keterbatasan perangkat lunak, lalu tunjukkan langkah mana yang berubah karenanya.</li>
-    <li>Soal penalaran: periksa pengerjaan teman yang disediakan di subbab ini, temukan baris pertamanya yang keliru, dan perbaiki dengan alasan tertulis.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Di sini contoh penerapan gagasan keterbatasan perangkat lunak dibatasi pada pokok judul subbab ini saja. Ruang subbab sebelumnya ("Pengertian keterbatasan perangkat lunak dan kedudukannya dalam bab ini") dan subbab berikutnya ("Bukti, data, dan contoh pendukung keterbatasan perangkat lunak") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Pengertian keterbatasan perangkat lunak dan kedudukannya dalam bab ini" sebagai bekal masuk; tanpa bekal itu, keterbatasan perangkat lunak kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Bukti, data, dan contoh pendukung keterbatasan perangkat lunak", yang memakai pokok ini sebagai langkah awal pengerjaannya. Pada peta cabang Konversi Energi dan Termofluida, pokok ini bertumpu pada pakem sirip memperluas luas; efisiensinya di bawah 100% dan menjadi prasyarat membaca pakem lain dalam bab yang sama.</p>
+  <p>Menjadi referensi perbandingan terhadap kondisi batas turunan pada Subbab B–E.</p>
 
   <h4>Kesalahan umum</h4>
-  <p>Kekeliruan yang paling sering muncul pada keterbatasan perangkat lunak ialah melompat ke hitungan sebelum memeriksa syarat kaidah yang dipakai (faktor pengotoran menurunkan kinerja penukar kalor berjalan); hasilnya tampak rapi padahal tidak berlaku. Subbab ini menandai titik periksa syarat itu secara eksplisit dan menampilkan satu pengerjaan keliru yang lalu diperbaiki baris demi baris.</p>
+  <ul>
+    <li>Lupa memindahkan konstanta $T_s$ yang sudah diketahui ke ruas kanan sehingga nilai $T_s$ ikut dihitung sebagai variabel nol.</li>
+    <li>Mengabaikan node sudut batas atas ketika menuliskan tetangga bagi node $(1,1)$.</li>
+  </ul>
 
   </details>
 
   <details>
-  <summary><h3>C. Bukti, data, dan contoh pendukung keterbatasan perangkat lunak</h3></summary>
+  <summary><h3>B. Kondisi Batas Neumann (Fluks Kalor dan Adiabatik)</h3></summary>
 
   <p><strong>Brief:</strong></p>
 
   <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan keterbatasan perangkat lunak secara tepat dalam rangkaian contoh penerapan gagasan keterbatasan perangkat lunak. Tujuan ini terukur dari langkah tertulis yang lengkap pada soal setara mengenai keterbatasan perangkat lunak — bukan dari jawaban akhir yang ditebak tanpa alasan.</p>
+  <p>Menurunkan persamaan node batas fluks konstan dan dinding terisolasi (adiabatik) menggunakan volume kontrol setengah sel.</p>
 
   <h4>Poin bahasan</h4>
   <ul>
-    <li>Pokok bukti dalam contoh penerapan gagasan keterbatasan perangkat lunak</li>
-    <li>Pokok data pada subbab ini</li>
-    <li>Pokok dan contoh pendukung keterbatasan perangkat lunak pada subbab ini</li>
-    <li>Kerangka: radiasi mengikuti Stefan-Boltzmann epsilon sigma A T^4; kerangka kerja terkait: Nusselt Nu = h L/k; Nu = 1 berarti konduksi murni</li>
-    <li>Fokus bahasan: penerapannya pada contoh dalam bab yang sama</li>
+    <li>Definisi batas jenis kedua (Neumann): $-k\,\partial T/\partial n = q''_s$. Sumber: Özişik et al. (2017), Bab 2.</li>
+    <li>Kasus khusus adiabatik/simetri: $q''_s = 0$. Sumber: Bergman et al. (2018), Bab 4.</li>
+    <li>Kesetaraan antara pendekatan neraca energi setengah sel dan metode node bayangan (<em>ghost node</em>).</li>
   </ul>
 
   <h4>Definisi &amp; notasi</h4>
-  <p>Definisi kerja yang dipakai sejak subbab ini: keterbatasan perangkat lunak dipahami mengikuti pakem kelompok Perpindahan Kalor dan Massa — Fourier: q = -k A dT/dx pada konduksi tunak. Pembaca dikenalkan pada kosakata pokoknya — keterbatasan perangkat lunak — beserta notasi penulisannya sebelum masuk ke pengerjaan. Bila satu lambang muncul dalam dua konteks di contoh penerapan gagasan keterbatasan perangkat lunak, perbedaannya ditandai secara eksplisit agar tidak terbawa keliru ke subbab berikutnya.</p>
+  <p>$q''_s$ adalah fluks kalor masuk ke permukaan ($\mathrm{W/m^2}$, positif bila panas masuk ke benda).</p>
 
   <h4>Rumus &amp; prosedur</h4>
-  <p>Prosedur pada keterbatasan perangkat lunak bertumpu pada pakem kelompok ini: Nusselt Nu = h L/k; Nu = 1 berarti konduksi murni. Setiap pemakaiannya ditulis sebagai urutan langkah yang dapat diperiksa ulang oleh pembaca lain.</p>
   <ul>
-    <li>Tulis ulang soal keterbatasan perangkat lunak dengan kalimat sendiri: apa datanya, apa yang dicari.</li>
-    <li>Periksa syarat berlakunya pakem pada data tersebut dan tuliskan alasan pemilihan kaidahnya di tepi pengerjaan.</li>
-    <li>Kerjakan substitusi tahap demi tahap tanpa melompat baris, jaga konsistensi satuan dan tanda pada setiap baris.</li>
-    <li>Tutup dengan uji balik: cocokkan hasil terhadap taksiran awal dan terhadap bunyi pertanyaan semula.</li>
+    <li>Neraca energi setengah sel (batas kiri rata, $\Delta x = \Delta y$): $2T_{1,j} + T_{0,j+1} + T_{0,j-1} - 4T_{0,j} + \frac{2q''_s\Delta x}{k} + \frac{\dot{q}\Delta x^2}{k} = 0$.</li>
+    <li>Kasus adiabatik ($q''_s=0, \dot{q}=0$): $T_{0,j} = \frac{1}{4}(2T_{1,j} + T_{0,j+1} + T_{0,j-1})$.</li>
   </ul>
 
   <h4>Contoh &amp; latihan</h4>
-  <p>Satu contoh penuh membuka subbab ini: dari situasi contoh penerapan gagasan keterbatasan perangkat lunak diambil kasus yang memuat keterbatasan perangkat lunak, lalu keterbatasan perangkat lunak dikerjakan mengikuti pakem radiasi mengikuti Stefan-Boltzmann epsilon sigma A T^4 sampai diperoleh hasil yang ditafsirkan maknanya dalam situasi tersebut.</p>
   <ul>
-    <li>Latihan meniru: selesaikan kasus sejajar dengan mengganti data keterbatasan perangkat lunak dari contoh, tanpa mengubah urutan langkahnya.</li>
-    <li>Latihan mengubah: susun ulang kasusnya sehingga keterbatasan perangkat lunak harus dimulai dari besaran yang berbeda, dan jelaskan penyesuaian langkahnya.</li>
-    <li>Latihan menilai: bandingkan dua pengerjaan yang sama-sama sampai ke jawaban; tentukan mana yang alasannya sah dan tulis dasar penilaiannya.</li>
+    <li>Contoh: menghitung suku batas untuk fluks masuk pemanas $q''_s = 2000\ \mathrm{W/m^2}$ pada dinding baja ($k=40\ \mathrm{W/(m\cdot K)}$, $\Delta x=0{,}01\ \mathrm{m}$): $2q''_s\Delta x/k = 1{,}0\ \mathrm{K}$.</li>
+    <li>Latihan: buktikan bahwa metode node bayangan $T_{-1,j} = T_{1,j} + 2q''_s\Delta x/k$ memberi persamaan identik dengan neraca energi.</li>
   </ul>
 
   <h4>Batas Cakupan</h4>
-  <p>Subbab ini hanya membahas pokok pada judulnya dalam contoh penerapan gagasan keterbatasan perangkat lunak. Ruang subbab sebelumnya ("Besaran penentu dan hubungan dasar keterbatasan perangkat lunak") dan subbab berikutnya ("Salah tafsir yang lazim mengenai keterbatasan perangkat lunak") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
+  <p>Bila seluruh batas domain berupa Neumann murni, masalah tunak memerlukan setidaknya satu nilai acuan agar solusi unik.</p>
 
   <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Besaran penentu dan hubungan dasar keterbatasan perangkat lunak" sebagai bekal masuk; tanpa bekal itu, keterbatasan perangkat lunak kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Salah tafsir yang lazim mengenai keterbatasan perangkat lunak", yang memakai pokok ini sebagai langkah awal pengerjaannya. Dalam susunan cabang Konversi Energi dan Termofluida, subbab ini menempati simpul yang menghubungkan contoh penerapan gagasan keterbatasan perangkat lunak dengan pakem LMTD lawan metode NTU-effectiveness pada penukar kalor; menguasainya membuat pakem-pakem tetangga dalam bab ini terbaca sebagai satu kesatuan.</p>
-
-  </details>
-
-  <details>
-  <summary><h3>D. Salah tafsir yang lazim mengenai keterbatasan perangkat lunak</h3></summary>
-
-  <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan keterbatasan perangkat lunak secara tepat dalam rangkaian contoh penerapan gagasan keterbatasan perangkat lunak. Keberhasilan subbab ini tampak ketika pembaca mengerjakan ulang pokok keterbatasan perangkat lunak tanpa membuka contoh dan mampu menyebutkan syarat yang membuat pengerjaannya sah.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok salah tafsir yang lazim mengenai keterbatasan perangkat lunak dalam contoh penerapan gagasan keterbatasan perangkat lunak</li>
-    <li>Kerangka: Nusselt Nu = h L/k; Nu = 1 berarti konduksi murni; kerangka kerja terkait: Fourier: q = -k A dT/dx pada konduksi tunak</li>
-    <li>Fokus bahasan: bagian pembentuknya beserta hubungan antarunsur</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Definisi kerja yang dipakai sejak subbab ini: keterbatasan perangkat lunak dipahami mengikuti pakem kelompok Perpindahan Kalor dan Massa — LMTD lawan metode NTU-effectiveness pada penukar kalor. Unsur istilah yang menyusunnya (keterbatasan perangkat lunak) diurai lebih dulu, sebab kekeliruan pada contoh penerapan gagasan keterbatasan perangkat lunak umumnya berawal dari istilah yang tertukar. Setiap lambang diperkenalkan bersama nama besaran dan satuannya, lalu dipertahankan maknanya sampai bab berakhir.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Prosedur pada keterbatasan perangkat lunak bertumpu pada pakem kelompok ini: Nusselt Nu = h L/k; Nu = 1 berarti konduksi murni. Setiap pemakaiannya ditulis sebagai urutan langkah yang dapat diperiksa ulang oleh pembaca lain.</p>
-  <ul>
-    <li>Tulis ulang soal keterbatasan perangkat lunak dengan kalimat sendiri: apa datanya, apa yang dicari.</li>
-    <li>Periksa syarat berlakunya pakem pada data tersebut dan tuliskan alasan pemilihan kaidahnya di tepi pengerjaan.</li>
-    <li>Kerjakan substitusi tahap demi tahap tanpa melompat baris, jaga konsistensi satuan dan tanda pada setiap baris.</li>
-    <li>Tutup dengan uji balik: cocokkan hasil terhadap taksiran awal dan terhadap bunyi pertanyaan semula.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Satu contoh penuh membuka subbab ini: dari situasi contoh penerapan gagasan keterbatasan perangkat lunak diambil kasus yang memuat keterbatasan perangkat lunak, lalu keterbatasan perangkat lunak dikerjakan mengikuti pakem Fourier: q = -k A dT/dx pada konduksi tunak sampai diperoleh hasil yang ditafsirkan maknanya dalam situasi tersebut.</p>
-  <ul>
-    <li>Latihan meniru: selesaikan kasus sejajar dengan mengganti data keterbatasan perangkat lunak dari contoh, tanpa mengubah urutan langkahnya.</li>
-    <li>Latihan mengubah: susun ulang kasusnya sehingga keterbatasan perangkat lunak harus dimulai dari besaran yang berbeda, dan jelaskan penyesuaian langkahnya.</li>
-    <li>Latihan menilai: bandingkan dua pengerjaan yang sama-sama sampai ke jawaban; tentukan mana yang alasannya sah dan tulis dasar penilaiannya.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Di sini contoh penerapan gagasan keterbatasan perangkat lunak dibatasi pada pokok judul subbab ini saja. Ruang subbab sebelumnya ("Bukti, data, dan contoh pendukung keterbatasan perangkat lunak") dan subbab berikutnya ("Sejarah singkat pemahaman tentang keterbatasan perangkat lunak") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Bukti, data, dan contoh pendukung keterbatasan perangkat lunak" sebagai bekal masuk; tanpa bekal itu, keterbatasan perangkat lunak kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Sejarah singkat pemahaman tentang keterbatasan perangkat lunak", yang memakai pokok ini sebagai langkah awal pengerjaannya. Dalam susunan cabang Konversi Energi dan Termofluida, subbab ini menempati simpul yang menghubungkan contoh penerapan gagasan keterbatasan perangkat lunak dengan pakem sirip memperluas luas; efisiensinya di bawah 100%; menguasainya membuat pakem-pakem tetangga dalam bab ini terbaca sebagai satu kesatuan.</p>
+  <p>Relevan untuk bidang simetri (Bab 3) dan permukaan pemanas elektrik (Bab 14).</p>
 
   <h4>Kesalahan umum</h4>
-  <p>Pada keterbatasan perangkat lunak, kekeliruan khas pembaca adalah tertukar antara keterbatasan perangkat lunak dan pokok tetangga dalam bab yang sama, serta lalai menuliskan satuan atau tanda pada hasil antara. Karena itu subbab ini meletakkan dua pengerjaan berdampingan — yang keliru dan yang benar — dan meminta pembaca menemukan baris pertama yang menyimpang sebelum membaca perbaikannya.</p>
+  <ul>
+    <li>Salah arah tanda $q''_s$ (menganggap panas masuk sebagai negatif pada persamaan neraca energi).</li>
+    <li>Lupa membagi luas perpindahan arah sejajar permukaan menjadi $\Delta x/2$ saat menurunkan persamaan setengah sel.</li>
+  </ul>
 
   </details>
 
   <details>
-  <summary><h3>E. Sejarah singkat pemahaman tentang keterbatasan perangkat lunak</h3></summary>
+  <summary><h3>C. Kondisi Batas Konveksi (Robin) pada Permukaan Datar</h3></summary>
 
   <p><strong>Brief:</strong></p>
 
   <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan keterbatasan perangkat lunak secara tepat dalam rangkaian contoh penerapan gagasan keterbatasan perangkat lunak. Tujuan ini terukur dari langkah tertulis yang lengkap pada soal setara mengenai keterbatasan perangkat lunak — bukan dari jawaban akhir yang ditebak tanpa alasan.</p>
+  <p>Menurunkan persamaan node permukaan konveksi dengan bilangan Biot mesh dan memeriksa pengaruhnya terhadap stabilitas diagonal.</p>
 
   <h4>Poin bahasan</h4>
   <ul>
-    <li>Pokok sejarah singkat pemahaman tentang keterbatasan perangkat lunak dalam contoh penerapan gagasan keterbatasan perangkat lunak</li>
-    <li>Kerangka: LMTD lawan metode NTU-effectiveness pada penukar kalor; kerangka kerja terkait: radiasi mengikuti Stefan-Boltzmann epsilon sigma A T^4</li>
-    <li>Fokus bahasan: butir yang diteruskan dari pokok ini ke subbab berikutnya</li>
+    <li>Definisi batas jenis ketiga (Robin/konveksi): $-k\,\partial T/\partial n = h(T_s - T_\infty)$. Sumber: Bergman et al. (2018), Bab 4.</li>
+    <li>Munculnya bilangan Biot mesh $\mathrm{Bi}_m = h\Delta x / k$ dalam koefisien node permukaan. Sumber: Çengel &amp; Ghajar (2020), Bab 5.</li>
   </ul>
 
   <h4>Definisi &amp; notasi</h4>
-  <p>Definisi kerja yang dipakai sejak subbab ini: keterbatasan perangkat lunak dipahami mengikuti pakem kelompok Perpindahan Kalor dan Massa — sirip memperluas luas; efisiensinya di bawah 100%. Pembaca dikenalkan pada kosakata pokoknya — keterbatasan perangkat lunak — beserta notasi penulisannya sebelum masuk ke pengerjaan. Bila satu lambang muncul dalam dua konteks di contoh penerapan gagasan keterbatasan perangkat lunak, perbedaannya ditandai secara eksplisit agar tidak terbawa keliru ke subbab berikutnya.</p>
+  <p>$h$ koefisien konveksi ($\mathrm{W/(m^2\cdot K)}$); $T_\infty$ temperatur fluida lingkungan ($^\circ\mathrm{C}$); $\mathrm{Bi}_m = \frac{h\Delta x}{k}$ tak berdimensi.</p>
 
   <h4>Rumus &amp; prosedur</h4>
-  <p>Prosedur pada keterbatasan perangkat lunak bertumpu pada pakem kelompok ini: Fourier: q = -k A dT/dx pada konduksi tunak. Setiap pemakaiannya ditulis sebagai urutan langkah yang dapat diperiksa ulang oleh pembaca lain.</p>
   <ul>
-    <li>Tulis ulang soal keterbatasan perangkat lunak dengan kalimat sendiri: apa datanya, apa yang dicari.</li>
-    <li>Periksa syarat berlakunya pakem pada data tersebut dan tuliskan alasan pemilihan kaidahnya di tepi pengerjaan.</li>
-    <li>Kerjakan substitusi tahap demi tahap tanpa melompat baris, jaga konsistensi satuan dan tanda pada setiap baris.</li>
-    <li>Tutup dengan uji balik: cocokkan hasil terhadap taksiran awal dan terhadap bunyi pertanyaan semula.</li>
+    <li>Persamaan node permukaan kiri datar ($\Delta x = \Delta y$): $2T_{1,j} + T_{0,j+1} + T_{0,j-1} + 2\,\mathrm{Bi}_m\,T_\infty - 2(2+\mathrm{Bi}_m)T_{0,j} = 0$ (tanpa $\dot{q}$).</li>
+    <li>Jika ada pembangkitan kalor $\dot{q}$, tambahkan $+\frac{\dot{q}\Delta x^2}{k}$ di sisi kiri persamaan.</li>
   </ul>
 
   <h4>Contoh &amp; latihan</h4>
-  <p>Satu contoh penuh membuka subbab ini: dari situasi contoh penerapan gagasan keterbatasan perangkat lunak diambil kasus yang memuat keterbatasan perangkat lunak, lalu keterbatasan perangkat lunak dikerjakan mengikuti pakem Nusselt Nu = h L/k; Nu = 1 berarti konduksi murni sampai diperoleh hasil yang ditafsirkan maknanya dalam situasi tersebut.</p>
   <ul>
-    <li>Latihan meniru: selesaikan kasus sejajar dengan mengganti data keterbatasan perangkat lunak dari contoh, tanpa mengubah urutan langkahnya.</li>
-    <li>Latihan mengubah: susun ulang kasusnya sehingga keterbatasan perangkat lunak harus dimulai dari besaran yang berbeda, dan jelaskan penyesuaian langkahnya.</li>
-    <li>Latihan menilai: bandingkan dua pengerjaan yang sama-sama sampai ke jawaban; tentukan mana yang alasannya sah dan tulis dasar penilaiannya.</li>
+    <li>Contoh: dinding baja ($k=45\ \mathrm{W/(m\cdot K)}$, $\Delta x=0{,}01\ \mathrm{m}$) terekspos konveksi $h=250\ \mathrm{W/(m^2\cdot K)}$ memberi $\mathrm{Bi}_m = 0{,}055556$.</li>
+    <li>Latihan: tunjukkan bahwa untuk $\mathrm{Bi}_m \to 0$ persamaan mereduksi ke batas adiabatik, dan untuk $\mathrm{Bi}_m \to \infty$ mereduksi ke Dirichlet $T_{0,j} \to T_\infty$.</li>
   </ul>
 
   <h4>Batas Cakupan</h4>
-  <p>Ruang lingkup subbab ini ialah pokok judulnya di dalam contoh penerapan gagasan keterbatasan perangkat lunak. Ruang subbab sebelumnya ("Salah tafsir yang lazim mengenai keterbatasan perangkat lunak") dan subbab berikutnya ("Sintesis sementara mengenai keterbatasan perangkat lunak") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
+  <p>Koefisien $h$ diasumsikan diketahui dan konstan sepanjang permukaan node.</p>
 
   <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Salah tafsir yang lazim mengenai keterbatasan perangkat lunak" sebagai bekal masuk; tanpa bekal itu, keterbatasan perangkat lunak kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Sintesis sementara mengenai keterbatasan perangkat lunak", yang memakai pokok ini sebagai langkah awal pengerjaannya. Dalam susunan cabang Konversi Energi dan Termofluida, subbab ini menempati simpul yang menghubungkan contoh penerapan gagasan keterbatasan perangkat lunak dengan pakem radiasi mengikuti Stefan-Boltzmann epsilon sigma A T^4; menguasainya membuat pakem-pakem tetangga dalam bab ini terbaca sebagai satu kesatuan.</p>
+  <p>Batas konveksi ini langsung muncul pula pada formulasi transien eksplisit Bab 10.</p>
+
+  <h4>Kesalahan umum</h4>
+  <ul>
+    <li>Lupa faktor $2$ di depan suku $\mathrm{Bi}_m\,T_\infty$ maupun di koefisien node pusat $2(2+\mathrm{Bi}_m)$.</li>
+    <li>Menggunakan bilangan Biot benda penuh $h L_c / k$ alih-alih Biot mesh $h\Delta x / k$.</li>
+  </ul>
 
   </details>
 
   <details>
-  <summary><h3>F. Sintesis sementara mengenai keterbatasan perangkat lunak</h3></summary>
+  <summary><h3>D. Node Sudut Eksterior dengan Konveksi Dua Sisi</h3></summary>
 
   <p><strong>Brief:</strong></p>
 
   <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan keterbatasan perangkat lunak secara tepat dalam rangkaian contoh penerapan gagasan keterbatasan perangkat lunak. Tujuan ini terukur dari langkah tertulis yang lengkap pada soal setara mengenai keterbatasan perangkat lunak — bukan dari jawaban akhir yang ditebak tanpa alasan.</p>
+  <p>Menurunkan persamaan neraca energi untuk volume kontrol seperempat sel pada sudut luar yang terpapar konveksi pada dua muka.</p>
 
   <h4>Poin bahasan</h4>
   <ul>
-    <li>Pokok sintesis sementara mengenai keterbatasan perangkat lunak dalam contoh penerapan gagasan keterbatasan perangkat lunak</li>
-    <li>Kerangka: Nusselt Nu = h L/k; Nu = 1 berarti konduksi murni; kerangka kerja terkait: radiasi mengikuti Stefan-Boltzmann epsilon sigma A T^4</li>
-    <li>Fokus bahasan: besaran penentu hasil pada pokok ini</li>
+    <li>Geometri seperempat sel: luas penampang konduksi setengah ($\Delta x/2$), luas konveksi dua sisi masing-masing $\Delta x/2$, dan volume pembangkitan panas seperempat ($\Delta x^2/4$). Sumber: Bergman et al. (2018), Bab 4.</li>
+    <li>Peningkatan sensitivitas temperatur sudut terhadap lingkungan dibanding permukaan datar. Sumber: Çengel &amp; Ghajar (2020), Bab 5.</li>
   </ul>
 
   <h4>Definisi &amp; notasi</h4>
-  <p>Subbab ini membuka dengan menegaskan arti keterbatasan perangkat lunak sebagaimana dirumuskan pakem kelompok Perpindahan Kalor dan Massa: radiasi mengikuti Stefan-Boltzmann epsilon sigma A T^4. Unsur istilah yang menyusunnya (keterbatasan perangkat lunak) diurai lebih dulu, sebab kekeliruan pada contoh penerapan gagasan keterbatasan perangkat lunak umumnya berawal dari istilah yang tertukar. Setiap lambang diperkenalkan bersama nama besaran dan satuannya, lalu dipertahankan maknanya sampai bab berakhir.</p>
+  <p>Node sudut $(0,0)$ memiliki dua tetangga konduksi dalam: $T_{1,0}$ dan $T_{0,1}$.</p>
 
   <h4>Rumus &amp; prosedur</h4>
-  <p>Kaidah hitung yang mengatur keterbatasan perangkat lunak diringkas oleh pakem kelompok berikut: sirip memperluas luas; efisiensinya di bawah 100%. Subbab ini menurunkan kaidah itu dari definisi, lalu memakainya dalam prosedur baku berikut.</p>
   <ul>
-    <li>Berangkat dari definisi keterbatasan perangkat lunak pada label sebelumnya, tuliskan hubungan yang menghubungkan besaran diketahui dengan yang ditanyakan.</li>
-    <li>Susun data ke bentuk yang diminta kaidah (samakan satuan, rapikan tanda, kelompokkan suku sejenis bila ada).</li>
-    <li>Jalankan prosedur baris demi baris; di setiap pergantian baris, sebutkan kaidah yang dipakai agar pengerjaan dapat diaudit.</li>
-    <li>Nilai hasil dengan dua cara: taksiran kewajaran dan pengerjaan balik dari jawaban menuju data awal.</li>
+    <li>Neraca energi sudut eksterior ($\Delta x = \Delta y$): $T_{1,0} + T_{0,1} + 2\,\mathrm{Bi}_m\,T_\infty - 2(1+\mathrm{Bi}_m)T_{0,0} + \frac{\dot{q}\Delta x^2}{2k} = 0$.</li>
+    <li>Bentuk eksplisit untuk Gauss-Seidel: $T_{0,0} = \frac{T_{1,0} + T_{0,1} + 2\,\mathrm{Bi}_m\,T_\infty + \dot{q}\Delta x^2/(2k)}{2(1+\mathrm{Bi}_m)}$.</li>
   </ul>
 
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh terpandu pada subbab ini menuntaskan satu kasus keterbatasan perangkat lunak dari awal sampai akhir: rumusan soal, penerapan pakem faktor pengotoran menurunkan kinerja penukar kalor berjalan pada keterbatasan perangkat lunak, sampai penafsiran hasil — setiap baris hitungan diberi keterangan kaidah yang sedang dipakai.</p>
   <ul>
-    <li>Kerjakan soal dengan pola contoh tetapi data keterbatasan perangkat lunak yang baru; kunci hanya memuat hasil akhir, jadi langkah harus ditulis lengkap.</li>
-    <li>Buat satu soal setara tentang keterbatasan perangkat lunak dari konteks bab ini, tukarkan dengan pembaca lain, dan nilai pengerjaannya memakai daftar periksa subbab ini.</li>
-    <li>Tutup subbab dengan satu soal campuran yang memadukan subbab ini dengan subbab sebelumnya dalam bab yang sama.</li>
+    <li>Contoh: menguji node sudut luar dengan $h=250\ \mathrm{W/(m^2\cdot K)}$, $k=45\ \mathrm{W/(m\cdot K)}$, $\Delta x=0{,}01\ \mathrm{m}$ ($\mathrm{Bi}_m = 0{,}055556$) dan memeriksa jumlah koefisien pembilang sama dengan penyebut.</li>
+    <li>Latihan: turunkan persamaan sudut eksterior bila satu sisi adiabatik dan satu sisi lain berkonveksi.</li>
   </ul>
 
   <h4>Batas Cakupan</h4>
-  <p>Ruang lingkup subbab ini ialah pokok judulnya di dalam contoh penerapan gagasan keterbatasan perangkat lunak. Ruang subbab sebelumnya ("Sejarah singkat pemahaman tentang keterbatasan perangkat lunak") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
+  <p>Berlaku untuk sudut siku $90^\circ$ pada grid persegi seragam.</p>
 
   <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Sejarah singkat pemahaman tentang keterbatasan perangkat lunak" sebagai bekal masuk; tanpa bekal itu, keterbatasan perangkat lunak kehilangan titik berangkatnya. Sebagai subbab penutup bab, pokok ini merangkum bekal contoh penerapan gagasan keterbatasan perangkat lunak untuk dipakai pada bab berikutnya, "Studi kasus: konvergensi dan stabilitas pada sistem nyata". Kedudukan subbab ini pada cabang Konversi Energi dan Termofluida ditopang oleh pakem Nusselt Nu = h L/k; Nu = 1 berarti konduksi murni; dari simpul itulah jalur belajar diteruskan ke pokok lain yang memakai hasil keterbatasan perangkat lunak sebagai bahan mentahnya.</p>
+  <p>Esensial dalam pemodelan sudut isolasi kotak atau saluran udara pada Bab 14.</p>
+
+  <h4>Kesalahan umum</h4>
+  <ul>
+    <li>Memakai volume penuh $\Delta x^2$ untuk suku sumber panas $\dot{q}$ pada sudut eksterior (seharusnya $\Delta x^2/4$ sebelum dikali $4/k$).</li>
+    <li>Salah menjumlahkan koefisien konveksi pada dua muka sudut.</li>
+  </ul>
+
+  </details>
+
+  <details>
+  <summary><h3>E. Node Sudut Interior (Re-entrant Corner)</h3></summary>
+
+  <p><strong>Brief:</strong></p>
+
+  <h4>Tujuan</h4>
+  <p>Menurunkan persamaan neraca energi untuk volume kontrol tiga-perempat sel pada sudut cekung dalam seperti sambungan berbentuk L.</p>
+
+  <h4>Poin bahasan</h4>
+  <ul>
+    <li>Geometri tiga-perempat sel: dua tetangga interior penuh ($\Delta x$) dan dua tetangga tepi setengah ($\Delta x/2$). Sumber: Bergman et al. (2018), Bab 4.</li>
+    <li>Konsentrasi fluks kalor di sudut tajam dalam menuntut ukuran mesh lebih halus di sekitarnya. Sumber: Özişik et al. (2017), Bab 5.</li>
+  </ul>
+
+  <h4>Definisi &amp; notasi</h4>
+  <p>Node sudut interior berbatasan dengan fluida konveksi pada dua muka setengah-panjang.</p>
+
+  <h4>Rumus &amp; prosedur</h4>
+  <ul>
+    <li>Neraca energi sudut interior ($\Delta x = \Delta y$): $2(T_{\mathrm{int},1} + T_{\mathrm{int},2}) + (T_{\mathrm{tepi},1} + T_{\mathrm{tepi},2}) + 2\,\mathrm{Bi}_m\,T_\infty - 2(3+\mathrm{Bi}_m)T_c + \frac{3\dot{q}\Delta x^2}{2k} = 0$.</li>
+    <li>Uji dominasi diagonal: $2+2+1+1+2\,\mathrm{Bi}_m = 2(3+\mathrm{Bi}_m)$ — tepat seimbang!</li>
+  </ul>
+
+  <h4>Contoh &amp; latihan</h4>
+  <ul>
+    <li>Contoh: memodelkan siku dalam cerobong atau dinding ruangan berbentuk L yang terpapar udara ruang bersuhu $T_\infty$ pada sisi dalam.</li>
+    <li>Latihan: modifikasi persamaan sudut interior apabila salah satu dinding cekung tersebut adiabatik.</li>
+  </ul>
+
+  <h4>Batas Cakupan</h4>
+  <p>Hanya berlaku untuk sudut dalam $270^\circ$ pada grid Kartesius terstruktur.</p>
+
+  <h4>Keterkaitan</h4>
+  <p>Melengkapi tabel persamaan batas pada desain isolasi 2-D Bab 14.</p>
+
+  <h4>Kesalahan umum</h4>
+  <ul>
+    <li>Menganggap node sudut dalam memiliki bobot konduksi sama untuk keempat tetangganya.</li>
+    <li>Mengabaikan singularitas fluks di sudut dalam saat mengevaluasi gradien lokal.</li>
+  </ul>
+
+  </details>
+
+  <details>
+  <summary><h3>F. Batas Radiasi Nonlinear dan Linearisasi Iteratif</h3></summary>
+
+  <p><strong>Brief:</strong></p>
+
+  <h4>Tujuan</h4>
+  <p>Menangani syarat batas radiasi Stefan-Boltzmann di permukaan luar menggunakan koefisien perpindahan kalor radiasi efektif iteratif.</p>
+
+  <h4>Poin bahasan</h4>
+  <ul>
+    <li>Bentuk nonlinear batas radiasi: $-k\,\partial T/\partial n = \varepsilon\sigma(T_s^4 - T_{\mathrm{sur}}^4)$. Sumber: Çengel &amp; Ghajar (2020), Bab 5.</li>
+    <li>Linearisasi semu menggunakan $h_{\mathrm{rad}}(T_s)$ agar tetap dapat diselesaikan bersama konveksi dalam matriks linear. Sumber: Patankar (1980), Bab 4.</li>
+  </ul>
+
+  <h4>Definisi &amp; notasi</h4>
+  <p>$\varepsilon$ emisivitas permukaan ($0 \le \varepsilon \le 1$); $\sigma = 5{,}670374\times 10^{-8}\ \mathrm{W/(m^2\cdot K^4)}$; $T_s, T_{\mathrm{sur}}$ wajib dalam $\mathrm{K}$.</p>
+
+  <h4>Rumus &amp; prosedur</h4>
+  <ul>
+    <li>Koefisien radiasi linearisasi: $h_{\mathrm{rad}} = \varepsilon\sigma(T_s + T_{\mathrm{sur}})(T_s^2 + T_{\mathrm{sur}}^2)$.</li>
+    <li>Koefisien total gabungan: $h_{\mathrm{tot}} = h_{\mathrm{konv}} + h_{\mathrm{rad}}$, sehingga $\mathrm{Bi}_{m,\mathrm{tot}} = h_{\mathrm{tot}}\Delta x / k$.</li>
+  </ul>
+
+  <h4>Contoh &amp; latihan</h4>
+  <ul>
+    <li>Contoh: permukaan logam teroksidasi ($\varepsilon=0{,}8$) pada $T_s=500\ \mathrm{K}$ terhadap lingkungan $T_{\mathrm{sur}}=300\ \mathrm{K}$ menghasilkan $h_{\mathrm{rad}} = 0{,}8\times 5{,}670374\times 10^{-8}\times 800\times 340000 = 12{,}34\ \mathrm{W/(m^2\cdot K)}$.</li>
+    <li>Latihan: rancang skema pembaruan terluar (<em>outer loop</em>) untuk memperbarui $h_{\mathrm{rad}}$ hingga perubahan $T_s$ antar iterasi $\lt 0{,}01\ \mathrm{K}$.</li>
+  </ul>
+
+  <h4>Batas Cakupan</h4>
+  <p>Mengasumsikan permukaan abu-abu difus dalam ruang tertutup besar (faktor pandang $F=1$).</p>
+
+  <h4>Keterkaitan</h4>
+  <p>Memperlihatkan teknik linearisasi sumber yang juga dibahas pada FVM Bab 9.</p>
+
+  <h4>Kesalahan umum</h4>
+  <ul>
+    <li>Memasukkan temperatur dalam Celsius ke dalam persamaan $T_s^4 - T_{\mathrm{sur}}^4$.</li>
+    <li>Melakukan satu kali evaluasi $h_{\mathrm{rad}}$ saja menggunakan tebakan awal yang meleset jauh tanpa iterasi ulang.</li>
+  </ul>
 
   </details>
 
 </details>
 
 <details>
-<summary><h2>Bab 6: Studi kasus: konvergensi dan stabilitas pada sistem nyata</h2></summary>
+<summary><h2>Bab 6: Sifat Aljabar Sistem Persamaan Linear Konduksi</h2></summary>
 
-<p><em>Konteks bab:</em> Bab ini merupakan satu rangkaian bahasan dalam buku "Angka untuk Panas: Metode Numerik Konduksi Pengantar" (Bidang Teknik Mesin, cabang Konversi Energi dan Termofluida, kelompok Perpindahan Kalor dan Massa). Isi bab bergerak melalui besaran penentu dan hubungan dasar konvergensi dan stabilitas; Bukti, data, dan contoh pendukung konvergensi dan stabilitas; Penerapan konvergensi dan stabilitas pada kasus nyata; Pertanyaan terbuka terkait konvergensi dan stabilitas. Uraian lengkapnya mengikuti Batas Cakupan buku yang tertulis pada awal berkas, dengan studi kasus: konvergensi dan stabilitas pada sistem nyata sebagai benang merah bahasannya.</p>
+<p><strong>Catatan:</strong> Bab ini menghubungkan persamaan diskret dengan sifat matriksnya (jarang, simetris, dominan diagonal) sebagai jaminan keberadaan dan kestabilan solusi numerik.</p>
 
   <details>
-  <summary><h3>A. Besaran penentu dan hubungan dasar konvergensi dan stabilitas</h3></summary>
+  <summary><h3>A. Sparsitas Matriks dan Efisiensi Memori</h3></summary>
 
   <p><strong>Brief:</strong></p>
 
   <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan konvergensi dan stabilitas secara tepat dalam rangkaian studi kasus: konvergensi dan stabilitas pada sistem nyata. Pada akhir subbab, pembaca sanggup membedakan konvergensi dari stabilitas dan memilih pendekatan yang tepat untuk masing-masing di dalam studi kasus: konvergensi dan stabilitas pada sistem nyata.</p>
+  <p>Menghitung kepadatan entri tak nol pada matriks beda hingga 2-D dan merencanakan struktur penyimpanan yang hemat memori.</p>
 
   <h4>Poin bahasan</h4>
   <ul>
-    <li>Pokok besaran penentu dalam studi kasus: konvergensi dan stabilitas pada sistem nyata</li>
-    <li>Pokok hubungan dasar konvergensi pada subbab ini</li>
-    <li>Pokok stabilitas pada subbab ini</li>
-    <li>Kerangka: faktor pengotoran menurunkan kinerja penukar kalor berjalan; kerangka kerja terkait: korelasi Dittus-Boelter untuk aliran turbulen dalam pipa</li>
-    <li>Fokus bahasan: butir yang diteruskan dari pokok ini ke subbab berikutnya</li>
+    <li>Pada stensil lima titik, setiap baris hanya memiliki paling banyak $5$ entri tak nol dari $M$ kolom. Sumber: Özişik et al. (2017), Bab 5.</li>
+    <li>Format penyimpanan jarang: CSR (<em>Compressed Sparse Row</em>) atau penyimpanan pita (<em>banded storage</em>). Sumber: Özişik et al. (2017), Bab 5.</li>
   </ul>
 
   <h4>Definisi &amp; notasi</h4>
-  <p>Subbab ini membuka dengan menegaskan arti konvergensi dan stabilitas sebagaimana dirumuskan pakem kelompok Perpindahan Kalor dan Massa: Fourier: q = -k A dT/dx pada konduksi tunak. Pembaca dikenalkan pada kosakata pokoknya — konvergensi; stabilitas — beserta notasi penulisannya sebelum masuk ke pengerjaan. Bila satu lambang muncul dalam dua konteks di studi kasus: konvergensi dan stabilitas pada sistem nyata, perbedaannya ditandai secara eksplisit agar tidak terbawa keliru ke subbab berikutnya.</p>
+  <p>Sparsitas $= 1 - \frac{\mathrm{nnz}}{M^2}$ dengan $\mathrm{nnz}$ jumlah elemen tak nol.</p>
 
   <h4>Rumus &amp; prosedur</h4>
-  <p>Kaidah hitung yang mengatur konvergensi dan stabilitas diringkas oleh pakem kelompok berikut: sirip memperluas luas; efisiensinya di bawah 100%. Subbab ini menurunkan kaidah itu dari definisi, lalu memakainya dalam prosedur baku berikut.</p>
   <ul>
-    <li>Berangkat dari definisi konvergensi dan stabilitas pada label sebelumnya, tuliskan hubungan yang menghubungkan besaran diketahui dengan yang ditanyakan.</li>
-    <li>Susun data ke bentuk yang diminta kaidah (samakan satuan, rapikan tanda, kelompokkan suku sejenis bila ada).</li>
-    <li>Jalankan prosedur baris demi baris; di setiap pergantian baris, sebutkan kaidah yang dipakai agar pengerjaan dapat diaudit.</li>
-    <li>Nilai hasil dengan dua cara: taksiran kewajaran dan pengerjaan balik dari jawaban menuju data awal.</li>
+    <li>Untuk grid interior $n \times n$ ($M = n^2$): $\mathrm{nnz} \le 5n^2 - 4n$.</li>
+    <li>Rasio penyimpanan jarang dibanding padat: $\approx \frac{5}{n^2}$.</li>
   </ul>
 
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh terpandu pada subbab ini menuntaskan satu kasus konvergensi dari awal sampai akhir: rumusan soal, penerapan pakem faktor pengotoran menurunkan kinerja penukar kalor berjalan pada konvergensi dan stabilitas, sampai penafsiran hasil — setiap baris hitungan diberi keterangan kaidah yang sedang dipakai.</p>
   <ul>
-    <li>Kerjakan soal dengan pola contoh tetapi data konvergensi yang baru; kunci hanya memuat hasil akhir, jadi langkah harus ditulis lengkap.</li>
-    <li>Buat satu soal setara tentang konvergensi dan stabilitas dari konteks bab ini, tukarkan dengan pembaca lain, dan nilai pengerjaannya memakai daftar periksa subbab ini.</li>
-    <li>Tutup subbab dengan satu soal campuran yang memadukan subbab ini dengan subbab sebelumnya dalam bab yang sama.</li>
+    <li>Contoh: untuk $n=100$ ($M=10{,}000$), matriks padat membutuhkan $800\ \mathrm{MB}$ (<em>float64</em>), sedangkan format jarang 5-diagonal hanya membutuhkan kurang dari $1\ \mathrm{MB}$.</li>
+    <li>Latihan: hitung jumlah elemen tak nol eksak untuk pelat $5\times 5$ (9 node interior).</li>
   </ul>
 
   <h4>Batas Cakupan</h4>
-  <p>Ruang lingkup subbab ini ialah pokok judulnya di dalam studi kasus: konvergensi dan stabilitas pada sistem nyata. Ruang subbab berikutnya ("Bukti, data, dan contoh pendukung konvergensi dan stabilitas") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
+  <p>Hanya membahas estimasi memori dasar untuk kode riset/rekayasa skala kecil–menengah.</p>
 
   <h4>Keterkaitan</h4>
-  <p>Sebagai subbab pembuka, konvergensi dan stabilitas meletakkan bekal bagi seluruh rangkaian studi kasus: konvergensi dan stabilitas pada sistem nyata. Ke depan, hasilnya diteruskan ke "Bukti, data, dan contoh pendukung konvergensi dan stabilitas", yang memakai pokok ini sebagai langkah awal pengerjaannya. Kedudukan subbab ini pada cabang Konversi Energi dan Termofluida ditopang oleh pakem LMTD lawan metode NTU-effectiveness pada penukar kalor; dari simpul itulah jalur belajar diteruskan ke pokok lain yang memakai hasil konvergensi dan stabilitas sebagai bahan mentahnya.</p>
+  <p>Menjadi alasan pemilihan metode iteratif (Bab 7) dibanding inversi matriks penuh.</p>
 
   <h4>Kesalahan umum</h4>
-  <p>Notasi pada konvergensi dan stabilitas rawan disalahbaca ketika lambang yang sama dipakai untuk dua makna berbeda saat konteksnya bergeser di dalam studi kasus: konvergensi dan stabilitas pada sistem nyata. Subbab ini menegaskan kembali arti tiap lambang saat pertama muncul, menekankan pakem sirip memperluas luas; efisiensinya di bawah 100%, dan menutup dengan daftar kekeliruan tulis yang wajib dihindari pembaca.</p>
+  <ul>
+    <li>Menghitung inversi eksplisit $[A]^{-1}$ untuk sistem besar alih-alih menyelesaikan $[A]\{T\}=\{b\}$.</li>
+    <li>Mengabaikan batas RAM saat memperhalus mesh 2-D/3-D secara agresif.</li>
+  </ul>
 
   </details>
 
   <details>
-  <summary><h3>B. Bukti, data, dan contoh pendukung konvergensi dan stabilitas</h3></summary>
+  <summary><h3>B. Dominasi Diagonal dan Syarat Cukup Konvergensi</h3></summary>
 
   <p><strong>Brief:</strong></p>
 
   <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan konvergensi dan stabilitas secara tepat dalam rangkaian studi kasus: konvergensi dan stabilitas pada sistem nyata. Pada akhir subbab, pembaca sanggup membedakan konvergensi dari stabilitas dan memilih pendekatan yang tepat untuk masing-masing di dalam studi kasus: konvergensi dan stabilitas pada sistem nyata.</p>
+  <p>Memeriksa kriteria dominasi diagonal baris sebagai jaminan konvergensi metode iteratif Jacobi dan Gauss-Seidel.</p>
 
   <h4>Poin bahasan</h4>
   <ul>
-    <li>Pokok bukti dalam studi kasus: konvergensi dan stabilitas pada sistem nyata</li>
-    <li>Pokok data pada subbab ini</li>
-    <li>Pokok dan contoh pendukung konvergensi pada subbab ini</li>
-    <li>Kerangka: korelasi Dittus-Boelter untuk aliran turbulen dalam pipa; dimensi hitung terkait: sirip memperluas luas; efisiensinya di bawah 100%</li>
-    <li>Fokus bahasan: cara memeriksa kebenaran hasil pada pokok ini</li>
+    <li>Syarat dominasi diagonal lemah/kuat (<em>irreducibly diagonally dominant</em>). Sumber: Özişik et al. (2017), Bab 5.</li>
+    <li>Mengapa seluruh persamaan neraca energi konduksi dengan koefisien positif otomatis memenuhi kriteria ini. Sumber: Patankar (1980), Bab 4.</li>
   </ul>
 
   <h4>Definisi &amp; notasi</h4>
-  <p>Definisi kerja yang dipakai sejak subbab ini: konvergensi dan stabilitas dipahami mengikuti pakem kelompok Perpindahan Kalor dan Massa — Fourier: q = -k A dT/dx pada konduksi tunak. Pembaca dikenalkan pada kosakata pokoknya — konvergensi; stabilitas — beserta notasi penulisannya sebelum masuk ke pengerjaan. Bila satu lambang muncul dalam dua konteks di studi kasus: konvergensi dan stabilitas pada sistem nyata, perbedaannya ditandai secara eksplisit agar tidak terbawa keliru ke subbab berikutnya.</p>
+  <p>Matriks $[A]$ dominan diagonal secara kuat jika $|a_{ii}| \gt \sum_{j \ne i} |a_{ij}|$ pada setiap baris (atau $\ge$ dengan minimal satu baris $\gt$ pada matriks tak tereduksi).</p>
 
   <h4>Rumus &amp; prosedur</h4>
-  <p>Prosedur pada konvergensi dan stabilitas bertumpu pada pakem kelompok ini: radiasi mengikuti Stefan-Boltzmann epsilon sigma A T^4. Setiap pemakaiannya ditulis sebagai urutan langkah yang dapat diperiksa ulang oleh pembaca lain.</p>
   <ul>
-    <li>Tulis ulang soal konvergensi dan stabilitas dengan kalimat sendiri: apa datanya, apa yang dicari.</li>
-    <li>Periksa syarat berlakunya pakem pada data tersebut dan tuliskan alasan pemilihan kaidahnya di tepi pengerjaan.</li>
-    <li>Kerjakan substitusi tahap demi tahap tanpa melompat baris, jaga konsistensi satuan dan tanda pada setiap baris.</li>
-    <li>Tutup dengan uji balik: cocokkan hasil terhadap taksiran awal dan terhadap bunyi pertanyaan semula.</li>
+    <li>Persamaan interior Laplace: $|{-4}| = |1|+|1|+|1|+|1| = 4$ (kesetaraan, tetapi baris dekat batas Dirichlet memiliki $\sum |a_{ij}| \lt 4$).</li>
+    <li>Persamaan konveksi Robin: $|{-2(2+\mathrm{Bi}_m)}| = 4 + 2\mathrm{Bi}_m \gt 4$ (ketidaksamaan ketat!).</li>
   </ul>
 
   <h4>Contoh &amp; latihan</h4>
-  <p>Satu contoh penuh membuka subbab ini: dari situasi studi kasus: konvergensi dan stabilitas pada sistem nyata diambil kasus yang memuat konvergensi, lalu konvergensi dan stabilitas dikerjakan mengikuti pakem LMTD lawan metode NTU-effectiveness pada penukar kalor sampai diperoleh hasil yang ditafsirkan maknanya dalam situasi tersebut.</p>
   <ul>
-    <li>Latihan meniru: selesaikan kasus sejajar dengan mengganti data konvergensi dari contoh, tanpa mengubah urutan langkahnya.</li>
-    <li>Latihan mengubah: susun ulang kasusnya sehingga konvergensi dan stabilitas harus dimulai dari besaran yang berbeda, dan jelaskan penyesuaian langkahnya.</li>
-    <li>Latihan menilai: bandingkan dua pengerjaan yang sama-sama sampai ke jawaban; tentukan mana yang alasannya sah dan tulis dasar penilaiannya.</li>
+    <li>Contoh: memeriksa seluruh 9 baris matriks pelat $5\times 5$ Bab 4 dan membuktikan dominasi diagonal ketat pada baris-baris bersebelahan batas Dirichlet.</li>
+    <li>Latihan: jelaskan mengapa persamaan diskret tanpa syarat batas Dirichlet kehilangan dominasi diagonal ketat.</li>
   </ul>
 
   <h4>Batas Cakupan</h4>
-  <p>Subbab ini hanya membahas pokok pada judulnya dalam studi kasus: konvergensi dan stabilitas pada sistem nyata. Ruang subbab sebelumnya ("Besaran penentu dan hubungan dasar konvergensi dan stabilitas") dan subbab berikutnya ("Penerapan konvergensi dan stabilitas pada kasus nyata") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
+  <p>Tidak membahas bukti spektral penuh jari-jari spektral umum di luar matriks M-matrix.</p>
 
   <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Besaran penentu dan hubungan dasar konvergensi dan stabilitas" sebagai bekal masuk; tanpa bekal itu, konvergensi dan stabilitas kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Penerapan konvergensi dan stabilitas pada kasus nyata", yang memakai pokok ini sebagai langkah awal pengerjaannya. Dalam susunan cabang Konversi Energi dan Termofluida, subbab ini menempati simpul yang menghubungkan studi kasus: konvergensi dan stabilitas pada sistem nyata dengan pakem Nusselt Nu = h L/k; Nu = 1 berarti konduksi murni; menguasainya membuat pakem-pakem tetangga dalam bab ini terbaca sebagai satu kesatuan.</p>
-
-  </details>
-
-  <details>
-  <summary><h3>C. Penerapan konvergensi dan stabilitas pada kasus nyata</h3></summary>
-
-  <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan konvergensi dan stabilitas secara tepat dalam rangkaian studi kasus: konvergensi dan stabilitas pada sistem nyata. Tujuan ini terukur dari langkah tertulis yang lengkap pada soal setara mengenai konvergensi — bukan dari jawaban akhir yang ditebak tanpa alasan.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok penerapan konvergensi dalam studi kasus: konvergensi dan stabilitas pada sistem nyata</li>
-    <li>Pokok stabilitas pada kasus nyata pada subbab ini</li>
-    <li>Kerangka: faktor pengotoran menurunkan kinerja penukar kalor berjalan; kerangka kerja terkait: sirip memperluas luas; efisiensinya di bawah 100%</li>
-    <li>Fokus bahasan: kesalahan tafsir yang paling sering muncul pada pokok ini</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Pengertian pokok yang dikunci di subbab ini ialah konvergensi dan stabilitas, dibaca persis dalam pakem kelompok Perpindahan Kalor dan Massa: Fourier: q = -k A dT/dx pada konduksi tunak. Istilah penyusunnya — konvergensi; stabilitas — didefinisikan satu per satu sebelum dipakai, dan istilah yang mirip tetapi berlainan makna ditegaskan batasnya terhadap pokok tetangga di dalam studi kasus: konvergensi dan stabilitas pada sistem nyata. Notasi serta singkatan ditulis lengkap saat pertama kali muncul (nama besaran, simbol, dan satuannya bila ada), kemudian dipakai secara konsisten sampai akhir bab; lambang yang sama tidak dibiarkan bergeser arti antar subbab.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Rumus tumpuan subbab ini adalah pakem kelompok berikut: korelasi Dittus-Boelter untuk aliran turbulen dalam pipa. Hubungan itu dipakai hanya setelah syarat pada data terpenuhi, bukan dihafal lepas dari konteks konvergensi dan stabilitas.</p>
-  <ul>
-    <li>Catat besaran yang diketahui dan yang ditanyakan pada konvergensi dan stabilitas, lengkap dengan satuan dan tandanya.</li>
-    <li>Tentukan kaidah dari pakem di atas yang syaratnya cocok dengan data; bila syaratnya tidak terpenuhi, kembali ke definisi pada label sebelumnya.</li>
-    <li>Ganti nilai ke dalam rumus selangkah demi selangkah — satu baris untuk satu operasi — supaya titik kekeliruan mudah dilacak.</li>
-    <li>Periksa hasil dengan taksiran kasar dan dengan memasukkannya kembali ke hubungan awal; hasil baru diterima bila kedua pemeriksaan itu lolos.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Contoh yang dikerjakan sampai tuntas memakai sebuah soal terstruktur tentang studi kasus: konvergensi dan stabilitas pada sistem nyata yang memuat konvergensi: diketahui dan ditanyakan ditulis lebih dulu, pakem sirip memperluas luas; efisiensinya di bawah 100% diterapkan pada konvergensi dan stabilitas baris demi baris disertai alasan tiap langkah, dan hasil akhirnya ditafsirkan kembali ke bunyi soal — tidak berhenti pada angka.</p>
-  <ul>
-    <li>Soal tiruan: kerjakan kembali contoh dengan data pada konvergensi diganti; selesaikan sebelum membuka pembahasan.</li>
-    <li>Soal ubahan: tukar besaran yang ditanyakan pada konvergensi dan stabilitas, lalu tunjukkan langkah mana yang berubah karenanya.</li>
-    <li>Soal penalaran: periksa pengerjaan teman yang disediakan di subbab ini, temukan baris pertamanya yang keliru, dan perbaiki dengan alasan tertulis.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Di sini studi kasus: konvergensi dan stabilitas pada sistem nyata dibatasi pada pokok judul subbab ini saja. Ruang subbab sebelumnya ("Bukti, data, dan contoh pendukung konvergensi dan stabilitas") dan subbab berikutnya ("Pertanyaan terbuka terkait konvergensi dan stabilitas") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Bukti, data, dan contoh pendukung konvergensi dan stabilitas" sebagai bekal masuk; tanpa bekal itu, konvergensi dan stabilitas kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Pertanyaan terbuka terkait konvergensi dan stabilitas", yang memakai pokok ini sebagai langkah awal pengerjaannya. Pada peta cabang Konversi Energi dan Termofluida, pokok ini bertumpu pada pakem radiasi mengikuti Stefan-Boltzmann epsilon sigma A T^4 dan menjadi prasyarat membaca pakem lain dalam bab yang sama.</p>
+  <p>Menjadi syarat cukup konvergensi Gauss-Seidel dan SOR pada Bab 7.</p>
 
   <h4>Kesalahan umum</h4>
-  <p>Kekeliruan yang paling sering muncul pada konvergensi dan stabilitas ialah melompat ke hitungan sebelum memeriksa syarat kaidah yang dipakai (korelasi Dittus-Boelter untuk aliran turbulen dalam pipa); hasilnya tampak rapi padahal tidak berlaku. Subbab ini menandai titik periksa syarat itu secara eksplisit dan menampilkan satu pengerjaan keliru yang lalu diperbaiki baris demi baris.</p>
+  <ul>
+    <li>Salah tanda koefisien batas sehingga merusak dominasi diagonal matriks.</li>
+    <li>Mengharapkan konvergensi iteratif mulus ketika matriks mengalami ketidakstabilan akibat suku sumber negatif besar.</li>
+  </ul>
 
   </details>
 
   <details>
-  <summary><h3>D. Pertanyaan terbuka terkait konvergensi dan stabilitas</h3></summary>
+  <summary><h3>C. Simetri, Definit Positif, dan Interpretasi Energi</h3></summary>
 
   <p><strong>Brief:</strong></p>
 
   <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan konvergensi dan stabilitas secara tepat dalam rangkaian studi kasus: konvergensi dan stabilitas pada sistem nyata. Pada akhir subbab, pembaca sanggup membedakan konvergensi dari stabilitas dan memilih pendekatan yang tepat untuk masing-masing di dalam studi kasus: konvergensi dan stabilitas pada sistem nyata.</p>
+  <p>Menjelaskan keterkaitan antara simetri matriks koefisien konduksi dan minimisasi prinsip fungsional energi disipasi.</p>
 
   <h4>Poin bahasan</h4>
   <ul>
-    <li>Pokok pertanyaan terbuka terkait konvergensi dalam studi kasus: konvergensi dan stabilitas pada sistem nyata</li>
-    <li>Pokok stabilitas pada subbab ini</li>
-    <li>Kerangka: sirip memperluas luas; efisiensinya di bawah 100%; kerangka kerja terkait: faktor pengotoran menurunkan kinerja penukar kalor berjalan</li>
-    <li>Fokus bahasan: kesalahan tafsir yang paling sering muncul pada pokok ini</li>
+    <li>Sifat matriks SPD (<em>symmetric positive definite</em>) pada masalah Dirichlet murni grid seragam. Sumber: Özişik et al. (2017), Bab 5.</li>
+    <li>Implikasi praktis: nilai eigen real positif dan jaminan faktorisasi Cholesky tanpa pivoting. Sumber: Özişik et al. (2017), Bab 5.</li>
   </ul>
 
   <h4>Definisi &amp; notasi</h4>
-  <p>Definisi kerja yang dipakai sejak subbab ini: konvergensi dan stabilitas dipahami mengikuti pakem kelompok Perpindahan Kalor dan Massa — radiasi mengikuti Stefan-Boltzmann epsilon sigma A T^4. Istilah penyusunnya — konvergensi; stabilitas — didefinisikan satu per satu sebelum dipakai, dan istilah yang mirip tetapi berlainan makna ditegaskan batasnya terhadap pokok tetangga di dalam studi kasus: konvergensi dan stabilitas pada sistem nyata. Notasi serta singkatan ditulis lengkap saat pertama kali muncul (nama besaran, simbol, dan satuannya bila ada), kemudian dipakai secara konsisten sampai akhir bab; lambang yang sama tidak dibiarkan bergeser arti antar subbab.</p>
+  <p>$[A] = [A]^T$ (simetris) dan $\{x\}^T [A] \{x\} \gt 0$ untuk semua $\{x\} \ne 0$ (definit positif).</p>
 
   <h4>Rumus &amp; prosedur</h4>
-  <p>Prosedur pada konvergensi dan stabilitas bertumpu pada pakem kelompok ini: Fourier: q = -k A dT/dx pada konduksi tunak. Setiap pemakaiannya ditulis sebagai urutan langkah yang dapat diperiksa ulang oleh pembaca lain.</p>
   <ul>
-    <li>Tulis ulang soal konvergensi dan stabilitas dengan kalimat sendiri: apa datanya, apa yang dicari.</li>
-    <li>Periksa syarat berlakunya pakem pada data tersebut dan tuliskan alasan pemilihan kaidahnya di tepi pengerjaan.</li>
-    <li>Kerjakan substitusi tahap demi tahap tanpa melompat baris, jaga konsistensi satuan dan tanda pada setiap baris.</li>
-    <li>Tutup dengan uji balik: cocokkan hasil terhadap taksiran awal dan terhadap bunyi pertanyaan semula.</li>
+    <li>Tulis ulang sistem Laplace interior dengan mengalikan $-1$: $4T_{i,j} - T_{i+1,j} - T_{i-1,j} - T_{i,j+1} - T_{i,j-1} = b_{i,j}$.</li>
+    <li>Bentuk yang dikalikan $-1$ memastikan diagonal bernilai positif dan matriks bersifat SPD.</li>
   </ul>
 
   <h4>Contoh &amp; latihan</h4>
-  <p>Satu contoh penuh membuka subbab ini: dari situasi studi kasus: konvergensi dan stabilitas pada sistem nyata diambil kasus yang memuat konvergensi, lalu konvergensi dan stabilitas dikerjakan mengikuti pakem LMTD lawan metode NTU-effectiveness pada penukar kalor sampai diperoleh hasil yang ditafsirkan maknanya dalam situasi tersebut.</p>
   <ul>
-    <li>Latihan meniru: selesaikan kasus sejajar dengan mengganti data konvergensi dari contoh, tanpa mengubah urutan langkahnya.</li>
-    <li>Latihan mengubah: susun ulang kasusnya sehingga konvergensi dan stabilitas harus dimulai dari besaran yang berbeda, dan jelaskan penyesuaian langkahnya.</li>
-    <li>Latihan menilai: bandingkan dua pengerjaan yang sama-sama sampai ke jawaban; tentukan mana yang alasannya sah dan tulis dasar penilaiannya.</li>
+    <li>Contoh: verifikasi bahwa matriks $3\times 3$ untuk konduksi 1-D dengan 3 node interior Bab 4B bersifat simetris dan seluruh nilai eigennya positif.</li>
+    <li>Latihan: periksa apakah syarat batas Neumann setengah sel merusak simetri matriks mentah sebelum penskalaan ulang.</li>
   </ul>
 
   <h4>Batas Cakupan</h4>
-  <p>Subbab ini hanya membahas pokok pada judulnya dalam studi kasus: konvergensi dan stabilitas pada sistem nyata. Ruang subbab sebelumnya ("Penerapan konvergensi dan stabilitas pada kasus nyata") dan subbab berikutnya ("Teknik pengukuran yang terkait dengan konvergensi dan stabilitas") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
+  <p>Fokus pada interpretasi struktural untuk panduan pemilihan solver.</p>
 
   <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Penerapan konvergensi dan stabilitas pada kasus nyata" sebagai bekal masuk; tanpa bekal itu, konvergensi dan stabilitas kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Teknik pengukuran yang terkait dengan konvergensi dan stabilitas", yang memakai pokok ini sebagai langkah awal pengerjaannya. Dalam susunan cabang Konversi Energi dan Termofluida, subbab ini menempati simpul yang menghubungkan studi kasus: konvergensi dan stabilitas pada sistem nyata dengan pakem sirip memperluas luas; efisiensinya di bawah 100%; menguasainya membuat pakem-pakem tetangga dalam bab ini terbaca sebagai satu kesatuan.</p>
-
-  </details>
-
-  <details>
-  <summary><h3>E. Teknik pengukuran yang terkait dengan konvergensi dan stabilitas</h3></summary>
-
-  <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan konvergensi dan stabilitas secara tepat dalam rangkaian studi kasus: konvergensi dan stabilitas pada sistem nyata. Pembaca dinyatakan tuntas bila sanggup memeriksa kewajaran hasil konvergensi dan menunjukkan letak kekeliruan pada pengerjaan yang sengaja dibuat menyimpang.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok teknik pengukuran yang terkait dengan konvergensi dalam studi kasus: konvergensi dan stabilitas pada sistem nyata</li>
-    <li>Pokok stabilitas pada subbab ini</li>
-    <li>Kerangka: korelasi Dittus-Boelter untuk aliran turbulen dalam pipa; dimensi hitung terkait: radiasi mengikuti Stefan-Boltzmann epsilon sigma A T^4</li>
-    <li>Fokus bahasan: batas penggunaannya di luar konteks bab ini</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Pengertian pokok yang dikunci di subbab ini ialah konvergensi dan stabilitas, dibaca persis dalam pakem kelompok Perpindahan Kalor dan Massa: sirip memperluas luas; efisiensinya di bawah 100%. Unsur istilah yang menyusunnya (konvergensi; stabilitas) diurai lebih dulu, sebab kekeliruan pada studi kasus: konvergensi dan stabilitas pada sistem nyata umumnya berawal dari istilah yang tertukar. Setiap lambang diperkenalkan bersama nama besaran dan satuannya, lalu dipertahankan maknanya sampai bab berakhir.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Rumus tumpuan subbab ini adalah pakem kelompok berikut: LMTD lawan metode NTU-effectiveness pada penukar kalor. Hubungan itu dipakai hanya setelah syarat pada data terpenuhi, bukan dihafal lepas dari konteks konvergensi dan stabilitas.</p>
-  <ul>
-    <li>Catat besaran yang diketahui dan yang ditanyakan pada konvergensi dan stabilitas, lengkap dengan satuan dan tandanya.</li>
-    <li>Tentukan kaidah dari pakem di atas yang syaratnya cocok dengan data; bila syaratnya tidak terpenuhi, kembali ke definisi pada label sebelumnya.</li>
-    <li>Ganti nilai ke dalam rumus selangkah demi selangkah — satu baris untuk satu operasi — supaya titik kekeliruan mudah dilacak.</li>
-    <li>Periksa hasil dengan taksiran kasar dan dengan memasukkannya kembali ke hubungan awal; hasil baru diterima bila kedua pemeriksaan itu lolos.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Contoh yang dikerjakan sampai tuntas memakai sebuah soal terstruktur tentang studi kasus: konvergensi dan stabilitas pada sistem nyata yang memuat konvergensi: diketahui dan ditanyakan ditulis lebih dulu, pakem Nusselt Nu = h L/k; Nu = 1 berarti konduksi murni diterapkan pada konvergensi dan stabilitas baris demi baris disertai alasan tiap langkah, dan hasil akhirnya ditafsirkan kembali ke bunyi soal — tidak berhenti pada angka.</p>
-  <ul>
-    <li>Soal tiruan: kerjakan kembali contoh dengan data pada konvergensi diganti; selesaikan sebelum membuka pembahasan.</li>
-    <li>Soal ubahan: tukar besaran yang ditanyakan pada konvergensi dan stabilitas, lalu tunjukkan langkah mana yang berubah karenanya.</li>
-    <li>Soal penalaran: periksa pengerjaan teman yang disediakan di subbab ini, temukan baris pertamanya yang keliru, dan perbaiki dengan alasan tertulis.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Subbab ini hanya membahas pokok pada judulnya dalam studi kasus: konvergensi dan stabilitas pada sistem nyata. Ruang subbab sebelumnya ("Pertanyaan terbuka terkait konvergensi dan stabilitas") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Pertanyaan terbuka terkait konvergensi dan stabilitas" sebagai bekal masuk; tanpa bekal itu, konvergensi dan stabilitas kehilangan titik berangkatnya. Sebagai subbab penutup bab, pokok ini merangkum bekal studi kasus: konvergensi dan stabilitas pada sistem nyata untuk dipakai pada bab berikutnya, "Verifikasi solusi numerik vs analitik". Pada peta cabang Konversi Energi dan Termofluida, pokok ini bertumpu pada pakem radiasi mengikuti Stefan-Boltzmann epsilon sigma A T^4 dan menjadi prasyarat membaca pakem lain dalam bab yang sama.</p>
+  <p>Mendukung penggunaan metode konjugat gradien (pengayaan) dan faktorisasi langsung Bab 7.</p>
 
   <h4>Kesalahan umum</h4>
-  <p>Kekeliruan yang paling sering muncul pada konvergensi dan stabilitas ialah melompat ke hitungan sebelum memeriksa syarat kaidah yang dipakai (LMTD lawan metode NTU-effectiveness pada penukar kalor); hasilnya tampak rapi padahal tidak berlaku. Subbab ini menandai titik periksa syarat itu secara eksplisit dan menampilkan satu pengerjaan keliru yang lalu diperbaiki baris demi baris.</p>
+  <ul>
+    <li>Menerapkan faktorisasi Cholesky pada matriks tak simetris.</li>
+    <li>Lupa menskalakan baris batas Neumann saat menggabungkannya dengan baris interior dalam sistem terpadu.</li>
+  </ul>
+
+  </details>
+
+  <details>
+  <summary><h3>D. Bilangan Kondisi dan Kepekaan Terhadap Pembulatan</h3></summary>
+
+  <p><strong>Brief:</strong></p>
+
+  <h4>Tujuan</h4>
+  <p>Memahami mengapa penghalusan grid menaikkan bilangan kondisi matriks $\kappa(A)$ dan memperlambat laju konvergensi iteratif.</p>
+
+  <h4>Poin bahasan</h4>
+  <ul>
+    <li>Definisi bilangan kondisi matriks $\kappa(A) = \|A\|\|A^{-1}\|$ dan hubungannya dengan amplifikasi galat. Sumber: Özişik et al. (2017), Bab 5.</li>
+    <li>Pertumbuhan $\kappa(A) \sim \mathcal{O}(1/\Delta x^2)$ untuk operator Laplace 2-D. Sumber: Özişik et al. (2017), Bab 5.</li>
+  </ul>
+
+  <h4>Definisi &amp; notasi</h4>
+  <p>$\kappa(A) = \lambda_{\max}/\lambda_{\min}$ untuk matriks SPD; besarnya $\kappa$ mengukur kerentanan sistem terhadap gangguan data.</p>
+
+  <h4>Rumus &amp; prosedur</h4>
+  <ul>
+    <li>Batas galat relatif solusi: $\frac{\|\delta T\|}{\|T\|} \le \kappa(A)\frac{\|\delta b\|}{\|b\|}$.</li>
+    <li>Implikasi grid: memperhalus $\Delta x$ dua kali lipat menaikkan $\kappa(A)$ sekitar $4$ kali lipat.</li>
+  </ul>
+
+  <h4>Contoh &amp; latihan</h4>
+  <ul>
+    <li>Contoh: membandingkan $\kappa(A)$ untuk batang 1-D dengan $N=5$ node interior vs $N=50$ node interior (pertumbuhan kuadratik terhadap $N$).</li>
+    <li>Latihan: jelaskan mengapa masalah dengan lompatan $k$ sebesar $10^4$ memiliki bilangan kondisi sangat tinggi.</li>
+  </ul>
+
+  <h4>Batas Cakupan</h4>
+  <p>Tidak membahas prekondisioner aljabar multigrid (AMG).</p>
+
+  <h4>Keterkaitan</h4>
+  <p>Menjelaskan lambatnya konvergensi Gauss-Seidel pada grid halus pada Bab 7.</p>
+
+  <h4>Kesalahan umum</h4>
+  <ul>
+    <li>Menganggap residu sangat kecil otomatis berarti galat solusi kecil tanpa memperhatikan bilangan kondisi matriks.</li>
+    <li>Mencampuradukkan toleransi iterasi absolut dengan toleransi relatif.</li>
+  </ul>
+
+  </details>
+
+  <details>
+  <summary><h3>E. Kriteria Berhenti Iterasi dan Pengukuran Residu</h3></summary>
+
+  <p><strong>Brief:</strong></p>
+
+  <h4>Tujuan</h4>
+  <p>Menentukan kriteria berhenti iterasi yang andal agar iterasi tidak berhenti prematur saat laju perubahan lambat.</p>
+
+  <h4>Poin bahasan</h4>
+  <ul>
+    <li>Perbedaan antara kriteria perubahan langkah $\|T^{(k+1)} - T^{(k)}\|$ dan kriteria residu sejati $\|b - AT^{(k)}\|$. Sumber: Patankar (1980), Bab 7.</li>
+    <li>Bahaya berhenti palsu pada konvergensi lambat ketika perubahan per iterasi kecil tetapi galat kumulatif masih besar. Sumber: Patankar (1980), Bab 7.</li>
+  </ul>
+
+  <h4>Definisi &amp; notasi</h4>
+  <p>Vektor residu $\{r^{(k)}\} = \{b\} - [A]\{T^{(k)}\}$; norma residu relatif $\|r^{(k)}\|_2 / \|b\|_2$.</p>
+
+  <h4>Rumus &amp; prosedur</h4>
+  <ul>
+    <li>Kriteria berhenti disarankan (norma perubahan): $\max_{i,j} |T_{i,j}^{(k+1)} - T_{i,j}^{(k)}| \lt \varepsilon_T$ (mis. $10^{-6}\ \mathrm{K}$).</li>
+    <li>Kriteria konfirmasi residu relatif: $\frac{\|b - AT^{(k)}\|_2}{\|b\|_2} \lt 10^{-8}$.</li>
+  </ul>
+
+  <h4>Contoh &amp; latihan</h4>
+  <ul>
+    <li>Contoh: pada kasus pelat $5\times 5$ Bab 4C, Gauss-Seidel dengan toleransi $10^{-8}\ \mathrm{K}$ konvergen tepat dalam $33$ iterasi.</li>
+    <li>Latihan: jalankan eksperimen perbandingan jumlah iterasi pada toleransi $10^{-2}$ versus $10^{-8}$ dan catat pergeseran nilai node tengah.</li>
+  </ul>
+
+  <h4>Batas Cakupan</h4>
+  <p>Tidak membahas estimasi galat a-posteriori berbasis dualitas.</p>
+
+  <h4>Keterkaitan</h4>
+  <p>Digunakan langsung pada seluruh algoritma iteratif Bab 7 dan uji verifikasi Bab 16.</p>
+
+  <h4>Kesalahan umum</h4>
+  <ul>
+    <li>Berhenti iterasi hanya karena nilai perubahan antar iterasi $\lt 0{,}1\ ^\circ\mathrm{C}$ pada grid besar.</li>
+    <li>Tidak mencetak atau memantau riwayat norma residu terhadap nomor iterasi.</li>
+  </ul>
 
   </details>
 
 </details>
 
 <details>
-<summary><h2>Bab 7: Verifikasi solusi numerik vs analitik</h2></summary>
+<summary><h2>Bab 7: Metode Penyelesaian Sistem Linear: Langsung dan Iteratif</h2></summary>
 
-<p><em>Konteks bab:</em> Ruang lingkup bab ini adalah bagian dari buku "Angka untuk Panas: Metode Numerik Konduksi Pengantar" (Bidang Teknik Mesin, cabang Konversi Energi dan Termofluida, kelompok Perpindahan Kalor dan Massa). Isi bab bergerak melalui besaran penentu dan hubungan dasar verifikasi solusi numerik vs analitik; Bukti, data, dan contoh pendukung verifikasi solusi numerik vs analitik; Penerapan verifikasi solusi numerik vs analitik pada kasus nyata; Batas keabsahan dan kegagalan model verifikasi solusi numerik vs analitik. Uraian lengkapnya mengikuti Batas Cakupan buku yang tertulis pada awal berkas, dengan verifikasi solusi numerik vs analitik sebagai benang merah bahasannya.</p>
+<p><strong>Catatan:</strong> Bab ini menguraikan algoritma praktis untuk menyelesaikan sistem persamaan linear konduksi: eliminasi tridiagonal TDMA, Jacobi, Gauss-Seidel, serta percepatan over-relaxation (SOR).</p>
 
   <details>
-  <summary><h3>A. Besaran penentu dan hubungan dasar verifikasi solusi numerik vs analitik</h3></summary>
+  <summary><h3>A. Algoritma Thomas (TDMA) untuk Sistem Tridiagonal</h3></summary>
 
   <p><strong>Brief:</strong></p>
 
   <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan verifikasi solusi numerik vs analitik secara tepat dalam rangkaian verifikasi solusi numerik vs analitik. Pada akhir subbab, pembaca sanggup membedakan verifikasi solusi numerik vs analitik dari pokok tetangga dalam bab yang sama dan memilih pendekatan yang tepat untuk masing-masing di dalam verifikasi solusi numerik vs analitik.</p>
+  <p>Menerapkan algoritma Thomas berbiaya $\mathcal{O}(N)$ untuk menyelesaikan konduksi 1-D dan metode sapuan garis (<em>line-by-line</em>) 2-D.</p>
 
   <h4>Poin bahasan</h4>
   <ul>
-    <li>Pokok besaran penentu dalam verifikasi solusi numerik vs analitik</li>
-    <li>Pokok hubungan dasar verifikasi solusi numerik vs analitik pada subbab ini</li>
-    <li>Kerangka: Nusselt Nu = h L/k; Nu = 1 berarti konduksi murni; kerangka kerja terkait: faktor pengotoran menurunkan kinerja penukar kalor berjalan</li>
-    <li>Fokus bahasan: cara memeriksa kebenaran hasil pada pokok ini</li>
+    <li>Struktur tridiagonal sistem 1-D: diagonal utama $b_i$, subdiagonal $a_i$, superdiagonal $c_i$. Sumber: Patankar (1980), Bab 4.</li>
+    <li>Dua fase algoritma: eliminasi maju dan substitusi mundur tanpa perlu menyimpan matriks $N\times N$. Sumber: Özişik et al. (2017), Bab 3.</li>
   </ul>
 
   <h4>Definisi &amp; notasi</h4>
-  <p>Pengertian pokok yang dikunci di subbab ini ialah verifikasi solusi numerik vs analitik, dibaca persis dalam pakem kelompok Perpindahan Kalor dan Massa: faktor pengotoran menurunkan kinerja penukar kalor berjalan. Istilah penyusunnya — verifikasi solusi numerik vs analitik — didefinisikan satu per satu sebelum dipakai, dan istilah yang mirip tetapi berlainan makna ditegaskan batasnya terhadap pokok tetangga di dalam verifikasi solusi numerik vs analitik. Notasi serta singkatan ditulis lengkap saat pertama kali muncul (nama besaran, simbol, dan satuannya bila ada), kemudian dipakai secara konsisten sampai akhir bab; lambang yang sama tidak dibiarkan bergeser arti antar subbab.</p>
+  <p>$a_i T_{i-1} + b_i T_i + c_i T_{i+1} = d_i$ untuk $i=1,\dots,n$ dengan $a_1=0$ dan $c_n=0$.</p>
 
   <h4>Rumus &amp; prosedur</h4>
-  <p>Rumus tumpuan subbab ini adalah pakem kelompok berikut: radiasi mengikuti Stefan-Boltzmann epsilon sigma A T^4. Hubungan itu dipakai hanya setelah syarat pada data terpenuhi, bukan dihafal lepas dari konteks verifikasi solusi numerik vs analitik.</p>
   <ul>
-    <li>Catat besaran yang diketahui dan yang ditanyakan pada verifikasi solusi numerik vs analitik, lengkap dengan satuan dan tandanya.</li>
-    <li>Tentukan kaidah dari pakem di atas yang syaratnya cocok dengan data; bila syaratnya tidak terpenuhi, kembali ke definisi pada label sebelumnya.</li>
-    <li>Ganti nilai ke dalam rumus selangkah demi selangkah — satu baris untuk satu operasi — supaya titik kekeliruan mudah dilacak.</li>
-    <li>Periksa hasil dengan taksiran kasar dan dengan memasukkannya kembali ke hubungan awal; hasil baru diterima bila kedua pemeriksaan itu lolos.</li>
+    <li>Eliminasi maju: $m_i = a_i / b'_{i-1}$, $b'_i = b_i - m_i c_{i-1}$, $d'_i = d_i - m_i d'_{i-1}$.</li>
+    <li>Substitusi mundur: $T_n = d'_n/b'_n$, $T_i = (d'_i - c_i T_{i+1})/b'_i$.</li>
   </ul>
 
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh yang dikerjakan sampai tuntas memakai sebuah soal terstruktur tentang verifikasi solusi numerik vs analitik yang memuat verifikasi solusi numerik vs analitik: diketahui dan ditanyakan ditulis lebih dulu, pakem LMTD lawan metode NTU-effectiveness pada penukar kalor diterapkan pada verifikasi solusi numerik vs analitik baris demi baris disertai alasan tiap langkah, dan hasil akhirnya ditafsirkan kembali ke bunyi soal — tidak berhenti pada angka.</p>
   <ul>
-    <li>Soal tiruan: kerjakan kembali contoh dengan data pada verifikasi solusi numerik vs analitik diganti; selesaikan sebelum membuka pembahasan.</li>
-    <li>Soal ubahan: tukar besaran yang ditanyakan pada verifikasi solusi numerik vs analitik, lalu tunjukkan langkah mana yang berubah karenanya.</li>
-    <li>Soal penalaran: periksa pengerjaan teman yang disediakan di subbab ini, temukan baris pertamanya yang keliru, dan perbaiki dengan alasan tertulis.</li>
+    <li>Contoh: menyelesaikan sistem 3 node interior Bab 4B dengan TDMA menghasilkan persis $T=[146{,}8750,\ 162{,}5000,\ 146{,}8750]^\circ\mathrm{C}$ dalam satu sapuan.</li>
+    <li>Latihan: hitung kompleksitas operasi TDMA versus eliminasi Gauss penuh untuk $N=1000$.</li>
   </ul>
 
   <h4>Batas Cakupan</h4>
-  <p>Di sini verifikasi solusi numerik vs analitik dibatasi pada pokok judul subbab ini saja. Ruang subbab berikutnya ("Bukti, data, dan contoh pendukung verifikasi solusi numerik vs analitik") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
+  <p>Hanya berlaku langsung untuk matriks tridiagonal; membutuhkan pengulangan garis untuk 2-D.</p>
 
   <h4>Keterkaitan</h4>
-  <p>Sebagai subbab pembuka, verifikasi solusi numerik vs analitik meletakkan bekal bagi seluruh rangkaian verifikasi solusi numerik vs analitik. Ke depan, hasilnya diteruskan ke "Bukti, data, dan contoh pendukung verifikasi solusi numerik vs analitik", yang memakai pokok ini sebagai langkah awal pengerjaannya. Pada peta cabang Konversi Energi dan Termofluida, pokok ini bertumpu pada pakem Nusselt Nu = h L/k; Nu = 1 berarti konduksi murni dan menjadi prasyarat membaca pakem lain dalam bab yang sama.</p>
+  <p>Merupakan penyelesai utama bagi skema implisit penuh (BTCS) dan Crank-Nicolson pada Bab 11.</p>
 
   <h4>Kesalahan umum</h4>
-  <p>Kekeliruan yang paling sering muncul pada verifikasi solusi numerik vs analitik ialah melompat ke hitungan sebelum memeriksa syarat kaidah yang dipakai (radiasi mengikuti Stefan-Boltzmann epsilon sigma A T^4); hasilnya tampak rapi padahal tidak berlaku. Subbab ini menandai titik periksa syarat itu secara eksplisit dan menampilkan satu pengerjaan keliru yang lalu diperbaiki baris demi baris.</p>
+  <ul>
+    <li>Lupa mengecek stabilitas diagonal ($|b_i| \ge |a_i|+|c_i|$) sehingga berpotensi terjadi pembagian nol.</li>
+    <li>Tertukar indeks batas awal/akhir antara subdiagonal dan superdiagonal.</li>
+  </ul>
 
   </details>
 
   <details>
-  <summary><h3>B. Bukti, data, dan contoh pendukung verifikasi solusi numerik vs analitik</h3></summary>
+  <summary><h3>B. Metode Iteratif Jacobi dan Gauss-Seidel</h3></summary>
 
   <p><strong>Brief:</strong></p>
 
   <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan verifikasi solusi numerik vs analitik secara tepat dalam rangkaian verifikasi solusi numerik vs analitik. Pembaca dinyatakan tuntas bila sanggup memeriksa kewajaran hasil verifikasi solusi numerik vs analitik dan menunjukkan letak kekeliruan pada pengerjaan yang sengaja dibuat menyimpang.</p>
+  <p>Mengimplementasikan pembaruan node titik-demi-titik pada grid 2-D dan membandingkan kecepatan konvergensi Jacobi terhadap Gauss-Seidel.</p>
 
   <h4>Poin bahasan</h4>
   <ul>
-    <li>Pokok bukti dalam verifikasi solusi numerik vs analitik</li>
-    <li>Pokok data pada subbab ini</li>
-    <li>Pokok dan contoh pendukung verifikasi solusi numerik vs analitik pada subbab ini</li>
-    <li>Kerangka: radiasi mengikuti Stefan-Boltzmann epsilon sigma A T^4; kerangka kerja terkait: sirip memperluas luas; efisiensinya di bawah 100%</li>
-    <li>Fokus bahasan: bagian pembentuknya beserta hubungan antarunsur</li>
+    <li>Jacobi menyimpan seluruh nilai iterasi lama $T^{(k)}$; Gauss-Seidel langsung memakai nilai terbaru $T^{(k+1)}$ begitu tersedia. Sumber: Bergman et al. (2018), Bab 4.</li>
+    <li>Penghematan memori dan percepatan dua kali lipat pada Gauss-Seidel dibanding Jacobi. Sumber: Özişik et al. (2017), Bab 5.</li>
   </ul>
 
   <h4>Definisi &amp; notasi</h4>
-  <p>Definisi kerja yang dipakai sejak subbab ini: verifikasi solusi numerik vs analitik dipahami mengikuti pakem kelompok Perpindahan Kalor dan Massa — Nusselt Nu = h L/k; Nu = 1 berarti konduksi murni. Pembaca dikenalkan pada kosakata pokoknya — verifikasi solusi numerik vs analitik — beserta notasi penulisannya sebelum masuk ke pengerjaan. Bila satu lambang muncul dalam dua konteks di verifikasi solusi numerik vs analitik, perbedaannya ditandai secara eksplisit agar tidak terbawa keliru ke subbab berikutnya.</p>
+  <p>Superskip $(k)$ menyatakan nomor iterasi; pembaruan menyapu baris $j$ dan kolom $i$.</p>
 
   <h4>Rumus &amp; prosedur</h4>
-  <p>Prosedur pada verifikasi solusi numerik vs analitik bertumpu pada pakem kelompok ini: korelasi Dittus-Boelter untuk aliran turbulen dalam pipa. Setiap pemakaiannya ditulis sebagai urutan langkah yang dapat diperiksa ulang oleh pembaca lain.</p>
   <ul>
-    <li>Tulis ulang soal verifikasi solusi numerik vs analitik dengan kalimat sendiri: apa datanya, apa yang dicari.</li>
-    <li>Periksa syarat berlakunya pakem pada data tersebut dan tuliskan alasan pemilihan kaidahnya di tepi pengerjaan.</li>
-    <li>Kerjakan substitusi tahap demi tahap tanpa melompat baris, jaga konsistensi satuan dan tanda pada setiap baris.</li>
-    <li>Tutup dengan uji balik: cocokkan hasil terhadap taksiran awal dan terhadap bunyi pertanyaan semula.</li>
+    <li>Jacobi 2-D Laplace: $T_{i,j}^{(k+1)} = \frac{1}{4}(T_{i+1,j}^{(k)} + T_{i-1,j}^{(k)} + T_{i,j+1}^{(k)} + T_{i,j-1}^{(k)})$.</li>
+    <li>Gauss-Seidel 2-D Laplace: $T_{i,j}^{(k+1)} = \frac{1}{4}(T_{i+1,j}^{(k)} + T_{i-1,j}^{(k+1)} + T_{i,j+1}^{(k)} + T_{i,j-1}^{(k+1)})$.</li>
   </ul>
 
   <h4>Contoh &amp; latihan</h4>
-  <p>Satu contoh penuh membuka subbab ini: dari situasi verifikasi solusi numerik vs analitik diambil kasus yang memuat verifikasi solusi numerik vs analitik, lalu verifikasi solusi numerik vs analitik dikerjakan mengikuti pakem Fourier: q = -k A dT/dx pada konduksi tunak sampai diperoleh hasil yang ditafsirkan maknanya dalam situasi tersebut.</p>
   <ul>
-    <li>Latihan meniru: selesaikan kasus sejajar dengan mengganti data verifikasi solusi numerik vs analitik dari contoh, tanpa mengubah urutan langkahnya.</li>
-    <li>Latihan mengubah: susun ulang kasusnya sehingga verifikasi solusi numerik vs analitik harus dimulai dari besaran yang berbeda, dan jelaskan penyesuaian langkahnya.</li>
-    <li>Latihan menilai: bandingkan dua pengerjaan yang sama-sama sampai ke jawaban; tentukan mana yang alasannya sah dan tulis dasar penilaiannya.</li>
+    <li>Contoh terverifikasi: pada pelat $5\times 5$ Bab 4C, Gauss-Seidel konvergen dalam $33$ iterasi (toleransi $10^{-8}\ \mathrm{K}$), kira-kira separuh dari jumlah iterasi Jacobi.</li>
+    <li>Latihan: amati pengaruh tebakan awal ($T^{(0)}=20^\circ\mathrm{C}$ vs $T^{(0)}=100^\circ\mathrm{C}$) terhadap jumlah iterasi.</li>
   </ul>
 
   <h4>Batas Cakupan</h4>
-  <p>Di sini verifikasi solusi numerik vs analitik dibatasi pada pokok judul subbab ini saja. Ruang subbab sebelumnya ("Besaran penentu dan hubungan dasar verifikasi solusi numerik vs analitik") dan subbab berikutnya ("Penerapan verifikasi solusi numerik vs analitik pada kasus nyata") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
+  <p>Hanya membahas urutan sapuan leksikografis dasar.</p>
 
   <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Besaran penentu dan hubungan dasar verifikasi solusi numerik vs analitik" sebagai bekal masuk; tanpa bekal itu, verifikasi solusi numerik vs analitik kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Penerapan verifikasi solusi numerik vs analitik pada kasus nyata", yang memakai pokok ini sebagai langkah awal pengerjaannya. Dalam susunan cabang Konversi Energi dan Termofluida, subbab ini menempati simpul yang menghubungkan verifikasi solusi numerik vs analitik dengan pakem sirip memperluas luas; efisiensinya di bawah 100%; menguasainya membuat pakem-pakem tetangga dalam bab ini terbaca sebagai satu kesatuan.</p>
-
-  </details>
-
-  <details>
-  <summary><h3>C. Penerapan verifikasi solusi numerik vs analitik pada kasus nyata</h3></summary>
-
-  <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan verifikasi solusi numerik vs analitik secara tepat dalam rangkaian verifikasi solusi numerik vs analitik. Tujuan ini terukur dari langkah tertulis yang lengkap pada soal setara mengenai verifikasi solusi numerik vs analitik — bukan dari jawaban akhir yang ditebak tanpa alasan.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok penerapan verifikasi solusi numerik vs analitik pada kasus nyata dalam verifikasi solusi numerik vs analitik</li>
-    <li>Kerangka: LMTD lawan metode NTU-effectiveness pada penukar kalor; kerangka kerja terkait: sirip memperluas luas; efisiensinya di bawah 100%</li>
-    <li>Fokus bahasan: besaran penentu hasil pada pokok ini</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Subbab ini membuka dengan menegaskan arti verifikasi solusi numerik vs analitik sebagaimana dirumuskan pakem kelompok Perpindahan Kalor dan Massa: Fourier: q = -k A dT/dx pada konduksi tunak. Istilah penyusunnya — verifikasi solusi numerik vs analitik — didefinisikan satu per satu sebelum dipakai, dan istilah yang mirip tetapi berlainan makna ditegaskan batasnya terhadap pokok tetangga di dalam verifikasi solusi numerik vs analitik. Notasi serta singkatan ditulis lengkap saat pertama kali muncul (nama besaran, simbol, dan satuannya bila ada), kemudian dipakai secara konsisten sampai akhir bab; lambang yang sama tidak dibiarkan bergeser arti antar subbab.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Kaidah hitung yang mengatur verifikasi solusi numerik vs analitik diringkas oleh pakem kelompok berikut: sirip memperluas luas; efisiensinya di bawah 100%. Subbab ini menurunkan kaidah itu dari definisi, lalu memakainya dalam prosedur baku berikut.</p>
-  <ul>
-    <li>Berangkat dari definisi verifikasi solusi numerik vs analitik pada label sebelumnya, tuliskan hubungan yang menghubungkan besaran diketahui dengan yang ditanyakan.</li>
-    <li>Susun data ke bentuk yang diminta kaidah (samakan satuan, rapikan tanda, kelompokkan suku sejenis bila ada).</li>
-    <li>Jalankan prosedur baris demi baris; di setiap pergantian baris, sebutkan kaidah yang dipakai agar pengerjaan dapat diaudit.</li>
-    <li>Nilai hasil dengan dua cara: taksiran kewajaran dan pengerjaan balik dari jawaban menuju data awal.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Contoh terpandu pada subbab ini menuntaskan satu kasus verifikasi solusi numerik vs analitik dari awal sampai akhir: rumusan soal, penerapan pakem Nusselt Nu = h L/k; Nu = 1 berarti konduksi murni pada verifikasi solusi numerik vs analitik, sampai penafsiran hasil — setiap baris hitungan diberi keterangan kaidah yang sedang dipakai.</p>
-  <ul>
-    <li>Kerjakan soal dengan pola contoh tetapi data verifikasi solusi numerik vs analitik yang baru; kunci hanya memuat hasil akhir, jadi langkah harus ditulis lengkap.</li>
-    <li>Buat satu soal setara tentang verifikasi solusi numerik vs analitik dari konteks bab ini, tukarkan dengan pembaca lain, dan nilai pengerjaannya memakai daftar periksa subbab ini.</li>
-    <li>Tutup subbab dengan satu soal campuran yang memadukan subbab ini dengan subbab sebelumnya dalam bab yang sama.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Ruang lingkup subbab ini ialah pokok judulnya di dalam verifikasi solusi numerik vs analitik. Ruang subbab sebelumnya ("Bukti, data, dan contoh pendukung verifikasi solusi numerik vs analitik") dan subbab berikutnya ("Batas keabsahan dan kegagalan model verifikasi solusi numerik vs analitik") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Bukti, data, dan contoh pendukung verifikasi solusi numerik vs analitik" sebagai bekal masuk; tanpa bekal itu, verifikasi solusi numerik vs analitik kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Batas keabsahan dan kegagalan model verifikasi solusi numerik vs analitik", yang memakai pokok ini sebagai langkah awal pengerjaannya. Kedudukan subbab ini pada cabang Konversi Energi dan Termofluida ditopang oleh pakem korelasi Dittus-Boelter untuk aliran turbulen dalam pipa; dari simpul itulah jalur belajar diteruskan ke pokok lain yang memakai hasil verifikasi solusi numerik vs analitik sebagai bahan mentahnya.</p>
+  <p>Langsung ditingkatkan dengan parameter relaksasi pada Subbab C.</p>
 
   <h4>Kesalahan umum</h4>
-  <p>Notasi pada verifikasi solusi numerik vs analitik rawan disalahbaca ketika lambang yang sama dipakai untuk dua makna berbeda saat konteksnya bergeser di dalam verifikasi solusi numerik vs analitik. Subbab ini menegaskan kembali arti tiap lambang saat pertama muncul, menekankan pakem sirip memperluas luas; efisiensinya di bawah 100%, dan menutup dengan daftar kekeliruan tulis yang wajib dihindari pembaca.</p>
+  <ul>
+    <li>Menimpa larik lama secara tidak sengaja saat ingin mengimplementasikan metode Jacobi murni.</li>
+    <li>Mencampur nilai batas yang seharusnya tetap ke dalam loop pembaruan interior.</li>
+  </ul>
 
   </details>
 
   <details>
-  <summary><h3>D. Batas keabsahan dan kegagalan model verifikasi solusi numerik vs analitik</h3></summary>
+  <summary><h3>C. Successive Over-Relaxation (SOR) dan Faktor Relaksasi Optimal</h3></summary>
 
   <p><strong>Brief:</strong></p>
 
   <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan verifikasi solusi numerik vs analitik secara tepat dalam rangkaian verifikasi solusi numerik vs analitik. Pada akhir subbab, pembaca sanggup membedakan verifikasi solusi numerik vs analitik dari pokok tetangga dalam bab yang sama dan memilih pendekatan yang tepat untuk masing-masing di dalam verifikasi solusi numerik vs analitik.</p>
+  <p>Mempercepat konvergensi Gauss-Seidel secara signifikan dengan menambahkan bobot relaksasi $\omega \in (1, 2)$.</p>
 
   <h4>Poin bahasan</h4>
   <ul>
-    <li>Pokok batas keabsahan dalam verifikasi solusi numerik vs analitik</li>
-    <li>Pokok kegagalan model verifikasi solusi numerik vs analitik pada subbab ini</li>
-    <li>Kerangka: LMTD lawan metode NTU-effectiveness pada penukar kalor; kerangka kerja terkait: radiasi mengikuti Stefan-Boltzmann epsilon sigma A T^4</li>
-    <li>Fokus bahasan: besaran penentu hasil pada pokok ini</li>
+    <li>Rumus kombinasi linear antara nilai lama dan prediksi Gauss-Seidel. Sumber: Özişik et al. (2017), Bab 5.</li>
+    <li>Peran $\omega$: $\omega \lt 1$ untuk under-relaxation (stabilisasi masalah nonlinear); $\omega = 1$ kembali ke Gauss-Seidel; $1 \lt \omega \lt 2$ untuk over-relaxation. Sumber: Patankar (1980), Bab 4.</li>
   </ul>
 
   <h4>Definisi &amp; notasi</h4>
-  <p>Definisi kerja yang dipakai sejak subbab ini: verifikasi solusi numerik vs analitik dipahami mengikuti pakem kelompok Perpindahan Kalor dan Massa — Fourier: q = -k A dT/dx pada konduksi tunak. Unsur istilah yang menyusunnya (verifikasi solusi numerik vs analitik) diurai lebih dulu, sebab kekeliruan pada verifikasi solusi numerik vs analitik umumnya berawal dari istilah yang tertukar. Setiap lambang diperkenalkan bersama nama besaran dan satuannya, lalu dipertahankan maknanya sampai bab berakhir.</p>
+  <p>$\omega$ adalah faktor relaksasi; $\omega_{\mathrm{opt}}$ meminimalkan jari-jari spektral iterasi.</p>
 
   <h4>Rumus &amp; prosedur</h4>
-  <p>Prosedur pada verifikasi solusi numerik vs analitik bertumpu pada pakem kelompok ini: radiasi mengikuti Stefan-Boltzmann epsilon sigma A T^4. Setiap pemakaiannya ditulis sebagai urutan langkah yang dapat diperiksa ulang oleh pembaca lain.</p>
   <ul>
-    <li>Tulis ulang soal verifikasi solusi numerik vs analitik dengan kalimat sendiri: apa datanya, apa yang dicari.</li>
-    <li>Periksa syarat berlakunya pakem pada data tersebut dan tuliskan alasan pemilihan kaidahnya di tepi pengerjaan.</li>
-    <li>Kerjakan substitusi tahap demi tahap tanpa melompat baris, jaga konsistensi satuan dan tanda pada setiap baris.</li>
-    <li>Tutup dengan uji balik: cocokkan hasil terhadap taksiran awal dan terhadap bunyi pertanyaan semula.</li>
+    <li>Pembaruan SOR: $T_{i,j}^{(k+1)} = (1 - \omega)T_{i,j}^{(k)} + \omega\,T_{i,j}^{\mathrm{GS}}$.</li>
+    <li>Estimasi $\omega_{\mathrm{opt}}$ untuk Laplace pada persegi $N\times N$ (Dirichlet penuh): $\omega_{\mathrm{opt}} = \frac{2}{1 + \sin(\pi / N)}$.</li>
   </ul>
 
   <h4>Contoh &amp; latihan</h4>
-  <p>Satu contoh penuh membuka subbab ini: dari situasi verifikasi solusi numerik vs analitik diambil kasus yang memuat verifikasi solusi numerik vs analitik, lalu verifikasi solusi numerik vs analitik dikerjakan mengikuti pakem faktor pengotoran menurunkan kinerja penukar kalor berjalan sampai diperoleh hasil yang ditafsirkan maknanya dalam situasi tersebut.</p>
   <ul>
-    <li>Latihan meniru: selesaikan kasus sejajar dengan mengganti data verifikasi solusi numerik vs analitik dari contoh, tanpa mengubah urutan langkahnya.</li>
-    <li>Latihan mengubah: susun ulang kasusnya sehingga verifikasi solusi numerik vs analitik harus dimulai dari besaran yang berbeda, dan jelaskan penyesuaian langkahnya.</li>
-    <li>Latihan menilai: bandingkan dua pengerjaan yang sama-sama sampai ke jawaban; tentukan mana yang alasannya sah dan tulis dasar penilaiannya.</li>
+    <li>Contoh: untuk grid interior $N=20$, $\omega_{\mathrm{opt}} \approx 1{,}73$ memangkas jumlah iterasi secara dramatis dibanding $\omega=1{,}0$.</li>
+    <li>Latihan: uji sensitivitas jumlah iterasi terhadap $\omega = 1{,}0,\ 1{,}3,\ 1{,}6,\ 1{,}9,\ 2{,}0$ dan amati divergensi saat $\omega \ge 2$.</li>
   </ul>
 
   <h4>Batas Cakupan</h4>
-  <p>Subbab ini hanya membahas pokok pada judulnya dalam verifikasi solusi numerik vs analitik. Ruang subbab sebelumnya ("Penerapan verifikasi solusi numerik vs analitik pada kasus nyata") dan subbab berikutnya ("Pertanyaan terbuka terkait verifikasi solusi numerik vs analitik") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
+  <p>Rumus tertutup $\omega_{\mathrm{opt}}$ eksak hanya untuk geometri persegi dengan batas Dirichlet seragam.</p>
 
   <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Penerapan verifikasi solusi numerik vs analitik pada kasus nyata" sebagai bekal masuk; tanpa bekal itu, verifikasi solusi numerik vs analitik kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Pertanyaan terbuka terkait verifikasi solusi numerik vs analitik", yang memakai pokok ini sebagai langkah awal pengerjaannya. Dalam susunan cabang Konversi Energi dan Termofluida, subbab ini menempati simpul yang menghubungkan verifikasi solusi numerik vs analitik dengan pakem LMTD lawan metode NTU-effectiveness pada penukar kalor; menguasainya membuat pakem-pakem tetangga dalam bab ini terbaca sebagai satu kesatuan.</p>
-
-  </details>
-
-  <details>
-  <summary><h3>E. Pertanyaan terbuka terkait verifikasi solusi numerik vs analitik</h3></summary>
-
-  <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan verifikasi solusi numerik vs analitik secara tepat dalam rangkaian verifikasi solusi numerik vs analitik. Keberhasilan subbab ini tampak ketika pembaca mengerjakan ulang pokok verifikasi solusi numerik vs analitik tanpa membuka contoh dan mampu menyebutkan syarat yang membuat pengerjaannya sah.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok pertanyaan terbuka terkait verifikasi solusi numerik vs analitik dalam verifikasi solusi numerik vs analitik</li>
-    <li>Kerangka: faktor pengotoran menurunkan kinerja penukar kalor berjalan; kerangka kerja terkait: radiasi mengikuti Stefan-Boltzmann epsilon sigma A T^4</li>
-    <li>Fokus bahasan: batas penggunaannya di luar konteks bab ini</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Pengertian pokok yang dikunci di subbab ini ialah verifikasi solusi numerik vs analitik, dibaca persis dalam pakem kelompok Perpindahan Kalor dan Massa: radiasi mengikuti Stefan-Boltzmann epsilon sigma A T^4. Pembaca dikenalkan pada kosakata pokoknya — verifikasi solusi numerik vs analitik — beserta notasi penulisannya sebelum masuk ke pengerjaan. Bila satu lambang muncul dalam dua konteks di verifikasi solusi numerik vs analitik, perbedaannya ditandai secara eksplisit agar tidak terbawa keliru ke subbab berikutnya.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Rumus tumpuan subbab ini adalah pakem kelompok berikut: Nusselt Nu = h L/k; Nu = 1 berarti konduksi murni. Hubungan itu dipakai hanya setelah syarat pada data terpenuhi, bukan dihafal lepas dari konteks verifikasi solusi numerik vs analitik.</p>
-  <ul>
-    <li>Catat besaran yang diketahui dan yang ditanyakan pada verifikasi solusi numerik vs analitik, lengkap dengan satuan dan tandanya.</li>
-    <li>Tentukan kaidah dari pakem di atas yang syaratnya cocok dengan data; bila syaratnya tidak terpenuhi, kembali ke definisi pada label sebelumnya.</li>
-    <li>Ganti nilai ke dalam rumus selangkah demi selangkah — satu baris untuk satu operasi — supaya titik kekeliruan mudah dilacak.</li>
-    <li>Periksa hasil dengan taksiran kasar dan dengan memasukkannya kembali ke hubungan awal; hasil baru diterima bila kedua pemeriksaan itu lolos.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Contoh yang dikerjakan sampai tuntas memakai sebuah soal terstruktur tentang verifikasi solusi numerik vs analitik yang memuat verifikasi solusi numerik vs analitik: diketahui dan ditanyakan ditulis lebih dulu, pakem LMTD lawan metode NTU-effectiveness pada penukar kalor diterapkan pada verifikasi solusi numerik vs analitik baris demi baris disertai alasan tiap langkah, dan hasil akhirnya ditafsirkan kembali ke bunyi soal — tidak berhenti pada angka.</p>
-  <ul>
-    <li>Soal tiruan: kerjakan kembali contoh dengan data pada verifikasi solusi numerik vs analitik diganti; selesaikan sebelum membuka pembahasan.</li>
-    <li>Soal ubahan: tukar besaran yang ditanyakan pada verifikasi solusi numerik vs analitik, lalu tunjukkan langkah mana yang berubah karenanya.</li>
-    <li>Soal penalaran: periksa pengerjaan teman yang disediakan di subbab ini, temukan baris pertamanya yang keliru, dan perbaiki dengan alasan tertulis.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Di sini verifikasi solusi numerik vs analitik dibatasi pada pokok judul subbab ini saja. Ruang subbab sebelumnya ("Batas keabsahan dan kegagalan model verifikasi solusi numerik vs analitik") dan subbab berikutnya ("Teknik pengukuran yang terkait dengan verifikasi solusi numerik vs analitik") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Batas keabsahan dan kegagalan model verifikasi solusi numerik vs analitik" sebagai bekal masuk; tanpa bekal itu, verifikasi solusi numerik vs analitik kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Teknik pengukuran yang terkait dengan verifikasi solusi numerik vs analitik", yang memakai pokok ini sebagai langkah awal pengerjaannya. Pada peta cabang Konversi Energi dan Termofluida, pokok ini bertumpu pada pakem sirip memperluas luas; efisiensinya di bawah 100% dan menjadi prasyarat membaca pakem lain dalam bab yang sama.</p>
-
-  </details>
-
-  <details>
-  <summary><h3>F. Teknik pengukuran yang terkait dengan verifikasi solusi numerik vs analitik</h3></summary>
-
-  <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan verifikasi solusi numerik vs analitik secara tepat dalam rangkaian verifikasi solusi numerik vs analitik. Pada akhir subbab, pembaca sanggup membedakan verifikasi solusi numerik vs analitik dari pokok tetangga dalam bab yang sama dan memilih pendekatan yang tepat untuk masing-masing di dalam verifikasi solusi numerik vs analitik.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok teknik pengukuran yang terkait dengan verifikasi solusi numerik vs analitik dalam verifikasi solusi numerik vs analitik</li>
-    <li>Kerangka: korelasi Dittus-Boelter untuk aliran turbulen dalam pipa; dimensi hitung terkait: faktor pengotoran menurunkan kinerja penukar kalor berjalan</li>
-    <li>Fokus bahasan: batas penggunaannya di luar konteks bab ini</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Definisi kerja yang dipakai sejak subbab ini: verifikasi solusi numerik vs analitik dipahami mengikuti pakem kelompok Perpindahan Kalor dan Massa — sirip memperluas luas; efisiensinya di bawah 100%. Unsur istilah yang menyusunnya (verifikasi solusi numerik vs analitik) diurai lebih dulu, sebab kekeliruan pada verifikasi solusi numerik vs analitik umumnya berawal dari istilah yang tertukar. Setiap lambang diperkenalkan bersama nama besaran dan satuannya, lalu dipertahankan maknanya sampai bab berakhir.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Prosedur pada verifikasi solusi numerik vs analitik bertumpu pada pakem kelompok ini: Nusselt Nu = h L/k; Nu = 1 berarti konduksi murni. Setiap pemakaiannya ditulis sebagai urutan langkah yang dapat diperiksa ulang oleh pembaca lain.</p>
-  <ul>
-    <li>Tulis ulang soal verifikasi solusi numerik vs analitik dengan kalimat sendiri: apa datanya, apa yang dicari.</li>
-    <li>Periksa syarat berlakunya pakem pada data tersebut dan tuliskan alasan pemilihan kaidahnya di tepi pengerjaan.</li>
-    <li>Kerjakan substitusi tahap demi tahap tanpa melompat baris, jaga konsistensi satuan dan tanda pada setiap baris.</li>
-    <li>Tutup dengan uji balik: cocokkan hasil terhadap taksiran awal dan terhadap bunyi pertanyaan semula.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Satu contoh penuh membuka subbab ini: dari situasi verifikasi solusi numerik vs analitik diambil kasus yang memuat verifikasi solusi numerik vs analitik, lalu verifikasi solusi numerik vs analitik dikerjakan mengikuti pakem radiasi mengikuti Stefan-Boltzmann epsilon sigma A T^4 sampai diperoleh hasil yang ditafsirkan maknanya dalam situasi tersebut.</p>
-  <ul>
-    <li>Latihan meniru: selesaikan kasus sejajar dengan mengganti data verifikasi solusi numerik vs analitik dari contoh, tanpa mengubah urutan langkahnya.</li>
-    <li>Latihan mengubah: susun ulang kasusnya sehingga verifikasi solusi numerik vs analitik harus dimulai dari besaran yang berbeda, dan jelaskan penyesuaian langkahnya.</li>
-    <li>Latihan menilai: bandingkan dua pengerjaan yang sama-sama sampai ke jawaban; tentukan mana yang alasannya sah dan tulis dasar penilaiannya.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Di sini verifikasi solusi numerik vs analitik dibatasi pada pokok judul subbab ini saja. Ruang subbab sebelumnya ("Pertanyaan terbuka terkait verifikasi solusi numerik vs analitik") dan subbab berikutnya ("Perbandingan dengan pendekatan lain dalam verifikasi solusi numerik vs analitik") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Pertanyaan terbuka terkait verifikasi solusi numerik vs analitik" sebagai bekal masuk; tanpa bekal itu, verifikasi solusi numerik vs analitik kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Perbandingan dengan pendekatan lain dalam verifikasi solusi numerik vs analitik", yang memakai pokok ini sebagai langkah awal pengerjaannya. Dalam susunan cabang Konversi Energi dan Termofluida, subbab ini menempati simpul yang menghubungkan verifikasi solusi numerik vs analitik dengan pakem korelasi Dittus-Boelter untuk aliran turbulen dalam pipa; menguasainya membuat pakem-pakem tetangga dalam bab ini terbaca sebagai satu kesatuan.</p>
+  <p>Membantu pemecahan grid 2-D halus untuk studi independensi mesh Bab 16.</p>
 
   <h4>Kesalahan umum</h4>
-  <p>Pada verifikasi solusi numerik vs analitik, kekeliruan khas pembaca adalah tertukar antara verifikasi solusi numerik vs analitik dan pokok tetangga dalam bab yang sama, serta lalai menuliskan satuan atau tanda pada hasil antara. Karena itu subbab ini meletakkan dua pengerjaan berdampingan — yang keliru dan yang benar — dan meminta pembaca menemukan baris pertama yang menyimpang sebelum membaca perbaikannya.</p>
+  <ul>
+    <li>Menggunakan $\omega \ge 2$ yang pasti menyebabkan divergensi numerik.</li>
+    <li>Memakai over-relaxation agresif ($\omega \approx 1{,}9$) pada masalah batas radiasi sangat nonlinear (seharusnya under-relaxation).</li>
+  </ul>
 
   </details>
 
   <details>
-  <summary><h3>G. Perbandingan dengan pendekatan lain dalam verifikasi solusi numerik vs analitik</h3></summary>
+  <summary><h3>D. Metode Sapuan Garis (Line-by-Line TDMA / ADI Tunak)</h3></summary>
 
   <p><strong>Brief:</strong></p>
 
   <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan verifikasi solusi numerik vs analitik secara tepat dalam rangkaian verifikasi solusi numerik vs analitik. Pada akhir subbab, pembaca sanggup membedakan verifikasi solusi numerik vs analitik dari pokok tetangga dalam bab yang sama dan memilih pendekatan yang tepat untuk masing-masing di dalam verifikasi solusi numerik vs analitik.</p>
+  <p>Menggabungkan kecepatan TDMA pada satu arah dengan iterasi garis pada arah tegak lurus untuk mempercepat transmisi informasi batas 2-D.</p>
 
   <h4>Poin bahasan</h4>
   <ul>
-    <li>Pokok perbandingan dengan pendekatan lain dalam verifikasi solusi numerik vs analitik dalam verifikasi solusi numerik vs analitik</li>
-    <li>Kerangka: Fourier: q = -k A dT/dx pada konduksi tunak; dimensi hitung terkait: Nusselt Nu = h L/k; Nu = 1 berarti konduksi murni</li>
-    <li>Fokus bahasan: butir yang diteruskan dari pokok ini ke subbab berikutnya</li>
+    <li>Menganggap node tetangga arah vertikal sementara diketahui dan menyelesaikan satu baris penuh secara simultan dengan TDMA. Sumber: Patankar (1980), Bab 4.</li>
+    <li>Pembaruan bergantian baris (horizontal) dan kolom (vertikal) menyebarkan pengaruh batas ke seluruh domain jauh lebih cepat daripada titik-demi-titik. Sumber: Özişik et al. (2017), Bab 5.</li>
   </ul>
 
   <h4>Definisi &amp; notasi</h4>
-  <p>Subbab ini membuka dengan menegaskan arti verifikasi solusi numerik vs analitik sebagaimana dirumuskan pakem kelompok Perpindahan Kalor dan Massa: LMTD lawan metode NTU-effectiveness pada penukar kalor. Unsur istilah yang menyusunnya (verifikasi solusi numerik vs analitik) diurai lebih dulu, sebab kekeliruan pada verifikasi solusi numerik vs analitik umumnya berawal dari istilah yang tertukar. Setiap lambang diperkenalkan bersama nama besaran dan satuannya, lalu dipertahankan maknanya sampai bab berakhir.</p>
+  <p>Satu sapuan terdiri atas penyelesaian $N_y^{\mathrm{int}}$ sistem tridiagonal berukuran $N_x^{\mathrm{int}}$.</p>
 
   <h4>Rumus &amp; prosedur</h4>
-  <p>Kaidah hitung yang mengatur verifikasi solusi numerik vs analitik diringkas oleh pakem kelompok berikut: radiasi mengikuti Stefan-Boltzmann epsilon sigma A T^4. Subbab ini menurunkan kaidah itu dari definisi, lalu memakainya dalam prosedur baku berikut.</p>
   <ul>
-    <li>Berangkat dari definisi verifikasi solusi numerik vs analitik pada label sebelumnya, tuliskan hubungan yang menghubungkan besaran diketahui dengan yang ditanyakan.</li>
-    <li>Susun data ke bentuk yang diminta kaidah (samakan satuan, rapikan tanda, kelompokkan suku sejenis bila ada).</li>
-    <li>Jalankan prosedur baris demi baris; di setiap pergantian baris, sebutkan kaidah yang dipakai agar pengerjaan dapat diaudit.</li>
-    <li>Nilai hasil dengan dua cara: taksiran kewajaran dan pengerjaan balik dari jawaban menuju data awal.</li>
+    <li>Persamaan garis ke-$j$: $T_{i-1,j}^{(k+1)} - 4T_{i,j}^{(k+1)} + T_{i+1,j}^{(k+1)} = -(T_{i,j-1}^{(k+1)} + T_{i,j+1}^{(k)})$.</li>
   </ul>
 
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh terpandu pada subbab ini menuntaskan satu kasus verifikasi solusi numerik vs analitik dari awal sampai akhir: rumusan soal, penerapan pakem Fourier: q = -k A dT/dx pada konduksi tunak pada verifikasi solusi numerik vs analitik, sampai penafsiran hasil — setiap baris hitungan diberi keterangan kaidah yang sedang dipakai.</p>
   <ul>
-    <li>Kerjakan soal dengan pola contoh tetapi data verifikasi solusi numerik vs analitik yang baru; kunci hanya memuat hasil akhir, jadi langkah harus ditulis lengkap.</li>
-    <li>Buat satu soal setara tentang verifikasi solusi numerik vs analitik dari konteks bab ini, tukarkan dengan pembaca lain, dan nilai pengerjaannya memakai daftar periksa subbab ini.</li>
-    <li>Tutup subbab dengan satu soal campuran yang memadukan subbab ini dengan subbab sebelumnya dalam bab yang sama.</li>
+    <li>Contoh: menjelaskan mengapa metode sapuan garis jauh lebih tangguh pada domain persegi panjang ramping berasio aspek tinggi (mis. pelat sirip panjang).</li>
+    <li>Latihan: bandingkan jumlah iterasi Gauss-Seidel titik dengan sapuan garis pada pelat $40\times 10$.</li>
   </ul>
 
   <h4>Batas Cakupan</h4>
-  <p>Subbab ini hanya membahas pokok pada judulnya dalam verifikasi solusi numerik vs analitik. Ruang subbab sebelumnya ("Teknik pengukuran yang terkait dengan verifikasi solusi numerik vs analitik") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
+  <p>Tidak membahas metode multigrid geometris maupun Krylov (GMRES/BiCGSTAB).</p>
 
   <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Teknik pengukuran yang terkait dengan verifikasi solusi numerik vs analitik" sebagai bekal masuk; tanpa bekal itu, verifikasi solusi numerik vs analitik kehilangan titik berangkatnya. Sebagai subbab penutup bab, pokok ini merangkum bekal verifikasi solusi numerik vs analitik untuk dipakai pada bab berikutnya, "Keterbatasan perangkat lunak". Kedudukan subbab ini pada cabang Konversi Energi dan Termofluida ditopang oleh pakem korelasi Dittus-Boelter untuk aliran turbulen dalam pipa; dari simpul itulah jalur belajar diteruskan ke pokok lain yang memakai hasil verifikasi solusi numerik vs analitik sebagai bahan mentahnya.</p>
+  <p>Beririsan erat dengan metode ADI transien pada Bab 12.</p>
+
+  <h4>Kesalahan umum</h4>
+  <ul>
+    <li>Menyapu hanya sepanjang sumbu panjang dan mengabaikan arah pendek yang berkopling kuat.</li>
+    <li>Lupa memperbarui batas akhir baris ketika memasukkan suku ruas kanan TDMA.</li>
+  </ul>
+
+  </details>
+
+  <details>
+  <summary><h3>E. Kriteria Pemilihan Solver Berdasarkan Ukuran Masalah</h3></summary>
+
+  <p><strong>Brief:</strong></p>
+
+  <h4>Tujuan</h4>
+  <p>Menyusun pedoman keputusan rekayasa dalam memilih eliminasi langsung, TDMA, atau metode iteratif berdasarkan jumlah node dan struktur matriks.</p>
+
+  <h4>Poin bahasan</h4>
+  <ul>
+    <li>Masalah 1-D tunak/transien: selalu gunakan TDMA ($\mathcal{O}(N)$). Sumber: Patankar (1980), Bab 4.</li>
+    <li>Masalah 2-D kecil ($M \le 2000$): solver langsung sparse (LU) sangat cepat dan bebas isu konvergensi iterasi. Sumber: Özişik et al. (2017), Bab 5.</li>
+    <li>Masalah 2-D besar atau nonlinear: gunakan Gauss-Seidel/SOR/sapuan garis dengan under-relaxation pada koefisien nonlinear. Sumber: Patankar (1980), Bab 4.</li>
+  </ul>
+
+  <h4>Definisi &amp; notasi</h4>
+  <p>$M$ adalah total jumlah variabel tak diketahui; biaya LU pita sekitar $\mathcal{O}(M b_w^2)$.</p>
+
+  <h4>Rumus &amp; prosedur</h4>
+  <ul>
+    <li>Skala perbandingan operasi: Gauss penuh $\mathcal{O}(M^3)$, LU pita $\mathcal{O}(M b_w^2)$, TDMA $\mathcal{O}(M)$.</li>
+  </ul>
+
+  <h4>Contoh &amp; latihan</h4>
+  <ul>
+    <li>Contoh: membandingkan waktu penyelesaian antara `numpy.linalg.solve` (padat) dan SOR untuk pelat $100\times 100$ ($M=10{,}000$).</li>
+    <li>Latihan: pilih solver paling rasional untuk masalah isolasi pipa 2-D dengan 500 node dan satu batas radiasi nonlinear.</li>
+  </ul>
+
+  <h4>Batas Cakupan</h4>
+  <p>Fokus pada komputasi CPU desktop/skrip Python rekayasa pengantar.</p>
+
+  <h4>Keterkaitan</h4>
+  <p>Menjadi bekal praktis sebelum memasuki formulasi FVM (Bab 9) dan transien (Bab 10–13).</p>
+
+  <h4>Kesalahan umum</h4>
+  <ul>
+    <li>Menggunakan solver langsung padat untuk masalah 3-D berukuran puluhan ribu node.</li>
+    <li>Lupa bahwa masalah nonlinear tetap membutuhkan iterasi luar meskipun solver linear dalamnya bersifat langsung.</li>
+  </ul>
 
   </details>
 
 </details>
 
 <details>
-<summary><h2>Bab 8: Keterbatasan perangkat lunak</h2></summary>
+<summary><h2>Bab 8: Bentuk Diskret Silindris dan Polar untuk Pipa serta Poros</h2></summary>
 
-<p><em>Konteks bab:</em> Di dalam susunan buku, bab ini termasuk kelompok bahasan buku "Angka untuk Panas: Metode Numerik Konduksi Pengantar" (Bidang Teknik Mesin, cabang Konversi Energi dan Termofluida, kelompok Perpindahan Kalor dan Massa). Isi bab bergerak melalui besaran penentu dan hubungan dasar keterbatasan perangkat lunak; Mekanisme keterbatasan perangkat lunak langkah demi langkah; Batas keabsahan dan kegagalan model keterbatasan perangkat lunak; Salah tafsir yang lazim mengenai keterbatasan perangkat lunak. Uraian lengkapnya mengikuti Batas Cakupan buku yang tertulis pada awal berkas, dengan keterbatasan perangkat lunak sebagai benang merah bahasannya.</p>
+<p><strong>Catatan:</strong> Bab ini memperluas metode beda hingga ke koordinat silindris 1-D radial ($r$) dan 2-D ($r,z$) untuk menganalisis pipa berisolasi, dinding silinder tebal, dan poros berpendingin.</p>
 
   <details>
-  <summary><h3>A. Besaran penentu dan hubungan dasar keterbatasan perangkat lunak</h3></summary>
+  <summary><h3>A. Persamaan Konduksi Radial Silindris 1-D</h3></summary>
 
   <p><strong>Brief:</strong></p>
 
   <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan keterbatasan perangkat lunak secara tepat dalam rangkaian keterbatasan perangkat lunak. Tujuan ini terukur dari langkah tertulis yang lengkap pada soal setara mengenai keterbatasan perangkat lunak — bukan dari jawaban akhir yang ditebak tanpa alasan.</p>
+  <p>Menurunkan persamaan beda hingga untuk konduksi radial tunak dalam dinding pipa dan memeriksa penanganan faktor geometri $1/r$.</p>
 
   <h4>Poin bahasan</h4>
   <ul>
-    <li>Pokok besaran penentu dalam keterbatasan perangkat lunak</li>
-    <li>Pokok hubungan dasar keterbatasan perangkat lunak pada subbab ini</li>
-    <li>Kerangka: Fourier: q = -k A dT/dx pada konduksi tunak; kerangka kerja terkait: korelasi Dittus-Boelter untuk aliran turbulen dalam pipa</li>
-    <li>Fokus bahasan: penerapannya pada contoh dalam bab yang sama</li>
+    <li>Bentuk diferensial silindris 1-D: $\frac{1}{r}\frac{d}{dr}\left(k r \frac{dT}{dr}\right) + \dot{q} = 0$. Sumber: Bergman et al. (2018), Bab 3.</li>
+    <li>Konservasi luas permukaan melingkar: luas aliran kalor meningkat sebanding dengan jari-jari $r$. Sumber: Çengel &amp; Ghajar (2020), Bab 5.</li>
   </ul>
 
   <h4>Definisi &amp; notasi</h4>
-  <p>Subbab ini membuka dengan menegaskan arti keterbatasan perangkat lunak sebagaimana dirumuskan pakem kelompok Perpindahan Kalor dan Massa: faktor pengotoran menurunkan kinerja penukar kalor berjalan. Istilah penyusunnya — keterbatasan perangkat lunak — didefinisikan satu per satu sebelum dipakai, dan istilah yang mirip tetapi berlainan makna ditegaskan batasnya terhadap pokok tetangga di dalam keterbatasan perangkat lunak. Notasi serta singkatan ditulis lengkap saat pertama kali muncul (nama besaran, simbol, dan satuannya bila ada), kemudian dipakai secara konsisten sampai akhir bab; lambang yang sama tidak dibiarkan bergeser arti antar subbab.</p>
+  <p>$r_i$ jari-jari node ke-$i$ ($\mathrm{m}$); $r_{i+1/2} = r_i + \Delta r/2$; $r_{i-1/2} = r_i - \Delta r/2$.</p>
 
   <h4>Rumus &amp; prosedur</h4>
-  <p>Kaidah hitung yang mengatur keterbatasan perangkat lunak diringkas oleh pakem kelompok berikut: radiasi mengikuti Stefan-Boltzmann epsilon sigma A T^4. Subbab ini menurunkan kaidah itu dari definisi, lalu memakainya dalam prosedur baku berikut.</p>
   <ul>
-    <li>Berangkat dari definisi keterbatasan perangkat lunak pada label sebelumnya, tuliskan hubungan yang menghubungkan besaran diketahui dengan yang ditanyakan.</li>
-    <li>Susun data ke bentuk yang diminta kaidah (samakan satuan, rapikan tanda, kelompokkan suku sejenis bila ada).</li>
-    <li>Jalankan prosedur baris demi baris; di setiap pergantian baris, sebutkan kaidah yang dipakai agar pengerjaan dapat diaudit.</li>
-    <li>Nilai hasil dengan dua cara: taksiran kewajaran dan pengerjaan balik dari jawaban menuju data awal.</li>
+    <li>Bentuk konservatif node interior ($k$ konstan): $\frac{1}{r_i \Delta r}\left[r_{i+1/2}\frac{T_{i+1}-T_i}{\Delta r} - r_{i-1/2}\frac{T_i-T_{i-1}}{\Delta r}\right] + \frac{\dot{q}}{k} = 0$.</li>
+    <li>Solusi analitik batas Dirichlet ($r_1, r_2$, $\dot{q}=0$): $T(r) = T_1 + (T_2 - T_1)\frac{\ln(r/r_1)}{\ln(r_2/r_1)}$.</li>
   </ul>
 
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh terpandu pada subbab ini menuntaskan satu kasus keterbatasan perangkat lunak dari awal sampai akhir: rumusan soal, penerapan pakem Nusselt Nu = h L/k; Nu = 1 berarti konduksi murni pada keterbatasan perangkat lunak, sampai penafsiran hasil — setiap baris hitungan diberi keterangan kaidah yang sedang dipakai.</p>
   <ul>
-    <li>Kerjakan soal dengan pola contoh tetapi data keterbatasan perangkat lunak yang baru; kunci hanya memuat hasil akhir, jadi langkah harus ditulis lengkap.</li>
-    <li>Buat satu soal setara tentang keterbatasan perangkat lunak dari konteks bab ini, tukarkan dengan pembaca lain, dan nilai pengerjaannya memakai daftar periksa subbab ini.</li>
-    <li>Tutup subbab dengan satu soal campuran yang memadukan subbab ini dengan subbab sebelumnya dalam bab yang sama.</li>
+    <li>Contoh: pipa baja ($r_1=0{,}05\ \mathrm{m}$, $r_2=0{,}10\ \mathrm{m}$, $\Delta r=0{,}0125\ \mathrm{m}$) menunjukkan penurunan suhu lebih curam di dekat dinding dalam karena luas perpindahan lebih kecil.</li>
+    <li>Latihan: bandingkan hasil skema konservatif di atas terhadap bentuk non-konservatif $\frac{d^2T}{dr^2} + \frac{1}{r}\frac{dT}{dr} = 0$.</li>
   </ul>
 
   <h4>Batas Cakupan</h4>
-  <p>Ruang lingkup subbab ini ialah pokok judulnya di dalam keterbatasan perangkat lunak. Ruang subbab berikutnya ("Mekanisme keterbatasan perangkat lunak langkah demi langkah") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
+  <p>Berlaku untuk domain simetri sumbu penuh tanpa variasi sudut $\theta$ maupun aksial $z$.</p>
 
   <h4>Keterkaitan</h4>
-  <p>Sebagai subbab pembuka, keterbatasan perangkat lunak meletakkan bekal bagi seluruh rangkaian keterbatasan perangkat lunak. Ke depan, hasilnya diteruskan ke "Mekanisme keterbatasan perangkat lunak langkah demi langkah", yang memakai pokok ini sebagai langkah awal pengerjaannya. Kedudukan subbab ini pada cabang Konversi Energi dan Termofluida ditopang oleh pakem korelasi Dittus-Boelter untuk aliran turbulen dalam pipa; dari simpul itulah jalur belajar diteruskan ke pokok lain yang memakai hasil keterbatasan perangkat lunak sebagai bahan mentahnya.</p>
+  <p>Terhubung ke prinsip konservasi FVM pada Bab 9 dan isolasi pipa industri pada Bab 14.</p>
 
   <h4>Kesalahan umum</h4>
-  <p>Notasi pada keterbatasan perangkat lunak rawan disalahbaca ketika lambang yang sama dipakai untuk dua makna berbeda saat konteksnya bergeser di dalam keterbatasan perangkat lunak. Subbab ini menegaskan kembali arti tiap lambang saat pertama muncul, menekankan pakem radiasi mengikuti Stefan-Boltzmann epsilon sigma A T^4, dan menutup dengan daftar kekeliruan tulis yang wajib dihindari pembaca.</p>
+  <ul>
+    <li>Menggunakan rumus Kartesius linear pada silinder berdinding tebal ($r_2/r_1 \gt 1{,}2$).</li>
+    <li>Salah menulis suku $r$ di luar dan di dalam turunan sehingga tidak mengonservasi laju kalor total.</li>
+  </ul>
 
   </details>
 
   <details>
-  <summary><h3>B. Mekanisme keterbatasan perangkat lunak langkah demi langkah</h3></summary>
+  <summary><h3>B. Penanganan Node Pusat Sumbu ($r = 0$) pada Silinder Pejal</h3></summary>
 
   <p><strong>Brief:</strong></p>
 
   <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan keterbatasan perangkat lunak secara tepat dalam rangkaian keterbatasan perangkat lunak. Pada akhir subbab, pembaca sanggup membedakan keterbatasan perangkat lunak dari pokok tetangga dalam bab yang sama dan memilih pendekatan yang tepat untuk masing-masing di dalam keterbatasan perangkat lunak.</p>
+  <p>Menghindari pembagian dengan nol di sumbu tengah ($r=0$) dengan menggunakan aturan L'Hôpital dan neraca energi sel silinder kecil.</p>
 
   <h4>Poin bahasan</h4>
   <ul>
-    <li>Pokok mekanisme keterbatasan perangkat lunak langkah demi langkah dalam keterbatasan perangkat lunak</li>
-    <li>Kerangka: Fourier: q = -k A dT/dx pada konduksi tunak; dimensi hitung terkait: korelasi Dittus-Boelter untuk aliran turbulen dalam pipa</li>
-    <li>Fokus bahasan: cara memeriksa kebenaran hasil pada pokok ini</li>
+    <li>Singularitas semu $1/r \to \infty$ di pusat silinder pejal atau poros. Sumber: Özişik et al. (2017), Bab 4.</li>
+    <li>Kondisi simetri radial $\left.\frac{\partial T}{\partial r}\right|_{r=0} = 0$ memastikan gradien hilang dan temperatur berhingga. Sumber: Bergman et al. (2018), Bab 4.</li>
   </ul>
 
   <h4>Definisi &amp; notasi</h4>
-  <p>Definisi kerja yang dipakai sejak subbab ini: keterbatasan perangkat lunak dipahami mengikuti pakem kelompok Perpindahan Kalor dan Massa — Fourier: q = -k A dT/dx pada konduksi tunak. Istilah penyusunnya — keterbatasan perangkat lunak — didefinisikan satu per satu sebelum dipakai, dan istilah yang mirip tetapi berlainan makna ditegaskan batasnya terhadap pokok tetangga di dalam keterbatasan perangkat lunak. Notasi serta singkatan ditulis lengkap saat pertama kali muncul (nama besaran, simbol, dan satuannya bila ada), kemudian dipakai secara konsisten sampai akhir bab; lambang yang sama tidak dibiarkan bergeser arti antar subbab.</p>
+  <p>Sel pusat berbentuk silinder pejal berjari-jari $\Delta r/2$ dengan luas keliling $2\pi(\Delta r/2)L$ dan volume $\pi(\Delta r/2)^2 L$.</p>
 
   <h4>Rumus &amp; prosedur</h4>
-  <p>Prosedur pada keterbatasan perangkat lunak bertumpu pada pakem kelompok ini: radiasi mengikuti Stefan-Boltzmann epsilon sigma A T^4. Setiap pemakaiannya ditulis sebagai urutan langkah yang dapat diperiksa ulang oleh pembaca lain.</p>
   <ul>
-    <li>Tulis ulang soal keterbatasan perangkat lunak dengan kalimat sendiri: apa datanya, apa yang dicari.</li>
-    <li>Periksa syarat berlakunya pakem pada data tersebut dan tuliskan alasan pemilihan kaidahnya di tepi pengerjaan.</li>
-    <li>Kerjakan substitusi tahap demi tahap tanpa melompat baris, jaga konsistensi satuan dan tanda pada setiap baris.</li>
-    <li>Tutup dengan uji balik: cocokkan hasil terhadap taksiran awal dan terhadap bunyi pertanyaan semula.</li>
+    <li>Bentuk L'Hôpital (1-D radial): $\lim_{r\to 0}\frac{1}{r}\frac{d}{dr}\left(r\frac{dT}{dr}\right) = 2\frac{d^2T}{dr^2}$.</li>
+    <li>Persamaan node pusat $i=0$ (dengan pembangkitan panas $\dot{q}$): $4(T_1 - T_0) + \frac{\dot{q}\,\Delta r^2}{k} = 0 \Rightarrow T_0 = T_1 + \frac{\dot{q}\,\Delta r^2}{4k}$.</li>
   </ul>
 
   <h4>Contoh &amp; latihan</h4>
-  <p>Satu contoh penuh membuka subbab ini: dari situasi keterbatasan perangkat lunak diambil kasus yang memuat keterbatasan perangkat lunak, lalu keterbatasan perangkat lunak dikerjakan mengikuti pakem sirip memperluas luas; efisiensinya di bawah 100% sampai diperoleh hasil yang ditafsirkan maknanya dalam situasi tersebut.</p>
   <ul>
-    <li>Latihan meniru: selesaikan kasus sejajar dengan mengganti data keterbatasan perangkat lunak dari contoh, tanpa mengubah urutan langkahnya.</li>
-    <li>Latihan mengubah: susun ulang kasusnya sehingga keterbatasan perangkat lunak harus dimulai dari besaran yang berbeda, dan jelaskan penyesuaian langkahnya.</li>
-    <li>Latihan menilai: bandingkan dua pengerjaan yang sama-sama sampai ke jawaban; tentukan mana yang alasannya sah dan tulis dasar penilaiannya.</li>
+    <li>Contoh: memverifikasi persamaan node pusat terhadap solusi analitik silinder pejal $T(r) = T_s + \frac{\dot{q}R^2}{4k}(1 - r^2/R^2)$: untuk $r=\Delta r$, tepat $T_0 - T_1 = \frac{\dot{q}\Delta r^2}{4k}$!</li>
+    <li>Latihan: turunkan persamaan serupa untuk bola pejal di $r=0$ (faktor $6$ menggantikan $4$).</li>
   </ul>
 
   <h4>Batas Cakupan</h4>
-  <p>Di sini keterbatasan perangkat lunak dibatasi pada pokok judul subbab ini saja. Ruang subbab sebelumnya ("Besaran penentu dan hubungan dasar keterbatasan perangkat lunak") dan subbab berikutnya ("Batas keabsahan dan kegagalan model keterbatasan perangkat lunak") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
+  <p>Hanya berlaku bila sumbu $r=0$ merupakan bagian dari domain pejal (bukan pipa berongga).</p>
 
   <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Besaran penentu dan hubungan dasar keterbatasan perangkat lunak" sebagai bekal masuk; tanpa bekal itu, keterbatasan perangkat lunak kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Batas keabsahan dan kegagalan model keterbatasan perangkat lunak", yang memakai pokok ini sebagai langkah awal pengerjaannya. Dalam susunan cabang Konversi Energi dan Termofluida, subbab ini menempati simpul yang menghubungkan keterbatasan perangkat lunak dengan pakem LMTD lawan metode NTU-effectiveness pada penukar kalor; menguasainya membuat pakem-pakem tetangga dalam bab ini terbaca sebagai satu kesatuan.</p>
+  <p>Penting untuk pemodelan batang bahan bakar silindris dan poros panas.</p>
 
   <h4>Kesalahan umum</h4>
-  <p>Pada keterbatasan perangkat lunak, kekeliruan khas pembaca adalah tertukar antara keterbatasan perangkat lunak dan pokok tetangga dalam bab yang sama, serta lalai menuliskan satuan atau tanda pada hasil antara. Karena itu subbab ini meletakkan dua pengerjaan berdampingan — yang keliru dan yang benar — dan meminta pembaca menemukan baris pertama yang menyimpang sebelum membaca perbaikannya.</p>
+  <ul>
+    <li>Memasukkan $r_0 = 0$ ke rumus node interior sehingga program gagal akibat <em>ZeroDivisionError</em>.</li>
+    <li>Menggunakan faktor $2$ Kartesius alih-alih faktor $4$ silindris di pusat $r=0$.</li>
+  </ul>
 
   </details>
 
   <details>
-  <summary><h3>C. Batas keabsahan dan kegagalan model keterbatasan perangkat lunak</h3></summary>
+  <summary><h3>C. Konduksi Aksisimetris 2-D ($r, z$)</h3></summary>
 
   <p><strong>Brief:</strong></p>
 
   <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan keterbatasan perangkat lunak secara tepat dalam rangkaian keterbatasan perangkat lunak. Pembaca dinyatakan tuntas bila sanggup memeriksa kewajaran hasil keterbatasan perangkat lunak dan menunjukkan letak kekeliruan pada pengerjaan yang sengaja dibuat menyimpang.</p>
+  <p>Menyusun molekul lima titik untuk silinder berhingga atau sirip melingkar dengan variasi temperatur arah radial dan aksial.</p>
 
   <h4>Poin bahasan</h4>
   <ul>
-    <li>Pokok batas keabsahan dalam keterbatasan perangkat lunak</li>
-    <li>Pokok kegagalan model keterbatasan perangkat lunak pada subbab ini</li>
-    <li>Kerangka: faktor pengotoran menurunkan kinerja penukar kalor berjalan; kerangka kerja terkait: Fourier: q = -k A dT/dx pada konduksi tunak</li>
-    <li>Fokus bahasan: pengertian dan kedudukan pokok ini dalam babnya</li>
+    <li>Bentuk diferensial aksisimetris: $\frac{1}{r}\frac{\partial}{\partial r}\left(r\frac{\partial T}{\partial r}\right) + \frac{\partial^2 T}{\partial z^2} + \frac{\dot{q}}{k} = 0$. Sumber: Özişik et al. (2017), Bab 5.</li>
+    <li>Asimetri bobot tetangga dalam arah radial ($r_+$ lebih besar dari $r_-$) dan simetri dalam arah aksial ($z$). Sumber: Çengel &amp; Ghajar (2020), Bab 5.</li>
   </ul>
 
   <h4>Definisi &amp; notasi</h4>
-  <p>Subbab ini membuka dengan menegaskan arti keterbatasan perangkat lunak sebagaimana dirumuskan pakem kelompok Perpindahan Kalor dan Massa: radiasi mengikuti Stefan-Boltzmann epsilon sigma A T^4. Pembaca dikenalkan pada kosakata pokoknya — keterbatasan perangkat lunak — beserta notasi penulisannya sebelum masuk ke pengerjaan. Bila satu lambang muncul dalam dua konteks di keterbatasan perangkat lunak, perbedaannya ditandai secara eksplisit agar tidak terbawa keliru ke subbab berikutnya.</p>
+  <p>Node $(i,j)$ berada pada koordinat $(r_i, z_j)$ dengan langkah $\Delta r$ dan $\Delta z$.</p>
 
   <h4>Rumus &amp; prosedur</h4>
-  <p>Kaidah hitung yang mengatur keterbatasan perangkat lunak diringkas oleh pakem kelompok berikut: korelasi Dittus-Boelter untuk aliran turbulen dalam pipa. Subbab ini menurunkan kaidah itu dari definisi, lalu memakainya dalam prosedur baku berikut.</p>
   <ul>
-    <li>Berangkat dari definisi keterbatasan perangkat lunak pada label sebelumnya, tuliskan hubungan yang menghubungkan besaran diketahui dengan yang ditanyakan.</li>
-    <li>Susun data ke bentuk yang diminta kaidah (samakan satuan, rapikan tanda, kelompokkan suku sejenis bila ada).</li>
-    <li>Jalankan prosedur baris demi baris; di setiap pergantian baris, sebutkan kaidah yang dipakai agar pengerjaan dapat diaudit.</li>
-    <li>Nilai hasil dengan dua cara: taksiran kewajaran dan pengerjaan balik dari jawaban menuju data awal.</li>
+    <li>Persamaan interior ($r_i \gt 0$, $\Delta r = \Delta z$): $\left(1 + \frac{\Delta r}{2r_i}\right)T_{i+1,j} + \left(1 - \frac{\Delta r}{2r_i}\right)T_{i-1,j} + T_{i,j+1} + T_{i,j-1} - 4T_{i,j} + \frac{\dot{q}\Delta r^2}{k} = 0$.</li>
+    <li>Di sumbu tengah ($r_0 = 0$): $4T_{1,j} + T_{0,j+1} + T_{0,j-1} - 6T_{0,j} + \frac{\dot{q}\Delta r^2}{k} = 0$.</li>
   </ul>
 
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh terpandu pada subbab ini menuntaskan satu kasus keterbatasan perangkat lunak dari awal sampai akhir: rumusan soal, penerapan pakem faktor pengotoran menurunkan kinerja penukar kalor berjalan pada keterbatasan perangkat lunak, sampai penafsiran hasil — setiap baris hitungan diberi keterangan kaidah yang sedang dipakai.</p>
   <ul>
-    <li>Kerjakan soal dengan pola contoh tetapi data keterbatasan perangkat lunak yang baru; kunci hanya memuat hasil akhir, jadi langkah harus ditulis lengkap.</li>
-    <li>Buat satu soal setara tentang keterbatasan perangkat lunak dari konteks bab ini, tukarkan dengan pembaca lain, dan nilai pengerjaannya memakai daftar periksa subbab ini.</li>
-    <li>Tutup subbab dengan satu soal campuran yang memadukan subbab ini dengan subbab sebelumnya dalam bab yang sama.</li>
+    <li>Contoh: menguji reduksi persamaan interior saat $r_i \to \infty$ ($\Delta r / (2r_i) \to 0$) kembali tepat menjadi molekul lima titik Kartesius.</li>
+    <li>Latihan: susun persamaan node permukaan luar ($r=R$) yang terpapar konveksi $h$ ke udara sekitar.</li>
   </ul>
 
   <h4>Batas Cakupan</h4>
-  <p>Ruang lingkup subbab ini ialah pokok judulnya di dalam keterbatasan perangkat lunak. Ruang subbab sebelumnya ("Mekanisme keterbatasan perangkat lunak langkah demi langkah") dan subbab berikutnya ("Salah tafsir yang lazim mengenai keterbatasan perangkat lunak") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
+  <p>Hanya berlaku untuk geometri aksisimetris penuh tanpa ketergantungan sudut $\theta$.</p>
 
   <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Mekanisme keterbatasan perangkat lunak langkah demi langkah" sebagai bekal masuk; tanpa bekal itu, keterbatasan perangkat lunak kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Salah tafsir yang lazim mengenai keterbatasan perangkat lunak", yang memakai pokok ini sebagai langkah awal pengerjaannya. Kedudukan subbab ini pada cabang Konversi Energi dan Termofluida ditopang oleh pakem LMTD lawan metode NTU-effectiveness pada penukar kalor; dari simpul itulah jalur belajar diteruskan ke pokok lain yang memakai hasil keterbatasan perangkat lunak sebagai bahan mentahnya.</p>
-
-  </details>
-
-  <details>
-  <summary><h3>D. Salah tafsir yang lazim mengenai keterbatasan perangkat lunak</h3></summary>
-
-  <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan keterbatasan perangkat lunak secara tepat dalam rangkaian keterbatasan perangkat lunak. Keberhasilan subbab ini tampak ketika pembaca mengerjakan ulang pokok keterbatasan perangkat lunak tanpa membuka contoh dan mampu menyebutkan syarat yang membuat pengerjaannya sah.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok salah tafsir yang lazim mengenai keterbatasan perangkat lunak dalam keterbatasan perangkat lunak</li>
-    <li>Kerangka: radiasi mengikuti Stefan-Boltzmann epsilon sigma A T^4; dimensi hitung terkait: sirip memperluas luas; efisiensinya di bawah 100%</li>
-    <li>Fokus bahasan: cara memeriksa kebenaran hasil pada pokok ini</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Subbab ini membuka dengan menegaskan arti keterbatasan perangkat lunak sebagaimana dirumuskan pakem kelompok Perpindahan Kalor dan Massa: korelasi Dittus-Boelter untuk aliran turbulen dalam pipa. Unsur istilah yang menyusunnya (keterbatasan perangkat lunak) diurai lebih dulu, sebab kekeliruan pada keterbatasan perangkat lunak umumnya berawal dari istilah yang tertukar. Setiap lambang diperkenalkan bersama nama besaran dan satuannya, lalu dipertahankan maknanya sampai bab berakhir.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Kaidah hitung yang mengatur keterbatasan perangkat lunak diringkas oleh pakem kelompok berikut: LMTD lawan metode NTU-effectiveness pada penukar kalor. Subbab ini menurunkan kaidah itu dari definisi, lalu memakainya dalam prosedur baku berikut.</p>
-  <ul>
-    <li>Berangkat dari definisi keterbatasan perangkat lunak pada label sebelumnya, tuliskan hubungan yang menghubungkan besaran diketahui dengan yang ditanyakan.</li>
-    <li>Susun data ke bentuk yang diminta kaidah (samakan satuan, rapikan tanda, kelompokkan suku sejenis bila ada).</li>
-    <li>Jalankan prosedur baris demi baris; di setiap pergantian baris, sebutkan kaidah yang dipakai agar pengerjaan dapat diaudit.</li>
-    <li>Nilai hasil dengan dua cara: taksiran kewajaran dan pengerjaan balik dari jawaban menuju data awal.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Contoh terpandu pada subbab ini menuntaskan satu kasus keterbatasan perangkat lunak dari awal sampai akhir: rumusan soal, penerapan pakem faktor pengotoran menurunkan kinerja penukar kalor berjalan pada keterbatasan perangkat lunak, sampai penafsiran hasil — setiap baris hitungan diberi keterangan kaidah yang sedang dipakai.</p>
-  <ul>
-    <li>Kerjakan soal dengan pola contoh tetapi data keterbatasan perangkat lunak yang baru; kunci hanya memuat hasil akhir, jadi langkah harus ditulis lengkap.</li>
-    <li>Buat satu soal setara tentang keterbatasan perangkat lunak dari konteks bab ini, tukarkan dengan pembaca lain, dan nilai pengerjaannya memakai daftar periksa subbab ini.</li>
-    <li>Tutup subbab dengan satu soal campuran yang memadukan subbab ini dengan subbab sebelumnya dalam bab yang sama.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Di sini keterbatasan perangkat lunak dibatasi pada pokok judul subbab ini saja. Ruang subbab sebelumnya ("Batas keabsahan dan kegagalan model keterbatasan perangkat lunak") dan subbab berikutnya ("Pertanyaan terbuka terkait keterbatasan perangkat lunak") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Batas keabsahan dan kegagalan model keterbatasan perangkat lunak" sebagai bekal masuk; tanpa bekal itu, keterbatasan perangkat lunak kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Pertanyaan terbuka terkait keterbatasan perangkat lunak", yang memakai pokok ini sebagai langkah awal pengerjaannya. Kedudukan subbab ini pada cabang Konversi Energi dan Termofluida ditopang oleh pakem Fourier: q = -k A dT/dx pada konduksi tunak; dari simpul itulah jalur belajar diteruskan ke pokok lain yang memakai hasil keterbatasan perangkat lunak sebagai bahan mentahnya.</p>
+  <p>Membantu pemodelan botol/tangki silindris berinsulasi dan flens sambungan pipa.</p>
 
   <h4>Kesalahan umum</h4>
-  <p>Notasi pada keterbatasan perangkat lunak rawan disalahbaca ketika lambang yang sama dipakai untuk dua makna berbeda saat konteksnya bergeser di dalam keterbatasan perangkat lunak. Subbab ini menegaskan kembali arti tiap lambang saat pertama muncul, menekankan pakem LMTD lawan metode NTU-effectiveness pada penukar kalor, dan menutup dengan daftar kekeliruan tulis yang wajib dihindari pembaca.</p>
+  <ul>
+    <li>Melupakan bobot tak sama $(1 \pm \Delta r/(2r_i))$ pada tetangga radial luar dan dalam.</li>
+    <li>Salah menulis faktor $4$ menjadi $2$ pada suku radial di sumbu tengah $r=0$.</li>
+  </ul>
 
   </details>
 
   <details>
-  <summary><h3>E. Pertanyaan terbuka terkait keterbatasan perangkat lunak</h3></summary>
+  <summary><h3>D. Jari-Jari Kritis Isolasi pada Pipa Silindris</h3></summary>
 
   <p><strong>Brief:</strong></p>
 
   <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan keterbatasan perangkat lunak secara tepat dalam rangkaian keterbatasan perangkat lunak. Keberhasilan subbab ini tampak ketika pembaca mengerjakan ulang pokok keterbatasan perangkat lunak tanpa membuka contoh dan mampu menyebutkan syarat yang membuat pengerjaannya sah.</p>
+  <p>Menghitung dan memverifikasi secara numerik bahwa penambahan isolasi pada pipa kecil di bawah $r_{\mathrm{cr}}$ justru meningkatkan kehilangan panas.</p>
 
   <h4>Poin bahasan</h4>
   <ul>
-    <li>Pokok pertanyaan terbuka terkait keterbatasan perangkat lunak dalam keterbatasan perangkat lunak</li>
-    <li>Kerangka: faktor pengotoran menurunkan kinerja penukar kalor berjalan; dimensi hitung terkait: Nusselt Nu = h L/k; Nu = 1 berarti konduksi murni</li>
-    <li>Fokus bahasan: batas penggunaannya di luar konteks bab ini</li>
+    <li>Kompetisi fisik antara kenaikan hambatan konduksi dinding dan kenaikan luas permukaan konveksi luar. Sumber: Bergman et al. (2018), Bab 3.</li>
+    <li>Rumus jari-jari kritis silinder: $r_{\mathrm{cr}} = k_{\mathrm{ins}} / h$. Sumber: Bergman et al. (2018), Bab 3.</li>
   </ul>
 
   <h4>Definisi &amp; notasi</h4>
-  <p>Subbab ini membuka dengan menegaskan arti keterbatasan perangkat lunak sebagaimana dirumuskan pakem kelompok Perpindahan Kalor dan Massa: radiasi mengikuti Stefan-Boltzmann epsilon sigma A T^4. Unsur istilah yang menyusunnya (keterbatasan perangkat lunak) diurai lebih dulu, sebab kekeliruan pada keterbatasan perangkat lunak umumnya berawal dari istilah yang tertukar. Setiap lambang diperkenalkan bersama nama besaran dan satuannya, lalu dipertahankan maknanya sampai bab berakhir.</p>
+  <p>$r_{\mathrm{cr}}$ adalah jari-jari luar optimal maksimum laju panas ($\mathrm{m}$); $k_{\mathrm{ins}}$ konduktivitas isolasi ($\mathrm{W/(m\cdot K)}$).</p>
 
   <h4>Rumus &amp; prosedur</h4>
-  <p>Kaidah hitung yang mengatur keterbatasan perangkat lunak diringkas oleh pakem kelompok berikut: Nusselt Nu = h L/k; Nu = 1 berarti konduksi murni. Subbab ini menurunkan kaidah itu dari definisi, lalu memakainya dalam prosedur baku berikut.</p>
   <ul>
-    <li>Berangkat dari definisi keterbatasan perangkat lunak pada label sebelumnya, tuliskan hubungan yang menghubungkan besaran diketahui dengan yang ditanyakan.</li>
-    <li>Susun data ke bentuk yang diminta kaidah (samakan satuan, rapikan tanda, kelompokkan suku sejenis bila ada).</li>
-    <li>Jalankan prosedur baris demi baris; di setiap pergantian baris, sebutkan kaidah yang dipakai agar pengerjaan dapat diaudit.</li>
-    <li>Nilai hasil dengan dua cara: taksiran kewajaran dan pengerjaan balik dari jawaban menuju data awal.</li>
+    <li>Laju panas per satuan panjang: $Q' = \frac{2\pi(T_i - T_\infty)}{\frac{\ln(r_o/r_i)}{k_{\mathrm{ins}}} + \frac{1}{h r_o}}$.</li>
+    <li>Kondisi ekstrem: $\frac{dQ'}{dr_o} = 0 \iff r_o = r_{\mathrm{cr}} = \frac{k_{\mathrm{ins}}}{h}$.</li>
   </ul>
 
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh terpandu pada subbab ini menuntaskan satu kasus keterbatasan perangkat lunak dari awal sampai akhir: rumusan soal, penerapan pakem faktor pengotoran menurunkan kinerja penukar kalor berjalan pada keterbatasan perangkat lunak, sampai penafsiran hasil — setiap baris hitungan diberi keterangan kaidah yang sedang dipakai.</p>
   <ul>
-    <li>Kerjakan soal dengan pola contoh tetapi data keterbatasan perangkat lunak yang baru; kunci hanya memuat hasil akhir, jadi langkah harus ditulis lengkap.</li>
-    <li>Buat satu soal setara tentang keterbatasan perangkat lunak dari konteks bab ini, tukarkan dengan pembaca lain, dan nilai pengerjaannya memakai daftar periksa subbab ini.</li>
-    <li>Tutup subbab dengan satu soal campuran yang memadukan subbab ini dengan subbab sebelumnya dalam bab yang sama.</li>
+    <li>Contoh: isolasi $k_{\mathrm{ins}}=0{,}04\ \mathrm{W/(m\cdot K)}$ dengan konveksi bebas $h=8\ \mathrm{W/(m^2\cdot K)}$ menghasilkan $r_{\mathrm{cr}} = 0{,}005\ \mathrm{m}$ ($5\ \mathrm{mm}$), sehingga pipa berjari-jari $r_i \ge 10\ \mathrm{mm}$ selalu diuntungkan oleh isolasi.</li>
+    <li>Latihan: simulasikan kurva $Q'(r_o)$ untuk kabel listrik berdiameter $2\ \mathrm{mm}$ dengan isolasi karet $k=0{,}15\ \mathrm{W/(m\cdot K)}$.</li>
   </ul>
 
   <h4>Batas Cakupan</h4>
-  <p>Subbab ini hanya membahas pokok pada judulnya dalam keterbatasan perangkat lunak. Ruang subbab sebelumnya ("Salah tafsir yang lazim mengenai keterbatasan perangkat lunak") dan subbab berikutnya ("Sejarah singkat pemahaman tentang keterbatasan perangkat lunak") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
+  <p>Mengasumsikan koefisien konveksi luar $h$ konstan (efek radiasi diabaikan atau digabung dalam $h_{\mathrm{tot}}$).</p>
 
   <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Salah tafsir yang lazim mengenai keterbatasan perangkat lunak" sebagai bekal masuk; tanpa bekal itu, keterbatasan perangkat lunak kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Sejarah singkat pemahaman tentang keterbatasan perangkat lunak", yang memakai pokok ini sebagai langkah awal pengerjaannya. Kedudukan subbab ini pada cabang Konversi Energi dan Termofluida ditopang oleh pakem Fourier: q = -k A dT/dx pada konduksi tunak; dari simpul itulah jalur belajar diteruskan ke pokok lain yang memakai hasil keterbatasan perangkat lunak sebagai bahan mentahnya.</p>
+  <p>Menjadi dasar verifikasi simulasi isolasi pipa pada Bab 14.</p>
+
+  <h4>Kesalahan umum</h4>
+  <ul>
+    <li>Menganggap isolasi selalu menurunkan rugi panas tanpa mengecek $r_i$ terhadap $r_{\mathrm{cr}}$ pada kabel/tabung sangat kecil.</li>
+    <li>Melupakan perbedaan jari-jari kritis silinder ($k/h$) dibanding bola ($2k/h$).</li>
+  </ul>
 
   </details>
 
   <details>
-  <summary><h3>F. Sejarah singkat pemahaman tentang keterbatasan perangkat lunak</h3></summary>
+  <summary><h3>E. Validasi Laju Kalor Total terhadap Solusi Logaritmik</h3></summary>
 
   <p><strong>Brief:</strong></p>
 
   <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan keterbatasan perangkat lunak secara tepat dalam rangkaian keterbatasan perangkat lunak. Pada akhir subbab, pembaca sanggup membedakan keterbatasan perangkat lunak dari pokok tetangga dalam bab yang sama dan memilih pendekatan yang tepat untuk masing-masing di dalam keterbatasan perangkat lunak.</p>
+  <p>Memeriksa konservasi energi radial dengan memastikan laju kalor $Q'$ yang dihitung dari setiap lapisan konsentris bernilai konstan.</p>
 
   <h4>Poin bahasan</h4>
   <ul>
-    <li>Pokok sejarah singkat pemahaman tentang keterbatasan perangkat lunak dalam keterbatasan perangkat lunak</li>
-    <li>Kerangka: sirip memperluas luas; efisiensinya di bawah 100%; dimensi hitung terkait: faktor pengotoran menurunkan kinerja penukar kalor berjalan</li>
-    <li>Fokus bahasan: penerapannya pada contoh dalam bab yang sama</li>
+    <li>Pada kondisi tunak tanpa pembangkitan panas, $Q' = -k(2\pi r)\frac{dT}{dr}$ bersifat invarian terhadap jari-jari $r$. Sumber: Çengel &amp; Ghajar (2020), Bab 3.</li>
+    <li>Uji akurasi: membandingkan $Q'_{\mathrm{num}}$ dari gradien beda hingga terhadap $Q'_{\mathrm{analitik}}$ untuk berbagai jumlah node $N$. Sumber: Bergman et al. (2018), Bab 4.</li>
   </ul>
 
   <h4>Definisi &amp; notasi</h4>
-  <p>Pengertian pokok yang dikunci di subbab ini ialah keterbatasan perangkat lunak, dibaca persis dalam pakem kelompok Perpindahan Kalor dan Massa: faktor pengotoran menurunkan kinerja penukar kalor berjalan. Unsur istilah yang menyusunnya (keterbatasan perangkat lunak) diurai lebih dulu, sebab kekeliruan pada keterbatasan perangkat lunak umumnya berawal dari istilah yang tertukar. Setiap lambang diperkenalkan bersama nama besaran dan satuannya, lalu dipertahankan maknanya sampai bab berakhir.</p>
+  <p>Galat relatif laju kalor: $\varepsilon_Q = \frac{|Q'_{\mathrm{num}} - Q'_{\mathrm{an}}|}{Q'_{\mathrm{an}}} \times 100\%$.</p>
 
   <h4>Rumus &amp; prosedur</h4>
-  <p>Rumus tumpuan subbab ini adalah pakem kelompok berikut: Nusselt Nu = h L/k; Nu = 1 berarti konduksi murni. Hubungan itu dipakai hanya setelah syarat pada data terpenuhi, bukan dihafal lepas dari konteks keterbatasan perangkat lunak.</p>
   <ul>
-    <li>Catat besaran yang diketahui dan yang ditanyakan pada keterbatasan perangkat lunak, lengkap dengan satuan dan tandanya.</li>
-    <li>Tentukan kaidah dari pakem di atas yang syaratnya cocok dengan data; bila syaratnya tidak terpenuhi, kembali ke definisi pada label sebelumnya.</li>
-    <li>Ganti nilai ke dalam rumus selangkah demi selangkah — satu baris untuk satu operasi — supaya titik kekeliruan mudah dilacak.</li>
-    <li>Periksa hasil dengan taksiran kasar dan dengan memasukkannya kembali ke hubungan awal; hasil baru diterima bila kedua pemeriksaan itu lolos.</li>
+    <li>Laju kalor segmen: $Q'_{i+1/2} = -2\pi k r_{i+1/2} \frac{T_{i+1} - T_i}{\Delta r}$.</li>
+    <li>Target rekayasa: selisih $Q'_{i+1/2}$ antar semua segmen $\lt 0{,}1\%$ setelah solusi konvergen.</li>
   </ul>
 
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh yang dikerjakan sampai tuntas memakai sebuah soal terstruktur tentang keterbatasan perangkat lunak yang memuat keterbatasan perangkat lunak: diketahui dan ditanyakan ditulis lebih dulu, pakem radiasi mengikuti Stefan-Boltzmann epsilon sigma A T^4 diterapkan pada keterbatasan perangkat lunak baris demi baris disertai alasan tiap langkah, dan hasil akhirnya ditafsirkan kembali ke bunyi soal — tidak berhenti pada angka.</p>
   <ul>
-    <li>Soal tiruan: kerjakan kembali contoh dengan data pada keterbatasan perangkat lunak diganti; selesaikan sebelum membuka pembahasan.</li>
-    <li>Soal ubahan: tukar besaran yang ditanyakan pada keterbatasan perangkat lunak, lalu tunjukkan langkah mana yang berubah karenanya.</li>
-    <li>Soal penalaran: periksa pengerjaan teman yang disediakan di subbab ini, temukan baris pertamanya yang keliru, dan perbaiki dengan alasan tertulis.</li>
+    <li>Contoh: menghitung $Q'_{i+1/2}$ untuk pipa 5 node radial dan membuktikan formulasi konservatif menghasilkan laju kalor identik pada setiap jari-jari antara.</li>
+    <li>Latihan: amati penyimpangan $Q'$ antar segmen bila memakai formulasi non-konservatif kasar.</li>
   </ul>
 
   <h4>Batas Cakupan</h4>
-  <p>Subbab ini hanya membahas pokok pada judulnya dalam keterbatasan perangkat lunak. Ruang subbab sebelumnya ("Pertanyaan terbuka terkait keterbatasan perangkat lunak") dan subbab berikutnya ("Perbandingan dengan pendekatan lain dalam keterbatasan perangkat lunak") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
+  <p>Khusus untuk konduksi radial tunak 1-D tanpa pembangkitan kalor.</p>
 
   <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Pertanyaan terbuka terkait keterbatasan perangkat lunak" sebagai bekal masuk; tanpa bekal itu, keterbatasan perangkat lunak kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Perbandingan dengan pendekatan lain dalam keterbatasan perangkat lunak", yang memakai pokok ini sebagai langkah awal pengerjaannya. Pada peta cabang Konversi Energi dan Termofluida, pokok ini bertumpu pada pakem Fourier: q = -k A dT/dx pada konduksi tunak dan menjadi prasyarat membaca pakem lain dalam bab yang sama.</p>
+  <p>Menjembatani metode beda hingga klasik menuju metode volume hingga (FVM) pada Bab 9.</p>
 
-  </details>
-
-  <details>
-  <summary><h3>G. Perbandingan dengan pendekatan lain dalam keterbatasan perangkat lunak</h3></summary>
-
-  <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan keterbatasan perangkat lunak secara tepat dalam rangkaian keterbatasan perangkat lunak. Pada akhir subbab, pembaca sanggup membedakan keterbatasan perangkat lunak dari pokok tetangga dalam bab yang sama dan memilih pendekatan yang tepat untuk masing-masing di dalam keterbatasan perangkat lunak.</p>
-
-  <h4>Poin bahasan</h4>
+  <h4>Kesalahan umum</h4>
   <ul>
-    <li>Pokok perbandingan dengan pendekatan lain dalam keterbatasan perangkat lunak dalam keterbatasan perangkat lunak</li>
-    <li>Kerangka: radiasi mengikuti Stefan-Boltzmann epsilon sigma A T^4; kerangka kerja terkait: Fourier: q = -k A dT/dx pada konduksi tunak</li>
-    <li>Fokus bahasan: penerapannya pada contoh dalam bab yang sama</li>
+    <li>Mengevaluasi fluks radial tanpa mengalikan faktor keliling $2\pi r$.</li>
+    <li>Hanya membandingkan temperatur di satu titik tanpa memeriksa laju perpindahan kalor total.</li>
   </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Pengertian pokok yang dikunci di subbab ini ialah keterbatasan perangkat lunak, dibaca persis dalam pakem kelompok Perpindahan Kalor dan Massa: radiasi mengikuti Stefan-Boltzmann epsilon sigma A T^4. Unsur istilah yang menyusunnya (keterbatasan perangkat lunak) diurai lebih dulu, sebab kekeliruan pada keterbatasan perangkat lunak umumnya berawal dari istilah yang tertukar. Setiap lambang diperkenalkan bersama nama besaran dan satuannya, lalu dipertahankan maknanya sampai bab berakhir.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Rumus tumpuan subbab ini adalah pakem kelompok berikut: Fourier: q = -k A dT/dx pada konduksi tunak. Hubungan itu dipakai hanya setelah syarat pada data terpenuhi, bukan dihafal lepas dari konteks keterbatasan perangkat lunak.</p>
-  <ul>
-    <li>Catat besaran yang diketahui dan yang ditanyakan pada keterbatasan perangkat lunak, lengkap dengan satuan dan tandanya.</li>
-    <li>Tentukan kaidah dari pakem di atas yang syaratnya cocok dengan data; bila syaratnya tidak terpenuhi, kembali ke definisi pada label sebelumnya.</li>
-    <li>Ganti nilai ke dalam rumus selangkah demi selangkah — satu baris untuk satu operasi — supaya titik kekeliruan mudah dilacak.</li>
-    <li>Periksa hasil dengan taksiran kasar dan dengan memasukkannya kembali ke hubungan awal; hasil baru diterima bila kedua pemeriksaan itu lolos.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Contoh yang dikerjakan sampai tuntas memakai sebuah soal terstruktur tentang keterbatasan perangkat lunak yang memuat keterbatasan perangkat lunak: diketahui dan ditanyakan ditulis lebih dulu, pakem korelasi Dittus-Boelter untuk aliran turbulen dalam pipa diterapkan pada keterbatasan perangkat lunak baris demi baris disertai alasan tiap langkah, dan hasil akhirnya ditafsirkan kembali ke bunyi soal — tidak berhenti pada angka.</p>
-  <ul>
-    <li>Soal tiruan: kerjakan kembali contoh dengan data pada keterbatasan perangkat lunak diganti; selesaikan sebelum membuka pembahasan.</li>
-    <li>Soal ubahan: tukar besaran yang ditanyakan pada keterbatasan perangkat lunak, lalu tunjukkan langkah mana yang berubah karenanya.</li>
-    <li>Soal penalaran: periksa pengerjaan teman yang disediakan di subbab ini, temukan baris pertamanya yang keliru, dan perbaiki dengan alasan tertulis.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Subbab ini hanya membahas pokok pada judulnya dalam keterbatasan perangkat lunak. Ruang subbab sebelumnya ("Sejarah singkat pemahaman tentang keterbatasan perangkat lunak") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Sejarah singkat pemahaman tentang keterbatasan perangkat lunak" sebagai bekal masuk; tanpa bekal itu, keterbatasan perangkat lunak kehilangan titik berangkatnya. Sebagai subbab penutup bab, pokok ini merangkum bekal keterbatasan perangkat lunak untuk dipakai pada bab berikutnya, "Keterkaitan pengantar finite element di perangkat lunak (sama seperti FEA dengan bahasan lain di buku ini". Pada peta cabang Konversi Energi dan Termofluida, pokok ini bertumpu pada pakem LMTD lawan metode NTU-effectiveness pada penukar kalor dan menjadi prasyarat membaca pakem lain dalam bab yang sama.</p>
 
   </details>
 
 </details>
 
 <details>
-<summary><h2>Bab 9: Keterkaitan pengantar finite element di perangkat lunak (sama seperti FEA dengan bahasan lain di buku ini</h2></summary>
+<summary><h2>Bab 9: Pengantar Metode Volume Hingga (FVM) untuk Konduksi</h2></summary>
 
-<p><em>Konteks bab:</em> Bab ini berada dalam buku "Angka untuk Panas: Metode Numerik Konduksi Pengantar" (Bidang Teknik Mesin, cabang Konversi Energi dan Termofluida, kelompok Perpindahan Kalor dan Massa). Isi bab bergerak melalui pengertian pengantar finite element di perangkat lunak (sama seperti FEA dan kedudukannya dalam bab ini; Besaran penentu dan hubungan dasar pengantar finite element di perangkat lunak (sama seperti FEA; Mekanisme pengantar finite element di perangkat lunak (sama seperti FEA langkah demi langkah; Batas keabsahan dan kegagalan model pengantar finite element di perangkat lunak (sama seperti FEA. Uraian lengkapnya mengikuti Batas Cakupan buku yang tertulis pada awal berkas, dengan keterkaitan pengantar finite element di perangkat lunak (sama seperti FEA dengan bahasan lain di buku ini sebagai benang merah bahasannya.</p>
+<p><strong>Catatan:</strong> Bab ini memperkenalkan pendekatan volume kontrol Patankar yang menjamin kekekalan energi lokal dan global pada domain konduksi homogen maupun komposit.</p>
 
   <details>
-  <summary><h3>A. Pengertian pengantar finite element di perangkat lunak (sama seperti FEA dan kedudukannya dalam bab ini</h3></summary>
+  <summary><h3>A. Filosofi Volume Kontrol dan Hukum Konservasi Integral</h3></summary>
 
   <p><strong>Brief:</strong></p>
 
   <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan pengantar finite element di perangkat lunak (sama seperti FEA secara tepat dalam rangkaian keterkaitan pengantar finite element di perangkat lunak (sama seperti FEA dengan bahasan lain di buku ini. Tujuan ini terukur dari langkah tertulis yang lengkap pada soal setara mengenai pengantar finite element di perangkat lunak (sama seperti FEA — bukan dari jawaban akhir yang ditebak tanpa alasan.</p>
+  <p>Membedakan perumusan integral FVM dari perumusan diferensial FDM dan menjelaskan mengapa FVM menjamin konservasi energi eksak.</p>
 
   <h4>Poin bahasan</h4>
   <ul>
-    <li>Pokok pengertian pengantar finite element di perangkat lunak (sama seperti FEA dalam keterkaitan pengantar finite element di perangkat lunak (sama seperti FEA dengan bahasan lain di buku ini</li>
-    <li>Pokok kedudukannya dalam bab ini pada subbab ini</li>
-    <li>Kerangka: LMTD lawan metode NTU-effectiveness pada penukar kalor; dimensi hitung terkait: korelasi Dittus-Boelter untuk aliran turbulen dalam pipa</li>
-    <li>Fokus bahasan: penerapannya pada contoh dalam bab yang sama</li>
+    <li>Domain dibagi menjadi volume kontrol (CV) tak tumpang tindih di sekitar setiap titik node $P$. Sumber: Patankar (1980), Bab 3.</li>
+    <li>Integrasi PDP langsung melintasi setiap CV memastikan fluks yang meninggalkan muka timur CV $P$ tepat sama dengan fluks yang memasuki muka barat CV $E$. Sumber: Patankar (1980), Bab 3.</li>
   </ul>
 
   <h4>Definisi &amp; notasi</h4>
-  <p>Definisi kerja yang dipakai sejak subbab ini: pengantar finite element di perangkat lunak (sama seperti FEA dipahami mengikuti pakem kelompok Perpindahan Kalor dan Massa — korelasi Dittus-Boelter untuk aliran turbulen dalam pipa. Istilah penyusunnya — pengantar finite element di perangkat lunak (sama seperti FEA — didefinisikan satu per satu sebelum dipakai, dan istilah yang mirip tetapi berlainan makna ditegaskan batasnya terhadap pokok tetangga di dalam keterkaitan pengantar finite element di perangkat lunak (sama seperti FEA dengan bahasan lain di buku ini. Notasi serta singkatan ditulis lengkap saat pertama kali muncul (nama besaran, simbol, dan satuannya bila ada), kemudian dipakai secara konsisten sampai akhir bab; lambang yang sama tidak dibiarkan bergeser arti antar subbab.</p>
+  <p>$P$ node pusat CV; $E, W, N, S$ tetangga; $e, w, n, s$ muka antarmuka antar CV; $\Delta V$ volume CV.</p>
 
   <h4>Rumus &amp; prosedur</h4>
-  <p>Prosedur pada pengantar finite element di perangkat lunak (sama seperti FEA bertumpu pada pakem kelompok ini: Fourier: q = -k A dT/dx pada konduksi tunak. Setiap pemakaiannya ditulis sebagai urutan langkah yang dapat diperiksa ulang oleh pembaca lain.</p>
   <ul>
-    <li>Tulis ulang soal pengantar finite element di perangkat lunak (sama seperti FEA dengan kalimat sendiri: apa datanya, apa yang dicari.</li>
-    <li>Periksa syarat berlakunya pakem pada data tersebut dan tuliskan alasan pemilihan kaidahnya di tepi pengerjaan.</li>
-    <li>Kerjakan substitusi tahap demi tahap tanpa melompat baris, jaga konsistensi satuan dan tanda pada setiap baris.</li>
-    <li>Tutup dengan uji balik: cocokkan hasil terhadap taksiran awal dan terhadap bunyi pertanyaan semula.</li>
+    <li>Integrasi 1-D tunak: $\int_w^e \frac{d}{dx}\left(k\frac{dT}{dx}\right)dx + \int_w^e \dot{q}\,dx = 0 \iff \left(k\frac{dT}{dx}\right)_e - \left(k\frac{dT}{dx}\right)_w + \bar{q}\,\Delta x = 0$.</li>
+    <li>Bentuk umum aljabar Patankar: $a_P T_P = a_E T_E + a_W T_W + b$.</li>
   </ul>
 
   <h4>Contoh &amp; latihan</h4>
-  <p>Satu contoh penuh membuka subbab ini: dari situasi keterkaitan pengantar finite element di perangkat lunak (sama seperti FEA dengan bahasan lain di buku ini diambil kasus yang memuat pengantar finite element di perangkat lunak (sama seperti FEA, lalu pengantar finite element di perangkat lunak (sama seperti FEA dikerjakan mengikuti pakem sirip memperluas luas; efisiensinya di bawah 100% sampai diperoleh hasil yang ditafsirkan maknanya dalam situasi tersebut.</p>
   <ul>
-    <li>Latihan meniru: selesaikan kasus sejajar dengan mengganti data pengantar finite element di perangkat lunak (sama seperti FEA dari contoh, tanpa mengubah urutan langkahnya.</li>
-    <li>Latihan mengubah: susun ulang kasusnya sehingga pengantar finite element di perangkat lunak (sama seperti FEA harus dimulai dari besaran yang berbeda, dan jelaskan penyesuaian langkahnya.</li>
-    <li>Latihan menilai: bandingkan dua pengerjaan yang sama-sama sampai ke jawaban; tentukan mana yang alasannya sah dan tulis dasar penilaiannya.</li>
+    <li>Contoh: membuktikan bahwa penjumlahan seluruh persamaan diskret CV dalam 1-D menyebabkan semua fluks internal saling meniadakan secara teleskopik sehingga hanya tersisa fluks batas dan total sumber.</li>
+    <li>Latihan: gambarkan tata letak node $P, E, W$ beserta muka batas $w, e$ untuk grid tak seragam.</li>
   </ul>
 
   <h4>Batas Cakupan</h4>
-  <p>Subbab ini hanya membahas pokok pada judulnya dalam keterkaitan pengantar finite element di perangkat lunak (sama seperti FEA dengan bahasan lain di buku ini. Ruang subbab berikutnya ("Besaran penentu dan hubungan dasar pengantar finite element di perangkat lunak (sama seperti FEA") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
+  <p>Fokus pada difusi murni (konduksi); suku adveksi/aliran fluida tidak dibahas.</p>
 
   <h4>Keterkaitan</h4>
-  <p>Sebagai subbab pembuka, pengantar finite element di perangkat lunak (sama seperti FEA meletakkan bekal bagi seluruh rangkaian keterkaitan pengantar finite element di perangkat lunak (sama seperti FEA dengan bahasan lain di buku ini. Ke depan, hasilnya diteruskan ke "Besaran penentu dan hubungan dasar pengantar finite element di perangkat lunak (sama seperti FEA", yang memakai pokok ini sebagai langkah awal pengerjaannya. Dalam susunan cabang Konversi Energi dan Termofluida, subbab ini menempati simpul yang menghubungkan keterkaitan pengantar finite element di perangkat lunak (sama seperti FEA dengan bahasan lain di buku ini dengan pakem LMTD lawan metode NTU-effectiveness pada penukar kalor; menguasainya membuat pakem-pakem tetangga dalam bab ini terbaca sebagai satu kesatuan.</p>
-
-  </details>
-
-  <details>
-  <summary><h3>B. Besaran penentu dan hubungan dasar pengantar finite element di perangkat lunak (sama seperti FEA</h3></summary>
-
-  <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan pengantar finite element di perangkat lunak (sama seperti FEA secara tepat dalam rangkaian keterkaitan pengantar finite element di perangkat lunak (sama seperti FEA dengan bahasan lain di buku ini. Pembaca dinyatakan tuntas bila sanggup memeriksa kewajaran hasil pengantar finite element di perangkat lunak (sama seperti FEA dan menunjukkan letak kekeliruan pada pengerjaan yang sengaja dibuat menyimpang.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok besaran penentu dalam keterkaitan pengantar finite element di perangkat lunak (sama seperti FEA dengan bahasan lain di buku ini</li>
-    <li>Pokok hubungan dasar pengantar finite element di perangkat lunak (sama seperti FEA pada subbab ini</li>
-    <li>Kerangka: faktor pengotoran menurunkan kinerja penukar kalor berjalan; kerangka kerja terkait: sirip memperluas luas; efisiensinya di bawah 100%</li>
-    <li>Fokus bahasan: batas penggunaannya di luar konteks bab ini</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Subbab ini membuka dengan menegaskan arti pengantar finite element di perangkat lunak (sama seperti FEA sebagaimana dirumuskan pakem kelompok Perpindahan Kalor dan Massa: korelasi Dittus-Boelter untuk aliran turbulen dalam pipa. Unsur istilah yang menyusunnya (pengantar finite element di perangkat lunak (sama seperti FEA) diurai lebih dulu, sebab kekeliruan pada keterkaitan pengantar finite element di perangkat lunak (sama seperti FEA dengan bahasan lain di buku ini umumnya berawal dari istilah yang tertukar. Setiap lambang diperkenalkan bersama nama besaran dan satuannya, lalu dipertahankan maknanya sampai bab berakhir.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Kaidah hitung yang mengatur pengantar finite element di perangkat lunak (sama seperti FEA diringkas oleh pakem kelompok berikut: Fourier: q = -k A dT/dx pada konduksi tunak. Subbab ini menurunkan kaidah itu dari definisi, lalu memakainya dalam prosedur baku berikut.</p>
-  <ul>
-    <li>Berangkat dari definisi pengantar finite element di perangkat lunak (sama seperti FEA pada label sebelumnya, tuliskan hubungan yang menghubungkan besaran diketahui dengan yang ditanyakan.</li>
-    <li>Susun data ke bentuk yang diminta kaidah (samakan satuan, rapikan tanda, kelompokkan suku sejenis bila ada).</li>
-    <li>Jalankan prosedur baris demi baris; di setiap pergantian baris, sebutkan kaidah yang dipakai agar pengerjaan dapat diaudit.</li>
-    <li>Nilai hasil dengan dua cara: taksiran kewajaran dan pengerjaan balik dari jawaban menuju data awal.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Contoh terpandu pada subbab ini menuntaskan satu kasus pengantar finite element di perangkat lunak (sama seperti FEA dari awal sampai akhir: rumusan soal, penerapan pakem LMTD lawan metode NTU-effectiveness pada penukar kalor pada pengantar finite element di perangkat lunak (sama seperti FEA, sampai penafsiran hasil — setiap baris hitungan diberi keterangan kaidah yang sedang dipakai.</p>
-  <ul>
-    <li>Kerjakan soal dengan pola contoh tetapi data pengantar finite element di perangkat lunak (sama seperti FEA yang baru; kunci hanya memuat hasil akhir, jadi langkah harus ditulis lengkap.</li>
-    <li>Buat satu soal setara tentang pengantar finite element di perangkat lunak (sama seperti FEA dari konteks bab ini, tukarkan dengan pembaca lain, dan nilai pengerjaannya memakai daftar periksa subbab ini.</li>
-    <li>Tutup subbab dengan satu soal campuran yang memadukan subbab ini dengan subbab sebelumnya dalam bab yang sama.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Subbab ini hanya membahas pokok pada judulnya dalam keterkaitan pengantar finite element di perangkat lunak (sama seperti FEA dengan bahasan lain di buku ini. Ruang subbab sebelumnya ("Pengertian pengantar finite element di perangkat lunak (sama seperti FEA dan kedudukannya dalam bab ini") dan subbab berikutnya ("Mekanisme pengantar finite element di perangkat lunak (sama seperti FEA langkah demi langkah") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Pengertian pengantar finite element di perangkat lunak (sama seperti FEA dan kedudukannya dalam bab ini" sebagai bekal masuk; tanpa bekal itu, pengantar finite element di perangkat lunak (sama seperti FEA kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Mekanisme pengantar finite element di perangkat lunak (sama seperti FEA langkah demi langkah", yang memakai pokok ini sebagai langkah awal pengerjaannya. Kedudukan subbab ini pada cabang Konversi Energi dan Termofluida ditopang oleh pakem sirip memperluas luas; efisiensinya di bawah 100%; dari simpul itulah jalur belajar diteruskan ke pokok lain yang memakai hasil pengantar finite element di perangkat lunak (sama seperti FEA sebagai bahan mentahnya.</p>
+  <p>Menyempurnakan konsep neraca energi yang digunakan pada Bab 3, Bab 5, dan Bab 8.</p>
 
   <h4>Kesalahan umum</h4>
-  <p>Notasi pada pengantar finite element di perangkat lunak (sama seperti FEA rawan disalahbaca ketika lambang yang sama dipakai untuk dua makna berbeda saat konteksnya bergeser di dalam keterkaitan pengantar finite element di perangkat lunak (sama seperti FEA dengan bahasan lain di buku ini. Subbab ini menegaskan kembali arti tiap lambang saat pertama muncul, menekankan pakem Fourier: q = -k A dT/dx pada konduksi tunak, dan menutup dengan daftar kekeliruan tulis yang wajib dihindari pembaca.</p>
+  <ul>
+    <li>Menganggap nilai $\dot{q}$ tidak perlu dikalikan volume CV saat merumuskan suku sumber $b$.</li>
+    <li>Menghitung konduktivitas muka $k_e$ dengan rata-rata aritmetika alih-alih harmonik.</li>
+  </ul>
 
   </details>
 
   <details>
-  <summary><h3>C. Mekanisme pengantar finite element di perangkat lunak (sama seperti FEA langkah demi langkah</h3></summary>
+  <summary><h3>B. Koefisien Tetangga, Positivitas, dan Aturan Dasar Patankar</h3></summary>
 
   <p><strong>Brief:</strong></p>
 
   <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan pengantar finite element di perangkat lunak (sama seperti FEA secara tepat dalam rangkaian keterkaitan pengantar finite element di perangkat lunak (sama seperti FEA dengan bahasan lain di buku ini. Tujuan ini terukur dari langkah tertulis yang lengkap pada soal setara mengenai pengantar finite element di perangkat lunak (sama seperti FEA — bukan dari jawaban akhir yang ditebak tanpa alasan.</p>
+  <p>Menerapkan empat aturan dasar Patankar untuk menjamin bahwa persamaan diskret FVM selalu berperilaku masuk akal secara fisis.</p>
 
   <h4>Poin bahasan</h4>
   <ul>
-    <li>Pokok mekanisme pengantar finite element di perangkat lunak (sama seperti FEA langkah demi langkah dalam keterkaitan pengantar finite element di perangkat lunak (sama seperti FEA dengan bahasan lain di buku ini</li>
-    <li>Kerangka: korelasi Dittus-Boelter untuk aliran turbulen dalam pipa; kerangka kerja terkait: LMTD lawan metode NTU-effectiveness pada penukar kalor</li>
-    <li>Fokus bahasan: cara memeriksa kebenaran hasil pada pokok ini</li>
+    <li>Aturan 1: konsistensi fluks pada muka bersama ($q''_{e,P} = q''_{w,E}$). Sumber: Patankar (1980), Bab 3.</li>
+    <li>Aturan 2: seluruh koefisien tetangga $a_{\mathrm{nb}}$ dan $a_P$ wajib positif ($a_P \ge \sum a_{\mathrm{nb}}$). Sumber: Patankar (1980), Bab 3.</li>
+    <li>Aturan 3 &amp; 4: linearisasi suku sumber dengan kemiringan negatif ($S_P \le 0$) dan jumlah koefisien bernilai nol untuk solusi konstan. Sumber: Patankar (1980), Bab 3.</li>
   </ul>
 
   <h4>Definisi &amp; notasi</h4>
-  <p>Pengertian pokok yang dikunci di subbab ini ialah pengantar finite element di perangkat lunak (sama seperti FEA, dibaca persis dalam pakem kelompok Perpindahan Kalor dan Massa: faktor pengotoran menurunkan kinerja penukar kalor berjalan. Istilah penyusunnya — pengantar finite element di perangkat lunak (sama seperti FEA — didefinisikan satu per satu sebelum dipakai, dan istilah yang mirip tetapi berlainan makna ditegaskan batasnya terhadap pokok tetangga di dalam keterkaitan pengantar finite element di perangkat lunak (sama seperti FEA dengan bahasan lain di buku ini. Notasi serta singkatan ditulis lengkap saat pertama kali muncul (nama besaran, simbol, dan satuannya bila ada), kemudian dipakai secara konsisten sampai akhir bab; lambang yang sama tidak dibiarkan bergeser arti antar subbab.</p>
+  <p>$a_E = k_e A_e / \delta x_e$, $a_W = k_w A_w / \delta x_w$; sumber terlinearisasi $S = S_C + S_P T_P$.</p>
 
   <h4>Rumus &amp; prosedur</h4>
-  <p>Rumus tumpuan subbab ini adalah pakem kelompok berikut: radiasi mengikuti Stefan-Boltzmann epsilon sigma A T^4. Hubungan itu dipakai hanya setelah syarat pada data terpenuhi, bukan dihafal lepas dari konteks pengantar finite element di perangkat lunak (sama seperti FEA.</p>
   <ul>
-    <li>Catat besaran yang diketahui dan yang ditanyakan pada pengantar finite element di perangkat lunak (sama seperti FEA, lengkap dengan satuan dan tandanya.</li>
-    <li>Tentukan kaidah dari pakem di atas yang syaratnya cocok dengan data; bila syaratnya tidak terpenuhi, kembali ke definisi pada label sebelumnya.</li>
-    <li>Ganti nilai ke dalam rumus selangkah demi selangkah — satu baris untuk satu operasi — supaya titik kekeliruan mudah dilacak.</li>
-    <li>Periksa hasil dengan taksiran kasar dan dengan memasukkannya kembali ke hubungan awal; hasil baru diterima bila kedua pemeriksaan itu lolos.</li>
+    <li>Persamaan 1-D konduksi murni: $a_P T_P = a_E T_E + a_W T_W + b$, dengan $a_P = a_E + a_W - S_P \Delta V$ dan $b = S_C \Delta V$.</li>
+    <li>Uji solusi seragam: jika $S=0$ dan semua tetangga sama dengan $T_0$, maka $T_P = T_0$.</li>
   </ul>
 
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh yang dikerjakan sampai tuntas memakai sebuah soal terstruktur tentang keterkaitan pengantar finite element di perangkat lunak (sama seperti FEA dengan bahasan lain di buku ini yang memuat pengantar finite element di perangkat lunak (sama seperti FEA: diketahui dan ditanyakan ditulis lebih dulu, pakem LMTD lawan metode NTU-effectiveness pada penukar kalor diterapkan pada pengantar finite element di perangkat lunak (sama seperti FEA baris demi baris disertai alasan tiap langkah, dan hasil akhirnya ditafsirkan kembali ke bunyi soal — tidak berhenti pada angka.</p>
   <ul>
-    <li>Soal tiruan: kerjakan kembali contoh dengan data pada pengantar finite element di perangkat lunak (sama seperti FEA diganti; selesaikan sebelum membuka pembahasan.</li>
-    <li>Soal ubahan: tukar besaran yang ditanyakan pada pengantar finite element di perangkat lunak (sama seperti FEA, lalu tunjukkan langkah mana yang berubah karenanya.</li>
-    <li>Soal penalaran: periksa pengerjaan teman yang disediakan di subbab ini, temukan baris pertamanya yang keliru, dan perbaiki dengan alasan tertulis.</li>
+    <li>Contoh: menghitung koefisien $a_E, a_W, a_P, b$ untuk CV pada dinding datar $k=20\ \mathrm{W/(m\cdot K)}$, $\Delta x = 0{,}025\ \mathrm{m}$, $A=1\ \mathrm{m^2}$, dan $\dot{q}=10^6\ \mathrm{W/m^3}$: $a_E=a_W=800\ \mathrm{W/K}$, $a_P=1600\ \mathrm{W/K}$, $b=25{,}000\ \mathrm{W}$.</li>
+    <li>Latihan: periksa apakah kemiringan sumber negatif $S_P \lt 0$ pada pendinginan sirip memperkuat dominasi diagonal.</li>
   </ul>
 
   <h4>Batas Cakupan</h4>
-  <p>Di sini keterkaitan pengantar finite element di perangkat lunak (sama seperti FEA dengan bahasan lain di buku ini dibatasi pada pokok judul subbab ini saja. Ruang subbab sebelumnya ("Besaran penentu dan hubungan dasar pengantar finite element di perangkat lunak (sama seperti FEA") dan subbab berikutnya ("Batas keabsahan dan kegagalan model pengantar finite element di perangkat lunak (sama seperti FEA") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
+  <p>Dibatasi pada konduksi tunak dengan suku sumber linearisasi dasar.</p>
 
   <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Besaran penentu dan hubungan dasar pengantar finite element di perangkat lunak (sama seperti FEA" sebagai bekal masuk; tanpa bekal itu, pengantar finite element di perangkat lunak (sama seperti FEA kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Batas keabsahan dan kegagalan model pengantar finite element di perangkat lunak (sama seperti FEA", yang memakai pokok ini sebagai langkah awal pengerjaannya. Pada peta cabang Konversi Energi dan Termofluida, pokok ini bertumpu pada pakem Fourier: q = -k A dT/dx pada konduksi tunak dan menjadi prasyarat membaca pakem lain dalam bab yang sama.</p>
+  <p>Landasan bagi pemahaman cara kerja perangkat lunak perpindahan kalor industri.</p>
 
   <h4>Kesalahan umum</h4>
-  <p>Kekeliruan yang paling sering muncul pada pengantar finite element di perangkat lunak (sama seperti FEA ialah melompat ke hitungan sebelum memeriksa syarat kaidah yang dipakai (radiasi mengikuti Stefan-Boltzmann epsilon sigma A T^4); hasilnya tampak rapi padahal tidak berlaku. Subbab ini menandai titik periksa syarat itu secara eksplisit dan menampilkan satu pengerjaan keliru yang lalu diperbaiki baris demi baris.</p>
+  <ul>
+    <li>Menerapkan linearisasi sumber $S_P \gt 0$ yang menghasilkan koefisien $a_P$ negatif atau tak fisis.</li>
+    <li>Lupa bahwa koefisien $a_E, a_W$ bersatuan konduktansi termal ($\mathrm{W/K}$).</li>
+  </ul>
 
   </details>
 
   <details>
-  <summary><h3>D. Batas keabsahan dan kegagalan model pengantar finite element di perangkat lunak (sama seperti FEA</h3></summary>
+  <summary><h3>C. Konduksi 2-D dalam Formulasi Volume Hingga</h3></summary>
 
   <p><strong>Brief:</strong></p>
 
   <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan pengantar finite element di perangkat lunak (sama seperti FEA secara tepat dalam rangkaian keterkaitan pengantar finite element di perangkat lunak (sama seperti FEA dengan bahasan lain di buku ini. Keberhasilan subbab ini tampak ketika pembaca mengerjakan ulang pokok pengantar finite element di perangkat lunak (sama seperti FEA tanpa membuka contoh dan mampu menyebutkan syarat yang membuat pengerjaannya sah.</p>
+  <p>Menyusun persamaan lima-koefisien FVM untuk domain 2-D Kartesius termasuk perlakuan ketebalan dan jarak antar node tak seragam.</p>
 
   <h4>Poin bahasan</h4>
   <ul>
-    <li>Pokok batas keabsahan dalam keterkaitan pengantar finite element di perangkat lunak (sama seperti FEA dengan bahasan lain di buku ini</li>
-    <li>Pokok kegagalan model pengantar finite element di perangkat lunak (sama seperti FEA pada subbab ini</li>
-    <li>Kerangka: korelasi Dittus-Boelter untuk aliran turbulen dalam pipa; dimensi hitung terkait: LMTD lawan metode NTU-effectiveness pada penukar kalor</li>
-    <li>Fokus bahasan: bagian pembentuknya beserta hubungan antarunsur</li>
+    <li>Integrasi PDP konduksi 2-D pada CV persegi panjang berukuran $\Delta x \times \Delta y$ (kedalaman satuan $1\ \mathrm{m}$). Sumber: Patankar (1980), Bab 4.</li>
+    <li>Fleksibilitas menangani geometri berlapis dengan konduktivitas berbeda pada setiap sel. Sumber: Patankar (1980), Bab 4.</li>
   </ul>
 
   <h4>Definisi &amp; notasi</h4>
-  <p>Subbab ini membuka dengan menegaskan arti pengantar finite element di perangkat lunak (sama seperti FEA sebagaimana dirumuskan pakem kelompok Perpindahan Kalor dan Massa: korelasi Dittus-Boelter untuk aliran turbulen dalam pipa. Unsur istilah yang menyusunnya (pengantar finite element di perangkat lunak (sama seperti FEA) diurai lebih dulu, sebab kekeliruan pada keterkaitan pengantar finite element di perangkat lunak (sama seperti FEA dengan bahasan lain di buku ini umumnya berawal dari istilah yang tertukar. Setiap lambang diperkenalkan bersama nama besaran dan satuannya, lalu dipertahankan maknanya sampai bab berakhir.</p>
+  <p>$a_E, a_W, a_N, a_S$ masing-masing adalah konduktansi ke empat CV tetangga.</p>
 
   <h4>Rumus &amp; prosedur</h4>
-  <p>Kaidah hitung yang mengatur pengantar finite element di perangkat lunak (sama seperti FEA diringkas oleh pakem kelompok berikut: sirip memperluas luas; efisiensinya di bawah 100%. Subbab ini menurunkan kaidah itu dari definisi, lalu memakainya dalam prosedur baku berikut.</p>
   <ul>
-    <li>Berangkat dari definisi pengantar finite element di perangkat lunak (sama seperti FEA pada label sebelumnya, tuliskan hubungan yang menghubungkan besaran diketahui dengan yang ditanyakan.</li>
-    <li>Susun data ke bentuk yang diminta kaidah (samakan satuan, rapikan tanda, kelompokkan suku sejenis bila ada).</li>
-    <li>Jalankan prosedur baris demi baris; di setiap pergantian baris, sebutkan kaidah yang dipakai agar pengerjaan dapat diaudit.</li>
-    <li>Nilai hasil dengan dua cara: taksiran kewajaran dan pengerjaan balik dari jawaban menuju data awal.</li>
+    <li>Persamaan 2-D FVM: $a_P T_P = a_E T_E + a_W T_W + a_N T_N + a_S T_S + b$.</li>
+    <li>Koefisien: $a_E = \frac{k_e \Delta y}{\delta x_e}$, $a_W = \frac{k_w \Delta y}{\delta x_w}$, $a_N = \frac{k_n \Delta x}{\delta y_n}$, $a_S = \frac{k_s \Delta x}{\delta y_s}$, $a_P = a_E + a_W + a_N + a_S - S_P \Delta x\Delta y$, $b = S_C \Delta x\Delta y$.</li>
   </ul>
 
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh terpandu pada subbab ini menuntaskan satu kasus pengantar finite element di perangkat lunak (sama seperti FEA dari awal sampai akhir: rumusan soal, penerapan pakem LMTD lawan metode NTU-effectiveness pada penukar kalor pada pengantar finite element di perangkat lunak (sama seperti FEA, sampai penafsiran hasil — setiap baris hitungan diberi keterangan kaidah yang sedang dipakai.</p>
   <ul>
-    <li>Kerjakan soal dengan pola contoh tetapi data pengantar finite element di perangkat lunak (sama seperti FEA yang baru; kunci hanya memuat hasil akhir, jadi langkah harus ditulis lengkap.</li>
-    <li>Buat satu soal setara tentang pengantar finite element di perangkat lunak (sama seperti FEA dari konteks bab ini, tukarkan dengan pembaca lain, dan nilai pengerjaannya memakai daftar periksa subbab ini.</li>
-    <li>Tutup subbab dengan satu soal campuran yang memadukan subbab ini dengan subbab sebelumnya dalam bab yang sama.</li>
+    <li>Contoh: membuktikan bahwa saat $\Delta x = \Delta y$ dan $k$ seragam, persamaan FVM 2-D identik secara aljabar dengan stensil lima titik FDM Bab 4C.</li>
+    <li>Latihan: hitung nilai $a_E$ bila CV $P$ adalah baja dan CV $E$ adalah wol mineral dengan $\Delta x = \Delta y = 0{,}02\ \mathrm{m}$.</li>
   </ul>
 
   <h4>Batas Cakupan</h4>
-  <p>Ruang lingkup subbab ini ialah pokok judulnya di dalam keterkaitan pengantar finite element di perangkat lunak (sama seperti FEA dengan bahasan lain di buku ini. Ruang subbab sebelumnya ("Mekanisme pengantar finite element di perangkat lunak (sama seperti FEA langkah demi langkah") dan subbab berikutnya ("Salah tafsir yang lazim mengenai pengantar finite element di perangkat lunak (sama seperti FEA") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
+  <p>Hanya membahas CV terstruktur orthogonal Kartesius.</p>
 
   <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Mekanisme pengantar finite element di perangkat lunak (sama seperti FEA langkah demi langkah" sebagai bekal masuk; tanpa bekal itu, pengantar finite element di perangkat lunak (sama seperti FEA kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Salah tafsir yang lazim mengenai pengantar finite element di perangkat lunak (sama seperti FEA", yang memakai pokok ini sebagai langkah awal pengerjaannya. Kedudukan subbab ini pada cabang Konversi Energi dan Termofluida ditopang oleh pakem Nusselt Nu = h L/k; Nu = 1 berarti konduksi murni; dari simpul itulah jalur belajar diteruskan ke pokok lain yang memakai hasil pengantar finite element di perangkat lunak (sama seperti FEA sebagai bahan mentahnya.</p>
-
-  </details>
-
-  <details>
-  <summary><h3>E. Salah tafsir yang lazim mengenai pengantar finite element di perangkat lunak (sama seperti FEA</h3></summary>
-
-  <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan pengantar finite element di perangkat lunak (sama seperti FEA secara tepat dalam rangkaian keterkaitan pengantar finite element di perangkat lunak (sama seperti FEA dengan bahasan lain di buku ini. Keberhasilan subbab ini tampak ketika pembaca mengerjakan ulang pokok pengantar finite element di perangkat lunak (sama seperti FEA tanpa membuka contoh dan mampu menyebutkan syarat yang membuat pengerjaannya sah.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok salah tafsir yang lazim mengenai pengantar finite element di perangkat lunak (sama seperti FEA dalam keterkaitan pengantar finite element di perangkat lunak (sama seperti FEA dengan bahasan lain di buku ini</li>
-    <li>Kerangka: Fourier: q = -k A dT/dx pada konduksi tunak; kerangka kerja terkait: radiasi mengikuti Stefan-Boltzmann epsilon sigma A T^4</li>
-    <li>Fokus bahasan: kesalahan tafsir yang paling sering muncul pada pokok ini</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Definisi kerja yang dipakai sejak subbab ini: pengantar finite element di perangkat lunak (sama seperti FEA dipahami mengikuti pakem kelompok Perpindahan Kalor dan Massa — radiasi mengikuti Stefan-Boltzmann epsilon sigma A T^4. Pembaca dikenalkan pada kosakata pokoknya — pengantar finite element di perangkat lunak (sama seperti FEA — beserta notasi penulisannya sebelum masuk ke pengerjaan. Bila satu lambang muncul dalam dua konteks di keterkaitan pengantar finite element di perangkat lunak (sama seperti FEA dengan bahasan lain di buku ini, perbedaannya ditandai secara eksplisit agar tidak terbawa keliru ke subbab berikutnya.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Prosedur pada pengantar finite element di perangkat lunak (sama seperti FEA bertumpu pada pakem kelompok ini: sirip memperluas luas; efisiensinya di bawah 100%. Setiap pemakaiannya ditulis sebagai urutan langkah yang dapat diperiksa ulang oleh pembaca lain.</p>
-  <ul>
-    <li>Tulis ulang soal pengantar finite element di perangkat lunak (sama seperti FEA dengan kalimat sendiri: apa datanya, apa yang dicari.</li>
-    <li>Periksa syarat berlakunya pakem pada data tersebut dan tuliskan alasan pemilihan kaidahnya di tepi pengerjaan.</li>
-    <li>Kerjakan substitusi tahap demi tahap tanpa melompat baris, jaga konsistensi satuan dan tanda pada setiap baris.</li>
-    <li>Tutup dengan uji balik: cocokkan hasil terhadap taksiran awal dan terhadap bunyi pertanyaan semula.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Satu contoh penuh membuka subbab ini: dari situasi keterkaitan pengantar finite element di perangkat lunak (sama seperti FEA dengan bahasan lain di buku ini diambil kasus yang memuat pengantar finite element di perangkat lunak (sama seperti FEA, lalu pengantar finite element di perangkat lunak (sama seperti FEA dikerjakan mengikuti pakem korelasi Dittus-Boelter untuk aliran turbulen dalam pipa sampai diperoleh hasil yang ditafsirkan maknanya dalam situasi tersebut.</p>
-  <ul>
-    <li>Latihan meniru: selesaikan kasus sejajar dengan mengganti data pengantar finite element di perangkat lunak (sama seperti FEA dari contoh, tanpa mengubah urutan langkahnya.</li>
-    <li>Latihan mengubah: susun ulang kasusnya sehingga pengantar finite element di perangkat lunak (sama seperti FEA harus dimulai dari besaran yang berbeda, dan jelaskan penyesuaian langkahnya.</li>
-    <li>Latihan menilai: bandingkan dua pengerjaan yang sama-sama sampai ke jawaban; tentukan mana yang alasannya sah dan tulis dasar penilaiannya.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Di sini keterkaitan pengantar finite element di perangkat lunak (sama seperti FEA dengan bahasan lain di buku ini dibatasi pada pokok judul subbab ini saja. Ruang subbab sebelumnya ("Batas keabsahan dan kegagalan model pengantar finite element di perangkat lunak (sama seperti FEA") dan subbab berikutnya ("Perbandingan dengan pendekatan lain dalam pengantar finite element di perangkat lunak (sama seperti FEA") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Batas keabsahan dan kegagalan model pengantar finite element di perangkat lunak (sama seperti FEA" sebagai bekal masuk; tanpa bekal itu, pengantar finite element di perangkat lunak (sama seperti FEA kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Perbandingan dengan pendekatan lain dalam pengantar finite element di perangkat lunak (sama seperti FEA", yang memakai pokok ini sebagai langkah awal pengerjaannya. Dalam susunan cabang Konversi Energi dan Termofluida, subbab ini menempati simpul yang menghubungkan keterkaitan pengantar finite element di perangkat lunak (sama seperti FEA dengan bahasan lain di buku ini dengan pakem LMTD lawan metode NTU-effectiveness pada penukar kalor; menguasainya membuat pakem-pakem tetangga dalam bab ini terbaca sebagai satu kesatuan.</p>
+  <p>Dipakai untuk menganalisis dinding komposit dan isolasi sudut Bab 14.</p>
 
   <h4>Kesalahan umum</h4>
-  <p>Pada pengantar finite element di perangkat lunak (sama seperti FEA, kekeliruan khas pembaca adalah tertukar antara pengantar finite element di perangkat lunak (sama seperti FEA dan pokok tetangga dalam bab yang sama, serta lalai menuliskan satuan atau tanda pada hasil antara. Karena itu subbab ini meletakkan dua pengerjaan berdampingan — yang keliru dan yang benar — dan meminta pembaca menemukan baris pertama yang menyimpang sebelum membaca perbaikannya.</p>
+  <ul>
+    <li>Tertukar penggunaan panjang muka ($\Delta y$ untuk muka timur/barat, $\Delta x$ untuk muka utara/selatan).</li>
+    <li>Menghilangkan faktor jarak antar pusat node $\delta x_e$ yang berbeda dari lebar sel $\Delta x$ pada grid tak seragam.</li>
+  </ul>
 
   </details>
 
   <details>
-  <summary><h3>F. Perbandingan dengan pendekatan lain dalam pengantar finite element di perangkat lunak (sama seperti FEA</h3></summary>
+  <summary><h3>D. Linearisasi Suku Sumber Nonlinear $S(T)$</h3></summary>
 
   <p><strong>Brief:</strong></p>
 
   <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan pengantar finite element di perangkat lunak (sama seperti FEA secara tepat dalam rangkaian keterkaitan pengantar finite element di perangkat lunak (sama seperti FEA dengan bahasan lain di buku ini. Keberhasilan subbab ini tampak ketika pembaca mengerjakan ulang pokok pengantar finite element di perangkat lunak (sama seperti FEA tanpa membuka contoh dan mampu menyebutkan syarat yang membuat pengerjaannya sah.</p>
+  <p>Menerapkan linearisasi garis singgung (Newton-like) terhadap suku sumber yang bergantung temperatur tanpa melanggar stabilitas iteratif.</p>
 
   <h4>Poin bahasan</h4>
   <ul>
-    <li>Pokok perbandingan dengan pendekatan lain dalam pengantar finite element di perangkat lunak (sama seperti FEA dalam keterkaitan pengantar finite element di perangkat lunak (sama seperti FEA dengan bahasan lain di buku ini</li>
-    <li>Kerangka: LMTD lawan metode NTU-effectiveness pada penukar kalor; kerangka kerja terkait: korelasi Dittus-Boelter untuk aliran turbulen dalam pipa</li>
-    <li>Fokus bahasan: penerapannya pada contoh dalam bab yang sama</li>
+    <li>Contoh sumber nonlinear: radiasi ke lingkungan $S = -h_{\mathrm{rad}}(T_P^4 - T_{\mathrm{sur}}^4)$ atau reaksi eksotermik. Sumber: Patankar (1980), Bab 4.</li>
+    <li>Syarat $S_P \le 0$ mencegah osilasi divergen saat iterasi pembaruan temperatur. Sumber: Patankar (1980), Bab 4.</li>
   </ul>
 
   <h4>Definisi &amp; notasi</h4>
-  <p>Pengertian pokok yang dikunci di subbab ini ialah pengantar finite element di perangkat lunak (sama seperti FEA, dibaca persis dalam pakem kelompok Perpindahan Kalor dan Massa: Nusselt Nu = h L/k; Nu = 1 berarti konduksi murni. Pembaca dikenalkan pada kosakata pokoknya — pengantar finite element di perangkat lunak (sama seperti FEA — beserta notasi penulisannya sebelum masuk ke pengerjaan. Bila satu lambang muncul dalam dua konteks di keterkaitan pengantar finite element di perangkat lunak (sama seperti FEA dengan bahasan lain di buku ini, perbedaannya ditandai secara eksplisit agar tidak terbawa keliru ke subbab berikutnya.</p>
+  <p>$S^* = S(T_P^*)$ nilai pada iterasi sebelumnya; $(dS/dT)^*$ turunan lokal.</p>
 
   <h4>Rumus &amp; prosedur</h4>
-  <p>Rumus tumpuan subbab ini adalah pakem kelompok berikut: LMTD lawan metode NTU-effectiveness pada penukar kalor. Hubungan itu dipakai hanya setelah syarat pada data terpenuhi, bukan dihafal lepas dari konteks pengantar finite element di perangkat lunak (sama seperti FEA.</p>
   <ul>
-    <li>Catat besaran yang diketahui dan yang ditanyakan pada pengantar finite element di perangkat lunak (sama seperti FEA, lengkap dengan satuan dan tandanya.</li>
-    <li>Tentukan kaidah dari pakem di atas yang syaratnya cocok dengan data; bila syaratnya tidak terpenuhi, kembali ke definisi pada label sebelumnya.</li>
-    <li>Ganti nilai ke dalam rumus selangkah demi selangkah — satu baris untuk satu operasi — supaya titik kekeliruan mudah dilacak.</li>
-    <li>Periksa hasil dengan taksiran kasar dan dengan memasukkannya kembali ke hubungan awal; hasil baru diterima bila kedua pemeriksaan itu lolos.</li>
+    <li>Linearisasi deret Taylor orde satu: $S \approx S^* + \left(\frac{dS}{dT}\right)^*(T_P - T_P^*) = S_C + S_P T_P$.</li>
+    <li>Identifikasi koefisien: $S_P = \min\!\left(0,\, (dS/dT)^*\right)$ dan $S_C = S^* - S_P T_P^*$.</li>
   </ul>
 
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh yang dikerjakan sampai tuntas memakai sebuah soal terstruktur tentang keterkaitan pengantar finite element di perangkat lunak (sama seperti FEA dengan bahasan lain di buku ini yang memuat pengantar finite element di perangkat lunak (sama seperti FEA: diketahui dan ditanyakan ditulis lebih dulu, pakem Fourier: q = -k A dT/dx pada konduksi tunak diterapkan pada pengantar finite element di perangkat lunak (sama seperti FEA baris demi baris disertai alasan tiap langkah, dan hasil akhirnya ditafsirkan kembali ke bunyi soal — tidak berhenti pada angka.</p>
   <ul>
-    <li>Soal tiruan: kerjakan kembali contoh dengan data pada pengantar finite element di perangkat lunak (sama seperti FEA diganti; selesaikan sebelum membuka pembahasan.</li>
-    <li>Soal ubahan: tukar besaran yang ditanyakan pada pengantar finite element di perangkat lunak (sama seperti FEA, lalu tunjukkan langkah mana yang berubah karenanya.</li>
-    <li>Soal penalaran: periksa pengerjaan teman yang disediakan di subbab ini, temukan baris pertamanya yang keliru, dan perbaiki dengan alasan tertulis.</li>
+    <li>Contoh: pada disipasi radiasi $S(T) = -C(T^4 - T_\infty^4)$, turunan $dS/dT = -4CT^3 \lt 0$ otomatis memenuhi syarat $S_P \lt 0$ Patankar.</li>
+    <li>Latihan: linearisasi suku rugi konveksi sirip 1-D $S = -\frac{hP}{A_c}(T_P - T_\infty)$ dan pastikan $S_P = -hP/A_c \lt 0$.</li>
   </ul>
 
   <h4>Batas Cakupan</h4>
-  <p>Subbab ini hanya membahas pokok pada judulnya dalam keterkaitan pengantar finite element di perangkat lunak (sama seperti FEA dengan bahasan lain di buku ini. Ruang subbab sebelumnya ("Salah tafsir yang lazim mengenai pengantar finite element di perangkat lunak (sama seperti FEA") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
+  <p>Tidak membahas pemodelan reaksi kimia pembakaran terkopel.</p>
 
   <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Salah tafsir yang lazim mengenai pengantar finite element di perangkat lunak (sama seperti FEA" sebagai bekal masuk; tanpa bekal itu, pengantar finite element di perangkat lunak (sama seperti FEA kehilangan titik berangkatnya. Sebagai subbab penutup bab, pokok ini merangkum bekal keterkaitan pengantar finite element di perangkat lunak (sama seperti FEA dengan bahasan lain di buku ini untuk dipakai pada bab berikutnya, "Pendalaman: keterbatasan perangkat lunak". Pada peta cabang Konversi Energi dan Termofluida, pokok ini bertumpu pada pakem radiasi mengikuti Stefan-Boltzmann epsilon sigma A T^4 dan menjadi prasyarat membaca pakem lain dalam bab yang sama.</p>
+  <p>Melengkapi teknik linearisasi radiasi yang dibahas pada Bab 5F.</p>
+
+  <h4>Kesalahan umum</h4>
+  <ul>
+    <li>Memasukkan kemiringan positif $S_P \gt 0$ ke dalam diagonal $a_P$ hingga $a_P$ berubah tanda menjadi negatif.</li>
+    <li>Lupa memperbarui $S_C$ dan $S_P$ di setiap iterasi luar.</li>
+  </ul>
+
+  </details>
+
+  <details>
+  <summary><h3>E. Ringkasan Perbandingan Implementasi FDM vs FVM pada Kasus Komposit</h3></summary>
+
+  <p><strong>Brief:</strong></p>
+
+  <h4>Tujuan</h4>
+  <p>Merangkum situasi kapan FVM lebih diunggulkan dibanding FDM dalam penyusunan skrip simulasi konduksi panas mandiri.</p>
+
+  <h4>Poin bahasan</h4>
+  <ul>
+    <li>Kesetaraan pada grid seragam homogen isotropik ($k$ konstan). Sumber: Patankar (1980), Bab 3.</li>
+    <li>Keunggulan FVM pada antarmuka lompatan konduktivitas tinggi dan jaminan konservasi fluks total bahkan pada grid kasar. Sumber: Patankar (1980), Bab 4.</li>
+  </ul>
+
+  <h4>Definisi &amp; notasi</h4>
+  <p>Neraca residu global $\epsilon_E = \frac{|Q_{\mathrm{masuk}} + Q_{\mathrm{gen}} - Q_{\mathrm{keluar}}|}{\max(|Q_{\mathrm{masuk}}|, |Q_{\mathrm{gen}}|, |Q_{\mathrm{keluar}}|)}$.</p>
+
+  <h4>Rumus &amp; prosedur</h4>
+  <ul>
+    <li>Target neraca energi FVM pada konvergensi penuh: $\epsilon_E \le 10^{-8}$ (dalam presisi <em>float64</em>).</li>
+  </ul>
+
+  <h4>Contoh &amp; latihan</h4>
+  <ul>
+    <li>Contoh: dinding berlapis baja–isolasi–beton menunjukkan FVM tetap memenuhi konservasi fluks antar lapisan secara eksak sejak iterasi konvergen pertama.</li>
+    <li>Latihan: buat daftar periksa keputusan pemilihan metode FDM vs FVM untuk proyek konduksi 2-D multi-material.</li>
+  </ul>
+
+  <h4>Batas Cakupan</h4>
+  <p>Tidak membahas implementasi FVM untuk persamaan Navier-Stokes/SIMPLE.</p>
+
+  <h4>Keterkaitan</h4>
+  <p>Menutup blok konduksi tunak (Bab 4–9) sebelum memasuki konduksi transien (Bab 10–13).</p>
+
+  <h4>Kesalahan umum</h4>
+  <ul>
+    <li>Menganggap FDM dan FVM selalu memberi hasil berbeda pada pelat homogen sederhana.</li>
+    <li>Mengabaikan uji konservasi energi global pada program buatan sendiri.</li>
+  </ul>
 
   </details>
 
 </details>
 
 <details>
-<summary><h2>Bab 10: Pendalaman: keterbatasan perangkat lunak</h2></summary>
+<summary><h2>Bab 10: Konduksi Transien 1-D: Skema Eksplisit (FTCS)</h2></summary>
 
-<p><em>Konteks bab:</em> Ruang lingkup bab ini adalah bagian dari buku "Angka untuk Panas: Metode Numerik Konduksi Pengantar" (Bidang Teknik Mesin, cabang Konversi Energi dan Termofluida, kelompok Perpindahan Kalor dan Massa). Isi bab bergerak melalui pengertian keterbatasan perangkat lunak dan kedudukannya dalam bab ini; Besaran penentu dan hubungan dasar keterbatasan perangkat lunak; Bukti, data, dan contoh pendukung keterbatasan perangkat lunak; Penerapan keterbatasan perangkat lunak pada kasus nyata. Uraian lengkapnya mengikuti Batas Cakupan buku yang tertulis pada awal berkas, dengan pendalaman: keterbatasan perangkat lunak sebagai benang merah bahasannya.</p>
+<p><strong>Catatan:</strong> Bab ini membahas perumusan maju-waktu pusat-ruang (FTCS) yang sederhana untuk konduksi tak tunak, menurunkan batas bilangan Fourier untuk mencegah ketidakstabilan, serta menangani batas konveksi eksplisit.</p>
 
   <details>
-  <summary><h3>A. Pengertian keterbatasan perangkat lunak dan kedudukannya dalam bab ini</h3></summary>
+  <summary><h3>A. Formulasi Maju-Waktu Pusat-Ruang (FTCS) Node Interior</h3></summary>
 
   <p><strong>Brief:</strong></p>
 
   <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan keterbatasan perangkat lunak secara tepat dalam rangkaian pendalaman: keterbatasan perangkat lunak. Pembaca dinyatakan tuntas bila sanggup memeriksa kewajaran hasil keterbatasan perangkat lunak dan menunjukkan letak kekeliruan pada pengerjaan yang sengaja dibuat menyimpang.</p>
+  <p>Menurunkan rumus eksplisit $T_i^{p+1}$ dari turunan waktu maju dan turunan ruang beda pusat serta menafsirkan bilangan Fourier diskret.</p>
 
   <h4>Poin bahasan</h4>
   <ul>
-    <li>Pokok pengertian keterbatasan perangkat lunak dalam pendalaman: keterbatasan perangkat lunak</li>
-    <li>Pokok kedudukannya dalam bab ini pada subbab ini</li>
-    <li>Kerangka: Fourier: q = -k A dT/dx pada konduksi tunak; kerangka kerja terkait: faktor pengotoran menurunkan kinerja penukar kalor berjalan</li>
-    <li>Fokus bahasan: besaran penentu hasil pada pokok ini</li>
+    <li>Diskretisasi waktu orde satu maju $\mathcal{O}(\Delta t)$ dan ruang orde dua pusat $\mathcal{O}(\Delta x^2)$. Sumber: Bergman et al. (2018), Bab 5.</li>
+    <li>Keunggulan utama: setiap temperatur baru $T_i^{p+1}$ dihitung langsung dari nilai waktu sebelumnya tanpa menyelesaikan matriks. Sumber: Çengel &amp; Ghajar (2020), Bab 5.</li>
+    <li>Peran bilangan Fourier mesh $\mathrm{Fo} = \alpha\Delta t / \Delta x^2$. Sumber: Özişik et al. (2017), Bab 4.</li>
   </ul>
 
   <h4>Definisi &amp; notasi</h4>
-  <p>Definisi kerja yang dipakai sejak subbab ini: keterbatasan perangkat lunak dipahami mengikuti pakem kelompok Perpindahan Kalor dan Massa — sirip memperluas luas; efisiensinya di bawah 100%. Istilah penyusunnya — keterbatasan perangkat lunak — didefinisikan satu per satu sebelum dipakai, dan istilah yang mirip tetapi berlainan makna ditegaskan batasnya terhadap pokok tetangga di dalam pendalaman: keterbatasan perangkat lunak. Notasi serta singkatan ditulis lengkap saat pertama kali muncul (nama besaran, simbol, dan satuannya bila ada), kemudian dipakai secara konsisten sampai akhir bab; lambang yang sama tidak dibiarkan bergeser arti antar subbab.</p>
+  <p>$p$ adalah indeks waktu ($t^p = p\,\Delta t$); $\mathrm{Fo} = \frac{\alpha\Delta t}{\Delta x^2}$ adalah bilangan Fourier diskret tak berdimensi.</p>
 
   <h4>Rumus &amp; prosedur</h4>
-  <p>Prosedur pada keterbatasan perangkat lunak bertumpu pada pakem kelompok ini: faktor pengotoran menurunkan kinerja penukar kalor berjalan. Setiap pemakaiannya ditulis sebagai urutan langkah yang dapat diperiksa ulang oleh pembaca lain.</p>
   <ul>
-    <li>Tulis ulang soal keterbatasan perangkat lunak dengan kalimat sendiri: apa datanya, apa yang dicari.</li>
-    <li>Periksa syarat berlakunya pakem pada data tersebut dan tuliskan alasan pemilihan kaidahnya di tepi pengerjaan.</li>
-    <li>Kerjakan substitusi tahap demi tahap tanpa melompat baris, jaga konsistensi satuan dan tanda pada setiap baris.</li>
-    <li>Tutup dengan uji balik: cocokkan hasil terhadap taksiran awal dan terhadap bunyi pertanyaan semula.</li>
+    <li>Persamaan FTCS 1-D interior: $\frac{T_i^{p+1} - T_i^p}{\Delta t} = \alpha \frac{T_{i+1}^p - 2T_i^p + T_{i-1}^p}{\Delta x^2} + \frac{\dot{q}}{\rho c_p}$.</li>
+    <li>Bentuk eksplisit siap hitung: $T_i^{p+1} = \mathrm{Fo}(T_{i+1}^p + T_{i-1}^p) + (1 - 2\mathrm{Fo})T_i^p + \frac{\dot{q}\Delta t}{\rho c_p}$.</li>
   </ul>
 
   <h4>Contoh &amp; latihan</h4>
-  <p>Satu contoh penuh membuka subbab ini: dari situasi pendalaman: keterbatasan perangkat lunak diambil kasus yang memuat keterbatasan perangkat lunak, lalu keterbatasan perangkat lunak dikerjakan mengikuti pakem Fourier: q = -k A dT/dx pada konduksi tunak sampai diperoleh hasil yang ditafsirkan maknanya dalam situasi tersebut.</p>
   <ul>
-    <li>Latihan meniru: selesaikan kasus sejajar dengan mengganti data keterbatasan perangkat lunak dari contoh, tanpa mengubah urutan langkahnya.</li>
-    <li>Latihan mengubah: susun ulang kasusnya sehingga keterbatasan perangkat lunak harus dimulai dari besaran yang berbeda, dan jelaskan penyesuaian langkahnya.</li>
-    <li>Latihan menilai: bandingkan dua pengerjaan yang sama-sama sampai ke jawaban; tentukan mana yang alasannya sah dan tulis dasar penilaiannya.</li>
+    <li>Contoh: bila $\mathrm{Fo} = 0{,}25$ dan $\dot{q}=0$, temperatur node baru adalah rata-rata berbobot $0{,}25 T_{i+1}^p + 0{,}50 T_i^p + 0{,}25 T_{i-1}^p$.</li>
+    <li>Latihan: hitung langkah pertama pada pelat baja seragam $20^\circ\mathrm{C}$ yang sisi kirinya tiba-tiba dinaikkan ke $120^\circ\mathrm{C}$ dengan $\mathrm{Fo}=0{,}2$.</li>
   </ul>
 
   <h4>Batas Cakupan</h4>
-  <p>Ruang lingkup subbab ini ialah pokok judulnya di dalam pendalaman: keterbatasan perangkat lunak. Ruang subbab berikutnya ("Besaran penentu dan hubungan dasar keterbatasan perangkat lunak") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
+  <p>Hanya berlaku untuk masalah difusi 1-D homogen dengan langkah waktu seragam $\Delta t$.</p>
 
   <h4>Keterkaitan</h4>
-  <p>Sebagai subbab pembuka, keterbatasan perangkat lunak meletakkan bekal bagi seluruh rangkaian pendalaman: keterbatasan perangkat lunak. Ke depan, hasilnya diteruskan ke "Besaran penentu dan hubungan dasar keterbatasan perangkat lunak", yang memakai pokok ini sebagai langkah awal pengerjaannya. Dalam susunan cabang Konversi Energi dan Termofluida, subbab ini menempati simpul yang menghubungkan pendalaman: keterbatasan perangkat lunak dengan pakem radiasi mengikuti Stefan-Boltzmann epsilon sigma A T^4; menguasainya membuat pakem-pakem tetangga dalam bab ini terbaca sebagai satu kesatuan.</p>
-
-  </details>
-
-  <details>
-  <summary><h3>B. Besaran penentu dan hubungan dasar keterbatasan perangkat lunak</h3></summary>
-
-  <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan keterbatasan perangkat lunak secara tepat dalam rangkaian pendalaman: keterbatasan perangkat lunak. Pada akhir subbab, pembaca sanggup membedakan keterbatasan perangkat lunak dari pokok tetangga dalam bab yang sama dan memilih pendekatan yang tepat untuk masing-masing di dalam pendalaman: keterbatasan perangkat lunak.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok besaran penentu dalam pendalaman: keterbatasan perangkat lunak</li>
-    <li>Pokok hubungan dasar keterbatasan perangkat lunak pada subbab ini</li>
-    <li>Kerangka: faktor pengotoran menurunkan kinerja penukar kalor berjalan; dimensi hitung terkait: radiasi mengikuti Stefan-Boltzmann epsilon sigma A T^4</li>
-    <li>Fokus bahasan: cara memeriksa kebenaran hasil pada pokok ini</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Definisi kerja yang dipakai sejak subbab ini: keterbatasan perangkat lunak dipahami mengikuti pakem kelompok Perpindahan Kalor dan Massa — Fourier: q = -k A dT/dx pada konduksi tunak. Istilah penyusunnya — keterbatasan perangkat lunak — didefinisikan satu per satu sebelum dipakai, dan istilah yang mirip tetapi berlainan makna ditegaskan batasnya terhadap pokok tetangga di dalam pendalaman: keterbatasan perangkat lunak. Notasi serta singkatan ditulis lengkap saat pertama kali muncul (nama besaran, simbol, dan satuannya bila ada), kemudian dipakai secara konsisten sampai akhir bab; lambang yang sama tidak dibiarkan bergeser arti antar subbab.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Prosedur pada keterbatasan perangkat lunak bertumpu pada pakem kelompok ini: korelasi Dittus-Boelter untuk aliran turbulen dalam pipa. Setiap pemakaiannya ditulis sebagai urutan langkah yang dapat diperiksa ulang oleh pembaca lain.</p>
-  <ul>
-    <li>Tulis ulang soal keterbatasan perangkat lunak dengan kalimat sendiri: apa datanya, apa yang dicari.</li>
-    <li>Periksa syarat berlakunya pakem pada data tersebut dan tuliskan alasan pemilihan kaidahnya di tepi pengerjaan.</li>
-    <li>Kerjakan substitusi tahap demi tahap tanpa melompat baris, jaga konsistensi satuan dan tanda pada setiap baris.</li>
-    <li>Tutup dengan uji balik: cocokkan hasil terhadap taksiran awal dan terhadap bunyi pertanyaan semula.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Satu contoh penuh membuka subbab ini: dari situasi pendalaman: keterbatasan perangkat lunak diambil kasus yang memuat keterbatasan perangkat lunak, lalu keterbatasan perangkat lunak dikerjakan mengikuti pakem faktor pengotoran menurunkan kinerja penukar kalor berjalan sampai diperoleh hasil yang ditafsirkan maknanya dalam situasi tersebut.</p>
-  <ul>
-    <li>Latihan meniru: selesaikan kasus sejajar dengan mengganti data keterbatasan perangkat lunak dari contoh, tanpa mengubah urutan langkahnya.</li>
-    <li>Latihan mengubah: susun ulang kasusnya sehingga keterbatasan perangkat lunak harus dimulai dari besaran yang berbeda, dan jelaskan penyesuaian langkahnya.</li>
-    <li>Latihan menilai: bandingkan dua pengerjaan yang sama-sama sampai ke jawaban; tentukan mana yang alasannya sah dan tulis dasar penilaiannya.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Subbab ini hanya membahas pokok pada judulnya dalam pendalaman: keterbatasan perangkat lunak. Ruang subbab sebelumnya ("Pengertian keterbatasan perangkat lunak dan kedudukannya dalam bab ini") dan subbab berikutnya ("Bukti, data, dan contoh pendukung keterbatasan perangkat lunak") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Pengertian keterbatasan perangkat lunak dan kedudukannya dalam bab ini" sebagai bekal masuk; tanpa bekal itu, keterbatasan perangkat lunak kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Bukti, data, dan contoh pendukung keterbatasan perangkat lunak", yang memakai pokok ini sebagai langkah awal pengerjaannya. Dalam susunan cabang Konversi Energi dan Termofluida, subbab ini menempati simpul yang menghubungkan pendalaman: keterbatasan perangkat lunak dengan pakem sirip memperluas luas; efisiensinya di bawah 100%; menguasainya membuat pakem-pakem tetangga dalam bab ini terbaca sebagai satu kesatuan.</p>
+  <p>Menyiapkan syarat batas kestabilan pada Subbab B dan perbandingan dengan skema implisit Bab 11.</p>
 
   <h4>Kesalahan umum</h4>
-  <p>Pada keterbatasan perangkat lunak, kekeliruan khas pembaca adalah tertukar antara keterbatasan perangkat lunak dan pokok tetangga dalam bab yang sama, serta lalai menuliskan satuan atau tanda pada hasil antara. Karena itu subbab ini meletakkan dua pengerjaan berdampingan — yang keliru dan yang benar — dan meminta pembaca menemukan baris pertama yang menyimpang sebelum membaca perbaikannya.</p>
+  <ul>
+    <li>Mengira koefisien $(1 - 2\mathrm{Fo})$ boleh bernilai negatif tanpa memicu osilasi tak fisis.</li>
+    <li>Lupa memperbarui seluruh larik baru $T^{p+1}$ terpisah dari larik lama $T^p$ dalam satu langkah waktu.</li>
+  </ul>
 
   </details>
 
   <details>
-  <summary><h3>C. Bukti, data, dan contoh pendukung keterbatasan perangkat lunak</h3></summary>
+  <summary><h3>B. Syarat Kestabilan Termodinamika (Positivitas Koefisien)</h3></summary>
 
   <p><strong>Brief:</strong></p>
 
   <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan keterbatasan perangkat lunak secara tepat dalam rangkaian pendalaman: keterbatasan perangkat lunak. Pembaca dinyatakan tuntas bila sanggup memeriksa kewajaran hasil keterbatasan perangkat lunak dan menunjukkan letak kekeliruan pada pengerjaan yang sengaja dibuat menyimpang.</p>
+  <p>Menurunkan batas atas langkah waktu $\Delta t_{\max}$ untuk konduksi transien eksplisit 1-D dan 2-D berdasarkan syarat koefisien positif.</p>
 
   <h4>Poin bahasan</h4>
   <ul>
-    <li>Pokok bukti dalam pendalaman: keterbatasan perangkat lunak</li>
-    <li>Pokok data pada subbab ini</li>
-    <li>Pokok dan contoh pendukung keterbatasan perangkat lunak pada subbab ini</li>
-    <li>Kerangka: faktor pengotoran menurunkan kinerja penukar kalor berjalan; dimensi hitung terkait: Nusselt Nu = h L/k; Nu = 1 berarti konduksi murni</li>
-    <li>Fokus bahasan: besaran penentu hasil pada pokok ini</li>
+    <li>Prinsip hukum kedua termodinamika: koefisien $T_i^p$ tidak boleh negatif agar temperatur node tidak berosilasi melampaui suhu tetangganya. Sumber: Bergman et al. (2018), Bab 5.</li>
+    <li>Batas keras 1-D interior: $\mathrm{Fo} \le \frac{1}{2}$. Sumber: Bergman et al. (2018), Bab 5.</li>
+    <li>Batas keras 2-D interior ($\Delta x = \Delta y$): $\mathrm{Fo} \le \frac{1}{4}$. Sumber: Çengel &amp; Ghajar (2020), Bab 5.</li>
   </ul>
 
   <h4>Definisi &amp; notasi</h4>
-  <p>Subbab ini membuka dengan menegaskan arti keterbatasan perangkat lunak sebagaimana dirumuskan pakem kelompok Perpindahan Kalor dan Massa: korelasi Dittus-Boelter untuk aliran turbulen dalam pipa. Pembaca dikenalkan pada kosakata pokoknya — keterbatasan perangkat lunak — beserta notasi penulisannya sebelum masuk ke pengerjaan. Bila satu lambang muncul dalam dua konteks di pendalaman: keterbatasan perangkat lunak, perbedaannya ditandai secara eksplisit agar tidak terbawa keliru ke subbab berikutnya.</p>
+  <p>$\Delta t_{\max}$ adalah langkah waktu terbesar yang masih menjaga stabilitas skema eksplisit ($\mathrm{s}$).</p>
 
   <h4>Rumus &amp; prosedur</h4>
-  <p>Kaidah hitung yang mengatur keterbatasan perangkat lunak diringkas oleh pakem kelompok berikut: Fourier: q = -k A dT/dx pada konduksi tunak. Subbab ini menurunkan kaidah itu dari definisi, lalu memakainya dalam prosedur baku berikut.</p>
   <ul>
-    <li>Berangkat dari definisi keterbatasan perangkat lunak pada label sebelumnya, tuliskan hubungan yang menghubungkan besaran diketahui dengan yang ditanyakan.</li>
-    <li>Susun data ke bentuk yang diminta kaidah (samakan satuan, rapikan tanda, kelompokkan suku sejenis bila ada).</li>
-    <li>Jalankan prosedur baris demi baris; di setiap pergantian baris, sebutkan kaidah yang dipakai agar pengerjaan dapat diaudit.</li>
-    <li>Nilai hasil dengan dua cara: taksiran kewajaran dan pengerjaan balik dari jawaban menuju data awal.</li>
+    <li>Syarat 1-D: $1 - 2\mathrm{Fo} \ge 0 \iff \mathrm{Fo} \le 0{,}5 \iff \Delta t \le \frac{\Delta x^2}{2\alpha}$.</li>
+    <li>Syarat 2-D: $1 - 4\mathrm{Fo} \ge 0 \iff \mathrm{Fo} \le 0{,}25 \iff \Delta t \le \frac{\Delta x^2}{4\alpha}$.</li>
   </ul>
 
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh terpandu pada subbab ini menuntaskan satu kasus keterbatasan perangkat lunak dari awal sampai akhir: rumusan soal, penerapan pakem faktor pengotoran menurunkan kinerja penukar kalor berjalan pada keterbatasan perangkat lunak, sampai penafsiran hasil — setiap baris hitungan diberi keterangan kaidah yang sedang dipakai.</p>
   <ul>
-    <li>Kerjakan soal dengan pola contoh tetapi data keterbatasan perangkat lunak yang baru; kunci hanya memuat hasil akhir, jadi langkah harus ditulis lengkap.</li>
-    <li>Buat satu soal setara tentang keterbatasan perangkat lunak dari konteks bab ini, tukarkan dengan pembaca lain, dan nilai pengerjaannya memakai daftar periksa subbab ini.</li>
-    <li>Tutup subbab dengan satu soal campuran yang memadukan subbab ini dengan subbab sebelumnya dalam bab yang sama.</li>
+    <li>Contoh terverifikasi: dinding baja karbon ($k=45\ \mathrm{W/(m\cdot K)}$, $\rho=7850\ \mathrm{kg/m^3}$, $c_p=460\ \mathrm{J/(kg\cdot K)}$, $\alpha = 1{,}246192\times 10^{-5}\ \mathrm{m^2/s}$) dengan $\Delta x = 0{,}01\ \mathrm{m}$ memiliki $\Delta t_{\max,1\mathrm{D}} = 4{,}0122\ \mathrm{s}$ dan $\Delta t_{\max,2\mathrm{D}} = 2{,}0061\ \mathrm{s}$.</li>
+    <li>Latihan: hitung $\Delta t_{\max,1\mathrm{D}}$ jika mesh diperhalus menjadi $\Delta x = 0{,}005\ \mathrm{m}$ (turun menjadi seperempatnya!).</li>
   </ul>
 
   <h4>Batas Cakupan</h4>
-  <p>Subbab ini hanya membahas pokok pada judulnya dalam pendalaman: keterbatasan perangkat lunak. Ruang subbab sebelumnya ("Besaran penentu dan hubungan dasar keterbatasan perangkat lunak") dan subbab berikutnya ("Penerapan keterbatasan perangkat lunak pada kasus nyata") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
+  <p>Syarat batas konveksi/sudut memperketat batas $\mathrm{Fo}_{\max}$ lebih jauh sebagaimana dibahas pada Subbab C.</p>
 
   <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Besaran penentu dan hubungan dasar keterbatasan perangkat lunak" sebagai bekal masuk; tanpa bekal itu, keterbatasan perangkat lunak kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Penerapan keterbatasan perangkat lunak pada kasus nyata", yang memakai pokok ini sebagai langkah awal pengerjaannya. Kedudukan subbab ini pada cabang Konversi Energi dan Termofluida ditopang oleh pakem LMTD lawan metode NTU-effectiveness pada penukar kalor; dari simpul itulah jalur belajar diteruskan ke pokok lain yang memakai hasil keterbatasan perangkat lunak sebagai bahan mentahnya.</p>
-
-  </details>
-
-  <details>
-  <summary><h3>D. Penerapan keterbatasan perangkat lunak pada kasus nyata</h3></summary>
-
-  <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan keterbatasan perangkat lunak secara tepat dalam rangkaian pendalaman: keterbatasan perangkat lunak. Keberhasilan subbab ini tampak ketika pembaca mengerjakan ulang pokok keterbatasan perangkat lunak tanpa membuka contoh dan mampu menyebutkan syarat yang membuat pengerjaannya sah.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok penerapan keterbatasan perangkat lunak pada kasus nyata dalam pendalaman: keterbatasan perangkat lunak</li>
-    <li>Kerangka: faktor pengotoran menurunkan kinerja penukar kalor berjalan; dimensi hitung terkait: Fourier: q = -k A dT/dx pada konduksi tunak</li>
-    <li>Fokus bahasan: batas penggunaannya di luar konteks bab ini</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Pengertian pokok yang dikunci di subbab ini ialah keterbatasan perangkat lunak, dibaca persis dalam pakem kelompok Perpindahan Kalor dan Massa: radiasi mengikuti Stefan-Boltzmann epsilon sigma A T^4. Pembaca dikenalkan pada kosakata pokoknya — keterbatasan perangkat lunak — beserta notasi penulisannya sebelum masuk ke pengerjaan. Bila satu lambang muncul dalam dua konteks di pendalaman: keterbatasan perangkat lunak, perbedaannya ditandai secara eksplisit agar tidak terbawa keliru ke subbab berikutnya.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Rumus tumpuan subbab ini adalah pakem kelompok berikut: sirip memperluas luas; efisiensinya di bawah 100%. Hubungan itu dipakai hanya setelah syarat pada data terpenuhi, bukan dihafal lepas dari konteks keterbatasan perangkat lunak.</p>
-  <ul>
-    <li>Catat besaran yang diketahui dan yang ditanyakan pada keterbatasan perangkat lunak, lengkap dengan satuan dan tandanya.</li>
-    <li>Tentukan kaidah dari pakem di atas yang syaratnya cocok dengan data; bila syaratnya tidak terpenuhi, kembali ke definisi pada label sebelumnya.</li>
-    <li>Ganti nilai ke dalam rumus selangkah demi selangkah — satu baris untuk satu operasi — supaya titik kekeliruan mudah dilacak.</li>
-    <li>Periksa hasil dengan taksiran kasar dan dengan memasukkannya kembali ke hubungan awal; hasil baru diterima bila kedua pemeriksaan itu lolos.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Contoh yang dikerjakan sampai tuntas memakai sebuah soal terstruktur tentang pendalaman: keterbatasan perangkat lunak yang memuat keterbatasan perangkat lunak: diketahui dan ditanyakan ditulis lebih dulu, pakem korelasi Dittus-Boelter untuk aliran turbulen dalam pipa diterapkan pada keterbatasan perangkat lunak baris demi baris disertai alasan tiap langkah, dan hasil akhirnya ditafsirkan kembali ke bunyi soal — tidak berhenti pada angka.</p>
-  <ul>
-    <li>Soal tiruan: kerjakan kembali contoh dengan data pada keterbatasan perangkat lunak diganti; selesaikan sebelum membuka pembahasan.</li>
-    <li>Soal ubahan: tukar besaran yang ditanyakan pada keterbatasan perangkat lunak, lalu tunjukkan langkah mana yang berubah karenanya.</li>
-    <li>Soal penalaran: periksa pengerjaan teman yang disediakan di subbab ini, temukan baris pertamanya yang keliru, dan perbaiki dengan alasan tertulis.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Ruang lingkup subbab ini ialah pokok judulnya di dalam pendalaman: keterbatasan perangkat lunak. Ruang subbab sebelumnya ("Bukti, data, dan contoh pendukung keterbatasan perangkat lunak") dan subbab berikutnya ("Batas keabsahan dan kegagalan model keterbatasan perangkat lunak") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Bukti, data, dan contoh pendukung keterbatasan perangkat lunak" sebagai bekal masuk; tanpa bekal itu, keterbatasan perangkat lunak kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Batas keabsahan dan kegagalan model keterbatasan perangkat lunak", yang memakai pokok ini sebagai langkah awal pengerjaannya. Pada peta cabang Konversi Energi dan Termofluida, pokok ini bertumpu pada pakem Nusselt Nu = h L/k; Nu = 1 berarti konduksi murni dan menjadi prasyarat membaca pakem lain dalam bab yang sama.</p>
+  <p>Dibuktikan secara formal melalui analisis stabilitas von Neumann pada Bab 12.</p>
 
   <h4>Kesalahan umum</h4>
-  <p>Kekeliruan yang paling sering muncul pada keterbatasan perangkat lunak ialah melompat ke hitungan sebelum memeriksa syarat kaidah yang dipakai (sirip memperluas luas; efisiensinya di bawah 100%); hasilnya tampak rapi padahal tidak berlaku. Subbab ini menandai titik periksa syarat itu secara eksplisit dan menampilkan satu pengerjaan keliru yang lalu diperbaiki baris demi baris.</p>
+  <ul>
+    <li>Mengabaikan penalti kuadratik $\Delta x^2$: memperhalus grid $10\times$ memaksa langkah waktu diperkecil $100\times$!</li>
+    <li>Memakai batas $\mathrm{Fo} \le 0{,}5$ pada persoalan 2-D yang seharusnya $\mathrm{Fo} \le 0{,}25$.</li>
+  </ul>
 
   </details>
 
   <details>
-  <summary><h3>E. Batas keabsahan dan kegagalan model keterbatasan perangkat lunak</h3></summary>
+  <summary><h3>C. Node Batas Konveksi Eksplisit dan Bilangan Biot Mesh</h3></summary>
 
   <p><strong>Brief:</strong></p>
 
   <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan keterbatasan perangkat lunak secara tepat dalam rangkaian pendalaman: keterbatasan perangkat lunak. Keberhasilan subbab ini tampak ketika pembaca mengerjakan ulang pokok keterbatasan perangkat lunak tanpa membuka contoh dan mampu menyebutkan syarat yang membuat pengerjaannya sah.</p>
+  <p>Menurunkan persamaan eksplisit untuk permukaan datar berkonveksi dan menentukan batas kestabilan paling ketat di seluruh domain.</p>
 
   <h4>Poin bahasan</h4>
   <ul>
-    <li>Pokok batas keabsahan dalam pendalaman: keterbatasan perangkat lunak</li>
-    <li>Pokok kegagalan model keterbatasan perangkat lunak pada subbab ini</li>
-    <li>Kerangka: faktor pengotoran menurunkan kinerja penukar kalor berjalan; kerangka kerja terkait: Nusselt Nu = h L/k; Nu = 1 berarti konduksi murni</li>
-    <li>Fokus bahasan: batas penggunaannya di luar konteks bab ini</li>
+    <li>Penggabungan volume kontrol setengah sel dengan kapasitas panas $\rho c_p (\Delta x/2)$. Sumber: Bergman et al. (2018), Bab 5.</li>
+    <li>Kehadiran $\mathrm{Bi}_m = h\Delta x/k$ memperketat syarat kestabilan permukaan dibanding interior. Sumber: Çengel &amp; Ghajar (2020), Bab 5.</li>
   </ul>
 
   <h4>Definisi &amp; notasi</h4>
-  <p>Subbab ini membuka dengan menegaskan arti keterbatasan perangkat lunak sebagaimana dirumuskan pakem kelompok Perpindahan Kalor dan Massa: LMTD lawan metode NTU-effectiveness pada penukar kalor. Pembaca dikenalkan pada kosakata pokoknya — keterbatasan perangkat lunak — beserta notasi penulisannya sebelum masuk ke pengerjaan. Bila satu lambang muncul dalam dua konteks di pendalaman: keterbatasan perangkat lunak, perbedaannya ditandai secara eksplisit agar tidak terbawa keliru ke subbab berikutnya.</p>
+  <p>$\mathrm{Fo}_{\max,\mathrm{konv}}$ adalah bilangan Fourier maksimum pada node permukaan konveksi.</p>
 
   <h4>Rumus &amp; prosedur</h4>
-  <p>Kaidah hitung yang mengatur keterbatasan perangkat lunak diringkas oleh pakem kelompok berikut: Nusselt Nu = h L/k; Nu = 1 berarti konduksi murni. Subbab ini menurunkan kaidah itu dari definisi, lalu memakainya dalam prosedur baku berikut.</p>
   <ul>
-    <li>Berangkat dari definisi keterbatasan perangkat lunak pada label sebelumnya, tuliskan hubungan yang menghubungkan besaran diketahui dengan yang ditanyakan.</li>
-    <li>Susun data ke bentuk yang diminta kaidah (samakan satuan, rapikan tanda, kelompokkan suku sejenis bila ada).</li>
-    <li>Jalankan prosedur baris demi baris; di setiap pergantian baris, sebutkan kaidah yang dipakai agar pengerjaan dapat diaudit.</li>
-    <li>Nilai hasil dengan dua cara: taksiran kewajaran dan pengerjaan balik dari jawaban menuju data awal.</li>
+    <li>Persamaan eksplisit node kiri 1-D (konveksi): $T_0^{p+1} = 2\mathrm{Fo}(T_1^p + \mathrm{Bi}_m T_\infty) + [1 - 2\mathrm{Fo}(1 + \mathrm{Bi}_m)]T_0^p$.</li>
+    <li>Syarat kestabilan permukaan 1-D: $\mathrm{Fo} \le \frac{1}{2(1 + \mathrm{Bi}_m)}$.</li>
   </ul>
 
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh terpandu pada subbab ini menuntaskan satu kasus keterbatasan perangkat lunak dari awal sampai akhir: rumusan soal, penerapan pakem faktor pengotoran menurunkan kinerja penukar kalor berjalan pada keterbatasan perangkat lunak, sampai penafsiran hasil — setiap baris hitungan diberi keterangan kaidah yang sedang dipakai.</p>
   <ul>
-    <li>Kerjakan soal dengan pola contoh tetapi data keterbatasan perangkat lunak yang baru; kunci hanya memuat hasil akhir, jadi langkah harus ditulis lengkap.</li>
-    <li>Buat satu soal setara tentang keterbatasan perangkat lunak dari konteks bab ini, tukarkan dengan pembaca lain, dan nilai pengerjaannya memakai daftar periksa subbab ini.</li>
-    <li>Tutup subbab dengan satu soal campuran yang memadukan subbab ini dengan subbab sebelumnya dalam bab yang sama.</li>
+    <li>Contoh terverifikasi: pada baja karbon ($\Delta x = 0{,}01\ \mathrm{m}$, $k=45\ \mathrm{W/(m\cdot K)}$) dengan $h=250\ \mathrm{W/(m^2\cdot K)}$, diperoleh $\mathrm{Bi}_m = 0{,}055556$, sehingga $\mathrm{Fo}_{\max,\mathrm{konv}} = 0{,}473684$ dan $\Delta t_{\max,\mathrm{konv}} = 3{,}8011\ \mathrm{s}$ (lebih ketat daripada $4{,}0122\ \mathrm{s}$ di interior).</li>
+    <li>Latihan: hitung $\mathrm{Fo}_{\max}$ bila terjadi pencelupan kuat dengan $h=5000\ \mathrm{W/(m^2\cdot K)}$.</li>
   </ul>
 
   <h4>Batas Cakupan</h4>
-  <p>Subbab ini hanya membahas pokok pada judulnya dalam pendalaman: keterbatasan perangkat lunak. Ruang subbab sebelumnya ("Penerapan keterbatasan perangkat lunak pada kasus nyata") dan subbab berikutnya ("Teknik pengukuran yang terkait dengan keterbatasan perangkat lunak") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
+  <p>Pada sudut eksterior 2-D, batas kestabilan menjadi $\mathrm{Fo} \le \frac{1}{4(1 + \mathrm{Bi}_m)}$ (harus selalu diperiksa).</p>
 
   <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Penerapan keterbatasan perangkat lunak pada kasus nyata" sebagai bekal masuk; tanpa bekal itu, keterbatasan perangkat lunak kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Teknik pengukuran yang terkait dengan keterbatasan perangkat lunak", yang memakai pokok ini sebagai langkah awal pengerjaannya. Kedudukan subbab ini pada cabang Konversi Energi dan Termofluida ditopang oleh pakem radiasi mengikuti Stefan-Boltzmann epsilon sigma A T^4; dari simpul itulah jalur belajar diteruskan ke pokok lain yang memakai hasil keterbatasan perangkat lunak sebagai bahan mentahnya.</p>
-
-  </details>
-
-  <details>
-  <summary><h3>F. Teknik pengukuran yang terkait dengan keterbatasan perangkat lunak</h3></summary>
-
-  <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan keterbatasan perangkat lunak secara tepat dalam rangkaian pendalaman: keterbatasan perangkat lunak. Pada akhir subbab, pembaca sanggup membedakan keterbatasan perangkat lunak dari pokok tetangga dalam bab yang sama dan memilih pendekatan yang tepat untuk masing-masing di dalam pendalaman: keterbatasan perangkat lunak.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok teknik pengukuran yang terkait dengan keterbatasan perangkat lunak dalam pendalaman: keterbatasan perangkat lunak</li>
-    <li>Kerangka: sirip memperluas luas; efisiensinya di bawah 100%; kerangka kerja terkait: Nusselt Nu = h L/k; Nu = 1 berarti konduksi murni</li>
-    <li>Fokus bahasan: besaran penentu hasil pada pokok ini</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Subbab ini membuka dengan menegaskan arti keterbatasan perangkat lunak sebagaimana dirumuskan pakem kelompok Perpindahan Kalor dan Massa: Nusselt Nu = h L/k; Nu = 1 berarti konduksi murni. Pembaca dikenalkan pada kosakata pokoknya — keterbatasan perangkat lunak — beserta notasi penulisannya sebelum masuk ke pengerjaan. Bila satu lambang muncul dalam dua konteks di pendalaman: keterbatasan perangkat lunak, perbedaannya ditandai secara eksplisit agar tidak terbawa keliru ke subbab berikutnya.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Kaidah hitung yang mengatur keterbatasan perangkat lunak diringkas oleh pakem kelompok berikut: LMTD lawan metode NTU-effectiveness pada penukar kalor. Subbab ini menurunkan kaidah itu dari definisi, lalu memakainya dalam prosedur baku berikut.</p>
-  <ul>
-    <li>Berangkat dari definisi keterbatasan perangkat lunak pada label sebelumnya, tuliskan hubungan yang menghubungkan besaran diketahui dengan yang ditanyakan.</li>
-    <li>Susun data ke bentuk yang diminta kaidah (samakan satuan, rapikan tanda, kelompokkan suku sejenis bila ada).</li>
-    <li>Jalankan prosedur baris demi baris; di setiap pergantian baris, sebutkan kaidah yang dipakai agar pengerjaan dapat diaudit.</li>
-    <li>Nilai hasil dengan dua cara: taksiran kewajaran dan pengerjaan balik dari jawaban menuju data awal.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Contoh terpandu pada subbab ini menuntaskan satu kasus keterbatasan perangkat lunak dari awal sampai akhir: rumusan soal, penerapan pakem sirip memperluas luas; efisiensinya di bawah 100% pada keterbatasan perangkat lunak, sampai penafsiran hasil — setiap baris hitungan diberi keterangan kaidah yang sedang dipakai.</p>
-  <ul>
-    <li>Kerjakan soal dengan pola contoh tetapi data keterbatasan perangkat lunak yang baru; kunci hanya memuat hasil akhir, jadi langkah harus ditulis lengkap.</li>
-    <li>Buat satu soal setara tentang keterbatasan perangkat lunak dari konteks bab ini, tukarkan dengan pembaca lain, dan nilai pengerjaannya memakai daftar periksa subbab ini.</li>
-    <li>Tutup subbab dengan satu soal campuran yang memadukan subbab ini dengan subbab sebelumnya dalam bab yang sama.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Di sini pendalaman: keterbatasan perangkat lunak dibatasi pada pokok judul subbab ini saja. Ruang subbab sebelumnya ("Batas keabsahan dan kegagalan model keterbatasan perangkat lunak") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Batas keabsahan dan kegagalan model keterbatasan perangkat lunak" sebagai bekal masuk; tanpa bekal itu, keterbatasan perangkat lunak kehilangan titik berangkatnya. Sebagai subbab penutup bab, pokok ini merangkum bekal pendalaman: keterbatasan perangkat lunak untuk dipakai pada bab berikutnya, "Mekanisme di balik contoh 2-D steady conduction (insulation design)". Kedudukan subbab ini pada cabang Konversi Energi dan Termofluida ditopang oleh pakem faktor pengotoran menurunkan kinerja penukar kalor berjalan; dari simpul itulah jalur belajar diteruskan ke pokok lain yang memakai hasil keterbatasan perangkat lunak sebagai bahan mentahnya.</p>
+  <p>Menghubungkan batas Robin tunak (Bab 5C) dengan pembatasan langkah waktu transien.</p>
 
   <h4>Kesalahan umum</h4>
-  <p>Notasi pada keterbatasan perangkat lunak rawan disalahbaca ketika lambang yang sama dipakai untuk dua makna berbeda saat konteksnya bergeser di dalam pendalaman: keterbatasan perangkat lunak. Subbab ini menegaskan kembali arti tiap lambang saat pertama muncul, menekankan pakem LMTD lawan metode NTU-effectiveness pada penukar kalor, dan menutup dengan daftar kekeliruan tulis yang wajib dihindari pembaca.</p>
+  <ul>
+    <li>Hanya mengecek kestabilan node interior dan melupakan node permukaan atau sudut konveksi yang paling membatasi $\Delta t$.</li>
+    <li>Lupa bahwa node permukaan hanya memiliki separuh kapasitas termal sel interior.</li>
+  </ul>
+
+  </details>
+
+  <details>
+  <summary><h3>D. Simulasi Pendinginan Pelat 1-D dengan Skema Eksplisit</h3></summary>
+
+  <p><strong>Brief:</strong></p>
+
+  <h4>Tujuan</h4>
+  <p>Menerapkan algoritma langkah waktu FTCS secara lengkap dari $t=0$ hingga mendekati kondisi tunak dengan pelacakan energi tersimpan.</p>
+
+  <h4>Poin bahasan</h4>
+  <ul>
+    <li>Struktur perulangan waktu (<em>time-stepping loop</em>): inisialisasi IC, hitung $T^{p+1}$, terapkan BC, simpan riwayat. Sumber: Bergman et al. (2018), Bab 5.</li>
+    <li>Pemeriksaan pengosongan energi terhadap selisih entalpi total $\Delta U = \sum \rho c_p \Delta V_i (T_i^p - T_i^0)$. Sumber: Çengel &amp; Ghajar (2020), Bab 5.</li>
+  </ul>
+
+  <h4>Definisi &amp; notasi</h4>
+  <p>$U(t)$ adalah energi internal termal tersimpan per satuan luas ($\mathrm{J/m^2}$).</p>
+
+  <h4>Rumus &amp; prosedur</h4>
+  <ul>
+    <li>Pendekatan perubahan energi total: $\Delta U^p = \rho c_p \Delta x \left[\frac{1}{2}(T_0^p - T_0^0) + \sum_{i=1}^{N-1}(T_i^p - T_i^0) + \frac{1}{2}(T_N^p - T_N^0)\right]$.</li>
+    <li>Pilihan langkah waktu aman praktik: gunakan $\mathrm{Fo} = 0{,}2\text{--}0{,}4$ (di bawah batas kritis) agar profil halus tanpa osilasi.</li>
+  </ul>
+
+  <h4>Contoh &amp; latihan</h4>
+  <ul>
+    <li>Contoh: merancang skema pembaruan waktu dengan $\mathrm{Fo}=0{,}25$ pada dinding baja $0{,}1\ \mathrm{m}$ ($N=11$, $\Delta t = 2{,}006\ \mathrm{s}$) untuk mengamati penurunan suhu tengah selama $600\ \mathrm{s}$.</li>
+    <li>Latihan: bandingkan hasil pada $t=600\ \mathrm{s}$ terhadap nilai $\mathrm{Fo}=0{,}48$ (masih stabil) dan $\mathrm{Fo}=0{,}55$ (meledak berosilasi).</li>
+  </ul>
+
+  <h4>Batas Cakupan</h4>
+  <p>Sifat material ($\rho, c_p, k$) diasumsikan konstan sepanjang transien.</p>
+
+  <h4>Keterkaitan</h4>
+  <p>Hasil simulasi ini menjadi tolok ukur pembanding untuk metode implisit pada Bab 11.</p>
+
+  <h4>Kesalahan umum</h4>
+  <ul>
+    <li>Memilih $\mathrm{Fo}$ tepat di angka batas $0{,}5$ tanpa memperhatikan suku pembulatan atau batas konveksi.</li>
+    <li>Tidak memverifikasi konvergensi waktu dengan membandingkan hasil pada $\Delta t$ dan $\Delta t/2$.</li>
+  </ul>
+
+  </details>
+
+  <details>
+  <summary><h3>E. Kapan Skema Eksplisit Tetap Menarik vs Tidak Praktis</h3></summary>
+
+  <p><strong>Brief:</strong></p>
+
+  <h4>Tujuan</h4>
+  <p>Menilai trade-off komputasi skema eksplisit agar insinyur tahu kapan harus beralih ke metode implisit.</p>
+
+  <h4>Poin bahasan</h4>
+  <ul>
+    <li>Kelebihan: implementasi sangat ringkas, mudah diparalelkan, dan murah per langkah waktu. Sumber: Özişik et al. (2017), Bab 4.</li>
+    <li>Kelemahan fatal: kekakuan numerik (<em>stiffness</em>) pada grid halus atau material berdifusivitas tinggi (tembaga/aluminium) memaksa jutaan langkah waktu. Sumber: Özişik et al. (2017), Bab 4.</li>
+  </ul>
+
+  <h4>Definisi &amp; notasi</h4>
+  <p>Jumlah langkah waktu $N_t = t_{\mathrm{akhir}} / \Delta t \ge 2\alpha t_{\mathrm{akhir}} / \Delta x^2$ (1-D).</p>
+
+  <h4>Rumus &amp; prosedur</h4>
+  <ul>
+    <li>Estimasi jumlah langkah untuk pelat tembaga ($\alpha \approx 1{,}1\times 10^{-4}\ \mathrm{m^2/s}$, $\Delta x = 1\ \mathrm{mm}$, $t_{\mathrm{akhir}}=100\ \mathrm{s}$): $N_t \ge 22{,}000$ langkah hanya untuk 1-D.</li>
+  </ul>
+
+  <h4>Contoh &amp; latihan</h4>
+  <ul>
+    <li>Contoh: membandingkan $N_t$ antara pelat wol mineral ($\alpha \approx 10^{-6}\ \mathrm{m^2/s}$) vs tembaga ($\alpha \approx 10^{-4}\ \mathrm{m^2/s}$) pada ukuran grid identik.</li>
+    <li>Latihan: tentukan apakah skema eksplisit praktis untuk simulasi 2-D pendinginan cetakan aluminium selama $10\ \mathrm{menit}$ dengan $\Delta x = 0{,}5\ \mathrm{mm}$.</li>
+  </ul>
+
+  <h4>Batas Cakupan</h4>
+  <p>Fokus pada komputasi serial CPU desktop.</p>
+
+  <h4>Keterkaitan</h4>
+  <p>Mendorong perlunya formulasi implisit tak bersyarat stabil pada Bab 11.</p>
+
+  <h4>Kesalahan umum</h4>
+  <ul>
+    <li>Memaksa skema eksplisit berjalan semalaman padahal skema implisit menyelesaikannya dalam hitungan milidetik.</li>
+    <li>Menaikkan ukuran $\Delta x$ terlalu kasar hanya demi memperbesar $\Delta t$ hingga merusak akurasi ruang.</li>
+  </ul>
 
   </details>
 
 </details>
 
 <details>
-<summary><h2>Bab 11: Mekanisme di balik contoh 2-D steady conduction (insulation design)</h2></summary>
+<summary><h2>Bab 11: Konduksi Transien 1-D: Skema Implisit (BTCS) dan Crank-Nicolson</h2></summary>
 
-<p><em>Konteks bab:</em> Bab ini merupakan satu rangkaian bahasan dalam buku "Angka untuk Panas: Metode Numerik Konduksi Pengantar" (Bidang Teknik Mesin, cabang Konversi Energi dan Termofluida, kelompok Perpindahan Kalor dan Massa). Isi bab bergerak melalui pengertian contoh 2-D steady conduction (insulation design) dan kedudukannya dalam bab ini; Besaran penentu dan hubungan dasar contoh 2-D steady conduction (insulation design); Salah tafsir yang lazim mengenai contoh 2-D steady conduction (insulation design); Sejarah singkat pemahaman tentang contoh 2-D steady conduction (insulation design). Uraian lengkapnya mengikuti Batas Cakupan buku yang tertulis pada awal berkas, dengan mekanisme di balik contoh 2-D steady conduction (insulation design) sebagai benang merah bahasannya.</p>
+<p><strong>Catatan:</strong> Bab ini memperkenalkan skema implisit penuh (BTCS) dan Crank-Nicolson yang stabil tanpa syarat, beserta penyelesaiannya menggunakan algoritma Thomas (TDMA).</p>
 
   <details>
-  <summary><h3>A. Pengertian contoh 2-D steady conduction (insulation design) dan kedudukannya dalam bab ini</h3></summary>
+  <summary><h3>A. Formulasi Implisit Penuh (Backward-Time Central-Space / BTCS)</h3></summary>
 
   <p><strong>Brief:</strong></p>
 
   <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan contoh 2-D steady conduction (insulation design) secara tepat dalam rangkaian mekanisme di balik contoh 2-D steady conduction (insulation design). Pada akhir subbab, pembaca sanggup membedakan contoh 2-D steady conduction (insulation design) dari pokok tetangga dalam bab yang sama dan memilih pendekatan yang tepat untuk masing-masing di dalam mekanisme di balik contoh 2-D steady conduction (insulation design).</p>
+  <p>Menurunkan persamaan diskret implisit penuh yang mengevaluasi turunan ruang pada waktu baru $p+1$ sehingga menghasilkan matriks tridiagonal.</p>
 
   <h4>Poin bahasan</h4>
   <ul>
-    <li>Pokok pengertian contoh 2-D steady conduction (insulation design) dalam mekanisme di balik contoh 2-D steady conduction (insulation design)</li>
-    <li>Pokok kedudukannya dalam bab ini pada subbab ini</li>
-    <li>Kerangka: sirip memperluas luas; efisiensinya di bawah 100%; dimensi hitung terkait: faktor pengotoran menurunkan kinerja penukar kalor berjalan</li>
-    <li>Fokus bahasan: cara memeriksa kebenaran hasil pada pokok ini</li>
+    <li>Semua tetangga ruang dievaluasi pada tingkat waktu $p+1$. Sumber: Bergman et al. (2018), Bab 5.</li>
+    <li>Kestabilan tak bersyarat: tidak ada batasan $\mathrm{Fo}_{\max}$ sehingga $\Delta t$ dipilih murni berdasarkan target akurasi waktu. Sumber: Patankar (1980), Bab 4.</li>
   </ul>
 
   <h4>Definisi &amp; notasi</h4>
-  <p>Subbab ini membuka dengan menegaskan arti contoh 2-D steady conduction (insulation design) sebagaimana dirumuskan pakem kelompok Perpindahan Kalor dan Massa: faktor pengotoran menurunkan kinerja penukar kalor berjalan. Istilah penyusunnya — contoh 2-D steady conduction (insulation design) — didefinisikan satu per satu sebelum dipakai, dan istilah yang mirip tetapi berlainan makna ditegaskan batasnya terhadap pokok tetangga di dalam mekanisme di balik contoh 2-D steady conduction (insulation design). Notasi serta singkatan ditulis lengkap saat pertama kali muncul (nama besaran, simbol, dan satuannya bila ada), kemudian dipakai secara konsisten sampai akhir bab; lambang yang sama tidak dibiarkan bergeser arti antar subbab.</p>
+  <p>$\mathrm{Fo} = \alpha\Delta t / \Delta x^2$ dapat bernilai sembarang positif ($\mathrm{Fo} \gt 0$).</p>
 
   <h4>Rumus &amp; prosedur</h4>
-  <p>Kaidah hitung yang mengatur contoh 2-D steady conduction (insulation design) diringkas oleh pakem kelompok berikut: Fourier: q = -k A dT/dx pada konduksi tunak. Subbab ini menurunkan kaidah itu dari definisi, lalu memakainya dalam prosedur baku berikut.</p>
   <ul>
-    <li>Berangkat dari definisi contoh 2-D steady conduction (insulation design) pada label sebelumnya, tuliskan hubungan yang menghubungkan besaran diketahui dengan yang ditanyakan.</li>
-    <li>Susun data ke bentuk yang diminta kaidah (samakan satuan, rapikan tanda, kelompokkan suku sejenis bila ada).</li>
-    <li>Jalankan prosedur baris demi baris; di setiap pergantian baris, sebutkan kaidah yang dipakai agar pengerjaan dapat diaudit.</li>
-    <li>Nilai hasil dengan dua cara: taksiran kewajaran dan pengerjaan balik dari jawaban menuju data awal.</li>
+    <li>Persamaan BTCS interior: $\frac{T_i^{p+1}-T_i^p}{\Delta t} = \alpha \frac{T_{i+1}^{p+1} - 2T_i^{p+1} + T_{i-1}^{p+1}}{\Delta x^2} + \frac{\dot{q}}{\rho c_p}$.</li>
+    <li>Bentuk tridiagonal: $-\mathrm{Fo}\,T_{i-1}^{p+1} + (1 + 2\mathrm{Fo})T_i^{p+1} - \mathrm{Fo}\,T_{i+1}^{p+1} = T_i^p + \frac{\dot{q}\Delta t}{\rho c_p}$.</li>
   </ul>
 
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh terpandu pada subbab ini menuntaskan satu kasus contoh 2-D steady conduction (insulation design) dari awal sampai akhir: rumusan soal, penerapan pakem LMTD lawan metode NTU-effectiveness pada penukar kalor pada contoh 2-D steady conduction (insulation design), sampai penafsiran hasil — setiap baris hitungan diberi keterangan kaidah yang sedang dipakai.</p>
   <ul>
-    <li>Kerjakan soal dengan pola contoh tetapi data contoh 2-D steady conduction (insulation design) yang baru; kunci hanya memuat hasil akhir, jadi langkah harus ditulis lengkap.</li>
-    <li>Buat satu soal setara tentang contoh 2-D steady conduction (insulation design) dari konteks bab ini, tukarkan dengan pembaca lain, dan nilai pengerjaannya memakai daftar periksa subbab ini.</li>
-    <li>Tutup subbab dengan satu soal campuran yang memadukan subbab ini dengan subbab sebelumnya dalam bab yang sama.</li>
+    <li>Contoh: periksa bahwa matriks tridiagonal BTCS selalu dominan diagonal ketat karena $|1+2\mathrm{Fo}| \gt |-\mathrm{Fo}|+|-\mathrm{Fo}| = 2\mathrm{Fo}$ untuk semua $\mathrm{Fo} \gt 0$.</li>
+    <li>Latihan: tuliskan persamaan BTCS pada node batas kiri yang terpapar konveksi $h, T_\infty$.</li>
   </ul>
 
   <h4>Batas Cakupan</h4>
-  <p>Ruang lingkup subbab ini ialah pokok judulnya di dalam mekanisme di balik contoh 2-D steady conduction (insulation design). Ruang subbab berikutnya ("Besaran penentu dan hubungan dasar contoh 2-D steady conduction (insulation design)") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
+  <p>Hanya membahas orde pertama dalam waktu $\mathcal{O}(\Delta t, \Delta x^2)$.</p>
 
   <h4>Keterkaitan</h4>
-  <p>Sebagai subbab pembuka, contoh 2-D steady conduction (insulation design) meletakkan bekal bagi seluruh rangkaian mekanisme di balik contoh 2-D steady conduction (insulation design). Ke depan, hasilnya diteruskan ke "Besaran penentu dan hubungan dasar contoh 2-D steady conduction (insulation design)", yang memakai pokok ini sebagai langkah awal pengerjaannya. Kedudukan subbab ini pada cabang Konversi Energi dan Termofluida ditopang oleh pakem sirip memperluas luas; efisiensinya di bawah 100%; dari simpul itulah jalur belajar diteruskan ke pokok lain yang memakai hasil contoh 2-D steady conduction (insulation design) sebagai bahan mentahnya.</p>
-
-  </details>
-
-  <details>
-  <summary><h3>B. Besaran penentu dan hubungan dasar contoh 2-D steady conduction (insulation design)</h3></summary>
-
-  <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan contoh 2-D steady conduction (insulation design) secara tepat dalam rangkaian mekanisme di balik contoh 2-D steady conduction (insulation design). Pembaca dinyatakan tuntas bila sanggup memeriksa kewajaran hasil contoh 2-D steady conduction (insulation design) dan menunjukkan letak kekeliruan pada pengerjaan yang sengaja dibuat menyimpang.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok besaran penentu dalam mekanisme di balik contoh 2-D steady conduction (insulation design)</li>
-    <li>Pokok hubungan dasar contoh 2-D steady conduction (insulation design) pada subbab ini</li>
-    <li>Kerangka: korelasi Dittus-Boelter untuk aliran turbulen dalam pipa; kerangka kerja terkait: LMTD lawan metode NTU-effectiveness pada penukar kalor</li>
-    <li>Fokus bahasan: bagian pembentuknya beserta hubungan antarunsur</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Pengertian pokok yang dikunci di subbab ini ialah contoh 2-D steady conduction (insulation design), dibaca persis dalam pakem kelompok Perpindahan Kalor dan Massa: radiasi mengikuti Stefan-Boltzmann epsilon sigma A T^4. Pembaca dikenalkan pada kosakata pokoknya — contoh 2-D steady conduction (insulation design) — beserta notasi penulisannya sebelum masuk ke pengerjaan. Bila satu lambang muncul dalam dua konteks di mekanisme di balik contoh 2-D steady conduction (insulation design), perbedaannya ditandai secara eksplisit agar tidak terbawa keliru ke subbab berikutnya.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Rumus tumpuan subbab ini adalah pakem kelompok berikut: korelasi Dittus-Boelter untuk aliran turbulen dalam pipa. Hubungan itu dipakai hanya setelah syarat pada data terpenuhi, bukan dihafal lepas dari konteks contoh 2-D steady conduction (insulation design).</p>
-  <ul>
-    <li>Catat besaran yang diketahui dan yang ditanyakan pada contoh 2-D steady conduction (insulation design), lengkap dengan satuan dan tandanya.</li>
-    <li>Tentukan kaidah dari pakem di atas yang syaratnya cocok dengan data; bila syaratnya tidak terpenuhi, kembali ke definisi pada label sebelumnya.</li>
-    <li>Ganti nilai ke dalam rumus selangkah demi selangkah — satu baris untuk satu operasi — supaya titik kekeliruan mudah dilacak.</li>
-    <li>Periksa hasil dengan taksiran kasar dan dengan memasukkannya kembali ke hubungan awal; hasil baru diterima bila kedua pemeriksaan itu lolos.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Contoh yang dikerjakan sampai tuntas memakai sebuah soal terstruktur tentang mekanisme di balik contoh 2-D steady conduction (insulation design) yang memuat contoh 2-D steady conduction (insulation design): diketahui dan ditanyakan ditulis lebih dulu, pakem Fourier: q = -k A dT/dx pada konduksi tunak diterapkan pada contoh 2-D steady conduction (insulation design) baris demi baris disertai alasan tiap langkah, dan hasil akhirnya ditafsirkan kembali ke bunyi soal — tidak berhenti pada angka.</p>
-  <ul>
-    <li>Soal tiruan: kerjakan kembali contoh dengan data pada contoh 2-D steady conduction (insulation design) diganti; selesaikan sebelum membuka pembahasan.</li>
-    <li>Soal ubahan: tukar besaran yang ditanyakan pada contoh 2-D steady conduction (insulation design), lalu tunjukkan langkah mana yang berubah karenanya.</li>
-    <li>Soal penalaran: periksa pengerjaan teman yang disediakan di subbab ini, temukan baris pertamanya yang keliru, dan perbaiki dengan alasan tertulis.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Ruang lingkup subbab ini ialah pokok judulnya di dalam mekanisme di balik contoh 2-D steady conduction (insulation design). Ruang subbab sebelumnya ("Pengertian contoh 2-D steady conduction (insulation design) dan kedudukannya dalam bab ini") dan subbab berikutnya ("Salah tafsir yang lazim mengenai contoh 2-D steady conduction (insulation design)") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Pengertian contoh 2-D steady conduction (insulation design) dan kedudukannya dalam bab ini" sebagai bekal masuk; tanpa bekal itu, contoh 2-D steady conduction (insulation design) kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Salah tafsir yang lazim mengenai contoh 2-D steady conduction (insulation design)", yang memakai pokok ini sebagai langkah awal pengerjaannya. Pada peta cabang Konversi Energi dan Termofluida, pokok ini bertumpu pada pakem LMTD lawan metode NTU-effectiveness pada penukar kalor dan menjadi prasyarat membaca pakem lain dalam bab yang sama.</p>
+  <p>Diselesaikan langsung dengan TDMA Bab 7A dan dibandingkan dengan Crank-Nicolson pada Subbab B.</p>
 
   <h4>Kesalahan umum</h4>
-  <p>Kekeliruan yang paling sering muncul pada contoh 2-D steady conduction (insulation design) ialah melompat ke hitungan sebelum memeriksa syarat kaidah yang dipakai (korelasi Dittus-Boelter untuk aliran turbulen dalam pipa); hasilnya tampak rapi padahal tidak berlaku. Subbab ini menandai titik periksa syarat itu secara eksplisit dan menampilkan satu pengerjaan keliru yang lalu diperbaiki baris demi baris.</p>
+  <ul>
+    <li>Lupa bahwa stabilitas tak bersyarat tidak berarti akurat tak bersyarat: $\Delta t$ terlalu besar tetap menghasilkan galat pemotongan waktu besar.</li>
+    <li>Salah tanda koefisien $-\mathrm{Fo}$ saat memindahkan suku $p+1$ ke ruas kiri.</li>
+  </ul>
 
   </details>
 
   <details>
-  <summary><h3>C. Salah tafsir yang lazim mengenai contoh 2-D steady conduction (insulation design)</h3></summary>
+  <summary><h3>B. Skema Crank-Nicolson (Orde Dua Waktu dan Ruang)</h3></summary>
 
   <p><strong>Brief:</strong></p>
 
   <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan contoh 2-D steady conduction (insulation design) secara tepat dalam rangkaian mekanisme di balik contoh 2-D steady conduction (insulation design). Pembaca dinyatakan tuntas bila sanggup memeriksa kewajaran hasil contoh 2-D steady conduction (insulation design) dan menunjukkan letak kekeliruan pada pengerjaan yang sengaja dibuat menyimpang.</p>
+  <p>Merumuskan skema rata-rata bobot setengah antara FTCS dan BTCS guna mencapai akurasi orde dua baik dalam waktu maupun ruang.</p>
 
   <h4>Poin bahasan</h4>
   <ul>
-    <li>Pokok salah tafsir yang lazim mengenai contoh 2-D steady conduction (insulation design) dalam mekanisme di balik contoh 2-D steady conduction (insulation design)</li>
-    <li>Kerangka: korelasi Dittus-Boelter untuk aliran turbulen dalam pipa; kerangka kerja terkait: Nusselt Nu = h L/k; Nu = 1 berarti konduksi murni</li>
-    <li>Fokus bahasan: cara memeriksa kebenaran hasil pada pokok ini</li>
+    <li>Evaluasi turunan ruang sebagai rata-rata waktu $p$ dan $p+1$ (pembobotan $\theta = 0{,}5$). Sumber: Özişik et al. (2017), Bab 4.</li>
+    <li>Keunggulan akurasi: orde pemotongan $\mathcal{O}(\Delta t^2, \Delta x^2)$ jauh lebih akurat daripada FTCS maupun BTCS pada langkah waktu sama. Sumber: Özişik et al. (2017), Bab 4.</li>
   </ul>
 
   <h4>Definisi &amp; notasi</h4>
-  <p>Pengertian pokok yang dikunci di subbab ini ialah contoh 2-D steady conduction (insulation design), dibaca persis dalam pakem kelompok Perpindahan Kalor dan Massa: sirip memperluas luas; efisiensinya di bawah 100%. Pembaca dikenalkan pada kosakata pokoknya — contoh 2-D steady conduction (insulation design) — beserta notasi penulisannya sebelum masuk ke pengerjaan. Bila satu lambang muncul dalam dua konteks di mekanisme di balik contoh 2-D steady conduction (insulation design), perbedaannya ditandai secara eksplisit agar tidak terbawa keliru ke subbab berikutnya.</p>
+  <p>$\theta$ adalah parameter pembobotan waktu ($\theta=0$: FTCS; $\theta=0{,}5$: Crank-Nicolson; $\theta=1$: BTCS).</p>
 
   <h4>Rumus &amp; prosedur</h4>
-  <p>Rumus tumpuan subbab ini adalah pakem kelompok berikut: LMTD lawan metode NTU-effectiveness pada penukar kalor. Hubungan itu dipakai hanya setelah syarat pada data terpenuhi, bukan dihafal lepas dari konteks contoh 2-D steady conduction (insulation design).</p>
   <ul>
-    <li>Catat besaran yang diketahui dan yang ditanyakan pada contoh 2-D steady conduction (insulation design), lengkap dengan satuan dan tandanya.</li>
-    <li>Tentukan kaidah dari pakem di atas yang syaratnya cocok dengan data; bila syaratnya tidak terpenuhi, kembali ke definisi pada label sebelumnya.</li>
-    <li>Ganti nilai ke dalam rumus selangkah demi selangkah — satu baris untuk satu operasi — supaya titik kekeliruan mudah dilacak.</li>
-    <li>Periksa hasil dengan taksiran kasar dan dengan memasukkannya kembali ke hubungan awal; hasil baru diterima bila kedua pemeriksaan itu lolos.</li>
+    <li>Persamaan Crank-Nicolson interior: $-\frac{\mathrm{Fo}}{2}T_{i-1}^{p+1} + (1 + \mathrm{Fo})T_i^{p+1} - \frac{\mathrm{Fo}}{2}T_{i+1}^{p+1} = \frac{\mathrm{Fo}}{2}T_{i-1}^p + (1 - \mathrm{Fo})T_i^p + \frac{\mathrm{Fo}}{2}T_{i+1}^p$.</li>
+    <li>Catatan non-osilasi: meski stabil tanpa syarat, $\mathrm{Fo} \gt 1$ dapat memunculkan osilasi teredam kecil di awal transien tajam.</li>
   </ul>
 
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh yang dikerjakan sampai tuntas memakai sebuah soal terstruktur tentang mekanisme di balik contoh 2-D steady conduction (insulation design) yang memuat contoh 2-D steady conduction (insulation design): diketahui dan ditanyakan ditulis lebih dulu, pakem Nusselt Nu = h L/k; Nu = 1 berarti konduksi murni diterapkan pada contoh 2-D steady conduction (insulation design) baris demi baris disertai alasan tiap langkah, dan hasil akhirnya ditafsirkan kembali ke bunyi soal — tidak berhenti pada angka.</p>
   <ul>
-    <li>Soal tiruan: kerjakan kembali contoh dengan data pada contoh 2-D steady conduction (insulation design) diganti; selesaikan sebelum membuka pembahasan.</li>
-    <li>Soal ubahan: tukar besaran yang ditanyakan pada contoh 2-D steady conduction (insulation design), lalu tunjukkan langkah mana yang berubah karenanya.</li>
-    <li>Soal penalaran: periksa pengerjaan teman yang disediakan di subbab ini, temukan baris pertamanya yang keliru, dan perbaiki dengan alasan tertulis.</li>
+    <li>Contoh terverifikasi: pada $\mathrm{Fo}=2{,}0$, mode frekuensi tinggi memberi $G_{\mathrm{CN}} = -0{,}6000$ (berosilasi tanda tetapi meluruh), sementara $G_{\mathrm{BTCS}} = +0{,}1111$ (monoton tanpa osilasi).</li>
+    <li>Latihan: turunkan bentuk tridiagonal skema umum $\theta$-method untuk sembarang $\theta \in [0, 1]$.</li>
   </ul>
 
   <h4>Batas Cakupan</h4>
-  <p>Di sini mekanisme di balik contoh 2-D steady conduction (insulation design) dibatasi pada pokok judul subbab ini saja. Ruang subbab sebelumnya ("Besaran penentu dan hubungan dasar contoh 2-D steady conduction (insulation design)") dan subbab berikutnya ("Sejarah singkat pemahaman tentang contoh 2-D steady conduction (insulation design)") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
+  <p>Khusus untuk masalah linear 1-D homogen dengan langkah waktu seragam.</p>
 
   <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Besaran penentu dan hubungan dasar contoh 2-D steady conduction (insulation design)" sebagai bekal masuk; tanpa bekal itu, contoh 2-D steady conduction (insulation design) kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Sejarah singkat pemahaman tentang contoh 2-D steady conduction (insulation design)", yang memakai pokok ini sebagai langkah awal pengerjaannya. Pada peta cabang Konversi Energi dan Termofluida, pokok ini bertumpu pada pakem radiasi mengikuti Stefan-Boltzmann epsilon sigma A T^4 dan menjadi prasyarat membaca pakem lain dalam bab yang sama.</p>
+  <p>Diulas lebih dalam melalui kurva faktor amplifikasi pada Bab 12.</p>
 
   <h4>Kesalahan umum</h4>
-  <p>Kekeliruan yang paling sering muncul pada contoh 2-D steady conduction (insulation design) ialah melompat ke hitungan sebelum memeriksa syarat kaidah yang dipakai (LMTD lawan metode NTU-effectiveness pada penukar kalor); hasilnya tampak rapi padahal tidak berlaku. Subbab ini menandai titik periksa syarat itu secara eksplisit dan menampilkan satu pengerjaan keliru yang lalu diperbaiki baris demi baris.</p>
+  <ul>
+    <li>Mengira Crank-Nicolson bebas dari segala osilasi awal saat langkah waktu sangat besar di dekat perubahan batas mendadak.</li>
+    <li>Lupa membagi $\mathrm{Fo}$ dengan $2$ pada kedua ruas persamaan Crank-Nicolson.</li>
+  </ul>
 
   </details>
 
   <details>
-  <summary><h3>D. Sejarah singkat pemahaman tentang contoh 2-D steady conduction (insulation design)</h3></summary>
+  <summary><h3>C. Skema Theta ($	heta$-Method) Terpadu dalam Implementasi</h3></summary>
 
   <p><strong>Brief:</strong></p>
 
   <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan contoh 2-D steady conduction (insulation design) secara tepat dalam rangkaian mekanisme di balik contoh 2-D steady conduction (insulation design). Keberhasilan subbab ini tampak ketika pembaca mengerjakan ulang pokok contoh 2-D steady conduction (insulation design) tanpa membuka contoh dan mampu menyebutkan syarat yang membuat pengerjaannya sah.</p>
+  <p>Menggabungkan FTCS, Crank-Nicolson, dan BTCS ke dalam satu kerangka kode tunggal berparameter $\theta$ untuk memudahkan pengujian perbandingan.</p>
 
   <h4>Poin bahasan</h4>
   <ul>
-    <li>Pokok sejarah singkat pemahaman tentang contoh 2-D steady conduction (insulation design) dalam mekanisme di balik contoh 2-D steady conduction (insulation design)</li>
-    <li>Kerangka: Fourier: q = -k A dT/dx pada konduksi tunak; kerangka kerja terkait: Nusselt Nu = h L/k; Nu = 1 berarti konduksi murni</li>
-    <li>Fokus bahasan: batas penggunaannya di luar konteks bab ini</li>
+    <li>Parameterisasi terpadu: satu nilai $\theta \in [0, 1]$ mengendalikan transisi eksplisit ke implisit. Sumber: Özişik et al. (2017), Bab 4.</li>
+    <li>Kestabilan tak bersyarat tercapai untuk seluruh $\theta \in [0{,}5,\, 1]$. Sumber: Patankar (1980), Bab 4.</li>
   </ul>
 
   <h4>Definisi &amp; notasi</h4>
-  <p>Definisi kerja yang dipakai sejak subbab ini: contoh 2-D steady conduction (insulation design) dipahami mengikuti pakem kelompok Perpindahan Kalor dan Massa — LMTD lawan metode NTU-effectiveness pada penukar kalor. Unsur istilah yang menyusunnya (contoh 2-D steady conduction (insulation design)) diurai lebih dulu, sebab kekeliruan pada mekanisme di balik contoh 2-D steady conduction (insulation design) umumnya berawal dari istilah yang tertukar. Setiap lambang diperkenalkan bersama nama besaran dan satuannya, lalu dipertahankan maknanya sampai bab berakhir.</p>
+  <p>$\theta$ parameter implisitas tak berdimensi ($0 \le \theta \le 1$).</p>
 
   <h4>Rumus &amp; prosedur</h4>
-  <p>Prosedur pada contoh 2-D steady conduction (insulation design) bertumpu pada pakem kelompok ini: Nusselt Nu = h L/k; Nu = 1 berarti konduksi murni. Setiap pemakaiannya ditulis sebagai urutan langkah yang dapat diperiksa ulang oleh pembaca lain.</p>
   <ul>
-    <li>Tulis ulang soal contoh 2-D steady conduction (insulation design) dengan kalimat sendiri: apa datanya, apa yang dicari.</li>
-    <li>Periksa syarat berlakunya pakem pada data tersebut dan tuliskan alasan pemilihan kaidahnya di tepi pengerjaan.</li>
-    <li>Kerjakan substitusi tahap demi tahap tanpa melompat baris, jaga konsistensi satuan dan tanda pada setiap baris.</li>
-    <li>Tutup dengan uji balik: cocokkan hasil terhadap taksiran awal dan terhadap bunyi pertanyaan semula.</li>
+    <li>Bentuk umum interior: $-\theta\mathrm{Fo}\,T_{i-1}^{p+1} + (1 + 2\theta\mathrm{Fo})T_i^{p+1} - \theta\mathrm{Fo}\,T_{i+1}^{p+1} = (1-\theta)\mathrm{Fo}(T_{i-1}^p + T_{i+1}^p) + [1 - 2(1-\theta)\mathrm{Fo}]T_i^p$.</li>
   </ul>
 
   <h4>Contoh &amp; latihan</h4>
-  <p>Satu contoh penuh membuka subbab ini: dari situasi mekanisme di balik contoh 2-D steady conduction (insulation design) diambil kasus yang memuat contoh 2-D steady conduction (insulation design), lalu contoh 2-D steady conduction (insulation design) dikerjakan mengikuti pakem radiasi mengikuti Stefan-Boltzmann epsilon sigma A T^4 sampai diperoleh hasil yang ditafsirkan maknanya dalam situasi tersebut.</p>
   <ul>
-    <li>Latihan meniru: selesaikan kasus sejajar dengan mengganti data contoh 2-D steady conduction (insulation design) dari contoh, tanpa mengubah urutan langkahnya.</li>
-    <li>Latihan mengubah: susun ulang kasusnya sehingga contoh 2-D steady conduction (insulation design) harus dimulai dari besaran yang berbeda, dan jelaskan penyesuaian langkahnya.</li>
-    <li>Latihan menilai: bandingkan dua pengerjaan yang sama-sama sampai ke jawaban; tentukan mana yang alasannya sah dan tulis dasar penilaiannya.</li>
+    <li>Contoh: menguji satu skrip solver yang sama dengan $\theta = 0,\ 0{,}5,\ 1{,}0$ pada masalah dinding 1-D.</li>
+    <li>Latihan: verifikasi secara aljabar bahwa batas stabilitas untuk $\theta \lt 0{,}5$ adalah $\mathrm{Fo} \le \frac{1}{2(1-2\theta)}$.</li>
   </ul>
 
   <h4>Batas Cakupan</h4>
-  <p>Subbab ini hanya membahas pokok pada judulnya dalam mekanisme di balik contoh 2-D steady conduction (insulation design). Ruang subbab sebelumnya ("Salah tafsir yang lazim mengenai contoh 2-D steady conduction (insulation design)") dan subbab berikutnya ("Teknik pengukuran yang terkait dengan contoh 2-D steady conduction (insulation design)") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
+  <p>Hanya berlaku untuk masalah difusi parabolik linear.</p>
 
   <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Salah tafsir yang lazim mengenai contoh 2-D steady conduction (insulation design)" sebagai bekal masuk; tanpa bekal itu, contoh 2-D steady conduction (insulation design) kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Teknik pengukuran yang terkait dengan contoh 2-D steady conduction (insulation design)", yang memakai pokok ini sebagai langkah awal pengerjaannya. Dalam susunan cabang Konversi Energi dan Termofluida, subbab ini menempati simpul yang menghubungkan mekanisme di balik contoh 2-D steady conduction (insulation design) dengan pakem sirip memperluas luas; efisiensinya di bawah 100%; menguasainya membuat pakem-pakem tetangga dalam bab ini terbaca sebagai satu kesatuan.</p>
-
-  </details>
-
-  <details>
-  <summary><h3>E. Teknik pengukuran yang terkait dengan contoh 2-D steady conduction (insulation design)</h3></summary>
-
-  <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan contoh 2-D steady conduction (insulation design) secara tepat dalam rangkaian mekanisme di balik contoh 2-D steady conduction (insulation design). Tujuan ini terukur dari langkah tertulis yang lengkap pada soal setara mengenai contoh 2-D steady conduction (insulation design) — bukan dari jawaban akhir yang ditebak tanpa alasan.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok teknik pengukuran yang terkait dengan contoh 2-D steady conduction (insulation design) dalam mekanisme di balik contoh 2-D steady conduction (insulation design)</li>
-    <li>Kerangka: sirip memperluas luas; efisiensinya di bawah 100%; dimensi hitung terkait: faktor pengotoran menurunkan kinerja penukar kalor berjalan</li>
-    <li>Fokus bahasan: pengertian dan kedudukan pokok ini dalam babnya</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Pengertian pokok yang dikunci di subbab ini ialah contoh 2-D steady conduction (insulation design), dibaca persis dalam pakem kelompok Perpindahan Kalor dan Massa: LMTD lawan metode NTU-effectiveness pada penukar kalor. Istilah penyusunnya — contoh 2-D steady conduction (insulation design) — didefinisikan satu per satu sebelum dipakai, dan istilah yang mirip tetapi berlainan makna ditegaskan batasnya terhadap pokok tetangga di dalam mekanisme di balik contoh 2-D steady conduction (insulation design). Notasi serta singkatan ditulis lengkap saat pertama kali muncul (nama besaran, simbol, dan satuannya bila ada), kemudian dipakai secara konsisten sampai akhir bab; lambang yang sama tidak dibiarkan bergeser arti antar subbab.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Rumus tumpuan subbab ini adalah pakem kelompok berikut: radiasi mengikuti Stefan-Boltzmann epsilon sigma A T^4. Hubungan itu dipakai hanya setelah syarat pada data terpenuhi, bukan dihafal lepas dari konteks contoh 2-D steady conduction (insulation design).</p>
-  <ul>
-    <li>Catat besaran yang diketahui dan yang ditanyakan pada contoh 2-D steady conduction (insulation design), lengkap dengan satuan dan tandanya.</li>
-    <li>Tentukan kaidah dari pakem di atas yang syaratnya cocok dengan data; bila syaratnya tidak terpenuhi, kembali ke definisi pada label sebelumnya.</li>
-    <li>Ganti nilai ke dalam rumus selangkah demi selangkah — satu baris untuk satu operasi — supaya titik kekeliruan mudah dilacak.</li>
-    <li>Periksa hasil dengan taksiran kasar dan dengan memasukkannya kembali ke hubungan awal; hasil baru diterima bila kedua pemeriksaan itu lolos.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Contoh yang dikerjakan sampai tuntas memakai sebuah soal terstruktur tentang mekanisme di balik contoh 2-D steady conduction (insulation design) yang memuat contoh 2-D steady conduction (insulation design): diketahui dan ditanyakan ditulis lebih dulu, pakem sirip memperluas luas; efisiensinya di bawah 100% diterapkan pada contoh 2-D steady conduction (insulation design) baris demi baris disertai alasan tiap langkah, dan hasil akhirnya ditafsirkan kembali ke bunyi soal — tidak berhenti pada angka.</p>
-  <ul>
-    <li>Soal tiruan: kerjakan kembali contoh dengan data pada contoh 2-D steady conduction (insulation design) diganti; selesaikan sebelum membuka pembahasan.</li>
-    <li>Soal ubahan: tukar besaran yang ditanyakan pada contoh 2-D steady conduction (insulation design), lalu tunjukkan langkah mana yang berubah karenanya.</li>
-    <li>Soal penalaran: periksa pengerjaan teman yang disediakan di subbab ini, temukan baris pertamanya yang keliru, dan perbaiki dengan alasan tertulis.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Subbab ini hanya membahas pokok pada judulnya dalam mekanisme di balik contoh 2-D steady conduction (insulation design). Ruang subbab sebelumnya ("Sejarah singkat pemahaman tentang contoh 2-D steady conduction (insulation design)") dan subbab berikutnya ("Perbandingan dengan pendekatan lain dalam contoh 2-D steady conduction (insulation design)") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Sejarah singkat pemahaman tentang contoh 2-D steady conduction (insulation design)" sebagai bekal masuk; tanpa bekal itu, contoh 2-D steady conduction (insulation design) kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Perbandingan dengan pendekatan lain dalam contoh 2-D steady conduction (insulation design)", yang memakai pokok ini sebagai langkah awal pengerjaannya. Pada peta cabang Konversi Energi dan Termofluida, pokok ini bertumpu pada pakem korelasi Dittus-Boelter untuk aliran turbulen dalam pipa dan menjadi prasyarat membaca pakem lain dalam bab yang sama.</p>
+  <p>Memudahkan pembuatan skrip verifikasi Bab 16.</p>
 
   <h4>Kesalahan umum</h4>
-  <p>Kekeliruan yang paling sering muncul pada contoh 2-D steady conduction (insulation design) ialah melompat ke hitungan sebelum memeriksa syarat kaidah yang dipakai (radiasi mengikuti Stefan-Boltzmann epsilon sigma A T^4); hasilnya tampak rapi padahal tidak berlaku. Subbab ini menandai titik periksa syarat itu secara eksplisit dan menampilkan satu pengerjaan keliru yang lalu diperbaiki baris demi baris.</p>
+  <ul>
+    <li>Memakai $\theta = 0{,}4$ dengan asumsi hampir sama dengan Crank-Nicolson padahal kehilangan stabilitas tak bersyarat.</li>
+    <li>Menukar penempatan $(1-\theta)$ dan $\theta$ antara ruas kiri dan ruas kanan.</li>
+  </ul>
 
   </details>
 
   <details>
-  <summary><h3>F. Perbandingan dengan pendekatan lain dalam contoh 2-D steady conduction (insulation design)</h3></summary>
+  <summary><h3>D. Penyelesaian Sistem Tridiagonal pada Setiap Langkah Waktu</h3></summary>
 
   <p><strong>Brief:</strong></p>
 
   <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan contoh 2-D steady conduction (insulation design) secara tepat dalam rangkaian mekanisme di balik contoh 2-D steady conduction (insulation design). Pembaca dinyatakan tuntas bila sanggup memeriksa kewajaran hasil contoh 2-D steady conduction (insulation design) dan menunjukkan letak kekeliruan pada pengerjaan yang sengaja dibuat menyimpang.</p>
+  <p>Mengintegrasikan algoritma Thomas (TDMA) ke dalam perulangan waktu BTCS/Crank-Nicolson dan mengoptimalkan praperhitungan matriks.</p>
 
   <h4>Poin bahasan</h4>
   <ul>
-    <li>Pokok perbandingan dengan pendekatan lain dalam contoh 2-D steady conduction (insulation design) dalam mekanisme di balik contoh 2-D steady conduction (insulation design)</li>
-    <li>Kerangka: faktor pengotoran menurunkan kinerja penukar kalor berjalan; kerangka kerja terkait: korelasi Dittus-Boelter untuk aliran turbulen dalam pipa</li>
-    <li>Fokus bahasan: butir yang diteruskan dari pokok ini ke subbab berikutnya</li>
+    <li>Jika $\Delta t, \Delta x, k, \rho, c_p, h$ konstan, koefisien tridiagonal $[A]$ tidak berubah antar langkah waktu. Sumber: Patankar (1980), Bab 4.</li>
+    <li>Hanya vektor ruas kanan $\{d\}$ yang perlu diperbarui di setiap langkah waktu. Sumber: Özişik et al. (2017), Bab 4.</li>
   </ul>
 
   <h4>Definisi &amp; notasi</h4>
-  <p>Subbab ini membuka dengan menegaskan arti contoh 2-D steady conduction (insulation design) sebagaimana dirumuskan pakem kelompok Perpindahan Kalor dan Massa: korelasi Dittus-Boelter untuk aliran turbulen dalam pipa. Unsur istilah yang menyusunnya (contoh 2-D steady conduction (insulation design)) diurai lebih dulu, sebab kekeliruan pada mekanisme di balik contoh 2-D steady conduction (insulation design) umumnya berawal dari istilah yang tertukar. Setiap lambang diperkenalkan bersama nama besaran dan satuannya, lalu dipertahankan maknanya sampai bab berakhir.</p>
+  <p>$[A]\{T^{p+1}\} = \{d^p\}$ dengan $[A]$ matriks pita tridiagonal konstan.</p>
 
   <h4>Rumus &amp; prosedur</h4>
-  <p>Kaidah hitung yang mengatur contoh 2-D steady conduction (insulation design) diringkas oleh pakem kelompok berikut: LMTD lawan metode NTU-effectiveness pada penukar kalor. Subbab ini menurunkan kaidah itu dari definisi, lalu memakainya dalam prosedur baku berikut.</p>
   <ul>
-    <li>Berangkat dari definisi contoh 2-D steady conduction (insulation design) pada label sebelumnya, tuliskan hubungan yang menghubungkan besaran diketahui dengan yang ditanyakan.</li>
-    <li>Susun data ke bentuk yang diminta kaidah (samakan satuan, rapikan tanda, kelompokkan suku sejenis bila ada).</li>
-    <li>Jalankan prosedur baris demi baris; di setiap pergantian baris, sebutkan kaidah yang dipakai agar pengerjaan dapat diaudit.</li>
-    <li>Nilai hasil dengan dua cara: taksiran kewajaran dan pengerjaan balik dari jawaban menuju data awal.</li>
+    <li>Alur efisien: rakit $[A]$ di luar loop waktu $\to$ untuk tiap $p$, hitung $\{d^p\}$ $\to$ panggil TDMA $\to$ simpan $\{T^{p+1}\}$.</li>
   </ul>
 
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh terpandu pada subbab ini menuntaskan satu kasus contoh 2-D steady conduction (insulation design) dari awal sampai akhir: rumusan soal, penerapan pakem Fourier: q = -k A dT/dx pada konduksi tunak pada contoh 2-D steady conduction (insulation design), sampai penafsiran hasil — setiap baris hitungan diberi keterangan kaidah yang sedang dipakai.</p>
   <ul>
-    <li>Kerjakan soal dengan pola contoh tetapi data contoh 2-D steady conduction (insulation design) yang baru; kunci hanya memuat hasil akhir, jadi langkah harus ditulis lengkap.</li>
-    <li>Buat satu soal setara tentang contoh 2-D steady conduction (insulation design) dari konteks bab ini, tukarkan dengan pembaca lain, dan nilai pengerjaannya memakai daftar periksa subbab ini.</li>
-    <li>Tutup subbab dengan satu soal campuran yang memadukan subbab ini dengan subbab sebelumnya dalam bab yang sama.</li>
+    <li>Contoh: menghitung bahwa biaya komputasi 100 langkah BTCS dengan TDMA untuk $N=100$ jauh lebih rendah dibanding 10.000 langkah FTCS.</li>
+    <li>Latihan: modifikasi alur untuk menangani kasus sifat material $k(T)$ yang bergantung suhu (memerlukan pembaruan matriks tiap langkah).</li>
   </ul>
 
   <h4>Batas Cakupan</h4>
-  <p>Ruang lingkup subbab ini ialah pokok judulnya di dalam mekanisme di balik contoh 2-D steady conduction (insulation design). Ruang subbab sebelumnya ("Teknik pengukuran yang terkait dengan contoh 2-D steady conduction (insulation design)") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
+  <p>Optimal untuk konduksi 1-D linear.</p>
 
   <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Teknik pengukuran yang terkait dengan contoh 2-D steady conduction (insulation design)" sebagai bekal masuk; tanpa bekal itu, contoh 2-D steady conduction (insulation design) kehilangan titik berangkatnya. Sebagai subbab penutup bab, pokok ini merangkum bekal mekanisme di balik contoh 2-D steady conduction (insulation design) untuk dipakai pada bab berikutnya, "Teknik analisis terkait keterbatasan perangkat lunak". Kedudukan subbab ini pada cabang Konversi Energi dan Termofluida ditopang oleh pakem radiasi mengikuti Stefan-Boltzmann epsilon sigma A T^4; dari simpul itulah jalur belajar diteruskan ke pokok lain yang memakai hasil contoh 2-D steady conduction (insulation design) sebagai bahan mentahnya.</p>
+  <p>Menerapkan algoritma TDMA Bab 7A pada persoalan waktu nyata.</p>
+
+  <h4>Kesalahan umum</h4>
+  <ul>
+    <li>Menimpa larik koefisien diagonal asli saat menjalankan eliminasi maju TDMA di dalam loop waktu.</li>
+    <li>Menghitung ulang inversi penuh $[A]^{-1}$ di dalam loop waktu.</li>
+  </ul>
+
+  </details>
+
+  <details>
+  <summary><h3>E. Strategi Memilih Langkah Waktu Akurat untuk BTCS dan CN</h3></summary>
+
+  <p><strong>Brief:</strong></p>
+
+  <h4>Tujuan</h4>
+  <p>Merumuskan pedoman praktis pemilihan $\Delta t$ berdasarkan konstanta waktu fisis dan uji pengurangan separuh langkah waktu.</p>
+
+  <h4>Poin bahasan</h4>
+  <ul>
+    <li>Skala waktu fisis difusi: $\tau_d = L^2 / \alpha$. Sumber: Bergman et al. (2018), Bab 5.</li>
+    <li>Langkah waktu awal kecil di dekat $t=0$ (bila ada lonjakan batas) dan pelebaran bertahap saat mendekati tunak. Sumber: Özişik et al. (2017), Bab 4.</li>
+  </ul>
+
+  <h4>Definisi &amp; notasi</h4>
+  <p>$\tau_d = L^2/\alpha$ adalah waktu karakteristik difusi konduksi ($\mathrm{s}$).</p>
+
+  <h4>Rumus &amp; prosedur</h4>
+  <ul>
+    <li>Aturan praktis uji konvergensi waktu: bandingkan $T(t^*)$ pada $\Delta t$ dan $\Delta t/2$; terima $\Delta t$ bila selisih maksimum $\lt 0{,}5\%$ dari rentang suhu total.</li>
+  </ul>
+
+  <h4>Contoh &amp; latihan</h4>
+  <ul>
+    <li>Contoh: untuk dinding baja $L=0{,}1\ \mathrm{m}$ ($\alpha=1{,}246192\times 10^{-5}\ \mathrm{m^2/s}$), $\tau_d \approx 802\ \mathrm{s}$; memilih $\Delta t \approx 5\text{--}10\ \mathrm{s}$ pada BTCS/CN sudah menangkap dinamika utama secara halus.</li>
+    <li>Latihan: rancang strategi <em>double-step</em> BTCS pada 2 langkah awal lalu beralih ke Crank-Nicolson untuk meredam osilasi lonjakan awal.</li>
+  </ul>
+
+  <h4>Batas Cakupan</h4>
+  <p>Tidak membahas kontrol langkah waktu adaptif otomatis berbasis galat Runge-Kutta.</p>
+
+  <h4>Keterkaitan</h4>
+  <p>Menyiapkan dasar verifikasi temporal pada Bab 16.</p>
+
+  <h4>Kesalahan umum</h4>
+  <ul>
+    <li>Mengambil $\Delta t = 100\ \mathrm{s}$ sejak $t=0$ pada kasus perubahan suhu permukaan mendadak sehingga kehilangan dinamika penetrasi awal.</li>
+    <li>Hanya menguji independensi grid ruang tanpa menguji independensi langkah waktu.</li>
+  </ul>
 
   </details>
 
 </details>
 
 <details>
-<summary><h2>Bab 12: Teknik analisis terkait keterbatasan perangkat lunak</h2></summary>
+<summary><h2>Bab 12: Konvergensi, Stabilitas von Neumann, dan Konsistensi</h2></summary>
 
-<p><em>Konteks bab:</em> Bab ini merupakan satu rangkaian bahasan dalam buku "Angka untuk Panas: Metode Numerik Konduksi Pengantar" (Bidang Teknik Mesin, cabang Konversi Energi dan Termofluida, kelompok Perpindahan Kalor dan Massa). Isi bab bergerak melalui bukti, data, dan contoh pendukung keterbatasan perangkat lunak; Penerapan keterbatasan perangkat lunak pada kasus nyata; Pertanyaan terbuka terkait keterbatasan perangkat lunak; Sejarah singkat pemahaman tentang keterbatasan perangkat lunak. Uraian lengkapnya mengikuti Batas Cakupan buku yang tertulis pada awal berkas, dengan teknik analisis terkait keterbatasan perangkat lunak sebagai benang merah bahasannya.</p>
+<p><strong>Catatan:</strong> Bab ini menyajikan landasan teoretis utama metode numerik: teorema ekuivalensi Lax, analisis faktor amplifikasi von Neumann, dan perbedaan stabilitas vs akurasi.</p>
 
   <details>
-  <summary><h3>A. Bukti, data, dan contoh pendukung keterbatasan perangkat lunak</h3></summary>
+  <summary><h3>A. Tiga Pilar Teorema Ekuivalensi Lax</h3></summary>
 
   <p><strong>Brief:</strong></p>
 
   <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan keterbatasan perangkat lunak secara tepat dalam rangkaian teknik analisis terkait keterbatasan perangkat lunak. Pembaca dinyatakan tuntas bila sanggup memeriksa kewajaran hasil keterbatasan perangkat lunak dan menunjukkan letak kekeliruan pada pengerjaan yang sengaja dibuat menyimpang.</p>
+  <p>Menjelaskan keterkaitan logis antara konsistensi, stabilitas, dan konvergensi pada skema beda hingga linear.</p>
 
   <h4>Poin bahasan</h4>
   <ul>
-    <li>Pokok bukti dalam teknik analisis terkait keterbatasan perangkat lunak</li>
-    <li>Pokok data pada subbab ini</li>
-    <li>Pokok dan contoh pendukung keterbatasan perangkat lunak pada subbab ini</li>
-    <li>Kerangka: LMTD lawan metode NTU-effectiveness pada penukar kalor; kerangka kerja terkait: faktor pengotoran menurunkan kinerja penukar kalor berjalan</li>
-    <li>Fokus bahasan: penerapannya pada contoh dalam bab yang sama</li>
+    <li>Konsistensi: persamaan diskret mendekati PDP eksak saat $\Delta x, \Delta t \to 0$. Sumber: Özişik et al. (2017), Bab 2.</li>
+    <li>Stabilitas: galat pembulatan/awal tidak tumbuh tak terbatas selama proses komputasi. Sumber: Özişik et al. (2017), Bab 2.</li>
+    <li>Teorema Lax: untuk masalah nilai awal linear yang terdefinisi baik (<em>well-posed</em>), skema konsisten bersifat konvergen jika dan hanya jika stabil. Sumber: Özişik et al. (2017), Bab 2.</li>
   </ul>
 
   <h4>Definisi &amp; notasi</h4>
-  <p>Definisi kerja yang dipakai sejak subbab ini: keterbatasan perangkat lunak dipahami mengikuti pakem kelompok Perpindahan Kalor dan Massa — sirip memperluas luas; efisiensinya di bawah 100%. Istilah penyusunnya — keterbatasan perangkat lunak — didefinisikan satu per satu sebelum dipakai, dan istilah yang mirip tetapi berlainan makna ditegaskan batasnya terhadap pokok tetangga di dalam teknik analisis terkait keterbatasan perangkat lunak. Notasi serta singkatan ditulis lengkap saat pertama kali muncul (nama besaran, simbol, dan satuannya bila ada), kemudian dipakai secara konsisten sampai akhir bab; lambang yang sama tidak dibiarkan bergeser arti antar subbab.</p>
+  <p>Konsisten $+$ Stabil $\iff$ Konvergen.</p>
 
   <h4>Rumus &amp; prosedur</h4>
-  <p>Prosedur pada keterbatasan perangkat lunak bertumpu pada pakem kelompok ini: LMTD lawan metode NTU-effectiveness pada penukar kalor. Setiap pemakaiannya ditulis sebagai urutan langkah yang dapat diperiksa ulang oleh pembaca lain.</p>
   <ul>
-    <li>Tulis ulang soal keterbatasan perangkat lunak dengan kalimat sendiri: apa datanya, apa yang dicari.</li>
-    <li>Periksa syarat berlakunya pakem pada data tersebut dan tuliskan alasan pemilihan kaidahnya di tepi pengerjaan.</li>
-    <li>Kerjakan substitusi tahap demi tahap tanpa melompat baris, jaga konsistensi satuan dan tanda pada setiap baris.</li>
-    <li>Tutup dengan uji balik: cocokkan hasil terhadap taksiran awal dan terhadap bunyi pertanyaan semula.</li>
+    <li>Kondisi konvergensi: $\lim_{\Delta x,\Delta t \to 0} \|T_{\mathrm{num}} - T_{\mathrm{eksak}}\| = 0$.</li>
   </ul>
 
   <h4>Contoh &amp; latihan</h4>
-  <p>Satu contoh penuh membuka subbab ini: dari situasi teknik analisis terkait keterbatasan perangkat lunak diambil kasus yang memuat keterbatasan perangkat lunak, lalu keterbatasan perangkat lunak dikerjakan mengikuti pakem radiasi mengikuti Stefan-Boltzmann epsilon sigma A T^4 sampai diperoleh hasil yang ditafsirkan maknanya dalam situasi tersebut.</p>
   <ul>
-    <li>Latihan meniru: selesaikan kasus sejajar dengan mengganti data keterbatasan perangkat lunak dari contoh, tanpa mengubah urutan langkahnya.</li>
-    <li>Latihan mengubah: susun ulang kasusnya sehingga keterbatasan perangkat lunak harus dimulai dari besaran yang berbeda, dan jelaskan penyesuaian langkahnya.</li>
-    <li>Latihan menilai: bandingkan dua pengerjaan yang sama-sama sampai ke jawaban; tentukan mana yang alasannya sah dan tulis dasar penilaiannya.</li>
+    <li>Contoh: skema eksplisit FTCS konsisten secara matematis, namun menjadi tidak konvergen bila $\mathrm{Fo} \gt 0{,}5$ karena gagal memenuhi syarat stabilitas.</li>
+    <li>Latihan: berikan contoh skema yang stabil tanpa syarat namun tidak konsisten terhadap persamaan difusi.</li>
   </ul>
 
   <h4>Batas Cakupan</h4>
-  <p>Di sini teknik analisis terkait keterbatasan perangkat lunak dibatasi pada pokok judul subbab ini saja. Ruang subbab berikutnya ("Penerapan keterbatasan perangkat lunak pada kasus nyata") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
+  <p>Berlaku ketat untuk masalah linear; masalah nonlinear memerlukan perhatian tambahan.</p>
 
   <h4>Keterkaitan</h4>
-  <p>Sebagai subbab pembuka, keterbatasan perangkat lunak meletakkan bekal bagi seluruh rangkaian teknik analisis terkait keterbatasan perangkat lunak. Ke depan, hasilnya diteruskan ke "Penerapan keterbatasan perangkat lunak pada kasus nyata", yang memakai pokok ini sebagai langkah awal pengerjaannya. Dalam susunan cabang Konversi Energi dan Termofluida, subbab ini menempati simpul yang menghubungkan teknik analisis terkait keterbatasan perangkat lunak dengan pakem Fourier: q = -k A dT/dx pada konduksi tunak; menguasainya membuat pakem-pakem tetangga dalam bab ini terbaca sebagai satu kesatuan.</p>
-
-  </details>
-
-  <details>
-  <summary><h3>B. Penerapan keterbatasan perangkat lunak pada kasus nyata</h3></summary>
-
-  <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan keterbatasan perangkat lunak secara tepat dalam rangkaian teknik analisis terkait keterbatasan perangkat lunak. Keberhasilan subbab ini tampak ketika pembaca mengerjakan ulang pokok keterbatasan perangkat lunak tanpa membuka contoh dan mampu menyebutkan syarat yang membuat pengerjaannya sah.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok penerapan keterbatasan perangkat lunak pada kasus nyata dalam teknik analisis terkait keterbatasan perangkat lunak</li>
-    <li>Kerangka: sirip memperluas luas; efisiensinya di bawah 100%; kerangka kerja terkait: faktor pengotoran menurunkan kinerja penukar kalor berjalan</li>
-    <li>Fokus bahasan: besaran penentu hasil pada pokok ini</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Definisi kerja yang dipakai sejak subbab ini: keterbatasan perangkat lunak dipahami mengikuti pakem kelompok Perpindahan Kalor dan Massa — Fourier: q = -k A dT/dx pada konduksi tunak. Unsur istilah yang menyusunnya (keterbatasan perangkat lunak) diurai lebih dulu, sebab kekeliruan pada teknik analisis terkait keterbatasan perangkat lunak umumnya berawal dari istilah yang tertukar. Setiap lambang diperkenalkan bersama nama besaran dan satuannya, lalu dipertahankan maknanya sampai bab berakhir.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Prosedur pada keterbatasan perangkat lunak bertumpu pada pakem kelompok ini: LMTD lawan metode NTU-effectiveness pada penukar kalor. Setiap pemakaiannya ditulis sebagai urutan langkah yang dapat diperiksa ulang oleh pembaca lain.</p>
-  <ul>
-    <li>Tulis ulang soal keterbatasan perangkat lunak dengan kalimat sendiri: apa datanya, apa yang dicari.</li>
-    <li>Periksa syarat berlakunya pakem pada data tersebut dan tuliskan alasan pemilihan kaidahnya di tepi pengerjaan.</li>
-    <li>Kerjakan substitusi tahap demi tahap tanpa melompat baris, jaga konsistensi satuan dan tanda pada setiap baris.</li>
-    <li>Tutup dengan uji balik: cocokkan hasil terhadap taksiran awal dan terhadap bunyi pertanyaan semula.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Satu contoh penuh membuka subbab ini: dari situasi teknik analisis terkait keterbatasan perangkat lunak diambil kasus yang memuat keterbatasan perangkat lunak, lalu keterbatasan perangkat lunak dikerjakan mengikuti pakem korelasi Dittus-Boelter untuk aliran turbulen dalam pipa sampai diperoleh hasil yang ditafsirkan maknanya dalam situasi tersebut.</p>
-  <ul>
-    <li>Latihan meniru: selesaikan kasus sejajar dengan mengganti data keterbatasan perangkat lunak dari contoh, tanpa mengubah urutan langkahnya.</li>
-    <li>Latihan mengubah: susun ulang kasusnya sehingga keterbatasan perangkat lunak harus dimulai dari besaran yang berbeda, dan jelaskan penyesuaian langkahnya.</li>
-    <li>Latihan menilai: bandingkan dua pengerjaan yang sama-sama sampai ke jawaban; tentukan mana yang alasannya sah dan tulis dasar penilaiannya.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Subbab ini hanya membahas pokok pada judulnya dalam teknik analisis terkait keterbatasan perangkat lunak. Ruang subbab sebelumnya ("Bukti, data, dan contoh pendukung keterbatasan perangkat lunak") dan subbab berikutnya ("Pertanyaan terbuka terkait keterbatasan perangkat lunak") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Bukti, data, dan contoh pendukung keterbatasan perangkat lunak" sebagai bekal masuk; tanpa bekal itu, keterbatasan perangkat lunak kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Pertanyaan terbuka terkait keterbatasan perangkat lunak", yang memakai pokok ini sebagai langkah awal pengerjaannya. Dalam susunan cabang Konversi Energi dan Termofluida, subbab ini menempati simpul yang menghubungkan teknik analisis terkait keterbatasan perangkat lunak dengan pakem Nusselt Nu = h L/k; Nu = 1 berarti konduksi murni; menguasainya membuat pakem-pakem tetangga dalam bab ini terbaca sebagai satu kesatuan.</p>
+  <p>Merangkum seluruh temuan stabilitas Bab 10 dan Bab 11 ke dalam satu prinsip formal.</p>
 
   <h4>Kesalahan umum</h4>
-  <p>Pada keterbatasan perangkat lunak, kekeliruan khas pembaca adalah tertukar antara keterbatasan perangkat lunak dan pokok tetangga dalam bab yang sama, serta lalai menuliskan satuan atau tanda pada hasil antara. Karena itu subbab ini meletakkan dua pengerjaan berdampingan — yang keliru dan yang benar — dan meminta pembaca menemukan baris pertama yang menyimpang sebelum membaca perbaikannya.</p>
+  <ul>
+    <li>Menganggap skema yang stabil otomatis akurat dan konvergen (mengabaikan konsistensi).</li>
+    <li>Menguji konvergensi dengan memperhalus $\Delta x$ sambil membiarkan $\Delta t$ melanggar batas stabilitas.</li>
+  </ul>
 
   </details>
 
   <details>
-  <summary><h3>C. Pertanyaan terbuka terkait keterbatasan perangkat lunak</h3></summary>
+  <summary><h3>B. Analisis Stabilitas von Neumann dan Faktor Amplifikasi $G$</h3></summary>
 
   <p><strong>Brief:</strong></p>
 
   <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan keterbatasan perangkat lunak secara tepat dalam rangkaian teknik analisis terkait keterbatasan perangkat lunak. Pembaca dinyatakan tuntas bila sanggup memeriksa kewajaran hasil keterbatasan perangkat lunak dan menunjukkan letak kekeliruan pada pengerjaan yang sengaja dibuat menyimpang.</p>
+  <p>Menurunkan faktor amplifikasi Fourier $G(\theta)$ untuk FTCS, BTCS, dan Crank-Nicolson dan menguji syarat $|G| \le 1$.</p>
 
   <h4>Poin bahasan</h4>
   <ul>
-    <li>Pokok pertanyaan terbuka terkait keterbatasan perangkat lunak dalam teknik analisis terkait keterbatasan perangkat lunak</li>
-    <li>Kerangka: Nusselt Nu = h L/k; Nu = 1 berarti konduksi murni; kerangka kerja terkait: korelasi Dittus-Boelter untuk aliran turbulen dalam pipa</li>
-    <li>Fokus bahasan: bagian pembentuknya beserta hubungan antarunsur</li>
+    <li>Penguraian galat pembulatan ke dalam mode harmonik Fourier $\epsilon_j^p = \xi^p e^{\mathrm{i} k_m j \Delta x}$. Sumber: Özişik et al. (2017), Bab 4.</li>
+    <li>Faktor amplifikasi $G = \xi^{p+1}/\xi^p$: galat tidak tumbuh bila $|G| \le 1$ untuk seluruh bilangan gelombang $\beta = k_m\Delta x \in [0,\pi]$. Sumber: Özişik et al. (2017), Bab 4.</li>
   </ul>
 
   <h4>Definisi &amp; notasi</h4>
-  <p>Definisi kerja yang dipakai sejak subbab ini: keterbatasan perangkat lunak dipahami mengikuti pakem kelompok Perpindahan Kalor dan Massa — sirip memperluas luas; efisiensinya di bawah 100%. Istilah penyusunnya — keterbatasan perangkat lunak — didefinisikan satu per satu sebelum dipakai, dan istilah yang mirip tetapi berlainan makna ditegaskan batasnya terhadap pokok tetangga di dalam teknik analisis terkait keterbatasan perangkat lunak. Notasi serta singkatan ditulis lengkap saat pertama kali muncul (nama besaran, simbol, dan satuannya bila ada), kemudian dipakai secara konsisten sampai akhir bab; lambang yang sama tidak dibiarkan bergeser arti antar subbab.</p>
+  <p>$\beta = k_m \Delta x$ adalah sudut fase mode spasial; $\sin^2(\beta/2) \in [0, 1]$ mencapai puncak di mode paling kasar/gergaji ($\beta = \pi$).</p>
 
   <h4>Rumus &amp; prosedur</h4>
-  <p>Prosedur pada keterbatasan perangkat lunak bertumpu pada pakem kelompok ini: korelasi Dittus-Boelter untuk aliran turbulen dalam pipa. Setiap pemakaiannya ditulis sebagai urutan langkah yang dapat diperiksa ulang oleh pembaca lain.</p>
   <ul>
-    <li>Tulis ulang soal keterbatasan perangkat lunak dengan kalimat sendiri: apa datanya, apa yang dicari.</li>
-    <li>Periksa syarat berlakunya pakem pada data tersebut dan tuliskan alasan pemilihan kaidahnya di tepi pengerjaan.</li>
-    <li>Kerjakan substitusi tahap demi tahap tanpa melompat baris, jaga konsistensi satuan dan tanda pada setiap baris.</li>
-    <li>Tutup dengan uji balik: cocokkan hasil terhadap taksiran awal dan terhadap bunyi pertanyaan semula.</li>
+    <li>FTCS: $G_{\mathrm{FTCS}} = 1 - 4\mathrm{Fo}\sin^2(\beta/2) \implies |G| \le 1 \iff \mathrm{Fo} \le 0{,}5$.</li>
+    <li>BTCS: $G_{\mathrm{BTCS}} = \frac{1}{1 + 4\mathrm{Fo}\sin^2(\beta/2)} \implies 0 \lt G \le 1$ (stabil tanpa syarat, monoton).</li>
+    <li>Crank-Nicolson: $G_{\mathrm{CN}} = \frac{1 - 2\mathrm{Fo}\sin^2(\beta/2)}{1 + 2\mathrm{Fo}\sin^2(\beta/2)} \implies |G| \le 1$ (stabil tanpa syarat).</li>
   </ul>
 
   <h4>Contoh &amp; latihan</h4>
-  <p>Satu contoh penuh membuka subbab ini: dari situasi teknik analisis terkait keterbatasan perangkat lunak diambil kasus yang memuat keterbatasan perangkat lunak, lalu keterbatasan perangkat lunak dikerjakan mengikuti pakem Fourier: q = -k A dT/dx pada konduksi tunak sampai diperoleh hasil yang ditafsirkan maknanya dalam situasi tersebut.</p>
   <ul>
-    <li>Latihan meniru: selesaikan kasus sejajar dengan mengganti data keterbatasan perangkat lunak dari contoh, tanpa mengubah urutan langkahnya.</li>
-    <li>Latihan mengubah: susun ulang kasusnya sehingga keterbatasan perangkat lunak harus dimulai dari besaran yang berbeda, dan jelaskan penyesuaian langkahnya.</li>
-    <li>Latihan menilai: bandingkan dua pengerjaan yang sama-sama sampai ke jawaban; tentukan mana yang alasannya sah dan tulis dasar penilaiannya.</li>
+    <li>Contoh terverifikasi pada mode tertinggi ($\beta=\pi$, $\sin^2=1$): untuk $\mathrm{Fo}=0{,}25$ ($|G_{\mathrm{FTCS}}|=0$, $|G_{\mathrm{BTCS}}|=0{,}5$, $G_{\mathrm{CN}}=0{,}3333$); $\mathrm{Fo}=0{,}50$ ($|G_{\mathrm{FTCS}}|=1$, $|G_{\mathrm{BTCS}}|=0{,}3333$, $G_{\mathrm{CN}}=0$); $\mathrm{Fo}=0{,}60$ ($|G_{\mathrm{FTCS}}|=1{,}4000$ tidak stabil!, $|G_{\mathrm{BTCS}}|=0{,}2941$, $G_{\mathrm{CN}}=-0{,}0909$); $\mathrm{Fo}=1{,}00$ ($|G_{\mathrm{FTCS}}|=3{,}0000$, $|G_{\mathrm{BTCS}}|=0{,}2000$, $G_{\mathrm{CN}}=-0{,}3333$).</li>
+    <li>Latihan: buktikan bahwa BTCS tidak pernah menghasilkan nilai $G$ negatif berapa pun besarnya $\mathrm{Fo}$.</li>
   </ul>
 
   <h4>Batas Cakupan</h4>
-  <p>Di sini teknik analisis terkait keterbatasan perangkat lunak dibatasi pada pokok judul subbab ini saja. Ruang subbab sebelumnya ("Penerapan keterbatasan perangkat lunak pada kasus nyata") dan subbab berikutnya ("Sejarah singkat pemahaman tentang keterbatasan perangkat lunak") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
+  <p>Analisis von Neumann secara ketat mengasumsikan domain periodik tanpa batas; batas fisik diperiksa tambahan dengan metode matriks.</p>
 
   <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Penerapan keterbatasan perangkat lunak pada kasus nyata" sebagai bekal masuk; tanpa bekal itu, keterbatasan perangkat lunak kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Sejarah singkat pemahaman tentang keterbatasan perangkat lunak", yang memakai pokok ini sebagai langkah awal pengerjaannya. Dalam susunan cabang Konversi Energi dan Termofluida, subbab ini menempati simpul yang menghubungkan teknik analisis terkait keterbatasan perangkat lunak dengan pakem faktor pengotoran menurunkan kinerja penukar kalor berjalan; menguasainya membuat pakem-pakem tetangga dalam bab ini terbaca sebagai satu kesatuan.</p>
+  <p>Menjelaskan secara kuantitatif temuan osilasi pada Bab 10 dan Bab 11.</p>
+
+  <h4>Kesalahan umum</h4>
+  <ul>
+    <li>Hanya mengecek $\beta = 0$ (mode konstan yang selalu memberi $G=1$) alih-alih mode gergaji $\beta = \pi$.</li>
+    <li>Tertukar antara syarat $|G| \le 1$ (stabil) dan $0 \le G \le 1$ (bebas osilasi).</li>
+  </ul>
 
   </details>
 
   <details>
-  <summary><h3>D. Sejarah singkat pemahaman tentang keterbatasan perangkat lunak</h3></summary>
+  <summary><h3>C. Fenomena Dispersi, Disipasi Numerik, dan Osilasi Tanda</h3></summary>
 
   <p><strong>Brief:</strong></p>
 
   <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan keterbatasan perangkat lunak secara tepat dalam rangkaian teknik analisis terkait keterbatasan perangkat lunak. Pada akhir subbab, pembaca sanggup membedakan keterbatasan perangkat lunak dari pokok tetangga dalam bab yang sama dan memilih pendekatan yang tepat untuk masing-masing di dalam teknik analisis terkait keterbatasan perangkat lunak.</p>
+  <p>Membedakan peluruhan amplitudo berlebih (difusi/damping numerik) dari osilasi tanda ($G \lt 0$) di sekitar perubahan temperatur tajam.</p>
 
   <h4>Poin bahasan</h4>
   <ul>
-    <li>Pokok sejarah singkat pemahaman tentang keterbatasan perangkat lunak dalam teknik analisis terkait keterbatasan perangkat lunak</li>
-    <li>Kerangka: Fourier: q = -k A dT/dx pada konduksi tunak; dimensi hitung terkait: LMTD lawan metode NTU-effectiveness pada penukar kalor</li>
-    <li>Fokus bahasan: penerapannya pada contoh dalam bab yang sama</li>
+    <li>Peluruhan monoton BTCS cenderung menghaluskan gradien tajam secara berlebih pada $\mathrm{Fo}$ besar. Sumber: Özişik et al. (2017), Bab 4.</li>
+    <li>Osilasi tanda Crank-Nicolson muncul pada mode frekuensi tinggi ketika $\mathrm{Fo} \gt 0{,}5$ (berubah tanda setiap langkah waktu). Sumber: Özişik et al. (2017), Bab 4.</li>
   </ul>
 
   <h4>Definisi &amp; notasi</h4>
-  <p>Definisi kerja yang dipakai sejak subbab ini: keterbatasan perangkat lunak dipahami mengikuti pakem kelompok Perpindahan Kalor dan Massa — sirip memperluas luas; efisiensinya di bawah 100%. Istilah penyusunnya — keterbatasan perangkat lunak — didefinisikan satu per satu sebelum dipakai, dan istilah yang mirip tetapi berlainan makna ditegaskan batasnya terhadap pokok tetangga di dalam teknik analisis terkait keterbatasan perangkat lunak. Notasi serta singkatan ditulis lengkap saat pertama kali muncul (nama besaran, simbol, dan satuannya bila ada), kemudian dipakai secara konsisten sampai akhir bab; lambang yang sama tidak dibiarkan bergeser arti antar subbab.</p>
+  <p>Mode gergaji memiliki panjang gelombang $2\Delta x$ ($\beta = \pi$) yang paling mudah muncul pada lonjakan kondisi awal.</p>
 
   <h4>Rumus &amp; prosedur</h4>
-  <p>Prosedur pada keterbatasan perangkat lunak bertumpu pada pakem kelompok ini: LMTD lawan metode NTU-effectiveness pada penukar kalor. Setiap pemakaiannya ditulis sebagai urutan langkah yang dapat diperiksa ulang oleh pembaca lain.</p>
   <ul>
-    <li>Tulis ulang soal keterbatasan perangkat lunak dengan kalimat sendiri: apa datanya, apa yang dicari.</li>
-    <li>Periksa syarat berlakunya pakem pada data tersebut dan tuliskan alasan pemilihan kaidahnya di tepi pengerjaan.</li>
-    <li>Kerjakan substitusi tahap demi tahap tanpa melompat baris, jaga konsistensi satuan dan tanda pada setiap baris.</li>
-    <li>Tutup dengan uji balik: cocokkan hasil terhadap taksiran awal dan terhadap bunyi pertanyaan semula.</li>
+    <li>Nilai amplifikasi eksak mode difusi: $G_{\mathrm{eksak}} = e^{-\mathrm{Fo}\,\beta^2} \gt 0$ (selalu positif dan meluruh).</li>
+    <li>Kriteria bebas osilasi Crank-Nicolson pada mode $\beta=\pi$: $1 - 2\mathrm{Fo} \ge 0 \iff \mathrm{Fo} \le 0{,}5$.</li>
   </ul>
 
   <h4>Contoh &amp; latihan</h4>
-  <p>Satu contoh penuh membuka subbab ini: dari situasi teknik analisis terkait keterbatasan perangkat lunak diambil kasus yang memuat keterbatasan perangkat lunak, lalu keterbatasan perangkat lunak dikerjakan mengikuti pakem radiasi mengikuti Stefan-Boltzmann epsilon sigma A T^4 sampai diperoleh hasil yang ditafsirkan maknanya dalam situasi tersebut.</p>
   <ul>
-    <li>Latihan meniru: selesaikan kasus sejajar dengan mengganti data keterbatasan perangkat lunak dari contoh, tanpa mengubah urutan langkahnya.</li>
-    <li>Latihan mengubah: susun ulang kasusnya sehingga keterbatasan perangkat lunak harus dimulai dari besaran yang berbeda, dan jelaskan penyesuaian langkahnya.</li>
-    <li>Latihan menilai: bandingkan dua pengerjaan yang sama-sama sampai ke jawaban; tentukan mana yang alasannya sah dan tulis dasar penilaiannya.</li>
+    <li>Contoh: pada $\mathrm{Fo}=2{,}0$, $G_{\mathrm{CN}} = -0{,}6000$ hanya meredam 40% galat gergaji tiap langkah sambil membalik tanda terus-menerus.</li>
+    <li>Latihan: jelaskan mengapa inisialisasi dua langkah BTCS sebelum Crank-Nicolson efektif mematikan osilasi lonjakan awal.</li>
   </ul>
 
   <h4>Batas Cakupan</h4>
-  <p>Di sini teknik analisis terkait keterbatasan perangkat lunak dibatasi pada pokok judul subbab ini saja. Ruang subbab sebelumnya ("Pertanyaan terbuka terkait keterbatasan perangkat lunak") dan subbab berikutnya ("Sintesis sementara mengenai keterbatasan perangkat lunak") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
+  <p>Tidak membahas skema TVD atau limiter fluks untuk persamaan adveksi.</p>
 
   <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Pertanyaan terbuka terkait keterbatasan perangkat lunak" sebagai bekal masuk; tanpa bekal itu, keterbatasan perangkat lunak kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Sintesis sementara mengenai keterbatasan perangkat lunak", yang memakai pokok ini sebagai langkah awal pengerjaannya. Dalam susunan cabang Konversi Energi dan Termofluida, subbab ini menempati simpul yang menghubungkan teknik analisis terkait keterbatasan perangkat lunak dengan pakem Fourier: q = -k A dT/dx pada konduksi tunak; menguasainya membuat pakem-pakem tetangga dalam bab ini terbaca sebagai satu kesatuan.</p>
+  <p>Menyempurnakan panduan praktis pemilihan $\Delta t$ Bab 11E.</p>
+
+  <h4>Kesalahan umum</h4>
+  <ul>
+    <li>Salah menafsirkan osilasi Crank-Nicolson yang teredam sebagai ketidakstabilan tak terkendali.</li>
+    <li>Mengabaikan redaman fisis berlebih ketika memakai BTCS dengan langkah waktu raksasa.</li>
+  </ul>
 
   </details>
 
   <details>
-  <summary><h3>E. Sintesis sementara mengenai keterbatasan perangkat lunak</h3></summary>
+  <summary><h3>D. Peran Kondisi Batas terhadap Stabilitas Matriks</h3></summary>
 
   <p><strong>Brief:</strong></p>
 
   <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan keterbatasan perangkat lunak secara tepat dalam rangkaian teknik analisis terkait keterbatasan perangkat lunak. Keberhasilan subbab ini tampak ketika pembaca mengerjakan ulang pokok keterbatasan perangkat lunak tanpa membuka contoh dan mampu menyebutkan syarat yang membuat pengerjaannya sah.</p>
+  <p>Memahami mengapa analisis von Neumann saja kadang belum cukup dan perlu dilengkapi pengecekan spektrum/baris matriks untuk batas konveksi.</p>
 
   <h4>Poin bahasan</h4>
   <ul>
-    <li>Pokok sintesis sementara mengenai keterbatasan perangkat lunak dalam teknik analisis terkait keterbatasan perangkat lunak</li>
-    <li>Kerangka: korelasi Dittus-Boelter untuk aliran turbulen dalam pipa; dimensi hitung terkait: radiasi mengikuti Stefan-Boltzmann epsilon sigma A T^4</li>
-    <li>Fokus bahasan: pengertian dan kedudukan pokok ini dalam babnya</li>
+    <li>Kondisi batas Dirichlet membantu stabilitas karena mengikat galat menjadi nol di tepi. Sumber: Özişik et al. (2017), Bab 4.</li>
+    <li>Batas konveksi/radiasi kuat dan geometri sudut dapat menurunkan batas stabilitas eksplisit di bawah analisis interior. Sumber: Bergman et al. (2018), Bab 5.</li>
   </ul>
 
   <h4>Definisi &amp; notasi</h4>
-  <p>Definisi kerja yang dipakai sejak subbab ini: keterbatasan perangkat lunak dipahami mengikuti pakem kelompok Perpindahan Kalor dan Massa — korelasi Dittus-Boelter untuk aliran turbulen dalam pipa. Unsur istilah yang menyusunnya (keterbatasan perangkat lunak) diurai lebih dulu, sebab kekeliruan pada teknik analisis terkait keterbatasan perangkat lunak umumnya berawal dari istilah yang tertukar. Setiap lambang diperkenalkan bersama nama besaran dan satuannya, lalu dipertahankan maknanya sampai bab berakhir.</p>
+  <p>$\rho(M)$ adalah jari-jari spektral matriks amplifikasi langkah waktu $T^{p+1} = M T^p + c$.</p>
 
   <h4>Rumus &amp; prosedur</h4>
-  <p>Prosedur pada keterbatasan perangkat lunak bertumpu pada pakem kelompok ini: Nusselt Nu = h L/k; Nu = 1 berarti konduksi murni. Setiap pemakaiannya ditulis sebagai urutan langkah yang dapat diperiksa ulang oleh pembaca lain.</p>
   <ul>
-    <li>Tulis ulang soal keterbatasan perangkat lunak dengan kalimat sendiri: apa datanya, apa yang dicari.</li>
-    <li>Periksa syarat berlakunya pakem pada data tersebut dan tuliskan alasan pemilihan kaidahnya di tepi pengerjaan.</li>
-    <li>Kerjakan substitusi tahap demi tahap tanpa melompat baris, jaga konsistensi satuan dan tanda pada setiap baris.</li>
-    <li>Tutup dengan uji balik: cocokkan hasil terhadap taksiran awal dan terhadap bunyi pertanyaan semula.</li>
+    <li>Syarat stabilitas matriks: $\rho(M) \le 1$ (untuk sistem linear dengan batas tetap).</li>
   </ul>
 
   <h4>Contoh &amp; latihan</h4>
-  <p>Satu contoh penuh membuka subbab ini: dari situasi teknik analisis terkait keterbatasan perangkat lunak diambil kasus yang memuat keterbatasan perangkat lunak, lalu keterbatasan perangkat lunak dikerjakan mengikuti pakem Fourier: q = -k A dT/dx pada konduksi tunak sampai diperoleh hasil yang ditafsirkan maknanya dalam situasi tersebut.</p>
   <ul>
-    <li>Latihan meniru: selesaikan kasus sejajar dengan mengganti data keterbatasan perangkat lunak dari contoh, tanpa mengubah urutan langkahnya.</li>
-    <li>Latihan mengubah: susun ulang kasusnya sehingga keterbatasan perangkat lunak harus dimulai dari besaran yang berbeda, dan jelaskan penyesuaian langkahnya.</li>
-    <li>Latihan menilai: bandingkan dua pengerjaan yang sama-sama sampai ke jawaban; tentukan mana yang alasannya sah dan tulis dasar penilaiannya.</li>
+    <li>Contoh: menunjukkan bahwa untuk konduksi eksplisit baja Bab 10C, batas von Neumann interior $\mathrm{Fo}\le 0{,}5$ masih gagal jika batas konveksi memiliki $\mathrm{Fo} = 0{,}49 \gt 0{,}4737$.</li>
+    <li>Latihan: bandingkan jari-jari spektral matriks amplifikasi FTCS untuk $\mathrm{Bi}_m = 0$ versus $\mathrm{Bi}_m = 2$.</li>
   </ul>
 
   <h4>Batas Cakupan</h4>
-  <p>Di sini teknik analisis terkait keterbatasan perangkat lunak dibatasi pada pokok judul subbab ini saja. Ruang subbab sebelumnya ("Sejarah singkat pemahaman tentang keterbatasan perangkat lunak") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
+  <p>Pembahasan tingkat pengantar tanpa perhitungan eigen numerik penuh pada domain besar.</p>
 
   <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Sejarah singkat pemahaman tentang keterbatasan perangkat lunak" sebagai bekal masuk; tanpa bekal itu, keterbatasan perangkat lunak kehilangan titik berangkatnya. Sebagai subbab penutup bab, pokok ini merangkum bekal teknik analisis terkait keterbatasan perangkat lunak untuk dipakai pada bab berikutnya, "Bukti dan data mengenai contoh 2-D steady conduction (insulation design)". Dalam susunan cabang Konversi Energi dan Termofluida, subbab ini menempati simpul yang menghubungkan teknik analisis terkait keterbatasan perangkat lunak dengan pakem faktor pengotoran menurunkan kinerja penukar kalor berjalan; menguasainya membuat pakem-pakem tetangga dalam bab ini terbaca sebagai satu kesatuan.</p>
+  <p>Melengkapi pemeriksaan node batas konveksi dan sudut pada Bab 5 dan Bab 10.</p>
+
+  <h4>Kesalahan umum</h4>
+  <ul>
+    <li>Mengabaikan kondisi batas saat menentukan $\Delta t_{\max}$ untuk simulasi pencelupan (<em>quenching</em>) dengan $h$ sangat besar.</li>
+  </ul>
+
+  </details>
+
+  <details>
+  <summary><h3>E. Pengantar Skema Transien 2-D: Eksplisit vs ADI</h3></summary>
+
+  <p><strong>Brief:</strong></p>
+
+  <h4>Tujuan</h4>
+  <p>Memperkenalkan konsep metode <em>Alternating Direction Implicit</em> (ADI) sebagai cara efisien menyelesaikan konduksi transien 2-D tanpa membentuk matriks pita lebar penuh.</p>
+
+  <h4>Poin bahasan</h4>
+  <ul>
+    <li>Tantangan BTCS/CN 2-D penuh: menghasilkan matriks pita lebar berbiaya tinggi. Sumber: Özişik et al. (2017), Bab 6.</li>
+    <li>Ide Peaceman-Rachford ADI: membagi satu langkah waktu $\Delta t$ menjadi dua setengah-langkah ($\Delta t/2$), implisit di-$x$ lalu implisit di-$y$. Sumber: Özişik et al. (2017), Bab 6.</li>
+  </ul>
+
+  <h4>Definisi &amp; notasi</h4>
+  <p>Tingkat antara $T^{p+1/2}$ menjembatani sapuan baris arah-$x$ dan sapuan kolom arah-$y$.</p>
+
+  <h4>Rumus &amp; prosedur</h4>
+  <ul>
+    <li>Setengah-langkah 1 (implisit-$x$, eksplisit-$y$): $\frac{T_{i,j}^{p+1/2}-T_{i,j}^p}{\Delta t/2} = \alpha\left(\delta_x^2 T^{p+1/2} + \delta_y^2 T^p\right)$.</li>
+    <li>Setengah-langkah 2 (eksplisit-$x$, implisit-$y$): $\frac{T_{i,j}^{p+1}-T_{i,j}^{p+1/2}}{\Delta t/2} = \alpha\left(\delta_x^2 T^{p+1/2} + \delta_y^2 T^{p+1}\right)$.</li>
+  </ul>
+
+  <h4>Contoh &amp; latihan</h4>
+  <ul>
+    <li>Contoh: membandingkan biaya ADI (dua sapuan TDMA $\mathcal{O}(M)$) versus eliminasi langsung 2-D pada grid $100\times 100$.</li>
+    <li>Latihan: jelaskan mengapa metode ADI Peaceman-Rachford tetap stabil tanpa syarat untuk difusi 2-D linear.</li>
+  </ul>
+
+  <h4>Batas Cakupan</h4>
+  <p>Hanya disajikan sebagai pengantar konseptual; implementasi penuh ADI 3-D (Douglas-Gunn) di luar cakupan buku.</p>
+
+  <h4>Keterkaitan</h4>
+  <p>Menghubungkan TDMA 1-D (Bab 7A, 11D) ke simulasi transien 2-D praktis.</p>
+
+  <h4>Kesalahan umum</h4>
+  <ul>
+    <li>Lupa memperbarui nilai batas perantara di $t^{p+1/2}$ secara konsisten.</li>
+  </ul>
+
+  </details>
+
+  <details>
+  <summary><h3>F. Uji Konvergensi Empiris Orde Ruang dan Waktu</h3></summary>
+
+  <p><strong>Brief:</strong></p>
+
+  <h4>Tujuan</h4>
+  <p>Mengukur secara langsung orde akurasi empiris $p_{\mathrm{obs}}$ dari hasil kode simulasi melalui grafik galat log-log terhadap ukuran langkah.</p>
+
+  <h4>Poin bahasan</h4>
+  <ul>
+    <li>Verifikasi kode: membandingkan slope kurva log(galat) vs log($\Delta x$) terhadap nilai teoretis ($2$ untuk beda pusat). Sumber: ASME V&amp;V 20-2009.</li>
+    <li>Pemisahan galat ruang dan waktu: gunakan $\Delta t$ sangat kecil saat menguji orde ruang, dan $\Delta x$ sangat halus saat menguji orde waktu. Sumber: Özişik et al. (2017), Bab 2.</li>
+  </ul>
+
+  <h4>Definisi &amp; notasi</h4>
+  <p>$E(\Delta x) \approx C \Delta x^{p_{\mathrm{obs}}} \implies \log E = \log C + p_{\mathrm{obs}}\log\Delta x$.</p>
+
+  <h4>Rumus &amp; prosedur</h4>
+  <ul>
+    <li>Orde empiris dua grid ($r = \Delta x_2 / \Delta x_1 = 2$): $p_{\mathrm{obs}} = \frac{\ln(E_2 / E_1)}{\ln r}$.</li>
+  </ul>
+
+  <h4>Contoh &amp; latihan</h4>
+  <ul>
+    <li>Contoh: bila galat berkurang dari $0{,}24\ \mathrm{K}$ menjadi $0{,}06\ \mathrm{K}$ ketika grid diperhalus separuh ($r=2$), maka $p_{\mathrm{obs}} = \ln(4)/\ln(2) = 2{,}00$ — mengonfirmasi kode benar-benar berorde dua!</li>
+    <li>Latihan: rancang matriks eksperimen pengujian untuk membedakan kode BTCS ($\mathcal{O}(\Delta t)$) dari Crank-Nicolson ($\mathcal{O}(\Delta t^2)$).</li>
+  </ul>
+
+  <h4>Batas Cakupan</h4>
+  <p>Hanya sah bila ukuran grid berada di daerah asimtotik sebelum batas pembulatan mesin.</p>
+
+  <h4>Keterkaitan</h4>
+  <p>Langsung digunakan sebagai landasan perhitungan GCI pada Bab 16.</p>
+
+  <h4>Kesalahan umum</h4>
+  <ul>
+    <li>Menyimpulkan kode bebas bug hanya karena grafik profil temperatur terlihat masuk akal secara visual tanpa mengecek kemiringan orde galat.</li>
+  </ul>
 
   </details>
 
 </details>
 
 <details>
-<summary><h2>Bab 13: Bukti dan data mengenai contoh 2-D steady conduction (insulation design)</h2></summary>
+<summary><h2>Bab 13: Nonlinearity Dasar: Sifat Termal Bergantung Temperatur</h2></summary>
 
-<p><em>Konteks bab:</em> Bab ini merupakan satu rangkaian bahasan dalam buku "Angka untuk Panas: Metode Numerik Konduksi Pengantar" (Bidang Teknik Mesin, cabang Konversi Energi dan Termofluida, kelompok Perpindahan Kalor dan Massa). Isi bab bergerak melalui pengertian contoh 2-D steady conduction (insulation design) dan kedudukannya dalam bab ini; Bukti, data, dan contoh pendukung contoh 2-D steady conduction (insulation design); Salah tafsir yang lazim mengenai contoh 2-D steady conduction (insulation design); Pertanyaan terbuka terkait contoh 2-D steady conduction (insulation design). Uraian lengkapnya mengikuti Batas Cakupan buku yang tertulis pada awal berkas, dengan bukti dan data mengenai contoh 2-D steady conduction (insulation design) sebagai benang merah bahasannya.</p>
+<p><strong>Catatan:</strong> Bab ini memperkenalkan penanganan konduktivitas termal $k(T)$ dan kapasitas panas $c_p(T)$ yang berubah terhadap suhu menggunakan metode iterasi Picard.</p>
 
   <details>
-  <summary><h3>A. Pengertian contoh 2-D steady conduction (insulation design) dan kedudukannya dalam bab ini</h3></summary>
+  <summary><h3>A. Pengaruh $k(T)$ terhadap Persamaan Konduksi Diskret</h3></summary>
 
   <p><strong>Brief:</strong></p>
 
   <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan contoh 2-D steady conduction (insulation design) secara tepat dalam rangkaian bukti dan data mengenai contoh 2-D steady conduction (insulation design). Pembaca dinyatakan tuntas bila sanggup memeriksa kewajaran hasil contoh 2-D steady conduction (insulation design) dan menunjukkan letak kekeliruan pada pengerjaan yang sengaja dibuat menyimpang.</p>
+  <p>Merumuskan ulang persamaan diskret 1-D dan 2-D ketika konduktivitas termal merupakan fungsi temperatur.</p>
 
   <h4>Poin bahasan</h4>
   <ul>
-    <li>Pokok pengertian contoh 2-D steady conduction (insulation design) dalam bukti dan data mengenai contoh 2-D steady conduction (insulation design)</li>
-    <li>Pokok kedudukannya dalam bab ini pada subbab ini</li>
-    <li>Kerangka: sirip memperluas luas; efisiensinya di bawah 100%; dimensi hitung terkait: faktor pengotoran menurunkan kinerja penukar kalor berjalan</li>
-    <li>Fokus bahasan: batas penggunaannya di luar konteks bab ini</li>
+    <li>Material teknik nyata (isolasi wol mineral, refraktori, baja tahan karat) mengalami variasi $k(T)$ signifikan pada rentang temperatur lebar. Sumber: Bergman et al. (2018), Bab 2.</li>
+    <li>Mengapa $k(T)$ tidak boleh dikeluarkan begitu saja dari operator turunan $\frac{\partial}{\partial x}\left(k(T)\frac{\partial T}{\partial x}\right)$. Sumber: Patankar (1980), Bab 4.</li>
   </ul>
 
   <h4>Definisi &amp; notasi</h4>
-  <p>Subbab ini membuka dengan menegaskan arti contoh 2-D steady conduction (insulation design) sebagaimana dirumuskan pakem kelompok Perpindahan Kalor dan Massa: radiasi mengikuti Stefan-Boltzmann epsilon sigma A T^4. Unsur istilah yang menyusunnya (contoh 2-D steady conduction (insulation design)) diurai lebih dulu, sebab kekeliruan pada bukti dan data mengenai contoh 2-D steady conduction (insulation design) umumnya berawal dari istilah yang tertukar. Setiap lambang diperkenalkan bersama nama besaran dan satuannya, lalu dipertahankan maknanya sampai bab berakhir.</p>
+  <p>$k_e = k(T_e)$ adalah konduktivitas efektif di antarmuka sel timur, dihitung melalui rata-rata harmonik antara $k(T_P)$ dan $k(T_E)$.</p>
 
   <h4>Rumus &amp; prosedur</h4>
-  <p>Kaidah hitung yang mengatur contoh 2-D steady conduction (insulation design) diringkas oleh pakem kelompok berikut: sirip memperluas luas; efisiensinya di bawah 100%. Subbab ini menurunkan kaidah itu dari definisi, lalu memakainya dalam prosedur baku berikut.</p>
   <ul>
-    <li>Berangkat dari definisi contoh 2-D steady conduction (insulation design) pada label sebelumnya, tuliskan hubungan yang menghubungkan besaran diketahui dengan yang ditanyakan.</li>
-    <li>Susun data ke bentuk yang diminta kaidah (samakan satuan, rapikan tanda, kelompokkan suku sejenis bila ada).</li>
-    <li>Jalankan prosedur baris demi baris; di setiap pergantian baris, sebutkan kaidah yang dipakai agar pengerjaan dapat diaudit.</li>
-    <li>Nilai hasil dengan dua cara: taksiran kewajaran dan pengerjaan balik dari jawaban menuju data awal.</li>
+    <li>Bentuk konservatif 1-D: $\frac{1}{\Delta x}\left[k_{i+1/2}\frac{T_{i+1}-T_i}{\Delta x} - k_{i-1/2}\frac{T_i-T_{i-1}}{\Delta x}\right] + \dot{q} = 0$.</li>
   </ul>
 
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh terpandu pada subbab ini menuntaskan satu kasus contoh 2-D steady conduction (insulation design) dari awal sampai akhir: rumusan soal, penerapan pakem Fourier: q = -k A dT/dx pada konduksi tunak pada contoh 2-D steady conduction (insulation design), sampai penafsiran hasil — setiap baris hitungan diberi keterangan kaidah yang sedang dipakai.</p>
   <ul>
-    <li>Kerjakan soal dengan pola contoh tetapi data contoh 2-D steady conduction (insulation design) yang baru; kunci hanya memuat hasil akhir, jadi langkah harus ditulis lengkap.</li>
-    <li>Buat satu soal setara tentang contoh 2-D steady conduction (insulation design) dari konteks bab ini, tukarkan dengan pembaca lain, dan nilai pengerjaannya memakai daftar periksa subbab ini.</li>
-    <li>Tutup subbab dengan satu soal campuran yang memadukan subbab ini dengan subbab sebelumnya dalam bab yang sama.</li>
+    <li>Contoh: dinding refraktori dengan $k(T) = 1{,}0 + 0{,}001\,T\ (\mathrm{W/(m\cdot K)})$ memiliki profil temperatur melengkung cembung, berbeda dari garis lurus pada $k$ konstan.</li>
+    <li>Latihan: jelaskan mengapa mengabaikan kenaikan $k(T)$ pada isolasi panas suhu tinggi menghasilkan estimasi rugi panas terlalu rendah (tidak konservatif).</li>
   </ul>
 
   <h4>Batas Cakupan</h4>
-  <p>Di sini bukti dan data mengenai contoh 2-D steady conduction (insulation design) dibatasi pada pokok judul subbab ini saja. Ruang subbab berikutnya ("Bukti, data, dan contoh pendukung contoh 2-D steady conduction (insulation design)") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
+  <p>Tidak membahas perubahan fasa laten (Stefan/entalpi).</p>
 
   <h4>Keterkaitan</h4>
-  <p>Sebagai subbab pembuka, contoh 2-D steady conduction (insulation design) meletakkan bekal bagi seluruh rangkaian bukti dan data mengenai contoh 2-D steady conduction (insulation design). Ke depan, hasilnya diteruskan ke "Bukti, data, dan contoh pendukung contoh 2-D steady conduction (insulation design)", yang memakai pokok ini sebagai langkah awal pengerjaannya. Kedudukan subbab ini pada cabang Konversi Energi dan Termofluida ditopang oleh pakem faktor pengotoran menurunkan kinerja penukar kalor berjalan; dari simpul itulah jalur belajar diteruskan ke pokok lain yang memakai hasil contoh 2-D steady conduction (insulation design) sebagai bahan mentahnya.</p>
-
-  </details>
-
-  <details>
-  <summary><h3>B. Bukti, data, dan contoh pendukung contoh 2-D steady conduction (insulation design)</h3></summary>
-
-  <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan contoh 2-D steady conduction (insulation design) secara tepat dalam rangkaian bukti dan data mengenai contoh 2-D steady conduction (insulation design). Keberhasilan subbab ini tampak ketika pembaca mengerjakan ulang pokok contoh 2-D steady conduction (insulation design) tanpa membuka contoh dan mampu menyebutkan syarat yang membuat pengerjaannya sah.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok bukti dalam bukti dan data mengenai contoh 2-D steady conduction (insulation design)</li>
-    <li>Pokok data pada subbab ini</li>
-    <li>Pokok dan contoh pendukung contoh 2-D steady conduction (insulation design) pada subbab ini</li>
-    <li>Kerangka: korelasi Dittus-Boelter untuk aliran turbulen dalam pipa; kerangka kerja terkait: sirip memperluas luas; efisiensinya di bawah 100%</li>
-    <li>Fokus bahasan: penerapannya pada contoh dalam bab yang sama</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Pengertian pokok yang dikunci di subbab ini ialah contoh 2-D steady conduction (insulation design), dibaca persis dalam pakem kelompok Perpindahan Kalor dan Massa: sirip memperluas luas; efisiensinya di bawah 100%. Istilah penyusunnya — contoh 2-D steady conduction (insulation design) — didefinisikan satu per satu sebelum dipakai, dan istilah yang mirip tetapi berlainan makna ditegaskan batasnya terhadap pokok tetangga di dalam bukti dan data mengenai contoh 2-D steady conduction (insulation design). Notasi serta singkatan ditulis lengkap saat pertama kali muncul (nama besaran, simbol, dan satuannya bila ada), kemudian dipakai secara konsisten sampai akhir bab; lambang yang sama tidak dibiarkan bergeser arti antar subbab.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Rumus tumpuan subbab ini adalah pakem kelompok berikut: LMTD lawan metode NTU-effectiveness pada penukar kalor. Hubungan itu dipakai hanya setelah syarat pada data terpenuhi, bukan dihafal lepas dari konteks contoh 2-D steady conduction (insulation design).</p>
-  <ul>
-    <li>Catat besaran yang diketahui dan yang ditanyakan pada contoh 2-D steady conduction (insulation design), lengkap dengan satuan dan tandanya.</li>
-    <li>Tentukan kaidah dari pakem di atas yang syaratnya cocok dengan data; bila syaratnya tidak terpenuhi, kembali ke definisi pada label sebelumnya.</li>
-    <li>Ganti nilai ke dalam rumus selangkah demi selangkah — satu baris untuk satu operasi — supaya titik kekeliruan mudah dilacak.</li>
-    <li>Periksa hasil dengan taksiran kasar dan dengan memasukkannya kembali ke hubungan awal; hasil baru diterima bila kedua pemeriksaan itu lolos.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Contoh yang dikerjakan sampai tuntas memakai sebuah soal terstruktur tentang bukti dan data mengenai contoh 2-D steady conduction (insulation design) yang memuat contoh 2-D steady conduction (insulation design): diketahui dan ditanyakan ditulis lebih dulu, pakem Fourier: q = -k A dT/dx pada konduksi tunak diterapkan pada contoh 2-D steady conduction (insulation design) baris demi baris disertai alasan tiap langkah, dan hasil akhirnya ditafsirkan kembali ke bunyi soal — tidak berhenti pada angka.</p>
-  <ul>
-    <li>Soal tiruan: kerjakan kembali contoh dengan data pada contoh 2-D steady conduction (insulation design) diganti; selesaikan sebelum membuka pembahasan.</li>
-    <li>Soal ubahan: tukar besaran yang ditanyakan pada contoh 2-D steady conduction (insulation design), lalu tunjukkan langkah mana yang berubah karenanya.</li>
-    <li>Soal penalaran: periksa pengerjaan teman yang disediakan di subbab ini, temukan baris pertamanya yang keliru, dan perbaiki dengan alasan tertulis.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Subbab ini hanya membahas pokok pada judulnya dalam bukti dan data mengenai contoh 2-D steady conduction (insulation design). Ruang subbab sebelumnya ("Pengertian contoh 2-D steady conduction (insulation design) dan kedudukannya dalam bab ini") dan subbab berikutnya ("Salah tafsir yang lazim mengenai contoh 2-D steady conduction (insulation design)") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Pengertian contoh 2-D steady conduction (insulation design) dan kedudukannya dalam bab ini" sebagai bekal masuk; tanpa bekal itu, contoh 2-D steady conduction (insulation design) kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Salah tafsir yang lazim mengenai contoh 2-D steady conduction (insulation design)", yang memakai pokok ini sebagai langkah awal pengerjaannya. Pada peta cabang Konversi Energi dan Termofluida, pokok ini bertumpu pada pakem Nusselt Nu = h L/k; Nu = 1 berarti konduksi murni dan menjadi prasyarat membaca pakem lain dalam bab yang sama.</p>
-
-  </details>
-
-  <details>
-  <summary><h3>C. Salah tafsir yang lazim mengenai contoh 2-D steady conduction (insulation design)</h3></summary>
-
-  <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan contoh 2-D steady conduction (insulation design) secara tepat dalam rangkaian bukti dan data mengenai contoh 2-D steady conduction (insulation design). Tujuan ini terukur dari langkah tertulis yang lengkap pada soal setara mengenai contoh 2-D steady conduction (insulation design) — bukan dari jawaban akhir yang ditebak tanpa alasan.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok salah tafsir yang lazim mengenai contoh 2-D steady conduction (insulation design) dalam bukti dan data mengenai contoh 2-D steady conduction (insulation design)</li>
-    <li>Kerangka: faktor pengotoran menurunkan kinerja penukar kalor berjalan; kerangka kerja terkait: LMTD lawan metode NTU-effectiveness pada penukar kalor</li>
-    <li>Fokus bahasan: besaran penentu hasil pada pokok ini</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Subbab ini membuka dengan menegaskan arti contoh 2-D steady conduction (insulation design) sebagaimana dirumuskan pakem kelompok Perpindahan Kalor dan Massa: faktor pengotoran menurunkan kinerja penukar kalor berjalan. Unsur istilah yang menyusunnya (contoh 2-D steady conduction (insulation design)) diurai lebih dulu, sebab kekeliruan pada bukti dan data mengenai contoh 2-D steady conduction (insulation design) umumnya berawal dari istilah yang tertukar. Setiap lambang diperkenalkan bersama nama besaran dan satuannya, lalu dipertahankan maknanya sampai bab berakhir.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Kaidah hitung yang mengatur contoh 2-D steady conduction (insulation design) diringkas oleh pakem kelompok berikut: Nusselt Nu = h L/k; Nu = 1 berarti konduksi murni. Subbab ini menurunkan kaidah itu dari definisi, lalu memakainya dalam prosedur baku berikut.</p>
-  <ul>
-    <li>Berangkat dari definisi contoh 2-D steady conduction (insulation design) pada label sebelumnya, tuliskan hubungan yang menghubungkan besaran diketahui dengan yang ditanyakan.</li>
-    <li>Susun data ke bentuk yang diminta kaidah (samakan satuan, rapikan tanda, kelompokkan suku sejenis bila ada).</li>
-    <li>Jalankan prosedur baris demi baris; di setiap pergantian baris, sebutkan kaidah yang dipakai agar pengerjaan dapat diaudit.</li>
-    <li>Nilai hasil dengan dua cara: taksiran kewajaran dan pengerjaan balik dari jawaban menuju data awal.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Contoh terpandu pada subbab ini menuntaskan satu kasus contoh 2-D steady conduction (insulation design) dari awal sampai akhir: rumusan soal, penerapan pakem Fourier: q = -k A dT/dx pada konduksi tunak pada contoh 2-D steady conduction (insulation design), sampai penafsiran hasil — setiap baris hitungan diberi keterangan kaidah yang sedang dipakai.</p>
-  <ul>
-    <li>Kerjakan soal dengan pola contoh tetapi data contoh 2-D steady conduction (insulation design) yang baru; kunci hanya memuat hasil akhir, jadi langkah harus ditulis lengkap.</li>
-    <li>Buat satu soal setara tentang contoh 2-D steady conduction (insulation design) dari konteks bab ini, tukarkan dengan pembaca lain, dan nilai pengerjaannya memakai daftar periksa subbab ini.</li>
-    <li>Tutup subbab dengan satu soal campuran yang memadukan subbab ini dengan subbab sebelumnya dalam bab yang sama.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Subbab ini hanya membahas pokok pada judulnya dalam bukti dan data mengenai contoh 2-D steady conduction (insulation design). Ruang subbab sebelumnya ("Bukti, data, dan contoh pendukung contoh 2-D steady conduction (insulation design)") dan subbab berikutnya ("Pertanyaan terbuka terkait contoh 2-D steady conduction (insulation design)") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Bukti, data, dan contoh pendukung contoh 2-D steady conduction (insulation design)" sebagai bekal masuk; tanpa bekal itu, contoh 2-D steady conduction (insulation design) kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Pertanyaan terbuka terkait contoh 2-D steady conduction (insulation design)", yang memakai pokok ini sebagai langkah awal pengerjaannya. Kedudukan subbab ini pada cabang Konversi Energi dan Termofluida ditopang oleh pakem LMTD lawan metode NTU-effectiveness pada penukar kalor; dari simpul itulah jalur belajar diteruskan ke pokok lain yang memakai hasil contoh 2-D steady conduction (insulation design) sebagai bahan mentahnya.</p>
+  <p>Melanjutkan aturan konduktivitas harmonik Bab 3C dan FVM Bab 9.</p>
 
   <h4>Kesalahan umum</h4>
-  <p>Notasi pada contoh 2-D steady conduction (insulation design) rawan disalahbaca ketika lambang yang sama dipakai untuk dua makna berbeda saat konteksnya bergeser di dalam bukti dan data mengenai contoh 2-D steady conduction (insulation design). Subbab ini menegaskan kembali arti tiap lambang saat pertama muncul, menekankan pakem Nusselt Nu = h L/k; Nu = 1 berarti konduksi murni, dan menutup dengan daftar kekeliruan tulis yang wajib dihindari pembaca.</p>
+  <ul>
+    <li>Mengeluarkan $k(T)$ dari dalam turunan spasial dan mengabaikan suku $(dk/dT)(\partial T/\partial x)^2$.</li>
+  </ul>
 
   </details>
 
   <details>
-  <summary><h3>D. Pertanyaan terbuka terkait contoh 2-D steady conduction (insulation design)</h3></summary>
+  <summary><h3>B. Iterasi Titik Tetap (Picard / Lagging Properties)</h3></summary>
 
   <p><strong>Brief:</strong></p>
 
   <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan contoh 2-D steady conduction (insulation design) secara tepat dalam rangkaian bukti dan data mengenai contoh 2-D steady conduction (insulation design). Keberhasilan subbab ini tampak ketika pembaca mengerjakan ulang pokok contoh 2-D steady conduction (insulation design) tanpa membuka contoh dan mampu menyebutkan syarat yang membuat pengerjaannya sah.</p>
+  <p>Menerapkan algoritma Picard untuk menyelesaikan sistem konduksi nonlinear melalui rangkaian sistem linear iteratif.</p>
 
   <h4>Poin bahasan</h4>
   <ul>
-    <li>Pokok pertanyaan terbuka terkait contoh 2-D steady conduction (insulation design) dalam bukti dan data mengenai contoh 2-D steady conduction (insulation design)</li>
-    <li>Kerangka: Nusselt Nu = h L/k; Nu = 1 berarti konduksi murni; dimensi hitung terkait: korelasi Dittus-Boelter untuk aliran turbulen dalam pipa</li>
-    <li>Fokus bahasan: penerapannya pada contoh dalam bab yang sama</li>
+    <li>Mengevaluasi sifat $k(T^{(m)})$ menggunakan tebakan temperatur iterasi sebelumnya, menyelesaikan matriks linear untuk $T^*$, lalu memperbarui dengan under-relaxation. Sumber: Özişik et al. (2017), Bab 8.</li>
+    <li>Syarat konvergensi terukur berdasarkan perubahan suhu maksimum dan residu fluks. Sumber: Patankar (1980), Bab 4.</li>
   </ul>
 
   <h4>Definisi &amp; notasi</h4>
-  <p>Pengertian pokok yang dikunci di subbab ini ialah contoh 2-D steady conduction (insulation design), dibaca persis dalam pakem kelompok Perpindahan Kalor dan Massa: sirip memperluas luas; efisiensinya di bawah 100%. Istilah penyusunnya — contoh 2-D steady conduction (insulation design) — didefinisikan satu per satu sebelum dipakai, dan istilah yang mirip tetapi berlainan makna ditegaskan batasnya terhadap pokok tetangga di dalam bukti dan data mengenai contoh 2-D steady conduction (insulation design). Notasi serta singkatan ditulis lengkap saat pertama kali muncul (nama besaran, simbol, dan satuannya bila ada), kemudian dipakai secara konsisten sampai akhir bab; lambang yang sama tidak dibiarkan bergeser arti antar subbab.</p>
+  <p>Indeks $(m)$ menyatakan iterasi luar nonlinear; $\omega_T \in (0, 1]$ faktor under-relaxation.</p>
 
   <h4>Rumus &amp; prosedur</h4>
-  <p>Rumus tumpuan subbab ini adalah pakem kelompok berikut: Nusselt Nu = h L/k; Nu = 1 berarti konduksi murni. Hubungan itu dipakai hanya setelah syarat pada data terpenuhi, bukan dihafal lepas dari konteks contoh 2-D steady conduction (insulation design).</p>
   <ul>
-    <li>Catat besaran yang diketahui dan yang ditanyakan pada contoh 2-D steady conduction (insulation design), lengkap dengan satuan dan tandanya.</li>
-    <li>Tentukan kaidah dari pakem di atas yang syaratnya cocok dengan data; bila syaratnya tidak terpenuhi, kembali ke definisi pada label sebelumnya.</li>
-    <li>Ganti nilai ke dalam rumus selangkah demi selangkah — satu baris untuk satu operasi — supaya titik kekeliruan mudah dilacak.</li>
-    <li>Periksa hasil dengan taksiran kasar dan dengan memasukkannya kembali ke hubungan awal; hasil baru diterima bila kedua pemeriksaan itu lolos.</li>
+    <li>Pembaruan teredam: $T^{(m+1)} = (1 - \omega_T)T^{(m)} + \omega_T T^*$.</li>
+    <li>Kriteria konvergensi nonlinear: $\max_i |T_i^{(m+1)} - T_i^{(m)}| \lt 10^{-5}\ \mathrm{K}$ dan sifat $k$ stabil.</li>
   </ul>
 
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh yang dikerjakan sampai tuntas memakai sebuah soal terstruktur tentang bukti dan data mengenai contoh 2-D steady conduction (insulation design) yang memuat contoh 2-D steady conduction (insulation design): diketahui dan ditanyakan ditulis lebih dulu, pakem LMTD lawan metode NTU-effectiveness pada penukar kalor diterapkan pada contoh 2-D steady conduction (insulation design) baris demi baris disertai alasan tiap langkah, dan hasil akhirnya ditafsirkan kembali ke bunyi soal — tidak berhenti pada angka.</p>
   <ul>
-    <li>Soal tiruan: kerjakan kembali contoh dengan data pada contoh 2-D steady conduction (insulation design) diganti; selesaikan sebelum membuka pembahasan.</li>
-    <li>Soal ubahan: tukar besaran yang ditanyakan pada contoh 2-D steady conduction (insulation design), lalu tunjukkan langkah mana yang berubah karenanya.</li>
-    <li>Soal penalaran: periksa pengerjaan teman yang disediakan di subbab ini, temukan baris pertamanya yang keliru, dan perbaiki dengan alasan tertulis.</li>
+    <li>Contoh: menyelesaikan dinding 1-D dengan $k(T)$ linear menggunakan Picard ($\omega_T=0{,}8$) dan memverifikasi hasil terhadap transformasi Kirchhoff analitik.</li>
+    <li>Latihan: uji apakah konvergensi berubah bila $\omega_T$ dinaikkan menjadi $1{,}0$ pada masalah radiasi suhu tinggi.</li>
   </ul>
 
   <h4>Batas Cakupan</h4>
-  <p>Subbab ini hanya membahas pokok pada judulnya dalam bukti dan data mengenai contoh 2-D steady conduction (insulation design). Ruang subbab sebelumnya ("Salah tafsir yang lazim mengenai contoh 2-D steady conduction (insulation design)") dan subbab berikutnya ("Perbandingan dengan pendekatan lain dalam contoh 2-D steady conduction (insulation design)") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
+  <p>Hanya membahas iterasi Picard; metode Newton-Raphson penuh dengan Jacobian diulas sekilas pada Subbab C.</p>
 
   <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Salah tafsir yang lazim mengenai contoh 2-D steady conduction (insulation design)" sebagai bekal masuk; tanpa bekal itu, contoh 2-D steady conduction (insulation design) kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Perbandingan dengan pendekatan lain dalam contoh 2-D steady conduction (insulation design)", yang memakai pokok ini sebagai langkah awal pengerjaannya. Pada peta cabang Konversi Energi dan Termofluida, pokok ini bertumpu pada pakem radiasi mengikuti Stefan-Boltzmann epsilon sigma A T^4 dan menjadi prasyarat membaca pakem lain dalam bab yang sama.</p>
+  <p>Memakai pola pembaruan luar yang sama dengan batas radiasi Bab 5F.</p>
+
+  <h4>Kesalahan umum</h4>
+  <ul>
+    <li>Hanya melakukan satu pembaruan sifat material menggunakan suhu awal tebakan.</li>
+    <li>Lupa mengecek rentang keabsahan kurva korelasi polinomial $k(T)$.</li>
+  </ul>
 
   </details>
 
   <details>
-  <summary><h3>E. Perbandingan dengan pendekatan lain dalam contoh 2-D steady conduction (insulation design)</h3></summary>
+  <summary><h3>C. Under-Relaxation Sifat dan Pengantar Konsep Newton</h3></summary>
 
   <p><strong>Brief:</strong></p>
 
   <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan contoh 2-D steady conduction (insulation design) secara tepat dalam rangkaian bukti dan data mengenai contoh 2-D steady conduction (insulation design). Pada akhir subbab, pembaca sanggup membedakan contoh 2-D steady conduction (insulation design) dari pokok tetangga dalam bab yang sama dan memilih pendekatan yang tepat untuk masing-masing di dalam bukti dan data mengenai contoh 2-D steady conduction (insulation design).</p>
+  <p>Menstabilkan iterasi nonlinear kuat menggunakan under-relaxation sifat dan membandingkannya dengan kecepatan konvergensi kuadratik Newton.</p>
 
   <h4>Poin bahasan</h4>
   <ul>
-    <li>Pokok perbandingan dengan pendekatan lain dalam contoh 2-D steady conduction (insulation design) dalam bukti dan data mengenai contoh 2-D steady conduction (insulation design)</li>
-    <li>Kerangka: faktor pengotoran menurunkan kinerja penukar kalor berjalan; dimensi hitung terkait: Fourier: q = -k A dT/dx pada konduksi tunak</li>
-    <li>Fokus bahasan: pengertian dan kedudukan pokok ini dalam babnya</li>
+    <li>Under-relaxation dapat diterapkan pada variabel $T$ maupun pada sifat $k$ itu sendiri. Sumber: Patankar (1980), Bab 4.</li>
+    <li>Trade-off Picard (lambat tetapi mudah dikodekan dan tangguh) versus Newton-Raphson (cepat mendekati solusi tetapi membutuhkan Jacobian dan tebakan awal baik). Sumber: Özişik et al. (2017), Bab 8.</li>
   </ul>
 
   <h4>Definisi &amp; notasi</h4>
-  <p>Definisi kerja yang dipakai sejak subbab ini: contoh 2-D steady conduction (insulation design) dipahami mengikuti pakem kelompok Perpindahan Kalor dan Massa — Nusselt Nu = h L/k; Nu = 1 berarti konduksi murni. Unsur istilah yang menyusunnya (contoh 2-D steady conduction (insulation design)) diurai lebih dulu, sebab kekeliruan pada bukti dan data mengenai contoh 2-D steady conduction (insulation design) umumnya berawal dari istilah yang tertukar. Setiap lambang diperkenalkan bersama nama besaran dan satuannya, lalu dipertahankan maknanya sampai bab berakhir.</p>
+  <p>$\alpha_k \in (0, 1]$ faktor under-relaxation sifat: $k^{(m+1)} = (1-\alpha_k)k^{(m)} + \alpha_k k(T^{(m+1)})$.</p>
 
   <h4>Rumus &amp; prosedur</h4>
-  <p>Prosedur pada contoh 2-D steady conduction (insulation design) bertumpu pada pakem kelompok ini: faktor pengotoran menurunkan kinerja penukar kalor berjalan. Setiap pemakaiannya ditulis sebagai urutan langkah yang dapat diperiksa ulang oleh pembaca lain.</p>
   <ul>
-    <li>Tulis ulang soal contoh 2-D steady conduction (insulation design) dengan kalimat sendiri: apa datanya, apa yang dicari.</li>
-    <li>Periksa syarat berlakunya pakem pada data tersebut dan tuliskan alasan pemilihan kaidahnya di tepi pengerjaan.</li>
-    <li>Kerjakan substitusi tahap demi tahap tanpa melompat baris, jaga konsistensi satuan dan tanda pada setiap baris.</li>
-    <li>Tutup dengan uji balik: cocokkan hasil terhadap taksiran awal dan terhadap bunyi pertanyaan semula.</li>
+    <li>Persamaan skalar Newton untuk 1 node batas radiasi: $T_{\mathrm{baru}} = T - \frac{f(T)}{f'(T)}$.</li>
   </ul>
 
   <h4>Contoh &amp; latihan</h4>
-  <p>Satu contoh penuh membuka subbab ini: dari situasi bukti dan data mengenai contoh 2-D steady conduction (insulation design) diambil kasus yang memuat contoh 2-D steady conduction (insulation design), lalu contoh 2-D steady conduction (insulation design) dikerjakan mengikuti pakem sirip memperluas luas; efisiensinya di bawah 100% sampai diperoleh hasil yang ditafsirkan maknanya dalam situasi tersebut.</p>
   <ul>
-    <li>Latihan meniru: selesaikan kasus sejajar dengan mengganti data contoh 2-D steady conduction (insulation design) dari contoh, tanpa mengubah urutan langkahnya.</li>
-    <li>Latihan mengubah: susun ulang kasusnya sehingga contoh 2-D steady conduction (insulation design) harus dimulai dari besaran yang berbeda, dan jelaskan penyesuaian langkahnya.</li>
-    <li>Latihan menilai: bandingkan dua pengerjaan yang sama-sama sampai ke jawaban; tentukan mana yang alasannya sah dan tulis dasar penilaiannya.</li>
+    <li>Contoh: membandingkan jumlah iterasi penentuan temperatur permukaan radiasi $h(T_s - T_\infty) + \varepsilon\sigma(T_s^4 - T_{\mathrm{sur}}^4) = q''$ dengan Picard vs Newton.</li>
+    <li>Latihan: identifikasi tanda bahaya divergensi osilatif ketika tebakan awal suhu terlalu dekat nol Kelvin.</li>
   </ul>
 
   <h4>Batas Cakupan</h4>
-  <p>Ruang lingkup subbab ini ialah pokok judulnya di dalam bukti dan data mengenai contoh 2-D steady conduction (insulation design). Ruang subbab sebelumnya ("Pertanyaan terbuka terkait contoh 2-D steady conduction (insulation design)") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
+  <p>Tidak membahas metode Jacobian-Free Newton-Krylov (JFNK).</p>
 
   <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Pertanyaan terbuka terkait contoh 2-D steady conduction (insulation design)" sebagai bekal masuk; tanpa bekal itu, contoh 2-D steady conduction (insulation design) kehilangan titik berangkatnya. Sebagai subbab penutup bab, pokok ini merangkum bekal bukti dan data mengenai contoh 2-D steady conduction (insulation design) untuk dipakai pada bab berikutnya, "Salah tafsir yang lazim tentang konvergensi dan stabilitas". Dalam susunan cabang Konversi Energi dan Termofluida, subbab ini menempati simpul yang menghubungkan bukti dan data mengenai contoh 2-D steady conduction (insulation design) dengan pakem Fourier: q = -k A dT/dx pada konduksi tunak; menguasainya membuat pakem-pakem tetangga dalam bab ini terbaca sebagai satu kesatuan.</p>
+  <p>Melengkapi teknik stabilisasi solver iteratif pada Bab 7C.</p>
+
+  <h4>Kesalahan umum</h4>
+  <ul>
+    <li>Memakai under-relaxation terlalu kecil ($\omega_T = 0{,}01$) sehingga iterasi tampak berhenti padahal belum konvergen.</li>
+  </ul>
+
+  </details>
+
+  <details>
+  <summary><h3>D. Kapasitas Panas $c_p(T)$ dan Transien Nonlinear</h3></summary>
+
+  <p><strong>Brief:</strong></p>
+
+  <h4>Tujuan</h4>
+  <p>Menangani sifat $\rho c_p(T)$ yang bergantung temperatur dalam skema transien implisit dengan menjaga kekekalan energi.</p>
+
+  <h4>Poin bahasan</h4>
+  <ul>
+    <li>Cara sederhana: mengevaluasi $\rho c_p(T_i^p)$ pada awal langkah waktu (<em>lagging</em> satu langkah). Sumber: Özişik et al. (2017), Bab 8.</li>
+    <li>Cara konservatif: melakukan iterasi Picard dalam tiap langkah waktu menggunakan nilai tengah $(T^p + T^{p+1})/2$. Sumber: Özişik et al. (2017), Bab 8.</li>
+  </ul>
+
+  <h4>Definisi &amp; notasi</h4>
+  <p>$\Delta t$ kecil menjaga selisih antara skema lagging dan iterasi dalam sangat kecil kecuali di dekat lonjakan kalor spesifik.</p>
+
+  <h4>Rumus &amp; prosedur</h4>
+  <ul>
+    <li>Persamaan transien nonlinear implisit (FVM 1-D): $\rho c_p(T_P^{m}) \frac{\Delta x}{\Delta t}(T_P^{p+1} - T_P^p) = a_E^m(T_E^{p+1}-T_P^{p+1}) - a_W^m(T_P^{p+1}-T_W^{p+1})$.</li>
+  </ul>
+
+  <h4>Contoh &amp; latihan</h4>
+  <ul>
+    <li>Contoh: memperkirakan galat jika mengabaikan variasi $c_p$ sebesar 20% selama pemanasan baja dari suhu ruang ke $700^\circ\mathrm{C}$.</li>
+    <li>Latihan: rancang kriteria pembaruan iterasi dalam tiap langkah waktu untuk transien nonlinear.</li>
+  </ul>
+
+  <h4>Batas Cakupan</h4>
+  <p>Tidak membahas lonjakan panas laten peleburan/pembekuan murni (metode entalpi).</p>
+
+  <h4>Keterkaitan</h4>
+  <p>Mengembangkan skema BTCS Bab 11 menuju persoalan material suhu tinggi.</p>
+
+  <h4>Kesalahan umum</h4>
+  <ul>
+    <li>Memakai formulasi transien non-konservatif tanpa mengecek total energi tersimpan di akhir simulasi.</li>
+  </ul>
+
+  </details>
+
+  <details>
+  <summary><h3>E. Verifikasi Transformasi Kirchhoff untuk Validasi Nonlinear</h3></summary>
+
+  <p><strong>Brief:</strong></p>
+
+  <h4>Tujuan</h4>
+  <p>Memanfaatkan solusi analitik transformasi Kirchhoff untuk memverifikasi kebenaran kode konduksi nonlinear $k(T)$.</p>
+
+  <h4>Poin bahasan</h4>
+  <ul>
+    <li>Definisi variabel transformasi Kirchhoff $U(T) = \int_{T_0}^T k(\xi)\,d\xi$. Sumber: Özişik et al. (2017), Bab 8.</li>
+    <li>Untuk konduksi tunak tanpa ketergantungan sifat lain, $\nabla^2 U = 0$ kembali linear secara eksak! Sumber: Hahn &amp; Özışık (2012), Bab 1.</li>
+  </ul>
+
+  <h4>Definisi &amp; notasi</h4>
+  <p>$U$ adalah potensial panas ($\mathrm{W/m}$) dalam transformasi Kirchhoff.</p>
+
+  <h4>Rumus &amp; prosedur</h4>
+  <ul>
+    <li>Fluks tunak 1-D pada $k(T) = k_0(1 + \beta(T-T_0))$: $q'' = \frac{k_{\mathrm{rata}}}{L}(T_1 - T_2)$ dengan $k_{\mathrm{rata}} = k\!\left(\frac{T_1+T_2}{2}\right)$.</li>
+  </ul>
+
+  <h4>Contoh &amp; latihan</h4>
+  <ul>
+    <li>Contoh: memverifikasi kode Picard 1-D dengan $k(T) = 1 + 0{,}001\,T$ antara $T_1=600^\circ\mathrm{C}$ dan $T_2=100^\circ\mathrm{C}$ menghasilkan fluks eksak $k(350^\circ\mathrm{C})\cdot 500/L = 1{,}35\times 500/L$.</li>
+    <li>Latihan: turunkan profil temperatur analitik $T(x)$ untuk $k(T)$ linear guna memvalidasi setiap node interior kode Anda.</li>
+  </ul>
+
+  <h4>Batas Cakupan</h4>
+  <p>Hanya berlaku untuk kondisi batas temperatur Dirichlet/Neumann sederhana tanpa konveksi nonlinear terkopel.</p>
+
+  <h4>Keterkaitan</h4>
+  <p>Menambah metode verifikasi analitik pada Bab 16.</p>
+
+  <h4>Kesalahan umum</h4>
+  <ul>
+    <li>Menganggap tidak ada solusi pembanding analitik sama sekali untuk uji kode $k(T)$.</li>
+  </ul>
 
   </details>
 
 </details>
 
 <details>
-<summary><h2>Bab 14: Salah tafsir yang lazim tentang konvergensi dan stabilitas</h2></summary>
+<summary><h2>Bab 14: Studi Kasus: Desain Isolasi Konduksi 2-D Tunak</h2></summary>
 
-<p><em>Konteks bab:</em> Di dalam susunan buku, bab ini termasuk kelompok bahasan buku "Angka untuk Panas: Metode Numerik Konduksi Pengantar" (Bidang Teknik Mesin, cabang Konversi Energi dan Termofluida, kelompok Perpindahan Kalor dan Massa). Isi bab bergerak melalui pengertian konvergensi dan stabilitas dan kedudukannya dalam bab ini; Bukti, data, dan contoh pendukung konvergensi dan stabilitas; Batas keabsahan dan kegagalan model konvergensi dan stabilitas; Salah tafsir yang lazim mengenai konvergensi dan stabilitas. Uraian lengkapnya mengikuti Batas Cakupan buku yang tertulis pada awal berkas, dengan salah tafsir yang lazim tentang konvergensi dan stabilitas sebagai benang merah bahasannya.</p>
+<p><strong>Catatan:</strong> Bab ini mengintegrasikan seluruh teknik FDM/FVM 2-D ke dalam satu proyek terapan desain isolasi sudut dinding dan jembatan termal (thermal bridge) berstandar teknik.</p>
 
   <details>
-  <summary><h3>A. Pengertian konvergensi dan stabilitas dan kedudukannya dalam bab ini</h3></summary>
+  <summary><h3>A. Definisi Kasus, Geometri Sudut, dan Target Desain</h3></summary>
 
   <p><strong>Brief:</strong></p>
 
   <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan konvergensi dan stabilitas secara tepat dalam rangkaian salah tafsir yang lazim tentang konvergensi dan stabilitas. Pembaca dinyatakan tuntas bila sanggup memeriksa kewajaran hasil konvergensi dan menunjukkan letak kekeliruan pada pengerjaan yang sengaja dibuat menyimpang.</p>
+  <p>Merumuskan spesifikasi rekayasa untuk menganalisis kehilangan panas dan temperatur permukaan luar pada sambungan sudut dinding berisolasi.</p>
 
   <h4>Poin bahasan</h4>
   <ul>
-    <li>Pokok pengertian konvergensi dalam salah tafsir yang lazim tentang konvergensi dan stabilitas</li>
-    <li>Pokok stabilitas pada subbab ini</li>
-    <li>Pokok kedudukannya dalam bab ini pada subbab ini</li>
-    <li>Kerangka: faktor pengotoran menurunkan kinerja penukar kalor berjalan; kerangka kerja terkait: Nusselt Nu = h L/k; Nu = 1 berarti konduksi murni</li>
-    <li>Fokus bahasan: batas penggunaannya di luar konteks bab ini</li>
+    <li>Alasan pentingnya analisis 2-D: rugi panas di sudut dan sambungan logam jauh melampaui prediksi dinding datar 1-D (efek jembatan termal). Sumber: Bergman et al. (2018), Bab 4.</li>
+    <li>Target desain dan keselamatan: membatasi temperatur permukaan luar (pencegahan luka bakar/kondensasi) dan menekan fluks kehilangan energi. Sumber: Çengel &amp; Ghajar (2020), Bab 5.</li>
   </ul>
 
   <h4>Definisi &amp; notasi</h4>
-  <p>Pengertian pokok yang dikunci di subbab ini ialah konvergensi dan stabilitas, dibaca persis dalam pakem kelompok Perpindahan Kalor dan Massa: LMTD lawan metode NTU-effectiveness pada penukar kalor. Unsur istilah yang menyusunnya (konvergensi; stabilitas) diurai lebih dulu, sebab kekeliruan pada salah tafsir yang lazim tentang konvergensi dan stabilitas umumnya berawal dari istilah yang tertukar. Setiap lambang diperkenalkan bersama nama besaran dan satuannya, lalu dipertahankan maknanya sampai bab berakhir.</p>
+  <p>$Q'_{\mathrm{2D}}$ adalah laju rugi panas total per meter panjang sudut ($\mathrm{W/m}$); $S$ adalah faktor bentuk konduksi ($\mathrm{m}$ per meter panjang).</p>
 
   <h4>Rumus &amp; prosedur</h4>
-  <p>Rumus tumpuan subbab ini adalah pakem kelompok berikut: radiasi mengikuti Stefan-Boltzmann epsilon sigma A T^4. Hubungan itu dipakai hanya setelah syarat pada data terpenuhi, bukan dihafal lepas dari konteks konvergensi dan stabilitas.</p>
   <ul>
-    <li>Catat besaran yang diketahui dan yang ditanyakan pada konvergensi dan stabilitas, lengkap dengan satuan dan tandanya.</li>
-    <li>Tentukan kaidah dari pakem di atas yang syaratnya cocok dengan data; bila syaratnya tidak terpenuhi, kembali ke definisi pada label sebelumnya.</li>
-    <li>Ganti nilai ke dalam rumus selangkah demi selangkah — satu baris untuk satu operasi — supaya titik kekeliruan mudah dilacak.</li>
-    <li>Periksa hasil dengan taksiran kasar dan dengan memasukkannya kembali ke hubungan awal; hasil baru diterima bila kedua pemeriksaan itu lolos.</li>
+    <li>Fluks 1-D acuan isolasi ($k=0{,}04\ \mathrm{W/(m\cdot K)}$, tebal $t=0{,}05\ \mathrm{m}$, $T_i=180^\circ\mathrm{C}$, $T_o=30^\circ\mathrm{C}$): $q''_{1\mathrm{D}} = \frac{0{,}04 \times 150}{0{,}05} = 120{,}00\ \mathrm{W/m^2}$.</li>
+    <li>Faktor bentuk sudut eksterior (Incropera, $D/L \ll 1$): $S_{\mathrm{sudut}} = 0{,}54\,L \implies Q'_{\mathrm{sudut}} = 0{,}54 \times 0{,}04 \times 150 = 3{,}24\ \mathrm{W/m}$.</li>
   </ul>
 
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh yang dikerjakan sampai tuntas memakai sebuah soal terstruktur tentang salah tafsir yang lazim tentang konvergensi dan stabilitas yang memuat konvergensi: diketahui dan ditanyakan ditulis lebih dulu, pakem Nusselt Nu = h L/k; Nu = 1 berarti konduksi murni diterapkan pada konvergensi dan stabilitas baris demi baris disertai alasan tiap langkah, dan hasil akhirnya ditafsirkan kembali ke bunyi soal — tidak berhenti pada angka.</p>
   <ul>
-    <li>Soal tiruan: kerjakan kembali contoh dengan data pada konvergensi diganti; selesaikan sebelum membuka pembahasan.</li>
-    <li>Soal ubahan: tukar besaran yang ditanyakan pada konvergensi dan stabilitas, lalu tunjukkan langkah mana yang berubah karenanya.</li>
-    <li>Soal penalaran: periksa pengerjaan teman yang disediakan di subbab ini, temukan baris pertamanya yang keliru, dan perbaiki dengan alasan tertulis.</li>
+    <li>Contoh terverifikasi: menggabungkan dua sisi datar dan satu sudut luar untuk memperkirakan total rugi panas awal sebelum menjalankan simulasi 2-D.</li>
+    <li>Latihan: identifikasi potensi risiko kondensasi permukaan pada sudut dalam ruang pendingin bila suhu permukaan turun di bawah titik embun.</li>
   </ul>
 
   <h4>Batas Cakupan</h4>
-  <p>Di sini salah tafsir yang lazim tentang konvergensi dan stabilitas dibatasi pada pokok judul subbab ini saja. Ruang subbab berikutnya ("Bukti, data, dan contoh pendukung konvergensi dan stabilitas") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
+  <p>Fokus pada konduksi 2-D tunak; kelembapan dan difusi uap air tidak dimodelkan.</p>
 
   <h4>Keterkaitan</h4>
-  <p>Sebagai subbab pembuka, konvergensi dan stabilitas meletakkan bekal bagi seluruh rangkaian salah tafsir yang lazim tentang konvergensi dan stabilitas. Ke depan, hasilnya diteruskan ke "Bukti, data, dan contoh pendukung konvergensi dan stabilitas", yang memakai pokok ini sebagai langkah awal pengerjaannya. Pada peta cabang Konversi Energi dan Termofluida, pokok ini bertumpu pada pakem korelasi Dittus-Boelter untuk aliran turbulen dalam pipa dan menjadi prasyarat membaca pakem lain dalam bab yang sama.</p>
-
-  </details>
-
-  <details>
-  <summary><h3>B. Bukti, data, dan contoh pendukung konvergensi dan stabilitas</h3></summary>
-
-  <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan konvergensi dan stabilitas secara tepat dalam rangkaian salah tafsir yang lazim tentang konvergensi dan stabilitas. Tujuan ini terukur dari langkah tertulis yang lengkap pada soal setara mengenai konvergensi — bukan dari jawaban akhir yang ditebak tanpa alasan.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok bukti dalam salah tafsir yang lazim tentang konvergensi dan stabilitas</li>
-    <li>Pokok data pada subbab ini</li>
-    <li>Pokok dan contoh pendukung konvergensi pada subbab ini</li>
-    <li>Kerangka: radiasi mengikuti Stefan-Boltzmann epsilon sigma A T^4; dimensi hitung terkait: Nusselt Nu = h L/k; Nu = 1 berarti konduksi murni</li>
-    <li>Fokus bahasan: besaran penentu hasil pada pokok ini</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Definisi kerja yang dipakai sejak subbab ini: konvergensi dan stabilitas dipahami mengikuti pakem kelompok Perpindahan Kalor dan Massa — Nusselt Nu = h L/k; Nu = 1 berarti konduksi murni. Pembaca dikenalkan pada kosakata pokoknya — konvergensi; stabilitas — beserta notasi penulisannya sebelum masuk ke pengerjaan. Bila satu lambang muncul dalam dua konteks di salah tafsir yang lazim tentang konvergensi dan stabilitas, perbedaannya ditandai secara eksplisit agar tidak terbawa keliru ke subbab berikutnya.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Prosedur pada konvergensi dan stabilitas bertumpu pada pakem kelompok ini: sirip memperluas luas; efisiensinya di bawah 100%. Setiap pemakaiannya ditulis sebagai urutan langkah yang dapat diperiksa ulang oleh pembaca lain.</p>
-  <ul>
-    <li>Tulis ulang soal konvergensi dan stabilitas dengan kalimat sendiri: apa datanya, apa yang dicari.</li>
-    <li>Periksa syarat berlakunya pakem pada data tersebut dan tuliskan alasan pemilihan kaidahnya di tepi pengerjaan.</li>
-    <li>Kerjakan substitusi tahap demi tahap tanpa melompat baris, jaga konsistensi satuan dan tanda pada setiap baris.</li>
-    <li>Tutup dengan uji balik: cocokkan hasil terhadap taksiran awal dan terhadap bunyi pertanyaan semula.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Satu contoh penuh membuka subbab ini: dari situasi salah tafsir yang lazim tentang konvergensi dan stabilitas diambil kasus yang memuat konvergensi, lalu konvergensi dan stabilitas dikerjakan mengikuti pakem radiasi mengikuti Stefan-Boltzmann epsilon sigma A T^4 sampai diperoleh hasil yang ditafsirkan maknanya dalam situasi tersebut.</p>
-  <ul>
-    <li>Latihan meniru: selesaikan kasus sejajar dengan mengganti data konvergensi dari contoh, tanpa mengubah urutan langkahnya.</li>
-    <li>Latihan mengubah: susun ulang kasusnya sehingga konvergensi dan stabilitas harus dimulai dari besaran yang berbeda, dan jelaskan penyesuaian langkahnya.</li>
-    <li>Latihan menilai: bandingkan dua pengerjaan yang sama-sama sampai ke jawaban; tentukan mana yang alasannya sah dan tulis dasar penilaiannya.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Subbab ini hanya membahas pokok pada judulnya dalam salah tafsir yang lazim tentang konvergensi dan stabilitas. Ruang subbab sebelumnya ("Pengertian konvergensi dan stabilitas dan kedudukannya dalam bab ini") dan subbab berikutnya ("Batas keabsahan dan kegagalan model konvergensi dan stabilitas") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Pengertian konvergensi dan stabilitas dan kedudukannya dalam bab ini" sebagai bekal masuk; tanpa bekal itu, konvergensi dan stabilitas kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Batas keabsahan dan kegagalan model konvergensi dan stabilitas", yang memakai pokok ini sebagai langkah awal pengerjaannya. Dalam susunan cabang Konversi Energi dan Termofluida, subbab ini menempati simpul yang menghubungkan salah tafsir yang lazim tentang konvergensi dan stabilitas dengan pakem Fourier: q = -k A dT/dx pada konduksi tunak; menguasainya membuat pakem-pakem tetangga dalam bab ini terbaca sebagai satu kesatuan.</p>
-
-  </details>
-
-  <details>
-  <summary><h3>C. Batas keabsahan dan kegagalan model konvergensi dan stabilitas</h3></summary>
-
-  <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan konvergensi dan stabilitas secara tepat dalam rangkaian salah tafsir yang lazim tentang konvergensi dan stabilitas. Pembaca dinyatakan tuntas bila sanggup memeriksa kewajaran hasil konvergensi dan menunjukkan letak kekeliruan pada pengerjaan yang sengaja dibuat menyimpang.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok batas keabsahan dalam salah tafsir yang lazim tentang konvergensi dan stabilitas</li>
-    <li>Pokok kegagalan model konvergensi pada subbab ini</li>
-    <li>Pokok stabilitas pada subbab ini</li>
-    <li>Kerangka: radiasi mengikuti Stefan-Boltzmann epsilon sigma A T^4; dimensi hitung terkait: sirip memperluas luas; efisiensinya di bawah 100%</li>
-    <li>Fokus bahasan: butir yang diteruskan dari pokok ini ke subbab berikutnya</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Definisi kerja yang dipakai sejak subbab ini: konvergensi dan stabilitas dipahami mengikuti pakem kelompok Perpindahan Kalor dan Massa — sirip memperluas luas; efisiensinya di bawah 100%. Pembaca dikenalkan pada kosakata pokoknya — konvergensi; stabilitas — beserta notasi penulisannya sebelum masuk ke pengerjaan. Bila satu lambang muncul dalam dua konteks di salah tafsir yang lazim tentang konvergensi dan stabilitas, perbedaannya ditandai secara eksplisit agar tidak terbawa keliru ke subbab berikutnya.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Prosedur pada konvergensi dan stabilitas bertumpu pada pakem kelompok ini: LMTD lawan metode NTU-effectiveness pada penukar kalor. Setiap pemakaiannya ditulis sebagai urutan langkah yang dapat diperiksa ulang oleh pembaca lain.</p>
-  <ul>
-    <li>Tulis ulang soal konvergensi dan stabilitas dengan kalimat sendiri: apa datanya, apa yang dicari.</li>
-    <li>Periksa syarat berlakunya pakem pada data tersebut dan tuliskan alasan pemilihan kaidahnya di tepi pengerjaan.</li>
-    <li>Kerjakan substitusi tahap demi tahap tanpa melompat baris, jaga konsistensi satuan dan tanda pada setiap baris.</li>
-    <li>Tutup dengan uji balik: cocokkan hasil terhadap taksiran awal dan terhadap bunyi pertanyaan semula.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Satu contoh penuh membuka subbab ini: dari situasi salah tafsir yang lazim tentang konvergensi dan stabilitas diambil kasus yang memuat konvergensi, lalu konvergensi dan stabilitas dikerjakan mengikuti pakem faktor pengotoran menurunkan kinerja penukar kalor berjalan sampai diperoleh hasil yang ditafsirkan maknanya dalam situasi tersebut.</p>
-  <ul>
-    <li>Latihan meniru: selesaikan kasus sejajar dengan mengganti data konvergensi dari contoh, tanpa mengubah urutan langkahnya.</li>
-    <li>Latihan mengubah: susun ulang kasusnya sehingga konvergensi dan stabilitas harus dimulai dari besaran yang berbeda, dan jelaskan penyesuaian langkahnya.</li>
-    <li>Latihan menilai: bandingkan dua pengerjaan yang sama-sama sampai ke jawaban; tentukan mana yang alasannya sah dan tulis dasar penilaiannya.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Ruang lingkup subbab ini ialah pokok judulnya di dalam salah tafsir yang lazim tentang konvergensi dan stabilitas. Ruang subbab sebelumnya ("Bukti, data, dan contoh pendukung konvergensi dan stabilitas") dan subbab berikutnya ("Salah tafsir yang lazim mengenai konvergensi dan stabilitas") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Bukti, data, dan contoh pendukung konvergensi dan stabilitas" sebagai bekal masuk; tanpa bekal itu, konvergensi dan stabilitas kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Salah tafsir yang lazim mengenai konvergensi dan stabilitas", yang memakai pokok ini sebagai langkah awal pengerjaannya. Dalam susunan cabang Konversi Energi dan Termofluida, subbab ini menempati simpul yang menghubungkan salah tafsir yang lazim tentang konvergensi dan stabilitas dengan pakem Fourier: q = -k A dT/dx pada konduksi tunak; menguasainya membuat pakem-pakem tetangga dalam bab ini terbaca sebagai satu kesatuan.</p>
-
-  </details>
-
-  <details>
-  <summary><h3>D. Salah tafsir yang lazim mengenai konvergensi dan stabilitas</h3></summary>
-
-  <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan konvergensi dan stabilitas secara tepat dalam rangkaian salah tafsir yang lazim tentang konvergensi dan stabilitas. Pembaca dinyatakan tuntas bila sanggup memeriksa kewajaran hasil konvergensi dan menunjukkan letak kekeliruan pada pengerjaan yang sengaja dibuat menyimpang.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok salah tafsir yang lazim mengenai konvergensi dalam salah tafsir yang lazim tentang konvergensi dan stabilitas</li>
-    <li>Pokok stabilitas pada subbab ini</li>
-    <li>Kerangka: radiasi mengikuti Stefan-Boltzmann epsilon sigma A T^4; dimensi hitung terkait: sirip memperluas luas; efisiensinya di bawah 100%</li>
-    <li>Fokus bahasan: kesalahan tafsir yang paling sering muncul pada pokok ini</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Subbab ini membuka dengan menegaskan arti konvergensi dan stabilitas sebagaimana dirumuskan pakem kelompok Perpindahan Kalor dan Massa: Fourier: q = -k A dT/dx pada konduksi tunak. Unsur istilah yang menyusunnya (konvergensi; stabilitas) diurai lebih dulu, sebab kekeliruan pada salah tafsir yang lazim tentang konvergensi dan stabilitas umumnya berawal dari istilah yang tertukar. Setiap lambang diperkenalkan bersama nama besaran dan satuannya, lalu dipertahankan maknanya sampai bab berakhir.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Kaidah hitung yang mengatur konvergensi dan stabilitas diringkas oleh pakem kelompok berikut: faktor pengotoran menurunkan kinerja penukar kalor berjalan. Subbab ini menurunkan kaidah itu dari definisi, lalu memakainya dalam prosedur baku berikut.</p>
-  <ul>
-    <li>Berangkat dari definisi konvergensi dan stabilitas pada label sebelumnya, tuliskan hubungan yang menghubungkan besaran diketahui dengan yang ditanyakan.</li>
-    <li>Susun data ke bentuk yang diminta kaidah (samakan satuan, rapikan tanda, kelompokkan suku sejenis bila ada).</li>
-    <li>Jalankan prosedur baris demi baris; di setiap pergantian baris, sebutkan kaidah yang dipakai agar pengerjaan dapat diaudit.</li>
-    <li>Nilai hasil dengan dua cara: taksiran kewajaran dan pengerjaan balik dari jawaban menuju data awal.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Contoh terpandu pada subbab ini menuntaskan satu kasus konvergensi dari awal sampai akhir: rumusan soal, penerapan pakem sirip memperluas luas; efisiensinya di bawah 100% pada konvergensi dan stabilitas, sampai penafsiran hasil — setiap baris hitungan diberi keterangan kaidah yang sedang dipakai.</p>
-  <ul>
-    <li>Kerjakan soal dengan pola contoh tetapi data konvergensi yang baru; kunci hanya memuat hasil akhir, jadi langkah harus ditulis lengkap.</li>
-    <li>Buat satu soal setara tentang konvergensi dan stabilitas dari konteks bab ini, tukarkan dengan pembaca lain, dan nilai pengerjaannya memakai daftar periksa subbab ini.</li>
-    <li>Tutup subbab dengan satu soal campuran yang memadukan subbab ini dengan subbab sebelumnya dalam bab yang sama.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Ruang lingkup subbab ini ialah pokok judulnya di dalam salah tafsir yang lazim tentang konvergensi dan stabilitas. Ruang subbab sebelumnya ("Batas keabsahan dan kegagalan model konvergensi dan stabilitas") dan subbab berikutnya ("Sejarah singkat pemahaman tentang konvergensi dan stabilitas") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Batas keabsahan dan kegagalan model konvergensi dan stabilitas" sebagai bekal masuk; tanpa bekal itu, konvergensi dan stabilitas kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Sejarah singkat pemahaman tentang konvergensi dan stabilitas", yang memakai pokok ini sebagai langkah awal pengerjaannya. Kedudukan subbab ini pada cabang Konversi Energi dan Termofluida ditopang oleh pakem LMTD lawan metode NTU-effectiveness pada penukar kalor; dari simpul itulah jalur belajar diteruskan ke pokok lain yang memakai hasil konvergensi dan stabilitas sebagai bahan mentahnya.</p>
+  <p>Menggabungkan Bab 3 (mesh), Bab 4 (2-D tunak), Bab 5 (batas), dan Bab 8 (faktor bentuk).</p>
 
   <h4>Kesalahan umum</h4>
-  <p>Notasi pada konvergensi dan stabilitas rawan disalahbaca ketika lambang yang sama dipakai untuk dua makna berbeda saat konteksnya bergeser di dalam salah tafsir yang lazim tentang konvergensi dan stabilitas. Subbab ini menegaskan kembali arti tiap lambang saat pertama muncul, menekankan pakem faktor pengotoran menurunkan kinerja penukar kalor berjalan, dan menutup dengan daftar kekeliruan tulis yang wajib dihindari pembaca.</p>
+  <ul>
+    <li>Menghitung kehilangan panas sudut dinding hanya dengan mengalikan luas permukaan luar terhadap fluks 1-D.</li>
+  </ul>
 
   </details>
 
   <details>
-  <summary><h3>E. Sejarah singkat pemahaman tentang konvergensi dan stabilitas</h3></summary>
+  <summary><h3>B. Penyusunan Model Grid, Simetri, dan Antarmuka Material</h3></summary>
 
   <p><strong>Brief:</strong></p>
 
   <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan konvergensi dan stabilitas secara tepat dalam rangkaian salah tafsir yang lazim tentang konvergensi dan stabilitas. Keberhasilan subbab ini tampak ketika pembaca mengerjakan ulang pokok konvergensi tanpa membuka contoh dan mampu menyebutkan syarat yang membuat pengerjaannya sah.</p>
+  <p>Memilih domain komputasi minimum menggunakan simetri diagonal sudut dan memetakan lapisan dinding struktur plus isolasi secara rapi.</p>
 
   <h4>Poin bahasan</h4>
   <ul>
-    <li>Pokok sejarah singkat pemahaman tentang konvergensi dalam salah tafsir yang lazim tentang konvergensi dan stabilitas</li>
-    <li>Pokok stabilitas pada subbab ini</li>
-    <li>Kerangka: Nusselt Nu = h L/k; Nu = 1 berarti konduksi murni; kerangka kerja terkait: LMTD lawan metode NTU-effectiveness pada penukar kalor</li>
-    <li>Fokus bahasan: penerapannya pada contoh dalam bab yang sama</li>
+    <li>Garis diagonal sudut persegi bersimetri identik berlaku sebagai batas adiabatik ($\partial T/\partial n = 0$). Sumber: Bergman et al. (2018), Bab 4.</li>
+    <li>Penempatan antarmuka sel tepat di batas antara pelat baja/beton dan lapisan isolasi. Sumber: Patankar (1980), Bab 4.</li>
   </ul>
 
   <h4>Definisi &amp; notasi</h4>
-  <p>Definisi kerja yang dipakai sejak subbab ini: konvergensi dan stabilitas dipahami mengikuti pakem kelompok Perpindahan Kalor dan Massa — LMTD lawan metode NTU-effectiveness pada penukar kalor. Pembaca dikenalkan pada kosakata pokoknya — konvergensi; stabilitas — beserta notasi penulisannya sebelum masuk ke pengerjaan. Bila satu lambang muncul dalam dua konteks di salah tafsir yang lazim tentang konvergensi dan stabilitas, perbedaannya ditandai secara eksplisit agar tidak terbawa keliru ke subbab berikutnya.</p>
+  <p>Ukuran grid dasar $\Delta x = \Delta y = 0{,}01\ \mathrm{m}$ dan grid halus $\Delta x = \Delta y = 0{,}005\ \mathrm{m}$ untuk uji konvergensi.</p>
 
   <h4>Rumus &amp; prosedur</h4>
-  <p>Prosedur pada konvergensi dan stabilitas bertumpu pada pakem kelompok ini: radiasi mengikuti Stefan-Boltzmann epsilon sigma A T^4. Setiap pemakaiannya ditulis sebagai urutan langkah yang dapat diperiksa ulang oleh pembaca lain.</p>
   <ul>
-    <li>Tulis ulang soal konvergensi dan stabilitas dengan kalimat sendiri: apa datanya, apa yang dicari.</li>
-    <li>Periksa syarat berlakunya pakem pada data tersebut dan tuliskan alasan pemilihan kaidahnya di tepi pengerjaan.</li>
-    <li>Kerjakan substitusi tahap demi tahap tanpa melompat baris, jaga konsistensi satuan dan tanda pada setiap baris.</li>
-    <li>Tutup dengan uji balik: cocokkan hasil terhadap taksiran awal dan terhadap bunyi pertanyaan semula.</li>
+    <li>Konduktivitas antarmuka baja–isolasi dihitung menggunakan rata-rata harmonik: $k_e = \frac{2 k_{\mathrm{baja}} k_{\mathrm{ins}}}{k_{\mathrm{baja}} + k_{\mathrm{ins}}}$.</li>
   </ul>
 
   <h4>Contoh &amp; latihan</h4>
-  <p>Satu contoh penuh membuka subbab ini: dari situasi salah tafsir yang lazim tentang konvergensi dan stabilitas diambil kasus yang memuat konvergensi, lalu konvergensi dan stabilitas dikerjakan mengikuti pakem sirip memperluas luas; efisiensinya di bawah 100% sampai diperoleh hasil yang ditafsirkan maknanya dalam situasi tersebut.</p>
   <ul>
-    <li>Latihan meniru: selesaikan kasus sejajar dengan mengganti data konvergensi dari contoh, tanpa mengubah urutan langkahnya.</li>
-    <li>Latihan mengubah: susun ulang kasusnya sehingga konvergensi dan stabilitas harus dimulai dari besaran yang berbeda, dan jelaskan penyesuaian langkahnya.</li>
-    <li>Latihan menilai: bandingkan dua pengerjaan yang sama-sama sampai ke jawaban; tentukan mana yang alasannya sah dan tulis dasar penilaiannya.</li>
+    <li>Contoh: memotong domain siku berbentuk L yang simetris sepanjang diagonal $45^\circ$ mengurangi jumlah node menjadi separuh.</li>
+    <li>Latihan: rancang peta penomoran material (kode 1 = baja, kode 2 = isolasi) pada matriks grid $20\times 20$.</li>
   </ul>
 
   <h4>Batas Cakupan</h4>
-  <p>Subbab ini hanya membahas pokok pada judulnya dalam salah tafsir yang lazim tentang konvergensi dan stabilitas. Ruang subbab sebelumnya ("Salah tafsir yang lazim mengenai konvergensi dan stabilitas") dan subbab berikutnya ("Perbandingan dengan pendekatan lain dalam konvergensi dan stabilitas") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
+  <p>Berlaku pada geometri siku 2-D konstan sepanjang arah kedalaman.</p>
 
   <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Salah tafsir yang lazim mengenai konvergensi dan stabilitas" sebagai bekal masuk; tanpa bekal itu, konvergensi dan stabilitas kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Perbandingan dengan pendekatan lain dalam konvergensi dan stabilitas", yang memakai pokok ini sebagai langkah awal pengerjaannya. Dalam susunan cabang Konversi Energi dan Termofluida, subbab ini menempati simpul yang menghubungkan salah tafsir yang lazim tentang konvergensi dan stabilitas dengan pakem Nusselt Nu = h L/k; Nu = 1 berarti konduksi murni; menguasainya membuat pakem-pakem tetangga dalam bab ini terbaca sebagai satu kesatuan.</p>
+  <p>Menerapkan disiplin meshing Bab 3.</p>
+
+  <h4>Kesalahan umum</h4>
+  <ul>
+    <li>Memotong domain pada jarak terlalu pendek dari sudut sehingga gradien arah sejajar dinding belum mendatar ke profil 1-D.</li>
+  </ul>
 
   </details>
 
   <details>
-  <summary><h3>F. Perbandingan dengan pendekatan lain dalam konvergensi dan stabilitas</h3></summary>
+  <summary><h3>C. Penerapan Batas Konveksi dan Evaluasi Jembatan Termal</h3></summary>
 
   <p><strong>Brief:</strong></p>
 
   <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan konvergensi dan stabilitas secara tepat dalam rangkaian salah tafsir yang lazim tentang konvergensi dan stabilitas. Pembaca dinyatakan tuntas bila sanggup memeriksa kewajaran hasil konvergensi dan menunjukkan letak kekeliruan pada pengerjaan yang sengaja dibuat menyimpang.</p>
+  <p>Mengkuantifikasi lonjakan fluks lokal akibat baut/rusuk penguat logam yang menembus lapisan isolasi.</p>
 
   <h4>Poin bahasan</h4>
   <ul>
-    <li>Pokok perbandingan dengan pendekatan lain dalam konvergensi dalam salah tafsir yang lazim tentang konvergensi dan stabilitas</li>
-    <li>Pokok stabilitas pada subbab ini</li>
-    <li>Kerangka: LMTD lawan metode NTU-effectiveness pada penukar kalor; kerangka kerja terkait: radiasi mengikuti Stefan-Boltzmann epsilon sigma A T^4</li>
-    <li>Fokus bahasan: besaran penentu hasil pada pokok ini</li>
+    <li>Batas dalam: konveksi fluida proses ($T_{\infty,i}, h_i$); batas luar: konveksi udara ruang ($T_{\infty,o}, h_o$). Sumber: Çengel &amp; Ghajar (2020), Bab 5.</li>
+    <li>Indeks jembatan termal $\psi$ ($\mathrm{W/(m\cdot K)}$) mengukur tambahan rugi panas 2-D per unit panjang di atas perhitungan 1-D murni.</li>
   </ul>
 
   <h4>Definisi &amp; notasi</h4>
-  <p>Subbab ini membuka dengan menegaskan arti konvergensi dan stabilitas sebagaimana dirumuskan pakem kelompok Perpindahan Kalor dan Massa: LMTD lawan metode NTU-effectiveness pada penukar kalor. Pembaca dikenalkan pada kosakata pokoknya — konvergensi; stabilitas — beserta notasi penulisannya sebelum masuk ke pengerjaan. Bila satu lambang muncul dalam dua konteks di salah tafsir yang lazim tentang konvergensi dan stabilitas, perbedaannya ditandai secara eksplisit agar tidak terbawa keliru ke subbab berikutnya.</p>
+  <p>$\psi = \frac{Q'_{\mathrm{2D}} - Q'_{\mathrm{1D}}}{\Delta T}$ ($\mathrm{W/(m\cdot K)}$).</p>
 
   <h4>Rumus &amp; prosedur</h4>
-  <p>Kaidah hitung yang mengatur konvergensi dan stabilitas diringkas oleh pakem kelompok berikut: korelasi Dittus-Boelter untuk aliran turbulen dalam pipa. Subbab ini menurunkan kaidah itu dari definisi, lalu memakainya dalam prosedur baku berikut.</p>
   <ul>
-    <li>Berangkat dari definisi konvergensi dan stabilitas pada label sebelumnya, tuliskan hubungan yang menghubungkan besaran diketahui dengan yang ditanyakan.</li>
-    <li>Susun data ke bentuk yang diminta kaidah (samakan satuan, rapikan tanda, kelompokkan suku sejenis bila ada).</li>
-    <li>Jalankan prosedur baris demi baris; di setiap pergantian baris, sebutkan kaidah yang dipakai agar pengerjaan dapat diaudit.</li>
-    <li>Nilai hasil dengan dua cara: taksiran kewajaran dan pengerjaan balik dari jawaban menuju data awal.</li>
+    <li>Bila penahan baja menembus isolasi, konduktansi paralel menciptakan titik panas (<em>hot spot</em>) di kulit luar yang wajib dicek terhadap batas suhu sentuh aman.</li>
   </ul>
 
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh terpandu pada subbab ini menuntaskan satu kasus konvergensi dari awal sampai akhir: rumusan soal, penerapan pakem sirip memperluas luas; efisiensinya di bawah 100% pada konvergensi dan stabilitas, sampai penafsiran hasil — setiap baris hitungan diberi keterangan kaidah yang sedang dipakai.</p>
   <ul>
-    <li>Kerjakan soal dengan pola contoh tetapi data konvergensi yang baru; kunci hanya memuat hasil akhir, jadi langkah harus ditulis lengkap.</li>
-    <li>Buat satu soal setara tentang konvergensi dan stabilitas dari konteks bab ini, tukarkan dengan pembaca lain, dan nilai pengerjaannya memakai daftar periksa subbab ini.</li>
-    <li>Tutup subbab dengan satu soal campuran yang memadukan subbab ini dengan subbab sebelumnya dalam bab yang sama.</li>
+    <li>Contoh: membandingkan $T_{\mathrm{luar,maks}}$ dan $Q'_{\mathrm{2D}}$ antara sudut tanpa penguat baja versus dengan pelat pengaku menembus isolasi.</li>
+    <li>Latihan: hitung tebal isolasi minimum pada kulit luar pengaku agar $T_{\mathrm{luar}} \le 55^\circ\mathrm{C}$ (batas sentuh aman).</li>
   </ul>
 
   <h4>Batas Cakupan</h4>
-  <p>Ruang lingkup subbab ini ialah pokok judulnya di dalam salah tafsir yang lazim tentang konvergensi dan stabilitas. Ruang subbab sebelumnya ("Sejarah singkat pemahaman tentang konvergensi dan stabilitas") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
+  <p>Tidak membahas perpindahan kalor melalui baut 3-D penuh; disederhanakan menjadi rusuk 2-D konservatif.</p>
 
   <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Sejarah singkat pemahaman tentang konvergensi dan stabilitas" sebagai bekal masuk; tanpa bekal itu, konvergensi dan stabilitas kehilangan titik berangkatnya. Sebagai subbab penutup bab, pokok ini merangkum bekal salah tafsir yang lazim tentang konvergensi dan stabilitas untuk dipakai pada bab berikutnya, "Keterkaitan verifikasi solusi numerik vs analitik dengan bahasan lain di buku ini". Kedudukan subbab ini pada cabang Konversi Energi dan Termofluida ditopang oleh pakem Fourier: q = -k A dT/dx pada konduksi tunak; dari simpul itulah jalur belajar diteruskan ke pokok lain yang memakai hasil konvergensi dan stabilitas sebagai bahan mentahnya.</p>
+  <p>Menghubungkan simulasi numerik dengan keputusan desain teknik nyata.</p>
+
+  <h4>Kesalahan umum</h4>
+  <ul>
+    <li>Menyajikan temperatur rata-rata dinding saja tanpa mengecek temperatur puncak lokal (<em>hot spot</em>) di atas jembatan termal.</li>
+  </ul>
+
+  </details>
+
+  <details>
+  <summary><h3>D. Perbandingan Solusi Numerik vs Faktor Bentuk Konduksi</h3></summary>
+
+  <p><strong>Brief:</strong></p>
+
+  <h4>Tujuan</h4>
+  <p>Memvalidasi hasil simulasi sudut 2-D terhadap korelasi faktor bentuk standar ($S = 0{,}54L$ dan korelasi pelat berongga) dari buku teks.</p>
+
+  <h4>Poin bahasan</h4>
+  <ul>
+    <li>Faktor bentuk sebagai tolok ukur independen untuk geometri sudut persegi dan silinder tertanam. Sumber: Bergman et al. (2018), Bab 4.</li>
+    <li>Penyimpangan hasil simulasi dari faktor bentuk dapat mengungkapkan kesalahan batas, konduktivitas, atau panjang domain. Sumber: Çengel &amp; Ghajar (2020), Bab 5.</li>
+  </ul>
+
+  <h4>Definisi &amp; notasi</h4>
+  <p>$S_{\mathrm{num}} = \frac{Q'_{\mathrm{num}}}{k(T_1 - T_2)}$ untuk media homogen isotropik.</p>
+
+  <h4>Rumus &amp; prosedur</h4>
+  <ul>
+    <li>Selisih validasi: $\delta_S = \frac{|S_{\mathrm{num}} - S_{\mathrm{tabel}}|}{S_{\mathrm{tabel}}}\times 100\%$.</li>
+  </ul>
+
+  <h4>Contoh &amp; latihan</h4>
+  <ul>
+    <li>Contoh: membandingkan hasil grid halus $S_{\mathrm{num}}$ sudut luar persegi terhadap nilai analitik/empiris $0{,}54$ dari tabel Bergman et al. (2018).</li>
+    <li>Latihan: jelaskan mengapa faktor bentuk $S=0{,}54L$ mensyaratkan panjang lengan $D \gg t$ (jauh dari pengaruh sudut berikutnya).</li>
+  </ul>
+
+  <h4>Batas Cakupan</h4>
+  <p>Faktor bentuk standar hanya berlaku ketat untuk media homogen isotropik dengan batas isotermal.</p>
+
+  <h4>Keterkaitan</h4>
+  <p>Menjadi jembatan menuju metodologi verifikasi formal pada Bab 16.</p>
+
+  <h4>Kesalahan umum</h4>
+  <ul>
+    <li>Memakai faktor bentuk media homogen langsung untuk sistem dua material dengan rasio $k$ besar tanpa penyesuaian.</li>
+  </ul>
+
+  </details>
+
+  <details>
+  <summary><h3>E. Optimasi Sederhana Tebal Isolasi dan Interpretasi Ekonomi</h3></summary>
+
+  <p><strong>Brief:</strong></p>
+
+  <h4>Tujuan</h4>
+  <p>Melakukan sapuan parametrik (<em>parametric sweep</em>) ketebalan isolasi $t$ untuk menemukan kompromi terbaik antara penurunan rugi panas dan biaya material.</p>
+
+  <h4>Poin bahasan</h4>
+  <ul>
+    <li>Hukum hasil yang semakin menurun (<em>diminishing returns</em>): penggandaan tebal isolasi kedua menurunkan rugi panas jauh lebih sedikit daripada lapisan pertama. Sumber: Çengel &amp; Ghajar (2020), Bab 3.</li>
+    <li>Dokumentasi kurva rugi panas $Q'(t)$ dan suhu permukaan $T_{\mathrm{luar}}(t)$ untuk tinjauan desain. Sumber: Bergman et al. (2018), Bab 4.</li>
+  </ul>
+
+  <h4>Definisi &amp; notasi</h4>
+  <p>Persentase penghematan energi: $\eta_{\mathrm{ins}} = \frac{Q'_{\mathrm{tanpa}} - Q'(t)}{Q'_{\mathrm{tanpa}}} \times 100\%$.</p>
+
+  <h4>Rumus &amp; prosedur</h4>
+  <ul>
+    <li>Uji batas ruang: pastikan tambahan tebal isolasi tidak mengganggu akses perawatan maupun batas beban struktur penopang.</li>
+  </ul>
+
+  <h4>Contoh &amp; latihan</h4>
+  <ul>
+    <li>Contoh: menjalankan sapuan tebal $t = 0{,}02,\ 0{,}05,\ 0{,}08,\ 0{,}10\ \mathrm{m}$ dan membandingkan penurunan $q''_{1\mathrm{D}}$ serta $T_{\mathrm{luar}}$.</li>
+    <li>Latihan: tentukan tebal optimal bila tambahan isolasi di atas $0{,}08\ \mathrm{m}$ hanya menurunkan rugi panas kurang dari $5\%$.</li>
+  </ul>
+
+  <h4>Batas Cakupan</h4>
+  <p>Tidak membahas pemodelan finansial NPV/payback mendalam; fokus pada kurva kinerja termal hasil simulasi.</p>
+
+  <h4>Keterkaitan</h4>
+  <p>Menutup blok studi kasus FDM/FVM sebelum memasuki pengantar FEM pada Bab 15.</p>
+
+  <h4>Kesalahan umum</h4>
+  <ul>
+    <li>Mengubah ketebalan isolasi dalam model tanpa memperpanjang jarak batas luar/konveksi sesuai ketebalan baru.</li>
+  </ul>
 
   </details>
 
 </details>
 
 <details>
-<summary><h2>Bab 15: Keterkaitan verifikasi solusi numerik vs analitik dengan bahasan lain di buku ini</h2></summary>
+<summary><h2>Bab 15: Pengantar Metode Elemen Hingga (FEM) dalam Perangkat Lunak</h2></summary>
 
-<p><em>Konteks bab:</em> Bab ini berada dalam buku "Angka untuk Panas: Metode Numerik Konduksi Pengantar" (Bidang Teknik Mesin, cabang Konversi Energi dan Termofluida, kelompok Perpindahan Kalor dan Massa). Isi bab bergerak melalui pengertian verifikasi solusi numerik vs analitik dan kedudukannya dalam bab ini; Bukti, data, dan contoh pendukung verifikasi solusi numerik vs analitik; Penerapan verifikasi solusi numerik vs analitik pada kasus nyata; Salah tafsir yang lazim mengenai verifikasi solusi numerik vs analitik. Uraian lengkapnya mengikuti Batas Cakupan buku yang tertulis pada awal berkas, dengan keterkaitan verifikasi solusi numerik vs analitik dengan bahasan lain di buku ini sebagai benang merah bahasannya.</p>
+<p><strong>Catatan:</strong> Bab ini memperkenalkan cara kerja konseptual FEM untuk konduksi panas di dalam perangkat lunak CAE komersial/terbuka agar pengguna tidak memperlakukannya sebagai kotak hitam.</p>
 
   <details>
-  <summary><h3>A. Pengertian verifikasi solusi numerik vs analitik dan kedudukannya dalam bab ini</h3></summary>
+  <summary><h3>A. Konsep Dasar: Elemen, Fungsi Bentuk, dan Bentuk Lemah</h3></summary>
 
   <p><strong>Brief:</strong></p>
 
   <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan verifikasi solusi numerik vs analitik secara tepat dalam rangkaian keterkaitan verifikasi solusi numerik vs analitik dengan bahasan lain di buku ini. Pada akhir subbab, pembaca sanggup membedakan verifikasi solusi numerik vs analitik dari pokok tetangga dalam bab yang sama dan memilih pendekatan yang tepat untuk masing-masing di dalam keterkaitan verifikasi solusi numerik vs analitik dengan bahasan lain di buku ini.</p>
+  <p>Menjelaskan secara intuitif bagaimana FEM membagi geometri lengkung menjadi elemen segitiga/segiempat dan merakit sistem persamaan global.</p>
 
   <h4>Poin bahasan</h4>
   <ul>
-    <li>Pokok pengertian verifikasi solusi numerik vs analitik dalam keterkaitan verifikasi solusi numerik vs analitik dengan bahasan lain di buku ini</li>
-    <li>Pokok kedudukannya dalam bab ini pada subbab ini</li>
-    <li>Kerangka: sirip memperluas luas; efisiensinya di bawah 100%; dimensi hitung terkait: LMTD lawan metode NTU-effectiveness pada penukar kalor</li>
-    <li>Fokus bahasan: pengertian dan kedudukan pokok ini dalam babnya</li>
+    <li>Diskretisasi geometri menjadi elemen terbatas yang dihubungkan oleh simpul (node). Sumber: Çengel &amp; Ghajar (2020), Bab 5.</li>
+    <li>Interpolasi temperatur di dalam elemen menggunakan fungsi bentuk (<em>shape functions</em>) linear atau kuadratik. Sumber: Patankar (1980), Bab 8.</li>
+    <li>Perumusan bentuk lemah (Galerkin/variasional) menurunkan syarat orde turunan kedua menjadi orde pertama. Sumber: Patankar (1980), Bab 8.</li>
   </ul>
 
   <h4>Definisi &amp; notasi</h4>
-  <p>Subbab ini membuka dengan menegaskan arti verifikasi solusi numerik vs analitik sebagaimana dirumuskan pakem kelompok Perpindahan Kalor dan Massa: faktor pengotoran menurunkan kinerja penukar kalor berjalan. Istilah penyusunnya — verifikasi solusi numerik vs analitik — didefinisikan satu per satu sebelum dipakai, dan istilah yang mirip tetapi berlainan makna ditegaskan batasnya terhadap pokok tetangga di dalam keterkaitan verifikasi solusi numerik vs analitik dengan bahasan lain di buku ini. Notasi serta singkatan ditulis lengkap saat pertama kali muncul (nama besaran, simbol, dan satuannya bila ada), kemudian dipakai secara konsisten sampai akhir bab; lambang yang sama tidak dibiarkan bergeser arti antar subbab.</p>
+  <p>$T(x,y) \approx \sum_{k=1}^{n_e} N_k(x,y) T_k$ dengan $N_k$ fungsi bentuk lokal elemen dan $\sum N_k = 1$.</p>
 
   <h4>Rumus &amp; prosedur</h4>
-  <p>Kaidah hitung yang mengatur verifikasi solusi numerik vs analitik diringkas oleh pakem kelompok berikut: radiasi mengikuti Stefan-Boltzmann epsilon sigma A T^4. Subbab ini menurunkan kaidah itu dari definisi, lalu memakainya dalam prosedur baku berikut.</p>
   <ul>
-    <li>Berangkat dari definisi verifikasi solusi numerik vs analitik pada label sebelumnya, tuliskan hubungan yang menghubungkan besaran diketahui dengan yang ditanyakan.</li>
-    <li>Susun data ke bentuk yang diminta kaidah (samakan satuan, rapikan tanda, kelompokkan suku sejenis bila ada).</li>
-    <li>Jalankan prosedur baris demi baris; di setiap pergantian baris, sebutkan kaidah yang dipakai agar pengerjaan dapat diaudit.</li>
-    <li>Nilai hasil dengan dua cara: taksiran kewajaran dan pengerjaan balik dari jawaban menuju data awal.</li>
+    <li>Persamaan global elemen hingga tunak: $[K]\{T\} = \{F\}$, dengan $[K]$ matriks konduktansi termal global dan $\{F\}$ vektor beban kalor.</li>
   </ul>
 
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh terpandu pada subbab ini menuntaskan satu kasus verifikasi solusi numerik vs analitik dari awal sampai akhir: rumusan soal, penerapan pakem Nusselt Nu = h L/k; Nu = 1 berarti konduksi murni pada verifikasi solusi numerik vs analitik, sampai penafsiran hasil — setiap baris hitungan diberi keterangan kaidah yang sedang dipakai.</p>
   <ul>
-    <li>Kerjakan soal dengan pola contoh tetapi data verifikasi solusi numerik vs analitik yang baru; kunci hanya memuat hasil akhir, jadi langkah harus ditulis lengkap.</li>
-    <li>Buat satu soal setara tentang verifikasi solusi numerik vs analitik dari konteks bab ini, tukarkan dengan pembaca lain, dan nilai pengerjaannya memakai daftar periksa subbab ini.</li>
-    <li>Tutup subbab dengan satu soal campuran yang memadukan subbab ini dengan subbab sebelumnya dalam bab yang sama.</li>
+    <li>Contoh: elemen segitiga linear 3-node (T3) menghasilkan gradien temperatur konstan di dalam tiap elemen, sedangkan elemen kuadratik 6-node (T6) menangkap profil melengkung jauh lebih akurat.</li>
+    <li>Latihan: jelaskan mengapa elemen kuadratik membutuhkan lebih sedikit elemen dibanding elemen linear pada geometri berlubang lengkung.</li>
   </ul>
 
   <h4>Batas Cakupan</h4>
-  <p>Di sini keterkaitan verifikasi solusi numerik vs analitik dengan bahasan lain di buku ini dibatasi pada pokok judul subbab ini saja. Ruang subbab berikutnya ("Bukti, data, dan contoh pendukung verifikasi solusi numerik vs analitik") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
+  <p>Tidak menurunkan matriks kekakuan elemen struktural maupun formulasi tensor mekanika benda padat (milik rumpun Gambar Teknik, CAD, dan Simulasi).</p>
 
   <h4>Keterkaitan</h4>
-  <p>Sebagai subbab pembuka, verifikasi solusi numerik vs analitik meletakkan bekal bagi seluruh rangkaian keterkaitan verifikasi solusi numerik vs analitik dengan bahasan lain di buku ini. Ke depan, hasilnya diteruskan ke "Bukti, data, dan contoh pendukung verifikasi solusi numerik vs analitik", yang memakai pokok ini sebagai langkah awal pengerjaannya. Kedudukan subbab ini pada cabang Konversi Energi dan Termofluida ditopang oleh pakem LMTD lawan metode NTU-effectiveness pada penukar kalor; dari simpul itulah jalur belajar diteruskan ke pokok lain yang memakai hasil verifikasi solusi numerik vs analitik sebagai bahan mentahnya.</p>
-
-  </details>
-
-  <details>
-  <summary><h3>B. Bukti, data, dan contoh pendukung verifikasi solusi numerik vs analitik</h3></summary>
-
-  <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan verifikasi solusi numerik vs analitik secara tepat dalam rangkaian keterkaitan verifikasi solusi numerik vs analitik dengan bahasan lain di buku ini. Pembaca dinyatakan tuntas bila sanggup memeriksa kewajaran hasil verifikasi solusi numerik vs analitik dan menunjukkan letak kekeliruan pada pengerjaan yang sengaja dibuat menyimpang.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok bukti dalam keterkaitan verifikasi solusi numerik vs analitik dengan bahasan lain di buku ini</li>
-    <li>Pokok data pada subbab ini</li>
-    <li>Pokok dan contoh pendukung verifikasi solusi numerik vs analitik pada subbab ini</li>
-    <li>Kerangka: radiasi mengikuti Stefan-Boltzmann epsilon sigma A T^4; dimensi hitung terkait: sirip memperluas luas; efisiensinya di bawah 100%</li>
-    <li>Fokus bahasan: pengertian dan kedudukan pokok ini dalam babnya</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Subbab ini membuka dengan menegaskan arti verifikasi solusi numerik vs analitik sebagaimana dirumuskan pakem kelompok Perpindahan Kalor dan Massa: sirip memperluas luas; efisiensinya di bawah 100%. Unsur istilah yang menyusunnya (verifikasi solusi numerik vs analitik) diurai lebih dulu, sebab kekeliruan pada keterkaitan verifikasi solusi numerik vs analitik dengan bahasan lain di buku ini umumnya berawal dari istilah yang tertukar. Setiap lambang diperkenalkan bersama nama besaran dan satuannya, lalu dipertahankan maknanya sampai bab berakhir.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Kaidah hitung yang mengatur verifikasi solusi numerik vs analitik diringkas oleh pakem kelompok berikut: radiasi mengikuti Stefan-Boltzmann epsilon sigma A T^4. Subbab ini menurunkan kaidah itu dari definisi, lalu memakainya dalam prosedur baku berikut.</p>
-  <ul>
-    <li>Berangkat dari definisi verifikasi solusi numerik vs analitik pada label sebelumnya, tuliskan hubungan yang menghubungkan besaran diketahui dengan yang ditanyakan.</li>
-    <li>Susun data ke bentuk yang diminta kaidah (samakan satuan, rapikan tanda, kelompokkan suku sejenis bila ada).</li>
-    <li>Jalankan prosedur baris demi baris; di setiap pergantian baris, sebutkan kaidah yang dipakai agar pengerjaan dapat diaudit.</li>
-    <li>Nilai hasil dengan dua cara: taksiran kewajaran dan pengerjaan balik dari jawaban menuju data awal.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Contoh terpandu pada subbab ini menuntaskan satu kasus verifikasi solusi numerik vs analitik dari awal sampai akhir: rumusan soal, penerapan pakem faktor pengotoran menurunkan kinerja penukar kalor berjalan pada verifikasi solusi numerik vs analitik, sampai penafsiran hasil — setiap baris hitungan diberi keterangan kaidah yang sedang dipakai.</p>
-  <ul>
-    <li>Kerjakan soal dengan pola contoh tetapi data verifikasi solusi numerik vs analitik yang baru; kunci hanya memuat hasil akhir, jadi langkah harus ditulis lengkap.</li>
-    <li>Buat satu soal setara tentang verifikasi solusi numerik vs analitik dari konteks bab ini, tukarkan dengan pembaca lain, dan nilai pengerjaannya memakai daftar periksa subbab ini.</li>
-    <li>Tutup subbab dengan satu soal campuran yang memadukan subbab ini dengan subbab sebelumnya dalam bab yang sama.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Subbab ini hanya membahas pokok pada judulnya dalam keterkaitan verifikasi solusi numerik vs analitik dengan bahasan lain di buku ini. Ruang subbab sebelumnya ("Pengertian verifikasi solusi numerik vs analitik dan kedudukannya dalam bab ini") dan subbab berikutnya ("Penerapan verifikasi solusi numerik vs analitik pada kasus nyata") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Pengertian verifikasi solusi numerik vs analitik dan kedudukannya dalam bab ini" sebagai bekal masuk; tanpa bekal itu, verifikasi solusi numerik vs analitik kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Penerapan verifikasi solusi numerik vs analitik pada kasus nyata", yang memakai pokok ini sebagai langkah awal pengerjaannya. Kedudukan subbab ini pada cabang Konversi Energi dan Termofluida ditopang oleh pakem LMTD lawan metode NTU-effectiveness pada penukar kalor; dari simpul itulah jalur belajar diteruskan ke pokok lain yang memakai hasil verifikasi solusi numerik vs analitik sebagai bahan mentahnya.</p>
-
-  </details>
-
-  <details>
-  <summary><h3>C. Penerapan verifikasi solusi numerik vs analitik pada kasus nyata</h3></summary>
-
-  <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan verifikasi solusi numerik vs analitik secara tepat dalam rangkaian keterkaitan verifikasi solusi numerik vs analitik dengan bahasan lain di buku ini. Pembaca dinyatakan tuntas bila sanggup memeriksa kewajaran hasil verifikasi solusi numerik vs analitik dan menunjukkan letak kekeliruan pada pengerjaan yang sengaja dibuat menyimpang.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok penerapan verifikasi solusi numerik vs analitik pada kasus nyata dalam keterkaitan verifikasi solusi numerik vs analitik dengan bahasan lain di buku ini</li>
-    <li>Kerangka: faktor pengotoran menurunkan kinerja penukar kalor berjalan; kerangka kerja terkait: korelasi Dittus-Boelter untuk aliran turbulen dalam pipa</li>
-    <li>Fokus bahasan: cara memeriksa kebenaran hasil pada pokok ini</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Pengertian pokok yang dikunci di subbab ini ialah verifikasi solusi numerik vs analitik, dibaca persis dalam pakem kelompok Perpindahan Kalor dan Massa: korelasi Dittus-Boelter untuk aliran turbulen dalam pipa. Pembaca dikenalkan pada kosakata pokoknya — verifikasi solusi numerik vs analitik — beserta notasi penulisannya sebelum masuk ke pengerjaan. Bila satu lambang muncul dalam dua konteks di keterkaitan verifikasi solusi numerik vs analitik dengan bahasan lain di buku ini, perbedaannya ditandai secara eksplisit agar tidak terbawa keliru ke subbab berikutnya.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Rumus tumpuan subbab ini adalah pakem kelompok berikut: radiasi mengikuti Stefan-Boltzmann epsilon sigma A T^4. Hubungan itu dipakai hanya setelah syarat pada data terpenuhi, bukan dihafal lepas dari konteks verifikasi solusi numerik vs analitik.</p>
-  <ul>
-    <li>Catat besaran yang diketahui dan yang ditanyakan pada verifikasi solusi numerik vs analitik, lengkap dengan satuan dan tandanya.</li>
-    <li>Tentukan kaidah dari pakem di atas yang syaratnya cocok dengan data; bila syaratnya tidak terpenuhi, kembali ke definisi pada label sebelumnya.</li>
-    <li>Ganti nilai ke dalam rumus selangkah demi selangkah — satu baris untuk satu operasi — supaya titik kekeliruan mudah dilacak.</li>
-    <li>Periksa hasil dengan taksiran kasar dan dengan memasukkannya kembali ke hubungan awal; hasil baru diterima bila kedua pemeriksaan itu lolos.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Contoh yang dikerjakan sampai tuntas memakai sebuah soal terstruktur tentang keterkaitan verifikasi solusi numerik vs analitik dengan bahasan lain di buku ini yang memuat verifikasi solusi numerik vs analitik: diketahui dan ditanyakan ditulis lebih dulu, pakem faktor pengotoran menurunkan kinerja penukar kalor berjalan diterapkan pada verifikasi solusi numerik vs analitik baris demi baris disertai alasan tiap langkah, dan hasil akhirnya ditafsirkan kembali ke bunyi soal — tidak berhenti pada angka.</p>
-  <ul>
-    <li>Soal tiruan: kerjakan kembali contoh dengan data pada verifikasi solusi numerik vs analitik diganti; selesaikan sebelum membuka pembahasan.</li>
-    <li>Soal ubahan: tukar besaran yang ditanyakan pada verifikasi solusi numerik vs analitik, lalu tunjukkan langkah mana yang berubah karenanya.</li>
-    <li>Soal penalaran: periksa pengerjaan teman yang disediakan di subbab ini, temukan baris pertamanya yang keliru, dan perbaiki dengan alasan tertulis.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Di sini keterkaitan verifikasi solusi numerik vs analitik dengan bahasan lain di buku ini dibatasi pada pokok judul subbab ini saja. Ruang subbab sebelumnya ("Bukti, data, dan contoh pendukung verifikasi solusi numerik vs analitik") dan subbab berikutnya ("Salah tafsir yang lazim mengenai verifikasi solusi numerik vs analitik") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Bukti, data, dan contoh pendukung verifikasi solusi numerik vs analitik" sebagai bekal masuk; tanpa bekal itu, verifikasi solusi numerik vs analitik kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Salah tafsir yang lazim mengenai verifikasi solusi numerik vs analitik", yang memakai pokok ini sebagai langkah awal pengerjaannya. Pada peta cabang Konversi Energi dan Termofluida, pokok ini bertumpu pada pakem LMTD lawan metode NTU-effectiveness pada penukar kalor dan menjadi prasyarat membaca pakem lain dalam bab yang sama.</p>
+  <p>Melengkapi perbandingan FDM/FVM/FEM dari Bab 1D.</p>
 
   <h4>Kesalahan umum</h4>
-  <p>Kekeliruan yang paling sering muncul pada verifikasi solusi numerik vs analitik ialah melompat ke hitungan sebelum memeriksa syarat kaidah yang dipakai (radiasi mengikuti Stefan-Boltzmann epsilon sigma A T^4); hasilnya tampak rapi padahal tidak berlaku. Subbab ini menandai titik periksa syarat itu secara eksplisit dan menampilkan satu pengerjaan keliru yang lalu diperbaiki baris demi baris.</p>
+  <ul>
+    <li>Menganggap peningkatan orde elemen otomatis menghilangkan kesalahan definisi syarat batas.</li>
+  </ul>
 
   </details>
 
   <details>
-  <summary><h3>D. Salah tafsir yang lazim mengenai verifikasi solusi numerik vs analitik</h3></summary>
+  <summary><h3>B. Kualitas Mesh Tidak Terstruktur dan Daerah Kritis</h3></summary>
 
   <p><strong>Brief:</strong></p>
 
   <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan verifikasi solusi numerik vs analitik secara tepat dalam rangkaian keterkaitan verifikasi solusi numerik vs analitik dengan bahasan lain di buku ini. Tujuan ini terukur dari langkah tertulis yang lengkap pada soal setara mengenai verifikasi solusi numerik vs analitik — bukan dari jawaban akhir yang ditebak tanpa alasan.</p>
+  <p>Menilai metrik kualitas elemen (<em>skewness</em>, <em>aspect ratio</em>, Jacobian) yang krusial dalam perangkat lunak FEM termal.</p>
 
   <h4>Poin bahasan</h4>
   <ul>
-    <li>Pokok salah tafsir yang lazim mengenai verifikasi solusi numerik vs analitik dalam keterkaitan verifikasi solusi numerik vs analitik dengan bahasan lain di buku ini</li>
-    <li>Kerangka: faktor pengotoran menurunkan kinerja penukar kalor berjalan; dimensi hitung terkait: Fourier: q = -k A dT/dx pada konduksi tunak</li>
-    <li>Fokus bahasan: bagian pembentuknya beserta hubungan antarunsur</li>
+    <li>Pemilihan ukuran elemen berdasarkan gradien temperatur: rapatkan elemen di sudut dalam, antarmuka tipis, dan sekitar sumber panas kecil. Sumber: Çengel &amp; Ghajar (2020), Bab 5.</li>
+    <li>Elemen sangat tipis atau sudut terlalu lancip/tumpul memperburuk kondisi matriks $[K]$.</li>
   </ul>
 
   <h4>Definisi &amp; notasi</h4>
-  <p>Pengertian pokok yang dikunci di subbab ini ialah verifikasi solusi numerik vs analitik, dibaca persis dalam pakem kelompok Perpindahan Kalor dan Massa: sirip memperluas luas; efisiensinya di bawah 100%. Istilah penyusunnya — verifikasi solusi numerik vs analitik — didefinisikan satu per satu sebelum dipakai, dan istilah yang mirip tetapi berlainan makna ditegaskan batasnya terhadap pokok tetangga di dalam keterkaitan verifikasi solusi numerik vs analitik dengan bahasan lain di buku ini. Notasi serta singkatan ditulis lengkap saat pertama kali muncul (nama besaran, simbol, dan satuannya bila ada), kemudian dipakai secara konsisten sampai akhir bab; lambang yang sama tidak dibiarkan bergeser arti antar subbab.</p>
+  <p><em>Aspect ratio</em> ideal mendekati $1$; kualitas elemen terdistorsi parah menurunkan akurasi interpolasi fluks.</p>
 
   <h4>Rumus &amp; prosedur</h4>
-  <p>Rumus tumpuan subbab ini adalah pakem kelompok berikut: Nusselt Nu = h L/k; Nu = 1 berarti konduksi murni. Hubungan itu dipakai hanya setelah syarat pada data terpenuhi, bukan dihafal lepas dari konteks verifikasi solusi numerik vs analitik.</p>
   <ul>
-    <li>Catat besaran yang diketahui dan yang ditanyakan pada verifikasi solusi numerik vs analitik, lengkap dengan satuan dan tandanya.</li>
-    <li>Tentukan kaidah dari pakem di atas yang syaratnya cocok dengan data; bila syaratnya tidak terpenuhi, kembali ke definisi pada label sebelumnya.</li>
-    <li>Ganti nilai ke dalam rumus selangkah demi selangkah — satu baris untuk satu operasi — supaya titik kekeliruan mudah dilacak.</li>
-    <li>Periksa hasil dengan taksiran kasar dan dengan memasukkannya kembali ke hubungan awal; hasil baru diterima bila kedua pemeriksaan itu lolos.</li>
+    <li>Aturan praktis perangkat lunak: minimal $3\text{--}4$ lapisan elemen melintasi ketebalan dinding tipis agar profil melengkung terwakili.</li>
   </ul>
 
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh yang dikerjakan sampai tuntas memakai sebuah soal terstruktur tentang keterkaitan verifikasi solusi numerik vs analitik dengan bahasan lain di buku ini yang memuat verifikasi solusi numerik vs analitik: diketahui dan ditanyakan ditulis lebih dulu, pakem radiasi mengikuti Stefan-Boltzmann epsilon sigma A T^4 diterapkan pada verifikasi solusi numerik vs analitik baris demi baris disertai alasan tiap langkah, dan hasil akhirnya ditafsirkan kembali ke bunyi soal — tidak berhenti pada angka.</p>
   <ul>
-    <li>Soal tiruan: kerjakan kembali contoh dengan data pada verifikasi solusi numerik vs analitik diganti; selesaikan sebelum membuka pembahasan.</li>
-    <li>Soal ubahan: tukar besaran yang ditanyakan pada verifikasi solusi numerik vs analitik, lalu tunjukkan langkah mana yang berubah karenanya.</li>
-    <li>Soal penalaran: periksa pengerjaan teman yang disediakan di subbab ini, temukan baris pertamanya yang keliru, dan perbaiki dengan alasan tertulis.</li>
+    <li>Contoh: membandingkan tampilan kontur fluks halus vs terpotong-potong pada daerah sudut dalam L ketika hanya dipakai 1 elemen kasar melintasi tebal dinding.</li>
+    <li>Latihan: susun daftar pemeriksaan kualitas mesh sebelum menekan tombol <em>Solve</em> di perangkat lunak FEM.</li>
   </ul>
 
   <h4>Batas Cakupan</h4>
-  <p>Subbab ini hanya membahas pokok pada judulnya dalam keterkaitan verifikasi solusi numerik vs analitik dengan bahasan lain di buku ini. Ruang subbab sebelumnya ("Penerapan verifikasi solusi numerik vs analitik pada kasus nyata") dan subbab berikutnya ("Sejarah singkat pemahaman tentang verifikasi solusi numerik vs analitik") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
+  <p>Tidak membahas algoritma optimasi mesh otomatis (<em>adaptive mesh refinement</em> lanjutan).</p>
 
   <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Penerapan verifikasi solusi numerik vs analitik pada kasus nyata" sebagai bekal masuk; tanpa bekal itu, verifikasi solusi numerik vs analitik kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Sejarah singkat pemahaman tentang verifikasi solusi numerik vs analitik", yang memakai pokok ini sebagai langkah awal pengerjaannya. Pada peta cabang Konversi Energi dan Termofluida, pokok ini bertumpu pada pakem Fourier: q = -k A dT/dx pada konduksi tunak dan menjadi prasyarat membaca pakem lain dalam bab yang sama.</p>
+  <p>Menerapkan prinsip kontrol diskretisasi Bab 3 ke mesh tak terstruktur.</p>
 
   <h4>Kesalahan umum</h4>
-  <p>Kekeliruan yang paling sering muncul pada verifikasi solusi numerik vs analitik ialah melompat ke hitungan sebelum memeriksa syarat kaidah yang dipakai (Nusselt Nu = h L/k; Nu = 1 berarti konduksi murni); hasilnya tampak rapi padahal tidak berlaku. Subbab ini menandai titik periksa syarat itu secara eksplisit dan menampilkan satu pengerjaan keliru yang lalu diperbaiki baris demi baris.</p>
+  <ul>
+    <li>Menekan tombol <em>default auto-mesh</em> tanpa memeriksa apakah lapisan isolasi tipis hanya diberi satu lapis elemen.</li>
+  </ul>
 
   </details>
 
   <details>
-  <summary><h3>E. Sejarah singkat pemahaman tentang verifikasi solusi numerik vs analitik</h3></summary>
+  <summary><h3>C. Pemetaan Kondisi Batas pada Model FEM Termal</h3></summary>
 
   <p><strong>Brief:</strong></p>
 
   <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan verifikasi solusi numerik vs analitik secara tepat dalam rangkaian keterkaitan verifikasi solusi numerik vs analitik dengan bahasan lain di buku ini. Pada akhir subbab, pembaca sanggup membedakan verifikasi solusi numerik vs analitik dari pokok tetangga dalam bab yang sama dan memilih pendekatan yang tepat untuk masing-masing di dalam keterkaitan verifikasi solusi numerik vs analitik dengan bahasan lain di buku ini.</p>
+  <p>Menerapkan kondisi batas suhu, fluks, konveksi, radiasi, dan resistansi kontak secara tepat di antarmuka perangkat lunak.</p>
 
   <h4>Poin bahasan</h4>
   <ul>
-    <li>Pokok sejarah singkat pemahaman tentang verifikasi solusi numerik vs analitik dalam keterkaitan verifikasi solusi numerik vs analitik dengan bahasan lain di buku ini</li>
-    <li>Kerangka: sirip memperluas luas; efisiensinya di bawah 100%; kerangka kerja terkait: faktor pengotoran menurunkan kinerja penukar kalor berjalan</li>
-    <li>Fokus bahasan: pengertian dan kedudukan pokok ini dalam babnya</li>
+    <li>Pada bentuk lemah FEM, batas fluks nol (adiabatik/simetri) muncul sebagai kondisi batas alami (<em>natural BC</em>) secara otomatis bila permukaan tidak diberi batas apa pun. Sumber: Patankar (1980), Bab 8.</li>
+    <li>Batas konveksi menambahkan kontribusi matriks dan vektor beban pada sisi elemen tepi.</li>
   </ul>
 
   <h4>Definisi &amp; notasi</h4>
-  <p>Subbab ini membuka dengan menegaskan arti verifikasi solusi numerik vs analitik sebagaimana dirumuskan pakem kelompok Perpindahan Kalor dan Massa: Nusselt Nu = h L/k; Nu = 1 berarti konduksi murni. Pembaca dikenalkan pada kosakata pokoknya — verifikasi solusi numerik vs analitik — beserta notasi penulisannya sebelum masuk ke pengerjaan. Bila satu lambang muncul dalam dua konteks di keterkaitan verifikasi solusi numerik vs analitik dengan bahasan lain di buku ini, perbedaannya ditandai secara eksplisit agar tidak terbawa keliru ke subbab berikutnya.</p>
+  <p><em>Essential BC</em> (Dirichlet/suhu ditetapkan) vs <em>Natural BC</em> (Neumann/fluks dan Robin/konveksi).</p>
 
   <h4>Rumus &amp; prosedur</h4>
-  <p>Kaidah hitung yang mengatur verifikasi solusi numerik vs analitik diringkas oleh pakem kelompok berikut: sirip memperluas luas; efisiensinya di bawah 100%. Subbab ini menurunkan kaidah itu dari definisi, lalu memakainya dalam prosedur baku berikut.</p>
   <ul>
-    <li>Berangkat dari definisi verifikasi solusi numerik vs analitik pada label sebelumnya, tuliskan hubungan yang menghubungkan besaran diketahui dengan yang ditanyakan.</li>
-    <li>Susun data ke bentuk yang diminta kaidah (samakan satuan, rapikan tanda, kelompokkan suku sejenis bila ada).</li>
-    <li>Jalankan prosedur baris demi baris; di setiap pergantian baris, sebutkan kaidah yang dipakai agar pengerjaan dapat diaudit.</li>
-    <li>Nilai hasil dengan dua cara: taksiran kewajaran dan pengerjaan balik dari jawaban menuju data awal.</li>
+    <li>Pengecekan unit sistem wajib: banyak paket CAD/CAE menggunakan $\mathrm{mm}$ untuk geometri namun $\mathrm{W/(m\cdot K)}$ untuk sifat material—pastikan konsistensi konversi internal.</li>
   </ul>
 
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh terpandu pada subbab ini menuntaskan satu kasus verifikasi solusi numerik vs analitik dari awal sampai akhir: rumusan soal, penerapan pakem faktor pengotoran menurunkan kinerja penukar kalor berjalan pada verifikasi solusi numerik vs analitik, sampai penafsiran hasil — setiap baris hitungan diberi keterangan kaidah yang sedang dipakai.</p>
   <ul>
-    <li>Kerjakan soal dengan pola contoh tetapi data verifikasi solusi numerik vs analitik yang baru; kunci hanya memuat hasil akhir, jadi langkah harus ditulis lengkap.</li>
-    <li>Buat satu soal setara tentang verifikasi solusi numerik vs analitik dari konteks bab ini, tukarkan dengan pembaca lain, dan nilai pengerjaannya memakai daftar periksa subbab ini.</li>
-    <li>Tutup subbab dengan satu soal campuran yang memadukan subbab ini dengan subbab sebelumnya dalam bab yang sama.</li>
+    <li>Contoh: memeriksa keseimbangan total beban panas (<em>heat flow reaction probe</em>) di seluruh permukaan berkonveksi dan isotermal setelah solusi selesai.</li>
+    <li>Latihan: identifikasi akibat yang terjadi bila pengguna lupa memberi batas apa pun pada permukaan luar yang seharusnya terpapar udara ruang (menjadi adiabatik!).</li>
   </ul>
 
   <h4>Batas Cakupan</h4>
-  <p>Subbab ini hanya membahas pokok pada judulnya dalam keterkaitan verifikasi solusi numerik vs analitik dengan bahasan lain di buku ini. Ruang subbab sebelumnya ("Salah tafsir yang lazim mengenai verifikasi solusi numerik vs analitik") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
+  <p>Hanya berfokus pada batas perpindahan kalor konduksi murni, bukan antarmuka FSI/CFD.</p>
 
   <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Salah tafsir yang lazim mengenai verifikasi solusi numerik vs analitik" sebagai bekal masuk; tanpa bekal itu, verifikasi solusi numerik vs analitik kehilangan titik berangkatnya. Sebagai subbab penutup bab, pokok ini merangkum bekal keterkaitan verifikasi solusi numerik vs analitik dengan bahasan lain di buku ini untuk dipakai pada bab berikutnya, "Pertanyaan terbuka seputar pengantar finite element di perangkat lunak (sama seperti FEA". Kedudukan subbab ini pada cabang Konversi Energi dan Termofluida ditopang oleh pakem LMTD lawan metode NTU-effectiveness pada penukar kalor; dari simpul itulah jalur belajar diteruskan ke pokok lain yang memakai hasil verifikasi solusi numerik vs analitik sebagai bahan mentahnya.</p>
+  <p>Setara secara fisis dengan Bab 5 (Dirichlet, Neumann, Robin) pada FDM.</p>
+
+  <h4>Kesalahan umum</h4>
+  <ul>
+    <li>Menyalin nilai fluks dalam $\mathrm{W}$ ke kotak masukan fluks spesifik ($\mathrm{W/m^2}$) tanpa membagi luas permukaan.</li>
+  </ul>
+
+  </details>
+
+  <details>
+  <summary><h3>D. Pasca-Pemrosesan: Kontur Temperatur vs Diskontinuitas Fluks</h3></summary>
+
+  <p><strong>Brief:</strong></p>
+
+  <h4>Tujuan</h4>
+  <p>Memahami mengapa kontur temperatur FEM selalu kontinu sementara fluks kalor antar elemen dapat tampak berundak jika mesh terlalu kasar.</p>
+
+  <h4>Poin bahasan</h4>
+  <ul>
+    <li>Temperatur kontinu di simpul elemen, namun turunannya ($\nabla T$) bersifat diskontinu melintasi batas elemen pada elemen linear. Sumber: Patankar (1980), Bab 8.</li>
+    <li>Perangkat lunak melakukan <em>nodal averaging</em> (perataan) agar tampilan grafik fluks terlihat halus — selalu periksa nilai tanpa perataan untuk menilai kecukupan mesh.</li>
+  </ul>
+
+  <h4>Definisi &amp; notasi</h4>
+  <p>Lompatan fluks antar elemen bertetangga merupakan indikator visual langsung daerah yang membutuhkan penghalusan mesh.</p>
+
+  <h4>Rumus &amp; prosedur</h4>
+  <ul>
+    <li>Uji kewajaran: integralkan fluks total pada seluruh batas masuk dan batas keluar; pastikan selisihnya $\lt 0{,}5\%$ dari total kalor.</li>
+  </ul>
+
+  <h4>Contoh &amp; latihan</h4>
+  <ul>
+    <li>Contoh: memeriksa peta warna fluks tanpa perataan (<em>unaveraged</em>) pada sudut dalam untuk menemukan daerah yang masih kurang halus.</li>
+    <li>Latihan: bandingkan hasil probe suhu di titik tunggal (sensitif terhadap mesh) terhadap suhu rata-rata permukaan atau total laju kalor.</li>
+  </ul>
+
+  <h4>Batas Cakupan</h4>
+  <p>Tidak membahas pemrosesan visualisasi ilmiah lanjutan seperti <em>streamline</em> vektor 3-D.</p>
+
+  <h4>Keterkaitan</h4>
+  <p>Terhubung dengan Bab 16 tentang verifikasi solusi dan Bab 18 tentang keterbatasan perangkat lunak.</p>
+
+  <h4>Kesalahan umum</h4>
+  <ul>
+    <li>Hanya mengandalkan gambar kontur warna indah (<em>rainbow plot</em>) tanpa memeriksa angka reaksi kalor total.</li>
+  </ul>
+
+  </details>
+
+  <details>
+  <summary><h3>E. Kaitan Konduksi FEM dengan Analisis Termomekanik</h3></summary>
+
+  <p><strong>Brief:</strong></p>
+
+  <h4>Tujuan</h4>
+  <p>Menjelaskan batas peran konduksi termal sebagai masukan beban temperatur menuju analisis tegangan termal pada cabang Perancangan Mekanikal.</p>
+
+  <h4>Poin bahasan</h4>
+  <ul>
+    <li>Alur kopling satu arah (<em>one-way coupled</em>): simulasi termal menghasilkan medan $T(x,y,z)$ yang kemudian diekspor sebagai beban regangan termal $\alpha_T(T - T_{\mathrm{ref}})$ pada FEA struktur. Sumber: Çengel &amp; Ghajar (2020), Bab 5.</li>
+    <li>Perbedaan batas disiplin: buku ini berhenti pada keakuratan medan temperatur dan laju kalor; perhitungan tegangan/deformasi milik rumpun Gambar Teknik, CAD, dan Simulasi.</li>
+  </ul>
+
+  <h4>Definisi &amp; notasi</h4>
+  <p>$\alpha_T$ koefisien muai termal linear ($\mathrm{K^{-1}}$); $T_{\mathrm{ref}}$ temperatur bebas tegangan.</p>
+
+  <h4>Rumus &amp; prosedur</h4>
+  <ul>
+    <li>Kesalahan pada medan temperatur langsung terbawa ke tegangan termal; verifikasi termal wajib tuntas sebelum mengekspor ke solver mekanik.</li>
+  </ul>
+
+  <h4>Contoh &amp; latihan</h4>
+  <ul>
+    <li>Contoh: menunjukkan bagaimana ketidakakuratan temperatur $20^\circ\mathrm{C}$ di flens pipa panas dapat mengubah estimasi tegangan termal secara berarti.</li>
+    <li>Latihan: sebutkan dua persyaratan kualitas yang wajib dipenuhi berkas hasil simulasi termal sebelum diserahkan ke tim tegangan struktur.</li>
+  </ul>
+
+  <h4>Batas Cakupan</h4>
+  <p>Tidak membahas analisis tegangan, regangan, maupun kriteria luluh von Mises.</p>
+
+  <h4>Keterkaitan</h4>
+  <p>Menegaskan batas cakupan yang ditetapkan di awal buku terhadap rumpun FEA terstruktur.</p>
+
+  <h4>Kesalahan umum</h4>
+  <ul>
+    <li>Melakukan ekspor temperatur dari mesh kasar tanpa memverifikasi konvergensi termal terlebih dahulu.</li>
+  </ul>
 
   </details>
 
 </details>
 
 <details>
-<summary><h2>Bab 16: Pertanyaan terbuka seputar pengantar finite element di perangkat lunak (sama seperti FEA</h2></summary>
+<summary><h2>Bab 16: Verifikasi Solusi Numerik vs Analitik dan Estimasi GCI</h2></summary>
 
-<p><em>Konteks bab:</em> Bab ini merupakan satu rangkaian bahasan dalam buku "Angka untuk Panas: Metode Numerik Konduksi Pengantar" (Bidang Teknik Mesin, cabang Konversi Energi dan Termofluida, kelompok Perpindahan Kalor dan Massa). Isi bab bergerak melalui mekanisme pengantar finite element di perangkat lunak (sama seperti FEA langkah demi langkah; Penerapan pengantar finite element di perangkat lunak (sama seperti FEA pada kasus nyata; Sejarah singkat pemahaman tentang pengantar finite element di perangkat lunak (sama seperti FEA; Perbandingan dengan pendekatan lain dalam pengantar finite element di perangkat lunak (sama seperti FEA. Uraian lengkapnya mengikuti Batas Cakupan buku yang tertulis pada awal berkas, dengan pertanyaan terbuka seputar pengantar finite element di perangkat lunak (sama seperti FEA sebagai benang merah bahasannya.</p>
+<p><strong>Catatan:</strong> Bab ini menetapkan protokol profesional verifikasi kode dan verifikasi solusi mengacu ASME V&V 20-2009, termasuk perhitungan Grid Convergence Index (GCI) untuk mengkuantifikasi ketidakpastian numerik.</p>
 
   <details>
-  <summary><h3>A. Mekanisme pengantar finite element di perangkat lunak (sama seperti FEA langkah demi langkah</h3></summary>
+  <summary><h3>A. Membedakan Verifikasi Kode, Verifikasi Solusi, dan Validasi</h3></summary>
 
   <p><strong>Brief:</strong></p>
 
   <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan pengantar finite element di perangkat lunak (sama seperti FEA secara tepat dalam rangkaian pertanyaan terbuka seputar pengantar finite element di perangkat lunak (sama seperti FEA. Tujuan ini terukur dari langkah tertulis yang lengkap pada soal setara mengenai pengantar finite element di perangkat lunak (sama seperti FEA — bukan dari jawaban akhir yang ditebak tanpa alasan.</p>
+  <p>Mendefinisikan ketiga konsep kunci V&V secara tepat sesuai terminologi standar ASME V&V 20-2009.</p>
 
   <h4>Poin bahasan</h4>
   <ul>
-    <li>Pokok mekanisme pengantar finite element di perangkat lunak (sama seperti FEA langkah demi langkah dalam pertanyaan terbuka seputar pengantar finite element di perangkat lunak (sama seperti FEA</li>
-    <li>Kerangka: Fourier: q = -k A dT/dx pada konduksi tunak; dimensi hitung terkait: LMTD lawan metode NTU-effectiveness pada penukar kalor</li>
-    <li>Fokus bahasan: penerapannya pada contoh dalam bab yang sama</li>
+    <li>Verifikasi Kode: memastikan kode menyelesaikan persamaan matematis tanpa bug (dibandingkan terhadap solusi analitik atau MMS). Sumber: ASME V&amp;V 20-2009.</li>
+    <li>Verifikasi Solusi: mengestimasi ketidakpastian numerik (galat diskretisasi dan iterasi) pada kasus aplikasi tertentu. Sumber: ASME V&amp;V 20-2009.</li>
+    <li>Validasi: memastikan seberapa akurat model matematis merepresentasikan realitas fisis eksperimen. Sumber: ASME V&amp;V 20-2009.</li>
   </ul>
 
   <h4>Definisi &amp; notasi</h4>
-  <p>Pengertian pokok yang dikunci di subbab ini ialah pengantar finite element di perangkat lunak (sama seperti FEA, dibaca persis dalam pakem kelompok Perpindahan Kalor dan Massa: Nusselt Nu = h L/k; Nu = 1 berarti konduksi murni. Unsur istilah yang menyusunnya (pengantar finite element di perangkat lunak (sama seperti FEA) diurai lebih dulu, sebab kekeliruan pada pertanyaan terbuka seputar pengantar finite element di perangkat lunak (sama seperti FEA umumnya berawal dari istilah yang tertukar. Setiap lambang diperkenalkan bersama nama besaran dan satuannya, lalu dipertahankan maknanya sampai bab berakhir.</p>
+  <p>Pertanyaan kunci — Verifikasi: <em>Are we solving the equations right?</em> Validasi: <em>Are we solving the right equations?</em></p>
 
   <h4>Rumus &amp; prosedur</h4>
-  <p>Rumus tumpuan subbab ini adalah pakem kelompok berikut: sirip memperluas luas; efisiensinya di bawah 100%. Hubungan itu dipakai hanya setelah syarat pada data terpenuhi, bukan dihafal lepas dari konteks pengantar finite element di perangkat lunak (sama seperti FEA.</p>
   <ul>
-    <li>Catat besaran yang diketahui dan yang ditanyakan pada pengantar finite element di perangkat lunak (sama seperti FEA, lengkap dengan satuan dan tandanya.</li>
-    <li>Tentukan kaidah dari pakem di atas yang syaratnya cocok dengan data; bila syaratnya tidak terpenuhi, kembali ke definisi pada label sebelumnya.</li>
-    <li>Ganti nilai ke dalam rumus selangkah demi selangkah — satu baris untuk satu operasi — supaya titik kekeliruan mudah dilacak.</li>
-    <li>Periksa hasil dengan taksiran kasar dan dengan memasukkannya kembali ke hubungan awal; hasil baru diterima bila kedua pemeriksaan itu lolos.</li>
+    <li>Urutan kerja wajib: Verifikasi Kode $\to$ Verifikasi Solusi $\to$ Validasi Model terhadap data uji.</li>
   </ul>
 
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh yang dikerjakan sampai tuntas memakai sebuah soal terstruktur tentang pertanyaan terbuka seputar pengantar finite element di perangkat lunak (sama seperti FEA yang memuat pengantar finite element di perangkat lunak (sama seperti FEA: diketahui dan ditanyakan ditulis lebih dulu, pakem Fourier: q = -k A dT/dx pada konduksi tunak diterapkan pada pengantar finite element di perangkat lunak (sama seperti FEA baris demi baris disertai alasan tiap langkah, dan hasil akhirnya ditafsirkan kembali ke bunyi soal — tidak berhenti pada angka.</p>
   <ul>
-    <li>Soal tiruan: kerjakan kembali contoh dengan data pada pengantar finite element di perangkat lunak (sama seperti FEA diganti; selesaikan sebelum membuka pembahasan.</li>
-    <li>Soal ubahan: tukar besaran yang ditanyakan pada pengantar finite element di perangkat lunak (sama seperti FEA, lalu tunjukkan langkah mana yang berubah karenanya.</li>
-    <li>Soal penalaran: periksa pengerjaan teman yang disediakan di subbab ini, temukan baris pertamanya yang keliru, dan perbaiki dengan alasan tertulis.</li>
+    <li>Contoh: mencocokkan kode konduksi 1-D dengan pembangkitan panas (Bab 4B) terhadap solusi parabola eksak merupakan Verifikasi Kode.</li>
+    <li>Latihan: klasifikasikan tiga aktivitas berikut ke dalam verifikasi kode, verifikasi solusi, atau validasi: membandingkan hasil simulasi dengan termokopel, menguji 3 tingkat kerapatan mesh, memeriksa orde konvergensi pada solusi Bessel.</li>
   </ul>
 
   <h4>Batas Cakupan</h4>
-  <p>Ruang lingkup subbab ini ialah pokok judulnya di dalam pertanyaan terbuka seputar pengantar finite element di perangkat lunak (sama seperti FEA. Ruang subbab berikutnya ("Penerapan pengantar finite element di perangkat lunak (sama seperti FEA pada kasus nyata") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
+  <p>Pembahasan fokus pada verifikasi numerik; perancangan eksperimen laboratorium dan ketidakpastian sensor tidak dirinci.</p>
 
   <h4>Keterkaitan</h4>
-  <p>Sebagai subbab pembuka, pengantar finite element di perangkat lunak (sama seperti FEA meletakkan bekal bagi seluruh rangkaian pertanyaan terbuka seputar pengantar finite element di perangkat lunak (sama seperti FEA. Ke depan, hasilnya diteruskan ke "Penerapan pengantar finite element di perangkat lunak (sama seperti FEA pada kasus nyata", yang memakai pokok ini sebagai langkah awal pengerjaannya. Pada peta cabang Konversi Energi dan Termofluida, pokok ini bertumpu pada pakem faktor pengotoran menurunkan kinerja penukar kalor berjalan dan menjadi prasyarat membaca pakem lain dalam bab yang sama.</p>
+  <p>Menjadi payung penjaminan mutu bagi seluruh perhitungan numerik di Bab 1–15.</p>
 
   <h4>Kesalahan umum</h4>
-  <p>Kekeliruan yang paling sering muncul pada pengantar finite element di perangkat lunak (sama seperti FEA ialah melompat ke hitungan sebelum memeriksa syarat kaidah yang dipakai (sirip memperluas luas; efisiensinya di bawah 100%); hasilnya tampak rapi padahal tidak berlaku. Subbab ini menandai titik periksa syarat itu secara eksplisit dan menampilkan satu pengerjaan keliru yang lalu diperbaiki baris demi baris.</p>
+  <ul>
+    <li>Mengklaim simulasi telah tervalidasi padahal hanya membandingkan dua hasil perangkat lunak tanpa data fisis.</li>
+  </ul>
 
   </details>
 
   <details>
-  <summary><h3>B. Penerapan pengantar finite element di perangkat lunak (sama seperti FEA pada kasus nyata</h3></summary>
+  <summary><h3>B. Protokol Tolok Ukur Analitik dan Pengujian Kode</h3></summary>
 
   <p><strong>Brief:</strong></p>
 
   <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan pengantar finite element di perangkat lunak (sama seperti FEA secara tepat dalam rangkaian pertanyaan terbuka seputar pengantar finite element di perangkat lunak (sama seperti FEA. Keberhasilan subbab ini tampak ketika pembaca mengerjakan ulang pokok pengantar finite element di perangkat lunak (sama seperti FEA tanpa membuka contoh dan mampu menyebutkan syarat yang membuat pengerjaannya sah.</p>
+  <p>Merancang paket uji (<em>benchmark suite</em>) berurutan dari kasus sederhana hingga kompleks untuk menemukan kesalahan pemrograman sejak dini.</p>
 
   <h4>Poin bahasan</h4>
   <ul>
-    <li>Pokok penerapan pengantar finite element di perangkat lunak (sama seperti FEA pada kasus nyata dalam pertanyaan terbuka seputar pengantar finite element di perangkat lunak (sama seperti FEA</li>
-    <li>Kerangka: faktor pengotoran menurunkan kinerja penukar kalor berjalan; kerangka kerja terkait: radiasi mengikuti Stefan-Boltzmann epsilon sigma A T^4</li>
-    <li>Fokus bahasan: penerapannya pada contoh dalam bab yang sama</li>
+    <li>Uji 1 (solusi konstan/isotermal): semua batas bernilai $T_0$ harus menghasilkan $T=T_0$ hingga presisi mesin. Sumber: Patankar (1980), Bab 7.</li>
+    <li>Uji 2 (solusi linear 1-D) dan Uji 3 (solusi parabola dengan $\dot{q}$): mengonfirmasi suku sumber dan indeks batas. Sumber: Özişik et al. (2017), Bab 2.</li>
+    <li>Uji 4 (pemisahan variabel 2-D Laplace atau silinder logaritmik) dan Uji 5 (konservasi energi global). Sumber: Bergman et al. (2018), Bab 4.</li>
   </ul>
 
   <h4>Definisi &amp; notasi</h4>
-  <p>Definisi kerja yang dipakai sejak subbab ini: pengantar finite element di perangkat lunak (sama seperti FEA dipahami mengikuti pakem kelompok Perpindahan Kalor dan Massa — Nusselt Nu = h L/k; Nu = 1 berarti konduksi murni. Pembaca dikenalkan pada kosakata pokoknya — pengantar finite element di perangkat lunak (sama seperti FEA — beserta notasi penulisannya sebelum masuk ke pengerjaan. Bila satu lambang muncul dalam dua konteks di pertanyaan terbuka seputar pengantar finite element di perangkat lunak (sama seperti FEA, perbedaannya ditandai secara eksplisit agar tidak terbawa keliru ke subbab berikutnya.</p>
+  <p>Galat norma maksimum $L_\infty = \max_{i,j}|T_{\mathrm{num}}-T_{\mathrm{eksak}}|$ dan galat norma $L_2 = \sqrt{\frac{1}{N}\sum(T_{\mathrm{num}}-T_{\mathrm{eksak}})^2}$.</p>
 
   <h4>Rumus &amp; prosedur</h4>
-  <p>Prosedur pada pengantar finite element di perangkat lunak (sama seperti FEA bertumpu pada pakem kelompok ini: korelasi Dittus-Boelter untuk aliran turbulen dalam pipa. Setiap pemakaiannya ditulis sebagai urutan langkah yang dapat diperiksa ulang oleh pembaca lain.</p>
   <ul>
-    <li>Tulis ulang soal pengantar finite element di perangkat lunak (sama seperti FEA dengan kalimat sendiri: apa datanya, apa yang dicari.</li>
-    <li>Periksa syarat berlakunya pakem pada data tersebut dan tuliskan alasan pemilihan kaidahnya di tepi pengerjaan.</li>
-    <li>Kerjakan substitusi tahap demi tahap tanpa melompat baris, jaga konsistensi satuan dan tanda pada setiap baris.</li>
-    <li>Tutup dengan uji balik: cocokkan hasil terhadap taksiran awal dan terhadap bunyi pertanyaan semula.</li>
+    <li>Target uji solusi konstan (presisi <em>float64</em>): $L_\infty \lt 10^{-12}\ \mathrm{K}$.</li>
   </ul>
 
   <h4>Contoh &amp; latihan</h4>
-  <p>Satu contoh penuh membuka subbab ini: dari situasi pertanyaan terbuka seputar pengantar finite element di perangkat lunak (sama seperti FEA diambil kasus yang memuat pengantar finite element di perangkat lunak (sama seperti FEA, lalu pengantar finite element di perangkat lunak (sama seperti FEA dikerjakan mengikuti pakem LMTD lawan metode NTU-effectiveness pada penukar kalor sampai diperoleh hasil yang ditafsirkan maknanya dalam situasi tersebut.</p>
   <ul>
-    <li>Latihan meniru: selesaikan kasus sejajar dengan mengganti data pengantar finite element di perangkat lunak (sama seperti FEA dari contoh, tanpa mengubah urutan langkahnya.</li>
-    <li>Latihan mengubah: susun ulang kasusnya sehingga pengantar finite element di perangkat lunak (sama seperti FEA harus dimulai dari besaran yang berbeda, dan jelaskan penyesuaian langkahnya.</li>
-    <li>Latihan menilai: bandingkan dua pengerjaan yang sama-sama sampai ke jawaban; tentukan mana yang alasannya sah dan tulis dasar penilaiannya.</li>
+    <li>Contoh: bila kode konduksi 1-D dengan $\dot{q}=10^6\ \mathrm{W/m^3}$ (Bab 4B) tidak menghasilkan $T_{\mathrm{tengah}} = 162{,}5000^\circ\mathrm{C}$ dengan galat mendekati nol, segera periksa tanda ruas kanan atau pembagi $\Delta x^2$.</li>
+    <li>Latihan: tambahkan pengujian simetri cermin (membalik batas kiri dan kanan harus menghasilkan profil cermin yang identik).</li>
   </ul>
 
   <h4>Batas Cakupan</h4>
-  <p>Subbab ini hanya membahas pokok pada judulnya dalam pertanyaan terbuka seputar pengantar finite element di perangkat lunak (sama seperti FEA. Ruang subbab sebelumnya ("Mekanisme pengantar finite element di perangkat lunak (sama seperti FEA langkah demi langkah") dan subbab berikutnya ("Sejarah singkat pemahaman tentang pengantar finite element di perangkat lunak (sama seperti FEA") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
+  <p>Tidak membahas <em>Method of Manufactured Solutions</em> (MMS) simbolik multivariat secara mendalam.</p>
 
   <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Mekanisme pengantar finite element di perangkat lunak (sama seperti FEA langkah demi langkah" sebagai bekal masuk; tanpa bekal itu, pengantar finite element di perangkat lunak (sama seperti FEA kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Sejarah singkat pemahaman tentang pengantar finite element di perangkat lunak (sama seperti FEA", yang memakai pokok ini sebagai langkah awal pengerjaannya. Dalam susunan cabang Konversi Energi dan Termofluida, subbab ini menempati simpul yang menghubungkan pertanyaan terbuka seputar pengantar finite element di perangkat lunak (sama seperti FEA dengan pakem radiasi mengikuti Stefan-Boltzmann epsilon sigma A T^4; menguasainya membuat pakem-pakem tetangga dalam bab ini terbaca sebagai satu kesatuan.</p>
+  <p>Menyediakan mekanisme pengendalian mutu bagi skrip mandiri maupun simulasi perangkat lunak.</p>
 
   <h4>Kesalahan umum</h4>
-  <p>Pada pengantar finite element di perangkat lunak (sama seperti FEA, kekeliruan khas pembaca adalah tertukar antara pengantar finite element di perangkat lunak (sama seperti FEA dan pokok tetangga dalam bab yang sama, serta lalai menuliskan satuan atau tanda pada hasil antara. Karena itu subbab ini meletakkan dua pengerjaan berdampingan — yang keliru dan yang benar — dan meminta pembaca menemukan baris pertama yang menyimpang sebelum membaca perbaikannya.</p>
+  <ul>
+    <li>Langsung mensimulasikan geometri multi-material rumit tanpa lulus uji konstan dan uji 1-D terlebih dahulu.</li>
+  </ul>
 
   </details>
 
   <details>
-  <summary><h3>C. Sejarah singkat pemahaman tentang pengantar finite element di perangkat lunak (sama seperti FEA</h3></summary>
+  <summary><h3>C. Ekstrapolasi Richardson dan Grid Convergence Index (GCI)</h3></summary>
 
   <p><strong>Brief:</strong></p>
 
   <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan pengantar finite element di perangkat lunak (sama seperti FEA secara tepat dalam rangkaian pertanyaan terbuka seputar pengantar finite element di perangkat lunak (sama seperti FEA. Keberhasilan subbab ini tampak ketika pembaca mengerjakan ulang pokok pengantar finite element di perangkat lunak (sama seperti FEA tanpa membuka contoh dan mampu menyebutkan syarat yang membuat pengerjaannya sah.</p>
+  <p>Menghitung orde konvergensi teramati $p_{\mathrm{obs}}$, nilai ekstrapolasi Richardson $f_{\mathrm{ext}}$, dan ketidakpastian diskretisasi $\mathrm{GCI}_{\mathrm{fine}}$ dari tiga tingkat grid.</p>
 
   <h4>Poin bahasan</h4>
   <ul>
-    <li>Pokok sejarah singkat pemahaman tentang pengantar finite element di perangkat lunak (sama seperti FEA dalam pertanyaan terbuka seputar pengantar finite element di perangkat lunak (sama seperti FEA</li>
-    <li>Kerangka: LMTD lawan metode NTU-effectiveness pada penukar kalor; dimensi hitung terkait: korelasi Dittus-Boelter untuk aliran turbulen dalam pipa</li>
-    <li>Fokus bahasan: batas penggunaannya di luar konteks bab ini</li>
+    <li>Prosedur standar tiga grid berurutan (halus $f_1$, sedang $f_2$, kasar $f_3$) dengan rasio penghalusan seragam $r \ge 1{,}3$. Sumber: ASME V&amp;V 20-2009.</li>
+    <li>Faktor keamanan $F_s = 1{,}25$ untuk perbandingan tiga grid dan $F_s = 3{,}0$ bila hanya dua grid. Sumber: ASME V&amp;V 20-2009.</li>
   </ul>
 
   <h4>Definisi &amp; notasi</h4>
-  <p>Definisi kerja yang dipakai sejak subbab ini: pengantar finite element di perangkat lunak (sama seperti FEA dipahami mengikuti pakem kelompok Perpindahan Kalor dan Massa — sirip memperluas luas; efisiensinya di bawah 100%. Pembaca dikenalkan pada kosakata pokoknya — pengantar finite element di perangkat lunak (sama seperti FEA — beserta notasi penulisannya sebelum masuk ke pengerjaan. Bila satu lambang muncul dalam dua konteks di pertanyaan terbuka seputar pengantar finite element di perangkat lunak (sama seperti FEA, perbedaannya ditandai secara eksplisit agar tidak terbawa keliru ke subbab berikutnya.</p>
+  <p>$f_1$ solusi grid halus, $f_2$ sedang, $f_3$ kasar; $\varepsilon_{21} = f_2 - f_1$; $\varepsilon_{32} = f_3 - f_2$; $r = h_2/h_1 = h_3/h_2$.</p>
 
   <h4>Rumus &amp; prosedur</h4>
-  <p>Prosedur pada pengantar finite element di perangkat lunak (sama seperti FEA bertumpu pada pakem kelompok ini: korelasi Dittus-Boelter untuk aliran turbulen dalam pipa. Setiap pemakaiannya ditulis sebagai urutan langkah yang dapat diperiksa ulang oleh pembaca lain.</p>
   <ul>
-    <li>Tulis ulang soal pengantar finite element di perangkat lunak (sama seperti FEA dengan kalimat sendiri: apa datanya, apa yang dicari.</li>
-    <li>Periksa syarat berlakunya pakem pada data tersebut dan tuliskan alasan pemilihan kaidahnya di tepi pengerjaan.</li>
-    <li>Kerjakan substitusi tahap demi tahap tanpa melompat baris, jaga konsistensi satuan dan tanda pada setiap baris.</li>
-    <li>Tutup dengan uji balik: cocokkan hasil terhadap taksiran awal dan terhadap bunyi pertanyaan semula.</li>
+    <li>Orde konvergensi teramati: $p_{\mathrm{obs}} = \frac{\ln|\varepsilon_{32}/\varepsilon_{21}|}{\ln r}$.</li>
+    <li>Ekstrapolasi Richardson: $f_{\mathrm{ext}} = f_1 + \frac{f_1 - f_2}{r^{p_{\mathrm{obs}}} - 1}$.</li>
+    <li>Galat relatif hampiran dan GCI halus: $e_a^{21} = \left|\frac{f_1 - f_2}{f_1}\right|$, $\mathrm{GCI}_{\mathrm{fine}}^{21} = \frac{F_s\,e_a^{21}}{r^{p_{\mathrm{obs}}} - 1}$.</li>
   </ul>
 
   <h4>Contoh &amp; latihan</h4>
-  <p>Satu contoh penuh membuka subbab ini: dari situasi pertanyaan terbuka seputar pengantar finite element di perangkat lunak (sama seperti FEA diambil kasus yang memuat pengantar finite element di perangkat lunak (sama seperti FEA, lalu pengantar finite element di perangkat lunak (sama seperti FEA dikerjakan mengikuti pakem LMTD lawan metode NTU-effectiveness pada penukar kalor sampai diperoleh hasil yang ditafsirkan maknanya dalam situasi tersebut.</p>
   <ul>
-    <li>Latihan meniru: selesaikan kasus sejajar dengan mengganti data pengantar finite element di perangkat lunak (sama seperti FEA dari contoh, tanpa mengubah urutan langkahnya.</li>
-    <li>Latihan mengubah: susun ulang kasusnya sehingga pengantar finite element di perangkat lunak (sama seperti FEA harus dimulai dari besaran yang berbeda, dan jelaskan penyesuaian langkahnya.</li>
-    <li>Latihan menilai: bandingkan dua pengerjaan yang sama-sama sampai ke jawaban; tentukan mana yang alasannya sah dan tulis dasar penilaiannya.</li>
+    <li>Contoh terverifikasi (ASME V&amp;V 20-2009): dengan rasio $r = 2{,}0$ pada kuantitas titik tengah ($f_1 = 64{,}980^\circ\mathrm{C}$, $f_2 = 64{,}920^\circ\mathrm{C}$, $f_3 = 64{,}680^\circ\mathrm{C}$), diperoleh $\varepsilon_{21} = -0{,}060$, $\varepsilon_{32} = -0{,}240$, $p_{\mathrm{obs}} = 2{,}0000$, $f_{\mathrm{ext}} = 65{,}0000^\circ\mathrm{C}$, $e_a^{21} = 0{,}0923\%$, dan $\mathrm{GCI}_{\mathrm{fine}} = 0{,}0385\%$.</li>
+    <li>Latihan: hitung ulang $\mathrm{GCI}_{\mathrm{fine}}$ jika faktor keamanan dinaikkan ke $F_s = 3{,}0$ karena hanya memiliki dua grid.</li>
   </ul>
 
   <h4>Batas Cakupan</h4>
-  <p>Subbab ini hanya membahas pokok pada judulnya dalam pertanyaan terbuka seputar pengantar finite element di perangkat lunak (sama seperti FEA. Ruang subbab sebelumnya ("Penerapan pengantar finite element di perangkat lunak (sama seperti FEA pada kasus nyata") dan subbab berikutnya ("Perbandingan dengan pendekatan lain dalam pengantar finite element di perangkat lunak (sama seperti FEA") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
+  <p>Rumus orde tertutup berlaku bila rasio penghalusan seragam $r_{21} = r_{32} = r$ dan solusi berada di rentang asimtotik monoton.</p>
 
   <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Penerapan pengantar finite element di perangkat lunak (sama seperti FEA pada kasus nyata" sebagai bekal masuk; tanpa bekal itu, pengantar finite element di perangkat lunak (sama seperti FEA kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Perbandingan dengan pendekatan lain dalam pengantar finite element di perangkat lunak (sama seperti FEA", yang memakai pokok ini sebagai langkah awal pengerjaannya. Dalam susunan cabang Konversi Energi dan Termofluida, subbab ini menempati simpul yang menghubungkan pertanyaan terbuka seputar pengantar finite element di perangkat lunak (sama seperti FEA dengan pakem Nusselt Nu = h L/k; Nu = 1 berarti konduksi murni; menguasainya membuat pakem-pakem tetangga dalam bab ini terbaca sebagai satu kesatuan.</p>
+  <p>Kuantifikasi formal dari studi independensi grid yang diperkenalkan sejak Bab 1B dan Bab 12F.</p>
+
+  <h4>Kesalahan umum</h4>
+  <ul>
+    <li>Menerapkan GCI ketika $\varepsilon_{32}/\varepsilon_{21} \lt 0$ (konvergensi osilatif) tanpa menyelidiki penyebab ketidakmonotonan.</li>
+    <li>Menganggap selisih $f_1 - f_2$ kecil saja sudah cukup tanpa memperhitungkan faktor pembagi $r^p - 1$ (yang bisa besar bila $r$ terlalu dekat $1$).</li>
+  </ul>
 
   </details>
 
   <details>
-  <summary><h3>D. Perbandingan dengan pendekatan lain dalam pengantar finite element di perangkat lunak (sama seperti FEA</h3></summary>
+  <summary><h3>D. Pemeriksaan Neraca Energi Global sebagai Uji Kewajaran</h3></summary>
 
   <p><strong>Brief:</strong></p>
 
   <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan pengantar finite element di perangkat lunak (sama seperti FEA secara tepat dalam rangkaian pertanyaan terbuka seputar pengantar finite element di perangkat lunak (sama seperti FEA. Pembaca dinyatakan tuntas bila sanggup memeriksa kewajaran hasil pengantar finite element di perangkat lunak (sama seperti FEA dan menunjukkan letak kekeliruan pada pengerjaan yang sengaja dibuat menyimpang.</p>
+  <p>Memeriksa hukum pertama termodinamika pada domain simulasi sebagai pengujian cepat yang independen dari solusi analitik.</p>
 
   <h4>Poin bahasan</h4>
   <ul>
-    <li>Pokok perbandingan dengan pendekatan lain dalam pengantar finite element di perangkat lunak (sama seperti FEA dalam pertanyaan terbuka seputar pengantar finite element di perangkat lunak (sama seperti FEA</li>
-    <li>Kerangka: Fourier: q = -k A dT/dx pada konduksi tunak; dimensi hitung terkait: radiasi mengikuti Stefan-Boltzmann epsilon sigma A T^4</li>
-    <li>Fokus bahasan: penerapannya pada contoh dalam bab yang sama</li>
+    <li>Pada kondisi tunak, total kalor masuk ditambah pembangkitan internal wajib tepat sama dengan total kalor keluar. Sumber: Patankar (1980), Bab 7.</li>
+    <li>Pada kondisi transien, integral fluks batas sepanjang waktu wajib sama dengan perubahan energi internal tersimpan. Sumber: Bergman et al. (2018), Bab 5.</li>
   </ul>
 
   <h4>Definisi &amp; notasi</h4>
-  <p>Pengertian pokok yang dikunci di subbab ini ialah pengantar finite element di perangkat lunak (sama seperti FEA, dibaca persis dalam pakem kelompok Perpindahan Kalor dan Massa: Nusselt Nu = h L/k; Nu = 1 berarti konduksi murni. Istilah penyusunnya — pengantar finite element di perangkat lunak (sama seperti FEA — didefinisikan satu per satu sebelum dipakai, dan istilah yang mirip tetapi berlainan makna ditegaskan batasnya terhadap pokok tetangga di dalam pertanyaan terbuka seputar pengantar finite element di perangkat lunak (sama seperti FEA. Notasi serta singkatan ditulis lengkap saat pertama kali muncul (nama besaran, simbol, dan satuannya bila ada), kemudian dipakai secara konsisten sampai akhir bab; lambang yang sama tidak dibiarkan bergeser arti antar subbab.</p>
+  <p>Ketidakseimbangan energi relatif $\epsilon_{\mathrm{energi}} = \frac{|Q_{\mathrm{masuk}} + Q_{\mathrm{gen}} - Q_{\mathrm{keluar}}|}{\max(|Q_{\mathrm{masuk}}|, |Q_{\mathrm{gen}}|, |Q_{\mathrm{keluar}}|) } \times 100\%$.</p>
 
   <h4>Rumus &amp; prosedur</h4>
-  <p>Rumus tumpuan subbab ini adalah pakem kelompok berikut: faktor pengotoran menurunkan kinerja penukar kalor berjalan. Hubungan itu dipakai hanya setelah syarat pada data terpenuhi, bukan dihafal lepas dari konteks pengantar finite element di perangkat lunak (sama seperti FEA.</p>
   <ul>
-    <li>Catat besaran yang diketahui dan yang ditanyakan pada pengantar finite element di perangkat lunak (sama seperti FEA, lengkap dengan satuan dan tandanya.</li>
-    <li>Tentukan kaidah dari pakem di atas yang syaratnya cocok dengan data; bila syaratnya tidak terpenuhi, kembali ke definisi pada label sebelumnya.</li>
-    <li>Ganti nilai ke dalam rumus selangkah demi selangkah — satu baris untuk satu operasi — supaya titik kekeliruan mudah dilacak.</li>
-    <li>Periksa hasil dengan taksiran kasar dan dengan memasukkannya kembali ke hubungan awal; hasil baru diterima bila kedua pemeriksaan itu lolos.</li>
+    <li>Kriteria penerimaan praktis: $\epsilon_{\mathrm{energi}} \lt 1\%$ untuk hasil FEM/FDM rekayasa awal dan $\lt 0{,}01\%$ untuk kode FVM terkonvergensi penuh.</li>
   </ul>
 
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh yang dikerjakan sampai tuntas memakai sebuah soal terstruktur tentang pertanyaan terbuka seputar pengantar finite element di perangkat lunak (sama seperti FEA yang memuat pengantar finite element di perangkat lunak (sama seperti FEA: diketahui dan ditanyakan ditulis lebih dulu, pakem LMTD lawan metode NTU-effectiveness pada penukar kalor diterapkan pada pengantar finite element di perangkat lunak (sama seperti FEA baris demi baris disertai alasan tiap langkah, dan hasil akhirnya ditafsirkan kembali ke bunyi soal — tidak berhenti pada angka.</p>
   <ul>
-    <li>Soal tiruan: kerjakan kembali contoh dengan data pada pengantar finite element di perangkat lunak (sama seperti FEA diganti; selesaikan sebelum membuka pembahasan.</li>
-    <li>Soal ubahan: tukar besaran yang ditanyakan pada pengantar finite element di perangkat lunak (sama seperti FEA, lalu tunjukkan langkah mana yang berubah karenanya.</li>
-    <li>Soal penalaran: periksa pengerjaan teman yang disediakan di subbab ini, temukan baris pertamanya yang keliru, dan perbaiki dengan alasan tertulis.</li>
+    <li>Contoh: menghitung $Q_{\mathrm{masuk}}$ dan $Q_{\mathrm{keluar}}$ dari empat sisi pelat 2-D setelah iterasi Gauss-Seidel selesai; bila selisih masih $8\%$, kemungkinan iterasi berhenti terlalu cepat atau salah rumus node sudut.</li>
+    <li>Latihan: buat fungsi Python pasca-proses yang otomatis mencetak tabel neraca energi per sisi batas.</li>
   </ul>
 
   <h4>Batas Cakupan</h4>
-  <p>Ruang lingkup subbab ini ialah pokok judulnya di dalam pertanyaan terbuka seputar pengantar finite element di perangkat lunak (sama seperti FEA. Ruang subbab sebelumnya ("Sejarah singkat pemahaman tentang pengantar finite element di perangkat lunak (sama seperti FEA") dan subbab berikutnya ("Sintesis sementara mengenai pengantar finite element di perangkat lunak (sama seperti FEA") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
+  <p>Bila neraca energi nol, masih mungkin terjadi salah sifat material ($k$); uji ini merupakan syarat perlu bukan syarat cukup.</p>
 
   <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Sejarah singkat pemahaman tentang pengantar finite element di perangkat lunak (sama seperti FEA" sebagai bekal masuk; tanpa bekal itu, pengantar finite element di perangkat lunak (sama seperti FEA kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Sintesis sementara mengenai pengantar finite element di perangkat lunak (sama seperti FEA", yang memakai pokok ini sebagai langkah awal pengerjaannya. Pada peta cabang Konversi Energi dan Termofluida, pokok ini bertumpu pada pakem sirip memperluas luas; efisiensinya di bawah 100% dan menjadi prasyarat membaca pakem lain dalam bab yang sama.</p>
+  <p>Melengkapi evaluasi fluks Bab 4E dan FVM Bab 9E.</p>
+
+  <h4>Kesalahan umum</h4>
+  <ul>
+    <li>Melewatkan pengecekan neraca energi karena terlalu percaya pada hasil solver iteratif.</li>
+  </ul>
 
   </details>
 
   <details>
-  <summary><h3>E. Sintesis sementara mengenai pengantar finite element di perangkat lunak (sama seperti FEA</h3></summary>
+  <summary><h3>E. Pelaporan Hasil Numerik yang Transparan dan Dapat Direproduksi</h3></summary>
 
   <p><strong>Brief:</strong></p>
 
   <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan pengantar finite element di perangkat lunak (sama seperti FEA secara tepat dalam rangkaian pertanyaan terbuka seputar pengantar finite element di perangkat lunak (sama seperti FEA. Tujuan ini terukur dari langkah tertulis yang lengkap pada soal setara mengenai pengantar finite element di perangkat lunak (sama seperti FEA — bukan dari jawaban akhir yang ditebak tanpa alasan.</p>
+  <p>Menyusun tabel metadata verifikasi ringkas agar setiap hasil simulasi dapat diaudit, ditinjau sejawat, dan direproduksi ulang.</p>
 
   <h4>Poin bahasan</h4>
   <ul>
-    <li>Pokok sintesis sementara mengenai pengantar finite element di perangkat lunak (sama seperti FEA dalam pertanyaan terbuka seputar pengantar finite element di perangkat lunak (sama seperti FEA</li>
-    <li>Kerangka: LMTD lawan metode NTU-effectiveness pada penukar kalor; kerangka kerja terkait: faktor pengotoran menurunkan kinerja penukar kalor berjalan</li>
-    <li>Fokus bahasan: kesalahan tafsir yang paling sering muncul pada pokok ini</li>
+    <li>Komponen laporan minimum: geometri, asumsi penyederhanaan, sifat material + sumbernya, jenis BC, ukuran grid/elemen, kriteria berhenti iterasi, neraca energi, dan nilai GCI. Sumber: ASME V&amp;V 20-2009.</li>
+    <li>Pencantuman angka signifikan yang selaras dengan tingkat ketidakpastian GCI (hindari melaporkan $64{,}9817293^\circ\mathrm{C}$ ketika ketidakpastian $\pm 0{,}5^\circ\mathrm{C}$). Sumber: ASME V&amp;V 20-2009.</li>
   </ul>
 
   <h4>Definisi &amp; notasi</h4>
-  <p>Pengertian pokok yang dikunci di subbab ini ialah pengantar finite element di perangkat lunak (sama seperti FEA, dibaca persis dalam pakem kelompok Perpindahan Kalor dan Massa: faktor pengotoran menurunkan kinerja penukar kalor berjalan. Istilah penyusunnya — pengantar finite element di perangkat lunak (sama seperti FEA — didefinisikan satu per satu sebelum dipakai, dan istilah yang mirip tetapi berlainan makna ditegaskan batasnya terhadap pokok tetangga di dalam pertanyaan terbuka seputar pengantar finite element di perangkat lunak (sama seperti FEA. Notasi serta singkatan ditulis lengkap saat pertama kali muncul (nama besaran, simbol, dan satuannya bila ada), kemudian dipakai secara konsisten sampai akhir bab; lambang yang sama tidak dibiarkan bergeser arti antar subbab.</p>
+  <p>Pelaporan ketidakpastian numerik: $f_1 \pm U_{\mathrm{num}}$ dengan $U_{\mathrm{num}} = \mathrm{GCI}_{\mathrm{fine}} \cdot |f_1|$.</p>
 
   <h4>Rumus &amp; prosedur</h4>
-  <p>Rumus tumpuan subbab ini adalah pakem kelompok berikut: Fourier: q = -k A dT/dx pada konduksi tunak. Hubungan itu dipakai hanya setelah syarat pada data terpenuhi, bukan dihafal lepas dari konteks pengantar finite element di perangkat lunak (sama seperti FEA.</p>
   <ul>
-    <li>Catat besaran yang diketahui dan yang ditanyakan pada pengantar finite element di perangkat lunak (sama seperti FEA, lengkap dengan satuan dan tandanya.</li>
-    <li>Tentukan kaidah dari pakem di atas yang syaratnya cocok dengan data; bila syaratnya tidak terpenuhi, kembali ke definisi pada label sebelumnya.</li>
-    <li>Ganti nilai ke dalam rumus selangkah demi selangkah — satu baris untuk satu operasi — supaya titik kekeliruan mudah dilacak.</li>
-    <li>Periksa hasil dengan taksiran kasar dan dengan memasukkannya kembali ke hubungan awal; hasil baru diterima bila kedua pemeriksaan itu lolos.</li>
+    <li>Contoh pelaporan tepat: untuk $f_1 = 64{,}980^\circ\mathrm{C}$ dan $\mathrm{GCI}_{\mathrm{fine}} = 0{,}0385\%$, $U_{\mathrm{num}} = \pm 0{,}025^\circ\mathrm{C}$, sehingga suhu node tengah dilaporkan sebagai $64{,}98 \pm 0{,}03^\circ\mathrm{C}$.</li>
   </ul>
 
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh yang dikerjakan sampai tuntas memakai sebuah soal terstruktur tentang pertanyaan terbuka seputar pengantar finite element di perangkat lunak (sama seperti FEA yang memuat pengantar finite element di perangkat lunak (sama seperti FEA: diketahui dan ditanyakan ditulis lebih dulu, pakem LMTD lawan metode NTU-effectiveness pada penukar kalor diterapkan pada pengantar finite element di perangkat lunak (sama seperti FEA baris demi baris disertai alasan tiap langkah, dan hasil akhirnya ditafsirkan kembali ke bunyi soal — tidak berhenti pada angka.</p>
   <ul>
-    <li>Soal tiruan: kerjakan kembali contoh dengan data pada pengantar finite element di perangkat lunak (sama seperti FEA diganti; selesaikan sebelum membuka pembahasan.</li>
-    <li>Soal ubahan: tukar besaran yang ditanyakan pada pengantar finite element di perangkat lunak (sama seperti FEA, lalu tunjukkan langkah mana yang berubah karenanya.</li>
-    <li>Soal penalaran: periksa pengerjaan teman yang disediakan di subbab ini, temukan baris pertamanya yang keliru, dan perbaiki dengan alasan tertulis.</li>
+    <li>Contoh: merangkum semua informasi verifikasi kode dan simulasi sudut isolasi Bab 14 ke dalam satu lembar dokumentasi teknik.</li>
+    <li>Latihan: audit sebuah laporan simulasi singkat dan tandai informasi verifikasi yang hilang.</li>
   </ul>
 
   <h4>Batas Cakupan</h4>
-  <p>Ruang lingkup subbab ini ialah pokok judulnya di dalam pertanyaan terbuka seputar pengantar finite element di perangkat lunak (sama seperti FEA. Ruang subbab sebelumnya ("Perbandingan dengan pendekatan lain dalam pengantar finite element di perangkat lunak (sama seperti FEA") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
+  <p>Fokus pada dokumentasi teknis internal tim rekayasa.</p>
 
   <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Perbandingan dengan pendekatan lain dalam pengantar finite element di perangkat lunak (sama seperti FEA" sebagai bekal masuk; tanpa bekal itu, pengantar finite element di perangkat lunak (sama seperti FEA kehilangan titik berangkatnya. Sebagai subbab penutup bab, pokok ini merangkum bekal pertanyaan terbuka seputar pengantar finite element di perangkat lunak (sama seperti FEA untuk dipakai pada bab berikutnya, "Keterkaitan konvergensi dan stabilitas dengan bahasan lain di buku ini". Pada peta cabang Konversi Energi dan Termofluida, pokok ini bertumpu pada pakem radiasi mengikuti Stefan-Boltzmann epsilon sigma A T^4 dan menjadi prasyarat membaca pakem lain dalam bab yang sama.</p>
+  <p>Menjadi penutup disiplin V&V sebelum membahas studi galat (Bab 17) dan batas perangkat lunak (Bab 18).</p>
+
+  <h4>Kesalahan umum</h4>
+  <ul>
+    <li>Menyajikan angka suhu dengan 6 angka di belakang koma tanpa menyertakan ketidakpastian grid ataupun toleransi iterasi.</li>
+  </ul>
 
   </details>
 
 </details>
 
 <details>
-<summary><h2>Bab 17: Keterkaitan konvergensi dan stabilitas dengan bahasan lain di buku ini</h2></summary>
+<summary><h2>Bab 17: Diagnosis Kesalahan dan Anomali dalam Simulasi Konduksi</h2></summary>
 
-<p><em>Konteks bab:</em> Bab ini merupakan satu rangkaian bahasan dalam buku "Angka untuk Panas: Metode Numerik Konduksi Pengantar" (Bidang Teknik Mesin, cabang Konversi Energi dan Termofluida, kelompok Perpindahan Kalor dan Massa). Isi bab bergerak melalui mekanisme konvergensi dan stabilitas langkah demi langkah; Penerapan konvergensi dan stabilitas pada kasus nyata; Salah tafsir yang lazim mengenai konvergensi dan stabilitas; Pertanyaan terbuka terkait konvergensi dan stabilitas. Uraian lengkapnya mengikuti Batas Cakupan buku yang tertulis pada awal berkas, dengan keterkaitan konvergensi dan stabilitas dengan bahasan lain di buku ini sebagai benang merah bahasannya.</p>
+<p><strong>Catatan:</strong> Bab ini bertindak sebagai buku panduan pemecahan masalah (troubleshooting) untuk mendeteksi akar penyebab divergensi, osilasi, hasil tak fisis, atau salah fluks pada program maupun perangkat lunak.</p>
 
   <details>
-  <summary><h3>A. Mekanisme konvergensi dan stabilitas langkah demi langkah</h3></summary>
+  <summary><h3>A. Gejala Divergensi (NaN / Inf) dan Solusi Cepat</h3></summary>
 
   <p><strong>Brief:</strong></p>
 
   <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan konvergensi dan stabilitas secara tepat dalam rangkaian keterkaitan konvergensi dan stabilitas dengan bahasan lain di buku ini. Tujuan ini terukur dari langkah tertulis yang lengkap pada soal setara mengenai konvergensi — bukan dari jawaban akhir yang ditebak tanpa alasan.</p>
+  <p>Mengidentifikasi akar penyebab munculnya nilai `NaN` atau `Inf` dalam skrip numerik dan menerapkan langkah perbaikan sistematis.</p>
 
   <h4>Poin bahasan</h4>
   <ul>
-    <li>Pokok mekanisme konvergensi dalam keterkaitan konvergensi dan stabilitas dengan bahasan lain di buku ini</li>
-    <li>Pokok stabilitas langkah demi langkah pada subbab ini</li>
-    <li>Kerangka: korelasi Dittus-Boelter untuk aliran turbulen dalam pipa; dimensi hitung terkait: sirip memperluas luas; efisiensinya di bawah 100%</li>
-    <li>Fokus bahasan: butir yang diteruskan dari pokok ini ke subbab berikutnya</li>
+    <li>Penyebab umum transien eksplisit: pelanggaran batas kestabilan $\mathrm{Fo}$ (termasuk di node konveksi/sudut). Sumber: Bergman et al. (2018), Bab 5.</li>
+    <li>Penyebab umum tunak iteratif: tanda koefisien salah (merusak dominasi diagonal), pembagian nol di $r=0$, atau $\omega \ge 2$ pada SOR. Sumber: Özişik et al. (2017), Bab 5.</li>
   </ul>
 
   <h4>Definisi &amp; notasi</h4>
-  <p>Subbab ini membuka dengan menegaskan arti konvergensi dan stabilitas sebagaimana dirumuskan pakem kelompok Perpindahan Kalor dan Massa: Fourier: q = -k A dT/dx pada konduksi tunak. Pembaca dikenalkan pada kosakata pokoknya — konvergensi; stabilitas — beserta notasi penulisannya sebelum masuk ke pengerjaan. Bila satu lambang muncul dalam dua konteks di keterkaitan konvergensi dan stabilitas dengan bahasan lain di buku ini, perbedaannya ditandai secara eksplisit agar tidak terbawa keliru ke subbab berikutnya.</p>
+  <p>Divergensi terdeteksi saat $\|T^{(k)}\|_\infty$ tumbuh eksponensial atau muncul `NaN`/`Inf`.</p>
 
   <h4>Rumus &amp; prosedur</h4>
-  <p>Kaidah hitung yang mengatur konvergensi dan stabilitas diringkas oleh pakem kelompok berikut: korelasi Dittus-Boelter untuk aliran turbulen dalam pipa. Subbab ini menurunkan kaidah itu dari definisi, lalu memakainya dalam prosedur baku berikut.</p>
   <ul>
-    <li>Berangkat dari definisi konvergensi dan stabilitas pada label sebelumnya, tuliskan hubungan yang menghubungkan besaran diketahui dengan yang ditanyakan.</li>
-    <li>Susun data ke bentuk yang diminta kaidah (samakan satuan, rapikan tanda, kelompokkan suku sejenis bila ada).</li>
-    <li>Jalankan prosedur baris demi baris; di setiap pergantian baris, sebutkan kaidah yang dipakai agar pengerjaan dapat diaudit.</li>
-    <li>Nilai hasil dengan dua cara: taksiran kewajaran dan pengerjaan balik dari jawaban menuju data awal.</li>
+    <li>Daftar periksa 4 langkah: (1) cetak nilai $\mathrm{Fo}$ dan $\mathrm{Bi}_m$ semua node; (2) periksa pembagi nol ($r=0$, $\Delta x=0$); (3) periksa tanda diagonal utama; (4) turunkan $\omega$ ke $0{,}8$ atau $\Delta t$ separuh.</li>
   </ul>
 
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh terpandu pada subbab ini menuntaskan satu kasus konvergensi dari awal sampai akhir: rumusan soal, penerapan pakem LMTD lawan metode NTU-effectiveness pada penukar kalor pada konvergensi dan stabilitas, sampai penafsiran hasil — setiap baris hitungan diberi keterangan kaidah yang sedang dipakai.</p>
   <ul>
-    <li>Kerjakan soal dengan pola contoh tetapi data konvergensi yang baru; kunci hanya memuat hasil akhir, jadi langkah harus ditulis lengkap.</li>
-    <li>Buat satu soal setara tentang konvergensi dan stabilitas dari konteks bab ini, tukarkan dengan pembaca lain, dan nilai pengerjaannya memakai daftar periksa subbab ini.</li>
-    <li>Tutup subbab dengan satu soal campuran yang memadukan subbab ini dengan subbab sebelumnya dalam bab yang sama.</li>
+    <li>Contoh: melacak penyebab ledakan suhu pada langkah ke-12 simulasi transien pelat baja berkonveksi kuat yang ternyata memiliki $\mathrm{Fo} = 0{,}49$ melebihi batas batas konveksi $0{,}4737$.</li>
+    <li>Latihan: simulasikan sengaja kesalahan $\omega = 2{,}05$ pada SOR dan amati profil pertumbuhan galat.</li>
   </ul>
 
   <h4>Batas Cakupan</h4>
-  <p>Di sini keterkaitan konvergensi dan stabilitas dengan bahasan lain di buku ini dibatasi pada pokok judul subbab ini saja. Ruang subbab berikutnya ("Penerapan konvergensi dan stabilitas pada kasus nyata") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
+  <p>Fokus pada debugging skrip Python/MATLAB konduksi pengantar.</p>
 
   <h4>Keterkaitan</h4>
-  <p>Sebagai subbab pembuka, konvergensi dan stabilitas meletakkan bekal bagi seluruh rangkaian keterkaitan konvergensi dan stabilitas dengan bahasan lain di buku ini. Ke depan, hasilnya diteruskan ke "Penerapan konvergensi dan stabilitas pada kasus nyata", yang memakai pokok ini sebagai langkah awal pengerjaannya. Kedudukan subbab ini pada cabang Konversi Energi dan Termofluida ditopang oleh pakem radiasi mengikuti Stefan-Boltzmann epsilon sigma A T^4; dari simpul itulah jalur belajar diteruskan ke pokok lain yang memakai hasil konvergensi dan stabilitas sebagai bahan mentahnya.</p>
+  <p>Menggunakan kriteria kestabilan dari Bab 6, 7, 8, 10, dan 12.</p>
 
   <h4>Kesalahan umum</h4>
-  <p>Notasi pada konvergensi dan stabilitas rawan disalahbaca ketika lambang yang sama dipakai untuk dua makna berbeda saat konteksnya bergeser di dalam keterkaitan konvergensi dan stabilitas dengan bahasan lain di buku ini. Subbab ini menegaskan kembali arti tiap lambang saat pertama muncul, menekankan pakem korelasi Dittus-Boelter untuk aliran turbulen dalam pipa, dan menutup dengan daftar kekeliruan tulis yang wajib dihindari pembaca.</p>
+  <ul>
+    <li>Langsung menyalahkan ketidakcukupan memori komputer saat penyebab sebenarnya adalah satu kesalahan tanda di node batas.</li>
+  </ul>
 
   </details>
 
   <details>
-  <summary><h3>B. Penerapan konvergensi dan stabilitas pada kasus nyata</h3></summary>
+  <summary><h3>B. Osilasi Non-Fisis dan Pelanggaran Prinsip Maksimum</h3></summary>
 
   <p><strong>Brief:</strong></p>
 
   <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan konvergensi dan stabilitas secara tepat dalam rangkaian keterkaitan konvergensi dan stabilitas dengan bahasan lain di buku ini. Keberhasilan subbab ini tampak ketika pembaca mengerjakan ulang pokok konvergensi tanpa membuka contoh dan mampu menyebutkan syarat yang membuat pengerjaannya sah.</p>
+  <p>Mendeteksi kapan medan temperatur menunjukkan puncak/lembah palsu (<em>overshoot/undershoot</em>) di luar rentang suhu batas.</p>
 
   <h4>Poin bahasan</h4>
   <ul>
-    <li>Pokok penerapan konvergensi dalam keterkaitan konvergensi dan stabilitas dengan bahasan lain di buku ini</li>
-    <li>Pokok stabilitas pada kasus nyata pada subbab ini</li>
-    <li>Kerangka: LMTD lawan metode NTU-effectiveness pada penukar kalor; kerangka kerja terkait: radiasi mengikuti Stefan-Boltzmann epsilon sigma A T^4</li>
-    <li>Fokus bahasan: butir yang diteruskan dari pokok ini ke subbab berikutnya</li>
+    <li>Prinsip maksimum untuk Laplace tanpa pembangkitan panas: temperatur interior tidak boleh melebihi $T_{\max}$ batas maupun turun di bawah $T_{\min}$ batas. Sumber: Özişik et al. (2017), Bab 5.</li>
+    <li>Penyebab transien: langkah waktu Crank-Nicolson terlalu besar ($\mathrm{Fo} \gt 0{,}5$) saat lonjakan batas awal. Sumber: Özişik et al. (2017), Bab 4.</li>
   </ul>
 
   <h4>Definisi &amp; notasi</h4>
-  <p>Subbab ini membuka dengan menegaskan arti konvergensi dan stabilitas sebagaimana dirumuskan pakem kelompok Perpindahan Kalor dan Massa: LMTD lawan metode NTU-effectiveness pada penukar kalor. Pembaca dikenalkan pada kosakata pokoknya — konvergensi; stabilitas — beserta notasi penulisannya sebelum masuk ke pengerjaan. Bila satu lambang muncul dalam dua konteks di keterkaitan konvergensi dan stabilitas dengan bahasan lain di buku ini, perbedaannya ditandai secara eksplisit agar tidak terbawa keliru ke subbab berikutnya.</p>
+  <p><em>Undershoot</em>: $T_{\mathrm{num}} \lt \min(T_{\mathrm{batas}}, T_{\mathrm{awal}})$ tanpa adanya pendinginan internal negatif.</p>
 
   <h4>Rumus &amp; prosedur</h4>
-  <p>Kaidah hitung yang mengatur konvergensi dan stabilitas diringkas oleh pakem kelompok berikut: sirip memperluas luas; efisiensinya di bawah 100%. Subbab ini menurunkan kaidah itu dari definisi, lalu memakainya dalam prosedur baku berikut.</p>
   <ul>
-    <li>Berangkat dari definisi konvergensi dan stabilitas pada label sebelumnya, tuliskan hubungan yang menghubungkan besaran diketahui dengan yang ditanyakan.</li>
-    <li>Susun data ke bentuk yang diminta kaidah (samakan satuan, rapikan tanda, kelompokkan suku sejenis bila ada).</li>
-    <li>Jalankan prosedur baris demi baris; di setiap pergantian baris, sebutkan kaidah yang dipakai agar pengerjaan dapat diaudit.</li>
-    <li>Nilai hasil dengan dua cara: taksiran kewajaran dan pengerjaan balik dari jawaban menuju data awal.</li>
+    <li>Pengujian cepat: jalankan `assert T.min() >= T_batas_min - 1e-9` dan `assert T.max() \lt = T_batas_max + 1e-9` untuk kasus tanpa sumber kalor.</li>
   </ul>
 
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh terpandu pada subbab ini menuntaskan satu kasus konvergensi dari awal sampai akhir: rumusan soal, penerapan pakem korelasi Dittus-Boelter untuk aliran turbulen dalam pipa pada konvergensi dan stabilitas, sampai penafsiran hasil — setiap baris hitungan diberi keterangan kaidah yang sedang dipakai.</p>
   <ul>
-    <li>Kerjakan soal dengan pola contoh tetapi data konvergensi yang baru; kunci hanya memuat hasil akhir, jadi langkah harus ditulis lengkap.</li>
-    <li>Buat satu soal setara tentang konvergensi dan stabilitas dari konteks bab ini, tukarkan dengan pembaca lain, dan nilai pengerjaannya memakai daftar periksa subbab ini.</li>
-    <li>Tutup subbab dengan satu soal campuran yang memadukan subbab ini dengan subbab sebelumnya dalam bab yang sama.</li>
+    <li>Contoh: dinding $100^\circ\mathrm{C}$ dicelup ke fluida $20^\circ\mathrm{C}$ namun node ke-2 sempat terbaca $18{,}4^\circ\mathrm{C}$ pada langkah pertama Crank-Nicolson dengan $\mathrm{Fo}=4$ — perbaiki dengan memperkecil $\Delta t$ atau 2 langkah awal BTCS.</li>
+    <li>Latihan: jelaskan mengapa kemunculan suhu negatif palsu saat radiasi aktif bisa langsung membunuh solver dengan `NaN`.</li>
   </ul>
 
   <h4>Batas Cakupan</h4>
-  <p>Subbab ini hanya membahas pokok pada judulnya dalam keterkaitan konvergensi dan stabilitas dengan bahasan lain di buku ini. Ruang subbab sebelumnya ("Mekanisme konvergensi dan stabilitas langkah demi langkah") dan subbab berikutnya ("Salah tafsir yang lazim mengenai konvergensi dan stabilitas") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
+  <p>Bila terdapat pembangkitan panas ($\dot{q} \gt 0$), maksimum memang boleh berada di interior.</p>
 
   <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Mekanisme konvergensi dan stabilitas langkah demi langkah" sebagai bekal masuk; tanpa bekal itu, konvergensi dan stabilitas kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Salah tafsir yang lazim mengenai konvergensi dan stabilitas", yang memakai pokok ini sebagai langkah awal pengerjaannya. Kedudukan subbab ini pada cabang Konversi Energi dan Termofluida ditopang oleh pakem Nusselt Nu = h L/k; Nu = 1 berarti konduksi murni; dari simpul itulah jalur belajar diteruskan ke pokok lain yang memakai hasil konvergensi dan stabilitas sebagai bahan mentahnya.</p>
+  <p>Menghubungkan analisis faktor amplifikasi Bab 12C ke gejala praktis.</p>
 
   <h4>Kesalahan umum</h4>
-  <p>Notasi pada konvergensi dan stabilitas rawan disalahbaca ketika lambang yang sama dipakai untuk dua makna berbeda saat konteksnya bergeser di dalam keterkaitan konvergensi dan stabilitas dengan bahasan lain di buku ini. Subbab ini menegaskan kembali arti tiap lambang saat pertama muncul, menekankan pakem sirip memperluas luas; efisiensinya di bawah 100%, dan menutup dengan daftar kekeliruan tulis yang wajib dihindari pembaca.</p>
+  <ul>
+    <li>Memotong nilai suhu ekstrem menggunakan `np.clip` secara paksa untuk menyembunyikan masalah diskretisasi.</li>
+  </ul>
 
   </details>
 
   <details>
-  <summary><h3>C. Salah tafsir yang lazim mengenai konvergensi dan stabilitas</h3></summary>
+  <summary><h3>C. Galat Akibat Konduktivitas Rata-Rata Aritmetika di Antarmuka</h3></summary>
 
   <p><strong>Brief:</strong></p>
 
   <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan konvergensi dan stabilitas secara tepat dalam rangkaian keterkaitan konvergensi dan stabilitas dengan bahasan lain di buku ini. Pembaca dinyatakan tuntas bila sanggup memeriksa kewajaran hasil konvergensi dan menunjukkan letak kekeliruan pada pengerjaan yang sengaja dibuat menyimpang.</p>
+  <p>Mendiagnosis lompatan suhu tak masuk akal pada dinding komposit dua lapis akibat salah perataan sifat material.</p>
 
   <h4>Poin bahasan</h4>
   <ul>
-    <li>Pokok salah tafsir yang lazim mengenai konvergensi dalam keterkaitan konvergensi dan stabilitas dengan bahasan lain di buku ini</li>
-    <li>Pokok stabilitas pada subbab ini</li>
-    <li>Kerangka: Fourier: q = -k A dT/dx pada konduksi tunak; kerangka kerja terkait: faktor pengotoran menurunkan kinerja penukar kalor berjalan</li>
-    <li>Fokus bahasan: penerapannya pada contoh dalam bab yang sama</li>
+    <li>Pada dinding baja–isolasi, profil temperatur seharusnya hampir datar di baja dan turun curam di isolasi. Sumber: Patankar (1980), Bab 4.</li>
+    <li>Bila penurunan suhu di sisi isolasi tampak terlalu landai dan rugi panas melambung jauh di atas hitung tangan, periksa rumus $k_e$ antarmuka. Sumber: Patankar (1980), Bab 4.</li>
   </ul>
 
   <h4>Definisi &amp; notasi</h4>
-  <p>Definisi kerja yang dipakai sejak subbab ini: konvergensi dan stabilitas dipahami mengikuti pakem kelompok Perpindahan Kalor dan Massa — Nusselt Nu = h L/k; Nu = 1 berarti konduksi murni. Pembaca dikenalkan pada kosakata pokoknya — konvergensi; stabilitas — beserta notasi penulisannya sebelum masuk ke pengerjaan. Bila satu lambang muncul dalam dua konteks di keterkaitan konvergensi dan stabilitas dengan bahasan lain di buku ini, perbedaannya ditandai secara eksplisit agar tidak terbawa keliru ke subbab berikutnya.</p>
+  <p>Rasio kontras konduktivitas $\gamma = k_{\mathrm{tinggi}} / k_{\mathrm{rendah}}$ (baja/isolasi $\approx 1125$).</p>
 
   <h4>Rumus &amp; prosedur</h4>
-  <p>Prosedur pada konvergensi dan stabilitas bertumpu pada pakem kelompok ini: faktor pengotoran menurunkan kinerja penukar kalor berjalan. Setiap pemakaiannya ditulis sebagai urutan langkah yang dapat diperiksa ulang oleh pembaca lain.</p>
   <ul>
-    <li>Tulis ulang soal konvergensi dan stabilitas dengan kalimat sendiri: apa datanya, apa yang dicari.</li>
-    <li>Periksa syarat berlakunya pakem pada data tersebut dan tuliskan alasan pemilihan kaidahnya di tepi pengerjaan.</li>
-    <li>Kerjakan substitusi tahap demi tahap tanpa melompat baris, jaga konsistensi satuan dan tanda pada setiap baris.</li>
-    <li>Tutup dengan uji balik: cocokkan hasil terhadap taksiran awal dan terhadap bunyi pertanyaan semula.</li>
+    <li>Perbandingan ekstrem: aritmetika memberi $k_e \approx k_{\mathrm{tinggi}}/2$, sedangkan harmonik memberi $k_e \approx 2 k_{\mathrm{rendah}}$ (berbeda ratusan kali!).</li>
   </ul>
 
   <h4>Contoh &amp; latihan</h4>
-  <p>Satu contoh penuh membuka subbab ini: dari situasi keterkaitan konvergensi dan stabilitas dengan bahasan lain di buku ini diambil kasus yang memuat konvergensi, lalu konvergensi dan stabilitas dikerjakan mengikuti pakem LMTD lawan metode NTU-effectiveness pada penukar kalor sampai diperoleh hasil yang ditafsirkan maknanya dalam situasi tersebut.</p>
   <ul>
-    <li>Latihan meniru: selesaikan kasus sejajar dengan mengganti data konvergensi dari contoh, tanpa mengubah urutan langkahnya.</li>
-    <li>Latihan mengubah: susun ulang kasusnya sehingga konvergensi dan stabilitas harus dimulai dari besaran yang berbeda, dan jelaskan penyesuaian langkahnya.</li>
-    <li>Latihan menilai: bandingkan dua pengerjaan yang sama-sama sampai ke jawaban; tentukan mana yang alasannya sah dan tulis dasar penilaiannya.</li>
+    <li>Contoh: menunjukkan bahwa kesalahan rata-rata aritmetika pada antarmuka baja ($45$) dan isolasi ($0{,}04$) menghasilkan kesalahan konduktansi hampir $282\times$ lebih besar dari seharusnya.</li>
+    <li>Latihan: audit potongan kode antarmuka material dan ganti `(k[i]+k[i+1])/2` menjadi rata-rata harmonik.</li>
   </ul>
 
   <h4>Batas Cakupan</h4>
-  <p>Di sini keterkaitan konvergensi dan stabilitas dengan bahasan lain di buku ini dibatasi pada pokok judul subbab ini saja. Ruang subbab sebelumnya ("Penerapan konvergensi dan stabilitas pada kasus nyata") dan subbab berikutnya ("Pertanyaan terbuka terkait konvergensi dan stabilitas") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
+  <p>Fokus pada arah aliran tegak lurus antarmuka (susunan seri).</p>
 
   <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Penerapan konvergensi dan stabilitas pada kasus nyata" sebagai bekal masuk; tanpa bekal itu, konvergensi dan stabilitas kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Pertanyaan terbuka terkait konvergensi dan stabilitas", yang memakai pokok ini sebagai langkah awal pengerjaannya. Dalam susunan cabang Konversi Energi dan Termofluida, subbab ini menempati simpul yang menghubungkan keterkaitan konvergensi dan stabilitas dengan bahasan lain di buku ini dengan pakem radiasi mengikuti Stefan-Boltzmann epsilon sigma A T^4; menguasainya membuat pakem-pakem tetangga dalam bab ini terbaca sebagai satu kesatuan.</p>
+  <p>Menguji ulang penerapan Bab 3C dan Bab 9A.</p>
 
   <h4>Kesalahan umum</h4>
-  <p>Pada konvergensi dan stabilitas, kekeliruan khas pembaca adalah tertukar antara konvergensi dan stabilitas, serta lalai menuliskan satuan atau tanda pada hasil antara. Karena itu subbab ini meletakkan dua pengerjaan berdampingan — yang keliru dan yang benar — dan meminta pembaca menemukan baris pertama yang menyimpang sebelum membaca perbaikannya.</p>
+  <ul>
+    <li>Menganggap rata-rata aritmetika cukup dekat ketika dua material memiliki beda konduktivitas lebih dari faktor $5$.</li>
+  </ul>
 
   </details>
 
   <details>
-  <summary><h3>D. Pertanyaan terbuka terkait konvergensi dan stabilitas</h3></summary>
+  <summary><h3>D. Perangkap Satuan, Tanda, dan Pemrograman Indeks</h3></summary>
 
   <p><strong>Brief:</strong></p>
 
   <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan konvergensi dan stabilitas secara tepat dalam rangkaian keterkaitan konvergensi dan stabilitas dengan bahasan lain di buku ini. Keberhasilan subbab ini tampak ketika pembaca mengerjakan ulang pokok konvergensi tanpa membuka contoh dan mampu menyebutkan syarat yang membuat pengerjaannya sah.</p>
+  <p>Mengenali empat kesalahan implementasi klasik paling sering muncul dalam kode numerik perpindahan kalor buatan sendiri.</p>
 
   <h4>Poin bahasan</h4>
   <ul>
-    <li>Pokok pertanyaan terbuka terkait konvergensi dalam keterkaitan konvergensi dan stabilitas dengan bahasan lain di buku ini</li>
-    <li>Pokok stabilitas pada subbab ini</li>
-    <li>Kerangka: Nusselt Nu = h L/k; Nu = 1 berarti konduksi murni; dimensi hitung terkait: LMTD lawan metode NTU-effectiveness pada penukar kalor</li>
-    <li>Fokus bahasan: kesalahan tafsir yang paling sering muncul pada pokok ini</li>
+    <li>Kesalahan satuan: $\mathrm{mm}$ vs $\mathrm{m}$, $\mathrm{kW}$ vs $\mathrm{W}$, dan Celsius vs Kelvin pada radiasi. Sumber: Bergman et al. (2018), Bab 1.</li>
+    <li>Kesalahan indeks: <em>off-by-one error</em>, tertukar baris-kolom $(i,j)$ vs $(j,i)$, atau referensi larik yang sama (<em>aliasing</em> `T_new = T_old` tanpa `.copy()`). Sumber: Patankar (1980), Bab 7.</li>
   </ul>
 
   <h4>Definisi &amp; notasi</h4>
-  <p>Subbab ini membuka dengan menegaskan arti konvergensi dan stabilitas sebagaimana dirumuskan pakem kelompok Perpindahan Kalor dan Massa: Nusselt Nu = h L/k; Nu = 1 berarti konduksi murni. Pembaca dikenalkan pada kosakata pokoknya — konvergensi; stabilitas — beserta notasi penulisannya sebelum masuk ke pengerjaan. Bila satu lambang muncul dalam dua konteks di keterkaitan konvergensi dan stabilitas dengan bahasan lain di buku ini, perbedaannya ditandai secara eksplisit agar tidak terbawa keliru ke subbab berikutnya.</p>
+  <p><em>Aliasing</em> di Python: penugasan `T_new = T_old` hanya menyalin pointer memori, bukan nilai elemen larik.</p>
 
   <h4>Rumus &amp; prosedur</h4>
-  <p>Kaidah hitung yang mengatur konvergensi dan stabilitas diringkas oleh pakem kelompok berikut: faktor pengotoran menurunkan kinerja penukar kalor berjalan. Subbab ini menurunkan kaidah itu dari definisi, lalu memakainya dalam prosedur baku berikut.</p>
   <ul>
-    <li>Berangkat dari definisi konvergensi dan stabilitas pada label sebelumnya, tuliskan hubungan yang menghubungkan besaran diketahui dengan yang ditanyakan.</li>
-    <li>Susun data ke bentuk yang diminta kaidah (samakan satuan, rapikan tanda, kelompokkan suku sejenis bila ada).</li>
-    <li>Jalankan prosedur baris demi baris; di setiap pergantian baris, sebutkan kaidah yang dipakai agar pengerjaan dapat diaudit.</li>
-    <li>Nilai hasil dengan dua cara: taksiran kewajaran dan pengerjaan balik dari jawaban menuju data awal.</li>
+    <li>Praktik pencegahan: selalu gunakan `.copy()` pada larik waktu baru, sertakan komentar satuan SI pada setiap variabel fisika, dan buat unit test dimensi.</li>
   </ul>
 
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh terpandu pada subbab ini menuntaskan satu kasus konvergensi dari awal sampai akhir: rumusan soal, penerapan pakem radiasi mengikuti Stefan-Boltzmann epsilon sigma A T^4 pada konvergensi dan stabilitas, sampai penafsiran hasil — setiap baris hitungan diberi keterangan kaidah yang sedang dipakai.</p>
   <ul>
-    <li>Kerjakan soal dengan pola contoh tetapi data konvergensi yang baru; kunci hanya memuat hasil akhir, jadi langkah harus ditulis lengkap.</li>
-    <li>Buat satu soal setara tentang konvergensi dan stabilitas dari konteks bab ini, tukarkan dengan pembaca lain, dan nilai pengerjaannya memakai daftar periksa subbab ini.</li>
-    <li>Tutup subbab dengan satu soal campuran yang memadukan subbab ini dengan subbab sebelumnya dalam bab yang sama.</li>
+    <li>Contoh: membandingkan kesalahan fatal `T_new = T_old` yang secara tak sengaja mengubah skema FTCS menjadi Gauss-Seidel semu bergantung arah sapuan.</li>
+    <li>Latihan: periksa cuplikan kode 15 baris yang memuat 3 bug sengaja (satuan $\mathrm{cm}$, tanda konveksi, dan aliasing) dan perbaiki seluruhnya.</li>
   </ul>
 
   <h4>Batas Cakupan</h4>
-  <p>Ruang lingkup subbab ini ialah pokok judulnya di dalam keterkaitan konvergensi dan stabilitas dengan bahasan lain di buku ini. Ruang subbab sebelumnya ("Salah tafsir yang lazim mengenai konvergensi dan stabilitas") dan subbab berikutnya ("Perbandingan dengan pendekatan lain dalam konvergensi dan stabilitas") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
+  <p>Berlaku pada bahasa pemrograman numerik populer (Python/NumPy, MATLAB, Julia).</p>
 
   <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Salah tafsir yang lazim mengenai konvergensi dan stabilitas" sebagai bekal masuk; tanpa bekal itu, konvergensi dan stabilitas kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Perbandingan dengan pendekatan lain dalam konvergensi dan stabilitas", yang memakai pokok ini sebagai langkah awal pengerjaannya. Kedudukan subbab ini pada cabang Konversi Energi dan Termofluida ditopang oleh pakem LMTD lawan metode NTU-effectiveness pada penukar kalor; dari simpul itulah jalur belajar diteruskan ke pokok lain yang memakai hasil konvergensi dan stabilitas sebagai bahan mentahnya.</p>
+  <p>Mengingat standar disiplin Bab 1E.</p>
+
+  <h4>Kesalahan umum</h4>
+  <ul>
+    <li>Menguji kode hanya pada grid persegi simetris di mana bug tertukar indeks `nx` dan `ny` tidak terlihat!</li>
+  </ul>
 
   </details>
 
   <details>
-  <summary><h3>E. Perbandingan dengan pendekatan lain dalam konvergensi dan stabilitas</h3></summary>
+  <summary><h3>E. Tabel Diagnostik Cepat Berdasarkan Gejala</h3></summary>
 
   <p><strong>Brief:</strong></p>
 
   <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan konvergensi dan stabilitas secara tepat dalam rangkaian keterkaitan konvergensi dan stabilitas dengan bahasan lain di buku ini. Pada akhir subbab, pembaca sanggup membedakan konvergensi dari stabilitas dan memilih pendekatan yang tepat untuk masing-masing di dalam keterkaitan konvergensi dan stabilitas dengan bahasan lain di buku ini.</p>
+  <p>Menyusun alur diagnostik cepat untuk memetakan gejala numerik langsung ke dugaan penyebab dan tindakan koreksi.</p>
 
   <h4>Poin bahasan</h4>
   <ul>
-    <li>Pokok perbandingan dengan pendekatan lain dalam konvergensi dalam keterkaitan konvergensi dan stabilitas dengan bahasan lain di buku ini</li>
-    <li>Pokok stabilitas pada subbab ini</li>
-    <li>Kerangka: Fourier: q = -k A dT/dx pada konduksi tunak; dimensi hitung terkait: LMTD lawan metode NTU-effectiveness pada penukar kalor</li>
-    <li>Fokus bahasan: besaran penentu hasil pada pokok ini</li>
+    <li>Sistematika pemetaan: Gejala $\to$ Uji Cepat $\to$ Akar Masalah $\to$ Perbaikan. Sumber: Özişik et al. (2017), Bab 5.</li>
+    <li>Pengujian grid tak persegi ($N_x \ne N_y$) dan sifat tak simetris sengaja mengungkap bug tersembunyi.</li>
   </ul>
 
   <h4>Definisi &amp; notasi</h4>
-  <p>Subbab ini membuka dengan menegaskan arti konvergensi dan stabilitas sebagaimana dirumuskan pakem kelompok Perpindahan Kalor dan Massa: radiasi mengikuti Stefan-Boltzmann epsilon sigma A T^4. Istilah penyusunnya — konvergensi; stabilitas — didefinisikan satu per satu sebelum dipakai, dan istilah yang mirip tetapi berlainan makna ditegaskan batasnya terhadap pokok tetangga di dalam keterkaitan konvergensi dan stabilitas dengan bahasan lain di buku ini. Notasi serta singkatan ditulis lengkap saat pertama kali muncul (nama besaran, simbol, dan satuannya bila ada), kemudian dipakai secara konsisten sampai akhir bab; lambang yang sama tidak dibiarkan bergeser arti antar subbab.</p>
+  <p>Uji stres diagnostik: jalankan kode pada kasus asimetris ($L_x \ne L_y$, $T_{\mathrm{kiri}} \ne T_{\mathrm{kanan}}$).</p>
 
   <h4>Rumus &amp; prosedur</h4>
-  <p>Kaidah hitung yang mengatur konvergensi dan stabilitas diringkas oleh pakem kelompok berikut: sirip memperluas luas; efisiensinya di bawah 100%. Subbab ini menurunkan kaidah itu dari definisi, lalu memakainya dalam prosedur baku berikut.</p>
   <ul>
-    <li>Berangkat dari definisi konvergensi dan stabilitas pada label sebelumnya, tuliskan hubungan yang menghubungkan besaran diketahui dengan yang ditanyakan.</li>
-    <li>Susun data ke bentuk yang diminta kaidah (samakan satuan, rapikan tanda, kelompokkan suku sejenis bila ada).</li>
-    <li>Jalankan prosedur baris demi baris; di setiap pergantian baris, sebutkan kaidah yang dipakai agar pengerjaan dapat diaudit.</li>
-    <li>Nilai hasil dengan dua cara: taksiran kewajaran dan pengerjaan balik dari jawaban menuju data awal.</li>
+    <li>Pola umum: hasil nol semua $\to$ lupa syarat batas; naik tak hingga $\to$ melanggar $\mathrm{Fo}_{\max}$ atau salah tanda; fluks meleset faktor 2 $\to$ lupa faktor setengah sel batas; simetri patah $\to$ bug urutan indeks.</li>
   </ul>
 
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh terpandu pada subbab ini menuntaskan satu kasus konvergensi dari awal sampai akhir: rumusan soal, penerapan pakem korelasi Dittus-Boelter untuk aliran turbulen dalam pipa pada konvergensi dan stabilitas, sampai penafsiran hasil — setiap baris hitungan diberi keterangan kaidah yang sedang dipakai.</p>
   <ul>
-    <li>Kerjakan soal dengan pola contoh tetapi data konvergensi yang baru; kunci hanya memuat hasil akhir, jadi langkah harus ditulis lengkap.</li>
-    <li>Buat satu soal setara tentang konvergensi dan stabilitas dari konteks bab ini, tukarkan dengan pembaca lain, dan nilai pengerjaannya memakai daftar periksa subbab ini.</li>
-    <li>Tutup subbab dengan satu soal campuran yang memadukan subbab ini dengan subbab sebelumnya dalam bab yang sama.</li>
+    <li>Contoh: menggunakan tabel diagnostik untuk memisahkan masalah toleransi iterasi terlalu longgar dari kesalahan perumusan node sudut.</li>
+    <li>Latihan: buat alur diagnostik untuk kasus temperatur tunak yang tidak pernah mencapai kondisi konvergen setelah 50.000 iterasi.</li>
   </ul>
 
   <h4>Batas Cakupan</h4>
-  <p>Ruang lingkup subbab ini ialah pokok judulnya di dalam keterkaitan konvergensi dan stabilitas dengan bahasan lain di buku ini. Ruang subbab sebelumnya ("Pertanyaan terbuka terkait konvergensi dan stabilitas") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
+  <p>Panduan ringkas tingkat pemula–menengah.</p>
 
   <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Pertanyaan terbuka terkait konvergensi dan stabilitas" sebagai bekal masuk; tanpa bekal itu, konvergensi dan stabilitas kehilangan titik berangkatnya. Sebagai subbab penutup bab, pokok ini merangkum bekal keterkaitan konvergensi dan stabilitas dengan bahasan lain di buku ini untuk dipakai pada bab berikutnya, "Parameter penentu dan sensitivitasnya pada konvergensi dan stabilitas". Kedudukan subbab ini pada cabang Konversi Energi dan Termofluida ditopang oleh pakem faktor pengotoran menurunkan kinerja penukar kalor berjalan; dari simpul itulah jalur belajar diteruskan ke pokok lain yang memakai hasil konvergensi dan stabilitas sebagai bahan mentahnya.</p>
+  <p>Melengkapi Bab 16 sebelum bab penutup keterbatasan perangkat lunak (Bab 18).</p>
+
+  <h4>Kesalahan umum</h4>
+  <ul>
+    <li>Mengubah lima parameter sekaligus saat debugging sehingga tidak pernah tahu perubahan mana yang memperbaiki masalah.</li>
+  </ul>
 
   </details>
 
 </details>
 
 <details>
-<summary><h2>Bab 18: Parameter penentu dan sensitivitasnya pada konvergensi dan stabilitas</h2></summary>
+<summary><h2>Bab 18: Keterbatasan Perangkat Lunak dan Etika Keputusan Teknik</h2></summary>
 
-<p><em>Konteks bab:</em> Ruang lingkup bab ini adalah bagian dari buku "Angka untuk Panas: Metode Numerik Konduksi Pengantar" (Bidang Teknik Mesin, cabang Konversi Energi dan Termofluida, kelompok Perpindahan Kalor dan Massa). Isi bab bergerak melalui mekanisme konvergensi dan stabilitas langkah demi langkah; Penerapan konvergensi dan stabilitas pada kasus nyata; Salah tafsir yang lazim mengenai konvergensi dan stabilitas; Pertanyaan terbuka terkait konvergensi dan stabilitas. Uraian lengkapnya mengikuti Batas Cakupan buku yang tertulis pada awal berkas, dengan parameter penentu dan sensitivitasnya pada konvergensi dan stabilitas sebagai benang merah bahasannya.</p>
+<p><strong>Catatan:</strong> Bab penutup ini mengulas secara jujur apa yang tidak dapat diselesaikan oleh solver konduksi murni, kapan harus melompat ke CFD atau pengujian eksperimen, serta etika pelaporan rekayasa.</p>
 
   <details>
-  <summary><h3>A. Mekanisme konvergensi dan stabilitas langkah demi langkah</h3></summary>
+  <summary><h3>A. Batas Fisik Konduksi Murni vs Konveksi dan CFD</h3></summary>
 
   <p><strong>Brief:</strong></p>
 
   <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan konvergensi dan stabilitas secara tepat dalam rangkaian parameter penentu dan sensitivitasnya pada konvergensi dan stabilitas. Pembaca dinyatakan tuntas bila sanggup memeriksa kewajaran hasil konvergensi dan menunjukkan letak kekeliruan pada pengerjaan yang sengaja dibuat menyimpang.</p>
+  <p>Menjelaskan kapan asumsi koefisien konveksi konstan $h$ gagal dan insinyur wajib beralih ke pemodelan aliran fluida terkopel (CFD).</p>
 
   <h4>Poin bahasan</h4>
   <ul>
-    <li>Pokok mekanisme konvergensi dalam parameter penentu dan sensitivitasnya pada konvergensi dan stabilitas</li>
-    <li>Pokok stabilitas langkah demi langkah pada subbab ini</li>
-    <li>Kerangka: Nusselt Nu = h L/k; Nu = 1 berarti konduksi murni; kerangka kerja terkait: LMTD lawan metode NTU-effectiveness pada penukar kalor</li>
-    <li>Fokus bahasan: kesalahan tafsir yang paling sering muncul pada pokok ini</li>
+    <li>Perangkat lunak konduksi mengasumsikan nilai $h$ dan $T_\infty$ pada batas diketahui di muka. Sumber: Bergman et al. (2018), Bab 1.</li>
+    <li>Pada geometri rongga sempit, sirip rapat, atau aliran turbulen kompleks, $h$ berubah drastis terhadap posisi dan hanya dapat ditentukan dari korelasi empiris atau CFD. Sumber: Çengel &amp; Ghajar (2020), Bab 5.</li>
   </ul>
 
   <h4>Definisi &amp; notasi</h4>
-  <p>Pengertian pokok yang dikunci di subbab ini ialah konvergensi dan stabilitas, dibaca persis dalam pakem kelompok Perpindahan Kalor dan Massa: radiasi mengikuti Stefan-Boltzmann epsilon sigma A T^4. Pembaca dikenalkan pada kosakata pokoknya — konvergensi; stabilitas — beserta notasi penulisannya sebelum masuk ke pengerjaan. Bila satu lambang muncul dalam dua konteks di parameter penentu dan sensitivitasnya pada konvergensi dan stabilitas, perbedaannya ditandai secara eksplisit agar tidak terbawa keliru ke subbab berikutnya.</p>
+  <p>Batas disiplin seri: pemodelan CFD dan turbulensi dibahas pada <strong>Buku 12</strong> (cabang Konversi Energi dan Termofluida).</p>
 
   <h4>Rumus &amp; prosedur</h4>
-  <p>Rumus tumpuan subbab ini adalah pakem kelompok berikut: sirip memperluas luas; efisiensinya di bawah 100%. Hubungan itu dipakai hanya setelah syarat pada data terpenuhi, bukan dihafal lepas dari konteks konvergensi dan stabilitas.</p>
   <ul>
-    <li>Catat besaran yang diketahui dan yang ditanyakan pada konvergensi dan stabilitas, lengkap dengan satuan dan tandanya.</li>
-    <li>Tentukan kaidah dari pakem di atas yang syaratnya cocok dengan data; bila syaratnya tidak terpenuhi, kembali ke definisi pada label sebelumnya.</li>
-    <li>Ganti nilai ke dalam rumus selangkah demi selangkah — satu baris untuk satu operasi — supaya titik kekeliruan mudah dilacak.</li>
-    <li>Periksa hasil dengan taksiran kasar dan dengan memasukkannya kembali ke hubungan awal; hasil baru diterima bila kedua pemeriksaan itu lolos.</li>
+    <li>Aturan kepekaan batas: bila perubahan $h$ sebesar $\pm 30\%$ mengubah suhu puncak desain melampaui batas aman, evaluasi $h$ lebih teliti (korelasi lanjutan/CFD/uji fisik) mutlak diperlukan.</li>
   </ul>
 
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh yang dikerjakan sampai tuntas memakai sebuah soal terstruktur tentang parameter penentu dan sensitivitasnya pada konvergensi dan stabilitas yang memuat konvergensi: diketahui dan ditanyakan ditulis lebih dulu, pakem korelasi Dittus-Boelter untuk aliran turbulen dalam pipa diterapkan pada konvergensi dan stabilitas baris demi baris disertai alasan tiap langkah, dan hasil akhirnya ditafsirkan kembali ke bunyi soal — tidak berhenti pada angka.</p>
   <ul>
-    <li>Soal tiruan: kerjakan kembali contoh dengan data pada konvergensi diganti; selesaikan sebelum membuka pembahasan.</li>
-    <li>Soal ubahan: tukar besaran yang ditanyakan pada konvergensi dan stabilitas, lalu tunjukkan langkah mana yang berubah karenanya.</li>
-    <li>Soal penalaran: periksa pengerjaan teman yang disediakan di subbab ini, temukan baris pertamanya yang keliru, dan perbaiki dengan alasan tertulis.</li>
+    <li>Contoh: menganalisis pendinginan kotak elektronik tertutup di mana menebak $h=10\ \mathrm{W/(m^2\cdot K)}$ seragam menghasilkan galat suhu puluhan derajat dibanding simulasi konveksi alami terkopel.</li>
+    <li>Latihan: identifikasi dua kasus nyata di industri yang memerlukan perpindahan dari model konduksi murni ke CHT (<em>Conjugate Heat Transfer</em>).</li>
   </ul>
 
   <h4>Batas Cakupan</h4>
-  <p>Di sini parameter penentu dan sensitivitasnya pada konvergensi dan stabilitas dibatasi pada pokok judul subbab ini saja. Ruang subbab berikutnya ("Penerapan konvergensi dan stabilitas pada kasus nyata") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
+  <p>Tidak membahas perumusan persamaan Navier-Stokes maupun model turbulensi $k$-$\varepsilon$/$k$-$\omega$.</p>
 
   <h4>Keterkaitan</h4>
-  <p>Sebagai subbab pembuka, konvergensi dan stabilitas meletakkan bekal bagi seluruh rangkaian parameter penentu dan sensitivitasnya pada konvergensi dan stabilitas. Ke depan, hasilnya diteruskan ke "Penerapan konvergensi dan stabilitas pada kasus nyata", yang memakai pokok ini sebagai langkah awal pengerjaannya. Pada peta cabang Konversi Energi dan Termofluida, pokok ini bertumpu pada pakem Nusselt Nu = h L/k; Nu = 1 berarti konduksi murni dan menjadi prasyarat membaca pakem lain dalam bab yang sama.</p>
+  <p>Menghubungkan secara jelas batas cakupan buku ini dengan Buku 12 (CFD) dan buku manajemen termal elektronik.</p>
 
   <h4>Kesalahan umum</h4>
-  <p>Kekeliruan yang paling sering muncul pada konvergensi dan stabilitas ialah melompat ke hitungan sebelum memeriksa syarat kaidah yang dipakai (sirip memperluas luas; efisiensinya di bawah 100%); hasilnya tampak rapi padahal tidak berlaku. Subbab ini menandai titik periksa syarat itu secara eksplisit dan menampilkan satu pengerjaan keliru yang lalu diperbaiki baris demi baris.</p>
+  <ul>
+    <li>Memoles mesh konduksi hingga jutaan elemen sementara nilai $h$ yang dimasukkan hanyalah tebakan kasar.</li>
+  </ul>
 
   </details>
 
   <details>
-  <summary><h3>B. Penerapan konvergensi dan stabilitas pada kasus nyata</h3></summary>
+  <summary><h3>B. Ketidakpastian Data Masukan Material dan Kondisi Operasi</h3></summary>
 
   <p><strong>Brief:</strong></p>
 
   <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan konvergensi dan stabilitas secara tepat dalam rangkaian parameter penentu dan sensitivitasnya pada konvergensi dan stabilitas. Tujuan ini terukur dari langkah tertulis yang lengkap pada soal setara mengenai konvergensi — bukan dari jawaban akhir yang ditebak tanpa alasan.</p>
+  <p>Menyadari bahwa ketelitian simulasi numerik tidak pernah melampaui ketelitian data masukan sifat termal dan kondisi batas (<em>garbage in, garbage out</em>).</p>
 
   <h4>Poin bahasan</h4>
   <ul>
-    <li>Pokok penerapan konvergensi dalam parameter penentu dan sensitivitasnya pada konvergensi dan stabilitas</li>
-    <li>Pokok stabilitas pada kasus nyata pada subbab ini</li>
-    <li>Kerangka: LMTD lawan metode NTU-effectiveness pada penukar kalor; kerangka kerja terkait: radiasi mengikuti Stefan-Boltzmann epsilon sigma A T^4</li>
-    <li>Fokus bahasan: batas penggunaannya di luar konteks bab ini</li>
+    <li>Variasi data buku pegangan: nilai $k$ isolasi komersial berubah akibat kepadatan, penuaan, dan penyerapan kelembapan ($\pm 10\text{--}20\%$). Sumber: Bergman et al. (2018), Lampiran A.</li>
+    <li>Ketidakpastian resistansi kontak termal $R''_{t,c}$ bergantung pada tekanan jepit dan kekasaran permukaan. Sumber: Çengel &amp; Ghajar (2020), Bab 3.</li>
   </ul>
 
   <h4>Definisi &amp; notasi</h4>
-  <p>Pengertian pokok yang dikunci di subbab ini ialah konvergensi dan stabilitas, dibaca persis dalam pakem kelompok Perpindahan Kalor dan Massa: faktor pengotoran menurunkan kinerja penukar kalor berjalan. Unsur istilah yang menyusunnya (konvergensi; stabilitas) diurai lebih dulu, sebab kekeliruan pada parameter penentu dan sensitivitasnya pada konvergensi dan stabilitas umumnya berawal dari istilah yang tertukar. Setiap lambang diperkenalkan bersama nama besaran dan satuannya, lalu dipertahankan maknanya sampai bab berakhir.</p>
+  <p>Analisis sensitivitas lokal: $S_p = \frac{\partial T}{\partial p}\cdot \frac{p}{T}$ mengukur seberapa peka keluaran terhadap parameter masukan $p$.</p>
 
   <h4>Rumus &amp; prosedur</h4>
-  <p>Rumus tumpuan subbab ini adalah pakem kelompok berikut: LMTD lawan metode NTU-effectiveness pada penukar kalor. Hubungan itu dipakai hanya setelah syarat pada data terpenuhi, bukan dihafal lepas dari konteks konvergensi dan stabilitas.</p>
   <ul>
-    <li>Catat besaran yang diketahui dan yang ditanyakan pada konvergensi dan stabilitas, lengkap dengan satuan dan tandanya.</li>
-    <li>Tentukan kaidah dari pakem di atas yang syaratnya cocok dengan data; bila syaratnya tidak terpenuhi, kembali ke definisi pada label sebelumnya.</li>
-    <li>Ganti nilai ke dalam rumus selangkah demi selangkah — satu baris untuk satu operasi — supaya titik kekeliruan mudah dilacak.</li>
-    <li>Periksa hasil dengan taksiran kasar dan dengan memasukkannya kembali ke hubungan awal; hasil baru diterima bila kedua pemeriksaan itu lolos.</li>
+    <li>Rentang kasus ekstrem (<em>bounding analysis</em>): jalankan skenario terbaik ($k_{\min}, h_{\max}$) dan terburuk ($k_{\max}, h_{\min}$) untuk mengapit hasil desain.</li>
   </ul>
 
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh yang dikerjakan sampai tuntas memakai sebuah soal terstruktur tentang parameter penentu dan sensitivitasnya pada konvergensi dan stabilitas yang memuat konvergensi: diketahui dan ditanyakan ditulis lebih dulu, pakem radiasi mengikuti Stefan-Boltzmann epsilon sigma A T^4 diterapkan pada konvergensi dan stabilitas baris demi baris disertai alasan tiap langkah, dan hasil akhirnya ditafsirkan kembali ke bunyi soal — tidak berhenti pada angka.</p>
   <ul>
-    <li>Soal tiruan: kerjakan kembali contoh dengan data pada konvergensi diganti; selesaikan sebelum membuka pembahasan.</li>
-    <li>Soal ubahan: tukar besaran yang ditanyakan pada konvergensi dan stabilitas, lalu tunjukkan langkah mana yang berubah karenanya.</li>
-    <li>Soal penalaran: periksa pengerjaan teman yang disediakan di subbab ini, temukan baris pertamanya yang keliru, dan perbaiki dengan alasan tertulis.</li>
+    <li>Contoh: menunjukkan bahwa ketidakpastian GCI numerik sebesar $0{,}04\%$ jauh lebih kecil dibandingkan ketidakpastian suhu lingkungan maupun nilai $h$ ($\sim 15\%$).</li>
+    <li>Latihan: lakukan analisis sensitivitas dua titik ($\pm 20\%$) terhadap konduktivitas isolasi pada studi kasus Bab 14.</li>
   </ul>
 
   <h4>Batas Cakupan</h4>
-  <p>Subbab ini hanya membahas pokok pada judulnya dalam parameter penentu dan sensitivitasnya pada konvergensi dan stabilitas. Ruang subbab sebelumnya ("Mekanisme konvergensi dan stabilitas langkah demi langkah") dan subbab berikutnya ("Salah tafsir yang lazim mengenai konvergensi dan stabilitas") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
+  <p>Tidak membahas simulasi stokastik Monte Carlo penuh.</p>
 
   <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Mekanisme konvergensi dan stabilitas langkah demi langkah" sebagai bekal masuk; tanpa bekal itu, konvergensi dan stabilitas kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Salah tafsir yang lazim mengenai konvergensi dan stabilitas", yang memakai pokok ini sebagai langkah awal pengerjaannya. Pada peta cabang Konversi Energi dan Termofluida, pokok ini bertumpu pada pakem korelasi Dittus-Boelter untuk aliran turbulen dalam pipa dan menjadi prasyarat membaca pakem lain dalam bab yang sama.</p>
+  <p>Menempatkan ketidakpastian numerik Bab 16 dalam proporsi yang tepat terhadap ketidakpastian fisis.</p>
 
   <h4>Kesalahan umum</h4>
-  <p>Kekeliruan yang paling sering muncul pada konvergensi dan stabilitas ialah melompat ke hitungan sebelum memeriksa syarat kaidah yang dipakai (LMTD lawan metode NTU-effectiveness pada penukar kalor); hasilnya tampak rapi padahal tidak berlaku. Subbab ini menandai titik periksa syarat itu secara eksplisit dan menampilkan satu pengerjaan keliru yang lalu diperbaiki baris demi baris.</p>
+  <ul>
+    <li>Menganggap galat simulasi sudah $0\%$ hanya karena $\mathrm{GCI} \lt 0{,}1\%$ padahal resistansi kontak antarmuka diabaikan.</li>
+  </ul>
 
   </details>
 
   <details>
-  <summary><h3>C. Salah tafsir yang lazim mengenai konvergensi dan stabilitas</h3></summary>
+  <summary><h3>C. Fenomena Fisik di Luar Cakupan Model Konduksi Dasar</h3></summary>
 
   <p><strong>Brief:</strong></p>
 
   <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan konvergensi dan stabilitas secara tepat dalam rangkaian parameter penentu dan sensitivitasnya pada konvergensi dan stabilitas. Pembaca dinyatakan tuntas bila sanggup memeriksa kewajaran hasil konvergensi dan menunjukkan letak kekeliruan pada pengerjaan yang sengaja dibuat menyimpang.</p>
+  <p>Mengenali gejala fisis seperti perubahan fasa laten, radiasi dalam media tembus cahaya, dan panas non-Fourier pada pulsa ultrasingkat.</p>
 
   <h4>Poin bahasan</h4>
   <ul>
-    <li>Pokok salah tafsir yang lazim mengenai konvergensi dalam parameter penentu dan sensitivitasnya pada konvergensi dan stabilitas</li>
-    <li>Pokok stabilitas pada subbab ini</li>
-    <li>Kerangka: Nusselt Nu = h L/k; Nu = 1 berarti konduksi murni; dimensi hitung terkait: korelasi Dittus-Boelter untuk aliran turbulen dalam pipa</li>
-    <li>Fokus bahasan: pengertian dan kedudukan pokok ini dalam babnya</li>
+    <li>Perubahan fasa (peleburan/pembekuan logam): membutuhkan formulasi entalpi atau pelacakan batas bergerak Stefan. Sumber: Özişik et al. (2017), Bab 10.</li>
+    <li>Radiasi internal pada kaca/keramik suhu tinggi serta efek non-Fourier pada skala waktu pikodetik/nanodetik. Sumber: Hahn &amp; Özışık (2012), Bab 1.</li>
   </ul>
 
   <h4>Definisi &amp; notasi</h4>
-  <p>Pengertian pokok yang dikunci di subbab ini ialah konvergensi dan stabilitas, dibaca persis dalam pakem kelompok Perpindahan Kalor dan Massa: sirip memperluas luas; efisiensinya di bawah 100%. Pembaca dikenalkan pada kosakata pokoknya — konvergensi; stabilitas — beserta notasi penulisannya sebelum masuk ke pengerjaan. Bila satu lambang muncul dalam dua konteks di parameter penentu dan sensitivitasnya pada konvergensi dan stabilitas, perbedaannya ditandai secara eksplisit agar tidak terbawa keliru ke subbab berikutnya.</p>
+  <p>Batas Fourier klasik: sah pada skala ruang jauh di atas lintasan bebas rata-rata pembawa panas ($\gg \mathrm{nm}$) dan waktu jauh di atas waktu relaksasi termal.</p>
 
   <h4>Rumus &amp; prosedur</h4>
-  <p>Rumus tumpuan subbab ini adalah pakem kelompok berikut: Nusselt Nu = h L/k; Nu = 1 berarti konduksi murni. Hubungan itu dipakai hanya setelah syarat pada data terpenuhi, bukan dihafal lepas dari konteks konvergensi dan stabilitas.</p>
   <ul>
-    <li>Catat besaran yang diketahui dan yang ditanyakan pada konvergensi dan stabilitas, lengkap dengan satuan dan tandanya.</li>
-    <li>Tentukan kaidah dari pakem di atas yang syaratnya cocok dengan data; bila syaratnya tidak terpenuhi, kembali ke definisi pada label sebelumnya.</li>
-    <li>Ganti nilai ke dalam rumus selangkah demi selangkah — satu baris untuk satu operasi — supaya titik kekeliruan mudah dilacak.</li>
-    <li>Periksa hasil dengan taksiran kasar dan dengan memasukkannya kembali ke hubungan awal; hasil baru diterima bila kedua pemeriksaan itu lolos.</li>
+    <li>Jika muncul dataran suhu konstan akibat panas laten (mis. pembekuan air pada $0^\circ\mathrm{C}$), hentikan model $c_p$ konstan dan beralih ke pemodelan perubahan fasa.</li>
   </ul>
 
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh yang dikerjakan sampai tuntas memakai sebuah soal terstruktur tentang parameter penentu dan sensitivitasnya pada konvergensi dan stabilitas yang memuat konvergensi: diketahui dan ditanyakan ditulis lebih dulu, pakem korelasi Dittus-Boelter untuk aliran turbulen dalam pipa diterapkan pada konvergensi dan stabilitas baris demi baris disertai alasan tiap langkah, dan hasil akhirnya ditafsirkan kembali ke bunyi soal — tidak berhenti pada angka.</p>
   <ul>
-    <li>Soal tiruan: kerjakan kembali contoh dengan data pada konvergensi diganti; selesaikan sebelum membuka pembahasan.</li>
-    <li>Soal ubahan: tukar besaran yang ditanyakan pada konvergensi dan stabilitas, lalu tunjukkan langkah mana yang berubah karenanya.</li>
-    <li>Soal penalaran: periksa pengerjaan teman yang disediakan di subbab ini, temukan baris pertamanya yang keliru, dan perbaiki dengan alasan tertulis.</li>
+    <li>Contoh: mengapa simulasi pembekuan beton/air dengan model konduksi linear biasa sangat keliru memprediksi waktu pembekuan inti.</li>
+    <li>Latihan: sebutkan tiga aplikasi rekayasa yang mewajibkan fitur model melampaui buku pengantar ini.</li>
   </ul>
 
   <h4>Batas Cakupan</h4>
-  <p>Di sini parameter penentu dan sensitivitasnya pada konvergensi dan stabilitas dibatasi pada pokok judul subbab ini saja. Ruang subbab sebelumnya ("Penerapan konvergensi dan stabilitas pada kasus nyata") dan subbab berikutnya ("Pertanyaan terbuka terkait konvergensi dan stabilitas") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
+  <p>Hanya mengidentifikasi batas berlakunya model konduksi Fourier pengantar.</p>
 
   <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Penerapan konvergensi dan stabilitas pada kasus nyata" sebagai bekal masuk; tanpa bekal itu, konvergensi dan stabilitas kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Pertanyaan terbuka terkait konvergensi dan stabilitas", yang memakai pokok ini sebagai langkah awal pengerjaannya. Pada peta cabang Konversi Energi dan Termofluida, pokok ini bertumpu pada pakem LMTD lawan metode NTU-effectiveness pada penukar kalor dan menjadi prasyarat membaca pakem lain dalam bab yang sama.</p>
+  <p>Menjaga kejujuran ilmiah dan batas cakupan seri buku.</p>
 
   <h4>Kesalahan umum</h4>
-  <p>Kekeliruan yang paling sering muncul pada konvergensi dan stabilitas ialah melompat ke hitungan sebelum memeriksa syarat kaidah yang dipakai (Nusselt Nu = h L/k; Nu = 1 berarti konduksi murni); hasilnya tampak rapi padahal tidak berlaku. Subbab ini menandai titik periksa syarat itu secara eksplisit dan menampilkan satu pengerjaan keliru yang lalu diperbaiki baris demi baris.</p>
+  <ul>
+    <li>Memakai model konduksi padat sederhana untuk memprediksi titik leleh pada proses pengelasan tanpa memasukkan panas laten maupun aliran kolam cair.</li>
+  </ul>
 
   </details>
 
   <details>
-  <summary><h3>D. Pertanyaan terbuka terkait konvergensi dan stabilitas</h3></summary>
+  <summary><h3>D. Bahaya Kotak Hitam dan Keterbatasan Optimasi Mesh Otomatis</h3></summary>
 
   <p><strong>Brief:</strong></p>
 
   <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan konvergensi dan stabilitas secara tepat dalam rangkaian parameter penentu dan sensitivitasnya pada konvergensi dan stabilitas. Pada akhir subbab, pembaca sanggup membedakan konvergensi dari stabilitas dan memilih pendekatan yang tepat untuk masing-masing di dalam parameter penentu dan sensitivitasnya pada konvergensi dan stabilitas.</p>
+  <p>Menjelaskan mengapa ketergantungan penuh pada otomatisasi perangkat lunak tanpa pemahaman fundamental berisiko memicu kesalahan desain serius.</p>
 
   <h4>Poin bahasan</h4>
   <ul>
-    <li>Pokok pertanyaan terbuka terkait konvergensi dalam parameter penentu dan sensitivitasnya pada konvergensi dan stabilitas</li>
-    <li>Pokok stabilitas pada subbab ini</li>
-    <li>Kerangka: korelasi Dittus-Boelter untuk aliran turbulen dalam pipa; dimensi hitung terkait: LMTD lawan metode NTU-effectiveness pada penukar kalor</li>
-    <li>Fokus bahasan: butir yang diteruskan dari pokok ini ke subbab berikutnya</li>
+    <li>Solver otomatis tetap membutuhkan penilaian insinyur untuk mengecek apakah asumsi dimensi, simetri, batas, dan konvergensi sudah benar. Sumber: ASME V&amp;V 20-2009.</li>
+    <li>Keterbatasan optimasi mesh otomatis: algoritma adaptif sering hanya menghaluskan area sesuai indikator matematis lokal sambil mengabaikan kuantitas desain yang sebenarnya diinginkan insinyur.</li>
   </ul>
 
   <h4>Definisi &amp; notasi</h4>
-  <p>Pengertian pokok yang dikunci di subbab ini ialah konvergensi dan stabilitas, dibaca persis dalam pakem kelompok Perpindahan Kalor dan Massa: radiasi mengikuti Stefan-Boltzmann epsilon sigma A T^4. Pembaca dikenalkan pada kosakata pokoknya — konvergensi; stabilitas — beserta notasi penulisannya sebelum masuk ke pengerjaan. Bila satu lambang muncul dalam dua konteks di parameter penentu dan sensitivitasnya pada konvergensi dan stabilitas, perbedaannya ditandai secara eksplisit agar tidak terbawa keliru ke subbab berikutnya.</p>
+  <p><em>Engineering judgment</em>: kemampuan memvalidasi hasil komputer menggunakan estimasi tangan (<em>order-of-magnitude check</em>) dan intuisi fisis.</p>
 
   <h4>Rumus &amp; prosedur</h4>
-  <p>Rumus tumpuan subbab ini adalah pakem kelompok berikut: faktor pengotoran menurunkan kinerja penukar kalor berjalan. Hubungan itu dipakai hanya setelah syarat pada data terpenuhi, bukan dihafal lepas dari konteks konvergensi dan stabilitas.</p>
   <ul>
-    <li>Catat besaran yang diketahui dan yang ditanyakan pada konvergensi dan stabilitas, lengkap dengan satuan dan tandanya.</li>
-    <li>Tentukan kaidah dari pakem di atas yang syaratnya cocok dengan data; bila syaratnya tidak terpenuhi, kembali ke definisi pada label sebelumnya.</li>
-    <li>Ganti nilai ke dalam rumus selangkah demi selangkah — satu baris untuk satu operasi — supaya titik kekeliruan mudah dilacak.</li>
-    <li>Periksa hasil dengan taksiran kasar dan dengan memasukkannya kembali ke hubungan awal; hasil baru diterima bila kedua pemeriksaan itu lolos.</li>
+    <li>Prinsip emas insinyur komputasi: jangan pernah mempercayai hasil simulasi yang belum Anda perkirakan kisaran jawabannya secara analitik terlebih dahulu.</li>
   </ul>
 
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh yang dikerjakan sampai tuntas memakai sebuah soal terstruktur tentang parameter penentu dan sensitivitasnya pada konvergensi dan stabilitas yang memuat konvergensi: diketahui dan ditanyakan ditulis lebih dulu, pakem Fourier: q = -k A dT/dx pada konduksi tunak diterapkan pada konvergensi dan stabilitas baris demi baris disertai alasan tiap langkah, dan hasil akhirnya ditafsirkan kembali ke bunyi soal — tidak berhenti pada angka.</p>
   <ul>
-    <li>Soal tiruan: kerjakan kembali contoh dengan data pada konvergensi diganti; selesaikan sebelum membuka pembahasan.</li>
-    <li>Soal ubahan: tukar besaran yang ditanyakan pada konvergensi dan stabilitas, lalu tunjukkan langkah mana yang berubah karenanya.</li>
-    <li>Soal penalaran: periksa pengerjaan teman yang disediakan di subbab ini, temukan baris pertamanya yang keliru, dan perbaiki dengan alasan tertulis.</li>
+    <li>Contoh: membandingkan kasus di mana seorang insinyur langsung mendeteksi salah satuan $1000\times$ pada laporan CAE karena fluks panas keluarnya jauh melampaui estimasi 1-D sederhana.</li>
+    <li>Latihan: tuliskan 5 pertanyaan audit kritis yang harus diajukan seorang peninjau sebelum menyetujui hasil simulasi termal tim lain.</li>
   </ul>
 
   <h4>Batas Cakupan</h4>
-  <p>Di sini parameter penentu dan sensitivitasnya pada konvergensi dan stabilitas dibatasi pada pokok judul subbab ini saja. Ruang subbab sebelumnya ("Salah tafsir yang lazim mengenai konvergensi dan stabilitas") dan subbab berikutnya ("Sejarah singkat pemahaman tentang konvergensi dan stabilitas") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
+  <p>Tidak membahas pemrograman algoritma optimasi mesh otomatis maupun kecerdasan buatan surrogat.</p>
 
   <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Salah tafsir yang lazim mengenai konvergensi dan stabilitas" sebagai bekal masuk; tanpa bekal itu, konvergensi dan stabilitas kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Sejarah singkat pemahaman tentang konvergensi dan stabilitas", yang memakai pokok ini sebagai langkah awal pengerjaannya. Pada peta cabang Konversi Energi dan Termofluida, pokok ini bertumpu pada pakem sirip memperluas luas; efisiensinya di bawah 100% dan menjadi prasyarat membaca pakem lain dalam bab yang sama.</p>
+  <p>Merangkum tujuan akhir buku: mencetak pengguna simulasi yang kritis dan paham prinsip dasar.</p>
+
+  <h4>Kesalahan umum</h4>
+  <ul>
+    <li>Menyalin keluaran perangkat lunak langsung ke spesifikasi pabrik tanpa verifikasi silang terhadap model analitik sederhana.</li>
+  </ul>
 
   </details>
 
   <details>
-  <summary><h3>E. Sejarah singkat pemahaman tentang konvergensi dan stabilitas</h3></summary>
+  <summary><h3>E. Peta Lanjut Belajar dan Tanggung Jawab Profesional</h3></summary>
 
   <p><strong>Brief:</strong></p>
 
   <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan konvergensi dan stabilitas secara tepat dalam rangkaian parameter penentu dan sensitivitasnya pada konvergensi dan stabilitas. Pembaca dinyatakan tuntas bila sanggup memeriksa kewajaran hasil konvergensi dan menunjukkan letak kekeliruan pada pengerjaan yang sengaja dibuat menyimpang.</p>
+  <p>Menyusun peta jalan pengembangan kompetensi pembaca ke topik lanjutan serta menegaskan tanggung jawab keselamatan dalam desain termal.</p>
 
   <h4>Poin bahasan</h4>
   <ul>
-    <li>Pokok sejarah singkat pemahaman tentang konvergensi dalam parameter penentu dan sensitivitasnya pada konvergensi dan stabilitas</li>
-    <li>Pokok stabilitas pada subbab ini</li>
-    <li>Kerangka: radiasi mengikuti Stefan-Boltzmann epsilon sigma A T^4; dimensi hitung terkait: korelasi Dittus-Boelter untuk aliran turbulen dalam pipa</li>
-    <li>Fokus bahasan: cara memeriksa kebenaran hasil pada pokok ini</li>
+    <li>Langkah lanjut terstruktur: (1) FVM multi-fisika dan CFD (Buku 12); (2) FEA termomekanik (rumpun Gambar Teknik, CAD, dan Simulasi); (3) masalah inversi dan estimasi sifat; (4) perpindahan kalor radiasi partisipatif &amp; perubahan fasa. Sumber: Özişik et al. (2017), Bab 10–13.</li>
+    <li>Etika keselamatan desain: margin keamanan konservatif pada batas suhu material, pencegahan kebakaran, dan perlindungan luka bakar sentuh.</li>
   </ul>
 
   <h4>Definisi &amp; notasi</h4>
-  <p>Subbab ini membuka dengan menegaskan arti konvergensi dan stabilitas sebagaimana dirumuskan pakem kelompok Perpindahan Kalor dan Massa: LMTD lawan metode NTU-effectiveness pada penukar kalor. Unsur istilah yang menyusunnya (konvergensi; stabilitas) diurai lebih dulu, sebab kekeliruan pada parameter penentu dan sensitivitasnya pada konvergensi dan stabilitas umumnya berawal dari istilah yang tertukar. Setiap lambang diperkenalkan bersama nama besaran dan satuannya, lalu dipertahankan maknanya sampai bab berakhir.</p>
+  <p>Margin keselamatan termal: selisih terencana antara suhu operasi prediksi maksimum ($T_{\max,\mathrm{pred}} + U_{\mathrm{total}}$) dan suhu izin material.</p>
 
   <h4>Rumus &amp; prosedur</h4>
-  <p>Kaidah hitung yang mengatur konvergensi dan stabilitas diringkas oleh pakem kelompok berikut: korelasi Dittus-Boelter untuk aliran turbulen dalam pipa. Subbab ini menurunkan kaidah itu dari definisi, lalu memakainya dalam prosedur baku berikut.</p>
   <ul>
-    <li>Berangkat dari definisi konvergensi dan stabilitas pada label sebelumnya, tuliskan hubungan yang menghubungkan besaran diketahui dengan yang ditanyakan.</li>
-    <li>Susun data ke bentuk yang diminta kaidah (samakan satuan, rapikan tanda, kelompokkan suku sejenis bila ada).</li>
-    <li>Jalankan prosedur baris demi baris; di setiap pergantian baris, sebutkan kaidah yang dipakai agar pengerjaan dapat diaudit.</li>
-    <li>Nilai hasil dengan dua cara: taksiran kewajaran dan pengerjaan balik dari jawaban menuju data awal.</li>
+    <li>Dokumentasi akhir proyek harus mencakup asumsi batas, verifikasi GCI, neraca energi, ketidakpastian parameter, dan rekomendasi pengujian fisik bila risiko tinggi.</li>
   </ul>
 
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh terpandu pada subbab ini menuntaskan satu kasus konvergensi dari awal sampai akhir: rumusan soal, penerapan pakem sirip memperluas luas; efisiensinya di bawah 100% pada konvergensi dan stabilitas, sampai penafsiran hasil — setiap baris hitungan diberi keterangan kaidah yang sedang dipakai.</p>
   <ul>
-    <li>Kerjakan soal dengan pola contoh tetapi data konvergensi yang baru; kunci hanya memuat hasil akhir, jadi langkah harus ditulis lengkap.</li>
-    <li>Buat satu soal setara tentang konvergensi dan stabilitas dari konteks bab ini, tukarkan dengan pembaca lain, dan nilai pengerjaannya memakai daftar periksa subbab ini.</li>
-    <li>Tutup subbab dengan satu soal campuran yang memadukan subbab ini dengan subbab sebelumnya dalam bab yang sama.</li>
+    <li>Contoh: menyusun peta transisi belajar dari skrip Python FDM 1-D/2-D di buku ini menuju penggunaan paket simulasi terbuka/komersial secara bertanggung jawab.</li>
+    <li>Latihan: susun daftar periksa penutupan proyek analisis konduksi numerik untuk keperluan arsip mutu rekayasa.</li>
   </ul>
 
   <h4>Batas Cakupan</h4>
-  <p>Di sini parameter penentu dan sensitivitasnya pada konvergensi dan stabilitas dibatasi pada pokok judul subbab ini saja. Ruang subbab sebelumnya ("Pertanyaan terbuka terkait konvergensi dan stabilitas") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
+  <p>Hanya berfungsi sebagai peta jalan konseptual dan penutup buku.</p>
 
   <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Pertanyaan terbuka terkait konvergensi dan stabilitas" sebagai bekal masuk; tanpa bekal itu, konvergensi dan stabilitas kehilangan titik berangkatnya. Sebagai subbab penutup bab, pokok ini merangkum bekal parameter penentu dan sensitivitasnya pada konvergensi dan stabilitas untuk dipakai pada bab berikutnya, "Bukti dan data mengenai solusi numerik: finite difference untuk konduksi". Kedudukan subbab ini pada cabang Konversi Energi dan Termofluida ditopang oleh pakem Fourier: q = -k A dT/dx pada konduksi tunak; dari simpul itulah jalur belajar diteruskan ke pokok lain yang memakai hasil konvergensi dan stabilitas sebagai bahan mentahnya.</p>
+  <p>Menutup seluruh rangkaian 18 bab dengan sintesis kompetensi dan tanggung jawab profesional.</p>
+
+  <h4>Kesalahan umum</h4>
+  <ul>
+    <li>Menghilangkan margin keselamatan hanya karena hasil simulasi komputer tampak memiliki angka desimal yang sangat presisi.</li>
+  </ul>
 
   </details>
 
 </details>
 
 <details>
-<summary><h2>Bab 19: Bukti dan data mengenai solusi numerik: finite difference untuk konduksi</h2></summary>
-
-<p><em>Konteks bab:</em> Bab ini merupakan satu rangkaian bahasan dalam buku "Angka untuk Panas: Metode Numerik Konduksi Pengantar" (Bidang Teknik Mesin, cabang Konversi Energi dan Termofluida, kelompok Perpindahan Kalor dan Massa). Isi bab bergerak melalui pengertian solusi numerik: finite difference untuk konduksi dan kedudukannya dalam bab ini; Besaran penentu dan hubungan dasar solusi numerik: finite difference untuk konduksi; Mekanisme solusi numerik: finite difference untuk konduksi langkah demi langkah; Salah tafsir yang lazim mengenai solusi numerik: finite difference untuk konduksi. Uraian lengkapnya mengikuti Batas Cakupan buku yang tertulis pada awal berkas, dengan bukti dan data mengenai solusi numerik: finite difference untuk konduksi sebagai benang merah bahasannya.</p>
-
-  <details>
-  <summary><h3>A. Pengertian solusi numerik: finite difference untuk konduksi dan kedudukannya dalam bab ini</h3></summary>
-
-  <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan solusi numerik: finite difference untuk konduksi secara tepat dalam rangkaian bukti dan data mengenai solusi numerik: finite difference untuk konduksi. Keberhasilan subbab ini tampak ketika pembaca mengerjakan ulang pokok solusi numerik: finite difference untuk konduksi tanpa membuka contoh dan mampu menyebutkan syarat yang membuat pengerjaannya sah.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok pengertian solusi numerik: finite difference untuk konduksi dalam bukti dan data mengenai solusi numerik: finite difference untuk konduksi</li>
-    <li>Pokok kedudukannya dalam bab ini pada subbab ini</li>
-    <li>Kerangka: radiasi mengikuti Stefan-Boltzmann epsilon sigma A T^4; dimensi hitung terkait: sirip memperluas luas; efisiensinya di bawah 100%</li>
-    <li>Fokus bahasan: kesalahan tafsir yang paling sering muncul pada pokok ini</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Subbab ini membuka dengan menegaskan arti solusi numerik: finite difference untuk konduksi sebagaimana dirumuskan pakem kelompok Perpindahan Kalor dan Massa: Nusselt Nu = h L/k; Nu = 1 berarti konduksi murni. Pembaca dikenalkan pada kosakata pokoknya — solusi numerik: finite difference untuk konduksi — beserta notasi penulisannya sebelum masuk ke pengerjaan. Bila satu lambang muncul dalam dua konteks di bukti dan data mengenai solusi numerik: finite difference untuk konduksi, perbedaannya ditandai secara eksplisit agar tidak terbawa keliru ke subbab berikutnya.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Kaidah hitung yang mengatur solusi numerik: finite difference untuk konduksi diringkas oleh pakem kelompok berikut: Fourier: q = -k A dT/dx pada konduksi tunak. Subbab ini menurunkan kaidah itu dari definisi, lalu memakainya dalam prosedur baku berikut.</p>
-  <ul>
-    <li>Berangkat dari definisi solusi numerik: finite difference untuk konduksi pada label sebelumnya, tuliskan hubungan yang menghubungkan besaran diketahui dengan yang ditanyakan.</li>
-    <li>Susun data ke bentuk yang diminta kaidah (samakan satuan, rapikan tanda, kelompokkan suku sejenis bila ada).</li>
-    <li>Jalankan prosedur baris demi baris; di setiap pergantian baris, sebutkan kaidah yang dipakai agar pengerjaan dapat diaudit.</li>
-    <li>Nilai hasil dengan dua cara: taksiran kewajaran dan pengerjaan balik dari jawaban menuju data awal.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Contoh terpandu pada subbab ini menuntaskan satu kasus solusi numerik: finite difference untuk konduksi dari awal sampai akhir: rumusan soal, penerapan pakem sirip memperluas luas; efisiensinya di bawah 100% pada solusi numerik: finite difference untuk konduksi, sampai penafsiran hasil — setiap baris hitungan diberi keterangan kaidah yang sedang dipakai.</p>
-  <ul>
-    <li>Kerjakan soal dengan pola contoh tetapi data solusi numerik: finite difference untuk konduksi yang baru; kunci hanya memuat hasil akhir, jadi langkah harus ditulis lengkap.</li>
-    <li>Buat satu soal setara tentang solusi numerik: finite difference untuk konduksi dari konteks bab ini, tukarkan dengan pembaca lain, dan nilai pengerjaannya memakai daftar periksa subbab ini.</li>
-    <li>Tutup subbab dengan satu soal campuran yang memadukan subbab ini dengan subbab sebelumnya dalam bab yang sama.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Subbab ini hanya membahas pokok pada judulnya dalam bukti dan data mengenai solusi numerik: finite difference untuk konduksi. Ruang subbab berikutnya ("Besaran penentu dan hubungan dasar solusi numerik: finite difference untuk konduksi") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Sebagai subbab pembuka, solusi numerik: finite difference untuk konduksi meletakkan bekal bagi seluruh rangkaian bukti dan data mengenai solusi numerik: finite difference untuk konduksi. Ke depan, hasilnya diteruskan ke "Besaran penentu dan hubungan dasar solusi numerik: finite difference untuk konduksi", yang memakai pokok ini sebagai langkah awal pengerjaannya. Kedudukan subbab ini pada cabang Konversi Energi dan Termofluida ditopang oleh pakem faktor pengotoran menurunkan kinerja penukar kalor berjalan; dari simpul itulah jalur belajar diteruskan ke pokok lain yang memakai hasil solusi numerik: finite difference untuk konduksi sebagai bahan mentahnya.</p>
-
-  </details>
-
-  <details>
-  <summary><h3>B. Besaran penentu dan hubungan dasar solusi numerik: finite difference untuk konduksi</h3></summary>
-
-  <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan solusi numerik: finite difference untuk konduksi secara tepat dalam rangkaian bukti dan data mengenai solusi numerik: finite difference untuk konduksi. Pembaca dinyatakan tuntas bila sanggup memeriksa kewajaran hasil solusi numerik: finite difference untuk konduksi dan menunjukkan letak kekeliruan pada pengerjaan yang sengaja dibuat menyimpang.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok besaran penentu dalam bukti dan data mengenai solusi numerik: finite difference untuk konduksi</li>
-    <li>Pokok hubungan dasar solusi numerik: finite difference untuk konduksi pada subbab ini</li>
-    <li>Kerangka: faktor pengotoran menurunkan kinerja penukar kalor berjalan; kerangka kerja terkait: korelasi Dittus-Boelter untuk aliran turbulen dalam pipa</li>
-    <li>Fokus bahasan: cara memeriksa kebenaran hasil pada pokok ini</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Definisi kerja yang dipakai sejak subbab ini: solusi numerik: finite difference untuk konduksi dipahami mengikuti pakem kelompok Perpindahan Kalor dan Massa — Fourier: q = -k A dT/dx pada konduksi tunak. Istilah penyusunnya — solusi numerik: finite difference untuk konduksi — didefinisikan satu per satu sebelum dipakai, dan istilah yang mirip tetapi berlainan makna ditegaskan batasnya terhadap pokok tetangga di dalam bukti dan data mengenai solusi numerik: finite difference untuk konduksi. Notasi serta singkatan ditulis lengkap saat pertama kali muncul (nama besaran, simbol, dan satuannya bila ada), kemudian dipakai secara konsisten sampai akhir bab; lambang yang sama tidak dibiarkan bergeser arti antar subbab.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Prosedur pada solusi numerik: finite difference untuk konduksi bertumpu pada pakem kelompok ini: Nusselt Nu = h L/k; Nu = 1 berarti konduksi murni. Setiap pemakaiannya ditulis sebagai urutan langkah yang dapat diperiksa ulang oleh pembaca lain.</p>
-  <ul>
-    <li>Tulis ulang soal solusi numerik: finite difference untuk konduksi dengan kalimat sendiri: apa datanya, apa yang dicari.</li>
-    <li>Periksa syarat berlakunya pakem pada data tersebut dan tuliskan alasan pemilihan kaidahnya di tepi pengerjaan.</li>
-    <li>Kerjakan substitusi tahap demi tahap tanpa melompat baris, jaga konsistensi satuan dan tanda pada setiap baris.</li>
-    <li>Tutup dengan uji balik: cocokkan hasil terhadap taksiran awal dan terhadap bunyi pertanyaan semula.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Satu contoh penuh membuka subbab ini: dari situasi bukti dan data mengenai solusi numerik: finite difference untuk konduksi diambil kasus yang memuat solusi numerik: finite difference untuk konduksi, lalu solusi numerik: finite difference untuk konduksi dikerjakan mengikuti pakem LMTD lawan metode NTU-effectiveness pada penukar kalor sampai diperoleh hasil yang ditafsirkan maknanya dalam situasi tersebut.</p>
-  <ul>
-    <li>Latihan meniru: selesaikan kasus sejajar dengan mengganti data solusi numerik: finite difference untuk konduksi dari contoh, tanpa mengubah urutan langkahnya.</li>
-    <li>Latihan mengubah: susun ulang kasusnya sehingga solusi numerik: finite difference untuk konduksi harus dimulai dari besaran yang berbeda, dan jelaskan penyesuaian langkahnya.</li>
-    <li>Latihan menilai: bandingkan dua pengerjaan yang sama-sama sampai ke jawaban; tentukan mana yang alasannya sah dan tulis dasar penilaiannya.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Di sini bukti dan data mengenai solusi numerik: finite difference untuk konduksi dibatasi pada pokok judul subbab ini saja. Ruang subbab sebelumnya ("Pengertian solusi numerik: finite difference untuk konduksi dan kedudukannya dalam bab ini") dan subbab berikutnya ("Mekanisme solusi numerik: finite difference untuk konduksi langkah demi langkah") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Pengertian solusi numerik: finite difference untuk konduksi dan kedudukannya dalam bab ini" sebagai bekal masuk; tanpa bekal itu, solusi numerik: finite difference untuk konduksi kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Mekanisme solusi numerik: finite difference untuk konduksi langkah demi langkah", yang memakai pokok ini sebagai langkah awal pengerjaannya. Dalam susunan cabang Konversi Energi dan Termofluida, subbab ini menempati simpul yang menghubungkan bukti dan data mengenai solusi numerik: finite difference untuk konduksi dengan pakem faktor pengotoran menurunkan kinerja penukar kalor berjalan; menguasainya membuat pakem-pakem tetangga dalam bab ini terbaca sebagai satu kesatuan.</p>
-
-  <h4>Kesalahan umum</h4>
-  <p>Pada solusi numerik: finite difference untuk konduksi, kekeliruan khas pembaca adalah tertukar antara solusi numerik: finite difference untuk konduksi dan pokok tetangga dalam bab yang sama, serta lalai menuliskan satuan atau tanda pada hasil antara. Karena itu subbab ini meletakkan dua pengerjaan berdampingan — yang keliru dan yang benar — dan meminta pembaca menemukan baris pertama yang menyimpang sebelum membaca perbaikannya.</p>
-
-  </details>
-
-  <details>
-  <summary><h3>C. Mekanisme solusi numerik: finite difference untuk konduksi langkah demi langkah</h3></summary>
-
-  <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan solusi numerik: finite difference untuk konduksi secara tepat dalam rangkaian bukti dan data mengenai solusi numerik: finite difference untuk konduksi. Pada akhir subbab, pembaca sanggup membedakan solusi numerik: finite difference untuk konduksi dari pokok tetangga dalam bab yang sama dan memilih pendekatan yang tepat untuk masing-masing di dalam bukti dan data mengenai solusi numerik: finite difference untuk konduksi.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok mekanisme solusi numerik: finite difference untuk konduksi langkah demi langkah dalam bukti dan data mengenai solusi numerik: finite difference untuk konduksi</li>
-    <li>Kerangka: radiasi mengikuti Stefan-Boltzmann epsilon sigma A T^4; dimensi hitung terkait: sirip memperluas luas; efisiensinya di bawah 100%</li>
-    <li>Fokus bahasan: bagian pembentuknya beserta hubungan antarunsur</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Subbab ini membuka dengan menegaskan arti solusi numerik: finite difference untuk konduksi sebagaimana dirumuskan pakem kelompok Perpindahan Kalor dan Massa: Fourier: q = -k A dT/dx pada konduksi tunak. Pembaca dikenalkan pada kosakata pokoknya — solusi numerik: finite difference untuk konduksi — beserta notasi penulisannya sebelum masuk ke pengerjaan. Bila satu lambang muncul dalam dua konteks di bukti dan data mengenai solusi numerik: finite difference untuk konduksi, perbedaannya ditandai secara eksplisit agar tidak terbawa keliru ke subbab berikutnya.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Kaidah hitung yang mengatur solusi numerik: finite difference untuk konduksi diringkas oleh pakem kelompok berikut: Nusselt Nu = h L/k; Nu = 1 berarti konduksi murni. Subbab ini menurunkan kaidah itu dari definisi, lalu memakainya dalam prosedur baku berikut.</p>
-  <ul>
-    <li>Berangkat dari definisi solusi numerik: finite difference untuk konduksi pada label sebelumnya, tuliskan hubungan yang menghubungkan besaran diketahui dengan yang ditanyakan.</li>
-    <li>Susun data ke bentuk yang diminta kaidah (samakan satuan, rapikan tanda, kelompokkan suku sejenis bila ada).</li>
-    <li>Jalankan prosedur baris demi baris; di setiap pergantian baris, sebutkan kaidah yang dipakai agar pengerjaan dapat diaudit.</li>
-    <li>Nilai hasil dengan dua cara: taksiran kewajaran dan pengerjaan balik dari jawaban menuju data awal.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Contoh terpandu pada subbab ini menuntaskan satu kasus solusi numerik: finite difference untuk konduksi dari awal sampai akhir: rumusan soal, penerapan pakem sirip memperluas luas; efisiensinya di bawah 100% pada solusi numerik: finite difference untuk konduksi, sampai penafsiran hasil — setiap baris hitungan diberi keterangan kaidah yang sedang dipakai.</p>
-  <ul>
-    <li>Kerjakan soal dengan pola contoh tetapi data solusi numerik: finite difference untuk konduksi yang baru; kunci hanya memuat hasil akhir, jadi langkah harus ditulis lengkap.</li>
-    <li>Buat satu soal setara tentang solusi numerik: finite difference untuk konduksi dari konteks bab ini, tukarkan dengan pembaca lain, dan nilai pengerjaannya memakai daftar periksa subbab ini.</li>
-    <li>Tutup subbab dengan satu soal campuran yang memadukan subbab ini dengan subbab sebelumnya dalam bab yang sama.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Di sini bukti dan data mengenai solusi numerik: finite difference untuk konduksi dibatasi pada pokok judul subbab ini saja. Ruang subbab sebelumnya ("Besaran penentu dan hubungan dasar solusi numerik: finite difference untuk konduksi") dan subbab berikutnya ("Salah tafsir yang lazim mengenai solusi numerik: finite difference untuk konduksi") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Besaran penentu dan hubungan dasar solusi numerik: finite difference untuk konduksi" sebagai bekal masuk; tanpa bekal itu, solusi numerik: finite difference untuk konduksi kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Salah tafsir yang lazim mengenai solusi numerik: finite difference untuk konduksi", yang memakai pokok ini sebagai langkah awal pengerjaannya. Kedudukan subbab ini pada cabang Konversi Energi dan Termofluida ditopang oleh pakem korelasi Dittus-Boelter untuk aliran turbulen dalam pipa; dari simpul itulah jalur belajar diteruskan ke pokok lain yang memakai hasil solusi numerik: finite difference untuk konduksi sebagai bahan mentahnya.</p>
-
-  <h4>Kesalahan umum</h4>
-  <p>Notasi pada solusi numerik: finite difference untuk konduksi rawan disalahbaca ketika lambang yang sama dipakai untuk dua makna berbeda saat konteksnya bergeser di dalam bukti dan data mengenai solusi numerik: finite difference untuk konduksi. Subbab ini menegaskan kembali arti tiap lambang saat pertama muncul, menekankan pakem Nusselt Nu = h L/k; Nu = 1 berarti konduksi murni, dan menutup dengan daftar kekeliruan tulis yang wajib dihindari pembaca.</p>
-
-  </details>
-
-  <details>
-  <summary><h3>D. Salah tafsir yang lazim mengenai solusi numerik: finite difference untuk konduksi</h3></summary>
-
-  <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan solusi numerik: finite difference untuk konduksi secara tepat dalam rangkaian bukti dan data mengenai solusi numerik: finite difference untuk konduksi. Pembaca dinyatakan tuntas bila sanggup memeriksa kewajaran hasil solusi numerik: finite difference untuk konduksi dan menunjukkan letak kekeliruan pada pengerjaan yang sengaja dibuat menyimpang.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok salah tafsir yang lazim mengenai solusi numerik: finite difference untuk konduksi dalam bukti dan data mengenai solusi numerik: finite difference untuk konduksi</li>
-    <li>Kerangka: Fourier: q = -k A dT/dx pada konduksi tunak; kerangka kerja terkait: Nusselt Nu = h L/k; Nu = 1 berarti konduksi murni</li>
-    <li>Fokus bahasan: penerapannya pada contoh dalam bab yang sama</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Definisi kerja yang dipakai sejak subbab ini: solusi numerik: finite difference untuk konduksi dipahami mengikuti pakem kelompok Perpindahan Kalor dan Massa — Fourier: q = -k A dT/dx pada konduksi tunak. Unsur istilah yang menyusunnya (solusi numerik: finite difference untuk konduksi) diurai lebih dulu, sebab kekeliruan pada bukti dan data mengenai solusi numerik: finite difference untuk konduksi umumnya berawal dari istilah yang tertukar. Setiap lambang diperkenalkan bersama nama besaran dan satuannya, lalu dipertahankan maknanya sampai bab berakhir.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Prosedur pada solusi numerik: finite difference untuk konduksi bertumpu pada pakem kelompok ini: Nusselt Nu = h L/k; Nu = 1 berarti konduksi murni. Setiap pemakaiannya ditulis sebagai urutan langkah yang dapat diperiksa ulang oleh pembaca lain.</p>
-  <ul>
-    <li>Tulis ulang soal solusi numerik: finite difference untuk konduksi dengan kalimat sendiri: apa datanya, apa yang dicari.</li>
-    <li>Periksa syarat berlakunya pakem pada data tersebut dan tuliskan alasan pemilihan kaidahnya di tepi pengerjaan.</li>
-    <li>Kerjakan substitusi tahap demi tahap tanpa melompat baris, jaga konsistensi satuan dan tanda pada setiap baris.</li>
-    <li>Tutup dengan uji balik: cocokkan hasil terhadap taksiran awal dan terhadap bunyi pertanyaan semula.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Satu contoh penuh membuka subbab ini: dari situasi bukti dan data mengenai solusi numerik: finite difference untuk konduksi diambil kasus yang memuat solusi numerik: finite difference untuk konduksi, lalu solusi numerik: finite difference untuk konduksi dikerjakan mengikuti pakem korelasi Dittus-Boelter untuk aliran turbulen dalam pipa sampai diperoleh hasil yang ditafsirkan maknanya dalam situasi tersebut.</p>
-  <ul>
-    <li>Latihan meniru: selesaikan kasus sejajar dengan mengganti data solusi numerik: finite difference untuk konduksi dari contoh, tanpa mengubah urutan langkahnya.</li>
-    <li>Latihan mengubah: susun ulang kasusnya sehingga solusi numerik: finite difference untuk konduksi harus dimulai dari besaran yang berbeda, dan jelaskan penyesuaian langkahnya.</li>
-    <li>Latihan menilai: bandingkan dua pengerjaan yang sama-sama sampai ke jawaban; tentukan mana yang alasannya sah dan tulis dasar penilaiannya.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Di sini bukti dan data mengenai solusi numerik: finite difference untuk konduksi dibatasi pada pokok judul subbab ini saja. Ruang subbab sebelumnya ("Mekanisme solusi numerik: finite difference untuk konduksi langkah demi langkah") dan subbab berikutnya ("Pertanyaan terbuka terkait solusi numerik: finite difference untuk konduksi") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Mekanisme solusi numerik: finite difference untuk konduksi langkah demi langkah" sebagai bekal masuk; tanpa bekal itu, solusi numerik: finite difference untuk konduksi kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Pertanyaan terbuka terkait solusi numerik: finite difference untuk konduksi", yang memakai pokok ini sebagai langkah awal pengerjaannya. Dalam susunan cabang Konversi Energi dan Termofluida, subbab ini menempati simpul yang menghubungkan bukti dan data mengenai solusi numerik: finite difference untuk konduksi dengan pakem faktor pengotoran menurunkan kinerja penukar kalor berjalan; menguasainya membuat pakem-pakem tetangga dalam bab ini terbaca sebagai satu kesatuan.</p>
-
-  <h4>Kesalahan umum</h4>
-  <p>Pada solusi numerik: finite difference untuk konduksi, kekeliruan khas pembaca adalah tertukar antara solusi numerik: finite difference untuk konduksi dan pokok tetangga dalam bab yang sama, serta lalai menuliskan satuan atau tanda pada hasil antara. Karena itu subbab ini meletakkan dua pengerjaan berdampingan — yang keliru dan yang benar — dan meminta pembaca menemukan baris pertama yang menyimpang sebelum membaca perbaikannya.</p>
-
-  </details>
-
-  <details>
-  <summary><h3>E. Pertanyaan terbuka terkait solusi numerik: finite difference untuk konduksi</h3></summary>
-
-  <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan solusi numerik: finite difference untuk konduksi secara tepat dalam rangkaian bukti dan data mengenai solusi numerik: finite difference untuk konduksi. Tujuan ini terukur dari langkah tertulis yang lengkap pada soal setara mengenai solusi numerik: finite difference untuk konduksi — bukan dari jawaban akhir yang ditebak tanpa alasan.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok pertanyaan terbuka terkait solusi numerik: finite difference untuk konduksi dalam bukti dan data mengenai solusi numerik: finite difference untuk konduksi</li>
-    <li>Kerangka: sirip memperluas luas; efisiensinya di bawah 100%; dimensi hitung terkait: LMTD lawan metode NTU-effectiveness pada penukar kalor</li>
-    <li>Fokus bahasan: penerapannya pada contoh dalam bab yang sama</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Subbab ini membuka dengan menegaskan arti solusi numerik: finite difference untuk konduksi sebagaimana dirumuskan pakem kelompok Perpindahan Kalor dan Massa: Fourier: q = -k A dT/dx pada konduksi tunak. Pembaca dikenalkan pada kosakata pokoknya — solusi numerik: finite difference untuk konduksi — beserta notasi penulisannya sebelum masuk ke pengerjaan. Bila satu lambang muncul dalam dua konteks di bukti dan data mengenai solusi numerik: finite difference untuk konduksi, perbedaannya ditandai secara eksplisit agar tidak terbawa keliru ke subbab berikutnya.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Kaidah hitung yang mengatur solusi numerik: finite difference untuk konduksi diringkas oleh pakem kelompok berikut: Nusselt Nu = h L/k; Nu = 1 berarti konduksi murni. Subbab ini menurunkan kaidah itu dari definisi, lalu memakainya dalam prosedur baku berikut.</p>
-  <ul>
-    <li>Berangkat dari definisi solusi numerik: finite difference untuk konduksi pada label sebelumnya, tuliskan hubungan yang menghubungkan besaran diketahui dengan yang ditanyakan.</li>
-    <li>Susun data ke bentuk yang diminta kaidah (samakan satuan, rapikan tanda, kelompokkan suku sejenis bila ada).</li>
-    <li>Jalankan prosedur baris demi baris; di setiap pergantian baris, sebutkan kaidah yang dipakai agar pengerjaan dapat diaudit.</li>
-    <li>Nilai hasil dengan dua cara: taksiran kewajaran dan pengerjaan balik dari jawaban menuju data awal.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Contoh terpandu pada subbab ini menuntaskan satu kasus solusi numerik: finite difference untuk konduksi dari awal sampai akhir: rumusan soal, penerapan pakem radiasi mengikuti Stefan-Boltzmann epsilon sigma A T^4 pada solusi numerik: finite difference untuk konduksi, sampai penafsiran hasil — setiap baris hitungan diberi keterangan kaidah yang sedang dipakai.</p>
-  <ul>
-    <li>Kerjakan soal dengan pola contoh tetapi data solusi numerik: finite difference untuk konduksi yang baru; kunci hanya memuat hasil akhir, jadi langkah harus ditulis lengkap.</li>
-    <li>Buat satu soal setara tentang solusi numerik: finite difference untuk konduksi dari konteks bab ini, tukarkan dengan pembaca lain, dan nilai pengerjaannya memakai daftar periksa subbab ini.</li>
-    <li>Tutup subbab dengan satu soal campuran yang memadukan subbab ini dengan subbab sebelumnya dalam bab yang sama.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Subbab ini hanya membahas pokok pada judulnya dalam bukti dan data mengenai solusi numerik: finite difference untuk konduksi. Ruang subbab sebelumnya ("Salah tafsir yang lazim mengenai solusi numerik: finite difference untuk konduksi") dan subbab berikutnya ("Perbandingan dengan pendekatan lain dalam solusi numerik: finite difference untuk konduksi") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Salah tafsir yang lazim mengenai solusi numerik: finite difference untuk konduksi" sebagai bekal masuk; tanpa bekal itu, solusi numerik: finite difference untuk konduksi kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Perbandingan dengan pendekatan lain dalam solusi numerik: finite difference untuk konduksi", yang memakai pokok ini sebagai langkah awal pengerjaannya. Kedudukan subbab ini pada cabang Konversi Energi dan Termofluida ditopang oleh pakem faktor pengotoran menurunkan kinerja penukar kalor berjalan; dari simpul itulah jalur belajar diteruskan ke pokok lain yang memakai hasil solusi numerik: finite difference untuk konduksi sebagai bahan mentahnya.</p>
-
-  </details>
-
-  <details>
-  <summary><h3>F. Perbandingan dengan pendekatan lain dalam solusi numerik: finite difference untuk konduksi</h3></summary>
-
-  <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan solusi numerik: finite difference untuk konduksi secara tepat dalam rangkaian bukti dan data mengenai solusi numerik: finite difference untuk konduksi. Pada akhir subbab, pembaca sanggup membedakan solusi numerik: finite difference untuk konduksi dari pokok tetangga dalam bab yang sama dan memilih pendekatan yang tepat untuk masing-masing di dalam bukti dan data mengenai solusi numerik: finite difference untuk konduksi.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok perbandingan dengan pendekatan lain dalam solusi numerik: finite difference untuk konduksi dalam bukti dan data mengenai solusi numerik: finite difference untuk konduksi</li>
-    <li>Kerangka: sirip memperluas luas; efisiensinya di bawah 100%; kerangka kerja terkait: faktor pengotoran menurunkan kinerja penukar kalor berjalan</li>
-    <li>Fokus bahasan: butir yang diteruskan dari pokok ini ke subbab berikutnya</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Subbab ini membuka dengan menegaskan arti solusi numerik: finite difference untuk konduksi sebagaimana dirumuskan pakem kelompok Perpindahan Kalor dan Massa: Nusselt Nu = h L/k; Nu = 1 berarti konduksi murni. Unsur istilah yang menyusunnya (solusi numerik: finite difference untuk konduksi) diurai lebih dulu, sebab kekeliruan pada bukti dan data mengenai solusi numerik: finite difference untuk konduksi umumnya berawal dari istilah yang tertukar. Setiap lambang diperkenalkan bersama nama besaran dan satuannya, lalu dipertahankan maknanya sampai bab berakhir.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Kaidah hitung yang mengatur solusi numerik: finite difference untuk konduksi diringkas oleh pakem kelompok berikut: Fourier: q = -k A dT/dx pada konduksi tunak. Subbab ini menurunkan kaidah itu dari definisi, lalu memakainya dalam prosedur baku berikut.</p>
-  <ul>
-    <li>Berangkat dari definisi solusi numerik: finite difference untuk konduksi pada label sebelumnya, tuliskan hubungan yang menghubungkan besaran diketahui dengan yang ditanyakan.</li>
-    <li>Susun data ke bentuk yang diminta kaidah (samakan satuan, rapikan tanda, kelompokkan suku sejenis bila ada).</li>
-    <li>Jalankan prosedur baris demi baris; di setiap pergantian baris, sebutkan kaidah yang dipakai agar pengerjaan dapat diaudit.</li>
-    <li>Nilai hasil dengan dua cara: taksiran kewajaran dan pengerjaan balik dari jawaban menuju data awal.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Contoh terpandu pada subbab ini menuntaskan satu kasus solusi numerik: finite difference untuk konduksi dari awal sampai akhir: rumusan soal, penerapan pakem faktor pengotoran menurunkan kinerja penukar kalor berjalan pada solusi numerik: finite difference untuk konduksi, sampai penafsiran hasil — setiap baris hitungan diberi keterangan kaidah yang sedang dipakai.</p>
-  <ul>
-    <li>Kerjakan soal dengan pola contoh tetapi data solusi numerik: finite difference untuk konduksi yang baru; kunci hanya memuat hasil akhir, jadi langkah harus ditulis lengkap.</li>
-    <li>Buat satu soal setara tentang solusi numerik: finite difference untuk konduksi dari konteks bab ini, tukarkan dengan pembaca lain, dan nilai pengerjaannya memakai daftar periksa subbab ini.</li>
-    <li>Tutup subbab dengan satu soal campuran yang memadukan subbab ini dengan subbab sebelumnya dalam bab yang sama.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Subbab ini hanya membahas pokok pada judulnya dalam bukti dan data mengenai solusi numerik: finite difference untuk konduksi. Ruang subbab sebelumnya ("Pertanyaan terbuka terkait solusi numerik: finite difference untuk konduksi") dan subbab berikutnya ("Sintesis sementara mengenai solusi numerik: finite difference untuk konduksi") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Pertanyaan terbuka terkait solusi numerik: finite difference untuk konduksi" sebagai bekal masuk; tanpa bekal itu, solusi numerik: finite difference untuk konduksi kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Sintesis sementara mengenai solusi numerik: finite difference untuk konduksi", yang memakai pokok ini sebagai langkah awal pengerjaannya. Kedudukan subbab ini pada cabang Konversi Energi dan Termofluida ditopang oleh pakem radiasi mengikuti Stefan-Boltzmann epsilon sigma A T^4; dari simpul itulah jalur belajar diteruskan ke pokok lain yang memakai hasil solusi numerik: finite difference untuk konduksi sebagai bahan mentahnya.</p>
-
-  </details>
-
-  <details>
-  <summary><h3>G. Sintesis sementara mengenai solusi numerik: finite difference untuk konduksi</h3></summary>
-
-  <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan solusi numerik: finite difference untuk konduksi secara tepat dalam rangkaian bukti dan data mengenai solusi numerik: finite difference untuk konduksi. Tujuan ini terukur dari langkah tertulis yang lengkap pada soal setara mengenai solusi numerik: finite difference untuk konduksi — bukan dari jawaban akhir yang ditebak tanpa alasan.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok sintesis sementara mengenai solusi numerik: finite difference untuk konduksi dalam bukti dan data mengenai solusi numerik: finite difference untuk konduksi</li>
-    <li>Kerangka: radiasi mengikuti Stefan-Boltzmann epsilon sigma A T^4; dimensi hitung terkait: sirip memperluas luas; efisiensinya di bawah 100%</li>
-    <li>Fokus bahasan: butir yang diteruskan dari pokok ini ke subbab berikutnya</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Pengertian pokok yang dikunci di subbab ini ialah solusi numerik: finite difference untuk konduksi, dibaca persis dalam pakem kelompok Perpindahan Kalor dan Massa: Fourier: q = -k A dT/dx pada konduksi tunak. Pembaca dikenalkan pada kosakata pokoknya — solusi numerik: finite difference untuk konduksi — beserta notasi penulisannya sebelum masuk ke pengerjaan. Bila satu lambang muncul dalam dua konteks di bukti dan data mengenai solusi numerik: finite difference untuk konduksi, perbedaannya ditandai secara eksplisit agar tidak terbawa keliru ke subbab berikutnya.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Rumus tumpuan subbab ini adalah pakem kelompok berikut: Nusselt Nu = h L/k; Nu = 1 berarti konduksi murni. Hubungan itu dipakai hanya setelah syarat pada data terpenuhi, bukan dihafal lepas dari konteks solusi numerik: finite difference untuk konduksi.</p>
-  <ul>
-    <li>Catat besaran yang diketahui dan yang ditanyakan pada solusi numerik: finite difference untuk konduksi, lengkap dengan satuan dan tandanya.</li>
-    <li>Tentukan kaidah dari pakem di atas yang syaratnya cocok dengan data; bila syaratnya tidak terpenuhi, kembali ke definisi pada label sebelumnya.</li>
-    <li>Ganti nilai ke dalam rumus selangkah demi selangkah — satu baris untuk satu operasi — supaya titik kekeliruan mudah dilacak.</li>
-    <li>Periksa hasil dengan taksiran kasar dan dengan memasukkannya kembali ke hubungan awal; hasil baru diterima bila kedua pemeriksaan itu lolos.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Contoh yang dikerjakan sampai tuntas memakai sebuah soal terstruktur tentang bukti dan data mengenai solusi numerik: finite difference untuk konduksi yang memuat solusi numerik: finite difference untuk konduksi: diketahui dan ditanyakan ditulis lebih dulu, pakem LMTD lawan metode NTU-effectiveness pada penukar kalor diterapkan pada solusi numerik: finite difference untuk konduksi baris demi baris disertai alasan tiap langkah, dan hasil akhirnya ditafsirkan kembali ke bunyi soal — tidak berhenti pada angka.</p>
-  <ul>
-    <li>Soal tiruan: kerjakan kembali contoh dengan data pada solusi numerik: finite difference untuk konduksi diganti; selesaikan sebelum membuka pembahasan.</li>
-    <li>Soal ubahan: tukar besaran yang ditanyakan pada solusi numerik: finite difference untuk konduksi, lalu tunjukkan langkah mana yang berubah karenanya.</li>
-    <li>Soal penalaran: periksa pengerjaan teman yang disediakan di subbab ini, temukan baris pertamanya yang keliru, dan perbaiki dengan alasan tertulis.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Di sini bukti dan data mengenai solusi numerik: finite difference untuk konduksi dibatasi pada pokok judul subbab ini saja. Ruang subbab sebelumnya ("Perbandingan dengan pendekatan lain dalam solusi numerik: finite difference untuk konduksi") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Perbandingan dengan pendekatan lain dalam solusi numerik: finite difference untuk konduksi" sebagai bekal masuk; tanpa bekal itu, solusi numerik: finite difference untuk konduksi kehilangan titik berangkatnya. Sebagai subbab penutup bab, pokok ini merangkum bekal bukti dan data mengenai solusi numerik: finite difference untuk konduksi untuk dipakai pada bab berikutnya, "Bukti dan data mengenai pengantar finite element di perangkat lunak (sama seperti FEA". Pada peta cabang Konversi Energi dan Termofluida, pokok ini bertumpu pada pakem korelasi Dittus-Boelter untuk aliran turbulen dalam pipa dan menjadi prasyarat membaca pakem lain dalam bab yang sama.</p>
-
-  </details>
-
-</details>
-
-<details>
-<summary><h2>Bab 20: Bukti dan data mengenai pengantar finite element di perangkat lunak (sama seperti FEA</h2></summary>
-
-<p><em>Konteks bab:</em> Di dalam susunan buku, bab ini termasuk kelompok bahasan buku "Angka untuk Panas: Metode Numerik Konduksi Pengantar" (Bidang Teknik Mesin, cabang Konversi Energi dan Termofluida, kelompok Perpindahan Kalor dan Massa). Isi bab bergerak melalui pengertian pengantar finite element di perangkat lunak (sama seperti FEA dan kedudukannya dalam bab ini; Bukti, data, dan contoh pendukung pengantar finite element di perangkat lunak (sama seperti FEA; Batas keabsahan dan kegagalan model pengantar finite element di perangkat lunak (sama seperti FEA; Sejarah singkat pemahaman tentang pengantar finite element di perangkat lunak (sama seperti FEA. Uraian lengkapnya mengikuti Batas Cakupan buku yang tertulis pada awal berkas, dengan bukti dan data mengenai pengantar finite element di perangkat lunak (sama seperti FEA sebagai benang merah bahasannya.</p>
-
-  <details>
-  <summary><h3>A. Pengertian pengantar finite element di perangkat lunak (sama seperti FEA dan kedudukannya dalam bab ini</h3></summary>
-
-  <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan pengantar finite element di perangkat lunak (sama seperti FEA secara tepat dalam rangkaian bukti dan data mengenai pengantar finite element di perangkat lunak (sama seperti FEA. Keberhasilan subbab ini tampak ketika pembaca mengerjakan ulang pokok pengantar finite element di perangkat lunak (sama seperti FEA tanpa membuka contoh dan mampu menyebutkan syarat yang membuat pengerjaannya sah.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok pengertian pengantar finite element di perangkat lunak (sama seperti FEA dalam bukti dan data mengenai pengantar finite element di perangkat lunak (sama seperti FEA</li>
-    <li>Pokok kedudukannya dalam bab ini pada subbab ini</li>
-    <li>Kerangka: Nusselt Nu = h L/k; Nu = 1 berarti konduksi murni; kerangka kerja terkait: sirip memperluas luas; efisiensinya di bawah 100%</li>
-    <li>Fokus bahasan: penerapannya pada contoh dalam bab yang sama</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Pengertian pokok yang dikunci di subbab ini ialah pengantar finite element di perangkat lunak (sama seperti FEA, dibaca persis dalam pakem kelompok Perpindahan Kalor dan Massa: faktor pengotoran menurunkan kinerja penukar kalor berjalan. Istilah penyusunnya — pengantar finite element di perangkat lunak (sama seperti FEA — didefinisikan satu per satu sebelum dipakai, dan istilah yang mirip tetapi berlainan makna ditegaskan batasnya terhadap pokok tetangga di dalam bukti dan data mengenai pengantar finite element di perangkat lunak (sama seperti FEA. Notasi serta singkatan ditulis lengkap saat pertama kali muncul (nama besaran, simbol, dan satuannya bila ada), kemudian dipakai secara konsisten sampai akhir bab; lambang yang sama tidak dibiarkan bergeser arti antar subbab.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Rumus tumpuan subbab ini adalah pakem kelompok berikut: sirip memperluas luas; efisiensinya di bawah 100%. Hubungan itu dipakai hanya setelah syarat pada data terpenuhi, bukan dihafal lepas dari konteks pengantar finite element di perangkat lunak (sama seperti FEA.</p>
-  <ul>
-    <li>Catat besaran yang diketahui dan yang ditanyakan pada pengantar finite element di perangkat lunak (sama seperti FEA, lengkap dengan satuan dan tandanya.</li>
-    <li>Tentukan kaidah dari pakem di atas yang syaratnya cocok dengan data; bila syaratnya tidak terpenuhi, kembali ke definisi pada label sebelumnya.</li>
-    <li>Ganti nilai ke dalam rumus selangkah demi selangkah — satu baris untuk satu operasi — supaya titik kekeliruan mudah dilacak.</li>
-    <li>Periksa hasil dengan taksiran kasar dan dengan memasukkannya kembali ke hubungan awal; hasil baru diterima bila kedua pemeriksaan itu lolos.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Contoh yang dikerjakan sampai tuntas memakai sebuah soal terstruktur tentang bukti dan data mengenai pengantar finite element di perangkat lunak (sama seperti FEA yang memuat pengantar finite element di perangkat lunak (sama seperti FEA: diketahui dan ditanyakan ditulis lebih dulu, pakem korelasi Dittus-Boelter untuk aliran turbulen dalam pipa diterapkan pada pengantar finite element di perangkat lunak (sama seperti FEA baris demi baris disertai alasan tiap langkah, dan hasil akhirnya ditafsirkan kembali ke bunyi soal — tidak berhenti pada angka.</p>
-  <ul>
-    <li>Soal tiruan: kerjakan kembali contoh dengan data pada pengantar finite element di perangkat lunak (sama seperti FEA diganti; selesaikan sebelum membuka pembahasan.</li>
-    <li>Soal ubahan: tukar besaran yang ditanyakan pada pengantar finite element di perangkat lunak (sama seperti FEA, lalu tunjukkan langkah mana yang berubah karenanya.</li>
-    <li>Soal penalaran: periksa pengerjaan teman yang disediakan di subbab ini, temukan baris pertamanya yang keliru, dan perbaiki dengan alasan tertulis.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Subbab ini hanya membahas pokok pada judulnya dalam bukti dan data mengenai pengantar finite element di perangkat lunak (sama seperti FEA. Ruang subbab berikutnya ("Bukti, data, dan contoh pendukung pengantar finite element di perangkat lunak (sama seperti FEA") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Sebagai subbab pembuka, pengantar finite element di perangkat lunak (sama seperti FEA meletakkan bekal bagi seluruh rangkaian bukti dan data mengenai pengantar finite element di perangkat lunak (sama seperti FEA. Ke depan, hasilnya diteruskan ke "Bukti, data, dan contoh pendukung pengantar finite element di perangkat lunak (sama seperti FEA", yang memakai pokok ini sebagai langkah awal pengerjaannya. Pada peta cabang Konversi Energi dan Termofluida, pokok ini bertumpu pada pakem Nusselt Nu = h L/k; Nu = 1 berarti konduksi murni dan menjadi prasyarat membaca pakem lain dalam bab yang sama.</p>
-
-  </details>
-
-  <details>
-  <summary><h3>B. Bukti, data, dan contoh pendukung pengantar finite element di perangkat lunak (sama seperti FEA</h3></summary>
-
-  <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan pengantar finite element di perangkat lunak (sama seperti FEA secara tepat dalam rangkaian bukti dan data mengenai pengantar finite element di perangkat lunak (sama seperti FEA. Tujuan ini terukur dari langkah tertulis yang lengkap pada soal setara mengenai pengantar finite element di perangkat lunak (sama seperti FEA — bukan dari jawaban akhir yang ditebak tanpa alasan.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok bukti dalam bukti dan data mengenai pengantar finite element di perangkat lunak (sama seperti FEA</li>
-    <li>Pokok data pada subbab ini</li>
-    <li>Pokok dan contoh pendukung pengantar finite element di perangkat lunak (sama seperti FEA pada subbab ini</li>
-    <li>Kerangka: radiasi mengikuti Stefan-Boltzmann epsilon sigma A T^4; kerangka kerja terkait: LMTD lawan metode NTU-effectiveness pada penukar kalor</li>
-    <li>Fokus bahasan: pengertian dan kedudukan pokok ini dalam babnya</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Subbab ini membuka dengan menegaskan arti pengantar finite element di perangkat lunak (sama seperti FEA sebagaimana dirumuskan pakem kelompok Perpindahan Kalor dan Massa: korelasi Dittus-Boelter untuk aliran turbulen dalam pipa. Istilah penyusunnya — pengantar finite element di perangkat lunak (sama seperti FEA — didefinisikan satu per satu sebelum dipakai, dan istilah yang mirip tetapi berlainan makna ditegaskan batasnya terhadap pokok tetangga di dalam bukti dan data mengenai pengantar finite element di perangkat lunak (sama seperti FEA. Notasi serta singkatan ditulis lengkap saat pertama kali muncul (nama besaran, simbol, dan satuannya bila ada), kemudian dipakai secara konsisten sampai akhir bab; lambang yang sama tidak dibiarkan bergeser arti antar subbab.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Kaidah hitung yang mengatur pengantar finite element di perangkat lunak (sama seperti FEA diringkas oleh pakem kelompok berikut: LMTD lawan metode NTU-effectiveness pada penukar kalor. Subbab ini menurunkan kaidah itu dari definisi, lalu memakainya dalam prosedur baku berikut.</p>
-  <ul>
-    <li>Berangkat dari definisi pengantar finite element di perangkat lunak (sama seperti FEA pada label sebelumnya, tuliskan hubungan yang menghubungkan besaran diketahui dengan yang ditanyakan.</li>
-    <li>Susun data ke bentuk yang diminta kaidah (samakan satuan, rapikan tanda, kelompokkan suku sejenis bila ada).</li>
-    <li>Jalankan prosedur baris demi baris; di setiap pergantian baris, sebutkan kaidah yang dipakai agar pengerjaan dapat diaudit.</li>
-    <li>Nilai hasil dengan dua cara: taksiran kewajaran dan pengerjaan balik dari jawaban menuju data awal.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Contoh terpandu pada subbab ini menuntaskan satu kasus pengantar finite element di perangkat lunak (sama seperti FEA dari awal sampai akhir: rumusan soal, penerapan pakem Fourier: q = -k A dT/dx pada konduksi tunak pada pengantar finite element di perangkat lunak (sama seperti FEA, sampai penafsiran hasil — setiap baris hitungan diberi keterangan kaidah yang sedang dipakai.</p>
-  <ul>
-    <li>Kerjakan soal dengan pola contoh tetapi data pengantar finite element di perangkat lunak (sama seperti FEA yang baru; kunci hanya memuat hasil akhir, jadi langkah harus ditulis lengkap.</li>
-    <li>Buat satu soal setara tentang pengantar finite element di perangkat lunak (sama seperti FEA dari konteks bab ini, tukarkan dengan pembaca lain, dan nilai pengerjaannya memakai daftar periksa subbab ini.</li>
-    <li>Tutup subbab dengan satu soal campuran yang memadukan subbab ini dengan subbab sebelumnya dalam bab yang sama.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Subbab ini hanya membahas pokok pada judulnya dalam bukti dan data mengenai pengantar finite element di perangkat lunak (sama seperti FEA. Ruang subbab sebelumnya ("Pengertian pengantar finite element di perangkat lunak (sama seperti FEA dan kedudukannya dalam bab ini") dan subbab berikutnya ("Batas keabsahan dan kegagalan model pengantar finite element di perangkat lunak (sama seperti FEA") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Pengertian pengantar finite element di perangkat lunak (sama seperti FEA dan kedudukannya dalam bab ini" sebagai bekal masuk; tanpa bekal itu, pengantar finite element di perangkat lunak (sama seperti FEA kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Batas keabsahan dan kegagalan model pengantar finite element di perangkat lunak (sama seperti FEA", yang memakai pokok ini sebagai langkah awal pengerjaannya. Kedudukan subbab ini pada cabang Konversi Energi dan Termofluida ditopang oleh pakem sirip memperluas luas; efisiensinya di bawah 100%; dari simpul itulah jalur belajar diteruskan ke pokok lain yang memakai hasil pengantar finite element di perangkat lunak (sama seperti FEA sebagai bahan mentahnya.</p>
-
-  </details>
-
-  <details>
-  <summary><h3>C. Batas keabsahan dan kegagalan model pengantar finite element di perangkat lunak (sama seperti FEA</h3></summary>
-
-  <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan pengantar finite element di perangkat lunak (sama seperti FEA secara tepat dalam rangkaian bukti dan data mengenai pengantar finite element di perangkat lunak (sama seperti FEA. Pada akhir subbab, pembaca sanggup membedakan pengantar finite element di perangkat lunak (sama seperti FEA dari pokok tetangga dalam bab yang sama dan memilih pendekatan yang tepat untuk masing-masing di dalam bukti dan data mengenai pengantar finite element di perangkat lunak (sama seperti FEA.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok batas keabsahan dalam bukti dan data mengenai pengantar finite element di perangkat lunak (sama seperti FEA</li>
-    <li>Pokok kegagalan model pengantar finite element di perangkat lunak (sama seperti FEA pada subbab ini</li>
-    <li>Kerangka: radiasi mengikuti Stefan-Boltzmann epsilon sigma A T^4; kerangka kerja terkait: Nusselt Nu = h L/k; Nu = 1 berarti konduksi murni</li>
-    <li>Fokus bahasan: butir yang diteruskan dari pokok ini ke subbab berikutnya</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Definisi kerja yang dipakai sejak subbab ini: pengantar finite element di perangkat lunak (sama seperti FEA dipahami mengikuti pakem kelompok Perpindahan Kalor dan Massa — Fourier: q = -k A dT/dx pada konduksi tunak. Pembaca dikenalkan pada kosakata pokoknya — pengantar finite element di perangkat lunak (sama seperti FEA — beserta notasi penulisannya sebelum masuk ke pengerjaan. Bila satu lambang muncul dalam dua konteks di bukti dan data mengenai pengantar finite element di perangkat lunak (sama seperti FEA, perbedaannya ditandai secara eksplisit agar tidak terbawa keliru ke subbab berikutnya.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Prosedur pada pengantar finite element di perangkat lunak (sama seperti FEA bertumpu pada pakem kelompok ini: Nusselt Nu = h L/k; Nu = 1 berarti konduksi murni. Setiap pemakaiannya ditulis sebagai urutan langkah yang dapat diperiksa ulang oleh pembaca lain.</p>
-  <ul>
-    <li>Tulis ulang soal pengantar finite element di perangkat lunak (sama seperti FEA dengan kalimat sendiri: apa datanya, apa yang dicari.</li>
-    <li>Periksa syarat berlakunya pakem pada data tersebut dan tuliskan alasan pemilihan kaidahnya di tepi pengerjaan.</li>
-    <li>Kerjakan substitusi tahap demi tahap tanpa melompat baris, jaga konsistensi satuan dan tanda pada setiap baris.</li>
-    <li>Tutup dengan uji balik: cocokkan hasil terhadap taksiran awal dan terhadap bunyi pertanyaan semula.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Satu contoh penuh membuka subbab ini: dari situasi bukti dan data mengenai pengantar finite element di perangkat lunak (sama seperti FEA diambil kasus yang memuat pengantar finite element di perangkat lunak (sama seperti FEA, lalu pengantar finite element di perangkat lunak (sama seperti FEA dikerjakan mengikuti pakem radiasi mengikuti Stefan-Boltzmann epsilon sigma A T^4 sampai diperoleh hasil yang ditafsirkan maknanya dalam situasi tersebut.</p>
-  <ul>
-    <li>Latihan meniru: selesaikan kasus sejajar dengan mengganti data pengantar finite element di perangkat lunak (sama seperti FEA dari contoh, tanpa mengubah urutan langkahnya.</li>
-    <li>Latihan mengubah: susun ulang kasusnya sehingga pengantar finite element di perangkat lunak (sama seperti FEA harus dimulai dari besaran yang berbeda, dan jelaskan penyesuaian langkahnya.</li>
-    <li>Latihan menilai: bandingkan dua pengerjaan yang sama-sama sampai ke jawaban; tentukan mana yang alasannya sah dan tulis dasar penilaiannya.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Ruang lingkup subbab ini ialah pokok judulnya di dalam bukti dan data mengenai pengantar finite element di perangkat lunak (sama seperti FEA. Ruang subbab sebelumnya ("Bukti, data, dan contoh pendukung pengantar finite element di perangkat lunak (sama seperti FEA") dan subbab berikutnya ("Sejarah singkat pemahaman tentang pengantar finite element di perangkat lunak (sama seperti FEA") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Bukti, data, dan contoh pendukung pengantar finite element di perangkat lunak (sama seperti FEA" sebagai bekal masuk; tanpa bekal itu, pengantar finite element di perangkat lunak (sama seperti FEA kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Sejarah singkat pemahaman tentang pengantar finite element di perangkat lunak (sama seperti FEA", yang memakai pokok ini sebagai langkah awal pengerjaannya. Dalam susunan cabang Konversi Energi dan Termofluida, subbab ini menempati simpul yang menghubungkan bukti dan data mengenai pengantar finite element di perangkat lunak (sama seperti FEA dengan pakem faktor pengotoran menurunkan kinerja penukar kalor berjalan; menguasainya membuat pakem-pakem tetangga dalam bab ini terbaca sebagai satu kesatuan.</p>
-
-  </details>
-
-  <details>
-  <summary><h3>D. Sejarah singkat pemahaman tentang pengantar finite element di perangkat lunak (sama seperti FEA</h3></summary>
-
-  <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan pengantar finite element di perangkat lunak (sama seperti FEA secara tepat dalam rangkaian bukti dan data mengenai pengantar finite element di perangkat lunak (sama seperti FEA. Pada akhir subbab, pembaca sanggup membedakan pengantar finite element di perangkat lunak (sama seperti FEA dari pokok tetangga dalam bab yang sama dan memilih pendekatan yang tepat untuk masing-masing di dalam bukti dan data mengenai pengantar finite element di perangkat lunak (sama seperti FEA.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok sejarah singkat pemahaman tentang pengantar finite element di perangkat lunak (sama seperti FEA dalam bukti dan data mengenai pengantar finite element di perangkat lunak (sama seperti FEA</li>
-    <li>Kerangka: Fourier: q = -k A dT/dx pada konduksi tunak; dimensi hitung terkait: radiasi mengikuti Stefan-Boltzmann epsilon sigma A T^4</li>
-    <li>Fokus bahasan: cara memeriksa kebenaran hasil pada pokok ini</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Pengertian pokok yang dikunci di subbab ini ialah pengantar finite element di perangkat lunak (sama seperti FEA, dibaca persis dalam pakem kelompok Perpindahan Kalor dan Massa: Fourier: q = -k A dT/dx pada konduksi tunak. Unsur istilah yang menyusunnya (pengantar finite element di perangkat lunak (sama seperti FEA) diurai lebih dulu, sebab kekeliruan pada bukti dan data mengenai pengantar finite element di perangkat lunak (sama seperti FEA umumnya berawal dari istilah yang tertukar. Setiap lambang diperkenalkan bersama nama besaran dan satuannya, lalu dipertahankan maknanya sampai bab berakhir.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Rumus tumpuan subbab ini adalah pakem kelompok berikut: LMTD lawan metode NTU-effectiveness pada penukar kalor. Hubungan itu dipakai hanya setelah syarat pada data terpenuhi, bukan dihafal lepas dari konteks pengantar finite element di perangkat lunak (sama seperti FEA.</p>
-  <ul>
-    <li>Catat besaran yang diketahui dan yang ditanyakan pada pengantar finite element di perangkat lunak (sama seperti FEA, lengkap dengan satuan dan tandanya.</li>
-    <li>Tentukan kaidah dari pakem di atas yang syaratnya cocok dengan data; bila syaratnya tidak terpenuhi, kembali ke definisi pada label sebelumnya.</li>
-    <li>Ganti nilai ke dalam rumus selangkah demi selangkah — satu baris untuk satu operasi — supaya titik kekeliruan mudah dilacak.</li>
-    <li>Periksa hasil dengan taksiran kasar dan dengan memasukkannya kembali ke hubungan awal; hasil baru diterima bila kedua pemeriksaan itu lolos.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Contoh yang dikerjakan sampai tuntas memakai sebuah soal terstruktur tentang bukti dan data mengenai pengantar finite element di perangkat lunak (sama seperti FEA yang memuat pengantar finite element di perangkat lunak (sama seperti FEA: diketahui dan ditanyakan ditulis lebih dulu, pakem faktor pengotoran menurunkan kinerja penukar kalor berjalan diterapkan pada pengantar finite element di perangkat lunak (sama seperti FEA baris demi baris disertai alasan tiap langkah, dan hasil akhirnya ditafsirkan kembali ke bunyi soal — tidak berhenti pada angka.</p>
-  <ul>
-    <li>Soal tiruan: kerjakan kembali contoh dengan data pada pengantar finite element di perangkat lunak (sama seperti FEA diganti; selesaikan sebelum membuka pembahasan.</li>
-    <li>Soal ubahan: tukar besaran yang ditanyakan pada pengantar finite element di perangkat lunak (sama seperti FEA, lalu tunjukkan langkah mana yang berubah karenanya.</li>
-    <li>Soal penalaran: periksa pengerjaan teman yang disediakan di subbab ini, temukan baris pertamanya yang keliru, dan perbaiki dengan alasan tertulis.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Ruang lingkup subbab ini ialah pokok judulnya di dalam bukti dan data mengenai pengantar finite element di perangkat lunak (sama seperti FEA. Ruang subbab sebelumnya ("Batas keabsahan dan kegagalan model pengantar finite element di perangkat lunak (sama seperti FEA") dan subbab berikutnya ("Perbandingan dengan pendekatan lain dalam pengantar finite element di perangkat lunak (sama seperti FEA") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Batas keabsahan dan kegagalan model pengantar finite element di perangkat lunak (sama seperti FEA" sebagai bekal masuk; tanpa bekal itu, pengantar finite element di perangkat lunak (sama seperti FEA kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Perbandingan dengan pendekatan lain dalam pengantar finite element di perangkat lunak (sama seperti FEA", yang memakai pokok ini sebagai langkah awal pengerjaannya. Pada peta cabang Konversi Energi dan Termofluida, pokok ini bertumpu pada pakem radiasi mengikuti Stefan-Boltzmann epsilon sigma A T^4 dan menjadi prasyarat membaca pakem lain dalam bab yang sama.</p>
-
-  </details>
-
-  <details>
-  <summary><h3>E. Perbandingan dengan pendekatan lain dalam pengantar finite element di perangkat lunak (sama seperti FEA</h3></summary>
-
-  <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan pengantar finite element di perangkat lunak (sama seperti FEA secara tepat dalam rangkaian bukti dan data mengenai pengantar finite element di perangkat lunak (sama seperti FEA. Keberhasilan subbab ini tampak ketika pembaca mengerjakan ulang pokok pengantar finite element di perangkat lunak (sama seperti FEA tanpa membuka contoh dan mampu menyebutkan syarat yang membuat pengerjaannya sah.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok perbandingan dengan pendekatan lain dalam pengantar finite element di perangkat lunak (sama seperti FEA dalam bukti dan data mengenai pengantar finite element di perangkat lunak (sama seperti FEA</li>
-    <li>Kerangka: LMTD lawan metode NTU-effectiveness pada penukar kalor; dimensi hitung terkait: Nusselt Nu = h L/k; Nu = 1 berarti konduksi murni</li>
-    <li>Fokus bahasan: kesalahan tafsir yang paling sering muncul pada pokok ini</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Subbab ini membuka dengan menegaskan arti pengantar finite element di perangkat lunak (sama seperti FEA sebagaimana dirumuskan pakem kelompok Perpindahan Kalor dan Massa: Nusselt Nu = h L/k; Nu = 1 berarti konduksi murni. Unsur istilah yang menyusunnya (pengantar finite element di perangkat lunak (sama seperti FEA) diurai lebih dulu, sebab kekeliruan pada bukti dan data mengenai pengantar finite element di perangkat lunak (sama seperti FEA umumnya berawal dari istilah yang tertukar. Setiap lambang diperkenalkan bersama nama besaran dan satuannya, lalu dipertahankan maknanya sampai bab berakhir.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Kaidah hitung yang mengatur pengantar finite element di perangkat lunak (sama seperti FEA diringkas oleh pakem kelompok berikut: LMTD lawan metode NTU-effectiveness pada penukar kalor. Subbab ini menurunkan kaidah itu dari definisi, lalu memakainya dalam prosedur baku berikut.</p>
-  <ul>
-    <li>Berangkat dari definisi pengantar finite element di perangkat lunak (sama seperti FEA pada label sebelumnya, tuliskan hubungan yang menghubungkan besaran diketahui dengan yang ditanyakan.</li>
-    <li>Susun data ke bentuk yang diminta kaidah (samakan satuan, rapikan tanda, kelompokkan suku sejenis bila ada).</li>
-    <li>Jalankan prosedur baris demi baris; di setiap pergantian baris, sebutkan kaidah yang dipakai agar pengerjaan dapat diaudit.</li>
-    <li>Nilai hasil dengan dua cara: taksiran kewajaran dan pengerjaan balik dari jawaban menuju data awal.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Contoh terpandu pada subbab ini menuntaskan satu kasus pengantar finite element di perangkat lunak (sama seperti FEA dari awal sampai akhir: rumusan soal, penerapan pakem faktor pengotoran menurunkan kinerja penukar kalor berjalan pada pengantar finite element di perangkat lunak (sama seperti FEA, sampai penafsiran hasil — setiap baris hitungan diberi keterangan kaidah yang sedang dipakai.</p>
-  <ul>
-    <li>Kerjakan soal dengan pola contoh tetapi data pengantar finite element di perangkat lunak (sama seperti FEA yang baru; kunci hanya memuat hasil akhir, jadi langkah harus ditulis lengkap.</li>
-    <li>Buat satu soal setara tentang pengantar finite element di perangkat lunak (sama seperti FEA dari konteks bab ini, tukarkan dengan pembaca lain, dan nilai pengerjaannya memakai daftar periksa subbab ini.</li>
-    <li>Tutup subbab dengan satu soal campuran yang memadukan subbab ini dengan subbab sebelumnya dalam bab yang sama.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Ruang lingkup subbab ini ialah pokok judulnya di dalam bukti dan data mengenai pengantar finite element di perangkat lunak (sama seperti FEA. Ruang subbab sebelumnya ("Sejarah singkat pemahaman tentang pengantar finite element di perangkat lunak (sama seperti FEA") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Sejarah singkat pemahaman tentang pengantar finite element di perangkat lunak (sama seperti FEA" sebagai bekal masuk; tanpa bekal itu, pengantar finite element di perangkat lunak (sama seperti FEA kehilangan titik berangkatnya. Sebagai subbab penutup bab, pokok ini merangkum bekal bukti dan data mengenai pengantar finite element di perangkat lunak (sama seperti FEA untuk dipakai pada bab berikutnya, "Konvergensi dan stabilitas". Kedudukan subbab ini pada cabang Konversi Energi dan Termofluida ditopang oleh pakem radiasi mengikuti Stefan-Boltzmann epsilon sigma A T^4; dari simpul itulah jalur belajar diteruskan ke pokok lain yang memakai hasil pengantar finite element di perangkat lunak (sama seperti FEA sebagai bahan mentahnya.</p>
-
-  </details>
-
-</details>
-
-<details>
-<summary><h2>Bab 21: Konvergensi dan stabilitas</h2></summary>
-
-<p><em>Konteks bab:</em> Bab ini merupakan satu rangkaian bahasan dalam buku "Angka untuk Panas: Metode Numerik Konduksi Pengantar" (Bidang Teknik Mesin, cabang Konversi Energi dan Termofluida, kelompok Perpindahan Kalor dan Massa). Isi bab bergerak melalui besaran penentu dan hubungan dasar konvergensi dan stabilitas; Mekanisme konvergensi dan stabilitas langkah demi langkah; Penerapan konvergensi dan stabilitas pada kasus nyata; Salah tafsir yang lazim mengenai konvergensi dan stabilitas. Uraian lengkapnya mengikuti Batas Cakupan buku yang tertulis pada awal berkas, dengan konvergensi dan stabilitas sebagai benang merah bahasannya.</p>
-
-  <details>
-  <summary><h3>A. Besaran penentu dan hubungan dasar konvergensi dan stabilitas</h3></summary>
-
-  <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan konvergensi dan stabilitas secara tepat dalam rangkaian konvergensi dan stabilitas. Pada akhir subbab, pembaca sanggup membedakan konvergensi dari stabilitas dan memilih pendekatan yang tepat untuk masing-masing di dalam konvergensi dan stabilitas.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok besaran penentu dalam konvergensi dan stabilitas</li>
-    <li>Pokok hubungan dasar konvergensi pada subbab ini</li>
-    <li>Pokok stabilitas pada subbab ini</li>
-    <li>Kerangka: LMTD lawan metode NTU-effectiveness pada penukar kalor; kerangka kerja terkait: Fourier: q = -k A dT/dx pada konduksi tunak</li>
-    <li>Fokus bahasan: pengertian dan kedudukan pokok ini dalam babnya</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Definisi kerja yang dipakai sejak subbab ini: konvergensi dan stabilitas dipahami mengikuti pakem kelompok Perpindahan Kalor dan Massa — korelasi Dittus-Boelter untuk aliran turbulen dalam pipa. Pembaca dikenalkan pada kosakata pokoknya — konvergensi; stabilitas — beserta notasi penulisannya sebelum masuk ke pengerjaan. Bila satu lambang muncul dalam dua konteks di konvergensi dan stabilitas, perbedaannya ditandai secara eksplisit agar tidak terbawa keliru ke subbab berikutnya.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Prosedur pada konvergensi dan stabilitas bertumpu pada pakem kelompok ini: sirip memperluas luas; efisiensinya di bawah 100%. Setiap pemakaiannya ditulis sebagai urutan langkah yang dapat diperiksa ulang oleh pembaca lain.</p>
-  <ul>
-    <li>Tulis ulang soal konvergensi dan stabilitas dengan kalimat sendiri: apa datanya, apa yang dicari.</li>
-    <li>Periksa syarat berlakunya pakem pada data tersebut dan tuliskan alasan pemilihan kaidahnya di tepi pengerjaan.</li>
-    <li>Kerjakan substitusi tahap demi tahap tanpa melompat baris, jaga konsistensi satuan dan tanda pada setiap baris.</li>
-    <li>Tutup dengan uji balik: cocokkan hasil terhadap taksiran awal dan terhadap bunyi pertanyaan semula.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Satu contoh penuh membuka subbab ini: dari situasi konvergensi dan stabilitas diambil kasus yang memuat konvergensi, lalu konvergensi dan stabilitas dikerjakan mengikuti pakem Nusselt Nu = h L/k; Nu = 1 berarti konduksi murni sampai diperoleh hasil yang ditafsirkan maknanya dalam situasi tersebut.</p>
-  <ul>
-    <li>Latihan meniru: selesaikan kasus sejajar dengan mengganti data konvergensi dari contoh, tanpa mengubah urutan langkahnya.</li>
-    <li>Latihan mengubah: susun ulang kasusnya sehingga konvergensi dan stabilitas harus dimulai dari besaran yang berbeda, dan jelaskan penyesuaian langkahnya.</li>
-    <li>Latihan menilai: bandingkan dua pengerjaan yang sama-sama sampai ke jawaban; tentukan mana yang alasannya sah dan tulis dasar penilaiannya.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Subbab ini hanya membahas pokok pada judulnya dalam konvergensi dan stabilitas. Ruang subbab berikutnya ("Mekanisme konvergensi dan stabilitas langkah demi langkah") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Sebagai subbab pembuka, konvergensi dan stabilitas meletakkan bekal bagi seluruh rangkaian konvergensi dan stabilitas. Ke depan, hasilnya diteruskan ke "Mekanisme konvergensi dan stabilitas langkah demi langkah", yang memakai pokok ini sebagai langkah awal pengerjaannya. Dalam susunan cabang Konversi Energi dan Termofluida, subbab ini menempati simpul yang menghubungkan konvergensi dan stabilitas dengan pakem radiasi mengikuti Stefan-Boltzmann epsilon sigma A T^4; menguasainya membuat pakem-pakem tetangga dalam bab ini terbaca sebagai satu kesatuan.</p>
-
-  <h4>Kesalahan umum</h4>
-  <p>Pada konvergensi dan stabilitas, kekeliruan khas pembaca adalah tertukar antara konvergensi dan stabilitas, serta lalai menuliskan satuan atau tanda pada hasil antara. Karena itu subbab ini meletakkan dua pengerjaan berdampingan — yang keliru dan yang benar — dan meminta pembaca menemukan baris pertama yang menyimpang sebelum membaca perbaikannya.</p>
-
-  </details>
-
-  <details>
-  <summary><h3>B. Mekanisme konvergensi dan stabilitas langkah demi langkah</h3></summary>
-
-  <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan konvergensi dan stabilitas secara tepat dalam rangkaian konvergensi dan stabilitas. Pembaca dinyatakan tuntas bila sanggup memeriksa kewajaran hasil konvergensi dan menunjukkan letak kekeliruan pada pengerjaan yang sengaja dibuat menyimpang.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok mekanisme konvergensi dalam konvergensi dan stabilitas</li>
-    <li>Pokok stabilitas langkah demi langkah pada subbab ini</li>
-    <li>Kerangka: Nusselt Nu = h L/k; Nu = 1 berarti konduksi murni; kerangka kerja terkait: Fourier: q = -k A dT/dx pada konduksi tunak</li>
-    <li>Fokus bahasan: cara memeriksa kebenaran hasil pada pokok ini</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Pengertian pokok yang dikunci di subbab ini ialah konvergensi dan stabilitas, dibaca persis dalam pakem kelompok Perpindahan Kalor dan Massa: faktor pengotoran menurunkan kinerja penukar kalor berjalan. Istilah penyusunnya — konvergensi; stabilitas — didefinisikan satu per satu sebelum dipakai, dan istilah yang mirip tetapi berlainan makna ditegaskan batasnya terhadap pokok tetangga di dalam konvergensi dan stabilitas. Notasi serta singkatan ditulis lengkap saat pertama kali muncul (nama besaran, simbol, dan satuannya bila ada), kemudian dipakai secara konsisten sampai akhir bab; lambang yang sama tidak dibiarkan bergeser arti antar subbab.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Rumus tumpuan subbab ini adalah pakem kelompok berikut: sirip memperluas luas; efisiensinya di bawah 100%. Hubungan itu dipakai hanya setelah syarat pada data terpenuhi, bukan dihafal lepas dari konteks konvergensi dan stabilitas.</p>
-  <ul>
-    <li>Catat besaran yang diketahui dan yang ditanyakan pada konvergensi dan stabilitas, lengkap dengan satuan dan tandanya.</li>
-    <li>Tentukan kaidah dari pakem di atas yang syaratnya cocok dengan data; bila syaratnya tidak terpenuhi, kembali ke definisi pada label sebelumnya.</li>
-    <li>Ganti nilai ke dalam rumus selangkah demi selangkah — satu baris untuk satu operasi — supaya titik kekeliruan mudah dilacak.</li>
-    <li>Periksa hasil dengan taksiran kasar dan dengan memasukkannya kembali ke hubungan awal; hasil baru diterima bila kedua pemeriksaan itu lolos.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Contoh yang dikerjakan sampai tuntas memakai sebuah soal terstruktur tentang konvergensi dan stabilitas yang memuat konvergensi: diketahui dan ditanyakan ditulis lebih dulu, pakem LMTD lawan metode NTU-effectiveness pada penukar kalor diterapkan pada konvergensi dan stabilitas baris demi baris disertai alasan tiap langkah, dan hasil akhirnya ditafsirkan kembali ke bunyi soal — tidak berhenti pada angka.</p>
-  <ul>
-    <li>Soal tiruan: kerjakan kembali contoh dengan data pada konvergensi diganti; selesaikan sebelum membuka pembahasan.</li>
-    <li>Soal ubahan: tukar besaran yang ditanyakan pada konvergensi dan stabilitas, lalu tunjukkan langkah mana yang berubah karenanya.</li>
-    <li>Soal penalaran: periksa pengerjaan teman yang disediakan di subbab ini, temukan baris pertamanya yang keliru, dan perbaiki dengan alasan tertulis.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Di sini konvergensi dan stabilitas dibatasi pada pokok judul subbab ini saja. Ruang subbab sebelumnya ("Besaran penentu dan hubungan dasar konvergensi dan stabilitas") dan subbab berikutnya ("Penerapan konvergensi dan stabilitas pada kasus nyata") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Besaran penentu dan hubungan dasar konvergensi dan stabilitas" sebagai bekal masuk; tanpa bekal itu, konvergensi dan stabilitas kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Penerapan konvergensi dan stabilitas pada kasus nyata", yang memakai pokok ini sebagai langkah awal pengerjaannya. Pada peta cabang Konversi Energi dan Termofluida, pokok ini bertumpu pada pakem korelasi Dittus-Boelter untuk aliran turbulen dalam pipa dan menjadi prasyarat membaca pakem lain dalam bab yang sama.</p>
-
-  <h4>Kesalahan umum</h4>
-  <p>Kekeliruan yang paling sering muncul pada konvergensi dan stabilitas ialah melompat ke hitungan sebelum memeriksa syarat kaidah yang dipakai (sirip memperluas luas; efisiensinya di bawah 100%); hasilnya tampak rapi padahal tidak berlaku. Subbab ini menandai titik periksa syarat itu secara eksplisit dan menampilkan satu pengerjaan keliru yang lalu diperbaiki baris demi baris.</p>
-
-  </details>
-
-  <details>
-  <summary><h3>C. Penerapan konvergensi dan stabilitas pada kasus nyata</h3></summary>
-
-  <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan konvergensi dan stabilitas secara tepat dalam rangkaian konvergensi dan stabilitas. Pada akhir subbab, pembaca sanggup membedakan konvergensi dari stabilitas dan memilih pendekatan yang tepat untuk masing-masing di dalam konvergensi dan stabilitas.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok penerapan konvergensi dalam konvergensi dan stabilitas</li>
-    <li>Pokok stabilitas pada kasus nyata pada subbab ini</li>
-    <li>Kerangka: faktor pengotoran menurunkan kinerja penukar kalor berjalan; kerangka kerja terkait: sirip memperluas luas; efisiensinya di bawah 100%</li>
-    <li>Fokus bahasan: batas penggunaannya di luar konteks bab ini</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Subbab ini membuka dengan menegaskan arti konvergensi dan stabilitas sebagaimana dirumuskan pakem kelompok Perpindahan Kalor dan Massa: sirip memperluas luas; efisiensinya di bawah 100%. Unsur istilah yang menyusunnya (konvergensi; stabilitas) diurai lebih dulu, sebab kekeliruan pada konvergensi dan stabilitas umumnya berawal dari istilah yang tertukar. Setiap lambang diperkenalkan bersama nama besaran dan satuannya, lalu dipertahankan maknanya sampai bab berakhir.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Kaidah hitung yang mengatur konvergensi dan stabilitas diringkas oleh pakem kelompok berikut: LMTD lawan metode NTU-effectiveness pada penukar kalor. Subbab ini menurunkan kaidah itu dari definisi, lalu memakainya dalam prosedur baku berikut.</p>
-  <ul>
-    <li>Berangkat dari definisi konvergensi dan stabilitas pada label sebelumnya, tuliskan hubungan yang menghubungkan besaran diketahui dengan yang ditanyakan.</li>
-    <li>Susun data ke bentuk yang diminta kaidah (samakan satuan, rapikan tanda, kelompokkan suku sejenis bila ada).</li>
-    <li>Jalankan prosedur baris demi baris; di setiap pergantian baris, sebutkan kaidah yang dipakai agar pengerjaan dapat diaudit.</li>
-    <li>Nilai hasil dengan dua cara: taksiran kewajaran dan pengerjaan balik dari jawaban menuju data awal.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Contoh terpandu pada subbab ini menuntaskan satu kasus konvergensi dari awal sampai akhir: rumusan soal, penerapan pakem faktor pengotoran menurunkan kinerja penukar kalor berjalan pada konvergensi dan stabilitas, sampai penafsiran hasil — setiap baris hitungan diberi keterangan kaidah yang sedang dipakai.</p>
-  <ul>
-    <li>Kerjakan soal dengan pola contoh tetapi data konvergensi yang baru; kunci hanya memuat hasil akhir, jadi langkah harus ditulis lengkap.</li>
-    <li>Buat satu soal setara tentang konvergensi dan stabilitas dari konteks bab ini, tukarkan dengan pembaca lain, dan nilai pengerjaannya memakai daftar periksa subbab ini.</li>
-    <li>Tutup subbab dengan satu soal campuran yang memadukan subbab ini dengan subbab sebelumnya dalam bab yang sama.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Di sini konvergensi dan stabilitas dibatasi pada pokok judul subbab ini saja. Ruang subbab sebelumnya ("Mekanisme konvergensi dan stabilitas langkah demi langkah") dan subbab berikutnya ("Salah tafsir yang lazim mengenai konvergensi dan stabilitas") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Mekanisme konvergensi dan stabilitas langkah demi langkah" sebagai bekal masuk; tanpa bekal itu, konvergensi dan stabilitas kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Salah tafsir yang lazim mengenai konvergensi dan stabilitas", yang memakai pokok ini sebagai langkah awal pengerjaannya. Kedudukan subbab ini pada cabang Konversi Energi dan Termofluida ditopang oleh pakem korelasi Dittus-Boelter untuk aliran turbulen dalam pipa; dari simpul itulah jalur belajar diteruskan ke pokok lain yang memakai hasil konvergensi dan stabilitas sebagai bahan mentahnya.</p>
-
-  <h4>Kesalahan umum</h4>
-  <p>Notasi pada konvergensi dan stabilitas rawan disalahbaca ketika lambang yang sama dipakai untuk dua makna berbeda saat konteksnya bergeser di dalam konvergensi dan stabilitas. Subbab ini menegaskan kembali arti tiap lambang saat pertama muncul, menekankan pakem LMTD lawan metode NTU-effectiveness pada penukar kalor, dan menutup dengan daftar kekeliruan tulis yang wajib dihindari pembaca.</p>
-
-  </details>
-
-  <details>
-  <summary><h3>D. Salah tafsir yang lazim mengenai konvergensi dan stabilitas</h3></summary>
-
-  <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan konvergensi dan stabilitas secara tepat dalam rangkaian konvergensi dan stabilitas. Pembaca dinyatakan tuntas bila sanggup memeriksa kewajaran hasil konvergensi dan menunjukkan letak kekeliruan pada pengerjaan yang sengaja dibuat menyimpang.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok salah tafsir yang lazim mengenai konvergensi dalam konvergensi dan stabilitas</li>
-    <li>Pokok stabilitas pada subbab ini</li>
-    <li>Kerangka: faktor pengotoran menurunkan kinerja penukar kalor berjalan; dimensi hitung terkait: Fourier: q = -k A dT/dx pada konduksi tunak</li>
-    <li>Fokus bahasan: besaran penentu hasil pada pokok ini</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Subbab ini membuka dengan menegaskan arti konvergensi dan stabilitas sebagaimana dirumuskan pakem kelompok Perpindahan Kalor dan Massa: Fourier: q = -k A dT/dx pada konduksi tunak. Istilah penyusunnya — konvergensi; stabilitas — didefinisikan satu per satu sebelum dipakai, dan istilah yang mirip tetapi berlainan makna ditegaskan batasnya terhadap pokok tetangga di dalam konvergensi dan stabilitas. Notasi serta singkatan ditulis lengkap saat pertama kali muncul (nama besaran, simbol, dan satuannya bila ada), kemudian dipakai secara konsisten sampai akhir bab; lambang yang sama tidak dibiarkan bergeser arti antar subbab.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Kaidah hitung yang mengatur konvergensi dan stabilitas diringkas oleh pakem kelompok berikut: Nusselt Nu = h L/k; Nu = 1 berarti konduksi murni. Subbab ini menurunkan kaidah itu dari definisi, lalu memakainya dalam prosedur baku berikut.</p>
-  <ul>
-    <li>Berangkat dari definisi konvergensi dan stabilitas pada label sebelumnya, tuliskan hubungan yang menghubungkan besaran diketahui dengan yang ditanyakan.</li>
-    <li>Susun data ke bentuk yang diminta kaidah (samakan satuan, rapikan tanda, kelompokkan suku sejenis bila ada).</li>
-    <li>Jalankan prosedur baris demi baris; di setiap pergantian baris, sebutkan kaidah yang dipakai agar pengerjaan dapat diaudit.</li>
-    <li>Nilai hasil dengan dua cara: taksiran kewajaran dan pengerjaan balik dari jawaban menuju data awal.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Contoh terpandu pada subbab ini menuntaskan satu kasus konvergensi dari awal sampai akhir: rumusan soal, penerapan pakem sirip memperluas luas; efisiensinya di bawah 100% pada konvergensi dan stabilitas, sampai penafsiran hasil — setiap baris hitungan diberi keterangan kaidah yang sedang dipakai.</p>
-  <ul>
-    <li>Kerjakan soal dengan pola contoh tetapi data konvergensi yang baru; kunci hanya memuat hasil akhir, jadi langkah harus ditulis lengkap.</li>
-    <li>Buat satu soal setara tentang konvergensi dan stabilitas dari konteks bab ini, tukarkan dengan pembaca lain, dan nilai pengerjaannya memakai daftar periksa subbab ini.</li>
-    <li>Tutup subbab dengan satu soal campuran yang memadukan subbab ini dengan subbab sebelumnya dalam bab yang sama.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Subbab ini hanya membahas pokok pada judulnya dalam konvergensi dan stabilitas. Ruang subbab sebelumnya ("Penerapan konvergensi dan stabilitas pada kasus nyata") dan subbab berikutnya ("Pertanyaan terbuka terkait konvergensi dan stabilitas") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Penerapan konvergensi dan stabilitas pada kasus nyata" sebagai bekal masuk; tanpa bekal itu, konvergensi dan stabilitas kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Pertanyaan terbuka terkait konvergensi dan stabilitas", yang memakai pokok ini sebagai langkah awal pengerjaannya. Kedudukan subbab ini pada cabang Konversi Energi dan Termofluida ditopang oleh pakem korelasi Dittus-Boelter untuk aliran turbulen dalam pipa; dari simpul itulah jalur belajar diteruskan ke pokok lain yang memakai hasil konvergensi dan stabilitas sebagai bahan mentahnya.</p>
-
-  <h4>Kesalahan umum</h4>
-  <p>Notasi pada konvergensi dan stabilitas rawan disalahbaca ketika lambang yang sama dipakai untuk dua makna berbeda saat konteksnya bergeser di dalam konvergensi dan stabilitas. Subbab ini menegaskan kembali arti tiap lambang saat pertama muncul, menekankan pakem Nusselt Nu = h L/k; Nu = 1 berarti konduksi murni, dan menutup dengan daftar kekeliruan tulis yang wajib dihindari pembaca.</p>
-
-  </details>
-
-  <details>
-  <summary><h3>E. Pertanyaan terbuka terkait konvergensi dan stabilitas</h3></summary>
-
-  <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan konvergensi dan stabilitas secara tepat dalam rangkaian konvergensi dan stabilitas. Pembaca dinyatakan tuntas bila sanggup memeriksa kewajaran hasil konvergensi dan menunjukkan letak kekeliruan pada pengerjaan yang sengaja dibuat menyimpang.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok pertanyaan terbuka terkait konvergensi dalam konvergensi dan stabilitas</li>
-    <li>Pokok stabilitas pada subbab ini</li>
-    <li>Kerangka: radiasi mengikuti Stefan-Boltzmann epsilon sigma A T^4; kerangka kerja terkait: sirip memperluas luas; efisiensinya di bawah 100%</li>
-    <li>Fokus bahasan: batas penggunaannya di luar konteks bab ini</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Definisi kerja yang dipakai sejak subbab ini: konvergensi dan stabilitas dipahami mengikuti pakem kelompok Perpindahan Kalor dan Massa — radiasi mengikuti Stefan-Boltzmann epsilon sigma A T^4. Unsur istilah yang menyusunnya (konvergensi; stabilitas) diurai lebih dulu, sebab kekeliruan pada konvergensi dan stabilitas umumnya berawal dari istilah yang tertukar. Setiap lambang diperkenalkan bersama nama besaran dan satuannya, lalu dipertahankan maknanya sampai bab berakhir.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Prosedur pada konvergensi dan stabilitas bertumpu pada pakem kelompok ini: faktor pengotoran menurunkan kinerja penukar kalor berjalan. Setiap pemakaiannya ditulis sebagai urutan langkah yang dapat diperiksa ulang oleh pembaca lain.</p>
-  <ul>
-    <li>Tulis ulang soal konvergensi dan stabilitas dengan kalimat sendiri: apa datanya, apa yang dicari.</li>
-    <li>Periksa syarat berlakunya pakem pada data tersebut dan tuliskan alasan pemilihan kaidahnya di tepi pengerjaan.</li>
-    <li>Kerjakan substitusi tahap demi tahap tanpa melompat baris, jaga konsistensi satuan dan tanda pada setiap baris.</li>
-    <li>Tutup dengan uji balik: cocokkan hasil terhadap taksiran awal dan terhadap bunyi pertanyaan semula.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Satu contoh penuh membuka subbab ini: dari situasi konvergensi dan stabilitas diambil kasus yang memuat konvergensi, lalu konvergensi dan stabilitas dikerjakan mengikuti pakem sirip memperluas luas; efisiensinya di bawah 100% sampai diperoleh hasil yang ditafsirkan maknanya dalam situasi tersebut.</p>
-  <ul>
-    <li>Latihan meniru: selesaikan kasus sejajar dengan mengganti data konvergensi dari contoh, tanpa mengubah urutan langkahnya.</li>
-    <li>Latihan mengubah: susun ulang kasusnya sehingga konvergensi dan stabilitas harus dimulai dari besaran yang berbeda, dan jelaskan penyesuaian langkahnya.</li>
-    <li>Latihan menilai: bandingkan dua pengerjaan yang sama-sama sampai ke jawaban; tentukan mana yang alasannya sah dan tulis dasar penilaiannya.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Di sini konvergensi dan stabilitas dibatasi pada pokok judul subbab ini saja. Ruang subbab sebelumnya ("Salah tafsir yang lazim mengenai konvergensi dan stabilitas") dan subbab berikutnya ("Perbandingan dengan pendekatan lain dalam konvergensi dan stabilitas") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Salah tafsir yang lazim mengenai konvergensi dan stabilitas" sebagai bekal masuk; tanpa bekal itu, konvergensi dan stabilitas kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Perbandingan dengan pendekatan lain dalam konvergensi dan stabilitas", yang memakai pokok ini sebagai langkah awal pengerjaannya. Dalam susunan cabang Konversi Energi dan Termofluida, subbab ini menempati simpul yang menghubungkan konvergensi dan stabilitas dengan pakem Nusselt Nu = h L/k; Nu = 1 berarti konduksi murni; menguasainya membuat pakem-pakem tetangga dalam bab ini terbaca sebagai satu kesatuan.</p>
-
-  </details>
-
-  <details>
-  <summary><h3>F. Perbandingan dengan pendekatan lain dalam konvergensi dan stabilitas</h3></summary>
-
-  <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan konvergensi dan stabilitas secara tepat dalam rangkaian konvergensi dan stabilitas. Pada akhir subbab, pembaca sanggup membedakan konvergensi dari stabilitas dan memilih pendekatan yang tepat untuk masing-masing di dalam konvergensi dan stabilitas.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok perbandingan dengan pendekatan lain dalam konvergensi dalam konvergensi dan stabilitas</li>
-    <li>Pokok stabilitas pada subbab ini</li>
-    <li>Kerangka: LMTD lawan metode NTU-effectiveness pada penukar kalor; kerangka kerja terkait: sirip memperluas luas; efisiensinya di bawah 100%</li>
-    <li>Fokus bahasan: besaran penentu hasil pada pokok ini</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Pengertian pokok yang dikunci di subbab ini ialah konvergensi dan stabilitas, dibaca persis dalam pakem kelompok Perpindahan Kalor dan Massa: Nusselt Nu = h L/k; Nu = 1 berarti konduksi murni. Unsur istilah yang menyusunnya (konvergensi; stabilitas) diurai lebih dulu, sebab kekeliruan pada konvergensi dan stabilitas umumnya berawal dari istilah yang tertukar. Setiap lambang diperkenalkan bersama nama besaran dan satuannya, lalu dipertahankan maknanya sampai bab berakhir.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Rumus tumpuan subbab ini adalah pakem kelompok berikut: Fourier: q = -k A dT/dx pada konduksi tunak. Hubungan itu dipakai hanya setelah syarat pada data terpenuhi, bukan dihafal lepas dari konteks konvergensi dan stabilitas.</p>
-  <ul>
-    <li>Catat besaran yang diketahui dan yang ditanyakan pada konvergensi dan stabilitas, lengkap dengan satuan dan tandanya.</li>
-    <li>Tentukan kaidah dari pakem di atas yang syaratnya cocok dengan data; bila syaratnya tidak terpenuhi, kembali ke definisi pada label sebelumnya.</li>
-    <li>Ganti nilai ke dalam rumus selangkah demi selangkah — satu baris untuk satu operasi — supaya titik kekeliruan mudah dilacak.</li>
-    <li>Periksa hasil dengan taksiran kasar dan dengan memasukkannya kembali ke hubungan awal; hasil baru diterima bila kedua pemeriksaan itu lolos.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Contoh yang dikerjakan sampai tuntas memakai sebuah soal terstruktur tentang konvergensi dan stabilitas yang memuat konvergensi: diketahui dan ditanyakan ditulis lebih dulu, pakem sirip memperluas luas; efisiensinya di bawah 100% diterapkan pada konvergensi dan stabilitas baris demi baris disertai alasan tiap langkah, dan hasil akhirnya ditafsirkan kembali ke bunyi soal — tidak berhenti pada angka.</p>
-  <ul>
-    <li>Soal tiruan: kerjakan kembali contoh dengan data pada konvergensi diganti; selesaikan sebelum membuka pembahasan.</li>
-    <li>Soal ubahan: tukar besaran yang ditanyakan pada konvergensi dan stabilitas, lalu tunjukkan langkah mana yang berubah karenanya.</li>
-    <li>Soal penalaran: periksa pengerjaan teman yang disediakan di subbab ini, temukan baris pertamanya yang keliru, dan perbaiki dengan alasan tertulis.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Subbab ini hanya membahas pokok pada judulnya dalam konvergensi dan stabilitas. Ruang subbab sebelumnya ("Pertanyaan terbuka terkait konvergensi dan stabilitas") dan subbab berikutnya ("Sintesis sementara mengenai konvergensi dan stabilitas") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Pertanyaan terbuka terkait konvergensi dan stabilitas" sebagai bekal masuk; tanpa bekal itu, konvergensi dan stabilitas kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Sintesis sementara mengenai konvergensi dan stabilitas", yang memakai pokok ini sebagai langkah awal pengerjaannya. Pada peta cabang Konversi Energi dan Termofluida, pokok ini bertumpu pada pakem radiasi mengikuti Stefan-Boltzmann epsilon sigma A T^4 dan menjadi prasyarat membaca pakem lain dalam bab yang sama.</p>
-
-  </details>
-
-  <details>
-  <summary><h3>G. Sintesis sementara mengenai konvergensi dan stabilitas</h3></summary>
-
-  <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan konvergensi dan stabilitas secara tepat dalam rangkaian konvergensi dan stabilitas. Pada akhir subbab, pembaca sanggup membedakan konvergensi dari stabilitas dan memilih pendekatan yang tepat untuk masing-masing di dalam konvergensi dan stabilitas.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok sintesis sementara mengenai konvergensi dalam konvergensi dan stabilitas</li>
-    <li>Pokok stabilitas pada subbab ini</li>
-    <li>Kerangka: Nusselt Nu = h L/k; Nu = 1 berarti konduksi murni; kerangka kerja terkait: korelasi Dittus-Boelter untuk aliran turbulen dalam pipa</li>
-    <li>Fokus bahasan: butir yang diteruskan dari pokok ini ke subbab berikutnya</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Definisi kerja yang dipakai sejak subbab ini: konvergensi dan stabilitas dipahami mengikuti pakem kelompok Perpindahan Kalor dan Massa — Fourier: q = -k A dT/dx pada konduksi tunak. Istilah penyusunnya — konvergensi; stabilitas — didefinisikan satu per satu sebelum dipakai, dan istilah yang mirip tetapi berlainan makna ditegaskan batasnya terhadap pokok tetangga di dalam konvergensi dan stabilitas. Notasi serta singkatan ditulis lengkap saat pertama kali muncul (nama besaran, simbol, dan satuannya bila ada), kemudian dipakai secara konsisten sampai akhir bab; lambang yang sama tidak dibiarkan bergeser arti antar subbab.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Prosedur pada konvergensi dan stabilitas bertumpu pada pakem kelompok ini: korelasi Dittus-Boelter untuk aliran turbulen dalam pipa. Setiap pemakaiannya ditulis sebagai urutan langkah yang dapat diperiksa ulang oleh pembaca lain.</p>
-  <ul>
-    <li>Tulis ulang soal konvergensi dan stabilitas dengan kalimat sendiri: apa datanya, apa yang dicari.</li>
-    <li>Periksa syarat berlakunya pakem pada data tersebut dan tuliskan alasan pemilihan kaidahnya di tepi pengerjaan.</li>
-    <li>Kerjakan substitusi tahap demi tahap tanpa melompat baris, jaga konsistensi satuan dan tanda pada setiap baris.</li>
-    <li>Tutup dengan uji balik: cocokkan hasil terhadap taksiran awal dan terhadap bunyi pertanyaan semula.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Satu contoh penuh membuka subbab ini: dari situasi konvergensi dan stabilitas diambil kasus yang memuat konvergensi, lalu konvergensi dan stabilitas dikerjakan mengikuti pakem sirip memperluas luas; efisiensinya di bawah 100% sampai diperoleh hasil yang ditafsirkan maknanya dalam situasi tersebut.</p>
-  <ul>
-    <li>Latihan meniru: selesaikan kasus sejajar dengan mengganti data konvergensi dari contoh, tanpa mengubah urutan langkahnya.</li>
-    <li>Latihan mengubah: susun ulang kasusnya sehingga konvergensi dan stabilitas harus dimulai dari besaran yang berbeda, dan jelaskan penyesuaian langkahnya.</li>
-    <li>Latihan menilai: bandingkan dua pengerjaan yang sama-sama sampai ke jawaban; tentukan mana yang alasannya sah dan tulis dasar penilaiannya.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Subbab ini hanya membahas pokok pada judulnya dalam konvergensi dan stabilitas. Ruang subbab sebelumnya ("Perbandingan dengan pendekatan lain dalam konvergensi dan stabilitas") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Perbandingan dengan pendekatan lain dalam konvergensi dan stabilitas" sebagai bekal masuk; tanpa bekal itu, konvergensi dan stabilitas kehilangan titik berangkatnya. Sebagai subbab penutup bab, pokok ini merangkum bekal konvergensi dan stabilitas untuk dipakai pada bab berikutnya, "Sintesis dan pertanyaan terbuka: angka untuk Panas: Metode Numerik Konduksi Pengantar". Dalam susunan cabang Konversi Energi dan Termofluida, subbab ini menempati simpul yang menghubungkan konvergensi dan stabilitas dengan pakem faktor pengotoran menurunkan kinerja penukar kalor berjalan; menguasainya membuat pakem-pakem tetangga dalam bab ini terbaca sebagai satu kesatuan.</p>
-
-  </details>
-
-</details>
-
-<details>
-<summary><h2>Bab 22: Sintesis dan pertanyaan terbuka: angka untuk Panas: Metode Numerik Konduksi Pengantar</h2></summary>
-
-<p><em>Konteks bab:</em> Bab ini merupakan satu rangkaian bahasan dalam buku "Angka untuk Panas: Metode Numerik Konduksi Pengantar" (Bidang Teknik Mesin, cabang Konversi Energi dan Termofluida, kelompok Perpindahan Kalor dan Massa). Isi bab bergerak melalui pengertian sintesis dan pertanyaan terbuka buku ini dan kedudukannya dalam bab ini; Besaran penentu dan hubungan dasar sintesis dan pertanyaan terbuka buku ini; Salah tafsir yang lazim mengenai sintesis dan pertanyaan terbuka buku ini; Perbandingan dengan pendekatan lain dalam sintesis dan pertanyaan terbuka buku ini. Uraian lengkapnya mengikuti Batas Cakupan buku yang tertulis pada awal berkas, dengan sintesis dan pertanyaan terbuka: angka untuk Panas: Metode Numerik Konduksi Pengantar sebagai benang merah bahasannya.</p>
-
-  <details>
-  <summary><h3>A. Pengertian sintesis dan pertanyaan terbuka buku ini dan kedudukannya dalam bab ini</h3></summary>
-
-  <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan sintesis dan pertanyaan terbuka buku ini secara tepat dalam rangkaian sintesis dan pertanyaan terbuka: angka untuk Panas: Metode Numerik Konduksi Pengantar. Keberhasilan subbab ini tampak ketika pembaca mengerjakan ulang pokok sintesis tanpa membuka contoh dan mampu menyebutkan syarat yang membuat pengerjaannya sah.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok pengertian sintesis dalam sintesis dan pertanyaan terbuka: angka untuk Panas: Metode Numerik Konduksi Pengantar</li>
-    <li>Pokok pertanyaan terbuka buku ini pada subbab ini</li>
-    <li>Pokok kedudukannya dalam bab ini pada subbab ini</li>
-    <li>Kerangka: korelasi Dittus-Boelter untuk aliran turbulen dalam pipa; kerangka kerja terkait: faktor pengotoran menurunkan kinerja penukar kalor berjalan</li>
-    <li>Fokus bahasan: cara memeriksa kebenaran hasil pada pokok ini</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Subbab ini membuka dengan menegaskan arti sintesis dan pertanyaan terbuka buku ini sebagaimana dirumuskan pakem kelompok Perpindahan Kalor dan Massa: Fourier: q = -k A dT/dx pada konduksi tunak. Pembaca dikenalkan pada kosakata pokoknya — sintesis; pertanyaan terbuka buku ini — beserta notasi penulisannya sebelum masuk ke pengerjaan. Bila satu lambang muncul dalam dua konteks di sintesis dan pertanyaan terbuka: angka untuk Panas: Metode Numerik Konduksi Pengantar, perbedaannya ditandai secara eksplisit agar tidak terbawa keliru ke subbab berikutnya.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Kaidah hitung yang mengatur sintesis dan pertanyaan terbuka buku ini diringkas oleh pakem kelompok berikut: LMTD lawan metode NTU-effectiveness pada penukar kalor. Subbab ini menurunkan kaidah itu dari definisi, lalu memakainya dalam prosedur baku berikut.</p>
-  <ul>
-    <li>Berangkat dari definisi sintesis dan pertanyaan terbuka buku ini pada label sebelumnya, tuliskan hubungan yang menghubungkan besaran diketahui dengan yang ditanyakan.</li>
-    <li>Susun data ke bentuk yang diminta kaidah (samakan satuan, rapikan tanda, kelompokkan suku sejenis bila ada).</li>
-    <li>Jalankan prosedur baris demi baris; di setiap pergantian baris, sebutkan kaidah yang dipakai agar pengerjaan dapat diaudit.</li>
-    <li>Nilai hasil dengan dua cara: taksiran kewajaran dan pengerjaan balik dari jawaban menuju data awal.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Contoh terpandu pada subbab ini menuntaskan satu kasus sintesis dari awal sampai akhir: rumusan soal, penerapan pakem Nusselt Nu = h L/k; Nu = 1 berarti konduksi murni pada sintesis dan pertanyaan terbuka buku ini, sampai penafsiran hasil — setiap baris hitungan diberi keterangan kaidah yang sedang dipakai.</p>
-  <ul>
-    <li>Kerjakan soal dengan pola contoh tetapi data sintesis yang baru; kunci hanya memuat hasil akhir, jadi langkah harus ditulis lengkap.</li>
-    <li>Buat satu soal setara tentang sintesis dan pertanyaan terbuka buku ini dari konteks bab ini, tukarkan dengan pembaca lain, dan nilai pengerjaannya memakai daftar periksa subbab ini.</li>
-    <li>Tutup subbab dengan satu soal campuran yang memadukan subbab ini dengan subbab sebelumnya dalam bab yang sama.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Subbab ini hanya membahas pokok pada judulnya dalam sintesis dan pertanyaan terbuka: angka untuk Panas: Metode Numerik Konduksi Pengantar. Ruang subbab berikutnya ("Besaran penentu dan hubungan dasar sintesis dan pertanyaan terbuka buku ini") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Sebagai subbab pembuka, sintesis dan pertanyaan terbuka buku ini meletakkan bekal bagi seluruh rangkaian sintesis dan pertanyaan terbuka: angka untuk Panas: Metode Numerik Konduksi Pengantar. Ke depan, hasilnya diteruskan ke "Besaran penentu dan hubungan dasar sintesis dan pertanyaan terbuka buku ini", yang memakai pokok ini sebagai langkah awal pengerjaannya. Kedudukan subbab ini pada cabang Konversi Energi dan Termofluida ditopang oleh pakem faktor pengotoran menurunkan kinerja penukar kalor berjalan; dari simpul itulah jalur belajar diteruskan ke pokok lain yang memakai hasil sintesis dan pertanyaan terbuka buku ini sebagai bahan mentahnya.</p>
-
-  </details>
-
-  <details>
-  <summary><h3>B. Besaran penentu dan hubungan dasar sintesis dan pertanyaan terbuka buku ini</h3></summary>
-
-  <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan sintesis dan pertanyaan terbuka buku ini secara tepat dalam rangkaian sintesis dan pertanyaan terbuka: angka untuk Panas: Metode Numerik Konduksi Pengantar. Pada akhir subbab, pembaca sanggup membedakan sintesis dari pertanyaan terbuka buku ini dan memilih pendekatan yang tepat untuk masing-masing di dalam sintesis dan pertanyaan terbuka: angka untuk Panas: Metode Numerik Konduksi Pengantar.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok besaran penentu dalam sintesis dan pertanyaan terbuka: angka untuk Panas: Metode Numerik Konduksi Pengantar</li>
-    <li>Pokok hubungan dasar sintesis pada subbab ini</li>
-    <li>Pokok pertanyaan terbuka buku ini pada subbab ini</li>
-    <li>Kerangka: Fourier: q = -k A dT/dx pada konduksi tunak; kerangka kerja terkait: Nusselt Nu = h L/k; Nu = 1 berarti konduksi murni</li>
-    <li>Fokus bahasan: besaran penentu hasil pada pokok ini</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Pengertian pokok yang dikunci di subbab ini ialah sintesis dan pertanyaan terbuka buku ini, dibaca persis dalam pakem kelompok Perpindahan Kalor dan Massa: Fourier: q = -k A dT/dx pada konduksi tunak. Unsur istilah yang menyusunnya (sintesis; pertanyaan terbuka buku ini) diurai lebih dulu, sebab kekeliruan pada sintesis dan pertanyaan terbuka: angka untuk Panas: Metode Numerik Konduksi Pengantar umumnya berawal dari istilah yang tertukar. Setiap lambang diperkenalkan bersama nama besaran dan satuannya, lalu dipertahankan maknanya sampai bab berakhir.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Rumus tumpuan subbab ini adalah pakem kelompok berikut: LMTD lawan metode NTU-effectiveness pada penukar kalor. Hubungan itu dipakai hanya setelah syarat pada data terpenuhi, bukan dihafal lepas dari konteks sintesis dan pertanyaan terbuka buku ini.</p>
-  <ul>
-    <li>Catat besaran yang diketahui dan yang ditanyakan pada sintesis dan pertanyaan terbuka buku ini, lengkap dengan satuan dan tandanya.</li>
-    <li>Tentukan kaidah dari pakem di atas yang syaratnya cocok dengan data; bila syaratnya tidak terpenuhi, kembali ke definisi pada label sebelumnya.</li>
-    <li>Ganti nilai ke dalam rumus selangkah demi selangkah — satu baris untuk satu operasi — supaya titik kekeliruan mudah dilacak.</li>
-    <li>Periksa hasil dengan taksiran kasar dan dengan memasukkannya kembali ke hubungan awal; hasil baru diterima bila kedua pemeriksaan itu lolos.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Contoh yang dikerjakan sampai tuntas memakai sebuah soal terstruktur tentang sintesis dan pertanyaan terbuka: angka untuk Panas: Metode Numerik Konduksi Pengantar yang memuat sintesis: diketahui dan ditanyakan ditulis lebih dulu, pakem Nusselt Nu = h L/k; Nu = 1 berarti konduksi murni diterapkan pada sintesis dan pertanyaan terbuka buku ini baris demi baris disertai alasan tiap langkah, dan hasil akhirnya ditafsirkan kembali ke bunyi soal — tidak berhenti pada angka.</p>
-  <ul>
-    <li>Soal tiruan: kerjakan kembali contoh dengan data pada sintesis diganti; selesaikan sebelum membuka pembahasan.</li>
-    <li>Soal ubahan: tukar besaran yang ditanyakan pada sintesis dan pertanyaan terbuka buku ini, lalu tunjukkan langkah mana yang berubah karenanya.</li>
-    <li>Soal penalaran: periksa pengerjaan teman yang disediakan di subbab ini, temukan baris pertamanya yang keliru, dan perbaiki dengan alasan tertulis.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Ruang lingkup subbab ini ialah pokok judulnya di dalam sintesis dan pertanyaan terbuka: angka untuk Panas: Metode Numerik Konduksi Pengantar. Ruang subbab sebelumnya ("Pengertian sintesis dan pertanyaan terbuka buku ini dan kedudukannya dalam bab ini") dan subbab berikutnya ("Salah tafsir yang lazim mengenai sintesis dan pertanyaan terbuka buku ini") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Pengertian sintesis dan pertanyaan terbuka buku ini dan kedudukannya dalam bab ini" sebagai bekal masuk; tanpa bekal itu, sintesis dan pertanyaan terbuka buku ini kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Salah tafsir yang lazim mengenai sintesis dan pertanyaan terbuka buku ini", yang memakai pokok ini sebagai langkah awal pengerjaannya. Pada peta cabang Konversi Energi dan Termofluida, pokok ini bertumpu pada pakem faktor pengotoran menurunkan kinerja penukar kalor berjalan dan menjadi prasyarat membaca pakem lain dalam bab yang sama.</p>
-
-  <h4>Kesalahan umum</h4>
-  <p>Kekeliruan yang paling sering muncul pada sintesis dan pertanyaan terbuka buku ini ialah melompat ke hitungan sebelum memeriksa syarat kaidah yang dipakai (LMTD lawan metode NTU-effectiveness pada penukar kalor); hasilnya tampak rapi padahal tidak berlaku. Subbab ini menandai titik periksa syarat itu secara eksplisit dan menampilkan satu pengerjaan keliru yang lalu diperbaiki baris demi baris.</p>
-
-  </details>
-
-  <details>
-  <summary><h3>C. Salah tafsir yang lazim mengenai sintesis dan pertanyaan terbuka buku ini</h3></summary>
-
-  <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan sintesis dan pertanyaan terbuka buku ini secara tepat dalam rangkaian sintesis dan pertanyaan terbuka: angka untuk Panas: Metode Numerik Konduksi Pengantar. Tujuan ini terukur dari langkah tertulis yang lengkap pada soal setara mengenai sintesis — bukan dari jawaban akhir yang ditebak tanpa alasan.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok salah tafsir yang lazim mengenai sintesis dalam sintesis dan pertanyaan terbuka: angka untuk Panas: Metode Numerik Konduksi Pengantar</li>
-    <li>Pokok pertanyaan terbuka buku ini pada subbab ini</li>
-    <li>Kerangka: faktor pengotoran menurunkan kinerja penukar kalor berjalan; kerangka kerja terkait: Nusselt Nu = h L/k; Nu = 1 berarti konduksi murni</li>
-    <li>Fokus bahasan: pengertian dan kedudukan pokok ini dalam babnya</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Definisi kerja yang dipakai sejak subbab ini: sintesis dan pertanyaan terbuka buku ini dipahami mengikuti pakem kelompok Perpindahan Kalor dan Massa — LMTD lawan metode NTU-effectiveness pada penukar kalor. Pembaca dikenalkan pada kosakata pokoknya — sintesis; pertanyaan terbuka buku ini — beserta notasi penulisannya sebelum masuk ke pengerjaan. Bila satu lambang muncul dalam dua konteks di sintesis dan pertanyaan terbuka: angka untuk Panas: Metode Numerik Konduksi Pengantar, perbedaannya ditandai secara eksplisit agar tidak terbawa keliru ke subbab berikutnya.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Prosedur pada sintesis dan pertanyaan terbuka buku ini bertumpu pada pakem kelompok ini: Nusselt Nu = h L/k; Nu = 1 berarti konduksi murni. Setiap pemakaiannya ditulis sebagai urutan langkah yang dapat diperiksa ulang oleh pembaca lain.</p>
-  <ul>
-    <li>Tulis ulang soal sintesis dan pertanyaan terbuka buku ini dengan kalimat sendiri: apa datanya, apa yang dicari.</li>
-    <li>Periksa syarat berlakunya pakem pada data tersebut dan tuliskan alasan pemilihan kaidahnya di tepi pengerjaan.</li>
-    <li>Kerjakan substitusi tahap demi tahap tanpa melompat baris, jaga konsistensi satuan dan tanda pada setiap baris.</li>
-    <li>Tutup dengan uji balik: cocokkan hasil terhadap taksiran awal dan terhadap bunyi pertanyaan semula.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Satu contoh penuh membuka subbab ini: dari situasi sintesis dan pertanyaan terbuka: angka untuk Panas: Metode Numerik Konduksi Pengantar diambil kasus yang memuat sintesis, lalu sintesis dan pertanyaan terbuka buku ini dikerjakan mengikuti pakem Fourier: q = -k A dT/dx pada konduksi tunak sampai diperoleh hasil yang ditafsirkan maknanya dalam situasi tersebut.</p>
-  <ul>
-    <li>Latihan meniru: selesaikan kasus sejajar dengan mengganti data sintesis dari contoh, tanpa mengubah urutan langkahnya.</li>
-    <li>Latihan mengubah: susun ulang kasusnya sehingga sintesis dan pertanyaan terbuka buku ini harus dimulai dari besaran yang berbeda, dan jelaskan penyesuaian langkahnya.</li>
-    <li>Latihan menilai: bandingkan dua pengerjaan yang sama-sama sampai ke jawaban; tentukan mana yang alasannya sah dan tulis dasar penilaiannya.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Ruang lingkup subbab ini ialah pokok judulnya di dalam sintesis dan pertanyaan terbuka: angka untuk Panas: Metode Numerik Konduksi Pengantar. Ruang subbab sebelumnya ("Besaran penentu dan hubungan dasar sintesis dan pertanyaan terbuka buku ini") dan subbab berikutnya ("Perbandingan dengan pendekatan lain dalam sintesis dan pertanyaan terbuka buku ini") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Besaran penentu dan hubungan dasar sintesis dan pertanyaan terbuka buku ini" sebagai bekal masuk; tanpa bekal itu, sintesis dan pertanyaan terbuka buku ini kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Perbandingan dengan pendekatan lain dalam sintesis dan pertanyaan terbuka buku ini", yang memakai pokok ini sebagai langkah awal pengerjaannya. Dalam susunan cabang Konversi Energi dan Termofluida, subbab ini menempati simpul yang menghubungkan sintesis dan pertanyaan terbuka: angka untuk Panas: Metode Numerik Konduksi Pengantar dengan pakem faktor pengotoran menurunkan kinerja penukar kalor berjalan; menguasainya membuat pakem-pakem tetangga dalam bab ini terbaca sebagai satu kesatuan.</p>
-
-  <h4>Kesalahan umum</h4>
-  <p>Pada sintesis dan pertanyaan terbuka buku ini, kekeliruan khas pembaca adalah tertukar antara sintesis dan pertanyaan terbuka buku ini, serta lalai menuliskan satuan atau tanda pada hasil antara. Karena itu subbab ini meletakkan dua pengerjaan berdampingan — yang keliru dan yang benar — dan meminta pembaca menemukan baris pertama yang menyimpang sebelum membaca perbaikannya.</p>
-
-  </details>
-
-  <details>
-  <summary><h3>D. Perbandingan dengan pendekatan lain dalam sintesis dan pertanyaan terbuka buku ini</h3></summary>
-
-  <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan sintesis dan pertanyaan terbuka buku ini secara tepat dalam rangkaian sintesis dan pertanyaan terbuka: angka untuk Panas: Metode Numerik Konduksi Pengantar. Keberhasilan subbab ini tampak ketika pembaca mengerjakan ulang pokok sintesis tanpa membuka contoh dan mampu menyebutkan syarat yang membuat pengerjaannya sah.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok perbandingan dengan pendekatan lain dalam sintesis dalam sintesis dan pertanyaan terbuka: angka untuk Panas: Metode Numerik Konduksi Pengantar</li>
-    <li>Pokok pertanyaan terbuka buku ini pada subbab ini</li>
-    <li>Kerangka: faktor pengotoran menurunkan kinerja penukar kalor berjalan; dimensi hitung terkait: LMTD lawan metode NTU-effectiveness pada penukar kalor</li>
-    <li>Fokus bahasan: batas penggunaannya di luar konteks bab ini</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Definisi kerja yang dipakai sejak subbab ini: sintesis dan pertanyaan terbuka buku ini dipahami mengikuti pakem kelompok Perpindahan Kalor dan Massa — LMTD lawan metode NTU-effectiveness pada penukar kalor. Pembaca dikenalkan pada kosakata pokoknya — sintesis; pertanyaan terbuka buku ini — beserta notasi penulisannya sebelum masuk ke pengerjaan. Bila satu lambang muncul dalam dua konteks di sintesis dan pertanyaan terbuka: angka untuk Panas: Metode Numerik Konduksi Pengantar, perbedaannya ditandai secara eksplisit agar tidak terbawa keliru ke subbab berikutnya.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Prosedur pada sintesis dan pertanyaan terbuka buku ini bertumpu pada pakem kelompok ini: Nusselt Nu = h L/k; Nu = 1 berarti konduksi murni. Setiap pemakaiannya ditulis sebagai urutan langkah yang dapat diperiksa ulang oleh pembaca lain.</p>
-  <ul>
-    <li>Tulis ulang soal sintesis dan pertanyaan terbuka buku ini dengan kalimat sendiri: apa datanya, apa yang dicari.</li>
-    <li>Periksa syarat berlakunya pakem pada data tersebut dan tuliskan alasan pemilihan kaidahnya di tepi pengerjaan.</li>
-    <li>Kerjakan substitusi tahap demi tahap tanpa melompat baris, jaga konsistensi satuan dan tanda pada setiap baris.</li>
-    <li>Tutup dengan uji balik: cocokkan hasil terhadap taksiran awal dan terhadap bunyi pertanyaan semula.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Satu contoh penuh membuka subbab ini: dari situasi sintesis dan pertanyaan terbuka: angka untuk Panas: Metode Numerik Konduksi Pengantar diambil kasus yang memuat sintesis, lalu sintesis dan pertanyaan terbuka buku ini dikerjakan mengikuti pakem Fourier: q = -k A dT/dx pada konduksi tunak sampai diperoleh hasil yang ditafsirkan maknanya dalam situasi tersebut.</p>
-  <ul>
-    <li>Latihan meniru: selesaikan kasus sejajar dengan mengganti data sintesis dari contoh, tanpa mengubah urutan langkahnya.</li>
-    <li>Latihan mengubah: susun ulang kasusnya sehingga sintesis dan pertanyaan terbuka buku ini harus dimulai dari besaran yang berbeda, dan jelaskan penyesuaian langkahnya.</li>
-    <li>Latihan menilai: bandingkan dua pengerjaan yang sama-sama sampai ke jawaban; tentukan mana yang alasannya sah dan tulis dasar penilaiannya.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Di sini sintesis dan pertanyaan terbuka: angka untuk Panas: Metode Numerik Konduksi Pengantar dibatasi pada pokok judul subbab ini saja. Ruang subbab sebelumnya ("Salah tafsir yang lazim mengenai sintesis dan pertanyaan terbuka buku ini") dan subbab berikutnya ("Sintesis sementara mengenai sintesis dan pertanyaan terbuka buku ini") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Salah tafsir yang lazim mengenai sintesis dan pertanyaan terbuka buku ini" sebagai bekal masuk; tanpa bekal itu, sintesis dan pertanyaan terbuka buku ini kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Sintesis sementara mengenai sintesis dan pertanyaan terbuka buku ini", yang memakai pokok ini sebagai langkah awal pengerjaannya. Dalam susunan cabang Konversi Energi dan Termofluida, subbab ini menempati simpul yang menghubungkan sintesis dan pertanyaan terbuka: angka untuk Panas: Metode Numerik Konduksi Pengantar dengan pakem korelasi Dittus-Boelter untuk aliran turbulen dalam pipa; menguasainya membuat pakem-pakem tetangga dalam bab ini terbaca sebagai satu kesatuan.</p>
-
-  </details>
-
-  <details>
-  <summary><h3>E. Sintesis sementara mengenai sintesis dan pertanyaan terbuka buku ini</h3></summary>
-
-  <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan sintesis dan pertanyaan terbuka buku ini secara tepat dalam rangkaian sintesis dan pertanyaan terbuka: angka untuk Panas: Metode Numerik Konduksi Pengantar. Pada akhir subbab, pembaca sanggup membedakan sintesis dari pertanyaan terbuka buku ini dan memilih pendekatan yang tepat untuk masing-masing di dalam sintesis dan pertanyaan terbuka: angka untuk Panas: Metode Numerik Konduksi Pengantar.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok sintesis sementara mengenai sintesis dalam sintesis dan pertanyaan terbuka: angka untuk Panas: Metode Numerik Konduksi Pengantar</li>
-    <li>Pokok pertanyaan terbuka buku ini pada subbab ini</li>
-    <li>Kerangka: Fourier: q = -k A dT/dx pada konduksi tunak; dimensi hitung terkait: LMTD lawan metode NTU-effectiveness pada penukar kalor</li>
-    <li>Fokus bahasan: batas penggunaannya di luar konteks bab ini</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Pengertian pokok yang dikunci di subbab ini ialah sintesis dan pertanyaan terbuka buku ini, dibaca persis dalam pakem kelompok Perpindahan Kalor dan Massa: LMTD lawan metode NTU-effectiveness pada penukar kalor. Istilah penyusunnya — sintesis; pertanyaan terbuka buku ini — didefinisikan satu per satu sebelum dipakai, dan istilah yang mirip tetapi berlainan makna ditegaskan batasnya terhadap pokok tetangga di dalam sintesis dan pertanyaan terbuka: angka untuk Panas: Metode Numerik Konduksi Pengantar. Notasi serta singkatan ditulis lengkap saat pertama kali muncul (nama besaran, simbol, dan satuannya bila ada), kemudian dipakai secara konsisten sampai akhir bab; lambang yang sama tidak dibiarkan bergeser arti antar subbab.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Rumus tumpuan subbab ini adalah pakem kelompok berikut: Nusselt Nu = h L/k; Nu = 1 berarti konduksi murni. Hubungan itu dipakai hanya setelah syarat pada data terpenuhi, bukan dihafal lepas dari konteks sintesis dan pertanyaan terbuka buku ini.</p>
-  <ul>
-    <li>Catat besaran yang diketahui dan yang ditanyakan pada sintesis dan pertanyaan terbuka buku ini, lengkap dengan satuan dan tandanya.</li>
-    <li>Tentukan kaidah dari pakem di atas yang syaratnya cocok dengan data; bila syaratnya tidak terpenuhi, kembali ke definisi pada label sebelumnya.</li>
-    <li>Ganti nilai ke dalam rumus selangkah demi selangkah — satu baris untuk satu operasi — supaya titik kekeliruan mudah dilacak.</li>
-    <li>Periksa hasil dengan taksiran kasar dan dengan memasukkannya kembali ke hubungan awal; hasil baru diterima bila kedua pemeriksaan itu lolos.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Contoh yang dikerjakan sampai tuntas memakai sebuah soal terstruktur tentang sintesis dan pertanyaan terbuka: angka untuk Panas: Metode Numerik Konduksi Pengantar yang memuat sintesis: diketahui dan ditanyakan ditulis lebih dulu, pakem Fourier: q = -k A dT/dx pada konduksi tunak diterapkan pada sintesis dan pertanyaan terbuka buku ini baris demi baris disertai alasan tiap langkah, dan hasil akhirnya ditafsirkan kembali ke bunyi soal — tidak berhenti pada angka.</p>
-  <ul>
-    <li>Soal tiruan: kerjakan kembali contoh dengan data pada sintesis diganti; selesaikan sebelum membuka pembahasan.</li>
-    <li>Soal ubahan: tukar besaran yang ditanyakan pada sintesis dan pertanyaan terbuka buku ini, lalu tunjukkan langkah mana yang berubah karenanya.</li>
-    <li>Soal penalaran: periksa pengerjaan teman yang disediakan di subbab ini, temukan baris pertamanya yang keliru, dan perbaiki dengan alasan tertulis.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Ruang lingkup subbab ini ialah pokok judulnya di dalam sintesis dan pertanyaan terbuka: angka untuk Panas: Metode Numerik Konduksi Pengantar. Ruang subbab sebelumnya ("Perbandingan dengan pendekatan lain dalam sintesis dan pertanyaan terbuka buku ini") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Perbandingan dengan pendekatan lain dalam sintesis dan pertanyaan terbuka buku ini" sebagai bekal masuk; tanpa bekal itu, sintesis dan pertanyaan terbuka buku ini kehilangan titik berangkatnya. Sebagai subbab penutup, pokok ini menjadi bekal akhir buku dan jembatan ke buku lain dalam kelompok Perpindahan Kalor dan Massa. Pada peta cabang Konversi Energi dan Termofluida, pokok ini bertumpu pada pakem radiasi mengikuti Stefan-Boltzmann epsilon sigma A T^4 dan menjadi prasyarat membaca pakem lain dalam bab yang sama.</p>
-
-  </details>
-
+<summary><h2>Daftar Pustaka Utama</h2></summary>
+<ul>
+  <li>Bergman, T. L., Lavine, A. S., Incropera, F. P., &amp; DeWitt, D. P. (2018). <em>Fundamentals of Heat and Mass Transfer</em> (ed. ke-8). Hoboken, NJ: John Wiley &amp; Sons. ISBN 978-1-119-35388-1.</li>
+  <li>Çengel, Y. A., &amp; Ghajar, A. J. (2020). <em>Heat and Mass Transfer: Fundamentals &amp; Applications</em> (ed. ke-6, SI Units). New York: McGraw-Hill Education. ISBN 978-1-260-57000-7 (edisi Asia SI: ISBN 978-981-315-896-2).</li>
+  <li>Patankar, S. V. (1980). <em>Numerical Heat Transfer and Fluid Flow</em>. Washington, DC / Boca Raton, FL: Hemisphere Publishing Corporation / CRC Press (Taylor &amp; Francis). ISBN 978-0-89116-522-4 (e-book: ISBN 978-1-315-27513-0).</li>
+  <li>Özişik, M. N., Orlande, H. R. B., Colaço, M. J., &amp; Cotta, R. M. (2017). <em>Finite Difference Methods in Heat Transfer</em> (ed. ke-2). Boca Raton, FL: CRC Press (Taylor &amp; Francis). ISBN 978-1-4822-4345-1.</li>
+  <li>ASME V&amp;V 20-2009. <em>Standard for Verification and Validation in Computational Fluid Dynamics and Heat Transfer</em>. New York: American Society of Mechanical Engineers.</li>
+</ul>
 </details>
