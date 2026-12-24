@@ -1,2726 +1,2903 @@
 <h1>Evolusi Galaksi: Dari Gas ke Penuaan</h1>
 
 <h2>Daftar Bab Buku 27</h2>
-<p><strong>Identitas Buku:</strong> Bidang 03. FISIKA — Cabang Astrofisika, Kosmologi, dan Relativitas — Rumpun Galaksi dan Medium Antarbintang (Buku 27). Membahas fisika siklus hidup galaksi sejak keruntuhan gas awal di dalam halo materi gelap, akresi mode dingin dan panas, pembentukan piringan, konversi gas ke bintang, starburst, umpan balik bintang dan lubang hitam supermasif, penggabungan (merger), transformasi morfologi, quenching massa maupun lingkungan, evolusi kimia, sejarah pembentukan bintang kosmik, hingga simulasi hidrodinamika modern. Buku ini tidak mengulang klasifikasi morfologi statis Hubble (Buku 25), anatomi rinci Bima Sakti (Buku 26), maupun mikrofisika fase ISM dan debu (Buku 28).</p>
-<ol>
-<li>Bab 1: Peta Evolusi Galaksi dan Siklus Barion Kosmik (5 subbab)</li>
-<li>Bab 2: Keruntuhan Halo Materi Gelap dan Teori Pendinginan Gas (5 subbab)</li>
-<li>Bab 3: Akresi Gas Mode Dingin vs Mode Panas (5 subbab)</li>
-<li>Bab 4: Pembentukan Piringan Galaksi dan Kekekalan Momentum Sudut (5 subbab)</li>
-<li>Bab 5: Konversi Gas ke Bintang dan Hukum Kennicutt–Schmidt (5 subbab)</li>
-<li>Bab 6: Barisan Utama Pembentukan Bintang (Star-Forming Main Sequence) (5 subbab)</li>
-<li>Bab 7: Galaksi Starburst, ULIRG, dan Pemicu Ledakan Bintang (5 subbab)</li>
-<li>Bab 8: Umpan Balik Bintang (Stellar Feedback) dan Angin Galaksi (5 subbab)</li>
-<li>Bab 9: Lubang Hitam Supermasif dan Korelasi Ko-evolusi Galaksi (5 subbab)</li>
-<li>Bab 10: Umpan Balik AGN: Mode Quasar dan Mode Radio (5 subbab)</li>
-<li>Bab 11: Interaksi Gravitasi dan Penggabungan (Merger) Galaksi (5 subbab)</li>
-<li>Bab 12: Transformasi Morfologi: Dari Spiral Menuju S0 dan Eliptik (5 subbab)</li>
-<li>Bab 13: Quenching Massa (Mass Quenching) dan Transisi Bimodalitas Warna (5 subbab)</li>
-<li>Bab 14: Quenching Lingkungan: Ram-Pressure Stripping dan Strangulation (5 subbab)</li>
-<li>Bab 15: Relasi Morfologi–Kerapatan dan Evolusi Galaksi Klaster (5 subbab)</li>
-<li>Bab 16: Evolusi Kimia, Metalicity, dan Relasi Massa–Metalicity (MZR) (5 subbab)</li>
-<li>Bab 17: Sejarah Pembentukan Bintang Kosmik dan Galaksi Redshift Tinggi (5 subbab)</li>
-<li>Bab 18: Pemodelan Semi-Analitik, Simulasi Hidrodinamika, dan Sintesis Penuaan Galaksi (6 subbab)</li>
-</ol>
+
+<p><strong>Batas Cakupan:</strong> Evolusi jangka panjang populasi galaksi sepanjang waktu kosmik: siklus barion dan neraca massa, bimodalitas warna–massa dan lembah hijau, riwayat pembentukan bintang kosmik (Madau–Dickinson) dan downsizing, akresi mode dingin versus mode panas, ketidakstabilan Toomre, hukum Kennicutt–Schmidt dan efisiensi pembentukan bintang, deret utama (MS), evolusi kimiawi (closed/leaky/accreting box, MZR, FMR, [α/Fe]), starburst, umpan balik bintang/angin galaksi, dampak quenching AGN mode kuasar/radio, penggabungan galaksi (mergers) dan transformasi spiral ke eliptik, evolusi sekuler (batang, pseudobulge, migrasi radial), efek lingkungan (ram-pressure stripping, strangulation, harassment), quenching massa versus lingkungan, sintesis populasi bintang (SSP) dan penuaan spektral, galaksi pasif z tinggi era JWST, serta sintesis simulasi kosmologis. TIDAK membahas klasifikasi morfologi statis Hubble secara rinci (milik Buku 25), tidak membahas profil struktural lokal Bima Sakti (milik Buku 26), tidak membahas fisika mikro debu/gas/nebula (milik Buku 28), tidak membahas evolusi sisa supernova dan nebula planeter tunggal (milik Buku 29), tidak membahas struktur gugus galaksi dan jaring kosmos skala Mpc (milik Buku 30), tidak membahas fisika cakram akresi, BLR, torus, dan unifikasi AGN (milik Buku 31), serta tidak membahas studi kasus pengukuran kurva rotasi spiral (milik Buku 32).</p>
 
 <details>
-<summary><h2>Bab 1: Peta Evolusi Galaksi dan Siklus Barion Kosmik</h2></summary>
-<p><strong>Catatan:</strong> Bab pembuka memetakan pertanyaan sentral evolusi galaksi, inventaris barion dalam halo materi gelap, dan batas cakupan terhadap Buku 25, 26, dan 28.</p>
+<summary><h2>Bab 1: Peta Konsep Evolusi Galaksi dan Siklus Barion</h2></summary>
+<p><strong>Catatan:</strong> Bab pembuka ini memetakan alur fisis perubahan galaksi dari reservoir gas primordial menuju populasi bintang tua yang pasif, sekaligus menetapkan garis demarkasi tegas dengan buku-buku tetangga di rumpun Galaksi dan Medium Antarbintang.</p>
 <details>
-<summary><h3>A. Kerangka Siklus Barion dalam Ekosistem Galaksi</h3></summary>
-<p><strong>Brief:</strong> Merumuskan evolusi galaksi sebagai sistem terbuka yang diatur oleh keseimbangan aliran gas masuk, pembentukan bintang, daur ulang logam, dan pengeluaran angin galaksi.</p>
+<summary><h3>A. Kedudukan Evolusi Galaksi di antara Buku Tetangga</h3></summary>
+<p><strong>Brief:</strong> Menetapkan fokus Buku 27 pada dinamika perubahan populasi galaksi sepanjang waktu kosmik, bukan taksonomi statis atau fisika mikro ISM.</p>
 <h4>Tujuan</h4>
-<p>Mampu menuliskan persamaan kontinuitas massa gas dan bintang galaksi serta mengidentifikasi lima komponen utama siklus barion.</p>
+<p>Mampu membedakan persoalan evolusi jangka panjang galaksi dari klasifikasi morfologi, profil Bima Sakti, dan fisika mesin inti AGN.</p>
 <h4>Poin bahasan</h4>
 <ul>
-<li>Aliran masuk (infall) gas primal dari medium antargalaksi (IGM) melalui filamen jaring kosmik</li>
-<li>Pengendapan gas di medium antarbintang (ISM) sebelum berubah menjadi bintang dengan efisiensi rendah</li>
-<li>Pengembalian massa dan unsur berat (recycling) melalui angin bintang dan ledakan supernova</li>
-<li>Aliran keluar (outflow) gas panas ke medium sirkumgalaksi (CGM) akibat umpan balik bintang atau AGN</li>
-<li>Batas kajian buku ini: dinamika waktu hidup galaksi, bukan taksonomi statis Hubble (Buku 25) atau anatomi rinci Bima Sakti (Buku 26)</li>
+<li>Buku 25 memetakan urutan Hubble dan morfologi statis; Buku 27 menelusuri bagaimana galaksi berpindah lintas kelas tersebut.</li>
+<li>Buku 26 membahas profil struktural lokal Bima Sakti; Buku 28 dan 29 mengurai fisika debu, gas, nebula, dan sisa supernova.</li>
+<li>Buku 30 mencakup gugus galaksi dan jaring kosmos; Buku 31 mengulas fisika cakram akresi dan jet AGN; Buku 32 membedah kurva rotasi spiral.</li>
+<li>Buku 27 memusatkan perhatian pada siklus barion, efisiensi pembentukan bintang, mekanisme quenching, dan penuaan spektral.</li>
 </ul>
 <h4>Definisi &amp; notasi</h4>
-<p>Laju aliran masuk gas Mdot_in, laju pembentukan bintang SFR (psi), fraksi pengembalian massa R (0,28–0,46 tergantung IMF), dan faktor beban massa eta = Mdot_out / SFR.</p>
+<p>Evolusi galaksi adalah perubahan sifat teramati galaksi (massa bintang M_*, laju pembentukan bintang SFR, fraksi gas f_gas, metalisitas Z, dan morfologi) terhadap waktu kosmik t atau pergeseran merah z.</p>
 <h4>Rumus &amp; prosedur</h4>
-<ul>
-<li>Persamaan neraca massa gas: dM_gas/dt = Mdot_in - (1 - R + eta) * SFR.</li>
-<li>Persamaan neraca massa bintang: dM_*/dt = (1 - R) * SFR.</li>
-<li>Evaluasi kondisi kuasi-setimbang (bathtub model): dM_gas/dt ≈ 0 menghasilkan SFR ≈ Mdot_in / (1 - R + eta).</li>
-</ul>
-<h4>Contoh &amp; latihan</h4>
-<p>Contoh: Sebuah galaksi pada z = 0 memiliki Mdot_in = 6 M_Sun/yr, fraksi pengembalian R = 0,4, dan faktor beban massa eta = 1,4. Pada keadaan kuasi-setimbang, SFR = 6 / (1 - 0,4 + 1,4) = 6 / 2,0 = 3,0 M_Sun/yr, sedangkan laju aliran keluarnya Mdot_out = 1,4 × 3,0 = 4,2 M_Sun/yr.</p>
-<ul><li>Latihan meniru: Hitung SFR kuasi-setimbang dan Mdot_out jika Mdot_in = 15 M_Sun/yr, R = 0,4, dan eta = 2,1.</li><li>Latihan mengubah: Jika eta turun dari 2,0 menjadi 0,5 saat Mdot_in tetap 10 M_Sun/yr dan R = 0,4, berapa persen kenaikan SFR kuasi-setimbangnya?</li></ul>
-<h4>Batas Cakupan</h4>
-<p>Model bathtub satu zona tidak memodelkan gradien radial maupun variasi spasial aliran gas.</p>
-<h4>Keterkaitan</h4>
-<p>Menjadi tulang punggung konseptual bagi Bab 3 (akresi), Bab 5 (SFR), Bab 8 (outflow), dan Bab 16 (kimia).</p>
-<p><strong>Sumber:</strong> Bouché et al. (2010), Astrophys. J. 718, 1001; Lilly et al. (2013), Astrophys. J. 772, 119.</p>
-</details>
-<details>
-<summary><h3>B. Efisiensi Pembentukan Bintang Global dan Relasi Massa Bintang–Halo (SMHM)</h3></summary>
-<p><strong>Brief:</strong> Menjelaskan mengapa hanya sebagian kecil barion kosmik yang berhasil berubah menjadi bintang di galaksi pada berbagai skala massa halo.</p>
-<h4>Tujuan</h4>
-<p>Mampu menghitung efisiensi pembentukan bintang f_star = M_* / (f_b M_h) dan menafsirkan puncak efisiensi pada M_h ≈ 10^12 M_Sun.</p>
-<h4>Poin bahasan</h4>
-<ul>
-<li>Fraksi barion kosmik universal f_b = Omega_b / Omega_m ≈ 0,157 membatasi total gas maksimum dalam setiap halo</li>
-<li>Efisiensi bintang memuncak hanya ~20% pada massa halo M_h ≈ 10^12 M_Sun (skala Bima Sakti)</li>
-<li>Di halo bermassa rendah (M_h &lt; 10^11 M_Sun), umpan balik supernova dan reionisasi menekan efisiensi</li>
-<li>Di halo bermassa tinggi (M_h &gt; 10^13 M_Sun), pendinginan lambat dan umpan balik AGN menghambat pembentukan bintang</li>
-</ul>
-<h4>Definisi &amp; notasi</h4>
-<p>f_b = 0,157; efisiensi terintegrasi epsilon_SF = M_* / (f_b M_h); massa halo puncak M_1 ≈ 10^12 M_Sun (Behroozi et al. 2013).</p>
-<h4>Rumus &amp; prosedur</h4>
-<ul>
-<li>Hitung massa barion maksimum halo: M_b,max = f_b * M_h.</li>
-<li>Hitung efisiensi pembentukan bintang: epsilon_SF = M_* / M_b,max.</li>
-<li>Bandingkan kurva SMHM pada z = 0 dan z = 2 untuk melihat pergeseran M_1.</li>
-</ul>
-<h4>Contoh &amp; latihan</h4>
-<p>Contoh: Sebuah halo bermassa M_h = 1,0 × 10^12 M_Sun memiliki M_b,max = 0,157 × 10^12 = 1,57 × 10^11 M_Sun. Jika massa bintang galaksinya M_* = 3,14 × 10^10 M_Sun, maka epsilon_SF = 3,14 × 10^10 / 1,57 × 10^11 = 0,20 (20%). Sebaliknya, pada halo klaster M_h = 10^14 M_Sun dengan galaksi pusat M_* = 3,14 × 10^11 M_Sun, epsilon_SF turun drastis menjadi 0,02 (2%).</p>
-<ul><li>Latihan meniru: Hitung epsilon_SF bagi galaksi katai dengan M_h = 10^10 M_Sun dan M_* = 1,57 × 10^7 M_Sun.</li><li>Latihan mengubah: Mengapa puncak efisiensi epsilon_SF ~ 20% bertepatan secara fisis dengan perpotongan rezim dominasi umpan balik supernova dan AGN?</li></ul>
-<h4>Batas Cakupan</h4>
-<p>Tidak menurunkan metode abundance matching maupun lensa gravitasi lemah untuk mengukur M_h.</p>
-<h4>Keterkaitan</h4>
-<p>Menghubungkan inventaris barion (1A) dengan mekanisme penekanan di halo ringan (Bab 8) dan berat (Bab 10).</p>
-<p><strong>Sumber:</strong> Behroozi et al. (2013), Astrophys. J. 770, 57; Moster et al. (2013), MNRAS 428, 3121.</p>
-</details>
-<details>
-<summary><h3>C. Skala Waktu Fundamental dalam Kehidupan Galaksi</h3></summary>
-<p><strong>Brief:</strong> Menyusun hierarki skala waktu dinamika, jatuh bebas, pendinginan, deplesi gas, dan usia Hubble sebagai alat diagnostik utama evolusi.</p>
-<h4>Tujuan</h4>
-<p>Mampu menghitung dan membandingkan t_dyn, t_cool, t_dep, dan t_H(z) untuk menentukan rezim evolusi suatu galaksi.</p>
-<h4>Poin bahasan</h4>
-<ul>
-<li>Waktu dinamik t_dyn = R / V_rot mengendalikan kecepatan respons gravitasi dan pencampuran orbital</li>
-<li>Waktu pendinginan radiatif t_cool menentukan apakah gas halo langsung runtuh atau membentuk korona panas stabil</li>
-<li>Waktu deplesi gas t_dep = M_gas / SFR mengukur seberapa lama cadangan gas bertahan tanpa pasokan baru</li>
-<li>Perbandingan terhadap waktu Hubble t_H(z) membedakan proses cepat (mergers/starburst) dari proses sekular (miliar tahun)</li>
-</ul>
-<h4>Definisi &amp; notasi</h4>
-<p>t_dyn (Gyr); t_ff = sqrt(3 pi / (32 G rho)); t_dep = M_gas / SFR; t_H(z) ≈ 13,8 Gyr pada z = 0.</p>
-<h4>Rumus &amp; prosedur</h4>
-<ul>
-<li>Ubah kecepatan ke kpc/Gyr (1 km/s ≈ 1,0227 kpc/Gyr) sebelum menghitung t_dyn = R / V.</li>
-<li>Hitung t_dep = M_gas / SFR dalam satuan Gyr.</li>
-<li>Tentukan apakah galaksi memerlukan pengisian ulang gas (jika t_dep &lt;&lt; t_H).</li>
-</ul>
-<h4>Contoh &amp; latihan</h4>
-<p>Contoh: Galaksi spiral serupa Bima Sakti dengan R = 10 kpc dan V = 220 km/s (225,0 kpc/Gyr) memiliki t_dyn = 10 / 225,0 = 0,044 Gyr (44 Myr; periode orbit penuh 2 pi t_dyn ≈ 279 Myr). Jika M_gas = 5 × 10^9 M_Sun dan SFR = 2 M_Sun/yr, maka t_dep = 2,5 Gyr — jauh lebih singkat daripada t_H = 13,8 Gyr, membuktikan perlunya akresi gas berkelanjutan.</p>
-<ul><li>Latihan meniru: Hitung t_dyn (dalam Myr) dan t_dep (dalam Gyr) bagi galaksi starburst dengan R = 2 kpc, V = 200 km/s, M_gas = 10^10 M_Sun, dan SFR = 100 M_Sun/yr.</li><li>Latihan mengubah: Mengapa waktu deplesi galaksi spiral normal sekitar 2 Gyr tidak berarti seluruh spiral padam dalam 2 Gyr terakhir?</li></ul>
-<h4>Batas Cakupan</h4>
-<p>Mengasumsikan profil kecepatan datar dan mengabaikan variasi kepadatan gas radial.</p>
-<h4>Keterkaitan</h4>
-<p>Dipakai berulang kali dalam analisis pendinginan (Bab 2), hukum Kennicutt–Schmidt (Bab 5), dan quenching (Bab 13–14).</p>
-<p><strong>Sumber:</strong> Mo, van den Bosch & White (2010), Galaxy Formation and Evolution, Cambridge University Press.</p>
-</details>
-<details>
-<summary><h3>D. Bimodalitas Populasi Galaksi: Awan Biru, Lembah Hijau, dan Urutan Merah</h3></summary>
-<p><strong>Brief:</strong> Menelaah pemisahan statistik warna dan laju pembentukan bintang spesifik (sSFR) sebagai bukti empiris transisi penuaan galaksi.</p>
-<h4>Tujuan</h4>
-<p>Mampu memetakan galaksi ke Awan Biru, Lembah Hijau, atau Urutan Merah menggunakan warna (u - r) dan sSFR.</p>
-<h4>Poin bahasan</h4>
-<ul>
-<li>Distribusi warna optik galaksi lokal menunjukkan dua puncak tegas: blue cloud dan red sequence (Baldry et al. 2004)</li>
-<li>Laju pembentukan bintang spesifik sSFR = SFR / M_* lebih kebal terhadap debu daripada warna optik semata</li>
-<li>Kepadatan populasi rendah di green valley mengisyaratkan laju transisi penuaan yang relatif cepat (~0,5–2 Gyr)</li>
-<li>Korelasi kuat antara bimodalitas warna dengan massa bintang (~3 × 10^10 M_Sun) dan lingkungan lokal</li>
-</ul>
-<h4>Definisi &amp; notasi</h4>
-<p>sSFR = SFR / M_* (yr^-1); ambang pemisahan pasif vs aktif pada z = 0 biasanya sSFR ≈ 10^-11 yr^-1; waktu penggandaan massa t_double = 1 / sSFR.</p>
-<h4>Rumus &amp; prosedur</h4>
-<ul>
-<li>Hitung sSFR = SFR / M_* dan nyatakan dalam yr^-1 atau Gyr^-1.</li>
-<li>Hitung t_double = 1 / sSFR dan bandingkan dengan usia alam semesta t_0 ≈ 13,8 Gyr.</li>
-<li>Klasifikasikan sebagai pembentuk bintang aktif bila t_double &lt; t_0.</li>
-</ul>
-<h4>Contoh &amp; latihan</h4>
-<p>Contoh: Galaksi A (M_* = 10^10 M_Sun, SFR = 2 M_Sun/yr) memiliki sSFR = 2 × 10^-10 yr^-1 sehingga t_double = 5 Gyr (&lt; 13,8 Gyr, aktif/biru). Galaksi B (M_* = 10^11 M_Sun, SFR = 0,2 M_Sun/yr) memiliki sSFR = 2 × 10^-12 yr^-1 sehingga t_double = 500 Gyr (&gt;&gt; 13,8 Gyr, pasif/merah).</p>
-<ul><li>Latihan meniru: Tentukan sSFR dan status evolusi galaksi dengan M_* = 5 × 10^10 M_Sun dan SFR = 0,25 M_Sun/yr.</li><li>Latihan mengubah: Mengapa galaksi spiral miring (edge-on) yang kaya debu bisa tampak merah di diagram warna–magnitudo meski sebenarnya aktif membentuk bintang?</li></ul>
-<h4>Batas Cakupan</h4>
-<p>Tidak membahas pemisahan morfologi Hubble secara geometris (sudah di Buku 25).</p>
-<h4>Keterkaitan</h4>
-<p>Menjadi bukti observasional yang akan dijelaskan secara mekanistik di Bab 13 (mass quenching) dan Bab 14 (environmental quenching).</p>
-<p><strong>Sumber:</strong> Baldry et al. (2004), Astrophys. J. 600, 681; Schawinski et al. (2014), MNRAS 440, 889.</p>
-</details>
-<details>
-<summary><h3>E. Batas Cakupan dan Metode Rekonstruksi Sejarah Galaksi</h3></summary>
-<p><strong>Brief:</strong> Membedakan dua pendekatan observasional utama: arkeologi fosil galaksi lokal dan metode lookback lintas redshift.</p>
-<h4>Tujuan</h4>
-<p>Mampu memilih pendekatan lookback (abundance matching/penomoran konstan) atau arkeologi bintang (CMD/SED) sesuai pertanyaan evolusi.</p>
-<h4>Poin bahasan</h4>
-<ul>
-<li>Arkeologi galaksi memanfaatkan spektrum dan populasi bintang tua di z ≈ 0 untuk merekonstruksi sejarah pembentukan bintang (SFH)</li>
-<li>Pendekatan lookback membandingkan statistik populasi pada redshift tinggi (z = 1–6) menggunakan survei dalam</li>
-<li>Bias progenitor (progenitor bias): galaksi yang paling lama padam muncul lebih awal di urutan merah</li>
-<li>Keterkaitan antar-buku: gas dingin rinci ISM ada di Buku 28; fisika kosmologi latar ada di cabang kosmologi</li>
-</ul>
-<h4>Definisi &amp; notasi</h4>
-<p>Lookback time t_L(z); SFH psi(t); densitas bilangan kumulatif n(&gt;M_*).</p>
-<h4>Rumus &amp; prosedur</h4>
-<ul>
-<li>Bandingkan evolusi densitas massa bintang pada n(&gt;M_*) konstan untuk menghindari bias pemadaman selektif.</li>
-<li>Periksa efek degenerasi usia–metalicity pada indeks spektrum optik (H_beta, Fe, Mg).</li>
-</ul>
-<h4>Contoh &amp; latihan</h4>
-<p>Contoh: Jika densitas bilangan galaksi pasif n_pass meningkat dari 1 × 10^-4 Mpc^-3 pada z = 1 menjadi 4 × 10^-4 Mpc^-3 pada z = 0, maka 75% galaksi pasif modern baru mengalami pemadaman dalam ~7,7 Gyr terakhir — usia rata-rata spektrumnya akan tampak lebih muda daripada galaksi yang sudah padam sejak z = 2 (efek progenitor bias).</p>
-<ul><li>Latihan meniru: Sebuah survei menemukan bahwa fraksi galaksi merah meningkat dua kali lipat sejak z = 0,8. Jelaskan mengapa rata-rata usia bintang populasi merah di z = 0 lebih muda daripada prediksi penuaan pasif murni dari z = 0,8.</li><li>Latihan mengubah: Kapan metode arkeologi bintang lebih unggul daripada survei lookback berbasis fotometri?</li></ul>
-<h4>Batas Cakupan</h4>
-<p>Tidak menurunkan kode sintesis populasi bintang (SPS) seperti BC03 secara algoritmik.</p>
-<h4>Keterkaitan</h4>
-<p>Menutup kerangka metodologi Bab 1 sebelum masuk ke fisika keruntuhan halo di Bab 2.</p>
-<p><strong>Sumber:</strong> van Dokkum et al. (2010), Astrophys. J. 709, 1018; Conroy (2013), Annu. Rev. Astron. Astrophys. 51, 393.</p>
-</details>
-</details>
-<details>
-<summary><h2>Bab 2: Keruntuhan Halo Materi Gelap dan Teori Pendinginan Gas</h2></summary>
-<p><strong>Catatan:</strong> Membahas pembentukan sumur potensial materi gelap, temperatur virial, fungsi pendinginan radiatif, dan kriteria klasik White–Rees (1978).</p>
-<details>
-<summary><h3>A. Keruntuhan Sferis dan Pembentukan Halo Materi Gelap</h3></summary>
-<p><strong>Brief:</strong> Menjelaskan bagaimana gangguan kerapatan kecil tumbuh menjadi halo tervirialisasi yang menjadi kerangka gravitasi galaksi.</p>
-<h4>Tujuan</h4>
-<p>Mampu menghitung radius virial R_vir, massa virial M_vir, dan kecepatan sirkular V_vir untuk halo pada redshift z.</p>
-<h4>Poin bahasan</h4>
-<ul>
-<li>Model top-hat keruntuhan sferis memprediksi overdensitas kritis delta_c ≈ 1,686 saat runtuh</li>
-<li>Setelah relaksasi keras (violent relaxation), halo mencapai kerapatan rata-rata ~200 kali kerapatan kritis semesta rho_c(z)</li>
-<li>Teorema virial 2K + U = 0 mengaitkan kecepatan sirkular dan massa halo</li>
-<li>Penggabungan hierarkis (bottom-up): halo kecil terbentuk lebih dahulu lalu bergabung menjadi halo masif</li>
-</ul>
-<h4>Definisi &amp; notasi</h4>
-<p>rho_c(z) = 3 H(z)^2 / (8 pi G); M_200 = (4 pi / 3) R_200^3 (200 rho_c); V_200 = sqrt(G M_200 / R_200).</p>
-<h4>Rumus &amp; prosedur</h4>
-<ul>
-<li>Gunakan H(z) untuk menghitung kerapatan kritis rho_c(z).</li>
-<li>Hitung R_200 = [3 M_200 / (800 pi rho_c)]^(1/3).</li>
-<li>Hitung V_200 = sqrt(G M_200 / R_200).</li>
-</ul>
-<h4>Contoh &amp; latihan</h4>
-<p>Contoh: Pada z = 0 (H_0 = 70 km s^-1 Mpc^-1, rho_c ≈ 1,36 × 10^11 M_Sun Mpc^-3), halo bermassa M_200 = 1,0 × 10^12 M_Sun memiliki R_200 = [3×10^12 / (800 pi × 1,36×10^11)]^(1/3) = 0,206 Mpc (206 kpc). Kecepatan sirkular virialnya V_200 = sqrt(4,302×10^-6 × 10^12 / 206) = 144,5 km/s.</p>
-<ul><li>Latihan meniru: Hitung R_200 dan V_200 pada z = 0 untuk halo klaster bermassa M_200 = 1,0 × 10^14 M_Sun.</li><li>Latihan mengubah: Pada massa halo tetap M_200 = 10^12 M_Sun, bagaimana perubahan R_200 dan V_200 jika redshift naik ke z = 2 (di mana H(z) ≈ 3 H_0)?</li></ul>
-<h4>Batas Cakupan</h4>
-<p>Tidak membahas derivasi penuh fungsi massa halo Press–Schechter dari spektrum daya primordial.</p>
-<h4>Keterkaitan</h4>
-<p>Menjadi prasyarat bagi temperatur virial (2B) dan waktu pendinginan White–Rees (2D).</p>
-<p><strong>Sumber:</strong> Mo, van den Bosch & White (2010), Galaxy Formation and Evolution; Navarro, Frenk & White (1997), Astrophys. J. 490, 493.</p>
-</details>
-<details>
-<summary><h3>B. Temperatur Virial dan Kejut Virial pada Gas Halo</h3></summary>
-<p><strong>Brief:</strong> Menurunkan temperatur gas yang terpanaskan secara adiabatik dan melalui gelombang kejut ketika jatuh ke dalam sumur potensial halo.</p>
-<h4>Tujuan</h4>
-<p>Mampu menghitung temperatur virial T_vir dari massa/kecepatan sirkular halo dan mengidentifikasi fase ionisasi gas.</p>
-<h4>Poin bahasan</h4>
-<ul>
-<li>Gas yang jatuh mengikuti materi gelap mengalami kompresi dan kejut virial (virial shock) hingga energi kinetik berubah menjadi termal</li>
-<li>Untuk gas terionisasi penuh dengan berat molekul rata-rata mu ≈ 0,59, T_vir sebanding dengan V_vir^2</li>
-<li>Halo katai memiliki T_vir ~ 10^4 K; halo Bima Sakti ~ 10^6 K; halo klaster ~ 10^7–10^8 K</li>
-<li>Temperatur virial menentukan mekanisme pendinginan radiatif dominan yang bekerja di dalam halo</li>
-</ul>
-<h4>Definisi &amp; notasi</h4>
-<p>T_vir = (mu m_p V_vir^2) / (2 k_B); mu = 0,59 untuk plasma primal H+He terionisasi penuh; m_p = 1,673 × 10^-27 kg.</p>
-<h4>Rumus &amp; prosedur</h4>
-<ul>
-<li>Konversikan V_vir dari km/s ke m/s.</li>
-<li>Hitung T_vir = mu m_p V_vir^2 / (2 k_B) dalam Kelvin.</li>
-<li>Periksa apakah T_vir melampaui batas ionisasi hidrogen (10^4 K).</li>
-</ul>
-<h4>Contoh &amp; latihan</h4>
-<p>Contoh: Untuk halo skala Bima Sakti dengan V_vir = 144,5 km/s = 1,445 × 10^5 m/s: T_vir = (0,59 × 1,673×10^-27 × (1,445×10^5)^2) / (2 × 1,381×10^-23) = 7,46 × 10^5 K (~7,5 × 10^5 K). Gas berada pada rezim sinar-X lunak / EUV.</p>
-<ul><li>Latihan meniru: Hitung T_vir untuk halo klaster dengan V_vir = 1.000 km/s (mu = 0,59).</li><li>Latihan mengubah: Mengapa halo mini dengan T_vir &lt; 10^4 K pada z &gt; 6 sulit mendinginkan gas primal tanpa molekul H_2?</li></ul>
-<h4>Batas Cakupan</h4>
-<p>Mengasumsikan isotermalitas; profil temperatur non-isotermal di korona klaster tidak diturunkan.</p>
-<h4>Keterkaitan</h4>
-<p>Menentukan nilai fungsi pendinginan Lambda(T, Z) di Subbab 2C.</p>
-<p><strong>Sumber:</strong> White & Rees (1978), MNRAS 183, 341; Rees & Ostriker (1977), MNRAS 179, 541.</p>
-</details>
-<details>
-<summary><h3>C. Fungsi Pendinginan Radiatif Lambda(T, Z) pada Gas Astrofisika</h3></summary>
-<p><strong>Brief:</strong> Menganalisis proses kehilangan energi termal dua benda yang mengendalikan keruntuhan gas dari 10^4 K hingga 10^8 K.</p>
-<h4>Tujuan</h4>
-<p>Mampu membedakan rezim dominasi pendinginan atomik, garis logam, dan bremsstrahlung termal beserta ketergantungan metalicity.</p>
-<h4>Poin bahasan</h4>
-<ul>
-<li>Pada T &lt; 10^4 K, gas hidrogen netral hampir tidak memancar secara atomik (hanya pendinginan garis halus &amp; H_2)</li>
-<li>Puncak pendinginan di 10^4–10^5 K disebabkan eksitasi tumbukan H I, He II, dan garis terlarang oksigen/karbon</li>
-<li>Pada 10^5–10^7 K, keberadaan unsur berat (logam Z) menaikkan Lambda(T, Z) hingga lebih dari satu orde magnitudo</li>
-<li>Di atas T &gt; 10^7 K, pendinginan didominasi bremsstrahlung termal (free-free) yang sebanding dengan T^(1/2)</li>
-</ul>
-<h4>Definisi &amp; notasi</h4>
-<p>Laju kehilangan energi per satuan volume: L_cool = n_e n_H Lambda(T, Z) (erg s^-1 cm^-3).</p>
-<h4>Rumus &amp; prosedur</h4>
-<ul>
-<li>Identifikasi temperatur T dan metalicity Z/Z_Sun gas.</li>
-<li>Pilih rezim Lambda(T, Z): garis logam (~10^-22 erg cm^3 s^-1 di 10^5–10^6 K untuk Z ≈ Z_Sun) atau bremsstrahlung (~1,4×10^-27 T^(1/2) g_ff).</li>
-<li>Evaluasi laju kehilangan energi per volume.</li>
-</ul>
-<h4>Contoh &amp; latihan</h4>
-<p>Contoh: Pada halo bersuhu T = 10^6 K dengan kerapatan partikel n = 10^-3 cm^-3 dan gas diperkaya (Z = 0,3 Z_Sun, Lambda ≈ 3 × 10^-23 erg cm^3 s^-1), laju pendinginan volumetrik adalah L_cool = n^2 Lambda = 10^-6 × 3×10^-23 = 3 × 10^-29 erg cm^-3 s^-1. Bila gas benar-benar primal (Z = 0, Lambda ≈ 3 × 10^-24), pendinginan melambat sepuluh kali lipat.</p>
-<ul><li>Latihan meniru: Hitung L_cool untuk gas klaster panas dengan T = 4 × 10^7 K, n = 10^-3 cm^-3, dan Lambda_ff ≈ 9 × 10^-24 erg cm^3 s^-1.</li><li>Latihan mengubah: Mengapa pengayaan logam oleh generasi bintang pertama mempercepat pendinginan gas di sekitar galaksi masa berikutnya?</li></ul>
-<h4>Batas Cakupan</h4>
-<p>Tidak membahas pemanasan fotoionisasi oleh latar belakang UV kosmik secara rinci.</p>
-<h4>Keterkaitan</h4>
-<p>Dipakai langsung pada kriteria waktu pendinginan White–Rees (2D).</p>
-<p><strong>Sumber:</strong> Sutherland & Dopita (1993), Astrophys. J. Suppl. 88, 253; White & Rees (1978), MNRAS 183, 341.</p>
-</details>
-<details>
-<summary><h3>D. Kriteria Pendinginan White–Rees (1978) dan Massa Karakteristik Galaksi</h3></summary>
-<p><strong>Brief:</strong> Menjelaskan bagaimana perbandingan waktu pendinginan terhadap waktu jatuh bebas menghasilkan batas atas massa galaksi tunggal.</p>
-<h4>Tujuan</h4>
-<p>Mampu menghitung t_cool dan radius pendinginan r_cool untuk menentukan rezim keruntuhan cepat vs kesetimbangan hidrostatik.</p>
-<h4>Poin bahasan</h4>
-<ul>
-<li>Waktu pendinginan t_cool = (3/2) n k_B T / (n_e n_H Lambda(T, Z)) berbanding terbalik dengan kerapatan n</li>
-<li>Jika t_cool &lt; t_ff, gas kehilangan penyangga tekanan seketika dan runtuh menuju pusat membentuk galaksi</li>
-<li>Jika t_cool &gt; t_ff, gas membentuk atmosfer panas kuasi-hidrostatik yang mendingin sangat lambat</li>
-<li>Kriteria ini menjelaskan mengapa galaksi masif tidak tumbuh tanpa batas hingga ukuran massa klaster</li>
-</ul>
-<h4>Definisi &amp; notasi</h4>
-<p>t_cool (s atau Gyr); radius pendinginan r_cool di mana t_cool(r_cool) = t_H(z); kerapatan n (cm^-3).</p>
-<h4>Rumus &amp; prosedur</h4>
-<ul>
-<li>Hitung energi termal volumetrik u = (3/2) n k_B T.</li>
-<li>Hitung t_cool = u / (n_e n_H Lambda) (untuk plasma terionisasi penuh n ≈ 2 n_H ≈ 2 n_e, sehingga t_cool ≈ 3 k_B T / (n Lambda)).</li>
-<li>Bandingkan terhadap t_ff ≈ 1 / sqrt(G rho).</li>
-</ul>
-<h4>Contoh &amp; latihan</h4>
-<p>Contoh: Dengan aproksimasi plasma n_e = n_H = n/2, pada T = 10^6 K, n = 10^-3 cm^-3, Lambda = 3×10^-23 erg cm^3 s^-1: k_B T = 1,381×10^-10 erg, sehingga t_cool ≈ 3 × 1,381×10^-10 / (10^-3 × 3×10^-23) = 1,38 × 10^16 s ≈ 0,44 Gyr. Pada kerapatan lebih tipis n = 10^-4 cm^-3, t_cool membengkak menjadi 4,4 Gyr.</p>
-<ul><li>Latihan meniru: Hitung t_cool (dalam Gyr) untuk gas korona klaster pada T = 5 × 10^7 K, n = 10^-3 cm^-3, dan Lambda = 10^-23 erg cm^3 s^-1.</li><li>Latihan mengubah: Apa konsekuensi fisisnya bagi pembentukan galaksi pusat klaster (BCG) bila hanya pendinginan radiatif murni yang bekerja?</li></ul>
-<h4>Batas Cakupan</h4>
-<p>Model sferis simetris ini tidak memasukkan aliran filamen dingin non-sferis (dibahas di Bab 3).</p>
-<h4>Keterkaitan</h4>
-<p>Menjadi landasan historis sebelum koreksi aliran dingin (Bab 3) dan masalah overcooling (2E).</p>
-<p><strong>Sumber:</strong> White & Rees (1978), MNRAS 183, 341; Rees & Ostriker (1977), MNRAS 179, 541.</p>
-</details>
-<details>
-<summary><h3>E. Masalah Pendinginan Berlebih (Overcooling Problem) dalam Model Klasik</h3></summary>
-<p><strong>Brief:</strong> Menganalisis mengapa model pendinginan murni gagal mereproduksi kelangkaan galaksi katai dan galaksi super-masif.</p>
-<h4>Tujuan</h4>
-<p>Mampu membandingkan prediksi fungsi luminositas tanpa umpan balik terhadap observasi SDSS dan mengidentifikasi kebutuhan pemanasan tambahan.</p>
-<h4>Poin bahasan</h4>
-<ul>
-<li>Tanpa umpan balik, hampir seluruh gas di halo bermassa kecil dan sedang mendingin terlalu cepat menjadi bintang</li>
-<li>Prediksi teoretis menghasilkan terlalu banyak galaksi redup (faint-end excess) dan terlalu banyak galaksi sangat terang (bright-end excess)</li>
-<li>Di klaster galaksi (seperti Perseus dan Virgo), gas sinar-X pusat tidak memproduksi laju pembentukan bintang ratusan M_Sun/yr seperti prediksi cooling flow klasik</li>
-<li>Kegagalan ini memotivasi dua pilar modern: umpan balik bintang/supernova (Bab 8) dan umpan balik AGN (Bab 10)</li>
-</ul>
-<h4>Definisi &amp; notasi</h4>
-<p>Laju deposisi massa pendinginan klasik Mdot_cool = (2/5) (mu m_p L_X) / (k_B T); rasio M_star/M_halo berlebih.</p>
-<h4>Rumus &amp; prosedur</h4>
-<ul>
-<li>Bandingkan SFR aktual galaksi pusat klaster terhadap Mdot_cool yang diturunkan dari luminositas sinar-X L_X.</li>
-<li>Identifikasi ketidaksesuaian orde magnitudo pada kedua ujung fungsi massa bintang.</li>
-</ul>
-<h4>Contoh &amp; latihan</h4>
-<p>Contoh: Sebuah klaster kaya dengan L_X = 5 × 10^44 erg/s dan T = 4 × 10^7 K (k_B T = 5,52 × 10^-9 erg) memprediksi laju pendinginan klasik Mdot_cool ≈ (2/5)(0,59 × 1,673×10^-24 × 5×10^44) / 5,52×10^-9 = 3,57 × 10^28 g/s ≈ 567 M_Sun/yr. Namun observasi hanya menemukan SFR ~ 10–30 M_Sun/yr — selisih lebih dari satu orde magnitudo!</p>
-<ul><li>Latihan meniru: Hitung prediksi Mdot_cool klasik (dalam M_Sun/yr) untuk gugus sinar-X ber-L_X = 1 × 10^44 erg/s dan T = 2 × 10^7 K.</li><li>Latihan mengubah: Sumber energi apakah yang terbukti mampu menyeimbangkan kehilangan energi sinar-X 10^44–10^45 erg/s di pusat klaster?</li></ul>
-<h4>Batas Cakupan</h4>
-<p>Tidak membahas rinci mekanisme jet radio AGN (dibahas khusus di Bab 10).</p>
-<h4>Keterkaitan</h4>
-<p>Menutup Bab 2 dengan menjembatani teori klasik ke paradigma modern akresi gas (Bab 3) dan umpan balik (Bab 8 & 10).</p>
-<p><strong>Sumber:</strong> White & Frenk (1991), Astrophys. J. 379, 52; Fabian (2012), Annu. Rev. Astron. Astrophys. 50, 455.</p>
-</details>
-</details>
-<details>
-<summary><h2>Bab 3: Akresi Gas Mode Dingin vs Mode Panas</h2></summary>
-<p><strong>Catatan:</strong> Merevisi paradigma White–Rees dengan penemuan simulasi modern tentang aliran filamen dingin (cold streams) dan transisi massa kejut M_shock.</p>
-<details>
-<summary><h3>A. Kegagalan Asumsi Kejut Sferis pada Halo Bermassa Rendah</h3></summary>
-<p><strong>Brief:</strong> Menjelaskan mengapa gas di halo kecil tidak pernah memanas ke temperatur virial sebelum mencapai piringan galaksi.</p>
-<h4>Tujuan</h4>
-<p>Mampu menjelaskan batas kestabilan gelombang kejut virial berdasarkan perbandingan laju pendinginan terhadap laju kompresi.</p>
-<h4>Poin bahasan</h4>
-<ul>
-<li>Simulasi hidrodinamika (Kereš et al. 2005) menunjukkan bahwa banyak partikel gas yang masuk ke galaksi tidak pernah melampaui T ≈ 2,5 × 10^5 K</li>
-<li>Gas masuk langsung secara dingin (T ~ 10^4–10^5 K) tanpa membentuk halo panas penyangga</li>
-<li>Dominasi mode dingin sangat kuat pada redshift tinggi (z &gt; 2) dan pada halo bermassa rendah di semua zaman</li>
-</ul>
-<h4>Definisi &amp; notasi</h4>
-<p>Akresi mode dingin (T_max &lt; 2,5 × 10^5 K sepanjang sejarah akresi); akresi mode panas (T_max &gt;= 2,5 × 10^5 K).</p>
-<h4>Rumus &amp; prosedur</h4>
-<ul>
-<li>Gunakan kriteria ambang temperatur maksimum historis partikel gas untuk memisahkan fraksi dingin vs panas.</li>
-<li>Periksa stabilitas kejut: t_cool &lt; t_comp menyebabkan kejut runtuh seketika.</li>
-</ul>
-<h4>Contoh &amp; latihan</h4>
-<p>Contoh: Dalam simulasi Kereš et al. (2005), halo dengan massa M_h = 10^11 M_Sun pada z = 0 memperoleh lebih dari 80% pasokan gasnya melalui akresi mode dingin, sedangkan halo M_h = 10^13 M_Sun memperoleh lebih dari 80% melalui mode panas.</p>
-<ul><li>Latihan meniru: Sebuah partikel gas memiliki temperatur maksimum T_max = 1,2 × 10^5 K sebelum mendarat di piringan galaksi. Termasuk mode akresi apakah partikel tersebut?</li><li>Latihan mengubah: Mengapa perbedaan antara T_max di bawah dan di atas 2,5 × 10^5 K memiliki implikasi besar terhadap laju pasokan bahan bakar bintang pada z = 2–3?</li></ul>
-<h4>Batas Cakupan</h4>
-<p>Sensitivitas numerik antar-kode SPH vs moving-mesh (AREPO) dibahas khusus di Subbab 3E.</p>
-<h4>Keterkaitan</h4>
-<p>Memperbarui model pendinginan klasik (Bab 2D) dan menyiapkan landasan ambang massa kejut (3B).</p>
-<p><strong>Sumber:</strong> Kereš et al. (2005), MNRAS 363, 2–28; Kereš et al. (2009), MNRAS 395, 160–179.</p>
-</details>
-<details>
-<summary><h3>B. Ambang Massa Kejut Virial M_shock (Dekel & Birnboim 2006)</h3></summary>
-<p><strong>Brief:</strong> Menurunkan skala massa transisi universal yang memisahkan galaksi ber-halo dingin dan ber-halo panas.</p>
-<h4>Tujuan</h4>
-<p>Mampu memperkirakan M_shock dan menjelaskan mengapa nilainya relatif konstan terhadap redshift pada kisaran 10^11,5–10^12 M_Sun.</p>
-<h4>Poin bahasan</h4>
-<ul>
-<li>Gelombang kejut stabil di radius virial hanya dapat bertahan bila tekanan pasca-kejut mendukung bobot gas baru yang masuk</li>
-<li>Analisis analitik Dekel &amp; Birnboim (2006) menghasilkan massa kritis M_shock ≈ 10^11,8–10^12 M_Sun</li>
-<li>Nilai M_shock sangat kebal terhadap perubahan redshift, menjadikannya salah satu penjelasan paling alami bagi skala bimodalitas galaksi (M_* ≈ 3 × 10^10 M_Sun)</li>
-</ul>
-<h4>Definisi &amp; notasi</h4>
-<p>M_shock ≈ 6 × 10^11 M_Sun (skala khas transisi stabilitas kejut); epsilon_shock = t_cool / t_comp.</p>
-<h4>Rumus &amp; prosedur</h4>
-<ul>
-<li>Evaluasi syarat kestabilan kejut: kejut stabil terbentuk bila M_h &gt;= M_shock.</li>
-<li>Kaitkan M_shock dengan massa bintang transisi melalui M_* ≈ epsilon_SF * f_b * M_shock.</li>
-</ul>
-<h4>Contoh &amp; latihan</h4>
-<p>Contoh: Mengambil M_shock = 1,0 × 10^12 M_Sun, f_b = 0,157, dan efisiensi puncak epsilon_SF = 0,20, kita memperoleh massa bintang transisi M_* = 0,20 × 0,157 × 10^12 = 3,14 × 10^10 M_Sun — sangat cocok dengan titik balik bimodalitas warna lokal SDSS (~3 × 10^10 M_Sun).</p>
-<ul><li>Latihan meniru: Hitung perkiraan massa bintang transisi M_* bila M_shock = 6 × 10^11 M_Sun, f_b = 0,157, dan epsilon_SF = 0,18.</li><li>Latihan mengubah: Bagaimana peningkatan metalicity gas halo (Z) memengaruhi posisi M_shock (menggesernya ke massa lebih tinggi atau lebih rendah)?</li></ul>
-<h4>Batas Cakupan</h4>
-<p>Mengabaikan efek pemanasan tambahan dari umpan balik AGN radio.</p>
-<h4>Keterkaitan</h4>
-<p>Menghubungkan teori akresi langsung ke transisi quenching massa di Bab 13.</p>
-<p><strong>Sumber:</strong> Dekel & Birnboim (2006), MNRAS 368, 2–20.</p>
-</details>
-<details>
-<summary><h3>C. Aliran Dingin Filamen (Cold Streams) pada Redshift Tinggi</h3></summary>
-<p><strong>Brief:</strong> Menjelaskan bagaimana filamen padat jaring kosmik mampu menembus atmosfer halo panas pada z &gt;= 2.</p>
-<h4>Tujuan</h4>
-<p>Mampu membandingkan tiga rezim akresi di bidang massa halo–redshift (M_h vs z).</p>
-<h4>Poin bahasan</h4>
-<ul>
-<li>Pada z &gt;= 2, halo bermassa M_h &gt;= M_shock (10^12–10^13 M_Sun) berada di simpul filamen padat yang lebih tipis daripada radius virial</li>
-<li>Filamen dingin berkerapatan tinggi memiliki t_cool sangat singkat sehingga sanggup menembus korona panas tanpa hancur oleh kejut</li>
-<li>Mekanisme cold streams in hot media memasok gas sangat cepat untuk menopang starburst z = 2–3 tanpa perlu merger besar</li>
-</ul>
-<h4>Definisi &amp; notasi</h4>
-<p>Rezim tiga daerah Dekel &amp; Birnboim (2006): (1) cold flows (M_h &lt; M_shock), (2) cold streams in hot media (M_h &gt; M_shock, z &gt;= 2), (3) hot-only (M_h &gt; M_shock, z &lt; 2).</p>
-<h4>Rumus &amp; prosedur</h4>
-<ul>
-<li>Posisikan pasangan (M_h, z) suatu halo dalam diagram batas M_shock dan garis penembusan aliran dingin M_stream(z).</li>
-<li>Tentukan apakah pembentukan bintang galaksi masih dipasok filamen dingin.</li>
-</ul>
-<h4>Contoh &amp; latihan</h4>
-<p>Contoh: Sebuah halo masif M_h = 3 × 10^12 M_Sun pada z = 2,5 masih menerima aliran dingin filamen sehingga galaksinya aktif membentuk bintang pada SFR ~ 50–100 M_Sun/yr. Pada z = 0,5, halo bermassa sama sudah tertutup oleh korona panas tanpa aliran dingin sehingga pasokan gas bintang berhenti (starvation).</p>
-<ul><li>Latihan meniru: Klasifikasikan mode pasokan gas untuk dua halo: (a) M_h = 2 × 10^11 M_Sun di z = 0, dan (b) M_h = 5 × 10^12 M_Sun di z = 0,2.</li><li>Latihan mengubah: Mengapa aliran dingin filamen sulit terdeteksi secara langsung melalui emisi Lyman-alpha (Ly-alpha) tanpa pengamatan ultra-dalam?</li></ul>
-<h4>Batas Cakupan</h4>
-<p>Ketidakstabilan hidrodinamika Kelvin–Helmholtz pada dinding filamen hanya dibahas secara kualitatif.</p>
-<h4>Keterkaitan</h4>
-<p>Menjadi kunci untuk memahami puncak sejarah pembentukan bintang kosmik pada z ≈ 2 (Bab 17).</p>
-<p><strong>Sumber:</strong> Dekel et al. (2009), Nature 457, 451–454; Dekel & Birnboim (2006), MNRAS 368, 2–20.</p>
-</details>
-<details>
-<summary><h3>D. Laju Akresi Barion dan Waktu Pengisian Ulang Bahan Bakar</h3></summary>
-<p><strong>Brief:</strong> Mengukur laju masuknya gas barion ke halo dan membandingkannya terhadap laju pembentukan bintang galaksi.</p>
-<h4>Tujuan</h4>
-<p>Mampu menghitung laju akresi barion Mdot_b sebagai fungsi massa halo dan redshift menggunakan rumus penskalaan kosmologis.</p>
-<h4>Poin bahasan</h4>
-<ul>
-<li>Dari simulasi Lambda-CDM, laju pertumbuhan massa halo rata-rata mengikuti hukum pangkat terhadap M_h dan (1 + z)^2,2–2,5</li>
-<li>Pada z = 2, laju akresi gas hampir 10–15 kali lebih tinggi dibandingkan pada z = 0 untuk massa halo yang sama</li>
-<li>Laju akresi inilah yang mendorong tinggi-rendahnya kurva Main Sequence galaksi lintas zaman</li>
-</ul>
-<h4>Definisi &amp; notasi</h4>
-<p>Mdot_b ≈ 6,6 f_b (M_h / 10^12 M_Sun)^1,15 (1 + z)^2,25 (dalam 10^0 M_Sun/yr setelah normalisasi Dekel et al. 2009: Mdot_b ≈ 6,6 (M_h/10^12)^1,15 (1+z)^2,25 M_Sun/yr).</p>
-<h4>Rumus &amp; prosedur</h4>
-<ul>
-<li>Substitusi M_h (dalam satuan 10^12 M_Sun) dan (1 + z) ke persamaan aproksimasi Dekel et al. (2009).</li>
-<li>Bandingkan Mdot_b terhadap SFR galaksi untuk menghitung fraksi konversi f_eff = SFR / Mdot_b.</li>
-</ul>
-<h4>Contoh &amp; latihan</h4>
-<p>Contoh: Untuk halo M_h = 1,0 × 10^12 M_Sun, pada z = 0 diperoleh Mdot_b ≈ 6,6 × (1)^1,15 × (1)^2,25 = 6,6 M_Sun/yr. Pada z = 2, nilai (1 + z)^2,25 = 3^2,25 = 11,84, sehingga Mdot_b ≈ 6,6 × 11,84 = 78,2 M_Sun/yr — selaras dengan tingginya SFR galaksi z = 2.</p>
-<ul><li>Latihan meniru: Hitung Mdot_b untuk halo bermassa M_h = 2,0 × 10^12 M_Sun pada z = 1 (gunakan 2^1,15 = 2,22 dan 2^2,25 = 4,76).</li><li>Latihan mengubah: Jika galaksi pada z = 2 dalam contoh di atas memiliki SFR = 40 M_Sun/yr, berapa efisiensi konversi barion masuk menjadi bintang (SFR / Mdot_b)?</li></ul>
-<h4>Batas Cakupan</h4>
-<p>Aproksimasi rata-rata ini mengabaikan sebaran lingkungan antar-halo dengan massa yang sama.</p>
-<h4>Keterkaitan</h4>
-<p>Memasok nilai Mdot_in bagi model bathtub (Bab 1A) dan menjelaskan evolusi Main Sequence (Bab 6).</p>
-<p><strong>Sumber:</strong> Dekel et al. (2009), Nature 457, 451–454; Fakhouri et al. (2010), MNRAS 406, 2267.</p>
-</details>
-<details>
-<summary><h3>E. Perdebatan Numerik SPH vs Moving-Mesh dan Bukti Observasional CGM</h3></summary>
-<p><strong>Brief:</strong> Menelaah perbedaan fraksi mode dingin/panas antar-metode simulasi serta bukti serapan gas di medium sirkumgalaksi.</p>
-<h4>Tujuan</h4>
-<p>Mampu menjelaskan keterbatasan numerik SPH klasik dan cara observasi spektrum serapan quasar menguji aliran dingin.</p>
-<h4>Poin bahasan</h4>
-<ul>
-<li>Simulasi AREPO (moving-mesh) menunjukkan pencampuran yang lebih efisien dan sedikit lebih rendah rasio mode dingin dibanding SPH klasik (Nelson et al. 2013)</li>
-<li>Meskipun proporsi persisnya bergeser, dominasi akresi dingin di halo ringan dan aliran filamen z &gt;= 2 tetap kokoh</li>
-<li>Observasi latar quasar (COS-Halos, Keck/KCWI, VLT/MUSE) menemukan gas dingin ber-metalicity rendah di CGM yang menandakan aliran masuk</li>
-</ul>
-<h4>Definisi &amp; notasi</h4>
-<p>Smoothed Particle Hydrodynamics (SPH); moving-mesh (Voronoi tessellation); column density N_HI; parameter dampak b (kpc).</p>
-<h4>Rumus &amp; prosedur</h4>
-<ul>
-<li>Bandingkan metalicity gas CGM terhadap metalicity galaksi induk (Z_CGM &lt;&lt; Z_ISM menandakan aliran masuk primal).</li>
-<li>Periksa kecepatan garis pandang terhadap kecepatan rotasi piringan (co-rotating inflow).</li>
-</ul>
-<h4>Contoh &amp; latihan</h4>
-<p>Contoh: Jika spektrum serapan Mg II di sepanjang garis pandang quasar pada jarak b = 50 kpc di dekat sumbu mayor galaksi memperlihatkan metalicity Z ≈ 0,05 Z_Sun sementara ISM galaksi memiliki Z ≈ 0,8 Z_Sun, maka gas tersebut sangat kuat berasal dari akresi IGM primal, bukan angin galaksi yang kaya logam.</p>
-<ul><li>Latihan meniru: Mengapa pengamatan gas di sekitar sumbu minor galaksi lebih cenderung mendeteksi aliran keluar (outflow) dibandingkan aliran masuk?</li><li>Latihan mengubah: Apa dampak ketidakstabilan Kelvin–Helmholtz yang kurang tertangkap pada SPH klasik terhadap perkiraan ketahanan awan dingin di halo panas?</li></ul>
-<h4>Batas Cakupan</h4>
-<p>Tidak membahas rinci algoritma hidrodinamika numerik (dikhususkan di Bab 18).</p>
-<h4>Keterkaitan</h4>
-<p>Menjadi jembatan menuju pembentukan piringan dari gas terakresi di Bab 4.</p>
-<p><strong>Sumber:</strong> Nelson et al. (2013), MNRAS 429, 3353–3370; Tumlinson et al. (2017), Annu. Rev. Astron. Astrophys. 55, 389.</p>
-</details>
-</details>
-<details>
-<summary><h2>Bab 4: Pembentukan Piringan Galaksi dan Kekekalan Momentum Sudut</h2></summary>
-<p><strong>Catatan:</strong> Menghubungkan keruntuhan gas terakresi dengan sifat rotasi dan skala panjang eksponensial piringan galaksi.</p>
-<details>
-<summary><h3>A. Parameter Spin Halo lambda dan Asal Torsi Pasang Surut</h3></summary>
-<p><strong>Brief:</strong> Menjelaskan bagaimana halo materi gelap dan gas memperoleh momentum sudut dari interaksi gravitasi skala besar sebelum runtuh.</p>
-<h4>Tujuan</h4>
-<p>Mampu menghitung parameter spin tak berdimensi lambda dan menafsirkan distribusi log-normalnya.</p>
-<h4>Poin bahasan</h4>
-<ul>
-<li>Teori torsi pasang surut (tidal torque theory) menjelaskan perolehan momentum sudut selama rezim linear</li>
-<li>Parameter spin Peebles lambda = J |E|^(1/2) / (G M^(5/2)) tidak bergantung pada massa maupun redshift</li>
-<li>Simulasi menunjukkan distribusi log-normal dengan median lambda ≈ 0,035 dan sebaran sigma_(ln lambda) ≈ 0,5</li>
-</ul>
-<h4>Definisi &amp; notasi</h4>
-<p>lambda_Bullock = J / (sqrt(2) M_vir R_vir V_vir); median lambda ≈ 0,035.</p>
-<h4>Rumus &amp; prosedur</h4>
-<ul>
-<li>Hitung J_halo = lambda * sqrt(2) * M_vir * R_vir * V_vir.</li>
-<li>Periksa asumsi konservasi momentum sudut spesifik j_gas ≈ j_halo.</li>
-</ul>
-<h4>Contoh &amp; latihan</h4>
-<p>Contoh: Halo bermassa M_vir = 10^12 M_Sun dengan R_vir = 206 kpc, V_vir = 144,5 km/s, dan lambda = 0,035 memiliki momentum sudut spesifik halo j_h = 0,035 × sqrt(2) × 206 × 144,5 = 1.473 kpc km/s.</p>
-<ul><li>Latihan meniru: Hitung j_h (dalam kpc km/s) untuk halo M_vir = 10^12 M_Sun jika nilai parameter spin-nya lebih tinggi: lambda = 0,06.</li><li>Latihan mengubah: Apa konsekuensi morfologis jika sebuah galaksi terbentuk dalam halo dengan nilai spin sangat rendah (lambda ≈ 0,01)?</li></ul>
-<h4>Batas Cakupan</h4>
-<p>Tidak menurunkan ekspansi tensor inersia dan tensor pasang surut kosmologis.</p>
-<h4>Keterkaitan</h4>
-<p>Menjadi prasyarat bagi penurunan skala panjang piringan eksponensial Mo–Mao–White (4B).</p>
-<p><strong>Sumber:</strong> Bullock et al. (2001), Astrophys. J. 555, 240; Peebles (1969), Astrophys. J. 155, 393.</p>
-</details>
-<details>
-<summary><h3>B. Model Piringan Eksponensial Mo, Mao, & White (1998)</h3></summary>
-<p><strong>Brief:</strong> Menghitung ukuran fisik piringan galaksi dari parameter spin dan fraksi massa piringan yang mendingin.</p>
-<h4>Tujuan</h4>
-<p>Mampu menghitung skala panjang piringan R_d dari lambda, R_vir, dan asumsi profil halo isotermal.</p>
-<h4>Poin bahasan</h4>
-<ul>
-<li>Gas mendingin sembari mengonservasi momentum sudut spesifiknya hingga berhenti ketika gaya sentrifugal mengimbangi gravitasi</li>
-<li>Untuk halo isotermal tunggal dan piringan eksponensial tipis, R_d ≈ (1 / sqrt(2)) * (j_d / m_d) * lambda * R_vir</li>
-<li>Dengan j_d / m_d ≈ 1, skala panjang piringan langsung sebanding dengan lambda × R_vir</li>
-</ul>
-<h4>Definisi &amp; notasi</h4>
-<p>Profil kerapatan permukaan Sigma(R) = Sigma_0 exp(-R / R_d); skala panjang R_d (kpc); radius efektif R_e ≈ 1,678 R_d.</p>
-<h4>Rumus &amp; prosedur</h4>
-<ul>
-<li>Hitung R_d = (lambda / sqrt(2)) * R_vir (untuk j_d = m_d dan halo isotermal).</li>
-<li>Hitung radius efektif piringan R_e = 1,678 * R_d.</li>
-</ul>
-<h4>Contoh &amp; latihan</h4>
-<p>Contoh: Halo dengan R_vir = 206 kpc dan lambda = 0,035 menghasilkan skala panjang piringan R_d = (0,035 / 1,414) × 206 = 5,10 kpc dan radius efektif R_e = 1,678 × 5,10 = 8,56 kpc. Pada z = 2 di mana R_vir jauh lebih kecil (~70 kpc), piringan yang terbentuk menjadi tiga kali lebih kompak!</p>
-<ul><li>Latihan meniru: Hitung R_d dan R_e jika sebuah halo memiliki R_vir = 150 kpc dan lambda = 0,04.</li><li>Latihan mengubah: Jika galaksi mengalami kehilangan momentum sudut sehingga j_d / m_d = 0,5, bagaimana dampaknya terhadap ukuran R_d dan kerapatan permukaan bintang?</li></ul>
-<h4>Batas Cakupan</h4>
-<p>Mengabaikan koreksi kontraksi adiabatik halo materi gelap (efek NFW).</p>
-<h4>Keterkaitan</h4>
-<p>Menjelaskan ukuran awal piringan sebelum gangguan sekular (4D) maupun merger (Bab 11).</p>
-<p><strong>Sumber:</strong> Mo, Mao & White (1998), MNRAS 295, 319–336; Fall & Efstathiou (1980), MNRAS 193, 189.</p>
-</details>
-<details>
-<summary><h3>C. Masalah Momentum Sudut (Angular Momentum Catastrophe)</h3></summary>
-<p><strong>Brief:</strong> Menjelaskan mengapa simulasi awal selalu menghasilkan piringan terlalu kecil dan bagaimana umpan balik menyelesaikannya.</p>
-<h4>Tujuan</h4>
-<p>Mampu membandingkan posisi galaksi spiral dan eliptik pada diagram j_* vs M_* (relasi Fall).</p>
-<h4>Poin bahasan</h4>
-<ul>
-<li>Tanpa umpan balik, gas mendingin terlalu cepat di subhalo kecil dan kehilangan momentum sudut lewat gesekan dinamik (dynamical friction)</li>
-<li>Umpan balik supernova dini meniup keluar gas ber-momentum sudut rendah, menyisakan gas ber-j tinggi untuk membentuk piringan lebar</li>
-<li>Pada diagram Fall (j_* vs M_*), galaksi spiral memiliki j_* ~5 kali lebih besar daripada eliptik pada massa bintang yang sama</li>
-</ul>
-<h4>Definisi &amp; notasi</h4>
-<p>Momentum sudut spesifik bintang j_* = J_* / M_* (kpc km/s); relasi Fall: j_* ∝ M_*^(2/3).</p>
-<h4>Rumus &amp; prosedur</h4>
-<ul>
-<li>Periksa kemiringan relasi j_* vs M_* (eksponen ~2/3 cocok dengan prediksi halo Lambda-CDM).</li>
-<li>Bandingkan rasio retensi momentum sudut f_j = j_* / j_halo.</li>
-</ul>
-<h4>Contoh &amp; latihan</h4>
-<p>Contoh: Pada M_* = 10^11 M_Sun, galaksi spiral khas memiliki j_* ≈ 1.500 kpc km/s, sementara galaksi eliptik bermassa sama memiliki j_* ≈ 300 kpc km/s (lima kali lebih kecil akibat merger dan penghancuran rotasi teratur).</p>
-<ul><li>Latihan meniru: Sebuah galaksi cakram dengan j_halo = 1.600 kpc km/s memiliki j_* terukur = 1.280 kpc km/s. Hitung rasio retensi momentum sudut f_j.</li><li>Latihan mengubah: Mengapa penghilangan gas awal melalui angin supernova justru meningkatkan nilai rata-rata j_* bintang yang terbentuk kemudian?</li></ul>
-<h4>Batas Cakupan</h4>
-<p>Tidak membahas rinci pemisahan kinematik fast vs slow rotator (dibahas di Bab 12).</p>
-<h4>Keterkaitan</h4>
-<p>Menjadi bukti pendukung kuat untuk peran umpan balik bintang di Bab 8.</p>
-<p><strong>Sumber:</strong> Fall (1983), IAU Symp. 100, 391; Romanowsky & Fall (2012), Astrophys. J. Suppl. 203, 17.</p>
-</details>
-<details>
-<summary><h3>D. Pertumbuhan Inside-Out dan Gradien Umur/Metalicity Piringan</h3></summary>
-<p><strong>Brief:</strong> Menjelaskan bagaimana lapisan gas baru yang ber-momentum sudut makin tinggi mendarat di bagian luar piringan seiring waktu.</p>
-<h4>Tujuan</h4>
-<p>Mampu menafsirkan gradien usia dan metalicity negatif sebagai tanda khas pertumbuhan piringan inside-out.</p>
-<h4>Poin bahasan</h4>
-<ul>
-<li>Gas yang terakresi belakangan berasal dari cangkang terluar halo sehingga memiliki momentum sudut spesifik lebih besar</li>
-<li>Wilayah dalam piringan terbentuk lebih awal, cepat diperkaya logam, dan lebih tua</li>
-<li>Wilayah luar lebih muda, lebih miskin logam, dan lebih biru secara fotometris</li>
-</ul>
-<h4>Definisi &amp; notasi</h4>
-<p>Gradien usia radial d(Age)/dR &lt; 0; gradien metalicity radial d[Fe/H]/dR &lt; 0 (dex/kpc).</p>
-<h4>Rumus &amp; prosedur</h4>
-<ul>
-<li>Hitung perubahan metalicity antara R = 2 kpc dan R = 10 kpc dari gradien khas -0,05 dex/kpc.</li>
-<li>Periksa apakah radius efektif R_e tumbuh seiring bertambahnya usia galaksi.</li>
-</ul>
-<h4>Contoh &amp; latihan</h4>
-<p>Contoh: Dengan gradien metalicity radial khas d[Z/H]/dR = -0,05 dex/kpc, gas pada R = 10 kpc memiliki metalicity delta[Z/H] = -0,05 × (10 - 2) = -0,40 dex lebih rendah daripada pada R = 2 kpc — setara dengan faktor 10^(-0,40) = 0,40 (40% kandungan logam pusat).</p>
-<ul><li>Latihan meniru: Hitung perbandingan kelimpahan logam (rasio linear) antara R = 1 kpc dan R = 13 kpc untuk gradien -0,04 dex/kpc.</li><li>Latihan mengubah: Mengapa peristiwa migrasi radial bintang oleh lengan spiral dapat mengaburkan gradien usia murni inside-out?</li></ul>
-<h4>Batas Cakupan</h4>
-<p>Tidak memodelkan difusi radial orbit bintang pada Bima Sakti secara detail (Buku 26).</p>
-<h4>Keterkaitan</h4>
-<p>Berhubungan erat dengan gradien kimia di Bab 16 dan evolusi ukuran galaksi redshift tinggi di Bab 17.</p>
-<p><strong>Sumber:</strong> Chiappini et al. (2001), Astrophys. J. 554, 1044; Muñoz-Mateos et al. (2007), Astrophys. J. 658, 1006.</p>
-</details>
-<details>
-<summary><h3>E. Ketidakstabilan Piringan Toomre Q dan Evolusi Sekular Internal</h3></summary>
-<p><strong>Brief:</strong> Menganalisis kapan piringan gas atau bintang runtuh lokal membentuk gumpalan bintang, batang (bar), dan pseudo-bulge.</p>
-<h4>Tujuan</h4>
-<p>Mampu menghitung parameter kestabilan Toomre Q dan menjelaskan peran ketidakstabilan gravitasi dalam pertumbuhan pusat galaksi.</p>
-<h4>Poin bahasan</h4>
-<ul>
-<li>Parameter Toomre Q_gas = (kappa * c_s) / (pi G Sigma_gas) menyeimbangkan geseran rotasi dan tekanan termal terhadap gravitasi diri</li>
-<li>Jika Q &lt; 1, piringan tidak stabil terhadap keruntuhan lokal membentuk gugus bintang raksasa (clumpy disks di z ~ 2)</li>
-<li>Piringan tidak stabil membentuk batang (bar) yang mendorong torsi gas menuju pusat dan menumbuhkan pseudo-bulge</li>
-</ul>
-<h4>Definisi &amp; notasi</h4>
-<p>kappa = frekuensi episiklik (s^-1); c_s = kecepatan suara atau dispersi kecepatan gas (km/s); Sigma_gas (M_Sun pc^-2).</p>
-<h4>Rumus &amp; prosedur</h4>
-<ul>
-<li>Hitung kappa ≈ sqrt(2) * V / R untuk kurva rotasi datar.</li>
-<li>Evaluasi Q_gas = (kappa * c_s) / (pi * G * Sigma_gas).</li>
-<li>Periksa apakah Q &lt; 1 (tidak stabil) atau Q &gt; 1 (stabil).</li>
-</ul>
-<h4>Contoh &amp; latihan</h4>
-<p>Contoh: Pada piringan gas galaksi z = 0 dengan V = 200 km/s di R = 8 kpc, kappa = sqrt(2) × 200 / 8 = 35,36 km s^-1 kpc^-1. Dengan c_s = 10 km/s dan Sigma_gas = 15 M_Sun pc^-2 (G = 4,302 × 10^-3 pc M_Sun^-1 (km/s)^2, ubah kappa ke km s^-1 pc^-1 = 0,03536): Q = (0,03536 × 10) / (pi × 4,302×10^-3 × 15) = 0,3536 / 0,2027 = 1,74 (&gt; 1, stabil marginal).</p>
-<ul><li>Latihan meniru: Hitung ulang Q_gas untuk galaksi z = 2 yang jauh lebih kaya gas: Sigma_gas = 100 M_Sun pc^-2, dengan kappa dan c_s yang sama (0,03536 dan 10).</li><li>Latihan mengubah: Mengapa piringan galaksi di z ≈ 2 terlihat sangat bergumpal (clumpy) dibandingkan galaksi spiral lokal yang halus?</li></ul>
-<h4>Batas Cakupan</h4>
-<p>Tidak menurunkan relasi dispersi gelombang kerapatan spiral penuh.</p>
-<h4>Keterkaitan</h4>
-<p>Menjadi pemicu pembentukan bintang di Bab 5 dan evolusi sekular morfologi di Bab 12.</p>
-<p><strong>Sumber:</strong> Toomre (1964), Astrophys. J. 139, 1217; Kormendy & Kennicutt (2004), Annu. Rev. Astron. Astrophys. 42, 603.</p>
-</details>
-</details>
-<details>
-<summary><h2>Bab 5: Konversi Gas ke Bintang dan Hukum Kennicutt–Schmidt</h2></summary>
-<p><strong>Catatan:</strong> Membahas hukum empiris yang menghubungkan kerapatan permukaan gas dengan laju pembentukan bintang, efisiensi per jatuh bebas, dan indikator SFR.</p>
-<details>
-<summary><h3>A. Hukum Kennicutt–Schmidt Global dan Lokal</h3></summary>
-<p><strong>Brief:</strong> Merumuskan hubungan hukum pangkat antara kerapatan permukaan laju pembentukan bintang dan kerapatan permukaan gas.</p>
-<h4>Tujuan</h4>
-<p>Mampu menggunakan persamaan Kennicutt (1998) untuk memperkirakan Sigma_SFR dan waktu deplesi lokal.</p>
-<h4>Poin bahasan</h4>
-<ul>
-<li>Berdasarkan 61 galaksi spiral normal dan 36 starburst, Kennicutt (1998) menemukan eksponen N = 1,4 ± 0,15</li>
-<li>Korelasi ini membentang melintasi lebih dari lima orde magnitudo kerapatan permukaan gas</li>
-<li>Di bagian terluar piringan, terjadi pemotongan tajam (ambang kerapatan kritis sekitar 3–10 M_Sun pc^-2)</li>
-</ul>
-<h4>Definisi &amp; notasi</h4>
-<p>Sigma_SFR = A * (Sigma_gas / 1 M_Sun pc^-2)^N, dengan A ≈ 2,5 × 10^-4 M_Sun yr^-1 kpc^-2 dan N = 1,4 (Kennicutt 1998).</p>
-<h4>Rumus &amp; prosedur</h4>
-<ul>
-<li>Masukkan Sigma_gas dalam M_Sun pc^-2 ke hukum Kennicutt (1998).</li>
-<li>Hitung waktu deplesi lokal t_dep = Sigma_gas / Sigma_SFR (perhatikan konversi kpc^-2 ke pc^-2 = 10^-6).</li>
-</ul>
-<h4>Contoh &amp; latihan</h4>
-<p>Contoh: Pada daerah piringan dengan Sigma_gas = 10 M_Sun pc^-2, Sigma_SFR = 2,5 × 10^-4 × 10^1,4 = 2,5 × 10^-4 × 25,12 = 6,28 × 10^-3 M_Sun yr^-1 kpc^-2 (6,28 × 10^-9 M_Sun yr^-1 pc^-2). Waktu deplesi gas lokalnya t_dep = 10 / 6,28×10^-9 = 1,59 × 10^9 yr = 1,59 Gyr.</p>
-<ul><li>Latihan meniru: Hitung Sigma_SFR dan t_dep lokal pada inti starburst dengan Sigma_gas = 1.000 M_Sun pc^-2 (gunakan 1000^1,4 = 15.849).</li><li>Latihan mengubah: Mengapa hubungan Sigma_SFR vs Sigma_gas memiliki eksponen superlinear (N ≈ 1,4), sedangkan bila hanya menggunakan gas molekul H_2 eksponennya mendekati linear (N ≈ 1,0)?</li></ul>
-<h4>Batas Cakupan</h4>
-<p>Tidak membahas mikrofisika pembentukan bintang individu atau IMF secara rinci.</p>
-<h4>Keterkaitan</h4>
-<p>Menjadi dasar perhitungan waktu deplesi di seluruh Bab 6 (Main Sequence) dan Bab 7 (Starburst).</p>
-<p><strong>Sumber:</strong> Kennicutt (1998), Astrophys. J. 498, 541; Bigiel et al. (2008), Astron. J. 136, 2846.</p>
-</details>
-<details>
-<summary><h3>B. Efisiensi per Waktu Jatuh Bebas (epsilon_ff) dan Gas Molekul Padat</h3></summary>
-<p><strong>Brief:</strong> Menjelaskan mengapa pembentukan bintang di awan molekul sangat lambat dibandingkan waktu jatuh bebas gravitasinya.</p>
-<h4>Tujuan</h4>
-<p>Mampu menurunkan hukum pangkat 1,5 dari asumsi waktu jatuh bebas dan menafsirkan nilai universal epsilon_ff ≈ 0,01.</p>
-<h4>Poin bahasan</h4>
-<ul>
-<li>Secara teoretis, jika gas runtuh bebas pada skala waktu t_ff ∝ rho^(-1/2), maka Sigma_SFR ≈ epsilon_ff * Sigma_gas / t_ff ∝ Sigma_gas^1,5</li>
-<li>Pengamatan menemukan nilai efisiensi per waktu jatuh bebas yang sangat rendah dan hampir universal: epsilon_ff ≈ 0,01 (1%)</li>
-<li>Turbulensi supersonik, medan magnet, dan umpan balik radiasi bintang muda mencegah awan molekul runtuh seluruhnya dalam satu t_ff</li>
-</ul>
-<h4>Definisi &amp; notasi</h4>
-<p>epsilon_ff = (SFR / M_gas) * t_ff; t_ff = sqrt(3 pi / (32 G rho)).</p>
-<h4>Rumus &amp; prosedur</h4>
-<ul>
-<li>Hitung t_ff untuk kerapatan gas n_H2 tertentu.</li>
-<li>Kalikan laju jatuh bebas (M_gas / t_ff) dengan epsilon_ff ≈ 0,01 untuk mendapatkan prediksi SFR.</li>
-</ul>
-<h4>Contoh &amp; latihan</h4>
-<p>Contoh: Sebuah awan molekul raksasa (GMC) bermassa M_gas = 10^6 M_Sun memiliki kerapatan rata-rata n_H2 = 100 cm^-3 sehingga t_ff ≈ 4,3 Myr. Jika seluruh massa runtuh bebas, SFR = 10^6 / 4,3×10^6 = 0,23 M_Sun/yr. Namun dengan epsilon_ff = 0,01, SFR aktualnya hanya ~2,3 × 10^-3 M_Sun/yr.</p>
-<ul><li>Latihan meniru: Hitung prediksi SFR jika sebuah kompleks gas bermassa 5 × 10^6 M_Sun memiliki t_ff = 5 Myr dan epsilon_ff = 0,015.</li><li>Latihan mengubah: Apa yang terjadi pada korelasi Kennicutt–Schmidt bila kita mengganti pelacak gas total (H I + H_2) dengan pelacak gas sangat padat seperti garis HCN?</li></ul>
-<h4>Batas Cakupan</h4>
-<p>Tidak membedakan transisi kimia H I ke H_2 pada debu (dibahas di Buku 28).</p>
-<h4>Keterkaitan</h4>
-<p>Menjelaskan rendahnya efisiensi bintang global yang ditemukan di Bab 1B.</p>
-<p><strong>Sumber:</strong> Krumholz & McKee (2005), Astrophys. J. 630, 250; Gao & Solomon (2004), Astrophys. J. 606, 271.</p>
-</details>
-<details>
-<summary><h3>C. Dua Mode Pembentukan Bintang: Piringan Normal vs Starburst</h3></summary>
-<p><strong>Brief:</strong> Membedakan efisiensi pembentukan bintang antara galaksi piringan reguler dan starburst merger di bidang L_IR vs L'_CO.</p>
-<h4>Tujuan</h4>
-<p>Mampu menafsirkan pergeseran faktor konversi alpha_CO dan bimodalitas waktu deplesi gas.</p>
-<h4>Poin bahasan</h4>
-<ul>
-<li>Galaksi normal lokal dan BzK z = 2 memiliki waktu deplesi molekul t_dep,H2 ≈ 0,7–2 Gyr</li>
-<li>Galaksi ULIRG dan starburst memiliki t_dep,H2 hanya ~0,05–0,2 Gyr (sepuluh kali lebih efisien)</li>
-<li>Faktor konversi CO-ke-H_2 berbeda: alpha_CO ≈ 4,3 M_Sun (K km s^-1 pc^2)^-1 untuk piringan normal vs ~0,8 untuk ULIRG</li>
-</ul>
-<h4>Definisi &amp; notasi</h4>
-<p>M_H2 = alpha_CO * L'_CO; efisiensi pembentukan bintang SFE = SFR / M_H2 = 1 / t_dep,H2.</p>
-<h4>Rumus &amp; prosedur</h4>
-<ul>
-<li>Hitung M_H2 dari luminositas CO menggunakan alpha_CO yang tepat.</li>
-<li>Hitung t_dep,H2 = M_H2 / SFR dan bandingkan terhadap dua mode (normal vs starburst).</li>
-</ul>
-<h4>Contoh &amp; latihan</h4>
-<p>Contoh: Sebuah ULIRG memiliki luminositas CO terukur L'_CO = 5 × 10^9 K km s^-1 pc^2 dan SFR = 200 M_Sun/yr. Menggunakan alpha_CO starburst = 0,8, M_H2 = 4,0 × 10^9 M_Sun sehingga t_dep = 20 Myr. Jika keliru memakai alpha_CO Bima Sakti (4,3), massa gas akan terhitung terlalu besar (2,15 × 10^10 M_Sun).</p>
-<ul><li>Latihan meniru: Hitung M_H2 dan t_dep bagi galaksi spiral normal dengan L'_CO = 2 × 10^9 K km s^-1 pc^2 dan SFR = 3 M_Sun/yr (alpha_CO = 4,3).</li><li>Latihan mengubah: Mengapa penggunaan alpha_CO piringan normal pada galaksi ULIRG menimbulkan kesalahan sistematis sebesar faktor ~5,4?</li></ul>
-<h4>Batas Cakupan</h4>
-<p>Tidak membahas fisika eksitasi rotasional tingkat tinggi CO (J &gt; 4).</p>
-<h4>Keterkaitan</h4>
-<p>Menjadi dasar klasifikasi galaksi starburst pada Bab 7.</p>
-<p><strong>Sumber:</strong> Daddi et al. (2010), Astrophys. J. 714, L118; Tacconi et al. (2020), Annu. Rev. Astron. Astrophys. 58, 157.</p>
-</details>
-<details>
-<summary><h3>D. Kalibrasi Indikator SFR Multi-Panjang Gelombang</h3></summary>
-<p><strong>Brief:</strong> Menelaah pelacak laju pembentukan bintang dari UV, H-alpha, inframerah jauh, hingga radio serta batas skala waktu sensitivitasnya.</p>
-<h4>Tujuan</h4>
-<p>Mampu memilih indikator SFR yang sesuai dan mengoreksi serapan debu menggunakan gabungan UV + IR.</p>
-<h4>Poin bahasan</h4>
-<ul>
-<li>Kontinum FUV (150 nm) melacak bintang O/B dengan skala waktu ~100 Myr namun sangat rentan terhadap serapan debu</li>
-<li>Garis emisi H-alpha (656,3 nm) melacak bintang O paling masif (~10 Myr)</li>
-<li>Luminositas inframerah total L_IR (8–1000 mikron) menangkap energi UV yang terserap lalu dipancarkan ulang oleh debu</li>
-<li>Kombinasi SFR_tot = SFR_UV + SFR_IR meminimalkan bias ekstingsi pada galaksi kaya debu</li>
-</ul>
-<h4>Definisi &amp; notasi</h4>
-<p>Kalibrasi Kennicutt &amp; Evans (2012) (IMF Kroupa): SFR_IR ≈ 1,49 × 10^-10 (L_IR / L_Sun) M_Sun/yr; SFR_Halpha ≈ 5,37 × 10^-42 L_Halpha (erg/s).</p>
-<h4>Rumus &amp; prosedur</h4>
-<ul>
-<li>Konversikan L_Halpha atau L_IR ke SFR menggunakan faktor kalibrasi Kennicutt &amp; Evans (2012).</li>
-<li>Perhatikan bahwa perbedaan asumsi IMF (Salpeter vs Chabrier/Kroupa) menggeser kalibrasi sekitar faktor ~1,6.</li>
-</ul>
-<h4>Contoh &amp; latihan</h4>
-<p>Contoh: Sebuah galaksi memiliki luminositas inframerah total L_IR = 2 × 10^11 L_Sun (termasuk kelas LIRG). Dengan kalibrasi Kennicutt &amp; Evans (2012), SFR_IR = 1,49 × 10^-10 × 2 × 10^11 = 29,8 M_Sun/yr.</p>
-<ul><li>Latihan meniru: Hitung SFR dari emisi H-alpha terukur L_Halpha = 1,0 × 10^42 erg/s (tanpa debu).</li><li>Latihan mengubah: Mengapa rasio SFR_Halpha / SFR_FUV dapat digunakan untuk mendeteksi galaksi yang baru saja mengalami pemadaman mendadak dalam 50 Myr terakhir?</li></ul>
-<h4>Batas Cakupan</h4>
-<p>Tidak membahas pemodelan energi spektrum penuh (SED fitting) dengan kode Bayesian.</p>
-<h4>Keterkaitan</h4>
-<p>Menjadi alat ukur empiris bagi Main Sequence (Bab 6) dan sejarah SFRD kosmik (Bab 17).</p>
-<p><strong>Sumber:</strong> Kennicutt & Evans (2012), Annu. Rev. Astron. Astrophys. 50, 531; Murphy et al. (2011), Astrophys. J. 737, 67.</p>
-</details>
-<details>
-<summary><h3>E. Ambang Kerapatan Kritis dan Penghentian Pembentukan Bintang Lokal</h3></summary>
-<p><strong>Brief:</strong> Menganalisis faktor fisis yang mematikan pembentukan bintang di daerah luar piringan atau pusat bulge yang stabil secara gravitasi.</p>
-<h4>Tujuan</h4>
-<p>Mampu membandingkan ambang stabilitas Toomre dan pendinginan geseran terhadap pembentukan bintang aktual.</p>
-<h4>Poin bahasan</h4>
-<ul>
-<li>Pada bagian luar piringan spiral, Sigma_gas turun di bawah ambang kritis ~3–10 M_Sun pc^-2 sehingga keruntuhan skala besar terhenti</li>
-<li>Pada galaksi lentikular (S0) dan eliptik, dispersi kecepatan tinggi (bulge massif) dapat menstabilkan gas sisa (morphological quenching)</li>
-<li>Pengamatan resolusi tinggi menunjukkan pembentukan bintang teredam ketika Q &gt; 1 meskipun gas molekul masih tersedia</li>
-</ul>
-<h4>Definisi &amp; notasi</h4>
-<p>Ambang kerapatan kritis Kennicutt (1989): Sigma_crit = alpha * (kappa * c_s) / (pi * G) dengan alpha ≈ 0,67.</p>
-<h4>Rumus &amp; prosedur</h4>
-<ul>
-<li>Hitung Sigma_crit untuk radius R tertentu.</li>
-<li>Bandingkan rasio Sigma_gas / Sigma_crit untuk memprediksi tepi tajam piringan H-alpha.</li>
-</ul>
-<h4>Contoh &amp; latihan</h4>
-<p>Contoh: Di tepi luar piringan (R = 15 kpc, V = 200 km/s, c_s = 6 km/s), kappa = sqrt(2)×200/15 = 18,85 km s^-1 kpc^-1 = 0,01885 km s^-1 pc^-1. Dengan alpha = 0,67: Sigma_crit = 0,67 × 0,01885 × 6 / (pi × 4,302×10^-3) = 5,61 M_Sun pc^-2. Jika Sigma_gas &lt; 5,6 M_Sun pc^-2, pembentukan bintang melambat drastis.</p>
-<ul><li>Latihan meniru: Hitung Sigma_crit jika kecepatan suara naik menjadi c_s = 10 km/s akibat pemanasan lokal dengan kappa tetap 0,01885 km s^-1 pc^-1.</li><li>Latihan mengubah: Jelaskan mekanisme morphological quenching Martig et al. (2009) pada galaksi yang masih memiliki piringan gas namun ber-bulge sangat dominan.</li></ul>
-<h4>Batas Cakupan</h4>
-<p>Tidak membahas pembentukan bintang terisolasi di tepi ekstrem akibat tekanan spiral lokal.</p>
-<h4>Keterkaitan</h4>
-<p>Menjadi pengantar konseptual bagi penghentian pembentukan bintang di Bab 12 dan 13.</p>
-<p><strong>Sumber:</strong> Kennicutt (1989), Astrophys. J. 344, 685; Martig et al. (2009), Astrophys. J. 707, 250.</p>
-</details>
-</details>
-<details>
-<summary><h2>Bab 6: Barisan Utama Pembentukan Bintang (Star-Forming Main Sequence)</h2></summary>
-<p><strong>Catatan:</strong> Mengkaji korelasi ketat antara laju pembentukan bintang dan massa bintang yang menjadi standar acuan evolusi galaksi dari z = 0 hingga z = 6.</p>
-<details>
-<summary><h3>A. Definisi dan Sebaran Ketat Main Sequence Galaksi</h3></summary>
-<p><strong>Brief:</strong> Menelaah sifat linear-logaritmik antara SFR dan M_* serta apa arti fisik sebaran sempitnya (~0,3 dex).</p>
-<h4>Tujuan</h4>
-<p>Mampu menempatkan galaksi pada, di atas, atau di bawah Main Sequence dan menghitung offset delta_MS.</p>
-<h4>Poin bahasan</h4>
-<ul>
-<li>Mayoritas galaksi pembentuk bintang jatuh pada pita sempit di bidang log(SFR) vs log(M_*) (Noeske et al. 2007)</li>
-<li>Kemiringan (beta) biasanya 0,7–1,0 dan sebaran instrinsiknya hanya ~0,25–0,35 dex sepanjang hampir 4 orde magnitudo massa</li>
-<li>Keketatan sebaran menunjukkan bahwa mayoritas galaksi tumbuh secara teratur lewat akresi gas berkelanjutan, bukan lewat starburst acak</li>
-</ul>
-<h4>Definisi &amp; notasi</h4>
-<p>log(SFR_MS) = beta * log(M_* / M_Sun) + c(z); offset delta_MS = log(SFR / SFR_MS) (dex).</p>
-<h4>Rumus &amp; prosedur</h4>
-<ul>
-<li>Gunakan relasi lokal kira-kira: SFR_MS(z=0) ≈ 1,0 * (M_* / 10^10 M_Sun)^0,75 M_Sun/yr.</li>
-<li>Hitung delta_MS = log10(SFR_obs / SFR_MS).</li>
-<li>Klasifikasikan starburst jika delta_MS &gt; +0,6 dex (faktor &gt; 4x di atas MS).</li>
-</ul>
-<h4>Contoh &amp; latihan</h4>
-<p>Contoh: Sebuah galaksi pada z = 0 memiliki M_* = 1,0 × 10^10 M_Sun sehingga SFR_MS ≈ 1,0 M_Sun/yr. Jika SFR terukur adalah 5,0 M_Sun/yr, maka delta_MS = log10(5,0 / 1,0) = +0,70 dex — galaksi ini tergolong starburst di atas Main Sequence.</p>
-<ul><li>Latihan meniru: Hitung SFR_MS dan delta_MS pada z = 0 untuk galaksi bermassa M_* = 1,0 × 10^11 M_Sun (10^0,75 = 5,62) dengan SFR terukur = 0,5 M_Sun/yr.</li><li>Latihan mengubah: Jika sebaran MS hanya 0,3 dex, apa batas maksimum amplitudo fluktuasi pasokan gas rata-rata yang dialami galaksi normal?</li></ul>
-<h4>Batas Cakupan</h4>
-<p>Tidak membahas korelasi MS resolusi spasial (sub-kpc rSFMS) secara mendalam.</p>
-<h4>Keterkaitan</h4>
-<p>Menjadi garis dasar (baseline) untuk mengenali starburst (Bab 7) dan galaksi transisi/quenched (Bab 13).</p>
-<p><strong>Sumber:</strong> Noeske et al. (2007), Astrophys. J. 660, L43; Speagle et al. (2014), Astrophys. J. Suppl. 214, 15.</p>
-</details>
-<details>
-<summary><h3>B. Evolusi Redshift Main Sequence (z = 0 hingga z = 6)</h3></summary>
-<p><strong>Brief:</strong> Menjelaskan pergeseran vertikal Main Sequence ke atas seiring meningkatnya redshift dan hubungannya dengan fraksi gas.</p>
-<h4>Tujuan</h4>
-<p>Mampu menghitung normalisasi sSFR(z) dari hukum penskalaan (1 + z)^2,8 dan menafsirkan implikasinya bagi pertumbuhan galaksi.</p>
-<h4>Poin bahasan</h4>
-<ul>
-<li>Normalisasi Main Sequence naik sekitar faktor ~20–30 dari z = 0 ke z = 2–3</li>
-<li>Untuk massa tetap M_* ≈ 10^10 M_Sun, sSFR mengikuti (1 + z)^2,5 hingga (1 + z)^3 di z &lt; 2 lalu melandai</li>
-<li>Kenaikan ini selaras langsung dengan tingginya laju akresi barion kosmologis dan fraksi gas dingin f_gas yang mencapai 40–60% di z = 2</li>
-</ul>
-<h4>Definisi &amp; notasi</h4>
-<p>sSFR(M_*, z) ≈ 0,1 Gyr^-1 * (M_* / 10^10 M_Sun)^(-0,2) * (1 + z)^2,8 (untuk z &lt; 2,5).</p>
-<h4>Rumus &amp; prosedur</h4>
-<ul>
-<li>Evaluasi faktor (1 + z)^2,8 untuk redshift z.</li>
-<li>Hitung SFR_MS(z) = M_* * sSFR(M_*, z) dan bandingkan terhadap z = 0.</li>
-</ul>
-<h4>Contoh &amp; latihan</h4>
-<p>Contoh: Untuk galaksi M_* = 10^10 M_Sun, pada z = 0 sSFR ≈ 0,1 Gyr^-1 (SFR = 1 M_Sun/yr). Pada z = 2, (1 + z)^2,8 = 3^2,8 = 21,67, sehingga sSFR ≈ 2,17 Gyr^-1 (SFR ≈ 21,7 M_Sun/yr) — sekitar dua puluh kali lebih produktif daripada galaksi bermassa sama hari ini.</p>
-<ul><li>Latihan meniru: Hitung sSFR dan SFR_MS pada z = 1 untuk galaksi bermassa M_* = 10^10 M_Sun (gunakan 2^2,8 = 6,96).</li><li>Latihan mengubah: Mengapa waktu penggandaan massa galaksi di z = 2 sangat singkat (&lt; 0,5 Gyr), tetapi mereka tidak langsung kehabisan gas dalam waktu itu?</li></ul>
-<h4>Batas Cakupan</h4>
-<p>Pada z &gt; 3, variasi fungsi seleksi UV/debu menghasilkan ketidakpastian kemiringan lebih besar.</p>
-<h4>Keterkaitan</h4>
-<p>Menghubungkan laju akresi barion (Bab 3D) dengan puncak kepadatan SFR kosmik (Bab 17).</p>
-<p><strong>Sumber:</strong> Speagle et al. (2014), Astrophys. J. Suppl. 214, 15; Whitaker et al. (2012), Astrophys. J. 754, L29.</p>
-</details>
-<details>
-<summary><h3>C. Pembengkokan (Turnover) Main Sequence pada Massa Tinggi</h3></summary>
-<p><strong>Brief:</strong> Menganalisis mengapa kemiringan Main Sequence melandai pada M_* &gt; 10^10,5 M_Sun.</p>
-<h4>Tujuan</h4>
-<p>Mampu menjelaskan dua hipotesis utama penyebab pembengkokan MS: penurunan efisiensi pembentukan bintang atau pertumbuhan bulge pasif.</p>
-<h4>Poin bahasan</h4>
-<ul>
-<li>Di atas massa bintang 3 × 10^10 M_Sun, rata-rata sSFR galaksi pembentuk bintang turun lebih cepat daripada di massa rendah</li>
-<li>Hipotesis pertama: pertumbuhan bulge sentral yang tidak aktif membentuk bintang menaikkan penyebut M_* tanpa menaikkan SFR</li>
-<li>Hipotesis kedua: pengurangan efisiensi pasokan gas akibat transisi ke mode akresi panas (M_h &gt; M_shock) dan umpan balik AGN awal</li>
-</ul>
-<h4>Definisi &amp; notasi</h4>
-<p>SFR_MS terbagi: kemiringan curam (~0,9–1,0) untuk M_* &lt; 10^10,5 M_Sun, melandai (~0,3–0,5) di atas 10^10,5 M_Sun.</p>
-<h4>Rumus &amp; prosedur</h4>
-<ul>
-<li>Hitung rasio B/T (bulge-to-total) dan periksa sSFR_disk = SFR / M_disk.</li>
-<li>Bandingkan apakah sSFR_disk kembali mengikuti hukum pangkat lurus tanpa pembengkokan.</li>
-</ul>
-<h4>Contoh &amp; latihan</h4>
-<p>Contoh: Sebuah galaksi memiliki M_disk = 5 × 10^10 M_Sun, M_bulge = 5 × 10^10 M_Sun (B/T = 0,5), dan SFR = 5 M_Sun/yr. sSFR globalnya tampak rendah (0,05 Gyr^-1), namun sSFR khusus piringannya tetap normal (5 / 5×10^10 = 0,10 Gyr^-1).</p>
-<ul><li>Latihan meniru: Hitung sSFR global dan sSFR_disk untuk galaksi dengan B/T = 0,6, M_* total = 10^11 M_Sun, dan SFR = 4 M_Sun/yr.</li><li>Latihan mengubah: Jika seluruh pembengkokan MS hanya disebabkan oleh bulge pasif, apakah galaksi masif murni tanpa bulge masih akan menunjukkan penurunan sSFR?</li></ul>
-<h4>Batas Cakupan</h4>
-<p>Tidak membahas pemisahan dekomposisi Sérsic fotometris dua komponen.</p>
-<h4>Keterkaitan</h4>
-<p>Berhubungan langsung dengan morphological quenching (Bab 5E) dan quenching massa (Bab 13).</p>
-<p><strong>Sumber:</strong> Whitaker et al. (2015), Astrophys. J. 811, L12; Lee et al. (2015), Astrophys. J. 801, 80.</p>
-</details>
-<details>
-<summary><h3>D. Evolusi Fraksi Gas Molekul f_gas(z) dan Hubungan Waktu Deplesi</h3></summary>
-<p><strong>Brief:</strong> Menjelaskan bagaimana lonjakan ketersediaan gas dingin di alam semesta muda menopang tingginya posisi Main Sequence.</p>
-<h4>Tujuan</h4>
-<p>Mampu menghitung fraksi gas f_gas = M_gas / (M_gas + M_*) dan menghubungkannya dengan sSFR melalui waktu deplesi.</p>
-<h4>Poin bahasan</h4>
-<ul>
-<li>Hubungan identitas fundamental: sSFR = f_mol / ((1 - f_mol) * t_dep)</li>
-<li>Pengamatan CO dan debu ALMA menunjukkan bahwa f_gas meningkat dari ~5–10% di z = 0 menjadi ~40–60% di z = 2</li>
-<li>Sementara itu, waktu deplesi t_dep hanya memendek sedikit (dari ~1,5 Gyr di z = 0 menjadi ~0,7 Gyr di z = 2)</li>
-<li>Dengan demikian, evolusi Main Sequence terutama didorong oleh pasokan gas (f_gas), bukan oleh peningkatan efisiensi ekstrem</li>
-</ul>
-<h4>Definisi &amp; notasi</h4>
-<p>f_gas = M_gas / (M_gas + M_*); rasio gas-terhadap-bintang mu_gas = M_gas / M_* = sSFR * t_dep.</p>
-<h4>Rumus &amp; prosedur</h4>
-<ul>
-<li>Hitung mu_gas = sSFR * t_dep.</li>
-<li>Konversikan ke fraksi gas f_gas = mu_gas / (1 + mu_gas).</li>
-</ul>
-<h4>Contoh &amp; latihan</h4>
-<p>Contoh: Pada z = 0, sSFR = 0,1 Gyr^-1 dan t_dep = 1,5 Gyr memberikan mu_gas = 0,15 sehingga f_gas = 0,15 / 1,15 = 0,13 (13%). Pada z = 2, sSFR = 1,5 Gyr^-1 dan t_dep = 0,7 Gyr memberikan mu_gas = 1,05 sehingga f_gas = 1,05 / 2,05 = 0,51 (51%).</p>
-<ul><li>Latihan meniru: Hitung mu_gas dan f_gas jika sebuah galaksi di z = 1 memiliki sSFR = 0,5 Gyr^-1 dan t_dep = 1,0 Gyr.</li><li>Latihan mengubah: Jika sebuah galaksi z = 2 berada di Main Sequence namun t_dep-nya hanya 0,1 Gyr, seberapa besar f_gas yang dibutuhkannya?</li></ul>
-<h4>Batas Cakupan</h4>
-<p>Mengabaikan perbedaan antara kontribusi gas atomik H I dan gas molekul H_2 pada z &gt; 1.</p>
-<h4>Keterkaitan</h4>
-<p>Menjadi kunci kuantitatif untuk memisahkan galaksi MS kaya gas dari starburst efisien (Bab 7).</p>
-<p><strong>Sumber:</strong> Tacconi et al. (2018), Astrophys. J. 853, 179; Tacconi et al. (2020), Annu. Rev. Astron. Astrophys. 58, 157.</p>
-</details>
-<details>
-<summary><h3>E. Trajektori Galaksi: Kompaksi, Fluktuasi di Sekitar MS, dan Padam</h3></summary>
-<p><strong>Brief:</strong> Melacak lintasan evolusi galaksi individu melintasi bidang sSFR–M_* dari kelahiran hingga kematian.</p>
-<h4>Tujuan</h4>
-<p>Mampu menafsirkan osilasi naik-turun di sekitar Main Sequence serta fase kompaksi basah sebelum quenching.</p>
-<h4>Poin bahasan</h4>
-<ul>
-<li>Galaksi tidak bergerak statis di tengah MS, melainkan berosilasi sekitar ±0,3 dex akibat episode aliran gas dan umpan balik (compaction/depletion)</li>
-<li>Pada fase wet compaction (Tacchella et al. 2016), aliran gas ke pusat memicu puncak SFR di atas MS sekaligus membentuk bulge kompak</li>
-<li>Setelah batas massa kritis atau kehabisan gas tercapai, lintasan galaksi jatuh vertikal meninggalkan Main Sequence menuju urutan merah</li>
-</ul>
-<h4>Definisi &amp; notasi</h4>
-<p>Siklus osilasi MS (compaction → starburst → depletion → replenishment → compaction atau quenching).</p>
-<h4>Rumus &amp; prosedur</h4>
-<ul>
-<li>Gunakan skala waktu t_dep dan t_infall untuk melacak apakah galaksi berosilasi kembali ke MS atau langsung jatuh.</li>
-<li>Uji apakah laju perubahan d(log sSFR)/dt lebih cepat daripada skala waktu Hubble.</li>
-</ul>
-<h4>Contoh &amp; latihan</h4>
-<p>Contoh: Sebuah galaksi bermassa M_* = 5 × 10^9 M_Sun naik ke +0,4 dex di atas MS selama kompaksi (0,3 Gyr), menghabiskan gas pusat sehingga turun ke -0,3 dex di bawah MS (0,4 Gyr), lalu diisi ulang oleh aliran dingin filamen dan kembali ke MS dalam total satu siklus ~0,7–1,0 Gyr.</p>
-<ul><li>Latihan meniru: Mengapa galaksi di tepi atas Main Sequence cenderung memiliki ukuran lebih kompak daripada galaksi di tepi bawah pada massa yang sama?</li><li>Latihan mengubah: Kapan siklus osilasi di sekitar MS akhirnya berhenti dan berubah menjadi penurunan permanen menuju urutan merah?</li></ul>
-<h4>Batas Cakupan</h4>
-<p>Tidak membahas simulasi numerik resolusi tinggi yang menghasilkan kurva lintasan tersebut (Bab 18).</p>
-<h4>Keterkaitan</h4>
-<p>Menutup bagian gas-ke-bintang (Bab 1–6) dan membuka pembahasan pemicu ekstrem di Bab 7 (Starburst).</p>
-<p><strong>Sumber:</strong> Tacchella et al. (2016), MNRAS 457, 2790; Peng et al. (2010), Astrophys. J. 721, 193.</p>
-</details>
-</details>
-<details>
-<summary><h2>Bab 7: Galaksi Starburst, ULIRG, dan Pemicu Ledakan Bintang</h2></summary>
-<p><strong>Catatan:</strong> Membahas galaksi yang melaju jauh di atas Main Sequence, pemicu ledakan bintang ekstrem, selubung debu inframerah, dan nasib pasca-starburst.</p>
-<details>
-<summary><h3>A. Kriteria Starburst dan Perbandingan terhadap Main Sequence</h3></summary>
-<p><strong>Brief:</strong> Mendefinisikan galaksi starburst secara kuantitatif berdasarkan offset delta_MS dan waktu deplesi gas.</p>
-<h4>Tujuan</h4>
-<p>Mampu membedakan galaksi starburst sejati dari galaksi normal kaya gas redshift tinggi.</p>
-<h4>Poin bahasan</h4>
-<ul>
-<li>Starburst didefinisikan dengan SFR lebih dari 3–4 kali di atas Main Sequence (delta_MS &gt; 0,5–0,6 dex) atau t_dep &lt;&lt; t_H</li>
-<li>Pada z = 0, galaksi starburst hanya menyumbang ~1–2% dari total SFR kosmik namun sangat mencolok pada panjang gelombang IR</li>
-<li>Di z = 2, banyak galaksi dengan SFR ~100 M_Sun/yr sebenarnya adalah galaksi Main Sequence normal, bukan starburst</li>
-</ul>
-<h4>Definisi &amp; notasi</h4>
-<p>delta_MS = log10(SFR / SFR_MS); parameter kekuatan ledakan b = SFR / &lt;SFR&gt;_past.</p>
-<h4>Rumus &amp; prosedur</h4>
-<ul>
-<li>Hitung SFR_MS(M_*, z) dan delta_MS = log10(SFR / SFR_MS).</li>
-<li>Hitung parameter Scalo b = SFR * t_H / M_*.</li>
-</ul>
-<h4>Contoh &amp; latihan</h4>
-<p>Contoh: Galaksi Arp 220 (z = 0,018) memiliki SFR ≈ 200 M_Sun/yr dan M_* ≈ 5 × 10^10 M_Sun. Pada z = 0, SFR_MS ≈ 3,3 M_Sun/yr, sehingga delta_MS = log10(200 / 3,3) = +1,78 dex (~60x di atas MS!). Sebaliknya, galaksi z = 2 dengan M_* = 5 × 10^10 M_Sun dan SFR = 100 M_Sun/yr tepat berada di Main Sequence (delta_MS ≈ 0).</p>
-<ul><li>Latihan meniru: Tentukan delta_MS bagi galaksi lokal M_* = 10^10 M_Sun (SFR_MS = 1,0 M_Sun/yr) dengan SFR terukur 8 M_Sun/yr.</li><li>Latihan mengubah: Mengapa penggunaan ambang SFR absolut (misalnya SFR &gt; 50 M_Sun/yr) keliru untuk mengklasifikasikan galaksi starburst lintas redshift?</li></ul>
-<h4>Batas Cakupan</h4>
-<p>Tidak membahas pemisahan rinci kontribusi AGN terhadap luminositas IR (di Subbab 7C).</p>
-<h4>Keterkaitan</h4>
-<p>Berangkat langsung dari baseline Main Sequence (Bab 6A).</p>
-<p><strong>Sumber:</strong> Rodighiero et al. (2011), Astrophys. J. 739, L40; Elbaz et al. (2011), Astron. Astrophys. 533, A119.</p>
-</details>
-<details>
-<summary><h3>B. Klasifikasi LIRG, ULIRG, dan Galaksi Submilimeter (SMG)</h3></summary>
-<p><strong>Brief:</strong> Menelaah spektrum inframerah-jauh galaksi berdebu tebal dari lokal (Arp 220) hingga z &gt; 2 (SMG).</p>
-<h4>Tujuan</h4>
-<p>Mampu mengklasifikasikan galaksi berdasarkan luminositas inframerah total L_IR (8–1000 mikron) dan memperkirakan suhu debu.</p>
-<h4>Poin bahasan</h4>
-<ul>
-<li>LIRG memiliki L_IR = 10^11–10^12 L_Sun; ULIRG memiliki L_IR = 10^12–10^13 L_Sun; HyLIRG &gt; 10^13 L_Sun</li>
-<li>Hampir seluruh ULIRG lokal merupakan sistem merger gas-kaya tahap lanjut yang terbungkus debu tebal (A_V &gt; 10–50 mag)</li>
-<li>Galaksi Submilimeter (SMG) di z = 2–4 memancarkan fluks sub-mm terang berkat efek K-correction negatif</li>
-</ul>
-<h4>Definisi &amp; notasi</h4>
-<p>L_IR (8–1000 mikron); hukum Wien untuk puncak emisi debu: lambda_peak ≈ 2.900 / T_dust (mikron K).</p>
-<h4>Rumus &amp; prosedur</h4>
-<ul>
-<li>Klasifikasikan kelas galaksi dari nilai L_IR.</li>
-<li>Perkirakan panjang gelombang puncak emisi termal debu (observed frame) = lambda_rest * (1 + z).</li>
-</ul>
-<h4>Contoh &amp; latihan</h4>
-<p>Contoh: Sebuah galaksi starburst pada z = 2 memiliki suhu debu efektif T_dust = 40 K sehingga puncak rest-frame berada di ~72,5 mikron (sedikit geser ke ~100 mikron untuk modified blackbody beta = 1,5). Pada pengamatan di Bumi, puncak ini bergeser menjadi 100 × (1 + 2) = 300 mikron, tepat berada di pita kerja ALMA.</p>
-<ul><li>Latihan meniru: Tentukan kelas luminositas dan prediksi SFR_IR (kalibrasi 1,49 × 10^-10 L_IR/L_Sun) untuk galaksi dengan L_IR = 3,0 × 10^12 L_Sun.</li><li>Latihan mengubah: Mengapa fluks diamati pada 850 mikron untuk sebuah SMG bermassa tetap hampir konstan dari z = 1 hingga z = 8 (negative K-correction)?</li></ul>
-<h4>Batas Cakupan</h4>
-<p>Tidak menurunkan hukum transfer radiasi debu dua fase.</p>
-<h4>Keterkaitan</h4>
-<p>Menghubungkan emisi termal debu dengan sifat merger (Bab 11) dan pertumbuhan lubang hitam (Bab 9).</p>
-<p><strong>Sumber:</strong> Sanders & Mirabel (1996), Annu. Rev. Astron. Astrophys. 34, 749; Casey et al. (2014), Phys. Rep. 541, 45.</p>
-</details>
-<details>
-<summary><h3>C. Mekanisme Pemicu Ledakan Bintang: Torsi Merger dan Batang</h3></summary>
-<p><strong>Brief:</strong> Menjelaskan bagaimana gangguan gravitasi menghilangkan momentum sudut gas dan memampatkannya ke radius sub-kpc.</p>
-<h4>Tujuan</h4>
-<p>Mampu menjelaskan urutan fisik dari torsi pasang surut hingga kenaikan kerapatan gas inti dan puncak starburst.</p>
-<h4>Poin bahasan</h4>
-<ul>
-<li>Pada merger mayor gas-kaya, asimetri gravitasi membangkitkan torsi yang melemahkan momentum sudut gas dalam skala waktu dinamik (~0,1–0,3 Gyr)</li>
-<li>Ratusan juta hingga miliaran massa matahari gas tercorong ke radius &lt; 1 kpc, menaikkan Sigma_gas melampaui 10^3–10^4 M_Sun pc^-2</li>
-<li>Hukum Kennicutt–Schmidt (N = 1,4) langsung mendorong lonjakan SFR ekstrem di nukleus</li>
-<li>Torsi internal batang (bar) juga memicu nuclear starburst skala menengah tanpa merger</li>
-</ul>
-<h4>Definisi &amp; notasi</h4>
-<p>Laju aliran gas masuk nukleus Mdot_nucl; radius nukleus starburst R_SB (~0,1–1 kpc).</p>
-<h4>Rumus &amp; prosedur</h4>
-<ul>
-<li>Hitung kerapatan permukaan gas inti Sigma_gas = M_gas / (pi R_SB^2).</li>
-<li>Substitusi ke hukum Kennicutt (1998) untuk memperkirakan SFR nukleus.</li>
-</ul>
-<h4>Contoh &amp; latihan</h4>
-<p>Contoh: Bila gas sebesar M_gas = 2 × 10^9 M_Sun dipampatkan dari piringan R = 10 kpc ke inti starburst R = 0,5 kpc (luas = 0,785 kpc^2), kerapatan permukaannya melonjak 400 kali lipat menjadi Sigma_gas = 2.546 M_Sun pc^-2. Dengan hukum Kennicutt (N = 1,4), Sigma_SFR melonjak sekitar 400^1,4 = 4.400 kali per satuan luas, sehingga total SFR melonjak ~11 kali lipat!</p>
-<ul><li>Latihan meniru: Hitung faktor peningkatan SFR total jika seluruh gas dikompresi dari R_awal = 8 kpc ke R_akhir = 1 kpc dengan asumsi eksponen Kennicutt N = 1,4.</li><li>Latihan mengubah: Mengapa starburst nuklir berumur pendek tidak mampu menghabiskan seluruh gas luar piringan hanya dalam satu kali lintasan perisentrik?</li></ul>
-<h4>Batas Cakupan</h4>
-<p>Tidak membahas simulasi N-body langkah demi langkah interaksi pasang surut (Bab 11).</p>
-<h4>Keterkaitan</h4>
-<p>Menghubungkan teori starburst ke dinamika merger (Bab 11) dan pertumbuhan lubang hitam supermasif (Bab 9–10).</p>
-<p><strong>Sumber:</strong> Barnes & Hernquist (1996), Astrophys. J. 471, 115; Mihos & Hernquist (1996), Astrophys. J. 464, 641.</p>
-</details>
-<details>
-<summary><h3>D. Batas Eddington Starburst dan Tekanan Radiasi Debu</h3></summary>
-<p><strong>Brief:</strong> Menelaah batas fisik kerapatan fluks maksimum sebelum tekanan radiasi bintang muda meniup habis gas pembentuk bintangnya.</p>
-<h4>Tujuan</h4>
-<p>Mampu menghitung fluks Eddington starburst F_Edd dan membandingkannya terhadap inti ULIRG ekstrem.</p>
-<h4>Poin bahasan</h4>
-<ul>
-<li>Pada starburst yang sangat padat dan optis tebal terhadap inframerah, foton yang tersebar oleh debu memberikan tekanan radiasi kuat</li>
-<li>Tekanan radiasi melawan gaya gravitasi diri piringan pada batas fluks F_max ≈ 10^13 L_Sun kpc^-2 (Sigma_SFR,max ≈ 10^3 M_Sun yr^-1 kpc^-2)</li>
-<li>Melebihi batas ini, gas segera tertiup keluar menjadi superwind galaksi sehingga membatasi laju pertumbuhan lokal</li>
-</ul>
-<h4>Definisi &amp; notasi</h4>
-<p>Fluks maksimum starburst Sigma_L ≈ c * sigma_gas^2 / (kappa_d * G * R) (Thompson et al. 2005); kappa_IR ≈ 5–10 cm^2/g.</p>
-<h4>Rumus &amp; prosedur</h4>
-<ul>
-<li>Hitung kerapatan permukaan luminositas Sigma_L = L_IR / (pi R_SB^2).</li>
-<li>Bandingkan terhadap batas empiris maksimum ~10^13 L_Sun kpc^-2.</li>
-</ul>
-<h4>Contoh &amp; latihan</h4>
-<p>Contoh: Inti barat Arp 220 memancarkan L_IR ≈ 10^12 L_Sun dari wilayah kompak berdiameter ~200 pc (R = 0,1 kpc, luas pi R^2 = 0,0314 kpc^2). Kerapatan fluksnya mencapai Sigma_L ≈ 3,2 × 10^13 L_Sun kpc^-2 — tepat menyentuh batas Eddington debu dan memicu angin keluar masif!</p>
-<ul><li>Latihan meniru: Hitung Sigma_L (dalam L_Sun kpc^-2) bagi starburst ber-L_IR = 5 × 10^11 L_Sun pada radius R = 0,5 kpc dan tentukan apakah sudah mencapai batas Eddington.</li><li>Latihan mengubah: Bagaimana perubahan nilai opasitas debu inframerah (kappa_IR) akibat metalicity memengaruhi batas maksimum kerapatan starburst?</li></ul>
-<h4>Batas Cakupan</h4>
-<p>Tidak membahas pemodelan transfer radiasi Monte Carlo foton inframerah.</p>
-<h4>Keterkaitan</h4>
-<p>Menghubungkan batas starburst langsung ke mekanisme angin galaksi berbasis tekanan radiasi (Bab 8).</p>
-<p><strong>Sumber:</strong> Thompson et al. (2005), Astrophys. J. 630, 167; Murray et al. (2005), Astrophys. J. 618, 569.</p>
-</details>
-<details>
-<summary><h3>E. Galaksi Pasca-Starburst (E+A / K+A) sebagai Jembatan ke Penuaan</h3></summary>
-<p><strong>Brief:</strong> Mengidentifikasi spektrum fosil bintang A berumur ratusan juta tahun sebagai bukti ledakan bintang yang baru saja dipadamkan tiba-tiba.</p>
-<h4>Tujuan</h4>
-<p>Mampu mengenali ciri spektral H-delta kuat tanpa garis emisi [O II]/H-alpha dan menafsirkan skala waktu quenching cepat.</p>
-<h4>Poin bahasan</h4>
-<ul>
-<li>Spektrum E+A memperlihatkan serapan Balmer sangat kuat (EW(H_delta) &gt; 4–5 Å) akibat dominasi bintang tipe A (umur ~0,1–1 Gyr)</li>
-<li>Tidak adanya garis emisi [O II] atau H-alpha memastikan pembentukan bintang sudah berhenti total (SFR ≈ 0)</li>
-<li>Keberadaan ekor pasang surut di banyak galaksi E+A membuktikan sebagian di antaranya lahir dari merger baru lalu padam cepat</li>
-</ul>
-<h4>Definisi &amp; notasi</h4>
-<p>EW(H_delta) &gt; 5 Å (penanda bintang A); EW([O II]) &lt; 2,5 Å (tanpa emisi ionisasi muda); skala waktu visibilitas ~0,5–1 Gyr.</p>
-<h4>Rumus &amp; prosedur</h4>
-<ul>
-<li>Periksa pasangan nilai (EW(H_delta), EW([O II])) untuk membedakan E+A sejati dari starburst berdebu e(a).</li>
-<li>Gunakan durasi visibilitas ~0,5 Gyr untuk memperkirakan laju transisi galaksi masuk ke urutan merah.</li>
-</ul>
-<h4>Contoh &amp; latihan</h4>
-<p>Contoh: Jika fraksi galaksi E+A dalam klaster z = 0,5 adalah 5% dan masing-masing hanya tampak selama tau_EA = 0,5 Gyr, maka laju transformasi mencapai 10% populasi per Gyr — cukup signifikan untuk menyumbang pertumbuhan populasi S0/E di klaster sejak z = 1.</p>
-<ul><li>Latihan meniru: Mengapa galaksi yang membentuk bintang pada laju konstan selama 10 Gyr lalu mati perlahan (tau = 3 Gyr) tidak akan pernah tampak sebagai galaksi E+A?</li><li>Latihan mengubah: Apa peran potensial AGN pasca-merger dalam mempercepat penghentian starburst hingga melahirkan spektrum E+A?</li></ul>
-<h4>Batas Cakupan</h4>
-<p>Tidak membahas kontaminasi garis emisi [O II] oleh aktivitas LINER lemah.</p>
-<h4>Keterkaitan</h4>
-<p>Menutup siklus starburst dengan menunjuk langsung ke jalur penuaan cepat (Bab 10, 12, dan 13).</p>
-<p><strong>Sumber:</strong> Dressler & Gunn (1983), Astrophys. J. 270, 7; Quintero et al. (2004), Astrophys. J. 602, 190.</p>
-</details>
-</details>
-<details>
-<summary><h2>Bab 8: Umpan Balik Bintang (Stellar Feedback) dan Angin Galaksi</h2></summary>
-<p><strong>Catatan:</strong> Menganalisis bagaimana supernova, angin bintang masif, dan tekanan radiasi mengatur efisiensi pembentukan bintang terutama pada galaksi bermassa rendah dan sedang.</p>
-<details>
-<summary><h3>A. Energetika dan Momentum Supernova Tipe II</h3></summary>
-<p><strong>Brief:</strong> Menghitung anggaran energi dan momentum per massa bintang yang dibentuk oleh generasi bintang masif.</p>
-<h4>Tujuan</h4>
-<p>Mampu menghitung energi injeksi supernova per M_Sun bintang baru serta efisiensi penggabungan termal ke ISM.</p>
-<h4>Poin bahasan</h4>
-<ul>
-<li>Untuk IMF Chabrier/Kroupa, sekitar 1 bintang per ~100 M_Sun bintang baru memiliki massa &gt; 8 M_Sun dan meledak sebagai SN Tipe II</li>
-<li>Tiap supernova melepaskan energi kinetik E_SN ≈ 10^51 erg (~10^49 erg per M_Sun bintang yang terbentuk)</li>
-<li>Sebagian besar energi termal segera hilang melalui pendinginan radiatif, namun momentum akhir (terminal momentum ~3 × 10^5 M_Sun km/s per SN) tetap kekal</li>
-</ul>
-<h4>Definisi &amp; notasi</h4>
-<p>Laju energi SN: E_dot_SN ≈ 3 × 10^41 * (SFR / M_Sun yr^-1) erg/s; momentum akhir per SN p_term ≈ 3 × 10^5 M_Sun km/s.</p>
-<h4>Rumus &amp; prosedur</h4>
-<ul>
-<li>Hitung laju supernova R_SN ≈ 0,01 * SFR (SN/yr).</li>
-<li>Hitung E_dot_SN = R_SN * 10^51 erg (konversikan yr ke s = 3,156 × 10^7 s).</li>
-</ul>
-<h4>Contoh &amp; latihan</h4>
-<p>Contoh: Sebuah galaksi dengan SFR = 3 M_Sun/yr mengalami sekitar 0,03 ledakan supernova per tahun (sekitar 3 per abad). Daya kinetik total supernova adalah E_dot_SN = 0,03 × 10^51 / 3,156×10^7 = 9,5 × 10^41 erg/s (sekitar 2,5 × 10^8 L_Sun).</p>
-<ul><li>Latihan meniru: Hitung R_SN dan daya kinetik E_dot_SN (erg/s) untuk galaksi starburst M82 dengan SFR = 10 M_Sun/yr.</li><li>Latihan mengubah: Mengapa simulasi numerik resolusi kasar yang hanya menyuntikkan energi termal SN sering mengalami overcooling buatan (numerical overcooling)?</li></ul>
-<h4>Batas Cakupan</h4>
-<p>Tidak menurunkan solusi analitik Sedov–Taylor tahap demi tahap untuk sisa supernova tunggal.</p>
-<h4>Keterkaitan</h4>
-<p>Menjadi input energi utama bagi model angin galaksi (8B &amp; 8C).</p>
-<p><strong>Sumber:</strong> Kim & Ostriker (2015), Astrophys. J. 802, 99; Naab & Ostriker (2017), Annu. Rev. Astron. Astrophys. 55, 59.</p>
-</details>
-<details>
-<summary><h3>B. Angin Galaksi: Energy-Driven vs Momentum-Driven</h3></summary>
-<p><strong>Brief:</strong> Menurunkan hukum penskalaan faktor beban massa eta terhadap kecepatan sirkular halo untuk dua rezim angin galaksi.</p>
-<h4>Tujuan</h4>
-<p>Mampu membedakan ketergantungan eta ∝ V_c^-2 (energy-driven) dan eta ∝ V_c^-1 (momentum-driven).</p>
-<h4>Poin bahasan</h4>
-<ul>
-<li>Bila energi SN efisien menggerakkan gas keluar (tanpa hilang radiasi), konservasi energi menghasilkan eta = Mdot_out / SFR ∝ V_esc^-2</li>
-<li>Bila gas segera mendingin dan hanya momentum yang tersisa, konservasi momentum menghasilkan eta ∝ V_esc^-1</li>
-<li>Skala ini menjelaskan mengapa galaksi katai (V_c ~ 30–50 km/s) kehilangan jauh lebih banyak gas per bintang dibanding galaksi raksasa</li>
-</ul>
-<h4>Definisi &amp; notasi</h4>
-<p>eta = Mdot_out / SFR; energy-driven: (1/2) Mdot_out V_esc^2 = epsilon_E E_dot_SN; momentum-driven: Mdot_out V_esc = p_dot_SN.</p>
-<h4>Rumus &amp; prosedur</h4>
-<ul>
-<li>Substitusi V_esc ≈ sqrt(2) * V_c ke persamaan energi atau momentum.</li>
-<li>Hitung rasio eta antara galaksi katai dan galaksi seukuran Bima Sakti.</li>
-</ul>
-<h4>Contoh &amp; latihan</h4>
-<p>Contoh: Pada model energy-driven (eta ∝ V_c^-2), membandingkan galaksi katai (V_c = 44 km/s) terhadap Bima Sakti (V_c = 220 km/s, rasio 5×) menghasilkan faktor beban massa 5^2 = 25 kali lebih besar! Jika Bima Sakti memiliki eta ≈ 0,5, maka galaksi katai akan memiliki eta ≈ 12,5.</p>
-<ul><li>Latihan meniru: Hitung rasio faktor beban massa eta antara galaksi V_c = 50 km/s dan V_c = 200 km/s pada model momentum-driven (eta ∝ V_c^-1).</li><li>Latihan mengubah: Mengapa model energy-driven menghasilkan ujung redup fungsi luminositas yang lebih datar dibandingkan model momentum-driven?</li></ul>
-<h4>Batas Cakupan</h4>
-<p>Mengasumsikan angin keluar isotropik tanpa struktur multifase.</p>
-<h4>Keterkaitan</h4>
-<p>Menjelaskan rendahnya efisiensi bintang di M_h &lt; 10^11 M_Sun (Bab 1B) dan relasi massa–metalicity (Bab 16).</p>
-<p><strong>Sumber:</strong> Murray et al. (2005), Astrophys. J. 618, 569; Oppenheimer & Davé (2006), MNRAS 373, 1265.</p>
-</details>
-<details>
-<summary><h3>C. Umpan Balik Pra-Supernova: Radiasi Ionisasi dan Angin Bintang O</h3></summary>
-<p><strong>Brief:</strong> Menjelaskan peran penting tekanan radiasi dan fotoionisasi dalam membubarkan awan molekul sebelum supernova pertama meledak.</p>
-<h4>Tujuan</h4>
-<p>Mampu membandingkan skala waktu angin radiasi (~1–3 Myr) terhadap jeda supernova pertama (~3–4 Myr).</p>
-<h4>Poin bahasan</h4>
-<ul>
-<li>Bintang O masif mulai mengionisasi dan memanaskan awan molekul induk ke ~10^4 K segera setelah terbentuk</li>
-<li>Tekanan gas terionisasi dan tekanan radiasi UV menghancurkan awan molekul lokal dalam 2–5 Myr</li>
-<li>Proses ini menjaga epsilon_ff tetap rendah (~1%) dan memudahkan ledakan supernova berikutnya meletus ke medium berkerapatan rendah</li>
-</ul>
-<h4>Definisi &amp; notasi</h4>
-<p>L_bol / c (gaya radiasi langsung); tau_IR (kedalaman optis inframerah untuk hamburan berganda).</p>
-<h4>Rumus &amp; prosedur</h4>
-<ul>
-<li>Bandingkan momentum radiasi L_bol / c terhadap momentum angin bintang dan supernova.</li>
-<li>Periksa apakah waktu hidup awan molekul lebih singkat daripada jeda ledakan SN pertama.</li>
-</ul>
-<h4>Contoh &amp; latihan</h4>
-<p>Contoh: Sebuah gugus bintang muda bermassa 10^5 M_Sun memancarkan luminositas UV ~10^8 L_Sun = 3,83 × 10^41 erg/s. Laju momentum radiasi langsungnya L/c = 3,83×10^41 / 3×10^10 = 1,28 × 10^31 dyn, cukup untuk mendorong gas berkerapatan sedang keluar dari inti awan beradius ~10 pc.</p>
-<ul><li>Latihan meniru: Hitung gaya radiasi langsung L/c (dalam dyn) dari kawasan H II raksasa ber-luminositas 5 × 10^7 L_Sun.</li><li>Latihan mengubah: Apa yang terjadi pada laju pembentukan bintang dalam simulasi bila seluruh umpan balik pra-supernova dimatikan?</li></ul>
-<h4>Batas Cakupan</h4>
-<p>Tidak membahas transfer radiasi garis resonansi Ly-alpha secara detail.</p>
-<h4>Keterkaitan</h4>
-<p>Menjelaskan asal mula universalitas epsilon_ff ≈ 0,01 di Bab 5B.</p>
-<p><strong>Sumber:</strong> Hopkins et al. (2014), MNRAS 445, 581; Krumholz et al. (2014), Phys. Rep. 539, 49.</p>
-</details>
-<details>
-<summary><h3>D. Sifat Multifase Superwind dan Air Mancur Galaksi (Galactic Fountain)</h3></summary>
-<p><strong>Brief:</strong> Membedakan gas dingin yang ikut terseret dalam angin galaksi dari gas panas sinar-X yang meloloskan diri ke IGM.</p>
-<h4>Tujuan</h4>
-<p>Mampu menilai apakah gas yang terhembus mencapai kecepatan lepas V_esc atau jatuh kembali sebagai air mancur galaksi.</p>
-<h4>Poin bahasan</h4>
-<ul>
-<li>Angin galaksi bersifat multifase: plasma sangat panas (10^7 K, sinar-X), gas hangat terionisasi (10^4 K, H-alpha), dan awan dingin/molekul (10–100 K, Na D/CO)</li>
-<li>Pada galaksi masif (V_esc &gt; 500 km/s), sebagian besar gas yang terlontar melambat dan jatuh kembali sebagai galactic fountain</li>
-<li>Gas air mancur yang jatuh kembali dapat mencampur logam dan memicu pendinginan gas korona halo</li>
-</ul>
-<h4>Definisi &amp; notasi</h4>
-<p>V_out (km/s); kecepatan lepas V_esc(r) = sqrt(2 |Phi(r)|); rasio pelolosan V_out / V_esc.</p>
-<h4>Rumus &amp; prosedur</h4>
-<ul>
-<li>Bandingkan kecepatan garis pandang serapan blueshift Na D atau emisi [O III] terhadap V_esc galaksi.</li>
-<li>Klasifikasikan sebagai escape permanen bila V_out &gt; V_esc.</li>
-</ul>
-<h4>Contoh &amp; latihan</h4>
-<p>Contoh: Di galaksi starburst lokal M82 (M_* ≈ 4 × 10^10 M_Sun, V_esc ≈ 400 km/s), plasma panas sinar-X bergerak pada V_out ≈ 1.000 km/s (&gt; V_esc, lolos ke IGM), sedangkan awan molekul CO dingin melaju pada V_out ≈ 100–200 km/s (&lt; V_esc, berpotensi jatuh kembali ke piringan).</p>
-<ul><li>Latihan meniru: Tentukan apakah gas keluar pada V_out = 250 km/s dari galaksi katai ber-V_esc = 120 km/s akan lolos permanen atau membentuk air mancur.</li><li>Latihan mengubah: Mengapa logam unsur berat lebih banyak terdeteksi terbuang ke IGM dari galaksi katai dibanding galaksi spiral raksasa?</li></ul>
-<h4>Batas Cakupan</h4>
-<p>Tidak membahas fisika sinar kosmik sebagai pendorong tambahan angin galaksi.</p>
-<h4>Keterkaitan</h4>
-<p>Menjadi penjelas penting bagi kehilangan logam dalam relasi massa–metalicity (Bab 16).</p>
-<p><strong>Sumber:</strong> Heckman et al. (2000), Astrophys. J. Suppl. 129, 493; Veilleux et al. (2005), Annu. Rev. Astron. Astrophys. 43, 769.</p>
-</details>
-<details>
-<summary><h3>E. Batas Umpan Balik Bintang dan Reionisasi pada Halo Paling Kecil</h3></summary>
-<p><strong>Brief:</strong> Menjelaskan batas massa tempat supernova dan latar belakang radiasi UV kosmik memadamkan galaksi katai ultra-redup.</p>
-<h4>Tujuan</h4>
-<p>Mampu memperkirakan massa halo kritis tempat foto-pemanasan IGM menghambat akresi gas.</p>
-<h4>Poin bahasan</h4>
-<ul>
-<li>Pada z &gt; 6–8, radiasi UV kosmik selama reionisasi memanaskan gas IGM hingga T_IGM ≈ 1–2 × 10^4 K</li>
-<li>Halo mini dengan T_vir &lt; T_IGM (V_vir &lt; 25–30 km/s, M_h &lt; 10^9 M_Sun) tidak lagi mampu menahan atau menarik gas dingin</li>
-<li>Proses ini bersama supernova membantu menyelesaikan masalah missing satellites di sekitar Bima Sakti</li>
-</ul>
-<h4>Definisi &amp; notasi</h4>
-<p>Temperatur foto-evaporasi T_IGM ≈ 2 × 10^4 K; kecepatan sirkular batas V_c ≈ 25–30 km/s.</p>
-<h4>Rumus &amp; prosedur</h4>
-<ul>
-<li>Bandingkan T_vir halo kecil terhadap T_IGM ≈ 2 × 10^4 K.</li>
-<li>Periksa apakah M_h berada di bawah massa filtrasi Jeans.</li>
-</ul>
-<h4>Contoh &amp; latihan</h4>
-<p>Contoh: Sebuah galaksi katai ultra-redup (UFD) menempati halo dengan V_vir = 15 km/s. Temperatur virialnya T_vir = (0,59 × 1,673×10^-27 × 15000^2) / (2 × 1,381×10^-23) ≈ 8.040 K (&lt; 20.000 K). Gas yang terpanaskan radiasi reionisasi segera menguap keluar dari halo, membekukan pembentukan bintangnya pada usia &gt;12 Gyr.</p>
-<ul><li>Latihan meniru: Hitung T_vir untuk halo dengan V_vir = 30 km/s dan nilai apakah mampu menahan gas yang terfotoionisasi pada 2 × 10^4 K.</li><li>Latihan mengubah: Mengapa umpan balik supernova saja tidak cukup untuk menghentikan pembentukan bintang pada galaksi masif dengan M_* &gt; 10^10,5 M_Sun?</li></ul>
-<h4>Batas Cakupan</h4>
-<p>Tidak membahas simulasi reionisasi kosmik tiga dimensi.</p>
-<h4>Keterkaitan</h4>
-<p>Menutup bahasan umpan balik bintang dan membuka kebutuhan mesin energi lebih kuat: lubang hitam supermasif (Bab 9–10).</p>
-<p><strong>Sumber:</strong> Okamoto et al. (2008), MNRAS 390, 920; Bullock & Boylan-Kolchin (2017), Annu. Rev. Astron. Astrophys. 55, 343.</p>
-</details>
-</details>
-<details>
-<summary><h2>Bab 9: Lubang Hitam Supermasif dan Korelasi Ko-evolusi Galaksi</h2></summary>
-<p><strong>Catatan:</strong> Membahas pertumbuhan lubang hitam supermasif di pusat galaksi, bukti ko-evolusi lewat relasi M_BH–sigma, dan anggaran energi totalnya dibandingkan energi ikat bulge.</p>
-<details>
-<summary><h3>A. Relasi M_BH–sigma dan M_BH–M_bulge</h3></summary>
-<p><strong>Brief:</strong> Menelaah korelasi ketat antara massa lubang hitam pusat dan sifat struktural komponen sferoid galaksi induk.</p>
-<h4>Tujuan</h4>
-<p>Mampu menghitung massa lubang hitam prediksi dari dispersi kecepatan bintang sigma dan menjelaskan signifikansi sebaran sempitnya.</p>
-<h4>Poin bahasan</h4>
-<ul>
-<li>Pengamatan kinematika bintang dan gas menunjukkan hampir setiap bulge galaksi menyimpan SMBH bermassa 10^6–10^10 M_Sun</li>
-<li>Relasi M_BH–sigma memiliki eksponen curam ~4,0–4,4 dan sebaran intrinsik hanya ~0,3 dex (Ferrarese &amp; Merritt 2000; Gebhardt et al. 2000)</li>
-<li>Korelasi ini berlaku erat pada classical bulge dan eliptik, tetapi jauh lebih lemah pada pseudo-bulge dan piringan murni</li>
-</ul>
-<h4>Definisi &amp; notasi</h4>
-<p>Kalibrasi Kormendy &amp; Ho (2013): log(M_BH / M_Sun) = 8,49 + 4,38 log(sigma / 200 km s^-1).</p>
-<h4>Rumus &amp; prosedur</h4>
-<ul>
-<li>Masukkan dispersi kecepatan bintang sigma (km/s) ke persamaan Kormendy &amp; Ho (2013).</li>
-<li>Periksa rasio massa M_BH / M_bulge (khas ~0,001–0,005).</li>
-</ul>
-<h4>Contoh &amp; latihan</h4>
-<p>Contoh: Sebuah galaksi eliptik dengan dispersi kecepatan sigma = 250 km/s memiliki sigma/200 = 1,25, log(1,25) = 0,0969, sehingga log(M_BH / M_Sun) = 8,49 + 4,38 × 0,0969 = 8,914 -&gt; M_BH ≈ 8,2 × 10^8 M_Sun.</p>
-<ul><li>Latihan meniru: Hitung prediksi M_BH (Kormendy &amp; Ho 2013) untuk galaksi dengan sigma = 150 km/s (log(0,75) = -0,1249).</li><li>Latihan mengubah: Mengapa rasio massa M_BH / M_bulge yang sangat kecil (~0,2%) tetap bisa mengendalikan nasib seluruh galaksi induknya?</li></ul>
-<h4>Batas Cakupan</h4>
-<p>Tidak membahas teknik pengukuran massa SMBH dengan interferometri EHT atau reverberation mapping.</p>
-<h4>Keterkaitan</h4>
-<p>Menjadi bukti empiris utama ko-evolusi yang dijelaskan oleh energetika akresi (9B) dan umpan balik AGN (Bab 10).</p>
-<p><strong>Sumber:</strong> Ferrarese & Merritt (2000), Astrophys. J. 539, L9; Kormendy & Ho (2013), Annu. Rev. Astron. Astrophys. 51, 511.</p>
-</details>
-<details>
-<summary><h3>B. Anggaran Energi Akresi SMBH vs Energi Ikat Gravitasi Bulge</h3></summary>
-<p><strong>Brief:</strong> Menunjukkan secara kuantitatif bahwa energi radiasi yang dilepas selama pertumbuhan lubang hitam jauh melampaui energi ikat galaksi.</p>
-<h4>Tujuan</h4>
-<p>Mampu menghitung rasio E_BH / E_bind untuk membuktikan mengapa kopling sekecil 0,5–5% sudah cukup meniup habis gas galaksi.</p>
-<h4>Poin bahasan</h4>
-<ul>
-<li>Akresi gas ke SMBH mengubah sekitar epsilon_r ≈ 10% energi massa diam menjadi radiasi atau jet (E_BH = epsilon_r M_BH c^2)</li>
-<li>Energi ikat gravitasi sebuah bulge bermassa M_bulge dan dispersi sigma adalah E_bind ≈ M_bulge sigma^2</li>
-<li>Untuk parameter galaksi khas, E_BH bisa 100 kali lebih besar daripada seluruh energi ikat bulge</li>
-</ul>
-<h4>Definisi &amp; notasi</h4>
-<p>epsilon_r ≈ 0,1; E_BH = epsilon_r M_BH c^2; E_bind ≈ M_bulge sigma^2; efisiensi kopling f_c.</p>
-<h4>Rumus &amp; prosedur</h4>
-<ul>
-<li>Hitung E_BH / E_bind = epsilon_r * (M_BH / M_bulge) * (c / sigma)^2.</li>
-<li>Tentukan efisiensi kopling minimum f_c yang diperlukan agar f_c * E_BH = E_bind.</li>
-</ul>
-<h4>Contoh &amp; latihan</h4>
-<p>Contoh: Untuk galaksi dengan epsilon_r = 0,1, M_BH / M_bulge = 0,002, dan sigma = 200 km/s (c/sigma = 3×10^5 / 200 = 1.500): E_BH / E_bind = 0,1 × 0,002 × (1.500)^2 = 0,0002 × 2,25 × 10^6 = 450! Bahkan jika hanya 0,5% energi BH yang terserap oleh gas (f_c = 0,005), energi tersebut sudah 2,25 kali lipat energi ikat seluruh bulge.</p>
-<ul><li>Latihan meniru: Hitung rasio E_BH / E_bind untuk galaksi klaster raksasa dengan sigma = 300 km/s, epsilon_r = 0,1, dan M_BH / M_bulge = 0,005.</li><li>Latihan mengubah: Apa yang terjadi pada kopling energi AGN jika sebagian besar foton langsung lolos tanpa berinteraksi dengan gas ISM?</li></ul>
-<h4>Batas Cakupan</h4>
-<p>Tidak menurunkan metrik Kerr atau efisiensi radiasi piringan tipis Shakura–Sunyaev.</p>
-<h4>Keterkaitan</h4>
-<p>Menjadi dasar fisik bagi regulasi diri lubang hitam (9D) dan mode umpan balik AGN (Bab 10).</p>
-<p><strong>Sumber:</strong> Silk & Rees (1998), Astron. Astrophys. 331, L1; Fabian (2012), Annu. Rev. Astron. Astrophys. 50, 455.</p>
-</details>
-<details>
-<summary><h3>C. Batas Eddington, Waktu Salpeter, dan Pertumbuhan Quasar</h3></summary>
-<p><strong>Brief:</strong> Menghitung laju pertumbuhan eksponensial maksimum lubang hitam serta batas waktu yang diperlukan untuk mencapai 10^9 M_Sun.</p>
-<h4>Tujuan</h4>
-<p>Mampu menghitung luminositas Eddington L_Edd dan waktu e-folding Salpeter t_Salp.</p>
-<h4>Poin bahasan</h4>
-<ul>
-<li>Luminositas Eddington menyeimbangkan tekanan radiasi hamburan Thomson terhadap gravitasi SMBH</li>
-<li>Pada laju Eddington dengan efisiensi radiasi epsilon_r = 0,1, massa lubang hitam tumbuh eksponensial dengan waktu Salpeter t_Salp ≈ 45 Myr</li>
-<li>Keberadaan quasar bermassa &gt; 10^9 M_Sun pada z &gt; 7 membatasi massa benih awal atau menuntut episode akresi super-Eddington</li>
-</ul>
-<h4>Definisi &amp; notasi</h4>
-<p>L_Edd = 1,26 × 10^38 (M_BH / M_Sun) erg/s; t_Salp = epsilon_r * sigma_T * c / (4 pi G m_p) ≈ 45 Myr (untuk epsilon_r = 0,1).</p>
-<h4>Rumus &amp; prosedur</h4>
-<ul>
-<li>Hitung M_BH(t) = M_0 * exp(t / t_Salp).</li>
-<li>Selesaikan jumlah waktu e-folding: N = ln(M_akhir / M_0).</li>
-</ul>
-<h4>Contoh &amp; latihan</h4>
-<p>Contoh: Untuk menumbuhkan benih lubang hitam sisa bintang M_0 = 100 M_Sun menjadi quasar M_akhir = 10^9 M_Sun pada laju Eddington konstan (epsilon_r = 0,1, t_Salp = 45 Myr), dibutuhkan N = ln(10^7) = 16,12 kali e-folding, atau t = 16,12 × 45 = 725 Myr — hampir sama persis dengan seluruh usia alam semesta pada z = 7,5 (~700 Myr)!</p>
-<ul><li>Latihan meniru: Hitung waktu yang dibutuhkan jika benih awalnya berupa direct-collapse black hole bermassa M_0 = 10^5 M_Sun untuk tumbuh menjadi 10^9 M_Sun (epsilon_r = 0,1).</li><li>Latihan mengubah: Bagaimana peningkatan efisiensi radiasi dari epsilon_r = 0,1 (BH tidak berputar) menjadi epsilon_r = 0,3 (BH berputar cepat) memengaruhi waktu Salpeter?</li></ul>
-<h4>Batas Cakupan</h4>
-<p>Tidak membahas pemodelan mikrofisika kolaps langsung awan primal z &gt; 15.</p>
-<h4>Keterkaitan</h4>
-<p>Menghubungkan fisika kuasar dengan batasan waktu pembentukan galaksi awal (Bab 17).</p>
-<p><strong>Sumber:</strong> Salpeter (1964), Astrophys. J. 140, 796; Inayoshi et al. (2020), Annu. Rev. Astron. Astrophys. 58, 27.</p>
-</details>
-<details>
-<summary><h3>D. Argumen Soltan dan Sejarah Pertumbuhan SMBH Kosmik</h3></summary>
-<p><strong>Brief:</strong> Menyelaraskan total energi radiasi quasar di alam semesta dengan kepadatan massa SMBH lokal yang teramati hari ini.</p>
-<h4>Tujuan</h4>
-<p>Mampu menggunakan argumen Soltan untuk memperkirakan efisiensi radiasi rata-rata epsilon_r seluruh populasi SMBH.</p>
-<h4>Poin bahasan</h4>
-<ul>
-<li>Total kepadatan massa lubang hitam yang tumbuh secara radiatif harus setara dengan integral latar belakang cahaya quasar</li>
-<li>Perbandingan terhadap kepadatan massa SMBH lokal (rho_BH ≈ 4–5 × 10^5 M_Sun Mpc^-3) menghasilkan epsilon_r ≈ 0,06–0,10</li>
-<li>Ini membuktikan mayoritas massa SMBH modern tumbuh melalui akresi piringan terang (fase quasar), bukan lewat merger lubang hitam gelap</li>
-</ul>
-<h4>Definisi &amp; notasi</h4>
-<p>rho_BH = ((1 - epsilon_r) / (epsilon_r c^2)) * integral(u_QSO) (Soltan 1982).</p>
-<h4>Rumus &amp; prosedur</h4>
-<ul>
-<li>Hitung kepadatan massa SMBH dari kepadatan energi radiasi terintegrasi u_QSO.</li>
-<li>Bandingkan kurva laju pertumbuhan SMBH terhadap kurva SFRD Madau–Dickinson (keduanya memuncak di z ≈ 2).</li>
-</ul>
-<h4>Contoh &amp; latihan</h4>
-<p>Contoh: Dengan u_QSO ≈ 2,4 × 10^-15 erg cm^-3 dan epsilon_r = 0,1, kepadatan massa SMBH terhitung rho_BH ≈ (0,9 / 0,1) × (2,4×10^-15 / 9×10^20) = 2,4 × 10^-35 g cm^-3 ≈ 3,5 × 10^5 M_Sun Mpc^-3 — sangat sesuai dengan pengukuran galaksi lokal!</p>
-<ul><li>Latihan meniru: Apa perubahan rho_BH yang terprediksi bila efisiensi radiasi rata-rata quasar ternyata dua kali lebih besar (epsilon_r = 0,2)?</li><li>Latihan mengubah: Mengapa kemiripan bentuk puncak z ≈ 2 antara sejarah SFRD kosmik dan sejarah akresi quasar menjadi bukti paling kuat ko-evolusi galaksi–SMBH?</li></ul>
-<h4>Batas Cakupan</h4>
-<p>Tidak mengoreksi kontribusi quasar yang sangat tersembunyi (Compton-thick) secara numerik.</p>
-<h4>Keterkaitan</h4>
-<p>Menghubungkan pertumbuhan BH dengan sejarah bintang kosmik di Bab 17.</p>
-<p><strong>Sumber:</strong> Soltan (1982), MNRAS 200, 115; Marconi et al. (2004), MNRAS 351, 169.</p>
-</details>
-<details>
-<summary><h3>E. Derivasi Regulasi Diri Silk–Rees dan Kemiringan M_BH–sigma</h3></summary>
-<p><strong>Brief:</strong> Menjelaskan mengapa batas momentum atau energi angin quasar memunculkan hukum pangkat M_BH ∝ sigma^4 atau sigma^5 secara alami.</p>
-<h4>Tujuan</h4>
-<p>Mampu menurunkan penskalaan M_BH ∝ sigma^4 (momentum-driven) dan M_BH ∝ sigma^5 (energy-driven) dari syarat pelepasan gas halo.</p>
-<h4>Poin bahasan</h4>
-<ul>
-<li>SMBH tumbuh bersama bulge sampai angin yang didorong oleh L_Edd cukup kuat untuk menyapu gas di luar jangkauan gravitasi galaksi</li>
-<li>Jika angin terdinginkan (momentum-driven), L_Edd / c = M_gas g menghasilkan M_BH ∝ sigma^4</li>
-<li>Jika angin adiabatik (energy-driven), L_Edd = Mdot V_esc^2 menghasilkan M_BH ∝ sigma^5</li>
-<li>Kedua rezim langsung mencakup kemiringan observasional (4,0–4,4) dengan selisih minimal</li>
-</ul>
-<h4>Definisi &amp; notasi</h4>
-<p>L_Edd = 4 pi G M_BH m_p c / sigma_T; M_gas ≈ f_gas * (2 sigma^2 R / G) untuk bola isotermal singular.</p>
-<h4>Rumus &amp; prosedur</h4>
-<ul>
-<li>Setarakan momentum radiasi L_Edd / c dengan gaya berat cangkang gas G M_tot M_gas / R^2 ≈ 4 f_gas sigma^4 / G.</li>
-<li>Selesaikan untuk M_BH sebagai fungsi sigma.</li>
-</ul>
-<h4>Contoh &amp; latihan</h4>
-<p>Contoh: Persamaan momentum-driven King (2003) menghasilkan M_BH = (f_gas kappa_es / (pi G^2)) sigma^4 ≈ 1,8 × 10^8 (sigma / 200 km s^-1)^4 M_Sun (untuk f_gas = 0,16), sangat dekat dengan normalisasi empiris relasi M_BH–sigma!</p>
-<ul><li>Latihan meniru: Hitung perbandingan M_BH yang diprediksi model momentum-driven (sigma^4) vs energy-driven (sigma^5) jika sigma meningkat dari 200 ke 400 km/s.</li><li>Latihan mengubah: Mengapa penggabungan kering (dry merger) tanpa gas dapat mempertahankan atau sedikit memperkecil sebaran relasi M_BH–M_bulge pada eliptik paling masif?</li></ul>
-<h4>Batas Cakupan</h4>
-<p>Mengasumsikan simetri sferis tanpa kolimasi jet bipolar.</p>
-<h4>Keterkaitan</h4>
-<p>Menutup teori dasar ko-evolusi dan membuka mekanisme pemadaman aktif AGN di Bab 10.</p>
-<p><strong>Sumber:</strong> Silk & Rees (1998), Astron. Astrophys. 331, L1; King (2003), Astrophys. J. 596, L27.</p>
-</details>
-</details>
-<details>
-<summary><h2>Bab 10: Umpan Balik AGN: Mode Quasar dan Mode Radio</h2></summary>
-<p><strong>Catatan:</strong> Membedakan dua rezim operasional umpan balik lubang hitam supermasif yang masing-masing memadamkan starburst dan menjaga galaksi masif tetap pasif.</p>
-<details>
-<summary><h3>A. Mode Quasar (Radiative / Wind Mode) pada Rasio Eddington Tinggi</h3></summary>
-<p><strong>Brief:</strong> Menelaah bagaimana ledakan akresi cepat selama merger gas-kaya melontarkan angin berkecepatan ribuan km/s.</p>
-<h4>Tujuan</h4>
-<p>Mampu memetakan syarat operasional mode quasar (L/L_Edd &gt; 0,01–0,02) dan dampaknya pada pengosongan gas nukleus.</p>
-<h4>Poin bahasan</h4>
-<ul>
-<li>Terjadi saat rasio Eddington tinggi (lambda_Edd = L_bol / L_Edd &gt; 0,01), umumnya dipicu oleh merger gas-kaya</li>
-<li>Radiasi intens mendorong angin ultra-cepat (UFO, 0,1–0,3 c) yang menyapu gas molekuler ribuan M_Sun/yr keluar galaksi</li>
-<li>Mode ini bersifat episodik dan singkat (~10–50 Myr) namun berperan memutus starburst dan membuka inti quasar terang</li>
-</ul>
-<h4>Definisi &amp; notasi</h4>
-<p>lambda_Edd = L_bol / L_Edd; kecepatan angin UFO v_out ~ 10.000–50.000 km/s; momentum boost p_dot / (L/c) ~ 5–20.</p>
-<h4>Rumus &amp; prosedur</h4>
-<ul>
-<li>Hitung daya kinetik angin E_dot_wind = (1/2) Mdot_out v_out^2.</li>
-<li>Bandingkan terhadap L_bol untuk memperoleh efisiensi kopling energi.</li>
-</ul>
-<h4>Contoh &amp; latihan</h4>
-<p>Contoh: Sebuah angin molekuler yang digerakkan quasar ber-luminositas L_bol = 10^46 erg/s mengalir keluar dengan Mdot_out = 1.000 M_Sun/yr (6,3 × 10^28 g/s) pada v_out = 1.000 km/s (10^8 cm/s). Daya kinetiknya E_dot_wind = 0,5 × 6,3×10^28 × 10^16 = 3,15 × 10^44 erg/s — sekitar 3,2% dari L_bol, sesuai prediksi simulasi Springel et al. (2005)!</p>
-<ul><li>Latihan meniru: Hitung daya kinetik E_dot_wind (erg/s) dan rasio E_dot_wind / L_bol jika Mdot_out = 300 M_Sun/yr, v_out = 800 km/s, dan L_bol = 5 × 10^45 erg/s.</li><li>Latihan mengubah: Mengapa mode quasar yang hanya berlangsung ~30 Myr tidak cukup untuk menjaga galaksi eliptik tetap pasif selama 10 miliar tahun berikutnya?</li></ul>
-<h4>Batas Cakupan</h4>
-<p>Tidak membahas pemisahan tipe I/II torus debu AGN berdasarkan sudut pandang.</p>
-<h4>Keterkaitan</h4>
-<p>Menjadi komponen utama skenario merger–quasar–eliptik di Bab 11 dan Bab 12.</p>
-<p><strong>Sumber:</strong> Springel, Di Matteo & Hernquist (2005), MNRAS 361, 776–794; Hopkins et al. (2006), Astrophys. J. Suppl. 163, 1–49.</p>
-</details>
-<details>
-<summary><h3>B. Mode Radio (Kinetic / Maintenance Mode) pada Rasio Eddington Rendah</h3></summary>
-<p><strong>Brief:</strong> Menjelaskan bagaimana jet relativistik dari lubang hitam yang berakresi lambat memanaskan atmosfer gas panas dan mencegah pendinginan ulang.</p>
-<h4>Tujuan</h4>
-<p>Mampu menghitung energi gelembung sinar-X (X-ray cavities) dan membuktikan keseimbangannya terhadap pendinginan klaster.</p>
-<h4>Poin bahasan</h4>
-<ul>
-<li>Terjadi pada rasio Eddington sangat rendah (lambda_Edd &lt;&lt; 0,01), didominasi aliran akresi panas optis tipis (ADAF/Bondi)</li>
-<li>Energi dilepas dalam bentuk jet radio terkolimasi yang mengukir rongga (cavities) raksasa di dalam gas sinar-X panas ICM/CGM</li>
-<li>Energi gelembung PV disalurkan kembali ke gas panas sebagai gelombang bunyi dan turbulensi, mencegah pembentukan bintang baru selama miliaran tahun</li>
-</ul>
-<h4>Definisi &amp; notasi</h4>
-<p>Energi entalpi rongga gas relativistik: E_cav = 4 * P * V (untuk indeks adiabatik gamma = 4/3); daya jet P_jet = E_cav / t_buoy.</p>
-<h4>Rumus &amp; prosedur</h4>
-<ul>
-<li>Hitung volume rongga V = (4/3) pi R_cav^3.</li>
-<li>Hitung E_cav = 4 P V dan bagi dengan waktu apung t_buoy untuk memperoleh P_jet.</li>
-<li>Bandingkan P_jet terhadap luminositas pendinginan sinar-X L_cool.</li>
-</ul>
-<h4>Contoh &amp; latihan</h4>
-<p>Contoh: Di klaster Perseus atau klaster sejenis, rongga sinar-X beradius R_cav = 10 kpc (V = 1,23 × 10^68 cm^3) di dalam plasma bertekanan P = 10^-10 dyn cm^-2 menyimpan entalpi E_cav = 4 × 10^-10 × 1,23×10^68 = 4,92 × 10^58 erg. Dengan waktu apung t_buoy = 30 Myr (9,47 × 10^14 s), daya mekanik jet mencapai P_jet = 5,2 × 10^43 erg/s — memadai untuk mengimbangi pendinginan inti klaster.</p>
-<ul><li>Latihan meniru: Hitung E_cav dan P_jet jika rongga beradius R_cav = 15 kpc berada pada tekanan P = 5 × 10^-11 dyn cm^-2 dengan t_buoy = 50 Myr.</li><li>Latihan mengubah: Mengapa mode radio sering disebut sebagai termostat alamiah (feedback loop) yang menjaga galaksi eliptik masif tetap merah dan mati?</li></ul>
-<h4>Batas Cakupan</h4>
-<p>Tidak membahas fisika percepatan elektron relativistik sinkrotron di lobus radio.</p>
-<h4>Keterkaitan</h4>
-<p>Secara langsung menyelesaikan masalah cooling flow / overcooling di Bab 2E.</p>
-<p><strong>Sumber:</strong> Croton et al. (2006), MNRAS 365, 11; Fabian (2012), Annu. Rev. Astron. Astrophys. 50, 455.</p>
-</details>
-<details>
-<summary><h3>C. Transisi Akresi Quasar ke Mode Radio (Bondi vs Cold Chaotic Accretion)</h3></summary>
-<p><strong>Brief:</strong> Menjelaskan bagaimana kondisi gas di sekitar lubang hitam beralih dari aliran padat cepat ke rezim panas berkerapatan rendah.</p>
-<h4>Tujuan</h4>
-<p>Mampu menghitung laju akresi Bondi dan menjelaskan keterbatasannya dalam memicu daya jet di pusat klaster.</p>
-<h4>Poin bahasan</h4>
-<ul>
-<li>Model klasik Bondi–Hoyle memprediksi laju akresi bola gas panas sebanding dengan M_BH^2 dan rho / c_s^3</li>
-<li>Pengamatan resolusi tinggi menemukan laju jet pada galaksi masif sering sebanding dengan pendinginan gumpalan gas dingin (chaotic cold accretion / CCA)</li>
-<li>Presipitasi awan dingin dari korona panas memberi makan lubang hitam secara berdenyut dan menyalakan jet tepat saat gas mulai mendingin</li>
-</ul>
-<h4>Definisi &amp; notasi</h4>
-<p>Radius Bondi R_B = 2 G M_BH / c_s^2; laju akresi Bondi Mdot_B = 4 pi lambda_B G^2 M_BH^2 rho / c_s^3.</p>
-<h4>Rumus &amp; prosedur</h4>
-<ul>
-<li>Hitung R_B (dalam pc) dari massa SMBH dan temperatur/kecepatan suara gas korona.</li>
-<li>Periksa apakah rasio pendinginan terhadap jatuh bebas t_cool / t_ff &lt; 10 (ambang presipitasi awan dingin CCA).</li>
-</ul>
-<h4>Contoh &amp; latihan</h4>
-<p>Contoh: Untuk SMBH raksasa M_BH = 10^9 M_Sun di tengah gas korona T = 10^7 K (c_s ≈ 480 km/s), radius Bondi R_B = 2 × 4,302×10^-3 × 10^9 / 480^2 ≈ 37,3 pc. Jarak sekecil ini membutuhkan resolusi Chandra sub-detik busur untuk diamati di galaksi dekat seperti M87.</p>
-<ul><li>Latihan meniru: Hitung radius Bondi R_B (pc) untuk SMBH Sgr A* (M_BH = 4 × 10^6 M_Sun) di dalam gas korona bersuhu c_s = 300 km/s.</li><li>Latihan mengubah: Mengapa mekanisme presipitasi CCA (t_cool / t_ff &lt; 10) jauh lebih responsif menjaga keseimbangan termal dibanding akresi Bondi murni?</li></ul>
-<h4>Batas Cakupan</h4>
-<p>Tidak membahas simulasi GRMHD efek medan magnetik pada disk MAD.</p>
-<h4>Keterkaitan</h4>
-<p>Menghubungkan stabilitas termal CGM (Bab 2–3) ke regulasi jangka panjang di Bab 13.</p>
-<p><strong>Sumber:</strong> Bondi (1952), MNRAS 112, 195; Gaspari et al. (2013), MNRAS 432, 3401.</p>
-</details>
-<details>
-<summary><h3>D. Bukti Observasional Umpan Balik AGN: Peta IFU dan Angin Molekuler</h3></summary>
-<p><strong>Brief:</strong> Menelaah metode mendeteksi aliran keluar gas terionisasi dan molekuler dari quasar serta risiko bias seleksinya.</p>
-<h4>Tujuan</h4>
-<p>Mampu menafsirkan profil garis lebar [O III] 5007 Å dan sayap kecepatan tinggi CO sebagai tanda outflow AGN.</p>
-<h4>Poin bahasan</h4>
-<ul>
-<li>Spektroskopi medan integral (IFU: MaNGA, VLT/MUSE, JWST/NIRSpec) memetakan kecepatan dan lebar garis [O III] yang membentang hingga beberapa kpc</li>
-<li>Interferometri sub-mm (ALMA, NOEMA) mendeteksi sayap kecepatan tinggi (&gt;500 km/s) pada emisi CO yang membuktikan gas dingin bahan bakar bintang ikut tertiup</li>
-<li>Catatan kritis: menemukan outflow pada galaksi yang sedang ber-AGN belum otomatis membuktikan galaksi tersebut akan mati permanen (bias waktu tunda)</li>
-</ul>
-<h4>Definisi &amp; notasi</h4>
-<p>Laju aliran keluar Mdot_out = 3 * M_out * v_out / R_out (asumsi cangkang terisi homogen); waktu deplesi outflow t_dep,out = M_gas / Mdot_out.</p>
-<h4>Rumus &amp; prosedur</h4>
-<ul>
-<li>Hitung Mdot_out dari massa gas mengalir, kecepatan, dan radius ekstensi.</li>
-<li>Bandingkan Mdot_out terhadap SFR untuk mendapatkan faktor beban massa eta_AGN.</li>
-</ul>
-<h4>Contoh &amp; latihan</h4>
-<p>Contoh: Pengamatan ALMA pada quasar lokal Mrk 231 mendeteksi aliran keluar CO bermassa M_out = 3 × 10^8 M_Sun pada R_out = 0,6 kpc dengan v_out = 700 km/s (716 kpc/Gyr). Laju aliran keluarnya mencapai Mdot_out = 3 × 3×10^8 × 716 / 0,6 ≈ 1.074 M_Sun/yr — lebih cepat mengosongkan gas dibanding SFR-nya sendiri (~200 M_Sun/yr)!</p>
-<ul><li>Latihan meniru: Hitung Mdot_out (M_Sun/yr) bila aliran gas memiliki M_out = 10^8 M_Sun, v_out = 500 km/s (511 kpc/Gyr), dan R_out = 1,0 kpc.</li><li>Latihan mengubah: Mengapa perbedaan skala waktu antara kilasan AGN (~10^5–10^7 yr) dan waktu deplesi gas/penuaan warna (~10^8–10^9 yr) sering mengaburkan korelasi instan antara L_AGN dan SFR?</li></ul>
-<h4>Batas Cakupan</h4>
-<p>Tidak membahas reduksi data interferometri ALMA secara teknis.</p>
-<h4>Keterkaitan</h4>
-<p>Menjadi bukti empiris utama bagi teori AGN feedback di 10A dan 10B.</p>
-<p><strong>Sumber:</strong> Cicone et al. (2014), Astron. Astrophys. 562, A21; Harrison (2017), Nat. Astron. 1, 0165.</p>
-</details>
-<details>
-<summary><h3>E. Dampak Komplementer: Umpan Balik Negatif vs Positif AGN</h3></summary>
-<p><strong>Brief:</strong> Mengkaji kasus ketika tekanan aliran keluar AGN justru memampatkan awan gas tepi dan memicu pembentukan bintang lokal.</p>
-<h4>Tujuan</h4>
-<p>Mampu membedakan kondisi saat jet/angin AGN menekan SFR (negatif) vs memicu starburst lokal (positif).</p>
-<h4>Poin bahasan</h4>
-<ul>
-<li>Umpan balik negatif bersifat global dan jangka panjang: memanaskan halo dan menyapu gas keluar</li>
-<li>Umpan balik positif bersifat lokal dan sementara: kompresi gas oleh gelombang kejut jet dapat meruntuhkan awan padat menjadi bintang</li>
-<li>Simulasi modern (IllustrisTNG, EAGLE) memastikan bahwa secara kumulatif waktu hidup galaksi masif, efek negatif mendominasi</li>
-</ul>
-<h4>Definisi &amp; notasi</h4>
-<p>Positive AGN feedback (triggered star formation along jet axis); negative AGN feedback (quenching/preventative).</p>
-<h4>Rumus &amp; prosedur</h4>
-<ul>
-<li>Evaluasi perbandingan lokasi spasial garis emisi H-alpha (bintang muda) terhadap sumbu jet radio dan rongga sinar-X.</li>
-</ul>
-<h4>Contoh &amp; latihan</h4>
-<p>Contoh: Pada objek filamen Minkowski (z = 0,019), jet radio yang menghantam awan gas dingin memicu ledakan pembentukan bintang lokal sebesar ~1 M_Sun/yr di sepanjang lintasan jet, namun pada skala halo menyeluruh jet tetap memanaskan medium panas di sekitarnya.</p>
-<ul><li>Latihan meniru: Mengapa penemuan pembentukan bintang baru di tepi lobus radio tidak mematahkan teori bahwa AGN menyebabkan quenching pada galaksi eliptik masif?</li><li>Latihan mengubah: Bagaimana model preventif (heating halo) berbeda secara fisis dari model ejektif (blowing out ISM) pada simulasi kosmologis?</li></ul>
-<h4>Batas Cakupan</h4>
-<p>Implementasi subgrid AGN di IllustrisTNG dan EAGLE dibahas rinci di Bab 18.</p>
-<h4>Keterkaitan</h4>
-<p>Menutup bahasan umpan balik internal dan mengantar ke gangguan eksternal oleh merger (Bab 11).</p>
-<p><strong>Sumber:</strong> Silk (2013), Astrophys. J. 772, 112; Nelson et al. (2018), MNRAS 475, 624.</p>
-</details>
-</details>
-<details>
-<summary><h2>Bab 11: Interaksi Gravitasi dan Penggabungan (Merger) Galaksi</h2></summary>
-<p><strong>Catatan:</strong> Membahas mekanika pasang surut, gesekan dinamik Chandrasekhar, klasifikasi merger mayor/minor & basah/kering, serta perannya dalam menyusun galaksi masif.</p>
-<details>
-<summary><h3>A. Jembatan, Ekor Pasang Surut, dan Teori Toomre & Toomre (1972)</h3></summary>
-<p><strong>Brief:</strong> Menjelaskan bagaimana interaksi dua galaksi cakram melontarkan struktur ekor dan jembatan bintang berjarak ratusan kpc.</p>
-<h4>Tujuan</h4>
-<p>Mampu membedakan efek geometri orbit prograde vs retrograde terhadap panjang ekor pasang surut.</p>
-<h4>Poin bahasan</h4>
-<ul>
-<li>Toomre &amp; Toomre (1972) membuktikan bahwa ekor dan jembatan aneh pada galaksi pecah (seperti NGC 4038/39 Antennae) adalah peninggalan pasang surut gravitasi murni</li>
-<li>Orbit prograde (rotasi piringan searah dengan lintasan orbit) menghasilkan resonansi kuat dan ekor sangat panjang serta tipis</li>
-<li>Orbit retrograde (berlawanan arah) menghasilkan kerusakan jauh lebih ringan dan ekor yang pendek</li>
-</ul>
-<h4>Definisi &amp; notasi</h4>
-<p>Gaya pasang surut diferensial Delta F_tide ≈ 2 G M_pert R / d^3; rasio resonansi omega_rot / omega_orb.</p>
-<h4>Rumus &amp; prosedur</h4>
-<ul>
-<li>Hitung rasio percepatan pasang surut terhadap gravitasi internal: (M_pert / M_gal) * (R_gal / d)^3.</li>
-<li>Periksa apakah orbit bersifat prograde atau retrograde terhadap vektor spin piringan.</li>
-</ul>
-<h4>Contoh &amp; latihan</h4>
-<p>Contoh: Dua galaksi bermassa sama (M_pert / M_gal = 1) melintas pada jarak perisentrik d = 2 R_gal. Rasio gaya pasang surut di tepi piringan mencapai 2 × 1 × (0,5)^3 = 0,25 — cukup kuat untuk merobek bintang terluar membentuk jembatan dan ekor panjang dalam skala waktu ~0,5 Gyr.</p>
-<ul><li>Latihan meniru: Hitung rasio gaya pasang surut pada tepi galaksi (R = 10 kpc) jika satelit bermassa M_pert = 0,1 M_gal melintas pada d = 20 kpc.</li><li>Latihan mengubah: Mengapa pasangan Antennae (NGC 4038/39) memiliki dua ekor panjang melengkung yang simetris sementara galaksi M51 hanya memiliki satu jembatan pendek yang menghubungkannya dengan NGC 5195?</li></ul>
-<h4>Batas Cakupan</h4>
-<p>Tidak membahas simulasi numerik self-consistent penuh halo materi gelap.</p>
-<h4>Keterkaitan</h4>
-<p>Menjadi pengantar fisik bagi gesekan dinamik (11B) dan transformasi morfologi (Bab 12).</p>
-<p><strong>Sumber:</strong> Toomre & Toomre (1972), Astrophys. J. 178, 623–666; Barnes & Hernquist (1992), Annu. Rev. Astron. Astrophys. 30, 705.</p>
-</details>
-<details>
-<summary><h3>B. Gesekan Dinamik Chandrasekhar dan Skala Waktu Penggabungan</h3></summary>
-<p><strong>Brief:</strong> Menghitung waktu peluruhan orbit sebuah galaksi satelit menuju pusat galaksi induk akibat jejak gravitasi (wake).</p>
-<h4>Tujuan</h4>
-<p>Mampu menghitung waktu gesekan dinamik t_df dan menjelaskan mengapa merger mayor jauh lebih cepat daripada merger minor.</p>
-<h4>Poin bahasan</h4>
-<ul>
-<li>Galaksi satelit bermassa M_sat menarik bintang dan materi gelap di belakangnya membentuk zona kepadatan tinggi (gravitational wake)</li>
-<li>Tarikan balik wake memperlambat satelit sehingga orbitnya menyusut secara spiral menuju pusat galaksi induk</li>
-<li>Skala waktu t_df berbanding terbalik dengan massa satelit (t_df ∝ M_host / M_sat)</li>
-</ul>
-<h4>Definisi &amp; notasi</h4>
-<p>Rumus Chandrasekhar (1943) pada halo isotermal: t_df ≈ (1,17 / ln Lambda) * (M_host / M_sat) * (R_i / V_c).</p>
-<h4>Rumus &amp; prosedur</h4>
-<ul>
-<li>Hitung logaritma Coulomb ln Lambda ≈ ln(M_host / M_sat).</li>
-<li>Substitusi rasio massa M_host / M_sat dan waktu lintas awal R_i / V_c.</li>
-</ul>
-<h4>Contoh &amp; latihan</h4>
-<p>Contoh: Sebuah satelit bermassa 1:4 (M_host / M_sat = 4, ln Lambda ≈ 1,39) mulai di radius R_i = 100 kpc pada halo V_c = 200 km/s (204,5 kpc/Gyr; R_i/V_c = 0,489 Gyr). Waktu penggabungannya t_df ≈ (1,17 / 1,39) × 4 × 0,489 = 1,65 Gyr. Sebaliknya, untuk satelit sangat kecil 1:100 (ln Lambda = 4,61), t_df melonjak menjadi ~12,4 Gyr!</p>
-<ul><li>Latihan meniru: Hitung t_df (dalam Gyr) bagi merger mayor 1:2 (M_host / M_sat = 2, ln Lambda = 0,69) dengan R_i = 50 kpc dan V_c = 200 km/s.</li><li>Latihan mengubah: Mengapa satelit yang sangat kecil seperti galaksi katai sferoidal sulit mencapai pusat Bima Sakti dalam waktu Hubble kecuali orbit awalnya sangat eksentrik?</li></ul>
-<h4>Batas Cakupan</h4>
-<p>Mengabaikan pemangkasan massa pasang surut (tidal stripping) yang memperpanjang t_df satelit kecil.</p>
-<h4>Keterkaitan</h4>
-<p>Menentukan laju merger yang dipakai dalam model semi-analitik (Bab 18).</p>
-<p><strong>Sumber:</strong> Chandrasekhar (1943), Astrophys. J. 97, 255; Binney & Tremaine (2008), Galactic Dynamics, edisi ke-2.</p>
-</details>
-<details>
-<summary><h3>C. Taksonomi Merger: Mayor vs Minor dan Basah (Gas-Rich) vs Kering (Gas-Poor)</h3></summary>
-<p><strong>Brief:</strong> Mengelompokkan peristiwa merger berdasarkan rasio massa dan kandungan gas karena keduanya menentukan produk akhir morfologi.</p>
-<h4>Tujuan</h4>
-<p>Mampu memprediksi perubahan ukuran (R_e) dan struktur galaksi dari jenis merger yang terjadi.</p>
-<h4>Poin bahasan</h4>
-<ul>
-<li>Merger mayor memiliki rasio massa mu = M_2 / M_1 &gt;= 1:4; merger minor memiliki mu &lt; 1:4</li>
-<li>Merger basah (wet merger, f_gas tinggi) memicu starburst, pertumbuhan SMBH, dan menghasilkan eliptik kompak yang berputar cepat</li>
-<li>Merger kering (dry merger, f_gas ≈ 0) tanpa kehilangan energi radiatif mengembang ukuran R_e sangat cepat</li>
-</ul>
-<h4>Definisi &amp; notasi</h4>
-<p>Rasio massa mu = M_2 / M_1; teorema virial untuk pertumbuhan ukuran merger kering (Naab et al. 2009): R_f / R_i ≈ (1 + eta_m)^2 / (1 + eta_m * epsilon_m).</p>
-<h4>Rumus &amp; prosedur</h4>
-<ul>
-<li>Untuk merger mayor kering dua galaksi identik (eta_m = 1, epsilon_m = 1): R_f / R_i ≈ 2 (radius naik 2x untuk massa naik 2x).</li>
-<li>Untuk merger minor kering (eta_m &lt;&lt; 1, epsilon_m &lt;&lt; 1): R_f / R_i ≈ (1 + eta_m)^2 (radius naik ~2x lebih cepat per satuan massa yang ditambahkan!).</li>
-</ul>
-<h4>Contoh &amp; latihan</h4>
-<p>Contoh: Sebuah galaksi eliptik kompak beradius R_i = 2 kpc di z = 2 ingin menggandakan massanya menjadi 2 M_i melalui penggabungan kering. Lewat 1 merger mayor identik, radiusnya hanya naik menjadi 4 kpc (faktor 2×). Namun lewat serangkaian 10 merger minor kecil (masing-masing 0,1 M_i dengan energi spesifik rendah, epsilon_m ≈ 0,1), radiusnya bisa membengkak lebih dari 3–4× lipat menuju ukuran eliptik raksasa lokal (R_e ~ 8 kpc)!</p>
-<ul><li>Latihan meniru: Hitung rasio R_f / R_i jika sebuah eliptik menerima 1 merger dengan eta_m = 0,25 dan epsilon_m = 0,0625.</li><li>Latihan mengubah: Mengapa merger minor kering menjadi penjelasan utama untuk pertumbuhan ukuran galaksi pasif compacts (red nuggets) dari z = 2 ke z = 0?</li></ul>
-<h4>Batas Cakupan</h4>
-<p>Tidak menghitung koreksi dissipasi energi gas pada merger semi-kering.</p>
-<h4>Keterkaitan</h4>
-<p>Menjadi jembatan ke evolusi ukuran galaksi redshift tinggi di Bab 17.</p>
-<p><strong>Sumber:</strong> Naab et al. (2009), Astrophys. J. 699, L178; Hopkins et al. (2009), Astrophys. J. 691, 1424.</p>
-</details>
-<details>
-<summary><h3>D. Penggabungan Hierarkis dan Evolusi Laju Merger terhadap Redshift</h3></summary>
-<p><strong>Brief:</strong> Menelaah bagaimana frekuensi tabrakan galaksi meningkat tajam di alam semesta muda berdasarkan survei pasangan dekat.</p>
-<h4>Tujuan</h4>
-<p>Mampu memperkirakan laju merger R_merger(z) dari hukum penskalaan (1 + z)^m dan menghitung rata-rata jumlah merger per galaksi.</p>
-<h4>Poin bahasan</h4>
-<ul>
-<li>Metode observasional meliputi pasangan galaksi dekat (close pairs, r_p &lt; 20–30 kpc, Delta v &lt; 500 km/s) dan indeks asimetri morfologi CAS/Gini–M20</li>
-<li>Laju merger mayor rata-rata per galaksi meningkat kira-kira sebanding dengan (1 + z)^2,0 hingga (1 + z)^2,5</li>
-<li>Seorang galaksi masif tipikal (M_* &gt; 10^11 M_Sun) mengalami rata-rata 1–3 merger mayor sejak z = 3, namun lebih banyak merger minor</li>
-</ul>
-<h4>Definisi &amp; notasi</h4>
-<p>Fraksi pasangan f_pair(z); laju merger R_m(z) = C_m * f_pair(z) / T_obs (Gyr^-1).</p>
-<h4>Rumus &amp; prosedur</h4>
-<ul>
-<li>Integralkan R_m(z) terhadap waktu kosmik t(z) untuk menghitung jumlah merger kumulatif N_m.</li>
-<li>Periksa koreksi C_m (tidak semua pasangan proyeksi dekat terikat secara gravitasi).</li>
-</ul>
-<h4>Contoh &amp; latihan</h4>
-<p>Contoh: Jika fraksi pasangan mayor galaksi masif pada z = 0,5 adalah f_pair = 0,04, fraksi pasangan nyata C_m = 0,6, dan waktu visibilitas pasangan T_obs = 0,6 Gyr, maka laju merger R_m = 0,6 × 0,04 / 0,6 = 0,04 merger/Gyr (hanya ~4% galaksi masif mengalami merger mayor per Gyr di z = 0,5).</p>
-<ul><li>Latihan meniru: Hitung R_m jika f_pair = 0,15 (pada z = 2), C_m = 0,6, dan T_obs = 0,5 Gyr.</li><li>Latihan mengubah: Mengapa perbedaan definisi waktu visibilitas T_obs dapat menyebabkan perbedaan besar antara hasil laju merger antar-kelompok peneliti?</li></ul>
-<h4>Batas Cakupan</h4>
-<p>Tidak menurunkan koreksi bias fotometrik pada penentuan pasangan redshift.</p>
-<h4>Keterkaitan</h4>
-<p>Menentukan kontribusi merger terhadap sejarah bintang kosmik di Bab 17.</p>
-<p><strong>Sumber:</strong> Lotz et al. (2011), Astrophys. J. 742, 103; Fakhouri et al. (2010), MNRAS 406, 2267.</p>
-</details>
-<details>
-<summary><h3>E. Siklus Terpadu Hopkins et al. (2006): Merger–Starburst–Quasar–Eliptik</h3></summary>
-<p><strong>Brief:</strong> Menyatukan fase ULIRG, starburst nuklir, quasar terselubung, quasar optis, dan galaksi pasca-starburst ke dalam satu urutan waktu.</p>
-<h4>Tujuan</h4>
-<p>Mampu mengurutkan lima tahap evolusi utama pasca-tabrakan dua galaksi spiral kaya gas.</p>
-<h4>Poin bahasan</h4>
-<ul>
-<li>Tahap 1: Torsi pasang surut melucuti momentum sudut gas pada lintasan perisentrik kedua</li>
-<li>Tahap 2: Starburst terbungkus debu (ULIRG) menyala bersama akresi SMBH awal yang terselubung</li>
-<li>Tahap 3: Quasar mencapai L_Edd dan angin radiasi meniup selubung debu (blowout), memunculkan quasar optis terang</li>
-<li>Tahap 4: Gas habis/terhembus, muncul galaksi pasca-starburst (E+A) dengan sisa ekor pasang surut</li>
-<li>Tahap 5: Sistem mengendap menjadi galaksi eliptik pasif di urutan merah</li>
-</ul>
-<h4>Definisi &amp; notasi</h4>
-<p>Durasi total urutan ~0,5–1,5 Gyr sejak perjumpaan awal hingga pemadaman penuh.</p>
-<h4>Rumus &amp; prosedur</h4>
-<ul>
-<li>Cocokkan perbandingan jumlah populasi ULIRG : Quasar optis : E+A dengan perbandingan durasi masing-masing tahap.</li>
-</ul>
-<h4>Contoh &amp; latihan</h4>
-<p>Contoh: Karena tahap ULIRG/blowout berlangsung ~0,1–0,2 Gyr sedangkan fase E+A berlangsung ~0,5 Gyr, jumlah objek E+A di suatu volume survei seharusnya kira-kira 2,5–5 kali lebih banyak daripada jumlah merger akhir ULIRG aktif yang berasal dari jalur tersebut.</p>
-<ul><li>Latihan meniru: Susun urutan kromologis yang benar bagi kelima tipe objek: E+A, ULIRG awal, pasangan spiral terpisah, quasar optis, dan galaksi eliptik tua.</li><li>Latihan mengubah: Mengapa tidak seluruh galaksi eliptik di alam semesta harus lahir melalui jalur merger mayor basah Hopkins et al. (2006)?</li></ul>
-<h4>Batas Cakupan</h4>
-<p>Jalur non-merger (sekular dan quenching lingkungan) dibahas di Bab 12–14.</p>
-<h4>Keterkaitan</h4>
-<p>Menjadi puncak sintesis sebelum masuk ke analisis struktur morfologi Bab 12.</p>
-<p><strong>Sumber:</strong> Hopkins et al. (2006), Astrophys. J. Suppl. 163, 1–49; Springel, Di Matteo & Hernquist (2005), MNRAS 361, 776.</p>
-</details>
-</details>
-<details>
-<summary><h2>Bab 12: Transformasi Morfologi: Dari Spiral Menuju S0 dan Eliptik</h2></summary>
-<p><strong>Catatan:</strong> Membahas mekanisme perubahan struktur kinematik dan fotometris galaksi, relaksasi keras, pertumbuhan bulge, dan pembentukan lentikular S0.</p>
-<details>
-<summary><h3>A. Relaksasi Keras (Violent Relaxation) dan Penghancuran Piringan</h3></summary>
-<p><strong>Brief:</strong> Menjelaskan bagaimana potensial gravitasi yang berubah cepat selama merger mayor mengacak energi orbit bintang.</p>
-<h4>Tujuan</h4>
-<p>Mampu membedakan profil kerapatan piringan eksponensial (n = 1) dari sferoid de Vaucouleurs (n = 4) pasca-relaksasi keras.</p>
-<h4>Poin bahasan</h4>
-<ul>
-<li>Saat dua galaksi bertabrakan, potensial Phi(r, t) berfluktuasi cepat dalam skala waktu dinamik (~t_dyn)</li>
-<li>Energi individu bintang tidak lagi kekal; distribusi akhir bergantung pada massa bukan jenis bintang (relaksasi keras Lynden-Bell 1967)</li>
-<li>Struktur piringan tipis (indeks Sérsic n ≈ 1) hancur menjadi sferoid tebal berprofil de Vaucouleurs (n ≈ 4)</li>
-</ul>
-<h4>Definisi &amp; notasi</h4>
-<p>Profil Sérsic: I(R) = I_e exp(-b_n [(R/R_e)^(1/n) - 1]); n = 1 (piringan), n = 4 (eliptik klasik).</p>
-<h4>Rumus &amp; prosedur</h4>
-<ul>
-<li>Bandingkan nilai indeks Sérsic n dan rasio rotasi-terhadap-dispersi (V/sigma) sebelum dan sesudah merger mayor.</li>
-</ul>
-<h4>Contoh &amp; latihan</h4>
-<p>Contoh: Dua galaksi spiral tipe Sc (n = 1, V/sigma ≈ 5) yang mengalami merger mayor rasio 1:1 kering berakhir sebagai satu sferoid masif dengan indeks Sérsic n ≈ 3,5–4,5 dan V/sigma &lt; 0,5 — berubah total dari ditopang rotasi menjadi ditopang dispersi acak bintang.</p>
-<ul><li>Latihan meniru: Apa perbedaan utama antara relaksasi dua benda klasik (t_relax ~ N/ln N × t_dyn) dan relaksasi keras (~1–2 t_dyn) dalam menjelaskan kecepatan pembentukan eliptik?</li><li>Latihan mengubah: Mengapa merger mayor dengan fraksi gas sangat tinggi (f_gas &gt; 40%) sering tetap menyisakan piringan bintang baru (disk regrowth) di sekeliling bulge?</li></ul>
-<h4>Batas Cakupan</h4>
-<p>Tidak menurunkan distribusi statistik Lynden-Bell secara matematis penuh.</p>
-<h4>Keterkaitan</h4>
-<p>Menjadi dasar fisik transformasi spiral→eliptik yang dipetakan di Bab 11.</p>
-<p><strong>Sumber:</strong> Lynden-Bell (1967), MNRAS 136, 101; Barnes (1992), Astrophys. J. 393, 484.</p>
-</details>
-<details>
-<summary><h3>B. Fast Rotators vs Slow Rotators dalam Galaksi Early-Type</h3></summary>
-<p><strong>Brief:</strong> Menjelaskan klasifikasi kinematik modern (ATLAS3D) yang membagi galaksi eliptik dan S0 ke dalam dua jalur evolusi berbeda.</p>
-<h4>Tujuan</h4>
-<p>Mampu menggunakan parameter momentum sudut spesifik proyeksi lambda_R untuk membedakan fast rotator dan slow rotator.</p>
-<h4>Poin bahasan</h4>
-<ul>
-<li>Survei IFU (SAURON, ATLAS3D, MaNGA) menemukan bahwa ~86% galaksi early-type lokal tetap berotasi cepat (fast rotator)</li>
-<li>Hanya ~14% (terutama eliptik paling masif di pusat klaster) merupakan slow rotator dengan orbit bintang sangat acak</li>
-<li>Fast rotator umumnya terbentuk dari spiral yang kehilangan gas atau merger basah, sementara slow rotator dari merger kering berulang</li>
-</ul>
-<h4>Definisi &amp; notasi</h4>
-<p>lambda_R = &lt;R |V|&gt; / &lt;R sqrt(V^2 + sigma^2)&gt; (Emsellem et al. 2007); ambang empiris slow rotator: lambda_R &lt; 0,08 + eps/4 (Cappellari 2016).</p>
-<h4>Rumus &amp; prosedur</h4>
-<ul>
-<li>Hitung lambda_R untuk profil kecepatan V(R) dan dispersi sigma(R) yang diberikan.</li>
-<li>Bandingkan terhadap ambang batas pada eliptisitas eps.</li>
-</ul>
-<h4>Contoh &amp; latihan</h4>
-<p>Contoh: Sebuah galaksi E/S0 dengan eliptisitas eps = 0,2 memiliki ambang slow rotator lambda_crit = 0,08 + 0,2/4 = 0,13. Jika pengukuran IFU memberikan lambda_R = 0,45 (&gt; 0,13), galaksi ini diklasifikasikan sebagai fast rotator (menyimpan struktur cakram kinematik).</p>
-<ul><li>Latihan meniru: Klasifikasikan galaksi eliptik masif dengan eps = 0,16 dan lambda_R = 0,07 sebagai fast atau slow rotator.</li><li>Latihan mengubah: Mengapa dua galaksi yang tampak identik berbentuk bulat E1 pada citra optik dapat memiliki sejarah evolusi yang sepenuhnya bertolak belakang?</li></ul>
-<h4>Batas Cakupan</h4>
-<p>Tidak membahas pemodelan dinamik orbit Schwarzschild tiga integral.</p>
-<h4>Keterkaitan</h4>
-<p>Mempertajam batas terhadap klasifikasi morfologi visual statis di Buku 25.</p>
-<p><strong>Sumber:</strong> Emsellem et al. (2011), MNRAS 414, 888; Cappellari (2016), Annu. Rev. Astron. Astrophys. 54, 597.</p>
-</details>
-<details>
-<summary><h3>C. Asal Usul Galaksi Lentikular (S0): Spiral yang Dipadamkan</h3></summary>
-<p><strong>Brief:</strong> Menelaah bagaimana galaksi spiral berevolusi menjadi S0 melalui kehilangan gas, penebalan piringan, dan penguatan rasio bulge-ke-piringan.</p>
-<h4>Tujuan</h4>
-<p>Mampu membandingkan tiga jalur utama pembentukan S0: fading/stripping, merger minor, dan evolusi sekular internal.</p>
-<h4>Poin bahasan</h4>
-<ul>
-<li>Pada z ≈ 0,5, klaster kaya memiliki jauh lebih banyak spiral dan lebih sedikit S0 dibandingkan klaster lokal (efek Butcher–Oemler)</li>
-<li>Ketika gas dipotong (ram-pressure/strangulation), lengan spiral memudar dalam ~1 Gyr meninggalkan piringan halus tipe S0</li>
-<li>Pengukuran relasi Tully–Fisher menunjukkan S0 rata-rata ~0,5–1 mag lebih redup daripada spiral dengan kecepatan rotasi yang sama — tepat sesuai penuaan populasi bintang pasif</li>
-</ul>
-<h4>Definisi &amp; notasi</h4>
-<p>Offset Tully–Fisher Delta M_K (mag) akibat pemudaran pasif populasi bintang (fading).</p>
-<h4>Rumus &amp; prosedur</h4>
-<ul>
-<li>Bandingkan luminositas S0 terhadap spiral pada V_rot tetap untuk menghitung besarnya pemudaran mag.</li>
-</ul>
-<h4>Contoh &amp; latihan</h4>
-<p>Contoh: Jika pembentukan bintang di sebuah spiral dihentikan total, populasi bintang mudanya (O/B/A) meredup sehingga rasio massa-terhadap-cahaya pita B meningkat faktor ~2,5 dalam 1–2 Gyr — menggeser kecerlangannya sekitar +1,0 magnitudo lebih redup di diagram Tully–Fisher.</p>
-<ul><li>Latihan meniru: Mengapa rasio B/T (bulge-to-total) galaksi S0 lokal rata-rata sedikit lebih besar daripada galaksi spiral Sc, sehingga fading murni belum tentu cukup untuk seluruh S0?</li><li>Latihan mengubah: Mekanisme apakah yang paling dominan melahirkan galaksi S0 di lingkungan medan sepi (field) yang tidak memiliki ICM panas?</li></ul>
-<h4>Batas Cakupan</h4>
-<p>Tidak membahas pemisahan dekomposisi batang-lens pada citra inframerah dekat.</p>
-<h4>Keterkaitan</h4>
-<p>Berhubungan langsung dengan mekanisme stripping klaster (Bab 14) dan relasi morfologi–kerapatan (Bab 15).</p>
-<p><strong>Sumber:</strong> Dressler et al. (1997), Astrophys. J. 490, 577; Bedregal et al. (2006), MNRAS 373, 1125.</p>
-</details>
-<details>
-<summary><h3>D. Pertumbuhan Classical Bulge vs Pseudo-Bulge</h3></summary>
-<p><strong>Brief:</strong> Membedakan dua mekanisme pembentukan pusat galaksi yang meninggalkan jejak sangat berbeda pada indeks Sérsic dan korelasi SMBH.</p>
-<h4>Tujuan</h4>
-<p>Mampu menggunakan empat kriteria observasional untuk memisahkan classical bulge dari pseudo-bulge.</p>
-<h4>Poin bahasan</h4>
-<ul>
-<li>Classical bulge lahir cepat dari merger mayor/minor atau koalesensi gumpalan padat; berciri n_Sersic &gt; 2,5, V/sigma rendah, bintang tua kaya alfa ([alpha/Fe] &gt; 0)</li>
-<li>Pseudo-bulge tumbuh lambat dari instabilitas batang/spiral (evolusi sekular); berciri n_Sersic &lt; 2, rotasi kuat, bintang lebih muda, sering masih membentuk bintang</li>
-<li>Hanya classical bulge yang mengikuti relasi ketat M_BH–sigma</li>
-</ul>
-<h4>Definisi &amp; notasi</h4>
-<p>Indeks Sérsic n; pengayaan alfa [alpha/Fe]; waktu pembentukan bintang delta_t_SF (Gyr).</p>
-<h4>Rumus &amp; prosedur</h4>
-<ul>
-<li>Periksa keempat diagnostik (n_Sersic, V/sigma, usia bintang, [alpha/Fe]) untuk menentukan kelas bulge.</li>
-</ul>
-<h4>Contoh &amp; latihan</h4>
-<p>Contoh: Sebuah galaksi spiral terbatang dengan tonjolan pusat ber-n_Sersic = 1,4, profil kecepatan rotasi tinggi, dan garis emisi H-alpha aktif merupakan pseudo-bulge yang tumbuh lewat aliran gas yang didorong batang, bukan sisa tabrakan masa lalu.</p>
-<ul><li>Latihan meniru: Mengapa rasio [alpha/Fe] tinggi pada classical bulge menunjukkan pembentukan bintang berlangsung sangat cepat (&lt; 1 Gyr)?</li><li>Latihan mengubah: Apa konsekuensinya bagi pemahaman evolusi Bima Sakti bila tonjolan pusatnya ternyata didominasi oleh X-shaped pseudo-bulge?</li></ul>
-<h4>Batas Cakupan</h4>
-<p>Anatomi rinci bulge Bima Sakti dibahas khusus di Buku 26.</p>
-<h4>Keterkaitan</h4>
-<p>Menghubungkan evolusi sekular (Bab 4E) dengan ko-evolusi lubang hitam (Bab 9A).</p>
-<p><strong>Sumber:</strong> Kormendy & Kennicutt (2004), Annu. Rev. Astron. Astrophys. 42, 603; Fisher & Drory (2008), Astron. J. 136, 773.</p>
-</details>
-<details>
-<summary><h3>E. Pertumbuhan Inti Padat (Sigma_1) sebagai Prediktor Quenching Terkuat</h3></summary>
-<p><strong>Brief:</strong> Menelaah temuan bahwa kerapatan permukaan bintang dalam 1 kpc pusat (Sigma_1) lebih kuat berkorelasi dengan pemadaman dibandingkan massa total maupun rasio B/T.</p>
-<h4>Tujuan</h4>
-<p>Mampu menghitung Sigma_1 dan menjelaskan mengapa ia menjadi penanda terbaik terjadinya quenching internal.</p>
-<h4>Poin bahasan</h4>
-<ul>
-<li>Galaksi pasif lokal dan redshift tinggi hampir seluruhnya memiliki Sigma_1 tinggi melampaui ambang kritis (~10^9,5 M_Sun kpc^-2 pada z = 0)</li>
-<li>Ambang Sigma_1 mencerminkan kedalaman sumur potensial pusat (V_circ,1kpc) sekaligus riwayat pertumbuhan SMBH</li>
-<li>Hampir tidak ada galaksi dengan Sigma_1 tinggi yang tetap berada di Awan Biru dalam jangka panjang</li>
-</ul>
-<h4>Definisi &amp; notasi</h4>
-<p>Sigma_1 = M_*(&lt; 1 kpc) / (pi * 1 kpc^2) (satuan M_Sun kpc^-2); ambang quenching ~3 × 10^9 M_Sun kpc^-2 pada z = 0.</p>
-<h4>Rumus &amp; prosedur</h4>
-<ul>
-<li>Hitung massa bintang di dalam radius 1 kpc dari profil Sérsic.</li>
-<li>Bandingkan log(Sigma_1) terhadap batas ambang empiris pada redshift z.</li>
-</ul>
-<h4>Contoh &amp; latihan</h4>
-<p>Contoh: Sebuah galaksi dengan M_*(&lt; 1 kpc) = 1,2 × 10^10 M_Sun memiliki Sigma_1 = 1,2×10^10 / pi = 3,82 × 10^9 M_Sun kpc^-2 (log Sigma_1 = 9,58). Nilai ini melampaui ambang kritis lokal sehingga probabilitas galaksi tersebut berada di Urutan Merah sangat tinggi.</p>
-<ul><li>Latihan meniru: Hitung Sigma_1 dan log10(Sigma_1) bagi galaksi cakram murni yang hanya menyimpan M_*(&lt; 1 kpc) = 1,0 × 10^9 M_Sun.</li><li>Latihan mengubah: Mengapa Sigma_1 meningkat seiring redshift untuk ambang quenching (lebih kompak di z = 2 dibanding z = 0)?</li></ul>
-<h4>Batas Cakupan</h4>
-<p>Tidak menurunkan integral fungsi gamma tak lengkap profil Sérsic.</p>
-<h4>Keterkaitan</h4>
-<p>Menjadi jembatan langsung ke Bab 13 tentang mekanisme Quenching Massa.</p>
-<p><strong>Sumber:</strong> Cheung et al. (2012), Astrophys. J. 760, 131; Fang et al. (2013), Astrophys. J. 776, 63.</p>
-</details>
-</details>
-<details>
-<summary><h2>Bab 13: Quenching Massa (Mass Quenching) dan Transisi Bimodalitas Warna</h2></summary>
-<p><strong>Catatan:</strong> Membahas pemisahan empiris Peng et al. (2010) antara quenching berbasis massa dan lingkungan, serta mekanisme internal yang menghentikan pembentukan bintang galaksi masif.</p>
-<details>
-<summary><h3>A. Keterpisahan (Separability) Mass Quenching dan Environment Quenching</h3></summary>
-<p><strong>Brief:</strong> Menelaah penemuan klasik Peng et al. (2010) bahwa probabilitas galaksi menjadi merah dapat difaktorkan menjadi dua suku independen.</p>
-<h4>Tujuan</h4>
-<p>Mampu menghitung fraksi galaksi merah total f_red(M_*, delta) menggunakan hukum perkalian probabilitas bertahan hidup.</p>
-<h4>Poin bahasan</h4>
-<ul>
-<li>Berdasarkan data SDSS dan zCOSMOS, Peng et al. (2010) menunjukkan bahwa fraksi galaksi pasif f_red terpisah bersih menjadi fungsi massa saja dan fungsi kerapatan lokal saja</li>
-<li>Fraksi bertahan hidup tetap biru: 1 - f_red = (1 - eps_m(M_*)) * (1 - eps_rho(delta))</li>
-<li>Mass quenching mendominasi pada galaksi pusat masif (M_* &gt; 10^10,5 M_Sun), sedangkan environment quenching mendominasi pada galaksi satelit bermassa rendah di klaster</li>
-</ul>
-<h4>Definisi &amp; notasi</h4>
-<p>eps_m(M_*) = efisiensi mass quenching; eps_rho(delta) = efisiensi environment quenching; f_red = 1 - (1 - eps_m)(1 - eps_rho).</p>
-<h4>Rumus &amp; prosedur</h4>
-<ul>
-<li>Hitung peluang tetap aktif biru: P_blue = (1 - eps_m) * (1 - eps_rho).</li>
-<li>Hitung f_red = 1 - P_blue.</li>
-</ul>
-<h4>Contoh &amp; latihan</h4>
-<p>Contoh: Pada galaksi bermassa sedang di lingkungan grup dengan eps_m = 0,40 dan eps_rho = 0,50, peluang tetap birunya adalah (1 - 0,40) × (1 - 0,50) = 0,60 × 0,50 = 0,30, sehingga fraksi galaksi merah totalnya adalah f_red = 1 - 0,30 = 0,70 (70%).</p>
-<ul><li>Latihan meniru: Hitung f_red jika galaksi katai di inti klaster memiliki eps_m = 0,05 dan eps_rho = 0,80.</li><li>Latihan mengubah: Mengapa keterpisahan matematis antara eps_m dan eps_rho mengisyaratkan bahwa kedua proses quenching bekerja lewat mekanisme fisik yang berbeda?</li></ul>
-<h4>Batas Cakupan</h4>
-<p>Pada massa sangat ekstrem atau lingkungan protoklaster z &gt; 2, korelasi halus antara massa dan lingkungan tetap ada.</p>
-<h4>Keterkaitan</h4>
-<p>Menjadi kerangka pemersatu bagi Bab 13 (mass quenching) dan Bab 14 (environment quenching).</p>
-<p><strong>Sumber:</strong> Peng et al. (2010), Astrophys. J. 721, 193; Baldry et al. (2006), MNRAS 373, 469.</p>
-</details>
-<details>
-<summary><h3>B. Laju Mass Quenching dan Asal Mula Fungsi Massa Schechter</h3></summary>
-<p><strong>Brief:</strong> Menjelaskan bagaimana laju quenching yang sebanding dengan SFR secara matematis melahirkan ekor eksponensial fungsi massa bintang.</p>
-<h4>Tujuan</h4>
-<p>Mampu menunjukkan bahwa lambda_q = SFR / M_*^S menghasilkan bentuk fungsi Schechter yang stabil lintas redshift.</p>
-<h4>Poin bahasan</h4>
-<ul>
-<li>Jika laju probabilitas padam sebanding dengan laju pembentukan bintang (lambda_q = SFR / M_c), maka galaksi berhenti tumbuh tepat di sekitar massa karakteristik M_c ≈ 10^10,6 M_Sun</li>
-<li>Konstannya massa karakteristik M_c (M_*) dari z = 2 hingga z = 0 menjelaskan stabilitas bentuk ujung terang fungsi massa Schechter</li>
-<li>Proses ini menghasilkan distribusi massa galaksi pasif yang memuncak di sekitar M_c</li>
-</ul>
-<h4>Definisi &amp; notasi</h4>
-<p>Fungsi Schechter: Phi(M) dM = Phi_* (M / M_*)^alpha exp(-M / M_*) d(M / M_*); M_c ≈ 4 × 10^10 M_Sun.</p>
-<h4>Rumus &amp; prosedur</h4>
-<ul>
-<li>Hitung peluang bertahan hidup eksponensial P_surv(M) = exp(-M / M_c) ketika lambda_q = SFR / M_c.</li>
-</ul>
-<h4>Contoh &amp; latihan</h4>
-<p>Contoh: Dengan massa karakteristik M_c = 4 × 10^10 M_Sun, galaksi bermassa M_* = 1 × 10^10 M_Sun memiliki eps_m = 1 - exp(-0,25) = 0,22 (22% sudah padam), sedangkan galaksi bermassa M_* = 1,2 × 10^11 M_Sun memiliki eps_m = 1 - exp(-3,0) = 0,95 (95% sudah padam!).</p>
-<ul><li>Latihan meniru: Hitung eps_m = 1 - exp(-M_* / M_c) untuk galaksi bermassa M_* = 4 × 10^10 M_Sun dan M_* = 8 × 10^10 M_Sun.</li><li>Latihan mengubah: Mengapa fungsi massa bintang galaksi biru memiliki kemiringan ujung redup (alpha ≈ -1,3) yang lebih curam daripada galaksi merah lokal?</li></ul>
-<h4>Batas Cakupan</h4>
-<p>Tidak menurunkan integrasi penuh persamaan kontinuitas fungsi massa Peng et al. (2010).</p>
-<h4>Keterkaitan</h4>
-<p>Menghubungkan probabilitas quenching (13A) dengan observasi evolusi fungsi massa (Bab 17).</p>
-<p><strong>Sumber:</strong> Peng et al. (2010), Astrophys. J. 721, 193; Baldry et al. (2012), MNRAS 421, 621.</p>
-</details>
-<details>
-<summary><h3>C. Quenching Cepat vs Quenching Lambat di Lembah Hijau</h3></summary>
-<p><strong>Brief:</strong> Membedakan waktu lintasan melintasi green valley pada galaksi eliptik (cepat) dibandingkan galaksi spiral merah (lambat).</p>
-<h4>Tujuan</h4>
-<p>Mampu menggunakan model penurunan eksponensial SFR(t) = SFR_0 exp(-t/tau_q) untuk mengukur skala waktu pemadaman tau_q.</p>
-<h4>Poin bahasan</h4>
-<ul>
-<li>Studi Schawinski et al. (2014) membuktikan adanya dua jalur terpisah melintasi green valley</li>
-<li>Galaksi early-type (E) padam secara sangat cepat (tau_q &lt; 0,25 Gyr), sejalan dengan ejeksi gas mendadak (merger + AGN mode quasar)</li>
-<li>Galaksi late-type (spiral) padam secara perlahan (tau_q ≈ 1–2,5 Gyr), sejalan dengan pemutusan pasokan gas halo (strangulation)</li>
-</ul>
-<h4>Definisi &amp; notasi</h4>
-<p>SFR(t) = SFR_0 * exp(-t / tau_q); waktu lintas green valley t_GV (Gyr).</p>
-<h4>Rumus &amp; prosedur</h4>
-<ul>
-<li>Hitung waktu yang dibutuhkan agar SFR turun dari nilai awal SFR_0 menjadi 1% dari nilai awal: t = tau_q * ln(100) = 4,605 * tau_q.</li>
-</ul>
-<h4>Contoh &amp; latihan</h4>
-<p>Contoh: Untuk galaksi early-type dengan tau_q = 0,15 Gyr, SFR turun menjadi 1% dalam 4,605 × 0,15 = 0,69 Gyr (terasa seketika dalam skala kosmik). Sebaliknya, bagi galaksi spiral dengan tau_q = 2,0 Gyr, dibutuhkan waktu 4,605 × 2,0 = 9,21 Gyr untuk benar-benar menjadi mati.</p>
-<ul><li>Latihan meniru: Hitung waktu yang diperlukan agar SFR turun menjadi 10% (faktor 1/10) untuk jalur cepat (tau_q = 0,2 Gyr) dan jalur lambat (tau_q = 1,5 Gyr).</li><li>Latihan mengubah: Bagaimana perbedaan distribusi warna (u - r) vs (NUV - r) membantu memisahkan galaksi ber-tau_q pendek dari tau_q panjang?</li></ul>
-<h4>Batas Cakupan</h4>
-<p>Tidak membahas pemodelan Bayesian SFH non-parametrik.</p>
-<h4>Keterkaitan</h4>
-<p>Menghubungkan E+A pasca-starburst (Bab 7E) dan strangulation (Bab 14B) dalam satu diagram warna.</p>
-<p><strong>Sumber:</strong> Schawinski et al. (2014), MNRAS 440, 889; Smethurst et al. (2015), MNRAS 450, 435.</p>
-</details>
-<details>
-<summary><h3>D. Halo Quenching vs AGN Quenching vs Morphological Quenching</h3></summary>
-<p><strong>Brief:</strong> Membandingkan secara kritis tiga kandidat fisik utama penyebab mass quenching pada galaksi pusat masif.</p>
-<h4>Tujuan</h4>
-<p>Mampu mengevaluasi kekuatan dan kelemahan masing-masing mekanisme terhadap observasi modern.</p>
-<h4>Poin bahasan</h4>
-<ul>
-<li>Halo quenching (Dekel &amp; Birnboim 2006) memutus pasokan gas dingin di atas M_shock ≈ 10^12 M_Sun tetapi masih membutuhkan pemanas agar gas panas tidak kembali mendingin</li>
-<li>AGN feedback mode radio (Croton et al. 2006) adalah satu-satunya mekanisme terbukti mampu mencegah pendinginan ulang korona panas selama miliaran tahun</li>
-<li>Morphological quenching (Martig et al. 2009) menstabilkan gas sisa di dalam bulge masif, namun tidak menjelaskan hilangnya hampir seluruh cadangan gas dingin pada eliptik tua</li>
-</ul>
-<h4>Definisi &amp; notasi</h4>
-<p>Preventative feedback (halo + AGN radio) vs ejective feedback (AGN quasar) vs gravitational stabilization (morphological).</p>
-<h4>Rumus &amp; prosedur</h4>
-<ul>
-<li>Susun matriks diagnostik yang menguji ketiga mekanisme terhadap: (a) fraksi gas sisa, (b) waktu padam, (c) korelasi M_BH, dan (d) kecocokan klaster sinar-X.</li>
-</ul>
-<h4>Contoh &amp; latihan</h4>
-<p>Contoh: Galaksi eliptik masif di pusat klaster memiliki massa halo M_h &gt; 10^13 M_Sun, SMBH &gt; 10^9 M_Sun, dan rasio gas-terhadap-bintang &lt; 0,01. Kombinasi pemanasan kejut halo (Bab 3) dan pemeliharaan jet radio AGN (Bab 10) bekerja bersama menjaga status pasif permanennya.</p>
-<ul><li>Latihan meniru: Sebuah galaksi memiliki M_* = 8 × 10^10 M_Sun, rasio B/T = 0,8, dan masih menyimpan M_gas = 5 × 10^9 M_Sun namun SFR-nya hampir nol. Mekanisme quenching manakah yang paling mungkin dominan?</li><li>Latihan mengubah: Mengapa dalam simulasi hidrodinamika modern (IllustrisTNG, EAGLE) mematikan umpan balik AGN langsung menghilangkan bimodalitas warna di atas 3 × 10^10 M_Sun?</li></ul>
-<h4>Batas Cakupan</h4>
-<p>Tidak membahas hipotesis gravitational heating oleh infalling satellites secara kuantitatif.</p>
-<h4>Keterkaitan</h4>
-<p>Merangkum seluruh fisika internal dari Bab 2, 3, 5E, 10, dan 12E.</p>
-<p><strong>Sumber:</strong> Croton et al. (2006), MNRAS 365, 11; Martig et al. (2009), Astrophys. J. 707, 250.</p>
-</details>
-<details>
-<summary><h3>E. Peremajaan (Rejuvenation): Kembalinya Galaksi Pasif ke Awan Biru</h3></summary>
-<p><strong>Brief:</strong> Menelaah bukti bahwa sebagian kecil galaksi merah dapat kembali membentuk bintang dalam skala waktu singkat akibat akresi gas baru.</p>
-<h4>Tujuan</h4>
-<p>Mampu menafsirkan sinyal UV-excess dan cincin gas biru pada galaksi early-type sebagai tanda rejuvenation.</p>
-<h4>Poin bahasan</h4>
-<ul>
-<li>Survei GALEX menemukan ~10–30% galaksi early-type lokal memiliki pancaran NUV lebih terang daripada populasi tua murni</li>
-<li>Biasanya dipicu oleh penangkapan galaksi satelit kecil kaya gas (minor wet merger) yang menyuplai ~1–5% massa bintang baru</li>
-<li>Peremajaan umumnya bersifat sementara dan galaksi segera kembali ke urutan merah dalam &lt; 1 Gyr</li>
-</ul>
-<h4>Definisi &amp; notasi</h4>
-<p>Fraksi massa bintang baru f_young = M_young / M_* (khas 0,5–5%); warna (NUV - r) &lt; 4,5 mag.</p>
-<h4>Rumus &amp; prosedur</h4>
-<ul>
-<li>Bandingkan sensitivitas warna (NUV - r) terhadap bintang muda ~1% massa dibandingkan warna optik (g - r).</li>
-</ul>
-<h4>Contoh &amp; latihan</h4>
-<p>Contoh: Jika sebuah galaksi eliptik tua bermassa 10^11 M_Sun menelan satelit kaya gas yang membentuk hanya 10^9 M_Sun bintang baru (1% massa), warna optik (u - r)-nya hampir tidak bergeser, tetapi pancaran NUV-nya melonjak lebih dari 1,5 magnitudo sehingga masuk ke green valley dari bawah!</p>
-<ul><li>Latihan meniru: Mengapa pengamatan inframerah-jauh atau UV jauh jauh lebih sensitif mendeteksi peremajaan dibandingkan warna optik?</li><li>Latihan mengubah: Apakah galaksi S0 bermassa rendah yang mengalami rejuvenation kembali memiliki peluang menjadi spiral penuh lagi?</li></ul>
-<h4>Batas Cakupan</h4>
-<p>Tidak membahas fenomena UV-upturn yang berasal dari bintang cabang horizontal ekstrem tua.</p>
-<h4>Keterkaitan</h4>
-<p>Menunjukkan bahwa batas Awan Biru–Urutan Merah tidak sepenuhnya satu arah.</p>
-<p><strong>Sumber:</strong> Kaviraj et al. (2007), Astrophys. J. Suppl. 173, 619; Thomas et al. (2010), MNRAS 404, 1775.</p>
-</details>
-</details>
-<details>
-<summary><h2>Bab 14: Quenching Lingkungan: Ram-Pressure Stripping dan Strangulation</h2></summary>
-<p><strong>Catatan:</strong> Membahas mekanisme eksternal yang melucuti atau memutus pasokan gas galaksi satelit saat jatuh ke dalam grup maupun klaster galaksi kaya.</p>
-<details>
-<summary><h3>A. Ram-Pressure Stripping dan Kriteria Gunn & Gott (1972)</h3></summary>
-<p><strong>Brief:</strong> Menurunkan kondisi pengelupasan piringan gas galaksi yang melesat cepat melintasi medium intraklaster panas (ICM).</p>
-<h4>Tujuan</h4>
-<p>Mampu menghitung tekanan ram P_ram = rho_ICM * v_gal^2 dan menentukan radius pengelupasan R_strip.</p>
-<h4>Poin bahasan</h4>
-<ul>
-<li>Saat galaksi spiral jatuh ke dalam klaster (v_gal ~ 1.000–2.000 km/s), ICM panas (T ~ 10^7–10^8 K) memberikan tekanan ram kuat</li>
-<li>Gas terlepas dari piringan ketika P_ram melebihi gaya pemulih gravitasi permukaan: P_ram &gt; 2 pi G Sigma_* Sigma_gas</li>
-<li>Ciri khas pengamatan: piringan H I terpotong lebih kecil daripada piringan optik serta munculnya ekor gas satu arah (jellyfish galaxies)</li>
-</ul>
-<h4>Definisi &amp; notasi</h4>
-<p>P_ram = rho_ICM * v_gal^2 (dyn cm^-2); f_grav(R) = 2 pi G Sigma_*(R) Sigma_gas(R) (Gunn &amp; Gott 1972).</p>
-<h4>Rumus &amp; prosedur</h4>
-<ul>
-<li>Hitung rho_ICM = mu m_p n_ICM (mu ≈ 0,61 untuk plasma klaster; m_p = 1,673 × 10^-24 g).</li>
-<li>Hitung P_ram = rho_ICM * v_gal^2 dalam CGS (dyn cm^-2).</li>
-<li>Bandingkan terhadap gaya pemulih gravitasi f_grav pada berbagai radius R.</li>
-</ul>
-<h4>Contoh &amp; latihan</h4>
-<p>Contoh: Di inti klaster Coma (n_ICM = 10^-3 cm^-3 -&gt; rho_ICM = 1,02 × 10^-27 g cm^-3), galaksi melesat pada v_gal = 1.500 km/s (1,5 × 10^8 cm/s). Tekanan ram mencapai P_ram = 1,02×10^-27 × 2,25×10^16 = 2,30 × 10^-11 dyn cm^-2. Pada R = 8 kpc di mana Sigma_* = 50 M_Sun pc^-2 dan Sigma_gas = 5 M_Sun pc^-2, f_grav = 2 pi G Sigma_* Sigma_gas ≈ 4,7 × 10^-12 dyn cm^-2 (&lt; P_ram) sehingga gas langsung terkelupas!</p>
-<ul><li>Latihan meniru: Hitung P_ram (dyn cm^-2) jika sebuah galaksi bergerak pada v_gal = 1.000 km/s di pinggiran klaster dengan n_ICM = 10^-4 cm^-3.</li><li>Latihan mengubah: Mengapa inti padat galaksi spiral (Sigma_* &gt; 500 M_Sun pc^-2) sering masih mampu mempertahankan sedikit gas molekul H_2 meski seluruh gas H I bagian luarnya sudah terlucuti habis?</li></ul>
-<h4>Batas Cakupan</h4>
-<p>Kriteria analitik murni berlaku untuk sudut jatuh tegak lurus (face-on); koreksi kemiringan diabaikan.</p>
-<h4>Keterkaitan</h4>
-<p>Menjelaskan langsung defisiensi H I di klaster dan pembentukan S0 (Bab 12C &amp; Bab 15).</p>
-<p><strong>Sumber:</strong> Gunn & Gott (1972), Astrophys. J. 176, 1; Abadi et al. (1999), MNRAS 308, 947.</p>
-</details>
-<details>
-<summary><h3>B. Strangulation (Starvation) dan Waktu Pemadaman Lambat</h3></summary>
-<p><strong>Brief:</strong> Menjelaskan penghentian perlahan pembentukan bintang akibat pengelupasan halo gas panas (CGM) yang lebih rapuh daripada piringan ISM.</p>
-<h4>Tujuan</h4>
-<p>Mampu membandingkan skala waktu pemadaman strangulation (~2–4 Gyr) terhadap ram-pressure stripping piringan (~0,1–0,5 Gyr).</p>
-<h4>Poin bahasan</h4>
-<ul>
-<li>Bahkan di grup kecil atau pinggiran klaster di mana P_ram terlalu lemah untuk mengupas ISM, halo gas panas (reservoir akresi) tetap terlepas</li>
-<li>Tanpa pasokan baru, galaksi terus membentuk bintang sampai cadangan gas ISM habis (Larson, Tinsley &amp; Caldwell 1980)</li>
-<li>Pengamatan metalicity bintang mengonfirmasi bahwa strangulation adalah mekanisme quenching lingkungan paling dominan di alam semesta lokal (Peng et al. 2015)</li>
-</ul>
-<h4>Definisi &amp; notasi</h4>
-<p>Strangulation timescale ≈ t_dep / (1 - R + eta) (~1,5–4 Gyr).</p>
-<h4>Rumus &amp; prosedur</h4>
-<ul>
-<li>Hitung waktu habisnya gas tertutup (closed-box depletion) setelah Mdot_in = 0: t_str = M_gas / ((1 - R + eta) * SFR).</li>
-</ul>
-<h4>Contoh &amp; latihan</h4>
-<p>Contoh: Sebuah galaksi satelit jatuh ke grup dengan M_gas = 4 × 10^9 M_Sun, SFR = 2 M_Sun/yr, R = 0,4, dan eta = 0,6. Saat Mdot_in diputus total (strangulation), galaksi masih bertahan membentuk bintang selama t_str = 4×10^9 / ((1 - 0,4 + 0,6) × 2) = 4×10^9 / 2,4 = 1,67 Gyr sebelum benar-benar padam.</p>
-<ul><li>Latihan meniru: Hitung t_str (dalam Gyr) jika M_gas = 6 × 10^9 M_Sun, SFR = 1,5 M_Sun/yr, R = 0,4, dan eta = 1,0.</li><li>Latihan mengubah: Bagaimana perbedaan antara gas metalicity satelit pasif vs galaksi pusat pasif (Peng et al. 2015) membuktikan dominasi strangulation di atas pembuangan gas cepat?</li></ul>
-<h4>Batas Cakupan</h4>
-<p>Tidak membahas percampuran termal konduksi antara gas dingin satelit dan ICM panas.</p>
-<h4>Keterkaitan</h4>
-<p>Menjelaskan jalur quenching lambat di green valley (Bab 13C) dan lingkungan kepadatan sedang.</p>
-<p><strong>Sumber:</strong> Larson, Tinsley & Caldwell (1980), Astrophys. J. 237, 692; Peng et al. (2015), Nature 521, 192.</p>
-</details>
-<details>
-<summary><h3>C. Galaxy Harassment: Perjumpaan Berkecepatan Tinggi Berulang</h3></summary>
-<p><strong>Brief:</strong> Menganalisis efek kumulatif puluhan lintasan dekat berkecepatan tinggi di dalam klaster kaya terhadap galaksi spiral katai.</p>
-<h4>Tujuan</h4>
-<p>Mampu membedakan efek impulsif harassment berkecepatan tinggi dari merger berkecepatan rendah.</p>
-<h4>Poin bahasan</h4>
-<ul>
-<li>Di klaster kaya, dispersi kecepatan antar-galaksi sangat tinggi (~1.000 km/s) sehingga merger mayor hampir tidak pernah terjadi</li>
-<li>Namun lintasan cepat berulang (harassment) memanaskan orbit bintang, menebalkan piringan, dan melucuti bagian luar halo/bintang</li>
-<li>Efeknya paling dramatis pada galaksi katai spiral (Scd/Irr) yang dapat berubah morfologi menjadi dwarf elliptical (dE)</li>
-</ul>
-<h4>Definisi &amp; notasi</h4>
-<p>Impulse approximation: Delta v ≈ (2 G M_pert) / (b * V_rel) (Binney &amp; Tremaine 2008).</p>
-<h4>Rumus &amp; prosedur</h4>
-<ul>
-<li>Hitung pertambahan kecepatan acak bintang Delta v pada satu lintasan perjumpaan cepat.</li>
-<li>Periksa apakah akumulasi Delta v^2 selama N lintasan melampaui dispersi internal galaksi katai.</li>
-</ul>
-<h4>Contoh &amp; latihan</h4>
-<p>Contoh: Galaksi raksasa klaster M_pert = 10^12 M_Sun melintas pada parameter dampak b = 20 kpc dengan kecepatan relatif V_rel = 1.500 km/s terhadap galaksi katai. Pertambahan kecepatan impulsifnya Delta v = (2 × 4,302×10^-6 × 10^12) / (20 × 1500) = 287 km/s pada tepi terluar — jauh di atas kecepatan ikat katai (~30 km/s)!</p>
-<ul><li>Latihan meniru: Hitung Delta v jika kecepatan relatif turun menjadi V_rel = 1.000 km/s dengan M_pert dan b yang sama.</li><li>Latihan mengubah: Mengapa merger mayor jauh lebih sering terjadi di lingkungan grup kecil (sigma_v ~ 200 km/s) dibanding di inti klaster kaya (sigma_v ~ 1.000 km/s)?</li></ul>
-<h4>Batas Cakupan</h4>
-<p>Tidak menurunkan koreksi adiabatik Weinberg untuk bintang dekat pusat galaksi.</p>
-<h4>Keterkaitan</h4>
-<p>Menjelaskan populasi dwarf elliptical (dE) yang melimpah di inti klaster Virgo dan Coma (Bab 15).</p>
-<p><strong>Sumber:</strong> Moore et al. (1996), Nature 379, 613; Moore et al. (1998), Astrophys. J. 495, 139.</p>
-</details>
-<details>
-<summary><h3>D. Pre-Processing di Lingkungan Grup sebelum Memasuki Klaster</h3></summary>
-<p><strong>Brief:</strong> Menelaah bukti bahwa sebagian besar galaksi yang tiba di klaster besar sebenarnya sudah mulai menua di dalam grup kecil sebelumnya.</p>
-<h4>Tujuan</h4>
-<p>Mampu menafsirkan fraksi galaksi merah yang sudah tinggi di luar radius virial klaster (R &gt; R_200).</p>
-<h4>Poin bahasan</h4>
-<ul>
-<li>Dalam pembentukan hierarkis Lambda-CDM, klaster tumbuh dengan menelan grup galaksi kecil secara bertahap</li>
-<li>Pengamatan menemukan ~30–50% galaksi yang baru melintasi R_200 klaster sudah terhenti pembentukan bintangnya akibat pre-processing di grup induk</li>
-<li>Di grup, interaksi pasang surut dan merger jauh lebih efektif karena dispersi kecepatan masih rendah</li>
-</ul>
-<h4>Definisi &amp; notasi</h4>
-<p>Fraksi pre-processed f_pre; zona infall (1 &lt; R/R_200 &lt; 3).</p>
-<h4>Rumus &amp; prosedur</h4>
-<ul>
-<li>Bandingkan fraksi galaksi pasif di zona infall klaster (R = 2 R_200) terhadap galaksi medan murni (field) pada massa yang sama.</li>
-</ul>
-<h4>Contoh &amp; latihan</h4>
-<p>Contoh: Jika galaksi katai M_* = 10^9,5 M_Sun di medan sepi memiliki fraksi merah 10%, sedangkan di zona infall klaster (R = 2 R_200, di mana ICM masih sangat tipis) fraksi merahnya sudah mencapai 35%, maka sekitar 25% populasi tersebut telah mengalami pre-processing di dalam grup sebelumnya.</p>
-<ul><li>Latihan meniru: Mengapa mengabaikan pre-processing membuat peneliti melebih-lebihkan efisiensi ram-pressure stripping di dalam klaster?</li><li>Latihan mengubah: Bagaimana diagram phase-space (r/R_200 vs |v - v_cl|/sigma_cl) membantu membedakan satelit yang baru jatuh dari satelit kuno yang sudah beberapa kali melintasi inti klaster?</li></ul>
-<h4>Batas Cakupan</h4>
-<p>Tidak membahas simulasi rekonstruksi pohon merger klaster secara rinci.</p>
-<h4>Keterkaitan</h4>
-<p>Menjadi jembatan observasional menuju relasi morfologi–kerapatan di Bab 15.</p>
-<p><strong>Sumber:</strong> Zabludoff & Mulchaey (1998), Astrophys. J. 496, 39; Wetzel et al. (2013), MNRAS 432, 336.</p>
-</details>
-<details>
-<summary><h3>E. Model Delayed-then-Rapid Quenching untuk Galaksi Satelit</h3></summary>
-<p><strong>Brief:</strong> Menyatukan pengamatan bahwa galaksi satelit tetap aktif selama beberapa miliar tahun pertama setelah jatuh lalu padam mendadak.</p>
-<h4>Tujuan</h4>
-<p>Mampu menghitung total waktu quenching satelit t_Q = t_delay + t_fade dan membandingkannya terhadap data SDSS.</p>
-<h4>Poin bahasan</h4>
-<ul>
-<li>Wetzel et al. (2013) menemukan distribusi bimodalitas sSFR galaksi satelit yang tegas (sangat sedikit satelit di lembah hijau)</li>
-<li>Ini menandakan satelit tetap membentuk bintang normal selama t_delay ≈ 2–4 Gyr setelah infall, lalu padam sangat cepat dalam t_fade &lt; 0,8 Gyr</li>
-<li>Kombinasi strangulation di awal lalu ram-pressure stripping dekat pericenter menjelaskan kedua fase tersebut secara alami</li>
-</ul>
-<h4>Definisi &amp; notasi</h4>
-<p>t_Q = t_delay + t_fade; waktu lintasan orbit pertama t_cross ≈ R_vir / V_vir (~1–2 Gyr).</p>
-<h4>Rumus &amp; prosedur</h4>
-<ul>
-<li>Hitung total waktu sejak infall hingga galaksi benar-benar berada di Urutan Merah.</li>
-</ul>
-<h4>Contoh &amp; latihan</h4>
-<p>Contoh: Sebuah galaksi satelit bermassa 10^10 M_Sun masuk ke halo klaster pada z = 0,5 (lookback time 5,1 Gyr). Dengan t_delay = 3,0 Gyr dan t_fade = 0,5 Gyr, galaksi tersebut baru mulai padam pada z = 0,18 (2,1 Gyr lalu) dan hari ini sudah sepenuhnya berada di Urutan Merah.</p>
-<ul><li>Latihan meniru: Mengapa waktu tunda t_delay cenderung lebih panjang pada galaksi satelit bermassa tinggi dibandingkan satelit bermassa rendah?</li><li>Latihan mengubah: Apa implikasi model delayed-then-rapid terhadap korelasi antara usia populasi bintang dan jarak proyeksi satelit dari pusat klaster?</li></ul>
-<h4>Batas Cakupan</h4>
-<p>Parameter t_delay dan t_fade bervariasi terhadap massa halo induk dan redshift.</p>
-<h4>Keterkaitan</h4>
-<p>Menutup mekanisme quenching lingkungan sebelum masuk ke sintesis klaster di Bab 15.</p>
-<p><strong>Sumber:</strong> Wetzel et al. (2013), MNRAS 432, 336; Fillingham et al. (2015), MNRAS 454, 2039.</p>
-</details>
-</details>
-<details>
-<summary><h2>Bab 15: Relasi Morfologi–Kerapatan dan Evolusi Galaksi Klaster</h2></summary>
-<p><strong>Catatan:</strong> Mengkaji bukti makroskopis peran lingkungan terhadap populasi galaksi di 55 klaster kaya hingga protoklaster redshift tinggi.</p>
-<details>
-<summary><h3>A. Relasi Morfologi–Kerapatan Klasik Dressler (1980)</h3></summary>
-<p><strong>Brief:</strong> Menelaah hubungan monotonik antara kerapatan proyeksi galaksi lokal dan proporsi tipe E, S0, dan spiral.</p>
-<h4>Tujuan</h4>
-<p>Mampu menafsirkan pergeseran populasi galaksi sepanjang lima orde magnitudo kerapatan lokal Sigma_10.</p>
-<h4>Poin bahasan</h4>
-<ul>
-<li>Dressler (1980) memetakan ~6.000 galaksi di 55 klaster kaya dan menemukan hubungan ketat terhadap kerapatan lokal Sigma_10 (galaksi per Mpc^2)</li>
-<li>Di daerah medan berkerapatan rendah, ~80–90% galaksi adalah spiral dan hanya ~10–20% berupa E/S0</li>
-<li>Di inti klaster terpadat, proporsi itu berbalik total menjadi ~80–90% E/S0 dan hanya ~10% spiral</li>
-</ul>
-<h4>Definisi &amp; notasi</h4>
-<p>Kerapatan lokal Sigma_10 = 10 / (pi * r_10^2) (galaksi/Mpc^2), dengan r_10 jarak proyeksi ke tetangga ke-10.</p>
-<h4>Rumus &amp; prosedur</h4>
-<ul>
-<li>Hitung Sigma_10 dari jarak tetangga ke-10 r_10 (dalam Mpc).</li>
-<li>Tentukan perkiraan fraksi E+S0 dari kurva Dressler (1980).</li>
-</ul>
-<h4>Contoh &amp; latihan</h4>
-<p>Contoh: Jika jarak ke tetangga ke-10 di inti klaster kaya adalah r_10 = 0,2 Mpc, maka kerapatan lokalnya Sigma_10 = 10 / (pi × 0,04) = 79,6 galaksi/Mpc^2 — wilayah ini sangat didominasi oleh galaksi eliptik dan lentikular S0. Di medan luar dengan r_10 = 2,0 Mpc, Sigma_10 turun 100 kali menjadi 0,80 galaksi/Mpc^2 (didominasi spiral).</p>
-<ul><li>Latihan meniru: Hitung Sigma_10 (galaksi/Mpc^2) jika r_10 = 0,5 Mpc.</li><li>Latihan mengubah: Mengapa relasi Dressler lebih ketat berkorelasi dengan kerapatan lokal Sigma_10 dibandingkan jarak radial ternormalisasi R/R_200 pada klaster tidak beraturan?</li></ul>
-<h4>Batas Cakupan</h4>
-<p>Klasifikasi visual tipe Hubble rinci dibahas di Buku 25.</p>
-<h4>Keterkaitan</h4>
-<p>Menjadi bukti empiris makroskopis dari seluruh proses di Bab 12 dan Bab 14.</p>
-<p><strong>Sumber:</strong> Dressler (1980), Astrophys. J. 236, 351; Postman & Geller (1984), Astrophys. J. 281, 95.</p>
-</details>
-<details>
-<summary><h3>B. Efek Butcher–Oemler dan Evolusi Fraksi Spiral–S0 sejak z = 1</h3></summary>
-<p><strong>Brief:</strong> Menjelaskan peningkatan pesat fraksi galaksi biru dan spiral di dalam klaster pada redshift menengah.</p>
-<h4>Tujuan</h4>
-<p>Mampu menafsirkan kenaikan fraksi biru f_B dari ~3% di z = 0 menjadi ~20–30% di z = 0,5 sebagai bukti evolusi lingkungan aktif.</p>
-<h4>Poin bahasan</h4>
-<ul>
-<li>Butcher &amp; Oemler (1978, 1984) menemukan klaster kaya pada z = 0,4–0,5 jauh lebih banyak dihuni galaksi biru dibanding klaster lokal</li>
-<li>Survei HST (Dressler et al. 1997) menunjukkan fraksi galaksi eliptik sudah mapan sejak z = 0,5, namun fraksi S0 tumbuh dua kali lipat ke z = 0 sambil fraksi spiral menyusut setara</li>
-<li>Ini mendukung transformasi spiral -&gt; S0 melalui pemadaman dan pengelupasan gas selama 5 Gyr terakhir</li>
-</ul>
-<h4>Definisi &amp; notasi</h4>
-<p>Fraksi biru Butcher–Oemler f_B (persentase galaksi dalam R_30 yang berwarna setidaknya 0,2 mag lebih biru daripada urutan merah).</p>
-<h4>Rumus &amp; prosedur</h4>
-<ul>
-<li>Bandingkan selisih fraksi spiral dan S0 antara z = 0,5 dan z = 0 untuk memperkirakan laju transformasi.</li>
-</ul>
-<h4>Contoh &amp; latihan</h4>
-<p>Contoh: Jika fraksi S0 di klaster meningkat dari 20% (z = 0,5, lookback 5,1 Gyr) menjadi 45% (z = 0), sementara fraksi spiral turun dari 50% menjadi 25%, maka laju konversi bersih rata-rata adalah ~5% populasi klaster per Gyr.</p>
-<ul><li>Latihan meniru: Mengapa fraksi galaksi eliptik murni (E) hampir tidak berubah antara z = 0,5 dan z = 0 sementara S0 meningkat drastis?</li><li>Latihan mengubah: Bagaimana kemungkinan efek seleksi (bahwa klaster di z = 0,5 adalah progenitor klaster jauh lebih masif di z = 0) memengaruhi penafsiran efek Butcher–Oemler?</li></ul>
-<h4>Batas Cakupan</h4>
-<p>Tidak membahas koreksi K-correction fotometrik untuk penentuan warna urutan merah di z = 0,5.</p>
-<h4>Keterkaitan</h4>
-<p>Secara langsung menghubungkan teori S0 (Bab 12C) dan E+A (Bab 7E).</p>
-<p><strong>Sumber:</strong> Butcher & Oemler (1984), Astrophys. J. 285, 426; Dressler et al. (1997), Astrophys. J. 490, 577.</p>
-</details>
-<details>
-<summary><h3>C. Galaksi Pusat Klaster (BCG) dan Cahaya Intraklaster (ICL)</h3></summary>
-<p><strong>Brief:</strong> Menelaah pembentukan galaksi paling masif di alam semesta dan selubung bintang tersebar yang mengelilinginya.</p>
-<h4>Tujuan</h4>
-<p>Mampu menjelaskan pertumbuhan BCG melalui kanibalisme galaksi dan merger kering minor.</p>
-<h4>Poin bahasan</h4>
-<ul>
-<li>Brightest Cluster Galaxy (BCG) duduk tenang di dasar sumur potensial klaster dengan massa bintang hingga 10^12 M_Sun</li>
-<li>BCG tumbuh terutama melalui akresi kering (tanpa banyak pembentukan bintang baru) sejak z = 1</li>
-<li>Selama proses ini, bintang luar satelit terlucuti menjadi cahaya intraklaster (ICL) yang dapat menyumbang 10–30% total cahaya bintang klaster</li>
-</ul>
-<h4>Definisi &amp; notasi</h4>
-<p>Fraksi ICL f_ICL = L_ICL / (L_BCG + L_ICL + L_sat); selubung cD berprofil eksponensial dangkal.</p>
-<h4>Rumus &amp; prosedur</h4>
-<ul>
-<li>Hitung total luminositas bintang klaster yang tersebar di luar radius isofot BCG (mu_V &gt; 26,5 mag arcsec^-2).</li>
-</ul>
-<h4>Contoh &amp; latihan</h4>
-<p>Contoh: Sebuah klaster kaya dengan total massa bintang M_*,tot = 10^13 M_Sun memiliki fraksi ICL khas 20% — artinya sekitar 2 × 10^12 M_Sun bintang melayang bebas di ruang antar-galaksi tanpa terikat pada satu galaksi pun!</p>
-<ul><li>Latihan meniru: Mengapa warna bintang ICL biasanya sedikit lebih biru daripada inti BCG?</li><li>Latihan mengubah: Mengapa BCG hampir selalu memiliki radius efektif R_e jauh lebih besar daripada prediksi hubungan massa–ukuran galaksi eliptik normal?</li></ul>
-<h4>Batas Cakupan</h4>
-<p>Tidak membahas pemetaan materi gelap presisi dari distribusi ICL (Montes &amp; Trujillo).</p>
-<h4>Keterkaitan</h4>
-<p>Menjadi contoh ekstrem dari pertumbuhan merger kering (Bab 11C) dan mode radio AGN (Bab 10B).</p>
-<p><strong>Sumber:</strong> De Lucia & Blaizot (2007), MNRAS 375, 2; Mihos et al. (2017), Astrophys. J. 834, 16.</p>
-</details>
-<details>
-<summary><h3>D. Protoklaster di Redshift Tinggi (z &gt; 2) dan Pembalikan Relasi SFR–Kerapatan</h3></summary>
-<p><strong>Brief:</strong> Menjelaskan mengapa lingkungan terpadat di alam semesta muda justru menjadi pabrik pembentukan bintang paling aktif.</p>
-<h4>Tujuan</h4>
-<p>Mampu menjelaskan fenomena pembalikan relasi SFR–kerapatan (reversal) dari z = 0 ke z = 1–3.</p>
-<h4>Poin bahasan</h4>
-<ul>
-<li>Di z = 0, galaksi di daerah paling padat hampir seluruhnya pasif (anti-korelasi antara SFR dan kerapatan)</li>
-<li>Di z &gt; 1–2 (Elbaz et al. 2007; protoklaster z = 2–4), tren tersebut berbalik: galaksi di simpul terpadat justru memiliki SFR rata-rata tertinggi</li>
-<li>Alasannya: pasokan aliran dingin filamen (cold streams) paling deras di simpul jaring kosmik awal sebelum halo memanas dan memadamkannya</li>
-</ul>
-<h4>Definisi &amp; notasi</h4>
-<p>Overdensitas galaksi delta_g = (n - n_bar) / n_bar; radius protoklaster ~5–15 Mpc komoving.</p>
-<h4>Rumus &amp; prosedur</h4>
-<ul>
-<li>Bandingkan tren rata-rata sSFR vs log(1 + delta_g) pada z = 0 (negatif) dan z = 2 (positif/datar).</li>
-</ul>
-<h4>Contoh &amp; latihan</h4>
-<p>Contoh: Pada protoklaster seperti SSA22 (z = 3,1), puluhan galaksi pemancar Ly-alpha dan SMG ber-SFR ratusan M_Sun/yr berkumpul dalam volume beberapa Mpc komoving — jauh melampaui kerapatan SFR rata-rata medan kosmik pada zaman tersebut.</p>
-<ul><li>Latihan meniru: Mengapa konsep downsizing (galaksi paling masif terbentuk lebih dulu) secara alami selaras dengan pembalikan relasi SFR–kerapatan di z &gt; 2?</li><li>Latihan mengubah: Kapan kira-kira (pada rentang redshift berapa) lingkungan terpadat mulai berbalik dari pendorong bintang menjadi pemadam bintang?</li></ul>
-<h4>Batas Cakupan</h4>
-<p>Tidak membahas metode deteksi protoklaster melalui pergeseran Sunyaev–Zel'dovich.</p>
-<h4>Keterkaitan</h4>
-<p>Menghubungkan aliran dingin filamen (Bab 3C) dengan evolusi klaster lokal.</p>
-<p><strong>Sumber:</strong> Elbaz et al. (2007), Astron. Astrophys. 468, 33; Overzier (2016), Astron. Astrophys. Rev. 24, 14.</p>
-</details>
-<details>
-<summary><h3>E. Lingkungan Kosmik Skala Besar: Void, Filamen, Lembaran, dan Simpul</h3></summary>
-<p><strong>Brief:</strong> Menempatkan evolusi galaksi ke dalam konteks jaring kosmik (cosmic web) untuk melihat sifat galaksi di daerah paling kosong.</p>
-<h4>Tujuan</h4>
-<p>Mampu membandingkan properti fisik galaksi di void kosmik terhadap galaksi di filamen dan simpul klaster.</p>
-<h4>Poin bahasan</h4>
-<ul>
-<li>Galaksi di dalam void kosmik jarang mengalami merger mayor maupun stripping ICM</li>
-<li>Akibatnya, galaksi void berevolusi lebih lambat, memiliki fraksi gas lebih tinggi, warna lebih biru, dan metalicity sedikit lebih rendah pada massa yang sama</li>
-<li>Pengaruh jaring kosmik juga terekam pada penyelarasan spin galaksi terhadap arah filamen terdekat</li>
-</ul>
-<h4>Definisi &amp; notasi</h4>
-<p>Kontras kerapatan void delta &lt; -0,8; filamen (tumbuh 1D/2D); simpul/klaster (runtuh 3D).</p>
-<h4>Rumus &amp; prosedur</h4>
-<ul>
-<li>Bandingkan nilai sSFR rata-rata dan ukuran piringan galaksi bermassa sama di void vs klaster.</li>
-</ul>
-<h4>Contoh &amp; latihan</h4>
-<p>Contoh: Dua galaksi terisolasi bermassa M_* = 10^9,5 M_Sun memiliki kemungkinan tetap aktif membentuk bintang &gt;85% bila berada di dalam void, namun turun drastis di bawah 30% bila berada dalam jangkauan R_200 klaster kaya.</p>
-<ul><li>Latihan meniru: Mengapa galaksi void menjadi laboratorium terbaik untuk mempelajari evolusi sekular murni tanpa gangguan lingkungan?</li><li>Latihan mengubah: Apakah sebagian besar perbedaan sifat galaksi void vs filamen disebabkan oleh perbedaan langsung lingkungan, atau sekadar perbedaan massa halo rata-rata?</li></ul>
-<h4>Batas Cakupan</h4>
-<p>Tidak membahas algoritma identifikasi jaring kosmik berbasis topologi DisPerSE.</p>
-<h4>Keterkaitan</h4>
-<p>Menutup siklus lingkungan (Bab 14–15) dan membuka kajian jejak kimia (Bab 16).</p>
-<p><strong>Sumber:</strong> Kreckel et al. (2012), Astron. J. 144, 16; Aragón-Calvo et al. (2010), MNRAS 408, 2163.</p>
-</details>
-</details>
-<details>
-<summary><h2>Bab 16: Evolusi Kimia, Metalicity, dan Relasi Massa–Metalicity (MZR)</h2></summary>
-<p><strong>Catatan:</strong> Menganalisis bagaimana generasi bintang memperkaya unsur berat, peran angin galaksi dan akresi gas dalam mengatur kelimpahan oksigen, serta jejak [alpha/Fe].</p>
-<details>
-<summary><h3>A. Model Kotak Tertutup (Closed-Box) dan Efek Hasil Logam Efektif</h3></summary>
-<p><strong>Brief:</strong> Menurunkan persamaan evolusi kimia paling sederhana dan menunjukkan mengapa ia gagal pada galaksi katai (G-dwarf problem).</p>
-<h4>Tujuan</h4>
-<p>Mampu menghitung metalicity gas Z dari fraksi gas f_gas dan yield logam p menggunakan model kotak tertutup.</p>
-<h4>Poin bahasan</h4>
-<ul>
-<li>Asumsi kotak tertutup: tidak ada gas masuk (inflow = 0) dan tidak ada gas keluar (outflow = 0)</li>
-<li>Solusi analitik menghasilkan Z(t) = -p * ln(f_gas) dengan p adalah hasil bersih unsur berat (net yield)</li>
-<li>Pengamatan galaksi katai menunjukkan Z jauh lebih rendah daripada prediksi closed-box akibat kehilangan logam lewat angin supernova (yield efektif p_eff &lt; p)</li>
-</ul>
-<h4>Definisi &amp; notasi</h4>
-<p>f_gas = M_gas / (M_gas + M_*); Z = M_Z / M_gas; p_eff = -Z / ln(f_gas).</p>
-<h4>Rumus &amp; prosedur</h4>
-<ul>
-<li>Hitung prediksi Z pada model closed-box: Z = p * ln(1 / f_gas).</li>
-<li>Bandingkan dengan nilai teramati Z_obs untuk memperoleh rasio retensi logam p_eff / p.</li>
-</ul>
-<h4>Contoh &amp; latihan</h4>
-<p>Contoh: Dengan yield teoritis p = 0,015 dan fraksi gas f_gas = 0,20 (ln(1/0,20) = 1,609), model kotak tertutup memprediksi Z = 0,015 × 1,609 = 0,024 (~1,7 Z_Sun). Pada galaksi katai nyata dengan f_gas = 0,20, Z biasanya hanya ~0,004 (~0,3 Z_Sun), menandakan ~83% logam telah hilang terhembus angin galaksi!</p>
-<ul><li>Latihan meniru: Hitung p_eff jika sebuah galaksi memiliki f_gas = 0,50 (ln 2 = 0,693) dan metalicity Z = 0,005.</li><li>Latihan mengubah: Mengapa model kotak tertutup juga gagal menjelaskan kelangkaan bintang katai G miskin logam di lingkungan Matahari (G-dwarf problem)?</li></ul>
-<h4>Batas Cakupan</h4>
-<p>Mengasumsikan pendekatan daur ulang instan (instantaneous recycling approximation).</p>
-<h4>Keterkaitan</h4>
-<p>Menjadi dasar analitik untuk memahami Relasi Massa–Metalicity (16B).</p>
-<p><strong>Sumber:</strong> Pagel (2009), Nucleosynthesis and Chemical Evolution of Galaxies; Tinsley (1980), Fundam. Cosmic Phys. 5, 287.</p>
-</details>
-<details>
-<summary><h3>B. Model Leaky-Box, Gas Inflow, dan Relasi Massa–Metalicity (MZR)</h3></summary>
-<p><strong>Brief:</strong> Menjelaskan korelasi ketat antara massa bintang galaksi dan kelimpahan oksigen gas (12 + log(O/H)) sepanjang 3 orde magnitudo.</p>
-<h4>Tujuan</h4>
-<p>Mampu menggunakan persamaan keseimbangan kimia Z_eq = p / (1 - R + eta) untuk menjelaskan bentuk MZR.</p>
-<h4>Poin bahasan</h4>
-<ul>
-<li>Berdasarkan data SDSS, Tremonti et al. (2004) memetakan MZR yang menanjak curam di M_* &lt; 10^10,5 M_Sun lalu mendatar (saturasi) di massa tinggi</li>
-<li>Dalam model bathtub kuasi-setimbang, metalicity gas mendekati Z_eq ≈ p / (1 - R + eta)</li>
-<li>Karena faktor beban massa angin eta jauh lebih besar pada galaksi katai (Bab 8B), logam terus terbuang sehingga Z_eq rendah; pada galaksi masif eta &lt;&lt; 1 sehingga Z_eq jenuh di ~p / (1 - R)</li>
-</ul>
-<h4>Definisi &amp; notasi</h4>
-<p>Skala kelimpahan oksigen: 12 + log(O/H) (nilai Matahari ≈ 8,69); Z_eq ≈ p / (1 - R + eta).</p>
-<h4>Rumus &amp; prosedur</h4>
-<ul>
-<li>Hitung Z_eq dari parameter yield p, R, dan faktor beban massa angin eta.</li>
-<li>Periksa kecenderungan Z_eq saat eta ∝ M_*^(-1/3) hingga M_*^(-2/3).</li>
-</ul>
-<h4>Contoh &amp; latihan</h4>
-<p>Contoh: Dengan p = 0,015 dan R = 0,4: untuk galaksi masif (eta ≈ 0,1), Z_eq = 0,015 / 0,7 = 0,021 (~1,5 Z_Sun, jenuh). Untuk galaksi katai (eta = 5,0), Z_eq = 0,015 / 5,6 = 0,0027 (~0,2 Z_Sun) — turun hampir 8 kali lipat!</p>
-<ul><li>Latihan meniru: Hitung Z_eq jika eta = 2,0, p = 0,015, dan R = 0,4.</li><li>Latihan mengubah: Mengapa MZR bergeser turun sekitar 0,2–0,3 dex pada z = 2 dibandingkan z = 0 untuk massa bintang yang sama?</li></ul>
-<h4>Batas Cakupan</h4>
-<p>Tidak membahas ketergantungan kalibrasi sistematis indikator garis kuat (R_23 vs O3N2).</p>
-<h4>Keterkaitan</h4>
-<p>Menghubungkan secara kuantitatif hukum angin galaksi (Bab 8B) dengan kimia ISM (Buku 28).</p>
-<p><strong>Sumber:</strong> Tremonti et al. (2004), Astrophys. J. 613, 898; Lilly et al. (2013), Astrophys. J. 772, 119.</p>
-</details>
-<details>
-<summary><h3>C. Relasi Metalicity Fundamental (FMR): Peran SFR sebagai Parameter Ketiga</h3></summary>
-<p><strong>Brief:</strong> Menjelaskan bagaimana memasukkan SFR menghilangkan sebagian besar sebaran dan evolusi redshift pada relasi massa–metalicity.</p>
-<h4>Tujuan</h4>
-<p>Mampu menafsirkan anti-korelasi antara metalicity dan SFR pada massa bintang tetap.</p>
-<h4>Poin bahasan</h4>
-<ul>
-<li>Mannucci et al. (2010) menemukan bahwa pada massa bintang tetap, galaksi ber-SFR lebih tinggi cenderung memiliki metalicity gas lebih rendah</li>
-<li>Alasannya sederhana: masuknya gas primal miskin logam secara tiba-tiba sekaligus mengencerkan logam (Z turun) dan memicu kenaikan SFR</li>
-<li>Bidang tiga dimensi (M_*, Z, SFR) ini relatif invarian dari z = 0 hingga z ≈ 2,5</li>
-</ul>
-<h4>Definisi &amp; notasi</h4>
-<p>Parameter proyeksi FMR: mu_alpha = log(M_*) - alpha * log(SFR) (alpha ≈ 0,32 pada Mannucci et al. 2010).</p>
-<h4>Rumus &amp; prosedur</h4>
-<ul>
-<li>Hitung mu_0,32 untuk membandingkan dua galaksi bermassa sama dengan SFR berbeda.</li>
-<li>Periksa apakah selisih metalicity sesuai arah anti-korelasi FMR.</li>
-</ul>
-<h4>Contoh &amp; latihan</h4>
-<p>Contoh: Dua galaksi bermassa M_* = 10^10 M_Sun (log M_* = 10). Galaksi A (SFR = 1 M_Sun/yr) memiliki mu_0,32 = 10,0. Galaksi B (SFR = 10 M_Sun/yr akibat aliran gas baru) memiliki mu_0,32 = 10 - 0,32 = 9,68 — sehingga gas Galaksi B diprediksi lebih miskin logam sekitar ~0,15 dex daripada Galaksi A.</p>
-<ul><li>Latihan meniru: Hitung mu_0,32 bagi galaksi di z = 2 dengan M_* = 10^10 M_Sun dan SFR = 30 M_Sun/yr (log 30 = 1,477).</li><li>Latihan mengubah: Bagaimana temuan JWST di z &gt; 4 menguji batas keabsahan invariansi FMR?</li></ul>
-<h4>Batas Cakupan</h4>
-<p>Tidak membahas efek sistematis aperture spektrograf serat SDSS terhadap pengukuran Z pusat.</p>
-<h4>Keterkaitan</h4>
-<p>Menjadi bukti langsung beroperasinya model keseimbangan bathtub (Bab 1A &amp; 3D).</p>
-<p><strong>Sumber:</strong> Mannucci et al. (2010), MNRAS 408, 2115; Curti et al. (2020), MNRAS 491, 944.</p>
-</details>
-<details>
-<summary><h3>D. Jam Kosmik Kimiawi: Rasio [alpha/Fe] dan Skala Waktu Pembentukan Bintang</h3></summary>
-<p><strong>Brief:</strong> Menggunakan perbedaan waktu tunda antara supernova Tipe II dan Tipe Ia untuk mengukur seberapa cepat sebuah galaksi membentuk bintangnya.</p>
-<h4>Tujuan</h4>
-<p>Mampu menafsirkan rasio [alpha/Fe] tinggi pada eliptik masif sebagai bukti pembentukan bintang cepat (&lt; 1 Gyr).</p>
-<h4>Poin bahasan</h4>
-<ul>
-<li>Supernova Tipe II (bintang masif) meledak dalam ~10 Myr dan terutama memproduksi unsur alfa (O, Mg, Si, Ca, Ti)</li>
-<li>Supernova Tipe Ia (katai putih biner) memiliki jeda ~0,3–1 Gyr dan menyuntikkan sebagian besar besi (Fe)</li>
-<li>Galaksi eliptik masif memiliki [alpha/Fe] ≈ +0,2 hingga +0,3 dex, membuktikan bintangnya selesai terbentuk sebelum SN Ia sempat mencemari gas</li>
-</ul>
-<h4>Definisi &amp; notasi</h4>
-<p>Thomas et al. (2005): [alpha/Fe] ≈ 1/5 - (1/6) * log(Delta t / Gyr).</p>
-<h4>Rumus &amp; prosedur</h4>
-<ul>
-<li>Hitung perkiraan durasi pembentukan bintang Delta t (Gyr) dari nilai [alpha/Fe] terukur.</li>
-</ul>
-<h4>Contoh &amp; latihan</h4>
-<p>Contoh: Menggunakan hubungan empiris Thomas et al. (2005), galaksi eliptik dengan [alpha/Fe] = +0,25 dex memiliki log(Delta t) = 6 × (0,20 - 0,25) = -0,30 -&gt; Delta t ≈ 0,50 Gyr. Sebaliknya, galaksi bermassa lebih kecil dengan [alpha/Fe] = +0,03 dex terbentuk selama Delta t ≈ 10^(6×0,17) ≈ 10 Gyr!</p>
-<ul><li>Latihan meniru: Hitung perkiraan durasi Delta t (Gyr) bagi bulge galaksi dengan [alpha/Fe] = +0,20 dex.</li><li>Latihan mengubah: Mengapa tren bahwa galaksi eliptik lebih masif memiliki [alpha/Fe] lebih tinggi menjadi bukti utama fenomena downsizing?</li></ul>
-<h4>Batas Cakupan</h4>
-<p>Tidak membahas koreksi variasi kemiringan IMF terhadap rasio unsur alfa.</p>
-<h4>Keterkaitan</h4>
-<p>Menjadi bukti arkeologis terkuat untuk kecepatan penuaan galaksi masif di Bab 17.</p>
-<p><strong>Sumber:</strong> Thomas et al. (2005), Astrophys. J. 621, 673; Matteucci (2012), Chemical Evolution of Galaxies.</p>
-</details>
-<details>
-<summary><h3>E. Gradien Metalicity Radial dan Dampak Merger/Umpan Balik</h3></summary>
-<p><strong>Brief:</strong> Menelaah bagaimana aliran gas masuk, angin galaksi, dan merger membentuk serta meratakan profil kimiawi piringan.</p>
-<h4>Tujuan</h4>
-<p>Mampu menafsirkan gradien metalicity negatif, datar, maupun terbalik (inverted) pada berbagai jenis galaksi.</p>
-<h4>Poin bahasan</h4>
-<ul>
-<li>Piringan spiral lokal normal memperlihatkan gradien negatif konsisten sekitar -0,04 hingga -0,06 dex/kpc (tumbuh inside-out)</li>
-<li>Interaksi dan merger mencampur gas luar yang miskin logam ke pusat sehingga meratakan gradien (flattening)</li>
-<li>Pada beberapa galaksi z &gt; 1–2 ditemukan gradien datar atau bahkan positif (inverted), konsisten dengan aliran dingin yang jatuh langsung ke pusat</li>
-</ul>
-<h4>Definisi &amp; notasi</h4>
-<p>Gradien radial d(log O/H) / dR (dex/kpc atau dex/R_e).</p>
-<h4>Rumus &amp; prosedur</h4>
-<ul>
-<li>Normalisasi gradien terhadap radius efektif R_e untuk membandingkan galaksi katai dan raksasa secara adil.</li>
-</ul>
-<h4>Contoh &amp; latihan</h4>
-<p>Contoh: Pengamatan survei IFU CALIFA menemukan gradien universal spiral lokal sekitar -0,10 dex/R_e. Pada galaksi dengan R_e = 5 kpc, nilai ini setara -0,02 dex/kpc, namun pada galaksi yang sedang berinteraksi kuat gradiennya dapat melandai hingga ~ -0,02 dex/R_e.</p>
-<ul><li>Latihan meniru: Konversikan gradien ternormalisasi -0,10 dex/R_e menjadi satuan dex/kpc untuk galaksi kecil ber-R_e = 2 kpc.</li><li>Latihan mengubah: Mengapa pengayaan ulang pusat oleh bintang muda pasca-merger kadang mengembalikan kemiringan negatif gradien setelah sebelumnya diratakan?</li></ul>
-<h4>Batas Cakupan</h4>
-<p>Tidak membahas difusi radial bintang pada tata surya/Bima Sakti (Buku 26).</p>
-<h4>Keterkaitan</h4>
-<p>Menghubungkan pertumbuhan inside-out (Bab 4D) dengan gangguan merger (Bab 11).</p>
-<p><strong>Sumber:</strong> Sánchez et al. (2014), Astron. Astrophys. 563, A49; Kewley et al. (2010), Astrophys. J. 721, L48.</p>
-</details>
-</details>
-<details>
-<summary><h2>Bab 17: Sejarah Pembentukan Bintang Kosmik dan Galaksi Redshift Tinggi</h2></summary>
-<p><strong>Catatan:</strong> Merangkum evolusi populasi galaksi pada skala seluruh alam semesta: kurva Madau–Dickinson, downsizing, red nuggets, dan temuan era JWST.</p>
-<details>
-<summary><h3>A. Sejarah Pembentukan Bintang Kosmik (Madau & Dickinson 2014)</h3></summary>
-<p><strong>Brief:</strong> Menelaah naik-turunnya kepadatan laju pembentukan bintang komoving (SFRD) selama 13 miliar tahun terakhir.</p>
-<h4>Tujuan</h4>
-<p>Mampu menggunakan fungsi parametrik Madau &amp; Dickinson (2014) untuk menghitung psi(z) dan mengidentifikasi puncak Cosmic Noon.</p>
-<h4>Poin bahasan</h4>
-<ul>
-<li>Kepadatan SFR komoving melonjak ~10x dari z = 8 menuju puncaknya pada z ≈ 1,9 (Cosmic Noon, usia semesta ~3,5 Gyr)</li>
-<li>Sejak z ≈ 1,9 ke z = 0, SFRD merosot tajam sekitar satu orde magnitudo (faktor ~10×)</li>
-<li>Sekitar separuh total massa bintang yang ada hari ini sudah terbentuk sebelum z ≈ 1,3 (sekitar 8,8 Gyr lalu)</li>
-</ul>
-<h4>Definisi &amp; notasi</h4>
-<p>psi(z) = 0,015 * (1 + z)^2,7 / (1 + ((1 + z)/2,9)^5,6) M_Sun yr^-1 Mpc^-3 (IMF Salpeter; Madau &amp; Dickinson 2014).</p>
-<h4>Rumus &amp; prosedur</h4>
-<ul>
-<li>Substitusi redshift z ke persamaan Madau &amp; Dickinson (2014).</li>
-<li>Bandingkan nilai psi(z) terhadap psi(0) ≈ 0,015 M_Sun yr^-1 Mpc^-3.</li>
-</ul>
-<h4>Contoh &amp; latihan</h4>
-<p>Contoh: Pada z = 0, psi(0) ≈ 0,015 M_Sun yr^-1 Mpc^-3. Pada puncak Cosmic Noon z = 1,9 (1 + z = 2,9): pembilang = 0,015 × 2,9^2,7 = 0,015 × 17,74 = 0,266; penyebut = 1 + 1^5,6 = 2,0; sehingga psi(1,9) = 0,133 M_Sun yr^-1 Mpc^-3 (~8,9× lebih tinggi daripada hari ini!).</p>
-<ul><li>Latihan meniru: Hitung psi(z) pada z = 4,0 (1 + z = 5,0; 5^2,7 = 77,1; (5/2,9)^5,6 = 21,1).</li><li>Latihan mengubah: Mengapa penurunan tajam SFRD sejak z = 2 terjadi meski cadangan gas total di halo IGM masih melimpah?</li></ul>
-<h4>Batas Cakupan</h4>
-<p>Pada z &gt; 6, nilai SFRD kini terus diperbarui oleh pengamatan dalam JWST.</p>
-<h4>Keterkaitan</h4>
-<p>Merupakan integral dari seluruh proses akresi (Bab 3), Main Sequence (Bab 6), dan quenching (Bab 13–14).</p>
-<p><strong>Sumber:</strong> Madau & Dickinson (2014), Annu. Rev. Astron. Astrophys. 52, 415–486.</p>
-</details>
-<details>
-<summary><h3>B. Downsizing Kosmik: Mengapa Galaksi Masif Menua Lebih Dahulu</h3></summary>
-<p><strong>Brief:</strong> Menyelaraskan paradoks tampak antara pembentukan halo hierarkis (bottom-up) dan penuaan bintang galaksi (top-down).</p>
-<h4>Tujuan</h4>
-<p>Mampu membedakan antara perakitan massa halo (assembly) dan pembentukan populasi bintang (star formation downsizing).</p>
-<h4>Poin bahasan</h4>
-<ul>
-<li>Cowie et al. (1996) menemukan bahwa lokasi pembentukan bintang paling aktif bergeser dari galaksi masif di z = 2 menuju galaksi bermassa rendah di z = 0</li>
-<li>Tidak ada kontradiksi dengan Lambda-CDM: halo besar memang terbentuk di puncak kerapatan awal sehingga bintangnya lahir cepat lalu padam (Bab 13), sementara perakitan massa strukturalnya tetap selesai belakangan lewat merger kering</li>
-<li>Bukti konsisten datang dari usia spektrum, [alpha/Fe] (Bab 16D), dan fungsi massa galaksi pasif</li>
-</ul>
-<h4>Definisi &amp; notasi</h4>
-<p>Cosmic downsizing (Cowie et al. 1996); archaeological downsizing (Thomas et al. 2005).</p>
-<h4>Rumus &amp; prosedur</h4>
-<ul>
-<li>Bandingkan puncak sSFR untuk kelompok M_* = 10^11 M_Sun (z &gt; 2) vs M_* = 10^9 M_Sun (z &lt; 0,5).</li>
-</ul>
+<p>Langkah pemetaan awal: (1) identifikasi variabel keadaan utama galaksi; (2) pisahkan proses internal (sekuler, umpan balik bintang/AGN) dari proses eksternal (akresi kosmik, merger, lingkungan gugus); (3) rujuk buku tetangga bila pembahasan menyentuh struktur mikro.</p>
 <h4>Contoh &amp; latihan</h4>
-<p>Contoh: Sebuah galaksi eliptik M_* = 2 × 10^11 M_Sun menyelesaikan 80% pembentukan bintangnya sebelum z = 2 (usia &gt; 10 Gyr), tetapi baru menyelesaikan perakitan massa terakhirnya sekitar z = 0,5–0,8 setelah menyerap beberapa satelit kering.</p>
-<ul><li>Latihan meniru: Jelaskan secara singkat mengapa kalimat 'galaksi paling masif adalah yang tertua sekaligus terakhir selesai merakit diri' tidak saling bertentangan.</li><li>Latihan mengubah: Bagaimana perbedaan antara downsizing massa bintang dan downsizing laju akresi quasar (AGN downsizing)?</li></ul>
-<h4>Batas Cakupan</h4>
-<p>Tidak menurunkan kurva fungsi luminositas per pita redshift.</p>
-<h4>Keterkaitan</h4>
-<p>Menghubungkan [alpha/Fe] (Bab 16D) dengan sejarah bintang kosmik (17A).</p>
-<p><strong>Sumber:</strong> Cowie et al. (1996), Astron. J. 112, 839; De Lucia et al. (2006), MNRAS 366, 499.</p>
-</details>
-<details>
-<summary><h3>C. Galaksi Pasif Kompak (Red Nuggets) di z ≈ 2 dan Evolusi Ukurannya</h3></summary>
-<p><strong>Brief:</strong> Menelaah teka-teki penemuan galaksi eliptik seberat Bima Sakti namun berukuran 4–5 kali lebih kecil di alam semesta muda.</p>
-<h4>Tujuan</h4>
-<p>Mampu menghitung perbandingan kerapatan bintang efektif red nuggets terhadap eliptik lokal.</p>
-<h4>Poin bahasan</h4>
-<ul>
-<li>Survei HST menemukan galaksi pasif M_* ~ 10^11 M_Sun pada z = 2 dengan radius efektif hanya R_e ≈ 1–1,5 kpc (van Dokkum et al. 2008)</li>
-<li>Kerapatan massa bintang efektifnya mencapai ~100 kali lipat kerapatan galaksi eliptik modern bermassa sama</li>
-<li>Antara z = 2 dan z = 0, ukuran R_e tumbuh faktor ~3–5× (sebanding dengan (1 + z)^-1,2 hingga -1,5), didominasi oleh merger minor kering (Bab 11C)</li>
-</ul>
-<h4>Definisi &amp; notasi</h4>
-<p>Kerapatan massa efektif rho_e ≈ 3 M_* / (8 pi R_e^3); hukum evolusi ukuran R_e(z) ∝ (1 + z)^-alpha.</p>
-<h4>Rumus &amp; prosedur</h4>
 <ul>
-<li>Hitung rasio kerapatan rho_e(z=2) / rho_e(z=0) = (R_e,0 / R_e,2)^3 pada massa tetap.</li>
+<li><strong>Contoh:</strong> Sebuah galaksi spiral dengan M_* = 5 × 10^10 M_Sun dan SFR = 2 M_Sun/yr masih aktif membentuk bintang. Pada Buku 25 ia dicatat sebagai tipe Sb, sedangkan pada Buku 27 ditanya berapa lama reservoir gasnya bertahan sebelum mengalami transisi menuju sistem pasif.</li>
+<li><em>Latihan:</em> Petakan tiga pengamatan (kurva rotasi H I, spektrum garis emisi inti Seyfert, dan warna u-r populasi global) ke buku yang paling tepat (Buku 27, 31, atau 32).</li>
 </ul>
-<h4>Contoh &amp; latihan</h4>
-<p>Contoh: Jika galaksi pasif bermassa M_* = 10^11 M_Sun memiliki R_e = 1,2 kpc pada z = 2 dan berkembang menjadi R_e = 5,4 kpc pada z = 0 (faktor ukuran 4,5×), maka kerapatan bintang rata-ratanya turun drastis sebesar 4,5^3 ≈ 91 kali lipat!</p>
-<ul><li>Latihan meniru: Hitung rasio penurunan kerapatan bintang efektif jika sebuah red nugget tumbuh dari R_e = 1,5 kpc menjadi R_e = 6,0 kpc (massa tetap).</li><li>Latihan mengubah: Mengapa ekspansi murni oleh kehilangan massa (adiabatic puffing-up) tidak mampu menjelaskan seluruh pertumbuhan ukuran faktor 4× tanpa merusak relasi fundamental plane?</li></ul>
 <h4>Batas Cakupan</h4>
-<p>Tidak membahas koreksi bias progenitor pada pengukuran rata-rata ukuran R_e.</p>
+<p>Tidak mengulang derivasi kurva rotasi detail (Buku 32), skema unifikasi AGN (Buku 31), maupun katalog lengkap morfologi Hubble (Buku 25).</p>
 <h4>Keterkaitan</h4>
-<p>Merupakan penerapan langsung teorema virial merger minor kering (Bab 11C).</p>
-<p><strong>Sumber:</strong> van Dokkum et al. (2008), Astrophys. J. 677, L5; van der Wel et al. (2014), Astrophys. J. 788, 28.</p>
+<p>Menjadi pintu masuk menuju diagram warna–massa (Bab 2) dan model siklus barion kuantitatif (Subbab 1B–1E).</p>
+<h4>Kesalahan umum</h4>
+<p>Menganggap galaksi eliptik selalu terbentuk paling awal tanpa riwayat penggabungan atau pemadaman bintang dari sistem cakram.</p>
+<p><strong>Sumber:</strong> Mo, van den Bosch & White (2010); Somerville & Davé (2015); Madau & Dickinson (2014)</p>
 </details>
 <details>
-<summary><h3>D. Galaksi Pembentuk Bintang Raksasa Awal di z &gt; 6–10 (Era JWST)</h3></summary>
-<p><strong>Brief:</strong> Meninjau penemuan galaksi terang UV di fajar kosmik oleh James Webb Space Telescope dan tantangannya terhadap teori standar.</p>
+<summary><h3>B. Persamaan Konservasi Massa dalam Siklus Barion</h3></summary>
+<p><strong>Brief:</strong> Merumuskan neraca massa gas dan bintang sebuah galaksi sebagai sistem terbuka yang bertukar materi dengan medium sirkumgalaktik (CGM).</p>
 <h4>Tujuan</h4>
-<p>Mampu mengevaluasi implikasi efisiensi pembentukan bintang tinggi (epsilon_SF) atau IMF top-heavy pada z &gt; 8.</p>
+<p>Mampu menurunkan dan menafsirkan persamaan diferensial neraca gas dM_g/dt dan neraca bintang dM_*/dt pada model reservoir tunggal.</p>
 <h4>Poin bahasan</h4>
 <ul>
-<li>JWST mendeteksi banyak kandidat dan konfirmasi spektroskopi galaksi terang di z = 8–14 (misalnya JADES-GS-z14-0)</li>
-<li>Kelimpahan galaksi UV terang ini melampaui prediksi ekstrapolasi model pra-JWST yang mengasumsikan efisiensi tetap</li>
-<li>Penjelasan yang sedang diuji meliputi efisiensi pembentukan bintang bebas umpan balik (FFB), IMF top-heavy, ledakan SFR episodik (burstiness), serta minimnya debu</li>
+<li>Aliran masuk gas kosmik M_dot_in dari filamen dan halo gelap</li>
+<li>Konversi gas menjadi bintang baru dengan laju SFR dan fraksi pengembalian daur ulang R dari bintang bermassa tinggi</li>
+<li>Aliran keluar gas M_dot_out akibat angin supernova dan dorongan radiasi/jet AGN</li>
+<li>Kondisi tunak (equilibrium / bathtub model) ketika M_dot_in ≈ (1 - R) SFR + M_dot_out</li>
 </ul>
 <h4>Definisi &amp; notasi</h4>
-<p>Batas barion kosmik absolut: M_* &lt;= f_b * M_h (f_b ≈ 0,157); feedback-free starbursts (Dekel et al. 2023).</p>
+<p>M_g (massa gas total), M_* (massa bintang), R ≈ 0,4 (fraksi massa bintang yang dikembalikan segera ke ISM untuk IMF Chabrier), dan faktor pemuatan massa η_w = M_dot_out / SFR.</p>
 <h4>Rumus &amp; prosedur</h4>
-<ul>
-<li>Periksa apakah estimasi massa bintang galaksi z &gt; 10 masih berada di bawah batas barion maksimum f_b * M_h halo paling masif.</li>
-</ul>
+<p>dM_g/dt = M_dot_in - (1 - R) SFR - M_dot_out = M_dot_in - (1 - R + η_w) SFR; sedangkan dM_*/dt = (1 - R) SFR. Untuk keadaan kuasi-tunak (dM_g/dt ≈ 0), SFR ≈ M_dot_in / (1 - R + η_w).</p>
 <h4>Contoh &amp; latihan</h4>
-<p>Contoh: Jika suatu halo langka pada z = 10 memiliki massa M_h = 10^11 M_Sun, maka total barionnya hanya M_b = 0,157 × 10^11 = 1,57 × 10^10 M_Sun. Jika klaim awal fotometri memberikan M_* = 3 × 10^10 M_Sun, maka estimasi tersebut melanggar batas barion Lambda-CDM kecuali ada kontribusi garis emisi/IMF top-heavy atau kesalahan redshift!</p>
-<ul><li>Latihan meniru: Hitung batas atas absolut M_* (epsilon_SF = 1,0) untuk halo bermassa M_h = 5 × 10^10 M_Sun pada z = 12.</li><li>Latihan mengubah: Mengapa ledakan pembentukan bintang yang sangat berfluktuasi (bursty SFH) dapat menaikkan jumlah galaksi UV terang tanpa melanggar batas efisiensi rata-rata?</li></ul>
-<h4>Batas Cakupan</h4>
-<p>Data JWST z &gt; 12 masih berkembang cepat; kesimpulan akhir soal model FFB vs IMF belum final.</p>
-<h4>Keterkaitan</h4>
-<p>Menguji batas ekstrem efisiensi bintang (Bab 1B) dan waktu tumbuh quasar awal (Bab 9C).</p>
-<p><strong>Sumber:</strong> Dekel et al. (2023), MNRAS 523, 3201; Harikane et al. (2023), Astrophys. J. Suppl. 265, 5.</p>
-</details>
-<details>
-<summary><h3>E. Fosil Pasif Awal (Quenched Galaxies pada z = 3–5)</h3></summary>
-<p><strong>Brief:</strong> Menelaah temuan mengejutkan bahwa sejumlah galaksi sangat masif sudah berhenti membentuk bintang hanya 1–2 miliar tahun pasca-Big Bang.</p>
-<h4>Tujuan</h4>
-<p>Mampu menghitung waktu quenching yang tersedia pada z = 4 dan membandingkannya terhadap skala waktu fisika galaksi.</p>
-<h4>Poin bahasan</h4>
-<ul>
-<li>Pengamatan Keck dan JWST mengonfirmasi adanya galaksi pasif bermassa M_* ~ 10^11 M_Sun pada z = 3–5</li>
-<li>Beberapa di antaranya menunjukkan spektrum pasca-starburst tegas dengan pembentukan bintang cepat di z &gt; 6 lalu padam mendadak</li>
-<li>Hal ini menuntut efisiensi umpan balik AGN radio/quasar yang sudah aktif penuh bahkan pada usia semesta &lt; 1,5 Gyr</li>
-</ul>
-<h4>Definisi &amp; notasi</h4>
-<p>Usia alam semesta t_U(z=4) ≈ 1,5 Gyr; t_U(z=3) ≈ 2,1 Gyr; waktu pembentukan z_form.</p>
-<h4>Rumus &amp; prosedur</h4>
 <ul>
-<li>Hitung rata-rata SFR historis minimum: &lt;SFR&gt; = M_* / (t_U(z) - t_form).</li>
+<li><strong>Contoh:</strong> Jika galaksi menerima M_dot_in = 10 M_Sun/yr dengan R = 0,4 dan η_w = 1,4, maka SFR tunak adalah 10 / (1 - 0,4 + 1,4) = 5,0 M_Sun/yr, sedangkan laju pertumbuhan massa bintang neto dM_*/dt = 0,6 × 5,0 = 3,0 M_Sun/yr.</li>
+<li><em>Latihan:</em> Hitung laju aliran keluar M_dot_out bila M_dot_in = 15 M_Sun/yr, R = 0,4, η_w = 0,6, dan galaksi berada pada kondisi kuasi-tunak.</li>
 </ul>
-<h4>Contoh &amp; latihan</h4>
-<p>Contoh: Sebuah galaksi pasif di z = 4 (usia semesta 1,5 Gyr) memiliki M_* = 10^11 M_Sun dan sudah padam selama 0,3 Gyr (selesai membentuk bintang di t = 1,2 Gyr). Bila dimulai dari z = 10 (t = 0,47 Gyr), rata-rata SFR-nya harus mencapai 10^11 / 7,3×10^8 ≈ 137 M_Sun/yr secara terus-menerus!</p>
-<ul><li>Latihan meniru: Hitung &lt;SFR&gt; minimum bagi galaksi pasif bermassa 5 × 10^10 M_Sun di z = 3,5 (t_U = 1,8 Gyr) yang membentuk seluruh bintangnya dalam rentang 0,5 Gyr.</li><li>Latihan mengubah: Mengapa keberadaan galaksi pasif sangat masif pada z = 4 menjadi tantangan paling tajam bagi model simulasi kosmologis generasi lama?</li></ul>
 <h4>Batas Cakupan</h4>
-<p>Tidak membahas kontaminasi garis emisi AGN tipis terhadap estimasi sSFR rendah.</p>
+<p>Model satu-zona (one-zone bathtub) mengasumsikan pencampuran instan gas dan mengabaikan gradien radial; rincian spasiotemporal dibahas pada Bab 8 dan 13.</p>
 <h4>Keterkaitan</h4>
-<p>Menutup sejarah pengamatan kosmik sebelum masuk ke pemodelan komputasional di Bab 18.</p>
-<p><strong>Sumber:</strong> Glazebrook et al. (2017), Nature 544, 71; Carnall et al. (2023), Nature 619, 716.</p>
+<p>Memanfaatkan kerangka sistem terbuka dari Subbab 1A dan menjadi dasar analisis akresi kosmik (Bab 4) serta angin galaksi (Bab 10).</p>
+<h4>Kesalahan umum</h4>
+<p>Melupakan faktor pengembalian daur ulang R saat menghitung pertumbuhan massa bintang neto dari SFR terukur.</p>
+<p><strong>Sumber:</strong> Mo, van den Bosch & White (2010); Somerville & Davé (2015); Madau & Dickinson (2014)</p>
 </details>
-</details>
-<details>
-<summary><h2>Bab 18: Pemodelan Semi-Analitik, Simulasi Hidrodinamika, dan Sintesis Penuaan Galaksi</h2></summary>
-<p><strong>Catatan:</strong> Bab penutup menjelaskan bagaimana seluruh fisika evolusi galaksi dirakit dalam model komputasional modern (SAM, IllustrisTNG, EAGLE) dan menyintesis masalah terbuka.</p>
 <details>
-<summary><h3>A. Model Semi-Analitik (SAM) dan Pohon Merger Halo</h3></summary>
-<p><strong>Brief:</strong> Menelaah pendekatan cepat berbasis persamaan analitik diferensial di atas pohon penggabungan materi gelap (merger trees).</p>
+<summary><h3>C. Skala Waktu Fundamental dalam Evolusi Galaksi</h3></summary>
+<p><strong>Brief:</strong> Membandingkan empat skala waktu fisis kunci—dinamika, pendinginan, deplesi gas, dan waktu Hubble—untuk menentukan mekanisme pengendali utama.</p>
 <h4>Tujuan</h4>
-<p>Mampu menjelaskan kekuatan dan keterbatasan SAM dibandingkan simulasi hidrodinamika penuh.</p>
+<p>Mampu menghitung t_dyn, t_cool, t_dep, dan t_H(z), lalu mengurutkannya guna menilai rezim evolusi suatu galaksi.</p>
 <h4>Poin bahasan</h4>
 <ul>
-<li>SAM (misalnya GALFORM, L-Galaxies, Santa Cruz SAM) menanamkan persamaan pendinginan, SFR, umpan balik, dan merger di atas halo N-body murni</li>
-<li>Keunggulan utama: ribuan kali lebih hemat komputasi sehingga ideal untuk menjelajahi ruang parameter fisik dan menghasilkan katalog jutaan galaksi</li>
-<li>Keterbatasan utama: tidak menyelesaikan struktur spasial internal 3D ISM dan dinamika aliran filamen secara langsung</li>
+<li>Waktu dinamika t_dyn ~ R / v_c untuk keseimbangan gravitasi lokal</li>
+<li>Waktu pendinginan radiatif t_cool untuk gas halo panas agar dapat memadat</li>
+<li>Waktu deplesi gas t_dep = M_g / SFR untuk menghabiskan bahan bakar tanpa akresi baru</li>
+<li>Waktu Hubble t_H(z) = 1 / H(z) sebagai batas usia alam semesta pada redshift z</li>
 </ul>
 <h4>Definisi &amp; notasi</h4>
-<p>Halo merger tree; persamaan diferensial terkopel (M_hot, M_cold, M_*, M_BH, M_ejected).</p>
+<p>t_dyn (detik atau Gyr), ρ_g (rapat massa gas), k_B = 1,380649 × 10^(-23) J/K, fungsi pendinginan Λ(T, Z), dan fraksi gas f_gas = M_g / (M_g + M_*).</p>
 <h4>Rumus &amp; prosedur</h4>
-<ul>
-<li>Identifikasi komponen reservoir massa utama yang dilacak per langkah waktu dt di dalam kode SAM.</li>
-</ul>
+<p>Hitung t_dyn ≈ R / v_c (1 kpc / 200 km/s ≈ 4,89 Myr); t_cool ≈ (3/2) n k_B T / (n_H^2 Λ(T, Z)); t_dep = M_g / SFR. Bandingkan rasio t_cool / t_dyn untuk menentukan apakah pendinginan berlangsung cepat atau tertahan.</p>
 <h4>Contoh &amp; latihan</h4>
-<p>Contoh: Dengan menjalankan satu volume simulasi N-body seperti Millennium (500 Mpc/h), sebuah model SAM dapat menghasilkan sifat fotometris dan spektral lebih dari 20 juta galaksi hanya dalam beberapa jam komputasi CPU — mustahil dilakukan oleh simulasi hidrodinamika penuh pada resolusi setara.</p>
-<ul><li>Latihan meniru: Sebutkan dua pertanyaan riset di mana model SAM lebih unggul dibandingkan simulasi hidrodinamika zoom-in.</li><li>Latihan mengubah: Bagaimana metode kalibrasi parameter bebas SAM terhadap fungsi massa bintang lokal berisiko menyembunyikan degenerasi fisik antara umpan balik bintang dan AGN?</li></ul>
-<h4>Batas Cakupan</h4>
-<p>Tidak menurunkan skema integrasi numerik Runge–Kutta langkah waktu dalam kode SAM.</p>
-<h4>Keterkaitan</h4>
-<p>Menjadi perbandingan langsung terhadap simulasi hidrodinamika kosmologis (18B).</p>
-<p><strong>Sumber:</strong> Somerville & Davé (2015), Annu. Rev. Astron. Astrophys. 53, 51; Baugh (2006), Rep. Prog. Phys. 69, 3101.</p>
-</details>
-<details>
-<summary><h3>B. Simulasi Hidrodinamika Kosmologis: IllustrisTNG, EAGLE, dan SIMBA</h3></summary>
-<p><strong>Brief:</strong> Menjelaskan arsitektur simulasi modern yang memecahkan gravitasi dan dinamika gas secara simultan pada volume ratusan Mpc.</p>
-<h4>Tujuan</h4>
-<p>Mampu membandingkan pendekatan numerik, model subgrid AGN, dan keberhasilan mereproduksi bimodalitas warna pada tiga proyek besar.</p>
-<h4>Poin bahasan</h4>
-<ul>
-<li>IllustrisTNG memakai moving-mesh AREPO dengan medan magnet (MHD) dan model kinetik AGN berdenyut di atas M_BH ≈ 10^8 M_Sun</li>
-<li>EAGLE memakai formulasi SPH termodifikasi dengan umpan balik termal stokastik untuk menghindari overcooling buatan</li>
-<li>Ketiganya berhasil mereproduksi bimodalitas warna SDSS, relasi massa–ukuran, dan korelasi M_BH–sigma secara sangat memuaskan</li>
-</ul>
-<h4>Definisi &amp; notasi</h4>
-<p>Subgrid physics (proses di bawah resolusi spasial sel ~0,1–1 kpc seperti pembentukan bintang tunggal dan akresi piringan BH).</p>
-<h4>Rumus &amp; prosedur</h4>
 <ul>
-<li>Hitung resolusi spasial rata-rata delta_x = L_box / N_part^(1/3) untuk volume simulasi tertentu.</li>
+<li><strong>Contoh:</strong> Sebuah cakram galaksi berjejari R = 10 kpc dengan kecepatan rotasi v_c = 200 km/s memiliki waktu lintasan t_dyn ≈ 48,9 Myr (1 periode rotasi 2πR/v_c ≈ 307 Myr). Jika M_g = 5 × 10^9 M_Sun dan SFR = 2,5 M_Sun/yr, maka t_dep = 2,0 Gyr.</li>
+<li><em>Latihan:</em> Tentukan apakah sebuah galaksi dengan t_dep = 0,25 Gyr pada z = 0 dapat mempertahankan laju pembentukan bintangnya selama 1 Gyr tanpa aliran masuk gas eksternal.</li>
 </ul>
-<h4>Contoh &amp; latihan</h4>
-<p>Contoh: Simulasi TNG100 memiliki kotak L_box = 106,5 Mpc dengan 1.820^3 sel gas (N^(1/3) = 1.820). Spasi rata-rata antar-sel adalah ~58 kpc, tetapi di dalam inti galaksi padat mesh adaptif menyusut hingga skala softening ~0,74 kpc — tetap masih terlalu kasar untuk menyelesaikan awan molekul tunggal sehingga membutuhkan resep subgrid.</p>
-<ul><li>Latihan meniru: Hitung massa rata-rata satu elemen gas dalam TNG100 bila total massa barion kotak adalah M_b ≈ 2 × 10^15 M_Sun (1.820^3 ≈ 6,03 × 10^9 sel).</li><li>Latihan mengubah: Mengapa perbedaan kecil pada resep subgrid AGN di IllustrisTNG vs EAGLE dapat mengubah profil gas CGM tanpa merusak kecocokan fungsi massa bintang lokal?</li></ul>
 <h4>Batas Cakupan</h4>
-<p>Tidak membahas pemrograman paralel MPI/GPU untuk menjalankan kode AREPO atau GADGET.</p>
+<p>Definisi H(z) dalam model ΛCDM hanya dipakai sebagai parameter pembanding waktu kosmik; penurunan persamaan Friedmann dibahas pada rumpun Kosmologi.</p>
 <h4>Keterkaitan</h4>
-<p>Merangkum seluruh bukti komputasional dari Bab 3E, 10E, dan 13D.</p>
-<p><strong>Sumber:</strong> Nelson et al. (2018), MNRAS 475, 624; Schaye et al. (2015), MNRAS 446, 521.</p>
+<p>Prasyarat bagi analisis akresi mode dingin/panas (Bab 4) dan perbandingan galaksi normal versus starburst (Bab 7 dan 9).</p>
+<h4>Kesalahan umum</h4>
+<p>Menyamakan waktu lintasan R/v_c dengan periode orbit penuh 2πR/v_c sehingga meleset sebesar faktor 2π.</p>
+<p><strong>Sumber:</strong> Mo, van den Bosch & White (2010); Somerville & Davé (2015); Madau & Dickinson (2014)</p>
 </details>
 <details>
-<summary><h3>C. Simulasi Zoom-In Resolusi Tinggi (FIRE, Auriga, NIHAO)</h3></summary>
-<p><strong>Brief:</strong> Menelaah simulasi khusus satu halo dengan resolusi parsec untuk menyelesaikan umpan balik bintang dan aliran keluar secara eksplisit.</p>
+<summary><h3>D. Fraksi Baryon dan Efisiensi Konversi Bintang–Halo</h3></summary>
+<p><strong>Brief:</strong> Menjelaskan mengapa galaksi tidak mengubah seluruh gas kosmiknya menjadi bintang dengan menganalisis hubungan massa bintang–massa halo (SHMR).</p>
 <h4>Tujuan</h4>
-<p>Mampu membedakan tujuan ilmiah simulasi kotak besar (statistik) vs simulasi zoom-in (fisika ISM &amp; CGM terinci).</p>
+<p>Mampu menghitung efisiensi konversi barion ε_* dan mengidentifikasi massa halo puncak tempat pembentukan bintang paling efisien.</p>
 <h4>Poin bahasan</h4>
 <ul>
-<li>Simulasi zoom-in seperti FIRE-2 dan Auriga memusatkan jutaan partikel hanya pada satu galaksi dan lingkungan dekatnya</li>
-<li>Dengan resolusi massa ~10^3–10^4 M_Sun, sifat bursty pembentukan bintang, siklus galactic fountain, dan perubahan profil inti materi gelap muncul alami</li>
-<li>Namun karena ukuran sampel kecil (~10–50 galaksi), zoom-in tidak dapat menggantikan kotak besar untuk menghitung fungsi massa kosmik</li>
+<li>Fraksi barion kosmik f_b = Ω_b / Ω_m ≈ 0,157 dari Planck 2018</li>
+<li>Bentuk terbalik-U hubungan M_*/M_halo dengan puncak efisiensi di M_halo ≈ 10^12 M_Sun</li>
+<li>Supresi pada halo bermassa rendah oleh umpan balik supernova dan reionisasi UV</li>
+<li>Supresi pada halo bermassa tinggi oleh pemanasan kejut virial dan umpan balik AGN</li>
 </ul>
 <h4>Definisi &amp; notasi</h4>
-<p>Resolusi massa bintang m_b (~10^3–10^4 M_Sun); softening gravitasi epsilon (~1–40 pc).</p>
+<p>Efisiensi pembentukan bintang terintegrasi ε_* = M_* / (f_b M_halo); massa virial halo M_halo dalam satuan M_Sun.</p>
 <h4>Rumus &amp; prosedur</h4>
-<ul>
-<li>Bandingkan trade-off antara volume sampel statistik V dan resolusi spasial delta_x.</li>
-</ul>
+<p>Langkah hitung: (1) hitung anggaran barion total halo M_b = f_b M_halo; (2) ambil M_* dari fotometri atau model abundance matching; (3) tentukan ε_* = M_* / M_b; (4) bandingkan terhadap puncak ε_* ≈ 0,2–0,25 di sekitar M_halo ≈ 10^12 M_Sun.</p>
 <h4>Contoh &amp; latihan</h4>
-<p>Contoh: Satu galaksi mirip Bima Sakti bermassa M_* = 5 × 10^10 M_Sun dalam simulasi FIRE-2 (m_b = 7.100 M_Sun) diwakili oleh lebih dari 7 juta partikel bintang — memungkinkan pelacakan akurat dinamika gumpalan bintang dan gelombang kejut supernova tunggal.</p>
-<ul><li>Latihan meniru: Berapa banyak partikel bintang yang mewakili galaksi katai bermassa M_* = 10^8 M_Sun dalam simulasi beresolusi m_b = 1.000 M_Sun?</li><li>Latihan mengubah: Mengapa simulasi zoom-in galaksi katai dengan umpan balik supernova bursty dapat mengubah profil materi gelap pusat dari cusp NFW menjadi core datar?</li></ul>
-<h4>Batas Cakupan</h4>
-<p>Tidak membahas implementasi kode pendinginan fotoionisasi jaringan kimia non-ekuilibrium.</p>
-<h4>Keterkaitan</h4>
-<p>Menghubungkan mikrofisika supernova (Bab 8A) dengan morfologi galaksi (Bab 12).</p>
-<p><strong>Sumber:</strong> Hopkins et al. (2018), MNRAS 480, 800; Grand et al. (2017), MNRAS 467, 179.</p>
-</details>
-<details>
-<summary><h3>D. Forward Modeling Observasional dan Perbandingan Adil ke Data Survei</h3></summary>
-<p><strong>Brief:</strong> Menjelaskan mengapa output simulasi tidak boleh dibandingkan mentah dengan katalog pengamatan tanpa mensimulasikan transfer radiasi dan efek instrumen.</p>
-<h4>Tujuan</h4>
-<p>Mampu menyusun alur kerja forward modeling dari partikel simulasi ke citra dan spektrum sintetis.</p>
-<h4>Poin bahasan</h4>
-<ul>
-<li>Simulasi menghasilkan besaran fisis sejati (M_*, SFR, Z), sedangkan teleskop hanya menerima foton yang teredup debu dan kabur oleh PSF</li>
-<li>Kode transfer radiasi debu (SKIRT, POWDERDAY) menghitung ekstingsi dan emisi IR sintetis</li>
-<li>Penambahan derau langit, resolusi PSF, dan seleksi survei menghasilkan mock catalog yang dapat diuji adil terhadap SDSS, HST, maupun JWST</li>
-</ul>
-<h4>Definisi &amp; notasi</h4>
-<p>Sintesis populasi bintang (SPS); radiative transfer debu; Point Spread Function (PSF); mock observation.</p>
-<h4>Rumus &amp; prosedur</h4>
 <ul>
-<li>Uji apakah perubahan kecil pada kurva atenuasi debu (Calzetti vs SMC) mengubah posisi galaksi sintetis pada diagram warna–magnitudo.</li>
+<li><strong>Contoh:</strong> Untuk halo sekelas Bima Sakti dengan M_halo = 1,0 × 10^12 M_Sun dan f_b = 0,157, anggaran barionnya adalah 1,57 × 10^11 M_Sun. Bila M_* = 5,0 × 10^10 M_Sun, maka efisiensi konversi terintegrasinya ε_* ≈ 0,32 (untuk nilai observasional tipikal 20–30%).</li>
+<li><em>Latihan:</em> Sebuah halo kerdil M_halo = 10^10 M_Sun hanya membentuk M_* = 1,5 × 10^7 M_Sun. Hitung ε_* dan jelaskan dua mekanisme utama yang membatasi nilai tersebut.</li>
 </ul>
-<h4>Contoh &amp; latihan</h4>
-<p>Contoh: Sebuah galaksi simulasi bermassa M_* = 5 × 10^10 M_Sun memiliki rasio B/T massa sejati 0,35, namun setelah disimulasikan melalui transfer radiasi debu dan dilihat pada sudut miring, B/T fotometris pita r-nya terukur 0,55 karena cahaya piringan lebih banyak terserap debu daripada bulge.</p>
-<ul><li>Latihan meniru: Mengapa perbandingan langsung antara warna u-r sejati simulasi (tanpa debu) terhadap warna teramati SDSS dapat menyesatkan penilaian kinerja model quenching?</li><li>Latihan mengubah: Langkah apakah dalam forward modeling yang paling krusial untuk mencocokkan populasi galaksi merah tua di z = 3 antara simulasi dan data JWST?</li></ul>
 <h4>Batas Cakupan</h4>
-<p>Tidak membahas pemrograman ray-tracing foton di kode SKIRT.</p>
+<p>Rincian metode abundance matching statistik pada survei kosmologi besar berada di luar cakupan bab ini.</p>
 <h4>Keterkaitan</h4>
-<p>Menutup kesenjangan antara teori/simulasi dan survei observasional (Bab 1E).</p>
-<p><strong>Sumber:</strong> Camps & Baes (2015), Astron. Comput. 9, 20; Trayford et al. (2017), MNRAS 470, 771.</p>
+<p>Menghubungkan anggaran barion kosmik (Subbab 1B) dengan ambang massa kejut virial (Bab 4) serta pemanasan AGN (Bab 11).</p>
+<h4>Kesalahan umum</h4>
+<p>Menganggap ε_* = 1 pada semua massa halo sehingga gagal menjelaskan kelangkaan galaksi kerdil terang dan raksasa biru.</p>
+<p><strong>Sumber:</strong> Mo, van den Bosch & White (2010); Somerville & Davé (2015); Madau & Dickinson (2014)</p>
 </details>
 <details>
-<summary><h3>E. Sintesis Alur Waktu Hidup Galaksi: Peta Utuh dari Gas ke Penuaan</h3></summary>
-<p><strong>Brief:</strong> Menyatukan seluruh 17 bab sebelumnya ke dalam satu diagram alur nasib galaksi berdasarkan massa halo dan lingkungannya.</p>
+<summary><h3>E. Rujukan Utama dan Kerangka Diagnostik Bab-ke-Bab</h3></summary>
+<p><strong>Brief:</strong> Menyajikan peta pustaka fundamental evolusi galaksi serta strategi pembacaan besaran fisis lintas spektrum elektromagnetik.</p>
 <h4>Tujuan</h4>
-<p>Mampu menelusuri skenario evolusi lengkap bagi tiga arketipe galaksi: katai terisolasi, spiral Bima Sakti, dan eliptik raksasa klaster.</p>
+<p>Mampu mengaitkan jenis data observasi (UV, optik, inframerah, submilimeter, sinar-X) dengan proses evolusi yang ingin diukur.</p>
 <h4>Poin bahasan</h4>
 <ul>
-<li>Arketipe 1 (Katai, M_h ~ 10^10 M_Sun): akresi mode dingin, angin SN efisien (eta besar), Z rendah, tetap biru lama kecuali jatuh ke klaster (strangulation/RPS)</li>
-<li>Arketipe 2 (Spiral L*, M_h ~ 10^12 M_Sun): efisiensi bintang puncak (~20%), pertumbuhan inside-out, stabil di Main Sequence selama miliaran tahun, rentan berubah menjadi S0 bila kehilangan gas</li>
-<li>Arketipe 3 (Eliptik Klaster, M_h &gt; 10^13 M_Sun): pertumbuhan cepat di z &gt; 2 (cold streams + merger basah), kompaksi &amp; quasar quenching, dijaga pasif oleh mode radio AGN, membesar lewat merger kering</li>
+<li>Sinar-X menjejak gas panas halo dan gugus (T ~ 10^6–10^8 K); UV menjejak bintang muda O/B</li>
+<li>Inframerah jauh dan submilimeter menelusuri debu hangat dan gas molekuler CO/H_2</li>
+<li>Garis 21 cm H I menelusuri cadangan gas atomik dingin yang sering melampaui cakram bintang</li>
+<li>Literatur tonggak: Mo, van den Bosch &amp; White (2010), Madau &amp; Dickinson (2014), Peng et al. (2010), Somerville &amp; Davé (2015)</li>
 </ul>
 <h4>Definisi &amp; notasi</h4>
-<p>Empat rezim massa–lingkungan utama yang menentukan titik akhir morfologi dan warna galaksi.</p>
+<p>Pasangan indikator: L_UV dan L_IR untuk SFR total (termasuk yang tertutup debu); massa H I + H_2 untuk M_g; indeks serapan D_n(4000) dan Hδ_A untuk usia populasi bintang.</p>
 <h4>Rumus &amp; prosedur</h4>
-<ul>
-<li>Terapkan pohon keputusan (M_h, z, lingkungan, mu_merger) untuk memprediksi jalur hidup sebuah galaksi.</li>
-</ul>
+<p>Prosedur diagnostik multi-panjang gelombang: (1) periksa kontinum UV+IR agar tidak meremehkan SFR akibat ekstingsi debu; (2) gabungkan CO dan H I untuk menaksir bahan bakar total; (3) bandingkan sSFR = SFR/M_* terhadap ambang galaksi pasif.</p>
 <h4>Contoh &amp; latihan</h4>
-<p>Contoh: Sebuah galaksi bermassa M_* = 3 × 10^10 M_Sun yang terbentuk dalam halo M_h = 10^12 M_Sun di lingkungan medan sepi tetap membentuk bintang sebagai spiral biru pada z = 0, tetapi bila pada z = 0,4 ia jatuh ke inti klaster kaya (P_ram &gt; 10^-11 dyn cm^-2), gas luarnya terkelupas dan hari ini ia menjelma menjadi galaksi S0 merah.</p>
-<ul><li>Latihan meniru: Gambarkan secara singkat urutan fase evolusi paling mungkin bagi galaksi katai di dalam klaster Coma dibandingkan galaksi katai di dalam void kosmik.</li><li>Latihan mengubah: Di antara massa halo dan lingkungan, manakah yang berperan paling awal menentukan takdir akhir suatu galaksi dalam simulasi Lambda-CDM?</li></ul>
-<h4>Batas Cakupan</h4>
-<p>Sintesis skematik menyederhanakan jalur campuran dan peristiwa peremajaan berulang.</p>
-<h4>Keterkaitan</h4>
-<p>Merangkum seluruh alur buku dari Bab 1 hingga Bab 17.</p>
-<p><strong>Sumber:</strong> Somerville & Davé (2015), Annu. Rev. Astron. Astrophys. 53, 51; Mo, van den Bosch & White (2010), Galaxy Formation and Evolution.</p>
-</details>
-<details>
-<summary><h3>F. Pertanyaan Terbuka Abad Ini dalam Evolusi Galaksi</h3></summary>
-<p><strong>Brief:</strong> Memetakan enam teka-teki astrofisika terdepan yang menjadi fokus riset teleskop masa depan (JWST, ELT, Euclid, Roman, SKA).</p>
-<h4>Tujuan</h4>
-<p>Mampu merumuskan bagaimana instrumen dekade mendatang akan menguji ketidakpastian terbesar dalam model evolusi galaksi.</p>
-<h4>Poin bahasan</h4>
 <ul>
-<li>Kopling mikrofisika umpan balik AGN: bagaimana jet dan angin secara tepat menyalurkan energi ke seluruh skala halo?</li>
-<li>Batas efisiensi bintang di fajar kosmik (z &gt; 10): apakah benar terjadi rezim starburst bebas umpan balik atau perubahan IMF?</li>
-<li>Peran fisik medan magnet dan sinar kosmik dalam menggerakkan angin galaksi dan mengatur efisiensi bintang</li>
-<li>Asal usul benih lubang hitam supermasif yang sudah melampaui 10^9 M_Sun pada z &gt; 7</li>
-<li>Pengukuran langsung gas atomik H I di luar z = 0,5 melalui teleskop radio SKA untuk melengkapi peta siklus barion</li>
-<li>Pencocokan detail arkeologi bintang Bima Sakti dengan statistik galaksi eksternal untuk menjembatani astrofisika lokal dan kosmologis</li>
+<li><strong>Contoh:</strong> Sebuah galaksi starburst berdebu memiliki L_UV tampak kecil, tetapi L_IR = 1 × 10^12 L_Sun (ULIRG). Jika hanya mengandalkan UV tanpa koreksi debu, SFR akan terukur jauh lebih rendah daripada laju aslinya (~100–170 M_Sun/yr dari kalibrasi IR).</li>
+<li><em>Latihan:</em> Tentukan dua pita panjang gelombang yang wajib digabungkan untuk membedakan galaksi tua yang benar-benar pasif dari galaksi aktif pembentuk bintang yang tertutup debu tebal.</li>
 </ul>
-<h4>Definisi &amp; notasi</h4>
-<p>Observatorium generasi berikutnya: JWST (IR dekat–tengah), Euclid/Roman (survei lebar), ELT/TMT/GMT (spektroskopi 30 m), SKA (radio 21 cm).</p>
-<h4>Rumus &amp; prosedur</h4>
-<ul>
-<li>Petakan setiap pertanyaan terbuka ke panjang gelombang dan resolusi observatorium yang paling tepat mengujinya.</li>
-</ul>
-<h4>Contoh &amp; latihan</h4>
-<p>Contoh: Untuk menyelesaikan teka-teki apakah aliran dingin filamen menembus halo panas di z = 2–3, spektrograf medan integral (IFU) sangat peka seperti VLT/MUSE dan JWST/NIRSpec dipadukan dengan pemetaan gas H I/CO oleh SKA dan ALMA untuk mengukur kinematika sekaligus metalicity filamen secara langsung.</p>
-<ul><li>Latihan meniru: Pilih satu pertanyaan terbuka di atas dan sebutkan dua besaran observasional kunci yang harus diukur untuk membedakan dua hipotesis bersaing.</li><li>Latihan mengubah: Mengapa sinergi multi-panjang gelombang (sinar-X hingga radio 21 cm) mutlak diperlukan untuk menyelesaikan siklus barion galaksi secara utuh?</li></ul>
 <h4>Batas Cakupan</h4>
-<p>Tidak mengulas jadwal teknis konstruksi atau anggaran observatorium.</p>
+<p>Kalibrasi instrumen teleskop radio, optik, dan inframerah secara teknis diserahkan ke buku astronomi observasional.</p>
 <h4>Keterkaitan</h4>
-<p>Menutup Buku 27 dan membuka jembatan menuju Buku 28 (Medium Antarbintang: Debu, Gas, dan Nebula).</p>
-<p><strong>Sumber:</strong> Tumlinson et al. (2017), Annu. Rev. Astron. Astrophys. 55, 389; Naab & Ostriker (2017), Annu. Rev. Astron. Astrophys. 55, 59.</p>
+<p>Melengkapi Bab 1 dan menjadi kompas pemilihan bukti observasional pada Bab 2, 3, 7, 16, dan 17.</p>
+<p><strong>Sumber:</strong> Mo, van den Bosch & White (2010); Somerville & Davé (2015); Madau & Dickinson (2014)</p>
 </details>
 </details>
 
-<h2>Daftar Pustaka Kunci</h2>
+<details>
+<summary><h2>Bab 2: Diagram Warna–Massa, Bimodalitas, dan Lembah Hijau</h2></summary>
+<p><strong>Catatan:</strong> Bab ini membedah distribusi empiris populasi galaksi pada ruang warna–magnitudo dan warna–massa sebagai bukti langsung adanya pemisahan antara galaksi muda pembentuk bintang dan galaksi tua yang telah padam.</p>
+<details>
+<summary><h3>A. Awan Biru dan Deret Merah pada Survei SDSS</h3></summary>
+<p><strong>Brief:</strong> Menguraikan struktur bimodal warna optik galaksi yang terungkap secara statistik oleh survei berskala besar seperti SDSS (Bell et al. 2004; Baldry et al. 2004).</p>
+<h4>Tujuan</h4>
+<p>Mampu menafsirkan distribusi bimodal indeks warna (u - r) atau (g - r) sebagai fungsi magnitudo mutlak M_r atau massa bintang M_*.</p>
+<h4>Poin bahasan</h4>
 <ul>
-<li>Abadi et al. (1999), MNRAS 308, 947.</li>
-<li>Aragón-Calvo et al. (2010), MNRAS 408, 2163.</li>
-<li>Baldry et al. (2004), Astrophys. J. 600, 681</li>
-<li>Baldry et al. (2006), MNRAS 373, 469.</li>
-<li>Baldry et al. (2012), MNRAS 421, 621.</li>
-<li>Barnes & Hernquist (1992), Annu. Rev. Astron. Astrophys. 30, 705.</li>
-<li>Barnes & Hernquist (1996), Astrophys. J. 471, 115</li>
-<li>Barnes (1992), Astrophys. J. 393, 484.</li>
-<li>Baugh (2006), Rep. Prog. Phys. 69, 3101.</li>
-<li>Bedregal et al. (2006), MNRAS 373, 1125.</li>
-<li>Behroozi et al. (2013), Astrophys. J. 770, 57</li>
-<li>Bigiel et al. (2008), Astron. J. 136, 2846.</li>
-<li>Binney & Tremaine (2008), Galactic Dynamics, edisi ke-2.</li>
-<li>Bondi (1952), MNRAS 112, 195</li>
-<li>Bouché et al. (2010), Astrophys. J. 718, 1001</li>
-<li>Bullock & Boylan-Kolchin (2017), Annu. Rev. Astron. Astrophys. 55, 343.</li>
-<li>Bullock et al. (2001), Astrophys. J. 555, 240</li>
-<li>Butcher & Oemler (1984), Astrophys. J. 285, 426</li>
-<li>Camps & Baes (2015), Astron. Comput. 9, 20</li>
-<li>Cappellari (2016), Annu. Rev. Astron. Astrophys. 54, 597.</li>
-<li>Carnall et al. (2023), Nature 619, 716.</li>
-<li>Casey et al. (2014), Phys. Rep. 541, 45.</li>
-<li>Chandrasekhar (1943), Astrophys. J. 97, 255</li>
-<li>Cheung et al. (2012), Astrophys. J. 760, 131</li>
-<li>Chiappini et al. (2001), Astrophys. J. 554, 1044</li>
-<li>Cicone et al. (2014), Astron. Astrophys. 562, A21</li>
-<li>Conroy (2013), Annu. Rev. Astron. Astrophys. 51, 393.</li>
-<li>Cowie et al. (1996), Astron. J. 112, 839</li>
-<li>Croton et al. (2006), MNRAS 365, 11</li>
-<li>Curti et al. (2020), MNRAS 491, 944.</li>
-<li>Daddi et al. (2010), Astrophys. J. 714, L118</li>
-<li>De Lucia & Blaizot (2007), MNRAS 375, 2</li>
-<li>De Lucia et al. (2006), MNRAS 366, 499.</li>
-<li>Dekel & Birnboim (2006), MNRAS 368, 2–20.</li>
-<li>Dekel et al. (2009), Nature 457, 451–454</li>
-<li>Dekel et al. (2023), MNRAS 523, 3201</li>
-<li>Dressler & Gunn (1983), Astrophys. J. 270, 7</li>
-<li>Dressler (1980), Astrophys. J. 236, 351</li>
-<li>Dressler et al. (1997), Astrophys. J. 490, 577</li>
-<li>Dressler et al. (1997), Astrophys. J. 490, 577.</li>
-<li>Elbaz et al. (2007), Astron. Astrophys. 468, 33</li>
-<li>Elbaz et al. (2011), Astron. Astrophys. 533, A119.</li>
-<li>Emsellem et al. (2011), MNRAS 414, 888</li>
-<li>Fabian (2012), Annu. Rev. Astron. Astrophys. 50, 455.</li>
-<li>Fakhouri et al. (2010), MNRAS 406, 2267.</li>
-<li>Fall & Efstathiou (1980), MNRAS 193, 189.</li>
-<li>Fall (1983), IAU Symp. 100, 391</li>
-<li>Fang et al. (2013), Astrophys. J. 776, 63.</li>
-<li>Ferrarese & Merritt (2000), Astrophys. J. 539, L9</li>
-<li>Fillingham et al. (2015), MNRAS 454, 2039.</li>
-<li>Fisher & Drory (2008), Astron. J. 136, 773.</li>
-<li>Gao & Solomon (2004), Astrophys. J. 606, 271.</li>
-<li>Gaspari et al. (2013), MNRAS 432, 3401.</li>
-<li>Glazebrook et al. (2017), Nature 544, 71</li>
-<li>Grand et al. (2017), MNRAS 467, 179.</li>
-<li>Gunn & Gott (1972), Astrophys. J. 176, 1</li>
-<li>Harikane et al. (2023), Astrophys. J. Suppl. 265, 5.</li>
-<li>Harrison (2017), Nat. Astron. 1, 0165.</li>
-<li>Heckman et al. (2000), Astrophys. J. Suppl. 129, 493</li>
-<li>Hopkins et al. (2006), Astrophys. J. Suppl. 163, 1–49</li>
-<li>Hopkins et al. (2006), Astrophys. J. Suppl. 163, 1–49.</li>
-<li>Hopkins et al. (2009), Astrophys. J. 691, 1424.</li>
-<li>Hopkins et al. (2014), MNRAS 445, 581</li>
-<li>Hopkins et al. (2018), MNRAS 480, 800</li>
-<li>Inayoshi et al. (2020), Annu. Rev. Astron. Astrophys. 58, 27.</li>
-<li>Kaviraj et al. (2007), Astrophys. J. Suppl. 173, 619</li>
-<li>Kennicutt & Evans (2012), Annu. Rev. Astron. Astrophys. 50, 531</li>
-<li>Kennicutt (1989), Astrophys. J. 344, 685</li>
-<li>Kennicutt (1998), Astrophys. J. 498, 541</li>
-<li>Kereš et al. (2005), MNRAS 363, 2–28</li>
-<li>Kereš et al. (2009), MNRAS 395, 160–179.</li>
-<li>Kewley et al. (2010), Astrophys. J. 721, L48.</li>
-<li>Kim & Ostriker (2015), Astrophys. J. 802, 99</li>
-<li>King (2003), Astrophys. J. 596, L27.</li>
-<li>Kormendy & Ho (2013), Annu. Rev. Astron. Astrophys. 51, 511.</li>
-<li>Kormendy & Kennicutt (2004), Annu. Rev. Astron. Astrophys. 42, 603</li>
-<li>Kormendy & Kennicutt (2004), Annu. Rev. Astron. Astrophys. 42, 603.</li>
-<li>Kreckel et al. (2012), Astron. J. 144, 16</li>
-<li>Krumholz & McKee (2005), Astrophys. J. 630, 250</li>
-<li>Krumholz et al. (2014), Phys. Rep. 539, 49.</li>
-<li>Larson, Tinsley & Caldwell (1980), Astrophys. J. 237, 692</li>
-<li>Lee et al. (2015), Astrophys. J. 801, 80.</li>
-<li>Lilly et al. (2013), Astrophys. J. 772, 119.</li>
-<li>Lotz et al. (2011), Astrophys. J. 742, 103</li>
-<li>Lynden-Bell (1967), MNRAS 136, 101</li>
-<li>Madau & Dickinson (2014), Annu. Rev. Astron. Astrophys. 52, 415–486.</li>
-<li>Mannucci et al. (2010), MNRAS 408, 2115</li>
-<li>Marconi et al. (2004), MNRAS 351, 169.</li>
-<li>Martig et al. (2009), Astrophys. J. 707, 250.</li>
-<li>Matteucci (2012), Chemical Evolution of Galaxies.</li>
-<li>Mihos & Hernquist (1996), Astrophys. J. 464, 641.</li>
-<li>Mihos et al. (2017), Astrophys. J. 834, 16.</li>
-<li>Mo, Mao & White (1998), MNRAS 295, 319–336</li>
-<li>Mo, van den Bosch & White (2010), Galaxy Formation and Evolution</li>
-<li>Mo, van den Bosch & White (2010), Galaxy Formation and Evolution, Cambridge University Press.</li>
-<li>Mo, van den Bosch & White (2010), Galaxy Formation and Evolution.</li>
-<li>Moore et al. (1996), Nature 379, 613</li>
-<li>Moore et al. (1998), Astrophys. J. 495, 139.</li>
-<li>Moster et al. (2013), MNRAS 428, 3121.</li>
-<li>Murphy et al. (2011), Astrophys. J. 737, 67.</li>
-<li>Murray et al. (2005), Astrophys. J. 618, 569</li>
-<li>Murray et al. (2005), Astrophys. J. 618, 569.</li>
-<li>Muñoz-Mateos et al. (2007), Astrophys. J. 658, 1006.</li>
-<li>Naab & Ostriker (2017), Annu. Rev. Astron. Astrophys. 55, 59.</li>
-<li>Naab et al. (2009), Astrophys. J. 699, L178</li>
-<li>Navarro, Frenk & White (1997), Astrophys. J. 490, 493.</li>
-<li>Nelson et al. (2013), MNRAS 429, 3353–3370</li>
-<li>Nelson et al. (2018), MNRAS 475, 624</li>
-<li>Nelson et al. (2018), MNRAS 475, 624.</li>
-<li>Noeske et al. (2007), Astrophys. J. 660, L43</li>
-<li>Okamoto et al. (2008), MNRAS 390, 920</li>
-<li>Oppenheimer & Davé (2006), MNRAS 373, 1265.</li>
-<li>Overzier (2016), Astron. Astrophys. Rev. 24, 14.</li>
-<li>Pagel (2009), Nucleosynthesis and Chemical Evolution of Galaxies</li>
-<li>Peebles (1969), Astrophys. J. 155, 393.</li>
-<li>Peng et al. (2010), Astrophys. J. 721, 193</li>
-<li>Peng et al. (2010), Astrophys. J. 721, 193.</li>
-<li>Peng et al. (2015), Nature 521, 192.</li>
-<li>Postman & Geller (1984), Astrophys. J. 281, 95.</li>
-<li>Quintero et al. (2004), Astrophys. J. 602, 190.</li>
-<li>Rees & Ostriker (1977), MNRAS 179, 541.</li>
-<li>Rodighiero et al. (2011), Astrophys. J. 739, L40</li>
-<li>Romanowsky & Fall (2012), Astrophys. J. Suppl. 203, 17.</li>
-<li>Salpeter (1964), Astrophys. J. 140, 796</li>
-<li>Sanders & Mirabel (1996), Annu. Rev. Astron. Astrophys. 34, 749</li>
-<li>Schawinski et al. (2014), MNRAS 440, 889</li>
-<li>Schawinski et al. (2014), MNRAS 440, 889.</li>
-<li>Schaye et al. (2015), MNRAS 446, 521.</li>
-<li>Silk & Rees (1998), Astron. Astrophys. 331, L1</li>
-<li>Silk (2013), Astrophys. J. 772, 112</li>
-<li>Smethurst et al. (2015), MNRAS 450, 435.</li>
-<li>Soltan (1982), MNRAS 200, 115</li>
-<li>Somerville & Davé (2015), Annu. Rev. Astron. Astrophys. 53, 51</li>
-<li>Speagle et al. (2014), Astrophys. J. Suppl. 214, 15</li>
-<li>Speagle et al. (2014), Astrophys. J. Suppl. 214, 15.</li>
-<li>Springel, Di Matteo & Hernquist (2005), MNRAS 361, 776.</li>
-<li>Springel, Di Matteo & Hernquist (2005), MNRAS 361, 776–794</li>
-<li>Sutherland & Dopita (1993), Astrophys. J. Suppl. 88, 253</li>
-<li>Sánchez et al. (2014), Astron. Astrophys. 563, A49</li>
-<li>Tacchella et al. (2016), MNRAS 457, 2790</li>
-<li>Tacconi et al. (2018), Astrophys. J. 853, 179</li>
-<li>Tacconi et al. (2020), Annu. Rev. Astron. Astrophys. 58, 157.</li>
-<li>Thomas et al. (2005), Astrophys. J. 621, 673</li>
-<li>Thomas et al. (2010), MNRAS 404, 1775.</li>
-<li>Thompson et al. (2005), Astrophys. J. 630, 167</li>
-<li>Tinsley (1980), Fundam. Cosmic Phys. 5, 287.</li>
-<li>Toomre & Toomre (1972), Astrophys. J. 178, 623–666</li>
-<li>Toomre (1964), Astrophys. J. 139, 1217</li>
-<li>Trayford et al. (2017), MNRAS 470, 771.</li>
-<li>Tremonti et al. (2004), Astrophys. J. 613, 898</li>
-<li>Tumlinson et al. (2017), Annu. Rev. Astron. Astrophys. 55, 389</li>
-<li>Tumlinson et al. (2017), Annu. Rev. Astron. Astrophys. 55, 389.</li>
-<li>Veilleux et al. (2005), Annu. Rev. Astron. Astrophys. 43, 769.</li>
-<li>Wetzel et al. (2013), MNRAS 432, 336</li>
-<li>Wetzel et al. (2013), MNRAS 432, 336.</li>
-<li>Whitaker et al. (2012), Astrophys. J. 754, L29.</li>
-<li>Whitaker et al. (2015), Astrophys. J. 811, L12</li>
-<li>White & Frenk (1991), Astrophys. J. 379, 52</li>
-<li>White & Rees (1978), MNRAS 183, 341</li>
-<li>White & Rees (1978), MNRAS 183, 341.</li>
-<li>Zabludoff & Mulchaey (1998), Astrophys. J. 496, 39</li>
-<li>van Dokkum et al. (2008), Astrophys. J. 677, L5</li>
-<li>van Dokkum et al. (2010), Astrophys. J. 709, 1018</li>
-<li>van der Wel et al. (2014), Astrophys. J. 788, 28.</li>
+<li>Awan biru (blue cloud): galaksi kaya gas, didominasi bintang muda panas O/B/A</li>
+<li>Deret merah (red sequence): galaksi miskin gas, didominasi raksasa merah tua K/M</li>
+<li>Hubungan kemiringan deret merah akibat efek massa–metalisitas, bukan semata usia</li>
+<li>Pergeseran fraksi deret merah dari massa rendah ke massa tinggi (M_* &gt; 10^10,5 M_Sun)</li>
 </ul>
+<h4>Definisi &amp; notasi</h4>
+<p>Indeks warna optik (u - r) = m_u - m_r = M_u - M_r (dalam sistem magnitudo AB); pembagian empiris lokal sering berada di sekitar (u - r) ≈ 2,22 pada M_r ≈ -20.</p>
+<h4>Rumus &amp; prosedur</h4>
+<p>Langkah pemilahan bimodalitas: (1) koreksi warna terhadap ekstingsi Galaksi dan K-correction; (2) plot (u - r) terhadap log10(M_*/M_Sun); (3) cocokkan distribusi warna per bin massa dengan dua fungsi Gaussian untuk mengukur puncak biru, puncak merah, dan rasio fraksi populasi.</p>
+<h4>Contoh &amp; latihan</h4>
+<ul>
+<li><strong>Contoh:</strong> Dua galaksi dengan M_* = 10^10 M_Sun memiliki (u - r) = 1,45 dan (u - r) = 2,55. Galaksi pertama berada pada awan biru (perbandingan fluks f_r/f_u = 10^(0,4 × 1,45) ≈ 3,8), sedangkan galaksi kedua berada pada deret merah (f_r/f_u = 10^(0,4 × 2,55) ≈ 10,5).</li>
+<li><em>Latihan:</em> Hitung rasio fluks optik merah terhadap ultraviolet-biru (f_r/f_u) untuk sebuah galaksi transisi tepat di batas (u - r) = 2,22.</li>
+</ul>
+<h4>Batas Cakupan</h4>
+<p>Pemilihan filter fotometri spesifik survei JWST atau LSST serta rincian K-correction spektral ditangani di Bab 16 dan 17.</p>
+<h4>Keterkaitan</h4>
+<p>Menerjemahkan konsep keadaan galaksi dari Bab 1 ke dalam peta populasi observasional yang digunakan Bab 3 dan 15.</p>
+<h4>Kesalahan umum</h4>
+<p>Menyimpulkan bahwa semua galaksi merah pasti tua secara usia padahal sebagian adalah spiral berdebu miring (edge-on).</p>
+<p><strong>Sumber:</strong> Bell et al. (2004); Baldry et al. (2004); Schawinski et al. (2014)</p>
+</details>
+<details>
+<summary><h3>B. Lembah Hijau sebagai Zona Transisi Populasi</h3></summary>
+<p><strong>Brief:</strong> Menganalisis kelangkaan relatif galaksi di lembah hijau (green valley) dan implikasinya terhadap kecepatan transisi evolusi.</p>
+<h4>Tujuan</h4>
+<p>Mampu menghubungkan kerapatan bilangan relatif populasi lembah hijau terhadap skala waktu pemadaman bintang τ_Q.</p>
+<h4>Poin bahasan</h4>
+<ul>
+<li>Definisi lembah hijau di antara awan biru dan deret merah pada diagram NUV - r versus M_*</li>
+<li>Mengapa NUV - r memisahkan populasi lebih tajam dibandingkan u - r optik</li>
+<li>Paradoks kelangkaan: sedikitnya galaksi di lembah hijau mengisyaratkan transisi relatif cepat (&lt; 1 Gyr) atau berjalur jamak</li>
+<li>Temuan Galaxy Zoo (Schawinski et al. 2014): dua jalur transisi berbeda antara galaksi cakram dan tipe awal</li>
+</ul>
+<h4>Definisi &amp; notasi</h4>
+<p>τ_GV (skala waktu lintasan lembah hijau), f_GV (fraksi galaksi di lembah hijau), dan indeks warna NUV - r (GALEX NUV ~ 227 nm dan SDSS r ~ 623 nm).</p>
+<h4>Rumus &amp; prosedur</h4>
+<p>Estimasi waktu lintasan sederhana: jika fluks populasi melintas pada laju konstan selama rentang kosmik Δt, maka τ_GV ≈ f_GV × Δt_evol. Periksa apakah τ_GV konsisten dengan waktu peluruhan eksponensial SFR(t) ∝ exp(-t/τ_Q).</p>
+<h4>Contoh &amp; latihan</h4>
+<ul>
+<li><strong>Contoh:</strong> Jika ~15% galaksi bermassa menengah teramati di lembah hijau dan masa evolusi utama berlangsung ~5 Gyr, estimasi kasar skala waktu melintasi lembah hijau adalah τ_GV ≈ 0,15 × 5 Gyr = 0,75 Gyr (konsisten dengan jalur cepat tipe awal ~0,25–1 Gyr).</li>
+<li><em>Latihan:</em> Bandingkan implikasi fisis bila populasi lembah hijau didominasi oleh eliptik (τ_Q pendek ~0,25 Gyr) dibandingkan spiral (τ_Q panjang ~2–3 Gyr).</li>
+</ul>
+<h4>Batas Cakupan</h4>
+<p>Tidak membedah mekanisme fisis pemadam spesifik (AGN, ram-pressure, atau strangulation) karena diuraikan lengkap pada Bab 11 dan 14.</p>
+<h4>Keterkaitan</h4>
+<p>Menghubungkan bimodalitas warna (Subbab 2A) dengan laju quenching kuantitatif pada Bab 15.</p>
+<h4>Kesalahan umum</h4>
+<p>Mengasumsikan lembah hijau adalah jalur satu arah tunggal bagi seluruh galaksi tanpa kemungkinan rejuvenation (peremajaan gas).</p>
+<p><strong>Sumber:</strong> Bell et al. (2004); Baldry et al. (2004); Schawinski et al. (2014)</p>
+</details>
+<details>
+<summary><h3>C. Degenerasi Usia–Metalisitas–Debu pada Diagram Warna</h3></summary>
+<p><strong>Brief:</strong> Mengidentifikasi jebakan interpretasi ketika warna merah dapat dihasilkan oleh populasi tua, metalisitas tinggi, atau penyerapan debu.</p>
+<h4>Tujuan</h4>
+<p>Mampu membedakan efek ekstingsi debu dari penuaan intrinsik menggunakan diagram warna–warna seperti UVJ.</p>
+<h4>Poin bahasan</h4>
+<ul>
+<li>Efek debu: hukum pelemahan Calzetti memiringkan vektor kemerahan di ruang warna</li>
+<li>Efek usia–metalisitas (Worthey 3/2 rule): Δ log t ≈ -(3/2) Δ log Z untuk warna identik</li>
+<li>Diagram dua-warna (U - V) vs (V - J) yang memisahkan galaksi tua pasif dari galaksi aktif berdebu</li>
+<li>Penggunaan indeks garis serapan spektroskopi (Hβ, Mgb, Fe5270) untuk memutus degenerasi</li>
+</ul>
+<h4>Definisi &amp; notasi</h4>
+<p>A_V (ekstingsi visual dalam magnitudo), E(B - V) = A_V / R_V (R_V ≈ 3,1 untuk Milky Way difus atau 4,05 untuk starburst Calzetti), dan rasio indeks U - V serta V - J (sistem Vega/AB konsisten).</p>
+<h4>Rumus &amp; prosedur</h4>
+<p>Prosedur pemisahan UVJ: (1) plot (U - V) pada sumbu tegak dan (V - J) pada sumbu datar; (2) tarik batas diagonal selektivitas pasif; (3) periksa apakah galaksi berada di sudut kiri-atas (pasif tua) atau bergeser paralel vektor debu ke kanan-atas (aktif berdebu).</p>
+<h4>Contoh &amp; latihan</h4>
+<ul>
+<li><strong>Contoh:</strong> Sebuah galaksi dengan kemerahan debu A_V = 1,5 mag mengalami perubahan warna E(B - V) = 1,5 / 3,1 ≈ 0,48 mag. Pada diagram UVJ, vektor debu menggeser posisinya secara diagonal ke kanan-atas sehingga tetap terpisah dari kluster galaksi pasif tua.</li>
+<li><em>Latihan:</em> Berdasarkan aturan 3/2 Worthey, jika sebuah populasi bintang memiliki warna optik sama dengan populasi acuan tetapi metalisitasnya naik 0,2 dex (Δ log Z = +0,2), berapa besar penurunan log usia (Δ log t) yang mengompensasinya?</li>
+</ul>
+<h4>Batas Cakupan</h4>
+<p>Rincian fisika hamburan dan penyerapan butir debu antarbintang dibahas pada Buku 28 (Medium Antarbintang).</p>
+<h4>Keterkaitan</h4>
+<p>Menyiapkan metode pemilahan populasi galaksi bebas bias untuk perhitungan riwayat pembentukan bintang kosmik (Bab 3) dan galaksi pasif JWST (Bab 17).</p>
+<h4>Kesalahan umum</h4>
+<p>Menggunakan satu indeks warna optik tunggal (mis. B - V atau u - r) untuk mengklasifikasikan sampel galaksi berdebu pada z &gt; 1.</p>
+<p><strong>Sumber:</strong> Bell et al. (2004); Baldry et al. (2004); Schawinski et al. (2014)</p>
+</details>
+<details>
+<summary><h3>D. Evolusi Fungsi Massa Bintang (SMF) dan Parameter Schechter</h3></summary>
+<p><strong>Brief:</strong> Menjelaskan bentuk fungsi massa bintang galaksi dan bagaimana populasi biru versus merah berevolusi berbeda dari z ~ 3 ke z = 0.</p>
+<h4>Tujuan</h4>
+<p>Mampu mengevaluasi fungsi Schechter dan membandingkan pertumbuhan kepadatan bilangan galaksi pasif terhadap galaksi aktif.</p>
+<h4>Poin bahasan</h4>
+<ul>
+<li>Parameterisasi Schechter: φ(M_*) dengan kerapatan normalisasi φ*, massa karakteristik M*, dan kemiringan ujung redup α</li>
+<li>Konstansi relatif bentuk SMF galaksi aktif pembentuk bintang sepanjang z ~ 0–2</li>
+<li>Pertumbuhan dramatis SMF galaksi pasif merah di sekitar M* seiring menurunnya z</li>
+<li>Pengukuran massa bintang dari fitting SED dan pengaruh ketidakpastian IMF</li>
+</ul>
+<h4>Definisi &amp; notasi</h4>
+<p>Φ(log M) d(log M) = ln(10) φ* × 10^((log M - log M*)(α + 1)) × exp(-10^(log M - log M*)) d(log M); tipikal lokal M* ≈ 10^10,7–10^10,9 M_Sun.</p>
+<h4>Rumus &amp; prosedur</h4>
+<p>Langkah analisis SMF: (1) bagi sampel berdasarkan batas massa kelengkapan survei; (2) pisahkan aktif vs pasif melalui UVJ; (3) cocokkan kurva Schechter tunggal (aktif) atau ganda (total/pasif); (4) integrasikan M_* × Φ untuk memperoleh rapat massa bintang kosmik ρ_*.</p>
+<h4>Contoh &amp; latihan</h4>
+<ul>
+<li><strong>Contoh:</strong> Pada M_* = M* (titik tekuk Schechter), rasio kepadatan bilangan terhadap normalisasi Φ(M*)/[ln(10) φ*] = e^(-1) ≈ 0,368. Pada M_* = 3 M*, faktor eksponensial menekan populasi drastis menjadi e^(-3) ≈ 0,0498 (sebelum faktor pangkat).</li>
+<li><em>Latihan:</em> Bandingkan penurunan eksponensial exp(-M/M*) pada M = 0,1 M*, M = M*, dan M = 5 M* untuk menjelaskan mengapa galaksi super-masif sangat jarang.</li>
+</ul>
+<h4>Batas Cakupan</h4>
+<p>Tidak menurunkan fungsi massa halo Press–Schechter dari teori fluktuasi kerapatan primordial (cakupan Kosmologi).</p>
+<h4>Keterkaitan</h4>
+<p>Menjadi jembatan kuantitatif menuju model quenching separable Peng et al. (2010) pada Bab 15.</p>
+<h4>Kesalahan umum</h4>
+<p>Mencampuradukkan massa bintang yang diturunkan dari IMF Salpeter dan IMF Chabrier tanpa faktor koreksi (~0,24 dex atau faktor ~1,7).</p>
+<p><strong>Sumber:</strong> Bell et al. (2004); Baldry et al. (2004); Schawinski et al. (2014)</p>
+</details>
+<details>
+<summary><h3>E. Hubungan Morfologi–Warna dan Galaksi Spiral Merah</h3></summary>
+<p><strong>Brief:</strong> Menganalisis mengapa tidak seluruh galaksi berwarna merah berbentuk eliptik serta mengkaji populasi spiral merah dan eliptik biru.</p>
+<h4>Tujuan</h4>
+<p>Mampu membedakan perubahan warna (pemadaman bintang) dari perubahan morfologi (transformasi struktural cakram ke sferoid).</p>
+<h4>Poin bahasan</h4>
+<ul>
+<li>Korelasi kuat tetapi tidak identik antara indeks Sérsic n, rasio B/T, dan warna global</li>
+<li>Galaksi spiral merah: memiliki lengan spiral utuh tetapi laju pembentukan bintang rendah (mis. quenching lambat/strangulation)</li>
+<li>Galaksi eliptik biru: kemungkinan mengalami peremajaan gas melalui akresi atau merger minor</li>
+<li>Konsekuensi terhadap hipotesis urutan waktu quenching dan transformasi bentuk</li>
+</ul>
+<h4>Definisi &amp; notasi</h4>
+<p>Indeks Sérsic n (n ≈ 1 cakram eksponensial; n ≈ 4 profil de Vaucouleurs eliptik), rasio massa tonjolan terhadap total B/T = M_bulge / M_*.</p>
+<h4>Rumus &amp; prosedur</h4>
+<p>Uji kontingensi dua-sumbu: buat matriks 2×2 antara morfologi (n &lt; 2,5 vs n ≥ 2,5) dan aktivitas bintang (aktif vs pasif) untuk mengukur proporsi objek anomali (spiral merah dan eliptik biru) dalam suatu survei.</p>
+<h4>Contoh &amp; latihan</h4>
+<ul>
+<li><strong>Contoh:</strong> Sebuah galaksi dengan indeks Sérsic n = 1,4 dan warna (u - r) = 2,5 tanpa bukti kemiringan tepi kuat (b/a > 0,6) diklasifikasikan sebagai kandidat spiral merah yang mengalami pemadaman bintang sebelum sempat mengubah bentuk cakramnya.</li>
+<li><em>Latihan:</em> Susun dua skenario fisis berbeda yang dapat menjelaskan keberadaan sebuah galaksi eliptik biru (n = 3,8, sSFR = 10^(-9,5) yr^(-1)).</li>
+</ul>
+<h4>Batas Cakupan</h4>
+<p>Katalog morfologi visual terinci dan klasifikasi sub-tipe spiral (Sa–Sd) merujuk ke Buku 25.</p>
+<h4>Keterkaitan</h4>
+<p>Menyiapkan pembahasan keterkaitan antara quenching dan morfologi pada Bab 12 (merger) dan Bab 15 (quenching ganda).</p>
+<h4>Kesalahan umum</h4>
+<p>Menganggap warna merah dan morfologi eliptik selalu terjadi secara serentak akibat satu peristiwa tunggal.</p>
+<p><strong>Sumber:</strong> Bell et al. (2004); Baldry et al. (2004); Schawinski et al. (2014)</p>
+</details>
+</details>
+
+<details>
+<summary><h2>Bab 3: Riwayat Pembentukan Bintang Kosmik dan Downsizing</h2></summary>
+<p><strong>Catatan:</strong> Bab ini menelusuri bagaimana produksi bintang di alam semesta secara keseluruhan naik menuju puncaknya pada redshift z ≈ 2 lalu merosot tajam hingga kini, serta membedah fenomena downsizing yang tampak berlawanan dengan pertumbuhan hierarkis halo gelap.</p>
+<details>
+<summary><h3>A. Kurva Madau–Dickinson dan Puncak Cosmic Noon</h3></summary>
+<p><strong>Brief:</strong> Menganalisis bentuk kerapatan laju pembentukan bintang kosmik ψ(z) dari survei multi-panjang gelombang (Madau &amp; Dickinson 2014).</p>
+<h4>Tujuan</h4>
+<p>Mampu menghitung nilai ψ(z) dari parameterisasi analitik Madau–Dickinson dan menafsirkan penurunan satu orde magnitudo dari z ≈ 1,9 ke z = 0.</p>
+<h4>Poin bahasan</h4>
+<ul>
+<li>Definisi rapat laju pembentukan bintang komoving ψ(z) dalam M_Sun yr^(-1) Mpc^(-3)</li>
+<li>Puncak aktivitas kosmik (cosmic noon) sekitar z ≈ 1,9 (~3,5 Gyr setelah Big Bang)</li>
+<li>Penurunan tajam ψ(z) sebesar faktor ~10 dari z ≈ 1,9 menuju zaman sekarang (z = 0)</li>
+<li>Penyebab gabungan: penurunan laju akresi gas kosmik, pemanasan halo, dan quenching</li>
+</ul>
+<h4>Definisi &amp; notasi</h4>
+<p>ψ(z) = 0,015 × [(1 + z)^2,7] / [1 + ((1 + z)/2,9)^5,6] M_Sun yr^(-1) Mpc^(-3) (Madau &amp; Dickinson 2014, untuk IMF Salpeter; kalikan ~0,63 untuk Chabrier).</p>
+<h4>Rumus &amp; prosedur</h4>
+<p>Langkah evaluasi: (1) substitusi redshift z ke dalam persamaan Madau–Dickinson; (2) perhatikan suku pembilang (1+z)^2,7 yang mendominasi pada z rendah dan suku penyebut yang menekan ψ(z) pada z tinggi; (3) konversi ke IMF target bila dibandingkan dengan data SMF.</p>
+<h4>Contoh &amp; latihan</h4>
+<ul>
+<li><strong>Contoh:</strong> Pada z = 0, ψ(0) = 0,015 / [1 + (1/2,9)^5,6] ≈ 0,015 M_Sun yr^(-1) Mpc^(-3). Pada z = 1,9 (1+z = 2,9), ψ(1,9) = 0,015 × (2,9)^2,7 / (1 + 1^5,6) = 0,015 × 17,74 / 2 ≈ 0,133 M_Sun yr^(-1) Mpc^(-3)—sekitar 8,9 kali lebih tinggi daripada saat ini.</li>
+<li><em>Latihan:</em> Hitung nilai ψ(z) pada z = 4 menggunakan rumus Madau–Dickinson dan bandingkan dengan puncaknya pada z = 1,9.</li>
+</ul>
+<h4>Batas Cakupan</h4>
+<p>Rincian reionisasi hidrogen intergalaktik pada z &gt; 6 serta parameter kosmologi H_0, Ω_m berada di cakupan Kosmologi.</p>
+<h4>Keterkaitan</h4>
+<p>Mengaitkan populasi lokal (Bab 2) dengan sejarah global pembentukan bintang sebagai latar Bab 4 dan 17.</p>
+<h4>Kesalahan umum</h4>
+<p>Membandingkan kurva ψ(z) berbasis IMF Salpeter secara langsung dengan kerapatan massa bintang SMF berbasis IMF Chabrier tanpa faktor konversi.</p>
+<p><strong>Sumber:</strong> Madau & Dickinson (2014); Cowie et al. (1996); Tacconi et al. (2020)</p>
+</details>
+<details>
+<summary><h3>B. Integral Riwayat Kosmik dan Rekonsiliasi Massa Bintang</h3></summary>
+<p><strong>Brief:</strong> Menguji konsistensi antara integral waktu ψ(z) dan rapat massa bintang komoving ρ_*(z) yang terukur langsung dari survei fotometri.</p>
+<h4>Tujuan</h4>
+<p>Mampu menghitung ρ_*(z) dari integral ψ(t) dengan memperhitungkan fraksi pengembalian daur ulang R.</p>
+<h4>Poin bahasan</h4>
+<ul>
+<li>Hubungan integral: ρ_*(t) = (1 - R) ∫ ψ(t') dt' dari pembentukan awal hingga t</li>
+<li>Separuh total massa bintang alam semesta lokal telah terbentuk sebelum z ≈ 1,3</li>
+<li>Konversi dari redshift z ke waktu kosmik t melalui dt/dz = -1 / [(1 + z) H(z)]</li>
+<li>Diskrepansi historis ~0,2–0,3 dex antara integral ψ(z) dan ρ_*(z) serta peran ketidakpastian IMF/debu</li>
+</ul>
+<h4>Definisi &amp; notasi</h4>
+<p>ρ_*(z) dalam M_Sun Mpc^(-3); fraksi daur ulang R ≈ 0,27 (Salpeter) atau R ≈ 0,41 (Chabrier).</p>
+<h4>Rumus &amp; prosedur</h4>
+<p>Prosedur rekonsiliasi: (1) samakan asumsi IMF pada kedua besaran; (2) integrasikan (1 - R) ψ(z) |dt/dz| dz menggunakan aturan numerik Simpson/trapesium; (3) bandingkan hasil dengan SMF terintegrasi pada redshift yang sama.</p>
+<h4>Contoh &amp; latihan</h4>
+<ul>
+<li><strong>Contoh:</strong> Jika rapat pembentukan bintang rata-rata selama selang waktu Δt = 4 Gyr (sekitar cosmic noon) adalah ψ_avg = 0,08 M_Sun yr^(-1) Mpc^(-3) dengan R = 0,27, maka massa bintang neto yang bertambah adalah 0,73 × 0,08 × 4 × 10^9 ≈ 2,34 × 10^8 M_Sun Mpc^(-3).</li>
+<li><em>Latihan:</em> Jelaskan bagaimana keberadaan galaksi berdebu tersembunyi (submillimeter galaxies) pada z > 2 memengaruhi kecocokan antara integral ψ(z) dan ρ_*(z).</li>
+</ul>
+<h4>Batas Cakupan</h4>
+<p>Tidak menurunkan persamaan integral umur alam semesta secara analitik lengkap dalam ruang metrik FLRW.</p>
+<h4>Keterkaitan</h4>
+<p>Menyambung Bab 3A dengan verifikasi massa bintang total populasi tua pada Bab 16 dan 17.</p>
+<h4>Kesalahan umum</h4>
+<p>Mengabaikan fraksi pengembalian massa bintang R saat membandingkan integral SFRD terhadap rapat massa bintang teramati.</p>
+<p><strong>Sumber:</strong> Madau & Dickinson (2014); Cowie et al. (1996); Tacconi et al. (2020)</p>
+</details>
+<details>
+<summary><h3>C. Fenomena Downsizing dan Paradoks Hierarkis</h3></summary>
+<p><strong>Brief:</strong> Menjelaskan pengamatan Cowie et al. (1996) bahwa galaksi paling masif justru membentuk mayoritas bintangnya lebih awal daripada galaksi bermassa rendah.</p>
+<h4>Tujuan</h4>
+<p>Mampu membedakan pertumbuhan massa halo gelap (bottom-up) dari waktu pembentukan bintang (top-down/downsizing).</p>
+<h4>Poin bahasan</h4>
+<ul>
+<li>Definisi downsizing arkeologis (usia bintang) dan downsizing laju pembentukan bintang (sSFR)</li>
+<li>Pertumbuhan halo gelap dalam ΛCDM tetap berlangsung hierarkis (kecil bergabung membentuk besar)</li>
+<li>Mengapa bintang galaksi masif dapat lahir lebih cepat di proto-klaster yang padat lalu padam lebih dini</li>
+<li>Peran waktu pendinginan, akresi dingin awal, dan quenching berbasis massa/AGN</li>
+</ul>
+<h4>Definisi &amp; notasi</h4>
+<p>Waktu pembentukan rata-rata bintang t_form dan durasi pembentukan bintang Δt_SF sebagai fungsi log10(M_*/M_Sun).</p>
+<h4>Rumus &amp; prosedur</h4>
+<p>Langkah perbandingan: (1) bandingkan kurva pertumbuhan halo M_halo(z) dengan sejarah pembentukan bintang SFH(z) untuk galaksi M_* = 10^11 M_Sun vs 10^9 M_Sun; (2) periksa perbedaan antara waktu perakitan massa (assembly time) dan waktu lahir bintang (formation time).</p>
+<h4>Contoh &amp; latihan</h4>
+<ul>
+<li><strong>Contoh:</strong> Sebuah galaksi eliptik masif 10^11 M_Sun bisa memiliki rata-rata usia bintang ~10 Gyr (terbentuk di z ≈ 2), tetapi mengalami penggabungan kering (dry merger) dengan beberapa satelit tua pada z < 1 sehingga perakitan massa akhirnya tetap hierarkis.</li>
+<li><em>Latihan:</em> Berikan satu argumen fisis mengapa galaksi bermassa 10^9 M_Sun di lingkungan medan (field) masih aktif membentuk bintang pada z = 0.</li>
+</ul>
+<h4>Batas Cakupan</h4>
+<p>Rincian simulasi N-body pembentukan struktur skala besar dan halo gelap dibahas pada Buku 30.</p>
+<h4>Keterkaitan</h4>
+<p>Menjadi landasan konseptual untuk Bab 4 (akresi awal), Bab 11 (AGN quenching), dan Bab 17 (galaksi pasif JWST).</p>
+<h4>Kesalahan umum</h4>
+<p>Menyimpulkan bahwa downsizing membantah teori gravitasi hierarkis ΛCDM padahal keduanya merujuk pada besaran yang berbeda (bintang vs halo).</p>
+<p><strong>Sumber:</strong> Madau & Dickinson (2014); Cowie et al. (1996); Tacconi et al. (2020)</p>
+</details>
+<details>
+<summary><h3>D. Evolusi Kepadatan Gas Molekuler dan Atomik Kosmik</h3></summary>
+<p><strong>Brief:</strong> Menghubungkan penurunan ψ(z) sejak cosmic noon dengan evolusi cadangan bahan bakar gas molekuler (H_2) dan atomik (H I).</p>
+<h4>Tujuan</h4>
+<p>Mampu menafsirkan perbandingan antara kurva evolusi ρ_H2(z), ρ_HI(z), dan ψ(z) terhadap redshift.</p>
+<h4>Poin bahasan</h4>
+<ul>
+<li>ρ_H2(z) memuncak di sekitar z ≈ 1,5–2 dan turun tajam ~5–10× menuju z = 0, sejajar dengan ψ(z)</li>
+<li>ρ_HI(z) berubah jauh lebih lambat (hanya faktor ~2 sejak z ≈ 3)</li>
+<li>Peran gas atomik sebagai penyangga antara inflow halo dan pembentuk awan molekuler</li>
+<li>Survei ALMA (ASPECS, PHIBSS) untuk menelusuri emisi CO di redshift tinggi</li>
+</ul>
+<h4>Definisi &amp; notasi</h4>
+<p>Fraksi gas molekuler f_H2 = M_H2 / (M_H2 + M_*) dan rapat gas komoving ρ_H2(z) dalam M_Sun Mpc^(-3).</p>
+<h4>Rumus &amp; prosedur</h4>
+<p>Prosedur analisis: (1) hitung perbandingan rasio ρ_H2(z) / ρ_H2(0) terhadap ψ(z) / ψ(0); (2) estimasi waktu deplesi molekuler global t_dep,H2(z) = ρ_H2(z) / ψ(z); (3) periksa apakah penurunan SFR lebih didorong oleh hilangnya bahan bakar gas atau turunnya efisiensi.</p>
+<h4>Contoh &amp; latihan</h4>
+<ul>
+<li><strong>Contoh:</strong> Apabila ρ_H2 turun faktor 6 sejak z = 2 ke z = 0 sementara ψ(z) turun faktor 9, maka waktu deplesi molekuler rata-rata hanya sedikit berubah (sekitar faktor 1,5 lebih singkat di z = 2), menandakan kelangkaan gas molekuler adalah pendorong utama redupnya cosmic noon.</li>
+<li><em>Latihan:</em> Mengapa ketidakpastian faktor konversi α_CO pada metalisitas rendah menjadi sumber galat utama pengukuran ρ_H2(z)?</li>
+</ul>
+<h4>Batas Cakupan</h4>
+<p>Fisika transisi rotasi CO dan kimia permukaan debu untuk pembentukan H_2 dibahas mendalam di Buku 28.</p>
+<h4>Keterkaitan</h4>
+<p>Menghubungkan riwayat kosmik (Subbab 3A) dengan hukum pembentukan bintang berbasis gas molekuler (Bab 6).</p>
+<h4>Kesalahan umum</h4>
+<p>Menyamakan penurunan laju pembentukan bintang semata-mata dengan habisnya gas H I padahal reservoir H I tetap besar hingga kini.</p>
+<p><strong>Sumber:</strong> Madau & Dickinson (2014); Cowie et al. (1996); Tacconi et al. (2020)</p>
+</details>
+<details>
+<summary><h3>E. Rekonstruksi Sejarah Pembentukan Bintang (SFH) Model Parametrik</h3></summary>
+<p><strong>Brief:</strong> Memperkenalkan bentuk matematis SFH sederhana yang sering dipakai untuk memodelkan evolusi galaksi dari masa muda hingga penuaan.</p>
+<h4>Tujuan</h4>
+<p>Mampu menghitung parameter bentuk dan waktu paruh SFH untuk model eksponensial menurun maupun delayed-tau.</p>
+<h4>Poin bahasan</h4>
+<ul>
+<li>Model konstanta (boxcar) untuk starburst singkat</li>
+<li>Model τ eksponensial menurun: SFR(t) ∝ exp(-t/τ)</li>
+<li>Model delayed-tau: SFR(t) ∝ t × exp(-t/τ) yang menangkap fase naik awal sebelum meluruh</li>
+<li>Kelebihan dan keterbatasan model non-parametrik berbasis bin waktu dalam pemodelan modern</li>
+</ul>
+<h4>Definisi &amp; notasi</h4>
+<p>τ (skala waktu peluruhan dalam Gyr), t_peak (waktu puncak SFR), dan f_m (fraksi massa bintang yang terbentuk sebelum waktu tertentu).</p>
+<h4>Rumus &amp; prosedur</h4>
+<p>Untuk model delayed-tau SFR(t) = A t exp(-t/τ): turunan d(SFR)/dt = 0 menghasilkan puncak pada t_peak = τ. Integral total massa bintang tanpa daur ulang adalah ∫_0^∞ A t exp(-t/τ) dt = A τ^2.</p>
+<h4>Contoh &amp; latihan</h4>
+<ul>
+<li><strong>Contoh:</strong> Pada model delayed-tau dengan τ = 1,5 Gyr, SFR mencapai maksimum saat usia galaksi t = 1,5 Gyr. Pada t = 6 Gyr (4τ), SFR turun menjadi (6/1,5) × e^(-3) ≈ 0,199 kali nilai puncaknya.</li>
+<li><em>Latihan:</em> Tentukan perbandingan SFR(t = 5 Gyr) terhadap SFR(t = 0) pada model eksponensial murni dengan τ = 1 Gyr dan τ = 5 Gyr.</li>
+</ul>
+<h4>Batas Cakupan</h4>
+<p>Rincian algoritma MCMC dan estimasi posterior fitting SED multiband dibahas pada Bab 16.</p>
+<h4>Keterkaitan</h4>
+<p>Menjadi jembatan pemodelan antara riwayat kosmik (Bab 3) dan analisis spektral penuaan populasi bintang (Bab 16).</p>
+<h4>Kesalahan umum</h4>
+<p>Memakai model eksponensial menurun murni (puncak selalu di t = 0) untuk galaksi z &gt; 3 yang masih berada di fase pertumbuhan awal.</p>
+<p><strong>Sumber:</strong> Madau & Dickinson (2014); Cowie et al. (1996); Tacconi et al. (2020)</p>
+</details>
+</details>
+
+<details>
+<summary><h2>Bab 4: Akresi Gas Kosmik: Mode Dingin versus Mode Panas</h2></summary>
+<p><strong>Catatan:</strong> Bab ini menjelaskan bagaimana galaksi memperoleh bahan bakar gas dari jaring kosmos melalui dua rezim termal yang dikendalikan oleh massa halo gelap dan efisiensi pendinginan radiatif.</p>
+<details>
+<summary><h3>A. Pembentukan Kejut Virial dan Temperatur Virial Halo</h3></summary>
+<p><strong>Brief:</strong> Menurunkan skala temperatur virial dan kondisi pembentukan kejut akresi stabil ketika gas kosmik jatuh ke dalam sumur potensial halo.</p>
+<h4>Tujuan</h4>
+<p>Mampu menghitung temperatur virial T_vir dan kecepatan virial V_vir sebuah halo gelap.</p>
+<h4>Poin bahasan</h4>
+<ul>
+<li>Gas antargalaksi yang jatuh mengalami percepatan gravitasi menuju jari-jari virial R_vir</li>
+<li>Keseimbangan hidrostatik memanaskan gas ke temperatur virial T_vir</li>
+<li>Kriteria Birnboim &amp; Dekel (2003): kejut stabil terbentuk bila t_cool &gt; t_dyn di sekitar jari-jari virial</li>
+<li>Kejut tidak stabil bila gas segera mendingin secara radiatif sehingga gagal mempertahankan dukungan tekanan</li>
+</ul>
+<h4>Definisi &amp; notasi</h4>
+<p>V_vir = sqrt(G M_vir / R_vir); T_vir = (μ m_p V_vir^2) / (2 k_B), dengan μ ≈ 0,59 untuk gas terionisasi penuh, m_p = 1,6726 × 10^(-27) kg, k_B = 1,3806 × 10^(-23) J/K.</p>
+<h4>Rumus &amp; prosedur</h4>
+<p>Langkah hitung: (1) hitung V_vir dalam km/s; (2) substitusikan ke T_vir ≈ 35,9 × (V_vir / 1 km/s)^2 K untuk μ = 0,59; (3) klasifikasikan apakah T_vir berada dekat puncak pendinginan radiatif (~10^5 K) atau di rezim bremsstrahlung (&gt;10^7 K).</p>
+<h4>Contoh &amp; latihan</h4>
+<ul>
+<li><strong>Contoh:</strong> Untuk halo seukuran Bima Sakti dengan V_vir = 160 km/s, temperatur virialnya T_vir ≈ 35,9 × (160)^2 ≈ 9,2 × 10^5 K (~10^6 K). Halo gugus dengan V_vir = 1000 km/s memiliki T_vir ≈ 3,6 × 10^7 K (memancar kuat di sinar-X).</li>
+<li><em>Latihan:</em> Hitung T_vir bagi halo galaksi kerdil dengan V_vir = 40 km/s dan tentukan apakah kejut virial stabil mungkin terbentuk.</li>
+</ul>
+<h4>Batas Cakupan</h4>
+<p>Rincian struktur profil kerapatan gelap NFW secara penuh tidak diturunkan ulang; gunakan definisi M_vir dan R_vir standar.</p>
+<h4>Keterkaitan</h4>
+<p>Menghubungkan anggaran barion halo (Bab 1D) dengan pemisahan rezim akresi dingin versus panas (Subbab 4B–4C).</p>
+<h4>Kesalahan umum</h4>
+<p>Menggunakan μ = 1,0 (atom netral) pada gas halo panas yang sudah terionisasi penuh sehingga T_vir meleset sekitar faktor 1,7.</p>
+<p><strong>Sumber:</strong> Birnboim & Dekel (2003); Kereš et al. (2005); Dekel & Birnboim (2006); Dekel et al. (2009)</p>
+</details>
+<details>
+<summary><h3>B. Ambang Massa Halo Kritis M_shock ≈ 10^12 M_Sun</h3></summary>
+<p><strong>Brief:</strong> Menganalisis asal-usul fisis massa ambang di sekitar 10^11,5–10^12 M_Sun yang memisahkan halo dingin dan halo panas (Kereš et al. 2005; Dekel &amp; Birnboim 2006).</p>
+<h4>Tujuan</h4>
+<p>Mampu membandingkan t_cool dan t_dyn terhadap massa halo serta menjelaskan pengaruh metalisitas gas terhadap nilai M_shock.</p>
+<h4>Poin bahasan</h4>
+<ul>
+<li>Di bawah M_shock, pendinginan garis ion logam/He membuat t_cool &lt; t_dyn</li>
+<li>Di atas M_shock, pendinginan melambat (dominan bremsstrahlung T &gt; 10^6,5 K) sehingga t_cool &gt; t_dyn</li>
+<li>Ketergantungan M_shock pada metalisitas Z: gas lebih kaya logam memiliki M_shock lebih tinggi karena pendinginan lebih efisien</li>
+<li>Kesesuaian ambang M_shock dengan lokasi puncak efisiensi pembentukan bintang SHMR</li>
+</ul>
+<h4>Definisi &amp; notasi</h4>
+<p>M_shock ≈ 10^11,5–10^12 M_Sun (bergantung Z dan profil halo); rasiopendinginan R_c = t_cool(r_s) / t_dyn(r_s).</p>
+<h4>Rumus &amp; prosedur</h4>
+<p>Uji stabilitas: (1) hitung n_H dan Λ(T_vir, Z) pada 0,1 R_vir–R_vir; (2) evaluasi t_cool/t_dyn; (3) jika t_cool/t_dyn &lt; 1, nyatakan sebagai mode dingin tanpa kejut stabil; jika &gt; 1, kejut panas berkembang.</p>
+<h4>Contoh &amp; latihan</h4>
+<ul>
+<li><strong>Contoh:</strong> Untuk halo bermassa M_vir = 10^11 M_Sun (Z = 0,1 Z_Sun), t_cool biasanya beberapa kali lebih singkat daripada t_dyn sehingga gas langsung mengalir menuju cakram. Sebaliknya, pada M_vir = 10^13 M_Sun, t_cool melampaui beberapa Gyr sehingga terbentuk halo korona panas stabil.</li>
+<li><em>Latihan:</em> Jika metalisitas gas di sekitar R_vir meningkat dari Z = 0,01 Z_Sun menjadi Z = 0,3 Z_Sun, ke arah mana nilai M_shock bergeser? Jelaskan alasannya.</li>
+</ul>
+<h4>Batas Cakupan</h4>
+<p>Transisi mikrofisika tiap garis ionisasi logam (C IV, O VI, Fe XVII) dibahas pada fisika astro-plasma, bukan bab ini.</p>
+<h4>Keterkaitan</h4>
+<p>Menjelaskan secara fisis puncak efisiensi SHMR (Bab 1D) dan menjadi prasyarat bagi pemanasan radio-mode AGN (Bab 11).</p>
+<h4>Kesalahan umum</h4>
+<p>Menganggap ambang M_shock adalah garis pisah absolut yang seragam di semua redshift dan semua metalisitas.</p>
+<p><strong>Sumber:</strong> Birnboim & Dekel (2003); Kereš et al. (2005); Dekel & Birnboim (2006); Dekel et al. (2009)</p>
+</details>
+<details>
+<summary><h3>C. Aliran Dingin Filamen (Cold Streams) pada z ≥ 2</h3></summary>
+<p><strong>Brief:</strong> Membahas bagaimana filamen tipis berdensitas tinggi mampu menembus halo panas masif pada alam semesta awal (Dekel et al. 2009).</p>
+<h4>Tujuan</h4>
+<p>Mampu menjelaskan mengapa galaksi masif di z ≈ 2 tetap membentuk bintang puluhan–ratusan M_Sun/yr meski berada di halo &gt; 10^12 M_Sun.</p>
+<h4>Poin bahasan</h4>
+<ul>
+<li>Struktur jaring kosmos pada z ≥ 2 menghasilkan filamen akresi lebih sempit dan rapat dibanding R_vir</li>
+<li>Gas di dalam filamen dingin (T ~ 10^4–10^5 K) menembus kejut panas virial tanpa terpanaskan</li>
+<li>Kontribusi aliran halus (~2/3) dibandingkan penggabungan gumpalan/merger (~1/3) dalam pasokan massa</li>
+<li>Peran aliran dingin dalam memicu cakram bergumpal (clumpy disks) dan pembentukan tonjolan awal</li>
+</ul>
+<h4>Definisi &amp; notasi</h4>
+<p>Laju akresi halo kasar Dekel et al. (2009): M_dot_halo ≈ 6,6 × (M_vir / 10^12 M_Sun)^1,15 × (1 + z)^2,25 M_Sun/yr; laju akresi barion M_dot_b = f_b M_dot_halo.</p>
+<h4>Rumus &amp; prosedur</h4>
+<p>Langkah hitung: (1) hitung M_dot_halo pada M_vir dan z tertentu; (2) kalikan dengan f_b ≈ 0,157–0,165 untuk mendapatkan M_dot_b; (3) bandingkan terhadap SFR teramati untuk memeriksa apakah aliran dingin mencukupi pasokan bahan bakar.</p>
+<h4>Contoh &amp; latihan</h4>
+<ul>
+<li><strong>Contoh:</strong> Untuk halo M_vir = 10^12 M_Sun pada z = 2,5 (1 + z = 3,5), M_dot_halo ≈ 6,6 × (3,5)^2,25 ≈ 110,6 M_Sun/yr. Dengan f_b = 0,165, laju akresi barionnya mencapai ~18,2 M_Sun/yr—cukup untuk menopang pembentukan bintang intensif tanpa memerlukan merger besar.</li>
+<li><em>Latihan:</em> Hitung laju akresi barion bagi halo M_vir = 10^12 M_Sun pada z = 0 menggunakan aproksimasi yang sama dan bandingkan besarnya dengan z = 2,5.</li>
+</ul>
+<h4>Batas Cakupan</h4>
+<p>Stabilitas hidrodinamik Kelvin–Helmholtz resolusi tinggi pada antarmuka filamen–korona hanya dirangkum efek globalnya.</p>
+<h4>Keterkaitan</h4>
+<p>Menjelaskan secara langsung mengapa puncak cosmic noon berada di z ≈ 2 (Bab 3A) dan menyiapkan konteks cakram awal pada Bab 5.</p>
+<h4>Kesalahan umum</h4>
+<p>Menyamakan seluruh pembentukan bintang tinggi pada z ≈ 2 dengan peristiwa merger mayor.</p>
+<p><strong>Sumber:</strong> Birnboim & Dekel (2003); Kereš et al. (2005); Dekel & Birnboim (2006); Dekel et al. (2009)</p>
+</details>
+<details>
+<summary><h3>D. Pendinginan Aliran Panas (Hot Mode) dan Cooling Flow Problem</h3></summary>
+<p><strong>Brief:</strong> Menguraikan akresi gas pada halo masif z rendah serta menjelaskan mengapa laju pendinginan teoretis jauh melampaui SFR teramati di pusat gugus.</p>
+<h4>Tujuan</h4>
+<p>Mampu membedakan profil pendinginan dari halo panas dengan ketidakseimbangan pengamatan yang memicu kebutuhan umpan balik pemanas.</p>
+<h4>Poin bahasan</h4>
+<ul>
+<li>Sifat gas korona panas: T &gt; 10^6,5 K, kerapatan tinggi di pusat sehingga t_cool &lt; t_H</li>
+<li>Model cooling flow klasik memprediksi deposisi gas dingin ratusan–ribuan M_Sun/yr pada BCG</li>
+<li>Pengamatan sinar-X Chandra dan XMM-Newton menunjukkan absennya garis gas dingin &lt; 1 keV dalam jumlah masif</li>
+<li>Pemecahan utama: pemanasan berulang oleh jet mode radio AGN (Bab 11) menjaga kuasi-keseimbangan termal</li>
+</ul>
+<h4>Definisi &amp; notasi</h4>
+<p>L_cool ≈ M_dot_cool × (5 k_B T) / (2 μ m_p) sebagai perkiraan hubungan luminositas sinar-X pendinginan dengan laju deposisi massa.</p>
+<h4>Rumus &amp; prosedur</h4>
+<p>Langkah hitung: (1) taksir M_dot_cool dari luminositas sinar-X inti gugus; (2) bandingkan dengan SFR terukur di galaksi pusat; (3) nyatakan ketimpangan sebagai bukti kebutuhan sumber pemanas penyeimbang.</p>
+<h4>Contoh &amp; latihan</h4>
+<ul>
+<li><strong>Contoh:</strong> Apabila inti gugus memancarkan L_X = 10^44 erg/s (10^37 W) dari gas T = 3 × 10^7 K (k_B T ≈ 2,6 keV), model pendinginan murni menuntut M_dot_cool puluhan hingga ratusan M_Sun/yr, sedangkan SFR teramati sering < 10 M_Sun/yr.</li>
+<li><em>Latihan:</em> Jelaskan dua petunjuk observasional bahwa gas panas inti gugus sedang dipanaskan kembali secara berkala.</li>
+</ul>
+<h4>Batas Cakupan</h4>
+<p>Rincian fisika spektrum emisi bremsstrahlung dan struktur filamen gugus berskala Mpc berada pada Buku 30.</p>
+<h4>Keterkaitan</h4>
+<p>Menjadi alasan empiris utama bagi keberadaan umpan balik AGN mode radio yang dibahas terperinci pada Bab 11.</p>
+<h4>Kesalahan umum</h4>
+<p>Menganggap seluruh ketimpangan cooling flow hanya dapat dijelaskan oleh kesalahan kalibrasi instrumen sinar-X.</p>
+<p><strong>Sumber:</strong> Birnboim & Dekel (2003); Kereš et al. (2005); Dekel & Birnboim (2006); Dekel et al. (2009)</p>
+</details>
+<details>
+<summary><h3>E. Transisi Mode Dingin ke Mode Panas terhadap Waktu</h3></summary>
+<p><strong>Brief:</strong> Menjelaskan dampak pergeseran halo galaksi dari bawah ke atas M_shock terhadap sejarah pembentukan bintang dan pasokan gas.</p>
+<h4>Tujuan</h4>
+<p>Mampu menelusuri lintasan evolusi sebuah halo saat M_vir melintasi ambang kritis sepanjang z = 4 hingga z = 0.</p>
+<h4>Poin bahasan</h4>
+<ul>
+<li>Halo bermassa awal 10^11 M_Sun di z = 3 berada pada rezim dingin penuh</li>
+<li>Saat M_vir melewati ~10^12 M_Sun di z ≈ 1–2, kejut virial mulai mematikan pasokan gas dingin langsung</li>
+<li>Pengaruh perbedaan metode numerik (SPH vs moving-mesh AREPO) pada peluruhan filamen dingin</li>
+<li>Kaitan antara pembentukan atmosfer panas dan efektifnya umpan balik radio AGN</li>
+</ul>
+<h4>Definisi &amp; notasi</h4>
+<p>Trajektori massa halo rata-rata M_vir(z); rasio fraksi akresi dingin f_cold = M_dot_cold / M_dot_tot.</p>
+<h4>Rumus &amp; prosedur</h4>
+<p>Prosedur telusur: (1) tentukan M_vir pada z = 0; (2) lacak sejarah pertumbuhan massa balik ke z = 4; (3) identifikasi redshift z_shock saat M_vir(z) menembus ~10^12 M_Sun; (4) bandingkan z_shock dengan waktu quenching.</p>
+<h4>Contoh &amp; latihan</h4>
+<ul>
+<li><strong>Contoh:</strong> Sebuah galaksi dengan M_vir(z=0) = 10^13 M_Sun kemungkinan telah melampaui 10^12 M_Sun sejak z ≈ 2,5, sementara halo kerdil M_vir(z=0) = 10^11 M_Sun belum pernah mengalami kejut virial stabil hingga saat ini.</li>
+<li><em>Latihan:</em> Mengapa kode hidrodinamika AREPO (Nelson et al. 2013) umumnya menghasilkan porsi gas dingin lebih rendah pada halo masif dibandingkan kode SPH klasik?</li>
+</ul>
+<h4>Batas Cakupan</h4>
+<p>Pembahasan detail numerik algoritma CFD moving-mesh maupun SPH berada pada bidang astrofisika komputasi.</p>
+<h4>Keterkaitan</h4>
+<p>Menghubungkan Bab 4A–4D menjadi satu alur evolusi termal yang mengantar menuju Bab 5 dan Bab 15.</p>
+<h4>Kesalahan umum</h4>
+<p>Mengabaikan perbedaan resolusi dan skema hidrodinamika saat membandingkan hasil simulasi akresi gas antar-penelitian.</p>
+<p><strong>Sumber:</strong> Birnboim & Dekel (2003); Kereš et al. (2005); Dekel & Birnboim (2006); Dekel et al. (2009)</p>
+</details>
+<details>
+<summary><h3>F. Transfer Momentum Sudut dan Pembentukan Cakram Awal</h3></summary>
+<p><strong>Brief:</strong> Menjelaskan bagaimana gas yang terakresi membawa momentum sudut spesifik j sehingga membentuk cakram berotasi, bukan langsung runtuh ke pusat.</p>
+<h4>Tujuan</h4>
+<p>Mampu menghitung jari-jari skala cakram eksponensial R_d dari parameter spin halo λ dan jari-jari virial R_vir.</p>
+<h4>Poin bahasan</h4>
+<ul>
+<li>Torsi pasang surut kosmik memberi halo gelap parameter spin λ tanpa dimensi (median λ ≈ 0,035–0,05)</li>
+<li>Hipotesis Mo, Mao &amp; White (1998): konservasi momentum sudut spesifik gas selama keruntuhan membentuk cakram eksponensial</li>
+<li>Hubungan linear antara jari-jari skala cakram R_d ≈ (λ / sqrt(2)) R_vir (untuk halo isothermal sederhana)</li>
+<li>Ketidaksesuaian (angular momentum catastrophe) dalam simulasi lama tanpa umpan balik bintang</li>
+</ul>
+<h4>Definisi &amp; notasi</h4>
+<p>Parameter spin λ = J |E|^(1/2) / (G M_vir^(5/2)); jari-jari skala cakram R_d dalam kpc.</p>
+<h4>Rumus &amp; prosedur</h4>
+<p>Langkah hitung: (1) pastikan R_vir dalam kpc dan parameter spin λ tanpa dimensi; (2) hitung estimasi kasar R_d ≈ (λ / sqrt(2)) R_vir; (3) periksa apakah nilai tersebut sesuai rentang observasi cakram spiral (2–6 kpc).</p>
+<h4>Contoh &amp; latihan</h4>
+<ul>
+<li><strong>Contoh:</strong> Untuk halo Bima Sakti dengan R_vir = 200 kpc dan λ = 0,035, estimasi sederhana jari-jari skala cakram adalah R_d ≈ (0,035 / 1,414) × 200 ≈ 4,95 kpc (dalam orde ukuran R_d Bima Sakti ~2,5–3,5 kpc setelah koreksi konsentrasi halo dan perpindahan momentum sudut).</li>
+<li><em>Latihan:</em> Jika dua halo bermassa identik memiliki λ = 0,02 dan λ = 0,06, bandingkan kerapatan permukaan gas rata-rata Σ_g cakram yang terbentuk pada keduanya.</li>
+</ul>
+<h4>Batas Cakupan</h4>
+<p>Derivasi penuh faktor koreksi profil NFW f_c(c) dan kontraksi adiabatik halo tidak diturunkan secara rinci.</p>
+<h4>Keterkaitan</h4>
+<p>Menghubungkan pasokan gas (Bab 4) dengan kondisi kerapatan permukaan cakram untuk stabilitas Toomre pada Bab 5.</p>
+<h4>Kesalahan umum</h4>
+<p>Menganggap seluruh gas yang masuk dari filamen kehilangan momentum sudut seketika saat mencapai cakram.</p>
+<p><strong>Sumber:</strong> Birnboim & Dekel (2003); Kereš et al. (2005); Dekel & Birnboim (2006); Dekel et al. (2009)</p>
+</details>
+</details>
+
+<details>
+<summary><h2>Bab 5: Ketidakstabilan Cakram, Parameter Toomre, dan Runtuh Gas</h2></summary>
+<p><strong>Catatan:</strong> Bab ini membedah mekanisme fisis bagaimana gas yang sudah terkumpul dalam cakram mengalami keruntuhan gravitasi lokal guna melahirkan awan molekuler raksasa dan pembentukan bintang.</p>
+<details>
+<summary><h3>A. Kriteria Stabilitas Gravitasi Toomre Q untuk Cakram Gas</h3></summary>
+<p><strong>Brief:</strong> Menurunkan secara fisis persaingan antara gravitasi diri, tekanan termal/turbulen, dan gaya Coriolis/geser rotasi diferensial.</p>
+<h4>Tujuan</h4>
+<p>Mampu menghitung parameter Toomre Q_g dan menafsirkan ambang stabilitas lokal cakram gas.</p>
+<h4>Poin bahasan</h4>
+<ul>
+<li>Gravitasi diri mencoba memampatkan gangguan densitas berskala menengah</li>
+<li>Tekanan suara c_s (atau dispersi kecepatan σ_g) menahan keruntuhan pada skala pendek</li>
+<li>Rotasi diferensial dengan frekuensi episiklik κ menahan keruntuhan pada skala panjang</li>
+<li>Ambang kritis Q_g &lt; 1 menandakan ketidakstabilan aksisimetris terhadap pembentukan gumpalan</li>
+</ul>
+<h4>Definisi &amp; notasi</h4>
+<p>Q_g = (κ c_s) / (π G Σ_g), dengan κ = sqrt(2) (V_c/R) sqrt(1 + d ln V_c / d ln R), G = 6,6743 × 10^(-11) m^3 kg^(-1) s^(-2), dan Σ_g kerapatan permukaan gas.</p>
+<h4>Rumus &amp; prosedur</h4>
+<p>Langkah hitung: (1) untuk kurva rotasi datar (d ln V_c / d ln R = 0), gunakan κ = sqrt(2) V_c / R; (2) samakan seluruh satuan ke SI (atau pc, km/s, M_Sun); (3) hitung Q_g dan bandingkan terhadap ambang 1.</p>
+<h4>Contoh &amp; latihan</h4>
+<ul>
+<li><strong>Contoh:</strong> Pada cakram datar di R = 8 kpc dengan V_c = 220 km/s, κ = 1,414 × 220 / 8 ≈ 38,9 km s^(-1) kpc^(-1). Dengan σ_g = 10 km/s dan Σ_g = 10 M_Sun/pc^2 (G ≈ 4,301 × 10^(-3) pc M_Sun^(-1) (km/s)^2), diperoleh Q_g ≈ (0,0389 × 10) / (3,1416 × 0,004301 × 10) ≈ 2,88 (stabil secara lokal).</li>
+<li><em>Latihan:</em> Pada nilai Σ_g berapa cakram di atas akan tepat mencapai batas tidak stabil Q_g = 1 apabila κ dan σ_g tetap konstan?</li>
+</ul>
+<h4>Batas Cakupan</h4>
+<p>Analisis non-linear fragmentasi skala sub-parsec dan pembentukan protostellar core berada di ranah fisika ISM (Buku 28).</p>
+<h4>Keterkaitan</h4>
+<p>Menerima kondisi awal cakram dari Bab 4F dan menjelaskan syarat ambang kerapatan pada Hukum Kennicutt–Schmidt (Bab 6).</p>
+<h4>Kesalahan umum</h4>
+<p>Melupakan faktor sqrt(2) pada frekuensi episiklik κ untuk kurva rotasi datar atau mencampur satuan kpc dan pc.</p>
+<p><strong>Sumber:</strong> Kennicutt (1998); Blitz & Rosolowsky (2006); Binney & Tremaine (2008)</p>
+</details>
+<details>
+<summary><h3>B. Ketidakstabilan Dua-Komponen (Gas + Bintang) Jog–Solomon</h3></summary>
+<p><strong>Brief:</strong> Memperluas kriteria Toomre ketika cakram galaksi tersusun atas campuran gas dingin dan populasi bintang bermassa besar.</p>
+<h4>Tujuan</h4>
+<p>Mampu mengevaluasi Q_eff secara aproksimasi dan memahami mengapa bintang membantu mendestabilkan cakram gas.</p>
+<h4>Poin bahasan</h4>
+<ul>
+<li>Interaksi gravitasi bersama antara komponen bintang (σ_*, Σ_*) dan gas (σ_g, Σ_g)</li>
+<li>Aproksimasi Wang–Silk (1994): 1/Q_eff ≈ 1/Q_* + 1/Q_g</li>
+<li>Mengapa suatu daerah dapat memiliki Q_g &gt; 1 dan Q_* &gt; 1 tetapi tetap tidak stabil (Q_eff &lt; 1)</li>
+<li>Kontribusi signifikan pada cakram spiral lokal yang kaya bintang namun miskin gas</li>
+</ul>
+<h4>Definisi &amp; notasi</h4>
+<p>Q_* = (κ σ_R,*) / (3,36 G Σ_*) untuk bintang (distribusi Schwarzschild) dan Q_g = (κ σ_g) / (π G Σ_g) untuk gas.</p>
+<h4>Rumus &amp; prosedur</h4>
+<p>Prosedur hitung: (1) hitung Q_g dan Q_* secara terpisah; (2) gabungkan lewat 1/Q_eff ≈ 1/Q_g + 1/Q_* (atau skema Romeo–Wiegert yang lebih presisi); (3) periksa apakah cakram berada di bawah batas kritis Q_eff ≈ 1.</p>
+<h4>Contoh &amp; latihan</h4>
+<ul>
+<li><strong>Contoh:</strong> Jika suatu wilayah cakram memiliki Q_g = 1,8 dan Q_* = 1,6 (keduanya tampak stabil bila ditinjau terpisah), maka 1/Q_eff ≈ 1/1,8 + 1/1,6 = 0,556 + 0,625 = 1,181, sehingga Q_eff ≈ 0,85 < 1 (tidak stabil secara gabungan!).</li>
+<li><em>Latihan:</em> Bila suatu galaksi memiliki cakram gas yang menipis (Q_g = 5,0) dan populasi bintang yang sangat panas secara kinematis (Q_* = 4,0), tentukan Q_eff dan implikasinya terhadap pembentukan bintang.</li>
+</ul>
+<h4>Batas Cakupan</h4>
+<p>Aproksimasi ketebalan berhingga (finite-thickness correction) hanya disinggung sebagai faktor pengurang ~1,3–1,5 terhadap ambang Q.</p>
+<h4>Keterkaitan</h4>
+<p>Menghubungkan stabilitas gas tunggal (Subbab 5A) dengan mekanisme morphological quenching pada tonjolan padat (Bab 13).</p>
+<h4>Kesalahan umum</h4>
+<p>Mengabaikan gravitasi komponen bintang saat menguji ketidakstabilan cakram spiral dewasa.</p>
+<p><strong>Sumber:</strong> Kennicutt (1998); Blitz & Rosolowsky (2006); Binney & Tremaine (2008)</p>
+</details>
+<details>
+<summary><h3>C. Gumpalan Raksasa (Giant Clumps) pada Cakram z ≈ 1–3</h3></summary>
+<p><strong>Brief:</strong> Menjelaskan mengapa galaksi pembentuk bintang di cosmic noon tampak sangat bergumpal dibandingkan spiral rapi di z = 0.</p>
+<h4>Tujuan</h4>
+<p>Mampu menghitung massa Jeans/Toomre gumpalan khas M_clump pada cakram kaya gas berdispersi tinggi.</p>
+<h4>Poin bahasan</h4>
+<ul>
+<li>Fraksi gas tinggi (f_gas ≈ 0,3–0,6) dan dispersi turbulen besar (σ_g ≈ 30–80 km/s) di z ≈ 2</li>
+<li>Skala panjang Toomre R_T = G Σ_g / κ^2 menjadi besar (~0,5–1 kpc)</li>
+<li>Massa gumpalan khas M_clump ~ 10^8–10^9 M_Sun (100–1000× lebih masif daripada GMC lokal)</li>
+<li>Migrasi ke dalam gumpalan akibat friksi dinamika berpotensi membangun tonjolan pusat</li>
+</ul>
+<h4>Definisi &amp; notasi</h4>
+<p>Skala panjang kritis Toomre λ_crit = 4 π^2 G Σ_g / κ^2; massa gumpalan khas M_clump ≈ π (λ_crit/4)^2 Σ_g (atau aproksimasi Jeans cakram ~ σ_g^4 / (G^2 Σ_g)).</p>
+<h4>Rumus &amp; prosedur</h4>
+<p>Langkah hitung: (1) masukkan σ_g dan Σ_g tinggi khas z ≈ 2; (2) perhatikan ketergantungan kuat M_clump ∝ σ_g^4 / Σ_g; (3) bandingkan dengan massa GMC Bima Sakti (~10^5–10^6 M_Sun).</p>
+<h4>Contoh &amp; latihan</h4>
+<ul>
+<li><strong>Contoh:</strong> Apabila dispersi kecepatan gas naik faktor 4 (dari 10 km/s menjadi 40 km/s) pada kerapatan permukaan serupa, maka skala σ_g^4 meningkat sebesar 4^4 = 256 kali—menjelaskan lahirnya gumpalan raksasa ~10^8 M_Sun pada cakram z ≈ 2.</li>
+<li><em>Latihan:</em> Sebutkan dua nasib alternatif sebuah gumpalan raksasa: bertahan hidup hingga bermigrasi ke pusat atau tercerai-berai oleh umpan balik radiasi/supernova.</li>
+</ul>
+<h4>Batas Cakupan</h4>
+<p>Rincian observasi resolusi tinggi AO/JWST pada masing-masing gumpalan spesifik dibahas sebagai studi kasus terpisah.</p>
+<h4>Keterkaitan</h4>
+<p>Menghubungkan aliran dingin berkecepatan tinggi (Bab 4C) dengan pertumbuhan awal tonjolan tanpa merger (Bab 13).</p>
+<h4>Kesalahan umum</h4>
+<p>Menganggap setiap gumpalan terang UV di galaksi z ≈ 2 pasti merupakan inti galaksi satelit yang sedang bergabung (merger).</p>
+<p><strong>Sumber:</strong> Kennicutt (1998); Blitz & Rosolowsky (2006); Binney & Tremaine (2008)</p>
+</details>
+<details>
+<summary><h3>D. Peran Pergeseran Geser (Shear) dan Ambang Densitas Pembentukan Bintang</h3></summary>
+<p><strong>Brief:</strong> Menganalisis bagaimana parameter geser rotasi dan pemanasan radiatif menimbulkan penurunan tajam SFR di pinggiran luar cakram galaksi.</p>
+<h4>Tujuan</h4>
+<p>Mampu membedakan pemotongan pembentukan bintang berbasis Toomre dari batas transisi termal gas hangat ke dingin (CNM).</p>
+<h4>Poin bahasan</h4>
+<ul>
+<li>Observasi pemotongan radial (star-formation threshold) pada cakram Hα di luar jari-jari optik</li>
+<li>Kriteria empiris Kennicutt (1989): Q_crit ≈ 1,4–1,5 untuk cakram spiral</li>
+<li>Peran pendinginan transisi WNM → CNM (Schaye 2004) pada Σ_crit ~ 3–10 M_Sun/pc^2</li>
+<li>Mengapa pembentukan bintang masih dapat berlangsung sangat lemah di cakram UV diperpanjang (XUV disks)</li>
+</ul>
+<h4>Definisi &amp; notasi</h4>
+<p>Parameter geser Oort/rotasi dan kerapatan permukaan ambang Σ_crit ≈ 3–10 M_Sun/pc^2.</p>
+<h4>Rumus &amp; prosedur</h4>
+<p>Langkah uji radial: (1) plot profil Σ_g(R) dan Σ_crit(R); (2) tentukan radius pemotongan tempat Σ_g(R) turun di bawah Σ_crit; (3) bandingkan dengan tepi luar emisi Hα dan UV jauh.</p>
+<h4>Contoh &amp; latihan</h4>
+<ul>
+<li><strong>Contoh:</strong> Pada banyak galaksi spiral lokal, meskipun gas H I membentang hingga R = 25 kpc, emisi Hα terpotong tajam sekitar R = 12–15 kpc tempat kerapatan permukaan gas Σ_g jatuh di bawah ~5 M_Sun/pc^2.</li>
+<li><em>Latihan:</em> Mengapa emisi UV jauh (bintang B berumur ~100 Myr) masih sering terdeteksi lebih jauh di luar radius pemotongan Hα (bintang O berumur < 10 Myr)?</li>
+</ul>
+<h4>Batas Cakupan</h4>
+<p>Model keseimbangan fotodisosiasi H_2 secara kimiawi-detail dibahas dalam Buku 28.</p>
+<h4>Keterkaitan</h4>
+<p>Menjelaskan asal-usul tekuk bawah (turnover) pada hukum Kennicutt–Schmidt (Bab 6).</p>
+<h4>Kesalahan umum</h4>
+<p>Mengasumsikan SFR berhenti mutlak menjadi nol tepat ketika Σ_g &lt; 10 M_Sun/pc^2.</p>
+<p><strong>Sumber:</strong> Kennicutt (1998); Blitz & Rosolowsky (2006); Binney & Tremaine (2008)</p>
+</details>
+<details>
+<summary><h3>E. Runtuh Turbulen dan Transisi Atomik ke Molekuler</h3></summary>
+<p><strong>Brief:</strong> Menjelaskan mengapa laju pembentukan bintang berkorelasi jauh lebih erat dengan gas molekuler H_2 daripada gas atomik H I.</p>
+<h4>Tujuan</h4>
+<p>Mampu mengidentifikasi faktor penentu fraksi molekuler R_mol = Σ_H2 / Σ_HI dalam cakram galaksi.</p>
+<h4>Poin bahasan</h4>
+<ul>
+<li>Tekanan hidrostatik midplane P_ext mengatur perbandingan massa H_2 terhadap H I (Blitz &amp; Rosolowsky 2006)</li>
+<li>Perisai diri (self-shielding) dan peran metalisitas debu dalam melindungi molekul H_2 dari foton UV</li>
+<li>Di pusat galaksi bertekanan tinggi, hampir seluruh gas berada dalam fasa molekuler (R_mol &gt; 1)</li>
+<li>Di pinggiran galaksi dan galaksi kerdil miskin logam, gas didominasi H I (R_mol &lt; 1)</li>
+</ul>
+<h4>Definisi &amp; notasi</h4>
+<p>R_mol = Σ_H2 / Σ_HI ≈ (P_ext / P_0)^α dengan P_0/k_B ≈ 4 × 10^4 K cm^(-3) dan α ≈ 0,8–0,9.</p>
+<h4>Rumus &amp; prosedur</h4>
+<p>Prosedur hitung: (1) estimasi tekanan bidang tengah P_ext ≈ (π/2) G Σ_g (Σ_g + (σ_g/σ_*) Σ_*); (2) masukkan ke hukum skala empiris Blitz–Rosolowsky; (3) tentukan fraksi molekuler f_mol = R_mol / (1 + R_mol).</p>
+<h4>Contoh &amp; latihan</h4>
+<ul>
+<li><strong>Contoh:</strong> Pada wilayah bertekanan tinggi P_ext / k_B = 1,2 × 10^5 K cm^(-3) dengan P_0/k_B = 4 × 10^4 K cm^(-3) dan α = 0,85, diperoleh R_mol = (3,0)^0,85 ≈ 2,54 sehingga ~72% gas berada dalam fasa molekuler.</li>
+<li><em>Latihan:</em> Jelaskan mengapa dua wilayah dengan kerapatan gas total sama (mis. 15 M_Sun/pc^2) dapat memiliki rasio H_2/H I sangat berbeda bila salah satunya bermetalisitas 0,1 Z_Sun.</li>
+</ul>
+<h4>Batas Cakupan</h4>
+<p>Reaksi pembentukan molekul H_2 pada permukaan butir debu karbon/silikat dirinci pada Buku 28.</p>
+<h4>Keterkaitan</h4>
+<p>Menyiapkan pembedaan antara hukum Kennicutt–Schmidt berbasis gas total vs gas molekuler (Bab 6).</p>
+<h4>Kesalahan umum</h4>
+<p>Menganggap seluruh ketergantungan R_mol hanya ditentukan oleh kerapatan gas tanpa peran metalisitas dan medan radiasi UV.</p>
+<p><strong>Sumber:</strong> Kennicutt (1998); Blitz & Rosolowsky (2006); Binney & Tremaine (2008)</p>
+</details>
+</details>
+
+<details>
+<summary><h2>Bab 6: Hukum Pembentukan Bintang Schmidt–Kennicutt dan Efisiensi</h2></summary>
+<p><strong>Catatan:</strong> Bab ini memformalkan hubungan empiris antara ketersediaan bahan bakar gas dan laju lahirnya bintang, baik secara global maupun terurai secara spasial, serta membahas efisiensi per waktu jatuh bebas.</p>
+<details>
+<summary><h3>A. Hukum Kennicutt–Schmidt Global (Indeks N = 1,4)</h3></summary>
+<p><strong>Brief:</strong> Merumuskan hukum pangkat empiris Kennicutt (1998) yang menghubungkan kerapatan permukaan SFR dengan kerapatan permukaan gas total.</p>
+<h4>Tujuan</h4>
+<p>Mampu menghitung Σ_SFR dari Σ_g menggunakan persamaan Kennicutt (1998) dan menafsirkan makna eksponen N = 1,4.</p>
+<h4>Poin bahasan</h4>
+<ul>
+<li>Eksponen klasik N = 1,4 ± 0,15 melintasi &gt; 5 orde magnitudo kerapatan permukaan gas</li>
+<li>Interpretasi fisis: Σ_SFR ∝ Σ_g / t_ff; karena t_ff ∝ ρ_g^(-1/2), bila ketebalan skala h konstan maka Σ_SFR ∝ Σ_g^1,5</li>
+<li>Rentang keberlakuan dari cakram spiral normal hingga starburst inti ULIRG</li>
+<li>Ketidakpastian akibat faktor konversi α_CO pada kedua ujung distribusi</li>
+</ul>
+<h4>Definisi &amp; notasi</h4>
+<p>Σ_SFR = (2,5 ± 0,7) × 10^(-4) × (Σ_g / [1 M_Sun pc^(-2)])^(1,4 ± 0,15) M_Sun yr^(-1) kpc^(-2) (Kennicutt 1998, IMF Salpeter).</p>
+<h4>Rumus &amp; prosedur</h4>
+<p>Langkah hitung: (1) pastikan Σ_g adalah gas total (H I + H_2, sering termasuk faktor He 1,36 sesuai konvensi sumber); (2) substitusi ke rumus Kennicutt; (3) nyatakan hasil dalam M_Sun yr^(-1) kpc^(-2) dan cek apakah perlu dikalikan faktor 0,63 untuk IMF Chabrier.</p>
+<h4>Contoh &amp; latihan</h4>
+<ul>
+<li><strong>Contoh:</strong> Untuk cakram spiral normal dengan Σ_g = 10 M_Sun/pc^2, Σ_SFR = 2,5 × 10^(-4) × 10^1,4 ≈ 6,28 × 10^(-3) M_Sun yr^(-1) kpc^(-2). Untuk starburst padat Σ_g = 1000 M_Sun/pc^2, Σ_SFR ≈ 2,5 × 10^(-4) × 1000^1,4 ≈ 3,96 M_Sun yr^(-1) kpc^(-2).</li>
+<li><em>Latihan:</em> Hitung rasio peningkatan Σ_SFR apabila kerapatan permukaan gas Σ_g meningkat 100 kali lipat menurut hukum N = 1,4.</li>
+</ul>
+<h4>Batas Cakupan</h4>
+<p>Rincian perbandingan kalibrasi garis emisi Hα, Paα, dan 24 μm untuk mengukur Σ_SFR diuraikan pada literatur observasi SFR.</p>
+<h4>Keterkaitan</h4>
+<p>Menghubungkan syarat stabilitas gas (Bab 5) dengan waktu deplesi galaksi pada Bab 7.</p>
+<h4>Kesalahan umum</h4>
+<p>Mencampur satuan pc^(-2) dan kpc^(-2) dalam satu hitungan (selisih faktor 10^6).</p>
+<p><strong>Sumber:</strong> Kennicutt (1998); Bigiel et al. (2008); Gao & Solomon (2004)</p>
+</details>
+<details>
+<summary><h3>B. Hukum Pembentukan Bintang Molekuler Linear (Bigiel et al. 2008)</h3></summary>
+<p><strong>Brief:</strong> Mengkaji temuan resolusi sub-kpc (THINGS/HERACLES) bahwa Σ_SFR berkorelasi hampir linear dengan Σ_H2, bukan gas atomik.</p>
+<h4>Tujuan</h4>
+<p>Mampu membedakan hukum global superlinear (N ≈ 1,4) dari hukum molekuler lokal (N ≈ 1,0) beserta waktu deplesinya.</p>
+<h4>Poin bahasan</h4>
+<ul>
+<li>Pada skala ~750 pc, Σ_SFR hampir sebanding lurus dengan Σ_H2 (N ≈ 1,0 ± 0,2)</li>
+<li>Implikasi utama: waktu deplesi gas molekuler t_dep,H2 = Σ_H2 / Σ_SFR ≈ 2 Gyr relatif konstan di cakram spiral normal</li>
+<li>Tidak ada korelasi kuat antara Σ_SFR dan Σ_HI di atas ~9 M_Sun/pc^2 (saturasi H I)</li>
+<li>Hukum Kennicutt N = 1,4 muncul kembali bila mengagregasi starburst dan galaksi normal karena perbedaan α_CO dan fraksi gas padat</li>
+</ul>
+<h4>Definisi &amp; notasi</h4>
+<p>Σ_SFR = Σ_H2 / t_dep,H2, dengan t_dep,H2 ≈ 2,0 × 10^9 yr (pada satuan konsisten: jika Σ_H2 dalam M_Sun/pc^2, kalikan 10^6 ke M_Sun/kpc^2).</p>
+<h4>Rumus &amp; prosedur</h4>
+<p>Prosedur hitung: (1) konversi Σ_H2 dari M_Sun/pc^2 menjadi M_Sun/kpc^2 (×10^6); (2) bagi dengan t_dep,H2 dalam tahun (2 × 10^9 yr); (3) bandingkan dengan nilai Kennicutt global.</p>
+<h4>Contoh &amp; latihan</h4>
+<ul>
+<li><strong>Contoh:</strong> Untuk wilayah cakram dengan Σ_H2 = 10 M_Sun/pc^2 = 10^7 M_Sun/kpc^2 dan t_dep,H2 = 2 × 10^9 yr, diperoleh Σ_SFR = 10^7 / (2 × 10^9) = 5,0 × 10^(-3) M_Sun yr^(-1) kpc^(-2)—sangat dekat dengan prediksi Kennicutt.</li>
+<li><em>Latihan:</em> Jika sebuah wilayah starburst memiliki waktu deplesi molekuler jauh lebih pendek (t_dep,H2 = 0,2 Gyr) pada Σ_H2 = 500 M_Sun/pc^2, hitung Σ_SFR-nya.</li>
+</ul>
+<h4>Batas Cakupan</h4>
+<p>Pemodelan awan molekuler tunggal skala &lt; 50 pc (cloud lifecycle) berada pada ranah Buku 28.</p>
+<h4>Keterkaitan</h4>
+<p>Menghubungkan rasio molekuler R_mol (Bab 5E) dengan perilaku deret utama galaksi (Bab 7).</p>
+<h4>Kesalahan umum</h4>
+<p>Menganggap waktu deplesi molekuler 2 Gyr berlaku pula bagi ULIRG dan starburst inti.</p>
+<p><strong>Sumber:</strong> Kennicutt (1998); Bigiel et al. (2008); Gao & Solomon (2004)</p>
+</details>
+<details>
+<summary><h3>C. Gas Padat (HCN) dan Linearitas Universal Gao–Solomon</h3></summary>
+<p><strong>Brief:</strong> Menjelaskan mengapa rasio L_IR / L_HCN tetap hampir konstan dari inti awan lokal hingga ULIRG paling ekstrem.</p>
+<h4>Tujuan</h4>
+<p>Mampu menjelaskan peran fraksi gas padat f_dense dalam menjembatani hukum linear molekuler dan starburst ekstrem.</p>
+<h4>Poin bahasan</h4>
+<ul>
+<li>Transisi HCN(1–0) memiliki kerapatan kritis tinggi (~10^4–10^5 cm^(-3)), menjejak inti pembentuk bintang sesungguhnya</li>
+<li>Hubungan Gao &amp; Solomon (2004): L_IR ∝ L_HCN^1,0 melintasi 3 orde magnitudo luminositas</li>
+<li>Peningkatan SFR pada starburst terutama mencerminkan kenaikan fraksi gas padat f_dense = M_dense / M_H2</li>
+<li>Pemodelan teoretis Krumholz &amp; McKee (2005) tentang ambang kerapatan turbulen</li>
+</ul>
+<h4>Definisi &amp; notasi</h4>
+<p>SFR ≈ ε_dense × M_dense / t_ff,dense; nilai empiris SFR / M_dense ≈ 1,2 × 10^(-8) yr^(-1) (t_dep,dense ≈ 83 Myr).</p>
+<h4>Rumus &amp; prosedur</h4>
+<p>Langkah perbandingan: (1) hitung perbandingan luminositas HCN/CO sebagai proksi f_dense; (2) periksa apakah galaksi berada di rezim spiral normal atau starburst; (3) estimasi SFR langsung dari M_dense.</p>
+<h4>Contoh &amp; latihan</h4>
+<ul>
+<li><strong>Contoh:</strong> Sebuah galaksi dengan massa gas padat M_dense = 5 × 10^8 M_Sun memiliki perkiraan SFR ≈ 1,2 × 10^(-8) × 5 × 10^8 = 6,0 M_Sun/yr, dengan waktu deplesi gas padat sekitar 83 Myr.</li>
+<li><em>Latihan:</em> Jelaskan secara fisis mengapa dua galaksi bermassa H_2 sama persis bisa memiliki SFR berbeda 10 kali lipat berdasarkan indikator HCN/CO.</li>
+</ul>
+<h4>Batas Cakupan</h4>
+<p>Rincian fisika eksitasi tumbukan molekul HCN dan sub-termalitas garis berada pada Buku 28.</p>
+<h4>Keterkaitan</h4>
+<p>Melengkapi Subbab 6A–6B dan menjadi dasar penjelasan efisiensi ekstrem starburst pada Bab 9.</p>
+<h4>Kesalahan umum</h4>
+<p>Menganggap rasio HCN/CO selalu identik dengan fraksi massa padat tanpa memperhitungkan variasi kelimpahan kimia atau pemanasan AGN.</p>
+<p><strong>Sumber:</strong> Kennicutt (1998); Bigiel et al. (2008); Gao & Solomon (2004)</p>
+</details>
+<details>
+<summary><h3>D. Efisiensi Pembentukan Bintang per Waktu Jatuh Bebas (ε_ff)</h3></summary>
+<p><strong>Brief:</strong> Membahas teka-teki klasik mengapa pembentukan bintang bersifat 'lambat'—hanya mengubah ~1% massa gas menjadi bintang per waktu jatuh bebas.</p>
+<h4>Tujuan</h4>
+<p>Mampu menghitung ε_ff dan menjelaskan faktor fisik (turbulensi, medan magnet, umpan balik) yang menahannya tetap rendah.</p>
+<h4>Poin bahasan</h4>
+<ul>
+<li>Definisi efisiensi per waktu jatuh bebas ε_ff = SFR × t_ff / M_g</li>
+<li>Pengamatan global maupun awan lokal menunjukkan nilai tipikal ε_ff ≈ 0,005–0,02 (~1%)</li>
+<li>Jika ε_ff ≈ 1, seluruh gas galaksi akan habis dalam &lt; 50 Myr</li>
+<li>Mekanisme penghambat: turbulensi supersonik, dukungan magnetik, dan destruksi dini awan oleh radiasi/angin bintang muda</li>
+</ul>
+<h4>Definisi &amp; notasi</h4>
+<p>t_ff = sqrt(3 π / (32 G ρ_g)); ε_ff = t_ff / t_dep.</p>
+<h4>Rumus &amp; prosedur</h4>
+<p>Langkah hitung: (1) hitung t_ff dari rapat massa rata-rata ρ_g (1 cm^(-3) → t_ff ≈ 50 Myr; 100 cm^(-3) → t_ff ≈ 5 Myr); (2) ambil waktu deplesi t_dep teramati; (3) hitung ε_ff = t_ff / t_dep.</p>
+<h4>Contoh &amp; latihan</h4>
+<ul>
+<li><strong>Contoh:</strong> Untuk awan molekuler dengan kerapatan rata-rata n = 100 cm^(-3) (t_ff ≈ 5 Myr) dan waktu deplesi molekuler t_dep,H2 ≈ 2 Gyr = 2000 Myr, efisiensi per waktu jatuh bebas hanya ε_ff = 5 / 2000 = 0,0025 (0,25%; atau ~1% jika hanya menghitung fasa awan berumur pendek).</li>
+<li><em>Latihan:</em> Bila suatu starburst padat memiliki t_ff = 0,5 Myr dan t_dep = 50 Myr, hitung ε_ff dan nilai apakah efisiensi intrinsiknya meningkat dibandingkan cakram normal.</li>
+</ul>
+<h4>Batas Cakupan</h4>
+<p>Simulasi MHD turbulensi supersonik skala parsec berada pada ranah Buku 28.</p>
+<h4>Keterkaitan</h4>
+<p>Menghubungkan mikrofisika awan (Subbab 6C) dengan kebutuhan umpan balik pengatur diri pada Bab 10.</p>
+<h4>Kesalahan umum</h4>
+<p>Menyalahartikan ε_ff (~1% per t_ff) sebagai fraksi massa bintang akhir sebuah awan selama seluruh masa hidupnya (yang dapat mencapai beberapa persen).</p>
+<p><strong>Sumber:</strong> Kennicutt (1998); Bigiel et al. (2008); Gao & Solomon (2004)</p>
+</details>
+<details>
+<summary><h3>E. Hukum Pembentukan Bintang Berbasis Waktu Dinamika (Elmegreen–Silk)</h3></summary>
+<p><strong>Brief:</strong> Menguji formulasi alternatif yang mengaitkan laju pembentukan bintang dengan waktu rotasi orbital Ω^(-1) cakram.</p>
+<h4>Tujuan</h4>
+<p>Mampu mengevaluasi hubungan Σ_SFR = ε_orb × Σ_g × Ω dan membandingkannya dengan hukum Kennicutt–Schmidt.</p>
+<h4>Poin bahasan</h4>
+<ul>
+<li>Formulasi Silk (1997) / Elmegreen (1997): pembentukan bintang dipicu berulang setiap kali gas melewati lengan spiral/periode rotasi</li>
+<li>Parameter efisiensi orbital ε_orb ≈ 0,10 (≈10% massa gas berubah menjadi bintang per orbit)</li>
+<li>Pada galaksi spiral normal maupun ULIRG kompak, perbedaan Ω dapat menjelaskan sebagian lompatan SFR</li>
+<li>Perbandingan uji statistik antara model Σ_g^1,4 dan model Σ_g Ω</li>
+</ul>
+<h4>Definisi &amp; notasi</h4>
+<p>Σ_SFR = ε_orb × Σ_g × (Ω / 2π) = ε_orb × Σ_g / t_orb, dengan t_orb = 2π R / V_c.</p>
+<h4>Rumus &amp; prosedur</h4>
+<p>Langkah hitung: (1) hitung periode rotasi lokal t_orb = 2π R / V_c; (2) masukkan Σ_g dalam M_Sun/kpc^2; (3) uji apakah nilai ε_orb ≈ 0,10 mereproduksi Σ_SFR observasional.</p>
+<h4>Contoh &amp; latihan</h4>
+<ul>
+<li><strong>Contoh:</strong> Pada R = 8 kpc dengan V_c = 220 km/s, t_orb ≈ 223 Myr = 0,223 Gyr. Untuk Σ_g = 10 M_Sun/pc^2 = 10^7 M_Sun/kpc^2 dan ε_orb = 0,10, diperoleh Σ_SFR = 0,10 × 10^7 / (2,23 × 10^8) ≈ 4,48 × 10^(-3) M_Sun yr^(-1) kpc^(-2).</li>
+<li><em>Latihan:</em> Hitung prediksi Σ_SFR untuk inti starburst kompak (R = 0,5 kpc, V_c = 250 km/s, Σ_g = 1000 M_Sun/pc^2, ε_orb = 0,10).</li>
+</ul>
+<h4>Batas Cakupan</h4>
+<p>Dinamika gelombang kerapatan lengan spiral tidak diturunkan dari teori perturbasi linear.</p>
+<h4>Keterkaitan</h4>
+<p>Melengkapi Subbab 6A–6D dengan perspektif skala galaktik global sebelum masuk ke Bab 7.</p>
+<h4>Kesalahan umum</h4>
+<p>Memakai kecepatan sudut Ω dalam radian per detik namun lupa membagi 2π ketika menyamakannya dengan kebalikan periode orbit t_orb.</p>
+<p><strong>Sumber:</strong> Kennicutt (1998); Bigiel et al. (2008); Gao & Solomon (2004)</p>
+</details>
+<details>
+<summary><h3>F. Ketidakpastian Faktor Konversi α_CO pada Berbagai Rezim</h3></summary>
+<p><strong>Brief:</strong> Menguraikan peran kritis faktor konversi luminositas CO menjadi massa gas molekuler H_2 dalam menginterpretasikan seluruh hukum pembentukan bintang.</p>
+<h4>Tujuan</h4>
+<p>Mampu menghitung massa gas M_H2 dengan memilih nilai α_CO yang sesuai rezim metalisitas dan starburst.</p>
+<h4>Poin bahasan</h4>
+<ul>
+<li>Nilai standar Bima Sakti α_CO,MW ≈ 4,3 M_Sun (K km s^(-1) pc^2)^(-1) (sudah termasuk faktor He 1,36)</li>
+<li>Nilai starburst/ULIRG lebih rendah α_CO ≈ 0,8 M_Sun (K km s^(-1) pc^2)^(-1) akibat pelebaran garis turbulen dan temperatur tinggi</li>
+<li>Nilai galaksi kerdil miskin logam jauh lebih tinggi karena CO mudah terfotodisosiasi sementara H_2 tetap terlindungi</li>
+<li>Dampak langsung kesalahan α_CO terhadap kemiringan semu hukum Kennicutt–Schmidt</li>
+</ul>
+<h4>Definisi &amp; notasi</h4>
+<p>M_H2 = α_CO × L'_CO(1–0), dengan L'_CO dalam satuan K km s^(-1) pc^2 dan M_H2 dalam M_Sun.</p>
+<h4>Rumus &amp; prosedur</h4>
+<p>Prosedur koreksi: (1) identifikasi jenis sistem (cakram normal bermetalisitas surya, starburst kompak, atau kerdil miskin logam); (2) pilih rentang α_CO yang didukung sumber; (3) laporkan sensitivitas t_dep dan Σ_g terhadap perubahan α_CO.</p>
+<h4>Contoh &amp; latihan</h4>
+<ul>
+<li><strong>Contoh:</strong> Sebuah ULIRG memiliki L'_CO = 5 × 10^9 K km s^(-1) pc^2. Bila memakai α_CO = 4,3, massa gas tampak 2,15 × 10^10 M_Sun. Bila memakai α_CO = 0,8 (rezim ULIRG), massa gas sesungguhnya hanya 4,0 × 10^9 M_Sun—berkurang lebih dari faktor 5!</li>
+<li><em>Latihan:</em> Jika SFR ULIRG di atas adalah 100 M_Sun/yr, bandingkan waktu deplesi t_dep,H2 yang diperoleh dari kedua pilihan α_CO tersebut.</li>
+</ul>
+<h4>Batas Cakupan</h4>
+<p>Pemodelan transfer radiatif LVG garis CO tingkat tinggi (J = 3–2 ke atas) dirujuk ke Buku 28.</p>
+<h4>Keterkaitan</h4>
+<p>Menjamin ketelitian kuantitatif seluruh pembahasan hukum bintang (Bab 6) dan skala waktu deplesi (Bab 7).</p>
+<h4>Kesalahan umum</h4>
+<p>Menggunakan α_CO = 4,3 secara otomatis untuk ULIRG maupun galaksi kerdil bermetalisitas 0,1 Z_Sun.</p>
+<p><strong>Sumber:</strong> Kennicutt (1998); Bigiel et al. (2008); Gao & Solomon (2004)</p>
+</details>
+</details>
+
+<details>
+<summary><h2>Bab 7: Deret Utama Pembentukan Bintang dan Skala Waktu Deplesi</h2></summary>
+<p><strong>Catatan:</strong> Bab ini membahas korelasi ketat antara laju pembentukan bintang dan massa bintang yang telah terbentuk (star-forming main sequence), serta bagaimana penyimpangan dari deret ini menjadi indikator evolusi menuju starburst atau quenching.</p>
+<details>
+<summary><h3>A. Parameterisasi Deret Utama (MS) dari z = 0 hingga z ~ 6</h3></summary>
+<p><strong>Brief:</strong> Menguraikan hubungan log SFR vs log M_* beserta sebaran intrinsik kecilnya (~0,2–0,35 dex) menurut kompilasi Speagle et al. (2014).</p>
+<h4>Tujuan</h4>
+<p>Mampu menghitung SFR yang diharapkan bagi galaksi normal bermassa M_* pada usia alam semesta t tertentu.</p>
+<h4>Poin bahasan</h4>
+<ul>
+<li>Sebaran ketat ~0,2–0,35 dex menandakan pertumbuhan bintang yang teratur dan berkesinambungan (regulated growth), bukan ledakan acak</li>
+<li>Evolusi normalisasi: pada M_* tetap, SFR galaksi deret utama di z ≈ 2 sekitar ~20–30× lebih tinggi daripada z = 0</li>
+<li>Kemiringan logaritmik α ≈ 0,84 di z = 0 (sub-linear) dan melandai menjadi ~0,6 di z ≈ 2</li>
+<li>Kemungkinan pelandaian (bending/turnover) pada massa tinggi log(M_*/M_Sun) &gt; 10,5 akibat pertumbuhan tonjolan non-aktif</li>
+</ul>
+<h4>Definisi &amp; notasi</h4>
+<p>Speagle et al. (2014): log10 SFR(M_*, t) = (0,84 - 0,026 t) log10(M_*) - (6,51 - 0,11 t), dengan M_* dalam M_Sun, SFR dalam M_Sun/yr, dan usia alam semesta t dalam Gyr.</p>
+<h4>Rumus &amp; prosedur</h4>
+<p>Langkah hitung: (1) masukkan usia alam semesta t (≈ 13,8 Gyr untuk z = 0; ≈ 3,3 Gyr untuk z = 2); (2) hitung kemiringan dan intersep pada waktu tersebut; (3) evaluasi log10 SFR lalu eksponensialkan 10^(log10 SFR).</p>
+<h4>Contoh &amp; latihan</h4>
+<ul>
+<li><strong>Contoh:</strong> Untuk galaksi bermassa M_* = 10^10 M_Sun (log M_* = 10) pada z = 0 (t = 13,8 Gyr): log10 SFR = (0,84 - 0,359)×10 - (6,51 - 1,518) = 4,81 - 4,99 = -0,18, sehingga SFR ≈ 0,66 M_Sun/yr. Pada z = 2 (t = 3,3 Gyr): log10 SFR = (0,84 - 0,086)×10 - (6,51 - 0,363) = 7,542 - 6,147 = 1,395, sehingga SFR ≈ 24,8 M_Sun/yr.</li>
+<li><em>Latihan:</em> Hitung prediksi SFR bagi galaksi M_* = 10^10,5 M_Sun pada t = 6 Gyr (z ≈ 1) menggunakan rumus Speagle et al. (2014).</li>
+</ul>
+<h4>Batas Cakupan</h4>
+<p>Perbedaan kecil antara kalibrasi MS berbasis UV+IR, Hα, dan radio tidak diperbandingkan secara rinci per survei.</p>
+<h4>Keterkaitan</h4>
+<p>Menghubungkan riwayat kosmik (Bab 3) dengan metrik kuantitatif klasifikasi starburst (Bab 9) dan quenching (Bab 15).</p>
+<h4>Kesalahan umum</h4>
+<p>Menganggap sebaran MS 0,3 dex semata-mata kesalahan pengukuran padahal sebagian mencerminkan variasi intrinsik sejarah akresi.</p>
+<p><strong>Sumber:</strong> Speagle et al. (2014); Tacconi et al. (2020); Peng et al. (2010)</p>
+</details>
+<details>
+<summary><h3>B. Laju Pembentukan Bintang Spesifik (sSFR) dan Waktu Penggandaan</h3></summary>
+<p><strong>Brief:</strong> Memperkenalkan sSFR = SFR/M_* sebagai indikator efisiensi relatif pertumbuhan massa bintang dan waktu penggandaan massa bintang.</p>
+<h4>Tujuan</h4>
+<p>Mampu menghitung sSFR serta waktu penggandaan t_double = 1/sSFR untuk memilah galaksi aktif dari galaksi pasif.</p>
+<h4>Poin bahasan</h4>
+<ul>
+<li>Definisi sSFR = SFR / M_* (satuan yr^(-1) atau Gyr^(-1))</li>
+<li>Ambang klasik pemisah galaksi aktif vs pasif di z = 0: log10(sSFR / yr^(-1)) = -11 (atau ambang bergeser terhadap z)</li>
+<li>Perbandingan waktu penggandaan t_double = 1 / [(1 - R) sSFR] terhadap usia alam semesta t_H(z)</li>
+<li>Mengapa galaksi di atas MS menggandakan massanya jauh lebih cepat daripada waktu Hubble</li>
+</ul>
+<h4>Definisi &amp; notasi</h4>
+<p>sSFR = SFR / M_* [yr^(-1)]; t_double = 1 / [(1 - R) sSFR] (R ≈ 0,4 untuk Chabrier).</p>
+<h4>Rumus &amp; prosedur</h4>
+<p>Langkah hitung: (1) bagi SFR (M_Sun/yr) dengan M_* (M_Sun); (2) ambil log10(sSFR) untuk perbandingan dengan literatur; (3) bandingkan sSFR × t_H(z) terhadap nilai 1.</p>
+<h4>Contoh &amp; latihan</h4>
+<ul>
+<li><strong>Contoh:</strong> Sebuah galaksi dengan M_* = 5 × 10^10 M_Sun dan SFR = 2,5 M_Sun/yr memiliki sSFR = 5 × 10^(-11) yr^(-1) (log sSFR = -10,3, tergolong aktif). Dengan R = 0,4, waktu penggandaan massa bintang netonya t_double = 1 / (0,6 × 5 × 10^(-11)) ≈ 33,3 Gyr (lebih lama dari usia alam semesta).</li>
+<li><em>Latihan:</em> Tentukan status (aktif/pasif di z = 0) dan waktu penggandaan sebuah galaksi dengan M_* = 10^11 M_Sun dan SFR = 0,3 M_Sun/yr.</li>
+</ul>
+<h4>Batas Cakupan</h4>
+<p>Pemilihan ambang sSFR bergantung-redshift seperti sSFR &lt; 0,2/t_H(z) diterapkan lebih mendalam pada Bab 17.</p>
+<h4>Keterkaitan</h4>
+<p>Prasyarat langsung bagi pemetaan galaksi lembah hijau (Bab 2) dan kurva fraksi pasif (Bab 15).</p>
+<h4>Kesalahan umum</h4>
+<p>Menyimpulkan sebuah galaksi ber-sSFR = 10^(-10,8) yr^(-1) di z = 2 adalah aktif hanya karena melampaui ambang lokal 10^(-11) yr^(-1).</p>
+<p><strong>Sumber:</strong> Speagle et al. (2014); Tacconi et al. (2020); Peng et al. (2010)</p>
+</details>
+<details>
+<summary><h3>C. Waktu Deplesi Gas versus Evolusi Fraksi Gas terhadap Redshift</h3></summary>
+<p><strong>Brief:</strong> Memisahkan penyebab tingginya sSFR pada z = 2 menjadi dua faktor: melimpahnya fraksi gas f_gas dan lebih pendeknya waktu deplesi t_dep.</p>
+<h4>Tujuan</h4>
+<p>Mampu menguraikan identitas matematis sSFR = (f_gas / (1 - f_gas)) / t_dep pada data observasi.</p>
+<h4>Poin bahasan</h4>
+<ul>
+<li>Identitas aljabar: SFR/M_* = (M_g/M_*) / (M_g/SFR) = μ_gas / t_dep</li>
+<li>Rasio gas terhadap bintang μ_gas = M_g/M_* meningkat drastis dari ~0,1 (z = 0) menjadi ~1–2 (z = 2)</li>
+<li>Waktu deplesi molekuler t_dep,H2 hanya memendek perlahan dari ~2 Gyr (z = 0) menjadi ~0,5–0,8 Gyr (z = 2)</li>
+<li>Kesimpulan survei PHIBSS (Tacconi et al. 2013, 2020): melimpahnya gas adalah pendorong dominan tingginya SFR di cosmic noon</li>
+</ul>
+<h4>Definisi &amp; notasi</h4>
+<p>μ_gas = M_g / M_* = f_gas / (1 - f_gas); sSFR = μ_gas / t_dep.</p>
+<h4>Rumus &amp; prosedur</h4>
+<p>Langkah dekomposisi: (1) hitung rasio μ_gas pada dua redshift berbeda; (2) hitung rasio t_dep; (3) periksa mana yang memberikan kontribusi faktor lebih besar terhadap kenaikan sSFR.</p>
+<h4>Contoh &amp; latihan</h4>
+<ul>
+<li><strong>Contoh:</strong> Apabila μ_gas naik dari 0,10 (z = 0) ke 1,00 (z = 2) (faktor 10×) dan t_dep turun dari 2,0 Gyr ke 0,7 Gyr (faktor ~2,9×), maka kenaikan total sSFR adalah 10 × 2,9 = 29×—cocok dengan observasi MS!</li>
+<li><em>Latihan:</em> Jika sebuah galaksi deret utama di z = 1 memiliki μ_gas = 0,4 dan t_dep = 1,0 Gyr, hitung nilai log10(sSFR / yr^(-1))-nya.</li>
+</ul>
+<h4>Batas Cakupan</h4>
+<p>Rincian ketergantungan t_dep pada ukuran efektif galaksi R_e hanya disinggung secara kualitatif.</p>
+<h4>Keterkaitan</h4>
+<p>Menghubungkan hukum molekuler (Bab 6B) dengan evolusi MS (Subbab 7A) serta transisi ke mode starburst (Bab 9).</p>
+<h4>Kesalahan umum</h4>
+<p>Mengasumsikan kenaikan sSFR 30× pada z = 2 berarti efisiensi pembentukan bintang meningkat 30×.</p>
+<p><strong>Sumber:</strong> Speagle et al. (2014); Tacconi et al. (2020); Peng et al. (2010)</p>
+</details>
+<details>
+<summary><h3>D. Penyimpangan dari Deret Utama: Starburst versus Quenched</h3></summary>
+<p><strong>Brief:</strong> Menggunakan jarak vertikal terhadap MS (ΔMS) untuk mengklasifikasikan mode pertumbuhan galaksi secara objektif.</p>
+<h4>Tujuan</h4>
+<p>Mampu menghitung ΔMS = log10(SFR / SFR_MS) dan mengidentifikasi batas starburst serta ambang pasif.</p>
+<h4>Poin bahasan</h4>
+<ul>
+<li>Mode normal (MS): |ΔMS| ≤ 0,3–0,5 dex (menyumbang ~85–90% total pembentukan bintang kosmik)</li>
+<li>Mode starburst: ΔMS ≥ +0,6 dex (SFR ≥ 4× SFR_MS pada M_* dan z sama)</li>
+<li>Galaksi di bawah MS (sub-MS / lembah hijau): -1,0 &lt; ΔMS &lt; -0,5 dex</li>
+<li>Galaksi pasif/quenched: ΔMS ≤ -1,0 dex (SFR ≤ 10% SFR_MS)</li>
+</ul>
+<h4>Definisi &amp; notasi</h4>
+<p>ΔMS = log10(SFR) - log10(SFR_MS(M_*, z)) dalam satuan dex.</p>
+<h4>Rumus &amp; prosedur</h4>
+<p>Prosedur klasifikasi: (1) hitung SFR_MS dari rumus Speagle atau kurva survei pada (M_*, z); (2) hitung selisih logaritmik ΔMS; (3) tentukan apakah objek berada pada rezim starburst, MS, transisi, atau pasif.</p>
+<h4>Contoh &amp; latihan</h4>
+<ul>
+<li><strong>Contoh:</strong> Untuk M_* = 10^10 M_Sun di z = 0 (SFR_MS ≈ 0,66 M_Sun/yr), sebuah galaksi dengan SFR = 6,6 M_Sun/yr memiliki ΔMS = +1,0 dex (starburst kuat). Galaksi dengan SFR = 0,04 M_Sun/yr memiliki ΔMS ≈ -1,22 dex (pasif/quenched).</li>
+<li><em>Latihan:</em> Tentukan batas minimal SFR (dalam M_Sun/yr) agar sebuah galaksi bermassa 10^10 M_Sun di z = 2 (SFR_MS ≈ 24,8 M_Sun/yr) digolongkan sebagai starburst (ΔMS ≥ +0,6 dex).</li>
+</ul>
+<h4>Batas Cakupan</h4>
+<p>Tidak membedakan jenis pemicu starburst (merger mayor vs interaksi minor vs bar) karena dibahas lengkap pada Bab 9.</p>
+<h4>Keterkaitan</h4>
+<p>Menjadi tolok ukur kuantitatif untuk Bab 9 (starburst) dan Bab 15 (quenching).</p>
+<h4>Kesalahan umum</h4>
+<p>Menyebut setiap galaksi dengan SFR &gt; 10 M_Sun/yr sebagai starburst tanpa memeriksa massa bintang M_* dan redshift z-nya.</p>
+<p><strong>Sumber:</strong> Speagle et al. (2014); Tacconi et al. (2020); Peng et al. (2010)</p>
+</details>
+<details>
+<summary><h3>E. Stabilitas Siklus Hidup dan Osilasi Galaksi di Sekitar MS</h3></summary>
+<p><strong>Brief:</strong> Menganalisis bagaimana pemadatan gas (compaction), umpan balik, dan akresi baru membuat galaksi berosilasi melintasi pita MS sebelum padam permanen.</p>
+<h4>Tujuan</h4>
+<p>Mampu menjelaskan hubungan antara pergeseran radial ΔMS dan variasi fraksi gas maupun kekompakan inti.</p>
+<h4>Poin bahasan</h4>
+<ul>
+<li>Fase kompaksi basah (wet compaction): gas mengalir ke pusat, menaikkan Σ_SFR dan menggeser galaksi ke tepi atas MS</li>
+<li>Fase deplesi sementara: umpan balik bintang/AGN mengusir gas pusat, menggeser galaksi ke tepi bawah MS</li>
+<li>Selama pasokan halo dingin masih besar, galaksi dapat bangkit kembali menuju pita MS</li>
+<li>Saat halo melampaui M_shock, siklus osilasi berakhir dan galaksi jatuh permanen ke deret merah</li>
+</ul>
+<h4>Definisi &amp; notasi</h4>
+<p>Gradien vertikal ΔMS dihubungkan secara kualitatif dengan rasio waktu deplesi terhadap waktu akresi t_dep / t_acc.</p>
+<h4>Rumus &amp; prosedur</h4>
+<p>Analisis trajektori: (1) petakan jalur galaksi pada bidang (log M_*, ΔMS); (2) tandai segmen kenaikan (compaction/starburst) dan segmen penurunan (deplesi/feedback); (3) identifikasi titik belok permanen menuju ΔMS &lt; -1,0.</p>
+<h4>Contoh &amp; latihan</h4>
+<ul>
+<li><strong>Contoh:</strong> Sebuah galaksi M_* = 10^10 M_Sun mengalami episode starburst 100 Myr dengan SFR = 5× SFR_MS sebelum umpan balik menurunkan SFR ke 0,5× SFR_MS selama 400 Myr; rata-rata sebarannya tetap membentuk pita MS dengan dispersi ~0,3 dex.</li>
+<li><em>Latihan:</em> Jelaskan mengapa dispersi pita MS tetap kecil (~0,3 dex) meskipun masing-masing galaksi secara individu mengalami naik-turun SFR akibat akresi bergumpal.</li>
+</ul>
+<h4>Batas Cakupan</h4>
+<p>Rincian kuantitatif simulasi hidrodinamika zoom-in untuk pelacakan partikel per galaksi dibahas di Bab 18.</p>
+<h4>Keterkaitan</h4>
+<p>Menutup rangkaian pertumbuhan gas–bintang (Bab 4–7) sebelum masuk ke pengayaan unsur kimiawi (Bab 8).</p>
+<h4>Kesalahan umum</h4>
+<p>Membayangkan evolusi galaksi pada MS sebagai kurva mulus monotonik tanpa fluktuasi episodis.</p>
+<p><strong>Sumber:</strong> Speagle et al. (2014); Tacconi et al. (2020); Peng et al. (2010)</p>
+</details>
+</details>
+
+<details>
+<summary><h2>Bab 8: Evolusi Kimiawi Galaksi: Kotak Tertutup hingga Aliran Terbuka</h2></summary>
+<p><strong>Catatan:</strong> Bab ini melacak bagaimana siklus kelahiran dan kematian bintang memperkaya gas dengan unsur berat (logam), serta memakai distribusi metalisitas untuk mengungkap sejarah aliran masuk dan keluar gas sebuah galaksi.</p>
+<details>
+<summary><h3>A. Model Kotak Tertutup (Closed-Box) dan Masalah Katai G</h3></summary>
+<p><strong>Brief:</strong> Menurunkan solusi analitik pengayaan logam untuk sistem terisolasi tanpa aliran masuk/keluar serta menjelaskan mengapa model ini gagal di lingkungan Tata Surya.</p>
+<h4>Tujuan</h4>
+<p>Mampu menghitung metalisitas gas Z(μ) dan distribusi metalisitas bintang (MDF) pada model kotak tertutup.</p>
+<h4>Poin bahasan</h4>
+<ul>
+<li>Asumsi: daur ulang instan (instantaneous recycling), pencampuran homogen, massa total konstan (M_g + M_* = M_tot)</li>
+<li>Hasil kunci Schmidt (1963) / Tinsley (1980): Z = -y ln(f_g) dengan y adalah hasil unsur (yield) per generasi bintang</li>
+<li>Prediksi jumlah bintang bermetalisitas rendah: fraksi bintang dengan logam &lt; Z sebanding dengan (1 - exp(-Z/y))</li>
+<li>Masalah Katai G: observasi lingkungan Matahari memiliki jauh lebih sedikit bintang berlogam rendah dibanding prediksi closed-box</li>
+</ul>
+<h4>Definisi &amp; notasi</h4>
+<p>f_g = M_g / (M_g + M_*); Z(f_g) = -y ln(f_g); fraksi massa bintang M_*(&lt;Z) / M_*,tot = [1 - exp(-Z/y)] / [1 - exp(-Z_now/y)].</p>
+<h4>Rumus &amp; prosedur</h4>
+<p>Langkah hitung: (1) pastikan nilai yield y (tipikal y ≈ 0,01–0,02, dekat Z_Sun ≈ 0,014); (2) hitung Z gas dari fraksi gas f_g; (3) bandingkan prediksi bintang berlogam &lt; 0,25 Z_now terhadap data observasi.</p>
+<h4>Contoh &amp; latihan</h4>
+<ul>
+<li><strong>Contoh:</strong> Untuk kotak tertutup dengan y = 0,014 dan fraksi gas tersisa f_g = 0,20, metalisitas gas mencapai Z = -0,014 × ln(0,20) ≈ 0,0225 (~1,6 Z_Sun). Model ini memprediksi fraksi bintang berlogam < 0,25 Z_now sekitar (1 - e^(-0,40))/(1 - e^(-1,61)) ≈ 41%, jauh melampaui data lokal (<10%).</li>
+<li><em>Latihan:</em> Hitung metalisitas gas Z (dalam satuan y) ketika 90% massa gas awal sebuah kotak tertutup telah diubah menjadi bintang (f_g = 0,10).</li>
+</ul>
+<h4>Batas Cakupan</h4>
+<p>Perhitungan nukleosintesis spesifik per isotop bintang masif/AGB dan SN Ia berada pada fisika bintang.</p>
+<h4>Keterkaitan</h4>
+<p>Menghubungkan neraca massa sistem terbuka (Bab 1B) dengan diagnosis historis aliran gas (Subbab 8B–8C).</p>
+<h4>Kesalahan umum</h4>
+<p>Mengabaikan ketergantungan yield efektif terhadap bentuk fungsi massa awal bintang (IMF) saat membandingkan model antar-galaksi.</p>
+<p><strong>Sumber:</strong> Schmidt (1963); Tinsley (1980); Tremonti et al. (2004); Mannucci et al. (2010); Lilly et al. (2013)</p>
+</details>
+<details>
+<summary><h3>B. Model Kotak Bocor (Leaky Box) dan Yield Efektif</h3></summary>
+<p><strong>Brief:</strong> Memperkenalkan aliran keluar gas (outflow) akibat umpan balik untuk menjelaskan penurunan yield efektif pada galaksi bermassa rendah.</p>
+<h4>Tujuan</h4>
+<p>Mampu menghitung metalisitas gas dan yield efektif y_eff = y / (1 + η_w / (1 - R)) pada model leaky box.</p>
+<h4>Poin bahasan</h4>
+<ul>
+<li>Gas keluar membawa logam menjauh dari galaksi dengan faktor pemuatan massa η_w = M_dot_out / SFR</li>
+<li>Solusi tetap berbentuk logaritmik Z = -y_eff ln(f_g), tetapi dengan yield efektif lebih kecil daripada yield sejati y</li>
+<li>Mengapa galaksi kerdil bermassa rendah memiliki yield efektif rendah (sumur potensial dangkal mudah kehilangan logam)</li>
+<li>Perbandingan terukur y_eff sebagai penanda langsung kuatnya angin galaksi</li>
+</ul>
+<h4>Definisi &amp; notasi</h4>
+<p>y_eff = y / [1 + η_w / (1 - R)]; Z = -y_eff ln(f_g).</p>
+<h4>Rumus &amp; prosedur</h4>
+<p>Langkah hitung: (1) hitung faktor pengurang dari η_w dan R ≈ 0,4; (2) peroleh y_eff; (3) jika Z dan f_g teramati, balikkan rumus untuk menaksir batas bawah faktor pemuatan massa η_w.</p>
+<h4>Contoh &amp; latihan</h4>
+<ul>
+<li><strong>Contoh:</strong> Sebuah galaksi kerdil dengan yield sejati y = 0,015, R = 0,4, dan angin kuat η_w = 2,4 memiliki yield efektif y_eff = 0,015 / [1 + 2,4 / 0,6] = 0,015 / 5 = 0,003 (lima kali lebih rendah daripada model kotak tertutup!).</li>
+<li><em>Latihan:</em> Bila suatu galaksi memiliki Z = 0,007 dan f_g = 0,50, hitung yield efektifnya dan tafsirkan apakah galaksi tersebut cenderung tertutup atau mengalami kebocoran gas/akresi.</li>
+</ul>
+<h4>Batas Cakupan</h4>
+<p>Rincian mekanisme peluncuran angin galaksi oleh supernova dan radiasi dibahas secara fisis di Bab 10.</p>
+<h4>Keterkaitan</h4>
+<p>Menjelaskan secara kuantitatif kemiringan hubungan massa–metalisitas (Subbab 8D).</p>
+<h4>Kesalahan umum</h4>
+<p>Menganggap y_eff rendah selalu membuktikan adanya outflow kuat padahal pengenceran akibat akresi gas murni (inflow) juga menurunkan y_eff.</p>
+<p><strong>Sumber:</strong> Schmidt (1963); Tinsley (1980); Tremonti et al. (2004); Mannucci et al. (2010); Lilly et al. (2013)</p>
+</details>
+<details>
+<summary><h3>C. Model Akresi Terbuka (Accreting Box) dan Solusi Masalah Katai G</h3></summary>
+<p><strong>Brief:</strong> Menjelaskan bagaimana masuknya gas miskin logam secara terus-menerus menyeimbangkan produksi logam dan memecahkan masalah Katai G.</p>
+<h4>Tujuan</h4>
+<p>Mampu menafsirkan solusi kesetimbangan Z_eq pada sistem terbuka dengan aliran masuk dan keluar bersamaan.</p>
+<h4>Poin bahasan</h4>
+<ul>
+<li>Gas primordial/miskin logam masuk (Z_in ≈ 0) mengencerkan ISM sekaligus menjaga stok bahan bakar</li>
+<li>Pada model kotak berakresi murni (Tinsley 1980), metalisitas mendekati nilai asimtotik Z → y</li>
+<li>Dengan aliran masuk dan keluar bersamaan (gas-regulator model, Lilly et al. 2013): Z_eq ≈ y / [1 + η_w/(1 - R)] pada kondisi tunak</li>
+<li>Distribusi metalisitas bintang menjadi jauh lebih sempit dan puncak rendah-logam menghilang</li>
+</ul>
+<h4>Definisi &amp; notasi</h4>
+<p>Persamaan neraca logam: d(M_g Z)/dt = Z_in M_dot_in + y (1 - R) SFR - Z (1 - R + η_w) SFR; nilai tunak (dZ/dt = 0, Z_in = 0): Z_eq = y (1 - R) / (1 - R + η_w).</p>
+<h4>Rumus &amp; prosedur</h4>
+<p>Langkah analisis: (1) periksa syarat dM_g/dt ≈ 0 dan dZ/dt ≈ 0; (2) bandingkan Z_eq terhadap y; (3) tafsirkan penurunan Z saat galaksi menerima lonjakan gas segar (inflow starburst).</p>
+<h4>Contoh &amp; latihan</h4>
+<ul>
+<li><strong>Contoh:</strong> Untuk galaksi berakresi kuasi-tunak dengan y = 0,020, R = 0,4, dan η_w = 0,6, metalisitas gas kesetimbangannya stabil di Z_eq = 0,020 × 0,6 / (0,6 + 0,6) = 0,010 (~0,7 Z_Sun) berapa pun lamanya pembentukan bintang berlangsung.</li>
+<li><em>Latihan:</em> Tentukan bagaimana perubahan mendadak faktor pemuatan angin η_w dari 0,6 ke 1,8 mengubah metalisitas kesetimbangan Z_eq.</li>
+</ul>
+<h4>Batas Cakupan</h4>
+<p>Pengaruh jeda waktu nukleosintesis SN Ia untuk besi [Fe/H] dibahas terpisah pada Subbab 8F.</p>
+<h4>Keterkaitan</h4>
+<p>Menghubungkan model bathtub (Bab 1B) dengan pengamatan hubungan fundamental FMR (Subbab 8D).</p>
+<h4>Kesalahan umum</h4>
+<p>Mengasumsikan metalisitas galaksi selalu meningkat tanpa batas seiring bertambahnya waktu.</p>
+<p><strong>Sumber:</strong> Schmidt (1963); Tinsley (1980); Tremonti et al. (2004); Mannucci et al. (2010); Lilly et al. (2013)</p>
+</details>
+<details>
+<summary><h3>D. Hubungan Massa–Metalisitas (MZR) dan Relasi Fundamental (FMR)</h3></summary>
+<p><strong>Brief:</strong> Membahas korelasi ketat antara massa bintang M_* dan metalisitas gas 12 + log(O/H) beserta ketergantungan sekundernya pada SFR.</p>
+<h4>Tujuan</h4>
+<p>Mampu menafsirkan bentuk MZR dan menjelaskan mengapa pada M_* tetap, galaksi ber-SFR tinggi cenderung bermetalisitas lebih rendah.</p>
+<h4>Poin bahasan</h4>
+<ul>
+<li>MZR (Tremonti et al. 2004): 12 + log(O/H) naik cepat di massa rendah lalu mendatar di M_* &gt; 10^10,5 M_Sun</li>
+<li>Pada redshift lebih tinggi (z ≈ 2), seluruh kurva MZR bergeser ke bawah (~0,2–0,3 dex) akibat tingginya fraksi gas dan inflow</li>
+<li>Fundamental Metallicity Relation (FMR, Mannucci et al. 2010): penyebaran MZR berkurang saat memasukkan SFR</li>
+<li>Tafsir fisis: lonjakan inflow gas miskin logam secara serentak memicu SFR naik dan mengencerkan oksigen ISM</li>
+</ul>
+<h4>Definisi &amp; notasi</h4>
+<p>Skala logaritmik kelimpahan oksigen: 12 + log10(O/H) (nilai Matahari ≈ 8,69); parameter FMR μ_0,32 = log10(M_*) - 0,32 log10(SFR).</p>
+<h4>Rumus &amp; prosedur</h4>
+<p>Langkah pembacaan: (1) periksa kalibrasi oksigen yang dipakai (mis. R_23, N2, atau O3N2) agar tidak mencampur skala; (2) plot 12 + log(O/H) terhadap log(M_*); (3) periksa residu metalisitas terhadap ΔMS.</p>
+<h4>Contoh &amp; latihan</h4>
+<ul>
+<li><strong>Contoh:</strong> Dua galaksi bermassa M_* = 10^9,5 M_Sun memiliki perbedaan SFR faktor 10 (log SFR = 0,0 vs +1,0). Menurut FMR dengan α = 0,32, galaksi yang lebih aktif diperkirakan berada pada μ_0,32 lebih rendah 0,32 dex, sehingga metalisitas gasnya lebih rendah akibat pengenceran akresi.</li>
+<li><em>Latihan:</em> Mengapa membandingkan nilai 12 + log(O/H) dari dua survei yang berbeda kalibrator garis emisi sering menimbulkan pergeseran sistematis hingga 0,3–0,6 dex?</li>
+</ul>
+<h4>Batas Cakupan</h4>
+<p>Detail teknik kalibrasi rasio garis terlarang [O III]/[O II]/[N II] dirujuk ke buku spektroskopi nebula (Buku 28).</p>
+<h4>Keterkaitan</h4>
+<p>Menjadi jembatan penting untuk mendeteksi jejak inflow/outflow gas pada Bab 9 dan 10.</p>
+<h4>Kesalahan umum</h4>
+<p>Menghindari koreksi kalibrator saat membandingkan evolusi MZR dari z = 0 menuju z &gt; 2.</p>
+<p><strong>Sumber:</strong> Schmidt (1963); Tinsley (1980); Tremonti et al. (2004); Mannucci et al. (2010); Lilly et al. (2013)</p>
+</details>
+<details>
+<summary><h3>E. Gradien Metalisitas Radial dan Evolusi Inside-Out</h3></summary>
+<p><strong>Brief:</strong> Menganalisis distribusi spasial unsur berat dari pusat hingga tepi luar cakram untuk membedah pola pertumbuhan galaksi.</p>
+<h4>Tujuan</h4>
+<p>Mampu menafsirkan gradien metalisitas negatif normal serta perataan (flattening) gradien akibat penggabungan atau aliran radial.</p>
+<h4>Poin bahasan</h4>
+<ul>
+<li>Cakram spiral normal menunjukkan gradien negatif (~-0,04 hingga -0,08 dex/kpc): pusat lebih kaya logam daripada pinggiran</li>
+<li>Penjelasan alami: pertumbuhan inside-out (pusat membentuk bintang dan mendaur ulang gas lebih cepat daripada tepi luar)</li>
+<li>Interaksi dan merger mendorong gas miskin logam dari pinggiran ke pusat, meratakan atau membalik gradien metalisitas</li>
+<li>Pemanfaatan survei IFU (MaNGA, CALIFA) untuk memetakan profil kimiawi 2D</li>
+</ul>
+<h4>Definisi &amp; notasi</h4>
+<p>Gradien radial ∇(O/H) = d[12 + log(O/H)] / dR (dalam dex/kpc atau dinormalisasi terhadap jari-jari efektif dex/R_e).</p>
+<h4>Rumus &amp; prosedur</h4>
+<p>Prosedur hitung: (1) bagi cakram menjadi cincin-cincin konsentris R/R_e; (2) ukur 12 + log(O/H) tiap cincin; (3) lakukan regresi linear untuk mendapatkan kemiringan gradien dan bandingkan dengan nilai acuan.</p>
+<h4>Contoh &amp; latihan</h4>
+<ul>
+<li><strong>Contoh:</strong> Apabila sebuah galaksi spiral memiliki 12 + log(O/H) = 8,85 di R = 1 kpc dan 8,45 di R = 9 kpc, maka gradien metalisitas radialnya adalah (8,45 - 8,85) / (9 - 1) = -0,050 dex/kpc (khas pertumbuhan inside-out).</li>
+<li><em>Latihan:</em> Jelaskan bagaimana keberadaan galaksi interaksi bergradien datar/positif dapat digunakan sebagai penanda tidak langsung peristiwa pengaliran gas menuju inti.</li>
+</ul>
+<h4>Batas Cakupan</h4>
+<p>Rincian teknik pengamatan spektroskopi medan integral (IFU) dibahas pada literatur instrumentasi.</p>
+<h4>Keterkaitan</h4>
+<p>Menghubungkan model kimiawi satu-zona (Subbab 8A–8D) dengan proses migrasi radial (Bab 13) dan merger (Bab 12).</p>
+<h4>Kesalahan umum</h4>
+<p>Membandingkan gradien dalam dex/kpc tanpa normalisasi ukuran R_e antara galaksi kerdil dan spiral raksasa.</p>
+<p><strong>Sumber:</strong> Schmidt (1963); Tinsley (1980); Tremonti et al. (2004); Mannucci et al. (2010); Lilly et al. (2013)</p>
+</details>
+<details>
+<summary><h3>F. Rasio [α/Fe] sebagai Jam Durasi Pembentukan Bintang</h3></summary>
+<p><strong>Brief:</strong> Memanfaatkan jeda waktu antara ledakan Supernova Tipe II (penghasil unsur α) dan Supernova Tipe Ia (penghasil Fe) untuk mengukur lamanya galaksi membentuk bintang.</p>
+<h4>Tujuan</h4>
+<p>Mampu menafsirkan nilai [α/Fe] tinggi pada galaksi eliptik masif sebagai bukti durasi pembentukan bintang yang singkat (&lt; 1 Gyr).</p>
+<h4>Poin bahasan</h4>
+<ul>
+<li>SN II (bintang masif O/B) meledak dalam ~3–30 Myr dan mendominasi produksi oksigen, magnesium, silikon (unsur α)</li>
+<li>SN Ia (katai putih biner) memiliki jeda waktu lebih panjang (~0,1–1+ Gyr) dan menyumbang mayoritas besi (Fe)</li>
+<li>Galaksi yang membentuk bintang cepat lalu padam (&lt; 1 Gyr) mengunci nilai [α/Fe] tinggi (~+0,2 hingga +0,4 dex)</li>
+<li>Galaksi yang membentuk bintang perlahan (&gt; 3–5 Gyr) mengalami pengayaan Fe oleh SN Ia sehingga [α/Fe] mendekati 0</li>
+</ul>
+<h4>Definisi &amp; notasi</h4>
+<p>[α/Fe] = log10(N_α / N_Fe)_bintang - log10(N_α / N_Fe)_Sun (notasi braket desimal/dex).</p>
+<h4>Rumus &amp; prosedur</h4>
+<p>Prosedur penafsiran: (1) ukur kekuatan indeks serapan Mgb (sensitif Mg/α) dan Fe5270/Fe5335; (2) cocokkan terhadap model SSP α-enhanced; (3) gunakan [α/Fe] sebagai proksi kasar batas atas durasi starburst Δt_SF.</p>
+<h4>Contoh &amp; latihan</h4>
+<ul>
+<li><strong>Contoh:</strong> Sebuah galaksi eliptik masif memiliki [Mg/Fe] = +0,30 dex (rasio Mg/Fe sekitar 10^0,30 ≈ 2,0 kali rasio Matahari), mengindikasikan sebagian besar bintangnya lahir secara cepat dalam waktu Δt_SF < 1 Gyr sebelum quenching mematikan kontribusi pengayaan SN Ia.</li>
+<li><em>Latihan:</em> Bandingkan ekspektasi nilai [α/Fe] antara tonjolan masif Bima Sakti yang terbentuk cepat dan piringan tipis lokal yang telah membentuk bintang selama ~8–10 Gyr.</li>
+</ul>
+<h4>Batas Cakupan</h4>
+<p>Rincian variasi saluran ledakan biner SN Ia (single vs double degenerate) berada pada bidang astrofisika bintang.</p>
+<h4>Keterkaitan</h4>
+<p>Bukti independen utama yang mendukung fenomena downsizing (Bab 3C) dan menjadi alat uji penuaan spektral pada Bab 16.</p>
+<h4>Kesalahan umum</h4>
+<p>Menganggap [α/Fe] tinggi hanya disebabkan oleh rendahnya metalisitas keseluruhan tanpa mengaitkannya dengan skala waktu quenching.</p>
+<p><strong>Sumber:</strong> Schmidt (1963); Tinsley (1980); Tremonti et al. (2004); Mannucci et al. (2010); Lilly et al. (2013)</p>
+</details>
+</details>
+
+<details>
+<summary><h2>Bab 9: Ledakan Pembentukan Bintang (Starburst) dan Pemicunya</h2></summary>
+<p><strong>Catatan:</strong> Bab ini mengkaji fase paling energetik dan singkat dalam evolusi galaksi—starburst—yang mengubah cadangan gas raksasa menjadi bintang baru dengan laju ekstrem dan waktu deplesi jauh di bawah usia alam semesta.</p>
+<details>
+<summary><h3>A. Definisi Kuantitatif dan Parameter Waktu Starburst</h3></summary>
+<p><strong>Brief:</strong> Menetapkan kriteria objektif starburst berdasarkan waktu deplesi gas, parameter Scalo b, dan jarak dari deret utama (ΔMS).</p>
+<h4>Tujuan</h4>
+<p>Mampu membedakan starburst sejati dari galaksi normal ber-SFR besar menggunakan parameter Scalo b dan t_dep.</p>
+<h4>Poin bahasan</h4>
+<ul>
+<li>Parameter lahir bintang Scalo b = SFR_now / &lt;SFR_past&gt; (starburst bila b ≫ 1, tipikal b ≥ 2–3)</li>
+<li>Waktu deplesi sangat pendek: t_dep ≈ 10^7–10^8 yr (jauh di bawah t_H ≈ 1,4 × 10^10 yr)</li>
+<li>Lompatan di atas deret utama ΔMS ≥ +0,6 dex</li>
+<li>Mengapa starburst bersifat sementara dan jarang ditemukan di populasi lokal (duty cycle kecil)</li>
+</ul>
+<h4>Definisi &amp; notasi</h4>
+<p>b = SFR / (M_* / t_eff) dan t_burst = M_g / SFR.</p>
+<h4>Rumus &amp; prosedur</h4>
+<p>Prosedur identifikasi: (1) hitung t_dep = M_g / SFR; (2) evaluasi b dengan t_eff ≈ 10 Gyr di lokal; (3) periksa ΔMS terhadap MS Speagle; (4) jika minimal dua kriteria terpenuhi, klasifikasikan sebagai starburst.</p>
+<h4>Contoh &amp; latihan</h4>
+<ul>
+<li><strong>Contoh:</strong> Sebuah galaksi dengan M_* = 3 × 10^10 M_Sun, M_g = 3 × 10^9 M_Sun, dan SFR = 60 M_Sun/yr memiliki waktu deplesi t_dep = 50 Myr dan parameter Scalo b (di z=0, rata-rata 3 M_Sun/yr selama 10 Gyr) = 60 / 3 = 20—jelas merupakan starburst ekstrem!</li>
+<li><em>Latihan:</em> Hitung berapa persen maksimal usia alam semesta (13,8 Gyr) yang dapat dihabiskan galaksi di atas dalam fase starburst bila tidak ada pasokan gas baru.</li>
+</ul>
+<h4>Batas Cakupan</h4>
+<p>Rincian fisika populasi bintang tunggal Wolf–Rayet dan spektrum gugus bintang super (SSC) berada di luar cakupan bab ini.</p>
+<h4>Keterkaitan</h4>
+<p>Mengambil ukuran tolok ukur ΔMS dari Bab 7D dan menghubungkannya dengan umpan balik bintang masif pada Bab 10.</p>
+<h4>Kesalahan umum</h4>
+<p>Menyebut seluruh galaksi masif di z = 2 dengan SFR = 50 M_Sun/yr sebagai starburst padahal nilai tersebut normal pada MS di z = 2.</p>
+<p><strong>Sumber:</strong> Kennicutt (1998); Thompson, Quataert & Murray (2005); Toomre & Toomre (1972)</p>
+</details>
+<details>
+<summary><h3>B. LIRG, ULIRG, dan Konversi Fluks Inframerah Jauh</h3></summary>
+<p><strong>Brief:</strong> Menguraikan kelas galaksi paling bercahaya di inframerah lokal dan hubungannya dengan pemanasan debu oleh bintang muda tertutup.</p>
+<h4>Tujuan</h4>
+<p>Mampu menghitung SFR dari luminositas inframerah total L_IR (8–1000 μm) menggunakan kalibrasi Kennicutt (1998).</p>
+<h4>Poin bahasan</h4>
+<ul>
+<li>Klasifikasi: LIRG (10^11 ≤ L_IR &lt; 10^12 L_Sun), ULIRG (10^12 ≤ L_IR &lt; 10^13 L_Sun), HyLIRG (&gt; 10^13 L_Sun)</li>
+<li>Mayoritas ULIRG lokal adalah sistem interaksi/merger kuat yang memampatkan gas ke wilayah pusat &lt; 1 kpc</li>
+<li>Kontribusi energi ganda: pemanasan debu oleh starburst vs oleh torus AGN tersembunyi</li>
+<li>Peran populasi serupa di z &gt; 1 sebagai submillimeter galaxies (SMGs)</li>
+</ul>
+<h4>Definisi &amp; notasi</h4>
+<p>Kalibrasi Kennicutt (1998): SFR [M_Sun/yr] = 4,5 × 10^(-44) × L_IR [erg/s] ≈ 1,72 × 10^(-10) × (L_IR / L_Sun) (IMF Salpeter; ~1,08 × 10^(-10) untuk Chabrier).</p>
+<h4>Rumus &amp; prosedur</h4>
+<p>Langkah hitung: (1) pastikan L_IR terintegrasi pada 8–1000 μm; (2) periksa potensi kontaminasi AGN (f_AGN); (3) hitung SFR = kalibrasi × (1 - f_AGN) × L_IR.</p>
+<h4>Contoh &amp; latihan</h4>
+<ul>
+<li><strong>Contoh:</strong> Sebuah ULIRG murni starburst dengan L_IR = 1,5 × 10^12 L_Sun menghasilkan SFR ≈ 1,72 × 10^(-10) × 1,5 × 10^12 ≈ 258 M_Sun/yr (Salpeter) atau ~162 M_Sun/yr (Chabrier). Jika 30% L_IR berasal dari AGN, nilai SFR turun menjadi ~181 M_Sun/yr (Salpeter).</li>
+<li><em>Latihan:</em> Hitung batas minimal SFR (IMF Chabrier) bagi sebuah LIRG dengan L_IR = 1,0 × 10^11 L_Sun apabila 100% luminositasnya berasal dari pembentukan bintang.</li>
+</ul>
+<h4>Batas Cakupan</h4>
+<p>Rincian komposisi kimiawi butir debu PAH dan silikat dibahas pada Buku 28.</p>
+<h4>Keterkaitan</h4>
+<p>Menghubungkan diagnostik multi-panjang gelombang (Bab 1E) dengan pemicu merger pada Bab 12.</p>
+<h4>Kesalahan umum</h4>
+<p>Mengabaikan kontribusi pemanasan debu oleh AGN tersembunyi saat mengonversi L_IR ke SFR pada ULIRG.</p>
+<p><strong>Sumber:</strong> Kennicutt (1998); Thompson, Quataert & Murray (2005); Toomre & Toomre (1972)</p>
+</details>
+<details>
+<summary><h3>C. Torsi Gravitasi dan Kompresi Gas Inti pada Interaksi Galaksi</h3></summary>
+<p><strong>Brief:</strong> Menjelaskan mekanisme fisis bagaimana interaksi pasang surut dan merger menghilangkan momentum sudut gas sehingga runtuh ke pusat galaksi.</p>
+<h4>Tujuan</h4>
+<p>Mampu menjelaskan hubungan antara torsi pasang surut, aliran gas radial, dan peningkatan densitas permukaan pusat Σ_g.</p>
+<h4>Poin bahasan</h4>
+<ul>
+<li>Torsi gravitasi dari bintang/halo pendamping mengacaukan simetri cakram</li>
+<li>Perbedaan fase antara gumpalan bintang dan gas menimbulkan gaya tarik (shock dissipation) pada gas</li>
+<li>Gas kehilangan momentum sudut secara cepat dan jatuh ke skala radius ratusan parsec di pusat</li>
+<li>Kenaikan Σ_g ekstrem memicu pembentukan bintang melampaui ambang starburst serta memberi makan SMBH</li>
+</ul>
+<h4>Definisi &amp; notasi</h4>
+<p>Perkiraan gaya pasang surut F_tide ∝ G M_pert R / d^3 (bergantung pangkat tiga terbalik jarak pisah d).</p>
+<h4>Rumus &amp; prosedur</h4>
+<p>Urutan mekanisme: (1) perlintasan perisentrum pertama memicu torsi dan ekor pasang surut; (2) ketidakseimbangan fase mendorong gas ke pusat; (3) kompresi memicu puncak SFR; (4) puncak kedua terjadi saat penggabungan inti akhir.</p>
+<h4>Contoh &amp; latihan</h4>
+<ul>
+<li><strong>Contoh:</strong> Jika jarak pisah d antara dua galaksi berkurang setengahnya dari 40 kpc menjadi 20 kpc saat menuju penggabungan inti, kekuatan gaya pasang surut melonjak sebesar 2^3 = 8 kali lipat, mempercepat runtuhnya gas ke wilayah inti.</li>
+<li><em>Latihan:</em> Mengapa gas lebih efisien kehilangan momentum sudut dan terkonsentrasi di pusat dibandingkan bintang selama interaksi galaksi?</li>
+</ul>
+<h4>Batas Cakupan</h4>
+<p>Rincian kinematika bintang sisa merger dan profil Sérsic eliptik dibahas lengkap pada Bab 12.</p>
+<h4>Keterkaitan</h4>
+<p>Menghubungkan definisi starburst (Subbab 9A) dengan dinamika merger mayor (Bab 12) dan penyalaan kuasar (Bab 11).</p>
+<h4>Kesalahan umum</h4>
+<p>Menganggap setiap interaksi galaksi langsung memicu starburst seketika tanpa memperhitungkan geometri orbit (prograde vs retrograde) dan fraksi gas.</p>
+<p><strong>Sumber:</strong> Kennicutt (1998); Thompson, Quataert & Murray (2005); Toomre & Toomre (1972)</p>
+</details>
+<details>
+<summary><h3>D. Pemicu Internal: Batang Galaksi dan Cakram Kaya Gas di z Tinggi</h3></summary>
+<p><strong>Brief:</strong> Menunjukkan bahwa starburst skala menengah hingga kuat juga dapat dipicu tanpa adanya tabrakan galaksi eksternal.</p>
+<h4>Tujuan</h4>
+<p>Mampu membedakan profil starburst terpusat akibat batang (bar-driven) dari starburst global akibat interaksi.</p>
+<h4>Poin bahasan</h4>
+<ul>
+<li>Torsi dari batang bintang (galactic bar) mengalirkan gas ke cincin resonansi Lindblad dalam (ILR ~ 0,5–1 kpc)</li>
+<li>Memicu nuclear starburst ring seperti yang tampak pada NGC 1097 atau M83</li>
+<li>Pada z ≈ 2, ketidakstabilan Toomre Q &lt; 1 pada cakram kaya gas dapat memicu ledakan di banyak gumpalan sekaligus</li>
+<li>Pembedaan morfologi: tidak adanya ekor pasang surut panjang atau inti ganda</li>
+</ul>
+<h4>Definisi &amp; notasi</h4>
+<p>Resonansi Lindblad dalam (ILR) tercapai ketika Ω(R) - κ(R)/2 = Ω_p (kecepatan pola batang Ω_p).</p>
+<h4>Rumus &amp; prosedur</h4>
+<p>Prosedur identifikasi pemicu: (1) periksa citra optik/IR dalam untuk mencari ekor pasang surut atau inti ganda; (2) periksa keberadaan batang atau oval besar; (3) bandingkan lokasi puncak Hα/CO (cincin ILR vs inti tak teratur).</p>
+<h4>Contoh &amp; latihan</h4>
+<ul>
+<li><strong>Contoh:</strong> Sebuah galaksi spiral terisolasi berbatang kuat menunjukkan cincin pembentukan bintang pada R = 0,8 kpc dengan SFR inti 5 M_Sun/yr tanpa galaksi pendamping dalam radius 200 kpc; pemicunya konsisten dengan aliran gas yang diarahkan oleh batang.</li>
+<li><em>Latihan:</em> Jelaskan perbedaan distribusi spasial SFR antara starburst akibat batang galaksi dan starburst akibat merger mayor.</li>
+</ul>
+<h4>Batas Cakupan</h4>
+<p>Teori orbital resonansi non-linear batang bintang dirinci lebih lanjut pada Bab 13.</p>
+<h4>Keterkaitan</h4>
+<p>Melengkapi Subbab 9C sebelum masuk ke batas regulasi umpan balik bintang (Bab 10).</p>
+<h4>Kesalahan umum</h4>
+<p>Mengasumsikan seluruh ledakan pembentukan bintang di pusat galaksi pasti disebabkan oleh tabrakan dengan galaksi lain.</p>
+<p><strong>Sumber:</strong> Kennicutt (1998); Thompson, Quataert & Murray (2005); Toomre & Toomre (1972)</p>
+</details>
+<details>
+<summary><h3>E. Batas Eddington Starburst dan Pengaturan Sendiri Lokal</h3></summary>
+<p><strong>Brief:</strong> Menganalisis batas atas fisis seberapa cepat bintang dapat terbentuk per satuan luas sebelum tekanan radiasi meniup habis gas pembentuknya.</p>
+<h4>Tujuan</h4>
+<p>Mampu menghitung kerapatan permukaan fluks kritis (Eddington-limited starburst) berdasarkan keseimbangan tekanan radiasi debu dan gravitasi.</p>
+<h4>Poin bahasan</h4>
+<ul>
+<li>Bintang muda masif memancarkan foton UV yang diserap debu lalu dipancarkan ulang di inframerah</li>
+<li>Ketika kerapatan permukaan SFR mencapai ~1000 M_Sun yr^(-1) kpc^(-2), gaya radiasi mengimbangi gravitasi cakram</li>
+<li>Keseimbangan Thompson, Quataert &amp; Murray (2005) menjelaskan batas atas kecerahan ULIRG dan gugus bintang super</li>
+<li>Hubungan dengan peluncuran angin galaksi berkecepatan tinggi pada starburst kompak</li>
+</ul>
+<h4>Definisi &amp; notasi</h4>
+<p>Fluks Eddington terbatas debu: F_Edd ≈ (2 c g) / κ_IR ≈ (4 π G c Σ_tot) / κ_IR; ambang starburst ekstrem Σ_SFR,max ~ 10^3 M_Sun yr^(-1) kpc^(-2) (untuk optik tebal IR).</p>
+<h4>Rumus &amp; prosedur</h4>
+<p>Langkah estimasi: (1) periksa apakah wilayah inti starburst bersifat optik tebal di IR; (2) bandingkan Σ_SFR terukur terhadap batas ~1000 M_Sun yr^(-1) kpc^(-2); (3) bila mendekati batas, simpulkan bahwa tekanan radiasi mulai menahan keruntuhan tambahan.</p>
+<h4>Contoh &amp; latihan</h4>
+<ul>
+<li><strong>Contoh:</strong> Sebuah inti starburst berjejari 0,2 kpc (luas π R^2 ≈ 0,126 kpc^2) dengan SFR = 120 M_Sun/yr memiliki Σ_SFR = 120 / 0,126 ≈ 952 M_Sun yr^(-1) kpc^(-2)—tepat berada di ambang batas Eddington starburst.</li>
+<li><em>Latihan:</em> Berapa maksimal SFR yang dapat ditampung wilayah inti berjejari 0,5 kpc sebelum mencapai batas kerapatan permukaan ~1000 M_Sun yr^(-1) kpc^(-2)?</li>
+</ul>
+<h4>Batas Cakupan</h4>
+<p>Derivasi transfer radiasi multi-hamburan penuh untuk foton IR di dalam debu berkerapatan tinggi berada di luar cakupan bab ini.</p>
+<h4>Keterkaitan</h4>
+<p>Menjadi jembatan alami menuju Bab 10 mengenai umpan balik bintang dan angin galaksi.</p>
+<h4>Kesalahan umum</h4>
+<p>Menerapkan batas optik tebal Eddington debu pada cakram spiral tipis yang sebagian besar transparan terhadap radiasi inframerah.</p>
+<p><strong>Sumber:</strong> Kennicutt (1998); Thompson, Quataert & Murray (2005); Toomre & Toomre (1972)</p>
+</details>
+</details>
+
+<details>
+<summary><h2>Bab 10: Umpan Balik Bintang, Angin Galaksi, dan Pengaturan Diri</h2></summary>
+<p><strong>Catatan:</strong> Bab ini menjelaskan bagaimana energi dan momentum dari bintang masif serta ledakan supernova mengendalikan laju pembentukan bintang, meluncurkan angin galaksi, dan menjelaskan rendahnya efisiensi konversi barion pada galaksi bermassa rendah.</p>
+<details>
+<summary><h3>A. Anggaran Energi dan Momentum Supernova per Massa Bintang</h3></summary>
+<p><strong>Brief:</strong> Menghitung masukan energi mekanis dan momentum dari supernova keruntuhan inti untuk menilai kemampuannya mengatur ISM.</p>
+<h4>Tujuan</h4>
+<p>Mampu menurunkan laju energi supernova E_dot_SN dan momentum per unit massa bintang terbentuk.</p>
+<h4>Poin bahasan</h4>
+<ul>
+<li>Satu supernova tipe II melepaskan energi kinetik E_SN ≈ 10^51 erg = 10^44 J</li>
+<li>Untuk IMF Chabrier, terbentuk ~1 SN per ~100 M_Sun bintang baru</li>
+<li>Momentum terminal setelah fase Sedov–Taylor (~2–3 × 10^5 M_Sun km/s per SN) relatif kebal terhadap pendinginan radiatif</li>
+<li>Perbedaan rezim umpan balik: energy-driven (minim pendinginan) vs momentum-driven (pendinginan cepat)</li>
+</ul>
+<h4>Definisi &amp; notasi</h4>
+<p>E_dot_SN = ε_SN × E_SN × (SFR / m_SN) dengan m_SN ≈ 100 M_Sun per SN dan efisiensi kopling termal ε_SN ≈ 0,1.</p>
+<h4>Rumus &amp; prosedur</h4>
+<p>Langkah hitung: (1) hitung laju SN R_SN = SFR / 100 yr^(-1); (2) kalikan dengan 10^51 erg dan efisiensi kopling ε_SN; (3) konversi 1 yr = 3,1557 × 10^7 s untuk memperoleh daya dalam erg/s atau Watt.</p>
+<h4>Contoh &amp; latihan</h4>
+<ul>
+<li><strong>Contoh:</strong> Untuk galaksi dengan SFR = 1 M_Sun/yr, laju SN adalah ~0,01 SN/yr (~1 per abad), menghasilkan daya total 10^49 erg/yr ≈ 3,17 × 10^41 erg/s (3,17 × 10^34 W). Dengan efisiensi kopling ε_SN = 0,10, daya termal yang tersisa menggerakkan angin adalah ~3,17 × 10^40 erg/s.</li>
+<li><em>Latihan:</em> Hitung total momentum radial yang disuntikkan ke ISM dalam 10^7 yr oleh sebuah starburst dengan SFR = 10 M_Sun/yr apabila tiap SN menyumbang 2,5 × 10^5 M_Sun km/s.</li>
+</ul>
+<h4>Batas Cakupan</h4>
+<p>Rincian struktur evolusi satu sisa supernova (fase ejekta bebas, Sedov–Taylor, snowplow) dibahas lengkap di Buku 29.</p>
+<h4>Keterkaitan</h4>
+<p>Menerima pemicu starburst dari Bab 9 dan menjelaskan mekanisme penggerak angin galaksi (Subbab 10B).</p>
+<h4>Kesalahan umum</h4>
+<p>Mengasumsikan 100% energi ledakan supernova berubah menjadi energi kinetik angin tanpa kehilangan radiatif.</p>
+<p><strong>Sumber:</strong> Somerville & Davé (2015); Mo, van den Bosch & White (2010); Dekel & Birnboim (2006)</p>
+</details>
+<details>
+<summary><h3>B. Model Angin Galaksi Energy-Driven dan Momentum-Driven</h3></summary>
+<p><strong>Brief:</strong> Menurunkan skala ketergantungan faktor pemuatan massa η_w terhadap kecepatan rotasi/keluar galaksi V_c.</p>
+<h4>Tujuan</h4>
+<p>Mampu membedakan skala η_w ∝ V_c^(-2) (energy-driven) dari η_w ∝ V_c^(-1) (momentum-driven).</p>
+<h4>Poin bahasan</h4>
+<ul>
+<li>Pada angin energy-driven: (1/2) M_dot_out V_esc^2 = ε_E SFR E_SN/m_SN → η_w ∝ V_c^(-2)</li>
+<li>Pada angin momentum-driven: M_dot_out V_esc = ε_p SFR p_SN/m_SN → η_w ∝ V_c^(-1)</li>
+<li>Konsekuensi fisis: galaksi kerdil (V_c ~ 40 km/s) memiliki η_w jauh lebih besar daripada spiral raksasa (V_c ~ 220 km/s)</li>
+<li>Pengamatan serapan biru Na I D / Mg II membuktikan adanya aliran keluar ratusan km/s dari starburst</li>
+</ul>
+<h4>Definisi &amp; notasi</h4>
+<p>η_w = M_dot_out / SFR; untuk energy-driven η_w ≈ (V_0 / V_c)^2 dengan V_0 adalah skala kecepatan karakteristik umpan balik.</p>
+<h4>Rumus &amp; prosedur</h4>
+<p>Langkah hitung: (1) bandingkan V_c dua galaksi berbeda massa; (2) terapkan hukum skala energy-driven (V_1/V_2)^(-2) atau momentum-driven (V_1/V_2)^(-1); (3) kaitkan dengan efisiensi konversi barion dan yield efektif kimiawi.</p>
+<h4>Contoh &amp; latihan</h4>
+<ul>
+<li><strong>Contoh:</strong> Apabila sebuah galaksi spiral (V_c = 200 km/s) memiliki η_w = 0,5, maka dalam rezim energy-driven (η_w ∝ V_c^(-2)), galaksi kerdil dengan V_c = 50 km/s diperkirakan memiliki η_w = 0,5 × (200/50)^2 = 8,0!</li>
+<li><em>Latihan:</em> Berapa nilai η_w untuk galaksi kerdil V_c = 50 km/s di atas jika anginnya berada pada rezim momentum-driven (η_w ∝ V_c^(-1))?</li>
+</ul>
+<h4>Batas Cakupan</h4>
+<p>Rincian profil kecepatan spektrum serapan UV beresolusi tinggi berada pada buku spektroskopi ekstragalaksi.</p>
+<h4>Keterkaitan</h4>
+<p>Menjelaskan secara langsung bentuk ujung redup SMF (Bab 2D), rendahnya y_eff galaksi kerdil (Bab 8B), dan puncak SHMR (Bab 1D).</p>
+<h4>Kesalahan umum</h4>
+<p>Menggunakan satu nilai faktor pemuatan massa η_w konstan untuk semua massa galaksi.</p>
+<p><strong>Sumber:</strong> Somerville & Davé (2015); Mo, van den Bosch & White (2010); Dekel & Birnboim (2006)</p>
+</details>
+<details>
+<summary><h3>C. Umpan Balik Pra-Supernova: Radiasi UV, Fotoionisasi, dan Angin Bintang</h3></summary>
+<p><strong>Brief:</strong> Menjelaskan mengapa awan molekuler mulai hancur dalam beberapa juta tahun pertama sebelum supernova pertama meledak.</p>
+<h4>Tujuan</h4>
+<p>Mampu membandingkan waktu kerja umpan balik awal (fotoionisasi &amp; tekanan radiasi) terhadap jeda waktu SN pertama.</p>
+<h4>Poin bahasan</h4>
+<ul>
+<li>Bintang O masif baru mulai meledak sebagai SN setelah ~3–4 Myr</li>
+<li>Tekanan radiasi UV, fotoionisasi daerah H II, dan angin bintang O/B langsung menekan gas dalam &lt; 1–3 Myr</li>
+<li>Mekanisme ini penting untuk menjaga efisiensi pembentukan bintang per t_ff tetap rendah (~1%)</li>
+<li>Dampak sinergis: rongga densitas rendah yang digali umpan balik awal membuat energi SN berikutnya jauh lebih efektif</li>
+</ul>
+<h4>Definisi &amp; notasi</h4>
+<p>Skala waktu ledakan SN pertama t_SN ≈ 3,5 Myr; tekanan termal gas terionisasi P_HII/k_B ≈ 2 n_e T_HII dengan T_HII ≈ 10^4 K.</p>
+<h4>Rumus &amp; prosedur</h4>
+<p>Prosedur perbandingan: (1) bandingkan t_ff awan padat (&lt; 2 Myr) terhadap jeda t_SN; (2) periksa apakah tekanan radiasi langsung L/(4π r^2 c) dan tekanan termal H II cukup untuk menahan keruntuhan lokal.</p>
+<h4>Contoh &amp; latihan</h4>
+<ul>
+<li><strong>Contoh:</strong> Sebuah daerah H II dengan n_e = 100 cm^(-3) dan T = 10^4 K menghasilkan tekanan termal P/k_B ≈ 2 × 10^6 K cm^(-3), cukup kuat untuk mendesak awan molekuler netral berdensitas rendah di sekitarnya sebelum SN pertama meledak.</li>
+<li><em>Latihan:</em> Jelaskan mengapa simulasi galaksi yang hanya menyertakan umpan balik SN tanpa umpan balik pra-SN sering menghasilkan gugus bintang yang terlalu padat dan efisiensi terlalu tinggi.</li>
+</ul>
+<h4>Batas Cakupan</h4>
+<p>Fisika spektrum garis rekombinasi daerah H II secara mendetail berada pada Buku 28.</p>
+<h4>Keterkaitan</h4>
+<p>Menghubungkan kerendahan ε_ff (Bab 6D) dengan regulasi awal dalam awan sebelum supernova mendominasi (Subbab 10A).</p>
+<h4>Kesalahan umum</h4>
+<p>Menyimpulkan bahwa supernova adalah satu-satunya bentuk umpan balik bintang yang memengaruhi evolusi ISM.</p>
+<p><strong>Sumber:</strong> Somerville & Davé (2015); Mo, van den Bosch & White (2010); Dekel & Birnboim (2006)</p>
+</details>
+<details>
+<summary><h3>D. Galactic Fountain dan Daur Ulang Gas Halo</h3></summary>
+<p><strong>Brief:</strong> Menguraikan bagaimana gas panas yang terlontar oleh umpan balik supernova tidak selalu lolos dari galaksi, melainkan mendingin dan jatuh kembali ke cakram.</p>
+<h4>Tujuan</h4>
+<p>Mampu membedakan antara angin escape sejati (V_out &gt; V_esc) dan siklus air mancur galaktik (galactic fountain).</p>
+<h4>Poin bahasan</h4>
+<ul>
+<li>Syarat lolos gravitasi: kecepatan angin harus melampaui kecepatan lepas halo V_esc</li>
+<li>Pada galaksi masif seperti Bima Sakti (V_esc ≈ 500–550 km/s), sebagian besar gas terlontar jatuh kembali</li>
+<li>Gas jatuh membawa logam yang telah diperkaya ke wilayah cakram luar, mengubah gradien metalisitas</li>
+<li>Selama jatuh, gas dingin memicu kondensasi gas halo hangat di sekitarnya (mixing-driven accretion)</li>
+</ul>
+<h4>Definisi &amp; notasi</h4>
+<p>Kriteria lolos: f_esc = 1 jika V_out ≥ V_esc; waktu balik balistik kira-kira t_rec ~ 2 h / V_out (orde ~100 Myr untuk h ~ 10 kpc, V_out ~ 200 km/s).</p>
+<h4>Rumus &amp; prosedur</h4>
+<p>Langkah evaluasi: (1) bandingkan kecepatan aliran keluar V_out terhadap V_esc lokal; (2) bila V_out &lt; V_esc, tafsirkan sebagai galactic fountain; (3) perhitungkan waktu daur ulang gas dalam model neraca massa.</p>
+<h4>Contoh &amp; latihan</h4>
+<ul>
+<li><strong>Contoh:</strong> Sebuah gelembung supernova melontarkan gas tegak lurus cakram dengan V_out = 180 km/s. Karena V_esc Bima Sakti ~530 km/s, gas ini tidak lolos ke IGM; ia akan melambat, mendingin menjadi awan berkecepatan menengah (IVC), dan kembali ke cakram dalam ~100–200 Myr.</li>
+<li><em>Latihan:</em> Pada galaksi kerdil dengan V_esc = 70 km/s, bagaimana nasib aliran keluar gas berkecepatan V_out = 150 km/s terhadap pengayaan logam medium antargalaksi (IGM)?</li>
+</ul>
+<h4>Batas Cakupan</h4>
+<p>Tidak menguraikan katalog awan kecepatan tinggi (HVC) individual Bima Sakti (cakupan Buku 26).</p>
+<h4>Keterkaitan</h4>
+<p>Melengkapi model sistem terbuka Bab 1B dan 8B dengan skenario aliran kembali (re-accretion).</p>
+<h4>Kesalahan umum</h4>
+<p>Menghitung seluruh gas aliran keluar M_dot_out dari pengamatan sebagai massa yang hilang permanen selamanya dari galaksi.</p>
+<p><strong>Sumber:</strong> Somerville & Davé (2015); Mo, van den Bosch & White (2010); Dekel & Birnboim (2006)</p>
+</details>
+<details>
+<summary><h3>E. Batas Kegagalan Umpan Balik Bintang di Massa Tinggi</h3></summary>
+<p><strong>Brief:</strong> Menjelaskan secara energetika mengapa angin supernova gagal menghentikan pembentukan bintang pada galaksi bermassa M_* &gt; 10^10,5 M_Sun.</p>
+<h4>Tujuan</h4>
+<p>Mampu membandingkan energi ikat gravitasi halo terhadap total energi supernova kumulatif sebagai alasan perlunya AGN feedback.</p>
+<h4>Poin bahasan</h4>
+<ul>
+<li>Energi ikat gravitasi halo gelap berskala E_bind ∝ M_halo V_vir^2 ∝ M_halo^(5/3)</li>
+<li>Energi total supernova hanya berskala linear dengan massa bintang E_SN,tot ∝ M_*</li>
+<li>Pada halo masif (M_halo &gt; 10^12 M_Sun), potensial terlalu dalam sehingga angin SN terperangkap</li>
+<li>Kebutuhan mendesak akan sumber energi jauh lebih efisien: akresi lubang hitam supermasif (Bab 11)</li>
+</ul>
+<h4>Definisi &amp; notasi</h4>
+<p>Perbandingan energi ikat E_bind ≈ (1/2) f_b M_halo V_vir^2 terhadap energi SN tersedia E_SN,avail ≈ ε_SN (10^49 erg / M_Sun) M_*.</p>
+<h4>Rumus &amp; prosedur</h4>
+<p>Langkah hitung: (1) hitung E_bind gas halo pada M_halo tertentu; (2) hitung E_SN,avail dari massa bintang M_*; (3) periksa rasio E_SN,avail / E_bind untuk menentukan apakah SN mampu meniup habis gas halo.</p>
+<h4>Contoh &amp; latihan</h4>
+<ul>
+<li><strong>Contoh:</strong> Pada halo masif M_halo = 10^13 M_Sun (f_b M_halo = 1,57 × 10^12 M_Sun, V_vir ≈ 350 km/s), energi ikat gasnya E_bind ≈ 0,5 × (1,57×10^12 × 1,989×10^30) × (3,5×10^5)^2 ≈ 1,9 × 10^53 J = 1,9 × 10^60 erg. Jika M_* = 10^11 M_Sun dan ε_SN = 0,1, energi SN total hanya ~10^59 erg—kurang satu orde magnitudo!</li>
+<li><em>Latihan:</em> Hitung rasio E_SN,avail / E_bind untuk galaksi kerdil M_halo = 10^10 M_Sun, V_vir = 35 km/s, dan M_* = 10^7 M_Sun.</li>
+</ul>
+<h4>Batas Cakupan</h4>
+<p>Rincian fisika penghentian pembentukan bintang oleh lubang hitam dibahas penuh pada Bab 11.</p>
+<h4>Keterkaitan</h4>
+<p>Menjadi jembatan argumentatif langsung dari umpan balik bintang (Bab 10) ke umpan balik AGN (Bab 11).</p>
+<h4>Kesalahan umum</h4>
+<p>Menyimpulkan bahwa memperbanyak supernova saja selalu cukup untuk memadamkan pembentukan bintang pada galaksi eliptik raksasa.</p>
+<p><strong>Sumber:</strong> Somerville & Davé (2015); Mo, van den Bosch & White (2010); Dekel & Birnboim (2006)</p>
+</details>
+</details>
+
+<details>
+<summary><h2>Bab 11: Umpan Balik AGN: Mode Kuasar dan Mode Radio pada Quenching</h2></summary>
+<p><strong>Catatan:</strong> Bab ini memfokuskan pembahasan pada dampak termodinamika dan kinetik inti galaksi aktif (AGN) terhadap pasokan gas galaksi induk—membedakan pembersihan cepat (mode kuasar) dan pemeliharaan panas (mode radio).</p>
+<details>
+<summary><h3>A. Energi Akresi Lubang Hitam Supermasif versus Energi Ikat Tonjolan</h3></summary>
+<p><strong>Brief:</strong> Menunjukkan secara kuantitatif mengapa lubang hitam bermassa hanya ~0,2% massa tonjolan mampu mengeluarkan energi jauh melampaui energi ikat seluruh galaksi.</p>
+<h4>Tujuan</h4>
+<p>Mampu menghitung rasio E_BH / E_bind untuk menjelaskan efektivitas AGN feedback (Fabian 2012).</p>
+<h4>Poin bahasan</h4>
+<ul>
+<li>Energi total yang dilepaskan selama pertumbuhan SMBH: E_BH = η_r M_BH c^2 (η_r ≈ 0,1)</li>
+<li>Energi ikat tonjolan bintang: E_bind ≈ M_bulge σ^2</li>
+<li>Rasio E_BH / E_bind ≈ η_r (M_BH/M_bulge) (c/σ)^2 ≈ 100–500 (bahkan hanya 0,5–5% kopling sudah sangat destruktif!)</li>
+<li>Garis demarkasi: mekanisme cakram akresi, unifikasi Tipe 1/2, dan fisika jet dibahas pada Buku 31</li>
+</ul>
+<h4>Definisi &amp; notasi</h4>
+<p>E_BH = η_r M_BH c^2 dengan η_r ≈ 0,1, c = 2,9979 × 10^8 m/s; E_bind ≈ M_bulge σ^2.</p>
+<h4>Rumus &amp; prosedur</h4>
+<p>Langkah hitung: (1) hitung E_BH dalam Joule atau erg; (2) hitung E_bind tonjolan dari M_bulge dan dispersi kecepatan σ; (3) bandingkan rasio keduanya untuk menilai kecukupan energi dengan efisiensi kopling ε_AGN ≈ 0,01–0,05.</p>
+<h4>Contoh &amp; latihan</h4>
+<ul>
+<li><strong>Contoh:</strong> Untuk galaksi bermassa tonjolan M_bulge = 10^11 M_Sun, σ = 200 km/s, dan M_BH = 2 × 10^8 M_Sun: E_BH ≈ 0,1 × (2×10^8 × 1,989×10^30) × (3×10^8)^2 ≈ 3,58 × 10^54 J = 3,58 × 10^61 erg, sedangkan E_bind ≈ (10^11 × 1,989×10^30) × (2×10^5)^2 ≈ 7,96 × 10^51 J. Rasio E_BH/E_bind ≈ 450!</li>
+<li><em>Latihan:</em> Bila hanya 1% dari E_BH tersebut yang berhasil terkopling ke gas ISM, berapa kali lipat energi itu dibanding energi ikat tonjolan?</li>
+</ul>
+<h4>Batas Cakupan</h4>
+<p>Tidak mengulas geometri torus, daerah garis lebar (BLR), atau relativitas metrik Kerr SMBH (milik Buku 31).</p>
+<h4>Keterkaitan</h4>
+<p>Menjawab keterbatasan energi supernova (Bab 10E) dan menjadi pondasi bagi Subbab 11B–11F.</p>
+<h4>Kesalahan umum</h4>
+<p>Menganggap seluruh energi radiasi kuasar otomatis terserap 100% oleh gas dingin di dalam galaksi induk.</p>
+<p><strong>Sumber:</strong> Fabian (2012); Ferrarese & Merritt (2000); Kormendy & Ho (2013)</p>
+</details>
+<details>
+<summary><h3>B. Mode Kuasar (Radiative/Wind Mode) dan Pengusiran Gas Cepat</h3></summary>
+<p><strong>Brief:</strong> Menguraikan mekanisme umpan balik pada laju akresi Eddington tinggi (L/L_Edd ≳ 0,01) yang menyapu gas dingin dari galaksi selama fase merger.</p>
+<h4>Tujuan</h4>
+<p>Mampu menjelaskan perbedaan ciri fisis, laju aliran keluar, dan dampak quenching mode kuasar.</p>
+<h4>Poin bahasan</h4>
+<ul>
+<li>Terjadi pada galaksi kaya gas (sering dipicu merger mayor atau kompaksi basah) dengan L_bol ~ 10^45–10^47 erg/s</li>
+<li>Tekanan radiasi dan angin berkecepatan tinggi (&gt; 1000 km/s) mendorong gas molekuler dan terionisasi keluar</li>
+<li>Laju aliran keluar massa dapat melampaui ratusan hingga &gt; 1000 M_Sun/yr dengan waktu deplesi singkat (~10^6–10^8 yr)</li>
+<li>Menghentikan sementara starburst puncak sekaligus memutus akresi bahan bakar ke SMBH itu sendiri</li>
+</ul>
+<h4>Definisi &amp; notasi</h4>
+<p>L_Edd ≈ 1,26 × 10^38 × (M_BH / M_Sun) erg/s; rasio Eddington λ_Edd = L_bol / L_Edd.</p>
+<h4>Rumus &amp; prosedur</h4>
+<p>Prosedur diagnostik: (1) hitung L_Edd dari massa SMBH; (2) periksa apakah λ_Edd &gt; 0,01 (rezim radiatif efisien); (3) periksa apakah daya kinetik angin M_dot v^2 / 2 mencapai ~0,5–5% L_bol.</p>
+<h4>Contoh &amp; latihan</h4>
+<ul>
+<li><strong>Contoh:</strong> Untuk SMBH M_BH = 10^8 M_Sun, L_Edd ≈ 1,26 × 10^46 erg/s. Jika sebuah angin galaksi berkecepatan v = 1000 km/s memiliki M_dot_out = 100 M_Sun/yr (≈ 6,30 × 10^27 g/s), daya kinetiknya adalah 0,5 × 6,30×10^27 × (10^8)^2 ≈ 3,15 × 10^43 erg/s (~0,25% L_Edd).</li>
+<li><em>Latihan:</em> Jelaskan bagaimana pengamatan garis CO melebar (broad wings) dapat digunakan untuk mendeteksi aliran keluar gas molekuler oleh mode kuasar.</li>
+</ul>
+<h4>Batas Cakupan</h4>
+<p>Rincian struktur fisik angin akresi skala sub-parsec (BAL quasars) berada di Buku 31.</p>
+<h4>Keterkaitan</h4>
+<p>Menghubungkan puncak starburst merger (Bab 9B–9C) dengan pemadaman cepat pada galaksi post-starburst (Bab 16).</p>
+<h4>Kesalahan umum</h4>
+<p>Menganggap mode kuasar adalah satu-satunya cara AGN menjaga galaksi eliptik tetap merah selama miliaran tahun.</p>
+<p><strong>Sumber:</strong> Fabian (2012); Ferrarese & Merritt (2000); Kormendy & Ho (2013)</p>
+</details>
+<details>
+<summary><h3>C. Mode Radio (Kinetic/Maintenance Mode) dan Pencegahan Pendinginan</h3></summary>
+<p><strong>Brief:</strong> Membahas umpan balik pada laju akresi rendah (λ_Edd ≲ 0,01) yang memompa energi kinetik melalui jet radio untuk mencegah gas halo panas mendingin kembali.</p>
+<h4>Tujuan</h4>
+<p>Mampu menjelaskan bagaimana rongga sinar-X (X-ray cavities) membuktikan pemanasan ulang halo panas oleh AGN.</p>
+<h4>Poin bahasan</h4>
+<ul>
+<li>Terjadi pada galaksi eliptik masif dan pusat gugus (BCG) berhalo panas korona</li>
+<li>Jet radio relativistik mengukir gelembung/rongga berkerapatan rendah yang tampak gelap pada citra sinar-X Chandra</li>
+<li>Kerja mekanis pemuaian gelembung (P dV) dan gelombang kejut akustik memanaskan gas ICM/CGM</li>
+<li>Mencegah munculnya kembali pendinginan gas dingin (solusi utama masalah cooling flow Bab 4D)</li>
+</ul>
+<h4>Definisi &amp; notasi</h4>
+<p>Entalpi minimum pengukir rongga sinar-X: H_cav = γ/(γ - 1) P V = 4 P V (untuk plasma relativistik γ = 4/3); daya jet rata-rata P_jet ≈ 4 P V / t_buoy.</p>
+<h4>Rumus &amp; prosedur</h4>
+<p>Langkah hitung: (1) taksir volume rongga V = (4/3) π r^3 dan tekanan gas sekitar P dari data sinar-X; (2) hitung entalpi 4 P V; (3) bagi dengan waktu apung (buoyancy timescale) t_buoy untuk mendapatkan daya jet P_jet dan bandingkan terhadap luminositas pendinginan L_cool.</p>
+<h4>Contoh &amp; latihan</h4>
+<ul>
+<li><strong>Contoh:</strong> Sebuah rongga sinar-X berjejari r = 10 kpc (≈ 3,086 × 10^22 cm) memiliki V ≈ 1,23 × 10^68 cm^3. Pada tekanan gas P = 10^(-10) erg/cm^3, entalpinya 4 P V ≈ 4,92 × 10^58 erg. Jika usia apung t_buoy ≈ 5 × 10^7 yr (1,58 × 10^15 s), daya jet rata-ratanya P_jet ≈ 3,1 × 10^43 erg/s.</li>
+<li><em>Latihan:</em> Mengapa jet mode radio jauh lebih efektif untuk 'memelihara' keadaan pasif jangka panjang daripada sekadar mengusir gas dingin sekaligus?</li>
+</ul>
+<h4>Batas Cakupan</h4>
+<p>Fisika percepatan partikel synchrotron dalam lobus jet radio secara teknis dibahas pada Buku 31.</p>
+<h4>Keterkaitan</h4>
+<p>Menjawab langsung teka-teki cooling flow (Bab 4D) dan menjelaskan pemeliharaan warna merah pada deret merah (Bab 2A).</p>
+<h4>Kesalahan umum</h4>
+<p>Menyalahartikan lemahnya luminositas optik AGN radio sebagai bukti bahwa ia tidak memberi dampak energetika signifikan pada galaksi induknya.</p>
+<p><strong>Sumber:</strong> Fabian (2012); Ferrarese & Merritt (2000); Kormendy & Ho (2013)</p>
+</details>
+<details>
+<summary><h3>D. Relasi M_BH–σ dan Ko-evolusi Lubang Hitam dengan Galaksi Induk</h3></summary>
+<p><strong>Brief:</strong> Menjelaskan korelasi erat antara massa SMBH dan dispersi kecepatan tonjolan sebagai konsekuensi pengaturan diri umpan balik.</p>
+<h4>Tujuan</h4>
+<p>Mampu menghitung perkiraan massa SMBH dari σ dan memahami batas kausalitas korelasi tersebut.</p>
+<h4>Poin bahasan</h4>
+<ul>
+<li>Hubungan empiris (Ferrarese &amp; Merritt 2000; Kormendy &amp; Ho 2013): M_BH ∝ σ^(4,3–4,4)</li>
+<li>Derivasi sederhana Fabian (2012) berbasis momentum-driven feedback menghasilkan M_BH ∝ σ^4</li>
+<li>Interpretasi alternatif: efek statistik penggabungan hierarkis (central limit theorem) tanpa feedback</li>
+<li>Batas korelasi: relasi ini kuat pada eliptik/tonjolan klasik, tetapi jauh lebih renggang pada pseudobulge dan cakram murni</li>
+</ul>
+<h4>Definisi &amp; notasi</h4>
+<p>Kormendy &amp; Ho (2013): log10(M_BH / 10^9 M_Sun) ≈ -0,509 + 4,38 log10(σ / 200 km s^(-1)).</p>
+<h4>Rumus &amp; prosedur</h4>
+<p>Langkah hitung: (1) masukkan dispersi kecepatan bintang tonjolan σ (km/s); (2) hitung rasio σ/200; (3) peroleh log10(M_BH) dan eksponensialkan untuk menaksir massa SMBH.</p>
+<h4>Contoh &amp; latihan</h4>
+<ul>
+<li><strong>Contoh:</strong> Untuk galaksi eliptik dengan σ = 200 km/s, log10(M_BH/10^9) = -0,509 sehingga M_BH ≈ 3,1 × 10^8 M_Sun. Jika σ meningkat menjadi 300 km/s (faktor 1,5×), massa SMBH melonjak sebesar 1,5^4,38 ≈ 5,9 kali menjadi ~1,8 × 10^9 M_Sun.</li>
+<li><em>Latihan:</em> Jelaskan satu bukti observasional yang mendukung bahwa M_BH lebih berkorelasi dengan massa tonjolan klasik dibandingkan massa cakram spiral.</li>
+</ul>
+<h4>Batas Cakupan</h4>
+<p>Rincian metode dinamika bintang atau reverberation mapping untuk menimbang M_BH dirujuk ke Buku 31.</p>
+<h4>Keterkaitan</h4>
+<p>Menghubungkan anggaran energi SMBH (Subbab 11A) dengan pertumbuhan tonjolan melalui merger (Bab 12).</p>
+<h4>Kesalahan umum</h4>
+<p>Menganggap relasi M_BH–σ membuktikan bahwa seluruh bintang di cakram spiral diatur langsung oleh aktivitas lubang hitam pusat.</p>
+<p><strong>Sumber:</strong> Fabian (2012); Ferrarese & Merritt (2000); Kormendy & Ho (2013)</p>
+</details>
+<details>
+<summary><h3>E. Efek Ganda AGN: Quenching versus Pemicuan Positif (Positive Feedback)</h3></summary>
+<p><strong>Brief:</strong> Mengkaji bukti observasional bahwa pada beberapa kasus, aliran keluar/jet AGN justru dapat memampatkan gas lokal dan memicu pembentukan bintang.</p>
+<h4>Tujuan</h4>
+<p>Mampu membedakan kondisi fisis yang menghasilkan feedback negatif (penghambat) dari feedback positif (pemicu).</p>
+<h4>Poin bahasan</h4>
+<ul>
+<li>Feedback negatif mendominasi pada skala galaksi global dan jangka waktu &gt; 10^8 yr (memanaskan/mengusir gas)</li>
+<li>Feedback positif terjadi lokal di tepi rongga jet atau lapisan kejut padat (mis. filamen Minkowski's Object atau Centaurus A)</li>
+<li>Mekanisme: pemampatan awan gas dingin oleh kejut lemah menaikkan densitas hingga memicu keruntuhan gravitasi lokal</li>
+<li>Evaluasi keseluruhan: dampak bersih pada populasi masif tetap berupa quenching</li>
+</ul>
+<h4>Definisi &amp; notasi</h4>
+<p>Perbandingan skala waktu kompresi t_comp vs waktu penghancuran awan akibat ketidakstabilan Kelvin–Helmholtz/Rayleigh–Taylor (t_crush).</p>
+<h4>Rumus &amp; prosedur</h4>
+<p>Prosedur analisis kasus: (1) identifikasi posisi gumpalan bintang muda terhadap arah jet/outflow AGN; (2) periksa usia bintang (&lt; 10–30 Myr); (3) bedakan apakah efek positif hanya bersifat lokal sementara atau signifikan terhadap M_* total.</p>
+<h4>Contoh &amp; latihan</h4>
+<ul>
+<li><strong>Contoh:</strong> Pada sistem Centaurus A, gugus bintang muda teramati tepat sejajar di batas luar jet radio—menandakan kompresi lokal mampu melahirkan bintang baru meskipun secara global jet menopang atmosfer panas galaksi.</li>
+<li><em>Latihan:</em> Mengapa sulit membuktikan secara kausal dalam pengamatan sesaat (snapshot) bahwa keberadaan AGN benar-benar memadamkan SFR sebuah galaksi?</li>
+</ul>
+<h4>Batas Cakupan</h4>
+<p>Rincian spektroskopi resolusi tinggi per objek individu berada pada studi kasus ekstragalaksi.</p>
+<h4>Keterkaitan</h4>
+<p>Memberi keseimbangan bukti empiris antara Subbab 11B–11C sebelum membahas peran merger dan morfologi (Bab 12).</p>
+<h4>Kesalahan umum</h4>
+<p>Menggeneralisasi satu kasus feedback positif lokal untuk menolak peran penting AGN feedback negatif dalam simulasi kosmologis.</p>
+<p><strong>Sumber:</strong> Fabian (2012); Ferrarese & Merritt (2000); Kormendy & Ho (2013)</p>
+</details>
+<details>
+<summary><h3>F. Umpan Balik AGN pada Galaksi Kerdil dan Perdebatan Mutakhir</h3></summary>
+<p><strong>Brief:</strong> Meninjau temuan terbaru tentang potensi keberadaan dan peran umpan balik AGN pada ujung massa rendah (M_* &lt; 10^9,5 M_Sun).</p>
+<h4>Tujuan</h4>
+<p>Mampu mengevaluasi secara kritis bukti observasional untuk dan terhadap quenching berbasis AGN di galaksi kerdil.</p>
+<h4>Poin bahasan</h4>
+<ul>
+<li>Secara tradisional galaksi kerdil dianggap murni dikendalikan umpan balik supernova</li>
+<li>Survei modern (optik IFU, sinar-X, radio) menemukan kandidat lubang hitam bermassa menengah (IMBH ~10^4–10^6 M_Sun) dan outflow di beberapa kerdil</li>
+<li>Keterbatasan seleksi: sulit membedakan emisi AGN lemah dari daerah H II bermetalisitas rendah dan bintang masif</li>
+<li>Pentingnya verifikasi JWST terhadap populasi lubang hitam awal pada z &gt; 4</li>
+</ul>
+<h4>Definisi &amp; notasi</h4>
+<p>Diagnostik rasio garis emisi BPT ([O III]/Hβ vs [N II]/Hα) serta luminositas sinar-X inti melampaui ekspektasi XRB (X-ray binaries).</p>
+<h4>Rumus &amp; prosedur</h4>
+<p>Uji keabsahan kandidat AGN kerdil: (1) periksa lokasi pada diagram BPT; (2) uji keberadaan garis emisi luas atau sinar-X keras; (3) periksa apakah daya kinetik outflow melampaui anggaran supernova setempat.</p>
+<h4>Contoh &amp; latihan</h4>
+<ul>
+<li><strong>Contoh:</strong> Bila sebuah galaksi kerdil dengan SFR = 0,1 M_Sun/yr menunjukkan aliran keluar gas berkecepatan 400 km/s yang terkolimasi dari inti serta luminositas sinar-X inti > 10^40 erg/s, kontribusi AGN layak dipertimbangkan melampaui supernova.</li>
+<li><em>Latihan:</em> Mengapa efek 'supernova menghalangi akresi gas ke pusat' pada galaksi kerdil dapat menekan laju pertumbuhan IMBH selama jutaan tahun?</li>
+</ul>
+<h4>Batas Cakupan</h4>
+<p>Rincian teoretis mekanisme kelahiran benih lubang hitam awal (direct collapse vs Pop III) dibahas pada Kosmologi.</p>
+<h4>Keterkaitan</h4>
+<p>Melengkapi cakupan massa Bab 11 dari BCG raksasa hingga galaksi kerdil.</p>
+<h4>Kesalahan umum</h4>
+<p>Menganggap seluruh ketidaksesuaian BPT pada galaksi kerdil pasti disebabkan oleh keberadaan AGN aktif.</p>
+<p><strong>Sumber:</strong> Fabian (2012); Ferrarese & Merritt (2000); Kormendy & Ho (2013)</p>
+</details>
+</details>
+
+<details>
+<summary><h2>Bab 12: Penggabungan Galaksi (Mergers) dan Transformasi Spiral ke Eliptik</h2></summary>
+<p><strong>Catatan:</strong> Bab ini menguraikan mekanika orbit penggabungan galaksi akibat friksi dinamika, perbedaan merger basah vs kering, serta bagaimana interaksi kuat mengubah cakram berotasi menjadi galaksi sferoid eliptik.</p>
+<details>
+<summary><h3>A. Friksi Dinamika Chandrasekhar dan Waktu Penggabungan</h3></summary>
+<p><strong>Brief:</strong> Menurunkan skala waktu peluruhan orbit galaksi satelit saat bergerak di dalam lautan bintang dan materi gelap halo induk.</p>
+<h4>Tujuan</h4>
+<p>Mampu menghitung skala waktu friksi dinamika t_df dan memahami ketergantungannya pada rasio massa M_induk / M_sat.</p>
+<h4>Poin bahasan</h4>
+<ul>
+<li>Benda bermassa M_sat menarik materi latar di belakangnya membentuk jejak kerapatan tinggi (gravitational wake)</li>
+<li>Gaya tarik jejak ini mengerem kecepatan orbital satelit sehingga spiral masuk menuju pusat</li>
+<li>Hasil kunci Chandrasekhar (1943): gaya gesek F_df ∝ M_sat^2 / v^2; waktu peluruhan t_df ∝ (M_induk / M_sat) / ln Λ</li>
+<li>Implikasi besar: merger mayor (1:1–1:3) bergabung sangat cepat, sedangkan satelit sangat kecil (1:100) bertahan sangat lama</li>
+</ul>
+<h4>Definisi &amp; notasi</h4>
+<p>t_df ≈ (1,17 / ln Λ) × (r_i^2 v_c) / (G M_sat) ≈ [2,3 × 10^8 yr / ln Λ] × (r_i / 10 kpc)^2 × (v_c / 200 km s^(-1)) × (10^10 M_Sun / M_sat) (pendekatan halo isothermal).</p>
+<h4>Rumus &amp; prosedur</h4>
+<p>Langkah hitung: (1) pastikan jari-jari awal r_i dalam kpc, v_c dalam km/s, dan massa satelit M_sat dalam M_Sun; (2) ambil logaritma Coulomb ln Λ ≈ ln(M_induk/M_sat) ≈ 2–3 untuk merger mayor; (3) hitung t_df dan bandingkan dengan usia alam semesta t_H.</p>
+<h4>Contoh &amp; latihan</h4>
+<ul>
+<li><strong>Contoh:</strong> Untuk satelit bermassa M_sat = 10^10 M_Sun yang mulai di r_i = 30 kpc di dalam halo v_c = 200 km/s dengan ln Λ = 3: t_df ≈ (2,3 × 10^8 / 3) × 3^2 × 1 × 1 ≈ 6,9 × 10^8 yr (≈ 0,69 Gyr). Jika satelitnya 10× lebih ringan (10^9 M_Sun), waktu peluruhan melonjak menjadi ~6,9 Gyr.</li>
+<li><em>Latihan:</em> Hitung rasio perubahan t_df apabila jarak orbit awal satelit diperbesar dua kali lipat dari 20 kpc menjadi 40 kpc.</li>
+</ul>
+<h4>Batas Cakupan</h4>
+<p>Derivasi integral tumbukan hiperbolik penuh Chandrasekhar merujuk ke buku dinamika galaksi (Binney &amp; Tremaine 2008).</p>
+<h4>Keterkaitan</h4>
+<p>Menjadi landasan dinamika bagi seluruh proses penggabungan dan pertumbuhan massa hierarkis pada Subbab 12B–12F.</p>
+<h4>Kesalahan umum</h4>
+<p>Menganggap kecepatan spiral-in galaksi satelit tidak bergantung pada massanya sendiri seperti partikel uji gravitasi.</p>
+<p><strong>Sumber:</strong> Chandrasekhar (1943); Toomre & Toomre (1972); Toomre (1977); Naab, Johansson & Ostriker (2009); Binney & Tremaine (2008)</p>
+</details>
+<details>
+<summary><h3>B. Klasifikasi Merger: Mayor versus Minor, Basah versus Kering</h3></summary>
+<p><strong>Brief:</strong> Memilah jenis-jenis penggabungan galaksi berdasarkan rasio massa (μ_m) dan kandungan gas dinginnya untuk memprediksi hasil akhir morfologi.</p>
+<h4>Tujuan</h4>
+<p>Mampu memprediksi sifat sisa merger berdasarkan kombinasi rasio massa (mayor/minor) dan fraksi gas (basah/kering).</p>
+<h4>Poin bahasan</h4>
+<ul>
+<li>Merger mayor: rasio massa M_2 / M_1 ≥ 1:4 (biasanya 1:3 atau 1:4 ke atas); menghancurkan struktur cakram awal</li>
+<li>Merger minor: 1:10 ≤ M_2 / M_1 &lt; 1:4; menebalkan cakram, menumbuhkan tonjolan, tanpa menghancurkan cakram seluruhnya</li>
+<li>Merger basah (wet/gas-rich): kaya gas dingin → memicu starburst inti, AGN, dan pembentukan komponen tengah padat</li>
+<li>Merger kering (dry/dissipationless): miskin gas → tanpa starburst baru; menaikkan ukuran efektif R_e secara drastis</li>
+</ul>
+<h4>Definisi &amp; notasi</h4>
+<p>Rasio massa merger μ_m = M_2 / M_1 (≤ 1); fraksi gas f_gas = M_g / (M_g + M_*).</p>
+<h4>Rumus &amp; prosedur</h4>
+<p>Matriks prediksi hasil: (1) identifikasi μ_m dan f_gas sistem pra-merger; (2) petakan ke empat kuadran (mayor-basah → eliptik cepat/padat + kuasar; mayor-kering → eliptik raksasa lambat/boxy; minor-basah → spiral bertonjolan besar; minor-kering → pelebaran R_e eliptik).</p>
+<h4>Contoh &amp; latihan</h4>
+<ul>
+<li><strong>Contoh:</strong> Dua galaksi eliptik pasif (f_gas < 0,05) dengan M_1 = 2 × 10^11 M_Sun dan M_2 = 1 × 10^11 M_Sun (μ_m = 0,5) mengalami merger mayor kering—menciptakan galaksi eliptik lebih masif (≈3 × 10^11 M_Sun) tanpa lonjakan SFR berarti.</li>
+<li><em>Latihan:</em> Jelaskan mengapa merger kering (dry merger) merupakan mekanisme efisien untuk memperbesar jari-jari efektif R_e galaksi eliptik kompak dari z = 2 ke z = 0.</li>
+</ul>
+<h4>Batas Cakupan</h4>
+<p>Rincian katalog survei pasangan galaksi (pair fraction) tidak dirinci per survei fotometri.</p>
+<h4>Keterkaitan</h4>
+<p>Menghubungkan starburst merger (Bab 9C) dengan pertumbuhan ukuran galaksi pasif (Bab 17).</p>
+<h4>Kesalahan umum</h4>
+<p>Menyamakan dampak morfologi sebuah penggabungan 1:10 kaya gas dengan penggabungan 1:1 kering.</p>
+<p><strong>Sumber:</strong> Chandrasekhar (1943); Toomre & Toomre (1972); Toomre (1977); Naab, Johansson & Ostriker (2009); Binney & Tremaine (2008)</p>
+</details>
+<details>
+<summary><h3>C. Hipotesis Merger Toomre dan Relaksasi Kuat (Violent Relaxation)</h3></summary>
+<p><strong>Brief:</strong> Membahas hipotesis klasik Toomre &amp; Toomre (1972) serta Toomre (1977) tentang bagaimana tabrakan dua galaksi cakram melahirkan struktur profil sferoid de Vaucouleurs.</p>
+<h4>Tujuan</h4>
+<p>Mampu menjelaskan bagaimana fluktuasi potensial cepat mengubah distribusi energi bintang menuju kesetimbangan virial sferoid.</p>
+<h4>Poin bahasan</h4>
+<ul>
+<li>Toomre &amp; Toomre (1972) mereproduksi ekor dan jembatan pasang surut (Antennae, Mice) melalui dinamika gravitasi murni</li>
+<li>Toomre (1977) menyusun 'Toomre Sequence' dari 11 pasangan yang sedang bergabung menuju sisa eliptik NGC 7252</li>
+<li>Relaksasi kuat (Lynden-Bell 1967): potensial Φ(r, t) berubah cepat sehingga energi tiap bintang tidak kekal dan teracak merata</li>
+<li>Menghasilkan profil kecerahan permukaan mendekati hukum de Vaucouleurs (indeks Sérsic n ≈ 4)</li>
+</ul>
+<h4>Definisi &amp; notasi</h4>
+<p>Syarat kesetimbangan virial sisa merger: 2 K + W = 0; energi per satuan massa berubah seiring dE/dt = ∂Φ/∂t.</p>
+<h4>Rumus &amp; prosedur</h4>
+<p>Urutan transformasi: (1) perlintasan pertama membentuk ekor pasang surut panjang (terutama orbit prograde); (2) inti mengalami gesekan dan bergabung ulang; (3) relaksasi kuat mengacak orbit bintang; (4) sistem tenang dalam ~1–2 Gyr membentuk profil sferoid.</p>
+<h4>Contoh &amp; latihan</h4>
+<ul>
+<li><strong>Contoh:</strong> Simulasi klasik merger dua spiral seukuran Bima Sakti menghasilkan sisa merger mirip NGC 7252 dengan profil radial n ≈ 4, tetapi masih menyisakan cangkang bintang redup (shells/ripples) yang bertahan ratusan juta tahun.</li>
+<li><em>Latihan:</em> Mengapa orbit prograde (spin cakram searah orbit) menghasilkan ekor pasang surut jauh lebih panjang dan dramatis dibandingkan orbit retrograde?</li>
+</ul>
+<h4>Batas Cakupan</h4>
+<p>Rincian algoritma N-body integrasi waktu (Barnes–Hut tree code) dibahas pada bidang komputasi.</p>
+<h4>Keterkaitan</h4>
+<p>Menjelaskan secara dinamika asal-usul morfologi eliptik (terkait Buku 25) dari nenek moyang spiral.</p>
+<h4>Kesalahan umum</h4>
+<p>Menganggap sisa merger dua spiral miskin gas dapat langsung menjelaskan semua eliptik terang tanpa masalah kepadatan inti (masalah Ostriker 1980).</p>
+<p><strong>Sumber:</strong> Chandrasekhar (1943); Toomre & Toomre (1972); Toomre (1977); Naab, Johansson & Ostriker (2009); Binney & Tremaine (2008)</p>
+</details>
+<details>
+<summary><h3>D. Struktur Halus, Cangkang, Inti Terpisah, dan Rotator Cepat/Lambat</h3></summary>
+<p><strong>Brief:</strong> Mengenali jejak arkeologis sisa penggabungan yang dapat bertahan miliaran tahun pada galaksi tipe awal modern.</p>
+<h4>Tujuan</h4>
+<p>Mampu menafsirkan fitur isophote boxy vs disky serta kinematika rotator cepat vs lambat.</p>
+<h4>Poin bahasan</h4>
+<ul>
+<li>Cangkang (shells), riak (ripples), dan aliran bintang merupakan jejak merger masa lalu</li>
+<li>Isophote berbentuk disky (a_4 &gt; 0) sering terkait rotator cepat dan merger mayor basah</li>
+<li>Isophote berbentuk boxy (a_4 &lt; 0) dan defisit cahaya inti terkait rotator lambat dan merger kering</li>
+<li>Kinematically Decoupled Cores (KDC): inti berotasi berbeda sumbu akibat jatuhnya satelit di masa lalu</li>
+</ul>
+<h4>Definisi &amp; notasi</h4>
+<p>Parameter bentuk Fourier isophote a_4/a (a_4 &gt; 0 disky; a_4 &lt; 0 boxy) dan parameter kinematika λ_R (rotator cepat vs lambat, ATLAS^3D).</p>
+<h4>Rumus &amp; prosedur</h4>
+<p>Prosedur identifikasi arkeologi: (1) kurangkan model elips halus dari citra dalam untuk menampakkan cangkang/ekor; (2) ukur parameter a_4/a; (3) evaluasi λ_R dari peta kecepatan IFU untuk memisahkan jalur pembentukan basah vs kering.</p>
+<h4>Contoh &amp; latihan</h4>
+<ul>
+<li><strong>Contoh:</strong> Galaksi eliptik masif di pusat gugus umumnya memiliki λ_R < 0,1 (rotator lambat) dan profil boxy, menandakan riwayat panjang penggabungan kering dari berbagai arah acak.</li>
+<li><em>Latihan:</em> Jelaskan mengapa sebagian besar galaksi tipe awal bermassa menengah pada survei ATLAS^3D justru tergolong rotator cepat (seperti cakram yang kehilangan gas).</li>
+</ul>
+<h4>Batas Cakupan</h4>
+<p>Katalog morfologi fotometri permukaan secara luas merujuk pada Buku 25.</p>
+<h4>Keterkaitan</h4>
+<p>Melengkapi transformasi merger (Subbab 12C) dengan bukti observasional jangka panjang pada galaksi tua.</p>
+<h4>Kesalahan umum</h4>
+<p>Menganggap semua galaksi eliptik adalah rotator lambat tanpa momentum sudut bersih.</p>
+<p><strong>Sumber:</strong> Chandrasekhar (1943); Toomre & Toomre (1972); Toomre (1977); Naab, Johansson & Ostriker (2009); Binney & Tremaine (2008)</p>
+</details>
+<details>
+<summary><h3>E. Pertumbuhan Ukuran Eliptik Kompak dari z = 2 ke z = 0</h3></summary>
+<p><strong>Brief:</strong> Menjelaskan pengamatan mencolok bahwa galaksi pasif masif di z ≈ 2 jauh lebih kecil (3–5× lebih kompak) dibandingkan galaksi eliptik bermassa sama di z = 0.</p>
+<h4>Tujuan</h4>
+<p>Mampu membandingkan efisiensi pelebaran ukuran efektif R_e melalui merger mayor kering versus merger minor kering menggunakan teorema virial.</p>
+<h4>Poin bahasan</h4>
+<ul>
+<li>Teorema virial memprediksi bahwa pada merger kering tanpa radiasi energi: energi total kekal</li>
+<li>Merger mayor kering (μ = 1): massa berlipat 2× dan jari-jari efektif R_e hanya berlipat 2× (R_e ∝ M_*^1)</li>
+<li>Merger minor kering (μ ≪ 1): karena dispersi kecepatan satelit jauh lebih kecil, massa berlipat 2× menaikkan R_e hingga 4× (R_e ∝ M_*^2)</li>
+<li>Penjelasan utama 'pengembangan' (puffing up) inside-out eliptik merah kompak (red nuggets)</li>
+</ul>
+<h4>Definisi &amp; notasi</h4>
+<p>Hukum skala virial Naab et al. (2009): R_f / R_i = (1 + η)^2 / (1 + η ε), dengan η = M_sat/M_induk dan ε = &lt;v_sat^2&gt;/&lt;v_induk^2&gt;.</p>
+<h4>Rumus &amp; prosedur</h4>
+<p>Langkah hitung: (1) masukkan rasio massa η = 1, ε = 1 untuk merger mayor (hasil R_f/R_i = 4/2 = 2); (2) masukkan akumulasi merger minor dengan ε ≪ 1 (untuk kasus batas ε → 0, R_f/R_i → (1+η)^2); (3) bandingkan efisiensi pertumbuhan R_e pada kenaikan massa akhir sama.</p>
+<h4>Contoh &amp; latihan</h4>
+<ul>
+<li><strong>Contoh:</strong> Sebuah red nugget bermassa 10^11 M_Sun dengan R_e = 1,5 kpc di z = 2 yang menggandakan massanya menjadi 2 × 10^11 M_Sun melalui merger mayor kering (η = 1, ε = 1) membesar ke R_e = 3,0 kpc. Melalui rangkaian merger minor kering (ε ≈ 0,1), jari-jarinya dapat membesar hingga ~3,6× menjadi ~5,4 kpc!</li>
+<li><em>Latihan:</em> Hitung rasio R_f/R_i berdasarkan rumus Naab et al. (2009) untuk sebuah merger kering dengan η = 0,25 dan ε = 0,04.</li>
+</ul>
+<h4>Batas Cakupan</h4>
+<p>Kontribusi alternatif ekspansi adiabatik akibat hilangnya massa gas oleh angin AGN hanya diringkas sebagai mekanisme tambahan.</p>
+<h4>Keterkaitan</h4>
+<p>Menghubungkan dinamika merger kering (Subbab 12B) dengan misteri galaksi pasif ultra-kompak di z &gt; 2 (Bab 17).</p>
+<h4>Kesalahan umum</h4>
+<p>Menganggap red nugget z = 2 tumbuh menjadi eliptik lokal hanya karena kesalahan pengukuran ukuran fotometri di redshift tinggi.</p>
+<p><strong>Sumber:</strong> Chandrasekhar (1943); Toomre & Toomre (1972); Toomre (1977); Naab, Johansson & Ostriker (2009); Binney & Tremaine (2008)</p>
+</details>
+<details>
+<summary><h3>F. Laju Penggabungan Kosmik dan Kontribusinya terhadap Massa Bintang</h3></summary>
+<p><strong>Brief:</strong> Mengevaluasi seberapa sering galaksi mengalami merger mayor seiring waktu kosmik dan berapa porsi total massa bintang yang disumbangkannya.</p>
+<h4>Tujuan</h4>
+<p>Mampu menafsirkan evolusi laju merger f_pair(z) dan membedakan pertumbuhan massa in-situ vs ex-situ.</p>
+<h4>Poin bahasan</h4>
+<ul>
+<li>Laju merger mayor meningkat terhadap redshift, sering diparameterisasi sebagai R_m(z) ∝ (1 + z)^2 hingga (1 + z)^3</li>
+<li>Pertumbuhan massa in-situ: bintang yang lahir langsung dari gas di dalam galaksi induk</li>
+<li>Pertumbuhan massa ex-situ: bintang yang sudah lahir di galaksi satelit lalu diakresi melalui merger</li>
+<li>Pada M_* &lt; 10^10 M_Sun, pertumbuhan didominasi in-situ (&gt;80%); pada BCG &gt; 10^11,5 M_Sun, porsi ex-situ dapat melampaui 50–80%</li>
+</ul>
+<h4>Definisi &amp; notasi</h4>
+<p>Laju merger Γ = f_pair / τ_obs (jumlah merger per galaksi per Gyr); fraksi massa ex-situ f_ex-situ = M_*,ex / M_*,tot.</p>
+<h4>Rumus &amp; prosedur</h4>
+<p>Langkah analisis: (1) taksir fraksi pasangan f_pair dari survei jarak dekat (Δr &lt; 30 kpc, Δv &lt; 500 km/s); (2) bagi dengan waktu visibilitas pasangan τ_obs ≈ 0,3–0,6 Gyr; (3) integrasikan terhadap waktu kosmik untuk estimasi jumlah rata-rata merger per galaksi.</p>
+<h4>Contoh &amp; latihan</h4>
+<ul>
+<li><strong>Contoh:</strong> Jika 5% galaksi masif di z = 1 berada dalam pasangan dekat dengan waktu visibilitas τ_obs = 0,5 Gyr, laju mergernya adalah Γ = 0,05 / 0,5 = 0,10 merger/Gyr (rata-rata 1 merger mayor setiap 10 Gyr).</li>
+<li><em>Latihan:</em> Jelaskan mengapa sebagian besar bintang pada galaksi eliptik raksasa di pusat gugus bersifat ex-situ meskipun usia rata-ratanya sangat tua.</li>
+</ul>
+<h4>Batas Cakupan</h4>
+<p>Rincian proyeksi efek kebetulan (interlopers) pada penentuan f_pair tidak dibahas secara statistik mendalam.</p>
+<h4>Keterkaitan</h4>
+<p>Menutup bahasan dinamika eksternal ekstrem sebelum masuk ke evolusi internal lambat (Bab 13).</p>
+<h4>Kesalahan umum</h4>
+<p>Menganggap seluruh bintang di galaksi eliptik masif terbentuk di tempat (in-situ) dalam satu peristiwa starburst.</p>
+<p><strong>Sumber:</strong> Chandrasekhar (1943); Toomre & Toomre (1972); Toomre (1977); Naab, Johansson & Ostriker (2009); Binney & Tremaine (2008)</p>
+</details>
+</details>
+
+<details>
+<summary><h2>Bab 13: Evolusi Sekuler: Batang Galaksi, Pseudobulge, dan Migrasi Radial</h2></summary>
+<p><strong>Catatan:</strong> Bab ini menyoroti proses internal lambat pada skala miliaran tahun yang mengubah struktur dan profil kimiawi galaksi cakram yang terisolasi tanpa memerlukan tabrakan besar.</p>
+<details>
+<summary><h3>A. Pembentukan Batang Galaksi dan Ketidakstabilan Dinamika</h3></summary>
+<p><strong>Brief:</strong> Menguraikan bagaimana cakram bintang dingin secara kinematis rentan membentuk struktur batang (bar) memanjang dan memindahkan momentum sudut.</p>
+<h4>Tujuan</h4>
+<p>Mampu menjelaskan peran kriteria Ostriker–Peebles dan transfer momentum sudut ke halo gelap dalam menumbuhkan batang.</p>
+<h4>Poin bahasan</h4>
+<ul>
+<li>Mayoritas (~60–70% di inframerah dekat) galaksi spiral lokal memiliki struktur batang</li>
+<li>Kriteria empiris Ostriker &amp; Peebles (1973): cakram dengan rasio energi kinetik rotasi T/|W| &gt; 0,14 rentan membentuk batang</li>
+<li>Halo materi gelap di sekitar cakram menyerap momentum sudut dari batang sehingga batang memanjang dan melambat</li>
+<li>Evolusi sekuler sangat aktif setelah z &lt; 1 ketika laju merger mayor melambat</li>
+</ul>
+<h4>Definisi &amp; notasi</h4>
+<p>Parameter stabilitas Efstathiou–Lake–Negroponte (ELN): ε_m = V_max / sqrt(G M_d / R_d) (rentan batang bila ε_m &lt; 1,1 untuk cakram bintang).</p>
+<h4>Rumus &amp; prosedur</h4>
+<p>Langkah evaluasi: (1) hitung parameter ε_m dari kecepatan maksimum cakram V_max, massa cakram M_d, dan jari-jari skala R_d; (2) bandingkan terhadap ambang 1,1; (3) periksa potensi peredaman batang oleh tonjolan pusat padat.</p>
+<h4>Contoh &amp; latihan</h4>
+<ul>
+<li><strong>Contoh:</strong> Untuk cakram bermassa M_d = 5 × 10^10 M_Sun, R_d = 3 kpc, dan V_max = 200 km/s: sqrt(G M_d / R_d) = sqrt(4,301×10^(-6) × 5×10^10 / 3) ≈ 267,7 km/s, sehingga ε_m = 200 / 267,7 ≈ 0,75 < 1,1 (sangat rentan terhadap pembentukan batang!).</li>
+<li><em>Latihan:</em> Bagaimana keberadaan halo materi gelap yang sangat dominan di pusat galaksi memengaruhi kerentanan cakram terhadap ketidakstabilan batang?</li>
+</ul>
+<h4>Batas Cakupan</h4>
+<p>Katalog morfologi sub-tipe batang SB/SAB dirujuk pada Buku 25.</p>
+<h4>Keterkaitan</h4>
+<p>Menghubungkan dinamika cakram internal dengan pemicuan starburst cincin ILR (Bab 9D) dan pembentukan pseudobulge (Subbab 13B).</p>
+<h4>Kesalahan umum</h4>
+<p>Menganggap batang bintang adalah fitur sementara berumur pendek atau selalu terbentuk akibat interaksi dengan galaksi lain.</p>
+<p><strong>Sumber:</strong> Kormendy & Kennicutt (2004); Sellwood & Binney (2002); Martig et al. (2009)</p>
+</details>
+<details>
+<summary><h3>B. Tonjolan Klasik versus Pseudobulge</h3></summary>
+<p><strong>Brief:</strong> Membedakan dua jalur pembentukan pusat galaksi: tonjolan klasik (hasil merger/relaksasi cepat) versus pseudobulge (hasil evolusi sekuler cakram).</p>
+<h4>Tujuan</h4>
+<p>Mampu membedakan tonjolan klasik dari pseudobulge berdasarkan indeks Sérsic, kinematika rotasi, dan aktivitas pembentukan bintang.</p>
+<h4>Poin bahasan</h4>
+<ul>
+<li>Tonjolan klasik: indeks Sérsic n &gt; 2,5, didukung dispersi kecepatan (V/σ rendah), bintang tua homogen</li>
+<li>Pseudobulge: indeks Sérsic n &lt; 2,0, didukung rotasi kuat (mirip cakram), sering memiliki cincin/spiral inti dan bintang muda</li>
+<li>Mekanisme pembentukan pseudobulge: ketidakstabilan tekuk (buckling instability) batang memompa bintang keluar bidang cakram</li>
+<li>Kaitan erat dengan korelasi lemah M_BH–σ pada sistem pseudobulge (Bab 11D)</li>
+</ul>
+<h4>Definisi &amp; notasi</h4>
+<p>Kriteria pemisahan Kormendy &amp; Kennicutt (2004): indeks Sérsic n (ambang ~2,0), rasio V_rot / σ, dan posisi pada bidang Kormendy.</p>
+<h4>Rumus &amp; prosedur</h4>
+<p>Prosedur klasifikasi: (1) dekomposisi profil kecerahan permukaan menjadi cakram (n = 1) + tonjolan (n bebas); (2) periksa n tonjolan dan kinematika V/σ; (3) periksa adanya fitur cakram inti (nuclear spiral/bar/ring).</p>
+<h4>Contoh &amp; latihan</h4>
+<ul>
+<li><strong>Contoh:</strong> Pusat sebuah galaksi spiral terisolasi menunjukkan indeks Sérsic tonjolan n = 1,35, rasio V_rot/σ = 1,4, dan cincin Hα berjejari 0,6 kpc—ini merupakan tanda khas pseudobulge hasil evolusi sekuler batang.</li>
+<li><em>Latihan:</em> Susun tabel perbandingan singkat tiga parameter kunci (n Sérsic, V/σ, usia populasi bintang) untuk membedakan tonjolan klasik dan pseudobulge.</li>
+</ul>
+<h4>Batas Cakupan</h4>
+<p>Rincian teknis algoritma fitting citra 2D seperti GALFIT tidak diuraikan dalam bab ini.</p>
+<h4>Keterkaitan</h4>
+<p>Mengaitkan ketidakstabilan merger (Bab 12) dan evolusi sekuler (Subbab 13A) dengan struktur pusat galaksi.</p>
+<h4>Kesalahan umum</h4>
+<p>Mengasumsikan seluruh tonjolan galaksi spiral pasti merupakan sisa penggabungan masa lalu seperti eliptik mini.</p>
+<p><strong>Sumber:</strong> Kormendy & Kennicutt (2004); Sellwood & Binney (2002); Martig et al. (2009)</p>
+</details>
+<details>
+<summary><h3>C. Pemadaman Morfologis (Morphological Quenching)</h3></summary>
+<p><strong>Brief:</strong> Menjelaskan hipotesis Martig et al. (2009) bahwa pertumbuhan tonjolan pusat padat saja mampu menstabilkan cakram gas dan menekan pembentukan bintang tanpa mengusir gas.</p>
+<h4>Tujuan</h4>
+<p>Mampu menjelaskan bagaimana kenaikan frekuensi episiklik κ akibat potensi tonjolan menaikkan parameter Toomre Q_g.</p>
+<h4>Poin bahasan</h4>
+<ul>
+<li>Ketika galaksi berubah dari cakram tipis menjadi sistem bertonjolan dominan, kedalaman potensial pusat meningkat tajam</li>
+<li>Kenaikan gaya geser dan frekuensi episiklik κ menaikkan Q_g = κ c_s / (π G Σ_g) melewati batas kritis 1</li>
+<li>Gas tetap ada di dalam cakram, tetapi gagal mengalami fragmentasi untuk membentuk bintang</li>
+<li>Dapat membantu menjelaskan populasi galaksi tipe awal atau spiral bertonjolan besar yang masih menyimpan sedikit gas</li>
+</ul>
+<h4>Definisi &amp; notasi</h4>
+<p>Q_g = (κ c_s) / (π G Σ_g); peningkatan massa sentral memperbesar gradien potensial sehingga κ meningkat.</p>
+<h4>Rumus &amp; prosedur</h4>
+<p>Langkah uji: (1) bandingkan profil Q_g(R) cakram sebelum dan sesudah penambahan potensial tonjolan padat pada massa gas Σ_g tetap; (2) periksa apakah Q_g melampaui 1 di seluruh wilayah dalam; (3) bandingkan terhadap pengamatan galaksi S0 kaya gas.</p>
+<h4>Contoh &amp; latihan</h4>
+<ul>
+<li><strong>Contoh:</strong> Apabila pertumbuhan tonjolan pusat menaikkan frekuensi episiklik κ sebesar faktor 2,2 sementara Σ_g dan c_s tidak berubah, maka Q_g meningkat dari 0,8 (tidak stabil) menjadi 1,76 (stabil)—menekan pembentukan bintang tanpa kehilangan gas.</li>
+<li><em>Latihan:</em> Sebutkan satu keterbatasan utama morphological quenching ketika diterapkan pada galaksi eliptik masif di pusat gugus yang benar-benar kehabisan gas dingin.</li>
+</ul>
+<h4>Batas Cakupan</h4>
+<p>Tidak membandingkan secara rinci model non-linear dengan AGN mode radio (yang dibahas di Bab 11C).</p>
+<h4>Keterkaitan</h4>
+<p>Menghubungkan stabilitas Toomre (Bab 5A) dengan peran struktur tonjolan dalam quenching (Bab 15).</p>
+<h4>Kesalahan umum</h4>
+<p>Menyimpulkan bahwa keberadaan tonjolan otomatis menghapus seluruh gas dingin dari cakram galaksi.</p>
+<p><strong>Sumber:</strong> Kormendy & Kennicutt (2004); Sellwood & Binney (2002); Martig et al. (2009)</p>
+</details>
+<details>
+<summary><h3>D. Migrasi Radial Bintang dan Pengacakan Gradien Kimiawi</h3></summary>
+<p><strong>Brief:</strong> Membahas bagaimana resonansi korotasi lengan spiral sementara memindahkan orbit bintang ke dalam maupun keluar cakram tanpa memanaskannya.</p>
+<h4>Tujuan</h4>
+<p>Mampu membedakan efek churning (migrasi radial) dari blurring (eksentrisitas orbit) pada sebaran metalisitas bintang.</p>
+<h4>Poin bahasan</h4>
+<ul>
+<li>Sellwood &amp; Binney (2002): bintang di dekat resonansi korotasi lengan spiral bertukar momentum sudut secara bersih</li>
+<li>Churning: memindahkan jari-jari rata-rata orbit (guiding radius) tanpa menaikkan eksentrisitas secara berarti</li>
+<li>Blurring: menaikkan dispersi kecepatan/eksentrisitas orbit sehingga bintang berkunjung sementara ke radius berbeda</li>
+<li>Dampak evolusi: mengaburkan hubungan usia–metalisitas lokal serta memperlebar cakram luar secara sekuler</li>
+</ul>
+<h4>Definisi &amp; notasi</h4>
+<p>Resonansi korotasi terjadi saat Ω(R_CR) = Ω_p (kecepatan pola lengan spiral).</p>
+<h4>Rumus &amp; prosedur</h4>
+<p>Langkah interpretasi: (1) ukur sebaran metalisitas [Fe/H] bintang pada usia dan radius tertentu; (2) periksa apakah bintang berlogam tinggi di cakram luar memiliki orbit hampir melingkar (tanda churning) atau sangat elips (tanda blurring).</p>
+<h4>Contoh &amp; latihan</h4>
+<ul>
+<li><strong>Contoh:</strong> Bintang bermetalisitas tinggi (+0,3 dex) di lingkungan Matahari yang memiliki orbit hampir melingkar (e < 0,1) lebih konsisten sebagai pendatang hasil churning dari cakram dalam daripada hasil blurring.</li>
+<li><em>Latihan:</em> Bagaimana migrasi radial memengaruhi gradien metalisitas bintang tua dibandingkan gradien metalisitas gas H II saat ini?</li>
+</ul>
+<h4>Batas Cakupan</h4>
+<p>Katalog kinematika bintang individu Bima Sakti dari misi Gaia dirujuk pada Buku 26.</p>
+<h4>Keterkaitan</h4>
+<p>Menghubungkan gradien metalisitas radial (Bab 8E) dengan evolusi dinamika jangka panjang cakram.</p>
+<h4>Kesalahan umum</h4>
+<p>Menganggap seluruh bintang tua yang diamati di suatu radius pasti lahir tepat di radius tersebut.</p>
+<p><strong>Sumber:</strong> Kormendy & Kennicutt (2004); Sellwood & Binney (2002); Martig et al. (2009)</p>
+</details>
+<details>
+<summary><h3>E. Penebalan Cakram dan Evolusi Piringan Tipis–Tebal</h3></summary>
+<p><strong>Brief:</strong> Menjelaskan mekanisme internal dan eksternal yang meningkatkan skala tinggi vertikal cakram bintang seiring bertambahnya usia.</p>
+<h4>Tujuan</h4>
+<p>Mampu membedakan pemanasan vertikal sekuler (hamburan GMC/lengan spiral) dari penebalan akibat penggabungan minor awal.</p>
+<h4>Poin bahasan</h4>
+<ul>
+<li>Cakram bintang muda lahir tipis (tinggi skala h_z ≈ 100–300 pc)</li>
+<li>Hamburan oleh awan molekuler raksasa (GMC) dan spiral menaikkan dispersi vertikal σ_z secara bertahap</li>
+<li>Penggabungan minor awal atau cakram turbulen z ≈ 2 dapat melahirkan cakram tebal (h_z ≈ 800–1000 pc) yang tua dan kaya [α/Fe]</li>
+<li>Keterkaitan antara umur bintang, rasio [α/Fe], dan ketinggian dari bidang tengah cakram</li>
+</ul>
+<h4>Definisi &amp; notasi</h4>
+<p>Hubungan keseimbangan vertikal cakram isothermal: σ_z^2 = π G Σ_tot h_z.</p>
+<h4>Rumus &amp; prosedur</h4>
+<p>Langkah hitung: (1) hitung perubahan tinggi skala h_z ketika dispersi kecepatan vertikal σ_z naik faktor f pada kerapatan permukaan konstan Σ_tot (h_z ∝ σ_z^2); (2) bandingkan hasil terhadap ketebalan cakram tipis vs tebal Bima Sakti.</p>
+<h4>Contoh &amp; latihan</h4>
+<ul>
+<li><strong>Contoh:</strong> Apabila dispersi kecepatan vertikal bintang σ_z meningkat dua kali lipat dari 15 km/s menjadi 30 km/s pada kerapatan permukaan konstan, maka tinggi skala vertikal h_z meningkat sebesar 2^2 = 4 kali lipat (mis. dari 250 pc menjadi 1000 pc).</li>
+<li><em>Latihan:</em> Sebutkan satu alasan kimiawi mengapa dikotomi [α/Fe] antara cakram tipis dan tebal mengisyaratkan sejarah pembentukan bintang yang berbeda.</li>
+</ul>
+<h4>Batas Cakupan</h4>
+<p>Rincian struktur spasial piringan tipis dan tebal lokal Bima Sakti dibahas pada Buku 26.</p>
+<h4>Keterkaitan</h4>
+<p>Menutup rangkaian proses internal (Bab 13) sebelum melangkah ke pengaruh lingkungan padat (Bab 14).</p>
+<h4>Kesalahan umum</h4>
+<p>Menganggap pemanasan vertikal hanya menaikkan tinggi skala secara linear terhadap dispersi kecepatan.</p>
+<p><strong>Sumber:</strong> Kormendy & Kennicutt (2004); Sellwood & Binney (2002); Martig et al. (2009)</p>
+</details>
+</details>
+
+<details>
+<summary><h2>Bab 14: Peran Lingkungan: Ram-Pressure Stripping, Strangulation, dan Harassment</h2></summary>
+<p><strong>Catatan:</strong> Bab ini membedah mekanisme fisis eksternal yang bekerja pada galaksi satelit saat memasuki lingkungan padat seperti kelompok (group) atau gugus galaksi (cluster), yang memicu relasi morfologi–densitas.</p>
+<details>
+<summary><h3>A. Relasi Morfologi–Densitas (Dressler 1980)</h3></summary>
+<p><strong>Brief:</strong> Menguraikan pola klasik bahwa galaksi eliptik dan lentikular (S0) mendominasi pusat gugus yang padat, sedangkan spiral mendominasi daerah medan yang renggang.</p>
+<h4>Tujuan</h4>
+<p>Mampu menafsirkan pergeseran fraksi populasi spiral versus S0/eliptik terhadap kerapatan galaksi lokal Σ_gal.</p>
+<h4>Poin bahasan</h4>
+<ul>
+<li>Temuan Dressler (1980): fraksi eliptik &amp; S0 naik dari ~20% di medan menjadi &gt; 80% di inti gugus padat</li>
+<li>Efek Butcher–Oemler: gugus galaksi pada z ≈ 0,4–0,5 memiliki fraksi galaksi biru jauh lebih tinggi daripada gugus lokal</li>
+<li>Pembagian dua faktor penyebab: 'nature' (galaksi masif memang lahir lebih awal di puncak kerapatan) vs 'nurture' (pemrosesan lingkungan)</li>
+<li>Pre-processing: banyak galaksi sudah mulai padam di kelompok kecil sebelum jatuh ke gugus utama</li>
+</ul>
+<h4>Definisi &amp; notasi</h4>
+<p>Kerapatan permukaan galaksi lokal Σ_10 = 10 / (π r_10^2) dalam satuan galaksi Mpc^(-2) (berbasis jarak ke tetangga ke-10).</p>
+<h4>Rumus &amp; prosedur</h4>
+<p>Prosedur analisis: (1) hitung kerapatan lokal Σ_10; (2) petakan fraksi tipe awal (E+S0) terhadap log(Σ_10); (3) kontrol massa bintang M_* agar efek lingkungan tidak tercampur dengan efek massa.</p>
+<h4>Contoh &amp; latihan</h4>
+<ul>
+<li><strong>Contoh:</strong> Apabila jarak ke tetangga ke-10 adalah r_10 = 0,5 Mpc, maka Σ_10 = 10 / (π × 0,25) ≈ 12,7 galaksi Mpc^(-2) (lingkungan gugus padat). Jika r_10 = 3,0 Mpc, maka Σ_10 ≈ 0,35 galaksi Mpc^(-2) (lingkungan medan).</li>
+<li><em>Latihan:</em> Jelaskan mengapa kita wajib mengontrol massa bintang M_* ketika menguji apakah lingkungan padat benar-benar meningkatkan fraksi galaksi merah.</li>
+</ul>
+<h4>Batas Cakupan</h4>
+<p>Distribusi struktur filamen dan klasifikasi gugus galaksi secara penuh dibahas pada Buku 30.</p>
+<h4>Keterkaitan</h4>
+<p>Menjadi motivasi observasional bagi seluruh mekanisme fisis lingkungan pada Subbab 14B–14E.</p>
+<h4>Kesalahan umum</h4>
+<p>Menganggap seluruh korelasi antara warna merah dan kepadatan gugus disebabkan oleh satu mekanisme stripping saja.</p>
+<p><strong>Sumber:</strong> Dressler (1980); Gunn & Gott (1972); Larson, Tinsley & Caldwell (1980); Moore et al. (1996); Peng, Maiolino & Cochrane (2015)</p>
+</details>
+<details>
+<summary><h3>B. Ram-Pressure Stripping (Kriteria Gunn–Gott 1972)</h3></summary>
+<p><strong>Brief:</strong> Menurunkan syarat keseimbangan hidrostatik antara tekanan dorong angin medium intragugus (ICM) dan gaya pemulih gravitasi cakram galaksi.</p>
+<h4>Tujuan</h4>
+<p>Mampu menghitung tekanan dorong P_ram dan jari-jari pengupasan R_strip pada sebuah galaksi spiral yang jatuh ke dalam gugus.</p>
+<h4>Poin bahasan</h4>
+<ul>
+<li>Galaksi bergerak berkecepatan v ≈ 1000 km/s menembus gas ICM panas (n_ICM ~ 10^(-3) cm^(-3))</li>
+<li>Tekanan dorong P_ram = ρ_ICM v^2 mendorong gas dingin menjauhi cakram, sementara bintang tidak terpengaruh</li>
+<li>Galaksi ubur-ubur (jellyfish galaxies) memperlihatkan ekor panjang gas H I/Hα yang terkupas</li>
+<li>Dampak kuat pada galaksi kerdil dan bagian luar cakram spiral (outside-in stripping)</li>
+</ul>
+<h4>Definisi &amp; notasi</h4>
+<p>Syarat pengupasan Gunn &amp; Gott (1972, gerak tegak lurus/face-on): ρ_ICM v^2 &gt; 2 π G Σ_*(R) Σ_g(R).</p>
+<h4>Rumus &amp; prosedur</h4>
+<p>Langkah hitung: (1) hitung P_ram = ρ_ICM v^2 dalam Pa atau dyn/cm^2; (2) hitung gaya pemulih gravitasi per satuan luas F_rest = 2 π G Σ_* Σ_g pada radius R; (3) bandingkan keduanya untuk menentukan batas luar cakram gas yang masih bertahan (R_strip).</p>
+<h4>Contoh &amp; latihan</h4>
+<ul>
+<li><strong>Contoh:</strong> Untuk gas ICM n_e = 10^(-3) cm^(-3) (ρ_ICM ≈ 1,9 × 10^(-24) kg/m^3 untuk μ ≈ 0,6 dengan faktor ion) dan v = 1000 km/s = 10^6 m/s, tekanan dorongnya P_ram ≈ 1,9 × 10^(-12) Pa. Di pinggiran cakram dengan Σ_* = 10 M_Sun/pc^2 dan Σ_g = 5 M_Sun/pc^2 (≈ 0,0209 dan 0,0104 kg/m^2), F_rest = 2π (6,674×10^(-11)) (0,0209) (0,0104) ≈ 9,2 × 10^(-14) Pa ≪ P_ram—gas langsung terkupas!</li>
+<li><em>Latihan:</em> Bandingkan seberapa tahan bagian pusat cakram (Σ_* = 200 M_Sun/pc^2, Σ_g = 20 M_Sun/pc^2) terhadap tekanan dorong P_ram yang sama di atas.</li>
+</ul>
+<h4>Batas Cakupan</h4>
+<p>Pengaruh sudut inklinasi miring penuh dan pengupasan viskos Kelvin–Helmholtz hanya dijelaskan secara kualitatif.</p>
+<h4>Keterkaitan</h4>
+<p>Menghubungkan sifat gas panas gugus (Buku 30) dengan pemadaman cepat satelit (Bab 15).</p>
+<h4>Kesalahan umum</h4>
+<p>Menyamakan satuan Σ_* (M_Sun/pc^2) tanpa konversi ke kg/m^2 (1 M_Sun/pc^2 ≈ 2,09 × 10^(-3) kg/m^2) saat menghitung F_rest dalam SI.</p>
+<p><strong>Sumber:</strong> Dressler (1980); Gunn & Gott (1972); Larson, Tinsley & Caldwell (1980); Moore et al. (1996); Peng, Maiolino & Cochrane (2015)</p>
+</details>
+<details>
+<summary><h3>C. Strangulation / Starvation (Larson, Tinsley &amp; Caldwell 1980)</h3></summary>
+<p><strong>Brief:</strong> Menguraikan mekanisme pemadaman lambat ketika atmosfer gas halo panas milik galaksi satelit dilucuti sehingga menghentikan pasokan bahan bakar masa depan.</p>
+<h4>Tujuan</h4>
+<p>Mampu membedakan ciri waktu, profil radial, dan jejak metalisitas strangulation dari ram-pressure stripping.</p>
+<h4>Poin bahasan</h4>
+<ul>
+<li>Tekanan gas ICM yang relatif rendah sudah cukup mengupas gas halo renggang milik satelit</li>
+<li>Gas dingin cakram yang sudah ada tetap bertahan dan terus membentuk bintang hingga habis dalam ~2–4 Gyr</li>
+<li>Jejak khas (Peng, Maiolino &amp; Cochrane 2015): galaksi yang mati lewat strangulation memiliki metalisitas bintang lebih tinggi</li>
+<li>Menjelaskan lahirnya populasi spiral merah (anemic spirals) tanpa ekor gas ubur-ubur</li>
+</ul>
+<h4>Definisi &amp; notasi</h4>
+<p>Skala waktu pemadaman strangulation τ_strang ≈ t_dep = M_g / SFR (orde 2–4 Gyr).</p>
+<h4>Rumus &amp; prosedur</h4>
+<p>Prosedur pemilahan: (1) periksa apakah galaksi satelit sudah kehilangan gas dingin seluruhnya (RPS cepat) atau masih mempertahankan gas di seluruh cakram sambil meluruh; (2) bandingkan metalisitas bintang satelit terhadap galaksi sentral bermassa sama.</p>
+<h4>Contoh &amp; latihan</h4>
+<ul>
+<li><strong>Contoh:</strong> Sebuah galaksi satelit bermassa M_g = 4 × 10^9 M_Sun yang kehilangan pasokan halo saat masih memiliki SFR = 1,5 M_Sun/yr akan terus membentuk bintang secara perlahan dan baru padam total setelah t_dep ≈ 2,7 Gyr—serta memperkaya ISM-nya karena tidak lagi diencerkan inflow gas murni.</li>
+<li><em>Latihan:</em> Jelaskan mengapa strangulation menyebabkan metalisitas bintang satelit sedikit lebih tinggi daripada galaksi aktif bermassa sama di lingkungan medan.</li>
+</ul>
+<h4>Batas Cakupan</h4>
+<p>Rincian simulasi pencampuran gas halo satelit–induk dibahas pada astrofisika komputasi gugus.</p>
+<h4>Keterkaitan</h4>
+<p>Menjelaskan secara langsung mengapa populasi spiral merah (Bab 2E) banyak ditemukan di kelompok dan pinggiran gugus.</p>
+<h4>Kesalahan umum</h4>
+<p>Mengira pemadaman akibat lingkungan selalu berlangsung instan dalam hitungan puluhan juta tahun.</p>
+<p><strong>Sumber:</strong> Dressler (1980); Gunn & Gott (1972); Larson, Tinsley & Caldwell (1980); Moore et al. (1996); Peng, Maiolino & Cochrane (2015)</p>
+</details>
+<details>
+<summary><h3>D. Galaxy Harassment dan Transformasi Galaksi Kerdil</h3></summary>
+<p><strong>Brief:</strong> Menjelaskan dampak kumulatif banyak pertemuan cepat (high-speed flybys) antar-galaksi di dalam gugus padat terhadap galaksi cakram kecil.</p>
+<h4>Tujuan</h4>
+<p>Mampu membedakan efek dinamika harassment (gugus berkecepatan tinggi) dari merger mayor (kelompok berkecepatan rendah).</p>
+<h4>Poin bahasan</h4>
+<ul>
+<li>Di dalam gugus, kecepatan dispersi σ_cluster ≈ 1000 km/s terlalu tinggi untuk memicu merger langsung</li>
+<li>Serangkaian papasan cepat (Moore et al. 1996) memanaskan bintang cakram secara gravitasi dan memicu ketidakstabilan batang</li>
+<li>Gas terdorong ke pusat lalu terkupas; galaksi spiral kerdil berubah menjadi eliptik kerdil (dE)</li>
+<li>Sangat efektif pada galaksi bermassa rendah tetapi kurang mengubah struktur eliptik raksasa</li>
+</ul>
+<h4>Definisi &amp; notasi</h4>
+<p>Pendekatan impuls pasang surut: Δv ≈ (2 G M_pert R) / (b^2 V_rel), dengan parameter impak b dan kecepatan relatif V_rel.</p>
+<h4>Rumus &amp; prosedur</h4>
+<p>Langkah perbandingan: (1) evaluasi energi impuls yang diterima satelit ΔE ∝ (Δv)^2 ∝ M_pert^2 / (b^4 V_rel^2); (2) jumlahkan pengaruh kumulatif puluhan papasan sepanjang satu waktu lintasan gugus (~1–2 Gyr).</p>
+<h4>Contoh &amp; latihan</h4>
+<ul>
+<li><strong>Contoh:</strong> Apabila jarak papasan b berkurang setengahnya dari 40 kpc menjadi 20 kpc pada kecepatan relatif V_rel konstan, impuls kecepatan Δv melonjak 4× dan energi pemanasan internal yang disuntikkan ke cakram melonjak sebesar 4^2 = 16 kali lipat!</li>
+<li><em>Latihan:</em> Mengapa merger mayor jauh lebih jarang terjadi di inti gugus masif dibandingkan di kelompok galaksi kecil?</li>
+</ul>
+<h4>Batas Cakupan</h4>
+<p>Rincian perhitungan lintas orbit penuh di dalam potensial NFW gugus tidak diturunkan.</p>
+<h4>Keterkaitan</h4>
+<p>Melengkapi Subbab 14B–14C dalam menjelaskan hilangnya spiral kerdil di inti gugus (Subbab 14A).</p>
+<h4>Kesalahan umum</h4>
+<p>Menganggap penggabungan langsung (merger) adalah mekanisme interaksi utama bagi satelit di dalam gugus masif.</p>
+<p><strong>Sumber:</strong> Dressler (1980); Gunn & Gott (1972); Larson, Tinsley & Caldwell (1980); Moore et al. (1996); Peng, Maiolino & Cochrane (2015)</p>
+</details>
+<details>
+<summary><h3>E. Pemisahan Sentral versus Satelit dan Pre-Processing Kelompok</h3></summary>
+<p><strong>Brief:</strong> Menguraikan mengapa pemetaan posisi galaksi dalam halo (sentral vs satelit) sangat menentukan jalur quenching yang dialaminya.</p>
+<h4>Tujuan</h4>
+<p>Mampu menafsirkan kurva fraksi pasif f_Q terhadap jarak ternormalisasi dari pusat gugus R/R_vir.</p>
+<h4>Poin bahasan</h4>
+<ul>
+<li>Galaksi sentral duduk di dasar potensial halo; terlindung dari ram-pressure dan harassment</li>
+<li>Galaksi satelit mengorbit melalui gas halo induk sehingga rentan terhadap RPS, strangulation, dan pasang surut</li>
+<li>Bukti pre-processing: galaksi di jarak 1–3 R_vir sering sudah menunjukkan tanda quenching akibat berada dalam kelompok kecil yang jatuh bersama</li>
+<li>Ketidakpastian observasional akibat salah identifikasi satelit/sentral dalam katalog grup</li>
+</ul>
+<h4>Definisi &amp; notasi</h4>
+<p>Rasio jarak proyeksi ternormalisasi r_proj / R_200 dan kecepatan radial ternormalisasi |Δv| / σ_cluster (diagram phase-space).</p>
+<h4>Rumus &amp; prosedur</h4>
+<p>Prosedur phase-space: (1) plot |Δv|/σ_cluster terhadap r_proj/R_200; (2) pisahkan populasi pendatang baru (infalling, r &gt; R_200) dari populasi lama (virialized, r &lt; 0,5 R_200, |Δv| &lt; σ); (3) hitung kenaikan fraksi pasif f_Q dari zona luar ke zona dalam.</p>
+<h4>Contoh &amp; latihan</h4>
+<ul>
+<li><strong>Contoh:</strong> Jika dalam sebuah gugus, fraksi galaksi pasif bermassa M_* = 10^9,5 M_Sun naik dari 15% di medan menjadi 35% di pinggiran (1–2 R_200) dan 75% di inti (< 0,5 R_200), maka selisih awal 20% di pinggiran sering mencerminkan efek pre-processing kelompok.</li>
+<li><em>Latihan:</em> Gambarkan perbedaan posisi pada diagram phase-space antara galaksi yang baru pertama kali melintas gugus dan galaksi yang sudah terjebak selama > 5 Gyr.</li>
+</ul>
+<h4>Batas Cakupan</h4>
+<p>Rincian algoritma grup finder Friends-of-Friends (FoF) pada survei SDSS berada pada metodologi kosmologi.</p>
+<h4>Keterkaitan</h4>
+<p>Menjadi jembatan kuantitatif langsung menuju formalisme quenching Peng et al. (2010) pada Bab 15.</p>
+<h4>Kesalahan umum</h4>
+<p>Mengabaikan perbedaan antara galaksi sentral dan satelit saat mengukur efek lingkungan pada survei berskala besar.</p>
+<p><strong>Sumber:</strong> Dressler (1980); Gunn & Gott (1972); Larson, Tinsley & Caldwell (1980); Moore et al. (1996); Peng, Maiolino & Cochrane (2015)</p>
+</details>
+</details>
+
+<details>
+<summary><h2>Bab 15: Quenching Massa versus Quenching Lingkungan</h2></summary>
+<p><strong>Catatan:</strong> Bab ini menyintesis pemicu internal dan eksternal pemadaman bintang melalui kerangka statistik terpisah (separable quenching) Peng et al. (2010) serta memetakan perbedaan jalur cepat vs lambat.</p>
+<details>
+<summary><h3>A. Formalisme Terpisah (Separable) Peng et al. (2010)</h3></summary>
+<p><strong>Brief:</strong> Merumuskan fungsi fraksi merah/pasif f_red(M_*, δ) sebagai hasil gabungan independen antara peluang quenching massa dan lingkungan.</p>
+<h4>Tujuan</h4>
+<p>Mampu menghitung fraksi merah gabungan f_red dan menguji apakah kedua efisiensi ε_m(M_*) dan ε_ρ(δ) dapat dipisahkan.</p>
+<h4>Poin bahasan</h4>
+<ul>
+<li>Temuan mengejutkan SDSS dan zCOSMOS hingga z ≈ 1: efek massa dan lingkungan dapat dipisahkan secara matematis</li>
+<li>Persamaan dasar: f_blue(M_*, δ) = [1 - ε_m(M_*)] × [1 - ε_ρ(δ)]</li>
+<li>Quenching massa mendominasi galaksi sentral dan ujung masif (M_* &gt; 10^10,5 M_Sun)</li>
+<li>Quenching lingkungan mendominasi galaksi satelit dan ujung bermassa rendah (M_* &lt; 10^10 M_Sun)</li>
+</ul>
+<h4>Definisi &amp; notasi</h4>
+<p>ε_m(M_*) (efisiensi quenching massa), ε_ρ(δ) (efisiensi quenching lingkungan pada overdensity δ), dan f_red = 1 - (1 - ε_m)(1 - ε_ρ).</p>
+<h4>Rumus &amp; prosedur</h4>
+<p>Langkah hitung: (1) peroleh peluang tetap aktif dari masing-masing efek: (1 - ε_m) dan (1 - ε_ρ); (2) kalikan untuk peluang aktif gabungan; (3) kurangkan dari 1 untuk mendapatkan f_red total.</p>
+<h4>Contoh &amp; latihan</h4>
+<ul>
+<li><strong>Contoh:</strong> Untuk sebuah galaksi satelit bermassa menengah dengan ε_m = 0,40 dan ε_ρ = 0,50, peluang tetap aktifnya adalah (1 - 0,40)(1 - 0,50) = 0,30 sehingga fraksi merah gabungannya f_red = 1 - 0,30 = 0,70 (70%, bukan 40%+50% = 90%!).</li>
+<li><em>Latihan:</em> Hitung fraksi merah gabungan jika sebuah galaksi raksasa memiliki ε_m = 0,85 berada di lingkungan medan (ε_ρ = 0,10) vs di inti gugus (ε_ρ = 0,60).</li>
+</ul>
+<h4>Batas Cakupan</h4>
+<p>Tidak menurunkan persamaan kontinu Schechter aktif/pasif secara diferensial lengkap (lihat Peng et al. 2010).</p>
+<h4>Keterkaitan</h4>
+<p>Menyintesis hasil Bab 2 (SMF), Bab 11 (AGN), dan Bab 14 (lingkungan) ke dalam satu persamaan empiris.</p>
+<h4>Kesalahan umum</h4>
+<p>Menjumlahkan langsung ε_m + ε_ρ sehingga dapat menghasilkan peluang tidak masuk akal di atas 100%.</p>
+<p><strong>Sumber:</strong> Peng et al. (2010); Wetzel et al. (2013); Peng, Maiolino & Cochrane (2015)</p>
+</details>
+<details>
+<summary><h3>B. Mekanisme Fisis di Balik Quenching Massa</h3></summary>
+<p><strong>Brief:</strong> Menghubungkan parameter empiris ε_m(M_*) dengan proses fisis nyata: kejut virial halo, AGN feedback, dan kedalaman potensial pusat.</p>
+<h4>Tujuan</h4>
+<p>Mampu menilai kandidat mekanisme utama yang menghasilkan proporsionalitas laju quenching massa λ_m ∝ SFR.</p>
+<h4>Poin bahasan</h4>
+<ul>
+<li>Pengamatan unik Peng et al. (2010): laju quenching massa sebanding langsung dengan SFR galaksi (λ_m = SFR / M_c)</li>
+<li>Massa karakteristik pemutus M_c ≈ 10^10,6–10^10,8 M_Sun sesuai tepat dengan massa tekuk Schechter M*</li>
+<li>Kandidat pemicu fisis: (a) halo quenching saat M_vir &gt; 10^12 M_Sun; (b) mode kuasar/radio AGN; (c) kepadatan permukaan inti Σ_1</li>
+<li>Batas pemisahan: belum ada satu mekanisme tunggal yang disepakati berlaku untuk semua redshift</li>
+</ul>
+<h4>Definisi &amp; notasi</h4>
+<p>λ_m = (1 / M_c) × SFR = (sSFR) × (M_* / M_c); peluang bertahan aktif exp(-M_* / M_c).</p>
+<h4>Rumus &amp; prosedur</h4>
+<p>Langkah perbandingan: (1) uji apakah ambang massa pasif galaksi berimpit dengan batas M_shock halo (~10^12 M_Sun); (2) bandingkan dengan korelasi teramati antara fraksi pasif dan kepadatan permukaan bintang dalam 1 kpc pusat (Σ_1).</p>
+<h4>Contoh &amp; latihan</h4>
+<ul>
+<li><strong>Contoh:</strong> Dengan M_c = 10^10,7 M_Sun (≈ 5 × 10^10 M_Sun), peluang sebuah galaksi tetap bertahan dari quenching massa (fungsi exp(-M_*/M_c)) turun dari 0,82 (pada M_* = 10^10 M_Sun) menjadi 0,37 (pada M_* = 5 × 10^10 M_Sun) dan 0,14 (pada M_* = 10^11 M_Sun).</li>
+<li><em>Latihan:</em> Mengapa korelasi fraksi pasif terhadap kepadatan bintang inti Σ_1 sering kali bahkan lebih ketat dibandingkan korelasi terhadap massa bintang total M_*?</li>
+</ul>
+<h4>Batas Cakupan</h4>
+<p>Rincian fisika mikro plasma kejut virial telah dibahas di Bab 4 dan jet AGN di Bab 11.</p>
+<h4>Keterkaitan</h4>
+<p>Mengaitkan parameter empiris (Subbab 15A) dengan bukti observasional galaksi pasif kompak z &gt; 2 (Bab 17).</p>
+<h4>Kesalahan umum</h4>
+<p>Menganggap quenching massa semata-mata merupakan hukum statistik tanpa mekanisme fisis penopang.</p>
+<p><strong>Sumber:</strong> Peng et al. (2010); Wetzel et al. (2013); Peng, Maiolino & Cochrane (2015)</p>
+</details>
+<details>
+<summary><h3>C. Waktu Tunda-dan-Padam (Delayed-then-Rapid Quenching)</h3></summary>
+<p><strong>Brief:</strong> Membahas model empiris Wetzel et al. (2013) yang mendeskripsikan bahwa galaksi satelit tetap membentuk bintang normal selama beberapa Gyr sebelum padam dengan sangat cepat.</p>
+<h4>Tujuan</h4>
+<p>Mampu menghitung total waktu pemadaman satelit sebagai jumlah waktu tunda t_delay dan waktu peluruhan eksponensial τ_fade.</p>
+<h4>Poin bahasan</h4>
+<ul>
+<li>Tahap 1 (delay): selama t_delay ≈ 2–4 Gyr setelah jatuh ke halo induk, sSFR satelit hampir tidak berubah</li>
+<li>Tahap 2 (rapid fade): SFR merosot cepat secara eksponensial dengan skala waktu τ_fade ≈ 0,2–0,8 Gyr</li>
+<li>Menjelaskan mengapa kita jarang menemukan satelit di lembah hijau dibandingkan satelit aktif atau sepenuhnya pasif</li>
+<li>Kaitan fisis: delay mencerminkan habisnya gas cadangan halo (strangulation), rapid fade mencerminkan RPS atau feedback akhir</li>
+</ul>
+<h4>Definisi &amp; notasi</h4>
+<p>SFR(t) = SFR_0 untuk t &lt; t_delay; SFR(t) = SFR_0 exp[-(t - t_delay)/τ_fade] untuk t ≥ t_delay.</p>
+<h4>Rumus &amp; prosedur</h4>
+<p>Langkah hitung: (1) masukkan t_delay dan τ_fade; (2) hitung waktu sejak infall yang diperlukan agar SFR turun menjadi 10% nilai awalnya: t_10 = t_delay + τ_fade ln(10) ≈ t_delay + 2,30 τ_fade.</p>
+<h4>Contoh &amp; latihan</h4>
+<ul>
+<li><strong>Contoh:</strong> Untuk satelit dengan t_delay = 3,0 Gyr dan τ_fade = 0,5 Gyr, SFR baru turun menjadi 10% nilai awalnya pada t_10 = 3,0 + 2,30 × 0,5 = 4,15 Gyr setelah infall—namun transisi jatuhnya sendiri berlangsung sangat tajam (~1,15 Gyr).</li>
+<li><em>Latihan:</em> Bandingkan nilai t_10 untuk satelit bermassa rendah (t_delay = 2,0 Gyr, τ_fade = 0,3 Gyr) vs satelit masif (t_delay = 4,0 Gyr, τ_fade = 0,7 Gyr).</li>
+</ul>
+<h4>Batas Cakupan</h4>
+<p>Tidak menurunkan parameterisasi bergantung massa secara detail untuk seluruh kelas halo grup/gugus.</p>
+<h4>Keterkaitan</h4>
+<p>Menghubungkan misteri waktu lintasan lembah hijau (Bab 2B) dengan mekanisme lingkungan (Bab 14).</p>
+<h4>Kesalahan umum</h4>
+<p>Mengasumsikan SFR satelit langsung mulai meluruh eksponensial detik pertama ia menyentuh R_vir gugus.</p>
+<p><strong>Sumber:</strong> Peng et al. (2010); Wetzel et al. (2013); Peng, Maiolino & Cochrane (2015)</p>
+</details>
+<details>
+<summary><h3>D. Quenching dari Dalam ke Luar versus Luar ke Dalam</h3></summary>
+<p><strong>Brief:</strong> Memanfaatkan pengamatan spektroskopi medan integral (IFU) untuk membedakan lokasi spasial pertama kali bintang padam di dalam sebuah galaksi.</p>
+<h4>Tujuan</h4>
+<p>Mampu memetakan profil radial sSFR(R) guna mendiagnosis apakah galaksi mengalami quenching inside-out atau outside-in.</p>
+<h4>Poin bahasan</h4>
+<ul>
+<li>Inside-out quenching: pusat padam terlebih dahulu (sSFR rendah di pusat, masih aktif di luar); ciri khas quenching massa/AGN/tonjolan</li>
+<li>Outside-in quenching: pinggiran padam terlebih dahulu (terpotong tajam di luar, masih aktif di pusat); ciri khas ram-pressure stripping</li>
+<li>Pemanfaatan gradien radial indeks D_n(4000) dan ekuivalen lebar Hα (EW(Hα)) dari survei MaNGA/CALIFA</li>
+<li>Bukti visual kuat adanya perbedaan mekanisme pada galaksi sentral vs satelit gugus</li>
+</ul>
+<h4>Definisi &amp; notasi</h4>
+<p>Profil radial log10(sSFR(R)) terhadap R / R_e; kemiringan positif → inside-out, kemiringan negatif → outside-in.</p>
+<h4>Rumus &amp; prosedur</h4>
+<p>Prosedur diagnostik: (1) bagi galaksi menjadi bin konsentris R/R_e; (2) ukur sSFR atau EW(Hα) per bin; (3) periksa apakah pusat atau tepi luar yang turun paling dulu di bawah batas pasif.</p>
+<h4>Contoh &amp; latihan</h4>
+<ul>
+<li><strong>Contoh:</strong> Sebuah galaksi sentral bermassa 10^10,8 M_Sun menunjukkan EW(Hα) = 1 Å (pasif) pada R < 0,5 R_e namun EW(Hα) = 15 Å (aktif) pada R = 1,5 R_e—bukti kuat terjadinya inside-out quenching.</li>
+<li><em>Latihan:</em> Gambarkan bentuk profil radial sSFR(R) dan D_n(4000)(R) yang diharapkan dari sebuah galaksi spiral yang sedang mengalami ram-pressure stripping di gugus Virgo.</li>
+</ul>
+<h4>Batas Cakupan</h4>
+<p>Rincian reduksi data kubus spektral IFU berada di buku instrumentasi astronomi.</p>
+<h4>Keterkaitan</h4>
+<p>Menghubungkan profil kimiawi inside-out (Bab 8E) dengan identifikasi visual pemicu quenching (Bab 11 dan 14).</p>
+<h4>Kesalahan umum</h4>
+<p>Hanya memakai nilai sSFR global terintegrasi sehingga kehilangan informasi spasial yang krusial.</p>
+<p><strong>Sumber:</strong> Peng et al. (2010); Wetzel et al. (2013); Peng, Maiolino & Cochrane (2015)</p>
+</details>
+<details>
+<summary><h3>E. Peremajaan Gas (Rejuvenation) dan Kembalinya Galaksi ke Awan Biru</h3></summary>
+<p><strong>Brief:</strong> Menganalisis bukti bahwa quenching tidak selalu bersifat permanen—sebagian galaksi pasif dapat menerima kembali gas dingin dan mengalami episode pembentukan bintang baru.</p>
+<h4>Tujuan</h4>
+<p>Mampu mengenali tanda-tanda spektroskopi peremajaan dan memperkirakan porsi massa bintang yang terbentuk pada peristiwa tersebut.</p>
+<h4>Poin bahasan</h4>
+<ul>
+<li>Mekanisme pemicu: akresi gas dingin dari filamen, cooling flow lokal lemah, atau merger minor kaya gas</li>
+<li>Ciri khas: inti merah tua dikelilingi cincin UV biru tipis di bagian luar (seperti NGC 1275 atau beberapa eliptik GALEX)</li>
+<li>Fraksi massa bintang muda biasanya kecil (~1–10% M_*), tetapi cukup menggeser warna NUV - r ke lembah hijau</li>
+<li>Implikasi terhadap interpretasi jumlah galaksi lembah hijau (tidak semuanya bergerak dari biru ke merah)</li>
+</ul>
+<h4>Definisi &amp; notasi</h4>
+<p>Fraksi massa bintang peremajaan f_rejuv = M_*,muda / M_*,tot.</p>
+<h4>Rumus &amp; prosedur</h4>
+<p>Langkah deteksi: (1) periksa kelebihan emisi NUV dibandingkan spektrum tua murni; (2) bandingkan model SFH satu-episode vs dua-episode (burst baru kecil); (3) periksa apakah warna optik tetap merah sementara NUV - r tampak hijau/biru.</p>
+<h4>Contoh &amp; latihan</h4>
+<ul>
+<li><strong>Contoh:</strong> Penambahan hanya 2% massa bintang muda (< 100 Myr) pada sebuah galaksi eliptik tua berumur 10 Gyr cukup untuk menggeser warna NUV - r sebesar > 1,5 mag ke arah lembah hijau, meskipun hampir seluruh massanya tetap tua.</li>
+<li><em>Latihan:</em> Jelaskan bagaimana keberadaan peristiwa peremajaan mempersulit pengukuran langsung skala waktu transisi lembah hijau τ_GV pada Bab 2B.</li>
+</ul>
+<h4>Batas Cakupan</h4>
+<p>Tidak merinci sejarah peremajaan spesifik tiap galaksi tunggal pada katalog lokal.</p>
+<h4>Keterkaitan</h4>
+<p>Melengkapi narasi bimodalitas Bab 2B dan menjadi pengantar penting pembacaan sejarah spektral pada Bab 16.</p>
+<h4>Kesalahan umum</h4>
+<p>Menganggap setiap galaksi di lembah hijau pasti sedang bergerak searah menuju deret merah.</p>
+<p><strong>Sumber:</strong> Peng et al. (2010); Wetzel et al. (2013); Peng, Maiolino & Cochrane (2015)</p>
+</details>
+</details>
+
+<details>
+<summary><h2>Bab 16: Sintesis Populasi Bintang, Penuaan Spektral, dan Penentuan Usia</h2></summary>
+<p><strong>Catatan:</strong> Bab ini menjelaskan cara menerjemahkan cahaya terintegrasi galaksi menjadi informasi fisik—usia, metalisitas, massa bintang, dan riwayat pemadaman—menggunakan model sintesis populasi bintang (SPS).</p>
+<details>
+<summary><h3>A. Populasi Bintang Tunggal (SSP) Bruzual–Charlot (2003)</h3></summary>
+<p><strong>Brief:</strong> Menguraikan bagaimana spektrum komposit sebuah populasi bintang yang lahir bersamaan dihitung dari isokron, pustaka spektrum bintang, dan IMF.</p>
+<h4>Tujuan</h4>
+<p>Mampu menjelaskan empat bahan utama model SSP dan merumuskan integral luminositas total f_λ(t, Z).</p>
+<h4>Poin bahasan</h4>
+<ul>
+<li>Bahan 1: Fungsi Massa Awal Bintang (IMF), mis. Salpeter (1955), Kroupa (2001), atau Chabrier (2003)</li>
+<li>Bahan 2: Jalur evolusi bintang (isokron) yang memetakan L, T_eff sebagai fungsi M, usia t, dan metalisitas Z</li>
+<li>Bahan 3: Pustaka spektrum bintang (empiris/teoretis) untuk tiap titik (T_eff, log g, Z)</li>
+<li>Bahan 4: Penggabungan dengan SFH melalui integral konvolusi untuk membentuk populasi komposit (CSP)</li>
+</ul>
+<h4>Definisi &amp; notasi</h4>
+<p>F_λ(t) = ∫_0^t SFR(t - t') f_SSP(λ, t', Z(t - t')) exp(-τ_λ(t')) dt' (Bruzual &amp; Charlot 2003).</p>
+<h4>Rumus &amp; prosedur</h4>
+<p>Langkah kerja: (1) pilih IMF yang konsisten di seluruh analisis; (2) bangun kisi SSP pada rentang usia 1 Myr–14 Gyr dan berbagai Z; (3) konvolusikan dengan SFH dan hukum pelemahan debu untuk membandingkan terhadap data observasi.</p>
+<h4>Contoh &amp; latihan</h4>
+<ul>
+<li><strong>Contoh:</strong> Untuk sebuah SSP berumur 10 Myr, cahaya UV dan optik didominasi oleh bintang masif O/B yang sangat terang (rasio M/L_V < 0,05). Pada umur 10 Gyr, bintang O/B/A telah mati dan cahaya didominasi raksasa merah K/M dengan rasio M/L_V meningkat menjadi ~3–5.</li>
+<li><em>Latihan:</em> Mengapa pemilihan IMF Salpeter vs Chabrier mengubah nilai massa bintang M_* sekitar faktor ~1,6–1,7, tetapi hampir tidak mengubah warna optik atau prediksi umur populasi?</li>
+</ul>
+<h4>Batas Cakupan</h4>
+<p>Rincian struktur interior bintang dan evolusi cabang AGB tidak diturunkan ulang.</p>
+<h4>Keterkaitan</h4>
+<p>Menjadi alat kuantitatif utama untuk membaca penuaan populasi pasca-quenching pada Bab 2, 16B–16E, dan 17.</p>
+<h4>Kesalahan umum</h4>
+<p>Membandingkan estimasi massa bintang dari model SSP berbeda tanpa menyamakan pilihan IMF terlebih dahulu.</p>
+<p><strong>Sumber:</strong> Bruzual & Charlot (2003); Chabrier (2003); Balogh et al. (1999); Kauffmann et al. (2003)</p>
+</details>
+<details>
+<summary><h3>B. Indeks Spektral Penuaan: D_n(4000) dan Hδ_A</h3></summary>
+<p><strong>Brief:</strong> Mengenalkan pasangan indeks spektroskopi klasik yang paling peka terhadap usia rata-rata bintang dan sejarah starburst baru-baru ini.</p>
+<h4>Tujuan</h4>
+<p>Mampu menafsirkan diagram D_n(4000) vs Hδ_A untuk memisahkan galaksi aktif kontinu, pasca-starburst, dan tua pasif.</p>
+<h4>Poin bahasan</h4>
+<ul>
+<li>D_n(4000): lompatan kontinum di sekitar 4000 Å akibat serapan garis logam terionisasi pada bintang dingin; membesar seiring bertambahnya usia</li>
+<li>Hδ_A: ekuivalen lebar serapan hidrogen Balmer δ (4102 Å); memuncak pada bintang tipe A (usia ~0,3–1 Gyr)</li>
+<li>Galaksi aktif stabil: D_n(4000) kecil (~1,1–1,3) dan Hδ_A sedang</li>
+<li>Galaksi tua pasif: D_n(4000) besar (~1,8–2,1) dan Hδ_A kecil/negatif</li>
+</ul>
+<h4>Definisi &amp; notasi</h4>
+<p>D_n(4000) = &lt;F_ν(4000–4100 Å)&gt; / &lt;F_ν(3850–3950 Å)&gt; (definisi pita sempit Balogh et al. 1999, tahan debu).</p>
+<h4>Rumus &amp; prosedur</h4>
+<p>Prosedur diagnostik (Kauffmann et al. 2003): (1) ukur D_n(4000) dan EW(Hδ_A) dari spektrum terkoreksi redshift; (2) plot keduanya terhadap kurva evolusi SSP kontinu dan burst; (3) identifikasi objek pasca-starburst (Hδ_A sangat kuat namun emisi [O II]/Hα lemah).</p>
+<h4>Contoh &amp; latihan</h4>
+<ul>
+<li><strong>Contoh:</strong> Sebuah galaksi dengan D_n(4000) = 1,45 dan Hδ_A = +6,5 Å menunjukkan tanda kuat keberadaan populasi bintang tipe A yang mendominasi usia ~0,5–0,8 Gyr—mengindikasikan pemadaman baru saja terjadi pasca-starburst.</li>
+<li><em>Latihan:</em> Jelaskan mengapa D_n(4000) relatif kebal terhadap kemerahan debu (reddening) dibandingkan indeks warna lebar (u - r).</li>
+</ul>
+<h4>Batas Cakupan</h4>
+<p>Koreksi efek pelemahan instrumen dan kontaminasi emisi gas pengisi garis Balmer dibahas secara ringkas.</p>
+<h4>Keterkaitan</h4>
+<p>Menghubungkan model SSP (Subbab 16A) dengan identifikasi galaksi pasca-starburst (Subbab 16C).</p>
+<h4>Kesalahan umum</h4>
+<p>Menganggap nilai D_n(4000) = 1,9 selalu membuktikan metalisitas sangat tinggi tanpa memperhitungkan umur populasi.</p>
+<p><strong>Sumber:</strong> Bruzual & Charlot (2003); Chabrier (2003); Balogh et al. (1999); Kauffmann et al. (2003)</p>
+</details>
+<details>
+<summary><h3>C. Galaksi Pasca-Starburst (E+A / K+A)</h3></summary>
+<p><strong>Brief:</strong> Mengkaji kelas transisi langka yang membuktikan secara spektroskopi bahwa pembentukan bintang terhenti mendadak dalam waktu singkat.</p>
+<h4>Tujuan</h4>
+<p>Mampu mendefinisikan kriteria garis spektrum E+A/K+A dan menghubungkannya dengan sejarah merger atau lingkungan.</p>
+<h4>Poin bahasan</h4>
+<ul>
+<li>Spektrum merupakan gabungan bintang tua K/M (serapan kuat) dan bintang menengah A (Balmer kuat), tanpa garis emisi bintang muda (Hα / [O II] lemah)</li>
+<li>Nama klasik 'E+A' merujuk pada spektrum galaksi Eliptik + bintang tipe A</li>
+<li>Jendela visibilitas fase ini singkat (~0,5–1 Gyr) selama bintang A masih mendominasi cahaya optik sebelum mati</li>
+<li>Distribusi: di z &lt; 0,5 banyak ditemui di gugus padat; di z &gt; 1 lebih banyak berkorelasi dengan massa tinggi</li>
+</ul>
+<h4>Definisi &amp; notasi</h4>
+<p>Kriteria khas: EW(Hδ_A) &gt; 4–5 Å (serapan) dan EW([O II] 3727) atau EW(Hα) &lt; 2–3 Å (tanpa emisi aktif).</p>
+<h4>Rumus &amp; prosedur</h4>
+<p>Langkah seleksi: (1) pastikan tidak ada emisi Hα atau [O II] kuat; (2) periksa serapan Hδ kuat; (3) uji korelasi lingkungan dan keberadaan fitur pasang surut (ekor merger).</p>
+<h4>Contoh &amp; latihan</h4>
+<ul>
+<li><strong>Contoh:</strong> Sebuah galaksi dengan serapan Hδ_A = +7,2 Å dan emisi Hα = 0,8 Å lolos kriteria E+A ketat, menandakan starburst besar baru saja dipadamkan sekitar 300–700 Myr lalu (didukung pula oleh sisa ekor pasang surut lemah).</li>
+<li><em>Latihan:</em> Berapa lama kira-kira tanda serapan Balmer kuat pada galaksi pasca-starburst bertahan sebelum spektrumnya sepenuhnya menyerupai galaksi eliptik tua biasa?</li>
+</ul>
+<h4>Batas Cakupan</h4>
+<p>Rincian variasi kriteria garis emisi lintas survei (Dressler &amp; Gunn 1983 vs Wild et al. 2009) tidak ditabelkan penuh.</p>
+<h4>Keterkaitan</h4>
+<p>Menjadi bukti spektroskopi paling langsung untuk jalur quenching cepat (Bab 11B dan 15C).</p>
+<h4>Kesalahan umum</h4>
+<p>Mengabaikan kontaminasi emisi AGN yang dapat menyamarkan atau mengacaukan seleksi [O II] pada kandidat E+A.</p>
+<p><strong>Sumber:</strong> Bruzual & Charlot (2003); Chabrier (2003); Balogh et al. (1999); Kauffmann et al. (2003)</p>
+</details>
+<details>
+<summary><h3>D. Evolusi Rasio Massa-terhadap-Cahaya (M/L) dan Penuaan Pasif</h3></summary>
+<p><strong>Brief:</strong> Menghitung bagaimana warna memerah dan luminositas meredup ketika sebuah galaksi berhenti membentuk bintang dan dibiarkan menua secara pasif.</p>
+<h4>Tujuan</h4>
+<p>Mampu memperkirakan perubahan magnitudo ΔM_V dan rasio M/L terhadap waktu t setelah quenching.</p>
+<h4>Poin bahasan</h4>
+<ul>
+<li>Setelah quenching, bintang paling terang (O/B/A) mati terlebih dahulu sesuai urutan waktu hidup main-sequence (t_MS ∝ M^(-2,5))</li>
+<li>Luminositas optik meredup secara hukum pangkat kasar L_V ∝ t^(-0,7 hingga -1,0)</li>
+<li>Rasio M/L_V meningkat terus seiring bertambahnya usia (penuaan pasif/passive aging)</li>
+<li>Memungkinkan proyeksi posisi galaksi deret merah mundur ke z &gt; 1 (evolusi pasif deret merah)</li>
+</ul>
+<h4>Definisi &amp; notasi</h4>
+<p>Pendekatan pangkat sederhana: L_V(t) ∝ t^(-α_L) dengan α_L ≈ 0,8; perubahan magnitudo ΔM_V = 2,5 α_L log10(t_2 / t_1).</p>
+<h4>Rumus &amp; prosedur</h4>
+<p>Langkah hitung: (1) tentukan waktu sejak quenching t_1 dan t_2; (2) hitung rasio t_2/t_1; (3) estimasi peredupan magnitudo ΔM_V untuk menilai bagaimana sampel z = 1 dibandingkan terhadap z = 0.</p>
+<h4>Contoh &amp; latihan</h4>
+<ul>
+<li><strong>Contoh:</strong> Sebuah populasi pasif yang menua dari t_1 = 1 Gyr menjadi t_2 = 10 Gyr (faktor 10×) dengan α_L = 0,8 mengalami peredupan ΔM_V = 2,5 × 0,8 × log10(10) = +2,0 magnitudo (menjadi ~6,3× lebih redup di pita V!).</li>
+<li><em>Latihan:</em> Bila rasio M/L_V sebuah galaksi pasif adalah 1,5 pada usia 2 Gyr, perkirakan nilainya pada usia 8 Gyr dengan pendekatan M/L_V ∝ t^0,8.</li>
+</ul>
+<h4>Batas Cakupan</h4>
+<p>Tidak merinci kontribusi fase TP-AGB pada pita inframerah dekat (perbedaan model Bruzual–Charlot vs Maraston).</p>
+<h4>Keterkaitan</h4>
+<p>Menjelaskan secara kuantitatif mengapa deret merah pada z tinggi tampak lebih biru dan lebih terang (efek progenitor bias).</p>
+<h4>Kesalahan umum</h4>
+<p>Membandingkan luminositas galaksi pasif di z = 2 langsung dengan z = 0 tanpa koreksi peredupan penuaan pasif.</p>
+<p><strong>Sumber:</strong> Bruzual & Charlot (2003); Chabrier (2003); Balogh et al. (1999); Kauffmann et al. (2003)</p>
+</details>
+<details>
+<summary><h3>E. Bias Nenek Moyang (Progenitor Bias) dan Fitting SED</h3></summary>
+<p><strong>Brief:</strong> Memperingatkan jebakan metodologis saat melacak evolusi populasi galaksi lintas redshift dengan hanya memilih galaksi yang sudah padam.</p>
+<h4>Tujuan</h4>
+<p>Mampu menjelaskan progenitor bias dan cara menghindarinya dengan mencocokkan kerapatan bilangan komoving konstan.</p>
+<h4>Poin bahasan</h4>
+<ul>
+<li>Progenitor bias: populasi deret merah di z = 0 mencakup galaksi yang baru padam di z &lt; 1 (lebih muda/lebih besar) sehingga bukan seluruhnya keturunan dari deret merah di z = 2</li>
+<li>Dampak bias: dapat memalsukan kesan pertumbuhan ukuran efektif R_e maupun perubahan kecepatan evolusi</li>
+<li>Mitigasi: menggunakan pencocokan kerapatan bilangan kumulatif konstan (constant cumulative number density)</li>
+<li>Peran kode fitting SED Bayesian modern (Prospector, Bagpipes) dalam merekonstruksi SFH dan ketidakpastian</li>
+</ul>
+<h4>Definisi &amp; notasi</h4>
+<p>Kerapatan bilangan kumulatif n(&gt;M_*) dalam Mpc^(-3) sebagai jangkar statistik penelusuran populasi.</p>
+<h4>Rumus &amp; prosedur</h4>
+<p>Prosedur mitigasi: (1) pilih ambang n_0 pada z awal (mis. 10^(-4) Mpc^(-3)); (2) pada z yang lebih rendah, pilih galaksi dengan n(&gt;M_*) = n_0 (termasuk yang baru padam); (3) perhatikan bahwa merger dapat menggeser nilai n_0 sedikit seiring waktu.</p>
+<h4>Contoh &amp; latihan</h4>
+<ul>
+<li><strong>Contoh:</strong> Jika galaksi pasif bermassa 10^11 M_Sun di z = 2 rata-rata berukuran 1,5 kpc dan di z = 0 rata-rata 4,5 kpc, sebagian kenaikan (~30–50%) bisa berasal dari progenitor bias karena galaksi cakram besar yang baru padam belakangan ikut masuk ke dalam sampel pasif z = 0.</li>
+<li><em>Latihan:</em> Jelaskan bagaimana penggunaan model fitting SED non-parametrik membantu mengurangi bias estimasi usia pada galaksi dengan campuran populasi tua dan muda.</li>
+</ul>
+<h4>Batas Cakupan</h4>
+<p>Rincian konfigurasi kode Bayesian MCMC (Prospector/Bagpipes) tidak ditulis dalam bentuk skrip pemrograman.</p>
+<h4>Keterkaitan</h4>
+<p>Menyiapkan pembaca untuk menafsirkan secara kritis temuan populasi galaksi pasif awal era JWST pada Bab 17.</p>
+<h4>Kesalahan umum</h4>
+<p>Mengasumsikan sampel galaksi pasif pada z = 0 adalah evolusi murni dari sampel pasif z = 2 tanpa penambahan galaksi baru yang padam belakangan.</p>
+<p><strong>Sumber:</strong> Bruzual & Charlot (2003); Chabrier (2003); Balogh et al. (1999); Kauffmann et al. (2003)</p>
+</details>
+</details>
+
+<details>
+<summary><h2>Bab 17: Galaksi Pasif di Pergeseran Merah Tinggi dan Tantangan Era JWST</h2></summary>
+<p><strong>Catatan:</strong> Bab ini mengkaji penemuan spektroskopi mutakhir JWST tentang keberadaan galaksi masif yang sudah mati bahkan pada usia alam semesta kurang dari 2 miliar tahun, beserta konsekuensinya bagi teori pembentukan galaksi.</p>
+<details>
+<summary><h3>A. Red Nuggets: Galaksi Pasif Kompak pada z ≈ 2–3</h3></summary>
+<p><strong>Brief:</strong> Menjelaskan ciri fisis populasi galaksi pasif sangat padat yang ditemukan sejak era HST dan kini dipetakan detail pada z ≈ 2–3.</p>
+<h4>Tujuan</h4>
+<p>Mampu menghitung kerapatan massa bintang efektif Σ_e red nuggets dan membandingkannya dengan eliptik lokal.</p>
+<h4>Poin bahasan</h4>
+<ul>
+<li>Ukuran efektif sangat kecil (R_e ≈ 0,5–2 kpc) pada massa bintang besar (M_* ≈ 10^11 M_Sun)</li>
+<li>Kerapatan massa bintang rata-rata 10–100× lebih tinggi daripada galaksi eliptik lokal bermassa sama</li>
+<li>Membuktikan bahwa proses quenching masif sudah beroperasi sangat awal sebelum cosmic noon berakhir</li>
+<li>Menuntut jalur evolusi pasca-quenching menuju eliptik lokal melalui merger kering (Bab 12E)</li>
+</ul>
+<h4>Definisi &amp; notasi</h4>
+<p>Kerapatan permukaan bintang efektif rata-rata: Σ_e = (0,5 M_*) / (π R_e^2) dalam M_Sun kpc^(-2).</p>
+<h4>Rumus &amp; prosedur</h4>
+<p>Langkah hitung: (1) pastikan R_e dalam kpc dan M_* dalam M_Sun; (2) substitusikan ke rumus Σ_e; (3) bandingkan rasio Σ_e antara red nugget z = 2 dan eliptik lokal bermassa identik.</p>
+<h4>Contoh &amp; latihan</h4>
+<ul>
+<li><strong>Contoh:</strong> Sebuah red nugget z = 2 dengan M_* = 10^11 M_Sun dan R_e = 1,0 kpc memiliki Σ_e = 5×10^10 / π ≈ 1,59 × 10^10 M_Sun kpc^(-2). Eliptik lokal bermassa sama dengan R_e = 5,0 kpc hanya memiliki Σ_e ≈ 6,37 × 10^8 M_Sun kpc^(-2)—sekitar 25 kali lebih renggang!</li>
+<li><em>Latihan:</em> Hitung rasio perbandingan volume efektif 3D (∝ R_e^3) antara kedua galaksi di atas.</li>
+</ul>
+<h4>Batas Cakupan</h4>
+<p>Pembahasan teknis PSF HST/JWST untuk pengukuran radius sub-kiloparsec di luar cakupan bab ini.</p>
+<h4>Keterkaitan</h4>
+<p>Menghubungkan teori pelebaran ukuran merger kering (Bab 12E) dengan penemuan JWST pada z &gt; 3 (Subbab 17B).</p>
+<h4>Kesalahan umum</h4>
+<p>Menganggap red nugget z = 2 sama sekali tidak memiliki tetangga lokal (beberapa relic galaxies kompak seperti NGC 1277 masih bertahan).</p>
+<p><strong>Sumber:</strong> Carnall et al. (2023); Glazebrook et al. (2024); Dekel et al. (2023)</p>
+</details>
+<details>
+<summary><h3>B. Temuan JWST NIRSpec: Galaksi Pasif Masif pada 3 &lt; z &lt; 5</h3></summary>
+<p><strong>Brief:</strong> Membahas konfirmasi spektroskopi JWST terhadap kelimpahan tak terduga galaksi pasif bermassa ~10^10,5–10^11 M_Sun ketika alam semesta baru berusia ~1–2 Gyr (Carnall et al. 2023; Glazebrook et al. 2024).</p>
+<h4>Tujuan</h4>
+<p>Mampu menafsirkan implikasi usia bintang tua pada z ≈ 3–4 terhadap efisiensi konversi barion alam semesta awal.</p>
+<h4>Poin bahasan</h4>
+<ul>
+<li>Sebelum JWST, spektroskopi darat sangat sulit mendeteksi serapan kontinu Balmer pada z &gt; 3 akibat redup di inframerah</li>
+<li>JWST/NIRSpec mengonfirmasi puluhan galaksi pasif masif pada 3 &lt; z &lt; 5 dengan massa 0,1–1,2 × 10^11 M_Sun</li>
+<li>Beberapa objek (mis. ZF-UDS-7329 pada z ≈ 3,2) sudah pasif lebih dari ~1 Gyr—memaksa pembentukan &gt;10^11 M_Sun bintang dalam beberapa ratus Myr pertama!</li>
+<li>Kepadatan bilangan teramati sering kali beberapa kali melampaui prediksi simulasi kosmologis pra-JWST</li>
+</ul>
+<h4>Definisi &amp; notasi</h4>
+<p>Waktu kosmik acuan ΛCDM standar: t(z = 3,2) ≈ 2,0 Gyr; t(z = 4) ≈ 1,5 Gyr; t(z = 10) ≈ 0,47 Gyr.</p>
+<h4>Rumus &amp; prosedur</h4>
+<p>Langkah uji batas atas fisika: (1) hitung anggaran barion maksimal halo masif yang tersedia di z = 4–10 (f_b M_halo); (2) bandingkan dengan M_* terukur; (3) uji apakah efisiensi konversi ε_* mendekati atau melampaui batas ~0,2–0,3.</p>
+<h4>Contoh &amp; latihan</h4>
+<ul>
+<li><strong>Contoh:</strong> Apabila sebuah galaksi membentuk M_* = 1,0 × 10^11 M_Sun bintang dalam rentang Δt = 0,4 Gyr (z ≈ 10 ke z ≈ 6), maka rata-rata laju pembentukan bintang masa lalunya wajib mencapai SFR_avg ≈ 1,0×10^11 / (4×10^8) = 250 M_Sun/yr secara terus-menerus!</li>
+<li><em>Latihan:</em> Jelaskan bagaimana keberadaan galaksi pasif tua di z ≈ 3,2 menguji kecukupan model pendinginan dan efisiensi umpan balik pada simulasi kosmologis.</li>
+</ul>
+<h4>Batas Cakupan</h4>
+<p>Hasil survei terbaru yang masih berkembang pasca-2025 dicatat sebagai area riset aktif dengan ketidakpastian kalibrasi tinggi.</p>
+<h4>Keterkaitan</h4>
+<p>Menghubungkan batas efisiensi barion (Bab 1D) dan downsizing ekstrem (Bab 3C) dengan frontier observasi modern.</p>
+<h4>Kesalahan umum</h4>
+<p>Menganggap semua kandidat fotometri merah ekstrem di z &gt; 4 pasti sudah terkonfirmasi pasif sebelum spektrum NIRSpec memastikan ketiadaan garis emisi/debu.</p>
+<p><strong>Sumber:</strong> Carnall et al. (2023); Glazebrook et al. (2024); Dekel et al. (2023)</p>
+</details>
+<details>
+<summary><h3>C. Uji Konsistensi Energi dan Efisiensi Konversi Barion di z &gt; 3</h3></summary>
+<p><strong>Brief:</strong> Menganalisis solusi fisika yang diusulkan untuk menjelaskan pembentukan dan pemadaman super-cepat galaksi masif di alam semesta awal.</p>
+<h4>Tujuan</h4>
+<p>Mampu mengevaluasi secara kritis empat hipotesis penjelas (feedback-free starburst, variasi IMF, batas akresi halo, dan quenching AGN dini).</p>
+<h4>Poin bahasan</h4>
+<ul>
+<li>Feedback-free starburst (Dekel et al. 2023): di kerapatan ekstrem z &gt; 8, waktu jatuh bebas t_ff &lt; 1 Myr jauh lebih singkat dari jeda SN (~3 Myr) sehingga efisiensi melompat</li>
+<li>Variasi IMF (top-heavy): IMF yang lebih kaya bintang masif menghasilkan lebih banyak cahaya per unit massa bintang sehingga M_* sejati lebih rendah</li>
+<li>Quenching AGN dini: lubang hitam masif awal menghentikan starburst segera setelah mencapai massa kritis</li>
+<li>Ketidakpastian kontribusi debu dan pemilihan model SFH terhadap estimasi M_*</li>
+</ul>
+<h4>Definisi &amp; notasi</h4>
+<p>Syarat rezim feedback-free: t_ff &lt; t_SN (~3 Myr) yang menuntut rapat gas n ≳ 3 × 10^3 cm^(-3).</p>
+<h4>Rumus &amp; prosedur</h4>
+<p>Langkah evaluasi hipotesis: (1) uji apakah kerapatan permukaan gas Σ_g memadai untuk t_ff &lt; 3 Myr; (2) periksa rasio cahaya UV/IR terhadap ekspektasi IMF standar; (3) periksa keberadaan tanda AGN di spektrum NIRSpec.</p>
+<h4>Contoh &amp; latihan</h4>
+<ul>
+<li><strong>Contoh:</strong> Untuk awan gas padat berdensitas n = 10^4 cm^(-3), waktu jatuh bebasnya t_ff ≈ 50 Myr / sqrt(10^4) = 0,5 Myr—sekitar 6 kali lebih pendek daripada waktu ledakan SN pertama (~3 Myr), membuka jendela pembentukan bintang berefisiensi tinggi.</li>
+<li><em>Latihan:</em> Bila suatu model memakai IMF top-heavy sehingga M_*/L turun faktor 2, bagaimana hal itu memengaruhi ketegangan jumlah galaksi masif awal terhadap batas ΛCDM?</li>
+</ul>
+<h4>Batas Cakupan</h4>
+<p>Rincian variasi kosmologi non-standar di luar ΛCDM tidak dijadikan asumsi utama.</p>
+<h4>Keterkaitan</h4>
+<p>Menghubungkan syarat pra-SN (Bab 10C) dan efisiensi jatuh bebas (Bab 6D) dengan teka-teki JWST (Subbab 17B).</p>
+<h4>Kesalahan umum</h4>
+<p>Mengklaim satu kandidat tunggal galaksi masif awal sudah cukup meruntuhkan model kosmologi ΛCDM sebelum menguji IMF, debu, dan statistik sampel.</p>
+<p><strong>Sumber:</strong> Carnall et al. (2023); Glazebrook et al. (2024); Dekel et al. (2023)</p>
+</details>
+<details>
+<summary><h3>D. Quenching Dini versus Starburst Submilimeter (SMG) pada z ≈ 3–6</h3></summary>
+<p><strong>Brief:</strong> Menguji hubungan evolusioner antara galaksi pembentuk bintang berdebu ekstrem (SMGs) dan galaksi pasif masif pada redshift tinggi.</p>
+<h4>Tujuan</h4>
+<p>Mampu membandingkan kerapatan bilangan komoving dan waktu deplesi SMGs sebagai kandidat nenek moyang langsung red nuggets.</p>
+<h4>Poin bahasan</h4>
+<ul>
+<li>SMGs memiliki SFR = 300–1000 M_Sun/yr tertutup debu tebal pada wilayah sangat kompak (~1–2 kpc)</li>
+<li>Waktu deplesi gas sangat singkat (~100–200 Myr) cukup untuk melahirkan M_* ~ 10^11 M_Sun dalam &lt; 0,5 Gyr</li>
+<li>Kesesuaian kerapatan bilangan komoving n_SMG(z ≈ 4) ≈ n_passive(z ≈ 3) jika memperhitungkan duty cycle</li>
+<li>Peran penting observasi ALMA untuk memetakan sisa gas dingin pasca-quenching pada objek JWST</li>
+</ul>
+<h4>Definisi &amp; notasi</h4>
+<p>Relasi duty cycle sederhana: n_aktif / n_pasif ≈ τ_SMG / Δt_obs.</p>
+<h4>Rumus &amp; prosedur</h4>
+<p>Langkah uji koneksi evolusi: (1) bandingkan M_* dan R_e sisa gas/bintang SMG terhadap galaksi pasif JWST; (2) periksa rasio kerapatan bilangan setelah koreksi duty cycle; (3) periksa keberadaan aliran keluar molekuler atau AGN.</p>
+<h4>Contoh &amp; latihan</h4>
+<ul>
+<li><strong>Contoh:</strong> Apabila sebuah SMG bermassa gas 10^11 M_Sun membentuk bintang pada SFR = 500 M_Sun/yr, ia menghabiskan cadangan gasnya dalam t_dep = 200 Myr dan dapat langsung bermutasi menjadi galaksi pasif kompak bermassa ~10^11 M_Sun jika pasokan gas diputus.</li>
+<li><em>Latihan:</em> Mengapa sulit mendeteksi SMG pada z > 4 hanya menggunakan survei optik/UV biasa tanpa pengamatan submilimeter seperti ALMA?</li>
+</ul>
+<h4>Batas Cakupan</h4>
+<p>Rincian fisika transfer radiasi debu submilimeter dan K-correction negatif dibahas pada buku astronomi submilimeter.</p>
+<h4>Keterkaitan</h4>
+<p>Menghubungkan kelas ULIRG/SMG (Bab 9B) sebagai fase sebelum menjadi galaksi pasif JWST (Subbab 17B).</p>
+<h4>Kesalahan umum</h4>
+<p>Mengabaikan faktor duty cycle singkat (~0,1–0,2 Gyr) saat membandingkan kerapatan bilangan langsung SMG dan galaksi pasif.</p>
+<p><strong>Sumber:</strong> Carnall et al. (2023); Glazebrook et al. (2024); Dekel et al. (2023)</p>
+</details>
+<details>
+<summary><h3>E. Pendeteksian Sisa Gas Dingin dan Jejak Quenching di z Tinggi</h3></summary>
+<p><strong>Brief:</strong> Menjelaskan bagaimana gabungan JWST dan ALMA memisahkan galaksi pasif yang benar-benar kehabisan gas dari yang masih menyimpan gas namun tertekan.</p>
+<h4>Tujuan</h4>
+<p>Mampu menafsirkan batas atas emisi [C II] 158 μm / CO sebagai pengujian mekanisme pengusiran vs penahanan gas.</p>
+<h4>Poin bahasan</h4>
+<ul>
+<li>Pengamatan JWST mengukur bintang dan emisi terionisasi, sedangkan ALMA mengukur debu dingin dan gas CO/[C II]</li>
+<li>Batas atas f_gas &lt; 1–5% pada beberapa galaksi pasif z ≈ 3–4 menandakan pembersihan atau deplesi gas sangat efisien</li>
+<li>Penemuan langka gas dingin tersisa mengisyaratkan quenching bertahap atau morphological quenching</li>
+<li>Sinergi dua observatorium menjadi standar baru studi quenching di alam semesta awal</li>
+</ul>
+<h4>Definisi &amp; notasi</h4>
+<p>Rasio massa gas terhadap bintang f_gas = M_g / (M_g + M_*) diturunkan dari batas atas luminositas debu kontinu λ_rest ≈ 850 μm atau CO.</p>
+<h4>Rumus &amp; prosedur</h4>
+<p>Prosedur verifikasi: (1) pastikan galaksi terpilih pasif secara spektroskopi (JWST); (2) cari sinyal kontinu debu/[C II]/CO (ALMA); (3) bila non-deteksi, hitung batas atas 3σ untuk M_g dan f_gas.</p>
+<h4>Contoh &amp; latihan</h4>
+<ul>
+<li><strong>Contoh:</strong> Sebuah galaksi pasif z = 3 dengan M_* = 10^11 M_Sun dan batas atas 3σ massa gas molekuler M_H2 < 3 × 10^9 M_Sun memiliki rasio μ_gas < 0,03 (f_gas < 2,9%)—membuktikan cadangan gas pembentuk bintangnya hampir terkuras habis.</li>
+<li><em>Latihan:</em> Sebutkan perbedaan kesimpulan mekanisme quenching bila galaksi pasif di atas ternyata masih menyimpan M_H2 = 3 × 10^10 M_Sun (f_gas ≈ 23%).</li>
+</ul>
+<h4>Batas Cakupan</h4>
+<p>Rincian kalibrasi interferometri ALMA dan koreksi temperatur debu CMB pada z tinggi tidak diuraikan.</p>
+<h4>Keterkaitan</h4>
+<p>Menyiapkan pembahasan sintesis simulasi kosmologis pada Bab 18.</p>
+<h4>Kesalahan umum</h4>
+<p>Menganggap tidak adanya garis emisi Hα pada JWST otomatis menjamin tidak ada cadangan gas molekuler dingin sama sekali.</p>
+<p><strong>Sumber:</strong> Carnall et al. (2023); Glazebrook et al. (2024); Dekel et al. (2023)</p>
+</details>
+</details>
+
+<details>
+<summary><h2>Bab 18: Sintesis Model Evolusi, Simulasi Kosmologis, dan Masalah Terbuka</h2></summary>
+<p><strong>Catatan:</strong> Bab penutup ini merangkum seluruh rantai evolusi galaksi dari gas menuju penuaan melalui kacamata simulasi hidrodinamika kosmologis modern serta memetakan persoalan besar yang masih belum terselesaikan.</p>
+<details>
+<summary><h3>A. Arsitektur Simulasi Kosmologis: SAM versus Hidrodinamika</h3></summary>
+<p><strong>Brief:</strong> Membandingkan dua pendekatan utama pemodelan populasi galaksi: Semi-Analytic Models (SAM) dan simulasi hidrodinamika kosmologis penuh (IllustrisTNG, EAGLE, FIRE).</p>
+<h4>Tujuan</h4>
+<p>Mampu membedakan kelebihan, keterbatasan, dan peran model sub-grid pada SAM versus simulasi hidrodinamika.</p>
+<h4>Poin bahasan</h4>
+<ul>
+<li>SAM menempatkan resep analitik sederhana di atas pohon merger halo gelap (merger trees) → sangat cepat untuk eksplorasi parameter</li>
+<li>Simulasi hidrodinamika penuh memecahkan persamaan Euler/MHD untuk gas bersama gravitasi N-body → mahal secara komputasi tetapi melacak struktur 3D nyata</li>
+<li>Keduanya wajib memakai resep sub-grid untuk proses di bawah resolusi (~100 pc): pembentukan bintang, supernova, dan akresi/feedback AGN</li>
+<li>Kesesuaian skala: IllustrisTNG/EAGLE (volume ~100 Mpc untuk statistik) vs FIRE (zoom-in resolusi tinggi untuk umpan balik detail)</li>
+</ul>
+<h4>Definisi &amp; notasi</h4>
+<p>Resolusi massa khas barion: ~10^6 M_Sun (IllustrisTNG100/EAGLE) vs ~10^3–10^4 M_Sun (simulasi zoom-in FIRE-2).</p>
+<h4>Rumus &amp; prosedur</h4>
+<p>Prosedur perbandingan: (1) identifikasi pertanyaan riset (statistik global vs detail fisis satu galaksi); (2) pilih skala volume dan resolusi yang tepat; (3) periksa besaran observasi mana yang dipakai sebagai jangkar kalibrasi vs prediksi independen.</p>
+<h4>Contoh &amp; latihan</h4>
+<ul>
+<li><strong>Contoh:</strong> Untuk menguji bentuk SMF dan fraksi merah terhadap lingkungan gugus, simulasi bervolume besar (100–300 Mpc)^3 seperti IllustrisTNG300 jauh lebih tepat dibanding simulasi zoom-in satu galaksi.</li>
+<li><em>Latihan:</em> Jelaskan mengapa istilah 'resep sub-grid' merupakan sumber ketidakpastian sistematis utama bahkan dalam simulasi hidrodinamika termutakhir sekalipun.</li>
+</ul>
+<h4>Batas Cakupan</h4>
+<p>Rincian struktur kode sumber, paralelisasi MPI, atau konfigurasi komputer super tidak dibahas dalam bab ini.</p>
+<h4>Keterkaitan</h4>
+<p>Menyatukan seluruh rumus analitik dari Bab 1–17 ke dalam kerangka kerja pemodelan modern.</p>
+<h4>Kesalahan umum</h4>
+<p>Menganggap hasil simulasi hidrodinamika adalah 'kebenaran murni bebas parameter' tanpa menyadari kalibrasi sub-grid di dalamnya.</p>
+<p><strong>Sumber:</strong> Somerville & Davé (2015); Madau & Dickinson (2014); Tacconi et al. (2020)</p>
+</details>
+<details>
+<summary><h3>B. Rangkuman Jarak Parameter: Gas → Starburst → Quenching → Penuaan</h3></summary>
+<p><strong>Brief:</strong> Menyajikan peta terpadu satu halaman seluruh tahapan siklus hidup tipikal galaksi dari keruntuhan gas awal hingga deret merah pasif.</p>
+<h4>Tujuan</h4>
+<p>Mampu menelusuri satu galaksi dari z = 4 hingga z = 0 dengan menentukan parameter penentu utama di tiap fase.</p>
+<h4>Poin bahasan</h4>
+<ul>
+<li>Fase 1 (Inflow): dikendalikan M_vir vs M_shock, laju akresi dingin, dan parameter spin λ</li>
+<li>Fase 2 (Pertumbuhan): dikendalikan Toomre Q, hukum Kennicutt–Schmidt, deret utama MS, dan umpan balik SN</li>
+<li>Fase 3 (Pemicuan/Krisis): dikendalikan kompaksi basah, merger mayor/minor, batang, dan mode kuasar AGN</li>
+<li>Fase 4 (Quenching &amp; Pemeliharaan): dikendalikan mode radio AGN, strangulation/RPS lingkungan, dan penuaan pasif SSP</li>
+</ul>
+<h4>Definisi &amp; notasi</h4>
+<p>Ringkasan 5 variabel keadaan evolusi: (M_*, SFR, M_g, Z, n_Sérsic) serta 4 skala waktu pengendali (t_dyn, t_cool, t_dep, t_H).</p>
+<h4>Rumus &amp; prosedur</h4>
+<p>Alur sintesis diagnostik lengkap: (1) tetapkan massa M_* dan redshift z; (2) ukur ΔMS dan sSFR; (3) periksa f_gas dan t_dep; (4) ukur metalisitas Z dan [α/Fe]; (5) evaluasi morfologi (n, B/T) dan lingkungan (Σ_10, sentral/satelit).</p>
+<h4>Contoh &amp; latihan</h4>
+<ul>
+<li><strong>Contoh:</strong> Sebuah galaksi sentral M_* = 10^11 M_Sun di z = 0 dengan SFR = 0,05 M_Sun/yr (ΔMS < -1,5 dex), n = 4,1, [α/Fe] = +0,3, dan f_gas < 1% dapat direkonstruksi sejarahnya: lahir cepat di z ≈ 2–3, dipadamkan cepat oleh kuasar/halo quenching, dirawat oleh radio mode AGN, dan melebar melalui merger kering.</li>
+<li><em>Latihan:</em> Susun riwayat hidup kualitatif serupa untuk sebuah galaksi kerdil biru terisolasi (M_* = 10^8,5 M_Sun, SFR = 0,03 M_Sun/yr, Z = 0,2 Z_Sun, n = 0,9).</li>
+</ul>
+<h4>Batas Cakupan</h4>
+<p>Tidak mengulang derivasi rumus masing-masing fase; rujuk langsung bab sumber terkait.</p>
+<h4>Keterkaitan</h4>
+<p>Puncak sintesis seluruh materi Bab 1–17 sebelum memetakan agenda riset terbuka (Subbab 18C–18E).</p>
+<h4>Kesalahan umum</h4>
+<p>Memperlakukan setiap fase evolusi secara terisolasi tanpa menghubungkan jejak kimiawi, morfologi, dan gas secara serentak.</p>
+<p><strong>Sumber:</strong> Somerville & Davé (2015); Madau & Dickinson (2014); Tacconi et al. (2020)</p>
+</details>
+<details>
+<summary><h3>C. Hubungan Terbuka antara Feedback AGN, Metalisitas, dan Quenching</h3></summary>
+<p><strong>Brief:</strong> Merangkum celah bukti kausal utama yang masih diperdebatkan dalam komunitas astrofisika galaksi saat ini.</p>
+<h4>Tujuan</h4>
+<p>Mampu memformulasikan setidaknya tiga pertanyaan riset terbuka tentang mekanisme pasti pemadaman bintang.</p>
+<h4>Poin bahasan</h4>
+<ul>
+<li>Belum terukurnya secara presisi efisiensi kopling energi termal/kinetik AGN terhadap fasa gas molekuler dingin</li>
+<li>Peran relatif quenching massa berbasis pemanasan halo virial versus feedback lubang hitam di z &gt; 2</li>
+<li>Tantangan menguji kausalitas karena skala waktu variasi AGN (10^4–10^5 yr) jauh lebih singkat dibanding skala waktu penurunan SFR galaksi (10^8–10^9 yr)</li>
+<li>Kesesuaian kelimpahan galaksi pasif masif JWST pada z &gt; 4 dengan simulasi kosmologis</li>
+</ul>
+<h4>Definisi &amp; notasi</h4>
+<p>Perbedaan skala waktu kritis: t_AGN ~ 10^5 yr vs t_SF,obs ~ 10^7–10^8 yr (time-scale mismatch).</p>
+<h4>Rumus &amp; prosedur</h4>
+<p>Prosedur merancang uji riset: (1) identifikasi variabel pembeda antar-model (mis. profil gradien radial gas/suhu di sekitar inti); (2) gunakan sampel statistik besar untuk merata-ratakan efek kedip (flickering) AGN; (3) gabungkan panjang gelombang X-ray, radio, submilimeter, dan optik.</p>
+<h4>Contoh &amp; latihan</h4>
+<ul>
+<li><strong>Contoh:</strong> Karena AGN dapat berkedip mati sementara aliran keluar gas besarnya masih bergerak puluhan kpc selama >10^7 yr, membandingkan luminositas X-ray AGN sesaat dengan SFR galaksi dapat memberikan korelasi semu yang lemah.</li>
+<li><em>Latihan:</em> Usulkan satu jenis pengamatan gabungan (dua instrumen berbeda) untuk menguji apakah mode radio AGN benar-benar memanaskan seluruh volume CGM secara seragam.</li>
+</ul>
+<h4>Batas Cakupan</h4>
+<p>Tidak merinci proposal teknis observasi spesifik per siklus waktu teleskop.</p>
+<h4>Keterkaitan</h4>
+<p>Menghubungkan Bab 11 (AGN), Bab 15 (quenching), dan Bab 17 (JWST) sebagai peta masalah terbuka.</p>
+<h4>Kesalahan umum</h4>
+<p>Menyimpulkan tidak adanya AGN aktif sesaat membuktikan galaksi pasif tersebut tidak pernah mengalami feedback AGN.</p>
+<p><strong>Sumber:</strong> Somerville & Davé (2015); Madau & Dickinson (2014); Tacconi et al. (2020)</p>
+</details>
+<details>
+<summary><h3>D. Peran Observatorium Generasi Berikutnya (JWST, Euclid, Roman, ELT, SKA)</h3></summary>
+<p><strong>Brief:</strong> Menjelaskan bagaimana fasilitas pengamatan dekade 2020–2030-an akan menjawab celah statistik dan resolusi evolusi galaksi.</p>
+<h4>Tujuan</h4>
+<p>Mampu mengaitkan tiap observatorium generasi baru dengan jenis data evolusi galaksi spesifik yang dihasilkannya.</p>
+<h4>Poin bahasan</h4>
+<ul>
+<li>JWST: spektroskopi inframerah menengah-dekat populasi z &gt; 3 dan galaksi pasif awal</li>
+<li>Euclid &amp; Nancy Grace Roman: survei bidang luas optik–NIR untuk statistik SMF, lingkungan, dan lensa gravitasi miliaran galaksi</li>
+<li>ELT / TMT / GMT (kelas 30–40 m): spektroskopi resolusi spasial tinggi bintang dan gas pada z ≈ 1–3</li>
+<li>SKA (Square Kilometre Array): memetakan evolusi gas atomik H I menembus cosmic noon hingga zaman reionisasi</li>
+</ul>
+<h4>Definisi &amp; notasi</h4>
+<p>Kombinasi komplementer: kedalaman spektroskopi (JWST/ELT), luas bidang statistik (Euclid/Roman), dan pemetaan gas netral H I (SKA).</p>
+<h4>Rumus &amp; prosedur</h4>
+<p>Pemetaan kebutuhan data: (1) pilih masalah evolusi terbuka (mis. evolusi ρ_HI(z) atau morfologi rinci di z = 2); (2) pasangkan dengan instrumen yang memiliki resolusi, sensitivitas, dan pita panjang gelombang yang tepat.</p>
+<h4>Contoh &amp; latihan</h4>
+<ul>
+<li><strong>Contoh:</strong> Sementara ALMA memetakan gas molekuler H_2 melalui CO hingga z > 4, survei 21 cm H I dari SKA akan melengkapi anggaran bahan bakar gas atomik netral sehingga seluruh siklus gas kosmik dapat diuji secara menyeluruh.</li>
+<li><em>Latihan:</em> Pilih satu fasilitas di atas dan jelaskan bagaimana datanya dapat meminimalkan progenitor bias dalam melacak evolusi ukuran galaksi eliptik.</li>
+</ul>
+<h4>Batas Cakupan</h4>
+<p>Spesifikasi teknis instrumen optik/antena dan jadwal konstruksi terbaru tidak dijadikan ketetapan permanen.</p>
+<h4>Keterkaitan</h4>
+<p>Menghubungkan kebutuhan diagnostik multi-panjang gelombang (Bab 1E) dengan masa depan pengamatan evolusi galaksi.</p>
+<h4>Kesalahan umum</h4>
+<p>Mengandalkan satu fasilitas atau satu pita panjang gelombang saja untuk menyimpulkan siklus lengkap gas–bintang–penuaan.</p>
+<p><strong>Sumber:</strong> Somerville & Davé (2015); Madau & Dickinson (2014); Tacconi et al. (2020)</p>
+</details>
+<details>
+<summary><h3>E. Jembatan ke Buku Lanjutan dan Proyek Analisis Mandiri</h3></summary>
+<p><strong>Brief:</strong> Menutup Buku 27 dengan tiga ide proyek analisis data publik serta menghubungkan pembaca ke buku-buku lanjutan di rumpun Galaksi dan Medium Antarbintang.</p>
+<h4>Tujuan</h4>
+<p>Mampu merancang satu proyek mini eksplorasi data SDSS/MaNGA/JWST menggunakan metrik kuantitatif dari Buku 27.</p>
+<h4>Poin bahasan</h4>
+<ul>
+<li>Proyek 1: Memplot diagram warna–massa (u - r vs M_*) dan bimodalitas SDSS untuk mengukur fraksi pasif terhadap massa dan lingkungan</li>
+<li>Proyek 2: Menganalisis profil radial D_n(4000) dan EW(Hα) pada pasangan galaksi sentral vs satelit guna menguji inside-out vs outside-in quenching</li>
+<li>Proyek 3: Mensimulasikan evolusi kimiawi kotak tertutup vs kotak terbuka di Python untuk mengamati solusi masalah Katai G</li>
+<li>Transisi ke Buku 28 (fisika mikro ISM), Buku 30 (gugus galaksi &amp; jaring kosmos), dan Buku 31 (mesin inti AGN)</li>
+</ul>
+<h4>Definisi &amp; notasi</h4>
+<p>Kumpulan metrik utama yang dipakai ulang: (u - r), sSFR, ΔMS, t_dep, 12 + log(O/H), D_n(4000), Hδ_A, Σ_e.</p>
+<h4>Rumus &amp; prosedur</h4>
+<p>Langkah proyek mini: (1) unduh katalog publik terkoreksi (mis. SDSS MPA-JHU value-added catalog); (2) terapkan filter kelengkapan massa dan kualitas sinyal; (3) buat plot diagnostik; (4) bandingkan tren empiris terhadap teori bab terkait.</p>
+<h4>Contoh &amp; latihan</h4>
+<ul>
+<li><strong>Contoh:</strong> Dengan katalog MPA-JHU SDSS (z < 0,1), pembaca dapat langsung mereproduksi kurva bimodalitas Bab 2A dan hubungan massa–metalisitas Bab 8D hanya dalam beberapa puluh baris kode analisis data.</li>
+<li><em>Latihan:</em> Rancang daftar 4 kolom data minimal yang wajib diunduh dari katalog SDSS untuk mereplikasi uji pemisahan quenching massa vs lingkungan (Peng et al. 2010).</li>
+</ul>
+<h4>Batas Cakupan</h4>
+<p>Tidak menyertakan kode pemrograman penuh ataupun prosedur pengunduhan spesifik antarmuka basis data.</p>
+<h4>Keterkaitan</h4>
+<p>Mengakhiri Buku 27 dan mengarahkan pembaca dengan mulus ke Buku 28–32 sesuai peta cakupan Bab 1A.</p>
+<h4>Kesalahan umum</h4>
+<p>Menghindari pengujian batas kelengkapan magnitudo dan redshift saat memplot data survei galaksi nyata.</p>
+<p><strong>Sumber:</strong> Somerville & Davé (2015); Madau & Dickinson (2014); Tacconi et al. (2020)</p>
+</details>
+</details>
+
+<details>
+<summary><h2>Daftar Pustaka Kunci</h2></summary>
+<p><strong>Catatan:</strong> Daftar rujukan utama lintas bab berikut merupakan literatur telaah sejawat, artikel tinjauan (review), dan buku teks standar astrofisika evolusi galaksi yang mendukung rumus, angka empiris, dan mekanisme pada Buku 27.</p>
+<ul>
+<li>Baldry, I. K., et al. (2004). Quantifying the Bimodal Color-Magnitude Distribution of Galaxies. <em>The Astrophysical Journal</em>, 600, 681.</li>
+<li>Balogh, M. L., et al. (1999). Differential Galaxy Evolution in Cluster and Field Environments at z ≈ 0.3. <em>The Astrophysical Journal</em>, 527, 54.</li>
+<li>Bell, E. F., et al. (2004). Nearly 5000 Distant Early-Type Galaxies in COMBO-17: A Red Sequence and Its Evolution since z ~ 1. <em>The Astrophysical Journal</em>, 608, 752.</li>
+<li>Bigiel, F., et al. (2008). The Star Formation Law in Nearby Galaxies on Sub-Kpc Scales. <em>The Astronomical Journal</em>, 136, 2846.</li>
+<li>Binney, J., &amp; Tremaine, S. (2008). <em>Galactic Dynamics</em> (2nd ed.). Princeton University Press.</li>
+<li>Birnboim, Y., &amp; Dekel, A. (2003). Virial shocks in galactic haloes? <em>Monthly Notices of the Royal Astronomical Society</em>, 345, 349.</li>
+<li>Blitz, L., &amp; Rosolowsky, E. (2006). The Role of Pressure in GMC Formation II: The H2-Pressure Relation. <em>The Astrophysical Journal</em>, 650, 933.</li>
+<li>Bruzual, G., &amp; Charlot, S. (2003). Stellar population synthesis at the resolution of 2003. <em>Monthly Notices of the Royal Astronomical Society</em>, 344, 1000.</li>
+<li>Carnall, A. C., et al. (2023). A surprising abundance of massive quiescent galaxies at 3 &lt; z &lt; 5 in the first data from JWST CEERS. <em>Monthly Notices of the Royal Astronomical Society</em>, 520, 3974.</li>
+<li>Chabrier, G. (2003). Galactic Stellar and Substellar Initial Mass Function. <em>PASP</em>, 115, 763.</li>
+<li>Chandrasekhar, S. (1943). Dynamical Friction. I. General Considerations. <em>The Astrophysical Journal</em>, 97, 255.</li>
+<li>Cowie, L. L., Songaila, A., Hu, E. M., &amp; Cohen, J. G. (1996). New Insight on Galaxy Formation and Evolution from Keck Spectroscopy of the Hawaii Deep Fields. <em>The Astronomical Journal</em>, 112, 839.</li>
+<li>Dekel, A., &amp; Birnboim, Y. (2006). Galaxy bimodality due to cold flows and shock heating. <em>Monthly Notices of the Royal Astronomical Society</em>, 368, 2.</li>
+<li>Dekel, A., et al. (2009). Cold streams in early massive hot haloes as the main mode of galaxy formation. <em>Nature</em>, 457, 451.</li>
+<li>Dekel, A., et al. (2023). Efficient formation of massive galaxies at cosmic dawn by feedback-free starbursts. <em>MNRAS</em>, 523, 3201.</li>
+<li>Dressler, A. (1980). Galaxy morphology in rich clusters: implications for the formation and evolution of galaxies. <em>The Astrophysical Journal</em>, 236, 351.</li>
+<li>Fabian, A. C. (2012). Observational Evidence of Active Galactic Nuclei Feedback. <em>Annual Review of Astronomy and Astrophysics</em>, 50, 455–489.</li>
+<li>Ferrarese, L., &amp; Merritt, D. (2000). A Fundamental Relation between Supermassive Black Holes and Their Host Galaxies. <em>The Astrophysical Journal</em>, 539, L9.</li>
+<li>Gao, Y., &amp; Solomon, P. M. (2004). The Star Formation Rate and Dense Molecular Gas in Galaxies. <em>The Astrophysical Journal</em>, 606, 271.</li>
+<li>Glazebrook, K., et al. (2024). A massive galaxy that formed its stars at z ≈ 11. <em>Nature</em>, 628, 277.</li>
+<li>Gunn, J. E., &amp; Gott, J. R. (1972). On the Infall of Matter Into Clusters of Galaxies and Some Effects on Their Evolution. <em>The Astrophysical Journal</em>, 176, 1.</li>
+<li>Kauffmann, G., et al. (2003). Stellar masses and star formation histories for 10^5 galaxies from the Sloan Digital Sky Survey. <em>MNRAS</em>, 341, 33.</li>
+<li>Kennicutt, R. C. (1998). The Global Schmidt Law in Star-forming Galaxies. <em>The Astrophysical Journal</em>, 498, 541.</li>
+<li>Kereš, D., et al. (2005). How do galaxies get their gas? <em>Monthly Notices of the Royal Astronomical Society</em>, 363, 2.</li>
+<li>Kormendy, J., &amp; Ho, L. C. (2013). Coevolution (Or Not) of Supermassive Black Holes and Host Galaxies. <em>ARAA</em>, 51, 511.</li>
+<li>Kormendy, J., &amp; Kennicutt, R. C. (2004). Secular Evolution and the Formation of Pseudobulges in Disk Galaxies. <em>ARAA</em>, 42, 603.</li>
+<li>Larson, R. B., Tinsley, B. M., &amp; Caldwell, C. N. (1980). The evolution of disk galaxies and the origin of S0 galaxies. <em>The Astrophysical Journal</em>, 237, 692.</li>
+<li>Lilly, S. J., et al. (2013). Gas Regulation of Galaxies: The Evolution of the Cosmic Specific Star Formation Rate, the Metallicity-Mass-Star-Formation Rate Relation, and the Stellar Content of Halos. <em>The Astrophysical Journal</em>, 772, 119.</li>
+<li>Madau, P., &amp; Dickinson, M. (2014). Cosmic Star-Formation History. <em>Annual Review of Astronomy and Astrophysics</em>, 52, 415–486.</li>
+<li>Mannucci, F., et al. (2010). A fundamental relation between mass, star formation rate and metallicity in local and high-redshift galaxies. <em>MNRAS</em>, 408, 2115.</li>
+<li>Martig, M., et al. (2009). Morphological Quenching of Star Formation: Making Early-Type Galaxies Red. <em>The Astrophysical Journal</em>, 707, 250.</li>
+<li>Mo, H., van den Bosch, F., &amp; White, S. (2010). <em>Galaxy Formation and Evolution</em>. Cambridge University Press.</li>
+<li>Moore, B., et al. (1996). Galaxy harassment and the evolution of clusters of galaxies. <em>Nature</em>, 379, 613.</li>
+<li>Naab, T., Johansson, P. H., &amp; Ostriker, J. P. (2009). Minor Mergers and the Size Evolution of Elliptical Galaxies. <em>The Astrophysical Journal</em>, 699, L178.</li>
+<li>Peng, Y., et al. (2010). Mass and Environment as Drivers of Galaxy Evolution in SDSS and zCOSMOS and the Origin of the Schechter Function. <em>The Astrophysical Journal</em>, 721, 193.</li>
+<li>Peng, Y., Maiolino, R., &amp; Cochrane, R. (2015). Strangulation as the primary mechanism for shutting down star formation in galaxies. <em>Nature</em>, 521, 192.</li>
+<li>Schawinski, K., et al. (2014). The green valley is a red herring: Galaxy Zoo reveals two evolutionary pathways towards quenching of star formation in early- and late-type galaxies. <em>MNRAS</em>, 440, 889.</li>
+<li>Schmidt, M. (1963). The Rate of Star Formation. II. The Rate of Formation of Stars of Different Mass. <em>The Astrophysical Journal</em>, 137, 758.</li>
+<li>Sellwood, J. A., &amp; Binney, J. J. (2002). Radial mixing in galactic discs. <em>MNRAS</em>, 336, 785.</li>
+<li>Somerville, R. S., &amp; Davé, R. (2015). Physical Models of Galaxy Formation in a Cosmological Framework. <em>ARAA</em>, 53, 51.</li>
+<li>Speagle, J. S., et al. (2014). A Highly Consistent Framework for the Evolution of the Star-Forming "Main Sequence" from z ~ 0-6. <em>ApJS</em>, 214, 15.</li>
+<li>Tacconi, L. J., et al. (2020). Evolution of the Star-Forming Interstellar Medium Across Cosmic Time. <em>ARAA</em>, 58, 157.</li>
+<li>Thompson, T. A., Quataert, E., &amp; Murray, N. (2005). Radiation Pressure-supported Starburst Disks and Active Galactic Nucleus Fueling. <em>The Astrophysical Journal</em>, 630, 167.</li>
+<li>Tinsley, B. M. (1980). Evolution of the Stars and Gas in Galaxies. <em>Fundamentals of Cosmic Physics</em>, 5, 287.</li>
+<li>Toomre, A. (1977). Mergers and Some Consequences. In <em>Evolution of Galaxies and Stellar Populations</em>, Yale University Observatory, p. 401.</li>
+<li>Toomre, A., &amp; Toomre, J. (1972). Galactic Bridges and Tails. <em>The Astrophysical Journal</em>, 178, 623.</li>
+<li>Tremonti, C. A., et al. (2004). The Origin of the Mass-Metallicity Relation: Insights from 53,000 Star-forming Galaxies in the Sloan Digital Sky Survey. <em>The Astrophysical Journal</em>, 613, 898.</li>
+<li>Wetzel, A. R., et al. (2013). Galaxy evolution in groups and clusters: satellite star formation histories and quenching time-scales in a hierarchical Universe. <em>MNRAS</em>, 432, 336.</li>
+</ul>
+</details>
