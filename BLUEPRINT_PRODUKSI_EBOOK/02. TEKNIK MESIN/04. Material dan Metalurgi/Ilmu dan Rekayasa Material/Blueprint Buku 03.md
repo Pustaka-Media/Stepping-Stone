@@ -30,7 +30,7 @@
   <h4>Rumus &amp; prosedur</h4><p>Petakan satu contoh cacat nyata pada setiap dimensi sebelum mempelajari mekanismenya.</p>
   <h4>Contoh &amp; latihan</h4><p>Atom karbon di sela kisi besi adalah cacat 0D, dislokasi tepi adalah 1D, batas butir austenit adalah 2D, dan rongga susut cor adalah 3D. Sebutkan satu manfaat tiap cacat 0D-2D.</p>
   <h4>Batas Cakupan</h4><p>Cacat volume makro seperti porositas dibahas sekilas saja.</p>
-  <h4>Keterkaitan</h4><p>Peta jalan Bab 2 hingga Bab 19.</p>
+  <h4>Keterkaitan</h4><p>Peta jalan Bab 2 hingga Bab 18.</p>
   <h4>Kesalahan umum</h4><p>Menyamakan batas butir dengan retakan terbuka.</p>
   </details>
   <details>
@@ -42,7 +42,7 @@
   <h4>Definisi &amp; notasi</h4><p>ΔG = ΔH - T · ΔS; dislokasi tidak menurunkan energi bebas sehingga bisa dihilangkan dengan anil.</p>
   <h4>Rumus &amp; prosedur</h4><p>Gunakan pembedaan ini untuk memahami mengapa anil dapat menghapus dislokasi namun tak pernah menghapus seluruh lowong.</p>
   <h4>Contoh &amp; latihan</h4><p>Memanaskan baja di atas suhu rekristalisasi menurunkan kerapatan dislokasi secara drastis, tetapi justru menaikkan jumlah lowong keseimbangan secara eksponensial! Jelaskan sebab termodinamikanya.</p>
-  <h4>Batas Cakupan</h4><p>Rincian kinetika anil dibahas pada Bab 16.</p>
+  <h4>Batas Cakupan</h4><p>Rincian kinetika anil dibahas pada Bab 15.</p>
   <h4>Keterkaitan</h4><p>Dasar Bab 2A.</p>
   <h4>Kesalahan umum</h4><p>Mengira kristal sempurna 100% tanpa satu pun lowong paling stabil pada 1000 °C.</p>
   </details>
@@ -56,7 +56,7 @@
   <h4>Rumus &amp; prosedur</h4><p>Hubungkan strategi penguatan dengan jenis penghalang dislokasi yang ditargetkan.</p>
   <h4>Contoh &amp; latihan</h4><p>Tembaga murni sangat lunak untuk kabel listrik; menambah 10% timah (perunggu) menyisipkan cacat substitusi yang menghalangi dislokasi dan menaikkan kekuatannya berlipat ganda. Sebutkan dua mekanisme lain.</p>
   <h4>Batas Cakupan</h4><p>Presipitasi detail dibahas di rumpun Metalurgi Fisik.</p>
-  <h4>Keterkaitan</h4><p>Benang merah Bab 13 hingga Bab 15.</p>
+  <h4>Keterkaitan</h4><p>Benang merah Bab 12 hingga Bab 14.</p>
   <h4>Kesalahan umum</h4><p>Menganggap semua cacat kristal harus dimusnahkan untuk mendapat logam kuat.</p>
   </details>
   <details>
@@ -69,7 +69,7 @@
   <h4>Rumus &amp; prosedur</h4><p>Cek satuan Q_v (eV/atom vs J/mol) sebelum menghitung eksponen Arrhenius.</p>
   <h4>Contoh &amp; latihan</h4><p>Nilai Q_v tembaga ≈ 0,9 eV/atom setara 86,8 kJ/mol. Selalu pasangkan eV dengan k_B (8,617e-5) dan J/mol dengan R (8,314). Konversikan 1,0 eV/atom ke kJ/mol.</p>
   <h4>Batas Cakupan</h4><p>Difusi atom dibahas di Buku 04; mekanisme Hall-Petch lanjutan di Buku 28.</p>
-  <h4>Keterkaitan</h4><p>Acuan seluruh Bab 2 hingga Bab 19.</p>
+  <h4>Keterkaitan</h4><p>Acuan seluruh Bab 2 hingga Bab 18.</p>
   <h4>Kesalahan umum</h4><p>Mencampur energi aktivasi dalam kJ/mol dengan konstanta k_B dalam eV/K.</p>
   </details>
   <details>
@@ -113,7 +113,7 @@
   <h4>Rumus &amp; prosedur</h4><p>Hitung N = (N_A · rho) / A terlebih dahulu jika diminta jumlah absolut N_v per m³.</p>
   <h4>Contoh &amp; latihan</h4><p>Untuk tembaga (Q_v=0,9 eV/atom) pada 1000 °C (1273 K), didapat N_v/N = exp(-0,9/(8,617e-5×1273)) = exp(-8,20) ≈ 2,74×10^-4. Hitung ulang pada suhu kamar 300 K (≈7,6×10^-16).</p>
   <h4>Batas Cakupan</h4><p>Pendinginan sangat cepat (quench) dapat 'membekukan' lowong berlebih di suhu ruang.</p>
-  <h4>Keterkaitan</h4><p>Dipakai ulang pada studi kasus Bab 19.</p>
+  <h4>Keterkaitan</h4><p>Dipakai ulang pada studi kasus Bab 18.</p>
   <h4>Kesalahan umum</h4><p>Memasukkan suhu 1000 °C langsung tanpa menambah 273,15.</p>
   </details>
   <details>
@@ -126,7 +126,7 @@
   <h4>Rumus &amp; prosedur</h4><p>Periksa rasio ukuran atom terlarut terhadap ukuran celah kisi Buku 02 Bab 6E.</p>
   <h4>Contoh &amp; latihan</h4><p>Jari-jari karbon (~0,077 nm) jauh lebih besar dari rongga besi alpha sehingga hanya mampu larut ~0,02% berat pada suhu ruang, namun menimbulkan tegangan kisi kuat yang menaikkan kekerasan baja! Sebutkan efek bahaya gas H2.</p>
   <h4>Batas Cakupan</h4><p>Rincian jebakan hidrogen dibahas di rumpun Korosi.</p>
-  <h4>Keterkaitan</h4><p>Dasar penguatan larutan padat interstisial Bab 13.</p>
+  <h4>Keterkaitan</h4><p>Dasar penguatan larutan padat interstisial Bab 12.</p>
   <h4>Kesalahan umum</h4><p>Menyamakan kelarutan karbon di besi alpha BCC dengan besi gamma FCC.</p>
   </details>
   <details>
@@ -139,7 +139,7 @@
   <h4>Rumus &amp; prosedur</h4><p>Periksa keempat syarat Hume-Rothery sebelum menduga suatu paduan membentuk fasa tunggal.</p>
   <h4>Contoh &amp; latihan</h4><p>Tembaga dan nikel memenuhi keempat syarat (selisih R hanya 2,3%, keduanya FCC) sehingga larut sempurna di seluruh komposisi (0-100% Ni)! Uji aturan yang sama untuk pasangan Cu-Zn (kuningan).</p>
   <h4>Batas Cakupan</h4><p>Hanya kondisi perlu, bukan jaminan mutlak kelarutan penuh.</p>
-  <h4>Keterkaitan</h4><p>Digunakan pada perancangan paduan Bab 13.</p>
+  <h4>Keterkaitan</h4><p>Digunakan pada perancangan paduan Bab 12.</p>
   <h4>Kesalahan umum</h4><p>Menganggap dua logam berstruktur beda (FCC dan BCC) dapat larut sempurna 100%.</p>
   </details>
   <details>
@@ -170,7 +170,7 @@
   <h4>Rumus &amp; prosedur</h4><p>Gambarkan sirkuit Burgers tertutup untuk membuktikan adanya ketidaksempurnaan vektor b.</p>
   <h4>Contoh &amp; latihan</h4><p>Ketika tegangan geser bekerja, setengah bidang cukup memutus dan menyambung ulang satu baris ikatan sekali jalan seperti lipatan karpet! Jelaskan arah gerak dislokasi relatif terhadap arah gaya geser.</p>
   <h4>Batas Cakupan</h4><p>Simbol ⊥ dipakai untuk menandai dislokasi tepi.</p>
-  <h4>Keterkaitan</h4><p>Fondasi Bab 4 sampai Bab 9.</p>
+  <h4>Keterkaitan</h4><p>Fondasi Bab 4 sampai Bab 8.</p>
   <h4>Kesalahan umum</h4><p>Mengira seluruh setengah bidang harus tercabut keluar dari kristal sekaligus.</p>
   </details>
   <details>
@@ -195,7 +195,7 @@
   <h4>Definisi &amp; notasi</h4><p>Vektor Burgers b tetap konstan di setiap titik sepanjang satu garis dislokasi.</p>
   <h4>Rumus &amp; prosedur</h4><p>Proyeksikan b ke komponen sejajar dan tegak lurus t pada satu segmen lengkung.</p>
   <h4>Contoh &amp; latihan</h4><p>Satu loop dislokasi tertutup yang mengembang di bidang slip memiliki sisi tepi, sisi sekrup, dan sudut lengkung campuran sekaligus. Jelaskan mengapa dislokasi tidak bisa berakhir di tengah kristal sempurna.</p>
-  <h4>Batas Cakupan</h4><p>Loop Frank-Read dibahas di Bab 9.</p>
+  <h4>Batas Cakupan</h4><p>Loop Frank-Read dibahas di Bab 8.</p>
   <h4>Keterkaitan</h4><p>Menyatukan model tepi dan sekrup.</p>
   <h4>Kesalahan umum</h4><p>Mengira vektor Burgers b berubah arah mengikuti lengkungan garis dislokasi.</p>
   </details>
@@ -208,8 +208,8 @@
   <h4>Definisi &amp; notasi</h4><p>FCC: b = (a/2)⟨110⟩, |b| = a/akar(2); BCC: b = (a/2)⟨111⟩, |b| = a·akar(3)/2.</p>
   <h4>Rumus &amp; prosedur</h4><p>Konversi a dalam nm ke m sebelum menghitung energi garis dislokasi.</p>
   <h4>Contoh &amp; latihan</h4><p>Untuk aluminium FCC (a=0,405 nm), |b| = 0,405/1,414 = 0,286 nm (tepat sama dengan diameter atom 2R!). Hitung |b| untuk besi BCC (a=0,287 nm).</p>
-  <h4>Batas Cakupan</h4><p>Dislokasi parsial Shockley memiliki |b| lebih pendek lagi (Bab 8).</p>
-  <h4>Keterkaitan</h4><p>Dipakai pada hampir seluruh rumus Bab 4 hingga Bab 15.</p>
+  <h4>Batas Cakupan</h4><p>Dislokasi parsial Shockley memiliki |b| lebih pendek lagi (Bab 7).</p>
+  <h4>Keterkaitan</h4><p>Dipakai pada hampir seluruh rumus Bab 4 hingga Bab 14.</p>
   <h4>Kesalahan umum</h4><p>Memakai parameter kisi penuh a sebagai panjang b pada FCC/BCC.</p>
   </details>
   <details>
@@ -240,7 +240,7 @@
   <h4>Rumus &amp; prosedur</h4><p>Hitung E_L menggunakan G dalam Pa dan b dalam meter agar hasil berdimensi J/m.</p>
   <h4>Contoh &amp; latihan</h4><p>Untuk tembaga (G=48 GPa, b=0,256 nm), E_L ≈ 0,5×48e9×(2,56e-10)² ≈ 1,57×10^-9 J/m (~10 eV per panjang atom!). Hitung ulang jika b digandakan (energi naik 4×!).</p>
   <h4>Batas Cakupan</h4><p>Mengabaikan energi inti sangat kecil di sekitar pusat garis.</p>
-  <h4>Keterkaitan</h4><p>Menjelaskan kriteria stabilitas reaksi dislokasi Bab 8.</p>
+  <h4>Keterkaitan</h4><p>Menjelaskan kriteria stabilitas reaksi dislokasi Bab 7.</p>
   <h4>Kesalahan umum</h4><p>Menganggap energi dislokasi linier terhadap b.</p>
   </details>
   <details>
@@ -253,7 +253,7 @@
   <h4>Rumus &amp; prosedur</h4><p>Hitung besar tegangan pada jarak r=10 nm vs r=100 nm untuk melihat peluruhan 1/r.</p>
   <h4>Contoh &amp; latihan</h4><p>Pada tembaga (G=48 GPa, b=0,256 nm), tegangan geser di jarak r=10 nm dari dislokasi sekrup masih mencapai ~195 MPa! Pada r=1 nm melampaui batas elastis linier.</p>
   <h4>Batas Cakupan</h4><p>Medan tegangan linear elastis singular di r→0 (dibatasi jari-jari inti r_0).</p>
-  <h4>Keterkaitan</h4><p>Dasar interaksi atmosfer Cottrell Bab 13.</p>
+  <h4>Keterkaitan</h4><p>Dasar interaksi atmosfer Cottrell Bab 12.</p>
   <h4>Kesalahan umum</h4><p>Menggunakan rumus elastis linear tepat di pusat atom r=0.</p>
   </details>
   <details>
@@ -266,7 +266,7 @@
   <h4>Rumus &amp; prosedur</h4><p>Beri tanda positif untuk tolak-menolak (tanda sama) dan negatif untuk tarik-menarik.</p>
   <h4>Contoh &amp; latihan</h4><p>Saat logam mengalami pemulihan (recovery) di suhu tinggi, pertemuan dua dislokasi berlawanan tanda menghapus keduanya dan menurunkan energi internal! Hitung F/L pada d=50 nm.</p>
   <h4>Batas Cakupan</h4><p>Dua dislokasi tepi berbeda bidang membentuk dipol stabil bukan langsung musnah.</p>
-  <h4>Keterkaitan</h4><p>Mendasari pengerasan kerja Bab 14 dan pemulihan Bab 16.</p>
+  <h4>Keterkaitan</h4><p>Mendasari pengerasan kerja Bab 13 dan pemulihan Bab 15.</p>
   <h4>Kesalahan umum</h4><p>Mengira semua dislokasi di dalam logam saling menarik satu sama lain.</p>
   </details>
   <details>
@@ -279,7 +279,7 @@
   <h4>Rumus &amp; prosedur</h4><p>Substitusikan tegangan geser terurai tau (dari hukum Schmid) untuk mencari gaya gerak.</p>
   <h4>Contoh &amp; latihan</h4><p>Tegangan geser luar tau=50 MPa pada aluminium (b=0,286 nm) memberi gaya dorong F/L = 50e6×2,86e-10 = 0,0143 N/m per garis dislokasi. Hitung untuk tau=200 MPa.</p>
   <h4>Batas Cakupan</h4><p>Bentuk tensor umum b×sigma·t dipelajari di tingkat pascasarjana.</p>
-  <h4>Keterkaitan</h4><p>Langsung dipakai pada sumber Frank-Read Bab 9.</p>
+  <h4>Keterkaitan</h4><p>Langsung dipakai pada sumber Frank-Read Bab 8.</p>
   <h4>Kesalahan umum</h4><p>Menganggap gaya tekan hidrostatis murni dapat menggerakkan dislokasi tepi.</p>
   </details>
   <details>
@@ -291,8 +291,8 @@
   <h4>Definisi &amp; notasi</h4><p>T ≈ 0,5 · G · b²; tau_bow ≈ (G · b) / L_jarak_pin.</p>
   <h4>Rumus &amp; prosedur</h4><p>Makin rapat jarak antar penghalang L, makin tinggi tegangan yang dibutuhkan untuk melengkungkan dislokasi!</p>
   <h4>Contoh &amp; latihan</h4><p>Menekan jarak antar partikel penghalang dari 1 µm menjadi 0,1 µm menaikkan tegangan lengkung sebesar 10 kali lipat! Inilah prinsip inti penguatan presipitasi.</p>
-  <h4>Batas Cakupan</h4><p>Dasar persamaan Orowan Bab 15.</p>
-  <h4>Keterkaitan</h4><p>Berlanjut ke mekanisme Frank-Read Bab 9.</p>
+  <h4>Batas Cakupan</h4><p>Dasar persamaan Orowan Bab 14A.</p>
+  <h4>Keterkaitan</h4><p>Berlanjut ke mekanisme Frank-Read Bab 8.</p>
   <h4>Kesalahan umum</h4><p>Mengira jarak penghalang tidak memengaruhi kekuatan kelengkungan dislokasi.</p>
   </details>
 </details>
@@ -322,8 +322,8 @@
   <h4>Definisi &amp; notasi</h4><p>Syarat: kedua bidang harus sama-sama memuat vektor arah b.</p>
   <h4>Rumus &amp; prosedur</h4><p>Manfaatkan konsep cross-slip untuk menjelaskan pola slip bergelombang (wavy slip) pada aluminium.</p>
   <h4>Contoh &amp; latihan</h4><p>Aluminium yang mudah mengalami cross-slip cepat melepaskan diri dari tumpukan penghalang dibanding paduan berenergi stacking fault rendah seperti kuningan. Sebutkan apakah dislokasi tepi bisa cross-slip.</p>
-  <h4>Batas Cakupan</h4><p>Dipengaruhi oleh lebar dislokasi parsial (Bab 8).</p>
-  <h4>Keterkaitan</h4><p>Terkait erat dengan pengerasan kerja Bab 14.</p>
+  <h4>Batas Cakupan</h4><p>Dipengaruhi oleh lebar dislokasi parsial (Bab 7).</p>
+  <h4>Keterkaitan</h4><p>Terkait erat dengan pengerasan kerja Bab 13.</p>
   <h4>Kesalahan umum</h4><p>Menganggap semua jenis dislokasi mampu berpindah bidang melalui cross-slip.</p>
   </details>
   <details>
@@ -334,9 +334,9 @@
   <h4>Poin bahasan</h4><p>Memanjat ke atas memerlukan atom pindah keluar (lowong masuk); memanjat ke bawah memerlukan atom tambahan! (Hull &amp; Bacon, 2011)</p>
   <h4>Definisi &amp; notasi</h4><p>Karena butuh difusi atom, climb hanya aktif signifikan di atas ~0,4-0,5 T_m (Kelvin).</p>
   <h4>Rumus &amp; prosedur</h4><p>Gunakan mekanisme climb untuk menjelaskan fenomena merangkak (creep) logam di suhu tinggi turbin.</p>
-  <h4>Contoh &amp; latihan</h4><p>Bilah turbin baja/nikel yang panas mampu terus melar lambat di bawah beban tetap karena dislokasi tepinya 'memanjat' melewati penghalang lewat bantuan lowong termal! Sebutkan syarat suhu minimum aktif.</p>
+  <h4>Contoh &amp; latihan</h4><p>Pipa boiler uap bertekanan dari baja paduan yang panas mampu terus melar lambat di bawah beban tetap karena dislokasi tepinya 'memanjat' melewati penghalang lewat bantuan lowong termal! Sebutkan syarat suhu minimum aktif.</p>
   <h4>Batas Cakupan</h4><p>Terkait langsung dengan difusi atom Buku 04.</p>
-  <h4>Keterkaitan</h4><p>Penting pada ketahanan suhu tinggi Bab 16.</p>
+  <h4>Keterkaitan</h4><p>Penting pada ketahanan suhu tinggi Bab 14E dan Bab 15.</p>
   <h4>Kesalahan umum</h4><p>Mengira climb berlangsung cepat pada baja di suhu ruangan.</p>
   </details>
   <details>
@@ -349,7 +349,7 @@
   <h4>Rumus &amp; prosedur</h4><p>Kaitkan kepadatan jog dengan fenomena pengerasan kerja saat logam terus dibentuk dingin.</p>
   <h4>Contoh &amp; latihan</h4><p>Makin banyak dislokasi saling memotong, makin banyak jog pengunci yang terbentuk sehingga logam makin keras dan butuh gaya lebih besar untuk melanjut! Jelaskan beda kink dan jog.</p>
   <h4>Batas Cakupan</h4><p>Rincian geometris persilangan lanjut berada di tingkat pascasarjana.</p>
-  <h4>Keterkaitan</h4><p>Melengkapi penguatan Bab 14.</p>
+  <h4>Keterkaitan</h4><p>Melengkapi penguatan Bab 13.</p>
   <h4>Kesalahan umum</h4><p>Menyamakan jog yang mengunci dengan kink yang mudah bergeser.</p>
   </details>
   <details>
@@ -403,7 +403,7 @@
   <h4>Tujuan</h4><p>Menunjukkan mengapa dua kristal tunggal identik bisa luluh pada beban tarik berbeda.</p>
   <h4>Poin bahasan</h4><p>Jika sumbu tarik tegak lurus atau sejajar bidang slip, m mendekati nol sehingga slip terhalang! (Askeland &amp; Wright, 2016)</p>
   <h4>Definisi &amp; notasi</h4><p>Pada batas phi=90° atau lambda=90°, sigma_y → tak hingga secara teoretis.</p>
-  <h4>Rumus &amp; prosedur</h4><p>Gunakan faktor Schmid untuk memahami sifat mekanik terarah (anisotropi) bilah turbin kristal tunggal.</p>
+  <h4>Rumus &amp; prosedur</h4><p>Gunakan faktor Schmid untuk memahami sifat mekanik terarah (anisotropi) kristal tunggal tembaga atau silikon pada pengujian tarik berorientasi.</p>
   <h4>Contoh &amp; latihan</h4><p>Kristal tunggal yang berorientasi 'hard' membutuhkan tegangan jauh lebih tinggi dibanding orientasi 'soft' (m=0,5) sebelum meluncur. Jelaskan konsekuensinya pada pengujian tarik batang tunggal.</p>
   <h4>Batas Cakupan</h4><p>Tidak membahas rotasi sumbu tarik saat regangan besar.</p>
   <h4>Keterkaitan</h4><p>Melengkapi anisotropi Buku 02 Bab 14C.</p>
@@ -419,7 +419,7 @@
   <h4>Rumus &amp; prosedur</h4><p>Gunakan faktor M=3 sebagai perkiraan kasar saat mengonversi CRSS ke kekuatan luluh tarik.</p>
   <h4>Contoh &amp; latihan</h4><p>Bila paduan aluminium memiliki tau_crss=30 MPa, maka perkiraan awal kekuatan luluh polikristalnya sekitar 3×30 = 90 MPa (sebelum tambahan efek batas butir!). Hitung untuk tau_crss=50 MPa.</p>
   <h4>Batas Cakupan</h4><p>Belum memperhitungkan tekstur pengerolan kuat.</p>
-  <h4>Keterkaitan</h4><p>Jembatan ke efek batas butir Bab 11.</p>
+  <h4>Keterkaitan</h4><p>Jembatan ke efek batas butir Bab 10.</p>
   <h4>Kesalahan umum</h4><p>Memakai faktor Schmid 0,5 (M=2) untuk polikristalin.</p>
   </details>
   <details>
@@ -432,7 +432,7 @@
   <h4>Rumus &amp; prosedur</h4><p>Kenali pita lurus tajam di dalam butir mikrostruktur sebagai tanda deformasi kembaran.</p>
   <h4>Contoh &amp; latihan</h4><p>Selain membantu sedikit regangan, twin juga memutar orientasi bidang slip agar sistem slip baru bisa ikut aktif! Sebutkan bunyi khas 'tin cry' pada timah saat ditekuk.</p>
   <h4>Batas Cakupan</h4><p>Rincian kristalografi bidang twin berada di luar lingkup pengantar.</p>
-  <h4>Keterkaitan</h4><p>Melengkapi cacat bidang Bab 10.</p>
+  <h4>Keterkaitan</h4><p>Melengkapi cacat bidang Bab 9.</p>
   <h4>Kesalahan umum</h4><p>Mengira pita twin adalah retakan lurus menembus butir.</p>
   </details>
 </details>
@@ -450,7 +450,7 @@
   <h4>Rumus &amp; prosedur</h4><p>Evaluasi panjang kuadrat tiap vektor Burgers memakai satuan a².</p>
   <h4>Contoh &amp; latihan</h4><p>Pada FCC, reaksi Shockley (a/2)[1 -1 0] → (a/6)[2 -1 -1] + (a/6)[1 -2 1] memberi sisi kiri (2/4)=0,5 a² dan kanan (6/36 + 6/36) = 1/3 a² (kurang dari 0,5)! Reaksi sangat disukai energi.</p>
   <h4>Batas Cakupan</h4><p>Mengabaikan energi interaksi antar kedua parsial.</p>
-  <h4>Keterkaitan</h4><p>Dasar keberadaan stacking fault Bab 8B.</p>
+  <h4>Keterkaitan</h4><p>Dasar keberadaan stacking fault Bab 7B.</p>
   <h4>Kesalahan umum</h4><p>Menjumlahkan langsung magnitudo skalar |b_2|+|b_3| alih-alih kuadratnya.</p>
   </details>
   <details>
@@ -476,7 +476,7 @@
   <h4>Rumus &amp; prosedur</h4><p>Gunakan nilai gamma_SF untuk memprediksi respons deep drawing pelat logam.</p>
   <h4>Contoh &amp; latihan</h4><p>Aluminium (gamma_SF tinggi ~160 mJ/m²) mudah cross-slip sehingga pelunakan dinamis cepat terjadi; stainless 304 (gamma_SF ~20 mJ/m²) mengeras sangat cepat saat dibor! Beri satu contoh praktis bagi tukang mesin.</p>
   <h4>Batas Cakupan</h4><p>Tidak merinci nilai numerik seluruh paduan biner.</p>
-  <h4>Keterkaitan</h4><p>Memperkuat pemahaman Bab 5B dan Bab 14.</p>
+  <h4>Keterkaitan</h4><p>Memperkuat pemahaman Bab 5B dan Bab 13.</p>
   <h4>Kesalahan umum</h4><p>Mengira semua logam FCC selalu menunjukkan laju pengerasan kerja identik.</p>
   </details>
   <details>
@@ -489,7 +489,7 @@
   <h4>Rumus &amp; prosedur</h4><p>Gunakan konsep ini untuk memahami penguatan tahap II pengerasan kerja kristal tunggal.</p>
   <h4>Contoh &amp; latihan</h4><p>Terbentuknya jaring kunci Lomer-Cottrell pada logam FCC dingin bertindak sebagai 'bendungan mikro' yang menaikkan kuat luluh drastis. Sebutkan apakah kunci ini bersifat sementara atau tetap.</p>
   <h4>Batas Cakupan</h4><p>Persamaan indeks detail reaksi stair-rod cukup untuk bacaan lanjut.</p>
-  <h4>Keterkaitan</h4><p>Melengkapi teori pengerasan Bab 14.</p>
+  <h4>Keterkaitan</h4><p>Melengkapi teori pengerasan Bab 13.</p>
   <h4>Kesalahan umum</h4><p>Menganggap dua dislokasi yang bertemu selalu saling meniadakan.</p>
   </details>
   <details>
@@ -502,7 +502,7 @@
   <h4>Rumus &amp; prosedur</h4><p>Tinjau sifat mampu bentuk dingin sebelum menetapkan kadar paduan.</p>
   <h4>Contoh &amp; latihan</h4><p>Baja TWIP mangan tinggi dirancang khusus ber-gamma_SF sedang-rendah agar mengalami kembaran terus-menerus selama tabrakan mobil sehingga menyerap energi benturan raksasa! Sebutkan keuntungan utamanya.</p>
   <h4>Batas Cakupan</h4><p>Topik TWIP mendalam ada pada metalurgi otomotif.</p>
-  <h4>Keterkaitan</h4><p>Menutup Bab 8.</p>
+  <h4>Keterkaitan</h4><p>Menutup Bab 7.</p>
   <h4>Kesalahan umum</h4><p>Menganggap efek paduan hanya berasal dari distorsi ukuran atom.</p>
   </details>
 </details>
@@ -520,7 +520,7 @@
   <h4>Rumus &amp; prosedur</h4><p>Perkirakan energi mekanik luar yang disimpan sebagai kerapatan dislokasi baru.</p>
   <h4>Contoh &amp; latihan</h4><p>Sekitar 5% hingga 10% kerja plastik pembentukan dingin tersimpan di dalam kristal sebagai energi regangan dislokasi baru (sisanya menjadi panas!). Sebutkan bukti fisik naiknya suhu kawat yang ditekuk berulang.</p>
   <h4>Batas Cakupan</h4><p>Melengkapi pengantar Bab 3E.</p>
-  <h4>Keterkaitan</h4><p>Dasar keberadaan mekanisme Frank-Read Bab 9B.</p>
+  <h4>Keterkaitan</h4><p>Dasar keberadaan mekanisme Frank-Read Bab 8B.</p>
   <h4>Kesalahan umum</h4><p>Mengira dislokasi tidak mungkin bertambah jumlahnya selama penarikan kawat.</p>
   </details>
   <details>
@@ -533,7 +533,7 @@
   <h4>Rumus &amp; prosedur</h4><p>Hitung tau_FR untuk beberapa nilai jarak jepit L guna merasakan kekuatan jepitan mikro.</p>
   <h4>Contoh &amp; latihan</h4><p>Untuk baja (G=80 GPa, b=0,25 nm) dengan jarak titik jepit L=1 µm, tau_FR ≈ 20 MPa; jika L diperpendek ke 0,1 µm, tau_FR melonjak ke 200 MPa! Cek ulang jika L=2 µm.</p>
   <h4>Batas Cakupan</h4><p>Bisa melepaskan puluhan hingga ratusan loop berturut-turut.</p>
-  <h4>Keterkaitan</h4><p>Jantung teori pengerasan kerja Bab 14 dan Orowan Bab 15.</p>
+  <h4>Keterkaitan</h4><p>Jantung teori pengerasan kerja Bab 13 dan Orowan Bab 14A.</p>
   <h4>Kesalahan umum</h4><p>Menganggap segmen dislokasi hancur setelah melepaskan satu loop.</p>
   </details>
   <details>
@@ -546,7 +546,7 @@
   <h4>Rumus &amp; prosedur</h4><p>Gunakan konsep pile-up untuk menjelaskan bagaimana slip berpindah melintasi batas butir (Hall-Petch).</p>
   <h4>Contoh &amp; latihan</h4><p>Jika 20 dislokasi mengantre di bawah tegangan luar 20 MPa, ujung antrean menekan batas butir sebesar 400 MPa hingga memicu sumber baru di butir sebelahnya atau membentuk retak mikro! Jelaskan hubungan n dengan ukuran butir d.</p>
   <h4>Batas Cakupan</h4><p>Turunan penuh rumus n memakai model Eshelby.</p>
-  <h4>Keterkaitan</h4><p>Dasar langsung penurunan Hall-Petch Bab 11.</p>
+  <h4>Keterkaitan</h4><p>Dasar langsung penurunan Hall-Petch Bab 10.</p>
   <h4>Kesalahan umum</h4><p>Menganggap tegangan di depan batas butir sama dengan tegangan rata-rata luar.</p>
   </details>
   <details>
@@ -558,8 +558,8 @@
   <h4>Definisi &amp; notasi</h4><p>Laju bersih: d(rho_d)/d(epsilon) = suku perkalian - suku pemulihan dinamis.</p>
   <h4>Rumus &amp; prosedur</h4><p>Pahami kejenuhan kekuatan tarik setelah regangan dingin sangat ekstrem.</p>
   <h4>Contoh &amp; latihan</h4><p>Pada pengerolan dingin berat, kekuatan akhirnya melandai ketika laju penciptaan loop seimbang dengan laju saling menghapus dan retak mulai mengancam. Sebutkan cara memulihkan keuletan kembali.</p>
-  <h4>Batas Cakupan</h4><p>Kinetika rekristalisasi dibahas pada Bab 16.</p>
-  <h4>Keterkaitan</h4><p>Menutup Bab 9.</p>
+  <h4>Batas Cakupan</h4><p>Kinetika rekristalisasi dibahas pada Bab 15.</p>
+  <h4>Keterkaitan</h4><p>Menutup Bab 8.</p>
   <h4>Kesalahan umum</h4><p>Mengira logam dapat diperkuat tanpa batas hanya dengan digiling terus-menerus.</p>
   </details>
   <details>
@@ -571,8 +571,8 @@
   <h4>Definisi &amp; notasi</h4><p>Kekuatan berbanding terbalik 1/L (presipitat) atau 1/akar(d) (butir).</p>
   <h4>Rumus &amp; prosedur</h4><p>Bandingkan nilai L praktis dari pengerasan butir (~10 µm) vs presipitasi (~20 nm).</p>
   <h4>Contoh &amp; latihan</h4><p>Presipitat yang hanya berjarak puluhan nanometer menuntut tegangan sangat tinggi agar dislokasi bisa melengkung keluar darinya! Jelaskan mengapa partikel halus lebih efektif daripada partikel kasar.</p>
-  <h4>Batas Cakupan</h4><p>Mekanisme pemotongan vs Orowan diulas di Bab 15.</p>
-  <h4>Keterkaitan</h4><p>Jembatan ke Bab 10-15.</p>
+  <h4>Batas Cakupan</h4><p>Mekanisme pemotongan vs Orowan diulas di Bab 14A.</p>
+  <h4>Keterkaitan</h4><p>Jembatan ke Bab 9-14.</p>
   <h4>Kesalahan umum</h4><p>Menambah volume partikel kasar alih-alih memperbanyak partikel halus.</p>
   </details>
 </details>
@@ -590,7 +590,7 @@
   <h4>Rumus &amp; prosedur</h4><p>Hitung jarak antar dislokasi D saat sudut miring sub-butir hanya 1° atau 5°.</p>
   <h4>Contoh &amp; latihan</h4><p>Pada tembaga (b=0,256 nm) dengan sudut miring 2° (0,0349 rad), dislokasi tepi berjajar rapi tiap D ≈ 7,3 nm! Hitung pada theta=5°.</p>
   <h4>Batas Cakupan</h4><p>Model diskrit gagal di atas 15° karena inti dislokasi tumpang tindih.</p>
-  <h4>Keterkaitan</h4><p>Dasar pemahaman batas sub-butir hasil recovery Bab 16.</p>
+  <h4>Keterkaitan</h4><p>Dasar pemahaman batas sub-butir hasil recovery Bab 15A.</p>
   <h4>Kesalahan umum</h4><p>Mengira batas sub-butir memiliki struktur acak sama parahnya dengan batas sudut tinggi.</p>
   </details>
   <details>
@@ -602,7 +602,7 @@
   <h4>Definisi &amp; notasi</h4><p>Tebal efektif batas butir hanya ~2 hingga 3 diameter atom (~0,5 nm).</p>
   <h4>Rumus &amp; prosedur</h4><p>Waspadai korosi antar-butir jika pengotor atau endapan rapuh mengumpul di batas butir.</p>
   <h4>Contoh &amp; latihan</h4><p>Pada suhu tinggi, batas butir justru meluncur lebih cepat (grain boundary sliding) memicu rangkak sehingga turbin modern sengaja dibuat tanpa batas butir (kristal tunggal)! Jelaskan paradoks batas butir di suhu ruang vs suhu tinggi.</p>
-  <h4>Batas Cakupan</h4><p>Pengukuran ukuran butir ASTM E112 diulas di Bab 11C.</p>
+  <h4>Batas Cakupan</h4><p>Pengukuran ukuran butir ASTM E112 diulas di Bab 10C.</p>
   <h4>Keterkaitan</h4><p>Dasar kekuatan Hall-Petch Bab 11.</p>
   <h4>Kesalahan umum</h4><p>Menganggap batas butir selalu menguntungkan di semua suhu operasi.</p>
   </details>
@@ -660,7 +660,7 @@
   <h4>Rumus &amp; prosedur</h4><p>Manfaatkan pengerolan terkendali dan anil cepat untuk mendapatkan ukuran butir halus.</p>
   <h4>Contoh &amp; latihan</h4><p>Baja HSLA (High-Strength Low-Alloy) memperoleh peningkatan kekuatan drastis sekaligus ketahanan retak suhu dingin yang lebih baik murni lewat ukuran butir halus ~5 µm! Sebutkan bedanya dengan pengerasan kerja dingin.</p>
   <h4>Batas Cakupan</h4><p>Detail mekanisme mendalam dilanjutkan di Buku 28.</p>
-  <h4>Keterkaitan</h4><p>Penerapan langsung Bab 9C dan Bab 10B.</p>
+  <h4>Keterkaitan</h4><p>Penerapan langsung Bab 9B dan Bab 10B.</p>
   <h4>Kesalahan umum</h4><p>Mengira semua metode penguatan pasti membuat baja menjadi lebih getas.</p>
   </details>
   <details>
@@ -699,7 +699,7 @@
   <h4>Rumus &amp; prosedur</h4><p>Hindari mengekstrapolasi rumus Hall-Petch ke d=1 nm tanpa batas domain.</p>
   <h4>Contoh &amp; latihan</h4><p>Rumus sederhana d^(-1/2) memprediksi kekuatan tak terhingga saat d→0, yang jelas tidak fisik; pada skala nanokristalin mekanisme deformasi berganti ke batas butir. Jelaskan sebabnya.</p>
   <h4>Batas Cakupan</h4><p>Hanya pengenalan batas model.</p>
-  <h4>Keterkaitan</h4><p>Menjaga ketelitian domain rumus Bab 11B.</p>
+  <h4>Keterkaitan</h4><p>Menjaga ketelitian domain rumus Bab 10B.</p>
   <h4>Kesalahan umum</h4><p>Mengekstrapolasi persamaan Hall-Petch untuk partikel 2 nm.</p>
   </details>
   <details>
@@ -709,9 +709,9 @@
   <h4>Tujuan</h4><p>Menjelaskan apa saja yang diserahkan ke pembahasan metalurgi fisik lanjut di Buku 28.</p>
   <h4>Poin bahasan</h4><p>Buku 03 memberi pemahaman pengantar mekanisme pile-up dan rumus dasar; Buku 28 mendalami model interaksi batas butir penuh. (Callister &amp; Rethwisch, 2018)</p>
   <h4>Definisi &amp; notasi</h4><p>Cukup kuasai rumus sigma_y, cara baca ASTM G, dan alasan fisis penghalusan butir.</p>
-  <h4>Rumus &amp; prosedur</h4><p>Lanjutkan ke penguatan larutan padat (Bab 13) dan pengerasan kerja (Bab 14).</p>
+  <h4>Rumus &amp; prosedur</h4><p>Lanjutkan ke penguatan larutan padat (Bab 12) dan pengerasan kerja (Bab 13).</p>
   <h4>Contoh &amp; latihan</h4><p>Dalam praktik industri, ukuran butir dipadukan dengan paduan dan perlakuan panas guna mencapai kombinasi sifat optimal. Sebutkan 2 cara praktis mengecilkan ukuran butir.</p>
-  <h4>Batas Cakupan</h4><p>Menutup Bab 11.</p>
+  <h4>Batas Cakupan</h4><p>Menutup Bab 10.</p>
   <h4>Keterkaitan</h4><p>Selaras dengan Batas Cakupan awal berkas.</p>
   <h4>Kesalahan umum</h4><p>Menghabiskan waktu menghafal penurunan tensor batas butir di buku pengantar.</p>
   </details>
@@ -768,7 +768,7 @@
   <h4>Definisi &amp; notasi</h4><p>Presipitat penguat: sangat halus (kurang dari 50 nm), koheren, terdistribusi seragam.</p>
   <h4>Rumus &amp; prosedur</h4><p>Kendalikan suhu aging agar partikel tidak tumbuh terlalu besar (overaging).</p>
   <h4>Contoh &amp; latihan</h4><p>Aluminium 6061-T6 sangat kuat berkat presipitat halus Mg2Si nanometer, sementara gumpalan oksida Al2O3 kasar justru merusak ketangguhannya! Sebutkan 2 pembeda utama keduanya.</p>
-  <h4>Batas Cakupan</h4><p>Dasar pengantar Bab 15.</p>
+  <h4>Batas Cakupan</h4><p>Dasar pengantar Bab 14.</p>
   <h4>Keterkaitan</h4><p>Mencegah kebingungan istilah 'inklusi' dan 'presipitat'.</p>
   <h4>Kesalahan umum</h4><p>Mengira semua partikel asing di dalam logam sama-sama merusak.</p>
   </details>
@@ -782,7 +782,7 @@
   <h4>Rumus &amp; prosedur</h4><p>Terapkan pemeriksaan berlapis pada komponen pesawat dan bejana tekan berisiko tinggi.</p>
   <h4>Contoh &amp; latihan</h4><p>Komponen cetak 3D logam dirgantara kerap melewati siklus HIP guna menutup mikropori bawaan proses laser sehingga umur lelahnya menyamai logam tempa! Sebutkan biaya komprominya.</p>
   <h4>Batas Cakupan</h4><p>Penutup seluruh jenis cacat (0D-3D).</p>
-  <h4>Keterkaitan</h4><p>Mempersiapkan tiga bab mekanisme penguatan (Bab 13-15).</p>
+  <h4>Keterkaitan</h4><p>Mempersiapkan tiga bab mekanisme penguatan (Bab 12-14).</p>
   <h4>Kesalahan umum</h4><p>Mengandalkan kekuatan tarik rata-rata sampel tanpa memeriksa cacat pori lokal.</p>
   </details>
 </details>
@@ -800,7 +800,7 @@
   <h4>Rumus &amp; prosedur</h4><p>Gunakan prinsip ini untuk menjelaskan mengapa baja karbon jauh lebih kuat dari besi murni.</p>
   <h4>Contoh &amp; latihan</h4><p>Atom asing mengunci dislokasi di tempatnya sehingga dibutuhkan tegangan luar ekstra untuk mencabut dislokasi lepas dari awan atom pengotor tersebut! Jelaskan peran ukuran selisih atom.</p>
   <h4>Batas Cakupan</h4><p>Hanya efektif di bawah suhu difusi cepat (suhu ruang/menengah).</p>
-  <h4>Keterkaitan</h4><p>Dasar efek atmosfer Cottrell Bab 13B.</p>
+  <h4>Keterkaitan</h4><p>Dasar efek atmosfer Cottrell Bab 12B.</p>
   <h4>Kesalahan umum</h4><p>Mengira penguatan larutan padat hanya terjadi bila atom asing lebih besar.</p>
   </details>
   <details>
@@ -826,7 +826,7 @@
   <h4>Rumus &amp; prosedur</h4><p>Periksa batas kelarutan maksimum agar tidak terbentuk fasa rapuh baru yang merusak keuletan.</p>
   <h4>Contoh &amp; latihan</h4><p>Menambah nikel atau seng ke tembaga (kuningan 70Cu-30Zn) menaikkan kekuatan sekaligus mempertahankan keuletan sangat baik untuk cetak selongsong! Bandingkan efek 1% C vs 1% Ni dalam besi.</p>
   <h4>Batas Cakupan</h4><p>Rumus berlaku untuk larutan padat encer fasa tunggal.</p>
-  <h4>Keterkaitan</h4><p>Berlanjut ke kerugian konduktivitas Bab 13D.</p>
+  <h4>Keterkaitan</h4><p>Berlanjut ke kerugian konduktivitas Bab 12D.</p>
   <h4>Kesalahan umum</h4><p>Mengira kekuatan naik linier tanpa batas saat unsur paduan ditambah.</p>
   </details>
   <details>
@@ -851,8 +851,8 @@
   <h4>Definisi &amp; notasi</h4><p>Atom substitusi bulat hanya menciptakan medan simetris (terutama berinteraksi dengan tepi).</p>
   <h4>Rumus &amp; prosedur</h4><p>Manfaatkan penguatan interstisial bila butuh lonjakan kekuatan tinggi dari sedikit bahan tambahan.</p>
   <h4>Contoh &amp; latihan</h4><p>Hanya 0,2% berat karbon sudah mampu melipatgandakan kekuatan besi murni, sementara butuh beberapa persen nikel atau mangan untuk efek setara! Sebutkan kelemahan utama karbon berlebih.</p>
-  <h4>Batas Cakupan</h4><p>Ringkasan Bab 13.</p>
-  <h4>Keterkaitan</h4><p>Transisi menuju pengerasan kerja Bab 14.</p>
+  <h4>Batas Cakupan</h4><p>Ringkasan Bab 12.</p>
+  <h4>Keterkaitan</h4><p>Transisi menuju pengerasan kerja Bab 13.</p>
   <h4>Kesalahan umum</h4><p>Mengira semua atom paduan memiliki efisiensi penguatan per persen sama.</p>
   </details>
 </details>
@@ -870,7 +870,7 @@
   <h4>Rumus &amp; prosedur</h4><p>Pastikan A_0 dan A_d memakai satuan luas sama sebelum dihitung.</p>
   <h4>Contoh &amp; latihan</h4><p>Batang tembaga berdiameter 15 mm ditarik menjadi 12 mm: %CW = [1 - (12/15)²] × 100% = 36%! Hitung ulang bila ditarik sampai 10 mm.</p>
   <h4>Batas Cakupan</h4><p>Hanya berlaku bila proses dilakukan di bawah suhu rekristalisasi.</p>
-  <h4>Keterkaitan</h4><p>Digunakan membaca grafik kurva penguatan Bab 14C.</p>
+  <h4>Keterkaitan</h4><p>Digunakan membaca grafik kurva penguatan Bab 13C.</p>
   <h4>Kesalahan umum</h4><p>Memasukkan selisih diameter (d_0-d)/d_0 tanpa mengkuadratkannya.</p>
   </details>
   <details>
@@ -896,7 +896,7 @@
   <h4>Rumus &amp; prosedur</h4><p>Sisipkan proses anil antara (intermediate annealing) saat membuat lembaran sangat tipis atau kawat halus.</p>
   <h4>Contoh &amp; latihan</h4><p>Pada baja 1040, kerja dingin 20% menaikkan sigma_y dari ~350 ke ~600 MPa tetapi memangkas %EL dari ~30% menjadi ~12%. Sebutkan satu alasan memakai batas %CW sedang.</p>
   <h4>Batas Cakupan</h4><p>Kurva spesifik berbeda untuk tiap paduan.</p>
-  <h4>Keterkaitan</h4><p>Relevan dengan pemulihan sifat Bab 16.</p>
+  <h4>Keterkaitan</h4><p>Relevan dengan pemulihan sifat Bab 15.</p>
   <h4>Kesalahan umum</h4><p>Menarik kawat 80% dalam satu tahap dengan mengharapkan tetap lentur ditekuk.</p>
   </details>
   <details>
@@ -917,12 +917,12 @@
   <p><strong>Catatan:</strong> Fokus pemeriksaan subbab ini: Menjelaskan gaya dorong termodinamika yang membuat logam dingin siap mengalami rekristalisasi saat dipanaskan.</p>
   <p><strong>Brief:</strong></p>
   <h4>Tujuan</h4><p>Menjelaskan gaya dorong termodinamika yang membuat logam dingin siap mengalami rekristalisasi saat dipanaskan.</p>
-  <h4>Poin bahasan</h4><p>Sekitar 5% hingga 10% energi deformasi terjebak sebagai tegangan dislokasi di dalam logam. (Callister &amp; Rethwisch, 2018)</p>
+  <h4>Poin bahasan</h4><p>Sebagaimana dibahas pada Bab 8A, sebagian kecil energi deformasi plastis terjebak sebagai tegangan dislokasi di dalam logam dan dilepaskan kembali sebagai gaya pendorong saat pemanasan anil. (Callister &amp; Rethwisch, 2018)</p>
   <h4>Definisi &amp; notasi</h4><p>Kondisi cold-worked berenergi lebih tinggi (metastabil) dibanding kondisi anil.</p>
   <h4>Rumus &amp; prosedur</h4><p>Gunakan pemahaman ini untuk menjelaskan mengapa anil pelunakan hanya bekerja pada logam yang sudah pernah dideformasi dingin.</p>
   <h4>Contoh &amp; latihan</h4><p>Memanaskan ingot cor bebas kerja dingin tidak memicu rekristalisasi karena tidak ada energi regangan tersimpan! Sebutkan alasan mengapa struktur butir baru tumbuh bebas regangan.</p>
-  <h4>Batas Cakupan</h4><p>Transisi langsung ke Bab 16.</p>
-  <h4>Keterkaitan</h4><p>Mengaitkan energi Bab 4A dan Bab 9A.</p>
+  <h4>Batas Cakupan</h4><p>Transisi langsung ke Bab 15.</p>
+  <h4>Keterkaitan</h4><p>Mengaitkan energi Bab 4A dan Bab 8A.</p>
   <h4>Kesalahan umum</h4><p>Mengira setiap pemanasan logam tanpa kerja dingin sebelumnya selalu menghasilkan butir halus.</p>
   </details>
 </details>
@@ -953,7 +953,7 @@
   <h4>Rumus &amp; prosedur</h4><p>Hindari memanaskan paduan peak-aged dekat suhu aging terlalu lama karena memicu overaging!</p>
   <h4>Contoh &amp; latihan</h4><p>Pada aluminium seri 2xxx dan 6xxx, membiarkannya di suhu panas mesin ratusan jam dapat memperbesar presipitat dan memangkas kekuatan luluh perlahan. Sebutkan arti huruf T6 pada Al 6061-T6.</p>
   <h4>Batas Cakupan</h4><p>Kurva lengkap waktu-suhu ada pada rumpun Perlakuan Panas.</p>
-  <h4>Keterkaitan</h4><p>Melengkapi peta penguatan Bab 13-14.</p>
+  <h4>Keterkaitan</h4><p>Melengkapi peta penguatan Bab 12-13.</p>
   <h4>Kesalahan umum</h4><p>Mengelas Al 6061-T6 tanpa mengetahui kekuatan HAZ turun kembali akibat overaging/pelarutan.</p>
   </details>
   <details>
@@ -978,8 +978,8 @@
   <h4>Definisi &amp; notasi</h4><p>Hanya penghalusan butir yang konsisten menaikkan kekuatan sekaligus ketangguhan.</p>
   <h4>Rumus &amp; prosedur</h4><p>Gabungkan 2 hingga 3 mekanisme sekaligus (misal paduan mikro + butir halus + aging) pada baja/Al modern.</p>
   <h4>Contoh &amp; latihan</h4><p>Baja otomotif modern menggabungkan pengerasan larutan padat (Si/Mn), butir halus, dan pengendapan presipitat kecil demi kekuatan tinggi namun tetap dapat ditekuk. Petakan mekanisme utama pada kuningan dan Al 6061-T6.</p>
-  <h4>Batas Cakupan</h4><p>Ringkasan besar Bab 11, 13, 14, dan 15.</p>
-  <h4>Keterkaitan</h4><p>Berlanjut ke penghapusan cacat Bab 16.</p>
+  <h4>Batas Cakupan</h4><p>Ringkasan besar Bab 10, 12, 13, dan 14.</p>
+  <h4>Keterkaitan</h4><p>Berlanjut ke penghapusan cacat Bab 15.</p>
   <h4>Kesalahan umum</h4><p>Mengandalkan hanya satu mekanisme untuk semua tuntutan produk.</p>
   </details>
   <details>
@@ -991,8 +991,8 @@
   <h4>Definisi &amp; notasi</h4><p>Mulai terjadi pelunakan nyata kira-kira di atas 0,4 × T_m (Kelvin).</p>
   <h4>Rumus &amp; prosedur</h4><p>Selalu cek suhu operasi maksimum dalam Kelvin terhadap T_m matriks logam.</p>
   <h4>Contoh &amp; latihan</h4><p>Timbal (T_m=600 K) langsung mengalami rekristalisasi pada suhu ruang 300 K (0,5 T_m) sehingga mustahil diperkuat dengan kerja dingin! Hitung rasio T_ruang/T_m untuk tungsten (3695 K).</p>
-  <h4>Batas Cakupan</h4><p>Fokus pada batas suhu tinggi mekanisme penguatan; fenomena pemulihan, rekristalisasi, dan pertumbuhan butir dibahas rinci pada Bab 16.</p>
-  <h4>Keterkaitan</h4><p>Menjembatani langsung ke Bab 16.</p>
+  <h4>Batas Cakupan</h4><p>Fokus pada batas suhu tinggi mekanisme penguatan; fenomena pemulihan, rekristalisasi, dan pertumbuhan butir dibahas rinci pada Bab 15.</p>
+  <h4>Keterkaitan</h4><p>Menjembatani langsung ke Bab 15.</p>
   <h4>Kesalahan umum</h4><p>Menilai kekuatan komponen mesin panas hanya dari data uji tarik suhu kamar.</p>
   </details>
 </details>
@@ -1009,8 +1009,8 @@
   <h4>Definisi &amp; notasi</h4><p>Terjadi perubahan kecil sifat listrik/kekerasan; butir masih tampak memanjang.</p>
   <h4>Rumus &amp; prosedur</h4><p>Gunakan stress-relief anneal untuk meringankan tegangan sisa pasca-las atau kerja dingin.</p>
   <h4>Contoh &amp; latihan</h4><p>Produk kuningan yang dicetak dingin wajib melalui stress-relief recovery agar tidak retak sendiri akibat tegangan sisa (season cracking) di udara lembap! Sebutkan perbedaan recovery vs rekristalisasi.</p>
-  <h4>Batas Cakupan</h4><p>Kaitkan dengan batas sub-butir Bab 10A.</p>
-  <h4>Keterkaitan</h4><p>Tahap pertama siklus anil Bab 16.</p>
+  <h4>Batas Cakupan</h4><p>Kaitkan dengan batas sub-butir Bab 9A.</p>
+  <h4>Keterkaitan</h4><p>Tahap pertama siklus anil Bab 15.</p>
   <h4>Kesalahan umum</h4><p>Mengira anil penghilang tegangan selalu melunakkan logam sepenuhnya.</p>
   </details>
   <details>
@@ -1036,7 +1036,7 @@
   <h4>Rumus &amp; prosedur</h4><p>Hentikan proses anil segera setelah rekristalisasi selesai agar butir tidak tumbuh terlalu kasar.</p>
   <h4>Contoh &amp; latihan</h4><p>Pemanasan berlebih memperbesar butir baja sehingga batas luluhnya turun sesuai persamaan Hall-Petch! Jelaskan mengapa partikel kecil di batas butir (pinning Zener) mampu menahan pertumbuhan.</p>
   <h4>Batas Cakupan</h4><p>Hanya terjadi setelah rekristalisasi tuntas.</p>
-  <h4>Keterkaitan</h4><p>Menghubungkan kembali ke Hall-Petch Bab 11B.</p>
+  <h4>Keterkaitan</h4><p>Menghubungkan kembali ke Hall-Petch Bab 10B.</p>
   <h4>Kesalahan umum</h4><p>Membiarkan komponen baja berada di tungku anil sepanjang malam tanpa kontrol suhu-waktu.</p>
   </details>
   <details>
@@ -1061,7 +1061,7 @@
   <h4>Definisi &amp; notasi</h4><p>Gunakan atmosfer pelindung (N2/Ar) atau vakum untuk komponen presisi dan baja karbon tinggi.</p>
   <h4>Rumus &amp; prosedur</h4><p>Verifikasi keberhasilan anil dengan uji kekerasan cepat (HV/HRB) dan pemeriksaan mikroskop.</p>
   <h4>Contoh &amp; latihan</h4><p>Baja pegas yang mengalami dekarburisasi di permukaan luar kehilangan batas lelah secara drastis sehingga cepat patah saat dipakai. Jelaskan solusinya.</p>
-  <h4>Batas Cakupan</h4><p>Penutup siklus cacat dan pemulihan Bab 16.</p>
+  <h4>Batas Cakupan</h4><p>Penutup siklus cacat dan pemulihan Bab 15.</p>
   <h4>Keterkaitan</h4><p>Menyiapkan konteks menuju Buku 04 (Difusi).</p>
   <h4>Kesalahan umum</h4><p>Melakukan anil baja karbon tinggi di tungku terbuka tanpa pelindung.</p>
   </details>
@@ -1085,13 +1085,13 @@
   </details>
   <details>
   <summary><h3>B. Mengapa dislokasi sulit bergerak di keramik</h3></summary>
-  <p><strong>Catatan:</strong> Fokus pemeriksaan subbab ini: Merangkum tiga hambatan atomik sekaligus: muatan sama bertolakan (ionik), ikatan kaku (kovalen), dan V_b besar.</p>
+  <p><strong>Catatan:</strong> Fokus pemeriksaan subbab ini: Merangkum tiga hambatan atomik sekaligus: muatan sama bertolakan (ionik), ikatan kaku (kovalen), dan tegangan Peierls-Nabarro (tau_PN) besar.</p>
   <p><strong>Brief:</strong></p>
-  <h4>Tujuan</h4><p>Merangkum tiga hambatan atomik sekaligus: muatan sama bertolakan (ionik), ikatan kaku (kovalen), dan V_b besar.</p>
+  <h4>Tujuan</h4><p>Merangkum tiga hambatan atomik sekaligus: muatan sama bertolakan (ionik), ikatan kaku (kovalen), dan tegangan Peierls-Nabarro (tau_PN) besar.</p>
   <h4>Poin bahasan</h4><p>Tanpa mobilitas dislokasi di suhu ruang, keramik tidak bisa menumpulkan retak mikro sehingga bersifat getas! (Hull &amp; Bacon, 2011)</p>
   <h4>Definisi &amp; notasi</h4><p>Pada suhu sangat tinggi (lebih dari 0,6 T_m), sebagian keramik dapat mulai merangkak plastis.</p>
   <h4>Rumus &amp; prosedur</h4><p>Selalu minimalkan cacat permukaan dan pori saat merancang bagian keramik.</p>
-  <h4>Contoh &amp; latihan</h4><p>Kaca atau alumina tidak memiliki sistem slip aktif di suhu ruang sehingga retak mikro Bab 12C langsung menjalar cepat membelah komponen. Bandingkan dengan perilaku aluminium FCC.</p>
+  <h4>Contoh &amp; latihan</h4><p>Kaca atau alumina tidak memiliki sistem slip aktif di suhu ruang sehingga retak mikro Bab 11C langsung menjalar cepat membelah komponen. Bandingkan dengan perilaku aluminium FCC.</p>
   <h4>Batas Cakupan</h4><p>Menghubungkan Buku 02 Bab 12E ke Buku 03.</p>
   <h4>Keterkaitan</h4><p>Penjelasan akhir kerapuhan keramik.</p>
   <h4>Kesalahan umum</h4><p>Mencoba memperkuat keramik dengan metode pengerasan kerja dingin.</p>
@@ -1131,7 +1131,7 @@
   <h4>Definisi &amp; notasi</h4><p>Setiap kelas memiliki aturan emas pengelolaan cacat yang bertolak belakang!</p>
   <h4>Rumus &amp; prosedur</h4><p>Gunakan tabel ini sebelum merancang prosedur produksi atau kegagalan komponen.</p>
   <h4>Contoh &amp; latihan</h4><p>Menempatkan strategi 'hilangkan semua cacat' pada baja struktur justru menghasilkan logam lunak tak berguna, sedangkan membiarkan retak mikro di keramik berujung bencana. Sebutkan aturan untuk polimer.</p>
-  <h4>Batas Cakupan</h4><p>Penutup wawasan lintas kelas Bab 17.</p>
+  <h4>Batas Cakupan</h4><p>Penutup wawasan lintas kelas Bab 16.</p>
   <h4>Keterkaitan</h4><p>Pengantar menuju studi kasus terpadu.</p>
   <h4>Kesalahan umum</h4><p>Menyamakan strategi kontrol mutu logam dengan keramik.</p>
   </details>
@@ -1163,7 +1163,7 @@
   <h4>Rumus &amp; prosedur</h4><p>Perhatikan dominasi jalur cepat ini terutama pada suhu menengah saat difusi bulk masih lambat.</p>
   <h4>Contoh &amp; latihan</h4><p>Pada pembuatan baja tahan karat atau sinter serbuk, keberadaan batas butir sangat membantu mempercepat ikatan antar-partikel pada suhu lebih rendah! Sebutkan risikonya bagi ketahanan korosi.</p>
   <h4>Batas Cakupan</h4><p>Kinetika lengkap ada di Buku 04.</p>
-  <h4>Keterkaitan</h4><p>Menyatukan Bab 2, Bab 3, dan Bab 10.</p>
+  <h4>Keterkaitan</h4><p>Menyatukan Bab 2, Bab 3, dan Bab 9.</p>
   <h4>Kesalahan umum</h4><p>Mengasumsikan difusi hanya berlangsung seragam melalui inti kristal sempurna.</p>
   </details>
   <details>
@@ -1199,10 +1199,10 @@
   <h4>Tujuan</h4><p>Merangkum konsep inti Buku 03 yang wajib dibawa ke analisis laju difusi Fick.</p>
   <h4>Poin bahasan</h4><p>Pastikan sudah mahir: Arrhenius N_v/N, vektor Burgers b, rho_d, Hall-Petch, serta empat mekanisme penguatan. (Callister &amp; Rethwisch, 2018)</p>
   <h4>Definisi &amp; notasi</h4><p>Alur cabang: Atom (02) → Cacat (03) → Difusi (04) → Uji Mekanis (05).</p>
-  <h4>Rumus &amp; prosedur</h4><p>Tinjau ulang Bab 2B, Bab 3D, dan Bab 11B jika masih ada keraguan satuan.</p>
+  <h4>Rumus &amp; prosedur</h4><p>Tinjau ulang Bab 2B, Bab 3D, dan Bab 10B jika masih ada keraguan satuan.</p>
   <h4>Contoh &amp; latihan</h4><p>Setiap perhitungan difusi di Buku 04 akan langsung memakai eksponen energi aktivasi dan suhu Kelvin yang dilatih sejak Bab 2 Buku 03. Sebutkan satu proses industri yang ingin Anda hitung waktu difusinya.</p>
   <h4>Batas Cakupan</h4><p>Penutup konseptual Buku 03.</p>
-  <h4>Keterkaitan</h4><p>Jembatan ke studi kasus Bab 19 dan Buku 04.</p>
+  <h4>Keterkaitan</h4><p>Jembatan ke studi kasus Bab 18 dan Buku 04.</p>
   <h4>Kesalahan umum</h4><p>Menunda pemahaman satuan eV vs J/mol hingga Bab Difusi.</p>
   </details>
 </details>
@@ -1220,7 +1220,7 @@
   <h4>Rumus &amp; prosedur</h4><p>Catat seluruh konstanta dan pastikan satuan diubah ke SI dasar (m, Pa, K).</p>
   <h4>Contoh &amp; latihan</h4><p>Kerapatan atom tembaga N = (6,022e23×8,94)/63,55 = 8,47×10^22 atom/cm³ = 8,47×10^28 atom/m³. Angka ini menjadi basis perhitungan fraksi lowong berikutnya.</p>
   <h4>Batas Cakupan</h4><p>Hanya memakai model ideal murni tanpa pengotor.</p>
-  <h4>Keterkaitan</h4><p>Memulai Bab 19.</p>
+  <h4>Keterkaitan</h4><p>Memulai Bab 18.</p>
   <h4>Kesalahan umum</h4><p>Lupa mengubah cm³ menjadi m³ (faktor 10^6).</p>
   </details>
   <details>
@@ -1245,7 +1245,7 @@
   <h4>Definisi &amp; notasi</h4><p>Kenaikan rho_d dari 10^11 ke 10^15 m^-2 melipatgandakan suku akar(rho_d) sebesar 100× lipat!</p>
   <h4>Rumus &amp; prosedur</h4><p>Catat penurunan konduktivitas listrik kecil akibat hamburan elektron pada dislokasi baru.</p>
   <h4>Contoh &amp; latihan</h4><p>Pada tembaga, kerja dingin 40% dapat menaikkan kekuatan luluh dari ~70 MPa ke ~320 MPa sekaligus menurunkan %EL dari ~45% ke ~12%. Hitung d_akhir bila %CW dinaikkan ke 60%.</p>
-  <h4>Batas Cakupan</h4><p>Menerapkan Bab 14A dan 14B.</p>
+  <h4>Batas Cakupan</h4><p>Menerapkan Bab 13A dan 13B.</p>
   <h4>Keterkaitan</h4><p>Mengevaluasi keseimbangan sifat mekanis-listrik.</p>
   <h4>Kesalahan umum</h4><p>Mengira penurunan diameter 40% berarti %CW=40% (sebenarnya 64%!).</p>
   </details>
@@ -1258,7 +1258,7 @@
   <h4>Definisi &amp; notasi</h4><p>Alternatif paduan Cu-Sn menaikkan kuat luluh jauh lebih tinggi namun memangkas konduktivitas listrik drastis.</p>
   <h4>Rumus &amp; prosedur</h4><p>Pilih metode berdasarkan apakah sampel akan dipakai sebagai kabel listrik (pilih kerja dingin ringan + butir halus) atau bantalan gesek (pilih paduan perunggu).</p>
   <h4>Contoh &amp; latihan</h4><p>Keputusan teknik selalu mempertimbangkan seluruh syarat fungsional, bukan hanya angka kekuatan luluh maksimum. Bandingkan kedua jalur untuk pegas kontak listrik.</p>
-  <h4>Batas Cakupan</h4><p>Menerapkan Bab 11B dan Bab 13D.</p>
+  <h4>Batas Cakupan</h4><p>Menerapkan Bab 10B dan Bab 12D.</p>
   <h4>Keterkaitan</h4><p>Menghubungkan cacat ke keputusan desain.</p>
   <h4>Kesalahan umum</h4><p>Memilih perunggu berkadar timah tinggi untuk kabel daya arus besar.</p>
   </details>
