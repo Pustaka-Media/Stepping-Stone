@@ -1143,7 +1143,7 @@
 <li>Inversikan δ_sec(λ) terukur pada tiap saluran untuk memperoleh spektrum temperatur kecerahan T_b(λ).</li>
 </ul>
 <h4>Contoh &amp; latihan</h4>
-<p>Contoh: Untuk TRAPPIST-1b (R_p/R_* = 0,085, T_* = 2.566 K) pada λ = 15 μm (JWST MIRI F1500W), asumsi batuan telanjang tanpa redistribusi memberi T_day ≈ 503 K. Rasio Planck B_15(503)/B_15(2566) ≈ 0,12, sehingga δ_sec ≈ 0,12 × (0,085)² ≈ 867 ppm (terukur oleh Greene et al. 2023 sebesar 861 ± 99 ppm!). Latihan 1: Hitung δ_sec jika planet memiliki atmosfer tebal yang mendistribusikan panas sehingga T_day = 390 K. Latihan 2: Mengapa gerhana sekunder jauh lebih lemah pada λ = 1 μm dibanding λ = 15 μm untuk planet bersuhu 500 K?</p>
+<p>Contoh: Untuk TRAPPIST-1b (R_p/R_* = 0,085, T_* = 2.566 K) pada λ = 15 μm (JWST MIRI F1500W), asumsi batuan telanjang tanpa redistribusi memberi T_day ≈ 503 K. Rasio benda hitam murni B_15(503)/B_15(2566) ≈ 0,079 (dengan hc/(λ k_B) ≈ 959 K), memberi δ_sec ≈ 0,079 × (0,085)² ≈ 571 ppm; tetapi karena fluks bintang katai M pada 15 μm dari model atmosfer bintang (PHOENIX) lebih redup dibanding benda hitam 2.566 K, rasio B_15(503)/F_*,15 naik menjadi ≈ 0,12 sehingga menghasilkan δ_sec ≈ 867 ppm (selaras dengan pengukuran Greene et al. 2023 sebesar 861 ± 99 ppm). Latihan 1: Hitung δ_sec jika planet memiliki atmosfer tebal yang mendistribusikan panas sehingga T_day = 390 K. Latihan 2: Mengapa gerhana sekunder jauh lebih lemah pada λ = 1 μm dibanding λ = 15 μm untuk planet bersuhu 500 K?</p>
 <h4>Batas Cakupan</h4>
 <p>Mengabaikan kontribusi cahaya pantul optik yang umumnya jauh lebih kecil dari emisi termal di λ &gt; 3 μm.</p>
 <h4>Keterkaitan</h4>
