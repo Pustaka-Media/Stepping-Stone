@@ -223,7 +223,7 @@
   <h4>Rumus &amp; prosedur</h4>
   <p>Hitung $g_\text{eff}$ dari penurunan kecepatan kejut, estimasi bilangan Atwood dari rasio densitas di CD, lalu evaluasi waktu tumbuh e-folding $\tau_\text{RT} = 1/\Gamma_\text{RT}$ relatif terhadap umur SNR $t$.</p>
   <h4>Contoh &amp; latihan</h4>
-  <p>Untuk $A = 0{,}5$, $g_\text{eff} = 3\times 10^{-4}\text{ m/s}^2$, dan panjang gelombang $\lambda = 0{,}1\text{ pc} = 3{,}09\times 10^{15}\text{ m}$, diperoleh $k = 2{,}03\times 10^{-15}\text{ m}^{-1}$, $\Gamma_\text{RT} = 1{,}75\times 10^{-9}\text{ s}^{-1}$, atau $\tau_\text{RT} \approx 18\text{ tahun}$. Latihan: hitung $\tau_\text{RT}$ untuk $\lambda = 0{,}4\text{ pc}$ (jawaban: $\approx 36\text{ tahun}$). Sumber: Reynolds (2017), arXiv:1708.05386.</p>
+  <p>Untuk $A = 0{,}5$, $g_\text{eff} = 3\times 10^{-4}\text{ m/s}^2$, dan panjang gelombang $\lambda = 0{,}1\text{ pc} = 3{,}09\times 10^{15}\text{ m}$, diperoleh $k = 2{,}03\times 10^{-15}\text{ m}^{-1}$, $\Gamma_\text{RT} \approx 5{,}52\times 10^{-10}\text{ s}^{-1}$, atau $\tau_\text{RT} \approx 57\text{ tahun}$. Latihan: hitung $\tau_\text{RT}$ untuk $\lambda = 0{,}4\text{ pc}$ (jawaban: $\approx 115\text{ tahun}$). Sumber: Reynolds (2017), arXiv:1708.05386.</p>
   <h4>Batas Cakupan</h4>
   <p>Hanya memakai kriteria linear klasik; simulasi hidrodinamika non-linear 3D tidak diturunkan penuh.</p>
   <h4>Keterkaitan</h4>
@@ -2247,7 +2247,7 @@
   <h4>Rumus &amp; prosedur</h4>
   <p>Pasangkan setiap pertanyaan terbuka dengan observabel pembeda dan instrumen generasi baru (*CTAO*, *JWST*, *XRISM*, *ELT*, *Athena*).</p>
   <h4>Contoh &amp; latihan</h4>
-  <p>Jika *CTAO* mendeteksi spektrum hadronik tanpa *cutoff* di atas 100 TeV pada SNR muda yang mengembang ke CSM padat, maka hipotesis SNR sebagai *PeVatron* terkonfirmasi kuat; sebaliknya jika terdapat *cutoff* dini di ~10–30 TeV, sumber alternatif seperti gugus bintang masif harus menjadi kontributor utama. Latihan: rancangkan satu kriteria observasional untuk membedakan ejekta dua-komponen penyebab ADF pada PN biner. Sumber: Reynolds (2017), arXiv:1708.05386; De Marco et al. (2022), Nature Astronomy 6:1421.</p>
+  <p>Jika *CTAO* mendeteksi spektrum hadronik tanpa *cutoff* di atas 100 TeV pada SNR muda yang mengembang ke CSM padat, maka hipotesis SNR sebagai *PeVatron* terkonfirmasi kuat; sebaliknya jika terdapat *cutoff* dini di ~10–30 TeV, sumber alternatif seperti gugus bintang masif harus menjadi kontributor utama. Latihan: rancangkan satu kriteria observasional untuk membedakan ejekta dua-komponen penyebab ADF pada PN biner (jawaban: petakan rasio garis rekombinasi O II [ORL] terhadap garis terlarang `[O III]` [CEL] secara spasial menggunakan spektroskopi medan integral [IFU]; model dua-komponen didukung apabila emisi ORL terkonsentrasi di zona dalam dekat bintang ganda yang lebih dingin dan kaya logam, sedangkan emisi CEL tersebar lebih merata pada selubung luar). Sumber: Reynolds (2017), arXiv:1708.05386; De Marco et al. (2022), Nature Astronomy 6:1421.</p>
   <h4>Batas Cakupan</h4>
   <p>Menyatakan batas bukti mutakhir tanpa mengklaim penyelesaian spekulatif atas isu yang masih diperdebatkan.</p>
   <h4>Keterkaitan</h4>
