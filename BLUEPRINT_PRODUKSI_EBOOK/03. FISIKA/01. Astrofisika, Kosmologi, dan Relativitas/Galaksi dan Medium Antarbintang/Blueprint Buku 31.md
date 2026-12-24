@@ -47,7 +47,7 @@
   </details>
   <details>
   <summary><h3>D. Definisi operasional dan kriteria pembeda AGN dari galaksi pembentuk bintang</h3></summary>
-  <p><strong>Catatan:</strong> Fokus kajian: Kriteria sinar-X keras ($L_{2\text{–}10\text{ keV}} \gt 10^{35}\text{ W}$), garis emisi ionisasi tinggi ([Ne V], [O III]), diagram rasio garis BPT, warna inframerah tengah (<em>WISE</em>), serta inti radio kompak bertemperatur kecerahan tinggi ($T_b \gt 10^6\text{ K}$)..</p>
+  <p><strong>Catatan:</strong> Fokus kajian: Kriteria sinar-X keras ($L_{2\text{–}10\text{ keV}} \gt 10^{35}\text{ W}$), garis emisi ionisasi tinggi ([Ne V], [O III]), diagram rasio garis BPT, warna inframerah tengah (<em>WISE</em>), serta inti radio kompak bertemperatur kecerahan tinggi ($T_b \gt 10^6\text{ K}$).</p>
   <p><strong>Brief:</strong></p>
   <h4>Tujuan</h4><p>Menetapkan kriteria observasional praktis untuk mengidentifikasi AGN sejati di antara galaksi starburst, ULIRG, dan galaksi normal.</p>
   <h4>Poin bahasan</h4><p>Kriteria sinar-X keras ($L_{2\text{–}10\text{ keV}} \gt 10^{35}\text{ W}$), garis emisi ionisasi tinggi ([Ne V], [O III]), diagram rasio garis BPT, warna inframerah tengah (<em>WISE</em>), serta inti radio kompak bertemperatur kecerahan tinggi ($T_b \gt 10^6\text{ K}$).</p>
@@ -242,7 +242,7 @@
   </details>
   <details>
   <summary><h3>D. Bukti dinamis keberadaan SMBH di inti galaksi lokal</h3></summary>
-  <p><strong>Catatan:</strong> Fokus kajian: Orbit bintang di pusat Bima Sakti (Sgr A&amp;#42.</p>
+  <p><strong>Catatan:</strong> Fokus kajian: Orbit bintang di pusat Bima Sakti (Sgr A&#42;, $\approx 4{,}3\times 10^6\,M_\odot$).</p>
   <p><strong>Brief:</strong></p>
   <h4>Tujuan</h4><p>Merangkum metode penentuan massa SMBH yang independen dari luminositas AGN sebagai jangkar kalibrasi.</p>
   <h4>Poin bahasan</h4><p>Orbit bintang di pusat Bima Sakti (Sgr A&#42;, $\approx 4{,}3\times 10^6\,M_\odot$); megamaser air ($\text{H}_2\text{O}$ 22 GHz) pada NGC 4258; kinematika gas dan bintang resolusi tinggi; pencitraan bayangan EHT pada M87&#42; ($\sim 6{,}5\times 10^9\,M_\odot$) dan Sgr A&#42;.</p>
@@ -969,7 +969,7 @@
   </details>
   <details>
   <summary><h3>E. Siklus <em>self-regulated</em> pertumbuhan SMBH dan gas pendingin</h3></summary>
-  <p><strong>Catatan:</strong> Fokus kajian: Tahap pendinginan gas (filamen jatuh ke pusat) $\to$ peningkatan $\dot{M}$ dan penyalaan AGN/jet $\to$ pemanasan/rongga ICM $\to$ terhentinya pendinginan dan redupnya AGN $\to$ siklus berulang pada skala $10^7$–$10^8\text{ tahun}$..</p>
+  <p><strong>Catatan:</strong> Fokus kajian: Tahap pendinginan gas (filamen jatuh ke pusat) $\to$ peningkatan $\dot{M}$ dan penyalaan AGN/jet $\to$ pemanasan/rongga ICM $\to$ terhentinya pendinginan dan redupnya AGN $\to$ siklus berulang pada skala $10^7$–$10^8\text{ tahun}$.</p>
   <p><strong>Brief:</strong></p>
   <h4>Tujuan</h4><p>Menyusun model umpan balik siklik (<em>feeding–feedback loop</em>) yang menjaga keseimbangan antara pendinginan gas dan pemanasan oleh AGN.</p>
   <h4>Poin bahasan</h4><p>Tahap pendinginan gas (filamen jatuh ke pusat) $\to$ peningkatan $\dot{M}$ dan penyalaan AGN/jet $\to$ pemanasan/rongga ICM $\to$ terhentinya pendinginan dan redupnya AGN $\to$ siklus berulang pada skala $10^7$–$10^8\text{ tahun}$.</p>
@@ -1164,7 +1164,7 @@
   </details>
   <details>
   <summary><h3>D. Isu terbuka utama dalam fisika AGN dan quasar</h3></summary>
-  <p><strong>Catatan:</strong> Fokus kajian: 1. Mekanisme utama pertumbuhan SMBH $z \gt 7$ (biji berat vs super-Eddington). 2. Penyebab fisik tunggal dikotomi <em>jetted/non-jetted</em>. 3. Struktur dinamis dan asal angin debu polar pada torus. 4. Efisiensi kopling tepat umpan balik AGN lintas massa galaksi. 5. Peran hadronik AGN sebagai sumber utama neutrino kosmik dan sinar kosmik ultratinggi..</p>
+  <p><strong>Catatan:</strong> Fokus kajian: 1. Mekanisme utama pertumbuhan SMBH $z \gt 7$ (biji berat vs super-Eddington). 2. Penyebab fisik tunggal dikotomi <em>jetted/non-jetted</em>. 3. Struktur dinamis dan asal angin debu polar pada torus. 4. Efisiensi kopling tepat umpan balik AGN lintas massa galaksi. 5. Peran hadronik AGN sebagai sumber utama neutrino kosmik dan sinar kosmik ultratinggi.</p>
   <p><strong>Brief:</strong></p>
   <h4>Tujuan</h4><p>Memetakan lima pertanyaan fundamental yang belum tuntas disepakati dalam literatur astrofisika AGN mutakhir.</p>
   <h4>Poin bahasan</h4><p>1. Mekanisme utama pertumbuhan SMBH $z \gt 7$ (biji berat vs super-Eddington). 2. Penyebab fisik tunggal dikotomi <em>jetted/non-jetted</em>. 3. Struktur dinamis dan asal angin debu polar pada torus. 4. Efisiensi kopling tepat umpan balik AGN lintas massa galaksi. 5. Peran hadronik AGN sebagai sumber utama neutrino kosmik dan sinar kosmik ultratinggi.</p>
@@ -1176,7 +1176,7 @@
   </details>
   <details>
   <summary><h3>E. Sintesis terpadu: dari horizon peristiwa hingga skala kosmologi</h3></summary>
-  <p><strong>Catatan:</strong> Fokus kajian: Rantai kausalitas: pasokan gas galaksi $\to$ akresi (ADAF / Shakura–Sunyaev / <em>slim disk</em>) $\to$ emisi multi-pita (piringan, korona, BLR, NLR, torus, jet) $\to$ pengaburan &amp; orientasi (model terpadu) $\to$ umpan balik mekanik/radiatif &amp; korelasi $M_\text{BH}$–$\sigma$ $\to$ fungsi luminositas &amp; mercusuar reionisasi..</p>
+  <p><strong>Catatan:</strong> Fokus kajian: Rantai kausalitas: pasokan gas galaksi $\to$ akresi (ADAF / Shakura–Sunyaev / <em>slim disk</em>) $\to$ emisi multi-pita (piringan, korona, BLR, NLR, torus, jet) $\to$ pengaburan &amp; orientasi (model terpadu) $\to$ umpan balik mekanik/radiatif &amp; korelasi $M_\text{BH}$–$\sigma$ $\to$ fungsi luminositas &amp; mercusuar reionisasi.</p>
   <p><strong>Brief:</strong></p>
   <h4>Tujuan</h4><p>Merangkai seluruh komponen fisik dan observasional dari Bab 1–17 menjadi satu peta konsep siklus hidup mesin inti galaksi.</p>
   <h4>Poin bahasan</h4><p>Rantai kausalitas: pasokan gas galaksi $\to$ akresi (ADAF / Shakura–Sunyaev / <em>slim disk</em>) $\to$ emisi multi-pita (piringan, korona, BLR, NLR, torus, jet) $\to$ pengaburan &amp; orientasi (model terpadu) $\to$ umpan balik mekanik/radiatif &amp; korelasi $M_\text{BH}$–$\sigma$ $\to$ fungsi luminositas &amp; mercusuar reionisasi.</p>
