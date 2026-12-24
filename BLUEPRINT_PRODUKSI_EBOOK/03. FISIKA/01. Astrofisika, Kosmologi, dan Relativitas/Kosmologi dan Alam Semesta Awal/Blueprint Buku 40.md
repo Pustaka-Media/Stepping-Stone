@@ -187,9 +187,9 @@
   <p><strong>Brief:</strong></p>
   <h4>Tujuan</h4><p>Pembaca mampu menghitung jarak linear dari radius fisik R dan diameter sudut φ pada sistem DEB tipe akhir.</p>
   <h4>Poin bahasan</h4><p>Keunggulan DEB raksasa dingin (tipe G/K) dibanding bintang panas (O/B). Kurva cahaya gerhana memberi inklinasi i dan radius relatif R/a. Spektroskopi kecepatan radial memberi sumbu semimayor linear a. Relasi empiris kecerahan permukaan–warna (SBCR) kalibrasi interferometri untuk mendapatkan diameter sudut φ.</p>
-  <h4>Definisi &amp; notasi</h4><p>S_V = V₀ + 5 log₁₀(φ [mas]); d [kpc] = 9,2984 × (R [R_☉] / φ [mas]).</p>
+  <h4>Definisi &amp; notasi</h4><p>S_V = V₀ + 5 log₁₀(φ [mas]); d [pc] = 9,2984 × (R [R_☉] / φ [mas]).</p>
   <h4>Rumus &amp; prosedur</h4><p>1) Fit kurva cahaya multi-pita dan kurva kecepatan radial secara simultan untuk (R₁, R₂, a, i). 2) Koreksi V₀ dan (V−K)₀ terhadap debu. 3) Tentukan φ dari SBCR yang dikalibrasi oleh 41 raksasa red clump lokal. 4) Hitung d = 9,2984 R/φ.</p>
-  <h4>Contoh &amp; latihan</h4><p>Untuk satu komponen raksasa merah di LMC dengan R = 10,0 R_☉ dan diameter sudut terukur φ = 1,875 × 10⁻³ mas (1,875 μas), diperoleh d = 9,2984 × 10,0 / 0,001875 ≈ 49,59 kpc. Latihan: hitung galat fraksional d jika σ_SBCR = 0,8% dan σ_R/R = 0,5%.</p>
+  <h4>Contoh &amp; latihan</h4><p>Untuk satu komponen raksasa merah di LMC dengan R = 10,0 R_☉ dan diameter sudut terukur φ = 1,875 × 10⁻³ mas (1,875 μas), diperoleh d = 9,2984 × 10,0 / 0,001875 ≈ 49.591 pc = 49,59 kpc. Latihan: hitung galat fraksional d jika σ_SBCR = 0,8% dan σ_R/R = 0,5%.</p>
   <h4>Batas Cakupan</h4><p>Tidak membahas pemodelan efek pasang surut dan transfer massa pada bintang ganda dekat.</p>
   <h4>Keterkaitan</h4><p>Menjadi dasar langsung penetapan jarak pusat LMC di Bab 3B.</p>
   <h4>Kesalahan umum</h4><p>Mengabaikan ketidakpastian kalibrasi SBCR sebagai galat korelasi antar-20 sistem DEB (mengurangi galat secara palsu sebesar √20).</p>
@@ -217,7 +217,7 @@
   <h4>Poin bahasan</h4><p>Emisi maser H₂O pada λ = 1,35 cm (22 GHz) di piringan melengkung (warped disk) radius 0,14–0,28 pc sekitar SMBH ~4 × 10⁷ M_☉. Maser sistemik (depan lubang hitam) vs. maser kecepatan tinggi (ujung tangen piringan). Pemantauan percepatan dv/dt selama >15 tahun.</p>
   <h4>Definisi &amp; notasi</h4><p>v(r) = √(GM/r); a_c = v²/r = (dv/dt) / cos(i); d = a_c / (dθ/dt)² = v / (θ · dθ/dt) [skema sudut–linear gabungan].</p>
   <h4>Rumus &amp; prosedur</h4><p>1) Petakan posisi (Δα, Δδ) dan kecepatan radial v dari interferometri VLBI. 2) Fit model piringan Keplerian 3D melengkung termasuk inklinasi dan posisi inti. 3) Gunakan percepatan maser sistemik dv/dt untuk mengunci skala linear r terhadap skala sudut θ = r/d.</p>
-  <h4>Contoh &amp; latihan</h4><p>Jika maser kecepatan tinggi berada pada θ = 3,60 mas dengan v_rot = 1.080 km s⁻¹ dan maser sistemik pada radius sama mengalami percepatan dv/dt = 9,0 km s⁻¹ yr⁻¹, maka r = v²/a ≈ 0,132 pc dan d = r/θ ≈ 7,58 Mpc (sesuai Reid et al. 2019: d = 7,576 ± 0,082 [stat] ± 0,076 [sys] Mpc, μ = 29,398 ± 0,032 mag). Latihan: hitung massa SMBH jika v = 1.080 km s⁻¹ pada r = 0,16 pc.</p>
+  <h4>Contoh &amp; latihan</h4><p>Jika maser kecepatan tinggi berada pada θ = 3,61 mas dengan v_rot = 1.080 km s⁻¹ dan maser sistemik pada radius sama mengalami percepatan dv/dt = 9,0 km s⁻¹ yr⁻¹, maka r = v²/a ≈ 0,133 pc dan d = r/θ ≈ 7,58 Mpc (sesuai Reid et al. 2019: d = 7,576 ± 0,082 [stat] ± 0,076 [sys] Mpc, μ = 29,398 ± 0,032 mag). Latihan: hitung massa SMBH jika v = 1.080 km s⁻¹ pada r = 0,16 pc.</p>
   <h4>Batas Cakupan</h4><p>Mekanisme pompa radiasi/tumbukan molekul H₂O tidak dibahas rinci.</p>
   <h4>Keterkaitan</h4><p>Menjadi satu-satunya jangkar yang secara langsung mengkalibrasi Cepheid, TRGB, dan Mira di luar Grup Lokal.</p>
   <h4>Kesalahan umum</h4><p>Mengabaikan kelengkungan (warp) dan eksentrisitas kecil piringan maser yang dapat memicu bias jarak >2% bila dimodelkan sebagai piringan datar sederhana.</p>
@@ -507,7 +507,7 @@
   <h4>Batas Cakupan</h4><p>Status ini merefleksikan sampel awal 10 galaksi CCHP; penambahan target JWST Siklus berikutnya masih berlangsung.</p>
   <h4>Keterkaitan</h4><p>Diperbandingkan langsung dengan hasil SH0ES JWST pada Bab 7C dan implikasinya di Bab 15B.</p>
   <h4>Kesalahan umum</h4><p>Menyatakan tegangan Hubble sudah 'terselesaikan sepenuhnya' dari sampel 10 galaksi dengan galat total 3,2%–4,0% tanpa menghitung fluktuasi sampel SN Ia.</p>
-  <p><strong>Sumber:</strong> Freedman, W. L., et al. (2025), ApJ (CCHP JWST Status Report); Lee, A. J., et al. (2024), ApJ 961, 132</p>
+  <p><strong>Sumber:</strong> Freedman, W. L., et al. (2025), arXiv:2408.06153 (CCHP JWST Status Report); Lee, A. J., et al. (2024), ApJ 961, 132</p>
   </details>
   <details>
   <summary><h3>C. Verifikasi Crowding HST oleh JWST NIRCam pada Sampel SH0ES</h3></summary>
@@ -535,7 +535,7 @@
   <h4>Batas Cakupan</h4><p>Analisis bias distribusi warna dan massa galaksi inang SN Ia dibahas rinci di Bab 9D dan Bab 10C.</p>
   <h4>Keterkaitan</h4><p>Menjelaskan mengapa perbedaan laporan awal CCHP (10 galaksi) vs. SH0ES (42 kalibrator) belum otomatis bertentangan.</p>
   <h4>Kesalahan umum</h4><p>Melaporkan selisih H₀ dari dua studi dengan himpunan supernova berbeda seolah-olah seluruh perbedaan berasal dari metode jarak bintang.</p>
-  <p><strong>Sumber:</strong> Riess, A. G., et al. (2024), ApJL 977, L34; Scolnic, D., et al. (2024), ApJL</p>
+  <p><strong>Sumber:</strong> Riess, A. G., et al. (2024), ApJ 977, 120 (arXiv:2408.11770); Anand, G. S., et al. (2024), ApJ 976, 177 (arXiv:2408.00065)</p>
   </details>
   <details>
   <summary><h3>E. Protokol Blind Analysis dalam Kalibrasi Tangga Jarak</h3></summary>
@@ -763,18 +763,18 @@
   <p><strong>Sumber:</strong> Peterson, E. R., et al. (2022), ApJ 938, 112; Carrick, J., et al. (2015), MNRAS 450, 317</p>
   </details>
   <details>
-  <summary><h3>E. Stabilitas M_B terhadap Pemotongan Redshift dan Komparasi Sampel SN Ia</h3></summary>
-  <p><strong>Catatan:</strong> Menguji kekokohan estimasi magnitudo absolut SN Ia (M_B) pada Pantheon+ terhadap variasi batas redshift z serta komparasi silang dengan katalog independen seperti Union3 dan DES-SN5YR.</p>
+  <summary><h3>E. Inverse Distance Ladder: Menjangkarkan SN Ia dari BAO/CMB (Bukan Cepheid)</h3></summary>
+  <p><strong>Catatan:</strong> Memperkenalkan konsep tangga jarak terbalik yang menggunakan horizon bunyi BAO r_d sebagai jangkar di z > 0,1 untuk menentukan M_B.</p>
   <p><strong>Brief:</strong></p>
-  <h4>Tujuan</h4><p>Pembaca mampu mengevaluasi apakah selisih M_B (~0,17–0,18 mag) berubah terhadap pemotongan redshift aliran Hubble maupun pergantian survei SN Ia modern.</p>
-  <h4>Poin bahasan</h4><p>Pengujian kestabilan M_B dilakukan dengan memvariasikan batas bawah aliran Hubble (mis. z_min = 0,01; 0,023; 0,033) untuk menyaring pengaruh kecepatan pekuliar lokal, serta memvariasikan batas atas (z_max = 0,08; 0,15; 0,25) guna mendeteksi evolusi populasi. Selain Pantheon+ (1.550 SN Ia), perbandingan dengan kompilasi Union3 (2.087 SN Ia dengan kerangka Bayesian hierarkis) dan DES-SN5YR (~1.829 SN Ia) menguji apakah intersep diagram Hubble dipengaruhi kalibrasi fotometri survei tertentu.</p>
-  <h4>Definisi &amp; notasi</h4><p>ΔM_B(z_cut) = M_B(z_cut) − M_B(baseline); residu antar-sampel Δμ_survei(z) = μ_sampel A(z) − μ_sampel B(z).</p>
-  <h4>Rumus &amp; prosedur</h4><p>1) Hitung ulang intersep a_B untuk setiap pilihan jendela [z_min, z_max] dengan matriks kovariansi terpotong. 2) Periksa kemiringan dM_B/dz menggunakan uji χ²/dof dan uji tren linear. 3) Lakukan pencocokan silang SN Ia yang sama (overlapping SNe) antara Pantheon+, Union3, dan DES-SN5YR untuk memisahkan selisih titik nol fotometri dari efek seleksi Malmquist.</p>
-  <h4>Contoh &amp; latihan</h4><p>Menggeser batas bawah z_min dari 0,01 ke 0,023 menurunkan sensitivitas terhadap aliran curah lokal sehingga variansi kecepatan pekuliar (σ_v ≈ 250 km s⁻¹) menyusut lebih dari separuh tanpa menggeser M_B secara bermakna terhadap nilai SH0ES. Latihan: hitung galat magnitudo akibat σ_v = 250 km s⁻¹ pada z = 0,01 dibanding z = 0,023 menggunakan σ_μ ≈ (5/ln 10)(σ_v / cz).</p>
-  <h4>Batas Cakupan</h4><p>Formulasi lengkap tangga jarak terbalik (inverse distance ladder) yang memadukan BAO dan prior r_d CMB untuk memperoleh M_B ≈ −19,42 mag dipusatkan sepenuhnya di Bab 14D; fisika baru pra-rekombinasi dibahas di Bab 16.</p>
-  <h4>Keterkaitan</h4><p>Melengkapi analisis kovariansi SN Ia di Bab 10A–D dan menyiapkan input aliran Hubble yang bersih bagi Bab 11 dan Bab 14D.</p>
-  <h4>Kesalahan umum</h4><p>Menggabungkan dua kompilasi SN Ia berbeda tanpa mengoreksi SN Ia yang tumpang tindih sehingga menggandakan bobot statistik dan menghasilkan galat M_B yang tampak terlalu kecil.</p>
-  <p><strong>Sumber:</strong> Rubin, D., et al. (2023), arXiv:2311.12098 (Union3); DES Collaboration (2024), ApJL 973, L14 (DES-SN5YR); Scolnic, D., et al. (2022), ApJ 938, 113</p>
+  <h4>Tujuan</h4><p>Pembaca mampu menghitung M_B dari inverse distance ladder dan menunjukkan bahwa tegangan H₀ setara dengan tegangan M_B (~0,18 mag).</p>
+  <h4>Poin bahasan</h4><p>Dengan menggabungkan data BAO (pengukur d_M(z)/r_d dan d_H(z)/r_d) dan kurva Hubble SN Ia Pantheon+ (tanpa Cepheid), diperoleh M_B^BAO ≈ −19,42 ± 0,02 mag (dengan prior r_d ≈ 147,1 Mpc dari CMB/BBN). Perbandingan langsung: M_B^SH0ES ≈ −19,253 vs. M_B^BAO ≈ −19,42 mag (selisih ≈ 0,17 mag, >5σ).</p>
+  <h4>Definisi &amp; notasi</h4><p>μ_BAO(z) = 5 log₁₀[d_L,BAO(z; r_d) / 10 pc]; M_B^inv = m_B^corr(z) − μ_BAO(z).</p>
+  <h4>Rumus &amp; prosedur</h4><p>1) Gunakan BAO pada 0,3 < z < 2,3 untuk mengkalibrasi skala jarak absolut pada redshift menengah (dengan r_d dari CMB/BBN). 2) Interpolasi d_L(z) secara bebas model (spline/kosmografi) ke rentang SN Ia. 3) Ekstrak M_B^inv dan bandingkan dengan M_B^SH0ES.</p>
+  <h4>Contoh &amp; latihan</h4><p>Selisih M_B antara SH0ES (−19,253 mag) dan tangga jarak terbalik BAO+CMB (−19,425 mag) adalah ΔM_B = +0,172 mag. Ini membuktikan bahwa modifikasi energi gelap murni di z rendah (w ≠ −1 setelah z = 0,15) sulit menyelesaikan tegangan H₀ tanpa merusak kecocokan BAO+SN Ia! Latihan: konversi ΔM_B = 0,172 mag menjadi rasio H₀.</p>
+  <h4>Batas Cakupan</h4><p>Mekanisme fisika baru pra-rekombinasi untuk mengecilkan r_d dibahas khusus di Bab 16.</p>
+  <h4>Keterkaitan</h4><p>Jembatan konseptual langsung menuju BAO DESI 2024 (Bab 14) dan formulasi 'no-go theorem' tegangan H₀ (Bab 15–16).</p>
+  <h4>Kesalahan umum</h4><p>Menyatakan tegangan Hubble semata-mata masalah 'z rendah' dengan mengubah energi gelap w(z) tanpa memeriksa kontradiksi dengan nilai M_B dari tangga jarak terbalik.</p>
+  <p><strong>Sumber:</strong> Aubert, M., et al. (2022), MNRAS 513, 186; Camarena, D. & Marra, V. (2021), MNRAS 504, 5164; Knox, L. & Millea, M. (2020), PRD 101, 043533</p>
   </details>
 </details>
 
@@ -1110,14 +1110,14 @@
   <p><strong>Sumber:</strong> Di Valentino, E., et al. (2021), Class. Quantum Grav. 38, 153001; Abdalla, E., et al. (2022), JHEAp 34, 49–211</p>
   </details>
   <details>
-  <summary><h3>C. Uji Hipotesis Crowding Bintang dan Bias Fotometri Cepheid dengan JWST</h3></summary>
-  <p><strong>Catatan:</strong> Menguji klaim bahwa pencampuran cahaya bintang tetangga (crowding/blending) pada HST menggeser luminositas Cepheid secara sistematis.</p>
+  <summary><h3>C. Korelasi Residu Crowding terhadap Kerapatan Bintang Σ_* dan Batas Atas Bias H₀</h3></summary>
+  <p><strong>Catatan:</strong> Menguji apakah selisih jarak Cepheid bergantung pada kerapatan permukaan bintang lokal Σ_* dan seberapa besar porsi celah 0,18 mag yang dapat dijelaskan.</p>
   <p><strong>Brief:</strong></p>
-  <h4>Tujuan</h4><p>Pembaca mampu mengevaluasi hasil pengamatan resolusi tinggi JWST NIRCam terhadap Cepheid di galaksi inang SN Ia.</p>
-  <h4>Poin bahasan</h4><p>Bab ini memusatkan pengujian hipotesis crowding melalui regresi residu fotometri terhadap kerapatan permukaan bintang lokal (Σ_*) dan jarak galaksi, bukan mengulang prosedur transformasi pita filter (yang telah dibedah di Bab 7C). Bila bias crowding merupakan pendorong utama selisih H₀ sebesar ~5,6 km s⁻¹ Mpc⁻¹, seharusnya muncul korelasi negatif yang kuat antara residu magnitudo dan Σ_* pada galaksi inang terjauh yang paling padat.</p>
-  <h4>Definisi &amp; notasi</h4><p>Σ_* (kerapatan permukaan fluks/bintang lokal di sekitar Cepheid dalam satuan mag arcsec⁻²); kemiringan bias crowding β_crowd = d(Δm)/d(log Σ_*); batas atas kontribusi fraksional f_crowd = |Δm_max| / 0,18 mag.</p>
-  <h4>Rumus &amp; prosedur</h4><p>1) Kelompokkan residu JWST−HST (dari prosedur transformasi filter Bab 7C) ke dalam kuartil kerapatan permukaan bintang lokal Σ_*. 2) Uji signifikansi kemiringan β_crowd terhadap hipotesis nol (β_crowd = 0) dengan bobot kovariansi fotometri. 3) Konversikan batas atas 95% CL pada |Δm| menjadi batas atas ΔH₀ menggunakan ΔH₀/H₀ ≈ (ln 10 / 5)|Δm|.</p>
-  <h4>Contoh &amp; latihan</h4><p>Karena kemiringan residu terhadap kerapatan lokal maupun terhadap modulus jarak tidak menunjukkan tren sistematis signifikan (konsisten dengan nol pada tingkat ~0,03 mag), batas atas crowding hanya menjelaskan sebagian kecil (< ~15–20% pada 1σ) dari celah magnitudo 0,18 mag. Latihan: hitung batas atas ΔH₀ (dalam km s⁻¹ Mpc⁻¹) pada H₀ = 73,0 km s⁻¹ Mpc⁻¹ jika suatu model mengizinkan residu crowding maksimum sebesar |Δm| = 0,03 mag.</p>
+  <h4>Tujuan</h4><p>Pembaca mampu melakukan regresi residu Δm terhadap Σ_* serta menetapkan batas atas kontribusi crowding pada tegangan H₀.</p>
+  <h4>Poin bahasan</h4><p>Merujuk perbandingan fotometri dasar dan transformasi filter HST–JWST pada Bab 7C, pengujian statistik lanjutan membagi sampel Cepheid menurut kerapatan permukaan bintang lokal Σ_* (diukur dalam mag arcsec⁻²) serta jarak galaktosentris r/R_25. Hasil regresi Riess et al. (2024) tidak menemukan kemiringan signifikan d(Δm)/dΣ_* yang mengarah ke bias terang pada daerah cakram padat maupun galaksi inang terjauh.</p>
+  <h4>Definisi &amp; notasi</h4><p>Δm_JWST−HST = m_JWST − m_HST; bila crowding bias menyebabkan ΔH₀ = 5,6 km s⁻¹ Mpc⁻¹, dibutuhkan Δm ≈ −0,18 mag.</p>
+  <h4>Rumus &amp; prosedur</h4><p>1) Pilih sampel Cepheid terpencil maupun padat yang telah diukur HST. 2) Ukur kembali magnitudo di pita F150W/F277W JWST dengan pemodelan PSF. 3) Bandingkan residu Δm terhadap kerapatan permukaan bintang lokal Σ_* untuk mendeteksi tren crowding.</p>
+  <h4>Contoh &amp; latihan</h4><p>Residu JWST−HST sebesar −0,01 ± 0,03 mag pada ratusan Cepheid menolak hipotesis bahwa crowding fotometri HST adalah penyebab utama celah Δm = 0,18 mag pada taraf > 5σ. Latihan: hitung galat maksimum H₀ yang masih diizinkan oleh ketidakpastian residual 0,03 mag.</p>
   <h4>Batas Cakupan</h4><p>Perdebatan lanjutan ukuran sampel galaksi inang antara tim SH0ES dan CCHP dirujuk kembali ke Bab 7B.</p>
   <h4>Keterkaitan</h4><p>Memperkuat validitas tangga jarak berbasis Cepheid dalam mengevaluasi kemungkinan fisika baru di Bab 16.</p>
   <h4>Kesalahan umum</h4><p>Menyatakan bahwa seluruh perdebatan titik nol fotometri antar-tim sudah hilang hanya karena crowding di galaksi padat terbukti sangat kecil.</p>
@@ -1138,18 +1138,18 @@
   <p><strong>Sumber:</strong> Kenworthy, W. D., Scolnic, D., & Riess, A. (2019), ApJ 875, 145; Odderskov, I., Hannestad, S., & Haugbølle, T. (2014), JCAP 10, 028</p>
   </details>
   <details>
-  <summary><h3>E. Bias Publikasi, Efek Bandwagon Historis, dan Uji Drift Kalibrasi Antar-Instrumen</h3></summary>
-  <p><strong>Catatan:</strong> Mengevaluasi dinamika bias publikasi jangka panjang serta metode statistik untuk mendeteksi pergeseran kalibrasi (calibration drift) antar-teleskop dan antar-epoch observasi.</p>
+  <summary><h3>E. Bias Publikasi Historis (Bandwagon Effect) dan Pergeseran Kalibrasi Lintas-Instrumen</h3></summary>
+  <p><strong>Catatan:</strong> Mengevaluasi tren pengelompokan nilai H₀ historis, risiko bias publikasi dalam literatur, dan uji pergeseran kalibrasi antar-generasi teleskop.</p>
   <p><strong>Brief:</strong></p>
-  <h4>Tujuan</h4><p>Pembaca mampu membedakan efek bandwagon historis dalam literatur H₀ dari ketidaksesuaian fisik nyata serta merancang uji drift kalibrasi lintas instrumen.</p>
-  <h4>Poin bahasan</h4><p>Analisis meta terhadap ratusan publikasi pengukuran H₀ sepanjang beberapa dekade memperlihatkan pola pengelompokan nilai (bandwagon effect) di sekitar nilai konsensus yang berlaku pada masanya, disertai galat publikasi yang kadang terlalu optimistis (reduced χ² &gt; 1 antar-pengukuran independen). Untuk memisahkan efek sosiologis tersebut dari sistematika fisis, diperlukan uji drift kalibrasi: memeriksa kestabilan titik nol fotometri (zero-point) antar-instrumen (HST WFC3, JWST NIRCam, Gaia) terhadap waktu observasi (MJD), fluks sumber, dan posisi pada detektor (CTE/charge transfer efficiency).</p>
-  <h4>Definisi &amp; notasi</h4><p>Indeks sebaran antar-studi χ²_ν = [1/(N−1)] Σ (H₀,i − H₀,bar)² / σ_i²; laju drift kalibrasi d(ZP)/dt (mag yr⁻¹); selisih titik nol lintas survei ΔZP_AB.</p>
-  <h4>Rumus &amp; prosedur</h4><p>1) Plot seri waktu pengukuran H₀ historis dan uji apakah sebaran galatnya konsisten dengan distribusi Gaussian (χ²_ν ≈ 1) atau menunjukkan pengelompokan berlebihan. 2) Untuk setiap pasangan instrumen, hitung residu magnitudo bintang standar terhadap MJD dan posisi piksel (x, y) pada detektor. 3) Terapkan penyesuaian korelasi antar-pengukuran ketika membandingkan tren historis agar tidak melebih-lebihkan kemandirian studi yang memakai jangkar sama.</p>
-  <h4>Contoh &amp; latihan</h4><p>Jika 20 pengukuran H₀ dalam satu dekade menghasilkan χ²_ν = 2,3 akibat pengelompokan di dua kutub (awal vs. lokal) atau peremehan galat sistematis bersama, maka ketidakpastian gabungan naif 1/√Σ(1/σ_i²) terlalu sempit dan perlu diskalakan oleh faktor Birge √χ²_ν ≈ 1,52. Latihan: jelaskan mengapa dua studi H₀ yang sama-sama menggunakan LMC dan NGC 4258 tidak boleh digabungkan seolah-olah independen penuh.</p>
-  <h4>Batas Cakupan</h4><p>Protokol teknis analisis buta (blind analysis, Δ_blind) dan pembekuan seleksi sampel tidak diulang di sini melainkan dirujuk langsung ke Bab 7E.</p>
-  <h4>Keterkaitan</h4><p>Menghubungkan disiplin metodologi pada Bab 7E ke evaluasi kritis atas seluruh proposal solusi fisika baru di Bab 16.</p>
-  <h4>Kesalahan umum</h4><p>Menggabungkan puluhan nilai H₀ dari literatur dengan rata-rata terbobot invers-varians tanpa memeriksa korelasi jangkar bersama maupun faktor Birge.</p>
-  <p><strong>Sumber:</strong> Croft, R. A. C., & Dailey, M. (2015), Q. J. R. Astron. Soc. / arXiv:1112.3108; Freedman, W. L. (2017), Nature Astronomy 1, 0121; Riess, A. G., et al. (2023), ApJL 956, L18</p>
+  <h4>Tujuan</h4><p>Pembaca mampu membedakan pergeseran nilai akibat peningkatan akurasi instrumen dari efek bandwagon menggunakan uji distribusi z-score historis.</p>
+  <h4>Poin bahasan</h4><p>Analisis statistik nilai H₀ selama 50 tahun terakhir (Croft & Dailey 2015; Zhang 2018) menemukan sebaran residu terhadap nilai konsensus yang lebih sempit daripada ekspektasi distribusi Gaussian murni — indikasi klasik efek bandwagon dan kehati-hatian berlebih terhadap outlier. Selain faktor sosiologis, perbandingan lintas-instrumen (Hipparcos → Gaia EDR3 → DR3; HST ACS/WFC3 → JWST NIRCam) harus memantau calibration drift jangka panjang seperti degradasi efisiensi detektor CCD/IR dan perubahan titik nol fotometri.</p>
+  <h4>Definisi &amp; notasi</h4><p>Uji kesempitan distribusi: χ²_red = [1/(N−1)] Σ_i (H₀,i − H̄₀)² / σ_i²; nilai χ²_red ≪ 1 menandakan potensi over-estimation galat atau bandwagon effect.</p>
+  <h4>Rumus &amp; prosedur</h4><p>1) Plot riwayat kronologis H₀ beserta bar galat dan bandingkan sebaran antar-dekade. 2) Audit perbedaan titik nol kalibrasi antar-generasi instrumen pada bintang standar sama (mis. WD/G-dwarf kalibrator). 3) Rujuk protokol blinding operasional untuk mencegah bias konfirmasi pada Bab 7E.</p>
+  <h4>Contoh &amp; latihan</h4><p>Pada kompilasi nilai H₀ era 2001–2010, sebaran publikasi menunjukkan χ²_red < 0,5 terhadap nilai HST Key Project (72 ± 8 km s⁻¹ Mpc⁻¹), sebelum presisi ~1% memisahkan klaster lokal dan awal. Latihan: rancang uji pergeseran titik nol tahunan untuk detektor WFC3/IR pada pengamatan Cepheid berulang.</p>
+  <h4>Batas Cakupan</h4><p>Prosedur teknis penambahan offset acak blinding dan unblinding dibahas terpusat di Bab 7E.</p>
+  <h4>Keterkaitan</h4><p>Menutup analisis kritis sistematika non-fisik sebelum memasuki solusi fisika baru di Bab 16.</p>
+  <h4>Kesalahan umum</h4><p>Menyimpulkan bahwa konsensus jangka pendek tanpa presisi independen otomatis menjamin bebas dari bias kalibrasi maupun bias publikasi.</p>
+  <p><strong>Sumber:</strong> Freedman, W. L. (2017), Nature Astronomy 1, 0121; Croft, R. A. C., & Dailey, M. (2015), Quarterly Journal of the Royal Astronomical Society arXiv:1112.3108</p>
   </details>
 </details>
 
@@ -1246,28 +1246,28 @@
   <p><strong>Sumber:</strong> Riess, A. G., et al. (2016), ApJ 826, 56; Riess, A. G., et al. (2022), ApJL 934, L7</p>
   </details>
   <details>
-  <summary><h3>B. Pipeline Komputasi Matriks Desain dan Prioritisasi Anggaran Galat</h3></summary>
-  <p><strong>Catatan:</strong> Menerjemahkan dekomposisi galat yang telah dibedah pada Bab 11C menjadi arsitektur pipeline komputasi GLS (matriks desain L, vektor data y, dan kovariansi C) beserta strategi optimasi alokasi waktu teleskop.</p>
+  <summary><h3>B. Algoritma Leave-One-Out Ablation dan Prioritas Alokasi Waktu Teleskop</h3></summary>
+  <p><strong>Catatan:</strong> Membedah kontribusi relatif setiap komponen ketidakpastian terhadap galat akhir 1,4% pada pengukuran H₀ berbasis tangga jarak.</p>
   <p><strong>Brief:</strong></p>
-  <h4>Tujuan</h4><p>Pembaca mampu merancang alur komputasi matriks desain ujung-ke-ujung dan menghitung nilai informasi marginal per jam waktu teleskop untuk menekan galat total H₀.</p>
-  <h4>Poin bahasan</h4><p>Alih-alih mengulang rincian angka anggaran galat SH0ES (lihat Bab 11C), subbab ini membangun kerangka implementasi pipeline: penyusunan blok matriks desain L (baris jangkar, Cepheid, kalibrator SN Ia, dan aliran Hubble), perakitan matriks kovariansi blok-diagonal serta suku silang antar-host, penyelesaian x̂ = (Lᵀ C⁻¹ L)⁻¹ Lᵀ C⁻¹ y dengan faktorisasi Cholesky (bukan inversi matriks eksplisit demi stabilitas numerik), dan analisis sensitivitas marginal ∂σ_H0/∂N_k untuk memprioritaskan penambahan jangkar geometris vs. galaksi kalibrator SN Ia.</p>
-  <h4>Definisi &amp; notasi</h4><p>Matriks Cholesky R (sehingga C = Rᵀ R); informasi Fisher F = Lᵀ C⁻¹ L; sensitivitas desain S_k = |∂ln σ_H0 / ∂ln N_k| untuk subsampel ke-k (jangkar, Cepheid, kalibrator, atau aliran Hubble).</p>
-  <h4>Rumus &amp; prosedur</h4><p>1) Susun vektor data y dan matriks desain L dalam format sparse/blok. 2) Hitung faktor Cholesky dari C dan selesaikan sistem linear menggunakan substitusi maju–mundur. 3) Jalankan skenario what-if dengan melipatgandakan ukuran subsampel N_k satu per satu, lalu hitung penurunan σ_H0 per unit biaya observasi (mis. orbit HST atau jam JWST).</p>
-  <h4>Contoh &amp; latihan</h4><p>Dalam simulasi desain survei, jika blok jangkar menyumbang porsi variansi terbesar sementara blok aliran Hubble sudah memiliki ratusan objek, melipatgandakan sampel aliran Hubble hampir tidak menggerakkan σ_H0, sedangkan menambah 20 galaksi kalibrator SN Ia baru dengan JWST menurunkan variansi blok kalibrasi secara tajam (~1/√N_cal). Latihan: tuliskan pseudokode 8 baris untuk menyusun blok L dan menyelesaikan x̂ menggunakan faktorisasi Cholesky serta menguji kondisi bilangan (condition number) matriks F.</p>
+  <h4>Tujuan</h4><p>Pembaca mampu menghitung galat kuadratur gabungan H₀ dan mengidentifikasi anak tangga paling kritis untuk perbaikan presisi.</p>
+  <h4>Poin bahasan</h4><p>Berdasarkan dekomposisi anggaran kesalahan modern (seperti SH0ES 2022), ketidakpastian total ~1,4% (~1,04 km s⁻¹ Mpc⁻¹) merupakan gabungan kuadratur dari: jangkar geometris (LMC/NGC 4258/Gaia EDR3, ~0,8–1,0%), hubungan PL dan metalitas Cepheid (~0,7%), kalibrasi silang ke 42 SN Ia (~0,7%), dan dispersi aliran Hubble 277 SN Ia (~0,4%), ditambah variasi analisis sistematis.</p>
+  <h4>Definisi &amp; notasi</h4><p>σ_H0/H₀ = √(σ_jangkar² + σ_PL² + σ_SN,cal² + σ_HF² + σ_sys²).</p>
+  <h4>Rumus &amp; prosedur</h4><p>1) Bekukan satu komponen sumber galat (mis. set σ_jangkar = 0) dan hitung ulang diagonal Cov(x̂). 2) Definisikan kontribusi marginal masing-masing komponen sebagai √(σ_tot² − σ_tanpa_k²). 3) Urutkan komponen dari yang terbesar untuk menentukan prioritas observasi teleskop berikutnya.</p>
+  <h4>Contoh &amp; latihan</h4><p>Jika komponen berkontribusi: jangkar 1,0%, PL 0,7%, kalibrator SN Ia 0,7%, dan aliran Hubble 0,4%, maka galat total adalah √(1,0² + 0,7² + 0,7² + 0,4²) = √2,14 = 1,46%. Perhatikan bahwa menaikkan jumlah SN Ia aliran Hubble dari 277 menjadi 2.000 hanya menekan total galat dari 1,46% menjadi 1,41%. Latihan: hitung galat total baru jika σ_jangkar ditekan dari 1,0% menjadi 0,4%.</p>
   <h4>Batas Cakupan</h4><p>Tidak mencakup pemodelan galat instrumen detektor inframerah JWST dari piksel mentah.</p>
   <h4>Keterkaitan</h4><p>Menjadi acuan langsung bagi prioritas pengamatan di masa depan pada Bab 18F.</p>
   <h4>Kesalahan umum</h4><p>Menghabiskan waktu teleskop untuk memperbanyak SN Ia aliran Hubble tanpa memperbaiki ketidakpastian jangkar geometris atau jumlah kalibrator SN Ia.</p>
-  <p><strong>Sumber:</strong> Riess, A. G., et al. (2022), ApJL 934, L7; Freedman, W. L., et al. (2025), CCHP Status Report</p>
+  <p><strong>Sumber:</strong> Riess, A. G., et al. (2022), ApJL 934, L7; Freedman, W. L., et al. (2025), arXiv:2408.06153 (CCHP JWST Status Report)</p>
   </details>
   <details>
-  <summary><h3>C. Protokol Leave-One-Out Ablation dan Audit Reproduksibilitas Pipeline</h3></summary>
-  <p><strong>Catatan:</strong> Membangun alur kerja komputasi otomatis untuk uji ablasi leave-one-out (menghapus satu galaksi inang/jangkar sekaligus) serta audit reproduksibilitas versi kode dan data.</p>
+  <summary><h3>C. Otomatisasi Diagnostik Pipeline, Uji Regresi Varian, dan Pengendalian Outlier</h3></summary>
+  <p><strong>Catatan:</strong> Memeriksa sensitivitas nilai akhir H₀ terhadap variasi asumsi pemodelan seperti hukum ekstingsi R_V, pemotongan periode Cepheid, dan pemilihan jangkar.</p>
   <p><strong>Brief:</strong></p>
-  <h4>Tujuan</h4><p>Pembaca mampu menjalankan uji ablasi leave-one-out (LOO) dan jackknife pada pipeline tangga jarak untuk mendeteksi titik leverage tinggi serta memastikan hasil dapat direproduksi.</p>
-  <h4>Poin bahasan</h4><p>Merujuk ke hasil uji varian SH0ES di Bab 11D tanpa mengulangnya, subbab ini memfokuskan alur audit teknis: penghitungan nilai Cook's distance / leverage h_ii pada setiap galaksi inang SN Ia dan Cepheid untuk memastikan tidak ada satu objek pun yang menarik nilai H₀ secara tidak proporsional; pemisahan jackknife menurut instrumen, hemisfer langit, dan tipe morfologi galaksi; serta pengarsipan snapshot lingkungan komputasi (checksum SHA-256 dataset, versi pustaka numerik, dan seed acak).</p>
-  <h4>Definisi &amp; notasi</h4><p>Pergeseran ablasi ΔH₀^(−i) = H₀^(full) − H₀^(−i); nilai leverage diagonal matriks proyeksi H = L (Lᵀ C⁻¹ L)⁻¹ Lᵀ C⁻¹.</p>
-  <h4>Rumus &amp; prosedur</h4><p>1) Untuk setiap galaksi inang i = 1, ..., N_host, hapus seluruh baris data terkait host i dari L, y, dan C lalu hitung ulang H₀^(−i). 2) Flag setiap host yang menghasilkan |ΔH₀^(−i)| &gt; 0,3 σ_tot atau nilai leverage h_ii di atas ambang 2p/N. 3) Verifikasi reproduksibilitas bit-identik dengan menjalankan ulang seluruh skrip pada kontainer terisolasi.</p>
-  <h4>Contoh &amp; latihan</h4><p>Jika sebuah galaksi inang SN Ia memiliki 120 Cepheid dan hanya 1 SN Ia sementara galaksi lain memiliki 10 Cepheid dan 2 SN Ia, uji LOO membantu memastikan apakah pengaruh galaksi tersebut wajar sesuai bobot kovariansinya atau dipicu oleh residu fotometri tunggal yang ekstrem. Latihan: rancang daftar periksa (checklist) 5 langkah audit reproduksibilitas sebelum memublikasikan paket data tangga jarak.</p>
+  <h4>Tujuan</h4><p>Pembaca mampu mengevaluasi plot varian sistematis (baseline vs. ~60 varian) untuk membedakan fluktuasi normal dari bias besar.</p>
+  <h4>Poin bahasan</h4><p>Analisis tangga jarak berkualitas tinggi selalu menyertakan matriks uji varian sistematis: mengganti R_V dari 3,1 menjadi 2,5 atau 3,3; memvariasikan potongan warna SN Ia; menggunakan hanya NGC 4258 vs. hanya LMC vs. hanya Gaia EDR3; serta mengganti sampel Pantheon+ dengan sampel lain. Varian tersebut menghasilkan sebaran sistematis yang dapat dibandingkan secara eksplisit terhadap galat statistik utama.</p>
+  <h4>Definisi &amp; notasi</h4><p>σ_varian = std(H₀,1, H₀,2, ..., H₀,M) dibandingkan terhadap σ_stat.</p>
+  <h4>Rumus &amp; prosedur</h4><p>1) Definisikan baseline analisis sebelum memeriksa perubahan varian. 2) Ubah tepat satu asumsi per uji varian agar atribusi dampak terukur jelas. 3) Laporkan sebaran maksimum–minimum beserta galat sistematik efektif pada hasil akhir.</p>
+  <h4>Contoh &amp; latihan</h4><p>Pada uji silang SH0ES 2022, pengubahan jangkar satu per satu menghasilkan rentang kecil di sekitar ~72,5–73,5 km s⁻¹ Mpc⁻¹ (±0,7% sekitar rata-rata gabungan), menunjukkan tidak ada satu jangkar tunggal pun yang mendominasi bias total. Latihan: rancang 5 uji varian wajib untuk sebuah analisis tangga jarak berbasis TRGB.</p>
   <h4>Batas Cakupan</h4><p>Metodologi penuh bootstrap non-parametrik dirujuk pada literatur statistik komputasional.</p>
   <h4>Keterkaitan</h4><p>Menghubungkan disiplin metodologi pada Bab 15E ke verifikasi akhir produksi buku.</p>
   <h4>Kesalahan umum</h4><p>Memilih satu varian analisis yang menghasilkan angka tertinggi atau terendah sebagai nilai utama (cherry-picking) tanpa menampilkan distribusi seluruh varian.</p>
@@ -1394,7 +1394,7 @@
 
 <details>
 <summary><h2>Daftar Pustaka Kunci</h2></summary>
-<p><strong>Catatan:</strong> Daftar terpadu dan terdeduplikasi (153 entri unik) yang dirujuk langsung pada seluruh 91 subbab Buku 40.</p>
+<p><strong>Catatan:</strong> Daftar terpadu dan terdeduplikasi (150 entri unik) yang dirujuk langsung pada seluruh 91 subbab Buku 40.</p>
 <ol>
   <li>Abazajian, K., et al. (2019), arXiv:1907.04473 (CMB-S4 Science Case).</li>
   <li>Abbott, B. P., et al. (2017), Nature 551, 85–88.</li>
@@ -1402,6 +1402,7 @@
   <li>Abdalla, E., et al. (2022), JHEAp 34, 49–211.</li>
   <li>Aiola, S., et al. (2020), JCAP 12, 047 (ACT DR4).</li>
   <li>Anand, G. S., et al. (2022), ApJ 932, 15.</li>
+  <li>Anand, G. S., et al. (2024), ApJ 976, 177 (arXiv:2408.00065).</li>
   <li>Anderson, R. I., et al. (2013), MNRAS 434, 2238.</li>
   <li>Arenou, F. & Luri, X. (1999), ASP Conf. Ser. 167, 13.</li>
   <li>Arnett, W. D. (1982), ApJ 253, 785.</li>
@@ -1431,8 +1432,9 @@
   <li>Chen, H.-Y., Fishbach, M., & Holz, D. E. (2018), Nature 562, 545–547.</li>
   <li>Ciardullo, R., et al. (1989), ApJ 339, 53.</li>
   <li>Conley, A., et al. (2011), ApJS 192, 1.</li>
+  <li>Croft, R. A. C., & Dailey, M. (2015), Quarterly Journal of the Royal Astronomical Society arXiv:1112.3108.</li>
   <li>Cruz Reyes, M. & Anderson, R. I. (2023), A&A 672, A85.</li>
-  <li>DESI Collaboration (2024), arXiv:2404.03002 (DESI 2024 VI: Cosmological Constraints from BAO).</li>
+  <li>DESI Collaboration (2024), arXiv:2404.03002.</li>
   <li>Dhawan, S., Jha, S. W., & Leibundgut, B. (2018), A&A 609, A72.</li>
   <li>Di Valentino, E., et al. (2021), Class. Quantum Grav. 38, 153001.</li>
   <li>Djorgovski, S. & Davis, M. (1987), ApJ 313, 59.</li>
@@ -1452,7 +1454,7 @@
   <li>Freedman, W. L. (2017), Nature Astronomy 1, 0121.</li>
   <li>Freedman, W. L. (2021), ApJ 919, 16.</li>
   <li>Freedman, W. L., et al. (2019), ApJ 882, 34.</li>
-  <li>Freedman, W. L., et al. (2025), ApJ (CCHP JWST Status Report; arXiv/DOI resmi dilengkapi pada tahap naskah final).</li>
+  <li>Freedman, W. L., et al. (2025), arXiv:2408.06153 (CCHP JWST Status Report).</li>
   <li>Frye, B. L., et al. (2024), ApJ 961, 171.</li>
   <li>Gaia Collaboration (2018), A&A 616, A10.</li>
   <li>Graczyk, D., et al. (2020), ApJ 904, 13.</li>
@@ -1514,9 +1516,8 @@
   <li>Riess, A. G., et al. (2022), ApJL 934, L7.</li>
   <li>Riess, A. G., et al. (2022b), ApJ 938, 36.</li>
   <li>Riess, A. G., et al. (2023), ApJL 956, L18.</li>
-  <li>Riess, A. G., et al. (2024), ApJ 977, 120.</li>
+  <li>Riess, A. G., et al. (2024), ApJ 977, 120 (arXiv:2408.11770).</li>
   <li>Riess, A. G., et al. (2024), ApJL 962, L17.</li>
-  <li>Riess, A. G., et al. (2024), ApJL 977, L34.</li>
   <li>Romaniello, M., et al. (2022), A&A 658, A29.</li>
   <li>Ryden, B. (2017), Introduction to Cosmology, 2nd ed., Cambridge University Press.</li>
   <li>Schneider, P. & Sluse, D. (2013), A&A 559, A37.</li>
@@ -1524,7 +1525,6 @@
   <li>Schöneberg, N., et al. (2022), Physics Reports 984, 1–55.</li>
   <li>Scolnic, D., et al. (2022), ApJ 938, 113.</li>
   <li>Scolnic, D., et al. (2023), ApJL 954, L31.</li>
-  <li>Scolnic, D., et al. (2024), ApJL (pracetak/status publikasi; arXiv/DOI resmi dilengkapi pada tahap naskah final).</li>
   <li>Sekiguchi, T., & Takahashi, T. (2021), Phys. Rev. D 103, 083507.</li>
   <li>Shajib, A. J., et al. (2020), MNRAS 494, 6072.</li>
   <li>Soares-Santos, M., et al. (2019), ApJL 876, L7.</li>
@@ -1546,8 +1546,5 @@
   <li>Visser, M. (2004), CQG 21, 2603.</li>
   <li>Whitelock, P. A., et al. (2008), MNRAS 386, 313.</li>
   <li>Wong, K. C., et al. (2020), MNRAS 498, 1420.</li>
-  <li>Croft, R. A. C., & Dailey, M. (2015), arXiv:1112.3108 (meta-analisis H₀ historis dan efek bandwagon).</li>
-  <li>DES Collaboration (2024), ApJL 973, L14 (DES-SN5YR).</li>
-  <li>Rubin, D., et al. (2023), arXiv:2311.12098 (Union3).</li>
 </ol>
 </details>
