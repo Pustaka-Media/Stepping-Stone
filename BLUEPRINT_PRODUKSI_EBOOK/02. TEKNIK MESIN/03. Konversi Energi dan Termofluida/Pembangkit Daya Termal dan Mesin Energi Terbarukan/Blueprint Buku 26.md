@@ -2,5988 +2,1284 @@
 
 <h2>Daftar Bab Buku 26</h2>
 
-<p><strong>Batas Cakupan:</strong> Sistem pembangkit turbin gas (PLTG): siklus Brayton sederhana dan regenerative; siklus gabungan gas–uap (PLTGU): HRSG (heat recovery steam generator), duct firing; keluaran listrik, heat rate, ramp rate; operasi sederhana dan gabungan; perbandingan Rankine versus Brayton versus GTCC; efisiensi puncak dan praktis; contoh unit di Indonesia pengantar; Siklus Brayton ideal, back-work ratio, dan efisiensinya dihitung di Buku 66 (Konversi Energi dan Termofluida). TIDAK membahas siklus Brayton ideal, back-work ratio, dan efisiensinya (milik Buku 66 (Konversi Energi dan Termofluida)), tidak membahas mesin turbin gas detail (milik Buku 75 (Konversi Energi dan Termofluida)), dan tidak membahas kelistrikan (milik bidang 04 KELISTRIKAN)</p>
+<p><strong>Batas Cakupan:</strong> siklus Brayton ideal dan aktual, komponen utama PLTG (kompresor aksial, ruang bakar DLN, turbin ekspansi superalloy dan pendinginan sudu), pengaruh kondisi lingkungan, integrasi siklus gabungan gas–uap (GTCC/PLTGU) dengan HRSG dan turbin uap bottoming cycle, kinerja operasional (heat rate, ramp rate, start–stop), perbandingan Rankine versus Brayton versus GTCC, kesiapan hidrogen, sistem kontrol DCS, serta studi kasus unit di Indonesia. Motor bakar ICE berada di <em>Blueprint Buku 24</em> dan pembangkit uap PLTU berada di <em>Blueprint Buku 25</em>.</p>
 
 <details>
-<summary><h2>Bab 1: Peta dan kedudukan bahasan: pembangkit Gas dan Siklus Gabungan: GTCC</h2></summary>
-
-<p><em>Konteks bab:</em> Bab ini berada dalam buku "Pembangkit Gas dan Siklus Gabungan: GTCC" (Bidang Teknik Mesin, cabang Konversi Energi dan Termofluida, kelompok Pembangkit Daya Termal dan Mesin Energi Terbarukan). Isi bab bergerak melalui pengertian peta dan kedudukan bahasan buku ini dan kedudukannya dalam bab ini; Besaran penentu dan hubungan dasar peta dan kedudukan bahasan buku ini; Mekanisme peta dan kedudukan bahasan buku ini langkah demi langkah; Salah tafsir yang lazim mengenai peta dan kedudukan bahasan buku ini. Uraian lengkapnya mengikuti Batas Cakupan buku yang tertulis pada awal berkas, dengan peta dan kedudukan bahasan: pembangkit Gas dan Siklus Gabungan: GTCC sebagai benang merah bahasannya.</p>
-
+<summary><h2>Bab 1: Arsitektur dan Kedudukan PLTG serta PLTGU dalam Sistem Tenaga</h2></summary>
+<p><strong>Catatan:</strong> Bab ini menempatkan pembangkit listrik tenaga gas (PLTG) dan pembangkit listrik tenaga gas dan uap (PLTGU) dalam kebutuhan operasi sistem tenaga, dari penyediaan daya cepat hingga produksi energi yang lebih efisien. Pembahasan bergerak dari peran operasional dan evolusi teknologi menuju komponen utama serta perbandingan arsitektur siklus. Parameter daya neto, heat rate, dan ramp rate digunakan untuk menghubungkan konsep desain dengan kinerja pembangkit. Uraian berlandaskan prinsip rekayasa pembangkit dan termodinamika (Nag, 2017; Çengel, Boles, & Kanoğlu, 2019).</p>
   <details>
-  <summary><h3>A. Pengertian peta dan kedudukan bahasan buku ini dan kedudukannya dalam bab ini</h3></summary>
-
+  <summary><h3>A. Peran PLTG sebagai pembangkit pemikul beban puncak dan cadangan putar</h3></summary>
+  <p><strong>Catatan:</strong> Buat diagram kurva beban harian yang menunjukkan periode beban puncak dan kontribusi PLTG sebagai cadangan putar. Sertakan inset neraca daya sederhana antara beban, daya unit yang beroperasi, dan kapasitas cadangan.</p>
   <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan peta dan kedudukan bahasan buku ini secara tepat dalam rangkaian peta dan kedudukan bahasan: pembangkit Gas dan Siklus Gabungan: GTCC. Tujuan ini terukur dari langkah tertulis yang lengkap pada soal setara mengenai peta — bukan dari jawaban akhir yang ditebak tanpa alasan.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok pengertian peta dalam peta dan kedudukan bahasan: pembangkit Gas dan Siklus Gabungan: GTCC</li>
-    <li>Pokok kedudukan bahasan buku ini pada subbab ini</li>
-    <li>Pokok kedudukannya dalam bab ini pada subbab ini</li>
-    <li>Kerangka: Rankine: pompa, boiler, turbin, kondensor; kerangka kerja terkait: feedwater heater regeneratif menaikkan efisiensi beberapa persen</li>
-    <li>Fokus bahasan: batas penggunaannya di luar konteks bab ini</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Definisi kerja yang dipakai sejak subbab ini: peta dan kedudukan bahasan buku ini dipahami mengikuti pakem kelompok Pembangkit Daya Termal dan Mesin Energi Terbarukan — siklus Brayton untuk turbin gas; gabungan dengan Rankine. Unsur istilah yang menyusunnya (peta; kedudukan bahasan buku ini) diurai lebih dulu, sebab kekeliruan pada peta dan kedudukan bahasan: pembangkit Gas dan Siklus Gabungan: GTCC umumnya berawal dari istilah yang tertukar. Setiap lambang diperkenalkan bersama nama besaran dan satuannya, lalu dipertahankan maknanya sampai bab berakhir.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Prosedur pada peta dan kedudukan bahasan buku ini bertumpu pada pakem kelompok ini: feedwater heater regeneratif menaikkan efisiensi beberapa persen. Setiap pemakaiannya ditulis sebagai urutan langkah yang dapat diperiksa ulang oleh pembaca lain.</p>
-  <ul>
-    <li>Tulis ulang soal peta dan kedudukan bahasan buku ini dengan kalimat sendiri: apa datanya, apa yang dicari.</li>
-    <li>Periksa syarat berlakunya pakem pada data tersebut dan tuliskan alasan pemilihan kaidahnya di tepi pengerjaan.</li>
-    <li>Kerjakan substitusi tahap demi tahap tanpa melompat baris, jaga konsistensi satuan dan tanda pada setiap baris.</li>
-    <li>Tutup dengan uji balik: cocokkan hasil terhadap taksiran awal dan terhadap bunyi pertanyaan semula.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Satu contoh penuh membuka subbab ini: dari situasi peta dan kedudukan bahasan: pembangkit Gas dan Siklus Gabungan: GTCC diambil kasus yang memuat peta, lalu peta dan kedudukan bahasan buku ini dikerjakan mengikuti pakem faktor kapasitas menimbang keluaran nyata terhadap terpasang sampai diperoleh hasil yang ditafsirkan maknanya dalam situasi tersebut.</p>
-  <ul>
-    <li>Latihan meniru: selesaikan kasus sejajar dengan mengganti data peta dari contoh, tanpa mengubah urutan langkahnya.</li>
-    <li>Latihan mengubah: susun ulang kasusnya sehingga peta dan kedudukan bahasan buku ini harus dimulai dari besaran yang berbeda, dan jelaskan penyesuaian langkahnya.</li>
-    <li>Latihan menilai: bandingkan dua pengerjaan yang sama-sama sampai ke jawaban; tentukan mana yang alasannya sah dan tulis dasar penilaiannya.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Subbab ini hanya membahas pokok pada judulnya dalam peta dan kedudukan bahasan: pembangkit Gas dan Siklus Gabungan: GTCC. Ruang subbab berikutnya ("Besaran penentu dan hubungan dasar peta dan kedudukan bahasan buku ini") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Sebagai subbab pembuka, peta dan kedudukan bahasan buku ini meletakkan bekal bagi seluruh rangkaian peta dan kedudukan bahasan: pembangkit Gas dan Siklus Gabungan: GTCC. Ke depan, hasilnya diteruskan ke "Besaran penentu dan hubungan dasar peta dan kedudukan bahasan buku ini", yang memakai pokok ini sebagai langkah awal pengerjaannya. Dalam susunan cabang Konversi Energi dan Termofluida, subbab ini menempati simpul yang menghubungkan peta dan kedudukan bahasan: pembangkit Gas dan Siklus Gabungan: GTCC dengan pakem PLTA mengubah head dan debit menjadi daya rho g Q H; menguasainya membuat pakem-pakem tetangga dalam bab ini terbaca sebagai satu kesatuan.</p>
-
+  <h4>Tujuan</h4><p>Pembaca mampu menganalisis prinsip fisis dan parameter desain pada peran pltg sebagai pembangkit pemikul beban puncak dan cadangan putar serta menghubungkannya dengan kinerja sistem pembangkit gas dan siklus gabungan (GTCC).</p>
+  <h4>Poin bahasan</h4><p>Kajian teknis meliputi mekanisme kerja, parameter operasi utama, dan implikasi efisiensi pada topik peran pltg sebagai pembangkit pemikul beban puncak dan cadangan putar.</p>
+  <h4>Definisi &amp; notasi</h4><p>PLTG dapat menaikkan daya keluaran dalam waktu relatif singkat sehingga sesuai untuk memenuhi kenaikan beban puncak dan mendukung keseimbangan daya sistem. Dalam peran cadangan putar, sebagian kapasitas unit yang telah tersinkronisasi disisakan agar daya dapat dinaikkan ketika unit lain mengalami gangguan atau beban berubah (Çengel, Boles, &amp; Kanoğlu, 2019).</p>
+  <h4>Rumus &amp; prosedur</h4><p>Kemampuan respons tetap dibatasi oleh ramp rate, batas temperatur komponen, dan kondisi operasi turbin; karena itu, daya terpasang tidak selalu sama dengan daya yang dapat segera disediakan. Evaluasi operasi perlu memperhitungkan kapasitas tersedia, kebutuhan cadangan, serta konsumsi bahan bakar pada beban parsial (Nag, 2017).</p>
+  <h4>Contoh &amp; latihan</h4><p>Dua unit PLTG masing-masing berkapasitas 100 MW sedang beroperasi pada 75 MW dan 80 MW. Jika kapasitas tersedia tidak dibatasi oleh kondisi lingkungan, hitung daya cadangan putar dan persentasenya terhadap kapasitas total 200 MW. Jawaban: cadangan = (100−75)+(100−80) = 45 MW, atau 22,5% dari kapasitas total.</p>
+  <h4>Batas Cakupan</h4><p>Fokus terbatas pada analisis peran pltg sebagai pembangkit pemikul beban puncak dan cadangan putar dalam lingkup arsitektur dan kedudukan pltg serta pltgu dalam sistem tenaga tanpa menggantikan standar desain rinci pabrikan atau prosedur komisioning lapangan.</p>
+  <h4>Keterkaitan</h4><p>Menjadi landasan konseptual awal pada Bab 1: Arsitektur dan Kedudukan PLTG serta PLTGU dalam Sistem Tenaga sebelum pendalaman teknis subbab-subbab berikutnya.</p>
+  <h4>Kesalahan umum</h4><p>Mengabaikan pengaruh ketidakidealan, kondisi batas lingkungan, atau satuan SI secara konsisten saat mengevaluasi peran pltg sebagai pembangkit pemikul beban puncak dan cadangan putar, sehingga menimbulkan galat estimasi daya maupun efisiensi termal.</p>
   </details>
-
   <details>
-  <summary><h3>B. Besaran penentu dan hubungan dasar peta dan kedudukan bahasan buku ini</h3></summary>
-
+  <summary><h3>B. Evolusi teknologi turbin gas dari siklus terbuka ke siklus gabungan (GTCC)</h3></summary>
+  <p><strong>Catatan:</strong> Gambar skema aliran energi yang membandingkan PLTG siklus terbuka dengan GTCC, termasuk jalur gas buang menuju pemulihan panas dan jalur uap menuju turbin uap. Gunakan panah energi untuk membedakan kerja turbin gas, panas yang dipulihkan, dan rugi panas.</p>
   <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan peta dan kedudukan bahasan buku ini secara tepat dalam rangkaian peta dan kedudukan bahasan: pembangkit Gas dan Siklus Gabungan: GTCC. Pada akhir subbab, pembaca sanggup membedakan peta dari kedudukan bahasan buku ini dan memilih pendekatan yang tepat untuk masing-masing di dalam peta dan kedudukan bahasan: pembangkit Gas dan Siklus Gabungan: GTCC.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok besaran penentu dalam peta dan kedudukan bahasan: pembangkit Gas dan Siklus Gabungan: GTCC</li>
-    <li>Pokok hubungan dasar peta pada subbab ini</li>
-    <li>Pokok kedudukan bahasan buku ini pada subbab ini</li>
-    <li>Kerangka: Rankine: pompa, boiler, turbin, kondensor; kerangka kerja terkait: efisiensi termal PLTU batubara umumnya 35-40%</li>
-    <li>Fokus bahasan: penerapannya pada contoh dalam bab yang sama</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Subbab ini membuka dengan menegaskan arti peta dan kedudukan bahasan buku ini sebagaimana dirumuskan pakem kelompok Pembangkit Daya Termal dan Mesin Energi Terbarukan: siklus Brayton untuk turbin gas; gabungan dengan Rankine. Pembaca dikenalkan pada kosakata pokoknya — peta; kedudukan bahasan buku ini — beserta notasi penulisannya sebelum masuk ke pengerjaan. Bila satu lambang muncul dalam dua konteks di peta dan kedudukan bahasan: pembangkit Gas dan Siklus Gabungan: GTCC, perbedaannya ditandai secara eksplisit agar tidak terbawa keliru ke subbab berikutnya.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Kaidah hitung yang mengatur peta dan kedudukan bahasan buku ini diringkas oleh pakem kelompok berikut: PLTA mengubah head dan debit menjadi daya rho g Q H. Subbab ini menurunkan kaidah itu dari definisi, lalu memakainya dalam prosedur baku berikut.</p>
-  <ul>
-    <li>Berangkat dari definisi peta dan kedudukan bahasan buku ini pada label sebelumnya, tuliskan hubungan yang menghubungkan besaran diketahui dengan yang ditanyakan.</li>
-    <li>Susun data ke bentuk yang diminta kaidah (samakan satuan, rapikan tanda, kelompokkan suku sejenis bila ada).</li>
-    <li>Jalankan prosedur baris demi baris; di setiap pergantian baris, sebutkan kaidah yang dipakai agar pengerjaan dapat diaudit.</li>
-    <li>Nilai hasil dengan dua cara: taksiran kewajaran dan pengerjaan balik dari jawaban menuju data awal.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Contoh terpandu pada subbab ini menuntaskan satu kasus peta dari awal sampai akhir: rumusan soal, penerapan pakem efisiensi termal PLTU batubara umumnya 35-40% pada peta dan kedudukan bahasan buku ini, sampai penafsiran hasil — setiap baris hitungan diberi keterangan kaidah yang sedang dipakai.</p>
-  <ul>
-    <li>Kerjakan soal dengan pola contoh tetapi data peta yang baru; kunci hanya memuat hasil akhir, jadi langkah harus ditulis lengkap.</li>
-    <li>Buat satu soal setara tentang peta dan kedudukan bahasan buku ini dari konteks bab ini, tukarkan dengan pembaca lain, dan nilai pengerjaannya memakai daftar periksa subbab ini.</li>
-    <li>Tutup subbab dengan satu soal campuran yang memadukan subbab ini dengan subbab sebelumnya dalam bab yang sama.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Di sini peta dan kedudukan bahasan: pembangkit Gas dan Siklus Gabungan: GTCC dibatasi pada pokok judul subbab ini saja. Ruang subbab sebelumnya ("Pengertian peta dan kedudukan bahasan buku ini dan kedudukannya dalam bab ini") dan subbab berikutnya ("Mekanisme peta dan kedudukan bahasan buku ini langkah demi langkah") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Pengertian peta dan kedudukan bahasan buku ini dan kedudukannya dalam bab ini" sebagai bekal masuk; tanpa bekal itu, peta dan kedudukan bahasan buku ini kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Mekanisme peta dan kedudukan bahasan buku ini langkah demi langkah", yang memakai pokok ini sebagai langkah awal pengerjaannya. Kedudukan subbab ini pada cabang Konversi Energi dan Termofluida ditopang oleh pakem Rankine: pompa, boiler, turbin, kondensor; dari simpul itulah jalur belajar diteruskan ke pokok lain yang memakai hasil peta dan kedudukan bahasan buku ini sebagai bahan mentahnya.</p>
-
-  <h4>Kesalahan umum</h4>
-  <p>Notasi pada peta dan kedudukan bahasan buku ini rawan disalahbaca ketika lambang yang sama dipakai untuk dua makna berbeda saat konteksnya bergeser di dalam peta dan kedudukan bahasan: pembangkit Gas dan Siklus Gabungan: GTCC. Subbab ini menegaskan kembali arti tiap lambang saat pertama muncul, menekankan pakem PLTA mengubah head dan debit menjadi daya rho g Q H, dan menutup dengan daftar kekeliruan tulis yang wajib dihindari pembaca.</p>
-
+  <h4>Tujuan</h4><p>Pembaca mampu menganalisis prinsip fisis dan parameter desain pada evolusi teknologi turbin gas dari siklus terbuka ke siklus gabungan (gtcc) serta menghubungkannya dengan kinerja sistem pembangkit gas dan siklus gabungan (GTCC).</p>
+  <h4>Poin bahasan</h4><p>Kajian teknis meliputi mekanisme kerja, parameter operasi utama, dan implikasi efisiensi pada topik evolusi teknologi turbin gas dari siklus terbuka ke siklus gabungan (gtcc).</p>
+  <h4>Definisi &amp; notasi</h4><p>Pada siklus terbuka, udara dikompresi, bahan bakar dibakar, dan gas panas diekspansikan di turbin sebelum dibuang ke atmosfer; sebagian besar energi termal gas buang belum dikonversi menjadi kerja. Siklus gabungan memanfaatkan gas buang bertemperatur tinggi dalam pemulihan panas untuk menghasilkan uap yang menggerakkan turbin uap, sehingga keluaran listrik bertambah tanpa pembakaran utama baru pada siklus uap (Çengel, Boles, &amp; Kanoğlu, 2019).</p>
+  <h4>Rumus &amp; prosedur</h4><p>Secara termodinamik, konfigurasi ini menggabungkan siklus Brayton dan Rankine, dengan kecocokan tingkat temperatur gas buang dan kebutuhan pemanasan air-uap memengaruhi pemanfaatan panas. Peningkatan efisiensi GTCC bergantung pada rancangan turbin gas, temperatur gas buang, dan kinerja siklus uap (Nag, 2017; Çengel, Boles, & Kanoğlu, 2019).</p>
+  <h4>Contoh &amp; latihan</h4><p>Sebuah unit siklus terbuka menghasilkan 100 MW dengan efisiensi 35%, lalu ditambahkan bagian siklus uap yang menghasilkan 45 MW tanpa mengubah masukan bahan bakar turbin gas. Hitung efisiensi gabungan jika masukan bahan bakar tetap. Jawaban: masukan panas = 100/0,35 = 285,7 MW; daya total = 145 MW; efisiensi gabungan = 145/285,7 = 50,8%.</p>
+  <h4>Batas Cakupan</h4><p>Fokus terbatas pada analisis evolusi teknologi turbin gas dari siklus terbuka ke siklus gabungan (gtcc) dalam lingkup arsitektur dan kedudukan pltg serta pltgu dalam sistem tenaga tanpa menggantikan standar desain rinci pabrikan atau prosedur komisioning lapangan.</p>
+  <h4>Keterkaitan</h4><p>Melanjutkan pembahasan A. Peran PLTG sebagai pembangkit pemikul beban puncak dan cadangan putar sebagai fondasi analitis bagi subbab selanjutnya pada Bab 1: Arsitektur dan Kedudukan PLTG serta PLTGU dalam Sistem Tenaga.</p>
+  <h4>Kesalahan umum</h4><p>Mengabaikan pengaruh ketidakidealan, kondisi batas lingkungan, atau satuan SI secara konsisten saat mengevaluasi evolusi teknologi turbin gas dari siklus terbuka ke siklus gabungan (gtcc), sehingga menimbulkan galat estimasi daya maupun efisiensi termal.</p>
   </details>
-
   <details>
-  <summary><h3>C. Mekanisme peta dan kedudukan bahasan buku ini langkah demi langkah</h3></summary>
-
+  <summary><h3>C. Komponen utama PLTG: kompresor aksial, ruang bakar, dan turbin ekspansi</h3></summary>
+  <p><strong>Catatan:</strong> Buat potongan skematik PLTG yang menandai kompresor aksial, ruang bakar, turbin, poros, dan arah aliran massa. Tambahkan diagram sederhana tahapan rotor-stator kompresor serta lokasi kenaikan tekanan dan temperatur.</p>
   <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan peta dan kedudukan bahasan buku ini secara tepat dalam rangkaian peta dan kedudukan bahasan: pembangkit Gas dan Siklus Gabungan: GTCC. Pada akhir subbab, pembaca sanggup membedakan peta dari kedudukan bahasan buku ini dan memilih pendekatan yang tepat untuk masing-masing di dalam peta dan kedudukan bahasan: pembangkit Gas dan Siklus Gabungan: GTCC.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok mekanisme peta dalam peta dan kedudukan bahasan: pembangkit Gas dan Siklus Gabungan: GTCC</li>
-    <li>Pokok kedudukan bahasan buku ini langkah demi langkah pada subbab ini</li>
-    <li>Kerangka: siklus Brayton untuk turbin gas; gabungan dengan Rankine; kerangka kerja terkait: superheat dan reheat menaikkan suhu rata-rata penambahan kalor</li>
-    <li>Fokus bahasan: butir yang diteruskan dari pokok ini ke subbab berikutnya</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Subbab ini membuka dengan menegaskan arti peta dan kedudukan bahasan buku ini sebagaimana dirumuskan pakem kelompok Pembangkit Daya Termal dan Mesin Energi Terbarukan: siklus Brayton untuk turbin gas; gabungan dengan Rankine. Istilah penyusunnya — peta; kedudukan bahasan buku ini — didefinisikan satu per satu sebelum dipakai, dan istilah yang mirip tetapi berlainan makna ditegaskan batasnya terhadap pokok tetangga di dalam peta dan kedudukan bahasan: pembangkit Gas dan Siklus Gabungan: GTCC. Notasi serta singkatan ditulis lengkap saat pertama kali muncul (nama besaran, simbol, dan satuannya bila ada), kemudian dipakai secara konsisten sampai akhir bab; lambang yang sama tidak dibiarkan bergeser arti antar subbab.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Kaidah hitung yang mengatur peta dan kedudukan bahasan buku ini diringkas oleh pakem kelompok berikut: PLTA mengubah head dan debit menjadi daya rho g Q H. Subbab ini menurunkan kaidah itu dari definisi, lalu memakainya dalam prosedur baku berikut.</p>
-  <ul>
-    <li>Berangkat dari definisi peta dan kedudukan bahasan buku ini pada label sebelumnya, tuliskan hubungan yang menghubungkan besaran diketahui dengan yang ditanyakan.</li>
-    <li>Susun data ke bentuk yang diminta kaidah (samakan satuan, rapikan tanda, kelompokkan suku sejenis bila ada).</li>
-    <li>Jalankan prosedur baris demi baris; di setiap pergantian baris, sebutkan kaidah yang dipakai agar pengerjaan dapat diaudit.</li>
-    <li>Nilai hasil dengan dua cara: taksiran kewajaran dan pengerjaan balik dari jawaban menuju data awal.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Contoh terpandu pada subbab ini menuntaskan satu kasus peta dari awal sampai akhir: rumusan soal, penerapan pakem faktor kapasitas menimbang keluaran nyata terhadap terpasang pada peta dan kedudukan bahasan buku ini, sampai penafsiran hasil — setiap baris hitungan diberi keterangan kaidah yang sedang dipakai.</p>
-  <ul>
-    <li>Kerjakan soal dengan pola contoh tetapi data peta yang baru; kunci hanya memuat hasil akhir, jadi langkah harus ditulis lengkap.</li>
-    <li>Buat satu soal setara tentang peta dan kedudukan bahasan buku ini dari konteks bab ini, tukarkan dengan pembaca lain, dan nilai pengerjaannya memakai daftar periksa subbab ini.</li>
-    <li>Tutup subbab dengan satu soal campuran yang memadukan subbab ini dengan subbab sebelumnya dalam bab yang sama.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Di sini peta dan kedudukan bahasan: pembangkit Gas dan Siklus Gabungan: GTCC dibatasi pada pokok judul subbab ini saja. Ruang subbab sebelumnya ("Besaran penentu dan hubungan dasar peta dan kedudukan bahasan buku ini") dan subbab berikutnya ("Salah tafsir yang lazim mengenai peta dan kedudukan bahasan buku ini") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Besaran penentu dan hubungan dasar peta dan kedudukan bahasan buku ini" sebagai bekal masuk; tanpa bekal itu, peta dan kedudukan bahasan buku ini kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Salah tafsir yang lazim mengenai peta dan kedudukan bahasan buku ini", yang memakai pokok ini sebagai langkah awal pengerjaannya. Kedudukan subbab ini pada cabang Konversi Energi dan Termofluida ditopang oleh pakem superheat dan reheat menaikkan suhu rata-rata penambahan kalor; dari simpul itulah jalur belajar diteruskan ke pokok lain yang memakai hasil peta dan kedudukan bahasan buku ini sebagai bahan mentahnya.</p>
-
-  <h4>Kesalahan umum</h4>
-  <p>Notasi pada peta dan kedudukan bahasan buku ini rawan disalahbaca ketika lambang yang sama dipakai untuk dua makna berbeda saat konteksnya bergeser di dalam peta dan kedudukan bahasan: pembangkit Gas dan Siklus Gabungan: GTCC. Subbab ini menegaskan kembali arti tiap lambang saat pertama muncul, menekankan pakem PLTA mengubah head dan debit menjadi daya rho g Q H, dan menutup dengan daftar kekeliruan tulis yang wajib dihindari pembaca.</p>
-
+  <h4>Tujuan</h4><p>Pembaca mampu menganalisis prinsip fisis dan parameter desain pada komponen utama pltg: kompresor aksial, ruang bakar, dan turbin ekspansi serta menghubungkannya dengan kinerja sistem pembangkit gas dan siklus gabungan (GTCC).</p>
+  <h4>Poin bahasan</h4><p>Kajian teknis meliputi mekanisme kerja, parameter operasi utama, dan implikasi efisiensi pada topik komponen utama pltg: kompresor aksial, ruang bakar, dan turbin ekspansi.</p>
+  <h4>Definisi &amp; notasi</h4><p>Kompresor aksial menaikkan tekanan udara melalui deretan sudu rotor dan stator; kerja poros yang dibutuhkan dapat dinyatakan sebagai kenaikan entalpi udara, $\Delta h_c = h_2-h_1$. Di ruang bakar, bahan bakar bereaksi dengan udara berlebih pada tekanan yang mendekati konstan, menaikkan temperatur gas menuju temperatur masuk turbin tanpa mengonsumsi seluruh oksigen (Çengel, Boles, &amp; Kanoğlu, 2019).</p>
+  <h4>Rumus &amp; prosedur</h4><p>Turbin mengekspansikan gas dan menghasilkan kerja poros, sebagian besar digunakan untuk menggerakkan kompresor, sedangkan sisanya menjadi kerja keluaran generator. Keseimbangan kerja kompresor-turbin, penurunan tekanan ruang bakar, dan batas temperatur material merupakan pertimbangan utama desain (Nag, 2017; Çengel, Boles, & Kanoğlu, 2019).</p>
+  <h4>Contoh &amp; latihan</h4><p>Kompresor mengalirkan udara 50 kg/s dengan kenaikan entalpi 250 kJ/kg. Jika efisiensi mekanis poros 98%, hitung daya yang diterima kompresor dari poros. Jawaban: daya fluida = 50×250 = 12.500 kW; daya poros = 12.500/0,98 = 12,76 MW.</p>
+  <h4>Batas Cakupan</h4><p>Fokus terbatas pada analisis komponen utama pltg: kompresor aksial, ruang bakar, dan turbin ekspansi dalam lingkup arsitektur dan kedudukan pltg serta pltgu dalam sistem tenaga tanpa menggantikan standar desain rinci pabrikan atau prosedur komisioning lapangan.</p>
+  <h4>Keterkaitan</h4><p>Melanjutkan pembahasan B. Evolusi teknologi turbin gas dari siklus terbuka ke siklus gabungan (GTCC) sebagai fondasi analitis bagi subbab selanjutnya pada Bab 1: Arsitektur dan Kedudukan PLTG serta PLTGU dalam Sistem Tenaga.</p>
+  <h4>Kesalahan umum</h4><p>Mengabaikan pengaruh ketidakidealan, kondisi batas lingkungan, atau satuan SI secara konsisten saat mengevaluasi komponen utama pltg: kompresor aksial, ruang bakar, dan turbin ekspansi, sehingga menimbulkan galat estimasi daya maupun efisiensi termal.</p>
   </details>
-
   <details>
-  <summary><h3>D. Salah tafsir yang lazim mengenai peta dan kedudukan bahasan buku ini</h3></summary>
-
+  <summary><h3>D. Perbandingan arsitektur pembangkit Rankine murni, Brayton murni, dan GTCC</h3></summary>
+  <p><strong>Catatan:</strong> Sajikan tiga diagram blok sejajar untuk Rankine, Brayton, dan GTCC dengan batas sistem serta arah masukan panas, keluaran kerja, dan pembuangan panas. Tambahkan tabel ringkas yang membandingkan komponen utama dan karakteristik operasi tanpa menyatakan angka kinerja universal.</p>
   <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan peta dan kedudukan bahasan buku ini secara tepat dalam rangkaian peta dan kedudukan bahasan: pembangkit Gas dan Siklus Gabungan: GTCC. Keberhasilan subbab ini tampak ketika pembaca mengerjakan ulang pokok peta tanpa membuka contoh dan mampu menyebutkan syarat yang membuat pengerjaannya sah.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok salah tafsir yang lazim mengenai peta dalam peta dan kedudukan bahasan: pembangkit Gas dan Siklus Gabungan: GTCC</li>
-    <li>Pokok kedudukan bahasan buku ini pada subbab ini</li>
-    <li>Kerangka: faktor kapasitas menimbang keluaran nyata terhadap terpasang; dimensi hitung terkait: Rankine: pompa, boiler, turbin, kondensor</li>
-    <li>Fokus bahasan: butir yang diteruskan dari pokok ini ke subbab berikutnya</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Definisi kerja yang dipakai sejak subbab ini: peta dan kedudukan bahasan buku ini dipahami mengikuti pakem kelompok Pembangkit Daya Termal dan Mesin Energi Terbarukan — siklus Brayton untuk turbin gas; gabungan dengan Rankine. Istilah penyusunnya — peta; kedudukan bahasan buku ini — didefinisikan satu per satu sebelum dipakai, dan istilah yang mirip tetapi berlainan makna ditegaskan batasnya terhadap pokok tetangga di dalam peta dan kedudukan bahasan: pembangkit Gas dan Siklus Gabungan: GTCC. Notasi serta singkatan ditulis lengkap saat pertama kali muncul (nama besaran, simbol, dan satuannya bila ada), kemudian dipakai secara konsisten sampai akhir bab; lambang yang sama tidak dibiarkan bergeser arti antar subbab.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Prosedur pada peta dan kedudukan bahasan buku ini bertumpu pada pakem kelompok ini: superheat dan reheat menaikkan suhu rata-rata penambahan kalor. Setiap pemakaiannya ditulis sebagai urutan langkah yang dapat diperiksa ulang oleh pembaca lain.</p>
-  <ul>
-    <li>Tulis ulang soal peta dan kedudukan bahasan buku ini dengan kalimat sendiri: apa datanya, apa yang dicari.</li>
-    <li>Periksa syarat berlakunya pakem pada data tersebut dan tuliskan alasan pemilihan kaidahnya di tepi pengerjaan.</li>
-    <li>Kerjakan substitusi tahap demi tahap tanpa melompat baris, jaga konsistensi satuan dan tanda pada setiap baris.</li>
-    <li>Tutup dengan uji balik: cocokkan hasil terhadap taksiran awal dan terhadap bunyi pertanyaan semula.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Satu contoh penuh membuka subbab ini: dari situasi peta dan kedudukan bahasan: pembangkit Gas dan Siklus Gabungan: GTCC diambil kasus yang memuat peta, lalu peta dan kedudukan bahasan buku ini dikerjakan mengikuti pakem Rankine: pompa, boiler, turbin, kondensor sampai diperoleh hasil yang ditafsirkan maknanya dalam situasi tersebut.</p>
-  <ul>
-    <li>Latihan meniru: selesaikan kasus sejajar dengan mengganti data peta dari contoh, tanpa mengubah urutan langkahnya.</li>
-    <li>Latihan mengubah: susun ulang kasusnya sehingga peta dan kedudukan bahasan buku ini harus dimulai dari besaran yang berbeda, dan jelaskan penyesuaian langkahnya.</li>
-    <li>Latihan menilai: bandingkan dua pengerjaan yang sama-sama sampai ke jawaban; tentukan mana yang alasannya sah dan tulis dasar penilaiannya.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Ruang lingkup subbab ini ialah pokok judulnya di dalam peta dan kedudukan bahasan: pembangkit Gas dan Siklus Gabungan: GTCC. Ruang subbab sebelumnya ("Mekanisme peta dan kedudukan bahasan buku ini langkah demi langkah") dan subbab berikutnya ("Sejarah singkat pemahaman tentang peta dan kedudukan bahasan buku ini") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Mekanisme peta dan kedudukan bahasan buku ini langkah demi langkah" sebagai bekal masuk; tanpa bekal itu, peta dan kedudukan bahasan buku ini kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Sejarah singkat pemahaman tentang peta dan kedudukan bahasan buku ini", yang memakai pokok ini sebagai langkah awal pengerjaannya. Dalam susunan cabang Konversi Energi dan Termofluida, subbab ini menempati simpul yang menghubungkan peta dan kedudukan bahasan: pembangkit Gas dan Siklus Gabungan: GTCC dengan pakem efisiensi termal PLTU batubara umumnya 35-40%; menguasainya membuat pakem-pakem tetangga dalam bab ini terbaca sebagai satu kesatuan.</p>
-
-  <h4>Kesalahan umum</h4>
-  <p>Pada peta dan kedudukan bahasan buku ini, kekeliruan khas pembaca adalah tertukar antara peta dan kedudukan bahasan buku ini, serta lalai menuliskan satuan atau tanda pada hasil antara. Karena itu subbab ini meletakkan dua pengerjaan berdampingan — yang keliru dan yang benar — dan meminta pembaca menemukan baris pertama yang menyimpang sebelum membaca perbaikannya.</p>
-
+  <h4>Tujuan</h4><p>Pembaca mampu menganalisis prinsip fisis dan parameter desain pada perbandingan arsitektur pembangkit rankine murni, brayton murni, dan gtcc serta menghubungkannya dengan kinerja sistem pembangkit gas dan siklus gabungan (GTCC).</p>
+  <h4>Poin bahasan</h4><p>Kajian teknis meliputi mekanisme kerja, parameter operasi utama, dan implikasi efisiensi pada topik perbandingan arsitektur pembangkit rankine murni, brayton murni, dan gtcc.</p>
+  <h4>Definisi &amp; notasi</h4><p>Pembangkit Rankine murni mengubah panas menjadi uap untuk menggerakkan turbin, sedangkan Brayton murni menggunakan kompresi udara, penambahan panas, dan ekspansi gas dalam turbin gas. GTCC menggabungkan kedua arsitektur dengan memanfaatkan gas buang siklus Brayton sebagai sumber panas bagi siklus Rankine (Çengel, Boles, &amp; Kanoğlu, 2019).</p>
+  <h4>Rumus &amp; prosedur</h4><p>Perbandingan yang adil memerlukan batas sistem, kondisi lingkungan, jenis bahan bakar, dan basis masukan energi yang konsisten; efisiensi termal didefinisikan sebagai $\eta_{th}=W_{net}/Q_{in}$. Pilihan konfigurasi juga ditentukan oleh waktu mulai, kebutuhan pendinginan, fleksibilitas operasi, dan ketersediaan sumber panas (Nag, 2017; Çengel, Boles, & Kanoğlu, 2019).</p>
+  <h4>Contoh &amp; latihan</h4><p>Tiga pembangkit menerima masukan panas masing-masing 300 MW: Rankine menghasilkan 120 MW neto, Brayton 135 MW neto, dan GTCC 165 MW neto. Hitung efisiensi termal tiap konfigurasi. Jawaban: Rankine = 40%, Brayton = 45%, dan GTCC = 55%.</p>
+  <h4>Batas Cakupan</h4><p>Fokus terbatas pada analisis perbandingan arsitektur pembangkit rankine murni, brayton murni, dan gtcc dalam lingkup arsitektur dan kedudukan pltg serta pltgu dalam sistem tenaga tanpa menggantikan standar desain rinci pabrikan atau prosedur komisioning lapangan.</p>
+  <h4>Keterkaitan</h4><p>Melanjutkan pembahasan C. Komponen utama PLTG: kompresor aksial, ruang bakar, dan turbin ekspansi sebagai fondasi analitis bagi subbab selanjutnya pada Bab 1: Arsitektur dan Kedudukan PLTG serta PLTGU dalam Sistem Tenaga.</p>
+  <h4>Kesalahan umum</h4><p>Mengabaikan pengaruh ketidakidealan, kondisi batas lingkungan, atau satuan SI secara konsisten saat mengevaluasi perbandingan arsitektur pembangkit rankine murni, brayton murni, dan gtcc, sehingga menimbulkan galat estimasi daya maupun efisiensi termal.</p>
   </details>
-
   <details>
-  <summary><h3>E. Sejarah singkat pemahaman tentang peta dan kedudukan bahasan buku ini</h3></summary>
-
+  <summary><h3>E. Peta bahasan dan parameter kinerja utama (daya neto, heat rate, ramp rate)</h3></summary>
+  <p><strong>Catatan:</strong> Buat infografik definisi daya bruto dan neto, heat rate, serta ramp rate beserta satuan dan persamaan ringkasnya. Sertakan peta alur bab yang menghubungkan arsitektur pembangkit, siklus Brayton, dan pemanfaatan panas buang.</p>
   <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan peta dan kedudukan bahasan buku ini secara tepat dalam rangkaian peta dan kedudukan bahasan: pembangkit Gas dan Siklus Gabungan: GTCC. Tujuan ini terukur dari langkah tertulis yang lengkap pada soal setara mengenai peta — bukan dari jawaban akhir yang ditebak tanpa alasan.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok sejarah singkat pemahaman tentang peta dalam peta dan kedudukan bahasan: pembangkit Gas dan Siklus Gabungan: GTCC</li>
-    <li>Pokok kedudukan bahasan buku ini pada subbab ini</li>
-    <li>Kerangka: PLTA mengubah head dan debit menjadi daya rho g Q H; dimensi hitung terkait: siklus Brayton untuk turbin gas; gabungan dengan Rankine</li>
-    <li>Fokus bahasan: bagian pembentuknya beserta hubungan antarunsur</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Definisi kerja yang dipakai sejak subbab ini: peta dan kedudukan bahasan buku ini dipahami mengikuti pakem kelompok Pembangkit Daya Termal dan Mesin Energi Terbarukan — siklus Brayton untuk turbin gas; gabungan dengan Rankine. Istilah penyusunnya — peta; kedudukan bahasan buku ini — didefinisikan satu per satu sebelum dipakai, dan istilah yang mirip tetapi berlainan makna ditegaskan batasnya terhadap pokok tetangga di dalam peta dan kedudukan bahasan: pembangkit Gas dan Siklus Gabungan: GTCC. Notasi serta singkatan ditulis lengkap saat pertama kali muncul (nama besaran, simbol, dan satuannya bila ada), kemudian dipakai secara konsisten sampai akhir bab; lambang yang sama tidak dibiarkan bergeser arti antar subbab.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Prosedur pada peta dan kedudukan bahasan buku ini bertumpu pada pakem kelompok ini: efisiensi termal PLTU batubara umumnya 35-40%. Setiap pemakaiannya ditulis sebagai urutan langkah yang dapat diperiksa ulang oleh pembaca lain.</p>
-  <ul>
-    <li>Tulis ulang soal peta dan kedudukan bahasan buku ini dengan kalimat sendiri: apa datanya, apa yang dicari.</li>
-    <li>Periksa syarat berlakunya pakem pada data tersebut dan tuliskan alasan pemilihan kaidahnya di tepi pengerjaan.</li>
-    <li>Kerjakan substitusi tahap demi tahap tanpa melompat baris, jaga konsistensi satuan dan tanda pada setiap baris.</li>
-    <li>Tutup dengan uji balik: cocokkan hasil terhadap taksiran awal dan terhadap bunyi pertanyaan semula.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Satu contoh penuh membuka subbab ini: dari situasi peta dan kedudukan bahasan: pembangkit Gas dan Siklus Gabungan: GTCC diambil kasus yang memuat peta, lalu peta dan kedudukan bahasan buku ini dikerjakan mengikuti pakem faktor kapasitas menimbang keluaran nyata terhadap terpasang sampai diperoleh hasil yang ditafsirkan maknanya dalam situasi tersebut.</p>
-  <ul>
-    <li>Latihan meniru: selesaikan kasus sejajar dengan mengganti data peta dari contoh, tanpa mengubah urutan langkahnya.</li>
-    <li>Latihan mengubah: susun ulang kasusnya sehingga peta dan kedudukan bahasan buku ini harus dimulai dari besaran yang berbeda, dan jelaskan penyesuaian langkahnya.</li>
-    <li>Latihan menilai: bandingkan dua pengerjaan yang sama-sama sampai ke jawaban; tentukan mana yang alasannya sah dan tulis dasar penilaiannya.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Subbab ini hanya membahas pokok pada judulnya dalam peta dan kedudukan bahasan: pembangkit Gas dan Siklus Gabungan: GTCC. Ruang subbab sebelumnya ("Salah tafsir yang lazim mengenai peta dan kedudukan bahasan buku ini") dan subbab berikutnya ("Teknik pengukuran yang terkait dengan peta dan kedudukan bahasan buku ini") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Salah tafsir yang lazim mengenai peta dan kedudukan bahasan buku ini" sebagai bekal masuk; tanpa bekal itu, peta dan kedudukan bahasan buku ini kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Teknik pengukuran yang terkait dengan peta dan kedudukan bahasan buku ini", yang memakai pokok ini sebagai langkah awal pengerjaannya. Dalam susunan cabang Konversi Energi dan Termofluida, subbab ini menempati simpul yang menghubungkan peta dan kedudukan bahasan: pembangkit Gas dan Siklus Gabungan: GTCC dengan pakem superheat dan reheat menaikkan suhu rata-rata penambahan kalor; menguasainya membuat pakem-pakem tetangga dalam bab ini terbaca sebagai satu kesatuan.</p>
-
+  <h4>Tujuan</h4><p>Pembaca mampu menganalisis prinsip fisis dan parameter desain pada peta bahasan dan parameter kinerja utama (daya neto, heat rate, ramp rate) serta menghubungkannya dengan kinerja sistem pembangkit gas dan siklus gabungan (GTCC).</p>
+  <h4>Poin bahasan</h4><p>Kajian teknis meliputi mekanisme kerja, parameter operasi utama, dan implikasi efisiensi pada topik peta bahasan dan parameter kinerja utama (daya neto, heat rate, ramp rate).</p>
+  <h4>Definisi &amp; notasi</h4><p>Daya neto adalah daya listrik yang tersisa setelah pemakaian internal pembangkit dikurangkan dari daya bruto, sehingga mencerminkan keluaran yang tersedia bagi sistem. Heat rate mengukur energi bahan bakar per satuan energi listrik; pada basis nilai kalor yang konsisten, efisiensi dapat dihitung dari $\eta_{th}=3600/HR$ jika $HR$ dinyatakan dalam kJ/kWh (Çengel, Boles, &amp; Kanoğlu, 2019).</p>
+  <h4>Rumus &amp; prosedur</h4><p>Ramp rate menyatakan perubahan daya per satuan waktu, lazimnya dalam MW/menit, dan menunjukkan kemampuan unit mengikuti perubahan beban. Ketiganya menghubungkan bahasan arsitektur dan siklus termodinamika dengan penilaian operasi serta kinerja aktual (Nag, 2017; Çengel, Boles, & Kanoğlu, 2019).</p>
+  <h4>Contoh &amp; latihan</h4><p>Sebuah unit memiliki daya bruto 120 MW dan beban bantu 5 MW, heat rate 9.500 kJ/kWh, serta ramp rate 8 MW/menit. Hitung daya neto dan efisiensi berdasarkan heat rate; tentukan waktu untuk menaikkan daya 40 MW pada ramp rate tersebut. Jawaban: daya neto = 115 MW; efisiensi = 3600/9500 = 37,9%; waktu ramp = 40/8 = 5 menit.</p>
+  <h4>Batas Cakupan</h4><p>Fokus terbatas pada analisis peta bahasan dan parameter kinerja utama (daya neto, heat rate, ramp rate) dalam lingkup arsitektur dan kedudukan pltg serta pltgu dalam sistem tenaga tanpa menggantikan standar desain rinci pabrikan atau prosedur komisioning lapangan.</p>
+  <h4>Keterkaitan</h4><p>Melanjutkan pembahasan D. Perbandingan arsitektur pembangkit Rankine murni, Brayton murni, dan GTCC sebagai fondasi analitis bagi subbab selanjutnya pada Bab 1: Arsitektur dan Kedudukan PLTG serta PLTGU dalam Sistem Tenaga.</p>
+  <h4>Kesalahan umum</h4><p>Mengabaikan pengaruh ketidakidealan, kondisi batas lingkungan, atau satuan SI secara konsisten saat mengevaluasi peta bahasan dan parameter kinerja utama (daya neto, heat rate, ramp rate), sehingga menimbulkan galat estimasi daya maupun efisiensi termal.</p>
   </details>
-
-  <details>
-  <summary><h3>F. Teknik pengukuran yang terkait dengan peta dan kedudukan bahasan buku ini</h3></summary>
-
-  <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan peta dan kedudukan bahasan buku ini secara tepat dalam rangkaian peta dan kedudukan bahasan: pembangkit Gas dan Siklus Gabungan: GTCC. Pembaca dinyatakan tuntas bila sanggup memeriksa kewajaran hasil peta dan menunjukkan letak kekeliruan pada pengerjaan yang sengaja dibuat menyimpang.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok teknik pengukuran yang terkait dengan peta dalam peta dan kedudukan bahasan: pembangkit Gas dan Siklus Gabungan: GTCC</li>
-    <li>Pokok kedudukan bahasan buku ini pada subbab ini</li>
-    <li>Kerangka: superheat dan reheat menaikkan suhu rata-rata penambahan kalor; dimensi hitung terkait: efisiensi termal PLTU batubara umumnya 35-40%</li>
-    <li>Fokus bahasan: butir yang diteruskan dari pokok ini ke subbab berikutnya</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Subbab ini membuka dengan menegaskan arti peta dan kedudukan bahasan buku ini sebagaimana dirumuskan pakem kelompok Pembangkit Daya Termal dan Mesin Energi Terbarukan: siklus Brayton untuk turbin gas; gabungan dengan Rankine. Istilah penyusunnya — peta; kedudukan bahasan buku ini — didefinisikan satu per satu sebelum dipakai, dan istilah yang mirip tetapi berlainan makna ditegaskan batasnya terhadap pokok tetangga di dalam peta dan kedudukan bahasan: pembangkit Gas dan Siklus Gabungan: GTCC. Notasi serta singkatan ditulis lengkap saat pertama kali muncul (nama besaran, simbol, dan satuannya bila ada), kemudian dipakai secara konsisten sampai akhir bab; lambang yang sama tidak dibiarkan bergeser arti antar subbab.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Kaidah hitung yang mengatur peta dan kedudukan bahasan buku ini diringkas oleh pakem kelompok berikut: PLTA mengubah head dan debit menjadi daya rho g Q H. Subbab ini menurunkan kaidah itu dari definisi, lalu memakainya dalam prosedur baku berikut.</p>
-  <ul>
-    <li>Berangkat dari definisi peta dan kedudukan bahasan buku ini pada label sebelumnya, tuliskan hubungan yang menghubungkan besaran diketahui dengan yang ditanyakan.</li>
-    <li>Susun data ke bentuk yang diminta kaidah (samakan satuan, rapikan tanda, kelompokkan suku sejenis bila ada).</li>
-    <li>Jalankan prosedur baris demi baris; di setiap pergantian baris, sebutkan kaidah yang dipakai agar pengerjaan dapat diaudit.</li>
-    <li>Nilai hasil dengan dua cara: taksiran kewajaran dan pengerjaan balik dari jawaban menuju data awal.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Contoh terpandu pada subbab ini menuntaskan satu kasus peta dari awal sampai akhir: rumusan soal, penerapan pakem faktor kapasitas menimbang keluaran nyata terhadap terpasang pada peta dan kedudukan bahasan buku ini, sampai penafsiran hasil — setiap baris hitungan diberi keterangan kaidah yang sedang dipakai.</p>
-  <ul>
-    <li>Kerjakan soal dengan pola contoh tetapi data peta yang baru; kunci hanya memuat hasil akhir, jadi langkah harus ditulis lengkap.</li>
-    <li>Buat satu soal setara tentang peta dan kedudukan bahasan buku ini dari konteks bab ini, tukarkan dengan pembaca lain, dan nilai pengerjaannya memakai daftar periksa subbab ini.</li>
-    <li>Tutup subbab dengan satu soal campuran yang memadukan subbab ini dengan subbab sebelumnya dalam bab yang sama.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Di sini peta dan kedudukan bahasan: pembangkit Gas dan Siklus Gabungan: GTCC dibatasi pada pokok judul subbab ini saja. Ruang subbab sebelumnya ("Sejarah singkat pemahaman tentang peta dan kedudukan bahasan buku ini") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Sejarah singkat pemahaman tentang peta dan kedudukan bahasan buku ini" sebagai bekal masuk; tanpa bekal itu, peta dan kedudukan bahasan buku ini kehilangan titik berangkatnya. Sebagai subbab penutup bab, pokok ini merangkum bekal peta dan kedudukan bahasan: pembangkit Gas dan Siklus Gabungan: GTCC untuk dipakai pada bab berikutnya, "Pertanyaan terbuka seputar efisiensi puncak dan praktis". Kedudukan subbab ini pada cabang Konversi Energi dan Termofluida ditopang oleh pakem feedwater heater regeneratif menaikkan efisiensi beberapa persen; dari simpul itulah jalur belajar diteruskan ke pokok lain yang memakai hasil peta dan kedudukan bahasan buku ini sebagai bahan mentahnya.</p>
-
-  <h4>Kesalahan umum</h4>
-  <p>Notasi pada peta dan kedudukan bahasan buku ini rawan disalahbaca ketika lambang yang sama dipakai untuk dua makna berbeda saat konteksnya bergeser di dalam peta dan kedudukan bahasan: pembangkit Gas dan Siklus Gabungan: GTCC. Subbab ini menegaskan kembali arti tiap lambang saat pertama muncul, menekankan pakem PLTA mengubah head dan debit menjadi daya rho g Q H, dan menutup dengan daftar kekeliruan tulis yang wajib dihindari pembaca.</p>
-
-  </details>
-
 </details>
 
 <details>
-<summary><h2>Bab 2: Pertanyaan terbuka seputar efisiensi puncak dan praktis</h2></summary>
-
-<p><em>Konteks bab:</em> Bab ini merupakan satu rangkaian bahasan dalam buku "Pembangkit Gas dan Siklus Gabungan: GTCC" (Bidang Teknik Mesin, cabang Konversi Energi dan Termofluida, kelompok Pembangkit Daya Termal dan Mesin Energi Terbarukan). Isi bab bergerak melalui pengertian efisiensi puncak dan praktis dan kedudukannya dalam bab ini; Mekanisme efisiensi puncak dan praktis langkah demi langkah; Bukti, data, dan contoh pendukung efisiensi puncak dan praktis; Salah tafsir yang lazim mengenai efisiensi puncak dan praktis. Uraian lengkapnya mengikuti Batas Cakupan buku yang tertulis pada awal berkas, dengan pertanyaan terbuka seputar efisiensi puncak dan praktis sebagai benang merah bahasannya.</p>
-
+<summary><h2>Bab 2: Termodinamika Siklus Brayton Ideal dan Rasio Kerja Balik</h2></summary>
+<p><strong>Catatan:</strong> Bab ini membangun model siklus Brayton ideal sebagai dasar analisis termodinamika turbin gas. Asumsi udara-standar dingin digunakan untuk menurunkan hubungan antara rasio tekanan, temperatur, efisiensi termal, dan kerja neto, dengan interpretasi pada diagram P-v dan T-s. Pembahasan juga menyoroti besarnya kerja kompresor relatif terhadap kerja turbin serta pengaruh rasio tekanan terhadap kerja neto pada batas temperatur tertentu. Contoh numerik SI memperkuat penggunaan model ideal sebagai tolok ukur, bukan pengganti analisis komponen nyata (Çengel, Boles, & Kanoğlu, 2019; Nag, 2017).</p>
   <details>
-  <summary><h3>A. Pengertian efisiensi puncak dan praktis dan kedudukannya dalam bab ini</h3></summary>
-
+  <summary><h3>A. Asumsi udara-standar dingin dan siklus Brayton terbuka versus tertutup</h3></summary>
+  <p><strong>Catatan:</strong> Buat gambar perbandingan jalur massa pada siklus terbuka dan tertutup, termasuk batas sistem, pemanas, pendingin, kompresor, dan turbin. Tambahkan kotak asumsi udara-standar dingin beserta nilai acuan $c_p$ dan $k$ yang digunakan dalam contoh.</p>
   <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan efisiensi puncak dan praktis secara tepat dalam rangkaian pertanyaan terbuka seputar efisiensi puncak dan praktis. Tujuan ini terukur dari langkah tertulis yang lengkap pada soal setara mengenai efisiensi puncak — bukan dari jawaban akhir yang ditebak tanpa alasan.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok pengertian efisiensi puncak dalam pertanyaan terbuka seputar efisiensi puncak dan praktis</li>
-    <li>Pokok praktis pada subbab ini</li>
-    <li>Pokok kedudukannya dalam bab ini pada subbab ini</li>
-    <li>Kerangka: faktor kapasitas menimbang keluaran nyata terhadap terpasang; dimensi hitung terkait: siklus Brayton untuk turbin gas; gabungan dengan Rankine</li>
-    <li>Fokus bahasan: penerapannya pada contoh dalam bab yang sama</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Definisi kerja yang dipakai sejak subbab ini: efisiensi puncak dan praktis dipahami mengikuti pakem kelompok Pembangkit Daya Termal dan Mesin Energi Terbarukan — efisiensi termal PLTU batubara umumnya 35-40%. Pembaca dikenalkan pada kosakata pokoknya — efisiensi puncak; praktis — beserta notasi penulisannya sebelum masuk ke pengerjaan. Bila satu lambang muncul dalam dua konteks di pertanyaan terbuka seputar efisiensi puncak dan praktis, perbedaannya ditandai secara eksplisit agar tidak terbawa keliru ke subbab berikutnya.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Prosedur pada efisiensi puncak dan praktis bertumpu pada pakem kelompok ini: feedwater heater regeneratif menaikkan efisiensi beberapa persen. Setiap pemakaiannya ditulis sebagai urutan langkah yang dapat diperiksa ulang oleh pembaca lain.</p>
-  <ul>
-    <li>Tulis ulang soal efisiensi puncak dan praktis dengan kalimat sendiri: apa datanya, apa yang dicari.</li>
-    <li>Periksa syarat berlakunya pakem pada data tersebut dan tuliskan alasan pemilihan kaidahnya di tepi pengerjaan.</li>
-    <li>Kerjakan substitusi tahap demi tahap tanpa melompat baris, jaga konsistensi satuan dan tanda pada setiap baris.</li>
-    <li>Tutup dengan uji balik: cocokkan hasil terhadap taksiran awal dan terhadap bunyi pertanyaan semula.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Satu contoh penuh membuka subbab ini: dari situasi pertanyaan terbuka seputar efisiensi puncak dan praktis diambil kasus yang memuat efisiensi puncak, lalu efisiensi puncak dan praktis dikerjakan mengikuti pakem faktor kapasitas menimbang keluaran nyata terhadap terpasang sampai diperoleh hasil yang ditafsirkan maknanya dalam situasi tersebut.</p>
-  <ul>
-    <li>Latihan meniru: selesaikan kasus sejajar dengan mengganti data efisiensi puncak dari contoh, tanpa mengubah urutan langkahnya.</li>
-    <li>Latihan mengubah: susun ulang kasusnya sehingga efisiensi puncak dan praktis harus dimulai dari besaran yang berbeda, dan jelaskan penyesuaian langkahnya.</li>
-    <li>Latihan menilai: bandingkan dua pengerjaan yang sama-sama sampai ke jawaban; tentukan mana yang alasannya sah dan tulis dasar penilaiannya.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Di sini pertanyaan terbuka seputar efisiensi puncak dan praktis dibatasi pada pokok judul subbab ini saja. Ruang subbab berikutnya ("Mekanisme efisiensi puncak dan praktis langkah demi langkah") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Sebagai subbab pembuka, efisiensi puncak dan praktis meletakkan bekal bagi seluruh rangkaian pertanyaan terbuka seputar efisiensi puncak dan praktis. Ke depan, hasilnya diteruskan ke "Mekanisme efisiensi puncak dan praktis langkah demi langkah", yang memakai pokok ini sebagai langkah awal pengerjaannya. Dalam susunan cabang Konversi Energi dan Termofluida, subbab ini menempati simpul yang menghubungkan pertanyaan terbuka seputar efisiensi puncak dan praktis dengan pakem PLTA mengubah head dan debit menjadi daya rho g Q H; menguasainya membuat pakem-pakem tetangga dalam bab ini terbaca sebagai satu kesatuan.</p>
-
+  <h4>Tujuan</h4><p>Pembaca mampu menganalisis prinsip fisis dan parameter desain pada asumsi udara-standar dingin dan siklus brayton terbuka versus tertutup serta menghubungkannya dengan kinerja sistem pembangkit gas dan siklus gabungan (GTCC).</p>
+  <h4>Poin bahasan</h4><p>Kajian teknis meliputi mekanisme kerja, parameter operasi utama, dan implikasi efisiensi pada topik asumsi udara-standar dingin dan siklus brayton terbuka versus tertutup.</p>
+  <h4>Definisi &amp; notasi</h4><p>Dalam model udara-standar, udara diperlakukan sebagai fluida kerja yang tetap bersirkulasi; proses pembakaran diganti dengan penambahan panas eksternal dan pembuangan panas. Asumsi udara-standar dingin menambahkan pendekatan bahwa kalor jenis dan konstanta gas bernilai konstan pada temperatur acuan, misalnya $c_p\approx1,004$ kJ/(kg·K) dan $k\approx1,4$ (Çengel, Boles, &amp; Kanoğlu, 2019).</p>
+  <h4>Rumus &amp; prosedur</h4><p>Siklus terbuka aktual mengambil udara atmosfer dan membuang gas buang ke lingkungan, sedangkan siklus tertutup mengalirkan fluida kerja berulang melalui pemanas dan pendingin. Model ideal memudahkan perhitungan, tetapi mengabaikan perubahan sifat terhadap temperatur, pembakaran, penurunan tekanan, dan ketakidealan komponen (Çengel, Boles, & Kanoğlu, 2019).</p>
+  <h4>Contoh &amp; latihan</h4><p>Untuk udara dengan massa 2 kg dan kenaikan temperatur 300 K, hitung perubahan entalpi dengan asumsi $c_p=1,004$ kJ/(kg·K). Jawaban: $\Delta H=mc_p\Delta T=2×1,004×300=602,4$ kJ.</p>
+  <h4>Batas Cakupan</h4><p>Fokus terbatas pada analisis asumsi udara-standar dingin dan siklus brayton terbuka versus tertutup dalam lingkup termodinamika siklus brayton ideal dan rasio kerja balik tanpa menggantikan standar desain rinci pabrikan atau prosedur komisioning lapangan.</p>
+  <h4>Keterkaitan</h4><p>Menjadi landasan konseptual awal pada Bab 2: Termodinamika Siklus Brayton Ideal dan Rasio Kerja Balik sebelum pendalaman teknis subbab-subbab berikutnya.</p>
+  <h4>Kesalahan umum</h4><p>Mengabaikan pengaruh ketidakidealan, kondisi batas lingkungan, atau satuan SI secara konsisten saat mengevaluasi asumsi udara-standar dingin dan siklus brayton terbuka versus tertutup, sehingga menimbulkan galat estimasi daya maupun efisiensi termal.</p>
   </details>
-
   <details>
-  <summary><h3>B. Mekanisme efisiensi puncak dan praktis langkah demi langkah</h3></summary>
-
+  <summary><h3>B. Empat proses dasar siklus Brayton pada diagram P-v dan T-s</h3></summary>
+  <p><strong>Catatan:</strong> Gambar diagram T-s dan P-v dengan penomoran keadaan 1–4 yang sama dan arah siklus searah jarum jam. Tandai proses isentropik, proses tekanan konstan, serta area penambahan dan pembuangan panas.</p>
   <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan efisiensi puncak dan praktis secara tepat dalam rangkaian pertanyaan terbuka seputar efisiensi puncak dan praktis. Pembaca dinyatakan tuntas bila sanggup memeriksa kewajaran hasil efisiensi puncak dan menunjukkan letak kekeliruan pada pengerjaan yang sengaja dibuat menyimpang.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok mekanisme efisiensi puncak dalam pertanyaan terbuka seputar efisiensi puncak dan praktis</li>
-    <li>Pokok praktis langkah demi langkah pada subbab ini</li>
-    <li>Kerangka: superheat dan reheat menaikkan suhu rata-rata penambahan kalor; kerangka kerja terkait: Rankine: pompa, boiler, turbin, kondensor</li>
-    <li>Fokus bahasan: butir yang diteruskan dari pokok ini ke subbab berikutnya</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Definisi kerja yang dipakai sejak subbab ini: efisiensi puncak dan praktis dipahami mengikuti pakem kelompok Pembangkit Daya Termal dan Mesin Energi Terbarukan — feedwater heater regeneratif menaikkan efisiensi beberapa persen. Unsur istilah yang menyusunnya (efisiensi puncak; praktis) diurai lebih dulu, sebab kekeliruan pada pertanyaan terbuka seputar efisiensi puncak dan praktis umumnya berawal dari istilah yang tertukar. Setiap lambang diperkenalkan bersama nama besaran dan satuannya, lalu dipertahankan maknanya sampai bab berakhir.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Prosedur pada efisiensi puncak dan praktis bertumpu pada pakem kelompok ini: efisiensi termal PLTU batubara umumnya 35-40%. Setiap pemakaiannya ditulis sebagai urutan langkah yang dapat diperiksa ulang oleh pembaca lain.</p>
-  <ul>
-    <li>Tulis ulang soal efisiensi puncak dan praktis dengan kalimat sendiri: apa datanya, apa yang dicari.</li>
-    <li>Periksa syarat berlakunya pakem pada data tersebut dan tuliskan alasan pemilihan kaidahnya di tepi pengerjaan.</li>
-    <li>Kerjakan substitusi tahap demi tahap tanpa melompat baris, jaga konsistensi satuan dan tanda pada setiap baris.</li>
-    <li>Tutup dengan uji balik: cocokkan hasil terhadap taksiran awal dan terhadap bunyi pertanyaan semula.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Satu contoh penuh membuka subbab ini: dari situasi pertanyaan terbuka seputar efisiensi puncak dan praktis diambil kasus yang memuat efisiensi puncak, lalu efisiensi puncak dan praktis dikerjakan mengikuti pakem PLTA mengubah head dan debit menjadi daya rho g Q H sampai diperoleh hasil yang ditafsirkan maknanya dalam situasi tersebut.</p>
-  <ul>
-    <li>Latihan meniru: selesaikan kasus sejajar dengan mengganti data efisiensi puncak dari contoh, tanpa mengubah urutan langkahnya.</li>
-    <li>Latihan mengubah: susun ulang kasusnya sehingga efisiensi puncak dan praktis harus dimulai dari besaran yang berbeda, dan jelaskan penyesuaian langkahnya.</li>
-    <li>Latihan menilai: bandingkan dua pengerjaan yang sama-sama sampai ke jawaban; tentukan mana yang alasannya sah dan tulis dasar penilaiannya.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Ruang lingkup subbab ini ialah pokok judulnya di dalam pertanyaan terbuka seputar efisiensi puncak dan praktis. Ruang subbab sebelumnya ("Pengertian efisiensi puncak dan praktis dan kedudukannya dalam bab ini") dan subbab berikutnya ("Bukti, data, dan contoh pendukung efisiensi puncak dan praktis") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Pengertian efisiensi puncak dan praktis dan kedudukannya dalam bab ini" sebagai bekal masuk; tanpa bekal itu, efisiensi puncak dan praktis kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Bukti, data, dan contoh pendukung efisiensi puncak dan praktis", yang memakai pokok ini sebagai langkah awal pengerjaannya. Dalam susunan cabang Konversi Energi dan Termofluida, subbab ini menempati simpul yang menghubungkan pertanyaan terbuka seputar efisiensi puncak dan praktis dengan pakem faktor kapasitas menimbang keluaran nyata terhadap terpasang; menguasainya membuat pakem-pakem tetangga dalam bab ini terbaca sebagai satu kesatuan.</p>
-
-  <h4>Kesalahan umum</h4>
-  <p>Pada efisiensi puncak dan praktis, kekeliruan khas pembaca adalah tertukar antara efisiensi puncak dan praktis, serta lalai menuliskan satuan atau tanda pada hasil antara. Karena itu subbab ini meletakkan dua pengerjaan berdampingan — yang keliru dan yang benar — dan meminta pembaca menemukan baris pertama yang menyimpang sebelum membaca perbaikannya.</p>
-
+  <h4>Tujuan</h4><p>Pembaca mampu menganalisis prinsip fisis dan parameter desain pada empat proses dasar siklus brayton pada diagram p-v dan t-s serta menghubungkannya dengan kinerja sistem pembangkit gas dan siklus gabungan (GTCC).</p>
+  <h4>Poin bahasan</h4><p>Kajian teknis meliputi mekanisme kerja, parameter operasi utama, dan implikasi efisiensi pada topik empat proses dasar siklus brayton pada diagram p-v dan t-s.</p>
+  <h4>Definisi &amp; notasi</h4><p>Siklus Brayton ideal terdiri atas kompresi isentropik 1–2, penambahan panas pada tekanan konstan 2–3, ekspansi isentropik 3–4, dan pembuangan panas pada tekanan konstan 4–1. Pada diagram T-s, proses isentropik ideal ditampilkan sebagai garis vertikal, sedangkan proses tekanan konstan mengubah entropi seiring perubahan temperatur (Çengel, Boles, &amp; Kanoğlu, 2019).</p>
+  <h4>Rumus &amp; prosedur</h4><p>Pada diagram P-v, kedua proses tekanan konstan berada pada tingkat tekanan tinggi dan rendah, sementara kompresi dan ekspansi menghubungkan keduanya. Panas dan kerja spesifik dapat dihitung sebagai $q_{in}=c_p(T_3-T_2)$, $q_{out}=c_p(T_4-T_1)$, dan $w_{net}=q_{in}-q_{out}$ (Çengel, Boles, & Kanoğlu, 2019).</p>
+  <h4>Contoh &amp; latihan</h4><p>Untuk siklus ideal dengan $c_p=1,004$ kJ/(kg·K), $T_1=300$ K, $T_2=500$ K, $T_3=1200$ K, dan $T_4=720$ K, hitung panas masuk, panas keluar, dan kerja neto spesifik. Jawaban: $q_{in}=702,8$ kJ/kg; $q_{out}=421,7$ kJ/kg; $w_{net}=281,1$ kJ/kg.</p>
+  <h4>Batas Cakupan</h4><p>Fokus terbatas pada analisis empat proses dasar siklus brayton pada diagram p-v dan t-s dalam lingkup termodinamika siklus brayton ideal dan rasio kerja balik tanpa menggantikan standar desain rinci pabrikan atau prosedur komisioning lapangan.</p>
+  <h4>Keterkaitan</h4><p>Melanjutkan pembahasan A. Asumsi udara-standar dingin dan siklus Brayton terbuka versus tertutup sebagai fondasi analitis bagi subbab selanjutnya pada Bab 2: Termodinamika Siklus Brayton Ideal dan Rasio Kerja Balik.</p>
+  <h4>Kesalahan umum</h4><p>Mengabaikan pengaruh ketidakidealan, kondisi batas lingkungan, atau satuan SI secara konsisten saat mengevaluasi empat proses dasar siklus brayton pada diagram p-v dan t-s, sehingga menimbulkan galat estimasi daya maupun efisiensi termal.</p>
   </details>
-
   <details>
-  <summary><h3>C. Bukti, data, dan contoh pendukung efisiensi puncak dan praktis</h3></summary>
-
+  <summary><h3>C. Penurunan efisiensi termal ideal sebagai fungsi rasio tekanan dan k</h3></summary>
+  <p><strong>Catatan:</strong> Sajikan penurunan persamaan efisiensi dari rasio panas menuju bentuk fungsi $r_p$ dan $k$ dalam alur yang mudah diikuti. Buat grafik $\eta_{th}$ terhadap $r_p$ untuk beberapa nilai $k$, dengan sumbu dan rentang parameter yang dinyatakan jelas.</p>
   <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan efisiensi puncak dan praktis secara tepat dalam rangkaian pertanyaan terbuka seputar efisiensi puncak dan praktis. Pada akhir subbab, pembaca sanggup membedakan efisiensi puncak dari praktis dan memilih pendekatan yang tepat untuk masing-masing di dalam pertanyaan terbuka seputar efisiensi puncak dan praktis.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok bukti dalam pertanyaan terbuka seputar efisiensi puncak dan praktis</li>
-    <li>Pokok data pada subbab ini</li>
-    <li>Pokok dan contoh pendukung efisiensi puncak pada subbab ini</li>
-    <li>Kerangka: superheat dan reheat menaikkan suhu rata-rata penambahan kalor; dimensi hitung terkait: PLTA mengubah head dan debit menjadi daya rho g Q H</li>
-    <li>Fokus bahasan: penerapannya pada contoh dalam bab yang sama</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Subbab ini membuka dengan menegaskan arti efisiensi puncak dan praktis sebagaimana dirumuskan pakem kelompok Pembangkit Daya Termal dan Mesin Energi Terbarukan: feedwater heater regeneratif menaikkan efisiensi beberapa persen. Istilah penyusunnya — efisiensi puncak; praktis — didefinisikan satu per satu sebelum dipakai, dan istilah yang mirip tetapi berlainan makna ditegaskan batasnya terhadap pokok tetangga di dalam pertanyaan terbuka seputar efisiensi puncak dan praktis. Notasi serta singkatan ditulis lengkap saat pertama kali muncul (nama besaran, simbol, dan satuannya bila ada), kemudian dipakai secara konsisten sampai akhir bab; lambang yang sama tidak dibiarkan bergeser arti antar subbab.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Kaidah hitung yang mengatur efisiensi puncak dan praktis diringkas oleh pakem kelompok berikut: efisiensi termal PLTU batubara umumnya 35-40%. Subbab ini menurunkan kaidah itu dari definisi, lalu memakainya dalam prosedur baku berikut.</p>
-  <ul>
-    <li>Berangkat dari definisi efisiensi puncak dan praktis pada label sebelumnya, tuliskan hubungan yang menghubungkan besaran diketahui dengan yang ditanyakan.</li>
-    <li>Susun data ke bentuk yang diminta kaidah (samakan satuan, rapikan tanda, kelompokkan suku sejenis bila ada).</li>
-    <li>Jalankan prosedur baris demi baris; di setiap pergantian baris, sebutkan kaidah yang dipakai agar pengerjaan dapat diaudit.</li>
-    <li>Nilai hasil dengan dua cara: taksiran kewajaran dan pengerjaan balik dari jawaban menuju data awal.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Contoh terpandu pada subbab ini menuntaskan satu kasus efisiensi puncak dari awal sampai akhir: rumusan soal, penerapan pakem Rankine: pompa, boiler, turbin, kondensor pada efisiensi puncak dan praktis, sampai penafsiran hasil — setiap baris hitungan diberi keterangan kaidah yang sedang dipakai.</p>
-  <ul>
-    <li>Kerjakan soal dengan pola contoh tetapi data efisiensi puncak yang baru; kunci hanya memuat hasil akhir, jadi langkah harus ditulis lengkap.</li>
-    <li>Buat satu soal setara tentang efisiensi puncak dan praktis dari konteks bab ini, tukarkan dengan pembaca lain, dan nilai pengerjaannya memakai daftar periksa subbab ini.</li>
-    <li>Tutup subbab dengan satu soal campuran yang memadukan subbab ini dengan subbab sebelumnya dalam bab yang sama.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Di sini pertanyaan terbuka seputar efisiensi puncak dan praktis dibatasi pada pokok judul subbab ini saja. Ruang subbab sebelumnya ("Mekanisme efisiensi puncak dan praktis langkah demi langkah") dan subbab berikutnya ("Salah tafsir yang lazim mengenai efisiensi puncak dan praktis") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Mekanisme efisiensi puncak dan praktis langkah demi langkah" sebagai bekal masuk; tanpa bekal itu, efisiensi puncak dan praktis kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Salah tafsir yang lazim mengenai efisiensi puncak dan praktis", yang memakai pokok ini sebagai langkah awal pengerjaannya. Kedudukan subbab ini pada cabang Konversi Energi dan Termofluida ditopang oleh pakem PLTA mengubah head dan debit menjadi daya rho g Q H; dari simpul itulah jalur belajar diteruskan ke pokok lain yang memakai hasil efisiensi puncak dan praktis sebagai bahan mentahnya.</p>
-
+  <h4>Tujuan</h4><p>Pembaca mampu menganalisis prinsip fisis dan parameter desain pada penurunan efisiensi termal ideal sebagai fungsi rasio tekanan dan k serta menghubungkannya dengan kinerja sistem pembangkit gas dan siklus gabungan (GTCC).</p>
+  <h4>Poin bahasan</h4><p>Kajian teknis meliputi mekanisme kerja, parameter operasi utama, dan implikasi efisiensi pada topik penurunan efisiensi termal ideal sebagai fungsi rasio tekanan dan k.</p>
+  <h4>Definisi &amp; notasi</h4><p>Untuk kompresor dan turbin isentropik dengan tekanan tinggi dan rendah yang sama, hubungan temperatur ideal mengikuti $T_2/T_1=T_3/T_4=r_p^{(k-1)/k}$, dengan $r_p=P_2/P_1$. Efisiensi termal adalah perbandingan kerja neto dengan panas masuk, $\eta_{th}=1-q_{out}/q_{in}$ (Çengel, Boles, &amp; Kanoğlu, 2019).</p>
+  <h4>Rumus &amp; prosedur</h4><p>Dengan kalor jenis konstan dan tekanan konstan selama pemanasan serta pendinginan, substitusi hubungan isentropik menghasilkan $\eta_{th}=1-1/r_p^{(k-1)/k}$. Hasil ini menunjukkan efisiensi ideal meningkat terhadap rasio tekanan untuk $k$ tetap, tetapi tidak memasukkan batas temperatur, efisiensi komponen, atau rugi tekanan pembangkit nyata (Çengel, Boles, & Kanoğlu, 2019).</p>
+  <h4>Contoh &amp; latihan</h4><p>Hitung efisiensi termal ideal siklus Brayton udara-standar dingin untuk $r_p=10$ dan $k=1,4$. Jawaban: $\eta_{th}=1-10^{-0,2857}=0,482$, atau sekitar 48,2%.</p>
+  <h4>Batas Cakupan</h4><p>Fokus terbatas pada analisis penurunan efisiensi termal ideal sebagai fungsi rasio tekanan dan k dalam lingkup termodinamika siklus brayton ideal dan rasio kerja balik tanpa menggantikan standar desain rinci pabrikan atau prosedur komisioning lapangan.</p>
+  <h4>Keterkaitan</h4><p>Melanjutkan pembahasan B. Empat proses dasar siklus Brayton pada diagram P-v dan T-s sebagai fondasi analitis bagi subbab selanjutnya pada Bab 2: Termodinamika Siklus Brayton Ideal dan Rasio Kerja Balik.</p>
+  <h4>Kesalahan umum</h4><p>Mengabaikan pengaruh ketidakidealan, kondisi batas lingkungan, atau satuan SI secara konsisten saat mengevaluasi penurunan efisiensi termal ideal sebagai fungsi rasio tekanan dan k, sehingga menimbulkan galat estimasi daya maupun efisiensi termal.</p>
   </details>
-
   <details>
-  <summary><h3>D. Salah tafsir yang lazim mengenai efisiensi puncak dan praktis</h3></summary>
-
+  <summary><h3>D. Konsep rasio kerja balik (back-work ratio) yang tinggi pada turbin gas</h3></summary>
+  <p><strong>Catatan:</strong> Buat diagram batang kerja turbin, kerja kompresor, dan kerja neto pada basis kJ/kg yang sama. Beri anotasi rasio kerja balik dan jelaskan secara visual bahwa kerja kompresor merupakan pemakaian internal siklus.</p>
   <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan efisiensi puncak dan praktis secara tepat dalam rangkaian pertanyaan terbuka seputar efisiensi puncak dan praktis. Keberhasilan subbab ini tampak ketika pembaca mengerjakan ulang pokok efisiensi puncak tanpa membuka contoh dan mampu menyebutkan syarat yang membuat pengerjaannya sah.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok salah tafsir yang lazim mengenai efisiensi puncak dalam pertanyaan terbuka seputar efisiensi puncak dan praktis</li>
-    <li>Pokok praktis pada subbab ini</li>
-    <li>Kerangka: superheat dan reheat menaikkan suhu rata-rata penambahan kalor; kerangka kerja terkait: feedwater heater regeneratif menaikkan efisiensi beberapa persen</li>
-    <li>Fokus bahasan: butir yang diteruskan dari pokok ini ke subbab berikutnya</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Pengertian pokok yang dikunci di subbab ini ialah efisiensi puncak dan praktis, dibaca persis dalam pakem kelompok Pembangkit Daya Termal dan Mesin Energi Terbarukan: feedwater heater regeneratif menaikkan efisiensi beberapa persen. Pembaca dikenalkan pada kosakata pokoknya — efisiensi puncak; praktis — beserta notasi penulisannya sebelum masuk ke pengerjaan. Bila satu lambang muncul dalam dua konteks di pertanyaan terbuka seputar efisiensi puncak dan praktis, perbedaannya ditandai secara eksplisit agar tidak terbawa keliru ke subbab berikutnya.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Rumus tumpuan subbab ini adalah pakem kelompok berikut: efisiensi termal PLTU batubara umumnya 35-40%. Hubungan itu dipakai hanya setelah syarat pada data terpenuhi, bukan dihafal lepas dari konteks efisiensi puncak dan praktis.</p>
-  <ul>
-    <li>Catat besaran yang diketahui dan yang ditanyakan pada efisiensi puncak dan praktis, lengkap dengan satuan dan tandanya.</li>
-    <li>Tentukan kaidah dari pakem di atas yang syaratnya cocok dengan data; bila syaratnya tidak terpenuhi, kembali ke definisi pada label sebelumnya.</li>
-    <li>Ganti nilai ke dalam rumus selangkah demi selangkah — satu baris untuk satu operasi — supaya titik kekeliruan mudah dilacak.</li>
-    <li>Periksa hasil dengan taksiran kasar dan dengan memasukkannya kembali ke hubungan awal; hasil baru diterima bila kedua pemeriksaan itu lolos.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Contoh yang dikerjakan sampai tuntas memakai sebuah soal terstruktur tentang pertanyaan terbuka seputar efisiensi puncak dan praktis yang memuat efisiensi puncak: diketahui dan ditanyakan ditulis lebih dulu, pakem Rankine: pompa, boiler, turbin, kondensor diterapkan pada efisiensi puncak dan praktis baris demi baris disertai alasan tiap langkah, dan hasil akhirnya ditafsirkan kembali ke bunyi soal — tidak berhenti pada angka.</p>
-  <ul>
-    <li>Soal tiruan: kerjakan kembali contoh dengan data pada efisiensi puncak diganti; selesaikan sebelum membuka pembahasan.</li>
-    <li>Soal ubahan: tukar besaran yang ditanyakan pada efisiensi puncak dan praktis, lalu tunjukkan langkah mana yang berubah karenanya.</li>
-    <li>Soal penalaran: periksa pengerjaan teman yang disediakan di subbab ini, temukan baris pertamanya yang keliru, dan perbaiki dengan alasan tertulis.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Subbab ini hanya membahas pokok pada judulnya dalam pertanyaan terbuka seputar efisiensi puncak dan praktis. Ruang subbab sebelumnya ("Bukti, data, dan contoh pendukung efisiensi puncak dan praktis") dan subbab berikutnya ("Pertanyaan terbuka terkait efisiensi puncak dan praktis") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Bukti, data, dan contoh pendukung efisiensi puncak dan praktis" sebagai bekal masuk; tanpa bekal itu, efisiensi puncak dan praktis kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Pertanyaan terbuka terkait efisiensi puncak dan praktis", yang memakai pokok ini sebagai langkah awal pengerjaannya. Pada peta cabang Konversi Energi dan Termofluida, pokok ini bertumpu pada pakem PLTA mengubah head dan debit menjadi daya rho g Q H dan menjadi prasyarat membaca pakem lain dalam bab yang sama.</p>
-
-  <h4>Kesalahan umum</h4>
-  <p>Kekeliruan yang paling sering muncul pada efisiensi puncak dan praktis ialah melompat ke hitungan sebelum memeriksa syarat kaidah yang dipakai (efisiensi termal PLTU batubara umumnya 35-40%); hasilnya tampak rapi padahal tidak berlaku. Subbab ini menandai titik periksa syarat itu secara eksplisit dan menampilkan satu pengerjaan keliru yang lalu diperbaiki baris demi baris.</p>
-
+  <h4>Tujuan</h4><p>Pembaca mampu menganalisis prinsip fisis dan parameter desain pada konsep rasio kerja balik (back-work ratio) yang tinggi pada turbin gas serta menghubungkannya dengan kinerja sistem pembangkit gas dan siklus gabungan (GTCC).</p>
+  <h4>Poin bahasan</h4><p>Kajian teknis meliputi mekanisme kerja, parameter operasi utama, dan implikasi efisiensi pada topik konsep rasio kerja balik (back-work ratio) yang tinggi pada turbin gas.</p>
+  <h4>Definisi &amp; notasi</h4><p>Rasio kerja balik didefinisikan sebagai kerja kompresor dibagi kerja turbin, $r_{bw}=w_c/w_t$. Pada siklus Brayton ideal, $w_c=c_p(T_2-T_1)$ dan $w_t=c_p(T_3-T_4)$; perbandingan tersebut menunjukkan bagian kerja turbin yang dikonsumsi untuk menggerakkan kompresor (Çengel, Boles, &amp; Kanoğlu, 2019).</p>
+  <h4>Rumus &amp; prosedur</h4><p>Rasio ini dapat cukup besar karena kompresor harus menaikkan tekanan seluruh aliran udara, sehingga kerja neto poros jauh lebih kecil daripada kerja turbin bruto. Karena itu, perubahan kecil pada efisiensi kompresor atau turbin dapat berdampak nyata pada daya neto PLTG (Nag, 2017; Çengel, Boles, & Kanoğlu, 2019).</p>
+  <h4>Contoh &amp; latihan</h4><p>Turbin menghasilkan kerja spesifik 500 kJ/kg dan kompresor memerlukan 300 kJ/kg. Hitung rasio kerja balik dan kerja neto spesifik. Jawaban: $r_{bw}=300/500=0,60$ atau 60%; $w_{net}=500-300=200$ kJ/kg.</p>
+  <h4>Batas Cakupan</h4><p>Fokus terbatas pada analisis konsep rasio kerja balik (back-work ratio) yang tinggi pada turbin gas dalam lingkup termodinamika siklus brayton ideal dan rasio kerja balik tanpa menggantikan standar desain rinci pabrikan atau prosedur komisioning lapangan.</p>
+  <h4>Keterkaitan</h4><p>Melanjutkan pembahasan C. Penurunan efisiensi termal ideal sebagai fungsi rasio tekanan dan k sebagai fondasi analitis bagi subbab selanjutnya pada Bab 2: Termodinamika Siklus Brayton Ideal dan Rasio Kerja Balik.</p>
+  <h4>Kesalahan umum</h4><p>Mengabaikan pengaruh ketidakidealan, kondisi batas lingkungan, atau satuan SI secara konsisten saat mengevaluasi konsep rasio kerja balik (back-work ratio) yang tinggi pada turbin gas, sehingga menimbulkan galat estimasi daya maupun efisiensi termal.</p>
   </details>
-
   <details>
-  <summary><h3>E. Pertanyaan terbuka terkait efisiensi puncak dan praktis</h3></summary>
-
+  <summary><h3>E. Rasio tekanan optimum untuk kerja neto maksimum pada batas TIT tetap</h3></summary>
+  <p><strong>Catatan:</strong> Buat grafik kerja neto spesifik terhadap $r_p$ pada $T_1$ dan $T_3$ tetap, serta tandai puncak kurva dan $r_{p,opt}$. Tambahkan skema segitiga temperatur yang menjelaskan kondisi $T_2=\sqrt{T_1T_3}$.</p>
   <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan efisiensi puncak dan praktis secara tepat dalam rangkaian pertanyaan terbuka seputar efisiensi puncak dan praktis. Keberhasilan subbab ini tampak ketika pembaca mengerjakan ulang pokok efisiensi puncak tanpa membuka contoh dan mampu menyebutkan syarat yang membuat pengerjaannya sah.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok pertanyaan terbuka terkait efisiensi puncak dalam pertanyaan terbuka seputar efisiensi puncak dan praktis</li>
-    <li>Pokok praktis pada subbab ini</li>
-    <li>Kerangka: faktor kapasitas menimbang keluaran nyata terhadap terpasang; kerangka kerja terkait: PLTA mengubah head dan debit menjadi daya rho g Q H</li>
-    <li>Fokus bahasan: bagian pembentuknya beserta hubungan antarunsur</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Subbab ini membuka dengan menegaskan arti efisiensi puncak dan praktis sebagaimana dirumuskan pakem kelompok Pembangkit Daya Termal dan Mesin Energi Terbarukan: feedwater heater regeneratif menaikkan efisiensi beberapa persen. Istilah penyusunnya — efisiensi puncak; praktis — didefinisikan satu per satu sebelum dipakai, dan istilah yang mirip tetapi berlainan makna ditegaskan batasnya terhadap pokok tetangga di dalam pertanyaan terbuka seputar efisiensi puncak dan praktis. Notasi serta singkatan ditulis lengkap saat pertama kali muncul (nama besaran, simbol, dan satuannya bila ada), kemudian dipakai secara konsisten sampai akhir bab; lambang yang sama tidak dibiarkan bergeser arti antar subbab.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Kaidah hitung yang mengatur efisiensi puncak dan praktis diringkas oleh pakem kelompok berikut: efisiensi termal PLTU batubara umumnya 35-40%. Subbab ini menurunkan kaidah itu dari definisi, lalu memakainya dalam prosedur baku berikut.</p>
-  <ul>
-    <li>Berangkat dari definisi efisiensi puncak dan praktis pada label sebelumnya, tuliskan hubungan yang menghubungkan besaran diketahui dengan yang ditanyakan.</li>
-    <li>Susun data ke bentuk yang diminta kaidah (samakan satuan, rapikan tanda, kelompokkan suku sejenis bila ada).</li>
-    <li>Jalankan prosedur baris demi baris; di setiap pergantian baris, sebutkan kaidah yang dipakai agar pengerjaan dapat diaudit.</li>
-    <li>Nilai hasil dengan dua cara: taksiran kewajaran dan pengerjaan balik dari jawaban menuju data awal.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Contoh terpandu pada subbab ini menuntaskan satu kasus efisiensi puncak dari awal sampai akhir: rumusan soal, penerapan pakem Rankine: pompa, boiler, turbin, kondensor pada efisiensi puncak dan praktis, sampai penafsiran hasil — setiap baris hitungan diberi keterangan kaidah yang sedang dipakai.</p>
-  <ul>
-    <li>Kerjakan soal dengan pola contoh tetapi data efisiensi puncak yang baru; kunci hanya memuat hasil akhir, jadi langkah harus ditulis lengkap.</li>
-    <li>Buat satu soal setara tentang efisiensi puncak dan praktis dari konteks bab ini, tukarkan dengan pembaca lain, dan nilai pengerjaannya memakai daftar periksa subbab ini.</li>
-    <li>Tutup subbab dengan satu soal campuran yang memadukan subbab ini dengan subbab sebelumnya dalam bab yang sama.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Di sini pertanyaan terbuka seputar efisiensi puncak dan praktis dibatasi pada pokok judul subbab ini saja. Ruang subbab sebelumnya ("Salah tafsir yang lazim mengenai efisiensi puncak dan praktis") dan subbab berikutnya ("Sejarah singkat pemahaman tentang efisiensi puncak dan praktis") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Salah tafsir yang lazim mengenai efisiensi puncak dan praktis" sebagai bekal masuk; tanpa bekal itu, efisiensi puncak dan praktis kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Sejarah singkat pemahaman tentang efisiensi puncak dan praktis", yang memakai pokok ini sebagai langkah awal pengerjaannya. Kedudukan subbab ini pada cabang Konversi Energi dan Termofluida ditopang oleh pakem faktor kapasitas menimbang keluaran nyata terhadap terpasang; dari simpul itulah jalur belajar diteruskan ke pokok lain yang memakai hasil efisiensi puncak dan praktis sebagai bahan mentahnya.</p>
-
+  <h4>Tujuan</h4><p>Pembaca mampu menganalisis prinsip fisis dan parameter desain pada rasio tekanan optimum untuk kerja neto maksimum pada batas tit tetap serta menghubungkannya dengan kinerja sistem pembangkit gas dan siklus gabungan (GTCC).</p>
+  <h4>Poin bahasan</h4><p>Kajian teknis meliputi mekanisme kerja, parameter operasi utama, dan implikasi efisiensi pada topik rasio tekanan optimum untuk kerja neto maksimum pada batas tit tetap.</p>
+  <h4>Definisi &amp; notasi</h4><p>Untuk siklus Brayton ideal dengan $T_1$, temperatur masuk turbin $T_3$, dan $k$ tetap, kerja neto spesifik dapat ditulis sebagai selisih kenaikan entalpi turbin dan kerja kompresor. Kondisi maksimum diperoleh saat temperatur keluar kompresor memenuhi $T_2=\sqrt{T_1T_3}$; hasil ini mengasumsikan proses isentropik dan $c_p$ konstan (Çengel, Boles, &amp; Kanoğlu, 2019).</p>
+  <h4>Rumus &amp; prosedur</h4><p>Dengan relasi $T_2/T_1=r_p^{(k-1)/k}$, rasio tekanan optimum menjadi $r_{p,opt}=(T_3/T_1)^{k/[2(k-1)]}$. Nilai optimum ini memaksimumkan kerja neto pada batas temperatur yang ditetapkan dan tidak selalu sama dengan rasio tekanan yang memaksimumkan efisiensi atau kinerja instalasi nyata (Çengel, Boles, & Kanoğlu, 2019).</p>
+  <h4>Contoh &amp; latihan</h4><p>Tentukan rasio tekanan optimum untuk $T_1=300$ K, $T_3=1400$ K, dan $k=1,4$, menggunakan persamaan ideal. Jawaban: $r_{p,opt}=(1400/300)^{1,75}\approx14,8$; temperatur keluar kompresor optimum sekitar $\sqrt{300×1400}=648$ K.</p>
+  <h4>Batas Cakupan</h4><p>Fokus terbatas pada analisis rasio tekanan optimum untuk kerja neto maksimum pada batas tit tetap dalam lingkup termodinamika siklus brayton ideal dan rasio kerja balik tanpa menggantikan standar desain rinci pabrikan atau prosedur komisioning lapangan.</p>
+  <h4>Keterkaitan</h4><p>Melanjutkan pembahasan D. Konsep rasio kerja balik (back-work ratio) yang tinggi pada turbin gas sebagai fondasi analitis bagi subbab selanjutnya pada Bab 2: Termodinamika Siklus Brayton Ideal dan Rasio Kerja Balik.</p>
+  <h4>Kesalahan umum</h4><p>Mengabaikan pengaruh ketidakidealan, kondisi batas lingkungan, atau satuan SI secara konsisten saat mengevaluasi rasio tekanan optimum untuk kerja neto maksimum pada batas tit tetap, sehingga menimbulkan galat estimasi daya maupun efisiensi termal.</p>
   </details>
-
   <details>
-  <summary><h3>F. Sejarah singkat pemahaman tentang efisiensi puncak dan praktis</h3></summary>
-
+  <summary><h3>F. Contoh perhitungan numerik siklus Brayton ideal dengan data SI</h3></summary>
+  <p><strong>Catatan:</strong> Susun tabel keadaan 1–4 berisi tekanan relatif, temperatur dalam K, dan entalpi spesifik dalam kJ/kg untuk contoh numerik. Sertakan diagram T-s yang konsisten dengan data dan kotak pemeriksaan satuan untuk panas, kerja, dan efisiensi.</p>
   <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan efisiensi puncak dan praktis secara tepat dalam rangkaian pertanyaan terbuka seputar efisiensi puncak dan praktis. Keberhasilan subbab ini tampak ketika pembaca mengerjakan ulang pokok efisiensi puncak tanpa membuka contoh dan mampu menyebutkan syarat yang membuat pengerjaannya sah.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok sejarah singkat pemahaman tentang efisiensi puncak dalam pertanyaan terbuka seputar efisiensi puncak dan praktis</li>
-    <li>Pokok praktis pada subbab ini</li>
-    <li>Kerangka: PLTA mengubah head dan debit menjadi daya rho g Q H; dimensi hitung terkait: feedwater heater regeneratif menaikkan efisiensi beberapa persen</li>
-    <li>Fokus bahasan: penerapannya pada contoh dalam bab yang sama</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Pengertian pokok yang dikunci di subbab ini ialah efisiensi puncak dan praktis, dibaca persis dalam pakem kelompok Pembangkit Daya Termal dan Mesin Energi Terbarukan: efisiensi termal PLTU batubara umumnya 35-40%. Unsur istilah yang menyusunnya (efisiensi puncak; praktis) diurai lebih dulu, sebab kekeliruan pada pertanyaan terbuka seputar efisiensi puncak dan praktis umumnya berawal dari istilah yang tertukar. Setiap lambang diperkenalkan bersama nama besaran dan satuannya, lalu dipertahankan maknanya sampai bab berakhir.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Rumus tumpuan subbab ini adalah pakem kelompok berikut: feedwater heater regeneratif menaikkan efisiensi beberapa persen. Hubungan itu dipakai hanya setelah syarat pada data terpenuhi, bukan dihafal lepas dari konteks efisiensi puncak dan praktis.</p>
-  <ul>
-    <li>Catat besaran yang diketahui dan yang ditanyakan pada efisiensi puncak dan praktis, lengkap dengan satuan dan tandanya.</li>
-    <li>Tentukan kaidah dari pakem di atas yang syaratnya cocok dengan data; bila syaratnya tidak terpenuhi, kembali ke definisi pada label sebelumnya.</li>
-    <li>Ganti nilai ke dalam rumus selangkah demi selangkah — satu baris untuk satu operasi — supaya titik kekeliruan mudah dilacak.</li>
-    <li>Periksa hasil dengan taksiran kasar dan dengan memasukkannya kembali ke hubungan awal; hasil baru diterima bila kedua pemeriksaan itu lolos.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Contoh yang dikerjakan sampai tuntas memakai sebuah soal terstruktur tentang pertanyaan terbuka seputar efisiensi puncak dan praktis yang memuat efisiensi puncak: diketahui dan ditanyakan ditulis lebih dulu, pakem siklus Brayton untuk turbin gas; gabungan dengan Rankine diterapkan pada efisiensi puncak dan praktis baris demi baris disertai alasan tiap langkah, dan hasil akhirnya ditafsirkan kembali ke bunyi soal — tidak berhenti pada angka.</p>
-  <ul>
-    <li>Soal tiruan: kerjakan kembali contoh dengan data pada efisiensi puncak diganti; selesaikan sebelum membuka pembahasan.</li>
-    <li>Soal ubahan: tukar besaran yang ditanyakan pada efisiensi puncak dan praktis, lalu tunjukkan langkah mana yang berubah karenanya.</li>
-    <li>Soal penalaran: periksa pengerjaan teman yang disediakan di subbab ini, temukan baris pertamanya yang keliru, dan perbaiki dengan alasan tertulis.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Ruang lingkup subbab ini ialah pokok judulnya di dalam pertanyaan terbuka seputar efisiensi puncak dan praktis. Ruang subbab sebelumnya ("Pertanyaan terbuka terkait efisiensi puncak dan praktis") dan subbab berikutnya ("Perbandingan dengan pendekatan lain dalam efisiensi puncak dan praktis") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Pertanyaan terbuka terkait efisiensi puncak dan praktis" sebagai bekal masuk; tanpa bekal itu, efisiensi puncak dan praktis kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Perbandingan dengan pendekatan lain dalam efisiensi puncak dan praktis", yang memakai pokok ini sebagai langkah awal pengerjaannya. Pada peta cabang Konversi Energi dan Termofluida, pokok ini bertumpu pada pakem Rankine: pompa, boiler, turbin, kondensor dan menjadi prasyarat membaca pakem lain dalam bab yang sama.</p>
-
+  <h4>Tujuan</h4><p>Pembaca mampu menganalisis prinsip fisis dan parameter desain pada contoh perhitungan numerik siklus brayton ideal dengan data si serta menghubungkannya dengan kinerja sistem pembangkit gas dan siklus gabungan (GTCC).</p>
+  <h4>Poin bahasan</h4><p>Kajian teknis meliputi mekanisme kerja, parameter operasi utama, dan implikasi efisiensi pada topik contoh perhitungan numerik siklus brayton ideal dengan data si.</p>
+  <h4>Definisi &amp; notasi</h4><p>Contoh siklus ideal dihitung berurutan mulai dari tekanan dan temperatur masuk kompresor, rasio tekanan, lalu keadaan keluar kompresor melalui relasi isentropik. Temperatur keluar turbin ditentukan dengan relasi ekspansi isentropik pada rasio tekanan yang sama, setelah temperatur masuk turbin ditetapkan (Çengel, Boles, &amp; Kanoğlu, 2019).</p>
+  <h4>Rumus &amp; prosedur</h4><p>Dengan $c_p$ konstan, kerja kompresor dan turbin, panas masuk, kerja neto, serta efisiensi dapat dihitung per satuan massa dalam kJ/kg dan tanpa dimensi. Hasil ideal berfungsi sebagai pembanding analitis; pembangkit nyata memerlukan koreksi efisiensi isentropik, penurunan tekanan, dan sifat gas yang berubah terhadap temperatur (Çengel, Boles, & Kanoğlu, 2019; Nag, 2017).</p>
+  <h4>Contoh &amp; latihan</h4><p>Untuk $T_1=300$ K, $T_3=1400$ K, $r_p=8$, $k=1,4$, dan $c_p=1,004$ kJ/(kg·K), hitung $T_2$, $T_4$, kerja neto spesifik, dan efisiensi ideal. Jawaban: $T_2\approx543$ K; $T_4\approx773$ K; $w_{net}=c_p[(1400-773)-(543-300)]\approx385$ kJ/kg; $q_{in}\approx860$ kJ/kg; $\eta_{th}\approx44,7\%$.</p>
+  <h4>Batas Cakupan</h4><p>Fokus terbatas pada analisis contoh perhitungan numerik siklus brayton ideal dengan data si dalam lingkup termodinamika siklus brayton ideal dan rasio kerja balik tanpa menggantikan standar desain rinci pabrikan atau prosedur komisioning lapangan.</p>
+  <h4>Keterkaitan</h4><p>Melanjutkan pembahasan E. Rasio tekanan optimum untuk kerja neto maksimum pada batas TIT tetap sebagai fondasi analitis bagi subbab selanjutnya pada Bab 2: Termodinamika Siklus Brayton Ideal dan Rasio Kerja Balik.</p>
+  <h4>Kesalahan umum</h4><p>Mengabaikan pengaruh ketidakidealan, kondisi batas lingkungan, atau satuan SI secara konsisten saat mengevaluasi contoh perhitungan numerik siklus brayton ideal dengan data si, sehingga menimbulkan galat estimasi daya maupun efisiensi termal.</p>
   </details>
-
-  <details>
-  <summary><h3>G. Perbandingan dengan pendekatan lain dalam efisiensi puncak dan praktis</h3></summary>
-
-  <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan efisiensi puncak dan praktis secara tepat dalam rangkaian pertanyaan terbuka seputar efisiensi puncak dan praktis. Pada akhir subbab, pembaca sanggup membedakan efisiensi puncak dari praktis dan memilih pendekatan yang tepat untuk masing-masing di dalam pertanyaan terbuka seputar efisiensi puncak dan praktis.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok perbandingan dengan pendekatan lain dalam efisiensi puncak dalam pertanyaan terbuka seputar efisiensi puncak dan praktis</li>
-    <li>Pokok praktis pada subbab ini</li>
-    <li>Kerangka: faktor kapasitas menimbang keluaran nyata terhadap terpasang; dimensi hitung terkait: siklus Brayton untuk turbin gas; gabungan dengan Rankine</li>
-    <li>Fokus bahasan: butir yang diteruskan dari pokok ini ke subbab berikutnya</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Pengertian pokok yang dikunci di subbab ini ialah efisiensi puncak dan praktis, dibaca persis dalam pakem kelompok Pembangkit Daya Termal dan Mesin Energi Terbarukan: feedwater heater regeneratif menaikkan efisiensi beberapa persen. Pembaca dikenalkan pada kosakata pokoknya — efisiensi puncak; praktis — beserta notasi penulisannya sebelum masuk ke pengerjaan. Bila satu lambang muncul dalam dua konteks di pertanyaan terbuka seputar efisiensi puncak dan praktis, perbedaannya ditandai secara eksplisit agar tidak terbawa keliru ke subbab berikutnya.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Rumus tumpuan subbab ini adalah pakem kelompok berikut: efisiensi termal PLTU batubara umumnya 35-40%. Hubungan itu dipakai hanya setelah syarat pada data terpenuhi, bukan dihafal lepas dari konteks efisiensi puncak dan praktis.</p>
-  <ul>
-    <li>Catat besaran yang diketahui dan yang ditanyakan pada efisiensi puncak dan praktis, lengkap dengan satuan dan tandanya.</li>
-    <li>Tentukan kaidah dari pakem di atas yang syaratnya cocok dengan data; bila syaratnya tidak terpenuhi, kembali ke definisi pada label sebelumnya.</li>
-    <li>Ganti nilai ke dalam rumus selangkah demi selangkah — satu baris untuk satu operasi — supaya titik kekeliruan mudah dilacak.</li>
-    <li>Periksa hasil dengan taksiran kasar dan dengan memasukkannya kembali ke hubungan awal; hasil baru diterima bila kedua pemeriksaan itu lolos.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Contoh yang dikerjakan sampai tuntas memakai sebuah soal terstruktur tentang pertanyaan terbuka seputar efisiensi puncak dan praktis yang memuat efisiensi puncak: diketahui dan ditanyakan ditulis lebih dulu, pakem siklus Brayton untuk turbin gas; gabungan dengan Rankine diterapkan pada efisiensi puncak dan praktis baris demi baris disertai alasan tiap langkah, dan hasil akhirnya ditafsirkan kembali ke bunyi soal — tidak berhenti pada angka.</p>
-  <ul>
-    <li>Soal tiruan: kerjakan kembali contoh dengan data pada efisiensi puncak diganti; selesaikan sebelum membuka pembahasan.</li>
-    <li>Soal ubahan: tukar besaran yang ditanyakan pada efisiensi puncak dan praktis, lalu tunjukkan langkah mana yang berubah karenanya.</li>
-    <li>Soal penalaran: periksa pengerjaan teman yang disediakan di subbab ini, temukan baris pertamanya yang keliru, dan perbaiki dengan alasan tertulis.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Subbab ini hanya membahas pokok pada judulnya dalam pertanyaan terbuka seputar efisiensi puncak dan praktis. Ruang subbab sebelumnya ("Sejarah singkat pemahaman tentang efisiensi puncak dan praktis") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Sejarah singkat pemahaman tentang efisiensi puncak dan praktis" sebagai bekal masuk; tanpa bekal itu, efisiensi puncak dan praktis kehilangan titik berangkatnya. Sebagai subbab penutup bab, pokok ini merangkum bekal pertanyaan terbuka seputar efisiensi puncak dan praktis untuk dipakai pada bab berikutnya, "Contoh penerapan gagasan perbandingan Rankine versus Brayton versus GTCC". Pada peta cabang Konversi Energi dan Termofluida, pokok ini bertumpu pada pakem superheat dan reheat menaikkan suhu rata-rata penambahan kalor dan menjadi prasyarat membaca pakem lain dalam bab yang sama.</p>
-
-  </details>
-
 </details>
 
 <details>
-<summary><h2>Bab 3: Contoh penerapan gagasan perbandingan Rankine versus Brayton versus GTCC</h2></summary>
-
-<p><em>Konteks bab:</em> Bab ini berada dalam buku "Pembangkit Gas dan Siklus Gabungan: GTCC" (Bidang Teknik Mesin, cabang Konversi Energi dan Termofluida, kelompok Pembangkit Daya Termal dan Mesin Energi Terbarukan). Isi bab bergerak melalui mekanisme perbandingan Rankine versus Brayton versus GTCC langkah demi langkah; Salah tafsir yang lazim mengenai perbandingan Rankine versus Brayton versus GTCC; Pertanyaan terbuka terkait perbandingan Rankine versus Brayton versus GTCC; Sejarah singkat pemahaman tentang perbandingan Rankine versus Brayton versus GTCC. Uraian lengkapnya mengikuti Batas Cakupan buku yang tertulis pada awal berkas, dengan contoh penerapan gagasan perbandingan Rankine versus Brayton versus GTCC sebagai benang merah bahasannya.</p>
-
+<summary><h2>Bab 3: Ketidakidealan dan Analisis Siklus Brayton Aktual</h2></summary>
+<p><strong>Catatan:</strong> Bab ini mengembangkan analisis siklus Brayton dari model ideal menuju kondisi operasi turbin gas yang nyata. Pembahasan bergerak dari efisiensi komponen dan rugi tekanan ke perubahan sifat termodinamika gas, kebutuhan bahan bakar, serta pengaruh pendinginan sudu. Analisis eksergi digunakan untuk mengurutkan sumber ireversibilitas dan menilai peluang peningkatan kinerja. Materi ini relevan untuk evaluasi data operasi, perhitungan kinerja, dan identifikasi prioritas perbaikan pembangkit.</p>
   <details>
-  <summary><h3>A. Mekanisme perbandingan Rankine versus Brayton versus GTCC langkah demi langkah</h3></summary>
-
+  <summary><h3>A. Efisiensi isentropik kompresor dan turbin pada operasi riil</h3></summary>
+  <p><strong>Catatan:</strong> Buat diagram $T$–$s$ yang membandingkan lintasan kompresi dan ekspansi isentropik dengan lintasan aktual. Tandai keadaan 1, 2s, 2, 3, 4s, dan 4, serta tunjukkan arah perubahan entropi.</p>
   <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan perbandingan Rankine versus Brayton versus GTCC secara tepat dalam rangkaian contoh penerapan gagasan perbandingan Rankine versus Brayton versus GTCC. Pada akhir subbab, pembaca sanggup membedakan perbandingan Rankine versus Brayton versus GTCC dari pokok tetangga dalam bab yang sama dan memilih pendekatan yang tepat untuk masing-masing di dalam contoh penerapan gagasan perbandingan Rankine versus Brayton versus GTCC.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok mekanisme perbandingan Rankine versus Brayton versus GTCC langkah demi langkah dalam contoh penerapan gagasan perbandingan Rankine versus Brayton versus GTCC</li>
-    <li>Kerangka: siklus Brayton untuk turbin gas; gabungan dengan Rankine; kerangka kerja terkait: superheat dan reheat menaikkan suhu rata-rata penambahan kalor</li>
-    <li>Fokus bahasan: kesalahan tafsir yang paling sering muncul pada pokok ini</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Definisi kerja yang dipakai sejak subbab ini: perbandingan Rankine versus Brayton versus GTCC dipahami mengikuti pakem kelompok Pembangkit Daya Termal dan Mesin Energi Terbarukan — siklus Brayton untuk turbin gas; gabungan dengan Rankine. Pembaca dikenalkan pada kosakata pokoknya — perbandingan Rankine versus Brayton versus GTCC — beserta notasi penulisannya sebelum masuk ke pengerjaan. Bila satu lambang muncul dalam dua konteks di contoh penerapan gagasan perbandingan Rankine versus Brayton versus GTCC, perbedaannya ditandai secara eksplisit agar tidak terbawa keliru ke subbab berikutnya.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Prosedur pada perbandingan Rankine versus Brayton versus GTCC bertumpu pada pakem kelompok ini: Rankine: pompa, boiler, turbin, kondensor. Setiap pemakaiannya ditulis sebagai urutan langkah yang dapat diperiksa ulang oleh pembaca lain.</p>
-  <ul>
-    <li>Tulis ulang soal perbandingan Rankine versus Brayton versus GTCC dengan kalimat sendiri: apa datanya, apa yang dicari.</li>
-    <li>Periksa syarat berlakunya pakem pada data tersebut dan tuliskan alasan pemilihan kaidahnya di tepi pengerjaan.</li>
-    <li>Kerjakan substitusi tahap demi tahap tanpa melompat baris, jaga konsistensi satuan dan tanda pada setiap baris.</li>
-    <li>Tutup dengan uji balik: cocokkan hasil terhadap taksiran awal dan terhadap bunyi pertanyaan semula.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Satu contoh penuh membuka subbab ini: dari situasi contoh penerapan gagasan perbandingan Rankine versus Brayton versus GTCC diambil kasus yang memuat perbandingan Rankine versus Brayton versus GTCC, lalu perbandingan Rankine versus Brayton versus GTCC dikerjakan mengikuti pakem faktor kapasitas menimbang keluaran nyata terhadap terpasang sampai diperoleh hasil yang ditafsirkan maknanya dalam situasi tersebut.</p>
-  <ul>
-    <li>Latihan meniru: selesaikan kasus sejajar dengan mengganti data perbandingan Rankine versus Brayton versus GTCC dari contoh, tanpa mengubah urutan langkahnya.</li>
-    <li>Latihan mengubah: susun ulang kasusnya sehingga perbandingan Rankine versus Brayton versus GTCC harus dimulai dari besaran yang berbeda, dan jelaskan penyesuaian langkahnya.</li>
-    <li>Latihan menilai: bandingkan dua pengerjaan yang sama-sama sampai ke jawaban; tentukan mana yang alasannya sah dan tulis dasar penilaiannya.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Ruang lingkup subbab ini ialah pokok judulnya di dalam contoh penerapan gagasan perbandingan Rankine versus Brayton versus GTCC. Ruang subbab berikutnya ("Salah tafsir yang lazim mengenai perbandingan Rankine versus Brayton versus GTCC") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Sebagai subbab pembuka, perbandingan Rankine versus Brayton versus GTCC meletakkan bekal bagi seluruh rangkaian contoh penerapan gagasan perbandingan Rankine versus Brayton versus GTCC. Ke depan, hasilnya diteruskan ke "Salah tafsir yang lazim mengenai perbandingan Rankine versus Brayton versus GTCC", yang memakai pokok ini sebagai langkah awal pengerjaannya. Dalam susunan cabang Konversi Energi dan Termofluida, subbab ini menempati simpul yang menghubungkan contoh penerapan gagasan perbandingan Rankine versus Brayton versus GTCC dengan pakem efisiensi termal PLTU batubara umumnya 35-40%; menguasainya membuat pakem-pakem tetangga dalam bab ini terbaca sebagai satu kesatuan.</p>
-
-  <h4>Kesalahan umum</h4>
-  <p>Pada perbandingan Rankine versus Brayton versus GTCC, kekeliruan khas pembaca adalah tertukar antara perbandingan Rankine versus Brayton versus GTCC dan pokok tetangga dalam bab yang sama, serta lalai menuliskan satuan atau tanda pada hasil antara. Karena itu subbab ini meletakkan dua pengerjaan berdampingan — yang keliru dan yang benar — dan meminta pembaca menemukan baris pertama yang menyimpang sebelum membaca perbaikannya.</p>
-
+  <h4>Tujuan</h4><p>Pembaca mampu menganalisis prinsip fisis dan parameter desain pada efisiensi isentropik kompresor dan turbin pada operasi riil serta menghubungkannya dengan kinerja sistem pembangkit gas dan siklus gabungan (GTCC).</p>
+  <h4>Poin bahasan</h4><p>Sebaliknya, efisiensi turbin yang lebih rendah mengurangi kerja ekspansi yang tersedia, sebagaimana dibahas dalam analisis siklus pembangkit oleh Çengel, Boles, dan Kanoğlu (2019) serta Nag (2017).</p>
+  <h4>Definisi &amp; notasi</h4><p>Efisiensi isentropik membandingkan perubahan entalpi aktual dengan perubahan entalpi ideal pada tekanan keluar yang sama; untuk kompresor, $\eta_c=(h_{2s}-h_1)/(h_2-h_1)$, sedangkan untuk turbin, $\eta_t=(h_3-h_4)/(h_3-h_{4s})$. Nilai efisiensi di bawah satu mencerminkan gesekan, separasi aliran, kebocoran, dan ketidakseragaman kecepatan di dalam komponen (Çengel, Boles, &amp; Kanoğlu, 2019).</p>
+  <h4>Rumus &amp; prosedur</h4><p>Dengan pendekatan gas ideal berkalor jenis konstan, temperatur ideal diperoleh dari $T_{2s}/T_1=r_p^{(k-1)/k}$, lalu temperatur aktual ditentukan menggunakan efisiensi komponen. Kenaikan temperatur aktual kompresor memperbesar kerja kompresor dan dapat menurunkan kerja bersih serta $\eta_{th}$.</p>
+  <h4>Contoh &amp; latihan</h4><p>Udara masuk kompresor pada 288 K dan dikompresi dengan $r_p=10$, $k=1{,}4$, serta $\eta_c=0{,}86$. Dengan $T_{2s}=288(10)^{0{,}2857}=557$ K, hitung temperatur keluar aktual; jawaban sekitar 601 K.</p>
+  <h4>Batas Cakupan</h4><p>Fokus terbatas pada analisis efisiensi isentropik kompresor dan turbin pada operasi riil dalam lingkup ketidakidealan dan analisis siklus brayton aktual tanpa menggantikan standar desain rinci pabrikan atau prosedur komisioning lapangan.</p>
+  <h4>Keterkaitan</h4><p>Menjadi landasan konseptual awal pada Bab 3: Ketidakidealan dan Analisis Siklus Brayton Aktual sebelum pendalaman teknis subbab-subbab berikutnya.</p>
+  <h4>Kesalahan umum</h4><p>Mengabaikan pengaruh ketidakidealan, kondisi batas lingkungan, atau satuan SI secara konsisten saat mengevaluasi efisiensi isentropik kompresor dan turbin pada operasi riil, sehingga menimbulkan galat estimasi daya maupun efisiensi termal.</p>
   </details>
-
   <details>
-  <summary><h3>B. Salah tafsir yang lazim mengenai perbandingan Rankine versus Brayton versus GTCC</h3></summary>
-
+  <summary><h3>B. Pengaruh rugi tekanan pada saluran masuk, ruang bakar, dan gas buang</h3></summary>
+  <p><strong>Catatan:</strong> Buat skema kompresor–ruang bakar–turbin–saluran buang dengan tekanan di setiap antarmuka dan panah penurunan tekanan. Sertakan grafik batang kecil yang membandingkan rasio ekspansi ideal dan aktual.</p>
   <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan perbandingan Rankine versus Brayton versus GTCC secara tepat dalam rangkaian contoh penerapan gagasan perbandingan Rankine versus Brayton versus GTCC. Tujuan ini terukur dari langkah tertulis yang lengkap pada soal setara mengenai perbandingan Rankine versus Brayton versus GTCC — bukan dari jawaban akhir yang ditebak tanpa alasan.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok salah tafsir yang lazim mengenai perbandingan Rankine versus Brayton versus GTCC dalam contoh penerapan gagasan perbandingan Rankine versus Brayton versus GTCC</li>
-    <li>Kerangka: siklus Brayton untuk turbin gas; gabungan dengan Rankine; kerangka kerja terkait: PLTA mengubah head dan debit menjadi daya rho g Q H</li>
-    <li>Fokus bahasan: penerapannya pada contoh dalam bab yang sama</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Subbab ini membuka dengan menegaskan arti perbandingan Rankine versus Brayton versus GTCC sebagaimana dirumuskan pakem kelompok Pembangkit Daya Termal dan Mesin Energi Terbarukan: siklus Brayton untuk turbin gas; gabungan dengan Rankine. Unsur istilah yang menyusunnya (perbandingan Rankine versus Brayton versus GTCC) diurai lebih dulu, sebab kekeliruan pada contoh penerapan gagasan perbandingan Rankine versus Brayton versus GTCC umumnya berawal dari istilah yang tertukar. Setiap lambang diperkenalkan bersama nama besaran dan satuannya, lalu dipertahankan maknanya sampai bab berakhir.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Kaidah hitung yang mengatur perbandingan Rankine versus Brayton versus GTCC diringkas oleh pakem kelompok berikut: Rankine: pompa, boiler, turbin, kondensor. Subbab ini menurunkan kaidah itu dari definisi, lalu memakainya dalam prosedur baku berikut.</p>
-  <ul>
-    <li>Berangkat dari definisi perbandingan Rankine versus Brayton versus GTCC pada label sebelumnya, tuliskan hubungan yang menghubungkan besaran diketahui dengan yang ditanyakan.</li>
-    <li>Susun data ke bentuk yang diminta kaidah (samakan satuan, rapikan tanda, kelompokkan suku sejenis bila ada).</li>
-    <li>Jalankan prosedur baris demi baris; di setiap pergantian baris, sebutkan kaidah yang dipakai agar pengerjaan dapat diaudit.</li>
-    <li>Nilai hasil dengan dua cara: taksiran kewajaran dan pengerjaan balik dari jawaban menuju data awal.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Contoh terpandu pada subbab ini menuntaskan satu kasus perbandingan Rankine versus Brayton versus GTCC dari awal sampai akhir: rumusan soal, penerapan pakem faktor kapasitas menimbang keluaran nyata terhadap terpasang pada perbandingan Rankine versus Brayton versus GTCC, sampai penafsiran hasil — setiap baris hitungan diberi keterangan kaidah yang sedang dipakai.</p>
-  <ul>
-    <li>Kerjakan soal dengan pola contoh tetapi data perbandingan Rankine versus Brayton versus GTCC yang baru; kunci hanya memuat hasil akhir, jadi langkah harus ditulis lengkap.</li>
-    <li>Buat satu soal setara tentang perbandingan Rankine versus Brayton versus GTCC dari konteks bab ini, tukarkan dengan pembaca lain, dan nilai pengerjaannya memakai daftar periksa subbab ini.</li>
-    <li>Tutup subbab dengan satu soal campuran yang memadukan subbab ini dengan subbab sebelumnya dalam bab yang sama.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Di sini contoh penerapan gagasan perbandingan Rankine versus Brayton versus GTCC dibatasi pada pokok judul subbab ini saja. Ruang subbab sebelumnya ("Mekanisme perbandingan Rankine versus Brayton versus GTCC langkah demi langkah") dan subbab berikutnya ("Pertanyaan terbuka terkait perbandingan Rankine versus Brayton versus GTCC") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Mekanisme perbandingan Rankine versus Brayton versus GTCC langkah demi langkah" sebagai bekal masuk; tanpa bekal itu, perbandingan Rankine versus Brayton versus GTCC kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Pertanyaan terbuka terkait perbandingan Rankine versus Brayton versus GTCC", yang memakai pokok ini sebagai langkah awal pengerjaannya. Kedudukan subbab ini pada cabang Konversi Energi dan Termofluida ditopang oleh pakem efisiensi termal PLTU batubara umumnya 35-40%; dari simpul itulah jalur belajar diteruskan ke pokok lain yang memakai hasil perbandingan Rankine versus Brayton versus GTCC sebagai bahan mentahnya.</p>
-
-  <h4>Kesalahan umum</h4>
-  <p>Notasi pada perbandingan Rankine versus Brayton versus GTCC rawan disalahbaca ketika lambang yang sama dipakai untuk dua makna berbeda saat konteksnya bergeser di dalam contoh penerapan gagasan perbandingan Rankine versus Brayton versus GTCC. Subbab ini menegaskan kembali arti tiap lambang saat pertama muncul, menekankan pakem Rankine: pompa, boiler, turbin, kondensor, dan menutup dengan daftar kekeliruan tulis yang wajib dihindari pembaca.</p>
-
+  <h4>Tujuan</h4><p>Pembaca mampu menganalisis prinsip fisis dan parameter desain pada pengaruh rugi tekanan pada saluran masuk, ruang bakar, dan gas buang serta menghubungkannya dengan kinerja sistem pembangkit gas dan siklus gabungan (GTCC).</p>
+  <h4>Poin bahasan</h4><p>Dampak rugi tekanan terhadap kerja bersih dan konsumsi bahan bakar perlu dinilai bersama efisiensi komponen (Nag, 2017; Çengel, Boles, dan Kanoğlu, 2019).</p>
+  <h4>Definisi &amp; notasi</h4><p>Rugi tekanan menyebabkan tekanan aktual di sisi masuk turbin lebih rendah daripada tekanan keluar kompresor, sehingga rasio ekspansi turbin dan kerja spesifiknya berkurang. Penurunan tekanan juga dapat mengubah kondisi operasi kompresor dan mempersempit margin terhadap surge, terutama ketika sistem masuk tersumbat atau kondisi lingkungan berubah (Çengel, Boles, &amp; Kanoğlu, 2019).</p>
+  <h4>Rumus &amp; prosedur</h4><p>Ruang bakar mengalami rugi tekanan akibat hambatan aliran, pencampuran, dan stabilisasi api; saluran buang serta penukar kalor juga menambah tahanan aliran. Neraca siklus perlu memakai tekanan pada setiap keadaan, bukan mengasumsikan tekanan konstan sepanjang proses penambahan dan pembuangan kalor.</p>
+  <h4>Contoh &amp; latihan</h4><p>Tekanan keluar kompresor 10,0 bar, rugi ruang bakar 0,35 bar, dan tekanan gas buang sebelum turbin 1,10 bar. Hitung rasio ekspansi turbin aktual; $r_{t}=9{,}65/1{,}10\approx8{,}77$.</p>
+  <h4>Batas Cakupan</h4><p>Fokus terbatas pada analisis pengaruh rugi tekanan pada saluran masuk, ruang bakar, dan gas buang dalam lingkup ketidakidealan dan analisis siklus brayton aktual tanpa menggantikan standar desain rinci pabrikan atau prosedur komisioning lapangan.</p>
+  <h4>Keterkaitan</h4><p>Melanjutkan pembahasan A. Efisiensi isentropik kompresor dan turbin pada operasi riil sebagai fondasi analitis bagi subbab selanjutnya pada Bab 3: Ketidakidealan dan Analisis Siklus Brayton Aktual.</p>
+  <h4>Kesalahan umum</h4><p>Mengabaikan pengaruh ketidakidealan, kondisi batas lingkungan, atau satuan SI secara konsisten saat mengevaluasi pengaruh rugi tekanan pada saluran masuk, ruang bakar, dan gas buang, sehingga menimbulkan galat estimasi daya maupun efisiensi termal.</p>
   </details>
-
   <details>
-  <summary><h3>C. Pertanyaan terbuka terkait perbandingan Rankine versus Brayton versus GTCC</h3></summary>
-
+  <summary><h3>C. Variasi panas jenis udara dan gas pembakaran terhadap temperatur tinggi</h3></summary>
+  <p><strong>Catatan:</strong> Sajikan grafik $c_p$ terhadap temperatur untuk udara dan gas pembakaran secara skematis, dengan keterangan bahwa kurva bersifat ilustratif. Tambahkan tabel ringkas perbandingan hasil $\Delta h$ memakai $c_p$ konstan dan $c_p$ rata-rata.</p>
   <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan perbandingan Rankine versus Brayton versus GTCC secara tepat dalam rangkaian contoh penerapan gagasan perbandingan Rankine versus Brayton versus GTCC. Keberhasilan subbab ini tampak ketika pembaca mengerjakan ulang pokok perbandingan Rankine versus Brayton versus GTCC tanpa membuka contoh dan mampu menyebutkan syarat yang membuat pengerjaannya sah.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok pertanyaan terbuka terkait perbandingan Rankine versus Brayton versus GTCC dalam contoh penerapan gagasan perbandingan Rankine versus Brayton versus GTCC</li>
-    <li>Kerangka: PLTA mengubah head dan debit menjadi daya rho g Q H; dimensi hitung terkait: feedwater heater regeneratif menaikkan efisiensi beberapa persen</li>
-    <li>Fokus bahasan: butir yang diteruskan dari pokok ini ke subbab berikutnya</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Definisi kerja yang dipakai sejak subbab ini: perbandingan Rankine versus Brayton versus GTCC dipahami mengikuti pakem kelompok Pembangkit Daya Termal dan Mesin Energi Terbarukan — siklus Brayton untuk turbin gas; gabungan dengan Rankine. Unsur istilah yang menyusunnya (perbandingan Rankine versus Brayton versus GTCC) diurai lebih dulu, sebab kekeliruan pada contoh penerapan gagasan perbandingan Rankine versus Brayton versus GTCC umumnya berawal dari istilah yang tertukar. Setiap lambang diperkenalkan bersama nama besaran dan satuannya, lalu dipertahankan maknanya sampai bab berakhir.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Prosedur pada perbandingan Rankine versus Brayton versus GTCC bertumpu pada pakem kelompok ini: Rankine: pompa, boiler, turbin, kondensor. Setiap pemakaiannya ditulis sebagai urutan langkah yang dapat diperiksa ulang oleh pembaca lain.</p>
-  <ul>
-    <li>Tulis ulang soal perbandingan Rankine versus Brayton versus GTCC dengan kalimat sendiri: apa datanya, apa yang dicari.</li>
-    <li>Periksa syarat berlakunya pakem pada data tersebut dan tuliskan alasan pemilihan kaidahnya di tepi pengerjaan.</li>
-    <li>Kerjakan substitusi tahap demi tahap tanpa melompat baris, jaga konsistensi satuan dan tanda pada setiap baris.</li>
-    <li>Tutup dengan uji balik: cocokkan hasil terhadap taksiran awal dan terhadap bunyi pertanyaan semula.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Satu contoh penuh membuka subbab ini: dari situasi contoh penerapan gagasan perbandingan Rankine versus Brayton versus GTCC diambil kasus yang memuat perbandingan Rankine versus Brayton versus GTCC, lalu perbandingan Rankine versus Brayton versus GTCC dikerjakan mengikuti pakem faktor kapasitas menimbang keluaran nyata terhadap terpasang sampai diperoleh hasil yang ditafsirkan maknanya dalam situasi tersebut.</p>
-  <ul>
-    <li>Latihan meniru: selesaikan kasus sejajar dengan mengganti data perbandingan Rankine versus Brayton versus GTCC dari contoh, tanpa mengubah urutan langkahnya.</li>
-    <li>Latihan mengubah: susun ulang kasusnya sehingga perbandingan Rankine versus Brayton versus GTCC harus dimulai dari besaran yang berbeda, dan jelaskan penyesuaian langkahnya.</li>
-    <li>Latihan menilai: bandingkan dua pengerjaan yang sama-sama sampai ke jawaban; tentukan mana yang alasannya sah dan tulis dasar penilaiannya.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Ruang lingkup subbab ini ialah pokok judulnya di dalam contoh penerapan gagasan perbandingan Rankine versus Brayton versus GTCC. Ruang subbab sebelumnya ("Salah tafsir yang lazim mengenai perbandingan Rankine versus Brayton versus GTCC") dan subbab berikutnya ("Sejarah singkat pemahaman tentang perbandingan Rankine versus Brayton versus GTCC") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Salah tafsir yang lazim mengenai perbandingan Rankine versus Brayton versus GTCC" sebagai bekal masuk; tanpa bekal itu, perbandingan Rankine versus Brayton versus GTCC kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Sejarah singkat pemahaman tentang perbandingan Rankine versus Brayton versus GTCC", yang memakai pokok ini sebagai langkah awal pengerjaannya. Dalam susunan cabang Konversi Energi dan Termofluida, subbab ini menempati simpul yang menghubungkan contoh penerapan gagasan perbandingan Rankine versus Brayton versus GTCC dengan pakem efisiensi termal PLTU batubara umumnya 35-40%; menguasainya membuat pakem-pakem tetangga dalam bab ini terbaca sebagai satu kesatuan.</p>
-
+  <h4>Tujuan</h4><p>Pembaca mampu menganalisis prinsip fisis dan parameter desain pada variasi panas jenis udara dan gas pembakaran terhadap temperatur tinggi serta menghubungkannya dengan kinerja sistem pembangkit gas dan siklus gabungan (GTCC).</p>
+  <h4>Poin bahasan</h4><p>Perhitungan sifat yang lebih realistis penting saat menentukan kerja turbin, kebutuhan kalor ruang bakar, dan temperatur buang (Çengel, Boles, dan Kanoğlu, 2019; Nag, 2017).</p>
+  <h4>Definisi &amp; notasi</h4><p>Pada temperatur tinggi, panas jenis gas berubah terhadap temperatur sehingga asumsi $c_p$ konstan dapat menghasilkan perkiraan perubahan entalpi yang menyimpang. Perhitungan yang lebih akurat memakai $\Delta h=\int_{T_1}^{T_2}c_p(T)\,dT$ dan hubungan entropi yang konsisten dengan sifat termal tersebut (Çengel, Boles, &amp; Kanoğlu, 2019).</p>
+  <h4>Rumus &amp; prosedur</h4><p>Gas hasil pembakaran juga berbeda komposisinya dari udara, sehingga nilai $c_p$ dan konstanta gasnya tidak selalu sama. Penggunaan nilai rata-rata $c_p$ dapat menjadi pendekatan praktis apabila rentang temperatur dan komposisi dinyatakan dengan jelas.</p>
+  <h4>Contoh &amp; latihan</h4><p>Untuk udara yang dipanaskan dari 300 K ke 1400 K, gunakan $c_{p,avg}=1{,}15$ kJ/(kg·K). Hitung kenaikan entalpinya; $\Delta h=1{,}15(1400-300)=1265$ kJ/kg.</p>
+  <h4>Batas Cakupan</h4><p>Fokus terbatas pada analisis variasi panas jenis udara dan gas pembakaran terhadap temperatur tinggi dalam lingkup ketidakidealan dan analisis siklus brayton aktual tanpa menggantikan standar desain rinci pabrikan atau prosedur komisioning lapangan.</p>
+  <h4>Keterkaitan</h4><p>Melanjutkan pembahasan B. Pengaruh rugi tekanan pada saluran masuk, ruang bakar, dan gas buang sebagai fondasi analitis bagi subbab selanjutnya pada Bab 3: Ketidakidealan dan Analisis Siklus Brayton Aktual.</p>
+  <h4>Kesalahan umum</h4><p>Mengabaikan pengaruh ketidakidealan, kondisi batas lingkungan, atau satuan SI secara konsisten saat mengevaluasi variasi panas jenis udara dan gas pembakaran terhadap temperatur tinggi, sehingga menimbulkan galat estimasi daya maupun efisiensi termal.</p>
   </details>
-
   <details>
-  <summary><h3>D. Sejarah singkat pemahaman tentang perbandingan Rankine versus Brayton versus GTCC</h3></summary>
-
+  <summary><h3>D. Pengaruh rasio massa bahan bakar-udara dan kebocoran pendinginan sudu</h3></summary>
+  <p><strong>Catatan:</strong> Buat potongan skematis ruang bakar dan turbin yang menunjukkan aliran udara utama, bahan bakar, udara pendingin sudu, dan titik pencampuran. Tambahkan diagram batang laju massa relatif untuk memperjelas neraca massa.</p>
   <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan perbandingan Rankine versus Brayton versus GTCC secara tepat dalam rangkaian contoh penerapan gagasan perbandingan Rankine versus Brayton versus GTCC. Keberhasilan subbab ini tampak ketika pembaca mengerjakan ulang pokok perbandingan Rankine versus Brayton versus GTCC tanpa membuka contoh dan mampu menyebutkan syarat yang membuat pengerjaannya sah.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok sejarah singkat pemahaman tentang perbandingan Rankine versus Brayton versus GTCC dalam contoh penerapan gagasan perbandingan Rankine versus Brayton versus GTCC</li>
-    <li>Kerangka: feedwater heater regeneratif menaikkan efisiensi beberapa persen; kerangka kerja terkait: efisiensi termal PLTU batubara umumnya 35-40%</li>
-    <li>Fokus bahasan: cara memeriksa kebenaran hasil pada pokok ini</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Definisi kerja yang dipakai sejak subbab ini: perbandingan Rankine versus Brayton versus GTCC dipahami mengikuti pakem kelompok Pembangkit Daya Termal dan Mesin Energi Terbarukan — siklus Brayton untuk turbin gas; gabungan dengan Rankine. Unsur istilah yang menyusunnya (perbandingan Rankine versus Brayton versus GTCC) diurai lebih dulu, sebab kekeliruan pada contoh penerapan gagasan perbandingan Rankine versus Brayton versus GTCC umumnya berawal dari istilah yang tertukar. Setiap lambang diperkenalkan bersama nama besaran dan satuannya, lalu dipertahankan maknanya sampai bab berakhir.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Prosedur pada perbandingan Rankine versus Brayton versus GTCC bertumpu pada pakem kelompok ini: Rankine: pompa, boiler, turbin, kondensor. Setiap pemakaiannya ditulis sebagai urutan langkah yang dapat diperiksa ulang oleh pembaca lain.</p>
-  <ul>
-    <li>Tulis ulang soal perbandingan Rankine versus Brayton versus GTCC dengan kalimat sendiri: apa datanya, apa yang dicari.</li>
-    <li>Periksa syarat berlakunya pakem pada data tersebut dan tuliskan alasan pemilihan kaidahnya di tepi pengerjaan.</li>
-    <li>Kerjakan substitusi tahap demi tahap tanpa melompat baris, jaga konsistensi satuan dan tanda pada setiap baris.</li>
-    <li>Tutup dengan uji balik: cocokkan hasil terhadap taksiran awal dan terhadap bunyi pertanyaan semula.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Satu contoh penuh membuka subbab ini: dari situasi contoh penerapan gagasan perbandingan Rankine versus Brayton versus GTCC diambil kasus yang memuat perbandingan Rankine versus Brayton versus GTCC, lalu perbandingan Rankine versus Brayton versus GTCC dikerjakan mengikuti pakem efisiensi termal PLTU batubara umumnya 35-40% sampai diperoleh hasil yang ditafsirkan maknanya dalam situasi tersebut.</p>
-  <ul>
-    <li>Latihan meniru: selesaikan kasus sejajar dengan mengganti data perbandingan Rankine versus Brayton versus GTCC dari contoh, tanpa mengubah urutan langkahnya.</li>
-    <li>Latihan mengubah: susun ulang kasusnya sehingga perbandingan Rankine versus Brayton versus GTCC harus dimulai dari besaran yang berbeda, dan jelaskan penyesuaian langkahnya.</li>
-    <li>Latihan menilai: bandingkan dua pengerjaan yang sama-sama sampai ke jawaban; tentukan mana yang alasannya sah dan tulis dasar penilaiannya.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Di sini contoh penerapan gagasan perbandingan Rankine versus Brayton versus GTCC dibatasi pada pokok judul subbab ini saja. Ruang subbab sebelumnya ("Pertanyaan terbuka terkait perbandingan Rankine versus Brayton versus GTCC") dan subbab berikutnya ("Teknik pengukuran yang terkait dengan perbandingan Rankine versus Brayton versus GTCC") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Pertanyaan terbuka terkait perbandingan Rankine versus Brayton versus GTCC" sebagai bekal masuk; tanpa bekal itu, perbandingan Rankine versus Brayton versus GTCC kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Teknik pengukuran yang terkait dengan perbandingan Rankine versus Brayton versus GTCC", yang memakai pokok ini sebagai langkah awal pengerjaannya. Dalam susunan cabang Konversi Energi dan Termofluida, subbab ini menempati simpul yang menghubungkan contoh penerapan gagasan perbandingan Rankine versus Brayton versus GTCC dengan pakem faktor kapasitas menimbang keluaran nyata terhadap terpasang; menguasainya membuat pakem-pakem tetangga dalam bab ini terbaca sebagai satu kesatuan.</p>
-
+  <h4>Tujuan</h4><p>Pembaca mampu menganalisis prinsip fisis dan parameter desain pada pengaruh rasio massa bahan bakar-udara dan kebocoran pendinginan sudu serta menghubungkannya dengan kinerja sistem pembangkit gas dan siklus gabungan (GTCC).</p>
+  <h4>Poin bahasan</h4><p>Karena itu, evaluasi kinerja harus membedakan laju udara utama, udara pendingin, dan laju gas yang mengembang (Nag, 2017; Heywood, 2018, untuk konteks pembakaran).</p>
+  <h4>Definisi &amp; notasi</h4><p>Rasio bahan bakar-udara $f=\dot m_f/\dot m_a$ ditentukan oleh kenaikan entalpi aliran di ruang bakar, nilai kalor bawah bahan bakar, serta efisiensi pembakaran. Dalam pendekatan sederhana, neraca energi ruang bakar dapat ditulis $h_2+f\eta_b LHV=(1+f)h_3$, dengan mengabaikan kehilangan panas ke lingkungan (Çengel, Boles, &amp; Kanoğlu, 2019).</p>
+  <h4>Rumus &amp; prosedur</h4><p>Sebagian udara kompresor dialirkan untuk mendinginkan sudu turbin; aliran ini mengurangi massa udara yang tersedia untuk pembakaran dan bercampur kembali dengan gas panas di bagian turbin. Distribusi udara pendingin dan lokasi pencampuran memengaruhi temperatur lokal, kerja turbin, serta umur sudu.</p>
+  <h4>Contoh &amp; latihan</h4><p>Gunakan $T_2=700$ K, $T_3=1400$ K, $c_p=1{,}05$ kJ/(kg·K), $LHV=50{,}000$ kJ/kg, dan $\eta_b=0{,}99$. Dari neraca energi tersebut, hitung $f$; hasilnya $f=1{,}05(700)/(0{,}99(50{,}000)-1{,}05(1400))\approx0{,}0153$ kg bahan bakar/kg udara.</p>
+  <h4>Batas Cakupan</h4><p>Fokus terbatas pada analisis pengaruh rasio massa bahan bakar-udara dan kebocoran pendinginan sudu dalam lingkup ketidakidealan dan analisis siklus brayton aktual tanpa menggantikan standar desain rinci pabrikan atau prosedur komisioning lapangan.</p>
+  <h4>Keterkaitan</h4><p>Melanjutkan pembahasan C. Variasi panas jenis udara dan gas pembakaran terhadap temperatur tinggi sebagai fondasi analitis bagi subbab selanjutnya pada Bab 3: Ketidakidealan dan Analisis Siklus Brayton Aktual.</p>
+  <h4>Kesalahan umum</h4><p>Mengabaikan pengaruh ketidakidealan, kondisi batas lingkungan, atau satuan SI secara konsisten saat mengevaluasi pengaruh rasio massa bahan bakar-udara dan kebocoran pendinginan sudu, sehingga menimbulkan galat estimasi daya maupun efisiensi termal.</p>
   </details>
-
   <details>
-  <summary><h3>E. Teknik pengukuran yang terkait dengan perbandingan Rankine versus Brayton versus GTCC</h3></summary>
-
+  <summary><h3>E. Analisis eksergi untuk mengidentifikasi sumber ireversibilitas terbesar</h3></summary>
+  <p><strong>Catatan:</strong> Buat diagram aliran eksergi dengan kotak komponen utama dan panah kehancuran eksergi pada tiap komponen. Sediakan tabel untuk memasukkan nilai $\dot E_D$ dan persentasenya terhadap total.</p>
   <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan perbandingan Rankine versus Brayton versus GTCC secara tepat dalam rangkaian contoh penerapan gagasan perbandingan Rankine versus Brayton versus GTCC. Pada akhir subbab, pembaca sanggup membedakan perbandingan Rankine versus Brayton versus GTCC dari pokok tetangga dalam bab yang sama dan memilih pendekatan yang tepat untuk masing-masing di dalam contoh penerapan gagasan perbandingan Rankine versus Brayton versus GTCC.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok teknik pengukuran yang terkait dengan perbandingan Rankine versus Brayton versus GTCC dalam contoh penerapan gagasan perbandingan Rankine versus Brayton versus GTCC</li>
-    <li>Kerangka: superheat dan reheat menaikkan suhu rata-rata penambahan kalor; dimensi hitung terkait: faktor kapasitas menimbang keluaran nyata terhadap terpasang</li>
-    <li>Fokus bahasan: kesalahan tafsir yang paling sering muncul pada pokok ini</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Definisi kerja yang dipakai sejak subbab ini: perbandingan Rankine versus Brayton versus GTCC dipahami mengikuti pakem kelompok Pembangkit Daya Termal dan Mesin Energi Terbarukan — siklus Brayton untuk turbin gas; gabungan dengan Rankine. Pembaca dikenalkan pada kosakata pokoknya — perbandingan Rankine versus Brayton versus GTCC — beserta notasi penulisannya sebelum masuk ke pengerjaan. Bila satu lambang muncul dalam dua konteks di contoh penerapan gagasan perbandingan Rankine versus Brayton versus GTCC, perbedaannya ditandai secara eksplisit agar tidak terbawa keliru ke subbab berikutnya.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Prosedur pada perbandingan Rankine versus Brayton versus GTCC bertumpu pada pakem kelompok ini: Rankine: pompa, boiler, turbin, kondensor. Setiap pemakaiannya ditulis sebagai urutan langkah yang dapat diperiksa ulang oleh pembaca lain.</p>
-  <ul>
-    <li>Tulis ulang soal perbandingan Rankine versus Brayton versus GTCC dengan kalimat sendiri: apa datanya, apa yang dicari.</li>
-    <li>Periksa syarat berlakunya pakem pada data tersebut dan tuliskan alasan pemilihan kaidahnya di tepi pengerjaan.</li>
-    <li>Kerjakan substitusi tahap demi tahap tanpa melompat baris, jaga konsistensi satuan dan tanda pada setiap baris.</li>
-    <li>Tutup dengan uji balik: cocokkan hasil terhadap taksiran awal dan terhadap bunyi pertanyaan semula.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Satu contoh penuh membuka subbab ini: dari situasi contoh penerapan gagasan perbandingan Rankine versus Brayton versus GTCC diambil kasus yang memuat perbandingan Rankine versus Brayton versus GTCC, lalu perbandingan Rankine versus Brayton versus GTCC dikerjakan mengikuti pakem superheat dan reheat menaikkan suhu rata-rata penambahan kalor sampai diperoleh hasil yang ditafsirkan maknanya dalam situasi tersebut.</p>
-  <ul>
-    <li>Latihan meniru: selesaikan kasus sejajar dengan mengganti data perbandingan Rankine versus Brayton versus GTCC dari contoh, tanpa mengubah urutan langkahnya.</li>
-    <li>Latihan mengubah: susun ulang kasusnya sehingga perbandingan Rankine versus Brayton versus GTCC harus dimulai dari besaran yang berbeda, dan jelaskan penyesuaian langkahnya.</li>
-    <li>Latihan menilai: bandingkan dua pengerjaan yang sama-sama sampai ke jawaban; tentukan mana yang alasannya sah dan tulis dasar penilaiannya.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Di sini contoh penerapan gagasan perbandingan Rankine versus Brayton versus GTCC dibatasi pada pokok judul subbab ini saja. Ruang subbab sebelumnya ("Sejarah singkat pemahaman tentang perbandingan Rankine versus Brayton versus GTCC") dan subbab berikutnya ("Sintesis sementara mengenai perbandingan Rankine versus Brayton versus GTCC") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Sejarah singkat pemahaman tentang perbandingan Rankine versus Brayton versus GTCC" sebagai bekal masuk; tanpa bekal itu, perbandingan Rankine versus Brayton versus GTCC kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Sintesis sementara mengenai perbandingan Rankine versus Brayton versus GTCC", yang memakai pokok ini sebagai langkah awal pengerjaannya. Dalam susunan cabang Konversi Energi dan Termofluida, subbab ini menempati simpul yang menghubungkan contoh penerapan gagasan perbandingan Rankine versus Brayton versus GTCC dengan pakem feedwater heater regeneratif menaikkan efisiensi beberapa persen; menguasainya membuat pakem-pakem tetangga dalam bab ini terbaca sebagai satu kesatuan.</p>
-
-  <h4>Kesalahan umum</h4>
-  <p>Pada perbandingan Rankine versus Brayton versus GTCC, kekeliruan khas pembaca adalah tertukar antara perbandingan Rankine versus Brayton versus GTCC dan pokok tetangga dalam bab yang sama, serta lalai menuliskan satuan atau tanda pada hasil antara. Karena itu subbab ini meletakkan dua pengerjaan berdampingan — yang keliru dan yang benar — dan meminta pembaca menemukan baris pertama yang menyimpang sebelum membaca perbaikannya.</p>
-
+  <h4>Tujuan</h4><p>Pembaca mampu menganalisis prinsip fisis dan parameter desain pada analisis eksergi untuk mengidentifikasi sumber ireversibilitas terbesar serta menghubungkannya dengan kinerja sistem pembangkit gas dan siklus gabungan (GTCC).</p>
+  <h4>Poin bahasan</h4><p>Hasil ini membantu memprioritaskan peningkatan desain maupun operasi dibandingkan hanya membandingkan efisiensi termal total (Çengel, Boles, dan Kanoğlu, 2019; Nag, 2017).</p>
+  <h4>Definisi &amp; notasi</h4><p>Analisis eksergi menilai kemampuan aliran menghasilkan kerja relatif terhadap lingkungan acuan yang ditentukan oleh temperatur dan tekanan lingkungan. Kehancuran eksergi akibat ireversibilitas diberikan oleh hubungan Gouy–Stodola, $\dot E_D=T_0\dot S_{gen}$, dengan $T_0$ dalam K dan laju pembangkitan entropi dalam kW/K (Çengel, Boles, &amp; Kanoğlu, 2019).</p>
+  <h4>Rumus &amp; prosedur</h4><p>Neraca eksergi dapat diterapkan terpisah pada kompresor, ruang bakar, turbin, dan penukar kalor untuk menunjukkan lokasi kehilangan potensi kerja terbesar. Ruang bakar sering memiliki kehancuran eksergi besar karena pembakaran dan perpindahan kalor dengan beda temperatur terbatas, tetapi urutan aktual harus ditentukan dari data dan kondisi batas.</p>
+  <h4>Contoh &amp; latihan</h4><p>Sebuah komponen beroperasi dengan $T_0=300$ K dan membangkitkan entropi $\dot S_{gen}=0{,}12$ kW/K. Hitung laju kehancuran eksergi; $\dot E_D=300(0{,}12)=36$ kW.</p>
+  <h4>Batas Cakupan</h4><p>Fokus terbatas pada analisis analisis eksergi untuk mengidentifikasi sumber ireversibilitas terbesar dalam lingkup ketidakidealan dan analisis siklus brayton aktual tanpa menggantikan standar desain rinci pabrikan atau prosedur komisioning lapangan.</p>
+  <h4>Keterkaitan</h4><p>Melanjutkan pembahasan D. Pengaruh rasio massa bahan bakar-udara dan kebocoran pendinginan sudu sebagai fondasi analitis bagi subbab selanjutnya pada Bab 3: Ketidakidealan dan Analisis Siklus Brayton Aktual.</p>
+  <h4>Kesalahan umum</h4><p>Mengabaikan pengaruh ketidakidealan, kondisi batas lingkungan, atau satuan SI secara konsisten saat mengevaluasi analisis eksergi untuk mengidentifikasi sumber ireversibilitas terbesar, sehingga menimbulkan galat estimasi daya maupun efisiensi termal.</p>
   </details>
-
-  <details>
-  <summary><h3>F. Sintesis sementara mengenai perbandingan Rankine versus Brayton versus GTCC</h3></summary>
-
-  <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan perbandingan Rankine versus Brayton versus GTCC secara tepat dalam rangkaian contoh penerapan gagasan perbandingan Rankine versus Brayton versus GTCC. Keberhasilan subbab ini tampak ketika pembaca mengerjakan ulang pokok perbandingan Rankine versus Brayton versus GTCC tanpa membuka contoh dan mampu menyebutkan syarat yang membuat pengerjaannya sah.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok sintesis sementara mengenai perbandingan Rankine versus Brayton versus GTCC dalam contoh penerapan gagasan perbandingan Rankine versus Brayton versus GTCC</li>
-    <li>Kerangka: siklus Brayton untuk turbin gas; gabungan dengan Rankine; dimensi hitung terkait: faktor kapasitas menimbang keluaran nyata terhadap terpasang</li>
-    <li>Fokus bahasan: penerapannya pada contoh dalam bab yang sama</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Definisi kerja yang dipakai sejak subbab ini: perbandingan Rankine versus Brayton versus GTCC dipahami mengikuti pakem kelompok Pembangkit Daya Termal dan Mesin Energi Terbarukan — siklus Brayton untuk turbin gas; gabungan dengan Rankine. Unsur istilah yang menyusunnya (perbandingan Rankine versus Brayton versus GTCC) diurai lebih dulu, sebab kekeliruan pada contoh penerapan gagasan perbandingan Rankine versus Brayton versus GTCC umumnya berawal dari istilah yang tertukar. Setiap lambang diperkenalkan bersama nama besaran dan satuannya, lalu dipertahankan maknanya sampai bab berakhir.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Prosedur pada perbandingan Rankine versus Brayton versus GTCC bertumpu pada pakem kelompok ini: Rankine: pompa, boiler, turbin, kondensor. Setiap pemakaiannya ditulis sebagai urutan langkah yang dapat diperiksa ulang oleh pembaca lain.</p>
-  <ul>
-    <li>Tulis ulang soal perbandingan Rankine versus Brayton versus GTCC dengan kalimat sendiri: apa datanya, apa yang dicari.</li>
-    <li>Periksa syarat berlakunya pakem pada data tersebut dan tuliskan alasan pemilihan kaidahnya di tepi pengerjaan.</li>
-    <li>Kerjakan substitusi tahap demi tahap tanpa melompat baris, jaga konsistensi satuan dan tanda pada setiap baris.</li>
-    <li>Tutup dengan uji balik: cocokkan hasil terhadap taksiran awal dan terhadap bunyi pertanyaan semula.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Satu contoh penuh membuka subbab ini: dari situasi contoh penerapan gagasan perbandingan Rankine versus Brayton versus GTCC diambil kasus yang memuat perbandingan Rankine versus Brayton versus GTCC, lalu perbandingan Rankine versus Brayton versus GTCC dikerjakan mengikuti pakem efisiensi termal PLTU batubara umumnya 35-40% sampai diperoleh hasil yang ditafsirkan maknanya dalam situasi tersebut.</p>
-  <ul>
-    <li>Latihan meniru: selesaikan kasus sejajar dengan mengganti data perbandingan Rankine versus Brayton versus GTCC dari contoh, tanpa mengubah urutan langkahnya.</li>
-    <li>Latihan mengubah: susun ulang kasusnya sehingga perbandingan Rankine versus Brayton versus GTCC harus dimulai dari besaran yang berbeda, dan jelaskan penyesuaian langkahnya.</li>
-    <li>Latihan menilai: bandingkan dua pengerjaan yang sama-sama sampai ke jawaban; tentukan mana yang alasannya sah dan tulis dasar penilaiannya.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Ruang lingkup subbab ini ialah pokok judulnya di dalam contoh penerapan gagasan perbandingan Rankine versus Brayton versus GTCC. Ruang subbab sebelumnya ("Teknik pengukuran yang terkait dengan perbandingan Rankine versus Brayton versus GTCC") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Teknik pengukuran yang terkait dengan perbandingan Rankine versus Brayton versus GTCC" sebagai bekal masuk; tanpa bekal itu, perbandingan Rankine versus Brayton versus GTCC kehilangan titik berangkatnya. Sebagai subbab penutup bab, pokok ini merangkum bekal contoh penerapan gagasan perbandingan Rankine versus Brayton versus GTCC untuk dipakai pada bab berikutnya, "Pendalaman: operasi sederhana dan gabungan". Dalam susunan cabang Konversi Energi dan Termofluida, subbab ini menempati simpul yang menghubungkan contoh penerapan gagasan perbandingan Rankine versus Brayton versus GTCC dengan pakem faktor kapasitas menimbang keluaran nyata terhadap terpasang; menguasainya membuat pakem-pakem tetangga dalam bab ini terbaca sebagai satu kesatuan.</p>
-
-  </details>
-
 </details>
 
 <details>
-<summary><h2>Bab 4: Pendalaman: operasi sederhana dan gabungan</h2></summary>
-
-<p><em>Konteks bab:</em> Ruang lingkup bab ini adalah bagian dari buku "Pembangkit Gas dan Siklus Gabungan: GTCC" (Bidang Teknik Mesin, cabang Konversi Energi dan Termofluida, kelompok Pembangkit Daya Termal dan Mesin Energi Terbarukan). Isi bab bergerak melalui pengertian operasi sederhana dan gabungan dan kedudukannya dalam bab ini; Besaran penentu dan hubungan dasar operasi sederhana dan gabungan; Mekanisme operasi sederhana dan gabungan langkah demi langkah; Bukti, data, dan contoh pendukung operasi sederhana dan gabungan. Uraian lengkapnya mengikuti Batas Cakupan buku yang tertulis pada awal berkas, dengan pendalaman: operasi sederhana dan gabungan sebagai benang merah bahasannya.</p>
-
+<summary><h2>Bab 4: Modifikasi Siklus Turbin Gas: Regenerasi, Intercooling, dan Reheat</h2></summary>
+<p><strong>Catatan:</strong> Bab ini membahas modifikasi siklus turbin gas yang mengubah perpindahan kalor dan pembagian proses kompresi maupun ekspansi. Regenerasi memanfaatkan kalor buang, intercooling menurunkan kerja kompresor, sedangkan reheat meningkatkan kerja turbin dengan menambah kalor antartahap. Kombinasi modifikasi dianalisis dengan memperhatikan batas termodinamika dan pengaruhnya terhadap efisiensi serta kerja spesifik. Penilaian teknis dilengkapi pertimbangan rugi tekanan, kompleksitas, dan kelayakan ekonomi penukar kalor.</p>
   <details>
-  <summary><h3>A. Pengertian operasi sederhana dan gabungan dan kedudukannya dalam bab ini</h3></summary>
-
+  <summary><h3>A. Prinsip regenerasi (rekuperasi) dan definisi efektivitas regenerator</h3></summary>
+  <p><strong>Catatan:</strong> Buat skema regenerator arus berlawanan dengan penandaan sisi panas dan dingin serta temperatur masuk-keluar. Sertakan diagram $T$–$x$ yang menunjukkan perbedaan temperatur terminal.</p>
   <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan operasi sederhana dan gabungan secara tepat dalam rangkaian pendalaman: operasi sederhana dan gabungan. Pada akhir subbab, pembaca sanggup membedakan operasi sederhana dari gabungan dan memilih pendekatan yang tepat untuk masing-masing di dalam pendalaman: operasi sederhana dan gabungan.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok pengertian operasi sederhana dalam pendalaman: operasi sederhana dan gabungan</li>
-    <li>Pokok gabungan pada subbab ini</li>
-    <li>Pokok kedudukannya dalam bab ini pada subbab ini</li>
-    <li>Kerangka: siklus Brayton untuk turbin gas; gabungan dengan Rankine; kerangka kerja terkait: efisiensi termal PLTU batubara umumnya 35-40%</li>
-    <li>Fokus bahasan: kesalahan tafsir yang paling sering muncul pada pokok ini</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Pengertian pokok yang dikunci di subbab ini ialah operasi sederhana dan gabungan, dibaca persis dalam pakem kelompok Pembangkit Daya Termal dan Mesin Energi Terbarukan: siklus Brayton untuk turbin gas; gabungan dengan Rankine. Unsur istilah yang menyusunnya (operasi sederhana; gabungan) diurai lebih dulu, sebab kekeliruan pada pendalaman: operasi sederhana dan gabungan umumnya berawal dari istilah yang tertukar. Setiap lambang diperkenalkan bersama nama besaran dan satuannya, lalu dipertahankan maknanya sampai bab berakhir.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Rumus tumpuan subbab ini adalah pakem kelompok berikut: PLTA mengubah head dan debit menjadi daya rho g Q H. Hubungan itu dipakai hanya setelah syarat pada data terpenuhi, bukan dihafal lepas dari konteks operasi sederhana dan gabungan.</p>
-  <ul>
-    <li>Catat besaran yang diketahui dan yang ditanyakan pada operasi sederhana dan gabungan, lengkap dengan satuan dan tandanya.</li>
-    <li>Tentukan kaidah dari pakem di atas yang syaratnya cocok dengan data; bila syaratnya tidak terpenuhi, kembali ke definisi pada label sebelumnya.</li>
-    <li>Ganti nilai ke dalam rumus selangkah demi selangkah — satu baris untuk satu operasi — supaya titik kekeliruan mudah dilacak.</li>
-    <li>Periksa hasil dengan taksiran kasar dan dengan memasukkannya kembali ke hubungan awal; hasil baru diterima bila kedua pemeriksaan itu lolos.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Contoh yang dikerjakan sampai tuntas memakai sebuah soal terstruktur tentang pendalaman: operasi sederhana dan gabungan yang memuat operasi sederhana: diketahui dan ditanyakan ditulis lebih dulu, pakem Rankine: pompa, boiler, turbin, kondensor diterapkan pada operasi sederhana dan gabungan baris demi baris disertai alasan tiap langkah, dan hasil akhirnya ditafsirkan kembali ke bunyi soal — tidak berhenti pada angka.</p>
-  <ul>
-    <li>Soal tiruan: kerjakan kembali contoh dengan data pada operasi sederhana diganti; selesaikan sebelum membuka pembahasan.</li>
-    <li>Soal ubahan: tukar besaran yang ditanyakan pada operasi sederhana dan gabungan, lalu tunjukkan langkah mana yang berubah karenanya.</li>
-    <li>Soal penalaran: periksa pengerjaan teman yang disediakan di subbab ini, temukan baris pertamanya yang keliru, dan perbaiki dengan alasan tertulis.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Ruang lingkup subbab ini ialah pokok judulnya di dalam pendalaman: operasi sederhana dan gabungan. Ruang subbab berikutnya ("Besaran penentu dan hubungan dasar operasi sederhana dan gabungan") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Sebagai subbab pembuka, operasi sederhana dan gabungan meletakkan bekal bagi seluruh rangkaian pendalaman: operasi sederhana dan gabungan. Ke depan, hasilnya diteruskan ke "Besaran penentu dan hubungan dasar operasi sederhana dan gabungan", yang memakai pokok ini sebagai langkah awal pengerjaannya. Pada peta cabang Konversi Energi dan Termofluida, pokok ini bertumpu pada pakem efisiensi termal PLTU batubara umumnya 35-40% dan menjadi prasyarat membaca pakem lain dalam bab yang sama.</p>
-
-  <h4>Kesalahan umum</h4>
-  <p>Kekeliruan yang paling sering muncul pada operasi sederhana dan gabungan ialah melompat ke hitungan sebelum memeriksa syarat kaidah yang dipakai (PLTA mengubah head dan debit menjadi daya rho g Q H); hasilnya tampak rapi padahal tidak berlaku. Subbab ini menandai titik periksa syarat itu secara eksplisit dan menampilkan satu pengerjaan keliru yang lalu diperbaiki baris demi baris.</p>
-
+  <h4>Tujuan</h4><p>Pembaca mampu menganalisis prinsip fisis dan parameter desain pada prinsip regenerasi (rekuperasi) dan definisi efektivitas regenerator serta menghubungkannya dengan kinerja sistem pembangkit gas dan siklus gabungan (GTCC).</p>
+  <h4>Poin bahasan</h4><p>Evaluasi perlu memasukkan efektivitas, luas perpindahan kalor, kebocoran, dan penurunan tekanan (Nag, 2017; Çengel, Boles, dan Kanoğlu, 2019).</p>
+  <h4>Definisi &amp; notasi</h4><p>Regenerator memindahkan kalor dari gas buang turbin ke udara bertekanan yang keluar dari kompresor sebelum udara memasuki ruang bakar. Pemanasan awal ini mengurangi kebutuhan bahan bakar untuk mencapai temperatur masuk turbin yang ditentukan, tetapi tidak menambah kerja turbin secara langsung (Çengel, Boles, &amp; Kanoğlu, 2019).</p>
+  <h4>Rumus &amp; prosedur</h4><p>Efektivitas regenerator didefinisikan sebagai rasio kenaikan entalpi aktual aliran dingin terhadap kenaikan maksimum yang mungkin, yakni $\varepsilon=(h_{c,out}-h_{c,in})/(h_{h,in}-h_{c,in})$ untuk laju kapasitas kalor yang sesuai. Regenerasi bermanfaat ketika temperatur gas buang turbin melebihi temperatur keluar kompresor; perbedaan temperatur terminal dan rugi tekanan membatasi pemulihan kalor.</p>
+  <h4>Contoh &amp; latihan</h4><p>Udara keluar kompresor pada 500 K, gas buang masuk regenerator pada 900 K, dan udara keluar regenerator pada 780 K. Dengan laju kapasitas kalor sama, hitung efektivitas; $\varepsilon=(780-500)/(900-500)=0{,}70$ atau 70%.</p>
+  <h4>Batas Cakupan</h4><p>Fokus terbatas pada analisis prinsip regenerasi (rekuperasi) dan definisi efektivitas regenerator dalam lingkup modifikasi siklus turbin gas: regenerasi, intercooling, dan reheat tanpa menggantikan standar desain rinci pabrikan atau prosedur komisioning lapangan.</p>
+  <h4>Keterkaitan</h4><p>Menjadi landasan konseptual awal pada Bab 4: Modifikasi Siklus Turbin Gas: Regenerasi, Intercooling, dan Reheat sebelum pendalaman teknis subbab-subbab berikutnya.</p>
+  <h4>Kesalahan umum</h4><p>Mengabaikan pengaruh ketidakidealan, kondisi batas lingkungan, atau satuan SI secara konsisten saat mengevaluasi prinsip regenerasi (rekuperasi) dan definisi efektivitas regenerator, sehingga menimbulkan galat estimasi daya maupun efisiensi termal.</p>
   </details>
-
   <details>
-  <summary><h3>B. Besaran penentu dan hubungan dasar operasi sederhana dan gabungan</h3></summary>
-
+  <summary><h3>B. Pendinginan antara (intercooling) bertingkat untuk menekan kerja kompresor</h3></summary>
+  <p><strong>Catatan:</strong> Gambarkan dua tahap kompresor dengan intercooler dan penurunan temperatur antartahap. Tambahkan grafik tekanan terhadap volume spesifik yang membandingkan kompresi satu tahap dan bertingkat.</p>
   <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan operasi sederhana dan gabungan secara tepat dalam rangkaian pendalaman: operasi sederhana dan gabungan. Pada akhir subbab, pembaca sanggup membedakan operasi sederhana dari gabungan dan memilih pendekatan yang tepat untuk masing-masing di dalam pendalaman: operasi sederhana dan gabungan.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok besaran penentu dalam pendalaman: operasi sederhana dan gabungan</li>
-    <li>Pokok hubungan dasar operasi sederhana pada subbab ini</li>
-    <li>Pokok gabungan pada subbab ini</li>
-    <li>Kerangka: faktor kapasitas menimbang keluaran nyata terhadap terpasang; kerangka kerja terkait: PLTA mengubah head dan debit menjadi daya rho g Q H</li>
-    <li>Fokus bahasan: besaran penentu hasil pada pokok ini</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Definisi kerja yang dipakai sejak subbab ini: operasi sederhana dan gabungan dipahami mengikuti pakem kelompok Pembangkit Daya Termal dan Mesin Energi Terbarukan — siklus Brayton untuk turbin gas; gabungan dengan Rankine. Istilah penyusunnya — operasi sederhana; gabungan — didefinisikan satu per satu sebelum dipakai, dan istilah yang mirip tetapi berlainan makna ditegaskan batasnya terhadap pokok tetangga di dalam pendalaman: operasi sederhana dan gabungan. Notasi serta singkatan ditulis lengkap saat pertama kali muncul (nama besaran, simbol, dan satuannya bila ada), kemudian dipakai secara konsisten sampai akhir bab; lambang yang sama tidak dibiarkan bergeser arti antar subbab.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Prosedur pada operasi sederhana dan gabungan bertumpu pada pakem kelompok ini: PLTA mengubah head dan debit menjadi daya rho g Q H. Setiap pemakaiannya ditulis sebagai urutan langkah yang dapat diperiksa ulang oleh pembaca lain.</p>
-  <ul>
-    <li>Tulis ulang soal operasi sederhana dan gabungan dengan kalimat sendiri: apa datanya, apa yang dicari.</li>
-    <li>Periksa syarat berlakunya pakem pada data tersebut dan tuliskan alasan pemilihan kaidahnya di tepi pengerjaan.</li>
-    <li>Kerjakan substitusi tahap demi tahap tanpa melompat baris, jaga konsistensi satuan dan tanda pada setiap baris.</li>
-    <li>Tutup dengan uji balik: cocokkan hasil terhadap taksiran awal dan terhadap bunyi pertanyaan semula.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Satu contoh penuh membuka subbab ini: dari situasi pendalaman: operasi sederhana dan gabungan diambil kasus yang memuat operasi sederhana, lalu operasi sederhana dan gabungan dikerjakan mengikuti pakem efisiensi termal PLTU batubara umumnya 35-40% sampai diperoleh hasil yang ditafsirkan maknanya dalam situasi tersebut.</p>
-  <ul>
-    <li>Latihan meniru: selesaikan kasus sejajar dengan mengganti data operasi sederhana dari contoh, tanpa mengubah urutan langkahnya.</li>
-    <li>Latihan mengubah: susun ulang kasusnya sehingga operasi sederhana dan gabungan harus dimulai dari besaran yang berbeda, dan jelaskan penyesuaian langkahnya.</li>
-    <li>Latihan menilai: bandingkan dua pengerjaan yang sama-sama sampai ke jawaban; tentukan mana yang alasannya sah dan tulis dasar penilaiannya.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Ruang lingkup subbab ini ialah pokok judulnya di dalam pendalaman: operasi sederhana dan gabungan. Ruang subbab sebelumnya ("Pengertian operasi sederhana dan gabungan dan kedudukannya dalam bab ini") dan subbab berikutnya ("Mekanisme operasi sederhana dan gabungan langkah demi langkah") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Pengertian operasi sederhana dan gabungan dan kedudukannya dalam bab ini" sebagai bekal masuk; tanpa bekal itu, operasi sederhana dan gabungan kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Mekanisme operasi sederhana dan gabungan langkah demi langkah", yang memakai pokok ini sebagai langkah awal pengerjaannya. Dalam susunan cabang Konversi Energi dan Termofluida, subbab ini menempati simpul yang menghubungkan pendalaman: operasi sederhana dan gabungan dengan pakem Rankine: pompa, boiler, turbin, kondensor; menguasainya membuat pakem-pakem tetangga dalam bab ini terbaca sebagai satu kesatuan.</p>
-
-  <h4>Kesalahan umum</h4>
-  <p>Pada operasi sederhana dan gabungan, kekeliruan khas pembaca adalah tertukar antara operasi sederhana dan gabungan, serta lalai menuliskan satuan atau tanda pada hasil antara. Karena itu subbab ini meletakkan dua pengerjaan berdampingan — yang keliru dan yang benar — dan meminta pembaca menemukan baris pertama yang menyimpang sebelum membaca perbaikannya.</p>
-
+  <h4>Tujuan</h4><p>Pembaca mampu menganalisis prinsip fisis dan parameter desain pada pendinginan antara (intercooling) bertingkat untuk menekan kerja kompresor serta menghubungkannya dengan kinerja sistem pembangkit gas dan siklus gabungan (GTCC).</p>
+  <h4>Poin bahasan</h4><p>Pengaruh intercooling terhadap kerja bersih harus dihitung bersama perubahan kebutuhan kalor ruang bakar (Nag, 2017).</p>
+  <h4>Definisi &amp; notasi</h4><p>Intercooling membagi kompresi menjadi beberapa tahap dan mendinginkan udara di antara tahap-tahap tersebut, sehingga temperatur masuk kompresor berikutnya turun. Pada kompresi ideal dengan pendinginan sempurna kembali ke temperatur awal, kerja total dapat berkurang dibandingkan kompresi satu tahap dengan rasio tekanan total yang sama (Çengel, Boles, &amp; Kanoğlu, 2019).</p>
+  <h4>Rumus &amp; prosedur</h4><p>Untuk dua tahap dengan rasio tekanan optimum yang sama, pembagian idealnya memberi rasio tiap tahap mendekati akar kuadrat rasio tekanan total, dengan asumsi sifat gas dan efisiensi tahap seragam. Penukar kalor intercooler menimbulkan rugi tekanan dan memerlukan sistem pembuangan kalor, sehingga pengurangan kerja kompresor tidak otomatis meningkatkan efisiensi termal seluruh siklus.</p>
+  <h4>Contoh &amp; latihan</h4><p>Udara pada 300 K dikompresi dengan rasio total 9 dalam dua tahap berpendinginan sempurna, dengan $k=1{,}4$ dan $c_p=1{,}005$ kJ/(kg·K). Untuk rasio 3 per tahap, kerja ideal total adalah $2c_pT[(3)^{0{,}2857}-1]\approx223$ kJ/kg.</p>
+  <h4>Batas Cakupan</h4><p>Fokus terbatas pada analisis pendinginan antara (intercooling) bertingkat untuk menekan kerja kompresor dalam lingkup modifikasi siklus turbin gas: regenerasi, intercooling, dan reheat tanpa menggantikan standar desain rinci pabrikan atau prosedur komisioning lapangan.</p>
+  <h4>Keterkaitan</h4><p>Melanjutkan pembahasan A. Prinsip regenerasi (rekuperasi) dan definisi efektivitas regenerator sebagai fondasi analitis bagi subbab selanjutnya pada Bab 4: Modifikasi Siklus Turbin Gas: Regenerasi, Intercooling, dan Reheat.</p>
+  <h4>Kesalahan umum</h4><p>Mengabaikan pengaruh ketidakidealan, kondisi batas lingkungan, atau satuan SI secara konsisten saat mengevaluasi pendinginan antara (intercooling) bertingkat untuk menekan kerja kompresor, sehingga menimbulkan galat estimasi daya maupun efisiensi termal.</p>
   </details>
-
   <details>
-  <summary><h3>C. Mekanisme operasi sederhana dan gabungan langkah demi langkah</h3></summary>
-
+  <summary><h3>C. Pemanasan ulang (reheat) untuk meningkatkan keluaran kerja spesifik turbin</h3></summary>
+  <p><strong>Catatan:</strong> Buat skema dua turbin dengan ruang bakar ulang di antaranya, lengkap dengan tekanan dan temperatur keadaan. Tampilkan lintasan ekspansi dan pemanasan ulang pada diagram $T$–$s$.</p>
   <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan operasi sederhana dan gabungan secara tepat dalam rangkaian pendalaman: operasi sederhana dan gabungan. Pembaca dinyatakan tuntas bila sanggup memeriksa kewajaran hasil operasi sederhana dan menunjukkan letak kekeliruan pada pengerjaan yang sengaja dibuat menyimpang.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok mekanisme operasi sederhana dalam pendalaman: operasi sederhana dan gabungan</li>
-    <li>Pokok gabungan langkah demi langkah pada subbab ini</li>
-    <li>Kerangka: faktor kapasitas menimbang keluaran nyata terhadap terpasang; kerangka kerja terkait: efisiensi termal PLTU batubara umumnya 35-40%</li>
-    <li>Fokus bahasan: besaran penentu hasil pada pokok ini</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Pengertian pokok yang dikunci di subbab ini ialah operasi sederhana dan gabungan, dibaca persis dalam pakem kelompok Pembangkit Daya Termal dan Mesin Energi Terbarukan: siklus Brayton untuk turbin gas; gabungan dengan Rankine. Pembaca dikenalkan pada kosakata pokoknya — operasi sederhana; gabungan — beserta notasi penulisannya sebelum masuk ke pengerjaan. Bila satu lambang muncul dalam dua konteks di pendalaman: operasi sederhana dan gabungan, perbedaannya ditandai secara eksplisit agar tidak terbawa keliru ke subbab berikutnya.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Rumus tumpuan subbab ini adalah pakem kelompok berikut: PLTA mengubah head dan debit menjadi daya rho g Q H. Hubungan itu dipakai hanya setelah syarat pada data terpenuhi, bukan dihafal lepas dari konteks operasi sederhana dan gabungan.</p>
-  <ul>
-    <li>Catat besaran yang diketahui dan yang ditanyakan pada operasi sederhana dan gabungan, lengkap dengan satuan dan tandanya.</li>
-    <li>Tentukan kaidah dari pakem di atas yang syaratnya cocok dengan data; bila syaratnya tidak terpenuhi, kembali ke definisi pada label sebelumnya.</li>
-    <li>Ganti nilai ke dalam rumus selangkah demi selangkah — satu baris untuk satu operasi — supaya titik kekeliruan mudah dilacak.</li>
-    <li>Periksa hasil dengan taksiran kasar dan dengan memasukkannya kembali ke hubungan awal; hasil baru diterima bila kedua pemeriksaan itu lolos.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Contoh yang dikerjakan sampai tuntas memakai sebuah soal terstruktur tentang pendalaman: operasi sederhana dan gabungan yang memuat operasi sederhana: diketahui dan ditanyakan ditulis lebih dulu, pakem faktor kapasitas menimbang keluaran nyata terhadap terpasang diterapkan pada operasi sederhana dan gabungan baris demi baris disertai alasan tiap langkah, dan hasil akhirnya ditafsirkan kembali ke bunyi soal — tidak berhenti pada angka.</p>
-  <ul>
-    <li>Soal tiruan: kerjakan kembali contoh dengan data pada operasi sederhana diganti; selesaikan sebelum membuka pembahasan.</li>
-    <li>Soal ubahan: tukar besaran yang ditanyakan pada operasi sederhana dan gabungan, lalu tunjukkan langkah mana yang berubah karenanya.</li>
-    <li>Soal penalaran: periksa pengerjaan teman yang disediakan di subbab ini, temukan baris pertamanya yang keliru, dan perbaiki dengan alasan tertulis.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Di sini pendalaman: operasi sederhana dan gabungan dibatasi pada pokok judul subbab ini saja. Ruang subbab sebelumnya ("Besaran penentu dan hubungan dasar operasi sederhana dan gabungan") dan subbab berikutnya ("Bukti, data, dan contoh pendukung operasi sederhana dan gabungan") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Besaran penentu dan hubungan dasar operasi sederhana dan gabungan" sebagai bekal masuk; tanpa bekal itu, operasi sederhana dan gabungan kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Bukti, data, dan contoh pendukung operasi sederhana dan gabungan", yang memakai pokok ini sebagai langkah awal pengerjaannya. Pada peta cabang Konversi Energi dan Termofluida, pokok ini bertumpu pada pakem superheat dan reheat menaikkan suhu rata-rata penambahan kalor dan menjadi prasyarat membaca pakem lain dalam bab yang sama.</p>
-
-  <h4>Kesalahan umum</h4>
-  <p>Kekeliruan yang paling sering muncul pada operasi sederhana dan gabungan ialah melompat ke hitungan sebelum memeriksa syarat kaidah yang dipakai (PLTA mengubah head dan debit menjadi daya rho g Q H); hasilnya tampak rapi padahal tidak berlaku. Subbab ini menandai titik periksa syarat itu secara eksplisit dan menampilkan satu pengerjaan keliru yang lalu diperbaiki baris demi baris.</p>
-
+  <h4>Tujuan</h4><p>Pembaca mampu menganalisis prinsip fisis dan parameter desain pada pemanasan ulang (reheat) untuk meningkatkan keluaran kerja spesifik turbin serta menghubungkannya dengan kinerja sistem pembangkit gas dan siklus gabungan (GTCC).</p>
+  <h4>Poin bahasan</h4><p>Desain praktis harus memperhitungkan batas temperatur material, kehilangan tekanan ruang bakar, emisi, dan kebutuhan sistem bahan bakar (Nag, 2017; Heywood, 2018, untuk konteks pembakaran dan emisi).</p>
+  <h4>Definisi &amp; notasi</h4><p>Reheat membagi ekspansi turbin menjadi beberapa tahap dan menambahkan kalor di antara tahap-tahap tersebut pada tekanan antara yang ditentukan. Peningkatan temperatur masuk tahap ekspansi berikutnya menaikkan entalpi yang tersedia untuk menghasilkan kerja, sehingga kerja spesifik turbin dapat meningkat (Çengel, Boles, &amp; Kanoğlu, 2019).</p>
+  <h4>Rumus &amp; prosedur</h4><p>Penambahan kalor itu juga dapat menaikkan temperatur buang dan kebutuhan bahan bakar, sehingga kenaikan kerja turbin belum tentu meningkatkan efisiensi termal siklus. Pada analisis ideal, temperatur masuk turbin ulang, rasio tekanan tiap tahap, dan efisiensi pembakaran menjadi variabel penting.</p>
+  <h4>Contoh &amp; latihan</h4><p>Gas dengan $c_p=1{,}11$ kJ/(kg·K) mengalami dua ekspansi ideal bertekanan sama, masing-masing dengan rasio 4 dan temperatur masuk tiap tahap 1400 K; gunakan $k=1{,}33$. Temperatur keluar tiap tahap sekitar $1400/4^{0{,}2481}=1015$ K, sehingga kerja turbin total sekitar $2(1{,}11)(1400-1015)=855$ kJ/kg.</p>
+  <h4>Batas Cakupan</h4><p>Fokus terbatas pada analisis pemanasan ulang (reheat) untuk meningkatkan keluaran kerja spesifik turbin dalam lingkup modifikasi siklus turbin gas: regenerasi, intercooling, dan reheat tanpa menggantikan standar desain rinci pabrikan atau prosedur komisioning lapangan.</p>
+  <h4>Keterkaitan</h4><p>Melanjutkan pembahasan B. Pendinginan antara (intercooling) bertingkat untuk menekan kerja kompresor sebagai fondasi analitis bagi subbab selanjutnya pada Bab 4: Modifikasi Siklus Turbin Gas: Regenerasi, Intercooling, dan Reheat.</p>
+  <h4>Kesalahan umum</h4><p>Mengabaikan pengaruh ketidakidealan, kondisi batas lingkungan, atau satuan SI secara konsisten saat mengevaluasi pemanasan ulang (reheat) untuk meningkatkan keluaran kerja spesifik turbin, sehingga menimbulkan galat estimasi daya maupun efisiensi termal.</p>
   </details>
-
   <details>
-  <summary><h3>D. Bukti, data, dan contoh pendukung operasi sederhana dan gabungan</h3></summary>
-
+  <summary><h3>D. Kombinasi intercooling, reheat, dan regenerasi pada siklus Ericsson batas</h3></summary>
+  <p><strong>Catatan:</strong> Sajikan skema konseptual rangkaian intercooling, pemanasan ulang, dan regenerasi, serta diagram $T$–$s$ siklus Ericsson ideal. Bedakan dengan warna lintasan isotermal dan regenerasi internal.</p>
   <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan operasi sederhana dan gabungan secara tepat dalam rangkaian pendalaman: operasi sederhana dan gabungan. Pada akhir subbab, pembaca sanggup membedakan operasi sederhana dari gabungan dan memilih pendekatan yang tepat untuk masing-masing di dalam pendalaman: operasi sederhana dan gabungan.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok bukti dalam pendalaman: operasi sederhana dan gabungan</li>
-    <li>Pokok data pada subbab ini</li>
-    <li>Pokok dan contoh pendukung operasi sederhana pada subbab ini</li>
-    <li>Kerangka: PLTA mengubah head dan debit menjadi daya rho g Q H; dimensi hitung terkait: efisiensi termal PLTU batubara umumnya 35-40%</li>
-    <li>Fokus bahasan: pengertian dan kedudukan pokok ini dalam babnya</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Subbab ini membuka dengan menegaskan arti operasi sederhana dan gabungan sebagaimana dirumuskan pakem kelompok Pembangkit Daya Termal dan Mesin Energi Terbarukan: siklus Brayton untuk turbin gas; gabungan dengan Rankine. Pembaca dikenalkan pada kosakata pokoknya — operasi sederhana; gabungan — beserta notasi penulisannya sebelum masuk ke pengerjaan. Bila satu lambang muncul dalam dua konteks di pendalaman: operasi sederhana dan gabungan, perbedaannya ditandai secara eksplisit agar tidak terbawa keliru ke subbab berikutnya.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Kaidah hitung yang mengatur operasi sederhana dan gabungan diringkas oleh pakem kelompok berikut: faktor kapasitas menimbang keluaran nyata terhadap terpasang. Subbab ini menurunkan kaidah itu dari definisi, lalu memakainya dalam prosedur baku berikut.</p>
-  <ul>
-    <li>Berangkat dari definisi operasi sederhana dan gabungan pada label sebelumnya, tuliskan hubungan yang menghubungkan besaran diketahui dengan yang ditanyakan.</li>
-    <li>Susun data ke bentuk yang diminta kaidah (samakan satuan, rapikan tanda, kelompokkan suku sejenis bila ada).</li>
-    <li>Jalankan prosedur baris demi baris; di setiap pergantian baris, sebutkan kaidah yang dipakai agar pengerjaan dapat diaudit.</li>
-    <li>Nilai hasil dengan dua cara: taksiran kewajaran dan pengerjaan balik dari jawaban menuju data awal.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Contoh terpandu pada subbab ini menuntaskan satu kasus operasi sederhana dari awal sampai akhir: rumusan soal, penerapan pakem efisiensi termal PLTU batubara umumnya 35-40% pada operasi sederhana dan gabungan, sampai penafsiran hasil — setiap baris hitungan diberi keterangan kaidah yang sedang dipakai.</p>
-  <ul>
-    <li>Kerjakan soal dengan pola contoh tetapi data operasi sederhana yang baru; kunci hanya memuat hasil akhir, jadi langkah harus ditulis lengkap.</li>
-    <li>Buat satu soal setara tentang operasi sederhana dan gabungan dari konteks bab ini, tukarkan dengan pembaca lain, dan nilai pengerjaannya memakai daftar periksa subbab ini.</li>
-    <li>Tutup subbab dengan satu soal campuran yang memadukan subbab ini dengan subbab sebelumnya dalam bab yang sama.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Di sini pendalaman: operasi sederhana dan gabungan dibatasi pada pokok judul subbab ini saja. Ruang subbab sebelumnya ("Mekanisme operasi sederhana dan gabungan langkah demi langkah") dan subbab berikutnya ("Penerapan operasi sederhana dan gabungan pada kasus nyata") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Mekanisme operasi sederhana dan gabungan langkah demi langkah" sebagai bekal masuk; tanpa bekal itu, operasi sederhana dan gabungan kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Penerapan operasi sederhana dan gabungan pada kasus nyata", yang memakai pokok ini sebagai langkah awal pengerjaannya. Kedudukan subbab ini pada cabang Konversi Energi dan Termofluida ditopang oleh pakem superheat dan reheat menaikkan suhu rata-rata penambahan kalor; dari simpul itulah jalur belajar diteruskan ke pokok lain yang memakai hasil operasi sederhana dan gabungan sebagai bahan mentahnya.</p>
-
-  <h4>Kesalahan umum</h4>
-  <p>Notasi pada operasi sederhana dan gabungan rawan disalahbaca ketika lambang yang sama dipakai untuk dua makna berbeda saat konteksnya bergeser di dalam pendalaman: operasi sederhana dan gabungan. Subbab ini menegaskan kembali arti tiap lambang saat pertama muncul, menekankan pakem faktor kapasitas menimbang keluaran nyata terhadap terpasang, dan menutup dengan daftar kekeliruan tulis yang wajib dihindari pembaca.</p>
-
+  <h4>Tujuan</h4><p>Pembaca mampu menganalisis prinsip fisis dan parameter desain pada kombinasi intercooling, reheat, dan regenerasi pada siklus ericsson batas serta menghubungkannya dengan kinerja sistem pembangkit gas dan siklus gabungan (GTCC).</p>
+  <h4>Poin bahasan</h4><p>Pembahasan batas ideal berguna sebagai tolok ukur, bukan sebagai prediksi langsung kinerja instalasi komersial (Çengel, Boles, dan Kanoğlu, 2019; Nag, 2017).</p>
+  <h4>Definisi &amp; notasi</h4><p>Intercooling, reheat, dan regenerasi dapat dikombinasikan untuk menurunkan kerja kompresi, menaikkan kerja ekspansi, dan memanfaatkan kalor buang. Dalam batas ideal, kompresi dan ekspansi isotermal yang direalisasikan melalui tahapan sangat banyak dengan perpindahan kalor reversibel mengarah pada siklus Ericsson (Çengel, Boles, &amp; Kanoğlu, 2019).</p>
+  <h4>Rumus &amp; prosedur</h4><p>Regenerasi ideal memungkinkan kalor yang dilepas selama pendinginan internal dipulihkan untuk pemanasan, sehingga efisiensi siklus reversibel dibatasi oleh efisiensi Carnot antara temperatur sumber dan lingkungan. Siklus turbin gas nyata hanya mendekati perilaku tersebut karena jumlah tahap terbatas, beda temperatur penukar kalor, rugi tekanan, dan irreversibilitas komponen.</p>
+  <h4>Contoh &amp; latihan</h4><p>Untuk siklus reversibel antara sumber panas 1400 K dan lingkungan 300 K, hitung batas efisiensi Carnot yang juga menjadi batas siklus Ericsson ideal; $\eta_{max}=1-300/1400\approx0{,}786$, atau 78,6%.</p>
+  <h4>Batas Cakupan</h4><p>Fokus terbatas pada analisis kombinasi intercooling, reheat, dan regenerasi pada siklus ericsson batas dalam lingkup modifikasi siklus turbin gas: regenerasi, intercooling, dan reheat tanpa menggantikan standar desain rinci pabrikan atau prosedur komisioning lapangan.</p>
+  <h4>Keterkaitan</h4><p>Melanjutkan pembahasan C. Pemanasan ulang (reheat) untuk meningkatkan keluaran kerja spesifik turbin sebagai fondasi analitis bagi subbab selanjutnya pada Bab 4: Modifikasi Siklus Turbin Gas: Regenerasi, Intercooling, dan Reheat.</p>
+  <h4>Kesalahan umum</h4><p>Mengabaikan pengaruh ketidakidealan, kondisi batas lingkungan, atau satuan SI secara konsisten saat mengevaluasi kombinasi intercooling, reheat, dan regenerasi pada siklus ericsson batas, sehingga menimbulkan galat estimasi daya maupun efisiensi termal.</p>
   </details>
-
   <details>
-  <summary><h3>E. Penerapan operasi sederhana dan gabungan pada kasus nyata</h3></summary>
-
+  <summary><h3>E. Keterbatasan ekonomi dan penurunan tekanan akibat penambahan penukar kalor</h3></summary>
+  <p><strong>Catatan:</strong> Buat bagan alir yang menandai rugi tekanan pada sisi panas dan dingin penukar kalor, disertai tabel perbandingan konfigurasi tanpa dan dengan penukar kalor. Sertakan grafik konseptual penghematan bahan bakar terhadap biaya investasi untuk menunjukkan kompromi ekonomi.</p>
   <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan operasi sederhana dan gabungan secara tepat dalam rangkaian pendalaman: operasi sederhana dan gabungan. Pada akhir subbab, pembaca sanggup membedakan operasi sederhana dari gabungan dan memilih pendekatan yang tepat untuk masing-masing di dalam pendalaman: operasi sederhana dan gabungan.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok penerapan operasi sederhana dalam pendalaman: operasi sederhana dan gabungan</li>
-    <li>Pokok gabungan pada kasus nyata pada subbab ini</li>
-    <li>Kerangka: siklus Brayton untuk turbin gas; gabungan dengan Rankine; kerangka kerja terkait: faktor kapasitas menimbang keluaran nyata terhadap terpasang</li>
-    <li>Fokus bahasan: kesalahan tafsir yang paling sering muncul pada pokok ini</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Subbab ini membuka dengan menegaskan arti operasi sederhana dan gabungan sebagaimana dirumuskan pakem kelompok Pembangkit Daya Termal dan Mesin Energi Terbarukan: siklus Brayton untuk turbin gas; gabungan dengan Rankine. Pembaca dikenalkan pada kosakata pokoknya — operasi sederhana; gabungan — beserta notasi penulisannya sebelum masuk ke pengerjaan. Bila satu lambang muncul dalam dua konteks di pendalaman: operasi sederhana dan gabungan, perbedaannya ditandai secara eksplisit agar tidak terbawa keliru ke subbab berikutnya.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Kaidah hitung yang mengatur operasi sederhana dan gabungan diringkas oleh pakem kelompok berikut: superheat dan reheat menaikkan suhu rata-rata penambahan kalor. Subbab ini menurunkan kaidah itu dari definisi, lalu memakainya dalam prosedur baku berikut.</p>
-  <ul>
-    <li>Berangkat dari definisi operasi sederhana dan gabungan pada label sebelumnya, tuliskan hubungan yang menghubungkan besaran diketahui dengan yang ditanyakan.</li>
-    <li>Susun data ke bentuk yang diminta kaidah (samakan satuan, rapikan tanda, kelompokkan suku sejenis bila ada).</li>
-    <li>Jalankan prosedur baris demi baris; di setiap pergantian baris, sebutkan kaidah yang dipakai agar pengerjaan dapat diaudit.</li>
-    <li>Nilai hasil dengan dua cara: taksiran kewajaran dan pengerjaan balik dari jawaban menuju data awal.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Contoh terpandu pada subbab ini menuntaskan satu kasus operasi sederhana dari awal sampai akhir: rumusan soal, penerapan pakem Rankine: pompa, boiler, turbin, kondensor pada operasi sederhana dan gabungan, sampai penafsiran hasil — setiap baris hitungan diberi keterangan kaidah yang sedang dipakai.</p>
-  <ul>
-    <li>Kerjakan soal dengan pola contoh tetapi data operasi sederhana yang baru; kunci hanya memuat hasil akhir, jadi langkah harus ditulis lengkap.</li>
-    <li>Buat satu soal setara tentang operasi sederhana dan gabungan dari konteks bab ini, tukarkan dengan pembaca lain, dan nilai pengerjaannya memakai daftar periksa subbab ini.</li>
-    <li>Tutup subbab dengan satu soal campuran yang memadukan subbab ini dengan subbab sebelumnya dalam bab yang sama.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Subbab ini hanya membahas pokok pada judulnya dalam pendalaman: operasi sederhana dan gabungan. Ruang subbab sebelumnya ("Bukti, data, dan contoh pendukung operasi sederhana dan gabungan") dan subbab berikutnya ("Batas keabsahan dan kegagalan model operasi sederhana dan gabungan") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Bukti, data, dan contoh pendukung operasi sederhana dan gabungan" sebagai bekal masuk; tanpa bekal itu, operasi sederhana dan gabungan kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Batas keabsahan dan kegagalan model operasi sederhana dan gabungan", yang memakai pokok ini sebagai langkah awal pengerjaannya. Kedudukan subbab ini pada cabang Konversi Energi dan Termofluida ditopang oleh pakem faktor kapasitas menimbang keluaran nyata terhadap terpasang; dari simpul itulah jalur belajar diteruskan ke pokok lain yang memakai hasil operasi sederhana dan gabungan sebagai bahan mentahnya.</p>
-
-  <h4>Kesalahan umum</h4>
-  <p>Notasi pada operasi sederhana dan gabungan rawan disalahbaca ketika lambang yang sama dipakai untuk dua makna berbeda saat konteksnya bergeser di dalam pendalaman: operasi sederhana dan gabungan. Subbab ini menegaskan kembali arti tiap lambang saat pertama muncul, menekankan pakem superheat dan reheat menaikkan suhu rata-rata penambahan kalor, dan menutup dengan daftar kekeliruan tulis yang wajib dihindari pembaca.</p>
-
+  <h4>Tujuan</h4><p>Pembaca mampu menganalisis prinsip fisis dan parameter desain pada keterbatasan ekonomi dan penurunan tekanan akibat penambahan penukar kalor serta menghubungkannya dengan kinerja sistem pembangkit gas dan siklus gabungan (GTCC).</p>
+  <h4>Poin bahasan</h4><p>Optimasi memerlukan pertukaran antara efektivitas termal, rugi tekanan, biaya, dan keandalan, bukan sekadar memaksimalkan luas penukar kalor (Nag, 2017).</p>
+  <h4>Definisi &amp; notasi</h4><p>Penambahan regenerator dan intercooler dapat mengurangi kebutuhan bahan bakar atau kerja kompresor, tetapi menambah biaya modal, luas tapak, massa, kebutuhan pemeliharaan, dan kompleksitas sistem. Setiap penukar kalor menimbulkan penurunan tekanan pada satu atau kedua aliran, sehingga mengurangi tekanan yang tersedia untuk ekspansi turbin atau menaikkan beban kompresor (Çengel, Boles, &amp; Kanoğlu, 2019).</p>
+  <h4>Rumus &amp; prosedur</h4><p>Kinerja bersih harus dihitung menggunakan tekanan aktual pada setiap simpul dan memasukkan daya bantu kipas atau pompa bila digunakan. Keputusan ekonomi dapat membandingkan penghematan bahan bakar tahunan dengan biaya investasi, operasi, dan pemeliharaan pada umur proyek yang ditentukan.</p>
+  <h4>Contoh &amp; latihan</h4><p>Tekanan udara keluar kompresor 10,0 bar mengalami penurunan 0,25 bar pada penukar kalor, sedangkan tekanan gas buang turbin 1,00 bar. Hitung rasio tekanan sisi bertekanan tinggi setelah rugi tersebut terhadap tekanan buang; nilainya $9{,}75/1{,}00=9{,}75$, dibandingkan 10,0 tanpa rugi sisi bertekanan tinggi.</p>
+  <h4>Batas Cakupan</h4><p>Fokus terbatas pada analisis keterbatasan ekonomi dan penurunan tekanan akibat penambahan penukar kalor dalam lingkup modifikasi siklus turbin gas: regenerasi, intercooling, dan reheat tanpa menggantikan standar desain rinci pabrikan atau prosedur komisioning lapangan.</p>
+  <h4>Keterkaitan</h4><p>Melanjutkan pembahasan D. Kombinasi intercooling, reheat, dan regenerasi pada siklus Ericsson batas sebagai fondasi analitis bagi subbab selanjutnya pada Bab 4: Modifikasi Siklus Turbin Gas: Regenerasi, Intercooling, dan Reheat.</p>
+  <h4>Kesalahan umum</h4><p>Mengabaikan pengaruh ketidakidealan, kondisi batas lingkungan, atau satuan SI secara konsisten saat mengevaluasi keterbatasan ekonomi dan penurunan tekanan akibat penambahan penukar kalor, sehingga menimbulkan galat estimasi daya maupun efisiensi termal.</p>
   </details>
-
-  <details>
-  <summary><h3>F. Batas keabsahan dan kegagalan model operasi sederhana dan gabungan</h3></summary>
-
-  <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan operasi sederhana dan gabungan secara tepat dalam rangkaian pendalaman: operasi sederhana dan gabungan. Pada akhir subbab, pembaca sanggup membedakan operasi sederhana dari gabungan dan memilih pendekatan yang tepat untuk masing-masing di dalam pendalaman: operasi sederhana dan gabungan.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok batas keabsahan dalam pendalaman: operasi sederhana dan gabungan</li>
-    <li>Pokok kegagalan model operasi sederhana pada subbab ini</li>
-    <li>Pokok gabungan pada subbab ini</li>
-    <li>Kerangka: Rankine: pompa, boiler, turbin, kondensor; dimensi hitung terkait: faktor kapasitas menimbang keluaran nyata terhadap terpasang</li>
-    <li>Fokus bahasan: butir yang diteruskan dari pokok ini ke subbab berikutnya</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Definisi kerja yang dipakai sejak subbab ini: operasi sederhana dan gabungan dipahami mengikuti pakem kelompok Pembangkit Daya Termal dan Mesin Energi Terbarukan — siklus Brayton untuk turbin gas; gabungan dengan Rankine. Unsur istilah yang menyusunnya (operasi sederhana; gabungan) diurai lebih dulu, sebab kekeliruan pada pendalaman: operasi sederhana dan gabungan umumnya berawal dari istilah yang tertukar. Setiap lambang diperkenalkan bersama nama besaran dan satuannya, lalu dipertahankan maknanya sampai bab berakhir.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Prosedur pada operasi sederhana dan gabungan bertumpu pada pakem kelompok ini: efisiensi termal PLTU batubara umumnya 35-40%. Setiap pemakaiannya ditulis sebagai urutan langkah yang dapat diperiksa ulang oleh pembaca lain.</p>
-  <ul>
-    <li>Tulis ulang soal operasi sederhana dan gabungan dengan kalimat sendiri: apa datanya, apa yang dicari.</li>
-    <li>Periksa syarat berlakunya pakem pada data tersebut dan tuliskan alasan pemilihan kaidahnya di tepi pengerjaan.</li>
-    <li>Kerjakan substitusi tahap demi tahap tanpa melompat baris, jaga konsistensi satuan dan tanda pada setiap baris.</li>
-    <li>Tutup dengan uji balik: cocokkan hasil terhadap taksiran awal dan terhadap bunyi pertanyaan semula.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Satu contoh penuh membuka subbab ini: dari situasi pendalaman: operasi sederhana dan gabungan diambil kasus yang memuat operasi sederhana, lalu operasi sederhana dan gabungan dikerjakan mengikuti pakem PLTA mengubah head dan debit menjadi daya rho g Q H sampai diperoleh hasil yang ditafsirkan maknanya dalam situasi tersebut.</p>
-  <ul>
-    <li>Latihan meniru: selesaikan kasus sejajar dengan mengganti data operasi sederhana dari contoh, tanpa mengubah urutan langkahnya.</li>
-    <li>Latihan mengubah: susun ulang kasusnya sehingga operasi sederhana dan gabungan harus dimulai dari besaran yang berbeda, dan jelaskan penyesuaian langkahnya.</li>
-    <li>Latihan menilai: bandingkan dua pengerjaan yang sama-sama sampai ke jawaban; tentukan mana yang alasannya sah dan tulis dasar penilaiannya.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Subbab ini hanya membahas pokok pada judulnya dalam pendalaman: operasi sederhana dan gabungan. Ruang subbab sebelumnya ("Penerapan operasi sederhana dan gabungan pada kasus nyata") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Penerapan operasi sederhana dan gabungan pada kasus nyata" sebagai bekal masuk; tanpa bekal itu, operasi sederhana dan gabungan kehilangan titik berangkatnya. Sebagai subbab penutup bab, pokok ini merangkum bekal pendalaman: operasi sederhana dan gabungan untuk dipakai pada bab berikutnya, "Besaran dan hubungan kunci pada efisiensi puncak dan praktis". Dalam susunan cabang Konversi Energi dan Termofluida, subbab ini menempati simpul yang menghubungkan pendalaman: operasi sederhana dan gabungan dengan pakem feedwater heater regeneratif menaikkan efisiensi beberapa persen; menguasainya membuat pakem-pakem tetangga dalam bab ini terbaca sebagai satu kesatuan.</p>
-
-  <h4>Kesalahan umum</h4>
-  <p>Pada operasi sederhana dan gabungan, kekeliruan khas pembaca adalah tertukar antara operasi sederhana dan gabungan, serta lalai menuliskan satuan atau tanda pada hasil antara. Karena itu subbab ini meletakkan dua pengerjaan berdampingan — yang keliru dan yang benar — dan meminta pembaca menemukan baris pertama yang menyimpang sebelum membaca perbaikannya.</p>
-
-  </details>
-
 </details>
 
 <details>
-<summary><h2>Bab 5: Besaran dan hubungan kunci pada efisiensi puncak dan praktis</h2></summary>
-
-<p><em>Konteks bab:</em> Ruang lingkup bab ini adalah bagian dari buku "Pembangkit Gas dan Siklus Gabungan: GTCC" (Bidang Teknik Mesin, cabang Konversi Energi dan Termofluida, kelompok Pembangkit Daya Termal dan Mesin Energi Terbarukan). Isi bab bergerak melalui pengertian efisiensi puncak dan praktis dan kedudukannya dalam bab ini; Besaran penentu dan hubungan dasar efisiensi puncak dan praktis; Bukti, data, dan contoh pendukung efisiensi puncak dan praktis; Pertanyaan terbuka terkait efisiensi puncak dan praktis. Uraian lengkapnya mengikuti Batas Cakupan buku yang tertulis pada awal berkas, dengan besaran dan hubungan kunci pada efisiensi puncak dan praktis sebagai benang merah bahasannya.</p>
-
+<summary><h2>Bab 5: Kompresor Aksial dan Aerodinamika Aliran Udara</h2></summary>
+<p><strong>Catatan:</strong> Bab ini membahas kompresor aksial sebagai rangkaian rotor dan stator yang menaikkan tekanan udara melalui pertukaran kerja dan difusi aliran. Pembahasan bergerak dari segitiga kecepatan dan karakteristik tingkat menuju batas stabilitas, pengaturan sudut masuk, serta pengaruh kondisi udara masuk dan kebersihan sudu. Analisis tersebut menghubungkan parameter aerodinamika dengan daya kompresor dan kinerja siklus turbin gas. Pemahaman ini penting untuk pengoperasian, pemantauan, dan pemeliharaan kompresor pada pembangkit GTCC (Nag, 2017; Çengel, Boles, & Kanoğlu, 2019).</p>
   <details>
-  <summary><h3>A. Pengertian efisiensi puncak dan praktis dan kedudukannya dalam bab ini</h3></summary>
-
+  <summary><h3>A. Geometri sudu rotor-stator, segitiga kecepatan, dan derajat reaksi</h3></summary>
+  <p><strong>Catatan:</strong> Buat gambar potongan satu tingkat rotor-stator dengan sudut masuk dan keluar sudu serta segitiga kecepatan pada kedua baris sudu. Sertakan diagram sederhana yang menunjukkan bagaimana kerja rotor dan difusi stator berkontribusi pada kenaikan tekanan.</p>
   <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan efisiensi puncak dan praktis secara tepat dalam rangkaian besaran dan hubungan kunci pada efisiensi puncak dan praktis. Keberhasilan subbab ini tampak ketika pembaca mengerjakan ulang pokok efisiensi puncak tanpa membuka contoh dan mampu menyebutkan syarat yang membuat pengerjaannya sah.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok pengertian efisiensi puncak dalam besaran dan hubungan kunci pada efisiensi puncak dan praktis</li>
-    <li>Pokok praktis pada subbab ini</li>
-    <li>Pokok kedudukannya dalam bab ini pada subbab ini</li>
-    <li>Kerangka: efisiensi termal PLTU batubara umumnya 35-40%; kerangka kerja terkait: superheat dan reheat menaikkan suhu rata-rata penambahan kalor</li>
-    <li>Fokus bahasan: penerapannya pada contoh dalam bab yang sama</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Pengertian pokok yang dikunci di subbab ini ialah efisiensi puncak dan praktis, dibaca persis dalam pakem kelompok Pembangkit Daya Termal dan Mesin Energi Terbarukan: feedwater heater regeneratif menaikkan efisiensi beberapa persen. Pembaca dikenalkan pada kosakata pokoknya — efisiensi puncak; praktis — beserta notasi penulisannya sebelum masuk ke pengerjaan. Bila satu lambang muncul dalam dua konteks di besaran dan hubungan kunci pada efisiensi puncak dan praktis, perbedaannya ditandai secara eksplisit agar tidak terbawa keliru ke subbab berikutnya.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Rumus tumpuan subbab ini adalah pakem kelompok berikut: efisiensi termal PLTU batubara umumnya 35-40%. Hubungan itu dipakai hanya setelah syarat pada data terpenuhi, bukan dihafal lepas dari konteks efisiensi puncak dan praktis.</p>
-  <ul>
-    <li>Catat besaran yang diketahui dan yang ditanyakan pada efisiensi puncak dan praktis, lengkap dengan satuan dan tandanya.</li>
-    <li>Tentukan kaidah dari pakem di atas yang syaratnya cocok dengan data; bila syaratnya tidak terpenuhi, kembali ke definisi pada label sebelumnya.</li>
-    <li>Ganti nilai ke dalam rumus selangkah demi selangkah — satu baris untuk satu operasi — supaya titik kekeliruan mudah dilacak.</li>
-    <li>Periksa hasil dengan taksiran kasar dan dengan memasukkannya kembali ke hubungan awal; hasil baru diterima bila kedua pemeriksaan itu lolos.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Contoh yang dikerjakan sampai tuntas memakai sebuah soal terstruktur tentang besaran dan hubungan kunci pada efisiensi puncak dan praktis yang memuat efisiensi puncak: diketahui dan ditanyakan ditulis lebih dulu, pakem siklus Brayton untuk turbin gas; gabungan dengan Rankine diterapkan pada efisiensi puncak dan praktis baris demi baris disertai alasan tiap langkah, dan hasil akhirnya ditafsirkan kembali ke bunyi soal — tidak berhenti pada angka.</p>
-  <ul>
-    <li>Soal tiruan: kerjakan kembali contoh dengan data pada efisiensi puncak diganti; selesaikan sebelum membuka pembahasan.</li>
-    <li>Soal ubahan: tukar besaran yang ditanyakan pada efisiensi puncak dan praktis, lalu tunjukkan langkah mana yang berubah karenanya.</li>
-    <li>Soal penalaran: periksa pengerjaan teman yang disediakan di subbab ini, temukan baris pertamanya yang keliru, dan perbaiki dengan alasan tertulis.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Di sini besaran dan hubungan kunci pada efisiensi puncak dan praktis dibatasi pada pokok judul subbab ini saja. Ruang subbab berikutnya ("Besaran penentu dan hubungan dasar efisiensi puncak dan praktis") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Sebagai subbab pembuka, efisiensi puncak dan praktis meletakkan bekal bagi seluruh rangkaian besaran dan hubungan kunci pada efisiensi puncak dan praktis. Ke depan, hasilnya diteruskan ke "Besaran penentu dan hubungan dasar efisiensi puncak dan praktis", yang memakai pokok ini sebagai langkah awal pengerjaannya. Pada peta cabang Konversi Energi dan Termofluida, pokok ini bertumpu pada pakem superheat dan reheat menaikkan suhu rata-rata penambahan kalor dan menjadi prasyarat membaca pakem lain dalam bab yang sama.</p>
-
+  <h4>Tujuan</h4><p>Pembaca mampu menganalisis prinsip fisis dan parameter desain pada geometri sudu rotor-stator, segitiga kecepatan, dan derajat reaksi serta menghubungkannya dengan kinerja sistem pembangkit gas dan siklus gabungan (GTCC).</p>
+  <h4>Poin bahasan</h4><p>Bentuk sudu dan sudut keluar harus menghasilkan pembebanan yang sesuai tanpa kehilangan berlebihan akibat separasi atau kebocoran ujung (Nag, 2017).</p>
+  <h4>Definisi &amp; notasi</h4><p>Rotor terdiri atas sudu bergerak yang menambahkan kerja ke udara, sedangkan stator mengurangi komponen pusaran dan mengubah sebagian energi kinetik menjadi tekanan statis. Segitiga kecepatan dibentuk oleh kecepatan absolut $C$, kecepatan relatif $W$, dan kecepatan keliling sudu $U$, dengan hubungan vektor $C=U+W$ (Nag, 2017).</p>
+  <h4>Rumus &amp; prosedur</h4><p>Kenaikan entalpi stagnasi ideal per tingkat mengikuti persamaan Euler, yaitu $\Delta h_0=U(C_{u2}-C_{u1})$, sehingga satuan hasilnya J/kg jika kecepatan dinyatakan dalam m/s. Derajat reaksi $R$ menyatakan bagian kenaikan entalpi statis tingkat yang terjadi pada rotor dan dipengaruhi oleh perubahan komponen aksial serta pusaran.</p>
+  <h4>Contoh &amp; latihan</h4><p>Pada tingkat kompresor, kecepatan keliling rotor $U=300$ m/s, komponen pusaran absolut masuk $C_{u1}=40$ m/s, dan komponen keluar $C_{u2}=160$ m/s. Hitung kenaikan entalpi stagnasi ideal per satuan massa. Jawaban: $\Delta h_0=300(160-40)=36{,}000$ J/kg = 36 kJ/kg.</p>
+  <h4>Batas Cakupan</h4><p>Fokus terbatas pada analisis geometri sudu rotor-stator, segitiga kecepatan, dan derajat reaksi dalam lingkup kompresor aksial dan aerodinamika aliran udara tanpa menggantikan standar desain rinci pabrikan atau prosedur komisioning lapangan.</p>
+  <h4>Keterkaitan</h4><p>Menjadi landasan konseptual awal pada Bab 5: Kompresor Aksial dan Aerodinamika Aliran Udara sebelum pendalaman teknis subbab-subbab berikutnya.</p>
+  <h4>Kesalahan umum</h4><p>Mengabaikan pengaruh ketidakidealan, kondisi batas lingkungan, atau satuan SI secara konsisten saat mengevaluasi geometri sudu rotor-stator, segitiga kecepatan, dan derajat reaksi, sehingga menimbulkan galat estimasi daya maupun efisiensi termal.</p>
   </details>
-
   <details>
-  <summary><h3>B. Besaran penentu dan hubungan dasar efisiensi puncak dan praktis</h3></summary>
-
+  <summary><h3>B. Karakteristik kenaikan tekanan per tingkat dan batas difusi aliran</h3></summary>
+  <p><strong>Catatan:</strong> Sajikan grafik tekanan stagnasi sepanjang beberapa tingkat dan skema distribusi tekanan pada permukaan sudu dengan daerah gradien tekanan merugikan. Tambahkan ilustrasi perbandingan aliran melekat dan aliran yang mengalami separasi.</p>
   <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan efisiensi puncak dan praktis secara tepat dalam rangkaian besaran dan hubungan kunci pada efisiensi puncak dan praktis. Pada akhir subbab, pembaca sanggup membedakan efisiensi puncak dari praktis dan memilih pendekatan yang tepat untuk masing-masing di dalam besaran dan hubungan kunci pada efisiensi puncak dan praktis.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok besaran penentu dalam besaran dan hubungan kunci pada efisiensi puncak dan praktis</li>
-    <li>Pokok hubungan dasar efisiensi puncak pada subbab ini</li>
-    <li>Pokok praktis pada subbab ini</li>
-    <li>Kerangka: Rankine: pompa, boiler, turbin, kondensor; kerangka kerja terkait: PLTA mengubah head dan debit menjadi daya rho g Q H</li>
-    <li>Fokus bahasan: kesalahan tafsir yang paling sering muncul pada pokok ini</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Pengertian pokok yang dikunci di subbab ini ialah efisiensi puncak dan praktis, dibaca persis dalam pakem kelompok Pembangkit Daya Termal dan Mesin Energi Terbarukan: efisiensi termal PLTU batubara umumnya 35-40%. Unsur istilah yang menyusunnya (efisiensi puncak; praktis) diurai lebih dulu, sebab kekeliruan pada besaran dan hubungan kunci pada efisiensi puncak dan praktis umumnya berawal dari istilah yang tertukar. Setiap lambang diperkenalkan bersama nama besaran dan satuannya, lalu dipertahankan maknanya sampai bab berakhir.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Rumus tumpuan subbab ini adalah pakem kelompok berikut: feedwater heater regeneratif menaikkan efisiensi beberapa persen. Hubungan itu dipakai hanya setelah syarat pada data terpenuhi, bukan dihafal lepas dari konteks efisiensi puncak dan praktis.</p>
-  <ul>
-    <li>Catat besaran yang diketahui dan yang ditanyakan pada efisiensi puncak dan praktis, lengkap dengan satuan dan tandanya.</li>
-    <li>Tentukan kaidah dari pakem di atas yang syaratnya cocok dengan data; bila syaratnya tidak terpenuhi, kembali ke definisi pada label sebelumnya.</li>
-    <li>Ganti nilai ke dalam rumus selangkah demi selangkah — satu baris untuk satu operasi — supaya titik kekeliruan mudah dilacak.</li>
-    <li>Periksa hasil dengan taksiran kasar dan dengan memasukkannya kembali ke hubungan awal; hasil baru diterima bila kedua pemeriksaan itu lolos.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Contoh yang dikerjakan sampai tuntas memakai sebuah soal terstruktur tentang besaran dan hubungan kunci pada efisiensi puncak dan praktis yang memuat efisiensi puncak: diketahui dan ditanyakan ditulis lebih dulu, pakem Rankine: pompa, boiler, turbin, kondensor diterapkan pada efisiensi puncak dan praktis baris demi baris disertai alasan tiap langkah, dan hasil akhirnya ditafsirkan kembali ke bunyi soal — tidak berhenti pada angka.</p>
-  <ul>
-    <li>Soal tiruan: kerjakan kembali contoh dengan data pada efisiensi puncak diganti; selesaikan sebelum membuka pembahasan.</li>
-    <li>Soal ubahan: tukar besaran yang ditanyakan pada efisiensi puncak dan praktis, lalu tunjukkan langkah mana yang berubah karenanya.</li>
-    <li>Soal penalaran: periksa pengerjaan teman yang disediakan di subbab ini, temukan baris pertamanya yang keliru, dan perbaiki dengan alasan tertulis.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Ruang lingkup subbab ini ialah pokok judulnya di dalam besaran dan hubungan kunci pada efisiensi puncak dan praktis. Ruang subbab sebelumnya ("Pengertian efisiensi puncak dan praktis dan kedudukannya dalam bab ini") dan subbab berikutnya ("Bukti, data, dan contoh pendukung efisiensi puncak dan praktis") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Pengertian efisiensi puncak dan praktis dan kedudukannya dalam bab ini" sebagai bekal masuk; tanpa bekal itu, efisiensi puncak dan praktis kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Bukti, data, dan contoh pendukung efisiensi puncak dan praktis", yang memakai pokok ini sebagai langkah awal pengerjaannya. Pada peta cabang Konversi Energi dan Termofluida, pokok ini bertumpu pada pakem siklus Brayton untuk turbin gas; gabungan dengan Rankine dan menjadi prasyarat membaca pakem lain dalam bab yang sama.</p>
-
-  <h4>Kesalahan umum</h4>
-  <p>Kekeliruan yang paling sering muncul pada efisiensi puncak dan praktis ialah melompat ke hitungan sebelum memeriksa syarat kaidah yang dipakai (feedwater heater regeneratif menaikkan efisiensi beberapa persen); hasilnya tampak rapi padahal tidak berlaku. Subbab ini menandai titik periksa syarat itu secara eksplisit dan menampilkan satu pengerjaan keliru yang lalu diperbaiki baris demi baris.</p>
-
+  <h4>Tujuan</h4><p>Pembaca mampu menganalisis prinsip fisis dan parameter desain pada karakteristik kenaikan tekanan per tingkat dan batas difusi aliran serta menghubungkannya dengan kinerja sistem pembangkit gas dan siklus gabungan (GTCC).</p>
+  <h4>Poin bahasan</h4><p>Perancangan tingkat menyeimbangkan kenaikan tekanan, kehilangan aerodinamika, dan margin terhadap stall (Nag, 2017; Çengel, Boles, & Kanoğlu, 2019).</p>
+  <h4>Definisi &amp; notasi</h4><p>Setiap tingkat kompresor menghasilkan kenaikan tekanan terbatas karena aliran harus tetap melekat pada permukaan sudu selama perlambatan dan kenaikan tekanan. Rasio tekanan tingkat dapat ditulis $r_p=p_{02}/p_{01}$, dengan tekanan stagnasi masuk dan keluar dinyatakan dalam bar absolut (Nag, 2017).</p>
+  <h4>Rumus &amp; prosedur</h4><p>Difusi yang terlalu kuat menimbulkan gradien tekanan merugikan, mempertebal lapisan batas, dan dapat memicu separasi sehingga efisiensi tingkat turun. Besarnya pembebanan dipengaruhi oleh geometri sudu, bilangan Mach, bilangan Reynolds, serta sudut datang aliran; karena itu kenaikan tekanan tidak dapat dinaikkan tanpa batas dengan sekadar menambah kelengkungan sudu.</p>
+  <h4>Contoh &amp; latihan</h4><p>Udara memasuki satu tingkat dengan tekanan stagnasi 1,00 bar dan meninggalkannya pada 1,25 bar. Hitung rasio tekanan tingkat dan kenaikan tekanannya. Jawaban: $r_p=1{,}25/1{,}00=1{,}25$ dan $\Delta p_0=0{,}25$ bar.</p>
+  <h4>Batas Cakupan</h4><p>Fokus terbatas pada analisis karakteristik kenaikan tekanan per tingkat dan batas difusi aliran dalam lingkup kompresor aksial dan aerodinamika aliran udara tanpa menggantikan standar desain rinci pabrikan atau prosedur komisioning lapangan.</p>
+  <h4>Keterkaitan</h4><p>Melanjutkan pembahasan A. Geometri sudu rotor-stator, segitiga kecepatan, dan derajat reaksi sebagai fondasi analitis bagi subbab selanjutnya pada Bab 5: Kompresor Aksial dan Aerodinamika Aliran Udara.</p>
+  <h4>Kesalahan umum</h4><p>Mengabaikan pengaruh ketidakidealan, kondisi batas lingkungan, atau satuan SI secara konsisten saat mengevaluasi karakteristik kenaikan tekanan per tingkat dan batas difusi aliran, sehingga menimbulkan galat estimasi daya maupun efisiensi termal.</p>
   </details>
-
   <details>
-  <summary><h3>C. Bukti, data, dan contoh pendukung efisiensi puncak dan praktis</h3></summary>
-
+  <summary><h3>C. Fenomena rotating stall, surge, dan kurva batas stabilitas kompresor</h3></summary>
+  <p><strong>Catatan:</strong> Buat peta kompresor dengan sumbu laju alir terkoreksi dan rasio tekanan, garis putaran tetap, garis kerja, serta batas surge. Gambarkan pula perbedaan konseptual sel rotating stall dan osilasi aliran surge.</p>
   <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan efisiensi puncak dan praktis secara tepat dalam rangkaian besaran dan hubungan kunci pada efisiensi puncak dan praktis. Pada akhir subbab, pembaca sanggup membedakan efisiensi puncak dari praktis dan memilih pendekatan yang tepat untuk masing-masing di dalam besaran dan hubungan kunci pada efisiensi puncak dan praktis.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok bukti dalam besaran dan hubungan kunci pada efisiensi puncak dan praktis</li>
-    <li>Pokok data pada subbab ini</li>
-    <li>Pokok dan contoh pendukung efisiensi puncak pada subbab ini</li>
-    <li>Kerangka: superheat dan reheat menaikkan suhu rata-rata penambahan kalor; dimensi hitung terkait: Rankine: pompa, boiler, turbin, kondensor</li>
-    <li>Fokus bahasan: bagian pembentuknya beserta hubungan antarunsur</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Definisi kerja yang dipakai sejak subbab ini: efisiensi puncak dan praktis dipahami mengikuti pakem kelompok Pembangkit Daya Termal dan Mesin Energi Terbarukan — efisiensi termal PLTU batubara umumnya 35-40%. Istilah penyusunnya — efisiensi puncak; praktis — didefinisikan satu per satu sebelum dipakai, dan istilah yang mirip tetapi berlainan makna ditegaskan batasnya terhadap pokok tetangga di dalam besaran dan hubungan kunci pada efisiensi puncak dan praktis. Notasi serta singkatan ditulis lengkap saat pertama kali muncul (nama besaran, simbol, dan satuannya bila ada), kemudian dipakai secara konsisten sampai akhir bab; lambang yang sama tidak dibiarkan bergeser arti antar subbab.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Prosedur pada efisiensi puncak dan praktis bertumpu pada pakem kelompok ini: feedwater heater regeneratif menaikkan efisiensi beberapa persen. Setiap pemakaiannya ditulis sebagai urutan langkah yang dapat diperiksa ulang oleh pembaca lain.</p>
-  <ul>
-    <li>Tulis ulang soal efisiensi puncak dan praktis dengan kalimat sendiri: apa datanya, apa yang dicari.</li>
-    <li>Periksa syarat berlakunya pakem pada data tersebut dan tuliskan alasan pemilihan kaidahnya di tepi pengerjaan.</li>
-    <li>Kerjakan substitusi tahap demi tahap tanpa melompat baris, jaga konsistensi satuan dan tanda pada setiap baris.</li>
-    <li>Tutup dengan uji balik: cocokkan hasil terhadap taksiran awal dan terhadap bunyi pertanyaan semula.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Satu contoh penuh membuka subbab ini: dari situasi besaran dan hubungan kunci pada efisiensi puncak dan praktis diambil kasus yang memuat efisiensi puncak, lalu efisiensi puncak dan praktis dikerjakan mengikuti pakem PLTA mengubah head dan debit menjadi daya rho g Q H sampai diperoleh hasil yang ditafsirkan maknanya dalam situasi tersebut.</p>
-  <ul>
-    <li>Latihan meniru: selesaikan kasus sejajar dengan mengganti data efisiensi puncak dari contoh, tanpa mengubah urutan langkahnya.</li>
-    <li>Latihan mengubah: susun ulang kasusnya sehingga efisiensi puncak dan praktis harus dimulai dari besaran yang berbeda, dan jelaskan penyesuaian langkahnya.</li>
-    <li>Latihan menilai: bandingkan dua pengerjaan yang sama-sama sampai ke jawaban; tentukan mana yang alasannya sah dan tulis dasar penilaiannya.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Di sini besaran dan hubungan kunci pada efisiensi puncak dan praktis dibatasi pada pokok judul subbab ini saja. Ruang subbab sebelumnya ("Besaran penentu dan hubungan dasar efisiensi puncak dan praktis") dan subbab berikutnya ("Pertanyaan terbuka terkait efisiensi puncak dan praktis") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Besaran penentu dan hubungan dasar efisiensi puncak dan praktis" sebagai bekal masuk; tanpa bekal itu, efisiensi puncak dan praktis kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Pertanyaan terbuka terkait efisiensi puncak dan praktis", yang memakai pokok ini sebagai langkah awal pengerjaannya. Dalam susunan cabang Konversi Energi dan Termofluida, subbab ini menempati simpul yang menghubungkan besaran dan hubungan kunci pada efisiensi puncak dan praktis dengan pakem faktor kapasitas menimbang keluaran nyata terhadap terpasang; menguasainya membuat pakem-pakem tetangga dalam bab ini terbaca sebagai satu kesatuan.</p>
-
+  <h4>Tujuan</h4><p>Pembaca mampu menganalisis prinsip fisis dan parameter desain pada fenomena rotating stall, surge, dan kurva batas stabilitas kompresor serta menghubungkannya dengan kinerja sistem pembangkit gas dan siklus gabungan (GTCC).</p>
+  <h4>Poin bahasan</h4><p>Pengendalian laju bahan bakar, sudut pemandu, dan katup bleed membantu mencegah lintasan operasi memasuki wilayah tidak stabil (Nag, 2017).</p>
+  <h4>Definisi &amp; notasi</h4><p>Rotating stall adalah gangguan lokal berupa sel-sel aliran terhambat yang bergerak mengelilingi annulus, sedangkan surge merupakan osilasi tidak stabil yang melibatkan seluruh kompresor dan sistem salurannya. Keduanya dapat muncul saat laju alir turun hingga kompresor bekerja di luar batas stabil pada kurva tekanan terhadap aliran (Nag, 2017).</p>
+  <h4>Rumus &amp; prosedur</h4><p>Kurva karakteristik menunjukkan bahwa pada putaran tertentu terdapat batas stall atau surge; jalur operasi normal dijaga dengan jarak aman dari batas tersebut. Margin surge dapat dinyatakan dengan ukuran relatif antara kondisi batas dan titik operasi, tetapi definisi kuantitatifnya bergantung pada konvensi pabrikan.</p>
+  <h4>Contoh &amp; latihan</h4><p>Pada putaran tetap, laju alir batas surge kompresor adalah 80 kg/s dan titik operasi berada pada 96 kg/s. Dengan definisi margin sebagai $(\dot m_{operasi}-\dot m_{surge})/\dot m_{surge}$, hitung margin surge. Jawaban: $(96-80)/80=0{,}20$, atau 20%.</p>
+  <h4>Batas Cakupan</h4><p>Fokus terbatas pada analisis fenomena rotating stall, surge, dan kurva batas stabilitas kompresor dalam lingkup kompresor aksial dan aerodinamika aliran udara tanpa menggantikan standar desain rinci pabrikan atau prosedur komisioning lapangan.</p>
+  <h4>Keterkaitan</h4><p>Melanjutkan pembahasan B. Karakteristik kenaikan tekanan per tingkat dan batas difusi aliran sebagai fondasi analitis bagi subbab selanjutnya pada Bab 5: Kompresor Aksial dan Aerodinamika Aliran Udara.</p>
+  <h4>Kesalahan umum</h4><p>Mengabaikan pengaruh ketidakidealan, kondisi batas lingkungan, atau satuan SI secara konsisten saat mengevaluasi fenomena rotating stall, surge, dan kurva batas stabilitas kompresor, sehingga menimbulkan galat estimasi daya maupun efisiensi termal.</p>
   </details>
-
   <details>
-  <summary><h3>D. Pertanyaan terbuka terkait efisiensi puncak dan praktis</h3></summary>
-
+  <summary><h3>D. Penggunaan variable inlet guide vanes (VIGV) untuk pengaturan beban</h3></summary>
+  <p><strong>Catatan:</strong> Ilustrasikan saluran masuk kompresor dengan VIGV pada dua posisi sudut dan tampilkan perubahan segitiga kecepatan rotor pertama. Sertakan grafik konseptual pengaruh posisi VIGV terhadap laju alir dan batas stabilitas.</p>
   <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan efisiensi puncak dan praktis secara tepat dalam rangkaian besaran dan hubungan kunci pada efisiensi puncak dan praktis. Pembaca dinyatakan tuntas bila sanggup memeriksa kewajaran hasil efisiensi puncak dan menunjukkan letak kekeliruan pada pengerjaan yang sengaja dibuat menyimpang.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok pertanyaan terbuka terkait efisiensi puncak dalam besaran dan hubungan kunci pada efisiensi puncak dan praktis</li>
-    <li>Pokok praktis pada subbab ini</li>
-    <li>Kerangka: siklus Brayton untuk turbin gas; gabungan dengan Rankine; dimensi hitung terkait: superheat dan reheat menaikkan suhu rata-rata penambahan kalor</li>
-    <li>Fokus bahasan: kesalahan tafsir yang paling sering muncul pada pokok ini</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Definisi kerja yang dipakai sejak subbab ini: efisiensi puncak dan praktis dipahami mengikuti pakem kelompok Pembangkit Daya Termal dan Mesin Energi Terbarukan — feedwater heater regeneratif menaikkan efisiensi beberapa persen. Unsur istilah yang menyusunnya (efisiensi puncak; praktis) diurai lebih dulu, sebab kekeliruan pada besaran dan hubungan kunci pada efisiensi puncak dan praktis umumnya berawal dari istilah yang tertukar. Setiap lambang diperkenalkan bersama nama besaran dan satuannya, lalu dipertahankan maknanya sampai bab berakhir.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Prosedur pada efisiensi puncak dan praktis bertumpu pada pakem kelompok ini: efisiensi termal PLTU batubara umumnya 35-40%. Setiap pemakaiannya ditulis sebagai urutan langkah yang dapat diperiksa ulang oleh pembaca lain.</p>
-  <ul>
-    <li>Tulis ulang soal efisiensi puncak dan praktis dengan kalimat sendiri: apa datanya, apa yang dicari.</li>
-    <li>Periksa syarat berlakunya pakem pada data tersebut dan tuliskan alasan pemilihan kaidahnya di tepi pengerjaan.</li>
-    <li>Kerjakan substitusi tahap demi tahap tanpa melompat baris, jaga konsistensi satuan dan tanda pada setiap baris.</li>
-    <li>Tutup dengan uji balik: cocokkan hasil terhadap taksiran awal dan terhadap bunyi pertanyaan semula.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Satu contoh penuh membuka subbab ini: dari situasi besaran dan hubungan kunci pada efisiensi puncak dan praktis diambil kasus yang memuat efisiensi puncak, lalu efisiensi puncak dan praktis dikerjakan mengikuti pakem Rankine: pompa, boiler, turbin, kondensor sampai diperoleh hasil yang ditafsirkan maknanya dalam situasi tersebut.</p>
-  <ul>
-    <li>Latihan meniru: selesaikan kasus sejajar dengan mengganti data efisiensi puncak dari contoh, tanpa mengubah urutan langkahnya.</li>
-    <li>Latihan mengubah: susun ulang kasusnya sehingga efisiensi puncak dan praktis harus dimulai dari besaran yang berbeda, dan jelaskan penyesuaian langkahnya.</li>
-    <li>Latihan menilai: bandingkan dua pengerjaan yang sama-sama sampai ke jawaban; tentukan mana yang alasannya sah dan tulis dasar penilaiannya.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Ruang lingkup subbab ini ialah pokok judulnya di dalam besaran dan hubungan kunci pada efisiensi puncak dan praktis. Ruang subbab sebelumnya ("Bukti, data, dan contoh pendukung efisiensi puncak dan praktis") dan subbab berikutnya ("Sintesis sementara mengenai efisiensi puncak dan praktis") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Bukti, data, dan contoh pendukung efisiensi puncak dan praktis" sebagai bekal masuk; tanpa bekal itu, efisiensi puncak dan praktis kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Sintesis sementara mengenai efisiensi puncak dan praktis", yang memakai pokok ini sebagai langkah awal pengerjaannya. Dalam susunan cabang Konversi Energi dan Termofluida, subbab ini menempati simpul yang menghubungkan besaran dan hubungan kunci pada efisiensi puncak dan praktis dengan pakem siklus Brayton untuk turbin gas; gabungan dengan Rankine; menguasainya membuat pakem-pakem tetangga dalam bab ini terbaca sebagai satu kesatuan.</p>
-
+  <h4>Tujuan</h4><p>Pembaca mampu menganalisis prinsip fisis dan parameter desain pada penggunaan variable inlet guide vanes (vigv) untuk pengaturan beban serta menghubungkannya dengan kinerja sistem pembangkit gas dan siklus gabungan (GTCC).</p>
+  <h4>Poin bahasan</h4><p>VIGV karena itu menjadi salah satu perangkat penting untuk menjaga kecocokan kompresor dengan kebutuhan beban unit GTCC (Nag, 2017).</p>
+  <h4>Definisi &amp; notasi</h4><p>VIGV mengubah sudut aliran udara sebelum rotor tingkat pertama sehingga komponen pusaran masuk dan sudut datang terhadap sudu rotor dapat disesuaikan. Perubahan sudut ini mengubah segitiga kecepatan, pembebanan tingkat, dan laju alir yang dapat ditangani secara stabil (Nag, 2017).</p>
+  <h4>Rumus &amp; prosedur</h4><p>Pada beban parsial, penutupan VIGV umumnya membantu menyesuaikan debit dan mengurangi kerja kompresor, tetapi pengaturan berlebihan dapat meningkatkan kehilangan atau mendekatkan operasi ke batas stall. Dampak terhadap daya dan efisiensi harus dinilai bersama perubahan putaran, temperatur masuk, serta strategi pengendalian turbin.</p>
+  <h4>Contoh &amp; latihan</h4><p>Pada kondisi awal, rotor mempunyai $U=280$ m/s dan perubahan komponen pusaran sebesar 110 m/s. Setelah VIGV disetel, perubahan itu menjadi 95 m/s pada $U$ yang sama. Hitung perubahan kerja spesifik Euler sebelum dan sesudah penyetelan serta penurunannya. Jawaban: semula 30,8 kJ/kg; setelah penyetelan 26,6 kJ/kg; penurunan 4,2 kJ/kg.</p>
+  <h4>Batas Cakupan</h4><p>Fokus terbatas pada analisis penggunaan variable inlet guide vanes (vigv) untuk pengaturan beban dalam lingkup kompresor aksial dan aerodinamika aliran udara tanpa menggantikan standar desain rinci pabrikan atau prosedur komisioning lapangan.</p>
+  <h4>Keterkaitan</h4><p>Melanjutkan pembahasan C. Fenomena rotating stall, surge, dan kurva batas stabilitas kompresor sebagai fondasi analitis bagi subbab selanjutnya pada Bab 5: Kompresor Aksial dan Aerodinamika Aliran Udara.</p>
+  <h4>Kesalahan umum</h4><p>Mengabaikan pengaruh ketidakidealan, kondisi batas lingkungan, atau satuan SI secara konsisten saat mengevaluasi penggunaan variable inlet guide vanes (vigv) untuk pengaturan beban, sehingga menimbulkan galat estimasi daya maupun efisiensi termal.</p>
   </details>
-
   <details>
-  <summary><h3>E. Sintesis sementara mengenai efisiensi puncak dan praktis</h3></summary>
-
+  <summary><h3>E. Dampak fouling sudu dan sistem filtrasi udara masuk terhadap efisiensi</h3></summary>
+  <p><strong>Catatan:</strong> Buat diagram jalur udara dari filter ke kompresor yang menunjukkan lokasi pengukuran beda tekanan dan kemungkinan deposit pada sudu. Tambahkan tabel perbandingan dampak filter bersih, filter tersumbat, dan sudu terfouling pada parameter kinerja.</p>
   <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan efisiensi puncak dan praktis secara tepat dalam rangkaian besaran dan hubungan kunci pada efisiensi puncak dan praktis. Tujuan ini terukur dari langkah tertulis yang lengkap pada soal setara mengenai efisiensi puncak — bukan dari jawaban akhir yang ditebak tanpa alasan.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok sintesis sementara mengenai efisiensi puncak dalam besaran dan hubungan kunci pada efisiensi puncak dan praktis</li>
-    <li>Pokok praktis pada subbab ini</li>
-    <li>Kerangka: Rankine: pompa, boiler, turbin, kondensor; dimensi hitung terkait: feedwater heater regeneratif menaikkan efisiensi beberapa persen</li>
-    <li>Fokus bahasan: pengertian dan kedudukan pokok ini dalam babnya</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Subbab ini membuka dengan menegaskan arti efisiensi puncak dan praktis sebagaimana dirumuskan pakem kelompok Pembangkit Daya Termal dan Mesin Energi Terbarukan: efisiensi termal PLTU batubara umumnya 35-40%. Pembaca dikenalkan pada kosakata pokoknya — efisiensi puncak; praktis — beserta notasi penulisannya sebelum masuk ke pengerjaan. Bila satu lambang muncul dalam dua konteks di besaran dan hubungan kunci pada efisiensi puncak dan praktis, perbedaannya ditandai secara eksplisit agar tidak terbawa keliru ke subbab berikutnya.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Kaidah hitung yang mengatur efisiensi puncak dan praktis diringkas oleh pakem kelompok berikut: feedwater heater regeneratif menaikkan efisiensi beberapa persen. Subbab ini menurunkan kaidah itu dari definisi, lalu memakainya dalam prosedur baku berikut.</p>
-  <ul>
-    <li>Berangkat dari definisi efisiensi puncak dan praktis pada label sebelumnya, tuliskan hubungan yang menghubungkan besaran diketahui dengan yang ditanyakan.</li>
-    <li>Susun data ke bentuk yang diminta kaidah (samakan satuan, rapikan tanda, kelompokkan suku sejenis bila ada).</li>
-    <li>Jalankan prosedur baris demi baris; di setiap pergantian baris, sebutkan kaidah yang dipakai agar pengerjaan dapat diaudit.</li>
-    <li>Nilai hasil dengan dua cara: taksiran kewajaran dan pengerjaan balik dari jawaban menuju data awal.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Contoh terpandu pada subbab ini menuntaskan satu kasus efisiensi puncak dari awal sampai akhir: rumusan soal, penerapan pakem superheat dan reheat menaikkan suhu rata-rata penambahan kalor pada efisiensi puncak dan praktis, sampai penafsiran hasil — setiap baris hitungan diberi keterangan kaidah yang sedang dipakai.</p>
-  <ul>
-    <li>Kerjakan soal dengan pola contoh tetapi data efisiensi puncak yang baru; kunci hanya memuat hasil akhir, jadi langkah harus ditulis lengkap.</li>
-    <li>Buat satu soal setara tentang efisiensi puncak dan praktis dari konteks bab ini, tukarkan dengan pembaca lain, dan nilai pengerjaannya memakai daftar periksa subbab ini.</li>
-    <li>Tutup subbab dengan satu soal campuran yang memadukan subbab ini dengan subbab sebelumnya dalam bab yang sama.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Di sini besaran dan hubungan kunci pada efisiensi puncak dan praktis dibatasi pada pokok judul subbab ini saja. Ruang subbab sebelumnya ("Pertanyaan terbuka terkait efisiensi puncak dan praktis") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Pertanyaan terbuka terkait efisiensi puncak dan praktis" sebagai bekal masuk; tanpa bekal itu, efisiensi puncak dan praktis kehilangan titik berangkatnya. Sebagai subbab penutup bab, pokok ini merangkum bekal besaran dan hubungan kunci pada efisiensi puncak dan praktis untuk dipakai pada bab berikutnya, "Bukti dan data mengenai contoh unit di Indonesia pengantar". Kedudukan subbab ini pada cabang Konversi Energi dan Termofluida ditopang oleh pakem Rankine: pompa, boiler, turbin, kondensor; dari simpul itulah jalur belajar diteruskan ke pokok lain yang memakai hasil efisiensi puncak dan praktis sebagai bahan mentahnya.</p>
-
+  <h4>Tujuan</h4><p>Pembaca mampu menganalisis prinsip fisis dan parameter desain pada dampak fouling sudu dan sistem filtrasi udara masuk terhadap efisiensi serta menghubungkannya dengan kinerja sistem pembangkit gas dan siklus gabungan (GTCC).</p>
+  <h4>Poin bahasan</h4><p>Pemantauan tren tekanan, temperatur, laju alir, serta daya membantu membedakan penurunan kinerja akibat fouling dari perubahan kondisi ambien (Nag, 2017).</p>
+  <h4>Definisi &amp; notasi</h4><p>Fouling menambahkan lapisan deposit dan kekasaran pada permukaan sudu, sehingga memperbesar kehilangan profil serta mengubah luas efektif dan sudut aliran. Dampaknya dapat berupa penurunan rasio tekanan, berkurangnya laju alir, dan meningkatnya kebutuhan kerja kompresor untuk kondisi operasi tertentu (Nag, 2017).</p>
+  <h4>Rumus &amp; prosedur</h4><p>Filtrasi udara masuk mengurangi partikel yang mencapai kompresor, tetapi penurunan tekanan pada filter juga menjadi bagian dari rugi tekanan sistem masuk. Pemilihan filter perlu menyeimbangkan efisiensi penangkapan partikel, kehilangan tekanan, kapasitas penampungan debu, dan kondisi lingkungan setempat.</p>
+  <h4>Contoh &amp; latihan</h4><p>Pada kondisi pembanding, daya kompresor adalah 12,0 MW. Fouling menaikkan kebutuhan daya sebesar 2,5% pada laju alir yang sama. Hitung daya setelah fouling dan daya tambahan yang diperlukan. Jawaban: daya setelah fouling $=12{,}0(1{,}025)=12{,}30$ MW; tambahan daya 0,30 MW.</p>
+  <h4>Batas Cakupan</h4><p>Fokus terbatas pada analisis dampak fouling sudu dan sistem filtrasi udara masuk terhadap efisiensi dalam lingkup kompresor aksial dan aerodinamika aliran udara tanpa menggantikan standar desain rinci pabrikan atau prosedur komisioning lapangan.</p>
+  <h4>Keterkaitan</h4><p>Melanjutkan pembahasan D. Penggunaan variable inlet guide vanes (VIGV) untuk pengaturan beban sebagai fondasi analitis bagi subbab selanjutnya pada Bab 5: Kompresor Aksial dan Aerodinamika Aliran Udara.</p>
+  <h4>Kesalahan umum</h4><p>Mengabaikan pengaruh ketidakidealan, kondisi batas lingkungan, atau satuan SI secara konsisten saat mengevaluasi dampak fouling sudu dan sistem filtrasi udara masuk terhadap efisiensi, sehingga menimbulkan galat estimasi daya maupun efisiensi termal.</p>
   </details>
-
 </details>
 
 <details>
-<summary><h2>Bab 6: Bukti dan data mengenai contoh unit di Indonesia pengantar</h2></summary>
-
-<p><em>Konteks bab:</em> Di dalam susunan buku, bab ini termasuk kelompok bahasan buku "Pembangkit Gas dan Siklus Gabungan: GTCC" (Bidang Teknik Mesin, cabang Konversi Energi dan Termofluida, kelompok Pembangkit Daya Termal dan Mesin Energi Terbarukan). Isi bab bergerak melalui pengertian contoh unit di Indonesia pengantar dan kedudukannya dalam bab ini; Besaran penentu dan hubungan dasar contoh unit di Indonesia pengantar; Mekanisme contoh unit di Indonesia pengantar langkah demi langkah; Penerapan contoh unit di Indonesia pengantar pada kasus nyata. Uraian lengkapnya mengikuti Batas Cakupan buku yang tertulis pada awal berkas, dengan bukti dan data mengenai contoh unit di Indonesia pengantar sebagai benang merah bahasannya.</p>
-
+<summary><h2>Bab 6: Ruang Bakar Turbin Gas dan Pengendalian Emisi NOx</h2></summary>
+<p><strong>Catatan:</strong> Bab ini menguraikan konfigurasi ruang bakar turbin gas, pengelolaan udara dan bahan bakar di dalam zona pembakaran, serta prinsip pengendalian emisi NOx. Urutannya menghubungkan geometri ruang bakar dengan pencampuran, kestabilan nyala, teknologi lean-premixed, dan pengaruh temperatur terhadap pembentukan NOx serta CO. Pembahasan menempatkan efisiensi pembakaran, batas operasi, dan emisi sebagai sasaran desain yang saling terkait. Materi ini relevan untuk mengevaluasi operasi ruang bakar pada pembangkit dan memahami kompromi antara kinerja termal dan kepatuhan emisi (Nag, 2017; Çengel, Boles, & Kanoğlu, 2019).</p>
   <details>
-  <summary><h3>A. Pengertian contoh unit di Indonesia pengantar dan kedudukannya dalam bab ini</h3></summary>
-
+  <summary><h3>A. Tipe ruang bakar: can, annular, dan can-annular pada unit industri</h3></summary>
+  <p><strong>Catatan:</strong> Buat tiga gambar potongan skematis can, annular, dan can-annular dengan arah aliran udara serta posisi injektor bahan bakar. Sertakan tabel ringkas tentang konfigurasi, akses inspeksi, dan ciri distribusi aliran.</p>
   <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan contoh unit di Indonesia pengantar secara tepat dalam rangkaian bukti dan data mengenai contoh unit di Indonesia pengantar. Keberhasilan subbab ini tampak ketika pembaca mengerjakan ulang pokok contoh unit di Indonesia pengantar tanpa membuka contoh dan mampu menyebutkan syarat yang membuat pengerjaannya sah.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok pengertian contoh unit di Indonesia pengantar dalam bukti dan data mengenai contoh unit di Indonesia pengantar</li>
-    <li>Pokok kedudukannya dalam bab ini pada subbab ini</li>
-    <li>Kerangka: Rankine: pompa, boiler, turbin, kondensor; dimensi hitung terkait: feedwater heater regeneratif menaikkan efisiensi beberapa persen</li>
-    <li>Fokus bahasan: batas penggunaannya di luar konteks bab ini</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Definisi kerja yang dipakai sejak subbab ini: contoh unit di Indonesia pengantar dipahami mengikuti pakem kelompok Pembangkit Daya Termal dan Mesin Energi Terbarukan — feedwater heater regeneratif menaikkan efisiensi beberapa persen. Pembaca dikenalkan pada kosakata pokoknya — contoh unit di Indonesia pengantar — beserta notasi penulisannya sebelum masuk ke pengerjaan. Bila satu lambang muncul dalam dua konteks di bukti dan data mengenai contoh unit di Indonesia pengantar, perbedaannya ditandai secara eksplisit agar tidak terbawa keliru ke subbab berikutnya.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Prosedur pada contoh unit di Indonesia pengantar bertumpu pada pakem kelompok ini: PLTA mengubah head dan debit menjadi daya rho g Q H. Setiap pemakaiannya ditulis sebagai urutan langkah yang dapat diperiksa ulang oleh pembaca lain.</p>
-  <ul>
-    <li>Tulis ulang soal contoh unit di Indonesia pengantar dengan kalimat sendiri: apa datanya, apa yang dicari.</li>
-    <li>Periksa syarat berlakunya pakem pada data tersebut dan tuliskan alasan pemilihan kaidahnya di tepi pengerjaan.</li>
-    <li>Kerjakan substitusi tahap demi tahap tanpa melompat baris, jaga konsistensi satuan dan tanda pada setiap baris.</li>
-    <li>Tutup dengan uji balik: cocokkan hasil terhadap taksiran awal dan terhadap bunyi pertanyaan semula.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Satu contoh penuh membuka subbab ini: dari situasi bukti dan data mengenai contoh unit di Indonesia pengantar diambil kasus yang memuat contoh unit di Indonesia pengantar, lalu contoh unit di Indonesia pengantar dikerjakan mengikuti pakem superheat dan reheat menaikkan suhu rata-rata penambahan kalor sampai diperoleh hasil yang ditafsirkan maknanya dalam situasi tersebut.</p>
-  <ul>
-    <li>Latihan meniru: selesaikan kasus sejajar dengan mengganti data contoh unit di Indonesia pengantar dari contoh, tanpa mengubah urutan langkahnya.</li>
-    <li>Latihan mengubah: susun ulang kasusnya sehingga contoh unit di Indonesia pengantar harus dimulai dari besaran yang berbeda, dan jelaskan penyesuaian langkahnya.</li>
-    <li>Latihan menilai: bandingkan dua pengerjaan yang sama-sama sampai ke jawaban; tentukan mana yang alasannya sah dan tulis dasar penilaiannya.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Ruang lingkup subbab ini ialah pokok judulnya di dalam bukti dan data mengenai contoh unit di Indonesia pengantar. Ruang subbab berikutnya ("Besaran penentu dan hubungan dasar contoh unit di Indonesia pengantar") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Sebagai subbab pembuka, contoh unit di Indonesia pengantar meletakkan bekal bagi seluruh rangkaian bukti dan data mengenai contoh unit di Indonesia pengantar. Ke depan, hasilnya diteruskan ke "Besaran penentu dan hubungan dasar contoh unit di Indonesia pengantar", yang memakai pokok ini sebagai langkah awal pengerjaannya. Dalam susunan cabang Konversi Energi dan Termofluida, subbab ini menempati simpul yang menghubungkan bukti dan data mengenai contoh unit di Indonesia pengantar dengan pakem siklus Brayton untuk turbin gas; gabungan dengan Rankine; menguasainya membuat pakem-pakem tetangga dalam bab ini terbaca sebagai satu kesatuan.</p>
-
+  <h4>Tujuan</h4><p>Pembaca mampu menganalisis prinsip fisis dan parameter desain pada tipe ruang bakar: can, annular, dan can-annular pada unit industri serta menghubungkannya dengan kinerja sistem pembangkit gas dan siklus gabungan (GTCC).</p>
+  <h4>Poin bahasan</h4><p>Perbandingan desain perlu memperhitungkan distribusi udara primer dan pengencer, bukan hanya bentuk fisik ruang bakar (Nag, 2017).</p>
+  <h4>Definisi &amp; notasi</h4><p>Ruang bakar tipe can menggunakan beberapa tabung pembakaran terpisah, tipe annular memakai satu saluran berbentuk cincin, sedangkan tipe can-annular menggabungkan tabung individual di dalam selubung bersama. Geometri tersebut memengaruhi panjang lintasan aliran, keseragaman distribusi bahan bakar, kebutuhan ruang, dan akses inspeksi (Heywood, 2018).</p>
+  <h4>Rumus &amp; prosedur</h4><p>Pada unit industri, pemilihan konfigurasi juga mempertimbangkan jumlah burner, pola aliran dari kompresor, pemuaian termal, dan kemudahan perawatan. Semua konfigurasi harus menghasilkan pembakaran stabil serta profil temperatur keluar yang sesuai untuk turbin.</p>
+  <h4>Contoh &amp; latihan</h4><p>Sebuah unit can-annular memiliki 12 tabung pembakaran identik dan menerima total udara 24 kg/s yang terbagi merata. Hitung laju udara rata-rata per tabung. Jawaban: $24/12=2{,}0$ kg/s per tabung.</p>
+  <h4>Batas Cakupan</h4><p>Fokus terbatas pada analisis tipe ruang bakar: can, annular, dan can-annular pada unit industri dalam lingkup ruang bakar turbin gas dan pengendalian emisi nox tanpa menggantikan standar desain rinci pabrikan atau prosedur komisioning lapangan.</p>
+  <h4>Keterkaitan</h4><p>Menjadi landasan konseptual awal pada Bab 6: Ruang Bakar Turbin Gas dan Pengendalian Emisi NOx sebelum pendalaman teknis subbab-subbab berikutnya.</p>
+  <h4>Kesalahan umum</h4><p>Mengabaikan pengaruh ketidakidealan, kondisi batas lingkungan, atau satuan SI secara konsisten saat mengevaluasi tipe ruang bakar: can, annular, dan can-annular pada unit industri, sehingga menimbulkan galat estimasi daya maupun efisiensi termal.</p>
   </details>
-
   <details>
-  <summary><h3>B. Besaran penentu dan hubungan dasar contoh unit di Indonesia pengantar</h3></summary>
-
+  <summary><h3>B. Zonasi pembakaran: zona primer, sekunder, dan dilusi gas</h3></summary>
+  <p><strong>Catatan:</strong> Gambarkan potongan memanjang ruang bakar yang menandai zona primer, sekunder, dan dilusi beserta lokasi masuk udara dan injeksi bahan bakar. Tambahkan panah aliran untuk menjelaskan pencampuran dan penurunan temperatur gas menuju keluaran.</p>
   <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan contoh unit di Indonesia pengantar secara tepat dalam rangkaian bukti dan data mengenai contoh unit di Indonesia pengantar. Tujuan ini terukur dari langkah tertulis yang lengkap pada soal setara mengenai contoh unit di Indonesia pengantar — bukan dari jawaban akhir yang ditebak tanpa alasan.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok besaran penentu dalam bukti dan data mengenai contoh unit di Indonesia pengantar</li>
-    <li>Pokok hubungan dasar contoh unit di Indonesia pengantar pada subbab ini</li>
-    <li>Kerangka: efisiensi termal PLTU batubara umumnya 35-40%; dimensi hitung terkait: feedwater heater regeneratif menaikkan efisiensi beberapa persen</li>
-    <li>Fokus bahasan: batas penggunaannya di luar konteks bab ini</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Definisi kerja yang dipakai sejak subbab ini: contoh unit di Indonesia pengantar dipahami mengikuti pakem kelompok Pembangkit Daya Termal dan Mesin Energi Terbarukan — superheat dan reheat menaikkan suhu rata-rata penambahan kalor. Unsur istilah yang menyusunnya (contoh unit di Indonesia pengantar) diurai lebih dulu, sebab kekeliruan pada bukti dan data mengenai contoh unit di Indonesia pengantar umumnya berawal dari istilah yang tertukar. Setiap lambang diperkenalkan bersama nama besaran dan satuannya, lalu dipertahankan maknanya sampai bab berakhir.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Prosedur pada contoh unit di Indonesia pengantar bertumpu pada pakem kelompok ini: Rankine: pompa, boiler, turbin, kondensor. Setiap pemakaiannya ditulis sebagai urutan langkah yang dapat diperiksa ulang oleh pembaca lain.</p>
-  <ul>
-    <li>Tulis ulang soal contoh unit di Indonesia pengantar dengan kalimat sendiri: apa datanya, apa yang dicari.</li>
-    <li>Periksa syarat berlakunya pakem pada data tersebut dan tuliskan alasan pemilihan kaidahnya di tepi pengerjaan.</li>
-    <li>Kerjakan substitusi tahap demi tahap tanpa melompat baris, jaga konsistensi satuan dan tanda pada setiap baris.</li>
-    <li>Tutup dengan uji balik: cocokkan hasil terhadap taksiran awal dan terhadap bunyi pertanyaan semula.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Satu contoh penuh membuka subbab ini: dari situasi bukti dan data mengenai contoh unit di Indonesia pengantar diambil kasus yang memuat contoh unit di Indonesia pengantar, lalu contoh unit di Indonesia pengantar dikerjakan mengikuti pakem feedwater heater regeneratif menaikkan efisiensi beberapa persen sampai diperoleh hasil yang ditafsirkan maknanya dalam situasi tersebut.</p>
-  <ul>
-    <li>Latihan meniru: selesaikan kasus sejajar dengan mengganti data contoh unit di Indonesia pengantar dari contoh, tanpa mengubah urutan langkahnya.</li>
-    <li>Latihan mengubah: susun ulang kasusnya sehingga contoh unit di Indonesia pengantar harus dimulai dari besaran yang berbeda, dan jelaskan penyesuaian langkahnya.</li>
-    <li>Latihan menilai: bandingkan dua pengerjaan yang sama-sama sampai ke jawaban; tentukan mana yang alasannya sah dan tulis dasar penilaiannya.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Ruang lingkup subbab ini ialah pokok judulnya di dalam bukti dan data mengenai contoh unit di Indonesia pengantar. Ruang subbab sebelumnya ("Pengertian contoh unit di Indonesia pengantar dan kedudukannya dalam bab ini") dan subbab berikutnya ("Mekanisme contoh unit di Indonesia pengantar langkah demi langkah") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Pengertian contoh unit di Indonesia pengantar dan kedudukannya dalam bab ini" sebagai bekal masuk; tanpa bekal itu, contoh unit di Indonesia pengantar kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Mekanisme contoh unit di Indonesia pengantar langkah demi langkah", yang memakai pokok ini sebagai langkah awal pengerjaannya. Dalam susunan cabang Konversi Energi dan Termofluida, subbab ini menempati simpul yang menghubungkan bukti dan data mengenai contoh unit di Indonesia pengantar dengan pakem faktor kapasitas menimbang keluaran nyata terhadap terpasang; menguasainya membuat pakem-pakem tetangga dalam bab ini terbaca sebagai satu kesatuan.</p>
-
-  <h4>Kesalahan umum</h4>
-  <p>Pada contoh unit di Indonesia pengantar, kekeliruan khas pembaca adalah tertukar antara contoh unit di Indonesia pengantar dan pokok tetangga dalam bab yang sama, serta lalai menuliskan satuan atau tanda pada hasil antara. Karena itu subbab ini meletakkan dua pengerjaan berdampingan — yang keliru dan yang benar — dan meminta pembaca menemukan baris pertama yang menyimpang sebelum membaca perbaikannya.</p>
-
+  <h4>Tujuan</h4><p>Pembaca mampu menganalisis prinsip fisis dan parameter desain pada zonasi pembakaran: zona primer, sekunder, dan dilusi gas serta menghubungkannya dengan kinerja sistem pembangkit gas dan siklus gabungan (GTCC).</p>
+  <h4>Poin bahasan</h4><p>Distribusi yang buruk dapat menimbulkan kantong temperatur tinggi, pembakaran tidak tuntas, atau ketidakseragaman temperatur keluar (Nag, 2017).</p>
+  <h4>Definisi &amp; notasi</h4><p>Zona primer menerima bahan bakar dan sebagian udara untuk membentuk campuran yang dapat menyala serta mempertahankan nyala. Udara sekunder masuk untuk menyelesaikan oksidasi bahan bakar dan membantu mengendalikan spesies hasil pembakaran yang belum bereaksi (Heywood, 2018).</p>
+  <h4>Rumus &amp; prosedur</h4><p>Udara dilusi kemudian menurunkan dan meratakan temperatur gas sebelum aliran memasuki turbin, sehingga temperatur logam dan pola temperatur masuk turbin dapat dikendalikan. Pembagian udara harus menjaga waktu tinggal, pencampuran, dan kecukupan oksigen di setiap zona.</p>
+  <h4>Contoh &amp; latihan</h4><p>Zona primer memiliki volume efektif 0,30 m³, menerima 2,0 kg/s udara, dan massa jenis rata-rata campuran 4,0 kg/m³. Dengan pendekatan aliran tunak, hitung waktu tinggal rata-rata berdasarkan laju alir volumetrik. Jawaban: laju volumetrik $=2{,}0/4{,}0=0{,}50$ m³/s; waktu tinggal $=0{,}30/0{,}50=0{,}60$ s.</p>
+  <h4>Batas Cakupan</h4><p>Fokus terbatas pada analisis zonasi pembakaran: zona primer, sekunder, dan dilusi gas dalam lingkup ruang bakar turbin gas dan pengendalian emisi nox tanpa menggantikan standar desain rinci pabrikan atau prosedur komisioning lapangan.</p>
+  <h4>Keterkaitan</h4><p>Melanjutkan pembahasan A. Tipe ruang bakar: can, annular, dan can-annular pada unit industri sebagai fondasi analitis bagi subbab selanjutnya pada Bab 6: Ruang Bakar Turbin Gas dan Pengendalian Emisi NOx.</p>
+  <h4>Kesalahan umum</h4><p>Mengabaikan pengaruh ketidakidealan, kondisi batas lingkungan, atau satuan SI secara konsisten saat mengevaluasi zonasi pembakaran: zona primer, sekunder, dan dilusi gas, sehingga menimbulkan galat estimasi daya maupun efisiensi termal.</p>
   </details>
-
   <details>
-  <summary><h3>C. Mekanisme contoh unit di Indonesia pengantar langkah demi langkah</h3></summary>
-
+  <summary><h3>C. Teknologi Dry Low NOx (DLN) dengan pembakaran lean-premixed</h3></summary>
+  <p><strong>Catatan:</strong> Buat skema burner lean-premixed yang menunjukkan saluran udara, injeksi bahan bakar, daerah pencampuran, dan zona nyala. Sertakan grafik konseptual temperatur puncak terhadap rasio ekuivalen serta wilayah operasi lean.</p>
   <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan contoh unit di Indonesia pengantar secara tepat dalam rangkaian bukti dan data mengenai contoh unit di Indonesia pengantar. Pada akhir subbab, pembaca sanggup membedakan contoh unit di Indonesia pengantar dari pokok tetangga dalam bab yang sama dan memilih pendekatan yang tepat untuk masing-masing di dalam bukti dan data mengenai contoh unit di Indonesia pengantar.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok mekanisme contoh unit di Indonesia pengantar langkah demi langkah dalam bukti dan data mengenai contoh unit di Indonesia pengantar</li>
-    <li>Kerangka: siklus Brayton untuk turbin gas; gabungan dengan Rankine; dimensi hitung terkait: Rankine: pompa, boiler, turbin, kondensor</li>
-    <li>Fokus bahasan: cara memeriksa kebenaran hasil pada pokok ini</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Pengertian pokok yang dikunci di subbab ini ialah contoh unit di Indonesia pengantar, dibaca persis dalam pakem kelompok Pembangkit Daya Termal dan Mesin Energi Terbarukan: faktor kapasitas menimbang keluaran nyata terhadap terpasang. Istilah penyusunnya — contoh unit di Indonesia pengantar — didefinisikan satu per satu sebelum dipakai, dan istilah yang mirip tetapi berlainan makna ditegaskan batasnya terhadap pokok tetangga di dalam bukti dan data mengenai contoh unit di Indonesia pengantar. Notasi serta singkatan ditulis lengkap saat pertama kali muncul (nama besaran, simbol, dan satuannya bila ada), kemudian dipakai secara konsisten sampai akhir bab; lambang yang sama tidak dibiarkan bergeser arti antar subbab.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Rumus tumpuan subbab ini adalah pakem kelompok berikut: PLTA mengubah head dan debit menjadi daya rho g Q H. Hubungan itu dipakai hanya setelah syarat pada data terpenuhi, bukan dihafal lepas dari konteks contoh unit di Indonesia pengantar.</p>
-  <ul>
-    <li>Catat besaran yang diketahui dan yang ditanyakan pada contoh unit di Indonesia pengantar, lengkap dengan satuan dan tandanya.</li>
-    <li>Tentukan kaidah dari pakem di atas yang syaratnya cocok dengan data; bila syaratnya tidak terpenuhi, kembali ke definisi pada label sebelumnya.</li>
-    <li>Ganti nilai ke dalam rumus selangkah demi selangkah — satu baris untuk satu operasi — supaya titik kekeliruan mudah dilacak.</li>
-    <li>Periksa hasil dengan taksiran kasar dan dengan memasukkannya kembali ke hubungan awal; hasil baru diterima bila kedua pemeriksaan itu lolos.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Contoh yang dikerjakan sampai tuntas memakai sebuah soal terstruktur tentang bukti dan data mengenai contoh unit di Indonesia pengantar yang memuat contoh unit di Indonesia pengantar: diketahui dan ditanyakan ditulis lebih dulu, pakem feedwater heater regeneratif menaikkan efisiensi beberapa persen diterapkan pada contoh unit di Indonesia pengantar baris demi baris disertai alasan tiap langkah, dan hasil akhirnya ditafsirkan kembali ke bunyi soal — tidak berhenti pada angka.</p>
-  <ul>
-    <li>Soal tiruan: kerjakan kembali contoh dengan data pada contoh unit di Indonesia pengantar diganti; selesaikan sebelum membuka pembahasan.</li>
-    <li>Soal ubahan: tukar besaran yang ditanyakan pada contoh unit di Indonesia pengantar, lalu tunjukkan langkah mana yang berubah karenanya.</li>
-    <li>Soal penalaran: periksa pengerjaan teman yang disediakan di subbab ini, temukan baris pertamanya yang keliru, dan perbaiki dengan alasan tertulis.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Di sini bukti dan data mengenai contoh unit di Indonesia pengantar dibatasi pada pokok judul subbab ini saja. Ruang subbab sebelumnya ("Besaran penentu dan hubungan dasar contoh unit di Indonesia pengantar") dan subbab berikutnya ("Penerapan contoh unit di Indonesia pengantar pada kasus nyata") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Besaran penentu dan hubungan dasar contoh unit di Indonesia pengantar" sebagai bekal masuk; tanpa bekal itu, contoh unit di Indonesia pengantar kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Penerapan contoh unit di Indonesia pengantar pada kasus nyata", yang memakai pokok ini sebagai langkah awal pengerjaannya. Pada peta cabang Konversi Energi dan Termofluida, pokok ini bertumpu pada pakem Rankine: pompa, boiler, turbin, kondensor dan menjadi prasyarat membaca pakem lain dalam bab yang sama.</p>
-
-  <h4>Kesalahan umum</h4>
-  <p>Kekeliruan yang paling sering muncul pada contoh unit di Indonesia pengantar ialah melompat ke hitungan sebelum memeriksa syarat kaidah yang dipakai (PLTA mengubah head dan debit menjadi daya rho g Q H); hasilnya tampak rapi padahal tidak berlaku. Subbab ini menandai titik periksa syarat itu secara eksplisit dan menampilkan satu pengerjaan keliru yang lalu diperbaiki baris demi baris.</p>
-
+  <h4>Tujuan</h4><p>Pembaca mampu menganalisis prinsip fisis dan parameter desain pada teknologi dry low nox (dln) dengan pembakaran lean-premixed serta menghubungkannya dengan kinerja sistem pembangkit gas dan siklus gabungan (GTCC).</p>
+  <h4>Poin bahasan</h4><p>Keberhasilan DLN bergantung pada distribusi campuran dan kendali operasi, bukan hanya penurunan temperatur rata-rata (Nag, 2017; Heywood, 2018).</p>
+  <h4>Definisi &amp; notasi</h4><p>Teknologi DLN menekan pembentukan NOx dengan membakar campuran udara-bahan bakar yang telah dicampur terlebih dahulu dan dibuat ramping, sehingga puncak temperatur nyala dapat dikurangi. Rasio ekuivalen $\phi$ didefinisikan sebagai rasio bahan bakar-udara aktual dibagi rasio stoikiometrik; campuran lean memiliki $\phi kurang dari 1$ (Heywood, 2018).</p>
+  <h4>Rumus &amp; prosedur</h4><p>Pencampuran awal yang baik membantu menghindari daerah lokal yang kaya bahan bakar dan bertemperatur tinggi, tetapi menuntut pengendalian kestabilan nyala serta pencegahan flashback. Sistem sering menggunakan tahapan operasi atau pembagian aliran untuk mempertahankan kestabilan pada berbagai beban.</p>
+  <h4>Contoh &amp; latihan</h4><p>Bahan bakar gas mempunyai rasio udara-bahan bakar stoikiometrik 17,2 kg/kg. Jika rasio aktual adalah 31,3 kg udara/kg bahan bakar, hitung rasio ekuivalen $\phi$. Jawaban: $\phi=17{,}2/31{,}3=0{,}55$; campuran berada pada kondisi lean.</p>
+  <h4>Batas Cakupan</h4><p>Fokus terbatas pada analisis teknologi dry low nox (dln) dengan pembakaran lean-premixed dalam lingkup ruang bakar turbin gas dan pengendalian emisi nox tanpa menggantikan standar desain rinci pabrikan atau prosedur komisioning lapangan.</p>
+  <h4>Keterkaitan</h4><p>Melanjutkan pembahasan B. Zonasi pembakaran: zona primer, sekunder, dan dilusi gas sebagai fondasi analitis bagi subbab selanjutnya pada Bab 6: Ruang Bakar Turbin Gas dan Pengendalian Emisi NOx.</p>
+  <h4>Kesalahan umum</h4><p>Mengabaikan pengaruh ketidakidealan, kondisi batas lingkungan, atau satuan SI secara konsisten saat mengevaluasi teknologi dry low nox (dln) dengan pembakaran lean-premixed, sehingga menimbulkan galat estimasi daya maupun efisiensi termal.</p>
   </details>
-
   <details>
-  <summary><h3>D. Penerapan contoh unit di Indonesia pengantar pada kasus nyata</h3></summary>
-
+  <summary><h3>D. Stabilitas nyala, flashback, blowout, dan dinamika pembakaran</h3></summary>
+  <p><strong>Catatan:</strong> Buat skema burner yang menandai arah aliran dan rambat nyala untuk kondisi stabil, flashback, dan blowout. Tambahkan diagram tekanan terhadap waktu yang membandingkan pembakaran stabil dan osilasi tekanan.</p>
   <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan contoh unit di Indonesia pengantar secara tepat dalam rangkaian bukti dan data mengenai contoh unit di Indonesia pengantar. Pada akhir subbab, pembaca sanggup membedakan contoh unit di Indonesia pengantar dari pokok tetangga dalam bab yang sama dan memilih pendekatan yang tepat untuk masing-masing di dalam bukti dan data mengenai contoh unit di Indonesia pengantar.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok penerapan contoh unit di Indonesia pengantar pada kasus nyata dalam bukti dan data mengenai contoh unit di Indonesia pengantar</li>
-    <li>Kerangka: siklus Brayton untuk turbin gas; gabungan dengan Rankine; kerangka kerja terkait: faktor kapasitas menimbang keluaran nyata terhadap terpasang</li>
-    <li>Fokus bahasan: cara memeriksa kebenaran hasil pada pokok ini</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Subbab ini membuka dengan menegaskan arti contoh unit di Indonesia pengantar sebagaimana dirumuskan pakem kelompok Pembangkit Daya Termal dan Mesin Energi Terbarukan: siklus Brayton untuk turbin gas; gabungan dengan Rankine. Pembaca dikenalkan pada kosakata pokoknya — contoh unit di Indonesia pengantar — beserta notasi penulisannya sebelum masuk ke pengerjaan. Bila satu lambang muncul dalam dua konteks di bukti dan data mengenai contoh unit di Indonesia pengantar, perbedaannya ditandai secara eksplisit agar tidak terbawa keliru ke subbab berikutnya.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Kaidah hitung yang mengatur contoh unit di Indonesia pengantar diringkas oleh pakem kelompok berikut: faktor kapasitas menimbang keluaran nyata terhadap terpasang. Subbab ini menurunkan kaidah itu dari definisi, lalu memakainya dalam prosedur baku berikut.</p>
-  <ul>
-    <li>Berangkat dari definisi contoh unit di Indonesia pengantar pada label sebelumnya, tuliskan hubungan yang menghubungkan besaran diketahui dengan yang ditanyakan.</li>
-    <li>Susun data ke bentuk yang diminta kaidah (samakan satuan, rapikan tanda, kelompokkan suku sejenis bila ada).</li>
-    <li>Jalankan prosedur baris demi baris; di setiap pergantian baris, sebutkan kaidah yang dipakai agar pengerjaan dapat diaudit.</li>
-    <li>Nilai hasil dengan dua cara: taksiran kewajaran dan pengerjaan balik dari jawaban menuju data awal.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Contoh terpandu pada subbab ini menuntaskan satu kasus contoh unit di Indonesia pengantar dari awal sampai akhir: rumusan soal, penerapan pakem feedwater heater regeneratif menaikkan efisiensi beberapa persen pada contoh unit di Indonesia pengantar, sampai penafsiran hasil — setiap baris hitungan diberi keterangan kaidah yang sedang dipakai.</p>
-  <ul>
-    <li>Kerjakan soal dengan pola contoh tetapi data contoh unit di Indonesia pengantar yang baru; kunci hanya memuat hasil akhir, jadi langkah harus ditulis lengkap.</li>
-    <li>Buat satu soal setara tentang contoh unit di Indonesia pengantar dari konteks bab ini, tukarkan dengan pembaca lain, dan nilai pengerjaannya memakai daftar periksa subbab ini.</li>
-    <li>Tutup subbab dengan satu soal campuran yang memadukan subbab ini dengan subbab sebelumnya dalam bab yang sama.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Subbab ini hanya membahas pokok pada judulnya dalam bukti dan data mengenai contoh unit di Indonesia pengantar. Ruang subbab sebelumnya ("Mekanisme contoh unit di Indonesia pengantar langkah demi langkah") dan subbab berikutnya ("Salah tafsir yang lazim mengenai contoh unit di Indonesia pengantar") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Mekanisme contoh unit di Indonesia pengantar langkah demi langkah" sebagai bekal masuk; tanpa bekal itu, contoh unit di Indonesia pengantar kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Salah tafsir yang lazim mengenai contoh unit di Indonesia pengantar", yang memakai pokok ini sebagai langkah awal pengerjaannya. Kedudukan subbab ini pada cabang Konversi Energi dan Termofluida ditopang oleh pakem Rankine: pompa, boiler, turbin, kondensor; dari simpul itulah jalur belajar diteruskan ke pokok lain yang memakai hasil contoh unit di Indonesia pengantar sebagai bahan mentahnya.</p>
-
-  <h4>Kesalahan umum</h4>
-  <p>Notasi pada contoh unit di Indonesia pengantar rawan disalahbaca ketika lambang yang sama dipakai untuk dua makna berbeda saat konteksnya bergeser di dalam bukti dan data mengenai contoh unit di Indonesia pengantar. Subbab ini menegaskan kembali arti tiap lambang saat pertama muncul, menekankan pakem faktor kapasitas menimbang keluaran nyata terhadap terpasang, dan menutup dengan daftar kekeliruan tulis yang wajib dihindari pembaca.</p>
-
+  <h4>Tujuan</h4><p>Pembaca mampu menganalisis prinsip fisis dan parameter desain pada stabilitas nyala, flashback, blowout, dan dinamika pembakaran serta menghubungkannya dengan kinerja sistem pembangkit gas dan siklus gabungan (GTCC).</p>
+  <h4>Poin bahasan</h4><p>Desain burner dan strategi kendali harus menjaga margin operasi terhadap kedua batas nyala sekaligus membatasi amplitudo pulsasi tekanan (Nag, 2017; Heywood, 2018).</p>
+  <h4>Definisi &amp; notasi</h4><p>Stabilitas nyala ditentukan oleh keseimbangan antara kecepatan rambat nyala, kecepatan aliran lokal, pencampuran, dan pelepasan panas. Flashback terjadi ketika nyala merambat ke arah hulu dan memasuki saluran premiks, sedangkan blowout terjadi ketika aliran atau kondisi campuran tidak lagi mampu mempertahankan nyala (Heywood, 2018).</p>
+  <h4>Rumus &amp; prosedur</h4><p>Perubahan beban, tekanan, temperatur masuk, dan komposisi bahan bakar dapat menggeser batas stabilitas. Dinamika pembakaran muncul ketika fluktuasi pelepasan panas berkopel dengan gelombang tekanan ruang bakar, sehingga dapat menghasilkan osilasi yang merusak.</p>
+  <h4>Contoh &amp; latihan</h4><p>Pada suatu kondisi, kecepatan aliran rata-rata di saluran premiks adalah 35 m/s dan kecepatan rambat nyala efektif ke arah hulu adalah 8 m/s. Hitung margin sederhana kecepatan aliran terhadap rambat nyala, dengan asumsi keduanya searah pada garis aliran yang sama. Jawaban: margin $=35-8=27$ m/s; hasil ini bukan pengganti kriteria desain flashback lokal.</p>
+  <h4>Batas Cakupan</h4><p>Fokus terbatas pada analisis stabilitas nyala, flashback, blowout, dan dinamika pembakaran dalam lingkup ruang bakar turbin gas dan pengendalian emisi nox tanpa menggantikan standar desain rinci pabrikan atau prosedur komisioning lapangan.</p>
+  <h4>Keterkaitan</h4><p>Melanjutkan pembahasan C. Teknologi Dry Low NOx (DLN) dengan pembakaran lean-premixed sebagai fondasi analitis bagi subbab selanjutnya pada Bab 6: Ruang Bakar Turbin Gas dan Pengendalian Emisi NOx.</p>
+  <h4>Kesalahan umum</h4><p>Mengabaikan pengaruh ketidakidealan, kondisi batas lingkungan, atau satuan SI secara konsisten saat mengevaluasi stabilitas nyala, flashback, blowout, dan dinamika pembakaran, sehingga menimbulkan galat estimasi daya maupun efisiensi termal.</p>
   </details>
-
   <details>
-  <summary><h3>E. Salah tafsir yang lazim mengenai contoh unit di Indonesia pengantar</h3></summary>
-
+  <summary><h3>E. Korelasi temperatur nyala adiabatik dengan emisi NOx dan CO</h3></summary>
+  <p><strong>Catatan:</strong> Sajikan grafik konseptual kecenderungan NOx termal dan CO terhadap temperatur nyala, dengan penanda bahwa kurva bersifat kualitatif dan bergantung kondisi pembakaran. Tambahkan tabel variabel yang memengaruhi temperatur adiabatik, waktu tinggal, dan kecenderungan emisi.</p>
   <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan contoh unit di Indonesia pengantar secara tepat dalam rangkaian bukti dan data mengenai contoh unit di Indonesia pengantar. Pembaca dinyatakan tuntas bila sanggup memeriksa kewajaran hasil contoh unit di Indonesia pengantar dan menunjukkan letak kekeliruan pada pengerjaan yang sengaja dibuat menyimpang.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok salah tafsir yang lazim mengenai contoh unit di Indonesia pengantar dalam bukti dan data mengenai contoh unit di Indonesia pengantar</li>
-    <li>Kerangka: siklus Brayton untuk turbin gas; gabungan dengan Rankine; dimensi hitung terkait: PLTA mengubah head dan debit menjadi daya rho g Q H</li>
-    <li>Fokus bahasan: bagian pembentuknya beserta hubungan antarunsur</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Definisi kerja yang dipakai sejak subbab ini: contoh unit di Indonesia pengantar dipahami mengikuti pakem kelompok Pembangkit Daya Termal dan Mesin Energi Terbarukan — Rankine: pompa, boiler, turbin, kondensor. Pembaca dikenalkan pada kosakata pokoknya — contoh unit di Indonesia pengantar — beserta notasi penulisannya sebelum masuk ke pengerjaan. Bila satu lambang muncul dalam dua konteks di bukti dan data mengenai contoh unit di Indonesia pengantar, perbedaannya ditandai secara eksplisit agar tidak terbawa keliru ke subbab berikutnya.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Prosedur pada contoh unit di Indonesia pengantar bertumpu pada pakem kelompok ini: superheat dan reheat menaikkan suhu rata-rata penambahan kalor. Setiap pemakaiannya ditulis sebagai urutan langkah yang dapat diperiksa ulang oleh pembaca lain.</p>
-  <ul>
-    <li>Tulis ulang soal contoh unit di Indonesia pengantar dengan kalimat sendiri: apa datanya, apa yang dicari.</li>
-    <li>Periksa syarat berlakunya pakem pada data tersebut dan tuliskan alasan pemilihan kaidahnya di tepi pengerjaan.</li>
-    <li>Kerjakan substitusi tahap demi tahap tanpa melompat baris, jaga konsistensi satuan dan tanda pada setiap baris.</li>
-    <li>Tutup dengan uji balik: cocokkan hasil terhadap taksiran awal dan terhadap bunyi pertanyaan semula.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Satu contoh penuh membuka subbab ini: dari situasi bukti dan data mengenai contoh unit di Indonesia pengantar diambil kasus yang memuat contoh unit di Indonesia pengantar, lalu contoh unit di Indonesia pengantar dikerjakan mengikuti pakem efisiensi termal PLTU batubara umumnya 35-40% sampai diperoleh hasil yang ditafsirkan maknanya dalam situasi tersebut.</p>
-  <ul>
-    <li>Latihan meniru: selesaikan kasus sejajar dengan mengganti data contoh unit di Indonesia pengantar dari contoh, tanpa mengubah urutan langkahnya.</li>
-    <li>Latihan mengubah: susun ulang kasusnya sehingga contoh unit di Indonesia pengantar harus dimulai dari besaran yang berbeda, dan jelaskan penyesuaian langkahnya.</li>
-    <li>Latihan menilai: bandingkan dua pengerjaan yang sama-sama sampai ke jawaban; tentukan mana yang alasannya sah dan tulis dasar penilaiannya.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Subbab ini hanya membahas pokok pada judulnya dalam bukti dan data mengenai contoh unit di Indonesia pengantar. Ruang subbab sebelumnya ("Penerapan contoh unit di Indonesia pengantar pada kasus nyata") dan subbab berikutnya ("Pertanyaan terbuka terkait contoh unit di Indonesia pengantar") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Penerapan contoh unit di Indonesia pengantar pada kasus nyata" sebagai bekal masuk; tanpa bekal itu, contoh unit di Indonesia pengantar kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Pertanyaan terbuka terkait contoh unit di Indonesia pengantar", yang memakai pokok ini sebagai langkah awal pengerjaannya. Dalam susunan cabang Konversi Energi dan Termofluida, subbab ini menempati simpul yang menghubungkan bukti dan data mengenai contoh unit di Indonesia pengantar dengan pakem PLTA mengubah head dan debit menjadi daya rho g Q H; menguasainya membuat pakem-pakem tetangga dalam bab ini terbaca sebagai satu kesatuan.</p>
-
-  <h4>Kesalahan umum</h4>
-  <p>Pada contoh unit di Indonesia pengantar, kekeliruan khas pembaca adalah tertukar antara contoh unit di Indonesia pengantar dan pokok tetangga dalam bab yang sama, serta lalai menuliskan satuan atau tanda pada hasil antara. Karena itu subbab ini meletakkan dua pengerjaan berdampingan — yang keliru dan yang benar — dan meminta pembaca menemukan baris pertama yang menyimpang sebelum membaca perbaikannya.</p>
-
+  <h4>Tujuan</h4><p>Pembaca mampu menganalisis prinsip fisis dan parameter desain pada korelasi temperatur nyala adiabatik dengan emisi nox dan co serta menghubungkannya dengan kinerja sistem pembangkit gas dan siklus gabungan (GTCC).</p>
+  <h4>Poin bahasan</h4><p>Nilai emisi aktual harus ditentukan dari pengukuran atau model pembakaran yang sesuai, bukan disimpulkan hanya dari temperatur rata-rata (Nag, 2017; Heywood, 2018).</p>
+  <h4>Definisi &amp; notasi</h4><p>Temperatur nyala adiabatik merupakan temperatur teoritis hasil pembakaran tanpa perpindahan panas ke lingkungan, dengan nilai yang dipengaruhi oleh komposisi campuran, tekanan, temperatur awal, dan disosiasi kimia. Pada umumnya, kenaikan temperatur puncak mempercepat pembentukan NOx termal, terutama karena laju reaksi pembentukannya sangat sensitif terhadap temperatur (Heywood, 2018).</p>
+  <h4>Rumus &amp; prosedur</h4><p>Sebaliknya, penurunan temperatur atau waktu tinggal yang terlalu singkat dapat menghambat oksidasi sempurna dan meningkatkan emisi CO. Oleh karena itu, pengendalian emisi memerlukan kompromi antara temperatur puncak, waktu tinggal, pencampuran, dan kecukupan oksigen.</p>
+  <h4>Contoh &amp; latihan</h4><p>Untuk analisis awal, temperatur nyala adiabatik pada kondisi A adalah 2.100 K dan pada kondisi B turun 100 K setelah penyesuaian campuran. Hitung temperatur kondisi B dan perubahan relatif terhadap kondisi A; jelaskan arah kecenderungan NOx. Jawaban: $T_{ad,B}=2.000$ K; penurunan relatif $=100/2.100\times100\%=4{,}76\%$; kecenderungan NOx termal menurun, tetapi besar penurunan emisi tidak dapat ditentukan dari persentase temperatur saja.</p>
+  <h4>Batas Cakupan</h4><p>Fokus terbatas pada analisis korelasi temperatur nyala adiabatik dengan emisi nox dan co dalam lingkup ruang bakar turbin gas dan pengendalian emisi nox tanpa menggantikan standar desain rinci pabrikan atau prosedur komisioning lapangan.</p>
+  <h4>Keterkaitan</h4><p>Melanjutkan pembahasan D. Stabilitas nyala, flashback, blowout, dan dinamika pembakaran sebagai fondasi analitis bagi subbab selanjutnya pada Bab 6: Ruang Bakar Turbin Gas dan Pengendalian Emisi NOx.</p>
+  <h4>Kesalahan umum</h4><p>Mengabaikan pengaruh ketidakidealan, kondisi batas lingkungan, atau satuan SI secara konsisten saat mengevaluasi korelasi temperatur nyala adiabatik dengan emisi nox dan co, sehingga menimbulkan galat estimasi daya maupun efisiensi termal.</p>
   </details>
-
-  <details>
-  <summary><h3>F. Pertanyaan terbuka terkait contoh unit di Indonesia pengantar</h3></summary>
-
-  <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan contoh unit di Indonesia pengantar secara tepat dalam rangkaian bukti dan data mengenai contoh unit di Indonesia pengantar. Pada akhir subbab, pembaca sanggup membedakan contoh unit di Indonesia pengantar dari pokok tetangga dalam bab yang sama dan memilih pendekatan yang tepat untuk masing-masing di dalam bukti dan data mengenai contoh unit di Indonesia pengantar.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok pertanyaan terbuka terkait contoh unit di Indonesia pengantar dalam bukti dan data mengenai contoh unit di Indonesia pengantar</li>
-    <li>Kerangka: Rankine: pompa, boiler, turbin, kondensor; dimensi hitung terkait: feedwater heater regeneratif menaikkan efisiensi beberapa persen</li>
-    <li>Fokus bahasan: besaran penentu hasil pada pokok ini</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Definisi kerja yang dipakai sejak subbab ini: contoh unit di Indonesia pengantar dipahami mengikuti pakem kelompok Pembangkit Daya Termal dan Mesin Energi Terbarukan — faktor kapasitas menimbang keluaran nyata terhadap terpasang. Unsur istilah yang menyusunnya (contoh unit di Indonesia pengantar) diurai lebih dulu, sebab kekeliruan pada bukti dan data mengenai contoh unit di Indonesia pengantar umumnya berawal dari istilah yang tertukar. Setiap lambang diperkenalkan bersama nama besaran dan satuannya, lalu dipertahankan maknanya sampai bab berakhir.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Prosedur pada contoh unit di Indonesia pengantar bertumpu pada pakem kelompok ini: efisiensi termal PLTU batubara umumnya 35-40%. Setiap pemakaiannya ditulis sebagai urutan langkah yang dapat diperiksa ulang oleh pembaca lain.</p>
-  <ul>
-    <li>Tulis ulang soal contoh unit di Indonesia pengantar dengan kalimat sendiri: apa datanya, apa yang dicari.</li>
-    <li>Periksa syarat berlakunya pakem pada data tersebut dan tuliskan alasan pemilihan kaidahnya di tepi pengerjaan.</li>
-    <li>Kerjakan substitusi tahap demi tahap tanpa melompat baris, jaga konsistensi satuan dan tanda pada setiap baris.</li>
-    <li>Tutup dengan uji balik: cocokkan hasil terhadap taksiran awal dan terhadap bunyi pertanyaan semula.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Satu contoh penuh membuka subbab ini: dari situasi bukti dan data mengenai contoh unit di Indonesia pengantar diambil kasus yang memuat contoh unit di Indonesia pengantar, lalu contoh unit di Indonesia pengantar dikerjakan mengikuti pakem Rankine: pompa, boiler, turbin, kondensor sampai diperoleh hasil yang ditafsirkan maknanya dalam situasi tersebut.</p>
-  <ul>
-    <li>Latihan meniru: selesaikan kasus sejajar dengan mengganti data contoh unit di Indonesia pengantar dari contoh, tanpa mengubah urutan langkahnya.</li>
-    <li>Latihan mengubah: susun ulang kasusnya sehingga contoh unit di Indonesia pengantar harus dimulai dari besaran yang berbeda, dan jelaskan penyesuaian langkahnya.</li>
-    <li>Latihan menilai: bandingkan dua pengerjaan yang sama-sama sampai ke jawaban; tentukan mana yang alasannya sah dan tulis dasar penilaiannya.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Di sini bukti dan data mengenai contoh unit di Indonesia pengantar dibatasi pada pokok judul subbab ini saja. Ruang subbab sebelumnya ("Salah tafsir yang lazim mengenai contoh unit di Indonesia pengantar") dan subbab berikutnya ("Teknik pengukuran yang terkait dengan contoh unit di Indonesia pengantar") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Salah tafsir yang lazim mengenai contoh unit di Indonesia pengantar" sebagai bekal masuk; tanpa bekal itu, contoh unit di Indonesia pengantar kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Teknik pengukuran yang terkait dengan contoh unit di Indonesia pengantar", yang memakai pokok ini sebagai langkah awal pengerjaannya. Dalam susunan cabang Konversi Energi dan Termofluida, subbab ini menempati simpul yang menghubungkan bukti dan data mengenai contoh unit di Indonesia pengantar dengan pakem PLTA mengubah head dan debit menjadi daya rho g Q H; menguasainya membuat pakem-pakem tetangga dalam bab ini terbaca sebagai satu kesatuan.</p>
-
-  </details>
-
-  <details>
-  <summary><h3>G. Teknik pengukuran yang terkait dengan contoh unit di Indonesia pengantar</h3></summary>
-
-  <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan contoh unit di Indonesia pengantar secara tepat dalam rangkaian bukti dan data mengenai contoh unit di Indonesia pengantar. Pada akhir subbab, pembaca sanggup membedakan contoh unit di Indonesia pengantar dari pokok tetangga dalam bab yang sama dan memilih pendekatan yang tepat untuk masing-masing di dalam bukti dan data mengenai contoh unit di Indonesia pengantar.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok teknik pengukuran yang terkait dengan contoh unit di Indonesia pengantar dalam bukti dan data mengenai contoh unit di Indonesia pengantar</li>
-    <li>Kerangka: superheat dan reheat menaikkan suhu rata-rata penambahan kalor; kerangka kerja terkait: feedwater heater regeneratif menaikkan efisiensi beberapa persen</li>
-    <li>Fokus bahasan: penerapannya pada contoh dalam bab yang sama</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Subbab ini membuka dengan menegaskan arti contoh unit di Indonesia pengantar sebagaimana dirumuskan pakem kelompok Pembangkit Daya Termal dan Mesin Energi Terbarukan: PLTA mengubah head dan debit menjadi daya rho g Q H. Istilah penyusunnya — contoh unit di Indonesia pengantar — didefinisikan satu per satu sebelum dipakai, dan istilah yang mirip tetapi berlainan makna ditegaskan batasnya terhadap pokok tetangga di dalam bukti dan data mengenai contoh unit di Indonesia pengantar. Notasi serta singkatan ditulis lengkap saat pertama kali muncul (nama besaran, simbol, dan satuannya bila ada), kemudian dipakai secara konsisten sampai akhir bab; lambang yang sama tidak dibiarkan bergeser arti antar subbab.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Kaidah hitung yang mengatur contoh unit di Indonesia pengantar diringkas oleh pakem kelompok berikut: Rankine: pompa, boiler, turbin, kondensor. Subbab ini menurunkan kaidah itu dari definisi, lalu memakainya dalam prosedur baku berikut.</p>
-  <ul>
-    <li>Berangkat dari definisi contoh unit di Indonesia pengantar pada label sebelumnya, tuliskan hubungan yang menghubungkan besaran diketahui dengan yang ditanyakan.</li>
-    <li>Susun data ke bentuk yang diminta kaidah (samakan satuan, rapikan tanda, kelompokkan suku sejenis bila ada).</li>
-    <li>Jalankan prosedur baris demi baris; di setiap pergantian baris, sebutkan kaidah yang dipakai agar pengerjaan dapat diaudit.</li>
-    <li>Nilai hasil dengan dua cara: taksiran kewajaran dan pengerjaan balik dari jawaban menuju data awal.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Contoh terpandu pada subbab ini menuntaskan satu kasus contoh unit di Indonesia pengantar dari awal sampai akhir: rumusan soal, penerapan pakem superheat dan reheat menaikkan suhu rata-rata penambahan kalor pada contoh unit di Indonesia pengantar, sampai penafsiran hasil — setiap baris hitungan diberi keterangan kaidah yang sedang dipakai.</p>
-  <ul>
-    <li>Kerjakan soal dengan pola contoh tetapi data contoh unit di Indonesia pengantar yang baru; kunci hanya memuat hasil akhir, jadi langkah harus ditulis lengkap.</li>
-    <li>Buat satu soal setara tentang contoh unit di Indonesia pengantar dari konteks bab ini, tukarkan dengan pembaca lain, dan nilai pengerjaannya memakai daftar periksa subbab ini.</li>
-    <li>Tutup subbab dengan satu soal campuran yang memadukan subbab ini dengan subbab sebelumnya dalam bab yang sama.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Subbab ini hanya membahas pokok pada judulnya dalam bukti dan data mengenai contoh unit di Indonesia pengantar. Ruang subbab sebelumnya ("Pertanyaan terbuka terkait contoh unit di Indonesia pengantar") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Pertanyaan terbuka terkait contoh unit di Indonesia pengantar" sebagai bekal masuk; tanpa bekal itu, contoh unit di Indonesia pengantar kehilangan titik berangkatnya. Sebagai subbab penutup bab, pokok ini merangkum bekal bukti dan data mengenai contoh unit di Indonesia pengantar untuk dipakai pada bab berikutnya, "Teknik analisis terkait perbandingan Rankine versus Brayton versus GTCC". Kedudukan subbab ini pada cabang Konversi Energi dan Termofluida ditopang oleh pakem feedwater heater regeneratif menaikkan efisiensi beberapa persen; dari simpul itulah jalur belajar diteruskan ke pokok lain yang memakai hasil contoh unit di Indonesia pengantar sebagai bahan mentahnya.</p>
-
-  <h4>Kesalahan umum</h4>
-  <p>Notasi pada contoh unit di Indonesia pengantar rawan disalahbaca ketika lambang yang sama dipakai untuk dua makna berbeda saat konteksnya bergeser di dalam bukti dan data mengenai contoh unit di Indonesia pengantar. Subbab ini menegaskan kembali arti tiap lambang saat pertama muncul, menekankan pakem Rankine: pompa, boiler, turbin, kondensor, dan menutup dengan daftar kekeliruan tulis yang wajib dihindari pembaca.</p>
-
-  </details>
-
 </details>
 
 <details>
-<summary><h2>Bab 7: Teknik analisis terkait perbandingan Rankine versus Brayton versus GTCC</h2></summary>
-
-<p><em>Konteks bab:</em> Bab ini merupakan satu rangkaian bahasan dalam buku "Pembangkit Gas dan Siklus Gabungan: GTCC" (Bidang Teknik Mesin, cabang Konversi Energi dan Termofluida, kelompok Pembangkit Daya Termal dan Mesin Energi Terbarukan). Isi bab bergerak melalui bukti, data, dan contoh pendukung perbandingan Rankine versus Brayton versus GTCC; Batas keabsahan dan kegagalan model perbandingan Rankine versus Brayton versus GTCC; Pertanyaan terbuka terkait perbandingan Rankine versus Brayton versus GTCC; Sejarah singkat pemahaman tentang perbandingan Rankine versus Brayton versus GTCC. Uraian lengkapnya mengikuti Batas Cakupan buku yang tertulis pada awal berkas, dengan teknik analisis terkait perbandingan Rankine versus Brayton versus GTCC sebagai benang merah bahasannya.</p>
-
+<summary><h2>Bab 7: Turbin Ekspansi, Material Superalloy, dan Pendinginan Sudu</h2></summary>
+<p><strong>Catatan:</strong> Bab ini menghubungkan kelas turbin gas dan temperatur pembakaran dengan tuntutan material serta pengelolaan panas pada sudu turbin. Pembahasan bergerak dari superalloy dan pelapis penghalang termal menuju mekanisme pendinginan sudu, lalu menilai konsekuensi termodinamik aliran pendingin. Pemahaman ini relevan untuk menilai batas operasi, efisiensi, dan keandalan turbin gas dalam pembangkit GTCC (Nag, 2017; Çengel, Boles, & Kanoğlu, 2019).</p>
   <details>
-  <summary><h3>A. Bukti, data, dan contoh pendukung perbandingan Rankine versus Brayton versus GTCC</h3></summary>
-
+  <summary><h3>A. Klasifikasi kelas turbin gas (E, F, G, H, J) berdasarkan firing temperature</h3></summary>
+  <p><strong>Catatan:</strong> Buat tabel kelas E–J dengan kolom rentang firing temperature yang diberi label sebagai kisaran ilustratif dan kolom catatan bahwa klasifikasi produsen berbeda. Sertakan skema lintasan gas dari ruang bakar ke sudu pertama untuk menunjukkan lokasi definisi temperatur.</p>
   <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan perbandingan Rankine versus Brayton versus GTCC secara tepat dalam rangkaian teknik analisis terkait perbandingan Rankine versus Brayton versus GTCC. Tujuan ini terukur dari langkah tertulis yang lengkap pada soal setara mengenai perbandingan Rankine versus Brayton versus GTCC — bukan dari jawaban akhir yang ditebak tanpa alasan.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok bukti dalam teknik analisis terkait perbandingan Rankine versus Brayton versus GTCC</li>
-    <li>Pokok data pada subbab ini</li>
-    <li>Pokok dan contoh pendukung perbandingan Rankine versus Brayton versus GTCC pada subbab ini</li>
-    <li>Kerangka: PLTA mengubah head dan debit menjadi daya rho g Q H; kerangka kerja terkait: superheat dan reheat menaikkan suhu rata-rata penambahan kalor</li>
-    <li>Fokus bahasan: batas penggunaannya di luar konteks bab ini</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Pengertian pokok yang dikunci di subbab ini ialah perbandingan Rankine versus Brayton versus GTCC, dibaca persis dalam pakem kelompok Pembangkit Daya Termal dan Mesin Energi Terbarukan: siklus Brayton untuk turbin gas; gabungan dengan Rankine. Unsur istilah yang menyusunnya (perbandingan Rankine versus Brayton versus GTCC) diurai lebih dulu, sebab kekeliruan pada teknik analisis terkait perbandingan Rankine versus Brayton versus GTCC umumnya berawal dari istilah yang tertukar. Setiap lambang diperkenalkan bersama nama besaran dan satuannya, lalu dipertahankan maknanya sampai bab berakhir.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Rumus tumpuan subbab ini adalah pakem kelompok berikut: Rankine: pompa, boiler, turbin, kondensor. Hubungan itu dipakai hanya setelah syarat pada data terpenuhi, bukan dihafal lepas dari konteks perbandingan Rankine versus Brayton versus GTCC.</p>
-  <ul>
-    <li>Catat besaran yang diketahui dan yang ditanyakan pada perbandingan Rankine versus Brayton versus GTCC, lengkap dengan satuan dan tandanya.</li>
-    <li>Tentukan kaidah dari pakem di atas yang syaratnya cocok dengan data; bila syaratnya tidak terpenuhi, kembali ke definisi pada label sebelumnya.</li>
-    <li>Ganti nilai ke dalam rumus selangkah demi selangkah — satu baris untuk satu operasi — supaya titik kekeliruan mudah dilacak.</li>
-    <li>Periksa hasil dengan taksiran kasar dan dengan memasukkannya kembali ke hubungan awal; hasil baru diterima bila kedua pemeriksaan itu lolos.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Contoh yang dikerjakan sampai tuntas memakai sebuah soal terstruktur tentang teknik analisis terkait perbandingan Rankine versus Brayton versus GTCC yang memuat perbandingan Rankine versus Brayton versus GTCC: diketahui dan ditanyakan ditulis lebih dulu, pakem PLTA mengubah head dan debit menjadi daya rho g Q H diterapkan pada perbandingan Rankine versus Brayton versus GTCC baris demi baris disertai alasan tiap langkah, dan hasil akhirnya ditafsirkan kembali ke bunyi soal — tidak berhenti pada angka.</p>
-  <ul>
-    <li>Soal tiruan: kerjakan kembali contoh dengan data pada perbandingan Rankine versus Brayton versus GTCC diganti; selesaikan sebelum membuka pembahasan.</li>
-    <li>Soal ubahan: tukar besaran yang ditanyakan pada perbandingan Rankine versus Brayton versus GTCC, lalu tunjukkan langkah mana yang berubah karenanya.</li>
-    <li>Soal penalaran: periksa pengerjaan teman yang disediakan di subbab ini, temukan baris pertamanya yang keliru, dan perbaiki dengan alasan tertulis.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Subbab ini hanya membahas pokok pada judulnya dalam teknik analisis terkait perbandingan Rankine versus Brayton versus GTCC. Ruang subbab berikutnya ("Batas keabsahan dan kegagalan model perbandingan Rankine versus Brayton versus GTCC") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Sebagai subbab pembuka, perbandingan Rankine versus Brayton versus GTCC meletakkan bekal bagi seluruh rangkaian teknik analisis terkait perbandingan Rankine versus Brayton versus GTCC. Ke depan, hasilnya diteruskan ke "Batas keabsahan dan kegagalan model perbandingan Rankine versus Brayton versus GTCC", yang memakai pokok ini sebagai langkah awal pengerjaannya. Pada peta cabang Konversi Energi dan Termofluida, pokok ini bertumpu pada pakem superheat dan reheat menaikkan suhu rata-rata penambahan kalor dan menjadi prasyarat membaca pakem lain dalam bab yang sama.</p>
-
+  <h4>Tujuan</h4><p>Pembaca mampu menganalisis prinsip fisis dan parameter desain pada klasifikasi kelas turbin gas (e, f, g, h, j) berdasarkan firing temperature serta menghubungkannya dengan kinerja sistem pembangkit gas dan siklus gabungan (GTCC).</p>
+  <h4>Poin bahasan</h4><p>Kajian teknis meliputi mekanisme kerja, parameter operasi utama, dan implikasi efisiensi pada topik klasifikasi kelas turbin gas (e, f, g, h, j) berdasarkan firing temperature.</p>
+  <h4>Definisi &amp; notasi</h4><p>Kelas E, F, G, H, dan J lazim dipakai untuk membedakan generasi desain turbin, tetapi batas temperatur firing tidak seragam antarprodusen sehingga perlu merujuk spesifikasi unit. Temperatur masuk turbin, yang sering dinyatakan sebagai firing temperature atau temperatur gas sebelum ekspansi, tidak identik dengan temperatur logam sudu karena terdapat pendinginan dan gradien temperatur (Nag, 2017).</p>
+  <h4>Rumus &amp; prosedur</h4><p>Kenaikan temperatur firing umumnya meningkatkan kerja spesifik turbin dan potensi efisiensi siklus, tetapi memperbesar beban termal, kebutuhan pendinginan, dan tuntutan material. Dalam analisis siklus Brayton, dampaknya dapat ditelusuri melalui temperatur masuk turbin $T_3$ dan rasio tekanan $r_p$, dengan tetap memperhitungkan efisiensi komponen dan batas temperatur material (Nag, 2017; Çengel, Boles, & Kanoğlu, 2019).</p>
+  <h4>Contoh &amp; latihan</h4><p>Sebuah unit kelas F beroperasi pada firing temperature 1.400 °C, sedangkan batas operasi evaluasi kelas yang lebih tinggi diasumsikan 1.500 °C. Hitung kenaikan temperatur absolut dalam K dan persentasenya terhadap temperatur awal dalam K. Jawaban: kenaikan 100 K; temperatur awal 1.673,15 K, sehingga kenaikan relatif sekitar 5,98%.</p>
+  <h4>Batas Cakupan</h4><p>Fokus terbatas pada analisis klasifikasi kelas turbin gas (e, f, g, h, j) berdasarkan firing temperature dalam lingkup turbin ekspansi, material superalloy, dan pendinginan sudu tanpa menggantikan standar desain rinci pabrikan atau prosedur komisioning lapangan.</p>
+  <h4>Keterkaitan</h4><p>Menjadi landasan konseptual awal pada Bab 7: Turbin Ekspansi, Material Superalloy, dan Pendinginan Sudu sebelum pendalaman teknis subbab-subbab berikutnya.</p>
+  <h4>Kesalahan umum</h4><p>Mengabaikan pengaruh ketidakidealan, kondisi batas lingkungan, atau satuan SI secara konsisten saat mengevaluasi klasifikasi kelas turbin gas (e, f, g, h, j) berdasarkan firing temperature, sehingga menimbulkan galat estimasi daya maupun efisiensi termal.</p>
   </details>
-
   <details>
-  <summary><h3>B. Batas keabsahan dan kegagalan model perbandingan Rankine versus Brayton versus GTCC</h3></summary>
-
+  <summary><h3>B. Material superalloy berbasis nikel dan kristal tunggal (single-crystal)</h3></summary>
+  <p><strong>Catatan:</strong> Gambarkan perbandingan skematis mikrostruktur polikristalin dan kristal tunggal, termasuk arah pertumbuhan kristal serta lokasi batas butir. Tambahkan diagram konseptual fase matriks $γ$ dan presipitat $γ'$ tanpa mengklaim komposisi paduan khusus.</p>
   <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan perbandingan Rankine versus Brayton versus GTCC secara tepat dalam rangkaian teknik analisis terkait perbandingan Rankine versus Brayton versus GTCC. Keberhasilan subbab ini tampak ketika pembaca mengerjakan ulang pokok perbandingan Rankine versus Brayton versus GTCC tanpa membuka contoh dan mampu menyebutkan syarat yang membuat pengerjaannya sah.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok batas keabsahan dalam teknik analisis terkait perbandingan Rankine versus Brayton versus GTCC</li>
-    <li>Pokok kegagalan model perbandingan Rankine versus Brayton versus GTCC pada subbab ini</li>
-    <li>Kerangka: superheat dan reheat menaikkan suhu rata-rata penambahan kalor; dimensi hitung terkait: Rankine: pompa, boiler, turbin, kondensor</li>
-    <li>Fokus bahasan: bagian pembentuknya beserta hubungan antarunsur</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Definisi kerja yang dipakai sejak subbab ini: perbandingan Rankine versus Brayton versus GTCC dipahami mengikuti pakem kelompok Pembangkit Daya Termal dan Mesin Energi Terbarukan — siklus Brayton untuk turbin gas; gabungan dengan Rankine. Pembaca dikenalkan pada kosakata pokoknya — perbandingan Rankine versus Brayton versus GTCC — beserta notasi penulisannya sebelum masuk ke pengerjaan. Bila satu lambang muncul dalam dua konteks di teknik analisis terkait perbandingan Rankine versus Brayton versus GTCC, perbedaannya ditandai secara eksplisit agar tidak terbawa keliru ke subbab berikutnya.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Prosedur pada perbandingan Rankine versus Brayton versus GTCC bertumpu pada pakem kelompok ini: Rankine: pompa, boiler, turbin, kondensor. Setiap pemakaiannya ditulis sebagai urutan langkah yang dapat diperiksa ulang oleh pembaca lain.</p>
-  <ul>
-    <li>Tulis ulang soal perbandingan Rankine versus Brayton versus GTCC dengan kalimat sendiri: apa datanya, apa yang dicari.</li>
-    <li>Periksa syarat berlakunya pakem pada data tersebut dan tuliskan alasan pemilihan kaidahnya di tepi pengerjaan.</li>
-    <li>Kerjakan substitusi tahap demi tahap tanpa melompat baris, jaga konsistensi satuan dan tanda pada setiap baris.</li>
-    <li>Tutup dengan uji balik: cocokkan hasil terhadap taksiran awal dan terhadap bunyi pertanyaan semula.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Satu contoh penuh membuka subbab ini: dari situasi teknik analisis terkait perbandingan Rankine versus Brayton versus GTCC diambil kasus yang memuat perbandingan Rankine versus Brayton versus GTCC, lalu perbandingan Rankine versus Brayton versus GTCC dikerjakan mengikuti pakem efisiensi termal PLTU batubara umumnya 35-40% sampai diperoleh hasil yang ditafsirkan maknanya dalam situasi tersebut.</p>
-  <ul>
-    <li>Latihan meniru: selesaikan kasus sejajar dengan mengganti data perbandingan Rankine versus Brayton versus GTCC dari contoh, tanpa mengubah urutan langkahnya.</li>
-    <li>Latihan mengubah: susun ulang kasusnya sehingga perbandingan Rankine versus Brayton versus GTCC harus dimulai dari besaran yang berbeda, dan jelaskan penyesuaian langkahnya.</li>
-    <li>Latihan menilai: bandingkan dua pengerjaan yang sama-sama sampai ke jawaban; tentukan mana yang alasannya sah dan tulis dasar penilaiannya.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Subbab ini hanya membahas pokok pada judulnya dalam teknik analisis terkait perbandingan Rankine versus Brayton versus GTCC. Ruang subbab sebelumnya ("Bukti, data, dan contoh pendukung perbandingan Rankine versus Brayton versus GTCC") dan subbab berikutnya ("Pertanyaan terbuka terkait perbandingan Rankine versus Brayton versus GTCC") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Bukti, data, dan contoh pendukung perbandingan Rankine versus Brayton versus GTCC" sebagai bekal masuk; tanpa bekal itu, perbandingan Rankine versus Brayton versus GTCC kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Pertanyaan terbuka terkait perbandingan Rankine versus Brayton versus GTCC", yang memakai pokok ini sebagai langkah awal pengerjaannya. Dalam susunan cabang Konversi Energi dan Termofluida, subbab ini menempati simpul yang menghubungkan teknik analisis terkait perbandingan Rankine versus Brayton versus GTCC dengan pakem PLTA mengubah head dan debit menjadi daya rho g Q H; menguasainya membuat pakem-pakem tetangga dalam bab ini terbaca sebagai satu kesatuan.</p>
-
+  <h4>Tujuan</h4><p>Pembaca mampu menganalisis prinsip fisis dan parameter desain pada material superalloy berbasis nikel dan kristal tunggal (single-crystal) serta menghubungkannya dengan kinerja sistem pembangkit gas dan siklus gabungan (GTCC).</p>
+  <h4>Poin bahasan</h4><p>Kajian teknis meliputi mekanisme kerja, parameter operasi utama, dan implikasi efisiensi pada topik material superalloy berbasis nikel dan kristal tunggal (single-crystal).</p>
+  <h4>Definisi &amp; notasi</h4><p>Superalloy berbasis nikel mempertahankan kekuatan pada temperatur tinggi melalui penguatan larutan padat dan presipitat fase $γ'$, serta dirancang agar tahan terhadap oksidasi dan korosi panas. Pada sudu kristal tunggal, batas butir yang dapat menjadi jalur deformasi merayap dan difusi dihilangkan sepanjang arah pertumbuhan kristal yang dipilih (Nag, 2017).</p>
+  <h4>Rumus &amp; prosedur</h4><p>Pemilihan orientasi kristal dan komposisi paduan menyeimbangkan kekuatan merayap, ketahanan lelah termal, kemampuan fabrikasi, dan stabilitas mikrostruktur. Temperatur logam dan tegangan sentrifugal bersama-sama menentukan umur, sehingga data material harus dievaluasi pada kondisi operasi aktual, bukan hanya dari temperatur gas (Nag, 2017).</p>
+  <h4>Contoh &amp; latihan</h4><p>Sudu sepanjang 0,12 m mengalami beda temperatur 700 K dan mempunyai koefisien muai linear efektif $13\times10^{-6}$ K$^{-1}$. Hitung pertambahan panjang bebasnya dengan $\Delta L=\alpha L\Delta T$. Jawaban: $\Delta L=0,001092$ m atau sekitar 1,09 mm; ini adalah pemuaian bebas, bukan deformasi sudu yang terkekang.</p>
+  <h4>Batas Cakupan</h4><p>Fokus terbatas pada analisis material superalloy berbasis nikel dan kristal tunggal (single-crystal) dalam lingkup turbin ekspansi, material superalloy, dan pendinginan sudu tanpa menggantikan standar desain rinci pabrikan atau prosedur komisioning lapangan.</p>
+  <h4>Keterkaitan</h4><p>Melanjutkan pembahasan A. Klasifikasi kelas turbin gas (E, F, G, H, J) berdasarkan firing temperature sebagai fondasi analitis bagi subbab selanjutnya pada Bab 7: Turbin Ekspansi, Material Superalloy, dan Pendinginan Sudu.</p>
+  <h4>Kesalahan umum</h4><p>Mengabaikan pengaruh ketidakidealan, kondisi batas lingkungan, atau satuan SI secara konsisten saat mengevaluasi material superalloy berbasis nikel dan kristal tunggal (single-crystal), sehingga menimbulkan galat estimasi daya maupun efisiensi termal.</p>
   </details>
-
   <details>
-  <summary><h3>C. Pertanyaan terbuka terkait perbandingan Rankine versus Brayton versus GTCC</h3></summary>
-
+  <summary><h3>C. Pelapisan penghalang termal (Thermal Barrier Coating/TBC)</h3></summary>
+  <p><strong>Catatan:</strong> Buat penampang berlapis yang memperlihatkan gas panas, TBC, lapisan ikat, substrat superalloy, serta arah fluks panas. Sertakan grafik profil temperatur melintasi lapisan dengan asumsi konduksi satu dimensi.</p>
   <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan perbandingan Rankine versus Brayton versus GTCC secara tepat dalam rangkaian teknik analisis terkait perbandingan Rankine versus Brayton versus GTCC. Pembaca dinyatakan tuntas bila sanggup memeriksa kewajaran hasil perbandingan Rankine versus Brayton versus GTCC dan menunjukkan letak kekeliruan pada pengerjaan yang sengaja dibuat menyimpang.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok pertanyaan terbuka terkait perbandingan Rankine versus Brayton versus GTCC dalam teknik analisis terkait perbandingan Rankine versus Brayton versus GTCC</li>
-    <li>Kerangka: feedwater heater regeneratif menaikkan efisiensi beberapa persen; kerangka kerja terkait: superheat dan reheat menaikkan suhu rata-rata penambahan kalor</li>
-    <li>Fokus bahasan: cara memeriksa kebenaran hasil pada pokok ini</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Pengertian pokok yang dikunci di subbab ini ialah perbandingan Rankine versus Brayton versus GTCC, dibaca persis dalam pakem kelompok Pembangkit Daya Termal dan Mesin Energi Terbarukan: siklus Brayton untuk turbin gas; gabungan dengan Rankine. Istilah penyusunnya — perbandingan Rankine versus Brayton versus GTCC — didefinisikan satu per satu sebelum dipakai, dan istilah yang mirip tetapi berlainan makna ditegaskan batasnya terhadap pokok tetangga di dalam teknik analisis terkait perbandingan Rankine versus Brayton versus GTCC. Notasi serta singkatan ditulis lengkap saat pertama kali muncul (nama besaran, simbol, dan satuannya bila ada), kemudian dipakai secara konsisten sampai akhir bab; lambang yang sama tidak dibiarkan bergeser arti antar subbab.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Rumus tumpuan subbab ini adalah pakem kelompok berikut: Rankine: pompa, boiler, turbin, kondensor. Hubungan itu dipakai hanya setelah syarat pada data terpenuhi, bukan dihafal lepas dari konteks perbandingan Rankine versus Brayton versus GTCC.</p>
-  <ul>
-    <li>Catat besaran yang diketahui dan yang ditanyakan pada perbandingan Rankine versus Brayton versus GTCC, lengkap dengan satuan dan tandanya.</li>
-    <li>Tentukan kaidah dari pakem di atas yang syaratnya cocok dengan data; bila syaratnya tidak terpenuhi, kembali ke definisi pada label sebelumnya.</li>
-    <li>Ganti nilai ke dalam rumus selangkah demi selangkah — satu baris untuk satu operasi — supaya titik kekeliruan mudah dilacak.</li>
-    <li>Periksa hasil dengan taksiran kasar dan dengan memasukkannya kembali ke hubungan awal; hasil baru diterima bila kedua pemeriksaan itu lolos.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Contoh yang dikerjakan sampai tuntas memakai sebuah soal terstruktur tentang teknik analisis terkait perbandingan Rankine versus Brayton versus GTCC yang memuat perbandingan Rankine versus Brayton versus GTCC: diketahui dan ditanyakan ditulis lebih dulu, pakem feedwater heater regeneratif menaikkan efisiensi beberapa persen diterapkan pada perbandingan Rankine versus Brayton versus GTCC baris demi baris disertai alasan tiap langkah, dan hasil akhirnya ditafsirkan kembali ke bunyi soal — tidak berhenti pada angka.</p>
-  <ul>
-    <li>Soal tiruan: kerjakan kembali contoh dengan data pada perbandingan Rankine versus Brayton versus GTCC diganti; selesaikan sebelum membuka pembahasan.</li>
-    <li>Soal ubahan: tukar besaran yang ditanyakan pada perbandingan Rankine versus Brayton versus GTCC, lalu tunjukkan langkah mana yang berubah karenanya.</li>
-    <li>Soal penalaran: periksa pengerjaan teman yang disediakan di subbab ini, temukan baris pertamanya yang keliru, dan perbaiki dengan alasan tertulis.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Subbab ini hanya membahas pokok pada judulnya dalam teknik analisis terkait perbandingan Rankine versus Brayton versus GTCC. Ruang subbab sebelumnya ("Batas keabsahan dan kegagalan model perbandingan Rankine versus Brayton versus GTCC") dan subbab berikutnya ("Sejarah singkat pemahaman tentang perbandingan Rankine versus Brayton versus GTCC") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Batas keabsahan dan kegagalan model perbandingan Rankine versus Brayton versus GTCC" sebagai bekal masuk; tanpa bekal itu, perbandingan Rankine versus Brayton versus GTCC kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Sejarah singkat pemahaman tentang perbandingan Rankine versus Brayton versus GTCC", yang memakai pokok ini sebagai langkah awal pengerjaannya. Pada peta cabang Konversi Energi dan Termofluida, pokok ini bertumpu pada pakem superheat dan reheat menaikkan suhu rata-rata penambahan kalor dan menjadi prasyarat membaca pakem lain dalam bab yang sama.</p>
-
+  <h4>Tujuan</h4><p>Pembaca mampu menganalisis prinsip fisis dan parameter desain pada pelapisan penghalang termal (thermal barrier coating/tbc) serta menghubungkannya dengan kinerja sistem pembangkit gas dan siklus gabungan (GTCC).</p>
+  <h4>Poin bahasan</h4><p>Kajian teknis meliputi mekanisme kerja, parameter operasi utama, dan implikasi efisiensi pada topik pelapisan penghalang termal (thermal barrier coating/tbc).</p>
+  <h4>Definisi &amp; notasi</h4><p>TBC adalah sistem pelapis yang mengurangi fluks panas menuju substrat logam melalui lapisan keramik berkonduktivitas termal rendah, umumnya di atas lapisan ikat yang mendukung adhesi dan ketahanan oksidasi. Pada pendekatan konduksi satu dimensi tunak, tahanan termal lapisan adalah $R''=t/k$ dan fluks panas memenuhi $q''=\Delta T/\sum R''$ (Nag, 2017).</p>
+  <h4>Rumus &amp; prosedur</h4><p>Ketebalan, konduktivitas, porositas, dan integritas antarmuka menentukan penurunan temperatur substrat, sementara siklus termal dapat memicu retak atau pengelupasan. TBC tidak menggantikan pendinginan internal; keduanya bekerja bersama untuk membatasi temperatur logam pada kondisi gas panas (Nag, 2017).</p>
+  <h4>Contoh &amp; latihan</h4><p>Lapisan TBC memiliki ketebalan 0,50 mm dan konduktivitas 1,2 W/(m·K), dengan beda temperatur melintasinya 300 K. Hitung fluks panas konduksi ideal menggunakan $q''=k\Delta T/t$. Jawaban: $q''=720.000$ W/m² atau 720 kW/m²; nilai ini mengabaikan tahanan lapisan lain dan efek transien.</p>
+  <h4>Batas Cakupan</h4><p>Fokus terbatas pada analisis pelapisan penghalang termal (thermal barrier coating/tbc) dalam lingkup turbin ekspansi, material superalloy, dan pendinginan sudu tanpa menggantikan standar desain rinci pabrikan atau prosedur komisioning lapangan.</p>
+  <h4>Keterkaitan</h4><p>Melanjutkan pembahasan B. Material superalloy berbasis nikel dan kristal tunggal (single-crystal) sebagai fondasi analitis bagi subbab selanjutnya pada Bab 7: Turbin Ekspansi, Material Superalloy, dan Pendinginan Sudu.</p>
+  <h4>Kesalahan umum</h4><p>Mengabaikan pengaruh ketidakidealan, kondisi batas lingkungan, atau satuan SI secara konsisten saat mengevaluasi pelapisan penghalang termal (thermal barrier coating/tbc), sehingga menimbulkan galat estimasi daya maupun efisiensi termal.</p>
   </details>
-
   <details>
-  <summary><h3>D. Sejarah singkat pemahaman tentang perbandingan Rankine versus Brayton versus GTCC</h3></summary>
-
+  <summary><h3>D. Teknik pendinginan sudu: konveksi internal, impingement, dan film cooling</h3></summary>
+  <p><strong>Catatan:</strong> Buat tiga skema berdampingan untuk saluran konveksi internal, jet impingement, dan lubang film cooling pada permukaan sudu. Gunakan panah untuk arah aliran dan gradasi warna untuk membedakan gas panas, udara pendingin, dan logam.</p>
   <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan perbandingan Rankine versus Brayton versus GTCC secara tepat dalam rangkaian teknik analisis terkait perbandingan Rankine versus Brayton versus GTCC. Tujuan ini terukur dari langkah tertulis yang lengkap pada soal setara mengenai perbandingan Rankine versus Brayton versus GTCC — bukan dari jawaban akhir yang ditebak tanpa alasan.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok sejarah singkat pemahaman tentang perbandingan Rankine versus Brayton versus GTCC dalam teknik analisis terkait perbandingan Rankine versus Brayton versus GTCC</li>
-    <li>Kerangka: efisiensi termal PLTU batubara umumnya 35-40%; dimensi hitung terkait: feedwater heater regeneratif menaikkan efisiensi beberapa persen</li>
-    <li>Fokus bahasan: bagian pembentuknya beserta hubungan antarunsur</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Definisi kerja yang dipakai sejak subbab ini: perbandingan Rankine versus Brayton versus GTCC dipahami mengikuti pakem kelompok Pembangkit Daya Termal dan Mesin Energi Terbarukan — siklus Brayton untuk turbin gas; gabungan dengan Rankine. Pembaca dikenalkan pada kosakata pokoknya — perbandingan Rankine versus Brayton versus GTCC — beserta notasi penulisannya sebelum masuk ke pengerjaan. Bila satu lambang muncul dalam dua konteks di teknik analisis terkait perbandingan Rankine versus Brayton versus GTCC, perbedaannya ditandai secara eksplisit agar tidak terbawa keliru ke subbab berikutnya.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Prosedur pada perbandingan Rankine versus Brayton versus GTCC bertumpu pada pakem kelompok ini: Rankine: pompa, boiler, turbin, kondensor. Setiap pemakaiannya ditulis sebagai urutan langkah yang dapat diperiksa ulang oleh pembaca lain.</p>
-  <ul>
-    <li>Tulis ulang soal perbandingan Rankine versus Brayton versus GTCC dengan kalimat sendiri: apa datanya, apa yang dicari.</li>
-    <li>Periksa syarat berlakunya pakem pada data tersebut dan tuliskan alasan pemilihan kaidahnya di tepi pengerjaan.</li>
-    <li>Kerjakan substitusi tahap demi tahap tanpa melompat baris, jaga konsistensi satuan dan tanda pada setiap baris.</li>
-    <li>Tutup dengan uji balik: cocokkan hasil terhadap taksiran awal dan terhadap bunyi pertanyaan semula.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Satu contoh penuh membuka subbab ini: dari situasi teknik analisis terkait perbandingan Rankine versus Brayton versus GTCC diambil kasus yang memuat perbandingan Rankine versus Brayton versus GTCC, lalu perbandingan Rankine versus Brayton versus GTCC dikerjakan mengikuti pakem feedwater heater regeneratif menaikkan efisiensi beberapa persen sampai diperoleh hasil yang ditafsirkan maknanya dalam situasi tersebut.</p>
-  <ul>
-    <li>Latihan meniru: selesaikan kasus sejajar dengan mengganti data perbandingan Rankine versus Brayton versus GTCC dari contoh, tanpa mengubah urutan langkahnya.</li>
-    <li>Latihan mengubah: susun ulang kasusnya sehingga perbandingan Rankine versus Brayton versus GTCC harus dimulai dari besaran yang berbeda, dan jelaskan penyesuaian langkahnya.</li>
-    <li>Latihan menilai: bandingkan dua pengerjaan yang sama-sama sampai ke jawaban; tentukan mana yang alasannya sah dan tulis dasar penilaiannya.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Di sini teknik analisis terkait perbandingan Rankine versus Brayton versus GTCC dibatasi pada pokok judul subbab ini saja. Ruang subbab sebelumnya ("Pertanyaan terbuka terkait perbandingan Rankine versus Brayton versus GTCC") dan subbab berikutnya ("Teknik pengukuran yang terkait dengan perbandingan Rankine versus Brayton versus GTCC") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Pertanyaan terbuka terkait perbandingan Rankine versus Brayton versus GTCC" sebagai bekal masuk; tanpa bekal itu, perbandingan Rankine versus Brayton versus GTCC kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Teknik pengukuran yang terkait dengan perbandingan Rankine versus Brayton versus GTCC", yang memakai pokok ini sebagai langkah awal pengerjaannya. Dalam susunan cabang Konversi Energi dan Termofluida, subbab ini menempati simpul yang menghubungkan teknik analisis terkait perbandingan Rankine versus Brayton versus GTCC dengan pakem PLTA mengubah head dan debit menjadi daya rho g Q H; menguasainya membuat pakem-pakem tetangga dalam bab ini terbaca sebagai satu kesatuan.</p>
-
+  <h4>Tujuan</h4><p>Pembaca mampu menganalisis prinsip fisis dan parameter desain pada teknik pendinginan sudu: konveksi internal, impingement, dan film cooling serta menghubungkannya dengan kinerja sistem pembangkit gas dan siklus gabungan (GTCC).</p>
+  <h4>Poin bahasan</h4><p>Kajian teknis meliputi mekanisme kerja, parameter operasi utama, dan implikasi efisiensi pada topik teknik pendinginan sudu: konveksi internal, impingement, dan film cooling.</p>
+  <h4>Definisi &amp; notasi</h4><p>Pendinginan konveksi internal mengalirkan udara kompresor melalui saluran di dalam sudu, sehingga panas berpindah dari dinding ke udara dengan laju lokal yang dapat ditulis $q=hA(T_w-T_c)$. Impingement menggunakan jet udara yang menumbuk permukaan internal untuk menaikkan koefisien perpindahan panas, terutama pada daerah tertentu seperti dinding depan sudu (Nag, 2017).</p>
+  <h4>Rumus &amp; prosedur</h4><p>Film cooling mengeluarkan udara melalui lubang pada permukaan sehingga terbentuk lapisan pelindung yang menurunkan paparan langsung logam terhadap gas panas. Kinerja gabungan bergantung pada distribusi lubang, rasio momentum jet, debit pendingin, dan kehilangan tekanan; udara pendingin juga mengurangi massa yang tersedia untuk ekspansi utama (Nag, 2017).</p>
+  <h4>Contoh &amp; latihan</h4><p>Permukaan internal seluas 0,025 m² memiliki $h=900$ W/(m²·K), temperatur dinding 900 K, dan temperatur udara pendingin 700 K. Hitung laju panas yang diserap udara dengan $\dot Q=hA(T_w-T_c)$. Jawaban: $\dot Q=4.500$ W atau 4,5 kW.</p>
+  <h4>Batas Cakupan</h4><p>Fokus terbatas pada analisis teknik pendinginan sudu: konveksi internal, impingement, dan film cooling dalam lingkup turbin ekspansi, material superalloy, dan pendinginan sudu tanpa menggantikan standar desain rinci pabrikan atau prosedur komisioning lapangan.</p>
+  <h4>Keterkaitan</h4><p>Melanjutkan pembahasan C. Pelapisan penghalang termal (Thermal Barrier Coating/TBC) sebagai fondasi analitis bagi subbab selanjutnya pada Bab 7: Turbin Ekspansi, Material Superalloy, dan Pendinginan Sudu.</p>
+  <h4>Kesalahan umum</h4><p>Mengabaikan pengaruh ketidakidealan, kondisi batas lingkungan, atau satuan SI secara konsisten saat mengevaluasi teknik pendinginan sudu: konveksi internal, impingement, dan film cooling, sehingga menimbulkan galat estimasi daya maupun efisiensi termal.</p>
   </details>
-
   <details>
-  <summary><h3>E. Teknik pengukuran yang terkait dengan perbandingan Rankine versus Brayton versus GTCC</h3></summary>
-
+  <summary><h3>E. Dampak kehilangan tekanan pendinginan terhadap efisiensi termal siklus</h3></summary>
+  <p><strong>Catatan:</strong> Sajikan diagram alir ekstraksi udara dari kompresor menuju saluran sudu dan titik injeksi ke turbin, dengan penanda tekanan sebelum dan sesudah rugi. Tambahkan grafik sensitivitas efisiensi Brayton ideal terhadap $r_p$ dan tegaskan bahwa kurva tersebut bukan model lengkap turbin berpendingin.</p>
   <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan perbandingan Rankine versus Brayton versus GTCC secara tepat dalam rangkaian teknik analisis terkait perbandingan Rankine versus Brayton versus GTCC. Pada akhir subbab, pembaca sanggup membedakan perbandingan Rankine versus Brayton versus GTCC dari pokok tetangga dalam bab yang sama dan memilih pendekatan yang tepat untuk masing-masing di dalam teknik analisis terkait perbandingan Rankine versus Brayton versus GTCC.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok teknik pengukuran yang terkait dengan perbandingan Rankine versus Brayton versus GTCC dalam teknik analisis terkait perbandingan Rankine versus Brayton versus GTCC</li>
-    <li>Kerangka: feedwater heater regeneratif menaikkan efisiensi beberapa persen; kerangka kerja terkait: efisiensi termal PLTU batubara umumnya 35-40%</li>
-    <li>Fokus bahasan: bagian pembentuknya beserta hubungan antarunsur</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Pengertian pokok yang dikunci di subbab ini ialah perbandingan Rankine versus Brayton versus GTCC, dibaca persis dalam pakem kelompok Pembangkit Daya Termal dan Mesin Energi Terbarukan: siklus Brayton untuk turbin gas; gabungan dengan Rankine. Unsur istilah yang menyusunnya (perbandingan Rankine versus Brayton versus GTCC) diurai lebih dulu, sebab kekeliruan pada teknik analisis terkait perbandingan Rankine versus Brayton versus GTCC umumnya berawal dari istilah yang tertukar. Setiap lambang diperkenalkan bersama nama besaran dan satuannya, lalu dipertahankan maknanya sampai bab berakhir.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Rumus tumpuan subbab ini adalah pakem kelompok berikut: Rankine: pompa, boiler, turbin, kondensor. Hubungan itu dipakai hanya setelah syarat pada data terpenuhi, bukan dihafal lepas dari konteks perbandingan Rankine versus Brayton versus GTCC.</p>
-  <ul>
-    <li>Catat besaran yang diketahui dan yang ditanyakan pada perbandingan Rankine versus Brayton versus GTCC, lengkap dengan satuan dan tandanya.</li>
-    <li>Tentukan kaidah dari pakem di atas yang syaratnya cocok dengan data; bila syaratnya tidak terpenuhi, kembali ke definisi pada label sebelumnya.</li>
-    <li>Ganti nilai ke dalam rumus selangkah demi selangkah — satu baris untuk satu operasi — supaya titik kekeliruan mudah dilacak.</li>
-    <li>Periksa hasil dengan taksiran kasar dan dengan memasukkannya kembali ke hubungan awal; hasil baru diterima bila kedua pemeriksaan itu lolos.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Contoh yang dikerjakan sampai tuntas memakai sebuah soal terstruktur tentang teknik analisis terkait perbandingan Rankine versus Brayton versus GTCC yang memuat perbandingan Rankine versus Brayton versus GTCC: diketahui dan ditanyakan ditulis lebih dulu, pakem PLTA mengubah head dan debit menjadi daya rho g Q H diterapkan pada perbandingan Rankine versus Brayton versus GTCC baris demi baris disertai alasan tiap langkah, dan hasil akhirnya ditafsirkan kembali ke bunyi soal — tidak berhenti pada angka.</p>
-  <ul>
-    <li>Soal tiruan: kerjakan kembali contoh dengan data pada perbandingan Rankine versus Brayton versus GTCC diganti; selesaikan sebelum membuka pembahasan.</li>
-    <li>Soal ubahan: tukar besaran yang ditanyakan pada perbandingan Rankine versus Brayton versus GTCC, lalu tunjukkan langkah mana yang berubah karenanya.</li>
-    <li>Soal penalaran: periksa pengerjaan teman yang disediakan di subbab ini, temukan baris pertamanya yang keliru, dan perbaiki dengan alasan tertulis.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Ruang lingkup subbab ini ialah pokok judulnya di dalam teknik analisis terkait perbandingan Rankine versus Brayton versus GTCC. Ruang subbab sebelumnya ("Sejarah singkat pemahaman tentang perbandingan Rankine versus Brayton versus GTCC") dan subbab berikutnya ("Perbandingan dengan pendekatan lain dalam perbandingan Rankine versus Brayton versus GTCC") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Sejarah singkat pemahaman tentang perbandingan Rankine versus Brayton versus GTCC" sebagai bekal masuk; tanpa bekal itu, perbandingan Rankine versus Brayton versus GTCC kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Perbandingan dengan pendekatan lain dalam perbandingan Rankine versus Brayton versus GTCC", yang memakai pokok ini sebagai langkah awal pengerjaannya. Pada peta cabang Konversi Energi dan Termofluida, pokok ini bertumpu pada pakem superheat dan reheat menaikkan suhu rata-rata penambahan kalor dan menjadi prasyarat membaca pakem lain dalam bab yang sama.</p>
-
-  <h4>Kesalahan umum</h4>
-  <p>Kekeliruan yang paling sering muncul pada perbandingan Rankine versus Brayton versus GTCC ialah melompat ke hitungan sebelum memeriksa syarat kaidah yang dipakai (Rankine: pompa, boiler, turbin, kondensor); hasilnya tampak rapi padahal tidak berlaku. Subbab ini menandai titik periksa syarat itu secara eksplisit dan menampilkan satu pengerjaan keliru yang lalu diperbaiki baris demi baris.</p>
-
+  <h4>Tujuan</h4><p>Pembaca mampu menganalisis prinsip fisis dan parameter desain pada dampak kehilangan tekanan pendinginan terhadap efisiensi termal siklus serta menghubungkannya dengan kinerja sistem pembangkit gas dan siklus gabungan (GTCC).</p>
+  <h4>Poin bahasan</h4><p>Kajian teknis meliputi mekanisme kerja, parameter operasi utama, dan implikasi efisiensi pada topik dampak kehilangan tekanan pendinginan terhadap efisiensi termal siklus.</p>
+  <h4>Definisi &amp; notasi</h4><p>Udara pendingin diekstraksi dari kompresor dan harus melewati saluran serta lubang yang menimbulkan kehilangan tekanan, sehingga tekanan efektif aliran pendingin pada titik injeksi lebih rendah daripada tekanan sumbernya. Penurunan tekanan ini dapat mengurangi kemampuan film cooling dan mengubah pencampuran serta ekspansi di turbin, sementara debit ekstraksi mengurangi aliran yang menghasilkan kerja turbin (Nag, 2017).</p>
+  <h4>Rumus &amp; prosedur</h4><p>Pada siklus Brayton ideal, efisiensi termal sederhana terkait rasio tekanan melalui $\eta_{th}=1-1/r_p^{(\gamma-1)/\gamma}$, tetapi hubungan tersebut tidak menangkap seluruh penalti pendinginan, pencampuran, dan efisiensi komponen. Karena itu, evaluasi GTCC perlu membandingkan kerja bersih dan panas masuk dengan model yang memasukkan aliran ekstraksi serta rugi tekanan (Çengel, Boles, & Kanoğlu, 2019; Nag, 2017).</p>
+  <h4>Contoh &amp; latihan</h4><p>Untuk udara dengan $\gamma=1,4$, hitung efisiensi Brayton ideal pada rasio tekanan efektif $r_p=16$ dan setelah rugi tekanan menurunkannya menjadi 14,4. Gunakan $\eta_{th}=1-1/r_p^{0,286}$. Jawaban: sekitar 39,0% pada $r_p=16$ dan 37,2% pada $r_p=14,4$, turun sekitar 1,8 poin persentase; hasil ini hanya ilustrasi siklus ideal.</p>
+  <h4>Batas Cakupan</h4><p>Fokus terbatas pada analisis dampak kehilangan tekanan pendinginan terhadap efisiensi termal siklus dalam lingkup turbin ekspansi, material superalloy, dan pendinginan sudu tanpa menggantikan standar desain rinci pabrikan atau prosedur komisioning lapangan.</p>
+  <h4>Keterkaitan</h4><p>Melanjutkan pembahasan D. Teknik pendinginan sudu: konveksi internal, impingement, dan film cooling sebagai fondasi analitis bagi subbab selanjutnya pada Bab 7: Turbin Ekspansi, Material Superalloy, dan Pendinginan Sudu.</p>
+  <h4>Kesalahan umum</h4><p>Mengabaikan pengaruh ketidakidealan, kondisi batas lingkungan, atau satuan SI secara konsisten saat mengevaluasi dampak kehilangan tekanan pendinginan terhadap efisiensi termal siklus, sehingga menimbulkan galat estimasi daya maupun efisiensi termal.</p>
   </details>
-
-  <details>
-  <summary><h3>F. Perbandingan dengan pendekatan lain dalam perbandingan Rankine versus Brayton versus GTCC</h3></summary>
-
-  <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan perbandingan Rankine versus Brayton versus GTCC secara tepat dalam rangkaian teknik analisis terkait perbandingan Rankine versus Brayton versus GTCC. Tujuan ini terukur dari langkah tertulis yang lengkap pada soal setara mengenai perbandingan Rankine versus Brayton versus GTCC — bukan dari jawaban akhir yang ditebak tanpa alasan.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok perbandingan dengan pendekatan lain dalam perbandingan Rankine versus Brayton versus GTCC dalam teknik analisis terkait perbandingan Rankine versus Brayton versus GTCC</li>
-    <li>Kerangka: faktor kapasitas menimbang keluaran nyata terhadap terpasang; kerangka kerja terkait: superheat dan reheat menaikkan suhu rata-rata penambahan kalor</li>
-    <li>Fokus bahasan: batas penggunaannya di luar konteks bab ini</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Definisi kerja yang dipakai sejak subbab ini: perbandingan Rankine versus Brayton versus GTCC dipahami mengikuti pakem kelompok Pembangkit Daya Termal dan Mesin Energi Terbarukan — siklus Brayton untuk turbin gas; gabungan dengan Rankine. Pembaca dikenalkan pada kosakata pokoknya — perbandingan Rankine versus Brayton versus GTCC — beserta notasi penulisannya sebelum masuk ke pengerjaan. Bila satu lambang muncul dalam dua konteks di teknik analisis terkait perbandingan Rankine versus Brayton versus GTCC, perbedaannya ditandai secara eksplisit agar tidak terbawa keliru ke subbab berikutnya.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Prosedur pada perbandingan Rankine versus Brayton versus GTCC bertumpu pada pakem kelompok ini: Rankine: pompa, boiler, turbin, kondensor. Setiap pemakaiannya ditulis sebagai urutan langkah yang dapat diperiksa ulang oleh pembaca lain.</p>
-  <ul>
-    <li>Tulis ulang soal perbandingan Rankine versus Brayton versus GTCC dengan kalimat sendiri: apa datanya, apa yang dicari.</li>
-    <li>Periksa syarat berlakunya pakem pada data tersebut dan tuliskan alasan pemilihan kaidahnya di tepi pengerjaan.</li>
-    <li>Kerjakan substitusi tahap demi tahap tanpa melompat baris, jaga konsistensi satuan dan tanda pada setiap baris.</li>
-    <li>Tutup dengan uji balik: cocokkan hasil terhadap taksiran awal dan terhadap bunyi pertanyaan semula.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Satu contoh penuh membuka subbab ini: dari situasi teknik analisis terkait perbandingan Rankine versus Brayton versus GTCC diambil kasus yang memuat perbandingan Rankine versus Brayton versus GTCC, lalu perbandingan Rankine versus Brayton versus GTCC dikerjakan mengikuti pakem feedwater heater regeneratif menaikkan efisiensi beberapa persen sampai diperoleh hasil yang ditafsirkan maknanya dalam situasi tersebut.</p>
-  <ul>
-    <li>Latihan meniru: selesaikan kasus sejajar dengan mengganti data perbandingan Rankine versus Brayton versus GTCC dari contoh, tanpa mengubah urutan langkahnya.</li>
-    <li>Latihan mengubah: susun ulang kasusnya sehingga perbandingan Rankine versus Brayton versus GTCC harus dimulai dari besaran yang berbeda, dan jelaskan penyesuaian langkahnya.</li>
-    <li>Latihan menilai: bandingkan dua pengerjaan yang sama-sama sampai ke jawaban; tentukan mana yang alasannya sah dan tulis dasar penilaiannya.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Di sini teknik analisis terkait perbandingan Rankine versus Brayton versus GTCC dibatasi pada pokok judul subbab ini saja. Ruang subbab sebelumnya ("Teknik pengukuran yang terkait dengan perbandingan Rankine versus Brayton versus GTCC") dan subbab berikutnya ("Sintesis sementara mengenai perbandingan Rankine versus Brayton versus GTCC") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Teknik pengukuran yang terkait dengan perbandingan Rankine versus Brayton versus GTCC" sebagai bekal masuk; tanpa bekal itu, perbandingan Rankine versus Brayton versus GTCC kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Sintesis sementara mengenai perbandingan Rankine versus Brayton versus GTCC", yang memakai pokok ini sebagai langkah awal pengerjaannya. Dalam susunan cabang Konversi Energi dan Termofluida, subbab ini menempati simpul yang menghubungkan teknik analisis terkait perbandingan Rankine versus Brayton versus GTCC dengan pakem PLTA mengubah head dan debit menjadi daya rho g Q H; menguasainya membuat pakem-pakem tetangga dalam bab ini terbaca sebagai satu kesatuan.</p>
-
-  </details>
-
-  <details>
-  <summary><h3>G. Sintesis sementara mengenai perbandingan Rankine versus Brayton versus GTCC</h3></summary>
-
-  <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan perbandingan Rankine versus Brayton versus GTCC secara tepat dalam rangkaian teknik analisis terkait perbandingan Rankine versus Brayton versus GTCC. Pada akhir subbab, pembaca sanggup membedakan perbandingan Rankine versus Brayton versus GTCC dari pokok tetangga dalam bab yang sama dan memilih pendekatan yang tepat untuk masing-masing di dalam teknik analisis terkait perbandingan Rankine versus Brayton versus GTCC.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok sintesis sementara mengenai perbandingan Rankine versus Brayton versus GTCC dalam teknik analisis terkait perbandingan Rankine versus Brayton versus GTCC</li>
-    <li>Kerangka: PLTA mengubah head dan debit menjadi daya rho g Q H; kerangka kerja terkait: efisiensi termal PLTU batubara umumnya 35-40%</li>
-    <li>Fokus bahasan: butir yang diteruskan dari pokok ini ke subbab berikutnya</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Definisi kerja yang dipakai sejak subbab ini: perbandingan Rankine versus Brayton versus GTCC dipahami mengikuti pakem kelompok Pembangkit Daya Termal dan Mesin Energi Terbarukan — siklus Brayton untuk turbin gas; gabungan dengan Rankine. Istilah penyusunnya — perbandingan Rankine versus Brayton versus GTCC — didefinisikan satu per satu sebelum dipakai, dan istilah yang mirip tetapi berlainan makna ditegaskan batasnya terhadap pokok tetangga di dalam teknik analisis terkait perbandingan Rankine versus Brayton versus GTCC. Notasi serta singkatan ditulis lengkap saat pertama kali muncul (nama besaran, simbol, dan satuannya bila ada), kemudian dipakai secara konsisten sampai akhir bab; lambang yang sama tidak dibiarkan bergeser arti antar subbab.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Prosedur pada perbandingan Rankine versus Brayton versus GTCC bertumpu pada pakem kelompok ini: Rankine: pompa, boiler, turbin, kondensor. Setiap pemakaiannya ditulis sebagai urutan langkah yang dapat diperiksa ulang oleh pembaca lain.</p>
-  <ul>
-    <li>Tulis ulang soal perbandingan Rankine versus Brayton versus GTCC dengan kalimat sendiri: apa datanya, apa yang dicari.</li>
-    <li>Periksa syarat berlakunya pakem pada data tersebut dan tuliskan alasan pemilihan kaidahnya di tepi pengerjaan.</li>
-    <li>Kerjakan substitusi tahap demi tahap tanpa melompat baris, jaga konsistensi satuan dan tanda pada setiap baris.</li>
-    <li>Tutup dengan uji balik: cocokkan hasil terhadap taksiran awal dan terhadap bunyi pertanyaan semula.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Satu contoh penuh membuka subbab ini: dari situasi teknik analisis terkait perbandingan Rankine versus Brayton versus GTCC diambil kasus yang memuat perbandingan Rankine versus Brayton versus GTCC, lalu perbandingan Rankine versus Brayton versus GTCC dikerjakan mengikuti pakem faktor kapasitas menimbang keluaran nyata terhadap terpasang sampai diperoleh hasil yang ditafsirkan maknanya dalam situasi tersebut.</p>
-  <ul>
-    <li>Latihan meniru: selesaikan kasus sejajar dengan mengganti data perbandingan Rankine versus Brayton versus GTCC dari contoh, tanpa mengubah urutan langkahnya.</li>
-    <li>Latihan mengubah: susun ulang kasusnya sehingga perbandingan Rankine versus Brayton versus GTCC harus dimulai dari besaran yang berbeda, dan jelaskan penyesuaian langkahnya.</li>
-    <li>Latihan menilai: bandingkan dua pengerjaan yang sama-sama sampai ke jawaban; tentukan mana yang alasannya sah dan tulis dasar penilaiannya.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Subbab ini hanya membahas pokok pada judulnya dalam teknik analisis terkait perbandingan Rankine versus Brayton versus GTCC. Ruang subbab sebelumnya ("Perbandingan dengan pendekatan lain dalam perbandingan Rankine versus Brayton versus GTCC") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Perbandingan dengan pendekatan lain dalam perbandingan Rankine versus Brayton versus GTCC" sebagai bekal masuk; tanpa bekal itu, perbandingan Rankine versus Brayton versus GTCC kehilangan titik berangkatnya. Sebagai subbab penutup bab, pokok ini merangkum bekal teknik analisis terkait perbandingan Rankine versus Brayton versus GTCC untuk dipakai pada bab berikutnya, "Besaran dan hubungan kunci pada siklus gabungan gas–uap (PLTGU): HRSG (heat recovery steam". Dalam susunan cabang Konversi Energi dan Termofluida, subbab ini menempati simpul yang menghubungkan teknik analisis terkait perbandingan Rankine versus Brayton versus GTCC dengan pakem efisiensi termal PLTU batubara umumnya 35-40%; menguasainya membuat pakem-pakem tetangga dalam bab ini terbaca sebagai satu kesatuan.</p>
-
-  </details>
-
 </details>
 
 <details>
-<summary><h2>Bab 8: Besaran dan hubungan kunci pada siklus gabungan gas–uap (PLTGU): HRSG (heat recovery steam</h2></summary>
-
-<p><em>Konteks bab:</em> Di dalam susunan buku, bab ini termasuk kelompok bahasan buku "Pembangkit Gas dan Siklus Gabungan: GTCC" (Bidang Teknik Mesin, cabang Konversi Energi dan Termofluida, kelompok Pembangkit Daya Termal dan Mesin Energi Terbarukan). Isi bab bergerak melalui pengertian siklus gabungan gas–uap (PLTGU): HRSG (heat recovery steam dan kedudukannya dalam bab ini; Mekanisme siklus gabungan gas–uap (PLTGU): HRSG (heat recovery steam langkah demi langkah; Penerapan siklus gabungan gas–uap (PLTGU): HRSG (heat recovery steam pada kasus nyata; Pertanyaan terbuka terkait siklus gabungan gas–uap (PLTGU): HRSG (heat recovery steam. Uraian lengkapnya mengikuti Batas Cakupan buku yang tertulis pada awal berkas, dengan besaran dan hubungan kunci pada siklus gabungan gas–uap (PLTGU): HRSG (heat recovery steam sebagai benang merah bahasannya.</p>
-
+<summary><h2>Bab 8: Pengaruh Kondisi Lingkungan dan Pengkondisian Udara Masuk</h2></summary>
+<p><strong>Catatan:</strong> Bab ini menjelaskan bagaimana temperatur, tekanan barometrik, dan kelembapan udara memengaruhi massa aliran, daya, serta heat rate turbin gas. Uraian berlanjut ke teknologi pendinginan udara masuk, termasuk pendinginan evaporatif, fogging, dan chiller, dengan perhatian pada kebutuhan energi bantu dan batas operasinya. Bab ditutup dengan prinsip koreksi kinerja ke kondisi acuan ISO agar hasil pengujian dan perbandingan unit dapat ditafsirkan secara konsisten (Nag, 2017; Çengel, Boles, & Kanoğlu, 2019).</p>
   <details>
-  <summary><h3>A. Pengertian siklus gabungan gas–uap (PLTGU): HRSG (heat recovery steam dan kedudukannya dalam bab ini</h3></summary>
-
+  <summary><h3>A. Sensitivitas daya keluaran dan heat rate terhadap temperatur ambien</h3></summary>
+  <p><strong>Catatan:</strong> Buat grafik ilustratif daya bersih dan heat rate terhadap temperatur ambien, dengan sumbu dan kurva diberi keterangan bahwa bentuk serta sensitivitas aktual bergantung pada unit. Sertakan inset skema udara hangat yang masuk ke kompresor.</p>
   <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan siklus gabungan gas–uap (PLTGU): HRSG (heat recovery steam secara tepat dalam rangkaian besaran dan hubungan kunci pada siklus gabungan gas–uap (PLTGU): HRSG (heat recovery steam. Pembaca dinyatakan tuntas bila sanggup memeriksa kewajaran hasil siklus gabungan gas–uap (PLTGU): HRSG (heat recovery steam dan menunjukkan letak kekeliruan pada pengerjaan yang sengaja dibuat menyimpang.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok pengertian siklus gabungan gas–uap (PLTGU): HRSG (heat recovery steam dalam besaran dan hubungan kunci pada siklus gabungan gas–uap (PLTGU): HRSG (heat recovery steam</li>
-    <li>Pokok kedudukannya dalam bab ini pada subbab ini</li>
-    <li>Kerangka: efisiensi termal PLTU batubara umumnya 35-40%; kerangka kerja terkait: siklus Brayton untuk turbin gas; gabungan dengan Rankine</li>
-    <li>Fokus bahasan: cara memeriksa kebenaran hasil pada pokok ini</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Subbab ini membuka dengan menegaskan arti siklus gabungan gas–uap (PLTGU): HRSG (heat recovery steam sebagaimana dirumuskan pakem kelompok Pembangkit Daya Termal dan Mesin Energi Terbarukan: siklus Brayton untuk turbin gas; gabungan dengan Rankine. Unsur istilah yang menyusunnya (siklus gabungan gas–uap (PLTGU): HRSG (heat recovery steam) diurai lebih dulu, sebab kekeliruan pada besaran dan hubungan kunci pada siklus gabungan gas–uap (PLTGU): HRSG (heat recovery steam umumnya berawal dari istilah yang tertukar. Setiap lambang diperkenalkan bersama nama besaran dan satuannya, lalu dipertahankan maknanya sampai bab berakhir.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Kaidah hitung yang mengatur siklus gabungan gas–uap (PLTGU): HRSG (heat recovery steam diringkas oleh pakem kelompok berikut: Rankine: pompa, boiler, turbin, kondensor. Subbab ini menurunkan kaidah itu dari definisi, lalu memakainya dalam prosedur baku berikut.</p>
-  <ul>
-    <li>Berangkat dari definisi siklus gabungan gas–uap (PLTGU): HRSG (heat recovery steam pada label sebelumnya, tuliskan hubungan yang menghubungkan besaran diketahui dengan yang ditanyakan.</li>
-    <li>Susun data ke bentuk yang diminta kaidah (samakan satuan, rapikan tanda, kelompokkan suku sejenis bila ada).</li>
-    <li>Jalankan prosedur baris demi baris; di setiap pergantian baris, sebutkan kaidah yang dipakai agar pengerjaan dapat diaudit.</li>
-    <li>Nilai hasil dengan dua cara: taksiran kewajaran dan pengerjaan balik dari jawaban menuju data awal.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Contoh terpandu pada subbab ini menuntaskan satu kasus siklus gabungan gas–uap (PLTGU): HRSG (heat recovery steam dari awal sampai akhir: rumusan soal, penerapan pakem PLTA mengubah head dan debit menjadi daya rho g Q H pada siklus gabungan gas–uap (PLTGU): HRSG (heat recovery steam, sampai penafsiran hasil — setiap baris hitungan diberi keterangan kaidah yang sedang dipakai.</p>
-  <ul>
-    <li>Kerjakan soal dengan pola contoh tetapi data siklus gabungan gas–uap (PLTGU): HRSG (heat recovery steam yang baru; kunci hanya memuat hasil akhir, jadi langkah harus ditulis lengkap.</li>
-    <li>Buat satu soal setara tentang siklus gabungan gas–uap (PLTGU): HRSG (heat recovery steam dari konteks bab ini, tukarkan dengan pembaca lain, dan nilai pengerjaannya memakai daftar periksa subbab ini.</li>
-    <li>Tutup subbab dengan satu soal campuran yang memadukan subbab ini dengan subbab sebelumnya dalam bab yang sama.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Subbab ini hanya membahas pokok pada judulnya dalam besaran dan hubungan kunci pada siklus gabungan gas–uap (PLTGU): HRSG (heat recovery steam. Ruang subbab berikutnya ("Mekanisme siklus gabungan gas–uap (PLTGU): HRSG (heat recovery steam langkah demi langkah") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Sebagai subbab pembuka, siklus gabungan gas–uap (PLTGU): HRSG (heat recovery steam meletakkan bekal bagi seluruh rangkaian besaran dan hubungan kunci pada siklus gabungan gas–uap (PLTGU): HRSG (heat recovery steam. Ke depan, hasilnya diteruskan ke "Mekanisme siklus gabungan gas–uap (PLTGU): HRSG (heat recovery steam langkah demi langkah", yang memakai pokok ini sebagai langkah awal pengerjaannya. Kedudukan subbab ini pada cabang Konversi Energi dan Termofluida ditopang oleh pakem feedwater heater regeneratif menaikkan efisiensi beberapa persen; dari simpul itulah jalur belajar diteruskan ke pokok lain yang memakai hasil siklus gabungan gas–uap (PLTGU): HRSG (heat recovery steam sebagai bahan mentahnya.</p>
-
+  <h4>Tujuan</h4><p>Pembaca mampu menganalisis prinsip fisis dan parameter desain pada sensitivitas daya keluaran dan heat rate terhadap temperatur ambien serta menghubungkannya dengan kinerja sistem pembangkit gas dan siklus gabungan (GTCC).</p>
+  <h4>Poin bahasan</h4><p>Kajian teknis meliputi mekanisme kerja, parameter operasi utama, dan implikasi efisiensi pada topik sensitivitas daya keluaran dan heat rate terhadap temperatur ambien.</p>
+  <h4>Definisi &amp; notasi</h4><p>Kenaikan temperatur ambien menurunkan densitas udara pada tekanan yang sama, sehingga untuk geometri dan putaran kompresor tertentu massa aliran udara cenderung berkurang. Temperatur masuk kompresor yang lebih tinggi juga menaikkan kerja kompresor per satuan massa, sehingga daya bersih turbin gas biasanya turun dan heat rate memburuk (Nag, 2017).</p>
+  <h4>Rumus &amp; prosedur</h4><p>Besarnya sensitivitas bergantung pada desain kompresor, kontrol unit, kelembapan, dan kondisi operasi, sehingga angka koreksi harus berasal dari kurva kinerja pabrikan atau pengujian. Hubungan densitas ideal gas, $\rho=p/(RT)$, berguna untuk menjelaskan kecenderungan awal, tetapi bukan pengganti model kinerja unit (Nag, 2017; Çengel, Boles, & Kanoğlu, 2019).</p>
+  <h4>Contoh &amp; latihan</h4><p>Sebagai pendekatan densitas pada tekanan tetap, daya unit 200 MW pada 15 °C berubah sebanding dengan $T_{ref}/T_{amb}$ ketika temperatur naik menjadi 35 °C. Hitung estimasi daya baru dengan temperatur dalam K. Jawaban: $200(288,15/308,15)=187,0$ MW, atau penurunan sekitar 13,0 MW; pendekatan ini tidak memasukkan koreksi pabrikan.</p>
+  <h4>Batas Cakupan</h4><p>Fokus terbatas pada analisis sensitivitas daya keluaran dan heat rate terhadap temperatur ambien dalam lingkup pengaruh kondisi lingkungan dan pengkondisian udara masuk tanpa menggantikan standar desain rinci pabrikan atau prosedur komisioning lapangan.</p>
+  <h4>Keterkaitan</h4><p>Menjadi landasan konseptual awal pada Bab 8: Pengaruh Kondisi Lingkungan dan Pengkondisian Udara Masuk sebelum pendalaman teknis subbab-subbab berikutnya.</p>
+  <h4>Kesalahan umum</h4><p>Mengabaikan pengaruh ketidakidealan, kondisi batas lingkungan, atau satuan SI secara konsisten saat mengevaluasi sensitivitas daya keluaran dan heat rate terhadap temperatur ambien, sehingga menimbulkan galat estimasi daya maupun efisiensi termal.</p>
   </details>
-
   <details>
-  <summary><h3>B. Mekanisme siklus gabungan gas–uap (PLTGU): HRSG (heat recovery steam langkah demi langkah</h3></summary>
-
+  <summary><h3>B. Pengaruh ketinggian lokasi (tekanan barometrik) dan kelembapan relatif</h3></summary>
+  <p><strong>Catatan:</strong> Sajikan diagram yang menghubungkan ketinggian, tekanan barometrik, densitas, dan massa aliran masuk. Tambahkan tabel psikrometrik ringkas yang membedakan kelembapan relatif dari rasio kelembapan.</p>
   <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan siklus gabungan gas–uap (PLTGU): HRSG (heat recovery steam secara tepat dalam rangkaian besaran dan hubungan kunci pada siklus gabungan gas–uap (PLTGU): HRSG (heat recovery steam. Pada akhir subbab, pembaca sanggup membedakan siklus gabungan gas–uap (PLTGU): HRSG (heat recovery steam dari pokok tetangga dalam bab yang sama dan memilih pendekatan yang tepat untuk masing-masing di dalam besaran dan hubungan kunci pada siklus gabungan gas–uap (PLTGU): HRSG (heat recovery steam.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok mekanisme siklus gabungan gas–uap (PLTGU): HRSG (heat recovery steam langkah demi langkah dalam besaran dan hubungan kunci pada siklus gabungan gas–uap (PLTGU): HRSG (heat recovery steam</li>
-    <li>Kerangka: PLTA mengubah head dan debit menjadi daya rho g Q H; dimensi hitung terkait: faktor kapasitas menimbang keluaran nyata terhadap terpasang</li>
-    <li>Fokus bahasan: bagian pembentuknya beserta hubungan antarunsur</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Pengertian pokok yang dikunci di subbab ini ialah siklus gabungan gas–uap (PLTGU): HRSG (heat recovery steam, dibaca persis dalam pakem kelompok Pembangkit Daya Termal dan Mesin Energi Terbarukan: siklus Brayton untuk turbin gas; gabungan dengan Rankine. Pembaca dikenalkan pada kosakata pokoknya — siklus gabungan gas–uap (PLTGU): HRSG (heat recovery steam — beserta notasi penulisannya sebelum masuk ke pengerjaan. Bila satu lambang muncul dalam dua konteks di besaran dan hubungan kunci pada siklus gabungan gas–uap (PLTGU): HRSG (heat recovery steam, perbedaannya ditandai secara eksplisit agar tidak terbawa keliru ke subbab berikutnya.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Rumus tumpuan subbab ini adalah pakem kelompok berikut: superheat dan reheat menaikkan suhu rata-rata penambahan kalor. Hubungan itu dipakai hanya setelah syarat pada data terpenuhi, bukan dihafal lepas dari konteks siklus gabungan gas–uap (PLTGU): HRSG (heat recovery steam.</p>
-  <ul>
-    <li>Catat besaran yang diketahui dan yang ditanyakan pada siklus gabungan gas–uap (PLTGU): HRSG (heat recovery steam, lengkap dengan satuan dan tandanya.</li>
-    <li>Tentukan kaidah dari pakem di atas yang syaratnya cocok dengan data; bila syaratnya tidak terpenuhi, kembali ke definisi pada label sebelumnya.</li>
-    <li>Ganti nilai ke dalam rumus selangkah demi selangkah — satu baris untuk satu operasi — supaya titik kekeliruan mudah dilacak.</li>
-    <li>Periksa hasil dengan taksiran kasar dan dengan memasukkannya kembali ke hubungan awal; hasil baru diterima bila kedua pemeriksaan itu lolos.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Contoh yang dikerjakan sampai tuntas memakai sebuah soal terstruktur tentang besaran dan hubungan kunci pada siklus gabungan gas–uap (PLTGU): HRSG (heat recovery steam yang memuat siklus gabungan gas–uap (PLTGU): HRSG (heat recovery steam: diketahui dan ditanyakan ditulis lebih dulu, pakem feedwater heater regeneratif menaikkan efisiensi beberapa persen diterapkan pada siklus gabungan gas–uap (PLTGU): HRSG (heat recovery steam baris demi baris disertai alasan tiap langkah, dan hasil akhirnya ditafsirkan kembali ke bunyi soal — tidak berhenti pada angka.</p>
-  <ul>
-    <li>Soal tiruan: kerjakan kembali contoh dengan data pada siklus gabungan gas–uap (PLTGU): HRSG (heat recovery steam diganti; selesaikan sebelum membuka pembahasan.</li>
-    <li>Soal ubahan: tukar besaran yang ditanyakan pada siklus gabungan gas–uap (PLTGU): HRSG (heat recovery steam, lalu tunjukkan langkah mana yang berubah karenanya.</li>
-    <li>Soal penalaran: periksa pengerjaan teman yang disediakan di subbab ini, temukan baris pertamanya yang keliru, dan perbaiki dengan alasan tertulis.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Subbab ini hanya membahas pokok pada judulnya dalam besaran dan hubungan kunci pada siklus gabungan gas–uap (PLTGU): HRSG (heat recovery steam. Ruang subbab sebelumnya ("Pengertian siklus gabungan gas–uap (PLTGU): HRSG (heat recovery steam dan kedudukannya dalam bab ini") dan subbab berikutnya ("Penerapan siklus gabungan gas–uap (PLTGU): HRSG (heat recovery steam pada kasus nyata") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Pengertian siklus gabungan gas–uap (PLTGU): HRSG (heat recovery steam dan kedudukannya dalam bab ini" sebagai bekal masuk; tanpa bekal itu, siklus gabungan gas–uap (PLTGU): HRSG (heat recovery steam kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Penerapan siklus gabungan gas–uap (PLTGU): HRSG (heat recovery steam pada kasus nyata", yang memakai pokok ini sebagai langkah awal pengerjaannya. Pada peta cabang Konversi Energi dan Termofluida, pokok ini bertumpu pada pakem faktor kapasitas menimbang keluaran nyata terhadap terpasang dan menjadi prasyarat membaca pakem lain dalam bab yang sama.</p>
-
-  <h4>Kesalahan umum</h4>
-  <p>Kekeliruan yang paling sering muncul pada siklus gabungan gas–uap (PLTGU): HRSG (heat recovery steam ialah melompat ke hitungan sebelum memeriksa syarat kaidah yang dipakai (superheat dan reheat menaikkan suhu rata-rata penambahan kalor); hasilnya tampak rapi padahal tidak berlaku. Subbab ini menandai titik periksa syarat itu secara eksplisit dan menampilkan satu pengerjaan keliru yang lalu diperbaiki baris demi baris.</p>
-
+  <h4>Tujuan</h4><p>Pembaca mampu menganalisis prinsip fisis dan parameter desain pada pengaruh ketinggian lokasi (tekanan barometrik) dan kelembapan relatif serta menghubungkannya dengan kinerja sistem pembangkit gas dan siklus gabungan (GTCC).</p>
+  <h4>Poin bahasan</h4><p>Kajian teknis meliputi mekanisme kerja, parameter operasi utama, dan implikasi efisiensi pada topik pengaruh ketinggian lokasi (tekanan barometrik) dan kelembapan relatif.</p>
+  <h4>Definisi &amp; notasi</h4><p>Ketinggian lokasi umumnya menurunkan tekanan barometrik dan densitas udara, sehingga kapasitas massa aliran kompresor dan daya keluaran turbin gas dapat berkurang. Kelembapan relatif menentukan kandungan uap air melalui keadaan psikrometrik, tetapi tidak boleh disamakan langsung dengan fraksi massa uap tanpa mengetahui temperatur dan tekanan (Nag, 2017).</p>
+  <h4>Rumus &amp; prosedur</h4><p>Uap air mengubah massa molekul campuran serta sifat termofisik udara masuk, sementara efek bersihnya pada kinerja bergantung pada kondisi lingkungan dan desain mesin. Perhitungan yang lebih teliti memakai tekanan parsial uap, rasio kelembapan, dan data psikrometrik bersama kurva koreksi unit (Çengel, Boles, & Kanoğlu, 2019; Nag, 2017).</p>
+  <h4>Contoh &amp; latihan</h4><p>Sebuah turbin menghasilkan 180 MW pada tekanan barometrik 1,013 bar; untuk estimasi awal pada lokasi 0,90 bar, anggap daya sebanding dengan tekanan dan abaikan efek kelembapan. Hitung daya perkiraan. Jawaban: $180(0,90/1,013)=159,9$ MW atau sekitar 160 MW; ini pendekatan sederhana, bukan koreksi pabrikan.</p>
+  <h4>Batas Cakupan</h4><p>Fokus terbatas pada analisis pengaruh ketinggian lokasi (tekanan barometrik) dan kelembapan relatif dalam lingkup pengaruh kondisi lingkungan dan pengkondisian udara masuk tanpa menggantikan standar desain rinci pabrikan atau prosedur komisioning lapangan.</p>
+  <h4>Keterkaitan</h4><p>Melanjutkan pembahasan A. Sensitivitas daya keluaran dan heat rate terhadap temperatur ambien sebagai fondasi analitis bagi subbab selanjutnya pada Bab 8: Pengaruh Kondisi Lingkungan dan Pengkondisian Udara Masuk.</p>
+  <h4>Kesalahan umum</h4><p>Mengabaikan pengaruh ketidakidealan, kondisi batas lingkungan, atau satuan SI secara konsisten saat mengevaluasi pengaruh ketinggian lokasi (tekanan barometrik) dan kelembapan relatif, sehingga menimbulkan galat estimasi daya maupun efisiensi termal.</p>
   </details>
-
   <details>
-  <summary><h3>C. Penerapan siklus gabungan gas–uap (PLTGU): HRSG (heat recovery steam pada kasus nyata</h3></summary>
-
+  <summary><h3>C. Sistem pendinginan udara masuk: evaporative cooling dan fogging</h3></summary>
+  <p><strong>Catatan:</strong> Buat skema aliran udara melalui media evaporatif dan sistem fogging, termasuk lokasi sensor temperatur, kelembapan, dan pemisah tetes. Tambahkan diagram psikrometrik dengan lintasan pendinginan evaporatif menuju garis temperatur bola basah.</p>
   <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan siklus gabungan gas–uap (PLTGU): HRSG (heat recovery steam secara tepat dalam rangkaian besaran dan hubungan kunci pada siklus gabungan gas–uap (PLTGU): HRSG (heat recovery steam. Keberhasilan subbab ini tampak ketika pembaca mengerjakan ulang pokok siklus gabungan gas–uap (PLTGU): HRSG (heat recovery steam tanpa membuka contoh dan mampu menyebutkan syarat yang membuat pengerjaannya sah.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok penerapan siklus gabungan gas–uap (PLTGU): HRSG (heat recovery steam pada kasus nyata dalam besaran dan hubungan kunci pada siklus gabungan gas–uap (PLTGU): HRSG (heat recovery steam</li>
-    <li>Kerangka: superheat dan reheat menaikkan suhu rata-rata penambahan kalor; kerangka kerja terkait: siklus Brayton untuk turbin gas; gabungan dengan Rankine</li>
-    <li>Fokus bahasan: besaran penentu hasil pada pokok ini</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Definisi kerja yang dipakai sejak subbab ini: siklus gabungan gas–uap (PLTGU): HRSG (heat recovery steam dipahami mengikuti pakem kelompok Pembangkit Daya Termal dan Mesin Energi Terbarukan — siklus Brayton untuk turbin gas; gabungan dengan Rankine. Unsur istilah yang menyusunnya (siklus gabungan gas–uap (PLTGU): HRSG (heat recovery steam) diurai lebih dulu, sebab kekeliruan pada besaran dan hubungan kunci pada siklus gabungan gas–uap (PLTGU): HRSG (heat recovery steam umumnya berawal dari istilah yang tertukar. Setiap lambang diperkenalkan bersama nama besaran dan satuannya, lalu dipertahankan maknanya sampai bab berakhir.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Prosedur pada siklus gabungan gas–uap (PLTGU): HRSG (heat recovery steam bertumpu pada pakem kelompok ini: PLTA mengubah head dan debit menjadi daya rho g Q H. Setiap pemakaiannya ditulis sebagai urutan langkah yang dapat diperiksa ulang oleh pembaca lain.</p>
-  <ul>
-    <li>Tulis ulang soal siklus gabungan gas–uap (PLTGU): HRSG (heat recovery steam dengan kalimat sendiri: apa datanya, apa yang dicari.</li>
-    <li>Periksa syarat berlakunya pakem pada data tersebut dan tuliskan alasan pemilihan kaidahnya di tepi pengerjaan.</li>
-    <li>Kerjakan substitusi tahap demi tahap tanpa melompat baris, jaga konsistensi satuan dan tanda pada setiap baris.</li>
-    <li>Tutup dengan uji balik: cocokkan hasil terhadap taksiran awal dan terhadap bunyi pertanyaan semula.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Satu contoh penuh membuka subbab ini: dari situasi besaran dan hubungan kunci pada siklus gabungan gas–uap (PLTGU): HRSG (heat recovery steam diambil kasus yang memuat siklus gabungan gas–uap (PLTGU): HRSG (heat recovery steam, lalu siklus gabungan gas–uap (PLTGU): HRSG (heat recovery steam dikerjakan mengikuti pakem feedwater heater regeneratif menaikkan efisiensi beberapa persen sampai diperoleh hasil yang ditafsirkan maknanya dalam situasi tersebut.</p>
-  <ul>
-    <li>Latihan meniru: selesaikan kasus sejajar dengan mengganti data siklus gabungan gas–uap (PLTGU): HRSG (heat recovery steam dari contoh, tanpa mengubah urutan langkahnya.</li>
-    <li>Latihan mengubah: susun ulang kasusnya sehingga siklus gabungan gas–uap (PLTGU): HRSG (heat recovery steam harus dimulai dari besaran yang berbeda, dan jelaskan penyesuaian langkahnya.</li>
-    <li>Latihan menilai: bandingkan dua pengerjaan yang sama-sama sampai ke jawaban; tentukan mana yang alasannya sah dan tulis dasar penilaiannya.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Ruang lingkup subbab ini ialah pokok judulnya di dalam besaran dan hubungan kunci pada siklus gabungan gas–uap (PLTGU): HRSG (heat recovery steam. Ruang subbab sebelumnya ("Mekanisme siklus gabungan gas–uap (PLTGU): HRSG (heat recovery steam langkah demi langkah") dan subbab berikutnya ("Pertanyaan terbuka terkait siklus gabungan gas–uap (PLTGU): HRSG (heat recovery steam") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Mekanisme siklus gabungan gas–uap (PLTGU): HRSG (heat recovery steam langkah demi langkah" sebagai bekal masuk; tanpa bekal itu, siklus gabungan gas–uap (PLTGU): HRSG (heat recovery steam kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Pertanyaan terbuka terkait siklus gabungan gas–uap (PLTGU): HRSG (heat recovery steam", yang memakai pokok ini sebagai langkah awal pengerjaannya. Dalam susunan cabang Konversi Energi dan Termofluida, subbab ini menempati simpul yang menghubungkan besaran dan hubungan kunci pada siklus gabungan gas–uap (PLTGU): HRSG (heat recovery steam dengan pakem superheat dan reheat menaikkan suhu rata-rata penambahan kalor; menguasainya membuat pakem-pakem tetangga dalam bab ini terbaca sebagai satu kesatuan.</p>
-
-  <h4>Kesalahan umum</h4>
-  <p>Pada siklus gabungan gas–uap (PLTGU): HRSG (heat recovery steam, kekeliruan khas pembaca adalah tertukar antara siklus gabungan gas–uap (PLTGU): HRSG (heat recovery steam dan pokok tetangga dalam bab yang sama, serta lalai menuliskan satuan atau tanda pada hasil antara. Karena itu subbab ini meletakkan dua pengerjaan berdampingan — yang keliru dan yang benar — dan meminta pembaca menemukan baris pertama yang menyimpang sebelum membaca perbaikannya.</p>
-
+  <h4>Tujuan</h4><p>Pembaca mampu menganalisis prinsip fisis dan parameter desain pada sistem pendinginan udara masuk: evaporative cooling dan fogging serta menghubungkannya dengan kinerja sistem pembangkit gas dan siklus gabungan (GTCC).</p>
+  <h4>Poin bahasan</h4><p>Kajian teknis meliputi mekanisme kerja, parameter operasi utama, dan implikasi efisiensi pada topik sistem pendinginan udara masuk: evaporative cooling dan fogging.</p>
+  <h4>Definisi &amp; notasi</h4><p>Pendinginan evaporatif menurunkan temperatur udara dengan menguapkan air, sehingga temperatur keluar mendekati temperatur bola basah tanpa dapat melampauinya pada sistem ideal. Efektivitas evaporatif dapat didefinisikan sebagai $\varepsilon=(T_{db,in}-T_{out})/(T_{db,in}-T_{wb,in})$, dengan $T_{db}$ temperatur bola kering dan $T_{wb}$ temperatur bola basah (Nag, 2017).</p>
+  <h4>Rumus &amp; prosedur</h4><p>Fogging menyemprotkan tetes air halus yang menguap di saluran masuk; kinerja dipengaruhi ukuran tetes, waktu tinggal, distribusi semprotan, kualitas air, serta risiko terbawanya tetes ke kompresor. Kelembapan awal yang tinggi membatasi potensi pendinginan, dan sistem memerlukan pemantauan agar tidak menimbulkan erosi, korosi, atau gangguan operasi (Nag, 2017).</p>
+  <h4>Contoh &amp; latihan</h4><p>Udara masuk memiliki $T_{db}=35$ °C dan $T_{wb}=20$ °C; sistem evaporatif memiliki efektivitas 0,80. Hitung temperatur keluar dari definisi efektivitas. Jawaban: $T_{out}=35-0,80(35-20)=23$ °C.</p>
+  <h4>Batas Cakupan</h4><p>Fokus terbatas pada analisis sistem pendinginan udara masuk: evaporative cooling dan fogging dalam lingkup pengaruh kondisi lingkungan dan pengkondisian udara masuk tanpa menggantikan standar desain rinci pabrikan atau prosedur komisioning lapangan.</p>
+  <h4>Keterkaitan</h4><p>Melanjutkan pembahasan B. Pengaruh ketinggian lokasi (tekanan barometrik) dan kelembapan relatif sebagai fondasi analitis bagi subbab selanjutnya pada Bab 8: Pengaruh Kondisi Lingkungan dan Pengkondisian Udara Masuk.</p>
+  <h4>Kesalahan umum</h4><p>Mengabaikan pengaruh ketidakidealan, kondisi batas lingkungan, atau satuan SI secara konsisten saat mengevaluasi sistem pendinginan udara masuk: evaporative cooling dan fogging, sehingga menimbulkan galat estimasi daya maupun efisiensi termal.</p>
   </details>
-
   <details>
-  <summary><h3>D. Pertanyaan terbuka terkait siklus gabungan gas–uap (PLTGU): HRSG (heat recovery steam</h3></summary>
-
+  <summary><h3>D. Penggunaan inlet air chiller berbasis absorpsi atau kompresi uap</h3></summary>
+  <p><strong>Catatan:</strong> Buat dua diagram alir konseptual yang membedakan siklus chiller kompresi uap dan absorpsi serta menunjukkan antarmukanya dengan udara masuk turbin. Tambahkan neraca daya bersih yang memisahkan kenaikan daya turbin, konsumsi chiller, dan beban bantu.</p>
   <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan siklus gabungan gas–uap (PLTGU): HRSG (heat recovery steam secara tepat dalam rangkaian besaran dan hubungan kunci pada siklus gabungan gas–uap (PLTGU): HRSG (heat recovery steam. Tujuan ini terukur dari langkah tertulis yang lengkap pada soal setara mengenai siklus gabungan gas–uap (PLTGU): HRSG (heat recovery steam — bukan dari jawaban akhir yang ditebak tanpa alasan.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok pertanyaan terbuka terkait siklus gabungan gas–uap (PLTGU): HRSG (heat recovery steam dalam besaran dan hubungan kunci pada siklus gabungan gas–uap (PLTGU): HRSG (heat recovery steam</li>
-    <li>Kerangka: efisiensi termal PLTU batubara umumnya 35-40%; dimensi hitung terkait: siklus Brayton untuk turbin gas; gabungan dengan Rankine</li>
-    <li>Fokus bahasan: cara memeriksa kebenaran hasil pada pokok ini</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Definisi kerja yang dipakai sejak subbab ini: siklus gabungan gas–uap (PLTGU): HRSG (heat recovery steam dipahami mengikuti pakem kelompok Pembangkit Daya Termal dan Mesin Energi Terbarukan — siklus Brayton untuk turbin gas; gabungan dengan Rankine. Pembaca dikenalkan pada kosakata pokoknya — siklus gabungan gas–uap (PLTGU): HRSG (heat recovery steam — beserta notasi penulisannya sebelum masuk ke pengerjaan. Bila satu lambang muncul dalam dua konteks di besaran dan hubungan kunci pada siklus gabungan gas–uap (PLTGU): HRSG (heat recovery steam, perbedaannya ditandai secara eksplisit agar tidak terbawa keliru ke subbab berikutnya.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Prosedur pada siklus gabungan gas–uap (PLTGU): HRSG (heat recovery steam bertumpu pada pakem kelompok ini: feedwater heater regeneratif menaikkan efisiensi beberapa persen. Setiap pemakaiannya ditulis sebagai urutan langkah yang dapat diperiksa ulang oleh pembaca lain.</p>
-  <ul>
-    <li>Tulis ulang soal siklus gabungan gas–uap (PLTGU): HRSG (heat recovery steam dengan kalimat sendiri: apa datanya, apa yang dicari.</li>
-    <li>Periksa syarat berlakunya pakem pada data tersebut dan tuliskan alasan pemilihan kaidahnya di tepi pengerjaan.</li>
-    <li>Kerjakan substitusi tahap demi tahap tanpa melompat baris, jaga konsistensi satuan dan tanda pada setiap baris.</li>
-    <li>Tutup dengan uji balik: cocokkan hasil terhadap taksiran awal dan terhadap bunyi pertanyaan semula.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Satu contoh penuh membuka subbab ini: dari situasi besaran dan hubungan kunci pada siklus gabungan gas–uap (PLTGU): HRSG (heat recovery steam diambil kasus yang memuat siklus gabungan gas–uap (PLTGU): HRSG (heat recovery steam, lalu siklus gabungan gas–uap (PLTGU): HRSG (heat recovery steam dikerjakan mengikuti pakem efisiensi termal PLTU batubara umumnya 35-40% sampai diperoleh hasil yang ditafsirkan maknanya dalam situasi tersebut.</p>
-  <ul>
-    <li>Latihan meniru: selesaikan kasus sejajar dengan mengganti data siklus gabungan gas–uap (PLTGU): HRSG (heat recovery steam dari contoh, tanpa mengubah urutan langkahnya.</li>
-    <li>Latihan mengubah: susun ulang kasusnya sehingga siklus gabungan gas–uap (PLTGU): HRSG (heat recovery steam harus dimulai dari besaran yang berbeda, dan jelaskan penyesuaian langkahnya.</li>
-    <li>Latihan menilai: bandingkan dua pengerjaan yang sama-sama sampai ke jawaban; tentukan mana yang alasannya sah dan tulis dasar penilaiannya.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Ruang lingkup subbab ini ialah pokok judulnya di dalam besaran dan hubungan kunci pada siklus gabungan gas–uap (PLTGU): HRSG (heat recovery steam. Ruang subbab sebelumnya ("Penerapan siklus gabungan gas–uap (PLTGU): HRSG (heat recovery steam pada kasus nyata") dan subbab berikutnya ("Perbandingan dengan pendekatan lain dalam siklus gabungan gas–uap (PLTGU): HRSG (heat recovery steam") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Penerapan siklus gabungan gas–uap (PLTGU): HRSG (heat recovery steam pada kasus nyata" sebagai bekal masuk; tanpa bekal itu, siklus gabungan gas–uap (PLTGU): HRSG (heat recovery steam kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Perbandingan dengan pendekatan lain dalam siklus gabungan gas–uap (PLTGU): HRSG (heat recovery steam", yang memakai pokok ini sebagai langkah awal pengerjaannya. Dalam susunan cabang Konversi Energi dan Termofluida, subbab ini menempati simpul yang menghubungkan besaran dan hubungan kunci pada siklus gabungan gas–uap (PLTGU): HRSG (heat recovery steam dengan pakem superheat dan reheat menaikkan suhu rata-rata penambahan kalor; menguasainya membuat pakem-pakem tetangga dalam bab ini terbaca sebagai satu kesatuan.</p>
-
+  <h4>Tujuan</h4><p>Pembaca mampu menganalisis prinsip fisis dan parameter desain pada penggunaan inlet air chiller berbasis absorpsi atau kompresi uap serta menghubungkannya dengan kinerja sistem pembangkit gas dan siklus gabungan (GTCC).</p>
+  <h4>Poin bahasan</h4><p>Kajian teknis meliputi mekanisme kerja, parameter operasi utama, dan implikasi efisiensi pada topik penggunaan inlet air chiller berbasis absorpsi atau kompresi uap.</p>
+  <h4>Definisi &amp; notasi</h4><p>Chiller mendinginkan udara masuk melalui penukar panas dan dapat mencapai temperatur lebih rendah daripada pendinginan evaporatif, selama kondisi desain dan batas kelembapan memungkinkan. Chiller kompresi uap menggunakan kompresor refrigeran dan memerlukan daya listrik, sedangkan chiller absorpsi memanfaatkan panas penggerak, misalnya panas buang yang tersedia, dengan pompa larutan dan kebutuhan bantu lainnya (Nag, 2017).</p>
+  <h4>Rumus &amp; prosedur</h4><p>Beban pendinginan udara dapat diperkirakan dari $\dot Q=\dot m c_p(T_{in}-T_{out})$, sedangkan kebutuhan daya chiller kompresi dapat ditaksir dari $\dot W=\dot Q/COP$. Evaluasi harus menggunakan kenaikan daya bersih setelah dikurangi konsumsi bantu serta mempertimbangkan sumber panas, air pendingin, dan integrasi dengan siklus gabungan (Nag, 2017; Çengel, Boles, & Kanoğlu, 2019).</p>
+  <h4>Contoh &amp; latihan</h4><p>Chiller kompresi uap menyediakan beban pendinginan 10 MW dengan COP 5. Hitung daya listrik kompresor dan daya bersih tambahan bila pendinginan menaikkan daya turbin 12 MW. Jawaban: daya kompresor $10/5=2$ MW; kenaikan daya bersih diperkirakan 10 MW, sebelum memperhitungkan beban bantu lain.</p>
+  <h4>Batas Cakupan</h4><p>Fokus terbatas pada analisis penggunaan inlet air chiller berbasis absorpsi atau kompresi uap dalam lingkup pengaruh kondisi lingkungan dan pengkondisian udara masuk tanpa menggantikan standar desain rinci pabrikan atau prosedur komisioning lapangan.</p>
+  <h4>Keterkaitan</h4><p>Melanjutkan pembahasan C. Sistem pendinginan udara masuk: evaporative cooling dan fogging sebagai fondasi analitis bagi subbab selanjutnya pada Bab 8: Pengaruh Kondisi Lingkungan dan Pengkondisian Udara Masuk.</p>
+  <h4>Kesalahan umum</h4><p>Mengabaikan pengaruh ketidakidealan, kondisi batas lingkungan, atau satuan SI secara konsisten saat mengevaluasi penggunaan inlet air chiller berbasis absorpsi atau kompresi uap, sehingga menimbulkan galat estimasi daya maupun efisiensi termal.</p>
   </details>
-
   <details>
-  <summary><h3>E. Perbandingan dengan pendekatan lain dalam siklus gabungan gas–uap (PLTGU): HRSG (heat recovery steam</h3></summary>
-
+  <summary><h3>E. Koreksi kurva kinerja ke kondisi standar ISO (15 °C, 1,013 bar, 60% RH)</h3></summary>
+  <p><strong>Catatan:</strong> Buat tabel kondisi ukur dan kondisi acuan ISO dengan kolom temperatur, tekanan, kelembapan relatif, daya, dan heat rate. Sertakan diagram alir pengolahan data yang membedakan pengukuran aktual, koreksi pabrikan, dan hasil terkoreksi.</p>
   <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan siklus gabungan gas–uap (PLTGU): HRSG (heat recovery steam secara tepat dalam rangkaian besaran dan hubungan kunci pada siklus gabungan gas–uap (PLTGU): HRSG (heat recovery steam. Keberhasilan subbab ini tampak ketika pembaca mengerjakan ulang pokok siklus gabungan gas–uap (PLTGU): HRSG (heat recovery steam tanpa membuka contoh dan mampu menyebutkan syarat yang membuat pengerjaannya sah.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok perbandingan dengan pendekatan lain dalam siklus gabungan gas–uap (PLTGU): HRSG (heat recovery steam dalam besaran dan hubungan kunci pada siklus gabungan gas–uap (PLTGU): HRSG (heat recovery steam</li>
-    <li>Kerangka: feedwater heater regeneratif menaikkan efisiensi beberapa persen; dimensi hitung terkait: superheat dan reheat menaikkan suhu rata-rata penambahan kalor</li>
-    <li>Fokus bahasan: pengertian dan kedudukan pokok ini dalam babnya</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Subbab ini membuka dengan menegaskan arti siklus gabungan gas–uap (PLTGU): HRSG (heat recovery steam sebagaimana dirumuskan pakem kelompok Pembangkit Daya Termal dan Mesin Energi Terbarukan: siklus Brayton untuk turbin gas; gabungan dengan Rankine. Pembaca dikenalkan pada kosakata pokoknya — siklus gabungan gas–uap (PLTGU): HRSG (heat recovery steam — beserta notasi penulisannya sebelum masuk ke pengerjaan. Bila satu lambang muncul dalam dua konteks di besaran dan hubungan kunci pada siklus gabungan gas–uap (PLTGU): HRSG (heat recovery steam, perbedaannya ditandai secara eksplisit agar tidak terbawa keliru ke subbab berikutnya.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Kaidah hitung yang mengatur siklus gabungan gas–uap (PLTGU): HRSG (heat recovery steam diringkas oleh pakem kelompok berikut: superheat dan reheat menaikkan suhu rata-rata penambahan kalor. Subbab ini menurunkan kaidah itu dari definisi, lalu memakainya dalam prosedur baku berikut.</p>
-  <ul>
-    <li>Berangkat dari definisi siklus gabungan gas–uap (PLTGU): HRSG (heat recovery steam pada label sebelumnya, tuliskan hubungan yang menghubungkan besaran diketahui dengan yang ditanyakan.</li>
-    <li>Susun data ke bentuk yang diminta kaidah (samakan satuan, rapikan tanda, kelompokkan suku sejenis bila ada).</li>
-    <li>Jalankan prosedur baris demi baris; di setiap pergantian baris, sebutkan kaidah yang dipakai agar pengerjaan dapat diaudit.</li>
-    <li>Nilai hasil dengan dua cara: taksiran kewajaran dan pengerjaan balik dari jawaban menuju data awal.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Contoh terpandu pada subbab ini menuntaskan satu kasus siklus gabungan gas–uap (PLTGU): HRSG (heat recovery steam dari awal sampai akhir: rumusan soal, penerapan pakem efisiensi termal PLTU batubara umumnya 35-40% pada siklus gabungan gas–uap (PLTGU): HRSG (heat recovery steam, sampai penafsiran hasil — setiap baris hitungan diberi keterangan kaidah yang sedang dipakai.</p>
-  <ul>
-    <li>Kerjakan soal dengan pola contoh tetapi data siklus gabungan gas–uap (PLTGU): HRSG (heat recovery steam yang baru; kunci hanya memuat hasil akhir, jadi langkah harus ditulis lengkap.</li>
-    <li>Buat satu soal setara tentang siklus gabungan gas–uap (PLTGU): HRSG (heat recovery steam dari konteks bab ini, tukarkan dengan pembaca lain, dan nilai pengerjaannya memakai daftar periksa subbab ini.</li>
-    <li>Tutup subbab dengan satu soal campuran yang memadukan subbab ini dengan subbab sebelumnya dalam bab yang sama.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Di sini besaran dan hubungan kunci pada siklus gabungan gas–uap (PLTGU): HRSG (heat recovery steam dibatasi pada pokok judul subbab ini saja. Ruang subbab sebelumnya ("Pertanyaan terbuka terkait siklus gabungan gas–uap (PLTGU): HRSG (heat recovery steam") dan subbab berikutnya ("Sintesis sementara mengenai siklus gabungan gas–uap (PLTGU): HRSG (heat recovery steam") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Pertanyaan terbuka terkait siklus gabungan gas–uap (PLTGU): HRSG (heat recovery steam" sebagai bekal masuk; tanpa bekal itu, siklus gabungan gas–uap (PLTGU): HRSG (heat recovery steam kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Sintesis sementara mengenai siklus gabungan gas–uap (PLTGU): HRSG (heat recovery steam", yang memakai pokok ini sebagai langkah awal pengerjaannya. Kedudukan subbab ini pada cabang Konversi Energi dan Termofluida ditopang oleh pakem faktor kapasitas menimbang keluaran nyata terhadap terpasang; dari simpul itulah jalur belajar diteruskan ke pokok lain yang memakai hasil siklus gabungan gas–uap (PLTGU): HRSG (heat recovery steam sebagai bahan mentahnya.</p>
-
+  <h4>Tujuan</h4><p>Pembaca mampu menganalisis prinsip fisis dan parameter desain pada koreksi kurva kinerja ke kondisi standar iso (15 °c, 1,013 bar, 60% rh) serta menghubungkannya dengan kinerja sistem pembangkit gas dan siklus gabungan (GTCC).</p>
+  <h4>Poin bahasan</h4><p>Kajian teknis meliputi mekanisme kerja, parameter operasi utama, dan implikasi efisiensi pada topik koreksi kurva kinerja ke kondisi standar iso (15 °c, 1,013 bar, 60% rh).</p>
+  <h4>Definisi &amp; notasi</h4><p>Kondisi acuan ISO yang digunakan di sini adalah temperatur udara 15 °C, tekanan 1,013 bar, dan kelembapan relatif 60%; kondisi pengujian lapangan perlu dicatat secara bersamaan agar koreksi dapat diterapkan. Koreksi daya dan heat rate memakai kurva atau faktor koreksi khusus pabrikan karena respons kompresor, turbin, kontrol, dan sistem pendinginan tidak sepenuhnya mengikuti hukum gas ideal (Nag, 2017).</p>
+  <h4>Rumus &amp; prosedur</h4><p>Sebagai pemeriksaan orde pertama, rasio densitas udara kering pada tekanan tetap dapat dihitung dari temperatur absolut menggunakan $\rho\propto1/T$, tetapi faktor ini tidak menggantikan prosedur koreksi kinerja. Hasil terkoreksi berguna untuk membandingkan performa unit pada basis yang sama, sedangkan laporan tetap harus menyajikan hasil ukur aktual dan asumsi koreksinya (Nag, 2017; Çengel, Boles, & Kanoğlu, 2019).</p>
+  <h4>Contoh &amp; latihan</h4><p>Untuk ilustrasi koreksi densitas saja, daya terukur 190 MW pada 30 °C, 1,013 bar, dan kelembapan relatif 60% dikoreksi ke 15 °C dengan tekanan serta kelembapan dianggap tetap. Gunakan $P_{corr}=P_{meas}(T_{meas}/T_{ISO})$ dengan temperatur absolut. Jawaban: $190(303,15/288,15)=199,9$ MW; nilai ini bukan pengganti faktor koreksi resmi pabrikan.</p>
+  <h4>Batas Cakupan</h4><p>Fokus terbatas pada analisis koreksi kurva kinerja ke kondisi standar iso (15 °c, 1,013 bar, 60% rh) dalam lingkup pengaruh kondisi lingkungan dan pengkondisian udara masuk tanpa menggantikan standar desain rinci pabrikan atau prosedur komisioning lapangan.</p>
+  <h4>Keterkaitan</h4><p>Melanjutkan pembahasan D. Penggunaan inlet air chiller berbasis absorpsi atau kompresi uap sebagai fondasi analitis bagi subbab selanjutnya pada Bab 8: Pengaruh Kondisi Lingkungan dan Pengkondisian Udara Masuk.</p>
+  <h4>Kesalahan umum</h4><p>Mengabaikan pengaruh ketidakidealan, kondisi batas lingkungan, atau satuan SI secara konsisten saat mengevaluasi koreksi kurva kinerja ke kondisi standar iso (15 °c, 1,013 bar, 60% rh), sehingga menimbulkan galat estimasi daya maupun efisiensi termal.</p>
   </details>
-
-  <details>
-  <summary><h3>F. Sintesis sementara mengenai siklus gabungan gas–uap (PLTGU): HRSG (heat recovery steam</h3></summary>
-
-  <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan siklus gabungan gas–uap (PLTGU): HRSG (heat recovery steam secara tepat dalam rangkaian besaran dan hubungan kunci pada siklus gabungan gas–uap (PLTGU): HRSG (heat recovery steam. Keberhasilan subbab ini tampak ketika pembaca mengerjakan ulang pokok siklus gabungan gas–uap (PLTGU): HRSG (heat recovery steam tanpa membuka contoh dan mampu menyebutkan syarat yang membuat pengerjaannya sah.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok sintesis sementara mengenai siklus gabungan gas–uap (PLTGU): HRSG (heat recovery steam dalam besaran dan hubungan kunci pada siklus gabungan gas–uap (PLTGU): HRSG (heat recovery steam</li>
-    <li>Kerangka: feedwater heater regeneratif menaikkan efisiensi beberapa persen; kerangka kerja terkait: PLTA mengubah head dan debit menjadi daya rho g Q H</li>
-    <li>Fokus bahasan: cara memeriksa kebenaran hasil pada pokok ini</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Pengertian pokok yang dikunci di subbab ini ialah siklus gabungan gas–uap (PLTGU): HRSG (heat recovery steam, dibaca persis dalam pakem kelompok Pembangkit Daya Termal dan Mesin Energi Terbarukan: siklus Brayton untuk turbin gas; gabungan dengan Rankine. Istilah penyusunnya — siklus gabungan gas–uap (PLTGU): HRSG (heat recovery steam — didefinisikan satu per satu sebelum dipakai, dan istilah yang mirip tetapi berlainan makna ditegaskan batasnya terhadap pokok tetangga di dalam besaran dan hubungan kunci pada siklus gabungan gas–uap (PLTGU): HRSG (heat recovery steam. Notasi serta singkatan ditulis lengkap saat pertama kali muncul (nama besaran, simbol, dan satuannya bila ada), kemudian dipakai secara konsisten sampai akhir bab; lambang yang sama tidak dibiarkan bergeser arti antar subbab.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Rumus tumpuan subbab ini adalah pakem kelompok berikut: Rankine: pompa, boiler, turbin, kondensor. Hubungan itu dipakai hanya setelah syarat pada data terpenuhi, bukan dihafal lepas dari konteks siklus gabungan gas–uap (PLTGU): HRSG (heat recovery steam.</p>
-  <ul>
-    <li>Catat besaran yang diketahui dan yang ditanyakan pada siklus gabungan gas–uap (PLTGU): HRSG (heat recovery steam, lengkap dengan satuan dan tandanya.</li>
-    <li>Tentukan kaidah dari pakem di atas yang syaratnya cocok dengan data; bila syaratnya tidak terpenuhi, kembali ke definisi pada label sebelumnya.</li>
-    <li>Ganti nilai ke dalam rumus selangkah demi selangkah — satu baris untuk satu operasi — supaya titik kekeliruan mudah dilacak.</li>
-    <li>Periksa hasil dengan taksiran kasar dan dengan memasukkannya kembali ke hubungan awal; hasil baru diterima bila kedua pemeriksaan itu lolos.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Contoh yang dikerjakan sampai tuntas memakai sebuah soal terstruktur tentang besaran dan hubungan kunci pada siklus gabungan gas–uap (PLTGU): HRSG (heat recovery steam yang memuat siklus gabungan gas–uap (PLTGU): HRSG (heat recovery steam: diketahui dan ditanyakan ditulis lebih dulu, pakem faktor kapasitas menimbang keluaran nyata terhadap terpasang diterapkan pada siklus gabungan gas–uap (PLTGU): HRSG (heat recovery steam baris demi baris disertai alasan tiap langkah, dan hasil akhirnya ditafsirkan kembali ke bunyi soal — tidak berhenti pada angka.</p>
-  <ul>
-    <li>Soal tiruan: kerjakan kembali contoh dengan data pada siklus gabungan gas–uap (PLTGU): HRSG (heat recovery steam diganti; selesaikan sebelum membuka pembahasan.</li>
-    <li>Soal ubahan: tukar besaran yang ditanyakan pada siklus gabungan gas–uap (PLTGU): HRSG (heat recovery steam, lalu tunjukkan langkah mana yang berubah karenanya.</li>
-    <li>Soal penalaran: periksa pengerjaan teman yang disediakan di subbab ini, temukan baris pertamanya yang keliru, dan perbaiki dengan alasan tertulis.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Di sini besaran dan hubungan kunci pada siklus gabungan gas–uap (PLTGU): HRSG (heat recovery steam dibatasi pada pokok judul subbab ini saja. Ruang subbab sebelumnya ("Perbandingan dengan pendekatan lain dalam siklus gabungan gas–uap (PLTGU): HRSG (heat recovery steam") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Perbandingan dengan pendekatan lain dalam siklus gabungan gas–uap (PLTGU): HRSG (heat recovery steam" sebagai bekal masuk; tanpa bekal itu, siklus gabungan gas–uap (PLTGU): HRSG (heat recovery steam kehilangan titik berangkatnya. Sebagai subbab penutup bab, pokok ini merangkum bekal besaran dan hubungan kunci pada siklus gabungan gas–uap (PLTGU): HRSG (heat recovery steam untuk dipakai pada bab berikutnya, "Batas keabsahan uraian tentang siklus gabungan gas–uap (PLTGU): HRSG (heat recovery steam". Pada peta cabang Konversi Energi dan Termofluida, pokok ini bertumpu pada pakem efisiensi termal PLTU batubara umumnya 35-40% dan menjadi prasyarat membaca pakem lain dalam bab yang sama.</p>
-
-  </details>
-
 </details>
 
 <details>
-<summary><h2>Bab 9: Batas keabsahan uraian tentang siklus gabungan gas–uap (PLTGU): HRSG (heat recovery steam</h2></summary>
-
-<p><em>Konteks bab:</em> Ruang lingkup bab ini adalah bagian dari buku "Pembangkit Gas dan Siklus Gabungan: GTCC" (Bidang Teknik Mesin, cabang Konversi Energi dan Termofluida, kelompok Pembangkit Daya Termal dan Mesin Energi Terbarukan). Isi bab bergerak melalui pengertian siklus gabungan gas–uap (PLTGU): HRSG (heat recovery steam dan kedudukannya dalam bab ini; Besaran penentu dan hubungan dasar siklus gabungan gas–uap (PLTGU): HRSG (heat recovery steam; Bukti, data, dan contoh pendukung siklus gabungan gas–uap (PLTGU): HRSG (heat recovery steam; Batas keabsahan dan kegagalan model siklus gabungan gas–uap (PLTGU): HRSG (heat recovery steam. Uraian lengkapnya mengikuti Batas Cakupan buku yang tertulis pada awal berkas, dengan batas keabsahan uraian tentang siklus gabungan gas–uap (PLTGU): HRSG (heat recovery steam sebagai benang merah bahasannya.</p>
-
+<summary><h2>Bab 9: Konsep Dasar Siklus Gabungan Gas–Uap (GTCC/PLTGU)</h2></summary>
+<p><strong>Catatan:</strong> Bab ini menjelaskan bagaimana siklus turbin gas sebagai topping cycle dipadukan dengan siklus uap sebagai bottoming cycle untuk meningkatkan pemanfaatan energi bahan bakar. Pembahasan bergerak dari prinsip termodinamika dan pemulihan panas gas buang menuju konfigurasi poros serta penurunan efisiensi gabungan. Contoh perhitungan menunjukkan pengaruh efisiensi masing-masing siklus terhadap kinerja keseluruhan. Konsep ini relevan untuk menilai operasi dan rancangan pembangkit listrik tenaga gas dan uap (PLTGU) dalam satuan SI.</p>
   <details>
-  <summary><h3>A. Pengertian siklus gabungan gas–uap (PLTGU): HRSG (heat recovery steam dan kedudukannya dalam bab ini</h3></summary>
-
+  <summary><h3>A. Prinsip termodinamika topping cycle dan bottoming cycle</h3></summary>
+  <p><strong>Catatan:</strong> Buat skema aliran energi yang memperlihatkan bahan bakar masuk ke turbin gas, gas buang menuju HRSG, dan uap menuju turbin uap. Sertakan diagram T-s sederhana yang membedakan proses topping dan bottoming.</p>
   <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan siklus gabungan gas–uap (PLTGU): HRSG (heat recovery steam secara tepat dalam rangkaian batas keabsahan uraian tentang siklus gabungan gas–uap (PLTGU): HRSG (heat recovery steam. Tujuan ini terukur dari langkah tertulis yang lengkap pada soal setara mengenai siklus gabungan gas–uap (PLTGU): HRSG (heat recovery steam — bukan dari jawaban akhir yang ditebak tanpa alasan.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok pengertian siklus gabungan gas–uap (PLTGU): HRSG (heat recovery steam dalam batas keabsahan uraian tentang siklus gabungan gas–uap (PLTGU): HRSG (heat recovery steam</li>
-    <li>Pokok kedudukannya dalam bab ini pada subbab ini</li>
-    <li>Kerangka: PLTA mengubah head dan debit menjadi daya rho g Q H; dimensi hitung terkait: superheat dan reheat menaikkan suhu rata-rata penambahan kalor</li>
-    <li>Fokus bahasan: penerapannya pada contoh dalam bab yang sama</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Subbab ini membuka dengan menegaskan arti siklus gabungan gas–uap (PLTGU): HRSG (heat recovery steam sebagaimana dirumuskan pakem kelompok Pembangkit Daya Termal dan Mesin Energi Terbarukan: siklus Brayton untuk turbin gas; gabungan dengan Rankine. Pembaca dikenalkan pada kosakata pokoknya — siklus gabungan gas–uap (PLTGU): HRSG (heat recovery steam — beserta notasi penulisannya sebelum masuk ke pengerjaan. Bila satu lambang muncul dalam dua konteks di batas keabsahan uraian tentang siklus gabungan gas–uap (PLTGU): HRSG (heat recovery steam, perbedaannya ditandai secara eksplisit agar tidak terbawa keliru ke subbab berikutnya.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Kaidah hitung yang mengatur siklus gabungan gas–uap (PLTGU): HRSG (heat recovery steam diringkas oleh pakem kelompok berikut: Rankine: pompa, boiler, turbin, kondensor. Subbab ini menurunkan kaidah itu dari definisi, lalu memakainya dalam prosedur baku berikut.</p>
-  <ul>
-    <li>Berangkat dari definisi siklus gabungan gas–uap (PLTGU): HRSG (heat recovery steam pada label sebelumnya, tuliskan hubungan yang menghubungkan besaran diketahui dengan yang ditanyakan.</li>
-    <li>Susun data ke bentuk yang diminta kaidah (samakan satuan, rapikan tanda, kelompokkan suku sejenis bila ada).</li>
-    <li>Jalankan prosedur baris demi baris; di setiap pergantian baris, sebutkan kaidah yang dipakai agar pengerjaan dapat diaudit.</li>
-    <li>Nilai hasil dengan dua cara: taksiran kewajaran dan pengerjaan balik dari jawaban menuju data awal.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Contoh terpandu pada subbab ini menuntaskan satu kasus siklus gabungan gas–uap (PLTGU): HRSG (heat recovery steam dari awal sampai akhir: rumusan soal, penerapan pakem efisiensi termal PLTU batubara umumnya 35-40% pada siklus gabungan gas–uap (PLTGU): HRSG (heat recovery steam, sampai penafsiran hasil — setiap baris hitungan diberi keterangan kaidah yang sedang dipakai.</p>
-  <ul>
-    <li>Kerjakan soal dengan pola contoh tetapi data siklus gabungan gas–uap (PLTGU): HRSG (heat recovery steam yang baru; kunci hanya memuat hasil akhir, jadi langkah harus ditulis lengkap.</li>
-    <li>Buat satu soal setara tentang siklus gabungan gas–uap (PLTGU): HRSG (heat recovery steam dari konteks bab ini, tukarkan dengan pembaca lain, dan nilai pengerjaannya memakai daftar periksa subbab ini.</li>
-    <li>Tutup subbab dengan satu soal campuran yang memadukan subbab ini dengan subbab sebelumnya dalam bab yang sama.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Subbab ini hanya membahas pokok pada judulnya dalam batas keabsahan uraian tentang siklus gabungan gas–uap (PLTGU): HRSG (heat recovery steam. Ruang subbab berikutnya ("Besaran penentu dan hubungan dasar siklus gabungan gas–uap (PLTGU): HRSG (heat recovery steam") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Sebagai subbab pembuka, siklus gabungan gas–uap (PLTGU): HRSG (heat recovery steam meletakkan bekal bagi seluruh rangkaian batas keabsahan uraian tentang siklus gabungan gas–uap (PLTGU): HRSG (heat recovery steam. Ke depan, hasilnya diteruskan ke "Besaran penentu dan hubungan dasar siklus gabungan gas–uap (PLTGU): HRSG (heat recovery steam", yang memakai pokok ini sebagai langkah awal pengerjaannya. Kedudukan subbab ini pada cabang Konversi Energi dan Termofluida ditopang oleh pakem feedwater heater regeneratif menaikkan efisiensi beberapa persen; dari simpul itulah jalur belajar diteruskan ke pokok lain yang memakai hasil siklus gabungan gas–uap (PLTGU): HRSG (heat recovery steam sebagai bahan mentahnya.</p>
-
+  <h4>Tujuan</h4><p>Pembaca mampu menganalisis prinsip fisis dan parameter desain pada prinsip termodinamika topping cycle dan bottoming cycle serta menghubungkannya dengan kinerja sistem pembangkit gas dan siklus gabungan (GTCC).</p>
+  <h4>Poin bahasan</h4><p>Kajian teknis meliputi mekanisme kerja, parameter operasi utama, dan implikasi efisiensi pada topik prinsip termodinamika topping cycle dan bottoming cycle.</p>
+  <h4>Definisi &amp; notasi</h4><p>Pada topping cycle, udara dikompresi, dipanaskan melalui pembakaran, lalu diekspansikan di turbin gas sehingga menghasilkan kerja bersih dan gas buang bertemperatur tinggi. Bottoming cycle memanfaatkan sebagian energi gas buang tersebut untuk membangkitkan uap yang mengembang di turbin uap, sehingga panas yang semula terbuang menghasilkan kerja tambahan (Nag, 2017).</p>
+  <h4>Rumus &amp; prosedur</h4><p>Secara umum, efisiensi termal gabungan adalah η_th = W_net,total/Q̇_fuel, dengan W_net,total mencakup kerja bersih turbin gas dan turbin uap setelah dikurangi konsumsi bantu. Kualitas pemulihan panas bergantung pada beda temperatur sumber dan fluida kerja serta keterbatasan perpindahan kalor di HRSG; prinsip evaluasi siklus dan neraca energi mengikuti Çengel, Boles, dan Kanoğlu (2019) serta Nag (2017).</p>
+  <h4>Contoh &amp; latihan</h4><p>Suatu unit menerima masukan energi bahan bakar 100 MW, menghasilkan kerja bersih turbin gas 40 MW dan kerja bersih turbin uap 22 MW. Hitung efisiensi gabungan; jawaban: η_th = (40 + 22)/100 = 0,62 atau 62%.</p>
+  <h4>Batas Cakupan</h4><p>Fokus terbatas pada analisis prinsip termodinamika topping cycle dan bottoming cycle dalam lingkup konsep dasar siklus gabungan gas–uap (gtcc/pltgu) tanpa menggantikan standar desain rinci pabrikan atau prosedur komisioning lapangan.</p>
+  <h4>Keterkaitan</h4><p>Menjadi landasan konseptual awal pada Bab 9: Konsep Dasar Siklus Gabungan Gas–Uap (GTCC/PLTGU) sebelum pendalaman teknis subbab-subbab berikutnya.</p>
+  <h4>Kesalahan umum</h4><p>Mengabaikan pengaruh ketidakidealan, kondisi batas lingkungan, atau satuan SI secara konsisten saat mengevaluasi prinsip termodinamika topping cycle dan bottoming cycle, sehingga menimbulkan galat estimasi daya maupun efisiensi termal.</p>
   </details>
-
   <details>
-  <summary><h3>B. Besaran penentu dan hubungan dasar siklus gabungan gas–uap (PLTGU): HRSG (heat recovery steam</h3></summary>
-
+  <summary><h3>B. Keseimbangan energi antara gas buang turbin gas dan pembangkitan uap</h3></summary>
+  <p><strong>Catatan:</strong> Buat diagram neraca energi HRSG dengan aliran gas panas, air umpan, uap, dan kehilangan panas. Tambahkan tabel yang memisahkan beban ekonomiser, evaporator, dan superheater.</p>
   <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan siklus gabungan gas–uap (PLTGU): HRSG (heat recovery steam secara tepat dalam rangkaian batas keabsahan uraian tentang siklus gabungan gas–uap (PLTGU): HRSG (heat recovery steam. Keberhasilan subbab ini tampak ketika pembaca mengerjakan ulang pokok siklus gabungan gas–uap (PLTGU): HRSG (heat recovery steam tanpa membuka contoh dan mampu menyebutkan syarat yang membuat pengerjaannya sah.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok besaran penentu dalam batas keabsahan uraian tentang siklus gabungan gas–uap (PLTGU): HRSG (heat recovery steam</li>
-    <li>Pokok hubungan dasar siklus gabungan gas–uap (PLTGU): HRSG (heat recovery steam pada subbab ini</li>
-    <li>Kerangka: faktor kapasitas menimbang keluaran nyata terhadap terpasang; kerangka kerja terkait: superheat dan reheat menaikkan suhu rata-rata penambahan kalor</li>
-    <li>Fokus bahasan: butir yang diteruskan dari pokok ini ke subbab berikutnya</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Definisi kerja yang dipakai sejak subbab ini: siklus gabungan gas–uap (PLTGU): HRSG (heat recovery steam dipahami mengikuti pakem kelompok Pembangkit Daya Termal dan Mesin Energi Terbarukan — siklus Brayton untuk turbin gas; gabungan dengan Rankine. Unsur istilah yang menyusunnya (siklus gabungan gas–uap (PLTGU): HRSG (heat recovery steam) diurai lebih dulu, sebab kekeliruan pada batas keabsahan uraian tentang siklus gabungan gas–uap (PLTGU): HRSG (heat recovery steam umumnya berawal dari istilah yang tertukar. Setiap lambang diperkenalkan bersama nama besaran dan satuannya, lalu dipertahankan maknanya sampai bab berakhir.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Prosedur pada siklus gabungan gas–uap (PLTGU): HRSG (heat recovery steam bertumpu pada pakem kelompok ini: Rankine: pompa, boiler, turbin, kondensor. Setiap pemakaiannya ditulis sebagai urutan langkah yang dapat diperiksa ulang oleh pembaca lain.</p>
-  <ul>
-    <li>Tulis ulang soal siklus gabungan gas–uap (PLTGU): HRSG (heat recovery steam dengan kalimat sendiri: apa datanya, apa yang dicari.</li>
-    <li>Periksa syarat berlakunya pakem pada data tersebut dan tuliskan alasan pemilihan kaidahnya di tepi pengerjaan.</li>
-    <li>Kerjakan substitusi tahap demi tahap tanpa melompat baris, jaga konsistensi satuan dan tanda pada setiap baris.</li>
-    <li>Tutup dengan uji balik: cocokkan hasil terhadap taksiran awal dan terhadap bunyi pertanyaan semula.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Satu contoh penuh membuka subbab ini: dari situasi batas keabsahan uraian tentang siklus gabungan gas–uap (PLTGU): HRSG (heat recovery steam diambil kasus yang memuat siklus gabungan gas–uap (PLTGU): HRSG (heat recovery steam, lalu siklus gabungan gas–uap (PLTGU): HRSG (heat recovery steam dikerjakan mengikuti pakem faktor kapasitas menimbang keluaran nyata terhadap terpasang sampai diperoleh hasil yang ditafsirkan maknanya dalam situasi tersebut.</p>
-  <ul>
-    <li>Latihan meniru: selesaikan kasus sejajar dengan mengganti data siklus gabungan gas–uap (PLTGU): HRSG (heat recovery steam dari contoh, tanpa mengubah urutan langkahnya.</li>
-    <li>Latihan mengubah: susun ulang kasusnya sehingga siklus gabungan gas–uap (PLTGU): HRSG (heat recovery steam harus dimulai dari besaran yang berbeda, dan jelaskan penyesuaian langkahnya.</li>
-    <li>Latihan menilai: bandingkan dua pengerjaan yang sama-sama sampai ke jawaban; tentukan mana yang alasannya sah dan tulis dasar penilaiannya.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Ruang lingkup subbab ini ialah pokok judulnya di dalam batas keabsahan uraian tentang siklus gabungan gas–uap (PLTGU): HRSG (heat recovery steam. Ruang subbab sebelumnya ("Pengertian siklus gabungan gas–uap (PLTGU): HRSG (heat recovery steam dan kedudukannya dalam bab ini") dan subbab berikutnya ("Bukti, data, dan contoh pendukung siklus gabungan gas–uap (PLTGU): HRSG (heat recovery steam") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Pengertian siklus gabungan gas–uap (PLTGU): HRSG (heat recovery steam dan kedudukannya dalam bab ini" sebagai bekal masuk; tanpa bekal itu, siklus gabungan gas–uap (PLTGU): HRSG (heat recovery steam kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Bukti, data, dan contoh pendukung siklus gabungan gas–uap (PLTGU): HRSG (heat recovery steam", yang memakai pokok ini sebagai langkah awal pengerjaannya. Dalam susunan cabang Konversi Energi dan Termofluida, subbab ini menempati simpul yang menghubungkan batas keabsahan uraian tentang siklus gabungan gas–uap (PLTGU): HRSG (heat recovery steam dengan pakem superheat dan reheat menaikkan suhu rata-rata penambahan kalor; menguasainya membuat pakem-pakem tetangga dalam bab ini terbaca sebagai satu kesatuan.</p>
-
-  <h4>Kesalahan umum</h4>
-  <p>Pada siklus gabungan gas–uap (PLTGU): HRSG (heat recovery steam, kekeliruan khas pembaca adalah tertukar antara siklus gabungan gas–uap (PLTGU): HRSG (heat recovery steam dan pokok tetangga dalam bab yang sama, serta lalai menuliskan satuan atau tanda pada hasil antara. Karena itu subbab ini meletakkan dua pengerjaan berdampingan — yang keliru dan yang benar — dan meminta pembaca menemukan baris pertama yang menyimpang sebelum membaca perbaikannya.</p>
-
+  <h4>Tujuan</h4><p>Pembaca mampu menganalisis prinsip fisis dan parameter desain pada keseimbangan energi antara gas buang turbin gas dan pembangkitan uap serta menghubungkannya dengan kinerja sistem pembangkit gas dan siklus gabungan (GTCC).</p>
+  <h4>Poin bahasan</h4><p>(2019) dan Nag (2017).</p>
+  <h4>Definisi &amp; notasi</h4><p>Energi yang tersedia untuk HRSG dapat diperkirakan dari penurunan entalpi aliran gas buang, yaitu Q̇_gas = ṁ_gas(h_in − h_out), atau dengan pendekatan kalor jenis konstan Q̇_gas ≈ ṁ_gas c_p(T_in − T_out). Panas tersebut terbagi antara pemanasan air umpan, penguapan, dan pemanasan lanjut uap, sementara sebagian kecil hilang ke lingkungan (Nag, 2017).</p>
+  <h4>Rumus &amp; prosedur</h4><p>Neraca energi keseluruhan HRSG dapat ditulis Q̇_gas = Q̇_uap + Q̇_loss; temperatur gas keluar juga dibatasi oleh kebutuhan pinch dan batas temperatur material. Pendekatan neraca energi dan sifat termodinamika fluida kerja dapat dirujuk pada Çengel et al.</p>
+  <h4>Contoh &amp; latihan</h4><p>Gas buang mengalir 500 kg/s dengan c_p rata-rata 1,10 kJ/(kg·K) dan didinginkan dari 600 °C menjadi 250 °C. Abaikan kehilangan panas dan hitung panas yang tersedia; jawaban: Q̇_gas = 500 × 1,10 × 350 = 192.500 kW = 192,5 MW.</p>
+  <h4>Batas Cakupan</h4><p>Fokus terbatas pada analisis keseimbangan energi antara gas buang turbin gas dan pembangkitan uap dalam lingkup konsep dasar siklus gabungan gas–uap (gtcc/pltgu) tanpa menggantikan standar desain rinci pabrikan atau prosedur komisioning lapangan.</p>
+  <h4>Keterkaitan</h4><p>Melanjutkan pembahasan A. Prinsip termodinamika topping cycle dan bottoming cycle sebagai fondasi analitis bagi subbab selanjutnya pada Bab 9: Konsep Dasar Siklus Gabungan Gas–Uap (GTCC/PLTGU).</p>
+  <h4>Kesalahan umum</h4><p>Mengabaikan pengaruh ketidakidealan, kondisi batas lingkungan, atau satuan SI secara konsisten saat mengevaluasi keseimbangan energi antara gas buang turbin gas dan pembangkitan uap, sehingga menimbulkan galat estimasi daya maupun efisiensi termal.</p>
   </details>
-
   <details>
-  <summary><h3>C. Bukti, data, dan contoh pendukung siklus gabungan gas–uap (PLTGU): HRSG (heat recovery steam</h3></summary>
-
+  <summary><h3>C. Konfigurasi poros: single-shaft versus multi-shaft (1x1, 2x1, 3x1)</h3></summary>
+  <p><strong>Catatan:</strong> Siapkan tiga skema berdampingan untuk 1x1, 2x1, dan 3x1, dengan jumlah turbin gas, HRSG, turbin uap, dan generator diberi label. Gunakan garis berbeda untuk aliran listrik dan aliran gas buang/uap.</p>
   <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan siklus gabungan gas–uap (PLTGU): HRSG (heat recovery steam secara tepat dalam rangkaian batas keabsahan uraian tentang siklus gabungan gas–uap (PLTGU): HRSG (heat recovery steam. Pada akhir subbab, pembaca sanggup membedakan siklus gabungan gas–uap (PLTGU): HRSG (heat recovery steam dari pokok tetangga dalam bab yang sama dan memilih pendekatan yang tepat untuk masing-masing di dalam batas keabsahan uraian tentang siklus gabungan gas–uap (PLTGU): HRSG (heat recovery steam.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok bukti dalam batas keabsahan uraian tentang siklus gabungan gas–uap (PLTGU): HRSG (heat recovery steam</li>
-    <li>Pokok data pada subbab ini</li>
-    <li>Pokok dan contoh pendukung siklus gabungan gas–uap (PLTGU): HRSG (heat recovery steam pada subbab ini</li>
-    <li>Kerangka: feedwater heater regeneratif menaikkan efisiensi beberapa persen; dimensi hitung terkait: efisiensi termal PLTU batubara umumnya 35-40%</li>
-    <li>Fokus bahasan: besaran penentu hasil pada pokok ini</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Definisi kerja yang dipakai sejak subbab ini: siklus gabungan gas–uap (PLTGU): HRSG (heat recovery steam dipahami mengikuti pakem kelompok Pembangkit Daya Termal dan Mesin Energi Terbarukan — siklus Brayton untuk turbin gas; gabungan dengan Rankine. Unsur istilah yang menyusunnya (siklus gabungan gas–uap (PLTGU): HRSG (heat recovery steam) diurai lebih dulu, sebab kekeliruan pada batas keabsahan uraian tentang siklus gabungan gas–uap (PLTGU): HRSG (heat recovery steam umumnya berawal dari istilah yang tertukar. Setiap lambang diperkenalkan bersama nama besaran dan satuannya, lalu dipertahankan maknanya sampai bab berakhir.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Prosedur pada siklus gabungan gas–uap (PLTGU): HRSG (heat recovery steam bertumpu pada pakem kelompok ini: superheat dan reheat menaikkan suhu rata-rata penambahan kalor. Setiap pemakaiannya ditulis sebagai urutan langkah yang dapat diperiksa ulang oleh pembaca lain.</p>
-  <ul>
-    <li>Tulis ulang soal siklus gabungan gas–uap (PLTGU): HRSG (heat recovery steam dengan kalimat sendiri: apa datanya, apa yang dicari.</li>
-    <li>Periksa syarat berlakunya pakem pada data tersebut dan tuliskan alasan pemilihan kaidahnya di tepi pengerjaan.</li>
-    <li>Kerjakan substitusi tahap demi tahap tanpa melompat baris, jaga konsistensi satuan dan tanda pada setiap baris.</li>
-    <li>Tutup dengan uji balik: cocokkan hasil terhadap taksiran awal dan terhadap bunyi pertanyaan semula.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Satu contoh penuh membuka subbab ini: dari situasi batas keabsahan uraian tentang siklus gabungan gas–uap (PLTGU): HRSG (heat recovery steam diambil kasus yang memuat siklus gabungan gas–uap (PLTGU): HRSG (heat recovery steam, lalu siklus gabungan gas–uap (PLTGU): HRSG (heat recovery steam dikerjakan mengikuti pakem faktor kapasitas menimbang keluaran nyata terhadap terpasang sampai diperoleh hasil yang ditafsirkan maknanya dalam situasi tersebut.</p>
-  <ul>
-    <li>Latihan meniru: selesaikan kasus sejajar dengan mengganti data siklus gabungan gas–uap (PLTGU): HRSG (heat recovery steam dari contoh, tanpa mengubah urutan langkahnya.</li>
-    <li>Latihan mengubah: susun ulang kasusnya sehingga siklus gabungan gas–uap (PLTGU): HRSG (heat recovery steam harus dimulai dari besaran yang berbeda, dan jelaskan penyesuaian langkahnya.</li>
-    <li>Latihan menilai: bandingkan dua pengerjaan yang sama-sama sampai ke jawaban; tentukan mana yang alasannya sah dan tulis dasar penilaiannya.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Subbab ini hanya membahas pokok pada judulnya dalam batas keabsahan uraian tentang siklus gabungan gas–uap (PLTGU): HRSG (heat recovery steam. Ruang subbab sebelumnya ("Besaran penentu dan hubungan dasar siklus gabungan gas–uap (PLTGU): HRSG (heat recovery steam") dan subbab berikutnya ("Batas keabsahan dan kegagalan model siklus gabungan gas–uap (PLTGU): HRSG (heat recovery steam") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Besaran penentu dan hubungan dasar siklus gabungan gas–uap (PLTGU): HRSG (heat recovery steam" sebagai bekal masuk; tanpa bekal itu, siklus gabungan gas–uap (PLTGU): HRSG (heat recovery steam kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Batas keabsahan dan kegagalan model siklus gabungan gas–uap (PLTGU): HRSG (heat recovery steam", yang memakai pokok ini sebagai langkah awal pengerjaannya. Dalam susunan cabang Konversi Energi dan Termofluida, subbab ini menempati simpul yang menghubungkan batas keabsahan uraian tentang siklus gabungan gas–uap (PLTGU): HRSG (heat recovery steam dengan pakem efisiensi termal PLTU batubara umumnya 35-40%; menguasainya membuat pakem-pakem tetangga dalam bab ini terbaca sebagai satu kesatuan.</p>
-
+  <h4>Tujuan</h4><p>Pembaca mampu menganalisis prinsip fisis dan parameter desain pada konfigurasi poros: single-shaft versus multi-shaft (1x1, 2x1, 3x1) serta menghubungkannya dengan kinerja sistem pembangkit gas dan siklus gabungan (GTCC).</p>
+  <h4>Poin bahasan</h4><p>Kajian teknis meliputi mekanisme kerja, parameter operasi utama, dan implikasi efisiensi pada topik konfigurasi poros: single-shaft versus multi-shaft (1x1, 2x1, 3x1).</p>
+  <h4>Definisi &amp; notasi</h4><p>Pada konfigurasi single-shaft, turbin gas, turbin uap, dan generator tersusun pada satu rangkaian poros, sehingga tata letak dapat ringkas tetapi operasi turbin uap umumnya terkait dengan kondisi unit gas. Pada konfigurasi multi-shaft, turbin gas dan turbin uap memiliki generator atau rangkaian poros terpisah, yang memberi keleluasaan operasi dan pemeliharaan dengan kebutuhan tata letak berbeda (Nag, 2017).</p>
+  <h4>Rumus &amp; prosedur</h4><p>Notasi 1x1 menyatakan satu turbin gas dan satu turbin uap, sedangkan 2x1 dan 3x1 lazim menyatakan dua atau tiga turbin gas yang memasok satu rangkaian turbin uap. Pilihan konfigurasi memengaruhi fleksibilitas beban, redundansi, biaya, dan pengaturan operasi, sebagaimana dibahas dalam konteks sistem pembangkit oleh Nag (2017).</p>
+  <h4>Contoh &amp; latihan</h4><p>Sebuah susunan 2x1 memiliki dua turbin gas masing-masing menghasilkan 250 MW dan satu turbin uap menghasilkan 240 MW. Jika beban bantu total 15 MW, hitung daya bersih saat seluruh unit beroperasi; jawaban: 250 + 250 + 240 − 15 = 725 MW.</p>
+  <h4>Batas Cakupan</h4><p>Fokus terbatas pada analisis konfigurasi poros: single-shaft versus multi-shaft (1x1, 2x1, 3x1) dalam lingkup konsep dasar siklus gabungan gas–uap (gtcc/pltgu) tanpa menggantikan standar desain rinci pabrikan atau prosedur komisioning lapangan.</p>
+  <h4>Keterkaitan</h4><p>Melanjutkan pembahasan B. Keseimbangan energi antara gas buang turbin gas dan pembangkitan uap sebagai fondasi analitis bagi subbab selanjutnya pada Bab 9: Konsep Dasar Siklus Gabungan Gas–Uap (GTCC/PLTGU).</p>
+  <h4>Kesalahan umum</h4><p>Mengabaikan pengaruh ketidakidealan, kondisi batas lingkungan, atau satuan SI secara konsisten saat mengevaluasi konfigurasi poros: single-shaft versus multi-shaft (1x1, 2x1, 3x1), sehingga menimbulkan galat estimasi daya maupun efisiensi termal.</p>
   </details>
-
   <details>
-  <summary><h3>D. Batas keabsahan dan kegagalan model siklus gabungan gas–uap (PLTGU): HRSG (heat recovery steam</h3></summary>
-
+  <summary><h3>D. Penurunan rumus efisiensi termal gabungan sebagai fungsi eta_GT dan eta_ST</h3></summary>
+  <p><strong>Catatan:</strong> Tampilkan penurunan persamaan sebagai diagram aliran energi berurutan dari Q_f menjadi W_GT dan Q_sisa, lalu menjadi W_ST. Beri penekanan visual bahwa definisi η_ST pada persamaan harus dinyatakan secara eksplisit.</p>
   <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan siklus gabungan gas–uap (PLTGU): HRSG (heat recovery steam secara tepat dalam rangkaian batas keabsahan uraian tentang siklus gabungan gas–uap (PLTGU): HRSG (heat recovery steam. Pembaca dinyatakan tuntas bila sanggup memeriksa kewajaran hasil siklus gabungan gas–uap (PLTGU): HRSG (heat recovery steam dan menunjukkan letak kekeliruan pada pengerjaan yang sengaja dibuat menyimpang.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok batas keabsahan dalam batas keabsahan uraian tentang siklus gabungan gas–uap (PLTGU): HRSG (heat recovery steam</li>
-    <li>Pokok kegagalan model siklus gabungan gas–uap (PLTGU): HRSG (heat recovery steam pada subbab ini</li>
-    <li>Kerangka: feedwater heater regeneratif menaikkan efisiensi beberapa persen; dimensi hitung terkait: faktor kapasitas menimbang keluaran nyata terhadap terpasang</li>
-    <li>Fokus bahasan: bagian pembentuknya beserta hubungan antarunsur</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Definisi kerja yang dipakai sejak subbab ini: siklus gabungan gas–uap (PLTGU): HRSG (heat recovery steam dipahami mengikuti pakem kelompok Pembangkit Daya Termal dan Mesin Energi Terbarukan — siklus Brayton untuk turbin gas; gabungan dengan Rankine. Pembaca dikenalkan pada kosakata pokoknya — siklus gabungan gas–uap (PLTGU): HRSG (heat recovery steam — beserta notasi penulisannya sebelum masuk ke pengerjaan. Bila satu lambang muncul dalam dua konteks di batas keabsahan uraian tentang siklus gabungan gas–uap (PLTGU): HRSG (heat recovery steam, perbedaannya ditandai secara eksplisit agar tidak terbawa keliru ke subbab berikutnya.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Prosedur pada siklus gabungan gas–uap (PLTGU): HRSG (heat recovery steam bertumpu pada pakem kelompok ini: efisiensi termal PLTU batubara umumnya 35-40%. Setiap pemakaiannya ditulis sebagai urutan langkah yang dapat diperiksa ulang oleh pembaca lain.</p>
-  <ul>
-    <li>Tulis ulang soal siklus gabungan gas–uap (PLTGU): HRSG (heat recovery steam dengan kalimat sendiri: apa datanya, apa yang dicari.</li>
-    <li>Periksa syarat berlakunya pakem pada data tersebut dan tuliskan alasan pemilihan kaidahnya di tepi pengerjaan.</li>
-    <li>Kerjakan substitusi tahap demi tahap tanpa melompat baris, jaga konsistensi satuan dan tanda pada setiap baris.</li>
-    <li>Tutup dengan uji balik: cocokkan hasil terhadap taksiran awal dan terhadap bunyi pertanyaan semula.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Satu contoh penuh membuka subbab ini: dari situasi batas keabsahan uraian tentang siklus gabungan gas–uap (PLTGU): HRSG (heat recovery steam diambil kasus yang memuat siklus gabungan gas–uap (PLTGU): HRSG (heat recovery steam, lalu siklus gabungan gas–uap (PLTGU): HRSG (heat recovery steam dikerjakan mengikuti pakem superheat dan reheat menaikkan suhu rata-rata penambahan kalor sampai diperoleh hasil yang ditafsirkan maknanya dalam situasi tersebut.</p>
-  <ul>
-    <li>Latihan meniru: selesaikan kasus sejajar dengan mengganti data siklus gabungan gas–uap (PLTGU): HRSG (heat recovery steam dari contoh, tanpa mengubah urutan langkahnya.</li>
-    <li>Latihan mengubah: susun ulang kasusnya sehingga siklus gabungan gas–uap (PLTGU): HRSG (heat recovery steam harus dimulai dari besaran yang berbeda, dan jelaskan penyesuaian langkahnya.</li>
-    <li>Latihan menilai: bandingkan dua pengerjaan yang sama-sama sampai ke jawaban; tentukan mana yang alasannya sah dan tulis dasar penilaiannya.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Ruang lingkup subbab ini ialah pokok judulnya di dalam batas keabsahan uraian tentang siklus gabungan gas–uap (PLTGU): HRSG (heat recovery steam. Ruang subbab sebelumnya ("Bukti, data, dan contoh pendukung siklus gabungan gas–uap (PLTGU): HRSG (heat recovery steam") dan subbab berikutnya ("Salah tafsir yang lazim mengenai siklus gabungan gas–uap (PLTGU): HRSG (heat recovery steam") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Bukti, data, dan contoh pendukung siklus gabungan gas–uap (PLTGU): HRSG (heat recovery steam" sebagai bekal masuk; tanpa bekal itu, siklus gabungan gas–uap (PLTGU): HRSG (heat recovery steam kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Salah tafsir yang lazim mengenai siklus gabungan gas–uap (PLTGU): HRSG (heat recovery steam", yang memakai pokok ini sebagai langkah awal pengerjaannya. Dalam susunan cabang Konversi Energi dan Termofluida, subbab ini menempati simpul yang menghubungkan batas keabsahan uraian tentang siklus gabungan gas–uap (PLTGU): HRSG (heat recovery steam dengan pakem feedwater heater regeneratif menaikkan efisiensi beberapa persen; menguasainya membuat pakem-pakem tetangga dalam bab ini terbaca sebagai satu kesatuan.</p>
-
+  <h4>Tujuan</h4><p>Pembaca mampu menganalisis prinsip fisis dan parameter desain pada penurunan rumus efisiensi termal gabungan sebagai fungsi eta_gt dan eta_st serta menghubungkannya dengan kinerja sistem pembangkit gas dan siklus gabungan (GTCC).</p>
+  <h4>Poin bahasan</h4><p>(2019) dan Nag (2017).</p>
+  <h4>Definisi &amp; notasi</h4><p>Misalkan masukan energi bahan bakar adalah Q_f, kerja bersih turbin gas W_GT = η_GT Q_f, dan energi yang tersisa setelah topping cycle tersedia bagi bottoming cycle sebesar Q_sisa = (1 − η_GT)Q_f. Jika η_ST didefinisikan sebagai rasio kerja turbin uap terhadap energi sisa tersebut, maka W_ST = η_ST(1 − η_GT)Q_f (Nag, 2017).</p>
+  <h4>Rumus &amp; prosedur</h4><p>Dengan demikian, efisiensi gabungan ideal pada definisi ini adalah η_CC = W_GT/Q_f + W_ST/Q_f = η_GT + η_ST(1 − η_GT); konsumsi bantu dan kehilangan tambahan perlu dimasukkan untuk analisis pembangkit riil. Untuk η_GT = 0,40 dan η_ST = 0,35, persamaan menghasilkan η_CC = 0,61 atau 61%, selaras dengan kerangka siklus dan neraca energi pada Çengel et al.</p>
+  <h4>Contoh &amp; latihan</h4><p>Gunakan η_GT = 0,40 dan η_ST = 0,35, dengan η_ST didefinisikan terhadap energi sisa setelah siklus gas. Hitung efisiensi gabungan ideal; jawaban: η_CC = 0,40 + 0,35(1 − 0,40) = 0,61 atau 61%.</p>
+  <h4>Batas Cakupan</h4><p>Fokus terbatas pada analisis penurunan rumus efisiensi termal gabungan sebagai fungsi eta_gt dan eta_st dalam lingkup konsep dasar siklus gabungan gas–uap (gtcc/pltgu) tanpa menggantikan standar desain rinci pabrikan atau prosedur komisioning lapangan.</p>
+  <h4>Keterkaitan</h4><p>Melanjutkan pembahasan C. Konfigurasi poros: single-shaft versus multi-shaft (1x1, 2x1, 3x1) sebagai fondasi analitis bagi subbab selanjutnya pada Bab 9: Konsep Dasar Siklus Gabungan Gas–Uap (GTCC/PLTGU).</p>
+  <h4>Kesalahan umum</h4><p>Mengabaikan pengaruh ketidakidealan, kondisi batas lingkungan, atau satuan SI secara konsisten saat mengevaluasi penurunan rumus efisiensi termal gabungan sebagai fungsi eta_gt dan eta_st, sehingga menimbulkan galat estimasi daya maupun efisiensi termal.</p>
   </details>
-
   <details>
-  <summary><h3>E. Salah tafsir yang lazim mengenai siklus gabungan gas–uap (PLTGU): HRSG (heat recovery steam</h3></summary>
-
+  <summary><h3>E. Contoh perhitungan numerik efisiensi siklus gabungan di atas 60%</h3></summary>
+  <p><strong>Catatan:</strong> Buat lembar contoh hitungan yang menampilkan basis 900 MW, pembagian kerja turbin gas dan uap, serta hasil efisiensi. Sertakan diagram batang masukan energi, keluaran kerja, dan energi yang tidak menjadi kerja bersih.</p>
   <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan siklus gabungan gas–uap (PLTGU): HRSG (heat recovery steam secara tepat dalam rangkaian batas keabsahan uraian tentang siklus gabungan gas–uap (PLTGU): HRSG (heat recovery steam. Keberhasilan subbab ini tampak ketika pembaca mengerjakan ulang pokok siklus gabungan gas–uap (PLTGU): HRSG (heat recovery steam tanpa membuka contoh dan mampu menyebutkan syarat yang membuat pengerjaannya sah.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok salah tafsir yang lazim mengenai siklus gabungan gas–uap (PLTGU): HRSG (heat recovery steam dalam batas keabsahan uraian tentang siklus gabungan gas–uap (PLTGU): HRSG (heat recovery steam</li>
-    <li>Kerangka: Rankine: pompa, boiler, turbin, kondensor; kerangka kerja terkait: efisiensi termal PLTU batubara umumnya 35-40%</li>
-    <li>Fokus bahasan: cara memeriksa kebenaran hasil pada pokok ini</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Subbab ini membuka dengan menegaskan arti siklus gabungan gas–uap (PLTGU): HRSG (heat recovery steam sebagaimana dirumuskan pakem kelompok Pembangkit Daya Termal dan Mesin Energi Terbarukan: siklus Brayton untuk turbin gas; gabungan dengan Rankine. Istilah penyusunnya — siklus gabungan gas–uap (PLTGU): HRSG (heat recovery steam — didefinisikan satu per satu sebelum dipakai, dan istilah yang mirip tetapi berlainan makna ditegaskan batasnya terhadap pokok tetangga di dalam batas keabsahan uraian tentang siklus gabungan gas–uap (PLTGU): HRSG (heat recovery steam. Notasi serta singkatan ditulis lengkap saat pertama kali muncul (nama besaran, simbol, dan satuannya bila ada), kemudian dipakai secara konsisten sampai akhir bab; lambang yang sama tidak dibiarkan bergeser arti antar subbab.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Kaidah hitung yang mengatur siklus gabungan gas–uap (PLTGU): HRSG (heat recovery steam diringkas oleh pakem kelompok berikut: Rankine: pompa, boiler, turbin, kondensor. Subbab ini menurunkan kaidah itu dari definisi, lalu memakainya dalam prosedur baku berikut.</p>
-  <ul>
-    <li>Berangkat dari definisi siklus gabungan gas–uap (PLTGU): HRSG (heat recovery steam pada label sebelumnya, tuliskan hubungan yang menghubungkan besaran diketahui dengan yang ditanyakan.</li>
-    <li>Susun data ke bentuk yang diminta kaidah (samakan satuan, rapikan tanda, kelompokkan suku sejenis bila ada).</li>
-    <li>Jalankan prosedur baris demi baris; di setiap pergantian baris, sebutkan kaidah yang dipakai agar pengerjaan dapat diaudit.</li>
-    <li>Nilai hasil dengan dua cara: taksiran kewajaran dan pengerjaan balik dari jawaban menuju data awal.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Contoh terpandu pada subbab ini menuntaskan satu kasus siklus gabungan gas–uap (PLTGU): HRSG (heat recovery steam dari awal sampai akhir: rumusan soal, penerapan pakem faktor kapasitas menimbang keluaran nyata terhadap terpasang pada siklus gabungan gas–uap (PLTGU): HRSG (heat recovery steam, sampai penafsiran hasil — setiap baris hitungan diberi keterangan kaidah yang sedang dipakai.</p>
-  <ul>
-    <li>Kerjakan soal dengan pola contoh tetapi data siklus gabungan gas–uap (PLTGU): HRSG (heat recovery steam yang baru; kunci hanya memuat hasil akhir, jadi langkah harus ditulis lengkap.</li>
-    <li>Buat satu soal setara tentang siklus gabungan gas–uap (PLTGU): HRSG (heat recovery steam dari konteks bab ini, tukarkan dengan pembaca lain, dan nilai pengerjaannya memakai daftar periksa subbab ini.</li>
-    <li>Tutup subbab dengan satu soal campuran yang memadukan subbab ini dengan subbab sebelumnya dalam bab yang sama.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Ruang lingkup subbab ini ialah pokok judulnya di dalam batas keabsahan uraian tentang siklus gabungan gas–uap (PLTGU): HRSG (heat recovery steam. Ruang subbab sebelumnya ("Batas keabsahan dan kegagalan model siklus gabungan gas–uap (PLTGU): HRSG (heat recovery steam") dan subbab berikutnya ("Sintesis sementara mengenai siklus gabungan gas–uap (PLTGU): HRSG (heat recovery steam") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Batas keabsahan dan kegagalan model siklus gabungan gas–uap (PLTGU): HRSG (heat recovery steam" sebagai bekal masuk; tanpa bekal itu, siklus gabungan gas–uap (PLTGU): HRSG (heat recovery steam kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Sintesis sementara mengenai siklus gabungan gas–uap (PLTGU): HRSG (heat recovery steam", yang memakai pokok ini sebagai langkah awal pengerjaannya. Kedudukan subbab ini pada cabang Konversi Energi dan Termofluida ditopang oleh pakem efisiensi termal PLTU batubara umumnya 35-40%; dari simpul itulah jalur belajar diteruskan ke pokok lain yang memakai hasil siklus gabungan gas–uap (PLTGU): HRSG (heat recovery steam sebagai bahan mentahnya.</p>
-
-  <h4>Kesalahan umum</h4>
-  <p>Notasi pada siklus gabungan gas–uap (PLTGU): HRSG (heat recovery steam rawan disalahbaca ketika lambang yang sama dipakai untuk dua makna berbeda saat konteksnya bergeser di dalam batas keabsahan uraian tentang siklus gabungan gas–uap (PLTGU): HRSG (heat recovery steam. Subbab ini menegaskan kembali arti tiap lambang saat pertama muncul, menekankan pakem Rankine: pompa, boiler, turbin, kondensor, dan menutup dengan daftar kekeliruan tulis yang wajib dihindari pembaca.</p>
-
+  <h4>Tujuan</h4><p>Pembaca mampu menganalisis prinsip fisis dan parameter desain pada contoh perhitungan numerik efisiensi siklus gabungan di atas 60% serta menghubungkannya dengan kinerja sistem pembangkit gas dan siklus gabungan (GTCC).</p>
+  <h4>Poin bahasan</h4><p>Kajian teknis meliputi mekanisme kerja, parameter operasi utama, dan implikasi efisiensi pada topik contoh perhitungan numerik efisiensi siklus gabungan di atas 60%.</p>
+  <h4>Definisi &amp; notasi</h4><p>Perhitungan numerik siklus gabungan dimulai dengan menetapkan basis masukan energi bahan bakar dan menentukan kerja bersih tiap siklus pada batas sistem yang konsisten. Sebagai ilustrasi, jika η_GT = 0,42 dan η_ST = 0,33 terhadap energi sisa setelah siklus gas, maka η_CC = 0,42 + 0,33(1 − 0,42) = 0,6114 (Nag, 2017).</p>
+  <h4>Rumus &amp; prosedur</h4><p>Nilai tersebut setara dengan 61,14% sebelum koreksi terhadap beban bantu atau kehilangan lain yang belum tercakup dalam efisiensi komponen. Dalam evaluasi praktis, batas sistem, kondisi operasi, dan basis kalor bahan bakar harus dinyatakan agar perbandingan kinerja tidak menyesatkan (Nag, 2017; Çengel et al., 2019).</p>
+  <h4>Contoh &amp; latihan</h4><p>Pembangkit memiliki masukan bahan bakar 900 MW, kerja bersih turbin gas 378 MW, dan kerja bersih turbin uap 207 MW. Hitung efisiensi gabungan dan tentukan apakah nilainya melebihi 60%; jawaban: (378 + 207)/900 = 0,65 atau 65%, sehingga melebihi 60%.</p>
+  <h4>Batas Cakupan</h4><p>Fokus terbatas pada analisis contoh perhitungan numerik efisiensi siklus gabungan di atas 60% dalam lingkup konsep dasar siklus gabungan gas–uap (gtcc/pltgu) tanpa menggantikan standar desain rinci pabrikan atau prosedur komisioning lapangan.</p>
+  <h4>Keterkaitan</h4><p>Melanjutkan pembahasan D. Penurunan rumus efisiensi termal gabungan sebagai fungsi eta_GT dan eta_ST sebagai fondasi analitis bagi subbab selanjutnya pada Bab 9: Konsep Dasar Siklus Gabungan Gas–Uap (GTCC/PLTGU).</p>
+  <h4>Kesalahan umum</h4><p>Mengabaikan pengaruh ketidakidealan, kondisi batas lingkungan, atau satuan SI secara konsisten saat mengevaluasi contoh perhitungan numerik efisiensi siklus gabungan di atas 60%, sehingga menimbulkan galat estimasi daya maupun efisiensi termal.</p>
   </details>
-
-  <details>
-  <summary><h3>F. Sintesis sementara mengenai siklus gabungan gas–uap (PLTGU): HRSG (heat recovery steam</h3></summary>
-
-  <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan siklus gabungan gas–uap (PLTGU): HRSG (heat recovery steam secara tepat dalam rangkaian batas keabsahan uraian tentang siklus gabungan gas–uap (PLTGU): HRSG (heat recovery steam. Tujuan ini terukur dari langkah tertulis yang lengkap pada soal setara mengenai siklus gabungan gas–uap (PLTGU): HRSG (heat recovery steam — bukan dari jawaban akhir yang ditebak tanpa alasan.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok sintesis sementara mengenai siklus gabungan gas–uap (PLTGU): HRSG (heat recovery steam dalam batas keabsahan uraian tentang siklus gabungan gas–uap (PLTGU): HRSG (heat recovery steam</li>
-    <li>Kerangka: PLTA mengubah head dan debit menjadi daya rho g Q H; kerangka kerja terkait: siklus Brayton untuk turbin gas; gabungan dengan Rankine</li>
-    <li>Fokus bahasan: penerapannya pada contoh dalam bab yang sama</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Pengertian pokok yang dikunci di subbab ini ialah siklus gabungan gas–uap (PLTGU): HRSG (heat recovery steam, dibaca persis dalam pakem kelompok Pembangkit Daya Termal dan Mesin Energi Terbarukan: siklus Brayton untuk turbin gas; gabungan dengan Rankine. Istilah penyusunnya — siklus gabungan gas–uap (PLTGU): HRSG (heat recovery steam — didefinisikan satu per satu sebelum dipakai, dan istilah yang mirip tetapi berlainan makna ditegaskan batasnya terhadap pokok tetangga di dalam batas keabsahan uraian tentang siklus gabungan gas–uap (PLTGU): HRSG (heat recovery steam. Notasi serta singkatan ditulis lengkap saat pertama kali muncul (nama besaran, simbol, dan satuannya bila ada), kemudian dipakai secara konsisten sampai akhir bab; lambang yang sama tidak dibiarkan bergeser arti antar subbab.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Rumus tumpuan subbab ini adalah pakem kelompok berikut: PLTA mengubah head dan debit menjadi daya rho g Q H. Hubungan itu dipakai hanya setelah syarat pada data terpenuhi, bukan dihafal lepas dari konteks siklus gabungan gas–uap (PLTGU): HRSG (heat recovery steam.</p>
-  <ul>
-    <li>Catat besaran yang diketahui dan yang ditanyakan pada siklus gabungan gas–uap (PLTGU): HRSG (heat recovery steam, lengkap dengan satuan dan tandanya.</li>
-    <li>Tentukan kaidah dari pakem di atas yang syaratnya cocok dengan data; bila syaratnya tidak terpenuhi, kembali ke definisi pada label sebelumnya.</li>
-    <li>Ganti nilai ke dalam rumus selangkah demi selangkah — satu baris untuk satu operasi — supaya titik kekeliruan mudah dilacak.</li>
-    <li>Periksa hasil dengan taksiran kasar dan dengan memasukkannya kembali ke hubungan awal; hasil baru diterima bila kedua pemeriksaan itu lolos.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Contoh yang dikerjakan sampai tuntas memakai sebuah soal terstruktur tentang batas keabsahan uraian tentang siklus gabungan gas–uap (PLTGU): HRSG (heat recovery steam yang memuat siklus gabungan gas–uap (PLTGU): HRSG (heat recovery steam: diketahui dan ditanyakan ditulis lebih dulu, pakem Rankine: pompa, boiler, turbin, kondensor diterapkan pada siklus gabungan gas–uap (PLTGU): HRSG (heat recovery steam baris demi baris disertai alasan tiap langkah, dan hasil akhirnya ditafsirkan kembali ke bunyi soal — tidak berhenti pada angka.</p>
-  <ul>
-    <li>Soal tiruan: kerjakan kembali contoh dengan data pada siklus gabungan gas–uap (PLTGU): HRSG (heat recovery steam diganti; selesaikan sebelum membuka pembahasan.</li>
-    <li>Soal ubahan: tukar besaran yang ditanyakan pada siklus gabungan gas–uap (PLTGU): HRSG (heat recovery steam, lalu tunjukkan langkah mana yang berubah karenanya.</li>
-    <li>Soal penalaran: periksa pengerjaan teman yang disediakan di subbab ini, temukan baris pertamanya yang keliru, dan perbaiki dengan alasan tertulis.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Di sini batas keabsahan uraian tentang siklus gabungan gas–uap (PLTGU): HRSG (heat recovery steam dibatasi pada pokok judul subbab ini saja. Ruang subbab sebelumnya ("Salah tafsir yang lazim mengenai siklus gabungan gas–uap (PLTGU): HRSG (heat recovery steam") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Salah tafsir yang lazim mengenai siklus gabungan gas–uap (PLTGU): HRSG (heat recovery steam" sebagai bekal masuk; tanpa bekal itu, siklus gabungan gas–uap (PLTGU): HRSG (heat recovery steam kehilangan titik berangkatnya. Sebagai subbab penutup bab, pokok ini merangkum bekal batas keabsahan uraian tentang siklus gabungan gas–uap (PLTGU): HRSG (heat recovery steam untuk dipakai pada bab berikutnya, "Batas keabsahan uraian tentang keluaran listrik, heat rate, ramp rate". Pada peta cabang Konversi Energi dan Termofluida, pokok ini bertumpu pada pakem superheat dan reheat menaikkan suhu rata-rata penambahan kalor dan menjadi prasyarat membaca pakem lain dalam bab yang sama.</p>
-
-  </details>
-
 </details>
 
 <details>
-<summary><h2>Bab 10: Batas keabsahan uraian tentang keluaran listrik, heat rate, ramp rate</h2></summary>
-
-<p><em>Konteks bab:</em> Bab ini berada dalam buku "Pembangkit Gas dan Siklus Gabungan: GTCC" (Bidang Teknik Mesin, cabang Konversi Energi dan Termofluida, kelompok Pembangkit Daya Termal dan Mesin Energi Terbarukan). Isi bab bergerak melalui pengertian keluaran listrik, heat rate, ramp rate dan kedudukannya dalam bab ini; Mekanisme keluaran listrik, heat rate, ramp rate langkah demi langkah; Bukti, data, dan contoh pendukung keluaran listrik, heat rate, ramp rate; Penerapan keluaran listrik, heat rate, ramp rate pada kasus nyata. Uraian lengkapnya mengikuti Batas Cakupan buku yang tertulis pada awal berkas, dengan batas keabsahan uraian tentang keluaran listrik, heat rate, ramp rate sebagai benang merah bahasannya.</p>
-
+<summary><h2>Bab 10: Heat Recovery Steam Generator (HRSG): Prinsip dan Desain</h2></summary>
+<p><strong>Catatan:</strong> Bab ini membahas HRSG sebagai penghubung termal antara gas buang turbin gas dan siklus uap pada PLTGU. Uraian dimulai dari susunan komponen dan profil temperatur, lalu membandingkan pilihan tingkat tekanan serta penggunaan pembakaran tambahan. Analisis perpindahan kalor dan pengendalian korosi dibahas sebagai batas penting dalam desain dan operasi. Materi ini membantu pembaca menilai kompromi antara pemulihan energi, fleksibilitas daya, dan keandalan peralatan, dengan acuan Nag (2017) dan Çengel et al. (2019).</p>
   <details>
-  <summary><h3>A. Pengertian keluaran listrik, heat rate, ramp rate dan kedudukannya dalam bab ini</h3></summary>
-
+  <summary><h3>A. Arsitektur HRSG horizontal dan vertikal serta komponen ekonomiser-evaporator-superheater</h3></summary>
+  <p><strong>Catatan:</strong> Buat gambar potongan HRSG dengan label ekonomiser, evaporator, drum, dan superheater, disertai panah arah gas serta air/uap. Tampilkan inset yang membandingkan orientasi umum susunan horizontal dan vertikal.</p>
   <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan keluaran listrik, heat rate, ramp rate secara tepat dalam rangkaian batas keabsahan uraian tentang keluaran listrik, heat rate, ramp rate. Tujuan ini terukur dari langkah tertulis yang lengkap pada soal setara mengenai keluaran listrik — bukan dari jawaban akhir yang ditebak tanpa alasan.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok pengertian keluaran listrik dalam batas keabsahan uraian tentang keluaran listrik, heat rate, ramp rate</li>
-    <li>Pokok heat rate pada subbab ini</li>
-    <li>Pokok ramp rate pada subbab ini</li>
-    <li>Kerangka: feedwater heater regeneratif menaikkan efisiensi beberapa persen; dimensi hitung terkait: efisiensi termal PLTU batubara umumnya 35-40%</li>
-    <li>Fokus bahasan: penerapannya pada contoh dalam bab yang sama</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Definisi kerja yang dipakai sejak subbab ini: keluaran listrik, heat rate, ramp rate dipahami mengikuti pakem kelompok Pembangkit Daya Termal dan Mesin Energi Terbarukan — faktor kapasitas menimbang keluaran nyata terhadap terpasang. Pembaca dikenalkan pada kosakata pokoknya — keluaran listrik; heat rate; ramp rate — beserta notasi penulisannya sebelum masuk ke pengerjaan. Bila satu lambang muncul dalam dua konteks di batas keabsahan uraian tentang keluaran listrik, heat rate, ramp rate, perbedaannya ditandai secara eksplisit agar tidak terbawa keliru ke subbab berikutnya.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Prosedur pada keluaran listrik, heat rate, ramp rate bertumpu pada pakem kelompok ini: efisiensi termal PLTU batubara umumnya 35-40%. Setiap pemakaiannya ditulis sebagai urutan langkah yang dapat diperiksa ulang oleh pembaca lain.</p>
-  <ul>
-    <li>Tulis ulang soal keluaran listrik, heat rate, ramp rate dengan kalimat sendiri: apa datanya, apa yang dicari.</li>
-    <li>Periksa syarat berlakunya pakem pada data tersebut dan tuliskan alasan pemilihan kaidahnya di tepi pengerjaan.</li>
-    <li>Kerjakan substitusi tahap demi tahap tanpa melompat baris, jaga konsistensi satuan dan tanda pada setiap baris.</li>
-    <li>Tutup dengan uji balik: cocokkan hasil terhadap taksiran awal dan terhadap bunyi pertanyaan semula.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Satu contoh penuh membuka subbab ini: dari situasi batas keabsahan uraian tentang keluaran listrik, heat rate, ramp rate diambil kasus yang memuat keluaran listrik, lalu keluaran listrik, heat rate, ramp rate dikerjakan mengikuti pakem PLTA mengubah head dan debit menjadi daya rho g Q H sampai diperoleh hasil yang ditafsirkan maknanya dalam situasi tersebut.</p>
-  <ul>
-    <li>Latihan meniru: selesaikan kasus sejajar dengan mengganti data keluaran listrik dari contoh, tanpa mengubah urutan langkahnya.</li>
-    <li>Latihan mengubah: susun ulang kasusnya sehingga keluaran listrik, heat rate, ramp rate harus dimulai dari besaran yang berbeda, dan jelaskan penyesuaian langkahnya.</li>
-    <li>Latihan menilai: bandingkan dua pengerjaan yang sama-sama sampai ke jawaban; tentukan mana yang alasannya sah dan tulis dasar penilaiannya.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Di sini batas keabsahan uraian tentang keluaran listrik, heat rate, ramp rate dibatasi pada pokok judul subbab ini saja. Ruang subbab berikutnya ("Mekanisme keluaran listrik, heat rate, ramp rate langkah demi langkah") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Sebagai subbab pembuka, keluaran listrik, heat rate, ramp rate meletakkan bekal bagi seluruh rangkaian batas keabsahan uraian tentang keluaran listrik, heat rate, ramp rate. Ke depan, hasilnya diteruskan ke "Mekanisme keluaran listrik, heat rate, ramp rate langkah demi langkah", yang memakai pokok ini sebagai langkah awal pengerjaannya. Dalam susunan cabang Konversi Energi dan Termofluida, subbab ini menempati simpul yang menghubungkan batas keabsahan uraian tentang keluaran listrik, heat rate, ramp rate dengan pakem siklus Brayton untuk turbin gas; gabungan dengan Rankine; menguasainya membuat pakem-pakem tetangga dalam bab ini terbaca sebagai satu kesatuan.</p>
-
+  <h4>Tujuan</h4><p>Pembaca mampu menganalisis prinsip fisis dan parameter desain pada arsitektur hrsg horizontal dan vertikal serta komponen ekonomiser-evaporator-superheater serta menghubungkannya dengan kinerja sistem pembangkit gas dan siklus gabungan (GTCC).</p>
+  <h4>Poin bahasan</h4><p>Kajian teknis meliputi mekanisme kerja, parameter operasi utama, dan implikasi efisiensi pada topik arsitektur hrsg horizontal dan vertikal serta komponen ekonomiser-evaporator-superheater.</p>
+  <h4>Definisi &amp; notasi</h4><p>HRSG horizontal atau vertikal dibedakan berdasarkan orientasi aliran gas buang terhadap susunan permukaan perpindahan kalor dan arah pemasangan pipa, yang memengaruhi tata letak, drainase, serta akses pemeliharaan. Ekonomiser menaikkan temperatur air umpan tanpa mendidih, evaporator mengubah air jenuh menjadi campuran uap-air, dan superheater menaikkan temperatur uap di atas temperatur jenuh (Nag, 2017).</p>
+  <h4>Rumus &amp; prosedur</h4><p>Pada setiap bagian, laju perpindahan kalor dapat diperkirakan dengan Q̇ = U A ΔT_lm, dengan U dalam W/(m²·K), luas A dalam m², dan beda temperatur rata-rata logaritmik ΔT_lm dalam K. Susunan permukaan harus mempertimbangkan penurunan tekanan sisi gas dan air/uap serta ruang untuk pemuaian termal (Nag, 2017; Çengel et al., 2019).</p>
+  <h4>Contoh &amp; latihan</h4><p>Sebuah permukaan ekonomiser memiliki U = 80 W/(m²·K), A = 1.200 m², dan ΔT_lm = 90 K. Hitung laju perpindahan kalor; jawaban: Q̇ = 80 × 1.200 × 90 = 8.640.000 W = 8,64 MW.</p>
+  <h4>Batas Cakupan</h4><p>Fokus terbatas pada analisis arsitektur hrsg horizontal dan vertikal serta komponen ekonomiser-evaporator-superheater dalam lingkup heat recovery steam generator (hrsg): prinsip dan desain tanpa menggantikan standar desain rinci pabrikan atau prosedur komisioning lapangan.</p>
+  <h4>Keterkaitan</h4><p>Menjadi landasan konseptual awal pada Bab 10: Heat Recovery Steam Generator (HRSG): Prinsip dan Desain sebelum pendalaman teknis subbab-subbab berikutnya.</p>
+  <h4>Kesalahan umum</h4><p>Mengabaikan pengaruh ketidakidealan, kondisi batas lingkungan, atau satuan SI secara konsisten saat mengevaluasi arsitektur hrsg horizontal dan vertikal serta komponen ekonomiser-evaporator-superheater, sehingga menimbulkan galat estimasi daya maupun efisiensi termal.</p>
   </details>
-
   <details>
-  <summary><h3>B. Mekanisme keluaran listrik, heat rate, ramp rate langkah demi langkah</h3></summary>
-
+  <summary><h3>B. Profil temperatur gas-uap dan definisi pinch point serta approach point</h3></summary>
+  <p><strong>Catatan:</strong> Buat diagram temperatur terhadap beban kalor dengan kurva gas dan kurva air-uap, serta tandai pinch point dan approach point. Sertakan tabel temperatur karakteristik yang menunjukkan lokasi pengukuran masing-masing beda temperatur.</p>
   <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan keluaran listrik, heat rate, ramp rate secara tepat dalam rangkaian batas keabsahan uraian tentang keluaran listrik, heat rate, ramp rate. Keberhasilan subbab ini tampak ketika pembaca mengerjakan ulang pokok keluaran listrik tanpa membuka contoh dan mampu menyebutkan syarat yang membuat pengerjaannya sah.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok mekanisme keluaran listrik dalam batas keabsahan uraian tentang keluaran listrik, heat rate, ramp rate</li>
-    <li>Pokok heat rate pada subbab ini</li>
-    <li>Pokok ramp rate langkah demi langkah pada subbab ini</li>
-    <li>Kerangka: feedwater heater regeneratif menaikkan efisiensi beberapa persen; dimensi hitung terkait: faktor kapasitas menimbang keluaran nyata terhadap terpasang</li>
-    <li>Fokus bahasan: penerapannya pada contoh dalam bab yang sama</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Definisi kerja yang dipakai sejak subbab ini: keluaran listrik, heat rate, ramp rate dipahami mengikuti pakem kelompok Pembangkit Daya Termal dan Mesin Energi Terbarukan — faktor kapasitas menimbang keluaran nyata terhadap terpasang. Unsur istilah yang menyusunnya (keluaran listrik; heat rate; ramp rate) diurai lebih dulu, sebab kekeliruan pada batas keabsahan uraian tentang keluaran listrik, heat rate, ramp rate umumnya berawal dari istilah yang tertukar. Setiap lambang diperkenalkan bersama nama besaran dan satuannya, lalu dipertahankan maknanya sampai bab berakhir.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Prosedur pada keluaran listrik, heat rate, ramp rate bertumpu pada pakem kelompok ini: efisiensi termal PLTU batubara umumnya 35-40%. Setiap pemakaiannya ditulis sebagai urutan langkah yang dapat diperiksa ulang oleh pembaca lain.</p>
-  <ul>
-    <li>Tulis ulang soal keluaran listrik, heat rate, ramp rate dengan kalimat sendiri: apa datanya, apa yang dicari.</li>
-    <li>Periksa syarat berlakunya pakem pada data tersebut dan tuliskan alasan pemilihan kaidahnya di tepi pengerjaan.</li>
-    <li>Kerjakan substitusi tahap demi tahap tanpa melompat baris, jaga konsistensi satuan dan tanda pada setiap baris.</li>
-    <li>Tutup dengan uji balik: cocokkan hasil terhadap taksiran awal dan terhadap bunyi pertanyaan semula.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Satu contoh penuh membuka subbab ini: dari situasi batas keabsahan uraian tentang keluaran listrik, heat rate, ramp rate diambil kasus yang memuat keluaran listrik, lalu keluaran listrik, heat rate, ramp rate dikerjakan mengikuti pakem feedwater heater regeneratif menaikkan efisiensi beberapa persen sampai diperoleh hasil yang ditafsirkan maknanya dalam situasi tersebut.</p>
-  <ul>
-    <li>Latihan meniru: selesaikan kasus sejajar dengan mengganti data keluaran listrik dari contoh, tanpa mengubah urutan langkahnya.</li>
-    <li>Latihan mengubah: susun ulang kasusnya sehingga keluaran listrik, heat rate, ramp rate harus dimulai dari besaran yang berbeda, dan jelaskan penyesuaian langkahnya.</li>
-    <li>Latihan menilai: bandingkan dua pengerjaan yang sama-sama sampai ke jawaban; tentukan mana yang alasannya sah dan tulis dasar penilaiannya.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Ruang lingkup subbab ini ialah pokok judulnya di dalam batas keabsahan uraian tentang keluaran listrik, heat rate, ramp rate. Ruang subbab sebelumnya ("Pengertian keluaran listrik, heat rate, ramp rate dan kedudukannya dalam bab ini") dan subbab berikutnya ("Bukti, data, dan contoh pendukung keluaran listrik, heat rate, ramp rate") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Pengertian keluaran listrik, heat rate, ramp rate dan kedudukannya dalam bab ini" sebagai bekal masuk; tanpa bekal itu, keluaran listrik, heat rate, ramp rate kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Bukti, data, dan contoh pendukung keluaran listrik, heat rate, ramp rate", yang memakai pokok ini sebagai langkah awal pengerjaannya. Dalam susunan cabang Konversi Energi dan Termofluida, subbab ini menempati simpul yang menghubungkan batas keabsahan uraian tentang keluaran listrik, heat rate, ramp rate dengan pakem superheat dan reheat menaikkan suhu rata-rata penambahan kalor; menguasainya membuat pakem-pakem tetangga dalam bab ini terbaca sebagai satu kesatuan.</p>
-
-  <h4>Kesalahan umum</h4>
-  <p>Pada keluaran listrik, heat rate, ramp rate, kekeliruan khas pembaca adalah tertukar antara keluaran listrik dan heat rate, serta lalai menuliskan satuan atau tanda pada hasil antara. Karena itu subbab ini meletakkan dua pengerjaan berdampingan — yang keliru dan yang benar — dan meminta pembaca menemukan baris pertama yang menyimpang sebelum membaca perbaikannya.</p>
-
+  <h4>Tujuan</h4><p>Pembaca mampu menganalisis prinsip fisis dan parameter desain pada profil temperatur gas-uap dan definisi pinch point serta approach point serta menghubungkannya dengan kinerja sistem pembangkit gas dan siklus gabungan (GTCC).</p>
+  <h4>Poin bahasan</h4><p>Kajian teknis meliputi mekanisme kerja, parameter operasi utama, dan implikasi efisiensi pada topik profil temperatur gas-uap dan definisi pinch point serta approach point.</p>
+  <h4>Definisi &amp; notasi</h4><p>Pada diagram temperatur terhadap perpindahan kalor, kurva gas buang menurun saat panas dilepas, sedangkan lintasan air dan uap berubah melalui pemanasan, penguapan, dan pemanasan lanjut. Pinch point adalah beda temperatur antara gas keluar evaporator dan temperatur jenuh uap pada tekanan evaporator, sedangkan approach point adalah beda temperatur antara temperatur jenuh dan temperatur air keluar ekonomiser (Nag, 2017).</p>
+  <h4>Rumus &amp; prosedur</h4><p>Nilai pinch yang lebih kecil dapat meningkatkan pemulihan kalor, tetapi umumnya memerlukan luas permukaan perpindahan kalor lebih besar dan dapat menaikkan biaya. Profil temperatur juga harus menjaga beda temperatur positif di seluruh permukaan agar perpindahan kalor berlangsung dari gas ke fluida kerja (Nag, 2017; Çengel et al., 2019).</p>
+  <h4>Contoh &amp; latihan</h4><p>Pada tekanan evaporator tertentu, temperatur jenuh adalah 150 °C, gas keluar evaporator 165 °C, dan air keluar ekonomiser 138 °C. Hitung pinch point dan approach point; jawaban: pinch = 165 − 150 = 15 K dan approach = 150 − 138 = 12 K.</p>
+  <h4>Batas Cakupan</h4><p>Fokus terbatas pada analisis profil temperatur gas-uap dan definisi pinch point serta approach point dalam lingkup heat recovery steam generator (hrsg): prinsip dan desain tanpa menggantikan standar desain rinci pabrikan atau prosedur komisioning lapangan.</p>
+  <h4>Keterkaitan</h4><p>Melanjutkan pembahasan A. Arsitektur HRSG horizontal dan vertikal serta komponen ekonomiser-evaporator-superheater sebagai fondasi analitis bagi subbab selanjutnya pada Bab 10: Heat Recovery Steam Generator (HRSG): Prinsip dan Desain.</p>
+  <h4>Kesalahan umum</h4><p>Mengabaikan pengaruh ketidakidealan, kondisi batas lingkungan, atau satuan SI secara konsisten saat mengevaluasi profil temperatur gas-uap dan definisi pinch point serta approach point, sehingga menimbulkan galat estimasi daya maupun efisiensi termal.</p>
   </details>
-
   <details>
-  <summary><h3>C. Bukti, data, dan contoh pendukung keluaran listrik, heat rate, ramp rate</h3></summary>
-
+  <summary><h3>C. Perbandingan HRSG tekanan tunggal, ganda, dan tiga tekanan dengan reheat</h3></summary>
+  <p><strong>Catatan:</strong> Buat tiga diagram profil temperatur gas-uap yang sebanding untuk HRSG tekanan tunggal, ganda, dan tiga tekanan dengan reheat. Tambahkan tabel ringkas jumlah tingkat tekanan, kebutuhan komponen utama, dan asumsi efisiensi pemanfaatan kalor.</p>
   <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan keluaran listrik, heat rate, ramp rate secara tepat dalam rangkaian batas keabsahan uraian tentang keluaran listrik, heat rate, ramp rate. Pada akhir subbab, pembaca sanggup membedakan keluaran listrik dari heat rate dan memilih pendekatan yang tepat untuk masing-masing di dalam batas keabsahan uraian tentang keluaran listrik, heat rate, ramp rate.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok bukti dalam batas keabsahan uraian tentang keluaran listrik, heat rate, ramp rate</li>
-    <li>Pokok data pada subbab ini</li>
-    <li>Pokok dan contoh pendukung keluaran listrik pada subbab ini</li>
-    <li>Kerangka: superheat dan reheat menaikkan suhu rata-rata penambahan kalor; dimensi hitung terkait: faktor kapasitas menimbang keluaran nyata terhadap terpasang</li>
-    <li>Fokus bahasan: pengertian dan kedudukan pokok ini dalam babnya</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Subbab ini membuka dengan menegaskan arti keluaran listrik, heat rate, ramp rate sebagaimana dirumuskan pakem kelompok Pembangkit Daya Termal dan Mesin Energi Terbarukan: faktor kapasitas menimbang keluaran nyata terhadap terpasang. Pembaca dikenalkan pada kosakata pokoknya — keluaran listrik; heat rate; ramp rate — beserta notasi penulisannya sebelum masuk ke pengerjaan. Bila satu lambang muncul dalam dua konteks di batas keabsahan uraian tentang keluaran listrik, heat rate, ramp rate, perbedaannya ditandai secara eksplisit agar tidak terbawa keliru ke subbab berikutnya.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Kaidah hitung yang mengatur keluaran listrik, heat rate, ramp rate diringkas oleh pakem kelompok berikut: feedwater heater regeneratif menaikkan efisiensi beberapa persen. Subbab ini menurunkan kaidah itu dari definisi, lalu memakainya dalam prosedur baku berikut.</p>
-  <ul>
-    <li>Berangkat dari definisi keluaran listrik, heat rate, ramp rate pada label sebelumnya, tuliskan hubungan yang menghubungkan besaran diketahui dengan yang ditanyakan.</li>
-    <li>Susun data ke bentuk yang diminta kaidah (samakan satuan, rapikan tanda, kelompokkan suku sejenis bila ada).</li>
-    <li>Jalankan prosedur baris demi baris; di setiap pergantian baris, sebutkan kaidah yang dipakai agar pengerjaan dapat diaudit.</li>
-    <li>Nilai hasil dengan dua cara: taksiran kewajaran dan pengerjaan balik dari jawaban menuju data awal.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Contoh terpandu pada subbab ini menuntaskan satu kasus keluaran listrik dari awal sampai akhir: rumusan soal, penerapan pakem superheat dan reheat menaikkan suhu rata-rata penambahan kalor pada keluaran listrik, heat rate, ramp rate, sampai penafsiran hasil — setiap baris hitungan diberi keterangan kaidah yang sedang dipakai.</p>
-  <ul>
-    <li>Kerjakan soal dengan pola contoh tetapi data keluaran listrik yang baru; kunci hanya memuat hasil akhir, jadi langkah harus ditulis lengkap.</li>
-    <li>Buat satu soal setara tentang keluaran listrik, heat rate, ramp rate dari konteks bab ini, tukarkan dengan pembaca lain, dan nilai pengerjaannya memakai daftar periksa subbab ini.</li>
-    <li>Tutup subbab dengan satu soal campuran yang memadukan subbab ini dengan subbab sebelumnya dalam bab yang sama.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Di sini batas keabsahan uraian tentang keluaran listrik, heat rate, ramp rate dibatasi pada pokok judul subbab ini saja. Ruang subbab sebelumnya ("Mekanisme keluaran listrik, heat rate, ramp rate langkah demi langkah") dan subbab berikutnya ("Penerapan keluaran listrik, heat rate, ramp rate pada kasus nyata") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Mekanisme keluaran listrik, heat rate, ramp rate langkah demi langkah" sebagai bekal masuk; tanpa bekal itu, keluaran listrik, heat rate, ramp rate kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Penerapan keluaran listrik, heat rate, ramp rate pada kasus nyata", yang memakai pokok ini sebagai langkah awal pengerjaannya. Kedudukan subbab ini pada cabang Konversi Energi dan Termofluida ditopang oleh pakem efisiensi termal PLTU batubara umumnya 35-40%; dari simpul itulah jalur belajar diteruskan ke pokok lain yang memakai hasil keluaran listrik, heat rate, ramp rate sebagai bahan mentahnya.</p>
-
+  <h4>Tujuan</h4><p>Pembaca mampu menganalisis prinsip fisis dan parameter desain pada perbandingan hrsg tekanan tunggal, ganda, dan tiga tekanan dengan reheat serta menghubungkannya dengan kinerja sistem pembangkit gas dan siklus gabungan (GTCC).</p>
+  <h4>Poin bahasan</h4><p>Kajian teknis meliputi mekanisme kerja, parameter operasi utama, dan implikasi efisiensi pada topik perbandingan hrsg tekanan tunggal, ganda, dan tiga tekanan dengan reheat.</p>
+  <h4>Definisi &amp; notasi</h4><p>HRSG tekanan tunggal memiliki satu tingkat penguapan, sedangkan rancangan tekanan ganda dan tiga tekanan menambahkan tingkat tekanan untuk mencocokkan profil temperatur gas dengan kebutuhan pemanasan air dan pembangkitan uap. Pencocokan yang lebih baik dapat mengurangi energi gas buang yang masih tersisa, tetapi menambah drum, permukaan pemanas, instrumentasi, dan kompleksitas pengendalian (Nag, 2017).</p>
+  <h4>Rumus &amp; prosedur</h4><p>Pada sistem tiga tekanan dengan reheat, uap dari turbin tekanan tinggi dikembalikan ke HRSG untuk dipanaskan kembali sebelum masuk ke tingkat turbin berikutnya. Evaluasi pilihan perlu mempertimbangkan temperatur gas masuk, kondisi uap, beban operasi, serta biaya dan kinerja keseluruhan siklus (Nag, 2017).</p>
+  <h4>Contoh &amp; latihan</h4><p>Gas buang memberikan panas 120 MW kepada HRSG; efisiensi pemanfaatan panas yang diasumsikan adalah 72% untuk tekanan tunggal, 80% untuk tekanan ganda, dan 84% untuk tiga tekanan. Hitung panas yang diterima fluida kerja pada tiap pilihan; jawaban: 86,4 MW, 96,0 MW, dan 100,8 MW, berturut-turut.</p>
+  <h4>Batas Cakupan</h4><p>Fokus terbatas pada analisis perbandingan hrsg tekanan tunggal, ganda, dan tiga tekanan dengan reheat dalam lingkup heat recovery steam generator (hrsg): prinsip dan desain tanpa menggantikan standar desain rinci pabrikan atau prosedur komisioning lapangan.</p>
+  <h4>Keterkaitan</h4><p>Melanjutkan pembahasan B. Profil temperatur gas-uap dan definisi pinch point serta approach point sebagai fondasi analitis bagi subbab selanjutnya pada Bab 10: Heat Recovery Steam Generator (HRSG): Prinsip dan Desain.</p>
+  <h4>Kesalahan umum</h4><p>Mengabaikan pengaruh ketidakidealan, kondisi batas lingkungan, atau satuan SI secara konsisten saat mengevaluasi perbandingan hrsg tekanan tunggal, ganda, dan tiga tekanan dengan reheat, sehingga menimbulkan galat estimasi daya maupun efisiensi termal.</p>
   </details>
-
   <details>
-  <summary><h3>D. Penerapan keluaran listrik, heat rate, ramp rate pada kasus nyata</h3></summary>
-
+  <summary><h3>D. Penggunaan supplemental firing (duct burner) untuk fleksibilitas daya</h3></summary>
+  <p><strong>Catatan:</strong> Buat skema saluran gas yang menunjukkan turbin gas, duct burner, permukaan HRSG, dan titik pengukuran temperatur sebelum serta sesudah pembakaran tambahan. Tambahkan diagram batang yang membedakan energi bahan bakar tambahan dari panas yang diterima aliran gas.</p>
   <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan keluaran listrik, heat rate, ramp rate secara tepat dalam rangkaian batas keabsahan uraian tentang keluaran listrik, heat rate, ramp rate. Pada akhir subbab, pembaca sanggup membedakan keluaran listrik dari heat rate dan memilih pendekatan yang tepat untuk masing-masing di dalam batas keabsahan uraian tentang keluaran listrik, heat rate, ramp rate.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok penerapan keluaran listrik dalam batas keabsahan uraian tentang keluaran listrik, heat rate, ramp rate</li>
-    <li>Pokok heat rate pada subbab ini</li>
-    <li>Pokok ramp rate pada kasus nyata pada subbab ini</li>
-    <li>Kerangka: feedwater heater regeneratif menaikkan efisiensi beberapa persen; kerangka kerja terkait: Rankine: pompa, boiler, turbin, kondensor</li>
-    <li>Fokus bahasan: kesalahan tafsir yang paling sering muncul pada pokok ini</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Subbab ini membuka dengan menegaskan arti keluaran listrik, heat rate, ramp rate sebagaimana dirumuskan pakem kelompok Pembangkit Daya Termal dan Mesin Energi Terbarukan: faktor kapasitas menimbang keluaran nyata terhadap terpasang. Istilah penyusunnya — keluaran listrik; heat rate; ramp rate — didefinisikan satu per satu sebelum dipakai, dan istilah yang mirip tetapi berlainan makna ditegaskan batasnya terhadap pokok tetangga di dalam batas keabsahan uraian tentang keluaran listrik, heat rate, ramp rate. Notasi serta singkatan ditulis lengkap saat pertama kali muncul (nama besaran, simbol, dan satuannya bila ada), kemudian dipakai secara konsisten sampai akhir bab; lambang yang sama tidak dibiarkan bergeser arti antar subbab.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Kaidah hitung yang mengatur keluaran listrik, heat rate, ramp rate diringkas oleh pakem kelompok berikut: Rankine: pompa, boiler, turbin, kondensor. Subbab ini menurunkan kaidah itu dari definisi, lalu memakainya dalam prosedur baku berikut.</p>
-  <ul>
-    <li>Berangkat dari definisi keluaran listrik, heat rate, ramp rate pada label sebelumnya, tuliskan hubungan yang menghubungkan besaran diketahui dengan yang ditanyakan.</li>
-    <li>Susun data ke bentuk yang diminta kaidah (samakan satuan, rapikan tanda, kelompokkan suku sejenis bila ada).</li>
-    <li>Jalankan prosedur baris demi baris; di setiap pergantian baris, sebutkan kaidah yang dipakai agar pengerjaan dapat diaudit.</li>
-    <li>Nilai hasil dengan dua cara: taksiran kewajaran dan pengerjaan balik dari jawaban menuju data awal.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Contoh terpandu pada subbab ini menuntaskan satu kasus keluaran listrik dari awal sampai akhir: rumusan soal, penerapan pakem efisiensi termal PLTU batubara umumnya 35-40% pada keluaran listrik, heat rate, ramp rate, sampai penafsiran hasil — setiap baris hitungan diberi keterangan kaidah yang sedang dipakai.</p>
-  <ul>
-    <li>Kerjakan soal dengan pola contoh tetapi data keluaran listrik yang baru; kunci hanya memuat hasil akhir, jadi langkah harus ditulis lengkap.</li>
-    <li>Buat satu soal setara tentang keluaran listrik, heat rate, ramp rate dari konteks bab ini, tukarkan dengan pembaca lain, dan nilai pengerjaannya memakai daftar periksa subbab ini.</li>
-    <li>Tutup subbab dengan satu soal campuran yang memadukan subbab ini dengan subbab sebelumnya dalam bab yang sama.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Di sini batas keabsahan uraian tentang keluaran listrik, heat rate, ramp rate dibatasi pada pokok judul subbab ini saja. Ruang subbab sebelumnya ("Bukti, data, dan contoh pendukung keluaran listrik, heat rate, ramp rate") dan subbab berikutnya ("Batas keabsahan dan kegagalan model keluaran listrik, heat rate, ramp rate") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Bukti, data, dan contoh pendukung keluaran listrik, heat rate, ramp rate" sebagai bekal masuk; tanpa bekal itu, keluaran listrik, heat rate, ramp rate kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Batas keabsahan dan kegagalan model keluaran listrik, heat rate, ramp rate", yang memakai pokok ini sebagai langkah awal pengerjaannya. Kedudukan subbab ini pada cabang Konversi Energi dan Termofluida ditopang oleh pakem superheat dan reheat menaikkan suhu rata-rata penambahan kalor; dari simpul itulah jalur belajar diteruskan ke pokok lain yang memakai hasil keluaran listrik, heat rate, ramp rate sebagai bahan mentahnya.</p>
-
-  <h4>Kesalahan umum</h4>
-  <p>Notasi pada keluaran listrik, heat rate, ramp rate rawan disalahbaca ketika lambang yang sama dipakai untuk dua makna berbeda saat konteksnya bergeser di dalam batas keabsahan uraian tentang keluaran listrik, heat rate, ramp rate. Subbab ini menegaskan kembali arti tiap lambang saat pertama muncul, menekankan pakem Rankine: pompa, boiler, turbin, kondensor, dan menutup dengan daftar kekeliruan tulis yang wajib dihindari pembaca.</p>
-
+  <h4>Tujuan</h4><p>Pembaca mampu menganalisis prinsip fisis dan parameter desain pada penggunaan supplemental firing (duct burner) untuk fleksibilitas daya serta menghubungkannya dengan kinerja sistem pembangkit gas dan siklus gabungan (GTCC).</p>
+  <h4>Poin bahasan</h4><p>Kajian teknis meliputi mekanisme kerja, parameter operasi utama, dan implikasi efisiensi pada topik penggunaan supplemental firing (duct burner) untuk fleksibilitas daya.</p>
+  <h4>Definisi &amp; notasi</h4><p>Supplemental firing membakar bahan bakar tambahan pada saluran gas buang di antara turbin gas dan permukaan HRSG untuk menaikkan temperatur gas yang memasuki bagian pemulihan panas. Kenaikan temperatur tersebut dapat meningkatkan laju pembangkitan uap dan keluaran turbin uap, tetapi efisiensi terhadap bahan bakar tambahan harus dinilai bersama konsumsi bahan bakar keseluruhan (Nag, 2017).</p>
+  <h4>Rumus &amp; prosedur</h4><p>Perhitungan awal energi bahan bakar dapat memakai Q̇_fuel = Q̇_add/η_burner, sementara temperatur gas aktual ditentukan oleh pencampuran dan perpindahan kalor serta batas material. Pembakaran tambahan juga memengaruhi emisi dan perlu dipertimbangkan dalam batas operasi peralatan (Nag, 2017; Heywood, 2018, untuk konteks pembakaran dan emisi).</p>
+  <h4>Contoh &amp; latihan</h4><p>Duct burner menaikkan temperatur aliran gas 500 kg/s dengan c_p = 1,10 kJ/(kg·K) sebesar 100 K. Jika efisiensi pemindahan energi pembakaran ke aliran gas adalah 90%, hitung masukan energi bahan bakar; jawaban: Q̇_add = 500 × 1,10 × 100 = 55 MW, sehingga Q̇_fuel = 55/0,90 = 61,1 MW.</p>
+  <h4>Batas Cakupan</h4><p>Fokus terbatas pada analisis penggunaan supplemental firing (duct burner) untuk fleksibilitas daya dalam lingkup heat recovery steam generator (hrsg): prinsip dan desain tanpa menggantikan standar desain rinci pabrikan atau prosedur komisioning lapangan.</p>
+  <h4>Keterkaitan</h4><p>Melanjutkan pembahasan C. Perbandingan HRSG tekanan tunggal, ganda, dan tiga tekanan dengan reheat sebagai fondasi analitis bagi subbab selanjutnya pada Bab 10: Heat Recovery Steam Generator (HRSG): Prinsip dan Desain.</p>
+  <h4>Kesalahan umum</h4><p>Mengabaikan pengaruh ketidakidealan, kondisi batas lingkungan, atau satuan SI secara konsisten saat mengevaluasi penggunaan supplemental firing (duct burner) untuk fleksibilitas daya, sehingga menimbulkan galat estimasi daya maupun efisiensi termal.</p>
   </details>
-
   <details>
-  <summary><h3>E. Batas keabsahan dan kegagalan model keluaran listrik, heat rate, ramp rate</h3></summary>
-
+  <summary><h3>E. Analisis perpindahan kalor dan pencegahan korosi titik embun asam</h3></summary>
+  <p><strong>Catatan:</strong> Buat grafik temperatur gas dan temperatur logam sepanjang permukaan HRSG dengan garis batas titik embun asam serta wilayah risiko kondensasi. Tambahkan diagram sebab-akibat yang menghubungkan temperatur rendah, kondensasi, dan korosi.</p>
   <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan keluaran listrik, heat rate, ramp rate secara tepat dalam rangkaian batas keabsahan uraian tentang keluaran listrik, heat rate, ramp rate. Tujuan ini terukur dari langkah tertulis yang lengkap pada soal setara mengenai keluaran listrik — bukan dari jawaban akhir yang ditebak tanpa alasan.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok batas keabsahan dalam batas keabsahan uraian tentang keluaran listrik, heat rate, ramp rate</li>
-    <li>Pokok kegagalan model keluaran listrik pada subbab ini</li>
-    <li>Pokok heat rate pada subbab ini</li>
-    <li>Kerangka: superheat dan reheat menaikkan suhu rata-rata penambahan kalor; kerangka kerja terkait: faktor kapasitas menimbang keluaran nyata terhadap terpasang</li>
-    <li>Fokus bahasan: batas penggunaannya di luar konteks bab ini</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Subbab ini membuka dengan menegaskan arti keluaran listrik, heat rate, ramp rate sebagaimana dirumuskan pakem kelompok Pembangkit Daya Termal dan Mesin Energi Terbarukan: faktor kapasitas menimbang keluaran nyata terhadap terpasang. Unsur istilah yang menyusunnya (keluaran listrik; heat rate; ramp rate) diurai lebih dulu, sebab kekeliruan pada batas keabsahan uraian tentang keluaran listrik, heat rate, ramp rate umumnya berawal dari istilah yang tertukar. Setiap lambang diperkenalkan bersama nama besaran dan satuannya, lalu dipertahankan maknanya sampai bab berakhir.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Kaidah hitung yang mengatur keluaran listrik, heat rate, ramp rate diringkas oleh pakem kelompok berikut: PLTA mengubah head dan debit menjadi daya rho g Q H. Subbab ini menurunkan kaidah itu dari definisi, lalu memakainya dalam prosedur baku berikut.</p>
-  <ul>
-    <li>Berangkat dari definisi keluaran listrik, heat rate, ramp rate pada label sebelumnya, tuliskan hubungan yang menghubungkan besaran diketahui dengan yang ditanyakan.</li>
-    <li>Susun data ke bentuk yang diminta kaidah (samakan satuan, rapikan tanda, kelompokkan suku sejenis bila ada).</li>
-    <li>Jalankan prosedur baris demi baris; di setiap pergantian baris, sebutkan kaidah yang dipakai agar pengerjaan dapat diaudit.</li>
-    <li>Nilai hasil dengan dua cara: taksiran kewajaran dan pengerjaan balik dari jawaban menuju data awal.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Contoh terpandu pada subbab ini menuntaskan satu kasus keluaran listrik dari awal sampai akhir: rumusan soal, penerapan pakem siklus Brayton untuk turbin gas; gabungan dengan Rankine pada keluaran listrik, heat rate, ramp rate, sampai penafsiran hasil — setiap baris hitungan diberi keterangan kaidah yang sedang dipakai.</p>
-  <ul>
-    <li>Kerjakan soal dengan pola contoh tetapi data keluaran listrik yang baru; kunci hanya memuat hasil akhir, jadi langkah harus ditulis lengkap.</li>
-    <li>Buat satu soal setara tentang keluaran listrik, heat rate, ramp rate dari konteks bab ini, tukarkan dengan pembaca lain, dan nilai pengerjaannya memakai daftar periksa subbab ini.</li>
-    <li>Tutup subbab dengan satu soal campuran yang memadukan subbab ini dengan subbab sebelumnya dalam bab yang sama.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Di sini batas keabsahan uraian tentang keluaran listrik, heat rate, ramp rate dibatasi pada pokok judul subbab ini saja. Ruang subbab sebelumnya ("Penerapan keluaran listrik, heat rate, ramp rate pada kasus nyata") dan subbab berikutnya ("Salah tafsir yang lazim mengenai keluaran listrik, heat rate, ramp rate") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Penerapan keluaran listrik, heat rate, ramp rate pada kasus nyata" sebagai bekal masuk; tanpa bekal itu, keluaran listrik, heat rate, ramp rate kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Salah tafsir yang lazim mengenai keluaran listrik, heat rate, ramp rate", yang memakai pokok ini sebagai langkah awal pengerjaannya. Kedudukan subbab ini pada cabang Konversi Energi dan Termofluida ditopang oleh pakem feedwater heater regeneratif menaikkan efisiensi beberapa persen; dari simpul itulah jalur belajar diteruskan ke pokok lain yang memakai hasil keluaran listrik, heat rate, ramp rate sebagai bahan mentahnya.</p>
-
+  <h4>Tujuan</h4><p>Pembaca mampu menganalisis prinsip fisis dan parameter desain pada analisis perpindahan kalor dan pencegahan korosi titik embun asam serta menghubungkannya dengan kinerja sistem pembangkit gas dan siklus gabungan (GTCC).</p>
+  <h4>Poin bahasan</h4><p>(2019), sedangkan pertimbangan desain pembangkit dirujuk pada Nag (2017).</p>
+  <h4>Definisi &amp; notasi</h4><p>Perpindahan kalor pada HRSG dipengaruhi oleh koefisien perpindahan kalor menyeluruh, luas permukaan, beda temperatur, laju aliran, dan kondisi pengotoran pada sisi gas maupun air/uap. Pada sisi gas buang yang mengandung senyawa pembentuk asam, permukaan yang terlalu dingin dapat mengalami kondensasi asam dan korosi titik embun (Nag, 2017).</p>
+  <h4>Rumus &amp; prosedur</h4><p>Pencegahan dilakukan dengan menjaga temperatur logam dan gas pada permukaan kritis di atas temperatur kondensasi yang relevan, sekaligus mengendalikan bahan bakar, deposit, dan kondisi operasi. Evaluasi batas temperatur harus menggunakan komposisi gas dan kondisi aktual; perhitungan dasar perpindahan kalor mengikuti Çengel et al.</p>
+  <h4>Contoh &amp; latihan</h4><p>Untuk studi awal, gunakan temperatur titik embun asam asumsi 135 °C dan temperatur logam minimum terukur 148 °C. Hitung margin temperatur dan tentukan apakah batas minimum studi sebesar 10 K terpenuhi; jawaban: margin = 148 − 135 = 13 K, sehingga batas terpenuhi dengan kelebihan 3 K.</p>
+  <h4>Batas Cakupan</h4><p>Fokus terbatas pada analisis analisis perpindahan kalor dan pencegahan korosi titik embun asam dalam lingkup heat recovery steam generator (hrsg): prinsip dan desain tanpa menggantikan standar desain rinci pabrikan atau prosedur komisioning lapangan.</p>
+  <h4>Keterkaitan</h4><p>Melanjutkan pembahasan D. Penggunaan supplemental firing (duct burner) untuk fleksibilitas daya sebagai fondasi analitis bagi subbab selanjutnya pada Bab 10: Heat Recovery Steam Generator (HRSG): Prinsip dan Desain.</p>
+  <h4>Kesalahan umum</h4><p>Mengabaikan pengaruh ketidakidealan, kondisi batas lingkungan, atau satuan SI secara konsisten saat mengevaluasi analisis perpindahan kalor dan pencegahan korosi titik embun asam, sehingga menimbulkan galat estimasi daya maupun efisiensi termal.</p>
   </details>
-
-  <details>
-  <summary><h3>F. Salah tafsir yang lazim mengenai keluaran listrik, heat rate, ramp rate</h3></summary>
-
-  <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan keluaran listrik, heat rate, ramp rate secara tepat dalam rangkaian batas keabsahan uraian tentang keluaran listrik, heat rate, ramp rate. Pembaca dinyatakan tuntas bila sanggup memeriksa kewajaran hasil keluaran listrik dan menunjukkan letak kekeliruan pada pengerjaan yang sengaja dibuat menyimpang.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok salah tafsir yang lazim mengenai keluaran listrik dalam batas keabsahan uraian tentang keluaran listrik, heat rate, ramp rate</li>
-    <li>Pokok heat rate pada subbab ini</li>
-    <li>Pokok ramp rate pada subbab ini</li>
-    <li>Kerangka: feedwater heater regeneratif menaikkan efisiensi beberapa persen; dimensi hitung terkait: Rankine: pompa, boiler, turbin, kondensor</li>
-    <li>Fokus bahasan: batas penggunaannya di luar konteks bab ini</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Definisi kerja yang dipakai sejak subbab ini: keluaran listrik, heat rate, ramp rate dipahami mengikuti pakem kelompok Pembangkit Daya Termal dan Mesin Energi Terbarukan — faktor kapasitas menimbang keluaran nyata terhadap terpasang. Unsur istilah yang menyusunnya (keluaran listrik; heat rate; ramp rate) diurai lebih dulu, sebab kekeliruan pada batas keabsahan uraian tentang keluaran listrik, heat rate, ramp rate umumnya berawal dari istilah yang tertukar. Setiap lambang diperkenalkan bersama nama besaran dan satuannya, lalu dipertahankan maknanya sampai bab berakhir.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Prosedur pada keluaran listrik, heat rate, ramp rate bertumpu pada pakem kelompok ini: Rankine: pompa, boiler, turbin, kondensor. Setiap pemakaiannya ditulis sebagai urutan langkah yang dapat diperiksa ulang oleh pembaca lain.</p>
-  <ul>
-    <li>Tulis ulang soal keluaran listrik, heat rate, ramp rate dengan kalimat sendiri: apa datanya, apa yang dicari.</li>
-    <li>Periksa syarat berlakunya pakem pada data tersebut dan tuliskan alasan pemilihan kaidahnya di tepi pengerjaan.</li>
-    <li>Kerjakan substitusi tahap demi tahap tanpa melompat baris, jaga konsistensi satuan dan tanda pada setiap baris.</li>
-    <li>Tutup dengan uji balik: cocokkan hasil terhadap taksiran awal dan terhadap bunyi pertanyaan semula.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Satu contoh penuh membuka subbab ini: dari situasi batas keabsahan uraian tentang keluaran listrik, heat rate, ramp rate diambil kasus yang memuat keluaran listrik, lalu keluaran listrik, heat rate, ramp rate dikerjakan mengikuti pakem efisiensi termal PLTU batubara umumnya 35-40% sampai diperoleh hasil yang ditafsirkan maknanya dalam situasi tersebut.</p>
-  <ul>
-    <li>Latihan meniru: selesaikan kasus sejajar dengan mengganti data keluaran listrik dari contoh, tanpa mengubah urutan langkahnya.</li>
-    <li>Latihan mengubah: susun ulang kasusnya sehingga keluaran listrik, heat rate, ramp rate harus dimulai dari besaran yang berbeda, dan jelaskan penyesuaian langkahnya.</li>
-    <li>Latihan menilai: bandingkan dua pengerjaan yang sama-sama sampai ke jawaban; tentukan mana yang alasannya sah dan tulis dasar penilaiannya.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Ruang lingkup subbab ini ialah pokok judulnya di dalam batas keabsahan uraian tentang keluaran listrik, heat rate, ramp rate. Ruang subbab sebelumnya ("Batas keabsahan dan kegagalan model keluaran listrik, heat rate, ramp rate") dan subbab berikutnya ("Sejarah singkat pemahaman tentang keluaran listrik, heat rate, ramp rate") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Batas keabsahan dan kegagalan model keluaran listrik, heat rate, ramp rate" sebagai bekal masuk; tanpa bekal itu, keluaran listrik, heat rate, ramp rate kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Sejarah singkat pemahaman tentang keluaran listrik, heat rate, ramp rate", yang memakai pokok ini sebagai langkah awal pengerjaannya. Dalam susunan cabang Konversi Energi dan Termofluida, subbab ini menempati simpul yang menghubungkan batas keabsahan uraian tentang keluaran listrik, heat rate, ramp rate dengan pakem superheat dan reheat menaikkan suhu rata-rata penambahan kalor; menguasainya membuat pakem-pakem tetangga dalam bab ini terbaca sebagai satu kesatuan.</p>
-
-  <h4>Kesalahan umum</h4>
-  <p>Pada keluaran listrik, heat rate, ramp rate, kekeliruan khas pembaca adalah tertukar antara keluaran listrik dan heat rate, serta lalai menuliskan satuan atau tanda pada hasil antara. Karena itu subbab ini meletakkan dua pengerjaan berdampingan — yang keliru dan yang benar — dan meminta pembaca menemukan baris pertama yang menyimpang sebelum membaca perbaikannya.</p>
-
-  </details>
-
-  <details>
-  <summary><h3>G. Sejarah singkat pemahaman tentang keluaran listrik, heat rate, ramp rate</h3></summary>
-
-  <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan keluaran listrik, heat rate, ramp rate secara tepat dalam rangkaian batas keabsahan uraian tentang keluaran listrik, heat rate, ramp rate. Keberhasilan subbab ini tampak ketika pembaca mengerjakan ulang pokok keluaran listrik tanpa membuka contoh dan mampu menyebutkan syarat yang membuat pengerjaannya sah.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok sejarah singkat pemahaman tentang keluaran listrik dalam batas keabsahan uraian tentang keluaran listrik, heat rate, ramp rate</li>
-    <li>Pokok heat rate pada subbab ini</li>
-    <li>Pokok ramp rate pada subbab ini</li>
-    <li>Kerangka: siklus Brayton untuk turbin gas; gabungan dengan Rankine; kerangka kerja terkait: faktor kapasitas menimbang keluaran nyata terhadap terpasang</li>
-    <li>Fokus bahasan: kesalahan tafsir yang paling sering muncul pada pokok ini</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Definisi kerja yang dipakai sejak subbab ini: keluaran listrik, heat rate, ramp rate dipahami mengikuti pakem kelompok Pembangkit Daya Termal dan Mesin Energi Terbarukan — faktor kapasitas menimbang keluaran nyata terhadap terpasang. Istilah penyusunnya — keluaran listrik; heat rate; ramp rate — didefinisikan satu per satu sebelum dipakai, dan istilah yang mirip tetapi berlainan makna ditegaskan batasnya terhadap pokok tetangga di dalam batas keabsahan uraian tentang keluaran listrik, heat rate, ramp rate. Notasi serta singkatan ditulis lengkap saat pertama kali muncul (nama besaran, simbol, dan satuannya bila ada), kemudian dipakai secara konsisten sampai akhir bab; lambang yang sama tidak dibiarkan bergeser arti antar subbab.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Prosedur pada keluaran listrik, heat rate, ramp rate bertumpu pada pakem kelompok ini: PLTA mengubah head dan debit menjadi daya rho g Q H. Setiap pemakaiannya ditulis sebagai urutan langkah yang dapat diperiksa ulang oleh pembaca lain.</p>
-  <ul>
-    <li>Tulis ulang soal keluaran listrik, heat rate, ramp rate dengan kalimat sendiri: apa datanya, apa yang dicari.</li>
-    <li>Periksa syarat berlakunya pakem pada data tersebut dan tuliskan alasan pemilihan kaidahnya di tepi pengerjaan.</li>
-    <li>Kerjakan substitusi tahap demi tahap tanpa melompat baris, jaga konsistensi satuan dan tanda pada setiap baris.</li>
-    <li>Tutup dengan uji balik: cocokkan hasil terhadap taksiran awal dan terhadap bunyi pertanyaan semula.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Satu contoh penuh membuka subbab ini: dari situasi batas keabsahan uraian tentang keluaran listrik, heat rate, ramp rate diambil kasus yang memuat keluaran listrik, lalu keluaran listrik, heat rate, ramp rate dikerjakan mengikuti pakem superheat dan reheat menaikkan suhu rata-rata penambahan kalor sampai diperoleh hasil yang ditafsirkan maknanya dalam situasi tersebut.</p>
-  <ul>
-    <li>Latihan meniru: selesaikan kasus sejajar dengan mengganti data keluaran listrik dari contoh, tanpa mengubah urutan langkahnya.</li>
-    <li>Latihan mengubah: susun ulang kasusnya sehingga keluaran listrik, heat rate, ramp rate harus dimulai dari besaran yang berbeda, dan jelaskan penyesuaian langkahnya.</li>
-    <li>Latihan menilai: bandingkan dua pengerjaan yang sama-sama sampai ke jawaban; tentukan mana yang alasannya sah dan tulis dasar penilaiannya.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Ruang lingkup subbab ini ialah pokok judulnya di dalam batas keabsahan uraian tentang keluaran listrik, heat rate, ramp rate. Ruang subbab sebelumnya ("Salah tafsir yang lazim mengenai keluaran listrik, heat rate, ramp rate") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Salah tafsir yang lazim mengenai keluaran listrik, heat rate, ramp rate" sebagai bekal masuk; tanpa bekal itu, keluaran listrik, heat rate, ramp rate kehilangan titik berangkatnya. Sebagai subbab penutup bab, pokok ini merangkum bekal batas keabsahan uraian tentang keluaran listrik, heat rate, ramp rate untuk dipakai pada bab berikutnya, "Batas keabsahan uraian tentang operasi sederhana dan gabungan". Dalam susunan cabang Konversi Energi dan Termofluida, subbab ini menempati simpul yang menghubungkan batas keabsahan uraian tentang keluaran listrik, heat rate, ramp rate dengan pakem siklus Brayton untuk turbin gas; gabungan dengan Rankine; menguasainya membuat pakem-pakem tetangga dalam bab ini terbaca sebagai satu kesatuan.</p>
-
-  </details>
-
 </details>
 
 <details>
-<summary><h2>Bab 11: Batas keabsahan uraian tentang operasi sederhana dan gabungan</h2></summary>
-
-<p><em>Konteks bab:</em> Ruang lingkup bab ini adalah bagian dari buku "Pembangkit Gas dan Siklus Gabungan: GTCC" (Bidang Teknik Mesin, cabang Konversi Energi dan Termofluida, kelompok Pembangkit Daya Termal dan Mesin Energi Terbarukan). Isi bab bergerak melalui pengertian operasi sederhana dan gabungan dan kedudukannya dalam bab ini; Salah tafsir yang lazim mengenai operasi sederhana dan gabungan; Pertanyaan terbuka terkait operasi sederhana dan gabungan; Perbandingan dengan pendekatan lain dalam operasi sederhana dan gabungan. Uraian lengkapnya mengikuti Batas Cakupan buku yang tertulis pada awal berkas, dengan batas keabsahan uraian tentang operasi sederhana dan gabungan sebagai benang merah bahasannya.</p>
-
+<summary><h2>Bab 11: Turbin Uap dan Sistem Kondensasi pada Bottoming Cycle</h2></summary>
+<p><strong>Catatan:</strong> Bab ini menguraikan aliran energi dan uap dari HRSG melalui turbin uap hingga sistem kondensasi pada siklus bawah PLTGU. Pembahasan bergerak dari konfigurasi turbin dan pengoperasian bypass menuju pilihan pendinginan, vakum kondensor, serta pengondisian air umpan. Hubungan antara tekanan kondensor, kerja turbin, dan mutu uap dijelaskan melalui prinsip termodinamika dan batas operasi peralatan. Materi ini membantu mahasiswa menilai kompromi kinerja, keandalan, dan kebutuhan air pada pembangkit nyata (Nag, 2017; Çengel, Boles, & Kanoğlu, 2019).</p>
   <details>
-  <summary><h3>A. Pengertian operasi sederhana dan gabungan dan kedudukannya dalam bab ini</h3></summary>
-
+  <summary><h3>A. Konfigurasi turbin uap HP-IP-LP pada PLTGU modern</h3></summary>
+  <p><strong>Catatan:</strong> Buat skema aliran HRSG tiga tekanan, reheater, dan lintasan uap HP-IP-LP yang menandai titik ekstraksi serta sambungan ke kondensor. Sertakan diagram T-s sederhana dengan tahapan ekspansi dan reheating.</p>
   <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan operasi sederhana dan gabungan secara tepat dalam rangkaian batas keabsahan uraian tentang operasi sederhana dan gabungan. Pada akhir subbab, pembaca sanggup membedakan operasi sederhana dari gabungan dan memilih pendekatan yang tepat untuk masing-masing di dalam batas keabsahan uraian tentang operasi sederhana dan gabungan.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok pengertian operasi sederhana dalam batas keabsahan uraian tentang operasi sederhana dan gabungan</li>
-    <li>Pokok gabungan pada subbab ini</li>
-    <li>Pokok kedudukannya dalam bab ini pada subbab ini</li>
-    <li>Kerangka: faktor kapasitas menimbang keluaran nyata terhadap terpasang; kerangka kerja terkait: Rankine: pompa, boiler, turbin, kondensor</li>
-    <li>Fokus bahasan: bagian pembentuknya beserta hubungan antarunsur</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Definisi kerja yang dipakai sejak subbab ini: operasi sederhana dan gabungan dipahami mengikuti pakem kelompok Pembangkit Daya Termal dan Mesin Energi Terbarukan — siklus Brayton untuk turbin gas; gabungan dengan Rankine. Pembaca dikenalkan pada kosakata pokoknya — operasi sederhana; gabungan — beserta notasi penulisannya sebelum masuk ke pengerjaan. Bila satu lambang muncul dalam dua konteks di batas keabsahan uraian tentang operasi sederhana dan gabungan, perbedaannya ditandai secara eksplisit agar tidak terbawa keliru ke subbab berikutnya.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Prosedur pada operasi sederhana dan gabungan bertumpu pada pakem kelompok ini: feedwater heater regeneratif menaikkan efisiensi beberapa persen. Setiap pemakaiannya ditulis sebagai urutan langkah yang dapat diperiksa ulang oleh pembaca lain.</p>
-  <ul>
-    <li>Tulis ulang soal operasi sederhana dan gabungan dengan kalimat sendiri: apa datanya, apa yang dicari.</li>
-    <li>Periksa syarat berlakunya pakem pada data tersebut dan tuliskan alasan pemilihan kaidahnya di tepi pengerjaan.</li>
-    <li>Kerjakan substitusi tahap demi tahap tanpa melompat baris, jaga konsistensi satuan dan tanda pada setiap baris.</li>
-    <li>Tutup dengan uji balik: cocokkan hasil terhadap taksiran awal dan terhadap bunyi pertanyaan semula.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Satu contoh penuh membuka subbab ini: dari situasi batas keabsahan uraian tentang operasi sederhana dan gabungan diambil kasus yang memuat operasi sederhana, lalu operasi sederhana dan gabungan dikerjakan mengikuti pakem superheat dan reheat menaikkan suhu rata-rata penambahan kalor sampai diperoleh hasil yang ditafsirkan maknanya dalam situasi tersebut.</p>
-  <ul>
-    <li>Latihan meniru: selesaikan kasus sejajar dengan mengganti data operasi sederhana dari contoh, tanpa mengubah urutan langkahnya.</li>
-    <li>Latihan mengubah: susun ulang kasusnya sehingga operasi sederhana dan gabungan harus dimulai dari besaran yang berbeda, dan jelaskan penyesuaian langkahnya.</li>
-    <li>Latihan menilai: bandingkan dua pengerjaan yang sama-sama sampai ke jawaban; tentukan mana yang alasannya sah dan tulis dasar penilaiannya.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Ruang lingkup subbab ini ialah pokok judulnya di dalam batas keabsahan uraian tentang operasi sederhana dan gabungan. Ruang subbab berikutnya ("Salah tafsir yang lazim mengenai operasi sederhana dan gabungan") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Sebagai subbab pembuka, operasi sederhana dan gabungan meletakkan bekal bagi seluruh rangkaian batas keabsahan uraian tentang operasi sederhana dan gabungan. Ke depan, hasilnya diteruskan ke "Salah tafsir yang lazim mengenai operasi sederhana dan gabungan", yang memakai pokok ini sebagai langkah awal pengerjaannya. Dalam susunan cabang Konversi Energi dan Termofluida, subbab ini menempati simpul yang menghubungkan batas keabsahan uraian tentang operasi sederhana dan gabungan dengan pakem efisiensi termal PLTU batubara umumnya 35-40%; menguasainya membuat pakem-pakem tetangga dalam bab ini terbaca sebagai satu kesatuan.</p>
-
-  <h4>Kesalahan umum</h4>
-  <p>Pada operasi sederhana dan gabungan, kekeliruan khas pembaca adalah tertukar antara operasi sederhana dan gabungan, serta lalai menuliskan satuan atau tanda pada hasil antara. Karena itu subbab ini meletakkan dua pengerjaan berdampingan — yang keliru dan yang benar — dan meminta pembaca menemukan baris pertama yang menyimpang sebelum membaca perbaikannya.</p>
-
+  <h4>Tujuan</h4><p>Pembaca mampu menganalisis prinsip fisis dan parameter desain pada konfigurasi turbin uap hp-ip-lp pada pltgu modern serta menghubungkannya dengan kinerja sistem pembangkit gas dan siklus gabungan (GTCC).</p>
+  <h4>Poin bahasan</h4><p>Kajian teknis meliputi mekanisme kerja, parameter operasi utama, dan implikasi efisiensi pada topik konfigurasi turbin uap hp-ip-lp pada pltgu modern.</p>
+  <h4>Definisi &amp; notasi</h4><p>Pada konfigurasi tiga tingkat tekanan, uap HP dari HRSG mengembang lebih dahulu di turbin HP, lalu dapat kembali ke HRSG untuk dipanaskan ulang sebelum memasuki turbin IP dan LP. Uap dari tingkat tekanan menengah HRSG dapat masuk ke turbin IP, sedangkan uap tekanan rendah memasok turbin LP sesuai tata letak dan kondisi operasi (Nag, 2017).</p>
+  <h4>Rumus &amp; prosedur</h4><p>Pembagian ekspansi membantu memanfaatkan panas gas buang pada beberapa tingkat temperatur serta mengendalikan kelembapan uap di keluaran LP. Kerja ideal tiap lintasan dapat dinyatakan sebagai penurunan entalpi, sementara kerja aktual dipengaruhi efisiensi isentropik dan rugi tekanan; konsep ekspansi turbin dibahas oleh Nag (2017) dan Çengel, Boles, & Kanoğlu (2019).</p>
+  <h4>Contoh &amp; latihan</h4><p>Turbin HP menerima uap 25 kg/s dengan penurunan entalpi aktual 420 kJ/kg, dan turbin IP-LP menerima 30 kg/s dengan penurunan entalpi aktual gabungan 500 kJ/kg. Abaikan rugi mekanis; hitung daya poros total. Jawaban: 25×420 + 30×500 = 25.500 kW = 25,5 MW.</p>
+  <h4>Batas Cakupan</h4><p>Fokus terbatas pada analisis konfigurasi turbin uap hp-ip-lp pada pltgu modern dalam lingkup turbin uap dan sistem kondensasi pada bottoming cycle tanpa menggantikan standar desain rinci pabrikan atau prosedur komisioning lapangan.</p>
+  <h4>Keterkaitan</h4><p>Menjadi landasan konseptual awal pada Bab 11: Turbin Uap dan Sistem Kondensasi pada Bottoming Cycle sebelum pendalaman teknis subbab-subbab berikutnya.</p>
+  <h4>Kesalahan umum</h4><p>Mengabaikan pengaruh ketidakidealan, kondisi batas lingkungan, atau satuan SI secara konsisten saat mengevaluasi konfigurasi turbin uap hp-ip-lp pada pltgu modern, sehingga menimbulkan galat estimasi daya maupun efisiensi termal.</p>
   </details>
-
   <details>
-  <summary><h3>B. Salah tafsir yang lazim mengenai operasi sederhana dan gabungan</h3></summary>
-
+  <summary><h3>B. Integrasi steam bypass untuk operasi cepat dan perlindungan HRSG</h3></summary>
+  <p><strong>Catatan:</strong> Gambarkan skema katup bypass HP dan LP, desuperheater, jalur ke kondensor, serta interlock dasar dengan turbin dan HRSG. Tambahkan grafik tekanan dan temperatur selama start-up untuk membedakan jalur operasi normal dan bypass.</p>
   <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan operasi sederhana dan gabungan secara tepat dalam rangkaian batas keabsahan uraian tentang operasi sederhana dan gabungan. Pembaca dinyatakan tuntas bila sanggup memeriksa kewajaran hasil operasi sederhana dan menunjukkan letak kekeliruan pada pengerjaan yang sengaja dibuat menyimpang.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok salah tafsir yang lazim mengenai operasi sederhana dalam batas keabsahan uraian tentang operasi sederhana dan gabungan</li>
-    <li>Pokok gabungan pada subbab ini</li>
-    <li>Kerangka: siklus Brayton untuk turbin gas; gabungan dengan Rankine; kerangka kerja terkait: Rankine: pompa, boiler, turbin, kondensor</li>
-    <li>Fokus bahasan: batas penggunaannya di luar konteks bab ini</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Definisi kerja yang dipakai sejak subbab ini: operasi sederhana dan gabungan dipahami mengikuti pakem kelompok Pembangkit Daya Termal dan Mesin Energi Terbarukan — siklus Brayton untuk turbin gas; gabungan dengan Rankine. Pembaca dikenalkan pada kosakata pokoknya — operasi sederhana; gabungan — beserta notasi penulisannya sebelum masuk ke pengerjaan. Bila satu lambang muncul dalam dua konteks di batas keabsahan uraian tentang operasi sederhana dan gabungan, perbedaannya ditandai secara eksplisit agar tidak terbawa keliru ke subbab berikutnya.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Prosedur pada operasi sederhana dan gabungan bertumpu pada pakem kelompok ini: efisiensi termal PLTU batubara umumnya 35-40%. Setiap pemakaiannya ditulis sebagai urutan langkah yang dapat diperiksa ulang oleh pembaca lain.</p>
-  <ul>
-    <li>Tulis ulang soal operasi sederhana dan gabungan dengan kalimat sendiri: apa datanya, apa yang dicari.</li>
-    <li>Periksa syarat berlakunya pakem pada data tersebut dan tuliskan alasan pemilihan kaidahnya di tepi pengerjaan.</li>
-    <li>Kerjakan substitusi tahap demi tahap tanpa melompat baris, jaga konsistensi satuan dan tanda pada setiap baris.</li>
-    <li>Tutup dengan uji balik: cocokkan hasil terhadap taksiran awal dan terhadap bunyi pertanyaan semula.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Satu contoh penuh membuka subbab ini: dari situasi batas keabsahan uraian tentang operasi sederhana dan gabungan diambil kasus yang memuat operasi sederhana, lalu operasi sederhana dan gabungan dikerjakan mengikuti pakem superheat dan reheat menaikkan suhu rata-rata penambahan kalor sampai diperoleh hasil yang ditafsirkan maknanya dalam situasi tersebut.</p>
-  <ul>
-    <li>Latihan meniru: selesaikan kasus sejajar dengan mengganti data operasi sederhana dari contoh, tanpa mengubah urutan langkahnya.</li>
-    <li>Latihan mengubah: susun ulang kasusnya sehingga operasi sederhana dan gabungan harus dimulai dari besaran yang berbeda, dan jelaskan penyesuaian langkahnya.</li>
-    <li>Latihan menilai: bandingkan dua pengerjaan yang sama-sama sampai ke jawaban; tentukan mana yang alasannya sah dan tulis dasar penilaiannya.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Ruang lingkup subbab ini ialah pokok judulnya di dalam batas keabsahan uraian tentang operasi sederhana dan gabungan. Ruang subbab sebelumnya ("Pengertian operasi sederhana dan gabungan dan kedudukannya dalam bab ini") dan subbab berikutnya ("Pertanyaan terbuka terkait operasi sederhana dan gabungan") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Pengertian operasi sederhana dan gabungan dan kedudukannya dalam bab ini" sebagai bekal masuk; tanpa bekal itu, operasi sederhana dan gabungan kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Pertanyaan terbuka terkait operasi sederhana dan gabungan", yang memakai pokok ini sebagai langkah awal pengerjaannya. Dalam susunan cabang Konversi Energi dan Termofluida, subbab ini menempati simpul yang menghubungkan batas keabsahan uraian tentang operasi sederhana dan gabungan dengan pakem feedwater heater regeneratif menaikkan efisiensi beberapa persen; menguasainya membuat pakem-pakem tetangga dalam bab ini terbaca sebagai satu kesatuan.</p>
-
-  <h4>Kesalahan umum</h4>
-  <p>Pada operasi sederhana dan gabungan, kekeliruan khas pembaca adalah tertukar antara operasi sederhana dan gabungan, serta lalai menuliskan satuan atau tanda pada hasil antara. Karena itu subbab ini meletakkan dua pengerjaan berdampingan — yang keliru dan yang benar — dan meminta pembaca menemukan baris pertama yang menyimpang sebelum membaca perbaikannya.</p>
-
+  <h4>Tujuan</h4><p>Pembaca mampu menganalisis prinsip fisis dan parameter desain pada integrasi steam bypass untuk operasi cepat dan perlindungan hrsg serta menghubungkannya dengan kinerja sistem pembangkit gas dan siklus gabungan (GTCC).</p>
+  <h4>Poin bahasan</h4><p>Kajian teknis meliputi mekanisme kerja, parameter operasi utama, dan implikasi efisiensi pada topik integrasi steam bypass untuk operasi cepat dan perlindungan hrsg.</p>
+  <h4>Definisi &amp; notasi</h4><p>Sistem steam bypass mengalihkan uap dari header atau keluaran turbin menuju kondensor atau jalur pembuangan yang dirancang khusus ketika turbin belum siap menerima uap. Katup pengurang tekanan dan desuperheater mengendalikan tekanan serta temperatur uap agar kondisi masuk ke kondensor dan HRSG tetap dalam batas yang ditentukan (Nag, 2017).</p>
+  <h4>Rumus &amp; prosedur</h4><p>Saat start-up atau trip, bypass mengurangi perubahan tekanan mendadak dan membantu mencegah tegangan termal berlebih pada pipa, drum, dan komponen HRSG. Operasi bypass tetap menimbulkan kehilangan kerja ekspansi dan harus dikoordinasikan dengan laju pemanasan serta mutu uap (Nag, 2017).</p>
+  <h4>Contoh &amp; latihan</h4><p>Aliran bypass 18 kg/s diturunkan entalpinya dari 3.400 menjadi 2.700 kJ/kg sebelum masuk ke sistem penerima. Hitung laju pelepasan energi termal yang harus ditangani, dengan mengabaikan perubahan energi kinetik. Jawaban: 18×(3.400−2.700) = 12.600 kW = 12,6 MW.</p>
+  <h4>Batas Cakupan</h4><p>Fokus terbatas pada analisis integrasi steam bypass untuk operasi cepat dan perlindungan hrsg dalam lingkup turbin uap dan sistem kondensasi pada bottoming cycle tanpa menggantikan standar desain rinci pabrikan atau prosedur komisioning lapangan.</p>
+  <h4>Keterkaitan</h4><p>Melanjutkan pembahasan A. Konfigurasi turbin uap HP-IP-LP pada PLTGU modern sebagai fondasi analitis bagi subbab selanjutnya pada Bab 11: Turbin Uap dan Sistem Kondensasi pada Bottoming Cycle.</p>
+  <h4>Kesalahan umum</h4><p>Mengabaikan pengaruh ketidakidealan, kondisi batas lingkungan, atau satuan SI secara konsisten saat mengevaluasi integrasi steam bypass untuk operasi cepat dan perlindungan hrsg, sehingga menimbulkan galat estimasi daya maupun efisiensi termal.</p>
   </details>
-
   <details>
-  <summary><h3>C. Pertanyaan terbuka terkait operasi sederhana dan gabungan</h3></summary>
-
+  <summary><h3>C. Pilihan sistem pendinginan: once-through, cooling tower, dan ACC</h3></summary>
+  <p><strong>Catatan:</strong> Buat tiga skema berdampingan untuk once-through, cooling tower, dan ACC, dengan arah aliran panas, air, dan udara. Sajikan tabel ringkas yang membandingkan kebutuhan air, konsumsi bantu, dan sensitivitas terhadap cuaca.</p>
   <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan operasi sederhana dan gabungan secara tepat dalam rangkaian batas keabsahan uraian tentang operasi sederhana dan gabungan. Pembaca dinyatakan tuntas bila sanggup memeriksa kewajaran hasil operasi sederhana dan menunjukkan letak kekeliruan pada pengerjaan yang sengaja dibuat menyimpang.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok pertanyaan terbuka terkait operasi sederhana dalam batas keabsahan uraian tentang operasi sederhana dan gabungan</li>
-    <li>Pokok gabungan pada subbab ini</li>
-    <li>Kerangka: PLTA mengubah head dan debit menjadi daya rho g Q H; dimensi hitung terkait: superheat dan reheat menaikkan suhu rata-rata penambahan kalor</li>
-    <li>Fokus bahasan: cara memeriksa kebenaran hasil pada pokok ini</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Subbab ini membuka dengan menegaskan arti operasi sederhana dan gabungan sebagaimana dirumuskan pakem kelompok Pembangkit Daya Termal dan Mesin Energi Terbarukan: siklus Brayton untuk turbin gas; gabungan dengan Rankine. Istilah penyusunnya — operasi sederhana; gabungan — didefinisikan satu per satu sebelum dipakai, dan istilah yang mirip tetapi berlainan makna ditegaskan batasnya terhadap pokok tetangga di dalam batas keabsahan uraian tentang operasi sederhana dan gabungan. Notasi serta singkatan ditulis lengkap saat pertama kali muncul (nama besaran, simbol, dan satuannya bila ada), kemudian dipakai secara konsisten sampai akhir bab; lambang yang sama tidak dibiarkan bergeser arti antar subbab.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Kaidah hitung yang mengatur operasi sederhana dan gabungan diringkas oleh pakem kelompok berikut: efisiensi termal PLTU batubara umumnya 35-40%. Subbab ini menurunkan kaidah itu dari definisi, lalu memakainya dalam prosedur baku berikut.</p>
-  <ul>
-    <li>Berangkat dari definisi operasi sederhana dan gabungan pada label sebelumnya, tuliskan hubungan yang menghubungkan besaran diketahui dengan yang ditanyakan.</li>
-    <li>Susun data ke bentuk yang diminta kaidah (samakan satuan, rapikan tanda, kelompokkan suku sejenis bila ada).</li>
-    <li>Jalankan prosedur baris demi baris; di setiap pergantian baris, sebutkan kaidah yang dipakai agar pengerjaan dapat diaudit.</li>
-    <li>Nilai hasil dengan dua cara: taksiran kewajaran dan pengerjaan balik dari jawaban menuju data awal.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Contoh terpandu pada subbab ini menuntaskan satu kasus operasi sederhana dari awal sampai akhir: rumusan soal, penerapan pakem superheat dan reheat menaikkan suhu rata-rata penambahan kalor pada operasi sederhana dan gabungan, sampai penafsiran hasil — setiap baris hitungan diberi keterangan kaidah yang sedang dipakai.</p>
-  <ul>
-    <li>Kerjakan soal dengan pola contoh tetapi data operasi sederhana yang baru; kunci hanya memuat hasil akhir, jadi langkah harus ditulis lengkap.</li>
-    <li>Buat satu soal setara tentang operasi sederhana dan gabungan dari konteks bab ini, tukarkan dengan pembaca lain, dan nilai pengerjaannya memakai daftar periksa subbab ini.</li>
-    <li>Tutup subbab dengan satu soal campuran yang memadukan subbab ini dengan subbab sebelumnya dalam bab yang sama.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Di sini batas keabsahan uraian tentang operasi sederhana dan gabungan dibatasi pada pokok judul subbab ini saja. Ruang subbab sebelumnya ("Salah tafsir yang lazim mengenai operasi sederhana dan gabungan") dan subbab berikutnya ("Perbandingan dengan pendekatan lain dalam operasi sederhana dan gabungan") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Salah tafsir yang lazim mengenai operasi sederhana dan gabungan" sebagai bekal masuk; tanpa bekal itu, operasi sederhana dan gabungan kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Perbandingan dengan pendekatan lain dalam operasi sederhana dan gabungan", yang memakai pokok ini sebagai langkah awal pengerjaannya. Kedudukan subbab ini pada cabang Konversi Energi dan Termofluida ditopang oleh pakem feedwater heater regeneratif menaikkan efisiensi beberapa persen; dari simpul itulah jalur belajar diteruskan ke pokok lain yang memakai hasil operasi sederhana dan gabungan sebagai bahan mentahnya.</p>
-
-  <h4>Kesalahan umum</h4>
-  <p>Notasi pada operasi sederhana dan gabungan rawan disalahbaca ketika lambang yang sama dipakai untuk dua makna berbeda saat konteksnya bergeser di dalam batas keabsahan uraian tentang operasi sederhana dan gabungan. Subbab ini menegaskan kembali arti tiap lambang saat pertama muncul, menekankan pakem efisiensi termal PLTU batubara umumnya 35-40%, dan menutup dengan daftar kekeliruan tulis yang wajib dihindari pembaca.</p>
-
+  <h4>Tujuan</h4><p>Pembaca mampu menganalisis prinsip fisis dan parameter desain pada pilihan sistem pendinginan: once-through, cooling tower, dan acc serta menghubungkannya dengan kinerja sistem pembangkit gas dan siklus gabungan (GTCC).</p>
+  <h4>Poin bahasan</h4><p>Kajian teknis meliputi mekanisme kerja, parameter operasi utama, dan implikasi efisiensi pada topik pilihan sistem pendinginan: once-through, cooling tower, dan acc.</p>
+  <h4>Definisi &amp; notasi</h4><p>Sistem once-through mengambil air dalam jumlah besar, melewatkannya sekali melalui kondensor, lalu mengembalikannya dengan pengendalian temperatur dan dampak termal. Cooling tower mensirkulasikan air kondensor dan membuang panas terutama melalui penguapan, sehingga kebutuhan pengambilan air lebih rendah tetapi terdapat konsumsi air dan daya kipas atau pompa (Nag, 2017).</p>
+  <h4>Rumus &amp; prosedur</h4><p>Air-cooled condenser (ACC) memindahkan panas langsung ke udara melalui pipa bersirip, mengurangi ketergantungan pada air tetapi kinerjanya sensitif terhadap temperatur udara dan daya kipas. Pemilihan sistem menimbang kondisi lokasi, kebutuhan air, tekanan kondensor, konsumsi bantu, dan dampak lingkungan (Nag, 2017).</p>
+  <h4>Contoh &amp; latihan</h4><p>Kondensor membuang panas 120 MW ke aliran air pendingin 4.000 kg/s. Dengan kalor jenis air 4,18 kJ/(kg·K), hitung kenaikan temperatur air. Jawaban: ΔT = 120.000/(4.000×4,18) = 7,18 K, atau sekitar 7,2 °C.</p>
+  <h4>Batas Cakupan</h4><p>Fokus terbatas pada analisis pilihan sistem pendinginan: once-through, cooling tower, dan acc dalam lingkup turbin uap dan sistem kondensasi pada bottoming cycle tanpa menggantikan standar desain rinci pabrikan atau prosedur komisioning lapangan.</p>
+  <h4>Keterkaitan</h4><p>Melanjutkan pembahasan B. Integrasi steam bypass untuk operasi cepat dan perlindungan HRSG sebagai fondasi analitis bagi subbab selanjutnya pada Bab 11: Turbin Uap dan Sistem Kondensasi pada Bottoming Cycle.</p>
+  <h4>Kesalahan umum</h4><p>Mengabaikan pengaruh ketidakidealan, kondisi batas lingkungan, atau satuan SI secara konsisten saat mengevaluasi pilihan sistem pendinginan: once-through, cooling tower, dan acc, sehingga menimbulkan galat estimasi daya maupun efisiensi termal.</p>
   </details>
-
   <details>
-  <summary><h3>D. Perbandingan dengan pendekatan lain dalam operasi sederhana dan gabungan</h3></summary>
-
+  <summary><h3>D. Pengaruh tekanan vakum kondensor terhadap kerja neto bottoming cycle</h3></summary>
+  <p><strong>Catatan:</strong> Sajikan diagram T-s yang membandingkan ekspansi ke dua tekanan kondensor dan menunjukkan kenaikan kerja serta perubahan kualitas uap. Tambahkan grafik konseptual tekanan kondensor terhadap daya neto dan batas kelembapan keluaran.</p>
   <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan operasi sederhana dan gabungan secara tepat dalam rangkaian batas keabsahan uraian tentang operasi sederhana dan gabungan. Pembaca dinyatakan tuntas bila sanggup memeriksa kewajaran hasil operasi sederhana dan menunjukkan letak kekeliruan pada pengerjaan yang sengaja dibuat menyimpang.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok perbandingan dengan pendekatan lain dalam operasi sederhana dalam batas keabsahan uraian tentang operasi sederhana dan gabungan</li>
-    <li>Pokok gabungan pada subbab ini</li>
-    <li>Kerangka: siklus Brayton untuk turbin gas; gabungan dengan Rankine; kerangka kerja terkait: efisiensi termal PLTU batubara umumnya 35-40%</li>
-    <li>Fokus bahasan: kesalahan tafsir yang paling sering muncul pada pokok ini</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Definisi kerja yang dipakai sejak subbab ini: operasi sederhana dan gabungan dipahami mengikuti pakem kelompok Pembangkit Daya Termal dan Mesin Energi Terbarukan — siklus Brayton untuk turbin gas; gabungan dengan Rankine. Unsur istilah yang menyusunnya (operasi sederhana; gabungan) diurai lebih dulu, sebab kekeliruan pada batas keabsahan uraian tentang operasi sederhana dan gabungan umumnya berawal dari istilah yang tertukar. Setiap lambang diperkenalkan bersama nama besaran dan satuannya, lalu dipertahankan maknanya sampai bab berakhir.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Prosedur pada operasi sederhana dan gabungan bertumpu pada pakem kelompok ini: efisiensi termal PLTU batubara umumnya 35-40%. Setiap pemakaiannya ditulis sebagai urutan langkah yang dapat diperiksa ulang oleh pembaca lain.</p>
-  <ul>
-    <li>Tulis ulang soal operasi sederhana dan gabungan dengan kalimat sendiri: apa datanya, apa yang dicari.</li>
-    <li>Periksa syarat berlakunya pakem pada data tersebut dan tuliskan alasan pemilihan kaidahnya di tepi pengerjaan.</li>
-    <li>Kerjakan substitusi tahap demi tahap tanpa melompat baris, jaga konsistensi satuan dan tanda pada setiap baris.</li>
-    <li>Tutup dengan uji balik: cocokkan hasil terhadap taksiran awal dan terhadap bunyi pertanyaan semula.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Satu contoh penuh membuka subbab ini: dari situasi batas keabsahan uraian tentang operasi sederhana dan gabungan diambil kasus yang memuat operasi sederhana, lalu operasi sederhana dan gabungan dikerjakan mengikuti pakem PLTA mengubah head dan debit menjadi daya rho g Q H sampai diperoleh hasil yang ditafsirkan maknanya dalam situasi tersebut.</p>
-  <ul>
-    <li>Latihan meniru: selesaikan kasus sejajar dengan mengganti data operasi sederhana dari contoh, tanpa mengubah urutan langkahnya.</li>
-    <li>Latihan mengubah: susun ulang kasusnya sehingga operasi sederhana dan gabungan harus dimulai dari besaran yang berbeda, dan jelaskan penyesuaian langkahnya.</li>
-    <li>Latihan menilai: bandingkan dua pengerjaan yang sama-sama sampai ke jawaban; tentukan mana yang alasannya sah dan tulis dasar penilaiannya.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Di sini batas keabsahan uraian tentang operasi sederhana dan gabungan dibatasi pada pokok judul subbab ini saja. Ruang subbab sebelumnya ("Pertanyaan terbuka terkait operasi sederhana dan gabungan") dan subbab berikutnya ("Sintesis sementara mengenai operasi sederhana dan gabungan") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Pertanyaan terbuka terkait operasi sederhana dan gabungan" sebagai bekal masuk; tanpa bekal itu, operasi sederhana dan gabungan kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Sintesis sementara mengenai operasi sederhana dan gabungan", yang memakai pokok ini sebagai langkah awal pengerjaannya. Dalam susunan cabang Konversi Energi dan Termofluida, subbab ini menempati simpul yang menghubungkan batas keabsahan uraian tentang operasi sederhana dan gabungan dengan pakem Rankine: pompa, boiler, turbin, kondensor; menguasainya membuat pakem-pakem tetangga dalam bab ini terbaca sebagai satu kesatuan.</p>
-
-  <h4>Kesalahan umum</h4>
-  <p>Pada operasi sederhana dan gabungan, kekeliruan khas pembaca adalah tertukar antara operasi sederhana dan gabungan, serta lalai menuliskan satuan atau tanda pada hasil antara. Karena itu subbab ini meletakkan dua pengerjaan berdampingan — yang keliru dan yang benar — dan meminta pembaca menemukan baris pertama yang menyimpang sebelum membaca perbaikannya.</p>
-
+  <h4>Tujuan</h4><p>Pembaca mampu menganalisis prinsip fisis dan parameter desain pada pengaruh tekanan vakum kondensor terhadap kerja neto bottoming cycle serta menghubungkannya dengan kinerja sistem pembangkit gas dan siklus gabungan (GTCC).</p>
+  <h4>Poin bahasan</h4><p>Kajian teknis meliputi mekanisme kerja, parameter operasi utama, dan implikasi efisiensi pada topik pengaruh tekanan vakum kondensor terhadap kerja neto bottoming cycle.</p>
+  <h4>Definisi &amp; notasi</h4><p>Tekanan kondensor yang lebih rendah memperbesar rasio ekspansi uap dan umumnya meningkatkan penurunan entalpi turbin LP, sehingga kerja spesifik turbin bertambah. Perbaikan tersebut dibatasi oleh temperatur air atau udara pendingin, kebocoran udara, kemampuan sistem vakum, serta meningkatnya kelembapan uap di ujung ekspansi (Nag, 2017).</p>
+  <h4>Rumus &amp; prosedur</h4><p>Tekanan yang terlalu rendah juga dapat memperbesar risiko erosi sudu LP dan menurunkan keandalan, sehingga tekanan optimum tidak selalu sama dengan tekanan minimum yang dapat dicapai. Perubahan kerja dapat diperkirakan dari laju uap dikalikan perubahan penurunan entalpi aktual, dengan tetap memperhitungkan daya bantu sistem kondensasi (Çengel, Boles, & Kanoğlu, 2019; Nag, 2017).</p>
+  <h4>Contoh &amp; latihan</h4><p>Pada laju alir uap 40 kg/s, penurunan tekanan kondensor meningkatkan penurunan entalpi aktual turbin sebesar 25 kJ/kg. Pompa vakum dan kipas tambahan memakai daya 0,20 MW. Hitung kenaikan kerja neto. Jawaban: 40×25 = 1,00 MW bruto; kenaikan neto = 1,00−0,20 = 0,80 MW.</p>
+  <h4>Batas Cakupan</h4><p>Fokus terbatas pada analisis pengaruh tekanan vakum kondensor terhadap kerja neto bottoming cycle dalam lingkup turbin uap dan sistem kondensasi pada bottoming cycle tanpa menggantikan standar desain rinci pabrikan atau prosedur komisioning lapangan.</p>
+  <h4>Keterkaitan</h4><p>Melanjutkan pembahasan C. Pilihan sistem pendinginan: once-through, cooling tower, dan ACC sebagai fondasi analitis bagi subbab selanjutnya pada Bab 11: Turbin Uap dan Sistem Kondensasi pada Bottoming Cycle.</p>
+  <h4>Kesalahan umum</h4><p>Mengabaikan pengaruh ketidakidealan, kondisi batas lingkungan, atau satuan SI secara konsisten saat mengevaluasi pengaruh tekanan vakum kondensor terhadap kerja neto bottoming cycle, sehingga menimbulkan galat estimasi daya maupun efisiensi termal.</p>
   </details>
-
   <details>
-  <summary><h3>E. Sintesis sementara mengenai operasi sederhana dan gabungan</h3></summary>
-
+  <summary><h3>E. Pengelolaan kualitas air umpan dan deaerasi terintegrasi</h3></summary>
+  <p><strong>Catatan:</strong> Buat skema deaerator dengan aliran air, uap pemanas, ventilasi gas, tangki penyimpanan, dan pompa air umpan. Sertakan tabel parameter mutu air yang dipantau tanpa menetapkan batas numerik universal.</p>
   <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan operasi sederhana dan gabungan secara tepat dalam rangkaian batas keabsahan uraian tentang operasi sederhana dan gabungan. Tujuan ini terukur dari langkah tertulis yang lengkap pada soal setara mengenai operasi sederhana — bukan dari jawaban akhir yang ditebak tanpa alasan.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok sintesis sementara mengenai operasi sederhana dalam batas keabsahan uraian tentang operasi sederhana dan gabungan</li>
-    <li>Pokok gabungan pada subbab ini</li>
-    <li>Kerangka: efisiensi termal PLTU batubara umumnya 35-40%; kerangka kerja terkait: siklus Brayton untuk turbin gas; gabungan dengan Rankine</li>
-    <li>Fokus bahasan: butir yang diteruskan dari pokok ini ke subbab berikutnya</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Pengertian pokok yang dikunci di subbab ini ialah operasi sederhana dan gabungan, dibaca persis dalam pakem kelompok Pembangkit Daya Termal dan Mesin Energi Terbarukan: siklus Brayton untuk turbin gas; gabungan dengan Rankine. Istilah penyusunnya — operasi sederhana; gabungan — didefinisikan satu per satu sebelum dipakai, dan istilah yang mirip tetapi berlainan makna ditegaskan batasnya terhadap pokok tetangga di dalam batas keabsahan uraian tentang operasi sederhana dan gabungan. Notasi serta singkatan ditulis lengkap saat pertama kali muncul (nama besaran, simbol, dan satuannya bila ada), kemudian dipakai secara konsisten sampai akhir bab; lambang yang sama tidak dibiarkan bergeser arti antar subbab.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Rumus tumpuan subbab ini adalah pakem kelompok berikut: feedwater heater regeneratif menaikkan efisiensi beberapa persen. Hubungan itu dipakai hanya setelah syarat pada data terpenuhi, bukan dihafal lepas dari konteks operasi sederhana dan gabungan.</p>
-  <ul>
-    <li>Catat besaran yang diketahui dan yang ditanyakan pada operasi sederhana dan gabungan, lengkap dengan satuan dan tandanya.</li>
-    <li>Tentukan kaidah dari pakem di atas yang syaratnya cocok dengan data; bila syaratnya tidak terpenuhi, kembali ke definisi pada label sebelumnya.</li>
-    <li>Ganti nilai ke dalam rumus selangkah demi selangkah — satu baris untuk satu operasi — supaya titik kekeliruan mudah dilacak.</li>
-    <li>Periksa hasil dengan taksiran kasar dan dengan memasukkannya kembali ke hubungan awal; hasil baru diterima bila kedua pemeriksaan itu lolos.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Contoh yang dikerjakan sampai tuntas memakai sebuah soal terstruktur tentang batas keabsahan uraian tentang operasi sederhana dan gabungan yang memuat operasi sederhana: diketahui dan ditanyakan ditulis lebih dulu, pakem faktor kapasitas menimbang keluaran nyata terhadap terpasang diterapkan pada operasi sederhana dan gabungan baris demi baris disertai alasan tiap langkah, dan hasil akhirnya ditafsirkan kembali ke bunyi soal — tidak berhenti pada angka.</p>
-  <ul>
-    <li>Soal tiruan: kerjakan kembali contoh dengan data pada operasi sederhana diganti; selesaikan sebelum membuka pembahasan.</li>
-    <li>Soal ubahan: tukar besaran yang ditanyakan pada operasi sederhana dan gabungan, lalu tunjukkan langkah mana yang berubah karenanya.</li>
-    <li>Soal penalaran: periksa pengerjaan teman yang disediakan di subbab ini, temukan baris pertamanya yang keliru, dan perbaiki dengan alasan tertulis.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Subbab ini hanya membahas pokok pada judulnya dalam batas keabsahan uraian tentang operasi sederhana dan gabungan. Ruang subbab sebelumnya ("Perbandingan dengan pendekatan lain dalam operasi sederhana dan gabungan") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Perbandingan dengan pendekatan lain dalam operasi sederhana dan gabungan" sebagai bekal masuk; tanpa bekal itu, operasi sederhana dan gabungan kehilangan titik berangkatnya. Sebagai subbab penutup bab, pokok ini merangkum bekal batas keabsahan uraian tentang operasi sederhana dan gabungan untuk dipakai pada bab berikutnya, "Perbandingan pendekatan dalam memahami sistem pembangkit turbin gas (PLTG): siklus Brayton sederhana". Pada peta cabang Konversi Energi dan Termofluida, pokok ini bertumpu pada pakem superheat dan reheat menaikkan suhu rata-rata penambahan kalor dan menjadi prasyarat membaca pakem lain dalam bab yang sama.</p>
-
-  <h4>Kesalahan umum</h4>
-  <p>Kekeliruan yang paling sering muncul pada operasi sederhana dan gabungan ialah melompat ke hitungan sebelum memeriksa syarat kaidah yang dipakai (feedwater heater regeneratif menaikkan efisiensi beberapa persen); hasilnya tampak rapi padahal tidak berlaku. Subbab ini menandai titik periksa syarat itu secara eksplisit dan menampilkan satu pengerjaan keliru yang lalu diperbaiki baris demi baris.</p>
-
+  <h4>Tujuan</h4><p>Pembaca mampu menganalisis prinsip fisis dan parameter desain pada pengelolaan kualitas air umpan dan deaerasi terintegrasi serta menghubungkannya dengan kinerja sistem pembangkit gas dan siklus gabungan (GTCC).</p>
+  <h4>Poin bahasan</h4><p>Kajian teknis meliputi mekanisme kerja, parameter operasi utama, dan implikasi efisiensi pada topik pengelolaan kualitas air umpan dan deaerasi terintegrasi.</p>
+  <h4>Definisi &amp; notasi</h4><p>Air umpan HRSG perlu dikendalikan dari sisi oksigen terlarut, konduktivitas, pH, dan kontaminan agar korosi, pengendapan, serta kerusakan perpindahan panas dapat ditekan. Deaerator memanaskan air dan mengontakkannya dengan uap untuk mengurangi kelarutan gas nonkondensabel, terutama oksigen, sebelum air dipompa ke HRSG (Nag, 2017).</p>
+  <h4>Rumus &amp; prosedur</h4><p>Integrasi deaerator dengan ekstraksi uap atau aliran uap tekanan rendah dapat mengurangi kebutuhan pemanasan eksternal, tetapi mengubah neraca massa dan energi siklus. Pemantauan kimia air dan pengendalian blowdown melengkapi desain termal dalam menjaga mutu operasi (Nag, 2017).</p>
+  <h4>Contoh &amp; latihan</h4><p>Air umpan 50 kg/s dipanaskan di deaerator dari 30 °C menjadi 105 °C. Dengan kalor jenis 4,18 kJ/(kg·K), hitung kebutuhan panas ideal, abaikan kehilangan. Jawaban: 50×4,18×75 = 15.675 kW, atau 15,7 MW.</p>
+  <h4>Batas Cakupan</h4><p>Fokus terbatas pada analisis pengelolaan kualitas air umpan dan deaerasi terintegrasi dalam lingkup turbin uap dan sistem kondensasi pada bottoming cycle tanpa menggantikan standar desain rinci pabrikan atau prosedur komisioning lapangan.</p>
+  <h4>Keterkaitan</h4><p>Melanjutkan pembahasan D. Pengaruh tekanan vakum kondensor terhadap kerja neto bottoming cycle sebagai fondasi analitis bagi subbab selanjutnya pada Bab 11: Turbin Uap dan Sistem Kondensasi pada Bottoming Cycle.</p>
+  <h4>Kesalahan umum</h4><p>Mengabaikan pengaruh ketidakidealan, kondisi batas lingkungan, atau satuan SI secara konsisten saat mengevaluasi pengelolaan kualitas air umpan dan deaerasi terintegrasi, sehingga menimbulkan galat estimasi daya maupun efisiensi termal.</p>
   </details>
-
 </details>
 
 <details>
-<summary><h2>Bab 12: Perbandingan pendekatan dalam memahami sistem pembangkit turbin gas (PLTG): siklus Brayton sederhana</h2></summary>
-
-<p><em>Konteks bab:</em> Di dalam susunan buku, bab ini termasuk kelompok bahasan buku "Pembangkit Gas dan Siklus Gabungan: GTCC" (Bidang Teknik Mesin, cabang Konversi Energi dan Termofluida, kelompok Pembangkit Daya Termal dan Mesin Energi Terbarukan). Isi bab bergerak melalui besaran penentu dan hubungan dasar sistem pembangkit turbin gas (PLTG): siklus Brayton sederhana; Penerapan sistem pembangkit turbin gas (PLTG): siklus Brayton sederhana pada kasus nyata; Pertanyaan terbuka terkait sistem pembangkit turbin gas (PLTG): siklus Brayton sederhana; Sejarah singkat pemahaman tentang sistem pembangkit turbin gas (PLTG): siklus Brayton sederhana. Uraian lengkapnya mengikuti Batas Cakupan buku yang tertulis pada awal berkas, dengan perbandingan pendekatan dalam memahami sistem pembangkit turbin gas (PLTG): siklus Brayton sederhana sebagai benang merah bahasannya.</p>
-
+<summary><h2>Bab 12: Kinerja Operasional: Keluaran Daya, Heat Rate, dan Efisiensi</h2></summary>
+<p><strong>Catatan:</strong> Bab ini membangun kerangka kuantitatif untuk menilai kinerja PLTG sederhana dan PLTGU melalui keluaran daya, heat rate, serta efisiensi pada berbagai kondisi beban. Definisi gross dan net serta basis LHV dan HHV dijelaskan agar hasil pengukuran dan perbandingan tidak rancu. Selanjutnya, kurva beban parsial, konsumsi daya bantu, dan perbedaan antara kinerja desain dengan capaian tahunan dianalisis. Bab ditutup dengan strategi pemeliharaan kinerja yang menghubungkan degradasi komponen dan mutu operasi dengan indikator termal pembangkit (Nag, 2017; Çengel, Boles, & Kanoğlu, 2019).</p>
   <details>
-  <summary><h3>A. Besaran penentu dan hubungan dasar sistem pembangkit turbin gas (PLTG): siklus Brayton sederhana</h3></summary>
-
+  <summary><h3>A. Definisi Gross/Net Output, Heat Rate (kJ/kWh), dan basis LHV versus HHV</h3></summary>
+  <p><strong>Catatan:</strong> Buat diagram batas ukur gross dan net yang menandai generator serta seluruh beban bantu. Tambahkan bagan konversi heat rate–efisiensi dan perbandingan konseptual LHV dengan HHV.</p>
   <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan sistem pembangkit turbin gas (PLTG): siklus Brayton sederhana secara tepat dalam rangkaian perbandingan pendekatan dalam memahami sistem pembangkit turbin gas (PLTG): siklus Brayton sederhana. Tujuan ini terukur dari langkah tertulis yang lengkap pada soal setara mengenai sistem pembangkit turbin gas (PLTG): siklus Brayton sederhana — bukan dari jawaban akhir yang ditebak tanpa alasan.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok besaran penentu dalam perbandingan pendekatan dalam memahami sistem pembangkit turbin gas (PLTG): siklus Brayton sederhana</li>
-    <li>Pokok hubungan dasar sistem pembangkit turbin gas (PLTG): siklus Brayton sederhana pada subbab ini</li>
-    <li>Kerangka: feedwater heater regeneratif menaikkan efisiensi beberapa persen; dimensi hitung terkait: faktor kapasitas menimbang keluaran nyata terhadap terpasang</li>
-    <li>Fokus bahasan: bagian pembentuknya beserta hubungan antarunsur</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Definisi kerja yang dipakai sejak subbab ini: sistem pembangkit turbin gas (PLTG): siklus Brayton sederhana dipahami mengikuti pakem kelompok Pembangkit Daya Termal dan Mesin Energi Terbarukan — siklus Brayton untuk turbin gas; gabungan dengan Rankine. Istilah penyusunnya — sistem pembangkit turbin gas (PLTG): siklus Brayton sederhana — didefinisikan satu per satu sebelum dipakai, dan istilah yang mirip tetapi berlainan makna ditegaskan batasnya terhadap pokok tetangga di dalam perbandingan pendekatan dalam memahami sistem pembangkit turbin gas (PLTG): siklus Brayton sederhana. Notasi serta singkatan ditulis lengkap saat pertama kali muncul (nama besaran, simbol, dan satuannya bila ada), kemudian dipakai secara konsisten sampai akhir bab; lambang yang sama tidak dibiarkan bergeser arti antar subbab.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Prosedur pada sistem pembangkit turbin gas (PLTG): siklus Brayton sederhana bertumpu pada pakem kelompok ini: Rankine: pompa, boiler, turbin, kondensor. Setiap pemakaiannya ditulis sebagai urutan langkah yang dapat diperiksa ulang oleh pembaca lain.</p>
-  <ul>
-    <li>Tulis ulang soal sistem pembangkit turbin gas (PLTG): siklus Brayton sederhana dengan kalimat sendiri: apa datanya, apa yang dicari.</li>
-    <li>Periksa syarat berlakunya pakem pada data tersebut dan tuliskan alasan pemilihan kaidahnya di tepi pengerjaan.</li>
-    <li>Kerjakan substitusi tahap demi tahap tanpa melompat baris, jaga konsistensi satuan dan tanda pada setiap baris.</li>
-    <li>Tutup dengan uji balik: cocokkan hasil terhadap taksiran awal dan terhadap bunyi pertanyaan semula.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Satu contoh penuh membuka subbab ini: dari situasi perbandingan pendekatan dalam memahami sistem pembangkit turbin gas (PLTG): siklus Brayton sederhana diambil kasus yang memuat sistem pembangkit turbin gas (PLTG): siklus Brayton sederhana, lalu sistem pembangkit turbin gas (PLTG): siklus Brayton sederhana dikerjakan mengikuti pakem feedwater heater regeneratif menaikkan efisiensi beberapa persen sampai diperoleh hasil yang ditafsirkan maknanya dalam situasi tersebut.</p>
-  <ul>
-    <li>Latihan meniru: selesaikan kasus sejajar dengan mengganti data sistem pembangkit turbin gas (PLTG): siklus Brayton sederhana dari contoh, tanpa mengubah urutan langkahnya.</li>
-    <li>Latihan mengubah: susun ulang kasusnya sehingga sistem pembangkit turbin gas (PLTG): siklus Brayton sederhana harus dimulai dari besaran yang berbeda, dan jelaskan penyesuaian langkahnya.</li>
-    <li>Latihan menilai: bandingkan dua pengerjaan yang sama-sama sampai ke jawaban; tentukan mana yang alasannya sah dan tulis dasar penilaiannya.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Subbab ini hanya membahas pokok pada judulnya dalam perbandingan pendekatan dalam memahami sistem pembangkit turbin gas (PLTG): siklus Brayton sederhana. Ruang subbab berikutnya ("Penerapan sistem pembangkit turbin gas (PLTG): siklus Brayton sederhana pada kasus nyata") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Sebagai subbab pembuka, sistem pembangkit turbin gas (PLTG): siklus Brayton sederhana meletakkan bekal bagi seluruh rangkaian perbandingan pendekatan dalam memahami sistem pembangkit turbin gas (PLTG): siklus Brayton sederhana. Ke depan, hasilnya diteruskan ke "Penerapan sistem pembangkit turbin gas (PLTG): siklus Brayton sederhana pada kasus nyata", yang memakai pokok ini sebagai langkah awal pengerjaannya. Dalam susunan cabang Konversi Energi dan Termofluida, subbab ini menempati simpul yang menghubungkan perbandingan pendekatan dalam memahami sistem pembangkit turbin gas (PLTG): siklus Brayton sederhana dengan pakem PLTA mengubah head dan debit menjadi daya rho g Q H; menguasainya membuat pakem-pakem tetangga dalam bab ini terbaca sebagai satu kesatuan.</p>
-
-  <h4>Kesalahan umum</h4>
-  <p>Pada sistem pembangkit turbin gas (PLTG): siklus Brayton sederhana, kekeliruan khas pembaca adalah tertukar antara sistem pembangkit turbin gas (PLTG): siklus Brayton sederhana dan pokok tetangga dalam bab yang sama, serta lalai menuliskan satuan atau tanda pada hasil antara. Karena itu subbab ini meletakkan dua pengerjaan berdampingan — yang keliru dan yang benar — dan meminta pembaca menemukan baris pertama yang menyimpang sebelum membaca perbaikannya.</p>
-
+  <h4>Tujuan</h4><p>Pembaca mampu menganalisis prinsip fisis dan parameter desain pada definisi gross/net output, heat rate (kj/kwh), dan basis lhv versus hhv serta menghubungkannya dengan kinerja sistem pembangkit gas dan siklus gabungan (GTCC).</p>
+  <h4>Poin bahasan</h4><p>Kajian teknis meliputi mekanisme kerja, parameter operasi utama, dan implikasi efisiensi pada topik definisi gross/net output, heat rate (kj/kwh), dan basis lhv versus hhv.</p>
+  <h4>Definisi &amp; notasi</h4><p>Gross output adalah daya listrik pada terminal generator, sedangkan net output mengurangi konsumsi internal seperti pompa, kipas, sistem bahan bakar, dan peralatan pengendali emisi. Heat rate berbasis energi bahan bakar per energi listrik, sehingga untuk heat input dalam kJ/h dan keluaran dalam kW nilainya dinyatakan sebagai kJ/kWh setelah memperhitungkan satuan waktu secara konsisten (Nag, 2017).</p>
+  <h4>Rumus &amp; prosedur</h4><p>Efisiensi termal listrik terkait dengan heat rate melalui η = 3.600/HR apabila HR dinyatakan dalam kJ/kWh. Nilai berbasis HHV lebih rendah efisiensinya daripada basis LHV untuk masukan bahan bakar yang sama karena HHV mencakup panas kondensasi uap air, sedangkan LHV tidak (Çengel, Boles, & Kanoğlu, 2019; Nag, 2017).</p>
+  <h4>Contoh &amp; latihan</h4><p>Sebuah unit menerima energi bahan bakar 1.000 GJ/h, menghasilkan gross 300 MW, dan mengonsumsi daya bantu 15 MW. Hitung heat rate net. Jawaban: daya net 285 MW = 1.026 GJ/h; HR = 1.026.000/285.000 = 3,60 GJ/MWh = 3.600 kJ/kWh.</p>
+  <h4>Batas Cakupan</h4><p>Fokus terbatas pada analisis definisi gross/net output, heat rate (kj/kwh), dan basis lhv versus hhv dalam lingkup kinerja operasional: keluaran daya, heat rate, dan efisiensi tanpa menggantikan standar desain rinci pabrikan atau prosedur komisioning lapangan.</p>
+  <h4>Keterkaitan</h4><p>Menjadi landasan konseptual awal pada Bab 12: Kinerja Operasional: Keluaran Daya, Heat Rate, dan Efisiensi sebelum pendalaman teknis subbab-subbab berikutnya.</p>
+  <h4>Kesalahan umum</h4><p>Mengabaikan pengaruh ketidakidealan, kondisi batas lingkungan, atau satuan SI secara konsisten saat mengevaluasi definisi gross/net output, heat rate (kj/kwh), dan basis lhv versus hhv, sehingga menimbulkan galat estimasi daya maupun efisiensi termal.</p>
   </details>
-
   <details>
-  <summary><h3>B. Penerapan sistem pembangkit turbin gas (PLTG): siklus Brayton sederhana pada kasus nyata</h3></summary>
-
+  <summary><h3>B. Kurva beban parsial (part-load) pada PLTG sederhana versus PLTGU</h3></summary>
+  <p><strong>Catatan:</strong> Tampilkan kurva heat rate terhadap beban relatif untuk PLTG sederhana dan PLTGU, dengan sumbu dan basis pengukuran yang jelas. Tandai wilayah beban minimum serta catat bahwa bentuk kurva aktual bergantung pada desain unit.</p>
   <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan sistem pembangkit turbin gas (PLTG): siklus Brayton sederhana secara tepat dalam rangkaian perbandingan pendekatan dalam memahami sistem pembangkit turbin gas (PLTG): siklus Brayton sederhana. Keberhasilan subbab ini tampak ketika pembaca mengerjakan ulang pokok sistem pembangkit turbin gas (PLTG): siklus Brayton sederhana tanpa membuka contoh dan mampu menyebutkan syarat yang membuat pengerjaannya sah.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok penerapan sistem pembangkit turbin gas (PLTG): siklus Brayton sederhana pada kasus nyata dalam perbandingan pendekatan dalam memahami sistem pembangkit turbin gas (PLTG): siklus Brayton sederhana</li>
-    <li>Kerangka: feedwater heater regeneratif menaikkan efisiensi beberapa persen; dimensi hitung terkait: faktor kapasitas menimbang keluaran nyata terhadap terpasang</li>
-    <li>Fokus bahasan: pengertian dan kedudukan pokok ini dalam babnya</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Definisi kerja yang dipakai sejak subbab ini: sistem pembangkit turbin gas (PLTG): siklus Brayton sederhana dipahami mengikuti pakem kelompok Pembangkit Daya Termal dan Mesin Energi Terbarukan — siklus Brayton untuk turbin gas; gabungan dengan Rankine. Unsur istilah yang menyusunnya (sistem pembangkit turbin gas (PLTG): siklus Brayton sederhana) diurai lebih dulu, sebab kekeliruan pada perbandingan pendekatan dalam memahami sistem pembangkit turbin gas (PLTG): siklus Brayton sederhana umumnya berawal dari istilah yang tertukar. Setiap lambang diperkenalkan bersama nama besaran dan satuannya, lalu dipertahankan maknanya sampai bab berakhir.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Prosedur pada sistem pembangkit turbin gas (PLTG): siklus Brayton sederhana bertumpu pada pakem kelompok ini: Rankine: pompa, boiler, turbin, kondensor. Setiap pemakaiannya ditulis sebagai urutan langkah yang dapat diperiksa ulang oleh pembaca lain.</p>
-  <ul>
-    <li>Tulis ulang soal sistem pembangkit turbin gas (PLTG): siklus Brayton sederhana dengan kalimat sendiri: apa datanya, apa yang dicari.</li>
-    <li>Periksa syarat berlakunya pakem pada data tersebut dan tuliskan alasan pemilihan kaidahnya di tepi pengerjaan.</li>
-    <li>Kerjakan substitusi tahap demi tahap tanpa melompat baris, jaga konsistensi satuan dan tanda pada setiap baris.</li>
-    <li>Tutup dengan uji balik: cocokkan hasil terhadap taksiran awal dan terhadap bunyi pertanyaan semula.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Satu contoh penuh membuka subbab ini: dari situasi perbandingan pendekatan dalam memahami sistem pembangkit turbin gas (PLTG): siklus Brayton sederhana diambil kasus yang memuat sistem pembangkit turbin gas (PLTG): siklus Brayton sederhana, lalu sistem pembangkit turbin gas (PLTG): siklus Brayton sederhana dikerjakan mengikuti pakem superheat dan reheat menaikkan suhu rata-rata penambahan kalor sampai diperoleh hasil yang ditafsirkan maknanya dalam situasi tersebut.</p>
-  <ul>
-    <li>Latihan meniru: selesaikan kasus sejajar dengan mengganti data sistem pembangkit turbin gas (PLTG): siklus Brayton sederhana dari contoh, tanpa mengubah urutan langkahnya.</li>
-    <li>Latihan mengubah: susun ulang kasusnya sehingga sistem pembangkit turbin gas (PLTG): siklus Brayton sederhana harus dimulai dari besaran yang berbeda, dan jelaskan penyesuaian langkahnya.</li>
-    <li>Latihan menilai: bandingkan dua pengerjaan yang sama-sama sampai ke jawaban; tentukan mana yang alasannya sah dan tulis dasar penilaiannya.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Di sini perbandingan pendekatan dalam memahami sistem pembangkit turbin gas (PLTG): siklus Brayton sederhana dibatasi pada pokok judul subbab ini saja. Ruang subbab sebelumnya ("Besaran penentu dan hubungan dasar sistem pembangkit turbin gas (PLTG): siklus Brayton sederhana") dan subbab berikutnya ("Pertanyaan terbuka terkait sistem pembangkit turbin gas (PLTG): siklus Brayton sederhana") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Besaran penentu dan hubungan dasar sistem pembangkit turbin gas (PLTG): siklus Brayton sederhana" sebagai bekal masuk; tanpa bekal itu, sistem pembangkit turbin gas (PLTG): siklus Brayton sederhana kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Pertanyaan terbuka terkait sistem pembangkit turbin gas (PLTG): siklus Brayton sederhana", yang memakai pokok ini sebagai langkah awal pengerjaannya. Dalam susunan cabang Konversi Energi dan Termofluida, subbab ini menempati simpul yang menghubungkan perbandingan pendekatan dalam memahami sistem pembangkit turbin gas (PLTG): siklus Brayton sederhana dengan pakem feedwater heater regeneratif menaikkan efisiensi beberapa persen; menguasainya membuat pakem-pakem tetangga dalam bab ini terbaca sebagai satu kesatuan.</p>
-
-  <h4>Kesalahan umum</h4>
-  <p>Pada sistem pembangkit turbin gas (PLTG): siklus Brayton sederhana, kekeliruan khas pembaca adalah tertukar antara sistem pembangkit turbin gas (PLTG): siklus Brayton sederhana dan pokok tetangga dalam bab yang sama, serta lalai menuliskan satuan atau tanda pada hasil antara. Karena itu subbab ini meletakkan dua pengerjaan berdampingan — yang keliru dan yang benar — dan meminta pembaca menemukan baris pertama yang menyimpang sebelum membaca perbaikannya.</p>
-
+  <h4>Tujuan</h4><p>Pembaca mampu menganalisis prinsip fisis dan parameter desain pada kurva beban parsial (part-load) pada pltg sederhana versus pltgu serta menghubungkannya dengan kinerja sistem pembangkit gas dan siklus gabungan (GTCC).</p>
+  <h4>Poin bahasan</h4><p>Kajian teknis meliputi mekanisme kerja, parameter operasi utama, dan implikasi efisiensi pada topik kurva beban parsial (part-load) pada pltg sederhana versus pltgu.</p>
+  <h4>Definisi &amp; notasi</h4><p>Pada PLTG sederhana, penurunan beban biasanya dilakukan dengan mengurangi aliran bahan bakar dan mengatur kondisi turbin, yang dapat menurunkan temperatur masuk turbin serta efisiensi kompresor-turbin. PLTGU memperoleh tambahan daya dari uap HRSG, tetapi respons siklus bawah tertunda dan bergantung pada temperatur serta laju aliran gas buang (Nag, 2017).</p>
+  <h4>Rumus &amp; prosedur</h4><p>Akibatnya, heat rate pada beban parsial umumnya berbeda dari nilai desain dan bentuk kurvanya dipengaruhi oleh konfigurasi, kondisi lingkungan, serta strategi pengaturan. Perbandingan harus menggunakan titik beban, basis bahan bakar, dan batas pengukuran yang sama (Nag, 2017).</p>
+  <h4>Contoh &amp; latihan</h4><p>Pada beban 50%, PLTG menghasilkan 100 MW dengan heat rate 9.000 kJ/kWh, sedangkan PLTGU menghasilkan 150 MW dengan heat rate 7.200 kJ/kWh. Hitung laju masukan panas masing-masing. Jawaban: PLTG 900.000 kJ/s = 900 MW termal; PLTGU 1.080.000 kJ/s = 1.080 MW termal.</p>
+  <h4>Batas Cakupan</h4><p>Fokus terbatas pada analisis kurva beban parsial (part-load) pada pltg sederhana versus pltgu dalam lingkup kinerja operasional: keluaran daya, heat rate, dan efisiensi tanpa menggantikan standar desain rinci pabrikan atau prosedur komisioning lapangan.</p>
+  <h4>Keterkaitan</h4><p>Melanjutkan pembahasan A. Definisi Gross/Net Output, Heat Rate (kJ/kWh), dan basis LHV versus HHV sebagai fondasi analitis bagi subbab selanjutnya pada Bab 12: Kinerja Operasional: Keluaran Daya, Heat Rate, dan Efisiensi.</p>
+  <h4>Kesalahan umum</h4><p>Mengabaikan pengaruh ketidakidealan, kondisi batas lingkungan, atau satuan SI secara konsisten saat mengevaluasi kurva beban parsial (part-load) pada pltg sederhana versus pltgu, sehingga menimbulkan galat estimasi daya maupun efisiensi termal.</p>
   </details>
-
   <details>
-  <summary><h3>C. Pertanyaan terbuka terkait sistem pembangkit turbin gas (PLTG): siklus Brayton sederhana</h3></summary>
-
+  <summary><h3>C. Konsumsi daya bantu (auxiliary power) pada siklus gabungan</h3></summary>
+  <p><strong>Catatan:</strong> Buat diagram aliran daya dari generator ke bus gross dan net dengan cabang untuk kelompok beban bantu utama. Sajikan tabel kontribusi daya bantu dalam MW dan persentase dari gross.</p>
   <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan sistem pembangkit turbin gas (PLTG): siklus Brayton sederhana secara tepat dalam rangkaian perbandingan pendekatan dalam memahami sistem pembangkit turbin gas (PLTG): siklus Brayton sederhana. Keberhasilan subbab ini tampak ketika pembaca mengerjakan ulang pokok sistem pembangkit turbin gas (PLTG): siklus Brayton sederhana tanpa membuka contoh dan mampu menyebutkan syarat yang membuat pengerjaannya sah.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok pertanyaan terbuka terkait sistem pembangkit turbin gas (PLTG): siklus Brayton sederhana dalam perbandingan pendekatan dalam memahami sistem pembangkit turbin gas (PLTG): siklus Brayton sederhana</li>
-    <li>Kerangka: siklus Brayton untuk turbin gas; gabungan dengan Rankine; dimensi hitung terkait: feedwater heater regeneratif menaikkan efisiensi beberapa persen</li>
-    <li>Fokus bahasan: bagian pembentuknya beserta hubungan antarunsur</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Pengertian pokok yang dikunci di subbab ini ialah sistem pembangkit turbin gas (PLTG): siklus Brayton sederhana, dibaca persis dalam pakem kelompok Pembangkit Daya Termal dan Mesin Energi Terbarukan: siklus Brayton untuk turbin gas; gabungan dengan Rankine. Istilah penyusunnya — sistem pembangkit turbin gas (PLTG): siklus Brayton sederhana — didefinisikan satu per satu sebelum dipakai, dan istilah yang mirip tetapi berlainan makna ditegaskan batasnya terhadap pokok tetangga di dalam perbandingan pendekatan dalam memahami sistem pembangkit turbin gas (PLTG): siklus Brayton sederhana. Notasi serta singkatan ditulis lengkap saat pertama kali muncul (nama besaran, simbol, dan satuannya bila ada), kemudian dipakai secara konsisten sampai akhir bab; lambang yang sama tidak dibiarkan bergeser arti antar subbab.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Rumus tumpuan subbab ini adalah pakem kelompok berikut: Rankine: pompa, boiler, turbin, kondensor. Hubungan itu dipakai hanya setelah syarat pada data terpenuhi, bukan dihafal lepas dari konteks sistem pembangkit turbin gas (PLTG): siklus Brayton sederhana.</p>
-  <ul>
-    <li>Catat besaran yang diketahui dan yang ditanyakan pada sistem pembangkit turbin gas (PLTG): siklus Brayton sederhana, lengkap dengan satuan dan tandanya.</li>
-    <li>Tentukan kaidah dari pakem di atas yang syaratnya cocok dengan data; bila syaratnya tidak terpenuhi, kembali ke definisi pada label sebelumnya.</li>
-    <li>Ganti nilai ke dalam rumus selangkah demi selangkah — satu baris untuk satu operasi — supaya titik kekeliruan mudah dilacak.</li>
-    <li>Periksa hasil dengan taksiran kasar dan dengan memasukkannya kembali ke hubungan awal; hasil baru diterima bila kedua pemeriksaan itu lolos.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Contoh yang dikerjakan sampai tuntas memakai sebuah soal terstruktur tentang perbandingan pendekatan dalam memahami sistem pembangkit turbin gas (PLTG): siklus Brayton sederhana yang memuat sistem pembangkit turbin gas (PLTG): siklus Brayton sederhana: diketahui dan ditanyakan ditulis lebih dulu, pakem efisiensi termal PLTU batubara umumnya 35-40% diterapkan pada sistem pembangkit turbin gas (PLTG): siklus Brayton sederhana baris demi baris disertai alasan tiap langkah, dan hasil akhirnya ditafsirkan kembali ke bunyi soal — tidak berhenti pada angka.</p>
-  <ul>
-    <li>Soal tiruan: kerjakan kembali contoh dengan data pada sistem pembangkit turbin gas (PLTG): siklus Brayton sederhana diganti; selesaikan sebelum membuka pembahasan.</li>
-    <li>Soal ubahan: tukar besaran yang ditanyakan pada sistem pembangkit turbin gas (PLTG): siklus Brayton sederhana, lalu tunjukkan langkah mana yang berubah karenanya.</li>
-    <li>Soal penalaran: periksa pengerjaan teman yang disediakan di subbab ini, temukan baris pertamanya yang keliru, dan perbaiki dengan alasan tertulis.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Di sini perbandingan pendekatan dalam memahami sistem pembangkit turbin gas (PLTG): siklus Brayton sederhana dibatasi pada pokok judul subbab ini saja. Ruang subbab sebelumnya ("Penerapan sistem pembangkit turbin gas (PLTG): siklus Brayton sederhana pada kasus nyata") dan subbab berikutnya ("Sejarah singkat pemahaman tentang sistem pembangkit turbin gas (PLTG): siklus Brayton sederhana") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Penerapan sistem pembangkit turbin gas (PLTG): siklus Brayton sederhana pada kasus nyata" sebagai bekal masuk; tanpa bekal itu, sistem pembangkit turbin gas (PLTG): siklus Brayton sederhana kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Sejarah singkat pemahaman tentang sistem pembangkit turbin gas (PLTG): siklus Brayton sederhana", yang memakai pokok ini sebagai langkah awal pengerjaannya. Pada peta cabang Konversi Energi dan Termofluida, pokok ini bertumpu pada pakem feedwater heater regeneratif menaikkan efisiensi beberapa persen dan menjadi prasyarat membaca pakem lain dalam bab yang sama.</p>
-
+  <h4>Tujuan</h4><p>Pembaca mampu menganalisis prinsip fisis dan parameter desain pada konsumsi daya bantu (auxiliary power) pada siklus gabungan serta menghubungkannya dengan kinerja sistem pembangkit gas dan siklus gabungan (GTCC).</p>
+  <h4>Poin bahasan</h4><p>Kajian teknis meliputi mekanisme kerja, parameter operasi utama, dan implikasi efisiensi pada topik konsumsi daya bantu (auxiliary power) pada siklus gabungan.</p>
+  <h4>Definisi &amp; notasi</h4><p>Daya bantu PLTGU mencakup pompa kondensat dan air umpan, pompa air pendingin, kipas menara pendingin atau ACC, sistem bahan bakar, dan peralatan kendali. Daya bersih diperoleh dengan mengurangkan total beban tersebut dari keluaran generator, sehingga perubahan konfigurasi pendinginan dapat mengubah kinerja net meskipun daya bruto hampir tetap (Nag, 2017).</p>
+  <h4>Rumus &amp; prosedur</h4><p>Konsumsi pompa dipengaruhi laju alir, kenaikan tekanan, dan efisiensi; perkiraan hidrauliknya mengikuti P ≈ ṁΔp/(ρη). Kinerja harus dilaporkan dengan batas sistem yang konsisten agar perbandingan gross dan net tidak menyesatkan (Nag, 2017).</p>
+  <h4>Contoh &amp; latihan</h4><p>Generator menghasilkan 500 MW gross; pompa air pendingin memakai 8 MW, pompa umpan 5 MW, dan beban lainnya 7 MW. Hitung net output dan persentase daya bantu terhadap gross. Jawaban: net = 480 MW; daya bantu = 20/500×100% = 4%.</p>
+  <h4>Batas Cakupan</h4><p>Fokus terbatas pada analisis konsumsi daya bantu (auxiliary power) pada siklus gabungan dalam lingkup kinerja operasional: keluaran daya, heat rate, dan efisiensi tanpa menggantikan standar desain rinci pabrikan atau prosedur komisioning lapangan.</p>
+  <h4>Keterkaitan</h4><p>Melanjutkan pembahasan B. Kurva beban parsial (part-load) pada PLTG sederhana versus PLTGU sebagai fondasi analitis bagi subbab selanjutnya pada Bab 12: Kinerja Operasional: Keluaran Daya, Heat Rate, dan Efisiensi.</p>
+  <h4>Kesalahan umum</h4><p>Mengabaikan pengaruh ketidakidealan, kondisi batas lingkungan, atau satuan SI secara konsisten saat mengevaluasi konsumsi daya bantu (auxiliary power) pada siklus gabungan, sehingga menimbulkan galat estimasi daya maupun efisiensi termal.</p>
   </details>
-
   <details>
-  <summary><h3>D. Sejarah singkat pemahaman tentang sistem pembangkit turbin gas (PLTG): siklus Brayton sederhana</h3></summary>
-
+  <summary><h3>D. Perbandingan efisiensi puncak desain dengan efisiensi rata-rata tahunan</h3></summary>
+  <p><strong>Catatan:</strong> Buat grafik batang yang membedakan efisiensi desain, efisiensi saat kondisi aktual, dan rata-rata tahunan berbobot energi. Tambahkan kotak metodologi yang menjelaskan batas ukur serta basis LHV/HHV.</p>
   <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan sistem pembangkit turbin gas (PLTG): siklus Brayton sederhana secara tepat dalam rangkaian perbandingan pendekatan dalam memahami sistem pembangkit turbin gas (PLTG): siklus Brayton sederhana. Keberhasilan subbab ini tampak ketika pembaca mengerjakan ulang pokok sistem pembangkit turbin gas (PLTG): siklus Brayton sederhana tanpa membuka contoh dan mampu menyebutkan syarat yang membuat pengerjaannya sah.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok sejarah singkat pemahaman tentang sistem pembangkit turbin gas (PLTG): siklus Brayton sederhana dalam perbandingan pendekatan dalam memahami sistem pembangkit turbin gas (PLTG): siklus Brayton sederhana</li>
-    <li>Kerangka: siklus Brayton untuk turbin gas; gabungan dengan Rankine; dimensi hitung terkait: faktor kapasitas menimbang keluaran nyata terhadap terpasang</li>
-    <li>Fokus bahasan: batas penggunaannya di luar konteks bab ini</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Definisi kerja yang dipakai sejak subbab ini: sistem pembangkit turbin gas (PLTG): siklus Brayton sederhana dipahami mengikuti pakem kelompok Pembangkit Daya Termal dan Mesin Energi Terbarukan — siklus Brayton untuk turbin gas; gabungan dengan Rankine. Unsur istilah yang menyusunnya (sistem pembangkit turbin gas (PLTG): siklus Brayton sederhana) diurai lebih dulu, sebab kekeliruan pada perbandingan pendekatan dalam memahami sistem pembangkit turbin gas (PLTG): siklus Brayton sederhana umumnya berawal dari istilah yang tertukar. Setiap lambang diperkenalkan bersama nama besaran dan satuannya, lalu dipertahankan maknanya sampai bab berakhir.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Prosedur pada sistem pembangkit turbin gas (PLTG): siklus Brayton sederhana bertumpu pada pakem kelompok ini: Rankine: pompa, boiler, turbin, kondensor. Setiap pemakaiannya ditulis sebagai urutan langkah yang dapat diperiksa ulang oleh pembaca lain.</p>
-  <ul>
-    <li>Tulis ulang soal sistem pembangkit turbin gas (PLTG): siklus Brayton sederhana dengan kalimat sendiri: apa datanya, apa yang dicari.</li>
-    <li>Periksa syarat berlakunya pakem pada data tersebut dan tuliskan alasan pemilihan kaidahnya di tepi pengerjaan.</li>
-    <li>Kerjakan substitusi tahap demi tahap tanpa melompat baris, jaga konsistensi satuan dan tanda pada setiap baris.</li>
-    <li>Tutup dengan uji balik: cocokkan hasil terhadap taksiran awal dan terhadap bunyi pertanyaan semula.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Satu contoh penuh membuka subbab ini: dari situasi perbandingan pendekatan dalam memahami sistem pembangkit turbin gas (PLTG): siklus Brayton sederhana diambil kasus yang memuat sistem pembangkit turbin gas (PLTG): siklus Brayton sederhana, lalu sistem pembangkit turbin gas (PLTG): siklus Brayton sederhana dikerjakan mengikuti pakem efisiensi termal PLTU batubara umumnya 35-40% sampai diperoleh hasil yang ditafsirkan maknanya dalam situasi tersebut.</p>
-  <ul>
-    <li>Latihan meniru: selesaikan kasus sejajar dengan mengganti data sistem pembangkit turbin gas (PLTG): siklus Brayton sederhana dari contoh, tanpa mengubah urutan langkahnya.</li>
-    <li>Latihan mengubah: susun ulang kasusnya sehingga sistem pembangkit turbin gas (PLTG): siklus Brayton sederhana harus dimulai dari besaran yang berbeda, dan jelaskan penyesuaian langkahnya.</li>
-    <li>Latihan menilai: bandingkan dua pengerjaan yang sama-sama sampai ke jawaban; tentukan mana yang alasannya sah dan tulis dasar penilaiannya.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Ruang lingkup subbab ini ialah pokok judulnya di dalam perbandingan pendekatan dalam memahami sistem pembangkit turbin gas (PLTG): siklus Brayton sederhana. Ruang subbab sebelumnya ("Pertanyaan terbuka terkait sistem pembangkit turbin gas (PLTG): siklus Brayton sederhana") dan subbab berikutnya ("Sintesis sementara mengenai sistem pembangkit turbin gas (PLTG): siklus Brayton sederhana") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Pertanyaan terbuka terkait sistem pembangkit turbin gas (PLTG): siklus Brayton sederhana" sebagai bekal masuk; tanpa bekal itu, sistem pembangkit turbin gas (PLTG): siklus Brayton sederhana kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Sintesis sementara mengenai sistem pembangkit turbin gas (PLTG): siklus Brayton sederhana", yang memakai pokok ini sebagai langkah awal pengerjaannya. Dalam susunan cabang Konversi Energi dan Termofluida, subbab ini menempati simpul yang menghubungkan perbandingan pendekatan dalam memahami sistem pembangkit turbin gas (PLTG): siklus Brayton sederhana dengan pakem superheat dan reheat menaikkan suhu rata-rata penambahan kalor; menguasainya membuat pakem-pakem tetangga dalam bab ini terbaca sebagai satu kesatuan.</p>
-
+  <h4>Tujuan</h4><p>Pembaca mampu menganalisis prinsip fisis dan parameter desain pada perbandingan efisiensi puncak desain dengan efisiensi rata-rata tahunan serta menghubungkannya dengan kinerja sistem pembangkit gas dan siklus gabungan (GTCC).</p>
+  <h4>Poin bahasan</h4><p>Kajian teknis meliputi mekanisme kerja, parameter operasi utama, dan implikasi efisiensi pada topik perbandingan efisiensi puncak desain dengan efisiensi rata-rata tahunan.</p>
+  <h4>Definisi &amp; notasi</h4><p>Efisiensi puncak desain biasanya ditetapkan pada kondisi rujukan tertentu, misalnya temperatur lingkungan, beban, mutu bahan bakar, dan kebersihan permukaan perpindahan panas. Efisiensi rata-rata tahunan mencerminkan operasi aktual berbobot energi, termasuk start-stop, beban parsial, variasi cuaca, degradasi, serta pemeliharaan (Nag, 2017).</p>
+  <h4>Rumus &amp; prosedur</h4><p>Karena itu, rata-rata aritmetika efisiensi tiap jam tidak selalu sama dengan efisiensi tahunan berbasis total listrik dibagi total energi bahan bakar. Perbandingan yang bermakna memerlukan periode, batas ukur, dan basis LHV atau HHV yang seragam (Nag, 2017; Çengel, Boles, & Kanoğlu, 2019).</p>
+  <h4>Contoh &amp; latihan</h4><p>Unit beroperasi 2.000 jam pada efisiensi 60% dan 4.000 jam pada efisiensi 50%, dengan daya net konstan pada kedua periode. Hitung efisiensi rata-rata berbobot energi, dengan menganggap laju energi listrik konstan. Jawaban: (2.000×0,60 + 4.000×0,50)/6.000 = 0,533, atau 53,3%.</p>
+  <h4>Batas Cakupan</h4><p>Fokus terbatas pada analisis perbandingan efisiensi puncak desain dengan efisiensi rata-rata tahunan dalam lingkup kinerja operasional: keluaran daya, heat rate, dan efisiensi tanpa menggantikan standar desain rinci pabrikan atau prosedur komisioning lapangan.</p>
+  <h4>Keterkaitan</h4><p>Melanjutkan pembahasan C. Konsumsi daya bantu (auxiliary power) pada siklus gabungan sebagai fondasi analitis bagi subbab selanjutnya pada Bab 12: Kinerja Operasional: Keluaran Daya, Heat Rate, dan Efisiensi.</p>
+  <h4>Kesalahan umum</h4><p>Mengabaikan pengaruh ketidakidealan, kondisi batas lingkungan, atau satuan SI secara konsisten saat mengevaluasi perbandingan efisiensi puncak desain dengan efisiensi rata-rata tahunan, sehingga menimbulkan galat estimasi daya maupun efisiensi termal.</p>
   </details>
-
   <details>
-  <summary><h3>E. Sintesis sementara mengenai sistem pembangkit turbin gas (PLTG): siklus Brayton sederhana</h3></summary>
-
+  <summary><h3>E. Strategi pemeliharaan kinerja untuk meminimalkan degradasi jangka panjang</h3></summary>
+  <p><strong>Catatan:</strong> Buat diagram alir pemantauan kinerja dari pengumpulan data, koreksi kondisi lingkungan, analisis tren, hingga tindakan pemeliharaan dan verifikasi. Sertakan grafik tren heat rate dan vakum kondensor sebelum serta sesudah tindakan.</p>
   <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan sistem pembangkit turbin gas (PLTG): siklus Brayton sederhana secara tepat dalam rangkaian perbandingan pendekatan dalam memahami sistem pembangkit turbin gas (PLTG): siklus Brayton sederhana. Pembaca dinyatakan tuntas bila sanggup memeriksa kewajaran hasil sistem pembangkit turbin gas (PLTG): siklus Brayton sederhana dan menunjukkan letak kekeliruan pada pengerjaan yang sengaja dibuat menyimpang.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok sintesis sementara mengenai sistem pembangkit turbin gas (PLTG): siklus Brayton sederhana dalam perbandingan pendekatan dalam memahami sistem pembangkit turbin gas (PLTG): siklus Brayton sederhana</li>
-    <li>Kerangka: feedwater heater regeneratif menaikkan efisiensi beberapa persen; kerangka kerja terkait: efisiensi termal PLTU batubara umumnya 35-40%</li>
-    <li>Fokus bahasan: cara memeriksa kebenaran hasil pada pokok ini</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Pengertian pokok yang dikunci di subbab ini ialah sistem pembangkit turbin gas (PLTG): siklus Brayton sederhana, dibaca persis dalam pakem kelompok Pembangkit Daya Termal dan Mesin Energi Terbarukan: siklus Brayton untuk turbin gas; gabungan dengan Rankine. Istilah penyusunnya — sistem pembangkit turbin gas (PLTG): siklus Brayton sederhana — didefinisikan satu per satu sebelum dipakai, dan istilah yang mirip tetapi berlainan makna ditegaskan batasnya terhadap pokok tetangga di dalam perbandingan pendekatan dalam memahami sistem pembangkit turbin gas (PLTG): siklus Brayton sederhana. Notasi serta singkatan ditulis lengkap saat pertama kali muncul (nama besaran, simbol, dan satuannya bila ada), kemudian dipakai secara konsisten sampai akhir bab; lambang yang sama tidak dibiarkan bergeser arti antar subbab.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Rumus tumpuan subbab ini adalah pakem kelompok berikut: Rankine: pompa, boiler, turbin, kondensor. Hubungan itu dipakai hanya setelah syarat pada data terpenuhi, bukan dihafal lepas dari konteks sistem pembangkit turbin gas (PLTG): siklus Brayton sederhana.</p>
-  <ul>
-    <li>Catat besaran yang diketahui dan yang ditanyakan pada sistem pembangkit turbin gas (PLTG): siklus Brayton sederhana, lengkap dengan satuan dan tandanya.</li>
-    <li>Tentukan kaidah dari pakem di atas yang syaratnya cocok dengan data; bila syaratnya tidak terpenuhi, kembali ke definisi pada label sebelumnya.</li>
-    <li>Ganti nilai ke dalam rumus selangkah demi selangkah — satu baris untuk satu operasi — supaya titik kekeliruan mudah dilacak.</li>
-    <li>Periksa hasil dengan taksiran kasar dan dengan memasukkannya kembali ke hubungan awal; hasil baru diterima bila kedua pemeriksaan itu lolos.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Contoh yang dikerjakan sampai tuntas memakai sebuah soal terstruktur tentang perbandingan pendekatan dalam memahami sistem pembangkit turbin gas (PLTG): siklus Brayton sederhana yang memuat sistem pembangkit turbin gas (PLTG): siklus Brayton sederhana: diketahui dan ditanyakan ditulis lebih dulu, pakem efisiensi termal PLTU batubara umumnya 35-40% diterapkan pada sistem pembangkit turbin gas (PLTG): siklus Brayton sederhana baris demi baris disertai alasan tiap langkah, dan hasil akhirnya ditafsirkan kembali ke bunyi soal — tidak berhenti pada angka.</p>
-  <ul>
-    <li>Soal tiruan: kerjakan kembali contoh dengan data pada sistem pembangkit turbin gas (PLTG): siklus Brayton sederhana diganti; selesaikan sebelum membuka pembahasan.</li>
-    <li>Soal ubahan: tukar besaran yang ditanyakan pada sistem pembangkit turbin gas (PLTG): siklus Brayton sederhana, lalu tunjukkan langkah mana yang berubah karenanya.</li>
-    <li>Soal penalaran: periksa pengerjaan teman yang disediakan di subbab ini, temukan baris pertamanya yang keliru, dan perbaiki dengan alasan tertulis.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Ruang lingkup subbab ini ialah pokok judulnya di dalam perbandingan pendekatan dalam memahami sistem pembangkit turbin gas (PLTG): siklus Brayton sederhana. Ruang subbab sebelumnya ("Sejarah singkat pemahaman tentang sistem pembangkit turbin gas (PLTG): siklus Brayton sederhana") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Sejarah singkat pemahaman tentang sistem pembangkit turbin gas (PLTG): siklus Brayton sederhana" sebagai bekal masuk; tanpa bekal itu, sistem pembangkit turbin gas (PLTG): siklus Brayton sederhana kehilangan titik berangkatnya. Sebagai subbab penutup bab, pokok ini merangkum bekal perbandingan pendekatan dalam memahami sistem pembangkit turbin gas (PLTG): siklus Brayton sederhana untuk dipakai pada bab berikutnya, "Keterkaitan siklus gabungan gas–uap (PLTGU): HRSG (heat recovery steam dengan bahasan lain di buku ini". Pada peta cabang Konversi Energi dan Termofluida, pokok ini bertumpu pada pakem superheat dan reheat menaikkan suhu rata-rata penambahan kalor dan menjadi prasyarat membaca pakem lain dalam bab yang sama.</p>
-
+  <h4>Tujuan</h4><p>Pembaca mampu menganalisis prinsip fisis dan parameter desain pada strategi pemeliharaan kinerja untuk meminimalkan degradasi jangka panjang serta menghubungkannya dengan kinerja sistem pembangkit gas dan siklus gabungan (GTCC).</p>
+  <h4>Poin bahasan</h4><p>Kajian teknis meliputi mekanisme kerja, parameter operasi utama, dan implikasi efisiensi pada topik strategi pemeliharaan kinerja untuk meminimalkan degradasi jangka panjang.</p>
+  <h4>Definisi &amp; notasi</h4><p>Degradasi kinerja dapat berasal dari pengotoran kompresor, kebocoran, perubahan kelonggaran, fouling permukaan HRSG, serta penurunan kondisi kondensor. Pemantauan heat rate, keluaran terkoreksi terhadap kondisi lingkungan, tekanan diferensial, temperatur gas buang, dan vakum kondensor membantu membedakan perubahan proses dari variasi cuaca atau beban (Nag, 2017).</p>
+  <h4>Rumus &amp; prosedur</h4><p>Pencucian kompresor, pembersihan sisi gas HRSG, pemeriksaan kebocoran, dan pemeliharaan sistem pendinginan perlu dijadwalkan berdasarkan tren serta rekomendasi operasi unit. Evaluasi sebelum-sesudah tindakan harus memakai batas ukur dan kondisi rujukan yang konsisten agar manfaat pemulihan dapat dihitung (Nag, 2017).</p>
+  <h4>Contoh &amp; latihan</h4><p>Sebelum pemeliharaan, heat rate unit 7.600 kJ/kWh; setelahnya 7.450 kJ/kWh pada daya net 400 MW. Hitung pengurangan laju masukan panas pada keluaran tetap. Jawaban: ΔHR = 150 kJ/kWh; pengurangan = 150×400.000/3.600 = 16.667 kW, atau sekitar 16,7 MW termal.</p>
+  <h4>Batas Cakupan</h4><p>Fokus terbatas pada analisis strategi pemeliharaan kinerja untuk meminimalkan degradasi jangka panjang dalam lingkup kinerja operasional: keluaran daya, heat rate, dan efisiensi tanpa menggantikan standar desain rinci pabrikan atau prosedur komisioning lapangan.</p>
+  <h4>Keterkaitan</h4><p>Melanjutkan pembahasan D. Perbandingan efisiensi puncak desain dengan efisiensi rata-rata tahunan sebagai fondasi analitis bagi subbab selanjutnya pada Bab 12: Kinerja Operasional: Keluaran Daya, Heat Rate, dan Efisiensi.</p>
+  <h4>Kesalahan umum</h4><p>Mengabaikan pengaruh ketidakidealan, kondisi batas lingkungan, atau satuan SI secara konsisten saat mengevaluasi strategi pemeliharaan kinerja untuk meminimalkan degradasi jangka panjang, sehingga menimbulkan galat estimasi daya maupun efisiensi termal.</p>
   </details>
-
 </details>
 
 <details>
-<summary><h2>Bab 13: Keterkaitan siklus gabungan gas–uap (PLTGU): HRSG (heat recovery steam dengan bahasan lain di buku ini</h2></summary>
-
-<p><em>Konteks bab:</em> Bab ini merupakan satu rangkaian bahasan dalam buku "Pembangkit Gas dan Siklus Gabungan: GTCC" (Bidang Teknik Mesin, cabang Konversi Energi dan Termofluida, kelompok Pembangkit Daya Termal dan Mesin Energi Terbarukan). Isi bab bergerak melalui besaran penentu dan hubungan dasar siklus gabungan gas–uap (PLTGU): HRSG (heat recovery steam; Penerapan siklus gabungan gas–uap (PLTGU): HRSG (heat recovery steam pada kasus nyata; Batas keabsahan dan kegagalan model siklus gabungan gas–uap (PLTGU): HRSG (heat recovery steam; Sejarah singkat pemahaman tentang siklus gabungan gas–uap (PLTGU): HRSG (heat recovery steam. Uraian lengkapnya mengikuti Batas Cakupan buku yang tertulis pada awal berkas, dengan keterkaitan siklus gabungan gas–uap (PLTGU): HRSG (heat recovery steam dengan bahasan lain di buku ini sebagai benang merah bahasannya.</p>
-
+<summary><h2>Bab 13: Fleksibilitas Operasi, Ramp Rate, dan Siklus Start–Stop</h2></summary>
+<p><strong>Catatan:</strong> Bab ini menjelaskan bagaimana kondisi termal peralatan dan batas operasi menentukan kemampuan PLTGU untuk memulai operasi, menaikkan atau menurunkan beban, serta bertahan pada beban minimum. Pembahasan bergerak dari klasifikasi start dan laju ramp, menuju tegangan termal, batas emisi, dan penggunaan bypass turbin uap. Pemahaman ini penting untuk mengoperasikan pembangkit secara aman sekaligus mendukung penyeimbangan sistem tenaga dengan porsi energi terbarukan yang berubah-ubah.</p>
   <details>
-  <summary><h3>A. Besaran penentu dan hubungan dasar siklus gabungan gas–uap (PLTGU): HRSG (heat recovery steam</h3></summary>
-
+  <summary><h3>A. Klasifikasi hot start, warm start, dan cold start serta waktu sinkronisasi</h3></summary>
+  <p><strong>Catatan:</strong> Buat diagram garis waktu start yang membedakan tahap pemeriksaan, purging, penyalaan, akselerasi, sinkronisasi, dan pembebanan. Sertakan tabel perbandingan karakteristik hot, warm, dan cold start tanpa menetapkan ambang waktu universal.</p>
   <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan siklus gabungan gas–uap (PLTGU): HRSG (heat recovery steam secara tepat dalam rangkaian keterkaitan siklus gabungan gas–uap (PLTGU): HRSG (heat recovery steam dengan bahasan lain di buku ini. Keberhasilan subbab ini tampak ketika pembaca mengerjakan ulang pokok siklus gabungan gas–uap (PLTGU): HRSG (heat recovery steam tanpa membuka contoh dan mampu menyebutkan syarat yang membuat pengerjaannya sah.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok besaran penentu dalam keterkaitan siklus gabungan gas–uap (PLTGU): HRSG (heat recovery steam dengan bahasan lain di buku ini</li>
-    <li>Pokok hubungan dasar siklus gabungan gas–uap (PLTGU): HRSG (heat recovery steam pada subbab ini</li>
-    <li>Kerangka: faktor kapasitas menimbang keluaran nyata terhadap terpasang; dimensi hitung terkait: PLTA mengubah head dan debit menjadi daya rho g Q H</li>
-    <li>Fokus bahasan: besaran penentu hasil pada pokok ini</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Pengertian pokok yang dikunci di subbab ini ialah siklus gabungan gas–uap (PLTGU): HRSG (heat recovery steam, dibaca persis dalam pakem kelompok Pembangkit Daya Termal dan Mesin Energi Terbarukan: siklus Brayton untuk turbin gas; gabungan dengan Rankine. Unsur istilah yang menyusunnya (siklus gabungan gas–uap (PLTGU): HRSG (heat recovery steam) diurai lebih dulu, sebab kekeliruan pada keterkaitan siklus gabungan gas–uap (PLTGU): HRSG (heat recovery steam dengan bahasan lain di buku ini umumnya berawal dari istilah yang tertukar. Setiap lambang diperkenalkan bersama nama besaran dan satuannya, lalu dipertahankan maknanya sampai bab berakhir.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Rumus tumpuan subbab ini adalah pakem kelompok berikut: Rankine: pompa, boiler, turbin, kondensor. Hubungan itu dipakai hanya setelah syarat pada data terpenuhi, bukan dihafal lepas dari konteks siklus gabungan gas–uap (PLTGU): HRSG (heat recovery steam.</p>
-  <ul>
-    <li>Catat besaran yang diketahui dan yang ditanyakan pada siklus gabungan gas–uap (PLTGU): HRSG (heat recovery steam, lengkap dengan satuan dan tandanya.</li>
-    <li>Tentukan kaidah dari pakem di atas yang syaratnya cocok dengan data; bila syaratnya tidak terpenuhi, kembali ke definisi pada label sebelumnya.</li>
-    <li>Ganti nilai ke dalam rumus selangkah demi selangkah — satu baris untuk satu operasi — supaya titik kekeliruan mudah dilacak.</li>
-    <li>Periksa hasil dengan taksiran kasar dan dengan memasukkannya kembali ke hubungan awal; hasil baru diterima bila kedua pemeriksaan itu lolos.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Contoh yang dikerjakan sampai tuntas memakai sebuah soal terstruktur tentang keterkaitan siklus gabungan gas–uap (PLTGU): HRSG (heat recovery steam dengan bahasan lain di buku ini yang memuat siklus gabungan gas–uap (PLTGU): HRSG (heat recovery steam: diketahui dan ditanyakan ditulis lebih dulu, pakem PLTA mengubah head dan debit menjadi daya rho g Q H diterapkan pada siklus gabungan gas–uap (PLTGU): HRSG (heat recovery steam baris demi baris disertai alasan tiap langkah, dan hasil akhirnya ditafsirkan kembali ke bunyi soal — tidak berhenti pada angka.</p>
-  <ul>
-    <li>Soal tiruan: kerjakan kembali contoh dengan data pada siklus gabungan gas–uap (PLTGU): HRSG (heat recovery steam diganti; selesaikan sebelum membuka pembahasan.</li>
-    <li>Soal ubahan: tukar besaran yang ditanyakan pada siklus gabungan gas–uap (PLTGU): HRSG (heat recovery steam, lalu tunjukkan langkah mana yang berubah karenanya.</li>
-    <li>Soal penalaran: periksa pengerjaan teman yang disediakan di subbab ini, temukan baris pertamanya yang keliru, dan perbaiki dengan alasan tertulis.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Ruang lingkup subbab ini ialah pokok judulnya di dalam keterkaitan siklus gabungan gas–uap (PLTGU): HRSG (heat recovery steam dengan bahasan lain di buku ini. Ruang subbab berikutnya ("Penerapan siklus gabungan gas–uap (PLTGU): HRSG (heat recovery steam pada kasus nyata") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Sebagai subbab pembuka, siklus gabungan gas–uap (PLTGU): HRSG (heat recovery steam meletakkan bekal bagi seluruh rangkaian keterkaitan siklus gabungan gas–uap (PLTGU): HRSG (heat recovery steam dengan bahasan lain di buku ini. Ke depan, hasilnya diteruskan ke "Penerapan siklus gabungan gas–uap (PLTGU): HRSG (heat recovery steam pada kasus nyata", yang memakai pokok ini sebagai langkah awal pengerjaannya. Pada peta cabang Konversi Energi dan Termofluida, pokok ini bertumpu pada pakem superheat dan reheat menaikkan suhu rata-rata penambahan kalor dan menjadi prasyarat membaca pakem lain dalam bab yang sama.</p>
-
-  <h4>Kesalahan umum</h4>
-  <p>Kekeliruan yang paling sering muncul pada siklus gabungan gas–uap (PLTGU): HRSG (heat recovery steam ialah melompat ke hitungan sebelum memeriksa syarat kaidah yang dipakai (Rankine: pompa, boiler, turbin, kondensor); hasilnya tampak rapi padahal tidak berlaku. Subbab ini menandai titik periksa syarat itu secara eksplisit dan menampilkan satu pengerjaan keliru yang lalu diperbaiki baris demi baris.</p>
-
+  <h4>Tujuan</h4><p>Pembaca mampu menganalisis prinsip fisis dan parameter desain pada klasifikasi hot start, warm start, dan cold start serta waktu sinkronisasi serta menghubungkannya dengan kinerja sistem pembangkit gas dan siklus gabungan (GTCC).</p>
+  <h4>Poin bahasan</h4><p>Kerangka analisis siklus dan neraca energi dapat dirujuk pada Çengel, Boles, & Kanoğlu (2019) dan Nag (2017).</p>
+  <h4>Definisi &amp; notasi</h4><p>Klasifikasi start ditentukan terutama oleh temperatur logam turbin dan HRSG sebelum penyalaan, bukan semata-mata oleh lama unit berhenti; batas waktu hot, warm, dan cold bergantung pada desain pabrikan. Pada hot start, komponen masih panas sehingga pemanasan awal dan penyamaan temperatur dapat dipersingkat, sedangkan cold start memerlukan pemanasan bertahap untuk membatasi gradien temperatur dan tegangan termal (Nag, 2017).</p>
+  <h4>Rumus &amp; prosedur</h4><p>Waktu sampai sinkronisasi mencakup pemeriksaan kesiapan, purging, penyalaan, akselerasi, dan pencocokan tegangan, frekuensi, serta sudut fasa generator. Setelah sinkronisasi, kenaikan beban tetap dibatasi oleh respons turbin gas dan kemampuan HRSG serta turbin uap menerima energi panas.</p>
+  <h4>Contoh &amp; latihan</h4><p>Sebuah unit memiliki jadwal start hot 45 menit dan cold 180 menit hingga sinkronisasi. Jika unit berhenti selama 8 jam dan prosedur operasi mengklasifikasikannya sebagai hot start, tentukan penghematan waktu terhadap cold start; jawaban: 180 − 45 = 135 menit.</p>
+  <h4>Batas Cakupan</h4><p>Fokus terbatas pada analisis klasifikasi hot start, warm start, dan cold start serta waktu sinkronisasi dalam lingkup fleksibilitas operasi, ramp rate, dan siklus start–stop tanpa menggantikan standar desain rinci pabrikan atau prosedur komisioning lapangan.</p>
+  <h4>Keterkaitan</h4><p>Menjadi landasan konseptual awal pada Bab 13: Fleksibilitas Operasi, Ramp Rate, dan Siklus Start–Stop sebelum pendalaman teknis subbab-subbab berikutnya.</p>
+  <h4>Kesalahan umum</h4><p>Mengabaikan pengaruh ketidakidealan, kondisi batas lingkungan, atau satuan SI secara konsisten saat mengevaluasi klasifikasi hot start, warm start, dan cold start serta waktu sinkronisasi, sehingga menimbulkan galat estimasi daya maupun efisiensi termal.</p>
   </details>
-
   <details>
-  <summary><h3>B. Penerapan siklus gabungan gas–uap (PLTGU): HRSG (heat recovery steam pada kasus nyata</h3></summary>
-
+  <summary><h3>B. Kemampuan ramp rate (MW/menit) untuk mengimbangi intermitensi EBT</h3></summary>
+  <p><strong>Catatan:</strong> Sajikan grafik daya bersih terhadap waktu untuk respons cepat turbin gas dan respons tertunda turbin uap. Tandai ramp rate rata-rata serta batas perubahan temperatur HRSG secara skematis.</p>
   <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan siklus gabungan gas–uap (PLTGU): HRSG (heat recovery steam secara tepat dalam rangkaian keterkaitan siklus gabungan gas–uap (PLTGU): HRSG (heat recovery steam dengan bahasan lain di buku ini. Tujuan ini terukur dari langkah tertulis yang lengkap pada soal setara mengenai siklus gabungan gas–uap (PLTGU): HRSG (heat recovery steam — bukan dari jawaban akhir yang ditebak tanpa alasan.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok penerapan siklus gabungan gas–uap (PLTGU): HRSG (heat recovery steam pada kasus nyata dalam keterkaitan siklus gabungan gas–uap (PLTGU): HRSG (heat recovery steam dengan bahasan lain di buku ini</li>
-    <li>Kerangka: efisiensi termal PLTU batubara umumnya 35-40%; kerangka kerja terkait: siklus Brayton untuk turbin gas; gabungan dengan Rankine</li>
-    <li>Fokus bahasan: penerapannya pada contoh dalam bab yang sama</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Subbab ini membuka dengan menegaskan arti siklus gabungan gas–uap (PLTGU): HRSG (heat recovery steam sebagaimana dirumuskan pakem kelompok Pembangkit Daya Termal dan Mesin Energi Terbarukan: siklus Brayton untuk turbin gas; gabungan dengan Rankine. Istilah penyusunnya — siklus gabungan gas–uap (PLTGU): HRSG (heat recovery steam — didefinisikan satu per satu sebelum dipakai, dan istilah yang mirip tetapi berlainan makna ditegaskan batasnya terhadap pokok tetangga di dalam keterkaitan siklus gabungan gas–uap (PLTGU): HRSG (heat recovery steam dengan bahasan lain di buku ini. Notasi serta singkatan ditulis lengkap saat pertama kali muncul (nama besaran, simbol, dan satuannya bila ada), kemudian dipakai secara konsisten sampai akhir bab; lambang yang sama tidak dibiarkan bergeser arti antar subbab.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Kaidah hitung yang mengatur siklus gabungan gas–uap (PLTGU): HRSG (heat recovery steam diringkas oleh pakem kelompok berikut: faktor kapasitas menimbang keluaran nyata terhadap terpasang. Subbab ini menurunkan kaidah itu dari definisi, lalu memakainya dalam prosedur baku berikut.</p>
-  <ul>
-    <li>Berangkat dari definisi siklus gabungan gas–uap (PLTGU): HRSG (heat recovery steam pada label sebelumnya, tuliskan hubungan yang menghubungkan besaran diketahui dengan yang ditanyakan.</li>
-    <li>Susun data ke bentuk yang diminta kaidah (samakan satuan, rapikan tanda, kelompokkan suku sejenis bila ada).</li>
-    <li>Jalankan prosedur baris demi baris; di setiap pergantian baris, sebutkan kaidah yang dipakai agar pengerjaan dapat diaudit.</li>
-    <li>Nilai hasil dengan dua cara: taksiran kewajaran dan pengerjaan balik dari jawaban menuju data awal.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Contoh terpandu pada subbab ini menuntaskan satu kasus siklus gabungan gas–uap (PLTGU): HRSG (heat recovery steam dari awal sampai akhir: rumusan soal, penerapan pakem superheat dan reheat menaikkan suhu rata-rata penambahan kalor pada siklus gabungan gas–uap (PLTGU): HRSG (heat recovery steam, sampai penafsiran hasil — setiap baris hitungan diberi keterangan kaidah yang sedang dipakai.</p>
-  <ul>
-    <li>Kerjakan soal dengan pola contoh tetapi data siklus gabungan gas–uap (PLTGU): HRSG (heat recovery steam yang baru; kunci hanya memuat hasil akhir, jadi langkah harus ditulis lengkap.</li>
-    <li>Buat satu soal setara tentang siklus gabungan gas–uap (PLTGU): HRSG (heat recovery steam dari konteks bab ini, tukarkan dengan pembaca lain, dan nilai pengerjaannya memakai daftar periksa subbab ini.</li>
-    <li>Tutup subbab dengan satu soal campuran yang memadukan subbab ini dengan subbab sebelumnya dalam bab yang sama.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Di sini keterkaitan siklus gabungan gas–uap (PLTGU): HRSG (heat recovery steam dengan bahasan lain di buku ini dibatasi pada pokok judul subbab ini saja. Ruang subbab sebelumnya ("Besaran penentu dan hubungan dasar siklus gabungan gas–uap (PLTGU): HRSG (heat recovery steam") dan subbab berikutnya ("Batas keabsahan dan kegagalan model siklus gabungan gas–uap (PLTGU): HRSG (heat recovery steam") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Besaran penentu dan hubungan dasar siklus gabungan gas–uap (PLTGU): HRSG (heat recovery steam" sebagai bekal masuk; tanpa bekal itu, siklus gabungan gas–uap (PLTGU): HRSG (heat recovery steam kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Batas keabsahan dan kegagalan model siklus gabungan gas–uap (PLTGU): HRSG (heat recovery steam", yang memakai pokok ini sebagai langkah awal pengerjaannya. Kedudukan subbab ini pada cabang Konversi Energi dan Termofluida ditopang oleh pakem efisiensi termal PLTU batubara umumnya 35-40%; dari simpul itulah jalur belajar diteruskan ke pokok lain yang memakai hasil siklus gabungan gas–uap (PLTGU): HRSG (heat recovery steam sebagai bahan mentahnya.</p>
-
-  <h4>Kesalahan umum</h4>
-  <p>Notasi pada siklus gabungan gas–uap (PLTGU): HRSG (heat recovery steam rawan disalahbaca ketika lambang yang sama dipakai untuk dua makna berbeda saat konteksnya bergeser di dalam keterkaitan siklus gabungan gas–uap (PLTGU): HRSG (heat recovery steam dengan bahasan lain di buku ini. Subbab ini menegaskan kembali arti tiap lambang saat pertama muncul, menekankan pakem faktor kapasitas menimbang keluaran nyata terhadap terpasang, dan menutup dengan daftar kekeliruan tulis yang wajib dihindari pembaca.</p>
-
+  <h4>Tujuan</h4><p>Pembaca mampu menganalisis prinsip fisis dan parameter desain pada kemampuan ramp rate (mw/menit) untuk mengimbangi intermitensi ebt serta menghubungkannya dengan kinerja sistem pembangkit gas dan siklus gabungan (GTCC).</p>
+  <h4>Poin bahasan</h4><p>Prinsip siklus Brayton dan Rankine yang mendasari konversi energi dapat ditelaah melalui Çengel, Boles, & Kanoğlu (2019) serta Nag (2017).</p>
+  <h4>Definisi &amp; notasi</h4><p>Ramp rate adalah perubahan daya bersih per waktu, yang dapat dinyatakan sebagai R = ΔP/Δt dalam MW/menit; nilai ini perlu dibedakan antara turbin gas, turbin uap, dan keluaran bersih PLTGU. Turbin gas dapat merespons perubahan masukan bahan bakar dengan cepat, tetapi batas temperatur masuk turbin T₃, laju perubahan temperatur HRSG, serta dinamika turbin uap membatasi respons blok gabungan (Nag, 2017).</p>
+  <h4>Rumus &amp; prosedur</h4><p>Karena itu, perubahan beban yang cepat pada turbin gas tidak selalu dapat diteruskan seketika menjadi perubahan daya gabungan tanpa menimbulkan gradien termal berlebih. Ramp rate efektif juga dipengaruhi oleh beban awal, konfigurasi unit, kondisi lingkungan, dan batas emisi pembakaran.</p>
+  <h4>Contoh &amp; latihan</h4><p>Keluaran bersih PLTGU naik dari 250 MW menjadi 340 MW dalam 18 menit. Hitung ramp rate rata-rata; jawaban: (340 − 250)/18 = 5,0 MW/menit.</p>
+  <h4>Batas Cakupan</h4><p>Fokus terbatas pada analisis kemampuan ramp rate (mw/menit) untuk mengimbangi intermitensi ebt dalam lingkup fleksibilitas operasi, ramp rate, dan siklus start–stop tanpa menggantikan standar desain rinci pabrikan atau prosedur komisioning lapangan.</p>
+  <h4>Keterkaitan</h4><p>Melanjutkan pembahasan A. Klasifikasi hot start, warm start, dan cold start serta waktu sinkronisasi sebagai fondasi analitis bagi subbab selanjutnya pada Bab 13: Fleksibilitas Operasi, Ramp Rate, dan Siklus Start–Stop.</p>
+  <h4>Kesalahan umum</h4><p>Mengabaikan pengaruh ketidakidealan, kondisi batas lingkungan, atau satuan SI secara konsisten saat mengevaluasi kemampuan ramp rate (mw/menit) untuk mengimbangi intermitensi ebt, sehingga menimbulkan galat estimasi daya maupun efisiensi termal.</p>
   </details>
-
   <details>
-  <summary><h3>C. Batas keabsahan dan kegagalan model siklus gabungan gas–uap (PLTGU): HRSG (heat recovery steam</h3></summary>
-
+  <summary><h3>C. Batas tegangan termal (thermal stress) pada drum uap dan rotor turbin</h3></summary>
+  <p><strong>Catatan:</strong> Gambar penampang drum dengan gradien temperatur dinding dan rotor turbin dengan indikasi pemuaian terkekang. Tambahkan grafik konseptual tegangan termal terhadap ΔT dan beri label bahwa model merupakan pendekatan elastis sederhana.</p>
   <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan siklus gabungan gas–uap (PLTGU): HRSG (heat recovery steam secara tepat dalam rangkaian keterkaitan siklus gabungan gas–uap (PLTGU): HRSG (heat recovery steam dengan bahasan lain di buku ini. Tujuan ini terukur dari langkah tertulis yang lengkap pada soal setara mengenai siklus gabungan gas–uap (PLTGU): HRSG (heat recovery steam — bukan dari jawaban akhir yang ditebak tanpa alasan.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok batas keabsahan dalam keterkaitan siklus gabungan gas–uap (PLTGU): HRSG (heat recovery steam dengan bahasan lain di buku ini</li>
-    <li>Pokok kegagalan model siklus gabungan gas–uap (PLTGU): HRSG (heat recovery steam pada subbab ini</li>
-    <li>Kerangka: siklus Brayton untuk turbin gas; gabungan dengan Rankine; kerangka kerja terkait: faktor kapasitas menimbang keluaran nyata terhadap terpasang</li>
-    <li>Fokus bahasan: cara memeriksa kebenaran hasil pada pokok ini</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Definisi kerja yang dipakai sejak subbab ini: siklus gabungan gas–uap (PLTGU): HRSG (heat recovery steam dipahami mengikuti pakem kelompok Pembangkit Daya Termal dan Mesin Energi Terbarukan — siklus Brayton untuk turbin gas; gabungan dengan Rankine. Unsur istilah yang menyusunnya (siklus gabungan gas–uap (PLTGU): HRSG (heat recovery steam) diurai lebih dulu, sebab kekeliruan pada keterkaitan siklus gabungan gas–uap (PLTGU): HRSG (heat recovery steam dengan bahasan lain di buku ini umumnya berawal dari istilah yang tertukar. Setiap lambang diperkenalkan bersama nama besaran dan satuannya, lalu dipertahankan maknanya sampai bab berakhir.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Prosedur pada siklus gabungan gas–uap (PLTGU): HRSG (heat recovery steam bertumpu pada pakem kelompok ini: feedwater heater regeneratif menaikkan efisiensi beberapa persen. Setiap pemakaiannya ditulis sebagai urutan langkah yang dapat diperiksa ulang oleh pembaca lain.</p>
-  <ul>
-    <li>Tulis ulang soal siklus gabungan gas–uap (PLTGU): HRSG (heat recovery steam dengan kalimat sendiri: apa datanya, apa yang dicari.</li>
-    <li>Periksa syarat berlakunya pakem pada data tersebut dan tuliskan alasan pemilihan kaidahnya di tepi pengerjaan.</li>
-    <li>Kerjakan substitusi tahap demi tahap tanpa melompat baris, jaga konsistensi satuan dan tanda pada setiap baris.</li>
-    <li>Tutup dengan uji balik: cocokkan hasil terhadap taksiran awal dan terhadap bunyi pertanyaan semula.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Satu contoh penuh membuka subbab ini: dari situasi keterkaitan siklus gabungan gas–uap (PLTGU): HRSG (heat recovery steam dengan bahasan lain di buku ini diambil kasus yang memuat siklus gabungan gas–uap (PLTGU): HRSG (heat recovery steam, lalu siklus gabungan gas–uap (PLTGU): HRSG (heat recovery steam dikerjakan mengikuti pakem efisiensi termal PLTU batubara umumnya 35-40% sampai diperoleh hasil yang ditafsirkan maknanya dalam situasi tersebut.</p>
-  <ul>
-    <li>Latihan meniru: selesaikan kasus sejajar dengan mengganti data siklus gabungan gas–uap (PLTGU): HRSG (heat recovery steam dari contoh, tanpa mengubah urutan langkahnya.</li>
-    <li>Latihan mengubah: susun ulang kasusnya sehingga siklus gabungan gas–uap (PLTGU): HRSG (heat recovery steam harus dimulai dari besaran yang berbeda, dan jelaskan penyesuaian langkahnya.</li>
-    <li>Latihan menilai: bandingkan dua pengerjaan yang sama-sama sampai ke jawaban; tentukan mana yang alasannya sah dan tulis dasar penilaiannya.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Di sini keterkaitan siklus gabungan gas–uap (PLTGU): HRSG (heat recovery steam dengan bahasan lain di buku ini dibatasi pada pokok judul subbab ini saja. Ruang subbab sebelumnya ("Penerapan siklus gabungan gas–uap (PLTGU): HRSG (heat recovery steam pada kasus nyata") dan subbab berikutnya ("Sejarah singkat pemahaman tentang siklus gabungan gas–uap (PLTGU): HRSG (heat recovery steam") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Penerapan siklus gabungan gas–uap (PLTGU): HRSG (heat recovery steam pada kasus nyata" sebagai bekal masuk; tanpa bekal itu, siklus gabungan gas–uap (PLTGU): HRSG (heat recovery steam kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Sejarah singkat pemahaman tentang siklus gabungan gas–uap (PLTGU): HRSG (heat recovery steam", yang memakai pokok ini sebagai langkah awal pengerjaannya. Dalam susunan cabang Konversi Energi dan Termofluida, subbab ini menempati simpul yang menghubungkan keterkaitan siklus gabungan gas–uap (PLTGU): HRSG (heat recovery steam dengan bahasan lain di buku ini dengan pakem superheat dan reheat menaikkan suhu rata-rata penambahan kalor; menguasainya membuat pakem-pakem tetangga dalam bab ini terbaca sebagai satu kesatuan.</p>
-
+  <h4>Tujuan</h4><p>Pembaca mampu menganalisis prinsip fisis dan parameter desain pada batas tegangan termal (thermal stress) pada drum uap dan rotor turbin serta menghubungkannya dengan kinerja sistem pembangkit gas dan siklus gabungan (GTCC).</p>
+  <h4>Poin bahasan</h4><p>Neraca energi dan sifat termodinamika uap yang mendukung pemodelan sistem dibahas dalam Çengel, Boles, & Kanoğlu (2019), sedangkan konteks pembangkit dijelaskan oleh Nag (2017).</p>
+  <h4>Definisi &amp; notasi</h4><p>Pemanasan yang tidak seragam menimbulkan gradien temperatur pada dinding drum dan rotor, sehingga pemuaian lokal berbeda dan menghasilkan tegangan termal. Untuk pendekatan elastis sederhana pada komponen terkekang, skala tegangan dapat diperkirakan dengan σ_th ≈ EαΔT/(1 − ν), dengan E modulus elastisitas, α koefisien muai, dan ν rasio Poisson (Nag, 2017).</p>
+  <h4>Rumus &amp; prosedur</h4><p>Pada operasi nyata, distribusi temperatur, geometri, kondisi pengekangan, serta riwayat beban menentukan tegangan dan umur lelah, sehingga persamaan sederhana ini bukan pengganti analisis desain. Laju pemanasan dan perbedaan temperatur antara permukaan dan bagian dalam drum atau rotor perlu dikendalikan selama start dan perubahan beban.</p>
+  <h4>Contoh &amp; latihan</h4><p>Untuk estimasi awal, gunakan E = 200 GPa, α = 12 × 10⁻⁶ K⁻¹, ν = 0,30, dan ΔT = 40 K pada komponen yang dianggap terkekang. Hitung σ_th dengan pendekatan yang diberikan; jawaban: sekitar 137 MPa.</p>
+  <h4>Batas Cakupan</h4><p>Fokus terbatas pada analisis batas tegangan termal (thermal stress) pada drum uap dan rotor turbin dalam lingkup fleksibilitas operasi, ramp rate, dan siklus start–stop tanpa menggantikan standar desain rinci pabrikan atau prosedur komisioning lapangan.</p>
+  <h4>Keterkaitan</h4><p>Melanjutkan pembahasan B. Kemampuan ramp rate (MW/menit) untuk mengimbangi intermitensi EBT sebagai fondasi analitis bagi subbab selanjutnya pada Bab 13: Fleksibilitas Operasi, Ramp Rate, dan Siklus Start–Stop.</p>
+  <h4>Kesalahan umum</h4><p>Mengabaikan pengaruh ketidakidealan, kondisi batas lingkungan, atau satuan SI secara konsisten saat mengevaluasi batas tegangan termal (thermal stress) pada drum uap dan rotor turbin, sehingga menimbulkan galat estimasi daya maupun efisiensi termal.</p>
   </details>
-
   <details>
-  <summary><h3>D. Sejarah singkat pemahaman tentang siklus gabungan gas–uap (PLTGU): HRSG (heat recovery steam</h3></summary>
-
+  <summary><h3>D. Operasi beban minimum lingkungan (minimum environmental load)</h3></summary>
+  <p><strong>Catatan:</strong> Buat kurva emisi konseptual terhadap beban yang menandai daerah operasi stabil dan ambang minimum lingkungan. Sertakan skema aliran gas buang dan sistem pengendali emisi dengan keterangan bahwa batas aktual bergantung pada izin dan desain.</p>
   <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan siklus gabungan gas–uap (PLTGU): HRSG (heat recovery steam secara tepat dalam rangkaian keterkaitan siklus gabungan gas–uap (PLTGU): HRSG (heat recovery steam dengan bahasan lain di buku ini. Pembaca dinyatakan tuntas bila sanggup memeriksa kewajaran hasil siklus gabungan gas–uap (PLTGU): HRSG (heat recovery steam dan menunjukkan letak kekeliruan pada pengerjaan yang sengaja dibuat menyimpang.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok sejarah singkat pemahaman tentang siklus gabungan gas–uap (PLTGU): HRSG (heat recovery steam dalam keterkaitan siklus gabungan gas–uap (PLTGU): HRSG (heat recovery steam dengan bahasan lain di buku ini</li>
-    <li>Kerangka: Rankine: pompa, boiler, turbin, kondensor; dimensi hitung terkait: siklus Brayton untuk turbin gas; gabungan dengan Rankine</li>
-    <li>Fokus bahasan: penerapannya pada contoh dalam bab yang sama</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Subbab ini membuka dengan menegaskan arti siklus gabungan gas–uap (PLTGU): HRSG (heat recovery steam sebagaimana dirumuskan pakem kelompok Pembangkit Daya Termal dan Mesin Energi Terbarukan: siklus Brayton untuk turbin gas; gabungan dengan Rankine. Pembaca dikenalkan pada kosakata pokoknya — siklus gabungan gas–uap (PLTGU): HRSG (heat recovery steam — beserta notasi penulisannya sebelum masuk ke pengerjaan. Bila satu lambang muncul dalam dua konteks di keterkaitan siklus gabungan gas–uap (PLTGU): HRSG (heat recovery steam dengan bahasan lain di buku ini, perbedaannya ditandai secara eksplisit agar tidak terbawa keliru ke subbab berikutnya.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Kaidah hitung yang mengatur siklus gabungan gas–uap (PLTGU): HRSG (heat recovery steam diringkas oleh pakem kelompok berikut: Rankine: pompa, boiler, turbin, kondensor. Subbab ini menurunkan kaidah itu dari definisi, lalu memakainya dalam prosedur baku berikut.</p>
-  <ul>
-    <li>Berangkat dari definisi siklus gabungan gas–uap (PLTGU): HRSG (heat recovery steam pada label sebelumnya, tuliskan hubungan yang menghubungkan besaran diketahui dengan yang ditanyakan.</li>
-    <li>Susun data ke bentuk yang diminta kaidah (samakan satuan, rapikan tanda, kelompokkan suku sejenis bila ada).</li>
-    <li>Jalankan prosedur baris demi baris; di setiap pergantian baris, sebutkan kaidah yang dipakai agar pengerjaan dapat diaudit.</li>
-    <li>Nilai hasil dengan dua cara: taksiran kewajaran dan pengerjaan balik dari jawaban menuju data awal.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Contoh terpandu pada subbab ini menuntaskan satu kasus siklus gabungan gas–uap (PLTGU): HRSG (heat recovery steam dari awal sampai akhir: rumusan soal, penerapan pakem faktor kapasitas menimbang keluaran nyata terhadap terpasang pada siklus gabungan gas–uap (PLTGU): HRSG (heat recovery steam, sampai penafsiran hasil — setiap baris hitungan diberi keterangan kaidah yang sedang dipakai.</p>
-  <ul>
-    <li>Kerjakan soal dengan pola contoh tetapi data siklus gabungan gas–uap (PLTGU): HRSG (heat recovery steam yang baru; kunci hanya memuat hasil akhir, jadi langkah harus ditulis lengkap.</li>
-    <li>Buat satu soal setara tentang siklus gabungan gas–uap (PLTGU): HRSG (heat recovery steam dari konteks bab ini, tukarkan dengan pembaca lain, dan nilai pengerjaannya memakai daftar periksa subbab ini.</li>
-    <li>Tutup subbab dengan satu soal campuran yang memadukan subbab ini dengan subbab sebelumnya dalam bab yang sama.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Subbab ini hanya membahas pokok pada judulnya dalam keterkaitan siklus gabungan gas–uap (PLTGU): HRSG (heat recovery steam dengan bahasan lain di buku ini. Ruang subbab sebelumnya ("Batas keabsahan dan kegagalan model siklus gabungan gas–uap (PLTGU): HRSG (heat recovery steam") dan subbab berikutnya ("Perbandingan dengan pendekatan lain dalam siklus gabungan gas–uap (PLTGU): HRSG (heat recovery steam") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Batas keabsahan dan kegagalan model siklus gabungan gas–uap (PLTGU): HRSG (heat recovery steam" sebagai bekal masuk; tanpa bekal itu, siklus gabungan gas–uap (PLTGU): HRSG (heat recovery steam kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Perbandingan dengan pendekatan lain dalam siklus gabungan gas–uap (PLTGU): HRSG (heat recovery steam", yang memakai pokok ini sebagai langkah awal pengerjaannya. Kedudukan subbab ini pada cabang Konversi Energi dan Termofluida ditopang oleh pakem PLTA mengubah head dan debit menjadi daya rho g Q H; dari simpul itulah jalur belajar diteruskan ke pokok lain yang memakai hasil siklus gabungan gas–uap (PLTGU): HRSG (heat recovery steam sebagai bahan mentahnya.</p>
-
+  <h4>Tujuan</h4><p>Pembaca mampu menganalisis prinsip fisis dan parameter desain pada operasi beban minimum lingkungan (minimum environmental load) serta menghubungkannya dengan kinerja sistem pembangkit gas dan siklus gabungan (GTCC).</p>
+  <h4>Poin bahasan</h4><p>Pembahasan pembakaran dan emisi dapat merujuk pada Heywood (2018) untuk prinsip yang relevan, sedangkan konteks pembangkit termal pada Nag (2017).</p>
+  <h4>Definisi &amp; notasi</h4><p>Beban minimum lingkungan adalah tingkat keluaran terendah yang masih dapat dipertahankan dengan memenuhi batas emisi dan kestabilan operasi yang berlaku bagi unit tersebut. Pada beban rendah, perubahan rasio udara-bahan bakar, temperatur pembakaran, dan kestabilan nyala dapat memengaruhi pembentukan serta pengendalian emisi; kinerja sistem pengendali emisi juga dapat bergantung pada temperatur gas buang (Nag, 2017).</p>
+  <h4>Rumus &amp; prosedur</h4><p>Penurunan beban turbin gas mengurangi aliran panas ke HRSG dan dapat membatasi produksi uap, sehingga operasi turbin uap dan konfigurasi bypass perlu dikoordinasikan. Batas praktis ditentukan oleh desain pembakar, sistem kendali, peralatan pengendali emisi, dan persyaratan izin, bukan oleh satu angka universal.</p>
+  <h4>Contoh &amp; latihan</h4><p>Unit berkapasitas bersih 500 MW memiliki batas minimum lingkungan sebesar 35% dari kapasitas tersebut. Hitung keluaran minimum; jawaban: 0,35 × 500 = 175 MW.</p>
+  <h4>Batas Cakupan</h4><p>Fokus terbatas pada analisis operasi beban minimum lingkungan (minimum environmental load) dalam lingkup fleksibilitas operasi, ramp rate, dan siklus start–stop tanpa menggantikan standar desain rinci pabrikan atau prosedur komisioning lapangan.</p>
+  <h4>Keterkaitan</h4><p>Melanjutkan pembahasan C. Batas tegangan termal (thermal stress) pada drum uap dan rotor turbin sebagai fondasi analitis bagi subbab selanjutnya pada Bab 13: Fleksibilitas Operasi, Ramp Rate, dan Siklus Start–Stop.</p>
+  <h4>Kesalahan umum</h4><p>Mengabaikan pengaruh ketidakidealan, kondisi batas lingkungan, atau satuan SI secara konsisten saat mengevaluasi operasi beban minimum lingkungan (minimum environmental load), sehingga menimbulkan galat estimasi daya maupun efisiensi termal.</p>
   </details>
-
   <details>
-  <summary><h3>E. Perbandingan dengan pendekatan lain dalam siklus gabungan gas–uap (PLTGU): HRSG (heat recovery steam</h3></summary>
-
+  <summary><h3>E. Peran mode siklus terbuka (open-cycle bypass) saat respons darurat</h3></summary>
+  <p><strong>Catatan:</strong> Buat skema HRSG dengan jalur gas buang normal menuju cerobong dan jalur bypass menuju cerobong, lengkap dengan katup pengalih dan turbin uap. Tambahkan diagram alir energi yang menunjukkan panas buang yang dimanfaatkan atau dilewatkan pada kedua mode.</p>
   <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan siklus gabungan gas–uap (PLTGU): HRSG (heat recovery steam secara tepat dalam rangkaian keterkaitan siklus gabungan gas–uap (PLTGU): HRSG (heat recovery steam dengan bahasan lain di buku ini. Keberhasilan subbab ini tampak ketika pembaca mengerjakan ulang pokok siklus gabungan gas–uap (PLTGU): HRSG (heat recovery steam tanpa membuka contoh dan mampu menyebutkan syarat yang membuat pengerjaannya sah.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok perbandingan dengan pendekatan lain dalam siklus gabungan gas–uap (PLTGU): HRSG (heat recovery steam dalam keterkaitan siklus gabungan gas–uap (PLTGU): HRSG (heat recovery steam dengan bahasan lain di buku ini</li>
-    <li>Kerangka: siklus Brayton untuk turbin gas; gabungan dengan Rankine; kerangka kerja terkait: faktor kapasitas menimbang keluaran nyata terhadap terpasang</li>
-    <li>Fokus bahasan: pengertian dan kedudukan pokok ini dalam babnya</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Pengertian pokok yang dikunci di subbab ini ialah siklus gabungan gas–uap (PLTGU): HRSG (heat recovery steam, dibaca persis dalam pakem kelompok Pembangkit Daya Termal dan Mesin Energi Terbarukan: siklus Brayton untuk turbin gas; gabungan dengan Rankine. Unsur istilah yang menyusunnya (siklus gabungan gas–uap (PLTGU): HRSG (heat recovery steam) diurai lebih dulu, sebab kekeliruan pada keterkaitan siklus gabungan gas–uap (PLTGU): HRSG (heat recovery steam dengan bahasan lain di buku ini umumnya berawal dari istilah yang tertukar. Setiap lambang diperkenalkan bersama nama besaran dan satuannya, lalu dipertahankan maknanya sampai bab berakhir.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Rumus tumpuan subbab ini adalah pakem kelompok berikut: efisiensi termal PLTU batubara umumnya 35-40%. Hubungan itu dipakai hanya setelah syarat pada data terpenuhi, bukan dihafal lepas dari konteks siklus gabungan gas–uap (PLTGU): HRSG (heat recovery steam.</p>
-  <ul>
-    <li>Catat besaran yang diketahui dan yang ditanyakan pada siklus gabungan gas–uap (PLTGU): HRSG (heat recovery steam, lengkap dengan satuan dan tandanya.</li>
-    <li>Tentukan kaidah dari pakem di atas yang syaratnya cocok dengan data; bila syaratnya tidak terpenuhi, kembali ke definisi pada label sebelumnya.</li>
-    <li>Ganti nilai ke dalam rumus selangkah demi selangkah — satu baris untuk satu operasi — supaya titik kekeliruan mudah dilacak.</li>
-    <li>Periksa hasil dengan taksiran kasar dan dengan memasukkannya kembali ke hubungan awal; hasil baru diterima bila kedua pemeriksaan itu lolos.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Contoh yang dikerjakan sampai tuntas memakai sebuah soal terstruktur tentang keterkaitan siklus gabungan gas–uap (PLTGU): HRSG (heat recovery steam dengan bahasan lain di buku ini yang memuat siklus gabungan gas–uap (PLTGU): HRSG (heat recovery steam: diketahui dan ditanyakan ditulis lebih dulu, pakem superheat dan reheat menaikkan suhu rata-rata penambahan kalor diterapkan pada siklus gabungan gas–uap (PLTGU): HRSG (heat recovery steam baris demi baris disertai alasan tiap langkah, dan hasil akhirnya ditafsirkan kembali ke bunyi soal — tidak berhenti pada angka.</p>
-  <ul>
-    <li>Soal tiruan: kerjakan kembali contoh dengan data pada siklus gabungan gas–uap (PLTGU): HRSG (heat recovery steam diganti; selesaikan sebelum membuka pembahasan.</li>
-    <li>Soal ubahan: tukar besaran yang ditanyakan pada siklus gabungan gas–uap (PLTGU): HRSG (heat recovery steam, lalu tunjukkan langkah mana yang berubah karenanya.</li>
-    <li>Soal penalaran: periksa pengerjaan teman yang disediakan di subbab ini, temukan baris pertamanya yang keliru, dan perbaiki dengan alasan tertulis.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Di sini keterkaitan siklus gabungan gas–uap (PLTGU): HRSG (heat recovery steam dengan bahasan lain di buku ini dibatasi pada pokok judul subbab ini saja. Ruang subbab sebelumnya ("Sejarah singkat pemahaman tentang siklus gabungan gas–uap (PLTGU): HRSG (heat recovery steam") dan subbab berikutnya ("Sintesis sementara mengenai siklus gabungan gas–uap (PLTGU): HRSG (heat recovery steam") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Sejarah singkat pemahaman tentang siklus gabungan gas–uap (PLTGU): HRSG (heat recovery steam" sebagai bekal masuk; tanpa bekal itu, siklus gabungan gas–uap (PLTGU): HRSG (heat recovery steam kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Sintesis sementara mengenai siklus gabungan gas–uap (PLTGU): HRSG (heat recovery steam", yang memakai pokok ini sebagai langkah awal pengerjaannya. Pada peta cabang Konversi Energi dan Termofluida, pokok ini bertumpu pada pakem faktor kapasitas menimbang keluaran nyata terhadap terpasang dan menjadi prasyarat membaca pakem lain dalam bab yang sama.</p>
-
+  <h4>Tujuan</h4><p>Pembaca mampu menganalisis prinsip fisis dan parameter desain pada peran mode siklus terbuka (open-cycle bypass) saat respons darurat serta menghubungkannya dengan kinerja sistem pembangkit gas dan siklus gabungan (GTCC).</p>
+  <h4>Poin bahasan</h4><p>Analisis siklus Brayton dan Rankine sebagai dasar perbandingan energi dibahas oleh Çengel, Boles, & Kanoğlu (2019) dan Nag (2017).</p>
+  <h4>Definisi &amp; notasi</h4><p>Pada konfigurasi bypass turbin uap, gas buang turbin gas dialirkan melalui HRSG menuju saluran bypass atau cerobong, sehingga turbin gas dapat menghasilkan daya tanpa menunggu kesiapan rangkaian uap. Mode ini dapat mempercepat penyediaan daya saat keadaan darurat, tetapi pemanfaatan panas buang untuk menghasilkan daya turbin uap menjadi terbatas atau tidak terjadi selama bypass digunakan (Nag, 2017).</p>
+  <h4>Rumus &amp; prosedur</h4><p>Akibatnya, efisiensi bahan bakar keseluruhan biasanya lebih rendah daripada operasi siklus gabungan pada kondisi pembanding yang sesuai. Peralihan mode harus mempertimbangkan batas temperatur, tekanan, aliran gas, proteksi HRSG, serta prosedur pengendalian emisi.</p>
+  <h4>Contoh &amp; latihan</h4><p>Dalam mode bypass, turbin gas menghasilkan 180 MW dengan masukan bahan bakar 360 MW termal. Jika setelah siklus uap siap keluaran bersih menjadi 270 MW pada masukan bahan bakar yang sama, hitung efisiensi kedua kondisi; jawaban: bypass 50%, siklus gabungan 75%.</p>
+  <h4>Batas Cakupan</h4><p>Fokus terbatas pada analisis peran mode siklus terbuka (open-cycle bypass) saat respons darurat dalam lingkup fleksibilitas operasi, ramp rate, dan siklus start–stop tanpa menggantikan standar desain rinci pabrikan atau prosedur komisioning lapangan.</p>
+  <h4>Keterkaitan</h4><p>Melanjutkan pembahasan D. Operasi beban minimum lingkungan (minimum environmental load) sebagai fondasi analitis bagi subbab selanjutnya pada Bab 13: Fleksibilitas Operasi, Ramp Rate, dan Siklus Start–Stop.</p>
+  <h4>Kesalahan umum</h4><p>Mengabaikan pengaruh ketidakidealan, kondisi batas lingkungan, atau satuan SI secara konsisten saat mengevaluasi peran mode siklus terbuka (open-cycle bypass) saat respons darurat, sehingga menimbulkan galat estimasi daya maupun efisiensi termal.</p>
   </details>
-
-  <details>
-  <summary><h3>F. Sintesis sementara mengenai siklus gabungan gas–uap (PLTGU): HRSG (heat recovery steam</h3></summary>
-
-  <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan siklus gabungan gas–uap (PLTGU): HRSG (heat recovery steam secara tepat dalam rangkaian keterkaitan siklus gabungan gas–uap (PLTGU): HRSG (heat recovery steam dengan bahasan lain di buku ini. Pada akhir subbab, pembaca sanggup membedakan siklus gabungan gas–uap (PLTGU): HRSG (heat recovery steam dari pokok tetangga dalam bab yang sama dan memilih pendekatan yang tepat untuk masing-masing di dalam keterkaitan siklus gabungan gas–uap (PLTGU): HRSG (heat recovery steam dengan bahasan lain di buku ini.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok sintesis sementara mengenai siklus gabungan gas–uap (PLTGU): HRSG (heat recovery steam dalam keterkaitan siklus gabungan gas–uap (PLTGU): HRSG (heat recovery steam dengan bahasan lain di buku ini</li>
-    <li>Kerangka: superheat dan reheat menaikkan suhu rata-rata penambahan kalor; kerangka kerja terkait: siklus Brayton untuk turbin gas; gabungan dengan Rankine</li>
-    <li>Fokus bahasan: penerapannya pada contoh dalam bab yang sama</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Pengertian pokok yang dikunci di subbab ini ialah siklus gabungan gas–uap (PLTGU): HRSG (heat recovery steam, dibaca persis dalam pakem kelompok Pembangkit Daya Termal dan Mesin Energi Terbarukan: siklus Brayton untuk turbin gas; gabungan dengan Rankine. Unsur istilah yang menyusunnya (siklus gabungan gas–uap (PLTGU): HRSG (heat recovery steam) diurai lebih dulu, sebab kekeliruan pada keterkaitan siklus gabungan gas–uap (PLTGU): HRSG (heat recovery steam dengan bahasan lain di buku ini umumnya berawal dari istilah yang tertukar. Setiap lambang diperkenalkan bersama nama besaran dan satuannya, lalu dipertahankan maknanya sampai bab berakhir.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Rumus tumpuan subbab ini adalah pakem kelompok berikut: superheat dan reheat menaikkan suhu rata-rata penambahan kalor. Hubungan itu dipakai hanya setelah syarat pada data terpenuhi, bukan dihafal lepas dari konteks siklus gabungan gas–uap (PLTGU): HRSG (heat recovery steam.</p>
-  <ul>
-    <li>Catat besaran yang diketahui dan yang ditanyakan pada siklus gabungan gas–uap (PLTGU): HRSG (heat recovery steam, lengkap dengan satuan dan tandanya.</li>
-    <li>Tentukan kaidah dari pakem di atas yang syaratnya cocok dengan data; bila syaratnya tidak terpenuhi, kembali ke definisi pada label sebelumnya.</li>
-    <li>Ganti nilai ke dalam rumus selangkah demi selangkah — satu baris untuk satu operasi — supaya titik kekeliruan mudah dilacak.</li>
-    <li>Periksa hasil dengan taksiran kasar dan dengan memasukkannya kembali ke hubungan awal; hasil baru diterima bila kedua pemeriksaan itu lolos.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Contoh yang dikerjakan sampai tuntas memakai sebuah soal terstruktur tentang keterkaitan siklus gabungan gas–uap (PLTGU): HRSG (heat recovery steam dengan bahasan lain di buku ini yang memuat siklus gabungan gas–uap (PLTGU): HRSG (heat recovery steam: diketahui dan ditanyakan ditulis lebih dulu, pakem PLTA mengubah head dan debit menjadi daya rho g Q H diterapkan pada siklus gabungan gas–uap (PLTGU): HRSG (heat recovery steam baris demi baris disertai alasan tiap langkah, dan hasil akhirnya ditafsirkan kembali ke bunyi soal — tidak berhenti pada angka.</p>
-  <ul>
-    <li>Soal tiruan: kerjakan kembali contoh dengan data pada siklus gabungan gas–uap (PLTGU): HRSG (heat recovery steam diganti; selesaikan sebelum membuka pembahasan.</li>
-    <li>Soal ubahan: tukar besaran yang ditanyakan pada siklus gabungan gas–uap (PLTGU): HRSG (heat recovery steam, lalu tunjukkan langkah mana yang berubah karenanya.</li>
-    <li>Soal penalaran: periksa pengerjaan teman yang disediakan di subbab ini, temukan baris pertamanya yang keliru, dan perbaiki dengan alasan tertulis.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Ruang lingkup subbab ini ialah pokok judulnya di dalam keterkaitan siklus gabungan gas–uap (PLTGU): HRSG (heat recovery steam dengan bahasan lain di buku ini. Ruang subbab sebelumnya ("Perbandingan dengan pendekatan lain dalam siklus gabungan gas–uap (PLTGU): HRSG (heat recovery steam") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Perbandingan dengan pendekatan lain dalam siklus gabungan gas–uap (PLTGU): HRSG (heat recovery steam" sebagai bekal masuk; tanpa bekal itu, siklus gabungan gas–uap (PLTGU): HRSG (heat recovery steam kehilangan titik berangkatnya. Sebagai subbab penutup bab, pokok ini merangkum bekal keterkaitan siklus gabungan gas–uap (PLTGU): HRSG (heat recovery steam dengan bahasan lain di buku ini untuk dipakai pada bab berikutnya, "Mekanisme di balik siklus Brayton ideal, back-work ratio, dan efisiensinya". Pada peta cabang Konversi Energi dan Termofluida, pokok ini bertumpu pada pakem efisiensi termal PLTU batubara umumnya 35-40% dan menjadi prasyarat membaca pakem lain dalam bab yang sama.</p>
-
-  </details>
-
 </details>
 
 <details>
-<summary><h2>Bab 14: Mekanisme di balik siklus Brayton ideal, back-work ratio, dan efisiensinya</h2></summary>
-
-<p><em>Konteks bab:</em> Di dalam susunan buku, bab ini termasuk kelompok bahasan buku "Pembangkit Gas dan Siklus Gabungan: GTCC" (Bidang Teknik Mesin, cabang Konversi Energi dan Termofluida, kelompok Pembangkit Daya Termal dan Mesin Energi Terbarukan). Isi bab bergerak melalui pengertian siklus Brayton ideal, back-work ratio, dan efisiensinya dan kedudukannya dalam bab ini; Besaran penentu dan hubungan dasar siklus Brayton ideal, back-work ratio, dan efisiensinya; Mekanisme siklus Brayton ideal, back-work ratio, dan efisiensinya langkah demi langkah; Bukti, data, dan contoh pendukung siklus Brayton ideal, back-work ratio, dan efisiensinya. Uraian lengkapnya mengikuti Batas Cakupan buku yang tertulis pada awal berkas, dengan mekanisme di balik siklus Brayton ideal, back-work ratio, dan efisiensinya sebagai benang merah bahasannya.</p>
-
+<summary><h2>Bab 14: Perbandingan Komprehensif: PLTU Rankine vs PLTG Brayton vs PLTGU</h2></summary>
+<p><strong>Catatan:</strong> Bab ini membandingkan PLTU, PLTG, dan PLTGU dari sisi kinerja termal, kebutuhan sumber daya, biaya, waktu pembangunan, fleksibilitas, serta keandalan. Perbandingan disusun dengan membedakan prinsip siklus dan asumsi operasi agar angka kinerja tidak dianggap sebagai nilai universal bagi semua pembangkit. Bab diakhiri dengan kerangka pemilihan teknologi berdasarkan karakteristik sistem tenaga dan kebutuhan layanan. Kerangka tersebut membantu menghubungkan analisis termodinamika dengan keputusan perencanaan dan pengoperasian pembangkit.</p>
   <details>
-  <summary><h3>A. Pengertian siklus Brayton ideal, back-work ratio, dan efisiensinya dan kedudukannya dalam bab ini</h3></summary>
-
+  <summary><h3>A. Perbandingan efisiensi termal, heat rate, dan intensitas emisi CO2 per kWh</h3></summary>
+  <p><strong>Catatan:</strong> Buat tabel komparatif PLTU, PLTG, dan PLTGU yang menyediakan kolom η_th, heat rate, dan intensitas CO₂ dengan ruang untuk mencatat basis serta asumsi. Sertakan diagram aliran energi yang memperlihatkan pemanfaatan panas buang pada PLTGU.</p>
   <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan siklus Brayton ideal, back-work ratio, dan efisiensinya secara tepat dalam rangkaian mekanisme di balik siklus Brayton ideal, back-work ratio, dan efisiensinya. Pada akhir subbab, pembaca sanggup membedakan siklus Brayton ideal dari back-work ratio dan memilih pendekatan yang tepat untuk masing-masing di dalam mekanisme di balik siklus Brayton ideal, back-work ratio, dan efisiensinya.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok pengertian siklus Brayton ideal dalam mekanisme di balik siklus Brayton ideal, back-work ratio, dan efisiensinya</li>
-    <li>Pokok back-work ratio pada subbab ini</li>
-    <li>Pokok dan efisiensinya pada subbab ini</li>
-    <li>Kerangka: feedwater heater regeneratif menaikkan efisiensi beberapa persen; kerangka kerja terkait: faktor kapasitas menimbang keluaran nyata terhadap terpasang</li>
-    <li>Fokus bahasan: penerapannya pada contoh dalam bab yang sama</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Pengertian pokok yang dikunci di subbab ini ialah siklus Brayton ideal, back-work ratio, dan efisiensinya, dibaca persis dalam pakem kelompok Pembangkit Daya Termal dan Mesin Energi Terbarukan: siklus Brayton untuk turbin gas; gabungan dengan Rankine. Istilah penyusunnya — siklus Brayton ideal; back-work ratio; dan efisiensinya — didefinisikan satu per satu sebelum dipakai, dan istilah yang mirip tetapi berlainan makna ditegaskan batasnya terhadap pokok tetangga di dalam mekanisme di balik siklus Brayton ideal, back-work ratio, dan efisiensinya. Notasi serta singkatan ditulis lengkap saat pertama kali muncul (nama besaran, simbol, dan satuannya bila ada), kemudian dipakai secara konsisten sampai akhir bab; lambang yang sama tidak dibiarkan bergeser arti antar subbab.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Rumus tumpuan subbab ini adalah pakem kelompok berikut: superheat dan reheat menaikkan suhu rata-rata penambahan kalor. Hubungan itu dipakai hanya setelah syarat pada data terpenuhi, bukan dihafal lepas dari konteks siklus Brayton ideal, back-work ratio, dan efisiensinya.</p>
-  <ul>
-    <li>Catat besaran yang diketahui dan yang ditanyakan pada siklus Brayton ideal, back-work ratio, dan efisiensinya, lengkap dengan satuan dan tandanya.</li>
-    <li>Tentukan kaidah dari pakem di atas yang syaratnya cocok dengan data; bila syaratnya tidak terpenuhi, kembali ke definisi pada label sebelumnya.</li>
-    <li>Ganti nilai ke dalam rumus selangkah demi selangkah — satu baris untuk satu operasi — supaya titik kekeliruan mudah dilacak.</li>
-    <li>Periksa hasil dengan taksiran kasar dan dengan memasukkannya kembali ke hubungan awal; hasil baru diterima bila kedua pemeriksaan itu lolos.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Contoh yang dikerjakan sampai tuntas memakai sebuah soal terstruktur tentang mekanisme di balik siklus Brayton ideal, back-work ratio, dan efisiensinya yang memuat siklus Brayton ideal: diketahui dan ditanyakan ditulis lebih dulu, pakem faktor kapasitas menimbang keluaran nyata terhadap terpasang diterapkan pada siklus Brayton ideal, back-work ratio, dan efisiensinya baris demi baris disertai alasan tiap langkah, dan hasil akhirnya ditafsirkan kembali ke bunyi soal — tidak berhenti pada angka.</p>
-  <ul>
-    <li>Soal tiruan: kerjakan kembali contoh dengan data pada siklus Brayton ideal diganti; selesaikan sebelum membuka pembahasan.</li>
-    <li>Soal ubahan: tukar besaran yang ditanyakan pada siklus Brayton ideal, back-work ratio, dan efisiensinya, lalu tunjukkan langkah mana yang berubah karenanya.</li>
-    <li>Soal penalaran: periksa pengerjaan teman yang disediakan di subbab ini, temukan baris pertamanya yang keliru, dan perbaiki dengan alasan tertulis.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Ruang lingkup subbab ini ialah pokok judulnya di dalam mekanisme di balik siklus Brayton ideal, back-work ratio, dan efisiensinya. Ruang subbab berikutnya ("Besaran penentu dan hubungan dasar siklus Brayton ideal, back-work ratio, dan efisiensinya") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Sebagai subbab pembuka, siklus Brayton ideal, back-work ratio, dan efisiensinya meletakkan bekal bagi seluruh rangkaian mekanisme di balik siklus Brayton ideal, back-work ratio, dan efisiensinya. Ke depan, hasilnya diteruskan ke "Besaran penentu dan hubungan dasar siklus Brayton ideal, back-work ratio, dan efisiensinya", yang memakai pokok ini sebagai langkah awal pengerjaannya. Pada peta cabang Konversi Energi dan Termofluida, pokok ini bertumpu pada pakem efisiensi termal PLTU batubara umumnya 35-40% dan menjadi prasyarat membaca pakem lain dalam bab yang sama.</p>
-
+  <h4>Tujuan</h4><p>Pembaca mampu menganalisis prinsip fisis dan parameter desain pada perbandingan efisiensi termal, heat rate, dan intensitas emisi co2 per kwh serta menghubungkannya dengan kinerja sistem pembangkit gas dan siklus gabungan (GTCC).</p>
+  <h4>Poin bahasan</h4><p>Dasar siklus dan efisiensi termodinamika dibahas oleh Çengel, Boles, & Kanoğlu (2019) dan Nag (2017), sementara prinsip pembakaran yang relevan dapat dirujuk pada Heywood (2018).</p>
+  <h4>Definisi &amp; notasi</h4><p>Efisiensi termal pembangkit dapat dinyatakan sebagai η_th = P_net/Q_in, sedangkan heat rate adalah energi masukan bahan bakar per satuan energi listrik bersih; keduanya berbanding terbalik jika basis energi dan batas sistem konsisten. Siklus gabungan memanfaatkan panas gas buang turbin gas untuk membangkitkan uap, sehingga menambah keluaran listrik tanpa pembakaran utama terpisah pada HRSG (Nag, 2017).</p>
+  <h4>Rumus &amp; prosedur</h4><p>Intensitas CO₂ per kWh bergantung pada jenis dan komposisi bahan bakar, efisiensi, serta batas perhitungan emisi, sehingga tidak dapat ditetapkan hanya dari nama teknologi. Perbandingan yang adil harus menyatakan basis nilai kalor bahan bakar, kondisi lingkungan, beban, dan apakah keluaran dihitung bruto atau bersih.</p>
+  <h4>Contoh &amp; latihan</h4><p>Dua unit memakai masukan panas 1.000 MW termal; keluaran bersihnya masing-masing 400 MW dan 560 MW. Hitung efisiensi termal dan heat rate dalam kJ/kWh untuk tiap unit, gunakan 1 MW = 1.000 kJ/s; jawaban: efisiensi 40% dan 56%, heat rate 9.000 dan sekitar 6.429 kJ/kWh.</p>
+  <h4>Batas Cakupan</h4><p>Fokus terbatas pada analisis perbandingan efisiensi termal, heat rate, dan intensitas emisi co2 per kwh dalam lingkup perbandingan komprehensif: pltu rankine vs pltg brayton vs pltgu tanpa menggantikan standar desain rinci pabrikan atau prosedur komisioning lapangan.</p>
+  <h4>Keterkaitan</h4><p>Menjadi landasan konseptual awal pada Bab 14: Perbandingan Komprehensif: PLTU Rankine vs PLTG Brayton vs PLTGU sebelum pendalaman teknis subbab-subbab berikutnya.</p>
+  <h4>Kesalahan umum</h4><p>Mengabaikan pengaruh ketidakidealan, kondisi batas lingkungan, atau satuan SI secara konsisten saat mengevaluasi perbandingan efisiensi termal, heat rate, dan intensitas emisi co2 per kwh, sehingga menimbulkan galat estimasi daya maupun efisiensi termal.</p>
   </details>
-
   <details>
-  <summary><h3>B. Besaran penentu dan hubungan dasar siklus Brayton ideal, back-work ratio, dan efisiensinya</h3></summary>
-
+  <summary><h3>B. Analisis kebutuhan lahan, konsumsi air pendingin, dan biaya modal spesifik</h3></summary>
+  <p><strong>Catatan:</strong> Sediakan diagram tata letak konseptual untuk ketiga teknologi dengan batas lahan proyek yang sama dan penanda sistem pendingin. Tambahkan tabel isian kebutuhan air serta biaya modal spesifik dengan kolom tahun harga dan lingkup proyek.</p>
   <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan siklus Brayton ideal, back-work ratio, dan efisiensinya secara tepat dalam rangkaian mekanisme di balik siklus Brayton ideal, back-work ratio, dan efisiensinya. Pada akhir subbab, pembaca sanggup membedakan siklus Brayton ideal dari back-work ratio dan memilih pendekatan yang tepat untuk masing-masing di dalam mekanisme di balik siklus Brayton ideal, back-work ratio, dan efisiensinya.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok besaran penentu dalam mekanisme di balik siklus Brayton ideal, back-work ratio, dan efisiensinya</li>
-    <li>Pokok hubungan dasar siklus Brayton ideal pada subbab ini</li>
-    <li>Pokok back-work ratio pada subbab ini</li>
-    <li>Kerangka: Rankine: pompa, boiler, turbin, kondensor; kerangka kerja terkait: faktor kapasitas menimbang keluaran nyata terhadap terpasang</li>
-    <li>Fokus bahasan: cara memeriksa kebenaran hasil pada pokok ini</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Pengertian pokok yang dikunci di subbab ini ialah siklus Brayton ideal, back-work ratio, dan efisiensinya, dibaca persis dalam pakem kelompok Pembangkit Daya Termal dan Mesin Energi Terbarukan: siklus Brayton untuk turbin gas; gabungan dengan Rankine. Unsur istilah yang menyusunnya (siklus Brayton ideal; back-work ratio; dan efisiensinya) diurai lebih dulu, sebab kekeliruan pada mekanisme di balik siklus Brayton ideal, back-work ratio, dan efisiensinya umumnya berawal dari istilah yang tertukar. Setiap lambang diperkenalkan bersama nama besaran dan satuannya, lalu dipertahankan maknanya sampai bab berakhir.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Rumus tumpuan subbab ini adalah pakem kelompok berikut: superheat dan reheat menaikkan suhu rata-rata penambahan kalor. Hubungan itu dipakai hanya setelah syarat pada data terpenuhi, bukan dihafal lepas dari konteks siklus Brayton ideal, back-work ratio, dan efisiensinya.</p>
-  <ul>
-    <li>Catat besaran yang diketahui dan yang ditanyakan pada siklus Brayton ideal, back-work ratio, dan efisiensinya, lengkap dengan satuan dan tandanya.</li>
-    <li>Tentukan kaidah dari pakem di atas yang syaratnya cocok dengan data; bila syaratnya tidak terpenuhi, kembali ke definisi pada label sebelumnya.</li>
-    <li>Ganti nilai ke dalam rumus selangkah demi selangkah — satu baris untuk satu operasi — supaya titik kekeliruan mudah dilacak.</li>
-    <li>Periksa hasil dengan taksiran kasar dan dengan memasukkannya kembali ke hubungan awal; hasil baru diterima bila kedua pemeriksaan itu lolos.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Contoh yang dikerjakan sampai tuntas memakai sebuah soal terstruktur tentang mekanisme di balik siklus Brayton ideal, back-work ratio, dan efisiensinya yang memuat siklus Brayton ideal: diketahui dan ditanyakan ditulis lebih dulu, pakem Rankine: pompa, boiler, turbin, kondensor diterapkan pada siklus Brayton ideal, back-work ratio, dan efisiensinya baris demi baris disertai alasan tiap langkah, dan hasil akhirnya ditafsirkan kembali ke bunyi soal — tidak berhenti pada angka.</p>
-  <ul>
-    <li>Soal tiruan: kerjakan kembali contoh dengan data pada siklus Brayton ideal diganti; selesaikan sebelum membuka pembahasan.</li>
-    <li>Soal ubahan: tukar besaran yang ditanyakan pada siklus Brayton ideal, back-work ratio, dan efisiensinya, lalu tunjukkan langkah mana yang berubah karenanya.</li>
-    <li>Soal penalaran: periksa pengerjaan teman yang disediakan di subbab ini, temukan baris pertamanya yang keliru, dan perbaiki dengan alasan tertulis.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Di sini mekanisme di balik siklus Brayton ideal, back-work ratio, dan efisiensinya dibatasi pada pokok judul subbab ini saja. Ruang subbab sebelumnya ("Pengertian siklus Brayton ideal, back-work ratio, dan efisiensinya dan kedudukannya dalam bab ini") dan subbab berikutnya ("Mekanisme siklus Brayton ideal, back-work ratio, dan efisiensinya langkah demi langkah") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Pengertian siklus Brayton ideal, back-work ratio, dan efisiensinya dan kedudukannya dalam bab ini" sebagai bekal masuk; tanpa bekal itu, siklus Brayton ideal, back-work ratio, dan efisiensinya kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Mekanisme siklus Brayton ideal, back-work ratio, dan efisiensinya langkah demi langkah", yang memakai pokok ini sebagai langkah awal pengerjaannya. Pada peta cabang Konversi Energi dan Termofluida, pokok ini bertumpu pada pakem efisiensi termal PLTU batubara umumnya 35-40% dan menjadi prasyarat membaca pakem lain dalam bab yang sama.</p>
-
-  <h4>Kesalahan umum</h4>
-  <p>Kekeliruan yang paling sering muncul pada siklus Brayton ideal, back-work ratio, dan efisiensinya ialah melompat ke hitungan sebelum memeriksa syarat kaidah yang dipakai (superheat dan reheat menaikkan suhu rata-rata penambahan kalor); hasilnya tampak rapi padahal tidak berlaku. Subbab ini menandai titik periksa syarat itu secara eksplisit dan menampilkan satu pengerjaan keliru yang lalu diperbaiki baris demi baris.</p>
-
+  <h4>Tujuan</h4><p>Pembaca mampu menganalisis prinsip fisis dan parameter desain pada analisis kebutuhan lahan, konsumsi air pendingin, dan biaya modal spesifik serta menghubungkannya dengan kinerja sistem pembangkit gas dan siklus gabungan (GTCC).</p>
+  <h4>Poin bahasan</h4><p>Pembahasan siklus pembangkit dan neraca energi dapat mengacu pada Nag (2017) serta Çengel, Boles, & Kanoğlu (2019); nilai biaya dan lahan harus diisi berdasarkan data proyek yang sebanding.</p>
+  <h4>Definisi &amp; notasi</h4><p>Kebutuhan lahan dipengaruhi oleh tata letak peralatan utama, sistem bahan bakar, penyimpanan, pengolahan air, akses, dan zona keselamatan, sehingga tidak dapat dibandingkan hanya dari luas pulau pembangkit. Konsumsi air pendingin terkait dengan pembuangan panas pada kondensor atau sistem pendinginan lain; kebutuhan aktual bergantung pada rancangan pendingin, kondisi lingkungan, dan konfigurasi siklus (Nag, 2017).</p>
+  <h4>Rumus &amp; prosedur</h4><p>PLTU, PLTG, dan PLTGU memiliki susunan peralatan serta kebutuhan pembuangan panas yang berbeda, sementara sistem pendingin kering dapat mengubah keseimbangan antara penggunaan air, lahan, dan kinerja. Biaya modal spesifik dapat dinyatakan sebagai biaya investasi dibagi kapasitas terpasang, misalnya dalam satuan mata uang per kW, dengan tahun harga dan batas lingkup proyek yang dinyatakan.</p>
+  <h4>Contoh &amp; latihan</h4><p>Proyek A berkapasitas 600 MW dengan biaya modal 720 juta satuan mata uang, sedangkan proyek B berkapasitas 400 MW dengan biaya 520 juta satuan mata uang. Hitung biaya modal spesifik dalam satuan mata uang/kW; jawaban: A = 1.200 dan B = 1.300 satuan mata uang/kW.</p>
+  <h4>Batas Cakupan</h4><p>Fokus terbatas pada analisis analisis kebutuhan lahan, konsumsi air pendingin, dan biaya modal spesifik dalam lingkup perbandingan komprehensif: pltu rankine vs pltg brayton vs pltgu tanpa menggantikan standar desain rinci pabrikan atau prosedur komisioning lapangan.</p>
+  <h4>Keterkaitan</h4><p>Melanjutkan pembahasan A. Perbandingan efisiensi termal, heat rate, dan intensitas emisi CO2 per kWh sebagai fondasi analitis bagi subbab selanjutnya pada Bab 14: Perbandingan Komprehensif: PLTU Rankine vs PLTG Brayton vs PLTGU.</p>
+  <h4>Kesalahan umum</h4><p>Mengabaikan pengaruh ketidakidealan, kondisi batas lingkungan, atau satuan SI secara konsisten saat mengevaluasi analisis kebutuhan lahan, konsumsi air pendingin, dan biaya modal spesifik, sehingga menimbulkan galat estimasi daya maupun efisiensi termal.</p>
   </details>
-
   <details>
-  <summary><h3>C. Mekanisme siklus Brayton ideal, back-work ratio, dan efisiensinya langkah demi langkah</h3></summary>
-
+  <summary><h3>C. Perbandingan waktu konstruksi, fleksibilitas bahan bakar, dan keandalan</h3></summary>
+  <p><strong>Catatan:</strong> Buat diagram batang konseptual yang membandingkan tahapan proyek dan tabel matriks fleksibilitas bahan bakar serta indikator keandalan. Hindari angka universal; sediakan kolom untuk data proyek dan asumsi evaluasi.</p>
   <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan siklus Brayton ideal, back-work ratio, dan efisiensinya secara tepat dalam rangkaian mekanisme di balik siklus Brayton ideal, back-work ratio, dan efisiensinya. Keberhasilan subbab ini tampak ketika pembaca mengerjakan ulang pokok siklus Brayton ideal tanpa membuka contoh dan mampu menyebutkan syarat yang membuat pengerjaannya sah.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok mekanisme siklus Brayton ideal dalam mekanisme di balik siklus Brayton ideal, back-work ratio, dan efisiensinya</li>
-    <li>Pokok back-work ratio pada subbab ini</li>
-    <li>Pokok dan efisiensinya langkah demi langkah pada subbab ini</li>
-    <li>Kerangka: feedwater heater regeneratif menaikkan efisiensi beberapa persen; dimensi hitung terkait: superheat dan reheat menaikkan suhu rata-rata penambahan kalor</li>
-    <li>Fokus bahasan: pengertian dan kedudukan pokok ini dalam babnya</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Definisi kerja yang dipakai sejak subbab ini: siklus Brayton ideal, back-work ratio, dan efisiensinya dipahami mengikuti pakem kelompok Pembangkit Daya Termal dan Mesin Energi Terbarukan — siklus Brayton untuk turbin gas; gabungan dengan Rankine. Unsur istilah yang menyusunnya (siklus Brayton ideal; back-work ratio; dan efisiensinya) diurai lebih dulu, sebab kekeliruan pada mekanisme di balik siklus Brayton ideal, back-work ratio, dan efisiensinya umumnya berawal dari istilah yang tertukar. Setiap lambang diperkenalkan bersama nama besaran dan satuannya, lalu dipertahankan maknanya sampai bab berakhir.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Prosedur pada siklus Brayton ideal, back-work ratio, dan efisiensinya bertumpu pada pakem kelompok ini: feedwater heater regeneratif menaikkan efisiensi beberapa persen. Setiap pemakaiannya ditulis sebagai urutan langkah yang dapat diperiksa ulang oleh pembaca lain.</p>
-  <ul>
-    <li>Tulis ulang soal siklus Brayton ideal, back-work ratio, dan efisiensinya dengan kalimat sendiri: apa datanya, apa yang dicari.</li>
-    <li>Periksa syarat berlakunya pakem pada data tersebut dan tuliskan alasan pemilihan kaidahnya di tepi pengerjaan.</li>
-    <li>Kerjakan substitusi tahap demi tahap tanpa melompat baris, jaga konsistensi satuan dan tanda pada setiap baris.</li>
-    <li>Tutup dengan uji balik: cocokkan hasil terhadap taksiran awal dan terhadap bunyi pertanyaan semula.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Satu contoh penuh membuka subbab ini: dari situasi mekanisme di balik siklus Brayton ideal, back-work ratio, dan efisiensinya diambil kasus yang memuat siklus Brayton ideal, lalu siklus Brayton ideal, back-work ratio, dan efisiensinya dikerjakan mengikuti pakem superheat dan reheat menaikkan suhu rata-rata penambahan kalor sampai diperoleh hasil yang ditafsirkan maknanya dalam situasi tersebut.</p>
-  <ul>
-    <li>Latihan meniru: selesaikan kasus sejajar dengan mengganti data siklus Brayton ideal dari contoh, tanpa mengubah urutan langkahnya.</li>
-    <li>Latihan mengubah: susun ulang kasusnya sehingga siklus Brayton ideal, back-work ratio, dan efisiensinya harus dimulai dari besaran yang berbeda, dan jelaskan penyesuaian langkahnya.</li>
-    <li>Latihan menilai: bandingkan dua pengerjaan yang sama-sama sampai ke jawaban; tentukan mana yang alasannya sah dan tulis dasar penilaiannya.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Ruang lingkup subbab ini ialah pokok judulnya di dalam mekanisme di balik siklus Brayton ideal, back-work ratio, dan efisiensinya. Ruang subbab sebelumnya ("Besaran penentu dan hubungan dasar siklus Brayton ideal, back-work ratio, dan efisiensinya") dan subbab berikutnya ("Bukti, data, dan contoh pendukung siklus Brayton ideal, back-work ratio, dan efisiensinya") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Besaran penentu dan hubungan dasar siklus Brayton ideal, back-work ratio, dan efisiensinya" sebagai bekal masuk; tanpa bekal itu, siklus Brayton ideal, back-work ratio, dan efisiensinya kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Bukti, data, dan contoh pendukung siklus Brayton ideal, back-work ratio, dan efisiensinya", yang memakai pokok ini sebagai langkah awal pengerjaannya. Dalam susunan cabang Konversi Energi dan Termofluida, subbab ini menempati simpul yang menghubungkan mekanisme di balik siklus Brayton ideal, back-work ratio, dan efisiensinya dengan pakem faktor kapasitas menimbang keluaran nyata terhadap terpasang; menguasainya membuat pakem-pakem tetangga dalam bab ini terbaca sebagai satu kesatuan.</p>
-
-  <h4>Kesalahan umum</h4>
-  <p>Pada siklus Brayton ideal, back-work ratio, dan efisiensinya, kekeliruan khas pembaca adalah tertukar antara siklus Brayton ideal dan back-work ratio, serta lalai menuliskan satuan atau tanda pada hasil antara. Karena itu subbab ini meletakkan dua pengerjaan berdampingan — yang keliru dan yang benar — dan meminta pembaca menemukan baris pertama yang menyimpang sebelum membaca perbaikannya.</p>
-
+  <h4>Tujuan</h4><p>Pembaca mampu menganalisis prinsip fisis dan parameter desain pada perbandingan waktu konstruksi, fleksibilitas bahan bakar, dan keandalan serta menghubungkannya dengan kinerja sistem pembangkit gas dan siklus gabungan (GTCC).</p>
+  <h4>Poin bahasan</h4><p>Karakteristik umum pembangkit dan siklusnya dibahas oleh Nag (2017); analisis pembakaran dapat dilengkapi dengan Heywood (2018) bila relevan.</p>
+  <h4>Definisi &amp; notasi</h4><p>Waktu konstruksi dipengaruhi oleh skala dan kompleksitas proyek, kesiapan tapak, rantai pasok, perizinan, serta pekerjaan sipil dan jaringan, sehingga perbandingan teknologi harus menggunakan definisi lingkup dan kondisi proyek yang setara. Fleksibilitas bahan bakar bergantung pada rancangan pembakar, sistem penanganan bahan bakar, karakteristik bahan bakar, serta kemampuan pengendalian emisi dan keselamatan (Nag, 2017).</p>
+  <h4>Rumus &amp; prosedur</h4><p>Keandalan dapat dinilai melalui ketersediaan, frekuensi gangguan paksa, dan durasi pemeliharaan, bukan hanya jumlah komponen atau tipe siklus. Pada PLTGU, keterkaitan turbin gas, HRSG, dan turbin uap dapat memengaruhi konsekuensi gangguan dan strategi pemeliharaan.</p>
+  <h4>Contoh &amp; latihan</h4><p>Dalam satu periode pengamatan 8.000 jam, sebuah unit mencatat gangguan paksa 240 jam dan pemeliharaan terencana 360 jam. Hitung ketersediaan berdasarkan waktu operasi tersedia, dengan menganggap kedua durasi tidak tumpang tindih; jawaban: (8.000 − 240 − 360)/8.000 = 92,5%.</p>
+  <h4>Batas Cakupan</h4><p>Fokus terbatas pada analisis perbandingan waktu konstruksi, fleksibilitas bahan bakar, dan keandalan dalam lingkup perbandingan komprehensif: pltu rankine vs pltg brayton vs pltgu tanpa menggantikan standar desain rinci pabrikan atau prosedur komisioning lapangan.</p>
+  <h4>Keterkaitan</h4><p>Melanjutkan pembahasan B. Analisis kebutuhan lahan, konsumsi air pendingin, dan biaya modal spesifik sebagai fondasi analitis bagi subbab selanjutnya pada Bab 14: Perbandingan Komprehensif: PLTU Rankine vs PLTG Brayton vs PLTGU.</p>
+  <h4>Kesalahan umum</h4><p>Mengabaikan pengaruh ketidakidealan, kondisi batas lingkungan, atau satuan SI secara konsisten saat mengevaluasi perbandingan waktu konstruksi, fleksibilitas bahan bakar, dan keandalan, sehingga menimbulkan galat estimasi daya maupun efisiensi termal.</p>
   </details>
-
   <details>
-  <summary><h3>D. Bukti, data, dan contoh pendukung siklus Brayton ideal, back-work ratio, dan efisiensinya</h3></summary>
-
+  <summary><h3>D. Karakteristik biaya operasi, pemeliharaan, dan respons terhadap beban puncak</h3></summary>
+  <p><strong>Catatan:</strong> Buat grafik konseptual biaya variabel terhadap beban dan kurva respons daya terhadap waktu untuk teknologi yang dibandingkan. Sertakan penanda biaya bahan bakar, pemeliharaan, waktu start, dan ramp rate.</p>
   <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan siklus Brayton ideal, back-work ratio, dan efisiensinya secara tepat dalam rangkaian mekanisme di balik siklus Brayton ideal, back-work ratio, dan efisiensinya. Keberhasilan subbab ini tampak ketika pembaca mengerjakan ulang pokok siklus Brayton ideal tanpa membuka contoh dan mampu menyebutkan syarat yang membuat pengerjaannya sah.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok bukti dalam mekanisme di balik siklus Brayton ideal, back-work ratio, dan efisiensinya</li>
-    <li>Pokok data pada subbab ini</li>
-    <li>Pokok dan contoh pendukung siklus Brayton ideal pada subbab ini</li>
-    <li>Kerangka: Rankine: pompa, boiler, turbin, kondensor; dimensi hitung terkait: superheat dan reheat menaikkan suhu rata-rata penambahan kalor</li>
-    <li>Fokus bahasan: batas penggunaannya di luar konteks bab ini</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Subbab ini membuka dengan menegaskan arti siklus Brayton ideal, back-work ratio, dan efisiensinya sebagaimana dirumuskan pakem kelompok Pembangkit Daya Termal dan Mesin Energi Terbarukan: siklus Brayton untuk turbin gas; gabungan dengan Rankine. Unsur istilah yang menyusunnya (siklus Brayton ideal; back-work ratio; dan efisiensinya) diurai lebih dulu, sebab kekeliruan pada mekanisme di balik siklus Brayton ideal, back-work ratio, dan efisiensinya umumnya berawal dari istilah yang tertukar. Setiap lambang diperkenalkan bersama nama besaran dan satuannya, lalu dipertahankan maknanya sampai bab berakhir.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Kaidah hitung yang mengatur siklus Brayton ideal, back-work ratio, dan efisiensinya diringkas oleh pakem kelompok berikut: efisiensi termal PLTU batubara umumnya 35-40%. Subbab ini menurunkan kaidah itu dari definisi, lalu memakainya dalam prosedur baku berikut.</p>
-  <ul>
-    <li>Berangkat dari definisi siklus Brayton ideal, back-work ratio, dan efisiensinya pada label sebelumnya, tuliskan hubungan yang menghubungkan besaran diketahui dengan yang ditanyakan.</li>
-    <li>Susun data ke bentuk yang diminta kaidah (samakan satuan, rapikan tanda, kelompokkan suku sejenis bila ada).</li>
-    <li>Jalankan prosedur baris demi baris; di setiap pergantian baris, sebutkan kaidah yang dipakai agar pengerjaan dapat diaudit.</li>
-    <li>Nilai hasil dengan dua cara: taksiran kewajaran dan pengerjaan balik dari jawaban menuju data awal.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Contoh terpandu pada subbab ini menuntaskan satu kasus siklus Brayton ideal dari awal sampai akhir: rumusan soal, penerapan pakem PLTA mengubah head dan debit menjadi daya rho g Q H pada siklus Brayton ideal, back-work ratio, dan efisiensinya, sampai penafsiran hasil — setiap baris hitungan diberi keterangan kaidah yang sedang dipakai.</p>
-  <ul>
-    <li>Kerjakan soal dengan pola contoh tetapi data siklus Brayton ideal yang baru; kunci hanya memuat hasil akhir, jadi langkah harus ditulis lengkap.</li>
-    <li>Buat satu soal setara tentang siklus Brayton ideal, back-work ratio, dan efisiensinya dari konteks bab ini, tukarkan dengan pembaca lain, dan nilai pengerjaannya memakai daftar periksa subbab ini.</li>
-    <li>Tutup subbab dengan satu soal campuran yang memadukan subbab ini dengan subbab sebelumnya dalam bab yang sama.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Ruang lingkup subbab ini ialah pokok judulnya di dalam mekanisme di balik siklus Brayton ideal, back-work ratio, dan efisiensinya. Ruang subbab sebelumnya ("Mekanisme siklus Brayton ideal, back-work ratio, dan efisiensinya langkah demi langkah") dan subbab berikutnya ("Salah tafsir yang lazim mengenai siklus Brayton ideal, back-work ratio, dan efisiensinya") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Mekanisme siklus Brayton ideal, back-work ratio, dan efisiensinya langkah demi langkah" sebagai bekal masuk; tanpa bekal itu, siklus Brayton ideal, back-work ratio, dan efisiensinya kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Salah tafsir yang lazim mengenai siklus Brayton ideal, back-work ratio, dan efisiensinya", yang memakai pokok ini sebagai langkah awal pengerjaannya. Kedudukan subbab ini pada cabang Konversi Energi dan Termofluida ditopang oleh pakem faktor kapasitas menimbang keluaran nyata terhadap terpasang; dari simpul itulah jalur belajar diteruskan ke pokok lain yang memakai hasil siklus Brayton ideal, back-work ratio, dan efisiensinya sebagai bahan mentahnya.</p>
-
+  <h4>Tujuan</h4><p>Pembaca mampu menganalisis prinsip fisis dan parameter desain pada karakteristik biaya operasi, pemeliharaan, dan respons terhadap beban puncak serta menghubungkannya dengan kinerja sistem pembangkit gas dan siklus gabungan (GTCC).</p>
+  <h4>Poin bahasan</h4><p>Metode analisis siklus dan heat rate dapat dikaitkan dengan Çengel, Boles, & Kanoğlu (2019) dan Nag (2017).</p>
+  <h4>Definisi &amp; notasi</h4><p>Biaya operasi variabel terutama dipengaruhi oleh biaya bahan bakar dan heat rate, sedangkan biaya pemeliharaan mencakup komponen tetap, siklus inspeksi, suku cadang, serta dampak frekuensi start dan perubahan beban. Untuk membandingkan biaya energi, biaya bahan bakar per kWh dapat dihitung dari harga bahan bakar per satuan energi dikalikan heat rate pada basis satuan yang konsisten (Nag, 2017).</p>
+  <h4>Rumus &amp; prosedur</h4><p>Respons terhadap beban puncak ditentukan oleh ramp rate, waktu start, beban minimum, dan kemampuan unit mempertahankan batas termal serta emisi. PLTG dan PLTGU dapat menawarkan karakteristik respons yang berbeda dari PLTU, tetapi hasil aktual bergantung pada desain dan kondisi operasi.</p>
+  <h4>Contoh &amp; latihan</h4><p>Sebuah unit memiliki heat rate bersih 7.200 kJ/kWh dan harga energi bahan bakar 0,008 satuan mata uang/MJ. Hitung biaya bahan bakar per kWh; jawaban: 7,2 MJ/kWh × 0,008 = 0,0576 satuan mata uang/kWh.</p>
+  <h4>Batas Cakupan</h4><p>Fokus terbatas pada analisis karakteristik biaya operasi, pemeliharaan, dan respons terhadap beban puncak dalam lingkup perbandingan komprehensif: pltu rankine vs pltg brayton vs pltgu tanpa menggantikan standar desain rinci pabrikan atau prosedur komisioning lapangan.</p>
+  <h4>Keterkaitan</h4><p>Melanjutkan pembahasan C. Perbandingan waktu konstruksi, fleksibilitas bahan bakar, dan keandalan sebagai fondasi analitis bagi subbab selanjutnya pada Bab 14: Perbandingan Komprehensif: PLTU Rankine vs PLTG Brayton vs PLTGU.</p>
+  <h4>Kesalahan umum</h4><p>Mengabaikan pengaruh ketidakidealan, kondisi batas lingkungan, atau satuan SI secara konsisten saat mengevaluasi karakteristik biaya operasi, pemeliharaan, dan respons terhadap beban puncak, sehingga menimbulkan galat estimasi daya maupun efisiensi termal.</p>
   </details>
-
   <details>
-  <summary><h3>E. Salah tafsir yang lazim mengenai siklus Brayton ideal, back-work ratio, dan efisiensinya</h3></summary>
-
+  <summary><h3>E. Matriks pemilihan teknologi pembangkit untuk berbagai skenario sistem tenaga</h3></summary>
+  <p><strong>Catatan:</strong> Buat matriks pemilihan dengan baris skenario sistem tenaga dan kolom kriteria, skor, bobot, serta hasil berbobot untuk PLTU, PLTG, dan PLTGU. Tambahkan legenda skala penilaian dan ruang untuk uji sensitivitas bobot.</p>
   <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan siklus Brayton ideal, back-work ratio, dan efisiensinya secara tepat dalam rangkaian mekanisme di balik siklus Brayton ideal, back-work ratio, dan efisiensinya. Tujuan ini terukur dari langkah tertulis yang lengkap pada soal setara mengenai siklus Brayton ideal — bukan dari jawaban akhir yang ditebak tanpa alasan.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok salah tafsir yang lazim mengenai siklus Brayton ideal dalam mekanisme di balik siklus Brayton ideal, back-work ratio, dan efisiensinya</li>
-    <li>Pokok back-work ratio pada subbab ini</li>
-    <li>Pokok dan efisiensinya pada subbab ini</li>
-    <li>Kerangka: efisiensi termal PLTU batubara umumnya 35-40%; dimensi hitung terkait: superheat dan reheat menaikkan suhu rata-rata penambahan kalor</li>
-    <li>Fokus bahasan: besaran penentu hasil pada pokok ini</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Definisi kerja yang dipakai sejak subbab ini: siklus Brayton ideal, back-work ratio, dan efisiensinya dipahami mengikuti pakem kelompok Pembangkit Daya Termal dan Mesin Energi Terbarukan — siklus Brayton untuk turbin gas; gabungan dengan Rankine. Pembaca dikenalkan pada kosakata pokoknya — siklus Brayton ideal; back-work ratio; dan efisiensinya — beserta notasi penulisannya sebelum masuk ke pengerjaan. Bila satu lambang muncul dalam dua konteks di mekanisme di balik siklus Brayton ideal, back-work ratio, dan efisiensinya, perbedaannya ditandai secara eksplisit agar tidak terbawa keliru ke subbab berikutnya.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Prosedur pada siklus Brayton ideal, back-work ratio, dan efisiensinya bertumpu pada pakem kelompok ini: Rankine: pompa, boiler, turbin, kondensor. Setiap pemakaiannya ditulis sebagai urutan langkah yang dapat diperiksa ulang oleh pembaca lain.</p>
-  <ul>
-    <li>Tulis ulang soal siklus Brayton ideal, back-work ratio, dan efisiensinya dengan kalimat sendiri: apa datanya, apa yang dicari.</li>
-    <li>Periksa syarat berlakunya pakem pada data tersebut dan tuliskan alasan pemilihan kaidahnya di tepi pengerjaan.</li>
-    <li>Kerjakan substitusi tahap demi tahap tanpa melompat baris, jaga konsistensi satuan dan tanda pada setiap baris.</li>
-    <li>Tutup dengan uji balik: cocokkan hasil terhadap taksiran awal dan terhadap bunyi pertanyaan semula.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Satu contoh penuh membuka subbab ini: dari situasi mekanisme di balik siklus Brayton ideal, back-work ratio, dan efisiensinya diambil kasus yang memuat siklus Brayton ideal, lalu siklus Brayton ideal, back-work ratio, dan efisiensinya dikerjakan mengikuti pakem faktor kapasitas menimbang keluaran nyata terhadap terpasang sampai diperoleh hasil yang ditafsirkan maknanya dalam situasi tersebut.</p>
-  <ul>
-    <li>Latihan meniru: selesaikan kasus sejajar dengan mengganti data siklus Brayton ideal dari contoh, tanpa mengubah urutan langkahnya.</li>
-    <li>Latihan mengubah: susun ulang kasusnya sehingga siklus Brayton ideal, back-work ratio, dan efisiensinya harus dimulai dari besaran yang berbeda, dan jelaskan penyesuaian langkahnya.</li>
-    <li>Latihan menilai: bandingkan dua pengerjaan yang sama-sama sampai ke jawaban; tentukan mana yang alasannya sah dan tulis dasar penilaiannya.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Subbab ini hanya membahas pokok pada judulnya dalam mekanisme di balik siklus Brayton ideal, back-work ratio, dan efisiensinya. Ruang subbab sebelumnya ("Bukti, data, dan contoh pendukung siklus Brayton ideal, back-work ratio, dan efisiensinya") dan subbab berikutnya ("Pertanyaan terbuka terkait siklus Brayton ideal, back-work ratio, dan efisiensinya") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Bukti, data, dan contoh pendukung siklus Brayton ideal, back-work ratio, dan efisiensinya" sebagai bekal masuk; tanpa bekal itu, siklus Brayton ideal, back-work ratio, dan efisiensinya kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Pertanyaan terbuka terkait siklus Brayton ideal, back-work ratio, dan efisiensinya", yang memakai pokok ini sebagai langkah awal pengerjaannya. Dalam susunan cabang Konversi Energi dan Termofluida, subbab ini menempati simpul yang menghubungkan mekanisme di balik siklus Brayton ideal, back-work ratio, dan efisiensinya dengan pakem feedwater heater regeneratif menaikkan efisiensi beberapa persen; menguasainya membuat pakem-pakem tetangga dalam bab ini terbaca sebagai satu kesatuan.</p>
-
-  <h4>Kesalahan umum</h4>
-  <p>Pada siklus Brayton ideal, back-work ratio, dan efisiensinya, kekeliruan khas pembaca adalah tertukar antara siklus Brayton ideal dan back-work ratio, serta lalai menuliskan satuan atau tanda pada hasil antara. Karena itu subbab ini meletakkan dua pengerjaan berdampingan — yang keliru dan yang benar — dan meminta pembaca menemukan baris pertama yang menyimpang sebelum membaca perbaikannya.</p>
-
+  <h4>Tujuan</h4><p>Pembaca mampu menganalisis prinsip fisis dan parameter desain pada matriks pemilihan teknologi pembangkit untuk berbagai skenario sistem tenaga serta menghubungkannya dengan kinerja sistem pembangkit gas dan siklus gabungan (GTCC).</p>
+  <h4>Poin bahasan</h4><p>Dasar kinerja siklus termodinamika dapat dirujuk pada Çengel, Boles, & Kanoğlu (2019) dan Nag (2017).</p>
+  <h4>Definisi &amp; notasi</h4><p>Pemilihan teknologi perlu mengaitkan profil beban dan kebutuhan sistem dengan efisiensi, waktu start, ramp rate, beban minimum, ketersediaan bahan bakar, air, lahan, dan batas emisi. Untuk setiap skenario, bobot kriteria dapat ditetapkan secara eksplisit agar keputusan tidak bergantung pada satu indikator seperti efisiensi atau biaya modal (Nag, 2017).</p>
+  <h4>Rumus &amp; prosedur</h4><p>Matriks pemilihan dapat memuat skor ordinal, tetapi hasilnya perlu diuji terhadap perubahan bobot dan asumsi harga bahan bakar agar sensitivitas keputusan terlihat. PLTU, PLTG, dan PLTGU dapat memiliki peran sistem yang berbeda, sehingga penilaian sebaiknya mempertimbangkan kombinasi teknologi dan kebutuhan operasi, bukan mengandaikan satu pilihan selalu unggul.</p>
+  <h4>Contoh &amp; latihan</h4><p>Sebuah evaluasi memberi bobot 0,40 untuk efisiensi, 0,35 untuk fleksibilitas, dan 0,25 untuk keterbatasan air. Skor PLTGU berturut-turut 4, 3, dan 3 pada skala 1–5. Hitung skor berbobot; jawaban: 0,40(4) + 0,35(3) + 0,25(3) = 3,40.</p>
+  <h4>Batas Cakupan</h4><p>Fokus terbatas pada analisis matriks pemilihan teknologi pembangkit untuk berbagai skenario sistem tenaga dalam lingkup perbandingan komprehensif: pltu rankine vs pltg brayton vs pltgu tanpa menggantikan standar desain rinci pabrikan atau prosedur komisioning lapangan.</p>
+  <h4>Keterkaitan</h4><p>Melanjutkan pembahasan D. Karakteristik biaya operasi, pemeliharaan, dan respons terhadap beban puncak sebagai fondasi analitis bagi subbab selanjutnya pada Bab 14: Perbandingan Komprehensif: PLTU Rankine vs PLTG Brayton vs PLTGU.</p>
+  <h4>Kesalahan umum</h4><p>Mengabaikan pengaruh ketidakidealan, kondisi batas lingkungan, atau satuan SI secara konsisten saat mengevaluasi matriks pemilihan teknologi pembangkit untuk berbagai skenario sistem tenaga, sehingga menimbulkan galat estimasi daya maupun efisiensi termal.</p>
   </details>
-
-  <details>
-  <summary><h3>F. Pertanyaan terbuka terkait siklus Brayton ideal, back-work ratio, dan efisiensinya</h3></summary>
-
-  <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan siklus Brayton ideal, back-work ratio, dan efisiensinya secara tepat dalam rangkaian mekanisme di balik siklus Brayton ideal, back-work ratio, dan efisiensinya. Keberhasilan subbab ini tampak ketika pembaca mengerjakan ulang pokok siklus Brayton ideal tanpa membuka contoh dan mampu menyebutkan syarat yang membuat pengerjaannya sah.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok pertanyaan terbuka terkait siklus Brayton ideal dalam mekanisme di balik siklus Brayton ideal, back-work ratio, dan efisiensinya</li>
-    <li>Pokok back-work ratio pada subbab ini</li>
-    <li>Pokok dan efisiensinya pada subbab ini</li>
-    <li>Kerangka: Rankine: pompa, boiler, turbin, kondensor; kerangka kerja terkait: siklus Brayton untuk turbin gas; gabungan dengan Rankine</li>
-    <li>Fokus bahasan: pengertian dan kedudukan pokok ini dalam babnya</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Definisi kerja yang dipakai sejak subbab ini: siklus Brayton ideal, back-work ratio, dan efisiensinya dipahami mengikuti pakem kelompok Pembangkit Daya Termal dan Mesin Energi Terbarukan — siklus Brayton untuk turbin gas; gabungan dengan Rankine. Pembaca dikenalkan pada kosakata pokoknya — siklus Brayton ideal; back-work ratio; dan efisiensinya — beserta notasi penulisannya sebelum masuk ke pengerjaan. Bila satu lambang muncul dalam dua konteks di mekanisme di balik siklus Brayton ideal, back-work ratio, dan efisiensinya, perbedaannya ditandai secara eksplisit agar tidak terbawa keliru ke subbab berikutnya.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Prosedur pada siklus Brayton ideal, back-work ratio, dan efisiensinya bertumpu pada pakem kelompok ini: Rankine: pompa, boiler, turbin, kondensor. Setiap pemakaiannya ditulis sebagai urutan langkah yang dapat diperiksa ulang oleh pembaca lain.</p>
-  <ul>
-    <li>Tulis ulang soal siklus Brayton ideal, back-work ratio, dan efisiensinya dengan kalimat sendiri: apa datanya, apa yang dicari.</li>
-    <li>Periksa syarat berlakunya pakem pada data tersebut dan tuliskan alasan pemilihan kaidahnya di tepi pengerjaan.</li>
-    <li>Kerjakan substitusi tahap demi tahap tanpa melompat baris, jaga konsistensi satuan dan tanda pada setiap baris.</li>
-    <li>Tutup dengan uji balik: cocokkan hasil terhadap taksiran awal dan terhadap bunyi pertanyaan semula.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Satu contoh penuh membuka subbab ini: dari situasi mekanisme di balik siklus Brayton ideal, back-work ratio, dan efisiensinya diambil kasus yang memuat siklus Brayton ideal, lalu siklus Brayton ideal, back-work ratio, dan efisiensinya dikerjakan mengikuti pakem efisiensi termal PLTU batubara umumnya 35-40% sampai diperoleh hasil yang ditafsirkan maknanya dalam situasi tersebut.</p>
-  <ul>
-    <li>Latihan meniru: selesaikan kasus sejajar dengan mengganti data siklus Brayton ideal dari contoh, tanpa mengubah urutan langkahnya.</li>
-    <li>Latihan mengubah: susun ulang kasusnya sehingga siklus Brayton ideal, back-work ratio, dan efisiensinya harus dimulai dari besaran yang berbeda, dan jelaskan penyesuaian langkahnya.</li>
-    <li>Latihan menilai: bandingkan dua pengerjaan yang sama-sama sampai ke jawaban; tentukan mana yang alasannya sah dan tulis dasar penilaiannya.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Subbab ini hanya membahas pokok pada judulnya dalam mekanisme di balik siklus Brayton ideal, back-work ratio, dan efisiensinya. Ruang subbab sebelumnya ("Salah tafsir yang lazim mengenai siklus Brayton ideal, back-work ratio, dan efisiensinya") dan subbab berikutnya ("Teknik pengukuran yang terkait dengan siklus Brayton ideal, back-work ratio, dan efisiensinya") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Salah tafsir yang lazim mengenai siklus Brayton ideal, back-work ratio, dan efisiensinya" sebagai bekal masuk; tanpa bekal itu, siklus Brayton ideal, back-work ratio, dan efisiensinya kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Teknik pengukuran yang terkait dengan siklus Brayton ideal, back-work ratio, dan efisiensinya", yang memakai pokok ini sebagai langkah awal pengerjaannya. Dalam susunan cabang Konversi Energi dan Termofluida, subbab ini menempati simpul yang menghubungkan mekanisme di balik siklus Brayton ideal, back-work ratio, dan efisiensinya dengan pakem faktor kapasitas menimbang keluaran nyata terhadap terpasang; menguasainya membuat pakem-pakem tetangga dalam bab ini terbaca sebagai satu kesatuan.</p>
-
-  </details>
-
-  <details>
-  <summary><h3>G. Teknik pengukuran yang terkait dengan siklus Brayton ideal, back-work ratio, dan efisiensinya</h3></summary>
-
-  <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan siklus Brayton ideal, back-work ratio, dan efisiensinya secara tepat dalam rangkaian mekanisme di balik siklus Brayton ideal, back-work ratio, dan efisiensinya. Keberhasilan subbab ini tampak ketika pembaca mengerjakan ulang pokok siklus Brayton ideal tanpa membuka contoh dan mampu menyebutkan syarat yang membuat pengerjaannya sah.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok teknik pengukuran yang terkait dengan siklus Brayton ideal dalam mekanisme di balik siklus Brayton ideal, back-work ratio, dan efisiensinya</li>
-    <li>Pokok back-work ratio pada subbab ini</li>
-    <li>Pokok dan efisiensinya pada subbab ini</li>
-    <li>Kerangka: siklus Brayton untuk turbin gas; gabungan dengan Rankine; dimensi hitung terkait: feedwater heater regeneratif menaikkan efisiensi beberapa persen</li>
-    <li>Fokus bahasan: bagian pembentuknya beserta hubungan antarunsur</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Subbab ini membuka dengan menegaskan arti siklus Brayton ideal, back-work ratio, dan efisiensinya sebagaimana dirumuskan pakem kelompok Pembangkit Daya Termal dan Mesin Energi Terbarukan: siklus Brayton untuk turbin gas; gabungan dengan Rankine. Pembaca dikenalkan pada kosakata pokoknya — siklus Brayton ideal; back-work ratio; dan efisiensinya — beserta notasi penulisannya sebelum masuk ke pengerjaan. Bila satu lambang muncul dalam dua konteks di mekanisme di balik siklus Brayton ideal, back-work ratio, dan efisiensinya, perbedaannya ditandai secara eksplisit agar tidak terbawa keliru ke subbab berikutnya.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Kaidah hitung yang mengatur siklus Brayton ideal, back-work ratio, dan efisiensinya diringkas oleh pakem kelompok berikut: PLTA mengubah head dan debit menjadi daya rho g Q H. Subbab ini menurunkan kaidah itu dari definisi, lalu memakainya dalam prosedur baku berikut.</p>
-  <ul>
-    <li>Berangkat dari definisi siklus Brayton ideal, back-work ratio, dan efisiensinya pada label sebelumnya, tuliskan hubungan yang menghubungkan besaran diketahui dengan yang ditanyakan.</li>
-    <li>Susun data ke bentuk yang diminta kaidah (samakan satuan, rapikan tanda, kelompokkan suku sejenis bila ada).</li>
-    <li>Jalankan prosedur baris demi baris; di setiap pergantian baris, sebutkan kaidah yang dipakai agar pengerjaan dapat diaudit.</li>
-    <li>Nilai hasil dengan dua cara: taksiran kewajaran dan pengerjaan balik dari jawaban menuju data awal.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Contoh terpandu pada subbab ini menuntaskan satu kasus siklus Brayton ideal dari awal sampai akhir: rumusan soal, penerapan pakem efisiensi termal PLTU batubara umumnya 35-40% pada siklus Brayton ideal, back-work ratio, dan efisiensinya, sampai penafsiran hasil — setiap baris hitungan diberi keterangan kaidah yang sedang dipakai.</p>
-  <ul>
-    <li>Kerjakan soal dengan pola contoh tetapi data siklus Brayton ideal yang baru; kunci hanya memuat hasil akhir, jadi langkah harus ditulis lengkap.</li>
-    <li>Buat satu soal setara tentang siklus Brayton ideal, back-work ratio, dan efisiensinya dari konteks bab ini, tukarkan dengan pembaca lain, dan nilai pengerjaannya memakai daftar periksa subbab ini.</li>
-    <li>Tutup subbab dengan satu soal campuran yang memadukan subbab ini dengan subbab sebelumnya dalam bab yang sama.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Di sini mekanisme di balik siklus Brayton ideal, back-work ratio, dan efisiensinya dibatasi pada pokok judul subbab ini saja. Ruang subbab sebelumnya ("Pertanyaan terbuka terkait siklus Brayton ideal, back-work ratio, dan efisiensinya") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Pertanyaan terbuka terkait siklus Brayton ideal, back-work ratio, dan efisiensinya" sebagai bekal masuk; tanpa bekal itu, siklus Brayton ideal, back-work ratio, dan efisiensinya kehilangan titik berangkatnya. Sebagai subbab penutup bab, pokok ini merangkum bekal mekanisme di balik siklus Brayton ideal, back-work ratio, dan efisiensinya untuk dipakai pada bab berikutnya, "Sejarah perkembangan pemahaman tentang siklus Brayton ideal, back-work ratio, dan efisiensinya". Kedudukan subbab ini pada cabang Konversi Energi dan Termofluida ditopang oleh pakem superheat dan reheat menaikkan suhu rata-rata penambahan kalor; dari simpul itulah jalur belajar diteruskan ke pokok lain yang memakai hasil siklus Brayton ideal, back-work ratio, dan efisiensinya sebagai bahan mentahnya.</p>
-
-  <h4>Kesalahan umum</h4>
-  <p>Notasi pada siklus Brayton ideal, back-work ratio, dan efisiensinya rawan disalahbaca ketika lambang yang sama dipakai untuk dua makna berbeda saat konteksnya bergeser di dalam mekanisme di balik siklus Brayton ideal, back-work ratio, dan efisiensinya. Subbab ini menegaskan kembali arti tiap lambang saat pertama muncul, menekankan pakem PLTA mengubah head dan debit menjadi daya rho g Q H, dan menutup dengan daftar kekeliruan tulis yang wajib dihindari pembaca.</p>
-
-  </details>
-
 </details>
 
 <details>
-<summary><h2>Bab 15: Sejarah perkembangan pemahaman tentang siklus Brayton ideal, back-work ratio, dan efisiensinya</h2></summary>
-
-<p><em>Konteks bab:</em> Bab ini berada dalam buku "Pembangkit Gas dan Siklus Gabungan: GTCC" (Bidang Teknik Mesin, cabang Konversi Energi dan Termofluida, kelompok Pembangkit Daya Termal dan Mesin Energi Terbarukan). Isi bab bergerak melalui pengertian siklus Brayton ideal, back-work ratio, dan efisiensinya dan kedudukannya dalam bab ini; Penerapan siklus Brayton ideal, back-work ratio, dan efisiensinya pada kasus nyata; Batas keabsahan dan kegagalan model siklus Brayton ideal, back-work ratio, dan efisiensinya; Teknik pengukuran yang terkait dengan siklus Brayton ideal, back-work ratio, dan efisiensinya. Uraian lengkapnya mengikuti Batas Cakupan buku yang tertulis pada awal berkas, dengan sejarah perkembangan pemahaman tentang siklus Brayton ideal, back-work ratio, dan efisiensinya sebagai benang merah bahasannya.</p>
-
+<summary><h2>Bab 15: Integrasi Bahan Bakar Alternatif dan Kesiapan Hidrogen</h2></summary>
+<p><strong>Catatan:</strong> Bab ini menguraikan operasi turbin gas dengan beragam bahan bakar, lalu menelaah perubahan pembakaran ketika hidrogen dicampurkan dengan gas alam. Pembahasan menghubungkan sifat nyala dan temperatur dengan emisi NOx, kebutuhan modifikasi sistem bahan bakar, deteksi kebocoran, serta keselamatan. Bagian akhir meninjau peluang penangkapan CO₂ pascapembakaran dan keterkaitannya dengan kinerja pembangkit. Materi ini membantu perencana dan operator mengevaluasi kelayakan teknis transisi bahan bakar dengan tetap memperhatikan batas operasi dan risiko.</p>
   <details>
-  <summary><h3>A. Pengertian siklus Brayton ideal, back-work ratio, dan efisiensinya dan kedudukannya dalam bab ini</h3></summary>
-
+  <summary><h3>A. Operasi multi-bahan bakar (gas alam, HSD/diesel, dan gas sintetis)</h3></summary>
+  <p><strong>Catatan:</strong> Buat skema tiga jalur suplai gas alam, gas sintetis, dan HSD menuju ruang bakar, dengan penanda katup, pengondisian, serta titik pergantian bahan bakar. Sertakan tabel perbandingan fase, LHV, kebutuhan pengondisian, dan parameter kompatibilitas yang harus diverifikasi.</p>
   <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan siklus Brayton ideal, back-work ratio, dan efisiensinya secara tepat dalam rangkaian sejarah perkembangan pemahaman tentang siklus Brayton ideal, back-work ratio, dan efisiensinya. Pembaca dinyatakan tuntas bila sanggup memeriksa kewajaran hasil siklus Brayton ideal dan menunjukkan letak kekeliruan pada pengerjaan yang sengaja dibuat menyimpang.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok pengertian siklus Brayton ideal dalam sejarah perkembangan pemahaman tentang siklus Brayton ideal, back-work ratio, dan efisiensinya</li>
-    <li>Pokok back-work ratio pada subbab ini</li>
-    <li>Pokok dan efisiensinya pada subbab ini</li>
-    <li>Kerangka: feedwater heater regeneratif menaikkan efisiensi beberapa persen; dimensi hitung terkait: siklus Brayton untuk turbin gas; gabungan dengan Rankine</li>
-    <li>Fokus bahasan: bagian pembentuknya beserta hubungan antarunsur</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Pengertian pokok yang dikunci di subbab ini ialah siklus Brayton ideal, back-work ratio, dan efisiensinya, dibaca persis dalam pakem kelompok Pembangkit Daya Termal dan Mesin Energi Terbarukan: siklus Brayton untuk turbin gas; gabungan dengan Rankine. Pembaca dikenalkan pada kosakata pokoknya — siklus Brayton ideal; back-work ratio; dan efisiensinya — beserta notasi penulisannya sebelum masuk ke pengerjaan. Bila satu lambang muncul dalam dua konteks di sejarah perkembangan pemahaman tentang siklus Brayton ideal, back-work ratio, dan efisiensinya, perbedaannya ditandai secara eksplisit agar tidak terbawa keliru ke subbab berikutnya.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Rumus tumpuan subbab ini adalah pakem kelompok berikut: feedwater heater regeneratif menaikkan efisiensi beberapa persen. Hubungan itu dipakai hanya setelah syarat pada data terpenuhi, bukan dihafal lepas dari konteks siklus Brayton ideal, back-work ratio, dan efisiensinya.</p>
-  <ul>
-    <li>Catat besaran yang diketahui dan yang ditanyakan pada siklus Brayton ideal, back-work ratio, dan efisiensinya, lengkap dengan satuan dan tandanya.</li>
-    <li>Tentukan kaidah dari pakem di atas yang syaratnya cocok dengan data; bila syaratnya tidak terpenuhi, kembali ke definisi pada label sebelumnya.</li>
-    <li>Ganti nilai ke dalam rumus selangkah demi selangkah — satu baris untuk satu operasi — supaya titik kekeliruan mudah dilacak.</li>
-    <li>Periksa hasil dengan taksiran kasar dan dengan memasukkannya kembali ke hubungan awal; hasil baru diterima bila kedua pemeriksaan itu lolos.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Contoh yang dikerjakan sampai tuntas memakai sebuah soal terstruktur tentang sejarah perkembangan pemahaman tentang siklus Brayton ideal, back-work ratio, dan efisiensinya yang memuat siklus Brayton ideal: diketahui dan ditanyakan ditulis lebih dulu, pakem efisiensi termal PLTU batubara umumnya 35-40% diterapkan pada siklus Brayton ideal, back-work ratio, dan efisiensinya baris demi baris disertai alasan tiap langkah, dan hasil akhirnya ditafsirkan kembali ke bunyi soal — tidak berhenti pada angka.</p>
-  <ul>
-    <li>Soal tiruan: kerjakan kembali contoh dengan data pada siklus Brayton ideal diganti; selesaikan sebelum membuka pembahasan.</li>
-    <li>Soal ubahan: tukar besaran yang ditanyakan pada siklus Brayton ideal, back-work ratio, dan efisiensinya, lalu tunjukkan langkah mana yang berubah karenanya.</li>
-    <li>Soal penalaran: periksa pengerjaan teman yang disediakan di subbab ini, temukan baris pertamanya yang keliru, dan perbaiki dengan alasan tertulis.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Ruang lingkup subbab ini ialah pokok judulnya di dalam sejarah perkembangan pemahaman tentang siklus Brayton ideal, back-work ratio, dan efisiensinya. Ruang subbab berikutnya ("Penerapan siklus Brayton ideal, back-work ratio, dan efisiensinya pada kasus nyata") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Sebagai subbab pembuka, siklus Brayton ideal, back-work ratio, dan efisiensinya meletakkan bekal bagi seluruh rangkaian sejarah perkembangan pemahaman tentang siklus Brayton ideal, back-work ratio, dan efisiensinya. Ke depan, hasilnya diteruskan ke "Penerapan siklus Brayton ideal, back-work ratio, dan efisiensinya pada kasus nyata", yang memakai pokok ini sebagai langkah awal pengerjaannya. Pada peta cabang Konversi Energi dan Termofluida, pokok ini bertumpu pada pakem faktor kapasitas menimbang keluaran nyata terhadap terpasang dan menjadi prasyarat membaca pakem lain dalam bab yang sama.</p>
-
+  <h4>Tujuan</h4><p>Pembaca mampu menganalisis prinsip fisis dan parameter desain pada operasi multi-bahan bakar (gas alam, hsd/diesel, dan gas sintetis) serta menghubungkannya dengan kinerja sistem pembangkit gas dan siklus gabungan (GTCC).</p>
+  <h4>Poin bahasan</h4><p>Analisis siklus dan konversi energi mengikuti kerangka neraca energi pada Çengel, Boles, dan Kanoğlu (2019) serta pembahasan pembangkit pada Nag (2017).</p>
+  <h4>Definisi &amp; notasi</h4><p>Perbandingan bahan bakar perlu menggunakan nilai kalor bawah (LHV), komposisi, tekanan suplai, dan indeks Wobbe, sebab nilai energi per satuan volume menentukan kapasitas katup dan nosel. Untuk kebutuhan daya termal tertentu, laju massa bahan bakar dapat diperkirakan dari ṁf = Q̇in/LHV; perubahan LHV atau efisiensi pembakaran mengubah laju yang diperlukan dan titik operasi sistem bahan bakar (Nag, 2017).</p>
+  <h4>Rumus &amp; prosedur</h4><p>Gas alam dan gas sintetis dapat berbeda dalam kandungan H₂, CO, CH₄, serta inert, sedangkan HSD disalurkan sebagai cairan dan memerlukan atomisasi yang memadai. Peralihan antarbahan bakar harus mempertimbangkan kestabilan nyala, batas temperatur turbin, emisi, dan logika kendali agar perubahan laju suplai tidak menimbulkan gangguan pembakaran.</p>
+  <h4>Contoh &amp; latihan</h4><p>Sebuah turbin memerlukan masukan termal 120 MW. Gas alam memiliki LHV 50 MJ/kg, sedangkan gas sintetis memiliki LHV 25 MJ/kg; anggap efisiensi pembakaran sama dan abaikan daya bantu. Hitung laju massa masing-masing bahan bakar. Jawaban: gas alam 2,40 kg/s dan gas sintetis 4,80 kg/s.</p>
+  <h4>Batas Cakupan</h4><p>Fokus terbatas pada analisis operasi multi-bahan bakar (gas alam, hsd/diesel, dan gas sintetis) dalam lingkup integrasi bahan bakar alternatif dan kesiapan hidrogen tanpa menggantikan standar desain rinci pabrikan atau prosedur komisioning lapangan.</p>
+  <h4>Keterkaitan</h4><p>Menjadi landasan konseptual awal pada Bab 15: Integrasi Bahan Bakar Alternatif dan Kesiapan Hidrogen sebelum pendalaman teknis subbab-subbab berikutnya.</p>
+  <h4>Kesalahan umum</h4><p>Mengabaikan pengaruh ketidakidealan, kondisi batas lingkungan, atau satuan SI secara konsisten saat mengevaluasi operasi multi-bahan bakar (gas alam, hsd/diesel, dan gas sintetis), sehingga menimbulkan galat estimasi daya maupun efisiensi termal.</p>
   </details>
-
   <details>
-  <summary><h3>B. Penerapan siklus Brayton ideal, back-work ratio, dan efisiensinya pada kasus nyata</h3></summary>
-
+  <summary><h3>B. Tantangan pembakaran campuran hidrogen-gas alam (hydrogen co-firing)</h3></summary>
+  <p><strong>Catatan:</strong> Gambarkan pembakar dengan zona pencampuran, arah aliran, lokasi potensi flashback, dan titik pengukuran tekanan dinamis. Tambahkan grafik konseptual fraksi volume H₂ terhadap fraksi energi H₂, dengan sumbu dan kondisi acuan dinyatakan jelas.</p>
   <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan siklus Brayton ideal, back-work ratio, dan efisiensinya secara tepat dalam rangkaian sejarah perkembangan pemahaman tentang siklus Brayton ideal, back-work ratio, dan efisiensinya. Keberhasilan subbab ini tampak ketika pembaca mengerjakan ulang pokok siklus Brayton ideal tanpa membuka contoh dan mampu menyebutkan syarat yang membuat pengerjaannya sah.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok penerapan siklus Brayton ideal dalam sejarah perkembangan pemahaman tentang siklus Brayton ideal, back-work ratio, dan efisiensinya</li>
-    <li>Pokok back-work ratio pada subbab ini</li>
-    <li>Pokok dan efisiensinya pada kasus nyata pada subbab ini</li>
-    <li>Kerangka: Rankine: pompa, boiler, turbin, kondensor; kerangka kerja terkait: superheat dan reheat menaikkan suhu rata-rata penambahan kalor</li>
-    <li>Fokus bahasan: batas penggunaannya di luar konteks bab ini</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Pengertian pokok yang dikunci di subbab ini ialah siklus Brayton ideal, back-work ratio, dan efisiensinya, dibaca persis dalam pakem kelompok Pembangkit Daya Termal dan Mesin Energi Terbarukan: siklus Brayton untuk turbin gas; gabungan dengan Rankine. Istilah penyusunnya — siklus Brayton ideal; back-work ratio; dan efisiensinya — didefinisikan satu per satu sebelum dipakai, dan istilah yang mirip tetapi berlainan makna ditegaskan batasnya terhadap pokok tetangga di dalam sejarah perkembangan pemahaman tentang siklus Brayton ideal, back-work ratio, dan efisiensinya. Notasi serta singkatan ditulis lengkap saat pertama kali muncul (nama besaran, simbol, dan satuannya bila ada), kemudian dipakai secara konsisten sampai akhir bab; lambang yang sama tidak dibiarkan bergeser arti antar subbab.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Rumus tumpuan subbab ini adalah pakem kelompok berikut: feedwater heater regeneratif menaikkan efisiensi beberapa persen. Hubungan itu dipakai hanya setelah syarat pada data terpenuhi, bukan dihafal lepas dari konteks siklus Brayton ideal, back-work ratio, dan efisiensinya.</p>
-  <ul>
-    <li>Catat besaran yang diketahui dan yang ditanyakan pada siklus Brayton ideal, back-work ratio, dan efisiensinya, lengkap dengan satuan dan tandanya.</li>
-    <li>Tentukan kaidah dari pakem di atas yang syaratnya cocok dengan data; bila syaratnya tidak terpenuhi, kembali ke definisi pada label sebelumnya.</li>
-    <li>Ganti nilai ke dalam rumus selangkah demi selangkah — satu baris untuk satu operasi — supaya titik kekeliruan mudah dilacak.</li>
-    <li>Periksa hasil dengan taksiran kasar dan dengan memasukkannya kembali ke hubungan awal; hasil baru diterima bila kedua pemeriksaan itu lolos.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Contoh yang dikerjakan sampai tuntas memakai sebuah soal terstruktur tentang sejarah perkembangan pemahaman tentang siklus Brayton ideal, back-work ratio, dan efisiensinya yang memuat siklus Brayton ideal: diketahui dan ditanyakan ditulis lebih dulu, pakem faktor kapasitas menimbang keluaran nyata terhadap terpasang diterapkan pada siklus Brayton ideal, back-work ratio, dan efisiensinya baris demi baris disertai alasan tiap langkah, dan hasil akhirnya ditafsirkan kembali ke bunyi soal — tidak berhenti pada angka.</p>
-  <ul>
-    <li>Soal tiruan: kerjakan kembali contoh dengan data pada siklus Brayton ideal diganti; selesaikan sebelum membuka pembahasan.</li>
-    <li>Soal ubahan: tukar besaran yang ditanyakan pada siklus Brayton ideal, back-work ratio, dan efisiensinya, lalu tunjukkan langkah mana yang berubah karenanya.</li>
-    <li>Soal penalaran: periksa pengerjaan teman yang disediakan di subbab ini, temukan baris pertamanya yang keliru, dan perbaiki dengan alasan tertulis.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Ruang lingkup subbab ini ialah pokok judulnya di dalam sejarah perkembangan pemahaman tentang siklus Brayton ideal, back-work ratio, dan efisiensinya. Ruang subbab sebelumnya ("Pengertian siklus Brayton ideal, back-work ratio, dan efisiensinya dan kedudukannya dalam bab ini") dan subbab berikutnya ("Batas keabsahan dan kegagalan model siklus Brayton ideal, back-work ratio, dan efisiensinya") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Pengertian siklus Brayton ideal, back-work ratio, dan efisiensinya dan kedudukannya dalam bab ini" sebagai bekal masuk; tanpa bekal itu, siklus Brayton ideal, back-work ratio, dan efisiensinya kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Batas keabsahan dan kegagalan model siklus Brayton ideal, back-work ratio, dan efisiensinya", yang memakai pokok ini sebagai langkah awal pengerjaannya. Pada peta cabang Konversi Energi dan Termofluida, pokok ini bertumpu pada pakem PLTA mengubah head dan debit menjadi daya rho g Q H dan menjadi prasyarat membaca pakem lain dalam bab yang sama.</p>
-
-  <h4>Kesalahan umum</h4>
-  <p>Kekeliruan yang paling sering muncul pada siklus Brayton ideal, back-work ratio, dan efisiensinya ialah melompat ke hitungan sebelum memeriksa syarat kaidah yang dipakai (feedwater heater regeneratif menaikkan efisiensi beberapa persen); hasilnya tampak rapi padahal tidak berlaku. Subbab ini menandai titik periksa syarat itu secara eksplisit dan menampilkan satu pengerjaan keliru yang lalu diperbaiki baris demi baris.</p>
-
+  <h4>Tujuan</h4><p>Pembaca mampu menganalisis prinsip fisis dan parameter desain pada tantangan pembakaran campuran hidrogen-gas alam (hydrogen co-firing) serta menghubungkannya dengan kinerja sistem pembangkit gas dan siklus gabungan (GTCC).</p>
+  <h4>Poin bahasan</h4><p>Prinsip pembakaran dan kaitan komposisi bahan bakar dengan emisi dapat dirujuk pada Heywood (2018), sedangkan neraca energi campuran pada Çengel, Boles, dan Kanoğlu (2019).</p>
+  <h4>Definisi &amp; notasi</h4><p>Pencampuran hidrogen dan gas alam mengubah sifat campuran, termasuk kecepatan rambat nyala, densitas, kebutuhan udara stoikiometrik, dan rentang mudah terbakar; akibatnya, pembagian bahan bakar pada nosel dan kestabilan nyala dapat berubah. Fraksi volume hidrogen tidak sama dengan fraksi energi karena LHV volumetrik hidrogen lebih rendah daripada metana pada kondisi acuan yang sama, sehingga basis komposisi harus selalu dinyatakan (Nag, 2017).</p>
+  <h4>Rumus &amp; prosedur</h4><p>Kecepatan nyala hidrogen yang tinggi dapat meningkatkan risiko flashback pada geometri atau kecepatan aliran yang tidak sesuai, sedangkan distribusi campuran yang tidak seragam dapat menciptakan zona lokal bertemperatur tinggi. Evaluasi desain memerlukan pengujian kompatibilitas pembakar, pemantauan dinamika pembakaran, serta pemeriksaan batas operasi dan emisi menurut spesifikasi pabrikan.</p>
+  <h4>Contoh &amp; latihan</h4><p>Campuran bahan bakar berisi 20% mol H₂ dan 80% mol CH₄ pada kondisi acuan. Gunakan LHV volumetrik masing-masing 10,8 MJ/Nm³ untuk H₂ dan 35,8 MJ/Nm³ untuk CH₄. Hitung fraksi energi hidrogen. Jawaban: 2,16/(2,16 + 28,64) = 0,0701, atau sekitar 7,0%.</p>
+  <h4>Batas Cakupan</h4><p>Fokus terbatas pada analisis tantangan pembakaran campuran hidrogen-gas alam (hydrogen co-firing) dalam lingkup integrasi bahan bakar alternatif dan kesiapan hidrogen tanpa menggantikan standar desain rinci pabrikan atau prosedur komisioning lapangan.</p>
+  <h4>Keterkaitan</h4><p>Melanjutkan pembahasan A. Operasi multi-bahan bakar (gas alam, HSD/diesel, dan gas sintetis) sebagai fondasi analitis bagi subbab selanjutnya pada Bab 15: Integrasi Bahan Bakar Alternatif dan Kesiapan Hidrogen.</p>
+  <h4>Kesalahan umum</h4><p>Mengabaikan pengaruh ketidakidealan, kondisi batas lingkungan, atau satuan SI secara konsisten saat mengevaluasi tantangan pembakaran campuran hidrogen-gas alam (hydrogen co-firing), sehingga menimbulkan galat estimasi daya maupun efisiensi termal.</p>
   </details>
-
   <details>
-  <summary><h3>C. Batas keabsahan dan kegagalan model siklus Brayton ideal, back-work ratio, dan efisiensinya</h3></summary>
-
+  <summary><h3>C. Karakteristik kecepatan nyala, temperatur adiabatik, dan emisi NOx hidrogen</h3></summary>
+  <p><strong>Catatan:</strong> Sajikan grafik konseptual kecepatan nyala terhadap fraksi H₂ untuk beberapa rasio ekuivalen, serta diagram neraca entalpi reaktan-produk. Beri anotasi bahwa tren dan nilai aktual bergantung pada tekanan, temperatur awal, komposisi, dan geometri pembakar.</p>
   <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan siklus Brayton ideal, back-work ratio, dan efisiensinya secara tepat dalam rangkaian sejarah perkembangan pemahaman tentang siklus Brayton ideal, back-work ratio, dan efisiensinya. Pada akhir subbab, pembaca sanggup membedakan siklus Brayton ideal dari back-work ratio dan memilih pendekatan yang tepat untuk masing-masing di dalam sejarah perkembangan pemahaman tentang siklus Brayton ideal, back-work ratio, dan efisiensinya.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok batas keabsahan dalam sejarah perkembangan pemahaman tentang siklus Brayton ideal, back-work ratio, dan efisiensinya</li>
-    <li>Pokok kegagalan model siklus Brayton ideal pada subbab ini</li>
-    <li>Pokok back-work ratio pada subbab ini</li>
-    <li>Kerangka: PLTA mengubah head dan debit menjadi daya rho g Q H; dimensi hitung terkait: superheat dan reheat menaikkan suhu rata-rata penambahan kalor</li>
-    <li>Fokus bahasan: batas penggunaannya di luar konteks bab ini</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Pengertian pokok yang dikunci di subbab ini ialah siklus Brayton ideal, back-work ratio, dan efisiensinya, dibaca persis dalam pakem kelompok Pembangkit Daya Termal dan Mesin Energi Terbarukan: siklus Brayton untuk turbin gas; gabungan dengan Rankine. Unsur istilah yang menyusunnya (siklus Brayton ideal; back-work ratio; dan efisiensinya) diurai lebih dulu, sebab kekeliruan pada sejarah perkembangan pemahaman tentang siklus Brayton ideal, back-work ratio, dan efisiensinya umumnya berawal dari istilah yang tertukar. Setiap lambang diperkenalkan bersama nama besaran dan satuannya, lalu dipertahankan maknanya sampai bab berakhir.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Rumus tumpuan subbab ini adalah pakem kelompok berikut: PLTA mengubah head dan debit menjadi daya rho g Q H. Hubungan itu dipakai hanya setelah syarat pada data terpenuhi, bukan dihafal lepas dari konteks siklus Brayton ideal, back-work ratio, dan efisiensinya.</p>
-  <ul>
-    <li>Catat besaran yang diketahui dan yang ditanyakan pada siklus Brayton ideal, back-work ratio, dan efisiensinya, lengkap dengan satuan dan tandanya.</li>
-    <li>Tentukan kaidah dari pakem di atas yang syaratnya cocok dengan data; bila syaratnya tidak terpenuhi, kembali ke definisi pada label sebelumnya.</li>
-    <li>Ganti nilai ke dalam rumus selangkah demi selangkah — satu baris untuk satu operasi — supaya titik kekeliruan mudah dilacak.</li>
-    <li>Periksa hasil dengan taksiran kasar dan dengan memasukkannya kembali ke hubungan awal; hasil baru diterima bila kedua pemeriksaan itu lolos.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Contoh yang dikerjakan sampai tuntas memakai sebuah soal terstruktur tentang sejarah perkembangan pemahaman tentang siklus Brayton ideal, back-work ratio, dan efisiensinya yang memuat siklus Brayton ideal: diketahui dan ditanyakan ditulis lebih dulu, pakem Rankine: pompa, boiler, turbin, kondensor diterapkan pada siklus Brayton ideal, back-work ratio, dan efisiensinya baris demi baris disertai alasan tiap langkah, dan hasil akhirnya ditafsirkan kembali ke bunyi soal — tidak berhenti pada angka.</p>
-  <ul>
-    <li>Soal tiruan: kerjakan kembali contoh dengan data pada siklus Brayton ideal diganti; selesaikan sebelum membuka pembahasan.</li>
-    <li>Soal ubahan: tukar besaran yang ditanyakan pada siklus Brayton ideal, back-work ratio, dan efisiensinya, lalu tunjukkan langkah mana yang berubah karenanya.</li>
-    <li>Soal penalaran: periksa pengerjaan teman yang disediakan di subbab ini, temukan baris pertamanya yang keliru, dan perbaiki dengan alasan tertulis.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Di sini sejarah perkembangan pemahaman tentang siklus Brayton ideal, back-work ratio, dan efisiensinya dibatasi pada pokok judul subbab ini saja. Ruang subbab sebelumnya ("Penerapan siklus Brayton ideal, back-work ratio, dan efisiensinya pada kasus nyata") dan subbab berikutnya ("Teknik pengukuran yang terkait dengan siklus Brayton ideal, back-work ratio, dan efisiensinya") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Penerapan siklus Brayton ideal, back-work ratio, dan efisiensinya pada kasus nyata" sebagai bekal masuk; tanpa bekal itu, siklus Brayton ideal, back-work ratio, dan efisiensinya kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Teknik pengukuran yang terkait dengan siklus Brayton ideal, back-work ratio, dan efisiensinya", yang memakai pokok ini sebagai langkah awal pengerjaannya. Pada peta cabang Konversi Energi dan Termofluida, pokok ini bertumpu pada pakem feedwater heater regeneratif menaikkan efisiensi beberapa persen dan menjadi prasyarat membaca pakem lain dalam bab yang sama.</p>
-
+  <h4>Tujuan</h4><p>Pembaca mampu menganalisis prinsip fisis dan parameter desain pada karakteristik kecepatan nyala, temperatur adiabatik, dan emisi nox hidrogen serta menghubungkannya dengan kinerja sistem pembangkit gas dan siklus gabungan (GTCC).</p>
+  <h4>Poin bahasan</h4><p>Dasar pembakaran dan pembentukan emisi dibahas oleh Heywood (2018), sedangkan metode neraca entalpi dirujuk pada Çengel, Boles, dan Kanoğlu (2019).</p>
+  <h4>Definisi &amp; notasi</h4><p>Kecepatan nyala laminar merupakan laju rambat front api terhadap campuran belum terbakar dan dipengaruhi komposisi, temperatur awal, tekanan, serta rasio ekuivalen; besarnya menjadi salah satu masukan penting bagi desain pembakar. Temperatur nyala adiabatik diperoleh dari neraca entalpi reaktan dan produk tanpa perpindahan kalor ke lingkungan, yakni Σnᵣhᵣ = Σnₚhₚ, dengan komposisi produk ditentukan melalui kesetimbangan atau model pembakaran yang sesuai (Nag, 2017).</p>
+  <h4>Rumus &amp; prosedur</h4><p>Hidrogen dapat mempercepat pembakaran, tetapi temperatur lokal dan distribusi panas bergantung pula pada pengenceran, rasio udara-bahan bakar, dan konfigurasi pembakar. Pembentukan NOx termal meningkat kuat pada zona bertemperatur tinggi dan dipengaruhi waktu tinggal serta ketersediaan oksigen; karena itu, temperatur nyala adiabatik saja tidak cukup untuk memprediksi emisi aktual.</p>
+  <h4>Contoh &amp; latihan</h4><p>Pada suatu kondisi uji, kecepatan nyala campuran gas alam terukur 0,40 m/s dan campuran dengan H₂ terukur 0,80 m/s. Kecepatan aliran campuran menuju pembakar adalah 1,20 m/s. Hitung rasio kecepatan aliran terhadap kecepatan nyala untuk kedua kondisi dan identifikasi kondisi yang memiliki margin lebih kecil terhadap rambatan nyala ke hulu. Jawaban: rasio masing-masing 3,0 dan 1,5; campuran berhidrogen memiliki rasio lebih kecil dan margin lebih rendah menurut perbandingan sederhana ini, tanpa menggantikan analisis pembakar lengkap.</p>
+  <h4>Batas Cakupan</h4><p>Fokus terbatas pada analisis karakteristik kecepatan nyala, temperatur adiabatik, dan emisi nox hidrogen dalam lingkup integrasi bahan bakar alternatif dan kesiapan hidrogen tanpa menggantikan standar desain rinci pabrikan atau prosedur komisioning lapangan.</p>
+  <h4>Keterkaitan</h4><p>Melanjutkan pembahasan B. Tantangan pembakaran campuran hidrogen-gas alam (hydrogen co-firing) sebagai fondasi analitis bagi subbab selanjutnya pada Bab 15: Integrasi Bahan Bakar Alternatif dan Kesiapan Hidrogen.</p>
+  <h4>Kesalahan umum</h4><p>Mengabaikan pengaruh ketidakidealan, kondisi batas lingkungan, atau satuan SI secara konsisten saat mengevaluasi karakteristik kecepatan nyala, temperatur adiabatik, dan emisi nox hidrogen, sehingga menimbulkan galat estimasi daya maupun efisiensi termal.</p>
   </details>
-
   <details>
-  <summary><h3>D. Teknik pengukuran yang terkait dengan siklus Brayton ideal, back-work ratio, dan efisiensinya</h3></summary>
-
+  <summary><h3>D. Penyesuaian sistem penyaluran bahan bakar, deteksi kebocoran, dan keselamatan</h3></summary>
+  <p><strong>Catatan:</strong> Buat skema jalur bahan bakar dengan regulator, katup isolasi, katup ventilasi, sensor, detektor, dan arah ventilasi ruang. Sertakan diagram sebab-akibat sederhana untuk urutan deteksi, alarm, isolasi, dan purging, tanpa menyajikannya sebagai prosedur universal.</p>
   <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan siklus Brayton ideal, back-work ratio, dan efisiensinya secara tepat dalam rangkaian sejarah perkembangan pemahaman tentang siklus Brayton ideal, back-work ratio, dan efisiensinya. Pada akhir subbab, pembaca sanggup membedakan siklus Brayton ideal dari back-work ratio dan memilih pendekatan yang tepat untuk masing-masing di dalam sejarah perkembangan pemahaman tentang siklus Brayton ideal, back-work ratio, dan efisiensinya.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok teknik pengukuran yang terkait dengan siklus Brayton ideal dalam sejarah perkembangan pemahaman tentang siklus Brayton ideal, back-work ratio, dan efisiensinya</li>
-    <li>Pokok back-work ratio pada subbab ini</li>
-    <li>Pokok dan efisiensinya pada subbab ini</li>
-    <li>Kerangka: superheat dan reheat menaikkan suhu rata-rata penambahan kalor; kerangka kerja terkait: feedwater heater regeneratif menaikkan efisiensi beberapa persen</li>
-    <li>Fokus bahasan: penerapannya pada contoh dalam bab yang sama</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Pengertian pokok yang dikunci di subbab ini ialah siklus Brayton ideal, back-work ratio, dan efisiensinya, dibaca persis dalam pakem kelompok Pembangkit Daya Termal dan Mesin Energi Terbarukan: siklus Brayton untuk turbin gas; gabungan dengan Rankine. Unsur istilah yang menyusunnya (siklus Brayton ideal; back-work ratio; dan efisiensinya) diurai lebih dulu, sebab kekeliruan pada sejarah perkembangan pemahaman tentang siklus Brayton ideal, back-work ratio, dan efisiensinya umumnya berawal dari istilah yang tertukar. Setiap lambang diperkenalkan bersama nama besaran dan satuannya, lalu dipertahankan maknanya sampai bab berakhir.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Rumus tumpuan subbab ini adalah pakem kelompok berikut: Rankine: pompa, boiler, turbin, kondensor. Hubungan itu dipakai hanya setelah syarat pada data terpenuhi, bukan dihafal lepas dari konteks siklus Brayton ideal, back-work ratio, dan efisiensinya.</p>
-  <ul>
-    <li>Catat besaran yang diketahui dan yang ditanyakan pada siklus Brayton ideal, back-work ratio, dan efisiensinya, lengkap dengan satuan dan tandanya.</li>
-    <li>Tentukan kaidah dari pakem di atas yang syaratnya cocok dengan data; bila syaratnya tidak terpenuhi, kembali ke definisi pada label sebelumnya.</li>
-    <li>Ganti nilai ke dalam rumus selangkah demi selangkah — satu baris untuk satu operasi — supaya titik kekeliruan mudah dilacak.</li>
-    <li>Periksa hasil dengan taksiran kasar dan dengan memasukkannya kembali ke hubungan awal; hasil baru diterima bila kedua pemeriksaan itu lolos.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Contoh yang dikerjakan sampai tuntas memakai sebuah soal terstruktur tentang sejarah perkembangan pemahaman tentang siklus Brayton ideal, back-work ratio, dan efisiensinya yang memuat siklus Brayton ideal: diketahui dan ditanyakan ditulis lebih dulu, pakem superheat dan reheat menaikkan suhu rata-rata penambahan kalor diterapkan pada siklus Brayton ideal, back-work ratio, dan efisiensinya baris demi baris disertai alasan tiap langkah, dan hasil akhirnya ditafsirkan kembali ke bunyi soal — tidak berhenti pada angka.</p>
-  <ul>
-    <li>Soal tiruan: kerjakan kembali contoh dengan data pada siklus Brayton ideal diganti; selesaikan sebelum membuka pembahasan.</li>
-    <li>Soal ubahan: tukar besaran yang ditanyakan pada siklus Brayton ideal, back-work ratio, dan efisiensinya, lalu tunjukkan langkah mana yang berubah karenanya.</li>
-    <li>Soal penalaran: periksa pengerjaan teman yang disediakan di subbab ini, temukan baris pertamanya yang keliru, dan perbaiki dengan alasan tertulis.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Di sini sejarah perkembangan pemahaman tentang siklus Brayton ideal, back-work ratio, dan efisiensinya dibatasi pada pokok judul subbab ini saja. Ruang subbab sebelumnya ("Batas keabsahan dan kegagalan model siklus Brayton ideal, back-work ratio, dan efisiensinya") dan subbab berikutnya ("Perbandingan dengan pendekatan lain dalam siklus Brayton ideal, back-work ratio, dan efisiensinya") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Batas keabsahan dan kegagalan model siklus Brayton ideal, back-work ratio, dan efisiensinya" sebagai bekal masuk; tanpa bekal itu, siklus Brayton ideal, back-work ratio, dan efisiensinya kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Perbandingan dengan pendekatan lain dalam siklus Brayton ideal, back-work ratio, dan efisiensinya", yang memakai pokok ini sebagai langkah awal pengerjaannya. Pada peta cabang Konversi Energi dan Termofluida, pokok ini bertumpu pada pakem faktor kapasitas menimbang keluaran nyata terhadap terpasang dan menjadi prasyarat membaca pakem lain dalam bab yang sama.</p>
-
-  <h4>Kesalahan umum</h4>
-  <p>Kekeliruan yang paling sering muncul pada siklus Brayton ideal, back-work ratio, dan efisiensinya ialah melompat ke hitungan sebelum memeriksa syarat kaidah yang dipakai (Rankine: pompa, boiler, turbin, kondensor); hasilnya tampak rapi padahal tidak berlaku. Subbab ini menandai titik periksa syarat itu secara eksplisit dan menampilkan satu pengerjaan keliru yang lalu diperbaiki baris demi baris.</p>
-
+  <h4>Tujuan</h4><p>Pembaca mampu menganalisis prinsip fisis dan parameter desain pada penyesuaian sistem penyaluran bahan bakar, deteksi kebocoran, dan keselamatan serta menghubungkannya dengan kinerja sistem pembangkit gas dan siklus gabungan (GTCC).</p>
+  <h4>Poin bahasan</h4><p>Prinsip neraca massa dan energi membantu menetapkan kapasitas awal, sedangkan rujukan termodinamika dan pembangkit terdapat pada Çengel, Boles, dan Kanoğlu (2019) serta Nag (2017).</p>
+  <h4>Definisi &amp; notasi</h4><p>Molekul hidrogen yang kecil dan mudah berdifusi menuntut perhatian pada kompatibilitas material, sambungan, permeasi, serta potensi penggetasan pada material tertentu; pemilihan material dan tekanan desain harus diverifikasi terhadap standar dan persyaratan proyek. Sistem penyaluran dapat memerlukan perubahan katup, regulator, meter alir, nosel, dan perangkat pencampur karena densitas serta energi per satuan volume hidrogen berbeda dari gas alam (Nag, 2017).</p>
+  <h4>Rumus &amp; prosedur</h4><p>Deteksi kebocoran perlu mempertimbangkan lokasi pemasangan sensor, ventilasi, kemungkinan akumulasi di bagian atas ruang, alarm, dan urutan isolasi otomatis yang aman. Analisis bahaya harus mencakup sumber penyalaan, pelepasan tekanan, ventilasi, purging, serta prosedur kerja dan tanggap darurat; konfigurasi akhir tidak dapat ditetapkan hanya dari perhitungan laju alir.</p>
+  <h4>Contoh &amp; latihan</h4><p>Sebuah ruang tertutup bervolume 100 m³ mengalami kebocoran H₂ sebesar 0,010 kg/s. Dengan asumsi pencampuran sempurna, ventilasi 0,50 m³/s, densitas H₂ 0,083 kg/m³, dan laju ventilasi konstan, hitung konsentrasi massa tunak secara pendekatan. Jawaban: laju volume H₂ = 0,120 m³/s; fraksi volume pendekatan = 0,120/(0,50 + 0,120) = 19,4%. Nilai ini menunjukkan kondisi berbahaya; model campuran sederhana ini bukan pengganti analisis keselamatan rinci.</p>
+  <h4>Batas Cakupan</h4><p>Fokus terbatas pada analisis penyesuaian sistem penyaluran bahan bakar, deteksi kebocoran, dan keselamatan dalam lingkup integrasi bahan bakar alternatif dan kesiapan hidrogen tanpa menggantikan standar desain rinci pabrikan atau prosedur komisioning lapangan.</p>
+  <h4>Keterkaitan</h4><p>Melanjutkan pembahasan C. Karakteristik kecepatan nyala, temperatur adiabatik, dan emisi NOx hidrogen sebagai fondasi analitis bagi subbab selanjutnya pada Bab 15: Integrasi Bahan Bakar Alternatif dan Kesiapan Hidrogen.</p>
+  <h4>Kesalahan umum</h4><p>Mengabaikan pengaruh ketidakidealan, kondisi batas lingkungan, atau satuan SI secara konsisten saat mengevaluasi penyesuaian sistem penyaluran bahan bakar, deteksi kebocoran, dan keselamatan, sehingga menimbulkan galat estimasi daya maupun efisiensi termal.</p>
   </details>
-
   <details>
-  <summary><h3>E. Perbandingan dengan pendekatan lain dalam siklus Brayton ideal, back-work ratio, dan efisiensinya</h3></summary>
-
+  <summary><h3>E. Peluang integrasi penangkapan karbon pasca-pembakaran (post-combustion CCUS)</h3></summary>
+  <p><strong>Catatan:</strong> Gambarkan alur gas buang dari HRSG menuju unit penangkapan, kemudian ke cerobong, serta jalur utilitas uap, listrik, pendingin, dan aliran CO₂ produk. Tambahkan diagram batang daya bruto, beban bantu penangkapan, dan daya bersih dengan asumsi yang dicantumkan.</p>
   <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan siklus Brayton ideal, back-work ratio, dan efisiensinya secara tepat dalam rangkaian sejarah perkembangan pemahaman tentang siklus Brayton ideal, back-work ratio, dan efisiensinya. Tujuan ini terukur dari langkah tertulis yang lengkap pada soal setara mengenai siklus Brayton ideal — bukan dari jawaban akhir yang ditebak tanpa alasan.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok perbandingan dengan pendekatan lain dalam siklus Brayton ideal dalam sejarah perkembangan pemahaman tentang siklus Brayton ideal, back-work ratio, dan efisiensinya</li>
-    <li>Pokok back-work ratio pada subbab ini</li>
-    <li>Pokok dan efisiensinya pada subbab ini</li>
-    <li>Kerangka: faktor kapasitas menimbang keluaran nyata terhadap terpasang; dimensi hitung terkait: PLTA mengubah head dan debit menjadi daya rho g Q H</li>
-    <li>Fokus bahasan: cara memeriksa kebenaran hasil pada pokok ini</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Definisi kerja yang dipakai sejak subbab ini: siklus Brayton ideal, back-work ratio, dan efisiensinya dipahami mengikuti pakem kelompok Pembangkit Daya Termal dan Mesin Energi Terbarukan — siklus Brayton untuk turbin gas; gabungan dengan Rankine. Unsur istilah yang menyusunnya (siklus Brayton ideal; back-work ratio; dan efisiensinya) diurai lebih dulu, sebab kekeliruan pada sejarah perkembangan pemahaman tentang siklus Brayton ideal, back-work ratio, dan efisiensinya umumnya berawal dari istilah yang tertukar. Setiap lambang diperkenalkan bersama nama besaran dan satuannya, lalu dipertahankan maknanya sampai bab berakhir.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Prosedur pada siklus Brayton ideal, back-work ratio, dan efisiensinya bertumpu pada pakem kelompok ini: efisiensi termal PLTU batubara umumnya 35-40%. Setiap pemakaiannya ditulis sebagai urutan langkah yang dapat diperiksa ulang oleh pembaca lain.</p>
-  <ul>
-    <li>Tulis ulang soal siklus Brayton ideal, back-work ratio, dan efisiensinya dengan kalimat sendiri: apa datanya, apa yang dicari.</li>
-    <li>Periksa syarat berlakunya pakem pada data tersebut dan tuliskan alasan pemilihan kaidahnya di tepi pengerjaan.</li>
-    <li>Kerjakan substitusi tahap demi tahap tanpa melompat baris, jaga konsistensi satuan dan tanda pada setiap baris.</li>
-    <li>Tutup dengan uji balik: cocokkan hasil terhadap taksiran awal dan terhadap bunyi pertanyaan semula.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Satu contoh penuh membuka subbab ini: dari situasi sejarah perkembangan pemahaman tentang siklus Brayton ideal, back-work ratio, dan efisiensinya diambil kasus yang memuat siklus Brayton ideal, lalu siklus Brayton ideal, back-work ratio, dan efisiensinya dikerjakan mengikuti pakem faktor kapasitas menimbang keluaran nyata terhadap terpasang sampai diperoleh hasil yang ditafsirkan maknanya dalam situasi tersebut.</p>
-  <ul>
-    <li>Latihan meniru: selesaikan kasus sejajar dengan mengganti data siklus Brayton ideal dari contoh, tanpa mengubah urutan langkahnya.</li>
-    <li>Latihan mengubah: susun ulang kasusnya sehingga siklus Brayton ideal, back-work ratio, dan efisiensinya harus dimulai dari besaran yang berbeda, dan jelaskan penyesuaian langkahnya.</li>
-    <li>Latihan menilai: bandingkan dua pengerjaan yang sama-sama sampai ke jawaban; tentukan mana yang alasannya sah dan tulis dasar penilaiannya.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Ruang lingkup subbab ini ialah pokok judulnya di dalam sejarah perkembangan pemahaman tentang siklus Brayton ideal, back-work ratio, dan efisiensinya. Ruang subbab sebelumnya ("Teknik pengukuran yang terkait dengan siklus Brayton ideal, back-work ratio, dan efisiensinya") dan subbab berikutnya ("Sintesis sementara mengenai siklus Brayton ideal, back-work ratio, dan efisiensinya") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Teknik pengukuran yang terkait dengan siklus Brayton ideal, back-work ratio, dan efisiensinya" sebagai bekal masuk; tanpa bekal itu, siklus Brayton ideal, back-work ratio, dan efisiensinya kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Sintesis sementara mengenai siklus Brayton ideal, back-work ratio, dan efisiensinya", yang memakai pokok ini sebagai langkah awal pengerjaannya. Dalam susunan cabang Konversi Energi dan Termofluida, subbab ini menempati simpul yang menghubungkan sejarah perkembangan pemahaman tentang siklus Brayton ideal, back-work ratio, dan efisiensinya dengan pakem PLTA mengubah head dan debit menjadi daya rho g Q H; menguasainya membuat pakem-pakem tetangga dalam bab ini terbaca sebagai satu kesatuan.</p>
-
+  <h4>Tujuan</h4><p>Pembaca mampu menganalisis prinsip fisis dan parameter desain pada peluang integrasi penangkapan karbon pasca-pembakaran (post-combustion ccus) serta menghubungkannya dengan kinerja sistem pembangkit gas dan siklus gabungan (GTCC).</p>
+  <h4>Poin bahasan</h4><p>Evaluasi siklus dan pengaruh beban bantu dapat disusun dengan prinsip neraca energi Çengel, Boles, dan Kanoğlu (2019) dan konteks sistem pembangkit Nag (2017).</p>
+  <h4>Definisi &amp; notasi</h4><p>Penangkapan pascapembakaran memisahkan CO₂ dari gas buang setelah pembakaran, umumnya dengan proses absorpsi atau teknologi pemisahan lain yang sesuai dengan konsentrasi, tekanan, temperatur, dan laju alir gas buang. Integrasi dengan PLTGU harus memperhitungkan beban uap atau listrik proses penangkapan, penurunan daya bersih, kebutuhan pendinginan, serta perubahan tekanan dan temperatur pada jalur gas buang (Nag, 2017).</p>
+  <h4>Rumus &amp; prosedur</h4><p>Neraca karbon awal dapat dihitung dari laju alir bahan bakar, fraksi massa karbon, dan efisiensi penangkapan, dengan laju CO₂ yang ditangkap = laju CO₂ masuk × fraksi tangkap. Pengenceran gas buang oleh kelebihan udara dan komposisi bahan bakar berpengaruh terhadap ukuran peralatan serta kebutuhan energi pemisahan.</p>
+  <h4>Contoh &amp; latihan</h4><p>Gas buang mengandung CO₂ sebesar 100 kg/s dan unit penangkap memiliki efisiensi tangkap 90%. Daya bantu sistem adalah 0,25 MW per kg/s CO₂ yang ditangkap. Hitung laju CO₂ tertangkap dan daya bantu. Jawaban: 90 kg/s CO₂ dan 22,5 MW.</p>
+  <h4>Batas Cakupan</h4><p>Fokus terbatas pada analisis peluang integrasi penangkapan karbon pasca-pembakaran (post-combustion ccus) dalam lingkup integrasi bahan bakar alternatif dan kesiapan hidrogen tanpa menggantikan standar desain rinci pabrikan atau prosedur komisioning lapangan.</p>
+  <h4>Keterkaitan</h4><p>Melanjutkan pembahasan D. Penyesuaian sistem penyaluran bahan bakar, deteksi kebocoran, dan keselamatan sebagai fondasi analitis bagi subbab selanjutnya pada Bab 15: Integrasi Bahan Bakar Alternatif dan Kesiapan Hidrogen.</p>
+  <h4>Kesalahan umum</h4><p>Mengabaikan pengaruh ketidakidealan, kondisi batas lingkungan, atau satuan SI secara konsisten saat mengevaluasi peluang integrasi penangkapan karbon pasca-pembakaran (post-combustion ccus), sehingga menimbulkan galat estimasi daya maupun efisiensi termal.</p>
   </details>
-
-  <details>
-  <summary><h3>F. Sintesis sementara mengenai siklus Brayton ideal, back-work ratio, dan efisiensinya</h3></summary>
-
-  <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan siklus Brayton ideal, back-work ratio, dan efisiensinya secara tepat dalam rangkaian sejarah perkembangan pemahaman tentang siklus Brayton ideal, back-work ratio, dan efisiensinya. Pembaca dinyatakan tuntas bila sanggup memeriksa kewajaran hasil siklus Brayton ideal dan menunjukkan letak kekeliruan pada pengerjaan yang sengaja dibuat menyimpang.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok sintesis sementara mengenai siklus Brayton ideal dalam sejarah perkembangan pemahaman tentang siklus Brayton ideal, back-work ratio, dan efisiensinya</li>
-    <li>Pokok back-work ratio pada subbab ini</li>
-    <li>Pokok dan efisiensinya pada subbab ini</li>
-    <li>Kerangka: efisiensi termal PLTU batubara umumnya 35-40%; kerangka kerja terkait: superheat dan reheat menaikkan suhu rata-rata penambahan kalor</li>
-    <li>Fokus bahasan: batas penggunaannya di luar konteks bab ini</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Subbab ini membuka dengan menegaskan arti siklus Brayton ideal, back-work ratio, dan efisiensinya sebagaimana dirumuskan pakem kelompok Pembangkit Daya Termal dan Mesin Energi Terbarukan: siklus Brayton untuk turbin gas; gabungan dengan Rankine. Pembaca dikenalkan pada kosakata pokoknya — siklus Brayton ideal; back-work ratio; dan efisiensinya — beserta notasi penulisannya sebelum masuk ke pengerjaan. Bila satu lambang muncul dalam dua konteks di sejarah perkembangan pemahaman tentang siklus Brayton ideal, back-work ratio, dan efisiensinya, perbedaannya ditandai secara eksplisit agar tidak terbawa keliru ke subbab berikutnya.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Kaidah hitung yang mengatur siklus Brayton ideal, back-work ratio, dan efisiensinya diringkas oleh pakem kelompok berikut: Rankine: pompa, boiler, turbin, kondensor. Subbab ini menurunkan kaidah itu dari definisi, lalu memakainya dalam prosedur baku berikut.</p>
-  <ul>
-    <li>Berangkat dari definisi siklus Brayton ideal, back-work ratio, dan efisiensinya pada label sebelumnya, tuliskan hubungan yang menghubungkan besaran diketahui dengan yang ditanyakan.</li>
-    <li>Susun data ke bentuk yang diminta kaidah (samakan satuan, rapikan tanda, kelompokkan suku sejenis bila ada).</li>
-    <li>Jalankan prosedur baris demi baris; di setiap pergantian baris, sebutkan kaidah yang dipakai agar pengerjaan dapat diaudit.</li>
-    <li>Nilai hasil dengan dua cara: taksiran kewajaran dan pengerjaan balik dari jawaban menuju data awal.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Contoh terpandu pada subbab ini menuntaskan satu kasus siklus Brayton ideal dari awal sampai akhir: rumusan soal, penerapan pakem faktor kapasitas menimbang keluaran nyata terhadap terpasang pada siklus Brayton ideal, back-work ratio, dan efisiensinya, sampai penafsiran hasil — setiap baris hitungan diberi keterangan kaidah yang sedang dipakai.</p>
-  <ul>
-    <li>Kerjakan soal dengan pola contoh tetapi data siklus Brayton ideal yang baru; kunci hanya memuat hasil akhir, jadi langkah harus ditulis lengkap.</li>
-    <li>Buat satu soal setara tentang siklus Brayton ideal, back-work ratio, dan efisiensinya dari konteks bab ini, tukarkan dengan pembaca lain, dan nilai pengerjaannya memakai daftar periksa subbab ini.</li>
-    <li>Tutup subbab dengan satu soal campuran yang memadukan subbab ini dengan subbab sebelumnya dalam bab yang sama.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Subbab ini hanya membahas pokok pada judulnya dalam sejarah perkembangan pemahaman tentang siklus Brayton ideal, back-work ratio, dan efisiensinya. Ruang subbab sebelumnya ("Perbandingan dengan pendekatan lain dalam siklus Brayton ideal, back-work ratio, dan efisiensinya") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Perbandingan dengan pendekatan lain dalam siklus Brayton ideal, back-work ratio, dan efisiensinya" sebagai bekal masuk; tanpa bekal itu, siklus Brayton ideal, back-work ratio, dan efisiensinya kehilangan titik berangkatnya. Sebagai subbab penutup bab, pokok ini merangkum bekal sejarah perkembangan pemahaman tentang siklus Brayton ideal, back-work ratio, dan efisiensinya untuk dipakai pada bab berikutnya, "Batas keabsahan uraian tentang efisiensi puncak dan praktis". Kedudukan subbab ini pada cabang Konversi Energi dan Termofluida ditopang oleh pakem superheat dan reheat menaikkan suhu rata-rata penambahan kalor; dari simpul itulah jalur belajar diteruskan ke pokok lain yang memakai hasil siklus Brayton ideal, back-work ratio, dan efisiensinya sebagai bahan mentahnya.</p>
-
-  </details>
-
 </details>
 
 <details>
-<summary><h2>Bab 16: Batas keabsahan uraian tentang efisiensi puncak dan praktis</h2></summary>
-
-<p><em>Konteks bab:</em> Di dalam susunan buku, bab ini termasuk kelompok bahasan buku "Pembangkit Gas dan Siklus Gabungan: GTCC" (Bidang Teknik Mesin, cabang Konversi Energi dan Termofluida, kelompok Pembangkit Daya Termal dan Mesin Energi Terbarukan). Isi bab bergerak melalui besaran penentu dan hubungan dasar efisiensi puncak dan praktis; Batas keabsahan dan kegagalan model efisiensi puncak dan praktis; Pertanyaan terbuka terkait efisiensi puncak dan praktis; Teknik pengukuran yang terkait dengan efisiensi puncak dan praktis. Uraian lengkapnya mengikuti Batas Cakupan buku yang tertulis pada awal berkas, dengan batas keabsahan uraian tentang efisiensi puncak dan praktis sebagai benang merah bahasannya.</p>
-
+<summary><h2>Bab 16: Sistem Kontrol, Proteksi, dan Otomasi PLTGU</h2></summary>
+<p><strong>Catatan:</strong> Bab ini membahas filosofi pengendalian beban dan temperatur buang serta koordinasi kontrol antara turbin gas, HRSG, dan turbin uap. Pembahasan dilanjutkan dengan fungsi proteksi terhadap overspeed, vibrasi, dan kegagalan nyala, kemudian metode pemantauan kondisi dan diagnostik digital. Bagian penutup meninjau peralihan operasi dari siklus gabungan ke siklus terbuka dan konsekuensinya terhadap kendali serta neraca energi. Pemahaman ini penting untuk menjaga keselamatan, keandalan, dan fleksibilitas operasi PLTGU.</p>
   <details>
-  <summary><h3>A. Besaran penentu dan hubungan dasar efisiensi puncak dan praktis</h3></summary>
-
+  <summary><h3>A. Filosofi kontrol beban dasar (base load) dan pengaturan temperatur buang (exhaust temp)</h3></summary>
+  <p><strong>Catatan:</strong> Buat diagram blok kendali dengan setelan beban, pengendali bahan bakar, batas temperatur buang, aktuator, dan umpan balik sensor temperatur. Tambahkan grafik konseptual beban terhadap temperatur buang yang menunjukkan pembatas operasi, bukan kurva kinerja pabrikan.</p>
   <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan efisiensi puncak dan praktis secara tepat dalam rangkaian batas keabsahan uraian tentang efisiensi puncak dan praktis. Keberhasilan subbab ini tampak ketika pembaca mengerjakan ulang pokok efisiensi puncak tanpa membuka contoh dan mampu menyebutkan syarat yang membuat pengerjaannya sah.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok besaran penentu dalam batas keabsahan uraian tentang efisiensi puncak dan praktis</li>
-    <li>Pokok hubungan dasar efisiensi puncak pada subbab ini</li>
-    <li>Pokok praktis pada subbab ini</li>
-    <li>Kerangka: faktor kapasitas menimbang keluaran nyata terhadap terpasang; dimensi hitung terkait: siklus Brayton untuk turbin gas; gabungan dengan Rankine</li>
-    <li>Fokus bahasan: besaran penentu hasil pada pokok ini</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Definisi kerja yang dipakai sejak subbab ini: efisiensi puncak dan praktis dipahami mengikuti pakem kelompok Pembangkit Daya Termal dan Mesin Energi Terbarukan — efisiensi termal PLTU batubara umumnya 35-40%. Pembaca dikenalkan pada kosakata pokoknya — efisiensi puncak; praktis — beserta notasi penulisannya sebelum masuk ke pengerjaan. Bila satu lambang muncul dalam dua konteks di batas keabsahan uraian tentang efisiensi puncak dan praktis, perbedaannya ditandai secara eksplisit agar tidak terbawa keliru ke subbab berikutnya.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Prosedur pada efisiensi puncak dan praktis bertumpu pada pakem kelompok ini: feedwater heater regeneratif menaikkan efisiensi beberapa persen. Setiap pemakaiannya ditulis sebagai urutan langkah yang dapat diperiksa ulang oleh pembaca lain.</p>
-  <ul>
-    <li>Tulis ulang soal efisiensi puncak dan praktis dengan kalimat sendiri: apa datanya, apa yang dicari.</li>
-    <li>Periksa syarat berlakunya pakem pada data tersebut dan tuliskan alasan pemilihan kaidahnya di tepi pengerjaan.</li>
-    <li>Kerjakan substitusi tahap demi tahap tanpa melompat baris, jaga konsistensi satuan dan tanda pada setiap baris.</li>
-    <li>Tutup dengan uji balik: cocokkan hasil terhadap taksiran awal dan terhadap bunyi pertanyaan semula.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Satu contoh penuh membuka subbab ini: dari situasi batas keabsahan uraian tentang efisiensi puncak dan praktis diambil kasus yang memuat efisiensi puncak, lalu efisiensi puncak dan praktis dikerjakan mengikuti pakem siklus Brayton untuk turbin gas; gabungan dengan Rankine sampai diperoleh hasil yang ditafsirkan maknanya dalam situasi tersebut.</p>
-  <ul>
-    <li>Latihan meniru: selesaikan kasus sejajar dengan mengganti data efisiensi puncak dari contoh, tanpa mengubah urutan langkahnya.</li>
-    <li>Latihan mengubah: susun ulang kasusnya sehingga efisiensi puncak dan praktis harus dimulai dari besaran yang berbeda, dan jelaskan penyesuaian langkahnya.</li>
-    <li>Latihan menilai: bandingkan dua pengerjaan yang sama-sama sampai ke jawaban; tentukan mana yang alasannya sah dan tulis dasar penilaiannya.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Ruang lingkup subbab ini ialah pokok judulnya di dalam batas keabsahan uraian tentang efisiensi puncak dan praktis. Ruang subbab berikutnya ("Batas keabsahan dan kegagalan model efisiensi puncak dan praktis") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Sebagai subbab pembuka, efisiensi puncak dan praktis meletakkan bekal bagi seluruh rangkaian batas keabsahan uraian tentang efisiensi puncak dan praktis. Ke depan, hasilnya diteruskan ke "Batas keabsahan dan kegagalan model efisiensi puncak dan praktis", yang memakai pokok ini sebagai langkah awal pengerjaannya. Dalam susunan cabang Konversi Energi dan Termofluida, subbab ini menempati simpul yang menghubungkan batas keabsahan uraian tentang efisiensi puncak dan praktis dengan pakem Rankine: pompa, boiler, turbin, kondensor; menguasainya membuat pakem-pakem tetangga dalam bab ini terbaca sebagai satu kesatuan.</p>
-
-  <h4>Kesalahan umum</h4>
-  <p>Pada efisiensi puncak dan praktis, kekeliruan khas pembaca adalah tertukar antara efisiensi puncak dan praktis, serta lalai menuliskan satuan atau tanda pada hasil antara. Karena itu subbab ini meletakkan dua pengerjaan berdampingan — yang keliru dan yang benar — dan meminta pembaca menemukan baris pertama yang menyimpang sebelum membaca perbaikannya.</p>
-
+  <h4>Tujuan</h4><p>Pembaca mampu menganalisis prinsip fisis dan parameter desain pada filosofi kontrol beban dasar (base load) dan pengaturan temperatur buang (exhaust temp) serta menghubungkannya dengan kinerja sistem pembangkit gas dan siklus gabungan (GTCC).</p>
+  <h4>Poin bahasan</h4><p>Kerangka siklus turbin gas dan neraca energi dapat ditelaah melalui Çengel, Boles, dan Kanoğlu (2019) serta Nag (2017).</p>
+  <h4>Definisi &amp; notasi</h4><p>Dalam kendali beban dasar, sistem mengatur masukan bahan bakar dan aliran udara agar keluaran daya memenuhi sasaran tanpa melampaui batas temperatur komponen maupun temperatur gas buang. Temperatur buang berkaitan dengan rasio tekanan kompresor, temperatur masuk turbin, laju aliran, dan kondisi lingkungan; karena itu, kendali dapat berpindah antara batas beban, batas temperatur, dan batas emisi (Nag, 2017).</p>
+  <h4>Rumus &amp; prosedur</h4><p>Untuk turbin gas, perubahan bahan bakar mengubah masukan energi dan keadaan gas hasil pembakaran, sedangkan respons termal logam lebih lambat daripada perubahan aliran gas. Strategi kendali perlu menghindari perubahan setelan yang menyebabkan overshoot temperatur, ketidakstabilan pembakaran, atau pelampauan batas operasi pabrikan.</p>
+  <h4>Contoh &amp; latihan</h4><p>Daya termal bahan bakar masuk adalah 300 MW dan efisiensi termal siklus 36%. Setelah batas temperatur buang membatasi masukan menjadi 270 MW, hitung daya keluaran ideal pada efisiensi yang sama dan penurunan daya. Jawaban: 97,2 MW dan penurunan 10,8 MW.</p>
+  <h4>Batas Cakupan</h4><p>Fokus terbatas pada analisis filosofi kontrol beban dasar (base load) dan pengaturan temperatur buang (exhaust temp) dalam lingkup sistem kontrol, proteksi, dan otomasi pltgu tanpa menggantikan standar desain rinci pabrikan atau prosedur komisioning lapangan.</p>
+  <h4>Keterkaitan</h4><p>Menjadi landasan konseptual awal pada Bab 16: Sistem Kontrol, Proteksi, dan Otomasi PLTGU sebelum pendalaman teknis subbab-subbab berikutnya.</p>
+  <h4>Kesalahan umum</h4><p>Mengabaikan pengaruh ketidakidealan, kondisi batas lingkungan, atau satuan SI secara konsisten saat mengevaluasi filosofi kontrol beban dasar (base load) dan pengaturan temperatur buang (exhaust temp), sehingga menimbulkan galat estimasi daya maupun efisiensi termal.</p>
   </details>
-
   <details>
-  <summary><h3>B. Batas keabsahan dan kegagalan model efisiensi puncak dan praktis</h3></summary>
-
+  <summary><h3>B. Koordinasi Distributed Control System (DCS) antara blok GT, HRSG, dan ST</h3></summary>
+  <p><strong>Catatan:</strong> Buat diagram arsitektur DCS yang menunjukkan sinyal dan setelan antara GT, HRSG, ST, serta sistem proteksi independen. Sertakan diagram aliran energi gas buang-ke-uap-ke-daya dengan titik ukur laju alir, temperatur, tekanan, dan level.</p>
   <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan efisiensi puncak dan praktis secara tepat dalam rangkaian batas keabsahan uraian tentang efisiensi puncak dan praktis. Tujuan ini terukur dari langkah tertulis yang lengkap pada soal setara mengenai efisiensi puncak — bukan dari jawaban akhir yang ditebak tanpa alasan.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok batas keabsahan dalam batas keabsahan uraian tentang efisiensi puncak dan praktis</li>
-    <li>Pokok kegagalan model efisiensi puncak pada subbab ini</li>
-    <li>Pokok praktis pada subbab ini</li>
-    <li>Kerangka: siklus Brayton untuk turbin gas; gabungan dengan Rankine; dimensi hitung terkait: efisiensi termal PLTU batubara umumnya 35-40%</li>
-    <li>Fokus bahasan: besaran penentu hasil pada pokok ini</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Pengertian pokok yang dikunci di subbab ini ialah efisiensi puncak dan praktis, dibaca persis dalam pakem kelompok Pembangkit Daya Termal dan Mesin Energi Terbarukan: efisiensi termal PLTU batubara umumnya 35-40%. Istilah penyusunnya — efisiensi puncak; praktis — didefinisikan satu per satu sebelum dipakai, dan istilah yang mirip tetapi berlainan makna ditegaskan batasnya terhadap pokok tetangga di dalam batas keabsahan uraian tentang efisiensi puncak dan praktis. Notasi serta singkatan ditulis lengkap saat pertama kali muncul (nama besaran, simbol, dan satuannya bila ada), kemudian dipakai secara konsisten sampai akhir bab; lambang yang sama tidak dibiarkan bergeser arti antar subbab.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Rumus tumpuan subbab ini adalah pakem kelompok berikut: feedwater heater regeneratif menaikkan efisiensi beberapa persen. Hubungan itu dipakai hanya setelah syarat pada data terpenuhi, bukan dihafal lepas dari konteks efisiensi puncak dan praktis.</p>
-  <ul>
-    <li>Catat besaran yang diketahui dan yang ditanyakan pada efisiensi puncak dan praktis, lengkap dengan satuan dan tandanya.</li>
-    <li>Tentukan kaidah dari pakem di atas yang syaratnya cocok dengan data; bila syaratnya tidak terpenuhi, kembali ke definisi pada label sebelumnya.</li>
-    <li>Ganti nilai ke dalam rumus selangkah demi selangkah — satu baris untuk satu operasi — supaya titik kekeliruan mudah dilacak.</li>
-    <li>Periksa hasil dengan taksiran kasar dan dengan memasukkannya kembali ke hubungan awal; hasil baru diterima bila kedua pemeriksaan itu lolos.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Contoh yang dikerjakan sampai tuntas memakai sebuah soal terstruktur tentang batas keabsahan uraian tentang efisiensi puncak dan praktis yang memuat efisiensi puncak: diketahui dan ditanyakan ditulis lebih dulu, pakem Rankine: pompa, boiler, turbin, kondensor diterapkan pada efisiensi puncak dan praktis baris demi baris disertai alasan tiap langkah, dan hasil akhirnya ditafsirkan kembali ke bunyi soal — tidak berhenti pada angka.</p>
-  <ul>
-    <li>Soal tiruan: kerjakan kembali contoh dengan data pada efisiensi puncak diganti; selesaikan sebelum membuka pembahasan.</li>
-    <li>Soal ubahan: tukar besaran yang ditanyakan pada efisiensi puncak dan praktis, lalu tunjukkan langkah mana yang berubah karenanya.</li>
-    <li>Soal penalaran: periksa pengerjaan teman yang disediakan di subbab ini, temukan baris pertamanya yang keliru, dan perbaiki dengan alasan tertulis.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Ruang lingkup subbab ini ialah pokok judulnya di dalam batas keabsahan uraian tentang efisiensi puncak dan praktis. Ruang subbab sebelumnya ("Besaran penentu dan hubungan dasar efisiensi puncak dan praktis") dan subbab berikutnya ("Pertanyaan terbuka terkait efisiensi puncak dan praktis") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Besaran penentu dan hubungan dasar efisiensi puncak dan praktis" sebagai bekal masuk; tanpa bekal itu, efisiensi puncak dan praktis kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Pertanyaan terbuka terkait efisiensi puncak dan praktis", yang memakai pokok ini sebagai langkah awal pengerjaannya. Pada peta cabang Konversi Energi dan Termofluida, pokok ini bertumpu pada pakem superheat dan reheat menaikkan suhu rata-rata penambahan kalor dan menjadi prasyarat membaca pakem lain dalam bab yang sama.</p>
-
+  <h4>Tujuan</h4><p>Pembaca mampu menganalisis prinsip fisis dan parameter desain pada koordinasi distributed control system (dcs) antara blok gt, hrsg, dan st serta menghubungkannya dengan kinerja sistem pembangkit gas dan siklus gabungan (GTCC).</p>
+  <h4>Poin bahasan</h4><p>Konsep pembangkit uap dan siklus gabungan dibahas oleh Nag (2017), sedangkan dasar entalpi dan neraca energi oleh Çengel, Boles, dan Kanoğlu (2019).</p>
+  <h4>Definisi &amp; notasi</h4><p>DCS mengoordinasikan blok GT, HRSG, dan ST melalui pertukaran setelan serta status, tetapi setiap subsistem tetap memerlukan interlok dan kendali lokal yang menjaga batas operasinya. Perubahan beban GT mengubah laju dan temperatur gas buang yang menjadi sumber panas HRSG; perubahan produksi uap kemudian memengaruhi tekanan, temperatur, dan daya ST (Nag, 2017).</p>
+  <h4>Rumus &amp; prosedur</h4><p>Neraca energi pada HRSG dapat dinyatakan secara sederhana sebagai Q̇HRSG ≈ ṁg(hg,in − hg,out) = ṁs(hs,out − hs,in), dengan rugi panas dan beberapa tingkat tekanan diabaikan pada pendekatan awal. Koordinasi harus mengelola ramp beban, tekanan uap, temperatur uap, level drum, dan batas tegangan termal agar satu unit tidak memaksa unit lain melampaui rentang operasi.</p>
+  <h4>Contoh &amp; latihan</h4><p>HRSG menerima gas buang 400 kg/s dengan penurunan entalpi 300 kJ/kg. Uap yang dihasilkan memiliki kenaikan entalpi 2.400 kJ/kg; abaikan rugi panas. Hitung laju produksi uap. Jawaban: Q̇ = 120 MW dan ṁs = 120.000/2.400 = 50 kg/s.</p>
+  <h4>Batas Cakupan</h4><p>Fokus terbatas pada analisis koordinasi distributed control system (dcs) antara blok gt, hrsg, dan st dalam lingkup sistem kontrol, proteksi, dan otomasi pltgu tanpa menggantikan standar desain rinci pabrikan atau prosedur komisioning lapangan.</p>
+  <h4>Keterkaitan</h4><p>Melanjutkan pembahasan A. Filosofi kontrol beban dasar (base load) dan pengaturan temperatur buang (exhaust temp) sebagai fondasi analitis bagi subbab selanjutnya pada Bab 16: Sistem Kontrol, Proteksi, dan Otomasi PLTGU.</p>
+  <h4>Kesalahan umum</h4><p>Mengabaikan pengaruh ketidakidealan, kondisi batas lingkungan, atau satuan SI secara konsisten saat mengevaluasi koordinasi distributed control system (dcs) antara blok gt, hrsg, dan st, sehingga menimbulkan galat estimasi daya maupun efisiensi termal.</p>
   </details>
-
   <details>
-  <summary><h3>C. Pertanyaan terbuka terkait efisiensi puncak dan praktis</h3></summary>
-
+  <summary><h3>C. Sistem proteksi overspeed, vibrasi poros, dan flame failure</h3></summary>
+  <p><strong>Catatan:</strong> Buat diagram logika proteksi yang memisahkan deteksi overspeed, vibrasi tinggi, dan flame failure dari kendali operasi normal, lalu menunjukkan keluaran trip dan isolasi bahan bakar. Tambahkan ilustrasi posisi sensor vibrasi pada poros dan detektor nyala pada ruang bakar.</p>
   <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan efisiensi puncak dan praktis secara tepat dalam rangkaian batas keabsahan uraian tentang efisiensi puncak dan praktis. Tujuan ini terukur dari langkah tertulis yang lengkap pada soal setara mengenai efisiensi puncak — bukan dari jawaban akhir yang ditebak tanpa alasan.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok pertanyaan terbuka terkait efisiensi puncak dalam batas keabsahan uraian tentang efisiensi puncak dan praktis</li>
-    <li>Pokok praktis pada subbab ini</li>
-    <li>Kerangka: efisiensi termal PLTU batubara umumnya 35-40%; dimensi hitung terkait: faktor kapasitas menimbang keluaran nyata terhadap terpasang</li>
-    <li>Fokus bahasan: batas penggunaannya di luar konteks bab ini</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Subbab ini membuka dengan menegaskan arti efisiensi puncak dan praktis sebagaimana dirumuskan pakem kelompok Pembangkit Daya Termal dan Mesin Energi Terbarukan: feedwater heater regeneratif menaikkan efisiensi beberapa persen. Pembaca dikenalkan pada kosakata pokoknya — efisiensi puncak; praktis — beserta notasi penulisannya sebelum masuk ke pengerjaan. Bila satu lambang muncul dalam dua konteks di batas keabsahan uraian tentang efisiensi puncak dan praktis, perbedaannya ditandai secara eksplisit agar tidak terbawa keliru ke subbab berikutnya.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Kaidah hitung yang mengatur efisiensi puncak dan praktis diringkas oleh pakem kelompok berikut: efisiensi termal PLTU batubara umumnya 35-40%. Subbab ini menurunkan kaidah itu dari definisi, lalu memakainya dalam prosedur baku berikut.</p>
-  <ul>
-    <li>Berangkat dari definisi efisiensi puncak dan praktis pada label sebelumnya, tuliskan hubungan yang menghubungkan besaran diketahui dengan yang ditanyakan.</li>
-    <li>Susun data ke bentuk yang diminta kaidah (samakan satuan, rapikan tanda, kelompokkan suku sejenis bila ada).</li>
-    <li>Jalankan prosedur baris demi baris; di setiap pergantian baris, sebutkan kaidah yang dipakai agar pengerjaan dapat diaudit.</li>
-    <li>Nilai hasil dengan dua cara: taksiran kewajaran dan pengerjaan balik dari jawaban menuju data awal.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Contoh terpandu pada subbab ini menuntaskan satu kasus efisiensi puncak dari awal sampai akhir: rumusan soal, penerapan pakem Rankine: pompa, boiler, turbin, kondensor pada efisiensi puncak dan praktis, sampai penafsiran hasil — setiap baris hitungan diberi keterangan kaidah yang sedang dipakai.</p>
-  <ul>
-    <li>Kerjakan soal dengan pola contoh tetapi data efisiensi puncak yang baru; kunci hanya memuat hasil akhir, jadi langkah harus ditulis lengkap.</li>
-    <li>Buat satu soal setara tentang efisiensi puncak dan praktis dari konteks bab ini, tukarkan dengan pembaca lain, dan nilai pengerjaannya memakai daftar periksa subbab ini.</li>
-    <li>Tutup subbab dengan satu soal campuran yang memadukan subbab ini dengan subbab sebelumnya dalam bab yang sama.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Subbab ini hanya membahas pokok pada judulnya dalam batas keabsahan uraian tentang efisiensi puncak dan praktis. Ruang subbab sebelumnya ("Batas keabsahan dan kegagalan model efisiensi puncak dan praktis") dan subbab berikutnya ("Teknik pengukuran yang terkait dengan efisiensi puncak dan praktis") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Batas keabsahan dan kegagalan model efisiensi puncak dan praktis" sebagai bekal masuk; tanpa bekal itu, efisiensi puncak dan praktis kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Teknik pengukuran yang terkait dengan efisiensi puncak dan praktis", yang memakai pokok ini sebagai langkah awal pengerjaannya. Kedudukan subbab ini pada cabang Konversi Energi dan Termofluida ditopang oleh pakem siklus Brayton untuk turbin gas; gabungan dengan Rankine; dari simpul itulah jalur belajar diteruskan ke pokok lain yang memakai hasil efisiensi puncak dan praktis sebagai bahan mentahnya.</p>
-
+  <h4>Tujuan</h4><p>Pembaca mampu menganalisis prinsip fisis dan parameter desain pada sistem proteksi overspeed, vibrasi poros, dan flame failure serta menghubungkannya dengan kinerja sistem pembangkit gas dan siklus gabungan (GTCC).</p>
+  <h4>Poin bahasan</h4><p>Prinsip mesin dan sistem pembangkit termal dirujuk pada Nag (2017); dasar energi dan kerja poros dijelaskan oleh Çengel, Boles, dan Kanoğlu (2019).</p>
+  <h4>Definisi &amp; notasi</h4><p>Proteksi overspeed mendeteksi kenaikan putaran rotor di atas batas aman dan memerintahkan pemutusan bahan bakar atau tindakan trip sesuai desain, sebab energi kinetik rotor meningkat sebanding kuadrat kecepatan sudut, E = ½Iω². Pemantauan vibrasi poros menggunakan sensor perpindahan, kecepatan, atau percepatan untuk mengenali perubahan kondisi bantalan, ketakseimbangan, ketidakselarasan, maupun gejala mekanis lain; interpretasi harus mempertimbangkan lokasi sensor dan komponen frekuensi (Nag, 2017).</p>
+  <h4>Rumus &amp; prosedur</h4><p>Flame failure dideteksi dengan perangkat pemantau nyala yang sesuai, kemudian logika keselamatan mengisolasi bahan bakar untuk mencegah akumulasi bahan bakar tak terbakar. Setelan alarm dan trip harus didasarkan pada desain, analisis risiko, serta persyaratan pabrikan, dengan pemisahan yang memadai antara kendali normal dan proteksi keselamatan.</p>
+  <h4>Contoh &amp; latihan</h4><p>Rotor dengan momen inersia 2.000 kg·m² berputar pada 3.000 rpm. Hitung energi kinetiknya, lalu hitung energi pada 3.300 rpm dan persentase kenaikannya. Jawaban: ω₁ = 314,16 rad/s, E₁ ≈ 98,7 MJ; ω₂ = 345,58 rad/s, E₂ ≈ 119,4 MJ; kenaikan ≈ 21,0%.</p>
+  <h4>Batas Cakupan</h4><p>Fokus terbatas pada analisis sistem proteksi overspeed, vibrasi poros, dan flame failure dalam lingkup sistem kontrol, proteksi, dan otomasi pltgu tanpa menggantikan standar desain rinci pabrikan atau prosedur komisioning lapangan.</p>
+  <h4>Keterkaitan</h4><p>Melanjutkan pembahasan B. Koordinasi Distributed Control System (DCS) antara blok GT, HRSG, dan ST sebagai fondasi analitis bagi subbab selanjutnya pada Bab 16: Sistem Kontrol, Proteksi, dan Otomasi PLTGU.</p>
+  <h4>Kesalahan umum</h4><p>Mengabaikan pengaruh ketidakidealan, kondisi batas lingkungan, atau satuan SI secara konsisten saat mengevaluasi sistem proteksi overspeed, vibrasi poros, dan flame failure, sehingga menimbulkan galat estimasi daya maupun efisiensi termal.</p>
   </details>
-
   <details>
-  <summary><h3>D. Teknik pengukuran yang terkait dengan efisiensi puncak dan praktis</h3></summary>
-
+  <summary><h3>D. Deteksi dini gangguan melalui pemantauan kondisi dan diagnostik digital</h3></summary>
+  <p><strong>Catatan:</strong> Buat grafik tren waktu vibrasi dengan data pengukuran, garis ambang analisis, dan proyeksi linear yang dibedakan jelas dari data aktual. Sertakan diagram alir akuisisi data, validasi sensor, koreksi kondisi operasi, deteksi anomali, dan penilaian teknisi.</p>
   <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan efisiensi puncak dan praktis secara tepat dalam rangkaian batas keabsahan uraian tentang efisiensi puncak dan praktis. Pembaca dinyatakan tuntas bila sanggup memeriksa kewajaran hasil efisiensi puncak dan menunjukkan letak kekeliruan pada pengerjaan yang sengaja dibuat menyimpang.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok teknik pengukuran yang terkait dengan efisiensi puncak dalam batas keabsahan uraian tentang efisiensi puncak dan praktis</li>
-    <li>Pokok praktis pada subbab ini</li>
-    <li>Kerangka: feedwater heater regeneratif menaikkan efisiensi beberapa persen; kerangka kerja terkait: faktor kapasitas menimbang keluaran nyata terhadap terpasang</li>
-    <li>Fokus bahasan: penerapannya pada contoh dalam bab yang sama</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Definisi kerja yang dipakai sejak subbab ini: efisiensi puncak dan praktis dipahami mengikuti pakem kelompok Pembangkit Daya Termal dan Mesin Energi Terbarukan — feedwater heater regeneratif menaikkan efisiensi beberapa persen. Unsur istilah yang menyusunnya (efisiensi puncak; praktis) diurai lebih dulu, sebab kekeliruan pada batas keabsahan uraian tentang efisiensi puncak dan praktis umumnya berawal dari istilah yang tertukar. Setiap lambang diperkenalkan bersama nama besaran dan satuannya, lalu dipertahankan maknanya sampai bab berakhir.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Prosedur pada efisiensi puncak dan praktis bertumpu pada pakem kelompok ini: efisiensi termal PLTU batubara umumnya 35-40%. Setiap pemakaiannya ditulis sebagai urutan langkah yang dapat diperiksa ulang oleh pembaca lain.</p>
-  <ul>
-    <li>Tulis ulang soal efisiensi puncak dan praktis dengan kalimat sendiri: apa datanya, apa yang dicari.</li>
-    <li>Periksa syarat berlakunya pakem pada data tersebut dan tuliskan alasan pemilihan kaidahnya di tepi pengerjaan.</li>
-    <li>Kerjakan substitusi tahap demi tahap tanpa melompat baris, jaga konsistensi satuan dan tanda pada setiap baris.</li>
-    <li>Tutup dengan uji balik: cocokkan hasil terhadap taksiran awal dan terhadap bunyi pertanyaan semula.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Satu contoh penuh membuka subbab ini: dari situasi batas keabsahan uraian tentang efisiensi puncak dan praktis diambil kasus yang memuat efisiensi puncak, lalu efisiensi puncak dan praktis dikerjakan mengikuti pakem superheat dan reheat menaikkan suhu rata-rata penambahan kalor sampai diperoleh hasil yang ditafsirkan maknanya dalam situasi tersebut.</p>
-  <ul>
-    <li>Latihan meniru: selesaikan kasus sejajar dengan mengganti data efisiensi puncak dari contoh, tanpa mengubah urutan langkahnya.</li>
-    <li>Latihan mengubah: susun ulang kasusnya sehingga efisiensi puncak dan praktis harus dimulai dari besaran yang berbeda, dan jelaskan penyesuaian langkahnya.</li>
-    <li>Latihan menilai: bandingkan dua pengerjaan yang sama-sama sampai ke jawaban; tentukan mana yang alasannya sah dan tulis dasar penilaiannya.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Subbab ini hanya membahas pokok pada judulnya dalam batas keabsahan uraian tentang efisiensi puncak dan praktis. Ruang subbab sebelumnya ("Pertanyaan terbuka terkait efisiensi puncak dan praktis") dan subbab berikutnya ("Perbandingan dengan pendekatan lain dalam efisiensi puncak dan praktis") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Pertanyaan terbuka terkait efisiensi puncak dan praktis" sebagai bekal masuk; tanpa bekal itu, efisiensi puncak dan praktis kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Perbandingan dengan pendekatan lain dalam efisiensi puncak dan praktis", yang memakai pokok ini sebagai langkah awal pengerjaannya. Dalam susunan cabang Konversi Energi dan Termofluida, subbab ini menempati simpul yang menghubungkan batas keabsahan uraian tentang efisiensi puncak dan praktis dengan pakem PLTA mengubah head dan debit menjadi daya rho g Q H; menguasainya membuat pakem-pakem tetangga dalam bab ini terbaca sebagai satu kesatuan.</p>
-
-  <h4>Kesalahan umum</h4>
-  <p>Pada efisiensi puncak dan praktis, kekeliruan khas pembaca adalah tertukar antara efisiensi puncak dan praktis, serta lalai menuliskan satuan atau tanda pada hasil antara. Karena itu subbab ini meletakkan dua pengerjaan berdampingan — yang keliru dan yang benar — dan meminta pembaca menemukan baris pertama yang menyimpang sebelum membaca perbaikannya.</p>
-
+  <h4>Tujuan</h4><p>Pembaca mampu menganalisis prinsip fisis dan parameter desain pada deteksi dini gangguan melalui pemantauan kondisi dan diagnostik digital serta menghubungkannya dengan kinerja sistem pembangkit gas dan siklus gabungan (GTCC).</p>
+  <h4>Poin bahasan</h4><p>Pendekatan neraca energi dan efisiensi dapat menggunakan Çengel, Boles, dan Kanoğlu (2019), sementara konteks komponen pembangkit mengacu pada Nag (2017).</p>
+  <h4>Definisi &amp; notasi</h4><p>Pemantauan kondisi menggabungkan data vibrasi, temperatur bantalan, tekanan, aliran, komposisi gas buang, dan parameter listrik untuk menemukan penyimpangan sebelum berkembang menjadi gangguan fungsi. Diagnostik membandingkan data terhadap garis dasar yang dikoreksi terhadap beban dan kondisi lingkungan, sebab perubahan beban dapat menimbulkan perubahan sinyal yang bukan merupakan kerusakan (Nag, 2017).</p>
+  <h4>Rumus &amp; prosedur</h4><p>Tren, laju perubahan, korelasi antarsensor, serta pemeriksaan kualitas data lebih informatif daripada satu ambang alarm yang berdiri sendiri. Model digital dapat memperkirakan kinerja termodinamika, misalnya perubahan daya atau efisiensi, tetapi hasilnya harus divalidasi terhadap instrumen dan batas ketidakpastian.</p>
+  <h4>Contoh &amp; latihan</h4><p>Amplitudo vibrasi bantalan naik dari 2,0 mm/s menjadi 3,2 mm/s selama 6 jam. Asumsikan kenaikan linear dan gunakan 4,0 mm/s sebagai ambang analisis dalam soal ini. Hitung laju kenaikan dan waktu perkiraan untuk mencapai ambang jika tren berlanjut. Jawaban: 0,20 mm/s per jam dan 4 jam dari pengukuran terakhir; ini proyeksi matematis, bukan setelan trip universal.</p>
+  <h4>Batas Cakupan</h4><p>Fokus terbatas pada analisis deteksi dini gangguan melalui pemantauan kondisi dan diagnostik digital dalam lingkup sistem kontrol, proteksi, dan otomasi pltgu tanpa menggantikan standar desain rinci pabrikan atau prosedur komisioning lapangan.</p>
+  <h4>Keterkaitan</h4><p>Melanjutkan pembahasan C. Sistem proteksi overspeed, vibrasi poros, dan flame failure sebagai fondasi analitis bagi subbab selanjutnya pada Bab 16: Sistem Kontrol, Proteksi, dan Otomasi PLTGU.</p>
+  <h4>Kesalahan umum</h4><p>Mengabaikan pengaruh ketidakidealan, kondisi batas lingkungan, atau satuan SI secara konsisten saat mengevaluasi deteksi dini gangguan melalui pemantauan kondisi dan diagnostik digital, sehingga menimbulkan galat estimasi daya maupun efisiensi termal.</p>
   </details>
-
   <details>
-  <summary><h3>E. Perbandingan dengan pendekatan lain dalam efisiensi puncak dan praktis</h3></summary>
-
+  <summary><h3>E. Manajemen peralihan operasi dari siklus gabungan ke siklus terbuka</h3></summary>
+  <p><strong>Catatan:</strong> Buat diagram urutan konseptual transisi yang memperlihatkan status GT, HRSG, ST, katup uap, dan batas pemantauan, tanpa menetapkan urutan operasi universal. Tambahkan diagram batang daya bersih sebelum dan sesudah peralihan dengan kontribusi GT, ST, dan beban bantu dipisahkan.</p>
   <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan efisiensi puncak dan praktis secara tepat dalam rangkaian batas keabsahan uraian tentang efisiensi puncak dan praktis. Pada akhir subbab, pembaca sanggup membedakan efisiensi puncak dari praktis dan memilih pendekatan yang tepat untuk masing-masing di dalam batas keabsahan uraian tentang efisiensi puncak dan praktis.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok perbandingan dengan pendekatan lain dalam efisiensi puncak dalam batas keabsahan uraian tentang efisiensi puncak dan praktis</li>
-    <li>Pokok praktis pada subbab ini</li>
-    <li>Kerangka: PLTA mengubah head dan debit menjadi daya rho g Q H; dimensi hitung terkait: faktor kapasitas menimbang keluaran nyata terhadap terpasang</li>
-    <li>Fokus bahasan: cara memeriksa kebenaran hasil pada pokok ini</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Pengertian pokok yang dikunci di subbab ini ialah efisiensi puncak dan praktis, dibaca persis dalam pakem kelompok Pembangkit Daya Termal dan Mesin Energi Terbarukan: efisiensi termal PLTU batubara umumnya 35-40%. Pembaca dikenalkan pada kosakata pokoknya — efisiensi puncak; praktis — beserta notasi penulisannya sebelum masuk ke pengerjaan. Bila satu lambang muncul dalam dua konteks di batas keabsahan uraian tentang efisiensi puncak dan praktis, perbedaannya ditandai secara eksplisit agar tidak terbawa keliru ke subbab berikutnya.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Rumus tumpuan subbab ini adalah pakem kelompok berikut: feedwater heater regeneratif menaikkan efisiensi beberapa persen. Hubungan itu dipakai hanya setelah syarat pada data terpenuhi, bukan dihafal lepas dari konteks efisiensi puncak dan praktis.</p>
-  <ul>
-    <li>Catat besaran yang diketahui dan yang ditanyakan pada efisiensi puncak dan praktis, lengkap dengan satuan dan tandanya.</li>
-    <li>Tentukan kaidah dari pakem di atas yang syaratnya cocok dengan data; bila syaratnya tidak terpenuhi, kembali ke definisi pada label sebelumnya.</li>
-    <li>Ganti nilai ke dalam rumus selangkah demi selangkah — satu baris untuk satu operasi — supaya titik kekeliruan mudah dilacak.</li>
-    <li>Periksa hasil dengan taksiran kasar dan dengan memasukkannya kembali ke hubungan awal; hasil baru diterima bila kedua pemeriksaan itu lolos.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Contoh yang dikerjakan sampai tuntas memakai sebuah soal terstruktur tentang batas keabsahan uraian tentang efisiensi puncak dan praktis yang memuat efisiensi puncak: diketahui dan ditanyakan ditulis lebih dulu, pakem superheat dan reheat menaikkan suhu rata-rata penambahan kalor diterapkan pada efisiensi puncak dan praktis baris demi baris disertai alasan tiap langkah, dan hasil akhirnya ditafsirkan kembali ke bunyi soal — tidak berhenti pada angka.</p>
-  <ul>
-    <li>Soal tiruan: kerjakan kembali contoh dengan data pada efisiensi puncak diganti; selesaikan sebelum membuka pembahasan.</li>
-    <li>Soal ubahan: tukar besaran yang ditanyakan pada efisiensi puncak dan praktis, lalu tunjukkan langkah mana yang berubah karenanya.</li>
-    <li>Soal penalaran: periksa pengerjaan teman yang disediakan di subbab ini, temukan baris pertamanya yang keliru, dan perbaiki dengan alasan tertulis.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Subbab ini hanya membahas pokok pada judulnya dalam batas keabsahan uraian tentang efisiensi puncak dan praktis. Ruang subbab sebelumnya ("Teknik pengukuran yang terkait dengan efisiensi puncak dan praktis") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Teknik pengukuran yang terkait dengan efisiensi puncak dan praktis" sebagai bekal masuk; tanpa bekal itu, efisiensi puncak dan praktis kehilangan titik berangkatnya. Sebagai subbab penutup bab, pokok ini merangkum bekal batas keabsahan uraian tentang efisiensi puncak dan praktis untuk dipakai pada bab berikutnya, "Sejarah perkembangan pemahaman tentang operasi sederhana dan gabungan". Pada peta cabang Konversi Energi dan Termofluida, pokok ini bertumpu pada pakem faktor kapasitas menimbang keluaran nyata terhadap terpasang dan menjadi prasyarat membaca pakem lain dalam bab yang sama.</p>
-
+  <h4>Tujuan</h4><p>Pembaca mampu menganalisis prinsip fisis dan parameter desain pada manajemen peralihan operasi dari siklus gabungan ke siklus terbuka serta menghubungkannya dengan kinerja sistem pembangkit gas dan siklus gabungan (GTCC).</p>
+  <h4>Poin bahasan</h4><p>Analisis siklus gabungan dan konversi energi mengikuti Nag (2017) serta prinsip neraca energi Çengel, Boles, dan Kanoğlu (2019).</p>
+  <h4>Definisi &amp; notasi</h4><p>Peralihan dari siklus gabungan ke siklus terbuka mengubah pemanfaatan gas buang: pada siklus gabungan, panasnya menghasilkan uap di HRSG untuk ST, sedangkan pada operasi siklus terbuka panas tersebut dilepas tanpa menghasilkan daya siklus uap. Urutan transisi harus menjaga operasi GT, mengendalikan aliran dan temperatur HRSG, serta menangani kondisi ST dan sistem uap sesuai rancangan instalasi (Nag, 2017).</p>
+  <h4>Rumus &amp; prosedur</h4><p>Neraca daya total berubah dari Ẇnet = ẆGT + ẆST − Ẇaux menjadi keluaran yang terutama berasal dari GT setelah kontribusi ST berkurang atau dihentikan. Perubahan tekanan, temperatur, dan aliran uap harus dikelola agar tidak menimbulkan kejutan termal, gangguan level drum, atau kondisi proteksi yang tidak diinginkan.</p>
+  <h4>Contoh &amp; latihan</h4><p>Pada operasi siklus gabungan, GT menghasilkan 250 MW, ST menghasilkan 110 MW, dan beban bantu 10 MW. Setelah transisi ke siklus terbuka, GT menghasilkan 245 MW, ST tidak menghasilkan daya, dan beban bantu menjadi 6 MW. Hitung daya bersih sebelum dan sesudah transisi serta penurunannya. Jawaban: sebelum 350 MW; sesudah 239 MW; penurunan 111 MW.</p>
+  <h4>Batas Cakupan</h4><p>Fokus terbatas pada analisis manajemen peralihan operasi dari siklus gabungan ke siklus terbuka dalam lingkup sistem kontrol, proteksi, dan otomasi pltgu tanpa menggantikan standar desain rinci pabrikan atau prosedur komisioning lapangan.</p>
+  <h4>Keterkaitan</h4><p>Melanjutkan pembahasan D. Deteksi dini gangguan melalui pemantauan kondisi dan diagnostik digital sebagai fondasi analitis bagi subbab selanjutnya pada Bab 16: Sistem Kontrol, Proteksi, dan Otomasi PLTGU.</p>
+  <h4>Kesalahan umum</h4><p>Mengabaikan pengaruh ketidakidealan, kondisi batas lingkungan, atau satuan SI secara konsisten saat mengevaluasi manajemen peralihan operasi dari siklus gabungan ke siklus terbuka, sehingga menimbulkan galat estimasi daya maupun efisiensi termal.</p>
   </details>
-
 </details>
 
 <details>
-<summary><h2>Bab 17: Sejarah perkembangan pemahaman tentang operasi sederhana dan gabungan</h2></summary>
-
-<p><em>Konteks bab:</em> Bab ini merupakan satu rangkaian bahasan dalam buku "Pembangkit Gas dan Siklus Gabungan: GTCC" (Bidang Teknik Mesin, cabang Konversi Energi dan Termofluida, kelompok Pembangkit Daya Termal dan Mesin Energi Terbarukan). Isi bab bergerak melalui bukti, data, dan contoh pendukung operasi sederhana dan gabungan; Penerapan operasi sederhana dan gabungan pada kasus nyata; Sejarah singkat pemahaman tentang operasi sederhana dan gabungan; Teknik pengukuran yang terkait dengan operasi sederhana dan gabungan. Uraian lengkapnya mengikuti Batas Cakupan buku yang tertulis pada awal berkas, dengan sejarah perkembangan pemahaman tentang operasi sederhana dan gabungan sebagai benang merah bahasannya.</p>
-
+<summary><h2>Bab 17: Studi Kasus Unit PLTG dan PLTGU di Indonesia</h2></summary>
+<p><strong>Catatan:</strong> Bab ini menghubungkan prinsip siklus gabungan dengan kondisi operasi pembangkit di Indonesia, khususnya kebutuhan sistem Jawa–Bali dan iklim tropis. Pembahasan bergerak dari profil operasi dan pengaruh cuaca menuju pasokan bahan bakar, dispatch, kontribusi transisi energi, serta keandalan dan pemeliharaan. Data numerik yang tidak ditetapkan sebagai data resmi diperlakukan sebagai asumsi studi, bukan sebagai catatan operasi unit tertentu. Kerangka analisisnya membantu pembaca menilai keputusan operasi dan perancangan secara termodinamika serta praktis.</p>
   <details>
-  <summary><h3>A. Bukti, data, dan contoh pendukung operasi sederhana dan gabungan</h3></summary>
-
+  <summary><h3>A. Profil operasional pembangkit siklus gabungan di sistem Jawa–Bali</h3></summary>
+  <p><strong>Catatan:</strong> Buat diagram alir satu konfigurasi PLTGU yang menunjukkan turbin gas, HRSG, turbin uap, kondensor, dan aliran daya bersih. Tambahkan grafik konseptual daya total dan efisiensi terhadap beban, dengan keterangan bahwa kurva bukan data unit tertentu.</p>
   <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan operasi sederhana dan gabungan secara tepat dalam rangkaian sejarah perkembangan pemahaman tentang operasi sederhana dan gabungan. Pada akhir subbab, pembaca sanggup membedakan operasi sederhana dari gabungan dan memilih pendekatan yang tepat untuk masing-masing di dalam sejarah perkembangan pemahaman tentang operasi sederhana dan gabungan.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok bukti dalam sejarah perkembangan pemahaman tentang operasi sederhana dan gabungan</li>
-    <li>Pokok data pada subbab ini</li>
-    <li>Pokok dan contoh pendukung operasi sederhana pada subbab ini</li>
-    <li>Kerangka: faktor kapasitas menimbang keluaran nyata terhadap terpasang; kerangka kerja terkait: efisiensi termal PLTU batubara umumnya 35-40%</li>
-    <li>Fokus bahasan: besaran penentu hasil pada pokok ini</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Pengertian pokok yang dikunci di subbab ini ialah operasi sederhana dan gabungan, dibaca persis dalam pakem kelompok Pembangkit Daya Termal dan Mesin Energi Terbarukan: siklus Brayton untuk turbin gas; gabungan dengan Rankine. Pembaca dikenalkan pada kosakata pokoknya — operasi sederhana; gabungan — beserta notasi penulisannya sebelum masuk ke pengerjaan. Bila satu lambang muncul dalam dua konteks di sejarah perkembangan pemahaman tentang operasi sederhana dan gabungan, perbedaannya ditandai secara eksplisit agar tidak terbawa keliru ke subbab berikutnya.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Rumus tumpuan subbab ini adalah pakem kelompok berikut: feedwater heater regeneratif menaikkan efisiensi beberapa persen. Hubungan itu dipakai hanya setelah syarat pada data terpenuhi, bukan dihafal lepas dari konteks operasi sederhana dan gabungan.</p>
-  <ul>
-    <li>Catat besaran yang diketahui dan yang ditanyakan pada operasi sederhana dan gabungan, lengkap dengan satuan dan tandanya.</li>
-    <li>Tentukan kaidah dari pakem di atas yang syaratnya cocok dengan data; bila syaratnya tidak terpenuhi, kembali ke definisi pada label sebelumnya.</li>
-    <li>Ganti nilai ke dalam rumus selangkah demi selangkah — satu baris untuk satu operasi — supaya titik kekeliruan mudah dilacak.</li>
-    <li>Periksa hasil dengan taksiran kasar dan dengan memasukkannya kembali ke hubungan awal; hasil baru diterima bila kedua pemeriksaan itu lolos.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Contoh yang dikerjakan sampai tuntas memakai sebuah soal terstruktur tentang sejarah perkembangan pemahaman tentang operasi sederhana dan gabungan yang memuat operasi sederhana: diketahui dan ditanyakan ditulis lebih dulu, pakem Rankine: pompa, boiler, turbin, kondensor diterapkan pada operasi sederhana dan gabungan baris demi baris disertai alasan tiap langkah, dan hasil akhirnya ditafsirkan kembali ke bunyi soal — tidak berhenti pada angka.</p>
-  <ul>
-    <li>Soal tiruan: kerjakan kembali contoh dengan data pada operasi sederhana diganti; selesaikan sebelum membuka pembahasan.</li>
-    <li>Soal ubahan: tukar besaran yang ditanyakan pada operasi sederhana dan gabungan, lalu tunjukkan langkah mana yang berubah karenanya.</li>
-    <li>Soal penalaran: periksa pengerjaan teman yang disediakan di subbab ini, temukan baris pertamanya yang keliru, dan perbaiki dengan alasan tertulis.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Subbab ini hanya membahas pokok pada judulnya dalam sejarah perkembangan pemahaman tentang operasi sederhana dan gabungan. Ruang subbab berikutnya ("Penerapan operasi sederhana dan gabungan pada kasus nyata") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Sebagai subbab pembuka, operasi sederhana dan gabungan meletakkan bekal bagi seluruh rangkaian sejarah perkembangan pemahaman tentang operasi sederhana dan gabungan. Ke depan, hasilnya diteruskan ke "Penerapan operasi sederhana dan gabungan pada kasus nyata", yang memakai pokok ini sebagai langkah awal pengerjaannya. Pada peta cabang Konversi Energi dan Termofluida, pokok ini bertumpu pada pakem superheat dan reheat menaikkan suhu rata-rata penambahan kalor dan menjadi prasyarat membaca pakem lain dalam bab yang sama.</p>
-
-  <h4>Kesalahan umum</h4>
-  <p>Kekeliruan yang paling sering muncul pada operasi sederhana dan gabungan ialah melompat ke hitungan sebelum memeriksa syarat kaidah yang dipakai (feedwater heater regeneratif menaikkan efisiensi beberapa persen); hasilnya tampak rapi padahal tidak berlaku. Subbab ini menandai titik periksa syarat itu secara eksplisit dan menampilkan satu pengerjaan keliru yang lalu diperbaiki baris demi baris.</p>
-
+  <h4>Tujuan</h4><p>Pembaca mampu menganalisis prinsip fisis dan parameter desain pada profil operasional pembangkit siklus gabungan di sistem jawa–bali serta menghubungkannya dengan kinerja sistem pembangkit gas dan siklus gabungan (GTCC).</p>
+  <h4>Poin bahasan</h4><p>Kerangka neraca energi dan siklus Brayton–Rankine ini konsisten dengan pembahasan pembangkit daya pada Nag (2017) serta termodinamika sistem aliran tunak pada Çengel, Boles, dan Kanoğlu (2019).</p>
+  <h4>Definisi &amp; notasi</h4><p>Profil operasi PLTGU dipengaruhi oleh beban bersih sistem, batas minimum operasi, laju ramp, dan ketersediaan unit gas serta uap. Pada konfigurasi satu poros atau multi-poros, gas buang turbin gas memasok kalor ke HRSG sehingga keluaran unit uap mengikuti kondisi termal dan pola operasi turbin gas (Nag, 2017).</p>
+  <h4>Rumus &amp; prosedur</h4><p>Efisiensi listrik bersih dapat ditulis sebagai $\eta_{th}=P_{net}/(\dot{m}_f LHV)$, dengan $P_{net}$ dalam MW, laju bahan bakar dalam kg/s, dan LHV dalam kJ/kg. Perbandingan beban parsial perlu memperhitungkan konsumsi bantu, temperatur gas buang, dan penalti start-stop; angka operasi suatu unit harus diambil dari data operator yang terverifikasi.</p>
+  <h4>Contoh &amp; latihan</h4><p>Sebuah PLTGU hipotetis menghasilkan daya bersih 600 MW dengan konsumsi gas 30 kg/s dan LHV 48.000 kJ/kg. Hitung efisiensi bersih berbasis LHV. Jawaban: masukan bahan bakar = 30 × 48.000 = 1.440.000 kJ/s = 1.440 MW, sehingga $\eta_{th}=600/1.440=0,4167$, atau sekitar 41,7%.</p>
+  <h4>Batas Cakupan</h4><p>Fokus terbatas pada analisis profil operasional pembangkit siklus gabungan di sistem jawa–bali dalam lingkup studi kasus unit pltg dan pltgu di indonesia tanpa menggantikan standar desain rinci pabrikan atau prosedur komisioning lapangan.</p>
+  <h4>Keterkaitan</h4><p>Menjadi landasan konseptual awal pada Bab 17: Studi Kasus Unit PLTG dan PLTGU di Indonesia sebelum pendalaman teknis subbab-subbab berikutnya.</p>
+  <h4>Kesalahan umum</h4><p>Mengabaikan pengaruh ketidakidealan, kondisi batas lingkungan, atau satuan SI secara konsisten saat mengevaluasi profil operasional pembangkit siklus gabungan di sistem jawa–bali, sehingga menimbulkan galat estimasi daya maupun efisiensi termal.</p>
   </details>
-
   <details>
-  <summary><h3>B. Penerapan operasi sederhana dan gabungan pada kasus nyata</h3></summary>
-
+  <summary><h3>B. Adaptasi desain pembangkit terhadap temperatur ambien dan kelembapan tropis</h3></summary>
+  <p><strong>Catatan:</strong> Buat skema saluran masuk yang memperlihatkan filter, pendingin evaporatif atau chiller sebagai opsi, kompresor, dan jalur drainase kondensat. Sertakan grafik konseptual densitas udara terhadap temperatur pada tekanan tetap dan bedakan pengaruh kelembapan secara kualitatif.</p>
   <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan operasi sederhana dan gabungan secara tepat dalam rangkaian sejarah perkembangan pemahaman tentang operasi sederhana dan gabungan. Keberhasilan subbab ini tampak ketika pembaca mengerjakan ulang pokok operasi sederhana tanpa membuka contoh dan mampu menyebutkan syarat yang membuat pengerjaannya sah.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok penerapan operasi sederhana dalam sejarah perkembangan pemahaman tentang operasi sederhana dan gabungan</li>
-    <li>Pokok gabungan pada kasus nyata pada subbab ini</li>
-    <li>Kerangka: feedwater heater regeneratif menaikkan efisiensi beberapa persen; dimensi hitung terkait: siklus Brayton untuk turbin gas; gabungan dengan Rankine</li>
-    <li>Fokus bahasan: besaran penentu hasil pada pokok ini</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Pengertian pokok yang dikunci di subbab ini ialah operasi sederhana dan gabungan, dibaca persis dalam pakem kelompok Pembangkit Daya Termal dan Mesin Energi Terbarukan: siklus Brayton untuk turbin gas; gabungan dengan Rankine. Unsur istilah yang menyusunnya (operasi sederhana; gabungan) diurai lebih dulu, sebab kekeliruan pada sejarah perkembangan pemahaman tentang operasi sederhana dan gabungan umumnya berawal dari istilah yang tertukar. Setiap lambang diperkenalkan bersama nama besaran dan satuannya, lalu dipertahankan maknanya sampai bab berakhir.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Rumus tumpuan subbab ini adalah pakem kelompok berikut: faktor kapasitas menimbang keluaran nyata terhadap terpasang. Hubungan itu dipakai hanya setelah syarat pada data terpenuhi, bukan dihafal lepas dari konteks operasi sederhana dan gabungan.</p>
-  <ul>
-    <li>Catat besaran yang diketahui dan yang ditanyakan pada operasi sederhana dan gabungan, lengkap dengan satuan dan tandanya.</li>
-    <li>Tentukan kaidah dari pakem di atas yang syaratnya cocok dengan data; bila syaratnya tidak terpenuhi, kembali ke definisi pada label sebelumnya.</li>
-    <li>Ganti nilai ke dalam rumus selangkah demi selangkah — satu baris untuk satu operasi — supaya titik kekeliruan mudah dilacak.</li>
-    <li>Periksa hasil dengan taksiran kasar dan dengan memasukkannya kembali ke hubungan awal; hasil baru diterima bila kedua pemeriksaan itu lolos.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Contoh yang dikerjakan sampai tuntas memakai sebuah soal terstruktur tentang sejarah perkembangan pemahaman tentang operasi sederhana dan gabungan yang memuat operasi sederhana: diketahui dan ditanyakan ditulis lebih dulu, pakem feedwater heater regeneratif menaikkan efisiensi beberapa persen diterapkan pada operasi sederhana dan gabungan baris demi baris disertai alasan tiap langkah, dan hasil akhirnya ditafsirkan kembali ke bunyi soal — tidak berhenti pada angka.</p>
-  <ul>
-    <li>Soal tiruan: kerjakan kembali contoh dengan data pada operasi sederhana diganti; selesaikan sebelum membuka pembahasan.</li>
-    <li>Soal ubahan: tukar besaran yang ditanyakan pada operasi sederhana dan gabungan, lalu tunjukkan langkah mana yang berubah karenanya.</li>
-    <li>Soal penalaran: periksa pengerjaan teman yang disediakan di subbab ini, temukan baris pertamanya yang keliru, dan perbaiki dengan alasan tertulis.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Di sini sejarah perkembangan pemahaman tentang operasi sederhana dan gabungan dibatasi pada pokok judul subbab ini saja. Ruang subbab sebelumnya ("Bukti, data, dan contoh pendukung operasi sederhana dan gabungan") dan subbab berikutnya ("Sejarah singkat pemahaman tentang operasi sederhana dan gabungan") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Bukti, data, dan contoh pendukung operasi sederhana dan gabungan" sebagai bekal masuk; tanpa bekal itu, operasi sederhana dan gabungan kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Sejarah singkat pemahaman tentang operasi sederhana dan gabungan", yang memakai pokok ini sebagai langkah awal pengerjaannya. Pada peta cabang Konversi Energi dan Termofluida, pokok ini bertumpu pada pakem Rankine: pompa, boiler, turbin, kondensor dan menjadi prasyarat membaca pakem lain dalam bab yang sama.</p>
-
-  <h4>Kesalahan umum</h4>
-  <p>Kekeliruan yang paling sering muncul pada operasi sederhana dan gabungan ialah melompat ke hitungan sebelum memeriksa syarat kaidah yang dipakai (faktor kapasitas menimbang keluaran nyata terhadap terpasang); hasilnya tampak rapi padahal tidak berlaku. Subbab ini menandai titik periksa syarat itu secara eksplisit dan menampilkan satu pengerjaan keliru yang lalu diperbaiki baris demi baris.</p>
-
+  <h4>Tujuan</h4><p>Pembaca mampu menganalisis prinsip fisis dan parameter desain pada adaptasi desain pembangkit terhadap temperatur ambien dan kelembapan tropis serta menghubungkannya dengan kinerja sistem pembangkit gas dan siklus gabungan (GTCC).</p>
+  <h4>Poin bahasan</h4><p>Evaluasi desain perlu memisahkan pengaruh temperatur, kelembapan, dan konsumsi bantu dengan neraca energi dan data pabrikan, sesuai prinsip analisis properti campuran dan siklus pada Çengel, Boles, dan Kanoğlu (2019).</p>
+  <h4>Definisi &amp; notasi</h4><p>Kenaikan temperatur udara masuk kompresor umumnya menurunkan densitas udara dan laju massa yang dapat ditelan, sehingga daya turbin gas dapat turun pada kondisi geometri dan batas operasi yang sama. Kelembapan memengaruhi rasio massa uap air terhadap udara kering dan sifat campuran, sedangkan efeknya pada daya dan pembakaran bergantung pada desain mesin serta kondisi lingkungan (Nag, 2017).</p>
+  <h4>Rumus &amp; prosedur</h4><p>Untuk estimasi awal, densitas udara dapat didekati dengan $\rho=p/(RT)$; pada tekanan tetap, kenaikan $T$ menurunkan $\rho$. Pendinginan udara masuk dapat meningkatkan densitas, tetapi sistem pendingin menambah konsumsi bantu dan dapat menghadapi batas kondensasi, kualitas air, serta korosi.</p>
+  <h4>Contoh &amp; latihan</h4><p>Pada tekanan 100 kPa, hitung perkiraan densitas udara kering ideal pada 25 °C dan 35 °C dengan $R=287$ J/(kg·K). Jawaban: $T_1=298,15$ K memberi $\rho_1=100.000/(287×298,15)=1,168$ kg/m³; $T_2=308,15$ K memberi $\rho_2=1,131$ kg/m³, turun sekitar 3,2%.</p>
+  <h4>Batas Cakupan</h4><p>Fokus terbatas pada analisis adaptasi desain pembangkit terhadap temperatur ambien dan kelembapan tropis dalam lingkup studi kasus unit pltg dan pltgu di indonesia tanpa menggantikan standar desain rinci pabrikan atau prosedur komisioning lapangan.</p>
+  <h4>Keterkaitan</h4><p>Melanjutkan pembahasan A. Profil operasional pembangkit siklus gabungan di sistem Jawa–Bali sebagai fondasi analitis bagi subbab selanjutnya pada Bab 17: Studi Kasus Unit PLTG dan PLTGU di Indonesia.</p>
+  <h4>Kesalahan umum</h4><p>Mengabaikan pengaruh ketidakidealan, kondisi batas lingkungan, atau satuan SI secara konsisten saat mengevaluasi adaptasi desain pembangkit terhadap temperatur ambien dan kelembapan tropis, sehingga menimbulkan galat estimasi daya maupun efisiensi termal.</p>
   </details>
-
   <details>
-  <summary><h3>C. Sejarah singkat pemahaman tentang operasi sederhana dan gabungan</h3></summary>
-
+  <summary><h3>C. Tantangan pasokan gas pipa, LNG regasifikasi, dan keekonomian dispatch</h3></summary>
+  <p><strong>Catatan:</strong> Buat diagram rantai pasok pipa dan LNG yang berakhir pada sistem bahan bakar turbin gas, dengan penanda fasilitas regasifikasi dan kompresi. Sajikan tabel perbandingan biaya variabel hipotetis yang memisahkan harga gas, heat rate, biaya start, dan batasan dispatch.</p>
   <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan operasi sederhana dan gabungan secara tepat dalam rangkaian sejarah perkembangan pemahaman tentang operasi sederhana dan gabungan. Tujuan ini terukur dari langkah tertulis yang lengkap pada soal setara mengenai operasi sederhana — bukan dari jawaban akhir yang ditebak tanpa alasan.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok sejarah singkat pemahaman tentang operasi sederhana dalam sejarah perkembangan pemahaman tentang operasi sederhana dan gabungan</li>
-    <li>Pokok gabungan pada subbab ini</li>
-    <li>Kerangka: siklus Brayton untuk turbin gas; gabungan dengan Rankine; kerangka kerja terkait: Rankine: pompa, boiler, turbin, kondensor</li>
-    <li>Fokus bahasan: batas penggunaannya di luar konteks bab ini</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Definisi kerja yang dipakai sejak subbab ini: operasi sederhana dan gabungan dipahami mengikuti pakem kelompok Pembangkit Daya Termal dan Mesin Energi Terbarukan — siklus Brayton untuk turbin gas; gabungan dengan Rankine. Istilah penyusunnya — operasi sederhana; gabungan — didefinisikan satu per satu sebelum dipakai, dan istilah yang mirip tetapi berlainan makna ditegaskan batasnya terhadap pokok tetangga di dalam sejarah perkembangan pemahaman tentang operasi sederhana dan gabungan. Notasi serta singkatan ditulis lengkap saat pertama kali muncul (nama besaran, simbol, dan satuannya bila ada), kemudian dipakai secara konsisten sampai akhir bab; lambang yang sama tidak dibiarkan bergeser arti antar subbab.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Prosedur pada operasi sederhana dan gabungan bertumpu pada pakem kelompok ini: faktor kapasitas menimbang keluaran nyata terhadap terpasang. Setiap pemakaiannya ditulis sebagai urutan langkah yang dapat diperiksa ulang oleh pembaca lain.</p>
-  <ul>
-    <li>Tulis ulang soal operasi sederhana dan gabungan dengan kalimat sendiri: apa datanya, apa yang dicari.</li>
-    <li>Periksa syarat berlakunya pakem pada data tersebut dan tuliskan alasan pemilihan kaidahnya di tepi pengerjaan.</li>
-    <li>Kerjakan substitusi tahap demi tahap tanpa melompat baris, jaga konsistensi satuan dan tanda pada setiap baris.</li>
-    <li>Tutup dengan uji balik: cocokkan hasil terhadap taksiran awal dan terhadap bunyi pertanyaan semula.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Satu contoh penuh membuka subbab ini: dari situasi sejarah perkembangan pemahaman tentang operasi sederhana dan gabungan diambil kasus yang memuat operasi sederhana, lalu operasi sederhana dan gabungan dikerjakan mengikuti pakem feedwater heater regeneratif menaikkan efisiensi beberapa persen sampai diperoleh hasil yang ditafsirkan maknanya dalam situasi tersebut.</p>
-  <ul>
-    <li>Latihan meniru: selesaikan kasus sejajar dengan mengganti data operasi sederhana dari contoh, tanpa mengubah urutan langkahnya.</li>
-    <li>Latihan mengubah: susun ulang kasusnya sehingga operasi sederhana dan gabungan harus dimulai dari besaran yang berbeda, dan jelaskan penyesuaian langkahnya.</li>
-    <li>Latihan menilai: bandingkan dua pengerjaan yang sama-sama sampai ke jawaban; tentukan mana yang alasannya sah dan tulis dasar penilaiannya.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Subbab ini hanya membahas pokok pada judulnya dalam sejarah perkembangan pemahaman tentang operasi sederhana dan gabungan. Ruang subbab sebelumnya ("Penerapan operasi sederhana dan gabungan pada kasus nyata") dan subbab berikutnya ("Teknik pengukuran yang terkait dengan operasi sederhana dan gabungan") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Penerapan operasi sederhana dan gabungan pada kasus nyata" sebagai bekal masuk; tanpa bekal itu, operasi sederhana dan gabungan kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Teknik pengukuran yang terkait dengan operasi sederhana dan gabungan", yang memakai pokok ini sebagai langkah awal pengerjaannya. Dalam susunan cabang Konversi Energi dan Termofluida, subbab ini menempati simpul yang menghubungkan sejarah perkembangan pemahaman tentang operasi sederhana dan gabungan dengan pakem superheat dan reheat menaikkan suhu rata-rata penambahan kalor; menguasainya membuat pakem-pakem tetangga dalam bab ini terbaca sebagai satu kesatuan.</p>
-
-  <h4>Kesalahan umum</h4>
-  <p>Pada operasi sederhana dan gabungan, kekeliruan khas pembaca adalah tertukar antara operasi sederhana dan gabungan, serta lalai menuliskan satuan atau tanda pada hasil antara. Karena itu subbab ini meletakkan dua pengerjaan berdampingan — yang keliru dan yang benar — dan meminta pembaca menemukan baris pertama yang menyimpang sebelum membaca perbaikannya.</p>
-
+  <h4>Tujuan</h4><p>Pembaca mampu menganalisis prinsip fisis dan parameter desain pada tantangan pasokan gas pipa, lng regasifikasi, dan keekonomian dispatch serta menghubungkannya dengan kinerja sistem pembangkit gas dan siklus gabungan (GTCC).</p>
+  <h4>Poin bahasan</h4><p>Pendekatan neraca energi dan keekonomian pembangkit sejalan dengan Nag (2017), sedangkan nilai kontrak dan kondisi pasokan Indonesia harus bersumber dari data resmi yang dapat diverifikasi.</p>
+  <h4>Definisi &amp; notasi</h4><p>Pasokan gas pipa dan LNG regasifikasi dapat berbeda dalam tekanan pengiriman, fleksibilitas volume, biaya komoditas, serta kebutuhan kompresi dan fasilitas penerimaan. Untuk membandingkan dispatch, biaya bahan bakar per energi listrik dapat dihitung dari harga energi bahan bakar dikalikan heat rate; dengan heat rate dalam kJ/kWh dan harga dalam Rp/GJ, faktor konversi satuan harus diterapkan secara konsisten (Nag, 2017).</p>
+  <h4>Rumus &amp; prosedur</h4><p>Heat rate berhubungan dengan efisiensi melalui $HR=3.600/\eta_{th}$ kJ/kWh, bila efisiensi dinyatakan sebagai fraksi dan batas sistemnya sama. Keputusan dispatch juga perlu memasukkan biaya start, batas ramp, minimum up/down time, ketersediaan bahan bakar, dan biaya variabel operasi, bukan hanya harga gas sesaat.</p>
+  <h4>Contoh &amp; latihan</h4><p>Unit A memiliki heat rate 7.200 kJ/kWh dan gas berharga Rp150.000/GJ; unit B memiliki heat rate 7.500 kJ/kWh dan gas berharga Rp135.000/GJ. Abaikan biaya lain dan tentukan biaya bahan bakar per kWh. Jawaban: A = $7.200×150.000/1.000.000=Rp1.080$/kWh; B = $7.500×135.000/1.000.000=Rp1.012,5$/kWh, sehingga B lebih murah berdasarkan asumsi tersebut.</p>
+  <h4>Batas Cakupan</h4><p>Fokus terbatas pada analisis tantangan pasokan gas pipa, lng regasifikasi, dan keekonomian dispatch dalam lingkup studi kasus unit pltg dan pltgu di indonesia tanpa menggantikan standar desain rinci pabrikan atau prosedur komisioning lapangan.</p>
+  <h4>Keterkaitan</h4><p>Melanjutkan pembahasan B. Adaptasi desain pembangkit terhadap temperatur ambien dan kelembapan tropis sebagai fondasi analitis bagi subbab selanjutnya pada Bab 17: Studi Kasus Unit PLTG dan PLTGU di Indonesia.</p>
+  <h4>Kesalahan umum</h4><p>Mengabaikan pengaruh ketidakidealan, kondisi batas lingkungan, atau satuan SI secara konsisten saat mengevaluasi tantangan pasokan gas pipa, lng regasifikasi, dan keekonomian dispatch, sehingga menimbulkan galat estimasi daya maupun efisiensi termal.</p>
   </details>
-
   <details>
-  <summary><h3>D. Teknik pengukuran yang terkait dengan operasi sederhana dan gabungan</h3></summary>
-
+  <summary><h3>D. Peran PLTGU dalam mendukung target bauran energi dan transisi energi nasional</h3></summary>
+  <p><strong>Catatan:</strong> Buat diagram konseptual interaksi PLTGU dengan pembangkit surya dan angin, termasuk fungsi ramping dan cadangan daya tanpa mengklaim besaran kontribusi nasional. Tambahkan diagram batang emisi ilustratif per MWh dengan label jelas bahwa faktor emisi merupakan asumsi latihan.</p>
   <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan operasi sederhana dan gabungan secara tepat dalam rangkaian sejarah perkembangan pemahaman tentang operasi sederhana dan gabungan. Keberhasilan subbab ini tampak ketika pembaca mengerjakan ulang pokok operasi sederhana tanpa membuka contoh dan mampu menyebutkan syarat yang membuat pengerjaannya sah.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok teknik pengukuran yang terkait dengan operasi sederhana dalam sejarah perkembangan pemahaman tentang operasi sederhana dan gabungan</li>
-    <li>Pokok gabungan pada subbab ini</li>
-    <li>Kerangka: superheat dan reheat menaikkan suhu rata-rata penambahan kalor; dimensi hitung terkait: siklus Brayton untuk turbin gas; gabungan dengan Rankine</li>
-    <li>Fokus bahasan: penerapannya pada contoh dalam bab yang sama</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Subbab ini membuka dengan menegaskan arti operasi sederhana dan gabungan sebagaimana dirumuskan pakem kelompok Pembangkit Daya Termal dan Mesin Energi Terbarukan: siklus Brayton untuk turbin gas; gabungan dengan Rankine. Pembaca dikenalkan pada kosakata pokoknya — operasi sederhana; gabungan — beserta notasi penulisannya sebelum masuk ke pengerjaan. Bila satu lambang muncul dalam dua konteks di sejarah perkembangan pemahaman tentang operasi sederhana dan gabungan, perbedaannya ditandai secara eksplisit agar tidak terbawa keliru ke subbab berikutnya.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Kaidah hitung yang mengatur operasi sederhana dan gabungan diringkas oleh pakem kelompok berikut: efisiensi termal PLTU batubara umumnya 35-40%. Subbab ini menurunkan kaidah itu dari definisi, lalu memakainya dalam prosedur baku berikut.</p>
-  <ul>
-    <li>Berangkat dari definisi operasi sederhana dan gabungan pada label sebelumnya, tuliskan hubungan yang menghubungkan besaran diketahui dengan yang ditanyakan.</li>
-    <li>Susun data ke bentuk yang diminta kaidah (samakan satuan, rapikan tanda, kelompokkan suku sejenis bila ada).</li>
-    <li>Jalankan prosedur baris demi baris; di setiap pergantian baris, sebutkan kaidah yang dipakai agar pengerjaan dapat diaudit.</li>
-    <li>Nilai hasil dengan dua cara: taksiran kewajaran dan pengerjaan balik dari jawaban menuju data awal.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Contoh terpandu pada subbab ini menuntaskan satu kasus operasi sederhana dari awal sampai akhir: rumusan soal, penerapan pakem Rankine: pompa, boiler, turbin, kondensor pada operasi sederhana dan gabungan, sampai penafsiran hasil — setiap baris hitungan diberi keterangan kaidah yang sedang dipakai.</p>
-  <ul>
-    <li>Kerjakan soal dengan pola contoh tetapi data operasi sederhana yang baru; kunci hanya memuat hasil akhir, jadi langkah harus ditulis lengkap.</li>
-    <li>Buat satu soal setara tentang operasi sederhana dan gabungan dari konteks bab ini, tukarkan dengan pembaca lain, dan nilai pengerjaannya memakai daftar periksa subbab ini.</li>
-    <li>Tutup subbab dengan satu soal campuran yang memadukan subbab ini dengan subbab sebelumnya dalam bab yang sama.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Di sini sejarah perkembangan pemahaman tentang operasi sederhana dan gabungan dibatasi pada pokok judul subbab ini saja. Ruang subbab sebelumnya ("Sejarah singkat pemahaman tentang operasi sederhana dan gabungan") dan subbab berikutnya ("Perbandingan dengan pendekatan lain dalam operasi sederhana dan gabungan") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Sejarah singkat pemahaman tentang operasi sederhana dan gabungan" sebagai bekal masuk; tanpa bekal itu, operasi sederhana dan gabungan kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Perbandingan dengan pendekatan lain dalam operasi sederhana dan gabungan", yang memakai pokok ini sebagai langkah awal pengerjaannya. Kedudukan subbab ini pada cabang Konversi Energi dan Termofluida ditopang oleh pakem feedwater heater regeneratif menaikkan efisiensi beberapa persen; dari simpul itulah jalur belajar diteruskan ke pokok lain yang memakai hasil operasi sederhana dan gabungan sebagai bahan mentahnya.</p>
-
-  <h4>Kesalahan umum</h4>
-  <p>Notasi pada operasi sederhana dan gabungan rawan disalahbaca ketika lambang yang sama dipakai untuk dua makna berbeda saat konteksnya bergeser di dalam sejarah perkembangan pemahaman tentang operasi sederhana dan gabungan. Subbab ini menegaskan kembali arti tiap lambang saat pertama muncul, menekankan pakem efisiensi termal PLTU batubara umumnya 35-40%, dan menutup dengan daftar kekeliruan tulis yang wajib dihindari pembaca.</p>
-
+  <h4>Tujuan</h4><p>Pembaca mampu menganalisis prinsip fisis dan parameter desain pada peran pltgu dalam mendukung target bauran energi dan transisi energi nasional serta menghubungkannya dengan kinerja sistem pembangkit gas dan siklus gabungan (GTCC).</p>
+  <h4>Poin bahasan</h4><p>Penilaian kebijakan nasional harus menggunakan target dan data resmi yang mutakhir, sementara analisis termodinamika dapat menjelaskan konsekuensi teknis skenario operasi.</p>
+  <h4>Definisi &amp; notasi</h4><p>PLTGU dapat menyediakan daya yang dapat dikendalikan dan membantu menyeimbangkan variasi pembangkit energi terbarukan variabel, tetapi manfaat sistemnya bergantung pada fleksibilitas teknis, pasokan bahan bakar, dan aturan operasi. Emisi langsung per kWh dapat diperkirakan dari konsumsi bahan bakar dan faktor emisi, sedangkan emisi siklus hidup mencakup pula ekstraksi, pengolahan, dan transportasi bahan bakar (Nag, 2017).</p>
+  <h4>Rumus &amp; prosedur</h4><p>Pada pembakaran gas, rasio udara-bahan bakar dan temperatur nyala memengaruhi pembentukan emisi, sehingga pengendalian harus dinilai bersama efisiensi dan batas emisi yang berlaku; dasar pembakaran dapat dirujuk pada Heywood (2018) secara terbatas untuk mekanisme pembakaran. Kontribusi terhadap bauran energi tidak sama dengan pengurangan emisi otomatis, karena hasilnya ditentukan oleh pembangkit yang digantikan, utilisasi, efisiensi, dan emisi rantai pasok.</p>
+  <h4>Contoh &amp; latihan</h4><p>Sebuah unit menghasilkan 1.000 MWh listrik dengan heat rate 7.200 kJ/kWh; gunakan faktor emisi ilustratif 56 kg CO₂/GJ bahan bakar. Hitung emisi pembakaran langsung. Jawaban: energi bahan bakar = 1.000.000 kWh × 7.200 kJ/kWh = 7.200 GJ; emisi = 7.200 × 56 = 403.200 kg CO₂, atau 403,2 ton CO₂.</p>
+  <h4>Batas Cakupan</h4><p>Fokus terbatas pada analisis peran pltgu dalam mendukung target bauran energi dan transisi energi nasional dalam lingkup studi kasus unit pltg dan pltgu di indonesia tanpa menggantikan standar desain rinci pabrikan atau prosedur komisioning lapangan.</p>
+  <h4>Keterkaitan</h4><p>Melanjutkan pembahasan C. Tantangan pasokan gas pipa, LNG regasifikasi, dan keekonomian dispatch sebagai fondasi analitis bagi subbab selanjutnya pada Bab 17: Studi Kasus Unit PLTG dan PLTGU di Indonesia.</p>
+  <h4>Kesalahan umum</h4><p>Mengabaikan pengaruh ketidakidealan, kondisi batas lingkungan, atau satuan SI secara konsisten saat mengevaluasi peran pltgu dalam mendukung target bauran energi dan transisi energi nasional, sehingga menimbulkan galat estimasi daya maupun efisiensi termal.</p>
   </details>
-
   <details>
-  <summary><h3>E. Perbandingan dengan pendekatan lain dalam operasi sederhana dan gabungan</h3></summary>
-
+  <summary><h3>E. Pembelajaran operasional dari keandalan dan jadwal pemeliharaan berkala</h3></summary>
+  <p><strong>Catatan:</strong> Buat diagram garis waktu yang membedakan operasi, inspeksi terencana, dan gangguan paksa, serta tabel contoh pemicu inspeksi berbasis jam operasi dan jumlah start. Hindari mencantumkan interval OEM tertentu tanpa dokumen pendukung.</p>
   <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan operasi sederhana dan gabungan secara tepat dalam rangkaian sejarah perkembangan pemahaman tentang operasi sederhana dan gabungan. Pada akhir subbab, pembaca sanggup membedakan operasi sederhana dari gabungan dan memilih pendekatan yang tepat untuk masing-masing di dalam sejarah perkembangan pemahaman tentang operasi sederhana dan gabungan.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok perbandingan dengan pendekatan lain dalam operasi sederhana dalam sejarah perkembangan pemahaman tentang operasi sederhana dan gabungan</li>
-    <li>Pokok gabungan pada subbab ini</li>
-    <li>Kerangka: Rankine: pompa, boiler, turbin, kondensor; kerangka kerja terkait: faktor kapasitas menimbang keluaran nyata terhadap terpasang</li>
-    <li>Fokus bahasan: penerapannya pada contoh dalam bab yang sama</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Pengertian pokok yang dikunci di subbab ini ialah operasi sederhana dan gabungan, dibaca persis dalam pakem kelompok Pembangkit Daya Termal dan Mesin Energi Terbarukan: siklus Brayton untuk turbin gas; gabungan dengan Rankine. Istilah penyusunnya — operasi sederhana; gabungan — didefinisikan satu per satu sebelum dipakai, dan istilah yang mirip tetapi berlainan makna ditegaskan batasnya terhadap pokok tetangga di dalam sejarah perkembangan pemahaman tentang operasi sederhana dan gabungan. Notasi serta singkatan ditulis lengkap saat pertama kali muncul (nama besaran, simbol, dan satuannya bila ada), kemudian dipakai secara konsisten sampai akhir bab; lambang yang sama tidak dibiarkan bergeser arti antar subbab.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Rumus tumpuan subbab ini adalah pakem kelompok berikut: superheat dan reheat menaikkan suhu rata-rata penambahan kalor. Hubungan itu dipakai hanya setelah syarat pada data terpenuhi, bukan dihafal lepas dari konteks operasi sederhana dan gabungan.</p>
-  <ul>
-    <li>Catat besaran yang diketahui dan yang ditanyakan pada operasi sederhana dan gabungan, lengkap dengan satuan dan tandanya.</li>
-    <li>Tentukan kaidah dari pakem di atas yang syaratnya cocok dengan data; bila syaratnya tidak terpenuhi, kembali ke definisi pada label sebelumnya.</li>
-    <li>Ganti nilai ke dalam rumus selangkah demi selangkah — satu baris untuk satu operasi — supaya titik kekeliruan mudah dilacak.</li>
-    <li>Periksa hasil dengan taksiran kasar dan dengan memasukkannya kembali ke hubungan awal; hasil baru diterima bila kedua pemeriksaan itu lolos.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Contoh yang dikerjakan sampai tuntas memakai sebuah soal terstruktur tentang sejarah perkembangan pemahaman tentang operasi sederhana dan gabungan yang memuat operasi sederhana: diketahui dan ditanyakan ditulis lebih dulu, pakem feedwater heater regeneratif menaikkan efisiensi beberapa persen diterapkan pada operasi sederhana dan gabungan baris demi baris disertai alasan tiap langkah, dan hasil akhirnya ditafsirkan kembali ke bunyi soal — tidak berhenti pada angka.</p>
-  <ul>
-    <li>Soal tiruan: kerjakan kembali contoh dengan data pada operasi sederhana diganti; selesaikan sebelum membuka pembahasan.</li>
-    <li>Soal ubahan: tukar besaran yang ditanyakan pada operasi sederhana dan gabungan, lalu tunjukkan langkah mana yang berubah karenanya.</li>
-    <li>Soal penalaran: periksa pengerjaan teman yang disediakan di subbab ini, temukan baris pertamanya yang keliru, dan perbaiki dengan alasan tertulis.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Subbab ini hanya membahas pokok pada judulnya dalam sejarah perkembangan pemahaman tentang operasi sederhana dan gabungan. Ruang subbab sebelumnya ("Teknik pengukuran yang terkait dengan operasi sederhana dan gabungan") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Teknik pengukuran yang terkait dengan operasi sederhana dan gabungan" sebagai bekal masuk; tanpa bekal itu, operasi sederhana dan gabungan kehilangan titik berangkatnya. Sebagai subbab penutup bab, pokok ini merangkum bekal sejarah perkembangan pemahaman tentang operasi sederhana dan gabungan untuk dipakai pada bab berikutnya, "Bukti dan data mengenai efisiensi puncak dan praktis". Pada peta cabang Konversi Energi dan Termofluida, pokok ini bertumpu pada pakem faktor kapasitas menimbang keluaran nyata terhadap terpasang dan menjadi prasyarat membaca pakem lain dalam bab yang sama.</p>
-
-  <h4>Kesalahan umum</h4>
-  <p>Kekeliruan yang paling sering muncul pada operasi sederhana dan gabungan ialah melompat ke hitungan sebelum memeriksa syarat kaidah yang dipakai (superheat dan reheat menaikkan suhu rata-rata penambahan kalor); hasilnya tampak rapi padahal tidak berlaku. Subbab ini menandai titik periksa syarat itu secara eksplisit dan menampilkan satu pengerjaan keliru yang lalu diperbaiki baris demi baris.</p>
-
+  <h4>Tujuan</h4><p>Pembaca mampu menganalisis prinsip fisis dan parameter desain pada pembelajaran operasional dari keandalan dan jadwal pemeliharaan berkala serta menghubungkannya dengan kinerja sistem pembangkit gas dan siklus gabungan (GTCC).</p>
+  <h4>Poin bahasan</h4><p>Analisis ketersediaan serta konsekuensi energi yang tidak diproduksi merupakan bagian penting rekayasa pembangkit sebagaimana dibahas Nag (2017).</p>
+  <h4>Definisi &amp; notasi</h4><p>Keandalan PLTGU ditentukan oleh ketersediaan komponen kritis seperti sudu turbin gas, ruang bakar, HRSG, turbin uap, kondensor, dan sistem kontrol. Indikator sederhana ketersediaan paksa dapat ditulis $A=1-FOH/(SH+FOH)$, dengan $FOH$ jam gangguan paksa dan $SH$ jam layanan terjadwal dalam periode yang didefinisikan secara konsisten (Nag, 2017).</p>
+  <h4>Rumus &amp; prosedur</h4><p>Siklus start-stop dan perubahan beban menimbulkan siklus termal yang dapat mempercepat kelelahan material, khususnya pada komponen dengan gradien temperatur tinggi. Penjadwalan pemeliharaan perlu menyeimbangkan inspeksi berbasis jam operasi, jumlah start, kondisi aktual, kebutuhan sistem, dan waktu tunggu suku cadang; interval nyata harus mengikuti pedoman OEM dan catatan unit.</p>
+  <h4>Contoh &amp; latihan</h4><p>Dalam periode evaluasi, unit mempunyai 8.000 jam layanan terjadwal dan mengalami 120 jam gangguan paksa. Hitung ketersediaan paksa dengan definisi pada uraian. Jawaban: $A=1-120/(8.000+120)=0,9852$, atau sekitar 98,52%.</p>
+  <h4>Batas Cakupan</h4><p>Fokus terbatas pada analisis pembelajaran operasional dari keandalan dan jadwal pemeliharaan berkala dalam lingkup studi kasus unit pltg dan pltgu di indonesia tanpa menggantikan standar desain rinci pabrikan atau prosedur komisioning lapangan.</p>
+  <h4>Keterkaitan</h4><p>Melanjutkan pembahasan D. Peran PLTGU dalam mendukung target bauran energi dan transisi energi nasional sebagai fondasi analitis bagi subbab selanjutnya pada Bab 17: Studi Kasus Unit PLTG dan PLTGU di Indonesia.</p>
+  <h4>Kesalahan umum</h4><p>Mengabaikan pengaruh ketidakidealan, kondisi batas lingkungan, atau satuan SI secara konsisten saat mengevaluasi pembelajaran operasional dari keandalan dan jadwal pemeliharaan berkala, sehingga menimbulkan galat estimasi daya maupun efisiensi termal.</p>
   </details>
-
 </details>
 
 <details>
-<summary><h2>Bab 18: Bukti dan data mengenai efisiensi puncak dan praktis</h2></summary>
-
-<p><em>Konteks bab:</em> Di dalam susunan buku, bab ini termasuk kelompok bahasan buku "Pembangkit Gas dan Siklus Gabungan: GTCC" (Bidang Teknik Mesin, cabang Konversi Energi dan Termofluida, kelompok Pembangkit Daya Termal dan Mesin Energi Terbarukan). Isi bab bergerak melalui pengertian efisiensi puncak dan praktis dan kedudukannya dalam bab ini; Mekanisme efisiensi puncak dan praktis langkah demi langkah; Bukti, data, dan contoh pendukung efisiensi puncak dan praktis; Batas keabsahan dan kegagalan model efisiensi puncak dan praktis. Uraian lengkapnya mengikuti Batas Cakupan buku yang tertulis pada awal berkas, dengan bukti dan data mengenai efisiensi puncak dan praktis sebagai benang merah bahasannya.</p>
-
+<summary><h2>Bab 18: Arah Pengembangan Masa Depan dan Sintesis Rekayasa GTCC</h2></summary>
+<p><strong>Catatan:</strong> Bab ini meninjau peluang peningkatan efisiensi GTCC dan pendekatan integrasi teknologi yang masih berkembang. Alurnya mencakup batas termodinamika dan komponen, integrasi sCO₂ serta penyimpanan termal, optimasi termoekonomi, dan sintesis aliran energi dari udara masuk hingga listrik ke grid. Bagian akhir merumuskan pertanyaan riset serta tantangan dekarbonisasi tanpa menganggap proyeksi kinerja sebagai hasil yang telah terbukti. Materi ini membekali pembaca untuk menyusun evaluasi konseptual dan kebutuhan validasi pada pengembangan pembangkit.</p>
   <details>
-  <summary><h3>A. Pengertian efisiensi puncak dan praktis dan kedudukannya dalam bab ini</h3></summary>
-
+  <summary><h3>A. Menuju efisiensi siklus gabungan melampaui 64–65% LHV</h3></summary>
+  <p><strong>Catatan:</strong> Buat diagram Sankey konseptual untuk masukan bahan bakar, keluaran listrik bersih, kalor buang, dan rugi lain. Sajikan grafik sensitivitas efisiensi terhadap temperatur masuk turbin sebagai tren konseptual, bukan kurva kinerja pabrikan.</p>
   <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan efisiensi puncak dan praktis secara tepat dalam rangkaian bukti dan data mengenai efisiensi puncak dan praktis. Pembaca dinyatakan tuntas bila sanggup memeriksa kewajaran hasil efisiensi puncak dan menunjukkan letak kekeliruan pada pengerjaan yang sengaja dibuat menyimpang.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok pengertian efisiensi puncak dalam bukti dan data mengenai efisiensi puncak dan praktis</li>
-    <li>Pokok praktis pada subbab ini</li>
-    <li>Pokok kedudukannya dalam bab ini pada subbab ini</li>
-    <li>Kerangka: Rankine: pompa, boiler, turbin, kondensor; kerangka kerja terkait: PLTA mengubah head dan debit menjadi daya rho g Q H</li>
-    <li>Fokus bahasan: butir yang diteruskan dari pokok ini ke subbab berikutnya</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Definisi kerja yang dipakai sejak subbab ini: efisiensi puncak dan praktis dipahami mengikuti pakem kelompok Pembangkit Daya Termal dan Mesin Energi Terbarukan — efisiensi termal PLTU batubara umumnya 35-40%. Unsur istilah yang menyusunnya (efisiensi puncak; praktis) diurai lebih dulu, sebab kekeliruan pada bukti dan data mengenai efisiensi puncak dan praktis umumnya berawal dari istilah yang tertukar. Setiap lambang diperkenalkan bersama nama besaran dan satuannya, lalu dipertahankan maknanya sampai bab berakhir.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Prosedur pada efisiensi puncak dan praktis bertumpu pada pakem kelompok ini: feedwater heater regeneratif menaikkan efisiensi beberapa persen. Setiap pemakaiannya ditulis sebagai urutan langkah yang dapat diperiksa ulang oleh pembaca lain.</p>
-  <ul>
-    <li>Tulis ulang soal efisiensi puncak dan praktis dengan kalimat sendiri: apa datanya, apa yang dicari.</li>
-    <li>Periksa syarat berlakunya pakem pada data tersebut dan tuliskan alasan pemilihan kaidahnya di tepi pengerjaan.</li>
-    <li>Kerjakan substitusi tahap demi tahap tanpa melompat baris, jaga konsistensi satuan dan tanda pada setiap baris.</li>
-    <li>Tutup dengan uji balik: cocokkan hasil terhadap taksiran awal dan terhadap bunyi pertanyaan semula.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Satu contoh penuh membuka subbab ini: dari situasi bukti dan data mengenai efisiensi puncak dan praktis diambil kasus yang memuat efisiensi puncak, lalu efisiensi puncak dan praktis dikerjakan mengikuti pakem Rankine: pompa, boiler, turbin, kondensor sampai diperoleh hasil yang ditafsirkan maknanya dalam situasi tersebut.</p>
-  <ul>
-    <li>Latihan meniru: selesaikan kasus sejajar dengan mengganti data efisiensi puncak dari contoh, tanpa mengubah urutan langkahnya.</li>
-    <li>Latihan mengubah: susun ulang kasusnya sehingga efisiensi puncak dan praktis harus dimulai dari besaran yang berbeda, dan jelaskan penyesuaian langkahnya.</li>
-    <li>Latihan menilai: bandingkan dua pengerjaan yang sama-sama sampai ke jawaban; tentukan mana yang alasannya sah dan tulis dasar penilaiannya.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Ruang lingkup subbab ini ialah pokok judulnya di dalam bukti dan data mengenai efisiensi puncak dan praktis. Ruang subbab berikutnya ("Mekanisme efisiensi puncak dan praktis langkah demi langkah") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Sebagai subbab pembuka, efisiensi puncak dan praktis meletakkan bekal bagi seluruh rangkaian bukti dan data mengenai efisiensi puncak dan praktis. Ke depan, hasilnya diteruskan ke "Mekanisme efisiensi puncak dan praktis langkah demi langkah", yang memakai pokok ini sebagai langkah awal pengerjaannya. Dalam susunan cabang Konversi Energi dan Termofluida, subbab ini menempati simpul yang menghubungkan bukti dan data mengenai efisiensi puncak dan praktis dengan pakem superheat dan reheat menaikkan suhu rata-rata penambahan kalor; menguasainya membuat pakem-pakem tetangga dalam bab ini terbaca sebagai satu kesatuan.</p>
-
+  <h4>Tujuan</h4><p>Pembaca mampu menganalisis prinsip fisis dan parameter desain pada menuju efisiensi siklus gabungan melampaui 64–65% lhv serta menghubungkannya dengan kinerja sistem pembangkit gas dan siklus gabungan (GTCC).</p>
+  <h4>Poin bahasan</h4><p>Prinsip peningkatan siklus dan neraca energi dapat dianalisis dengan Çengel, Boles, dan Kanoğlu (2019) serta Nag (2017).</p>
+  <h4>Definisi &amp; notasi</h4><p>Efisiensi siklus gabungan dapat ditingkatkan melalui kenaikan temperatur masuk turbin gas, pengurangan rugi kompresor dan turbin, pemulihan kalor buang yang lebih efektif, serta pengurangan konsumsi bantu. Namun, temperatur lebih tinggi menaikkan tuntutan pada material, pendinginan sudu, pelapisan, dan umur lelah termal, sehingga batas mekanik dan keandalan ikut menentukan efisiensi neto (Nag, 2017).</p>
+  <h4>Rumus &amp; prosedur</h4><p>Pada basis LHV, $\eta_{net}=P_{net}/(\dot{m}_f LHV)$ harus membedakan daya bruto dari daya setelah beban bantu dan menyatakan kondisi acuan secara jelas. Angka sasaran di atas 64–65% merupakan konteks pengembangan, bukan jaminan kinerja semua konfigurasi atau kondisi ambien; verifikasinya memerlukan data desain dan protokol uji.</p>
+  <h4>Contoh &amp; latihan</h4><p>Unit hipotetis menerima masukan bahan bakar 1.500 MW berdasarkan LHV dan menghasilkan daya bruto 990 MW dengan beban bantu 25 MW. Hitung efisiensi bersih dan tentukan apakah melampaui 64%. Jawaban: $P_{net}=965$ MW; $\eta_{net}=965/1.500=64,33\%$, sehingga sedikit melampaui 64% pada asumsi ini.</p>
+  <h4>Batas Cakupan</h4><p>Fokus terbatas pada analisis menuju efisiensi siklus gabungan melampaui 64–65% lhv dalam lingkup arah pengembangan masa depan dan sintesis rekayasa gtcc tanpa menggantikan standar desain rinci pabrikan atau prosedur komisioning lapangan.</p>
+  <h4>Keterkaitan</h4><p>Menjadi landasan konseptual awal pada Bab 18: Arah Pengembangan Masa Depan dan Sintesis Rekayasa GTCC sebelum pendalaman teknis subbab-subbab berikutnya.</p>
+  <h4>Kesalahan umum</h4><p>Mengabaikan pengaruh ketidakidealan, kondisi batas lingkungan, atau satuan SI secara konsisten saat mengevaluasi menuju efisiensi siklus gabungan melampaui 64–65% lhv, sehingga menimbulkan galat estimasi daya maupun efisiensi termal.</p>
   </details>
-
   <details>
-  <summary><h3>B. Mekanisme efisiensi puncak dan praktis langkah demi langkah</h3></summary>
-
+  <summary><h3>B. Integrasi siklus superkritis CO2 (sCO2) dan penyimpanan energi termal</h3></summary>
+  <p><strong>Catatan:</strong> Buat skema konseptual integrasi gas buang, penukar kalor sCO₂, kompresor, turbin, recuperator, dan penyimpanan termal dengan arah aliran yang jelas. Tambahkan diagram temperatur-kalor untuk menunjukkan pencocokan sumber dan penerima panas.</p>
   <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan efisiensi puncak dan praktis secara tepat dalam rangkaian bukti dan data mengenai efisiensi puncak dan praktis. Keberhasilan subbab ini tampak ketika pembaca mengerjakan ulang pokok efisiensi puncak tanpa membuka contoh dan mampu menyebutkan syarat yang membuat pengerjaannya sah.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok mekanisme efisiensi puncak dalam bukti dan data mengenai efisiensi puncak dan praktis</li>
-    <li>Pokok praktis langkah demi langkah pada subbab ini</li>
-    <li>Kerangka: superheat dan reheat menaikkan suhu rata-rata penambahan kalor; kerangka kerja terkait: siklus Brayton untuk turbin gas; gabungan dengan Rankine</li>
-    <li>Fokus bahasan: butir yang diteruskan dari pokok ini ke subbab berikutnya</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Subbab ini membuka dengan menegaskan arti efisiensi puncak dan praktis sebagaimana dirumuskan pakem kelompok Pembangkit Daya Termal dan Mesin Energi Terbarukan: efisiensi termal PLTU batubara umumnya 35-40%. Istilah penyusunnya — efisiensi puncak; praktis — didefinisikan satu per satu sebelum dipakai, dan istilah yang mirip tetapi berlainan makna ditegaskan batasnya terhadap pokok tetangga di dalam bukti dan data mengenai efisiensi puncak dan praktis. Notasi serta singkatan ditulis lengkap saat pertama kali muncul (nama besaran, simbol, dan satuannya bila ada), kemudian dipakai secara konsisten sampai akhir bab; lambang yang sama tidak dibiarkan bergeser arti antar subbab.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Kaidah hitung yang mengatur efisiensi puncak dan praktis diringkas oleh pakem kelompok berikut: feedwater heater regeneratif menaikkan efisiensi beberapa persen. Subbab ini menurunkan kaidah itu dari definisi, lalu memakainya dalam prosedur baku berikut.</p>
-  <ul>
-    <li>Berangkat dari definisi efisiensi puncak dan praktis pada label sebelumnya, tuliskan hubungan yang menghubungkan besaran diketahui dengan yang ditanyakan.</li>
-    <li>Susun data ke bentuk yang diminta kaidah (samakan satuan, rapikan tanda, kelompokkan suku sejenis bila ada).</li>
-    <li>Jalankan prosedur baris demi baris; di setiap pergantian baris, sebutkan kaidah yang dipakai agar pengerjaan dapat diaudit.</li>
-    <li>Nilai hasil dengan dua cara: taksiran kewajaran dan pengerjaan balik dari jawaban menuju data awal.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Contoh terpandu pada subbab ini menuntaskan satu kasus efisiensi puncak dari awal sampai akhir: rumusan soal, penerapan pakem Rankine: pompa, boiler, turbin, kondensor pada efisiensi puncak dan praktis, sampai penafsiran hasil — setiap baris hitungan diberi keterangan kaidah yang sedang dipakai.</p>
-  <ul>
-    <li>Kerjakan soal dengan pola contoh tetapi data efisiensi puncak yang baru; kunci hanya memuat hasil akhir, jadi langkah harus ditulis lengkap.</li>
-    <li>Buat satu soal setara tentang efisiensi puncak dan praktis dari konteks bab ini, tukarkan dengan pembaca lain, dan nilai pengerjaannya memakai daftar periksa subbab ini.</li>
-    <li>Tutup subbab dengan satu soal campuran yang memadukan subbab ini dengan subbab sebelumnya dalam bab yang sama.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Di sini bukti dan data mengenai efisiensi puncak dan praktis dibatasi pada pokok judul subbab ini saja. Ruang subbab sebelumnya ("Pengertian efisiensi puncak dan praktis dan kedudukannya dalam bab ini") dan subbab berikutnya ("Bukti, data, dan contoh pendukung efisiensi puncak dan praktis") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Pengertian efisiensi puncak dan praktis dan kedudukannya dalam bab ini" sebagai bekal masuk; tanpa bekal itu, efisiensi puncak dan praktis kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Bukti, data, dan contoh pendukung efisiensi puncak dan praktis", yang memakai pokok ini sebagai langkah awal pengerjaannya. Kedudukan subbab ini pada cabang Konversi Energi dan Termofluida ditopang oleh pakem siklus Brayton untuk turbin gas; gabungan dengan Rankine; dari simpul itulah jalur belajar diteruskan ke pokok lain yang memakai hasil efisiensi puncak dan praktis sebagai bahan mentahnya.</p>
-
-  <h4>Kesalahan umum</h4>
-  <p>Notasi pada efisiensi puncak dan praktis rawan disalahbaca ketika lambang yang sama dipakai untuk dua makna berbeda saat konteksnya bergeser di dalam bukti dan data mengenai efisiensi puncak dan praktis. Subbab ini menegaskan kembali arti tiap lambang saat pertama muncul, menekankan pakem feedwater heater regeneratif menaikkan efisiensi beberapa persen, dan menutup dengan daftar kekeliruan tulis yang wajib dihindari pembaca.</p>
-
+  <h4>Tujuan</h4><p>Pembaca mampu menganalisis prinsip fisis dan parameter desain pada integrasi siklus superkritis co2 (sco2) dan penyimpanan energi termal serta menghubungkannya dengan kinerja sistem pembangkit gas dan siklus gabungan (GTCC).</p>
+  <h4>Poin bahasan</h4><p>Kerangka properti fluida dan analisis siklus pada Çengel, Boles, dan Kanoğlu (2019) berguna untuk neraca dasar, sedangkan rancangan sCO₂ rinci memerlukan sumber teknis khusus yang tidak termasuk dalam daftar rujukan yang diizinkan.</p>
+  <h4>Definisi &amp; notasi</h4><p>Siklus sCO₂ memanfaatkan karbon dioksida pada kondisi di atas titik kritisnya, ketika perubahan sifat fluida terhadap tekanan dan temperatur dapat menghasilkan densitas tinggi di sekitar daerah kompresi. Sifat tersebut berpotensi mengurangi kerja kompresor dan ukuran peralatan, tetapi kinerja aktual ditentukan oleh recuperator, penurunan tekanan, temperatur sumber panas, dan kompleksitas kendali (Nag, 2017).</p>
+  <h4>Rumus &amp; prosedur</h4><p>Integrasi dengan GTCC dapat dikaji sebagai siklus bawah atau jalur pemulihan kalor, dengan kecocokan temperatur yang dinilai melalui neraca energi dan analisis pinch, bukan dengan menganggap sCO₂ selalu lebih efisien. Penyimpanan energi termal dapat menyerap atau melepas kalor untuk menggeser waktu pemanfaatan energi, tetapi kapasitas efektif bergantung pada massa media, kalor jenis, rentang temperatur, dan rugi penyimpanan.</p>
+  <h4>Contoh &amp; latihan</h4><p>Penyimpanan termal berisi 20.000 kg media dengan kalor jenis 1,0 kJ/(kg·K) dan rentang temperatur berguna 250 K. Jika efisiensi pelepasan panas 90%, hitung energi termal yang dapat dimanfaatkan. Jawaban: $Q=0,90×20.000×1,0×250=4.500.000$ kJ = 4,5 GJ.</p>
+  <h4>Batas Cakupan</h4><p>Fokus terbatas pada analisis integrasi siklus superkritis co2 (sco2) dan penyimpanan energi termal dalam lingkup arah pengembangan masa depan dan sintesis rekayasa gtcc tanpa menggantikan standar desain rinci pabrikan atau prosedur komisioning lapangan.</p>
+  <h4>Keterkaitan</h4><p>Melanjutkan pembahasan A. Menuju efisiensi siklus gabungan melampaui 64–65% LHV sebagai fondasi analitis bagi subbab selanjutnya pada Bab 18: Arah Pengembangan Masa Depan dan Sintesis Rekayasa GTCC.</p>
+  <h4>Kesalahan umum</h4><p>Mengabaikan pengaruh ketidakidealan, kondisi batas lingkungan, atau satuan SI secara konsisten saat mengevaluasi integrasi siklus superkritis co2 (sco2) dan penyimpanan energi termal, sehingga menimbulkan galat estimasi daya maupun efisiensi termal.</p>
   </details>
-
   <details>
-  <summary><h3>C. Bukti, data, dan contoh pendukung efisiensi puncak dan praktis</h3></summary>
-
+  <summary><h3>C. Optimalisasi termodinamika-ekonomi (thermoeconomics) pada desain awal</h3></summary>
+  <p><strong>Catatan:</strong> Buat diagram Grassmann atau jaringan aliran eksergi untuk kompresor, ruang bakar, turbin, HRSG, dan kondensor. Sertakan tabel variabel desain, batasan teknis, serta indikator biaya agar hubungan optimasi terlihat.</p>
   <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan efisiensi puncak dan praktis secara tepat dalam rangkaian bukti dan data mengenai efisiensi puncak dan praktis. Pada akhir subbab, pembaca sanggup membedakan efisiensi puncak dari praktis dan memilih pendekatan yang tepat untuk masing-masing di dalam bukti dan data mengenai efisiensi puncak dan praktis.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok bukti dalam bukti dan data mengenai efisiensi puncak dan praktis</li>
-    <li>Pokok data pada subbab ini</li>
-    <li>Pokok dan contoh pendukung efisiensi puncak pada subbab ini</li>
-    <li>Kerangka: Rankine: pompa, boiler, turbin, kondensor; dimensi hitung terkait: faktor kapasitas menimbang keluaran nyata terhadap terpasang</li>
-    <li>Fokus bahasan: penerapannya pada contoh dalam bab yang sama</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Pengertian pokok yang dikunci di subbab ini ialah efisiensi puncak dan praktis, dibaca persis dalam pakem kelompok Pembangkit Daya Termal dan Mesin Energi Terbarukan: efisiensi termal PLTU batubara umumnya 35-40%. Unsur istilah yang menyusunnya (efisiensi puncak; praktis) diurai lebih dulu, sebab kekeliruan pada bukti dan data mengenai efisiensi puncak dan praktis umumnya berawal dari istilah yang tertukar. Setiap lambang diperkenalkan bersama nama besaran dan satuannya, lalu dipertahankan maknanya sampai bab berakhir.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Rumus tumpuan subbab ini adalah pakem kelompok berikut: feedwater heater regeneratif menaikkan efisiensi beberapa persen. Hubungan itu dipakai hanya setelah syarat pada data terpenuhi, bukan dihafal lepas dari konteks efisiensi puncak dan praktis.</p>
-  <ul>
-    <li>Catat besaran yang diketahui dan yang ditanyakan pada efisiensi puncak dan praktis, lengkap dengan satuan dan tandanya.</li>
-    <li>Tentukan kaidah dari pakem di atas yang syaratnya cocok dengan data; bila syaratnya tidak terpenuhi, kembali ke definisi pada label sebelumnya.</li>
-    <li>Ganti nilai ke dalam rumus selangkah demi selangkah — satu baris untuk satu operasi — supaya titik kekeliruan mudah dilacak.</li>
-    <li>Periksa hasil dengan taksiran kasar dan dengan memasukkannya kembali ke hubungan awal; hasil baru diterima bila kedua pemeriksaan itu lolos.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Contoh yang dikerjakan sampai tuntas memakai sebuah soal terstruktur tentang bukti dan data mengenai efisiensi puncak dan praktis yang memuat efisiensi puncak: diketahui dan ditanyakan ditulis lebih dulu, pakem Rankine: pompa, boiler, turbin, kondensor diterapkan pada efisiensi puncak dan praktis baris demi baris disertai alasan tiap langkah, dan hasil akhirnya ditafsirkan kembali ke bunyi soal — tidak berhenti pada angka.</p>
-  <ul>
-    <li>Soal tiruan: kerjakan kembali contoh dengan data pada efisiensi puncak diganti; selesaikan sebelum membuka pembahasan.</li>
-    <li>Soal ubahan: tukar besaran yang ditanyakan pada efisiensi puncak dan praktis, lalu tunjukkan langkah mana yang berubah karenanya.</li>
-    <li>Soal penalaran: periksa pengerjaan teman yang disediakan di subbab ini, temukan baris pertamanya yang keliru, dan perbaiki dengan alasan tertulis.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Subbab ini hanya membahas pokok pada judulnya dalam bukti dan data mengenai efisiensi puncak dan praktis. Ruang subbab sebelumnya ("Mekanisme efisiensi puncak dan praktis langkah demi langkah") dan subbab berikutnya ("Batas keabsahan dan kegagalan model efisiensi puncak dan praktis") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Mekanisme efisiensi puncak dan praktis langkah demi langkah" sebagai bekal masuk; tanpa bekal itu, efisiensi puncak dan praktis kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Batas keabsahan dan kegagalan model efisiensi puncak dan praktis", yang memakai pokok ini sebagai langkah awal pengerjaannya. Pada peta cabang Konversi Energi dan Termofluida, pokok ini bertumpu pada pakem superheat dan reheat menaikkan suhu rata-rata penambahan kalor dan menjadi prasyarat membaca pakem lain dalam bab yang sama.</p>
-
+  <h4>Tujuan</h4><p>Pembaca mampu menganalisis prinsip fisis dan parameter desain pada optimalisasi termodinamika-ekonomi (thermoeconomics) pada desain awal serta menghubungkannya dengan kinerja sistem pembangkit gas dan siklus gabungan (GTCC).</p>
+  <h4>Poin bahasan</h4><p>Dasar neraca energi, entropi, dan eksergi mengikuti termodinamika teknik pada Çengel, Boles, dan Kanoğlu (2019), sedangkan evaluasi pembangkit dan komponen dirujuk pada Nag (2017).</p>
+  <h4>Definisi &amp; notasi</h4><p>Analisis termoekonomi mengaitkan aliran energi dan eksergi dengan biaya investasi, operasi, serta bahan bakar untuk menilai kompromi antarkomponen. Neraca eksergi pada keadaan tunak dapat dinyatakan $\dot{E}_{D}=T_0\dot{S}_{gen}$, dengan $T_0$ temperatur lingkungan dalam K dan $\dot{S}_{gen}$ laju pembangkitan entropi dalam kW/K, sehingga irreversibilitas dapat diberi nilai ekonomi (Nag, 2017).</p>
+  <h4>Rumus &amp; prosedur</h4><p>Fungsi objektif desain dapat meminimalkan biaya tahunan total atau biaya listrik levelisasi dengan batasan efisiensi, emisi, ketersediaan, serta kondisi operasi. Variabel seperti rasio tekanan $r_p$, temperatur puncak, luas penukar kalor, dan penurunan tekanan saling memengaruhi; solusi optimum tidak selalu sama dengan efisiensi termal maksimum.</p>
+  <h4>Contoh &amp; latihan</h4><p>Komponen mempunyai pembangkitan entropi 2,0 kW/K pada lingkungan 300 K. Dengan harga eksergi ilustratif Rp500/kWh-eksergi, hitung biaya eksergi yang dihancurkan selama 1 jam. Jawaban: daya eksergi hancur = $300×2,0=600$ kW; energi 1 jam = 600 kWh; biaya = 600 × Rp500 = Rp300.000.</p>
+  <h4>Batas Cakupan</h4><p>Fokus terbatas pada analisis optimalisasi termodinamika-ekonomi (thermoeconomics) pada desain awal dalam lingkup arah pengembangan masa depan dan sintesis rekayasa gtcc tanpa menggantikan standar desain rinci pabrikan atau prosedur komisioning lapangan.</p>
+  <h4>Keterkaitan</h4><p>Melanjutkan pembahasan B. Integrasi siklus superkritis CO2 (sCO2) dan penyimpanan energi termal sebagai fondasi analitis bagi subbab selanjutnya pada Bab 18: Arah Pengembangan Masa Depan dan Sintesis Rekayasa GTCC.</p>
+  <h4>Kesalahan umum</h4><p>Mengabaikan pengaruh ketidakidealan, kondisi batas lingkungan, atau satuan SI secara konsisten saat mengevaluasi optimalisasi termodinamika-ekonomi (thermoeconomics) pada desain awal, sehingga menimbulkan galat estimasi daya maupun efisiensi termal.</p>
   </details>
-
   <details>
-  <summary><h3>D. Batas keabsahan dan kegagalan model efisiensi puncak dan praktis</h3></summary>
-
+  <summary><h3>D. Sintesis prinsip konversi energi dari udara masuk hingga grid listrik</h3></summary>
+  <p><strong>Catatan:</strong> Buat diagram alir energi dari udara dan bahan bakar sampai generator serta grid, tandai lokasi pengukuran tekanan, temperatur, laju alir, dan daya. Tambahkan tabel daya bruto, beban bantu, rugi transformator, dan daya ekspor neto.</p>
   <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan efisiensi puncak dan praktis secara tepat dalam rangkaian bukti dan data mengenai efisiensi puncak dan praktis. Pembaca dinyatakan tuntas bila sanggup memeriksa kewajaran hasil efisiensi puncak dan menunjukkan letak kekeliruan pada pengerjaan yang sengaja dibuat menyimpang.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok batas keabsahan dalam bukti dan data mengenai efisiensi puncak dan praktis</li>
-    <li>Pokok kegagalan model efisiensi puncak pada subbab ini</li>
-    <li>Pokok praktis pada subbab ini</li>
-    <li>Kerangka: faktor kapasitas menimbang keluaran nyata terhadap terpasang; dimensi hitung terkait: Rankine: pompa, boiler, turbin, kondensor</li>
-    <li>Fokus bahasan: kesalahan tafsir yang paling sering muncul pada pokok ini</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Subbab ini membuka dengan menegaskan arti efisiensi puncak dan praktis sebagaimana dirumuskan pakem kelompok Pembangkit Daya Termal dan Mesin Energi Terbarukan: efisiensi termal PLTU batubara umumnya 35-40%. Pembaca dikenalkan pada kosakata pokoknya — efisiensi puncak; praktis — beserta notasi penulisannya sebelum masuk ke pengerjaan. Bila satu lambang muncul dalam dua konteks di bukti dan data mengenai efisiensi puncak dan praktis, perbedaannya ditandai secara eksplisit agar tidak terbawa keliru ke subbab berikutnya.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Kaidah hitung yang mengatur efisiensi puncak dan praktis diringkas oleh pakem kelompok berikut: feedwater heater regeneratif menaikkan efisiensi beberapa persen. Subbab ini menurunkan kaidah itu dari definisi, lalu memakainya dalam prosedur baku berikut.</p>
-  <ul>
-    <li>Berangkat dari definisi efisiensi puncak dan praktis pada label sebelumnya, tuliskan hubungan yang menghubungkan besaran diketahui dengan yang ditanyakan.</li>
-    <li>Susun data ke bentuk yang diminta kaidah (samakan satuan, rapikan tanda, kelompokkan suku sejenis bila ada).</li>
-    <li>Jalankan prosedur baris demi baris; di setiap pergantian baris, sebutkan kaidah yang dipakai agar pengerjaan dapat diaudit.</li>
-    <li>Nilai hasil dengan dua cara: taksiran kewajaran dan pengerjaan balik dari jawaban menuju data awal.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Contoh terpandu pada subbab ini menuntaskan satu kasus efisiensi puncak dari awal sampai akhir: rumusan soal, penerapan pakem faktor kapasitas menimbang keluaran nyata terhadap terpasang pada efisiensi puncak dan praktis, sampai penafsiran hasil — setiap baris hitungan diberi keterangan kaidah yang sedang dipakai.</p>
-  <ul>
-    <li>Kerjakan soal dengan pola contoh tetapi data efisiensi puncak yang baru; kunci hanya memuat hasil akhir, jadi langkah harus ditulis lengkap.</li>
-    <li>Buat satu soal setara tentang efisiensi puncak dan praktis dari konteks bab ini, tukarkan dengan pembaca lain, dan nilai pengerjaannya memakai daftar periksa subbab ini.</li>
-    <li>Tutup subbab dengan satu soal campuran yang memadukan subbab ini dengan subbab sebelumnya dalam bab yang sama.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Di sini bukti dan data mengenai efisiensi puncak dan praktis dibatasi pada pokok judul subbab ini saja. Ruang subbab sebelumnya ("Bukti, data, dan contoh pendukung efisiensi puncak dan praktis") dan subbab berikutnya ("Sintesis sementara mengenai efisiensi puncak dan praktis") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Bukti, data, dan contoh pendukung efisiensi puncak dan praktis" sebagai bekal masuk; tanpa bekal itu, efisiensi puncak dan praktis kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Sintesis sementara mengenai efisiensi puncak dan praktis", yang memakai pokok ini sebagai langkah awal pengerjaannya. Kedudukan subbab ini pada cabang Konversi Energi dan Termofluida ditopang oleh pakem superheat dan reheat menaikkan suhu rata-rata penambahan kalor; dari simpul itulah jalur belajar diteruskan ke pokok lain yang memakai hasil efisiensi puncak dan praktis sebagai bahan mentahnya.</p>
-
+  <h4>Tujuan</h4><p>Pembaca mampu menganalisis prinsip fisis dan parameter desain pada sintesis prinsip konversi energi dari udara masuk hingga grid listrik serta menghubungkannya dengan kinerja sistem pembangkit gas dan siklus gabungan (GTCC).</p>
+  <h4>Poin bahasan</h4><p>Kerangka siklus dan volume kendali dapat diturunkan dari Çengel, Boles, dan Kanoğlu (2019), sementara susunan pembangkit dibahas dalam Nag (2017).</p>
+  <h4>Definisi &amp; notasi</h4><p>Rantai konversi GTCC dimulai dari kondisi udara masuk, dilanjutkan kompresi, penambahan kalor melalui pembakaran, ekspansi turbin gas, pemulihan kalor di HRSG, dan ekspansi uap dalam turbin uap. Pada setiap komponen, neraca massa dan energi menjelaskan perubahan entalpi $h$ serta daya, sedangkan neraca entropi mengidentifikasi irreversibilitas dan perpindahan kalor yang terbatas (Nag, 2017).</p>
+  <h4>Rumus &amp; prosedur</h4><p>Daya listrik bruto dari generator dikoreksi dengan konsumsi bantu dan rugi transformator untuk memperoleh daya neto yang diekspor ke grid. Kualitas listrik dan integrasi grid menambahkan kebutuhan sinkronisasi, pengaturan tegangan, frekuensi, dan respons beban yang tidak ditangkap oleh efisiensi termal saja.</p>
+  <h4>Contoh &amp; latihan</h4><p>Turbin menghasilkan 520 MW bruto, beban bantu pembangkit 18 MW, dan rugi transformator 2 MW. Hitung daya ekspor neto dan efisiensi jika masukan bahan bakar 1.300 MW LHV. Jawaban: daya ekspor = 520 − 18 − 2 = 500 MW; efisiensi neto = 500/1.300 = 38,46%.</p>
+  <h4>Batas Cakupan</h4><p>Fokus terbatas pada analisis sintesis prinsip konversi energi dari udara masuk hingga grid listrik dalam lingkup arah pengembangan masa depan dan sintesis rekayasa gtcc tanpa menggantikan standar desain rinci pabrikan atau prosedur komisioning lapangan.</p>
+  <h4>Keterkaitan</h4><p>Melanjutkan pembahasan C. Optimalisasi termodinamika-ekonomi (thermoeconomics) pada desain awal sebagai fondasi analitis bagi subbab selanjutnya pada Bab 18: Arah Pengembangan Masa Depan dan Sintesis Rekayasa GTCC.</p>
+  <h4>Kesalahan umum</h4><p>Mengabaikan pengaruh ketidakidealan, kondisi batas lingkungan, atau satuan SI secara konsisten saat mengevaluasi sintesis prinsip konversi energi dari udara masuk hingga grid listrik, sehingga menimbulkan galat estimasi daya maupun efisiensi termal.</p>
   </details>
-
   <details>
-  <summary><h3>E. Sintesis sementara mengenai efisiensi puncak dan praktis</h3></summary>
-
+  <summary><h3>E. Pertanyaan terbuka riset dan tantangan dekarbonisasi jangka panjang</h3></summary>
+  <p><strong>Catatan:</strong> Buat matriks perbandingan opsi dekarbonisasi yang memisahkan emisi langsung, emisi rantai pasok, penalti efisiensi, dan kesiapan teknis. Sertakan diagram batas sistem untuk memperlihatkan bagian emisi yang dihitung dan yang dikecualikan.</p>
   <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan efisiensi puncak dan praktis secara tepat dalam rangkaian bukti dan data mengenai efisiensi puncak dan praktis. Keberhasilan subbab ini tampak ketika pembaca mengerjakan ulang pokok efisiensi puncak tanpa membuka contoh dan mampu menyebutkan syarat yang membuat pengerjaannya sah.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok sintesis sementara mengenai efisiensi puncak dalam bukti dan data mengenai efisiensi puncak dan praktis</li>
-    <li>Pokok praktis pada subbab ini</li>
-    <li>Kerangka: siklus Brayton untuk turbin gas; gabungan dengan Rankine; dimensi hitung terkait: PLTA mengubah head dan debit menjadi daya rho g Q H</li>
-    <li>Fokus bahasan: cara memeriksa kebenaran hasil pada pokok ini</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Subbab ini membuka dengan menegaskan arti efisiensi puncak dan praktis sebagaimana dirumuskan pakem kelompok Pembangkit Daya Termal dan Mesin Energi Terbarukan: efisiensi termal PLTU batubara umumnya 35-40%. Istilah penyusunnya — efisiensi puncak; praktis — didefinisikan satu per satu sebelum dipakai, dan istilah yang mirip tetapi berlainan makna ditegaskan batasnya terhadap pokok tetangga di dalam bukti dan data mengenai efisiensi puncak dan praktis. Notasi serta singkatan ditulis lengkap saat pertama kali muncul (nama besaran, simbol, dan satuannya bila ada), kemudian dipakai secara konsisten sampai akhir bab; lambang yang sama tidak dibiarkan bergeser arti antar subbab.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Kaidah hitung yang mengatur efisiensi puncak dan praktis diringkas oleh pakem kelompok berikut: feedwater heater regeneratif menaikkan efisiensi beberapa persen. Subbab ini menurunkan kaidah itu dari definisi, lalu memakainya dalam prosedur baku berikut.</p>
-  <ul>
-    <li>Berangkat dari definisi efisiensi puncak dan praktis pada label sebelumnya, tuliskan hubungan yang menghubungkan besaran diketahui dengan yang ditanyakan.</li>
-    <li>Susun data ke bentuk yang diminta kaidah (samakan satuan, rapikan tanda, kelompokkan suku sejenis bila ada).</li>
-    <li>Jalankan prosedur baris demi baris; di setiap pergantian baris, sebutkan kaidah yang dipakai agar pengerjaan dapat diaudit.</li>
-    <li>Nilai hasil dengan dua cara: taksiran kewajaran dan pengerjaan balik dari jawaban menuju data awal.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Contoh terpandu pada subbab ini menuntaskan satu kasus efisiensi puncak dari awal sampai akhir: rumusan soal, penerapan pakem faktor kapasitas menimbang keluaran nyata terhadap terpasang pada efisiensi puncak dan praktis, sampai penafsiran hasil — setiap baris hitungan diberi keterangan kaidah yang sedang dipakai.</p>
-  <ul>
-    <li>Kerjakan soal dengan pola contoh tetapi data efisiensi puncak yang baru; kunci hanya memuat hasil akhir, jadi langkah harus ditulis lengkap.</li>
-    <li>Buat satu soal setara tentang efisiensi puncak dan praktis dari konteks bab ini, tukarkan dengan pembaca lain, dan nilai pengerjaannya memakai daftar periksa subbab ini.</li>
-    <li>Tutup subbab dengan satu soal campuran yang memadukan subbab ini dengan subbab sebelumnya dalam bab yang sama.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Di sini bukti dan data mengenai efisiensi puncak dan praktis dibatasi pada pokok judul subbab ini saja. Ruang subbab sebelumnya ("Batas keabsahan dan kegagalan model efisiensi puncak dan praktis") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Batas keabsahan dan kegagalan model efisiensi puncak dan praktis" sebagai bekal masuk; tanpa bekal itu, efisiensi puncak dan praktis kehilangan titik berangkatnya. Sebagai subbab penutup bab, pokok ini merangkum bekal bukti dan data mengenai efisiensi puncak dan praktis untuk dipakai pada bab berikutnya, "Teknik analisis terkait efisiensi puncak dan praktis". Kedudukan subbab ini pada cabang Konversi Energi dan Termofluida ditopang oleh pakem Rankine: pompa, boiler, turbin, kondensor; dari simpul itulah jalur belajar diteruskan ke pokok lain yang memakai hasil efisiensi puncak dan praktis sebagai bahan mentahnya.</p>
-
+  <h4>Tujuan</h4><p>Pembaca mampu menganalisis prinsip fisis dan parameter desain pada pertanyaan terbuka riset dan tantangan dekarbonisasi jangka panjang serta menghubungkannya dengan kinerja sistem pembangkit gas dan siklus gabungan (GTCC).</p>
+  <h4>Poin bahasan</h4><p>Perbandingan opsi perlu menyatakan batas sistem, asumsi bahan bakar, efisiensi, serta ketidakpastian agar klaim dekarbonisasi tidak hanya bertumpu pada emisi di cerobong.</p>
+  <h4>Definisi &amp; notasi</h4><p>Tantangan dekarbonisasi GTCC mencakup pengurangan emisi pembakaran dan rantai pasok, kesiapan bahan bakar rendah karbon, integrasi penangkapan karbon, serta penurunan biaya tanpa mengorbankan keandalan. Pembakaran hidrogen atau campuran bahan bakar dapat mengubah kecepatan nyala, kebutuhan udara, temperatur nyala, dan kecenderungan emisi NOx, sehingga rancangan ruang bakar dan kendali harus divalidasi untuk komposisi bahan bakar yang ditentukan (Nag, 2017).</p>
+  <h4>Rumus &amp; prosedur</h4><p>Prinsip pembentukan emisi pada mesin pembakaran dapat dirujuk secara terbatas kepada Heywood (2018), tetapi pembuktian kinerja turbin gas memerlukan data dan sumber spesifik turbin yang tidak tercantum dalam daftar rujukan yang diizinkan. Pertanyaan riset penting meliputi daya tahan material, fleksibilitas pada beban rendah, kebocoran hidrogen, penalti energi penangkapan karbon, dan pengukuran emisi siklus hidup.</p>
+  <h4>Contoh &amp; latihan</h4><p>Dua skenario menghasilkan masing-masing 1 MWh: skenario A memakai 7,2 GJ gas dengan faktor emisi langsung ilustratif 56 kg CO₂/GJ; skenario B menangkap 90% emisi cerobong tanpa penalti energi. Hitung emisi langsung tersisa pada B dan pengurangan relatif terhadap A. Jawaban: A = 7,2 × 56 = 403,2 kg CO₂; B = 10% × 403,2 = 40,32 kg CO₂/MWh, sehingga pengurangan langsung 90%; hasil ini mengabaikan emisi siklus hidup dan energi tambahan.</p>
+  <h4>Batas Cakupan</h4><p>Fokus terbatas pada analisis pertanyaan terbuka riset dan tantangan dekarbonisasi jangka panjang dalam lingkup arah pengembangan masa depan dan sintesis rekayasa gtcc tanpa menggantikan standar desain rinci pabrikan atau prosedur komisioning lapangan.</p>
+  <h4>Keterkaitan</h4><p>Melanjutkan pembahasan D. Sintesis prinsip konversi energi dari udara masuk hingga grid listrik sebagai fondasi analitis bagi subbab selanjutnya pada Bab 18: Arah Pengembangan Masa Depan dan Sintesis Rekayasa GTCC.</p>
+  <h4>Kesalahan umum</h4><p>Mengabaikan pengaruh ketidakidealan, kondisi batas lingkungan, atau satuan SI secara konsisten saat mengevaluasi pertanyaan terbuka riset dan tantangan dekarbonisasi jangka panjang, sehingga menimbulkan galat estimasi daya maupun efisiensi termal.</p>
   </details>
-
 </details>
 
-<details>
-<summary><h2>Bab 19: Teknik analisis terkait efisiensi puncak dan praktis</h2></summary>
-
-<p><em>Konteks bab:</em> Bab ini berada dalam buku "Pembangkit Gas dan Siklus Gabungan: GTCC" (Bidang Teknik Mesin, cabang Konversi Energi dan Termofluida, kelompok Pembangkit Daya Termal dan Mesin Energi Terbarukan). Isi bab bergerak melalui besaran penentu dan hubungan dasar efisiensi puncak dan praktis; Mekanisme efisiensi puncak dan praktis langkah demi langkah; Penerapan efisiensi puncak dan praktis pada kasus nyata; Batas keabsahan dan kegagalan model efisiensi puncak dan praktis. Uraian lengkapnya mengikuti Batas Cakupan buku yang tertulis pada awal berkas, dengan teknik analisis terkait efisiensi puncak dan praktis sebagai benang merah bahasannya.</p>
-
-  <details>
-  <summary><h3>A. Besaran penentu dan hubungan dasar efisiensi puncak dan praktis</h3></summary>
-
-  <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan efisiensi puncak dan praktis secara tepat dalam rangkaian teknik analisis terkait efisiensi puncak dan praktis. Keberhasilan subbab ini tampak ketika pembaca mengerjakan ulang pokok efisiensi puncak tanpa membuka contoh dan mampu menyebutkan syarat yang membuat pengerjaannya sah.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok besaran penentu dalam teknik analisis terkait efisiensi puncak dan praktis</li>
-    <li>Pokok hubungan dasar efisiensi puncak pada subbab ini</li>
-    <li>Pokok praktis pada subbab ini</li>
-    <li>Kerangka: PLTA mengubah head dan debit menjadi daya rho g Q H; dimensi hitung terkait: feedwater heater regeneratif menaikkan efisiensi beberapa persen</li>
-    <li>Fokus bahasan: butir yang diteruskan dari pokok ini ke subbab berikutnya</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Definisi kerja yang dipakai sejak subbab ini: efisiensi puncak dan praktis dipahami mengikuti pakem kelompok Pembangkit Daya Termal dan Mesin Energi Terbarukan — feedwater heater regeneratif menaikkan efisiensi beberapa persen. Pembaca dikenalkan pada kosakata pokoknya — efisiensi puncak; praktis — beserta notasi penulisannya sebelum masuk ke pengerjaan. Bila satu lambang muncul dalam dua konteks di teknik analisis terkait efisiensi puncak dan praktis, perbedaannya ditandai secara eksplisit agar tidak terbawa keliru ke subbab berikutnya.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Prosedur pada efisiensi puncak dan praktis bertumpu pada pakem kelompok ini: efisiensi termal PLTU batubara umumnya 35-40%. Setiap pemakaiannya ditulis sebagai urutan langkah yang dapat diperiksa ulang oleh pembaca lain.</p>
-  <ul>
-    <li>Tulis ulang soal efisiensi puncak dan praktis dengan kalimat sendiri: apa datanya, apa yang dicari.</li>
-    <li>Periksa syarat berlakunya pakem pada data tersebut dan tuliskan alasan pemilihan kaidahnya di tepi pengerjaan.</li>
-    <li>Kerjakan substitusi tahap demi tahap tanpa melompat baris, jaga konsistensi satuan dan tanda pada setiap baris.</li>
-    <li>Tutup dengan uji balik: cocokkan hasil terhadap taksiran awal dan terhadap bunyi pertanyaan semula.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Satu contoh penuh membuka subbab ini: dari situasi teknik analisis terkait efisiensi puncak dan praktis diambil kasus yang memuat efisiensi puncak, lalu efisiensi puncak dan praktis dikerjakan mengikuti pakem Rankine: pompa, boiler, turbin, kondensor sampai diperoleh hasil yang ditafsirkan maknanya dalam situasi tersebut.</p>
-  <ul>
-    <li>Latihan meniru: selesaikan kasus sejajar dengan mengganti data efisiensi puncak dari contoh, tanpa mengubah urutan langkahnya.</li>
-    <li>Latihan mengubah: susun ulang kasusnya sehingga efisiensi puncak dan praktis harus dimulai dari besaran yang berbeda, dan jelaskan penyesuaian langkahnya.</li>
-    <li>Latihan menilai: bandingkan dua pengerjaan yang sama-sama sampai ke jawaban; tentukan mana yang alasannya sah dan tulis dasar penilaiannya.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Subbab ini hanya membahas pokok pada judulnya dalam teknik analisis terkait efisiensi puncak dan praktis. Ruang subbab berikutnya ("Mekanisme efisiensi puncak dan praktis langkah demi langkah") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Sebagai subbab pembuka, efisiensi puncak dan praktis meletakkan bekal bagi seluruh rangkaian teknik analisis terkait efisiensi puncak dan praktis. Ke depan, hasilnya diteruskan ke "Mekanisme efisiensi puncak dan praktis langkah demi langkah", yang memakai pokok ini sebagai langkah awal pengerjaannya. Dalam susunan cabang Konversi Energi dan Termofluida, subbab ini menempati simpul yang menghubungkan teknik analisis terkait efisiensi puncak dan praktis dengan pakem PLTA mengubah head dan debit menjadi daya rho g Q H; menguasainya membuat pakem-pakem tetangga dalam bab ini terbaca sebagai satu kesatuan.</p>
-
-  <h4>Kesalahan umum</h4>
-  <p>Pada efisiensi puncak dan praktis, kekeliruan khas pembaca adalah tertukar antara efisiensi puncak dan praktis, serta lalai menuliskan satuan atau tanda pada hasil antara. Karena itu subbab ini meletakkan dua pengerjaan berdampingan — yang keliru dan yang benar — dan meminta pembaca menemukan baris pertama yang menyimpang sebelum membaca perbaikannya.</p>
-
-  </details>
-
-  <details>
-  <summary><h3>B. Mekanisme efisiensi puncak dan praktis langkah demi langkah</h3></summary>
-
-  <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan efisiensi puncak dan praktis secara tepat dalam rangkaian teknik analisis terkait efisiensi puncak dan praktis. Keberhasilan subbab ini tampak ketika pembaca mengerjakan ulang pokok efisiensi puncak tanpa membuka contoh dan mampu menyebutkan syarat yang membuat pengerjaannya sah.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok mekanisme efisiensi puncak dalam teknik analisis terkait efisiensi puncak dan praktis</li>
-    <li>Pokok praktis langkah demi langkah pada subbab ini</li>
-    <li>Kerangka: siklus Brayton untuk turbin gas; gabungan dengan Rankine; kerangka kerja terkait: PLTA mengubah head dan debit menjadi daya rho g Q H</li>
-    <li>Fokus bahasan: cara memeriksa kebenaran hasil pada pokok ini</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Definisi kerja yang dipakai sejak subbab ini: efisiensi puncak dan praktis dipahami mengikuti pakem kelompok Pembangkit Daya Termal dan Mesin Energi Terbarukan — efisiensi termal PLTU batubara umumnya 35-40%. Unsur istilah yang menyusunnya (efisiensi puncak; praktis) diurai lebih dulu, sebab kekeliruan pada teknik analisis terkait efisiensi puncak dan praktis umumnya berawal dari istilah yang tertukar. Setiap lambang diperkenalkan bersama nama besaran dan satuannya, lalu dipertahankan maknanya sampai bab berakhir.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Prosedur pada efisiensi puncak dan praktis bertumpu pada pakem kelompok ini: feedwater heater regeneratif menaikkan efisiensi beberapa persen. Setiap pemakaiannya ditulis sebagai urutan langkah yang dapat diperiksa ulang oleh pembaca lain.</p>
-  <ul>
-    <li>Tulis ulang soal efisiensi puncak dan praktis dengan kalimat sendiri: apa datanya, apa yang dicari.</li>
-    <li>Periksa syarat berlakunya pakem pada data tersebut dan tuliskan alasan pemilihan kaidahnya di tepi pengerjaan.</li>
-    <li>Kerjakan substitusi tahap demi tahap tanpa melompat baris, jaga konsistensi satuan dan tanda pada setiap baris.</li>
-    <li>Tutup dengan uji balik: cocokkan hasil terhadap taksiran awal dan terhadap bunyi pertanyaan semula.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Satu contoh penuh membuka subbab ini: dari situasi teknik analisis terkait efisiensi puncak dan praktis diambil kasus yang memuat efisiensi puncak, lalu efisiensi puncak dan praktis dikerjakan mengikuti pakem siklus Brayton untuk turbin gas; gabungan dengan Rankine sampai diperoleh hasil yang ditafsirkan maknanya dalam situasi tersebut.</p>
-  <ul>
-    <li>Latihan meniru: selesaikan kasus sejajar dengan mengganti data efisiensi puncak dari contoh, tanpa mengubah urutan langkahnya.</li>
-    <li>Latihan mengubah: susun ulang kasusnya sehingga efisiensi puncak dan praktis harus dimulai dari besaran yang berbeda, dan jelaskan penyesuaian langkahnya.</li>
-    <li>Latihan menilai: bandingkan dua pengerjaan yang sama-sama sampai ke jawaban; tentukan mana yang alasannya sah dan tulis dasar penilaiannya.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Di sini teknik analisis terkait efisiensi puncak dan praktis dibatasi pada pokok judul subbab ini saja. Ruang subbab sebelumnya ("Besaran penentu dan hubungan dasar efisiensi puncak dan praktis") dan subbab berikutnya ("Penerapan efisiensi puncak dan praktis pada kasus nyata") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Besaran penentu dan hubungan dasar efisiensi puncak dan praktis" sebagai bekal masuk; tanpa bekal itu, efisiensi puncak dan praktis kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Penerapan efisiensi puncak dan praktis pada kasus nyata", yang memakai pokok ini sebagai langkah awal pengerjaannya. Dalam susunan cabang Konversi Energi dan Termofluida, subbab ini menempati simpul yang menghubungkan teknik analisis terkait efisiensi puncak dan praktis dengan pakem PLTA mengubah head dan debit menjadi daya rho g Q H; menguasainya membuat pakem-pakem tetangga dalam bab ini terbaca sebagai satu kesatuan.</p>
-
-  <h4>Kesalahan umum</h4>
-  <p>Pada efisiensi puncak dan praktis, kekeliruan khas pembaca adalah tertukar antara efisiensi puncak dan praktis, serta lalai menuliskan satuan atau tanda pada hasil antara. Karena itu subbab ini meletakkan dua pengerjaan berdampingan — yang keliru dan yang benar — dan meminta pembaca menemukan baris pertama yang menyimpang sebelum membaca perbaikannya.</p>
-
-  </details>
-
-  <details>
-  <summary><h3>C. Penerapan efisiensi puncak dan praktis pada kasus nyata</h3></summary>
-
-  <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan efisiensi puncak dan praktis secara tepat dalam rangkaian teknik analisis terkait efisiensi puncak dan praktis. Keberhasilan subbab ini tampak ketika pembaca mengerjakan ulang pokok efisiensi puncak tanpa membuka contoh dan mampu menyebutkan syarat yang membuat pengerjaannya sah.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok penerapan efisiensi puncak dalam teknik analisis terkait efisiensi puncak dan praktis</li>
-    <li>Pokok praktis pada kasus nyata pada subbab ini</li>
-    <li>Kerangka: superheat dan reheat menaikkan suhu rata-rata penambahan kalor; dimensi hitung terkait: siklus Brayton untuk turbin gas; gabungan dengan Rankine</li>
-    <li>Fokus bahasan: besaran penentu hasil pada pokok ini</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Pengertian pokok yang dikunci di subbab ini ialah efisiensi puncak dan praktis, dibaca persis dalam pakem kelompok Pembangkit Daya Termal dan Mesin Energi Terbarukan: efisiensi termal PLTU batubara umumnya 35-40%. Unsur istilah yang menyusunnya (efisiensi puncak; praktis) diurai lebih dulu, sebab kekeliruan pada teknik analisis terkait efisiensi puncak dan praktis umumnya berawal dari istilah yang tertukar. Setiap lambang diperkenalkan bersama nama besaran dan satuannya, lalu dipertahankan maknanya sampai bab berakhir.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Rumus tumpuan subbab ini adalah pakem kelompok berikut: feedwater heater regeneratif menaikkan efisiensi beberapa persen. Hubungan itu dipakai hanya setelah syarat pada data terpenuhi, bukan dihafal lepas dari konteks efisiensi puncak dan praktis.</p>
-  <ul>
-    <li>Catat besaran yang diketahui dan yang ditanyakan pada efisiensi puncak dan praktis, lengkap dengan satuan dan tandanya.</li>
-    <li>Tentukan kaidah dari pakem di atas yang syaratnya cocok dengan data; bila syaratnya tidak terpenuhi, kembali ke definisi pada label sebelumnya.</li>
-    <li>Ganti nilai ke dalam rumus selangkah demi selangkah — satu baris untuk satu operasi — supaya titik kekeliruan mudah dilacak.</li>
-    <li>Periksa hasil dengan taksiran kasar dan dengan memasukkannya kembali ke hubungan awal; hasil baru diterima bila kedua pemeriksaan itu lolos.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Contoh yang dikerjakan sampai tuntas memakai sebuah soal terstruktur tentang teknik analisis terkait efisiensi puncak dan praktis yang memuat efisiensi puncak: diketahui dan ditanyakan ditulis lebih dulu, pakem superheat dan reheat menaikkan suhu rata-rata penambahan kalor diterapkan pada efisiensi puncak dan praktis baris demi baris disertai alasan tiap langkah, dan hasil akhirnya ditafsirkan kembali ke bunyi soal — tidak berhenti pada angka.</p>
-  <ul>
-    <li>Soal tiruan: kerjakan kembali contoh dengan data pada efisiensi puncak diganti; selesaikan sebelum membuka pembahasan.</li>
-    <li>Soal ubahan: tukar besaran yang ditanyakan pada efisiensi puncak dan praktis, lalu tunjukkan langkah mana yang berubah karenanya.</li>
-    <li>Soal penalaran: periksa pengerjaan teman yang disediakan di subbab ini, temukan baris pertamanya yang keliru, dan perbaiki dengan alasan tertulis.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Di sini teknik analisis terkait efisiensi puncak dan praktis dibatasi pada pokok judul subbab ini saja. Ruang subbab sebelumnya ("Mekanisme efisiensi puncak dan praktis langkah demi langkah") dan subbab berikutnya ("Batas keabsahan dan kegagalan model efisiensi puncak dan praktis") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Mekanisme efisiensi puncak dan praktis langkah demi langkah" sebagai bekal masuk; tanpa bekal itu, efisiensi puncak dan praktis kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Batas keabsahan dan kegagalan model efisiensi puncak dan praktis", yang memakai pokok ini sebagai langkah awal pengerjaannya. Pada peta cabang Konversi Energi dan Termofluida, pokok ini bertumpu pada pakem siklus Brayton untuk turbin gas; gabungan dengan Rankine dan menjadi prasyarat membaca pakem lain dalam bab yang sama.</p>
-
-  <h4>Kesalahan umum</h4>
-  <p>Kekeliruan yang paling sering muncul pada efisiensi puncak dan praktis ialah melompat ke hitungan sebelum memeriksa syarat kaidah yang dipakai (feedwater heater regeneratif menaikkan efisiensi beberapa persen); hasilnya tampak rapi padahal tidak berlaku. Subbab ini menandai titik periksa syarat itu secara eksplisit dan menampilkan satu pengerjaan keliru yang lalu diperbaiki baris demi baris.</p>
-
-  </details>
-
-  <details>
-  <summary><h3>D. Batas keabsahan dan kegagalan model efisiensi puncak dan praktis</h3></summary>
-
-  <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan efisiensi puncak dan praktis secara tepat dalam rangkaian teknik analisis terkait efisiensi puncak dan praktis. Keberhasilan subbab ini tampak ketika pembaca mengerjakan ulang pokok efisiensi puncak tanpa membuka contoh dan mampu menyebutkan syarat yang membuat pengerjaannya sah.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok batas keabsahan dalam teknik analisis terkait efisiensi puncak dan praktis</li>
-    <li>Pokok kegagalan model efisiensi puncak pada subbab ini</li>
-    <li>Pokok praktis pada subbab ini</li>
-    <li>Kerangka: superheat dan reheat menaikkan suhu rata-rata penambahan kalor; dimensi hitung terkait: siklus Brayton untuk turbin gas; gabungan dengan Rankine</li>
-    <li>Fokus bahasan: pengertian dan kedudukan pokok ini dalam babnya</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Definisi kerja yang dipakai sejak subbab ini: efisiensi puncak dan praktis dipahami mengikuti pakem kelompok Pembangkit Daya Termal dan Mesin Energi Terbarukan — efisiensi termal PLTU batubara umumnya 35-40%. Unsur istilah yang menyusunnya (efisiensi puncak; praktis) diurai lebih dulu, sebab kekeliruan pada teknik analisis terkait efisiensi puncak dan praktis umumnya berawal dari istilah yang tertukar. Setiap lambang diperkenalkan bersama nama besaran dan satuannya, lalu dipertahankan maknanya sampai bab berakhir.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Prosedur pada efisiensi puncak dan praktis bertumpu pada pakem kelompok ini: feedwater heater regeneratif menaikkan efisiensi beberapa persen. Setiap pemakaiannya ditulis sebagai urutan langkah yang dapat diperiksa ulang oleh pembaca lain.</p>
-  <ul>
-    <li>Tulis ulang soal efisiensi puncak dan praktis dengan kalimat sendiri: apa datanya, apa yang dicari.</li>
-    <li>Periksa syarat berlakunya pakem pada data tersebut dan tuliskan alasan pemilihan kaidahnya di tepi pengerjaan.</li>
-    <li>Kerjakan substitusi tahap demi tahap tanpa melompat baris, jaga konsistensi satuan dan tanda pada setiap baris.</li>
-    <li>Tutup dengan uji balik: cocokkan hasil terhadap taksiran awal dan terhadap bunyi pertanyaan semula.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Satu contoh penuh membuka subbab ini: dari situasi teknik analisis terkait efisiensi puncak dan praktis diambil kasus yang memuat efisiensi puncak, lalu efisiensi puncak dan praktis dikerjakan mengikuti pakem PLTA mengubah head dan debit menjadi daya rho g Q H sampai diperoleh hasil yang ditafsirkan maknanya dalam situasi tersebut.</p>
-  <ul>
-    <li>Latihan meniru: selesaikan kasus sejajar dengan mengganti data efisiensi puncak dari contoh, tanpa mengubah urutan langkahnya.</li>
-    <li>Latihan mengubah: susun ulang kasusnya sehingga efisiensi puncak dan praktis harus dimulai dari besaran yang berbeda, dan jelaskan penyesuaian langkahnya.</li>
-    <li>Latihan menilai: bandingkan dua pengerjaan yang sama-sama sampai ke jawaban; tentukan mana yang alasannya sah dan tulis dasar penilaiannya.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Ruang lingkup subbab ini ialah pokok judulnya di dalam teknik analisis terkait efisiensi puncak dan praktis. Ruang subbab sebelumnya ("Penerapan efisiensi puncak dan praktis pada kasus nyata") dan subbab berikutnya ("Salah tafsir yang lazim mengenai efisiensi puncak dan praktis") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Penerapan efisiensi puncak dan praktis pada kasus nyata" sebagai bekal masuk; tanpa bekal itu, efisiensi puncak dan praktis kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Salah tafsir yang lazim mengenai efisiensi puncak dan praktis", yang memakai pokok ini sebagai langkah awal pengerjaannya. Dalam susunan cabang Konversi Energi dan Termofluida, subbab ini menempati simpul yang menghubungkan teknik analisis terkait efisiensi puncak dan praktis dengan pakem Rankine: pompa, boiler, turbin, kondensor; menguasainya membuat pakem-pakem tetangga dalam bab ini terbaca sebagai satu kesatuan.</p>
-
-  </details>
-
-  <details>
-  <summary><h3>E. Salah tafsir yang lazim mengenai efisiensi puncak dan praktis</h3></summary>
-
-  <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan efisiensi puncak dan praktis secara tepat dalam rangkaian teknik analisis terkait efisiensi puncak dan praktis. Pada akhir subbab, pembaca sanggup membedakan efisiensi puncak dari praktis dan memilih pendekatan yang tepat untuk masing-masing di dalam teknik analisis terkait efisiensi puncak dan praktis.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok salah tafsir yang lazim mengenai efisiensi puncak dalam teknik analisis terkait efisiensi puncak dan praktis</li>
-    <li>Pokok praktis pada subbab ini</li>
-    <li>Kerangka: siklus Brayton untuk turbin gas; gabungan dengan Rankine; kerangka kerja terkait: faktor kapasitas menimbang keluaran nyata terhadap terpasang</li>
-    <li>Fokus bahasan: penerapannya pada contoh dalam bab yang sama</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Pengertian pokok yang dikunci di subbab ini ialah efisiensi puncak dan praktis, dibaca persis dalam pakem kelompok Pembangkit Daya Termal dan Mesin Energi Terbarukan: feedwater heater regeneratif menaikkan efisiensi beberapa persen. Pembaca dikenalkan pada kosakata pokoknya — efisiensi puncak; praktis — beserta notasi penulisannya sebelum masuk ke pengerjaan. Bila satu lambang muncul dalam dua konteks di teknik analisis terkait efisiensi puncak dan praktis, perbedaannya ditandai secara eksplisit agar tidak terbawa keliru ke subbab berikutnya.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Rumus tumpuan subbab ini adalah pakem kelompok berikut: efisiensi termal PLTU batubara umumnya 35-40%. Hubungan itu dipakai hanya setelah syarat pada data terpenuhi, bukan dihafal lepas dari konteks efisiensi puncak dan praktis.</p>
-  <ul>
-    <li>Catat besaran yang diketahui dan yang ditanyakan pada efisiensi puncak dan praktis, lengkap dengan satuan dan tandanya.</li>
-    <li>Tentukan kaidah dari pakem di atas yang syaratnya cocok dengan data; bila syaratnya tidak terpenuhi, kembali ke definisi pada label sebelumnya.</li>
-    <li>Ganti nilai ke dalam rumus selangkah demi selangkah — satu baris untuk satu operasi — supaya titik kekeliruan mudah dilacak.</li>
-    <li>Periksa hasil dengan taksiran kasar dan dengan memasukkannya kembali ke hubungan awal; hasil baru diterima bila kedua pemeriksaan itu lolos.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Contoh yang dikerjakan sampai tuntas memakai sebuah soal terstruktur tentang teknik analisis terkait efisiensi puncak dan praktis yang memuat efisiensi puncak: diketahui dan ditanyakan ditulis lebih dulu, pakem PLTA mengubah head dan debit menjadi daya rho g Q H diterapkan pada efisiensi puncak dan praktis baris demi baris disertai alasan tiap langkah, dan hasil akhirnya ditafsirkan kembali ke bunyi soal — tidak berhenti pada angka.</p>
-  <ul>
-    <li>Soal tiruan: kerjakan kembali contoh dengan data pada efisiensi puncak diganti; selesaikan sebelum membuka pembahasan.</li>
-    <li>Soal ubahan: tukar besaran yang ditanyakan pada efisiensi puncak dan praktis, lalu tunjukkan langkah mana yang berubah karenanya.</li>
-    <li>Soal penalaran: periksa pengerjaan teman yang disediakan di subbab ini, temukan baris pertamanya yang keliru, dan perbaiki dengan alasan tertulis.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Di sini teknik analisis terkait efisiensi puncak dan praktis dibatasi pada pokok judul subbab ini saja. Ruang subbab sebelumnya ("Batas keabsahan dan kegagalan model efisiensi puncak dan praktis") dan subbab berikutnya ("Sejarah singkat pemahaman tentang efisiensi puncak dan praktis") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Batas keabsahan dan kegagalan model efisiensi puncak dan praktis" sebagai bekal masuk; tanpa bekal itu, efisiensi puncak dan praktis kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Sejarah singkat pemahaman tentang efisiensi puncak dan praktis", yang memakai pokok ini sebagai langkah awal pengerjaannya. Pada peta cabang Konversi Energi dan Termofluida, pokok ini bertumpu pada pakem superheat dan reheat menaikkan suhu rata-rata penambahan kalor dan menjadi prasyarat membaca pakem lain dalam bab yang sama.</p>
-
-  <h4>Kesalahan umum</h4>
-  <p>Kekeliruan yang paling sering muncul pada efisiensi puncak dan praktis ialah melompat ke hitungan sebelum memeriksa syarat kaidah yang dipakai (efisiensi termal PLTU batubara umumnya 35-40%); hasilnya tampak rapi padahal tidak berlaku. Subbab ini menandai titik periksa syarat itu secara eksplisit dan menampilkan satu pengerjaan keliru yang lalu diperbaiki baris demi baris.</p>
-
-  </details>
-
-  <details>
-  <summary><h3>F. Sejarah singkat pemahaman tentang efisiensi puncak dan praktis</h3></summary>
-
-  <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan efisiensi puncak dan praktis secara tepat dalam rangkaian teknik analisis terkait efisiensi puncak dan praktis. Keberhasilan subbab ini tampak ketika pembaca mengerjakan ulang pokok efisiensi puncak tanpa membuka contoh dan mampu menyebutkan syarat yang membuat pengerjaannya sah.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok sejarah singkat pemahaman tentang efisiensi puncak dalam teknik analisis terkait efisiensi puncak dan praktis</li>
-    <li>Pokok praktis pada subbab ini</li>
-    <li>Kerangka: Rankine: pompa, boiler, turbin, kondensor; dimensi hitung terkait: faktor kapasitas menimbang keluaran nyata terhadap terpasang</li>
-    <li>Fokus bahasan: kesalahan tafsir yang paling sering muncul pada pokok ini</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Definisi kerja yang dipakai sejak subbab ini: efisiensi puncak dan praktis dipahami mengikuti pakem kelompok Pembangkit Daya Termal dan Mesin Energi Terbarukan — efisiensi termal PLTU batubara umumnya 35-40%. Pembaca dikenalkan pada kosakata pokoknya — efisiensi puncak; praktis — beserta notasi penulisannya sebelum masuk ke pengerjaan. Bila satu lambang muncul dalam dua konteks di teknik analisis terkait efisiensi puncak dan praktis, perbedaannya ditandai secara eksplisit agar tidak terbawa keliru ke subbab berikutnya.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Prosedur pada efisiensi puncak dan praktis bertumpu pada pakem kelompok ini: feedwater heater regeneratif menaikkan efisiensi beberapa persen. Setiap pemakaiannya ditulis sebagai urutan langkah yang dapat diperiksa ulang oleh pembaca lain.</p>
-  <ul>
-    <li>Tulis ulang soal efisiensi puncak dan praktis dengan kalimat sendiri: apa datanya, apa yang dicari.</li>
-    <li>Periksa syarat berlakunya pakem pada data tersebut dan tuliskan alasan pemilihan kaidahnya di tepi pengerjaan.</li>
-    <li>Kerjakan substitusi tahap demi tahap tanpa melompat baris, jaga konsistensi satuan dan tanda pada setiap baris.</li>
-    <li>Tutup dengan uji balik: cocokkan hasil terhadap taksiran awal dan terhadap bunyi pertanyaan semula.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Satu contoh penuh membuka subbab ini: dari situasi teknik analisis terkait efisiensi puncak dan praktis diambil kasus yang memuat efisiensi puncak, lalu efisiensi puncak dan praktis dikerjakan mengikuti pakem faktor kapasitas menimbang keluaran nyata terhadap terpasang sampai diperoleh hasil yang ditafsirkan maknanya dalam situasi tersebut.</p>
-  <ul>
-    <li>Latihan meniru: selesaikan kasus sejajar dengan mengganti data efisiensi puncak dari contoh, tanpa mengubah urutan langkahnya.</li>
-    <li>Latihan mengubah: susun ulang kasusnya sehingga efisiensi puncak dan praktis harus dimulai dari besaran yang berbeda, dan jelaskan penyesuaian langkahnya.</li>
-    <li>Latihan menilai: bandingkan dua pengerjaan yang sama-sama sampai ke jawaban; tentukan mana yang alasannya sah dan tulis dasar penilaiannya.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Di sini teknik analisis terkait efisiensi puncak dan praktis dibatasi pada pokok judul subbab ini saja. Ruang subbab sebelumnya ("Salah tafsir yang lazim mengenai efisiensi puncak dan praktis") dan subbab berikutnya ("Teknik pengukuran yang terkait dengan efisiensi puncak dan praktis") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Salah tafsir yang lazim mengenai efisiensi puncak dan praktis" sebagai bekal masuk; tanpa bekal itu, efisiensi puncak dan praktis kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Teknik pengukuran yang terkait dengan efisiensi puncak dan praktis", yang memakai pokok ini sebagai langkah awal pengerjaannya. Dalam susunan cabang Konversi Energi dan Termofluida, subbab ini menempati simpul yang menghubungkan teknik analisis terkait efisiensi puncak dan praktis dengan pakem Rankine: pompa, boiler, turbin, kondensor; menguasainya membuat pakem-pakem tetangga dalam bab ini terbaca sebagai satu kesatuan.</p>
-
-  </details>
-
-  <details>
-  <summary><h3>G. Teknik pengukuran yang terkait dengan efisiensi puncak dan praktis</h3></summary>
-
-  <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan efisiensi puncak dan praktis secara tepat dalam rangkaian teknik analisis terkait efisiensi puncak dan praktis. Keberhasilan subbab ini tampak ketika pembaca mengerjakan ulang pokok efisiensi puncak tanpa membuka contoh dan mampu menyebutkan syarat yang membuat pengerjaannya sah.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok teknik pengukuran yang terkait dengan efisiensi puncak dalam teknik analisis terkait efisiensi puncak dan praktis</li>
-    <li>Pokok praktis pada subbab ini</li>
-    <li>Kerangka: superheat dan reheat menaikkan suhu rata-rata penambahan kalor; kerangka kerja terkait: siklus Brayton untuk turbin gas; gabungan dengan Rankine</li>
-    <li>Fokus bahasan: penerapannya pada contoh dalam bab yang sama</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Definisi kerja yang dipakai sejak subbab ini: efisiensi puncak dan praktis dipahami mengikuti pakem kelompok Pembangkit Daya Termal dan Mesin Energi Terbarukan — feedwater heater regeneratif menaikkan efisiensi beberapa persen. Istilah penyusunnya — efisiensi puncak; praktis — didefinisikan satu per satu sebelum dipakai, dan istilah yang mirip tetapi berlainan makna ditegaskan batasnya terhadap pokok tetangga di dalam teknik analisis terkait efisiensi puncak dan praktis. Notasi serta singkatan ditulis lengkap saat pertama kali muncul (nama besaran, simbol, dan satuannya bila ada), kemudian dipakai secara konsisten sampai akhir bab; lambang yang sama tidak dibiarkan bergeser arti antar subbab.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Prosedur pada efisiensi puncak dan praktis bertumpu pada pakem kelompok ini: efisiensi termal PLTU batubara umumnya 35-40%. Setiap pemakaiannya ditulis sebagai urutan langkah yang dapat diperiksa ulang oleh pembaca lain.</p>
-  <ul>
-    <li>Tulis ulang soal efisiensi puncak dan praktis dengan kalimat sendiri: apa datanya, apa yang dicari.</li>
-    <li>Periksa syarat berlakunya pakem pada data tersebut dan tuliskan alasan pemilihan kaidahnya di tepi pengerjaan.</li>
-    <li>Kerjakan substitusi tahap demi tahap tanpa melompat baris, jaga konsistensi satuan dan tanda pada setiap baris.</li>
-    <li>Tutup dengan uji balik: cocokkan hasil terhadap taksiran awal dan terhadap bunyi pertanyaan semula.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Satu contoh penuh membuka subbab ini: dari situasi teknik analisis terkait efisiensi puncak dan praktis diambil kasus yang memuat efisiensi puncak, lalu efisiensi puncak dan praktis dikerjakan mengikuti pakem superheat dan reheat menaikkan suhu rata-rata penambahan kalor sampai diperoleh hasil yang ditafsirkan maknanya dalam situasi tersebut.</p>
-  <ul>
-    <li>Latihan meniru: selesaikan kasus sejajar dengan mengganti data efisiensi puncak dari contoh, tanpa mengubah urutan langkahnya.</li>
-    <li>Latihan mengubah: susun ulang kasusnya sehingga efisiensi puncak dan praktis harus dimulai dari besaran yang berbeda, dan jelaskan penyesuaian langkahnya.</li>
-    <li>Latihan menilai: bandingkan dua pengerjaan yang sama-sama sampai ke jawaban; tentukan mana yang alasannya sah dan tulis dasar penilaiannya.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Di sini teknik analisis terkait efisiensi puncak dan praktis dibatasi pada pokok judul subbab ini saja. Ruang subbab sebelumnya ("Sejarah singkat pemahaman tentang efisiensi puncak dan praktis") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Sejarah singkat pemahaman tentang efisiensi puncak dan praktis" sebagai bekal masuk; tanpa bekal itu, efisiensi puncak dan praktis kehilangan titik berangkatnya. Sebagai subbab penutup bab, pokok ini merangkum bekal teknik analisis terkait efisiensi puncak dan praktis untuk dipakai pada bab berikutnya, "Perbandingan pendekatan dalam memahami efisiensi puncak dan praktis". Dalam susunan cabang Konversi Energi dan Termofluida, subbab ini menempati simpul yang menghubungkan teknik analisis terkait efisiensi puncak dan praktis dengan pakem siklus Brayton untuk turbin gas; gabungan dengan Rankine; menguasainya membuat pakem-pakem tetangga dalam bab ini terbaca sebagai satu kesatuan.</p>
-
-  <h4>Kesalahan umum</h4>
-  <p>Pada efisiensi puncak dan praktis, kekeliruan khas pembaca adalah tertukar antara efisiensi puncak dan praktis, serta lalai menuliskan satuan atau tanda pada hasil antara. Karena itu subbab ini meletakkan dua pengerjaan berdampingan — yang keliru dan yang benar — dan meminta pembaca menemukan baris pertama yang menyimpang sebelum membaca perbaikannya.</p>
-
-  </details>
-
-</details>
-
-<details>
-<summary><h2>Bab 20: Perbandingan pendekatan dalam memahami efisiensi puncak dan praktis</h2></summary>
-
-<p><em>Konteks bab:</em> Bab ini berada dalam buku "Pembangkit Gas dan Siklus Gabungan: GTCC" (Bidang Teknik Mesin, cabang Konversi Energi dan Termofluida, kelompok Pembangkit Daya Termal dan Mesin Energi Terbarukan). Isi bab bergerak melalui pengertian efisiensi puncak dan praktis dan kedudukannya dalam bab ini; Mekanisme efisiensi puncak dan praktis langkah demi langkah; Bukti, data, dan contoh pendukung efisiensi puncak dan praktis; Batas keabsahan dan kegagalan model efisiensi puncak dan praktis. Uraian lengkapnya mengikuti Batas Cakupan buku yang tertulis pada awal berkas, dengan perbandingan pendekatan dalam memahami efisiensi puncak dan praktis sebagai benang merah bahasannya.</p>
-
-  <details>
-  <summary><h3>A. Pengertian efisiensi puncak dan praktis dan kedudukannya dalam bab ini</h3></summary>
-
-  <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan efisiensi puncak dan praktis secara tepat dalam rangkaian perbandingan pendekatan dalam memahami efisiensi puncak dan praktis. Pembaca dinyatakan tuntas bila sanggup memeriksa kewajaran hasil efisiensi puncak dan menunjukkan letak kekeliruan pada pengerjaan yang sengaja dibuat menyimpang.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok pengertian efisiensi puncak dalam perbandingan pendekatan dalam memahami efisiensi puncak dan praktis</li>
-    <li>Pokok praktis pada subbab ini</li>
-    <li>Pokok kedudukannya dalam bab ini pada subbab ini</li>
-    <li>Kerangka: faktor kapasitas menimbang keluaran nyata terhadap terpasang; kerangka kerja terkait: efisiensi termal PLTU batubara umumnya 35-40%</li>
-    <li>Fokus bahasan: penerapannya pada contoh dalam bab yang sama</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Subbab ini membuka dengan menegaskan arti efisiensi puncak dan praktis sebagaimana dirumuskan pakem kelompok Pembangkit Daya Termal dan Mesin Energi Terbarukan: feedwater heater regeneratif menaikkan efisiensi beberapa persen. Istilah penyusunnya — efisiensi puncak; praktis — didefinisikan satu per satu sebelum dipakai, dan istilah yang mirip tetapi berlainan makna ditegaskan batasnya terhadap pokok tetangga di dalam perbandingan pendekatan dalam memahami efisiensi puncak dan praktis. Notasi serta singkatan ditulis lengkap saat pertama kali muncul (nama besaran, simbol, dan satuannya bila ada), kemudian dipakai secara konsisten sampai akhir bab; lambang yang sama tidak dibiarkan bergeser arti antar subbab.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Kaidah hitung yang mengatur efisiensi puncak dan praktis diringkas oleh pakem kelompok berikut: efisiensi termal PLTU batubara umumnya 35-40%. Subbab ini menurunkan kaidah itu dari definisi, lalu memakainya dalam prosedur baku berikut.</p>
-  <ul>
-    <li>Berangkat dari definisi efisiensi puncak dan praktis pada label sebelumnya, tuliskan hubungan yang menghubungkan besaran diketahui dengan yang ditanyakan.</li>
-    <li>Susun data ke bentuk yang diminta kaidah (samakan satuan, rapikan tanda, kelompokkan suku sejenis bila ada).</li>
-    <li>Jalankan prosedur baris demi baris; di setiap pergantian baris, sebutkan kaidah yang dipakai agar pengerjaan dapat diaudit.</li>
-    <li>Nilai hasil dengan dua cara: taksiran kewajaran dan pengerjaan balik dari jawaban menuju data awal.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Contoh terpandu pada subbab ini menuntaskan satu kasus efisiensi puncak dari awal sampai akhir: rumusan soal, penerapan pakem faktor kapasitas menimbang keluaran nyata terhadap terpasang pada efisiensi puncak dan praktis, sampai penafsiran hasil — setiap baris hitungan diberi keterangan kaidah yang sedang dipakai.</p>
-  <ul>
-    <li>Kerjakan soal dengan pola contoh tetapi data efisiensi puncak yang baru; kunci hanya memuat hasil akhir, jadi langkah harus ditulis lengkap.</li>
-    <li>Buat satu soal setara tentang efisiensi puncak dan praktis dari konteks bab ini, tukarkan dengan pembaca lain, dan nilai pengerjaannya memakai daftar periksa subbab ini.</li>
-    <li>Tutup subbab dengan satu soal campuran yang memadukan subbab ini dengan subbab sebelumnya dalam bab yang sama.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Di sini perbandingan pendekatan dalam memahami efisiensi puncak dan praktis dibatasi pada pokok judul subbab ini saja. Ruang subbab berikutnya ("Mekanisme efisiensi puncak dan praktis langkah demi langkah") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Sebagai subbab pembuka, efisiensi puncak dan praktis meletakkan bekal bagi seluruh rangkaian perbandingan pendekatan dalam memahami efisiensi puncak dan praktis. Ke depan, hasilnya diteruskan ke "Mekanisme efisiensi puncak dan praktis langkah demi langkah", yang memakai pokok ini sebagai langkah awal pengerjaannya. Kedudukan subbab ini pada cabang Konversi Energi dan Termofluida ditopang oleh pakem siklus Brayton untuk turbin gas; gabungan dengan Rankine; dari simpul itulah jalur belajar diteruskan ke pokok lain yang memakai hasil efisiensi puncak dan praktis sebagai bahan mentahnya.</p>
-
-  </details>
-
-  <details>
-  <summary><h3>B. Mekanisme efisiensi puncak dan praktis langkah demi langkah</h3></summary>
-
-  <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan efisiensi puncak dan praktis secara tepat dalam rangkaian perbandingan pendekatan dalam memahami efisiensi puncak dan praktis. Pembaca dinyatakan tuntas bila sanggup memeriksa kewajaran hasil efisiensi puncak dan menunjukkan letak kekeliruan pada pengerjaan yang sengaja dibuat menyimpang.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok mekanisme efisiensi puncak dalam perbandingan pendekatan dalam memahami efisiensi puncak dan praktis</li>
-    <li>Pokok praktis langkah demi langkah pada subbab ini</li>
-    <li>Kerangka: Rankine: pompa, boiler, turbin, kondensor; kerangka kerja terkait: faktor kapasitas menimbang keluaran nyata terhadap terpasang</li>
-    <li>Fokus bahasan: batas penggunaannya di luar konteks bab ini</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Definisi kerja yang dipakai sejak subbab ini: efisiensi puncak dan praktis dipahami mengikuti pakem kelompok Pembangkit Daya Termal dan Mesin Energi Terbarukan — feedwater heater regeneratif menaikkan efisiensi beberapa persen. Unsur istilah yang menyusunnya (efisiensi puncak; praktis) diurai lebih dulu, sebab kekeliruan pada perbandingan pendekatan dalam memahami efisiensi puncak dan praktis umumnya berawal dari istilah yang tertukar. Setiap lambang diperkenalkan bersama nama besaran dan satuannya, lalu dipertahankan maknanya sampai bab berakhir.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Prosedur pada efisiensi puncak dan praktis bertumpu pada pakem kelompok ini: efisiensi termal PLTU batubara umumnya 35-40%. Setiap pemakaiannya ditulis sebagai urutan langkah yang dapat diperiksa ulang oleh pembaca lain.</p>
-  <ul>
-    <li>Tulis ulang soal efisiensi puncak dan praktis dengan kalimat sendiri: apa datanya, apa yang dicari.</li>
-    <li>Periksa syarat berlakunya pakem pada data tersebut dan tuliskan alasan pemilihan kaidahnya di tepi pengerjaan.</li>
-    <li>Kerjakan substitusi tahap demi tahap tanpa melompat baris, jaga konsistensi satuan dan tanda pada setiap baris.</li>
-    <li>Tutup dengan uji balik: cocokkan hasil terhadap taksiran awal dan terhadap bunyi pertanyaan semula.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Satu contoh penuh membuka subbab ini: dari situasi perbandingan pendekatan dalam memahami efisiensi puncak dan praktis diambil kasus yang memuat efisiensi puncak, lalu efisiensi puncak dan praktis dikerjakan mengikuti pakem PLTA mengubah head dan debit menjadi daya rho g Q H sampai diperoleh hasil yang ditafsirkan maknanya dalam situasi tersebut.</p>
-  <ul>
-    <li>Latihan meniru: selesaikan kasus sejajar dengan mengganti data efisiensi puncak dari contoh, tanpa mengubah urutan langkahnya.</li>
-    <li>Latihan mengubah: susun ulang kasusnya sehingga efisiensi puncak dan praktis harus dimulai dari besaran yang berbeda, dan jelaskan penyesuaian langkahnya.</li>
-    <li>Latihan menilai: bandingkan dua pengerjaan yang sama-sama sampai ke jawaban; tentukan mana yang alasannya sah dan tulis dasar penilaiannya.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Subbab ini hanya membahas pokok pada judulnya dalam perbandingan pendekatan dalam memahami efisiensi puncak dan praktis. Ruang subbab sebelumnya ("Pengertian efisiensi puncak dan praktis dan kedudukannya dalam bab ini") dan subbab berikutnya ("Bukti, data, dan contoh pendukung efisiensi puncak dan praktis") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Pengertian efisiensi puncak dan praktis dan kedudukannya dalam bab ini" sebagai bekal masuk; tanpa bekal itu, efisiensi puncak dan praktis kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Bukti, data, dan contoh pendukung efisiensi puncak dan praktis", yang memakai pokok ini sebagai langkah awal pengerjaannya. Dalam susunan cabang Konversi Energi dan Termofluida, subbab ini menempati simpul yang menghubungkan perbandingan pendekatan dalam memahami efisiensi puncak dan praktis dengan pakem Rankine: pompa, boiler, turbin, kondensor; menguasainya membuat pakem-pakem tetangga dalam bab ini terbaca sebagai satu kesatuan.</p>
-
-  <h4>Kesalahan umum</h4>
-  <p>Pada efisiensi puncak dan praktis, kekeliruan khas pembaca adalah tertukar antara efisiensi puncak dan praktis, serta lalai menuliskan satuan atau tanda pada hasil antara. Karena itu subbab ini meletakkan dua pengerjaan berdampingan — yang keliru dan yang benar — dan meminta pembaca menemukan baris pertama yang menyimpang sebelum membaca perbaikannya.</p>
-
-  </details>
-
-  <details>
-  <summary><h3>C. Bukti, data, dan contoh pendukung efisiensi puncak dan praktis</h3></summary>
-
-  <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan efisiensi puncak dan praktis secara tepat dalam rangkaian perbandingan pendekatan dalam memahami efisiensi puncak dan praktis. Tujuan ini terukur dari langkah tertulis yang lengkap pada soal setara mengenai efisiensi puncak — bukan dari jawaban akhir yang ditebak tanpa alasan.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok bukti dalam perbandingan pendekatan dalam memahami efisiensi puncak dan praktis</li>
-    <li>Pokok data pada subbab ini</li>
-    <li>Pokok dan contoh pendukung efisiensi puncak pada subbab ini</li>
-    <li>Kerangka: feedwater heater regeneratif menaikkan efisiensi beberapa persen; dimensi hitung terkait: superheat dan reheat menaikkan suhu rata-rata penambahan kalor</li>
-    <li>Fokus bahasan: butir yang diteruskan dari pokok ini ke subbab berikutnya</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Subbab ini membuka dengan menegaskan arti efisiensi puncak dan praktis sebagaimana dirumuskan pakem kelompok Pembangkit Daya Termal dan Mesin Energi Terbarukan: feedwater heater regeneratif menaikkan efisiensi beberapa persen. Unsur istilah yang menyusunnya (efisiensi puncak; praktis) diurai lebih dulu, sebab kekeliruan pada perbandingan pendekatan dalam memahami efisiensi puncak dan praktis umumnya berawal dari istilah yang tertukar. Setiap lambang diperkenalkan bersama nama besaran dan satuannya, lalu dipertahankan maknanya sampai bab berakhir.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Kaidah hitung yang mengatur efisiensi puncak dan praktis diringkas oleh pakem kelompok berikut: efisiensi termal PLTU batubara umumnya 35-40%. Subbab ini menurunkan kaidah itu dari definisi, lalu memakainya dalam prosedur baku berikut.</p>
-  <ul>
-    <li>Berangkat dari definisi efisiensi puncak dan praktis pada label sebelumnya, tuliskan hubungan yang menghubungkan besaran diketahui dengan yang ditanyakan.</li>
-    <li>Susun data ke bentuk yang diminta kaidah (samakan satuan, rapikan tanda, kelompokkan suku sejenis bila ada).</li>
-    <li>Jalankan prosedur baris demi baris; di setiap pergantian baris, sebutkan kaidah yang dipakai agar pengerjaan dapat diaudit.</li>
-    <li>Nilai hasil dengan dua cara: taksiran kewajaran dan pengerjaan balik dari jawaban menuju data awal.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Contoh terpandu pada subbab ini menuntaskan satu kasus efisiensi puncak dari awal sampai akhir: rumusan soal, penerapan pakem Rankine: pompa, boiler, turbin, kondensor pada efisiensi puncak dan praktis, sampai penafsiran hasil — setiap baris hitungan diberi keterangan kaidah yang sedang dipakai.</p>
-  <ul>
-    <li>Kerjakan soal dengan pola contoh tetapi data efisiensi puncak yang baru; kunci hanya memuat hasil akhir, jadi langkah harus ditulis lengkap.</li>
-    <li>Buat satu soal setara tentang efisiensi puncak dan praktis dari konteks bab ini, tukarkan dengan pembaca lain, dan nilai pengerjaannya memakai daftar periksa subbab ini.</li>
-    <li>Tutup subbab dengan satu soal campuran yang memadukan subbab ini dengan subbab sebelumnya dalam bab yang sama.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Subbab ini hanya membahas pokok pada judulnya dalam perbandingan pendekatan dalam memahami efisiensi puncak dan praktis. Ruang subbab sebelumnya ("Mekanisme efisiensi puncak dan praktis langkah demi langkah") dan subbab berikutnya ("Batas keabsahan dan kegagalan model efisiensi puncak dan praktis") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Mekanisme efisiensi puncak dan praktis langkah demi langkah" sebagai bekal masuk; tanpa bekal itu, efisiensi puncak dan praktis kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Batas keabsahan dan kegagalan model efisiensi puncak dan praktis", yang memakai pokok ini sebagai langkah awal pengerjaannya. Kedudukan subbab ini pada cabang Konversi Energi dan Termofluida ditopang oleh pakem superheat dan reheat menaikkan suhu rata-rata penambahan kalor; dari simpul itulah jalur belajar diteruskan ke pokok lain yang memakai hasil efisiensi puncak dan praktis sebagai bahan mentahnya.</p>
-
-  </details>
-
-  <details>
-  <summary><h3>D. Batas keabsahan dan kegagalan model efisiensi puncak dan praktis</h3></summary>
-
-  <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan efisiensi puncak dan praktis secara tepat dalam rangkaian perbandingan pendekatan dalam memahami efisiensi puncak dan praktis. Pembaca dinyatakan tuntas bila sanggup memeriksa kewajaran hasil efisiensi puncak dan menunjukkan letak kekeliruan pada pengerjaan yang sengaja dibuat menyimpang.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok batas keabsahan dalam perbandingan pendekatan dalam memahami efisiensi puncak dan praktis</li>
-    <li>Pokok kegagalan model efisiensi puncak pada subbab ini</li>
-    <li>Pokok praktis pada subbab ini</li>
-    <li>Kerangka: superheat dan reheat menaikkan suhu rata-rata penambahan kalor; dimensi hitung terkait: faktor kapasitas menimbang keluaran nyata terhadap terpasang</li>
-    <li>Fokus bahasan: penerapannya pada contoh dalam bab yang sama</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Pengertian pokok yang dikunci di subbab ini ialah efisiensi puncak dan praktis, dibaca persis dalam pakem kelompok Pembangkit Daya Termal dan Mesin Energi Terbarukan: efisiensi termal PLTU batubara umumnya 35-40%. Unsur istilah yang menyusunnya (efisiensi puncak; praktis) diurai lebih dulu, sebab kekeliruan pada perbandingan pendekatan dalam memahami efisiensi puncak dan praktis umumnya berawal dari istilah yang tertukar. Setiap lambang diperkenalkan bersama nama besaran dan satuannya, lalu dipertahankan maknanya sampai bab berakhir.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Rumus tumpuan subbab ini adalah pakem kelompok berikut: feedwater heater regeneratif menaikkan efisiensi beberapa persen. Hubungan itu dipakai hanya setelah syarat pada data terpenuhi, bukan dihafal lepas dari konteks efisiensi puncak dan praktis.</p>
-  <ul>
-    <li>Catat besaran yang diketahui dan yang ditanyakan pada efisiensi puncak dan praktis, lengkap dengan satuan dan tandanya.</li>
-    <li>Tentukan kaidah dari pakem di atas yang syaratnya cocok dengan data; bila syaratnya tidak terpenuhi, kembali ke definisi pada label sebelumnya.</li>
-    <li>Ganti nilai ke dalam rumus selangkah demi selangkah — satu baris untuk satu operasi — supaya titik kekeliruan mudah dilacak.</li>
-    <li>Periksa hasil dengan taksiran kasar dan dengan memasukkannya kembali ke hubungan awal; hasil baru diterima bila kedua pemeriksaan itu lolos.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Contoh yang dikerjakan sampai tuntas memakai sebuah soal terstruktur tentang perbandingan pendekatan dalam memahami efisiensi puncak dan praktis yang memuat efisiensi puncak: diketahui dan ditanyakan ditulis lebih dulu, pakem siklus Brayton untuk turbin gas; gabungan dengan Rankine diterapkan pada efisiensi puncak dan praktis baris demi baris disertai alasan tiap langkah, dan hasil akhirnya ditafsirkan kembali ke bunyi soal — tidak berhenti pada angka.</p>
-  <ul>
-    <li>Soal tiruan: kerjakan kembali contoh dengan data pada efisiensi puncak diganti; selesaikan sebelum membuka pembahasan.</li>
-    <li>Soal ubahan: tukar besaran yang ditanyakan pada efisiensi puncak dan praktis, lalu tunjukkan langkah mana yang berubah karenanya.</li>
-    <li>Soal penalaran: periksa pengerjaan teman yang disediakan di subbab ini, temukan baris pertamanya yang keliru, dan perbaiki dengan alasan tertulis.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Ruang lingkup subbab ini ialah pokok judulnya di dalam perbandingan pendekatan dalam memahami efisiensi puncak dan praktis. Ruang subbab sebelumnya ("Bukti, data, dan contoh pendukung efisiensi puncak dan praktis") dan subbab berikutnya ("Salah tafsir yang lazim mengenai efisiensi puncak dan praktis") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Bukti, data, dan contoh pendukung efisiensi puncak dan praktis" sebagai bekal masuk; tanpa bekal itu, efisiensi puncak dan praktis kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Salah tafsir yang lazim mengenai efisiensi puncak dan praktis", yang memakai pokok ini sebagai langkah awal pengerjaannya. Pada peta cabang Konversi Energi dan Termofluida, pokok ini bertumpu pada pakem Rankine: pompa, boiler, turbin, kondensor dan menjadi prasyarat membaca pakem lain dalam bab yang sama.</p>
-
-  </details>
-
-  <details>
-  <summary><h3>E. Salah tafsir yang lazim mengenai efisiensi puncak dan praktis</h3></summary>
-
-  <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan efisiensi puncak dan praktis secara tepat dalam rangkaian perbandingan pendekatan dalam memahami efisiensi puncak dan praktis. Keberhasilan subbab ini tampak ketika pembaca mengerjakan ulang pokok efisiensi puncak tanpa membuka contoh dan mampu menyebutkan syarat yang membuat pengerjaannya sah.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok salah tafsir yang lazim mengenai efisiensi puncak dalam perbandingan pendekatan dalam memahami efisiensi puncak dan praktis</li>
-    <li>Pokok praktis pada subbab ini</li>
-    <li>Kerangka: faktor kapasitas menimbang keluaran nyata terhadap terpasang; kerangka kerja terkait: feedwater heater regeneratif menaikkan efisiensi beberapa persen</li>
-    <li>Fokus bahasan: cara memeriksa kebenaran hasil pada pokok ini</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Definisi kerja yang dipakai sejak subbab ini: efisiensi puncak dan praktis dipahami mengikuti pakem kelompok Pembangkit Daya Termal dan Mesin Energi Terbarukan — efisiensi termal PLTU batubara umumnya 35-40%. Istilah penyusunnya — efisiensi puncak; praktis — didefinisikan satu per satu sebelum dipakai, dan istilah yang mirip tetapi berlainan makna ditegaskan batasnya terhadap pokok tetangga di dalam perbandingan pendekatan dalam memahami efisiensi puncak dan praktis. Notasi serta singkatan ditulis lengkap saat pertama kali muncul (nama besaran, simbol, dan satuannya bila ada), kemudian dipakai secara konsisten sampai akhir bab; lambang yang sama tidak dibiarkan bergeser arti antar subbab.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Prosedur pada efisiensi puncak dan praktis bertumpu pada pakem kelompok ini: feedwater heater regeneratif menaikkan efisiensi beberapa persen. Setiap pemakaiannya ditulis sebagai urutan langkah yang dapat diperiksa ulang oleh pembaca lain.</p>
-  <ul>
-    <li>Tulis ulang soal efisiensi puncak dan praktis dengan kalimat sendiri: apa datanya, apa yang dicari.</li>
-    <li>Periksa syarat berlakunya pakem pada data tersebut dan tuliskan alasan pemilihan kaidahnya di tepi pengerjaan.</li>
-    <li>Kerjakan substitusi tahap demi tahap tanpa melompat baris, jaga konsistensi satuan dan tanda pada setiap baris.</li>
-    <li>Tutup dengan uji balik: cocokkan hasil terhadap taksiran awal dan terhadap bunyi pertanyaan semula.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Satu contoh penuh membuka subbab ini: dari situasi perbandingan pendekatan dalam memahami efisiensi puncak dan praktis diambil kasus yang memuat efisiensi puncak, lalu efisiensi puncak dan praktis dikerjakan mengikuti pakem siklus Brayton untuk turbin gas; gabungan dengan Rankine sampai diperoleh hasil yang ditafsirkan maknanya dalam situasi tersebut.</p>
-  <ul>
-    <li>Latihan meniru: selesaikan kasus sejajar dengan mengganti data efisiensi puncak dari contoh, tanpa mengubah urutan langkahnya.</li>
-    <li>Latihan mengubah: susun ulang kasusnya sehingga efisiensi puncak dan praktis harus dimulai dari besaran yang berbeda, dan jelaskan penyesuaian langkahnya.</li>
-    <li>Latihan menilai: bandingkan dua pengerjaan yang sama-sama sampai ke jawaban; tentukan mana yang alasannya sah dan tulis dasar penilaiannya.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Subbab ini hanya membahas pokok pada judulnya dalam perbandingan pendekatan dalam memahami efisiensi puncak dan praktis. Ruang subbab sebelumnya ("Batas keabsahan dan kegagalan model efisiensi puncak dan praktis") dan subbab berikutnya ("Pertanyaan terbuka terkait efisiensi puncak dan praktis") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Batas keabsahan dan kegagalan model efisiensi puncak dan praktis" sebagai bekal masuk; tanpa bekal itu, efisiensi puncak dan praktis kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Pertanyaan terbuka terkait efisiensi puncak dan praktis", yang memakai pokok ini sebagai langkah awal pengerjaannya. Dalam susunan cabang Konversi Energi dan Termofluida, subbab ini menempati simpul yang menghubungkan perbandingan pendekatan dalam memahami efisiensi puncak dan praktis dengan pakem Rankine: pompa, boiler, turbin, kondensor; menguasainya membuat pakem-pakem tetangga dalam bab ini terbaca sebagai satu kesatuan.</p>
-
-  <h4>Kesalahan umum</h4>
-  <p>Pada efisiensi puncak dan praktis, kekeliruan khas pembaca adalah tertukar antara efisiensi puncak dan praktis, serta lalai menuliskan satuan atau tanda pada hasil antara. Karena itu subbab ini meletakkan dua pengerjaan berdampingan — yang keliru dan yang benar — dan meminta pembaca menemukan baris pertama yang menyimpang sebelum membaca perbaikannya.</p>
-
-  </details>
-
-  <details>
-  <summary><h3>F. Pertanyaan terbuka terkait efisiensi puncak dan praktis</h3></summary>
-
-  <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan efisiensi puncak dan praktis secara tepat dalam rangkaian perbandingan pendekatan dalam memahami efisiensi puncak dan praktis. Tujuan ini terukur dari langkah tertulis yang lengkap pada soal setara mengenai efisiensi puncak — bukan dari jawaban akhir yang ditebak tanpa alasan.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok pertanyaan terbuka terkait efisiensi puncak dalam perbandingan pendekatan dalam memahami efisiensi puncak dan praktis</li>
-    <li>Pokok praktis pada subbab ini</li>
-    <li>Kerangka: Rankine: pompa, boiler, turbin, kondensor; kerangka kerja terkait: efisiensi termal PLTU batubara umumnya 35-40%</li>
-    <li>Fokus bahasan: butir yang diteruskan dari pokok ini ke subbab berikutnya</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Definisi kerja yang dipakai sejak subbab ini: efisiensi puncak dan praktis dipahami mengikuti pakem kelompok Pembangkit Daya Termal dan Mesin Energi Terbarukan — feedwater heater regeneratif menaikkan efisiensi beberapa persen. Unsur istilah yang menyusunnya (efisiensi puncak; praktis) diurai lebih dulu, sebab kekeliruan pada perbandingan pendekatan dalam memahami efisiensi puncak dan praktis umumnya berawal dari istilah yang tertukar. Setiap lambang diperkenalkan bersama nama besaran dan satuannya, lalu dipertahankan maknanya sampai bab berakhir.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Prosedur pada efisiensi puncak dan praktis bertumpu pada pakem kelompok ini: efisiensi termal PLTU batubara umumnya 35-40%. Setiap pemakaiannya ditulis sebagai urutan langkah yang dapat diperiksa ulang oleh pembaca lain.</p>
-  <ul>
-    <li>Tulis ulang soal efisiensi puncak dan praktis dengan kalimat sendiri: apa datanya, apa yang dicari.</li>
-    <li>Periksa syarat berlakunya pakem pada data tersebut dan tuliskan alasan pemilihan kaidahnya di tepi pengerjaan.</li>
-    <li>Kerjakan substitusi tahap demi tahap tanpa melompat baris, jaga konsistensi satuan dan tanda pada setiap baris.</li>
-    <li>Tutup dengan uji balik: cocokkan hasil terhadap taksiran awal dan terhadap bunyi pertanyaan semula.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Satu contoh penuh membuka subbab ini: dari situasi perbandingan pendekatan dalam memahami efisiensi puncak dan praktis diambil kasus yang memuat efisiensi puncak, lalu efisiensi puncak dan praktis dikerjakan mengikuti pakem PLTA mengubah head dan debit menjadi daya rho g Q H sampai diperoleh hasil yang ditafsirkan maknanya dalam situasi tersebut.</p>
-  <ul>
-    <li>Latihan meniru: selesaikan kasus sejajar dengan mengganti data efisiensi puncak dari contoh, tanpa mengubah urutan langkahnya.</li>
-    <li>Latihan mengubah: susun ulang kasusnya sehingga efisiensi puncak dan praktis harus dimulai dari besaran yang berbeda, dan jelaskan penyesuaian langkahnya.</li>
-    <li>Latihan menilai: bandingkan dua pengerjaan yang sama-sama sampai ke jawaban; tentukan mana yang alasannya sah dan tulis dasar penilaiannya.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Ruang lingkup subbab ini ialah pokok judulnya di dalam perbandingan pendekatan dalam memahami efisiensi puncak dan praktis. Ruang subbab sebelumnya ("Salah tafsir yang lazim mengenai efisiensi puncak dan praktis") dan subbab berikutnya ("Teknik pengukuran yang terkait dengan efisiensi puncak dan praktis") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Salah tafsir yang lazim mengenai efisiensi puncak dan praktis" sebagai bekal masuk; tanpa bekal itu, efisiensi puncak dan praktis kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Teknik pengukuran yang terkait dengan efisiensi puncak dan praktis", yang memakai pokok ini sebagai langkah awal pengerjaannya. Dalam susunan cabang Konversi Energi dan Termofluida, subbab ini menempati simpul yang menghubungkan perbandingan pendekatan dalam memahami efisiensi puncak dan praktis dengan pakem superheat dan reheat menaikkan suhu rata-rata penambahan kalor; menguasainya membuat pakem-pakem tetangga dalam bab ini terbaca sebagai satu kesatuan.</p>
-
-  </details>
-
-  <details>
-  <summary><h3>G. Teknik pengukuran yang terkait dengan efisiensi puncak dan praktis</h3></summary>
-
-  <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan efisiensi puncak dan praktis secara tepat dalam rangkaian perbandingan pendekatan dalam memahami efisiensi puncak dan praktis. Tujuan ini terukur dari langkah tertulis yang lengkap pada soal setara mengenai efisiensi puncak — bukan dari jawaban akhir yang ditebak tanpa alasan.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok teknik pengukuran yang terkait dengan efisiensi puncak dalam perbandingan pendekatan dalam memahami efisiensi puncak dan praktis</li>
-    <li>Pokok praktis pada subbab ini</li>
-    <li>Kerangka: Rankine: pompa, boiler, turbin, kondensor; dimensi hitung terkait: superheat dan reheat menaikkan suhu rata-rata penambahan kalor</li>
-    <li>Fokus bahasan: pengertian dan kedudukan pokok ini dalam babnya</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Subbab ini membuka dengan menegaskan arti efisiensi puncak dan praktis sebagaimana dirumuskan pakem kelompok Pembangkit Daya Termal dan Mesin Energi Terbarukan: efisiensi termal PLTU batubara umumnya 35-40%. Pembaca dikenalkan pada kosakata pokoknya — efisiensi puncak; praktis — beserta notasi penulisannya sebelum masuk ke pengerjaan. Bila satu lambang muncul dalam dua konteks di perbandingan pendekatan dalam memahami efisiensi puncak dan praktis, perbedaannya ditandai secara eksplisit agar tidak terbawa keliru ke subbab berikutnya.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Kaidah hitung yang mengatur efisiensi puncak dan praktis diringkas oleh pakem kelompok berikut: feedwater heater regeneratif menaikkan efisiensi beberapa persen. Subbab ini menurunkan kaidah itu dari definisi, lalu memakainya dalam prosedur baku berikut.</p>
-  <ul>
-    <li>Berangkat dari definisi efisiensi puncak dan praktis pada label sebelumnya, tuliskan hubungan yang menghubungkan besaran diketahui dengan yang ditanyakan.</li>
-    <li>Susun data ke bentuk yang diminta kaidah (samakan satuan, rapikan tanda, kelompokkan suku sejenis bila ada).</li>
-    <li>Jalankan prosedur baris demi baris; di setiap pergantian baris, sebutkan kaidah yang dipakai agar pengerjaan dapat diaudit.</li>
-    <li>Nilai hasil dengan dua cara: taksiran kewajaran dan pengerjaan balik dari jawaban menuju data awal.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Contoh terpandu pada subbab ini menuntaskan satu kasus efisiensi puncak dari awal sampai akhir: rumusan soal, penerapan pakem Rankine: pompa, boiler, turbin, kondensor pada efisiensi puncak dan praktis, sampai penafsiran hasil — setiap baris hitungan diberi keterangan kaidah yang sedang dipakai.</p>
-  <ul>
-    <li>Kerjakan soal dengan pola contoh tetapi data efisiensi puncak yang baru; kunci hanya memuat hasil akhir, jadi langkah harus ditulis lengkap.</li>
-    <li>Buat satu soal setara tentang efisiensi puncak dan praktis dari konteks bab ini, tukarkan dengan pembaca lain, dan nilai pengerjaannya memakai daftar periksa subbab ini.</li>
-    <li>Tutup subbab dengan satu soal campuran yang memadukan subbab ini dengan subbab sebelumnya dalam bab yang sama.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Subbab ini hanya membahas pokok pada judulnya dalam perbandingan pendekatan dalam memahami efisiensi puncak dan praktis. Ruang subbab sebelumnya ("Pertanyaan terbuka terkait efisiensi puncak dan praktis") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Pertanyaan terbuka terkait efisiensi puncak dan praktis" sebagai bekal masuk; tanpa bekal itu, efisiensi puncak dan praktis kehilangan titik berangkatnya. Sebagai subbab penutup bab, pokok ini merangkum bekal perbandingan pendekatan dalam memahami efisiensi puncak dan praktis untuk dipakai pada bab berikutnya, "Sintesis dan pertanyaan terbuka: pembangkit Gas dan Siklus Gabungan: GTCC". Kedudukan subbab ini pada cabang Konversi Energi dan Termofluida ditopang oleh pakem faktor kapasitas menimbang keluaran nyata terhadap terpasang; dari simpul itulah jalur belajar diteruskan ke pokok lain yang memakai hasil efisiensi puncak dan praktis sebagai bahan mentahnya.</p>
-
-  <h4>Kesalahan umum</h4>
-  <p>Notasi pada efisiensi puncak dan praktis rawan disalahbaca ketika lambang yang sama dipakai untuk dua makna berbeda saat konteksnya bergeser di dalam perbandingan pendekatan dalam memahami efisiensi puncak dan praktis. Subbab ini menegaskan kembali arti tiap lambang saat pertama muncul, menekankan pakem feedwater heater regeneratif menaikkan efisiensi beberapa persen, dan menutup dengan daftar kekeliruan tulis yang wajib dihindari pembaca.</p>
-
-  </details>
-
-</details>
-
-<details>
-<summary><h2>Bab 21: Sintesis dan pertanyaan terbuka: pembangkit Gas dan Siklus Gabungan: GTCC</h2></summary>
-
-<p><em>Konteks bab:</em> Bab ini merupakan satu rangkaian bahasan dalam buku "Pembangkit Gas dan Siklus Gabungan: GTCC" (Bidang Teknik Mesin, cabang Konversi Energi dan Termofluida, kelompok Pembangkit Daya Termal dan Mesin Energi Terbarukan). Isi bab bergerak melalui pengertian sintesis dan pertanyaan terbuka buku ini dan kedudukannya dalam bab ini; Mekanisme sintesis dan pertanyaan terbuka buku ini langkah demi langkah; Bukti, data, dan contoh pendukung sintesis dan pertanyaan terbuka buku ini; Penerapan sintesis dan pertanyaan terbuka buku ini pada kasus nyata. Uraian lengkapnya mengikuti Batas Cakupan buku yang tertulis pada awal berkas, dengan sintesis dan pertanyaan terbuka: pembangkit Gas dan Siklus Gabungan: GTCC sebagai benang merah bahasannya.</p>
-
-  <details>
-  <summary><h3>A. Pengertian sintesis dan pertanyaan terbuka buku ini dan kedudukannya dalam bab ini</h3></summary>
-
-  <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan sintesis dan pertanyaan terbuka buku ini secara tepat dalam rangkaian sintesis dan pertanyaan terbuka: pembangkit Gas dan Siklus Gabungan: GTCC. Pembaca dinyatakan tuntas bila sanggup memeriksa kewajaran hasil sintesis dan menunjukkan letak kekeliruan pada pengerjaan yang sengaja dibuat menyimpang.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok pengertian sintesis dalam sintesis dan pertanyaan terbuka: pembangkit Gas dan Siklus Gabungan: GTCC</li>
-    <li>Pokok pertanyaan terbuka buku ini pada subbab ini</li>
-    <li>Pokok kedudukannya dalam bab ini pada subbab ini</li>
-    <li>Kerangka: feedwater heater regeneratif menaikkan efisiensi beberapa persen; kerangka kerja terkait: efisiensi termal PLTU batubara umumnya 35-40%</li>
-    <li>Fokus bahasan: butir yang diteruskan dari pokok ini ke subbab berikutnya</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Subbab ini membuka dengan menegaskan arti sintesis dan pertanyaan terbuka buku ini sebagaimana dirumuskan pakem kelompok Pembangkit Daya Termal dan Mesin Energi Terbarukan: siklus Brayton untuk turbin gas; gabungan dengan Rankine. Unsur istilah yang menyusunnya (sintesis; pertanyaan terbuka buku ini) diurai lebih dulu, sebab kekeliruan pada sintesis dan pertanyaan terbuka: pembangkit Gas dan Siklus Gabungan: GTCC umumnya berawal dari istilah yang tertukar. Setiap lambang diperkenalkan bersama nama besaran dan satuannya, lalu dipertahankan maknanya sampai bab berakhir.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Kaidah hitung yang mengatur sintesis dan pertanyaan terbuka buku ini diringkas oleh pakem kelompok berikut: feedwater heater regeneratif menaikkan efisiensi beberapa persen. Subbab ini menurunkan kaidah itu dari definisi, lalu memakainya dalam prosedur baku berikut.</p>
-  <ul>
-    <li>Berangkat dari definisi sintesis dan pertanyaan terbuka buku ini pada label sebelumnya, tuliskan hubungan yang menghubungkan besaran diketahui dengan yang ditanyakan.</li>
-    <li>Susun data ke bentuk yang diminta kaidah (samakan satuan, rapikan tanda, kelompokkan suku sejenis bila ada).</li>
-    <li>Jalankan prosedur baris demi baris; di setiap pergantian baris, sebutkan kaidah yang dipakai agar pengerjaan dapat diaudit.</li>
-    <li>Nilai hasil dengan dua cara: taksiran kewajaran dan pengerjaan balik dari jawaban menuju data awal.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Contoh terpandu pada subbab ini menuntaskan satu kasus sintesis dari awal sampai akhir: rumusan soal, penerapan pakem superheat dan reheat menaikkan suhu rata-rata penambahan kalor pada sintesis dan pertanyaan terbuka buku ini, sampai penafsiran hasil — setiap baris hitungan diberi keterangan kaidah yang sedang dipakai.</p>
-  <ul>
-    <li>Kerjakan soal dengan pola contoh tetapi data sintesis yang baru; kunci hanya memuat hasil akhir, jadi langkah harus ditulis lengkap.</li>
-    <li>Buat satu soal setara tentang sintesis dan pertanyaan terbuka buku ini dari konteks bab ini, tukarkan dengan pembaca lain, dan nilai pengerjaannya memakai daftar periksa subbab ini.</li>
-    <li>Tutup subbab dengan satu soal campuran yang memadukan subbab ini dengan subbab sebelumnya dalam bab yang sama.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Subbab ini hanya membahas pokok pada judulnya dalam sintesis dan pertanyaan terbuka: pembangkit Gas dan Siklus Gabungan: GTCC. Ruang subbab berikutnya ("Mekanisme sintesis dan pertanyaan terbuka buku ini langkah demi langkah") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Sebagai subbab pembuka, sintesis dan pertanyaan terbuka buku ini meletakkan bekal bagi seluruh rangkaian sintesis dan pertanyaan terbuka: pembangkit Gas dan Siklus Gabungan: GTCC. Ke depan, hasilnya diteruskan ke "Mekanisme sintesis dan pertanyaan terbuka buku ini langkah demi langkah", yang memakai pokok ini sebagai langkah awal pengerjaannya. Kedudukan subbab ini pada cabang Konversi Energi dan Termofluida ditopang oleh pakem PLTA mengubah head dan debit menjadi daya rho g Q H; dari simpul itulah jalur belajar diteruskan ke pokok lain yang memakai hasil sintesis dan pertanyaan terbuka buku ini sebagai bahan mentahnya.</p>
-
-  </details>
-
-  <details>
-  <summary><h3>B. Mekanisme sintesis dan pertanyaan terbuka buku ini langkah demi langkah</h3></summary>
-
-  <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan sintesis dan pertanyaan terbuka buku ini secara tepat dalam rangkaian sintesis dan pertanyaan terbuka: pembangkit Gas dan Siklus Gabungan: GTCC. Pembaca dinyatakan tuntas bila sanggup memeriksa kewajaran hasil sintesis dan menunjukkan letak kekeliruan pada pengerjaan yang sengaja dibuat menyimpang.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok mekanisme sintesis dalam sintesis dan pertanyaan terbuka: pembangkit Gas dan Siklus Gabungan: GTCC</li>
-    <li>Pokok pertanyaan terbuka buku ini langkah demi langkah pada subbab ini</li>
-    <li>Kerangka: Rankine: pompa, boiler, turbin, kondensor; dimensi hitung terkait: siklus Brayton untuk turbin gas; gabungan dengan Rankine</li>
-    <li>Fokus bahasan: kesalahan tafsir yang paling sering muncul pada pokok ini</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Pengertian pokok yang dikunci di subbab ini ialah sintesis dan pertanyaan terbuka buku ini, dibaca persis dalam pakem kelompok Pembangkit Daya Termal dan Mesin Energi Terbarukan: siklus Brayton untuk turbin gas; gabungan dengan Rankine. Istilah penyusunnya — sintesis; pertanyaan terbuka buku ini — didefinisikan satu per satu sebelum dipakai, dan istilah yang mirip tetapi berlainan makna ditegaskan batasnya terhadap pokok tetangga di dalam sintesis dan pertanyaan terbuka: pembangkit Gas dan Siklus Gabungan: GTCC. Notasi serta singkatan ditulis lengkap saat pertama kali muncul (nama besaran, simbol, dan satuannya bila ada), kemudian dipakai secara konsisten sampai akhir bab; lambang yang sama tidak dibiarkan bergeser arti antar subbab.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Rumus tumpuan subbab ini adalah pakem kelompok berikut: faktor kapasitas menimbang keluaran nyata terhadap terpasang. Hubungan itu dipakai hanya setelah syarat pada data terpenuhi, bukan dihafal lepas dari konteks sintesis dan pertanyaan terbuka buku ini.</p>
-  <ul>
-    <li>Catat besaran yang diketahui dan yang ditanyakan pada sintesis dan pertanyaan terbuka buku ini, lengkap dengan satuan dan tandanya.</li>
-    <li>Tentukan kaidah dari pakem di atas yang syaratnya cocok dengan data; bila syaratnya tidak terpenuhi, kembali ke definisi pada label sebelumnya.</li>
-    <li>Ganti nilai ke dalam rumus selangkah demi selangkah — satu baris untuk satu operasi — supaya titik kekeliruan mudah dilacak.</li>
-    <li>Periksa hasil dengan taksiran kasar dan dengan memasukkannya kembali ke hubungan awal; hasil baru diterima bila kedua pemeriksaan itu lolos.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Contoh yang dikerjakan sampai tuntas memakai sebuah soal terstruktur tentang sintesis dan pertanyaan terbuka: pembangkit Gas dan Siklus Gabungan: GTCC yang memuat sintesis: diketahui dan ditanyakan ditulis lebih dulu, pakem PLTA mengubah head dan debit menjadi daya rho g Q H diterapkan pada sintesis dan pertanyaan terbuka buku ini baris demi baris disertai alasan tiap langkah, dan hasil akhirnya ditafsirkan kembali ke bunyi soal — tidak berhenti pada angka.</p>
-  <ul>
-    <li>Soal tiruan: kerjakan kembali contoh dengan data pada sintesis diganti; selesaikan sebelum membuka pembahasan.</li>
-    <li>Soal ubahan: tukar besaran yang ditanyakan pada sintesis dan pertanyaan terbuka buku ini, lalu tunjukkan langkah mana yang berubah karenanya.</li>
-    <li>Soal penalaran: periksa pengerjaan teman yang disediakan di subbab ini, temukan baris pertamanya yang keliru, dan perbaiki dengan alasan tertulis.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Di sini sintesis dan pertanyaan terbuka: pembangkit Gas dan Siklus Gabungan: GTCC dibatasi pada pokok judul subbab ini saja. Ruang subbab sebelumnya ("Pengertian sintesis dan pertanyaan terbuka buku ini dan kedudukannya dalam bab ini") dan subbab berikutnya ("Bukti, data, dan contoh pendukung sintesis dan pertanyaan terbuka buku ini") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Pengertian sintesis dan pertanyaan terbuka buku ini dan kedudukannya dalam bab ini" sebagai bekal masuk; tanpa bekal itu, sintesis dan pertanyaan terbuka buku ini kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Bukti, data, dan contoh pendukung sintesis dan pertanyaan terbuka buku ini", yang memakai pokok ini sebagai langkah awal pengerjaannya. Pada peta cabang Konversi Energi dan Termofluida, pokok ini bertumpu pada pakem feedwater heater regeneratif menaikkan efisiensi beberapa persen dan menjadi prasyarat membaca pakem lain dalam bab yang sama.</p>
-
-  <h4>Kesalahan umum</h4>
-  <p>Kekeliruan yang paling sering muncul pada sintesis dan pertanyaan terbuka buku ini ialah melompat ke hitungan sebelum memeriksa syarat kaidah yang dipakai (faktor kapasitas menimbang keluaran nyata terhadap terpasang); hasilnya tampak rapi padahal tidak berlaku. Subbab ini menandai titik periksa syarat itu secara eksplisit dan menampilkan satu pengerjaan keliru yang lalu diperbaiki baris demi baris.</p>
-
-  </details>
-
-  <details>
-  <summary><h3>C. Bukti, data, dan contoh pendukung sintesis dan pertanyaan terbuka buku ini</h3></summary>
-
-  <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan sintesis dan pertanyaan terbuka buku ini secara tepat dalam rangkaian sintesis dan pertanyaan terbuka: pembangkit Gas dan Siklus Gabungan: GTCC. Keberhasilan subbab ini tampak ketika pembaca mengerjakan ulang pokok sintesis tanpa membuka contoh dan mampu menyebutkan syarat yang membuat pengerjaannya sah.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok bukti dalam sintesis dan pertanyaan terbuka: pembangkit Gas dan Siklus Gabungan: GTCC</li>
-    <li>Pokok data pada subbab ini</li>
-    <li>Pokok dan contoh pendukung sintesis pada subbab ini</li>
-    <li>Kerangka: efisiensi termal PLTU batubara umumnya 35-40%; kerangka kerja terkait: Rankine: pompa, boiler, turbin, kondensor</li>
-    <li>Fokus bahasan: batas penggunaannya di luar konteks bab ini</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Subbab ini membuka dengan menegaskan arti sintesis dan pertanyaan terbuka buku ini sebagaimana dirumuskan pakem kelompok Pembangkit Daya Termal dan Mesin Energi Terbarukan: siklus Brayton untuk turbin gas; gabungan dengan Rankine. Unsur istilah yang menyusunnya (sintesis; pertanyaan terbuka buku ini) diurai lebih dulu, sebab kekeliruan pada sintesis dan pertanyaan terbuka: pembangkit Gas dan Siklus Gabungan: GTCC umumnya berawal dari istilah yang tertukar. Setiap lambang diperkenalkan bersama nama besaran dan satuannya, lalu dipertahankan maknanya sampai bab berakhir.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Kaidah hitung yang mengatur sintesis dan pertanyaan terbuka buku ini diringkas oleh pakem kelompok berikut: PLTA mengubah head dan debit menjadi daya rho g Q H. Subbab ini menurunkan kaidah itu dari definisi, lalu memakainya dalam prosedur baku berikut.</p>
-  <ul>
-    <li>Berangkat dari definisi sintesis dan pertanyaan terbuka buku ini pada label sebelumnya, tuliskan hubungan yang menghubungkan besaran diketahui dengan yang ditanyakan.</li>
-    <li>Susun data ke bentuk yang diminta kaidah (samakan satuan, rapikan tanda, kelompokkan suku sejenis bila ada).</li>
-    <li>Jalankan prosedur baris demi baris; di setiap pergantian baris, sebutkan kaidah yang dipakai agar pengerjaan dapat diaudit.</li>
-    <li>Nilai hasil dengan dua cara: taksiran kewajaran dan pengerjaan balik dari jawaban menuju data awal.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Contoh terpandu pada subbab ini menuntaskan satu kasus sintesis dari awal sampai akhir: rumusan soal, penerapan pakem feedwater heater regeneratif menaikkan efisiensi beberapa persen pada sintesis dan pertanyaan terbuka buku ini, sampai penafsiran hasil — setiap baris hitungan diberi keterangan kaidah yang sedang dipakai.</p>
-  <ul>
-    <li>Kerjakan soal dengan pola contoh tetapi data sintesis yang baru; kunci hanya memuat hasil akhir, jadi langkah harus ditulis lengkap.</li>
-    <li>Buat satu soal setara tentang sintesis dan pertanyaan terbuka buku ini dari konteks bab ini, tukarkan dengan pembaca lain, dan nilai pengerjaannya memakai daftar periksa subbab ini.</li>
-    <li>Tutup subbab dengan satu soal campuran yang memadukan subbab ini dengan subbab sebelumnya dalam bab yang sama.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Di sini sintesis dan pertanyaan terbuka: pembangkit Gas dan Siklus Gabungan: GTCC dibatasi pada pokok judul subbab ini saja. Ruang subbab sebelumnya ("Mekanisme sintesis dan pertanyaan terbuka buku ini langkah demi langkah") dan subbab berikutnya ("Penerapan sintesis dan pertanyaan terbuka buku ini pada kasus nyata") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Mekanisme sintesis dan pertanyaan terbuka buku ini langkah demi langkah" sebagai bekal masuk; tanpa bekal itu, sintesis dan pertanyaan terbuka buku ini kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Penerapan sintesis dan pertanyaan terbuka buku ini pada kasus nyata", yang memakai pokok ini sebagai langkah awal pengerjaannya. Kedudukan subbab ini pada cabang Konversi Energi dan Termofluida ditopang oleh pakem faktor kapasitas menimbang keluaran nyata terhadap terpasang; dari simpul itulah jalur belajar diteruskan ke pokok lain yang memakai hasil sintesis dan pertanyaan terbuka buku ini sebagai bahan mentahnya.</p>
-
-  </details>
-
-  <details>
-  <summary><h3>D. Penerapan sintesis dan pertanyaan terbuka buku ini pada kasus nyata</h3></summary>
-
-  <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan sintesis dan pertanyaan terbuka buku ini secara tepat dalam rangkaian sintesis dan pertanyaan terbuka: pembangkit Gas dan Siklus Gabungan: GTCC. Pembaca dinyatakan tuntas bila sanggup memeriksa kewajaran hasil sintesis dan menunjukkan letak kekeliruan pada pengerjaan yang sengaja dibuat menyimpang.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok penerapan sintesis dalam sintesis dan pertanyaan terbuka: pembangkit Gas dan Siklus Gabungan: GTCC</li>
-    <li>Pokok pertanyaan terbuka buku ini pada kasus nyata pada subbab ini</li>
-    <li>Kerangka: Rankine: pompa, boiler, turbin, kondensor; kerangka kerja terkait: PLTA mengubah head dan debit menjadi daya rho g Q H</li>
-    <li>Fokus bahasan: kesalahan tafsir yang paling sering muncul pada pokok ini</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Subbab ini membuka dengan menegaskan arti sintesis dan pertanyaan terbuka buku ini sebagaimana dirumuskan pakem kelompok Pembangkit Daya Termal dan Mesin Energi Terbarukan: siklus Brayton untuk turbin gas; gabungan dengan Rankine. Unsur istilah yang menyusunnya (sintesis; pertanyaan terbuka buku ini) diurai lebih dulu, sebab kekeliruan pada sintesis dan pertanyaan terbuka: pembangkit Gas dan Siklus Gabungan: GTCC umumnya berawal dari istilah yang tertukar. Setiap lambang diperkenalkan bersama nama besaran dan satuannya, lalu dipertahankan maknanya sampai bab berakhir.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Kaidah hitung yang mengatur sintesis dan pertanyaan terbuka buku ini diringkas oleh pakem kelompok berikut: feedwater heater regeneratif menaikkan efisiensi beberapa persen. Subbab ini menurunkan kaidah itu dari definisi, lalu memakainya dalam prosedur baku berikut.</p>
-  <ul>
-    <li>Berangkat dari definisi sintesis dan pertanyaan terbuka buku ini pada label sebelumnya, tuliskan hubungan yang menghubungkan besaran diketahui dengan yang ditanyakan.</li>
-    <li>Susun data ke bentuk yang diminta kaidah (samakan satuan, rapikan tanda, kelompokkan suku sejenis bila ada).</li>
-    <li>Jalankan prosedur baris demi baris; di setiap pergantian baris, sebutkan kaidah yang dipakai agar pengerjaan dapat diaudit.</li>
-    <li>Nilai hasil dengan dua cara: taksiran kewajaran dan pengerjaan balik dari jawaban menuju data awal.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Contoh terpandu pada subbab ini menuntaskan satu kasus sintesis dari awal sampai akhir: rumusan soal, penerapan pakem efisiensi termal PLTU batubara umumnya 35-40% pada sintesis dan pertanyaan terbuka buku ini, sampai penafsiran hasil — setiap baris hitungan diberi keterangan kaidah yang sedang dipakai.</p>
-  <ul>
-    <li>Kerjakan soal dengan pola contoh tetapi data sintesis yang baru; kunci hanya memuat hasil akhir, jadi langkah harus ditulis lengkap.</li>
-    <li>Buat satu soal setara tentang sintesis dan pertanyaan terbuka buku ini dari konteks bab ini, tukarkan dengan pembaca lain, dan nilai pengerjaannya memakai daftar periksa subbab ini.</li>
-    <li>Tutup subbab dengan satu soal campuran yang memadukan subbab ini dengan subbab sebelumnya dalam bab yang sama.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Di sini sintesis dan pertanyaan terbuka: pembangkit Gas dan Siklus Gabungan: GTCC dibatasi pada pokok judul subbab ini saja. Ruang subbab sebelumnya ("Bukti, data, dan contoh pendukung sintesis dan pertanyaan terbuka buku ini") dan subbab berikutnya ("Salah tafsir yang lazim mengenai sintesis dan pertanyaan terbuka buku ini") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Bukti, data, dan contoh pendukung sintesis dan pertanyaan terbuka buku ini" sebagai bekal masuk; tanpa bekal itu, sintesis dan pertanyaan terbuka buku ini kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Salah tafsir yang lazim mengenai sintesis dan pertanyaan terbuka buku ini", yang memakai pokok ini sebagai langkah awal pengerjaannya. Kedudukan subbab ini pada cabang Konversi Energi dan Termofluida ditopang oleh pakem faktor kapasitas menimbang keluaran nyata terhadap terpasang; dari simpul itulah jalur belajar diteruskan ke pokok lain yang memakai hasil sintesis dan pertanyaan terbuka buku ini sebagai bahan mentahnya.</p>
-
-  <h4>Kesalahan umum</h4>
-  <p>Notasi pada sintesis dan pertanyaan terbuka buku ini rawan disalahbaca ketika lambang yang sama dipakai untuk dua makna berbeda saat konteksnya bergeser di dalam sintesis dan pertanyaan terbuka: pembangkit Gas dan Siklus Gabungan: GTCC. Subbab ini menegaskan kembali arti tiap lambang saat pertama muncul, menekankan pakem feedwater heater regeneratif menaikkan efisiensi beberapa persen, dan menutup dengan daftar kekeliruan tulis yang wajib dihindari pembaca.</p>
-
-  </details>
-
-  <details>
-  <summary><h3>E. Salah tafsir yang lazim mengenai sintesis dan pertanyaan terbuka buku ini</h3></summary>
-
-  <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan sintesis dan pertanyaan terbuka buku ini secara tepat dalam rangkaian sintesis dan pertanyaan terbuka: pembangkit Gas dan Siklus Gabungan: GTCC. Pada akhir subbab, pembaca sanggup membedakan sintesis dari pertanyaan terbuka buku ini dan memilih pendekatan yang tepat untuk masing-masing di dalam sintesis dan pertanyaan terbuka: pembangkit Gas dan Siklus Gabungan: GTCC.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok salah tafsir yang lazim mengenai sintesis dalam sintesis dan pertanyaan terbuka: pembangkit Gas dan Siklus Gabungan: GTCC</li>
-    <li>Pokok pertanyaan terbuka buku ini pada subbab ini</li>
-    <li>Kerangka: siklus Brayton untuk turbin gas; gabungan dengan Rankine; dimensi hitung terkait: faktor kapasitas menimbang keluaran nyata terhadap terpasang</li>
-    <li>Fokus bahasan: bagian pembentuknya beserta hubungan antarunsur</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Subbab ini membuka dengan menegaskan arti sintesis dan pertanyaan terbuka buku ini sebagaimana dirumuskan pakem kelompok Pembangkit Daya Termal dan Mesin Energi Terbarukan: siklus Brayton untuk turbin gas; gabungan dengan Rankine. Istilah penyusunnya — sintesis; pertanyaan terbuka buku ini — didefinisikan satu per satu sebelum dipakai, dan istilah yang mirip tetapi berlainan makna ditegaskan batasnya terhadap pokok tetangga di dalam sintesis dan pertanyaan terbuka: pembangkit Gas dan Siklus Gabungan: GTCC. Notasi serta singkatan ditulis lengkap saat pertama kali muncul (nama besaran, simbol, dan satuannya bila ada), kemudian dipakai secara konsisten sampai akhir bab; lambang yang sama tidak dibiarkan bergeser arti antar subbab.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Kaidah hitung yang mengatur sintesis dan pertanyaan terbuka buku ini diringkas oleh pakem kelompok berikut: PLTA mengubah head dan debit menjadi daya rho g Q H. Subbab ini menurunkan kaidah itu dari definisi, lalu memakainya dalam prosedur baku berikut.</p>
-  <ul>
-    <li>Berangkat dari definisi sintesis dan pertanyaan terbuka buku ini pada label sebelumnya, tuliskan hubungan yang menghubungkan besaran diketahui dengan yang ditanyakan.</li>
-    <li>Susun data ke bentuk yang diminta kaidah (samakan satuan, rapikan tanda, kelompokkan suku sejenis bila ada).</li>
-    <li>Jalankan prosedur baris demi baris; di setiap pergantian baris, sebutkan kaidah yang dipakai agar pengerjaan dapat diaudit.</li>
-    <li>Nilai hasil dengan dua cara: taksiran kewajaran dan pengerjaan balik dari jawaban menuju data awal.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Contoh terpandu pada subbab ini menuntaskan satu kasus sintesis dari awal sampai akhir: rumusan soal, penerapan pakem faktor kapasitas menimbang keluaran nyata terhadap terpasang pada sintesis dan pertanyaan terbuka buku ini, sampai penafsiran hasil — setiap baris hitungan diberi keterangan kaidah yang sedang dipakai.</p>
-  <ul>
-    <li>Kerjakan soal dengan pola contoh tetapi data sintesis yang baru; kunci hanya memuat hasil akhir, jadi langkah harus ditulis lengkap.</li>
-    <li>Buat satu soal setara tentang sintesis dan pertanyaan terbuka buku ini dari konteks bab ini, tukarkan dengan pembaca lain, dan nilai pengerjaannya memakai daftar periksa subbab ini.</li>
-    <li>Tutup subbab dengan satu soal campuran yang memadukan subbab ini dengan subbab sebelumnya dalam bab yang sama.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Ruang lingkup subbab ini ialah pokok judulnya di dalam sintesis dan pertanyaan terbuka: pembangkit Gas dan Siklus Gabungan: GTCC. Ruang subbab sebelumnya ("Penerapan sintesis dan pertanyaan terbuka buku ini pada kasus nyata") dan subbab berikutnya ("Pertanyaan terbuka terkait sintesis dan pertanyaan terbuka buku ini") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Penerapan sintesis dan pertanyaan terbuka buku ini pada kasus nyata" sebagai bekal masuk; tanpa bekal itu, sintesis dan pertanyaan terbuka buku ini kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Pertanyaan terbuka terkait sintesis dan pertanyaan terbuka buku ini", yang memakai pokok ini sebagai langkah awal pengerjaannya. Kedudukan subbab ini pada cabang Konversi Energi dan Termofluida ditopang oleh pakem efisiensi termal PLTU batubara umumnya 35-40%; dari simpul itulah jalur belajar diteruskan ke pokok lain yang memakai hasil sintesis dan pertanyaan terbuka buku ini sebagai bahan mentahnya.</p>
-
-  <h4>Kesalahan umum</h4>
-  <p>Notasi pada sintesis dan pertanyaan terbuka buku ini rawan disalahbaca ketika lambang yang sama dipakai untuk dua makna berbeda saat konteksnya bergeser di dalam sintesis dan pertanyaan terbuka: pembangkit Gas dan Siklus Gabungan: GTCC. Subbab ini menegaskan kembali arti tiap lambang saat pertama muncul, menekankan pakem PLTA mengubah head dan debit menjadi daya rho g Q H, dan menutup dengan daftar kekeliruan tulis yang wajib dihindari pembaca.</p>
-
-  </details>
-
-  <details>
-  <summary><h3>F. Pertanyaan terbuka terkait sintesis dan pertanyaan terbuka buku ini</h3></summary>
-
-  <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan sintesis dan pertanyaan terbuka buku ini secara tepat dalam rangkaian sintesis dan pertanyaan terbuka: pembangkit Gas dan Siklus Gabungan: GTCC. Keberhasilan subbab ini tampak ketika pembaca mengerjakan ulang pokok sintesis tanpa membuka contoh dan mampu menyebutkan syarat yang membuat pengerjaannya sah.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok pertanyaan terbuka terkait sintesis dalam sintesis dan pertanyaan terbuka: pembangkit Gas dan Siklus Gabungan: GTCC</li>
-    <li>Pokok pertanyaan terbuka buku ini pada subbab ini</li>
-    <li>Kerangka: faktor kapasitas menimbang keluaran nyata terhadap terpasang; dimensi hitung terkait: siklus Brayton untuk turbin gas; gabungan dengan Rankine</li>
-    <li>Fokus bahasan: bagian pembentuknya beserta hubungan antarunsur</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Definisi kerja yang dipakai sejak subbab ini: sintesis dan pertanyaan terbuka buku ini dipahami mengikuti pakem kelompok Pembangkit Daya Termal dan Mesin Energi Terbarukan — siklus Brayton untuk turbin gas; gabungan dengan Rankine. Istilah penyusunnya — sintesis; pertanyaan terbuka buku ini — didefinisikan satu per satu sebelum dipakai, dan istilah yang mirip tetapi berlainan makna ditegaskan batasnya terhadap pokok tetangga di dalam sintesis dan pertanyaan terbuka: pembangkit Gas dan Siklus Gabungan: GTCC. Notasi serta singkatan ditulis lengkap saat pertama kali muncul (nama besaran, simbol, dan satuannya bila ada), kemudian dipakai secara konsisten sampai akhir bab; lambang yang sama tidak dibiarkan bergeser arti antar subbab.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Prosedur pada sintesis dan pertanyaan terbuka buku ini bertumpu pada pakem kelompok ini: superheat dan reheat menaikkan suhu rata-rata penambahan kalor. Setiap pemakaiannya ditulis sebagai urutan langkah yang dapat diperiksa ulang oleh pembaca lain.</p>
-  <ul>
-    <li>Tulis ulang soal sintesis dan pertanyaan terbuka buku ini dengan kalimat sendiri: apa datanya, apa yang dicari.</li>
-    <li>Periksa syarat berlakunya pakem pada data tersebut dan tuliskan alasan pemilihan kaidahnya di tepi pengerjaan.</li>
-    <li>Kerjakan substitusi tahap demi tahap tanpa melompat baris, jaga konsistensi satuan dan tanda pada setiap baris.</li>
-    <li>Tutup dengan uji balik: cocokkan hasil terhadap taksiran awal dan terhadap bunyi pertanyaan semula.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Satu contoh penuh membuka subbab ini: dari situasi sintesis dan pertanyaan terbuka: pembangkit Gas dan Siklus Gabungan: GTCC diambil kasus yang memuat sintesis, lalu sintesis dan pertanyaan terbuka buku ini dikerjakan mengikuti pakem feedwater heater regeneratif menaikkan efisiensi beberapa persen sampai diperoleh hasil yang ditafsirkan maknanya dalam situasi tersebut.</p>
-  <ul>
-    <li>Latihan meniru: selesaikan kasus sejajar dengan mengganti data sintesis dari contoh, tanpa mengubah urutan langkahnya.</li>
-    <li>Latihan mengubah: susun ulang kasusnya sehingga sintesis dan pertanyaan terbuka buku ini harus dimulai dari besaran yang berbeda, dan jelaskan penyesuaian langkahnya.</li>
-    <li>Latihan menilai: bandingkan dua pengerjaan yang sama-sama sampai ke jawaban; tentukan mana yang alasannya sah dan tulis dasar penilaiannya.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Subbab ini hanya membahas pokok pada judulnya dalam sintesis dan pertanyaan terbuka: pembangkit Gas dan Siklus Gabungan: GTCC. Ruang subbab sebelumnya ("Salah tafsir yang lazim mengenai sintesis dan pertanyaan terbuka buku ini") dan subbab berikutnya ("Sintesis sementara mengenai sintesis dan pertanyaan terbuka buku ini") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Salah tafsir yang lazim mengenai sintesis dan pertanyaan terbuka buku ini" sebagai bekal masuk; tanpa bekal itu, sintesis dan pertanyaan terbuka buku ini kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Sintesis sementara mengenai sintesis dan pertanyaan terbuka buku ini", yang memakai pokok ini sebagai langkah awal pengerjaannya. Dalam susunan cabang Konversi Energi dan Termofluida, subbab ini menempati simpul yang menghubungkan sintesis dan pertanyaan terbuka: pembangkit Gas dan Siklus Gabungan: GTCC dengan pakem faktor kapasitas menimbang keluaran nyata terhadap terpasang; menguasainya membuat pakem-pakem tetangga dalam bab ini terbaca sebagai satu kesatuan.</p>
-
-  </details>
-
-  <details>
-  <summary><h3>G. Sintesis sementara mengenai sintesis dan pertanyaan terbuka buku ini</h3></summary>
-
-  <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan sintesis dan pertanyaan terbuka buku ini secara tepat dalam rangkaian sintesis dan pertanyaan terbuka: pembangkit Gas dan Siklus Gabungan: GTCC. Pembaca dinyatakan tuntas bila sanggup memeriksa kewajaran hasil sintesis dan menunjukkan letak kekeliruan pada pengerjaan yang sengaja dibuat menyimpang.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok sintesis sementara mengenai sintesis dalam sintesis dan pertanyaan terbuka: pembangkit Gas dan Siklus Gabungan: GTCC</li>
-    <li>Pokok pertanyaan terbuka buku ini pada subbab ini</li>
-    <li>Kerangka: efisiensi termal PLTU batubara umumnya 35-40%; kerangka kerja terkait: superheat dan reheat menaikkan suhu rata-rata penambahan kalor</li>
-    <li>Fokus bahasan: batas penggunaannya di luar konteks bab ini</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Definisi kerja yang dipakai sejak subbab ini: sintesis dan pertanyaan terbuka buku ini dipahami mengikuti pakem kelompok Pembangkit Daya Termal dan Mesin Energi Terbarukan — siklus Brayton untuk turbin gas; gabungan dengan Rankine. Unsur istilah yang menyusunnya (sintesis; pertanyaan terbuka buku ini) diurai lebih dulu, sebab kekeliruan pada sintesis dan pertanyaan terbuka: pembangkit Gas dan Siklus Gabungan: GTCC umumnya berawal dari istilah yang tertukar. Setiap lambang diperkenalkan bersama nama besaran dan satuannya, lalu dipertahankan maknanya sampai bab berakhir.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Prosedur pada sintesis dan pertanyaan terbuka buku ini bertumpu pada pakem kelompok ini: faktor kapasitas menimbang keluaran nyata terhadap terpasang. Setiap pemakaiannya ditulis sebagai urutan langkah yang dapat diperiksa ulang oleh pembaca lain.</p>
-  <ul>
-    <li>Tulis ulang soal sintesis dan pertanyaan terbuka buku ini dengan kalimat sendiri: apa datanya, apa yang dicari.</li>
-    <li>Periksa syarat berlakunya pakem pada data tersebut dan tuliskan alasan pemilihan kaidahnya di tepi pengerjaan.</li>
-    <li>Kerjakan substitusi tahap demi tahap tanpa melompat baris, jaga konsistensi satuan dan tanda pada setiap baris.</li>
-    <li>Tutup dengan uji balik: cocokkan hasil terhadap taksiran awal dan terhadap bunyi pertanyaan semula.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Satu contoh penuh membuka subbab ini: dari situasi sintesis dan pertanyaan terbuka: pembangkit Gas dan Siklus Gabungan: GTCC diambil kasus yang memuat sintesis, lalu sintesis dan pertanyaan terbuka buku ini dikerjakan mengikuti pakem efisiensi termal PLTU batubara umumnya 35-40% sampai diperoleh hasil yang ditafsirkan maknanya dalam situasi tersebut.</p>
-  <ul>
-    <li>Latihan meniru: selesaikan kasus sejajar dengan mengganti data sintesis dari contoh, tanpa mengubah urutan langkahnya.</li>
-    <li>Latihan mengubah: susun ulang kasusnya sehingga sintesis dan pertanyaan terbuka buku ini harus dimulai dari besaran yang berbeda, dan jelaskan penyesuaian langkahnya.</li>
-    <li>Latihan menilai: bandingkan dua pengerjaan yang sama-sama sampai ke jawaban; tentukan mana yang alasannya sah dan tulis dasar penilaiannya.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Subbab ini hanya membahas pokok pada judulnya dalam sintesis dan pertanyaan terbuka: pembangkit Gas dan Siklus Gabungan: GTCC. Ruang subbab sebelumnya ("Pertanyaan terbuka terkait sintesis dan pertanyaan terbuka buku ini") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Pertanyaan terbuka terkait sintesis dan pertanyaan terbuka buku ini" sebagai bekal masuk; tanpa bekal itu, sintesis dan pertanyaan terbuka buku ini kehilangan titik berangkatnya. Sebagai subbab penutup, pokok ini menjadi bekal akhir buku dan jembatan ke buku lain dalam kelompok Pembangkit Daya Termal dan Mesin Energi Terbarukan. Dalam susunan cabang Konversi Energi dan Termofluida, subbab ini menempati simpul yang menghubungkan sintesis dan pertanyaan terbuka: pembangkit Gas dan Siklus Gabungan: GTCC dengan pakem Rankine: pompa, boiler, turbin, kondensor; menguasainya membuat pakem-pakem tetangga dalam bab ini terbaca sebagai satu kesatuan.</p>
-
-  </details>
-
-</details>
+<h2>Daftar Pustaka</h2>
+<ol>
+  <li>Heywood, J. B. (2018). <em>Internal Combustion Engine Fundamentals</em> (2nd ed.). McGraw-Hill Education. ISBN 978-1-260-11610-6.</li>
+  <li>Çengel, Y. A., Boles, M. A., &amp; Kanoğlu, M. (2019). <em>Thermodynamics: An Engineering Approach</em> (9th ed., SI Units). McGraw-Hill Education. ISBN 978-981-315-787-3.</li>
+  <li>Nag, P. K. (2017). <em>Power Plant Engineering</em> (4th ed.). McGraw-Hill Education India. ISBN 978-93-392-0404-4.</li>
+</ol>
