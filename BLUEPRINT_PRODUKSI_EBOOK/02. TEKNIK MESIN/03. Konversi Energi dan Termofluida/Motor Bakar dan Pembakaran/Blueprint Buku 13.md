@@ -101,7 +101,7 @@
   <h4>Poin bahasan</h4><p>Cakupan inti: metrik kinerja (IMEP, BMEP, BSFC, torsi, daya), siklus udara standar Otto, Diesel, Dual, Atkinson, Miller, serta perbandingan terhadap siklus aktual. Di luar cakupan: kinetika pembakaran rinci (Turns 2012), desain injektor, turbocharger lanjut, dan catalytic converter.</p>
   <h4>Definisi &amp; notasi</h4><p>Asumsi udara standar dingin (c_p, c_v, k konstan) vs udara standar hangat (k fungsi T).</p>
   <h4>Rumus &amp; prosedur</h4><p>Gunakan asumsi siklus udara standar untuk memahami tren efisiensi terhadap r, r_c, dan k secara jernih sebelum memasukkan kerugian nyata.</p>
-  <h4>Contoh &amp; latihan</h4><p>Memprediksi efisiensi teoretis mesin bensin 10:1 memakai siklus Otto udara standar masuk cakupan Buku 13; menghitung laju pembentukan NOx melalui mekanisme Zeldovich masuk ke buku kinetika pembakaran lanjutan. Latihan: buku referensi mana yang menjadi acuan utama struktur mesin dan siklus ideal di sini? (jawaban: Heywood 2018 dan Pulkrabek 2003).</p>
+  <h4>Contoh &amp; latihan</h4><p>Memprediksi efisiensi teoretis mesin bensin 10:1 memakai siklus Otto udara standar masuk cakupan Buku 13; menghitung laju pembentukan NOx melalui mekanisme Zeldovich masuk ke buku kinetika pembakaran lanjutan. Latihan: buku referensi mana yang menjadi acuan utama struktur mesin dan siklus ideal di sini? (jawaban: Heywood 2018 dan Pulkrabek 2004).</p>
   <h4>Batas Cakupan</h4><p>Tidak membahas dinamika getaran poros engkol (torsional vibration) atau desain kelistrikan ECU.</p>
   <h4>Keterkaitan</h4><p>Menutup Bab 1 dan mengantar ke Bab 2 (Metrik Kinerja Mesin). Rujukan: Heywood (2018), Bab 1 dan 5.</p>
   <h4>Kesalahan umum</h4><p>Mengharapkan efisiensi aktual di jalan sama persis dengan efisiensi siklus udara standar ideal (60%) tanpa memperhitungkan rugi kalor dan gesekan.</p>
@@ -679,7 +679,7 @@
   <h4>Poin bahasan</h4><p>Komposisi udara kering pendekatan teknik: 21% O₂ dan 79% N₂ (3,76 mol N₂ per 1 mol O₂); persamaan C_aH_b + (a + b/4)(O₂ + 3,76 N₂) → a CO₂ + (b/2) H₂O + 3,76(a + b/4) N₂.</p>
   <h4>Definisi &amp; notasi</h4><p>AFR_st = m_udara / m_bahan_bakar [-]; M_udara ≈ 28,97 kg/kmol; M_C = 12, M_H = 1, M_O = 16, M_N = 14.</p>
   <h4>Rumus &amp; prosedur</h4><p>a_s = a + b/4 − c/2. AFR_st = [ 4,76 · a_s · 28,97 ] / (12a + b + 16c).</p>
-  <h4>Contoh &amp; latihan</h4><p>Untuk isooktana C₈H₁₈ (model bensin): a_s = 8 + 18/4 = 12,5 mol O₂/mol bahan bakar. Massa udara = 4,76 × 12,5 × 28,97 = 1.723,7 g; massa C₈H₁₈ = 96 + 18 = 114 g; sehingga AFR_st = 1.723,7 / 114 = 15,12:1 (bensin komersial dengan aromatik/etanol ≈ 14,7:1). Latihan: hitung AFR_st untuk metana CH₄ (jawaban: 17,16:1).</p>
+  <h4>Contoh &amp; latihan</h4><p>Untuk isooktana C₈H₁₈ (model bensin): a_s = 8 + 18/4 = 12,5 mol O₂/mol bahan bakar. Massa udara = 4,76 × 12,5 × 28,97 = 1.723,7 g; massa C₈H₁₈ = 96 + 18 = 114 g; sehingga AFR_st = 1.723,7 / 114 = 15,12:1 (bensin komersial dengan aromatik/etanol ≈ 14,7:1). Latihan: hitung AFR_st untuk metana CH₄ (jawaban: 17,24:1; bila memakai massa molar gas murni M_O₂=32 dan M_N₂=28 diperoleh 17,16:1).</p>
   <h4>Batas Cakupan</h4><p>Persamaan di atas mengasumsikan pembakaran sempurna tanpa disosiasi maupun pembentukan CO/NOx.</p>
   <h4>Keterkaitan</h4><p>Prasyarat: 2E. Rujukan: Turns (2012), Bab 2; Heywood (2018), §3.4.</p>
   <h4>Kesalahan umum</h4><p>Lupa mengalikan 3,76 mol N₂ sehingga hanya menghitung massa oksigen murni alih-alih udara.</p>
