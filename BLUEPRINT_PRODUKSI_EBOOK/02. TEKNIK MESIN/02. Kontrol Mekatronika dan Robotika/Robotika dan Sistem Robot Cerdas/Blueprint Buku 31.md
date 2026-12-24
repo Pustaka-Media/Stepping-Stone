@@ -923,7 +923,7 @@
   <ul>
     <li>Hitung perintah kecepatan keempat roda dari (v_x, v_y, omega).</li>
     <li>Untuk odometri, kalikan vektor encoder dengan pseudoinvers 3 x 4.</li>
-    <li>Pantau residu konsistensi omega_1 + omega_4 - (omega_2 + omega_3) untuk mendeteksi selip.</li>
+    <li>Pantau residu konsistensi omega_1 + omega_2 - (omega_3 + omega_4) untuk mendeteksi selip.</li>
   </ul>
 
   <h4>Contoh &amp; latihan</h4>
@@ -1031,7 +1031,7 @@
 
   <h4>Poin bahasan</h4>
   <ul>
-    <li>Mengevaluasi nilai residu konsistensi s = omega_1 + omega_4 - omega_2 - omega_3.</li>
+    <li>Mengevaluasi nilai residu konsistensi s = omega_1 + omega_2 - omega_3 - omega_4.</li>
     <li>Menentukan ambang deteksi selip di atas derau kuantisasi encoder.</li>
     <li>Tindakan saat selip terdeteksi (menurunkan bobot kepercayaan odometri pada filter).</li>
     <li>Perbandingan akurasi dengan pengecekan giroskop IMU.</li>
@@ -1042,15 +1042,15 @@
   <p>Kelebihan satu persamaan pada robot empat roda mecanum dapat dimanfaatkan sebagai detektor kesehatan odometri bawaan.</p>
 
   <h4>Rumus &amp; prosedur</h4>
-  <p>Pada gerak tanpa selip: omega_1 + omega_4 - (omega_2 + omega_3) = 0.</p>
+  <p>Pada gerak tanpa selip: omega_1 + omega_2 - (omega_3 + omega_4) = 0.</p>
   <ul>
     <li>Baca keempat nilai omega_i dari encoder pada tiap siklus.</li>
-    <li>Hitung residu s = omega_1 + omega_4 - omega_2 - omega_3.</li>
+    <li>Hitung residu s = omega_1 + omega_2 - omega_3 - omega_4.</li>
     <li>Jika |s| melampaui ambang batas, tandai data odometri kurang andal.</li>
   </ul>
 
   <h4>Contoh &amp; latihan</h4>
-  <p>Latihan: Encoder mencatat omega = [10, 10, 10, 6]^T rad/s saat robot diperintahkan maju lurus. Hitung residu selip s dan diagnosis masalahnya. Kunci jawaban: s = 10 + 6 - 10 - 10 = -4 rad/s (tak nol), menandakan roda 4 kemungkinan selip atau tersangkut.</p>
+  <p>Latihan: Encoder mencatat omega = [10, 10, 10, 6]^T rad/s saat robot diperintahkan maju lurus. Hitung residu selip s dan diagnosis masalahnya. Kunci jawaban: s = 10 + 10 - (10 + 6) = +4 rad/s (tak nol), menandakan roda 4 kemungkinan selip atau tersangkut.</p>
 
   <h4>Batas Cakupan</h4>
   <p>Hanya mendeteksi selip asimetris; selip serentak semua roda tetap membutuhkan IMU.</p>
@@ -1970,7 +1970,7 @@
   <ul>
     <li>Menghitung pusat klaster (x_cg_cw, y_cg_cw) dan (x_cg_ccw, y_cg_ccw).</li>
     <li>Menghitung konstanta sudut alpha dari selisih klaster CW dan CCW.</li>
-    <li>Menghitung rasio E_b = 1 / (1 - alpha) atau bentuk koreksi lebar jejak L_aktual.</li>
+    <li>Menghitung rasio E_b = (pi/2) / (pi/2 - alpha) (untuk alpha dalam radian, atau E_b = 90 / (90 - alpha_deg)) atau bentuk koreksi lebar jejak L_aktual.</li>
     <li>Menghitung rasio diameter E_d = (R + L_aktual/2) / (R - L_aktual/2).</li>
     <li>Memasukkan konstanta koreksi c_L dan c_R ke firmware odometri.</li>
   </ul>
