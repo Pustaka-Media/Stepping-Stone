@@ -721,7 +721,7 @@
   <h4>Rumus &amp; prosedur</h4>
   <p>Sesuaikan suhu kapiler transfer dan energi aktivasi kerucut (cone voltage) dengan jenis model: lembut untuk menjaga konformasi CRM protein asli, sedang untuk melepas aduk pelarut IEM.</p>
   <h4>Contoh &amp; latihan</h4>
-  <p>Peptida bermassa $1{,}2\,\mathrm{kDa}$ umumnya terionisasi melalui IEM, sementara kompleks hemoglobin tetramer ($64\,\mathrm{kDa}$) mengikuti mekanisme CRM. Latihan: prediksi model dominan bagi kafein ($194\,\mathrm{Da}$) dan antibodi monoklonal IgG ($150\,\mathrm{kDa}$).</p>
+  <p>Peptida bermassa $1{,}2\,\mathrm{kDa}$ berada di bawah ambang transisi $5\,\mathrm{kDa}$ ($1{,}2 / 5 = 0{,}24\times$) sehingga terionisasi dominan melalui IEM, sementara kompleks hemoglobin tetramer ($64\,\mathrm{kDa}$, yaitu $64 / 10 = 6{,}4\times$ di atas ambang atas) mengikuti mekanisme CRM. Latihan: prediksi model dominan bagi kafein ($194\,\mathrm{Da}$) dan antibodi monoklonal IgG ($150\,\mathrm{kDa}$).</p>
   <h4>Batas Cakupan</h4>
   <p>Fokus pada dua model klasik ionisasi ESI; tidak mengulas simulasi dinamika molekuler atomistik. Sumber: de Hoffmann & Stroobant (2007), Mass Spectrometry: Principles and Applications, Ed. 3.</p>
   <h4>Keterkaitan</h4>
@@ -810,7 +810,7 @@
   <h4>Rumus &amp; prosedur</h4>
   <p>Sesuaikan suhu vaporizer dengan kestabilan termal analit: cukup tinggi untuk menguapkan pelarut dan analit tanpa memicu pirolisis.</p>
   <h4>Contoh &amp; latihan</h4>
-  <p>Karena ionisasi terjadi di fase gas dari aliran besar, APCI mendukung laju alir cair $0{,}2\text{–}2{,}0\,\mathrm{mL/min}$ secara optimal. Latihan: bandingkan jumlah ion aduk bermuatan ganda khas yang terbentuk pada APCI dibandingkan ESI untuk molekul $M = 350\,\mathrm{Da}$.</p>
+  <p>Pada laju alir cair $1{,}0\,\mathrm{mL/min}$ ($1000\,\mu\mathrm{L/min}$), APCI menangani beban pelarut $100\times$ lebih besar daripada mikro-ESI ($10\,\mu\mathrm{L/min}$), dengan rentang optimal $0{,}2\text{–}2{,}0\,\mathrm{mL/min}$. Latihan: bandingkan jumlah ion aduk bermuatan ganda khas yang terbentuk pada APCI dibandingkan ESI untuk molekul $M = 350\,\mathrm{Da}$.</p>
   <h4>Batas Cakupan</h4>
   <p>Berfokus pada mekanisme sumber APCI tekanan atmosfer; perbandingan rinci terhadap CI vakum menengah merujuk ke Bab 6. Sumber: Gross (2017), Mass Spectrometry: A Textbook, Ed. 3.</p>
   <h4>Keterkaitan</h4>
@@ -831,7 +831,7 @@
   <h4>Rumus &amp; prosedur</h4>
   <p>Gunakan diagram peta polaritas-massa: jika analit memiliki gugus ionik permanen atau massa di atas $2\,\mathrm{kDa}$ pilih ESI; jika berupa steroid, vitamin larut lemak, atau lipid netral pilih APCI.</p>
   <h4>Contoh &amp; latihan</h4>
-  <p>Vitamin D3 ($M = 384{,}6\,\mathrm{Da}$, sangat hidrofobik) dan kolesterol ($386{,}7\,\mathrm{Da}$) umumnya lebih sensitif pada APCI dibandingkan ESI. Latihan: tentukan sumber pilihan antara ESI dan APCI untuk (a) insulin ($5{,}8\,\mathrm{kDa}$) dan (b) bisfenol A netral.</p>
+  <p>Vitamin D3 ($M = 384{,}6\,\mathrm{Da}$, yaitu $384{,}6/1500 = 25{,}6\%$ dari batas atas massa APCI; sangat hidrofobik) menghasilkan ion $[M+H]^+$ di $m/z = 385{,}6$ dan kolesterol ($386{,}7\,\mathrm{Da}$) menghasilkan $[M+H-\mathrm{H_2O}]^+$ di $m/z = 369{,}7$ dengan lebih sensitif pada APCI dibanding ESI. Latihan: tentukan sumber pilihan antara ESI dan APCI untuk (a) insulin ($5{,}8\,\mathrm{kDa}$) dan (b) bisfenol A netral.</p>
   <h4>Batas Cakupan</h4>
   <p>Menyajikan panduan pemilihan sumber berdasarkan literatur standar tanpa membahas konfigurasi duospray paten. Sumber: de Hoffmann & Stroobant (2007), Mass Spectrometry: Principles and Applications, Ed. 3.</p>
   <h4>Keterkaitan</h4>
@@ -962,7 +962,7 @@
   <h4>Rumus &amp; prosedur</h4>
   <p>Pilih MALDI saat menganalisis campuran kompleks sederhana secara cepat, sampel toleran garam sedang, atau polimer; pilih ESI saat memerlukan pemisahan LC daring dan fragmentasi MS/MS sangat efisien.</p>
   <h4>Contoh &amp; latihan</h4>
-  <p>Sebuah sampel campuran berisi 3 protein berbeda menghasilkan 3 puncak utama pada MALDI ($z=1$), sementara pada ESI dapat menghasilkan $30+$ puncak bermuatan ganda yang saling tumpang tindih. Latihan: tentukan posisi $m/z$ puncak $z=1$ dan $z=2$ MALDI untuk sitokrom c bermassa rata-rata $12\,360\,\mathrm{Da}$.</p>
+  <p>Untuk protein tunggal bermassa $10\,000\,\mathrm{Da}$, MALDI menghasilkan satu puncak utama di $m/z = 10\,001$ ($z=1$) dan puncak minor di $m/z = 5001$ ($z=2$); akibatnya campuran 3 protein hanya menghasilkan 3 puncak utama di MALDI dibandingkan $30+$ puncak ($>10$ keadaan muatan per protein) pada ESI. Latihan: tentukan posisi $m/z$ puncak $z=1$ dan $z=2$ MALDI untuk sitokrom c bermassa rata-rata $12\,360\,\mathrm{Da}$.</p>
   <h4>Batas Cakupan</h4>
   <p>Membandingkan karakteristik ionisasi MALDI terhadap ESI secara fungsional; rincian ESI dibahas di Bab 7. Sumber: Dass (2007), Fundamentals of Contemporary Mass Spectrometry.</p>
   <h4>Keterkaitan</h4>
@@ -1705,7 +1705,7 @@
   <h4>Tujuan</h4>
   <p>Mengidentifikasi puncak M+1 dan M+2 diagnostik dari distribusi isotop unsur-unsur umum.</p>
   <h4>Poin bahasan</h4>
-  <p>Karbon-13 ($1{,}07\%$) dan nitrogen-15 ($0{,}364\%$) menyumbang terutama ke puncak $M+1$. Belerang-34 ($4{,}25\%$), klorin-37 ($24{,}24\%$), dan bromin-39/81 ($49{,}31\%$) menciptakan pola $M+2$ yang sangat mencolok.</p>
+  <p>Karbon-13 ($1{,}07\%$) dan nitrogen-15 ($0{,}364\%$) menyumbang terutama ke puncak $M+1$. Belerang-34 ($4{,}25\%$), klorin-37 ($24{,}24\%$), dan bromin-79/81 ($50{,}69\%$ dan $49{,}31\%$) menciptakan pola $M+2$ yang sangat mencolok.</p>
   <h4>Definisi &amp; notasi</h4>
   <p>Puncak $M+2$ relatif khas: $1\,\mathrm{Cl}$ memberi rasio $M:M+2 \approx 3:1$ ($100:32{,}4$); $1\,\mathrm{Br}$ memberi rasio $M:M+2 \approx 1:1$ ($100:97{,}3$).</p>
   <h4>Rumus &amp; prosedur</h4>
@@ -1863,7 +1863,7 @@
   <h4>Rumus &amp; prosedur</h4>
   <p>Mulailah penelusuran urutan dari daerah $m/z$ tinggi (seri $y$) ke bawah; selisih massa antar dua puncak $y$ berturutan menunjukkan massa residu asam amino spesifik.</p>
   <h4>Contoh &amp; latihan</h4>
-  <p>Untuk tripeptida Ala-Gly-Lys ($M = 274{,}16\,\mathrm{u}$, $[M+H]^+ = 275{,}17$): residu ujung-C Lys bermassa $146{,}11\,\mathrm{u}$ menghasilkan $y_1 = 147{,}11\,\mathrm{u}$, sedangkan pasangan komplementernya adalah $b_2 = 275{,}17 + 1{,}01 - 147{,}11 = 129{,}07\,\mathrm{u}$. Latihan: hitung massa residu asam amino jika selisih $y_5 - y_4 = 113{,}084\,\mathrm{u}$.</p>
+  <p>Untuk tripeptida Ala-Gly-Lys ($M = 274{,}16\,\mathrm{u}$, $[M+H]^+ = 275{,}17$): asam amino bebas ujung-C Lys bermassa $146{,}11\,\mathrm{u}$ (residu $128{,}09\,\mathrm{u}$ ditambah $\mathrm{H_2O}$ $18{,}01\,\mathrm{u}$) menghasilkan $y_1 = 147{,}11\,\mathrm{u}$, sedangkan pasangan komplementernya adalah $b_2 = 275{,}17 + 1{,}01 - 147{,}11 = 129{,}07\,\mathrm{u}$. Latihan: hitung massa residu asam amino jika selisih $y_5 - y_4 = 113{,}084\,\mathrm{u}$.</p>
   <h4>Batas Cakupan</h4>
   <p>Berfokus pada aturan pemutusan tulang punggung peptida linear; peptida siklik kompleks tidak diuraikan. Sumber: de Hoffmann & Stroobant (2007), Mass Spectrometry: Principles and Applications, Ed. 3.</p>
   <h4>Keterkaitan</h4>
