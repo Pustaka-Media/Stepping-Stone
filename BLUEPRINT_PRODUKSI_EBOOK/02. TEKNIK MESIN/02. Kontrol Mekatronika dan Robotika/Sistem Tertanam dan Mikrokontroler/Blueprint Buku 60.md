@@ -443,7 +443,7 @@
   <h4>Tujuan</h4><p>Mencegah penulisan melampaui ujung array yang merusak variabel tetangga atau stack frame.</p>
   <h4>Poin bahasan</h4><p>Bahasa C tidak melakukan pemeriksaan batas array otomatis saat waktu jalan. Selalu kirim ukuran kapasitas maksimum bersama pointer ke setiap fungsi pemroses string atau buffer.</p>
   <h4>Definisi &amp; notasi</h4><p>Sesuai <strong>MISRA C:2025 D4.11</strong>, periksa selalu validitas panjang dan indeks sebelum menyalin data ke buffer tujuan (MISRA, 2025).</p>
-  <h4>Rumus &amp; prosedur</h4><p>1. Hindari <code>strcpy()</code> dan <code>sprintf()</code>. 2. Selalu gunakan <code>strncpy()</code> atau <code>snprintf(buf, sizeof(buf), ...)</code>.</p>
+  <h4>Rumus &amp; prosedur</h4><p>1. Hindari <code>strcpy()</code> dan <code>sprintf()</code>. 2. Utamakan <code>snprintf(buf, sizeof(buf), "%s", src)</code> (menjamin terminasi <code>'\0'</code>; hindari <code>strncpy()</code> tanpa terminasi eksplisit).</p>
   <h4>Contoh &amp; latihan</h4><p>Satu bug <em>off-by-one</em> (<code>i &lt;= LEN</code> alih-alih <code>i &lt; LEN</code>) pada buffer stack sering memicu perilaku acak yang baru tampak berminggu-minggu kemudian. Latihan: mengapa <code>snprintf()</code> jauh lebih aman daripada <code>sprintf()</code>?</p>
   <h4>Batas Cakupan</h4><p>Pertahanan utama keamanan firmware.</p>
   <h4>Keterkaitan</h4><p>Menunjang kepatuhan MISRA Bab 14.</p>
@@ -1130,7 +1130,7 @@
   <h4>Tujuan</h4><p>Menulis rutin CRC-16 ringkas yang kebal gangguan burst derau di kabel pabrik.</p>
   <h4>Poin bahasan</h4><p><strong>CRC-16/CCITT</strong> (<code>poly = 0x1021</code>, init <code>0xFFFF</code>) mampu mendeteksi seluruh error bit tunggal, ganda, ganjil, dan <em>burst error</em> hingga 16 bit secara deterministik.</p>
   <h4>Definisi &amp; notasi</h4><p>Versi <em>bitwise loop</em> memakan sangat sedikit Flash (kurang dari 100 byte); versi tabel 256 entri di Flash jauh lebih cepat (MISRA, 2025).</p>
-  <h4>Rumus &amp; prosedur</h4><p>1. Hitung CRC atas <code>[LEN, CMD, DATA...]</code>. 2. Bandingkan dengan <code>[CRC_H, CRC_L]</code> akhir. 3. Tolak bila selisih.</p>
+  <h4>Rumus &amp; prosedur</h4><p>1. Hitung CRC atas <code>[LEN, CMD, DATA...]</code>. 2. Bandingkan dengan <code>[CRC_L, CRC_H]</code> akhir. 3. Tolak bila selisih.</p>
   <h4>Contoh &amp; latihan</h4><p>Pada jalur RS-485 panjang dekat inverter, verifikasi CRC-16 secara efektif memblokir seluruh perintah korup akibat induksi listrik. Latihan: kapan sebaiknya memilih CRC-16 versi tabel dibanding <em>loop bitwise</em>?</p>
   <h4>Batas Cakupan</h4><p>Keamanan data komunikasi eksternal.</p>
   <h4>Keterkaitan</h4><p>Menerapkan Bab 11 dan Bab 14.</p>
@@ -1200,7 +1200,7 @@
   <h4>Tujuan</h4><p>Menghilangkan lonjakan keluaran tajam sesaat ketika operator mengubah <em>setpoint</em> secara mendadak.</p>
   <h4>Poin bahasan</h4><p>Saat <em>setpoint</em> melompat dari <code>100</code> ke <code>200</code>, turunan error <code>(e − e_prev)</code> melonjak raksasa (<em>kick</em>). Menggantinya dengan turunan negatif pengukuran <strong><code>−Kd · (y − y_prev)</code></strong> menghasilkan respons halus identik tanpa lonjakan.</p>
   <h4>Definisi &amp; notasi</h4><p>Turunan pengukuran menjaga sinyal aktuator bebas hentakan mekanis pada perubahan setpoint tangga (Barr &amp; Massa, 2006).</p>
-  <h4>Rumus &amp; prosedur</h4><p>1. Simpan <code>y_prev = y</code>. 2. Hitung <code>d_term = -kd_eff * (y - y_prev)</code>. 3. Tambahkan filter low-pass ringan pada suku D bila berderau.</p>
+  <h4>Rumus &amp; prosedur</h4><p>1. Hitung <code>d_term = -kd_eff * (y - y_prev)</code>. 2. Simpan <code>y_prev = y</code>. 3. Tambahkan filter low-pass ringan pada suku D bila berderau.</p>
   <h4>Contoh &amp; latihan</h4><p>Pola sederhana ini hampir selalu dipakai pada pengendali suhu heater, servo, dan motor industri komersial. Latihan: mengapa filter low-pass ringan sering dipasang khusus pada suku derivatif?</p>
   <h4>Batas Cakupan</h4><p>Penyempurnaan praktis kontrol diskret.</p>
   <h4>Keterkaitan</h4><p>Melengkapi subbab sebelumnya.</p>
