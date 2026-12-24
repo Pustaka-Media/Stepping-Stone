@@ -54,7 +54,7 @@
 <li>Untuk planet berjarak sudut lebar dari bintang terang (a ≫ R_*), gunakan pendekatan cahaya pantul direct imaging.</li>
 </ul>
 <h4>Contoh &amp; latihan</h4>
-<p>Contoh: Untuk Jupiter panas dengan T_eq = 1.500 K pada λ = 4,5 μm, kontras emisi termal mencapai ~1.500–2.500 ppm, jauh di atas kontras cahaya pantul optik (~50–100 ppm). Latihan 1: Hitung kontras pantulan Bumi-Matahari pada kuadratur (α = 90°, Φ ≈ 1/π, A_g = 0,30, R_p/a = 4,26 × 10^-5). Latihan 2: Mengapa awan lebih mudah menutupi fitur pada spektrum transmisi dibandingkan emisi?</p>
+<p>Contoh: Untuk Jupiter panas dengan T_eq = 1.500 K pada λ = 4,5 μm, kontras emisi termal mencapai ~1.500–2.500 ppm, jauh di atas kontras cahaya pantul optik (~50–100 ppm). Latihan 1: Hitung kontras pantulan planet gas dingin mirip Jupiter pada kuadratur (α = 90°, Φ ≈ 1/π, A_g = 0,50, R_p = 7,15 × 10^7 m, a = 5,20 AU). Latihan 2: Mengapa awan lebih mudah menutupi fitur pada spektrum transmisi dibandingkan emisi?</p>
 <h4>Batas Cakupan</h4>
 <p>Fokus pada perbandingan tingkat sistem; fisika detail emisi dibahas di Bab 9 dan cahaya pantul di Bab 17.</p>
 <h4>Keterkaitan</h4>
@@ -99,7 +99,7 @@
 <li>Faktor pengali skala dikalibrasi secara empiris berdasarkan kelas ukuran planet (terestrial, sub-Neptunus, Neptunus, dan raksasa gas)</li>
 </ul>
 <h4>Definisi &amp; notasi</h4>
-<p>TSM = s_faktor × (R_p³ T_eq) / (M_p R_*²) × 10^(-m_J / 5); ESM = 4,29 × 10^6 × (B_7,5(T_day) / B_7,5(T_*)) × (R_p / R_*)² × 10^(-m_K / 10).</p>
+<p>TSM = s_faktor × (R_p³ T_eq) / (M_p R_*²) × 10^(-m_J / 5); ESM = 4,29 × 10^6 × (B_7,5(T_day) / B_7,5(T_*)) × (R_p / R_*)² × 10^(-m_K / 5).</p>
 <h4>Rumus &amp; prosedur</h4>
 <ul>
 <li>Tentukan kelas radius planet untuk memilih faktor skala s_faktor (misalnya 0,190 untuk R_p &lt; 1,5 R_Earth; 1,26 untuk 1,5–2,75 R_Earth; 1,15 untuk &gt; 4 R_Earth).</li>
@@ -107,7 +107,7 @@
 <li>Urutkan kandidat berdasarkan TSM tertinggi untuk prioritas transit atau ESM tertinggi untuk gerhana sekunder.</li>
 </ul>
 <h4>Contoh &amp; latihan</h4>
-<p>Contoh: Target sub-Neptunus dengan R_p = 2,6 R_Earth, M_p = 8,6 M_Earth, T_eq = 280 K, R_* = 0,44 R_Sun, m_J = 9,8 (s_faktor = 1,26) memberi TSM = 1,26 × (17,58 × 280) / (8,6 × 0,1936) × 10^-1,96 ≈ 40,8. Latihan 1: Hitung perubahan TSM jika planet serupa mengorbit bintang dengan m_J = 11,8 (dua magnitudo lebih redup). Latihan 2: Mengapa planet kecil bertemperatur dingin memerlukan bintang katai M dekat agar memiliki TSM kompetitif?</p>
+<p>Contoh: Target sub-Neptunus dengan R_p = 2,6 R_Earth, M_p = 8,6 M_Earth, T_eq = 280 K, R_* = 0,44 R_Sun, m_J = 9,8 (s_faktor = 1,26) memberi TSM = 1,26 × (17,58 × 280) / (8,6 × 0,1936) × 10^-1,96 ≈ 40,8. Contoh ESM: Untuk planet terestrial panas dengan R_p/R_* = 0,04, B_7,5(T_day)/B_7,5(T_*) = 0,05, dan bintang terang m_K = 9,0, maka ESM = 4,29×10^6 × 0,05 × (0,04)² × 10^(-1,8) ≈ 5,44. Latihan 1: Hitung perubahan TSM jika planet serupa mengorbit bintang dengan m_J = 11,8 (dua magnitudo lebih redup). Latihan 2: Mengapa faktor magnitudo pada TSM dan ESM sama-sama berpangkat −m/5 dan bukan −m/10?</p>
 <h4>Batas Cakupan</h4>
 <p>Metrik ini merupakan aproksimasi urutan pertama untuk penapisan target, bukan pengganti simulasi radiative transfer penuh atau alat PandExo.</p>
 <h4>Keterkaitan</h4>
@@ -413,7 +413,7 @@
 <li>Perkirakan waktu hidup atmosfer t_esc = M_atm / Ṁ dan bandingkan dengan usia sistem bintang.</li>
 </ul>
 <h4>Contoh &amp; latihan</h4>
-<p>Contoh: Untuk Jupiter panas tipe HD 209458b (M_p = 0,69 M_J, R_p = 1,35 R_J, F_XUV ≈ 5 W/m², ε = 0,15), laju kehilangan massa energi-terbatas Ṁ ≈ 0,15 × π × 5 × (9,65×10^7)³ / (6,674×10^-11 × 1,31×10^27) ≈ 2,4 × 10^7 kg/s (~7,6 × 10^14 g/tahun). Latihan 1: Hitung waktu yang dibutuhkan untuk menghilangkan selubung H2 bermassa 1% M_Earth pada laju 10^7 kg/s. Latihan 2: Mengapa garis He I 1083 nm lebih mudah diamati dari Bumi daripada garis Lyman-α?</p>
+<p>Contoh: Untuk Jupiter panas tipe HD 209458b (M_p = 0,69 M_J, R_p = 1,35 R_J, F_XUV ≈ 5 W/m², ε = 0,15), laju kehilangan massa energi-terbatas Ṁ ≈ 0,15 × π × 5 × (9,65×10^7)³ / (6,674×10^-11 × 1,31×10^27) ≈ 2,4 × 10^7 kg/s (~7,6 × 10^14 kg/tahun atau ~7,6 × 10^17 g/tahun). Latihan 1: Hitung waktu yang dibutuhkan untuk menghilangkan selubung H2 bermassa 1% M_Earth pada laju 10^7 kg/s. Latihan 2: Mengapa garis He I 1083 nm lebih mudah diamati dari Bumi daripada garis Lyman-α?</p>
 <h4>Batas Cakupan</h4>
 <p>Tidak membahas evolusi sejarah XUV bintang selama miliar tahun (cakupan Astrofisika Bintang) maupun pemisahan lembah radius (Buku 20).</p>
 <h4>Keterkaitan</h4>
@@ -946,12 +946,12 @@
 <li>Gunakan kelimpahan SO2 terukur untuk memperketat estimasi metalisitas atmosfer (SO2 sangat peka terhadap Z ≈ 7–10× solar).</li>
 </ul>
 <h4>Contoh &amp; latihan</h4>
-<p>Contoh: Pada WASP-39b, JWST MIRI/LRS mendeteksi dua pita lebar SO2 di 7,7 μm dan 8,5 μm yang sesuai dengan metalisitas atmosfer sekitar 7,1–8,0 kali solar (Powell et al., 2024). Latihan 1: Mengapa fitur SO2 4,05 μm lebih lemah di atmosfer bersuhu sangat panas (&gt; 1.800 K) dibanding ~1.100 K? Latihan 2: Mengapa kelimpahan SO2 meningkat tajam seiring naiknya metalisitas atmosfer?</p>
+<p>Contoh: Pada T = 1.100 K dan P = 0,1 mbar, jaringan fotokimia H2O + hν → H + OH yang diikuti oksidasi bertahap H2S + OH → … → SO2 menaikkan fraksi mol SO2 dari &lt; 10^-9 (keseimbangan termokimia murni) menjadi ~1–10 ppm, cukup untuk menghasilkan lonjakan serapan khas ~100–250 ppm pada pita 4,05 μm (sedangkan analisis lengkap data MIRI/LRS 7,7 dan 8,5 μm pada WASP-39b dibahas khusus di Bab 15B). Latihan 1: Mengapa fitur SO2 4,05 μm lebih lemah di atmosfer bersuhu sangat panas (&gt; 1.800 K) dibanding ~1.100 K? Latihan 2: Mengapa kelimpahan SO2 meningkat tajam seiring naiknya metalisitas atmosfer?</p>
 <h4>Batas Cakupan</h4>
 <p>Fokus pada spektroskopi fotokimia SO2; fotokimia kabut hidrokarbon kompleks dibahas pada Bab 8.</p>
 <h4>Keterkaitan</h4>
 <p>Meneruskan 7C dan terhubung langsung ke studi kasus menyeluruh WASP-39b pada Bab 15.</p>
-<p><strong>Sumber:</strong> Powell et al. (2024), Sulfur dioxide in the mid-infrared transmission spectrum of WASP-39b, Nature 626:979–983 (doi:10.1038/s41586-024-07040-9).</p>
+<p><strong>Sumber:</strong> Tsai et al. (2023), Photochemically produced SO2 in the atmosphere of WASP-39b, Nature 617:483–487.</p>
 </details>
 <details>
 <summary><h3>E. Hidrogen Sianida (HCN) dan Spesies Nitril sebagai Pelacak Rasio C/O Tinggi</h3></summary>
