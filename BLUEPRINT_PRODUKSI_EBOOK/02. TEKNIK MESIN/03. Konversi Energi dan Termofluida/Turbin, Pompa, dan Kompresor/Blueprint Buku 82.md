@@ -39,7 +39,7 @@
   <p><strong>Brief:</strong></p>
   <h4>Tujuan</h4><p>Menerjemahkan kondisi operasi minimum, normal, dan maksimum menjadi rentang desain peralatan.</p>
   <h4>Poin bahasan</h4><p>Penggunaan margin operasi yang sehat agar peralatan tidak terlalu besar (oversizing) sehingga jatuh jauh di kiri BEP.</p>
-  <h4>Definisi &amp; notasi</h4><p>Q_norm, Q_min, Q_max; PR = P_2 / P_1 (absolut); rujukan Gülich (2020).</p>
+  <h4>Definisi &amp; notasi</h4><p>Q_norm, Q_min, Q_max; PR = P_2 / P_1 (absolut); rujukan Karassik et al. (2008).</p>
   <h4>Rumus &amp; prosedur</h4><p>Langkah 1) kumpulkan data beban harian dan musiman, 2) tetapkan titik normal sebagai prioritas efisiensi tertinggi, 3) verifikasi rentang aman Q_min hingga Q_max.</p>
   <h4>Contoh &amp; latihan</h4><p>Contoh: pompa dengan aliran normal 0,10 m^3/s dan puncak 0,12 m^3/s seharusnya memiliki BEP di dekat 0,10–0,11 m^3/s, bukan 0,16 m^3/s yang memboroskan daya listrik. Latihan: jelaskan risiko getaran dan resirkulasi bila pompa beroperasi kontinu jauh di bawah Q_min.</p>
   <h4>Batas Cakupan</h4><p>Tidak membahas perhitungan kehilangan gesekan jaringan pipa kompleks (lihat rumpun Mekanika Fluida).</p>
@@ -54,7 +54,7 @@
   <h4>Poin bahasan</h4><p>Definisi retrofit (penggantian bagian seperti impeller, seal, atau penambahan VFD), revamping (perubahan konfigurasi/kapasitas proses), dan replacement (ganti casing dan penggerak).</p>
   <h4>Definisi &amp; notasi</h4><p>ΔLCC = LCC_lama − LCC_baru; rujukan Karassik et al. (2008).</p>
   <h4>Rumus &amp; prosedur</h4><p>Langkah 1) inspeksi kesehatan mekanis casing dan fondasi yang ada, 2) nilai apakah kapasitas proses baru masih masuk amplop hidrolik casing, 3) bandingkan biaya dan waktu henti tiap opsi.</p>
-  <h4>Contoh &amp; latihan</h4><p>Contoh: jika casing pompa masih utuh tetapi kebutuhan head turun 19%, pemotongan diameter impeller (trimming) ke 90% jauh lebih ekonomis daripada mengganti seluruh pompa dan pondasi. Latihan: sebutkan kondisi teknis yang memaksa opsi penggantian penuh (replacement).</p>
+  <h4>Contoh &amp; latihan</h4><p>Contoh: jika casing pompa berumur 8 tahun masih utuh tetapi efisiensi turun akibat segel bocor dan kebutuhan aliran berubah musiman, retrofit mechanical seal cartridge serta penambahan VFD jauh lebih ekonomis daripada mengganti seluruh pompa dan pondasi. Latihan: sebutkan kondisi teknis yang memaksa opsi penggantian penuh (replacement).</p>
   <h4>Batas Cakupan</h4><p>Tidak membahas prosedur hukum lelang maupun kontrak konstruksi EPC.</p>
   <h4>Keterkaitan</h4><p>Mengantar pembaca menuju analisis ekonomi LCC (Bab 4–5).</p>
   <h4>Kesalahan umum</h4><p>Mengganti seluruh unit pompa baru padahal masalah efisiensi hanya disebabkan impeller aus atau katup throttle berlebih.</p>
@@ -78,7 +78,7 @@
   <p><strong>Brief:</strong></p>
   <h4>Tujuan</h4><p>Menegaskan batas kompetensi disiplin mekanikal versus kelistrikan dan kontrol proses.</p>
   <h4>Poin bahasan</h4><p>Identifikasi kebutuhan koordinasi lintas bidang saat memilih penggerak kecepatan variabel (VFD), motor tegangan menengah, atau sistem proteksi anti-surge.</p>
-  <h4>Definisi &amp; notasi</h4><p>Koordinasi disiplin: Mekanikal vs Kelistrikan (Bidang 04); rujukan Gülich (2020).</p>
+  <h4>Definisi &amp; notasi</h4><p>Koordinasi disiplin: Mekanikal vs Kelistrikan (Bidang 04); rujukan Karassik et al. (2008).</p>
   <h4>Rumus &amp; prosedur</h4><p>Langkah 1) petakan lingkup mekanikal dan hidrolik mesin, 2) tandai antarmuka kelistrikan (sizing kabel, VFD, harmonik) untuk diteruskan ke insinyur listrik, 3) verifikasi syarat K3 area berbahaya.</p>
   <h4>Contoh &amp; latihan</h4><p>Contoh: retrofit pompa berdaya 110 kW menjadi penggerak VFD memerlukan tinjauan sistem isolasi lilitan motor dan harmonik jaringan oleh insinyur kelistrikan. Latihan: sebutkan dua batas teknis yang berada di luar kewenangan insinyur hidrolik pompa.</p>
   <h4>Batas Cakupan</h4><p>Tidak membahas perancangan panel listrik, inverter, maupun proteksi arus lebih (milik Bidang 04 KELISTRIKAN).</p>
@@ -96,7 +96,7 @@
   <p><strong>Brief:</strong></p>
   <h4>Tujuan</h4><p>Menghubungkan putaran poros, kapasitas aliran, dan head per tingkat ke geometri optimal impeler.</p>
   <h4>Poin bahasan</h4><p>Rumus N_s metrik (rpm, m^3/s, m), transisi bentuk radial, aliran campur (mixed-flow), hingga aksial seiring kenaikan N_s.</p>
-  <h4>Definisi &amp; notasi</h4><p>N_s = N · √Q / H^(3/4); rujukan Karassik et al. (2008).</p>
+  <h4>Definisi &amp; notasi</h4><p>N_s = N · √Q / H^(3/4) (dengan H lebih besar dari 0 dan Q tidak negatif); rujukan Karassik et al. (2008).</p>
   <h4>Rumus &amp; prosedur</h4><p>Langkah 1) pastikan Q adalah aliran per mata hisap dan H adalah head per tingkat, 2) masukkan putaran N (rpm), 3) cocokkan nilai N_s ke peta tipe impeler optimal.</p>
   <h4>Contoh &amp; latihan</h4><p>Contoh: pompa air umpan boiler (3.000 rpm, Q = 0,15 m^3/s, total H = 1.800 m) memberi N_s = 4,2 bila dianggap satu tingkat (tidak realistis!), tetapi dengan 10 tingkat (H = 180 m/tingkat) menjadi N_s = 23,6 (radial multi-tingkat yang ideal). Latihan: hitung N_s pompa air pendingin (980 rpm, Q = 2,5 m^3/s, H = 18 m) (kunci: 177,3 — tipe aliran campur/aksial).</p>
   <h4>Batas Cakupan</h4><p>Tidak menurunkan dimensi impeler rinci atau sudut sudu bilah.</p>
@@ -137,7 +137,7 @@
   <h4>Poin bahasan</h4><p>Peta aplikasi turbin Pelton (head sangat tinggi), Francis (head menengah), Kaplan (head rendah, debit besar), serta turbin uap aksi vs reaksi.</p>
   <h4>Definisi &amp; notasi</h4><p>P = η · ρ · g · Q · H (hidrolik); rujukan Dixon &amp; Hall (2013).</p>
   <h4>Rumus &amp; prosedur</h4><p>Langkah 1) evaluasi energi spesifik tersedia per kilogram fluida, 2) nilai laju aliran dan variasi beban, 3) pilih tipe turbin dengan kurva efisiensi paling datar pada rentang operasi.</p>
-  <h4>Contoh &amp; latihan</h4><p>Contoh: pembangkit mikrohidro ber-head tinggi dengan debit musiman berubah drastis lebih sesuai memakai turbin Pelton daripada Francis agar efisiensi beban parsial tetap tinggi. Latihan: sebutkan keunggulan turbin Kaplan saat debit air sungai berubah lebar sepanjang tahun.</p>
+  <h4>Contoh &amp; latihan</h4><p>Contoh: pada Q = 0,8 m^3/s, H = 120 m, η = 0,88, dan ρ = 1.000 kg/m^3, daya turbin hidrolik P = 0,88 × 1.000 × 9,81 × 0,8 × 120 / 1.000 = 828,7 kW; untuk head tinggi dan debit musiman berubah drastis, turbin Pelton unggul dalam efisiensi beban parsial. Latihan: hitung daya turbin jika Q = 0,5 m^3/s, H = 90 m, dan η = 0,85 (kunci: 375,2 kW).</p>
   <h4>Batas Cakupan</h4><p>Tidak membahas desain struktur sipil bendungan atau penstock baja.</p>
   <h4>Keterkaitan</h4><p>Melengkapi peta seleksi pompa dan kompresor (2A–2C).</p>
   <h4>Kesalahan umum</h4><p>Memilih turbin efisiensi puncak tertinggi tanpa memperhatikan penurunan tajam efisiensi pada beban parsial.</p>
@@ -238,7 +238,7 @@
   <h4>Poin bahasan</h4><p>Rumus cepat penyaring awal proyek retrofit sebelum masuk ke analisis arus kas terdiskonto.</p>
   <h4>Definisi &amp; notasi</h4><p>SPP = ΔCAPEX / Penghematan_tahunan; rujukan Karassik et al. (2008).</p>
   <h4>Rumus &amp; prosedur</h4><p>Langkah 1) hitung tambahan modal awal (ΔCAPEX), 2) hitung penghematan energi dan perawatan per tahun, 3) bagi ΔCAPEX dengan penghematan tahunan.</p>
-  <h4>Contoh &amp; latihan</h4><p>Contoh: pada perbandingan Pompa B terhadap Pompa A (Bab 3E), ΔCAPEX = $13.000 dan penghematan tahunan total = $7.976 + $500 = $8.476/tahun, menghasilkan SPP = 1,53 tahun (sekitar 18 bulan). Latihan: berapa tahun SPP bila proyek hanya dijalankan 3.000 jam/tahun dengan ΔCAPEX tetap?</p>
+  <h4>Contoh &amp; latihan</h4><p>Contoh: pada perbandingan Pompa B terhadap Pompa A (Bab 3E), ΔCAPEX = $13.000 dan penghematan tahunan total = $7.976 + $500 = $8.476/tahun, menghasilkan SPP = 1,53 tahun (sekitar 18 bulan). Latihan: berapa tahun SPP bila proyek hanya dijalankan 3.000 jam/tahun dengan ΔCAPEX tetap (kunci: 2,90 tahun, karena hemat energi menjadi $3.988 + hemat rawat $500 = $4.488/tahun)?</p>
   <h4>Batas Cakupan</h4><p>SPP tidak memperhitungkan arus kas setelah masa balik modal maupun nilai waktu uang.</p>
   <h4>Keterkaitan</h4><p>Melanjutkan data Pompa A vs B dari Bab 3E ke metrik finansial standar.</p>
   <h4>Kesalahan umum</h4><p>Menolak proyek berumur 15 tahun yang memiliki payback 3 tahun padahal setelah itu menghasilkan penghematan 12 tahun bersih.</p>
@@ -251,7 +251,7 @@
   <h4>Poin bahasan</h4><p>Penggunaan faktor nilai sekarang anuitas PVAF pada tingkat diskonto i = 8% dan umur n = 10 tahun.</p>
   <h4>Definisi &amp; notasi</h4><p>PVAF = [1 − (1 + i)^(-n)] / i; NPV = −ΔCAPEX + A · PVAF; rujukan Gülich (2020).</p>
   <h4>Rumus &amp; prosedur</h4><p>Langkah 1) tentukan tingkat diskonto (biaya modal perusahaan), 2) hitung PVAF untuk umur proyek, 3) kurangi ΔCAPEX dari nilai sekarang total penghematan.</p>
-  <h4>Contoh &amp; latihan</h4><p>Contoh: pada i = 8% dan n = 10 tahun (PVAF = 6,710), penghematan $8.476/tahun memberi NPV = −$13.000 + $8.476 × 6,710 = +$43.872 (sangat layak!). Latihan: sebutkan arti keputusan apabila nilai NPV suatu opsi retrofit bernilai negatif.</p>
+  <h4>Contoh &amp; latihan</h4><p>Contoh: pada i = 8% dan n = 10 tahun (PVAF = 6,710), penghematan $8.476/tahun memberi NPV = −$13.000 + ($8.475,61 × 6,7101) = +$43.872 (sangat layak!). Latihan: sebutkan arti keputusan apabila nilai NPV suatu opsi retrofit bernilai negatif.</p>
   <h4>Batas Cakupan</h4><p>Tidak membahas penyusunan laporan arus kas pajak korporat penuh.</p>
   <h4>Keterkaitan</h4><p>Menyempurnakan analisis SPP (4A) dengan prinsip nilai waktu uang.</p>
   <h4>Kesalahan umum</h4><p>Menjumlahkan arus kas penghematan selama 20 tahun tanpa mendiskontokan nilai uang masa depan.</p>
@@ -358,9 +358,9 @@
   <p><strong>Brief:</strong></p>
   <h4>Tujuan</h4><p>Membandingkan secara langsung konsumsi daya tahunan pompa tercekik katup vs pompa hasil trimming.</p>
   <h4>Poin bahasan</h4><p>Contoh sistem dengan beban head tetap berlebih 19%: membandingkan rugi gesek katup kontrol terhadap penghematan daya 27,1% dari trimming 90%.</p>
-  <h4>Definisi &amp; notasi</h4><p>ΔP_hemat = P_awal × (1 − 0,90^3); rujukan Karassik et al. (2008).</p>
+  <h4>Definisi &amp; notasi</h4><p>ΔP_hemat = P_awal × (1 − 0,88^3); rujukan Karassik et al. (2008).</p>
   <h4>Rumus &amp; prosedur</h4><p>Langkah 1) ukur beda tekanan melintasi katup kontrol (ΔP_valve), 2) pastikan kebutuhan margin kendali minimum katup, 3) hitung penghematan kW bila kelebihan head dibuang lewat trimming.</p>
-  <h4>Contoh &amp; latihan</h4><p>Contoh: pada pompa 100 kW yang membuang 19% head di katup kontrol, trimming impeller ke 90% berpotensi menurunkan daya menjadi sekitar 72,9 kW (hemat 27,1 kW atau 162.600 kWh/tahun pada 6.000 jam). Latihan: sebutkan satu alasan mengapa pabrik dengan aliran sangat fluktuatif lebih memilih VFD daripada trimming permanen.</p>
+  <h4>Contoh &amp; latihan</h4><p>Contoh: pada pompa 100 kW yang membuang kelebihan head sekitar 22,6% di katup kontrol, trimming impeller ke 88% menghasilkan rasio head 0,88^2 = 0,774 dan menurunkan daya menjadi sekitar 68,1 kW (hemat 31,9 kW atau 191.100 kWh/tahun pada 6.000 jam). Latihan: sebutkan satu alasan mengapa pabrik dengan aliran sangat fluktuatif lebih memilih VFD daripada trimming permanen.</p>
   <h4>Batas Cakupan</h4><p>Tidak membahas dinamika stabilitas kendali PID katup kontrol.</p>
   <h4>Keterkaitan</h4><p>Menutup bab retrofit impeller dan mengantar ke re-rating &amp; anti-surge (Bab 6).</p>
   <h4>Kesalahan umum</h4><p>Melakukan trimming permanen pada pompa yang sesekali masih harus memenuhi puncak head darurat.</p>
@@ -378,7 +378,7 @@
   <h4>Poin bahasan</h4><p>Dampak penurunan berat molekul gas (MW) terhadap kepala politropik dan rasio tekanan aktual kompresor.</p>
   <h4>Definisi &amp; notasi</h4><p>H_p = (Z·R·T_1 / MW) · (n_p / (n_p−1)) · [(P_2/P_1)^((n_p−1)/n_p) − 1]; rujukan Dixon &amp; Hall (2013).</p>
   <h4>Rumus &amp; prosedur</h4><p>Langkah 1) bandingkan komposisi gas desain awal dan gas aktual (MW, k, Z), 2) hitung ulang rasio tekanan yang dapat dicapai pada head politropik sama, 3) putuskan apakah cukup menaikkan putaran atau harus mengganti impeller.</p>
-  <h4>Contoh &amp; latihan</h4><p>Contoh: penurunan berat molekul gas dari 22 menjadi 18 kg/kmol menyebabkan rasio tekanan turun sehingga kompresor gagal mencapai tekanan saluran keluar tanpa kenaikan putaran. Latihan: jelaskan mengapa gas yang lebih ringan membutuhkan head politropik lebih tinggi untuk rasio tekanan yang sama.</p>
+  <h4>Contoh &amp; latihan</h4><p>Contoh: pada T_1, Z, n_p = 1,4 dan H_p konstan (rasio tekanan awal PR = 1,50 pada MW = 22 kg/kmol), penurunan berat molekul gas menjadi 18 kg/kmol menurunkan rasio tekanan tercapai menjadi PR_baru = [1 + (1,50^0,2857 − 1)×(18/22)]^3,5 = 1,40 sehingga kompresor gagal mencapai tekanan keluar tanpa kenaikan putaran. Latihan: jelaskan mengapa gas yang lebih ringan membutuhkan head politropik lebih tinggi untuk rasio tekanan yang sama.</p>
   <h4>Batas Cakupan</h4><p>Tidak membahas pemodelan termodinamika fluida nyata multi-komponen (pengembangan perangkat lunak simulasi proses).</p>
   <h4>Keterkaitan</h4><p>Menindaklanjuti evaluasi kapasitas dasar dari Bab 1 dan Bab 5.</p>
   <h4>Kesalahan umum</h4><p>Mengubah set-point tekanan kompresor tanpa memeriksa ulang pengaruh berat molekul dan temperatur hisap aktual.</p>
@@ -391,7 +391,7 @@
   <h4>Poin bahasan</h4><p>Hubungan kecepatan suara dalam gas terhadap titik choke serta pergeseran garis surge pada variasi putaran.</p>
   <h4>Definisi &amp; notasi</h4><p>Surge margin = (Q_op − Q_surge) / Q_op × 100%; rujukan Dixon &amp; Hall (2013).</p>
   <h4>Rumus &amp; prosedur</h4><p>Langkah 1) plot titik operasi minimum aliran pada peta kinerja kompresor baru, 2) hitung margin surge minimum pada putaran operasi terendah, 3) verifikasi batas aliran maksimum agar tidak masuk zona choke.</p>
-  <h4>Contoh &amp; latihan</h4><p>Contoh: operasi beban rendah yang menghasilkan aliran 11.200 m^3/h dengan garis surge pada 10.500 m^3/h hanya menyisakan margin 6,25%, di bawah praktik aman umum 10%. Latihan: hitung margin surge jika titik operasi dinaikkan menjadi 12.000 m^3/h.</p>
+  <h4>Contoh &amp; latihan</h4><p>Contoh: operasi beban rendah yang menghasilkan aliran 11.200 m^3/h dengan garis surge pada 10.500 m^3/h hanya menyisakan margin 6,25%, di bawah praktik aman umum 10%. Latihan: hitung margin surge jika titik operasi dinaikkan menjadi 12.000 m^3/h (kunci: 12,5%).</p>
   <h4>Batas Cakupan</h4><p>Tidak merinci desain bilah diffuser berlubang atau geometri volute 3D.</p>
   <h4>Keterkaitan</h4><p>Menjadi dasar pengaturan katup daur ulang anti-surge pada subbab 6C.</p>
   <h4>Kesalahan umum</h4><p>Mengasumsikan garis surge tetap konstan ketika kecepatan putar atau temperatur masuk berubah drastis.</p>
@@ -402,7 +402,7 @@
   <p><strong>Brief:</strong></p>
   <h4>Tujuan</h4><p>Menentukan kebutuhan penggantian ukuran katup recycle, aktuator, dan logika pelindung ketika terjadi re-rating kompresor.</p>
   <h4>Poin bahasan</h4><p>Waktu respon bukaan katup, kapasitas CV katup recycle, serta peletakan cooler daur ulang untuk mencegah panas berlebih.</p>
-  <h4>Definisi &amp; notasi</h4><p>C_v = kapasitas alir katup; waktu bukaan penuh (stroke time) tipikal 1–2 detik; rujukan Karassik et al. (2008).</p>
+  <h4>Definisi &amp; notasi</h4><p>C_v = kapasitas alir katup; waktu bukaan penuh (stroke time) tipikal 1–2 detik; rujukan Dixon &amp; Hall (2013).</p>
   <h4>Rumus &amp; prosedur</h4><p>Langkah 1) hitung laju aliran daur ulang minimum saat trip beban, 2) cek apakah katup eksisting mampu melewati aliran tersebut pada ΔP minimum, 3) pastikan pendingin recycle membuang panas kompresi agar gas hisap tidak memanas.</p>
   <h4>Contoh &amp; latihan</h4><p>Contoh: katup anti-surge lama yang memiliki stroke time 5 detik gagal mencegah gelombang surge saat kehilangan beban mendadak sehingga harus di-retrofit dengan booster pneumatik cepat. Latihan: sebutkan dampak membiarkan katup anti-surge terus terbuka sebagian pada efisiensi tahunan.</p>
   <h4>Batas Cakupan</h4><p>Tidak membahas pemrograman kode PLC atau DCS secara rinci (lihat ranah otomasi/kelistrikan).</p>
@@ -417,7 +417,7 @@
   <h4>Poin bahasan</h4><p>Kaitan hukum kesebangunan kompresor dengan torsi poros dan rentang putaran kritis lateral/torsional.</p>
   <h4>Definisi &amp; notasi</h4><p>P ∝ N^3; margin frekuensi kritis minimal tipikal 15–20%; rujukan Dixon &amp; Hall (2013).</p>
   <h4>Rumus &amp; prosedur</h4><p>Langkah 1) hitung daya baru akibat kenaikan RPM menggunakan perbandingan kubik, 2) pastikan daya motor atau turbin masih memiliki cadangan, 3) periksa diagram Campbell bersama pabrikan untuk menghindari resonansi.</p>
-  <h4>Contoh &amp; latihan</h4><p>Contoh: menaikkan putaran kompresor 5% dari 10.000 rpm ke 10.500 rpm menaikkan kebutuhan daya sekitar 15,8%, sehingga kapasitas motor dan gearbox wajib diverifikasi ulang. Latihan: hitung kenaikan persentase daya bila putaran dinaikkan 8%.</p>
+  <h4>Contoh &amp; latihan</h4><p>Contoh: menaikkan putaran kompresor 5% dari 10.000 rpm ke 10.500 rpm menaikkan kebutuhan daya sekitar 15,8%, sehingga kapasitas motor dan gearbox wajib diverifikasi ulang. Latihan: hitung kenaikan persentase daya bila putaran dinaikkan 8% (kunci: 26,0%).</p>
   <h4>Batas Cakupan</h4><p>Tidak melakukan analisis rotordinamika elemen hingga lengkap.</p>
   <h4>Keterkaitan</h4><p>Menyiapkan data kebutuhan penggerak untuk review vendor (Bab 8).</p>
   <h4>Kesalahan umum</h4><p>Menaikkan putaran melewati batas desain hanya berdasarkan cadangan arus sesaat motor.</p>
@@ -443,7 +443,7 @@
   <h4>Poin bahasan</h4><p>Evaluasi laju aliran gas segel (buffer gas), sistem filtrasi, serta kapasitas pembuangan panas pada tangki minyak pelumas.</p>
   <h4>Definisi &amp; notasi</h4><p>P_seal dan v_tip = π · D · N / 60; rujukan Gülich (2020).</p>
   <h4>Rumus &amp; prosedur</h4><p>Langkah 1) periksa tekanan diferensial maksimum yang diizinkan dry gas seal, 2) verifikasi kapasitas aliran pendingin oli pada beban bantalan baru, 3) konfirmasi kebutuhan gas nitrogen purge saat shutdown.</p>
-  <h4>Contoh &amp; latihan</h4><p>Contoh: kenaikan tekanan buang dari 45 bar menjadi 55 bar menuntut penyesuaian regulator tekanan primer dry gas seal agar kebocoran sekunder tetap berada pada batas aman ventilasi suar (flare). Latihan: sebutkan risiko kegagalan dry gas seal jika gas buang kotor masuk tanpa filtrasi memadai.</p>
+  <h4>Contoh &amp; latihan</h4><p>Contoh: pada diameter segel D = 0,15 m dan putaran naik menjadi N = 10.500 rpm, kecepatan keliling mencapai v_tip = π × 0,15 × 10.500 / 60 = 82,5 m/s; selain itu kenaikan tekanan buang dari 45 bar ke 55 bar menuntut penyesuaian regulator tekanan primer dry gas seal agar kebocoran sekunder tetap aman. Latihan: sebutkan risiko kegagalan dry gas seal jika gas buang kotor masuk tanpa filtrasi memadai.</p>
   <h4>Batas Cakupan</h4><p>Tidak membahas kimiawi formulasi oli pelumas sintetik.</p>
   <h4>Keterkaitan</h4><p>Melengkapi prasyarat keselamatan mekanis sebelum pembahasan revamping vs replacement (Bab 7).</p>
   <h4>Kesalahan umum</h4><p>Berfokus hanya pada kurva performa gas sambil melupakan batas tekanan dan temperatur segel poros.</p>
@@ -474,7 +474,7 @@
   <h4>Poin bahasan</h4><p>Struktur biaya total proyek terpasang (TIC — Total Installed Cost) dibanding harga beli unit kosong (equipment price).</p>
   <h4>Definisi &amp; notasi</h4><p>TIC = C_unit + C_pipa + C_sipil + C_listrik + C_downtime; rujukan Karassik et al. (2008).</p>
   <h4>Rumus &amp; prosedur</h4><p>Langkah 1) periksa kesesuaian dimensi jarak flensa (face-to-face) antara unit lama dan baru, 2) estimasi biaya bongkar-pasang pondasi dan grout, 3) tambahkan nilai kehilangan produksi selama mesin mati.</p>
-  <h4>Contoh &amp; latihan</h4><p>Contoh: pompa pengganti baru seharga 35.000 dolar AS terlihat menarik, tetapi modifikasi pipa baja tahan karat dan pengecoran ulang pondasi menambah 40.000 dolar AS sehingga TIC melonjak menjadi 75.000 dolar AS. Latihan: mengapa pompa konfigurasi drop-in replacement bernilai tinggi meski harga unitnya lebih mahal 15%?</p>
+  <h4>Contoh &amp; latihan</h4><p>Contoh: pompa pengganti baru seharga $35.000 terlihat menarik, tetapi modifikasi pipa baja tahan karat dan pengecoran ulang pondasi menambah $40.000 sehingga TIC melonjak menjadi $75.000. Latihan: mengapa pompa konfigurasi drop-in replacement bernilai tinggi meski harga unitnya lebih mahal 15%?</p>
   <h4>Batas Cakupan</h4><p>Tidak membahas perhitungan akuntansi depresiasi pajak.</p>
   <h4>Keterkaitan</h4><p>Memperkaya perhitungan LCC dari Bab 4 menjadi penilaian proyek menyeluruh.</p>
   <h4>Kesalahan umum</h4><p>Membandingkan harga katalog pompa baru secara langsung terhadap biaya suku cadang revamping tanpa biaya instalasi.</p>
@@ -485,9 +485,9 @@
   <p><strong>Brief:</strong></p>
   <h4>Tujuan</h4><p>Menilai keselarasan waktu tunggu manufaktur mesin terhadap jendela pemeliharaan tahunan pabrik (turnaround).</p>
   <h4>Poin bahasan</h4><p>Trade-off antara waktu tunggu panjang unit baru (lead time 24–48 minggu) versus kecepatan pengerjaan retrofit lokal (6–12 minggu).</p>
-  <h4>Definisi &amp; notasi</h4><p>Risiko biaya = peluang keterlambatan × kerugian produksi per hari; rujukan Gülich (2020).</p>
+  <h4>Definisi &amp; notasi</h4><p>Risiko biaya = peluang keterlambatan × kerugian produksi per hari; rujukan Karassik et al. (2008).</p>
   <h4>Rumus &amp; prosedur</h4><p>Langkah 1) dapatkan konfirmasi lead time realistis dari pemasok, 2) cocokkan dengan jadwal shutdown pabrik yang sudah dikunci, 3) siapkan skema kontinjensi jika pengiriman molor.</p>
-  <h4>Contoh &amp; latihan</h4><p>Contoh: kehilangan produksi kilang 20.000 dolar AS per hari membuat keterlambatan pengiriman unit baru selama 10 hari langsung menghapus keuntungan efisiensi listrik selama dua tahun penuh. Latihan: sebutkan strategi mitigasi agar proyek penggantian tidak memperpanjang durasi turnaround.</p>
+  <h4>Contoh &amp; latihan</h4><p>Contoh: kehilangan produksi kilang $20.000 per hari membuat keterlambatan pengiriman unit baru selama 10 hari langsung menghapus keuntungan efisiensi listrik selama dua tahun penuh. Latihan: sebutkan strategi mitigasi agar proyek penggantian tidak memperpanjang durasi turnaround.</p>
   <h4>Batas Cakupan</h4><p>Tidak membahas metode jalur kritis (CPM) manajemen proyek secara menyeluruh.</p>
   <h4>Keterkaitan</h4><p>Menghubungkan data pemasok (Bab 8) dengan realitas eksekusi lapangan (Bab 13).</p>
   <h4>Kesalahan umum</h4><p>Menyusun jadwal instalasi pompa baru tanpa menyisakan buffer waktu pengiriman dan uji coba di pabrik vendor.</p>
@@ -500,7 +500,7 @@
   <h4>Poin bahasan</h4><p>Penggunaan matriks keputusan berbobot (weighted scoring matrix) untuk membandingkan opsi tanpa perbaikan, revamp, dan replacement.</p>
   <h4>Definisi &amp; notasi</h4><p>Skor = Σ (bobot_i × nilai_i) dengan Σ bobot_i = 100%; rujukan Karassik et al. (2008).</p>
   <h4>Rumus &amp; prosedur</h4><p>Langkah 1) sepakati bobot tiap kriteria bersama tim operasi, pemeliharaan, dan keuangan, 2) beri nilai 1–5 berdasarkan data terukur, 3) uji apakah perubahan bobot 10% mengubah peringkat pemenang.</p>
-  <h4>Contoh &amp; latihan</h4><p>Contoh: dengan bobot LCC 35%, keandalan 25%, jadwal 20%, keselamatan 15%, dan kemudahan perawatan 5%, opsi revamp pompa berumur 10 tahun memperoleh skor 4,1 vs replacement 3,6. Latihan: susun ulang peringkat jika kriteria keandalan dinaikkan menjadi 45% akibat riwayat kegagalan berulang.</p>
+  <h4>Contoh &amp; latihan</h4><p>Contoh: dengan bobot LCC 35%, keandalan 25%, jadwal 20%, keselamatan 15%, dan perawatan 5%, opsi revamp memperoleh skor 0,35(4) + 0,25(4) + 0,20(5) + 0,15(4) + 0,05(4) = 4,20 vs replacement 0,35(3) + 0,25(4) + 0,20(3) + 0,15(4) + 0,05(5) = 3,50. Latihan: susun ulang peringkat jika kriteria keandalan dinaikkan menjadi 45% akibat riwayat kegagalan berulang.</p>
   <h4>Batas Cakupan</h4><p>Tidak membahas teori utilitas multi-atribut statistik lanjutan.</p>
   <h4>Keterkaitan</h4><p>Menjadi template pengambilan keputusan untuk seluruh studi kasus Bab 9–12.</p>
   <h4>Kesalahan umum</h4><p>Mengisi bobot matriks secara subjektif hanya untuk membenarkan merek mesin yang sudah disukai sebelumnya.</p>
@@ -596,7 +596,7 @@
   <h4>Poin bahasan</h4><p>Normalisasi daya poros menggunakan densitas dan titik operasi identik serta penyertaan biaya barang yang dikecualikan.</p>
   <h4>Definisi &amp; notasi</h4><p>P_norm = Q · ρ_ref · g · H / η_vendor; rujukan Gülich (2020).</p>
   <h4>Rumus &amp; prosedur</h4><p>Langkah 1) koreksi angka daya vendor yang memakai densitas air bersih menjadi densitas fluida proses sesungguhnya, 2) tambahkan nilai pasar barang aksesori yang tidak dicantumkan salah satu vendor, 3) susun tabel LCC 10 tahun berdampingan.</p>
-  <h4>Contoh &amp; latihan</h4><p>Contoh: Vendor X mencantumkan daya 92 kW pada fluida densitas 1.000 kg/m^3 sedangkan Vendor Y mencantumkan 98 kW pada densitas 1.080 kg/m^3; setelah dinormalisasi ke 1.080 kg/m^3, daya Vendor X justru lebih tinggi sebesar 99,4 kW. Latihan: hitung ulang daya poros Vendor X bila efisiensi aslinya 0,78 pada Q=0,10 m^3/s dan H=72 m.</p>
+  <h4>Contoh &amp; latihan</h4><p>Contoh: Vendor X mencantumkan daya 92 kW pada fluida densitas 1.000 kg/m^3 sedangkan Vendor Y mencantumkan 98 kW pada densitas 1.080 kg/m^3; setelah dinormalisasi ke 1.080 kg/m^3, daya Vendor X justru lebih tinggi sebesar 99,4 kW. Latihan: hitung ulang daya poros Vendor X bila efisiensi aslinya 0,78 pada Q=0,10 m^3/s, H=72 m, dan air bersih ρ=1.000 kg/m^3 (kunci: 90,6 kW).</p>
   <h4>Batas Cakupan</h4><p>Tidak membahas prosedur lelang elektronik instansi pemerintah.</p>
   <h4>Keterkaitan</h4><p>Mengaplikasikan metode LCC (Bab 4) pada evaluasi penawaran vendor nyata.</p>
   <h4>Kesalahan umum</h4><p>Membandingkan langsung angka daya mentah pada tabel penawaran tanpa menyamakan asumsi densitas atau titik aliran.</p>
@@ -614,7 +614,7 @@
   <h4>Poin bahasan</h4><p>Hubungan temperatur deaerator terhadap tekanan uap jenuh air serta kebutuhan head total sangat tinggi yang menuntut desain multi-tingkat.</p>
   <h4>Definisi &amp; notasi</h4><p>Q = 0,15 m^3/s, H_tot = 1.800 m (10 tingkat, 180 m/tingkat), N = 3.000 rpm; rujukan Karassik et al. (2008).</p>
   <h4>Rumus &amp; prosedur</h4><p>Langkah 1) petakan tekanan dan temperatur air keluar deaerator, 2) verifikasi kecepatan spesifik per tingkat (N_s = 23,6) versus satu tingkat (4,2), 3) pastikan jenis pompa barel ganda (double-case) dipilih untuk keamanan tekanan tinggi.</p>
-  <h4>Contoh &amp; latihan</h4><p>Contoh: karena tekanan total 1.800 m mustahil dilayani efisien oleh satu tingkat (N_s = 4,2), desain 10 tingkat membagi beban menjadi 180 m per tingkat dengan N_s = 23,6 yang berada pada rentang optimal pompa sentrifugal radial. Latihan: hitung N_s per tingkat bila perancang mengubah konfigurasi menjadi 12 tingkat.</p>
+  <h4>Contoh &amp; latihan</h4><p>Contoh: karena tekanan total 1.800 m mustahil dilayani efisien oleh satu tingkat (N_s = 4,2), desain 10 tingkat membagi beban menjadi 180 m per tingkat dengan N_s = 23,6 yang berada pada rentang optimal pompa sentrifugal radial. Latihan: hitung N_s per tingkat bila perancang mengubah konfigurasi menjadi 12 tingkat (kunci: 27,1).</p>
   <h4>Batas Cakupan</h4><p>Tidak membahas siklus Rankine termodinamika boiler dan turbin uap secara lengkap.</p>
   <h4>Keterkaitan</h4><p>Mengaplikasikan rumus N_s dari Bab 2 pada studi kasus nyata bertekanan tinggi.</p>
   <h4>Kesalahan umum</h4><p>Mengabaikan margin tekanan hisap saat terjadi penurunan beban mendadak di deaerator (pressure decay).</p>
@@ -653,7 +653,7 @@
   <h4>Poin bahasan</h4><p>Fungsi Automatic Recirculation Control (ARC) valve yang mengembalikan sebagian air ke deaerator bila aliran boiler turun di bawah MCSF.</p>
   <h4>Definisi &amp; notasi</h4><p>ΔT = P_rugi / (m_dot · c_p); rujukan Karassik et al. (2008).</p>
   <h4>Rumus &amp; prosedur</h4><p>Langkah 1) hitung batas kenaikan temperatur air yang aman di dalam casing, 2) tentukan aliran minimum kontinu (biasanya 25–30% BEP), 3) uji mekanisme pembukaan otomatis katup resirkulasi.</p>
-  <h4>Contoh &amp; latihan</h4><p>Contoh: pada daya rugi 200 kW tanpa aliran keluar, air di dalam casing bervolume kecil dapat memanas lebih dari 10 °C per menit sehingga cepat mengalami flashing dan kerusakan total. Latihan: sebutkan tanda kavitasi awal yang dapat didengar atau diukur pada pompa umpan bertekanan tinggi.</p>
+  <h4>Contoh &amp; latihan</h4><p>Contoh: pada daya rugi 200 kW tanpa aliran keluar dan massa air tertahan m = 250 kg (c_p = 4,18 kJ/(kg·K)), laju kenaikan temperatur mencapai ΔT/menit = (200 × 60) / (250 × 4,18) = 11,5 °C/menit sehingga cepat mengalami flashing. Latihan: sebutkan tanda kavitasi awal yang dapat didengar atau diukur pada pompa umpan bertekanan tinggi.</p>
   <h4>Batas Cakupan</h4><p>Tidak membahas spesifikasi pelat orifice multi-tingkat penurun tekanan secara mekanik.</p>
   <h4>Keterkaitan</h4><p>Melengkapi keselamatan operasional pompa multi-tingkat pada Bab 9A–9C.</p>
   <h4>Kesalahan umum</h4><p>Menutup atau mengecilkan setting aliran resirkulasi minimum demi mengejar angka efisiensi semu.</p>
@@ -695,7 +695,7 @@
   <p><strong>Brief:</strong></p>
   <h4>Tujuan</h4><p>Menentukan apakah penambahan unit baru harus disusun seri (mengejar tekanan) atau paralel (mengejar kapasitas aliran).</p>
   <h4>Poin bahasan</h4><p>Pengaruh susunan pipa dan efisiensi keseluruhan terhadap fleksibilitas pemeliharaan serta cadangan unit (N+1).</p>
-  <h4>Definisi &amp; notasi</h4><p>Seri: PR_tot = PR_1 × PR_2; Paralel: Q_tot = Q_1 + Q_2; rujukan Karassik et al. (2008).</p>
+  <h4>Definisi &amp; notasi</h4><p>Seri: PR_tot = PR_1 × PR_2; Paralel: Q_tot = Q_1 + Q_2; rujukan Dixon &amp; Hall (2013).</p>
   <h4>Rumus &amp; prosedur</h4><p>Langkah 1) pastikan hambatan utama adalah kekurangan kapasitas debit atau kekurangan dorongan tekanan, 2) hitung konsumsi bahan bakar kedua opsi pada kondisi beban tahunan, 3) evaluasi keandalan jika satu unit mengalami trip.</p>
   <h4>Contoh &amp; latihan</h4><p>Contoh: memasang dua kompresor identik secara seri saat kebutuhan utama adalah menaikkan debit harian akan cepat mendorong kedua unit mendekati batas choke tanpa mencapai peningkatan kapasitas yang diinginkan. Latihan: sebutkan satu keunggulan keandalan konfigurasi paralel 2×60% dibanding 1×100%.</p>
   <h4>Batas Cakupan</h4><p>Tidak membahas desain jaringan perpipaan transmisi lintas kota maupun katup isolasi utama.</p>
@@ -835,9 +835,9 @@
   <p><strong>Brief:</strong></p>
   <h4>Tujuan</h4><p>Menyesuaikan daya kipas menara pendingin terhadap perubahan suhu udara ambien siang-malam dan beban pabrik.</p>
   <h4>Poin bahasan</h4><p>Penghematan daya kubik melalui VFD dibandingkan operasi hidup-mati (on-off) atau pengaturan sudut sudu manual (pitch).</p>
-  <h4>Definisi &amp; notasi</h4><p>P_fan ∝ N^3; pada 75% kecepatan daya turun menjadi sekitar 42,2%; rujukan Dixon &amp; Hall (2013).</p>
+  <h4>Definisi &amp; notasi</h4><p>P_fan ∝ N^3; pada 80% kecepatan daya turun menjadi 0,80^3 = 0,512 (hemat 48,8%); rujukan Dixon &amp; Hall (2013).</p>
   <h4>Rumus &amp; prosedur</h4><p>Langkah 1) kumpulkan data suhu bola basah (wet-bulb temperature) harian selama setahun, 2) simulasikan jam kerja kecepatan rendah pada malam hari dan musim dingin, 3) hitung penghematan kWh tahunan dan payback period VFD.</p>
-  <h4>Contoh &amp; latihan</h4><p>Contoh: menurunkan kecepatan kipas 100 kW menjadi 75% saat malam hari memangkas daya menjadi sekitar 42,2 kW (hemat 57,8 kW per sel kipas) sambil tetap menjaga suhu air keluar menara. Latihan: sebutkan dampak akustik positif dari penurunan kecepatan kipas menara pendingin di malam hari.</p>
+  <h4>Contoh &amp; latihan</h4><p>Contoh: menurunkan kecepatan kipas 100 kW menjadi 80% saat malam hari memangkas daya menjadi 51,2 kW (hemat 48,8 kW per sel kipas) sambil tetap menjaga suhu air keluar menara. Latihan: sebutkan dampak akustik positif dari penurunan kecepatan kipas menara pendingin di malam hari.</p>
   <h4>Batas Cakupan</h4><p>Tidak membahas perhitungan keseimbangan termal evaporasi air (lihat rumpun Refrigerasi &amp; Tata Udara).</p>
   <h4>Keterkaitan</h4><p>Mengonfirmasi hukum kesebangunan daya kubik (Bab 4–5) pada peralatan udara.</p>
   <h4>Kesalahan umum</h4><p>Memilih kipas kecepatan tunggal tanpa kontrol kecepatan di pabrik yang suhu malam dan siangnya berbeda lebih dari 10 °C.</p>
@@ -876,7 +876,7 @@
   <h4>Poin bahasan</h4><p>Pendekatan sistem utuh (kW total sistem per MW panas terbuang) agar penghematan kipas tidak menaikkan beban pompa.</p>
   <h4>Definisi &amp; notasi</h4><p>E_spesifik = (P_pompa + P_kipas) / Q_panas; rujukan Karassik et al. (2008).</p>
   <h4>Rumus &amp; prosedur</h4><p>Langkah 1) ukur daya pompa CW dan daya semua kipas pada beberapa titik suhu ambien, 2) cari kombinasi kecepatan pompa dan kipas dengan total kW terendah, 3) pantau konsistensi nilai setiap kuartal.</p>
-  <h4>Contoh &amp; latihan</h4><p>Contoh: mematikan satu kipas memang menghemat 30 kW, namun air pendingin yang naik 3 °C justru memaksa turbin atau kondensor mengonsumsi tambahan energi jauh lebih besar daripada penghematan kipas. Latihan: jelaskan mengapa optimasi lokal satu mesin harus selalu diverifikasi pada total energi sistem.</p>
+  <h4>Contoh &amp; latihan</h4><p>Contoh: pada beban panas Q_panas = 20 MW_th, kondisi awal memakai P_pompa = 180 kW dan P_kipas = 120 kW sehingga E_spesifik = 15,0 kW/MW_th; mematikan satu kipas menghemat 30 kW namun bila air naik 3 °C dan memicu tambahan rugi kondensor 55 kW, konsumsi efektif justru naik menjadi 16,25 kW/MW_th. Latihan: jelaskan mengapa optimasi lokal satu mesin harus selalu diverifikasi pada total energi sistem.</p>
   <h4>Batas Cakupan</h4><p>Tidak membahas pemodelan keseluruhan siklus PLTU.</p>
   <h4>Keterkaitan</h4><p>Menghubungkan pelajaran kasus sistem pendingin menuju tahap uji terima dan komisioning (Bab 13).</p>
   <h4>Kesalahan umum</h4><p>Mengukur keberhasilan retrofit kipas hanya dari penurunan meteran listrik kipas tanpa memantau suhu balik ke proses utama.</p>
@@ -1003,7 +1003,7 @@
   <h4>Poin bahasan</h4><p>Dampak perubahan jadwal operasi (misal dari 3 shift menjadi 2 shift atau perubahan viskositas bahan baku) terhadap masa balik modal.</p>
   <h4>Definisi &amp; notasi</h4><p>Analisis sensitivitas SPP terhadap jam operasi tahunan (H_yr) dan tarif energi; rujukan Gülich (2020).</p>
   <h4>Rumus &amp; prosedur</h4><p>Langkah 1) hitung ulang payback period pada skenario pesimis (jam operasi −25%), 2) pastikan proyek tetap layak tanpa mengandalkan asumsi beban puncak sepanjang tahun, 3) tinjau ulang parameter VFD jika profil beban berubah permanen.</p>
-  <h4>Contoh &amp; latihan</h4><p>Contoh: proyek retrofit pompa senilai 50.000 dolar AS yang menjanjikan balik modal 2 tahun pada 7.000 jam operasi per tahun membengkak menjadi hampir 5 tahun ketika pabrik turun produksi menjadi 3.000 jam per tahun. Latihan: susun dua skenario uji sensitivitas paling penting sebelum mengajukan anggaran retrofit ke manajemen.</p>
+  <h4>Contoh &amp; latihan</h4><p>Contoh: proyek retrofit pompa senilai $50.000 yang menjanjikan balik modal 2 tahun pada 7.000 jam operasi per tahun membengkak menjadi hampir 5 tahun ketika pabrik turun produksi menjadi 3.000 jam per tahun. Latihan: susun dua skenario uji sensitivitas paling penting sebelum mengajukan anggaran retrofit ke manajemen.</p>
   <h4>Batas Cakupan</h4><p>Tidak membahas teknik peramalan penjualan bisnis makro.</p>
   <h4>Keterkaitan</h4><p>Memperkuat disiplin validasi asumsi ekonomi dari Bab 4 dan Bab 7.</p>
   <h4>Kesalahan umum</h4><p>Menghitung kelayakan investasi memakai data satu bulan produksi tertinggi sepanjang tahun lalu.</p>
@@ -1060,7 +1060,7 @@
   <h4>Poin bahasan</h4><p>Penggunaan rumus hidrolik cepat dari selisih tekanan katup berlebih atau penurunan efisiensi dibanding tolok ukur kelas mesin.</p>
   <h4>Definisi &amp; notasi</h4><p>P_terbuang ≈ (Q · ΔP_katup) / η_total; rujukan Dixon &amp; Hall (2013).</p>
   <h4>Rumus &amp; prosedur</h4><p>Langkah 1) ukur aliran Q dan beda tekanan katup kontrol ΔP_katup yang benar-benar bisa dihilangkan, 2) hitung daya listrik terbuang dengan asumsi efisiensi tipikal, 3) bandingkan dengan estimasi awal biaya trimming atau VFD.</p>
-  <h4>Contoh &amp; latihan</h4><p>Contoh: aliran 0,08 m^3/s yang melewati katup dengan rugi berlebih 200 kPa (2 bar) pada efisiensi total 0,70 membuang sekitar 22,9 kW atau sekitar 13.700 dolar AS per tahun pada 6.000 jam dan 0,10 dolar/kWh. Latihan: hitung potensi penghematan jika ΔP_katup tersebut dipangkas menjadi 50 kPa.</p>
+  <h4>Contoh &amp; latihan</h4><p>Contoh: aliran 0,08 m^3/s yang melewati katup dengan rugi berlebih 200 kPa (2 bar) pada efisiensi total 0,70 membuang sekitar 22,9 kW atau sekitar $13.700 per tahun pada 6.000 jam dan $0,10/kWh. Latihan: hitung daya yang masih terbuang jika ΔP_katup tersebut dipangkas menjadi 50 kPa (kunci: 5,7 kW atau $3.429/tahun pada 6.000 jam).</p>
   <h4>Batas Cakupan</h4><p>Tidak menggantikan kajian rekayasa detail (FEED) untuk persetujuan modal akhir.</p>
   <h4>Keterkaitan</h4><p>Menghubungkan skrining awal dengan perhitungan resmi LCC dan NPV (Bab 4).</p>
   <h4>Kesalahan umum</h4><p>Menjanjikan angka penghematan 100% dari hasil skrining kasar ke manajemen tanpa menyisakan rentang ketidakpastian.</p>
@@ -1073,7 +1073,7 @@
   <h4>Poin bahasan</h4><p>Pengelompokan ke dalam tiga kategori: tanpa biaya/biaya rendah, investasi sedang (SPP kurang dari 2 tahun), dan proyek jangka panjang.</p>
   <h4>Definisi &amp; notasi</h4><p>Indeks prioritas = NPV / CAPEX atau SPP (tahun); rujukan Karassik et al. (2008).</p>
   <h4>Rumus &amp; prosedur</h4><p>Langkah 1) daftarkan seluruh peluang dari audit lapangan, 2) kelompokkan berdasarkan kebutuhan jadwal outage dan ketersediaan anggaran, 3) jalankan kategori quick wins terlebih dahulu untuk membangun kepercayaan manajemen.</p>
-  <h4>Contoh &amp; latihan</h4><p>Contoh: membersihkan strainer tersumbat dan menutup katup bypass yang lupa dibuka mampu menghemat 5% listrik seketika tanpa biaya modal, jauh lebih mudah disetujui daripada proyek penggantian motor 100.000 dolar AS. Latihan: sebutkan satu alasan mengapa proyek perbaikan cepat sebaiknya dievaluasi dan dipublikasikan hasilnya terlebih dahulu.</p>
+  <h4>Contoh &amp; latihan</h4><p>Contoh: membersihkan strainer tersumbat dan menutup katup bypass yang lupa dibuka mampu menghemat 5% listrik seketika tanpa biaya modal, jauh lebih mudah disetujui daripada proyek penggantian motor $100.000. Latihan: sebutkan satu alasan mengapa proyek perbaikan cepat sebaiknya dievaluasi dan dipublikasikan hasilnya terlebih dahulu.</p>
   <h4>Batas Cakupan</h4><p>Tidak membahas teknik pembiayaan kontrak penghematan energi pihak ketiga (ESCO).</p>
   <h4>Keterkaitan</h4><p>Menyatukan teknik teknis dan strategi prioritas anggaran pabrik.</p>
   <h4>Kesalahan umum</h4><p>Langsung mengajukan proyek penggantian mesin besar saat perbaikan murah berbiaya nol belum dilakukan.</p>
@@ -1084,10 +1084,10 @@
   <p><strong>Brief:</strong></p>
   <h4>Tujuan</h4><p>Mengubah data getaran, head, dan efisiensi menjadi ringkasan satu halaman berisi biaya, penghematan, risiko, dan jadwal.</p>
   <h4>Poin bahasan</h4><p>Struktur laporan ringkas: situasi saat ini, akar masalah, rekomendasi terpilih, estimasi investasi, SPP/NPV, serta dampak risiko jika ditunda.</p>
-  <h4>Definisi &amp; notasi</h4><p>Ringkasan eksekutif teknis-ekonomis; rujukan Gülich (2020).</p>
+  <h4>Definisi &amp; notasi</h4><p>Ringkasan eksekutif teknis-ekonomis multi-aset; rujukan Karassik et al. (2008).</p>
   <h4>Rumus &amp; prosedur</h4><p>Langkah 1) tampilkan angka pemborosan tahunan dalam satuan mata uang (bukan hanya kW atau bar), 2) berikan dua opsi perbandingan (perbaikan minimal vs rekomendasi terbaik), 3) tutup dengan langkah tindakan jelas dan jadwal keputusan.</p>
-  <h4>Contoh &amp; latihan</h4><p>Contoh: menulis 'pompa 104 memboroskan 18.000 dolar AS listrik per tahun akibat katup tercekik' jauh lebih cepat dipahami pimpinan pabrik dibandingkan hanya menulis 'ΔP katup 2,4 bar dan efisiensi turun 8 poin'. Latihan: ubah pernyataan teknis tentang rugi NPSH menjadi satu kalimat risiko bisnis yang akurat.</p>
-  <h4>Batas Cakupan</h4><p>Tidak membahas desain presentasi grafis pemasaran.</p>
+  <h4>Contoh &amp; latihan</h4><p>Contoh: menulis 'pompa 104 memboroskan $18.000 listrik per tahun akibat katup tercekik' jauh lebih cepat dipahami pimpinan pabrik dibandingkan hanya menulis 'ΔP katup 2,4 bar dan efisiensi turun 8 poin'. Latihan: ubah pernyataan teknis tentang rugi NPSH menjadi satu kalimat risiko bisnis yang akurat.</p>
+  <h4>Batas Cakupan</h4><p>Fokus pada pelaporan temuan audit energi multi-aset seluruh pabrik (daftar prioritas), berbeda dari Bab 4E yang membahas proposal persetujuan modal satu proyek spesifik. Tidak membahas desain presentasi grafis pemasaran.</p>
   <h4>Keterkaitan</h4><p>Menutup siklus audit energi menuju review antar-sejawat teknis (Bab 16).</p>
   <h4>Kesalahan umum</h4><p>Mengirimkan berkas spreadsheet berisi puluhan lembar data mentah tanpa satu halaman ringkasan rekomendasi.</p>
   </details>
@@ -1117,7 +1117,7 @@
   <h4>Poin bahasan</h4><p>Pemeriksaan konsistensi satuan SI (m^3/s vs m^3/h, bar vs Pa, kW vs MW), diskon bunga NPV, dan tahun umur proyek.</p>
   <h4>Definisi &amp; notasi</h4><p>Verifikasi ulang: P_hyd = ρ·g·Q·H / 1.000 (kW); rujukan Gülich (2020).</p>
   <h4>Rumus &amp; prosedur</h4><p>Langkah 1) lakukan uji kewajaran angka (sanity check) dengan hitungan kasar di luar lembar kerja, 2) periksa apakah rumus referensi mengarah ke sel yang tepat, 3) pastikan tarif listrik dan jam operasi sama untuk semua opsi yang dibandingkan.</p>
-  <h4>Contoh &amp; latihan</h4><p>Contoh: kesalahan satu angka konversi dari m^3/h ke m^3/s pernah membuat perhitungan daya salah hingga 3.600 kali lipat pada draf awal sebelum tertangkap saat peer review. Latihan: lakukan pemeriksaan kewajaran daya hidrolik untuk Q=0,10 m^3/s dan H=80 m pada air bersih.</p>
+  <h4>Contoh &amp; latihan</h4><p>Contoh: kesalahan satu angka konversi dari m^3/h ke m^3/s pernah membuat perhitungan daya salah hingga 3.600 kali lipat pada draf awal sebelum tertangkap saat peer review. Latihan: lakukan pemeriksaan kewajaran daya hidrolik untuk Q=0,15 m^3/s, H=65 m, dan fluida hidrokarbon ρ=850 kg/m^3 (kunci: 81,3 kW).</p>
   <h4>Batas Cakupan</h4><p>Tidak membahas audit keuangan akuntansi eksternal.</p>
   <h4>Keterkaitan</h4><p>Memastikan seluruh rumus Bab 2–4 bebas salah hitung sebelum diteruskan ke vendor.</p>
   <h4>Kesalahan umum</h4><p>Menyalin lembar kerja Excel proyek lama tanpa memeriksa apakah angka densitas dan jam kerja masih tersisa dari kasus sebelumnya.</p>
@@ -1143,7 +1143,7 @@
   <h4>Poin bahasan</h4><p>Format catatan singkat: opsi yang dievaluasi, asumsi kunci, risiko yang diterima, nama pemberi persetujuan, dan tanggal keputusan.</p>
   <h4>Definisi &amp; notasi</h4><p>Keterlacakan keputusan teknik (engineering traceability); rujukan Karassik et al. (2008).</p>
   <h4>Rumus &amp; prosedur</h4><p>Langkah 1) catat setiap alasan teknis mengapa opsi termurah ditolak, 2) lampirkan bukti perhitungan LCC dan surat balasan klarifikasi vendor, 3) simpan di repositori proyek yang mudah diakses oleh generasi insinyur berikutnya.</p>
-  <h4>Contoh &amp; latihan</h4><p>Contoh: tiga tahun setelah retrofit, ketika auditor perusahaan mempertanyakan mengapa Pompa B dibeli lebih mahal 13.000 dolar AS dibanding Pompa A, catatan keputusan langsung membuktikan penghematan LCC sebesar 71.756 dolar AS dalam 10 tahun. Latihan: sebutkan tiga hal yang wajib tertulis bila tim memilih opsi revamp darurat alih-alih replacement.</p>
+  <h4>Contoh &amp; latihan</h4><p>Contoh: tiga tahun setelah retrofit, ketika auditor perusahaan mempertanyakan mengapa Pompa B dibeli lebih mahal $13.000 dibanding Pompa A, catatan keputusan langsung membuktikan penghematan LCC sebesar $71.756 dalam 10 tahun. Latihan: sebutkan tiga hal yang wajib tertulis bila tim memilih opsi revamp darurat alih-alih replacement.</p>
   <h4>Batas Cakupan</h4><p>Tidak membahas aspek hukum penyimpanan arsip korporat.</p>
   <h4>Keterkaitan</h4><p>Menutup tahap validasi desain sebelum menuju pedoman seleksi standar praktis (Bab 17).</p>
   <h4>Kesalahan umum</h4><p>Menghapus catatan penolakan vendor kalah tender sehingga sulit menjawab pertanyaan audit internal di kemudian hari.</p>
@@ -1172,9 +1172,9 @@
   <p><strong>Brief:</strong></p>
   <h4>Tujuan</h4><p>Mengarahkan pemilihan tipe radial, aliran campuran, atau aksial hanya dari perhitungan cepat N_s.</p>
   <h4>Poin bahasan</h4><p>Hubungan langsung angka N_s terhadap bentuk geometri impeller, bentuk kurva daya, dan prosedur start-up katup.</p>
-  <h4>Definisi &amp; notasi</h4><p>N_s = N · √Q / H^0,75 (rpm, m^3/s, m); rujukan Gülich (2020).</p>
+  <h4>Definisi &amp; notasi</h4><p>N_s = N · √Q / H^0,75 (rpm, m^3/s, m; dengan H lebih besar dari 0 dan Q tidak negatif); rujukan Gülich (2020).</p>
   <h4>Rumus &amp; prosedur</h4><p>Langkah 1) hitung nilai N_s dari Q, H, dan kecepatan putar standar motor listrik (misal 1.480 atau 2.980 rpm pada 50 Hz), 2) jika N_s di bawah 10 pertimbangkan pompa perpindahan positif atau multi-tingkat, 3) pilih radial, mixed, atau aksial sesuai rentang N_s.</p>
-  <h4>Contoh &amp; latihan</h4><p>Contoh: nilai N_s = 4,2 pada BFP satu tingkat menandakan kebutuhan multi-tingkat (10 tingkat → N_s = 23,6 radial), sementara pompa air pendingin berkapasitas besar menghasilkan N_s = 177,3 (aliran campuran/aksial). Latihan: hitung N_s untuk pompa air bersih Q=0,05 m^3/s, H=40 m, dan N=2.950 rpm.</p>
+  <h4>Contoh &amp; latihan</h4><p>Contoh: pompa proses kilang dengan Q = 0,04 m^3/s, H = 55 m, dan N = 2.950 rpm menghasilkan N_s = 29,2 (tipe sentrifugal radial satu tingkat). Latihan: hitung N_s untuk pompa air bersih Q=0,05 m^3/s, H=40 m, dan N=2.950 rpm (kunci: 41,5).</p>
   <h4>Batas Cakupan</h4><p>Tidak membahas pompa jet, pompa vakum cincin cair, maupun pompa elektromagnetik khusus.</p>
   <h4>Keterkaitan</h4><p>Menyederhanakan konsep N_s dari Bab 2 menjadi alat bantu meja kerja.</p>
   <h4>Kesalahan umum</h4><p>Memilih jumlah tingkat pompa hanya berdasarkan tebakan katalog tanpa memeriksa apakah N_s per tingkat berada di pita efisiensi tinggi.</p>
@@ -1338,7 +1338,7 @@
   <p><strong>Brief:</strong></p>
   <h4>Tujuan</h4><p>Menyajikan peta rujukan tepercaya bagi pembaca yang ingin mendalami hidrolik lanjut, rotordinamika, atau standar uji industri.</p>
   <h4>Poin bahasan</h4><p>Peran masing-masing buku rujukan utama: Karassik et al. (2008) untuk praktik pompa dan LCC, Dixon &amp; Hall (2013) untuk termodinamika turbomachinery, serta Gülich (2020) untuk hidrolik pompa sentrifugal.</p>
-  <h4>Definisi &amp; notasi</h4><p>Daftar pustaka terverifikasi (edisi dan ISBN); lihat bagian Daftar Pustaka di akhir berkas.</p>
+  <h4>Definisi &amp; notasi</h4><p>Daftar pustaka terverifikasi (edisi dan ISBN); lihat bagian Peta Sumber Primer &amp; Daftar Pustaka di awal berkas.</p>
   <h4>Rumus &amp; prosedur</h4><p>Langkah 1) gunakan Karassik et al. (2008) saat memerlukan panduan praktis instalasi dan operasi pompa, 2) rujuk Dixon &amp; Hall (2013) untuk penurunan head politropik kompresor dan turbin, 3) rujuk Gülich (2020) untuk detail kavitasi dan gaya aksial impeller.</p>
   <h4>Contoh &amp; latihan</h4><p>Contoh: ketika harus memeriksa rumus koreksi viskositas atau batas keausan celah cincin aus secara mendetail, pembaca dapat langsung merujuk bab relevan pada Gülich (2020) atau Karassik et al. (2008). Latihan: tentukan buku rujukan mana yang paling tepat bila Anda ingin menghitung efisiensi politropik kompresor gas.</p>
   <h4>Batas Cakupan</h4><p>Tidak menggantikan dokumen standar resmi berbayar terbaru dari organisasi API, ASME, atau ISO.</p>
