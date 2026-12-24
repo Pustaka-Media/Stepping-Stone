@@ -27,7 +27,7 @@
   </ul>
 
   <h4>Definisi &amp; notasi</h4>
-  <p>Standar keselamatan refrigerasi menerjemahkan risiko fisika-kimia refrigeran menjadi batas teknis terukur yang melindungi penghuni gedung dan teknisi.</p>
+  <p>Standar keselamatan refrigerasi menerjemahkan risiko fisika-kimia refrigeran menjadi batas teknis terukur yang melindungi penghuni gedung dan teknisi. Notasi cakupan: T_op (derajat C) suhu operasi, P_max (bar(g)) tekanan desain maksimum, dan m_ref (kg) massa muatan refrigeran yang menjadi pemicu kewajiban pasal keselamatan.</p>
 
   <h4>Rumus &amp; prosedur</h4>
   <p>Hierarki: ISO 5149-1 (Definisi/Klasifikasi) -> 5149-2 (Desain/Uji) -> 5149-3 (Lokasi/Ruang Mesin) -> 5149-4 (Operasi/Pemulihan).</p>
@@ -38,7 +38,7 @@
   </ol>
 
   <h4>Contoh &amp; latihan</h4>
-  <p>Latihan: Seorang manajer proyek mengubah sistem R-410A (A1) menjadi R-32 (A2L) pada gedung perkantoran eksisting. Apakah kajian ulang kepatuhan ASHRAE 15 atau ISO 5149 wajib dilakukan? Kunci jawaban: Ya, karena kedua standar secara eksplisit berlaku pula pada konversi refrigeran sistem eksisting.</p>
+  <p>Contoh: Sebuah chiller rumah sakit memiliki m_ref = 120 kg R-134a pada P_max = 16 bar(g). Sesuai hierarki ASHRAE 15 dan ISO 5149, nilai m_ref yang melebihi batas ruang hunian wajib mengaktifkan ketentuan ruang mesin khusus. Latihan: Seorang manajer proyek mengubah sistem R-410A (A1) menjadi R-32 (A2L) pada gedung perkantoran eksisting. Apakah kajian ulang kepatuhan ASHRAE 15 atau ISO 5149 wajib dilakukan? Kunci jawaban: Ya, karena kedua standar secara eksplisit berlaku pula pada konversi refrigeran sistem eksisting.</p>
 
   <h4>Batas Cakupan</h4>
   <p>Regulasi lokal/daerah (AHJ) selalu menentukan versi edisi mana yang berkekuatan hukum di suatu negara.</p>
@@ -69,7 +69,7 @@
   </ul>
 
   <h4>Definisi &amp; notasi</h4>
-  <p>Pembagian empat bagian pada ISO 5149 memisahkan tanggung jawab perancang, kontraktor instalasi, pemilik gedung, dan teknisi pemeliharaan.</p>
+  <p>Pembagian empat bagian pada ISO 5149 memisahkan tanggung jawab perancang, kontraktor instalasi, pemilik gedung, dan teknisi pemeliharaan. Notasi struktur seri: ISO 5149-1 (definisi & klasifikasi), -2 (desain & uji), -3 (site instalasi), -4 (operasi & recovery); setiap dokumen memiliki edisi tahun (2014) dan ruang lingkup pasal terpisah.</p>
 
   <h4>Rumus &amp; prosedur</h4>
   <p>Siklus hidup: Bagian 1 (Konsep) -> Bagian 2 (Pabrik/Uji) -> Bagian 3 (Bangunan) -> Bagian 4 (Operasi/Servis).</p>
@@ -80,7 +80,7 @@
   </ol>
 
   <h4>Contoh &amp; latihan</h4>
-  <p>Latihan: Manakah bagian ISO 5149 yang dijadikan rujukan utama saat menentukan jumlah bukaan ventilasi dan posisi detektor kebocoran di ruang chiller bawah tanah? Kunci jawaban: ISO 5149-3 (Installation site).</p>
+  <p>Contoh: Bila proyek memiliki total 4 dokumen desain (perhitungan muatan, uji tekan, tata letak ruang mesin, SOP recovery), maka pemetaannya masing-masing merujuk ke Bagian 1, 2, 3, dan 4 ISO 5149 (rasio 1 bagian per tahap siklus hidup). Latihan: Manakah bagian ISO 5149 yang dijadikan rujukan utama saat menentukan jumlah bukaan ventilasi dan posisi detektor kebocoran di ruang chiller bawah tanah? Kunci jawaban: ISO 5149-3 (Installation site).</p>
 
   <h4>Batas Cakupan</h4>
   <p>Refrigeran yang tidak tercantum di ISO 817 tidak tercakup dalam ISO 5149-1.</p>
@@ -111,7 +111,7 @@
   </ul>
 
   <h4>Definisi &amp; notasi</h4>
-  <p>ASHRAE 34 dan ISO 817 berfungsi sebagai kamus risiko zat, sementara ASHRAE 15 dan ISO 5149 berfungsi sebagai buku aturan penempatan zat tersebut di bangunan.</p>
+  <p>ASHRAE 34 dan ISO 817 berfungsi sebagai kamus risiko zat, sementara ASHRAE 15 dan ISO 5149 berfungsi sebagai buku aturan penempatan zat tersebut di bangunan. Kode kelas ASHRAE 34 / ISO 817: huruf toksisitas (A = rendah, B = tinggi) dan angka/huruf nyala (1 = tidak menyala, 2L = rendah lambat, 2 = rendah, 3 = tinggi); contoh R-32 = A2L, R-290 = A3, R-717 = B2L.</p>
 
   <h4>Rumus &amp; prosedur</h4>
   <p>Klasifikasi: [Toksisitas A/B] + [Flammabilitas 1 / 2L / 2 / 3].</p>
@@ -122,7 +122,7 @@
   </ol>
 
   <h4>Contoh &amp; latihan</h4>
-  <p>Latihan: Suatu refrigeran baru memiliki OEL = 500 ppm dan kecepatan rambat nyala 0,015 m/s (seperti HFO-1234yf). Apa kelas keselamatannya menurut ASHRAE 34-2024? Kunci jawaban: Kelas A2L (toksisitas rendah karena OEL di atas 400 ppm, mudah terbakar ringan karena kecepatan bakar di bawah 0,1 m/s).</p>
+  <p>Contoh: Suatu fasilitas mengoperasikan 3 unit: Unit 1 (R-410A, A1), Unit 2 (R-32, A2L), Unit 3 (R-717, B2L). Hanya 1 dari 3 unit (33,3 persen) yang bebas dari syarat proteksi nyala maupun toksisitas tinggi. Latihan: Suatu refrigeran baru memiliki OEL = 500 ppm dan kecepatan rambat nyala 0,015 m/s (seperti HFO-1234yf). Apa kelas keselamatannya menurut ASHRAE 34-2024? Kunci jawaban: Kelas A2L (toksisitas rendah karena OEL di atas 400 ppm, mudah terbakar ringan karena kecepatan bakar di bawah 0,1 m/s).</p>
 
   <h4>Batas Cakupan</h4>
   <p>Detail sifat termodinamika refrigeran tetap merujuk pada Buku 50.</p>
@@ -153,7 +153,7 @@
   </ul>
 
   <h4>Definisi &amp; notasi</h4>
-  <p>Kepatuhan rekayasa profesional selalu menggabungkan praktik terbaik internasional dengan mandat hukum lokal yang berlaku di lokasi proyek.</p>
+  <p>Kepatuhan rekayasa profesional selalu menggabungkan praktik terbaik internasional dengan mandat hukum lokal yang berlaku di lokasi proyek. Notasi hierarki hukum: P_batas = min(P_standar_internasional, P_regulasi_nasional); bila standar nasional (SNI/permen) menetapkan batas lebih ketat maka nilai terkecil wajib digunakan.</p>
 
   <h4>Rumus &amp; prosedur</h4>
   <p>Aturan pilih: nilai_teraman = max(ketentuan_lokal, standar_internasional).</p>
@@ -164,7 +164,7 @@
   </ol>
 
   <h4>Contoh &amp; latihan</h4>
-  <p>Latihan: Jika pedoman lokal mensyaratkan ventilasi ruang mesin minimal 6 ACH sementara standar internasional mensyaratkan 8 ACH untuk muatan tertentu, nilai mana yang harus dirancang? Kunci jawaban: Minimal 8 ACH (memilih ketentuan yang paling ketat demi keselamatan).</p>
+  <p>Contoh: Jika standar referensi internasional mengizinkan ambang kebocoran tahunan 15 persen tetapi regulasi nasional mewajibkan maksimal 10 persen, maka batas kepatuhan proyek adalah min(15, 10) = 10 persen per tahun. Latihan: Jika pedoman lokal mensyaratkan ventilasi ruang mesin minimal 6 ACH sementara standar internasional mensyaratkan 8 ACH untuk muatan tertentu, nilai mana yang harus dirancang? Kunci jawaban: Minimal 8 ACH (memilih ketentuan yang paling ketat demi keselamatan).</p>
 
   <h4>Batas Cakupan</h4>
   <p>Nomor dan edisi SNI nasional harus selalu diverifikasi terhadap terbitan resmi BSN terkini sebelum tender.</p>
@@ -195,7 +195,7 @@
   </ul>
 
   <h4>Definisi &amp; notasi</h4>
-  <p>Pemetaan empat bahaya utama membantu perancang memprioritaskan investasi sensor, ventilasi, dan pelepas tekanan secara proporsional.</p>
+  <p>Pemetaan empat bahaya utama membantu perancang memprioritaskan investasi sensor, ventilasi, dan pelepas tekanan secara proporsional. Skor pemetaan risiko R_risiko = Kemungkinan (1-5) x Dampak (1-5); batas buku memisahkan kepatuhan keselamatan (Buku 60) dari metrik efisiensi COP/EER (Buku 59) dan siklus daya (Buku 61).</p>
 
   <h4>Rumus &amp; prosedur</h4>
   <p>Risk = Kemungkinan_Kebocoran x Tingkat_Keparahan (Asfiksia / Toksik / Api / Tekanan).</p>
@@ -206,7 +206,7 @@
   </ol>
 
   <h4>Contoh &amp; latihan</h4>
-  <p>Latihan: Mengapa refrigeran kelas A1 yang tidak beracun dan tidak mudah terbakar tetap berbahaya bila bocor dalam jumlah besar di ruang mesin bawah tanah tertutup? Kunci jawaban: Karena uap refrigeran lebih berat dari udara sehingga mengumpul di lantai dan menggeser oksigen, menimbulkan risiko asfiksia fatal.</p>
+  <p>Contoh: Kebocoran amonia di ruang tertutup diberi skor Kemungkinan 2 dan Dampak 5 sehingga R_risiko = 2 x 5 = 10 (prioritas tinggi wajib kontrol teknis aktif). Latihan: Mengapa refrigeran kelas A1 yang tidak beracun dan tidak mudah terbakar tetap berbahaya bila bocor dalam jumlah besar di ruang mesin bawah tanah tertutup? Kunci jawaban: Karena uap refrigeran lebih berat dari udara sehingga mengumpul di lantai dan menggeser oksigen, menimbulkan risiko asfiksia fatal.</p>
 
   <h4>Batas Cakupan</h4>
   <p>Fokus pada bahaya spesifik sistem refrigerasi, bukan K3 kelistrikan umum gedung.</p>
@@ -244,7 +244,7 @@
   </ul>
 
   <h4>Definisi &amp; notasi</h4>
-  <p>Klasifikasi hunian menilai seberapa cepat dan mandiri penghuni gedung dapat menyelamatkan diri jika terjadi kebocoran refrigeran besar.</p>
+  <p>Klasifikasi hunian menilai seberapa cepat dan mandiri penghuni gedung dapat menyelamatkan diri jika terjadi kebocoran refrigeran besar. Kategori hunian ASHRAE 15: institutional, public assembly, residential, commercial, large mercantile, dan industrial; kepadatan orang n_orang/m2 memengaruhi ketatnya batas muatan.</p>
 
   <h4>Rumus &amp; prosedur</h4>
   <p>Urutan ketatnya aturan: Institusional > Publik/Residensial/Komersial > Industri terbatas.</p>
@@ -255,7 +255,7 @@
   </ol>
 
   <h4>Contoh &amp; latihan</h4>
-  <p>Latihan: Mengapa ruang rawat inap rumah sakit dikenakan batas muatan refrigeran jauh lebih ketat (sering faktor 0,5 kali) dibanding kantor komersial biasa? Kunci jawaban: Karena pasien tidak mampu mengevakuasi diri secara mandiri saat terjadi kebocoran gas atau alarm berbunyi.</p>
+  <p>Contoh: Ruang rapat seluas 60 m2 dengan 30 kursi memiliki kepadatan 30 / 60 = 0,50 orang/m2; kategori ini diperlakukan sebagai hunian komersial/publik yang melarang penempatan mesin pendingin terbuka tanpa proteksi. Latihan: Mengapa ruang rawat inap rumah sakit dikenakan batas muatan refrigeran jauh lebih ketat (sering faktor 0,5 kali) dibanding kantor komersial biasa? Kunci jawaban: Karena pasien tidak mampu mengevakuasi diri secara mandiri saat terjadi kebocoran gas atau alarm berbunyi.</p>
 
   <h4>Batas Cakupan</h4>
   <p>Gedung multifungsi mengikuti aturan klasifikasi paling ketat pada zona yang terdampak kebocoran.</p>
@@ -286,7 +286,7 @@
   </ul>
 
   <h4>Definisi &amp; notasi</h4>
-  <p>Pemisahan fisik antara pipa refrigeran dan ruang kerja adalah lapisan pertahanan keselamatan pertama dalam ISO 5149.</p>
+  <p>Pemisahan fisik antara pipa refrigeran dan ruang kerja adalah lapisan pertahanan keselamatan pertama dalam ISO 5149. Kelas lokasi ISO 5149-1: I (seluruh peralatan dalam ruang hunian), II (kompresor di luar/ruang mesin), III (seluruh sistem di luar/ruang mesin), IV (penutup berventilasi khusus).</p>
 
   <h4>Rumus &amp; prosedur</h4>
   <p>Kelas lokasi: I (Di ruang) -> II (Terpisah sebagian) -> III (Ruang mesin/luar) -> IV (Kabinet).</p>
@@ -297,7 +297,7 @@
   </ol>
 
   <h4>Contoh &amp; latihan</h4>
-  <p>Latihan: Sebuah chiller sentrifugal diletakkan di atap gedung terbuka dan hanya memompa air dingin (secondary loop) ke dalam gedung kantor. Masuk kelas lokasi manakah sistem tersebut? Kunci jawaban: Kelas III (seluruh komponen refrigeran terpisah di luar ruang berpenghuni).</p>
+  <p>Contoh: Chiller rooftop berkapasitas 300 kW dengan kompresor dan kondensor di luar gedung serta hanya pipa air dingin masuk ke lantai kantor termasuk Kelas III (0 kg refrigeran di ruang hunian). Latihan: Sebuah chiller sentrifugal diletakkan di atap gedung terbuka dan hanya memompa air dingin (secondary loop) ke dalam gedung kantor. Masuk kelas lokasi manakah sistem tersebut? Kunci jawaban: Kelas III (seluruh komponen refrigeran terpisah di luar ruang berpenghuni).</p>
 
   <h4>Batas Cakupan</h4>
   <p>Sistem VRF (Variable Refrigerant Flow) dengan unit outdoor di atap dan evaporator di kamar termasuk Kelas II.</p>
@@ -328,7 +328,7 @@
   </ul>
 
   <h4>Definisi &amp; notasi</h4>
-  <p>Kategori akses memisahkan perlindungan bagi masyarakat awam yang tidak terlatih dari pekerja teknis yang memahami risiko refrigeran.</p>
+  <p>Kategori akses memisahkan perlindungan bagi masyarakat awam yang tidak terlatih dari pekerja teknis yang memahami risiko refrigeran. Kategori akses ISO 5149-1: a (akses umum tanpa izin), b (akses terawasi/terlatih), c (akses khusus hanya personel berwenang); luas lantai A (m2) menentukan kapasitas ruang.</p>
 
   <h4>Rumus &amp; prosedur</h4>
   <p>Kategori: a (Umum) < b (Diawasi) < c (Khusus personel berwenang) dalam kelonggaran muatan.</p>
@@ -339,7 +339,7 @@
   </ol>
 
   <h4>Contoh &amp; latihan</h4>
-  <p>Latihan: Sebuah supermarket umum dan ruang pendingin industri tertutup sama-sama memakai refrigeran A2L. Manakah yang memiliki kategori akses lebih ketat? Kunci jawaban: Supermarket (Kategori a, akses umum publik), sedangkan ruang industri tertutup masuk kategori b atau c.</p>
+  <p>Contoh: Lobi hotel seluas 250 m2 diakses tamu secara bebas masuk kategori a, sedangkan ruang mesin chiller 40 m2 yang terkunci masuk kategori c (rasio area terbatas 40 / 290 = 13,8 persen). Latihan: Sebuah supermarket umum dan ruang pendingin industri tertutup sama-sama memakai refrigeran A2L. Manakah yang memiliki kategori akses lebih ketat? Kunci jawaban: Supermarket (Kategori a, akses umum publik), sedangkan ruang industri tertutup masuk kategori b atau c.</p>
 
   <h4>Batas Cakupan</h4>
   <p>Wajib menganggap area dengan pintu yang tidak dikunci bagi pengunjung sebagai Kategori a.</p>
@@ -370,7 +370,7 @@
   </ul>
 
   <h4>Definisi &amp; notasi</h4>
-  <p>Istilah probabilitas tinggi dan rendah pada ASHRAE 15 menilai peluang kebocoran refrigeran mencapai paru-paru penghuni, bukan mutu manufaktur alat.</p>
+  <p>Istilah probabilitas tinggi dan rendah pada ASHRAE 15 menilai peluang kebocoran refrigeran mencapai paru-paru penghuni, bukan mutu manufaktur alat. Sistem probabilitas tinggi (direct expansion/VRF di ruang hunian) memiliki faktor risiko kebocoran langsung ke udara dalam; sistem probabilitas rendah (chiller air/glikol) memisahkan refrigeran dari udara hunian.</p>
 
   <h4>Rumus &amp; prosedur</h4>
   <p>Direct Expansion (DX) -> Probabilitas Tinggi ; Indirect Chilled Water -> Probabilitas Rendah.</p>
@@ -381,7 +381,7 @@
   </ol>
 
   <h4>Contoh &amp; latihan</h4>
-  <p>Latihan: Mengapa hotel bertingkat tinggi yang memakai chiller sentrifugal R-1233zd(E) memiliki risiko paparan penghuni jauh lebih kecil daripada sistem ekspansi langsung? Kunci jawaban: Karena seluruh muatan refrigeran terkonsentrasi di ruang chiller, sementara yang masuk ke kamar hanya air dingin non-berbahaya.</p>
+  <p>Contoh: Gedung 5 lantai memakai VRF (80 kg R-410A di pipa dalam) berisiko langsung ke kamar; konversi ke chiller tidak langsung menurunkan massa refrigeran di zona hunian dari 80 kg menjadi 0 kg (penurunan 100 persen). Latihan: Mengapa hotel bertingkat tinggi yang memakai chiller sentrifugal R-1233zd(E) memiliki risiko paparan penghuni jauh lebih kecil daripada sistem ekspansi langsung? Kunci jawaban: Karena seluruh muatan refrigeran terkonsentrasi di ruang chiller, sementara yang masuk ke kamar hanya air dingin non-berbahaya.</p>
 
   <h4>Batas Cakupan</h4>
   <p>Tetap periksa risiko kebocoran ke penukar panas air jika air dingin terhubung ke tangki terbuka.</p>
@@ -412,7 +412,7 @@
   </ul>
 
   <h4>Definisi &amp; notasi</h4>
-  <p>Volume ruangan terkecil adalah penyebut terpenting dalam perhitungan konsentrasi; satu kamar tidur kecil sering membatasi kapasitas seluruh sistem VRF.</p>
+  <p>Volume ruangan terkecil adalah penyebut terpenting dalam perhitungan konsentrasi; satu kamar tidur kecil sering membatasi kapasitas seluruh sistem VRF. Volume efektif V_eff (m3) = A_lantai (m2) x h_efektif (m) dikurangi volume halangan permanen V_halangan (m3); h_efektif dibatasi tinggi plafon atau ambang atas ruang sesuai standar.</p>
 
   <h4>Rumus &amp; prosedur</h4>
   <p>Konsentrasi_bocoran = m_sirkuit / V_ruang_terkecil [kg/m^3].</p>
@@ -423,7 +423,7 @@
   </ol>
 
   <h4>Contoh &amp; latihan</h4>
-  <p>Latihan: Sebuah sirkuit VRF memiliki muatan 12 kg dan terhubung ke beberapa ruangan dengan ruangan terkecil berukuran 4 m x 3 m x 2,5 m. Hitung konsentrasi maksimum teoritis bila seluruh muatan bocor ke ruangan terkecil. Kunci jawaban: V = 4 * 3 * 2,5 = 30 m^3; C = 12 / 30 = 0,40 kg/m^3.</p>
+  <p>Contoh: Kamar berukuran 5 m x 4 m x 2,6 m dengan lemari tanam permanen V_halangan = 2,0 m3 memiliki V_eff = (5 x 4 x 2,6) - 2,0 = 52,0 - 2,0 = 50,0 m3. Latihan: Sebuah sirkuit VRF memiliki muatan 12 kg dan terhubung ke beberapa ruangan dengan ruangan terkecil berukuran 4 m x 3 m x 2,5 m. Hitung konsentrasi maksimum teoritis bila seluruh muatan bocor ke ruangan terkecil. Kunci jawaban: V = 4 * 3 * 2,5 = 30 m^3; C = 12 / 30 = 0,40 kg/m^3.</p>
 
   <h4>Batas Cakupan</h4>
   <p>Tinggi efektif perhitungan muatan refrigeran mudah terbakar sering dibatasi pada ketinggian pemasangan tertentu.</p>
@@ -461,7 +461,7 @@
   </ul>
 
   <h4>Definisi &amp; notasi</h4>
-  <p>RCL adalah satu angka penjaga gawang terpadu yang otomatis memilih bahaya mana yang muncul paling awal saat kebocoran terjadi.</p>
+  <p>RCL adalah satu angka penjaga gawang terpadu yang otomatis memilih bahaya mana yang muncul paling awal saat kebocoran terjadi. RCL (kg/m3 atau ppm) = min(ATEL, ODL, FCL); ATEL = Acute Toxicity Exposure Limit, ODL = Oxygen Deprivation Limit, FCL = Flammable Concentration Limit.</p>
 
   <h4>Rumus &amp; prosedur</h4>
   <p>RCL = min(ATEL, ODL, FCL).</p>
@@ -472,7 +472,7 @@
   </ol>
 
   <h4>Contoh &amp; latihan</h4>
-  <p>Latihan: Suatu refrigeran memiliki ATEL = 0,42 kg/m^3, ODL = 0,30 kg/m^3, dan FCL = 0,10 kg/m^3. Berapakah nilai RCL refrigeran tersebut? Kunci jawaban: RCL = min(0,42; 0,30; 0,10) = 0,10 kg/m^3 (dibatasi oleh sifat mudah terbakar).</p>
+  <p>Contoh: Jika suatu refrigeran memiliki ATEL = 0,50 kg/m3, ODL = 0,44 kg/m3, dan tidak mudah terbakar (FCL tidak berlaku), maka RCL = min(0,50; 0,44) = 0,44 kg/m3. Latihan: Suatu refrigeran memiliki ATEL = 0,42 kg/m^3, ODL = 0,30 kg/m^3, dan FCL = 0,10 kg/m^3. Berapakah nilai RCL refrigeran tersebut? Kunci jawaban: RCL = min(0,42; 0,30; 0,10) = 0,10 kg/m^3 (dibatasi oleh sifat mudah terbakar).</p>
 
   <h4>Batas Cakupan</h4>
   <p>Selalu ambil nilai RCL dari edisi terbaru tabel ASHRAE 34.</p>
@@ -503,7 +503,7 @@
   </ul>
 
   <h4>Definisi &amp; notasi</h4>
-  <p>Perbedaan besar nilai LFL menjelaskan mengapa propana (R-290) dibatasi pada ratusan gram di dalam ruangan sedangkan R-32 dapat mencapai beberapa kilogram.</p>
+  <p>Perbedaan besar nilai LFL menjelaskan mengapa propana (R-290) dibatasi pada ratusan gram di dalam ruangan sedangkan R-32 dapat mencapai beberapa kilogram. LFL (Lower Flammability Limit, dalam persen volume atau kg/m3) adalah batas konsentrasi nyala bawah; M (kg/kmol) massa molar refrigeran; V_m = 24,45 m3/kmol volume molar udara pada 25 derajat C dan 1 atm.</p>
 
   <h4>Rumus &amp; prosedur</h4>
   <p>C_kg_m3 = (% vol / 100) * (M_kg_kmol / 24,45).</p>
@@ -514,7 +514,7 @@
   </ol>
 
   <h4>Contoh &amp; latihan</h4>
-  <p>Latihan: Hitung perkiraan LFL dalam kg/m^3 untuk R-290 (propana, M = 44,1 kg/kmol) bila LFL = 2,1 persen volume. Kunci jawaban: (2,1 / 100) * (44,1 / 0,02445) = 0,021 * 1803,7? Koreksi satuan: 24,45 m^3/kmol, jadi (2,1/100) * (44,1 / 24,45) = 0,0379 kg/m^3 (tepat 0,038 kg/m^3!).</p>
+  <p>Contoh: R-32 memiliki M = 52,02 kg/kmol dan LFL = 14,4 persen volume; maka LFL massa = (14,4 / 100) x (52,02 / 24,45) = 0,306 kg/m3 (sering dibulatkan 0,307 kg/m3). Latihan: Hitung perkiraan LFL dalam kg/m^3 untuk R-290 (propana, M = 44,1 kg/kmol) bila LFL = 2,1 persen volume. Kunci jawaban: (2,1 / 100) * (44,1 / 24,45) = 0,0379 kg/m^3 (dibulatkan 0,038 kg/m^3) (tepat 0,038 kg/m^3!).</p>
 
   <h4>Batas Cakupan</h4>
   <p>Gunakan suhu standar 25 C dan 1 atm untuk volume molar 24,45 m^3/kmol.</p>
@@ -545,7 +545,7 @@
   </ul>
 
   <h4>Definisi &amp; notasi</h4>
-  <p>Membedakan OEL (bekerja harian 8 jam) dari ATEL (evakuasi darurat singkat) mencegah salah tafsir saat menyetel ambang alarm detektor gas.</p>
+  <p>Membedakan OEL (bekerja harian 8 jam) dari ATEL (evakuasi darurat singkat) mencegah salah tafsir saat menyetel ambang alarm detektor gas. ODL (Oxygen Deprivation Limit, kg/m3) adalah batas yang menjaga kadar oksigen ruangan tetap di atas 19,5 persen volume; O2_normal = 20,9 persen volume.</p>
 
   <h4>Rumus &amp; prosedur</h4>
   <p>Penurunan O2 ke 16% -> fraksi volume refrigeran sekitar (20,9 - 16) / 20,9 = 23,4 persen.</p>
@@ -556,7 +556,7 @@
   </ol>
 
   <h4>Contoh &amp; latihan</h4>
-  <p>Latihan: Jika sebuah ruang tertutup berisi udara normal tercampur kebocoran gas inert hingga konsentrasi gas mencapai 20 persen volume, berapa sisa persen volume oksigen di ruangan tersebut? Kunci jawaban: 20,9 persen * (1 - 0,20) = 16,7 persen O2.</p>
+  <p>Contoh: Bila kebocoran menggeser konsentrasi gas menjadi 10 persen volume (0,10), perkiraan sisa oksigen adalah 20,9 x (1 - 0,10) = 18,81 persen, yang sudah berada di bawah ambang aman 19,5 persen. Latihan: Jika sebuah ruang tertutup berisi udara normal tercampur kebocoran gas inert hingga konsentrasi gas mencapai 20 persen volume, berapa sisa persen volume oksigen di ruangan tersebut? Kunci jawaban: 20,9 persen * (1 - 0,20) = 16,7 persen O2.</p>
 
   <h4>Batas Cakupan</h4>
   <p>Pengukuran sensor oksigen wajib ditempatkan dekat lantai untuk gas yang lebih berat dari udara.</p>
@@ -587,7 +587,7 @@
   </ul>
 
   <h4>Definisi &amp; notasi</h4>
-  <p>Mengetahui apakah gas refrigeran jatuh ke lantai atau naik ke atap adalah aturan emas pertama penempatan detektor gas dan corong exhaust fan.</p>
+  <p>Mengetahui apakah gas refrigeran jatuh ke lantai atau naik ke atap adalah aturan emas pertama penempatan detektor gas dan corong exhaust fan. Densitas uap relatif d_r = M_gas / M_udara, dengan M_udara = 28,97 kg/kmol. Nilai d_r > 1,0 menunjukkan uap lebih berat dari udara (mengendap di lantai); d_r < 1,0 naik ke plafon.</p>
 
   <h4>Rumus &amp; prosedur</h4>
   <p>Rasio berat relatif = M_refrigeran / 28,97 (>1 turun ke lantai; <1 naik ke plafon).</p>
@@ -598,7 +598,7 @@
   </ol>
 
   <h4>Contoh &amp; latihan</h4>
-  <p>Latihan: Sebuah ruang mesin memakai chiller R-717 (amonia, M = 17,03 g/mol) sementara ruang sebelahnya memakai R-134a (M = 102 g/mol). Di mana posisi pemasangan detektor masing-masing ruangan? Kunci jawaban: Detektor R-717 dipasang tinggi dekat langit-langit; detektor R-134a dipasang rendah dekat lantai (sekitar 0,3 m).</p>
+  <p>Contoh: R-410A (M rata-rata 72,58 kg/kmol) memiliki d_r = 72,58 / 28,97 = 2,51 (sangat berat, menumpuk rendah), sedangkan R-717 (17,03 kg/kmol) memiliki d_r = 0,59 (naik ke plafon). Latihan: Sebuah ruang mesin memakai chiller R-717 (amonia, M = 17,03 g/mol) sementara ruang sebelahnya memakai R-134a (M = 102 g/mol). Di mana posisi pemasangan detektor masing-masing ruangan? Kunci jawaban: Detektor R-717 dipasang tinggi dekat langit-langit; detektor R-134a dipasang rendah dekat lantai (sekitar 0,3 m).</p>
 
   <h4>Batas Cakupan</h4>
   <p>Aliran udara kipas yang kuat dapat mengaduk gas tetapi saat listrik mati stratifikasi segera terbentuk.</p>
@@ -629,7 +629,7 @@
   </ul>
 
   <h4>Definisi &amp; notasi</h4>
-  <p>Kesalahan satu faktor 1000 antara ppm dan kg/m^3 saat memprogram panel detektor dapat mematikan seluruh sistem pengaman gedung.</p>
+  <p>Kesalahan satu faktor 1000 antara ppm dan kg/m^3 saat memprogram panel detektor dapat mematikan seluruh sistem pengaman gedung. Konversi baku pada 25 derajat C, 1 atm: C_ppm = C_persen x 10.000; C_kgm3 = (C_ppm / 1.000.000) x (M / 24,45). Satuan ppm = bagian per juta volume.</p>
 
   <h4>Rumus &amp; prosedur</h4>
   <p>C_kg_m3 = C_ppm * M / 24,45e6 (25 C, 1 atm).</p>
@@ -640,7 +640,7 @@
   </ol>
 
   <h4>Contoh &amp; latihan</h4>
-  <p>Latihan: Konversikan konsentrasi R-410A sebesar 1000 ppm (M = 72,58 g/mol) ke satuan kg/m^3 pada 25 C, 1 atm. Kunci jawaban: (1000 * 72,58) / 24,45e6 = 0,00297 kg/m^3 (sekitar 3,0 g/m^3).</p>
+  <p>Contoh: Konsentrasi 0,05 persen volume R-717 (M = 17,03 kg/kmol) setara dengan 0,05 x 10.000 = 500 ppm, atau C_kgm3 = (500 / 1.000.000) x (17,03 / 24,45) = 0,000348 kg/m3. Latihan: Konversikan konsentrasi R-410A sebesar 1000 ppm (M = 72,58 g/mol) ke satuan kg/m^3 pada 25 C, 1 atm. Kunci jawaban: (1000 * 72,58) / 24,45e6 = 0,00297 kg/m^3 (sekitar 3,0 g/m^3).</p>
 
   <h4>Batas Cakupan</h4>
   <p>Untuk suhu ruang mesin yang sangat panas (40 C), sesuaikan volume molar sesuai hukum gas ideal.</p>
@@ -678,7 +678,7 @@
   </ul>
 
   <h4>Definisi &amp; notasi</h4>
-  <p>Perhitungan perkalian sederhana RCL kali volume ruang terkecil langsung menyaring apakah sistem split atau VRF aman dipasang pada suatu bangunan.</p>
+  <p>Perhitungan perkalian sederhana RCL kali volume ruang terkecil langsung menyaring apakah sistem split atau VRF aman dipasang pada suatu bangunan. Muatan maksimum kelas A1: m_max (kg) = RCL (kg/m3) x V_eff (m3), dengan RCL merujuk nilai resmi tabel ASHRAE 34 / ISO 5149-1.</p>
 
   <h4>Rumus &amp; prosedur</h4>
   <p>Komersial: m_max = RCL * V_eff ; Institusional: m_max = 0,5 * RCL * V_eff.</p>
@@ -689,7 +689,7 @@
   </ol>
 
   <h4>Contoh &amp; latihan</h4>
-  <p>Latihan: Kamar hotel kecil berukuran V = 35 m^3 menggunakan sistem VRF R-410A (RCL = 0,44 kg/m^3). Berapa muatan maksimum satu sirkuit yang diizinkan tanpa mitigasi? Kunci jawaban: 0,44 * 35 = 15,4 kg.</p>
+  <p>Contoh: Ruang kantor bervolume V_eff = 100 m3 dengan R-134a (RCL = 0,21 kg/m3) memiliki batas muatan m_max = 0,21 x 100 = 21,0 kg. Latihan: Kamar hotel kecil berukuran V = 35 m^3 menggunakan sistem VRF R-410A (RCL = 0,44 kg/m^3). Berapa muatan maksimum satu sirkuit yang diizinkan tanpa mitigasi? Kunci jawaban: 0,44 * 35 = 15,4 kg.</p>
 
   <h4>Batas Cakupan</h4>
   <p>Gunakan volume ruangan terkecil yang mungkin tertutup rapat.</p>
@@ -720,7 +720,7 @@
   </ul>
 
   <h4>Definisi &amp; notasi</h4>
-  <p>Persamaan pangkat akar luas lantai menangkap sifat uap berat yang menyebar tipis di atas lantai ruangan sebelum sempat bercampur penuh ke langit-langit.</p>
+  <p>Persamaan pangkat akar luas lantai menangkap sifat uap berat yang menyebar tipis di atas lantai ruangan sebelum sempat bercampur penuh ke langit-langit. Rumus dasar ISO 5149-1 untuk muatan A2L/A3: m_max = 2,5 x LFL^(5/4) x h_0 x A^(1/2), dengan h_0 (m) faktor ketinggian pemasangan (0,6 lantai; 1,0 dinding; 1,8 jendela; 2,2 plafon) dan A (m2) luas lantai.</p>
 
   <h4>Rumus &amp; prosedur</h4>
   <p>m_max = 2,5 * (LFL)^(5/4) * h_0 * sqrt(A) [kg].</p>
@@ -731,7 +731,7 @@
   </ol>
 
   <h4>Contoh &amp; latihan</h4>
-  <p>Latihan: Unit AC wall-mounted (h_0 = 1,8 m) menggunakan R-32 (LFL = 0,307 kg/m^3) dipasang di kamar tidur seluas A = 16 m^2. Hitung m_max. Kunci jawaban: 0,307^1,25 = 0,228; sqrt(16) = 4; m_max = 2,5 * 0,228 * 1,8 * 4 = 4,10 kg.</p>
+  <p>Contoh: Untuk R-32 (LFL = 0,307 kg/m3) pada unit dinding (h_0 = 1,8 m) di kamar A = 16 m2: LFL^(1,25) = 0,228; sehingga m_max = 2,5 x 0,228 x 1,8 x 4 = 4,10 kg. Latihan: Unit AC wall-mounted (h_0 = 1,8 m) menggunakan R-32 (LFL = 0,307 kg/m^3) dipasang di kamar tidur seluas A = 16 m^2. Hitung m_max. Kunci jawaban: 0,307^1,25 = 0,228; sqrt(16) = 4; m_max = 2,5 * 0,228 * 1,8 * 4 = 4,10 kg.</p>
 
   <h4>Batas Cakupan</h4>
   <p>Nilai batas praktis ini selalu tidak boleh melebihi batas mutlak standar (m_2 / m_3).</p>
@@ -762,7 +762,7 @@
   </ul>
 
   <h4>Definisi &amp; notasi</h4>
-  <p>QLMV adalah jembatan rekayasa yang memungkinkan penggunaan refrigeran rendah GWP secara aman ketika ruang terlalu sempit untuk batas pasif.</p>
+  <p>QLMV adalah jembatan rekayasa yang memungkinkan penggunaan refrigeran rendah GWP secara aman ketika ruang terlalu sempit untuk batas pasif. QLMV (Quantity Limit with Mechanical Ventilation, kg) = batas muatan lebih tinggi yang diizinkan bila ventilasi mekanis aktif beroperasi otomatis saat kebocoran; laju udara Q_v (m3/s).</p>
 
   <h4>Rumus &amp; prosedur</h4>
   <p>Muatan diizinkan: m_desain <= QLMV * V_eff (dengan syarat ventilasi + alarm aktif).</p>
@@ -773,7 +773,7 @@
   </ol>
 
   <h4>Contoh &amp; latihan</h4>
-  <p>Latihan: Mengapa sebuah unit VRF A2L tidak boleh hanya mengandalkan rumus QLMV tanpa benar-benar memasang detektor gas terkalibrasi di ruang terkait? Kunci jawaban: Karena kelonggaran QLMV hanya sah secara teknis bila ada pengenceran mekanis otomatis yang dipicu oleh sensor kebocoran nyata.</p>
+  <p>Contoh: Sebuah ruang teknis kategori b menaikkan batas muatan dari 10 kg (tanpa ventilasi) menjadi QLMV = 25 kg berkat ventilasi mekanis aktif 0,15 m3/s (kenaikan kapasitas muatan 2,5 kali lipat). Latihan: Mengapa sebuah unit VRF A2L tidak boleh hanya mengandalkan rumus QLMV tanpa benar-benar memasang detektor gas terkalibrasi di ruang terkait? Kunci jawaban: Karena kelonggaran QLMV hanya sah secara teknis bila ada pengenceran mekanis otomatis yang dipicu oleh sensor kebocoran nyata.</p>
 
   <h4>Batas Cakupan</h4>
   <p>Tidak menggantikan kewajiban menjaga sistem tetap kedap kebocoran.</p>
@@ -804,7 +804,7 @@
   </ul>
 
   <h4>Definisi &amp; notasi</h4>
-  <p>Mengecek luas lantai minimum A_min di buku manual adalah pemeriksaan keselamatan 10 detik yang paling penting bagi teknisi pemasang AC.</p>
+  <p>Mengecek luas lantai minimum A_min di buku manual adalah pemeriksaan keselamatan 10 detik yang paling penting bagi teknisi pemasang AC. Luas lantai minimum A_min (m2) = (m_c / (2,5 x LFL^(5/4) x h_0))^2, dengan m_c (kg) muatan refrigeran aktual unit dan h_0 (m) ketinggian pemasangan.</p>
 
   <h4>Rumus &amp; prosedur</h4>
   <p>A_min = [ m_c / (2,5 * LFL^(5/4) * h_0) ]^2 [m^2].</p>
@@ -815,7 +815,7 @@
   </ol>
 
   <h4>Contoh &amp; latihan</h4>
-  <p>Latihan: Unit AC split wall-mounted (h_0 = 1,8 m) memiliki muatan pabrik R-290 (LFL = 0,038 kg/m^3) sebesar m_c = 0,30 kg. Hitung luas lantai minimum A_min. Kunci jawaban: LFL^1,25 = 0,0168; penyebut = 2,5 * 0,0168 * 1,8 = 0,0756; rasio = 0,30/0,0756 = 3,97; A_min = 3,97^2 = 15,8 m^2.</p>
+  <p>Contoh: Unit AC split dinding R-32 bermuatan m_c = 1,2 kg (LFL = 0,307, h_0 = 1,8 m): A_min = (1,2 / (2,5 x 0,228 x 1,8))^2 = (1,2 / 1,026)^2 = 1,37 m2 (namun cek juga batas praktis minimum ruangan pabrikan). Latihan: Unit AC split wall-mounted (h_0 = 1,8 m) memiliki muatan pabrik R-290 (LFL = 0,038 kg/m^3) sebesar m_c = 0,30 kg. Hitung luas lantai minimum A_min. Kunci jawaban: LFL^1,25 = 0,0168; penyebut = 2,5 * 0,0168 * 1,8 = 0,0756; rasio = 0,30/0,0756 = 3,97; A_min = 3,97^2 = 15,8 m^2.</p>
 
   <h4>Batas Cakupan</h4>
   <p>Gunakan nilai tepat dari tabel pabrikan bila unit telah lulus uji khusus IEC 60335-2-40.</p>
@@ -834,39 +834,39 @@
   <p><strong>Brief:</strong></p>
 
   <h4>Tujuan</h4>
-  <p>Memilih satu dari lima opsi rekayasa konkret apabila muatan sirkuit refrigeran melebihi batas maksimum ruangan (ASHRAE, 2024, Standard 15).</p>
+  <p>Menyusun kerangka keputusan dan matriks pemilihan lima opsi rekayasa apabila rasio kelebihan muatan refrigeran melampaui batas ruangan (ASHRAE, 2024, Standard 15).</p>
 
   <h4>Poin bahasan</h4>
   <ul>
-    <li>Opsi 1: bagi satu sistem besar menjadi beberapa sirkuit independen yang lebih kecil (split circuits).</li>
-    <li>Opsi 2: beralih ke sistem tidak langsung (chiller air/glikol dingin).</li>
-    <li>Opsi 3: tambah ventilasi mekanis darurat yang terhubung dengan detektor refrigeran.</li>
-    <li>Opsi 4: pasang katup isolasi otomatis (safety shut-off valves) untuk membatasi jumlah refrigeran yang dapat bocor ke satu kamar.</li>
-    <li>Opsi 5: gabungkan volume ruangan bersebelahan lewat kisi transfer permanen tanpa daun pintu.</li>
+    <li>Opsi 1: pembagian menjadi beberapa sirkuit independen (split circuits).</li>
+    <li>Opsi 2: konversi ke sistem tidak langsung (indirect chiller air/glikol).</li>
+    <li>Opsi 3: penambahan ventilasi mekanis darurat terintegrasi detektor.</li>
+    <li>Opsi 4: pemasangan katup isolasi otomatis (safety shut-off valves).</li>
+    <li>Opsi 5: penggabungan volume ruang lewat kisi transfer permanen.</li>
   </ul>
 
   <h4>Definisi &amp; notasi</h4>
-  <p>Ketika batas muatan terlampaui, perancang tidak perlu membatalkan proyek melainkan menerapkan salah satu dari lima jalur mitigasi resmi standar.</p>
+  <p>Rasio kelebihan muatan R_m = m_desain / m_max (tanpa satuan), di mana m_desain (kg) adalah massa refrigeran rencana dan m_max (kg) adalah batas muatan aman ruang kritis tanpa mitigasi.</p>
 
   <h4>Rumus &amp; prosedur</h4>
-  <p>Hirarki mitigasi: Bagi sirkuit -> Indirect chiller -> Katup shut-off -> Ventilasi + detektor.</p>
+  <p>Kriteria keputusan awal: bila R_m &lt;= 1,00 maka desain lulus tanpa mitigasi tambahan; bila R_m &gt; 1,00 pilih opsi mitigasi paling efisien sesuai tingkat kekritisan ruang.</p>
   <ol>
-    <li>Hitung rasio kelebihan muatan (m_desain / m_max).</li>
-    <li>Evaluasi biaya dan keandalan tiap opsi mitigasi.</li>
-    <li>Dokumentasikan perhitungan ulang bukti kepatuhan pasca-mitigasi.</li>
+    <li>Hitung nilai R_m untuk ruang terkecil yang dilayani sistem.</li>
+    <li>Petakan opsi 1 sampai 5 ke kendala arsitektur, biaya investasi, dan kemudahan perawatan.</li>
+    <li>Verifikasi ulang kepatuhan pasca-mitigasi menggunakan metode rinci pada bab peralatan terkait.</li>
   </ol>
 
   <h4>Contoh &amp; latihan</h4>
-  <p>Latihan: Sebuah proyek hotel memakai VRF 18 kg untuk 12 kamar tidur. Satu kamar terkecil hanya mengizinkan 10 kg. Sebutkan dua solusi paling praktis! Kunci jawaban: (1) Memecah sistem menjadi dua sirkuit terpisah masing-masing 9 kg, atau (2) memasang katup shut-off otomatis yang membatasi kebocoran tiap cabang kamar.</p>
+  <p>Contoh: Sebuah unit display komersial memiliki rencana muatan m_desain = 0,24 kg R-290 sedangkan batas ruang tanpa mitigasi m_max = 0,15 kg. Hitung rasio R_m. Kunci jawaban: R_m = 0,24 / 0,15 = 1,60 (kelebihan 60 persen); solusi ringkas adalah Opsi 1 (membagi menjadi dua sirkuit independen masing-masing 0,12 kg sehingga R_m per sirkuit = 0,80). Latihan: Jika m_desain = 12 kg dan m_max = 8 kg pada sistem komersial terpusat, berapa rasio R_m-nya? Kunci jawaban: R_m = 12 / 8 = 1,50.</p>
 
   <h4>Batas Cakupan</h4>
-  <p>Setiap opsi aktif (katup/ventilasi) memerlukan jadwal pengujian pemeliharaan rutin.</p>
+  <p>Subbab ini dibatasi pada matriks pemilihan tingkat konsep. Seluruh contoh dan perhitungan rinci katup isolasi otomatis, kisi transfer udara, dan ventilasi darurat kamar hotel pada sistem VRF diserahkan sepenuhnya ke Bab 13.B dan Bab 13.C.</p>
 
   <h4>Keterkaitan</h4>
-  <p>Menghubungkan keputusan perancangan di Bab 4 ke desain fisik ruang mesin Bab 5-7.</p>
+  <p>Menindaklanjuti pemeriksaan batas muatan di Bab 4.A-D dan merujuk langsung ke penerapan VRF di Bab 13.B-C.</p>
 
   <h4>Kesalahan umum</h4>
-  <p>Memaksa menggunakan satu sirkuit besar dengan pintu kamar yang selalu bisa dikunci tanpa proteksi tambahan.</p>
+  <p>Langsung memperbesar biaya ke sistem chiller tidak langsung tanpa lebih dulu memeriksa apakah pembagian sirkuit (Opsi 1) sudah menurunkan R_m di bawah 1,00.</p>
 
   </details>
 
@@ -888,7 +888,7 @@
   </ul>
 
   <h4>Definisi &amp; notasi</h4>
-  <p>Satu tabel perbandingan pada ruangan yang identik langsung memperjelas mengapa transisi refrigeran rendah GWP mengubah total strategi desain keselamatan HVAC.</p>
+  <p>Satu tabel perbandingan pada ruangan yang identik langsung memperjelas mengapa transisi refrigeran rendah GWP mengubah total strategi desain keselamatan HVAC. Matriks perbandingan lintas kelas: m_A1 = RCL x V_eff; m_A2L dan m_A3 mengikuti rumus LFL dengan faktor keamanan fraksi LFL lebih ketat.</p>
 
   <h4>Rumus &amp; prosedur</h4>
   <p>Rasio ilustratif pada 40 m^2 (h_0=1,8 m): R-410A (52,8 kg) >> R-32 (6,5 kg) >> R-290 (0,48 kg).</p>
@@ -899,7 +899,7 @@
   </ol>
 
   <h4>Contoh &amp; latihan</h4>
-  <p>Latihan: Berdasarkan perhitungan ruang 40 m^2 di atas, jika kebutuhan dingin kantor memerlukan muatan 2,0 kg refrigeran pada unit wall-mounted tanpa mitigasi tambahan, manakah yang memenuhi syarat? Kunci jawaban: R-410A dan R-32 memenuhi syarat, sedangkan R-290 (maks 0,48 kg) tidak memenuhi syarat tanpa beralih ke chiller luar.</p>
+  <p>Contoh: Pada ruang 40 m3 (A = 16 m2, tinggi 2,5 m, unit dinding h_0 = 1,8 m), batas R-410A (A1, RCL=0,44) adalah 17,6 kg; batas R-32 (A2L, LFL=0,307) sekitar 4,10 kg; batas R-290 (A3, LFL=0,038) sekitar 0,30 kg (rasio A1:A2L:A3 ≈ 58:14:1). Latihan: Berdasarkan perhitungan ruang 40 m^2 di atas, jika kebutuhan dingin kantor memerlukan muatan 2,0 kg refrigeran pada unit wall-mounted tanpa mitigasi tambahan, manakah yang memenuhi syarat? Kunci jawaban: R-410A dan R-32 memenuhi syarat, sedangkan R-290 (maks 0,48 kg) tidak memenuhi syarat tanpa beralih ke chiller luar.</p>
 
   <h4>Batas Cakupan</h4>
   <p>Nilai batas praktis dapat sedikit berbeda antar edisi nasional ASHRAE 15.2 atau IEC 60335-2-40.</p>
@@ -937,7 +937,7 @@
   </ul>
 
   <h4>Definisi &amp; notasi</h4>
-  <p>Ruang mesin refrigerasi adalah ruang isolasi khusus yang mengurung risiko kebocoran besar jauh dari penghuni gedung.</p>
+  <p>Ruang mesin refrigerasi adalah ruang isolasi khusus yang mengurung risiko kebocoran besar jauh dari penghuni gedung. Kewajiban ruang mesin berlaku bila m_ref > m_max ruang hunian atau menggunakan refrigeran Kelas B / sistem kapasitas besar; batas rasio R_m = m_ref / m_max > 1,0.</p>
 
   <h4>Rumus &amp; prosedur</h4>
   <p>Pemicu: m_sirkuit > m_max_hunian ATAU jenis refrigeran berisiko tinggi (misal kelas B).</p>
@@ -948,7 +948,7 @@
   </ol>
 
   <h4>Contoh &amp; latihan</h4>
-  <p>Latihan: Sebuah gedung memiliki chiller air berpendingin R-134a bermuatan 150 kg di lantai basement. Mengapa chiller tersebut wajib ditempatkan di dalam ruang mesin khusus berstandar ASHRAE 15? Kunci jawaban: Karena muatan 150 kg jauh melampaui batas aman ruang berpenghuni biasa sehingga wajib dikurung dan dilengkapi ventilasi serta detektor.</p>
+  <p>Contoh: Sistem pendingin industri memakai 200 kg R-134a untuk ruang proses yang hanya memiliki batas 35 kg (R_m = 200 / 35 = 5,71 > 1,0), sehingga ruang mesin terpisah wajib disediakan. Latihan: Sebuah gedung memiliki chiller air berpendingin R-134a bermuatan 150 kg di lantai basement. Mengapa chiller tersebut wajib ditempatkan di dalam ruang mesin khusus berstandar ASHRAE 15? Kunci jawaban: Karena muatan 150 kg jauh melampaui batas aman ruang berpenghuni biasa sehingga wajib dikurung dan dilengkapi ventilasi serta detektor.</p>
 
   <h4>Batas Cakupan</h4>
   <p>Standar membedakan ruang mesin standar dari ruang mesin khusus (refrigerating machinery room) yang syaratnya lebih ketat.</p>
@@ -979,7 +979,7 @@
   </ul>
 
   <h4>Definisi &amp; notasi</h4>
-  <p>Satu celah terbuka kecil di atas plafon atau di sekitar pipa kabel sudah cukup mematahkan fungsi isolasi seluruh ruang mesin.</p>
+  <p>Satu celah terbuka kecil di atas plafon atau di sekitar pipa kabel sudah cukup mematahkan fungsi isolasi seluruh ruang mesin. Konstruksi rapat gas memiliki rating tahan api T_api (jam, lazimnya 1 atau 2 jam) serta penutup celah pipa (fire stopping) di seluruh penetrasi dinding dan plafon.</p>
 
   <h4>Rumus &amp; prosedur</h4>
   <p>Kriteria pemisah: Kedap gas + Firestop tembusan + Tidak ada aliran udara ke ruang hunian.</p>
@@ -990,7 +990,7 @@
   </ol>
 
   <h4>Contoh &amp; latihan</h4>
-  <p>Latihan: Saat inspeksi ruang chiller baru, ditemukan lubang kabel selebar 15 cm di dinding pembatas menuju koridor lift yang tidak ditutup. Apa risikonya? Kunci jawaban: Saat terjadi kebocoran besar, gas refrigeran dapat menyebar keluar ke koridor lift umum yang dipakai jalur evakuasi penghuni.</p>
+  <p>Contoh: Bila ruang mesin berukuran 8 m x 6 m x 3,5 m (keliling dinding 28 m), total luas permukaan dinding pemisah yang harus memenuhi T_api = 1 jam adalah 28 x 3,5 = 98 m2 (dikurangi luas bukaan pintu/louver). Latihan: Saat inspeksi ruang chiller baru, ditemukan lubang kabel selebar 15 cm di dinding pembatas menuju koridor lift yang tidak ditutup. Apa risikonya? Kunci jawaban: Saat terjadi kebocoran besar, gas refrigeran dapat menyebar keluar ke koridor lift umum yang dipakai jalur evakuasi penghuni.</p>
 
   <h4>Batas Cakupan</h4>
   <p>Nilai ketahanan api jam dinding mengacu pada kode kebakaran bangunan lokal.</p>
@@ -1021,7 +1021,7 @@
   </ul>
 
   <h4>Definisi &amp; notasi</h4>
-  <p>Pintu yang membuka ke luar dan tanpa kunci dari dalam memastikan seorang teknisi yang terpapar kabut gas dapat keluar hanya dengan dorongan tubuh.</p>
+  <p>Pintu yang membuka ke luar dan tanpa kunci dari dalam memastikan seorang teknisi yang terpapar kabut gas dapat keluar hanya dengan dorongan tubuh. Pintu darurat membuka ke arah luar (outward-opening) dengan lebar bersih minimal w_pintu (0,9 m) dan batang dorong panik (panic bar); jarak tempuh keluar d_exit <= 15 m (sesuai kode lokal).</p>
 
   <h4>Rumus &amp; prosedur</h4>
   <p>Syarat pintu: Buka keluar + Self-closing + Tight-fitting + Panic hardware.</p>
@@ -1032,7 +1032,7 @@
   </ol>
 
   <h4>Contoh &amp; latihan</h4>
-  <p>Latihan: Mengapa pintu ruang mesin chiller dilarang menggunakan kunci slot manual di sisi dalam atau membuka ke arah dalam? Kunci jawaban: Teknisi yang pingsan sebagian atau panik akibat kebocoran gas atau ledakan tekanan dapat terjebak karena gagal memutar kunci atau menarik pintu.</p>
+  <p>Contoh: Ruang mesin panjang 18 m x lebar 8 m memiliki diagonal ruang sqrt(18^2 + 8^2) = 19,7 m; karena melebihi batas jarak tempuh tunggal 15 m, maka wajib disediakan dua pintu keluar di sisi berlawanan. Latihan: Mengapa pintu ruang mesin chiller dilarang menggunakan kunci slot manual di sisi dalam atau membuka ke arah dalam? Kunci jawaban: Teknisi yang pingsan sebagian atau panik akibat kebocoran gas atau ledakan tekanan dapat terjebak karena gagal memutar kunci atau menarik pintu.</p>
 
   <h4>Batas Cakupan</h4>
   <p>Rambu peringatan akses terbatas dan nama refrigeran wajib dipasang di sisi luar pintu.</p>
@@ -1063,7 +1063,7 @@
   </ul>
 
   <h4>Definisi &amp; notasi</h4>
-  <p>Mengisolasi sumber api terbuka dan listrik pemantik menghilangkan salah satu sisi segitiga kebakaran sehingga kebocoran kecil tidak berkembang menjadi ledakan.</p>
+  <p>Mengisolasi sumber api terbuka dan listrik pemantik menghilangkan salah satu sisi segitiga kebakaran sehingga kebocoran kecil tidak berkembang menjadi ledakan. Zona bebas api: d_api (m) jarak minimum dari nyala terbuka/permukaan panas; suhu permukaan maksimum T_surf wajib di bawah suhu swasulut (AIT) refrigeran (R-290 AIT ≈ 470 derajat C).</p>
 
   <h4>Rumus &amp; prosedur</h4>
   <p>Tombol E-stop: wajib di luar pintu ruang mesin agar dapat diaktifkan tanpa masuk ke area bocor.</p>
@@ -1074,7 +1074,7 @@
   </ol>
 
   <h4>Contoh &amp; latihan</h4>
-  <p>Latihan: Mengapa sebuah gedung dilarang meletakkan water heater berbahan bakar gas berapi terbuka di sebelah chiller R-32 di dalam ruang mesin yang sama? Kunci jawaban: Karena bila terjadi kebocoran gas R-32 (A2L), api terbuka pada pemanas gas dapat langsung menjadi sumber penyulutan.</p>
+  <p>Contoh: Pemanas listrik atau boiler dengan suhu permukaan 520 derajat C melampaui AIT R-290 (470 derajat C) sebesar +50 K sehingga dilarang berada di dalam satu ruang mesin A3. Latihan: Mengapa sebuah gedung dilarang meletakkan water heater berbahan bakar gas berapi terbuka di sebelah chiller R-32 di dalam ruang mesin yang sama? Kunci jawaban: Karena bila terjadi kebocoran gas R-32 (A2L), api terbuka pada pemanas gas dapat langsung menjadi sumber penyulutan.</p>
 
   <h4>Batas Cakupan</h4>
   <p>Persyaratan klasifikasi zona listrik (ATEX/NEC Class I Div 2) menyesuaikan sifat refrigeran dan ventilasi.</p>
@@ -1105,7 +1105,7 @@
   </ul>
 
   <h4>Definisi &amp; notasi</h4>
-  <p>Kelengkapan sederhana seperti eyewash dan lampu darurat adalah penentu keselamatan nyata saat detik-detik kritis evakuasi atau pertolongan pertama.</p>
+  <p>Kelengkapan sederhana seperti eyewash dan lampu darurat adalah penentu keselamatan nyata saat detik-detik kritis evakuasi atau pertolongan pertama. Pencahayaan darurat minimum E_min (lux, lazimnya 10 lux pada jalur keluar selama >= 60 menit); kapasitas drainase lantai harus mencegah akumulasi air atau bahan kimia berbahaya.</p>
 
   <h4>Rumus &amp; prosedur</h4>
   <p>Checklist pendukung: [Lampu darurat | Drainase/Bund | Eyewash (bila perlu) | Rambu | Jalur bebas].</p>
@@ -1116,7 +1116,7 @@
   </ol>
 
   <h4>Contoh &amp; latihan</h4>
-  <p>Latihan: Mengapa eyewash dan safety shower wajib diletakkan dekat pintu keluar ruang mesin amonia (R-717), bukan di sudut terdalam ruangan? Kunci jawaban: Agar pekerja yang matanya terkena semprotan amonia dapat segera mencapai air pembilas sambil menuju jalan keluar tanpa harus berjalan melewati area bocor.</p>
+  <p>Contoh: Jalur keluar ruang mesin selebar 1,2 m sepanjang 10 m (12 m2) membutuhkan fluks cahaya lampu darurat efektif minimal 12 m2 x 10 lux = 120 lumen pada lantai. Latihan: Mengapa eyewash dan safety shower wajib diletakkan dekat pintu keluar ruang mesin amonia (R-717), bukan di sudut terdalam ruangan? Kunci jawaban: Agar pekerja yang matanya terkena semprotan amonia dapat segera mencapai air pembilas sambil menuju jalan keluar tanpa harus berjalan melewati area bocor.</p>
 
   <h4>Batas Cakupan</h4>
   <p>Pastikan jalur ke eyewash bebas dari halangan pipa atau kardus.</p>
@@ -1154,7 +1154,7 @@
   </ul>
 
   <h4>Definisi &amp; notasi</h4>
-  <p>Ventilasi darurat bertindak sebagai paru-paru pengaman gedung yang mengencerkan dan membuang gas berbahaya ke tempat aman di luar ruangan.</p>
+  <p>Ventilasi darurat bertindak sebagai paru-paru pengaman gedung yang mengencerkan dan membuang gas berbahaya ke tempat aman di luar ruangan. Ventilasi normal menjaga suhu ruang mesin (misal T_ruang <= 40 derajat C), sedangkan ventilasi darurat mengencerkan kebocoran refrigeran dengan laju aliran udara Q_darurat (m3/s atau cfm).</p>
 
   <h4>Rumus &amp; prosedur</h4>
   <p>Operasi: Normal (panas motor) -> Detektor aktif -> Darurat (kapasitas penuh, tekanan negatif).</p>
@@ -1165,7 +1165,7 @@
   </ol>
 
   <h4>Contoh &amp; latihan</h4>
-  <p>Latihan: Mengapa ventilasi darurat harus mampu dikendalikan secara otomatis oleh detektor gas sekaligus secara manual lewat sakelar di luar pintu? Kunci jawaban: Otomatis menjamin respon cepat saat tidak ada teknisi; sakelar manual memungkinkan teknisi menyalakan pembuangan sebelum masuk ruang mesin.</p>
+  <p>Contoh: Bila beban panas kompresor membutuhkan ventilasi normal 0,6 m3/s namun perhitungan kebocoran darurat menuntut 1,8 m3/s, maka rasio kipas darurat terhadap normal adalah 3,0 kali lipat. Latihan: Mengapa ventilasi darurat harus mampu dikendalikan secara otomatis oleh detektor gas sekaligus secara manual lewat sakelar di luar pintu? Kunci jawaban: Otomatis menjamin respon cepat saat tidak ada teknisi; sakelar manual memungkinkan teknisi menyalakan pembuangan sebelum masuk ruang mesin.</p>
 
   <h4>Batas Cakupan</h4>
   <p>Saluran ventilasi darurat wajib terpisah dari sistem tata udara gedung utama.</p>
@@ -1196,7 +1196,7 @@
   </ul>
 
   <h4>Definisi &amp; notasi</h4>
-  <p>Rumus empiris akar/pangkat dua-pertiga memastikan ruang mesin dengan muatan ratusan kilogram tetap memperoleh pengenceran udara yang memadai saat kebocoran.</p>
+  <p>Rumus empiris akar/pangkat dua-pertiga memastikan ruang mesin dengan muatan ratusan kilogram tetap memperoleh pengenceran udara yang memadai saat kebocoran. ASHRAE 15 IP: Q_cfm = 100 x sqrt(G_lb); konversi SI: Q_SI = 0,070 x sqrt(G_kg) dalam m3/s, di mana G adalah massa refrigeran terbesar dalam satu sistem tunggal.</p>
 
   <h4>Rumus &amp; prosedur</h4>
   <p>ISO 5149-3: Q_darurat = 0,014 * m^(2/3) [m^3/s] ; ASHRAE 15 (IP): Q = 100 * sqrt(G) [cfm].</p>
@@ -1207,7 +1207,7 @@
   </ol>
 
   <h4>Contoh &amp; latihan</h4>
-  <p>Latihan: Ruang mesin memiliki sistem terbesar bermuatan m = 125 kg. Hitung debit ventilasi darurat Q menurut rumus ISO 5149-3. Kunci jawaban: 125^(2/3) = 25; Q = 0,014 * 25 = 0,35 m^3/s (setara 1260 m^3/h).</p>
+  <p>Contoh: Untuk sistem tunggal bermuatan G_kg = 225 kg, laju ventilasi darurat minimum adalah Q_SI = 0,070 x sqrt(225) = 0,070 x 15 = 1,05 m3/s (setara 3.780 m3/jam). Latihan: Ruang mesin memiliki sistem terbesar bermuatan m = 125 kg. Hitung debit ventilasi darurat Q menurut rumus ISO 5149-3. Kunci jawaban: 125^(2/3) = 25; Q = 0,014 * 25 = 0,35 m^3/s (setara 1260 m^3/h).</p>
 
   <h4>Batas Cakupan</h4>
   <p>Gunakan nilai lebih besar bila perhitungan ruang atau regulasi lokal mensyaratkan laju lebih tinggi.</p>
@@ -1238,7 +1238,7 @@
   </ul>
 
   <h4>Definisi &amp; notasi</h4>
-  <p>Kapasitas kipas sebesar apa pun akan sia-sia jika gas berat mengendap di lantai sementara corong hisap dipasang di plafon.</p>
+  <p>Kapasitas kipas sebesar apa pun akan sia-sia jika gas berat mengendap di lantai sementara corong hisap dipasang di plafon. Kecepatan udara di kisi masuk (face velocity) v_louver (m/s) dijaga rendah (umumnya <= 2,5 m/s) agar tidak menimbulkan penurunan tekanan berlebih; luas bersih A_louver = Q / v_louver.</p>
 
   <h4>Rumus &amp; prosedur</h4>
   <p>Sapu aliran: Intake (sisi seberang atas) -> Melintasi mesin -> Exhaust (rendah untuk gas berat).</p>
@@ -1249,7 +1249,7 @@
   </ol>
 
   <h4>Contoh &amp; latihan</h4>
-  <p>Latihan: Sebuah ruang chiller R-134a memiliki kipas exhaust dipasang di dinding tepat di atas kisi udara masuk. Apa masalah utama tata letak ini? Kunci jawaban: Terjadi hubungan pendek udara (short-circuiting); udara segar langsung terhisap keluar sementara gas R-134a berat tetap terjebak di lantai ruang mesin.</p>
+  <p>Contoh: Untuk aliran Q = 1,05 m3/s dengan v_louver = 2,5 m/s, luas penampang bebas louver udara pengganti minimal adalah A_louver = 1,05 / 2,5 = 0,42 m2. Latihan: Sebuah ruang chiller R-134a memiliki kipas exhaust dipasang di dinding tepat di atas kisi udara masuk. Apa masalah utama tata letak ini? Kunci jawaban: Terjadi hubungan pendek udara (short-circuiting); udara segar langsung terhisap keluar sementara gas R-134a berat tetap terjebak di lantai ruang mesin.</p>
 
   <h4>Batas Cakupan</h4>
   <p>Pastikan kisi make-up air tidak terblokir oleh dinding baru atau barang gudang.</p>
@@ -1280,7 +1280,7 @@
   </ul>
 
   <h4>Definisi &amp; notasi</h4>
-  <p>Membuang gas bocor keluar dari ruang mesin tanpa memikirkan lokasi ujung cerobong hanya memindahkan bahaya dari teknisi ke pejalan kaki di luar gedung.</p>
+  <p>Membuang gas bocor keluar dari ruang mesin tanpa memikirkan lokasi ujung cerobong hanya memindahkan bahaya dari teknisi ke pejalan kaki di luar gedung. Jarak aman titik buang d_buang (m) dari jendela, pintu, dan intake udara segar HVAC (umumnya minimal 3 sampai 7,5 m tergantung jenis refrigeran dan kode setempat).</p>
 
   <h4>Rumus &amp; prosedur</h4>
   <p>Pembuangan aman: Jauh dari intake udara segar, pintu/jendela, sumber api, dan cekungan tanah.</p>
@@ -1291,7 +1291,7 @@
   </ol>
 
   <h4>Contoh &amp; latihan</h4>
-  <p>Latihan: Mengapa ujung pipa pembuangan darurat ruang mesin chiller tidak boleh diletakkan 1 meter di sebelah kisi udara masuk AHU lobi hotel? Kunci jawaban: Karena gas refrigeran yang dibuang dapat langsung terhisap kembali ke dalam AHU dan tersebar ke seluruh lobi hotel.</p>
+  <p>Contoh: Saluran buang darurat berada 2 m di samping intake udara segar lobi. Karena 2 m < batas minimum praktis 6 m, saluran buang wajib diperpanjang minimal +4 m menjauhi intake. Latihan: Mengapa ujung pipa pembuangan darurat ruang mesin chiller tidak boleh diletakkan 1 meter di sebelah kisi udara masuk AHU lobi hotel? Kunci jawaban: Karena gas refrigeran yang dibuang dapat langsung terhisap kembali ke dalam AHU dan tersebar ke seluruh lobi hotel.</p>
 
   <h4>Batas Cakupan</h4>
   <p>Periksa arah angin dominan bila ruang mesin membuang refrigeran berbau tajam atau toksik.</p>
@@ -1322,7 +1322,7 @@
   </ul>
 
   <h4>Definisi &amp; notasi</h4>
-  <p>Kipas exhaust darurat tidak boleh mati hanya karena operator menekan tombol E-stop untuk mematikan chiller yang sedang bocor.</p>
+  <p>Kipas exhaust darurat tidak boleh mati hanya karena operator menekan tombol E-stop untuk mematikan chiller yang sedang bocor. Daya cadangan (genset/UPS) wajib menopang kipas darurat dengan faktor kapasitas P_cadangan >= 1,25 x P_kipas; kipas untuk refrigeran mudah terbakar memakai motor tahan ledak (Ex).</p>
 
   <h4>Rumus &amp; prosedur</h4>
   <p>Kelistrikan aman: Catu daya independen + Motor anti-percik (A2L/A3) + Sakelar verifikasi aliran.</p>
@@ -1333,7 +1333,7 @@
   </ol>
 
   <h4>Contoh &amp; latihan</h4>
-  <p>Latihan: Mengapa sirkuit listrik kipas pembuangan darurat tidak boleh diputus oleh tombol darurat (E-stop) yang mematikan kompresor? Kunci jawaban: Justru saat kompresor dimatikan akibat kebocoran, kipas exhaust wajib tetap menyala penuh untuk membersihkan gas bocor dari ruang mesin.</p>
+  <p>Contoh: Satu kipas buang darurat berdaya 2,2 kW dengan arus start tinggi memerlukan kapasitas alokasi daya cadangan minimal 1,25 x 2,2 = 2,75 kW. Latihan: Mengapa sirkuit listrik kipas pembuangan darurat tidak boleh diputus oleh tombol darurat (E-stop) yang mematikan kompresor? Kunci jawaban: Justru saat kompresor dimatikan akibat kebocoran, kipas exhaust wajib tetap menyala penuh untuk membersihkan gas bocor dari ruang mesin.</p>
 
   <h4>Batas Cakupan</h4>
   <p>Cek kesesuaian kelas motor tahan ledak terhadap zona listrik yang ditetapkan konsultan listrik.</p>
@@ -1371,7 +1371,7 @@
   </ul>
 
   <h4>Definisi &amp; notasi</h4>
-  <p>Tidak ada satu sensor tunggal yang cocok untuk seluruh refrigeran; memilih teknologi yang tepat mencegah alarm palsu sekaligus menjamin kepekaan nyata.</p>
+  <p>Tidak ada satu sensor tunggal yang cocok untuk seluruh refrigeran; memilih teknologi yang tepat mencegah alarm palsu sekaligus menjamin kepekaan nyata. Parameter pemilihan sensor: rentang ukur (ppm), sensitivitas minimum MDL (ppm), waktu respons T90 (detik), dan jenis sel (elektrokimia, NDIR, atau semikonduktor).</p>
 
   <h4>Rumus &amp; prosedur</h4>
   <p>Rekomendasi umum: HFC/HFO/CO2 -> NDIR ; Amonia/O2 -> Elektrokimia.</p>
@@ -1382,7 +1382,7 @@
   </ol>
 
   <h4>Contoh &amp; latihan</h4>
-  <p>Latihan: Seorang teknisi menggunakan cairan pembersih beralkohol saat mengepel lantai ruang mesin. Mengapa sensor semikonduktor murah berisiko memicu alarm palsu dibanding sensor NDIR? Kunci jawaban: Karena sensor semikonduktor bereaksi terhadap banyak jenis uap organik lain, sedangkan NDIR membaca pita serapan inframerah spesifik gas target.</p>
+  <p>Contoh: Untuk ruang mesin CO2, sensor NDIR berjarak ukur 0-50.000 ppm mampu membaca alarm awal 5.000 ppm (10 persen skala penuh) dan alarm tinggi 30.000 ppm (60 persen skala penuh). Latihan: Seorang teknisi menggunakan cairan pembersih beralkohol saat mengepel lantai ruang mesin. Mengapa sensor semikonduktor murah berisiko memicu alarm palsu dibanding sensor NDIR? Kunci jawaban: Karena sensor semikonduktor bereaksi terhadap banyak jenis uap organik lain, sedangkan NDIR membaca pita serapan inframerah spesifik gas target.</p>
 
   <h4>Batas Cakupan</h4>
   <p>Sensor elektrokimia memiliki umur sel terbatas (biasanya 2 hingga 3 tahun) sehingga perlu jadwal penggantian.</p>
@@ -1413,7 +1413,7 @@
   </ul>
 
   <h4>Definisi &amp; notasi</h4>
-  <p>Sensor yang dipasang terlalu jauh atau tepat di depan angin segar dapat terlambat membaca kebocoran hingga konsentrasi ruangan sudah berbahaya.</p>
+  <p>Sensor yang dipasang terlalu jauh atau tepat di depan angin segar dapat terlambat membaca kebocoran hingga konsentrasi ruangan sudah berbahaya. Tinggi pemasangan h_sensor (m): untuk gas lebih berat dari udara (d_r > 1,0) pasang rendah 0,3-0,5 m dari lantai; untuk gas lebih ringan seperti amonia (d_r = 0,59) pasang dekat plafon.</p>
 
   <h4>Rumus &amp; prosedur</h4>
   <p>Tinggi pemasangan: 0,15-0,3 m dari lantai (gas berat) ; dekat plafon (amonia).</p>
@@ -1424,7 +1424,7 @@
   </ol>
 
   <h4>Contoh &amp; latihan</h4>
-  <p>Latihan: Di manakah lokasi pemasangan terbaik detektor R-32 di ruang mesin chiller? Kunci jawaban: Rendah (0,15 sampai 0,3 m di atas lantai) di dekat area kompresor dan header pipa, tidak terpapar langsung aliran kisi udara masuk.</p>
+  <p>Contoh: Pada ruang mesin setinggi 4,0 m dengan refrigeran R-410A (d_r = 2,51), sensor dipasang pada h_sensor = 0,4 m dari lantai (10 persen tinggi ruang), bukan di plafon 3,8 m. Latihan: Di manakah lokasi pemasangan terbaik detektor R-32 di ruang mesin chiller? Kunci jawaban: Rendah (0,15 sampai 0,3 m di atas lantai) di dekat area kompresor dan header pipa, tidak terpapar langsung aliran kisi udara masuk.</p>
 
   <h4>Batas Cakupan</h4>
   <p>Jika ruangan bersekat atau memiliki cekungan lantai (pit), tambahkan sensor di dalam cekungan tersebut.</p>
@@ -1455,7 +1455,7 @@
   </ul>
 
   <h4>Definisi &amp; notasi</h4>
-  <p>Sistem dua tingkat memberi ruang waktu bagi tim teknis untuk menangani kebocoran kecil sebelum mencapai ambang bahaya tinggi yang mengancam jiwa.</p>
+  <p>Sistem dua tingkat memberi ruang waktu bagi tim teknis untuk menangani kebocoran kecil sebelum mencapai ambang bahaya tinggi yang mengancam jiwa. Alarm bertingkat: Ambang Level 1 (peringatan dini, misal 25-50 ppm NH3 atau 5.000 ppm CO2) dan Level 2 (darurat evakuasi, misal 150-300 ppm NH3 atau 15.000-30.000 ppm CO2).</p>
 
   <h4>Rumus &amp; prosedur</h4>
   <p>Level 1 (Pre-alarm) -> Exhaust ON + BMS ; Level 2 (Bahaya) -> Sirene/Strobo + Reset Manual.</p>
@@ -1466,7 +1466,7 @@
   </ol>
 
   <h4>Contoh &amp; latihan</h4>
-  <p>Latihan: Mengapa alarm bahaya tinggi (Level 2) pada ruang mesin wajib menggunakan tipe manual reset, bukan otomatis mati saat kadar gas turun sementara? Kunci jawaban: Untuk memastikan supervisor melakukan inspeksi dan verifikasi ruangan sebelum menyatakan aman dan mengizinkan pekerja masuk kembali.</p>
+  <p>Contoh: Jika alarm Level 1 CO2 disetel 5.000 ppm dan Level 2 disetel 30.000 ppm, maka rasio margin antara peringatan dini dan evakuasi darurat adalah 30.000 / 5.000 = 6 kali lipat. Latihan: Mengapa alarm bahaya tinggi (Level 2) pada ruang mesin wajib menggunakan tipe manual reset, bukan otomatis mati saat kadar gas turun sementara? Kunci jawaban: Untuk memastikan supervisor melakukan inspeksi dan verifikasi ruangan sebelum menyatakan aman dan mengizinkan pekerja masuk kembali.</p>
 
   <h4>Batas Cakupan</h4>
   <p>Nilai ambang ppm spesifik mengikuti ketentuan ASHRAE 15 / ISO 5149 dan kelas refrigeran.</p>
@@ -1497,7 +1497,7 @@
   </ul>
 
   <h4>Definisi &amp; notasi</h4>
-  <p>Pendekatan fail-safe memastikan gangguan kabel atau sensor rusak segera diketahui sebelum kebocoran sesungguhnya terjadi.</p>
+  <p>Pendekatan fail-safe memastikan gangguan kabel atau sensor rusak segera diketahui sebelum kebocoran sesungguhnya terjadi. Logika interlock BMS: sinyal 4-20 mA atau kontak kering NO/NC; nilai arus 4 mA = 0 ppm, 20 mA = skala penuh, arus < 3,5 mA = indikasi kabel putus (fault).</p>
 
   <h4>Rumus &amp; prosedur</h4>
   <p>Fail-safe: Putus kabel / sensor rusak -> Fault signal di BMS + Ventilasi aktif bila perlu.</p>
@@ -1508,7 +1508,7 @@
   </ol>
 
   <h4>Contoh &amp; latihan</h4>
-  <p>Latihan: Apa kelemahan desain panel detektor jika tidak memiliki sinyal peringatan gangguan sensor (fault)? Kunci jawaban: Jika sel sensor habis umur atau kabelnya putus, sistem akan tetap menampilkan aman 0 ppm sehingga kebocoran nyata tidak akan pernah terdeteksi.</p>
+  <p>Contoh: Sensor rentang 0-1.000 ppm mengeluarkan sinyal 8 mA. Konsentrasi terbaca adalah ((8 - 4) / (20 - 4)) x 1.000 = 0,25 x 1.000 = 250 ppm. Latihan: Apa kelemahan desain panel detektor jika tidak memiliki sinyal peringatan gangguan sensor (fault)? Kunci jawaban: Jika sel sensor habis umur atau kabelnya putus, sistem akan tetap menampilkan aman 0 ppm sehingga kebocoran nyata tidak akan pernah terdeteksi.</p>
 
   <h4>Batas Cakupan</h4>
   <p>Jaga pemisahan antara jaringan alarm keselamatan dan logika penghematan energi BMS.</p>
@@ -1522,44 +1522,44 @@
   </details>
 
   <details>
-  <summary><h3>E. Bump test, kalibrasi berkala, dan umur sensor</h3></summary>
+  <summary><h3>E. Spesifikasi desain port uji, gas standar, dan umur sel sensor</h3></summary>
 
   <p><strong>Brief:</strong></p>
 
   <h4>Tujuan</h4>
-  <p>Menyusun jadwal pemeliharaan detektor gas meliputi bump test rutin, kalibrasi tahunan dengan gas standar, serta pencatatan log uji (ASHRAE, 2024, Standard 15).</p>
+  <p>Menetapkan spesifikasi perancangan detektor gas agar mudah diuji dan dirawat selama umur pakai instalasi, termasuk port uji kalibrasi, pemilihan gas standar, dan jadwal penggantian sel (ASHRAE, 2024, Standard 15).</p>
 
   <h4>Poin bahasan</h4>
   <ul>
-    <li>Bump test: memaparkan sensor secara singkat ke gas uji untuk memastikan alarm dan kipas benar-benar bereaksi.</li>
-    <li>Kalibrasi berkala (biasanya setiap 6 hingga 12 bulan sesuai pabrikan) menggunakan gas standar bersertifikat dan udara nol (zero air).</li>
-    <li>Lacak tanggal kadaluarsa sel elektrokimia agar diganti sebelum kehilangan kepekaan.</li>
-    <li>Catat seluruh hasil uji dan nama teknisi dalam log book keselamatan sistem.</li>
-    <li>Jangan pernah mengecat atau menutup kisi masuk udara sensor saat renovasi ruang mesin.</li>
+    <li>Penyediaan akses fisik dan port sambungan selang kalibrasi pada selubung sensor yang dipasang tinggi atau di belakang pelindung.</li>
+    <li>Pemilihan tabung gas uji standar (zero gas dan span gas) yang sesuai dengan jenis refrigeran target dan rentang ukur ppm.</li>
+    <li>Pencantuman estimasi umur pakai sel sensor (elektrokimia 2-3 tahun vs semikonduktor/NDIR 5-10 tahun) dalam anggaran siklus hidup ruang mesin.</li>
+    <li>Persyaratan indikator status gangguan sensor (fault signal) pada panel pemantauan gedung (BMS).</li>
+    <li>Pemisahan tugas: spesifikasi desain dibahas di sini, sedangkan prosedur eksekusi bump test lapangan dan hitung drift dibahas di Bab 17.B.</li>
   </ul>
 
   <h4>Definisi &amp; notasi</h4>
-  <p>Detektor gas yang tidak pernah diuji maupun dikalibrasi dapat menciptakan rasa aman palsu yang jauh lebih berbahaya daripada tidak memiliki detektor.</p>
+  <p>Port uji kalibrasi adalah konektor atau kap adaptor aliran gas pada rumah detektor; L_sel (tahun) adalah umur pakai terjamin elemen sensor dari pabrikan sebelum kepekaan menurun di luar spesifikasi.</p>
 
   <h4>Rumus &amp; prosedur</h4>
-  <p>Siklus perawatan: Bump test (berkala) -> Kalibrasi nol/span (6-12 bulan) -> Penggantian sel.</p>
+  <p>Estimasi jumlah penggantian sel selama umur ruang mesin: N_ganti = floor(T_operasi / L_sel) - 1 (untuk unit baru terpasang di tahun ke-0).</p>
   <ol>
-    <li>Tetapkan jadwal bump test dan kalibrasi sesuai manual sensor.</li>
-    <li>Sediakan tabung gas uji bersertifikat dan regulator.</li>
-    <li>Simpan sertifikat dan laporan kalibrasi di log book.</li>
+    <li>Verifikasi kompatibilitas jenis sensor dan rentang ppm terhadap refrigeran proyek.</li>
+    <li>Tentukan lokasi pemasangan port uji agar dapat dijangkau tanpa membongkar saluran udara.</li>
+    <li>Cantumkan kebutuhan gas uji dan jadwal penggantian sel pada spesifikasi teknis pengadaan.</li>
   </ol>
 
   <h4>Contoh &amp; latihan</h4>
-  <p>Latihan: Mengapa pengujian hanya dengan menekan tombol test panel elektronik tidak cukup menggantikan bump test dengan gas uji asli? Kunci jawaban: Tombol test hanya memeriksa rangkaian alarm dan kabel, bukan apakah elemen sensor kimia masih hidup dan peka terhadap gas refrigeran.</p>
+  <p>Contoh: Ruang mesin beroperasi 15 tahun menggunakan 4 detektor elektrokimia dengan umur sel L_sel = 3 tahun (harga 1 sel Rp 2.500.000). Jumlah penggantian per detektor adalah floor(15 / 3) - 1 = 4 kali, sehingga total kebutuhan penggantian = 4 detektor x 4 kali = 16 sel (biaya Rp 40.000.000). Latihan: Jika diganti sensor NDIR berumur L_sel = 5 tahun, berapa total penggantian sel untuk 4 detektor selama 15 tahun? Kunci jawaban: floor(15 / 5) - 1 = 2 kali per detektor, total 4 x 2 = 8 sel.</p>
 
   <h4>Batas Cakupan</h4>
-  <p>Ikuti rekomendasi gas kalibrasi dan laju alir dari manual pabrikan detektor.</p>
+  <p>Bab ini hanya membahas spesifikasi perancangan pengadaan dan siklus hidup sensor. Prosedur eksekusi bump test di lapangan, uji waktu respons T90, toleransi plus/minus 10 persen, dan penanganan test-inhibit dibahas tuntas pada Bab 17.B.</p>
 
   <h4>Keterkaitan</h4>
-  <p>Menjadi bagian wajib program inspeksi berkala di Bab 17.</p>
+  <p>Melengkapi pemilihan lokasi sensor Bab 7.B-D dan menjadi dasar operasional inspeksi berkala Bab 17.B.</p>
 
   <h4>Kesalahan umum</h4>
-  <p>Menganggap sensor elektronik bertahan selamanya tanpa kalibrasi ulang.</p>
+  <p>Memasang sensor di plafon setinggi 6 meter tanpa kap adaptor kalibrasi jarak jauh sehingga teknisi kesulitan menyalurkan gas uji saat jadwal perawatan.</p>
 
   </details>
 
@@ -1588,7 +1588,7 @@
   </ul>
 
   <h4>Definisi &amp; notasi</h4>
-  <p>PRV adalah katup pengaman terakhir yang mengorbankan sejumlah refrigeran demi mencegah ledakan mekanis bejana bertekanan tinggi.</p>
+  <p>PRV adalah katup pengaman terakhir yang mengorbankan sejumlah refrigeran demi mencegah ledakan mekanis bejana bertekanan tinggi. PRV (Pressure Relief Valve) dipasang pada setiap bejana tekan dengan volume internal V_bejana di atas batas standar; P_set (bar(g)) = tekanan buka PRV <= PS desain bejana.</p>
 
   <h4>Rumus &amp; prosedur</h4>
   <p>Tekanan setel PRV <= Tekanan kerja maksimum bejana (MWP atau PS).</p>
@@ -1599,7 +1599,7 @@
   </ol>
 
   <h4>Contoh &amp; latihan</h4>
-  <p>Latihan: Seorang teknisi ingin memasang katup bola biasa di bawah PRV agar mudah melepas PRV untuk kalibrasi. Apakah ini diizinkan? Kunci jawaban: Tidak diizinkan; bila katup lupa dibuka kembali, bejana kehilangan seluruh proteksi tekanan lebih. Wajib memakai katup tiga arah dual-PRV.</p>
+  <p>Contoh: Receiver memiliki batas tekanan desain PS = 28 bar(g); katup PRV wajib disetel membuka pada P_set <= 28 bar(g) (lazimnya tepat di 28 bar(g) untuk menjaga margin operasi normal 20 bar(g)). Latihan: Seorang teknisi ingin memasang katup bola biasa di bawah PRV agar mudah melepas PRV untuk kalibrasi. Apakah ini diizinkan? Kunci jawaban: Tidak diizinkan; bila katup lupa dibuka kembali, bejana kehilangan seluruh proteksi tekanan lebih. Wajib memakai katup tiga arah dual-PRV.</p>
 
   <h4>Batas Cakupan</h4>
   <p>Perangkat pemutus elektronik (high-pressure cutout) tidak menggantikan kewajiban PRV mekanis.</p>
@@ -1630,7 +1630,7 @@
   </ul>
 
   <h4>Definisi &amp; notasi</h4>
-  <p>Rumus sederhana f kali D kali L mengaitkan ukuran luas permukaan bejana terhadap panas kebakaran maksimum yang dapat mendidihkan refrigeran di dalamnya.</p>
+  <p>Rumus sederhana f kali D kali L mengaitkan ukuran luas permukaan bejana terhadap panas kebakaran maksimum yang dapat mendidihkan refrigeran di dalamnya. Rumus kapasitas pelepasan udara minimum ASHRAE 15: C = f x D x L (lb/menit udara), di mana f = faktor refrigeran, D = diameter luar bejana (ft), dan L = panjang bejana (ft).</p>
 
   <h4>Rumus &amp; prosedur</h4>
   <p>C [lb/min] = f * D [ft] * L [ft] (ASHRAE 15).</p>
@@ -1641,7 +1641,7 @@
   </ol>
 
   <h4>Contoh &amp; latihan</h4>
-  <p>Latihan: Sebuah receiver refrigeran R-134a (f = 1,0) memiliki diameter luar D = 2 ft dan panjang L = 6 ft. Hitung kapasitas pembuangan minimum udara C menurut ASHRAE 15. Kunci jawaban: C = 1,0 * 2 * 6 = 12 lb/min udara.</p>
+  <p>Contoh: Bejana tekan R-134a (f = 1,6) berdiameter D = 2 ft dan panjang L = 6 ft membutuhkan kapasitas PRV minimum C = 1,6 x 2 x 6 = 19,2 lb/menit udara. Latihan: Sebuah receiver refrigeran R-134a (f = 1,0) memiliki diameter luar D = 2 ft dan panjang L = 6 ft. Hitung kapasitas pembuangan minimum udara C menurut ASHRAE 15. Kunci jawaban: C = 1,0 * 2 * 6 = 12 lb/min udara.</p>
 
   <h4>Batas Cakupan</h4>
   <p>Nilai faktor f spesifik harus selalu diverifikasi pada edisi terbaru tabel ASHRAE 15.</p>
@@ -1672,7 +1672,7 @@
   </ul>
 
   <h4>Definisi &amp; notasi</h4>
-  <p>Indikator tekanan tell-tale di antara rupture disc dan PRV mencegah tekanan jebakan yang bisa membuat keping pecah gagal terbuka di tekanan yang benar.</p>
+  <p>Indikator tekanan tell-tale di antara rupture disc dan PRV mencegah tekanan jebakan yang bisa membuat keping pecah gagal terbuka di tekanan yang benar. Dual-PRV memakai katup pengalih tiga arah (three-way valve) agar satu PRV tetap aktif saat PRV lainnya dirawat; rupture disc seri dilengkapi indikator tekanan antar-segmen.</p>
 
   <h4>Rumus &amp; prosedur</h4>
   <p>Konfigurasi seri: Bejana -> Rupture Disc -> Tell-tale Gauge -> PRV -> Pipa Buang.</p>
@@ -1683,7 +1683,7 @@
   </ol>
 
   <h4>Contoh &amp; latihan</h4>
-  <p>Latihan: Mengapa ruang kecil di antara rupture disc dan PRV yang dipasang seri tidak boleh dibiarkan tanpa indikator tekanan? Kunci jawaban: Bila ada kebocoran mikro pada keping, tekanan terjebak akan menaikkan tekanan balik sehingga keping baru pecah di atas batas aman bejana.</p>
+  <p>Contoh: Jika satu bejana membutuhkan kapasitas pelepasan 19,2 lb/menit dengan skema dual-PRV tiga arah, maka masing-masing PRV wajib memiliki kapasitas penuh minimal 19,2 lb/menit (bukan dibagi dua menjadi 9,6 lb/menit). Latihan: Mengapa ruang kecil di antara rupture disc dan PRV yang dipasang seri tidak boleh dibiarkan tanpa indikator tekanan? Kunci jawaban: Bila ada kebocoran mikro pada keping, tekanan terjebak akan menaikkan tekanan balik sehingga keping baru pecah di atas batas aman bejana.</p>
 
   <h4>Batas Cakupan</h4>
   <p>Periksa apakah setiap PRV memiliki masa pakai kalibrasi atau jadwal ganti resmi (umumnya 5 tahun).</p>
@@ -1714,7 +1714,7 @@
   </ul>
 
   <h4>Definisi &amp; notasi</h4>
-  <p>Pipa pembuangan yang terlalu kecil atau terlalu panjang dapat mencekik aliran gas sehingga katup PRV gagal membuka penuh saat darurat.</p>
+  <p>Pipa pembuangan yang terlalu kecil atau terlalu panjang dapat mencekik aliran gas sehingga katup PRV gagal membuka penuh saat darurat. Pipa buang PRV memiliki panjang ekivalen maksimum L_eq (m atau ft) agar tekanan balik (backpressure) tidak melebihi batas katup (umumnya <= 10-15 persen P_set).</p>
 
   <h4>Rumus &amp; prosedur</h4>
   <p>Syarat pipa buang: D_pipa >= D_outlet_PRV ; Backpressure <= batas aman PRV.</p>
@@ -1725,7 +1725,7 @@
   </ol>
 
   <h4>Contoh &amp; latihan</h4>
-  <p>Latihan: Mengapa pipa pembuangan PRV vertikal yang keluar ke atap terbuka perlu dilengkapi lubang drainase kecil atau tutup pelindung hujan ringan? Kunci jawaban: Untuk mencegah air hujan masuk, menggenang di atas katup PRV, memicu karat macet, atau membeku menyumbat pipa.</p>
+  <p>Contoh: Pada P_set = 20 bar(g) (2.000 kPa), batas tekanan balik praktis 10 persen adalah 200 kPa (2,0 bar); ukuran pipa buang wajib diperbesar bila perhitungan rugi tekan melampaui angka tersebut. Latihan: Mengapa pipa pembuangan PRV vertikal yang keluar ke atap terbuka perlu dilengkapi lubang drainase kecil atau tutup pelindung hujan ringan? Kunci jawaban: Untuk mencegah air hujan masuk, menggenang di atas katup PRV, memicu karat macet, atau membeku menyumbat pipa.</p>
 
   <h4>Batas Cakupan</h4>
   <p>Gunakan penopang pipa kuat karena gaya dorong reaksi saat PRV menyembur sangat besar.</p>
@@ -1756,7 +1756,7 @@
   </ul>
 
   <h4>Definisi &amp; notasi</h4>
-  <p>PRV yang telah terpasang lebih dari 5 tahun bisa mengalami pengerasan seal atau lengket dudukan sehingga menyimpang dari tekanan bukanya.</p>
+  <p>PRV yang telah terpasang lebih dari 5 tahun bisa mengalami pengerasan seal atau lengket dudukan sehingga menyimpang dari tekanan bukanya. Masa pakai PRV umumnya T_PRV = 5 tahun sejak tanggal pemasangan atau uji pabrik; selisih waktu sisa = T_PRV - (Tahun_audit - Tahun_pasang).</p>
 
   <h4>Rumus &amp; prosedur</h4>
   <p>Siklus ganti/uji umum: setiap 5 tahun atau segera setelah pernah aktif/rusak segel.</p>
@@ -1767,7 +1767,7 @@
   </ol>
 
   <h4>Contoh &amp; latihan</h4>
-  <p>Latihan: Sebuah PRV baru saja terbuka saat terjadi masalah kondensor lalu menutup kembali, tetapi kini terdengar desis kebocoran halus. Apa tindakan yang benar? Kunci jawaban: PRV wajib dijadwalkan diganti atau diservis ulang karena dudukan seal sudah tergores atau kemasukan kotoran sehingga tidak lagi kedap.</p>
+  <p>Contoh: PRV dipasang Januari 2023 dengan umur standar 5 tahun. Jadwal penggantian wajib berikutnya adalah Januari 2028 (pada audit akhir 2026 tersisa sekitar 1 tahun). Latihan: Sebuah PRV baru saja terbuka saat terjadi masalah kondensor lalu menutup kembali, tetapi kini terdengar desis kebocoran halus. Apa tindakan yang benar? Kunci jawaban: PRV wajib dijadwalkan diganti atau diservis ulang karena dudukan seal sudah tergores atau kemasukan kotoran sehingga tidak lagi kedap.</p>
 
   <h4>Batas Cakupan</h4>
   <p>Juga periksa tanggal kadaluarsa pada sertifikat uji pabrikan bila disimpan lama di gudang.</p>
@@ -1805,7 +1805,7 @@
   </ul>
 
   <h4>Definisi &amp; notasi</h4>
-  <p>Tidak satu pun insinyur boleh merancang atau membeli tangki penampung refrigeran tanpa sertifikasi kode bejana tekan yang sah.</p>
+  <p>Tidak satu pun insinyur boleh merancang atau membeli tangki penampung refrigeran tanpa sertifikasi kode bejana tekan yang sah. Kode desain bejana tekan: ASME BPVC Section VIII Div. 1 atau EU PED 2014/68/EU; parameter utama adalah PS (bar), TS_min/max (derajat C), dan volume internal V (L).</p>
 
   <h4>Rumus &amp; prosedur</h4>
   <p>Verifikasi nameplate: [Kode Stamp | PS/MWP | TS min/max | No. Seri | Tahun].</p>
@@ -1816,7 +1816,7 @@
   </ol>
 
   <h4>Contoh &amp; latihan</h4>
-  <p>Latihan: Saat menerima tangki receiver baru di proyek, tidak ditemukan nameplate logam maupun sertifikat kode tekanan. Apakah tangki tersebut boleh dipasang? Kunci jawaban: Tidak boleh dipasang; verifikasi legalitas dan ketahanan tekanan bejana tidak dapat dibuktikan tanpa nameplate dan sertifikat uji.</p>
+  <p>Contoh: Bejana receiver bertekanan PS = 30 bar dengan volume V = 100 L memiliki produk PS x V = 3.000 bar.L, sehingga termasuk kategori bejana tekan yang wajib sertifikat uji pabrik lengkap. Latihan: Saat menerima tangki receiver baru di proyek, tidak ditemukan nameplate logam maupun sertifikat kode tekanan. Apakah tangki tersebut boleh dipasang? Kunci jawaban: Tidak boleh dipasang; verifikasi legalitas dan ketahanan tekanan bejana tidak dapat dibuktikan tanpa nameplate dan sertifikat uji.</p>
 
   <h4>Batas Cakupan</h4>
   <p>Pemilihan material wajib memperhatikan sifat korosi dan kerapuhan pada suhu operasi rendah.</p>
@@ -1847,7 +1847,7 @@
   </ul>
 
   <h4>Definisi &amp; notasi</h4>
-  <p>Kualitas sambungan pipa dan penyangga getaran menentukan apakah sistem akan bebas kebocoran selama 15 hingga 20 tahun masa operasinya.</p>
+  <p>Kualitas sambungan pipa dan penyangga getaran menentukan apakah sistem akan bebas kebocoran selama 15 hingga 20 tahun masa operasinya. Tekanan kerja pipa tembaga/baja ditentukan dari ketebalan dinding t (mm) dan diameter luar OD (mm); gunakan paduan sesuai tekanan (misal baja karbon untuk R-717, K65 untuk CO2).</p>
 
   <h4>Rumus &amp; prosedur</h4>
   <p>Material: HFC/HFO -> Tembaga (brazing + N2) ; Amonia -> Baja karbon (las).</p>
@@ -1858,7 +1858,7 @@
   </ol>
 
   <h4>Contoh &amp; latihan</h4>
-  <p>Latihan: Mengapa pipa tembaga tidak pernah boleh digunakan pada sistem refrigerasi amonia (R-717)? Kunci jawaban: Karena amonia bereaksi secara korosif sangat cepat terhadap tembaga dan paduan kuningan bila terdapat sedikit saja kelembapan.</p>
+  <p>Contoh: Sistem R-410A dengan P_desain sisi tinggi 42 bar memerlukan pipa tembaga dengan rating desain >= 42 bar (umumnya memakai pipa tembaga tipe L atau sesuai tabel pabrikasi). Latihan: Mengapa pipa tembaga tidak pernah boleh digunakan pada sistem refrigerasi amonia (R-717)? Kunci jawaban: Karena amonia bereaksi secara korosif sangat cepat terhadap tembaga dan paduan kuningan bila terdapat sedikit saja kelembapan.</p>
 
   <h4>Batas Cakupan</h4>
   <p>Ketebalan jadwal pipa (schedule) ditentukan berdasarkan tekanan desain maksimum.</p>
@@ -1889,7 +1889,7 @@
   </ul>
 
   <h4>Definisi &amp; notasi</h4>
-  <p>Larangan memakai oksigen atau udara bertekanan saat uji tekan adalah aturan emas keselamatan kerja yang menyelamatkan teknisi dari ledakan fatal di lapangan.</p>
+  <p>Larangan memakai oksigen atau udara bertekanan saat uji tekan adalah aturan emas keselamatan kerja yang menyelamatkan teknisi dari ledakan fatal di lapangan. Uji kekuatan tekanan (strength test): P_uji = 1,43 x PS (hidrostatik) atau 1,10 x PS (pneumatik dengan pengamanan) sesuai ISO 5149-2.</p>
 
   <h4>Rumus &amp; prosedur</h4>
   <p>Uji pneumatik ISO 5149-2: P_test >= 1,1 * PS (pakai Nitrogen kering OFN).</p>
@@ -1900,7 +1900,7 @@
   </ol>
 
   <h4>Contoh &amp; latihan</h4>
-  <p>Latihan: Sebuah sirkuit sisi tinggi memiliki tekanan kerja maksimum PS = 30 bar. Berapa tekanan uji kekuatan pneumatik minimumnya menurut patokan 1,1 * PS? Kunci jawaban: 1,1 * 30 = 33,0 bar (menggunakan nitrogen kering melalui regulator bertekanan).</p>
+  <p>Contoh: Sirkuit sisi tinggi dengan PS = 30 bar(g) yang diuji tekan kekuatan pneumatik dengan nitrogen memerlukan tekanan uji minimal P_uji = 1,10 x 30 = 33,0 bar(g). Latihan: Sebuah sirkuit sisi tinggi memiliki tekanan kerja maksimum PS = 30 bar. Berapa tekanan uji kekuatan pneumatik minimumnya menurut patokan 1,1 * PS? Kunci jawaban: 1,1 * 30 = 33,0 bar (menggunakan nitrogen kering melalui regulator bertekanan).</p>
 
   <h4>Batas Cakupan</h4>
   <p>Catat pula bahwa uji pneumatik menyimpan energi jauh lebih besar daripada hidrostatik sehingga area uji wajib disterilkan.</p>
@@ -1931,7 +1931,7 @@
   </ul>
 
   <h4>Definisi &amp; notasi</h4>
-  <p>Tanpa mengoreksi perubahan suhu pagi dan siang, teknisi sering salah mengira sistem bocor atau justru melewatkan kebocoran halus.</p>
+  <p>Tanpa mengoreksi perubahan suhu pagi dan siang, teknisi sering salah mengira sistem bocor atau justru melewatkan kebocoran halus. Uji kekedapan (leak/tightness test): penurunan tekanan delta_P = P_awal - P_akhir dikoreksi suhu gas ideal P_koreksi = P_ukur x (T_awal_K / T_ukur_K).</p>
 
   <h4>Rumus &amp; prosedur</h4>
   <p>Koreksi tekanan: P_2,koreksi = P_2,abs * (T_1,K / T_2,K).</p>
@@ -1942,7 +1942,7 @@
   </ol>
 
   <h4>Contoh &amp; latihan</h4>
-  <p>Latihan: Sistem terisi nitrogen 25,0 bar (26,0 bar abs) pada 30 C (303 K). Esok pagi suhu turun menjadi 20 C (293 K) dan pengukur menunjukkan 24,1 bar (25,1 bar abs). Apakah sistem bocor? Kunci jawaban: Tekanan teoritis = 26,0 * (293 / 303) = 25,14 bar abs (24,14 bar gauge). Selisih sangat kecil, sistem kedap (penurunan murni karena suhu).</p>
+  <p>Contoh: Pipa diisi nitrogen 20,0 bar(a) pada 25 derajat C (298,15 K). Setelah 24 jam suhu ruang turun ke 20 derajat C (293,15 K), tekanan teoritis tanpa bocor adalah 20,0 x (293,15 / 298,15) = 19,66 bar(a). Latihan: Sistem terisi nitrogen 25,0 bar (26,0 bar abs) pada 30 C (303 K). Esok pagi suhu turun menjadi 20 C (293 K) dan pengukur menunjukkan 24,1 bar (25,1 bar abs). Apakah sistem bocor? Kunci jawaban: Tekanan teoritis = 26,0 * (293 / 303) = 25,14 bar abs (24,14 bar gauge). Selisih sangat kecil, sistem kedap (penurunan murni karena suhu).</p>
 
   <h4>Batas Cakupan</h4>
   <p>Gunakan satuan tekanan absolut (bar abs) dan Kelvin saat menghitung koreksi gas ideal.</p>
@@ -1973,7 +1973,7 @@
   </ul>
 
   <h4>Definisi &amp; notasi</h4>
-  <p>Uji tahan vakum (vacuum decay test) adalah penyaring mutu terakhir sebelum zat refrigeran berharga dan berisiko dimasukkan ke dalam sirkuit.</p>
+  <p>Uji tahan vakum (vacuum decay test) adalah penyaring mutu terakhir sebelum zat refrigeran berharga dan berisiko dimasukkan ke dalam sirkuit. Vakum dalam dinyatakan dalam mikron Hg (1 mmHg = 1.000 mikron; 760.000 mikron = 1 atm); target standar <= 500 mikron Hg dengan kenaikan holding test <= 200 mikron.</p>
 
   <h4>Rumus &amp; prosedur</h4>
   <p>Target vakum umum: <= 500 mikron Hg (0,67 mbar abs) + Holding test stabil.</p>
@@ -1984,7 +1984,7 @@
   </ol>
 
   <h4>Contoh &amp; latihan</h4>
-  <p>Latihan: Setelah pompa vakum dimatikan pada 400 mikron, angka micron gauge naik cepat ke 1200 mikron lalu berhenti mendatar. Apa arti fisik perilaku ini? Kunci jawaban: Masih terdapat sisa uap air/kelembapan di dalam pipa yang menguap menjadi gas, bukan kebocoran udara luar.</p>
+  <p>Contoh: Setelah pompa vakum dimatikan pada 400 mikron Hg dan ditahan 30 menit, pembacaan naik ke 480 mikron Hg (kenaikan +80 mikron <= 200 mikron), sehingga dinyatakan lulus uji vakum kering dan kedap. Latihan: Setelah pompa vakum dimatikan pada 400 mikron, angka micron gauge naik cepat ke 1200 mikron lalu berhenti mendatar. Apa arti fisik perilaku ini? Kunci jawaban: Masih terdapat sisa uap air/kelembapan di dalam pipa yang menguap menjadi gas, bukan kebocoran udara luar.</p>
 
   <h4>Batas Cakupan</h4>
   <p>Untuk refrigeran mudah terbakar, gunakan pompa vakum yang sesuai peringkat keselamatan.</p>
@@ -3767,7 +3767,10 @@
 <h2>Daftar Pustaka</h2>
 <ul>
   <li>ASHRAE (2024). ANSI/ASHRAE Standard 15-2024: Safety Standard for Refrigeration Systems. ASHRAE. https://osr.ashrae.org/</li>
-  <li>ASHRAE (2024). ANSI/ASHRAE Standard 34-2024: Designation and Safety Classification of Refrigerants. Federal Register Reference. https://www.govinfo.gov/content/pkg/FR-2026-04-06/html/2026-06665.htm</li>
+  <li>ASHRAE (2024). ANSI/ASHRAE Standard 34-2024: Designation and Safety Classification of Refrigerants. ASHRAE. https://www.ashrae.org/technical-resources/standards-and-guidelines</li>
   <li>ISO (2014). ISO 5149-1:2014: Refrigerating systems and heat pumps, Safety and environmental requirements, Part 1: Definitions, classification and selection criteria. International Organization for Standardization. https://committee.iso.org/cms/live/live/ru/sites/isoorg/contents/data/standard/05/49/54979.html</li>
+  <li>ISO (2014). ISO 5149-2:2014: Refrigerating systems and heat pumps, Safety and environmental requirements, Part 2: Design, construction, testing, marking and documentation. International Organization for Standardization. https://www.iso.org/standard/54980.html</li>
+  <li>ISO (2014). ISO 5149-3:2014: Refrigerating systems and heat pumps, Safety and environmental requirements, Part 3: Installation site. International Organization for Standardization. https://www.iso.org/standard/54981.html</li>
+  <li>ISO (2014). ISO 5149-4:2014: Refrigerating systems and heat pumps, Safety and environmental requirements, Part 4: Operation, maintenance, repair and recovery. International Organization for Standardization. https://www.iso.org/standard/54982.html</li>
   <li>GIZ (2024). Safety Standards for Refrigeration and Air Conditioning (ISO 5149-1/2/3/4). Green Cooling Initiative. https://www.green-cooling-initiative.org/fileadmin/Publications/240923_GIZ-C4_ProjectReport_Philipines_final.pdf</li>
 </ul>
