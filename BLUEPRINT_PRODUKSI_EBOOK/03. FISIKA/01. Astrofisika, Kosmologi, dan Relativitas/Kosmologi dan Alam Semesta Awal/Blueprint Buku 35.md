@@ -145,7 +145,7 @@
   <h4>Batas Cakupan</h4><p>Fokus pada fisika deteksi kinematik CMB; dinamika model alam semesta asimetris di luar ΛCDM tidak dieksplorasi.</p>
   <h4>Keterkaitan</h4><p>Menghubungkan analisis harmonik bola (Bab 4) dengan verifikasi langsung kecepatan pengamat.</p>
   <h4>Kesalahan umum</h4><p>Menyatakan dipol CMB secara otomatis pasti 100% kinematik tanpa perlu bukti tambahan; deteksi aberasi-modulasi Planck justru yang memberikan konfirmasi independen langsung.</p>
-  <p><strong>Sumber:</strong> Planck Collaboration XXVII (2014), A&amp;A 571:A27; Challenger &amp; Lewis (2013), PRD 88:043001; Ellis &amp; Baldwin (1984), MNRAS 206:377.</p>
+  <p><strong>Sumber:</strong> Planck Collaboration XXVII (2014), A&amp;A 571:A27; Challinor &amp; Lewis (2013), PRD 88:043001; Ellis &amp; Baldwin (1984), MNRAS 206:377.</p>
   </details>
   <details>
   <summary><h3>D. Efek aberasi dan bias sistematis pada peta resolusi tinggi</h3></summary>
@@ -652,7 +652,7 @@
   <h4>Poin bahasan</h4><p>Karena defleksi berbeda-beda arah di berbagai wilayah langit, jarak sudut antar-puncak akustik teracak sedikit sehingga puncak menjadi agak tumpul dan lembah sedikit naik (~10% di ℓ ~ 2000); di ℓ &gt; 3500 lensing mengalahkan redaman Silk primer.</p>
   <h4>Definisi &amp; notasi</h4><p>Spektrum ter-lensing C̃_ℓ vs tak ter-lensing C_ℓ; spektrum daya potensial lensing C_ℓ^φφ; fraksi penghalusan ~5–10%.</p>
   <h4>Rumus &amp; prosedur</h4><p>Secara skematis, spektrum ter-lensing merupakan konvolusi non-lokal dari C_ℓ primer dengan fungsi korelasi defleksi C_ℓ^φφ. Peningkatan daya di ekor tinggi mengikuti bentuk C̃_ℓ ≈ (ℓ^2 / 4π) C_ℓ^φφ ⟨|∇T|^2⟩ pada skala yang jauh lebih kecil dari gradien temperatur.</p>
-  <h4>Contoh &amp; latihan</h4><p>Contoh: tanpa memperhitungkan lensing gravitasi pada model teori, pencocokan puncak ke-3 hingga ke-7 Planck gagal dengan perbedaan χ^2 &gt; 100. Lensing juga menciptakan B-mode dari E-mode karena distorsi gradien lokal tidak lagi simetris radial/tangensial. Latihan: mengapa lensing mempertahankan jumlah total fluktuasi varians temperatur ⟨T^2⟩?</p>
+  <h4>Contoh &amp; latihan</h4><p>Contoh: untuk gradien temperatur khas |∇T| ≈ 14 μK arcmin^-1 dan daya lensing pada ℓ = 3500 sebesar C_3500^φφ ≈ 10^-15 rad^2, suku konvolusi (ℓ^2/4π) C_ℓ^φφ ⟨|∇T|^2⟩ menyuntikkan daya orde puluhan μK^2 sehingga mendominasi atas ekor difusi Silk primer; tanpa lensing, kecocokan puncak ke-3 hingga ke-7 Planck memburuk dengan Δχ^2 &gt; 100. Latihan: mengapa lensing mempertahankan jumlah total fluktuasi varians temperatur ⟨T^2⟩?</p>
   <h4>Batas Cakupan</h4><p>Membatasi pada analisis spektrum dua-titik ter-lensing; rekonstruksi peta φ lewat korelasi 4-titik dibahas di Subbab C.</p>
   <h4>Keterkaitan</h4><p>Menjelaskan asal kurva A_L pada Bab 8E.</p>
   <h4>Kesalahan umum</h4><p>Mengira lensing gravitasi mengubah temperatur rata-rata monopole CMB; lensing hanya meredistribusi arah foton dan mempertahankan kecerahan permukaan.</p>
@@ -666,7 +666,7 @@
   <h4>Poin bahasan</h4><p>Lensing menghasilkan kopling tak-nol antar-multipol ⟨T(ℓ_1)T(ℓ_2)⟩ ∝ f(ℓ_1,ℓ_2) φ(L) di mana L = ℓ_1 + ℓ_2; Planck 2018 merekonstruksi peta massa langit penuh pada &gt;40σ; survei darat (ACT DR6, SPT-3G) melampaui presisi Planck di skala L &gt; 100 lewat mode polarisasi EB.</p>
   <h4>Definisi &amp; notasi</h4><p>Multipol lensing L; bobot filter optimal g_αβ(ℓ_1, ℓ_2); faktor normalisasi A_L^αβ; peta konvergensi rekonstruksi κ̂.</p>
   <h4>Rumus &amp; prosedur</h4><p>Estimator kuadratik untuk pasangan kanal X, Y ∈ {T, E, B}: φ̂_XY(L) = A_L^XY ∫ d^2ℓ_1 g_XY(ℓ_1, L−ℓ_1) X(ℓ_1) Y(L−ℓ_1). Rekonstruksi gabungan minimum-varians (MV) memadukan TT, TE, EE, EB, dan TB.</p>
-  <h4>Contoh &amp; latihan</h4><p>Contoh: pada eksperimen masa depan dengan derau rendah (&lt;5 μK·arcmin), pasangan EB mendominasi sensitivitas karena B-mode primer sangat kecil (bila r rendah) sehingga seluruh sinyal EB hampir murni berasal dari lensing E→B. Latihan: mengapa sinyal bias derau N^(0)_L harus dikurangkan dari auto-spektrum ⟨φ̂ φ̂*⟩?</p>
+  <h4>Contoh &amp; latihan</h4><p>Contoh: bila suatu estimator tunggal memiliki rasio sinyal-terhadap-derau (SNR) C_L^φφ / N_L^(0) = 1 pada bin multipol dengan N_modes = (2L+1) f_sky ΔL ≈ 400 (mis. L = 200, ΔL = 50, f_sky = 0,02), maka SNR total bin tersebut adalah √(N_modes / 2) × [1/(1+1)] ≈ 7,1σ; pasangan EB pada eksperimen &lt;5 μK·arcmin meningkatkan SNR secara drastis karena N_L^(0,EB) sangat rendah. Latihan: mengapa sinyal bias derau N^(0)_L harus dikurangkan dari auto-spektrum ⟨φ̂ φ̂*⟩?</p>
   <h4>Batas Cakupan</h4><p>Detail numerik matriks kovariansi dan bias orde tinggi N^(1)_L dibatasi pada uraian konseptual.</p>
   <h4>Keterkaitan</h4><p>Menghubungkan peta CMB dengan pemetaan distribusi materi gelap pada z = 1–3.</p>
   <h4>Kesalahan umum</h4><p>Menganggap peta konvergensi κ CMB memerlukan pengukuran bentuk galaksi seperti weak lensing optik; lensing CMB menggunakan tekstur fluktuasi temperatur/polarisasi itu sendiri sebagai pola latar belakang.</p>
@@ -713,7 +713,7 @@
   <h4>Poin bahasan</h4><p>Elektron panas di intracluster medium (ICM) bersuhu k_B T_e ~ 3–10 keV menaikkan energi foton CMB (hamburan Compton balik); akibatnya intensitas CMB turun (bayangan gelap) di bawah ~217 GHz, tidak berubah di ~217 GHz, dan naik (bintik terang) di atas ~217 GHz; keistimewaan sifat bebas-redshift.</p>
   <h4>Definisi &amp; notasi</h4><p>Parameter Compton-y = (σ_T / m_e c^2) ∫ n_e k_B T_e dl; frekuensi tak berdimensi x = hν/(k_B T_0); fungsi spektral non-relativistik f(x) = x coth(x/2) − 4.</p>
   <h4>Rumus &amp; prosedur</h4><p>ΔT_tSZ / T_0 = y [x coth(x/2) − 4]. Limit Rayleigh–Jeans (x ≪ 1): ΔT_tSZ / T_0 ≈ −2y (penurunan suhu). Titik nol (null): x ≈ 3,83 → ν ≈ 217,6 GHz.</p>
-  <h4>Contoh &amp; latihan</h4><p>Contoh: pada gugus masif dengan y ≈ 10^-4, di frekuensi 150 GHz (x = 2,64), x coth(1,32) − 4 ≈ 2,64(1,154) − 4 ≈ −0,95, memberi ΔT_tSZ ≈ −259 μK (lubang dingin yang jelas di peta SPT/ACT). Di 353 GHz (x = 6,21), sinyal berubah menjadi positif terang. Latihan: evaluasi ΔT_tSZ pada 90 GHz untuk y = 5×10^-5.</p>
+  <h4>Contoh &amp; latihan</h4><p>Contoh: merujuk titik nol 217,6 GHz dari Bab 1C, untuk gugus masif dengan y = 10^-4 di frekuensi 150 GHz (x = 2,64), diperoleh f(2,64) ≈ −0,953 sehingga ΔT_tSZ ≈ −260 μK (lubang dingin jelas di peta SPT/ACT), sedangkan di 353 GHz (x = 6,21) diperoleh f(6,21) ≈ +2,23 atau ΔT_tSZ ≈ +608 μK (bintik terang). Latihan: evaluasi ΔT_tSZ pada 90 GHz untuk y = 5×10^-5.</p>
   <h4>Batas Cakupan</h4><p>Koreksi relativistik tSZ untuk gugus sangat panas (T_e &gt; 10 keV) hanya disebutkan sebagai penyempurnaan tingkat lanjut.</p>
   <h4>Keterkaitan</h4><p>Menerapkan konsep distorsi-y dari Bab 1C ke objek astrofisika terlokalisasi.</p>
   <h4>Kesalahan umum</h4><p>Mengira sinyal gugus galaksi tSZ meredup mengikuti hukum 1/D_L^2 seperti sinar-X; amplitudo ΔT/T tSZ sama sekali independen dari redshift gugus.</p>
@@ -802,7 +802,7 @@
   <h4>Poin bahasan</h4><p>Likelihood skala besar (ℓ ≤ 29) tidak Gaussian karena jumlah mode (2ℓ+1) sangat kecil sehingga dihitung berbasis peta (Commander / SimAll); likelihood skala kecil (ℓ ≥ 30, Plik) memakai aproksimasi pseudo-C_ℓ Gaussian bersama 19+ parameter gangguan (nuisance) untuk kalibrasi dan foreground; penjelajahan ruang parameter dengan MCMC (CosmoMC / Cobaya) dan kode Boltzmann (CAMB / CLASS).</p>
   <h4>Definisi &amp; notasi</h4><p>Posterior p(θ|d); likelihood L(d|θ); prior p(θ); parameter gangguan α_nuis; matriks kovariansi C.</p>
   <h4>Rumus &amp; prosedur</h4><p>p(θ|d) = L(d|θ) p(θ) / Z. Pada rezim Gaussian: −2 ln L(d|θ) = [Ĉ − C(θ)]^T C_cov^-1 [Ĉ − C(θ)] + konstanta. Konvergensi rantai MCMC diuji menggunakan statistik Gelman–Rubin R − 1 &lt; 0,01.</p>
-  <h4>Contoh &amp; latihan</h4><p>Contoh: satu evaluasi kode Boltzmann CAMB/CLASS pada parameter ΛCDM membutuhkan waktu ~0,5–1 detik; karena ratusan ribu langkah MCMC diperlukan untuk memetakan posterior 25+ dimensi (6 kosmologi + ~19 nuisance), emulator jaringan saraf dan sampling paralel sering dimanfaatkan. Latihan: mengapa distribusi chi-kuadrat pada ℓ = 2 menghasilkan ekor kanan miring yang tidak dapat didekati Gaussian?</p>
+  <h4>Contoh &amp; latihan</h4><p>Contoh: untuk tiga bin multipol independen dengan residu (Ĉ − C) = (+10, −5, +8) μK^2 dan simpangan baku diagonal σ = (10, 10, 4) μK^2, nilai statistik chi-kuadrat adalah −2 ln L = (10/10)^2 + (−5/10)^2 + (8/4)^2 = 1,00 + 0,25 + 4,00 = 5,25 (tanpa suku normalisasi). Dalam praktik, ratusan ribu langkah MCMC CAMB/CLASS (~0,5–1 s/langkah) diperlukan pada 25+ dimensi parameter. Latihan: mengapa distribusi chi-kuadrat pada ℓ = 2 menghasilkan ekor kanan miring yang tidak dapat didekati Gaussian?</p>
   <h4>Batas Cakupan</h4><p>Tidak menuliskan implementasi kode MCMC; hanya konsep metodologi inferensi.</p>
   <h4>Keterkaitan</h4><p>Menjadi standar operasional analisis data seluruh survei modern (Planck, ACT, SPT).</p>
   <h4>Kesalahan umum</h4><p>Melaporkan nilai rata-rata posterior tanpa menyertakan prior dan daftar data gabungan yang dipakai (misalnya CMB-only vs CMB+BAO).</p>
@@ -816,7 +816,7 @@
   <h4>Poin bahasan</h4><p>Dua model dengan nilai Ω_b h^2, Ω_c h^2, dan D_M(z_*) identik memiliki spektrum puncak akustik primer hampir sama meski H_0 dan Ω_K berbeda; pemecahan degenerasi dilakukan lewat polarisasi EE rendah (τ), lensing CMB (σ_8/Ω_K), BAO (H_0/Ω_K), dan supernova Ia (w_0/Ω_Λ).</p>
   <h4>Definisi &amp; notasi</h4><p>Jarak D_M(z_*); kombinasi A_s e^-2τ; degenerasi sudut Ω_K–H_0.</p>
   <h4>Rumus &amp; prosedur</h4><p>Contoh kuantitatif: dengan menambahkan data BAO (pengukuran rasio D_M(z)/r_drag pada z ~ 0,1–2,3) ke Planck, ketidakpastian Ω_K menyusut drastis dari ±0,0065 (TT+TE+EE saja) menjadi ±0,0019 (Planck+BAO).</p>
-  <h4>Contoh &amp; latihan</h4><p>Contoh: dalam model dengan parameter kelengkungan bebas, CMB-only sedikit menyukai ruang agak tertutup (Ω_K ≈ −0,044) karena efek penghalusan puncak mirip A_L &gt; 1, namun penambahan BAO maupun lensing segera mengembalikannya tepat ke datar Ω_K = 0,0007 ± 0,0019. Latihan: jelaskan bagaimana penambahan data supernova Ia mematahkan degenerasi Ω_m–w_0.</p>
+  <h4>Contoh &amp; latihan</h4><p>Contoh: jika Ω_K dibuka bebas, ketidakpastian CMB-only masih ±0,0065 dan sedikit terdorong ke ruang tertutup (Ω_K ≈ −0,044) akibat penghalusan puncak; penambahan BAO mereduksi ketidakpastian sebesar faktor 0,0065/0,0019 ≈ 3,4× dan mengunci nilai kembali ke Ω_K = 0,0007 ± 0,0019. Latihan: jelaskan bagaimana penambahan data supernova Ia mematahkan degenerasi Ω_m–w_0.</p>
   <h4>Batas Cakupan</h4><p>Fokus pada degenerasi standar di sekitar ΛCDM; model energi gelap eksotis dinamis hanya disinggung ringkas.</p>
   <h4>Keterkaitan</h4><p>Menghubungkan peran BAO dan SNe Ia (Buku 34 &amp; 37) sebagai mitra wajib CMB.</p>
   <h4>Kesalahan umum</h4><p>Menarik kesimpulan dari satu data CMB saja untuk parameter zaman akhir seperti w_0 atau Ω_K tanpa memeriksa korelasi antar-parameter di kontur posterior 2D.</p>
@@ -830,7 +830,7 @@
   <h4>Poin bahasan</h4><p>Model standar memprediksi N_eff = 3,046 (atau ~3,044 pada hitungan modern) akibat kopling parsial neutrino saat anihilasi e^+e^-; nilai Planck 2018 + BAO: N_eff = 2,99 ± 0,17 (konsisten penuh dengan 3 spesies neutrino standar); batas w_0 dari Planck+SNe+BAO: w_0 = −1,03 ± 0,03.</p>
   <h4>Definisi &amp; notasi</h4><p>Jumlah efektif spesies relativistik N_eff; rasio redaman terhadap horizon suara θ_D/θ_* = k_D^-1/r_s; parameter persamaan keadaan w_0 = P_DE/ρ_DE.</p>
   <h4>Rumus &amp; prosedur</h4><p>Penambahan ΔN_eff menaikkan laju ekspansi awal H(z_*) ∝ √ρ_r. Sementara r_s ∝ H^-1, skala difusi Silk berubah sebagai r_D ∝ H^-1/2, sehingga rasio r_D / r_s meningkat ∝ H^+1/2 — menghasilkan peredaman lebih kuat di ekor tinggi TT.</p>
-  <h4>Contoh &amp; latihan</h4><p>Contoh: upaya menaikkan nilai H_0 dari CMB dengan menambah ΔN_eff ≈ 0,5 memang menggeser H_0 lebih tinggi, namun sekaligus meningkatkan daya redaman Silk dan merusak kecocokan puncak tinggi Planck + SPT/ACT. Latihan: mengapa r_s dan r_D memiliki pangkat berbeda terhadap H(z_*)?</p>
+  <h4>Contoh &amp; latihan</h4><p>Contoh: penambahan ΔN_eff = 0,5 (dari 3,046 ke 3,546) menaikkan densitas energi radiasi ρ_r sekitar +5,7% (fraksi neutrino terhadap radiasi total ~41%) sehingga H(z_*) meningkat ~2,8% dan rasio r_D/r_s ∝ H^+1/2 naik ~1,4%; peningkatan peredaman ekor tinggi inilah yang ditolak data puncak tinggi Planck + ACT/SPT. Latihan: mengapa r_s dan r_D memiliki pangkat berbeda terhadap H(z_*)?</p>
   <h4>Batas Cakupan</h4><p>Hanya mengkaji perluasan satu-parameter standar; diskusi lengkap alternatif pemecahan tegangan Hubble ada di Bab 15.</p>
   <h4>Keterkaitan</h4><p>Menunjukkan ketahanan uji parameter standar terhadap fisika baru di alam semesta awal.</p>
   <h4>Kesalahan umum</h4><p>Mengira N_eff harus bernilai tepat bilangan bulat 3,000; nilai standar sedikit di atas 3 karena pemanasan parsial neutrino saat anihilasi elektron-positron.</p>
@@ -994,7 +994,7 @@
   <h4>Poin bahasan</h4><p>Karena E-mode (~5 μK) sekitar 100 kali lebih kuat daripada target B-mode primordial (r ~ 0,01 → ~0,05 μK), kebocoran 1% dari E ke B akibat batas tajam topeng survei langsung membanjiri sinyal tensor; pemecahan menggunakan fungsi jendela terdiferensiasi mulus (Smith 2006) atau matriks pemurnian (matrix purification).</p>
   <h4>Definisi &amp; notasi</h4><p>Rasio kebocoran E→B; fungsi jendela apodisasi W(n̂); estimator pure-B.</p>
   <h4>Rumus &amp; prosedur</h4><p>Mode B murni didefinisikan dengan syarat fungsi topeng W serta turunan pertama dan keduanya bernilai nol di tepi survei (W = ∂W = ∂^2W = 0), yang menghilangkan suku batas penyebab pencampuran E→B.</p>
-  <h4>Contoh &amp; latihan</h4><p>Contoh: dalam survei langit kecil f_sky ≈ 0,01 seperti BICEP/Keck, penggunaan matrix purification wajib agar varians E→B ditekan beberapa orde magnitudo di bawah sinyal r &lt; 0,03. Latihan: mengapa kebocoran E→B menjadi jauh lebih kritis pada ℓ &lt; 100 dibanding pada ℓ ≈ 1000?</p>
+  <h4>Contoh &amp; latihan</h4><p>Contoh: jika sinyal E-mode beramplitudo ~5 μK dan terjadi kebocoran tepi topeng hanya 2% (0,02), amplitudo B-mode palsu yang muncul adalah 0,02 × 5 μK = 0,10 μK — dua kali lebih besar daripada sinyal tensor r = 0,036 (~0,05 μK di ℓ = 80). Oleh sebab itu, survei f_sky ≈ 0,01 seperti BICEP/Keck wajib memakai matrix purification. Latihan: mengapa kebocoran E→B menjadi jauh lebih kritis pada ℓ &lt; 100 dibanding pada ℓ ≈ 1000?</p>
   <h4>Batas Cakupan</h4><p>Hanya mengkaji konsep pemisahan matematis di tepi survei; tidak membahas kebocoran instrumental T→P.</p>
   <h4>Keterkaitan</h4><p>Menutup rantai pengolahan peta CMB dari langit penuh hingga siap dipakai pada uji simetri paritas dan anomali (Bab 14).</p>
   <h4>Kesalahan umum</h4><p>Menjalankan transformasi harmonik bola spin-2 standar pada peta bertepi tajam lalu mengklaim daya B-mode yang muncul adalah gelombang gravitasi primordial.</p>
@@ -1116,7 +1116,7 @@
   <h4>Poin bahasan</h4><p>Model Early Dark Energy (EDE) menambahkan medan skalar yang aktif sebentar di sekitar z ~ 3500 untuk memperkecil r_s; variasi konstanta struktur halus α menggeser energi ikat B_H sehingga menggeser z_*; kedua kelas model diuji ketat oleh spektrum EE/TT resolusi tinggi ACT dan SPT.</p>
   <h4>Definisi &amp; notasi</h4><p>Fraksi puncak energi gelap awal f_EDE; redshift aktivasi z_c; variasi relatif Δα/α.</p>
   <h4>Rumus &amp; prosedur</h4><p>Dalam model variasi α, energi ikat hidrogen berubah sebagai B_H ∝ α^2 dan penampang Thomson σ_T ∝ α^2, sehingga menggeser kedua posisi puncak dan ekor difusi Silk secara spesifik.</p>
-  <h4>Contoh &amp; latihan</h4><p>Contoh: penggabungan data Planck dengan ACT DR4 dan SPT-3G secara signifikan mempersempit parameter ruang model EDE dibanding penggunaan Planck saja. Latihan: mengapa pengukuran presisi tinggi spektrum EE pada ℓ = 1000–2500 menjadi penguji terbaik bagi model rekombinasi termodifikasi?</p>
+  <h4>Contoh &amp; latihan</h4><p>Contoh: untuk variasi konstanta struktur halus Δα/α = +10^-3, energi ikat hidrogen bergeser sebesar ΔB_H/B_H ≈ 2 Δα/α = +0,2% (dari 13,60 eV ke 13,627 eV), sehingga suhu dan redshift rekombinasi naik sekitar +0,2% (dari z_* ≈ 1090 ke ~1092,2) dan turut menggeser skala sudut θ_* terukur 0,03%; batas gabungan Planck + ACT/SPT pun membatasi |Δα/α| ≲ 10^-3. Latihan: mengapa pengukuran presisi tinggi spektrum EE pada ℓ = 1000–2500 menjadi penguji terbaik bagi model rekombinasi termodifikasi?</p>
   <h4>Batas Cakupan</h4><p>Hanya memaparkan prinsip uji observasional CMB; tidak membahas penurunan Lagrangian lengkap model eksotis.</p>
   <h4>Keterkaitan</h4><p>Menghubungkan mikrofisika Bab 3 dengan perdebatan kosmologi modern.</p>
   <h4>Kesalahan umum</h4><p>Menganggap model dengan 3 parameter tambahan yang hanya sedikit memperbaiki H_0 otomatis lebih unggul tanpa menghitung penalti statistik Akaike/Bayesian (ΔAIC / ΔBIC).</p>
@@ -1144,7 +1144,7 @@
   <h4>Poin bahasan</h4><p>Korelasi silang CMB lensing × galaksi/quasar DESI/Euclid/LSST untuk tomografi pertumbuhan struktur; tSZ/kSZ × galaksi untuk memetakan profil gas baryon di sekitar halo; penggabungan BAO + CMB untuk kendala dinamika w_0–w_a.</p>
   <h4>Definisi &amp; notasi</h4><p>Koefisien korelasi silang r_×; parameter energi gelap dinamis (w_0, w_a); indeks pertumbuhan struktur f σ_8.</p>
   <h4>Rumus &amp; prosedur</h4><p>Dengan memadukan dua survei ber-sistematis instrumen berbeda (radio/submm CMB vs optik/IR galaksi), korelasi silang ⟨δ_g κ_CMB⟩ bebas dari bias derau auto-korelasi masing-masing instrumen.</p>
-  <h4>Contoh &amp; latihan</h4><p>Contoh: penggabungan peta konvergensi lensing ACT DR6 / Planck dengan katalog galaksi z ~ 1–2 memberikan pengujian paling ketat terhadap teori gravitasi modifikasi dan laju keruntuhan struktur. Latihan: sebutkan satu jenis sistematis instrumen yang hilang pada korelasi silang κ_CMB × δ_g namun muncul pada auto-spektrum δ_g × δ_g.</p>
+  <h4>Contoh &amp; latihan</h4><p>Contoh: bila suatu survei galaksi mengalami bias derau sistematis N_gg yang menyumbang 20% daya di auto-spektrum δ_g × δ_g namun tak berkorelasi dengan CMB, korelasi silang κ_CMB × δ_g menghapus seluruh suku N_gg tersebut; dengan SNR ~ 30σ untuk korelasi silang dan galat fraksional ~3,3%, estimasi bias galaksi dan amplitudo pertumbuhan f σ_8 tetap tak bias. Latihan: sebutkan satu jenis sistematis instrumen yang hilang pada korelasi silang κ_CMB × δ_g namun muncul pada auto-spektrum δ_g × δ_g.</p>
   <h4>Batas Cakupan</h4><p>Tidak memaparkan spesifikasi teknis detail teleskop optik DESI/Euclid/Rubin.</p>
   <h4>Keterkaitan</h4><p>Menutup pembahasan agenda masa depan menuju ringkasan teknis praktis pada Bab 16–18.</p>
   <h4>Kesalahan umum</h4><p>Menganggap survei galaksi optik akan membuat pengukuran CMB tidak lagi relevan; CMB justru menjadi jangkar awal berpresisi tertinggi yang memaksimalkan nilai ilmiah seluruh survei z rendah.</p>
@@ -1191,7 +1191,7 @@
   <h4>Poin bahasan</h4><p>Jenis produk utama: peta langit bersih (SMICA, NILC, SEVEM, Commander) dalam format FITS, peta frekuensi tunggal (30–857 GHz), topeng Galaksi/sumber titik (GAL020–GAL097), tabel spektrum daya D_ℓ, dan rantai MCMC posterior siap pakai.</p>
   <h4>Definisi &amp; notasi</h4><p>Format berkas FITS; satuan peta (K_CMB vs μK_CMB vs MJy/sr untuk 545/857 GHz); fungsi jendela berkas B_ℓ.</p>
   <h4>Rumus &amp; prosedur</h4><p>Dalam analisis pseudo-C_ℓ, efek peredaman resolusi instrumen harus dikoreksi dengan membagi terhadap kuadrat fungsi jendela berkas dan jendela piksel: C_ℓ^true ≈ C_ℓ^deconv / (B_ℓ^2 P_ℓ^2).</p>
-  <h4>Contoh &amp; latihan</h4><p>Contoh: kanal Planck 545 GHz dan 857 GHz didistribusikan dalam satuan kecerahan permukaan MJy/sr alih-alih K_CMB karena digunakan terutama untuk memetakan debu dan CIB, sehingga memerlukan faktor konversi khusus jika dicampur dengan peta 100–353 GHz. Latihan: sebutkan mengapa analisis polarisasi membutuhkan ekstensi tabel FITS yang memuat I, Q, dan U sekaligus.</p>
+  <h4>Contoh &amp; latihan</h4><p>Contoh: pada frekuensi 545 GHz, nilai konversi standar Planck dB_ν/dT ≈ 58,04 MJy sr^-1 K_CMB^-1; dengan demikian, fluktuasi kecerahan permukaan ΔI_ν = 1,0 MJy sr^-1 setara dengan ΔT_CMB = 1,0 / 58,04 ≈ 0,0172 K = 17,2 mK (dan koreksi peredaman berkas pada B_ℓ = 0,8 menaikkan daya 1/B_ℓ^2 = 1/0,64 ≈ 1,56×). Latihan: sebutkan mengapa analisis polarisasi membutuhkan ekstensi tabel FITS yang memuat I, Q, dan U sekaligus.</p>
   <h4>Batas Cakupan</h4><p>Nama berkas persis pada server arsip dapat berubah lintas rilis (PR3 vs PR4/NPIPE).</p>
   <h4>Keterkaitan</h4><p>Menghubungkan teori dengan data observasi nyata yang tersedia bebas untuk peneliti dan mahasiswa.</p>
   <h4>Kesalahan umum</h4><p>Mencampur satuan K_CMB dengan MJy/sr atau lupa membagi fungsi jendela berkas B_ℓ^2 saat membandingkan peta 143 GHz terhadap prediksi CAMB.</p>
@@ -1205,7 +1205,7 @@
   <h4>Poin bahasan</h4><p>Peta selisih setengah-misi (HM1 − HM2) atau antar-detektor (DS1 − DS2) secara ideal menghapus seluruh sinyal kosmik dan menyisakan murni derau instrumen + kemungkinan sistematis; verifikasi silang antara dua kode Boltzmann independen (CAMB vs CLASS) memastikan kesalahan numerik &lt;0,1%.</p>
   <h4>Definisi &amp; notasi</h4><p>Peta null ΔM = (M_1 − M_2)/2; uji χ^2 null; potensi galat transfer function.</p>
   <h4>Rumus &amp; prosedur</h4><p>Jika kedua paruh data independen memiliki derau sama σ, varians peta selisih (M_1 − M_2)/2 sama persis dengan varians peta jumlah (M_1 + M_2)/2 namun dengan sinyal langit nol.</p>
-  <h4>Contoh &amp; latihan</h4><p>Contoh: pada validasi Planck PR3, uji silang peta setengah-misi berhasil menemukan dan memodelkan efek kebocoran dari kalibrasi ADC non-linear pada detektor HFI sebelum merilis parameter kosmologi final. Latihan: mengapa auto-spektrum M_1 × M_1 memiliki bias derau positif sementara cross-spektrum M_1 × M_2 tidak?</p>
+  <h4>Contoh &amp; latihan</h4><p>Contoh: bila peta setengah-misi HM1 dan HM2 memiliki simpangan baku derau per piksel σ = 40 μK, maka peta null (HM1 − HM2)/2 memiliki varians (40^2 + 40^2)/4 = 800 μK^2 (simpangan baku ≈ 28,3 μK), persis sama dengan varians derau peta jumlah (HM1 + HM2)/2; nilai χ^2 tereduksi null yang jauh dari 1,0 langsung mengindikasikan sistematis tersisa (seperti efek ADC HFI di PR3). Latihan: mengapa auto-spektrum M_1 × M_1 memiliki bias derau positif sementara cross-spektrum M_1 × M_2 tidak?</p>
   <h4>Batas Cakupan</h4><p>Hanya mencakup prinsip validasi statistik dasar; teknik kalibrasi elektronik laboratorium berada di luar cakupan.</p>
   <h4>Keterkaitan</h4><p>Melengkapi praktik komputasi Bab 16A–C sebelum masuk ke latihan analisis komprehensif Bab 17.</p>
   <h4>Kesalahan umum</h4><p>Mengabaikan uji null setengah-misi dan langsung melaporkan fitur kecil pada spektrum daya tanpa memastikan fitur itu hadir konsisten di kedua paruh misi.</p>
@@ -1219,7 +1219,7 @@
   <h4>Poin bahasan</h4><p>Proyeksi Mollweide mempertahankan proporsi luas sudut sehingga fitur di lintang Galaksi tinggi tidak tampak menggelembung seperti pada proyeksi silinder; penggunaan rentang skala warna baku (±300 μK untuk temperatur primer, ±10 μK untuk polarisasi E-mode) dan catatan FWHM smoothing.</p>
   <h4>Definisi &amp; notasi</h4><p>Proyeksi Mollweide; koordinat Galaksi (l = 0°, b = 0° di tengah); rentang skala warna ±ΔT_max (μK).</p>
   <h4>Rumus &amp; prosedur</h4><p>Konvensi astronomi meletakkan pusat Galaksi di tengah peta dan bujur Galaksi l bertambah ke arah kiri (timur di langit).</p>
-  <h4>Contoh &amp; latihan</h4><p>Contoh: jika sebuah peta temperatur penuh Planck diberi rentang warna terlalu sempit (±50 μK), hampir seluruh bidang langit akan jenuh menjadi merah/biru pekat dan menghilangkan informasi kontras puncak akustik. Sebaliknya rentang terlalu lebar (±3000 μK) hanya akan menampakkan dipol lokal. Latihan: mengapa peta polarisasi EE perlu menggunakan skala warna ±5–10 μK bukan ±300 μK?</p>
+  <h4>Contoh &amp; latihan</h4><p>Contoh: dengan RMS anisotropi temperatur CMB sekitar σ_T ≈ 100 μK, pemilihan rentang warna simetris ±300 μK mencakup rentang ±3σ (~99,7% distribusi Gaussian) tanpa menjenuhkan kontras puncak akustik; sebaliknya untuk peta polarisasi E-mode (σ_E ≈ 5 μK), rentang ±3σ yang tepat adalah ±15 μK (atau ±10 μK untuk menonjolkan fitur halus). Latihan: mengapa peta polarisasi EE perlu menggunakan skala warna ±5–10 μK bukan ±300 μK?</p>
   <h4>Batas Cakupan</h4><p>Fokus pada kaidah visualisasi ilmiah CMB; tata letak grafis cetak dibahas di panduan terpisah.</p>
   <h4>Keterkaitan</h4><p>Menyiapkan keterampilan komunikasi visual untuk sintesis akhir dan studi kasus pada Bab 17–18.</p>
   <h4>Kesalahan umum</h4><p>Memakai skala warna pelangi (rainbow/jet) tak seragam perseptual atau mencampurkan dua peta dengan tingkat penghalusan (FWHM) berbeda tanpa mencantumkannya di keterangan.</p>
@@ -1279,7 +1279,7 @@
   <h4>Tujuan</h4><p>Menyusun tabel tanda intensitas (negatif, nol, positif) pada tiga frekuensi diagnostik utama.</p>
   <h4>Poin bahasan</h4><p>Satu objek terang di 90 GHz mungkin sumber radio; satu objek gelap di 90 &amp; 150 GHz yang menghilang di 217 GHz lalu berubah terang di 353 GHz adalah gugus galaksi panas (tSZ) yang tak terbantahkan.</p>
   <h4>Definisi &amp; notasi</h4><p>Tanda ΔT_CMB pada 90 GHz, 150 GHz, 217 GHz, dan 353 GHz; parameter Compton-y.</p>
-  <h4>Rumus &amp; prosedur</h4><p>Tanda spektral f(x) = x coth(x/2) − 4: negatif di 90 GHz (x = 1,58 → f ≈ −1,59) dan 150 GHz (x = 2,64 → f ≈ −0,95); nol di 217,6 GHz (x = 3,83); positif di 353 GHz (x = 6,21 → f ≈ +2,23).</p>
+  <h4>Rumus &amp; prosedur</h4><p>Merujuk titik nol 217,6 GHz dari Bab 1C, tanda spektral f(x) = x coth(x/2) − 4 bernilai negatif di 90 GHz (f ≈ −1,59) dan 150 GHz (f ≈ −0,95), nol di 217,6 GHz, serta positif di 353 GHz (f ≈ +2,23).</p>
   <h4>Contoh &amp; latihan</h4><p>Contoh: untuk gugus y = 10^-4, ΔT_tSZ berturut-turut adalah ≈ −433 μK (90 GHz), ≈ −260 μK (150 GHz), ≈ 0 μK (217 GHz), dan ≈ +608 μK (353 GHz). Latihan: bagaimana membedakan sebuah sumber radio sinkrotron terang di 150 GHz dari gugus tSZ menggunakan peta 90 dan 217 GHz?</p>
   <h4>Batas Cakupan</h4><p>Hanya mencakup pemisahan kualitatif-kuantitatif dasar pada 3–4 pita tanpa mengulas pemfilteran matched filter penuh.</p>
   <h4>Keterkaitan</h4><p>Mengaplikasikan Bab 10A ke simulasi identifikasi objek peta multi-frekuensi Bab 12.</p>
@@ -1294,7 +1294,7 @@
   <h4>Poin bahasan</h4><p>Enam gerbang verifikasi: (1) uji konsistensi multi-frekuensi terhadap debu dan synkrotron; (2) pengujian efisiensi delensing terhadap B-mode lensing; (3) uji null waktu/detektor/elevasi; (4) verifikasi kebocoran T→P dan E→B; (5) konsistensi dengan batas atas eksperimen independen (BK18, SO, LiteBIRD); (6) signifikansi global pasca-koreksi nuisance.</p>
   <h4>Definisi &amp; notasi</h4><p>Rasio r; signifikansi deteksi σ; korelasi lintas frekuensi ρ_fg.</p>
   <h4>Rumus &amp; prosedur</h4><p>Model uji sederhana memverifikasi apakah amplitudo terukur A_B konstan dalam satuan suhu CMB di seluruh kanal kosmologis (90, 150, 220 GHz) sementara komponen debu berskala ∝ ν^1,55 B_ν(T_d).</p>
-  <h4>Contoh &amp; latihan</h4><p>Contoh: ketika diterapkan pada klaim BICEP2 2014, gerbang pertama (uji multi-frekuensi dengan kanal 353 GHz Planck) langsung gagal menunjukkan sifat akromatik CMB, menyelamatkan komunitas dari kesimpulan prematur. Latihan: rancang sebuah skenario klaim palsu yang lolos uji null namun gagal uji multi-frekuensi.</p>
+  <h4>Contoh &amp; latihan</h4><p>Contoh: untuk debu Galaksi bermodel MBB (T_d = 19,6 K, β_d = 1,55), rasio amplitudo daya B-mode debu antara 353 GHz dan 150 GHz mencapai ~600–900× (amplitudo peta ~25–30×), sedangkan CMB primordial sejati memiliki rasio tepat 1,00 dalam satuan K_CMB. Pada klaim BICEP2 2014, pengujian silang terhadap peta 353 GHz Planck gagal menunjukkan rasio 1,00 tersebut. Latihan: rancang sebuah skenario klaim palsu yang lolos uji null namun gagal uji multi-frekuensi.</p>
   <h4>Batas Cakupan</h4><p>Berfokus pada epistemologi verifikasi eksperimental, bukan evaluasi politik atau media.</p>
   <h4>Keterkaitan</h4><p>Mensintesis pelajaran BICEP2 (Bab 13B), delensing (Bab 9E), dan uji null (Bab 16D).</p>
   <h4>Kesalahan umum</h4><p>Menerima laporan deteksi B-mode pada satu frekuensi tunggal hanya karena statistik χ^2 terlihat signifikan di atas 5σ.</p>
@@ -1392,154 +1392,103 @@
 </details>
 
 <h2>Daftar Pustaka Kunci</h2>
-<p>Seluruh 148 rujukan berikut bersifat unik (telah dinormalisasi dan dideduplikasi) dan benar-benar dirujuk langsung pada subbab di atas.</p>
+<p>Seluruh 97 rujukan berikut bersifat unik (telah dinormalisasi dan dideduplikasi) dan benar-benar dirujuk langsung pada subbab di atas.</p>
 <ol>
-<li>ada degenerasi geometris antara kelengkungan dan energi gelap pada D_M(z_*).</li>
-<li>akibat pergeseran merah gravitasi yang mengalahkan pemanasan adiabatik, calon sumur padat justru terlihat dingin.</li>
-<li>amplitudo ΔT/T tSZ sama sekali independen dari redshift gugus.</li>
-<li>bahkan di wilayah terbersih, amplitudo debu di 150 GHz setara dengan r ≈ 0,01–0,1.</li>
-<li>Berusaha memisahkan kSZ dari CMB primer hanya dengan membandingkan peta pada dua frekuensi berbeda.</li>
-<li>CMB justru menjadi jangkar awal berpresisi tertinggi yang memaksimalkan nilai ilmiah seluruh survei z rendah.</li>
-<li>debu Galaksi dan lensing gravitasi E→B mendominasi sinyal pada skala pengamatan nyata.</li>
-<li>delensing hanya mengurangi B-mode akibat lensing gravitasi E→B.</li>
-<li>dengan puluhan ribu detektor TES berpendingin, survei darat kecil melampaui kedalaman peta Planck secara drastis pada skala busur-menit.</li>
-<li>derau atmosfer 1/f dan cakupan langit terbatas menjadikan satelit ruang angkasa tak tergantikan pada skala terbesar.</li>
-<li>deteksi aberasi-modulasi Planck justru yang memberikan konfirmasi independen langsung.</li>
-<li>dua model berbeda dengan τ_reio sama dapat memiliki nilai D_3000^(kSZ) berbeda jauh.</li>
-<li>ekor energi tinggi distribusi Planck masih sanggup mengionisasi ulang atom hidrogen netral sampai k_B T turun ~50 kali lebih rendah.</li>
-<li>faktanya k_B T_* hanya ~0,26 eV karena rasio foton-terhadap-baryon yang sangat besar (~1,6×10^9).</li>
-<li>fitur gugus adalah anisotropi sekunder pada sudut sempit, bukan tanda non-Gaussianitas primordial.</li>
-<li>galat seleksi sistematis dan kontaminasi debu masih aktif diselidiki bersama hipotesis fisika baru.</li>
-<li>gerak Bima Sakti di dalam Grup Lokal memutar arah vektor bersih dari ~271° ke ~264°.</li>
-<li>hanya sebagian kecil (~5–10% dari fluktuasi) yang terpolarisasi karena kuadrupol lokal sangat kecil di rezim kopling ketat.</li>
-<li>itu adalah B-mode lensing gravitasi yang sudah terdeteksi signifikan oleh SPTpol, ACT, POLARBEAR, dan BICEP/Keck.</li>
-<li>itu adalah batas informasi fundamental satu langit teramati.</li>
-<li>itu merupakan daya dari sumber titik inframerah/radio dan efek tSZ/kSZ.</li>
-<li>jaraknya dari nol hanyalah 0,18σ.</li>
-<li>keberadaan baryon menurunkannya sebesar ~22% tepat di saat rekombinasi.</li>
-<li>keduanya adalah parameter turunan yang bergantung pada asumsi model datar ΛCDM.</li>
-<li>keduanya berbeda sekitar 30 unit redshift.</li>
-<li>kendala terkuat justru muncul dari efek lensing terhadap pertumbuhan struktur akhir.</li>
-<li>kernel lensing memuncak pada struktur skala besar di z ≈ 2.</li>
-<li>ketebalan berhingga inilah yang memungkinkan quadrupul temperatur lokal mengubah sebagian foton menjadi terpolarisasi linier.</li>
-<li>ketidakselarasan fasa TT–EE justru membuktikan model osilasi akustik secara independen.</li>
-<li>Langsung melompat ke dokumentasi likelihood Planck tanpa memahami lebih dulu fisika osilasi akustik dan varians kosmik.</li>
-<li>lensing CMB menggunakan tekstur fluktuasi temperatur/polarisasi itu sendiri sebagai pola latar belakang.</li>
-<li>lensing hanya meredistribusi arah foton dan mempertahankan kecerahan permukaan.</li>
-<li>materi gelap dingin tidak ikut berdifusi bersama foton.</li>
-<li>Melaporkan nilai rata-rata posterior tanpa menyertakan prior dan daftar data gabungan yang dipakai (misalnya CMB-only vs CMB+BAO).</li>
-<li>Memakai skala warna pelangi (rainbow/jet) tak seragam perseptual atau mencampurkan dua peta dengan tingkat penghalusan (FWHM) berbeda tanpa mencantumkannya di keterangan.</li>
-<li>Membagi langsung pseudo-C_ℓ dengan f_sky tanpa melakukan dekonvolusi matriks M_ℓℓ′ pada spektrum yang memiliki kemiringan tajam atau banyak lubang sumber titik.</li>
-<li>Membandingkan output D_ℓ CAMB tanpa mengaktifkan flag lensing (do_lensing) terhadap data puncak tinggi Planck sehingga menghasilkan ketidakcocokan χ^2 buatan.</li>
-<li>Membayangkan permukaan hamburan terakhir sebagai kulit bola tipis tanpa ketebalan.</li>
-<li>Memperlakukan Q dan U sebagai besaran skalar yang invarian terhadap rotasi koordinat langit seperti temperatur ΔT.</li>
-<li>Menarik kesimpulan dari satu data CMB saja untuk parameter zaman akhir seperti w_0 atau Ω_K tanpa memeriksa korelasi antar-parameter di kontur posterior 2D.</li>
-<li>Mencampur satuan K_CMB dengan MJy/sr atau lupa membagi fungsi jendela berkas B_ℓ^2 saat membandingkan peta 143 GHz terhadap prediksi CAMB.</li>
-<li>Mencampuradukkan urutan z_*, z_drag, dan z_eq atau menganggap reionisasi terjadi sebelum permukaan hamburan terakhir.</li>
-<li>Menerima laporan deteksi B-mode pada satu frekuensi tunggal hanya karena statistik χ^2 terlihat signifikan di atas 5σ.</li>
-<li>Menerima satu indikator 2,5σ di satu spektrum tanpa menguji konsistensinya terhadap spektrum rekonstruksi 4-titik dan data BAO.</li>
-<li>Menerjemahkan secara kaku istilah universal (seperti HEALPix, B-mode, atau Sachs–Wolfe) hingga mengaburkan makna teknisnya.</li>
-<li>Mengabaikan fakta bahwa asimetri menghilang di skala kecil ℓ &gt; 600 saat mengajukan klaim pelanggaran prinsip kosmologis global.</li>
-<li>Mengabaikan koreksi aberasi pada survei langit parsial kecil dengan dalih rata-rata langit penuh bernilai nol.</li>
-<li>Mengabaikan uji null setengah-misi dan langsung melaporkan fitur kecil pada spektrum daya tanpa memastikan fitur itu hadir konsisten di kedua paruh misi.</li>
-<li>Menganggap anomali dipol quasar sudah membantah model Big Bang.</li>
-<li>Menganggap anomali S_1/2 sudah berada di atas 5σ secara global tanpa memperhitungkan bias seleksi pasca-pengamatan (look-elsewhere effect).</li>
-<li>Menganggap arah dipol Matahari sama persis dengan arah tarik Great Attractor.</li>
-<li>Menganggap CMB hanya membuktikan eksistensi materi gelap secara samar.</li>
-<li>Menganggap CMB membatasi massa neutrino hanya lewat puncak akustik primer.</li>
-<li>Menganggap delensing otomatis menghapus foreground debu Galaksi.</li>
-<li>Menganggap densitas baryon saat ini bernilai ~1 atom m^-3.</li>
-<li>Menganggap distorsi-μ dapat dibentuk pada z &lt; 10^4.</li>
-<li>Menganggap ekor naik atau datar pada ℓ &gt; 3000 adalah fitur akustik primordial baru.</li>
-<li>Menganggap energi radiasi sudah habis total pada z_* = 1090.</li>
-<li>Menganggap frekuensi 100–150 GHz sepenuhnya bebas foreground.</li>
-<li>Menganggap H_0 dan usia alam semesta t_0 diukur langsung oleh satelit Planck seperti pita ukur.</li>
-<li>Menganggap hanya satelit Planck yang mengukur parameter CMB modern.</li>
-<li>Menganggap hilangnya CDM hanya mengubah tinggi puncak secara seragam tanpa memengaruhi lokasi maupun rasio puncak ganjil/genap.</li>
-<li>Menganggap kosmologi CMB sudah 'tamat' setelah Planck 2018 selesai.</li>
-<li>Menganggap lima pita frekuensi WMAP sudah cukup membersihkan debu termal berfrekuensi tinggi.</li>
-<li>Menganggap model dengan 3 parameter tambahan yang hanya sedikit memperbaiki H_0 otomatis lebih unggul tanpa menghitung penalti statistik Akaike/Bayesian (ΔAIC / ΔBIC).</li>
-<li>Menganggap Penzias dan Wilson sejak awal mencari radiasi Big Bang.</li>
-<li>Menganggap peta konvergensi κ CMB memerlukan pengukuran bentuk galaksi seperti weak lensing optik.</li>
-<li>Menganggap polarisasi CMB hanya berguna untuk mencari B-mode.</li>
-<li>Menganggap polarisasi E-mode hanya sekadar salinan redup dari peta temperatur TT.</li>
-<li>Menganggap proses rekombinasi terjadi dari elektron dan proton menjadi atom H secara seketika melalui pemancaran satu foton 13,6 eV yang langsung lepas ke ruang hampa.</li>
-<li>Menganggap satu peta CMB hasil pembersihan (seperti SMICA) bebas dari segala ketidakpastian foreground pada seluruh multipol.</li>
-<li>Menganggap semakin besar diameter cermin teleskop selalu lebih baik untuk mencari B-mode inflasi.</li>
-<li>Menganggap semua usulan solusi Early Dark Energy untuk tegangan H_0 otomatis memperbaiki tegangan S_8.</li>
-<li>Menganggap sinyal B-mode apa pun yang terdeteksi otomatis merupakan gelombang gravitasi primordial.</li>
-<li>Menganggap sinyal EB ≠ 0 dari satu analisis otomatis membuktikan keberadaan materi gelap aksion tanpa memastikan kalibrasi sudut polarisasi absolut.</li>
-<li>Menganggap survei galaksi optik akan membuat pengukuran CMB tidak lagi relevan.</li>
-<li>Menganggap tSZ hanya sebagai pengganggu (foreground) bagi CMB primer.</li>
-<li>Menggunakan proyeksi grid ekuirektangular (lon/lat) biasa untuk transformasi harmonik langit penuh tanpa bobot luas piksel cos(b) sehingga merusak ortogonalitas Y_ℓm.</li>
-<li>Menggunakan usia kasar t_0 = 1/H_0 (14,5 Gyr) tanpa faktor koreksi percepatan energi gelap dan perlambatan materi.</li>
-<li>Menghitung deviasi σ kuadrupol memakai distribusi Gaussian simetris alih-alih distribusi chi-kuadrat 5 derajat kebebasan.</li>
-<li>Mengira COBE menemukan puncak akustik pertama.</li>
-<li>Mengira daerah berdensitas lebih tinggi (calon gugus galaksi) terlihat sebagai titik panas pada skala &gt;2°.</li>
-<li>Mengira daerah langit berlintang Galaksi tinggi (|b| &gt; 50°) benar-benar bebas debu terpolarisasi.</li>
-<li>Mengira foton CMB di z_* = 1090 bersuhu ~13,6 eV (energi ionisasi H).</li>
-<li>Mengira galat besar pada ℓ = 2–10 disebabkan oleh ketidaksempurnaan sensor satelit Planck.</li>
-<li>Mengira kecepatan suara plasma purba konstan c/√3 sepanjang waktu hingga rekombinasi.</li>
-<li>Mengira lensing CMB disebabkan terutama oleh bintang dan galaksi di Bima Sakti.</li>
-<li>Mengira lensing gravitasi mengubah temperatur rata-rata monopole CMB.</li>
-<li>Mengira N_eff harus bernilai tepat bilangan bulat 3,000.</li>
-<li>Mengira nilai negatif kecil f_NL^local = −0,9 membuktikan inflasi standar gagal.</li>
-<li>Mengira puncak ke-2 lebih rendah semata-mata karena peredaman difusi Silk.</li>
-<li>Mengira reionisasi tidak bisa dideteksi dari peta CMB karena sinyalnya sangat kecil.</li>
-<li>Mengira satelit Planck sudah kehabisan kegunaan setelah 2013.</li>
-<li>Mengira seluruh cahaya CMB terpolarisasi penuh.</li>
-<li>Mengira sinyal gugus galaksi tSZ meredup mengikuti hukum 1/D_L^2 seperti sinar-X.</li>
-<li>Mengira sinyal silang TE harus selalu bernilai positif seperti auto-spektrum TT dan EE.</li>
-<li>Mengira spektrum CMB di arah gerak berubah menjadi non-Planckian.</li>
-<li>Mengira teleskop darat dapat memetakan tonjolan reionisasi B-mode di ℓ &lt; 10 secara mudah.</li>
-<li>Mengira teleskop darat selalu kalah sensitif dibanding satelit luar angkasa.</li>
-<li>Mengira τ_reio saja sudah cukup membedakan model reionisasi cepat vs lambat.</li>
-<li>Mengklaim efek ISW akhir dari supervoid terdeteksi langsung sebagai bintik dingin besar seperti Cold Spot tanpa ambiguitas statistik.</li>
-<li>Mengklaim supervoid Eridanus sudah menuntaskan misteri Cold Spot atau sebaliknya membuktikan adanya fisika eksotis baru.</li>
-<li>Mengutip angka batas atas (95% CL) dan nilai terbaik (68% CL) dalam satu tabel tanpa membedakan tingkat kepercayaannya.</li>
-<li>Menjalankan transformasi harmonik bola spin-2 standar pada peta bertepi tajam lalu mengklaim daya B-mode yang muncul adalah gelombang gravitasi primordial.</li>
-<li>Menjumlahkan nilai D_ℓ langsung untuk memperoleh varians total tanpa mengalikannya dengan Δ(ln ℓ) = Δℓ/ℓ.</li>
-<li>Menulis ulang pembahasan BBN atau model potensial inflasi panjang di dalam bab CMB sehingga mengaburkan fokus seri.</li>
-<li>Menyamakan CIB (emisi debu galaksi ekstragalaksi z ~ 1–3) dengan debu cirrus dingin Galaksi Bima Sakti di dalam bidang Galaksi.</li>
-<li>Menyamakan E-mode dan B-mode dengan medan listrik E dan medan magnet B.</li>
-<li>Menyamakan frekuensi puncak B_ν (160,2 GHz) dengan c/λ_max dari B_λ (282,0 GHz).</li>
-<li>Menyamakan nilai ℓ secara eksak dengan jumlah derajat yang bisa diselesaikan tanpa memperhatikan sifat proyeksi fungsi Bessel sferis j_ℓ(kχ).</li>
-<li>Menyamakan nilai ℓ_1 (≈220) secara persis dengan ℓ_A = π/θ_* (≈302).</li>
-<li>Menyamakan z_* (hamburan terakhir foton) dengan z_drag (kopling lepas baryon yang relevan bagi BAO).</li>
-<li>Menyangka bahwa puncak B-mode pada ℓ ≈ 1000 adalah sinyal inflasi.</li>
-<li>Menyangka tinggi lembah TT yang tak nol hanya akibat derau pengamatan atau ketidakstabilan numerik kode Boltzmann.</li>
-<li>Menyatakan dipol CMB secara otomatis pasti 100% kinematik tanpa perlu bukti tambahan.</li>
-<li>Menyatakan n_s = 0,965 berarti hampir datar sehingga secara praktis tidak berbeda dari 1,0.</li>
-<li>Menyatakan peluruhan C_ℓ pada ℓ &gt; 1000 berarti tidak ada struktur materi di alam semesta pada skala galaksi.</li>
-<li>Menyatakan posisi ℓ_1 = 220 sendirian secara mutlak membuktikan Ω_K = 0 tanpa asumsi apa pun tentang Ω_Λ.</li>
-<li>Menyatakan rekombinasi berlangsung seketika pada T = 13,6 eV.</li>
-<li>Menyatakan tegangan Hubble hanya berasal dari satelit Planck.</li>
-<li>Menyimpulkan peta CMB pasti non-Gaussian karena terdapat gugus galaksi besar.</li>
-<li>Menyimpulkan sebuah titik dingin di peta 150 GHz saja pasti gugus tSZ tanpa mengecek keberadaannya sebagai titik nol di 217 GHz dan titik terang di 353 GHz.</li>
-<li>meski merupakan jendela paling bersih di luar bidang Galaksi, sisa emisi debu tetap mendominasi pencarian B-mode di r &lt; 0,05.</li>
-<li>nilai kosmik rata-rata Planck hanya ~0,25 baryon m^-3 (dan didominasi hidrogen serta helium).</li>
-<li>nilai negatif adalah ciri wajib anti-korelasi densitas-kecepatan.</li>
-<li>nilai standar sedikit di atas 3 karena pemanasan parsial neutrino saat anihilasi elektron-positron.</li>
-<li>pada kenyataannya mereka awalnya mengira ekses 3,5 K adalah interferensi satelit atau artefak antena sebelum menghubungi kelompok Princeton.</li>
-<li>penamaan E/B hanya analogi sifat divergensi/curl dan paritas geometris.</li>
-<li>penggabungan BAO + BBN tanpa data anisotropi CMB juga menghasilkan H_0 rendah ~67–68 km s^-1 Mpc^-1.</li>
-<li>perbedaan 0,035 terukur pada signifikansi di atas 8σ.</li>
-<li>perbedaan mencolok antara puncak ke-1 dan ke-2 terutama berasal dari asimetri baryon loading.</li>
-<li>perbedaan muncul karena Jacobian |dλ/dν| = c/ν^2.</li>
-<li>puncak akustik pertama baru dipastikan resolusinya oleh eksperimen balon BOOMERanG dan MAXIMA (2000) serta satelit WMAP.</li>
-<li>radiasi masih menyumbang sekitar seperempat dari total densitas energi saat cahaya CMB dilepas.</li>
-<li>residu foreground tetap dimodelkan lewat parameter nuisance di likelihood.</li>
-<li>rilis ulang Planck PR4 (NPIPE) dan penggabungannya dengan ACT/SPT masih terus memperketat batas kosmologi.</li>
-<li>selisih terjadi karena efek fasa Φ_m pada permukaan kompresi pertama.</li>
-<li>setelah Compton tidak lagi efisien memredistribusi energi secara penuh, respons spektrum berubah menjadi tipe-y.</li>
-<li>sinyal tensor memuncak di skala besar ~2° (ℓ ≈ 80) yang tidak menuntut cermin raksasa.</li>
-<li>sinyal tSZ adalah salah satu pencari gugus galaksi ber-redshift tinggi paling efektif di astronomi.</li>
-<li>spektrum EE adalah penguji independen paling bersih untuk seluruh parameter dasar ΛCDM.</li>
-<li>spektrum kSZ benar-benar akromatik (identik dengan CMB primer).</li>
-<li>teleskop darat ACT dan SPT telah mencapai presisi sebanding bahkan melampaui Planck pada multipol ℓ &gt; 1500.</li>
-<li>tinggi dan fasa relatif puncak ke-3 terhadap puncak ke-1 dan ke-2 sangat sensitif dan tak dapat ditiru model baryon murni.</li>
-<li>tonjolan EE di ℓ &lt; 20 adalah pengukur paling bersih untuk τ_reio.</li>
-<li>transformasi Lorentz mempertahankan bentuk spektrum Planck sempurna dengan suhu yang bergeser.</li>
-<li>umumnya EDE justru menaikkan ω_c dan memperburuk S_8.</li>
-<li>WMAP masih tidak memiliki kanal &gt;100 GHz sehingga sangat terbantu oleh pemetaan HFI Planck.</li>
+<li>Abazajian et al. (2016), arXiv:1610.02743.</li>
+<li>Aiola et al. (2020), JCAP 12:047.</li>
+<li>Ali-Haïmoud &amp; Hirata (2011), PRD 83:043513.</li>
+<li>Bennett et al. (2003), ApJS 148:97.</li>
+<li>Bennett et al. (2013), ApJS 208:20.</li>
+<li>BICEP/Keck Collaboration (2021), PRL 127:151301.</li>
+<li>BICEP2/Keck &amp; Planck Collaborations (2015), PRL 114:101301.</li>
+<li>Blas, Lesgourgues &amp; Tram (2011), JCAP 07:034.</li>
+<li>Bleem et al. (2015), ApJS 216:27.</li>
+<li>Carlstrom et al. (2011), PASP 123:568.</li>
+<li>Carlstrom, Holder &amp; Reese (2002), ARAA 40:643.</li>
+<li>Carron, Lewis &amp; Challinor (2017), JCAP 05:035.</li>
+<li>Challinor &amp; Lewis (2013), PRD 88:043001.</li>
+<li>Chluba &amp; Sunyaev (2012), MNRAS 419:1294.</li>
+<li>Crittenden &amp; Turok (1996), PRL 76:575.</li>
+<li>Cyburt et al. (2016), Rev. Mod. Phys. 88:015004.</li>
+<li>de Oliveira-Costa et al. (2004), PRD 69:063516.</li>
+<li>Dicke, Peebles, Roll &amp; Wilkinson (1965), ApJ 142:414–419.</li>
+<li>Dodelson &amp; Schmidt (2020), Modern Cosmology ed. ke-2, Academic Press.</li>
+<li>Dodelson &amp; Schmidt (2020), Modern Cosmology.</li>
+<li>Efstathiou &amp; Bond (1999), MNRAS 304:75.</li>
+<li>Eisenstein &amp; Hu (1998), ApJ 496:605.</li>
+<li>Ellis &amp; Baldwin (1984), MNRAS 206:377.</li>
+<li>Eriksen et al. (2004), ApJ 605:14.</li>
+<li>Eskilt &amp; Komatsu (2022), PRD 106:063503.</li>
+<li>Fixsen (2009), ApJ 707:916.</li>
+<li>Fixsen (2009), ApJ 707:916–920.</li>
+<li>Fixsen et al. (1996), ApJ 473:576.</li>
+<li>Górski et al. (2005), ApJ 622:759.</li>
+<li>Hand et al. (2012), PRL 109:041101.</li>
+<li>Hill et al. (2020), PRD 102:043507.</li>
+<li>Hinshaw et al. (2009), ApJS 180:225.</li>
+<li>Hivon et al. (2002), ApJ 567:2.</li>
+<li>Hou et al. (2013), PRD 87:083008.</li>
+<li>Hu &amp; Dodelson (2002), ARAA 40:171–216.</li>
+<li>Hu &amp; Okamoto (2002), ApJ 574:566.</li>
+<li>Hu &amp; Sugiyama (1995), ApJ 444:489.</li>
+<li>Hu &amp; White (1997), New Astron. 2:323.</li>
+<li>Jeong et al. (2014), PRD 89:023003.</li>
+<li>Kamionkowski, Kosowsky &amp; Stebbins (1997), PRD 55:7368.</li>
+<li>Kamionkowski, Kosowsky &amp; Stebbins (1997), PRL 78:2058.</li>
+<li>Knox (1995), PRD 52:4307.</li>
+<li>Kogut et al. (1993), ApJ 419:1.</li>
+<li>Kogut et al. (2003), ApJS 148:161.</li>
+<li>Komatsu &amp; Spergel (2001), PRD 63:063002.</li>
+<li>Kosowsky (1996), Ann. Phys. 246:49.</li>
+<li>Kovac et al. (2002), Nature 420:772.</li>
+<li>Kovács et al. (2017), MNRAS 465:4166.</li>
+<li>Lesgourgues &amp; Pastor (2006), Phys. Rep. 429:307.</li>
+<li>Lewis &amp; Bridle (2002), PRD 66:103511.</li>
+<li>Lewis &amp; Challinor (2006), Phys. Rep. 429:1.</li>
+<li>Lewis, Challinor &amp; Lasenby (2000), ApJ 538:473.</li>
+<li>LiteBIRD Collaboration (2023), PTEP 2023:042F01.</li>
+<li>Madhavacheril et al. (2024), ApJ 962:113.</li>
+<li>Maldacena (2003), JHEP 05:013.</li>
+<li>Mather et al. (1994), ApJ 420:439.</li>
+<li>Mather et al. (1999), ApJ 512:511.</li>
+<li>McKellar (1941), PDAO 7:251–272.</li>
+<li>Minami &amp; Komatsu (2020), PRL 125:221301.</li>
+<li>Namikawa et al. (2022), ApJ 926:169.</li>
+<li>Noterdaeme et al. (2011), A&amp;A 526:L7.</li>
+<li>Peebles &amp; Wilkinson (1968), Phys. Rev. 174:2168.</li>
+<li>Peebles (1968), ApJ 153:1.</li>
+<li>Penzias &amp; Wilson (1965), ApJ 142:419–421.</li>
+<li>Planck Collaboration I (2020), A&amp;A 641:A1.</li>
+<li>Planck Collaboration III (2020), A&amp;A 641:A3.</li>
+<li>Planck Collaboration IV (2020), A&amp;A 641:A4.</li>
+<li>Planck Collaboration IX (2020), A&amp;A 641:A9.</li>
+<li>Planck Collaboration V (2020), A&amp;A 641:A5.</li>
+<li>Planck Collaboration VI (2020), A&amp;A 641:A6.</li>
+<li>Planck Collaboration VII (2020), A&amp;A 641:A7.</li>
+<li>Planck Collaboration VIII (2020), A&amp;A 641:A8.</li>
+<li>Planck Collaboration X (2016), A&amp;A 594:A10.</li>
+<li>Planck Collaboration X (2020), A&amp;A 641:A10.</li>
+<li>Planck Collaboration XI (2020), A&amp;A 641:A11.</li>
+<li>Planck Collaboration XXI (2016), A&amp;A 594:A21.</li>
+<li>Planck Collaboration XXIV (2016), A&amp;A 594:A24.</li>
+<li>Planck Collaboration XXVII (2014), A&amp;A 571:A27.</li>
+<li>Planck Collaboration XXX (2014), A&amp;A 571:A30.</li>
+<li>Poulin et al. (2019), PRL 122:221301.</li>
+<li>Rees &amp; Sciama (1968), Nature 217:511.</li>
+<li>Reichardt et al. (2021), ApJ 908:199.</li>
+<li>Riess et al. (2022), ApJL 934:L7.</li>
+<li>Sachs &amp; Wolfe (1967), ApJ 147:73.</li>
+<li>Seager, Sasselov &amp; Scott (1999), ApJL 523:L1.</li>
+<li>Secrest et al. (2021), ApJL 908:L51.</li>
+<li>Seljak (1996), ApJ 463:1.</li>
+<li>Silk (1968), ApJ 151:459.</li>
+<li>Simons Observatory Collaboration (2019), JCAP 02:056.</li>
+<li>Smith (2006), PRD 74:083002.</li>
+<li>Smoot et al. (1992), ApJL 396:L1.</li>
+<li>Sunyaev &amp; Zeldovich (1970), Ap&amp;SS 7:3.</li>
+<li>Sunyaev &amp; Zeldovich (1980), MNRAS 190:413.</li>
+<li>Thornton et al. (2016), ApJS 227:21.</li>
+<li>Zahn et al. (2012), ApJ 756:65.</li>
+<li>Zaldarriaga &amp; Seljak (1997), PRD 55:1830.</li>
+<li>Zaldarriaga (1997), PRD 55:1822.</li>
 </ol>
