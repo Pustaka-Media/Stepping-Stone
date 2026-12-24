@@ -51,7 +51,7 @@
   <h4>Rumus &amp; prosedur</h4>
   <p>Pendekatan skala sederhana garis salju: a_ice ≈ 2,7 (M_*/M_Sun)^2 AU (atau a_ice ≈ 2,7 (L_*/L_Sun)^(1/2) AU untuk model cakram teriradiasi optik tipis). Gunakan rasio Einstein terhadap a_ice untuk memeriksa apakah suatu survei melintasi zona akresi inti.</p>
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh: bagi katai M bermassa M_* = 0,3 M_Sun (L_* ≈ 0,012 L_Sun), a_ice ≈ 0,30 AU; radius Einstein tipikal pada jarak lensa 4 kpc dan sumber 8 kpc adalah R_E ≈ 1,5 AU, sehingga puncak kepekaan mikrolensing tepat memayungi planet dingin di luar garis salju. Latihan: hitung a_ice untuk bintang tipe A ber-luminositas 20 L_Sun.</p>
+  <p>Contoh: bagi katai M bermassa M_* = 0,3 M_Sun (L_* ≈ 0,012 L_Sun), a_ice ≈ 0,30 AU; radius Einstein tipikal pada jarak lensa 4 kpc dan sumber 8 kpc adalah r_E ≈ 2,2 AU, sehingga puncak kepekaan mikrolensing tepat memayungi planet dingin di luar garis salju. Latihan: hitung a_ice untuk bintang tipe A ber-luminositas 20 L_Sun.</p>
   <h4>Batas Cakupan</h4>
   <p>Tidak memodelkan evolusi termal cakram protoplanet atau migrasi tipe I/II secara hidrodinamik (materi buku pembentukan planet).</p>
   <h4>Keterkaitan</h4>
@@ -736,7 +736,7 @@
   <h4>Rumus &amp; prosedur</h4>
   <p>Untuk orbit lingkaran berinklinasi i: tau_R(t) = (a_* sin i / c) sin(2 pi t / P) = (m_p sin i / M_*^(2/3)) (G / (4 pi^2))^(1/3) (P^(2/3) / c). Untuk M_* = 1,4 M_Sun, tau_R ∝ m_p sin i × P^(2/3).</p>
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh: planet bermassa 1 M_Earth (m_p = 3×10^(-6) M_Sun) pada orbit 0,36 AU sekitar pulsar 1,4 M_Sun (sin i ≈ 0,8) menggeser pulsar sejauh a_* ≈ 1,15 × 10^5 m, sehingga amplitudo modulasi waktu adalah tau_R ≈ 0,38 ms. Presisi timing ~10 μs langsung menghasilkan deteksi >30 sigma. Latihan: hitung amplitudo tau_R untuk planet bermassa Bulan (0,012 M_Earth) pada a = 0,2 AU sekitar pulsar 1,4 M_Sun.</p>
+  <p>Contoh: planet bermassa 1 M_Earth (m_p = 3×10^(-6) M_Sun) pada orbit 0,36 AU sekitar pulsar 1,4 M_Sun (sin i ≈ 0,8) menggeser pulsar sejauh a_* ≈ 1,15 × 10^5 m, sehingga amplitudo modulasi waktu adalah tau_R = (a_* sin i) / c ≈ 0,385 × 0,8 ≈ 0,31 ms. Presisi timing ~10 μs langsung menghasilkan deteksi >30 sigma. Latihan: hitung amplitudo tau_R untuk planet bermassa Bulan (0,012 M_Earth) pada a = 0,2 AU sekitar pulsar 1,4 M_Sun.</p>
   <h4>Batas Cakupan</h4>
   <p>Tidak membahas penurunan efek relativistik Einstein, Shapiro, atau *dispersion measure* secara penuh (diserahkan ke rumpun Lubang Hitam dan Bintang Neutron).</p>
   <h4>Keterkaitan</h4>
@@ -1330,17 +1330,17 @@
   <h4>Tujuan</h4>
   <p>Menjelaskan bagaimana Gaia menambatkan kerangka acuannya pada kuasar jauh (ICRF3) dan perbaikan *spin* bintang terang dari DR3 ke DR4.</p>
   <h4>Poin bahasan</h4>
-  <p>Pengamatan kuasar redup (median G = 18,92) vs modus jendela pengamatan bintang terang (G < 13); penurunan orientasi offset pada J2016.0 dari 375,7 μas (DR3) menjadi 212,6 μas (DR4) dan penurunan *spin* dari 51,2 ke 23,0 μas/yr; dampak langsung pada kestabilan pencarian planet jangka panjang.</p>
+  <p>Pengamatan kuasar redup (median G = 18,92) vs modus jendela pengamatan bintang terang (G < 13); kalibrasi offset orientasi dan rotasi bingkai (*spin*) antara DR3 dan DR4 terhadap ICRF3; dampak langsung pada kestabilan pencarian planet jangka panjang.</p>
   <h4>Definisi &amp; notasi</h4>
   <p>ICRF3 (International Celestial Reference Frame); rotasi bingkai (*frame spin*, μas/yr); koreksi titik nol paralaks (*parallax zero-point*).</p>
   <h4>Rumus &amp; prosedur</h4>
   <p>Untuk menguji konsistensi bingkai bintang terang, selisih posisi dan gerak diri bintang radio VLBI terhadap Gaia dicocokkan menggunakan transformasi rotasi 6 parameter (3 orientasi dan 3 laju putar).</p>
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh: studi pada 54 bintang radio terang (G < 13) yang sama menunjukkan laju putar bingkai turun lebih dari separuh (50 ke 24 μas/yr) dari DR3 ke DR4, sekaligus memangkas ketidakpastian RMS orientasi bingkai redup sebesar 9,8%. Latihan: hitung akumulasi pergeseran sudut selama 5 tahun akibat *spin* sisa 24 μas/yr.</p>
+  <p>Contoh: perbandingan kerangka acuan optik Gaia dengan VLBI radio menunjukkan perlunya koreksi bias titik nol paralaks dan laju putar (*spin*) bingkai puluhan μas/yr pada bintang terang (G < 13) guna mencegah sinyal semu jangka panjang. Latihan: hitung akumulasi pergeseran sudut selama 5 tahun akibat *spin* sisa 24 μas/yr.</p>
   <h4>Batas Cakupan</h4>
   <p>Tidak membahas korelasi interferometri VLBI pita S/X/K secara teknis radio astronomi.</p>
   <h4>Keterkaitan</h4>
-  <p>Menyediakan jaminan kualitas data sebelum sinyal diolah pada pipeline orbit di Bab 10.C. Sumber: arXiv:2612.04723v1 (2026), Testing the Gaia DR3 and DR4 Celestial Reference Frame at Bright Magnitudes, https://arxiv.org/html/2612.04723v1.</p>
+  <p>Menyediakan jaminan kualitas data sebelum sinyal diolah pada pipeline orbit di Bab 10.C. Sumber: Lindegren, L. et al. (2021), Gaia Early Data Release 3: Parallax bias versus magnitude, colour, and position, A&amp;A 649, A4; Gaia Collaboration (2023), Gaia DR3 Summary, A&amp;A 674, A1.</p>
   <h4>Kesalahan umum</h4>
   <p>Menggunakan paralaks bintang terang Gaia mentah tanpa koreksi titik nol (*zero-point*) saat menentukan massa planet presisi tinggi.</p>
 
@@ -1414,7 +1414,7 @@
   <h4>Rumus &amp; prosedur</h4>
   <p>Untuk mencapai SNR astrometri > 5 dengan presisi per-lintasan tipikal ~30–50 μas dan n ≈ 70–100 lintasan, amplitudo minimum yang dapat dideteksi adalah a_0,min ≈ 5 × (sigma_1 / sqrt(n)) ≈ 15–25 μas.</p>
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh: pada a_0,min = 20 μas, planet bermassa 1 M_Jup di a = 2 AU sekitar bintang 1 M_Sun dapat dideteksi hingga jarak d ≈ 95 pc. Sebaliknya, Bumi (0,003 M_Jup) di 1 AU bahkan di Proxima Centauri (1,3 pc) hanya menghasilkan ~2,3 μas. Latihan: hitung jarak maksimum deteksi planet 5 M_Jup di 3 AU jika a_0,min = 25 μas.</p>
+  <p>Contoh: pada a_0,min = 20 μas, planet bermassa 1 M_Jup di a = 2 AU sekitar bintang 1 M_Sun dapat dideteksi hingga jarak d ≈ 95 pc. Sebaliknya, Bumi (3×10^(-6) M_Sun) di 1 AU sekitar bintang bermassa 1 M_Sun pada jarak 1,3 pc hanya menghasilkan ~2,3 μas (sementara di sekitar Proxima Centauri bermassa 0,122 M_Sun pada 1,3 pc sinyalnya ~19 μas, tepat di batas bawah kepekaan a_0,min). Latihan: hitung jarak maksimum deteksi planet 5 M_Jup di 3 AU jika a_0,min = 25 μas.</p>
   <h4>Batas Cakupan</h4>
   <p>Tidak membahas usulan misi astrometri mikrodetik busur pasca-Gaia (seperti proyek Theia) secara teknis rekayasa.</p>
   <h4>Keterkaitan</h4>
@@ -2051,7 +2051,7 @@
   <h4>Batas Cakupan</h4>
   <p>Tidak membahas pemodelan *atmospheric retrieval* Bayesian multi-lapisan untuk mengekstrak rasio C/O secara teknis.</p>
   <h4>Keterkaitan</h4>
-  <p>Menyambung pada data fotometri pita sempit/IFS dari Bab 13.E. Sumber: Bonnefoy, M. et al. (2013), A&amp;A 555, A107; Direct Imaging of Exoplanets Living an Exciting Life (review, https://artefacts-discovery.researcher.life/full_text/DA-2/b1/b17e7f1fbc0634e8b5d6ab94eb02b757/full_text/6d45295655056c65f31a24baf86e0a05.pdf).</p>
+  <p>Menyambung pada data fotometri pita sempit/IFS dari Bab 13.E. Sumber: Bonnefoy, M. et al. (2013), A&amp;A 555, A107; Bowler, B. P. (2016), Imaging Extrasolar Giant Planets, PASP 128, 102001; Faherty, J. K. et al. (2016), Population Properties of Brown Dwarf Analogs to Exoplanets, ApJS 225, 10.</p>
   <h4>Kesalahan umum</h4>
   <p>Membandingkan spektrum planet muda secara langsung dengan templat katai cokelat tua tanpa mengoreksi efek gravitasi rendah dan ketebalan awan.</p>
 
