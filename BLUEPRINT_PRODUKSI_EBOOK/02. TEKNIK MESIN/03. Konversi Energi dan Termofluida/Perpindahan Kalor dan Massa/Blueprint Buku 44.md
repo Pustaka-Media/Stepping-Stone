@@ -1917,7 +1917,7 @@
 <p>Dalam pendekatan koefisien, neraca energi dapat ditulis <em>h(T_db-T_wb)=k_Y[Y_s(T_wb)-Y_infty]h_fg</em>, dengan <em>k_Y</em> berbasis beda kelembapan dan <em>h_fg</em> kalor laten per massa. Tentukan <em>T_wb</em> secara iteratif dari sifat jenuh dan neraca tersebut. Saat <em>Le≈1</em>, keserupaan perpindahan kalor dan massa mendukung kedekatan suhu bola basah dengan suhu jenuh adiabatik, sebagaimana dibahas dalam Treybal 3e [S4].</p>
 
 <h4>Contoh &amp; latihan</h4>
-<p>Ambil <em>T<sub>db</sub> = 30 °C</em>, <em>h=20 W/(m<sup>2</sup>·K)</em>, <em>k_Y=0,010 kg/(m<sup>2</sup>·s)</em> per satuan <em>Y</em>, <em>Y_s-Y_infty=0,008</em>, dan <em>h_fg=2,4×10^6 J/kg</em>. Kalor laten per luas ialah <em>0,010(0,008)(2,4×10^6)=192 W/m<sup>2</sup></em>. Maka <em>T_db-T_wb=192/20=9,6</em> K, sehingga <em>T_wb=20,4 ^°mathrm C</em> untuk data pendekatan ini.</p>
+<p>Ambil <em>T<sub>db</sub> = 30 °C</em>, <em>h=20 W/(m<sup>2</sup>·K)</em>, <em>k_Y=0,010 kg/(m<sup>2</sup>·s)</em> per satuan <em>Y</em>, <em>Y_s-Y_infty=0,008</em>, dan <em>h_fg=2,4×10^6 J/kg</em>. Kalor laten per luas ialah <em>0,010(0,008)(2,4×10^6)=192 W/m<sup>2</sup></em>. Maka <em>T_db-T_wb=192/20=9,6</em> K, sehingga <em><em>T</em><sub>wb</sub> = 20,4 °C</em> untuk data pendekatan ini.</p>
 
 <h4>Batas Cakupan</h4>
 <p>Contoh tersebut menganggap koefisien dan beda kelembapan diketahui; penentuan sifat jenuh yang akurat memerlukan data psikrometri.</p>
@@ -1952,7 +1952,7 @@
 <p>Model sederhana menyatakan <em>N_A=k_c(y_A,s-y_A,infty)</em>, dengan <em>k_c</em> koefisien perpindahan massa. Laju total molar ialah <em>dot n_A=A_sN_A</em>; untuk laju massa, kalikan dengan massa molar air. Perkirakan keadaan jenuh permukaan, tentukan kelembapan ambien, pilih koefisien yang sesuai dengan kondisi angin, lalu hitung fluks dan kalikan luas. Kerangka penguapan ini konsisten dengan Incropera 8e [S1].</p>
 
 <h4>Contoh &amp; latihan</h4>
-<p>Kolam seluas <em>100 m^2</em> memiliki fluks penguapan terukur <em>0,20 kg/(m<sup>2</sup>·hari)</em>. Kehilangan harian adalah <em>100(0,20)=20 kg,hari^-1</em>, atau sekitar 20 L per hari karena massa jenis air mendekati <em>1 kg/L</em>. Jika kondisi angin menaikkan fluks menjadi <em>0,30 kg/(m<sup>2</sup>·hari)</em>, kehilangan menjadi 30 kg per hari. Latihan: hitung kehilangan untuk luas 250 m² pada fluks awal; jawabannya 50 kg per hari.</p>
+<p>Kolam seluas <em>100 m^2</em> memiliki fluks penguapan terukur <em>0,20 kg/(m<sup>2</sup>·hari)</em>. Kehilangan harian adalah <em>100(0,20)=20 kg/hari</em>, atau sekitar 20 L per hari karena massa jenis air mendekati <em>1 kg/L</em>. Jika kondisi angin menaikkan fluks menjadi <em>0,30 kg/(m<sup>2</sup>·hari)</em>, kehilangan menjadi 30 kg per hari. Latihan: hitung kehilangan untuk luas 250 m² pada fluks awal; jawabannya 50 kg per hari.</p>
 
 <h4>Batas Cakupan</h4>
 <p>Model tidak memasukkan hujan, limpasan, perubahan suhu kolam, gelombang, atau variasi angin dan kelembapan sepanjang hari.</p>
@@ -1987,7 +1987,7 @@
 <p>Hitung dahulu beban kalor dari sisi air. Kemudian, sebagai neraca energi awal, bandingkan dengan kenaikan entalpi udara lembap, <em>Q≈ṁ<sub>da</sub>(H_out-H_in)</em>, dengan <em>ṁ<sub>da</sub></em> laju massa udara kering dan <em>H</em> entalpi per massa udara kering. Menara nyata memerlukan data kondisi sepanjang kontak dan rugi-rugi. Prinsip humidifikasi serta perpindahan kalor ini diperkenalkan dalam Treybal 3e [S4].</p>
 
 <h4>Contoh &amp; latihan</h4>
-<p>Air bersirkulasi pada <em>10 kg,s^-1</em>, didinginkan dari 40 °C menjadi 30 °C, dengan <em>c_p=4,18 kJ/kgK^-1</em>. Beban kalor yang dilepas ialah <em>10(4,18)(40-30)=418 kW</em>. Jika aliran udara kering <em>20 kg,s^-1</em>, kenaikan entalpi rata-rata yang diperlukan adalah <em>418/20=20,9 kJ/kg</em> udara kering. Latihan: jika laju air menjadi 8 kg/s pada penurunan suhu sama, beban kalor ialah 334,4 kW.</p>
+<p>Air bersirkulasi pada <em>10 kg/s</em>, didinginkan dari 40 °C menjadi 30 °C, dengan <em>c_p=4,18 kJ/(kg·K)</em>. Beban kalor yang dilepas ialah <em>10(4,18)(40-30)=418 kW</em>. Jika aliran udara kering <em>20 kg,s^-1</em>, kenaikan entalpi rata-rata yang diperlukan adalah <em>418/20=20,9 kJ/kg</em> udara kering. Latihan: jika laju air menjadi 8 kg/s pada penurunan suhu sama, beban kalor ialah 334,4 kW.</p>
 
 <h4>Batas Cakupan</h4>
 <p>Bab ini tidak merancang dimensi menara, distribusi pengisi, kipas, maupun sistem pengendalian hanyutan tetes.</p>
@@ -2022,7 +2022,7 @@
 <p>Untuk campuran gas ideal, rasio kelembapan dapat dihitung dengan <em>w = 0,622 p<sub>v</sub> / (P − p<sub>v</sub>)</em>, dengan <em>p_v</em> tekanan parsial uap air dan <em>P</em> tekanan total. Tentukan <em>p_v</em> dari data keadaan, gunakan tekanan total, lalu substitusikan ke persamaan. Persamaan ini merupakan pengantar, bukan pengganti prosedur pembacaan bagan. Incropera 8e [S1] menjadi rujukan dasar perpindahan kalor, sedangkan psikrometri dan beban tata udara lengkap dibahas pada Buku 53.</p>
 
 <h4>Contoh &amp; latihan</h4>
-<p>Pada tekanan total <em>P=101,3 kPa</em> dan tekanan parsial uap <em>p_v=2,0 kPa</em>, diperoleh <em>w=0,622(2,0)/(101,3-2,0)=0,0125 kg uap / kg udara kering</em>, setelah pembulatan. Latihan: jika <em>p_v=1,5 kPa</em> pada tekanan total yang sama, hasilnya sekitar <em>0,00936 kg,kg^-1</em>.</p>
+<p>Pada tekanan total <em>P=101,3 kPa</em> dan tekanan parsial uap <em>p_v=2,0 kPa</em>, diperoleh <em>w=0,622(2,0)/(101,3-2,0)=0,0125 kg uap / kg udara kering</em>, setelah pembulatan. Latihan: jika <em>p_v=1,5 kPa</em> pada tekanan total yang sama, hasilnya sekitar <em>0,00935 kg/kg</em>.</p>
 
 <h4>Batas Cakupan</h4>
 <p>Bab ini tidak menguraikan konstruksi bagan, proses pencampuran aliran, pendinginan dehumidifikasi, maupun perhitungan beban ruang secara menyeluruh.</p>
@@ -3038,7 +3038,7 @@
 <p>Sc = ν/D<sub>AB</sub> = μ/(ρD<sub>AB</sub>), sedangkan Pr = ν/α. Di sini ν adalah difusivitas momentum, D<sub>AB</sub> difusivitas massa, α difusivitas termal, μ viskositas dinamik, dan ρ densitas. Sh = k<sub>m</sub>L/D<sub>AB</sub> merupakan bilangan Sherwood; Nu = hL/k merupakan bilangan Nusselt.</p>
 
 <h4>Rumus &amp; prosedur</h4>
-<p>Gunakan bentuk korelasi yang diberikan untuk sistem bersangkutan, misalnya Sh = c Re<sup>m</sup>Sc<sup>n</sup>; jangan mengganti Sc dengan Pr hanya karena analogi kalor tersedia. Contoh ilustratif: untuk c = 0,60, Re = 1000, m = 0,5, Sc = 0,70, dan n = 1/3, diperoleh Sh ≈ 0,60(31,62)(0,888) = 16,9. Jika L = 0,10 m dan D<sub>AB</sub> = 2,0 × 10<sup>−5</sup> m²/s, k<sub>m</sub> = ShD<sub>AB</sub>/L ≈ 3,38 × 10<sup>−3</sup> m/s.</p>
+<p>Gunakan bentuk korelasi yang diberikan untuk sistem bersangkutan, misalnya Sh = c Re<sup>m</sup>Sc<sup>n</sup>; jangan mengganti Sc dengan Pr hanya karena analogi kalor tersedia. Contoh ilustratif: untuk c = 0,60, Re = 1000, m = 0,5, Sc = 0,70, dan n = 1/3, diperoleh Sh ≈ 0,60(31,62)(0,888) = 16,85. Jika L = 0,10 m dan D<sub>AB</sub> = 2,0 × 10<sup>−5</sup> m²/s, k<sub>m</sub> = ShD<sub>AB</sub>/L ≈ 3,38 × 10<sup>−3</sup> m/s.</p>
 
 <h4>Contoh &amp; latihan</h4>
 <p>Ulangi hitungan dengan nilai Sc yang dihitung dari sifat campuran pada suhu operasi. Jawaban latihan harus menyebutkan korelasi sumber dan rentang berlaku, bukan hanya angka Sh.</p>
