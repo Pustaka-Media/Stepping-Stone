@@ -9,7 +9,8 @@
 <p><strong>Catatan:</strong> Bab ini memperkenalkan cara membaca keadaan udara lembap dan menempatkan psikrometri dalam pekerjaan tata udara. Pembahasan berfokus pada sifat udara, besaran yang diamati, serta perubahan keadaan udara di dalam mesin pengkondisi udara.</p>
   <details>
   <summary><h3>A. Pengertian psikrometri dan peran udara lembap dalam tata udara</h3></summary>
-  <p><strong>Catatan:</strong> Subbab ini menyajikan uraian inti psikrometri dan contoh terapan sesuai Batas Cakupan Buku 53.</p>
+
+  <p><strong>Catatan:</strong> Pemeriksaan inti subbab ini berfokus pada konsep dan perhitungan: A. Pengertian psikrometri dan peran udara lembap dalam tata udara.</p>
   <p><strong>Brief:</strong></p>
   <h4>Tujuan</h4>
   <p>[S1] Menjelaskan psikrometri sebagai kajian sifat termodinamika campuran udara kering dan uap air. Pembaca mengenali alasan kandungan uap air perlu diperhitungkan saat menilai dan merancang proses tata udara.</p>
@@ -28,7 +29,8 @@
   </details>
   <details>
   <summary><h3>B. Perbedaan ruang lingkup: sifat udara lembap vs perpindahan massa detail (Buku 44) dan beban pendinginan (Buku 54)</h3></summary>
-  <p><strong>Catatan:</strong> Subbab ini menyajikan uraian inti psikrometri dan contoh terapan sesuai Batas Cakupan Buku 53.</p>
+
+  <p><strong>Catatan:</strong> Pemeriksaan inti subbab ini berfokus pada konsep dan perhitungan: B. Perbedaan ruang lingkup: sifat udara lembap vs perpindahan massa detail (Buku 44) dan beban pendinginan (Buku 54).</p>
   <p><strong>Brief:</strong></p>
   <h4>Tujuan</h4>
   <p>[S2] Membedakan kajian sifat keadaan udara lembap dari analisis rinci perpindahan massa dan penentuan beban pendinginan. Pembedaan ini membantu pembaca memilih tingkat analisis yang sesuai dengan pertanyaan desain.</p>
@@ -47,7 +49,8 @@
   </details>
   <details>
   <summary><h3>C. Besaran utama yang dipantau pada udara ruangan dan konvensi satuan SI</h3></summary>
-  <p><strong>Catatan:</strong> Subbab ini menyajikan uraian inti psikrometri dan contoh terapan sesuai Batas Cakupan Buku 53.</p>
+
+  <p><strong>Catatan:</strong> Pemeriksaan inti subbab ini berfokus pada konsep dan perhitungan: C. Besaran utama yang dipantau pada udara ruangan dan konvensi satuan SI.</p>
   <p><strong>Brief:</strong></p>
   <h4>Tujuan</h4>
   <p>[S1] Mengidentifikasi besaran utama yang digunakan untuk mencatat kondisi udara ruangan dan membaca satuannya secara konsisten. Pembaca dapat membedakan besaran yang menyatakan suhu, kandungan uap air, energi, dan volume.</p>
@@ -66,7 +69,8 @@
   </details>
   <details>
   <summary><h3>D. Alur pembacaan keadaan udara dari titik kondisi ke proses di mesin pengkondisi udara</h3></summary>
-  <p><strong>Catatan:</strong> Subbab ini menyajikan uraian inti psikrometri dan contoh terapan sesuai Batas Cakupan Buku 53.</p>
+
+  <p><strong>Catatan:</strong> Pemeriksaan inti subbab ini berfokus pada konsep dan perhitungan: D. Alur pembacaan keadaan udara dari titik kondisi ke proses di mesin pengkondisi udara.</p>
   <p><strong>Brief:</strong></p>
   <h4>Tujuan</h4>
   <p>[S2] Menjelaskan urutan membaca keadaan awal, mengenali proses, lalu menafsirkan keadaan udara keluar dari mesin pengkondisi udara. Pembaca dapat menghubungkan lintasan pada diagram dengan perubahan suhu dan kandungan uap air.</p>
@@ -85,7 +89,8 @@
   </details>
   <details>
   <summary><h3>E. Kesalahpahaman awal tentang suhu udara saja sebagai ukuran kenyamanan</h3></summary>
-  <p><strong>Catatan:</strong> Subbab ini menyajikan uraian inti psikrometri dan contoh terapan sesuai Batas Cakupan Buku 53.</p>
+
+  <p><strong>Catatan:</strong> Pemeriksaan inti subbab ini berfokus pada konsep dan perhitungan: E. Kesalahpahaman awal tentang suhu udara saja sebagai ukuran kenyamanan.</p>
   <p><strong>Brief:</strong></p>
   <h4>Tujuan</h4>
   <p>[S3] Menjelaskan mengapa suhu udara saja tidak cukup untuk menyimpulkan kenyamanan termal penghuni. Pembaca mengenali peran kelembapan dan memahami bahwa kenyamanan dipengaruhi lebih dari satu kondisi lingkungan.</p>
@@ -109,7 +114,8 @@
 <p><strong>Catatan:</strong> Perhitungan psikrometri memerlukan pemisahan yang jelas antara udara kering dan uap air, sebab masing-masing menyumbang tekanan parsial dalam campuran udara lembap. Bab ini membangun dasar tersebut dengan model gas ideal dan menunjukkan kapan tekanan serta ketinggian tempat perlu diperhitungkan.</p>
   <details>
   <summary><h3>A. Komposisi udara kering standar dan massa molar efektifnya</h3></summary>
-  <p><strong>Catatan:</strong> Subbab ini menyajikan uraian inti psikrometri dan contoh terapan sesuai Batas Cakupan Buku 53.</p>
+
+  <p><strong>Catatan:</strong> Pemeriksaan inti subbab ini berfokus pada konsep dan perhitungan: A. Komposisi udara kering standar dan massa molar efektifnya.</p>
   <p><strong>Brief:</strong></p>
   <h4>Tujuan</h4>
   <p>Uraikan komposisi udara kering standar dan jelaskan cara komposisi gas penyusunnya menghasilkan massa molar efektif yang digunakan dalam analisis psikrometri. Rujukan utama: [S1].</p>
@@ -128,7 +134,8 @@
   </details>
   <details>
   <summary><h3>B. Hukum Dalton untuk tekanan parsial udara kering dan uap air</h3></summary>
-  <p><strong>Catatan:</strong> Subbab ini menyajikan uraian inti psikrometri dan contoh terapan sesuai Batas Cakupan Buku 53.</p>
+
+  <p><strong>Catatan:</strong> Pemeriksaan inti subbab ini berfokus pada konsep dan perhitungan: B. Hukum Dalton untuk tekanan parsial udara kering dan uap air.</p>
   <p><strong>Brief:</strong></p>
   <h4>Tujuan</h4>
   <p>Jelaskan penerapan hukum Dalton pada campuran udara lembap untuk memisahkan tekanan total menjadi tekanan parsial udara kering dan uap air. Rujukan utama: [S1].</p>
@@ -147,7 +154,8 @@
   </details>
   <details>
   <summary><h3>C. Perilaku uap air tekanan rendah sebagai gas ideal pada rentang tata udara</h3></summary>
-  <p><strong>Catatan:</strong> Subbab ini menyajikan uraian inti psikrometri dan contoh terapan sesuai Batas Cakupan Buku 53.</p>
+
+  <p><strong>Catatan:</strong> Pemeriksaan inti subbab ini berfokus pada konsep dan perhitungan: C. Perilaku uap air tekanan rendah sebagai gas ideal pada rentang tata udara.</p>
   <p><strong>Brief:</strong></p>
   <h4>Tujuan</h4>
   <p>Jabarkan alasan uap air pada tekanan parsial rendah dalam kondisi tata udara umumnya dapat dimodelkan sebagai gas ideal. Hubungkan pendekatan itu dengan perhitungan sifat udara lembap dan rujuk [S1].</p>
@@ -166,7 +174,8 @@
   </details>
   <details>
   <summary><h3>D. Tekanan atmosfer standar dan koreksi dasar akibat ketinggian tempat</h3></summary>
-  <p><strong>Catatan:</strong> Subbab ini menyajikan uraian inti psikrometri dan contoh terapan sesuai Batas Cakupan Buku 53.</p>
+
+  <p><strong>Catatan:</strong> Pemeriksaan inti subbab ini berfokus pada konsep dan perhitungan: D. Tekanan atmosfer standar dan koreksi dasar akibat ketinggian tempat.</p>
   <p><strong>Brief:</strong></p>
   <h4>Tujuan</h4>
   <p>Jelaskan arti tekanan atmosfer standar dalam perhitungan psikrometri dan bagaimana tekanan setempat berubah akibat ketinggian. Rujukan utama untuk metode psikrometri: [S1].</p>
@@ -185,7 +194,8 @@
   </details>
   <details>
   <summary><h3>E. Batas keabsahan asumsi gas ideal dan faktor penyimpangan kecil pada tekanan jenuh tinggi</h3></summary>
-  <p><strong>Catatan:</strong> Subbab ini menyajikan uraian inti psikrometri dan contoh terapan sesuai Batas Cakupan Buku 53.</p>
+
+  <p><strong>Catatan:</strong> Pemeriksaan inti subbab ini berfokus pada konsep dan perhitungan: E. Batas keabsahan asumsi gas ideal dan faktor penyimpangan kecil pada tekanan jenuh tinggi.</p>
   <p><strong>Brief:</strong></p>
   <h4>Tujuan</h4>
   <p>Identifikasi batas praktis pendekatan gas ideal untuk udara lembap dan jelaskan mengapa penyimpangan dapat lebih berarti pada tekanan uap jenuh tinggi. Rujukan utama: [S1].</p>
@@ -209,7 +219,8 @@
 <p><strong>Catatan:</strong> Bab ini menjelaskan hubungan suhu dengan tekanan uap jenuh sebagai dasar untuk membaca keadaan udara lembap dan memperkirakan kapan kondensasi dapat terjadi. Persamaan Hyland-Wexler menjadi landasan penghitungan tekanan jenuh di atas air cair maupun es, sedangkan contoh numerik menunjukkan besarnya perubahan pada rentang suhu tata udara.</p>
   <details>
   <summary><h3>A. Makna fisik penguapan, kondensasi, dan kesetimbangan cair–uap</h3></summary>
-  <p><strong>Catatan:</strong> Subbab ini menyajikan uraian inti psikrometri dan contoh terapan sesuai Batas Cakupan Buku 53.</p>
+
+  <p><strong>Catatan:</strong> Pemeriksaan inti subbab ini berfokus pada konsep dan perhitungan: A. Makna fisik penguapan, kondensasi, dan kesetimbangan cair–uap.</p>
   <p><strong>Brief:</strong></p>
   <h4>Tujuan</h4>
   <p>Jelaskan penguapan, kondensasi, dan kesetimbangan dinamis cair–uap untuk membangun pemahaman tentang tekanan uap jenuh dalam psikrometri. Uraian mengacu pada dasar psikrometri ASHRAE [S1].</p>
@@ -228,7 +239,8 @@
   </details>
   <details>
   <summary><h3>B. Tekanan uap jenuh air di atas permukaan cair dan es</h3></summary>
-  <p><strong>Catatan:</strong> Subbab ini menyajikan uraian inti psikrometri dan contoh terapan sesuai Batas Cakupan Buku 53.</p>
+
+  <p><strong>Catatan:</strong> Pemeriksaan inti subbab ini berfokus pada konsep dan perhitungan: B. Tekanan uap jenuh air di atas permukaan cair dan es.</p>
   <p><strong>Brief:</strong></p>
   <h4>Tujuan</h4>
   <p>Bedakan tekanan uap jenuh di atas air cair dari tekanan uap jenuh di atas es dan jelaskan kapan masing-masing acuan digunakan. Dasar pembahasan mengikuti data dan konvensi psikrometri ASHRAE [S1].</p>
@@ -247,7 +259,8 @@
   </details>
   <details>
   <summary><h3>C. Pengaruh suhu bola kering terhadap lonjakan tekanan uap jenuh</h3></summary>
-  <p><strong>Catatan:</strong> Subbab ini menyajikan uraian inti psikrometri dan contoh terapan sesuai Batas Cakupan Buku 53.</p>
+
+  <p><strong>Catatan:</strong> Pemeriksaan inti subbab ini berfokus pada konsep dan perhitungan: C. Pengaruh suhu bola kering terhadap lonjakan tekanan uap jenuh.</p>
   <p><strong>Brief:</strong></p>
   <h4>Tujuan</h4>
   <p>Uraikan bagaimana kenaikan suhu bola kering meningkatkan tekanan uap jenuh dan mengapa kenaikannya tidak berlangsung secara linear. Penjelasan menggunakan kerangka psikrometri ASHRAE [S1].</p>
@@ -266,7 +279,8 @@
   </details>
   <details>
   <summary><h3>D. Perhitungan numerik tekanan uap jenuh pada 10 °C, 24 °C, dan 34 °C</h3></summary>
-  <p><strong>Catatan:</strong> Subbab ini menyajikan uraian inti psikrometri dan contoh terapan sesuai Batas Cakupan Buku 53.</p>
+
+  <p><strong>Catatan:</strong> Pemeriksaan inti subbab ini berfokus pada konsep dan perhitungan: D. Perhitungan numerik tekanan uap jenuh pada 10 °C, 24 °C, dan 34 °C.</p>
   <p><strong>Brief:</strong></p>
   <h4>Tujuan</h4>
   <p>Tunjukkan penggunaan nilai tekanan uap jenuh pada 10 °C, 24 °C, dan 34 °C sebagai masukan perhitungan psikrometri. Nilai acuan dan prosedur pemilihan sifat mengikuti ASHRAE [S1].</p>
@@ -285,7 +299,8 @@
   </details>
   <details>
   <summary><h3>E. Implikasi kelengkungan kurva jenuh terhadap perubahan kelembaban saat pemanasan dan pendinginan</h3></summary>
-  <p><strong>Catatan:</strong> Subbab ini menyajikan uraian inti psikrometri dan contoh terapan sesuai Batas Cakupan Buku 53.</p>
+
+  <p><strong>Catatan:</strong> Pemeriksaan inti subbab ini berfokus pada konsep dan perhitungan: E. Implikasi kelengkungan kurva jenuh terhadap perubahan kelembaban saat pemanasan dan pendinginan.</p>
   <p><strong>Brief:</strong></p>
   <h4>Tujuan</h4>
   <p>Jelaskan dampak kelengkungan kurva kejenuhan terhadap kelembapan relatif selama pemanasan dan pendinginan udara. Pembahasan mengaitkan prinsip psikrometri dengan analisis kondisi termal bangunan [S2].</p>
@@ -309,7 +324,8 @@
 <p><strong>Catatan:</strong> Bab ini membahas dua cara menyatakan kandungan uap air di udara yang kerap tertukar dalam perhitungan tata udara. Pembaca akan memakai rasio kelembaban untuk menilai perubahan kadar air selama proses, lalu membedakannya dari densitas uap air yang bergantung pada volume dan suhu.</p>
   <details>
   <summary><h3>A. Definisi rasio kelembaban W dalam kg uap air per kg udara kering</h3></summary>
-  <p><strong>Catatan:</strong> Subbab ini menyajikan uraian inti psikrometri dan contoh terapan sesuai Batas Cakupan Buku 53.</p>
+
+  <p><strong>Catatan:</strong> Pemeriksaan inti subbab ini berfokus pada konsep dan perhitungan: A. Definisi rasio kelembaban W dalam kg uap air per kg udara kering.</p>
   <p><strong>Brief:</strong></p>
   <h4>Tujuan</h4>
   <p>Jelaskan rasio kelembaban W sebagai massa uap air dibagi massa udara kering, dengan satuan kg uap air per kg udara kering. Definisi dan notasi mengikuti acuan psikrometri ASHRAE [S1].</p>
@@ -328,7 +344,8 @@
   </details>
   <details>
   <summary><h3>B. Hubungan langsung antara W, tekanan parsial uap air p_w, dan tekanan total P</h3></summary>
-  <p><strong>Catatan:</strong> Subbab ini menyajikan uraian inti psikrometri dan contoh terapan sesuai Batas Cakupan Buku 53.</p>
+
+  <p><strong>Catatan:</strong> Pemeriksaan inti subbab ini berfokus pada konsep dan perhitungan: B. Hubungan langsung antara W, tekanan parsial uap air p_w, dan tekanan total P.</p>
   <p><strong>Brief:</strong></p>
   <h4>Tujuan</h4>
   <p>Jabarkan hubungan rasio kelembaban dengan tekanan parsial uap air p<sub>w</sub> dan tekanan total P melalui persamaan W = 0,621945 × p<sub>w</sub> / (P − p<sub>w</sub>). Persamaan psikrometri dan penggunaannya merujuk pada ASHRAE [S1].</p>
@@ -347,7 +364,8 @@
   </details>
   <details>
   <summary><h3>C. Perbedaan rasio kelembaban W dan kelembaban mutlak (densitas uap air)</h3></summary>
-  <p><strong>Catatan:</strong> Subbab ini menyajikan uraian inti psikrometri dan contoh terapan sesuai Batas Cakupan Buku 53.</p>
+
+  <p><strong>Catatan:</strong> Pemeriksaan inti subbab ini berfokus pada konsep dan perhitungan: C. Perbedaan rasio kelembaban W dan kelembaban mutlak (densitas uap air).</p>
   <p><strong>Brief:</strong></p>
   <h4>Tujuan</h4>
   <p>Bedakan W sebagai massa uap air per massa udara kering dari kelembaban mutlak sebagai massa uap air per volume, biasanya dinyatakan dalam kg/m³. Pembedaan istilah dan besaran ini mengikuti landasan psikrometri ASHRAE [S1].</p>
@@ -366,7 +384,8 @@
   </details>
   <details>
   <summary><h3>D. Contoh hitung rasio kelembaban untuk udara dalam 24 °C / 50% RH dan luar 34 °C / 65% RH</h3></summary>
-  <p><strong>Catatan:</strong> Subbab ini menyajikan uraian inti psikrometri dan contoh terapan sesuai Batas Cakupan Buku 53.</p>
+
+  <p><strong>Catatan:</strong> Pemeriksaan inti subbab ini berfokus pada konsep dan perhitungan: D. Contoh hitung rasio kelembaban untuk udara dalam 24 °C / 50% RH dan luar 34 °C / 65% RH.</p>
   <p><strong>Brief:</strong></p>
   <h4>Tujuan</h4>
   <p>Hitung dan bandingkan rasio kelembaban udara dalam 24 °C / 50% RH dengan udara luar 34 °C / 65% RH menggunakan data tekanan uap jenuh dan persamaan psikrometri. Data kondisi dan hasil mengikuti acuan ASHRAE [S1].</p>
@@ -385,7 +404,8 @@
   </details>
   <details>
   <summary><h3>E. Alasan rekayasa penggunaan basis massa udara kering yang tetap selama proses</h3></summary>
-  <p><strong>Catatan:</strong> Subbab ini menyajikan uraian inti psikrometri dan contoh terapan sesuai Batas Cakupan Buku 53.</p>
+
+  <p><strong>Catatan:</strong> Pemeriksaan inti subbab ini berfokus pada konsep dan perhitungan: E. Alasan rekayasa penggunaan basis massa udara kering yang tetap selama proses.</p>
   <p><strong>Brief:</strong></p>
   <h4>Tujuan</h4>
   <p>Terangkan alasan analisis tata udara menggunakan massa udara kering sebagai basis tetap ketika udara mengalami pemanasan, pendinginan, pencampuran, atau perubahan kadar uap air. Pendekatan neraca massa dan energi untuk sistem tata udara sejalan dengan rujukan desain HVAC [S2].</p>
@@ -409,7 +429,8 @@
 <p><strong>Catatan:</strong> Bab ini membedakan kelembaban relatif dari ukuran kandungan uap air yang tidak langsung berubah ketika udara dipanaskan atau didinginkan. Pembaca akan menghubungkan besaran tersebut dengan perhitungan psikrometri dan kenyamanan termal.</p>
   <details>
   <summary><h3>A. Definisi kelembaban relatif sebagai perbandingan tekanan parsial uap terhadap tekanan jenuhnya</h3></summary>
-  <p><strong>Catatan:</strong> Subbab ini menyajikan uraian inti psikrometri dan contoh terapan sesuai Batas Cakupan Buku 53.</p>
+
+  <p><strong>Catatan:</strong> Pemeriksaan inti subbab ini berfokus pada konsep dan perhitungan: A. Definisi kelembaban relatif sebagai perbandingan tekanan parsial uap terhadap tekanan jenuhnya.</p>
   <p><strong>Brief:</strong></p>
   <h4>Tujuan</h4>
   <p>Jelaskan kelembaban relatif (RH) sebagai perbandingan tekanan parsial uap air, p<sub>w</sub>, dengan tekanan jenuh uap air, p<sub>ws</sub>, pada suhu udara yang sama: RH = 100 × p<sub>w</sub>/p<sub>ws</sub>. Definisi dan hubungan psikrometrinya merujuk pada [S1].</p>
@@ -428,7 +449,8 @@
   </details>
   <details>
   <summary><h3>B. Mengapa RH berubah drastis saat suhu berubah meski kadar air tetap</h3></summary>
-  <p><strong>Catatan:</strong> Subbab ini menyajikan uraian inti psikrometri dan contoh terapan sesuai Batas Cakupan Buku 53.</p>
+
+  <p><strong>Catatan:</strong> Pemeriksaan inti subbab ini berfokus pada konsep dan perhitungan: B. Mengapa RH berubah drastis saat suhu berubah meski kadar air tetap.</p>
   <p><strong>Brief:</strong></p>
   <h4>Tujuan</h4>
   <p>Terangkan bahwa pemanasan atau pendinginan sensibel dapat mengubah RH karena p<sub>ws</sub> berubah terhadap suhu, sementara kandungan uap air dapat tetap. Uraian perubahan sifat udara lembap merujuk pada [S2].</p>
@@ -447,7 +469,8 @@
   </details>
   <details>
   <summary><h3>C. Perbedaan RH dan derajat kejenuhan (rasio W terhadap W_s)</h3></summary>
-  <p><strong>Catatan:</strong> Subbab ini menyajikan uraian inti psikrometri dan contoh terapan sesuai Batas Cakupan Buku 53.</p>
+
+  <p><strong>Catatan:</strong> Pemeriksaan inti subbab ini berfokus pada konsep dan perhitungan: C. Perbedaan RH dan derajat kejenuhan (rasio W terhadap W_s).</p>
   <p><strong>Brief:</strong></p>
   <h4>Tujuan</h4>
   <p>Bedakan RH, yang membandingkan tekanan parsial uap dengan tekanan jenuh, dari derajat kejenuhan, yang membandingkan rasio kelembaban aktual W dengan rasio kelembaban jenuh W<sub>s</sub>. Definisi dan penggunaan besaran psikrometri merujuk pada [S1].</p>
@@ -466,7 +489,8 @@
   </details>
   <details>
   <summary><h3>D. Sensasi gerah di iklim tropis ketika suhu moderat tetapi RH tinggi</h3></summary>
-  <p><strong>Catatan:</strong> Subbab ini menyajikan uraian inti psikrometri dan contoh terapan sesuai Batas Cakupan Buku 53.</p>
+
+  <p><strong>Catatan:</strong> Pemeriksaan inti subbab ini berfokus pada konsep dan perhitungan: D. Sensasi gerah di iklim tropis ketika suhu moderat tetapi RH tinggi.</p>
   <p><strong>Brief:</strong></p>
   <h4>Tujuan</h4>
   <p>Hubungkan RH tinggi pada suhu moderat dengan berkurangnya kemampuan penguapan keringat untuk membantu pelepasan panas tubuh. Pembahasan kenyamanan termal dan kondisi lingkungan merujuk pada [S3].</p>
@@ -485,7 +509,8 @@
   </details>
   <details>
   <summary><h3>E. Keterbatasan menggunakan RH tunggal tanpa suhu atau rasio kelembaban</h3></summary>
-  <p><strong>Catatan:</strong> Subbab ini menyajikan uraian inti psikrometri dan contoh terapan sesuai Batas Cakupan Buku 53.</p>
+
+  <p><strong>Catatan:</strong> Pemeriksaan inti subbab ini berfokus pada konsep dan perhitungan: E. Keterbatasan menggunakan RH tunggal tanpa suhu atau rasio kelembaban.</p>
   <p><strong>Brief:</strong></p>
   <h4>Tujuan</h4>
   <p>Jelaskan bahwa angka RH tanpa suhu tidak cukup untuk menentukan tekanan uap atau kandungan uap air, sebab tekanan jenuh berubah mengikuti suhu. Keterbatasan interpretasi dan penggunaan besaran udara lembap merujuk pada [S2].</p>
@@ -604,7 +629,8 @@
 <p><strong>Catatan:</strong> Bab ini membahas tiga pengukuran suhu yang membantu menjelaskan keadaan kelembapan udara: suhu bola kering, suhu bola basah termodinamik, dan suhu yang dibaca psikrometer. Pemahaman tentang perbedaan beserta sumber galatnya diperlukan agar pembacaan lapangan tidak disalahartikan saat menilai kondisi udara.</p>
   <details>
   <summary><h3>A. Definisi suhu bola kering (dry-bulb) dan syarat pengukuran bebas radiasi</h3></summary>
-  <p><strong>Catatan:</strong> Subbab ini menyajikan uraian inti psikrometri dan contoh terapan sesuai Batas Cakupan Buku 53.</p>
+
+  <p><strong>Catatan:</strong> Pemeriksaan inti subbab ini berfokus pada konsep dan perhitungan: A. Definisi suhu bola kering (dry-bulb) dan syarat pengukuran bebas radiasi.</p>
   <p><strong>Brief:</strong></p>
   <h4>Tujuan</h4>
   <p>Menjelaskan suhu bola kering sebagai suhu udara yang dibaca sensor setelah mencapai kesetimbangan termal dengan udara di sekitarnya, tanpa pendinginan evaporatif pada sensor. Rujukan: [S1].</p>
@@ -623,7 +649,8 @@
   </details>
   <details>
   <summary><h3>B. Konsep suhu bola basah termodinamik melalui proses kejenuhan adiabatik</h3></summary>
-  <p><strong>Catatan:</strong> Subbab ini menyajikan uraian inti psikrometri dan contoh terapan sesuai Batas Cakupan Buku 53.</p>
+
+  <p><strong>Catatan:</strong> Pemeriksaan inti subbab ini berfokus pada konsep dan perhitungan: B. Konsep suhu bola basah termodinamik melalui proses kejenuhan adiabatik.</p>
   <p><strong>Brief:</strong></p>
   <h4>Tujuan</h4>
   <p>Menguraikan suhu bola basah termodinamik sebagai suhu akhir udara yang mencapai kejenuhan melalui pertukaran massa dan energi dalam proses kejenuhan adiabatik ideal. Rujukan: [S1].</p>
@@ -642,7 +669,8 @@
   </details>
   <details>
   <summary><h3>C. Perbedaan suhu bola basah termodinamik dan bola basah alat ukur (sling psychrometer)</h3></summary>
-  <p><strong>Catatan:</strong> Subbab ini menyajikan uraian inti psikrometri dan contoh terapan sesuai Batas Cakupan Buku 53.</p>
+
+  <p><strong>Catatan:</strong> Pemeriksaan inti subbab ini berfokus pada konsep dan perhitungan: C. Perbedaan suhu bola basah termodinamik dan bola basah alat ukur (sling psychrometer).</p>
   <p><strong>Brief:</strong></p>
   <h4>Tujuan</h4>
   <p>Membedakan suhu bola basah termodinamik, yang didefinisikan melalui proses kejenuhan adiabatik, dari suhu bola basah yang diperoleh melalui termometer bersumbu basah pada psikrometer. Rujukan: [S1].</p>
@@ -661,7 +689,8 @@
   </details>
   <details>
   <summary><h3>D. Arti fisik depresi bola basah (selisih T_db dan T_wb) sebagai penanda kekeringan udara</h3></summary>
-  <p><strong>Catatan:</strong> Subbab ini menyajikan uraian inti psikrometri dan contoh terapan sesuai Batas Cakupan Buku 53.</p>
+
+  <p><strong>Catatan:</strong> Pemeriksaan inti subbab ini berfokus pada konsep dan perhitungan: D. Arti fisik depresi bola basah (selisih T_db dan T_wb) sebagai penanda kekeringan udara.</p>
   <p><strong>Brief:</strong></p>
   <h4>Tujuan</h4>
   <p>Menjelaskan depresi bola basah, yaitu selisih antara suhu bola kering dan suhu bola basah, sebagai petunjuk kualitatif tentang kemampuan udara menerima uap air melalui penguapan. Rujukan: [S2].</p>
@@ -680,7 +709,8 @@
   </details>
   <details>
   <summary><h3>E. Sumber galat umum pembacaan psikrometer di lapangan dan cara menghindarinya</h3></summary>
-  <p><strong>Catatan:</strong> Subbab ini menyajikan uraian inti psikrometri dan contoh terapan sesuai Batas Cakupan Buku 53.</p>
+
+  <p><strong>Catatan:</strong> Pemeriksaan inti subbab ini berfokus pada konsep dan perhitungan: E. Sumber galat umum pembacaan psikrometer di lapangan dan cara menghindarinya.</p>
   <p><strong>Brief:</strong></p>
   <h4>Tujuan</h4>
   <p>Mengenali penyebab umum galat pembacaan psikrometer di lapangan dan memilih langkah praktis untuk mengurangi pengaruhnya. Rujukan: [S2].</p>
@@ -704,7 +734,8 @@
 <p><strong>Catatan:</strong> Bab ini memperkenalkan dua sifat udara lembap yang membantu menghubungkan kondisi psikrometri dengan kebutuhan energi dan laju aliran udara. Pembahasan bergerak dari komponen entalpi hingga penggunaan volume spesifik dalam menghitung massa udara kering yang mengalir.</p>
   <details>
   <summary><h3>A. Komponen entalpi spesifik udara kering dan uap air terhadap suhu acuan 0 °C</h3></summary>
-  <p><strong>Catatan:</strong> Subbab ini menyajikan uraian inti psikrometri dan contoh terapan sesuai Batas Cakupan Buku 53.</p>
+
+  <p><strong>Catatan:</strong> Pemeriksaan inti subbab ini berfokus pada konsep dan perhitungan: A. Komponen entalpi spesifik udara kering dan uap air terhadap suhu acuan 0 °C.</p>
   <p><strong>Brief:</strong></p>
   <h4>Tujuan</h4>
   <p>Menjelaskan bahwa entalpi udara lembap per kilogram udara kering terdiri atas kontribusi udara kering dan uap air, dengan acuan entalpi pada 0 °C [S1].</p>
@@ -723,7 +754,8 @@
   </details>
   <details>
   <summary><h3>B. Contoh hitung entalpi udara 24 °C / 50% RH (47,81 kJ/kg) dan 34 °C / 65% RH (90,60 kJ/kg)</h3></summary>
-  <p><strong>Catatan:</strong> Subbab ini menyajikan uraian inti psikrometri dan contoh terapan sesuai Batas Cakupan Buku 53.</p>
+
+  <p><strong>Catatan:</strong> Pemeriksaan inti subbab ini berfokus pada konsep dan perhitungan: B. Contoh hitung entalpi udara 24 °C / 50% RH (47,81 kJ/kg) dan 34 °C / 65% RH (90,60 kJ/kg).</p>
   <p><strong>Brief:</strong></p>
   <h4>Tujuan</h4>
   <p>Menghitung entalpi dua kondisi udara lembap menggunakan rasio kelembapan dan persamaan entalpi pada acuan 0 °C [S1].</p>
@@ -742,7 +774,8 @@
   </details>
   <details>
   <summary><h3>C. Definisi volume spesifik v dalam m³ per kg udara kering</h3></summary>
-  <p><strong>Catatan:</strong> Subbab ini menyajikan uraian inti psikrometri dan contoh terapan sesuai Batas Cakupan Buku 53.</p>
+
+  <p><strong>Catatan:</strong> Pemeriksaan inti subbab ini berfokus pada konsep dan perhitungan: C. Definisi volume spesifik v dalam m³ per kg udara kering.</p>
   <p><strong>Brief:</strong></p>
   <h4>Tujuan</h4>
   <p>Mendefinisikan volume spesifik udara lembap sebagai volume campuran yang ditempati per kilogram udara kering [S1].</p>
@@ -761,7 +794,8 @@
   </details>
   <details>
   <summary><h3>D. Mengapa udara lembap lebih ringan daripada udara kering pada suhu dan tekanan sama</h3></summary>
-  <p><strong>Catatan:</strong> Subbab ini menyajikan uraian inti psikrometri dan contoh terapan sesuai Batas Cakupan Buku 53.</p>
+
+  <p><strong>Catatan:</strong> Pemeriksaan inti subbab ini berfokus pada konsep dan perhitungan: D. Mengapa udara lembap lebih ringan daripada udara kering pada suhu dan tekanan sama.</p>
   <p><strong>Brief:</strong></p>
   <h4>Tujuan</h4>
   <p>Menjelaskan pengaruh massa molekul uap air terhadap massa jenis campuran udara lembap pada suhu dan tekanan yang sama [S1].</p>
@@ -780,7 +814,8 @@
   </details>
   <details>
   <summary><h3>E. Penggunaan entalpi dan volume spesifik untuk konversi laju aliran volumetrik ke massa udara kering</h3></summary>
-  <p><strong>Catatan:</strong> Subbab ini menyajikan uraian inti psikrometri dan contoh terapan sesuai Batas Cakupan Buku 53.</p>
+
+  <p><strong>Catatan:</strong> Pemeriksaan inti subbab ini berfokus pada konsep dan perhitungan: E. Penggunaan entalpi dan volume spesifik untuk konversi laju aliran volumetrik ke massa udara kering.</p>
   <p><strong>Brief:</strong></p>
   <h4>Tujuan</h4>
   <p>Menggunakan volume spesifik untuk mengubah laju aliran volumetrik menjadi laju massa udara kering, serta entalpi untuk menafsirkan laju perpindahan energi [S2].</p>
@@ -804,7 +839,8 @@
 <p><strong>Catatan:</strong> Bagan psikrometri menyajikan hubungan antara suhu dan kandungan uap air udara pada tekanan tertentu, sehingga berbagai sifat udara dapat dibaca dari satu titik keadaan. Bab ini membahas cara mengenali keluarga garis dan menghindari kekeliruan saat menafsirkan garis yang tampak sejajar.</p>
   <details>
   <summary><h3>A. Sumbu horizontal suhu bola kering, sumbu vertikal rasio kelembaban, dan kurva jenuh 100% RH</h3></summary>
-  <p><strong>Catatan:</strong> Subbab ini menyajikan uraian inti psikrometri dan contoh terapan sesuai Batas Cakupan Buku 53.</p>
+
+  <p><strong>Catatan:</strong> Pemeriksaan inti subbab ini berfokus pada konsep dan perhitungan: A. Sumbu horizontal suhu bola kering, sumbu vertikal rasio kelembaban, dan kurva jenuh 100% RH.</p>
   <p><strong>Brief:</strong></p>
   <h4>Tujuan</h4>
   <p>Mengenali suhu bola kering pada sumbu horizontal, rasio kelembaban pada sumbu vertikal, dan kurva jenuh sebagai batas 100% RH pada bagan psikrometri standar. [S1]</p>
@@ -823,7 +859,8 @@
   </details>
   <details>
   <summary><h3>B. Garis kelembaban relatif konstan, garis bola basah konstan, dan garis entalpi konstan</h3></summary>
-  <p><strong>Catatan:</strong> Subbab ini menyajikan uraian inti psikrometri dan contoh terapan sesuai Batas Cakupan Buku 53.</p>
+
+  <p><strong>Catatan:</strong> Pemeriksaan inti subbab ini berfokus pada konsep dan perhitungan: B. Garis kelembaban relatif konstan, garis bola basah konstan, dan garis entalpi konstan.</p>
   <p><strong>Brief:</strong></p>
   <h4>Tujuan</h4>
   <p>Membedakan garis kelembaban relatif konstan dari garis suhu bola basah dan entalpi konstan, serta mengetahui bahwa tiap keluarga garis menyatakan sifat yang berlainan. [S1]</p>
@@ -842,7 +879,8 @@
   </details>
   <details>
   <summary><h3>C. Garis volume spesifik konstan dan skala protraktor rasio kalor sensibel (SHR)</h3></summary>
-  <p><strong>Catatan:</strong> Subbab ini menyajikan uraian inti psikrometri dan contoh terapan sesuai Batas Cakupan Buku 53.</p>
+
+  <p><strong>Catatan:</strong> Pemeriksaan inti subbab ini berfokus pada konsep dan perhitungan: C. Garis volume spesifik konstan dan skala protraktor rasio kalor sensibel (SHR).</p>
   <p><strong>Brief:</strong></p>
   <h4>Tujuan</h4>
   <p>Mengidentifikasi garis volume spesifik konstan serta fungsi skala protraktor SHR sebagai alat bantu membaca arah proses berdasarkan perbandingan perubahan kalor sensibel terhadap perubahan kalor total. [S2]</p>
@@ -861,7 +899,8 @@
   </details>
   <details>
   <summary><h3>D. Aturan dua sifat independen untuk mengunci satu titik keadaan unik pada bagan</h3></summary>
-  <p><strong>Catatan:</strong> Subbab ini menyajikan uraian inti psikrometri dan contoh terapan sesuai Batas Cakupan Buku 53.</p>
+
+  <p><strong>Catatan:</strong> Pemeriksaan inti subbab ini berfokus pada konsep dan perhitungan: D. Aturan dua sifat independen untuk mengunci satu titik keadaan unik pada bagan.</p>
   <p><strong>Brief:</strong></p>
   <h4>Tujuan</h4>
   <p>Menerapkan aturan bahwa dua sifat psikrometri yang independen, pada tekanan yang telah ditetapkan, umumnya cukup untuk menentukan satu titik keadaan udara pada bagan. [S1]</p>
@@ -880,7 +919,8 @@
   </details>
   <details>
   <summary><h3>E. Kesalahan membaca garis bola basah sejajar garis entalpi tanpa koreksi deviasi entalpi</h3></summary>
-  <p><strong>Catatan:</strong> Subbab ini menyajikan uraian inti psikrometri dan contoh terapan sesuai Batas Cakupan Buku 53.</p>
+
+  <p><strong>Catatan:</strong> Pemeriksaan inti subbab ini berfokus pada konsep dan perhitungan: E. Kesalahan membaca garis bola basah sejajar garis entalpi tanpa koreksi deviasi entalpi.</p>
   <p><strong>Brief:</strong></p>
   <h4>Tujuan</h4>
   <p>Mencegah pembaca menganggap garis bola basah dan garis entalpi sama hanya karena tampak sejajar, serta mendorong koreksi atau verifikasi ketika deviasi entalpi berpengaruh pada hasil. [S2]</p>
@@ -904,7 +944,8 @@
 <p><strong>Catatan:</strong> Bab ini membahas perubahan suhu udara lembap ketika kandungan uap airnya tetap, serta membedakannya dari proses yang mengubah rasio kelembaban. Pemahaman ini membantu membaca lintasan proses pada diagram psikrometrik dan memperkirakan dampak pemanasan atau pendinginan pada kondisi udara ruang.</p>
   <details>
   <summary><h3>A. Ciri proses sensibel: jalur horizontal pada rasio kelembaban konstan</h3></summary>
-  <p><strong>Catatan:</strong> Subbab ini menyajikan uraian inti psikrometri dan contoh terapan sesuai Batas Cakupan Buku 53.</p>
+
+  <p><strong>Catatan:</strong> Pemeriksaan inti subbab ini berfokus pada konsep dan perhitungan: A. Ciri proses sensibel: jalur horizontal pada rasio kelembaban konstan.</p>
   <p><strong>Brief:</strong></p>
   <h4>Tujuan</h4>
   <p>[S2] Menjelaskan ciri proses sensibel pada udara lembap, yaitu perubahan suhu tanpa perubahan rasio kelembaban W. Peserta dapat mengenali lintasan horizontal pada diagram psikrometrik dan membedakannya dari proses yang melibatkan penambahan atau penghilangan uap air.</p>
@@ -923,7 +964,8 @@
   </details>
   <details>
   <summary><h3>B. Contoh pemanasan sensibel dari 10 °C / 80% RH ke 22 °C (RH turun ke 37,1%, Δh = 12,21 kJ/kg)</h3></summary>
-  <p><strong>Catatan:</strong> Subbab ini menyajikan uraian inti psikrometri dan contoh terapan sesuai Batas Cakupan Buku 53.</p>
+
+  <p><strong>Catatan:</strong> Pemeriksaan inti subbab ini berfokus pada konsep dan perhitungan: B. Contoh pemanasan sensibel dari 10 °C / 80% RH ke 22 °C (RH turun ke 37,1%, Δh = 12,21 kJ/kg).</p>
   <p><strong>Brief:</strong></p>
   <h4>Tujuan</h4>
   <p>[S1] Menelusuri perubahan keadaan udara saat dipanaskan dari 10 °C dan 80% RH hingga 22 °C dengan W tetap. Peserta dapat menghubungkan penurunan RH dengan kenaikan tekanan uap jenuh serta menafsirkan kenaikan entalpi sebesar Δh = 12,21 kJ/kg.</p>
@@ -942,7 +984,8 @@
   </details>
   <details>
   <summary><h3>C. Pendinginan sensibel tanpa kondensasi selama suhu permukaan tetap di atas titik embun</h3></summary>
-  <p><strong>Catatan:</strong> Subbab ini menyajikan uraian inti psikrometri dan contoh terapan sesuai Batas Cakupan Buku 53.</p>
+
+  <p><strong>Catatan:</strong> Pemeriksaan inti subbab ini berfokus pada konsep dan perhitungan: C. Pendinginan sensibel tanpa kondensasi selama suhu permukaan tetap di atas titik embun.</p>
   <p><strong>Brief:</strong></p>
   <h4>Tujuan</h4>
   <p>[S2] Menjelaskan syarat pendinginan sensibel tanpa kondensasi pada permukaan penukar kalor, yaitu suhu permukaan tetap di atas titik embun udara yang bersentuhan dengannya. Peserta dapat mengidentifikasi kapan W tetap dan kapan pendinginan mulai disertai penghilangan uap air.</p>
@@ -961,7 +1004,8 @@
   </details>
   <details>
   <summary><h3>D. Perubahan RH dan kerapatan udara selama pemanasan serta implikasinya bagi pengeringan udara</h3></summary>
-  <p><strong>Catatan:</strong> Subbab ini menyajikan uraian inti psikrometri dan contoh terapan sesuai Batas Cakupan Buku 53.</p>
+
+  <p><strong>Catatan:</strong> Pemeriksaan inti subbab ini berfokus pada konsep dan perhitungan: D. Perubahan RH dan kerapatan udara selama pemanasan serta implikasinya bagi pengeringan udara.</p>
   <p><strong>Brief:</strong></p>
   <h4>Tujuan</h4>
   <p>[S2] Menjelaskan bahwa pemanasan pada W tetap menurunkan RH dan umumnya menurunkan kerapatan udara pada tekanan yang sama. Peserta dapat membedakan penurunan RH dari pengurangan kandungan uap air serta menilai peran pemanasan dalam proses pengeringan.</p>
@@ -980,7 +1024,8 @@
   </details>
   <details>
   <summary><h3>E. Pemanasan ulang (reheat) sebagai pengatur suhu pasca-dehumidifikasi tanpa menaikkan W</h3></summary>
-  <p><strong>Catatan:</strong> Subbab ini menyajikan uraian inti psikrometri dan contoh terapan sesuai Batas Cakupan Buku 53.</p>
+
+  <p><strong>Catatan:</strong> Pemeriksaan inti subbab ini berfokus pada konsep dan perhitungan: E. Pemanasan ulang (reheat) sebagai pengatur suhu pasca-dehumidifikasi tanpa menaikkan W.</p>
   <p><strong>Brief:</strong></p>
   <h4>Tujuan</h4>
   <p>[S2] Menjelaskan pemanasan ulang sebagai cara menaikkan suhu udara setelah dehumidifikasi sambil mempertahankan rasio kelembaban W yang telah dicapai. Peserta dapat membedakan pengaturan suhu ini dari pelembapan dan mengenali perubahan RH yang menyertainya.</p>
@@ -1289,7 +1334,8 @@
 <p><strong>Catatan:</strong> Bab ini meninjau bagaimana desikan menurunkan kandungan uap air udara dan bagaimana proses tersebut terlihat pada bagan psikrometri. Pembahasan menghubungkan kenaikan suhu selama penyerapan uap air dengan kebutuhan pendinginan dan energi regenerasi dalam penerapan tata udara.</p>
   <details>
   <summary><h3>A. Perbedaan prinsip dehumidifikasi kondensasi dan dehumidifikasi desikan</h3></summary>
-  <p><strong>Catatan:</strong> Subbab ini menyajikan uraian inti psikrometri dan contoh terapan sesuai Batas Cakupan Buku 53.</p>
+
+  <p><strong>Catatan:</strong> Pemeriksaan inti subbab ini berfokus pada konsep dan perhitungan: A. Perbedaan prinsip dehumidifikasi kondensasi dan dehumidifikasi desikan.</p>
   <p><strong>Brief:</strong></p>
   <h4>Tujuan</h4>
   <p>Jelaskan perbedaan mekanisme pengurangan kelembapan: koil kondensasi mendinginkan udara hingga uap air mengembun, sedangkan desikan memindahkan uap air ke bahan penyerap atau adsorben. [S2] Uraikan konsekuensi psikrometrinya, terutama hubungan antara penurunan rasio kelembapan, suhu udara keluar, dan kebutuhan pengolahan lanjutan.</p>
@@ -1308,7 +1354,8 @@
   </details>
   <details>
   <summary><h3>B. Jalur proses pada bagan psikrometri: penurunan W disertai kenaikan suhu bola kering</h3></summary>
-  <p><strong>Catatan:</strong> Subbab ini menyajikan uraian inti psikrometri dan contoh terapan sesuai Batas Cakupan Buku 53.</p>
+
+  <p><strong>Catatan:</strong> Pemeriksaan inti subbab ini berfokus pada konsep dan perhitungan: B. Jalur proses pada bagan psikrometri: penurunan W disertai kenaikan suhu bola kering.</p>
   <p><strong>Brief:</strong></p>
   <h4>Tujuan</h4>
   <p>Tunjukkan cara membaca proses desikan ketika W berkurang sementara suhu bola kering meningkat akibat panas sorpsi. [S1] Tekankan bahwa arah jalur ini berbeda dari pendinginan sensibel dan tidak boleh ditafsirkan sebagai proses pendinginan udara.</p>
@@ -1327,7 +1374,8 @@
   </details>
   <details>
   <summary><h3>C. Kombinasi roda desikan dengan pendingin sensibel untuk mencapai titik embun sangat rendah</h3></summary>
-  <p><strong>Catatan:</strong> Subbab ini menyajikan uraian inti psikrometri dan contoh terapan sesuai Batas Cakupan Buku 53.</p>
+
+  <p><strong>Catatan:</strong> Pemeriksaan inti subbab ini berfokus pada konsep dan perhitungan: C. Kombinasi roda desikan dengan pendingin sensibel untuk mencapai titik embun sangat rendah.</p>
   <p><strong>Brief:</strong></p>
   <h4>Tujuan</h4>
   <p>Jelaskan bagaimana roda desikan mengurangi W, kemudian pendingin sensibel menurunkan suhu tanpa menambah pengurangan uap air yang berarti. [S2] Tunjukkan bahwa penggabungan kedua tahap dapat mendukung titik embun rendah ketika mengandalkan koil saja tidak sesuai dengan kondisi operasi yang dibutuhkan.</p>
@@ -1346,7 +1394,8 @@
   </details>
   <details>
   <summary><h3>D. Energi regenerasi sebagai pembatas efisiensi praktis pada sistem desikan</h3></summary>
-  <p><strong>Catatan:</strong> Subbab ini menyajikan uraian inti psikrometri dan contoh terapan sesuai Batas Cakupan Buku 53.</p>
+
+  <p><strong>Catatan:</strong> Pemeriksaan inti subbab ini berfokus pada konsep dan perhitungan: D. Energi regenerasi sebagai pembatas efisiensi praktis pada sistem desikan.</p>
   <p><strong>Brief:</strong></p>
   <h4>Tujuan</h4>
   <p>Jelaskan bahwa desikan yang telah menyerap atau mengadsorpsi uap air perlu diregenerasi agar kapasitas pengeringannya dapat dipulihkan. [S2] Kaitkan kebutuhan energi regenerasi dengan efisiensi praktis sistem, bukan hanya dengan besarnya penurunan W pada aliran udara proses.</p>
@@ -1365,7 +1414,8 @@
   </details>
   <details>
   <summary><h3>E. Kapan sistem desikan dipilih dibanding koil pendingin konvensional (batasan di luar desain koil detail)</h3></summary>
-  <p><strong>Catatan:</strong> Subbab ini menyajikan uraian inti psikrometri dan contoh terapan sesuai Batas Cakupan Buku 53.</p>
+
+  <p><strong>Catatan:</strong> Pemeriksaan inti subbab ini berfokus pada konsep dan perhitungan: E. Kapan sistem desikan dipilih dibanding koil pendingin konvensional (batasan di luar desain koil detail).</p>
   <p><strong>Brief:</strong></p>
   <h4>Tujuan</h4>
   <p>Identifikasi kondisi ketika pengurangan kelembapan dengan desikan dapat lebih sesuai daripada mengandalkan koil pendingin konvensional, terutama saat dibutuhkan udara sangat kering atau pengendalian kelembapan yang terpisah dari suhu. [S2] Sertakan kebutuhan regenerasi sebagai pertimbangan praktis dan batasi pembahasan agar tidak masuk ke desain detail koil.</p>
@@ -1484,7 +1534,8 @@
 <p><strong>Catatan:</strong> Tekanan barometrik yang lebih rendah di dataran tinggi mengubah hubungan antara suhu, kandungan uap air, dan volume udara lembap. Bab ini menjelaskan kapan bagan permukaan laut dapat menyesatkan dan bagaimana memakai tekanan lokal agar perhitungan tata udara lebih tepat.</p>
   <details>
   <summary><h3>A. Mengapa bagan psikrometri permukaan laut (101,325 kPa) tidak akurat untuk dataran tinggi</h3></summary>
-  <p><strong>Catatan:</strong> Subbab ini menyajikan uraian inti psikrometri dan contoh terapan sesuai Batas Cakupan Buku 53.</p>
+
+  <p><strong>Catatan:</strong> Pemeriksaan inti subbab ini berfokus pada konsep dan perhitungan: A. Mengapa bagan psikrometri permukaan laut (101,325 kPa) tidak akurat untuk dataran tinggi.</p>
   <p><strong>Brief:</strong></p>
   <h4>Tujuan</h4>
   <p>Jelaskan bahwa bagan psikrometri berlaku untuk tekanan yang dicantumkan, sehingga pembacaan bagan 101,325 kPa tidak langsung mewakili udara pada tekanan lokal yang lebih rendah. [S1]</p>
@@ -1503,7 +1554,8 @@
   </details>
   <details>
   <summary><h3>B. Arah pergeseran rasio kelembaban, entalpi, dan volume spesifik saat tekanan barometrik turun</h3></summary>
-  <p><strong>Catatan:</strong> Subbab ini menyajikan uraian inti psikrometri dan contoh terapan sesuai Batas Cakupan Buku 53.</p>
+
+  <p><strong>Catatan:</strong> Pemeriksaan inti subbab ini berfokus pada konsep dan perhitungan: B. Arah pergeseran rasio kelembaban, entalpi, dan volume spesifik saat tekanan barometrik turun.</p>
   <p><strong>Brief:</strong></p>
   <h4>Tujuan</h4>
   <p>Terangkan arah perubahan rasio kelembaban, entalpi, dan volume spesifik saat tekanan barometrik turun, dengan membedakan kondisi pembanding yang digunakan. [S1]</p>
@@ -1522,7 +1574,8 @@
   </details>
   <details>
   <summary><h3>C. Kapan koreksi tekanan wajib diterapkan dalam perhitungan sifat udara lembap</h3></summary>
-  <p><strong>Catatan:</strong> Subbab ini menyajikan uraian inti psikrometri dan contoh terapan sesuai Batas Cakupan Buku 53.</p>
+
+  <p><strong>Catatan:</strong> Pemeriksaan inti subbab ini berfokus pada konsep dan perhitungan: C. Kapan koreksi tekanan wajib diterapkan dalam perhitungan sifat udara lembap.</p>
   <p><strong>Brief:</strong></p>
   <h4>Tujuan</h4>
   <p>Tetapkan keadaan ketika tekanan barometrik lokal perlu digunakan agar perhitungan sifat udara lembap dan hasil desain tidak bergantung pada asumsi tekanan permukaan laut yang keliru. [S1]</p>
@@ -1541,7 +1594,8 @@
   </details>
   <details>
   <summary><h3>D. Perbedaan pembacaan titik embun vs kelembaban relatif di pegunungan dibanding pesisir</h3></summary>
-  <p><strong>Catatan:</strong> Subbab ini menyajikan uraian inti psikrometri dan contoh terapan sesuai Batas Cakupan Buku 53.</p>
+
+  <p><strong>Catatan:</strong> Pemeriksaan inti subbab ini berfokus pada konsep dan perhitungan: D. Perbedaan pembacaan titik embun vs kelembaban relatif di pegunungan dibanding pesisir.</p>
   <p><strong>Brief:</strong></p>
   <h4>Tujuan</h4>
   <p>Bedakan informasi yang diberikan titik embun dan kelembaban relatif, serta jelaskan peran tekanan lokal ketika membandingkan kondisi udara di pegunungan dan pesisir. [S1]</p>
@@ -1560,7 +1614,8 @@
   </details>
   <details>
   <summary><h3>E. Penggunaan persamaan psikrometri langsung saat bagan cetak tekanan lokal tidak tersedia</h3></summary>
-  <p><strong>Catatan:</strong> Subbab ini menyajikan uraian inti psikrometri dan contoh terapan sesuai Batas Cakupan Buku 53.</p>
+
+  <p><strong>Catatan:</strong> Pemeriksaan inti subbab ini berfokus pada konsep dan perhitungan: E. Penggunaan persamaan psikrometri langsung saat bagan cetak tekanan lokal tidak tersedia.</p>
   <p><strong>Brief:</strong></p>
   <h4>Tujuan</h4>
   <p>Jelaskan cara memperoleh sifat udara lembap dengan persamaan psikrometri ketika bagan untuk tekanan barometrik lokal tidak tersedia. [S1]</p>
@@ -1697,7 +1752,8 @@
 <p><strong>Catatan:</strong> Bab ini menyatukan pemeriksaan alat ukur, uji kewajaran data, dan penelusuran masalah kelembapan sebelum angka psikrometri dipakai untuk keputusan desain. Audit dilakukan dengan memperhatikan satuan, basis massa, kondisi lokasi, serta jejak keadaan udara pada bagan psikrometri.</p>
   <details>
   <summary><h3>A. Memilih dan memeriksa kalibrasi sensor suhu, RH, serta psikrometer</h3></summary>
-  <p><strong>Catatan:</strong> Subbab ini menyajikan uraian inti psikrometri dan contoh terapan sesuai Batas Cakupan Buku 53.</p>
+
+  <p><strong>Catatan:</strong> Pemeriksaan inti subbab ini berfokus pada konsep dan perhitungan: A. Memilih dan memeriksa kalibrasi sensor suhu, RH, serta psikrometer.</p>
   <p><strong>Brief:</strong></p>
   <h4>Tujuan</h4>
   <p>[S1] Menentukan cara memilih dan memeriksa sensor suhu, sensor kelembapan relatif (RH), serta psikrometer agar data yang digunakan untuk menghitung keadaan udara dapat dipercaya. Pemeriksaan mencakup rentang ukur, ketelitian yang diperlukan, kondisi pemasangan, dan bukti kalibrasi.</p>
@@ -1716,7 +1772,8 @@
   </details>
   <details>
   <summary><h3>B. Pemeriksaan kewajaran pasangan data: T_dp ≤ T_wb ≤ T_db</h3></summary>
-  <p><strong>Catatan:</strong> Subbab ini menyajikan uraian inti psikrometri dan contoh terapan sesuai Batas Cakupan Buku 53.</p>
+
+  <p><strong>Catatan:</strong> Pemeriksaan inti subbab ini berfokus pada konsep dan perhitungan: B. Pemeriksaan kewajaran pasangan data: T_dp ≤ T_wb ≤ T_db.</p>
   <p><strong>Brief:</strong></p>
   <h4>Tujuan</h4>
   <p>[S1] Menggunakan hubungan T<sub>dp</sub> ≤ T<sub>wb</sub> ≤ T<sub>db</sub> sebagai uji kewajaran dasar bagi udara lembap pada kondisi yang lazim. Pemeriksaan ini membantu menemukan salah ukur, salah ketik, atau ketidaksesuaian definisi sebelum sifat udara dihitung lebih lanjut.</p>
@@ -1735,7 +1792,8 @@
   </details>
   <details>
   <summary><h3>C. Jebakan umum mencampur basis massa udara lembap dan massa udara kering</h3></summary>
-  <p><strong>Catatan:</strong> Subbab ini menyajikan uraian inti psikrometri dan contoh terapan sesuai Batas Cakupan Buku 53.</p>
+
+  <p><strong>Catatan:</strong> Pemeriksaan inti subbab ini berfokus pada konsep dan perhitungan: C. Jebakan umum mencampur basis massa udara lembap dan massa udara kering.</p>
   <p><strong>Brief:</strong></p>
   <h4>Tujuan</h4>
   <p>[S2] Membedakan besaran yang dinyatakan per kilogram udara kering dari besaran yang dinyatakan per kilogram udara lembap. Pembaca dapat menghindari pencampuran basis saat membuat neraca massa, menghitung aliran, atau membandingkan data dari sumber berbeda.</p>
@@ -1754,7 +1812,8 @@
   </details>
   <details>
   <summary><h3>D. Membaca ulang masalah kondensasi gedung menggunakan jejak titik embun pada bagan</h3></summary>
-  <p><strong>Catatan:</strong> Subbab ini menyajikan uraian inti psikrometri dan contoh terapan sesuai Batas Cakupan Buku 53.</p>
+
+  <p><strong>Catatan:</strong> Pemeriksaan inti subbab ini berfokus pada konsep dan perhitungan: D. Membaca ulang masalah kondensasi gedung menggunakan jejak titik embun pada bagan.</p>
   <p><strong>Brief:</strong></p>
   <h4>Tujuan</h4>
   <p>[S2] Menelusuri risiko kondensasi dengan membandingkan titik embun udara terhadap suhu permukaan yang ditemui udara. Jejak keadaan pada bagan psikrometri membantu menghubungkan kondisi ruang, perpindahan kelembapan, dan kemungkinan terbentuknya air pada permukaan dingin.</p>
@@ -1773,7 +1832,8 @@
   </details>
   <details>
   <summary><h3>E. Daftar periksa akhir sebelum melangkah ke perhitungan beban pendinginan di Buku 54</h3></summary>
-  <p><strong>Catatan:</strong> Subbab ini menyajikan uraian inti psikrometri dan contoh terapan sesuai Batas Cakupan Buku 53.</p>
+
+  <p><strong>Catatan:</strong> Pemeriksaan inti subbab ini berfokus pada konsep dan perhitungan: E. Daftar periksa akhir sebelum melangkah ke perhitungan beban pendinginan di Buku 54.</p>
   <p><strong>Brief:</strong></p>
   <h4>Tujuan</h4>
   <p>[S2] Menyiapkan daftar pemeriksaan data psikrometri sebelum pembaca memasuki perhitungan beban pendinginan di Buku 54. Daftar ini menekankan kelengkapan kondisi desain, konsistensi satuan, mutu pengukuran, dan kejelasan basis massa.</p>
@@ -1792,7 +1852,8 @@
   </details>
   <details>
   <summary><h3>F. Sintesis peta konsep psikrometri dan rujukan cepat rumus kunci SI</h3></summary>
-  <p><strong>Catatan:</strong> Subbab ini menyajikan uraian inti psikrometri dan contoh terapan sesuai Batas Cakupan Buku 53.</p>
+
+  <p><strong>Catatan:</strong> Pemeriksaan inti subbab ini berfokus pada konsep dan perhitungan: F. Sintesis peta konsep psikrometri dan rujukan cepat rumus kunci SI.</p>
   <p><strong>Brief:</strong></p>
   <h4>Tujuan</h4>
   <p>[S1] Merangkum hubungan antarbesaran psikrometri dan menyediakan rujukan cepat rumus kunci dalam satuan SI. Sintesis ini membantu pembaca memilih masukan yang sesuai, mengenali keluaran yang diturunkan, serta menjaga konsistensi satuan saat melakukan audit.</p>
