@@ -36,7 +36,7 @@
   <h4>Tujuan</h4><p>Mampu merumuskan tujuan utama TESS serta menjelaskan alasan pemilihan bintang terang dan dekat sebagai sasaran prioritas dibandingkan survei medan dalam seperti Kepler (Ricker et al., 2015, JATIS 1, 014003).</p>
   <h4>Poin bahasan</h4><p>Perbandingan cakupan langit TESS versus Kepler (116 deg²), mandat pengukuran massa 50 planet beradius R_p < 4 R_⊕ lewat kecepatan radial (Guerrero et al., 2021, ApJS 254, 39), serta keterkaitan kecerlangan bintang terhadap efisiensi tindak lanjut JWST.</p>
   <h4>Definisi &amp; notasi</h4><p>R_p (radius planet dalam R_⊕), M_p (massa planet dalam M_⊕), T_mag (magnitudo pita TESS 600–1000 nm), FOV (medan pandang), serta baseline pengamatan sektor.</p>
-  <h4>Rumus &amp; prosedur</h4><p>Hitung rasio fluks foton antara bintang V = 10 mag dan V = 15 mag memakai ΔF/F = 10^(-0,4 Δm). Urutkan empat tahap besar alur kerja: akuisisi ruang angkasa → triase kandidat → tindak lanjut TFOP → karakterisasi dan publikasi.</p>
+  <h4>Rumus &amp; prosedur</h4><p>Hitung rasio fluks foton antara bintang V = 10 mag dan V = 15 mag memakai F_1/F_2 = 10^(−0,4 (m_1 − m_2)). Urutkan empat tahap besar alur kerja: akuisisi ruang angkasa → triase kandidat → tindak lanjut TFOP → karakterisasi dan publikasi.</p>
   <h4>Contoh &amp; latihan</h4><p>Contoh: bintang V = 10 mag memberi fluks foton 100 kali lebih tinggi daripada bintang Kepler tipikal V = 15 mag, sehingga memangkas waktu integrasi spektrograf RV sebesar faktor ≈100 pada presisi serupa. Latihan: estimasi rasio SNR foton antara target T_mag = 9,2 dan T_mag = 12,7 untuk eksposur identik.</p>
   <h4>Batas Cakupan</h4><p>Tidak menguraikan desain optik kamera CCD secara mekanis (dialihkan ke Buku 11 Astrofisika) maupun sejarah lengkap penemuan sebelum 2018 (Buku 17).</p>
   <h4>Keterkaitan</h4><p>Menjadi landasan strategis bagi seleksi target pada Bab 2 dan pemetaan koordinasi lima subgrup TFOP pada Bab 5–10.</p>
@@ -79,7 +79,7 @@
   <h4>Poin bahasan</h4><p>Peran Science Processing Operations Center (SPOC) dan Quick-Look Pipeline (QLP), status disposisi TFOP (PC, APC, FP, FA, CP, KP), kriteria konfirmasi massa RV/TTV versus validasi statistik (Giacalone et al., 2021, AJ 161, 24).</p>
   <h4>Definisi &amp; notasi</h4><p>TCE (sinyal periodik melewati ambang MES), TOI (TESS Object of Interest), CTOI (Community TOI), PC (Planet Candidate), FP (False Positive), CP (Confirmed Planet).</p>
   <h4>Rumus &amp; prosedur</h4><p>Alur keputusan gerbang: (1) Lolos uji bentuk cahaya & centroid → (2) Singkirkan NEB lewat SG1 → (3) Tentukan parameter bintang lewat SG2 → (4) Cari pendamping dekat lewat SG3 → (5) Hitung FPP/NFPP atau ukur K_RV lewat SG4 → (6) Arsipkan di NASA Exoplanet Archive.</p>
-  <h4>Contoh &amp; latihan</h4><p>Contoh: kandidat yang baru melewati deteksi transit tanpa data pencitraan resolusi tinggi tetap berstatus PC di ExoFOP-TESS meskipun nilai FPP awalnya tampak rendah. Latihan: tempatkan lima pengamatan berbeda (Zorro speckle, LCOGT, TRES, ESPRESSO, Spitzer) pada gerbang yang tepat.</p>
+  <h4>Contoh &amp; latihan</h4><p>Contoh: kandidat yang memiliki probabilitas awal FPP = 0,018 (> 0,015) tanpa data pencitraan resolusi tinggi tetap berstatus PC di ExoFOP-TESS; baru setelah pencitraan speckle menyingkirkan bintang tetangga Δm ≤ 5 mag di dalam radius 1″ dan menekan FPP menjadi 0,004 (< 0,015), kandidat layak naik ke status tervalidasi. Latihan: tempatkan lima pengamatan berbeda (Zorro speckle, LCOGT, TRES, ESPRESSO, Spitzer) pada gerbang yang tepat.</p>
   <h4>Batas Cakupan</h4><p>Tidak merinci protokol operasional masing-masing subgrup TFOP (dibahas mendalam pada Bab 5–10).</p>
   <h4>Keterkaitan</h4><p>Berfungsi sebagai peta induk yang dirujuk ulang oleh setiap studi kasus (Bab 12, 13, 15).</p>
   <h4>Kesalahan umum</h4><p>Menyamakan status TOI dengan planet terkonfirmasi dalam naskah ilmiah atau rilis media sebelum proses penyingkiran positif palsu selesai.</p>
@@ -93,7 +93,7 @@
   <h4>Poin bahasan</h4><p>Pembagian kerja efisiensi biaya waktu teleskop (aperture tiering), koordinasi jaringan LCOGT, peran observatorium amatir terkalibrasi di SG1, hingga spektrograf stabil kelas dunia seperti HARPS, ESPRESSO, dan SPIRou (tess.mit.edu/followup/).</p>
   <h4>Definisi &amp; notasi</h4><p>SG1–SG5 (subgrup TFOP), aperture tiering (alokasi bukaan bertingkat), presisi fotometri mmag, dan presisi RV m/s.</p>
   <h4>Rumus &amp; prosedur</h4><p>Prosedur eskalasi sumber daya: jalankan pemeriksaan murah berbasis arsip (Gaia DR3, DSS) → teleskop 0,4–1 m (SG1) → spektrograf resolusi menengah 1,5–2 m (SG2) → kamera speckle 4–8 m (SG3) → spektrograf RV ultra-stabil 3,6–10 m (SG4).</p>
-  <h4>Contoh &amp; latihan</h4><p>Contoh: menggunakan langsung spektrograf ESPRESSO di VLT 8,2 m sebelum mengeliminasi biner gerhana latar belakang dengan teleskop 0,5 m dapat membuang puluhan jam waktu teleskop berharga. Latihan: rancang alokasi jam observasi bertingkat untuk 10 kandidat TOI baru.</p>
+  <h4>Contoh &amp; latihan</h4><p>Contoh: jika 10 kandidat TOI disaring lebih dulu memakai fotometri darat 0,5 m (misal 2 jam/kandidat = 20 jam kelas kecil) dan menyingkirkan 6 positif palsu, maka VLT 8,2 m hanya perlu mengamati 4 kandidat tersisa (menghemat 6 × 2 jam = 12 jam waktu teleskop 8 m; rasio luas pengumpul (8,2/0,5)² ≈ 269× lebih bernilai untuk karakterisasi target bersih). Latihan: rancang alokasi jam observasi bertingkat untuk 10 kandidat TOI baru.</p>
   <h4>Batas Cakupan</h4><p>Tidak membahas mekanisme pengajuan proposal alokasi waktu teleskop (TAC) spesifik masing-masing konsorsium.</p>
   <h4>Keterkaitan</h4><p>Sumber: Ricker et al. (2015, JATIS 1, 014003); Guerrero et al. (2021, ApJS 254, 39). Menjembatani struktur Bab 1 dengan pembahasan operasional SG1–SG5 di Bab 5–10 dan etika kredit pada Bab 17.</p>
   <h4>Kesalahan umum</h4><p>Menganggap teleskop kecil kelas <1 m tidak relevan dalam riset eksoplanet modern; faktanya verifikasi on-target SG1 sebagian besar diselesaikan teleskop kecil.</p>
@@ -199,7 +199,7 @@
   <h4>Poin bahasan</h4><p>SPOC berjalan pada kadens 2 menit dan subset FFI terpilih dengan warisan algoritma Kepler (Jenkins et al.), sementara QLP memproses seluruh FFI untuk bintang T_mag < 13,5 mag guna menjaring planet raksasa dan kandidat ekstra.</p>
   <h4>Definisi &amp; notasi</h4><p>SPOC (Science Processing Operations Center), QLP (Quick-Look Pipeline), BLS (Box-fitting Least Squares), TPS (Transiting Planet Search), dan MES (Multiple Event Statistic).</p>
   <h4>Rumus &amp; prosedur</h4><p>Prosedur perbandingan keluaran: periksa flag sumber katalog pada tabel TOI (SPOC vs QLP) → verifikasi jumlah sektor yang digabung → bandingkan ketidakpastian epok T_0 dan durasi transit.</p>
-  <h4>Contoh &amp; latihan</h4><p>Contoh: kandidat panas berperiode pendek di bintang F/G terang T_mag = 10,5 yang tidak masuk daftar CTL 2 menit tetap tertangkap oleh pencarian BLS pada kurva cahaya QLP. Latihan: susun kriteria kapan analis wajib memeriksa kedua laporan sekaligus.</p>
+  <h4>Contoh &amp; latihan</h4><p>Contoh: kandidat panas berperiode pendek di bintang F/G terang T_mag = 10,5 yang tidak masuk daftar CTL 2 menit tetap tertangkap oleh pencarian BLS pada kurva cahaya QLP; dengan durasi transit T_14 = 2,4 jam (144 menit), kadens 2 menit menghasilkan 72 titik data per transit sedangkan FFI 30 menit hanya menghasilkan 4,8 (~5) titik data sehingga bentuk ingress/egress jauh lebih halus pada kadens 2 menit. Latihan: susun kriteria kapan analis wajib memeriksa kedua laporan sekaligus.</p>
   <h4>Batas Cakupan</h4><p>Tidak menjelaskan kode sumber detrending PDC-SAP secara mendalam (materi Buku 15).</p>
   <h4>Keterkaitan</h4><p>Melengkapi pemahaman struktur katalog Bab 2 dan menjadi pintu masuk uji diagnostik Subbab 3B–3E.</p>
   <h4>Kesalahan umum</h4><p>Menilai kandidat yang tidak muncul di SPOC sebagai tidak nyata, padahal bintang tersebut mungkin belum masuk daftar target 2 menit.</p>
@@ -315,7 +315,7 @@
   <h4>Poin bahasan</h4><p>Bintik dingin berotasi (quasi-periodic modulation) pada kerdil M/K muda, pulsasi δ Scuti atau γ Doradus pada bintang A/F, serta kesalahan penapisan (over-fitting) detrending yang menciptakan penurunan palsu tepat di sisi kanan-kiri flare.</p>
   <h4>Definisi &amp; notasi</h4><p>P_rot (periode rotasi bintang), A_spot (amplitudo modulasi bintik), serta τ_flare (skala waktu peluruhan eksponensial flare).</p>
   <h4>Rumus &amp; prosedur</h4><p>Prosedur pembedaan: lakukan transformasi periode Lomb-Scargle pada kurva di luar transit → uji apakah sinyal transit tetap konsisten antar-sektor meski amplitudo bintik berubah → periksa simetri kenaikan-penurunan fluks.</p>
-  <h4>Contoh &amp; latihan</h4><p>Contoh: bintik bintang dingin berubah fase dan amplitudo dalam beberapa minggu (sehingga kedalaman tampak tidak stabil lintas sektor), berbeda dari transit planet yang mempertahankan kedalaman serta fase konstan selama bertahun-tahun. Latihan: sebutkan ciri kurva flare terbalik akibat detrending.</p>
+  <h4>Contoh &amp; latihan</h4><p>Contoh: bintik bintang dingin berubah fase dan amplitudo dalam beberapa minggu (misal variasi 0,8% dalam siklus rotasi 12 hari), berbeda dari transit planet berdurasi 3,0 jam yang mempertahankan kedalaman konstan (misal 1.200 ppm) serta fase stabil lintas tahun; sementara suar (flare) naik tajam dalam < 10 menit lalu meluruh eksponensial (τ ≈ 25–60 menit), berkebalikan dengan profil simetris transit. Latihan: sebutkan ciri kurva flare terbalik akibat detrending.</p>
   <h4>Batas Cakupan</h4><p>Tidak membahas fisika dinamo magnetik bintang secara mendalam (materi Astrofisika Bintang).</p>
   <h4>Keterkaitan</h4><p>Sumber: Giacalone et al. (2021, AJ 161, 24); VaTEST III (2024, PASA). Kritis dalam memvalidasi planet di sekitar bintang muda dan kerdil M aktif sebelum masuk analisis SG4 (Bab 9).</p>
   <h4>Kesalahan umum</h4><p>Menganggap variasi periodik beramplitudo kecil (<1 mmag) berprofil sinusoidal sebagai transit ganda planet ultra-pendek.</p>
@@ -347,7 +347,7 @@
   <h4>Poin bahasan</h4><p>Resolusi PSF darat berbatas seeing (~1″–3″) dibandingkan PSF TESS (~1′), kapasitas deteksi NEB hingga jarak 2,5′ dari bintang target, serta koordinasi jadwal pengamatan global LCOGT (tess.mit.edu/followup/).</p>
   <h4>Definisi &amp; notasi</h4><p>FWHM (Full Width at Half Maximum), seeing atmosfer dalam detik busur, R_aper (radius apertur fotometri TESS ~2–4 piksel), dan clearing radius (radius pembersihan NEB).</p>
   <h4>Rumus &amp; prosedur</h4><p>Hitung luas apertur TESS (π × (2,5 × 21″)²) dibanding luas elemen resolusi darat (π × 1,5²). Rasio ini menunjukkan berapa banyak sumber terpisah yang sebelumnya tercampur menjadi satu piksel TESS.</p>
-  <h4>Contoh &amp; latihan</h4><p>Contoh: satu piksel TESS (441 arcsec²) dapat menampung lebih dari 60 elemen PSF darat berdiameter seeing 2″, sehingga bintang pengganggu Δm = 5 mag langsung terukur terpisah. Latihan: hitung radius pembersihan untuk Δm = 6 mag dengan δ_obs = 800 ppm.</p>
+  <h4>Contoh &amp; latihan</h4><p>Contoh: satu piksel TESS (21″ × 21″ = 441 arcsec²) dapat menampung 441 / (π × 1,5²) ≈ 62,4 elemen resolusi PSF darat berdiameter seeing 3″ (radius 1,5″), sehingga bintang pengganggu Δm = 5 mag langsung terukur terpisah. Latihan: hitung radius pembersihan untuk Δm = 6 mag dengan δ_obs = 800 ppm.</p>
   <h4>Batas Cakupan</h4><p>Tidak membahas teknik pencitraan optik adaptif atau speckle (ranah SG3 Bab 7).</p>
   <h4>Keterkaitan</h4><p>Sumber: MIT TFOP Working Group (tess.mit.edu/followup/, 2026); Giacalone et al. (2025, TRICERATOPS+). Menindaklanjuti secara langsung hasil crowding Bab 2 dan daftar potensi NEB Bab 4B.</p>
   <h4>Kesalahan umum</h4><p>Mengabaikan bintang tetangga hingga radius 2,5′ dari target pada katalog Gaia saat melakukan fotometri terfokus hanya pada bintang pusat.</p>
@@ -389,7 +389,7 @@
   <h4>Poin bahasan</h4><p>Sifat akromatik transit planet (kecuali efek kecil limb darkening atau atmosfer ~10–100 ppm), kontras warna tajam pada gerhana dua bintang bersuhu berbeda, serta penerapan pada kerangka TRICERATOPS+ (2025).</p>
   <h4>Definisi &amp; notasi</h4><p>u_1, u_2 (koefisien limb darkening kuadratik bergantung pita filter), δ_g' versus δ_z', dan Δδ_chrom.</p>
   <h4>Rumus &amp; prosedur</h4><p>Prosedur uji: pasangkan model transit secara simultan pada kedua filter dengan parameter orbit terikat (P, T_0, a/R_*, b) tetapi biarkan rasio radius k_band bebas per filter → uji konsistensi k_g' ≈ k_z' dalam 2σ.</p>
-  <h4>Contoh &amp; latihan</h4><p>Contoh: pengamatan multiband pita J di Hale 200-inci Palomar bersama kurva LCOGT pada TOI-1346 dan TOI-6324 berhasil menurunkan FPP dan memvalidasi enam planet baru lewat TRICERATOPS+ (2025). Latihan: mengapa efek limb darkening lebih kuat di pita B dibanding z'?</p>
+  <h4>Contoh &amp; latihan</h4><p>Contoh: pengamatan multiband pita J di Hale 200-inci Palomar bersama kurva LCOGT pada TOI-1346 dan TOI-6324 berhasil menurunkan FPP dan memvalidasi enam planet baru lewat TRICERATOPS+ (Giacalone et al., 2025); sebagai ilustrasi uji kromatik, transit akromatik (planet nyata) memberi selisih kedalaman |δ_g' − δ_z'| ≈ 50 ppm (dalam batas galat), sedangkan biner gerhana latar biru dapat menghasilkan Δδ > 800 ppm antara pita g' dan z'. Latihan: mengapa efek limb darkening lebih kuat di pita B dibanding z'?</p>
   <h4>Batas Cakupan</h4><p>Tidak menguraikan teori struktur atmosfer bintang penghasil koefisien limb darkening.</p>
   <h4>Keterkaitan</h4><p>Menjadi masukan berharga untuk pemodelan Bayesian TRICERATOPS+ pada Bab 8.</p>
   <h4>Kesalahan umum</h4><p>Menafsirkan perbedaan kecil kedalaman transit lintas filter tanpa terlebih dulu memperbaiki perbedaan koefisien limb darkening antara bintang panas dan dingin.</p>
@@ -421,7 +421,7 @@
   <h4>Poin bahasan</h4><p>Peran spektrograf kelas 1,5–2 m seperti TRES, CHIRON, dan NRES; pencocokan pustaka spektral (Stellar Parameter Classification / SPC); serta perbedaan tegas antara bintang kerdil deret utama dan subraksasa/raksasa.</p>
   <h4>Definisi &amp; notasi</h4><p>T_eff (suhu efektif, K), log g (logaritma gravitasi permukaan cm/s²), [Fe/H] (metalisitas), dan R_* (radius bintang).</p>
   <h4>Rumus &amp; prosedur</h4><p>Periksa perambatan galat: karena R_p = k × R_*, galat fraksional σ_Rp / R_p = √((σ_k/k)² + (σ_R*/R_*)²). Pada sebagian besar survei, σ_R*/R_* menjadi batas bawah dominan.</p>
-  <h4>Contoh &amp; latihan</h4><p>Contoh: kesalahan klasifikasi log g dari 4,4 (deret utama) menjadi 3,6 (subraksasa) dapat menggandakan estimasi radius bintang sehingga mengubah 'super-Bumi' 1,8 R_⊕ menjadi 'sub-Saturnus' 3,6 R_⊕. Latihan: hitung σ_Rp jika k = 0,040 ± 0,001 dan R_* = 1,00 ± 0,05 R_⊙.</p>
+  <h4>Contoh &amp; latihan</h4><p>Contoh: kesalahan klasifikasi log g dari 4,4 (deret utama) menjadi 3,6 (subraksasa) dapat menggandakan estimasi radius bintang sehingga mengubah 'super-Bumi' 1,8 R_⊕ menjadi 'sub-Saturnus' 3,6 R_⊕; bahkan bila klasifikasi benar, dengan σ_k/k = 2% dan σ_R*/R* = 5%, perambatan galat memberi σ_Rp/Rp = √(0,02² + 0,05²) ≈ 5,39% (didominasi ketidakpastian radius bintang). Latihan: hitung σ_Rp jika k = 0,040 ± 0,001 dan R_* = 1,00 ± 0,05 R_⊙.</p>
   <h4>Batas Cakupan</h4><p>Tidak membahas teknik sintesis atmosfer LTE/NLTE untuk pemodelan garis spektral.</p>
   <h4>Keterkaitan</h4><p>Sumber: MIT TFOP Working Group (tess.mit.edu/followup/, 2026); Guerrero et al. (2021, ApJS 254, 39). Memberikan parameter input utama bagi pemodelan gabungan bintang-planet di Bab 11.</p>
   <h4>Kesalahan umum</h4><p>Mengandalkan suhu efektif dari katalog fotometri saja untuk bintang berkeredupan antar-bintang (reddening) tinggi tanpa verifikasi spektrum.</p>
@@ -449,7 +449,7 @@
   <h4>Poin bahasan</h4><p>Pelebaran Doppler rotasional, batas praktis v sin i untuk pengukuran RV sub-10 m/s (umumnya v sin i < 10–15 km/s), serta indeks emisi kromosfer log R'_HK dan garis Hα sebagai penanda bintang muda aktif.</p>
   <h4>Definisi &amp; notasi</h4><p>v sin i (kecepatan rotasi terproyeksi dalam km/s), σ_RV (presisi RV), log R'_HK (indeks aktivitas Ca II H&K), dan EW(Hα).</p>
   <h4>Rumus &amp; prosedur</h4><p>Hubungan aproksimasi degradasi presisi: σ_RV ∝ (v sin i)^(3/2) untuk pelebaran rotasional dominan. Evaluasi juga lebar garis FWHM sebelum memasukkan target ke antrean SG4.</p>
-  <h4>Contoh &amp; latihan</h4><p>Contoh: bintang tipe F panas dengan v sin i = 45 km/s memiliki garis spektral yang terlalu lebar sehingga presisi RV jatuh di atas 50–100 m/s — tidak realistis untuk mengukur massa super-Bumi (K ≈ 1–3 m/s). Latihan: jelaskan mengapa bintang aktif muda tetap kadang dipantau untuk planet baru terbentuk.</p>
+  <h4>Contoh &amp; latihan</h4><p>Contoh: bintang tipe F panas dengan v sin i = 45 km/s memiliki garis spektral terlalu lebar sehingga presisi RV jatuh di atas 50–100 m/s — tidak realistis untuk super-Bumi (K ≈ 1–3 m/s); menggunakan skala aproksimasi σ_RV ∝ (v sin i)^(3/2), kenaikan rotasi dari v sin i = 3 km/s ke 12 km/s memperburuk ketidakpastian RV sebesar 4^(3/2) = 8×. Latihan: jelaskan mengapa bintang aktif muda tetap kadang dipantau untuk planet baru terbentuk.</p>
   <h4>Batas Cakupan</h4><p>Tidak membahas efek Rossiter-McLaughlin secara mendalam (ranah karakterisasi obliquity).</p>
   <h4>Keterkaitan</h4><p>Sumber: MIT TFOP Working Group (tess.mit.edu/followup/, 2026); Guerrero et al. (2021, ApJS 254, 39). Menjadi saringan langsung kelayakan target sebelum diajukan ke tim SG4 di Bab 9.</p>
   <h4>Kesalahan umum</h4><p>Menjadwalkan puluhan eksposur RV presisi tinggi pada bintang aktif cepat berputar tanpa terlebih dahulu memeriksa spektrum SG2.</p>
@@ -522,8 +522,8 @@
   <h4>Tujuan</h4><p>Mampu menghitung faktor koreksi radius X_R untuk planet baik ketika mengorbit bintang primer maupun bintang sekunder terdeteksi.</p>
   <h4>Poin bahasan</h4><p>Persamaan dilusi untuk dua bintang tak teresolusi di TESS dengan rasio fluks F_2/F_1 = 10^(−0,4 Δm), perbedaan koreksi jika planet berada di bintang terang (primer) versus redup (sekunder), dan potensi pergeseran status ke planet raksasa.</p>
   <h4>Definisi &amp; notasi</h4><p>F_1 (fluks bintang primer), F_2 (fluks bintang pendamping), Δm_TESS (selisih magnitudo di pita TESS), dan X_R (faktor koreksi radius).</p>
-  <h4>Rumus &amp; prosedur</h4><p>Jika transit terjadi pada bintang primer (1): R_p,1 = R_p,obs × √(1 + F_2/F_1). Jika pada bintang sekunder (2): R_p,2 = R_p,obs × (R_*,2/R_*,1) × √(1 + F_1/F_2). Evaluasi kedua cabang sebelum membuang kandidat.</p>
-  <h4>Contoh &amp; latihan</h4><p>Contoh: bintang pendamping Δm = 0,5 mag (F_2/F_1 ≈ 0,63) memperbesar radius planet pada bintang primer sebesar √1,63 ≈ 1,28× (+28%). Bila transit ternyata berasal dari bintang sekunder yang setara ukuran, radius tetap membesar hingga ≈1,61×. Latihan: hitung koreksi jika Δm = 2,5 mag.</p>
+  <h4>Rumus &amp; prosedur</h4><p>Rujuk langsung persamaan faktor koreksi dilusi X_R yang telah diturunkan pada Bab 2C; pada cabang bintang sekunder (2), kalikan tambahan rasio radius bintang (R_*,2/R_*,1) dan evaluasi kedua cabang (primer vs sekunder) sebelum membuang kandidat.</p>
+  <h4>Contoh &amp; latihan</h4><p>Contoh: bintang pendamping Δm = 0,5 mag (F_2/F_1 ≈ 0,63) memperbesar radius planet pada bintang primer sebesar √1,63 ≈ 1,28× (+28%). Dengan asumsi khusus bintang sekunder berukuran setara (R_*,2 ≈ R_*,1), radius planet pada bintang sekunder membesar hingga √(1 + 1/0,63) ≈ 1,61×; pada bintang deret utama biasa (R_*,2/R_*,1 < 1), rasio radius tersebut sedikit menurunkan faktor pembesaran akhir. Latihan: hitung koreksi jika Δm = 2,5 mag.</p>
   <h4>Batas Cakupan</h4><p>Tidak membahas penentuan orbit visual jangka panjang bintang ganda.</p>
   <h4>Keterkaitan</h4><p>Sumber: Giacalone et al. (2021, AJ 161, 24); MIT TFOP Working Group (tess.mit.edu/followup/, 2026). Wajib diperiksa sebelum mempublikasikan parameter radius final di Bab 11 dan arsip Bab 16.</p>
   <h4>Kesalahan umum</h4><p>Langsung menyimpulkan semua target dengan bintang pendamping visual adalah positif palsu; nyatanya banyak planet nyata berada di sistem biner.</p>
@@ -537,7 +537,7 @@
   <h4>Poin bahasan</h4><p>Makna statistik RUWE ≈ 1,0 untuk bintang tunggal sehat, ambang peringatan RUWE > 1,4 bagi potensi biner astrometri/spektroskopi (Stassun & Torres, 2021), serta keterkaitan dengan prioritas pengamatan speckle SG3.</p>
   <h4>Definisi &amp; notasi</h4><p>RUWE (Renormalised Unit Weight Error), χ²_red terkalibrasi astrometri Gaia, dan astrometric wobble.</p>
   <h4>Rumus &amp; prosedur</h4><p>Prosedur saring cepat: tarik nilai RUWE dari Gaia DR3 → bila RUWE > 1,4, tandai target sebagai prioritas tinggi observasi SG3 dan periksa apakah terdapat deviasi RV atau dilusi warna fotometri.</p>
-  <h4>Contoh &amp; latihan</h4><p>Contoh: bintang kerdil G berjarak 50 pc dengan RUWE = 3,2 hampir pasti memiliki pendamping bintang tersembunyi pada pemisahan beberapa AU yang bisa memicu dilusi fluks signifikan meski tampak tunggal di DSS. Latihan: jelaskan mengapa bintang muda atau sangat terang dapat menghasilkan RUWE tinggi palsu.</p>
+  <h4>Contoh &amp; latihan</h4><p>Contoh: bintang kerdil G berjarak 50 pc dengan RUWE = 3,2 (> 1,4) mengindikasikan pendamping bintang tak teresolusi pada pemisahan s ≈ 0,1″ (setara ≈5 AU pada jarak 50 pc); jika pendamping tersebut memiliki Δm = 1,0 mag (F_2/F_1 ≈ 0,40), maka dilusi fluks akan memperbesar radius planet pada bintang primer sebesar √1,40 ≈ 1,18× (+18%). Latihan: jelaskan mengapa bintang muda atau sangat terang dapat menghasilkan RUWE tinggi palsu.</p>
   <h4>Batas Cakupan</h4><p>Tidak menguraikan solusi orbit astrometri non-single-star Gaia DR3 secara matematis.</p>
   <h4>Keterkaitan</h4><p>Memperkuat kombinasi seleksi target Bab 2 dan pengurangan ketidakpastian prior di Bab 8.</p>
   <h4>Kesalahan umum</h4><p>Mengabaikan peringatan RUWE tinggi hanya karena spektrum SG2 tunggal diambil pada satu malam.</p>
@@ -921,7 +921,7 @@
   <h4>Poin bahasan</h4><p>Ringkasan tiga pelajaran utama: (1) nilai strategis CVZ, (2) kewajiban verifikasi parameter bintang, dan (3) peran validasi statistik + inframerah. Catatan tentang tantangan TSM rendah TOI-700 d akibat jarak 31 pc dibandingkan TRAPPIST-1.</p>
   <h4>Definisi &amp; notasi</h4><p>Arsitektur sistem empat planet (b, c, e, d), HZ konservatif vs optimistik, dan tantangan SNR transmisi.</p>
   <h4>Rumus &amp; prosedur</h4><p>Prosedur evaluasi masa depan: bandingkan kecerlangan bintang TOI-700 (V=13,15 mag, M2.5V) dan skala tinggi atmosfer planet terestrialnya terhadap target ideal spektroskopi emisi/transmisi generasi mendatang.</p>
-  <h4>Contoh &amp; latihan</h4><p>Contoh: TOI-700 d menjadi target uji model fotokimia & biosignature (seperti studi simulasi 2025) meskipun pendeteksian langsung fitur atmosfernya di JWST memerlukan tumpukan puluhan transit. Latihan: bandingkan keunggulan TOI-700 d (bintang tenang) dengan TRAPPIST-1 e (lebih dekat dan lebih kecil bintangnya).</p>
+  <h4>Contoh &amp; latihan</h4><p>Contoh: TOI-700 d menjadi tolok ukur penting pemodelan iklim dan atmosfer planet zona layak huni (Gilbert et al., 2020, AJ 160, 116; Gilbert et al., 2023, ApJL 944, L35), meskipun pendeteksian langsung fitur atmosfernya di JWST memerlukan tumpukan puluhan transit. Latihan: bandingkan keunggulan TOI-700 d (bintang tenang) dengan TRAPPIST-1 e (lebih dekat dan lebih kecil bintangnya).</p>
   <h4>Batas Cakupan</h4><p>Tidak mengulas prediksi hasil observasi JWST tertutup yang belum dipublikasikan.</p>
   <h4>Keterkaitan</h4><p>Memberikan kontras langsung dengan studi kasus planet lebih masif dan bermassa terukur RV pada Bab 13 (TOI-1452 b).</p>
   <h4>Kesalahan umum</h4><p>Menyamaratakan bahwa setiap planet zona layak huni TESS mudah diamati atmosfernya oleh JWST dalam 1–2 transit saja.</p>
@@ -941,7 +941,7 @@
   <h4>Rumus &amp; prosedur</h4><p>Hitung efek koreksi kedalaman transit ketika kedua bintang sama terang (F_A ≈ F_B): δ_true = δ_obs × (1 + F_B/F_A) ≈ 2 × δ_obs → radius planet sejati menjadi √2 ≈ 1,41× lebih besar dari taksiran mentah tanpa koreksi!</p>
   <h4>Contoh &amp; latihan</h4><p>Contoh: tanpa memisahkan cahaya bintang pasangan, planet super-Bumi 1,67 R_⊕ akan salah dikira sebagai planet beradius 1,18 R_⊕ mirip Bumi — kesalahan besar yang mengubah seluruh interpretasi interiornya (Cadieux et al., 2022). Latihan: hitung koreksi radius jika F_B / F_A = 0,8.</p>
   <h4>Batas Cakupan</h4><p>Tidak membahas dinamika pembentukan planet di dalam sistem biner visual.</p>
-  <h4>Keterkaitan</h4><p>Memperlihatkan penerapan langsung koreksi dilusi Bab 2C dan SG1 Bab 5 pada data nyata.</p>
+  <h4>Keterkaitan</h4><p>Menerapkan langsung persamaan koreksi dilusi Bab 2C (tanpa penurunan ulang) dan fotometri terpisah SG1 Bab 5 pada data nyata TOI-1452.</p>
   <h4>Kesalahan umum</h4><p>Mengabaikan pasangan biner visual hanya karena kedua bintang tidak muncul terpisah pada gambar pratinjau TESS.</p>
   </details>
 
@@ -978,7 +978,7 @@
   <p><strong>Catatan:</strong> Menganalisis hasil akhir kampanye RV SPIRou serta bagaimana parameter massa dan radius diterjemahkan menjadi hipotesis dunia air.</p>
   <p><strong>Brief:</strong></p>
   <h4>Tujuan</h4><p>Mampu memverifikasi konsistensi massa M_p = 4,82 ± 1,30 M_⊕, radius R_p = 1,672 ± 0,071 R_⊕, dan suhu kesetimbangan T_eq ≈ 326 K terhadap diagram massa-radius.</p>
-  <h4>Poin bahasan</h4><p>Pengukuran kecepatan radial menggunakan pipa reduksi khusus dan model Gaussian Process untuk meredam jitter bintang; perbandingan densitas curah (~5,6 g/cm³) terhadap kurva Bumi murni dan model kaya air (Cadieux et al., 2022; studi interior 2025).</p>
+  <h4>Poin bahasan</h4><p>Pengukuran kecepatan radial menggunakan pipa reduksi khusus dan model Gaussian Process untuk meredam jitter bintang; perbandingan densitas curah (~5,6 g/cm³) terhadap kurva Bumi murni dan model kaya air (Cadieux et al., 2022, AJ 164, 96).</p>
   <h4>Definisi &amp; notasi</h4><p>M_p = 4,82 ± 1,30 M_⊕, R_p = 1,672 ± 0,071 R_⊕, T_eq ≈ 326 K (asumsi A_B ≈ 0,1–0,3), dan batas zona layak huni sedang.</p>
   <h4>Rumus &amp; prosedur</h4><p>Hitung rasio densitas terhadap Bumi: ρ_p/ρ_⊕ = 4,82 / (1,672)³ = 1,03 ± 0,31. Catat bahwa galat massa ≈27% (4,82 ± 1,30) mendominasi ketidakpastian komposisi dibandingkan galat radius ≈4,2%.</p>
   <h4>Contoh &amp; latihan</h4><p>Contoh: meskipun densitasnya tampak sangat mirip Bumi, inti besi-batuan berdiameter penuh untuk bintang M bermassa rendah (dengan rasio Fe/Si lebih kecil) memprediksi densitas lebih tinggi, sehingga TOI-1452 b memerlukan fraksi air substansial (≈5–30% H₂O tergantung komposisi inti). Latihan: hitung pengurangan galat densitas bila σ_M ditekan menjadi ±0,5 M_⊕.</p>
@@ -1205,7 +1205,7 @@
   <h4>Rumus &amp; prosedur</h4><p>Prosedur validasi silang: masukkan koordinat J2000 atau TIC ke SIMBAD → periksa proper motion (μ_α, μ_δ) untuk memastikan kecocokan bintang antar-epok 2MASS (2000) dan Gaia (2016) → cari makalah lama di ADS dengan bibcode.</p>
   <h4>Contoh &amp; latihan</h4><p>Contoh: bintang kerdil M dekat dengan gerak diri (proper motion) besar (>100 mas/tahun) dapat bergeser beberapa detik busur selama 20 tahun, sehingga cross-match koordinat polos tanpa koreksi epok dapat mengambil magnitudo bintang tetangga yang salah. Latihan: hitung total pergeseran posisi selama 25 tahun bagi bintang dengan μ = 400 mas/thn.</p>
   <h4>Batas Cakupan</h4><p>Tidak menguraikan bahasa kueri ADQL tingkat lanjut untuk Gaia Archive.</p>
-  <h4>Keterkaitan</h4><p>Mendukung akurasi parameter masukan pada Bab 2A dan penelusuran literatur Bab 17.</p>
+  <h4>Keterkaitan</h4><p>Sumber: Wenger et al. (2000, A&amp;AS 143, 9–22, DOI: 10.1051/aas:2000332) untuk SIMBAD; Ochsenbein et al. (2000, A&amp;AS 143, 23–32) untuk VizieR. Mendukung akurasi parameter masukan pada Bab 2A dan penelusuran literatur Bab 17.</p>
   <h4>Kesalahan umum</h4><p>Menyalin magnitudo dari survei lama tanpa mengoreksi proper motion bintang dekat yang bergerak cepat.</p>
   </details>
 
@@ -1325,7 +1325,7 @@
   <h4>Rumus &amp; prosedur</h4><p>Prosedur perbandingan arsitektur: petakan setiap misi ke sumbu (periode orbit, massa planet) → perhatikan bagaimana TESS (dekat/pendek), PLATO (sedang/HZ bintang G), dan Roman (dingin/jauh) saling menutup titik buta satu sama lain.</p>
   <h4>Contoh &amp; latihan</h4><p>Contoh: asteroseismologi presisi tinggi oleh PLATO dirancang untuk menekan ketidakpastian usia dan radius bintang induk jauh lebih rendah daripada isokron murni, langsung mengatasi kendala error floor Bab 11A. Latihan: misi mana yang paling ideal untuk mencari analog Neptunus di orbit 5 AU?</p>
   <h4>Batas Cakupan</h4><p>Tidak membahas rincian jadwal teknis peluncuran atau anggaran negara terbaru.</p>
-  <h4>Keterkaitan</h4><p>Sumber: NASA/JPL (September 2025, 6.000 confirmed exoplanets); Eisner et al. (2020, MNRAS 494, 750). Menghubungkan keterbatasan durasi sektor TESS (Bab 1B) dengan inovasi cakupan panjang misi masa depan.</p>
+  <h4>Keterkaitan</h4><p>Sumber: Rauer et al. (2025, Experimental Astronomy 59:26, DOI: 10.1007/s10686-025-09985-9) untuk misi ESA PLATO; NASA/JPL (September 2025, 6.000 confirmed exoplanets). Menghubungkan keterbatasan durasi sektor TESS (Bab 1B) dengan inovasi cakupan panjang misi masa depan.</p>
   <h4>Kesalahan umum</h4><p>Menganggap misi baru akan membuat data arsip TESS tidak lagi relevan; nyatanya baseline lintas-dekade TESS–PLATO akan mengunci ephemeris planet periode panjang.</p>
   </details>
 
@@ -1339,7 +1339,7 @@
   <h4>Rumus &amp; prosedur</h4><p>Prosedur evaluasi tantangan: hitung rasio kecerlangan antara Bumi dan Matahari di optik (~10⁻¹⁰ pada pemisahan sudut 0,1″ di jarak 10 pc) → bandingkan terhadap batas kontras pencitraan darat SG3 saat ini (~10⁻³–10⁻⁴).</p>
   <h4>Contoh &amp; latihan</h4><p>Contoh: kontras 10⁻¹⁰ setara memotret kunang-kunang yang terbang beberapa sentimeter di samping lampu sorot stadion dari jarak ratusan kilometer — membutuhkan stabilitas cermin ruang angkasa skala pikometer. Latihan: mengapa target HWO harus diidentifikasi dan dipetakan orbitnya lebih dulu melalui EPRV?</p>
   <h4>Batas Cakupan</h4><p>Tidak membahas detail politik pendanaan Decadal Survey Astro2020.</p>
-  <h4>Keterkaitan</h4><p>Sumber: NASA/JPL (September 2025, 6.000 confirmed exoplanets); Eisner et al. (2020, MNRAS 494, 750). Menutup busur evolusi presisi deteksi yang dimulai dari seleksi target TIC Bab 2.</p>
+  <h4>Keterkaitan</h4><p>Sumber: NASA/JPL (September 2025, 6.000 confirmed exoplanets); Rauer et al. (2025, Experimental Astronomy 59:26). Menutup busur evolusi presisi deteksi yang dimulai dari seleksi target TIC Bab 2 hingga misi pencitraan langsung masa depan.</p>
   <h4>Kesalahan umum</h4><p>Menyamakan karakterisasi atmosfer planet dingin dekat di sekitar bintang G menggunakan HWO dengan spektroskopi transmisi kerdil M di JWST.</p>
   </details>
 
@@ -1353,7 +1353,7 @@
   <h4>Rumus &amp; prosedur</h4><p>Prosedur pemetaan keahlian: ambil satu proyek penemuan (seperti TOI-1452 b) → petakan setiap tahap dari kurva cahaya hingga kesimpulan interior ke disiplin ilmu pendukung utamanya.</p>
   <h4>Contoh &amp; latihan</h4><p>Contoh: memisahkan sinyal RV 3,6 m/s pada TOI-1452 b menuntut keahlian optik instrumen inframerah sekaligus pemodelan statistik Gaussian Process tingkat lanjut — bukan hanya astronomi klasik. Latihan: bidang apa yang paling menjanjikan untuk kontribusi peneliti muda Indonesia dalam kolaborasi TFOP global?</p>
   <h4>Batas Cakupan</h4><p>Tidak membahas kurikulum program studi universitas secara administratif.</p>
-  <h4>Keterkaitan</h4><p>Sumber: NASA/JPL (September 2025, 6.000 confirmed exoplanets); Eisner et al. (2020, MNRAS 494, 750). Menghubungkan cabang Astrofisika dengan bidang lain di repository Stepping-Stone (Matematika, Fisika Statistik, Ilmu Komputer, Kimia).</p>
+  <h4>Keterkaitan</h4><p>Sumber: NASA HEASARC / TESS Science Support Center (heasarc.gsfc.nasa.gov/docs/tess/tfop.html); NASA/JPL (September 2025, 6.000 confirmed exoplanets). Menghubungkan cabang Astrofisika dengan bidang lain di repository Stepping-Stone (Matematika, Fisika Statistik, Ilmu Komputer, Kimia).</p>
   <h4>Kesalahan umum</h4><p>Menganggap penelitian eksoplanet hanya dapat dilakukan oleh pemilik teleskop raksasa; faktanya analisis arsip publik dan validasi statistik terbuka bagi seluruh dunia.</p>
   </details>
 
@@ -1367,7 +1367,7 @@
   <h4>Rumus &amp; prosedur</h4><p>Prosedur tinjauan akhir: buat daftar cek mandiri apakah pembaca mampu merancang alur pembuktian lengkap dari satu sinyal kurva cahaya baru di ExoFOP hingga draf makalah siap submit tanpa kehilangan satu pun gerbang kritis.</p>
   <h4>Contoh &amp; latihan</h4><p>Contoh: seorang peneliti yang menguasai alur Buku 24 tahu tepat kapan harus menggunakan rumus kedalaman Buku 18, kapan menghitung amplitudo K dari Buku 19, kapan meminta validasi TRICERATOPS, dan kapan menulis etika kredit TFOP yang benar. Latihan: pilih satu TOI aktif berstatus PC di ExoFOP-TESS dan rancang peta jalan verifikasinya hingga publikasi.</p>
   <h4>Batas Cakupan</h4><p>Tidak mengulang penjelasan teoretis mendetail dari masing-masing buku tetangga (17–23).</p>
-  <h4>Keterkaitan</h4><p>Sumber: NASA/JPL (September 2025, 6.000 confirmed exoplanets); Eisner et al. (2020, MNRAS 494, 750). Menjadi simpul penutup seluruh rumpun Eksoplanet dan Sistem Planet di Cabang 01 (Astrofisika, Kosmologi, dan Relativitas).</p>
+  <h4>Keterkaitan</h4><p>Sumber: Guerrero et al. (2021, ApJS 254, 39); NASA/JPL (September 2025, 6.000 confirmed exoplanets). Menjadi simpul penutup seluruh rumpun Eksoplanet dan Sistem Planet di Cabang 01 (Astrofisika, Kosmologi, dan Relativitas).</p>
   <h4>Kesalahan umum</h4><p>Berhenti membaca pada tahap penemuan sinyal tanpa memahami tanggung jawab penuh validasi, pengarsipan reproduksibel, dan etika komunikasi ilmiah.</p>
   </details>
 </details>
@@ -1378,15 +1378,18 @@
   <li>Ricker, G. R., et al. (2015). Transiting Exoplanet Survey Satellite. <em>Journal of Astronomical Telescopes, Instruments, and Systems</em>, 1(1), 014003. DOI: 10.1117/1.JATIS.1.1.014003.</li>
   <li>Guerrero, N. M., et al. (2021). The TESS Objects of Interest Catalog from the TESS Prime Mission. <em>The Astrophysical Journal Supplement Series</em>, 254, 39. arXiv:2103.12538.</li>
   <li>Giacalone, S., Dressing, C. D., Jensen, E. L. N., Collins, K. A., et al. (2021). Vetting of 384 TESS Objects of Interest with TRICERATOPS and Statistical Validation of 12 Planet Candidates. <em>The Astronomical Journal</em>, 161, 24. Kode: ascl:2002.004.</li>
-  <li>Giacalone, S., et al. (2025). Validation of TESS Planet Candidates with Multicolor Transit Photometry and TRICERATOPS+. <em>Publikasi Agustus 2025</em> (TRICERATOPS+ framework).</li>
+  <li>Giacalone, S., et al. (2025). Validation of TESS Planet Candidates with Multicolor Transit Photometry and TRICERATOPS+. <em>The Astronomical Journal</em>, 170(3), 148. DOI: 10.3847/1538-3881/ade68b.</li>
   <li>Morton, T. D. (2015). VESPA: False positive probabilities calculator. <em>Astrophysics Source Code Library</em>, ascl:1503.011.</li>
-  <li>VaTEST III Collaboration (2024). VaTEST III: Validation of eight potential super-Earths from TESS data. <em>Publications of the Astronomical Society of Australia</em>.</li>
+  <li>Mistry, P., Prasad, A., Maity, M., et al. (2024). VaTEST III: Validation of eight potential super-earths from TESS data. <em>Publications of the Astronomical Society of Australia</em>, 41, e030. DOI: 10.1017/pasa.2024.29.</li>
   <li>Gilbert, E. A., et al. (2020). The First Habitable-zone Earth-sized Planet from TESS. I. Validation of the TOI-700 System. <em>The Astronomical Journal</em>, 160, 116.</li>
   <li>Gilbert, E. A., et al. (2023). A Second Earth-Sized Planet in the Habitable Zone of the M Dwarf, TOI-700. <em>The Astrophysical Journal Letters</em>, 944, L35.</li>
   <li>Cadieux, C., et al. (2022). TOI-1452 b: SPIRou and TESS reveal a super-Earth in a temperate orbit transiting an M4 dwarf. <em>The Astronomical Journal</em>, 164, 96. DOI: 10.3847/1538-3881/ac7cea.</li>
   <li>Eisner, N. L., Barragán, O., Aigrain, S., et al. (2020). Planet Hunters TESS I: TOI 813, a subgiant hosting a transiting Saturn-sized planet on an 84-day orbit. <em>Monthly Notices of the Royal Astronomical Society</em>, 494(1), 750–763. DOI: 10.1093/mnras/staa138.</li>
   <li>Eisner, N. L., et al. (2021). Planet Hunters TESS II: findings from the first two years of TESS. <em>Monthly Notices of the Royal Astronomical Society</em>, 501(4), 4669–4690. DOI: 10.1093/mnras/staa3739.</li>
   <li>NASA HEASARC / TESS Science Support Center. TESS Follow-up Observing Program (TFOP). <a href="https://heasarc.gsfc.nasa.gov/docs/tess/tfop.html">https://heasarc.gsfc.nasa.gov/docs/tess/tfop.html</a>.</li>
-  <li>MIT TESS Follow-up Program &amp; Publication Policy (pembaruan TESS Mission Publication Policy Januari 2025; TFOP WG Charter &amp; Publication Policy Juli 2026). <a href="https://tess.mit.edu/followup/">https://tess.mit.edu/followup/</a>.</li>
+  <li>MIT TESS Follow-up Observing Program (TFOP) &amp; Publication Policy (dokumentasi hidup TFOP Working Group, diakses Desember 2026). <a href="https://tess.mit.edu/followup/">https://tess.mit.edu/followup/</a>.</li>
   <li>NASA / JPL (September 2025). NASA's Tally of Planets Outside Our Solar System Reaches 6,000. <a href="https://www.nasa.gov/universe/exoplanets/nasas-tally-of-planets-outside-our-solar-system-reaches-6000/">https://www.nasa.gov/universe/exoplanets/nasas-tally-of-planets-outside-our-solar-system-reaches-6000/</a>.</li>
+  <li>Rauer, H., Aerts, C., Cabrera, J., et al. (2025). The PLATO mission. <em>Experimental Astronomy</em>, 59(3), Article 26. DOI: 10.1007/s10686-025-09985-9.</li>
+  <li>Wenger, M., Ochsenbein, F., Egret, D., et al. (2000). The SIMBAD astronomical database. <em>Astronomy and Astrophysics Supplement Series</em>, 143(1), 9–22. DOI: 10.1051/aas:2000332.</li>
+  <li>Ochsenbein, F., Bauer, P., &amp; Marcout, J. (2000). The VizieR database of astronomical catalogues. <em>Astronomy and Astrophysics Supplement Series</em>, 143, 23–32.</li>
 </ol>
