@@ -133,7 +133,7 @@
 <p>Dalam contoh ini, DN100 adalah ukuran nominal, sedangkan luas pelepasan eksternal dihitung memakai OD = 114,3 mm. T<sub>i</sub> menandai suhu pipa yang digunakan pada perhitungan, T<sub>a</sub> suhu ambien, h<sub>c</sub> koefisien konveksi, dan ε emisivitas permukaan. Angka yang dilaporkan merupakan laju kalor per meter, bukan fluks.</p>
 
 <h4>Rumus &amp; prosedur</h4>
-<p>Untuk konveksi, kalikan h<sub>c</sub> dengan luas luar per meter dan beda suhu: 10 × π × 0,1143 × (180 − 30) = 538,63 W/m (basis koefisien permukaan gabungan disederhanakan h_o = 10 W/(m²·K); berbeda dari baseline radiasi terpisah 1.087,91 W/m pada Bab 1/D & 18/B). Untuk radiasi dengan ε = 0,80, hasil perhitungan adalah h<sub>rad</sub> = 10,20 W/(m²·K) dan q′<sub>rad</sub> = 549,28 W/m. Jumlah kedua kontribusi memberi q′<sub>total</sub> = 538,63 + 549,28 = 1.087,91 W/m. Contoh dasar ini mengikuti pendekatan kehilangan panas yang dipaparkan Incropera 8e [S4].</p>
+<p>Untuk konveksi, kalikan h<sub>c</sub> dengan luas luar per meter dan beda suhu: 10 × π × 0,1143 × (180 − 30) = 538,63 W/m. Untuk radiasi dengan ε = 0,80, hasil perhitungan adalah h<sub>rad</sub> = 10,20 W/(m²·K) dan q′<sub>rad</sub> = 549,28 W/m. Jumlah kedua kontribusi memberi q′<sub>total</sub> = 538,63 + 549,28 = 1.087,91 W/m. Contoh dasar ini mengikuti pendekatan kehilangan panas yang dipaparkan Incropera 8e [S4].</p>
 
 <h4>Contoh &amp; latihan</h4>
 <p>Untuk segmen sepanjang 12 m dengan kondisi seragam yang sama, estimasi langsung dari nilai per meter ialah 1.087,91 × 12 = 13.054,92 W. Latihan: hitung energi yang hilang selama satu jam dengan asumsi kondisi tetap, lalu tuliskan asumsi yang membuat perkalian waktu tersebut layak digunakan.</p>
@@ -587,7 +587,6 @@
 <h4>Kesalahan umum</h4>
 <p>Jangan menyamakan radius kritis dengan ketebalan insulasi. r<sub>crit</sub> adalah radius luar total; ketebalan yang bersesuaian ialah r<sub>crit</sub> − r<sub>1</sub> hanya jika r<sub>crit</sub> lebih besar daripada r<sub>1</sub>.</p>
 
-  <p><em>Verifikasi angka:</em> Untuk <em>k</em> = 0,035 W/(m·K) dan <em>h<sub>o</sub></em> = 3,0 W/(m²·K), diperoleh <em>r</em><sub>crit</sub> = 0,035 / 3,0 = 0,01167 m = <strong>11,67 mm</strong> [S4].</p>
 
 </details>
 
@@ -632,7 +631,7 @@
 <p><strong>Brief:</strong> Contoh tabung OD 15 mm memperlihatkan bahwa insulasi tertentu dapat menaikkan rugi kalor ketika radius awal berada di bawah radius kritis. Besaran perubahan yang diberikan menjadi pemeriksaan kuantitatif terhadap konsep, bukan aturan universal bagi setiap instalasi.</p>
 
 <h4>Tujuan</h4>
-<p>Berdasarkan Incropera 8e [S4], Menggunakan data tabung kecil untuk menghitung radius kritis dan membandingkan rugi kalor sebelum serta sesudah penambahan lapisan sampai radius kritis. Pembaca juga berlatih menyampaikan perubahan relatif secara tepat.</p>
+<p>Berdasarkan Incropera 8e [S4], subbab ini menggunakan data tabung kecil untuk menghitung radius kritis dan membandingkan rugi kalor sebelum serta sesudah penambahan lapisan sampai radius kritis. Pembaca juga berlatih menyampaikan perubahan relatif secara tepat.</p>
 
 <h4>Poin bahasan</h4>
 <ul>
@@ -2787,10 +2786,10 @@
 <p>Suhu radiometrik, <em>T_r</em>, ialah suhu permukaan yang diperkirakan dari radiasi terukur berdasarkan pengaturan kamera. Emisivitas, <em>ε</em>, menyatakan kemampuan permukaan memancarkan radiasi dibandingkan pemancar ideal; nilainya tidak boleh diasumsikan sama untuk semua jaket pipa.</p>
 
 <h4>Rumus &amp; prosedur</h4>
-<p>Hubungan dasar pemancaran ideal dinyatakan <em>E=σ T^4</em>, dengan <em>E</em> daya radiasi per satuan luas, <em>σ</em> konstanta Stefan–Boltzmann, dan <em>T</em> suhu mutlak. Untuk permukaan nyata, emisivitas dan radiasi pantulan turut memengaruhi sinyal. Atur parameter kamera, fokuskan pada area yang cukup besar, catat suhu pantulan yang relevan, lalu simpan termogram beserta kondisi inspeksi.</p>
+<p>Hubungan dasar pemancaran ideal dinyatakan <em>E = σT<sup>4</sup></em>, dengan <em>E</em> daya radiasi per satuan luas, <em>σ</em> konstanta Stefan–Boltzmann, dan <em>T</em> suhu mutlak. Untuk permukaan nyata, emisivitas dan radiasi pantulan turut memengaruhi sinyal. Atur parameter kamera, fokuskan pada area yang cukup besar, catat suhu pantulan yang relevan, lalu simpan termogram beserta kondisi inspeksi.</p>
 
 <h4>Contoh &amp; latihan</h4>
-<p>Pada satu titik jaket yang stabil, kamera menampilkan <em>T_r=62 ^°C</em> setelah emisivitas ditetapkan berdasarkan permukaan. Catat nilai itu sebagai hasil bersyarat, bukan suhu pasti; ulangi pengukuran dari sudut berbeda dan bandingkan konsistensinya.</p>
+<p>Pada satu titik jaket yang stabil, kamera menampilkan <em>T<sub>r</sub> = 62 °C</em> setelah emisivitas ditetapkan berdasarkan permukaan. Catat nilai itu sebagai hasil bersyarat, bukan suhu pasti; ulangi pengukuran dari sudut berbeda dan bandingkan konsistensinya.</p>
 
 <h4>Batas Cakupan</h4>
 <p>Kamera mengukur radiasi permukaan yang terlihat, bukan suhu inti pipa atau ketebalan insulasi secara langsung. Pemeriksaan visual dan data proses tetap diperlukan untuk menafsirkan temuan.</p>
@@ -2854,7 +2853,7 @@
 </ul>
 
 <h4>Definisi &amp; notasi</h4>
-<p>Anomali termal adalah perbedaan pola atau suhu permukaan terhadap area pembanding yang sejenis dalam kondisi serupa. <em>T_a</em> menyatakan suhu area anomali dan <em>T_b</em> suhu area pembanding; <em>Δ T=T_a-T_b</em> hanya bermakna jika parameter dan kondisi pengukuran sebanding.</p>
+<p>Anomali termal adalah perbedaan pola atau suhu permukaan terhadap area pembanding yang sejenis dalam kondisi serupa. <em>T_a</em> menyatakan suhu area anomali dan <em>T_b</em> suhu area pembanding; <em>ΔT = T<sub>a</sub> − T<sub>b</sub></em> hanya bermakna jika parameter dan kondisi pengukuran sebanding.</p>
 
 <h4>Rumus &amp; prosedur</h4>
 <p>Pindai jalur pipa secara berurutan, tandai posisi, ukuran, bentuk, dan orientasi anomali, lalu ambil citra tampak dan termal. Bandingkan dengan bagian pipa serupa yang kondisinya diketahui. Periksa sambungan dan penyangga secara visual dari jarak aman. Jangan menyimpulkan kebocoran uap hanya dari satu titik panas; gunakan pemeriksaan proses atau metode inspeksi lain yang sesuai.</p>
@@ -3177,7 +3176,7 @@
 <h4>Poin bahasan</h4>
 <ul>
 <li>Pisahkan kontribusi konveksi dari radiasi agar sumber kehilangan panas dapat ditinjau.</li>
-<li>Gunakan baseline telanjang konveksi 538,63 W/m (basis koefisien permukaan gabungan disederhanakan h_o = 10 W/(m²·K); berbeda dari baseline radiasi terpisah 1.087,91 W/m pada Bab 1/D & 18/B) + radiasi 549,28 W/m = 1.087,91 W/m [S4].</li>
+<li>Gunakan baseline telanjang konveksi 538,63 W/m + radiasi 549,28 W/m = 1.087,91 W/m [S4].</li>
 <li>Kalikan laju kehilangan dengan panjang pipa dan waktu operasi untuk memperoleh energi tahunan dalam kondisi asumsi tetap.</li>
 </ul>
 
@@ -3312,7 +3311,7 @@
 <p><strong>Brief:</strong> Studi kasus memberi kerangka kerja untuk keputusan insulasi, tetapi tetap memiliki batas model dan lingkup. Pembaca perlu membedakan contoh perhitungan dari rekayasa terperinci yang menuntut data serta perangkat analisis tambahan.</p>
 
 <h4>Tujuan</h4>
-<p>Menjelaskan batas keilmuan buku dan menunjukkan arah pendalaman bagi pembaca yang menangani sistem perpipaan lebih kompleks. Batas keilmuan buku [S1] dirujuk pada ASTM C680-23 [S1] sebagai konteks perhitungan termal.</p>
+<p>Menjelaskan batas keilmuan buku dan menunjukkan arah pendalaman bagi pembaca yang menangani sistem perpipaan lebih kompleks. Batas keilmuan buku dirujuk pada ASTM C680-23 [S1] sebagai konteks perhitungan termal.</p>
 
 <h4>Poin bahasan</h4>
 <ul>
