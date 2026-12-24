@@ -461,7 +461,7 @@
   <h4>Poin bahasan</h4><p>Antoine Chezy (1769) menyusun hubungan kecepatan seragam terhadap R_h dan S_0. (Chow, 1959)</p>
   <h4>Definisi &amp; notasi</h4><p>V = C · akar(R_h · S_0); dengan C koefisien Chezy (satuan m^(1/2)/s).</p>
   <h4>Rumus &amp; prosedur</h4><p>Gunakan kesetimbangan tau_0 = gamma·R_h·S_0 dan tau_0 = (f/8)·rho·V².</p>
-  <h4>Contoh &amp; latihan</h4><p>Membuktikan C = akar(8g / f) menjembatani langsung persamaan aliran pipa Darcy-Weisbach dengan saluran terbuka! Hitung C bila f=0,020.</p>
+  <h4>Contoh &amp; latihan</h4><p>Membuktikan C = akar(8g / f) menjembatani langsung persamaan aliran pipa Darcy-Weisbach dengan saluran terbuka! Contoh: untuk f=0,020 didapat C = akar(8·9,81/0,020) = 62,6 m^(1/2)/s. Latihan: hitung C bila f=0,015.</p>
   <h4>Batas Cakupan</h4><p>Koefisien C tidak murni tak berdimensi.</p>
   <h4>Keterkaitan</h4><p>Pengantar langsung menuju Manning Bab 8.</p>
   <h4>Kesalahan umum</h4><p>Menganggap koefisien C konstan sama di semua ukuran saluran.</p>
@@ -850,7 +850,7 @@
   <h4>Poin bahasan</h4><p>Pada aliran berubah lambat, garis energi tidak lagi sejajar dasar sehingga S_f ≠ S_0. (Chow, 1959)</p>
   <h4>Definisi &amp; notasi</h4><p>S_f = (n² · V²) / R_h^(4/3) = (n² · Q²) / (A² · R_h^(4/3)).</p>
   <h4>Rumus &amp; prosedur</h4><p>Masukkan A dan R_h aktual di stasiun x, bukan nilai kedalaman normalnya.</p>
-  <h4>Contoh &amp; latihan</h4><p>Saat air mendekati bendungan dan melambat menjadi setengah V_n, S_f turun menjadi sekitar seperempat S_0 sehingga garis energi mendatar. Hitung S_f bila n=0,013, V=1,0 m/s, R_h=0,8 m.</p>
+  <h4>Contoh &amp; latihan</h4><p>Saat air mendekati bendungan dan melambat menjadi setengah V_n, S_f turun menjadi sekitar seperempat S_0 sehingga garis energi mendatar. Contoh: untuk n=0,013, V=1,0 m/s, R_h=0,8 m didapat S_f = (0,013²·1,0²)/0,8^(4/3) ≈ 0,000227. Latihan: hitung S_f bila V=1,5 m/s.</p>
   <h4>Batas Cakupan</h4><p>Kurang akurat di zona separasi cepat.</p>
   <h4>Keterkaitan</h4><p>Masukan utama metode integrasi langkah Bab 14.</p>
   <h4>Kesalahan umum</h4><p>Memakai nilai S_0 sebagai pengganti S_f dalam perhitungan GVF.</p>
@@ -907,7 +907,7 @@
   <h4>Poin bahasan</h4><p>Perbandingan posisi relatif antara y_n dan y_c menentukan kelas kemiringan dasar. (Chow, 1959)</p>
   <h4>Definisi &amp; notasi</h4><p>M: S_0 kurang dari  S_c (y_n di atas y_c); S: S_0 lebih dari  S_c (y_n kurang dari  y_c); C: S_0 = S_c; H: S_0 = 0; A: S_0 kurang dari  0.</p>
   <h4>Rumus &amp; prosedur</h4><p>Hitung y_n dan y_c terlebih dahulu untuk menentukan apakah saluran masuk kelas M atau S.</p>
-  <h4>Contoh &amp; latihan</h4><p>Kanal beton b=3 m, Q=6 m³/s, n=0,013 memiliki y_c=0,74 m; jika S_0=0,0005 memberi y_n=1,28 m (di atas y_c), ia adalah saluran Mild (M). Tentukan kelas jika S_0=0,01.</p>
+  <h4>Contoh &amp; latihan</h4><p>Kanal beton b=3 m, Q=6 m³/s, n=0,013 memiliki y_c=0,74 m; jika S_0=0,0005 memberi y_n≈1,43 m (A=4,29 m², R_h=0,732 m, Q≈6,00 m³/s) (di atas y_c), ia adalah saluran Mild (M). Tentukan kelas jika S_0=0,01.</p>
   <h4>Batas Cakupan</h4><p>Kelas H dan A tidak memiliki kedalaman normal berhingga.</p>
   <h4>Keterkaitan</h4><p>Prasyarat Bab 13B dan 13C.</p>
   <h4>Kesalahan umum</h4><p>Mengklasifikasikan saluran sebagai Steep hanya dari sudut mata tanpa membandingkan S_0 terhadap S_c.</p>
@@ -1389,7 +1389,7 @@
   <p><strong>Catatan:</strong> Membahas Dimensi final, freeboard, dan catatan rilis desain.</p>
   <p><strong>Brief:</strong></p>
   <h4>Tujuan</h4><p>Merangkum ukuran konstruksi akhir saluran beserta margin keamanan banjir dan kekasaran kotor.</p>
-  <h4>Poin bahasan</h4><p>Uji sensitivitas bila beton berlumut (n=0,016) yang menaikkan y_n menjadi sekitar 1,30 m; tambah freeboard 0,40 m. (Chow, 1959)</p>
+  <h4>Poin bahasan</h4><p>Uji sensitivitas bila beton berlumut (n=0,016) yang menaikkan y_n menjadi sekitar 1,40 m (A=4,20 m², R_h=0,724 m, Q≈5,99 m³/s); tambah freeboard 0,40 m. (Chow, 1959)</p>
   <h4>Definisi &amp; notasi</h4><p>Rekomendasi final: lebar dasar b=3,0 m, tinggi dinding bersih H_wall = 2,20 m (aman di dekat bendung 1,80+0,40 m).</p>
   <h4>Rumus &amp; prosedur</h4><p>Susun ringkasan tabel akhir berisi seluruh nilai Q, y_n, y_c, V_n, Fr_n, n, S_0, dan catatan freeboard.</p>
   <h4>Contoh &amp; latihan</h4><p>Dengan dinding 2,20 m di zona pembendungan dan penyesuaian bertahap di hulu, saluran tahan terhadap luapan saat kondisi kotor sekalipun. Jelaskan satu rekomendasi perawatan tahunan.</p>
