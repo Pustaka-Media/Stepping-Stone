@@ -2,1321 +2,1941 @@
 
 <h2>Daftar Bab Buku 53</h2>
 
-<p><strong>Batas Cakupan:</strong> Buku ini membahas psikrometri terapan untuk tata udara: sifat udara lembap (rasio kelembapan, kelembapan relatif, tekanan uap parsial, titik embun, suhu bola basah, entalpi, dan volume spesifik), pembacaan diagram psikrometri ASHRAE, analisis proses HVAC (pemanasan/pendinginan sensibel, humidifikasi, dehumidifikasi, koil pendingin, pendinginan evaporatif, dan pencampuran adiabatik), garis kondisi ruang (RSHR/GSHR/ESHF), kenyamanan termal (ANSI/ASHRAE Standard 55-2023), pemulihan energi udara (ERV/HRV) dan DOAS, koreksi dataran tinggi, ruang khusus, komisioning lapangan, hingga komputasi psikrometri dengan Python. Komponen mekanis siklus refrigerasi (evaporator, kondensor, dan katup ekspansi) dibahas di Buku 52; perancangan sistem HVAC gedung (chiller, ducting, VAV, ventilasi ASHRAE 62.1, dan perhitungan beban pendinginan dinding/jendela) dibahas di Buku 54; sedangkan refrigerasi industri amonia (R-717), cold storage, dan blast freezing dibahas di Buku 55.</p>
-
-<p><strong>Sasaran Pembaca:</strong> Mahasiswa teknik mesin, praktisi rekayasa HVAC pemula hingga menengah, konsultan tata udara, dan teknisi komisioning gedung di iklim tropis maupun dataran tinggi.</p>
-
-<p><strong>Daftar Ringkas Bab:</strong></p>
-<ol>
-<li>Bab 1: Fondasi Udara Lembap dan Model Campuran Gas Ideal (5 subbab)</li>
-<li>Bab 2: Tekanan Jenuh, Titik Embun, dan Suhu Bola Basah (5 subbab)</li>
-<li>Bab 3: Entalpi dan Volume Spesifik Udara Lembap (5 subbab)</li>
-<li>Bab 4: Membaca dan Memetakan Diagram Psikrometri (6 subbab)</li>
-<li>Bab 5: Proses Pemanasan dan Pendinginan Sensibel (5 subbab)</li>
-<li>Bab 6: Proses Humidifikasi dan Dehumidifikasi (5 subbab)</li>
-<li>Bab 7: Pengukuran Psikrometri Lanjutan dan Kalibrasi Lapangan (5 subbab)</li>
-<li>Bab 8: Pendinginan dan Dehumidifikasi pada Koil (6 subbab)</li>
-<li>Bab 9: Pendinginan Evaporatif Langsung dan Tidak Langsung (5 subbab)</li>
-<li>Bab 10: Pencampuran Adiabatik Dua Aliran Udara (5 subbab)</li>
-<li>Bab 11: Garis Kondisi Ruang dan Penentuan Udara Suplai (5 subbab)</li>
-<li>Bab 12: Kenyamanan Termal dan Standar ANSI/ASHRAE 55-2023 (5 subbab)</li>
-<li>Bab 13: Pemulihan Energi Udara dan Sistem DOAS (5 subbab)</li>
-<li>Bab 14: Psikrometri pada Dataran Tinggi dan Variasi Tekanan (5 subbab)</li>
-<li>Bab 15: Psikrometri Terapan pada Ruang Khusus (5 subbab)</li>
-<li>Bab 16: Komisioning, Audit, dan Pemecahan Masalah Psikrometri (5 subbab)</li>
-<li>Bab 17: Komputasi Psikrometri dengan Python dan Spreadsheet (5 subbab)</li>
-<li>Bab 18: Sintesis Proyek Desain: Pengondisian Udara Gedung Tropis (5 subbab)</li>
-</ol>
+<p><strong>Batas Cakupan:</strong> Psikrometri: sifat udara lembap — kelembaban mutlak, kelembaban relatif, RH, titik embun, wet-bulb/dry-bulb, dew point; psychrometric chart dan membaca proses (heating, cooling, humidification, dehumidification, mixing); enthalpy udara lembap; beda suhu bola kering–bola basah dan zona kenyamanan (standar kenyamanan termal sekilas — ANSI/ASHRAE Standard 55-2023); contoh proses psikrometri (heating, cooling, mixing); perhitungan beban pendinginan dan distribusi udara ada di Buku 54 (Konversi Energi dan Termofluida). TIDAK membahas standar kenyamanan lengkap dan ergonomi (di luar cakupan seri ini), tidak membahas perpindahan massa detail (milik Buku 44 (Konversi Energi dan Termofluida)), dan tidak membahas perhitungan beban pendinginan dan distribusi udara (milik Buku 54 (Konversi Energi dan Termofluida)).</p>
 
 <details>
-<summary><h2>Bab 1: Fondasi Udara Lembap dan Model Campuran Gas Ideal</h2></summary>
-<p><strong>Catatan:</strong> Bab ini meletakkan definisi udara kering, uap air superpanas, dan hukum Dalton sebagai dasar seluruh perhitungan psikrometri pada buku ini.</p>
+<summary><h2>Bab 1: Peta Psikrometri dalam Tata Udara dan Batas Cakupan</h2></summary>
+<p><em>Konteks bab:</em> Bab ini memperkenalkan cara membaca keadaan udara lembap dan menempatkan psikrometri dalam pekerjaan tata udara. Pembahasan berfokus pada sifat udara, besaran yang diamati, serta perubahan keadaan udara di dalam mesin pengkondisi udara.</p>
   <details>
-  <summary><h3>A. Komposisi Udara Kering dan Tekanan Barometrik Standar</h3></summary>
-  <p><strong>Catatan:</strong> Fokus subbab 1A adalah penguasaan teknis tentang komposisi udara kering dan tekanan barometrik standar untuk analisis dan desain tata udara.</p>
+  <summary><h3>A. Pengertian psikrometri dan peran udara lembap dalam tata udara</h3></summary>
   <p><strong>Brief:</strong></p>
-  <h4>Tujuan</h4><p>Pembaca mampu menjelaskan dan menerapkan prinsip menguraikan massa molar efektif udara kering (28,966 g/mol), konstanta gas spesifik R_da, serta hubungan ketinggian terhadap tekanan atmosfer lokal P.</p>
-  <h4>Poin bahasan</h4><p>Pembahasan komposisi udara kering dan tekanan barometrik standar meliputi parameter utama, mekanisme fisik, penerapan operasional pada sistem tata udara, serta rujukan ke ASHRAE Handbook Fundamentals 2021 (SI) atau McQuiston dkk. (2005).</p>
-  <h4>Definisi &amp; notasi</h4><p>Udara kering (dry air) mengandung ~78,08% N2, 20,95% O2, 0,93% Ar, dan 0,04% CO2; P adalah tekanan barometrik total (kPa); P_0 = 101,325 kPa pada permukaan laut.</p>
-  <h4>Rumus &amp; prosedur</h4><p>1) Tentukan elevasi z (m) lokasi instalasi. 2) Hitung tekanan lokal P = 101,325*(1 - 2,25577e-5*z)^5,2559. 3) Tetapkan basis massa udara kering (kg_da) agar neraca tidak berubah saat uap air mengembun.</p>
-  <h4>Contoh &amp; latihan</h4><p>Di Jakarta (z = 0 m), P = 101,325 kPa. Di Bandung (z = 768 m), P ~ 92,4 kPa sehingga massa jenis udara turun ~8,8%. Latihan: hitung tekanan barometrik pada elevasi z = 1.500 m. (Kunci: 84,56 kPa.)</p>
-  <h4>Batas Cakupan</h4><p>Hanya mencakup campuran gas atmosfer kering hingga tekanan 150 kPa; reaksi kimia dan polutan gas berada di luar cakupan (lihat Buku 54 untuk kualitas udara/ventilasi).</p>
-  <h4>Keterkaitan</h4><p>Menjadi prasyarat untuk Subbab 1B (hukum Dalton) dan Bab 14 (psikrometri dataran tinggi).</p>
-  <h4>Kesalahan umum</h4><p>Menggunakan P = 101,325 kPa secara membabi buta untuk proyek HVAC dataran tinggi seperti Bandung atau Lembang.</p>
+  <h4>Tujuan</h4>
+  <p>[S1] Menjelaskan psikrometri sebagai kajian sifat termodinamika campuran udara kering dan uap air. Pembaca mengenali alasan kandungan uap air perlu diperhitungkan saat menilai dan merancang proses tata udara.</p>
+  <h4>Cakupan</h4>
+  <p>Udara lembap diperlakukan sebagai campuran udara kering dan uap air, dengan tekanan, suhu, serta komposisi yang menentukan keadaannya. Sifat yang dibahas mencakup suhu bola kering, kelembapan, rasio kelembapan, entalpi, dan volume spesifik.</p>
+  <h4>Kaitan</h4>
+  <p>Perubahan suhu dan kandungan uap air dapat berlangsung bersamaan ketika udara dipanaskan, didinginkan, dilembapkan, atau dikeringkan. Karena itu, psikrometri menyediakan kerangka untuk menghubungkan kondisi udara dengan proses yang terjadi di peralatan tata udara.</p>
+  <h4>Kedalaman</h4>
+  <p>Pengenalan ini menekankan makna besaran dan hubungan di antara besaran tersebut, bukan penurunan lengkap persamaan termodinamika. Sebagai contoh, rasio kelembapan W menyatakan massa uap air per massa udara kering, bukan persentase kelembapan relatif.</p>
+  <h4>Contoh</h4>
+  <p>Pada tekanan 101,325 kPa, udara 24 °C dengan kelembapan relatif 50% memiliki W = 0,00930 kg/kg dan entalpi h = 47,81 kJ/kg. Contoh ini menunjukkan bahwa suhu saja tidak menggambarkan seluruh keadaan udara.</p>
+  <h4>Visual</h4>
+  <p>Gunakan diagram psikrometrik dengan sumbu suhu bola kering dan kurva kelembapan relatif untuk memperlihatkan titik keadaan udara. Tandai pula garis rasio kelembapan dan entalpi agar pembaca melihat bahwa satu titik merangkum beberapa sifat yang saling terkait.</p>
+  <h4>Batas</h4>
+  <p>Bab ini memperkenalkan sifat udara lembap pada tekanan yang dinyatakan dan tidak membahas reaksi kimia atau komposisi gas jejak. Ketelitian perhitungan lanjutan bergantung pada asumsi serta kondisi tekanan yang digunakan.</p>
+  <h4>Keterkaitan</h4>
+  <p>Pemahaman tentang campuran udara dan uap air menjadi dasar untuk membaca besaran ruang pada Subbab C. Kerangka ini juga diperlukan sebelum menelusuri perubahan keadaan udara di mesin pada Subbab D.</p>
   </details>
   <details>
-  <summary><h3>B. Hukum Dalton dan Tekanan Parsial Uap Air</h3></summary>
-  <p><strong>Catatan:</strong> Fokus subbab 1B adalah penguasaan teknis tentang hukum dalton dan tekanan parsial uap air untuk analisis dan desain tata udara.</p>
+  <summary><h3>B. Perbedaan ruang lingkup: sifat udara lembap vs perpindahan massa detail (Buku 44) dan beban pendinginan (Buku 54)</h3></summary>
   <p><strong>Brief:</strong></p>
-  <h4>Tujuan</h4><p>Pembaca mampu menjelaskan dan menerapkan prinsip menghubungkan tekanan total udara lembap P dengan jumlah tekanan parsial udara kering p_da dan tekanan parsial uap air p_w.</p>
-  <h4>Poin bahasan</h4><p>Pembahasan hukum dalton dan tekanan parsial uap air meliputi parameter utama, mekanisme fisik, penerapan operasional pada sistem tata udara, serta rujukan ke ASHRAE Handbook Fundamentals 2021 (SI) atau McQuiston dkk. (2005).</p>
-  <h4>Definisi &amp; notasi</h4><p>P = p_da + p_w (kPa); p_w adalah tekanan parsial uap air yang ikut menentukan titik embun dan laju penguapan.</p>
-  <h4>Rumus &amp; prosedur</h4><p>1) Identifikasi suhu bola kering T dan kelembapan relatif RH. 2) Cari tekanan jenuh p_ws(T) pada tabel uap atau korelasi Tetens. 3) Hitung p_w = RH * p_ws dan p_da = P - p_w.</p>
-  <h4>Contoh &amp; latihan</h4><p>Pada T = 24,0 degC dan RH = 50% (P = 101,325 kPa), p_ws = 2,984 kPa sehingga p_w = 1,492 kPa dan p_da = 99,833 kPa. Latihan: hitung p_da bila p_w = 3,373 kPa pada P = 101,325 kPa. (Kunci: 97,952 kPa.)</p>
-  <h4>Batas Cakupan</h4><p>Asumsi gas ideal valid pada tekanan atmosfer rendah (RH <= 100%) sesuai ASHRAE Handbook Fundamentals 2021 Bab 1.</p>
-  <h4>Keterkaitan</h4><p>Prasyarat langsung bagi rasio kelembapan W (Subbab 1C) dan titik embun (Bab 2).</p>
-  <h4>Kesalahan umum</h4><p>Menjumlahkan persentase volumetrik dengan fraksi massa saat menghitung kontribusi uap air.</p>
+  <h4>Tujuan</h4>
+  <p>[S2] Membedakan kajian sifat keadaan udara lembap dari analisis rinci perpindahan massa dan penentuan beban pendinginan. Pembedaan ini membantu pembaca memilih tingkat analisis yang sesuai dengan pertanyaan desain.</p>
+  <h4>Cakupan</h4>
+  <p>Psikrometri pada bab ini menjelaskan hubungan keadaan udara dan perubahan prosesnya, sedangkan perpindahan massa rinci menelaah mekanisme pertukaran uap air pada antarmuka dan di dalam peralatan. Analisis beban pendinginan menentukan laju panas yang harus ditangani dengan mempertimbangkan ruang, penghuni, peralatan, cuaca, dan jadwal operasi.</p>
+  <h4>Kaitan</h4>
+  <p>Sifat psikrometrik dapat menjadi masukan untuk menghitung perubahan energi dan kelembapan pada aliran udara. Namun, nilai sifat udara itu sendiri tidak menetapkan luas permukaan alat, koefisien perpindahan, atau beban puncak suatu bangunan.</p>
+  <h4>Kedalaman</h4>
+  <p>Pembahasan dibatasi pada identifikasi keadaan udara serta interpretasi dasar proses, tanpa pemodelan laju perpindahan massa pada permukaan basah. Perhitungan beban pendinginan dan pemilihan kapasitas sistem juga berada di luar cakupan bab pengantar ini.</p>
+  <h4>Contoh</h4>
+  <p>Mengetahui bahwa udara masuk memiliki W = 0,02199 kg/kg dan entalpi 90,60 kJ/kg membantu menjelaskan kondisi aliran. Untuk menentukan kapasitas pendingin, teknisi masih memerlukan laju aliran massa udara dan data beban ruang yang relevan.</p>
+  <h4>Visual</h4>
+  <p>Ilustrasikan batas kajian dengan tiga kotak berurutan: sifat udara lembap, proses pada peralatan, dan beban sistem. Beri panah keluaran dari satu tahap ke tahap berikutnya untuk menunjukkan bahwa ketiganya berhubungan, tetapi menjawab pertanyaan berbeda.</p>
+  <h4>Batas</h4>
+  <p>Angka keadaan udara tidak boleh dianggap sebagai hasil lengkap analisis beban atau kinerja alat. Rincian perpindahan massa dan metode beban pendinginan perlu dipelajari dari pembahasan khusus yang sesuai.</p>
+  <h4>Keterkaitan</h4>
+  <p>Pembedaan ruang lingkup mencegah penerapan diagram psikrometrik sebagai pengganti seluruh proses desain. Setelah batas ini jelas, Subbab D menggunakan diagram untuk menelusuri proses udara tanpa mengklaim menghitung keseluruhan kapasitas sistem.</p>
   </details>
   <details>
-  <summary><h3>C. Rasio Kelembapan (Humidity Ratio) dan Fraksi Massa</h3></summary>
-  <p><strong>Catatan:</strong> Fokus subbab 1C adalah penguasaan teknis tentang rasio kelembapan (humidity ratio) dan fraksi massa untuk analisis dan desain tata udara.</p>
+  <summary><h3>C. Besaran utama yang dipantau pada udara ruangan dan konvensi satuan SI</h3></summary>
   <p><strong>Brief:</strong></p>
-  <h4>Tujuan</h4><p>Pembaca mampu menjelaskan dan menerapkan prinsip mendefinisikan rasio kelembapan W (kg_w/kg_da atau g_w/kg_da) sebagai ukuran absolut kandungan air yang kekal pada proses sensibel.</p>
-  <h4>Poin bahasan</h4><p>Pembahasan rasio kelembapan (humidity ratio) dan fraksi massa meliputi parameter utama, mekanisme fisik, penerapan operasional pada sistem tata udara, serta rujukan ke ASHRAE Handbook Fundamentals 2021 (SI) atau McQuiston dkk. (2005).</p>
-  <h4>Definisi &amp; notasi</h4><p>W = m_w / m_da = 0,621945 * p_w / (P - p_w); konstanta 0,621945 berasal dari perbandingan massa molar M_w/M_da = 18,015/28,966.</p>
-  <h4>Rumus &amp; prosedur</h4><p>1) Substitusi p_w (kPa) dan P (kPa) pada rumus W. 2) Konversi ke satuan praktis g/kg_da dengan mengalikan 1.000. 3) Bandingkan W sebelum dan sesudah proses untuk menilai ada tidaknya kondensasi.</p>
-  <h4>Contoh &amp; latihan</h4><p>Pada ruang kantor T = 24,0 degC, RH = 50% (p_w = 1,492 kPa, P = 101,325 kPa), diperoleh W = 9,29 g/kg_da. Udara luar 35,0 degC, RH = 60% memiliki W = 21,42 g/kg_da. Latihan: hitung W saat p_w = 1,348 kPa dan P = 101,325 kPa. (Kunci: 8,39 g/kg_da.)</p>
-  <h4>Batas Cakupan</h4><p>Tidak membahas higrometer atau sensor kapasitif (dibahas di Bab 15).</p>
-  <h4>Keterkaitan</h4><p>Menjadi dasar neraca massa air pada koil pendingin (Bab 8) dan pencampuran udara (Bab 10).</p>
-  <h4>Kesalahan umum</h4><p>Menganggap nilai RH tetap konstan saat udara dipanaskan padahal yang konstan adalah rasio kelembapan W.</p>
+  <h4>Tujuan</h4>
+  <p>[S1] Mengidentifikasi besaran utama yang digunakan untuk mencatat kondisi udara ruangan dan membaca satuannya secara konsisten. Pembaca dapat membedakan besaran yang menyatakan suhu, kandungan uap air, energi, dan volume.</p>
+  <h4>Cakupan</h4>
+  <p>Parameter pokok meliputi suhu bola kering dalam °C, kelembapan relatif dalam %, rasio kelembapan dalam kg/kg udara kering, dan tekanan uap dalam kPa. Entalpi dinyatakan dalam kJ/kg udara kering, sedangkan volume spesifik dinyatakan dalam m³/kg udara kering.</p>
+  <h4>Kaitan</h4>
+  <p>Kelembapan relatif membandingkan tekanan parsial uap air dengan tekanan jenuh pada suhu yang sama, sehingga nilainya bergantung pada suhu. Rasio kelembapan menunjukkan massa uap air secara langsung terhadap massa udara kering dan berguna untuk mengikuti proses tanpa penambahan atau pengurangan uap air.</p>
+  <h4>Kedalaman</h4>
+  <p>Gunakan satuan SI dan tuliskan basis massa udara kering ketika menyajikan W, h, atau v agar makna angka tidak ambigu. Suhu titik embun dapat melengkapi catatan kondisi karena menandai suhu ketika udara mencapai kejenuhan pada kandungan uap air tetap.</p>
+  <h4>Contoh</h4>
+  <p>Untuk kondisi 24 °C dan 50% RH pada 101,325 kPa, tekanan uapnya p<sub>w</sub> = 1,4926 kPa dan suhu titik embunnya T<sub>dp</sub> = 12,98 °C. W = 0,00930 kg/kg melengkapi catatan dengan menunjukkan kandungan uap air per massa udara kering.</p>
+  <h4>Visual</h4>
+  <p>Sajikan kartu pemantauan ruang yang mencantumkan suhu bola kering, RH, W, dan tekanan udara beserta satuannya. Tambahkan keterangan bahwa nilai h, v, dan T<sub>dp</sub> dapat digunakan untuk analisis atau verifikasi keadaan.</p>
+  <h4>Batas</h4>
+  <p>Nilai kelembapan relatif tanpa suhu dan tekanan tidak cukup untuk menetapkan seluruh keadaan udara. Ketelitian pembacaan juga dipengaruhi lokasi sensor, kalibrasi, dan kondisi aliran di sekitar titik ukur.</p>
+  <h4>Keterkaitan</h4>
+  <p>Konvensi satuan yang seragam membuat pembacaan titik kondisi dan perbandingan antarproses lebih andal. Besaran yang diperkenalkan di sini dipakai untuk mengikuti lintasan udara pada diagram di Subbab D.</p>
   </details>
   <details>
-  <summary><h3>D. Kelembapan Relatif dan Derajat Kejenuhan</h3></summary>
-  <p><strong>Catatan:</strong> Fokus subbab 1D adalah penguasaan teknis tentang kelembapan relatif dan derajat kejenuhan untuk analisis dan desain tata udara.</p>
+  <summary><h3>D. Alur pembacaan keadaan udara dari titik kondisi ke proses di mesin pengkondisi udara</h3></summary>
   <p><strong>Brief:</strong></p>
-  <h4>Tujuan</h4><p>Pembaca mampu menjelaskan dan menerapkan prinsip membedakan kelembapan relatif (RH atau phi) dari derajat kejenuhan (mu) serta menjelaskan batas penggunaannya pada rekayasa tata udara.</p>
-  <h4>Poin bahasan</h4><p>Pembahasan kelembapan relatif dan derajat kejenuhan meliputi parameter utama, mekanisme fisik, penerapan operasional pada sistem tata udara, serta rujukan ke ASHRAE Handbook Fundamentals 2021 (SI) atau McQuiston dkk. (2005).</p>
-  <h4>Definisi &amp; notasi</h4><p>RH = p_w / p_ws(T) * 100%; mu = W / W_s(T,P) * 100%, di mana W_s adalah rasio kelembapan jenuh pada suhu T yang sama.</p>
-  <h4>Rumus &amp; prosedur</h4><p>1) Tentukan p_ws pada suhu bola kering T. 2) Hitung RH = p_w/p_ws. 3) Untuk presisi tinggi pada suhu tinggi (>50 degC), hitung mu = RH * (1 - p_ws/P)/(1 - RH*p_ws/P).</p>
-  <h4>Contoh &amp; latihan</h4><p>Pada T = 35,0 degC dan RH = 60% (p_ws = 5,622 kPa, P = 101,325 kPa), diperoleh p_w = 3,373 kPa dan mu = 58,7%. Latihan: berapa RH udara dengan W = 9,29 g/kg_da jika dipanaskan hingga T = 40,0 degC (p_ws = 7,375 kPa, p_w = 1,492 kPa)? (Kunci: 20,2%.)</p>
-  <h4>Batas Cakupan</h4><p>Tidak mencakup kesetimbangan air dalam material higroskopis atau makanan (lihat Buku 55 untuk cold storage).</p>
-  <h4>Keterkaitan</h4><p>Berlanjut ke Bab 2 (titik embun) dan Bab 12 (batas kenyamanan RH ASHRAE 55).</p>
-  <h4>Kesalahan umum</h4><p>Menyamakan angka RH 60% pada 20 degC dengan RH 60% pada 35 degC dari sisi beban laten.</p>
+  <h4>Tujuan</h4>
+  <p>[S2] Menjelaskan urutan membaca keadaan awal, mengenali proses, lalu menafsirkan keadaan udara keluar dari mesin pengkondisi udara. Pembaca dapat menghubungkan lintasan pada diagram dengan perubahan suhu dan kandungan uap air.</p>
+  <h4>Cakupan</h4>
+  <p>Alur dimulai dengan menetapkan titik kondisi berdasarkan data ukur dan tekanan, kemudian mengidentifikasi proses seperti pemanasan, pendinginan, pencampuran, atau dehumidifikasi. Keadaan keluar ditafsirkan melalui perubahan besaran yang relevan, bukan hanya berdasarkan perubahan suhu.</p>
+  <h4>Kaitan</h4>
+  <p>Pemanasan sensibel menaikkan suhu tanpa mengubah W, sedangkan pendinginan yang melewati titik embun dapat menurunkan suhu sekaligus mengurangi kandungan uap air. Pencampuran dua aliran menghasilkan keadaan antara yang bergantung pada proporsi massa udara kering masing-masing aliran.</p>
+  <h4>Kedalaman</h4>
+  <p>Diagram psikrometrik digunakan untuk memahami arah dan sifat lintasan, sementara neraca massa dan energi diperlukan untuk menentukan hasil hitung proses secara tepat. Untuk pencampuran, basis massa udara kering harus disebutkan agar proporsi aliran dapat ditafsirkan benar.</p>
+  <h4>Contoh</h4>
+  <p>Pemanasan udara dari 10 °C dan 80% RH ke 22 °C pada W tetap mempertahankan W = 0,00609 kg/kg, sementara RH akhir menjadi 37,1%. Pada pencampuran 75% Titik 1 dan 25% Titik 2 berdasarkan massa udara kering, T<sub>mix</sub> = 26,50 °C dan W<sub>mix</sub> = 0,01247 kg/kg.</p>
+  <h4>Visual</h4>
+  <p>Tampilkan diagram dengan titik masuk dan keluar yang diberi label serta panah lintasan untuk setiap jenis proses. Gunakan garis pemanasan mendatar pada W tetap dan tandai bahwa lintasan pendinginan serta dehumidifikasi mengarah ke suhu dan W yang lebih rendah.</p>
+  <h4>Batas</h4>
+  <p>Lintasan skematis tidak menggambarkan seluruh detail konstruksi, kendali, atau kinerja mesin. Kondisi nyata dapat dipengaruhi kebocoran udara, distribusi aliran, dan pengaturan peralatan.</p>
+  <h4>Keterkaitan</h4>
+  <p>Urutan membaca dari titik kondisi menuju proses memberi cara praktis untuk menghubungkan data ruangan dengan operasi peralatan. Setelah memahami alurnya, pembaca perlu menghindari anggapan bahwa perubahan satu besaran saja sudah menjelaskan kenyamanan.</p>
   </details>
   <details>
-  <summary><h3>E. Basis Massa Udara Kering dalam Sistem Terbuka</h3></summary>
-  <p><strong>Catatan:</strong> Fokus subbab 1E adalah penguasaan teknis tentang basis massa udara kering dalam sistem terbuka untuk analisis dan desain tata udara.</p>
+  <summary><h3>E. Kesalahpahaman awal tentang suhu udara saja sebagai ukuran kenyamanan</h3></summary>
   <p><strong>Brief:</strong></p>
-  <h4>Tujuan</h4><p>Pembaca mampu menjelaskan dan menerapkan prinsip menjelaskan mengapa seluruh laju aliran massa HVAC dinyatakan per kilogram udara kering (kg_da/s) bukan per kilogram campuran lembap.</p>
-  <h4>Poin bahasan</h4><p>Pembahasan basis massa udara kering dalam sistem terbuka meliputi parameter utama, mekanisme fisik, penerapan operasional pada sistem tata udara, serta rujukan ke ASHRAE Handbook Fundamentals 2021 (SI) atau McQuiston dkk. (2005).</p>
-  <h4>Definisi &amp; notasi</h4><p>m_da = V_dot / v, di mana V_dot adalah laju aliran volumetrik (m3/s) dan v adalah volume spesifik udara lembap (m3/kg_da).</p>
-  <h4>Rumus &amp; prosedur</h4><p>1) Ukur atau tetapkan debit volumetrik V_dot (m3/s). 2) Baca volume spesifik v pada kondisi lokal. 3) Hitung m_da = V_dot / v dan gunakan m_da yang sama di hulu dan hilir koil.</p>
-  <h4>Contoh &amp; latihan</h4><p>Dengan V_dot = 2,136 m3/s pada v = 0,8544 m3/kg_da (24,0 degC, 50% RH), diperoleh m_da = 2,50 kg_da/s. Latihan: hitung m_da untuk V_dot = 1,806 m3/s pada udara luar 35,0 degC, 60% RH (v = 0,9030 m3/kg_da). (Kunci: 2,00 kg_da/s.)</p>
-  <h4>Batas Cakupan</h4><p>Tidak membahas kerugian tekan saluran udara atau pemilihan kipas (dibahas di Buku 54).</p>
-  <h4>Keterkaitan</h4><p>Mengikat seluruh perhitungan daya kalor Q = m_da * delta_h pada Bab 4 sampai Bab 11.</p>
-  <h4>Kesalahan umum</h4><p>Mengalikan debit udara m3/s dengan kerapatan udara standar 1,2 kg/m3 pada kondisi suhu rendah atau tinggi tanpa koreksi.</p>
+  <h4>Tujuan</h4>
+  <p>[S3] Menjelaskan mengapa suhu udara saja tidak cukup untuk menyimpulkan kenyamanan termal penghuni. Pembaca mengenali peran kelembapan dan memahami bahwa kenyamanan dipengaruhi lebih dari satu kondisi lingkungan.</p>
+  <h4>Cakupan</h4>
+  <p>Penilaian kenyamanan termal mempertimbangkan faktor lingkungan, termasuk suhu udara, kelembapan, kecepatan udara, dan suhu radiasi rata-rata, serta faktor personal seperti pakaian dan aktivitas. Psikrometri membantu menggambarkan sebagian kondisi udara, tetapi bukan satu-satunya dasar untuk memastikan kenyamanan setiap orang.</p>
+  <h4>Kaitan</h4>
+  <p>Dua ruang dengan suhu bola kering serupa dapat memiliki kandungan uap air dan kelembapan relatif yang berbeda. Perbedaan tersebut memengaruhi penguapan keringat dan dapat mengubah persepsi penghuni, meskipun suhu yang terbaca tampak sama.</p>
+  <h4>Kedalaman</h4>
+  <p>Bab ini memperkenalkan hubungan antara keadaan udara dan kenyamanan tanpa menggantikan evaluasi sesuai standar lingkungan termal. Interpretasi perlu mempertimbangkan kondisi ruang, aktivitas penghuni, pakaian, serta gerakan udara.</p>
+  <h4>Contoh</h4>
+  <p>Dua ruang yang masing-masing terbaca 24 °C tidak serta-merta memberikan pengalaman termal yang sama apabila kelembapan dan kecepatan udaranya berbeda. Catatan suhu perlu dilengkapi pengukuran kelembapan dan informasi kondisi lingkungan lain sebelum menarik kesimpulan.</p>
+  <h4>Visual</h4>
+  <p>Gunakan dua sketsa ruang dengan termometer yang menunjukkan suhu sama, tetapi tampilkan pembacaan kelembapan dan arah aliran udara yang berbeda. Tambahkan catatan bahwa ilustrasi tersebut menunjukkan perlunya pengukuran lebih luas, bukan prediksi pasti respons penghuni.</p>
+  <h4>Batas</h4>
+  <p>Nilai psikrometrik tidak secara mandiri menjamin kenyamanan seluruh penghuni atau menggantikan penilaian berdasarkan ANSI/ASHRAE Standard 55-2023. Kondisi setempat dan variasi respons individu tetap perlu diperhatikan.</p>
+  <h4>Keterkaitan</h4>
+  <p>Kesalahpahaman ini mengingatkan pembaca agar tidak menyederhanakan keadaan ruang menjadi satu angka suhu. Seluruh besaran yang diperkenalkan pada bab ini berfungsi membangun pemahaman kondisi udara yang lebih utuh dan terukur.</p>
   </details>
 </details>
 
 <details>
-<summary><h2>Bab 2: Tekanan Jenuh, Titik Embun, dan Suhu Bola Basah</h2></summary>
-<p><strong>Catatan:</strong> Bab ini membahas parameter kunci kondensasi dan pendinginan evaporatif: tekanan uap jenuh, dew-point temperature, dan wet-bulb temperature.</p>
+<summary><h2>Bab 2: Komposisi Udara Kering, Uap Air, dan Model Gas Ideal</h2></summary>
+<p><em>Konteks bab:</em> Perhitungan psikrometri memerlukan pemisahan yang jelas antara udara kering dan uap air, sebab masing-masing menyumbang tekanan parsial dalam campuran udara lembap. Bab ini membangun dasar tersebut dengan model gas ideal dan menunjukkan kapan tekanan serta ketinggian tempat perlu diperhitungkan.</p>
   <details>
-  <summary><h3>A. Korelasi Tekanan Uap Jenuh (Tetens dan Hyland–Wexler)</h3></summary>
-  <p><strong>Catatan:</strong> Fokus subbab 2A adalah penguasaan teknis tentang korelasi tekanan uap jenuh (tetens dan hyland–wexler) untuk analisis dan desain tata udara.</p>
+  <summary><h3>A. Komposisi udara kering standar dan massa molar efektifnya</h3></summary>
   <p><strong>Brief:</strong></p>
-  <h4>Tujuan</h4><p>Pembaca mampu menjelaskan dan menerapkan prinsip menyediakan persamaan analitik tekanan jenuh uap air di atas air cair (T >= 0 degC) dan es (T < 0 degC) yang kompatibel dengan lembar kerja rekayasa.</p>
-  <h4>Poin bahasan</h4><p>Pembahasan korelasi tekanan uap jenuh (tetens dan hyland–wexler) meliputi parameter utama, mekanisme fisik, penerapan operasional pada sistem tata udara, serta rujukan ke ASHRAE Handbook Fundamentals 2021 (SI) atau McQuiston dkk. (2005).</p>
-  <h4>Definisi &amp; notasi</h4><p>p_ws(T) = 0,61078 * exp(17,27*T / (T + 237,3)) kPa untuk 0 <= T <= 100 degC (Tetens); ASHRAE 2021 menggunakan Hyland–Wexler untuk presisi standar.</p>
-  <h4>Rumus &amp; prosedur</h4><p>1) Pastikan suhu dalam derajat Celsius. 2) Substitusi T ke korelasi Tetens untuk perhitungan lapangan cepat. 3) Bandingkan dengan tabel uap ASHRAE bila selisih >0,2% memengaruhi audit energi.</p>
-  <h4>Contoh &amp; latihan</h4><p>Pada T = 32,0 degC, Tetens memberi p_ws = 4,755 kPa; pada T = 13,0 degC memberi p_ws = 1,498 kPa. Latihan: hitung p_ws pada T = 25,0 degC dengan Tetens. (Kunci: 3,168 kPa.)</p>
-  <h4>Batas Cakupan</h4><p>Persamaan di atas tidak berlaku untuk permukaan es di bawah 0 degC tanpa koefisien sublimasi (21,875 dan 265,5).</p>
-  <h4>Keterkaitan</h4><p>Menjadi input bagi Subbab 2B (titik embun) dan pemodelan psikrometri di Python (Bab 18).</p>
-  <h4>Kesalahan umum</h4><p>Memasukkan suhu dalam Kelvin ke persamaan Tetens yang mensyaratkan derajat Celsius.</p>
+  <h4>Tujuan</h4>
+  <p>Uraikan komposisi udara kering standar dan jelaskan cara komposisi gas penyusunnya menghasilkan massa molar efektif yang digunakan dalam analisis psikrometri. Rujukan utama: [S1].</p>
+  <h4>Cakupan</h4>
+  <p>Bahas udara kering sebagai campuran gas yang terutama terdiri atas nitrogen dan oksigen, dengan argon, karbon dioksida, serta gas jejak dalam jumlah lebih kecil. Bedakan komposisi molar dari komposisi massa, dan jelaskan bahwa nilai efektif untuk udara kering standar bergantung pada komposisi acuan.</p>
+  <h4>Kaitan</h4>
+  <p>Massa molar efektif menghubungkan jumlah mol udara kering dengan massanya, sehingga mendasari penggunaan konstanta gas spesifik udara kering. Nilai ini diperlukan saat mengubah tekanan parsial udara kering menjadi kerapatan atau volume spesifik.</p>
+  <h4>Kedalaman</h4>
+  <p>Terangkan bahwa massa molar campuran diperoleh dari penjumlahan fraksi mol setiap komponen dikalikan massa molarnya. Sajikan nilai acuan udara kering sekitar 28,97 g/mol sebagai pendekatan, serta jelaskan bahwa variasi komposisi kecil tidak mengubah perhitungan tata udara biasa secara berarti.</p>
+  <h4>Contoh</h4>
+  <p>Gunakan udara kering standar untuk memperkirakan konstanta gas spesifik melalui pembagian konstanta gas universal dengan massa molar efektifnya. Hubungkan hasil pendekatan itu dengan persamaan gas ideal ketika volume spesifik udara kering dihitung pada tekanan dan suhu tertentu.</p>
+  <h4>Visual</h4>
+  <p>Usulkan diagram batang komposisi molar udara kering yang menonjolkan nitrogen dan oksigen, lalu memperbesar bagian gas minor agar tetap terbaca. Tambahkan alur ringkas dari fraksi mol menuju massa molar campuran dan konstanta gas spesifik.</p>
+  <h4>Batas</h4>
+  <p>Jelaskan bahwa angka komposisi udara kering standar merupakan nilai acuan, bukan jaminan komposisi atmosfer identik di setiap tempat dan waktu. Perubahan kadar karbon dioksida atau pencampuran dengan gas lain dapat mengubah massa molar efektif, meskipun umumnya kecil dalam perhitungan ruang tata udara.</p>
+  <h4>Keterkaitan</h4>
+  <p>Setelah massa molar efektif ditetapkan, pembahasan tekanan parsial dapat menjelaskan bagaimana udara kering dan uap air berbagi tekanan total. Dasar komposisi ini juga mendukung pemakaian konstanta gas yang sesuai untuk setiap komponen.</p>
   </details>
   <details>
-  <summary><h3>B. Titik Embun (Dew-Point Temperature) dan Risiko Kondensasi</h3></summary>
-  <p><strong>Catatan:</strong> Fokus subbab 2B adalah penguasaan teknis tentang titik embun (dew-point temperature) dan risiko kondensasi untuk analisis dan desain tata udara.</p>
+  <summary><h3>B. Hukum Dalton untuk tekanan parsial udara kering dan uap air</h3></summary>
   <p><strong>Brief:</strong></p>
-  <h4>Tujuan</h4><p>Pembaca mampu menjelaskan dan menerapkan prinsip mendefinisikan T_dp sebagai suhu saat udara lembap mulai mengembun jika didinginkan pada tekanan total dan W konstan.</p>
-  <h4>Poin bahasan</h4><p>Pembahasan titik embun (dew-point temperature) dan risiko kondensasi meliputi parameter utama, mekanisme fisik, penerapan operasional pada sistem tata udara, serta rujukan ke ASHRAE Handbook Fundamentals 2021 (SI) atau McQuiston dkk. (2005).</p>
-  <h4>Definisi &amp; notasi</h4><p>T_dp = 237,3 * ln(p_w / 0,61078) / (17,27 - ln(p_w / 0,61078)) dalam degC.</p>
-  <h4>Rumus &amp; prosedur</h4><p>1) Hitung p_w dari kondisi ruang atau udara luar. 2) Masukkan p_w ke invers Tetens. 3) Bandingkan suhu permukaan kaca/pipa T_surf dengan T_dp; jika T_surf < T_dp, kondensasi terjadi.</p>
-  <h4>Contoh &amp; latihan</h4><p>Udara ruang 24,0 degC, 50% RH (p_w = 1,492 kPa) memiliki T_dp = 12,9 degC. Udara luar 35,0 degC, 60% RH (p_w = 3,373 kPa) memiliki T_dp = 26,1 degC. Latihan: apakah pipa air dingin 14,0 degC akan berembun di udara luar 32,0 degC, 70% RH (T_dp = 25,8 degC)? (Kunci: ya, karena 14,0 < 25,8 degC.)</p>
-  <h4>Batas Cakupan</h4><p>Tidak membahas perhitungan ketebalan insulasi pipa anti-kondensasi secara rinci (lihat Buku 41/42 perpindahan kalor).</p>
-  <h4>Keterkaitan</h4><p>Digunakan langsung pada Bab 8 (coil surface temperature) dan Bab 16 (pencegahan jamur pada selubung gedung).</p>
-  <h4>Kesalahan umum</h4><p>Menyamakan suhu permukaan koil dengan titik embun udara keluar tanpa memperhitungkan bypass factor.</p>
+  <h4>Tujuan</h4>
+  <p>Jelaskan penerapan hukum Dalton pada campuran udara lembap untuk memisahkan tekanan total menjadi tekanan parsial udara kering dan uap air. Rujukan utama: [S1].</p>
+  <h4>Cakupan</h4>
+  <p>Terangkan bahwa, dalam pendekatan campuran gas ideal, tekanan total sama dengan jumlah tekanan parsial setiap komponen. Untuk udara lembap, nyatakan hubungan tersebut sebagai P = p<sub>a</sub> + p<sub>w</sub>, dengan p<sub>a</sub> tekanan parsial udara kering dan p<sub>w</sub> tekanan parsial uap air.</p>
+  <h4>Kaitan</h4>
+  <p>Tekanan parsial uap air menghubungkan keadaan udara dengan kelembapan relatif dan rasio kelembapan. Karena itu, pemisahan tekanan parsial menjadi langkah penting sebelum menghitung kandungan uap air atau sifat campuran.</p>
+  <h4>Kedalaman</h4>
+  <p>Uraikan bahwa tekanan parsial suatu komponen pada model ideal ditentukan oleh fraksi molnya dikalikan tekanan total. Bedakan p<sub>w</sub> dari tekanan jenuh p<sub>ws</sub>: tekanan jenuh bergantung pada suhu, sedangkan tekanan parsial aktual bergantung pada jumlah uap air yang ada.</p>
+  <h4>Contoh</h4>
+  <p>Pada udara 24 °C dan 50% RH di P = 101,325 kPa, p<sub>ws</sub> = 2,9851 kPa dan p<sub>w</sub> = 1,4926 kPa. Dengan hukum Dalton, tekanan parsial udara kering diperoleh sebagai selisih tekanan total dan tekanan parsial uap air, yaitu 99,8324 kPa.</p>
+  <h4>Visual</h4>
+  <p>Gambarkan satu kolom tekanan total yang dibagi menjadi segmen p<sub>a</sub> dan p<sub>w</sub>, dengan panjang keseluruhan mewakili P. Sertakan penanda suhu untuk menunjukkan bahwa p<sub>ws</sub> berubah terhadap suhu, bukan merupakan segmen tambahan pada jumlah tekanan.</p>
+  <h4>Batas</h4>
+  <p>Tekankan bahwa penjumlahan tekanan parsial merupakan model yang sangat berguna untuk campuran gas pada kondisi tata udara, tetapi mengandaikan perilaku mendekati ideal. Pada tekanan tinggi atau keadaan dekat kondensasi, interaksi molekul dapat membuat interpretasi tekanan efektif lebih rumit.</p>
+  <h4>Keterkaitan</h4>
+  <p>Hukum Dalton menyediakan tekanan parsial yang dibutuhkan dalam persamaan gas ideal untuk udara kering dan uap air secara terpisah. Persamaan tersebut menjadi dasar penghitungan rasio kelembapan serta sifat volumetrik udara lembap.</p>
   </details>
   <details>
-  <summary><h3>C. Suhu Bola Basah Termodinamik vs Psikrometer</h3></summary>
-  <p><strong>Catatan:</strong> Fokus subbab 2C adalah penguasaan teknis tentang suhu bola basah termodinamik vs psikrometer untuk analisis dan desain tata udara.</p>
+  <summary><h3>C. Perilaku uap air tekanan rendah sebagai gas ideal pada rentang tata udara</h3></summary>
   <p><strong>Brief:</strong></p>
-  <h4>Tujuan</h4><p>Pembaca mampu menjelaskan dan menerapkan prinsip membedakan adiabatic saturation temperature (T*) dari pembacaan wet-bulb temperature (T_wb) termometer bersumbu basah dengan ventilasi udara.</p>
-  <h4>Poin bahasan</h4><p>Pembahasan suhu bola basah termodinamik vs psikrometer meliputi parameter utama, mekanisme fisik, penerapan operasional pada sistem tata udara, serta rujukan ke ASHRAE Handbook Fundamentals 2021 (SI) atau McQuiston dkk. (2005).</p>
-  <h4>Definisi &amp; notasi</h4><p>T_wb (degC) diukur pada termometer berlapis kain basah berkecepatan aliran udara >= 3,5 m/s; untuk sistem udara–uap air pada tekanan atmosfer, T_wb ~ T* (Bilangan Lewis Le ~ 1).</p>
-  <h4>Rumus &amp; prosedur</h4><p>1) Pastikan aliran udara melalui sumbu basah cukup agar konveksi mendominasi radiasi. 2) Tunggu pembacaan stabil (30–60 s). 3) Gunakan pasangan (T_db, T_wb) untuk membaca kondisi udara pada grafik.</p>
-  <h4>Contoh &amp; latihan</h4><p>Pada udara luar tropis 35,0 degC dan T_dp = 26,1 degC (RH 60%), T_wb mendekati 28,2 degC. Pada ruang 24,0 degC, 50% RH, T_wb mendekati 17,1 degC. Latihan: kapan T_db = T_wb = T_dp? (Kunci: saat udara jenuh, RH = 100%.)</p>
-  <h4>Batas Cakupan</h4><p>Tidak mencakup desain menara pendingin (cooling tower) yang memanfaatkan T_wb sebagai batas dingin (lihat Buku 54).</p>
-  <h4>Keterkaitan</h4><p>Prasyarat untuk Bab 9 (pendinginan evaporatif) dan Bab 15 (pengukuran sling psychrometer).</p>
-  <h4>Kesalahan umum</h4><p>Membaca termometer bola basah di udara diam sehingga nilai T_wb terbaca terlalu tinggi akibat radiasi sekitar.</p>
+  <h4>Tujuan</h4>
+  <p>Jabarkan alasan uap air pada tekanan parsial rendah dalam kondisi tata udara umumnya dapat dimodelkan sebagai gas ideal. Hubungkan pendekatan itu dengan perhitungan sifat udara lembap dan rujuk [S1].</p>
+  <h4>Cakupan</h4>
+  <p>Bahas penggunaan hubungan gas ideal untuk uap air dengan tekanan parsialnya sendiri, bukan dengan tekanan total campuran. Jelaskan bahwa kisaran suhu dan tekanan parsial yang lazim di ruang berpengondisi udara biasanya cukup jauh dari kondisi kritis uap air untuk mendukung pendekatan tersebut.</p>
+  <h4>Kaitan</h4>
+  <p>Model gas ideal mengaitkan tekanan parsial, suhu absolut, dan volume uap air. Dalam psikrometri, hasilnya membantu menurunkan rasio kelembapan dan volume spesifik tanpa harus memodelkan interaksi antarmolekul secara terperinci.</p>
+  <h4>Kedalaman</h4>
+  <p>Terangkan bahwa hukum gas ideal menggunakan suhu dalam kelvin dan konstanta gas spesifik uap air ketika besaran dinyatakan per satuan massa. Untuk campuran udara lembap, perhitungan biasanya menggabungkan hubungan gas ideal tiap komponen dengan hukum Dalton.</p>
+  <h4>Contoh</h4>
+  <p>Pada 24 °C dan 50% RH, tekanan parsial uap air adalah 1,4926 kPa, jauh lebih rendah daripada tekanan total 101,325 kPa. Rasio kelembapan pada kondisi acuan tersebut adalah W = 0,00930 kg/kg udara kering, nilai yang dapat dipakai untuk analisis beban dan kondisi udara.</p>
+  <h4>Visual</h4>
+  <p>Usulkan diagram keadaan yang menempatkan rentang tekanan parsial uap air tata udara pada wilayah tekanan rendah. Tambahkan skema molekul sederhana yang membedakan uap air yang tersebar dalam campuran dari air cair yang mungkin terbentuk setelah udara didinginkan.</p>
+  <h4>Batas</h4>
+  <p>Nyatakan bahwa model gas ideal merupakan pendekatan, bukan hukum yang berlaku tepat pada semua tekanan dan suhu. Ketelitian sifat hasil hitung perlu ditinjau kembali bila tekanan parsial meningkat atau keadaan mendekati kejenuhan pada suhu tinggi.</p>
+  <h4>Keterkaitan</h4>
+  <p>Asumsi gas ideal mendukung penurunan hubungan praktis antara p<sub>w</sub> dan W, sedangkan hukum Dalton menentukan tekanan yang tersedia bagi setiap komponen. Keduanya digunakan bersama dalam perhitungan psikrometri yang lebih lengkap.</p>
   </details>
   <details>
-  <summary><h3>D. Depresi Bola Basah dan Potensi Pendinginan Evaporatif</h3></summary>
-  <p><strong>Catatan:</strong> Fokus subbab 2D adalah penguasaan teknis tentang depresi bola basah dan potensi pendinginan evaporatif untuk analisis dan desain tata udara.</p>
+  <summary><h3>D. Tekanan atmosfer standar dan koreksi dasar akibat ketinggian tempat</h3></summary>
   <p><strong>Brief:</strong></p>
-  <h4>Tujuan</h4><p>Pembaca mampu menjelaskan dan menerapkan prinsip mengukur jarak suhu (T_db - T_wb) untuk menilai seberapa efektif penguapan air menurunkan suhu bola kering udara di iklim kering vs tropis lembap.</p>
-  <h4>Poin bahasan</h4><p>Pembahasan depresi bola basah dan potensi pendinginan evaporatif meliputi parameter utama, mekanisme fisik, penerapan operasional pada sistem tata udara, serta rujukan ke ASHRAE Handbook Fundamentals 2021 (SI) atau McQuiston dkk. (2005).</p>
-  <h4>Definisi &amp; notasi</h4><p>Depresi bola basah D_wb = T_db - T_wb (K atau degC); semakin besar D_wb, semakin besar potensi penurunan suhu sensibel melalui humidifikasi adiabatik.</p>
-  <h4>Rumus &amp; prosedur</h4><p>1) Ambil pasangan (T_db, T_wb) lokasi pada jam puncak. 2) Hitung D_wb = T_db - T_wb. 3) Bandingkan kelayakan pendinginan evaporatif langsung (DEC) terhadap sistem kompresi uap.</p>
-  <h4>Contoh &amp; latihan</h4><p>Iklim kering 40,0 degC, 20% RH (W = 9,19 g/kg_da, T_dp = 12,8 degC) memiliki D_wb jauh lebih besar daripada Jakarta 35,0 degC, 60% RH (W = 21,42 g/kg_da). Latihan: hitung selisih suhu T_db - T_dp untuk udara 40,0 degC, 20% RH. (Kunci: 27,2 K.)</p>
-  <h4>Batas Cakupan</h4><p>Tidak mencakup perhitungan laju konsumsi air make-up evaporatif industri.</p>
-  <h4>Keterkaitan</h4><p>Langsung diterapkan pada Bab 9 (direct/indirect evaporative cooling).</p>
-  <h4>Kesalahan umum</h4><p>Merekomendasikan evaporative cooler ruangan terbuka di kota pesisir lembap dengan RH > 75%.</p>
+  <h4>Tujuan</h4>
+  <p>Jelaskan arti tekanan atmosfer standar dalam perhitungan psikrometri dan bagaimana tekanan setempat berubah akibat ketinggian. Rujukan utama untuk metode psikrometri: [S1].</p>
+  <h4>Cakupan</h4>
+  <p>Kenalkan 101,325 kPa sebagai tekanan atmosfer standar yang sering dipakai sebagai acuan, bukan nilai tetap untuk semua lokasi. Uraikan bahwa tekanan atmosfer umumnya menurun ketika ketinggian bertambah dan bahwa tekanan aktual dapat berbeda karena kondisi cuaca.</p>
+  <h4>Kaitan</h4>
+  <p>Tekanan total menentukan pembagian tekanan parsial udara kering dan uap air, sehingga memengaruhi nilai rasio kelembapan pada tekanan uap tertentu. Perhitungan volume spesifik dan kapasitas volumetrik peralatan juga perlu memakai tekanan setempat yang relevan.</p>
+  <h4>Kedalaman</h4>
+  <p>Terangkan koreksi dasar dengan mengganti tekanan standar dalam persamaan psikrometri dengan tekanan barometrik setempat. Untuk perkiraan awal, tekanan dapat diambil dari data elevasi atau tabel atmosfer standar, sedangkan desain dan pengujian sebaiknya menggunakan tekanan lokasi yang lebih akurat.</p>
+  <h4>Contoh</h4>
+  <p>Pada lokasi dataran rendah dengan tekanan mendekati 101,325 kPa, nilai acuan psikrometri dapat digunakan jika kondisi atmosfer sesuai. Di lokasi lebih tinggi, masukkan tekanan barometrik lokal sebelum menghitung W dari p<sub>w</sub>, karena tekanan total yang lebih rendah mengubah hubungan tersebut.</p>
+  <h4>Visual</h4>
+  <p>Sajikan grafik tekanan atmosfer terhadap ketinggian dengan kurva menurun dan penanda 101,325 kPa sebagai acuan. Sertakan catatan bahwa kurva atmosfer standar bersifat perkiraan dan tekanan cuaca harian dapat menggeser nilai di sekitar kurva.</p>
+  <h4>Batas</h4>
+  <p>Hindari menyamakan tekanan standar dengan tekanan aktual lokasi, terutama untuk fasilitas di dataran tinggi. Koreksi berdasarkan ketinggian saja tidak menggantikan pengukuran tekanan barometrik ketika ketelitian operasi atau evaluasi peralatan menuntut data lapangan.</p>
+  <h4>Keterkaitan</h4>
+  <p>Koreksi tekanan setempat melengkapi hukum Dalton dan persamaan gas ideal dengan kondisi batas atmosfer yang sesuai. Pembaca dapat menerapkan tekanan tersebut pada perhitungan kelembapan, volume spesifik, dan analisis sistem tata udara.</p>
   </details>
   <details>
-  <summary><h3>E. Tekanan Uap di Atas Es dan Aplikasi Suhu Rendah</h3></summary>
-  <p><strong>Catatan:</strong> Fokus subbab 2E adalah penguasaan teknis tentang tekanan uap di atas es dan aplikasi suhu rendah untuk analisis dan desain tata udara.</p>
+  <summary><h3>E. Batas keabsahan asumsi gas ideal dan faktor penyimpangan kecil pada tekanan jenuh tinggi</h3></summary>
   <p><strong>Brief:</strong></p>
-  <h4>Tujuan</h4><p>Pembaca mampu menjelaskan dan menerapkan prinsip menjelaskan perbedaan tekanan jenuh di atas air cair lewat dingin (supercooled water) versus es padat di bawah 0 degC serta implikasinya bagi frost coil.</p>
-  <h4>Poin bahasan</h4><p>Pembahasan tekanan uap di atas es dan aplikasi suhu rendah meliputi parameter utama, mekanisme fisik, penerapan operasional pada sistem tata udara, serta rujukan ke ASHRAE Handbook Fundamentals 2021 (SI) atau McQuiston dkk. (2005).</p>
-  <h4>Definisi &amp; notasi</h4><p>T_fp (frost point) adalah suhu saat uap air langsung mengembun menjadi es (deposisi) pada T < 0 degC.</p>
-  <h4>Rumus &amp; prosedur</h4><p>1) Cek apakah suhu koil atau permukaan berada di bawah 0 degC. 2) Gunakan persamaan tekanan jenuh di atas es. 3) Rencanakan siklus defrost jika W udara masuk melebihi W_s permukaan es.</p>
-  <h4>Contoh &amp; latihan</h4><p>Udara dingin 2,0 degC, 90% RH memiliki p_w = 0,635 kPa dan W = 3,92 g/kg_da dengan T_dp = 0,5 degC; bila masuk koil bersuhu -5 degC, uap segera membentuk bunga es. Latihan: berapa perbedaan W antara 24,0 degC/50% RH (9,29 g/kg_da) dan 2,0 degC/90% RH (3,92 g/kg_da)? (Kunci: 5,37 g/kg_da.)</p>
-  <h4>Batas Cakupan</h4><p>Perhitungan detail defrost amonia dan blast freezer dibahas di Buku 55.</p>
-  <h4>Keterkaitan</h4><p>Melengkapi Bab 2 sebelum masuk ke sifat entalpi dan volume spesifik (Bab 3).</p>
-  <h4>Kesalahan umum</h4><p>Menggunakan tabel air cair untuk menghitung kondensasi pada evaporator bersuhu -10 degC.</p>
-  </details>
-</details>
-
-<details>
-<summary><h2>Bab 3: Entalpi dan Volume Spesifik Udara Lembap</h2></summary>
-<p><strong>Catatan:</strong> Bab ini menurunkan rumus entalpi spesifik (kJ/kg_da) dan volume spesifik (m3/kg_da) yang dipakai untuk seluruh perhitungan beban daya kalor dan kapasitas kipas.</p>
-  <details>
-  <summary><h3>A. Komponen Entalpi Sensibel Udara Kering dan Uap Air</h3></summary>
-  <p><strong>Catatan:</strong> Fokus subbab 3A adalah penguasaan teknis tentang komponen entalpi sensibel udara kering dan uap air untuk analisis dan desain tata udara.</p>
-  <p><strong>Brief:</strong></p>
-  <h4>Tujuan</h4><p>Pembaca mampu menjelaskan dan menerapkan prinsip memisahkan kontribusi kalor sensibel udara kering c_p,da*T dari kalor laten penguapan h_fg,0*W dan kalor sensibel uap air c_p,w*T.</p>
-  <h4>Poin bahasan</h4><p>Pembahasan komponen entalpi sensibel udara kering dan uap air meliputi parameter utama, mekanisme fisik, penerapan operasional pada sistem tata udara, serta rujukan ke ASHRAE Handbook Fundamentals 2021 (SI) atau McQuiston dkk. (2005).</p>
-  <h4>Definisi &amp; notasi</h4><p>h = c_p,da*T + W*(h_fg,0 + c_p,w*T) = 1,006*T + W*(2501 + 1,86*T) dalam kJ/kg_da (basis 0 degC).</p>
-  <h4>Rumus &amp; prosedur</h4><p>1) Pastikan T dalam degC dan W dalam kg_w/kg_da (bukan g/kg_da). 2) Hitung suku udara kering 1,006*T. 3) Tambahkan suku uap air W*(2501 + 1,86*T).</p>
-  <h4>Contoh &amp; latihan</h4><p>Untuk udara ruang 24,0 degC, 50% RH (W = 0,00929 kg/kg_da), diperoleh h = 1,006*24 + 0,00929*(2501 + 1,86*24) = 47,80 kJ/kg_da. Latihan: hitung entalpi udara luar 35,0 degC, 60% RH (W = 0,02142 kg/kg_da). (Kunci: 90,18 kJ/kg_da.)</p>
-  <h4>Batas Cakupan</h4><p>Berlaku pada rentang HVAC umum -10 degC hingga 60 degC; untuk udara pembakaran suhu tinggi gunakan tabel gas ideal termodinamika.</p>
-  <h4>Keterkaitan</h4><p>Menjadi dasar persamaan Q_tot = m_da*(h_in - h_out) pada Bab 6–10.</p>
-  <h4>Kesalahan umum</h4><p>Memasukkan W dalam g/kg_da langsung ke rumus entalpi sehingga nilai h meleset 1.000 kali lipat.</p>
-  </details>
-  <details>
-  <summary><h3>B. Volume Spesifik dan Kerapatan Campuran Udara Lembap</h3></summary>
-  <p><strong>Catatan:</strong> Fokus subbab 3B adalah penguasaan teknis tentang volume spesifik dan kerapatan campuran udara lembap untuk analisis dan desain tata udara.</p>
-  <p><strong>Brief:</strong></p>
-  <h4>Tujuan</h4><p>Pembaca mampu menjelaskan dan menerapkan prinsip menjelaskan hubungan volume spesifik v (m3/kg_da) terhadap suhu, rasio kelembapan, dan tekanan barometrik lokal.</p>
-  <h4>Poin bahasan</h4><p>Pembahasan volume spesifik dan kerapatan campuran udara lembap meliputi parameter utama, mekanisme fisik, penerapan operasional pada sistem tata udara, serta rujukan ke ASHRAE Handbook Fundamentals 2021 (SI) atau McQuiston dkk. (2005).</p>
-  <h4>Definisi &amp; notasi</h4><p>v = R_da*(T + 273,15)*(1 + 1,607858*W) / P, dengan R_da = 0,287042 kJ/(kg.K); kerapatan udara lembap rho = (1 + W)/v.</p>
-  <h4>Rumus &amp; prosedur</h4><p>1) Konversi T ke Kelvin (T + 273,15). 2) Masukkan W (kg/kg_da) dan P (kPa). 3) Hitung v untuk mengonversi debit CFM atau m3/s menjadi massa udara kering kg_da/s.</p>
-  <h4>Contoh &amp; latihan</h4><p>Pada 24,0 degC, 50% RH (W = 0,00929, P = 101,325 kPa), v = 0,8544 m3/kg_da. Pada udara suplai 13,0 degC, 90% RH (W = 0,00839), v = 0,8216 m3/kg_da. Latihan: hitung v pada udara luar 32,0 degC, 70% RH (W = 0,02112, P = 101,325 kPa). (Kunci: 0,8938 m3/kg_da.)</p>
-  <h4>Batas Cakupan</h4><p>Koreksi ketinggian ekstrem dan aliran terkompresi kecepatan tinggi (>Ma 0,3) berada di luar cakupan.</p>
-  <h4>Keterkaitan</h4><p>Digunakan untuk mengonversi debit udara pada Bab 14 (dataran tinggi) dan Buku 54 (sizing ducting).</p>
-  <h4>Kesalahan umum</h4><p>Mengira udara lembap lebih berat daripada udara kering pada suhu dan tekanan yang sama (padahal massa molar uap air 18 < 29 g/mol).</p>
-  </details>
-  <details>
-  <summary><h3>C. Faktor Kalor Sensibel (SHR) dan Kemiringan Proses</h3></summary>
-  <p><strong>Catatan:</strong> Fokus subbab 3C adalah penguasaan teknis tentang faktor kalor sensibel (shr) dan kemiringan proses untuk analisis dan desain tata udara.</p>
-  <p><strong>Brief:</strong></p>
-  <h4>Tujuan</h4><p>Pembaca mampu menjelaskan dan menerapkan prinsip menurunkan definisi Sensible Heat Ratio (SHR) serta menghubungkannya dengan kemiringan garis proses di diagram psikrometri.</p>
-  <h4>Poin bahasan</h4><p>Pembahasan faktor kalor sensibel (shr) dan kemiringan proses meliputi parameter utama, mekanisme fisik, penerapan operasional pada sistem tata udara, serta rujukan ke ASHRAE Handbook Fundamentals 2021 (SI) atau McQuiston dkk. (2005).</p>
-  <h4>Definisi &amp; notasi</h4><p>SHR = Q_sen / Q_tot = Q_sen / (Q_sen + Q_lat) = (c_p,m * delta_T) / delta_h.</p>
-  <h4>Rumus &amp; prosedur</h4><p>1) Hitung beban sensibel Q_sen = m_da*1,006*delta_T. 2) Hitung beban total Q_tot = m_da*delta_h. 3) Bagi Q_sen/Q_tot untuk memperoleh SHR dan cek rentang tipikal gedung tropis (0,65–0,80).</p>
-  <h4>Contoh &amp; latihan</h4><p>Sebuah koil mendinginkan 2,5 kg_da/s dari kondisi campuran (27,35 degC, h = 60,52 kJ/kg_da) ke suplai (13,0 degC, h = 34,25 kJ/kg_da): Q_tot = 65,66 kW, Q_sen = 36,09 kW, Q_lat = 29,57 kW, SHR = 0,550. Latihan: bila Q_sen = 42 kW dan Q_lat = 18 kW, berapa SHR? (Kunci: 0,700.)</p>
-  <h4>Batas Cakupan</h4><p>Tidak membahas estimasi beban puncak dinding/kaca/penghuni (lihat Buku 54 untuk perhitungan cooling load).</p>
-  <h4>Keterkaitan</h4><p>Digunakan langsung pada Bab 8 (coil line) dan Bab 11 (penentuan titik suplai udara).</p>
-  <h4>Kesalahan umum</h4><p>Menghitung kapasitas AC hanya dari beban sensibel tanpa mempertimbangkan porsi laten besar pada iklim tropis lembap.</p>
-  </details>
-  <details>
-  <summary><h3>D. Kapasitas Kalor Udara Lembap (c_p,m) dan Pendekatan 1,21 kJ/(m3.K)</h3></summary>
-  <p><strong>Catatan:</strong> Fokus subbab 3D adalah penguasaan teknis tentang kapasitas kalor udara lembap (c_p,m) dan pendekatan 1,21 kj/(m3.k) untuk analisis dan desain tata udara.</p>
-  <p><strong>Brief:</strong></p>
-  <h4>Tujuan</h4><p>Pembaca mampu menjelaskan dan menerapkan prinsip menurunkan nilai c_p,m = 1,006 + 1,86*W dan menjelaskan asal rumus praktis Q_sen = 1,21 * V_dot * delta_T (kW dengan V_dot m3/s).</p>
-  <h4>Poin bahasan</h4><p>Pembahasan kapasitas kalor udara lembap (c_p,m) dan pendekatan 1,21 kj/(m3.k) meliputi parameter utama, mekanisme fisik, penerapan operasional pada sistem tata udara, serta rujukan ke ASHRAE Handbook Fundamentals 2021 (SI) atau McQuiston dkk. (2005).</p>
-  <h4>Definisi &amp; notasi</h4><p>c_p,m ~ 1,02 kJ/(kg_da.K) untuk udara ruang tipikal; pada kondisi standar (v ~ 0,84 m3/kg_da), rho*c_p ~ 1,21 kJ/(m3.K).</p>
-  <h4>Rumus &amp; prosedur</h4><p>1) Hitung c_p,m aktual dari W. 2) Untuk estimasi cepat di permukaan laut, gunakan Q_sen = 1,21 * V_dot * delta_T (kW). 3) Koreksi faktor 1,21 dengan perbandingan P/101,325 di dataran tinggi.</p>
-  <h4>Contoh &amp; latihan</h4><p>Untuk V_dot = 2,0 m3/s dan delta_T = 10 K di Jakarta, Q_sen = 1,21 * 2,0 * 10 = 24,2 kW. Latihan: hitung Q_sen untuk 3,0 m3/s dengan delta_T = 8 K menggunakan faktor standar 1,21. (Kunci: 29,04 kW.)</p>
-  <h4>Batas Cakupan</h4><p>Faktor 1,21 hanya berlaku untuk suhu sekitar 20–25 degC dan P = 101,325 kPa.</p>
-  <h4>Keterkaitan</h4><p>Menghubungkan teori psikrometri Buku 53 dengan perhitungan debit udara ruangan di Buku 54.</p>
-  <h4>Kesalahan umum</h4><p>Tetap memakai konstanta 1,21 pada ruang dingin -20 degC (di mana kerapatan jauh lebih tinggi) atau di ketinggian 1.500 m.</p>
-  </details>
-  <details>
-  <summary><h3>E. Entalpi Air Cair dan Kondensat dalam Neraca Energi</h3></summary>
-  <p><strong>Catatan:</strong> Fokus subbab 3E adalah penguasaan teknis tentang entalpi air cair dan kondensat dalam neraca energi untuk analisis dan desain tata udara.</p>
-  <p><strong>Brief:</strong></p>
-  <h4>Tujuan</h4><p>Pembaca mampu menjelaskan dan menerapkan prinsip memasukkan suku energi kecil h_w = c_p,liq * T_cond yang dibawa keluar oleh aliran air kondensat dari koil pendingin.</p>
-  <h4>Poin bahasan</h4><p>Pembahasan entalpi air cair dan kondensat dalam neraca energi meliputi parameter utama, mekanisme fisik, penerapan operasional pada sistem tata udara, serta rujukan ke ASHRAE Handbook Fundamentals 2021 (SI) atau McQuiston dkk. (2005).</p>
-  <h4>Definisi &amp; notasi</h4><p>Q_coil = m_da*(h_1 - h_2) - m_cond*h_f(T_cond), di mana m_cond = m_da*(W_1 - W_2) dan h_f ~ 4,186*T_cond kJ/kg.</p>
-  <h4>Rumus &amp; prosedur</h4><p>1) Hitung laju kondensat m_cond (kg/s). 2) Tentukan entalpi air cair h_f pada suhu keluar koil. 3) Evaluasi apakah suku m_cond*h_f signifikan (<1% pada HVAC biasa).</p>
-  <h4>Contoh &amp; latihan</h4><p>Pada koil m_da = 2,5 kg_da/s dengan m_cond = 40,92 kg/h (0,01137 kg/s) dan T_cond = 13 degC (h_f = 54,4 kJ/kg), energi terbawa kondensat hanya 0,62 kW (~0,94% dari Q_tot 65,66 kW). Latihan: hitung energi kondensat jika m_cond = 0,02 kg/s pada T_cond = 10 degC (h_f = 41,9 kJ/kg). (Kunci: 0,84 kW.)</p>
-  <h4>Batas Cakupan</h4><p>Hanya untuk aliran air cair jenuh; energi pompa kondensat dibahas di desain instalasi plumbing/HVAC.</p>
-  <h4>Keterkaitan</h4><p>Melengkapi neraca massa–energi penuh pada Bab 8.</p>
-  <h4>Kesalahan umum</h4><p>Mengabaikan drainase kondensat fisik meskipun suku energinya kecil; air 40,9 L/jam tetap butuh pipa drain yang memadai.</p>
+  <h4>Tujuan</h4>
+  <p>Identifikasi batas praktis pendekatan gas ideal untuk udara lembap dan jelaskan mengapa penyimpangan dapat lebih berarti pada tekanan uap jenuh tinggi. Rujukan utama: [S1].</p>
+  <h4>Cakupan</h4>
+  <p>Bahas penggunaan gas ideal pada kondisi tata udara umum serta perbedaannya dari perilaku fluida nyata. Soroti bahwa tekanan jenuh meningkat tajam dengan suhu, sehingga faktor nonideal dapat lebih relevan ketika tekanan uap mendekati nilai jenuh yang tinggi.</p>
+  <h4>Kaitan</h4>
+  <p>Pendekatan ideal menyederhanakan hubungan tekanan, suhu, dan volume, tetapi tekanan jenuh tinggi dapat memengaruhi ketelitian sifat uap air. Pembedaan ini membantu menentukan kapan hasil perhitungan psikrometri praktis memadai dan kapan koreksi sifat nyata perlu dipertimbangkan.</p>
+  <h4>Kedalaman</h4>
+  <p>Jelaskan secara kualitatif bahwa interaksi molekul dan perilaku campuran nyata menimbulkan penyimpangan dari hukum gas ideal, tanpa menyiratkan bahwa penyimpangan selalu besar. Tekankan bahwa pentingnya koreksi bergantung pada suhu, tekanan, dan tingkat ketelitian yang dibutuhkan.</p>
+  <h4>Contoh</h4>
+  <p>Pada kondisi ruang yang memiliki tekanan uap air rendah, model ideal lazim memadai untuk memperkirakan rasio kelembapan dan volume spesifik. Pada suhu lebih tinggi, p<sub>ws</sub> menjadi lebih besar; karena itu, perhitungan yang menuntut ketelitian tinggi perlu memeriksa metode sifat uap air yang digunakan.</p>
+  <h4>Visual</h4>
+  <p>Usulkan grafik tekanan jenuh terhadap suhu dengan kurva yang meningkat tajam, lalu tandai rentang suhu ruang dan rentang suhu lebih tinggi. Tambahkan panel kecil yang membandingkan garis model ideal dengan kurva perilaku nyata secara kualitatif, tanpa menyiratkan skala koreksi universal.</p>
+  <h4>Batas</h4>
+  <p>Jangan menetapkan satu ambang suhu atau tekanan sebagai batas mutlak keabsahan gas ideal untuk semua perhitungan. Kebutuhan koreksi bergantung pada kondisi dan ketidakpastian yang dapat diterima, sehingga data sifat yang diakui harus dirujuk untuk kasus khusus.</p>
+  <h4>Keterkaitan</h4>
+  <p>Pengetahuan tentang penyimpangan kecil melengkapi pembahasan model ideal tanpa mengurangi kegunaannya pada kondisi tata udara lazim. Landasan komposisi, tekanan parsial, dan tekanan setempat dari subbab sebelumnya membantu pembaca menilai apakah asumsi tersebut sesuai.</p>
   </details>
 </details>
 
 <details>
-<summary><h2>Bab 4: Membaca dan Memetakan Diagram Psikrometri</h2></summary>
-<p><strong>Catatan:</strong> Bab ini melatih navigasi cepat dan akurat pada psychrometric chart standar ASHRAE (101,325 kPa) melalui tujuh garis properti utamanya.</p>
+<summary><h2>Bab 3: Tekanan Uap Jenuh dan Persamaan Kejenuhan Hyland-Wexler</h2></summary>
+<p><em>Konteks bab:</em> Bab ini menjelaskan hubungan suhu dengan tekanan uap jenuh sebagai dasar untuk membaca keadaan udara lembap dan memperkirakan kapan kondensasi dapat terjadi. Persamaan Hyland-Wexler menjadi landasan penghitungan tekanan jenuh di atas air cair maupun es, sedangkan contoh numerik menunjukkan besarnya perubahan pada rentang suhu tata udara.</p>
   <details>
-  <summary><h3>A. Geometri Dasar Diagram Mollier vs ASHRAE</h3></summary>
-  <p><strong>Catatan:</strong> Fokus subbab 4A adalah penguasaan teknis tentang geometri dasar diagram mollier vs ashrae untuk analisis dan desain tata udara.</p>
+  <summary><h3>A. Makna fisik penguapan, kondensasi, dan kesetimbangan cair–uap</h3></summary>
   <p><strong>Brief:</strong></p>
-  <h4>Tujuan</h4><p>Pembaca mampu menjelaskan dan menerapkan prinsip membandingkan orientasi sumbu diagram ASHRAE (T_db horizontal, W vertikal) terhadap diagram Mollier h–x Eropa.</p>
-  <h4>Poin bahasan</h4><p>Pembahasan geometri dasar diagram mollier vs ashrae meliputi parameter utama, mekanisme fisik, penerapan operasional pada sistem tata udara, serta rujukan ke ASHRAE Handbook Fundamentals 2021 (SI) atau McQuiston dkk. (2005).</p>
-  <h4>Definisi &amp; notasi</h4><p>Diagram ASHRAE menggunakan sumbu absis T_db (degC) dan ordinat W (g/kg_da), dibatasi kurva kejenuhan RH = 100% di sisi kiri atas.</p>
-  <h4>Rumus &amp; prosedur</h4><p>1) Pastikan tekanan referensi diagram tercetak (umumnya 101,325 kPa). 2) Identifikasi rentang suhu (normal: 0–50 degC). 3) Tandai batas atas W (umumnya 30 g/kg_da).</p>
-  <h4>Contoh &amp; latihan</h4><p>Titik ruang 24,0 degC, 50% RH terletak di tengah diagram pada koordinat (24,0 degC; 9,29 g/kg_da). Latihan: sebutkan dua properti independen minimum selain P untuk mengunci satu titik pada diagram. (Kunci: pasangan seperti T_db–RH, T_db–T_wb, T_db–T_dp, atau T_db–W.)</p>
-  <h4>Batas Cakupan</h4><p>Diagram suhu rendah (<0 degC) dan suhu tinggi (>50 degC) hanya dirujuk sekilas.</p>
-  <h4>Keterkaitan</h4><p>Menjadi landasan visual seluruh proses Bab 5 hingga Bab 11.</p>
-  <h4>Kesalahan umum</h4><p>Membaca diagram ASHRAE permukaan laut untuk analisis ruang di ketinggian 1.000 m tanpa koreksi.</p>
+  <h4>Tujuan</h4>
+  <p>Jelaskan penguapan, kondensasi, dan kesetimbangan dinamis cair–uap untuk membangun pemahaman tentang tekanan uap jenuh dalam psikrometri. Uraian mengacu pada dasar psikrometri ASHRAE [S1].</p>
+  <h4>Cakupan</h4>
+  <p>Penguapan terjadi ketika molekul air meninggalkan permukaan cair dan masuk ke fase uap, sementara kondensasi merupakan perpindahan molekul uap kembali menjadi cairan. Pada kesetimbangan dinamis, kedua proses berlangsung dengan laju yang sama sehingga jumlah uap di ruang tertutup tidak berubah secara netto.</p>
+  <h4>Kaitan</h4>
+  <p>Tekanan parsial uap air menggambarkan kontribusi uap air terhadap tekanan campuran gas. Ketika uap berada dalam kesetimbangan dengan permukaan air pada suhu tertentu, tekanannya mencapai nilai jenuh yang menjadi acuan bagi kelembapan relatif.</p>
+  <h4>Kedalaman</h4>
+  <p>Penjelasan menekankan bahwa kesetimbangan dinamis tidak berarti molekul berhenti bergerak, melainkan laju perpindahan antarfase saling mengimbangi. Kondisi setimbang juga bergantung pada suhu dan pada ketersediaan permukaan cair atau es tempat pertukaran molekul berlangsung.</p>
+  <h4>Contoh</h4>
+  <p>Air di dalam wadah tertutup dapat menguap pada awalnya, lalu sebagian uap mengembun kembali ketika jumlah molekul di fase uap meningkat. Setelah kesetimbangan tercapai pada suhu tetap, tekanan uap tidak terus bertambah meskipun penguapan dan kondensasi tetap terjadi.</p>
+  <h4>Visual</h4>
+  <p>Gunakan diagram dua fase yang menampilkan permukaan air, panah molekul menuju fase uap, dan panah balik menuju cairan. Tebalkan kedua panah dengan ukuran sebanding pada keadaan setimbang dan beri label tekanan uap jenuh pada fase gas.</p>
+  <h4>Batas</h4>
+  <p>Bagian ini membahas kesetimbangan pada permukaan fase secara konseptual, bukan kinetika molekuler terperinci atau laju penguapan pada aliran udara nyata. Pengaruh ukuran tetesan, zat terlarut, dan perpindahan massa dibatasi agar fokus tetap pada psikrometri udara lembap.</p>
+  <h4>Keterkaitan</h4>
+  <p>Pemahaman kesetimbangan menjelaskan mengapa tekanan uap jenuh dapat ditetapkan untuk suhu tertentu. Bagian berikutnya membedakan nilai jenuh di atas air cair dan es, dua acuan yang penting saat menilai udara pada suhu rendah.</p>
   </details>
   <details>
-  <summary><h3>B. Garis Suhu Bola Kering, Bola Basah, dan Titik Embun</h3></summary>
-  <p><strong>Catatan:</strong> Fokus subbab 4B adalah penguasaan teknis tentang garis suhu bola kering, bola basah, dan titik embun untuk analisis dan desain tata udara.</p>
+  <summary><h3>B. Tekanan uap jenuh air di atas permukaan cair dan es</h3></summary>
   <p><strong>Brief:</strong></p>
-  <h4>Tujuan</h4><p>Pembaca mampu menjelaskan dan menerapkan prinsip melatih pembacaan tiga garis suhu utama yang saling berpotongan di sepanjang kurva kejenuhan RH = 100%.</p>
-  <h4>Poin bahasan</h4><p>Pembahasan garis suhu bola kering, bola basah, dan titik embun meliputi parameter utama, mekanisme fisik, penerapan operasional pada sistem tata udara, serta rujukan ke ASHRAE Handbook Fundamentals 2021 (SI) atau McQuiston dkk. (2005).</p>
-  <h4>Definisi &amp; notasi</h4><p>Garis T_db hampir vertikal; garis T_dp horizontal (sejajar W konstan); garis T_wb miring turun dari kiri atas ke kanan bawah.</p>
-  <h4>Rumus &amp; prosedur</h4><p>1) Plot titik dari dua variabel yang diketahui. 2) Tarik garis lurus ke bawah untuk T_db, ke kiri untuk T_dp/W, dan sepanjang garis miring ke kurva jenuh untuk T_wb.</p>
-  <h4>Contoh &amp; latihan</h4><p>Dari titik (24,0 degC; 50% RH), tarik horizontal ke kiri memotong kurva jenuh tepat di T_dp = 12,9 degC, dan tarik miring mengikuti garis T_wb ke 17,1 degC. Latihan: ke arah mana garis T_dp harus ditarik pada diagram ASHRAE? (Kunci: horizontal ke kiri menuju kurva jenuh.)</p>
-  <h4>Batas Cakupan</h4><p>Fokus pada grafik tekanan atmosfer standar ASHRAE 2021.</p>
-  <h4>Keterkaitan</h4><p>Menguatkan pemahaman praktis dari definisi analitik Bab 2.</p>
-  <h4>Kesalahan umum</h4><p>Tertukar antara garis entalpi konstan dan garis suhu bola basah konstan saat membaca pada daerah RH rendah.</p>
+  <h4>Tujuan</h4>
+  <p>Bedakan tekanan uap jenuh di atas air cair dari tekanan uap jenuh di atas es dan jelaskan kapan masing-masing acuan digunakan. Dasar pembahasan mengikuti data dan konvensi psikrometri ASHRAE [S1].</p>
+  <h4>Cakupan</h4>
+  <p>Tekanan jenuh di atas air cair, p<sub>ws</sub>, merujuk pada kesetimbangan uap dengan permukaan cair, sedangkan tekanan jenuh di atas es merujuk pada kesetimbangan uap dengan permukaan padat. Di bawah titik beku, nilai di atas es umumnya lebih rendah daripada nilai di atas air cair pada suhu yang sama.</p>
+  <h4>Kaitan</h4>
+  <p>Pemilihan acuan memengaruhi perhitungan kelembapan relatif, titik embun atau titik beku, serta potensi deposisi es. Untuk keadaan udara pada rentang suhu di atas titik beku, perhitungan psikrometri lazim memakai tekanan jenuh di atas air cair.</p>
+  <h4>Kedalaman</h4>
+  <p>Persamaan Hyland-Wexler menyediakan hubungan empiris antara suhu termodinamik dan tekanan jenuh, dengan formulasi yang sesuai untuk air dan es. Pengguna harus memilih cabang persamaan berdasarkan fase permukaan acuan, bukan semata-mata berdasarkan keberadaan uap air di udara.</p>
+  <h4>Contoh</h4>
+  <p>Pada udara ruang bersuhu 24 °C, acuan yang relevan adalah air cair sehingga p<sub>ws</sub> bernilai 2,9851 kPa. Jika permukaan yang berkesetimbangan dengan uap adalah es pada suhu di bawah titik beku, nilai tekanan jenuhnya harus diperoleh dari formulasi untuk es, bukan dengan memperpanjang cabang air tanpa pemeriksaan.</p>
+  <h4>Visual</h4>
+  <p>Tampilkan dua kurva tekanan jenuh terhadap suhu, satu untuk air cair dan satu untuk es, dengan wilayah suhu penggunaan diberi keterangan. Beri penanda bahwa pada wilayah subbeku kedua acuan dapat menghasilkan tekanan jenuh berbeda.</p>
+  <h4>Batas</h4>
+  <p>Perbandingan ini tidak menguraikan koreksi untuk larutan garam, permukaan melengkung, atau efek tekanan total yang memerlukan perlakuan khusus. Nilai numerik dalam bab menggunakan kondisi psikrometri standar dan fase acuan yang dinyatakan secara jelas.</p>
+  <h4>Keterkaitan</h4>
+  <p>Perbedaan fase menunjukkan bahwa tekanan jenuh bukan sekadar fungsi suhu tanpa konteks permukaan. Setelah acuan fase dipilih, bentuk kurva terhadap suhu menjelaskan mengapa perubahan suhu kecil dapat menimbulkan perubahan tekanan uap yang besar.</p>
   </details>
   <details>
-  <summary><h3>C. Garis Kelembapan Relatif dan Kurva Kejenuhan</h3></summary>
-  <p><strong>Catatan:</strong> Fokus subbab 4C adalah penguasaan teknis tentang garis kelembapan relatif dan kurva kejenuhan untuk analisis dan desain tata udara.</p>
+  <summary><h3>C. Pengaruh suhu bola kering terhadap lonjakan tekanan uap jenuh</h3></summary>
   <p><strong>Brief:</strong></p>
-  <h4>Tujuan</h4><p>Pembaca mampu menjelaskan dan menerapkan prinsip menjelaskan bentuk eksponensial garis RH 10%–100% yang mencerminkan kenaikan tajam p_ws(T).</p>
-  <h4>Poin bahasan</h4><p>Pembahasan garis kelembapan relatif dan kurva kejenuhan meliputi parameter utama, mekanisme fisik, penerapan operasional pada sistem tata udara, serta rujukan ke ASHRAE Handbook Fundamentals 2021 (SI) atau McQuiston dkk. (2005).</p>
-  <h4>Definisi &amp; notasi</h4><p>Kurva kejenuhan (RH = 100%) adalah batas kiri atas wilayah udara tak jenuh; area di sebelah kiri kurva merupakan daerah kabut (fog).</p>
-  <h4>Rumus &amp; prosedur</h4><p>1) Baca nilai RH dari kurva melengkung terdekat. 2) Lakukan interpolasi linier bila titik berada di antara kurva 50% dan 60%. 3) Tandai zona kabut bila campuran dua titik melintasi kurva jenuh.</p>
-  <h4>Contoh &amp; latihan</h4><p>Pada W konstan 9,29 g/kg_da, menurunkan suhu dari 24,0 degC (50% RH) ke 12,9 degC menggeser titik ke kiri hingga menyentuh kurva 100% RH. Latihan: jika W = 8,39 g/kg_da dan T = 21,0 degC (p_ws = 2,486 kPa), berapa RH? (Kunci: 54,2%.)</p>
-  <h4>Batas Cakupan</h4><p>Area kabut hanya dibahas secara konseptual (pembentukan uap tampak/condensate mist).</p>
-  <h4>Keterkaitan</h4><p>Digunakan pada Bab 10 (pencampuran udara yang berisiko menimbulkan kabut).</p>
-  <h4>Kesalahan umum</h4><p>Mengasumsikan jarak vertikal antar kurva RH adalah sama pada semua suhu.</p>
+  <h4>Tujuan</h4>
+  <p>Uraikan bagaimana kenaikan suhu bola kering meningkatkan tekanan uap jenuh dan mengapa kenaikannya tidak berlangsung secara linear. Penjelasan menggunakan kerangka psikrometri ASHRAE [S1].</p>
+  <h4>Cakupan</h4>
+  <p>Suhu bola kering menyatakan suhu udara yang diukur tanpa memasukkan efek pendinginan evaporatif dari sensor basah. Pada tekanan atmosfer tertentu, nilai p<sub>ws</sub> meningkat seiring kenaikan suhu, dan kemiringan kurva jenuh menjadi lebih besar pada suhu yang lebih tinggi.</p>
+  <h4>Kaitan</h4>
+  <p>Kelembapan relatif ditentukan oleh perbandingan tekanan parsial uap aktual dengan tekanan uap jenuh pada suhu udara. Karena penyebutnya bertambah tajam saat udara dipanaskan, kelembapan relatif dapat turun walaupun kandungan uap air tidak berubah.</p>
+  <h4>Kedalaman</h4>
+  <p>Persamaan Hyland-Wexler merepresentasikan kelengkungan hubungan suhu–tekanan melalui bentuk empiris, sehingga tidak tepat mengganti kurva dengan pertambahan tekanan yang konstan per derajat untuk rentang suhu lebar. Dalam pemakaian praktis, perubahan p<sub>ws</sub> dihitung pada suhu awal dan akhir, lalu dibandingkan sebagai selisih atau rasio.</p>
+  <h4>Contoh</h4>
+  <p>Tekanan jenuh meningkat dari sekitar 1,228 kPa pada 10 °C menjadi 2,9851 kPa pada 24 °C, lalu mencapai 5,3239 kPa pada 34 °C. Kenaikan pada rentang 24–34 °C lebih besar daripada kenaikan pada rentang 10–24 °C meskipun rentang suhu kedua lebih pendek.</p>
+  <h4>Visual</h4>
+  <p>Gunakan grafik p<sub>ws</sub> terhadap suhu bola kering dengan kurva yang melengkung ke atas, bukan garis lurus. Tandai 10 °C, 24 °C, dan 34 °C serta tampilkan garis bantu vertikal dan horizontal menuju nilai tekanan jenuhnya.</p>
+  <h4>Batas</h4>
+  <p>Hubungan ini menerangkan tekanan jenuh, bukan perubahan otomatis pada tekanan parsial uap aktual atau massa uap di udara. Untuk menentukan kondisi kelembapan, p<sub>ws</sub> harus dipadukan dengan informasi tambahan seperti kelembapan relatif atau rasio kelembapan.</p>
+  <h4>Keterkaitan</h4>
+  <p>Kelengkungan kurva memberi alasan fisik untuk menggunakan perhitungan berbasis persamaan, bukan interpolasi linear sembarang. Bagian berikutnya menerapkan hubungan tersebut pada tiga suhu yang umum dijumpai dalam analisis tata udara.</p>
   </details>
   <details>
-  <summary><h3>D. Garis Entalpi Konstan dan Koreksi Deviasi Entalpi</h3></summary>
-  <p><strong>Catatan:</strong> Fokus subbab 4D adalah penguasaan teknis tentang garis entalpi konstan dan koreksi deviasi entalpi untuk analisis dan desain tata udara.</p>
+  <summary><h3>D. Perhitungan numerik tekanan uap jenuh pada 10 °C, 24 °C, dan 34 °C</h3></summary>
   <p><strong>Brief:</strong></p>
-  <h4>Tujuan</h4><p>Pembaca mampu menjelaskan dan menerapkan prinsip menjelaskan cara membaca skala entalpi miring di luar kurva jenuh beserta kurva koreksi deviasi entalpi (delta_h) pada RH < 100%.</p>
-  <h4>Poin bahasan</h4><p>Pembahasan garis entalpi konstan dan koreksi deviasi entalpi meliputi parameter utama, mekanisme fisik, penerapan operasional pada sistem tata udara, serta rujukan ke ASHRAE Handbook Fundamentals 2021 (SI) atau McQuiston dkk. (2005).</p>
-  <h4>Definisi &amp; notasi</h4><p>h_aktual = h_jenuh(T_wb) + delta_h_deviasi (kJ/kg_da); pada suhu HVAC normal, delta_h biasanya antara -0,1 hingga -0,8 kJ/kg_da.</p>
-  <h4>Rumus &amp; prosedur</h4><p>1) Gunakan penggaris lurus sejajar garis indeks entalpi menuju skala luar. 2) Baca h pada skala jenuh. 3) Tambahkan koreksi deviasi entalpi bila presisi tinggi dibutuhkan.</p>
-  <h4>Contoh &amp; latihan</h4><p>Pada udara panas kering 40,0 degC, 20% RH (W = 9,19 g/kg_da), koreksi deviasi entalpi bersifat negatif kecil terhadap garis T_wb konstan. Latihan: mengapa garis h konstan dan T_wb konstan tidak persis berimpit? (Kunci: karena adanya kontribusi entalpi air cair jenuh pada suhu T_wb yang berbeda dari entalpi uap.)</p>
-  <h4>Batas Cakupan</h4><p>Untuk sebagian besar estimasi tata udara gedung, nilai h dihitung langsung via rumus Bab 3.</p>
-  <h4>Keterkaitan</h4><p>Meningkatkan ketepatan pembacaan beban total pada koil pendingin (Bab 8).</p>
-  <h4>Kesalahan umum</h4><p>Mengabaikan koreksi deviasi entalpi pada audit laboratorium berpresisi tinggi.</p>
+  <h4>Tujuan</h4>
+  <p>Tunjukkan penggunaan nilai tekanan uap jenuh pada 10 °C, 24 °C, dan 34 °C sebagai masukan perhitungan psikrometri. Nilai acuan dan prosedur pemilihan sifat mengikuti ASHRAE [S1].</p>
+  <h4>Cakupan</h4>
+  <p>Untuk setiap suhu, tekanan jenuh ditentukan dari suhu termodinamik melalui hubungan kejenuhan Hyland-Wexler, dengan acuan air cair pada ketiga suhu ini. Hasil disajikan dalam kilopascal agar dapat dibandingkan langsung dengan tekanan parsial uap air pada perhitungan kelembapan.</p>
+  <h4>Kaitan</h4>
+  <p>Pada 10 °C, p<sub>ws</sub> ≈ 1,228 kPa; pada 24 °C, p<sub>ws</sub> = 2,9851 kPa; dan pada 34 °C, p<sub>ws</sub> = 5,3239 kPa. Nilai tersebut menjadi batas tekanan parsial uap bagi udara yang mencapai kejenuhan pada masing-masing suhu.</p>
+  <h4>Kedalaman</h4>
+  <p>Dalam penerapan persamaan, suhu Celsius dikonversi ke kelvin sebelum dimasukkan ke bentuk korelasi yang mensyaratkan suhu absolut, lalu satuan hasil diperiksa agar konsisten. Nilai untuk 24 °C dan 34 °C sesuai dengan data psikrometri terverifikasi pada tekanan atmosfer 101,325 kPa; tekanan jenuh sendiri merupakan sifat kesetimbangan yang terutama ditentukan oleh suhu dan fase acuan.</p>
+  <h4>Contoh</h4>
+  <p>Pada kondisi 24 °C dan 50% RH, tekanan parsial uap aktual adalah 1,4926 kPa, sekitar setengah dari p<sub>ws</sub> sebesar 2,9851 kPa. Pada 34 °C, p<sub>ws</sub> sebesar 5,3239 kPa menjadi pembanding untuk menentukan tekanan parsial uap ketika kelembapan relatif diketahui.</p>
+  <h4>Visual</h4>
+  <p>Sajikan tabel dengan kolom suhu bola kering, fase acuan, dan p<sub>ws</sub>, lalu cantumkan baris 10 °C, 24 °C, dan 34 °C. Tambahkan grafik kecil yang menempatkan ketiga titik pada kurva kejenuhan yang sama untuk menonjolkan kenaikan nilainya.</p>
+  <h4>Batas</h4>
+  <p>Angka 1,228 kPa pada 10 °C ditampilkan sebagai nilai pendekatan, sedangkan dua nilai lain dipertahankan sesuai angka terverifikasi. Pembulatan dapat menyebabkan selisih kecil pada hasil turunan, sehingga ketelitian masukan dan keluaran sebaiknya tidak dinyatakan melebihi ketelitian data sumber.</p>
+  <h4>Keterkaitan</h4>
+  <p>Tiga titik numerik memperlihatkan bahwa tekanan jenuh berubah dengan laju yang meningkat pada suhu lebih tinggi. Sifat melengkung ini berpengaruh pada respons kelembapan relatif saat udara dipanaskan atau didinginkan tanpa penambahan maupun pengurangan uap air.</p>
   </details>
   <details>
-  <summary><h3>E. Garis Volume Spesifik Konstan</h3></summary>
-  <p><strong>Catatan:</strong> Fokus subbab 4E adalah penguasaan teknis tentang garis volume spesifik konstan untuk analisis dan desain tata udara.</p>
+  <summary><h3>E. Implikasi kelengkungan kurva jenuh terhadap perubahan kelembaban saat pemanasan dan pendinginan</h3></summary>
   <p><strong>Brief:</strong></p>
-  <h4>Tujuan</h4><p>Pembaca mampu menjelaskan dan menerapkan prinsip menggunakan garis v miring curam (0,80–0,95 m3/kg_da) untuk menentukan kebutuhan kapasitas volumetrik kipas dan koil.</p>
-  <h4>Poin bahasan</h4><p>Pembahasan garis volume spesifik konstan meliputi parameter utama, mekanisme fisik, penerapan operasional pada sistem tata udara, serta rujukan ke ASHRAE Handbook Fundamentals 2021 (SI) atau McQuiston dkk. (2005).</p>
-  <h4>Definisi &amp; notasi</h4><p>Garis v miring lebih curam daripada garis T_wb/h dengan interval umum 0,01 atau 0,02 m3/kg_da.</p>
-  <h4>Rumus &amp; prosedur</h4><p>1) Temukan dua garis v yang mengapit titik kondisi udara. 2) Lakukan interpolasi jarak tegak lurus. 3) Gunakan v untuk menghitung V_dot = m_da * v.</p>
-  <h4>Contoh &amp; latihan</h4><p>Udara suplai dingin 13,0 degC, 90% RH berada di dekat garis v = 0,8216 m3/kg_da; udara luar 35,0 degC, 60% RH berada dekat v = 0,9030 m3/kg_da. Latihan: berapa debit volumetrik (m3/s) untuk m_da = 2,5 kg_da/s pada udara suplai 13,0 degC, 90% RH? (Kunci: 2,054 m3/s.)</p>
-  <h4>Batas Cakupan</h4><p>Tidak mencakup hukum afinitas kipas (lihat Buku 54).</p>
-  <h4>Keterkaitan</h4><p>Menutup pembacaan semua tujuh garis properti utama diagram psikrometri.</p>
-  <h4>Kesalahan umum</h4><p>Mencampuradukkan garis volume spesifik (miring curam) dengan garis bola kering (vertikal).</p>
-  </details>
-  <details>
-  <summary><h3>F. Protraktor Faktor Kalor Sensibel (SHR) dan Garis Referensi</h3></summary>
-  <p><strong>Catatan:</strong> Fokus subbab 4F adalah penguasaan teknis tentang protraktor faktor kalor sensibel (shr) dan garis referensi untuk analisis dan desain tata udara.</p>
-  <p><strong>Brief:</strong></p>
-  <h4>Tujuan</h4><p>Pembaca mampu menjelaskan dan menerapkan prinsip melatih penggunaan busur derajat SHR di tepi diagram psikrometri dengan titik referensi (umumnya 24 degC, 50% RH atau 26 degC, 50% RH).</p>
-  <h4>Poin bahasan</h4><p>Pembahasan protraktor faktor kalor sensibel (shr) dan garis referensi meliputi parameter utama, mekanisme fisik, penerapan operasional pada sistem tata udara, serta rujukan ke ASHRAE Handbook Fundamentals 2021 (SI) atau McQuiston dkk. (2005).</p>
-  <h4>Definisi &amp; notasi</h4><p>Garis referensi SHR memetakan sudut kemiringan proses delta_h/delta_T terhadap titik acuan diagram.</p>
-  <h4>Rumus &amp; prosedur</h4><p>1) Hubungkan titik pusat busur (reference point) ke nilai SHR di skala busur. 2) Geser garis sejajar itu melewati titik kondisi ruang. 3) Perpotongannya dengan kurva ~90% RH menentukan kondisi suplai.</p>
-  <h4>Contoh &amp; latihan</h4><p>Dengan SHR = 0,70 dan kondisi ruang 24,0 degC, 50% RH, geser garis sejajar dari busur SHR = 0,70 melewati (24 degC; 50%) ke kiri bawah. Latihan: ke arah mana kemiringan garis bergeser bila beban laten ruangan bertambah (SHR turun)? (Kunci: garis menjadi lebih curam.)</p>
-  <h4>Batas Cakupan</h4><p>Beberapa diagram memakai titik referensi 25 degC/50% atau 26 degC/50%; selalu cek cetakan grafik.</p>
-  <h4>Keterkaitan</h4><p>Diterapkan secara penuh pada desain garis kondisi ruang (Bab 11).</p>
-  <h4>Kesalahan umum</h4><p>Menarik garis langsung dari titik busur ke titik ruang tanpa memindahkannya sejajar melalui titik pusat.</p>
-  </details>
-</details>
-
-<details>
-<summary><h2>Bab 5: Proses Pemanasan dan Pendinginan Sensibel</h2></summary>
-<p><strong>Catatan:</strong> Bab ini menganalisis proses dasar HVAC pada rasio kelembapan W konstan (garis horizontal pada diagram psikrometri).</p>
-  <details>
-  <summary><h3>A. Pemanasan Sensibel (Sensible Heating) pada W Konstan</h3></summary>
-  <p><strong>Catatan:</strong> Fokus subbab 5A adalah penguasaan teknis tentang pemanasan sensibel (sensible heating) pada w konstan untuk analisis dan desain tata udara.</p>
-  <p><strong>Brief:</strong></p>
-  <h4>Tujuan</h4><p>Pembaca mampu menjelaskan dan menerapkan prinsip menghitung daya pemanas Q_sh dan perubahan kelembapan relatif saat udara dipanaskan melewati koil listrik atau air panas.</p>
-  <h4>Poin bahasan</h4><p>Pembahasan pemanasan sensibel (sensible heating) pada w konstan meliputi parameter utama, mekanisme fisik, penerapan operasional pada sistem tata udara, serta rujukan ke ASHRAE Handbook Fundamentals 2021 (SI) atau McQuiston dkk. (2005).</p>
-  <h4>Definisi &amp; notasi</h4><p>W_2 = W_1; Q_sh = m_da*(h_2 - h_1) = m_da*c_p,m*(T_2 - T_1) dalam kW.</p>
-  <h4>Rumus &amp; prosedur</h4><p>1) Tetapkan kondisi masuk (T_1, RH_1) dan suhu keluar T_2. 2) Tarik garis horizontal ke kanan hingga T_2. 3) Hitung h_2 atau pakai c_p,m untuk memperoleh Q_sh dan RH_2.</p>
-  <h4>Contoh &amp; latihan</h4><p>Pemanasan ulang (reheat) 1,5 kg_da/s udara dari 13,0 degC, 90% RH (W = 8,39 g/kg_da, h = 34,25 kJ/kg_da) ke 21,0 degC menghasilkan h_2 = 42,43 kJ/kg_da, Q_reheat = 12,26 kW, dan RH turun dari 90% ke 54,2%. Latihan: hitung Q_sh untuk m_da = 2,0 kg_da/s dari 13,0 degC ke 21,0 degC. (Kunci: 16,35 kW.)</p>
-  <h4>Batas Cakupan</h4><p>Tidak mencakup desain perpindahan kalor sirip koil (fin efficiency dibahas di Buku 41/52).</p>
-  <h4>Keterkaitan</h4><p>Menjadi dasar pengendalian reheat untuk menjaga RH ruang tetap rendah (Bab 11).</p>
-  <h4>Kesalahan umum</h4><p>Menganggap pemanasan udara mengurangi kandungan air absolut (padahal hanya RH yang turun).</p>
-  </details>
-  <details>
-  <summary><h3>B. Pendinginan Sensibel (Sensible Cooling) di Atas Titik Embun</h3></summary>
-  <p><strong>Catatan:</strong> Fokus subbab 5B adalah penguasaan teknis tentang pendinginan sensibel (sensible cooling) di atas titik embun untuk analisis dan desain tata udara.</p>
-  <p><strong>Brief:</strong></p>
-  <h4>Tujuan</h4><p>Pembaca mampu menjelaskan dan menerapkan prinsip menganalisis pendinginan tanpa kondensasi selama suhu permukaan koil tetap berada di atas T_dp udara masuk.</p>
-  <h4>Poin bahasan</h4><p>Pembahasan pendinginan sensibel (sensible cooling) di atas titik embun meliputi parameter utama, mekanisme fisik, penerapan operasional pada sistem tata udara, serta rujukan ke ASHRAE Handbook Fundamentals 2021 (SI) atau McQuiston dkk. (2005).</p>
-  <h4>Definisi &amp; notasi</h4><p>Syarat: T_surf > T_dp,1; W_2 = W_1; Q_sc = m_da*(h_1 - h_2).</p>
-  <h4>Rumus &amp; prosedur</h4><p>1) Hitung T_dp udara masuk. 2) Pastikan suhu permukaan koil T_surf >= T_dp,1 + 1 K untuk margin aman. 3) Tarik garis horizontal ke kiri dari T_1 ke T_2.</p>
-  <h4>Contoh &amp; latihan</h4><p>Udara 40,0 degC, 20% RH (T_dp = 12,8 degC) didinginkan ke 25,0 degC tetap tanpa kondensasi karena 25,0 > 12,8 degC; RH naik dari 20% ke 46,6%. Latihan: pada suhu berapakah kondensasi mulai terjadi jika udara 40,0 degC, 20% RH terus didinginkan? (Kunci: 12,8 degC.)</p>
-  <h4>Batas Cakupan</h4><p>Pendinginan di bawah titik embun masuk ke Bab 8 (cooling &amp; dehumidification).</p>
-  <h4>Keterkaitan</h4><p>Menjadi pembanding langsung sebelum masuk ke koil dehumidifikasi aktif.</p>
-  <h4>Kesalahan umum</h4><p>Merancang koil chilled beam kering dengan suhu air pasok di bawah titik embun ruang sehingga terjadi tetesan air plafon.</p>
-  </details>
-  <details>
-  <summary><h3>C. Pemanasan Ulang (Reheat) untuk Kontrol Kelembapan</h3></summary>
-  <p><strong>Catatan:</strong> Fokus subbab 5C adalah penguasaan teknis tentang pemanasan ulang (reheat) untuk kontrol kelembapan untuk analisis dan desain tata udara.</p>
-  <p><strong>Brief:</strong></p>
-  <h4>Tujuan</h4><p>Pembaca mampu menjelaskan dan menerapkan prinsip menjelaskan fungsi reheat pada ruang berbeban laten tinggi (ruang operasi, museum, hotel tropis) serta penalti energi yang menyertainya.</p>
-  <h4>Poin bahasan</h4><p>Pembahasan pemanasan ulang (reheat) untuk kontrol kelembapan meliputi parameter utama, mekanisme fisik, penerapan operasional pada sistem tata udara, serta rujukan ke ASHRAE Handbook Fundamentals 2021 (SI) atau McQuiston dkk. (2005).</p>
-  <h4>Definisi &amp; notasi</h4><p>Penalti reheat = Q_cooling_over + Q_reheat; energi dapat ditekan dengan memanfaatkan panas buang kondensor (heat recovery).</p>
-  <h4>Rumus &amp; prosedur</h4><p>1) Dinginkan udara ke titik embun suplai yang cukup rendah untuk menarik uap air. 2) Panaskan ulang secara sensibel ke suhu suplai nyaman. 3) Hitung konsumsi energi gabungan keduanya.</p>
-  <h4>Contoh &amp; latihan</h4><p>Jika 1,5 kg_da/s didinginkan berlebih ke 13,0 degC/90% RH lalu di-reheat ke 21,0 degC (Q_reheat = 12,26 kW), total daya pendinginan ekstra di koil juga meningkat ~12,3 kW. Latihan: sebutkan satu cara menekan energi reheat di gedung tropis. (Kunci: gunakan desiccant wheel atau kondensor reheat/heat recovery.)</p>
-  <h4>Batas Cakupan</h4><p>Regulasi energi bangunan (misalnya larangan reheat listrik langsung tanpa heat recovery) dibahas di Buku 54.</p>
-  <h4>Keterkaitan</h4><p>Menghubungkan Bab 5 dengan sistem tata udara ruang khusus (Bab 16).</p>
-  <h4>Kesalahan umum</h4><p>Menyalakan pemanas listrik terus-menerus pada sistem VAV saat beban ruang sebenarnya hanya butuh penurunan debit udara.</p>
-  </details>
-  <details>
-  <summary><h3>D. Perubahan Kerapatan dan Pengaruhnya pada Pengendalian</h3></summary>
-  <p><strong>Catatan:</strong> Fokus subbab 5D adalah penguasaan teknis tentang perubahan kerapatan dan pengaruhnya pada pengendalian untuk analisis dan desain tata udara.</p>
-  <p><strong>Brief:</strong></p>
-  <h4>Tujuan</h4><p>Pembaca mampu menjelaskan dan menerapkan prinsip menghitung perubahan debit volumetrik saat udara dipanaskan atau didinginkan pada tekanan konstan.</p>
-  <h4>Poin bahasan</h4><p>Pembahasan perubahan kerapatan dan pengaruhnya pada pengendalian meliputi parameter utama, mekanisme fisik, penerapan operasional pada sistem tata udara, serta rujukan ke ASHRAE Handbook Fundamentals 2021 (SI) atau McQuiston dkk. (2005).</p>
-  <h4>Definisi &amp; notasi</h4><p>V_dot,2 / V_dot,1 = v_2 / v_1 ~ (T_2 + 273,15) / (T_1 + 273,15).</p>
-  <h4>Rumus &amp; prosedur</h4><p>1) Gunakan m_da konstan. 2) Hitung v_1 dan v_2. 3) Kalikan m_da*v untuk membandingkan kecepatan udara hulu dan hilir koil.</p>
-  <h4>Contoh &amp; latihan</h4><p>Pemanasan 1,5 kg_da/s dari 13,0 degC (v = 0,8216 m3/kg_da) ke 21,0 degC (v = 0,8446 m3/kg_da) menaikkan debit dari 1,232 menjadi 1,267 m3/s (+2,8%). Latihan: berapa persentase perubahan volume jika T naik dari 20 degC (293,15 K) ke 40 degC (313,15 K) pada tekanan dan W konstan? (Kunci: +6,8%.)</p>
-  <h4>Batas Cakupan</h4><p>Mengabaikan penurunan tekanan lokal melintasi koil (<300 Pa).</p>
-  <h4>Keterkaitan</h4><p>Penting untuk akurasi penempatan sensor aliran udara di sisi dingin vs sisi panas.</p>
-  <h4>Kesalahan umum</h4><p>Menempatkan pengukur laju massa berbasis volumetrik tanpa kompensasi suhu.</p>
-  </details>
-  <details>
-  <summary><h3>E. Keseimbangan Beban Sensibel Ruang Tanpa Sumber Uap</h3></summary>
-  <p><strong>Catatan:</strong> Fokus subbab 5E adalah penguasaan teknis tentang keseimbangan beban sensibel ruang tanpa sumber uap untuk analisis dan desain tata udara.</p>
-  <p><strong>Brief:</strong></p>
-  <h4>Tujuan</h4><p>Pembaca mampu menjelaskan dan menerapkan prinsip menerapkan model sensibel murni untuk ruang server data center atau gudang kering dengan hampir tanpa penghuni.</p>
-  <h4>Poin bahasan</h4><p>Pembahasan keseimbangan beban sensibel ruang tanpa sumber uap meliputi parameter utama, mekanisme fisik, penerapan operasional pada sistem tata udara, serta rujukan ke ASHRAE Handbook Fundamentals 2021 (SI) atau McQuiston dkk. (2005).</p>
-  <h4>Definisi &amp; notasi</h4><p>m_da = Q_sen,room / (1,006 * (T_room - T_supply)).</p>
-  <h4>Rumus &amp; prosedur</h4><p>1) Pastikan laju infiltrasi dan sumber laten mendekati nol. 2) Tetapkan delta_T suplai (umumnya 10–12 K pada ruang server). 3) Hitung laju aliran massa m_da.</p>
-  <h4>Contoh &amp; latihan</h4><p>Ruang server dengan Q_sen = 50 kW, T_room = 24 degC, T_supply = 14 degC memerlukan m_da = 50 / (1,006*10) = 4,97 kg_da/s (~4,1 m3/s). Latihan: hitung m_da untuk Q_sen = 30 kW dengan delta_T = 12 K. (Kunci: 2,49 kg_da/s.)</p>
-  <h4>Batas Cakupan</h4><p>Sistem CRAH/CRAC khusus dan kontainmen lorong panas/dingin berada di luar lingkup buku ini.</p>
-  <h4>Keterkaitan</h4><p>Peralihan menuju proses campuran sensibel–laten (Bab 6–8).</p>
-  <h4>Kesalahan umum</h4><p>Menggunakan AC kenyamanan biasa (SHR 0,70) di ruang server (SHR 0,98) sehingga energi terbuang untuk kondensasi tak perlu.</p>
+  <h4>Tujuan</h4>
+  <p>Jelaskan dampak kelengkungan kurva kejenuhan terhadap kelembapan relatif selama pemanasan dan pendinginan udara. Pembahasan mengaitkan prinsip psikrometri dengan analisis kondisi termal bangunan [S2].</p>
+  <h4>Cakupan</h4>
+  <p>Jika udara dipanaskan secara sensibel tanpa perubahan kandungan uap, tekanan parsial uap hampir tetap, sedangkan tekanan jenuh meningkat sehingga kelembapan relatif turun. Saat udara didinginkan pada kandungan uap tetap, tekanan jenuh turun dan kelembapan relatif naik hingga mencapai kejenuhan atau titik embun.</p>
+  <h4>Kaitan</h4>
+  <p>Kelengkungan kurva berarti perubahan kelembapan relatif akibat setiap derajat perubahan suhu tidak seragam di seluruh rentang suhu. Implikasi ini penting untuk menilai kenyamanan, risiko kondensasi pada permukaan dingin, dan kebutuhan pengendalian kelembapan dalam sistem tata udara.</p>
+  <h4>Kedalaman</h4>
+  <p>Pada pemanasan sensibel, rasio kelembapan dipertahankan jika tidak ada sumber atau penyerap uap, tetapi nilai tekanan jenuh di suhu akhir harus dihitung ulang. Pada pendinginan, ketika suhu permukaan atau udara mencapai titik embun, kondensasi dapat mengurangi kandungan uap sehingga lintasan proses tidak lagi mengikuti kondisi kandungan uap tetap.</p>
+  <h4>Contoh</h4>
+  <p>Udara pada 10 °C dan 80% RH yang dipanaskan hingga 22 °C tanpa perubahan kandungan uap memiliki W = 0,00609 kg/kg dan p<sub>w</sub> = 0,9824 kPa, dengan RH akhir 37,1%. Penurunan kelembapan relatif tersebut terjadi karena tekanan jenuh pada 22 °C lebih besar, bukan karena pemanasan sensibel menambahkan uap air.</p>
+  <h4>Visual</h4>
+  <p>Gambarkan kurva jenuh pada diagram psikrometrik dan lintasan pemanasan sensibel sebagai garis mendatar dengan rasio kelembapan tetap. Tandai perubahan RH dari keadaan awal ke keadaan akhir serta titik perpotongan lintasan pendinginan dengan kurva jenuh sebagai batas awal kondensasi.</p>
+  <h4>Batas</h4>
+  <p>Contoh menganggap tekanan total tetap dan tidak memasukkan infiltrasi, pembasahan, dehumidifikasi, atau perubahan massa udara. Nilai RH juga bergantung pada ketelitian pengukuran suhu dan tekanan uap, sehingga angka hasil tidak menggantikan evaluasi kondisi permukaan aktual.</p>
+  <h4>Keterkaitan</h4>
+  <p>Bagian ini menyatukan tekanan jenuh, suhu, dan kelembapan relatif dalam lintasan proses tata udara yang sederhana. Dengan memahami perubahan kurva jenuh, pembaca dapat membedakan pemanasan sensibel dari pendinginan yang telah memicu kondensasi dan pelepasan uap air.</p>
   </details>
 </details>
 
 <details>
-<summary><h2>Bab 6: Proses Humidifikasi dan Dehumidifikasi</h2></summary>
-<p><strong>Catatan:</strong> Bab ini mengulas proses perubahan rasio kelembapan W melalui injeksi uap, penyemprotan air, maupun penyerapan desikan.</p>
+<summary><h2>Bab 4: Rasio Kelembaban (W) dan Kelembaban Mutlak</h2></summary>
+<p><em>Konteks bab:</em> Bab ini membahas dua cara menyatakan kandungan uap air di udara yang kerap tertukar dalam perhitungan tata udara. Pembaca akan memakai rasio kelembaban untuk menilai perubahan kadar air selama proses, lalu membedakannya dari densitas uap air yang bergantung pada volume dan suhu.</p>
   <details>
-  <summary><h3>A. Humidifikasi dengan Uap Air (Steam Humidification)</h3></summary>
-  <p><strong>Catatan:</strong> Fokus subbab 6A adalah penguasaan teknis tentang humidifikasi dengan uap air (steam humidification) untuk analisis dan desain tata udara.</p>
+  <summary><h3>A. Definisi rasio kelembaban W dalam kg uap air per kg udara kering</h3></summary>
   <p><strong>Brief:</strong></p>
-  <h4>Tujuan</h4><p>Pembaca mampu menjelaskan dan menerapkan prinsip menganalisis penambahan uap air bertekanan atau uap boiler ke aliran udara yang menghasilkan garis proses hampir vertikal ke atas.</p>
-  <h4>Poin bahasan</h4><p>Pembahasan humidifikasi dengan uap air (steam humidification) meliputi parameter utama, mekanisme fisik, penerapan operasional pada sistem tata udara, serta rujukan ke ASHRAE Handbook Fundamentals 2021 (SI) atau McQuiston dkk. (2005).</p>
-  <h4>Definisi &amp; notasi</h4><p>m_da*(W_2 - W_1) = m_s; m_da*(h_2 - h_1) = m_s*h_s; kenaikan T_db umumnya sangat kecil (<0,5 K).</p>
-  <h4>Rumus &amp; prosedur</h4><p>1) Tentukan kebutuhan tambahan kelembapan m_s = m_da*(W_2 - W_1). 2) Tentukan entalpi uap h_s (~2.676 kJ/kg untuk uap jenuh 100 degC). 3) Hitung h_2 dan T_2 baru.</p>
-  <h4>Contoh &amp; latihan</h4><p>Penambahan m_s = 0,01 kg/s uap jenuh (2.676 kJ/kg) ke 2,0 kg_da/s udara (W_1 = 4,0 g/kg_da, T_1 = 20 degC) menaikkan W menjadi 9,0 g/kg_da dengan kenaikan suhu sangat kecil. Latihan: hitung laju uap (kg/h) untuk menaikkan W sebesar 4 g/kg_da pada 1,0 kg_da/s udara. (Kunci: 14,4 kg/h.)</p>
-  <h4>Batas Cakupan</h4><p>Kualitas air umpan boiler humidifier dan risiko korosi pipa dibahas di buku utilitas uap (Buku 36).</p>
-  <h4>Keterkaitan</h4><p>Dibandingkan dengan humidifikasi adiabatik air cair (Bab 9).</p>
-  <h4>Kesalahan umum</h4><p>Mengabaikan jarak penyerapan (absorption distance) sehingga uap mengembun di siku saluran udara dan memicu jamur.</p>
+  <h4>Tujuan</h4>
+  <p>Jelaskan rasio kelembaban W sebagai massa uap air dibagi massa udara kering, dengan satuan kg uap air per kg udara kering. Definisi dan notasi mengikuti acuan psikrometri ASHRAE [S1].</p>
+  <h4>Cakupan</h4>
+  <p>Uraikan bahwa W menyatakan perbandingan massa, bukan persentase dan bukan massa air per volume campuran udara. Nilainya dapat ditulis sebagai kg/kg, misalnya 0,00930 kg/kg.</p>
+  <h4>Kaitan</h4>
+  <p>W menjadi besaran penting untuk melacak kadar uap air ketika udara dipanaskan, didinginkan, dicampur, atau mengalami pengembunan. Pada pemanasan sensibel tanpa penambahan atau pengurangan air, W tetap meskipun suhu dan kelembaban relatif berubah.</p>
+  <h4>Kedalaman</h4>
+  <p>Terangkan bahwa massa udara kering menjadi penyebut agar perubahan energi dan kadar uap air dapat dibandingkan pada basis yang konsisten. W tidak menyatakan apakah uap air berada dekat kondisi jenuh; keadaan jenuh dinilai dengan membandingkan tekanan uap aktual terhadap tekanan uap jenuh pada suhu yang sama.</p>
+  <h4>Contoh</h4>
+  <p>Jika terdapat 0,00930 kg uap air untuk setiap 1 kg udara kering, maka W = 0,00930 kg/kg. Angka tersebut setara dengan 9,30 g uap air per kg udara kering, bukan 9,30 g per m³ udara.</p>
+  <h4>Visual</h4>
+  <p>Gunakan diagram dua wadah massa: satu berlabel 1 kg udara kering dan satu berlabel massa uap air yang menyertainya. Tambahkan keterangan bahwa W adalah rasio antara kedua massa tersebut, bukan ukuran volume wadah.</p>
+  <h4>Batas</h4>
+  <p>Jangan menyamakan W dengan kelembaban relatif, yang menyatakan perbandingan tekanan uap aktual terhadap tekanan uap jenuh. Nilai W juga tidak memberikan densitas uap air tanpa informasi suhu dan keadaan tekanan.</p>
+  <h4>Keterkaitan</h4>
+  <p>Definisi ini menjadi dasar perhitungan pada subbab B, ketika W dihubungkan dengan tekanan parsial uap air. Pemahaman basis massa juga mendukung pembahasan proses udara pada subbab E.</p>
   </details>
   <details>
-  <summary><h3>B. Humidifikasi dengan Semprotan Air Panas vs Dingin</h3></summary>
-  <p><strong>Catatan:</strong> Fokus subbab 6B adalah penguasaan teknis tentang humidifikasi dengan semprotan air panas vs dingin untuk analisis dan desain tata udara.</p>
+  <summary><h3>B. Hubungan langsung antara W, tekanan parsial uap air p_w, dan tekanan total P</h3></summary>
   <p><strong>Brief:</strong></p>
-  <h4>Tujuan</h4><p>Pembaca mampu menjelaskan dan menerapkan prinsip membedakan arah garis proses pada diagram psikrometri berdasarkan entalpi air semprot h_w yang diinjeksikan.</p>
-  <h4>Poin bahasan</h4><p>Pembahasan humidifikasi dengan semprotan air panas vs dingin meliputi parameter utama, mekanisme fisik, penerapan operasional pada sistem tata udara, serta rujukan ke ASHRAE Handbook Fundamentals 2021 (SI) atau McQuiston dkk. (2005).</p>
-  <h4>Definisi &amp; notasi</h4><p>Kemiringan proses: delta_h / delta_W = h_w (kJ/kg_w).</p>
-  <h4>Rumus &amp; prosedur</h4><p>1) Tentukan suhu dan entalpi air semprot (h_w = 4,186*T_w). 2) Tarik garis dari kondisi masuk mengikuti kemiringan busur h_w. 3) Verifikasi posisi titik keluar tidak melampaui kurva jenuh.</p>
-  <h4>Contoh &amp; latihan</h4><p>Air dingin 10 degC (h_w = 41,9 kJ/kg) mengarahkan proses miring ke kiri atas (mendekati garis T_wb), sedangkan uap 100 degC (2.676 kJ/kg) mengarah hampir lurus ke atas. Latihan: jika T_w = 25 degC, berapa kemiringan proses delta_h/delta_W? (Kunci: ~104,7 kJ/kg_w.)</p>
-  <h4>Batas Cakupan</h4><p>Tidak mencakup atomisasi ultrasonik atau desain nosel bertekanan tinggi.</p>
-  <h4>Keterkaitan</h4><p>Menjelaskan secara umum keluarga proses injeksi massa air.</p>
-  <h4>Kesalahan umum</h4><p>Mengira semua proses humidifikasi menaikkan RH tanpa menurunkan suhu bola kering.</p>
+  <h4>Tujuan</h4>
+  <p>Jabarkan hubungan rasio kelembaban dengan tekanan parsial uap air p<sub>w</sub> dan tekanan total P melalui persamaan W = 0,621945 × p<sub>w</sub> / (P − p<sub>w</sub>). Persamaan psikrometri dan penggunaannya merujuk pada ASHRAE [S1].</p>
+  <h4>Cakupan</h4>
+  <p>Definisikan P sebagai tekanan total campuran udara lembap dan P − p<sub>w</sub> sebagai tekanan parsial udara kering. Gunakan satuan tekanan yang sama untuk p<sub>w</sub> dan P, misalnya kPa.</p>
+  <h4>Kaitan</h4>
+  <p>Hubungan tersebut memungkinkan W dihitung dari besaran tekanan yang dapat ditentukan melalui suhu dan kelembaban relatif. Sebaliknya, jika W dan P diketahui, tekanan parsial uap air dapat diperoleh dari p<sub>w</sub> = P × W / (0,621945 + W).</p>
+  <h4>Kedalaman</h4>
+  <p>Faktor 0,621945 merupakan perbandingan massa molar uap air terhadap massa molar udara kering dalam formulasi psikrometri. Karena p<sub>w</sub> merupakan bagian dari P, penyebut persamaan adalah tekanan parsial udara kering, bukan tekanan total.</p>
+  <h4>Contoh</h4>
+  <p>Pada P = 101,325 kPa dan p<sub>w</sub> = 1,4926 kPa, persamaan menghasilkan W ≈ 0,00930 kg/kg. Jika p<sub>w</sub> meningkat sementara P tetap, W juga meningkat karena tekanan parsial uap air menjadi lebih besar dibandingkan tekanan parsial udara kering.</p>
+  <h4>Visual</h4>
+  <p>Sajikan diagram batang tekanan dengan panjang total P yang terbagi menjadi p<sub>w</sub> dan P − p<sub>w</sub>. Letakkan rumus W di samping diagram agar pembaca dapat melihat bahwa pembilang dan penyebut mewakili tekanan parsial kedua komponen.</p>
+  <h4>Batas</h4>
+  <p>Gunakan tekanan absolut yang konsisten, bukan tekanan ukur relatif terhadap atmosfer. Pembulatan p<sub>w</sub>, P, atau konstanta dapat sedikit mengubah hasil akhir W.</p>
+  <h4>Keterkaitan</h4>
+  <p>Subbab D menerapkan hubungan ini pada dua kondisi udara yang dinyatakan dengan suhu dan kelembaban relatif. Perbedaan antara W dan densitas uap air dibahas tersendiri pada subbab C.</p>
   </details>
   <details>
-  <summary><h3>C. Dehumidifikasi Kimia dengan Desikan Padat (Silica Gel/Zeolit)</h3></summary>
-  <p><strong>Catatan:</strong> Fokus subbab 6C adalah penguasaan teknis tentang dehumidifikasi kimia dengan desikan padat (silica gel/zeolit) untuk analisis dan desain tata udara.</p>
+  <summary><h3>C. Perbedaan rasio kelembaban W dan kelembaban mutlak (densitas uap air)</h3></summary>
   <p><strong>Brief:</strong></p>
-  <h4>Tujuan</h4><p>Pembaca mampu menjelaskan dan menerapkan prinsip menjelaskan penyerapan uap air secara adsorpsi eksotermik yang bergerak sepanjang garis mendekati entalpi konstan ke kanan bawah.</p>
-  <h4>Poin bahasan</h4><p>Pembahasan dehumidifikasi kimia dengan desikan padat (silica gel/zeolit) meliputi parameter utama, mekanisme fisik, penerapan operasional pada sistem tata udara, serta rujukan ke ASHRAE Handbook Fundamentals 2021 (SI) atau McQuiston dkk. (2005).</p>
-  <h4>Definisi &amp; notasi</h4><p>Saat uap air diserap desikan, kalor adsorpsi dilepaskan ke udara sehingga T_db naik tajam sementara W turun.</p>
-  <h4>Rumus &amp; prosedur</h4><p>1) Cek kebutuhan T_dp sangat rendah (<-10 degC) yang tak terjangkau koil air dingin. 2) Alirkan udara proses melalui rotor desikan. 3) Hitung kenaikan suhu sensibel dan beban regenerasi rotor.</p>
-  <h4>Contoh &amp; latihan</h4><p>Udara tropis 30 degC, W = 20 g/kg_da masuk rotor desikan dapat keluar pada ~48 degC dan W = 10 g/kg_da, lalu didinginkan sensibel oleh koil. Latihan: mengapa koil pendingin konvensional sulit mencapai T_dp = -15 degC? (Kunci: karena uap akan membeku menjadi es di permukaan koil pada suhu < 0 degC.)</p>
-  <h4>Batas Cakupan</h4><p>Kinetika adsorpsi isoterm detail berada di rumpun teknik kimia/perpindahan massa.</p>
-  <h4>Keterkaitan</h4><p>Alternatif kunci untuk ruang farmasi, litium baterai, dan museum tropis (Bab 16).</p>
-  <h4>Kesalahan umum</h4><p>Memasang dehumidifier desikan tanpa pendingin lanjutan (post-cooler) di ruang kerja sehingga ruangan menjadi sangat panas.</p>
+  <h4>Tujuan</h4>
+  <p>Bedakan W sebagai massa uap air per massa udara kering dari kelembaban mutlak sebagai massa uap air per volume, biasanya dinyatakan dalam kg/m³. Pembedaan istilah dan besaran ini mengikuti landasan psikrometri ASHRAE [S1].</p>
+  <h4>Cakupan</h4>
+  <p>Jelaskan bahwa W memakai basis massa udara kering, sedangkan densitas uap air ρ<sub>v</sub> memakai volume campuran udara. Untuk pendekatan gas ideal, ρ<sub>v</sub> = p<sub>w</sub> / (R<sub>v</sub> × T), dengan T dalam kelvin dan R<sub>v</sub> sebagai konstanta gas spesifik uap air.</p>
+  <h4>Kaitan</h4>
+  <p>Pada pemanasan udara tanpa perubahan kadar air, W dapat tetap konstan sementara densitas uap air berubah karena volume jenis dan suhu berubah. Karena itu, kedua besaran tidak dapat dipertukarkan dalam neraca massa maupun analisis volume.</p>
+  <h4>Kedalaman</h4>
+  <p>Untuk memperoleh densitas uap air, diperlukan tekanan parsial uap air dan suhu mutlak; W dapat ditentukan dari tekanan parsial uap air serta tekanan total. Istilah “kelembaban mutlak” kadang digunakan secara beragam, sehingga materi ini menetapkan maknanya secara eksplisit sebagai densitas uap air.</p>
+  <h4>Contoh</h4>
+  <p>Pada kondisi 24 °C dan 50% RH, W = 0,00930 kg/kg, sedangkan densitas uap air dihitung terpisah menggunakan p<sub>w</sub> = 1,4926 kPa dan suhu 297,15 K. Hasil perhitungan densitas tersebut memiliki satuan kg/m³ dan tidak sama secara numerik maupun makna dengan nilai W.</p>
+  <h4>Visual</h4>
+  <p>Bandingkan dua label pada satu keadaan udara: “kg uap air per kg udara kering” untuk W dan “kg uap air per m³ campuran” untuk ρ<sub>v</sub>. Sertakan ilustrasi pemanasan pada wadah tertutup agar perubahan densitas dapat dibedakan dari kadar air berbasis massa.</p>
+  <h4>Batas</h4>
+  <p>Jangan menyimpulkan bahwa W dan ρ<sub>v</sub> berubah searah pada setiap proses tanpa memeriksa perubahan suhu, tekanan, dan volume. Perhitungan gas ideal memerlukan suhu dalam kelvin serta tekanan absolut yang sesuai.</p>
+  <h4>Keterkaitan</h4>
+  <p>Pembedaan ini mencegah salah tafsir saat nilai W pada subbab D digunakan dalam perhitungan tata udara. Implikasi pemilihan basis massa udara kering untuk analisis proses dijelaskan pada subbab E.</p>
   </details>
   <details>
-  <summary><h3>D. Dehumidifier Kondensasi Portabel (DX Kecil)</h3></summary>
-  <p><strong>Catatan:</strong> Fokus subbab 6D adalah penguasaan teknis tentang dehumidifier kondensasi portabel (dx kecil) untuk analisis dan desain tata udara.</p>
+  <summary><h3>D. Contoh hitung rasio kelembaban untuk udara dalam 24 °C / 50% RH dan luar 34 °C / 65% RH</h3></summary>
   <p><strong>Brief:</strong></p>
-  <h4>Tujuan</h4><p>Pembaca mampu menjelaskan dan menerapkan prinsip menganalisis siklus udara melewati evaporator (pendinginan + kondensasi) lalu kondensor (pemanasan ulang sensibel) di dalam satu unit.</p>
-  <h4>Poin bahasan</h4><p>Pembahasan dehumidifier kondensasi portabel (dx kecil) meliputi parameter utama, mekanisme fisik, penerapan operasional pada sistem tata udara, serta rujukan ke ASHRAE Handbook Fundamentals 2021 (SI) atau McQuiston dkk. (2005).</p>
-  <h4>Definisi &amp; notasi</h4><p>Seluruh daya listrik kompresor W_comp ditambahkan sebagai kalor sensibel bersih ke udara ruangan: delta_h = W_comp / m_da > 0.</p>
-  <h4>Rumus &amp; prosedur</h4><p>1) Plot proses dingin-dehumidifikasi melalui evaporator. 2) Lanjutkan horizontal ke kanan melewati kondensor. 3) Hitung suhu keluar yang selalu lebih tinggi dari suhu masuk.</p>
-  <h4>Contoh &amp; latihan</h4><p>Unit 20 L/hari (~0,00023 kg/s kondensat) dengan daya 350 W membuang kalor laten kondensasi ~0,58 kW ditambah daya kompresor 0,35 kW = ~0,93 kW kalor sensibel ke ruang. Latihan: apakah dehumidifier portabel mendinginkan ruangan tertutup? (Kunci: tidak, justru memanaskan ruangan.)</p>
-  <h4>Batas Cakupan</h4><p>Perhitungan siklus refrigerasi internal kompresor/kapiler ada di Buku 51–52.</p>
-  <h4>Keterkaitan</h4><p>Menjelaskan fenomena praktis sehari-hari menggunakan garis diagram psikrometri.</p>
-  <h4>Kesalahan umum</h4><p>Menyalakan dehumidifier portabel sambil berharap suhu ruangan ikut turun.</p>
+  <h4>Tujuan</h4>
+  <p>Hitung dan bandingkan rasio kelembaban udara dalam 24 °C / 50% RH dengan udara luar 34 °C / 65% RH menggunakan data tekanan uap jenuh dan persamaan psikrometri. Data kondisi dan hasil mengikuti acuan ASHRAE [S1].</p>
+  <h4>Cakupan</h4>
+  <p>Gunakan hubungan p<sub>w</sub> = RH × p<sub>ws</sub>, dengan RH dinyatakan sebagai pecahan, lalu masukkan p<sub>w</sub> ke persamaan W = 0,621945 × p<sub>w</sub> / (P − p<sub>w</sub>). Untuk kedua titik, gunakan P = 101,325 kPa.</p>
+  <h4>Kaitan</h4>
+  <p>Perbandingan menunjukkan bahwa suhu dan kelembaban relatif bersama-sama menentukan kandungan uap air, sehingga RH yang lebih besar atau lebih kecil saja tidak cukup untuk membandingkan W. Hasil W berguna untuk memperkirakan beban kelembapan ketika udara luar masuk ke sistem tata udara.</p>
+  <h4>Kedalaman</h4>
+  <p>Untuk udara dalam, p<sub>ws</sub> = 2,9851 kPa dan p<sub>w</sub> = 0,50 × 2,9851 = 1,4926 kPa, sehingga W = 0,00930 kg/kg. Untuk udara luar, p<sub>ws</sub> = 5,3239 kPa dan p<sub>w</sub> = 0,65 × 5,3239 = 3,4605 kPa, sehingga W = 0,02199 kg/kg.</p>
+  <h4>Contoh</h4>
+  <p>Selisihnya adalah 0,02199 − 0,00930 = 0,01269 kg uap air per kg udara kering, sehingga udara luar membawa kandungan uap air lebih besar pada kondisi yang diberikan. Perhitungan memakai nilai tekanan uap yang telah dibulatkan seperti tercantum dalam data terverifikasi.</p>
+  <h4>Visual</h4>
+  <p>Buat diagram psikrometrik dengan titik dalam pada 24 °C / 50% RH dan titik luar pada 34 °C / 65% RH, lalu beri label W masing-masing. Tambahkan tabel ringkas berisi p<sub>ws</sub>, p<sub>w</sub>, P, dan W agar langkah hitung dapat diperiksa.</p>
+  <h4>Batas</h4>
+  <p>Hasil berlaku untuk tekanan total 101,325 kPa dan kondisi yang dinyatakan; perubahan tekanan lokasi dapat mengubah W untuk tekanan parsial uap air yang sama. Jangan membandingkan angka RH kedua titik sebagai pengganti perbandingan W.</p>
+  <h4>Keterkaitan</h4>
+  <p>Nilai pada contoh ini menjadi pasangan kondisi yang dapat digunakan dalam analisis pencampuran udara. Penjelasan tentang basis massa yang menjaga konsistensi perhitungan proses terdapat pada subbab E.</p>
   </details>
   <details>
-  <summary><h3>E. Kontrol Kelembapan dan Risiko Mikrobiologis (ASHRAE)</h3></summary>
-  <p><strong>Catatan:</strong> Fokus subbab 6E adalah penguasaan teknis tentang kontrol kelembapan dan risiko mikrobiologis (ashrae) untuk analisis dan desain tata udara.</p>
+  <summary><h3>E. Alasan rekayasa penggunaan basis massa udara kering yang tetap selama proses</h3></summary>
   <p><strong>Brief:</strong></p>
-  <h4>Tujuan</h4><p>Pembaca mampu menjelaskan dan menerapkan prinsip menetapkan rentang kelembapan relatif aman 30%–60% RH untuk menekan pertumbuhan jamur, tungau debu, serta listrik statis.</p>
-  <h4>Poin bahasan</h4><p>Pembahasan kontrol kelembapan dan risiko mikrobiologis (ashrae) meliputi parameter utama, mekanisme fisik, penerapan operasional pada sistem tata udara, serta rujukan ke ASHRAE Handbook Fundamentals 2021 (SI) atau McQuiston dkk. (2005).</p>
-  <h4>Definisi &amp; notasi</h4><p>RH > 60% jangka panjang pada permukaan dingin memicu spora jamur; RH < 30% memicu iritasi saluran napas dan muatan elektrostatis.</p>
-  <h4>Rumus &amp; prosedur</h4><p>1) Audit area rawan kondensasi (siku ducting, di belakang lemari dinding luar). 2) Pastikan T_surf selalu > T_dp + 2 K. 3) Jaga titik setel RH di rentang 45%–55%.</p>
-  <h4>Contoh &amp; latihan</h4><p>Ruang arsip dijaga 22 degC, 45% RH (T_dp = 9,5 degC). Jika suhu ruang naik ke 26 degC tanpa pengaturan W, RH turun ke 35%. Latihan: pada suhu permukaan dinding 16 degC, apakah udara 24 degC/65% RH (T_dp ~ 17,0 degC) berisiko berembun? (Kunci: ya, karena 16 < 17,0 degC.)</p>
-  <h4>Batas Cakupan</h4><p>Tidak mencakup mikrobiologi medis atau standar cleanroom ISO 14644 kelas 1–5.</p>
-  <h4>Keterkaitan</h4><p>Menghubungkan Bab 6 dengan Bab 12 (kenyamanan termal ASHRAE 55).</p>
-  <h4>Kesalahan umum</h4><p>Mematikan AC sepenuhnya di malam hari pada gedung pesisir lembap sehingga RH dalam ruang melonjak >80%.</p>
-  </details>
-</details>
-
-<details>
-<summary><h2>Bab 7: Pengukuran Psikrometri Lanjutan dan Kalibrasi Lapangan</h2></summary>
-<p><strong>Catatan:</strong> Bab ini diletakkan sebelum aplikasi koil agar pembaca memahami kualitas data udara lapangan serta ketidakpastian sensor.</p>
-  <details>
-  <summary><h3>A. Psikrometer Ayun (Sling) dan Aspirasi Assmann</h3></summary>
-  <p><strong>Catatan:</strong> Fokus subbab 7A adalah penguasaan teknis tentang psikrometer ayun (sling) dan aspirasi assmann untuk analisis dan desain tata udara.</p>
-  <p><strong>Brief:</strong></p>
-  <h4>Tujuan</h4><p>Pembaca mampu menjelaskan dan menerapkan prinsip menguraikan prosedur pengukuran lapangan (T_db, T_wb) dengan akurasi ±0,2 K hingga ±0,5 K memakai termometer basah–kering.</p>
-  <h4>Poin bahasan</h4><p>Pembahasan psikrometer ayun (sling) dan aspirasi assmann meliputi parameter utama, mekanisme fisik, penerapan operasional pada sistem tata udara, serta rujukan ke ASHRAE Handbook Fundamentals 2021 (SI) atau McQuiston dkk. (2005).</p>
-  <h4>Definisi &amp; notasi</h4><p>Kecepatan aliran udara minimum melewati kain basah: 3,5–5,0 m/s; gunakan air suling (distilled water) agar tidak meninggalkan kerak mineral.</p>
-  <h4>Rumus &amp; prosedur</h4><p>1) Basahi sumbu katun dengan air suling. 2) Putar sling psychrometer 20–30 detik di area bebas sinar matahari langsung. 3) Baca T_wb terlebih dahulu sebelum T_db karena nilainya cepat naik saat putaran berhenti.</p>
-  <h4>Contoh &amp; latihan</h4><p>Jika T_db = 28,0 degC dan T_wb = 22,0 degC, maka depresi bola basah adalah 6,0 K. Latihan: mengapa harus membaca T_wb lebih dulu daripada T_db? (Kunci: karena tanpa aliran udara, pembacaan T_wb segera naik mendekati T_db.)</p>
-  <h4>Batas Cakupan</h4><p>Alat elektronik presisi tinggi dan logger IoT dibahas lebih lanjut di Bab 15.</p>
-  <h4>Keterkaitan</h4><p>Memberikan data input terpercaya bagi proses koil (Bab 8) dan uji komisioning (Bab 17).</p>
-  <h4>Kesalahan umum</h4><p>Memakai air keran berkapur pada sumbu kain basah sehingga kapilaritas terhambat dan pembacaan T_wb bias tinggi.</p>
-  </details>
-  <details>
-  <summary><h3>B. Sensor Kelembapan Kapasitif dan Drift Kalibrasi</h3></summary>
-  <p><strong>Catatan:</strong> Fokus subbab 7B adalah penguasaan teknis tentang sensor kelembapan kapasitif dan drift kalibrasi untuk analisis dan desain tata udara.</p>
-  <p><strong>Brief:</strong></p>
-  <h4>Tujuan</h4><p>Pembaca mampu menjelaskan dan menerapkan prinsip menjelaskan prinsip kerja polimer higroskopis dielektrik serta sumber kesalahan drift akibat kontaminasi debu, VOC, dan kondensasi.</p>
-  <h4>Poin bahasan</h4><p>Pembahasan sensor kelembapan kapasitif dan drift kalibrasi meliputi parameter utama, mekanisme fisik, penerapan operasional pada sistem tata udara, serta rujukan ke ASHRAE Handbook Fundamentals 2021 (SI) atau McQuiston dkk. (2005).</p>
-  <h4>Definisi &amp; notasi</h4><p>Akurasi komersial tipikal: ±2% hingga ±3% RH pada rentang 20%–80% RH; drift tahunan ±0,5%–1% RH.</p>
-  <h4>Rumus &amp; prosedur</h4><p>1) Pasang sensor jauh dari diffuser suplai langsung dan sumber panas. 2) Jadwalkan kalibrasi tahunan dengan larutan garam jenuh (NaCl 75,3% RH, MgCl2 32,8% RH pada 25 degC). 3) Catat koreksi offset di DDC.</p>
-  <h4>Contoh &amp; latihan</h4><p>Kesalahan +3% RH pada 24 degC (p_ws = 2,984 kPa) menggeser pembacaan p_w sebesar ~0,09 kPa (W ~0,55 g/kg_da, h ~1,4 kJ/kg_da). Latihan: hitung selisih entalpi jika T_db bias +1,0 K pada W konstan 9,29 g/kg_da. (Kunci: ~1,02 kJ/kg_da.)</p>
-  <h4>Batas Cakupan</h4><p>Desain rangkaian ADC dan elektronik pengkondisi sinyal ada di bidang Kelistrikan (04).</p>
-  <h4>Keterkaitan</h4><p>Melengkapi prosedur verifikasi komisioning pada Bab 17.</p>
-  <h4>Kesalahan umum</h4><p>Memasang sensor RH ruang di belakang layar monitor komputer yang mengeluarkan panas lokal.</p>
-  </details>
-  <details>
-  <summary><h3>C. Higrometer Cermin Dingin (Chilled-Mirror) sebagai Standar Acuan</h3></summary>
-  <p><strong>Catatan:</strong> Fokus subbab 7C adalah penguasaan teknis tentang higrometer cermin dingin (chilled-mirror) sebagai standar acuan untuk analisis dan desain tata udara.</p>
-  <p><strong>Brief:</strong></p>
-  <h4>Tujuan</h4><p>Pembaca mampu menjelaskan dan menerapkan prinsip menjelaskan prinsip deteksi optik titik embun langsung pada cermin logam yang didinginkan elemen Peltier.</p>
-  <h4>Poin bahasan</h4><p>Pembahasan higrometer cermin dingin (chilled-mirror) sebagai standar acuan meliputi parameter utama, mekanisme fisik, penerapan operasional pada sistem tata udara, serta rujukan ke ASHRAE Handbook Fundamentals 2021 (SI) atau McQuiston dkk. (2005).</p>
-  <h4>Definisi &amp; notasi</h4><p>Akurasi acuan laboratorium: ±0,1 hingga ±0,2 K pada T_dp.</p>
-  <h4>Rumus &amp; prosedur</h4><p>1) Alirkan sampel udara melalui ruang cermin. 2) Turunkan suhu cermin hingga pantulan optik turun akibat embun tipis. 3) Stabilkan suhu cermin sebagai pembacaan T_dp sejati.</p>
-  <h4>Contoh &amp; latihan</h4><p>Pada kalibrasi ruang standar 24,0 degC dan T_dp = 12,9 degC, deviasi 0,2 K pada T_dp setara deviasi RH ~0,6%. Latihan: apa keunggulan utama chilled-mirror dibanding sensor kapasitif? (Kunci: mengukur fenomena fisik kondensasi langsung tanpa drift polimer.)</p>
-  <h4>Batas Cakupan</h4><p>Hanya dipakai sebagai standar kalibrasi laboratorium, bukan sensor ruang masal.</p>
-  <h4>Keterkaitan</h4><p>Menjadi standar penelusuran metrologi bagi sensor HVAC.</p>
-  <h4>Kesalahan umum</h4><p>Membiarkan debu minyak menumpuk di permukaan cermin sehingga sistem optik salah mendeteksi kotoran sebagai embun.</p>
-  </details>
-  <details>
-  <summary><h3>D. Perambatan Ketidakpastian pada Pengukuran Beban Koil</h3></summary>
-  <p><strong>Catatan:</strong> Fokus subbab 7D adalah penguasaan teknis tentang perambatan ketidakpastian pada pengukuran beban koil untuk analisis dan desain tata udara.</p>
-  <p><strong>Brief:</strong></p>
-  <h4>Tujuan</h4><p>Pembaca mampu menjelaskan dan menerapkan prinsip menerapkan metode Root-Sum-Square (RSS) untuk mengestimasi ketidakpastian Q_tot = m_da*(h_1 - h_2).</p>
-  <h4>Poin bahasan</h4><p>Pembahasan perambatan ketidakpastian pada pengukuran beban koil meliputi parameter utama, mekanisme fisik, penerapan operasional pada sistem tata udara, serta rujukan ke ASHRAE Handbook Fundamentals 2021 (SI) atau McQuiston dkk. (2005).</p>
-  <h4>Definisi &amp; notasi</h4><p>u_Q / Q = sqrt( (u_m / m)^2 + (u_dh / delta_h)^2 ).</p>
-  <h4>Rumus &amp; prosedur</h4><p>1) Tentukan ketidakpastian laju aliran u_m dan beda entalpi u_dh. 2) Hitung kontribusi relatif masing-masing. 3) Gabungkan secara kuadratik untuk mendapatkan toleransi audit kinerja.</p>
-  <h4>Contoh &amp; latihan</h4><p>Jika u_m/m = 5% dan u_dh/delta_h = 4%, maka u_Q/Q = sqrt(0,05^2 + 0,04^2) = 6,4%. Latihan: berapa ketidakpastian total jika u_m/m = 6% dan u_dh/delta_h = 8%? (Kunci: 10,0%.)</p>
-  <h4>Batas Cakupan</h4><p>Pengukuran debit udara pitot traverse dibahas lebih lengkap di Buku 54.</p>
-  <h4>Keterkaitan</h4><p>Menjamin keputusan audit energi koil memiliki margin kesalahan yang realistis.</p>
-  <h4>Kesalahan umum</h4><p>Menjanjikan klaim penghematan energi 2% menggunakan instrumen dengan ketidakpastian pengukuran 8%.</p>
-  </details>
-  <details>
-  <summary><h3>E. Penempatan Titik Pengukuran dan Stratifikasi Udara</h3></summary>
-  <p><strong>Catatan:</strong> Fokus subbab 7E adalah penguasaan teknis tentang penempatan titik pengukuran dan stratifikasi udara untuk analisis dan desain tata udara.</p>
-  <p><strong>Brief:</strong></p>
-  <h4>Tujuan</h4><p>Pembaca mampu menjelaskan dan menerapkan prinsip menganalisis kesalahan representasi akibat stratifikasi vertikal, aliran balik tidak merata, serta kebocoran saluran.</p>
-  <h4>Poin bahasan</h4><p>Pembahasan penempatan titik pengukuran dan stratifikasi udara meliputi parameter utama, mekanisme fisik, penerapan operasional pada sistem tata udara, serta rujukan ke ASHRAE Handbook Fundamentals 2021 (SI) atau McQuiston dkk. (2005).</p>
-  <h4>Definisi &amp; notasi</h4><p>Traverse multi-titik diperlukan bila luas penampang saluran > 0,2 m2 agar rata-rata tertimbang aliran akurat.</p>
-  <h4>Rumus &amp; prosedur</h4><p>1) Bagi penampang saluran menjadi grid sama luas. 2) Ambil pembacaan T_db dan RH di tiap titik. 3) Hitung rata-rata tertimbang massa sebelum menghitung entalpi.</p>
-  <h4>Contoh &amp; latihan</h4><p>Jika separuh penampang udara keluar koil bersuhu 12 degC dan separuhnya lagi 16 degC (laju sama), rata-rata campurannya 14 degC; sensor tunggal di sisi dingin menghasilkan estimasi beban koil yang terlalu tinggi. Latihan: sebutkan penyebab umum ketidakseragaman suhu keluar koil. (Kunci: bypass udara tepi koil atau distribusi air dingin yang timpang.)</p>
-  <h4>Batas Cakupan</h4><p>Simulasi CFD pola distribusi udara ruang dibahas pada rumpun Mekanika Fluida/HVAC lanjutan.</p>
-  <h4>Keterkaitan</h4><p>Meningkatkan validitas pengujian Bab 17.</p>
-  <h4>Kesalahan umum</h4><p>Mengambil satu titik pembacaan tepat di dekat sudut saluran yang terkena aliran mati (dead zone).</p>
+  <h4>Tujuan</h4>
+  <p>Terangkan alasan analisis tata udara menggunakan massa udara kering sebagai basis tetap ketika udara mengalami pemanasan, pendinginan, pencampuran, atau perubahan kadar uap air. Pendekatan neraca massa dan energi untuk sistem tata udara sejalan dengan rujukan desain HVAC [S2].</p>
+  <h4>Cakupan</h4>
+  <p>Uraikan bahwa massa udara kering berfungsi sebagai acuan yang konsisten untuk menyatakan W dan entalpi udara lembap per kg udara kering. Dalam proses tanpa kebocoran atau aliran udara kering masuk dan keluar, massa acuan ini dapat ditelusuri meskipun massa uap air berubah akibat penambahan atau pengembunan.</p>
+  <h4>Kaitan</h4>
+  <p>Basis tersebut menyederhanakan neraca kelembapan: perubahan W dikalikan laju massa udara kering memberikan laju penambahan atau pengurangan air. Neraca energi juga dapat memakai basis yang sama, sehingga perubahan entalpi dan kadar air merujuk pada aliran udara kering yang konsisten.</p>
+  <h4>Kedalaman</h4>
+  <p>Dalam pencampuran dua aliran, W campuran dihitung sebagai rata-rata berbobot massa udara kering, bukan rata-rata sederhana berbobot volume. Jika sebagian uap air mengembun, massa air kondensat dicatat sebagai aliran terpisah sementara basis udara kering tetap digunakan untuk kondisi udara yang tersisa.</p>
+  <h4>Contoh</h4>
+  <p>Pada pencampuran adiabatik 75% Titik 1 dan 25% Titik 2 berbasis massa udara kering, diperoleh W<sub>mix</sub> = 0,01247 kg/kg dan h<sub>mix</sub> = 58,51 kJ/kg. Basis yang sama menghasilkan T<sub>mix</sub> = 26,50 °C dan RH<sub>mix</sub> = 57,5% untuk kondisi pencampuran yang diberikan.</p>
+  <h4>Visual</h4>
+  <p>Gambarkan dua aliran masuk dengan label laju massa udara kering dan nilai W masing-masing, lalu satu aliran campuran keluar. Tempatkan neraca massa uap air di bawahnya agar kontribusi setiap aliran terhadap W campuran tampak jelas.</p>
+  <h4>Batas</h4>
+  <p>Basis massa udara kering tidak berarti jumlah uap air selalu tetap; uap air dapat ditambahkan, dibuang, atau dikondensasikan selama proses. Untuk sistem dengan kebocoran atau aliran udara kering tambahan, neraca harus memasukkan semua aliran tersebut.</p>
+  <h4>Keterkaitan</h4>
+  <p>Penggunaan basis tetap menghubungkan definisi W pada subbab A dengan perhitungan kondisi pada subbab D dan analisis pencampuran. Pemisahan basis massa dari basis volume juga memperkuat pembedaan W dan densitas uap air pada subbab C.</p>
   </details>
 </details>
 
 <details>
-<summary><h2>Bab 8: Pendinginan dan Dehumidifikasi pada Koil</h2></summary>
-<p><strong>Catatan:</strong> Bab ini adalah inti aplikasi psikrometri di iklim tropis: menurunkan suhu sekaligus menyingkirkan uap air pada koil pendingin.</p>
+<summary><h2>Bab 5: Kelembaban Relatif (RH) dan Rasio Derajat Kejenuhan</h2></summary>
+<p><em>Konteks bab:</em> Bab ini membedakan kelembaban relatif dari ukuran kandungan uap air yang tidak langsung berubah ketika udara dipanaskan atau didinginkan. Pembaca akan menghubungkan besaran tersebut dengan perhitungan psikrometri dan kenyamanan termal.</p>
   <details>
-  <summary><h3>A. Garis Kondisi Koil dan Apparatus Dew Point (ADP)</h3></summary>
-  <p><strong>Catatan:</strong> Fokus subbab 8A adalah penguasaan teknis tentang garis kondisi koil dan apparatus dew point (adp) untuk analisis dan desain tata udara.</p>
+  <summary><h3>A. Definisi kelembaban relatif sebagai perbandingan tekanan parsial uap terhadap tekanan jenuhnya</h3></summary>
   <p><strong>Brief:</strong></p>
-  <h4>Tujuan</h4><p>Pembaca mampu menjelaskan dan menerapkan prinsip menjelaskan konsep suhu permukaan efektif koil (ADP) sebagai perpotongan perpanjangan garis proses (1–2) dengan kurva jenuh RH = 100%.</p>
-  <h4>Poin bahasan</h4><p>Pembahasan garis kondisi koil dan apparatus dew point (adp) meliputi parameter utama, mekanisme fisik, penerapan operasional pada sistem tata udara, serta rujukan ke ASHRAE Handbook Fundamentals 2021 (SI) atau McQuiston dkk. (2005).</p>
-  <h4>Definisi &amp; notasi</h4><p>ADP (degC) adalah suhu permukaan rata-rata efektif koil; seluruh uap air kondensasi dihitung menuju kondisi jenuh ADP.</p>
-  <h4>Rumus &amp; prosedur</h4><p>1) Plot kondisi udara masuk (1) dan keluar (2) pada diagram psikrometri. 2) Tarik garis lurus dari (1) melewati (2) hingga memotong kurva RH = 100%. 3) Baca titik potong itu sebagai ADP.</p>
-  <h4>Contoh &amp; latihan</h4><p>Pada kondisi campuran (27,35 degC; 12,93 g/kg_da) dan udara keluar (13,0 degC; 8,39 g/kg_da), perpanjangan garis proses memotong kurva jenuh di kisaran ADP ~ 10,5 degC. Latihan: apakah suhu air pasok chiller (CHWS) umumnya lebih tinggi atau lebih rendah dari ADP? (Kunci: lebih rendah, umumnya 5–7 degC agar ADP ~10 degC tercapai.)</p>
-  <h4>Batas Cakupan</h4><p>Perhitungan koefisien perpindahan kalor dua fasa di dalam pipa tembaga dibahas di Buku 52.</p>
-  <h4>Keterkaitan</h4><p>Menjadi prasyarat untuk bypass factor (Subbab 8B) dan penentuan suhu chilled water.</p>
-  <h4>Kesalahan umum</h4><p>Mengira ADP dapat lebih rendah dari suhu air masuk chiller (melanggar hukum kedua termodinamika).</p>
+  <h4>Tujuan</h4>
+  <p>Jelaskan kelembaban relatif (RH) sebagai perbandingan tekanan parsial uap air, p<sub>w</sub>, dengan tekanan jenuh uap air, p<sub>ws</sub>, pada suhu udara yang sama: RH = 100 × p<sub>w</sub>/p<sub>ws</sub>. Definisi dan hubungan psikrometrinya merujuk pada [S1].</p>
+  <h4>Cakupan</h4>
+  <p>Uraikan bahwa p<sub>ws</sub> ditentukan oleh suhu, sedangkan p<sub>w</sub> mencerminkan tekanan yang diberikan uap air dalam campuran. RH menyatakan kedekatan keadaan udara terhadap kejenuhan pada suhu tersebut, bukan massa uap air secara langsung.</p>
+  <h4>Kaitan</h4>
+  <p>Pembahasan ini menjadi dasar untuk memahami mengapa RH dapat berubah walaupun tidak ada uap air yang ditambahkan atau dikeluarkan. Perbandingan tekanan juga menyiapkan pembaca untuk membedakan RH dari rasio kelembaban.</p>
+  <h4>Kedalaman</h4>
+  <p>Tekankan bahwa p<sub>ws</sub> meningkat ketika suhu naik, sehingga nilai RH bergantung pada suhu acuan pengukuran. Pada udara lembap, p<sub>w</sub> mendekati p<sub>ws</sub> dan RH mendekati 100%.</p>
+  <h4>Contoh</h4>
+  <p>Pada 24 °C dan 50% RH, p<sub>ws</sub> = 2,9851 kPa dan p<sub>w</sub> = 1,4926 kPa. Perbandingan kedua tekanan tersebut menghasilkan RH 50% setelah dinyatakan dalam persen.</p>
+  <h4>Visual</h4>
+  <p>Gunakan diagram dua batang berlabel p<sub>w</sub> dan p<sub>ws</sub> pada suhu yang sama, dengan batang p<sub>w</sub> mencapai separuh tinggi batang p<sub>ws</sub>. Tambahkan keterangan bahwa tinggi batang p<sub>ws</sub> berubah ketika suhu berubah.</p>
+  <h4>Batas</h4>
+  <p>Hindari menyebut RH sebagai persentase massa air di udara atau sebagai ukuran langsung jumlah uap air. Nilainya hanya bermakna jika kondisi suhu pengukuran turut diketahui.</p>
+  <h4>Keterkaitan</h4>
+  <p>Definisi ini menjadi pijakan untuk subbab B tentang perubahan RH akibat perubahan suhu. Perbandingan tekanan juga akan disejajarkan dengan rasio W terhadap W<sub>s</sub> pada subbab C.</p>
   </details>
   <details>
-  <summary><h3>B. Bypass Factor (BF) dan Contact Factor (CF)</h3></summary>
-  <p><strong>Catatan:</strong> Fokus subbab 8B adalah penguasaan teknis tentang bypass factor (bf) dan contact factor (cf) untuk analisis dan desain tata udara.</p>
+  <summary><h3>B. Mengapa RH berubah drastis saat suhu berubah meski kadar air tetap</h3></summary>
   <p><strong>Brief:</strong></p>
-  <h4>Tujuan</h4><p>Pembaca mampu menjelaskan dan menerapkan prinsip memodelkan fraksi udara yang melewati celah sirip tanpa menyentuh permukaan dingin efektif koil.</p>
-  <h4>Poin bahasan</h4><p>Pembahasan bypass factor (bf) dan contact factor (cf) meliputi parameter utama, mekanisme fisik, penerapan operasional pada sistem tata udara, serta rujukan ke ASHRAE Handbook Fundamentals 2021 (SI) atau McQuiston dkk. (2005).</p>
-  <h4>Definisi &amp; notasi</h4><p>BF = (T_2 - T_ADP) / (T_1 - T_ADP) = (W_2 - W_ADP) / (W_1 - W_ADP); CF = 1 - BF.</p>
-  <h4>Rumus &amp; prosedur</h4><p>1) Tentukan T_1, T_2, dan T_ADP. 2) Hitung BF sebagai rasio panjang segmen (2–ADP)/(1–ADP). 3) Cek nilai tipikal koil AHU (4–6 baris sirip): BF ~ 0,05–0,20.</p>
-  <h4>Contoh &amp; latihan</h4><p>Dengan T_1 = 27,35 degC, T_2 = 13,0 degC, dan T_ADP = 10,5 degC, diperoleh BF = (13,0 - 10,5) / (27,35 - 10,5) = 0,148 (CF = 85,2%). Latihan: hitung BF jika T_1 = 28 degC, T_2 = 14 degC, dan T_ADP = 10 degC. (Kunci: 0,222.)</p>
-  <h4>Batas Cakupan</h4><p>Nilai BF eksak dari pabrikan bergantung pada geometri sirip, jumlah baris, dan kecepatan muka (face velocity).</p>
-  <h4>Keterkaitan</h4><p>Dipakai pada Bab 11 untuk mencocokkan garis kondisi ruang dengan kinerja koil.</p>
-  <h4>Kesalahan umum</h4><p>Mempercepat kecepatan udara melewati koil terlalu tinggi sehingga BF naik dan kemampuan dehumidifikasi anjlok.</p>
+  <h4>Tujuan</h4>
+  <p>Terangkan bahwa pemanasan atau pendinginan sensibel dapat mengubah RH karena p<sub>ws</sub> berubah terhadap suhu, sementara kandungan uap air dapat tetap. Uraian perubahan sifat udara lembap merujuk pada [S2].</p>
+  <h4>Cakupan</h4>
+  <p>Jelaskan pemanasan sensibel sebagai penambahan energi tanpa penambahan uap air, sehingga rasio kelembaban W tetap. Ketika suhu naik, p<sub>ws</sub> bertambah dan RH turun selama p<sub>w</sub> tidak berubah secara berarti.</p>
+  <h4>Kaitan</h4>
+  <p>Konsep ini menjelaskan mengapa udara yang dipanaskan dapat terasa lebih kering walaupun kandungan uap airnya tidak berkurang. Proses kebalikannya, pendinginan tanpa kondensasi, menaikkan RH hingga udara dapat mencapai titik embun.</p>
+  <h4>Kedalaman</h4>
+  <p>Bedakan perubahan keadaan akibat pemanasan sensibel dari dehumidifikasi yang benar-benar mengeluarkan uap air. Jika pendinginan berlanjut melewati titik embun, kondensasi terjadi dan W tidak lagi tetap.</p>
+  <h4>Contoh</h4>
+  <p>Udara pada 10 °C dan 80% RH yang dipanaskan hingga 22 °C tanpa perubahan W mempertahankan W = 0,00609 kg/kg dan p<sub>w</sub> = 0,9824 kPa. RH akhirnya menjadi 37,1%, dengan Δh = 12,21 kJ/kg.</p>
+  <h4>Visual</h4>
+  <p>Tampilkan lintasan pemanasan pada diagram psikrometrik sebagai garis horizontal pada W = 0,00609 kg/kg, dari 10 °C ke 22 °C. Tandai bahwa RH turun sepanjang lintasan meskipun rasio kelembaban tetap.</p>
+  <h4>Batas</h4>
+  <p>Contoh ini mengasumsikan tidak ada penambahan, pengeluaran, atau kondensasi uap air selama pemanasan. Pada sistem nyata, kebocoran udara, ventilasi, dan proses pengondisian dapat mengubah W.</p>
+  <h4>Keterkaitan</h4>
+  <p>Perubahan RH pada W tetap memperjelas bahwa RH bukan besaran yang berdiri sendiri dari suhu. Prinsip ini membantu pembaca menilai keterbatasan laporan RH tanpa data suhu pada subbab E.</p>
   </details>
   <details>
-  <summary><h3>C. Pemisahan Beban Total, Sensibel, dan Laten Koil</h3></summary>
-  <p><strong>Catatan:</strong> Fokus subbab 8C adalah penguasaan teknis tentang pemisahan beban total, sensibel, dan laten koil untuk analisis dan desain tata udara.</p>
+  <summary><h3>C. Perbedaan RH dan derajat kejenuhan (rasio W terhadap W_s)</h3></summary>
   <p><strong>Brief:</strong></p>
-  <h4>Tujuan</h4><p>Pembaca mampu menjelaskan dan menerapkan prinsip menghitung Q_tot, Q_sen, Q_lat, dan SHR secara eksak dari pasangan titik masuk dan keluar koil.</p>
-  <h4>Poin bahasan</h4><p>Pembahasan pemisahan beban total, sensibel, dan laten koil meliputi parameter utama, mekanisme fisik, penerapan operasional pada sistem tata udara, serta rujukan ke ASHRAE Handbook Fundamentals 2021 (SI) atau McQuiston dkk. (2005).</p>
-  <h4>Definisi &amp; notasi</h4><p>Q_tot = m_da*(h_1 - h_2); Q_sen = m_da*1,006*(T_1 - T_2); Q_lat = Q_tot - Q_sen.</p>
-  <h4>Rumus &amp; prosedur</h4><p>1) Tentukan m_da (kg_da/s). 2) Hitung Q_tot dari selisih entalpi. 3) Hitung Q_sen dari selisih T_db dan kurangkan untuk mendapat Q_lat.</p>
-  <h4>Contoh &amp; latihan</h4><p>Untuk m_da = 2,5 kg_da/s dari (27,35 degC; h=60,52 kJ/kg_da) ke (13,0 degC; h=34,25 kJ/kg_da): Q_tot = 65,66 kW, Q_sen = 36,09 kW, Q_lat = 29,57 kW, dan SHR = 0,550. Latihan: berapa porsi beban laten dalam persen pada koil tersebut? (Kunci: 45,0%.)</p>
-  <h4>Batas Cakupan</h4><p>Untuk kondisi air dingin/DX spesifik pabrikan, verifikasi silang dengan lembar seleksi koil.</p>
-  <h4>Keterkaitan</h4><p>Menghubungkan psikrometri langsung dengan pemilihan kapasitas chiller pada Buku 54.</p>
-  <h4>Kesalahan umum</h4><p>Menggunakan suhu masuk–keluar air tanpa memeriksa laju kondensat saat mengaudit performa dehumidifikasi AHU.</p>
+  <h4>Tujuan</h4>
+  <p>Bedakan RH, yang membandingkan tekanan parsial uap dengan tekanan jenuh, dari derajat kejenuhan, yang membandingkan rasio kelembaban aktual W dengan rasio kelembaban jenuh W<sub>s</sub>. Definisi dan penggunaan besaran psikrometri merujuk pada [S1].</p>
+  <h4>Cakupan</h4>
+  <p>Jelaskan bahwa W menyatakan massa uap air per massa udara kering, sedangkan W<sub>s</sub> adalah nilai jenuh pada suhu dan tekanan yang sama. Derajat kejenuhan dihitung sebagai W/W<sub>s</sub>, sedangkan RH dinyatakan sebagai perbandingan tekanan uap.</p>
+  <h4>Kaitan</h4>
+  <p>Kedua ukuran sama-sama menunjukkan kedekatan udara terhadap kejenuhan, tetapi memakai pasangan besaran yang berbeda. Dalam banyak kondisi udara lembap, nilainya dapat berdekatan, namun keduanya tidak identik secara umum.</p>
+  <h4>Kedalaman</h4>
+  <p>W<sub>s</sub> bergantung pada tekanan total dan tekanan jenuh pada suhu udara, sehingga rasio W/W<sub>s</sub> tidak boleh disamakan begitu saja dengan p<sub>w</sub>/p<sub>ws</sub>. Gunakan definisi masing-masing saat membaca tabel, diagram, atau keluaran perangkat lunak.</p>
+  <h4>Contoh</h4>
+  <p>Pada 24 °C dan 50% RH, p<sub>w</sub> = 1,4926 kPa dan W = 0,00930 kg/kg. Untuk memperoleh derajat kejenuhan, bandingkan W dengan W<sub>s</sub> pada suhu serta tekanan yang sama, bukan dengan p<sub>ws</sub>.</p>
+  <h4>Visual</h4>
+  <p>Buat tabel dua kolom yang memasangkan RH dengan p<sub>w</sub>/p<sub>ws</sub> dan derajat kejenuhan dengan W/W<sub>s</sub>. Beri catatan bahwa kondisi acuan suhu dan tekanan harus ditentukan untuk membandingkan keduanya.</p>
+  <h4>Batas</h4>
+  <p>Jangan menyajikan RH dan derajat kejenuhan sebagai istilah yang saling menggantikan tanpa menjelaskan definisi yang digunakan. Perbedaan basis massa dan tekanan menjadi penting saat melakukan perhitungan rinci.</p>
+  <h4>Keterkaitan</h4>
+  <p>Subbab ini melengkapi definisi RH pada subbab A dengan ukuran berbasis rasio kelembaban. Pembedaan tersebut mendukung pemilihan variabel yang tepat dalam analisis udara lembap.</p>
   </details>
   <details>
-  <summary><h3>D. Laju Aliran Air Kondensat dan Kapasitas Drainase</h3></summary>
-  <p><strong>Catatan:</strong> Fokus subbab 8D adalah penguasaan teknis tentang laju aliran air kondensat dan kapasitas drainase untuk analisis dan desain tata udara.</p>
+  <summary><h3>D. Sensasi gerah di iklim tropis ketika suhu moderat tetapi RH tinggi</h3></summary>
   <p><strong>Brief:</strong></p>
-  <h4>Tujuan</h4><p>Pembaca mampu menjelaskan dan menerapkan prinsip menghitung debit air kondensat (L/h) yang dihasilkan koil untuk ukuran pipa drain dan P-trap yang benar.</p>
-  <h4>Poin bahasan</h4><p>Pembahasan laju aliran air kondensat dan kapasitas drainase meliputi parameter utama, mekanisme fisik, penerapan operasional pada sistem tata udara, serta rujukan ke ASHRAE Handbook Fundamentals 2021 (SI) atau McQuiston dkk. (2005).</p>
-  <h4>Definisi &amp; notasi</h4><p>m_cond = m_da * (W_1 - W_2) dalam kg/s; konversi ke L/h dengan mengalikan 3.600.</p>
-  <h4>Rumus &amp; prosedur</h4><p>1) Hitung delta_W = W_1 - W_2 (kg/kg_da). 2) Kalikan dengan m_da (kg_da/s). 3) Ubah ke L/h (rho air ~ 1 kg/L) untuk merancang pan dan P-trap.</p>
-  <h4>Contoh &amp; latihan</h4><p>Pada koil m_da = 2,5 kg_da/s dengan W_1 = 12,93 g/kg_da dan W_2 = 8,39 g/kg_da, diperoleh m_cond = 2,5*(0,00454)*3.600 = 40,92 kg/h (~40,9 L/h). Latihan: hitung laju kondensat (L/h) untuk m_da = 4,0 kg_da/s dan delta_W = 5,0 g/kg_da. (Kunci: 72,0 L/h.)</p>
-  <h4>Batas Cakupan</h4><p>Sizing kemiringan pipa drainase plumbing ada di standar instalasi pipa.</p>
-  <h4>Keterkaitan</h4><p>Menjadi syarat operasi higienis AHU di iklim tropis lembap.</p>
-  <h4>Kesalahan umum</h4><p>Tidak memasang P-trap cukup dalam pada sisi hisap (negative pressure) kipas sehingga air kondensat tersedot ke saluran udara.</p>
+  <h4>Tujuan</h4>
+  <p>Hubungkan RH tinggi pada suhu moderat dengan berkurangnya kemampuan penguapan keringat untuk membantu pelepasan panas tubuh. Pembahasan kenyamanan termal dan kondisi lingkungan merujuk pada [S3].</p>
+  <h4>Cakupan</h4>
+  <p>Jelaskan bahwa udara yang mendekati jenuh mengurangi perbedaan tekanan uap antara permukaan kulit yang basah dan udara sekitar. Akibatnya, penguapan keringat dapat berlangsung lebih lambat dan penghuni dapat merasa gerah.</p>
+  <h4>Kaitan</h4>
+  <p>Sensasi gerah tidak ditentukan oleh RH saja, melainkan juga suhu udara, kecepatan udara, radiasi termal, pakaian, dan aktivitas. Karena itu, RH tinggi perlu dibaca sebagai salah satu unsur dari kondisi termal keseluruhan.</p>
+  <h4>Kedalaman</h4>
+  <p>Bedakan rasa gerah akibat hambatan penguapan dari beban panas yang ditimbulkan suhu udara tinggi. Pergerakan udara dapat membantu penguapan dan kenyamanan, tetapi dampaknya bergantung pada suhu serta keadaan penghuni.</p>
+  <h4>Contoh</h4>
+  <p>Udara tropis yang bersuhu moderat tetapi memiliki RH tinggi dapat terasa lebih lembap dan kurang nyaman daripada yang diperkirakan dari suhu saja. Untuk menguraikan kondisi itu, catat RH bersama suhu dan, bila tersedia, kecepatan udara serta variabel kenyamanan lain.</p>
+  <h4>Visual</h4>
+  <p>Gunakan ilustrasi dua lingkungan dengan suhu serupa tetapi RH berbeda, disertai alur penguapan keringat yang lebih terbatas pada lingkungan lembap. Beri label bahwa ilustrasi tersebut menerangkan mekanisme, bukan penilaian kenyamanan yang berlaku bagi semua orang.</p>
+  <h4>Batas</h4>
+  <p>Jangan menyimpulkan bahwa satu nilai RH secara mandiri menentukan kenyamanan atau risiko kesehatan. Respons individu juga dipengaruhi pakaian, aktivitas, aklimatisasi, dan kondisi lingkungan lainnya.</p>
+  <h4>Keterkaitan</h4>
+  <p>Penjelasan sensasi gerah menunjukkan mengapa RH berguna untuk memahami pengalaman penghuni, tetapi tidak cukup sebagai satu-satunya indikator. Kebutuhan informasi tambahan dibahas pada subbab E.</p>
   </details>
   <details>
-  <summary><h3>E. Kecepatan Muka Koil dan Risiko Carryover Air</h3></summary>
-  <p><strong>Catatan:</strong> Fokus subbab 8E adalah penguasaan teknis tentang kecepatan muka koil dan risiko carryover air untuk analisis dan desain tata udara.</p>
+  <summary><h3>E. Keterbatasan menggunakan RH tunggal tanpa suhu atau rasio kelembaban</h3></summary>
   <p><strong>Brief:</strong></p>
-  <h4>Tujuan</h4><p>Pembaca mampu menjelaskan dan menerapkan prinsip membatasi face velocity udara melintasi koil dingin agar tetesan air kondensat tidak terbawa terbang masuk ke ducting.</p>
-  <h4>Poin bahasan</h4><p>Pembahasan kecepatan muka koil dan risiko carryover air meliputi parameter utama, mekanisme fisik, penerapan operasional pada sistem tata udara, serta rujukan ke ASHRAE Handbook Fundamentals 2021 (SI) atau McQuiston dkk. (2005).</p>
-  <h4>Definisi &amp; notasi</h4><p>Batas tipikal face velocity koil pendingin basah tanpa eliminator: <= 2,5 m/s (500 fpm).</p>
-  <h4>Rumus &amp; prosedur</h4><p>1) Hitung v_face = V_dot / A_coil. 2) Pastikan v_face berada di rentang 2,0–2,5 m/s. 3) Tambahkan eliminator kabut jika desain ruang sempit memaksa v_face > 2,5 m/s.</p>
-  <h4>Contoh &amp; latihan</h4><p>Koil dengan V_dot = 2,05 m3/s dan luas muka A_coil = 0,90 m2 memiliki v_face = 2,28 m/s (aman). Latihan: berapa luas muka minimum untuk V_dot = 3,5 m3/s pada batas v_face = 2,5 m/s? (Kunci: 1,40 m2.)</p>
-  <h4>Batas Cakupan</h4><p>Penurunan tekanan udara pada sisi kering vs basah mengacu pada kurva pabrikan.</p>
-  <h4>Keterkaitan</h4><p>Berkaitan langsung dengan pencegahan jamur dan korosi di saluran suplai (Buku 54).</p>
-  <h4>Kesalahan umum</h4><p>Memilih koil berukuran terlalu kecil untuk menekan biaya modal hingga air kondensat membasahi insulasi ducting.</p>
-  </details>
-  <details>
-  <summary><h3>F. Kondisi Beban Parsial dan Fenomena Sensible Only di Musim Hujan</h3></summary>
-  <p><strong>Catatan:</strong> Fokus subbab 8F adalah penguasaan teknis tentang kondisi beban parsial dan fenomena sensible only di musim hujan untuk analisis dan desain tata udara.</p>
-  <p><strong>Brief:</strong></p>
-  <h4>Tujuan</h4><p>Pembaca mampu menjelaskan dan menerapkan prinsip menjelaskan mengapa pada saat suhu udara luar turun tetapi RH tinggi (hujan tropis), termostat ruang mematikan koil terlalu cepat sehingga ruang terasa lembap dingin.</p>
-  <h4>Poin bahasan</h4><p>Pembahasan kondisi beban parsial dan fenomena sensible only di musim hujan meliputi parameter utama, mekanisme fisik, penerapan operasional pada sistem tata udara, serta rujukan ke ASHRAE Handbook Fundamentals 2021 (SI) atau McQuiston dkk. (2005).</p>
-  <h4>Definisi &amp; notasi</h4><p>Saat Q_sen turun drastis sementara Q_lat tetap tinggi, SHR ruang jatuh (<0,50) sehingga kendali suhu saja gagal menjaga kenyamanan.</p>
-  <h4>Rumus &amp; prosedur</h4><p>1) Identifikasi jam lembap dengan T_db moderat (26–28 degC) dan RH > 80%. 2) Evaluasi perlunya VFD kipas (menurunkan aliran udara untuk menurunkan ADP) atau reheat/dedicated outdoor air system (DOAS).</p>
-  <h4>Contoh &amp; latihan</h4><p>Jika T_db luar 27 degC dan RH 85%, beban sensibel dinding turun tetapi beban laten udara segar tetap tinggi. Latihan: sebutkan satu dampak menurunkan kecepatan kipas AHU pada koil pendingin. (Kunci: menurunkan suhu permukaan koil/ADP sehingga rasio dehumidifikasi meningkat.)</p>
-  <h4>Batas Cakupan</h4><p>Kontrol DDC multi-loop dan logika VFD dibahas terpadu di Buku 54.</p>
-  <h4>Keterkaitan</h4><p>Mengarah ke strategi DOAS di Bab 13 dan ruang khusus di Bab 16.</p>
-  <h4>Kesalahan umum</h4><p>Memasang satu unit AC berkapasitas terlalu besar (oversized) sehingga siklus on–off terlalu singkat untuk mengembunkan uap air.</p>
-  </details>
-</details>
-
-<details>
-<summary><h2>Bab 9: Pendinginan Evaporatif Langsung dan Tidak Langsung</h2></summary>
-<p><strong>Catatan:</strong> Bab ini menguraikan proses pendinginan hemat energi berbasis penguapan air secara adiabatik pada garis T_wb/h konstan.</p>
-  <details>
-  <summary><h3>A. Pendinginan Evaporatif Langsung (DEC) Adiabatik</h3></summary>
-  <p><strong>Catatan:</strong> Fokus subbab 9A adalah penguasaan teknis tentang pendinginan evaporatif langsung (dec) adiabatik untuk analisis dan desain tata udara.</p>
-  <p><strong>Brief:</strong></p>
-  <h4>Tujuan</h4><p>Pembaca mampu menjelaskan dan menerapkan prinsip menganalisis aliran udara melewati media basah (pad) tanpa suplai kalor eksternal sehingga T_db turun dan W naik mendekati T_wb.</p>
-  <h4>Poin bahasan</h4><p>Pembahasan pendinginan evaporatif langsung (dec) adiabatik meliputi parameter utama, mekanisme fisik, penerapan operasional pada sistem tata udara, serta rujukan ke ASHRAE Handbook Fundamentals 2021 (SI) atau McQuiston dkk. (2005).</p>
-  <h4>Definisi &amp; notasi</h4><p>Efektivitas saturasi eta_evap = (T_1 - T_2) / (T_1 - T_wb,1); umumnya 0,70–0,90 untuk media selulosa.</p>
-  <h4>Rumus &amp; prosedur</h4><p>1) Plot titik masuk (1) pada diagram. 2) Gerakkan sepanjang garis T_wb konstan ke kiri atas. 3) Hitung T_2 = T_1 - eta_evap*(T_1 - T_wb,1).</p>
-  <h4>Contoh &amp; latihan</h4><p>Pada iklim kering 40,0 degC, 20% RH (T_wb ~ 21,9 degC), dengan eta_evap = 0,80 diperoleh T_2 = 40,0 - 0,80*(40,0 - 21,9) = 25,5 degC, namun W melonjak tinggi mendekati jenuh. Latihan: berapa suhu keluar teoritis maksimum (eta = 100%) pada DEC? (Kunci: sama dengan suhu bola basah T_wb,1.)</p>
-  <h4>Batas Cakupan</h4><p>Tidak membahas sistem misting tekanan tinggi ruang terbuka.</p>
-  <h4>Keterkaitan</h4><p>Menerapkan konsep depresi bola basah dari Bab 2D.</p>
-  <h4>Kesalahan umum</h4><p>Menggunakan DEC pada area tertutup tanpa pembuangan udara (exhaust) sehingga RH ruangan naik mendekati 95%.</p>
-  </details>
-  <details>
-  <summary><h3>B. Pendinginan Evaporatif Tidak Langsung (IEC)</h3></summary>
-  <p><strong>Catatan:</strong> Fokus subbab 9B adalah penguasaan teknis tentang pendinginan evaporatif tidak langsung (iec) untuk analisis dan desain tata udara.</p>
-  <p><strong>Brief:</strong></p>
-  <h4>Tujuan</h4><p>Pembaca mampu menjelaskan dan menerapkan prinsip menjelaskan penukar kalor pelat/tabung yang memanfaatkan pendinginan evaporatif di aliran sekunder untuk mendinginkan udara primer tanpa menambah W udara primer.</p>
-  <h4>Poin bahasan</h4><p>Pembahasan pendinginan evaporatif tidak langsung (iec) meliputi parameter utama, mekanisme fisik, penerapan operasional pada sistem tata udara, serta rujukan ke ASHRAE Handbook Fundamentals 2021 (SI) atau McQuiston dkk. (2005).</p>
-  <h4>Definisi &amp; notasi</h4><p>Udara primer bergerak horizontal (W konstan) menuju kiri pada diagram; tidak ada tambahan uap air ke ruang huni.</p>
-  <h4>Rumus &amp; prosedur</h4><p>1) Semprotkan air pada sisi sekunder penukar kalor. 2) Alirkan udara primer melalui kanal kering terpisah. 3) Hitung penurunan suhu primer memakai efektivitas IEC (0,55–0,75).</p>
-  <h4>Contoh &amp; latihan</h4><p>Udara primer 40,0 degC, 20% RH didinginkan dengan IEC (eta = 0,65 terhadap T_wb = 21,9 degC) menghasilkan T_2 = 28,2 degC dengan W tetap konstan 9,19 g/kg_da. Latihan: apakah kelembapan relatif udara primer naik atau turun setelah melewati IEC? (Kunci: naik, karena T_db turun sementara W tetap.)</p>
-  <h4>Batas Cakupan</h4><p>Geometri kanal dan material polimer penukar kalor dibahas di teknologi heat exchanger.</p>
-  <h4>Keterkaitan</h4><p>Alternatif pra-pendingin sebelum koil DX di wilayah panas kering.</p>
-  <h4>Kesalahan umum</h4><p>Mengira IEC sama hematnya di kota pesisir lembap dengan depresi bola basah sangat kecil.</p>
-  </details>
-  <details>
-  <summary><h3>C. Sistem Hibrida Dua Tahap (IEC + DEC)</h3></summary>
-  <p><strong>Catatan:</strong> Fokus subbab 9C adalah penguasaan teknis tentang sistem hibrida dua tahap (iec + dec) untuk analisis dan desain tata udara.</p>
-  <p><strong>Brief:</strong></p>
-  <h4>Tujuan</h4><p>Pembaca mampu menjelaskan dan menerapkan prinsip menggabungkan pra-pendinginan sensibel IEC dengan pendinginan adiabatik DEC untuk menembus batas suhu bola basah tunggal.</p>
-  <h4>Poin bahasan</h4><p>Pembahasan sistem hibrida dua tahap (iec + dec) meliputi parameter utama, mekanisme fisik, penerapan operasional pada sistem tata udara, serta rujukan ke ASHRAE Handbook Fundamentals 2021 (SI) atau McQuiston dkk. (2005).</p>
-  <h4>Definisi &amp; notasi</h4><p>T_2,final dapat mendekati suhu titik embun awal T_dp udara luar pada kondisi iklim sangat kering.</p>
-  <h4>Rumus &amp; prosedur</h4><p>1) Lakukan langkah IEC (horizontal ke kiri) dari titik 1 ke titik 1'. 2) Karena T_1' turun pada W konstan, T_wb,1' juga turun. 3) Lanjutkan langkah DEC dari 1' menuju kurva jenuh.</p>
-  <h4>Contoh &amp; latihan</h4><p>Pada 40,0 degC, 20% RH (T_dp = 12,8 degC), gabungan IEC + DEC mampu menghasilkan udara suplai di bawah 20 degC dengan beban listrik jauh lebih rendah daripada chiller. Latihan: mengapa tahap IEC selalu diletakkan di hulu DEC, bukan sebaliknya? (Kunci: agar kelembapan udara primer tidak naik lebih dulu sebelum didinginkan sensibel.)</p>
-  <h4>Batas Cakupan</h4><p>Rekomendasi iklim terbatas pada zona kering dan semi-kering (T_wb rendah).</p>
-  <h4>Keterkaitan</h4><p>Mengintegrasikan Bab 5 dan Bab 9A–9B.</p>
-  <h4>Kesalahan umum</h4><p>Membalik urutan menjadi DEC lalu IEC sehingga suhu akhir menjadi jauh lebih hangat dan pengap.</p>
-  </details>
-  <details>
-  <summary><h3>D. Kebutuhan Air Make-Up dan Pengendalian Mineral</h3></summary>
-  <p><strong>Catatan:</strong> Fokus subbab 9D adalah penguasaan teknis tentang kebutuhan air make-up dan pengendalian mineral untuk analisis dan desain tata udara.</p>
-  <p><strong>Brief:</strong></p>
-  <h4>Tujuan</h4><p>Pembaca mampu menjelaskan dan menerapkan prinsip menghitung konsumsi air murni yang menguap plus air bleed-off untuk mencegah penumpukan kerak kapur pada media evaporatif.</p>
-  <h4>Poin bahasan</h4><p>Pembahasan kebutuhan air make-up dan pengendalian mineral meliputi parameter utama, mekanisme fisik, penerapan operasional pada sistem tata udara, serta rujukan ke ASHRAE Handbook Fundamentals 2021 (SI) atau McQuiston dkk. (2005).</p>
-  <h4>Definisi &amp; notasi</h4><p>m_evap = m_da*(W_2 - W_1); m_makeup = m_evap + m_bleed (umumnya bleed-off 10%–25% dari m_evap).</p>
-  <h4>Rumus &amp; prosedur</h4><p>1) Hitung massa air menguap m_evap (kg/h). 2) Tentukan siklus konsentrasi mineral maksimum. 3) Tambahkan bleed-off untuk memperoleh kebutuhan total pipa air bersih.</p>
-  <h4>Contoh &amp; latihan</h4><p>Untuk m_da = 2,0 kg_da/s dengan kenaikan W sebesar 5,0 g/kg_da, m_evap = 36,0 L/h; dengan bleed-off 20%, total air make-up adalah 43,2 L/h. Latihan: hitung m_evap (L/h) jika m_da = 1,5 kg_da/s dan delta_W = 4,0 g/kg_da. (Kunci: 21,6 L/h.)</p>
-  <h4>Batas Cakupan</h4><p>Pengolahan air RO/softener rinci berada di disiplin kimia air.</p>
-  <h4>Keterkaitan</h4><p>Melengkapi kelayakan teknis selain perhitungan daya listrik.</p>
-  <h4>Kesalahan umum</h4><p>Menutup katup bleed-off demi menghemat air sehingga kerak garam menyumbat media selulosa dalam beberapa minggu.</p>
-  </details>
-  <details>
-  <summary><h3>E. Risiko Legionella dan Higienitas Media Basah</h3></summary>
-  <p><strong>Catatan:</strong> Fokus subbab 9E adalah penguasaan teknis tentang risiko legionella dan higienitas media basah untuk analisis dan desain tata udara.</p>
-  <p><strong>Brief:</strong></p>
-  <h4>Tujuan</h4><p>Pembaca mampu menjelaskan dan menerapkan prinsip menyoroti batas suhu air kolam (20–45 degC) yang mendukung bakteri Legionella serta keharusan pembersihan dan pengeringan rutin.</p>
-  <h4>Poin bahasan</h4><p>Pembahasan risiko legionella dan higienitas media basah meliputi parameter utama, mekanisme fisik, penerapan operasional pada sistem tata udara, serta rujukan ke ASHRAE Handbook Fundamentals 2021 (SI) atau McQuiston dkk. (2005).</p>
-  <h4>Definisi &amp; notasi</h4><p>Pedoman higienitas: hindari stagnasi air, sediakan siklus drain otomatis, dan jadwalkan disinfeksi berkala sesuai ASHRAE 188.</p>
-  <h4>Rumus &amp; prosedur</h4><p>1) Gunakan sumber air bersih bebas kontaminasi. 2) Jadwalkan pembuangan dan pengeringan tangki harian bila sistem mati. 3) Cek keberadaan eliminator kabut pada sisi udara keluar.</p>
-  <h4>Contoh &amp; latihan</h4><p>Unit evaporatif yang mati setiap malam dengan kolam air tergenang pada 28 degC menjadi media pertumbuhan biofilm ideal. Latihan: sebutkan satu tindakan desain yang menekan risiko aerosol bakteri. (Kunci: pasang drift/mist eliminator efektif dan sistem flush/drain otomatis.)</p>
-  <h4>Batas Cakupan</h4><p>Bukan panduan medis atau sertifikasi hukum kesehatan kerja; ikuti ASHRAE Guideline 12 / Standard 188.</p>
-  <h4>Keterkaitan</h4><p>Menghubungkan desain psikrometri dengan keselamatan operasional gedung.</p>
-  <h4>Kesalahan umum</h4><p>Membiarkan air bak evaporatif bersirkulasi tanpa penggantian selama berbulan-bulan.</p>
+  <h4>Tujuan</h4>
+  <p>Jelaskan bahwa angka RH tanpa suhu tidak cukup untuk menentukan tekanan uap atau kandungan uap air, sebab tekanan jenuh berubah mengikuti suhu. Keterbatasan interpretasi dan penggunaan besaran udara lembap merujuk pada [S2].</p>
+  <h4>Cakupan</h4>
+  <p>Uraikan bahwa dua keadaan dengan RH sama dapat memiliki W dan p<sub>w</sub> berbeda apabila suhunya berbeda. Untuk menilai kandungan kelembapan, laporkan RH bersama suhu atau gunakan rasio kelembaban dengan kondisi tekanan yang diketahui.</p>
+  <h4>Kaitan</h4>
+  <p>Informasi suhu membantu menafsirkan RH, sedangkan W memudahkan perbandingan jumlah uap air per massa udara kering. Titik embun juga dapat melengkapi gambaran tentang keadaan kelembapan udara.</p>
+  <h4>Kedalaman</h4>
+  <p>Jelaskan bahwa RH merupakan ukuran relatif terhadap kejenuhan pada suhu tertentu, bukan ukuran absolut kandungan uap air. Dalam evaluasi sistem tata udara, pemilihan variabel harus mengikuti pertanyaan analisis, seperti kenyamanan, beban pelembapan, atau kontrol kondensasi.</p>
+  <h4>Contoh</h4>
+  <p>Keadaan 24 °C dan 50% RH memiliki W = 0,00930 kg/kg, sedangkan keadaan 34 °C dan 65% RH memiliki W = 0,02199 kg/kg. Perbedaan tersebut menunjukkan bahwa RH saja tidak memberikan gambaran lengkap tentang kandungan uap air.</p>
+  <h4>Visual</h4>
+  <p>Sajikan dua kartu keadaan udara yang mencantumkan suhu, RH, dan W secara berdampingan. Sorot bahwa perbandingan RH tanpa kolom suhu dan W dapat menyembunyikan perbedaan kandungan kelembapan.</p>
+  <h4>Batas</h4>
+  <p>Hindari menyimpulkan jumlah uap air hanya dari RH atau membandingkan RH dari lokasi bersuhu berbeda tanpa konteks. Untuk perhitungan yang memerlukan ketelitian, sertakan tekanan udara dan metode penentuan sifat psikrometri.</p>
+  <h4>Keterkaitan</h4>
+  <p>Subbab ini merangkum hubungan antara definisi RH, pengaruh suhu, dan rasio kelembaban yang telah dibahas sebelumnya. Pelaporan beberapa variabel secara bersamaan membuat komunikasi kondisi udara lebih jelas dan berguna.</p>
   </details>
 </details>
 
 <details>
-<summary><h2>Bab 10: Pencampuran Adiabatik Dua Aliran Udara</h2></summary>
-<p><strong>Catatan:</strong> Bab ini menurunkan hukum tuas pencampuran udara segar luar ruang (OA) dan udara balik (RA) pada kotak pencampur (mixing box).</p>
+<summary><h2>Bab 6: Titik Embun (Dew Point) dan Pembentukan Kondensasi</h2></summary>
+<p><em>Konteks bab:</em> Titik embun menghubungkan kandungan uap air di udara dengan suhu saat udara mencapai kondisi jenuh pada tekanan total tetap. Pemahaman ini membantu memperkirakan kapan kaca, pipa, atau koil akan basah dan kapan pengendalian kelembapan diperlukan.</p>
   <details>
-  <summary><h3>A. Neraca Massa dan Energi Pencampuran Adiabatik</h3></summary>
-  <p><strong>Catatan:</strong> Fokus subbab 10A adalah penguasaan teknis tentang neraca massa dan energi pencampuran adiabatik untuk analisis dan desain tata udara.</p>
-  <p><strong>Brief:</strong></p>
-  <h4>Tujuan</h4><p>Pembaca mampu menjelaskan dan menerapkan prinsip menurunkan koordinat keadaan campuran (W_m, h_m, T_m) dari fraksi aliran massa dua arus udara.</p>
-  <h4>Poin bahasan</h4><p>Pembahasan neraca massa dan energi pencampuran adiabatik meliputi parameter utama, mekanisme fisik, penerapan operasional pada sistem tata udara, serta rujukan ke ASHRAE Handbook Fundamentals 2021 (SI) atau McQuiston dkk. (2005).</p>
-  <h4>Definisi &amp; notasi</h4><p>W_m = f*W_o + (1-f)*W_r; h_m = f*h_o + (1-f)*h_r; di mana f = m_da,o / (m_da,o + m_da,r).</p>
-  <h4>Rumus &amp; prosedur</h4><p>1) Tentukan m_da udara luar dan udara balik. 2) Hitung fraksi massa f. 3) Evaluasi W_m dan h_m, lalu hitung T_m = (h_m - 2501*W_m)/(1,006 + 1,86*W_m).</p>
-  <h4>Contoh &amp; latihan</h4><p>Pencampuran 30% udara luar Jakarta (35,0 degC, 60% RH, W = 21,42 g/kg_da, h = 90,18 kJ/kg_da) dengan 70% udara balik (24,0 degC, 50% RH, W = 9,29 g/kg_da, h = 47,80 kJ/kg_da) menghasilkan W_m = 12,93 g/kg_da, h_m = 60,52 kJ/kg_da, T_m = 27,35 degC, dan RH_m = 56,7%. Latihan: hitung h_m bila fraksi udara luar dinaikkan menjadi 50%. (Kunci: 68,99 kJ/kg_da.)</p>
-  <h4>Batas Cakupan</h4><p>Asumsi kotak pencampur terisolasi sempurna (tanpa transfer kalor dinding dan tanpa kebocoran).</p>
-  <h4>Keterkaitan</h4><p>Menjadi input langsung kondisi masuk koil pada Bab 8.</p>
-  <h4>Kesalahan umum</h4><p>Merata-ratakan nilai RH secara linier (0,3*60% + 0,7*50%) yang salah karena p_ws bersifat nonlinier.</p>
+  <summary><h3>A. Definisi suhu titik embun T_dp pada tekanan total konstan</h3></summary>
+  <p><strong>Brief:</strong> Makna suhu titik embun dalam keadaan tekanan total tidak berubah.</p>
+  <h4>Tujuan</h4>
+  <p>Jelaskan T<sub>dp</sub> sebagai suhu ketika udara didinginkan pada tekanan total konstan hingga tekanan parsial uap air sama dengan tekanan uap jenuh pada suhu tersebut [S1]. Bedakan titik embun dari suhu bola kering dan kelembapan relatif agar pembaca dapat mengenali kondisi jenuh secara tepat.</p>
+  <h4>Cakupan</h4>
+  <p>Uraian mencakup pendinginan udara lembap tanpa terlebih dahulu mengubah jumlah uap airnya. Pada titik embun, kelembapan relatif mencapai 100% dan pendinginan lanjutan dapat memicu kondensasi.</p>
+  <h4>Kaitan</h4>
+  <p>Titik embun ditentukan oleh tekanan parsial uap air, bukan secara langsung oleh suhu bola kering. Karena itu, dua sampel udara bersuhu berbeda dapat memiliki titik embun sama bila kandungan uap airnya setara pada tekanan yang dibandingkan.</p>
+  <h4>Kedalaman</h4>
+  <p>Penjelasan menggunakan kesetimbangan antara uap air dalam campuran udara dan tekanan uap jenuh pada suhu acuan. Asumsi tekanan total konstan membuat perubahan keadaan dapat ditafsirkan tanpa mencampuradukkan pengaruh perubahan tekanan.</p>
+  <h4>Contoh</h4>
+  <p>Jika udara didinginkan tanpa penambahan atau penghilangan uap air, nilai T<sub>dp</sub> tetap sampai kondensasi mulai terbentuk. Setelah air mengembun dan terpisah dari udara, kandungan uap air dapat berkurang dan keadaan udara berikutnya berubah.</p>
+  <h4>Visual</h4>
+  <p>Gunakan diagram sederhana berupa sampel udara yang bergerak sepanjang jalur pendinginan hingga menyentuh garis jenuh. Tandai titik awal, T<sub>dp</sub>, dan tetesan air yang muncul setelah suhu turun lebih jauh.</p>
+  <h4>Batas</h4>
+  <p>Definisi ini mengandaikan tekanan total tetap dan keadaan cukup dekat dengan kesetimbangan termodinamika. Kondensasi nyata juga dipengaruhi kondisi permukaan, aliran udara, dan ketersediaan tempat nukleasi.</p>
+  <h4>Keterkaitan</h4>
+  <p>Definisi ini menjadi landasan untuk memperoleh titik embun dari tekanan parsial uap air pada subbab B. Penerapannya pada permukaan nyata dibahas melalui gejala pengembunan pada subbab D.</p>
   </details>
   <details>
-  <summary><h3>B. Aturan Tuas (Lever Rule) pada Diagram Psikrometri</h3></summary>
-  <p><strong>Catatan:</strong> Fokus subbab 10B adalah penguasaan teknis tentang aturan tuas (lever rule) pada diagram psikrometri untuk analisis dan desain tata udara.</p>
-  <p><strong>Brief:</strong></p>
-  <h4>Tujuan</h4><p>Pembaca mampu menjelaskan dan menerapkan prinsip memetakan posisi titik campuran M tepat pada garis lurus yang menghubungkan titik O dan R dengan perbandingan panjang jarak massa.</p>
-  <h4>Poin bahasan</h4><p>Pembahasan aturan tuas (lever rule) pada diagram psikrometri meliputi parameter utama, mekanisme fisik, penerapan operasional pada sistem tata udara, serta rujukan ke ASHRAE Handbook Fundamentals 2021 (SI) atau McQuiston dkk. (2005).</p>
-  <h4>Definisi &amp; notasi</h4><p>Panjang segmen (R–M) / panjang (R–O) = m_da,o / m_da,total.</p>
-  <h4>Rumus &amp; prosedur</h4><p>1) Plot titik R dan O pada diagram. 2) Tarik garis lurus penghubung. 3) Ukur proporsi jarak f dari titik R menuju titik O untuk menandai posisi M.</p>
-  <h4>Contoh &amp; latihan</h4><p>Dengan 30% OA dan 70% RA, titik M terletak 30% panjang garis menjauhi R menuju O. Latihan: bila M berada tepat di tengah garis R–O, berapa perbandingan aliran massa OA terhadap RA? (Kunci: 1:1 atau 50% OA dan 50% RA.)</p>
-  <h4>Batas Cakupan</h4><p>Garis lurus di diagram ASHRAE merupakan pendekatan sangat akurat pada rentang HVAC normal.</p>
-  <h4>Keterkaitan</h4><p>Mempercepat pengecekan grafis lapangan tanpa kalkulator.</p>
-  <h4>Kesalahan umum</h4><p>Mengukur jarak tuas dari titik O bukannya dari titik R untuk porsi fraksi udara luar.</p>
+  <summary><h3>B. Menghitung T_dp dari tekanan parsial uap air menggunakan korelasi ASHRAE</h3></summary>
+  <p><strong>Brief:</strong> Prosedur menghubungkan tekanan parsial uap air dengan suhu jenuh yang setara.</p>
+  <h4>Tujuan</h4>
+  <p>Uraikan cara menentukan T<sub>dp</sub> dengan mencari suhu ketika tekanan uap jenuh sama dengan tekanan parsial uap air yang diketahui, menggunakan korelasi psikrometri ASHRAE [S1]. Tegaskan bahwa tekanan dan suhu harus dinyatakan dalam satuan yang sesuai dengan bentuk korelasi yang digunakan.</p>
+  <h4>Cakupan</h4>
+  <p>Langkah perhitungan dimulai dari tekanan parsial uap air, kemudian memperoleh suhu jenuh yang bersesuaian melalui korelasi ASHRAE atau pencarian numerik. Jika masukan berupa kelembapan relatif, tekanan parsial dapat ditentukan dari hasil kali kelembapan relatif dan tekanan uap jenuh pada suhu bola kering.</p>
+  <h4>Kaitan</h4>
+  <p>Tekanan parsial uap air menjadi besaran penghubung antara keadaan udara saat ini dan kondisi jenuh pada titik embun. Pada tekanan total tertentu, tekanan parsial tersebut juga berkaitan dengan rasio kelembaban.</p>
+  <h4>Kedalaman</h4>
+  <p>Korelasi ASHRAE menggambarkan hubungan tekanan uap jenuh dan suhu, sehingga perhitungan balik dapat dilakukan dengan iterasi atau fungsi invers yang sesuai. Hasil sebaiknya dibulatkan mengikuti ketelitian data masukan, bukan dianggap lebih presisi daripada pengukuran awal.</p>
+  <h4>Contoh</h4>
+  <p>Untuk udara dengan p<sub>w</sub> = 1,4926 kPa, pencarian suhu yang menghasilkan tekanan uap jenuh setara memberikan T<sub>dp</sub> = 12,98 °C. Nilai tekanan parsial tersebut berasal dari kondisi udara 24 °C dengan kelembapan relatif 50%.</p>
+  <h4>Visual</h4>
+  <p>Tampilkan kurva tekanan uap jenuh terhadap suhu dan garis mendatar pada nilai p<sub>w</sub> yang diketahui. Titik potong garis dengan kurva menunjukkan T<sub>dp</sub> yang dicari.</p>
+  <h4>Batas</h4>
+  <p>Hasil bergantung pada konsistensi satuan, tekanan acuan, dan rentang penerapan korelasi. Jangan menafsirkan hasil hitung sebagai suhu permukaan aktual, sebab suhu permukaan harus diukur atau dihitung secara terpisah.</p>
+  <h4>Keterkaitan</h4>
+  <p>Metode ini digunakan untuk menafsirkan dua kondisi numerik pada subbab C. Hubungan antara T<sub>dp</sub> dan rasio kelembaban pada tekanan atmosfer yang sama dirangkum pada subbab E.</p>
   </details>
   <details>
-  <summary><h3>C. Pembentukan Kabut (Fogging) pada Pencampuran Udara</h3></summary>
-  <p><strong>Catatan:</strong> Fokus subbab 10C adalah penguasaan teknis tentang pembentukan kabut (fogging) pada pencampuran udara untuk analisis dan desain tata udara.</p>
-  <p><strong>Brief:</strong></p>
-  <h4>Tujuan</h4><p>Pembaca mampu menjelaskan dan menerapkan prinsip menganalisis kasus saat garis lurus penghubung O–R memotong kurva jenuh RH = 100% masuk ke daerah kabut dua fasa.</p>
-  <h4>Poin bahasan</h4><p>Pembahasan pembentukan kabut (fogging) pada pencampuran udara meliputi parameter utama, mekanisme fisik, penerapan operasional pada sistem tata udara, serta rujukan ke ASHRAE Handbook Fundamentals 2021 (SI) atau McQuiston dkk. (2005).</p>
-  <h4>Definisi &amp; notasi</h4><p>Terjadi saat udara hangat sangat lembap bercampur dengan udara sangat dingin jenuh (misalnya udara dapur atau kolam renang bertemu udara musim dingin/chiller).</p>
-  <h4>Rumus &amp; prosedur</h4><p>1) Tarik garis penghubung antara dua kondisi udara. 2) Periksa apakah ada bagian garis di sebelah kiri kurva 100% RH. 3) Bila ya, kurangi selisih suhu atau lakukan pra-pemanasan udara dingin.</p>
-  <h4>Contoh &amp; latihan</h4><p>Pencampuran udara luar dingin 2,0 degC, 90% RH (W = 3,92 g/kg_da) dengan udara ruang hangat sangat lembap 32,0 degC, 70% RH (W = 21,12 g/kg_da) rentan menembus kurva jenuh di dekat suhu tengah. Latihan: sebutkan dampak operasional munculnya kabut di dalam kotak pencampur AHU. (Kunci: air menetes membasahi filter dan memicu jamur/kerusakan fan.)</p>
-  <h4>Batas Cakupan</h4><p>Tidak mencakup simulasi penyebaran kabut di atmosfer terbuka.</p>
-  <h4>Keterkaitan</h4><p>Melengkapi Bab 4C dan Bab 16 (kolam renang dalam ruang).</p>
-  <h4>Kesalahan umum</h4><p>Mengabaikan cek garis potong kurva jenuh pada ventilasi ruang basah atau dapur komersial.</p>
+  <summary><h3>C. Contoh titik embun udara 24 °C / 50% RH (12,98 °C) dan 34 °C / 65% RH (26,48 °C)</h3></summary>
+  <p><strong>Brief:</strong> Perbandingan dua kondisi udara menunjukkan cara membaca titik embun dari suhu dan kelembapan relatif.</p>
+  <h4>Tujuan</h4>
+  <p>Gunakan dua keadaan udara terverifikasi untuk menunjukkan perhitungan titik embun melalui tekanan parsial uap air dan korelasi ASHRAE [S1]. Bandingkan hasilnya agar pembaca memahami bahwa suhu bola kering yang lebih tinggi tidak sendirian menentukan tingkat kelembapan.</p>
+  <h4>Cakupan</h4>
+  <p>Pada tekanan total 101,325 kPa, keadaan 24 °C dan 50% RH memiliki p<sub>ws</sub> = 2,9851 kPa serta p<sub>w</sub> = 1,4926 kPa. Keadaan 34 °C dan 65% RH memiliki p<sub>ws</sub> = 5,3239 kPa serta p<sub>w</sub> = 3,4605 kPa.</p>
+  <h4>Kaitan</h4>
+  <p>Hasil T<sub>dp</sub> untuk keadaan pertama adalah 12,98 °C, sedangkan untuk keadaan kedua adalah 26,48 °C. Tekanan parsial uap yang lebih besar pada keadaan kedua menjelaskan titik embunnya yang lebih tinggi.</p>
+  <h4>Kedalaman</h4>
+  <p>Untuk setiap keadaan, tekanan parsial uap diperoleh dari RH dikalikan tekanan uap jenuh pada suhu bola kering, lalu dicari suhu jenuh yang tekanannya sama dengan p<sub>w</sub>. Perhitungan ini juga menghasilkan rasio kelembaban masing-masing 0,00930 kg/kg dan 0,02199 kg/kg.</p>
+  <h4>Contoh</h4>
+  <p>Udara 24 °C / 50% RH dapat didinginkan hingga 12,98 °C sebelum mencapai jenuh, sedangkan udara 34 °C / 65% RH mencapai jenuh pada 26,48 °C. Permukaan bersuhu di bawah titik embun masing-masing berpotensi menerima kondensat apabila uap air dapat berpindah ke permukaannya.</p>
+  <h4>Visual</h4>
+  <p>Sajikan tabel dua baris berisi suhu bola kering, RH, p<sub>w</sub>, rasio kelembaban, dan T<sub>dp</sub>. Pada diagram psikrometrik, beri penanda untuk kedua keadaan dan jalur pendinginan menuju garis jenuh.</p>
+  <h4>Batas</h4>
+  <p>Angka contoh berlaku untuk tekanan total 101,325 kPa dan nilai masukan yang dinyatakan. Perubahan tekanan barometrik atau ketidakpastian sensor dapat mengubah hasil perhitungan.</p>
+  <h4>Keterkaitan</h4>
+  <p>Perbandingan ini menerapkan prosedur korelasi pada subbab B dalam bentuk yang dapat diperiksa. Selisih antara suhu udara dan titik embun menjadi petunjuk praktis untuk menilai risiko kondensasi pada subbab D.</p>
   </details>
   <details>
-  <summary><h3>D. Dampak Fraksi Udara Segar terhadap Beban Chiller Tropis</h3></summary>
-  <p><strong>Catatan:</strong> Fokus subbab 10D adalah penguasaan teknis tentang dampak fraksi udara segar terhadap beban chiller tropis untuk analisis dan desain tata udara.</p>
-  <p><strong>Brief:</strong></p>
-  <h4>Tujuan</h4><p>Pembaca mampu menjelaskan dan menerapkan prinsip mengkuantifikasi lonjakan beban laten dan total koil saat rasio ventilasi udara luar tropis dinaikkan dari 15% menjadi 30% atau 50%.</p>
-  <h4>Poin bahasan</h4><p>Pembahasan dampak fraksi udara segar terhadap beban chiller tropis meliputi parameter utama, mekanisme fisik, penerapan operasional pada sistem tata udara, serta rujukan ke ASHRAE Handbook Fundamentals 2021 (SI) atau McQuiston dkk. (2005).</p>
-  <h4>Definisi &amp; notasi</h4><p>delta_Q_OA = delta_m_da,o * (h_o - h_r).</p>
-  <h4>Rumus &amp; prosedur</h4><p>1) Hitung selisih entalpi (h_o - h_r) antara udara luar dan ruang. 2) Kalikan dengan tambahan laju aliran udara luar. 3) Bandingkan terhadap kapasitas chiller terpasang.</p>
-  <h4>Contoh &amp; latihan</h4><p>Pada contoh Jakarta (h_o = 90,18 kJ/kg_da) vs ruang (h_r = 47,80 kJ/kg_da), selisihnya 42,38 kJ/kg_da; tambahan 0,5 kg_da/s udara segar menambah beban koil sebesar 21,19 kW! Latihan: berapa beban ekstra (kW) bila 1,0 kg_da/s udara luar tropis ditambahkan langsung tanpa ERV? (Kunci: 42,38 kW.)</p>
-  <h4>Batas Cakupan</h4><p>Standar kebutuhan minimum udara segar per orang/m2 (ASHRAE 62.1) dibahas di Buku 54.</p>
-  <h4>Keterkaitan</h4><p>Menjelaskan urgensi energi recovery ventilation (ERV) pada Bab 13.</p>
-  <h4>Kesalahan umum</h4><p>Membuka damper udara luar penuh pada sistem AHU gedung tropis saat pagi hari yang ternyata sudah ber-enthalpy tinggi.</p>
+  <summary><h3>D. Gejala pengembunan pada permukaan kaca, pipa dingin, dan koil pendingin</h3></summary>
+  <p><strong>Brief:</strong> Pengembunan terjadi ketika permukaan bersentuhan dengan udara lembap dan berada di bawah titik embunnya.</p>
+  <h4>Tujuan</h4>
+  <p>Kenali gejala kondensasi pada kaca, pipa dingin, dan koil pendingin dengan membandingkan suhu permukaan terhadap titik embun udara di sekitarnya [S2]. Hubungkan tanda visual seperti kabut, tetesan, dan aliran air dengan kondisi kelembapan serta pendinginan setempat.</p>
+  <h4>Cakupan</h4>
+  <p>Pada kaca, kondensasi dapat muncul sebagai kabut atau butiran air di sisi yang bersentuhan dengan udara lembap. Pipa dingin yang tidak terisolasi dapat berkeringat, sedangkan koil pendingin dapat mengumpulkan kondensat pada sirip dan menyalurkannya ke baki pembuangan.</p>
+  <h4>Kaitan</h4>
+  <p>Pengembunan dimulai ketika suhu permukaan turun di bawah T<sub>dp</sub> udara yang menyentuhnya. Semakin besar perbedaan tersebut, semakin kuat potensi uap air berpindah ke permukaan, meskipun laju aktual juga dipengaruhi aliran udara dan perpindahan panas.</p>
+  <h4>Kedalaman</h4>
+  <p>Penilaian praktis memerlukan pengukuran suhu permukaan dan estimasi titik embun udara setempat pada waktu yang sama. Insulasi pipa, pengendalian kelembapan, dan pengelolaan drainase koil merupakan tindakan yang berbeda untuk menangani penyebab atau akibat kondensasi.</p>
+  <h4>Contoh</h4>
+  <p>Jika udara di ruang memiliki T<sub>dp</sub> 12,98 °C, kaca bersuhu 11 °C berpotensi mengalami kondensasi pada sisi yang terpapar udara tersebut. Pipa yang suhunya 8 °C juga berada di bawah titik embun itu sehingga lapisan air dapat terbentuk bila pasokan uap air dan kontak udara mencukupi.</p>
+  <h4>Visual</h4>
+  <p>Gunakan tiga ilustrasi berlabel: kabut pada kaca, tetesan di permukaan luar pipa dingin, dan air yang jatuh dari koil ke baki drainase. Tambahkan panah perbandingan T<sub>permukaan</sub> &lt; T<sub>dp</sub> untuk menjelaskan pemicu umum.</p>
+  <h4>Batas</h4>
+  <p>Kondensasi tidak dapat dipastikan hanya dari suhu udara ruang karena kondisi lapisan udara dekat permukaan dapat berbeda. Kerusakan, kebocoran, atau drainase tersumbat pada sistem memerlukan pemeriksaan tersendiri dan tidak boleh disimpulkan hanya dari adanya air.</p>
+  <h4>Keterkaitan</h4>
+  <p>Gejala yang diamati merupakan penerapan langsung definisi titik embun pada subbab A. Untuk memperkirakan risiko, nilai T<sub>dp</sub> dapat dihitung dengan pendekatan pada subbab B.</p>
   </details>
   <details>
-  <summary><h3>E. Pencampuran Tak Sempurna dan Pengaruh Damper</h3></summary>
-  <p><strong>Catatan:</strong> Fokus subbab 10E adalah penguasaan teknis tentang pencampuran tak sempurna dan pengaruh damper untuk analisis dan desain tata udara.</p>
-  <p><strong>Brief:</strong></p>
-  <h4>Tujuan</h4><p>Pembaca mampu menjelaskan dan menerapkan prinsip menganalisis risiko stratifikasi udara panas–dingin di belakang kotak pencampur akibat bukaan damper paralel vs opposed blade.</p>
-  <h4>Poin bahasan</h4><p>Pembahasan pencampuran tak sempurna dan pengaruh damper meliputi parameter utama, mekanisme fisik, penerapan operasional pada sistem tata udara, serta rujukan ke ASHRAE Handbook Fundamentals 2021 (SI) atau McQuiston dkk. (2005).</p>
-  <h4>Definisi &amp; notasi</h4><p>Pencampuran buruk menimbulkan variasi suhu >3 K di muka koil dan dapat membekukan sebagian pipa koil di iklim dingin.</p>
-  <h4>Rumus &amp; prosedur</h4><p>1) Pilih konfigurasi damper opposed-blade untuk linearitas kontrol yang lebih baik. 2) Sediakan sekat/baffle pencampur jika ruang pendek. 3) Verifikasi dengan traverse suhu di hulu koil.</p>
-  <h4>Contoh &amp; latihan</h4><p>Bila aliran udara luar 35 degC tidak bercampur merata dengan udara balik 24 degC, bagian atas koil menerima beban 33 degC sedangkan bawahnya hanya 25 degC sehingga efisiensi perpindahan kalor turun. Latihan: jenis bilah damper mana yang lebih disarankan untuk modulasi pencampuran udara, parallel atau opposed? (Kunci: opposed-blade.)</p>
-  <h4>Batas Cakupan</h4><p>Mekanika aktuator damper dan kabel DDC dibahas di Buku 54.</p>
-  <h4>Keterkaitan</h4><p>Menghubungkan teori campuran ideal ke kendala fisik kotak AHU.</p>
-  <h4>Kesalahan umum</h4><p>Memasang bukaan udara segar tepat berseberangan tanpa ruang pencampuran yang memadai sebelum koil.</p>
-  </details>
-</details>
-
-<details>
-<summary><h2>Bab 11: Garis Kondisi Ruang dan Penentuan Udara Suplai</h2></summary>
-<p><strong>Catatan:</strong> Bab ini menyatukan seluruh konsep sebelumnya untuk menentukan titik suplai udara (S) yang tepat agar ruang tetap berada di kondisi target (R).</p>
-  <details>
-  <summary><h3>A. Persamaan Sensible Heat Ratio Ruang (RSHR)</h3></summary>
-  <p><strong>Catatan:</strong> Fokus subbab 11A adalah penguasaan teknis tentang persamaan sensible heat ratio ruang (rshr) untuk analisis dan desain tata udara.</p>
-  <p><strong>Brief:</strong></p>
-  <h4>Tujuan</h4><p>Pembaca mampu menjelaskan dan menerapkan prinsip menghitung RSHR dari beban sensibel dan laten internal ruangan (penghuni, pencahayaan, peralatan, infiltrasi).</p>
-  <h4>Poin bahasan</h4><p>Pembahasan persamaan sensible heat ratio ruang (rshr) meliputi parameter utama, mekanisme fisik, penerapan operasional pada sistem tata udara, serta rujukan ke ASHRAE Handbook Fundamentals 2021 (SI) atau McQuiston dkk. (2005).</p>
-  <h4>Definisi &amp; notasi</h4><p>RSHR = Q_sen,room / (Q_sen,room + Q_lat,room).</p>
-  <h4>Rumus &amp; prosedur</h4><p>1) Kumpulkan estimasi beban sensibel dan laten ruang. 2) Hitung RSHR. 3) Plot titik R pada diagram dan tarik garis melalui R dengan kemiringan RSHR.</p>
-  <h4>Contoh &amp; latihan</h4><p>Sebuah ruang kelas memiliki Q_sen,room = 21 kW dan Q_lat,room = 9 kW sehingga RSHR = 0,700. Latihan: hitung RSHR jika beban laten penghuni naik menjadi 14 kW sementara sensibel tetap 21 kW. (Kunci: 0,600.)</p>
-  <h4>Batas Cakupan</h4><p>Metode CLTD/RTS/Heat Balance untuk menghitung beban dinding/jendela dibahas di Buku 54.</p>
-  <h4>Keterkaitan</h4><p>Menghubungkan beban ruang ke titik suplai S pada Subbab 11B.</p>
-  <h4>Kesalahan umum</h4><p>Menukar RSHR (beban ruang saja) dengan GSHR (beban ruang ditambah beban udara segar luar).</p>
-  </details>
-  <details>
-  <summary><h3>B. Grand Sensible Heat Ratio (GSHR) untuk Sistem Campuran</h3></summary>
-  <p><strong>Catatan:</strong> Fokus subbab 11B adalah penguasaan teknis tentang grand sensible heat ratio (gshr) untuk sistem campuran untuk analisis dan desain tata udara.</p>
-  <p><strong>Brief:</strong></p>
-  <h4>Tujuan</h4><p>Pembaca mampu menjelaskan dan menerapkan prinsip memasukkan beban udara luar ventilasi ke dalam rasio kalor sensibel total yang harus ditangani koil AHU.</p>
-  <h4>Poin bahasan</h4><p>Pembahasan grand sensible heat ratio (gshr) untuk sistem campuran meliputi parameter utama, mekanisme fisik, penerapan operasional pada sistem tata udara, serta rujukan ke ASHRAE Handbook Fundamentals 2021 (SI) atau McQuiston dkk. (2005).</p>
-  <h4>Definisi &amp; notasi</h4><p>GSHR = (Q_sen,room + Q_sen,OA) / (Q_tot,room + Q_tot,OA).</p>
-  <h4>Rumus &amp; prosedur</h4><p>1) Hitung beban ventilasi sensibel dan laten udara luar. 2) Jumlahkan masing-masing dengan beban ruang. 3) Gambar garis dari titik campuran M menuju ADP dengan kemiringan GSHR.</p>
-  <h4>Contoh &amp; latihan</h4><p>Ruang dengan RSHR = 0,70 ditambah ventilasi tropis (SHR udara luar ~ 0,26) menurunkan GSHR koil ke ~0,55. Latihan: mengapa GSHR pada gedung tropis selalu lebih rendah daripada RSHR? (Kunci: karena udara luar tropis membawa porsi beban laten yang sangat besar.)</p>
-  <h4>Batas Cakupan</h4><p>Hanya berlaku untuk sistem satu koil gabungan (bukan DOAS terpisah yang dibahas di Bab 13).</p>
-  <h4>Keterkaitan</h4><p>Melengkapi Bab 8C dan Bab 10D.</p>
-  <h4>Kesalahan umum</h4><p>Memilih AHU hanya berdasarkan RSHR ruangan tanpa memasukkan udara segar pada perhitungan SHR koil.</p>
-  </details>
-  <details>
-  <summary><h3>C. Effective Sensible Heat Factor (ESHF) dan Bypass Factor</h3></summary>
-  <p><strong>Catatan:</strong> Fokus subbab 11C adalah penguasaan teknis tentang effective sensible heat factor (eshf) dan bypass factor untuk analisis dan desain tata udara.</p>
-  <p><strong>Brief:</strong></p>
-  <h4>Tujuan</h4><p>Pembaca mampu menjelaskan dan menerapkan prinsip memodifikasi rumus beban ruang dengan menambahkan porsi udara luar yang melewati celah koil tanpa terkondisi (BF*OA).</p>
-  <h4>Poin bahasan</h4><p>Pembahasan effective sensible heat factor (eshf) dan bypass factor meliputi parameter utama, mekanisme fisik, penerapan operasional pada sistem tata udara, serta rujukan ke ASHRAE Handbook Fundamentals 2021 (SI) atau McQuiston dkk. (2005).</p>
-  <h4>Definisi &amp; notasi</h4><p>Q_sen,eff = Q_sen,room + BF*Q_sen,OA; Q_lat,eff = Q_lat,room + BF*Q_lat,OA; ESHF = Q_sen,eff / (Q_sen,eff + Q_lat,eff).</p>
-  <h4>Rumus &amp; prosedur</h4><p>1) Tetapkan nilai BF awal koil (misalnya 0,15). 2) Tambahkan BF*beban OA ke beban ruang. 3) Tarik garis dari titik R melalui busur ESHF untuk menemukan T_ADP langsung.</p>
-  <h4>Contoh &amp; latihan</h4><p>Jika Q_sen,room = 21 kW, Q_lat,room = 9 kW, BF = 0,15, dan Q_sen,OA = 5,5 kW, Q_lat,OA = 15,7 kW, maka Q_sen,eff = 21,83 kW, Q_lat,eff = 11,36 kW, dan ESHF = 0,658. Latihan: jika BF = 0 (koil ideal 100% kontak), sama dengan apa nilai ESHF? (Kunci: sama dengan RSHR.)</p>
-  <h4>Batas Cakupan</h4><p>Metode klasik Carrier/ASHRAE untuk seleksi koil manual; simulasi perangkat lunak juga memakai iterasi serupa.</p>
-  <h4>Keterkaitan</h4><p>Menghubungkan Bab 8B (bypass factor) ke desain titik suplai.</p>
-  <h4>Kesalahan umum</h4><p>Melupakan efek udara bypass saat beban ventilasi tropis tinggi sehingga titik ruang bergeser lebih lembap.</p>
-  </details>
-  <details>
-  <summary><h3>D. Penentuan Laju Aliran Udara Suplai (m_da) dan Delta-T</h3></summary>
-  <p><strong>Catatan:</strong> Fokus subbab 11D adalah penguasaan teknis tentang penentuan laju aliran udara suplai (m_da) dan delta-t untuk analisis dan desain tata udara.</p>
-  <p><strong>Brief:</strong></p>
-  <h4>Tujuan</h4><p>Pembaca mampu menjelaskan dan menerapkan prinsip menghitung massa udara suplai minimum yang dibutuhkan untuk menyerap beban sensibel ruang pada beda suhu (T_r - T_s).</p>
-  <h4>Poin bahasan</h4><p>Pembahasan penentuan laju aliran udara suplai (m_da) dan delta-t meliputi parameter utama, mekanisme fisik, penerapan operasional pada sistem tata udara, serta rujukan ke ASHRAE Handbook Fundamentals 2021 (SI) atau McQuiston dkk. (2005).</p>
-  <h4>Definisi &amp; notasi</h4><p>m_da = Q_sen,room / (1,006 * (T_r - T_s)) = Q_sen,eff / (1,006 * (1 - BF) * (T_r - T_ADP)).</p>
-  <h4>Rumus &amp; prosedur</h4><p>1) Tetapkan suhu suplai aman (umumnya 12–15 degC agar tidak menimbulkan cold draft). 2) Hitung m_da. 3) Konversi ke debit volumetrik V_dot = m_da*v_s.</p>
-  <h4>Contoh &amp; latihan</h4><p>Ruang dengan Q_sen,room = 21 kW, T_r = 24 degC, dan T_s = 13 degC (v_s = 0,8216 m3/kg_da) membutuhkan m_da = 21 / (1,006*11) = 1,898 kg_da/s (~1,56 m3/s). Latihan: hitung m_da bila delta_T suplai dipersempit menjadi 8 K untuk Q_sen,room = 24 kW. (Kunci: 2,98 kg_da/s.)</p>
-  <h4>Batas Cakupan</h4><p>Pemilihan ukuran diffuser dan jarak lempar (throw) dibahas di Buku 54.</p>
-  <h4>Keterkaitan</h4><p>Menutup rangkaian desain koil–ruang (Bab 8–11).</p>
-  <h4>Kesalahan umum</h4><p>Menentukan suhu suplai 8 degC pada sistem kenyamanan yang berisiko memicu kondensasi pada diffuser logam.</p>
-  </details>
-  <details>
-  <summary><h3>E. Analisis Kasus Ketika Garis RSHR Tidak Memotong Kurva Jenuh</h3></summary>
-  <p><strong>Catatan:</strong> Fokus subbab 11E adalah penguasaan teknis tentang analisis kasus ketika garis rshr tidak memotong kurva jenuh untuk analisis dan desain tata udara.</p>
-  <p><strong>Brief:</strong></p>
-  <h4>Tujuan</h4><p>Pembaca mampu menjelaskan dan menerapkan prinsip mengenali situasi beban laten sangat tinggi (RSHR < 0,55) saat garis kondisi ruang memotong sumbu bawah sebelum menyentuh kurva 100% RH.</p>
-  <h4>Poin bahasan</h4><p>Pembahasan analisis kasus ketika garis rshr tidak memotong kurva jenuh meliputi parameter utama, mekanisme fisik, penerapan operasional pada sistem tata udara, serta rujukan ke ASHRAE Handbook Fundamentals 2021 (SI) atau McQuiston dkk. (2005).</p>
-  <h4>Definisi &amp; notasi</h4><p>Menandakan pendinginan langsung saja tidak mampu menjaga kondisi R; wajib menggunakan reheat atau dehumidifikasi terpisah (desikan/DOAS).</p>
-  <h4>Rumus &amp; prosedur</h4><p>1) Perpanjang garis RSHR dari R ke kiri bawah. 2) Bila garis tidak memotong kurva jenuh (0–50 degC), nyatakan kebutuhan sistem reheat/DOAS. 3) Hitung selisih kelembapan yang harus ditarik tambahan.</p>
-  <h4>Contoh &amp; latihan</h4><p>Pada ruang arsip dingin berbeban laten tinggi dengan RSHR = 0,40, garis proses jatuh sangat curam ke bawah sehingga koil standar tidak mungkin mencapainya tanpa pembekuan atau reheat. Latihan: sebutkan dua solusi rekayasa saat garis RSHR tidak memotong kurva jenuh. (Kunci: dehumidifikasi desikan atau overcooling + reheat.)</p>
-  <h4>Batas Cakupan</h4><p>Integrasi sistem DOAS penuh dilanjutkan pada Bab 13.</p>
-  <h4>Keterkaitan</h4><p>Mencegah kesalahan desain fatal sebelum masuk ke tahap spesifikasi peralatan.</p>
-  <h4>Kesalahan umum</h4><p>Memaksakan pemilihan unit DX standar pada ruang ber-RSHR 0,45 lalu mengeluh ruang tetap lembap.</p>
+  <summary><h3>E. Kaitan tetap antara titik embun dan rasio kelembaban pada satu tekanan atmosfer</h3></summary>
+  <p><strong>Brief:</strong> Pada tekanan total tetap, hubungan antara titik embun dan rasio kelembaban bersifat tunggal untuk udara lembap.</p>
+  <h4>Tujuan</h4>
+  <p>Jelaskan bahwa pada satu tekanan atmosfer tetap, T<sub>dp</sub> menentukan tekanan parsial uap air dan karena itu menentukan rasio kelembaban secara tunggal [S1]. Bedakan hubungan ini dari perbandingan lintas tekanan, yang memerlukan perhatian pada perubahan keadaan termodinamik.</p>
+  <h4>Cakupan</h4>
+  <p>Pada titik embun, tekanan parsial uap air sama dengan tekanan uap jenuh pada T<sub>dp</sub>. Dengan tekanan total yang sama, tekanan parsial tersebut dapat dikaitkan dengan rasio massa uap air terhadap massa udara kering.</p>
+  <h4>Kaitan</h4>
+  <p>Jika tekanan atmosfer tetap, dua sampel dengan T<sub>dp</sub> sama memiliki p<sub>w</sub> dan W yang sama dalam kerangka psikrometri yang sama. Suhu bola kering atau RH keduanya masih dapat berbeda karena keduanya menggambarkan aspek keadaan udara yang lain.</p>
+  <h4>Kedalaman</h4>
+  <p>Rasio kelembaban dihitung dari tekanan parsial uap air dan tekanan total, sehingga T<sub>dp</sub> dapat dipetakan ke W melalui tekanan uap jenuh pada T<sub>dp</sub>. Keterkaitan tersebut menjadikan titik embun indikator kandungan uap air yang praktis ketika tekanan atmosfer diketahui.</p>
+  <h4>Contoh</h4>
+  <p>Pada 101,325 kPa, keadaan 24 °C / 50% RH memiliki T<sub>dp</sub> 12,98 °C dan W 0,00930 kg/kg. Keadaan 34 °C / 65% RH memiliki T<sub>dp</sub> 26,48 °C dan W 0,02199 kg/kg, selaras dengan tekanan parsial uap yang lebih besar.</p>
+  <h4>Visual</h4>
+  <p>Tampilkan kurva W terhadap T<sub>dp</sub> untuk satu tekanan atmosfer, dengan dua titik contoh diberi label. Beri catatan bahwa kurva tersebut berubah apabila tekanan total yang digunakan berbeda.</p>
+  <h4>Batas</h4>
+  <p>Hubungan tetap ini berlaku dengan tekanan total yang ditentukan dan asumsi campuran udara lembap yang digunakan dalam psikrometri. Perbandingan lokasi berketinggian berbeda perlu memasukkan tekanan barometrik setempat agar hubungan T<sub>dp</sub> dan W tidak disalahartikan.</p>
+  <h4>Keterkaitan</h4>
+  <p>Subbab ini merangkum hubungan komposisi udara yang mendasari perhitungan pada subbab B dan contoh pada subbab C. Pemahaman tersebut membantu menghubungkan pengukuran titik embun dengan risiko kondensasi yang dibahas pada subbab D.</p>
   </details>
 </details>
 
 <details>
-<summary><h2>Bab 12: Kenyamanan Termal dan Standar ANSI/ASHRAE 55-2023</h2></summary>
-<p><strong>Catatan:</strong> Bab ini mengaitkan angka psikrometri (T_db, RH, T_r, v) dengan persepsi kenyamanan manusia menurut standar internasional mutakhir.</p>
+<summary><h2>Bab 7: Suhu Bola Kering, Bola Basah Termodinamik, dan Psikrometer</h2></summary>
+<p><em>Konteks bab:</em> Bab ini membahas tiga pengukuran suhu yang membantu menjelaskan keadaan kelembapan udara: suhu bola kering, suhu bola basah termodinamik, dan suhu yang dibaca psikrometer. Pemahaman tentang perbedaan beserta sumber galatnya diperlukan agar pembacaan lapangan tidak disalahartikan saat menilai kondisi udara.</p>
   <details>
-  <summary><h3>A. Enam Faktor Utama Kenyamanan Termal</h3></summary>
-  <p><strong>Catatan:</strong> Fokus subbab 12A adalah penguasaan teknis tentang enam faktor utama kenyamanan termal untuk analisis dan desain tata udara.</p>
+  <summary><h3>A. Definisi suhu bola kering (dry-bulb) dan syarat pengukuran bebas radiasi</h3></summary>
   <p><strong>Brief:</strong></p>
-  <h4>Tujuan</h4><p>Pembaca mampu menjelaskan dan menerapkan prinsip menguraikan empat faktor lingkungan (T_a, T_mrt, RH, v) dan dua faktor personal (aktivitas met, insulasi pakaian clo).</p>
-  <h4>Poin bahasan</h4><p>Pembahasan enam faktor utama kenyamanan termal meliputi parameter utama, mekanisme fisik, penerapan operasional pada sistem tata udara, serta rujukan ke ASHRAE Handbook Fundamentals 2021 (SI) atau McQuiston dkk. (2005).</p>
-  <h4>Definisi &amp; notasi</h4><p>1 met = 58,2 W/m2 (duduk santai); 1 clo = 0,155 m2.K/W (setelan jas ringan).</p>
-  <h4>Rumus &amp; prosedur</h4><p>1) Ukur/estimasi keempat parameter lingkungan. 2) Tentukan tingkat aktivitas (met) dan pakaian (clo) penghuni. 3) Pastikan perbedaan aktivitas antar penghuni yang dirata-ratakan <= 0,1 met sesuai ASHRAE 55-2023.</p>
-  <h4>Contoh &amp; latihan</h4><p>Pekerja kantor duduk membaca (1,0 met) dan duduk mengetik/mengarsip (1,2 met) berselisih 0,2 met sehingga menurut ANSI/ASHRAE 55-2023 harus dievaluasi terpisah. Latihan: berapa nilai W/m2 untuk aktivitas 1,5 met? (Kunci: 87,3 W/m2.)</p>
-  <h4>Batas Cakupan</h4><p>Standar ASHRAE 55 tidak menggantikan persyaratan keselamatan, kesehatan medis, atau proses industri kritis.</p>
-  <h4>Keterkaitan</h4><p>Menjadi prasyarat bagi suhu operatif (Subbab 12B) dan indeks PMV–PPD (Subbab 12C).</p>
-  <h4>Kesalahan umum</h4><p>Menerapkan suhu setel kantor 22 degC ke ruang gym beraktivitas 4 met atau sebaliknya.</p>
+  <h4>Tujuan</h4>
+  <p>Menjelaskan suhu bola kering sebagai suhu udara yang dibaca sensor setelah mencapai kesetimbangan termal dengan udara di sekitarnya, tanpa pendinginan evaporatif pada sensor. Rujukan: [S1].</p>
+  <h4>Cakupan</h4>
+  <p>Uraian mencakup penempatan sensor, aliran udara di sekelilingnya, serta perlindungan dari radiasi matahari dan sumber panas radiasi lain. Sensor sebaiknya tidak menyentuh permukaan yang suhunya berbeda jauh dari udara yang hendak diukur.</p>
+  <h4>Kaitan</h4>
+  <p>Suhu bola kering, T<sub>db</sub>, merupakan salah satu koordinat dasar untuk menggambarkan keadaan udara lembap bersama rasio kelembapan dan tekanan. Nilainya juga menjadi acuan saat membandingkan pembacaan bola basah dan menentukan depresi bola basah.</p>
+  <h4>Kedalaman</h4>
+  <p>Termometer yang terkena radiasi dapat menyerap energi dan menunjukkan suhu lebih tinggi daripada udara, sedangkan kontak dengan permukaan dingin dapat menghasilkan bias ke arah sebaliknya. Pelindung radiasi yang berventilasi atau sensor teraspirasi membantu mengurangi pertukaran radiasi tanpa menghalangi aliran udara.</p>
+  <h4>Contoh</h4>
+  <p>Untuk mengukur udara luar, tempatkan sensor di lokasi teduh yang berventilasi dan jauh dari dinding panas, atap, atau buangan udara. Jika sensor diarahkan ke matahari langsung, pembacaannya tidak dapat dianggap mewakili suhu udara bebas radiasi.</p>
+  <h4>Visual</h4>
+  <p>Gunakan diagram termometer di dalam pelindung radiasi berlouver dengan panah aliran udara yang melewati sensor. Tambahkan sinar matahari yang tertahan pelindung dan permukaan panas yang diberi tanda sebagai sumber bias.</p>
+  <h4>Batas</h4>
+  <p>Suhu bola kering tidak dengan sendirinya menyatakan kandungan uap air atau kenyamanan termal. Hasilnya juga bergantung pada kondisi sensor, waktu respons, lokasi, dan mutu perlindungan dari radiasi.</p>
+  <h4>Keterkaitan</h4>
+  <p>Nilai T<sub>db</sub> menjadi titik awal untuk memahami suhu bola basah dan depresi bola basah pada subbab berikutnya. Ketelitian pengukuran ini menentukan mutu perbandingan psikrometrik yang menggunakannya.</p>
   </details>
   <details>
-  <summary><h3>B. Suhu Operatif (T_op) dan Radiasi Rata-Rata (T_mrt)</h3></summary>
-  <p><strong>Catatan:</strong> Fokus subbab 12B adalah penguasaan teknis tentang suhu operatif (t_op) dan radiasi rata-rata (t_mrt) untuk analisis dan desain tata udara.</p>
+  <summary><h3>B. Konsep suhu bola basah termodinamik melalui proses kejenuhan adiabatik</h3></summary>
   <p><strong>Brief:</strong></p>
-  <h4>Tujuan</h4><p>Pembaca mampu menjelaskan dan menerapkan prinsip menjelaskan mengapa penghuni dekat jendela kaca yang panas merasa gerah meskipun termometer dinding menunjukkan 24 degC.</p>
-  <h4>Poin bahasan</h4><p>Pembahasan suhu operatif (t_op) dan radiasi rata-rata (t_mrt) meliputi parameter utama, mekanisme fisik, penerapan operasional pada sistem tata udara, serta rujukan ke ASHRAE Handbook Fundamentals 2021 (SI) atau McQuiston dkk. (2005).</p>
-  <h4>Definisi &amp; notasi</h4><p>T_op = (T_a + T_mrt)/2 bila kecepatan udara v < 0,2 m/s (pendekatan ASHRAE 55).</p>
-  <h4>Rumus &amp; prosedur</h4><p>1) Ukur suhu bola kering udara T_a. 2) Ukur atau estimasi suhu radiasi rata-rata T_mrt dengan globe thermometer. 3) Hitung rata-rata T_op untuk menilai kenyamanan sejati.</p>
-  <h4>Contoh &amp; latihan</h4><p>Pada ruang kerja T_a = 24,0 degC dekat dinding kaca bersuhu radiasi efektif T_mrt = 28,0 degC (v < 0,2 m/s), diperoleh T_op = 26,0 degC. Latihan: hitung T_op jika T_a = 23,0 degC dan T_mrt = 25,0 degC pada v = 0,1 m/s. (Kunci: 24,0 degC.)</p>
-  <h4>Batas Cakupan</h4><p>Untuk v >= 0,2 m/s gunakan pembobotan koefisien radiasi vs konveksi sesuai Lampiran A ASHRAE 55-2023.</p>
-  <h4>Keterkaitan</h4><p>Menjelaskan efek selubung gedung pada beban kenyamanan ruang.</p>
-  <h4>Kesalahan umum</h4><p>Menilai kenyamanan ruangan hanya dari pembacaan termostat udara tanpa mempertimbangkan suhu kaca jendela.</p>
+  <h4>Tujuan</h4>
+  <p>Menguraikan suhu bola basah termodinamik sebagai suhu akhir udara yang mencapai kejenuhan melalui pertukaran massa dan energi dalam proses kejenuhan adiabatik ideal. Rujukan: [S1].</p>
+  <h4>Cakupan</h4>
+  <p>Proses ideal dibayangkan berlangsung dalam ruang terisolasi secara termal, dengan air cair tersedia untuk menguap ke aliran udara. Penguapan menambah uap air dan mengambil energi dari udara serta air, sehingga suhu campuran berubah menuju keadaan jenuh.</p>
+  <h4>Kaitan</h4>
+  <p>Suhu bola basah termodinamik menghubungkan suhu, kandungan uap air, dan tekanan dalam neraca energi proses kejenuhan. Konsep ini menjadi landasan untuk memahami mengapa penguapan dapat mendinginkan udara yang belum jenuh.</p>
+  <h4>Kedalaman</h4>
+  <p>Dalam proses ideal, keadaan akhir ditentukan oleh neraca energi dan massa, bukan sekadar oleh suhu sesaat pada permukaan sensor. Pada tekanan tertentu, suhu bola basah termodinamik umumnya tidak melebihi suhu bola kering untuk udara tak jenuh, dan keduanya bertemu saat udara jenuh.</p>
+  <h4>Contoh</h4>
+  <p>Udara tak jenuh yang bersentuhan dengan air dapat mengalami penguapan, sementara energi yang dibutuhkan untuk penguapan menurunkan suhu udara. Jika udara awal lebih kering, potensi penguapan dan pendinginan evaporatif umumnya lebih besar.</p>
+  <h4>Visual</h4>
+  <p>Tampilkan ruang kejenuhan adiabatik dengan udara masuk tak jenuh, aliran air, dan udara keluar jenuh pada suhu akhir yang diberi label suhu bola basah termodinamik. Sertakan panah uap air menuju aliran udara dan penanda bahwa tidak ada panas yang masuk dari lingkungan.</p>
+  <h4>Batas</h4>
+  <p>Model kejenuhan adiabatik adalah konsep termodinamik ideal dan tidak identik dengan semua proses nyata di dalam alat ukur. Perpindahan panas ke dinding, kebocoran, dan keterbatasan waktu kontak dapat menggeser keadaan akhir dari kondisi ideal.</p>
+  <h4>Keterkaitan</h4>
+  <p>Konsep ini menjadi pembanding untuk suhu bola basah yang dibaca menggunakan psikrometer. Perbedaan keduanya dibahas dengan memperhatikan kondisi aliran udara, sumbu sensor, dan proses penguapan pada alat.</p>
   </details>
   <details>
-  <summary><h3>C. Indeks PMV dan PPD (Model Fanger)</h3></summary>
-  <p><strong>Catatan:</strong> Fokus subbab 12C adalah penguasaan teknis tentang indeks pmv dan ppd (model fanger) untuk analisis dan desain tata udara.</p>
+  <summary><h3>C. Perbedaan suhu bola basah termodinamik dan bola basah alat ukur (sling psychrometer)</h3></summary>
   <p><strong>Brief:</strong></p>
-  <h4>Tujuan</h4><p>Pembaca mampu menjelaskan dan menerapkan prinsip memetakan skala sensasi termal 7 titik PMV (-3 dingin hingga +3 panas) ke persentase penghuni tak puas (PPD).</p>
-  <h4>Poin bahasan</h4><p>Pembahasan indeks pmv dan ppd (model fanger) meliputi parameter utama, mekanisme fisik, penerapan operasional pada sistem tata udara, serta rujukan ke ASHRAE Handbook Fundamentals 2021 (SI) atau McQuiston dkk. (2005).</p>
-  <h4>Definisi &amp; notasi</h4><p>Zona kenyamanan tipikal ASHRAE 55: -0,5 <= PMV <= +0,5 yang setara dengan PPD <= 10%.</p>
-  <h4>Rumus &amp; prosedur</h4><p>1) Masukkan enam parameter kenyamanan ke persamaan Fanger atau kalkulator resmi ASHRAE 55. 2) Periksa nilai PMV dan PPD. 3) Sesuaikan T_op atau kecepatan udara hingga PPD <= 10%.</p>
-  <h4>Contoh &amp; latihan</h4><p>Bahkan pada kondisi termal paling ideal (PMV = 0), PPD minimum adalah 5% karena variasi biologis antarmanusia. Latihan: berapa batas maksimum PMV (nilai mutlak) agar PPD tetap <= 10%? (Kunci: 0,5.)</p>
-  <h4>Batas Cakupan</h4><p>Hanya berlaku bagi penghuni dengan pakaian dan aktivitas seragam pada kondisi tunak (steady state).</p>
-  <h4>Keterkaitan</h4><p>Dibandingkan dengan model adaptif pada Subbab 12E.</p>
-  <h4>Kesalahan umum</h4><p>Menargetkan 0% ketidakpuasan (mustahil secara statistik) dengan terus menurunkan suhu setel AC hingga pemborosan listrik terjadi.</p>
+  <h4>Tujuan</h4>
+  <p>Membedakan suhu bola basah termodinamik, yang didefinisikan melalui proses kejenuhan adiabatik, dari suhu bola basah yang diperoleh melalui termometer bersumbu basah pada psikrometer. Rujukan: [S1].</p>
+  <h4>Cakupan</h4>
+  <p>Sling psychrometer memiliki satu termometer bersumbu kering dan satu termometer bersumbu basah yang dibasahi air bersih. Alat diputar agar udara mengalir melewati kedua sensor, lalu pembacaan dilakukan setelah suhu cukup stabil.</p>
+  <h4>Kaitan</h4>
+  <p>Termometer bersumbu basah mendingin karena penguapan, sedangkan suhu bola basah termodinamik berasal dari keadaan akhir proses ideal. Dalam praktik, pembacaan alat dapat mendekati nilai termodinamik jika aliran udara memadai, sumbu basah terpasang baik, dan pertukaran radiasi serta panas lain terkendali.</p>
+  <h4>Kedalaman</h4>
+  <p>Kecepatan relatif udara, kebersihan dan kelembapan sumbu, mutu air, serta waktu pembacaan memengaruhi hasil psikrometer. Radiasi atau panas dari tangan dan benda sekitar dapat mengganggu kesetimbangan termal sensor, sehingga pembacaan alat tidak boleh otomatis dianggap sama dengan nilai ideal.</p>
+  <h4>Contoh</h4>
+  <p>Pada pengukuran lapangan, basahi sumbu secara merata, putar alat dengan cara yang aman, lalu tunggu hingga pembacaan stabil sebelum mencatat kedua suhu. Jika sumbu kering di satu bagian atau aliran udara terlalu lemah, suhu bola basah dapat terbaca lebih tinggi daripada yang diharapkan.</p>
+  <h4>Visual</h4>
+  <p>Gambarkan sling psychrometer dengan dua termometer, label “bola kering” dan “bola basah”, sumbu basah, serta panah aliran udara akibat gerakan alat. Buat inset terpisah yang menunjukkan ruang kejenuhan adiabatik untuk menegaskan bahwa alat dan proses ideal merupakan dua hal berbeda.</p>
+  <h4>Batas</h4>
+  <p>Pembacaan psikrometer tidak langsung memberikan kelembapan relatif tanpa menggunakan hubungan psikrometrik yang sesuai dengan tekanan dan jenis alat. Nilai yang dihitung dapat menyimpang jika prosedur, kondisi sumbu, atau ventilasi tidak memenuhi petunjuk alat.</p>
+  <h4>Keterkaitan</h4>
+  <p>Selisih antara suhu bola kering dan pembacaan bola basah menghasilkan depresi bola basah yang dibahas berikutnya. Keandalan selisih tersebut bergantung pada mutu kedua pembacaan, bukan hanya pada termometer bola basah.</p>
   </details>
   <details>
-  <summary><h3>D. Kecepatan Udara Tinggi (Elevated Air Speed) untuk Hemat Energi</h3></summary>
-  <p><strong>Catatan:</strong> Fokus subbab 12D adalah penguasaan teknis tentang kecepatan udara tinggi (elevated air speed) untuk hemat energi untuk analisis dan desain tata udara.</p>
+  <summary><h3>D. Arti fisik depresi bola basah (selisih T_db dan T_wb) sebagai penanda kekeringan udara</h3></summary>
   <p><strong>Brief:</strong></p>
-  <h4>Tujuan</h4><p>Pembaca mampu menjelaskan dan menerapkan prinsip memanfaatkan kipas langit-langit (ceiling fan) untuk menggeser batas suhu kenyamanan lebih tinggi di negara tropis.</p>
-  <h4>Poin bahasan</h4><p>Pembahasan kecepatan udara tinggi (elevated air speed) untuk hemat energi meliputi parameter utama, mekanisme fisik, penerapan operasional pada sistem tata udara, serta rujukan ke ASHRAE Handbook Fundamentals 2021 (SI) atau McQuiston dkk. (2005).</p>
-  <h4>Definisi &amp; notasi</h4><p>Kenaikan kecepatan udara dari 0,1 m/s ke 0,8 m/s dapat mengimbangi kenaikan suhu udara sekitar 2–3 K pada PMV yang sama.</p>
-  <h4>Rumus &amp; prosedur</h4><p>1) Naikkan suhu setel AC (misalnya dari 23 degC menjadi 26 degC). 2) Tambah aliran udara lokal terarah 0,5–0,8 m/s dengan ceiling fan. 3) Verifikasi batas draft lokal agar tidak mengganggu kertas kerja.</p>
-  <h4>Contoh &amp; latihan</h4><p>Pada kantor tropis dengan v = 0,6 m/s dan pakaian 0,5 clo, penghuni tetap nyaman pada 26,0 degC sehingga kebutuhan daya kompresor AC turun signifikan. Latihan: mengapa kipas angin membantu pada suhu ruang 26 degC? (Kunci: meningkatkan perpindahan kalor konveksi dan penguapan keringat kulit.)</p>
-  <h4>Batas Cakupan</h4><p>Tidak efektif di atas suhu kulit (~35 degC) saat udara panas justru mempercepat perolehan kalor.</p>
-  <h4>Keterkaitan</h4><p>Strategi kunci efisiensi energi bangunan di Indonesia.</p>
-  <h4>Kesalahan umum</h4><p>Mengarahkan semburan diffuser dingin tepat ke tengkuk pekerja yang diam sehingga menimbulkan keluhan kaku/draft.</p>
+  <h4>Tujuan</h4>
+  <p>Menjelaskan depresi bola basah, yaitu selisih antara suhu bola kering dan suhu bola basah, sebagai petunjuk kualitatif tentang kemampuan udara menerima uap air melalui penguapan. Rujukan: [S2].</p>
+  <h4>Cakupan</h4>
+  <p>Depresi bola basah dinyatakan sebagai T<sub>db</sub> − T<sub>wb</sub> dan tidak boleh tertukar dengan suhu titik embun atau rasio kelembapan. Besarnya selisih perlu ditafsirkan bersama tekanan, metode pengukuran, dan keadaan udara setempat.</p>
+  <h4>Kaitan</h4>
+  <p>Pada kondisi tekanan yang sama, selisih kecil umumnya menunjukkan udara lebih dekat ke jenuh, sedangkan selisih lebih besar mengindikasikan potensi penguapan yang lebih tinggi. Hubungan ini berguna untuk membaca kecenderungan kekeringan, tetapi tidak menggantikan perhitungan sifat psikrometrik.</p>
+  <h4>Kedalaman</h4>
+  <p>Ketika udara tak jenuh menerima uap melalui penguapan, energi yang diperlukan cenderung menurunkan suhu permukaan basah. Udara yang lebih kering biasanya mendukung penguapan lebih besar dan penurunan suhu sensor basah yang lebih nyata, selama kondisi aliran dan pengukuran sebanding.</p>
+  <h4>Contoh</h4>
+  <p>Jika dua pengukuran pada tekanan sebanding memiliki T<sub>db</sub> yang sama, pembacaan T<sub>wb</sub> yang lebih rendah menghasilkan depresi lebih besar dan menandakan udara relatif lebih mampu menerima penguapan. Kesimpulan itu bersifat kualitatif sampai keadaan udara dihitung menggunakan data psikrometrik yang memadai.</p>
+  <h4>Visual</h4>
+  <p>Buat dua pasang termometer dengan T<sub>db</sub> sama, tetapi T<sub>wb</sub> berbeda, lalu tandai panah selisih T<sub>db</sub> − T<sub>wb</sub>. Beri keterangan bahwa panah yang lebih panjang menunjukkan depresi lebih besar, bukan nilai kelembapan relatif secara langsung.</p>
+  <h4>Batas</h4>
+  <p>Depresi bola basah bukan ukuran universal kekeringan yang bebas dari tekanan dan galat alat. Sumbu basah yang buruk atau ventilasi kurang dapat mengecilkan selisih terukur dan menghasilkan tafsir keliru.</p>
+  <h4>Keterkaitan</h4>
+  <p>Subbab ini menghubungkan pembacaan dua termometer dengan penafsiran kondisi udara. Subbab berikutnya membahas sumber galat lapangan yang dapat mengubah depresi bola basah sebelum digunakan untuk analisis.</p>
   </details>
   <details>
-  <summary><h3>E. Model Adaptif untuk Bangunan Berventilasi Alami</h3></summary>
-  <p><strong>Catatan:</strong> Fokus subbab 12E adalah penguasaan teknis tentang model adaptif untuk bangunan berventilasi alami untuk analisis dan desain tata udara.</p>
+  <summary><h3>E. Sumber galat umum pembacaan psikrometer di lapangan dan cara menghindarinya</h3></summary>
   <p><strong>Brief:</strong></p>
-  <h4>Tujuan</h4><p>Pembaca mampu menjelaskan dan menerapkan prinsip menjelaskan zona kenyamanan dinamis pada gedung tanpa AC aktif berdasarkan suhu rata-rata luar ruang (T_pma,out).</p>
-  <h4>Poin bahasan</h4><p>Pembahasan model adaptif untuk bangunan berventilasi alami meliputi parameter utama, mekanisme fisik, penerapan operasional pada sistem tata udara, serta rujukan ke ASHRAE Handbook Fundamentals 2021 (SI) atau McQuiston dkk. (2005).</p>
-  <h4>Definisi &amp; notasi</h4><p>Berlaku pada ruang yang dapat dikondisikan secara alami oleh penghuni (jendela dapat dibuka, 10 <= T_pma,out <= 33,5 degC); ASHRAE 55-2023 memperluasnya ke gedung ber-AC selama AC sedang mati.</p>
-  <h4>Rumus &amp; prosedur</h4><p>1) Hitung suhu rata-rata berjalan luar ruang T_pma,out. 2) Cek rentang 80% atau 90% acceptability pada grafik adaptif ASHRAE 55. 3) Desain bukaan jendela dan peneduh surya agar suhu ruang tetap di pita tersebut.</p>
-  <h4>Contoh &amp; latihan</h4><p>Pada T_pma,out = 28,0 degC (iklim tropis), batas tengah suhu operatif adaptif lebih tinggi (~26,5 degC) dibandingkan ruang ber-AC tertutup kaku. Latihan: syarat utama apa agar gedung ber-AC boleh memakai model adaptif menurut ASHRAE 55-2023? (Kunci: sistem pendingin mekanis sedang tidak dijalankan.)</p>
-  <h4>Batas Cakupan</h4><p>Tidak mencakup bangunan tertutup rapat dengan jendela terkunci permanen.</p>
-  <h4>Keterkaitan</h4><p>Melengkapi pilihan desain arsitektur hijau di luar HVAC mekanis.</p>
-  <h4>Kesalahan umum</h4><p>Menggunakan pita kenyamanan sempit musim dingin negara subtropis (20–22 degC) di seluruh gedung di Indonesia.</p>
-  </details>
-</details>
-
-<details>
-<summary><h2>Bab 13: Pemulihan Energi Udara dan Sistem DOAS</h2></summary>
-<p><strong>Catatan:</strong> Bab ini menerapkan psikrometri pada teknologi pemulihan panas/kelembapan (ERV/HRV) dan Dedicated Outdoor Air System (DOAS) yang krusial di iklim tropis.</p>
-  <details>
-  <summary><h3>A. Heat Recovery Ventilator (HRV) — Pemulihan Sensibel</h3></summary>
-  <p><strong>Catatan:</strong> Fokus subbab 13A adalah penguasaan teknis tentang heat recovery ventilator (hrv) — pemulihan sensibel untuk analisis dan desain tata udara.</p>
-  <p><strong>Brief:</strong></p>
-  <h4>Tujuan</h4><p>Pembaca mampu menjelaskan dan menerapkan prinsip menganalisis penukar kalor pelat tanpa perpindahan uap air untuk mendinginkan udara luar panas menggunakan udara buang (exhaust).</p>
-  <h4>Poin bahasan</h4><p>Pembahasan heat recovery ventilator (hrv) — pemulihan sensibel meliputi parameter utama, mekanisme fisik, penerapan operasional pada sistem tata udara, serta rujukan ke ASHRAE Handbook Fundamentals 2021 (SI) atau McQuiston dkk. (2005).</p>
-  <h4>Definisi &amp; notasi</h4><p>Efektivitas sensibel: eps_s = (T_o - T_s,oa) / (T_o - T_ea); W_s,oa = W_o (konstan).</p>
-  <h4>Rumus &amp; prosedur</h4><p>1) Identifikasi suhu udara luar (T_o) dan udara buang ruang (T_ea). 2) Kalikan selisih suhu dengan eps_s (0,60–0,75). 3) Hitung penghematan sensibel Q_saved = m_da,o*1,006*(T_o - T_s,oa).</p>
-  <h4>Contoh &amp; latihan</h4><p>Jika T_o = 35,0 degC, T_ea = 24,0 degC, dan eps_s = 0,70, maka udara luar turun ke T_s,oa = 27,3 degC, namun W tetap tinggi 21,42 g/kg_da. Latihan: berapa penghematan sensibel untuk 1,0 kg_da/s dengan eps_s = 0,70? (Kunci: 7,75 kW.)</p>
-  <h4>Batas Cakupan</h4><p>Di iklim tropis lembap, HRV sensibel hanya memangkas sebagian kecil beban total karena beban laten tidak ikut dipulihkan.</p>
-  <h4>Keterkaitan</h4><p>Dibandingkan langsung dengan ERV entalpi total pada Subbab 13B.</p>
-  <h4>Kesalahan umum</h4><p>Membeli HRV sensibel murni untuk gedung tropis pesisir dengan harapan penghematan energi sama seperti ERV.</p>
-  </details>
-  <details>
-  <summary><h3>B. Energy Recovery Ventilator (ERV) — Pemulihan Entalpi Total</h3></summary>
-  <p><strong>Catatan:</strong> Fokus subbab 13B adalah penguasaan teknis tentang energy recovery ventilator (erv) — pemulihan entalpi total untuk analisis dan desain tata udara.</p>
-  <p><strong>Brief:</strong></p>
-  <h4>Tujuan</h4><p>Pembaca mampu menjelaskan dan menerapkan prinsip menganalisis roda entalpi (enthalpy wheel) dan membran polimer yang memindahkan kalor sensibel sekaligus uap air (laten) dari udara luar ke udara buang.</p>
-  <h4>Poin bahasan</h4><p>Pembahasan energy recovery ventilator (erv) — pemulihan entalpi total meliputi parameter utama, mekanisme fisik, penerapan operasional pada sistem tata udara, serta rujukan ke ASHRAE Handbook Fundamentals 2021 (SI) atau McQuiston dkk. (2005).</p>
-  <h4>Definisi &amp; notasi</h4><p>Efektivitas entalpi total: eps_t = (h_o - h_s,oa) / (h_o - h_ea); tipikal 0,65–0,80.</p>
-  <h4>Rumus &amp; prosedur</h4><p>1) Hitung entalpi udara luar (h_o) dan udara buang (h_ea). 2) Hitung entalpi udara keluar ERV: h_s,oa = h_o - eps_t*(h_o - h_ea). 3) Hitung penghematan daya chiller Q_saved = m_da,o*(h_o - h_s,oa).</p>
-  <h4>Contoh &amp; latihan</h4><p>Pada kondisi Jakarta (h_o = 90,18 kJ/kg_da) dan udara buang (h_ea = 47,80 kJ/kg_da) dengan eps_t = 0,75, entalpi udara segar turun ke h_s,oa = 58,40 kJ/kg_da. Untuk m_da,o = 1,0 kg_da/s, energi yang dihemat mencapai 31,79 kW (~4 kali lipat HRV!). Latihan: hitung Q_saved (kW) jika eps_t = 0,70 pada aliran 1,0 kg_da/s yang sama. (Kunci: 29,67 kW.)</p>
-  <h4>Batas Cakupan</h4><p>Evaluasi risiko cross-contamination (kebocoran udara buang toilet ke udara segar) wajib dilakukan melalui purge sector.</p>
-  <h4>Keterkaitan</h4><p>Langsung mengurangi ukuran chiller di Buku 54.</p>
-  <h4>Kesalahan umum</h4><p>Memasang ERV pada aliran udara buang dapur berminyak atau laboratorium kimia yang korosif.</p>
-  </details>
-  <details>
-  <summary><h3>C. Konsep Dedicated Outdoor Air System (DOAS)</h3></summary>
-  <p><strong>Catatan:</strong> Fokus subbab 13C adalah penguasaan teknis tentang konsep dedicated outdoor air system (doas) untuk analisis dan desain tata udara.</p>
-  <p><strong>Brief:</strong></p>
-  <h4>Tujuan</h4><p>Pembaca mampu menjelaskan dan menerapkan prinsip memisahkan penanganan beban laten ventilasi udara luar (unit DOAS) dari penanganan beban sensibel ruangan (chilled beam, FCU, atau VRF).</p>
-  <h4>Poin bahasan</h4><p>Pembahasan konsep dedicated outdoor air system (doas) meliputi parameter utama, mekanisme fisik, penerapan operasional pada sistem tata udara, serta rujukan ke ASHRAE Handbook Fundamentals 2021 (SI) atau McQuiston dkk. (2005).</p>
-  <h4>Definisi &amp; notasi</h4><p>Koil DOAS didinginkan hingga T_dp,supply <= T_dp,room (misalnya 12–13 degC jenuh) agar udara segar masuk dalam keadaan cukup kering.</p>
-  <h4>Rumus &amp; prosedur</h4><p>1) Hitung aliran udara segar ventilasi saja. 2) Pilih koil DOAS yang sanggup mengondisikan udara dari titik luar tropis ke titik embun target. 3) Gunakan FCU/VRF sensibel kering untuk sisanya.</p>
-  <h4>Contoh &amp; latihan</h4><p>Dengan DOAS memasok 100% udara segar ter-dehumidifikasi (T_dp = 11,4 degC), unit VRF ruang bekerja pada SHR mendekati 1,0 tanpa risiko meneteskan air. Latihan: sebutkan satu keuntungan memisahkan beban laten ke DOAS. (Kunci: kontrol kelembapan ruang menjadi akurat meski beban sensibel ruang rendah.)</p>
-  <h4>Batas Cakupan</h4><p>Kontrol aliran VRF/chilled beam terperinci dibahas di Buku 54.</p>
-  <h4>Keterkaitan</h4><p>Solusi ideal untuk kasus RSHR sangat rendah pada Bab 11E.</p>
-  <h4>Kesalahan umum</h4><p>Mengirim udara segar DOAS pada 18 degC, 85% RH (terlalu lembap) ke ruang kerja dengan asumsi sudah terasa cukup sejuk.</p>
-  </details>
-  <details>
-  <summary><h3>D. Wrap-Around Heat Pipe untuk Peningkatan Dehumidifikasi</h3></summary>
-  <p><strong>Catatan:</strong> Fokus subbab 13D adalah penguasaan teknis tentang wrap-around heat pipe untuk peningkatan dehumidifikasi untuk analisis dan desain tata udara.</p>
-  <p><strong>Brief:</strong></p>
-  <h4>Tujuan</h4><p>Pembaca mampu menjelaskan dan menerapkan prinsip memanfaatkan heat pipe pasif di sekeliling koil pendingin: sisi hulu melakukan pra-pendinginan sensibel, sisi hilir melakukan pemanasan ulang sensibel gratis.</p>
-  <h4>Poin bahasan</h4><p>Pembahasan wrap-around heat pipe untuk peningkatan dehumidifikasi meliputi parameter utama, mekanisme fisik, penerapan operasional pada sistem tata udara, serta rujukan ke ASHRAE Handbook Fundamentals 2021 (SI) atau McQuiston dkk. (2005).</p>
-  <h4>Definisi &amp; notasi</h4><p>Efek bersih: beban sensibel koil berkurang sehingga suhu permukaan koil lebih rendah dan rasio dehumidifikasi meningkat tanpa pemanas listrik.</p>
-  <h4>Rumus &amp; prosedur</h4><p>1) Tempatkan seksi evaporator heat pipe di hulu koil dingin dan kondensor di hilir. 2) Plot penurunan T sensibel sebelum koil dan kenaikan T sensibel sesudah koil. 3) Hitung penurunan energi reheat.</p>
-  <h4>Contoh &amp; latihan</h4><p>Pra-pendinginan 4 K di hulu dan pemanasan ulang gratis 4 K di hilir menggeser kapasitas pendinginan koil sebesar ~4 kW per kg_da/s dari sensibel ke laten tanpa tambahan listrik. Latihan: apakah heat pipe wrap-around memerlukan pompa atau kompresor? (Kunci: tidak, bekerja pasif berdasarkan siklus penguapan–kondensasi gravitasi/kapiler.)</p>
-  <h4>Batas Cakupan</h4><p>Batas instalasi menuntut orientasi tabung horizontal/miring sesuai instruksi pabrikan.</p>
-  <h4>Keterkaitan</h4><p>Pelengkap Bab 5C (alternatif reheat hemat energi).</p>
-  <h4>Kesalahan umum</h4><p>Memasang heat pipe wrap-around terbalik sehingga arah aliran kalor melawan fungsi pra-pendinginan.</p>
-  </details>
-  <details>
-  <summary><h3>E. Evaluasi Ekonomi Sederhana Pemulihan Energi</h3></summary>
-  <p><strong>Catatan:</strong> Fokus subbab 13E adalah penguasaan teknis tentang evaluasi ekonomi sederhana pemulihan energi untuk analisis dan desain tata udara.</p>
-  <p><strong>Brief:</strong></p>
-  <h4>Tujuan</h4><p>Pembaca mampu menjelaskan dan menerapkan prinsip membandingkan penghematan energi tahunan (kWh) terhadap biaya investasi tambahan ERV dalam tahun pengembalian sederhana (simple payback).</p>
-  <h4>Poin bahasan</h4><p>Pembahasan evaluasi ekonomi sederhana pemulihan energi meliputi parameter utama, mekanisme fisik, penerapan operasional pada sistem tata udara, serta rujukan ke ASHRAE Handbook Fundamentals 2021 (SI) atau McQuiston dkk. (2005).</p>
-  <h4>Definisi &amp; notasi</h4><p>Payback (tahun) = Biaya Tambahan ERV / (Penghematan kWh/tahun * Tarif Listrik).</p>
-  <h4>Rumus &amp; prosedur</h4><p>1) Estimasi rata-rata jam operasi per tahun (misalnya 3.000 jam/tahun kantor). 2) Konversi penghematan termal ke listrik melalui COP chiller (misalnya 4,0). 3) Hitung waktu balik modal.</p>
-  <h4>Contoh &amp; latihan</h4><p>Jika ERV menghemat termal 31,8 kW (daya listrik ~7,95 kW pada COP 4,0) selama 3.000 jam/tahun, penghematannya 23.850 kWh/tahun (~Rp35,8 juta/tahun pada Rp1.500/kWh). Latihan: hitung payback sederhana bila tambahan biaya ERV adalah Rp107,4 juta. (Kunci: 3,0 tahun.)</p>
-  <h4>Batas Cakupan</h4><p>Analisis NPV/IRR dan proyeksi tarif energi menyeluruh ada di Buku 35.</p>
-  <h4>Keterkaitan</h4><p>Menjembatani analisis teknis psikrometri dengan keputusan investasi gedung.</p>
-  <h4>Kesalahan umum</h4><p>Menghitung payback memakai beban jam puncak 35 degC sepanjang 8.760 jam/tahun tanpa faktor profil cuaca.</p>
+  <h4>Tujuan</h4>
+  <p>Mengenali penyebab umum galat pembacaan psikrometer di lapangan dan memilih langkah praktis untuk mengurangi pengaruhnya. Rujukan: [S2].</p>
+  <h4>Cakupan</h4>
+  <p>Sumber galat meliputi sumbu basah yang kotor, kering, atau tidak terpasang rapat; air yang tidak sesuai; ventilasi yang kurang; serta paparan radiasi dan panas dari operator. Kesalahan membaca skala, pencatatan sebelum stabil, dan penggunaan tabel yang tidak sesuai juga dapat memengaruhi hasil.</p>
+  <h4>Kaitan</h4>
+  <p>Galat pada termometer bola kering atau bola basah mengubah depresi bola basah dan perhitungan sifat udara yang mengikutinya. Karena itu, pemeriksaan alat dan pencatatan prosedur merupakan bagian dari interpretasi psikrometrik, bukan sekadar pekerjaan persiapan.</p>
+  <h4>Kedalaman</h4>
+  <p>Gunakan sumbu bersih yang membasahi secara merata, pastikan reservoir dan sambungannya baik, serta pilih air yang sesuai dengan petunjuk alat. Beri ventilasi memadai, lindungi sensor dari radiasi tanpa menghambat aliran udara, jauhkan alat dari tubuh dan sumber panas, lalu tunggu kestabilan sebelum membaca.</p>
+  <h4>Contoh</h4>
+  <p>Jika hasil bola basah tampak tidak wajar, periksa dahulu apakah sumbu masih basah merata dan tidak tertutup debu atau minyak. Ulangi pengukuran di lokasi teduh dengan aliran udara yang memadai, kemudian bandingkan pembacaan berulang sebelum menghitung kelembapan.</p>
+  <h4>Visual</h4>
+  <p>Sediakan daftar periksa bergambar yang memuat sumbu bersih dan basah, pelindung radiasi berventilasi, posisi tangan yang tidak memanaskan sensor, serta indikator pembacaan stabil. Tandai keadaan berisiko—sumbu kering, paparan matahari, dan aliran udara lemah—dengan simbol peringatan.</p>
+  <h4>Batas</h4>
+  <p>Prosedur yang baik mengurangi galat, tetapi tidak menjamin seluruh ketidakpastian hilang. Untuk keputusan yang memerlukan ketelitian tinggi, periksa kalibrasi, ikuti petunjuk produsen, dan catat kondisi pengukuran beserta keterbatasannya.</p>
+  <h4>Keterkaitan</h4>
+  <p>Pemeriksaan lapangan menjaga agar suhu bola kering dan bola basah layak digunakan untuk menafsirkan depresi bola basah. Catatan kondisi alat juga membantu membedakan perubahan udara yang nyata dari perubahan yang berasal dari prosedur pengukuran.</p>
   </details>
 </details>
 
 <details>
-<summary><h2>Bab 14: Psikrometri pada Dataran Tinggi dan Variasi Tekanan</h2></summary>
-<p><strong>Catatan:</strong> Bab ini membahas koreksi tekanan barometrik P < 101,325 kPa yang esensial bagi proyek tata udara di Bandung, Bogor, Malang, atau daerah pegunungan.</p>
+<summary><h2>Bab 8: Entalpi Spesifik dan Volume Spesifik Udara Lembap</h2></summary>
+<p><em>Konteks bab:</em> Bab ini memperkenalkan dua sifat udara lembap yang membantu menghubungkan kondisi psikrometri dengan kebutuhan energi dan laju aliran udara. Pembahasan bergerak dari komponen entalpi hingga penggunaan volume spesifik dalam menghitung massa udara kering yang mengalir.</p>
   <details>
-  <summary><h3>A. Pengaruh Ketinggian terhadap Rasio Kelembapan W</h3></summary>
-  <p><strong>Catatan:</strong> Fokus subbab 14A adalah penguasaan teknis tentang pengaruh ketinggian terhadap rasio kelembapan w untuk analisis dan desain tata udara.</p>
+  <summary><h3>A. Komponen entalpi spesifik udara kering dan uap air terhadap suhu acuan 0 °C</h3></summary>
   <p><strong>Brief:</strong></p>
-  <h4>Tujuan</h4><p>Pembaca mampu menjelaskan dan menerapkan prinsip menunjukkan bagaimana penurunan P meningkatkan nilai W secara signifikan pada T dan RH yang sama.</p>
-  <h4>Poin bahasan</h4><p>Pembahasan pengaruh ketinggian terhadap rasio kelembapan w meliputi parameter utama, mekanisme fisik, penerapan operasional pada sistem tata udara, serta rujukan ke ASHRAE Handbook Fundamentals 2021 (SI) atau McQuiston dkk. (2005).</p>
-  <h4>Definisi &amp; notasi</h4><p>W = 0,621945 * p_w / (P - p_w); karena penyebut mengecil, W naik saat ketinggian meningkat.</p>
-  <h4>Rumus &amp; prosedur</h4><p>1) Hitung P lokal dari elevasi z. 2) Gunakan nilai p_w = RH*p_ws(T) (hanya tergantung T, tidak tergantung P). 3) Substitusikan P lokal ke rumus W.</p>
-  <h4>Contoh &amp; latihan</h4><p>Pada 24,0 degC, 50% RH (p_w = 1,492 kPa), di permukaan laut (101,325 kPa) W = 9,29 g/kg_da, sedangkan di Bandung (~768 m, P = 92,4 kPa) W melonjak menjadi 10,21 g/kg_da (+9,8%). Latihan: mengapa p_w tidak ikut berubah saat elevasi naik? (Kunci: karena p_ws hanya merupakan fungsi suhu T.)</p>
-  <h4>Batas Cakupan</h4><p>Perhitungan ekstrem atmosfer atas (>5.000 m) berada di luar lingkup HVAC gedung.</p>
-  <h4>Keterkaitan</h4><p>Menindaklanjuti peringatan tekanan lokal pada Bab 1A.</p>
-  <h4>Kesalahan umum</h4><p>Memakai tabel udara lembap 101,325 kPa untuk mendesain dehumidifier di pegunungan.</p>
+  <h4>Tujuan</h4>
+  <p>Menjelaskan bahwa entalpi udara lembap per kilogram udara kering terdiri atas kontribusi udara kering dan uap air, dengan acuan entalpi pada 0 °C [S1].</p>
+  <h4>Cakupan</h4>
+  <p>Untuk rentang kondisi tata udara yang umum, entalpi dapat dihitung dengan h ≈ 1,006T + W(2501 + 1,86T), dalam kJ/kg udara kering. Di sini T adalah suhu bola kering dalam °C dan W adalah rasio kelembapan dalam kg uap air per kg udara kering.</p>
+  <h4>Kaitan</h4>
+  <p>Suku 1,006T mewakili perubahan entalpi sensibel udara kering dari suhu acuan 0 °C. Suku W(2501 + 1,86T) mencakup kontribusi laten penguapan pada acuan tersebut serta perubahan entalpi sensibel uap air.</p>
+  <h4>Kedalaman</h4>
+  <p>Nilai 2501 kJ/kg merupakan pendekatan entalpi penguapan air pada acuan yang dipakai, sedangkan 1,86 kJ/(kg·K) adalah pendekatan kalor jenis uap air. Persamaan ini menganggap udara lembap sebagai campuran ideal dan digunakan dalam kondisi tekanan serta suhu yang lazim untuk analisis tata udara.</p>
+  <h4>Contoh</h4>
+  <p>Pada T = 24 °C dan W = 0,00930 kg/kg, komponen udara kering bernilai sekitar 24,14 kJ/kg udara kering, sedangkan komponen uap air sekitar 23,67 kJ/kg udara kering. Jumlahnya menghasilkan h ≈ 47,81 kJ/kg udara kering.</p>
+  <h4>Visual</h4>
+  <p>Gunakan diagram batang dengan dua bagian berlabel “udara kering: 1,006T” dan “uap air: W(2501 + 1,86T)”. Tampilkan garis acuan pada 0 °C untuk menegaskan bahwa nilai entalpi bergantung pada acuan yang dipilih.</p>
+  <h4>Batas</h4>
+  <p>Persamaan pendekatan ini tidak dimaksudkan sebagai uraian lengkap sifat termodinamika di luar rentang penggunaan psikrometri tata udara. Hasilnya juga bergantung pada ketepatan W dan suhu yang dimasukkan.</p>
+  <h4>Keterkaitan</h4>
+  <p>Pemahaman komponen entalpi menjadi dasar untuk menafsirkan contoh perhitungan pada subbab B. Nilai h selanjutnya dapat dipakai untuk menaksir perpindahan energi pada aliran udara.</p>
   </details>
   <details>
-  <summary><h3>B. Koreksi Volume Spesifik dan Pemilihan Kipas (Fan Sizing)</h3></summary>
-  <p><strong>Catatan:</strong> Fokus subbab 14B adalah penguasaan teknis tentang koreksi volume spesifik dan pemilihan kipas (fan sizing) untuk analisis dan desain tata udara.</p>
+  <summary><h3>B. Contoh hitung entalpi udara 24 °C / 50% RH (47,81 kJ/kg) dan 34 °C / 65% RH (90,60 kJ/kg)</h3></summary>
   <p><strong>Brief:</strong></p>
-  <h4>Tujuan</h4><p>Pembaca mampu menjelaskan dan menerapkan prinsip menghitung kenaikan debit volumetrik (m3/s) yang diperlukan untuk menghasilkan aliran massa udara kering (kg_da/s) yang sama di dataran tinggi.</p>
-  <h4>Poin bahasan</h4><p>Pembahasan koreksi volume spesifik dan pemilihan kipas (fan sizing) meliputi parameter utama, mekanisme fisik, penerapan operasional pada sistem tata udara, serta rujukan ke ASHRAE Handbook Fundamentals 2021 (SI) atau McQuiston dkk. (2005).</p>
-  <h4>Definisi &amp; notasi</h4><p>v = R_da*T_K*(1 + 1,607858*W) / P; udara lebih tipis menuntut kipas lebih besar untuk kapasitas termal yang setara.</p>
-  <h4>Rumus &amp; prosedur</h4><p>1) Hitung v lokal dari P aktual. 2) Gunakan laju massa m_da konstan untuk menyerap beban ruang. 3) Hitung V_dot = m_da * v lokal.</p>
-  <h4>Contoh &amp; latihan</h4><p>Di Bandung (92,4 kPa, 24,0 degC, 50% RH), v = 0,9383 m3/kg_da dibandingkan 0,8544 m3/kg_da di Jakarta (+9,8%). Untuk membawa 2,5 kg_da/s, debit kipas harus 2,346 m3/s bukan 2,136 m3/s. Latihan: hitung rasio volume spesifik P=85 kPa terhadap P=101,325 kPa pada suhu dan W hampir sama. (Kunci: 1,192 atau +19,2%.)</p>
-  <h4>Batas Cakupan</h4><p>Kurva kinerja dan daya motor kipas rinci dibahas di Buku 54.</p>
-  <h4>Keterkaitan</h4><p>Mengoreksi persamaan debit kipas dari Bab 3D.</p>
-  <h4>Kesalahan umum</h4><p>Memilih ukuran AHU berdasarkan debit katalog permukaan laut sehingga kapasitas termal di dataran tinggi kurang ~10%–15%.</p>
+  <h4>Tujuan</h4>
+  <p>Menghitung entalpi dua kondisi udara lembap menggunakan rasio kelembapan dan persamaan entalpi pada acuan 0 °C [S1].</p>
+  <h4>Cakupan</h4>
+  <p>Pada tekanan 101,325 kPa, kondisi 24 °C dan RH 50% memiliki p<sub>ws</sub> = 2,9851 kPa, p<sub>w</sub> = 1,4926 kPa, dan W = 0,00930 kg/kg. Kondisi 34 °C dan RH 65% memiliki p<sub>ws</sub> = 5,3239 kPa, p<sub>w</sub> = 3,4605 kPa, dan W = 0,02199 kg/kg.</p>
+  <h4>Kaitan</h4>
+  <p>RH digunakan untuk menentukan tekanan parsial uap air, yang kemudian menentukan W sebelum entalpi dihitung. Karena entalpi dinyatakan per kilogram udara kering, W harus memakai basis massa yang sama.</p>
+  <h4>Kedalaman</h4>
+  <p>Untuk titik pertama, substitusi T = 24 °C dan W = 0,00930 ke persamaan entalpi menghasilkan h = 47,81 kJ/kg udara kering. Untuk titik kedua, T = 34 °C dan W = 0,02199 menghasilkan h = 90,60 kJ/kg udara kering.</p>
+  <h4>Contoh</h4>
+  <p>Pada titik pertama, volume spesifiknya adalah 0,8544 m³/kg udara kering dan suhu titik embunnya 12,98 °C. Pada titik kedua, volume spesifiknya 0,9009 m³/kg udara kering dan suhu titik embunnya 26,48 °C.</p>
+  <h4>Visual</h4>
+  <p>Gunakan tabel dua baris yang memuat T, RH, p<sub>w</sub>, W, dan h, lalu tandai kedua kondisi pada diagram psikrometrik. Perbedaan posisi menunjukkan bahwa kenaikan suhu dan kandungan uap air meningkatkan entalpi.</p>
+  <h4>Batas</h4>
+  <p>Angka contoh berlaku untuk tekanan 101,325 kPa dan pembulatan properti yang dicantumkan. Perubahan tekanan atmosfer atau pembulatan W dapat menghasilkan selisih kecil pada hasil perhitungan.</p>
+  <h4>Keterkaitan</h4>
+  <p>Contoh ini menerapkan pemisahan komponen entalpi dari subbab A pada kondisi yang dinyatakan dengan RH. Nilai volume spesifik yang menyertainya menjadi jembatan menuju definisi pada subbab C.</p>
   </details>
   <details>
-  <summary><h3>C. Pergeseran Garis Entalpi dan Koreksi Faktor 1,21</h3></summary>
-  <p><strong>Catatan:</strong> Fokus subbab 14C adalah penguasaan teknis tentang pergeseran garis entalpi dan koreksi faktor 1,21 untuk analisis dan desain tata udara.</p>
+  <summary><h3>C. Definisi volume spesifik v dalam m³ per kg udara kering</h3></summary>
   <p><strong>Brief:</strong></p>
-  <h4>Tujuan</h4><p>Pembaca mampu menjelaskan dan menerapkan prinsip memperbarui faktor sensibel praktis 1,21 kJ/(m3.K) terhadap tekanan barometrik lokal agar estimasi beban sensibel tetap akurat.</p>
-  <h4>Poin bahasan</h4><p>Pembahasan pergeseran garis entalpi dan koreksi faktor 1,21 meliputi parameter utama, mekanisme fisik, penerapan operasional pada sistem tata udara, serta rujukan ke ASHRAE Handbook Fundamentals 2021 (SI) atau McQuiston dkk. (2005).</p>
-  <h4>Definisi &amp; notasi</h4><p>Faktor koreksi: C_alt = P_lokal / 101,325; Q_sen = 1,21 * C_alt * V_dot * delta_T.</p>
-  <h4>Rumus &amp; prosedur</h4><p>1) Hitung rasio C_alt = P_lokal / 101,325. 2) Kalikan faktor 1,21 dengan C_alt. 3) Pakai faktor baru pada persamaan Q_sen cepat.</p>
-  <h4>Contoh &amp; latihan</h4><p>Di Bandung (92,4 kPa), C_alt = 0,912 sehingga faktor Q_sen turun menjadi 1,10 kJ/(m3.K). Latihan: hitung faktor sensibel cepat pada elevasi dengan P = 84,56 kPa. (Kunci: 1,01 kJ/(m3.K).)</p>
-  <h4>Batas Cakupan</h4><p>Berlaku pada suhu HVAC normal 15–30 degC.</p>
-  <h4>Keterkaitan</h4><p>Menghindari under-sizing beban ruangan di kota pegunungan.</p>
-  <h4>Kesalahan umum</h4><p>Menggunakan faktor 1,21 baku di kota berelevasi 1.500 m yang mengakibatkan galat beban ~17%.</p>
+  <h4>Tujuan</h4>
+  <p>Mendefinisikan volume spesifik udara lembap sebagai volume campuran yang ditempati per kilogram udara kering [S1].</p>
+  <h4>Cakupan</h4>
+  <p>Besaran v dinyatakan dalam m³/kg udara kering, bukan m³/kg campuran udara lembap. Definisi ini konsisten dengan penggunaan rasio kelembapan W dan entalpi h yang berbasis massa udara kering.</p>
+  <h4>Kaitan</h4>
+  <p>Volume spesifik bergantung pada suhu, tekanan, dan kandungan uap air dalam campuran. Karena uap air menambah jumlah mol campuran, v berubah meskipun massa acuan tetap satu kilogram udara kering.</p>
+  <h4>Kedalaman</h4>
+  <p>Pendekatan gas ideal untuk volume spesifik adalah v ≈ R<sub>da</sub>T<sub>K</sub>(1 + 1,6078W)/P, dengan R<sub>da</sub> ≈ 0,287 kPa·m³/(kg·K), T<sub>K</sub> dalam kelvin, dan P dalam kPa. Faktor yang memuat W memperhitungkan kontribusi uap air terhadap volume campuran.</p>
+  <h4>Contoh</h4>
+  <p>Pada 24 °C dan 50% RH, v = 0,8544 m³/kg udara kering. Artinya, setiap kilogram udara kering pada kondisi tersebut menempati sekitar 0,8544 m³ bersama uap air yang terkandung di dalamnya.</p>
+  <h4>Visual</h4>
+  <p>Gambarkan satu kilogram udara kering sebagai acuan massa di dalam sebuah volume yang juga berisi uap air. Beri label pada seluruh volume campuran, bukan hanya ruang yang dibayangkan ditempati udara kering.</p>
+  <h4>Batas</h4>
+  <p>Nilai v bukan volume per kilogram udara lembap total dan tidak dapat dipertukarkan dengan besaran tersebut tanpa konversi basis massa. Pendekatan gas ideal juga memiliki batas akurasi sesuai kondisi dan sifat gas yang diasumsikan.</p>
+  <h4>Keterkaitan</h4>
+  <p>Definisi berbasis udara kering memastikan konsistensi ketika menggabungkan v dengan laju massa udara kering. Prinsip ini digunakan langsung dalam konversi aliran volumetrik pada subbab E.</p>
   </details>
   <details>
-  <summary><h3>D. Pengaruh Elevasi pada Titik Embun vs Suhu Bola Basah</h3></summary>
-  <p><strong>Catatan:</strong> Fokus subbab 14D adalah penguasaan teknis tentang pengaruh elevasi pada titik embun vs suhu bola basah untuk analisis dan desain tata udara.</p>
+  <summary><h3>D. Mengapa udara lembap lebih ringan daripada udara kering pada suhu dan tekanan sama</h3></summary>
   <p><strong>Brief:</strong></p>
-  <h4>Tujuan</h4><p>Pembaca mampu menjelaskan dan menerapkan prinsip menjelaskan mengapa titik embun tidak banyak bergeser oleh elevasi pada RH tetap, sementara suhu bola basah turun nyata.</p>
-  <h4>Poin bahasan</h4><p>Pembahasan pengaruh elevasi pada titik embun vs suhu bola basah meliputi parameter utama, mekanisme fisik, penerapan operasional pada sistem tata udara, serta rujukan ke ASHRAE Handbook Fundamentals 2021 (SI) atau McQuiston dkk. (2005).</p>
-  <h4>Definisi &amp; notasi</h4><p>Karena kerapatan udara berkurang, panas laten yang menguap dari kain basah lebih efektif menurunkan T_wb.</p>
-  <h4>Rumus &amp; prosedur</h4><p>1) Gunakan kalkulator atau grafik psikrometri khusus elevasi. 2) Bandingkan nilai T_wb dan T_dp terhadap permukaan laut. 3) Terapkan T_wb lokal saat menilai kinerja menara pendingin.</p>
-  <h4>Contoh &amp; latihan</h4><p>Pada 24,0 degC dan 50% RH, T_dp tetap 12,9 degC di semua elevasi, sedangkan T_wb sedikit turun di dataran tinggi. Latihan: sifat suhu mana yang tidak bergantung pada tekanan barometrik jika T dan RH diketahui? (Kunci: titik embun T_dp.)</p>
-  <h4>Batas Cakupan</h4><p>Pola perubahan cuaca pegunungan ekstrem berada di ilmu meteorologi.</p>
-  <h4>Keterkaitan</h4><p>Menutup perbedaan antara sifat parsial uap dan sifat energi campuran.</p>
-  <h4>Kesalahan umum</h4><p>Memakai nilai T_wb pantai untuk merancang ukuran cooling tower pegunungan.</p>
+  <h4>Tujuan</h4>
+  <p>Menjelaskan pengaruh massa molekul uap air terhadap massa jenis campuran udara lembap pada suhu dan tekanan yang sama [S1].</p>
+  <h4>Cakupan</h4>
+  <p>Massa molekul relatif uap air sekitar 18, sedangkan massa molekul rata-rata udara kering sekitar 28,97. Pada tekanan dan suhu yang sama, penggantian sebagian molekul udara kering oleh molekul uap air yang lebih ringan menurunkan massa molekul rata-rata campuran.</p>
+  <h4>Kaitan</h4>
+  <p>Untuk gas ideal pada suhu dan tekanan yang sama, massa jenis terkait dengan massa molekul rata-rata. Karena itu, penambahan uap air cenderung menurunkan massa jenis udara lembap dibandingkan udara kering dalam kondisi pembanding yang sama.</p>
+  <h4>Kedalaman</h4>
+  <p>Istilah “lebih ringan” di sini mengacu pada massa jenis per satuan volume, bukan pada massa sebuah sampel yang ukurannya berbeda. Kesimpulan berlaku dengan suhu dan tekanan ditetapkan sama agar pengaruh komposisi campuran dapat dibandingkan secara langsung.</p>
+  <h4>Contoh</h4>
+  <p>Udara pada 34 °C dan 65% RH memiliki W = 0,02199 kg/kg serta v = 0,9009 m³/kg udara kering. Kandungan uap air yang lebih besar daripada pada 24 °C dan 50% RH berkontribusi pada volume spesifik yang lebih besar, meskipun perbandingan massa jenis yang tepat tetap mensyaratkan suhu dan tekanan yang sama.</p>
+  <h4>Visual</h4>
+  <p>Bandingkan dua wadah berukuran sama pada suhu dan tekanan identik, satu berisi udara kering dan satu berisi udara lembap. Tunjukkan bahwa sebagian molekul bermassa molekul lebih besar pada campuran kering digantikan molekul uap air yang lebih ringan.</p>
+  <h4>Batas</h4>
+  <p>Pernyataan ini tidak berarti bahwa setiap kondisi udara lembap memiliki massa jenis lebih rendah daripada setiap kondisi udara kering, sebab suhu dan tekanan juga memengaruhi massa jenis. Perbandingan harus menggunakan suhu dan tekanan yang sama.</p>
+  <h4>Keterkaitan</h4>
+  <p>Perbedaan komposisi tersebut membantu menjelaskan mengapa volume spesifik berubah bersama W. Besaran v kemudian memberi cara praktis untuk menghubungkan volume aliran dengan massa udara kering.</p>
   </details>
   <details>
-  <summary><h3>E. Alat Hitung Psikrometri Digital untuk Tekanan Bebas</h3></summary>
-  <p><strong>Catatan:</strong> Fokus subbab 14E adalah penguasaan teknis tentang alat hitung psikrometri digital untuk tekanan bebas untuk analisis dan desain tata udara.</p>
+  <summary><h3>E. Penggunaan entalpi dan volume spesifik untuk konversi laju aliran volumetrik ke massa udara kering</h3></summary>
   <p><strong>Brief:</strong></p>
-  <h4>Tujuan</h4><p>Pembaca mampu menjelaskan dan menerapkan prinsip menguraikan keuntungan menghitung psikrometri langsung secara algoritmik dibanding mencetak belasan grafik tekanan berbeda.</p>
-  <h4>Poin bahasan</h4><p>Pembahasan alat hitung psikrometri digital untuk tekanan bebas meliputi parameter utama, mekanisme fisik, penerapan operasional pada sistem tata udara, serta rujukan ke ASHRAE Handbook Fundamentals 2021 (SI) atau McQuiston dkk. (2005).</p>
-  <h4>Definisi &amp; notasi</h4><p>Input minimum: (T_db, salah satu dari RH/T_wb/T_dp/W, dan P aktual).</p>
-  <h4>Rumus &amp; prosedur</h4><p>1) Siapkan fungsi p_ws(T), W(p_w,P), h(T,W), v(T,W,P). 2) Validasi fungsi terhadap tabel ASHRAE 2021 untuk P=101,325 dan P=85 kPa. 3) Terapkan langsung pada spreadsheet desain.</p>
-  <h4>Contoh &amp; latihan</h4><p>Pada P = 92,4 kPa, 24 degC, 50% RH, skrip langsung menghasilkan h = 50,13 kJ/kg_da (naik dari 47,80 kJ/kg_da di permukaan laut). Latihan: sebutkan satu keunggulan kalkulasi digital dibanding grafik cetak di proyek dataran tinggi. (Kunci: bebas galat interpolasi mata dan mendukung nilai P aktual apa pun.)</p>
-  <h4>Batas Cakupan</h4><p>Implementasi kode Python dasar disajikan di Bab 18.</p>
-  <h4>Keterkaitan</h4><p>Meningkatkan ketepatan rekayasa dari grafik kertas ke alat komputasi.</p>
-  <h4>Kesalahan umum</h4><p>Mencetak grafik standar permukaan laut lalu menggunakannya sebagai dasar klaim garansi performa di ketinggian 1.200 m.</p>
-  </details>
-</details>
-
-<details>
-<summary><h2>Bab 15: Psikrometri Terapan pada Ruang Khusus</h2></summary>
-<p><strong>Catatan:</strong> Bab ini meninjau tantangan psikrometri non-kantor: ruang operasi rumah sakit, kolam renang dalam ruang, gudang dingin, dan museum.</p>
-  <details>
-  <summary><h3>A. Ruang Operasi Rumah Sakit (Kontrol Ganda Suhu &amp; RH)</h3></summary>
-  <p><strong>Catatan:</strong> Fokus subbab 15A adalah penguasaan teknis tentang ruang operasi rumah sakit (kontrol ganda suhu &amp; rh) untuk analisis dan desain tata udara.</p>
-  <p><strong>Brief:</strong></p>
-  <h4>Tujuan</h4><p>Pembaca mampu menjelaskan dan menerapkan prinsip menguraikan kebutuhan udara dingin sekaligus kering (umumnya 18–22 degC, 45%–55% RH) untuk mencegah infeksi dan kondensasi instrumen bedah.</p>
-  <h4>Poin bahasan</h4><p>Pembahasan ruang operasi rumah sakit (kontrol ganda suhu &amp; rh) meliputi parameter utama, mekanisme fisik, penerapan operasional pada sistem tata udara, serta rujukan ke ASHRAE Handbook Fundamentals 2021 (SI) atau McQuiston dkk. (2005).</p>
-  <h4>Definisi &amp; notasi</h4><p>T_dp ruang operasi sangat rendah (sekitar 9–12 degC) sehingga memerlukan air dingin rendah atau sistem desikan/reheat.</p>
-  <h4>Rumus &amp; prosedur</h4><p>1) Tetapkan persyaratan tekanan positif dan debit udara segar tinggi. 2) Cek apakah koil air dingin tunggal sanggup mencapai T_dp <= 9 degC tanpa membeku. 3) Rancang reheat terkontrol.</p>
-  <h4>Contoh &amp; latihan</h4><p>Pada 20,0 degC dan 50% RH (p_w = 1,17 kPa), titik embun ruang adalah 9,3 degC. Latihan: mengapa reheat sering dibutuhkan di ruang operasi saat operasi tidak berlangsung? (Kunci: beban sensibel rendah sementara udara segar lembap terus dipasok untuk menjaga tekanan positif.)</p>
-  <h4>Batas Cakupan</h4><p>Standar filtrasi HEPA dan distribusi laminar dibahas pada pedoman fasilitas kesehatan (ASHRAE 170).</p>
-  <h4>Keterkaitan</h4><p>Contoh penerapan nyata Bab 5C (reheat) dan Bab 13 (DOAS).</p>
-  <h4>Kesalahan umum</h4><p>Menurunkan suhu ruang operasi ke 16 degC hanya demi mengendalikan kelembapan yang memicu hipotermia pasien.</p>
-  </details>
-  <details>
-  <summary><h3>B. Kolam Renang Dalam Ruang (Indoor Pool)</h3></summary>
-  <p><strong>Catatan:</strong> Fokus subbab 15B adalah penguasaan teknis tentang kolam renang dalam ruang (indoor pool) untuk analisis dan desain tata udara.</p>
-  <p><strong>Brief:</strong></p>
-  <h4>Tujuan</h4><p>Pembaca mampu menjelaskan dan menerapkan prinsip menganalisis beban penguapan terus-menerus dari permukaan air hangat (28–30 degC) yang membuat udara ruang mudah mencapai RH > 80%.</p>
-  <h4>Poin bahasan</h4><p>Pembahasan kolam renang dalam ruang (indoor pool) meliputi parameter utama, mekanisme fisik, penerapan operasional pada sistem tata udara, serta rujukan ke ASHRAE Handbook Fundamentals 2021 (SI) atau McQuiston dkk. (2005).</p>
-  <h4>Definisi &amp; notasi</h4><p>Persamaan laju evaporasi kolam ASHRAE: m_evap berbanding lurus dengan luas kolam dan selisih (p_w,air - p_w,udara).</p>
-  <h4>Rumus &amp; prosedur</h4><p>1) Hitung selisih tekanan uap antara permukaan air dan udara target (misalnya 29 degC, 55% RH). 2) Jaga suhu udara ~1–2 K di atas suhu air untuk menekan penguapan. 3) Gunakan dehumidifier heat recovery.</p>
-  <h4>Contoh &amp; latihan</h4><p>Jika suhu air 28 degC (p_ws = 3,78 kPa) dan udara ruang 29 degC, 55% RH (p_w = 2,20 kPa), gradien tekanan uap tetap besar sehingga penguapan berlangsung 24 jam penuh. Latihan: mengapa suhu udara kolam renang tidak sebaiknya jauh lebih dingin dari suhu air? (Kunci: memperbesar beda tekanan uap sehingga evaporasi melonjak dan perenang kedinginan.)</p>
-  <h4>Batas Cakupan</h4><p>Pemilihan bahan anti-korosi klorin di ducting dibahas pada standar mekanikal gedung.</p>
-  <h4>Keterkaitan</h4><p>Menerapkan konsep beda tekanan uap (Bab 1B) dan risiko kondensasi selubung kaca (Bab 2B).</p>
-  <h4>Kesalahan umum</h4><p>Mencampur udara ruang kolam yang lembap dengan udara luar dingin musim hujan hingga memicu kabut (fogging).</p>
-  </details>
-  <details>
-  <summary><h3>C. Museum, Perpustakaan, dan Ruang Arsip</h3></summary>
-  <p><strong>Catatan:</strong> Fokus subbab 15C adalah penguasaan teknis tentang museum, perpustakaan, dan ruang arsip untuk analisis dan desain tata udara.</p>
-  <p><strong>Brief:</strong></p>
-  <h4>Tujuan</h4><p>Pembaca mampu menjelaskan dan menerapkan prinsip menekankan kestabilan perubahan RH harian (<= ±5% RH/hari) untuk mencegah penyusutan dan keretakan kayu, kertas, maupun kanvas lukisan.</p>
-  <h4>Poin bahasan</h4><p>Pembahasan museum, perpustakaan, dan ruang arsip meliputi parameter utama, mekanisme fisik, penerapan operasional pada sistem tata udara, serta rujukan ke ASHRAE Handbook Fundamentals 2021 (SI) atau McQuiston dkk. (2005).</p>
-  <h4>Definisi &amp; notasi</h4><p>Material higroskopis bereaksi langsung terhadap fluktuasi RH dan T_dp sepanjang siklus siang–malam.</p>
-  <h4>Rumus &amp; prosedur</h4><p>1) Tentukan batas setel konservasi (umumnya 20–22 degC, 45%–50% RH). 2) Rancang sistem HVAC kontinu 24/7 dengan kontrol PID stabil. 3) Pasang logger terkalibrasi independen.</p>
-  <h4>Contoh &amp; latihan</h4><p>Kertas tua menyerap air saat RH > 60% dan menjadi rapuh saat RH < 35%. Latihan: apa bahaya mematikan sistem kontrol kelembapan arsip pada akhir pekan? (Kunci: siklus kelembapan naik–turun mempercepat deformasi dan pertumbuhan jamur pada koleksi.)</p>
-  <h4>Batas Cakupan</h4><p>Standar pencahayaan UV dan kualitas gas polutan berada di disiplin konservasi museum.</p>
-  <h4>Keterkaitan</h4><p>Menghubungkan stabilitas psikrometri Bab 6E ke perlindungan aset bernilai tinggi.</p>
-  <h4>Kesalahan umum</h4><p>Mengubah setpoint malam hari (night setback) secara drastis pada gedung museum.</p>
-  </details>
-  <details>
-  <summary><h3>D. Ruang Kering Industri (Baterai Litium &amp; Farmasi Tablet)</h3></summary>
-  <p><strong>Catatan:</strong> Fokus subbab 15D adalah penguasaan teknis tentang ruang kering industri (baterai litium &amp; farmasi tablet) untuk analisis dan desain tata udara.</p>
-  <p><strong>Brief:</strong></p>
-  <h4>Tujuan</h4><p>Pembaca mampu menjelaskan dan menerapkan prinsip menjelaskan kebutuhan titik embun ekstrem rendah (T_dp = -30 hingga -40 degC) yang hanya dapat dicapai oleh dehumidifikasi desikan bertahap.</p>
-  <h4>Poin bahasan</h4><p>Pembahasan ruang kering industri (baterai litium &amp; farmasi tablet) meliputi parameter utama, mekanisme fisik, penerapan operasional pada sistem tata udara, serta rujukan ke ASHRAE Handbook Fundamentals 2021 (SI) atau McQuiston dkk. (2005).</p>
-  <h4>Definisi &amp; notasi</h4><p>Pada T_dp = -40 degC, rasio kelembapan W turun jauh di bawah 0,1 g/kg_da.</p>
-  <h4>Rumus &amp; prosedur</h4><p>1) Hitung beban infiltrasi uap air melalui pintu/personel (sangat dominan!). 2) Pasang unit desikan ganda (pre-cooling + rotor desikan regenerasi tinggi). 3) Kendalikan tekanan positif ketat.</p>
-  <h4>Contoh &amp; latihan</h4><p>Satu orang pekerja bernapas dan berkeringat di dry room menyumbang puluhan gram uap air per jam yang dapat merusak seluruh produksi baterai. Latihan: mengapa pintu airlock mutlak diperlukan pada dry room? (Kunci: mencegah infiltrasi udara luar ber-T_dp +26 degC masuk seketika.)</p>
-  <h4>Batas Cakupan</h4><p>Kinetika reaksi elektrolit litium dengan uap air ada di bidang Kimia (07).</p>
-  <h4>Keterkaitan</h4><p>Ekstrem bawah dari rentang aplikasi grafik psikrometri ASHRAE.</p>
-  <h4>Kesalahan umum</h4><p>Mengira koil refrigerasi bertingkat dapat menggantikan desikan pada T_dp = -40 degC.</p>
-  </details>
-  <details>
-  <summary><h3>E. Pendinginan Ruang Data Center (ASHRAE TC 9.9)</h3></summary>
-  <p><strong>Catatan:</strong> Fokus subbab 15E adalah penguasaan teknis tentang pendinginan ruang data center (ashrae tc 9.9) untuk analisis dan desain tata udara.</p>
-  <p><strong>Brief:</strong></p>
-  <h4>Tujuan</h4><p>Pembaca mampu menjelaskan dan menerapkan prinsip menunjukkan pergeseran desain data center modern ke rentang suhu lebih hangat (18–27 degC) dan rentang RH lebar (hingga 60% RH) untuk penghematan energi.</p>
-  <h4>Poin bahasan</h4><p>Pembahasan pendinginan ruang data center (ashrae tc 9.9) meliputi parameter utama, mekanisme fisik, penerapan operasional pada sistem tata udara, serta rujukan ke ASHRAE Handbook Fundamentals 2021 (SI) atau McQuiston dkk. (2005).</p>
-  <h4>Definisi &amp; notasi</h4><p>Batas rekomendasi ASHRAE TC 9.9 kelas A1–A4 menekankan kombinasi T_dp (5,5–15 degC) dan RH maksimum (60%–80%).</p>
-  <h4>Rumus &amp; prosedur</h4><p>1) Tetapkan kelas lingkungan perangkat server. 2) Hindari overcooling di bawah 20 degC. 3) Manfaatkan pendinginan ekonomis (free cooling) bila entalpi udara luar memungkinkan.</p>
-  <h4>Contoh &amp; latihan</h4><p>Menaikkan suhu udara masuk rak server dari 20 degC menjadi 25 degC memangkas konsumsi energi pendinginan secara signifikan tanpa melanggar batas aman TC 9.9. Latihan: sebutkan dua risiko bila kelembapan data center terlalu rendah (<20% RH). (Kunci: pelepasan listrik statis/ESD yang dapat merusak papan sirkuit.)</p>
-  <h4>Batas Cakupan</h4><p>Topologi lorong panas/dingin dan pendinginan cair (liquid cooling) berada di luar buku ini.</p>
-  <h4>Keterkaitan</h4><p>Melengkapi contoh beban sensibel murni pada Bab 5E.</p>
-  <h4>Kesalahan umum</h4><p>Menjaga seluruh ruang server tetap 18 degC, 50% RH sepanjang tahun tanpa meninjau panduan TC 9.9.</p>
+  <h4>Tujuan</h4>
+  <p>Menggunakan volume spesifik untuk mengubah laju aliran volumetrik menjadi laju massa udara kering, serta entalpi untuk menafsirkan laju perpindahan energi [S2].</p>
+  <h4>Cakupan</h4>
+  <p>Hubungan konversinya adalah ṁ<sub>da</sub> = V̇/v, dengan ṁ<sub>da</sub> dalam kg udara kering per detik, V̇ dalam m³ per detik, dan v dalam m³/kg udara kering. Jika keadaan udara berubah, gunakan nilai v yang sesuai dengan kondisi pada lokasi pengukuran atau analisis.</p>
+  <h4>Kaitan</h4>
+  <p>Setelah ṁ<sub>da</sub> diketahui, laju energi yang dibawa aliran relatif terhadap suatu acuan dapat dihitung dengan Q̇ = ṁ<sub>da</sub>h. Untuk perubahan keadaan, gunakan selisih entalpi sehingga laju perpindahan energi ditulis sebagai Q̇ = ṁ<sub>da</sub>Δh.</p>
+  <h4>Kedalaman</h4>
+  <p>Gunakan basis yang konsisten: v dan h harus dinyatakan per kilogram udara kering, sedangkan V̇ harus merujuk pada kondisi udara yang sama dengan nilai v. Pada sistem nyata, tentukan titik pengukuran dan keadaan udara karena nilai v berubah mengikuti suhu, tekanan, dan kelembapan.</p>
+  <h4>Contoh</h4>
+  <p>Jika V̇ = 1,00 m³/s pada kondisi 24 °C dan 50% RH, maka dengan v = 0,8544 m³/kg, ṁ<sub>da</sub> ≈ 1,170 kg/s. Untuk Δh = 10 kJ/kg udara kering, laju perpindahan energi sensibel dan/atau laten gabungan yang diwakili oleh Δh adalah sekitar 11,70 kW.</p>
+  <h4>Visual</h4>
+  <p>Buat diagram alir yang menghubungkan pengukuran V̇ dengan pembagian oleh v untuk memperoleh ṁ<sub>da</sub>, lalu kalikan dengan Δh untuk memperoleh Q̇. Sertakan satuan pada setiap panah agar basis kilogram udara kering tidak tertukar dengan kilogram udara lembap.</p>
+  <h4>Batas</h4>
+  <p>Perhitungan sederhana ini menganggap nilai properti seragam pada penampang aliran dan keadaan aliran terwakili oleh nilai v yang digunakan. Jika kondisi berubah sepanjang sistem atau aliran tidak seragam, analisis perlu memakai keadaan representatif atau pembagian segmen yang sesuai.</p>
+  <h4>Keterkaitan</h4>
+  <p>Subbab ini menggabungkan entalpi dari subbab A–B dengan volume spesifik dari subbab C–D untuk menjembatani analisis psikrometri dan perhitungan kapasitas sistem. Hasilnya membantu menilai besarnya aliran massa udara kering serta energi yang diangkutnya.</p>
   </details>
 </details>
 
 <details>
-<summary><h2>Bab 16: Komisioning, Audit, dan Pemecahan Masalah Psikrometri</h2></summary>
-<p><strong>Catatan:</strong> Bab ini memberikan panduan praktis mendiagnosis anomali kelembapan dan kapasitas di lapangan menggunakan neraca psikrometri.</p>
+<summary><h2>Bab 9: Anatomi dan Cara Membaca Bagan Psikrometri (Psychrometric Chart)</h2></summary>
+<p><em>Konteks bab:</em> Bagan psikrometri menyajikan hubungan antara suhu dan kandungan uap air udara pada tekanan tertentu, sehingga berbagai sifat udara dapat dibaca dari satu titik keadaan. Bab ini membahas cara mengenali keluarga garis dan menghindari kekeliruan saat menafsirkan garis yang tampak sejajar.</p>
   <details>
-  <summary><h3>A. Uji Keseimbangan Energi Udara vs Sisi Air (Air-Side vs Water-Side)</h3></summary>
-  <p><strong>Catatan:</strong> Fokus subbab 16A adalah penguasaan teknis tentang uji keseimbangan energi udara vs sisi air (air-side vs water-side) untuk analisis dan desain tata udara.</p>
+  <summary><h3>A. Sumbu horizontal suhu bola kering, sumbu vertikal rasio kelembaban, dan kurva jenuh 100% RH</h3></summary>
   <p><strong>Brief:</strong></p>
-  <h4>Tujuan</h4><p>Pembaca mampu menjelaskan dan menerapkan prinsip memverifikasi keandalan pengukuran dengan membandingkan Q_air = m_da*(h_1 - h_2) terhadap Q_water = m_w*c_p*(T_wr - T_ws).</p>
-  <h4>Poin bahasan</h4><p>Pembahasan uji keseimbangan energi udara vs sisi air (air-side vs water-side) meliputi parameter utama, mekanisme fisik, penerapan operasional pada sistem tata udara, serta rujukan ke ASHRAE Handbook Fundamentals 2021 (SI) atau McQuiston dkk. (2005).</p>
-  <h4>Definisi &amp; notasi</h4><p>Toleransi uji lapangan yang baik: selisih |Q_air - Q_water| / Q_avg <= 10%.</p>
-  <h4>Rumus &amp; prosedur</h4><p>1) Ukur aliran dan suhu air chilled water (CHWS/CHWR). 2) Ukur laju aliran udara dan kondisi (T_db, RH/T_wb) di hulu–hilir koil. 3) Bandingkan kedua nilai daya tersebut.</p>
-  <h4>Contoh &amp; latihan</h4><p>Jika Q_air = 65,7 kW dan Q_water = 62,0 kW, selisihnya 5,8% (lulus). Bila Q_air = 65 kW tetapi Q_water = 40 kW, terdapat kebocoran sensor atau bypass udara tak terukur. Latihan: sebutkan dua penyebab Q_water jauh lebih kecil daripada Q_air. (Kunci: laju aliran air lebih rendah dari desain atau kesalahan kalibrasi sensor suhu air.)</p>
-  <h4>Batas Cakupan</h4><p>Prosedur Balancing (TAB) lengkap jaringan air dan saluran dibahas di Buku 54.</p>
-  <h4>Keterkaitan</h4><p>Mengaplikasikan ketidakpastian RSS (Bab 7D) dan rumus daya koil (Bab 8C).</p>
-  <h4>Kesalahan umum</h4><p>Menerima laporan komisioning AHU yang hanya mencantumkan suhu udara keluar tanpa pembacaan kelembapan.</p>
+  <h4>Tujuan</h4>
+  <p>Mengenali suhu bola kering pada sumbu horizontal, rasio kelembaban pada sumbu vertikal, dan kurva jenuh sebagai batas 100% RH pada bagan psikrometri standar. [S1]</p>
+  <h4>Cakupan</h4>
+  <p>Suhu bola kering dinyatakan dalam °C, sedangkan rasio kelembaban W menyatakan massa uap air per massa udara kering, lazimnya dalam kg/kg. Kurva jenuh menandai keadaan ketika udara mencapai 100% kelembaban relatif pada tekanan yang digunakan bagan.</p>
+  <h4>Kaitan</h4>
+  <p>Koordinat horizontal dan vertikal menentukan lokasi keadaan udara; posisi terhadap kurva jenuh membantu menafsirkan tingkat kelembaban dan kemungkinan kondensasi. Bagan yang berbeda tekanan atau satuannya tidak dapat dibaca dengan skala yang sama tanpa pemeriksaan terlebih dahulu.</p>
+  <h4>Kedalaman</h4>
+  <p>Pembaca perlu membedakan W dari kelembaban relatif: W adalah rasio massa, sedangkan RH adalah perbandingan tekanan uap aktual terhadap tekanan uap jenuh pada suhu terkait. Pada tekanan 101,325 kPa, Titik 1 pada 24 °C dan 50% RH memiliki W = 0,00930 kg/kg, sehingga dapat ditandai dari perpotongan suhu dan rasio kelembaban.</p>
+  <h4>Contoh</h4>
+  <p>Untuk Titik 1, cari 24 °C pada sumbu horizontal dan 0,00930 kg/kg pada sumbu vertikal; perpotongannya menunjukkan keadaan udara yang dimaksud. Nilai terverifikasi lainnya untuk titik itu mencakup p<sub>w</sub> = 1,4926 kPa dan T<sub>dp</sub> = 12,98 °C.</p>
+  <h4>Visual</h4>
+  <p>Gunakan diagram berlabel dengan sumbu suhu bola kering horizontal, sumbu W vertikal, dan kurva jenuh yang membatasi wilayah keadaan udara tak jenuh. Tandai Titik 1 serta proyeksi koordinatnya dengan garis bantu tipis agar arah pembacaan tidak tertukar.</p>
+  <h4>Batas</h4>
+  <p>Nilai pada bagan merupakan pembacaan grafis dan dapat berbeda sedikit dari hasil perhitungan presisi akibat resolusi cetak atau layar. Pastikan tekanan acuan, satuan, dan rentang bagan sesuai dengan kondisi yang sedang dianalisis.</p>
+  <h4>Keterkaitan</h4>
+  <p>Pemahaman sumbu dan kurva jenuh menjadi dasar untuk membaca keluarga garis pada subbab B. Kerangka koordinat yang sama juga dipakai untuk menetapkan titik keadaan dengan dua sifat independen pada subbab D.</p>
   </details>
   <details>
-  <summary><h3>B. Diagnosis Keluhan 'Ruangan Dingin Tetapi Lembap (Clammy)'</h3></summary>
-  <p><strong>Catatan:</strong> Fokus subbab 16B adalah penguasaan teknis tentang diagnosis keluhan 'ruangan dingin tetapi lembap (clammy)' untuk analisis dan desain tata udara.</p>
+  <summary><h3>B. Garis kelembaban relatif konstan, garis bola basah konstan, dan garis entalpi konstan</h3></summary>
   <p><strong>Brief:</strong></p>
-  <h4>Tujuan</h4><p>Pembaca mampu menjelaskan dan menerapkan prinsip menggunakan plot diagram psikrometri untuk mengidentifikasi penyebab RH tinggi (>65%) pada suhu ruang 22–23 degC.</p>
-  <h4>Poin bahasan</h4><p>Pembahasan diagnosis keluhan 'ruangan dingin tetapi lembap (clammy)' meliputi parameter utama, mekanisme fisik, penerapan operasional pada sistem tata udara, serta rujukan ke ASHRAE Handbook Fundamentals 2021 (SI) atau McQuiston dkk. (2005).</p>
-  <h4>Definisi &amp; notasi</h4><p>Akar masalah umum: koil oversized, kecepatan kipas terlalu tinggi (BF besar), atau infiltrasi udara luar tanpa dehumidifikasi.</p>
-  <h4>Rumus &amp; prosedur</h4><p>1) Ukur T_db dan RH ruang, udara suplai, serta udara luar. 2) Hitung SHR aktual koil. 3) Periksa apakah air chilled water masuk terlalu hangat (>10 degC) atau debit udara terlalu besar.</p>
-  <h4>Contoh &amp; latihan</h4><p>Ruang 22,0 degC, 70% RH terasa pengap dan dingin; jika udara suplai hanya 16 degC, 85% RH, maka koil gagal menarik uap air. Latihan: apa langkah korektif cepat pertama untuk menurunkan RH ruang? (Kunci: turunkan kecepatan kipas/debit udara agar ADP koil turun atau periksa suhu pasok air dingin.)</p>
-  <h4>Batas Cakupan</h4><p>Perbaikan katup modulasi kontrol DDC dibahas pada Buku 54.</p>
-  <h4>Keterkaitan</h4><p>Menggabungkan gejala lapangan dengan teori ADP/BF (Bab 8A–8B).</p>
-  <h4>Kesalahan umum</h4><p>Menurunkan setpoint termostat ke 19 degC saat ruang terasa lembap sehingga keluhan dingin dan pemborosan justru memburuk.</p>
+  <h4>Tujuan</h4>
+  <p>Membedakan garis kelembaban relatif konstan dari garis suhu bola basah dan entalpi konstan, serta mengetahui bahwa tiap keluarga garis menyatakan sifat yang berlainan. [S1]</p>
+  <h4>Cakupan</h4>
+  <p>Garis RH konstan umumnya melengkung dan menghubungkan keadaan dengan nilai kelembaban relatif yang sama. Garis bola basah konstan dan entalpi konstan pada banyak bagan tampak hampir sejajar di sebagian wilayah, tetapi bukan berarti kedua sifat tersebut identik.</p>
+  <h4>Kaitan</h4>
+  <p>Pembacaan garis-garis ini memungkinkan estimasi sifat tambahan setelah titik keadaan ditemukan. Perbedaan kecil antara suhu bola basah dan garis entalpi menjadi penting ketika analisis memerlukan ketelitian, terutama pada kondisi yang jauh dari jenuh.</p>
+  <h4>Kedalaman</h4>
+  <p>Ikuti garis RH berdasarkan label persentasenya dan jangan menyimpulkan RH hanya dari kemiringan garis. Suhu bola basah dibaca menggunakan keluarga garis yang ditandai skala bola basah, sedangkan entalpi dibaca dari skala entalpi atau garis konstan yang sesuai pada bagan tersebut.</p>
+  <h4>Contoh</h4>
+  <p>Pada Titik 1, koordinat 24 °C dan W = 0,00930 kg/kg berpadanan dengan 50% RH serta entalpi 47,81 kJ/kg menurut data terverifikasi. Gunakan label keluarga garis untuk membaca kedua sifat itu secara terpisah, bukan menganggap satu garis miring otomatis mewakili keduanya.</p>
+  <h4>Visual</h4>
+  <p>Tampilkan satu titik keadaan dengan tiga garis berwarna berbeda: kurva RH konstan, garis bola basah konstan, dan garis entalpi konstan. Sertakan legenda dan label angka agar kemiripan arah garis tidak menyamarkan perbedaan maknanya.</p>
+  <h4>Batas</h4>
+  <p>Susunan dan kemiringan garis dapat berubah menurut tekanan acuan, rentang grafik, serta konvensi penerbit bagan. Jangan memindahkan nilai dari satu bagan ke bagan lain tanpa memastikan skala dan kondisi acuannya cocok.</p>
+  <h4>Keterkaitan</h4>
+  <p>Pembedaan ini menjadi bekal untuk memahami kekeliruan garis hampir sejajar yang dibahas pada subbab E. Pembacaan garis entalpi juga mendukung analisis beban dan proses tata udara pada bab-bab berikutnya.</p>
   </details>
   <details>
-  <summary><h3>C. Diagnosis Penurunan Laju Dehumidifikasi pada Musim Hujan</h3></summary>
-  <p><strong>Catatan:</strong> Fokus subbab 16C adalah penguasaan teknis tentang diagnosis penurunan laju dehumidifikasi pada musim hujan untuk analisis dan desain tata udara.</p>
+  <summary><h3>C. Garis volume spesifik konstan dan skala protraktor rasio kalor sensibel (SHR)</h3></summary>
   <p><strong>Brief:</strong></p>
-  <h4>Tujuan</h4><p>Pembaca mampu menjelaskan dan menerapkan prinsip memetakan pergeseran titik udara campuran dan penurunan beban sensibel akibat cuaca hujan berkelembapan sangat tinggi.</p>
-  <h4>Poin bahasan</h4><p>Pembahasan diagnosis penurunan laju dehumidifikasi pada musim hujan meliputi parameter utama, mekanisme fisik, penerapan operasional pada sistem tata udara, serta rujukan ke ASHRAE Handbook Fundamentals 2021 (SI) atau McQuiston dkk. (2005).</p>
-  <h4>Definisi &amp; notasi</h4><p>Saat cuaca mendung 26 degC/90% RH, W udara luar masih ~19,2 g/kg_da hampir sama dengan hari terik 35 degC/60% RH.</p>
-  <h4>Rumus &amp; prosedur</h4><p>1) Plot kondisi udara luar saat hujan. 2) Cek nilai RSHR ruang yang anjlok. 3) Pastikan sistem ventilasi tidak otomatis meningkatkan debit OA saat cuaca sejuk.</p>
-  <h4>Contoh &amp; latihan</h4><p>Economizer berbasis suhu (dry-bulb economizer) yang aktif saat hujan 26 degC justru menyuntikkan uap air melimpah ke dalam gedung tropis! Latihan: jenis economizer apa yang lebih aman di iklim tropis? (Kunci: enthalpy-based economizer.)</p>
-  <h4>Batas Cakupan</h4><p>Logika economizer penuh berada di sistem kontrol BAS/DDC (Buku 54).</p>
-  <h4>Keterkaitan</h4><p>Aplikasi nyata kesalahan logika berbasis T_db semata.</p>
-  <h4>Kesalahan umum</h4><p>Mengaktifkan dry-bulb economizer di Indonesia pada jam pagi yang sejuk namun ber-RH 90%.</p>
+  <h4>Tujuan</h4>
+  <p>Mengidentifikasi garis volume spesifik konstan serta fungsi skala protraktor SHR sebagai alat bantu membaca arah proses berdasarkan perbandingan perubahan kalor sensibel terhadap perubahan kalor total. [S2]</p>
+  <h4>Cakupan</h4>
+  <p>Volume spesifik menyatakan volume udara lembap per massa udara kering dan biasanya dilabeli dalam m³/kg udara kering. Protraktor SHR menyediakan arah garis acuan untuk perubahan keadaan, bukan koordinat sifat tambahan yang dapat dibaca seperti suhu atau rasio kelembaban.</p>
+  <h4>Kaitan</h4>
+  <p>Garis volume spesifik membantu memperkirakan kebutuhan volumetrik dari keadaan udara, sedangkan SHR menghubungkan perubahan suhu dengan perubahan kadar uap air pada proses tertentu. Keduanya melengkapi pembacaan koordinat dasar tanpa menggantikan neraca energi dan massa.</p>
+  <h4>Kedalaman</h4>
+  <p>Temukan garis volume spesifik melalui label pada bagan dan baca nilainya di sekitar titik keadaan, dengan memperhatikan bahwa garis tersebut umumnya miring. Untuk protraktor SHR, pindahkan arah acuan dari skalanya ke titik proses sesuai petunjuk bagan; SHR tidak boleh disamakan dengan RH.</p>
+  <h4>Contoh</h4>
+  <p>Titik 1 memiliki volume spesifik terverifikasi 0,8544 m³/kg pada 24 °C dan 50% RH. Sebagai ilustrasi terpisah, proses pendinginan dan dehumidifikasi dari Titik 2 menuju 14 °C, 90% RH memiliki SHR = 0,380, yang menunjukkan porsi perubahan kalor sensibel terhadap perubahan kalor total pada proses tersebut.</p>
+  <h4>Visual</h4>
+  <p>Gambarkan garis volume spesifik konstan melintasi bidang bagan dan protraktor SHR di luar bidang utama, lengkap dengan contoh garis arah proses yang ditarik dari titik keadaan. Beri catatan bahwa pembacaan protraktor mengikuti skala dan konstruksi khusus edisi bagan.</p>
+  <h4>Batas</h4>
+  <p>Nilai volume spesifik pada grafik merupakan pendekatan dan bergantung pada tekanan serta konvensi basis massa yang digunakan. SHR harus ditafsirkan berdasarkan definisi proses dan rentang keadaan; skala protraktor tidak dengan sendirinya menetapkan kondisi akhir.</p>
+  <h4>Keterkaitan</h4>
+  <p>Garis volume spesifik menambah informasi untuk menilai aliran udara berdasarkan volume, sedangkan SHR menghubungkan diagram dengan pembagian beban sensibel dan laten. Keduanya melengkapi aturan penentuan titik keadaan pada subbab D.</p>
   </details>
   <details>
-  <summary><h3>D. Deteksi Infiltrasi Udara Luar Tidak Terkontrol</h3></summary>
-  <p><strong>Catatan:</strong> Fokus subbab 16D adalah penguasaan teknis tentang deteksi infiltrasi udara luar tidak terkontrol untuk analisis dan desain tata udara.</p>
+  <summary><h3>D. Aturan dua sifat independen untuk mengunci satu titik keadaan unik pada bagan</h3></summary>
   <p><strong>Brief:</strong></p>
-  <h4>Tujuan</h4><p>Pembaca mampu menjelaskan dan menerapkan prinsip menggunakan perbandingan nilai W udara dalam vs udara koridor/luar sebagai pelacak (tracer) alami kebocoran pintu dan jendela.</p>
-  <h4>Poin bahasan</h4><p>Pembahasan deteksi infiltrasi udara luar tidak terkontrol meliputi parameter utama, mekanisme fisik, penerapan operasional pada sistem tata udara, serta rujukan ke ASHRAE Handbook Fundamentals 2021 (SI) atau McQuiston dkk. (2005).</p>
-  <h4>Definisi &amp; notasi</h4><p>Jika W_room >> W_supply tanpa sumber uap dalam ruang, infiltrasi udara lembap luar pasti terjadi.</p>
-  <h4>Rumus &amp; prosedur</h4><p>1) Ukur W tepat di diffuser suplai dan di tengah ruangan. 2) Bila selisih (W_room - W_supply) jauh melebihi beban laten penghuni, inspeksi seal pintu dan tekanan gedung.</p>
-  <h4>Contoh &amp; latihan</h4><p>Ruang kantor dengan tekanan negatif menyedot udara lobi panas lembap (W = 19 g/kg_da) lewat celah bawah pintu sehingga RH ruang terus di atas 65%. Latihan: bagaimana cara mencegah infiltrasi udara lembap ke dalam gedung ber-AC? (Kunci: jaga tekanan ruangan sedikit positif terhadap luar.)</p>
-  <h4>Batas Cakupan</h4><p>Pengukuran kebocoran blower-door gedung dibahas dalam audit selubung bangunan.</p>
-  <h4>Keterkaitan</h4><p>Menggunakan rasio kelembapan W sebagai indikator konservasi massa langsung.</p>
-  <h4>Kesalahan umum</h4><p>Menyalahkan kapasitas koil AHU saat masalah sebenarnya berasal dari pintu darurat yang selalu diganjal terbuka.</p>
+  <h4>Tujuan</h4>
+  <p>Menerapkan aturan bahwa dua sifat psikrometri yang independen, pada tekanan yang telah ditetapkan, umumnya cukup untuk menentukan satu titik keadaan udara pada bagan. [S1]</p>
+  <h4>Cakupan</h4>
+  <p>Contoh pasangan sifat yang dapat digunakan ialah suhu bola kering dengan RH, suhu bola kering dengan rasio kelembaban, atau suhu bola kering dengan suhu titik embun. Ketelitian hasil bergantung pada independensi informasi dan kecocokan tekanan acuan bagan.</p>
+  <h4>Kaitan</h4>
+  <p>Setelah lokasi titik ditemukan, sifat lain seperti entalpi, suhu bola basah, dan volume spesifik dapat dibaca atau dihitung. Dengan demikian, dua pengukuran yang tepat menjadi pintu masuk untuk memperoleh gambaran keadaan udara yang lebih lengkap.</p>
+  <h4>Kedalaman</h4>
+  <p>Identifikasi dua sifat yang diberikan, cari masing-masing pada keluarga skala yang sesuai, lalu tandai perpotongannya. Hindari memilih dua besaran yang sebenarnya saling bergantung secara definisi atau menghitung ulang informasi yang sama seolah-olah merupakan pengukuran independen.</p>
+  <h4>Contoh</h4>
+  <p>Untuk udara pada 24 °C dan 50% RH, cari garis suhu bola kering 24 °C dan kurva RH 50%; perpotongannya mengunci Titik 1. Nilai turunannya pada tekanan acuan 101,325 kPa mencakup W = 0,00930 kg/kg dan h = 47,81 kJ/kg.</p>
+  <h4>Visual</h4>
+  <p>Gunakan dua garis bantu berbeda yang berpotongan tepat di satu titik, lalu beri label sifat masukan dan sifat hasil pembacaan. Tambahkan penanda tekanan acuan di tepi bagan agar pembaca memahami syarat bagi keunikan titik tersebut.</p>
+  <h4>Batas</h4>
+  <p>Aturan ini berlaku untuk keadaan yang berada dalam rentang bagan dan memakai tekanan yang diketahui; data yang tidak konsisten dapat menghasilkan perpotongan yang tidak masuk akal. Pembacaan grafis juga membawa ketidakpastian, sehingga perhitungan sifat penting sebaiknya diverifikasi.</p>
+  <h4>Keterkaitan</h4>
+  <p>Aturan dua sifat memanfaatkan sumbu dan garis yang telah diperkenalkan pada subbab A hingga C. Setelah titik terkunci, pembaca dapat menilai dengan lebih cermat perbedaan antara garis bola basah dan garis entalpi pada subbab E.</p>
   </details>
   <details>
-  <summary><h3>E. Daftar Periksa Pemeliharaan Preventif Terkait Psikrometri</h3></summary>
-  <p><strong>Catatan:</strong> Fokus subbab 16E adalah penguasaan teknis tentang daftar periksa pemeliharaan preventif terkait psikrometri untuk analisis dan desain tata udara.</p>
+  <summary><h3>E. Kesalahan membaca garis bola basah sejajar garis entalpi tanpa koreksi deviasi entalpi</h3></summary>
   <p><strong>Brief:</strong></p>
-  <h4>Tujuan</h4><p>Pembaca mampu menjelaskan dan menerapkan prinsip menyusun inspeksi berkala komponen yang langsung memengaruhi titik kondisi udara: filter, sirip koil, P-trap, damper, dan sensor RH.</p>
-  <h4>Poin bahasan</h4><p>Pembahasan daftar periksa pemeliharaan preventif terkait psikrometri meliputi parameter utama, mekanisme fisik, penerapan operasional pada sistem tata udara, serta rujukan ke ASHRAE Handbook Fundamentals 2021 (SI) atau McQuiston dkk. (2005).</p>
-  <h4>Definisi &amp; notasi</h4><p>Filter kotor menurunkan aliran udara (bisa membekukan koil DX); sirip koil tersumbat menaikkan tahanan kalor dan menurunkan kapasitas laten.</p>
-  <h4>Rumus &amp; prosedur</h4><p>1) Periksa beda tekanan filter. 2) Bersihkan sirip koil dan baki kondensat secara terjadwal. 3) Uji kebocoran aliran balik damper udara segar dan kalibrasi sensor RH tahunan.</p>
-  <h4>Contoh &amp; latihan</h4><p>Kotoran pada sirip evaporator dapat memangkas kapasitas perpindahan kalor 15%–25% sekaligus menaikkan konsumsi daya kipas. Latihan: mengapa baki kondensat kering perlu diisi air saat komisioning P-trap? (Kunci: agar segel air terbentuk sejak awal sehingga udara luar tidak terhisap masuk lewat pipa drain.)</p>
-  <h4>Batas Cakupan</h4><p>Prosedur LOTO keselamatan kerja listrik dan mekanik tetap mengikuti SOP keselamatan fasilitas.</p>
-  <h4>Keterkaitan</h4><p>Menutup siklus operasional Bab 1–17 sebelum masuk ke otomasi komputasi (Bab 18).</p>
-  <h4>Kesalahan umum</h4><p>Mengabaikan pembersihan baki kondensat sehingga lendir menyumbat pipa drain dan menyebabkan plafon bocor.</p>
-  </details>
-</details>
-
-<details>
-<summary><h2>Bab 17: Komputasi Psikrometri dengan Python dan Spreadsheet</h2></summary>
-<p><strong>Catatan:</strong> Bab ini merangkum formula perhitungan numerik siap pakai agar pembaca dapat mengotomatiskan verifikasi seluruh proses psikrometri.</p>
-  <details>
-  <summary><h3>A. Implementasi Fungsi Dasar Psikrometri di Python</h3></summary>
-  <p><strong>Catatan:</strong> Fokus subbab 17A adalah penguasaan teknis tentang implementasi fungsi dasar psikrometri di python untuk analisis dan desain tata udara.</p>
-  <p><strong>Brief:</strong></p>
-  <h4>Tujuan</h4><p>Pembaca mampu menjelaskan dan menerapkan prinsip menyediakan struktur fungsi bersih untuk p_ws, W, h, v, T_dp, dan RH dengan argumen tekanan barometrik P yang fleksibel.</p>
-  <h4>Poin bahasan</h4><p>Pembahasan implementasi fungsi dasar psikrometri di python meliputi parameter utama, mekanisme fisik, penerapan operasional pada sistem tata udara, serta rujukan ke ASHRAE Handbook Fundamentals 2021 (SI) atau McQuiston dkk. (2005).</p>
-  <h4>Definisi &amp; notasi</h4><p>Konstanta utama: P_0 = 101,325 kPa; R_da = 0,287042 kJ/(kg.K); 0,621945 = M_w/M_da; c_p,da = 1,006 kJ/(kg.K).</p>
-  <h4>Rumus &amp; prosedur</h4><p>1) Tulis fungsi p_ws(T_c) berbasis Tetens (atau Hyland–Wexler untuk akurasi tinggi). 2) Definisikan fungsi W, h, dan v berparameter P. 3) Lakukan unit test terhadap contoh terverifikasi di Bab 1–3.</p>
-  <h4>Contoh &amp; latihan</h4><p>Uji fungsi pada (24,0 degC, 50% RH, 101,325 kPa) wajib mengembalikan W = 9,29 g/kg_da, h = 47,80 kJ/kg_da, v = 0,8544 m3/kg_da, dan T_dp = 12,9 degC. Latihan: sebutkan pustaka Python open-source standar untuk psikrometri ASHRAE. (Kunci: PsychroLib.)</p>
-  <h4>Batas Cakupan</h4><p>Fokus pada logika persamaan fisik, bukan pengembangan aplikasi GUI web penuh.</p>
-  <h4>Keterkaitan</h4><p>Mengotomatiskan seluruh tabel perhitungan Bab 1 hingga Bab 14.</p>
-  <h4>Kesalahan umum</h4><p>Menyimpan konstanta RH sebagai persen (50) bukan fraksi desimal (0,50) di dalam kode sehingga p_w meledak 100 kali lipat.</p>
-  </details>
-  <details>
-  <summary><h3>B. Iterasi Numerik untuk Mencari Suhu Bola Basah (T_wb)</h3></summary>
-  <p><strong>Catatan:</strong> Fokus subbab 17B adalah penguasaan teknis tentang iterasi numerik untuk mencari suhu bola basah (t_wb) untuk analisis dan desain tata udara.</p>
-  <p><strong>Brief:</strong></p>
-  <h4>Tujuan</h4><p>Pembaca mampu menjelaskan dan menerapkan prinsip menjelaskan penyelesaian persamaan implisit untuk mencari T_wb dari pasangan (T_db, W) menggunakan metode biseksi atau Newton–Raphson.</p>
-  <h4>Poin bahasan</h4><p>Pembahasan iterasi numerik untuk mencari suhu bola basah (t_wb) meliputi parameter utama, mekanisme fisik, penerapan operasional pada sistem tata udara, serta rujukan ke ASHRAE Handbook Fundamentals 2021 (SI) atau McQuiston dkk. (2005).</p>
-  <h4>Definisi &amp; notasi</h4><p>Persamaan keseimbangan adiabatik jenuh menghubungkan h(T_db, W) dengan h_s(T_wb) dan selisih air cair (W_s(T_wb) - W)*h_f(T_wb).</p>
-  <h4>Rumus &amp; prosedur</h4><p>1) Tetapkan batas bawah T_dp dan batas atas T_db. 2) Lakukan biseksi untuk mencari T_wb yang menyamakan fungsi residu energi menjadi 0. 3) Hentikan saat toleransi |delta_T| < 1e-4 K.</p>
-  <h4>Contoh &amp; latihan</h4><p>Pada 35,0 degC, 60% RH (T_dp = 26,1 degC), akar T_wb pasti berada di antara 26,1 dan 35,0 degC (konvergen mendekati 28,2 degC dalam ~15 iterasi biseksi). Latihan: mengapa T_dp <= T_wb <= T_db selalu berlaku? (Kunci: karena saturasi adiabatik menambah uap air sekaligus menurunkan suhu menuju jenuh.)</p>
-  <h4>Batas Cakupan</h4><p>Untuk suhu di bawah 0 degC, gunakan fungsi entalpi es (h_sublimasi) di dalam loop iterasi.</p>
-  <h4>Keterkaitan</h4><p>Melengkapi paket fungsi digital bila hanya tersedia sensor T_db dan RH.</p>
-  <h4>Kesalahan umum</h4><p>Mengasumsikan T_wb adalah rata-rata aritmetika antara T_db dan T_dp (hanya kebetulan mendekati pada RH sedang).</p>
-  </details>
-  <details>
-  <summary><h3>C. Otomasi Pemetaan Kurva Proses di Matplotlib</h3></summary>
-  <p><strong>Catatan:</strong> Fokus subbab 17C adalah penguasaan teknis tentang otomasi pemetaan kurva proses di matplotlib untuk analisis dan desain tata udara.</p>
-  <p><strong>Brief:</strong></p>
-  <h4>Tujuan</h4><p>Pembaca mampu menjelaskan dan menerapkan prinsip menggambarkan kurva kejenuhan RH 100%, keluarga kurva RH 20%–80%, dan garis proses segitiga R–O–M–S secara terprogram.</p>
-  <h4>Poin bahasan</h4><p>Pembahasan otomasi pemetaan kurva proses di matplotlib meliputi parameter utama, mekanisme fisik, penerapan operasional pada sistem tata udara, serta rujukan ke ASHRAE Handbook Fundamentals 2021 (SI) atau McQuiston dkk. (2005).</p>
-  <h4>Definisi &amp; notasi</h4><p>Sumbu x = T_db (0–50 degC), sumbu y = W (0–30 g/kg_da); setiap titik proses diplot dengan penanda dan label entalpi.</p>
-  <h4>Rumus &amp; prosedur</h4><p>1) Bangun vektor suhu 0–50 degC. 2) Hitung dan plot kurva W_s(T, P) untuk tiap nilai RH. 3) Tambahkan segmen garis R–O, titik M, dan panah M–S.</p>
-  <h4>Contoh &amp; latihan</h4><p>Visualisasi terprogram langsung memperlihatkan apakah garis campuran R–O memotong area kabut di atas kurva RH 100%. Latihan: sumbu apa yang digambar sebagai garis horizontal di diagram psikrometri ASHRAE? (Kunci: rasio kelembapan W dan titik embun T_dp.)</p>
-  <h4>Batas Cakupan</h4><p>Tidak mencakup antarmuka CAD/BIM Revit.</p>
-  <h4>Keterkaitan</h4><p>Menyajikan visualisasi akurat untuk laporan desain rekayasa.</p>
-  <h4>Kesalahan umum</h4><p>Memakai rentang sumbu yang salah pada data suhu rendah atau tinggi sehingga titik proses terpotong di luar bingkai.</p>
-  </details>
-  <details>
-  <summary><h3>D. Validasi Silang Lembar Kerja Spreadsheet</h3></summary>
-  <p><strong>Catatan:</strong> Fokus subbab 17D adalah penguasaan teknis tentang validasi silang lembar kerja spreadsheet untuk analisis dan desain tata udara.</p>
-  <p><strong>Brief:</strong></p>
-  <h4>Tujuan</h4><p>Pembaca mampu menjelaskan dan menerapkan prinsip membangun template cek cepat di Google Sheets/Excel berisi neraca massa dan energi koil dengan perlindungan input satuan.</p>
-  <h4>Poin bahasan</h4><p>Pembahasan validasi silang lembar kerja spreadsheet meliputi parameter utama, mekanisme fisik, penerapan operasional pada sistem tata udara, serta rujukan ke ASHRAE Handbook Fundamentals 2021 (SI) atau McQuiston dkk. (2005).</p>
-  <h4>Definisi &amp; notasi</h4><p>Pemisahan tegas antara sel input (T_db, RH, P, V_dot), sel antara (p_ws, p_w, W, h, v), dan sel output (Q_tot, Q_sen, Q_lat, SHR, m_cond).</p>
-  <h4>Rumus &amp; prosedur</h4><p>1) Beri kode warna khusus pada sel input yang boleh diubah. 2) Kunci satuan di header kolom (degC, %, kPa, g/kg_da, kJ/kg_da). 3) Pasang uji otomatis agar RH <= 100% dan P > 0.</p>
-  <h4>Contoh &amp; latihan</h4><p>Menyalakan peringatan otomatis bila T_surf > T_dp + 1 K mencegah salah hitung kondensasi pada koil. Latihan: sebutkan satu keunggulan mengunci satuan pada header kolom spreadsheet. (Kunci: mencegah galat konversi g/kg vs kg/kg oleh pengguna lain.)</p>
-  <h4>Batas Cakupan</h4><p>Bukan panduan pemrograman makro VBA tingkat lanjut.</p>
-  <h4>Keterkaitan</h4><p>Mempermudah kolaborasi tim konsultan mekanikal dan kontraktor.</p>
-  <h4>Kesalahan umum</h4><p>Menulis angka konstanta mentah (hardcode) di dalam rumus panjang tanpa memisahkan parameter elevasi P.</p>
-  </details>
-  <details>
-  <summary><h3>E. Studi Verifikasi Nilai Ekstrem (Sanity Check)</h3></summary>
-  <p><strong>Catatan:</strong> Fokus subbab 17E adalah penguasaan teknis tentang studi verifikasi nilai ekstrem (sanity check) untuk analisis dan desain tata udara.</p>
-  <p><strong>Brief:</strong></p>
-  <h4>Tujuan</h4><p>Pembaca mampu menjelaskan dan menerapkan prinsip menjalankan skenario batas ekstrem (udara sangat kering 0% RH, udara jenuh 100% RH, dan suhu 0 degC) untuk memastikan kestabilan rumus.</p>
-  <h4>Poin bahasan</h4><p>Pembahasan studi verifikasi nilai ekstrem (sanity check) meliputi parameter utama, mekanisme fisik, penerapan operasional pada sistem tata udara, serta rujukan ke ASHRAE Handbook Fundamentals 2021 (SI) atau McQuiston dkk. (2005).</p>
-  <h4>Definisi &amp; notasi</h4><p>Pada RH = 0%: p_w = 0, W = 0, h = 1,006*T; pada RH = 100%: T_db = T_wb = T_dp.</p>
-  <h4>Rumus &amp; prosedur</h4><p>1) Uji input batas bawah dan atas. 2) Pastikan tidak terjadi pembagian nol atau logaritma angka negatif (terutama saat menghitung T_dp pada RH = 0%). 3) Cek kesinambungan hasil.</p>
-  <h4>Contoh &amp; latihan</h4><p>Saat RH = 0%, rumus T_dp dengan ln(p_w/0,61078) akan memicu kesalahan domain matematika jika tidak dilindungi cabang kondisi if p_w <= 0. Latihan: berapa entalpi udara kering murni (RH = 0%) pada T = 25 degC? (Kunci: 25,15 kJ/kg_da.)</p>
-  <h4>Batas Cakupan</h4><p>Pengujian perangkat lunak produksi lengkap mengikuti standar rekayasa perangkat lunak.</p>
-  <h4>Keterkaitan</h4><p>Menjamin keandalan kalkulator internal sebelum digunakan pada proyek komersial.</p>
-  <h4>Kesalahan umum</h4><p>Membiarkan rumus invers Tetens gagal (NaN/#NUM!) ketika pengguna memasukkan RH = 0%.</p>
+  <h4>Tujuan</h4>
+  <p>Mencegah pembaca menganggap garis bola basah dan garis entalpi sama hanya karena tampak sejajar, serta mendorong koreksi atau verifikasi ketika deviasi entalpi berpengaruh pada hasil. [S2]</p>
+  <h4>Cakupan</h4>
+  <p>Pada bagan psikrometri, garis suhu bola basah konstan sering mendekati garis entalpi konstan, tetapi keduanya mewakili besaran yang berbeda. Kedekatan visual tersebut merupakan pendekatan grafis, bukan identitas termodinamika yang berlaku tanpa syarat.</p>
+  <h4>Kaitan</h4>
+  <p>Kesalahan menyamakan kedua garis dapat merambat ke estimasi entalpi, beban proses, atau neraca energi. Dampaknya bergantung pada keadaan udara dan ketelitian yang dibutuhkan dalam analisis.</p>
+  <h4>Kedalaman</h4>
+  <p>Gunakan label dan skala masing-masing keluarga garis, lalu periksa entalpi melalui skala entalpi atau perhitungan yang sesuai bila hasilnya penting. Jika pendekatan kesetaraan dipakai untuk estimasi, nyatakan asumsi tersebut dan jangan menyajikannya sebagai nilai eksak.</p>
+  <h4>Contoh</h4>
+  <p>Titik 2 pada 34 °C dan 65% RH memiliki entalpi terverifikasi 90,60 kJ/kg, W = 0,02199 kg/kg, dan suhu titik embun 26,48 °C. Untuk menilai entalpi titik ini, baca skala entalpi secara langsung atau verifikasi dengan perhitungan, alih-alih menyalin nilai dari garis bola basah yang tampak sejajar.</p>
+  <h4>Visual</h4>
+  <p>Perbesar wilayah bagan tempat satu garis bola basah dan satu garis entalpi berdekatan, lalu tandai bahwa keduanya memiliki label dan nilai acuan tersendiri. Tambahkan contoh panah pembacaan ke skala yang benar untuk masing-masing sifat.</p>
+  <h4>Batas</h4>
+  <p>Besarnya deviasi tidak dapat dinyatakan sebagai satu angka universal karena dipengaruhi kondisi udara, tekanan, dan resolusi bagan. Jangan mengoreksi secara tebakan; gunakan data sifat yang konsisten atau metode perhitungan yang tervalidasi.</p>
+  <h4>Keterkaitan</h4>
+  <p>Subbab ini menerapkan pembedaan keluarga garis dari subbab B dan ketelitian penentuan titik dari subbab D. Kebiasaan memeriksa sifat secara terpisah membantu menjaga keandalan estimasi psikrometri untuk analisis tata udara.</p>
   </details>
 </details>
 
 <details>
-<summary><h2>Bab 18: Sintesis Proyek Desain: Pengondisian Udara Gedung Tropis</h2></summary>
-<p><strong>Catatan:</strong> Bab penutup ini merangkai seluruh keterampilan Buku 53 dalam satu studi kasus terpadu sebagai jembatan menuju Buku 54 (ducting, VAV, dan ventilasi).</p>
+<summary><h2>Bab 10: Proses Pemanasan dan Pendinginan Sensibel</h2></summary>
+<p><em>Konteks bab:</em> Bab ini membahas perubahan suhu udara lembap ketika kandungan uap airnya tetap, serta membedakannya dari proses yang mengubah rasio kelembaban. Pemahaman ini membantu membaca lintasan proses pada diagram psikrometrik dan memperkirakan dampak pemanasan atau pendinginan pada kondisi udara ruang.</p>
   <details>
-  <summary><h3>A. Penetapan Basis Desain Iklim dan Ruang Target</h3></summary>
-  <p><strong>Catatan:</strong> Fokus subbab 18A adalah penguasaan teknis tentang penetapan basis desain iklim dan ruang target untuk analisis dan desain tata udara.</p>
+  <summary><h3>A. Ciri proses sensibel: jalur horizontal pada rasio kelembaban konstan</h3></summary>
   <p><strong>Brief:</strong></p>
-  <h4>Tujuan</h4><p>Pembaca mampu menjelaskan dan menerapkan prinsip merumuskan pasangan kondisi desain udara luar tropis (Jakarta: 35,0 degC, 60% RH) dan target ruang nyaman (24,0 degC, 50% RH).</p>
-  <h4>Poin bahasan</h4><p>Pembahasan penetapan basis desain iklim dan ruang target meliputi parameter utama, mekanisme fisik, penerapan operasional pada sistem tata udara, serta rujukan ke ASHRAE Handbook Fundamentals 2021 (SI) atau McQuiston dkk. (2005).</p>
-  <h4>Definisi &amp; notasi</h4><p>OA: T = 35,0 degC, RH = 60%, W = 21,42 g/kg_da, h = 90,18 kJ/kg_da; RA/R: T = 24,0 degC, RH = 50%, W = 9,29 g/kg_da, h = 47,80 kJ/kg_da.</p>
-  <h4>Rumus &amp; prosedur</h4><p>1) Verifikasi zona elevasi P proyek. 2) Pilih data cuaca puncak ASHRAE sesuai persentil desain (0,4% atau 1%). 3) Pastikan target ruang memenuhi zona kenyamanan ASHRAE 55-2023.</p>
-  <h4>Contoh &amp; latihan</h4><p>Selisih entalpi luar–dalam Jakarta sebesar 42,38 kJ/kg_da (lebih dari separuhnya berasal dari beda rasio kelembapan 12,13 g/kg_da). Latihan: mengapa data cuaca persentil 0,4% atau 1% dipakai alih-alih rekor suhu tertinggi sepanjang masa? (Kunci: untuk menghindari oversizing sistem yang boros biaya dan buruk di beban parsial.)</p>
-  <h4>Batas Cakupan</h4><p>Data klimatologi statistik lengkap >9.000 stasiun mengacu pada suplemen cuaca ASHRAE Fundamentals.</p>
-  <h4>Keterkaitan</h4><p>Mengikat seluruh parameter kanonik dari Bab 1 sampai Bab 12.</p>
-  <h4>Kesalahan umum</h4><p>Merancang AC gedung di Jakarta dengan asumsi udara luar kering 35 degC, 30% RH.</p>
+  <h4>Tujuan</h4>
+  <p>[S2] Menjelaskan ciri proses sensibel pada udara lembap, yaitu perubahan suhu tanpa perubahan rasio kelembaban W. Peserta dapat mengenali lintasan horizontal pada diagram psikrometrik dan membedakannya dari proses yang melibatkan penambahan atau penghilangan uap air.</p>
+  <h4>Cakupan</h4>
+  <p>Uraian mencakup pemanasan dan pendinginan sensibel ketika tidak terjadi kondensasi maupun penambahan uap air. Pada tekanan tetap, W dan tekanan parsial uap air tetap, sementara suhu bola kering dan entalpi berubah.</p>
+  <h4>Kaitan</h4>
+  <p>Lintasan horizontal pada diagram psikrometrik menunjukkan W konstan, bukan kelembapan relatif yang konstan. Karena tekanan uap jenuh berubah bersama suhu, RH berubah meskipun massa uap air per massa udara kering tidak berubah.</p>
+  <h4>Kedalaman</h4>
+  <p>Bahas hubungan antara suhu bola kering, W, tekanan uap, dan entalpi tanpa mengembangkan perhitungan psikrometrik lanjutan. Tegaskan bahwa asumsi tekanan tetap dan tidak adanya perpindahan massa uap air diperlukan agar lintasan tersebut berlaku.</p>
+  <h4>Contoh</h4>
+  <p>Udara dalam saluran dipanaskan oleh koil kering tanpa kebocoran uap air; keadaan bergerak ke suhu bola kering yang lebih tinggi pada W yang sama. Jika udara didinginkan tetapi tetap berada di atas titik embunnya, lintasannya bergerak ke suhu lebih rendah dengan W tetap.</p>
+  <h4>Visual</h4>
+  <p>Tampilkan diagram psikrometrik dengan satu lintasan horizontal berpanah ke kanan untuk pemanasan dan ke kiri untuk pendinginan. Beri label “W konstan” serta tandai bahwa garis RH memotong lintasan pada nilai yang berbeda.</p>
+  <h4>Batas</h4>
+  <p>Jangan menyamakan proses sensibel dengan kondisi RH tetap atau dengan proses yang selalu terjadi tanpa perpindahan panas laten pada seluruh sistem. Lintasan horizontal tidak lagi menggambarkan keadaan setelah kondensasi mulai berlangsung atau uap air ditambahkan.</p>
+  <h4>Keterkaitan</h4>
+  <p>Konsep W konstan menjadi dasar untuk menghitung perubahan RH dan entalpi pada pemanasan sensibel. Konsep ini juga membantu membedakan pendinginan sensibel dari pendinginan yang disertai dehumidifikasi.</p>
   </details>
   <details>
-  <summary><h3>B. Integrasi Pencampuran dan Perhitungan Koil AHU</h3></summary>
-  <p><strong>Catatan:</strong> Fokus subbab 18B adalah penguasaan teknis tentang integrasi pencampuran dan perhitungan koil ahu untuk analisis dan desain tata udara.</p>
+  <summary><h3>B. Contoh pemanasan sensibel dari 10 °C / 80% RH ke 22 °C (RH turun ke 37,1%, Δh = 12,21 kJ/kg)</h3></summary>
   <p><strong>Brief:</strong></p>
-  <h4>Tujuan</h4><p>Pembaca mampu menjelaskan dan menerapkan prinsip mengerjakan perhitungan penuh mulai dari kotak pencampur 30% OA / 70% RA hingga kapasitas koil pendingin pada m_da = 2,5 kg_da/s.</p>
-  <h4>Poin bahasan</h4><p>Pembahasan integrasi pencampuran dan perhitungan koil ahu meliputi parameter utama, mekanisme fisik, penerapan operasional pada sistem tata udara, serta rujukan ke ASHRAE Handbook Fundamentals 2021 (SI) atau McQuiston dkk. (2005).</p>
-  <h4>Definisi &amp; notasi</h4><p>M: 27,35 degC, 56,7% RH, W = 12,93 g/kg_da, h = 60,52 kJ/kg_da; S: 13,0 degC, 90% RH, W = 8,39 g/kg_da, h = 34,25 kJ/kg_da.</p>
-  <h4>Rumus &amp; prosedur</h4><p>1) Hitung kondisi M dengan aturan campuran (Bab 10). 2) Tentukan Q_tot, Q_sen, Q_lat, dan SHR koil (Bab 8). 3) Hitung laju air kondensat m_cond untuk sistem drainase.</p>
-  <h4>Contoh &amp; latihan</h4><p>Hasil lengkap proyek: Q_tot = 65,66 kW, Q_sen = 36,09 kW, Q_lat = 29,57 kW, SHR = 0,550, dan laju kondensat = 40,92 L/h. Latihan: berapa kapasitas pendinginan koil tersebut dalam satuan Ton Refrigerasi (1 TR = 3,517 kW)? (Kunci: 18,67 TR.)</p>
-  <h4>Batas Cakupan</h4><p>Perhitungan penurunan tekanan jaringan pipa air dingin dan saluran udara dilanjutkan di Buku 54.</p>
-  <h4>Keterkaitan</h4><p>Sintesis langsung Bab 8, Bab 10, dan Bab 11.</p>
-  <h4>Kesalahan umum</h4><p>Melupakan pemisahan kapasitas laten sehingga unit yang dibeli tidak mampu mengembunkan 40,9 L/h uap air.</p>
+  <h4>Tujuan</h4>
+  <p>[S1] Menelusuri perubahan keadaan udara saat dipanaskan dari 10 °C dan 80% RH hingga 22 °C dengan W tetap. Peserta dapat menghubungkan penurunan RH dengan kenaikan tekanan uap jenuh serta menafsirkan kenaikan entalpi sebesar Δh = 12,21 kJ/kg.</p>
+  <h4>Cakupan</h4>
+  <p>Contoh mengikuti lintasan pemanasan sensibel pada tekanan atmosfer 101,325 kPa dan menganggap tidak ada penambahan atau penghilangan uap air. Rasio kelembaban tetap W = 0,00609 kg/kg dan tekanan parsial uap tetap p<sub>w</sub> = 0,9824 kPa.</p>
+  <h4>Kaitan</h4>
+  <p>Pada suhu akhir 22 °C, tekanan uap jenuh lebih tinggi daripada pada 10 °C, sedangkan p<sub>w</sub> tidak berubah. Akibatnya, RH turun menjadi 37,1% meskipun udara tidak kehilangan uap air selama pemanasan.</p>
+  <h4>Kedalaman</h4>
+  <p>Jelaskan bahwa perubahan entalpi Δh = 12,21 kJ/kg dinyatakan per kilogram udara kering untuk lintasan dan kondisi yang diberikan. Bedakan penurunan RH dari penurunan W agar pembaca tidak menyimpulkan bahwa pemanas mengeringkan udara dengan mengeluarkan kelembapan.</p>
+  <h4>Contoh</h4>
+  <p>Udara luar pada 10 °C dan 80% RH dialirkan melalui pemanas yang menaikkan suhu hingga 22 °C tanpa pelembap. Di keluaran, W tetap 0,00609 kg/kg, p<sub>w</sub> tetap 0,9824 kPa, RH menjadi 37,1%, dan entalpi bertambah 12,21 kJ/kg.</p>
+  <h4>Visual</h4>
+  <p>Gunakan diagram psikrometrik dengan titik awal 10 °C / 80% RH dan titik akhir 22 °C / 37,1% RH yang dihubungkan oleh garis horizontal. Tambahkan kotak data untuk W, p<sub>w</sub>, dan Δh supaya besaran yang tetap dan berubah terlihat jelas.</p>
+  <h4>Batas</h4>
+  <p>Angka contoh berlaku untuk kondisi dan basis perhitungan yang dinyatakan, bukan untuk setiap tekanan atmosfer atau kondisi udara awal. Jangan mengubah nilai W tetap menjadi klaim bahwa RH juga tetap.</p>
+  <h4>Keterkaitan</h4>
+  <p>Contoh ini menerapkan lintasan horizontal pada subbab A dan menunjukkan konsekuensi praktis pemanasan terhadap RH. Perubahan RH tersebut menjadi konteks untuk memahami mengapa udara yang dipanaskan dapat mendukung pengeringan tanpa kehilangan kandungan uap airnya.</p>
   </details>
   <details>
-  <summary><h3>C. Evaluasi Opsi Penambahan ERV untuk Efisiensi Energi</h3></summary>
-  <p><strong>Catatan:</strong> Fokus subbab 18C adalah penguasaan teknis tentang evaluasi opsi penambahan erv untuk efisiensi energi untuk analisis dan desain tata udara.</p>
+  <summary><h3>C. Pendinginan sensibel tanpa kondensasi selama suhu permukaan tetap di atas titik embun</h3></summary>
   <p><strong>Brief:</strong></p>
-  <h4>Tujuan</h4><p>Pembaca mampu menjelaskan dan menerapkan prinsip membandingkan kapasitas koil dasar tanpa ERV terhadap skenario pra-pengondisian udara segar memakai ERV (eps_t = 0,75).</p>
-  <h4>Poin bahasan</h4><p>Pembahasan evaluasi opsi penambahan erv untuk efisiensi energi meliputi parameter utama, mekanisme fisik, penerapan operasional pada sistem tata udara, serta rujukan ke ASHRAE Handbook Fundamentals 2021 (SI) atau McQuiston dkk. (2005).</p>
-  <h4>Definisi &amp; notasi</h4><p>m_da,o = 0,30 * 2,5 = 0,75 kg_da/s; penghematan entalpi per kg udara luar = 0,75 * 42,38 = 31,79 kJ/kg_da.</p>
-  <h4>Rumus &amp; prosedur</h4><p>1) Hitung aliran udara luar m_da,o. 2) Hitung penghematan Q_saved = m_da,o * eps_t * (h_o - h_r). 3) Kurangkan dari Q_tot awal untuk memperoleh kapasitas koil baru.</p>
-  <h4>Contoh &amp; latihan</h4><p>Penambahan ERV memangkas beban koil sebesar 0,75 * 31,79 = 23,84 kW sehingga Q_tot turun dari 65,66 kW menjadi 41,82 kW (-36,3%!). Latihan: hitung sisa beban koil jika efektivitas ERV hanya 0,60. (Kunci: 46,59 kW.)</p>
-  <h4>Batas Cakupan</h4><p>Konsumsi daya kipas tambahan akibat jatuh tekan roda ERV wajib dihitung di Buku 54.</p>
-  <h4>Keterkaitan</h4><p>Menunjukkan nilai ekonomi pemulihan energi Bab 13 secara langsung pada kasus proyek.</p>
-  <h4>Kesalahan umum</h4><p>Mengabaikan lonjakan konsumsi daya kipas jika penukar kalor ERV yang dipilih bertekanan jatuh terlalu tinggi.</p>
+  <h4>Tujuan</h4>
+  <p>[S2] Menjelaskan syarat pendinginan sensibel tanpa kondensasi pada permukaan penukar kalor, yaitu suhu permukaan tetap di atas titik embun udara yang bersentuhan dengannya. Peserta dapat mengidentifikasi kapan W tetap dan kapan pendinginan mulai disertai penghilangan uap air.</p>
+  <h4>Cakupan</h4>
+  <p>Pembahasan mencakup udara yang didinginkan oleh permukaan lebih dingin daripada udara, tetapi tetap lebih hangat daripada titik embun setempat. Selama permukaan tidak mendorong udara di dekatnya di bawah titik embun, kondensat tidak terbentuk dan W udara tetap.</p>
+  <h4>Kaitan</h4>
+  <p>Titik embun menandai suhu ketika uap air yang ada mencapai kejenuhan pada tekanan parsialnya. Bila permukaan koil mencapai atau berada di bawah kondisi titik embun udara yang bersentuhan dengannya, sebagian uap air dapat mengembun dan proses tidak lagi murni sensibel.</p>
+  <h4>Kedalaman</h4>
+  <p>Terangkan bahwa suhu permukaan dan kondisi udara lokal perlu dibandingkan, bukan hanya suhu udara rata-rata masuk dan keluar. Dalam koil nyata, distribusi suhu permukaan dapat membuat sebagian area mengalami kondensasi meskipun area lain tetap menjalani pendinginan sensibel.</p>
+  <h4>Contoh</h4>
+  <p>Udara melewati permukaan pendingin yang suhunya tetap di atas titik embun udara setempat; suhu bola kering udara turun, tetapi W tidak berubah dan tidak ada air yang terkumpul pada koil. Jika suhu bagian permukaan turun melewati titik embun, kondensasi dapat dimulai dan W udara keluar dapat berkurang.</p>
+  <h4>Visual</h4>
+  <p>Gambarkan lintasan pendinginan horizontal menuju suhu lebih rendah, lalu tunjukkan titik embun sebagai batas bagi awal kondensasi. Sertakan skema koil dengan label suhu permukaan di atas titik embun untuk kasus sensibel dan di bawah titik embun untuk kasus yang berpotensi menghasilkan kondensat.</p>
+  <h4>Batas</h4>
+  <p>Jangan menyimpulkan bahwa seluruh koil bebas kondensasi hanya dari suhu udara keluar; permukaan lokal yang lebih dingin tetap dapat menyebabkan kondensasi. Asumsi W tetap berlaku hanya jika tidak ada perpindahan massa uap air dari udara ke permukaan.</p>
+  <h4>Keterkaitan</h4>
+  <p>Pembeda ini melengkapi proses pemanasan dan pendinginan sensibel dengan syarat fisik yang menentukan apakah kelembapan berubah. Pemahaman tersebut diperlukan sebelum menganalisis pendinginan dan dehumidifikasi secara bersamaan.</p>
   </details>
   <details>
-  <summary><h3>D. Pemeriksaan Kinerja Beban Parsial dan Risiko Pengap</h3></summary>
-  <p><strong>Catatan:</strong> Fokus subbab 18D adalah penguasaan teknis tentang pemeriksaan kinerja beban parsial dan risiko pengap untuk analisis dan desain tata udara.</p>
+  <summary><h3>D. Perubahan RH dan kerapatan udara selama pemanasan serta implikasinya bagi pengeringan udara</h3></summary>
   <p><strong>Brief:</strong></p>
-  <h4>Tujuan</h4><p>Pembaca mampu menjelaskan dan menerapkan prinsip menguji desain koil pada kondisi mendung/hujan tropis (27 degC, 85% RH) dan jam pagi hari untuk menjamin RH ruang tetap <= 60%.</p>
-  <h4>Poin bahasan</h4><p>Pembahasan pemeriksaan kinerja beban parsial dan risiko pengap meliputi parameter utama, mekanisme fisik, penerapan operasional pada sistem tata udara, serta rujukan ke ASHRAE Handbook Fundamentals 2021 (SI) atau McQuiston dkk. (2005).</p>
-  <h4>Definisi &amp; notasi</h4><p>Pada kondisi beban parsial, kontrol kelembapan menuntut pemantauan RH ruang bersamaan dengan T_db.</p>
-  <h4>Rumus &amp; prosedur</h4><p>1) Plot kondisi udara luar beban parsial. 2) Hitung ulang RSHR dan GSHR. 3) Verifikasi apakah penyesuaian VFD kipas atau DOAS mampu menjaga T_dp suplai di bawah T_dp ruang.</p>
-  <h4>Contoh &amp; latihan</h4><p>Dengan RSHR jatuh ke 0,50 saat hujan deras, menurunkan debit kipas sebesar 20% menjaga permukaan koil tetap dingin dan kondensasi aktif. Latihan: mengapa pemeriksaan beban parsial penting selain beban puncak? (Kunci: karena sistem HVAC beroperasi pada beban parsial selama mayoritas jam dalam setahun.)</p>
-  <h4>Batas Cakupan</h4><p>Strategi pengendalian DDC dan katup dua arah/tiga arah dibahas rinci di Buku 54.</p>
-  <h4>Keterkaitan</h4><p>Mengintegrasikan Bab 8F dan Bab 17C.</p>
-  <h4>Kesalahan umum</h4><p>Menutup studi desain hanya pada kondisi jam puncak pukul 14.00 tanpa mengecek kondisi lembap pagi atau malam hari.</p>
+  <h4>Tujuan</h4>
+  <p>[S2] Menjelaskan bahwa pemanasan pada W tetap menurunkan RH dan umumnya menurunkan kerapatan udara pada tekanan yang sama. Peserta dapat membedakan penurunan RH dari pengurangan kandungan uap air serta menilai peran pemanasan dalam proses pengeringan.</p>
+  <h4>Cakupan</h4>
+  <p>Uraian membahas perubahan tekanan uap jenuh, RH, volume spesifik, dan kerapatan ketika udara dipanaskan tanpa pertukaran uap air. Pengeringan dijelaskan sebagai kemampuan udara hangat menerima kelembapan tambahan dalam proses berikutnya, bukan sebagai bukti bahwa pemanasan sendiri menghilangkan air.</p>
+  <h4>Kaitan</h4>
+  <p>Pada W tetap, tekanan parsial uap air tidak bertambah hanya karena suhu naik, sedangkan tekanan uap jenuh meningkat sehingga RH menurun. Pada tekanan total yang sama, volume spesifik udara umumnya meningkat dan kerapatan massanya menurun seiring pemanasan.</p>
+  <h4>Kedalaman</h4>
+  <p>Bedakan kerapatan udara lembap dari massa uap air per kilogram udara kering; perubahan satu besaran tidak otomatis berarti perubahan yang sama pada besaran lainnya. Jelaskan bahwa potensi pengeringan juga bergantung pada kondisi bahan, suhu, aliran udara, dan perbedaan tekanan uap antara permukaan bahan dan udara.</p>
+  <h4>Contoh</h4>
+  <p>Udara dipanaskan sebelum dialirkan melewati bahan lembap: RH yang lebih rendah dapat memperbesar dorongan perpindahan kelembapan dari bahan ke udara. Agar proses benar-benar mengurangi kadar air bahan, uap air yang diterima udara harus dibawa pergi atau dikeluarkan melalui tahap lain.</p>
+  <h4>Visual</h4>
+  <p>Tampilkan lintasan horizontal pemanasan dengan penanda RH yang menurun dan volume spesifik yang meningkat. Tambahkan skema bahan lembap, aliran udara hangat masuk, dan udara yang membawa kelembapan keluar untuk menunjukkan bahwa pemanas bukan perangkap air.</p>
+  <h4>Batas</h4>
+  <p>Penurunan RH akibat pemanasan tidak boleh dilaporkan sebagai pengurangan W apabila tidak ada proses pembuangan atau pemindahan uap air. Dampak pada laju pengeringan tidak dapat ditetapkan dari RH saja tanpa mempertimbangkan kondisi bahan dan perpindahan massa.</p>
+  <h4>Keterkaitan</h4>
+  <p>Subbab ini menerapkan perubahan RH pada contoh pemanasan 10 °C ke 22 °C dan menghubungkannya dengan penggunaan udara hangat untuk pengeringan. Pembedaan antara pemanasan dan dehumidifikasi juga menjadi dasar memahami pemanasan ulang setelah penghilangan kelembapan.</p>
   </details>
   <details>
-  <summary><h3>E. Jembatan Menuju Desain Sistem Gedung (Buku 54)</h3></summary>
-  <p><strong>Catatan:</strong> Fokus subbab 18E adalah penguasaan teknis tentang jembatan menuju desain sistem gedung (buku 54) untuk analisis dan desain tata udara.</p>
+  <summary><h3>E. Pemanasan ulang (reheat) sebagai pengatur suhu pasca-dehumidifikasi tanpa menaikkan W</h3></summary>
   <p><strong>Brief:</strong></p>
-  <h4>Tujuan</h4><p>Pembaca mampu menjelaskan dan menerapkan prinsip merangkum seluruh output psikrometri (m_da, V_dot, Q_tot, Q_sen, Q_lat, T_s, T_dp) yang diserahkan ke tahap perhitungan ducting, VAV, dan ventilasi di Buku 54.</p>
-  <h4>Poin bahasan</h4><p>Pembahasan jembatan menuju desain sistem gedung (buku 54) meliputi parameter utama, mekanisme fisik, penerapan operasional pada sistem tata udara, serta rujukan ke ASHRAE Handbook Fundamentals 2021 (SI) atau McQuiston dkk. (2005).</p>
-  <h4>Definisi &amp; notasi</h4><p>Data serah terima minimum: V_dot = 2,054 m3/s (pada v_s = 0,8216 m3/kg_da), Q_tot = 65,66 kW (atau 41,82 kW dengan ERV), kondensat = 40,92 L/h.</p>
-  <h4>Rumus &amp; prosedur</h4><p>1) Susun tabel jadwal kapasitas (coil schedule) lengkap. 2) Pastikan seluruh angka bersatuan SI konsisten. 3) Rujuk ke Buku 54 untuk distribusi saluran udara, pemilihan kipas, dan standar ventilasi ASHRAE 62.1.</p>
-  <h4>Contoh &amp; latihan</h4><p>Dengan jadwal koil lengkap dari psikrometri ini, insinyur HVAC di Buku 54 dapat langsung menentukan ukuran saluran utama (duct sizing) dan unit chiller. Latihan: sebutkan tiga besaran utama keluaran psikrometri yang dibutuhkan untuk merancang sistem distribusi udara di Buku 54. (Kunci: debit volumetrik suplai m3/s, suhu suplai T_s, dan beban total/sensibel koil kW.)</p>
-  <h4>Batas Cakupan</h4><p>Seluruh perangkat keras distribusi udara (ducting, diffuser, VAV box, chiller, cooling tower) merupakan ranah Buku 54.</p>
-  <h4>Keterkaitan</h4><p>Menutup estafet Buku 53 secara tuntas menuju Buku 54 dalam rumpun Refrigerasi dan Tata Udara.</p>
-  <h4>Kesalahan umum</h4><p>Melompat langsung ke gambar denah ducting tanpa menuntaskan perhitungan psikrometri dan kondensasi.</p>
+  <h4>Tujuan</h4>
+  <p>[S2] Menjelaskan pemanasan ulang sebagai cara menaikkan suhu udara setelah dehumidifikasi sambil mempertahankan rasio kelembaban W yang telah dicapai. Peserta dapat membedakan pengaturan suhu ini dari pelembapan dan mengenali perubahan RH yang menyertainya.</p>
+  <h4>Cakupan</h4>
+  <p>Bahasan mengikuti udara yang terlebih dahulu didinginkan hingga terjadi kondensasi dan penurunan W, kemudian dipanaskan kembali tanpa penambahan uap air. Pada tahap reheat, suhu dan entalpi meningkat, RH menurun, sedangkan W tetap pada nilai setelah dehumidifikasi.</p>
+  <h4>Kaitan</h4>
+  <p>Dehumidifikasi menghasilkan udara dengan kandungan uap air lebih rendah, tetapi suhu keluarnya dapat terlalu rendah untuk kebutuhan ruang atau proses. Pemanasan ulang mengatur suhu suplai tanpa membatalkan penurunan W yang telah dicapai pada tahap pendinginan dan pengembunan.</p>
+  <h4>Kedalaman</h4>
+  <p>Terangkan bahwa lintasan reheat pada diagram psikrometrik bergerak horizontal ke kanan dari keadaan udara setelah dehumidifikasi. Pemanasan ulang tidak menaikkan W kecuali terjadi pelembapan, kebocoran uap, atau proses lain yang menambahkan air ke aliran udara.</p>
+  <h4>Contoh</h4>
+  <p>Dalam sistem tata udara, koil mendinginkan dan mendehumidifikasi udara sebelum pemanas ulang menaikkan suhu suplai ke nilai yang sesuai bagi ruang. Udara yang telah dikeringkan tetap memiliki W pasca-koil, sementara RH turun selama proses reheat karena suhu naik.</p>
+  <h4>Visual</h4>
+  <p>Susun diagram dengan lintasan pertama menuju suhu lebih rendah dan W lebih kecil pada koil pendingin, diikuti lintasan horizontal ke kanan pada tahap reheat. Tandai keadaan sebelum pendinginan, sesudah dehumidifikasi, dan sesudah pemanasan ulang agar fungsi tiap komponen tidak tertukar.</p>
+  <h4>Batas</h4>
+  <p>Reheat tidak menghilangkan uap air tambahan dari udara; fungsi pengurangan W berlangsung pada tahap pendinginan yang menghasilkan kondensat. Kebutuhan suhu suplai dan kelembapan ruang harus dinilai bersama agar pemanasan ulang tidak dianggap sebagai pengganti pengendalian dehumidifikasi.</p>
+  <h4>Keterkaitan</h4>
+  <p>Konsep W konstan selama reheat mengandalkan ciri proses sensibel pada subbab A, sedangkan tahap awalnya mengandalkan pemahaman titik embun dan kondensasi pada subbab C. Rangkaian tersebut memperlihatkan bahwa pengendalian suhu dan pengendalian kelembapan dapat dilakukan pada tahap yang berbeda.</p>
   </details>
 </details>
 
-<h2>Daftar Pustaka Utama</h2>
+<details>
+<summary><h2>Bab 11: Pendinginan dengan Dehumidifikasi pada Koil Dingin</h2></summary>
+<p><em>Konteks bab:</em> Bab ini membahas bagaimana udara yang melewati koil dingin dapat kehilangan panas sekaligus kandungan uap airnya. Jalur psikrometrik, suhu permukaan efektif koil, dan pembagian beban sensibel-laten digunakan untuk memahami kinerja proses serta risikonya.</p>
+  <details>
+  <summary><h3>A. Jalur proses melengkung menuju suhu permukaan efektif koil (Apparatus Dew Point)</h3></summary>
+  <p><strong>Brief:</strong> Udara yang melewati koil dingin umumnya mengalami pendinginan dan, setelah permukaannya cukup dingin, kondensasi uap air. Karena aliran udara tidak seluruhnya bersentuhan dengan koil secara setara, lintasan proses nyata dapat melengkung pada bagan psikrometrik.</p>
+  <h4>Tujuan</h4>
+  <p>Jelaskan Apparatus Dew Point (ADP) sebagai suhu permukaan efektif koil yang menjadi acuan pendekatan lintasan udara menuju keadaan jenuh. [S2] Pembaca perlu memahami bahwa ADP merupakan representasi proses, bukan jaminan bahwa seluruh permukaan koil memiliki suhu seragam.</p>
+  <h4>Cakupan</h4>
+  <p>Uraikan bahwa udara masuk didinginkan ketika bertukar panas dengan permukaan koil, lalu kandungan uap airnya berkurang jika suhu permukaan berada di bawah titik embun udara. Pada bagan psikrometrik, perpanjangan garis dari keadaan udara masuk melalui keadaan udara keluar mendekati titik jenuh yang dikaitkan dengan ADP.</p>
+  <h4>Kaitan</h4>
+  <p>Konsep ADP menjadi dasar untuk menjelaskan faktor pintas pada subbab berikutnya, sebab selisih keadaan udara keluar dari keadaan jenuh pada ADP berkaitan dengan fraksi aliran yang tidak mencapai kondisi efektif permukaan koil. ADP juga membantu menafsirkan suhu koil dan kemampuan dehumidifikasi tanpa menyamakan suhu udara keluar dengan suhu permukaan.</p>
+  <h4>Kedalaman</h4>
+  <p>Tekankan bahwa lintasan melengkung merupakan pendekatan terhadap proses aliran nyata, sedangkan garis lurus menuju ADP adalah penyederhanaan analitis yang lazim digunakan. Jelaskan pula bahwa distribusi kecepatan, susunan sirip, dan kondisi permukaan dapat membuat pendekatan tersebut tidak sepenuhnya menggambarkan setiap bagian aliran.</p>
+  <h4>Contoh</h4>
+  <p>Untuk udara masuk yang hangat dan lembap, penurunan suhu permukaan koil hingga di bawah titik embun memungkinkan uap air mengembun, sehingga udara keluar memiliki rasio kelembapan lebih rendah. Pada bagan, ADP dapat diperkirakan dengan memperpanjang garis proses dari titik masuk melalui titik keluar menuju kurva jenuh.</p>
+  <h4>Visual</h4>
+  <p>Sajikan bagan psikrometrik dengan kurva jenuh, titik udara masuk dan keluar, serta lintasan proses yang melengkung. Tambahkan garis bantu dari kedua titik keadaan menuju titik jenuh bertanda ADP dan labeli sebagai pendekatan analitis.</p>
+  <h4>Batas</h4>
+  <p>Jangan menyajikan ADP sebagai pengukuran langsung suhu rata-rata seluruh koil atau sebagai titik keadaan yang selalu dapat ditentukan tepat dari data terbatas. Perhitungan praktis memerlukan keadaan udara masuk-keluar serta asumsi yang sesuai tentang koil dan aliran udara.</p>
+  <h4>Keterkaitan</h4>
+  <p>ADP menghubungkan pembacaan bagan psikrometrik dengan kinerja koil, sedangkan faktor pintas mengukur seberapa jauh udara keluar menyimpang dari keadaan ideal yang terkait dengannya. Pemahaman ini menyiapkan pembaca untuk memisahkan penurunan entalpi menjadi beban sensibel dan laten.</p>
+  </details>
+  <details>
+  <summary><h3>B. Faktor pintas (bypass factor) dan makna udara yang tidak bersentuhan langsung dengan permukaan koil</h3></summary>
+  <p><strong>Brief:</strong> Tidak semua udara yang melewati koil mengalami pertukaran panas dan massa dengan intensitas yang sama. Faktor pintas merangkum penyimpangan kinerja nyata dari kondisi ideal ketika seluruh udara mencapai keadaan yang dikaitkan dengan ADP.</p>
+  <h4>Tujuan</h4>
+  <p>Jelaskan faktor pintas sebagai ukuran fraksi efektif udara yang seolah-olah melewati koil tanpa mencapai kesetimbangan dengan permukaan efektifnya. [S2] Pembaca perlu membedakan makna model ini dari gambaran harfiah bahwa udara tertentu pasti melewati koil tanpa kontak fisik.</p>
+  <h4>Cakupan</h4>
+  <p>Bahas hubungan faktor pintas dengan keadaan udara masuk, keadaan udara keluar, dan ADP untuk pendekatan koil yang sesuai. Semakin kecil faktor pintas, semakin dekat keadaan keluar pada keadaan jenuh yang diasosiasikan dengan ADP dan umumnya semakin besar efektivitas pendinginan serta dehumidifikasi.</p>
+  <h4>Kaitan</h4>
+  <p>Faktor pintas melengkapi konsep ADP dengan menunjukkan bahwa koil nyata tidak membawa seluruh udara ke keadaan permukaan efektif. Nilainya juga membantu menjelaskan mengapa udara keluar dari koil dehumidifikasi dapat tetap berada di atas suhu ADP dan memiliki rasio kelembapan lebih tinggi daripada keadaan jenuh pada ADP.</p>
+  <h4>Kedalaman</h4>
+  <p>Terangkan bahwa faktor pintas dapat diperkirakan dari rasio selisih suhu udara terhadap ADP dalam model sederhana, dengan asumsi kondisi aliran dan proses cukup seragam. Jangan menganggap rasio suhu, rasio kelembapan, dan rasio entalpi selalu identik pada semua kondisi atau konfigurasi koil.</p>
+  <h4>Contoh</h4>
+  <p>Jika udara keluar lebih dekat ke ADP, model menunjukkan fraksi pintas yang lebih kecil dibandingkan koil yang menghasilkan udara keluar lebih jauh dari ADP, dengan keadaan masuk yang sama. Perbandingan tersebut berguna untuk menilai perubahan kinerja, tetapi tidak dengan sendirinya mengungkap pola aliran lokal di antara sirip.</p>
+  <h4>Visual</h4>
+  <p>Gambarkan aliran udara masuk yang terbagi secara konseptual menjadi jalur dengan kontak efektif dan jalur yang kurang terpengaruh koil, lalu tunjukkan keduanya bercampur pada keadaan keluar. Sertakan ADP pada kurva jenuh dan beri catatan bahwa pembagian jalur adalah model, bukan pengamatan literal.</p>
+  <h4>Batas</h4>
+  <p>Faktor pintas merupakan parameter pendekatan dan hasilnya bergantung pada kondisi operasi, geometri koil, serta metode evaluasi. Hindari menyimpulkan bahwa perubahan faktor pintas saja selalu menjelaskan perubahan kapasitas, sebab laju aliran udara dan suhu permukaan juga berpengaruh.</p>
+  <h4>Keterkaitan</h4>
+  <p>Setelah memahami faktor pintas, pembaca dapat menafsirkan mengapa keadaan udara keluar tidak selalu jenuh meskipun koil membuang uap air. Konsekuensi energi dari proses nyata tersebut dirinci melalui pemisahan perubahan entalpi total pada subbab C.</p>
+  </details>
+  <details>
+  <summary><h3>C. Pemisahan perubahan entalpi total menjadi komponen sensibel dan laten</h3></summary>
+  <p><strong>Brief:</strong> Koil dingin yang mengembunkan uap air mengurangi entalpi udara melalui pendinginan dan pengurangan kandungan kelembapan. Pemisahan beban sensibel dan laten membantu menghubungkan keadaan udara dengan kapasitas pendinginan yang perlu ditangani sistem.</p>
+  <h4>Tujuan</h4>
+  <p>Uraikan perbedaan komponen sensibel, yang berkaitan dengan perubahan suhu udara, dan komponen laten, yang berkaitan dengan perubahan kandungan uap air serta kondensasi. [S2] Pembaca perlu memahami bahwa jumlah kedua komponen merepresentasikan penurunan entalpi total menurut metode perhitungan yang digunakan.</p>
+  <h4>Cakupan</h4>
+  <p>Jelaskan bahwa perubahan entalpi total antara udara masuk dan keluar dapat diuraikan menjadi komponen sensibel dan laten dengan acuan kondisi serta konvensi perhitungan yang dinyatakan secara jelas. Kenalkan Sensible Heat Ratio (SHR) sebagai perbandingan komponen sensibel terhadap perubahan entalpi total.</p>
+  <h4>Kaitan</h4>
+  <p>Pemisahan ini menerangkan mengapa koil yang mendinginkan udara sekaligus mengurangi kelembapannya memikul beban yang tidak dapat dijelaskan hanya oleh penurunan suhu bola kering. SHR menghubungkan karakter beban ruang dengan pemilihan dan evaluasi proses koil.</p>
+  <h4>Kedalaman</h4>
+  <p>Gunakan satuan kJ/kg udara kering untuk perubahan entalpi spesifik dan nyatakan arah perubahan secara konsisten, misalnya sebagai besaran penurunan yang bernilai positif. Terangkan bahwa pembagian sensibel-laten dalam analisis dapat bergantung pada acuan atau metode, sehingga perhitungan harus menyebutkan konvensinya.</p>
+  <h4>Contoh</h4>
+  <p>Pada pendinginan dan dehumidifikasi dari Titik 2 menuju 14 °C dan 90% RH, penurunan entalpi total adalah 53,87 kJ/kg, dengan komponen sensibel 20,45 kJ/kg dan laten 33,42 kJ/kg. SHR proses tersebut adalah 0,380, yang menunjukkan bahwa komponen laten merupakan bagian besar dari penurunan entalpi.</p>
+  <h4>Visual</h4>
+  <p>Tampilkan diagram batang bertumpuk dengan komponen sensibel 20,45 kJ/kg dan komponen laten 33,42 kJ/kg yang bersama-sama membentuk 53,87 kJ/kg. Tambahkan SHR = 0,380 serta panah proses pada bagan psikrometrik agar pembaca dapat menghubungkan angka energi dengan perubahan keadaan udara.</p>
+  <h4>Batas</h4>
+  <p>Jangan menyamakan SHR dengan kelembapan relatif, efisiensi koil, atau fraksi air kondensat. Angka pembagian komponen hanya dapat dibandingkan secara tepat apabila keadaan awal-akhir dan konvensi perhitungan sama.</p>
+  <h4>Keterkaitan</h4>
+  <p>Contoh numerik pada subbab D menerapkan pemisahan entalpi ini pada keadaan masuk dan keluar yang ditentukan. Nilai SHR yang rendah juga menegaskan pentingnya kapasitas laten ketika koil melayani udara dengan kandungan uap air tinggi.</p>
+  </details>
+  <details>
+  <summary><h3>D. Contoh numerik: 34 °C / 65% RH ke 14 °C / 90% RH (ΔW = 0,01303 kg/kg, SHR = 0,380)</h3></summary>
+  <p><strong>Brief:</strong> Contoh ini menghitung perubahan kelembapan dan entalpi saat udara pada 34 °C dan 65% RH didinginkan hingga 14 °C dan 90% RH. Hasilnya memperlihatkan bahwa proses tersebut membuang uap air sekaligus menghasilkan beban pendinginan sensibel dan laten.</p>
+  <h4>Tujuan</h4>
+  <p>Gunakan data psikrometrik terverifikasi untuk menghitung pengurangan rasio kelembapan, penurunan entalpi total, dan SHR proses koil. [S1] Pembaca diharapkan dapat menafsirkan hasil sebagai besaran per kilogram udara kering, bukan sebagai laju kapasitas tanpa informasi laju aliran.</p>
+  <h4>Cakupan</h4>
+  <p>Keadaan masuk 34 °C dan 65% RH memiliki W = 0,02199 kg/kg serta h = 90,60 kJ/kg, sedangkan keadaan keluar 14 °C dan 90% RH memiliki W5 = 0,00896 kg/kg serta h5 = 36,72 kJ/kg. Selisih kelembapan adalah ΔW = 0,01303 kg/kg dan penurunan entalpi total adalah Δh<sub>tot</sub> = 53,87 kJ/kg.</p>
+  <h4>Kaitan</h4>
+  <p>Pengurangan W menunjukkan massa uap air yang harus dikeluarkan dari setiap kilogram udara kering dalam proses ideal yang dinyatakan oleh keadaan awal dan akhir. Penurunan entalpi menghubungkan proses tersebut dengan beban koil, sementara SHR menunjukkan bagian sensibel dari beban total.</p>
+  <h4>Kedalaman</h4>
+  <p>Dengan komponen yang diberikan, Δh<sub>s</sub> = 20,45 kJ/kg dan Δh<sub>l</sub> = 33,42 kJ/kg; jumlahnya sama dengan Δh<sub>tot</sub> = 53,87 kJ/kg. Perbandingan Δh<sub>s</sub>/Δh<sub>tot</sub> menghasilkan SHR = 0,380 setelah pembulatan.</p>
+  <h4>Contoh</h4>
+  <p>Untuk laju aliran massa udara kering yang diketahui, beban total dapat diperoleh dengan mengalikan laju tersebut dengan Δh<sub>tot</sub>, sedangkan laju pengembunan air dapat dihitung dari laju massa udara kering dikalikan ΔW. Karena laju aliran tidak ditetapkan di sini, hasil utama tetap dinyatakan per kilogram udara kering.</p>
+  <h4>Visual</h4>
+  <p>Buat tabel dua baris yang membandingkan keadaan masuk dan keluar, termasuk suhu, RH, W, dan h, lalu tunjukkan ΔW serta penurunan entalpi di sampingnya. Diagram batang terpisah dapat menampilkan komponen sensibel 20,45 kJ/kg dan laten 33,42 kJ/kg beserta SHR = 0,380.</p>
+  <h4>Batas</h4>
+  <p>Nilai ini berlaku untuk pasangan keadaan yang dinyatakan dan tekanan acuan 101,325 kPa pada data psikrometrik yang digunakan. Jangan menafsirkan ΔW sebagai kapasitas penghilangan air per satuan waktu sebelum laju aliran udara kering diketahui.</p>
+  <h4>Keterkaitan</h4>
+  <p>Contoh menunjukkan besarnya pengurangan kelembapan yang diperlukan untuk mencapai keadaan keluar yang lebih sejuk dan memiliki rasio kelembapan rendah. Subbab E membahas risiko bila suhu koil tidak cukup rendah untuk menghasilkan pengurangan kelembapan seperti itu.</p>
+  </details>
+  <details>
+  <summary><h3>E. Risiko udara terlalu lembap bila suhu koil tidak cukup rendah untuk dehumidifikasi</h3></summary>
+  <p><strong>Brief:</strong> Udara dapat mengalami pendinginan tanpa kehilangan cukup banyak uap air apabila suhu permukaan koil tidak cukup rendah atau kondisi kontaknya tidak memadai. Akibatnya, suhu ruang dapat turun sementara kelembapan tetap tinggi.</p>
+  <h4>Tujuan</h4>
+  <p>Jelaskan hubungan suhu permukaan koil terhadap titik embun udara dan kemampuan koil mengembunkan uap air. [S2] Pembaca perlu mengenali bahwa penurunan suhu udara saja tidak membuktikan bahwa dehumidifikasi berlangsung memadai.</p>
+  <h4>Cakupan</h4>
+  <p>Uraikan bahwa kondensasi memerlukan permukaan koil yang berada di bawah titik embun udara yang bersentuhan dengannya. Jika permukaan tidak cukup dingin, rasio kelembapan dapat tetap mendekati nilai masuk walaupun suhu udara keluar menurun karena pendinginan sensibel.</p>
+  <h4>Kaitan</h4>
+  <p>Kondisi tersebut berkaitan dengan ADP dan faktor pintas: ADP yang terlalu tinggi atau faktor pintas yang besar dapat membuat keadaan keluar jauh dari kondisi jenuh yang efektif untuk membuang uap air. Karena itu, penilaian kinerja perlu melihat suhu dan kelembapan udara keluar, bukan suhu saja.</p>
+  <h4>Kedalaman</h4>
+  <p>Bahas kemungkinan konsekuensi berupa kelembapan ruang yang tidak terkendali, kenyamanan yang menurun, dan meningkatnya risiko kondisi lembap pada permukaan yang rentan jika kondisi lingkungan mendukung. Hindari menyatakan bahwa suhu koil merupakan satu-satunya penentu, karena laju aliran, waktu kontak, dan kondisi beban juga berperan.</p>
+  <h4>Contoh</h4>
+  <p>Jika udara masuk memiliki titik embun lebih tinggi daripada suhu permukaan efektif koil, peluang kondensasi tersedia; namun jika suhu permukaan tidak mencapai kondisi tersebut, pengurangan W dapat kecil atau tidak terjadi. Sistem dapat menunjukkan suhu suplai yang lebih rendah tanpa mencapai pengurangan kelembapan sebesar ΔW = 0,01303 kg/kg pada contoh subbab D.</p>
+  <h4>Visual</h4>
+  <p>Tampilkan dua keadaan udara keluar pada bagan psikrometrik: satu dengan penurunan suhu dan W yang hampir tetap, serta satu dengan penurunan suhu disertai penurunan W. Tambahkan titik embun udara masuk dan suhu permukaan koil untuk memperjelas syarat terjadinya kondensasi.</p>
+  <h4>Batas</h4>
+  <p>Uraian ini menjelaskan prinsip psikrometri dan bukan diagnosis tunggal atas penyebab kelembapan ruang. Penilaian sistem nyata perlu mempertimbangkan kondisi operasi, aliran udara, beban laten, pengendalian, serta drainase kondensat.</p>
+  <h4>Keterkaitan</h4>
+  <p>Risiko udara tetap lembap menegaskan perlunya mengevaluasi kapasitas laten bersama kapasitas sensibel koil. Dengan membaca ADP, faktor pintas, ΔW, dan SHR secara terpadu, pembaca dapat menilai apakah proses pendinginan benar-benar mengurangi kandungan uap air sesuai kebutuhan.</p>
+  </details>
+</details>
+
+<details>
+<summary><h2>Bab 12: Humidifikasi: Uap, Semprotan Air, dan Pendinginan Evaporatif</h2></summary>
+<p><em>Konteks bab:</em> Bab ini membandingkan cara menambah kelembapan udara melalui injeksi uap, penguapan air, dan pendinginan evaporatif. Perbedaan lintasan pada bagan psikrometri membantu memilih metode yang sesuai serta mengantisipasi batas kinerja dan risiko kondensasi.</p>
+  <details>
+  <summary><h3>A. Prinsip humidifikasi uap jenuh mendekati jalur suhu bola kering konstan</h3></summary>
+  <p><strong>Brief:</strong> Uraikan penambahan uap jenuh ke aliran udara dan perubahan keadaan udara yang menyertainya.</p>
+  <h4>Tujuan</h4>
+  <p>Jelaskan bagaimana injeksi uap menaikkan rasio kelembapan dan entalpi udara, sementara perubahan suhu bola kering dapat relatif kecil pada kondisi serta rancangan tertentu. Gunakan hubungan ini untuk membaca lintasan proses secara kualitatif pada bagan psikrometri [S2].</p>
+  <h4>Cakupan</h4>
+  <p>Bahas pencampuran uap dengan udara, kenaikan tekanan parsial uap air, serta pengaruh laju injeksi terhadap keadaan akhir. Tegaskan bahwa lintasan mendekati suhu bola kering konstan bukan aturan mutlak: kondisi uap dan keseimbangan energi sistem dapat menyebabkan suhu udara berubah.</p>
+  <h4>Kaitan</h4>
+  <p>Proses ini berbeda dari pemanasan sensibel, yang menaikkan suhu tanpa mengubah rasio kelembapan. Dibanding humidifikasi evaporatif, uap menambahkan massa air sekaligus energi sehingga udara tidak harus mendingin untuk mencapai kelembapan yang lebih tinggi.</p>
+  <h4>Kedalaman</h4>
+  <p>Jelaskan bahwa keadaan akhir ditentukan oleh keadaan udara masuk, kondisi uap, laju injeksi, dan pencampuran. Hindari menyajikan lintasan sebagai garis vertikal sempurna tanpa menyebut asumsi proses.</p>
+  <h4>Contoh</h4>
+  <p>Pada ruang yang membutuhkan kenaikan kelembapan tanpa penurunan suhu udara suplai yang berarti, perancang dapat menilai humidifier uap sebagai salah satu pilihan. Pemeriksaan tetap perlu memastikan uap tercampur sebelum udara mencapai permukaan atau komponen yang lebih dingin.</p>
+  <h4>Visual</h4>
+  <p>Tampilkan titik udara masuk dan panah menuju rasio kelembapan lebih tinggi, dengan perubahan suhu bola kering kecil sebagai pendekatan ilustratif. Beri catatan bahwa posisi titik akhir bergantung pada energi yang dibawa uap dan kondisi pencampuran.</p>
+  <h4>Batas</h4>
+  <p>Humidifikasi uap memerlukan sumber energi dan kendali yang sesuai, sedangkan distribusi yang tidak merata dapat menghasilkan kantong udara sangat lembap. Jangan menyimpulkan bahwa kenaikan rasio kelembapan selalu terjadi tanpa perubahan suhu.</p>
+  <h4>Keterkaitan</h4>
+  <p>Prinsip ini menjadi dasar perbandingan vektor pada subbab D dan pemeriksaan risiko kondensasi pada subbab E. Penentuan kebutuhan kelembapan ruang juga harus mempertimbangkan kondisi operasi, bukan hanya titik sasaran pada bagan.</p>
+  </details>
+  <details>
+  <summary><h3>B. Humidifikasi adiabatik dengan semprotan air dan pendinginan evaporatif langsung</h3></summary>
+  <p><strong>Brief:</strong> Paparkan pertukaran energi dan massa saat air cair disemprotkan ke udara lalu sebagian menguap.</p>
+  <h4>Tujuan</h4>
+  <p>Terangkan bahwa penguapan air ke dalam aliran udara umumnya menaikkan rasio kelembapan dan menurunkan suhu bola kering, dengan lintasan yang mendekati entalpi konstan pada kondisi adiabatik ideal. Bedakan proses ini dari injeksi uap dan jelaskan implikasinya bagi udara suplai [S2].</p>
+  <h4>Cakupan</h4>
+  <p>Bahas semprotan air, luas kontak udara-air, waktu kontak, dan fraksi air yang benar-benar menguap. Pada pendinginan evaporatif langsung, udara yang didinginkan tetap membawa tambahan uap air, sehingga suhu dan kelembapannya berubah bersamaan.</p>
+  <h4>Kaitan</h4>
+  <p>Semakin besar penguapan, umumnya semakin besar kenaikan rasio kelembapan dan penurunan suhu bola kering. Pendekatan entalpi konstan membantu membaca proses, tetapi perpindahan panas ke lingkungan dan air yang tidak menguap dapat menggeser lintasan aktual.</p>
+  <h4>Kedalaman</h4>
+  <p>Jelaskan bahwa kinerja alat dipengaruhi kondisi udara masuk, efektivitas kontak, dan mutu distribusi air. Bedakan kelembapan udara setelah proses dari kelembapan permukaan atau tetesan yang belum sempat menguap.</p>
+  <h4>Contoh</h4>
+  <p>Jika udara luar yang relatif kering melewati media basah, penguapan dapat menurunkan suhu udara sambil meningkatkan kandungan uap airnya. Perancang perlu memastikan droplet tidak terbawa keluar dan kelembapan hasil tetap sesuai kebutuhan ruang.</p>
+  <h4>Visual</h4>
+  <p>Gambarkan lintasan dari titik masuk menuju suhu bola kering lebih rendah dan rasio kelembapan lebih tinggi, kira-kira sepanjang garis entalpi konstan. Tandai arah tersebut sebagai pendekatan proses adiabatik, bukan jaminan untuk setiap perangkat.</p>
+  <h4>Batas</h4>
+  <p>Penggunaan air memerlukan pengelolaan kebersihan, kualitas air, dan drainase agar tidak terjadi pembasahan yang tidak diinginkan. Efektivitas pendinginan juga bergantung pada kemampuan air menguap ke udara, bukan sekadar banyaknya air yang disemprotkan.</p>
+  <h4>Keterkaitan</h4>
+  <p>Subbab C menilai mengapa proses ini kurang mampu menurunkan suhu pada udara dengan depresi bola basah kecil. Subbab D membandingkan arah vektornya dengan humidifikasi uap dan air hangat.</p>
+  </details>
+  <details>
+  <summary><h3>C. Batas kerja pendingin evaporatif pada iklim tropis lembap dengan depresi bola basah kecil</h3></summary>
+  <p><strong>Brief:</strong> Jelaskan keterbatasan pendinginan evaporatif langsung ketika suhu bola kering dan bola basah udara masuk berdekatan.</p>
+  <h4>Tujuan</h4>
+  <p>Hubungkan depresi bola basah yang kecil dengan ruang penurunan suhu yang terbatas pada pendingin evaporatif langsung. Gunakan prinsip ini untuk menilai kesesuaian teknologi terhadap kondisi udara tropis lembap, tanpa menjanjikan suhu keluar yang tidak realistis [S2].</p>
+  <h4>Cakupan</h4>
+  <p>Bahas suhu bola kering, suhu bola basah, dan selisih keduanya sebagai petunjuk potensi pendinginan evaporatif. Udara tropis yang lembap sering memiliki selisih kecil sehingga penguapan tambahan hanya dapat menurunkan suhu bola kering dalam rentang terbatas.</p>
+  <h4>Kaitan</h4>
+  <p>Pendinginan evaporatif langsung meningkatkan rasio kelembapan udara, sehingga suhu yang lebih rendah disertai udara yang lebih lembap. Beban kelembapan ruang dan kebutuhan kenyamanan harus dinilai bersama kemampuan pendingin menurunkan suhu.</p>
+  <h4>Kedalaman</h4>
+  <p>Terangkan bahwa suhu keluar aktual dipengaruhi efektivitas alat dan kondisi masuk, serta tidak dapat lebih rendah dari batas pendekatan yang ditentukan kondisi bola basah dalam proses ideal. Nyatakan bahwa kinerja lapangan juga dipengaruhi aliran udara, kondisi media, dan distribusi air.</p>
+  <h4>Contoh</h4>
+  <p>Pada hari lembap ketika suhu bola basah mendekati suhu bola kering, alat evaporatif langsung mungkin hanya memberi penurunan suhu kecil. Dalam keadaan demikian, penilaian perlu membandingkan kapasitas pendinginan yang dibutuhkan dengan tambahan uap air yang masuk ke ruang.</p>
+  <h4>Visual</h4>
+  <p>Tampilkan dua keadaan udara masuk: satu dengan jarak bola kering–bola basah yang besar dan satu dengan jarak kecil. Gunakan panah penurunan suhu yang lebih pendek untuk kasus depresi bola basah kecil, disertai kenaikan rasio kelembapan.</p>
+  <h4>Batas</h4>
+  <p>Jangan menyamakan nilai suhu bola basah dengan suhu keluar pasti dari perangkat nyata; efektivitas aktual tidak selalu mencapai batas ideal. Pembahasan iklim tropis harus merujuk kondisi udara setempat, bukan menganggap seluruh wilayah memiliki keadaan psikrometri yang sama.</p>
+  <h4>Keterkaitan</h4>
+  <p>Subbab ini menerapkan lintasan adiabatik yang dibahas pada subbab B pada batas kondisi udara masuk yang lembap. Perbandingan vektor pada subbab D membantu memperjelas bahwa tambahan kelembapan tidak selalu sebanding dengan manfaat penurunan suhu.</p>
+  </details>
+  <details>
+  <summary><h3>D. Perbandingan arah vektor humidifikasi uap, air hangat, dan evaporatif pada bagan psikrometri</h3></summary>
+  <p><strong>Brief:</strong> Bandingkan arah perubahan keadaan udara untuk tiga cara penambahan air yang membawa energi berbeda.</p>
+  <h4>Tujuan</h4>
+  <p>Bedakan arah vektor humidifikasi uap, penambahan air hangat, dan penguapan adiabatik dengan melihat perubahan suhu bola kering, rasio kelembapan, serta entalpi. Hubungkan tiap arah dengan prinsip psikrometri agar diagram tidak ditafsirkan sebagai satu lintasan universal [S1].</p>
+  <h4>Cakupan</h4>
+  <p>Humidifikasi uap menaikkan rasio kelembapan dan menambahkan energi, sedangkan penguapan adiabatik cenderung menaikkan rasio kelembapan sambil menurunkan suhu bola kering. Air hangat dapat mengubah suhu dan kelembapan sesuai energi sensibel yang dibawanya serta fraksi yang menguap.</p>
+  <h4>Kaitan</h4>
+  <p>Vektor uap sering mengarah ke rasio kelembapan lebih tinggi dengan perubahan suhu kecil atau kenaikan suhu, tetapi hasilnya bergantung kondisi pencampuran. Vektor evaporatif ideal mendekati entalpi konstan, sedangkan air hangat tidak dapat diberi arah tunggal tanpa informasi suhu air dan neraca energi.</p>
+  <h4>Kedalaman</h4>
+  <p>Jelaskan bahwa bagan psikrometri menggambarkan keadaan udara, bukan seluruh dinamika droplet atau distribusi alat. Untuk air hangat, uraikan asumsi yang dipakai sebelum menggambar lintasan karena penguapan dan perpindahan panas dapat bekerja bersamaan.</p>
+  <h4>Contoh</h4>
+  <p>Dalam ilustrasi, mulai dari satu titik udara masuk lalu gambar tiga panah dengan label proses dan asumsi masing-masing. Hindari menempatkan titik akhir numerik tanpa data keadaan awal, tekanan, suhu air, dan kondisi pencampuran yang memadai.</p>
+  <h4>Visual</h4>
+  <p>Gunakan sumbu suhu bola kering dan rasio kelembapan, lalu bedakan panah uap, air hangat, dan evaporatif dengan pola garis serta legenda. Tambahkan anotasi bahwa arah uap dan air hangat bersifat skematis, sedangkan garis entalpi konstan untuk evaporasi merupakan pendekatan ideal.</p>
+  <h4>Batas</h4>
+  <p>Jangan menyatakan seluruh proses humidifikasi uap berlangsung tepat pada suhu bola kering konstan atau semua semprotan air mengikuti entalpi konstan secara sempurna. Kondisi nyata dapat menyimpang karena panas ke lingkungan, air terbawa, dan pencampuran yang tidak merata.</p>
+  <h4>Keterkaitan</h4>
+  <p>Perbandingan ini merangkum prinsip subbab A dan B, sekaligus menjelaskan keterbatasan evaporatif pada subbab C. Arah vektor juga membantu menilai potensi terbentuknya udara sangat lembap di dekat diffuser, sebagaimana dibahas pada subbab E.</p>
+  </details>
+  <details>
+  <summary><h3>E. Pencegahan kondensasi berlebih dan penumpukan uap di dekat diffuser suplai</h3></summary>
+  <p><strong>Brief:</strong> Kaitkan pencampuran udara lembap, suhu permukaan, dan tata letak suplai dengan risiko kondensasi lokal.</p>
+  <h4>Tujuan</h4>
+  <p>Jelaskan cara mengurangi risiko kondensasi ketika udara yang telah dihumidifikasi belum tercampur merata sebelum mencapai diffuser atau permukaan dingin. Gunakan suhu titik embun dan kondisi pencampuran untuk menentukan pemeriksaan yang relevan bagi rancangan dan operasi [S2].</p>
+  <h4>Cakupan</h4>
+  <p>Bahas jarak absorpsi uap, kecepatan pencampuran, arah pancaran, suhu permukaan saluran, dan posisi sensor kendali. Penumpukan uap lokal dapat terjadi bila udara lembap terkonsentrasi di sekitar diffuser sebelum bercampur dengan udara ruang.</p>
+  <h4>Kaitan</h4>
+  <p>Kondensasi mungkin terbentuk apabila permukaan bersuhu di bawah titik embun udara yang menyentuhnya. Karena itu, nilai suhu rata-rata ruang saja tidak cukup untuk menilai risiko di permukaan diffuser atau bagian saluran yang lebih dingin.</p>
+  <h4>Kedalaman</h4>
+  <p>Uraikan perlunya memilih lokasi injeksi dan diffuser agar tersedia ruang pencampuran yang memadai, serta menghindari pancaran langsung ke permukaan rentan. Sensor harus mewakili kondisi udara yang relevan dan tidak ditempatkan di zona uap terkonsentrasi yang dapat memicu kendali menyesatkan.</p>
+  <h4>Contoh</h4>
+  <p>Jika uap diinjeksi terlalu dekat dengan diffuser, sebagian aliran mungkin mencapai komponen terminal sebelum proses pencampuran dan absorpsi selesai. Tinjau kembali jarak injeksi, geometri saluran, dan pengaturan laju humidifikasi, lalu periksa permukaan dingin saat kondisi beban tinggi.</p>
+  <h4>Visual</h4>
+  <p>Gambarkan injektor di saluran, zona pencampuran, diffuser, dan permukaan berisiko dengan penanda suhu permukaan serta titik embun udara lokal. Tunjukkan aliran yang tercampur baik dan contoh kantong uap yang terlalu pekat sebagai skema konseptual.</p>
+  <h4>Batas</h4>
+  <p>Jangan menetapkan satu jarak injeksi sebagai angka universal karena kebutuhan bergantung pada jenis humidifier, kondisi aliran, dan konfigurasi saluran. Pemeriksaan desain serta petunjuk produsen tetap diperlukan untuk menentukan jarak absorpsi dan strategi kendali.</p>
+  <h4>Keterkaitan</h4>
+  <p>Risiko ini mengikuti perubahan rasio kelembapan dan arah proses yang dijelaskan pada subbab A, B, dan D. Pengendalian kondensasi melengkapi penilaian kenyamanan dengan melindungi diffuser, saluran, dan permukaan bangunan dari pembasahan yang tidak diinginkan.</p>
+  </details>
+</details>
+
+<details>
+<summary><h2>Bab 13: Pencampuran Adiabatik Dua Aliran Udara</h2></summary>
+<p><em>Konteks bab:</em> Bab ini membahas keadaan udara setelah dua aliran dengan suhu dan kandungan uap air berbeda bertemu di dalam kotak pencampur. Neraca berbasis massa udara kering membantu menentukan keadaan campuran sekaligus menilai apakah pencampuran dapat memicu kondensasi.</p>
+  <details>
+  <summary><h3>A. Persamaan neraca massa udara kering, neraca uap air, dan neraca energi pada kotak pencampur</h3></summary>
+  <p><strong>Brief:</strong> Dasar analisis kotak pencampur adalah konservasi massa dan energi untuk aliran masuk serta aliran keluar.</p>
+  <h4>Tujuan</h4>
+  <p>Menjelaskan penggunaan neraca massa udara kering, neraca uap air, dan neraca energi untuk menentukan keadaan udara campuran. Kerangka neraca ini mengikuti pendekatan analisis sistem tata udara dalam [S2].</p>
+  <h4>Cakupan</h4>
+  <p>Untuk kotak pencampur tunak dan adiabatik tanpa kerja poros, laju massa udara kering memenuhi ṁ<sub>da,1</sub> + ṁ<sub>da,2</sub> = ṁ<sub>da,3</sub>. Neraca uap air memberikan W<sub>3</sub> = (ṁ<sub>da,1</sub>W<sub>1</sub> + ṁ<sub>da,2</sub>W<sub>2</sub>)/(ṁ<sub>da,1</sub> + ṁ<sub>da,2</sub>), sedangkan neraca energi ideal memberikan h<sub>3</sub> = (ṁ<sub>da,1</sub>h<sub>1</sub> + ṁ<sub>da,2</sub>h<sub>2</sub>)/(ṁ<sub>da,1</sub> + ṁ<sub>da,2</sub>).</p>
+  <h4>Kaitan</h4>
+  <p>Rasio laju massa udara kering menentukan bobot masing-masing aliran dalam perhitungan W dan h campuran. Setelah W<sub>3</sub> dan h<sub>3</sub> diperoleh, suhu dan kelembapan relatif campuran dapat ditentukan dari hubungan psikrometri pada tekanan yang berlaku.</p>
+  <h4>Kedalaman</h4>
+  <p>Persamaan tersebut mengasumsikan kondisi tunak, tidak ada perpindahan panas berarti melalui dinding kotak, dan tidak terjadi penambahan atau penghilangan air di dalamnya. Jika kondensat terbentuk, neraca perlu memasukkan massa air cair dan energi yang terkait, sehingga rumus campuran sederhana tidak lagi cukup.</p>
+  <h4>Contoh</h4>
+  <p>Misalkan dua saluran memasok udara dengan laju massa udara kering berbeda; hitung jumlah laju massa itu untuk memperoleh laju keluar, lalu gunakan fraksi masing-masing untuk menghitung W<sub>3</sub> dan h<sub>3</sub>. Keadaan campuran tidak ditentukan dengan merata-ratakan suhu atau kelembapan relatif secara langsung.</p>
+  <h4>Visual</h4>
+  <p>Gambarkan kotak dengan dua panah masuk berlabel ṁ<sub>da,1</sub>, W<sub>1</sub>, h<sub>1</sub> dan ṁ<sub>da,2</sub>, W<sub>2</sub>, h<sub>2</sub>, serta satu panah keluar berlabel ṁ<sub>da,3</sub>, W<sub>3</sub>, h<sub>3</sub>. Tambahkan keterangan “adiabatik” pada batas kotak untuk menegaskan asumsi perpindahan panas yang diabaikan.</p>
+  <h4>Batas</h4>
+  <p>Neraca ini tidak dengan sendirinya memperhitungkan kebocoran, perpindahan panas melalui selubung, atau perubahan energi kinetik dan potensial yang signifikan. Kondisi tersebut perlu dimasukkan jika berpengaruh pada peralatan atau tingkat ketelitian yang dituju.</p>
+  <h4>Keterkaitan</h4>
+  <p>Hasil neraca menjadi dasar aturan tuas pada diagram psikrometri dan perhitungan numerik campuran. Pemeriksaan terhadap kurva jenuh selanjutnya menentukan apakah model tanpa kondensat tetap layak digunakan.</p>
+  </details>
+  <details>
+  <summary><h3>B. Aturan tuas (lever rule) pada garis lurus penghubung dua titik keadaan di bagan</h3></summary>
+  <p><strong>Brief:</strong> Aturan tuas menerjemahkan perbandingan massa udara kering menjadi posisi campuran pada garis penghubung dua keadaan.</p>
+  <h4>Tujuan</h4>
+  <p>Menunjukkan cara menaksir letak keadaan campuran pada garis yang menghubungkan dua titik udara di bagan psikrometri. Hubungan titik keadaan dan sifat campuran didasarkan pada prinsip neraca yang dijelaskan dalam [S1].</p>
+  <h4>Cakupan</h4>
+  <p>Untuk aliran adiabatik tanpa kondensasi, keadaan campuran berada di antara titik 1 dan titik 2 pada representasi sifat campuran yang konsisten, seperti diagram h–W. Jika f<sub>1</sub> = ṁ<sub>da,1</sub>/(ṁ<sub>da,1</sub> + ṁ<sub>da,2</sub>), maka h<sub>mix</sub> = f<sub>1</sub>h<sub>1</sub> + (1 − f<sub>1</sub>)h<sub>2</sub> dan W<sub>mix</sub> = f<sub>1</sub>W<sub>1</sub> + (1 − f<sub>1</sub>)W<sub>2</sub>.</p>
+  <h4>Kaitan</h4>
+  <p>Fraksi massa menentukan jarak relatif titik campuran dari masing-masing ujung garis: campuran lebih dekat ke keadaan aliran yang menyumbang massa udara kering lebih besar. Aturan ini menghubungkan perhitungan neraca pada kotak dengan pembacaan visual pada bagan.</p>
+  <h4>Kedalaman</h4>
+  <p>Untuk dua aliran, perbandingan jarak memenuhi jarak dari titik 1 ke campuran dibandingkan jarak dari campuran ke titik 2 = ṁ<sub>da,2</sub>/ṁ<sub>da,1</sub>, jika koordinat yang digunakan mewakili sifat yang bercampur secara linear. Pada bagan suhu–W, garis penghubung dapat dipakai sebagai pendekatan visual, tetapi suhu campuran tetap perlu diperoleh dari keseimbangan energi, bukan dengan menganggap semua besaran koordinat bersifat linear.</p>
+  <h4>Contoh</h4>
+  <p>Jika aliran pertama menyumbang 75% massa udara kering dan aliran kedua 25%, titik campuran berada tiga perempat perjalanan dari titik pertama menuju titik kedua pada garis campuran. Karena jarak ke titik kedua hanya seperempat dari panjang garis, posisinya lebih dekat ke titik pertama.</p>
+  <h4>Visual</h4>
+  <p>Letakkan titik 1 dan titik 2 pada bagan, hubungkan dengan garis lurus, lalu tandai titik campuran pada posisi 75% dari titik 1 menuju titik 2. Beri label fraksi massa 75:25 agar perbandingan jarak tidak tertukar dengan perbandingan volume.</p>
+  <h4>Batas</h4>
+  <p>Aturan tuas hanya menggambarkan campuran dua keadaan dengan pembobotan aliran yang sesuai dan tidak menyatakan bahwa setiap besaran psikrometri berubah linear terhadap jarak pada sembarang sumbu. Bila terjadi kondensasi atau perpindahan panas, posisi campuran tidak dapat ditentukan memakai interpolasi sederhana tersebut saja.</p>
+  <h4>Keterkaitan</h4>
+  <p>Aturan tuas menyiapkan pembaca untuk menafsirkan contoh campuran 75% udara dalam dan 25% udara luar pada subbab berikutnya. Letak campuran juga perlu diperiksa terhadap kurva jenuh sebelum diasumsikan tetap berupa campuran gas saja.</p>
+  </details>
+  <details>
+  <summary><h3>C. Contoh numerik pencampuran 75% udara dalam (24 °C / 50% RH) dan 25% udara luar (34 °C / 65% RH)</h3></summary>
+  <p><strong>Brief:</strong> Contoh ini menghitung keadaan campuran dari dua aliran dengan komposisi massa udara kering yang telah ditentukan.</p>
+  <h4>Tujuan</h4>
+  <p>Menggunakan sifat psikrometri kedua aliran untuk memperoleh kandungan uap air, entalpi, suhu, dan kelembapan relatif campuran. Nilai keadaan titik dan hasil pencampuran merujuk pada data psikrometri [S1].</p>
+  <h4>Cakupan</h4>
+  <p>Udara dalam pada 24 °C dan 50% RH memiliki W<sub>1</sub> = 0,00930 kg/kg dan h<sub>1</sub> = 47,81 kJ/kg; udara luar pada 34 °C dan 65% RH memiliki W<sub>2</sub> = 0,02199 kg/kg dan h<sub>2</sub> = 90,60 kJ/kg. Dengan fraksi massa udara kering 0,75 dan 0,25, diperoleh W<sub>mix</sub> = 0,01247 kg/kg dan h<sub>mix</sub> = 58,51 kJ/kg.</p>
+  <h4>Kaitan</h4>
+  <p>W<sub>mix</sub> dan h<sub>mix</sub> menjadi pasangan sifat untuk menentukan suhu serta kelembapan relatif pada tekanan yang sama. Hasil tersebut mempertahankan kontribusi massa dari kedua aliran, bukan rata-rata aritmetika dari suhu atau RH masing-masing.</p>
+  <h4>Kedalaman</h4>
+  <p>Dengan tekanan 101,325 kPa, keadaan campuran yang bersesuaian adalah T<sub>mix</sub> = 26,50 °C dan RH<sub>mix</sub> = 57,5%. Kelembapan relatif campuran tidak diperoleh dengan menghitung 0,75 × 50% + 0,25 × 65%, karena RH bergantung pada suhu dan tekanan uap jenuh.</p>
+  <h4>Contoh</h4>
+  <p>Untuk setiap 1 kg/s total massa udara kering, aliran dalam menyumbang 0,75 kg/s dan aliran luar 0,25 kg/s. Bobot itu menghasilkan nilai W dan h campuran di atas; suhu 26,50 °C kemudian ditentukan dari keadaan termodinamika campuran, bukan dari rata-rata suhu berbobot sederhana.</p>
+  <h4>Visual</h4>
+  <p>Pada bagan psikrometri, tandai titik 1 di 24 °C dan 50% RH serta titik 2 di 34 °C dan 65% RH, kemudian hubungkan keduanya. Letakkan titik campuran sekitar tiga perempat jarak dari titik 1 menuju titik 2 dan beri label 26,50 °C, 0,01247 kg/kg, serta 57,5% RH.</p>
+  <h4>Batas</h4>
+  <p>Angka hasil berlaku untuk tekanan yang dinyatakan, asumsi pencampuran adiabatik, serta pembobotan berdasarkan massa udara kering. Kehilangan panas, kondensasi, atau perbedaan tekanan yang berarti akan mengubah model dan dapat menggeser keadaan hasil.</p>
+  <h4>Keterkaitan</h4>
+  <p>Contoh ini memperlihatkan penerapan langsung neraca dan aturan tuas pada kasus tata udara yang umum. Keadaan campuran yang masih berada di bawah kurva jenuh menjadi pembanding untuk memahami kasus yang berpotensi menghasilkan kabut atau embun.</p>
+  </details>
+  <details>
+  <summary><h3>D. Potensi terbentuknya kabut atau embun ketika garis campuran melintasi kurva jenuh</h3></summary>
+  <p><strong>Brief:</strong> Perpotongan garis campuran dengan batas jenuh menandakan bahwa campuran gas saja mungkin tidak mampu mempertahankan seluruh air sebagai uap.</p>
+  <h4>Tujuan</h4>
+  <p>Menjelaskan kondisi psikrometri yang dapat menimbulkan kondensasi saat dua aliran dicampurkan dan cara mengenalinya pada bagan. Penilaian kurva jenuh serta sifat udara lembap merujuk pada [S1].</p>
+  <h4>Cakupan</h4>
+  <p>Jika lintasan campuran mencapai atau melintasi kurva jenuh, keadaan yang dihitung seolah-olah seluruh air tetap berbentuk uap dapat menunjukkan RH di atas 100%, yang tidak stabil untuk kesetimbangan uap-air cair. Sebagian uap dapat berubah menjadi tetesan kabut atau mengembun pada permukaan yang lebih dingin.</p>
+  <h4>Kaitan</h4>
+  <p>Kurva jenuh membatasi keadaan udara lembap yang stabil tanpa fase cair bebas. Karena itu, pengecekan terhadap kurva tersebut merupakan langkah lanjutan setelah menghitung W dan h campuran.</p>
+  <h4>Kedalaman</h4>
+  <p>Untuk campuran yang benar-benar mengembun, neraca harus memasukkan laju massa kondensat dan energi yang terkait, termasuk perubahan entalpi saat air berpindah fase. Setelah kondensasi terjadi, keadaan keluaran tidak selalu dapat dibaca sebagai interpolasi lurus sederhana antara dua titik masuk.</p>
+  <h4>Contoh</h4>
+  <p>Periksa garis penghubung dua keadaan pada bagan dan lihat apakah lintasan yang sesuai dengan fraksi massa melewati kurva jenuh. Pada contoh 75% udara dalam dan 25% udara luar, hasilnya 26,50 °C dan 57,5% RH, sehingga titik campuran yang dihitung tidak berada dalam kondisi jenuh.</p>
+  <h4>Visual</h4>
+  <p>Tampilkan kurva jenuh sebagai batas atas pada bagan, lalu gambar garis campuran dengan titik potong hipotetis yang diberi tanda peringatan kondensasi. Bedakan titik campuran aktual dari titik potong tersebut agar pembaca tidak menganggap setiap pencampuran otomatis menghasilkan kabut.</p>
+  <h4>Batas</h4>
+  <p>Melintasi kurva jenuh pada konstruksi bagan menunjukkan potensi kondensasi, bukan kepastian kabut yang tampak, karena pembentukan tetesan juga dipengaruhi kondisi pencampuran dan permukaan. Untuk menghitung jumlah kondensat atau beban termal yang tepat, diperlukan neraca fase cair yang lebih lengkap.</p>
+  <h4>Keterkaitan</h4>
+  <p>Pemeriksaan kejenuhan menentukan apakah persamaan campuran gas pada subbab A masih memadai atau harus diperluas. Ketepatan pemeriksaan itu bergantung pula pada penggunaan basis massa udara kering, bukan laju volume semata.</p>
+  </details>
+  <details>
+  <summary><h3>E. Mengapa pencampuran selalu menggunakan basis massa udara kering, bukan sekadar laju volume</h3></summary>
+  <p><strong>Brief:</strong> Massa udara kering menyediakan basis konservasi yang konsisten untuk menghitung uap air dan entalpi pada aliran dengan keadaan berbeda.</p>
+  <h4>Tujuan</h4>
+  <p>Menjelaskan alasan laju pencampuran dinyatakan sebagai massa udara kering dan risiko jika laju volume dipakai langsung sebagai fraksi campuran. Pendekatan neraca massa dan energi untuk sistem tata udara didukung oleh [S2].</p>
+  <h4>Cakupan</h4>
+  <p>Rasio kelembapan W menyatakan massa uap air per massa udara kering, sehingga neraca uap air harus dibobot dengan laju massa udara kering. Entalpi udara lembap yang dipakai dalam neraca energi juga dinyatakan per massa udara kering, sehingga basis yang sama menjaga persamaan tetap konsisten.</p>
+  <h4>Kaitan</h4>
+  <p>Laju volume bergantung pada volume spesifik dan keadaan udara, termasuk suhu serta kandungan uap air. Dua aliran dengan laju volume sama belum tentu membawa massa udara kering yang sama dan karena itu tidak selalu memberi kontribusi campuran yang seimbang.</p>
+  <h4>Kedalaman</h4>
+  <p>Konversi dari laju volume ke laju massa udara kering memerlukan volume spesifik yang sesuai untuk setiap aliran, melalui ṁ<sub>da</sub> = V̇/v. Setelah konversi, fraksi massa udara kering dapat digunakan secara konsisten untuk membobot W dan h pada neraca campuran.</p>
+  <h4>Contoh</h4>
+  <p>Pada contoh sebelumnya, volume spesifik titik 1 adalah 0,8544 m³/kg dan titik 2 adalah 0,9009 m³/kg; untuk laju volume yang sama, laju massa udara kering kedua aliran tidak identik. Oleh sebab itu, ketentuan 75% udara dalam dan 25% udara luar harus dipahami sebagai fraksi massa udara kering sebagaimana dinyatakan, bukan otomatis sebagai fraksi volume.</p>
+  <h4>Visual</h4>
+  <p>Susun tabel dengan kolom aliran, laju volume, volume spesifik, dan laju massa udara kering untuk menunjukkan bahwa laju volume perlu dikonversi sebelum menghitung fraksi campuran. Tambahkan panah dari laju massa tersebut menuju pembobotan W dan h.</p>
+  <h4>Batas</h4>
+  <p>Dalam keadaan tertentu, pendekatan berbasis laju volume dapat digunakan setelah asumsi kesetaraan kerapatan atau koreksi volume dinyatakan dengan jelas. Namun, pendekatan itu tidak menggantikan neraca massa udara kering apabila kondisi kedua aliran berbeda.</p>
+  <h4>Keterkaitan</h4>
+  <p>Basis massa udara kering menyatukan neraca massa, neraca uap air, neraca energi, serta aturan tuas dalam analisis pencampuran. Dengan basis yang benar, keadaan campuran dapat dihitung dan diperiksa terhadap kurva jenuh secara bermakna.</p>
+  </details>
+</details>
+
+<details>
+<summary><h2>Bab 14: Dehumidifikasi Kimiawi dan Desikan (Tinjauan Psikrometri)</h2></summary>
+<p><em>Konteks bab:</em> Bab ini meninjau bagaimana desikan menurunkan kandungan uap air udara dan bagaimana proses tersebut terlihat pada bagan psikrometri. Pembahasan menghubungkan kenaikan suhu selama penyerapan uap air dengan kebutuhan pendinginan dan energi regenerasi dalam penerapan tata udara.</p>
+  <details>
+  <summary><h3>A. Perbedaan prinsip dehumidifikasi kondensasi dan dehumidifikasi desikan</h3></summary>
+  <p><strong>Brief:</strong></p>
+  <h4>Tujuan</h4>
+  <p>Jelaskan perbedaan mekanisme pengurangan kelembapan: koil kondensasi mendinginkan udara hingga uap air mengembun, sedangkan desikan memindahkan uap air ke bahan penyerap atau adsorben. [S2] Uraikan konsekuensi psikrometrinya, terutama hubungan antara penurunan rasio kelembapan, suhu udara keluar, dan kebutuhan pengolahan lanjutan.</p>
+  <h4>Cakupan</h4>
+  <p>Bahas koil pendingin yang bekerja di bawah titik embun udara sebagai proses yang biasanya menurunkan suhu bola kering sekaligus rasio kelembapan, W. Bandingkan dengan desikan yang mengikat uap air melalui proses sorpsi, sehingga W turun sementara panas sorpsi dapat menaikkan suhu udara.</p>
+  <h4>Kaitan</h4>
+  <p>Perbedaan ini membantu pembaca menafsirkan mengapa udara yang lebih kering belum tentu lebih dingin setelah melewati desikan. Pemisahan fungsi pengurangan kelembapan dan pengaturan suhu menjadi dasar untuk memahami kombinasi desikan dengan pendingin sensibel.</p>
+  <h4>Kedalaman</h4>
+  <p>Jelaskan istilah adsorpsi untuk penempelan molekul air pada permukaan bahan dan absorpsi untuk masuknya air ke dalam bahan, tanpa menganggap semua perangkat desikan bekerja dengan cara yang sama. Hubungkan kedua mekanisme itu dengan perubahan W dan entalpi udara, tetapi hindari perancangan koil atau pemodelan rinci material.</p>
+  <h4>Contoh</h4>
+  <p>Pada koil, udara lembap yang didinginkan melewati titik embunnya dapat kehilangan sebagian uap air sebagai kondensat, sehingga suhu dan W sama-sama menurun. Pada roda desikan, W dapat turun akibat sorpsi, tetapi suhu keluar dapat lebih tinggi daripada suhu masuk karena panas yang menyertai proses tersebut.</p>
+  <h4>Visual</h4>
+  <p>Sajikan dua jalur konseptual pada bagan psikrometri: pendinginan dan dehumidifikasi menuju suhu serta W yang lebih rendah, lalu dehumidifikasi desikan menuju W yang lebih rendah dengan suhu bola kering yang cenderung naik. Beri label pada titik masuk, titik keluar, arah perubahan, dan kemungkinan kebutuhan pendinginan setelah desikan.</p>
+  <h4>Batas</h4>
+  <p>Batasi uraian pada prinsip psikrometri dan perbedaan mekanisme, bukan pemilihan refrigeran, desain permukaan koil, atau rincian konstruksi roda. Jangan menyiratkan bahwa satu metode selalu lebih hemat energi karena hasilnya bergantung pada kondisi udara, beban, dan sumber energi regenerasi.</p>
+  <h4>Keterkaitan</h4>
+  <p>Subbab ini menyiapkan pembacaan jalur proses pada bagan psikrometri di subbab B. Perbedaan antara pengembunan dan sorpsi juga menjelaskan alasan pendingin sensibel dapat diperlukan setelah dehumidifikasi desikan.</p>
+  </details>
+  <details>
+  <summary><h3>B. Jalur proses pada bagan psikrometri: penurunan W disertai kenaikan suhu bola kering</h3></summary>
+  <p><strong>Brief:</strong></p>
+  <h4>Tujuan</h4>
+  <p>Tunjukkan cara membaca proses desikan ketika W berkurang sementara suhu bola kering meningkat akibat panas sorpsi. [S1] Tekankan bahwa arah jalur ini berbeda dari pendinginan sensibel dan tidak boleh ditafsirkan sebagai proses pendinginan udara.</p>
+  <h4>Cakupan</h4>
+  <p>Gunakan sumbu suhu bola kering dan rasio kelembapan pada bagan psikrometri untuk menjelaskan perubahan keadaan udara dari titik masuk ke titik keluar desikan. Terangkan bahwa kelembapan relatif dapat berubah sebagai akibat gabungan perubahan W dan suhu, sehingga tidak cukup untuk menilai pengeringan hanya dari RH.</p>
+  <h4>Kaitan</h4>
+  <p>Jalur dengan W lebih rendah menunjukkan bahwa kandungan uap air per satuan massa udara kering telah berkurang. Kenaikan suhu bola kering memperlihatkan mengapa pengeringan desikan sering diikuti tahap pendinginan apabila udara perlu disalurkan pada suhu yang nyaman atau sesuai proses.</p>
+  <h4>Kedalaman</h4>
+  <p>Uraikan arah perubahan tanpa menetapkan kemiringan atau titik akhir universal, sebab jalur aktual bergantung pada jenis desikan, kondisi operasinya, dan keadaan udara masuk. Bedakan perubahan W dari perubahan RH serta hindari menyamakan penurunan RH dengan penurunan kandungan uap air.</p>
+  <h4>Contoh</h4>
+  <p>Misalkan udara masuk roda memiliki W tertentu dan keluar dengan W lebih kecil, tetapi suhu bola keringnya lebih tinggi. Pada bagan, keadaan keluar berada pada nilai W yang lebih rendah dan suhu yang lebih tinggi; pendinginan sensibel sesudahnya dapat menurunkan suhu tanpa mengubah W secara berarti.</p>
+  <h4>Visual</h4>
+  <p>Gunakan panah dari kiri atas menuju kanan bawah pada bagan dengan W sebagai ordinat dan suhu bola kering sebagai absis, lalu beri keterangan “arah konseptual, bukan lintasan universal”. Tambahkan panah pendinginan sensibel setelahnya yang bergerak ke kiri pada W hampir tetap.</p>
+  <h4>Batas</h4>
+  <p>Jangan menyajikan lintasan sebagai garis kesetimbangan atau hubungan kuantitatif yang berlaku bagi seluruh roda desikan. Bagan berfungsi untuk membaca kecenderungan psikrometri, bukan menggantikan data kinerja alat atau kondisi regenerasi.</p>
+  <h4>Keterkaitan</h4>
+  <p>Jalur ini menjadi penghubung antara prinsip sorpsi pada subbab A dan konfigurasi gabungan pada subbab C. Pembacaan suhu serta W secara bersamaan juga membantu menilai kebutuhan energi pendinginan setelah pengeringan.</p>
+  </details>
+  <details>
+  <summary><h3>C. Kombinasi roda desikan dengan pendingin sensibel untuk mencapai titik embun sangat rendah</h3></summary>
+  <p><strong>Brief:</strong></p>
+  <h4>Tujuan</h4>
+  <p>Jelaskan bagaimana roda desikan mengurangi W, kemudian pendingin sensibel menurunkan suhu tanpa menambah pengurangan uap air yang berarti. [S2] Tunjukkan bahwa penggabungan kedua tahap dapat mendukung titik embun rendah ketika mengandalkan koil saja tidak sesuai dengan kondisi operasi yang dibutuhkan.</p>
+  <h4>Cakupan</h4>
+  <p>Uraikan urutan umum berupa pengeringan udara pada roda desikan, diikuti pendinginan sensibel pada aliran udara yang telah dikeringkan. Terangkan bahwa titik embun berkaitan dengan tekanan parsial uap air, sehingga penurunan W memungkinkan suhu udara didinginkan lebih jauh sebelum mencapai kondisi jenuh.</p>
+  <h4>Kaitan</h4>
+  <p>Pendinginan setelah desikan mengatasi kenaikan suhu yang dapat menyertai sorpsi dan membantu mencapai suhu suplai yang diperlukan. Tahap desikan menyediakan pengurangan kelembapan, sedangkan tahap pendingin sensibel terutama menangani beban suhu.</p>
+  <h4>Kedalaman</h4>
+  <p>Jelaskan fungsi tiap tahap pada bagan psikrometri: proses desikan bergerak ke W lebih rendah dan cenderung ke suhu lebih tinggi, lalu proses sensibel bergerak menuju suhu lebih rendah pada W hampir tetap. Hindari menetapkan titik embun atau efisiensi numerik tanpa data kondisi masuk dan kinerja perangkat.</p>
+  <h4>Contoh</h4>
+  <p>Pada ruang proses yang memerlukan udara sangat kering, roda desikan dapat menurunkan W sebelum pendingin sensibel menurunkan suhu udara. Dengan demikian, pendingin tidak harus menjadi satu-satunya alat untuk mencapai kelembapan rendah melalui pendinginan sampai kondensasi.</p>
+  <h4>Visual</h4>
+  <p>Tampilkan tiga keadaan berurutan: udara masuk, udara keluar roda dengan W lebih rendah dan suhu lebih tinggi, serta udara keluar pendingin sensibel dengan suhu lebih rendah pada W hampir tetap. Beri penanda titik embun pada keadaan akhir dan jelaskan bahwa nilainya ditentukan oleh W, bukan suhu bola kering saja.</p>
+  <h4>Batas</h4>
+  <p>Jangan menyebut kombinasi ini selalu lebih hemat atau selalu menghasilkan titik embun tertentu; hasilnya bergantung pada kebutuhan proses, kondisi udara, dan sumber energi. Pembahasan tidak mencakup desain rinci roda, pemilihan refrigerasi, atau perhitungan kapasitas peralatan.</p>
+  <h4>Keterkaitan</h4>
+  <p>Subbab ini menerapkan lintasan psikrometri pada subbab B ke dalam susunan proses yang menjalankan fungsi pengeringan dan pendinginan secara berurutan. Kebutuhan mengembalikan kemampuan desikan untuk menyerap air dibahas berikutnya melalui energi regenerasi.</p>
+  </details>
+  <details>
+  <summary><h3>D. Energi regenerasi sebagai pembatas efisiensi praktis pada sistem desikan</h3></summary>
+  <p><strong>Brief:</strong></p>
+  <h4>Tujuan</h4>
+  <p>Jelaskan bahwa desikan yang telah menyerap atau mengadsorpsi uap air perlu diregenerasi agar kapasitas pengeringannya dapat dipulihkan. [S2] Kaitkan kebutuhan energi regenerasi dengan efisiensi praktis sistem, bukan hanya dengan besarnya penurunan W pada aliran udara proses.</p>
+  <h4>Cakupan</h4>
+  <p>Uraikan regenerasi sebagai pemberian panas atau kondisi penggerak lain yang melepaskan air dari desikan, disertai aliran pembuangan udara lembap hasil regenerasi. Pertimbangkan pula energi untuk memanaskan aliran regenerasi dan dampak pemindahan panas di dalam sistem terhadap kebutuhan pendinginan berikutnya.</p>
+  <h4>Kaitan</h4>
+  <p>Penurunan W pada udara proses menunjukkan hasil pengeringan, tetapi tidak mencakup seluruh energi yang digunakan untuk memulihkan desikan. Karena itu, penilaian praktis perlu melihat kebutuhan energi regenerasi bersama beban pendinginan dan tujuan pengolahan udara.</p>
+  <h4>Kedalaman</h4>
+  <p>Bahas secara konseptual hubungan antara suhu regenerasi, sifat bahan desikan, dan pelepasan kelembapan tanpa menetapkan nilai suhu atau konsumsi energi universal. Tegaskan bahwa pemanfaatan panas buangan dapat mengubah kelayakan energi, tetapi ketersediaan, mutu, dan kestabilan sumber panas tetap penting.</p>
+  <h4>Contoh</h4>
+  <p>Sistem yang mencapai W keluar rendah mungkin tetap memerlukan masukan panas yang besar untuk mengeringkan kembali roda sebelum siklus berikutnya. Jika sumber panas yang sesuai tersedia dari proses lain, sebagian kebutuhan regenerasi dapat dipenuhi tanpa menganggap energi itu tidak memiliki biaya atau batas ketersediaan.</p>
+  <h4>Visual</h4>
+  <p>Gambarkan dua aliran terpisah pada roda: udara proses yang keluar lebih kering dan lebih hangat, serta udara regenerasi yang menerima panas dan membawa kelembapan keluar. Tambahkan panah masukan energi pada sisi regenerasi agar kebutuhan siklus pemulihan tampak jelas.</p>
+  <h4>Batas</h4>
+  <p>Jangan memberikan angka konsumsi energi, penghematan, atau efisiensi tanpa kondisi operasi dan data perangkat yang dapat diverifikasi. Uraian ini bukan evaluasi biaya siklus hidup atau perhitungan kinerja termal rinci.</p>
+  <h4>Keterkaitan</h4>
+  <p>Energi regenerasi merupakan pertimbangan utama saat membandingkan sistem desikan dengan koil konvensional. Subbab E menggunakan pertimbangan tersebut bersama kebutuhan titik embun dan karakter beban untuk membatasi konteks pemilihan sistem.</p>
+  </details>
+  <details>
+  <summary><h3>E. Kapan sistem desikan dipilih dibanding koil pendingin konvensional (batasan di luar desain koil detail)</h3></summary>
+  <p><strong>Brief:</strong></p>
+  <h4>Tujuan</h4>
+  <p>Identifikasi kondisi ketika pengurangan kelembapan dengan desikan dapat lebih sesuai daripada mengandalkan koil pendingin konvensional, terutama saat dibutuhkan udara sangat kering atau pengendalian kelembapan yang terpisah dari suhu. [S2] Sertakan kebutuhan regenerasi sebagai pertimbangan praktis dan batasi pembahasan agar tidak masuk ke desain detail koil.</p>
+  <h4>Cakupan</h4>
+  <p>Pertimbangkan kebutuhan titik embun rendah, beban laten yang besar, kondisi operasi yang menuntut pengeringan tanpa mendinginkan udara secara berlebihan, dan kemungkinan tersedianya sumber panas regenerasi. Bandingkan tujuan proses dan kebutuhan energi secara konseptual, bukan melalui perhitungan kapasitas peralatan.</p>
+  <h4>Kaitan</h4>
+  <p>Desikan dapat memisahkan sebagian tugas pengurangan uap air dari tugas pengaturan suhu, sedangkan koil menggabungkan pendinginan dan kondensasi ketika permukaan koil berada di bawah titik embun. Pilihan yang tepat bergantung pada keadaan udara dan hasil akhir yang diperlukan, bukan pada satu ukuran kelembapan saja.</p>
+  <h4>Kedalaman</h4>
+  <p>Jelaskan bahwa sistem desikan patut dipertimbangkan ketika koil saja sulit memenuhi kebutuhan titik embun tanpa kondisi pendinginan yang tidak diinginkan, atau ketika pengendalian kelembapan menjadi sasaran utama. Sertakan evaluasi ketersediaan energi regenerasi, kebutuhan pendinginan lanjutan, pemeliharaan, serta konsekuensi operasi pada aliran proses dan regenerasi.</p>
+  <h4>Contoh</h4>
+  <p>Ruang penyimpanan bahan yang peka terhadap kelembapan dapat memerlukan udara dengan W rendah walaupun beban sensibelnya tidak besar. Dalam kondisi seperti itu, pengeringan desikan yang diikuti pengaturan suhu dapat menjadi kandidat, asalkan kebutuhan regenerasi dan pendinginan lanjutan layak dipenuhi.</p>
+  <h4>Visual</h4>
+  <p>Buat matriks keputusan sederhana dengan sumbu kebutuhan titik embun dan ketersediaan energi regenerasi, lalu tandai koil, desikan, atau kombinasi keduanya sebagai opsi konseptual. Sertakan catatan bahwa keputusan akhir memerlukan data beban, kondisi udara, biaya energi, dan persyaratan operasi.</p>
+  <h4>Batas</h4>
+  <p>Jangan menyimpulkan bahwa desikan selalu unggul pada kelembapan tinggi atau bahwa koil selalu lebih efisien pada kelembapan rendah tanpa meninjau kondisi sistem. Batas pembahasan berhenti pada pertimbangan pemilihan tingkat sistem dan tidak mencakup geometri, susunan baris, atau desain rinci koil.</p>
+  <h4>Keterkaitan</h4>
+  <p>Keputusan pemilihan merangkum perbedaan proses, lintasan psikrometri, kombinasi pendinginan, dan kebutuhan regenerasi yang dibahas pada subbab sebelumnya. Dengan demikian, pembaca dapat menilai sistem berdasarkan kebutuhan kelembapan dan energi tanpa mengabaikan suhu udara keluaran.</p>
+  </details>
+</details>
+
+<details>
+<summary><h2>Bab 15: Beda Suhu Bola Kering–Bola Basah dan Zona Kenyamanan Termal Sekilas</h2></summary>
+<p><em>Konteks bab:</em> Bab ini menghubungkan beda suhu bola kering dan bola basah dengan potensi penguapan keringat, lalu meninjau faktor-faktor yang membentuk kenyamanan termal. Zona pada bagan psikrometri dipakai sebagai panduan visual awal, bukan sebagai penentu tunggal kenyamanan setiap orang.</p>
+  <details>
+  <summary><h3>A. Hubungan beda suhu bola kering–bola basah dengan rasa sejuk dan penguapan keringat kulit</h3></summary>
+  <p><strong>Brief:</strong> Beda suhu bola kering–bola basah membantu membaca potensi penguapan di udara, tetapi bukan ukuran langsung kenyamanan individu.</p>
+  <h4>Tujuan</h4>
+  <p>Menjelaskan bagaimana selisih suhu bola kering dan bola basah memberi petunjuk tentang kemampuan udara menerima uap air dari penguapan keringat kulit. [S3] Pembaca diharapkan memahami bahwa rasa sejuk juga dipengaruhi gerakan udara, pakaian, aktivitas, dan kondisi radiasi di sekitar tubuh.</p>
+  <h4>Cakupan</h4>
+  <p>Suhu bola kering menggambarkan suhu udara, sedangkan suhu bola basah dipengaruhi pendinginan akibat penguapan air dari permukaan sensor yang dibasahi. Pada kondisi pengukuran yang sebanding, selisih yang lebih besar umumnya menunjukkan udara lebih mampu mendukung penguapan daripada selisih yang kecil.</p>
+  <h4>Kaitan</h4>
+  <p>Penguapan keringat mengambil panas dari permukaan kulit sehingga dapat membantu tubuh melepas panas. Kelembapan tinggi mengurangi dorongan penguapan, tetapi suhu udara, aliran udara, dan banyaknya keringat tetap memengaruhi hasil yang dirasakan.</p>
+  <h4>Kedalaman</h4>
+  <p>Uraian membatasi interpretasi pada hubungan kualitatif antara beda suhu bola kering–bola basah dan potensi penguapan, bukan rumus untuk memprediksi laju keringat. Pembacaan alat juga perlu mempertimbangkan kondisi sensor, ventilasi, dan ketelitian pengukuran.</p>
+  <h4>Contoh</h4>
+  <p>Jika dua ruangan memiliki suhu bola kering serupa tetapi ruangan pertama lebih lembap, selisih suhu bola kering–bola basah di ruangan pertama cenderung lebih kecil. Dalam keadaan itu, keringat dapat menguap lebih lambat sehingga rasa sejuk dari penguapan mungkin berkurang.</p>
+  <h4>Visual</h4>
+  <p>Gunakan diagram sederhana dua kondisi udara dengan suhu bola kering sama, tetapi suhu bola basah berbeda, lalu tandai arah perpindahan uap dari kulit. Tambahkan catatan bahwa panah menunjukkan kecenderungan, bukan ukuran laju penguapan atau jaminan sensasi tertentu.</p>
+  <h4>Batas</h4>
+  <p>Beda suhu bola kering–bola basah tidak dapat dipakai sendirian untuk menyimpulkan seseorang pasti merasa nyaman atau tidak nyaman. Pembahasan ini juga tidak mengukur respons fisiologis individu atau menggantikan penilaian kondisi lingkungan secara menyeluruh.</p>
+  <h4>Keterkaitan</h4>
+  <p>Konsep ini menjadi pengantar untuk menempatkan kelembapan bersama faktor lingkungan dan faktor personal lainnya. Subbab berikutnya merangkum enam faktor utama yang dipertimbangkan dalam penilaian kenyamanan termal.</p>
+  </details>
+  <details>
+  <summary><h3>B. Enam faktor utama kenyamanan termal menurut ANSI/ASHRAE Standard 55-2023 secara sekilas</h3></summary>
+  <p><strong>Brief:</strong> Kenyamanan termal merupakan hasil gabungan kondisi lingkungan dan karakteristik orang yang mengalaminya.</p>
+  <h4>Tujuan</h4>
+  <p>Mengenalkan enam faktor utama yang terkait dengan kenyamanan termal dalam ANSI/ASHRAE Standard 55-2023: suhu udara, suhu radiasi rata-rata, kecepatan udara, kelembapan, tingkat aktivitas, dan insulasi pakaian. [S3] Pembaca dapat membedakan faktor lingkungan dari faktor personal tanpa menganggap satu nilai saja cukup untuk menilai kenyamanan.</p>
+  <h4>Cakupan</h4>
+  <p>Suhu udara dan suhu radiasi rata-rata menggambarkan dua sisi pertukaran panas antara tubuh dan lingkungan, sementara kecepatan udara memengaruhi konveksi serta penguapan. Kelembapan berhubungan dengan pelepasan uap air, sedangkan aktivitas dan pakaian memengaruhi produksi serta pelepasan panas tubuh.</p>
+  <h4>Kaitan</h4>
+  <p>Faktor-faktor tersebut saling berinteraksi: aliran udara yang terasa sejuk pada satu keadaan dapat terasa berlebihan pada keadaan lain. Karena itu, pembacaan bagan psikrometri perlu ditempatkan bersama informasi tentang radiasi, gerak udara, aktivitas, dan pakaian.</p>
+  <h4>Kedalaman</h4>
+  <p>Bagian ini memberi definisi ringkas dan peran praktis setiap faktor, tanpa menguraikan prosedur penilaian kepatuhan standar. Nilai ambang, metode pengukuran, dan penerapan standar memerlukan rujukan langsung pada dokumen ANSI/ASHRAE Standard 55-2023.</p>
+  <h4>Contoh</h4>
+  <p>Dua orang di ruang bersuhu dan berkadar uap air sama dapat merasakan keadaan berbeda jika tingkat aktivitas atau insulasi pakaiannya tidak sama. Demikian pula, permukaan panas di dekat seseorang dapat meningkatkan beban radiasi meskipun suhu udara tidak berubah.</p>
+  <h4>Visual</h4>
+  <p>Tampilkan enam kotak yang mengelompokkan suhu udara, suhu radiasi rata-rata, kecepatan udara, dan kelembapan sebagai kondisi lingkungan, serta aktivitas dan pakaian sebagai faktor personal. Hubungkan semua kotak ke satu simpul bertuliskan “kenyamanan termal” untuk menekankan sifat gabungannya.</p>
+  <h4>Batas</h4>
+  <p>Daftar ini merupakan pengantar, bukan metode lengkap untuk menetapkan apakah suatu ruang memenuhi standar. Kenyamanan yang dirasakan tetap dapat bervariasi antarorang dan dipengaruhi keadaan yang tidak diringkas oleh satu pembacaan psikrometri.</p>
+  <h4>Keterkaitan</h4>
+  <p>Empat faktor lingkungan dalam daftar tersebut dapat dipahami bersama kondisi udara yang digambarkan pada bagan psikrometri, tetapi bagan tidak memuat seluruh faktor personal dan radiasi. Subbab berikutnya menunjukkan hamparan zona sebagai alat orientasi grafis dengan batas yang dinyatakan secara jelas.</p>
+  </details>
+  <details>
+  <summary><h3>C. Hamparan zona kenyamanan grafis pada bagan psikrometri untuk rasio kelembaban di bawah 0,012 kg/kg</h3></summary>
+  <p><strong>Brief:</strong> Hamparan zona kenyamanan membantu pembaca melihat hubungan suhu dan rasio kelembaban, tetapi hanya untuk cakupan visual yang ditetapkan.</p>
+  <h4>Tujuan</h4>
+  <p>Menjelaskan cara membaca hamparan zona kenyamanan secara sekilas pada bagan psikrometri untuk rasio kelembaban di bawah 0,012 kg/kg. [S3] Pembaca diharapkan memperlakukan hamparan tersebut sebagai ilustrasi terbatas, bukan batas universal yang berlaku bagi semua orang dan keadaan ruang.</p>
+  <h4>Cakupan</h4>
+  <p>Bagan psikrometri mengaitkan suhu bola kering dengan rasio kelembaban, sementara garis atau arsiran zona memberi penanda rentang kondisi yang ditampilkan. Syarat W &lt; 0,012 kg/kg membatasi area yang dibahas dan tidak dengan sendirinya menetapkan seluruh batas kenyamanan termal.</p>
+  <h4>Kaitan</h4>
+  <p>Rasio kelembaban menyatakan massa uap air per massa udara kering dan membantu membandingkan kandungan uap air secara langsung pada bagan. Interpretasi kenyamanan tetap perlu mempertimbangkan suhu radiasi, kecepatan udara, aktivitas, dan pakaian sebagaimana dirangkum pada subbab sebelumnya.</p>
+  <h4>Kedalaman</h4>
+  <p>Fokusnya adalah orientasi sumbu, pembacaan titik kondisi, serta pemahaman bahwa area arsiran merupakan hamparan grafis dengan asumsi tertentu. Tidak diberikan batas numerik suhu untuk zona karena penerapannya bergantung pada kriteria dan kondisi yang digunakan dalam rujukan.</p>
+  <h4>Contoh</h4>
+  <p>Titik 1 pada 24 °C dan 50% RH memiliki W = 0,00930 kg/kg, sehingga berada di bawah batas rasio kelembaban yang dibahas. Nilai tersebut dapat diplot untuk orientasi, tetapi posisinya saja tidak membuktikan bahwa setiap penghuni akan merasa nyaman.</p>
+  <h4>Visual</h4>
+  <p>Gambarkan bagan dengan sumbu suhu bola kering dan rasio kelembaban, arsiran zona yang diberi label “ilustrasi”, serta garis batas W = 0,012 kg/kg. Tandai titik yang berada di bawah batas tersebut dan sertakan keterangan bahwa faktor personal dan kondisi radiasi tidak terbaca langsung dari posisi titik.</p>
+  <h4>Batas</h4>
+  <p>Hamparan yang disajikan tidak boleh ditafsirkan sebagai representasi lengkap semua metode atau kriteria kenyamanan dalam standar. Bagan juga tidak menunjukkan variasi persepsi antarindividu atau seluruh kondisi lokal di dalam ruang.</p>
+  <h4>Keterkaitan</h4>
+  <p>Hamparan grafis memberi jembatan antara besaran psikrometri dan pembacaan kondisi ruang secara awal. Subbab berikutnya membahas mengapa kelembapan yang terlalu tinggi atau terlalu rendah dapat menimbulkan perhatian praktis meskipun sebuah titik tampak dekat dengan zona ilustratif.</p>
+  </details>
+  <details>
+  <summary><h3>D. Batas kelembaban terlalu tinggi (pengap, risiko jamur) dan terlalu rendah (iritasi kulit dan saluran napas)</h3></summary>
+  <p><strong>Brief:</strong> Kelembapan yang terlalu tinggi maupun terlalu rendah dapat menimbulkan masalah, tetapi dampaknya bergantung pada suhu, durasi, ventilasi, dan kondisi bangunan.</p>
+  <h4>Tujuan</h4>
+  <p>Menjelaskan secara kualitatif kaitan kelembapan tinggi dengan rasa pengap dan kondisi yang mendukung pertumbuhan jamur, serta kaitan kelembapan rendah dengan iritasi kulit dan saluran napas. [S3] Pembaca diharapkan memahami bahwa kelembapan merupakan salah satu faktor lingkungan dan bukan diagnosis tunggal atas kenyamanan atau masalah kesehatan.</p>
+  <h4>Cakupan</h4>
+  <p>Uraian menyoroti kecenderungan praktis: udara lembap dapat menghambat penguapan keringat dan permukaan bangunan yang lama lembap dapat berisiko ditumbuhi jamur. Udara yang sangat kering dapat membuat sebagian orang mengalami rasa kering atau iritasi, dengan respons yang berbeda-beda.</p>
+  <h4>Kaitan</h4>
+  <p>Rasio kelembaban dan kelembapan relatif menggambarkan aspek kandungan uap air, tetapi tidak memberikan informasi lengkap tentang kondisi permukaan, kebersihan, atau ventilasi. Penilaian risiko jamur, khususnya, perlu memperhatikan kelembapan material dan lamanya kondisi basah berlangsung.</p>
+  <h4>Kedalaman</h4>
+  <p>Subbab ini menyampaikan hubungan umum tanpa menetapkan satu ambang angka yang berlaku untuk semua ruang, penghuni, dan iklim. Pengendalian perlu mempertimbangkan sumber uap air, kebocoran, suhu permukaan, ventilasi, dan kebutuhan penghuni.</p>
+  <h4>Contoh</h4>
+  <p>Ruang lembap dengan permukaan dingin yang terus-menerus basah memerlukan pemeriksaan sumber air dan kondisi bangunan, bukan sekadar pengamatan rasa pengap. Sebaliknya, keluhan kulit kering saat udara terasa sangat kering dapat menjadi alasan untuk memeriksa kondisi ruang, tetapi bukan bukti tunggal penyebab keluhan.</p>
+  <h4>Visual</h4>
+  <p>Gunakan dua panel: panel kelembapan tinggi menampilkan udara lembap dan permukaan bangunan yang berisiko basah, sedangkan panel kelembapan rendah menampilkan simbol rasa kering pada kulit dan saluran napas. Beri label “risiko bergantung pada kondisi” agar ilustrasi tidak dibaca sebagai kepastian akibat.</p>
+  <h4>Batas</h4>
+  <p>Informasi ini bukan panduan diagnosis medis atau penilaian teknis pertumbuhan jamur. Keluhan kesehatan menetap dan masalah kelembapan bangunan memerlukan penilaian dari tenaga atau pihak yang sesuai.</p>
+  <h4>Keterkaitan</h4>
+  <p>Subbab ini melengkapi zona grafis dengan perhatian pada dampak praktis di luar posisi titik pada bagan. Subbab terakhir memperjelas topik yang sengaja tidak dicakup oleh bab pengantar ini.</p>
+  </details>
+  <details>
+  <summary><h3>E. Batas cakupan buku ini: tidak membahas perhitungan PMV/PPD penuh maupun ergonomi ruang kerja</h3></summary>
+  <p><strong>Brief:</strong> Buku ini menggunakan psikrometri untuk membangun pemahaman awal, bukan untuk menggantikan analisis kenyamanan yang lebih luas.</p>
+  <h4>Tujuan</h4>
+  <p>Menetapkan bahwa buku ini tidak membahas perhitungan PMV/PPD penuh maupun ergonomi ruang kerja, meskipun keduanya berkaitan dengan penilaian pengalaman manusia di dalam ruang. [S3] Batas ini membantu pembaca membedakan penjelasan kondisi udara pada bagan psikrometri dari analisis kenyamanan dan perancangan kerja yang memerlukan cakupan tersendiri.</p>
+  <h4>Cakupan</h4>
+  <p>Pembahasan dibatasi pada konsep psikrometri, interpretasi kualitatif faktor kenyamanan, dan pembacaan hamparan grafis secara sekilas. Tidak disediakan perhitungan indeks PMV/PPD lengkap, penilaian ergonomi, atau rancangan tata letak ruang kerja.</p>
+  <h4>Kaitan</h4>
+  <p>PMV/PPD memerlukan pertimbangan faktor lingkungan dan personal yang lebih luas daripada suhu serta rasio kelembaban pada satu titik bagan. Ergonomi ruang kerja juga mencakup persoalan desain dan penggunaan ruang yang berada di luar tujuan bab psikrometri ini.</p>
+  <h4>Kedalaman</h4>
+  <p>Istilah PMV/PPD hanya disebut untuk menandai batas bahasan, bukan sebagai model yang diterapkan atau dihitung di sini. Pembaca yang memerlukan analisis tersebut perlu merujuk pada metode dan standar yang relevan secara langsung.</p>
+  <h4>Contoh</h4>
+  <p>Mengetahui suhu dan rasio kelembaban suatu ruang dapat membantu menggambarkan kondisi udaranya, tetapi tidak cukup untuk menghasilkan perhitungan PMV/PPD penuh. Informasi itu juga tidak menentukan apakah tinggi meja, posisi layar, atau susunan tempat kerja sudah ergonomis.</p>
+  <h4>Visual</h4>
+  <p>Buat diagram batas dengan tiga area: “psikrometri dan pembacaan udara” sebagai cakupan buku, lalu “perhitungan PMV/PPD penuh” dan “ergonomi ruang kerja” sebagai topik di luar cakupan. Gunakan keterangan singkat bahwa ketiga area saling berkaitan, tetapi memerlukan metode pembahasan yang berbeda.</p>
+  <h4>Batas</h4>
+  <p>Ringkasan ini tidak menyatakan bahwa psikrometri tidak berguna untuk memahami kenyamanan; psikrometri hanya salah satu bagian dari gambaran yang lebih luas. Klaim tentang kenyamanan atau ergonomi tidak boleh disimpulkan hanya dari contoh bagan dalam buku ini.</p>
+  <h4>Keterkaitan</h4>
+  <p>Batas cakupan tersebut menjaga agar pembaca menggunakan zona psikrometri sebagai alat orientasi, bukan sebagai pengganti evaluasi menyeluruh. Dengan demikian, hubungan beda suhu bola kering–bola basah, faktor kenyamanan, dan kelembapan dapat dipahami tanpa melebih-lebihkan kesimpulannya.</p>
+  </details>
+</details>
+
+<details>
+<summary><h2>Bab 16: Pengaruh Ketinggian Tempat dan Tekanan Barometrik Tak Standar</h2></summary>
+<p><em>Konteks bab:</em> Tekanan barometrik yang lebih rendah di dataran tinggi mengubah hubungan antara suhu, kandungan uap air, dan volume udara lembap. Bab ini menjelaskan kapan bagan permukaan laut dapat menyesatkan dan bagaimana memakai tekanan lokal agar perhitungan tata udara lebih tepat.</p>
+  <details>
+  <summary><h3>A. Mengapa bagan psikrometri permukaan laut (101,325 kPa) tidak akurat untuk dataran tinggi</h3></summary>
+  <p><strong>Brief:</strong></p>
+  <h4>Tujuan</h4>
+  <p>Jelaskan bahwa bagan psikrometri berlaku untuk tekanan yang dicantumkan, sehingga pembacaan bagan 101,325 kPa tidak langsung mewakili udara pada tekanan lokal yang lebih rendah. [S1]</p>
+  <h4>Cakupan</h4>
+  <p>Uraikan bahwa tekanan total masuk ke hubungan antara tekanan parsial uap air, rasio kelembaban, dan volume spesifik. Pada suhu serta kelembaban relatif yang sama, tekanan uap air jenuh dan tekanan parsial uap air tetap, tetapi rasio kelembaban dan volume spesifik berubah ketika tekanan total berubah.</p>
+  <h4>Kaitan</h4>
+  <p>Perbedaan tekanan memengaruhi pembacaan kondisi udara untuk pemilihan peralatan, estimasi laju massa udara, dan analisis beban. Karena itu, titik pada bagan permukaan laut tidak boleh dipindahkan begitu saja ke sistem di dataran tinggi tanpa koreksi.</p>
+  <h4>Kedalaman</h4>
+  <p>Jelaskan bahwa bagan merupakan peta hubungan sifat udara pada satu tekanan tertentu, bukan peta universal. Pada tekanan lokal yang lebih rendah, udara dengan suhu dan kelembaban relatif sama memiliki rasio kelembaban lebih tinggi daripada hasil pembacaan bagan permukaan laut, meskipun tekanan parsial uap airnya sama.</p>
+  <h4>Contoh</h4>
+  <p>Pada 24 °C dan 50% RH di tekanan 101,325 kPa, nilai acuan ialah p<sub>ws</sub> = 2,9851 kPa, p<sub>w</sub> = 1,4926 kPa, W = 0,00930 kg/kg, h = 47,81 kJ/kg, dan v = 0,8544 m³/kg. Nilai tersebut hanya berlaku untuk tekanan acuan yang dinyatakan; untuk lokasi lebih tinggi, hitung kembali sifat yang bergantung pada tekanan total.</p>
+  <h4>Visual</h4>
+  <p>Buat dua bagan berdampingan untuk kondisi suhu dan kelembaban relatif yang sama, dengan label tekanan 101,325 kPa dan tekanan lokal yang lebih rendah. Tandai perbedaan rasio kelembaban serta volume spesifik, dan beri peringatan agar pembacaan bagan pertama tidak dianggap sebagai hasil lokasi kedua.</p>
+  <h4>Batas</h4>
+  <p>Batasi pembahasan pada udara lembap dan kondisi tekanan yang dapat diperlakukan sebagai tekanan barometrik lokal. Jangan menyamakan pengaruh tekanan dengan perubahan suhu atau kelembaban akibat cuaca, ventilasi, maupun proses pengondisian udara.</p>
+  <h4>Keterkaitan</h4>
+  <p>Bagian ini menjadi dasar untuk memahami arah perubahan sifat udara pada Bagian B dan menentukan kebutuhan koreksi pada Bagian C. Bagian E menunjukkan cara memperoleh sifat udara ketika bagan untuk tekanan setempat tidak tersedia.</p>
+  </details>
+  <details>
+  <summary><h3>B. Arah pergeseran rasio kelembaban, entalpi, dan volume spesifik saat tekanan barometrik turun</h3></summary>
+  <p><strong>Brief:</strong></p>
+  <h4>Tujuan</h4>
+  <p>Terangkan arah perubahan rasio kelembaban, entalpi, dan volume spesifik saat tekanan barometrik turun, dengan membedakan kondisi pembanding yang digunakan. [S1]</p>
+  <h4>Cakupan</h4>
+  <p>Untuk suhu dan kelembaban relatif tetap, tekanan parsial uap air tetap karena ditentukan oleh kelembaban relatif dan tekanan uap jenuh pada suhu tersebut. Ketika tekanan total turun, rasio kelembaban meningkat; entalpi meningkat seiring naiknya kandungan uap air, dan volume spesifik juga meningkat.</p>
+  <h4>Kaitan</h4>
+  <p>Arah perubahan tersebut penting dalam menghitung kapasitas peralatan, laju massa udara, serta kebutuhan pemanasan atau pendinginan. Perhitungan yang memakai sifat permukaan laut untuk kondisi tekanan lebih rendah dapat salah menaksir massa udara yang dibawa oleh aliran volumetrik tertentu.</p>
+  <h4>Kedalaman</h4>
+  <p>Rasio kelembaban mengikuti hubungan W = 0,621945 p<sub>w</sub>/(P − p<sub>w</sub>), sehingga W membesar jika P turun sementara p<sub>w</sub> tetap. Entalpi udara lembap bergantung pada suhu dan W, sedangkan volume spesifik dipengaruhi oleh suhu, W, dan tekanan total; oleh sebab itu arah perubahan entalpi dan volume harus dijelaskan dengan menyebut kondisi yang ditahan tetap.</p>
+  <h4>Contoh</h4>
+  <p>Untuk udara pada suhu dan kelembaban relatif yang sama di lokasi bertekanan lebih rendah, gunakan p<sub>w</sub> yang sama tetapi masukkan tekanan lokal ke penyebut persamaan rasio kelembaban. Hasil W yang lebih besar kemudian digunakan dalam perhitungan entalpi dan volume spesifik, bukan nilai yang dibaca dari bagan 101,325 kPa.</p>
+  <h4>Visual</h4>
+  <p>Tampilkan tiga panah tren terhadap sumbu tekanan yang menurun: W meningkat, h meningkat untuk suhu dan kelembaban relatif tetap, serta v meningkat. Cantumkan kondisi tetap di bawah grafik agar arah tren tidak disalahartikan sebagai hukum untuk semua lintasan proses.</p>
+  <h4>Batas</h4>
+  <p>Jangan menyatakan bahwa entalpi selalu meningkat hanya karena tekanan turun tanpa menetapkan kondisi pembanding. Jika suhu dan rasio kelembaban ditahan tetap, entalpi idealnya tidak berubah secara berarti akibat tekanan saja, sedangkan volume spesifik tetap berubah.</p>
+  <h4>Keterkaitan</h4>
+  <p>Pembedaan kondisi tetap ini membantu membaca hasil koreksi tekanan pada Bagian C. Hal ini juga menjadi dasar untuk membandingkan rasio kelembaban dan kelembaban relatif dalam pembahasan titik embun pada Bagian D.</p>
+  </details>
+  <details>
+  <summary><h3>C. Kapan koreksi tekanan wajib diterapkan dalam perhitungan sifat udara lembap</h3></summary>
+  <p><strong>Brief:</strong></p>
+  <h4>Tujuan</h4>
+  <p>Tetapkan keadaan ketika tekanan barometrik lokal perlu digunakan agar perhitungan sifat udara lembap dan hasil desain tidak bergantung pada asumsi tekanan permukaan laut yang keliru. [S1]</p>
+  <h4>Cakupan</h4>
+  <p>Koreksi diperlukan ketika tekanan lokasi berbeda cukup jauh dari tekanan acuan bagan atau perangkat lunak, ketika hasil dipakai untuk desain dan verifikasi kinerja, serta ketika rasio kelembaban, volume spesifik, atau laju massa udara harus dihitung. Tekanan lokal juga perlu dicatat agar hasil pengukuran dan perhitungan dapat dibandingkan secara konsisten.</p>
+  <h4>Kaitan</h4>
+  <p>Perancangan saluran dan peralatan sering berangkat dari laju volumetrik, sementara kapasitas termal berkaitan dengan laju massa udara kering. Menggunakan volume spesifik yang tidak sesuai tekanan setempat dapat menghasilkan konversi laju massa yang tidak tepat.</p>
+  <h4>Kedalaman</h4>
+  <p>Gunakan tekanan barometrik lokal pada persamaan psikrometri atau pilih bagan yang dibuat untuk tekanan tersebut. Untuk laporan yang memerlukan keterlacakan, nyatakan sumber dan satuan tekanan serta bedakan tekanan barometrik dari tekanan statis atau tekanan dinamis di dalam saluran.</p>
+  <h4>Contoh</h4>
+  <p>Jika teknisi menghitung laju massa udara dari laju volumetrik di fasilitas dataran tinggi, ia memerlukan volume spesifik pada tekanan lokasi, bukan volume spesifik bagan permukaan laut. Pada pemeriksaan sederhana yang hanya membandingkan suhu udara, dampak tekanan mungkin tidak menjadi fokus; namun semua sifat yang dihitung dari hubungan psikrometri tetap harus memakai asumsi tekanan yang jelas.</p>
+  <h4>Visual</h4>
+  <p>Sajikan alur keputusan: catat tekanan lokasi, periksa tekanan acuan bagan atau alat hitung, bandingkan keduanya, lalu gunakan bagan lokal atau persamaan dengan tekanan lokal jika diperlukan. Tambahkan kolom catatan tekanan pada lembar kerja perhitungan sifat udara.</p>
+  <h4>Batas</h4>
+  <p>Jangan menetapkan satu ambang universal yang menyatakan koreksi selalu dapat diabaikan di bawah selisih tekanan tertentu; toleransi bergantung pada tujuan dan ketelitian yang dibutuhkan. Nilai untuk keputusan desain harus dihitung dengan metode dan data tekanan yang terdokumentasi.</p>
+  <h4>Keterkaitan</h4>
+  <p>Bagian ini menerapkan penjelasan pengaruh tekanan pada Bagian A dan B ke pekerjaan rekayasa sehari-hari. Jika bagan tekanan lokal tidak tersedia, gunakan pendekatan persamaan langsung yang dijelaskan pada Bagian E.</p>
+  </details>
+  <details>
+  <summary><h3>D. Perbedaan pembacaan titik embun vs kelembaban relatif di pegunungan dibanding pesisir</h3></summary>
+  <p><strong>Brief:</strong></p>
+  <h4>Tujuan</h4>
+  <p>Bedakan informasi yang diberikan titik embun dan kelembaban relatif, serta jelaskan peran tekanan lokal ketika membandingkan kondisi udara di pegunungan dan pesisir. [S1]</p>
+  <h4>Cakupan</h4>
+  <p>Titik embun menunjukkan tekanan parsial uap air melalui suhu saat udara mencapai kejenuhan ketika didinginkan tanpa perubahan kandungan uap air. Kelembaban relatif adalah perbandingan tekanan parsial uap air dengan tekanan uap jenuh pada suhu udara saat itu; nilainya berubah jika suhu berubah, meskipun kandungan uap air tidak berubah.</p>
+  <h4>Kaitan</h4>
+  <p>Pembacaan titik embun membantu menilai kandungan uap air tanpa mengacaukannya dengan suhu udara sesaat. Kelembaban relatif lebih langsung menggambarkan kedekatan udara terhadap kejenuhan pada suhu yang sedang diamati, sehingga keduanya menjawab pertanyaan yang berbeda.</p>
+  <h4>Kedalaman</h4>
+  <p>Pada suhu dan titik embun yang sama, tekanan parsial uap air dan kelembaban relatif sama, terlepas dari apakah lokasi berada di pegunungan atau pesisir. Namun, pada tekanan total yang lebih rendah, rasio kelembaban yang bersesuaian dengan tekanan uap air tersebut lebih tinggi; perbedaan cuaca antarlokasi dapat mengubah titik embun maupun kelembaban relatif secara terpisah dari pengaruh ketinggian.</p>
+  <h4>Contoh</h4>
+  <p>Jika dua lokasi memiliki suhu udara sama tetapi titik embun berbeda, lokasi dengan titik embun lebih tinggi memiliki tekanan uap air lebih besar dan, pada suhu yang sama, kelembaban relatif lebih tinggi. Jika titik embunnya sama tetapi suhu udara berbeda, kelembaban relatif dapat berbeda karena tekanan uap jenuh berubah terhadap suhu.</p>
+  <h4>Visual</h4>
+  <p>Gunakan diagram dua panel: satu panel menunjukkan pengaruh perubahan suhu terhadap kelembaban relatif saat kandungan uap air tetap, dan panel lain membandingkan tekanan uap air serta rasio kelembaban pada tekanan total yang berbeda. Beri keterangan bahwa ketinggian sendiri tidak menentukan titik embun.</p>
+  <h4>Batas</h4>
+  <p>Jangan menyimpulkan bahwa udara pegunungan selalu lebih kering atau lebih lembap daripada udara pesisir hanya dari ketinggiannya. Penilaian harus mempertimbangkan suhu, titik embun atau tekanan uap air, serta tekanan total yang diukur.</p>
+  <h4>Keterkaitan</h4>
+  <p>Pemisahan antara kelembaban relatif dan kandungan uap air mencegah salah tafsir saat memilih alat ukur atau mengevaluasi kenyamanan. Hubungan tekanan parsial dan tekanan total yang dibahas di sini mendukung penerapan persamaan pada Bagian E.</p>
+  </details>
+  <details>
+  <summary><h3>E. Penggunaan persamaan psikrometri langsung saat bagan cetak tekanan lokal tidak tersedia</h3></summary>
+  <p><strong>Brief:</strong></p>
+  <h4>Tujuan</h4>
+  <p>Jelaskan cara memperoleh sifat udara lembap dengan persamaan psikrometri ketika bagan untuk tekanan barometrik lokal tidak tersedia. [S1]</p>
+  <h4>Cakupan</h4>
+  <p>Mulai dengan mengukur atau menetapkan suhu bola kering, kelembaban relatif atau suhu bola basah, dan tekanan barometrik lokal. Dari data itu tentukan tekanan uap air, lalu hitung rasio kelembaban, entalpi, dan volume spesifik dengan persamaan yang konsisten dengan asumsi udara lembap.</p>
+  <h4>Kaitan</h4>
+  <p>Metode persamaan memungkinkan koreksi tekanan tanpa menaksir posisi pada bagan yang dibuat untuk tekanan berbeda. Hasilnya dapat dipakai untuk mengonversi laju volumetrik menjadi laju massa dan untuk memperkirakan sifat termodinamik yang diperlukan dalam analisis tata udara.</p>
+  <h4>Kedalaman</h4>
+  <p>Jika suhu dan kelembaban relatif diketahui, hitung p<sub>w</sub> dari RH × p<sub>ws</sub> pada suhu bola kering, lalu hitung W = 0,621945 p<sub>w</sub>/(P − p<sub>w</sub>) dengan P lokal. Selanjutnya gunakan W dan suhu untuk menghitung entalpi serta volume spesifik; untuk masukan bola basah, gunakan hubungan psikrometri yang sesuai dan nyatakan asumsi yang dipakai.</p>
+  <h4>Contoh</h4>
+  <p>Untuk kondisi yang diketahui melalui suhu bola kering dan kelembaban relatif, tentukan p<sub>ws</sub> pada suhu tersebut, peroleh p<sub>w</sub>, lalu masukkan tekanan lokasi ke persamaan W. Periksa kewajaran hasil dengan memastikan tekanan parsial uap air tidak melebihi tekanan total dan bahwa W bernilai positif untuk kondisi udara lembap yang dinyatakan.</p>
+  <h4>Visual</h4>
+  <p>Susun bagan alir hitung yang memuat masukan suhu, kelembaban, dan tekanan; langkah penentuan p<sub>ws</sub> serta p<sub>w</sub>; lalu keluaran W, h, dan v. Sertakan satuan pada setiap besaran agar tekanan dalam kPa tidak tertukar dengan tekanan dalam Pa.</p>
+  <h4>Batas</h4>
+  <p>Nyatakan bahwa hasil bergantung pada korelasi tekanan uap jenuh, metode pengukuran, dan asumsi campuran udara-uap air. Untuk keputusan desain, gunakan metode rujukan yang sesuai dan jangan mencampur persamaan, basis satuan, atau definisi kelembaban yang berbeda tanpa pemeriksaan.</p>
+  <h4>Keterkaitan</h4>
+  <p>Persamaan langsung melengkapi kebutuhan koreksi yang dijelaskan pada Bagian C dan menggantikan bagan lokal ketika bagan tersebut tidak tersedia. Hasil perhitungan juga menyediakan cara konsisten untuk menguji tren rasio kelembaban, entalpi, dan volume spesifik pada Bagian B.</p>
+  </details>
+</details>
+
+<details>
+<summary><h2>Bab 17: Rangkaian Proses Udara Lengkap pada Unit Pengolah Udara (AHU)</h2></summary>
+<p><em>Konteks bab:</em> Bab ini menelusuri perubahan keadaan udara dari udara luar dan udara balik hingga menjadi udara suplai yang dikirim ke zona. Rangkaian proses dibahas melalui bagan psikrometrik, neraca massa dan energi, serta pertimbangan kendali kelembapan dan kenyamanan.</p>
+  <details>
+  <summary><h3>A. Melacak siklus udara luar, udara balik, titik campur, koil pendingin, dan suplai di bagan</h3></summary>
+  <p><strong>Brief:</strong> Uraikan lintasan udara pada AHU dan cara membaca perubahan keadaannya.</p>
+  <h4>Tujuan</h4>
+  <p>Peserta dapat menandai udara luar, udara balik, titik campur, keluaran koil, dan udara suplai pada bagan psikrometrik. Rujukan proses dan analisis sistem tata udara: [S2].</p>
+  <h4>Cakupan</h4>
+  <p>Lintasan dimulai ketika udara luar bercampur dengan udara balik berdasarkan laju aliran massa udara kering, lalu campuran melewati koil pendingin. Pada bagan, pencampuran adiabatik berada pada garis yang menghubungkan kedua keadaan masuk, sedangkan pendinginan-dehumidifikasi umumnya bergerak menuju temperatur dan rasio kelembapan yang lebih rendah.</p>
+  <h4>Kaitan</h4>
+  <p>Untuk contoh pencampuran 75% Titik 1 dan 25% Titik 2, keadaan campuran adalah T<sub>mix</sub> = 26,50 °C, W<sub>mix</sub> = 0,01247 kg/kg, h<sub>mix</sub> = 58,51 kJ/kg, dan RH<sub>mix</sub> = 57,5%. Titik 1 mewakili 24 °C dan 50% RH, sedangkan Titik 2 mewakili 34 °C dan 65% RH.</p>
+  <h4>Kedalaman</h4>
+  <p>Fraksi pencampuran harus dinyatakan pada basis yang sama, yaitu massa udara kering, agar persamaan neraca massa dan entalpi dapat digunakan secara konsisten. Setelah titik campur ditetapkan, keadaan udara keluar koil perlu dibaca terpisah dari keadaan udara suplai bila masih ada proses pemanasan atau pencampuran lanjutan.</p>
+  <h4>Contoh</h4>
+  <p>Jika campuran tersebut didinginkan dan didehumidifikasi hingga 14 °C dan 90% RH, rasio kelembapan keluaran koil menjadi W<sub>5</sub> = 0,00896 kg/kg dan entalpinya h<sub>5</sub> = 36,72 kJ/kg. Penurunan rasio kelembapan sebesar ΔW = 0,01303 kg/kg menunjukkan bahwa uap air mengembun dan harus dikeluarkan melalui sistem drainase koil.</p>
+  <h4>Visual</h4>
+  <p>Gambarkan dua titik udara masuk di bagan, hubungkan keduanya dengan garis pencampuran, lalu tandai titik campur berdasarkan proporsi massa udara kering. Dari titik itu, tampilkan lintasan koil menuju keadaan udara dingin dan lembapannya lebih rendah, dengan panah dan label untuk setiap tahap.</p>
+  <h4>Batas</h4>
+  <p>Bagan psikrometrik membantu menjelaskan keadaan udara, tetapi tidak menentukan dengan sendirinya kapasitas koil, susunan sirip, atau kebutuhan daya kipas. Perhitungan rancangan perangkat memerlukan laju aliran, kondisi desain, data komponen, serta evaluasi tekanan dan perpindahan kalor.</p>
+  <h4>Keterkaitan</h4>
+  <p>Lintasan AHU menjadi dasar untuk menghubungkan proses koil dengan beban sensibel dan laten zona. Subbab berikutnya menggunakan rasio kalor sensibel untuk membaca garis proses antara kondisi ruang dan kondisi udara yang diperlukan untuk melayani ruang.</p>
+  </details>
+  <details>
+  <summary><h3>B. Menentukan kemiringan garis kondisi ruangan menggunakan rasio kalor sensibel (SHR)</h3></summary>
+  <p><strong>Brief:</strong> Hubungkan beban ruang dengan arah proses udara pada bagan psikrometrik.</p>
+  <h4>Tujuan</h4>
+  <p>Peserta dapat menjelaskan makna SHR dan menggunakan perbandingan beban sensibel terhadap beban total untuk memahami kemiringan garis kondisi ruangan. Rujukan analisis beban dan proses tata udara: [S2].</p>
+  <h4>Cakupan</h4>
+  <p>SHR menyatakan bagian beban pendinginan total yang berupa beban sensibel, sedangkan sisanya merupakan beban laten yang berkaitan dengan pengurangan kandungan uap air. Pada bagan psikrometrik, garis kondisi ruangan menghubungkan keadaan ruang dengan keadaan udara suplai yang diperlukan untuk menyerap beban tersebut.</p>
+  <h4>Kaitan</h4>
+  <p>Untuk proses pendinginan dan dehumidifikasi dari Titik 2 menuju 14 °C dan 90% RH, data yang diberikan adalah Δh<sub>s</sub> = 20,45 kJ/kg dan Δh<sub>l</sub> = 33,42 kJ/kg. Dengan Δh<sub>tot</sub> = 53,87 kJ/kg, SHR proses tersebut adalah 0,380.</p>
+  <h4>Kedalaman</h4>
+  <p>Nilai SHR yang lebih kecil menandakan porsi laten yang lebih besar dibandingkan porsi sensibel, sehingga kendali kelembapan menjadi perhatian penting. Kemiringan pada bagan bergantung pada skala dan sumbu bagan yang digunakan; karena itu, SHR sebaiknya ditafsirkan sebagai karakteristik beban, bukan sebagai angka sudut yang universal.</p>
+  <h4>Contoh</h4>
+  <p>Proses dengan SHR = 0,380 memiliki beban laten yang relatif besar dibandingkan beban sensibelnya, sesuai dengan penurunan rasio kelembapan selama pendinginan-dehumidifikasi. Dalam latihan, peserta dapat menandai keadaan ruang dan suplai, kemudian memeriksa apakah arah garis proses mencerminkan kebutuhan pengurangan kalor dan uap air.</p>
+  <h4>Visual</h4>
+  <p>Tampilkan garis kondisi ruang pada bagan, lalu beri panah dari keadaan ruang menuju keadaan suplai dan tambahkan penanda beban sensibel serta laten. Sertakan nilai SHR pada legenda agar pembaca tidak mengira kemiringan visual dapat dipindahkan begitu saja ke bagan dengan skala berbeda.</p>
+  <h4>Batas</h4>
+  <p>SHR tidak cukup untuk menetapkan suhu suplai atau laju aliran tanpa informasi beban ruang, kondisi desain, dan batas kenyamanan. Nilai yang dihitung untuk satu proses atau satu keadaan tidak otomatis mewakili SHR gedung secara keseluruhan.</p>
+  <h4>Keterkaitan</h4>
+  <p>Pemahaman SHR membantu menjelaskan mengapa penurunan suhu saja belum tentu mengatasi kelembapan berlebih di ruang. Pilihan antara pendinginan langsung dan pemanasan ulang kemudian perlu dinilai dari kebutuhan kendali suhu, kelembapan, dan energi.</p>
+  </details>
+  <details>
+  <summary><h3>C. Perbandingan strategi kontrol suhu ruangan dengan dan tanpa pemanasan ulang</h3></summary>
+  <p><strong>Brief:</strong> Bandingkan pengaturan suhu suplai dengan pengelolaan kelembapan dan penggunaan energi.</p>
+  <h4>Tujuan</h4>
+  <p>Peserta dapat membandingkan strategi pengendalian suhu ruang dengan dan tanpa pemanasan ulang setelah udara didinginkan dan didehumidifikasi. Rujukan analisis sistem pemanasan, ventilasi, dan tata udara: [S2].</p>
+  <h4>Cakupan</h4>
+  <p>Pada strategi tanpa pemanasan ulang, udara keluar koil disuplai langsung atau dicampur dengan aliran lain sesuai rancangan sistem. Pada strategi pemanasan ulang, udara yang telah didehumidifikasi dipanaskan secara sensibel untuk mencapai suhu suplai yang sesuai, sementara rasio kelembapannya pada umumnya tetap.</p>
+  <h4>Kaitan</h4>
+  <p>Pemanasan sensibel dari 10 °C dan 80% RH menuju 22 °C dengan W tetap menghasilkan W = 0,00609 kg/kg, RH akhir = 37,1%, dan Δh = 12,21 kJ/kg. Contoh ini menunjukkan bahwa pemanasan menaikkan suhu dan entalpi tanpa menambahkan uap air, sehingga kelembapan relatif turun.</p>
+  <h4>Kedalaman</h4>
+  <p>Pemanasan ulang dapat membantu mencegah udara suplai yang terlalu dingin ketika dehumidifikasi tetap diperlukan, tetapi menambah kebutuhan energi pemanasan. Tanpa pemanasan ulang, strategi kontrol perlu memastikan suhu suplai dan aliran udara tidak menyebabkan kondisi ruang melampaui batas operasi yang direncanakan.</p>
+  <h4>Contoh</h4>
+  <p>Jika koil menghasilkan udara yang cukup kering tetapi lebih dingin daripada sasaran suplai, pengendali dapat mempertimbangkan pemanasan ulang menuju suhu yang sesuai. Keputusan tersebut perlu dibandingkan dengan opsi pengaturan kapasitas koil, pengendalian aliran udara, atau pemulihan energi yang tersedia pada sistem.</p>
+  <h4>Visual</h4>
+  <p>Bandingkan dua lintasan pada bagan: lintasan pertama berakhir pada keadaan keluaran koil, sedangkan lintasan kedua berlanjut ke kanan melalui pemanasan sensibel pada W tetap. Beri label energi pendinginan dan energi pemanasan ulang agar konsekuensi tiap strategi terlihat jelas.</p>
+  <h4>Batas</h4>
+  <p>Contoh perubahan keadaan udara tidak menetapkan strategi terbaik untuk semua bangunan, sebab hasilnya bergantung pada beban, kontrol, sumber energi, dan konfigurasi AHU. Penilaian energi harus mencakup operasi sistem secara utuh, bukan hanya satu segmen proses.</p>
+  <h4>Keterkaitan</h4>
+  <p>Perbandingan strategi kendali menjadi lebih andal jika setiap titik proses memenuhi neraca massa air dan entalpi. Pemeriksaan tersebut dibahas berikutnya sebagai cara menemukan ketidakkonsistenan pada rangkaian AHU.</p>
+  </details>
+  <details>
+  <summary><h3>D. Cek konsistensi neraca entalpi dan neraca massa air pada seluruh titik simpul AHU</h3></summary>
+  <p><strong>Brief:</strong> Gunakan neraca massa dan energi untuk memeriksa kewajaran keadaan di setiap simpul.</p>
+  <h4>Tujuan</h4>
+  <p>Peserta dapat memeriksa konsistensi neraca entalpi dan neraca massa air pada pencampuran serta proses koil AHU. Rujukan analisis sistem dan perhitungan proses tata udara: [S2].</p>
+  <h4>Cakupan</h4>
+  <p>Pada simpul pencampuran adiabatik tanpa kerja, entalpi campuran ditentukan dari rata-rata berbobot laju massa udara kering, sementara rasio kelembapannya ditentukan dari neraca massa uap air. Pada koil, selisih kandungan uap air mengaitkan massa kondensat dengan aliran udara kering, dan perubahan entalpi mengaitkan proses dengan perpindahan energi.</p>
+  <h4>Kaitan</h4>
+  <p>Untuk pencampuran 75% Titik 1 dan 25% Titik 2 berbasis massa udara kering, nilai hasilnya adalah h<sub>mix</sub> = 58,51 kJ/kg dan W<sub>mix</sub> = 0,01247 kg/kg. Hasil tersebut harus berada di antara nilai entalpi dan rasio kelembapan kedua aliran masuk jika tidak ada sumber atau pelepasan massa maupun energi pada titik campur.</p>
+  <h4>Kedalaman</h4>
+  <p>Pemeriksaan menyeluruh mencatat laju massa udara kering, W, h, serta setiap aliran kondensat pada simpul yang relevan. Jika terdapat kipas, pemanas, kebocoran, atau pertukaran kalor dengan lingkungan, kontribusinya perlu dimasukkan dan asumsi adiabatik tidak boleh diterapkan tanpa pemeriksaan.</p>
+  <h4>Contoh</h4>
+  <p>Pada pendinginan-dehumidifikasi Titik 2 menuju keadaan 14 °C dan 90% RH, W turun menjadi W<sub>5</sub> = 0,00896 kg/kg dan h turun menjadi h<sub>5</sub> = 36,72 kJ/kg. Nilai ΔW = 0,01303 kg/kg dan Δh<sub>tot</sub> = 53,87 kJ/kg dapat dipakai untuk mengecek arah serta besarnya perubahan per satuan massa udara kering sesuai basis data yang digunakan.</p>
+  <h4>Visual</h4>
+  <p>Buat skema simpul dengan panah aliran masuk dan keluar, lalu cantumkan laju massa udara kering, W, dan h pada setiap cabang. Tandai aliran kondensat secara terpisah supaya neraca air tidak keliru menganggap seluruh massa tetap berada dalam aliran udara.</p>
+  <h4>Batas</h4>
+  <p>Perhitungan berbasis keadaan tunak tidak menggambarkan perubahan transien saat katup, kipas, atau kapasitas koil sedang berubah. Ketelitian hasil juga dibatasi oleh pembulatan data psikrometrik dan asumsi mengenai tekanan, kebocoran, serta pertukaran energi.</p>
+  <h4>Keterkaitan</h4>
+  <p>Neraca yang konsisten mendukung estimasi kapasitas proses pada AHU, tetapi belum menyelesaikan penentuan beban puncak gedung atau ukuran saluran. Kedua persoalan itu memerlukan cakupan perancangan yang lebih luas daripada analisis satu rangkaian keadaan udara.</p>
+  </details>
+  <details>
+  <summary><h3>E. Batas menuju Buku 54: menghitung beban pendinginan gedung dan merancang jaringan saluran distribusi</h3></summary>
+  <p><strong>Brief:</strong> Tegaskan batas analisis psikrometri AHU dan arah materi perancangan gedung selanjutnya.</p>
+  <h4>Tujuan</h4>
+  <p>Peserta dapat membedakan analisis keadaan udara pada AHU dari perhitungan beban pendinginan gedung dan perancangan jaringan saluran distribusi. Rujukan analisis dan rancangan sistem tata udara: [S2].</p>
+  <h4>Cakupan</h4>
+  <p>Bab ini membahas keadaan udara, proses pencampuran, perubahan pada koil, dan pemeriksaan neraca di dalam rangkaian AHU. Penentuan beban puncak gedung, pemilihan peralatan menyeluruh, pembagian aliran antarzona, serta rancangan saluran distribusi termasuk lingkup lanjutan yang dituju oleh Buku 54.</p>
+  <h4>Kaitan</h4>
+  <p>Nilai perubahan entalpi dan rasio kelembapan membantu menggambarkan kebutuhan proses udara pada titik yang dianalisis, tetapi tidak dengan sendirinya menetapkan kapasitas gedung. Perhitungan gedung harus mempertimbangkan selubung bangunan, penghuni, pencahayaan, peralatan, ventilasi, jadwal, dan kondisi luar.</p>
+  <h4>Kedalaman</h4>
+  <p>Perancangan saluran juga memerlukan sasaran distribusi, laju aliran tiap cabang, rugi tekanan, kebocoran, kebisingan, dan kemampuan kipas. Karena itu, hasil psikrometri menjadi salah satu masukan bagi perancangan, bukan pengganti analisis beban dan jaringan aliran.</p>
+  <h4>Contoh</h4>
+  <p>Keadaan udara 14 °C dan 90% RH pada keluaran koil dapat dipakai untuk menilai proses dehumidifikasi yang diperlukan, tetapi belum menunjukkan berapa udara yang harus dialirkan ke seluruh gedung. Penentuan aliran tersebut memerlukan beban zona dan rancangan distribusi yang akan dipelajari pada pembahasan Buku 54.</p>
+  <h4>Visual</h4>
+  <p>Gunakan diagram batas yang memisahkan masukan dari bab ini—keadaan udara dan kinerja proses AHU—dari keluaran menuju analisis beban serta rancangan saluran. Hubungkan kedua wilayah dengan panah bertanda “masukan psikrometri”, bukan dengan klaim bahwa satu titik udara cukup untuk merancang seluruh sistem.</p>
+  <h4>Batas</h4>
+  <p>Bab ini tidak menyajikan prosedur lengkap untuk menghitung beban pendinginan gedung atau menentukan dimensi saluran. Hasil rancangan harus diperiksa terhadap standar yang berlaku, kondisi proyek, kebutuhan operasi, dan persyaratan keselamatan.</p>
+  <h4>Keterkaitan</h4>
+  <p>Batas lingkup ini menjaga agar pembaca menggunakan angka keadaan udara secara tepat tanpa menafsirkan kapasitas proses sebagai kapasitas gedung. Studi kasus berikut merangkum penerapan rangkaian psikrometri dalam konteks iklim tropis dan evaluasi zona nyaman.</p>
+  </details>
+  <details>
+  <summary><h3>F. Studi kasus terpadu iklim tropis: merangkai mixing, pendinginan-dehumidifikasi, dan evaluasi zona nyaman</h3></summary>
+  <p><strong>Brief:</strong> Satukan pencampuran, proses koil, dan penilaian kondisi ruang dalam satu latihan terpadu.</p>
+  <h4>Tujuan</h4>
+  <p>Peserta dapat merangkai proses pencampuran udara, pendinginan-dehumidifikasi, dan evaluasi awal kenyamanan pada studi kasus iklim tropis. Rujukan keadaan psikrometrik dan proses udara: [S1].</p>
+  <h4>Cakupan</h4>
+  <p>Studi kasus memakai udara balik pada Titik 1, yaitu 24 °C dan 50% RH, serta udara luar pada Titik 2, yaitu 34 °C dan 65% RH, dengan tekanan 101,325 kPa. Campuran 75% Titik 1 dan 25% Titik 2 berbasis massa udara kering kemudian dilewatkan pada proses pendinginan-dehumidifikasi.</p>
+  <h4>Kaitan</h4>
+  <p>Keadaan campuran yang digunakan adalah T<sub>mix</sub> = 26,50 °C, W<sub>mix</sub> = 0,01247 kg/kg, h<sub>mix</sub> = 58,51 kJ/kg, dan RH<sub>mix</sub> = 57,5%. Kondisi ini menunjukkan bahwa udara luar yang lebih panas dan lembap mengubah keadaan udara masuk koil dibandingkan udara balik saja.</p>
+  <h4>Kedalaman</h4>
+  <p>Untuk contoh pendinginan-dehumidifikasi dari Titik 2 menuju 14 °C dan 90% RH, data acuannya adalah W<sub>5</sub> = 0,00896 kg/kg, h<sub>5</sub> = 36,72 kJ/kg, dan SHR = 0,380. Angka tersebut menggambarkan proses pada lintasan yang ditentukan dan tidak boleh dianggap otomatis sebagai keadaan suplai atau sasaran kenyamanan bagi setiap zona.</p>
+  <h4>Contoh</h4>
+  <p>Peserta dapat menyusun urutan udara luar dan balik, menghitung atau membaca titik campur, lalu menandai perubahan entalpi dan rasio kelembapan pada koil. Setelah itu, keadaan ruang dievaluasi dengan memperhatikan suhu, kelembapan, kecepatan udara, aktivitas, pakaian, dan kondisi lingkungan yang relevan, bukan hanya satu angka suhu.</p>
+  <h4>Visual</h4>
+  <p>Sajikan bagan psikrometrik dengan titik udara luar, udara balik, campuran, dan keluaran koil, disertai skema AHU sederhana yang menunjukkan posisi pencampuran serta drainase kondensat. Tambahkan kotak evaluasi zona yang memisahkan keadaan udara suplai dari keadaan yang dialami penghuni.</p>
+  <h4>Batas</h4>
+  <p>Nilai keadaan udara pada bagan tidak cukup untuk menyatakan bahwa suatu ruang pasti nyaman bagi semua penghuni. Evaluasi kenyamanan perlu mempertimbangkan kondisi operasi dan faktor manusia, serta menggunakan kriteria dan metode yang sesuai dengan standar yang berlaku.</p>
+  <h4>Keterkaitan</h4>
+  <p>Studi kasus menegaskan bahwa proporsi udara luar memengaruhi beban proses, sementara dehumidifikasi menentukan perubahan kandungan uap air dan entalpi. Hasilnya menjadi jembatan dari pembacaan psikrometri menuju analisis sistem dan evaluasi lingkungan termal yang lebih menyeluruh.</p>
+  </details>
+</details>
+
+<details>
+<summary><h2>Bab 18: Audit Data Psikrometri, Alat Ukur, dan Kesalahan Umum</h2></summary>
+<p><em>Konteks bab:</em> Bab ini menyatukan pemeriksaan alat ukur, uji kewajaran data, dan penelusuran masalah kelembapan sebelum angka psikrometri dipakai untuk keputusan desain. Audit dilakukan dengan memperhatikan satuan, basis massa, kondisi lokasi, serta jejak keadaan udara pada bagan psikrometri.</p>
+  <details>
+  <summary><h3>A. Memilih dan memeriksa kalibrasi sensor suhu, RH, serta psikrometer</h3></summary>
+  <p><strong>Brief:</strong></p>
+  <h4>Tujuan</h4>
+  <p>[S1] Menentukan cara memilih dan memeriksa sensor suhu, sensor kelembapan relatif (RH), serta psikrometer agar data yang digunakan untuk menghitung keadaan udara dapat dipercaya. Pemeriksaan mencakup rentang ukur, ketelitian yang diperlukan, kondisi pemasangan, dan bukti kalibrasi.</p>
+  <h4>Cakupan</h4>
+  <p>Uraikan pencatatan identitas alat, rentang ukur, resolusi, tanggal kalibrasi, dan kondisi penggunaannya. Untuk psikrometer, periksa kebersihan sumbu basah, pasokan air, ventilasi yang memadai, serta kesesuaian pembacaan suhu bola kering dan bola basah.</p>
+  <h4>Kaitan</h4>
+  <p>Kesalahan suhu atau RH memengaruhi tekanan uap air, rasio kelembapan, dan titik embun yang dihitung. Karena itu, data alat ukur perlu ditinjau sebelum digunakan untuk menetapkan kondisi udara masuk, udara ruang, atau udara luar.</p>
+  <h4>Kedalaman</h4>
+  <p>Jelaskan pemeriksaan lapangan sebagai verifikasi fungsi dan konsistensi, bukan pengganti kalibrasi tertelusur oleh pihak berwenang. Catat waktu stabilisasi, lokasi sensor, paparan radiasi atau aliran udara, serta ketidakpastian yang relevan terhadap keputusan teknis.</p>
+  <h4>Contoh</h4>
+  <p>Saat sensor RH di ruang mesin menunjukkan nilai yang berubah-ubah, bandingkan pembacaannya dengan alat rujukan yang sesuai setelah keduanya mencapai kondisi stabil. Jika psikrometer memberikan suhu bola basah lebih tinggi daripada suhu bola kering, hentikan penggunaan hasil itu dan periksa pemasangan, pembacaan, serta kondisi alat.</p>
+  <h4>Visual</h4>
+  <p>Sajikan tabel audit dengan kolom identitas alat, parameter ukur, rentang, resolusi, tanggal kalibrasi, lokasi pemeriksaan, dan catatan penyimpangan. Tambahkan diagram sederhana yang menunjukkan penempatan sensor jauh dari sumber panas lokal, permukaan basah, dan hembusan langsung yang tidak mewakili kondisi ruang.</p>
+  <h4>Batas</h4>
+  <p>Bab ini tidak menetapkan spesifikasi kinerja untuk seluruh jenis sensor atau prosedur kalibrasi laboratorium. Pemilihan alat akhir harus mengacu pada kebutuhan proyek, petunjuk produsen, dan standar yang berlaku.</p>
+  <h4>Keterkaitan</h4>
+  <p>Hasil pemeriksaan alat menjadi dasar audit pasangan data pada subbab B. Catatan mutu pengukuran juga membantu membedakan masalah sensor dari kesalahan memasukkan data ke bagan atau perangkat lunak.</p>
+  </details>
+  <details>
+  <summary><h3>B. Pemeriksaan kewajaran pasangan data: T_dp ≤ T_wb ≤ T_db</h3></summary>
+  <p><strong>Brief:</strong></p>
+  <h4>Tujuan</h4>
+  <p>[S1] Menggunakan hubungan T<sub>dp</sub> ≤ T<sub>wb</sub> ≤ T<sub>db</sub> sebagai uji kewajaran dasar bagi udara lembap pada kondisi yang lazim. Pemeriksaan ini membantu menemukan salah ukur, salah ketik, atau ketidaksesuaian definisi sebelum sifat udara dihitung lebih lanjut.</p>
+  <h4>Cakupan</h4>
+  <p>Definisikan T<sub>dp</sub> sebagai suhu titik embun, T<sub>wb</sub> sebagai suhu bola basah, dan T<sub>db</sub> sebagai suhu bola kering. Terangkan bahwa hubungan tersebut berlaku sebagai pemeriksaan umum untuk keadaan udara tak jenuh, sedangkan keadaan jenuh dapat membuat ketiga suhu berimpit.</p>
+  <h4>Kaitan</h4>
+  <p>Pemeriksaan urutan suhu merupakan langkah cepat sebelum menentukan rasio kelembapan, entalpi, atau volume spesifik. Nilai yang melanggar urutan perlu ditelusuri kembali ke alat, satuan, waktu pencatatan, dan sumber data, bukan langsung dipaksakan ke perhitungan.</p>
+  <h4>Kedalaman</h4>
+  <p>Bandingkan nilai hasil ukur dengan hasil perhitungan dari pasangan masukan lain, misalnya T<sub>db</sub> dan RH, sambil mencatat metode yang digunakan. Perbedaan kecil dapat berkaitan dengan ketidakpastian alat dan pembulatan, tetapi pelanggaran yang jelas memerlukan verifikasi.</p>
+  <h4>Contoh</h4>
+  <p>Untuk titik 1 pada 24 °C dan 50% RH, data terverifikasi memberikan T<sub>dp</sub> = 12,98 °C, sehingga titik embun berada di bawah suhu bola kering. Jika catatan lapangan untuk keadaan serupa menempatkan T<sub>dp</sub> di atas T<sub>db</sub>, periksa kembali apakah kolom suhu tertukar atau satuan dan masukan RH salah.</p>
+  <h4>Visual</h4>
+  <p>Gunakan garis bilangan suhu yang menampilkan urutan T<sub>dp</sub>, T<sub>wb</sub>, dan T<sub>db</sub>, disertai contoh keadaan jenuh ketika ketiganya berimpit. Tandai contoh pelanggaran dengan warna berbeda dan arahkan pembaca ke langkah pemeriksaan data.</p>
+  <h4>Batas</h4>
+  <p>Urutan ini merupakan uji kewajaran, bukan pengganti evaluasi ketidakpastian atau pemeriksaan kalibrasi. Kondisi khusus, definisi pengukuran yang berbeda, maupun data yang tidak serentak dapat membuat perbandingan langsung tidak tepat.</p>
+  <h4>Keterkaitan</h4>
+  <p>Setelah pasangan suhu lolos pemeriksaan, data dapat dipakai untuk membaca keadaan pada bagan psikrometri. Validasi ini juga mengurangi risiko menarik kesimpulan keliru tentang kondensasi seperti yang dibahas pada subbab D.</p>
+  </details>
+  <details>
+  <summary><h3>C. Jebakan umum mencampur basis massa udara lembap dan massa udara kering</h3></summary>
+  <p><strong>Brief:</strong></p>
+  <h4>Tujuan</h4>
+  <p>[S2] Membedakan besaran yang dinyatakan per kilogram udara kering dari besaran yang dinyatakan per kilogram udara lembap. Pembaca dapat menghindari pencampuran basis saat membuat neraca massa, menghitung aliran, atau membandingkan data dari sumber berbeda.</p>
+  <h4>Cakupan</h4>
+  <p>Jelaskan bahwa rasio kelembapan W lazim dinyatakan sebagai massa uap air per massa udara kering, sedangkan beberapa besaran lain dapat menggunakan basis massa udara lembap. Nyatakan basis setiap nilai secara eksplisit, termasuk ketika menyalin keluaran alat, tabel, atau perangkat lunak.</p>
+  <h4>Kaitan</h4>
+  <p>Neraca pencampuran udara dan banyak nilai pada bagan psikrometri menggunakan basis massa udara kering. Jika aliran massa udara lembap dianggap sama dengan aliran massa udara kering tanpa konversi, hasil rasio kelembapan dan entalpi campuran dapat menyimpang.</p>
+  <h4>Kedalaman</h4>
+  <p>Ajarkan pembaca menelusuri satuan lengkap pada setiap suku persamaan, bukan hanya angka dan simbol. Untuk pencampuran adiabatik, pastikan fraksi aliran yang dipakai berbasis massa udara kering sebelum menghitung W campuran atau entalpi campuran.</p>
+  <h4>Contoh</h4>
+  <p>Pencampuran 75% Titik 1 dan 25% Titik 2 berbasis massa udara kering menghasilkan W<sub>mix</sub> = 0,01247 kg/kg dan h<sub>mix</sub> = 58,51 kJ/kg. Angka ini tidak boleh ditafsirkan sebagai hasil pembobotan fraksi massa udara lembap tanpa memastikan basis yang sama.</p>
+  <h4>Visual</h4>
+  <p>Tampilkan dua kolom berdampingan: “per kg udara kering” dan “per kg udara lembap”, masing-masing dengan definisi pembilang, penyebut, dan contoh satuan. Sertakan alur pencampuran yang menandai basis pada setiap laju aliran sebelum neraca dilakukan.</p>
+  <h4>Batas</h4>
+  <p>Contoh berfokus pada pengenalan basis dan pencegahan kekeliruan, bukan pembahasan lengkap seluruh konversi laju massa. Untuk perhitungan proyek, gunakan definisi serta satuan yang dinyatakan dalam metode atau standar rujukan.</p>
+  <h4>Keterkaitan</h4>
+  <p>Ketelitian basis massa diperlukan saat memeriksa campuran udara luar dan udara balik maupun saat menyiapkan data beban pendinginan. Kebiasaan mencatat basis juga mendukung daftar periksa akhir pada subbab E.</p>
+  </details>
+  <details>
+  <summary><h3>D. Membaca ulang masalah kondensasi gedung menggunakan jejak titik embun pada bagan</h3></summary>
+  <p><strong>Brief:</strong></p>
+  <h4>Tujuan</h4>
+  <p>[S2] Menelusuri risiko kondensasi dengan membandingkan titik embun udara terhadap suhu permukaan yang ditemui udara. Jejak keadaan pada bagan psikrometri membantu menghubungkan kondisi ruang, perpindahan kelembapan, dan kemungkinan terbentuknya air pada permukaan dingin.</p>
+  <h4>Cakupan</h4>
+  <p>Bahas cara memperoleh titik embun dari kondisi udara ruang yang tervalidasi dan cara membandingkannya dengan suhu permukaan dinding, pipa, atau komponen lainnya. Uraikan pula pentingnya mencatat lokasi, waktu, kondisi operasi, dan apakah permukaan berada dalam jalur udara lembap.</p>
+  <h4>Kaitan</h4>
+  <p>Kondensasi permukaan dapat terjadi ketika suhu permukaan berada di bawah titik embun udara yang bersentuhan dengannya. Hubungan tersebut menjelaskan mengapa pembacaan RH ruang saja tidak cukup untuk menilai risiko pada permukaan dingin atau jembatan termal.</p>
+  <h4>Kedalaman</h4>
+  <p>Gunakan bagan untuk menandai keadaan udara terukur dan lintasan perubahan yang relevan, lalu bandingkan T<sub>dp</sub> dengan suhu permukaan yang diukur. Bedakan pengamatan kondensasi yang sudah terjadi dari penilaian risiko berdasarkan data, serta periksa ketidakpastian kedua pengukuran.</p>
+  <h4>Contoh</h4>
+  <p>Pada Titik 2, 34 °C dan 65% RH, titik embun terverifikasi adalah 26,48 °C. Jika permukaan pipa yang terpapar udara tersebut lebih dingin dari nilai itu, kondisi perlu ditinjau sebagai risiko kondensasi, dengan verifikasi suhu permukaan dan kondisi aliran udara setempat.</p>
+  <h4>Visual</h4>
+  <p>Gambarkan titik keadaan udara pada bagan psikrometri, beri label T<sub>dp</sub>, lalu hubungkan pembacaan itu dengan suhu permukaan pada skema potongan dinding atau pipa. Gunakan penanda yang membedakan data ukur, lintasan proses udara, dan batas suhu permukaan.</p>
+  <h4>Batas</h4>
+  <p>Bagan psikrometri tidak dengan sendirinya menghitung distribusi suhu di dalam dinding atau memastikan penyebab kelembapan pada bangunan. Analisis selubung bangunan, kebocoran air, ventilasi, dan kondisi lokal mungkin memerlukan pemeriksaan tersendiri.</p>
+  <h4>Keterkaitan</h4>
+  <p>Jejak titik embun mengubah data psikrometri menjadi petunjuk diagnosis yang dapat diuji di lapangan. Setelah sumber dan mutu data dipastikan, kondisi udara dapat dirangkum untuk kebutuhan perhitungan berikutnya.</p>
+  </details>
+  <details>
+  <summary><h3>E. Daftar periksa akhir sebelum melangkah ke perhitungan beban pendinginan di Buku 54</h3></summary>
+  <p><strong>Brief:</strong></p>
+  <h4>Tujuan</h4>
+  <p>[S2] Menyiapkan daftar pemeriksaan data psikrometri sebelum pembaca memasuki perhitungan beban pendinginan di Buku 54. Daftar ini menekankan kelengkapan kondisi desain, konsistensi satuan, mutu pengukuran, dan kejelasan basis massa.</p>
+  <h4>Cakupan</h4>
+  <p>Periksa bahwa suhu, RH atau parameter kelembapan alternatif, tekanan, lokasi, waktu, serta kondisi operasi telah dicatat dengan jelas. Pastikan data udara luar, udara ruang, dan aliran campuran memiliki label yang tidak tertukar serta sumber yang dapat ditelusuri.</p>
+  <h4>Kaitan</h4>
+  <p>Perhitungan beban pendinginan memerlukan kondisi udara yang konsisten karena perubahan kelembapan memengaruhi komponen beban laten, sedangkan perubahan suhu berkaitan dengan komponen sensibel. Data yang belum diaudit dapat menghasilkan estimasi yang tampak rapi tetapi bertumpu pada asumsi yang salah.</p>
+  <h4>Kedalaman</h4>
+  <p>Daftar periksa mencakup pemeriksaan alat, urutan suhu, tekanan atmosfer yang digunakan, satuan, basis per kilogram udara kering, dan penandaan asumsi. Tandai setiap butir sebagai terverifikasi, perlu klarifikasi, atau tidak berlaku agar keputusan lanjut dapat ditelusuri.</p>
+  <h4>Contoh</h4>
+  <p>Sebelum memakai kondisi udara masuk koil, pastikan nilai T<sub>db</sub> dan RH berasal dari lokasi serta waktu yang mewakili operasi, lalu periksa nilai turunannya pada bagan atau perangkat lunak. Jika W dan h dilaporkan, catat apakah keduanya memakai basis massa udara kering dan apakah tekanan yang dipakai sesuai kondisi perhitungan.</p>
+  <h4>Visual</h4>
+  <p>Sediakan lembar cek satu halaman dengan kolom butir, nilai atau bukti, status, dan tindak lanjut. Kelompokkan butir menjadi mutu alat, kewajaran psikrometri, definisi kondisi, satuan dan basis, serta persetujuan untuk melanjutkan.</p>
+  <h4>Batas</h4>
+  <p>Daftar ini memastikan kesiapan data, bukan menggantikan metode perhitungan beban atau penilaian insinyur. Pemilihan kondisi desain dan faktor keselamatan harus mengikuti ruang lingkup proyek serta rujukan teknis yang sesuai.</p>
+  <h4>Keterkaitan</h4>
+  <p>Hasil pemeriksaan menjadi paket masukan yang lebih andal untuk pembahasan beban pendinginan di Buku 54. Jika ada butir belum terverifikasi, catat dampaknya sebelum angka tersebut digunakan untuk keputusan desain.</p>
+  </details>
+  <details>
+  <summary><h3>F. Sintesis peta konsep psikrometri dan rujukan cepat rumus kunci SI</h3></summary>
+  <p><strong>Brief:</strong></p>
+  <h4>Tujuan</h4>
+  <p>[S1] Merangkum hubungan antarbesaran psikrometri dan menyediakan rujukan cepat rumus kunci dalam satuan SI. Sintesis ini membantu pembaca memilih masukan yang sesuai, mengenali keluaran yang diturunkan, serta menjaga konsistensi satuan saat melakukan audit.</p>
+  <h4>Cakupan</h4>
+  <p>Hubungkan suhu bola kering, RH, tekanan uap, rasio kelembapan, titik embun, entalpi, dan volume spesifik sebagai besaran yang menggambarkan keadaan udara lembap. Sajikan rumus umum dengan definisi simbol dan satuan, termasuk W = 0,62198 p<sub>w</sub>/(P − p<sub>w</sub>) serta h ≈ 1,006T<sub>db</sub> + W(2501 + 1,86T<sub>db</sub>) kJ/kg udara kering untuk T dalam °C.</p>
+  <h4>Kaitan</h4>
+  <p>Peta konsep menunjukkan bahwa T<sub>db</sub>, RH, dan tekanan dapat menjadi masukan untuk memperoleh sifat lain, sedangkan pengukuran alternatif dapat digunakan untuk memeriksa konsistensi. Rujukan cepat rumus melengkapi pembacaan bagan, tetapi tidak menghilangkan kebutuhan memeriksa kondisi dan basis setiap besaran.</p>
+  <h4>Kedalaman</h4>
+  <p>Nyatakan bahwa tekanan uap jenuh p<sub>ws</sub> bergantung pada suhu dan bahwa tekanan uap aktual p<sub>w</sub> dapat ditautkan ke RH melalui definisi RH = p<sub>w</sub>/p<sub>ws</sub>. Cantumkan tekanan total P dalam kPa, W dalam kg/kg udara kering, entalpi dalam kJ/kg udara kering, dan ingatkan pembaca memakai korelasi atau tabel yang sesuai rentang suhu.</p>
+  <h4>Contoh</h4>
+  <p>Pada Titik 1, 24 °C dan 50% RH dengan P = 101,325 kPa, nilai terverifikasi ialah p<sub>ws</sub> = 2,9851 kPa, p<sub>w</sub> = 1,4926 kPa, W = 0,00930 kg/kg, h = 47,81 kJ/kg, v = 0,8544 m³/kg, dan T<sub>dp</sub> = 12,98 °C. Gunakan contoh ini sebagai pemeriksaan silang, bukan sebagai pengganti perhitungan untuk keadaan proyek yang berbeda.</p>
+  <h4>Visual</h4>
+  <p>Buat peta konsep dengan kondisi ukur di bagian awal, sifat turunan di bagian tengah, lalu aplikasi seperti pencampuran, pendinginan, dan pemeriksaan kondensasi di bagian akhir. Letakkan kotak rumus SI di sisi peta dan tandai basis massa serta satuan langsung pada setiap simbol.</p>
+  <h4>Batas</h4>
+  <p>Rumus ringkas untuk entalpi merupakan pendekatan yang lazim pada rentang kondisi tata udara dan perlu digunakan sesuai konvensi rujukan yang dipilih. Untuk kebutuhan ketelitian tinggi, keadaan di luar rentang lazim, atau tekanan yang berbeda, gunakan metode dan data sifat yang sesuai.</p>
+  <h4>Keterkaitan</h4>
+  <p>Peta konsep merangkum keterhubungan audit sensor, uji kewajaran, basis massa, dan diagnosis titik embun pada bab ini. Rujukan cepat tersebut dapat dibawa ke perhitungan lanjutan dengan tetap mencatat sumber data, satuan, serta asumsi tekanan.</p>
+  </details>
+</details>
+
+<h2>Daftar Pustaka</h2>
 <ul>
-<li><strong>ASHRAE (2021).</strong> <em>2021 ASHRAE Handbook — Fundamentals (SI Edition)</em>. Peachtree Corners, GA: American Society of Heating, Refrigerating and Air-Conditioning Engineers. ISBN <code>978-1-947192-90-4</code>. (Rujukan utama sifat termodinamika udara lembap, diagram psikrometri, dan standar perhitungan beban; edisi revisi 2025 telah menggantikan edisi 2021.)</li>
-<li><strong>McQuiston, F. C., Parker, J. D., &amp; Spitler, J. D. (2005).</strong> <em>Heating, Ventilating, and Air Conditioning: Analysis and Design</em> (6th ed.). Hoboken, NJ: John Wiley &amp; Sons. ISBN <code>978-0-471-47015-1</code>. (Rujukan utama analisis proses psikrometri, garis kondisi ruang, koil pendingin, dan pendinginan evaporatif.)</li>
-<li><strong>ANSI/ASHRAE Standard 55-2023.</strong> <em>Thermal Environmental Conditions for Human Occupancy</em>. Peachtree Corners, GA: American Society of Heating, Refrigerating and Air-Conditioning Engineers. (Standar utama suhu operatif, PMV/PPD, batas kecepatan udara tinggi, dan model adaptif kenyamanan termal.)</li>
+<li><strong>[S1]</strong> ASHRAE. (2021). <em>2021 ASHRAE Handbook — Fundamentals</em> (SI Edition), Chapter 1: Psychrometrics. American Society of Heating, Refrigerating and Air-Conditioning Engineers. ISBN 978-1-947192-90-4. Tautan katalog: https://usna.primo.exlibrisgroup.com/discovery/fulldisplay/alma991006462377906751/01USNA_INST:01USNA</li>
+<li><strong>[S2]</strong> McQuiston, F. C., Parker, J. D., &amp; Spitler, J. D. (2004). <em>Heating, Ventilating, and Air Conditioning: Analysis and Design</em> (6th ed.). John Wiley &amp; Sons. ISBN 978-0-471-47015-1. Tautan rujukan: https://www.abebooks.com/9780471470151/Heating-Ventilating-Air-Conditioning-Analysis-0471470155/plp</li>
+<li><strong>[S3]</strong> ANSI/ASHRAE. (2023). <em>ANSI/ASHRAE Standard 55-2023: Thermal Environmental Conditions for Human Occupancy</em>. American Society of Heating, Refrigerating and Air-Conditioning Engineers. Tautan standar: https://webstore.ansi.org/standards/ashrae/ansiashraestandard552023</li>
 </ul>
