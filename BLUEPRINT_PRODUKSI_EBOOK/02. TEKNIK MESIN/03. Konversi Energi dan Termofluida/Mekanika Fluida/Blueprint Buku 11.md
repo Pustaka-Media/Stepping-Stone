@@ -80,7 +80,7 @@
  <h4>Poin bahasan</h4><p>Pendekatan kuasi-1D memadai untuk nosel konvergen-divergen; sudut belok tajam menuntut analisis 2D. (Anderson, 2021)</p>
  <h4>Definisi &amp; notasi</h4><p>Kuasi-1D: A=A(x); 2D: sudut belok aliran theta dan sudut gelombang beta/mu.</p>
  <h4>Rumus &amp; prosedur</h4><p>Gunakan model sesederhana mungkin yang tetap menangkap fisika utama.</p>
- <h4>Contoh &amp; latihan</h4><p>Nosel roket dengan perubahan luas ΔA/A=1,69 pada M=2,0 dihitung awal memakai model kuasi-1D (Bab 5-6), sedangkan baji supersonik bersudut belok θ=10° di M=2,0 dihitung memakai kejut miring dan Prandtl-Meyer 2D (Bab 11-14). Latihan: tentukan model yang tepat untuk pipa konstan bergesekan.</p>
+ <h4>Contoh &amp; latihan</h4><p>Nosel roket dengan rasio luas A/A*=1,69 pada M=2,0 dihitung awal memakai model kuasi-1D (Bab 5-6), sedangkan baji supersonik bersudut belok θ=10° di M=2,0 dihitung memakai kejut miring dan Prandtl-Meyer 2D (Bab 11-14). Latihan: tentukan model yang tepat untuk pipa konstan bergesekan.</p>
  <h4>Batas Cakupan</h4><p>Simulasi 3D penuh viskos dibahas di Buku 12.</p>
  <h4>Keterkaitan</h4><p>Struktur pembacaan buku secara bertahap.</p>
  <h4>Kesalahan umum</h4><p>Memakai rumus kejut normal 1D untuk menganalisis sayap lancip bermiring 10°.</p>
@@ -391,7 +391,7 @@
  <h4>Poin bahasan</h4><p>Bentuk kurva tekanan internal nosel bergantung pada posisi P_b terhadap tiga tekanan ambang kritis. (Anderson, 2021)</p>
  <h4>Definisi &amp; notasi</h4><p>Ambang: P_1 (batas subsonik murni), P_2 (kejut normal tepat di ujung exit), P_3 (kondisi desain supersonik sempurna).</p>
  <h4>Rumus &amp; prosedur</h4><p>Hitung P_1, P_2, dan P_3 terlebih dahulu untuk memetakan semua rezim nosel secara pasti.</p>
- <h4>Contoh &amp; latihan</h4><p>Jika P_b berada di antara P_1 dan P_2, sebuah gelombang kejut normal duduk di dalam bagian divergen dan mengembalikan aliran menjadi subsonik menuju exit. Contoh: untuk A_e/A*=2,0 dan P_0=500 kPa, didapat P_1≈469 kPa (batas subsonik, M_e=0,306), P_2≈248 kPa (kejut tepat di exit dari M_1=2,197), dan P_3≈46,8 kPa (desain ideal supersonik). Latihan: tentukan rezim bila P_b=350 kPa.</p>
+ <h4>Contoh &amp; latihan</h4><p>Jika P_b berada di antara P_1 dan P_2, sebuah gelombang kejut normal duduk di dalam bagian divergen dan mengembalikan aliran menjadi subsonik menuju exit. Contoh: untuk A_e/A*=2,0 dan P_0=500 kPa, didapat P_1≈469 kPa (batas subsonik, M_e=0,306), P_2≈257 kPa (kejut tepat di exit dari M_1=2,197), dan P_3≈47,0 kPa (desain ideal supersonik). Latihan: tentukan rezim bila P_b=350 kPa.</p>
  <h4>Batas Cakupan</h4><p>Mengasumsikan aliran bebas separasi lapisan batas pada dinding divergen.</p>
  <h4>Keterkaitan</h4><p>Menjadi peta jalan Bab 11.</p>
  <h4>Kesalahan umum</h4><p>Menganggap nosel C-D otomatis menghasilkan supersonik begitu ada aliran masuk.</p>
@@ -736,7 +736,7 @@
  <h4>Poin bahasan</h4><p>Semua sifat P/P*, T/T*, P_0/P_0*, dan T_0/T_0* dibaca langsung dari satu kolom M. (Anderson, 2021)</p>
  <h4>Definisi &amp; notasi</h4><p>Rasio akhir = (sifat_2 / sifat*) / (sifat_1 / sifat*).</p>
  <h4>Rumus &amp; prosedur</h4><p>Langkah: cari T_02, hitung rasio T_02/T_0*, baca M_2, lalu hitung P_2 dan T_2.</p>
- <h4>Contoh &amp; latihan</h4><p>Pada pemanasan udara M_1=0,2 dari T_01=300 K menjadi T_02=600 K, kecepatan gas berlipat lebih dari dua kali lipat dan tekanan statis turun sedikit. Contoh: untuk M_1=0,2 (T_01/T_0*=0,1736), pemanasan ke T_02=600 K memberi T_02/T_0*=0,3471 sehingga M_2≈0,295 (≈0,30), dengan P_2/P_1≈0,938 dan T_2/T_1≈1,97. Latihan: hitung M_2 jika T_02=900 K.</p>
+ <h4>Contoh &amp; latihan</h4><p>Pada pemanasan udara M_1=0,2 dari T_01=300 K menjadi T_02=600 K, kecepatan gas berlipat lebih dari dua kali lipat dan tekanan statis turun sedikit. Contoh: untuk M_1=0,2 (T_01/T_0*=0,1736), pemanasan ke T_02=600 K memberi T_02/T_0*=0,3471 sehingga M_2≈0,300, dengan P_2/P_1≈0,938 dan T_2/T_1≈1,98. Latihan: hitung M_2 jika T_02=900 K.</p>
  <h4>Batas Cakupan</h4><p>Mengabaikan perubahan komposisi gas akibat pembakaran.</p>
  <h4>Keterkaitan</h4><p>Menutup Bab 10.</p>
  <h4>Kesalahan umum</h4><p>Salah mengira tekanan statis naik saat gas dipanaskan di pipa terbuka.</p>
