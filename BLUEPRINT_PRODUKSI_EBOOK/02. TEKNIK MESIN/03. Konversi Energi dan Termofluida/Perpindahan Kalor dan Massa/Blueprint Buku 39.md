@@ -179,7 +179,7 @@
   <p><strong>Brief:</strong></p>
   <h4>Tujuan</h4><p>Mengonversi hasil korelasi Nu menjadi koefisien konveksi h.</p>
   <h4>Poin bahasan</h4><p>Makna Nu = 1 (konduksi murni); Nu lokal vs Nu rata-rata; penentuan panjang karakteristik L.</p>
-  <h4>Definisi &amp; notasi</h4><p>Besaran dan notasi utama mengikuti definisi standar SI (W, m, K, s, kg) untuk subbab Bilangan Nusselt (Nu).</p>
+  <h4>Definisi &amp; notasi</h4><p>Nu = bilangan Nusselt tak berdimensi (-); h = koefisien konveksi (W/m^2.K); L = panjang karakteristik (m); k_f = konduktivitas termal fluida (W/m.K).</p>
   <h4>Rumus &amp; prosedur</h4><p>Nu = h L / k_f sehingga h = Nu k_f / L.</p>
   <h4>Contoh &amp; latihan</h4><p>Jika Nu = 120, k_f = 0,026 W/m.K, dan L = 0,5 m, maka h = 120 x 0,026 / 0,5 = 6,24 W/m^2.K.</p>
   <h4>Batas Cakupan</h4><p>Berbeda dari bilangan Biot karena Nu memakai konduktivitas fluida k_f, bukan padatan k_s.</p>
@@ -310,7 +310,7 @@
   <p><strong>Brief:</strong></p>
   <h4>Tujuan</h4><p>Menghitung Nu_L rata-rata pada pelat datar dengan aliran campuran.</p>
   <h4>Poin bahasan</h4><p>Syarat 5e5 <= Re_L <= 1e7 dan 0,6 <= Pr <= 60; arti konstanta 871 pada Re_x,c = 5e5.</p>
-  <h4>Definisi &amp; notasi</h4><p>Besaran dan notasi utama mengikuti definisi standar SI (W, m, K, s, kg) untuk subbab Pelat Datar Turbulen dan Aliran Campuran.</p>
+  <h4>Definisi &amp; notasi</h4><p>Nu_L = Nusselt rata-rata pelat datar (-); Re_L = Reynolds ujung pelat (5e5-1e7); Re_x,c = Reynolds kritis transisi (5e5); Pr = bilangan Prandtl (0,6-60).</p>
   <h4>Rumus &amp; prosedur</h4><p>Nu_L = (0,037 Re_L^0,8 - 871) Pr^(1/3).</p>
   <h4>Contoh &amp; latihan</h4><p>Pada Re_L = 1,5e6 dan Pr = 0,71: Re_L^0,8 = 87.285; Nu_L = (0,037 x 87.285 - 871) x 0,892 = 2.104.</p>
   <h4>Batas Cakupan</h4><p>Jika aliran sudah turbulen sejak x=0 (tripped), suku -871 dihilangkan.</p>
@@ -465,7 +465,7 @@
   <p><strong>Brief:</strong></p>
   <h4>Tujuan</h4><p>Menghitung laju perpindahan kalor dan suhu keluaran pada pipa T_s konstan.</p>
   <h4>Poin bahasan</h4><p>Penurunan eksponensial beda suhu; definisi dT_lm; rumus T_m,o eksplisit.</p>
-  <h4>Definisi &amp; notasi</h4><p>Besaran dan notasi utama mengikuti definisi standar SI (W, m, K, s, kg) untuk subbab Log Mean Temperature Difference (LMTD) Pipa Tunggal.</p>
+  <h4>Definisi &amp; notasi</h4><p>dT_lm = beda suhu rata-rata logaritmik (C atau K); dT_i = T_s - T_m,i (C); dT_o = T_s - T_m,o (C); A_s = luas dinding dalam pipa (m^2).</p>
   <h4>Rumus &amp; prosedur</h4><p>T_m,o = T_s - (T_s - T_m,i) exp[-h A_s / (m_dot c_p)]; dT_lm = (dT_o - dT_i) / ln(dT_o / dT_i).</p>
   <h4>Contoh &amp; latihan</h4><p>Jika T_s = 100 C, T_m,i = 20 C, dan (h A_s)/(m_dot c_p) = 0,693, maka T_m,o = 100 - 80 x 0,5 = 60 C.</p>
   <h4>Batas Cakupan</h4><p>Gunakan dT_lm, bukan rata-rata aritmetik, ketika dT_o/dT_i jauh dari 1.</p>
@@ -507,7 +507,7 @@
   <p><strong>Brief:</strong></p>
   <h4>Tujuan</h4><p>Menghitung Nu_D aliran turbulen berkembang penuh dengan Dittus-Boelter.</p>
   <h4>Poin bahasan</h4><p>Syarat 0,6 <= Pr <= 160, Re_D >= 10.000, L/D >= 10; eksponen n = 0,4 (pemanasan) atau 0,3 (pendinginan).</p>
-  <h4>Definisi &amp; notasi</h4><p>Besaran dan notasi utama mengikuti definisi standar SI (W, m, K, s, kg) untuk subbab Korelasi Dittus-Boelter untuk Aliran Turbulen.</p>
+  <h4>Definisi &amp; notasi</h4><p>Nu_D = Nusselt pipa turbulen (-); Re_D = Reynolds berbasis diameter (>=10.000); Pr = Prandtl (0,6-160); n = 0,4 (pemanasan) atau 0,3 (pendinginan).</p>
   <h4>Rumus &amp; prosedur</h4><p>Nu_D = 0,023 Re_D^0,8 Pr^n.</p>
   <h4>Contoh &amp; latihan</h4><p>Air dipanaskan (n=0,4) pada Re_D = 40.000 dan Pr = 5,0: Re_D^0,8 = 4804,6; Pr^0,4 = 1,904; Nu_D = 0,023 x 4804,6 x 1,904 = 210,4.</p>
   <h4>Batas Cakupan</h4><p>Galat dapat mencapai 25% jika beda suhu dinding-fluida sangat besar.</p>
@@ -650,7 +650,7 @@
   <p><strong>Brief:</strong></p>
   <h4>Tujuan</h4><p>Menghitung beta secara tepat untuk udara dan cairan.</p>
   <h4>Poin bahasan</h4><p>beta = -1/rho (d rho / dT)_p; gas ideal beta = 1/T [K^-1]; kesalahan umum memakai Celsius.</p>
-  <h4>Definisi &amp; notasi</h4><p>Besaran dan notasi utama mengikuti definisi standar SI (W, m, K, s, kg) untuk subbab Koefisien Ekspansi Termal beta untuk Gas dan Cairan.</p>
+  <h4>Definisi &amp; notasi</h4><p>beta = koefisien ekspansi termal volumetrik (K^-1); rho = massa jenis fluida (kg/m^3); T_f = suhu film absolut dalam Kelvin (K).</p>
   <h4>Rumus &amp; prosedur</h4><p>beta_gas = 1 / T_f(K).</p>
   <h4>Contoh &amp; latihan</h4><p>Pada T_f = 50 C (323,15 K), beta udara = 1/323,15 = 3,094e-3 K^-1, bukan 1/50.</p>
   <h4>Batas Cakupan</h4><p>Air mendekati 4 C memiliki beta mendekati nol sehingga konveksi bebas sangat lemah.</p>
@@ -769,7 +769,7 @@
   <p><strong>Brief:</strong></p>
   <h4>Tujuan</h4><p>Menghitung Nu untuk permukaan bawah pelat panas atau permukaan atas pelat dingin.</p>
   <h4>Poin bahasan</h4><p>Korelasi McAdams untuk rentang 10^5 <= Ra_L <= 10^11; perbandingan nilai h dengan kasus 12A.</p>
-  <h4>Definisi &amp; notasi</h4><p>Besaran dan notasi utama mengikuti definisi standar SI (W, m, K, s, kg) untuk subbab Pelat Horizontal Panas Menghadap ke Bawah.</p>
+  <h4>Definisi &amp; notasi</h4><p>Nu_L = Nusselt permukaan bawah pelat panas (-); Ra_L = bilangan Rayleigh (10^5-10^11); L_c = A_s/P pelat horizontal (m).</p>
   <h4>Rumus &amp; prosedur</h4><p>Nu_L = 0,27 Ra_L^(1/4).</p>
   <h4>Contoh &amp; latihan</h4><p>Pada Ra_L = 1,0e8, Nu_L = 0,27 x 100 = 27,0 (jauh lebih kecil dari 69,6 di sisi atas).</p>
   <h4>Batas Cakupan</h4><p>Jangan tertukar antara orientasi menghadap atas dan bawah.</p>
