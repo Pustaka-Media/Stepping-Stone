@@ -2,2205 +2,2136 @@
 
 <h2>Daftar Bab Buku 34</h2>
 
-<p><strong>Batas Cakupan:</strong> Ekspansi Hubble–Lemaître (pergeseran merah kosmologis); latar gelombang mikro kosmik (CMB) sebagai gema termal benda hitam; kelimpahan unsur ringan primordial (H, He, D, Li) sebagai bukti pengamatan; alasan model Big Bang Panas mengalahkan model keadaan tunak (<em>steady-state</em>); kerangka dan batasan metrik FLRW; angka-angka observasional utama ($H_0$, $\Omega_m$, $\Omega_\Lambda$, $\Omega_r$, $\Omega_k$); serta ketegangan konstanta Hubble lokal versus CMB (<em>Hubble tension</em>). TIDAK membahas peta detail, dipol, polarisasi, dan spektrum daya anisotropi CMB (milik Buku 35), inflasi dan masalah horizon/kerataan secara mendalam (milik Buku 36), jaringan reaksi nuklir BBN detik ke-100 (milik Buku 37), bukti rinci materi gelap dan energi gelap (milik Buku 38), fitting penuh $\Lambda$CDM dan persamaan Friedmann lanjutan (milik Buku 39), maupun integrasi tangga jarak kosmik secara penuh (milik Buku 40).</p>
-<p><strong>Daftar 18 Bab:</strong> Bab 1 Peta Pembuktian Big Bang Panas dan Batas Buku; Bab 2 Prinsip Kosmologis dan Kerangka Metrik FLRW; Bab 3 Hukum Hubble–Lemaître dan Ekspansi Kosmik; Bab 4 Pergeseran Merah Kosmologis vs Alternatif Non-Ekspansi; Bab 5 Pilar Pertama — Bukti Observasional Ekspansi Alam Semesta; Bab 6 Pilar Kedua — Latar Gelombang Mikro Kosmik sebagai Gema Termal; Bab 7 Termodinamika Radiasi Relik dan Evolusi Suhu $T(z)$; Bab 8 Pilar Ketiga — Kelimpahan Unsur Ringan Primordial; Bab 9 Mengapa Alam Semesta Tidak Hanya Menghasilkan Unsur di Bintang; Bab 10 Model Keadaan Tunak (<em>Steady-State</em>) dan Prinsip Kosmologis Sempurna; Bab 11 Falsifikasi Model <em>Steady-State</em> melalui Data Observasi; Bab 12 Menimbang Kerapatan Kosmis: $H_0$, $\Omega_m$, $\Omega_\Lambda$, $\Omega_r$, dan $\Omega_k$; Bab 13 Jarak Kosmologis dan Usia Alam Semesta dari Tiga Pilar; Bab 14 Pengukuran Konstanta Hubble Lokal (<em>Late-Universe</em>); Bab 15 Inferensi Konstanta Hubble dari Semesta Awal (<em>Early-Universe</em>); Bab 16 Ketegangan Hubble (<em>Hubble Tension</em>) dan Diagnosis Sistematis; Bab 17 Hipotesis Penyelesaian Ketegangan Hubble di Luar $\Lambda$CDM Standar; Bab 18 Sintesis Epistemologis Tiga Pilar dan Batas Model Big Bang Panas.</p>
+<p><strong>Identitas Buku:</strong> Bidang 03 (Fisika) · Cabang Astrofisika, Kosmologi, dan Relativitas · Rumpun Kosmologi dan Alam Semesta Awal · Blueprint Buku 34.</p>
+
+<p><strong>Batas Cakupan:</strong> Ekspansi Hubble (redshift); CMB (gema); abundansi ringan (H, He, D, Li); mengapa Big Bang mengalahkan steady-state; batasan FLRW; angka-angka: H0, Ωm, ΩΛ; konstanta Hubble lokal versus CMB (tension). TIDAK membahas detail CMB (milik Buku 35 (Astrofisika, Kosmologi, dan Relativitas)), tidak membahas nukleosintesis (milik Buku 37 (Astrofisika, Kosmologi, dan Relativitas)).</p>
+
+<ol>
+  <li>Bab 1: Peta Kosmologi dan Kedudukan Tiga Pilar Bukti</li>
+  <li>Bab 2: Hukum Hubble–Lemaître dan Ekspansi Kosmik</li>
+  <li>Bab 3: Pergeseran Merah Kosmologis dan Efek Relativistik</li>
+  <li>Bab 4: Tangga Jarak Kosmik untuk Mengukur H_0</li>
+  <li>Bab 5: Prinsip Kosmologis dan Metrik FLRW</li>
+  <li>Bab 6: Persamaan Friedmann dan Dinamika Faktor Skala</li>
+  <li>Bab 7: Parameter Kepadatan Ω_m, Ω_r, Ω_Λ, dan Kelengkungan</li>
+  <li>Bab 8: Waktu Kosmik, Usia Alam Semesta, dan Jarak Kosmologis</li>
+  <li>Bab 9: Latar Belakang Gelombang Mikro Kosmik sebagai Gema Termal</li>
+  <li>Bab 10: Spektrum Benda Hitam FIRAS dan Evolusi Suhu T(z)</li>
+  <li>Bab 11: Kelimpahan Unsur Ringan Primordial sebagai Pilar Ketiga</li>
+  <li>Bab 12: Deuterium, Helium-4, dan Masalah Litium-7</li>
+  <li>Bab 13: Model Steady-State dan Uji Empiris yang Menggugurkannya</li>
+  <li>Bab 14: Uji Tolman, Tired Light, dan Bukti Alternatif</li>
+  <li>Bab 15: Pengukuran H_0 Alam Semesta Awal dari CMB dan BAO</li>
+  <li>Bab 16: Pengukuran H_0 Lokal: Cepheid, TRGB, dan JAGB</li>
+  <li>Bab 17: Ketegangan Hubble (Hubble Tension) dan Hipotesis Penyelesaiannya</li>
+  <li>Bab 18: Sintesis Tiga Pilar, Kalibrasi Sistematika, dan Arah Masa Depan</li>
+</ol>
 
 <details>
-<summary><h2>Bab 1: Peta Pembuktian Big Bang Panas dan Batas Buku</h2></summary>
-<p><strong>Catatan:</strong> Bab pembuka memposisikan Buku 34 sebagai buku bukti empiris Big Bang Panas dalam rumpun Kosmologi dan Alam Semesta Awal, memetakan garis batas terhadap Buku 33 serta Buku 35–40, dan menyiapkan kerangka epistemologis falsifikasi kosmologis.</p>
+<summary><h2>Bab 1: Peta Kosmologi dan Kedudukan Tiga Pilar Bukti</h2></summary>
+<p><strong>Catatan:</strong> Bab pembuka ini memetakan bagaimana ekspansi kosmik, gema termal gelombang mikro, dan kelimpahan unsur ringan saling mengunci kerangka Big Bang panas dalam konteks cabang Astrofisika, Kosmologi, dan Relativitas.</p>
+
   <details>
-  <summary><h3>A. Demarkasi Buku 34 terhadap Buku Tetangga Rumpun Kosmologi</h3></summary>
-  <p><strong>Catatan:</strong> Menjaga kejelasan cakupan agar pembaca tidak menemukan duplikasi materi kronologis maupun teknis dengan buku tetangga.</p>
+  <summary><h3>A. Arsitektur Empiris Model Big Bang Panas</h3></summary>
+  <p><strong>Catatan:</strong> Menempatkan tiga pilar observasi dalam hierarki bukti fisika modern.</p>
   <p><strong>Brief:</strong></p>
   <h4>Tujuan</h4>
-  <p>Pembaca mampu memetakan pertanyaan ilmiah khas Buku 34 dan membedakannya dari cakupan Buku 33 serta Buku 35–40.</p>
+  <p>Pembaca mampu membedakan peran independen ekspansi ruang, radiasi latar termal, dan nukleosintesis awal sebagai penguji simultan model kosmologi.</p>
   <h4>Poin bahasan</h4>
-  <p>Perbandingan posisi Buku 34 (pilar bukti empiris) terhadap kronologi umum (Buku 33), peta anisotropi CMB (Buku 35), inflasi (Buku 36), reaksi nuklir BBN (Buku 37), komponen gelap (Buku 38), fitting penuh $\Lambda$CDM (Buku 39), dan tangga jarak kosmik (Buku 40).</p>
+  <p>Definisi kerja model Big Bang panas; konvergensi tiga era waktu berbeda (detik pertama, 380 ribu tahun, dan miliar tahun kini); perbedaan antara hipotesis ad-hoc dan prediksi terukur; peta alur buku.</p>
   <h4>Definisi &amp; notasi</h4>
-  <p>Pilar bukti observasional ($E_1$: ekspansi, $E_2$: CMB termal, $E_3$: kelimpahan ringan); objek uji; skala redshift $z$ tempat tiap bukti berlaku.</p>
+  <p>Faktor skala a(t) (tak berdimensi, a(t_0) = 1); pergeseran merah kosmologis z = (1/a) − 1; suhu latar T_0 dalam kelvin (K); rasio barion-terhadap-foton η = n_b/n_γ.</p>
   <h4>Rumus &amp; prosedur</h4>
-  <p>Langkah pemetaan: (1) identifikasi variabel observabel langsung; (2) tentukan apakah analisis memerlukan spektrum daya atau jaringan reaksi; (3) arahkan detail teknis ke buku pemiliknya sambil menyimpan hasil empiris inti di sini.</p>
+  <p>Verifikasi konsistensi lintas pilar dilakukan dengan membandingkan satu parameter bebas utama, yakni kepadatan barion Ω_b h^2, yang diturunkan terpisah dari kelimpahan deuterium primordial dan dari spektrum daya latar gelombang mikro kosmik (CMB).</p>
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh: data $T_0 = 2{,}72548\ \text{K}$ dipakai sebagai pilar bukti termal di Buku 34, sedangkan multipol $\ell \ge 2$ dari spektrum $C_\ell^{TT}$ diserahkan ke Buku 35. Latihan: klasifikasikan lima topik (dipol CMB, rasio D/H di kuasar, laju $p+n\to d+\gamma$, waktu lihat-balik, dan kurva rotasi galaksi) ke buku 33–40 yang tepat.</p>
+  <p>Contoh: Nilai Planck 2018 menghasilkan Ω_b h^2 = 0,02237 ± 0,00015 (setara η ≈ 6,12 × 10^−10). Latihan: Hitung selisih relatif (dalam persen) antara η = 6,12 × 10^−10 dan nilai acuan Cyburt et al. (2016) η = 6,10 × 10^−10; jawaban: (0,02 / 6,10) × 100% ≈ 0,33%.</p>
   <h4>Batas Cakupan</h4>
-  <p>Hanya menyajikan peta konseptual lintas buku; penurunan matematis persamaan Friedmann maupun kalibrasi fotometri Cepheid dibahas di bagian lain.</p>
+  <p>Hanya memetakan posisi konseptual tiga pilar tanpa menurunkan persamaan Friedmann penuh maupun detail reaksi nuklir.</p>
   <h4>Keterkaitan</h4>
-  <p>Menjadi panduan navigasi sebelum masuk ke struktur tiga pilar pada Subbab 1B dan seluruh bab selanjutnya.</p>
+  <p>Menjadi landasan konseptual bagi Bab 2 (ekspansi), Bab 9 (CMB), dan Bab 11 (unsur ringan); melengkapi ikhtisar naratif Buku 33. Sumber rujukan utama: Planck Collaboration, Aghanim et al. (2020), A&amp;A 641:A6, doi:10.1051/0004-6361/201833910; Cyburt, Fields, Olive, &amp; Yeh (2016), Rev. Mod. Phys. 88:015004, doi:10.1103/RevModPhys.88.015004.</p>
   <h4>Kesalahan umum</h4>
-  <p>Menganggap Buku 34 sebagai ringkasan ulang Buku 33 padahal fokus Buku 34 adalah struktur pembuktian dan falsifikasi teori.</p>
-  <p><strong>Sumber:</strong> Ryden (2017), Introduction to Cosmology, Bab 1; Weinberg (2008), Cosmology, Bab 1.</p>
+  <p>Menganggap istilah Big Bang hanya merujuk pada ledakan titik di ruang kosong yang sudah ada sebelumnya, bukan pemuaian metrik ruang-waktu itu sendiri.</p>
   </details>
+
   <details>
-  <summary><h3>B. Tiga Pilar Bukti Independen Model Big Bang Panas</h3></summary>
-  <p><strong>Catatan:</strong> Menunjukkan mengapa satu bukti saja tidak cukup untuk mengunci model kosmologis panas.</p>
+  <summary><h3>B. Konvensi Satuan, Konstanta Fisika, dan Skala Kosmik</h3></summary>
+  <p><strong>Catatan:</strong> Menstandarkan satuan astrofisika dan SI yang dipakai di seluruh buku.</p>
   <p><strong>Brief:</strong></p>
   <h4>Tujuan</h4>
-  <p>Pembaca dapat menjelaskan independensi fisika antara ekspansi, radiasi relik termal, dan kelimpahan unsur ringan primordial.</p>
+  <p>Pembaca mampu mengonversi jarak megaparsek, kecepatan resesi, suhu radiasi, dan kepadatan energi antar satuan SI dan satuan kosmologi.</p>
   <h4>Poin bahasan</h4>
-  <p>Pilar 1 (kinematika ruang-waktu: $v = H_0 D$ dan pelebaran waktu); Pilar 2 (termodinamika radiasi: spektrum Planck $T_0 \approx 2{,}73\ \text{K}$); Pilar 3 (fisika nuklir purba: $Y_p$, D/H, $^7$Li/H); uji silang parameter barion $\Omega_b h^2$.</p>
+  <p>Satuan megaparsek (Mpc), tahun cahaya, gigatahun (Gyr), elektronvolt (eV); konversi konstanta Hubble H_0 ke s^−1; waktu Hubble t_H = 1/H_0; suhu dalam satuan energi k_B T.</p>
   <h4>Definisi &amp; notasi</h4>
-  <p>Independensi empiris; konsordansi parameter ($\eta = n_b/n_\gamma \approx 6{,}1 \times 10^{-10}$); derajat kepercayaan ($\sigma$).</p>
+  <p>1 pc = 3,0857 × 10^16 m; 1 Mpc = 3,0857 × 10^22 m; c = 2,9979 × 10^8 m s^−1; k_B = 1,3806 × 10^−23 J K^−1 = 8,6173 × 10^−5 eV K^−1; 1 Gyr = 3,1557 × 10^16 s.</p>
   <h4>Rumus &amp; prosedur</h4>
-  <p>Prosedur verifikasi silang: (1) turunkan $\eta$ dari rasio D/H kuasar; (2) turunkan $\Omega_b h^2$ dari akustik CMB; (3) bandingkan kedua rentang 68% dan 95% tanpa mengasumsikan instrumen yang sama.</p>
+  <p>H_0 [s^−1] = H_0 [km s^−1 Mpc^−1] × 10^3 / (3,0857 × 10^22 m); t_H = 1 / H_0 [s] dibagi 3,1557 × 10^16 s Gyr^−1 ≈ 977,8 / H_0 [Gyr].</p>
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh: tanpa CMB, ekspansi saja masih mungkin dijelaskan model keadaan tunak; penambahan spektrum benda hitam $T_0 = 2{,}72548\ \text{K}$ dan $(\text{D}/\text{H})_p = (25{,}08 \pm 0{,}29)\times 10^{-6}$ mempersempit ruang model ke evolusi panas. Latihan: susun tabel tiga kolom berisi observabel, epoch kosmik, dan alternatif yang gugur.</p>
+  <p>Contoh: Untuk H_0 = 67,4 km s^−1 Mpc^−1, H_0 = 2,184 × 10^−18 s^−1 dan t_H = 977,8 / 67,4 = 14,51 Gyr. Latihan: Hitung t_H untuk H_0 = 73,0 km s^−1 Mpc^−1; jawaban: 977,8 / 73,0 = 13,39 Gyr (lebih singkat sekitar 1,12 Gyr).</p>
   <h4>Batas Cakupan</h4>
-  <p>Tidak membahas bukti sekunder seperti pergeseran fasa BAO maupun lensa gravitasi lemah yang dipelajari pada Buku 38–39.</p>
+  <p>Tidak membahas sistem satuan geometri (G = c = 1) secara operasional karena seluruh perhitungan numerik buku tetap menampilkan dimensi fisik.</p>
   <h4>Keterkaitan</h4>
-  <p>Diperdalam secara terpisah pada Bab 5 (ekspansi), Bab 6–7 (CMB), dan Bab 8–9 (kelimpahan unsur ringan).</p>
+  <p>Prasyarat aritmetika untuk seluruh perhitungan jarak, usia, dan kepadatan kritis pada Bab 2–17. Sumber rujukan utama: Planck Collaboration, Aghanim et al. (2020), A&amp;A 641:A6, doi:10.1051/0004-6361/201833910.</p>
   <h4>Kesalahan umum</h4>
-  <p>Menyamakan korelasi tunggal dengan bukti konklusif tanpa menguji konsistensi termodinamika dan nuklir.</p>
-  <p><strong>Sumber:</strong> Peebles (2020), Cosmology’s Century; PDG (2025), Review of Big Bang Nucleosynthesis.</p>
+  <p>Lupa mengalikan faktor 10^3 saat mengubah km s^−1 menjadi m s^−1 sehingga waktu Hubble meleset tiga orde magnitudo.</p>
   </details>
+
   <details>
-  <summary><h3>C. Metodologi Falsifikasi dan Inferensi dalam Kosmologi Observasional</h3></summary>
-  <p><strong>Catatan:</strong> Menjelaskan cara menguji teori yang hanya memiliki satu alam semesta untuk diamati.</p>
+  <summary><h3>C. Batas Klaim: Fakta Observasi versus Interpretasi Model</h3></summary>
+  <p><strong>Catatan:</strong> Memisahkan data mentah teleskop dari besaran turunan model.</p>
   <p><strong>Brief:</strong></p>
   <h4>Tujuan</h4>
-  <p>Pembaca mampu membedakan prediksi falsifiabel, parameter bebas, dan ketegangan statistik dalam pengujian model kosmologis.</p>
+  <p>Pembaca mampu membedakan observabel langsung (fluks, spektrum, z, T_0) dari parameter yang bergantung pada asumsi ΛCDM (H_0 CMB, usia kosmik, Ω_Λ).</p>
   <h4>Poin bahasan</h4>
-  <p>Keterbatasan observasi tunggal (<em>cosmic variance</em> konseptual); perbedaan verifikasi langsung dan inferensi berbasis model; kriteria falsifikasi Popperian versus perbandingan Bayesian.</p>
+  <p>Observabel bebas model versus parameter inferensi; contoh skala sudut puncak akustik θ_*; mengapa ketidaksepakatan H_0 mencerminkan perbedaan antara inferensi alam semesta awal dan kalibrasi lokal.</p>
   <h4>Definisi &amp; notasi</h4>
-  <p>Nilai-$p$, signifikansi deviasi $Z = |x_1 - x_2|/\sqrt{\sigma_1^2 + \sigma_2^2}$, galat statistik ($\sigma_{\text{stat}}$) vs galat sistematis ($\sigma_{\text{sys}}$).</p>
+  <p>Derajat signifikansi statistik Z = |x_1 − x_2| / √(σ_1^2 + σ_2^2) dalam satuan simpangan baku σ; selang kepercayaan 68% (1σ) dan 95% (2σ).</p>
   <h4>Rumus &amp; prosedur</h4>
-  <p>Alur audit klaim kosmologis: (1) rumuskan prediksi kuantitatif sebelum pengukuran; (2) pisahkan asumsi model dari data mentah; (3) hitung selisih dalam satuan $\sigma$; (4) periksa potensi bias seleksi.</p>
+  <p>Untuk dua pengukuran independen x_1 ± σ_1 dan x_2 ± σ_2, uji konsistensi dihitung dengan kuadratur simpangan baku gabungan σ_gab = √(σ_1^2 + σ_2^2).</p>
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh: membandingkan $H_0 = 73{,}17 \pm 0{,}86$ dan $67{,}36 \pm 0{,}54\ \text{km s}^{-1}\text{ Mpc}^{-1}$ menghasilkan $Z = 5{,}81 / \sqrt{0{,}86^2 + 0{,}54^2} = 5{,}72\sigma$. Latihan: hitung signifikansi jika ketidakpastian sistematis tambahan sebesar $1{,}0\ \text{km s}^{-1}\text{ Mpc}^{-1}$ ditambahkan secara kuadratur.</p>
+  <p>Contoh: T_0 gabungan Fixsen (2009) = 2,72548 ± 0,00057 K dan kalibrasi ulang FIRAS+WMAP = 2,7260 ± 0,0013 K memberi selisih 0,00052 K dan σ_gab = √(0,00057^2 + 0,0013^2) = 0,00142 K, sehingga Z ≈ 0,37σ (sangat konsisten). Latihan: Hitung Z antara pengukuran historis Penzias &amp; Wilson (1965) 3,5 ± 1,0 K dan nilai Fixsen (2009) 2,72548 ± 0,00057 K; jawaban: Z = 0,7745 / 1,000 ≈ 0,77σ (konsisten di dalam 1σ).</p>
   <h4>Batas Cakupan</h4>
-  <p>Tidak menurunkan teorema Bayes secara formal maupun algoritma MCMC yang digunakan pada fitting $\Lambda$CDM di Buku 39.</p>
+  <p>Tidak membahas teknik Bayesian MCMC penuh untuk estimasi posterior parameter multi-dimensi.</p>
   <h4>Keterkaitan</h4>
-  <p>Menjadi alat evaluasi untuk falsifikasi steady-state (Bab 11) dan diagnosis ketegangan Hubble (Bab 16).</p>
+  <p>Menjadi kerangka evaluasi bukti di Bab 15, Bab 16, dan Bab 17 tentang ketegangan Hubble. Sumber rujukan utama: Planck Collaboration, Aghanim et al. (2020), A&amp;A 641:A6, doi:10.1051/0004-6361/201833910; Riess et al. (2022), ApJL 934:L7, doi:10.3847/2041-8213/ac5c5b.</p>
   <h4>Kesalahan umum</h4>
-  <p>Menyimpulkan suatu model gugur dari deviasi $2\sigma$ tunggal tanpa memeriksa korelasi sistematis.</p>
-  <p><strong>Sumber:</strong> Kragh (1999), Cosmology and Controversy; Verde, Treu & Riess (2019), Nature Astronomy 3, 891.</p>
+  <p>Menjumlahkan simpangan baku secara linear (σ_1 + σ_2) alih-alih secara kuadratur, yang mengecilkan signifikansi ketegangan statistik.</p>
   </details>
+
   <details>
-  <summary><h3>D. Tonggak Historis 1917–1965: Dari Solusi Einstein hingga Penzias–Wilson</h3></summary>
-  <p><strong>Catatan:</strong> Merunut evolusi ide dari alam semesta statis hingga konsensus empiris dentuman panas.</p>
+  <summary><h3>D. Pembagian Peran Antara Buku 33, 34, 35, 37, dan 48</h3></summary>
+  <p><strong>Catatan:</strong> Menegaskan batas cakupan rumpun Kosmologi dan Alam Semesta Awal.</p>
   <p><strong>Brief:</strong></p>
   <h4>Tujuan</h4>
-  <p>Pembaca dapat mengurutkan kontribusi kunci Friedmann, Lemaître, Hubble, Gamow, Alpher, Herman, Hoyle, Ryle, dan Penzias–Wilson.</p>
+  <p>Pembaca mampu mengidentifikasi topik yang dituntaskan di Buku 34 dan topik lanjutan yang didelegasikan ke buku tetangga.</p>
   <h4>Poin bahasan</h4>
-  <p>Model statis Einstein (1917); solusi dinamis Friedmann (1922) dan Lemaître (1927); diagram jarak-kecepatan Hubble (1929); prediksi radiasi relik Alpher–Herman (1948); perdebatan <em>steady-state</em> (1948–1965); penemuan CMB (1965).</p>
+  <p>Matriks cakupan: Buku 33 (garis waktu umum), Buku 34 (validasi tiga pilar dan parameter inti), Buku 35 (peta anisotropi dan polarisasi CMB), Buku 37 (jaringan reaksi nuklir BBN), Buku 48 (relativitas umum formal).</p>
   <h4>Definisi &amp; notasi</h4>
-  <p>Atom purba (<em>primeval atom</em>); nukleosintesis purba ($\alpha\beta\gamma$); istilah ironis <em>Big Bang</em> oleh Fred Hoyle (1949).</p>
+  <p>Parameter batas cakupan editorial: kedalaman derivasi metrik, kompleksitas spektrum daya C_ℓ, dan penyelesaian numerik persamaan Boltzmann.</p>
   <h4>Rumus &amp; prosedur</h4>
-  <p>Prosedur rekonstruksi kronologis: (1) catat tahun dan publikasi primer; (2) petakan data mana yang memicu revisi teori; (3) identifikasi prediksi kuantitatif yang baru teruji bertahun-tahun kemudian.</p>
+  <p>Prosedur kurasi cakupan: setiap bab Buku 34 hanya mempertahankan persamaan latar belakang homogen (tingkat orde-nol FLRW) dan parameter ringkasan empiris.</p>
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh: Alpher & Herman (1948) memperkirakan suhu sisa radiasi sekitar $5\ \text{K}$ tujuh belas tahun sebelum Penzias & Wilson (1965) mengukur derau berlebih pada antena tanduk Holmdel. Latihan: buat garis waktu singkat lima tonggak beserta observabel utamanya.</p>
+  <p>Contoh: Suhu T_0 = 2,72548 K dibahas tuntas di Buku 34, sedangkan rasio tinggi puncak akustik ke-1 terhadap ke-2 di Buku 35. Latihan: Tentukan di buku mana pembahasan detail polarisasi B-mode CMB ditempatkan; jawaban: Buku 35.</p>
   <h4>Batas Cakupan</h4>
-  <p>Analisis biografis mendalam di luar keterkaitan dengan bukti ilmiah tidak dimasukkan.</p>
+  <p>Batas editorial bersifat mengikat bagi seluruh bab berikutnya untuk mencegah pengulangan materi lintas buku.</p>
   <h4>Keterkaitan</h4>
-  <p>Memberi latar sejarah bagi pembahasan rinci hukum Hubble–Lemaître (Bab 3), CMB (Bab 6), dan steady-state (Bab 10).</p>
+  <p>Menjaga keterhubungan kurikuler langsung dengan Buku 33, Buku 35, Buku 37, dan Buku 48. Sumber rujukan utama: Fixsen (2009), ApJ 707(2):916–920, doi:10.1088/0004-637X/707/2/916.</p>
   <h4>Kesalahan umum</h4>
-  <p>Mengabaikan kontribusi Lemaître (1927) dan Alpher–Herman (1948) dalam narasi penemuan ekspansi dan CMB.</p>
-  <p><strong>Sumber:</strong> Lemaître (1927), Ann. Soc. Sci. Brux. A47, 49; Alpher & Herman (1948), Nature 162, 774; Penzias & Wilson (1965), ApJ 142, 419.</p>
+  <p>Mencampuradukkan pembuktian keberadaan CMB (Buku 34) dengan fisika rekombinasi plasma mikroskopik dan polarisasi (Buku 35).</p>
   </details>
+
   <details>
-  <summary><h3>E. Peta Parameter Observasional Utama Kosmologi Modern</h3></summary>
-  <p><strong>Catatan:</strong> Memperkenalkan daftar angka acuan yang akan diuji ulang sepanjang buku.</p>
+  <summary><h3>E. Kriteria Falsifiabilitas dan Uji Konsistensi Kosmologi</h3></summary>
+  <p><strong>Catatan:</strong> Menjelaskan syarat pengamatan yang dapat membatalkan model Big Bang.</p>
   <p><strong>Brief:</strong></p>
   <h4>Tujuan</h4>
-  <p>Pembaca mengenali arti fisis dan nilai acuan terkini untuk $H_0$, $T_0$, $\Omega_m$, $\Omega_b h^2$, $\Omega_\Lambda$, dan $\Omega_r$.</p>
+  <p>Pembaca mampu merumuskan kriteria falsifikasi empiris bagi ketiga pilar bukti.</p>
   <h4>Poin bahasan</h4>
-  <p>Tabel acuan Planck 2018 ($H_0 = 67{,}36 \pm 0{,}54\ \text{km s}^{-1}\text{ Mpc}^{-1}$, $\Omega_m = 0{,}315 \pm 0{,}007$), SH0ES ($H_0 = 73{,}17 \pm 0{,}86$), COBE/FIRAS ($T_0 = 2{,}72548 \pm 0{,}00057\ \text{K}$), serta DESI 2024.</p>
+  <p>Prediksi benda hitam tanpa distorsi besar; keberadaan hubungan suhu T(z) = T_0(1 + z); batas atas usia bintang tertua terhadap usia kosmik; perbandingan kelimpahan deuterium lokal dan quasar jauh.</p>
   <h4>Definisi &amp; notasi</h4>
-  <p>Parameter tak berdimensi $h = H_0 / (100\ \text{km s}^{-1}\text{ Mpc}^{-1})$; kerapatan relatif $\Omega_i = \rho_{i,0}/\rho_{c,0}$.</p>
+  <p>Toleransi distorsi spektral Compton y dan potensial kimia μ; batas atas ages bintang gugus bola t_* ≤ t_0.</p>
   <h4>Rumus &amp; prosedur</h4>
-  <p>Cara membaca tabel parameter: (1) periksa satuan dan definisi $h$; (2) bedakan rentang 68% CL dan 95% CL; (3) catat kombinasi dataset yang menghasilkan nilai tersebut.</p>
+  <p>Model Big Bang panas akan gugur apabila ditemukan objek primer berumur jauh melebihi t_0 terukur, kegagalan hukum T(z) = T_0(1 + z) pada awan gas jauh, atau rasio D/H primordial negatif/tak konsisten lintas awan quasar.</p>
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh: dengan $\Omega_b h^2 = 0{,}02230$ dan $h = 0{,}6736$, maka $\Omega_b = 0{,}02230 / 0{,}6736^2 \approx 0{,}0492$ (~4,9% dari kerapatan kritis). Latihan: hitung ulang $\Omega_b$ jika memakai $h = 0{,}7317$.</p>
+  <p>Contoh: Pada z = 2,34, hukum T(z) = T_0(1 + z) memprediksi T(2,34) = 2,72548 × 3,34 = 9,10 K. Latihan: Hitung suhu CMB yang seharusnya diamati pada z = 1,78; jawaban: 2,72548 × 2,78 = 7,58 K.</p>
   <h4>Batas Cakupan</h4>
-  <p>Prosedur estimasi parameter melalui rantai Markov (MCMC) tidak dibahas di buku ini (milik Buku 39).</p>
+  <p>Hanya menguraikan kriteria falsifikasi makroskopik tanpa membahas uji modifikasi gravitasi orde tinggi.</p>
   <h4>Keterkaitan</h4>
-  <p>Nilai acuan ini digunakan kembali dalam Bab 12 (kerapatan kosmis), Bab 13 (usia), dan Bab 14–16 (ketegangan Hubble).</p>
+  <p>Menyiapkan analisis komparatif Big Bang versus steady-state di Bab 13 dan uji tired light di Bab 14. Sumber rujukan utama: Fixsen (2009), ApJ 707(2):916–920, doi:10.1088/0004-637X/707/2/916; Cyburt, Fields, Olive, &amp; Yeh (2016), Rev. Mod. Phys. 88:015004, doi:10.1103/RevModPhys.88.015004.</p>
   <h4>Kesalahan umum</h4>
-  <p>Mencampuradukkan $\Omega_b$ dengan $\Omega_b h^2$ saat membandingkan hasil CMB dan BBN.</p>
-  <p><strong>Sumber:</strong> Aghanim et al. (2020), A&A 641, A6; Fixsen (2009), ApJ 707, 916; DESI Collaboration (2024), arXiv:2404.03002.</p>
+  <p>Menyatakan teori ilmiah mustahil diuji karena peristiwa awal terjadi miliaran tahun lalu, padahal residu termal dan nuklirnya dapat diukur kini.</p>
   </details>
 </details>
 
 <details>
-<summary><h2>Bab 2: Prinsip Kosmologis dan Kerangka Metrik FLRW</h2></summary>
-<p><strong>Catatan:</strong> Membangun fondasi geometri minimal yang diperlukan untuk menafsirkan pergeseran merah kosmologis, skala ruang-waktu, dan batas berlakunya asumsi homogenitas-isotropi.</p>
+<summary><h2>Bab 2: Hukum Hubble–Lemaître dan Ekspansi Kosmik</h2></summary>
+<p><strong>Catatan:</strong> Bab ini menguraikan bukti empiris pertama Big Bang: korelasi linear antara jarak galaksi dan kecepatan resesi radial pada skala kosmologis.</p>
+
   <details>
-  <summary><h3>A. Homogenitas dan Isotropi pada Skala Besar Kosmik</h3></summary>
-  <p><strong>Catatan:</strong> Membedakan dua asumsi simetri yang menjadi dasar kerangka Big Bang standar.</p>
+  <summary><h3>A. Pengamatan Awal Slipher, Lemaître, dan Hubble (1929)</h3></summary>
+  <p><strong>Catatan:</strong> Rekonstruksi data 24 nebula ekstragalaktik Hubble dan pemisahan kontribusi historis.</p>
   <p><strong>Brief:</strong></p>
   <h4>Tujuan</h4>
-  <p>Pembaca mampu membedakan homogenitas spasial dari isotropi pengamatan dan menyebutkan skala transisi homogenitas.</p>
+  <p>Pembaca mampu menjelaskan peralihan dari data pergeseran garis spektrum Slipher menuju diagram kecepatan-jarak Hubble tahun 1929.</p>
   <h4>Poin bahasan</h4>
-  <p>Definisi operasional homogenitas ($\rho(\mathbf{x}, t) = \rho(t)$); isotropi distribusi galaksi dan CMB; paradoks pusat (isotropi di semua titik menyiratkan homogenitas); skala $\gtrsim 100\ h^{-1}\ \text{Mpc}$.</p>
+  <p>Katalog kecepatan radial Slipher; gagasan metrik memuai Lemaître (1927); sampel 24 galaksi Hubble dengan indikator bintang paling terang dan Cepheid; penyebab kemiringan awal ~500 km s^−1 Mpc^−1.</p>
   <h4>Definisi &amp; notasi</h4>
-  <p>Prinsip Kosmologis; skala homogenitas $r_H$; fluktuasi kerapatan $\delta = (\rho - \bar{\rho})/\bar{\rho}$.</p>
+  <p>Kecepatan radial v_r (km s^−1); jarak r (Mpc); koefisien Hubble historis K ≈ 500 km s^−1 Mpc^−1 pada makalah 1929; gerak matahari V_0 ≈ 280 km s^−1.</p>
   <h4>Rumus &amp; prosedur</h4>
-  <p>Uji konseptual: (1) periksa apakah galaksi tampak sama secara statistik di arah utara dan selatan galaksi (isotropi); (2) terapkan Prinsip Kopernikus (pengamat tidak istimewa) untuk menyimpulkan homogenitas; (3) batasi uji pada volume survei $> 100\ \text{Mpc}$.</p>
+  <p>Model regresi linier Hubble (1929) menulis r K + X cos α cos δ + Y sin α cos δ + Z sin δ = v untuk memisahkan gerak khusus Matahari dari ekspansi linier.</p>
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh: pada skala $10\ \text{Mpc}$, gugus galaksi dan ruang hampa membuat $\delta \gtrsim 1$, sedangkan pada skala $150\ \text{Mpc}$ kontras kerapatan rata-rata turun di bawah beberapa persen. Latihan: berikan satu contoh sistem yang isotrop tetapi tidak homogen.</p>
+  <p>Contoh: Pada NGC 7619 (v_koreksi = +3910 km s^−1), K = 500 memberi jarak 3910/500 = 7,82 Mpc. Latihan: Jika kalibrasi modern memakai H_0 = 70 km s^−1 Mpc^−1 untuk kecepatan resesi murni yang sama, berapa jaraknya? Jawaban: 3910/70 = 55,9 Mpc (7,1 kali lebih jauh akibat revisi kalibrasi Cepheid).</p>
   <h4>Batas Cakupan</h4>
-  <p>Tidak membahas struktur filamen dan fungsi korelasi dua titik secara matematis (milik Buku 30 dan 39).</p>
+  <p>Tidak membahas biografi panjang astronom; fokus pada data, metode kalibrasi awal, dan bias skala jarak.</p>
   <h4>Keterkaitan</h4>
-  <p>Menjadi prasyarat bagi penurunan bentuk metrik FLRW pada Subbab 2C dan uji isotropi ekspansi pada Bab 5.</p>
+  <p>Membuka jalan bagi konsep pergeseran merah kosmologis di Bab 3 dan tangga jarak modern di Bab 4. Sumber rujukan utama: Hubble (1929), PNAS 15(3):168–173, doi:10.1073/pnas.15.3.168.</p>
   <h4>Kesalahan umum</h4>
-  <p>Mengira alam semesta harus rata sempurna di skala Tata Surya atau Galaksi agar FLRW berlaku.</p>
-  <p><strong>Sumber:</strong> Ryden (2017), Introduction to Cosmology, Bab 2; Hogg et al. (2005), ApJ 624, 54.</p>
+  <p>Mengira nilai Hubble 1929 meleset akibat kesalahan rumus matematis, padahal penyebab utamanya adalah pencampuran Cepheid populasi I dan II serta kekeliruan membedakan gugus H II dari bintang tunggal.</p>
   </details>
+
   <details>
-  <summary><h3>B. Koordinat Komoving dan Faktor Skala $a(t)$</h3></summary>
-  <p><strong>Catatan:</strong> Memisahkan jarak fisis yang memuai dari posisi grid galaksi yang tetap.</p>
+  <summary><h3>B. Formulasi Modern Hukum Hubble–Lemaître</h3></summary>
+  <p><strong>Catatan:</strong> Membedakan kecepatan resesi ekspansi ruang dari kecepatan Doppler klasik.</p>
   <p><strong>Brief:</strong></p>
   <h4>Tujuan</h4>
-  <p>Pembaca dapat mengonversi antara jarak proper $d_p(t)$ dan jarak komoving $\chi$ memakai faktor skala $a(t)$.</p>
+  <p>Pembaca mampu menerapkan hukum Hubble–Lemaître pada ranah jarak linear (z ≪ 1) beserta batas validitasnya.</p>
   <h4>Poin bahasan</h4>
-  <p>Definisi pengamat komoving; normalisasi $a(t_0) = 1$; hubungan $d_p(t) = a(t)\chi$; analogi grid koordinat elastis.</p>
+  <p>Bentuk linier v = H_0 d; mengapa ekspansi lokal tidak memuai sistem terikat gravitasi (Tata Surya, Bima Sakti, Grup Lokal); domain linear hingga z ≈ 0,1.</p>
   <h4>Definisi &amp; notasi</h4>
-  <p>Faktor skala $a(t)$ (tak berdimensi); jarak proper $d_p$ (Mpc); jarak komoving $\chi$ (Mpc); waktu kosmik $t$.</p>
+  <p>v_rec kecepatan resesi kosmologis (km s^−1); d jarak tepat saat ini D_p(t_0) (Mpc); H_0 konstanta Hubble pada t_0 (km s^−1 Mpc^−1).</p>
   <h4>Rumus &amp; prosedur</h4>
-  <p>Prosedur konversi: (1) tentukan $a(t)$ pada epoch target; (2) kalikan jarak komoving $\chi$ dengan $a(t)$ untuk memperoleh jarak fisis saat itu; (3) hitung laju perubahan jarak proper $\dot{d}_p = \dot{a}\chi = H(t) d_p$.</p>
+  <p>v_rec = H_0 d = (da/dt)|_{t_0} × χ, dengan χ adalah jarak komoving; pada z ≪ 1 berlaku cz ≈ H_0 d.</p>
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh: dua galaksi dengan jarak komoving tetap $\chi = 100\ \text{Mpc}$ memiliki jarak proper $d_p = 25\ \text{Mpc}$ saat $a = 0{,}25$ ($z = 3$) dan $100\ \text{Mpc}$ hari ini. Latihan: hitung volume kubus fisis dari kubus komoving bersisi $10\ \text{Mpc}$ pada $z = 9$.</p>
+  <p>Contoh: Galaksi di gugus Coma dengan z = 0,0231 memiliki cz = 6925 km s^−1; untuk H_0 = 70 km s^−1 Mpc^−1 diperoleh d ≈ 98,9 Mpc. Latihan: Hitung kecepatan resesi perkiraan untuk galaksi pada d = 150 Mpc dengan H_0 = 67,4 km s^−1 Mpc^−1; jawaban: 10.110 km s^−1.</p>
   <h4>Batas Cakupan</h4>
-  <p>Tidak membahas perturbasi kecepatan jatuh lokal akibat struktur gravitasi pada subbab ini.</p>
+  <p>Aproksimasi linear dibatasi untuk z < 0,1; pada z lebih besar wajib memakai integral jarak FLRW di Bab 8.</p>
   <h4>Keterkaitan</h4>
-  <p>Langsung dipakai untuk menafsirkan pergeseran merah (Subbab 2D) dan hukum Hubble (Bab 3).</p>
+  <p>Berlanjut langsung ke perhitungan kecepatan resesi superluminal semu di Bab 3B. Sumber rujukan utama: Hubble (1929), PNAS 15(3):168–173, doi:10.1073/pnas.15.3.168; Planck Collaboration, Aghanim et al. (2020), A&amp;A 641:A6, doi:10.1051/0004-6361/201833910.</p>
   <h4>Kesalahan umum</h4>
-  <p>Menganggap ukuran atom, planet, atau galaksi terikat gravitasi ikut memuai proporsional dengan $a(t)$.</p>
-  <p><strong>Sumber:</strong> Liddle (2015), An Introduction to Modern Cosmology, Bab 3; Dodelson & Schmidt (2021), Modern Cosmology, Bab 2.</p>
+  <p>Menerapkan cz = H_0 d untuk kuasar ber-z = 3 dan menyimpulkan galaksi tersebut bergerak tiga kali kecepatan cahaya melalui ruang lokal.</p>
   </details>
+
   <details>
-  <summary><h3>C. Metrik FLRW dan Geometri Kelengkungan Ruang $k$</h3></summary>
-  <p><strong>Catatan:</strong> Menyajikan bentuk standar elemen garis ruang-waktu homogen dan isotrop.</p>
+  <summary><h3>C. Kecepatan Pekuliar dan Aliran Hubble Lokal</h3></summary>
+  <p><strong>Catatan:</strong> Memisahkan gerak gravitasi lokal dari sinyal ekspansi kosmik murni.</p>
   <p><strong>Brief:</strong></p>
   <h4>Tujuan</h4>
-  <p>Pembaca mengenali arti setiap suku dalam metrik FLRW dan membedakan tiga geometri ruang ($k = -1, 0, +1$).</p>
+  <p>Pembaca mampu menghitung galat relatif akibat kecepatan pekuliar pada pengukuran H_0 jarak dekat.</p>
   <h4>Poin bahasan</h4>
-  <p>Elemen garis $ds^2 = -c^2 dt^2 + a^2(t)[dr^2/(1-kr^2) + r^2 d\Omega^2]$; arti kurvatur positif (tertutup), nol (datar/Euklides), dan negatif (terbuka); kaitan dengan sudut segitiga besar.</p>
+  <p>Sumber gerak pekuliar (tarikan Gugus Virgo, Great Attractor); amplitudo tipikal v_pec ≈ 200–400 km s^−1; alasan survei H_0 memakai galaksi jauh pada 0,02 < z < 0,15.</p>
   <h4>Definisi &amp; notasi</h4>
-  <p>Interval ruang-waktu $ds$; sudut ruang $d\Omega^2 = d\theta^2 + \sin^2\theta\,d\phi^2$; parameter kelengkungan $k \in \{-1, 0, +1\}$ (atau satuan $\text{Mpc}^{-2}$ bila $a$ tak berdimensi).</p>
+  <p>v_obs = v_Hubble + v_pec,∥; galat fraksional δH_0/H_0 = v_pec,∥ / (H_0 d).</p>
   <h4>Rumus &amp; prosedur</h4>
-  <p>Langkah identifikasi geometri: (1) tetapkan $dt = 0$ untuk irisan ruang sesaat; (2) periksa rasio keliling terhadap jari-jari lingkaran proper; (3) hubungkan tanda $k$ dengan tanda $\Omega_k = 1 - \Omega_{\text{tot}}$.</p>
+  <p>Untuk membatasi bias kecepatan pekuliar tunggal di bawah ε, jarak minimal sampel memenuhi d_min = v_pec / (ε H_0).</p>
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh: untuk ruang datar ($k=0$), luas kulit bola berjari-jari komoving $r$ tepat $4\pi r^2$; pada ruang tertutup ($k=+1$), luas kulit bola lebih kecil dari $4\pi r^2$. Latihan: tuliskan kembali elemen garis untuk lintasan foton radial ($ds=0, d\Omega=0$).</p>
+  <p>Contoh: Pada d = 20 Mpc (H_0 = 70), v_pec = 300 km s^−1 menimbulkan bias 300/1400 = 21,4%. Latihan: Hitung bias jika galaksi berada di d = 120 Mpc dengan v_pec = 300 km s^−1; jawaban: 300/8400 = 3,57%.</p>
   <h4>Batas Cakupan</h4>
-  <p>Tidak menurunkan persamaan Einstein $G_{\mu\nu} = 8\pi G T_{\mu\nu}/c^4$ maupun tensor Ricci dari metrik ini.</p>
+  <p>Tidak memodelkan medan kecepatan pekuliar 3D dari rekonstruksi densitas galaksi penuh.</p>
   <h4>Keterkaitan</h4>
-  <p>Menjadi dasar bagi hubungan pergeseran merah $1+z = 1/a$ pada Subbab 2D dan parameter $\Omega_k$ pada Bab 12.</p>
+  <p>Menjelaskan syarat pemilihan sampel supernova Ia pada Bab 4D dan Bab 16. Sumber rujukan utama: Riess et al. (2022), ApJL 934:L7, doi:10.3847/2041-8213/ac5c5b.</p>
   <h4>Kesalahan umum</h4>
-  <p>Mengacaukan ruang tertutup secara geometris ($k=+1$) dengan nasib akhir alam semesta (mengkerut vs mengembang selamanya) saat $\Lambda > 0$.</p>
-  <p><strong>Sumber:</strong> Weinberg (2008), Cosmology, Bab 1.1; Carroll (2004), Spacetime and Geometry, Bab 8.</p>
+  <p>Menganggap seluruh galaksi dekat seperti Andromeda (v_r ≈ −300 km s^−1) membantah ekspansi Hubble, padahal itu gerak pekuliar gravitasi Grup Lokal.</p>
   </details>
+
   <details>
-  <summary><h3>D. Pergeseran Merah Kosmologis sebagai Peregangan Panjang Gelombang</h3></summary>
-  <p><strong>Catatan:</strong> Menurunkan hubungan langsung antara faktor skala dan redshift dari lintasan foton.</p>
+  <summary><h3>D. Hubungan Diagram Hubble dengan Parameter Deselerasi q_0</h3></summary>
+  <p><strong>Catatan:</strong> Ekspansi Taylor faktor skala di sekitar era sekarang.</p>
   <p><strong>Brief:</strong></p>
   <h4>Tujuan</h4>
-  <p>Pembaca dapat membuktikan $1+z = a(t_0)/a(t_e)$ dari syarat foton radial $ds^2 = 0$ pada metrik FLRW.</p>
+  <p>Pembaca mampu mengekspresikan koreksi orde kedua diagram Hubble menggunakan parameter deselerasi q_0.</p>
   <h4>Poin bahasan</h4>
-  <p>Integral radial $c\,dt/a(t) = dr/\sqrt{1-kr^2}$ untuk dua puncak gelombang berturut-turut; rasio selang waktu terima vs pancar $\delta t_0 / \delta t_e = a(t_0)/a(t_e)$; definisi $z = (\lambda_0 - \lambda_e)/\lambda_e$.</p>
+  <p>Deret Taylor a(t) di sekitar t_0; hubungan q_0 dengan percepatan/perlambatan ekspansi; tanda q_0 negatif pada alam semesta yang dipercepat energi gelap.</p>
   <h4>Definisi &amp; notasi</h4>
-  <p>Panjang gelombang pancar $\lambda_e$ dan terima $\lambda_0$; waktu pancar $t_e$ dan terima $t_0$; redshift $z$.</p>
+  <p>q_0 = −(a ä / ȧ^2)|_{t_0} (tak berdimensi); parameter jerk j_0 sebagai orde ketiga.</p>
   <h4>Rumus &amp; prosedur</h4>
-  <p>Derivasi ringkas: (1) samakan integral komoving untuk puncak ke-1 dan ke-2; (2) kurangi kedua integral untuk mendapat $\delta t_0 / a(t_0) = \delta t_e / a(t_e)$; (3) gunakan $\lambda = c\delta t$ untuk memperoleh $1+z = a_0/a_e$.</p>
+  <p>Untuk z moderat, jarak luminositas dinyatakan sebagai d_L(z) ≈ (c z / H_0) [1 + (1 − q_0) z / 2].</p>
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh: garis H$\alpha$ ($\lambda_e = 656{,}3\ \text{nm}$) yang teramati pada $\lambda_0 = 1968{,}9\ \text{nm}$ memiliki $z = 2{,}0$, berarti alam semesta telah memuai hingga $a_0/a_e = 3$ kali lipat. Latihan: hitung $\lambda_0$ garis Lyman-$\alpha$ ($121{,}6\ \text{nm}$) dari kuasar pada $z = 6$.</p>
+  <p>Contoh: Untuk ΛCDM datar (Ω_m = 0,315; Ω_Λ = 0,685), q_0 = Ω_m/2 − Ω_Λ = 0,1575 − 0,685 = −0,5275. Latihan: Hitung d_L(z = 0,2) dengan H_0 = 67,4 km s^−1 Mpc^−1 dan q_0 = −0,5275; jawaban: (299792 × 0,2 / 67,4) × [1 + 0,7638 × 0,2] = 889,6 × 1,1528 ≈ 1025,5 Mpc.</p>
   <h4>Batas Cakupan</h4>
-  <p>Belum membandingkan mekanisme ini dengan pergeseran Doppler maupun hipotesis <em>tired light</em> (dibahas di Bab 4).</p>
+  <p>Ekspansi Taylor hanya akurat hingga z ≲ 0,5; untuk z > 0,5 dipakai integrasi numerik penuh di Bab 8.</p>
   <h4>Keterkaitan</h4>
-  <p>Digunakan pada hampir seluruh bab observasional, terutama Bab 3, Bab 5, dan evolusi suhu CMB Bab 7.</p>
+  <p>Menjembatani kinematika Hubble ke dinamika Friedmann pada Bab 6 dan parameter Ω pada Bab 7. Sumber rujukan utama: Planck Collaboration, Aghanim et al. (2020), A&amp;A 641:A6, doi:10.1051/0004-6361/201833910; DESI Collaboration, Adame et al. (2025), JCAP 02(2025):021, doi:10.1088/1475-7516/2025/02/021.</p>
   <h4>Kesalahan umum</h4>
-  <p>Membatasi redshift kosmologis dengan batas kecepatan khusus $v = c$ pada $z = 1$; nilai $z > 1$ sah dan umum diamati.</p>
-  <p><strong>Sumber:</strong> Ryden (2017), Introduction to Cosmology, Bab 3.3; Davis & Lineweaver (2004), PASA 21, 97.</p>
+  <p>Mengasumsikan q_0 bernilai positif tetap hanya karena gravitasi bersifat tarik-menarik, tanpa memasukkan energi gelap Λ.</p>
   </details>
+
   <details>
-  <summary><h3>E. Batas Keabsahan Metrik FLRW dan Efek Non-Linier Lokal</h3></summary>
-  <p><strong>Catatan:</strong> Mengidentifikasi di mana asumsi kelancaran metrik mulai gagal.</p>
+  <summary><h3>E. Isotropi Ekspansi dan Bukti Tidak Adanya Pusat Ekspansi</h3></summary>
+  <p><strong>Catatan:</strong> Menunjukkan mengapa pengamat di galaksi mana pun melihat hukum Hubble yang sama.</p>
   <p><strong>Brief:</strong></p>
   <h4>Tujuan</h4>
-  <p>Pembaca mampu menyebutkan tiga situasi di mana metrik FLRW harus dikoreksi atau tidak berlaku langsung.</p>
+  <p>Pembaca mampu membuktikan secara aljabar vektor bahwa ekspansi seragam r(t) = a(t) x invarian terhadap pergeseran titik asal.</p>
   <h4>Poin bahasan</h4>
-  <p>Ketidakhomogenan lokal (lubang hampa, gugus, filamen); gerak khusus pengamat (dipol $\sim 370\ \text{km/s}$); gravitasi kuat di sekitar lubang hitam dan galaksi; keterbatasan ekstrapolasi ke $t \to 0$ (singularitas klasik).</p>
+  <p>Analogi geometris ruang memuai; pembuktian vektor v_{AB} = H(t) r_{AB}; ketiadaan pusat istimewa dalam ruang tiga dimensi.</p>
   <h4>Definisi &amp; notasi</h4>
-  <p>Kecepatan khusus $v_{\text{pec}}$; batas validitas kontras kerapatan $\delta \ll 1$; batas fisika kuantum pada skala Planck $t_{\text{Pl}} \approx 5{,}39 \times 10^{-44}\ \text{s}$.</p>
+  <p>Vektor posisi tepat r_i(t) = a(t) x_i; posisi relatif r_{12} = r_2 − r_1; fungsi Hubble H(t) = ȧ/a.</p>
   <h4>Rumus &amp; prosedur</h4>
-  <p>Daftar periksa keabsahan: (1) pastikan skala jarak $> 100\ \text{Mpc}$; (2) koreksi kecepatan khusus pengamat dan sumber terhadap kerangka CMB; (3) batasi ekstrapolasi ke masa lalu di atas skala energi gravitasi kuantum.</p>
+  <p>v_2 − v_1 = ȧ(x_2 − x_1) = (ȧ/a) a(x_2 − x_1) = H(t) (r_2 − r_1).</p>
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh: galaksi Andromeda (M31) mendekati Bima Sakti dengan $v \approx -110\ \text{km/s}$ bukan karena FLRW salah, melainkan karena tarikan gravitasi lokal mengalahkan ekspansi di skala $0{,}78\ \text{Mpc}$. Latihan: hitung skala jarak minimum agar ekspansi Hubble ($H_0 = 67{,}4$) melampaui kecepatan khusus tipikal $300\ \text{km/s}$.</p>
+  <p>Contoh: Tiga galaksi A, B, C segaris dengan x_B = 10, x_C = 25 Mpc; saat a(t_0)=1 dan H_0=70, B menjauh 700 km s^−1 dari A dan C menjauh 1050 km s^−1 dari B. Latihan: Jika pengamat pindah ke B, berapa kecepatan C terhadap B? Jawaban: 70 × (25 − 10) = 1050 km s^−1 (hukum sama persis).</p>
   <h4>Batas Cakupan</h4>
-  <p>Analisis perturbasi relativistik orde pertama dan teori gravitasi kuantum tidak dibahas dalam buku ini.</p>
+  <p>Mengasumsikan tidak ada anisotropi skala besar (yang diuji melalui CMB dipole di Buku 35).</p>
   <h4>Keterkaitan</h4>
-  <p>Menyiapkan pembaca untuk memahami bias <em>cosmic variance</em> lokal pada pembahasan ketegangan Hubble (Bab 16).</p>
+  <p>Mendasari perumusan Prinsip Kosmologis dan metrik FLRW di Bab 5. Sumber rujukan utama: Planck Collaboration, Aghanim et al. (2020), A&amp;A 641:A6, doi:10.1051/0004-6361/201833910.</p>
   <h4>Kesalahan umum</h4>
-  <p>Menggunakan penolakan ekspansi pada M31 sebagai argumen bahwa Big Bang terbantahkan.</p>
-  <p><strong>Sumber:</strong> Ellis & Stoeger (1987), CQG 4, 1697; Clarkson et al. (2011), Rep. Prog. Phys. 74, 112901.</p>
+  <p>Menyimpulkan Bima Sakti berada di pusat alam semesta karena semua galaksi jauh tampak menjauh dari kita.</p>
   </details>
 </details>
 
 <details>
-<summary><h2>Bab 3: Hukum Hubble–Lemaître dan Ekspansi Kosmik</h2></summary>
-<p><strong>Catatan:</strong> Menjabarkan formulasi observasional dan kinematik dari ekspansi ruang, termasuk koreksi historis nilai $H_0$ dan arti fisis waktu Hubble.</p>
+<summary><h2>Bab 3: Pergeseran Merah Kosmologis dan Efek Relativistik</h2></summary>
+<p><strong>Catatan:</strong> Bab ini mengklarifikasi fisika pergeseran panjang gelombang cahaya dalam ruang memuai dan membedakannya dari pergeseran Doppler kinematik maupun gravitasi.</p>
+
   <details>
-  <summary><h3>A. Pengamatan Awal Slipher, Lemaître (1927), dan Hubble (1929)</h3></summary>
-  <p><strong>Catatan:</strong> Meluruskan silsilah data kecepatan dan jarak yang melahirkan hukum ekspansi.</p>
+  <summary><h3>A. Definisi Operasional Pergeseran Merah Spektroskopik</h3></summary>
+  <p><strong>Catatan:</strong> Pengukuran z langsung dari garis spektrum atom dan ion galaksi.</p>
   <p><strong>Brief:</strong></p>
   <h4>Tujuan</h4>
-  <p>Pembaca memahami peran terpisah Slipher (spektra), Lemaître (solusi + kemiringan awal), dan Hubble (jarak Cepheid + publikasi 1929).</p>
+  <p>Pembaca mampu menghitung z dari pasangan panjang gelombang teramati dan laboratorium serta memverifikasi hubungan dengan faktor skala.</p>
   <h4>Poin bahasan</h4>
-  <p>Pergeseran spektra nebula spiral oleh Vesto Slipher (1912–1925); penurunan teoritis dan estimasi $625\ \text{km s}^{-1}\text{ Mpc}^{-1}$ oleh Lemaître (1927); regresi linear Hubble (1929) dengan nilai $\sim 500\ \text{km s}^{-1}\text{ Mpc}^{-1}$; resolusi IAU 2018.</p>
+  <p>Garis acuan optik (Hα 656,28 nm, [O III] 500,68 nm, Lyα 121,57 nm); hubungan exact 1 + z = λ_obs / λ_emit = 1 / a(t_emit); perbedaan z spektroskopik dan fotometrik.</p>
   <h4>Definisi &amp; notasi</h4>
-  <p>Hukum Hubble–Lemaître; kemiringan regresi $H_0$; bintang variabel Cepheid sebagai indikator jarak awal.</p>
+  <p>z = (λ_obs − λ_emit) / λ_emit (tak berdimensi); ν_obs = ν_emit / (1 + z).</p>
   <h4>Rumus &amp; prosedur</h4>
-  <p>Prosedur perbandingan historis: (1) petakan pasangan $(D, v)$ dari 24 nebula Hubble (1929); (2) bandingkan kemiringan Lemaître ($625$) dan Hubble ($500$) terhadap nilai modern ($\approx 70$); (3) lacak faktor kesalahan kalibrasi $\sim 7\times$.</p>
+  <p>1 + z = λ_obs / λ_emit = ν_emit / ν_obs = a(t_0) / a(t_emit).</p>
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh: pada nilai $H_0 = 500\ \text{km s}^{-1}\text{ Mpc}^{-1}$, waktu Hubble $t_H = 1/H_0$ hanya $1{,}96\ \text{Gyr}$ (dan $1{,}56\ \text{Gyr}$ untuk Lemaître), lebih muda dari usia Bumi! Latihan: hitung rasio faktor jarak yang harus dikoreksi antara $H_0 = 500$ dan $H_0 = 70$.</p>
+  <p>Contoh: Garis Hα teramati pada 787,54 nm memberi z = (787,54 − 656,28) / 656,28 = 0,2000 dan a(t_emit) = 1/1,2 = 0,8333. Latihan: Di mana garis Lyα (121,57 nm) teramati untuk galaksi pada z = 4,0? Jawaban: 121,57 × 5,0 = 607,85 nm (cahaya tampak oranye).</p>
   <h4>Batas Cakupan</h4>
-  <p>Kalibrasi modern relasi periode-luminositas Cepheid secara detail dibahas pada Buku 40.</p>
+  <p>Tidak membahas pemodelan template fotometrik (photo-z) beserta outlier statistiknya.</p>
   <h4>Keterkaitan</h4>
-  <p>Menjadi dasar historis bagi evaluasi kuantitatif ekspansi modern pada Bab 5 dan Bab 14.</p>
+  <p>Menjadi besaran dasar bagi analisis spektrum CMB (Bab 10) dan kelimpahan deuterium quasar (Bab 12). Sumber rujukan utama: Hubble (1929), PNAS 15(3):168–173, doi:10.1073/pnas.15.3.168.</p>
   <h4>Kesalahan umum</h4>
-  <p>Menganggap Hubble seorang diri menemukan baik spektra redshift maupun prediksi teoritis ekspansi.</p>
-  <p><strong>Sumber:</strong> Hubble (1929), PNAS 15, 168; Lemaître (1927), Ann. Soc. Sci. Brux. A47, 49; Way & Nussbaumer (2011), arXiv:1104.3031.</p>
+  <p>Menuliskan hubungan frekuensi sebagai ν_obs = (1 + z) ν_emit sehingga membalik arah perubahan energi foton.</p>
   </details>
+
   <details>
-  <summary><h3>B. Hubungan Linear $v = H_0 D$ dan Koreksi Orde Tinggi</h3></summary>
-  <p><strong>Catatan:</strong> Menetapkan batas berlakunya aproksimasi linear hukum Hubble–Lemaître.</p>
+  <summary><h3>B. Tiga Jenis Pergeseran Merah: Doppler, Gravitasi, dan Kosmologis</h3></summary>
+  <p><strong>Catatan:</strong> Perbandingan mekanisme fisis pemicu peregangan panjang gelombang.</p>
   <p><strong>Brief:</strong></p>
   <h4>Tujuan</h4>
-  <p>Pembaca dapat menggunakan $v \approx cz \approx H_0 D$ untuk $z \ll 1$ dan mengenali kapan parameter perlambatan $q_0$ mulai diperlukan.</p>
+  <p>Pembaca mampu membedakan pergeseran Doppler relativistik khusus, pergeseran gravitasi, dan peregangan metrik kosmologis.</p>
   <h4>Poin bahasan</h4>
-  <p>Ekspansi Taylor $d_L(z) = (c/H_0)[z + \frac{1}{2}(1-q_0)z^2 + \mathcal{O}(z^3)]$; definisi parameter Hubble $H(t) = \dot{a}/a$; pembedaan konstanta Hubble ($H_0$, hari ini) dan parameter Hubble ($H(t)$, berubah terhadap waktu).</p>
+  <p>Mekanisme gerak lokal dalam ruang datar; potensial sumur gravitasi; peregangan gelombang sepanjang geodetik nol FLRW; batas di mana kecepatan resesi melebihi c.</p>
   <h4>Definisi &amp; notasi</h4>
-  <p>Parameter perlambatan $q_0 = -\ddot{a}_0 a_0 / \dot{a}_0^2$; jarak luminositas $d_L$; galat aproksimasi linear.</p>
+  <p>Doppler: 1 + z_D = √((1+β)/(1−β)) dengan β = v/c; Gravitasi (Schwarzschild lemah): z_g ≈ GM/(Rc^2); Kosmologis: 1 + z_cos = 1/a.</p>
   <h4>Rumus &amp; prosedur</h4>
-  <p>Langkah uji linearitas: (1) periksa nilai $z$; (2) jika $z < 0{,}05$, hitung $D \approx cz/H_0$; (3) untuk $z \ge 0{,}1$, sertakan suku $\frac{1}{2}(1-q_0)z^2$ atau integrasi penuh model kosmologis.</p>
+  <p>Total pergeseran merah teramati mengikuti perkalian: 1 + z_obs = (1 + z_cos)(1 + z_pec)(1 + z_g).</p>
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh: pada $z = 0{,}02$ dan $H_0 = 67{,}36\ \text{km s}^{-1}\text{ Mpc}^{-1}$, $cz = 5.996\ \text{km/s}$ sehingga $D \approx 89{,}0\ \text{Mpc}$; suku kuadratik untuk $q_0 = -0{,}53$ hanya menambah sekitar $1{,}5\%$. Latihan: hitung besar suku koreksi $(1-q_0)z/2$ pada $z = 0{,}2$.</p>
+  <p>Contoh: Kuasar dengan z_cos = 2,000 dan kecepatan pekuliar v_pec = +300 km s^−1 (β = 0,001) memberi 1 + z_obs ≈ 3,000 × 1,001 = 3,003 (koreksi z = +0,003). Latihan: Hitung β Doppler jika z = 2,0 dipaksa ditafsirkan sebagai Doppler relativistik murni; jawaban: β = ((1+z)^2 − 1)/((1+z)^2 + 1) = (9 − 1)/(9 + 1) = 0,80c.</p>
   <h4>Batas Cakupan</h4>
-  <p>Penurunan integral penuh $d_L(z)$ dalam $\Lambda$CDM disajikan pada Bab 13 dan Buku 39.</p>
+  <p>Rumus z_g hanya untuk medan lemah; sumur gravitasi ekstrem lubang hitam dibahas di Buku 48.</p>
   <h4>Keterkaitan</h4>
-  <p>Dipakai untuk menganalisis diagram Hubble dekat dan jauh pada Bab 5.</p>
+  <p>Mencegah kekeliruan interpretasi kecepatan superluminal pada Bab 8 dan uji tired light di Bab 14. Sumber rujukan utama: Planck Collaboration, Aghanim et al. (2020), A&amp;A 641:A6, doi:10.1051/0004-6361/201833910.</p>
   <h4>Kesalahan umum</h4>
-  <p>Menggunakan rumus $D = cz/H_0$ secara mentah untuk galaksi pada $z = 2$ atau $z = 5$.</p>
-  <p><strong>Sumber:</strong> Weinberg (2008), Cosmology, Bab 1.4; Hogg (1999), arXiv:astro-ph/9905116.</p>
+  <p>Menjumlahkan z secara aditif (z_cos + z_pec) pada z tinggi, yang mengabaikan suku silang z_cos × z_pec.</p>
   </details>
+
   <details>
-  <summary><h3>C. Kecepatan Resesi versus Kecepatan Khusus Lokal</h3></summary>
-  <p><strong>Catatan:</strong> Mengatasi kebingungan tentang galaksi dengan $v_{\text{rec}} > c$.</p>
+  <summary><h3>C. Peregangan Waktu Kosmologis (Time Dilation)</h3></summary>
+  <p><strong>Catatan:</strong> Bukti kuat bahwa pergeseran merah disebabkan ekspansi ruang, bukan penyerapan energi foton.</p>
   <p><strong>Brief:</strong></p>
   <h4>Tujuan</h4>
-  <p>Pembaca mampu membedakan laju pertambahan jarak proper ($\dot{d}_p$) dari gerak melalui ruang lokal yang dibatasi relativitas khusus.</p>
+  <p>Pembaca mampu memprediksi pelebaran kurva cahaya supernova Ia pada z tinggi dan menggunakannya untuk menguji hipotesis tired light.</p>
   <h4>Poin bahasan</h4>
-  <p>Definisi $v_{\text{rec}} = H(t) d_p(t)$; kecepatan khusus $v_{\text{pec}} = a(t)\dot{\chi}$; batas horizon Hubble $d_H = c/H_0$; mengapa $v_{\text{rec}} > c$ pada $d_p > d_H$ tidak melanggar batas kecepatan cahaya lokal.</p>
+  <p>Fenomena selang waktu teramati Δt_obs = (1 + z) Δt_emit; verifikasi empiris pada kurva cahaya supernova Ia (Goldhaber et al. / survei modern); konsistensi dengan metrik FLRW.</p>
   <h4>Definisi &amp; notasi</h4>
-  <p>Laju resesi $v_{\text{rec}}$; kecepatan khusus $v_{\text{pec}}$; jari-jari Hubble $d_H = c/H_0 \approx 4{,}45\ \text{Gpc}$ (untuk $H_0 = 67{,}36$).</p>
+  <p>Δt_emit durasi intrinsik di kerangka sumber (hari); Δt_obs durasi teramati di Bumi (hari).</p>
   <h4>Rumus &amp; prosedur</h4>
-  <p>Prosedur dekomposisi: (1) pisahkan komponen $\dot{a}\chi$ dari $a\dot{\chi}$; (2) batasi $|v_{\text{pec}}| < c$ di kerangka inersia lokal; (3) periksa rasio $d_p/d_H$ untuk menilai apakah resesi bersifat superluminal.</p>
+  <p>Dari ds^2 = 0 pada metrik FLRW: ∫_{t_e}^{t_o} dt/a(t) = konstan → dt_o/a(t_o) = dt_e/a(t_e) → Δt_obs = (1 + z) Δt_emit.</p>
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh: dengan $H_0 = 67{,}36\ \text{km s}^{-1}\text{ Mpc}^{-1}$, $d_H = c/H_0 \approx 4.451\ \text{Mpc}$; galaksi di jarak proper $5.000\ \text{Mpc}$ memiliki $v_{\text{rec}} \approx 1{,}12\,c$ tanpa foton lokalnya melampaui $c$. Latihan: hitung $d_H$ untuk nilai SH0ES $H_0 = 73{,}17$.</p>
+  <p>Contoh: Supernova Ia memiliki durasi fase puncak khas Δt_emit = 20 hari; pada z = 0,85, kurva cahaya teramati berlangsung Δt_obs = 20 × 1,85 = 37,0 hari. Latihan: Jika durasi teramati sebuah supernova adalah 45,0 hari pada z = 1,25, berapa durasi intrinsiknya? Jawaban: 45,0 / 2,25 = 20,0 hari.</p>
   <h4>Batas Cakupan</h4>
-  <p>Perbedaan formal antara horizon partikel, horizon kejadian, dan bola Hubble dibahas ringkas saja (detail pada Buku 36).</p>
+  <p>Tidak memodelkan parameter peregangan intrinsik (stretch) spesifik populasi supernova.</p>
   <h4>Keterkaitan</h4>
-  <p>Menjelaskan interpretasi fisik jarak dan diagram Hubble jauh pada Bab 5 dan Bab 13.</p>
+  <p>Digunakan langsung sebagai argumen pemukul terhadap model tired light di Bab 14B. Sumber rujukan utama: DESI Collaboration, Adame et al. (2025), JCAP 02(2025):021, doi:10.1088/1475-7516/2025/02/021.</p>
   <h4>Kesalahan umum</h4>
-  <p>Menyamakan jarak Hubble $c/H_0$ dengan tepi mutlak alam semesta yang dapat diamati.</p>
-  <p><strong>Sumber:</strong> Davis & Lineweaver (2004), PASA 21, 97; Harrison (1993), ApJ 403, 28.</p>
+  <p>Menganggap foton hanya kehilangan energi saat berjalan tanpa mengalami peregangan laju kedatangan foton per detik.</p>
   </details>
+
   <details>
-  <summary><h3>D. Kesalahan Kalibrasi Klasik 1927–1950-an dan Revolusi Baade–Sandage</h3></summary>
-  <p><strong>Catatan:</strong> Menguraikan bagaimana kesalahan nilai $H_0$ awal terungkap dan diperbaiki.</p>
+  <summary><h3>D. Energi Foton dan Kepadatan Energi Radiasi</h3></summary>
+  <p><strong>Catatan:</strong> Mengapa energi radiasi turun sebagai a^−4 sementara materi hanya a^−3.</p>
   <p><strong>Brief:</strong></p>
   <h4>Tujuan</h4>
-  <p>Pembaca dapat menjelaskan dua sumber galat utama yang membuat $H_0$ klasik $\sim 7\times$ terlalu besar.</p>
+  <p>Pembaca mampu menurunkan hukum peluruhan kepadatan energi radiasi ρ_r ∝ a^−4 dari pengenceran jumlah foton dan penurunan energi per foton.</p>
   <h4>Poin bahasan</h4>
-  <p>Pencampuran Cepheid Populasi I dan bintang W Virginis (Populasi II) oleh Hubble; kerancuan daerah H II dengan bintang terterang pada galaksi jauh; koreksi Walter Baade (1952) yang menggandakan skala jarak; revisi Allan Sandage (1958) menurunkan $H_0$ ke $\sim 75\ \text{km s}^{-1}\text{ Mpc}^{-1}$.</p>
+  <p>Pengenceran volume V ∝ a^3; pergeseran energi E = hc/λ ∝ a^−1; kombinasi menghasilkan ρ_r ∝ a^−4; konsekuensi historis adanya era dominasi radiasi di alam semesta awal.</p>
   <h4>Definisi &amp; notasi</h4>
-  <p>Magnitudo mutlak $M$; modulus jarak $\mu = m - M = 5\log_{10}(D/10\ \text{pc})$; galat titik nol (<em>zero-point offset</em>).</p>
+  <p>ρ_r kepadatan energi radiasi (J m^−3); ρ_m kepadatan massa-energi materi non-relativistik (kg m^−3 atau J m^−3); z_eq pergeseran merah kesetaraan materi-radiasi.</p>
   <h4>Rumus &amp; prosedur</h4>
-  <p>Alur diagnosis galat skala jarak: (1) jika bintang kalibrator lebih terang $\Delta M$ mag daripada asumsi, jarak sebenarnya lebih jauh sebesar faktor $10^{0{,}2\Delta M}$; (2) skala $H_0$ turun dengan faktor kebalikannya $10^{-0{,}2\Delta M}$.</p>
+  <p>ρ_r(a) = ρ_{r,0} a^−4; ρ_m(a) = ρ_{m,0} a^−3; titik kesetaraan 1 + z_eq = Ω_m / Ω_r.</p>
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh: kekeliruan titik nol sebesar $\Delta M = -1{,}5\ \text{mag}$ pada Cepheid Populasi I membuat jarak terestimasi terlalu dekat faktor $10^{-0{,}3} \approx 0{,}50$, sehingga $H_0$ melambung $2\times$ lipat. Latihan: hitung berapa mag kesalahan titik nol yang dibutuhkan untuk menjelaskan faktor $500/70$.</p>
+  <p>Contoh: Dengan Ω_m ≈ 0,315 dan Ω_r ≈ 9,2 × 10^−5 (foton + 3 neutrino relativistik), diperoleh 1 + z_eq = 0,315 / 9,2×10^−5 ≈ 3424 (z_eq ≈ 3423). Latihan: Berapa kali lipat kepadatan energi radiasi pada z = 1000 dibanding hari ini? Jawaban: (1001)^4 ≈ 1,004 × 10^12 kali.</p>
   <h4>Batas Cakupan</h4>
-  <p>Kontroversi modern $H_0 = 50$ vs $100$ (Sandage vs de Vaucouleurs) dibahas sebatas latar historis menuju HST Key Project (Bab 14).</p>
+  <p>Menganggap massa neutrino dapat diabaikan pada era awal z > z_eq.</p>
   <h4>Keterkaitan</h4>
-  <p>Memberi perspektif kritis saat mengevaluasi sistematis ketegangan Hubble modern pada Bab 16.</p>
+  <p>Dasar bagi persamaan Friedmann multikomponen di Bab 6 dan suhu CMB T(z) di Bab 10. Sumber rujukan utama: Planck Collaboration, Aghanim et al. (2020), A&amp;A 641:A6, doi:10.1051/0004-6361/201833910; Fixsen (2009), ApJ 707(2):916–920, doi:10.1088/0004-637X/707/2/916.</p>
   <h4>Kesalahan umum</h4>
-  <p>Menganggap lompatan $H_0$ dari $500$ ke $67$ berarti metode ilmiah gagal, padahal itu adalah perbaikan instrumen dan fisika bintang.</p>
-  <p><strong>Sumber:</strong> Baade (1956), PASP 68, 5; Sandage (1958), ApJ 127, 513; Freedman et al. (2001), ApJ 553, 47.</p>
+  <p>Mengira energi foton yang hilang akibat ekspansi harus tersimpan sebagai panas di suatu tempat tersembunyi, padahal konservasi energi global tidak berlaku dalam ruang-waktu FLRW yang bergantung waktu.</p>
   </details>
+
   <details>
-  <summary><h3>E. Interpretasi Fisis Waktu Hubble $t_H = H_0^{-1}$</h3></summary>
-  <p><strong>Catatan:</strong> Menjelaskan kapan waktu Hubble mendekati usia alam semesta dan kapan menyimpang.</p>
+  <summary><h3>E. Reduksi Spektroskopi dan Koreksi Kerangka Rest-Frame</h3></summary>
+  <p><strong>Catatan:</strong> Prosedur standar koreksi heliosentris dan CMB pada pengukuran z.</p>
   <p><strong>Brief:</strong></p>
   <h4>Tujuan</h4>
-  <p>Pembaca mampu menghitung $t_H$ dalam Gyr dari nilai $H_0$ dalam $\text{km s}^{-1}\text{ Mpc}^{-1}$ dan memahami faktor koreksi dinamika.</p>
+  <p>Pembaca mampu mengubah pergeseran merah heliosentris z_hel ke kerangka diam CMB z_CMB.</p>
   <h4>Poin bahasan</h4>
-  <p>Konversi satuan $1\ \text{Mpc} = 3{,}0857 \times 10^{19}\ \text{km}$ dan $1\ \text{Gyr} = 3{,}1558 \times 10^{16}\ \text{s}$; faktor tak berdimensi $H_0 t_0$; perbandingan model kosong ($t_0 = t_H$), Einstein–de Sitter ($t_0 = \frac{2}{3} t_H$), dan $\Lambda$CDM ($t_0 \approx 0{,}95\,t_H$).</p>
+  <p>Pengukuran kecepatan matahari terhadap CMB (v_⊙ ≈ 369,8 km s^−1); alasan perlunya transformasi kerangka sebelum membandingkan sampel galaksi lintas arah langit.</p>
   <h4>Definisi &amp; notasi</h4>
-  <p>Waktu Hubble $t_H = 1/H_0 \approx 977{,}79 / H_0\ \text{Gyr}$ (dengan $H_0$ dalam $\text{km s}^{-1}\text{ Mpc}^{-1}$).</p>
+  <p>z_hel pergeseran merah relatif terhadap Matahari; z_CMB relatif terhadap dipol CMB; θ sudut antara arah galaksi dan apeks dipol CMB.</p>
   <h4>Rumus &amp; prosedur</h4>
-  <p>Prosedur hitung cepat: (1) bagi $977{,}79$ dengan $H_0$ untuk mendapat $t_H$ dalam Gyr; (2) kalikan dengan faktor koreksi model ($\frac{2}{3}$ untuk EdS, $\approx 0{,}951$ untuk Planck $\Lambda$CDM); (3) bandingkan terhadap usia bintang gugus bola tertua.</p>
+  <p>1 + z_CMB = (1 + z_hel) / (1 + v_⊙ cos θ / c) pada aproksimasi non-relativistik.</p>
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh: untuk Planck $H_0 = 67{,}36$, $t_H = 14{,}52\ \text{Gyr}$, sedangkan usia EdS hanya $9{,}68\ \text{Gyr}$ (terlalu muda terhadap bintang tertua $\sim 13\ \text{Gyr}$) dan $\Lambda$CDM memberi $13{,}80\ \text{Gyr}$. Latihan: hitung $t_H$ dan usia EdS untuk $H_0 = 73{,}17\ \text{km s}^{-1}\text{ Mpc}^{-1}$.</p>
+  <p>Contoh: Untuk galaksi tepat searah apeks dipol (θ = 0°, β = 369,8/299792 = 0,001233) dan z_hel = 0,0500, diperoleh 1 + z_CMB = 1,0500 / 1,001233 = 1,04871 (z_CMB = 0,04871). Latihan: Hitung selisih kecepatan yang ditimbulkan koreksi dipol tersebut; jawaban: c × 0,00129 ≈ 387 km s^−1.</p>
   <h4>Batas Cakupan</h4>
-  <p>Integrasi numerik lengkap usia alam semesta dikerjakan pada Bab 13.</p>
+  <p>Detail pemetaan peta dipol CMB penuh dibahas di Buku 35.</p>
   <h4>Keterkaitan</h4>
-  <p>Menjadi jembatan langsung dari kinematika (Bab 3) ke uji dinamika dan usia kosmik (Bab 12–13).</p>
+  <p>Menjamin presisi kalibrasi z untuk pengukuran H_0 lokal pada Bab 16. Sumber rujukan utama: Planck Collaboration, Aghanim et al. (2020), A&amp;A 641:A6, doi:10.1051/0004-6361/201833910.</p>
   <h4>Kesalahan umum</h4>
-  <p>Menganggap $t_H$ selalu sama persis dengan usia alam semesta tanpa memperhitungkan percepatan atau perlambatan ekspansi.</p>
-  <p><strong>Sumber:</strong> Ryden (2017), Introduction to Cosmology, Bab 6.3; Aghanim et al. (2020), A&A 641, A6.</p>
+  <p>Memakai z_hel mentah pada survei z < 0,05 yang dapat menimbulkan bias sistematis H_0 beberapa persen tergantung arah langit.</p>
   </details>
 </details>
 
 <details>
-<summary><h2>Bab 4: Pergeseran Merah Kosmologis vs Alternatif Non-Ekspansi</h2></summary>
-<p><strong>Catatan:</strong> Menguji secara empiris apakah pergeseran merah galaksi benar-benar berasal dari peregangan ruang atau dapat dijelaskan oleh cahaya lelah (<em>tired light</em>) dan efek lokal.</p>
+<summary><h2>Bab 4: Tangga Jarak Kosmik untuk Mengukur H_0</h2></summary>
+<p><strong>Catatan:</strong> Bab ini memaparkan rantai kalibrasi geometris hingga indikator jarak kosmik jauh yang memungkinkan pengukuran langsung konstanta Hubble.</p>
+
   <details>
-  <summary><h3>A. Membedakan Redshift Kosmologis, Doppler, dan Gravitasi</h3></summary>
-  <p><strong>Catatan:</strong> Menjelaskan kesamaan spektral namun perbedaan asal fisis ketiga mekanisme pergeseran merah.</p>
+  <summary><h3>A. Prinsip Tangga Jarak Tiga Anak Tangga</h3></summary>
+  <p><strong>Catatan:</strong> Memahami propagasi ketidakpastian dari paralaks hingga supernova Ia.</p>
   <p><strong>Brief:</strong></p>
   <h4>Tujuan</h4>
-  <p>Pembaca dapat mengidentifikasi kapan pergeseran frekuensi disebabkan gerak relatif, sumur potensial gravitasi, atau ekspansi metrik.</p>
+  <p>Pembaca mampu memetakan keterkaitan anak tangga geometris, indikator populasi bintang, dan indikator aliran Hubble.</p>
   <h4>Poin bahasan</h4>
-  <p>Rumus Doppler khusus $1+z = \sqrt{(1+\beta)/(1-\beta)}$; redshift gravitasi $1+z \approx (1 - 2GM/rc^2)^{-1/2}$; redshift kosmologis $1+z = a_0/a_e$; perilaku pada skala galaksi vs kosmik.</p>
+  <p>Anak tangga 1: paralaks Gaia, maser NGC 4258, bintang biner gerhana LMC; anak tangga 2: Cepheid, TRGB, JAGB; anak tangga 3: Supernova Ia; propagasi galat sistematis dari bawah ke atas.</p>
   <h4>Definisi &amp; notasi</h4>
-  <p>Kecepatan ternormalisasi $\beta = v/c$; radius Schwarzschild $r_s = 2GM/c^2$.</p>
+  <p>Modulus jarak μ = m − M = 5 log_10(d / 10 pc); galat jarak fraksional σ_d / d ≈ 0,461 σ_μ.</p>
   <h4>Rumus &amp; prosedur</h4>
-  <p>Prosedur klasifikasi: (1) uji apakah pergeseran bergantung pada massa objek (tanda gravitasi); (2) uji apakah spektrum berubah bentuk atau tetap seragam di seluruh langit (isotropi); (3) periksa pelebaran waktu fenomena transien.</p>
+  <p>d [pc] = 10^{(μ + 5)/5}; jika σ_μ = 0,05 mag, maka σ_d/d ≈ (ln 10 / 5) × 0,05 = 0,023 (2,3%).</p>
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh: pada permukaan Matahari redshift gravitasi hanya $z \approx 2{,}1 \times 10^{-6}$, jauh di bawah redshift galaksi jauh ($z \gtrsim 0{,}1$ hingga $z > 10$). Latihan: hitung kecepatan Doppler yang menghasilkan $z = 1{,}0$ dan bandingkan dengan nilai naif $cz = c$.</p>
+  <p>Contoh: Pada LMC (μ = 18,477 mag), d = 10^{23,477/5} = 49.591 pc ≈ 49,6 kpc. Latihan: Hitung galat jarak dalam kpc jika σ_μ = 0,026 mag; jawaban: 0,4605 × 0,026 × 49,6 ≈ 0,59 kpc (1,2%).</p>
   <h4>Batas Cakupan</h4>
-  <p>Efek Sachs–Wolfe terpadu (ISW) hanya disinggung sebagai gangguan minor pada Subbab 4E (detail pada Buku 35).</p>
+  <p>Tidak membahas teknik interferometri radio VLBI maser secara instrumental.</p>
   <h4>Keterkaitan</h4>
-  <p>Menjadi prasyarat bagi uji pelebaran waktu (Subbab 4B) dan falsifikasi <em>tired light</em> (Subbab 4D).</p>
+  <p>Menyiapkan perbandingan SH0ES versus CCHP pada Bab 16. Sumber rujukan utama: Riess et al. (2022), ApJL 934:L7, doi:10.3847/2041-8213/ac5c5b; Freedman et al. (2025), ApJ 985:203, doi:10.3847/1538-4357/adce78.</p>
   <h4>Kesalahan umum</h4>
-  <p>Menganggap redshift kosmologis dapat diturunkan hanya dari efek Doppler relativitas khusus pada ruang datar statis.</p>
-  <p><strong>Sumber:</strong> Harrison (2000), Cosmology: The Science of the Universe, Bab 15; Bunn & Hogg (2009), Am. J. Phys. 77, 688.</p>
+  <p>Menganggap galat pada tiap anak tangga tidak berkorelasi, padahal satu pergeseran kalibrasi jangkar menggeser seluruh nilai H_0 secara sistematis.</p>
   </details>
+
   <details>
-  <summary><h3>B. Uji Pelebaran Waktu Kurva Cahaya Supernova Ia</h3></summary>
-  <p><strong>Catatan:</strong> Membuktikan bahwa laju jam alam semesta jauh benar-benar melambat dengan faktor $(1+z)$.</p>
+  <summary><h3>B. Jangkar Geometris: Paralaks, LMC, dan NGC 4258</h3></summary>
+  <p><strong>Catatan:</strong> Menilai ketepatan jangkar absolut penentu titik nol skala jarak.</p>
   <p><strong>Brief:</strong></p>
   <h4>Tujuan</h4>
-  <p>Pembaca memahami bagaimana lebar kurva cahaya supernova Ia menguji langsung ekspansi ruang.</p>
+  <p>Pembaca mampu membandingkan ketelitian tiga jangkar utama yang digunakan tim SH0ES dan CCHP.</p>
   <h4>Poin bahasan</h4>
-  <p>Fisika standar kurva cahaya SN Ia ($\Delta t_0 = (1+z)\Delta t_e$); hasil observasi Goldhaber et al. (2001) dan Blondin et al. (2008) pada spektra berderet; mengapa mekanisme kehilangan energi foton tanpa ekspansi gagal memperlambat waktu.</p>
+  <p>Paralaks bintang Gaia EDR3/DR3; bintang biner gerhana terpisah (DEB) di LMC; megamaser air di piringan akresi NGC 4258; konvergensi ke ketelitian ~1%.</p>
   <h4>Definisi &amp; notasi</h4>
-  <p>Lebar kurva cahaya istirahat $\Delta t_e$ dan teramati $\Delta t_0$; faktor peregangan waktu $s = (1+z)^b$ (prediksi ekspansi $b = 1$, <em>tired light</em> $b = 0$).</p>
+  <p>Sudut paralaks p (detik busur); jarak d = 1 / p (pc); zero-point offset paralaks Gaia Δϖ.</p>
   <h4>Rumus &amp; prosedur</h4>
-  <p>Langkah pengujian: (1) ukur selang waktu puncak hingga penurunan 1 mag pada kurva cahaya SN Ia di redshift $z$; (2) bagi dengan lebar rata-rata SN Ia lokal ($\Delta t_e$); (3) cocokkan kemiringan $b$ pada plot $\log(\Delta t_0/\Delta t_e)$ vs $\log(1+z)$.</p>
+  <p>Pada NGC 4258, percepatan dan kecepatan orbit Keplerian awan maser memberi jarak sudut-linier D = v^2 / a_c.</p>
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh: supernova Ia pada $z = 1{,}0$ dengan fase evolusi spektral istirahat 20 hari tampak berlangsung 40 hari di Bumi; pada <em>tired light</em> durasi akan tetap 20 hari. Latihan: hitung durasi teramati bagi SN Ia pada $z = 1{,}5$ jika $\Delta t_e = 18$ hari.</p>
+  <p>Contoh: Bintang dengan p = 0,0020″ berjarak d = 500 pc; galat Δp = 0,00002″ memberi galat jarak 1%. Latihan: Hitung jarak galaksi jika d_LMC = 49,59 kpc dan selisih modulus ke NGC 4258 adalah Δμ = 10,92 mag; jawaban: μ_4258 = 18,477 + 10,92 = 29,397 mag (d ≈ 7,58 Mpc).</p>
   <h4>Batas Cakupan</h4>
-  <p>Tidak membahas fisika ledakan katai putih Chandrasekhar maupun kalibrasi warna Phillips (milik Buku 20 dan Buku 40).</p>
+  <p>Tidak membahas mekanisme pemompaan populasi molekul air pada maser astrofisika.</p>
   <h4>Keterkaitan</h4>
-  <p>Melengkapi uji kecerahan permukaan Tolman (Subbab 4C) sebagai pembuktian langsung peregangan ruang.</p>
+  <p>Prasyarat kalibrasi bagi Cepheid, TRGB, dan JAGB di subbab berikutnya dan Bab 16. Sumber rujukan utama: Riess et al. (2022), ApJL 934:L7, doi:10.3847/2041-8213/ac5c5b.</p>
   <h4>Kesalahan umum</h4>
-  <p>Menyimpulkan pelebaran waktu dapat ditiru oleh evolusi intrinsik populasi supernova tanpa menjelaskan kesamaan evolusi spektra harian.</p>
-  <p><strong>Sumber:</strong> Goldhaber et al. (2001), ApJ 558, 359; Blondin et al. (2008), ApJ 682, 724.</p>
+  <p>Menggunakan paralaks Gaia mentah tanpa koreksi pergeseran titik nol (zero-point offset) yang bergantung pada magnitudo dan warna bintang.</p>
   </details>
+
   <details>
-  <summary><h3>C. Uji Kecerahan Permukaan Tolman $(1+z)^{-4}$</h3></summary>
-  <p><strong>Catatan:</strong> Menjelaskan pengujian klasik antara ruang mengembang dan ruang statis ber-redshift.</p>
+  <summary><h3>C. Hukum Periode–Luminositas Leavitt pada Cepheid</h3></summary>
+  <p><strong>Catatan:</strong> Mengkalibrasi lilin standar utama untuk galaksi induk supernova Ia.</p>
   <p><strong>Brief:</strong></p>
   <h4>Tujuan</h4>
-  <p>Pembaca mampu menurunkan faktor $(1+z)^{-4}$ dari energi foton, laju tiba, dan sudut padat.</p>
+  <p>Pembaca mampu menggunakan hubungan Wesenheit bebas-debu bagi bintang Cepheid untuk menentukan modulus jarak galaksi.</p>
   <h4>Poin bahasan</h4>
-  <p>Faktor pengurangan kecerahan permukaan bolometrik $I_0$: $(1+z)^{-1}$ dari energi foton, $(1+z)^{-1}$ dari laju kedatangan foton, dan $(1+z)^{-2}$ dari aberasi sudut padat; prediksi ruang statis <em>tired light</em> hanya $(1+z)^{-1}$.</p>
+  <p>Mekanisme pulsasi radial Cepheid; ketergantungan pada periode P dan metalisitas [Fe/H]; indeks magnitudo Wesenheit W_H untuk menekan pengaruh debu antarbintang.</p>
   <h4>Definisi &amp; notasi</h4>
-  <p>Kecerahan permukaan bolometrik $I$ ($\text{W m}^{-2}\text{ sr}^{-1}$); eksponen Tolman $n$ dalam $I_0 \propto (1+z)^{-n}$.</p>
+  <p>W_H = m_H − R_H (m_V − m_I) (mag); periode pulsasi P (hari); parameter kemiringan b_W dan metalisitas γ_W.</p>
   <h4>Rumus &amp; prosedur</h4>
-  <p>Derivasi 4 langkah: (1) tulis fluks $F = L/(4\pi d_L^2)$; (2) tulis luas sudut objek $\Omega = A/d_A^2$; (3) substitusi $d_L = (1+z)^2 d_A$; (4) peroleh $I_0 = F/\Omega \propto (1+z)^{-4}$.</p>
+  <p>W_H = M_{W,0} + b_W (log_10 P − 1) + γ_W [Fe/H] + μ.</p>
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh: pada $z = 1$, ekspansi memprediksi kecerahan permukaan bolometrik turun faktor $2^4 = 16$ ($3{,}01\ \text{mag}$), sedangkan <em>tired light</em> hanya faktor $2$ ($0{,}75\ \text{mag}$). Latihan: hitung selisih magnitudo antara kedua prediksi pada $z = 3$.</p>
+  <p>Contoh: Untuk P = 10 hari (log_10 P = 1), [Fe/H] = 0, M_{W,0} = −5,90, dan W_H = 25,10 mag, diperoleh μ = 31,00 mag (d = 15,85 Mpc). Latihan: Jika ada dua Cepheid pada galaksi sama dengan [Fe/H] = 0 dan P = 31,62 hari (log P = 1,5) serta b_W = −3,30, berapa nilai W_H yang diharapkan? Jawaban: 31,00 − 5,90 − 1,65 = 23,45 mag.</p>
   <h4>Batas Cakupan</h4>
-  <p>Koreksi evolusi luminositas galaksi (K-correction dan evolusi bintang pasif) harus diperhitungkan saat membandingkan data HST/JWST.</p>
+  <p>Tidak membahas efek crowding piksel HST secara rinci (diulas di Bab 16B).</p>
   <h4>Keterkaitan</h4>
-  <p>Bergantung pada dualitas jarak Etherington yang diulas lebih formal pada Bab 13.</p>
+  <p>Digunakan untuk mengkalibrasi 42 supernova Ia dalam survei SH0ES 2022. Sumber rujukan utama: Riess et al. (2022), ApJL 934:L7, doi:10.3847/2041-8213/ac5c5b.</p>
   <h4>Kesalahan umum</h4>
-  <p>Lupa memperhitungkan bahwa galaksi pada $z > 1$ lebih muda dan memiliki populasi bintang lebih terang sehingga perlu koreksi evolusi.</p>
-  <p><strong>Sumber:</strong> Tolman (1930), PNAS 16, 511; Lubin & Sandage (2001), AJ 122, 1084.</p>
+  <p>Mengabaikan koreksi metalisitas γ_W [Fe/H] saat berpindah dari galaksi LMC miskin logam ke galaksi spiral kaya logam.</p>
   </details>
+
   <details>
-  <summary><h3>D. Falsifikasi Hipotesis <em>Tired Light</em> (Zwicky 1929)</h3></summary>
-  <p><strong>Catatan:</strong> Menunjukkan empat uji independen yang menggugurkan hipotesis kehilangan energi foton di ruang statis.</p>
+  <summary><h3>D. Supernova Tipe Ia sebagai Indikator Kosmologis</h3></summary>
+  <p><strong>Catatan:</strong> Standarisasi luminositas ledakan katai putih di batas Chandrasekhar.</p>
   <p><strong>Brief:</strong></p>
   <h4>Tujuan</h4>
-  <p>Pembaca dapat menguraikan minimal tiga bukti observasional yang secara tegas menolak model <em>tired light</em>.</p>
+  <p>Pembaca mampu menjelaskan hubungan lebar-luminositas Phillips dan menghitung H_0 dari magnitudo puncak supernova Ia.</p>
   <h4>Poin bahasan</h4>
-  <p>Usulan Fritz Zwicky (1929) tentang hamburan gravitasi foton; kegagalan menjelaskan: (1) pelebaran waktu SN Ia; (2) uji Tolman $(1+z)^{-4}$; (3) kekaburan citra galaksi jauh akibat hamburan; (4) bentuk spektrum benda hitam sempurna CMB.</p>
+  <p>Kesesuaian supernova Ia hingga jarak ratusan Mpc; koreksi lebar kurva cahaya dan warna debu; batas atas presisi akibat dispersi intrinsik ~0,12–0,15 mag.</p>
   <h4>Definisi &amp; notasi</h4>
-  <p>Koefisien redaman energi $dE/dr = -(\alpha/c)E$; pelebaran sudut hamburan $\Delta\theta$.</p>
+  <p>Magnitudo absolut puncak terkalibrasi M_B^0 ≈ −19,25 mag (SH0ES); intercept diagram Hubble a_B.</p>
   <h4>Rumus &amp; prosedur</h4>
-  <p>Daftar uji falsifikasi: (1) periksa ketajaman citra sudut galaksi jauh (hamburan akan mengaburkan citra); (2) periksa pelestarian distribusi Planck saat energi berkurang tanpa mengurangi jumlah foton; (3) uji rasio waktu SN Ia.</p>
+  <p>log_10 H_0 = (M_B^0 + 5 a_B + 25) / 5.</p>
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh: jika foton kehilangan energi faktor $(1+z)$ tetapi kerapatan jumlah foton $n_\gamma$ tidak ikut turun faktor $(1+z)^3$, maka spektrum CMB akan menyimpang parah dari fungsi benda hitam Planck (memiliki potensial kimia $\mu \neq 0$). Latihan: bandingkan jumlah prediksi gugur antara <em>tired light</em> dan FLRW.</p>
+  <p>Contoh: Dengan M_B^0 = −19,253 dan a_B = 0,71415, diperoleh log_10 H_0 = (−19,253 + 3,57075 + 25)/5 = 1,86355 → H_0 = 73,04 km s^−1 Mpc^−1. Latihan: Jika M_B^0 bergeser lebih redup sebesar +0,10 mag (menjadi −19,153), berapa nilai H_0 baru? Jawaban: log_10 H_0 = 1,88355 → H_0 = 76,48 km s^−1 Mpc^−1 (naik ~4,7%).</p>
   <h4>Batas Cakupan</h4>
-  <p>Tidak membahas varian spekulatif baru yang belum lolos uji presisi spektrum CMB FIRAS.</p>
+  <p>Fisika hidro-nuklir pembakaran karbon-oksigen katai putih tidak diturunkan di sini.</p>
   <h4>Keterkaitan</h4>
-  <p>Menyiapkan transisi dari validasi mekanisme redshift ke penyajian Pilar Pertama secara penuh di Bab 5.</p>
+  <p>Menghubungkan tangga jarak lokal ke pengukuran H_0 pada Bab 16. Sumber rujukan utama: Riess et al. (2022), ApJL 934:L7, doi:10.3847/2041-8213/ac5c5b; Freedman et al. (2025), ApJ 985:203, doi:10.3847/1538-4357/adce78.</p>
   <h4>Kesalahan umum</h4>
-  <p>Menganggap ketidaksepakatan nilai $H_0$ modern (Bab 16) sebagai celah bagi kembalinya hipotesis <em>tired light</em>.</p>
-  <p><strong>Sumber:</strong> Zwicky (1929), PNAS 15, 773; Wright (2008), Cosmology Tutorial; Lerner et al. (2014), IJMPD 23, 1450058.</p>
+  <p>Menganggap seluruh supernova Ia memiliki kecerlangan identik tanpa koreksi laju redup (stretch) dan warna.</p>
   </details>
+
   <details>
-  <summary><h3>E. Efek Sekunder Pergeseran Merah: Gerak Lokal dan Gravitasi Lemah</h3></summary>
-  <p><strong>Catatan:</strong> Memastikan kejelasan antara sinyal ekspansi global dan gangguan kecil di sepanjang garis pandang.</p>
+  <summary><h3>E. Anggaran Ketidakpastian dan Korelasi Sistematika</h3></summary>
+  <p><strong>Catatan:</strong> Menghitung galat total H_0 secara kuadratur.</p>
   <p><strong>Brief:</strong></p>
   <h4>Tujuan</h4>
-  <p>Pembaca dapat memperkirakan orde magnitudo gangguan redshift akibat gerak khusus gugus dan sumur gravitasi.</p>
+  <p>Pembaca mampu menggabungkan ketidakpastian statistik dan sistematis tangga jarak dalam bentuk tabel anggaran galat.</p>
   <h4>Poin bahasan</h4>
-  <p>Kecepatan khusus tipikal $v_{\text{pec}} \sim 300$–$600\ \text{km/s}$ ($\Delta z \sim 0{,}001$–$0{,}002$); redshift gravitasi di pusat gugus galaksi ($\Delta z \sim 10^{-5}$); pembersihan data survei.</p>
+  <p>Sumber galat utama: jangkar (~0,7%), fotometri/crowding Cepheid (~0,5%), sampel kalibrator SN Ia (~0,7%), aliran Hubble (~0,3%); mengapa penambahan sampel SN Ia tidak menghilangkan bias jangkar.</p>
   <h4>Definisi &amp; notasi</h4>
-  <p>Redshift teramati $1+z_{\text{obs}} = (1+z_{\text{cos}})(1+z_{\text{pec}})(1+z_{\text{grav}})$.</p>
+  <p>σ_tot = √(σ_stat^2 + σ_sys^2); kontribusi varians fraksional f_i = σ_i^2 / σ_tot^2.</p>
   <h4>Rumus &amp; prosedur</h4>
-  <p>Prosedur koreksi orde pertama: (1) ubah $z_{\text{obs}}$ ke kerangka istirahat CMB; (2) untuk galaksi $z < 0{,}05$, terapkan model aliran kecepatan khusus; (3) abaikan $z_{\text{grav}}$ untuk galaksi lapangan normal.</p>
+  <p>Propagasi galat relatif: (σ_{H_0}/H_0)^2 = (σ_jangkar/d)^2 + (σ_kalibrasi)^2 + (σ_SN)^2 + (σ_aliran)^2.</p>
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh: galaksi berjarak $10\ \text{Mpc}$ memiliki $z_{\text{cos}} \approx 0{,}0022$, sebanding dengan gangguan $v_{\text{pec}} = 300\ \text{km/s}$ ($\Delta z = 0{,}001$), menghasilkan ketidakpastian jarak $\sim 45\%$. Latihan: tentukan redshift minimum agar $v_{\text{pec}} = 300\ \text{km/s}$ menyumbang galat $< 5\%$.</p>
+  <p>Contoh: Empat komponen galat relatif 0,8%, 0,6%, 0,9%, dan 0,4% menghasilkan √(0,64 + 0,36 + 0,81 + 0,16)% = √1,97% = 1,40%. Latihan: Berapa H_0 ± σ jika H_0 = 73,0 km s^−1 Mpc^−1 dan galat relatif total 1,40%? Jawaban: 73,0 ± 1,02 km s^−1 Mpc^−1.</p>
   <h4>Batas Cakupan</h4>
-  <p>Efek Sachs–Wolfe terpadu (ISW) pada anisotropi CMB dipelajari khusus pada Buku 35.</p>
+  <p>Analisis matriks kovarians penuh antar galaksi diserahkan ke literatur teknis SH0ES.</p>
   <h4>Keterkaitan</h4>
-  <p>Langsung diterapkan dalam pembersihan sampel diagram Hubble pada Bab 5.</p>
+  <p>Menjadi alat kritik sistematis terhadap perbedaan SH0ES dan CCHP di Bab 17. Sumber rujukan utama: Riess et al. (2022), ApJL 934:L7, doi:10.3847/2041-8213/ac5c5b; Freedman et al. (2025), ApJ 985:203, doi:10.3847/1538-4357/adce78.</p>
   <h4>Kesalahan umum</h4>
-  <p>Mengabaikan koreksi kerangka CMB saat menganalisis galaksi-galaksi berjarak $< 50\ \text{Mpc}$.</p>
-  <p><strong>Sumber:</strong> Davis & Scrimgeour (2014), MNRAS 442, 1117; Wojtak et al. (2011), Nature 477, 567.</p>
+  <p>Hanya mengutip galat statistik kecil sambil mengabaikan komponen sistematis jangkar atau efek populasi bintang.</p>
   </details>
 </details>
 
 <details>
-<summary><h2>Bab 5: Pilar Pertama — Bukti Observasional Ekspansi Alam Semesta</h2></summary>
-<p><strong>Catatan:</strong> Menghimpun bukti empiris modern bahwa seluruh ruang berskala besar sedang memuai secara seragam dan isotrop.</p>
+<summary><h2>Bab 5: Prinsip Kosmologis dan Metrik FLRW</h2></summary>
+<p><strong>Catatan:</strong> Bab ini memperkenalkan dasar geometris model Big Bang: asumsi homogenitas dan isotropi skala besar serta batasan berlakunya metrik Friedmann–Lemaître–Robertson–Walker.</p>
+
   <details>
-  <summary><h3>A. Diagram Hubble dari Galaksi Dekat hingga Supernova Ia Jauh</h3></summary>
-  <p><strong>Catatan:</strong> Memetakan konsistensi relasi jarak-redshift lintas lebih dari tiga orde magnitudo jarak.</p>
+  <summary><h3>A. Homogenitas, Isotropi, dan Skala Perata-rataan</h3></summary>
+  <p><strong>Catatan:</strong> Menetapkan pada skala ruang mana Prinsip Kosmologis mulai berlaku.</p>
   <p><strong>Brief:</strong></p>
   <h4>Tujuan</h4>
-  <p>Pembaca mampu membaca diagram Hubble modern dalam bentuk modulus jarak $\mu$ vs $z$ dan mengenali domain linear maupun non-linear.</p>
+  <p>Pembaca mampu membedakan sifat homogen dan isotropi serta mengidentifikasi skala transisi kosmik (~100–300 Mpc).</p>
   <h4>Poin bahasan</h4>
-  <p>Transisi dari sampel lokal Cepheid ($D < 40\ \text{Mpc}$), galaksi survei aliran Hubble ($0{,}02 < z < 0{,}1$), hingga sampel SN Ia Pantheon+ ($z$ hingga $\sim 2{,}3$); sebaran residu intrinsik SN Ia $\sim 0{,}15\ \text{mag}$.</p>
+  <p>Contoh ruang homogen tapi tak isotropi; ruang isotropi di satu titik tapi tak homogen; struktur filamen dan void di bawah 100 Mpc; konfirmasi isotropi dari CMB (ΔT/T ~ 10^−5) dan survei galaksi.</p>
   <h4>Definisi &amp; notasi</h4>
-  <p>Modulus jarak $\mu = 5\log_{10}(d_L/\text{Mpc}) + 25$; dispersi residu $\sigma_\mu$.</p>
+  <p>Skala homogenitas R_hom ≈ 100–150 h^−1 Mpc; fluktuasi densitas fraksional δρ/ρ.</p>
   <h4>Rumus &amp; prosedur</h4>
-  <p>Prosedur baca diagram: (1) periksa kemiringan pada $z < 0{,}05$ yang mengunci nilai $H_0$; (2) periksa kelengkungan pada $0{,}2 < z < 1{,}0$ yang sensitif terhadap $\Omega_m$ dan $\Omega_\Lambda$; (3) evaluasi residu terhadap kurva model.</p>
+  <p>Prinsip Kosmologis berlaku bila untuk setiap bola berjari-jari R > R_hom, simpangan baku rata-rata kontras densitas memenuhi σ(R) ≪ 1.</p>
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh: kenaikan faktor 10 dalam jarak (misalnya dari $100\ \text{Mpc}$ ke $1.000\ \text{Mpc}$) meningkatkan $\mu$ tepat sebesar $5\ \text{mag}$ (dari $\mu = 35$ ke $\mu = 40$). Latihan: hitung modulus jarak untuk galaksi pada $d_L = 400\ \text{Mpc}$.</p>
+  <p>Contoh: Pada R = 10 h^−1 Mpc, σ(R) ≈ 0,8 (sangat tak homogen); pada R = 200 h^−1 Mpc, σ(R) ≈ 0,03. Latihan: Mengapa klaster galaksi (R ~ 5 Mpc) tidak melanggar Prinsip Kosmologis? Jawaban: Karena prinsip itu hanya berlaku pada skala rata-rata di atas ~100–300 Mpc.</p>
   <h4>Batas Cakupan</h4>
-  <p>Kalibrasi warna, peregangan (<em>stretch</em>), dan ketergantungan massa galaksi inang SN Ia dibahas rinci pada Buku 40.</p>
+  <p>Tidak menurunkan statistik fungsi korelasi dua-titik galaksi ξ(r).</p>
   <h4>Keterkaitan</h4>
-  <p>Menjadi bukti inti Pilar Pertama yang nanti diadu dengan inferensi semesta awal pada Bab 14–16.</p>
+  <p>Mendasari penulisan metrik FLRW di subbab B dan dinamika Friedmann di Bab 6. Sumber rujukan utama: Planck Collaboration, Aghanim et al. (2020), A&amp;A 641:A6, doi:10.1051/0004-6361/201833910.</p>
   <h4>Kesalahan umum</h4>
-  <p>Menafsirkan kelengkungan diagram $\mu(z)$ pada $z > 0{,}5$ sebagai bukti ekspansi berhenti, padahal justru menandai percepatan.</p>
-  <p><strong>Sumber:</strong> Brout et al. (2022), ApJ 938, 110; Riess et al. (2022), ApJ 934, L7.</p>
+  <p>Menganggap alam semesta harus rata sempurna di skala planet atau galaksi agar metrik FLRW sah digunakan.</p>
   </details>
+
   <details>
-  <summary><h3>B. Uji Isotropi Ekspansi pada Berbagai Arah Langit</h3></summary>
-  <p><strong>Catatan:</strong> Memastikan laju ekspansi $H_0$ sama ke segala arah dalam batas ketidakpastian.</p>
+  <summary><h3>B. Bentuk Umum Metrik FLRW dan Kelengkungan Spasial k</h3></summary>
+  <p><strong>Catatan:</strong> Memahami arti fisis ketiga geometri tiga dimensi berkecepatan seragam.</p>
   <p><strong>Brief:</strong></p>
   <h4>Tujuan</h4>
-  <p>Pembaca memahami bagaimana membagi langit menjadi belahan atau kuadran untuk menguji arah istimewa pada ekspansi.</p>
+  <p>Pembaca mampu membaca elemen garis FLRW dan membedakan ruang tertutup (k = +1), datar (k = 0), dan terbuka (k = −1).</p>
   <h4>Poin bahasan</h4>
-  <p>Pemetaan residu diagram Hubble SN Ia dan gugus sinar-X pada koordinat galaktik; keterbatasan amplitudo dipol/kuadrupol ekspansi (biasanya $< 1$–$2\%$ setelah koreksi gerak lokal); implikasi terhadap Prinsip Kosmologis.</p>
+  <p>Koordinat komoving (r, θ, φ) versus jarak tepat; faktor skala a(t); tiga nilai indeks kelengkungan k; sifat ruang datar tanpa batas.</p>
   <h4>Definisi &amp; notasi</h4>
-  <p>Anisotropi relatif $\Delta H_0 / \bar{H}_0$; vektor dipol arah gerak $\mathbf{v}_\odot$.</p>
+  <p>ds^2 = −c^2 dt^2 + a^2(t) [dr^2 / (1 − k r^2) + r^2 (dθ^2 + sin^2 θ dφ^2)].</p>
   <h4>Rumus &amp; prosedur</h4>
-  <p>Prosedur pengujian: (1) kurangi gerak Matahari terhadap kerangka CMB; (2) bagi sampel SN Ia menurut hemisfer; (3) uji selisih $\bar{H}_{0,1} - \bar{H}_{0,2}$ terhadap nol dengan uji-t atau $\chi^2$.</p>
+  <p>Untuk ruang datar (k = 0), elemen garis tereduksi menjadi ds^2 = −c^2 dt^2 + a^2(t) (dr^2 + r^2 dΩ^2) dengan keliling lingkaran tepat 2π a(t) r.</p>
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh: jika gerak lokal $370\ \text{km/s}$ tidak dikoreksi pada galaksi $z = 0{,}01$ ($cz \approx 3.000\ \text{km/s}$), akan muncul dipol palsu sebesar $\pm 12\%$ di $H_0$. Latihan: hitung dipol palsu yang sama jika sampel dibatasi pada $z \ge 0{,}05$.</p>
+  <p>Contoh: Pada ruang tertutup (k = +1), sudut dalam segitiga kosmik besar berjumlah > 180°, dan keliling lingkaran kurang dari 2π r_p. Latihan: Tentukan tanda k jika pengamatan gabungan CMB+BAO menunjukkan Ω_k = −0,001 ± 0,002; jawaban: Konsisten dengan k = 0 (datar) di dalam 0,5σ.</p>
   <h4>Batas Cakupan</h4>
-  <p>Pembahasan dipol anisotropi suhu CMB secara teknis diserahkan ke Buku 35.</p>
+  <p>Derivasi tensor kelengkungan Riemann dan persamaan Einstein penuh diserahkan ke Buku 48.</p>
   <h4>Keterkaitan</h4>
-  <p>Meneguhkan validitas asumsi isotropi metrik FLRW (Bab 2A) secara langsung dari data galaksi.</p>
+  <p>Digunakan langsung untuk menghitung jarak kosmologis di Bab 8. Sumber rujukan utama: Planck Collaboration, Aghanim et al. (2020), A&amp;A 641:A6, doi:10.1051/0004-6361/201833910; DESI Collaboration, Adame et al. (2025), JCAP 02(2025):021, doi:10.1088/1475-7516/2025/02/021.</p>
   <h4>Kesalahan umum</h4>
-  <p>Menyamakan dipol gerak tata surya dengan pelanggaran isotropi ruang-waktu intrinsik.</p>
-  <p><strong>Sumber:</strong> Colin et al. (2019), A&A 631, L13; Migkas et al. (2020), A&A 636, A15.</p>
+  <p>Mengira k = 0 berarti alam semesta berbentuk bidang datar dua dimensi, bukan ruang tiga dimensi bergeometri Euklides.</p>
   </details>
+
   <details>
-  <summary><h3>C. Konfirmasi Kecepatan Resesi di Luar Grup Lokal</h3></summary>
-  <p><strong>Catatan:</strong> Menjelaskan batas bawah skala jarak agar aliran Hubble mendominasi.</p>
+  <summary><h3>C. Koordinat Komoving dan Waktu Kosmik</h3></summary>
+  <p><strong>Catatan:</strong> Memisahkan pemuaian koordinat ruang dari gerak fisik lokal.</p>
   <p><strong>Brief:</strong></p>
   <h4>Tujuan</h4>
-  <p>Pembaca dapat membedakan sistem terikat gravitasi (Grup Lokal, gugus Virgo) dari galaksi aliran Hubble bebas.</p>
+  <p>Pembaca mampu mengonversi jarak komoving menjadi jarak tepat pada sebarang pergeseran merah z.</p>
   <h4>Poin bahasan</h4>
-  <p>Jari-jari putar-balik (<em>turnaround</em>) Grup Lokal $\sim 1\ \text{Mpc}$; gangguan tarikan gravitasi gugus Virgo ($\sim 16{,}5\ \text{Mpc}$, kecepatan jatuh $\sim 200$–$300\ \text{km/s}$); transisi ke aliran Hubble murni pada $D \gtrsim 40$–$60\ \text{Mpc}$.</p>
+  <p>Pengamat fundamental yang diam relatif terhadap fluida kosmik; makna waktu kosmik seragam t; hubungan jarak tepat D_p(t) = a(t) χ.</p>
   <h4>Definisi &amp; notasi</h4>
-  <p>Kecepatan jatuh (*infall velocity*) $v_{\text{infall}}$; galat relatif gerak khusus $v_{\text{pec}}/(H_0 D)$.</p>
+  <p>χ jarak komoving (Mpc); D_p(t) jarak tepat (Mpc); t waktu kosmik (Gyr).</p>
   <h4>Rumus &amp; prosedur</h4>
-  <p>Prosedur seleksi sampel: (1) buang seluruh anggota Grup Lokal ($D < 1{,}5\ \text{Mpc}$); (2) gunakan peta medan kecepatan 3D untuk mengoreksi aliran menuju Virgo dan Great Attractor; (3) batasi regresi utama pada $z \ge 0{,}023$ ($D \gtrsim 100\ \text{Mpc}$).</p>
+  <p>D_p(z) = a(z) χ(z) = χ(z) / (1 + z).</p>
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh: pada $D = 100\ \text{Mpc}$, kecepatan resesi $H_0 D \approx 6.736\ \text{km/s}$ sehingga gerak khusus acak $300\ \text{km/s}$ hanya menyumbang $\sim 4{,}5\%$ galat per galaksi (dan turun sebagai $1/\sqrt{N}$ untuk sampel besar). Latihan: hitung $N$ galaksi agar galat rata-rata turun di bawah $0{,}5\%$.</p>
+  <p>Contoh: Jika sebuah galaksi pada z = 3 berada di jarak komoving χ = 6400 Mpc, maka jarak tepatnya saat cahaya dipancarkan adalah D_p(t_emit) = 6400 / 4 = 1600 Mpc. Latihan: Berapa jarak tepat galaksi tersebut saat ini (z = 0)? Jawaban: 6400 Mpc (4 kali lipat lebih jauh).</p>
   <h4>Batas Cakupan</h4>
-  <p>Dinamika internal gugus galaksi dan profil massa Virgo dibahas di Buku 30.</p>
+  <p>Hanya berlaku bagi pengamat dengan kecepatan pekuliar nol terhadap kerangka CMB.</p>
   <h4>Keterkaitan</h4>
-  <p>Menyiapkan pembaca memahami strategi pemilihan sampel <em>Hubble flow</em> pada proyek SH0ES (Bab 14).</p>
+  <p>Menyiapkan definisi jarak luminositas dan jarak diameter sudut di Bab 8. Sumber rujukan utama: Planck Collaboration, Aghanim et al. (2020), A&amp;A 641:A6, doi:10.1051/0004-6361/201833910.</p>
   <h4>Kesalahan umum</h4>
-  <p>Mengukur $H_0$ dari beberapa galaksi dekat saja tanpa mengoreksi aliran gravitasi lokal.</p>
-  <p><strong>Sumber:</strong> Riess et al. (2016), ApJ 826, 56; Carrick et al. (2015), MNRAS 450, 317.</p>
+  <p>Menganggap cahaya menempuh jarak tepat awal 1600 Mpc sehingga waktu tempuhnya hanya 5,2 Gyr; nyatanya ruang terus memuai selama perjalanan cahaya.</p>
   </details>
+
   <details>
-  <summary><h3>D. Koreksi Aliran Khusus (<em>Peculiar Velocity</em>) dalam Analisis Modern</h3></summary>
-  <p><strong>Catatan:</strong> Menguraikan teknik modern memisahkan sinyal ekspansi dari tarikan massa lokal.</p>
+  <summary><h3>D. Batasan dan Anomali Pengujian Prinsip Kosmologis</h3></summary>
+  <p><strong>Catatan:</strong> Mengevaluasi struktur berskala gigaparsek dan uji dipol kuasar.</p>
   <p><strong>Brief:</strong></p>
   <h4>Tujuan</h4>
-  <p>Pembaca memahami sumber fisik kecepatan khusus dan pengaruhnya pada ketidakpastian $H_0$ lokal.</p>
+  <p>Pembaca mampu merangkum batas validitas empiris metrik FLRW dan mengidentifikasi klaim anomali terkini.</p>
   <h4>Poin bahasan</h4>
-  <p>Model medan kecepatan dari survei redshift (seperti 2M++ dan Cosmicflows); koreksi gerak pengamat; dampak <em>bulk flow</em> skala $100\ \text{Mpc}$ terhadap estimasi $H_0$ lokal (~0,3–0,5% sistematis).</p>
+  <p>Keberadaan struktur superbesar (seperti <em>Sloan Great Wall</em>); uji kesesuaian dipol CMB terhadap dipol radio/quasar (Ellis–Baldwin test); mengapa anomali kecil tidak serta-merta meruntuhkan FLRW orde nol.</p>
   <h4>Definisi &amp; notasi</h4>
-  <p>Kecepatan aliran curah (*bulk flow*) $\mathbf{v}_{\text{bulk}}$; matriks kovarians kecepatan khusus $C_{ij}^{\text{pv}}$.</p>
+  <p>Dipol CMB v ≈ 369,8 km s^−1; batas atas kelengkungan |Ω_k| < 0,004 (95%).</p>
   <h4>Rumus &amp; prosedur</h4>
-  <p>Prosedur koreksi: (1) rekonstruksi medan densitas $\delta(\mathbf{r})$ dari katalog galaksi; (2) hitung medan kecepatan linear $\mathbf{v}(\mathbf{r}) \propto f \nabla^{-1}\delta$; (3) kurangi proyeksi $\mathbf{v}\cdot\hat{\mathbf{r}}$ dari redshift teramati.</p>
+  <p>Uji Ellis–Baldwin memprediksi amplitudo dipol jumlah sumber radio/quasar D = [2 + x(1 + α)] (v / c), dengan x kemiringan fungsi fluks dan α indeks spektral.</p>
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh: ketidakpastian sisa $v_{\text{pec}} \approx 250\ \text{km/s}$ untuk satu supernova pada $z = 0{,}03$ ($cz = 9.000\ \text{km/s}$) menyumbang dispersi magnitudo $\sigma_\mu \approx 5/\ln(10) \times (250/9000) \approx 0{,}06\ \text{mag}$. Latihan: hitung $\sigma_\mu$ serupa pada $z = 0{,}01$.</p>
+  <p>Contoh: Untuk v = 370 km s^−1 (v/c = 0,00123), x = 1, dan α = 0,75, dipol yang diharapkan D = 3,75 × 0,00123 = 0,0046 (0,46%). Latihan: Jika pengukuran dipol quasar menemukan nilai 0,0092 (2 kali lipat), berapa kecepatan inferensi semunya? Jawaban: ~740 km s^−1 (sinyal ketegangan yang sedang aktif diteliti).</p>
   <h4>Batas Cakupan</h4>
-  <p>Algoritma rekonstruksi Poisson 3D secara matematis tidak dibahas pada buku ini.</p>
+  <p>Model alam semesta tak homogen penuh (Lemaître–Tolman–Bondi) hanya disinggung sebagai pembanding.</p>
   <h4>Keterkaitan</h4>
-  <p>Menjadi salah satu alat utama dalam menguji hipotesis <em>Hubble bubble</em> pada Bab 16C.</p>
+  <p>Memperkuat evaluasi kritis batas asumsi FLRW di Bab 17. Sumber rujukan utama: Planck Collaboration, Aghanim et al. (2020), A&amp;A 641:A6, doi:10.1051/0004-6361/201833910.</p>
   <h4>Kesalahan umum</h4>
-  <p>Menganggap residu kecil kecepatan khusus dapat membuat $H_0$ turun dari $73$ ke $67$ tanpa melanggar batas fluktuasi $\Lambda$CDM.</p>
-  <p><strong>Sumber:</strong> Peterson et al. (2022), ApJ 938, 112; Kenworthy et al. (2019), ApJ 875, 145.</p>
+  <p>Mengabaikan keberadaan galat seleksi langit dan kalibrasi magnitudo saat menafsirkan anomali dipol katalog ekstragalaktik.</p>
   </details>
+
   <details>
-  <summary><h3>E. Ekspansi sebagai Syarat Perlu (Bukan Cukup) bagi Big Bang Panas</h3></summary>
-  <p><strong>Catatan:</strong> Menutup Pilar Pertama dengan penegasan logis tentang apa yang sudah dan belum dibuktikan ekspansi.</p>
+  <summary><h3>E. Fluida Kosmik Sempurna dan Persamaan Keadaan w</h3></summary>
+  <p><strong>Catatan:</strong> Mendeskripsikan isi alam semesta dengan dua besaran termodinamika makroskopik.</p>
   <p><strong>Brief:</strong></p>
   <h4>Tujuan</h4>
-  <p>Pembaca dapat menjelaskan mengapa ekspansi membuka kemungkinan Big Bang Panas sekaligus menyisakan ruang bagi model <em>steady-state</em> sebelum 1965.</p>
+  <p>Pembaca mampu menentukan evolusi kepadatan energi ρ(a) untuk sebarang nilai parameter persamaan keadaan w.</p>
   <h4>Poin bahasan</h4>
-  <p>Pembalikan waktu dari ekspansi mengisyaratkan masa lalu lebih rapat; perbedaan antara kerapatan tinggi (ekspansi murni) vs suhu tinggi (membutuhkan bukti radiasi relik dan nukleosintesis); peta jalan ke Pilar Kedua.</p>
+  <p>Definisi tekanan isotropik P dan kepadatan energi ρ; nilai w = 0 (materi), w = 1/3 (radiasi), dan w = −1 (konstanta kosmologi Λ).</p>
   <h4>Definisi &amp; notasi</h4>
-  <p>Implikasi logis $P \Rightarrow Q$ (Big Bang Panas $\Rightarrow$ ekspansi) vs kesalahan pembalikan $Q \Rightarrow P$.</p>
+  <p>w = P / (ρ c^2) (tak berdimensi); persamaan kontinuitas fluida.</p>
   <h4>Rumus &amp; prosedur</h4>
-  <p>Uji logika: (1) daftarkan semua teori yang kompatibel dengan $v = H_0 D$ (Big Bang Panas, Big Bang Dingin, <em>steady-state</em>); (2) tentukan prediksi tambahan yang membedakan ketiganya (radiasi latar dan unsur ringan).</p>
+  <p>Integrasi dρ/da = −3(1 + w) ρ/a menghasilkan ρ(a) = ρ_0 a^{−3(1+w)}.</p>
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh: model <em>steady-state</em> tahun 1948 sepenuhnya menerima ekspansi Hubble namun menolak suhu masa lalu yang lebih tinggi dengan mencipta materi baru terus-menerus. Latihan: sebutkan satu bukti dari Bab 6 atau Bab 8 yang langsung memisahkan Big Bang Panas dari Big Bang Dingin.</p>
+  <p>Contoh: Untuk radiasi (w = 1/3), eksponen adalah −3(4/3) = −4 sehingga ρ ∝ a^−4; untuk Λ (w = −1), eksponen 0 sehingga ρ = konstan. Latihan: Tentukan hukum peluruhan kepadatan energi jika w = −2/3 (dinding domain); jawaban: ρ ∝ a^−1.</p>
   <h4>Batas Cakupan</h4>
-  <p>Pengujian detail terhadap model <em>steady-state</em> disajikan pada Bab 10–11.</p>
+  <p>Tidak membahas fluida dengan viskositas curah (bulk viscosity) atau interaksi antar komponen gelap.</p>
   <h4>Keterkaitan</h4>
-  <p>Mengarahkan pembaca langsung menuju Pilar Kedua (CMB sebagai gema termal) pada Bab 6.</p>
+  <p>Prasyarat langsung untuk menurunkan persamaan Friedmann dan percepatan kosmik di Bab 6. Sumber rujukan utama: Planck Collaboration, Aghanim et al. (2020), A&amp;A 641:A6, doi:10.1051/0004-6361/201833910; DESI Collaboration, Adame et al. (2025), JCAP 02(2025):021, doi:10.1088/1475-7516/2025/02/021.</p>
   <h4>Kesalahan umum</h4>
-  <p>Melompat pada kesimpulan bahwa hukum Hubble saja sudah menggugurkan seluruh kosmologi alternatif.</p>
-  <p><strong>Sumber:</strong> Kragh (1999), Cosmology and Controversy; Weinberg (1972), Gravitation and Cosmology, Bab 14.</p>
+  <p>Menyamakan tekanan negatif energi gelap dengan gaya hisap ruang kosong; nyatanya dalam relativitas umum tekanan negatif menghasilkan gravitasi tolak.</p>
   </details>
 </details>
 
 <details>
-<summary><h2>Bab 6: Pilar Kedua — Latar Gelombang Mikro Kosmik sebagai Gema Termal</h2></summary>
-<p><strong>Catatan:</strong> Membahas CMB secara ketat sebagai pilar bukti eksistensi fase panas-rapat masa lalu, terpisah dari analisis peta anisotropi di Buku 35.</p>
+<summary><h2>Bab 6: Persamaan Friedmann dan Dinamika Faktor Skala</h2></summary>
+<p><strong>Catatan:</strong> Bab ini menyajikan persamaan gerak utama alam semesta FLRW dan solusi analitik untuk era radiasi, materi, dan energi gelap.</p>
+
   <details>
-  <summary><h3>A. Prediksi Radiasi Relik oleh Alpher, Herman, dan Gamow (1948)</h3></summary>
-  <p><strong>Catatan:</strong> Melacak prediksi kuantitatif radiasi termal purba jauh sebelum terdeteksi secara instrumen.</p>
+  <summary><h3>A. Persamaan Friedmann Pertama dan Kepadatan Kritis</h3></summary>
+  <p><strong>Catatan:</strong> Menghubungkan laju ekspansi H(t) dengan kandungan energi total dan kelengkungan.</p>
   <p><strong>Brief:</strong></p>
   <h4>Tujuan</h4>
-  <p>Pembaca dapat menjelaskan alasan fisis mengapa semesta yang didominasi radiasi purba harus menyisakan lautan foton benda hitam dingin hari ini.</p>
+  <p>Pembaca mampu menghitung kepadatan kritis ρ_c,0 dan membaca keseimbangan suku materi, radiasi, kelengkungan, dan Λ.</p>
   <h4>Poin bahasan</h4>
-  <p>Disertasi Ralph Alpher (1948) tentang dominasi radiasi awal; perkiraan Alpher & Herman (1948) $T_0 \approx 5\ \text{K}$; revisi Gamow dan perkiraan ulang Dicke–Peebles pada awal 1960-an; hubungan antara suhu dan kerapatan barion.</p>
+  <p>Asal heuristik Newtonian (energi mekanik cangkang bola) dan padanan relativitas umum; definisi kepadatan kritis ρ_c = 3H^2 / (8π G); arti fisik kelengkungan datar pada ρ = ρ_c.</p>
   <h4>Definisi &amp; notasi</h4>
-  <p>Radiasi relik (<em>relic radiation</em>); pendinginan adiabatik $T \propto a^{-1}$; hukum Stefan–Boltzmann $u_\gamma = a_{\text{rad}} T^4$.</p>
+  <p>H^2 = (8π G / 3) ρ − k c^2 / a^2 + Λ c^2 / 3; G = 6,6743 × 10^−11 m^3 kg^−1 s^−2.</p>
   <h4>Rumus &amp; prosedur</h4>
-  <p>Prosedur estimasi orde besar: (1) tetapkan kondisi awal sintesis unsur ($\rho_b \sim$ tertentu saat $T \sim 10^9\ \text{K}$); (2) gunakan fakta $\rho_b \propto a^{-3}$ dan $T \propto a^{-1}$; (3) ekstrapolasi ke kerapatan barion hari ini $\rho_{b,0}$ untuk memperkirakan $T_0$.</p>
+  <p>ρ_c,0 = 3 H_0^2 / (8π G) ≈ 1,878 × 10^−26 h^2 kg m^−3 (dengan h = H_0 / 100).</p>
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh: karena $T_0 \propto \rho_{b,0}^{1/3}$ pada rasio $\eta$ tetap, perbedaan perkiraan $\rho_{b,0}$ faktor 8 hanya menggeser prediksi $T_0$ faktor 2 (dari $\sim 2{,}7\ \text{K}$ ke $\sim 5{,}4\ \text{K}$). Latihan: hitung ulang rasio $T_0$ jika estimasi $\rho_{b,0}$ terlalu besar faktor 27.</p>
+  <p>Contoh: Untuk H_0 = 67,4 km s^−1 Mpc^−1 (h = 0,674), ρ_c,0 = 1,878×10^−26 × 0,4543 = 8,53 × 10^−27 kg m^−3 (≈ 5,1 proton m^−3). Latihan: Hitung ρ_c,0 untuk H_0 = 73,0 (h = 0,730); jawaban: 1,001 × 10^−26 kg m^−3 (≈ 6,0 proton m^−3).</p>
   <h4>Batas Cakupan</h4>
-  <p>Reaksi nuklir rinci pada era Alpher–Bethe–Gamow dibahas di Buku 37.</p>
+  <p>Derivasi komponen-00 persamaan medan Einstein tidak dilakukan di buku ini (milik Buku 48).</p>
   <h4>Keterkaitan</h4>
-  <p>Menghubungkan prediksi 1948 dengan deteksi tidak sengaja Penzias–Wilson (Subbab 6B).</p>
+  <p>Menjadi fondasi aljabar bagi definisi parameter Ω di Bab 7. Sumber rujukan utama: Planck Collaboration, Aghanim et al. (2020), A&amp;A 641:A6, doi:10.1051/0004-6361/201833910.</p>
   <h4>Kesalahan umum</h4>
-  <p>Mengira Gamow sendiri yang pertama menulis angka suhu $\sim 5\ \text{K}$; perhitungan eksplisit tersebut pertama diterbitkan oleh Alpher & Herman (1948).</p>
-  <p><strong>Sumber:</strong> Alpher & Herman (1948), Nature 162, 774; Alpher (2014), arXiv:1411.0172.</p>
+  <p>Menganggap kepadatan kritis ρ_c bernilai tetap sepanjang sejarah alam semesta, padahal ρ_c(t) turun drastis mengikuti H^2(t).</p>
   </details>
+
   <details>
-  <summary><h3>B. Penemuan Penzias–Wilson dan Interpretasi Dicke et al. (1965)</h3></summary>
-  <p><strong>Catatan:</strong> Menguraikan bagaimana derau antena berlebih berubah menjadi bukti pilar Big Bang.</p>
+  <summary><h3>B. Persamaan Percepatan dan Syarat Percepatan Kosmik</h3></summary>
+  <p><strong>Catatan:</strong> Menganalisis kapan ekspansi melambat versus dipercepat.</p>
   <p><strong>Brief:</strong></p>
   <h4>Tujuan</h4>
-  <p>Pembaca mampu menceritakan kronologi pengukuran $\lambda = 7{,}35\ \text{cm}$ ($4080\ \text{MHz}$) dan mengaitkannya dengan makalah pendamping tim Princeton.</p>
+  <p>Pembaca mampu menerapkan persamaan Friedmann kedua untuk menentukan ambang batas w < −1/3.</p>
   <h4>Poin bahasan</h4>
-  <p>Antena tanduk Bell Labs di Holmdel; pengujian sistematis sumber derau (komunikasi, radar, galaksi, kotoran merpati); suhu antena berlebih $3{,}5 \pm 1{,}0\ \text{K}$; interpretasi Dicke, Peebles, Roll & Wilkinson (1965) sebagai radiasi termal purba.</p>
+  <p>Peran tekanan aktif ρ + 3P/c^2 dalam relativitas umum; alasan materi (w = 0) dan radiasi (w = 1/3) selalu memperlambat ekspansi; syarat percepatan untuk energi gelap.</p>
   <h4>Definisi &amp; notasi</h4>
-  <p>Suhu kecerahan antena $T_A$; panjang gelombang pengamatan $\lambda = 7{,}35\ \text{cm}$ ($\nu = 4{,}08\ \text{GHz}$); galat sistematis kalibrasi.</p>
+  <p>ä / a = −(4π G / 3)(ρ + 3P/c^2) + Λ c^2 / 3.</p>
   <h4>Rumus &amp; prosedur</h4>
-  <p>Langkah eliminasi derau: (1) hitung kontribusi atmosfer dan emisi tanah; (2) ukur variasi terhadap musim (arah langit) untuk menyingkirkan sumber Matahari atau Bima Sakti; (3) uji ketiadaan polarisasi kuat dan kestabilan sinyal 24 jam.</p>
+  <p>Untuk fluida tunggal berparameter w, ä > 0 menuntut 1 + 3w < 0 → w < −1/3.</p>
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh: pada frekuensi $\nu = 4{,}08\ \text{GHz}$, energi foton $h\nu \approx 1{,}69 \times 10^{-5}\ \text{eV}$ jauh lebih kecil dari $k_B T_0 \approx 2{,}35 \times 10^{-4}\ \text{eV}$, sehingga hukum Rayleigh–Jeans berlaku baik ($T_A \approx T_0$). Latihan: periksa rasio $h\nu/(k_B T_0)$ pada frekuensi puncak CMB $160\ \text{GHz}$.</p>
+  <p>Contoh: Dalam ΛCDM (Ω_m = 0,315; Ω_Λ = 0,685), peralihan dari perlambatan ke percepatan terjadi saat Ω_m(1+z)^3 = 2 Ω_Λ → 1 + z = (1,37/0,315)^{1/3} = 1,632 → z_acc ≈ 0,63. Latihan: Hitung z_acc jika Ω_m = 0,30 dan Ω_Λ = 0,70; jawaban: (1,40/0,30)^{1/3} − 1 ≈ 0,67.</p>
   <h4>Batas Cakupan</h4>
-  <p>Pengukuran anisotropi sudut orde $\Delta T/T \sim 10^{-5}$ dibahas pada Buku 35.</p>
+  <p>Menganggap w = −1 konstan; model w_0–w_a dibahas ringkas di Bab 7D.</p>
   <h4>Keterkaitan</h4>
-  <p>Langsung memperkuat spektrum multi-frekuensi hingga COBE/FIRAS pada Subbab 6D.</p>
+  <p>Menjelaskan tanda negatif q_0 pada Bab 2D dan mendasari diskusi energi gelap di Bab 7. Sumber rujukan utama: Planck Collaboration, Aghanim et al. (2020), A&amp;A 641:A6, doi:10.1051/0004-6361/201833910; DESI Collaboration, Adame et al. (2025), JCAP 02(2025):021, doi:10.1088/1475-7516/2025/02/021.</p>
   <h4>Kesalahan umum</h4>
-  <p>Menganggap satu titik frekuensi tunggal di $4{,}08\ \text{GHz}$ sudah membuktikan bentuk kurva benda hitam.</p>
-  <p><strong>Sumber:</strong> Penzias & Wilson (1965), ApJ 142, 419; Dicke, Peebles, Roll & Wilkinson (1965), ApJ 142, 414.</p>
+  <p>Menyangka percepatan kosmik dimulai sejak Big Bang, padahal alam semesta baru mulai mengalami percepatan sekitar ~6 miliar tahun lalu (z ≈ 0,63).</p>
   </details>
+
   <details>
-  <summary><h3>C. Jejak Awal pada Molekul CN Antarbintang (McKellar 1940 hingga Roth & Meyer)</h3></summary>
-  <p><strong>Catatan:</strong> Menunjukkan bukti independen keberadaan CMB di luar Tata Surya.</p>
+  <summary><h3>C. Solusi Era Dominasi Radiasi dan Dominasi Materi</h3></summary>
+  <p><strong>Catatan:</strong> Menentukan hukum pangkat a(t) pada masing-masing era tunggal.</p>
   <p><strong>Brief:</strong></p>
   <h4>Tujuan</h4>
-  <p>Pembaca dapat menjelaskan bagaimana garis serapan molekul CN mengukur suhu radiasi latar di medium antarbintang.</p>
+  <p>Pembaca mampu menurunkan dan membandingkan laju pertumbuhan faktor skala serta usia kosmik t(H) di era radiasi dan materi.</p>
   <h4>Poin bahasan</h4>
-  <p>Observasi Adams & McKellar (1940) terhadap eksitasi rotasional CN ($ J=0 \to J=1$ pada $\lambda = 2{,}64\ \text{mm}$); perkiraan suhu eksitasi $\sim 2{,}3$–$3\ \text{K}$; verifikasi modern oleh Roth & Meyer (1993) yang memberi $T = 2{,}729^{+0{,}023}_{-0{,}031}\ \text{K}$ di dekat panjang gelombang puncak CMB.</p>
+  <p>Solusi Einstein–de Sitter (k=0, Ω_m=1): a(t) ∝ t^{2/3}; solusi era radiasi (k=0, Ω_r=1): a(t) ∝ t^{1/2}; keberadaan singularitas formal t = 0 pada model klasik.</p>
   <h4>Definisi &amp; notasi</h4>
-  <p>Suhu eksitasi $T_{\text{ex}}$; distribusi Boltzmann $N_1/N_0 = (g_1/g_0)\exp(-\Delta E / k_B T_{\text{ex}})$ dengan $g_1/g_0 = 3$.</p>
+  <p>Era radiasi: H(t) = 1/(2t); Era materi: H(t) = 2/(3t).</p>
   <h4>Rumus &amp; prosedur</h4>
-  <p>Prosedur hitung suhu eksitasi: (1) ukur kekuatan ekivalen garis serapan $R(0)$ dan $R(1)$ pada spektrum bintang latar; (2) hitung rasio populasi $N_1/N_0$; (3) selesaikan $T_{\text{ex}} = -(\Delta E/k_B)/\ln[(N_1/N_0)(g_0/g_1)]$.</p>
+  <p>Untuk fluida tunggal datar: a(t) = (t/t_0)^{2/[3(1+w)]}, sehingga usia t_0 = 2 / [3(1+w) H_0].</p>
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh: dengan beda energi transisi $\lambda = 2{,}64\ \text{mm}$ ($\Delta E / k_B = hc/(k_B\lambda) \approx 5{,}45\ \text{K}$) dan $T_0 = 2{,}725\ \text{K}$, rasio populasi $N_1/N_0 = 3 e^{-2{,}0} \approx 0{,}406$. Latihan: hitung rasio $N_1/N_0$ jika CMB bertekanan panas $T = 10\ \text{K}$.</p>
+  <p>Contoh: Untuk model Einstein–de Sitter (w=0) dengan H_0 = 67,4 (t_H = 14,51 Gyr), usia alam semesta hanya t_0 = (2/3) × 14,51 = 9,67 Gyr—lebih muda dari bintang gugus bola tertua (~13 Gyr). Latihan: Hitung t_0 pada era radiasi murni (w=1/3) untuk t_H yang sama; jawaban: 0,5 × 14,51 = 7,26 Gyr.</p>
   <h4>Batas Cakupan</h4>
-  <p>Rinci kimia awan antarbintang dibahas pada Buku 28.</p>
+  <p>Model fluida tunggal mengabaikan transisi kontinu antar era dan peran Λ.</p>
   <h4>Keterkaitan</h4>
-  <p>Memberi bukti independen bahwa CMB bukan artefak lokal Tata Surya atau atmosfer Bumi.</p>
+  <p>Membuktikan mengapa alam semesta membutuhkan Ω_Λ > 0 agar t_0 ≥ 13,8 Gyr di Bab 8. Sumber rujukan utama: Planck Collaboration, Aghanim et al. (2020), A&amp;A 641:A6, doi:10.1051/0004-6361/201833910.</p>
   <h4>Kesalahan umum</h4>
-  <p>Menyangka McKellar (1940) langsung menafsirkan suhu $2{,}3\ \text{K}$ sebagai sisa ledakan kosmik.</p>
-  <p><strong>Sumber:</strong> McKellar (1940), PASP 52, 187; Roth, Meyer & Hawkins (1993), ApJ 413, L67.</p>
+  <p>Menyamakan usia alam semesta dengan waktu Hubble 1/H_0 tanpa faktor pengali dinamika era.</p>
   </details>
+
   <details>
-  <summary><h3>D. Spektrum Benda Hitam Sempurna COBE/FIRAS</h3></summary>
-  <p><strong>Catatan:</strong> Membuktikan mengapa kurva Planck CMB menjadi salah satu bukti paling presisi dalam seluruh fisika.</p>
+  <summary><h3>D. Solusi Era Dominasi Energi Gelap (de Sitter)</h3></summary>
+  <p><strong>Catatan:</strong> Memahami ekspansi eksponensial saat materi telah sangat encer.</p>
   <p><strong>Brief:</strong></p>
   <h4>Tujuan</h4>
-  <p>Pembaca memahami hasil pengukuran COBE/FIRAS dan arti ketiadaan distorsi spektral terhadap teori alternatif.</p>
+  <p>Pembaca mampu menghitung faktor perbesaran skala eksponensial dan waktu pelipatan ganda ruang.</p>
   <h4>Poin bahasan</h4>
-  <p>Pengukuran rentang $\nu \approx 68$–$637\ \text{GHz}$ oleh spektrofotometer FIRAS (Mather et al. 1990, 1994); nilai gabungan terbaik Fixsen (2009) $T_0 = 2{,}72548 \pm 0{,}00057\ \text{K}$; batas atas distorsi kimia $|\mu| < 9 \times 10^{-5}$ dan Compton $|y| < 1{,}5 \times 10^{-5}$.</p>
+  <p>Sifat H = H_Λ = √(Λ c^2 / 3) konstan; solusi a(t) ∝ exp(H_Λ t); horizon peristiwa kosmik masa depan.</p>
   <h4>Definisi &amp; notasi</h4>
-  <p>Intensitas spektral Planck $B_\nu(T) = (2h\nu^3/c^2)/[\exp(h\nu/k_B T) - 1]$; parameter distorsi $\mu$ dan $y$.</p>
+  <p>H_Λ = H_0 √Ω_Λ (s^−1); waktu e-folding τ_e = 1 / H_Λ.</p>
   <h4>Rumus &amp; prosedur</h4>
-  <p>Langkah verifikasi kurva: (1) plot $B_\nu$ terhadap $\nu$ pada skala linier dan perhatikan puncak di $\nu_{\text{peak}} \approx 160{,}23\ \text{GHz}$ ($\lambda_{\text{peak}} \approx 1{,}063\ \text{mm}$); (2) hitung residu terhadap kurva Planck tunggal; (3) batasi deviasi maksimum $\lesssim 50\ \text{ppm}$.</p>
+  <p>a(t) = a_1 exp[H_Λ (t − t_1)], sehingga waktu pelipatan ganda adalah t_2 = ln 2 / H_Λ.</p>
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh: dengan $T_0 = 2{,}72548\ \text{K}$, hukum pergeseran Wien memberikan $\lambda_{\text{peak}} = 2{,}8978\ \text{mm}\cdot\text{K} / 2{,}72548\ \text{K} = 1{,}063\ \text{mm}$ (dalam domain gelombang mikro) dan puncak frekuensi $160{,}23\ \text{GHz}$. Latihan: hitung puncak panjang gelombang CMB pada saat rekombinasi ($T \approx 3.000\ \text{K}$).</p>
+  <p>Contoh: Dengan H_0 = 67,4 dan Ω_Λ = 0,685, H_Λ = 55,8 km s^−1 Mpc^−1 (τ_e = 977,8/55,8 = 17,52 Gyr). Latihan: Hitung waktu yang dibutuhkan ruang untuk memuai 2 kali lipat di era de Sitter penuh; jawaban: 0,693 × 17,52 = 12,14 Gyr.</p>
   <h4>Batas Cakupan</h4>
-  <p>Misi anisotropi WMAP dan Planck dibahas rinci pada Buku 35.</p>
+  <p>Tidak membahas teori medan skalar inflasi awal (dibahas di Buku 36).</p>
   <h4>Keterkaitan</h4>
-  <p>Menjadi bukti paling mematikan bagi upaya <em>steady-state</em> meniru CMB dengan debu bintang (Bab 11C).</p>
+  <p>Menutup analisis tiga rezim klasik sebelum menggabungkannya secara numerik di Bab 7 dan 8. Sumber rujukan utama: Planck Collaboration, Aghanim et al. (2020), A&amp;A 641:A6, doi:10.1051/0004-6361/201833910.</p>
   <h4>Kesalahan umum</h4>
-  <p>Menganggap frekuensi puncak dan panjang gelombang puncak saling terhubung langsung oleh $c = \lambda_{\text{peak}} \nu_{\text{peak}}$ tanpa faktor transformasi spektrum $d\nu/d\lambda$.</p>
-  <p><strong>Sumber:</strong> Mather et al. (1994), ApJ 420, 439; Fixsen et al. (1996), ApJ 473, 576; Fixsen (2009), ApJ 707, 916.</p>
+  <p>Menganggap ekspansi eksponensial masa depan akan merobek atom dan planet, padahal Λ konstan (w = −1) hanya mempercepat skala antar-gugus galaksi.</p>
   </details>
+
   <details>
-  <summary><h3>E. Kerapatan Energi dan Jumlah Foton CMB Saat Ini</h3></summary>
-  <p><strong>Catatan:</strong> Menguantifikasi populasi foton relik yang memenuhi setiap sentimeter kubik ruang.</p>
+  <summary><h3>E. Singularitas Awal dan Batas Fisika Klasik</h3></summary>
+  <p><strong>Catatan:</strong> Menyatakan secara jujur batas berlakunya persamaan Friedmann mendekati t → 0.</p>
   <p><strong>Brief:</strong></p>
   <h4>Tujuan</h4>
-  <p>Pembaca mampu menghitung $u_\gamma$, $\rho_\gamma$, $\Omega_\gamma$, dan $n_\gamma$ langsung dari $T_0 = 2{,}72548\ \text{K}$.</p>
+  <p>Pembaca mampu mengidentifikasi skala Planck sebagai batas akhir keabsahan relativitas umum klasik dalam model Big Bang.</p>
   <h4>Poin bahasan</h4>
-  <p>Densitas energi $u_\gamma = a_{\text{rad}} T_0^4$; densitas massa ekivalen $\rho_\gamma = u_\gamma/c^2$; densitas jumlah foton $n_\gamma = [16\pi\zeta(3)](k_B T_0 / hc)^3$; dominasi jumlah foton atas barion ($_\gamma/n_b \approx 1{,}6 \times 10^9$).</p>
+  <p>Teorema singularitas Hawking–Penrose dalam batas klasik; waktu Planck t_P ≈ 5,39 × 10^−44 s dan energi Planck E_P ≈ 1,22 × 10^19 GeV; perbedaan antara ‘t=0 matematis’ dan ‘awal yang masih belum terjelaskan’.</p>
   <h4>Definisi &amp; notasi</h4>
-  <p>Konstanta radiasi $a_{\text{rad}} = 4\sigma_{\text{SB}}/c = 7{,}5657 \times 10^{-16}\ \text{J m}^{-3}\text{ K}^{-4}$; fungsi zeta Riemann $\zeta(3) \approx 1{,}20206$.</p>
+  <p>t_P = √(ℏ G / c^5); E_P = √(ℏ c^5 / G).</p>
   <h4>Rumus &amp; prosedur</h4>
-  <p>Prosedur hitung: (1) pangkatkan $T_0$ ke 4 untuk mendapat $u_\gamma$; (2) bagi dengan $c^2$ untuk mendapat $\rho_\gamma$ lalu bagi dengan $\rho_c$ untuk $\Omega_\gamma$; (3) hitung $n_\gamma$ dari rumus foton boson tak bermassa.</p>
+  <p>Selama t ≫ t_P dan k_B T ≪ E_P, persamaan Friedmann klasik berlaku akurat; pada t ≤ t_P efek gravitasi kuantum mendominasi.</p>
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh: pada $T_0 = 2{,}72548\ \text{K}$, diperoleh $u_\gamma = 4{,}175 \times 10^{-14}\ \text{J/m}^3$ ($0{,}261\ \text{eV/cm}^3$), $\rho_\gamma = 4{,}645 \times 10^{-31}\ \text{kg/m}^3$ ($\Omega_\gamma = 5{,}450 \times 10^{-5}$ untuk $H_0 = 67{,}36$), dan $n_\gamma = 410{,}72\ \text{foton/cm}^3$. Latihan: hitung nilai $n_\gamma$ dan $u_\gamma$ pada $z = 1.000$.</p>
+  <p>Contoh: Pada masa BBN (t ≈ 1 s, k_B T ≈ 1 MeV), rasio E/E_P ≈ 10^−3 / 1,22×10^19 ≈ 8 × 10^−23, sehingga fisika klasik sangat valid. Latihan: Hitung rasio E/E_P saat rekombinasi CMB (k_B T ≈ 0,3 eV); jawaban: ~2,5 × 10^−29.</p>
   <h4>Batas Cakupan</h4>
-  <p>Kontribusi neutrino relik terhadap $\Omega_r$ dibahas pada Bab 12B.</p>
+  <p>Tidak membahas spekulasi gravitasi kuantum loop atau teori dawai.</p>
   <h4>Keterkaitan</h4>
-  <p>Dipakai untuk menentukan rasio barion-terhadap-foton $\eta$ pada Bab 8A dan epoch kesetaraan materi-radiasi pada Bab 12D.</p>
+  <p>Menjaga objektivitas epistemologis Buku 34 terhadap batasan model FLRW. Sumber rujukan utama: Planck Collaboration, Aghanim et al. (2020), A&amp;A 641:A6, doi:10.1051/0004-6361/201833910.</p>
   <h4>Kesalahan umum</h4>
-  <p>Menyangka karena $\Omega_\gamma \ll \Omega_m$ hari ini, radiasi selalu dapat diabaikan di masa lalu (padahal $\rho_\gamma \propto a^{-4}$).</p>
-  <p><strong>Sumber:</strong> Fixsen (2009), ApJ 707, 916; Ryden (2017), Introduction to Cosmology, Bab 5.2.</p>
+  <p>Menyatakan model Big Bang membuktikan penciptaan alam semesta dari ketiadaan mutlak pada t = 0.</p>
   </details>
 </details>
 
 <details>
-<summary><h2>Bab 7: Termodinamika Radiasi Relik dan Evolusi Suhu $T(z)$</h2></summary>
-<p><strong>Catatan:</strong> Menguji prediksi dinamis kunci Big Bang Panas bahwa alam semesta di masa lalu benar-benar lebih panas sesuai $T(z) = T_0(1+z)$.</p>
+<summary><h2>Bab 7: Parameter Kepadatan Ω_m, Ω_r, Ω_Λ, dan Kelengkungan</h2></summary>
+<p><strong>Catatan:</strong> Bab ini membedah inventaris massa-energi alam semesta dalam model standar ΛCDM beserta nilai presisi terkini dari Planck dan DESI.</p>
+
   <details>
-  <summary><h3>A. Hukum Pendinginan Adiabatik $T(z) = T_0(1+z)$</h3></summary>
-  <p><strong>Catatan:</strong> Menurunkan mengapa ekspansi menjaga bentuk kurva benda hitam sambil menurunkan suhunya.</p>
+  <summary><h3>A. Definisi Parameter Kepadatan Tak Berdimensi Ω_i</h3></summary>
+  <p><strong>Catatan:</strong> Menormalkan seluruh komponen energi terhadap kepadatan kritis saat ini.</p>
   <p><strong>Brief:</strong></p>
   <h4>Tujuan</h4>
-  <p>Pembaca mampu membuktikan bahwa pergeseran frekuensi $\nu \propto a^{-1}$ dan pengenceran foton $n_\gamma \propto a^{-3}$ mempertahankan spektrum Planck.</p>
+  <p>Pembaca mampu menulis persamaan Friedmann tak berdimensi E(z) = H(z)/H_0 dan memverifikasi aturan jumlah Ω.</p>
   <h4>Poin bahasan</h4>
-  <p>Transformasi $x = h\nu / (k_B T)$ tetap invarian jika $T(a) = T_0/a$; hukum gas foton $u_\gamma \propto a^{-4}$ dan $T \propto V^{-1/3}$; konservasi entropi per volume komoving $s a^3 = \text{konstan}$.</p>
+  <p>Definisi Ω_i = ρ_{i,0} / ρ_{c,0}; kontribusi Ω_m = Ω_b + Ω_c (barion + materi gelap dingin); radiasi Ω_r; konstanta kosmologi Ω_Λ; kelengkungan Ω_k = −k c^2 / (a_0^2 H_0^2).</p>
   <h4>Definisi &amp; notasi</h4>
-  <p>Variabel tak berdimensi $x = h\nu/(k_B T)$; entropi spesifik $s = \frac{4}{3} a_{\text{rad}} T^3$.</p>
+  <p>Ω_m + Ω_r + Ω_Λ + Ω_k = 1; E^2(z) = Ω_r (1+z)^4 + Ω_m (1+z)^3 + Ω_k (1+z)^2 + Ω_Λ.</p>
   <h4>Rumus &amp; prosedur</h4>
-  <p>Derivasi 3 langkah: (1) tulis distribusi jumlah foton per mode $f(\nu, t_e) = [e^{h\nu_e/(k_B T_e)} - 1]^{-1}$; (2) substitusi $\nu_e = \nu_0(1+z)$; (3) agar $f$ tetap fungsi Planck di $t_0$, wajib $T_0 = T_e/(1+z)$.</p>
+  <p>Untuk sembarang z, laju ekspansi dihitung via H(z) = H_0 E(z).</p>
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh: pada $z = 1.100$ (zaman rekombinasi), $T(z) = 2{,}72548 \times 1.101 \approx 3.001\ \text{K}$, suhu di mana ekor energi tinggi Planck mulai cukup mengionisasi hidrogen. Latihan: hitung $T(z)$ pada $z = 3$ dan pada $z = 10^9$ (epoch nukleosintesis).</p>
+  <p>Contoh: Pada z = 1 dengan Ω_m = 0,315, Ω_Λ = 0,685, dan Ω_r ≈ 0, Ω_k = 0: E^2(1) = 0,315 × 8 + 0,685 = 3,205 → E(1) = 1,790 → H(1) = 67,4 × 1,790 = 120,7 km s^−1 Mpc^−1. Latihan: Hitung H(z=2) dengan parameter sama; jawaban: E^2(2) = 0,315 × 27 + 0,685 = 9,190 → H(2) = 67,4 × 3,032 = 204,3 km s^−1 Mpc^−1.</p>
   <h4>Batas Cakupan</h4>
-  <p>Perubahan jumlah derajat kebebasan efektif $g_{*S}$ akibat pemusnahan $e^+e^-$ dibahas ringkas saja.</p>
+  <p>Mengabaikan suku massa neutrino non-relativistik saat z mendekati rekombinasi.</p>
   <h4>Keterkaitan</h4>
-  <p>Menjadi dasar pengujian empiris $T(z)$ pada Subbab 7B–7C dan kondisi termal BBN (Bab 8).</p>
+  <p>Dipakai langsung dalam perhitungan integral jarak di Bab 8 dan evaluasi BAO di Bab 15. Sumber rujukan utama: Planck Collaboration, Aghanim et al. (2020), A&amp;A 641:A6, doi:10.1051/0004-6361/201833910.</p>
   <h4>Kesalahan umum</h4>
-  <p>Mengira foton kehilangan energi ke lingkungan luar saat mendingin; energi berpindah melalui kerja ekspansi metrik.</p>
-  <p><strong>Sumber:</strong> Dodelson & Schmidt (2021), Modern Cosmology, Bab 2.3; Weinberg (2008), Cosmology, Bab 2.1.</p>
+  <p>Mengira Ω_m dan Ω_Λ bernilai konstan sepanjang waktu kosmik; yang tetap pada model ΛCDM datar adalah Ω_{m,0} dan Ω_{Λ,0} hari ini.</p>
   </details>
+
   <details>
-  <summary><h3>B. Uji Langsung $T(z)$ dari Garis Atom C I dan Molekul CO di Galaksi Jauh</h3></summary>
-  <p><strong>Catatan:</strong> Membuktikan secara observasional bahwa suhu CMB memang lebih tinggi pada masa lalu.</p>
+  <summary><h3>B. Parameter Dasar Planck 2018: H_0, Ω_m, Ω_b, dan Ω_Λ</h3></summary>
+  <p><strong>Catatan:</strong> Anggaran energi alam semesta berdasarkan enam parameter dasar ΛCDM.</p>
   <p><strong>Brief:</strong></p>
   <h4>Tujuan</h4>
-  <p>Pembaca memahami metode pengukuran suhu latar pada $z > 0$ melalui transisi struktur halus atom karbon dan molekul CO.</p>
+  <p>Pembaca mampu menguraikan persentase energi total menjadi barion (~4,9%), materi gelap dingin (~26,6%), dan energi gelap (~68,5%).</p>
   <h4>Poin bahasan</h4>
-  <p>Panjang gelombang struktur halus C I ($609\ \mu\text{m}$) dan rotasi CO pada awan peredam Lyman-$\alpha$ (DLA) di depan kuasar ($z \approx 1{,}7$–$3{,}0$); kecocokan data dengan garis $T(z) = T_0(1+z)^{1-\beta}$ dan batas $|\beta| \ll 1$.</p>
+  <p>Nilai resmi Planck 2018 (TT,TE,EE+lowE+lensing): H_0 = 67,36 ± 0,54 km s^−1 Mpc^−1; Ω_m = 0,3153 ± 0,0073; Ω_b h^2 = 0,02237 ± 0,00015; Ω_c h^2 = 0,1200 ± 0,0012; pemisahan Ω_b dari Ω_c.</p>
   <h4>Definisi &amp; notasi</h4>
-  <p>Parameter deviasi $\beta$ pada $T(z) = T_0(1+z)^{1-\beta}$ (prediksi standar $\beta = 0$); densitas kolom atom $N(\text{C I})$.</p>
+  <p>h = H_0 / 100 = 0,6736; h^2 = 0,4537; Ω_b = (Ω_b h^2) / h^2; Ω_c = (Ω_c h^2) / h^2.</p>
   <h4>Rumus &amp; prosedur</h4>
-  <p>Prosedur pengukuran: (1) ukur rasio populasi tingkat energi dasar dan tereksitasi dari garis serapan kuasar; (2) kurangi kontribusi eksitasi tumbukan elektron/atom H; (3) bandingkan sisa suhu radiasi $T_{\text{CMB}}(z)$ dengan $T_0(1+z)$.</p>
+  <p>Hitung fraksi barion kosmik f_b = Ω_b / Ω_m = Ω_b h^2 / (Ω_b h^2 + Ω_c h^2) yang bebas dari nilai H_0.</p>
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh: pada awan gas di $z = 2{,}418$, model standar memprediksi $T = 2{,}72548 \times 3{,}418 = 9{,}32\ \text{K}$, jauh lebih hangat daripada suhu lokal $2{,}73\ \text{K}$ dan sesuai pengukuran spektroskopi resolusi tinggi. Latihan: hitung $T(z)$ untuk $z = 1{,}776$ dan bandingkan dengan kasus jika $\beta = 0{,}2$.</p>
+  <p>Contoh: Ω_b = 0,02237 / 0,4537 = 0,0493 (4,93%) dan Ω_c = 0,1200 / 0,4537 = 0,2645 (26,45%), sehingga Ω_m ≈ 0,3138 (selisih kecil karena neutrino masif). Latihan: Hitung f_b dari Ω_b h^2 dan Ω_c h^2; jawaban: 0,02237 / (0,02237 + 0,1200) = 0,1571 (15,7%).</p>
   <h4>Batas Cakupan</h4>
-  <p>Kimia pendinginan medium antarbintang galaksi jauh dipelajari lebih mendalam di Buku 27–28.</p>
+  <p>Tidak membahas teknik ekstraksi likelihud spektrum daya CMB (milik Buku 35).</p>
   <h4>Keterkaitan</h4>
-  <p>Menunjukkan uji langsung kedua setelah COBE/FIRAS bahwa CMB bukan fenomena lokal masa kini saja.</p>
+  <p>Menjadi acuan numerik pembanding untuk DESI 2024/2025 di Bab 15 dan BBN di Bab 12. Sumber rujukan utama: Planck Collaboration, Aghanim et al. (2020), A&amp;A 641:A6, doi:10.1051/0004-6361/201833910.</p>
   <h4>Kesalahan umum</h4>
-  <p>Mengabaikan koreksi eksitasi tumbukan gas lokal yang selalu membuat $T_{\text{ex}}$ menjadi batas atas bagi $T_{\text{CMB}}$.</p>
-  <p><strong>Sumber:</strong> Noterdaeme et al. (2011), A&A 526, L7; Klimenko et al. (2021), A&A 647, A105.</p>
+  <p>Menyamakan rasio barion terhadap materi total (15,7%) dengan fraksi barion terhadap energi total alam semesta (4,9%).</p>
   </details>
+
   <details>
-  <summary><h3>C. Uji Ketidakbergantungan Redshift Efek Sunyaev–Zel’dovich Termal</h3></summary>
-  <p><strong>Catatan:</strong> Memanfaatkan gugus galaksi jauh sebagai termometer CMB independen.</p>
+  <summary><h3>C. Kepadatan Radiasi Total Ω_r dan Peran Neutrino</h3></summary>
+  <p><strong>Catatan:</strong> Menggabungkan foton CMB dengan latar belakang neutrino kosmik (CνB).</p>
   <p><strong>Brief:</strong></p>
   <h4>Tujuan</h4>
-  <p>Pembaca mengerti mengapa pergeseran bentuk spektral efek tSZ melacak rasio $\nu(z)/T(z)$.</p>
+  <p>Pembaca mampu menghitung Ω_γ dari suhu CMB T_0 dan menambahkan kontribusi N_eff spesies neutrino relativistik.</p>
   <h4>Poin bahasan</h4>
-  <p>Hamburan Compton terbalik foton CMB oleh elektron panas intragugus ($T_e \sim 10^8\ \text{K}$); ketergantungan spektrum hanya pada $x = h\nu/(k_B T_0)$ yang bebas redshift dalam model standar; frekuensi nol-lintas di $\nu_0 \approx 217\ \text{GHz}$.</p>
+  <p>Kepadatan energi foton u_γ = a_rad T_0^4; rasio suhu neutrino terhadap foton T_ν/T_γ = (4/11)^{1/3}; faktor (7/8) statistik Fermi–Dirac; nilai standar N_eff = 3,044.</p>
   <h4>Definisi &amp; notasi</h4>
-  <p>Parameter Compton-$y = \int (k_B T_e / m_e c^2) \sigma_T n_e\,dl$; fungsi spektral $g(x) = x \coth(x/2) - 4$.</p>
+  <p>a_rad = 7,5657 × 10^−16 J m^−3 K^−4; Ω_γ h^2 = 2,473 × 10^−5 (T_0 / 2,72548)^4.</p>
   <h4>Rumus &amp; prosedur</h4>
-  <p>Langkah pengujian: (1) ukur sinyal tSZ multi-frekuensi pada gugus galaksi di berbagai $z$ ($0{,}1 < z < 1{,}5$); (2) tentukan frekuensi nol-lintas $\nu_0$ tempat $\Delta T_{\text{SZ}} = 0$; (3) uji apakah $\nu_0$ bergeser terhadap $z$ (deviasi dari $\beta = 0$).</p>
+  <p>Ω_r = Ω_γ [1 + (7/8)(4/11)^{4/3} N_eff] ≈ 1,691 Ω_γ untuk N_eff = 3,044.</p>
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh: pada model standar ($\beta=0$), frekuensi nol-lintas tetap $\approx 217\ \text{GHz}$ baik untuk gugus di $z=0{,}1$ maupun $z=1{,}0$; jika $T(z)$ menyimpang dari $(1+z)$, maka $\nu_0(z)$ akan ikut bergeser. Latihan: periksa tanda $g(x)$ pada $x = 2$ ($\sim 114\ \text{GHz}$, pengurangan fluks) dan $x = 5$ ($\sim 284\ \text{GHz}$, penambahan fluks).</p>
+  <p>Contoh: Untuk T_0 = 2,72548 K dan h = 0,6736: Ω_γ = 2,473×10^−5 / 0,4537 = 5,45 × 10^−5, sehingga Ω_r = 1,691 × 5,45×10^−5 = 9,22 × 10^−5. Latihan: Jika ada 1 spesies neutrino steril tambahan relativistik penuh (N_eff = 4,044), berapa faktor pengali Ω_r/Ω_γ? Jawaban: 1 + 0,2271 × 4,044 = 1,918 (naik ~13,4%).</p>
   <h4>Batas Cakupan</h4>
-  <p>Katalog lengkap gugus SZ dan penggunaan SZ untuk kosmologi struktur besar dibahas pada Buku 30 dan Buku 35.</p>
+  <p>Menganggap neutrino tak bermassa saat awal; efek massa neutrino pada struktur besar tidak dibahas penuh.</p>
   <h4>Keterkaitan</h4>
-  <p>Melengkapi pengukuran C I/CO (Subbab 7B) pada rentang redshift lebih rendah dan metode fisika berbeda.</p>
+  <p>Digunakan untuk menetapkan z_eq di Bab 3D dan menguji batasan N_eff dari BBN di Bab 11. Sumber rujukan utama: Fixsen (2009), ApJ 707(2):916–920, doi:10.1088/0004-637X/707/2/916; Planck Collaboration, Aghanim et al. (2020), A&amp;A 641:A6, doi:10.1051/0004-6361/201833910.</p>
   <h4>Kesalahan umum</h4>
-  <p>Mengira besar penurunan suhu tSZ bergantung langsung pada jarak gugus (padahal secara intrinsik bebas redshift).</p>
-  <p><strong>Sumber:</strong> Sunyaev & Zel’dovich (1972), Comm. Astrophys. Space Phys. 4, 173; Luzzi et al. (2009), ApJ 705, 1122.</p>
+  <p>Melupakan kontribusi neutrino dan memakai Ω_r = Ω_γ saja, sehingga estimasi z_eq meleset hampir 70%.</p>
   </details>
+
   <details>
-  <summary><h3>D. Permukaan Hamburan Terakhir secara Konseptual</h3></summary>
-  <p><strong>Catatan:</strong> Menjelaskan asal fisis batas waktu yang tampak pada cahaya CMB.</p>
+  <summary><h3>D. Batas Kelengkungan Ω_k dan Parameter Keadaan w</h3></summary>
+  <p><strong>Catatan:</strong> Menilai seberapa dekat geometri alam semesta dengan ruang datar dan Λ murni.</p>
   <p><strong>Brief:</strong></p>
   <h4>Tujuan</h4>
-  <p>Pembaca mampu membedakan zaman rekombinasi (pembentukan atom netral) dari zaman pelepasan foton (<em>decoupling</em>) dan permukaan hamburan terakhir.</p>
+  <p>Pembaca mampu menafsirkan ketidakpastian pengamatan terkini atas Ω_k dan parameter persamaan keadaan energi gelap w.</p>
   <h4>Poin bahasan</h4>
-  <p>Transisi plasma terionisasi buram (hamburan Thomson) menuju gas hidrogen netral transparan pada $z_* \approx 1.090$ ($t_* \approx 380.000\ \text{yr}$); ketebalan optis $\tau(z) = 1$; analogi permukaan awan.</p>
+  <p>Degenerasi geometris CMB tunggal terhadap Ω_k; pemecahan degenerasi dengan BAO; hasil Planck+BAO Ω_k = 0,001 ± 0,002; batasan DESI 2024/2025 pada w = −0,99^{+0,15}_{−0,13} (BAO saja).</p>
   <h4>Definisi &amp; notasi</h4>
-  <p>Kedalaman optis Thomson $\tau = \int n_e \sigma_T c\,dt$; penampang hamburan Thomson $\sigma_T = 6{,}652 \times 10^{-29}\ \text{m}^2$.</p>
+  <p>Ω_k = 1 − Ω_tot; persamaan keadaan konstan w = P_DE / (ρ_DE c^2).</p>
   <h4>Rumus &amp; prosedur</h4>
-  <p>Prosedur estimasi konseptual: (1) bandingkan laju hamburan $\Gamma = n_e \sigma_T c$ dengan laju ekspansi $H(t)$; (2) saat fraksi ionisasi $X_e$ jatuh drastis di $T \approx 3.000\ \text{K}$, $\Gamma < H$ sehingga foton bergerak bebas hingga hari ini.</p>
+  <p>Dalam model wCDM datar, suku Ω_Λ pada E^2(z) diganti menjadi Ω_DE (1 + z)^{3(1+w)}.</p>
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh: pada $z = 1.090$, temperatur CMB $2{,}72548 \times 1.091 \approx 2.974\ \text{K}$ ($k_B T \approx 0{,}256\ \text{eV}$), jauh di bawah energi ionisasi hidrogen $13{,}6\ \text{eV}$ karena rasio foton-barion yang sangat besar ($\sim 1{,}6 \times 10^9$). Latihan: jelaskan secara kualitatif mengapa rekombinasi tidak terjadi di $k_B T = 13{,}6\ \text{eV}$.</p>
+  <p>Contoh: Jika w = −0,90 (bukan −1,00), maka pada z = 1 faktor densitas energi gelap menjadi 2^{0,3} = 1,231 (23% lebih besar dari saat ini). Latihan: Hitung faktor tersebut pada z = 2 untuk w = −1,05 (phantom); jawaban: 3^{−0,15} = 0,848 (15,2% lebih kecil).</p>
   <h4>Batas Cakupan</h4>
-  <p>Persamaan Saha dan Peebles beserta profil fungsi visibilitas $g(z)$ dibahas rinci pada Buku 35.</p>
+  <p>Tidak membahas parametrisasi w_0–w_a CPL penuh kecuali sebagai catatan tren observasi DESI.</p>
   <h4>Keterkaitan</h4>
-  <p>Menutup pembahasan fisika CMB sebagai pilar bukti sebelum beralih ke Pilar Ketiga (BBN) pada Bab 8.</p>
+  <p>Menunjukkan mengapa model datar ΛCDM masih menjadi baseline pembanding pada Bab 17. Sumber rujukan utama: Planck Collaboration, Aghanim et al. (2020), A&amp;A 641:A6, doi:10.1051/0004-6361/201833910; DESI Collaboration, Adame et al. (2025), JCAP 02(2025):021, doi:10.1088/1475-7516/2025/02/021.</p>
   <h4>Kesalahan umum</h4>
-  <p>Menganggap permukaan hamburan terakhir sebagai cangkang fisik padat di ruang angkasa, bukan efek garis pandang waktu.</p>
-  <p><strong>Sumber:</strong> Peebles (1968), ApJ 153, 1; Aghanim et al. (2020), A&A 641, A6.</p>
+  <p>Mengartikan Ω_k = 0,001 ± 0,002 sebagai bukti bahwa kelengkungan pasti persis nol; hasil itu hanya menetapkan batas atas absolut |Ω_k| ≲ 0,005.</p>
   </details>
+
   <details>
-  <summary><h3>E. Batas Cakupan CMB di Buku 34 Menuju Anisotropi Buku 35</h3></summary>
-  <p><strong>Catatan:</strong> Menjaga kebersihan batas materi agar tidak terjadi tumpang tindih dengan buku berikutnya.</p>
+  <summary><h3>E. Masalah Koinsidensi dan Kebutuhan Komponen Gelap</h3></summary>
+  <p><strong>Catatan:</strong> Mengidentifikasi fakta bahwa Ω_m dan Ω_Λ saat ini berorde sama.</p>
   <p><strong>Brief:</strong></p>
   <h4>Tujuan</h4>
-  <p>Pembaca mengetahui informasi tambahan apa yang tersimpan di dalam peta fluktuasi CMB dan di mana pembahasannya berlanjut.</p>
+  <p>Pembaca mampu menghitung rasio Ω_Λ(z)/Ω_m(z) lintas era kosmik untuk memahami mengapa masa kini tampak istimewa.</p>
   <h4>Poin bahasan</h4>
-  <p>Perbedaan antara bukti orde ke-0 (isotropi rata-rata, spektrum Planck, $T(z)$ — milik Buku 34) dan orde ke-1 (fluktuasi $\Delta T/T \sim 10^{-5}$, puncak akustik, polarisasi E/B — milik Buku 35).</p>
+  <p>Perbandingan rasio Ω_Λ/Ω_m saat BBN, rekombinasi, dan hari ini; mengapa penyesuaian awal yang ekstrem diperlukan dalam ΛCDM; batas jawaban fisika saat ini.</p>
   <h4>Definisi &amp; notasi</h4>
-  <p>Derajat gangguan suhu $\Delta T/T_0 \sim 10^{-5}$; skala sudut multipol $\ell \approx 180^\circ/\theta$.</p>
+  <p>R(z) = ρ_Λ(z) / ρ_m(z) = (Ω_{Λ,0} / Ω_{m,0}) (1 + z)^−3.</p>
   <h4>Rumus &amp; prosedur</h4>
-  <p>Daftar periksa pemisahan: (1) bila pertanyaan menyangkut "mengapa masa lalu panas?", jawab dengan materi Bab 6–7; (2) bila pertanyaan menyangkut "bagaimana benih galaksi terbentuk atau berapakah kelengkungan detail dari puncak akustik pertama?", rujuk Buku 35.</p>
+  <p>Pada masa lalu (z ≫ 1), energi gelap benar-benar terabaikan dibandingkan materi dan radiasi.</p>
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh: fluktuasi suhu $\sim 30\ \mu\text{K}$ di atas latar $2{,}72548\ \text{K}$ hanya berukuran $1{,}1 \times 10^{-5}$, sehingga untuk Pilar Kedua orde ke-0 CMB sudah mendekati kesempurnaan termal. Latihan: kelompokkan tiga besaran ($T_0$, indeks spektral $n_s$, dan distorsi $\mu$) ke Buku 34 atau Buku 35.</p>
+  <p>Contoh: Saat ini (z = 0), R = 0,685 / 0,315 = 2,17. Saat rekombinasi (z = 1090), R = 2,17 / (1091)^3 = 1,67 × 10^−9. Latihan: Pada pergeseran merah berapa ρ_Λ tepat sama dengan ρ_m (R = 1)? Jawaban: (1 + z)^3 = 2,17 → z_Λm = 0,295 (~3,5 miliar tahun lalu).</p>
   <h4>Batas Cakupan</h4>
-  <p>Tidak membahas efek lensing CMB, polarisasi mode-B, maupun komponen foreground galaksi.</p>
+  <p>Tidak berspekulasi tentang prinsip antropik atau lanskap multiverse.</p>
   <h4>Keterkaitan</h4>
-  <p>Menjadi transisi editorial yang rapi menuju Pilar Ketiga — kelimpahan unsur ringan primordial pada Bab 8.</p>
+  <p>Menutup inventaris Ω sebelum membahas implikasi usia dan jarak di Bab 8. Sumber rujukan utama: Planck Collaboration, Aghanim et al. (2020), A&amp;A 641:A6, doi:10.1051/0004-6361/201833910.</p>
   <h4>Kesalahan umum</h4>
-  <p>Menganggap fluktuasi $10^{-5}$ melemahkan bukti benda hitam CMB, padahal fluktuasi kecil itu justru menyemai galaksi.</p>
-  <p><strong>Sumber:</strong> Hu & Dodelson (2002), ARA&A 40, 171; Planck Collaboration I (2020), A&A 641, A1.</p>
+  <p>Menyatakan masalah koinsidensi membatalkan bukti ekspansi Hubble atau CMB.</p>
   </details>
 </details>
 
 <details>
-<summary><h2>Bab 8: Pilar Ketiga — Kelimpahan Unsur Ringan Primordial</h2></summary>
-<p><strong>Catatan:</strong> Menjadikan kelimpahan teramati D, $^4$He, dan $^7$Li sebagai pilar bukti empiris bahwa alam semesta sempat melampaui suhu nuklir ($\sim 10^9\ \text{K}$).</p>
+<summary><h2>Bab 8: Waktu Kosmik, Usia Alam Semesta, dan Jarak Kosmologis</h2></summary>
+<p><strong>Catatan:</strong> Bab ini mengonversi pergeseran merah terukur menjadi usia kosmik, waktu lihat-balik, jarak luminositas, dan jarak diameter sudut dalam model FLRW.</p>
+
   <details>
-  <summary><h3>A. Rasio Barion-terhadap-Foton $\eta$ sebagai Pengatur Tunggal</h3></summary>
-  <p><strong>Catatan:</strong> Menjelaskan kesederhanaan prediktif nukleosintesis Big Bang standar (SBBN).</p>
+  <summary><h3>A. Integral Usia Alam Semesta dan Waktu Lihat-Balik</h3></summary>
+  <p><strong>Catatan:</strong> Menghubungkan z langsung ke waktu kosmik dalam satuan gigatahun.</p>
   <p><strong>Brief:</strong></p>
   <h4>Tujuan</h4>
-  <p>Pembaca mampu menghitung $\eta$ dari $\Omega_b h^2$ dan memahami mengapa satu parameter tunggal mengendalikan seluruh kelimpahan unsur ringan.</p>
+  <p>Pembaca mampu menyusun integral usia kosmik t(z) dan waktu lihat-balik t_L(z) serta menafsirkannya untuk z ekstrem.</p>
   <h4>Poin bahasan</h4>
-  <p>Hubungan $\eta_{10} = 10^{10}\eta = 273{,}9\,\Omega_b h^2$ (skala Planck $\approx 6{,}10$); sensitivitas tinggi D/H terhadap $\eta$ sebagai "barionmeter" terbaik; sensitivitas lemah (logaritmik) $Y_p$ terhadap $\eta$.</p>
+  <p>Perbedaan usia saat emisi t(z) dan waktu lihat-balik t_L(z) = t_0 − t(z); nilai standar Planck t_0 = 13,797 ± 0,023 Gyr; dampak nilai H_0 terhadap usia kosmik.</p>
   <h4>Definisi &amp; notasi</h4>
-  <p>Rasio $\eta = n_b / n_\gamma$; $\eta_{10} \equiv 10^{10}\eta$; parameter $\Omega_b h^2$.</p>
+  <p>t_L(z) = (1/H_0) ∫_0^z dz' / [(1+z') E(z')]; t_0 = (1/H_0) ∫_0^∞ dz' / [(1+z') E(z')].</p>
   <h4>Rumus &amp; prosedur</h4>
-  <p>Prosedur hitung: (1) hitung $\rho_{b,0} = \Omega_b h^2 \times 3H_{100}^2/(8\pi G)$; (2) bagi dengan massa proton $m_p$ untuk memperoleh $n_{b,0}$; (3) bagi dengan $n_\gamma = 410{,}72\ \text{cm}^{-3}$ untuk memperoleh $\eta$.</p>
+  <p>Dalam ΛCDM datar (tanpa Ω_r), solusi analitik usia adalah t_0 = [2 / (3 H_0 √Ω_Λ)] arcsinh(√(Ω_Λ / Ω_m)).</p>
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh: untuk $\Omega_b h^2 = 0{,}02230$, diperoleh $\rho_{b,0} = 4{,}189 \times 10^{-28}\ \text{kg/m}^3$, $n_{b,0} = 0{,}2504\ \text{m}^{-3}$, dan $\eta = 6{,}097 \times 10^{-10}$ ($\eta_{10} = 6{,}097$). Latihan: hitung $\eta_{10}$ untuk rentang $\Omega_b h^2 = 0{,}0225$ dan bandingkan deviasinya.</p>
+  <p>Contoh: Dengan H_0 = 67,4 km s^−1 Mpc^−1 (t_H = 14,51 Gyr), Ω_m = 0,315, Ω_Λ = 0,685: √(Ω_Λ/Ω_m) = 1,475, arcsinh(1,475) = 1,181, sehingga t_0 = (2/3) × 14,51 × (1,181/0,8276) = 13,80 Gyr. Latihan: Jika H_0 naik menjadi 73,0 (t_H = 13,39 Gyr) dengan Ω_m dan Ω_Λ sama, berapa t_0? Jawaban: 13,80 × (67,4/73,0) = 12,74 Gyr.</p>
   <h4>Batas Cakupan</h4>
-  <p>Detail laju reaksi nuklir $(p+n\to d+\gamma)$ dan integrasi kode BBN dibahas penuh di Buku 37.</p>
+  <p>Aproksimasi analitik mengabaikan era radiasi (~50 ribu tahun pertama) yang kontribusinya < 0,001 Gyr.</p>
   <h4>Keterkaitan</h4>
-  <p>Menjadi dasar evaluasi tiap unsur ringan pada Subbab 8B–8D dan konsordansi CMB pada Subbab 8E.</p>
+  <p>Memberi uji konsistensi independen usia bintang tertua terhadap H_0 pada Bab 17. Sumber rujukan utama: Planck Collaboration, Aghanim et al. (2020), A&amp;A 641:A6, doi:10.1051/0004-6361/201833910.</p>
   <h4>Kesalahan umum</h4>
-  <p>Mengira $\eta$ berubah drastis terhadap waktu setelah pemusnahan $e^+e^-$ selesai; sebenarnya $\eta$ hampir konstan hingga hari ini.</p>
-  <p><strong>Sumber:</strong> Fields et al. (2025), PDG Review: Big Bang Nucleosynthesis; Cyburt et al. (2016), RMP 88, 015004.</p>
+  <p>Menghitung usia bintang tertua lebih dari 13 Gyr lalu menyimpulkan H_0 = 73 pasti mustahil tanpa memeriksa apakah Ω_m ikut berubah.</p>
   </details>
+
   <details>
-  <summary><h3>B. Kelimpahan Deuterium $(\text{D}/\text{H})_p$ dari Awan Kuasar Miskin Logam</h3></summary>
-  <p><strong>Catatan:</strong> Menguraikan mengapa deuterium menjadi pengukur kerapatan barion primordial paling tajam.</p>
+  <summary><h3>B. Jarak Komoving Radial dan Jarak Tepat Horizon</h3></summary>
+  <p><strong>Catatan:</strong> Menjelaskan bagaimana galaksi yang cahayanya baru tiba kini sudah berada jauh melampaui c t_0.</p>
   <p><strong>Brief:</strong></p>
   <h4>Tujuan</h4>
-  <p>Pembaca memahami cara mengamati deuterium pada $z \sim 2$–$3$ dan menafsirkan nilai rekomendasi PDG terbaru.</p>
+  <p>Pembaca mampu menghitung jarak komoving χ(z) dan radius alam semesta teramati (horizon partikel).</p>
   <h4>Poin bahasan</h4>
-  <p>Pengamatan spektra serapan sistem peredam Lyman-$\alpha$ (DLA) sangat miskin logam ($[\text{Fe/H}] < -2{,}5$) di garis pandang kuasar; pergeseran isotop D I terhadap H I sebesar $-82\ \text{km/s}$; nilai rekomendasi PDG 2025 $(\text{D}/\text{H})_p = (25{,}08 \pm 0{,}29) \times 10^{-6}$.</p>
+  <p>Jarak tempuh cahaya c t_L versus jarak tepat saat ini χ(z); mengapa radius alam semesta teramati mencapai ~46 miliar tahun cahaya (~14,2 Gpc) walau usia hanya 13,8 Gyr.</p>
   <h4>Definisi &amp; notasi</h4>
-  <p>Rasio jumlah $(\text{D}/\text{H})_p$; pergeseran kecepatan isotop $\Delta v = c\Delta\lambda/\lambda \approx -82\ \text{km/s}$.</p>
+  <p>χ(z) = (c / H_0) ∫_0^z dz' / E(z'); jarak Hubble D_H = c / H_0.</p>
   <h4>Rumus &amp; prosedur</h4>
-  <p>Prosedur seleksi sistem DLA: (1) pilih awan dengan profil kecepatan sederhana (sedikit komponen) agar garis D I tidak tertutup sayap H I; (2) pastikan metalisitas sangat rendah sehingga pemrosesan bintang minimal; (3) uji korelasi D/H vs metalisitas untuk memastikan nilai primordial datar.</p>
+  <p>Pada z = 0, c / H_0 = 299792,458 / 67,4 = 4448 Mpc (≈ 14,51 miliar tahun cahaya).</p>
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh: pada garis Lyman-$\alpha$ H I ($121{,}567\ \text{nm}$), pergeseran isotop $-82\ \text{km/s}$ menempatkan garis D I sekitar $0{,}033\ \text{nm}$ ke arah biru. Latihan: mengapa deuterium harus diukur pada awan miskin logam di $z \sim 3$ ketimbang di tata surya?</p>
+  <p>Contoh: Integrasi numerik ΛCDM datar memberi χ(z=1) ≈ 0,765 × D_H ≈ 3403 Mpc dan χ(z=1090) ≈ 3,12 × D_H ≈ 13,9 Gpc (~45,3 miliar tahun cahaya). Latihan: Jika galaksi memancarkan cahaya pada z = 1 (t_L ≈ 7,9 Gyr), mengapa jaraknya kini 3,40 Gpc (~11,1 miliar tahun cahaya)? Jawaban: Karena ruang antara galaksi dan pengamat memuai selama foton merambat.</p>
   <h4>Batas Cakupan</h4>
-  <p>Pemodelan transfer radiatif Voigt profil garis serapan dibahas di luar cakupan buku ini.</p>
+  <p>Integrasi akurat untuk z > 0,5 memerlukan metode kuadratur numerik (mis. Simpson).</p>
   <h4>Keterkaitan</h4>
-  <p>Dipakai pada Bab 9B untuk membuktikan bahwa deuterium tidak diproduksi secara bersih oleh bintang.</p>
+  <p>Menjadi blok pembangun jarak luminositas d_L dan jarak diameter sudut d_A di subbab berikutnya. Sumber rujukan utama: Planck Collaboration, Aghanim et al. (2020), A&amp;A 641:A6, doi:10.1051/0004-6361/201833910.</p>
   <h4>Kesalahan umum</h4>
-  <p>Menggunakan nilai D/H lokal Bima Sakti ($\sim 1{,}5$–$2{,}0 \times 10^{-5}$) tanpa mengoreksi penghancuran oleh generasi bintang (<em>astration</em>).</p>
-  <p><strong>Sumber:</strong> Cooke et al. (2018), ApJ 855, 102; Fields et al. (2025), PDG Review: Big Bang Nucleosynthesis.</p>
+  <p>Menyimpulkan alam semesta teramati berjari-jari tepat 13,8 miliar tahun cahaya karena mengalikan c × t_0 secara statis.</p>
   </details>
+
   <details>
-  <summary><h3>C. Fraksi Massa Helium-4 ($Y_p$) dari Daerah H II Ekstragalaktik</h3></summary>
-  <p><strong>Catatan:</strong> Menjelaskan cara memisahkan helium primordial dari helium tambahan produksi bintang.</p>
+  <summary><h3>C. Jarak Luminositas d_L dan Pengujian Supernova Ia</h3></summary>
+  <p><strong>Catatan:</strong> Menghubungkan fluks teramati dengan luminositas intrinsik di alam semesta memuai.</p>
   <p><strong>Brief:</strong></p>
   <h4>Tujuan</h4>
-  <p>Pembaca dapat melakukan ekstrapolasi linear $Y$ terhadap metalisitas ($\text{O/H}$) untuk mendapatkan $Y_p$.</p>
+  <p>Pembaca mampu menerapkan relasi d_L(z) = (1 + z) χ(z) untuk menghitung fluks atau magnitudo semu sumber jauh.</p>
   <h4>Poin bahasan</h4>
-  <p>Pengukuran garis emisi rekombinasi He I dan H I di galaksi biru kerdil padat (<em>blue compact dwarf galaxies</em>) miskin logam; regresi $Y = Y_p + (dY/dZ)Z$ menuju $Z \to 0$; nilai rekomendasi PDG 2025 $Y_p = 0{,}245 \pm 0{,}003$ vs prediksi SBBN $0{,}2471 \pm 0{,}0002$.</p>
+  <p>Dua faktor reduksi (1+z): penurunan energi tiap foton dan penurunan laju kedatangan foton akibat peregangan waktu; bentuk umum untuk ruang datar.</p>
   <h4>Definisi &amp; notasi</h4>
-  <p>Fraksi massa helium-4 $Y_p = \rho_{\text{He}} / (\rho_{\text{H}} + \rho_{\text{He}})$; rasio kelimpahan oksigen $\text{O/H}$ sebagai pelacak metalisitas.</p>
+  <p>F = L / (4π d_L^2); d_L(z) = (1 + z) D_M(z), dengan D_M = χ untuk k = 0.</p>
   <h4>Rumus &amp; prosedur</h4>
-  <p>Langkah ekstrapolasi: (1) tentukan $n(\text{He})/n(\text{H})$ tiap daerah H II setelah koreksi suhu, kerapatan elektron, dan pemerahan debu; (2) ubah ke fraksi massa $Y = 4y/(1 + 4y + Z)$; (3) cocokkan garis lurus ke titik $\text{O/H} = 0$.</p>
+  <p>Faktorkan peredupan kuadrat: setiap kenaikan faktor (1+z) menurunkan kecerlangan permukaan sumber sebesar (1+z)^−4 (efek Tolman).</p>
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh: pada sistem dengan $y = n(\text{He})/n(\text{H}) = 0{,}081$ dan $Z \approx 0$, fraksi massa $Y \approx (4\times 0{,}081)/(1 + 4\times 0{,}081) = 0{,}2447$. Latihan: hitung nilai $Y$ jika $y = 0{,}083$.</p>
+  <p>Contoh: Galaksi pada z = 1 dengan χ = 3403 Mpc memiliki d_L = 2 × 3403 = 6806 Mpc. Latihan: Hitung modulus jarak μ untuk supernova Ia di z = 1 tersebut; jawaban: μ = 5 log_10(6,806 × 10^8) = 5 × 8,833 = 44,16 mag.</p>
   <h4>Batas Cakupan</h4>
-  <p>Peran $Y_p$ dalam membatasi jumlah spesies neutrino efektif $N_{\text{eff}}$ dibahas ringkas di Bab 17A (dan penuh di Buku 37).</p>
+  <p>Mengabaikan koreksi K spektral dan lensa gravitasi lemah sepanjang garis pandang.</p>
   <h4>Keterkaitan</h4>
-  <p>Menjadi bukti utama bahwa sekitar seperempat massa barion semesta sudah berupa helium sejak awal (Bab 9A).</p>
+  <p>Dipakai langsung dalam uji kecerlangan permukaan Tolman pada Bab 14A. Sumber rujukan utama: Planck Collaboration, Aghanim et al. (2020), A&amp;A 641:A6, doi:10.1051/0004-6361/201833910.</p>
   <h4>Kesalahan umum</h4>
-  <p>Mengabaikan koreksi penyerapan sendiri (<em>self-absorption</em>) dan de-eksitasi tumbukan pada garis emisi He I.</p>
-  <p><strong>Sumber:</strong> Aver et al. (2021), JCAP 03, 027; Fields et al. (2025), PDG Review: Big Bang Nucleosynthesis.</p>
+  <p>Lupa memasukkan salah satu faktor (1+z) sehingga menggunakan d_L = χ atau d_L = √(1+z) χ.</p>
   </details>
+
   <details>
-  <summary><h3>D. Plateau Spite dan Masalah Lithium-7 Primordial</h3></summary>
-  <p><strong>Catatan:</strong> Menyajikan kejujuran ilmiah tentang ketegangan ketiga unsur ringan terhadap prediksi SBBN.</p>
+  <summary><h3>D. Jarak Diameter Sudut d_A dan Fenomena Pembalikan Ukuran</h3></summary>
+  <p><strong>Catatan:</strong> Mengapa galaksi pada z = 3 tampak lebih besar secara sudut daripada galaksi identik pada z = 1,5.</p>
   <p><strong>Brief:</strong></p>
   <h4>Tujuan</h4>
-  <p>Pembaca memahami apa itu *Spite plateau*, seberapa besar selisih $^7$Li observasi vs prediksi, dan kandidat penyebab utamanya.</p>
+  <p>Pembaca mampu menghitung ukuran sudut θ objek standar dan memverifikasi relasi dualitas Etherington.</p>
   <h4>Poin bahasan</h4>
-  <p>Pengukuran kelimpahan Li pada bintang katai halo miskin logam ($-3{,}5 < [\text{Fe/H}] < -1{,}5$); nilai observasi $(\text{Li/H}) = (1{,}6 \pm 0{,}3) \times 10^{-10}$ vs prediksi SBBN $(4{,}72 \pm 0{,}7) \times 10^{-10}$ (selisih faktor $\sim 3$); hipotesis deplesi difusi bintang vs fisika baru.</p>
+  <p>Definisi d_A = l / θ; relasi dualitas d_L = (1 + z)^2 d_A; puncak maksimum d_A(z) di sekitar z ≈ 1,6 dalam ΛCDM standar.</p>
   <h4>Definisi &amp; notasi</h4>
-  <p>Kelimpahan logaritmik $A(\text{Li}) = \log_{10}(n_{\text{Li}}/n_{\text{H}}) + 12$ (plateau Spite $\approx 2{,}2$ vs SBBN $\approx 2{,}67$).</p>
+  <p>d_A(z) = χ(z) / (1 + z) untuk k = 0; sudut dalam radian θ = l / d_A.</p>
   <h4>Rumus &amp; prosedur</h4>
-  <p>Prosedur diagnosis: (1) periksa stabilitas kelimpahan Li terhadap suhu efektif dan metalisitas bintang katai halo; (2) bandingkan nilai observasi dengan prediksi SBBN pada $\eta_{10} = 6{,}10$; (3) evaluasi bukti pengamatan deplesi internal bintang.</p>
+  <p>Uji dualitas Etherington: rasio η_E = d_L / [(1 + z)^2 d_A] harus tepat sama dengan 1 dalam setiap teori gravitasi metrik tanpa penyerapan foton.</p>
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh: nilai $A(\text{Li}) = 2{,}20$ berarti $n_{\text{Li}}/n_{\text{H}} = 10^{-9{,}8} \approx 1{,}58 \times 10^{-10}$, kira-kira sepertiga nilai prediksi SBBN. Latihan: hitung rasio kelimpahan prediksi terhadap observasi jika $A(\text{Li})_{\text{SBBN}} = 2{,}67$.</p>
+  <p>Contoh: Pada z = 1 (χ = 3403 Mpc), d_A = 3403 / 2 = 1701,5 Mpc. Sebuah galaksi berdiameter 30 kpc membentang sudut θ = 0,03 / 1701,5 = 1,76 × 10^−5 rad ≈ 3,64″. Latihan: Hitung d_A pada z = 1090 bila χ ≈ 13,9 Gpc; jawaban: 13900 / 1091 = 12,74 Mpc (~1091 kali lebih kecil dari jarak komovingnya).</p>
   <h4>Batas Cakupan</h4>
-  <p>Analisis mekanisme peluruhan partikel eksotis pemecah masalah lithium diserahkan ke Buku 37.</p>
+  <p>Relasi dualitas mengasumsikan konservasi jumlah foton (tidak ada foton-aksion atau debu abu-abu).</p>
   <h4>Keterkaitan</h4>
-  <p>Melengkapi gambaran akurat Pilar Ketiga: dua sukses luar biasa (D dan $^4$He) serta satu masalah terbuka ($^7$Li).</p>
+  <p>Kunci geometris untuk membaca skala sudut penggaris standar BAO pada Bab 15. Sumber rujukan utama: Planck Collaboration, Aghanim et al. (2020), A&amp;A 641:A6, doi:10.1051/0004-6361/201833910; DESI Collaboration, Adame et al. (2025), JCAP 02(2025):021, doi:10.1088/1475-7516/2025/02/021.</p>
   <h4>Kesalahan umum</h4>
-  <p>Menyembunyikan masalah $^7$Li dalam penyajian Big Bang atau sebaliknya mengklaim $^7$Li menggugurkan seluruh model meskipun D dan $^4$He konsisten sangat presisi.</p>
-  <p><strong>Sumber:</strong> Spite & Spite (1982), A&A 115, 357; Fields et al. (2025), PDG Review: Big Bang Nucleosynthesis; ArXiv:2512.11163.</p>
+  <p>Mengasumsikan benda yang semakin jauh selalu memiliki ukuran sudut semakin kecil di ruang yang memuai.</p>
   </details>
+
   <details>
-  <summary><h3>E. Konsordansi Independen BBN dan Kerapatan Barion CMB</h3></summary>
-  <p><strong>Catatan:</strong> Menyatukan Pilar Kedua dan Pilar Ketiga dalam satu diagram uji silang parameter.</p>
+  <summary><h3>E. Jejak Uji Konsistensi Usia Bintang Tertua terhadap H_0</h3></summary>
+  <p><strong>Catatan:</strong> Mengevaluasi batas bawah usia alam semesta dari evolusi bintang.</p>
   <p><strong>Brief:</strong></p>
   <h4>Tujuan</h4>
-  <p>Pembaca mampu mengevaluasi mengapa kecocokan $\Omega_b h^2$ dari dua fisika yang terpisah ratusan ribu tahun menjadi bukti terkuat Big Bang Panas.</p>
+  <p>Pembaca mampu membandingkan usia gugus bola dan bintang miskin logam tertua terhadap prediksi t_0(H_0, Ω_m).</p>
   <h4>Poin bahasan</h4>
-  <p>Perbandingan pita $\Omega_b h^2$ dari BBN ($\text{D}+^4\text{He}$, epoch $\sim 3$ menit) dan pita $\Omega_b h^2$ dari CMB Planck ($0{,}02230 \pm 0{,}00021$, epoch $\sim 380.000$ tahun); konvergensi pada $\eta_{10} \approx 6{,}1$; implikasi terhadap keberadaan materi gelap non-barionik.</p>
+  <p>Metode penentuan usia gugus bola melalui <em>main-sequence turnoff</em> dan katai putih; batas bawah empiris t_* ≈ 12,5–13,5 Gyr; ruang parameter (H_0, Ω_m) yang kompatibel.</p>
   <h4>Definisi &amp; notasi</h4>
-  <p>Rentang kepercayaan 68% dan 95% CL untuk $\Omega_b h^2$; rasio $\Omega_m / \Omega_b \approx 6{,}4$.</p>
+  <p>Syarat kausalitas: t_0(H_0, Ω_m, Ω_Λ) ≥ t_* + Δt_form, dengan Δt_form ≈ 0,1–0,3 Gyr.</p>
   <h4>Rumus &amp; prosedur</h4>
-  <p>Prosedur konsordansi: (1) petakan pita 95% CL D/H pada sumbu $\eta_{10}$; (2) tumpang-tindihkan pita 95% CL $\Omega_b h^2$ dari CMB; (3) periksa luas irisan bersama dan bandingkan terhadap total $\Omega_m = 0{,}315$.</p>
+  <p>Kombinasi t_0 ∝ H_0^−1 membatasi batas atas H_0 bila Ω_m tetap tinggi.</p>
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh: dengan $\Omega_b = 0{,}049$ dan total $\Omega_m = 0{,}315$, hanya sekitar $15{,}6\%$ materi di alam semesta berupa barion biasa; sisanya ($\approx 84{,}4\%$) non-barionik. Latihan: hitung fraksi barion jika $\Omega_m = 0{,}307$ dan $H_0 = 67{,}97$.</p>
+  <p>Contoh: Jika t_0 = 13,80 Gyr (Planck) dan bintang tertua berumur 13,0 ± 0,6 Gyr, selisihnya +0,8 Gyr (aman). Latihan: Jika ada objek berumur 13,6 Gyr sementara model Einstein–de Sitter (Ω_m=1, H_0=67,4) hanya memberi t_0 = 9,67 Gyr, berapa defisit usianya? Jawaban: Defisit 3,93 Gyr (model gagal secara tegas).</p>
   <h4>Batas Cakupan</h4>
-  <p>Bukti kinematik dan gravitasi materi gelap dibahas rinci pada Buku 38.</p>
+  <p>Tidak memodelkan konveksi dalam dan difusi helium bintang secara rinci.</p>
   <h4>Keterkaitan</h4>
-  <p>Menutup Bab 8 dan menyiapkan argumen perbandingan terhadap nukleosintesis bintang di Bab 9.</p>
+  <p>Memperkuat argumen historis penerimaan Ω_Λ > 0 dan uji konsistensi di Bab 17. Sumber rujukan utama: Planck Collaboration, Aghanim et al. (2020), A&amp;A 641:A6, doi:10.1051/0004-6361/201833910.</p>
   <h4>Kesalahan umum</h4>
-  <p>Menganggap kecocokan $\Omega_b h^2$ antara D/H dan CMB hanya kebetulan karena keduanya berada di rentang angka yang sama-sama kecil.</p>
-  <p><strong>Sumber:</strong> Aghanim et al. (2020), A&A 641, A6; Cooke et al. (2018), ApJ 855, 102.</p>
+  <p>Mengabaikan ketidakpastian jarak dan kelimpahan oksigen/alfa saat mengutip usia bintang tertua sebagai bukti tunggal.</p>
   </details>
 </details>
 
 <details>
-<summary><h2>Bab 9: Mengapa Alam Semesta Tidak Hanya Menghasilkan Unsur di Bintang</h2></summary>
-<p><strong>Catatan:</strong> Menjawab sanggahan klasik bahwa helium dan unsur ringan mungkin seluruhnya merupakan hasil fusi bintang tanpa fase panas purba.</p>
+<summary><h2>Bab 9: Latar Belakang Gelombang Mikro Kosmik sebagai Gema Termal</h2></summary>
+<p><strong>Catatan:</strong> Bab ini membahas pilar bukti kedua: radiasi sisa era panas yang diprediksi sejak 1948 dan ditemukan secara tak terduga pada 1965.</p>
+
   <details>
-  <summary><h3>A. Batas Produksi Helium-4 oleh Fusi Bintang Selama Usia Kosmik</h3></summary>
-  <p><strong>Catatan:</strong> Menghitung anggaran energi cahaya terintegrasi seluruh bintang untuk menguji klaim produksi $^4$He.</p>
+  <summary><h3>A. Prediksi Awal Alpher, Herman, dan Gamow (1948)</h3></summary>
+  <p><strong>Catatan:</strong> Bagaimana syarat reaksi nuklir awal memprediksi keberadaan lautan foton sisa.</p>
   <p><strong>Brief:</strong></p>
   <h4>Tujuan</h4>
-  <p>Pembaca mampu memperkirakan energi radiasi yang dilepaskan jika $25\%$ massa barion diubah menjadi helium oleh bintang.</p>
+  <p>Pembaca mampu menjelaskan penalaran fisis mengapa pembentukan deuterium awal menuntut suhu latar hari ini beberapa kelvin.</p>
   <h4>Poin bahasan</h4>
-  <p>Energi ikat fusi $4p \to {^4\text{He}}$ ($\approx 0{,}007\,m c^2$ per nukleon); estimasi rapat energi cahaya bintang terintegrasi (EBL) dibanding energi dari pembentukan $Y = 0{,}245$; selisih lebih dari satu orde magnitudo.</p>
+  <p>Makalah Alpher, Bethe, & Gamow (1948) tentang asal unsur kimia; prediksi lanjutan Alpher & Herman (~5 K) dan Dicke–Peebles–Roll–Wilkinson; konsep permukaan hamburan terakhir.</p>
   <h4>Definisi &amp; notasi</h4>
-  <p>Efisiensi fusi nuklir $\epsilon = 0{,}007$; rapat energi radiasi $u_{\text{star}} = \epsilon Y \rho_b c^2$.</p>
+  <p>Temperatur rekombinasi T_rec ≈ 3000 K (energi k_B T ≈ 0,26 eV); faktor ekspansi z_rec ≈ 1090.</p>
   <h4>Rumus &amp; prosedur</h4>
-  <p>Prosedur anggaran energi: (1) hitung $u_{\text{fusi}} = 0{,}007 \times 0{,}245 \times \rho_b c^2$; (2) bandingkan dengan rapat energi total cahaya bintang/debu (EBL) yang teramati ($\sim 50$–$100\ \text{nW m}^{-2}\text{ sr}^{-1}$); (3) periksa rasio energi.</p>
+  <p>Estimasi kasar T_0 = T_rec / (1 + z_rec) ≈ 3000 / 1091 ≈ 2,75 K.</p>
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh: mengubah $25\%$ barion ($\rho_{b,0} = 4{,}19 \times 10^{-28}\ \text{kg/m}^3$) menjadi $^4$He melepaskan $u_{\text{fusi}} \approx 6{,}46 \times 10^{-14}\ \text{J/m}^3$ ($0{,}40\ \text{eV/cm}^3$), jauh melampaui rapat energi cahaya bintang teramati ($\sim 0{,}02$–$0{,}05\ \text{eV/cm}^3$). Latihan: hitung fraksi helium maksimum yang dapat dibuat bintang jika $u_{\text{star}} = 0{,}04\ \text{eV/cm}^3$.</p>
+  <p>Contoh: Apabila T_rec = 2970 K dan z_rec = 1089, T_0 = 2970 / 1090 = 2,725 K. Latihan: Jika alam semesta belum pernah memuai setelah rekombinasi (z = 0), berapa suhu langit malam hari ini? Jawaban: ~3000 K (langit akan seterang permukaan bintang katai merah).</p>
   <h4>Batas Cakupan</h4>
-  <p>Distribusi spektral lengkap latar inframerah kosmik (CIB) tidak dibahas rinci di sini.</p>
+  <p>Tidak membahas fisika kuantum ionisasi Saha secara mendalam (milik Buku 35).</p>
   <h4>Keterkaitan</h4>
-  <p>Langsung memperkuat interpretasi $Y_p$ primordial pada Bab 8C.</p>
+  <p>Membuka analisis eksperimental penemuan 1965 di subbab B dan spektrum FIRAS di Bab 10. Sumber rujukan utama: Alpher, Bethe, &amp; Gamow (1948), Phys. Rev. 73:803–804, doi:10.1103/PhysRev.73.803; Penzias &amp; Wilson (1965), ApJ 142:419–421, doi:10.1086/148307.</p>
   <h4>Kesalahan umum</h4>
-  <p>Lupa memperhitungkan bahwa pembentukan helium di bintang selalu disertai pelepasan foton besar yang pasti meninggalkan jejak terang di langit.</p>
-  <p><strong>Sumber:</strong> Madau & Dickinson (2014), ARA&A 52, 415; Ryden (2017), Introduction to Cosmology, Bab 9.</p>
+  <p>Mengira Big Bang baru diprediksi memiliki radiasi sisa setelah Penzias & Wilson menemukannya, padahal prediksi teoretisnya sudah terbit 17 tahun lebih awal.</p>
   </details>
+
   <details>
-  <summary><h3>B. Destruksi Bersih Deuterium di Interior Bintang</h3></summary>
-  <p><strong>Catatan:</strong> Menjelaskan mengapa bintang justru mengurangi deuterium, bukan memproduksinya.</p>
+  <summary><h3>B. Penemuan Penzias dan Wilson (1965) pada 4080 MHz</h3></summary>
+  <p><strong>Catatan:</strong> Analisis sinyal derau isotropik 3,5 K dari antena tanduk Holmdel.</p>
   <p><strong>Brief:</strong></p>
   <h4>Tujuan</h4>
-  <p>Pembaca memahami secara konseptual kerentanan inti deuterium dan alasan D menjadi penunjuk satu arah (<em>monotonic tracer</em>).</p>
+  <p>Pembaca mampu membedakan derau termal antena, atmosfer, dan galaksi dari sinyal kosmik ekstra 3,5 ± 1,0 K.</p>
   <h4>Poin bahasan</h4>
-  <p>Energi ikat deuterium hanya $2{,}22\ \text{MeV}$ ($1{,}11\ \text{MeV}$/nukleon); pembakaran deuterium pada suhu pra-deret utama $T \gtrsim 10^6\ \text{K}$ ($D + p \to {^3\text{He}} + \gamma$); ketiadaan jalur astrofisika bersih yang mengembalikan D dalam jumlah kosmologis.</p>
+  <p>Pengukuran antena reflektor tanduk 20 kaki Bell Labs di frekuensi 4080 MHz (λ = 7,35 cm); koreksi atmosfer ~2,3 K, rugi ohmik ~0,9 K, dan derau latar belakang; sifat isotropik tanpa variasi siang/malam atau musim.</p>
   <h4>Definisi &amp; notasi</h4>
-  <p>Energi ikat deuteron $B_D = 2{,}225\ \text{MeV}$; laju penurunan relatif (*astration factor*) $(\text{D/H})_{\text{ISM}} / (\text{D/H})_p$.</p>
+  <p>Temperatur antena total T_ant = 6,7 K; kontribusi non-kosmik ~3,2 K; residu berlebih ΔT = 3,5 ± 1,0 K.</p>
   <h4>Rumus &amp; prosedur</h4>
-  <p>Uji logika astrofisika: (1) periksa suhu pembakaran D vs suhu fusi H; (2) karena D terbakar pada suhu jauh lebih rendah, setiap generasi bintang yang mendaur ulang gas selalu menghancurkan D; (3) simpulkan nilai tertinggi D di awan miskin logam sebagai batas bawah nilai primordial.</p>
+  <p>Frekuensi ν = 4,080 GHz bersesuaian dengan panjang gelombang λ = c / ν = 2,9979×10^8 / 4,080×10^9 = 7,35 cm.</p>
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh: deuterium di medium antarbintang lokal ($\sim 1{,}5$–$2{,}0 \times 10^{-5}$) lebih rendah $\sim 20$–$40\%$ dibanding awan kuasar $z \sim 3$ ($2{,}51 \times 10^{-5}$), tepat seperti prediksi penghancuran oleh bintang. Latihan: sebutkan mengapa proses spalasi sinar kosmik gagal menjelaskan kelimpahan D primordial tanpa membuat berlebih unsur Li/Be/B.</p>
+  <p>Contoh: Energi satu foton pada λ = 7,35 cm adalah E = hc/λ = 2,70 × 10^−24 J (16,9 μeV). Latihan: Bandingkan E ini terhadap energi termal rata-rata k_B T pada T = 2,725 K (k_B T = 235 μeV); jawaban: E / (k_B T) = 0,072 (berada jauh di rezim Rayleigh–Jeans).</p>
   <h4>Batas Cakupan</h4>
-  <p>Perhitungan rinci evolusi kimia galaksi dengan aliran masuk gas (<em>infall</em>) dibahas di Buku 27.</p>
+  <p>Detail desain penguat maser ruby dan kalibrator beban dingin cair helium tidak dibahas secara teknik kelistrikan.</p>
   <h4>Keterkaitan</h4>
-  <p>Meneguhkan mengapa $(\text{D/H})_p$ menjadi alat penimbang barion terkuat pada Bab 8B.</p>
+  <p>Menjadi tonggak empiris yang sekaligus melumpuhkan model steady-state di Bab 13. Sumber rujukan utama: Penzias &amp; Wilson (1965), ApJ 142:419–421, doi:10.1086/148307.</p>
   <h4>Kesalahan umum</h4>
-  <p>Menyimpulkan deuterium yang ditemukan di lautan Bumi merupakan produk fusi bintang Matahari.</p>
-  <p><strong>Sumber:</strong> Epstein, Lattimer & Schramm (1976), Nature 263, 198; Linsky et al. (2006), ApJ 647, 1106.</p>
+  <p>Menyatakan Penzias dan Wilson langsung mengukur seluruh kurva benda hitam Planck; mereka hanya mengukur satu titik frekuensi (4080 MHz).</p>
   </details>
+
   <details>
-  <summary><h3>C. Ketidakcocokan Rasio H/He/Li Bintang terhadap Data Galaksi Miskin Logam</h3></summary>
-  <p><strong>Catatan:</strong> Membandingkan pola unsur ringan dari nukleosintesis bintang vs nukleosintesis awal.</p>
+  <summary><h3>C. Mengapa Model Steady-State Gagal Menjelaskan CMB</h3></summary>
+  <p><strong>Catatan:</strong> Uji kesesuaian suhu dan isotropi terhadap hipotesis debu antarbintang.</p>
   <p><strong>Brief:</strong></p>
   <h4>Tujuan</h4>
-  <p>Pembaca dapat membedakan unsur yang melimpah sebelum ada bintang (H, $^4$He, D) dari unsur berat produk bintang (C, N, O, Fe).</p>
+  <p>Pembaca mampu menjelaskan dua syarat berat bagi model steady-state untuk meniru CMB tanpa era panas awal.</p>
   <h4>Poin bahasan</h4>
-  <p>Ketiadaan korelasi tajam antara $Y$ dan $Z$ di bawah nilai dasar $Y_p \approx 0{,}245$; tren naik linear unsur berat (C, O, Fe) menuju nol saat $Z \to 0$; jurang kesenjangan antara produksi helium bintang ($\Delta Y \sim 0{,}01$–$0{,}02$ di Matahari) dan total $Y_\odot \approx 0{,}27$.</p>
+  <p>Upaya ‘termalisasi cahaya bintang oleh butir besi/jarum debu’; masalah menghasilkan isotropi ekstrem ΔT/T ~ 10^−5 sekaligus tembus pandang terhadap kuasar jauh di z > 6; ketiadaan mekanisme spektrum Planck murni.</p>
   <h4>Definisi &amp; notasi</h4>
-  <p>Rasio pengayaan $\Delta Y / \Delta Z \approx 1{,}5$–$2{,}0$; kelimpahan dasar $Y_p$.</p>
+  <p>Kedalaman optik τ_debu; kontras kecerlangan anisotropi ΔT/T ~ 10^−5.</p>
   <h4>Rumus &amp; prosedur</h4>
-  <p>Langkah analisis diagram $Y$–$Z$: (1) plot data daerah H II dan bintang lokal; (2) periksa perpotongan sumbu-$Y$ saat $Z=0$; (3) bandingkan dengan prediksi nol jika seluruh helium berasal dari bintang.</p>
+  <p>Jika τ_debu ≫ 1 pada panjang gelombang milimeter agar menghasilkan benda hitam sempurna, maka galaksi jauh pada gelombang submilimeter akan teredam hebat menurut exp(−τ_debu).</p>
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh: dengan $Z_\odot \approx 0{,}014$ dan $\Delta Y/\Delta Z \approx 1{,}8$, kontribusi bintang terhadap helium Matahari hanya $\Delta Y \approx 0{,}025$, menyisakan $\approx 0{,}245$ yang sudah ada sebelum bintang pertama terbentuk. Latihan: hitung perkiraan $Y$ pada galaksi dengan $Z = 0{,}001$ memakai model yang sama.</p>
+  <p>Contoh: Pada τ_debu = 3, fraksi transmisi foton hanya exp(−3) = 0,0498 (~5%), bertentangan dengan pengamatan tegas galaksi submilimeter pada z > 3. Latihan: Berapa fraksi energi yang terserap bila τ_debu = 5? Jawaban: 1 − exp(−5) = 99,3%.</p>
   <h4>Batas Cakupan</h4>
-  <p>Detail pengayaan unsur berat (proses-$s$ dan proses-$r$) dibahas pada Buku 20 dan Buku 29.</p>
+  <p>Tidak mengulas secara luas seluruh variasi model quasi-steady-state.</p>
   <h4>Keterkaitan</h4>
-  <p>Memberi landasan observasional kuat untuk memisahkan era BBN dari era evolusi bintang.</p>
+  <p>Terhubung langsung dengan evaluasi komprehensif Bab 13. Sumber rujukan utama: Penzias &amp; Wilson (1965), ApJ 142:419–421, doi:10.1086/148307; Fixsen (2009), ApJ 707(2):916–920, doi:10.1088/0004-637X/707/2/916.</p>
   <h4>Kesalahan umum</h4>
-  <p>Menganggap seluruh helium di Matahari dihasilkan oleh reaksi rantai proton-proton di inti Matahari sendiri.</p>
-  <p><strong>Sumber:</strong> Peimbert et al. (2017), PASP 129, 082001; Fields et al. (2025), PDG Review.</p>
+  <p>Menganggap keberadaan CMB saja sudah membuktikan fluktuasi anisotropi, padahal bukti utama terhadap steady-state datang dari kesempurnaan spektrum termal ditambah transparansi langit jauh.</p>
   </details>
+
   <details>
-  <summary><h3>D. Perbedaan Skala Energi MeV di Semesta Awal vs keV di Inti Bintang</h3></summary>
-  <p><strong>Catatan:</strong> Menjelaskan perbedaan lingkungan fisis yang membuat produk nuklir purba unik.</p>
+  <summary><h3>D. Transparansi Alam Semesta dan Permukaan Hamburan Terakhir</h3></summary>
+  <p><strong>Catatan:</strong> Gagasan intuitif mengapa CMB datang dari bola jarak 13,8 miliar tahun lalu.</p>
   <p><strong>Brief:</strong></p>
   <h4>Tujuan</h4>
-  <p>Pembaca dapat membandingkan suhu, kerapatan, dan durasi reaksi antara inti Matahari dan semesta awal pada $t \sim 1$–$3$ menit.</p>
+  <p>Pembaca mampu membedakan analogi permukaan awan foton CMB dari permukaan fisik benda padat.</p>
   <h4>Poin bahasan</h4>
-  <p>Inti Matahari: $T \approx 1{,}5 \times 10^7\ \text{K}$ ($k_B T \approx 1{,}3\ \text{keV}$), $\rho \approx 150\ \text{g/cm}^3$, durasi $\sim 10^{10}\ \text{yr}$; BBN: $T \sim 10^9\ \text{K}$ ($k_B T \sim 0{,}1\ \text{MeV}$), kerapatan barion sangat rendah ($\sim 10^{-5}\ \text{g/cm}^3$), durasi hanya beberapa menit; mengapa unsur lebih berat dari A=7 terhambat (*mass gap* A=5 dan A=8).</p>
+  <p>Perubahan mendadak jalur bebas rata-rata foton Thomson λ_mfp saat elektron bergabung membentuk hidrogen netral pada z ≈ 1090; tebal relatif lapisan rekombinasi Δz ≈ 80–100.</p>
   <h4>Definisi &amp; notasi</h4>
-  <p>Energi termal $k_B T$; celah kestabilan nuklir $A = 5$ dan $A = 8$.</p>
+  <p>λ_mfp = 1 / (n_e σ_T); σ_T = 6,6525 × 10^−29 m^2.</p>
   <h4>Rumus &amp; prosedur</h4>
-  <p>Prosedur perbandingan: (1) ubah suhu ke satuan energi $k_B T$; (2) bandingkan dengan penghalang Coulomb dua inti helium; (3) periksa apakah kerapatan cukup tinggi untuk proses triple-$\alpha$ dalam rentang waktu $\sim 180$ detik.</p>
+  <p>Hamburan terakhir terjadi ketika laju hamburan Thomson Γ = n_e σ_T c turun menjadi sebanding dengan laju ekspansi H(z).</p>
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh: pada $T = 10^9\ \text{K}$, energi termal rata-rata $\approx 86\ \text{keV}$ (cukup tinggi untuk reaksi cepat $p+n \to d+\gamma$), namun karena ekspansi cepat dan tiadanya inti stabil bermassa 5 atau 8, sintesis berhenti di Li/Be ringan. Latihan: bandingkan durasi reaksi BBN ($\sim 180\ \text{s}$) dengan waktu hidup Matahari ($3{,}16 \times 10^{17}\ \text{s}$).</p>
+  <p>Contoh: Saat ini dengan n_e ≈ 0,25 m^−3 (rata-rata kosmik terionisasi), λ_mfp = 1 / (0,25 × 6,65×10^−29) = 6,0 × 10^28 m (≈ 1950 Gpc atau ≈ 6300 miliar tahun cahaya ≫ radius alam semesta teramati). Latihan: Berapa kali lebih besar kepadatan elektron saat z = 1090 sebelum rekombinasi? Jawaban: (1091)^3 ≈ 1,30 × 10^9 kali.</p>
   <h4>Batas Cakupan</h4>
-  <p>Persamaan diferensial jaringan reaksi nuklir BBN sepenuhnya menjadi milik Buku 37.</p>
+  <p>Tidak membahas profil fungsi visibilitas g(η) secara matematis penuh (milik Buku 35).</p>
   <h4>Keterkaitan</h4>
-  <p>Menutup argumen mengapa bintang tidak menggantikan BBN dan menjelaskan alasan kelimpahan berhenti di $^7$Li.</p>
+  <p>Menjelaskan asal fisis foton yang spektrumnya dianalisis di Bab 10. Sumber rujukan utama: Planck Collaboration, Aghanim et al. (2020), A&amp;A 641:A6, doi:10.1051/0004-6361/201833910.</p>
   <h4>Kesalahan umum</h4>
-  <p>Mengira karena BBN sangat panas, semesta awal juga harus memproduksi karbon, oksigen, dan besi dalam jumlah besar.</p>
-  <p><strong>Sumber:</strong> Wagoner, Fowler & Hoyle (1967), ApJ 148, 3; Kolb & Turner (1990), The Early Universe, Bab 4.</p>
+  <p>Membayangkan permukaan hamburan terakhir berada di ‘tepi luar ruang’ tertentu, padahal permukaan itu berpusat pada pengamat mana pun.</p>
   </details>
+
   <details>
-  <summary><h3>E. Demarkasi ke Jaringan Reaksi Detail di Buku 37</h3></summary>
-  <p><strong>Catatan:</strong> Menjelaskan batas antara bukti pengamatan kelimpahan dan komputasi nukleosintesis.</p>
+  <summary><h3>E. Isotropi Orde Nol dan Pemisahan Ruang Lingkup ke Buku 35</h3></summary>
+  <p><strong>Catatan:</strong> Menetapkan batas antara bukti keberadaan gema termal dan analisis peta fluktuasi.</p>
   <p><strong>Brief:</strong></p>
   <h4>Tujuan</h4>
-  <p>Pembaca memahami bagian mana dari nukleosintesis yang sudah cukup untuk membuktikan Big Bang Panas dan bagian mana yang berlanjut ke Buku 37.</p>
+  <p>Pembaca mampu menjelaskan besaran suhu rata-rata dan dipol gerak lokal tanpa melangkah ke dekomposisi harmonik bola C_ℓ.</p>
   <h4>Poin bahasan</h4>
-  <p>Pembedaan antara uji konsordansi kelimpahan teramati (Buku 34) versus penurunan pembekuan rasio neutron-terhadap-proton ($/p$), bottleneck deuterium, serta penampang reaksi nuklir (Buku 37).</p>
+  <p>Keseragaman suhu CMB ke segala arah hingga 1 bagian dalam 10^5 setelah dikurangi dipol lokal ~3,36 mK; ringkasan peran peta anisotropi sebagai penegas parameter Ω.</p>
   <h4>Definisi &amp; notasi</h4>
-  <p>Rasio pembekuan $(n/p)_f \approx 1/6$ (dan $\approx 1/7$ saat peluruhan neutron dimulai); perkiraan cepat $Y_p \approx 2(n/p)/[1+(n/p)]$.</p>
+  <p>T_0 = 2,72548 K; amplitudo dipol ΔT_dip ≈ 3,36 mK (fraksi ~1,23 × 10^−3).</p>
   <h4>Rumus &amp; prosedur</h4>
-  <p>Prosedur estimasi kilat: (1) gunakan $(n/p) \approx 1/7$ saat sintesis mulai; (2) substitusikan ke rumus massa helium $Y_p \approx 2(1/7)/(8/7) = 0{,}25$; (3) rujuk Buku 37 untuk integrasi penuh.</p>
+  <p>Pergeseran Doppler dipol suhu pada sudut θ terhadap arah gerak Matahari memenuhi T(θ) ≈ T_0 (1 + (v/c) cos θ).</p>
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh: rumus sederhana $Y_p \approx 2(n/p)/[1+(n/p)]$ dengan $n/p = 1/7$ langsung menghasilkan $0{,}25$, sangat dekat dengan hasil observasi $0{,}245 \pm 0{,}003$. Latihan: hitung nilai $Y_p$ jika rasio $n/p$ berubah menjadi $1/6$.</p>
+  <p>Contoh: Dengan v = 369,8 km s^−1 (β = 1,233 × 10^−3), ΔT_dip = 2,72548 × 1,233×10^−3 = 3,36 mK. Latihan: Hitung suhu CMB maksimum tepat di arah apeks dipol; jawaban: 2,72548 + 0,00336 = 2,72884 K.</p>
   <h4>Batas Cakupan</h4>
-  <p>Koreksi waktu hidup neutron $\tau_n = 878{,}4\ \text{s}$ dan kode numerik PArthENoPE/PRIMAT tidak diturunkan di sini.</p>
+  <p>Puncak akustik ke-1/2/3, peta WMAP/Planck, dan polarisasi E/B-mode seluruhnya diserahkan ke Buku 35.</p>
   <h4>Keterkaitan</h4>
-  <p>Mengakhiri tiga bab pilar bukti (Bab 5–9) sebelum menguji pesaing historis utamanya: model keadaan tunak (Bab 10–11).</p>
+  <p>Menghormati batas cakupan Buku 34 sekaligus memberi jembatan mulus ke Buku 35. Sumber rujukan utama: Fixsen (2009), ApJ 707(2):916–920, doi:10.1088/0004-637X/707/2/916; Planck Collaboration, Aghanim et al. (2020), A&amp;A 641:A6, doi:10.1051/0004-6361/201833910.</p>
   <h4>Kesalahan umum</h4>
-  <p>Menyamakan rumus kilat $n/p$ dengan seluruh presisi model nuklir modern yang menyertakan ratusan penampang reaksi.</p>
-  <p><strong>Sumber:</strong> Fields et al. (2025), PDG Review: Big Bang Nucleosynthesis; Pitrou et al. (2018), Phys. Rep. 754, 1.</p>
+  <p>Menafsirkan anisotropi dipol 3,36 mK sebagai bukti alam semesta tidak isotropik, padahal itu hanya efek gerak Matahari terhadap kerangka CMB.</p>
   </details>
 </details>
 
 <details>
-<summary><h2>Bab 10: Model Keadaan Tunak (Steady-State) dan Prinsip Kosmologis Sempurna</h2></summary>
-<p><strong>Catatan:</strong> Memaparkan arsitektur teoritis pesaing utama Big Bang pada periode 1948–1965 secara adil dan presisi agar falsifikasinya di Bab 11 berbasis angka.</p>
+<summary><h2>Bab 10: Spektrum Benda Hitam FIRAS dan Evolusi Suhu T(z)</h2></summary>
+<p><strong>Catatan:</strong> Bab ini menguji presisi spektrum Planck radiasi latar serta pembuktian langsung bahwa alam semesta masa lalu memang lebih panas.</p>
+
   <details>
-  <summary><h3>A. Postulat Bondi–Gold–Hoyle (1948) dan Prinsip Kosmologis Sempurna</h3></summary>
-  <p><strong>Catatan:</strong> Membedakan Prinsip Kosmologis biasa dari Prinsip Kosmologis Sempurna.</p>
+  <summary><h3>A. Hukum Radiasi Planck dan Puncak Frekuensi CMB</h3></summary>
+  <p><strong>Catatan:</strong> Menentukan kerapatan energi, jumlah foton, dan panjang gelombang puncak CMB.</p>
   <p><strong>Brief:</strong></p>
   <h4>Tujuan</h4>
-  <p>Pembaca memahami implikasi fisika dari mengasumsikan alam semesta tampak sama bukan hanya di setiap lokasi, tetapi juga di setiap waktu.</p>
+  <p>Pembaca mampu menghitung energi puncak, frekuensi puncak, dan kerapatan jumlah foton CMB saat ini.</p>
   <h4>Poin bahasan</h4>
-  <p>Makalah Bondi & Gold (1948) dan Hoyle (1948); invarian metrik de Sitter ($a(t) = e^{H_0 t}$, $H(t) = \text{konstan}$); ketiadaan awal mula ($t \to -\infty$) dan ketiadaan fase padat panas purba.</p>
+  <p>Rumus intensitas spesifik B_ν(T); hukum pergeseran Wien dalam frekuensi dan panjang gelombang; kerapatan jumlah foton n_γ ≈ 411 cm^−3.</p>
   <h4>Definisi &amp; notasi</h4>
-  <p>Prinsip Kosmologis Sempurna (PCP); medan penciptaan skalar $C$ (formulasi Hoyle); konstanta Hubble konstan $H(t) = H_0$.</p>
+  <p>B_ν(T) = (2hν^3/c^2) / [exp(hν/k_B T) − 1]; n_γ = [2ζ(3)/π^2] (k_B T / ℏc)^3.</p>
   <h4>Rumus &amp; prosedur</h4>
-  <p>Prosedur perbandingan asumsi: (1) periksa apakah kerapatan rata-rata $\rho(t)$ bergantung waktu; (2) bila $\rho = \text{konstan}$ sementara $V \propto e^{3H_0 t}$, maka harus ada suku sumber massa positif; (3) turunkan prediksi evolusi populasi.</p>
+  <p>Puncak B_ν terjadi pada ν_peak ≈ 58,79 GHz × (T / 1 K); puncak B_λ terjadi pada λ_peak ≈ 2,8978 mm / (T / 1 K).</p>
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh: pada ekspansi eksponensial $a(t) = e^{H_0 t}$, jarak antara dua galaksi berlipat ganda setiap $\ln(2)/H_0 \approx 9{,}7\ \text{Gyr}$ (untuk $H_0 = 70$), tetapi jumlah rata-rata galaksi per $\text{Mpc}^3$ wajib tetap sama. Latihan: hitung rasio faktor skala $a(t_0)/a(t_0 - t_H)$ dalam model <em>steady-state</em>.</p>
+  <p>Contoh: Untuk T_0 = 2,72548 K, ν_peak = 58,79 × 2,72548 = 160,2 GHz dan λ_peak = 2,8978 / 2,72548 = 1,063 mm. Latihan: Hitung kerapatan foton n_γ pada z = 1090 bila saat ini 410,7 cm^−3; jawaban: 410,7 × (1091)^3 ≈ 5,33 × 10^11 foton cm^−3.</p>
   <h4>Batas Cakupan</h4>
-  <p>Tidak membahas rincian Lagrangian medan-$C$ kovarian Hoyle–Narlikar secara penuh.</p>
+  <p>Tidak membahas teknik spektrometri interferometer Michelson polarisasi.</p>
   <h4>Keterkaitan</h4>
-  <p>Menjadi dasar perhitungan laju penciptaan materi pada Subbab 10B dan uji falsifikasi Bab 11.</p>
+  <p>Dasar perhitungan kuantitatif batas distorsi spektral FIRAS di subbab B. Sumber rujukan utama: Fixsen (2009), ApJ 707(2):916–920, doi:10.1088/0004-637X/707/2/916.</p>
   <h4>Kesalahan umum</h4>
-  <p>Mengira model <em>steady-state</em> menolak ekspansi alam semesta; model ini justru menerima ekspansi dan menuntut penciptaan materi kontinu.</p>
-  <p><strong>Sumber:</strong> Bondi & Gold (1948), MNRAS 108, 252; Hoyle (1948), MNRAS 108, 372.</p>
+  <p>Mengira λ_peak = c / ν_peak berlaku untuk puncak distribusi B_λ dan B_ν; nyatanya keduanya berbeda faktor ~1,76 karena transformasi Jacobian dν/dλ.</p>
   </details>
+
   <details>
-  <summary><h3>B. Laju Penciptaan Materi Kontinu untuk Mempertahankan $\rho$</h3></summary>
-  <p><strong>Catatan:</strong> Menghitung seberapa kecil penciptaan materi yang dibutuhkan sehingga sulit diuji di laboratorium.</p>
+  <summary><h3>B. Hasil COBE/FIRAS dan Nilai Rujukan T_0 = 2,72548 K</h3></summary>
+  <p><strong>Catatan:</strong> Presisi benda hitam paling sempurna yang pernah diukur di alam.</p>
   <p><strong>Brief:</strong></p>
   <h4>Tujuan</h4>
-  <p>Pembaca mampu menghitung laju penciptaan massa per satuan volume per waktu dalam model keadaan tunak.</p>
+  <p>Pembaca mampu menafsirkan galat pengukuran Fixsen (2009) dan batas ketat distorsi spektral y serta μ.</p>
   <h4>Poin bahasan</h4>
-  <p>Persamaan kontinuitas termodifikasi $\dot{\rho} + 3H_0 \rho = \dot{\rho}_c$; syarat keadaan tunak $\dot{\rho} = 0$ memberi $\dot{\rho}_c = 3 H_0 \rho_0$; skala sangat kecil ($\sim 1$ atom H per $\text{m}^3$ per miliar tahun).</p>
+  <p>Pengukuran COBE/FIRAS (rentang ~68–640 GHz); kalibrasi ulang dengan WMAP menghasilkan T_0 = 2,7260 ± 0,0013 K; rata-rata gabungan literatur Fixsen (2009) T_0 = 2,72548 ± 0,00057 K; deviasi spektral < 50 ppm.</p>
   <h4>Definisi &amp; notasi</h4>
-  <p>Laju penciptaan kerapatan massa $\dot{\rho}_c$ ($\text{kg m}^{-3}\text{ s}^{-1}$); kerapatan kritis $\rho_{c,0}$.</p>
+  <p>Parameter Compton y (injeksi panas pada z ≲ 5 × 10^4) dan potensial kimia μ (5 × 10^4 ≲ z ≲ 2 × 10^6).</p>
   <h4>Rumus &amp; prosedur</h4>
-  <p>Prosedur hitung: (1) tetapkan $H_0$ dalam $\text{s}^{-1}$ dan $\rho_0 = 3H_0^2/(8\pi G)$; (2) kalikan $3 H_0 \rho_0$; (3) konversikan ke atom hidrogen per $\text{m}^3$ per Gyr dengan membagi $m_p$ dan mengalikan $3{,}1558 \times 10^{16}\ \text{s/Gyr}$.</p>
+  <p>Batas atas empiris FIRAS menetapkan |y| < 1,5 × 10^−5 dan |μ| < 9 × 10^−5 (95% kepercayaan).</p>
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh: untuk $H_0 = 70\ \text{km s}^{-1}\text{ Mpc}^{-1}$ ($\rho_c = 9{,}20 \times 10^{-27}\ \text{kg/m}^3$), diperoleh $\dot{\rho}_c = 6{,}264 \times 10^{-44}\ \text{kg m}^{-3}\text{ s}^{-1}$ atau setara $1{,}18$ atom hidrogen per $\text{m}^3$ per Gyr. Latihan: hitung total massa yang diciptakan per tahun di dalam volume bola berjari-jari $1\ \text{Mpc}$.</p>
+  <p>Contoh: Ketidakpastian relatif suhu CMB kini σ_T / T_0 = 0,00057 / 2,72548 = 2,09 × 10^−4 (0,021%). Latihan: Jika Ω_γ ∝ T_0^4, berapa ketidakpastian relatif Ω_γ akibat σ_T? Jawaban: 4 × 0,021% = 0,084%.</p>
   <h4>Batas Cakupan</h4>
-  <p>Tidak mengulas mekanisme partikel kuantum penciptaan materi karena model asli tidak menspesifikasikannya.</p>
+  <p>Tidak membahas desain misi pengukur distorsi masa depan seperti PIXIE.</p>
   <h4>Keterkaitan</h4>
-  <p>Menjelaskan mengapa model ini pada awalnya kebal terhadap uji laboratorium Bumi dan harus diuji pada skala kosmik (Bab 11).</p>
+  <p>Menjamin keakuratan dasar bagi parameter Ω_r di Bab 7C dan rasio η di Bab 11. Sumber rujukan utama: Fixsen (2009), ApJ 707(2):916–920, doi:10.1088/0004-637X/707/2/916.</p>
   <h4>Kesalahan umum</h4>
-  <p>Menolak <em>steady-state</em> semata-mata karena merasa penciptaan $1$ atom/m$^3$/Gyr terdengar mustahil tanpa menguji bukti observasi kosmik.</p>
-  <p><strong>Sumber:</strong> Hoyle (1948), MNRAS 108, 372; Kragh (1999), Cosmology and Controversy, Bab 4.</p>
+  <p>Mengutip angka bulat ‘2,7 K’ dalam perhitungan Ω_γ h^2 yang menggeser hasil hingga ~3,7% akibat pangkat empat suhu.</p>
   </details>
+
   <details>
-  <summary><h3>C. Prediksi Evolusi Nol pada Populasi Galaksi dan Sumber Radio</h3></summary>
-  <p><strong>Catatan:</strong> Merumuskan prediksi paling tajam yang membuat <em>steady-state</em> sangat falsifiabel.</p>
+  <summary><h3>C. Hukum Evolusi Suhu Adiabatik T(z) = T_0 (1 + z)</h3></summary>
+  <p><strong>Catatan:</strong> Membuktikan secara langsung bahwa alam semesta mendingin akibat ekspansi.</p>
   <p><strong>Brief:</strong></p>
   <h4>Tujuan</h4>
-  <p>Pembaca dapat menurunkan distribusi usia rata-rata galaksi dan kemiringan hitung sumber radio Euclidean.</p>
+  <p>Pembaca mampu menjelaskan mengapa bentuk spektrum benda hitam tetap terjaga sempurna selama ruang memuai.</p>
   <h4>Poin bahasan</h4>
-  <p>Distribusi usia galaksi eksponensial $P(\tau) = 3H_0 e^{-3H_0\tau}$ dengan usia rata-rata $\bar{\tau} = (3H_0)^{-1}$; ketidakbergantungan kerapatan bilangan $n(z)$ dan fungsi luminositas $\Phi(L, z) = \Phi(L)$ terhadap redshift.</p>
+  <p>Invariansi distribusi Planck di bawah transformasi ν → ν/(1+z) dan T → T/(1+z); implikasi pengamatan garis halus atom karbon netral (C I) dan molekul CO pada awan gas jauh.</p>
   <h4>Definisi &amp; notasi</h4>
-  <p>Kemiringan hitung sumber radio $N(>S) \propto S^{-3/2}$ dalam ruang statis Euklides; koreksi volume ekspansi de Sitter.</p>
+  <p>T(z) = T_0 (1 + z)^{1−β}, dengan prediksi exact Big Bang β = 0.</p>
   <h4>Rumus &amp; prosedur</h4>
-  <p>Prosedur prediksi: (1) anggap semua kelas objek (kuasar, galaksi radio, starburst) memiliki laju kelahiran tetap; (2) integrasikan sepanjang garis pandang di metrik de Sitter; (3) bandingkan apakah kurva $\log N - \log S$ berada di bawah atau di atas garis kemiringan $-1{,}5$.</p>
+  <p>Jika energi foton dan suhu keduanya diskalakan oleh (1+z), rasio hν/(k_B T) tetap invarian sepanjang waktu kosmik.</p>
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh: dengan usia rata-rata $\bar{\tau} = 1/(3H_0) \approx 4{,}6\ \text{Gyr}$ (untuk $H_0 = 70$), ruang lokal wajib menampung galaksi-galaksi berusia sangat muda dan sangat tua secara seimbang, termasuk kuasar kuat dekat kita. Latihan: hitung probabilitas sebuah galaksi berusia lebih tua dari $13{,}8\ \text{Gyr}$ dalam distribusi $P(\tau)$ tersebut.</p>
+  <p>Contoh: Pada z = 2,69, prediksi Big Bang adalah T = 2,72548 × 3,69 = 10,06 K. Latihan: Jika sebuah model non-standar memprediksi β = 0,10, berapa suhu pada z = 2,69? Jawaban: 2,72548 × 3,69^{0,90} = 8,83 K (berbeda 1,23 K sehingga mudah dibedakan spektrum molekul).</p>
   <h4>Batas Cakupan</h4>
-  <p>Pembahasan rinci data survei radio 3C dan 4C dilakukan pada Bab 11A.</p>
+  <p>Koreksi efek pemanasan lokal akibat radiasi bintang di dalam awan gas hanya dibahas sebagai batas sistematis.</p>
   <h4>Keterkaitan</h4>
-  <p>Menyiapkan tolok ukur kuantitatif langsung bagi uji Ryle & Clarke (1961) pada Bab 11.</p>
+  <p>Menjadi bukti empiris langsung yang menggugurkan hipotesis tired light di Bab 14. Sumber rujukan utama: Fixsen (2009), ApJ 707(2):916–920, doi:10.1088/0004-637X/707/2/916; Planck Collaboration, Aghanim et al. (2020), A&amp;A 641:A6, doi:10.1051/0004-6361/201833910.</p>
   <h4>Kesalahan umum</h4>
-  <p>Mengira ruang mengembang <em>steady-state</em> memprediksi kemiringan lebih curam dari $-1{,}5$ (sebenarnya efek redshift justru memperlandai kurva $N(>S)$ di bawah $-1{,}5$).</p>
-  <p><strong>Sumber:</strong> Ryle & Clarke (1961), MNRAS 122, 349; Weinberg (1972), Gravitation and Cosmology, Bab 14.8.</p>
+  <p>Menganggap spektrum CMB dapat mempertahankan suhu tinggi di z besar bila energi disuntikkan secara lambat; bentuk Planck murni hanya invarian di bawah ekspansi adiabatik.</p>
   </details>
+
   <details>
-  <summary><h3>D. Perbandingan Prediktif Big Bang Panas vs <em>Steady-State</em></h3></summary>
-  <p><strong>Catatan:</strong> Menyusun matriks perbandingan yang membedakan kedua teori sebelum era CMB.</p>
+  <summary><h3>D. Bukti Tidak Langsung dari Efek Sunyaev–Zel’dovich Termal</h3></summary>
+  <p><strong>Catatan:</strong> Menguji suhu CMB di lokasi gugus galaksi jauh.</p>
   <p><strong>Brief:</strong></p>
   <h4>Tujuan</h4>
-  <p>Pembaca mampu membandingkan prediksi Big Bang Panas dan <em>steady-state</em> pada lima observabel utama.</p>
+  <p>Pembaca mampu menjelaskan secara kualitatif bagaimana distorsi spektrum ke arah gugus galaksi mengukur T_CMB(z).</p>
   <h4>Poin bahasan</h4>
-  <p>Lima sumbu uji: (1) sejarah usia dan evolusi galaksi/kuasar; (2) hitung sumber radio ($N(>S)$); (3) radiasi benda hitam homogen (CMB); (4) kelimpahan primordial D dan $^4$He; (5) perubahan $T(z)$ terhadap redshift.</p>
+  <p>Hamburan Compton balik foton CMB oleh elektron panas intragugus; ketidaktergantungan amplitudo tSZ pada jarak sehingga dapat memetakan T(z) hingga z > 1; kesesuaian dengan β ≈ 0.</p>
   <h4>Definisi &amp; notasi</h4>
-  <p>Tabel perbandingan biner/kuantitatif; kekuatan prediktif (<em>explanatory power</em>) vs penambahan parameter <em>ad hoc</em>.</p>
+  <p>ΔI_ν / I_0 = y g(x), dengan x = hν / (k_B T_CMB(z)).</p>
   <h4>Rumus &amp; prosedur</h4>
-  <p>Langkah evaluasi teori: (1) nilai tiap prediksi sebelum data tersedia; (2) catat apakah revisi pasca-observasi menambah asumsi baru yang tak teruji; (3) hitung total uji independen yang lulus.</p>
+  <p>Titik nol (null frequency) efek tSZ berada tetap pada x_0 ≈ 3,83 (ν_0 ≈ 217 GHz) hanya bila T(z) mengikuti T_0(1+z).</p>
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh: untuk menjelaskan ketiadaan kuasar dekat ($z < 0{,}1$), Big Bang Panas memakai evolusi alami densitas gas dan merger galaksi di masa lalu, sedangkan <em>steady-state</em> terpaksa mengasumsikan kita berada di gelembung lokal yang ganjil. Latihan: tambahkan satu kolom untuk hipotesis <em>tired light</em> pada matriks perbandingan tersebut.</p>
+  <p>Contoh: Pada z = 1,0, elektron intragugus memanaskan foton CMB dari suhu latar 5,45 K. Latihan: Di frekuensi berapa titik nol tSZ muncul jika T_0 = 2,72548 K? Jawaban: 3,83 × 56,79 GHz ≈ 217,5 GHz.</p>
   <h4>Batas Cakupan</h4>
-  <p>Tidak memasukkan model kosmologi alternatif pasca-2000 yang tidak bersaing di ranah yang sama.</p>
+  <p>Analisis detail peta klaster tSZ (Planck/ACT/SPT) tidak diuraikan.</p>
   <h4>Keterkaitan</h4>
-  <p>Memusatkan seluruh benang merah Bab 1–9 sebelum meninjau bukti falsifikasi di Bab 11.</p>
+  <p>Menambah bukti independen terhadap evolusi T(z) selain spektroskopi quasar. Sumber rujukan utama: Planck Collaboration, Aghanim et al. (2020), A&amp;A 641:A6, doi:10.1051/0004-6361/201833910.</p>
   <h4>Kesalahan umum</h4>
-  <p>Menilai teori semata-mata dari keindahan filosofis (kesederhanaan Prinsip Kosmologis Sempurna) mengalahkan ketajaman data.</p>
-  <p><strong>Sumber:</strong> Weinberg (1972), Gravitation and Cosmology, Bab 14–15; Kragh (1999), Cosmology and Controversy.</p>
+  <p>Mengira efek tSZ merupakan bukti adanya emisi debu baru dari gugus galaksi, padahal itu pemindahan energi foton CMB dari frekuensi rendah ke tinggi.</p>
   </details>
+
   <details>
-  <summary><h3>E. Varian Kuasi-<em>Steady-State</em> (QSSC) dan Tantangannya</h3></summary>
-  <p><strong>Catatan:</strong> Meninjau upaya penyelamatan historis teori keadaan tunak dan mengapa tidak menggantikan $\Lambda$CDM.</p>
+  <summary><h3>E. Rasio Barion-terhadap-Foton η dan Entropi Kosmik</h3></summary>
+  <p><strong>Catatan:</strong> Mengukur betapa ‘dingin’ tapi padatnya foton dibanding materi biasa.</p>
   <p><strong>Brief:</strong></p>
   <h4>Tujuan</h4>
-  <p>Pembaca mengerti gagasan dasar QSSC (Hoyle, Burbidge & Narlikar 1993) dan kelemahan utamanya terhadap data presisi modern.</p>
+  <p>Pembaca mampu menghitung η = n_b / n_γ dan menjelaskan maknanya bagi stabilitas deuterium awal.</p>
   <h4>Poin bahasan</h4>
-  <p>Siklus penciptaan kecil lokal (*mini-creation events*) berperiodisitas $\sim 40$–$50\ \text{Gyr}$ di atas ekspansi eksponensial jangka panjang; upaya menjelaskan CMB dengan jarum karbon/besi (<em>whiskers</em>); kegagalan mereproduksi puncak akustik CMB dan kelimpahan D primordial.</p>
+  <p>Definisi η_10 = 10^10 η; hubungan linier η_10 = 273,9 Ω_b h^2 (untuk T_0 = 2,72548 K); mengapa setiap satu proton didampingi sekitar 1,6 miliar foton.</p>
   <h4>Definisi &amp; notasi</h4>
-  <p>Osilasi faktor skala $a(t) = e^{t/P}[1 + \eta\cos(2\pi t/Q)]$; parameter opasitas debu <em>whiskers</em>.</p>
+  <p>n_b = Ω_b ρ_{c,0} / m_p (m^−3); n_γ ≈ 4,107 × 10^8 m^−3.</p>
   <h4>Rumus &amp; prosedur</h4>
-  <p>Prosedur audit model modifikasi: (1) periksa apakah model menghasilkan kembali kurva benda hitam FIRAS hingga ketelitian $50\ \text{ppm}$ tanpa polarisasi; (2) uji apakah model memprediksi rasio D/H dan akustik BAO tanpa <em>fine-tuning</em>.</p>
+  <p>η = n_b / n_γ ≈ 2,739 × 10^−8 Ω_b h^2.</p>
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh: upaya menghasilkan spektrum Planck $2{,}725\ \text{K}$ dari termalisasi cahaya bintang oleh jarum besi di berbagai redshift menuntut distribusi suhu seragam yang melanggar variasi temperatur awan debu antarbintang lokal. Latihan: identifikasi satu prediksi spesifik QSSC yang berbeda dari $\Lambda$CDM pada survei JWST $z > 10$.</p>
+  <p>Contoh: Dengan Ω_b h^2 = 0,02237 (Planck 2018), η = 2,739×10^−8 × 0,02237 = 6,127 × 10^−10 (η_10 = 6,13), atau ~1,63 miliar foton per barion. Latihan: Hitung η_10 jika Ω_b h^2 = 0,02200; jawaban: 273,9 × 0,02200 = 6,03.</p>
   <h4>Batas Cakupan</h4>
-  <p>Tidak membedah rincian matematis tensor medan penciptaan dalam QSSC.</p>
+  <p>Mengabaikan kontribusi energi pengikatan nuklir kecil dalam konversi massa barion.</p>
   <h4>Keterkaitan</h4>
-  <p>Menutup pembahasan varian keadaan tunak dan menyiapkan pembaca masuk ke falsifikasi sistematis di Bab 11.</p>
+  <p>Jembatan kuantitatif langsung menuju pilar ketiga (unsur ringan) di Bab 11 dan 12. Sumber rujukan utama: Planck Collaboration, Aghanim et al. (2020), A&amp;A 641:A6, doi:10.1051/0004-6361/201833910; Cyburt, Fields, Olive, &amp; Yeh (2016), Rev. Mod. Phys. 88:015004, doi:10.1103/RevModPhys.88.015004.</p>
   <h4>Kesalahan umum</h4>
-  <p>Menganggap keberadaan kritik seperti QSSC menandakan konsensus Big Bang Panas tidak memiliki bukti kuat.</p>
-  <p><strong>Sumber:</strong> Hoyle, Burbidge & Narlikar (1993), ApJ 410, 437; Wright (1995), ApJ 442, 489.</p>
+  <p>Menganggap jumlah foton lebih sedikit dari proton karena kita melihat banyak materi padat di sekitar Bumi.</p>
   </details>
 </details>
 
 <details>
-<summary><h2>Bab 11: Falsifikasi Model Steady-State melalui Data Observasi</h2></summary>
-<p><strong>Catatan:</strong> Mendokumentasikan rangkaian data pengamatan 1955–1990 yang secara bertahap dan akhirnya tuntas menggugurkan model keadaan tunak.</p>
+<summary><h2>Bab 11: Kelimpahan Unsur Ringan Primordial sebagai Pilar Ketiga</h2></summary>
+<p><strong>Catatan:</strong> Bab ini memperkenalkan nukleosintesis Big Bang (BBN) sebagai bukti empiris ketiga tanpa membedah seluruh jaringan reaksi nuklir (yang menjadi milik Buku 37).</p>
+
   <details>
-  <summary><h3>A. Penghitungan Sumber Radio Survei Cambridge (3C) dan Martin Ryle (1961)</h3></summary>
-  <p><strong>Catatan:</strong> Membahas bukti observasional pertama yang menggoyahkan <em>steady-state</em> sebelum penemuan CMB.</p>
+  <summary><h3>A. Gambaran Besar Jendela Waktu Menit Pertama</h3></summary>
+  <p><strong>Catatan:</strong> Kronologi makroskopik dari freeze-out lemah hingga pengikatan inti ringan.</p>
   <p><strong>Brief:</strong></p>
   <h4>Tujuan</h4>
-  <p>Pembaca memahami arti hasil kemiringan curam $\log N - \log S$ dalam survei radio 3C dan implikasinya terhadap evolusi alam semesta.</p>
+  <p>Pembaca mampu memetakan tiga tahap utama pembentukan H, D, ^3He, ^4He, dan ^7Li dalam tiga menit pertama.</p>
   <h4>Poin bahasan</h4>
-  <p>Konflik survei 2C (banyak artefak kebingungan sumber) yang diselesaikan oleh survei 3C & 4C Cambridge (Ryle & Clarke 1961); kemiringan teramati $\approx -1{,}8$ (lebih curam dari $-1{,}5$ Euklides dan jauh di atas prediksi <em>steady-state</em>); kelebihan sumber radio terang pada jarak besar.</p>
+  <p>Pembekuan rasio neutron-proton pada k_B T ≈ 0,8 MeV (t ≈ 1 s); hambatan deuterium bottleneck hingga k_B T ≈ 0,07 MeV (t ≈ 3 menit); penghentian fusi akibat pendinginan ekspansi dan ketiadaan inti stabil bermassa 5 dan 8.</p>
   <h4>Definisi &amp; notasi</h4>
-  <p>Densitas fluks radio $S$ (Jansky); jumlah kumulatif per steradian $N(>S)$; kemiringan diferensial dan integral.</p>
+  <p>Rasio n/p pada suhu pembekuan: (n/p)_f ≈ exp(−Δm c^2 / k_B T_f), dengan Δm c^2 = 1,293 MeV.</p>
   <h4>Rumus &amp; prosedur</h4>
-  <p>Langkah pengujian: (1) hitung kurva $N(>S)$ pada data 3C untuk $S$ sedang hingga lemah; (2) bandingkan kemiringan teramati ($-1{,}8$) terhadap batas atas teoritis <em>steady-state</em> ($< -1{,}5$); (3) uji apakah kelebihan sumber lemah berarti kepadatan lebih tinggi di masa lalu.</p>
+  <p>Waktu dalam era radiasi mengikuti t [s] ≈ 1,39 / (T [MeV])^2 (untuk N_eff = 3).</p>
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh: jika $N(>S) \propto S^{-1{,}8}$, menurunkan ambang fluks faktor 10 meningkatkan jumlah sumber teramati sebesar $10^{1{,}8} \approx 63{,}1$ kali, jauh di atas $10^{1{,}5} \approx 31{,}6$ kali ruang Euklides statis. Latihan: hitung rasio peningkatan jumlah sumber jika kemiringan hanya $-1{,}2$.</p>
+  <p>Contoh: Pada T_f = 0,8 MeV, (n/p)_f = exp(−1,293 / 0,8) = exp(−1,616) ≈ 0,199 (≈ 1/5). Latihan: Setelah peluruhan neutron bebas menurunkan n/p ke ~1/7 (0,143), hitung fraksi massa helium maksimum Y_p = 2(n/p) / [1 + (n/p)]; jawaban: 0,286 / 1,143 = 0,250 (25%).</p>
   <h4>Batas Cakupan</h4>
-  <p>Sejarah perdebatan pribadi antara Martin Ryle dan Fred Hoyle dibatasi hanya pada substansi metodologis.</p>
+  <p>Tidak menurunkan persamaan laju Boltzmann untuk tiap reaksi p(n,γ)d atau d(d,n)^3He (milik Buku 37).</p>
   <h4>Keterkaitan</h4>
-  <p>Berpasangan dengan evolusi kuasar (Subbab 11B) sebagai bukti kuat alam semesta berevolusi terhadap waktu.</p>
+  <p>Mendasari analisis pengamatan spesifik D, ^4He, dan ^7Li di Bab 12. Sumber rujukan utama: Cyburt, Fields, Olive, &amp; Yeh (2016), Rev. Mod. Phys. 88:015004, doi:10.1103/RevModPhys.88.015004.</p>
   <h4>Kesalahan umum</h4>
-  <p>Menyimpulkan anomali 2C sebagai kegagalan metode hitung radio secara keseluruhan, padahal perbaikan resolusi 3C justru mengonfirmasi evolusi kosmik.</p>
-  <p><strong>Sumber:</strong> Ryle & Clarke (1961), MNRAS 122, 349; Longair (1966), MNRAS 133, 421.</p>
+  <p>Mengira unsur berat seperti karbon dan besi juga dihasilkan signifikan saat Big Bang; unsur berat disintesis di dalam bintang.</p>
   </details>
+
   <details>
-  <summary><h3>B. Evolusi Kuasar dan Populasi Galaksi terhadap Redshift</h3></summary>
-  <p><strong>Catatan:</strong> Memanfaatkan objek paling terang di kosmos sebagai jam evolusi populasi.</p>
+  <summary><h3>B. Ketergantungan Tunggal pada Rasio Barion η</h3></summary>
+  <p><strong>Catatan:</strong> Mengapa BBN standar disebut teori berparameter tunggal yang sangat ketat.</p>
   <p><strong>Brief:</strong></p>
   <h4>Tujuan</h4>
-  <p>Pembaca mampu menjelaskan uji $V/V_{\max}$ Schmidt dan mengapa distribusi kuasar membantah prinsip keadaan tunak.</p>
+  <p>Pembaca mampu menafsirkan diagram Schramm (kelimpahan unsur ringan terhadap η) secara kualitatif dan kuantitatif.</p>
   <h4>Poin bahasan</h4>
-  <p>Penemuan kuasar (3C 273, Schmidt 1963); uji volume $V/V_{\max}$ (Schmidt 1968) yang menghasilkan rata-rata $\langle V/V_{\max} \rangle \approx 0{,}69 > 0{,}50$; puncak aktivitas kuasar pada $z \sim 2$–$3$ dan penurunan tajam menuju $z = 0$; bukti morfologi dan metalisitas galaksi jauh.</p>
+  <p>Dalam Model Standar partikel (N_ν = 3) dan relativitas umum, seluruh empat kelimpahan primordial hanya bergantung pada satu parameter bebas η = n_b/n_γ; zona keselarasan (concordance window) dengan nilai Planck.</p>
   <h4>Definisi &amp; notasi</h4>
-  <p>Statistik $\langle V/V_{\max} \rangle$ (harapan distribusi seragam tanpa evolusi $= 0{,}50$); fungsi luminositas kuasar $\Phi(L, z)$.</p>
+  <p>Y_p (fraksi massa ^4He); D/H, ^3He/H, ^7Li/H (rasio jumlah terhadap hidrogen).</p>
   <h4>Rumus &amp; prosedur</h4>
-  <p>Prosedur uji $V/V_{\max}$: (1) untuk tiap kuasar, hitung volume $V$ hingga posisinya dan volume maksimum $V_{\max}$ di mana ia masih terdeteksi batas survei; (2) hitung rata-rata sampel; (3) jika $\langle V/V_{\max} \rangle$ secara signifikan $> 0{,}5$, populasi lebih rapat/terang di masa lalu.</p>
+  <p>Uji kesesuaian menuntut satu nilai tunggal η_10 ≈ 6,1 sekaligus cocok dengan D/H dan Y_p teramati.</p>
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh: pada sampel seragam tanpa evolusi, setengah kuasar berada di separuh volume terdekat ($\langle V/V_{\max} \rangle = 0{,}50$); hasil Schmidt $\approx 0{,}69$ menunjukkan kepadatan/aktivitas kuasar jauh meningkat tajam di redshift tinggi. Latihan: tafsirkan arti jika suatu populasi menunjukkan $\langle V/V_{\max} \rangle = 0{,}35$.</p>
+  <p>Contoh: Kenaikan η meningkatkan laju pembakaran deuterium sehingga D/H turun tajam menurut D/H ∝ η^−1,6. Latihan: Jika η naik 10%, kira-kira berapa persen D/H turun? Jawaban: (1,10)^−1,6 − 1 ≈ −14,1%.</p>
   <h4>Batas Cakupan</h4>
-  <p>Fisika akresi lubang hitam supermasif dan umpan balik AGN dibahas lengkap pada Buku 31.</p>
+  <p>Tidak membahas kalkulasi Monte Carlo propagasi galat nuklir (milik Buku 37).</p>
   <h4>Keterkaitan</h4>
-  <p>Menguatkan kesimpulan survei radio (Subbab 11A) dengan bukti spektroskopi redshift langsung.</p>
+  <p>Menghubungkan η dari CMB (Bab 10E) ke data pengamatan quasar dan daerah H II di Bab 12. Sumber rujukan utama: Cyburt, Fields, Olive, &amp; Yeh (2016), Rev. Mod. Phys. 88:015004, doi:10.1103/RevModPhys.88.015004; Planck Collaboration, Aghanim et al. (2020), A&amp;A 641:A6, doi:10.1051/0004-6361/201833910.</p>
   <h4>Kesalahan umum</h4>
-  <p>Menjelaskan ketiadaan kuasar terang di dekat kita hanya sebagai keterbatasan sensitivitas teleskop (padahal objek dekat lebih mudah dideteksi).</p>
-  <p><strong>Sumber:</strong> Schmidt (1968), ApJ 151, 393; Madau & Dickinson (2014), ARA&A 52, 415.</p>
+  <p>Menganggap para kosmolog bebas mengatur parameter terpisah untuk tiap unsur ringan agar cocok dengan data.</p>
   </details>
+
   <details>
-  <summary><h3>C. Kegagalan Menjelaskan Spektrum Benda Hitam CMB Tanpa Polarisasi Hamburan</h3></summary>
-  <p><strong>Catatan:</strong> Memaparkan argumen termodinamika yang membuat <em>steady-state</em> tidak lagi layak pasca-1965 dan COBE.</p>
+  <summary><h3>C. Mengapa Bintang Tidak Dapat Menghasilkan ^4He Sebanyak ~25%</h3></summary>
+  <p><strong>Catatan:</strong> Argumen kuantitatif bahwa produksi helium bintang terlalu kecil.</p>
   <p><strong>Brief:</strong></p>
   <h4>Tujuan</h4>
-  <p>Pembaca dapat merumuskan tiga kesulitan fatal saat mencoba memproduksi CMB dari sumber bintang dan debu antarbintang.</p>
+  <p>Pembaca mampu menghitung fraksi massa helium maksimum yang dapat diproduksi oleh luminositas bintang selama 13,8 Gyr.</p>
   <h4>Poin bahasan</h4>
-  <p>Masalah isotropi seragam (kumpulan sumber titik menghasilkan fluktuasi kuat); masalah spektrum Planck ($|\mu| < 9\times 10^{-5}$, superposisi benda hitam bersuhu beda tidak membentuk satu benda hitam murni); masalah ketiadaan polarisasi hamburan debu skala besar.</p>
+  <p>Total cahaya bintang terintegrasi di galaksi seperti Bima Sakti; energi fusi 4p → ^4He sebesar ~26,7 MeV per inti (~6,4 × 10^14 J kg^−1); mengapa bintang hanya mampu menambah ΔY ≈ 0,01–0,03 di atas lantai primordial Y_p ≈ 0,245.</p>
   <h4>Definisi &amp; notasi</h4>
-  <p>Teorema superposisi kurva Planck; derajat polarisasi linier hamburan debu; deviasi distorsi spektral $\Delta B_\nu / B_\nu$.</p>
+  <p>Y_bintang = L_tot t_gal / (M_gas Q_fusi); Q_fusi ≈ 6,4 × 10^14 J kg^−1.</p>
   <h4>Rumus &amp; prosedur</h4>
-  <p>Uji termodinamika: (1) jumlahkan dua kurva Planck $B_\nu(T_1) + B_\nu(T_2)$ dengan $T_1 \neq T_2$; (2) bandingkan bentuknya dengan kurva tunggal $B_\nu(T_{\text{eff}})$; (3) periksa bahwa ekor Wien dan Rayleigh–Jeans tidak pernah cocok serentak di presisi ppm.</p>
+  <p>Untuk rasio L/M_bintang ≈ 1 L_⊙/M_⊙ (≈ 2 × 10^−4 W kg^−1) selama 10 Gyr, total energi fusi per kg hanya ~6,3 × 10^13 J kg^−1.</p>
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh: bahkan superposisi rata $0{,}5 B_\nu(2\ \text{K}) + 0{,}5 B_\nu(3{,}5\ \text{K})$ menyimpang jauh melebihi ketidakpastian $50\ \text{ppm}$ COBE/FIRAS. Latihan: jelaskan mengapa hamburan berulang oleh debu membutuhkan kedalaman optis $\tau \gg 1$ yang justru akan menghalangi pandangan ke galaksi jauh.</p>
+  <p>Contoh: ΔY_bintang ≈ (6,3×10^13 / 6,4×10^14) ≈ 0,098 bila seluruh massa berupa bintang aktif sepanjang 10 Gyr, atau hanya ~0,01–0,02 ketika dirata-rata pada seluruh gas dan bintang redup. Latihan: Berapa energi yang diperlukan untuk menghasilkan 1 kg helium dari hidrogen? Jawaban: 6,4 × 10^14 J.</p>
   <h4>Batas Cakupan</h4>
-  <p>Tidak mengulas polarisasi mode-E CMB yang diukur satelit modern (milik Buku 35).</p>
+  <p>Tidak memodelkan sejarah laju pembentukan bintang (SFRD) Madau–Dickinson secara rinci.</p>
   <h4>Keterkaitan</h4>
-  <p>Merujuk langsung pada presisi COBE/FIRAS yang dibahas pada Bab 6D.</p>
+  <p>Memperkuat penolakan terhadap hipotesis produksi unsur murni bintang di model steady-state (Bab 13). Sumber rujukan utama: Cyburt, Fields, Olive, &amp; Yeh (2016), Rev. Mod. Phys. 88:015004, doi:10.1103/RevModPhys.88.015004; Aver et al. (2021), JCAP 03(2021):027, arXiv:2010.04180.</p>
   <h4>Kesalahan umum</h4>
-  <p>Menganggap kemiripan suhu rata-rata $\sim 2{,}7\ \text{K}$ saja sudah cukup bagi model debu tanpa mengecek deviasi spektral dan transparansi kosmik.</p>
-  <p><strong>Sumber:</strong> Weinberg (1972), Gravitation and Cosmology, Bab 15; Fixsen et al. (1996), ApJ 473, 576.</p>
+  <p>Mengabaikan fakta bahwa gas paling miskin logam pun (Z ≈ 0) tetap memiliki fraksi massa helium ~24,5%.</p>
   </details>
+
   <details>
-  <summary><h3>D. Uji Latar Sinar-X dari Plasma Termal Instabilitas</h3></summary>
-  <p><strong>Catatan:</strong> Menjelaskan pengujian alternatif Gold–Hoyle (1959) terhadap batas latar sinar-X kosmik.</p>
+  <summary><h3>D. Sensitivitas terhadap N_eff dan Waktu Hidup Neutron τ_n</h3></summary>
+  <p><strong>Catatan:</strong> Bagaimana BBN menjadi laboratorium fisika partikel awal.</p>
   <p><strong>Brief:</strong></p>
   <h4>Tujuan</h4>
-  <p>Pembaca memahami bagaimana ketidakstabilan termal awan materi baru dalam <em>steady-state</em> menghasilkan prediksi radiasi bremsstrahlung berlebih.</p>
+  <p>Pembaca mampu memperkirakan pergeseran Y_p akibat perubahan jumlah spesies neutrino relativistik atau τ_n.</p>
   <h4>Poin bahasan</h4>
-  <p>Usulan Gold & Hoyle (1959) bahwa materi baru menciptakan kondensasi panas untuk membentuk galaksi; kalkulasi Gould & Burbidge (1963) yang menunjukkan emisi bremsstrahlung termal dari plasma $T \sim 10^9\ \text{K}$ melampaui latar sinar-X kosmik (CXB) teramati.</p>
+  <p>Efek N_eff terhadap laju ekspansi H(T) era radiasi: N_eff lebih besar → freeze-out lebih dini → lebih banyak neutron → Y_p naik; sensitivitas kecil terhadap τ_n ≈ 880 s.</p>
   <h4>Definisi &amp; notasi</h4>
-  <p>Emisivitas bremsstrahlung termal $\varepsilon_{\text{ff}} \propto n_e^2 T^{1/2}$; intensitas latar sinar-X kosmik.</p>
+  <p>ΔY_p ≈ 0,013 ΔN_eff; ΔY_p ≈ 0,0002 Δτ_n [s].</p>
   <h4>Rumus &amp; prosedur</h4>
-  <p>Prosedur perbandingan: (1) tetapkan suhu plasma panas yang diperlukan agar gradien tekanan membentuk galaksi; (2) integrasikan emisi $\varepsilon_{\text{ff}}$ sepanjang jarak Hubble; (3) bandingkan dengan fluks latar sinar-X pita $2$–$10\ \text{keV}$.</p>
+  <p>Pergeseran linear orde pertama valid di sekitar nilai acuan N_eff = 3,044 dan τ_n = 880 s.</p>
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh: pada model Gold–Hoyle, plasma bersuhu $\sim 10^9\ \text{K}$ memancarkan fluks sinar-X terintegrasi orde beberapa puluh kali di atas batas observasi roket dan satelit sinar-X. Latihan: identifikasi parameter mana ($ n_e$ atau $T$) yang paling kuat menentukan laju pendinginan $\varepsilon_{\text{ff}}$.</p>
+  <p>Contoh: Tambahan satu keluarga neutrino relativistik penuh (ΔN_eff = 1) menaikkan Y_p dari 0,247 menjadi 0,260 (kenaikan +0,013, jauh melampaui galat observasi ±0,004). Latihan: Jika τ_n bergeser dari 880 s ke 885 s, berapa ΔY_p? Jawaban: 0,0002 × 5 = +0,001.</p>
   <h4>Batas Cakupan</h4>
-  <p>Fisika rinci emisi sinar-X medium intragugus dibahas di Buku 30.</p>
+  <p>Tidak membahas anomali percobaan botol versus berkas neutron laboratorium secara mendalam.</p>
   <h4>Keterkaitan</h4>
-  <p>Menunjukkan bahwa falsifikasi <em>steady-state</em> datang dari berbagai pita panjang gelombang: radio, optik, gelombang mikro, hingga sinar-X.</p>
+  <p>Menunjukkan konsistensi batas N_eff antara BBN dan CMB (Bab 7C). Sumber rujukan utama: Cyburt, Fields, Olive, &amp; Yeh (2016), Rev. Mod. Phys. 88:015004, doi:10.1103/RevModPhys.88.015004.</p>
   <h4>Kesalahan umum</h4>
-  <p>Mengira seluruh latar sinar-X kosmik berasal dari gas antargalaksi seragam (sebagian besar ternyata terselesaikan sebagai titik AGN jauh).</p>
-  <p><strong>Sumber:</strong> Gold & Hoyle (1959), IAU Symp. 9, 583; Gould & Burbidge (1963), ApJ 138, 969.</p>
+  <p>Mengira ketidakpastian waktu hidup neutron laboratorium mendominasi deviasi D/H, padahal efek utamanya ada pada Y_p.</p>
   </details>
+
   <details>
-  <summary><h3>E. Pelajaran Epistemologis tentang Falsifiabilitas Model</h3></summary>
-  <p><strong>Catatan:</strong> Mengambil pelajaran metodologis yang kelak berguna saat mengevaluasi ketegangan Hubble.</p>
+  <summary><h3>E. Ringkasan Batas Cakupan BBN di Buku 34</h3></summary>
+  <p><strong>Catatan:</strong> Menegaskan pemisahan peran antara pembuktian pilar dan pemodelan reaksi.</p>
   <p><strong>Brief:</strong></p>
   <h4>Tujuan</h4>
-  <p>Pembaca mampu membedakan model yang gugur karena ketajaman prediksinya dari model yang diperbarui lewat parameter baru.</p>
+  <p>Pembaca mampu membedakan tujuan buku ini (uji konsistensi global tiga pilar) dari tujuan Buku 37.</p>
   <h4>Poin bahasan</h4>
-  <p>Mengapa Steven Weinberg (1972) memuji <em>steady-state</em> sebagai model paling mudah diuji; perbedaan antara anomali minor yang memicu perbaikan vs kegagalan multi-pilar yang meruntuhkan fondasi.</p>
+  <p>Materi yang dibahas tuntas: prediksi makroskopik, jendela η, data observasi D/^4He/^7Li, uji silang CMB; materi yang diserahkan ke Buku 37: laju penampang melintang σv, kode numerik Wagoner/PRIMAT, dan sensitivitas reaksi sekunder.</p>
   <h4>Definisi &amp; notasi</h4>
-  <p>Keteguhan prediktif (*predictiveness*); biaya kompleksitas parameter tambahan (*epicycles*).</p>
+  <p>Tabel pemetaan topik Buku 34 versus Buku 37.</p>
   <h4>Rumus &amp; prosedur</h4>
-  <p>Prosedur evaluasi historis: (1) hitung berapa prediksi pra-data yang berhasil; (2) catat jumlah tambalan <em>ad hoc</em> yang diperlukan untuk bertahan; (3) gunakan pelajaran ini saat meninjau ekstensi $\Lambda$CDM di Bab 17.</p>
+  <p>Prosedur verifikasi editorial sebelum pindah bab: pastikan setiap klaim angka BBN merujuk pada tinjauan Cyburt et al. (2016) dan pengukuran terbaru Aver/Cooke.</p>
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh: <em>steady-state</em> gagal serentak di sumber radio, evolusi kuasar, spektrum CMB, kelimpahan D primordial, dan latar sinar-X—bukan sekadar satu ketidakpastian sistematis $2\sigma$. Latihan: terapkan daftar periksa yang sama pada perdebatan ketegangan Hubble hari ini.</p>
+  <p>Contoh: Perbandingan Ω_b h^2 dari D/H dan Planck dibahas di Buku 34, sedangkan perhitungan integral termal Maxwell–Boltzmann reaksi d(p,γ)^3He dibahas di Buku 37. Latihan: Tentukan buku tempat analisis detail masalah botol versus berkas neutron berada; jawaban: Buku 37.</p>
   <h4>Batas Cakupan</h4>
-  <p>Tidak membahas filsafat sains umum di luar konteks pengujian teori kosmologis.</p>
+  <p>Mengatur batas tegas agar tidak terjadi tumpang tindih dengan Buku 37.</p>
   <h4>Keterkaitan</h4>
-  <p>Menutup blok sejarah & falsifikasi (Bab 10–11) dan membawa pembaca ke parameter kuantitatif kosmologi modern (Bab 12).</p>
+  <p>Menghubungkan kerangka BBN ke evaluasi data empiris tiap unsur di Bab 12. Sumber rujukan utama: Cyburt, Fields, Olive, &amp; Yeh (2016), Rev. Mod. Phys. 88:015004, doi:10.1103/RevModPhys.88.015004.</p>
   <h4>Kesalahan umum</h4>
-  <p>Menyamakan setiap anomali terbuka dalam sains (seperti ketegangan $H_0$ atau masalah $^7$Li) dengan kehancuran total seluruh kerangka Big Bang.</p>
-  <p><strong>Sumber:</strong> Weinberg (1972), Gravitation and Cosmology, Bab 14.8; Kragh (1999), Cosmology and Controversy.</p>
+  <p>Mencampuradukkan pembuktian kosmologis umum dengan derivasi fisika nuklir energi rendah yang terlalu panjang.</p>
   </details>
 </details>
 
 <details>
-<summary><h2>Bab 12: Menimbang Kerapatan Kosmis: $H_0$, $\Omega_m$, $\Omega_\Lambda$, $\Omega_r$, dan $\Omega_k$</h2></summary>
-<p><strong>Catatan:</strong> Menjabarkan cara menerjemahkan observasi tiga pilar menjadi inventaris kuantitatif isi energi dan kelengkungan alam semesta.</p>
+<summary><h2>Bab 12: Deuterium, Helium-4, dan Masalah Litium-7</h2></summary>
+<p><strong>Catatan:</strong> Bab ini membandingkan langsung kelimpahan primordial terukur dengan prediksi BBN berbasis nilai η dari Planck.</p>
+
   <details>
-  <summary><h3>A. Kerapatan Kritis $\rho_c = 3H_0^2/(8\pi G)$</h3></summary>
-  <p><strong>Catatan:</strong> Menetapkan tolok ukur densitas yang memisahkan geometri datar dari melengkung.</p>
+  <summary><h3>A. Pengukuran Deuterium Primordial pada Awan Quasar Jauh</h3></summary>
+  <p><strong>Catatan:</strong> Menggunakan sistem damped Lyman-alpha (DLA) miskin logam sebagai arsip gas murni.</p>
   <p><strong>Brief:</strong></p>
   <h4>Tujuan</h4>
-  <p>Pembaca dapat menghitung $\rho_c$ dalam satuan SI maupun atom hidrogen per meter kubik untuk setiap nilai $H_0$.</p>
+  <p>Pembaca mampu menjelaskan mengapa deuterium adalah ‘barionometer’ paling sensitif dan menafsirkan presisi 1% Cooke et al. (2018).</p>
   <h4>Poin bahasan</h4>
-  <p>Bentuk $\rho_c = 3H_0^2/(8\pi G)$ dari persamaan Friedmann datar; ketergantungan kuadratik pada $H_0$; nilainya yang luar biasa rendah ($\sim 5$–$6$ atom proton per $\text{m}^3$).</p>
+  <p>Sifat deuterium yang mudah terbakar di bintang (tidak pernah diproduksi bintang secara netto); pengukuran rasio serapan D I/H I pada garis Lyman di awan gas z ~ 2–3; nilai D/H = (2,527 ± 0,030) × 10^−5.</p>
   <h4>Definisi &amp; notasi</h4>
-  <p>Kerapatan kritis $\rho_{c,0}$ ($\text{kg m}^{-3}$); konstanta gravitasi $G = 6{,}6743 \times 10^{-11}\ \text{m}^3\text{ kg}^{-1}\text{ s}^{-2}$.</p>
+  <p>Pergeseran isotop Δv = −81,6 km s^−1 antara garis H I dan D I akibat perbedaan massa tereduksi.</p>
   <h4>Rumus &amp; prosedur</h4>
-  <p>Prosedur hitung: (1) konversi $H_0$ dari $\text{km s}^{-1}\text{ Mpc}^{-1}$ ke $\text{s}^{-1}$ dengan membagi $3{,}0857 \times 10^{19}$; (2) kuadratkan dan substitusikan ke $3H_0^2/(8\pi G)$; (3) bagi dengan $m_p = 1{,}6726 \times 10^{-27}\ \text{kg}$ untuk satuan ekivalen proton/m$^3$.</p>
+  <p>Dari selisih rasio massa tereduksi μ_D/μ_H: Δλ / λ = −(m_e/m_p) × (1/2) ≈ −2,72 × 10^−4 → Δv ≈ −81,6 km s^−1.</p>
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh: untuk Planck $H_0 = 67{,}36$, $\rho_c = 8{,}523 \times 10^{-27}\ \text{kg/m}^3$ ($5{,}10$ proton/m$^3$); untuk SH0ES $H_0 = 73{,}17$, $\rho_c = 1{,}006 \times 10^{-26}\ \text{kg/m}^3$ ($6{,}01$ proton/m$^3$). Latihan: hitung $\rho_c$ untuk DESI+BBN ($H_0 = 68{,}52$).</p>
+  <p>Contoh: Nilai (D/H)_p = (2,527 ± 0,030) × 10^−5 memiliki presisi relatif 0,030 / 2,527 = 1,19% (~1%). Latihan: Jika sebuah garis H I Lyα berada pada 121,567 nm di kerangka diam awan, pada panjang gelombang berapa garis D I muncul? Jawaban: 121,567 × (1 − 2,72×10^−4) = 121,534 nm.</p>
   <h4>Batas Cakupan</h4>
-  <p>Penurunan lengkap persamaan Friedmann dari tensor Einstein dibahas pada Buku 39.</p>
+  <p>Tidak membahas pemodelan profil Voigt multi-komponen secara perangkat lunak.</p>
   <h4>Keterkaitan</h4>
-  <p>Menjadi penyebut definisi seluruh parameter $\Omega_i = \rho_i / \rho_c$ pada Subbab 12B–12C.</p>
+  <p>Menjadi uji silang paling tajam terhadap Ω_b h^2 Planck pada subbab D. Sumber rujukan utama: Cooke, Pettini, &amp; Steidel (2018), ApJ 855:102, doi:10.3847/1538-4357/aaab53.</p>
   <h4>Kesalahan umum</h4>
-  <p>Menganggap ruang hampa antargalaksi benar-benar kosong bernilai $\rho = 0$ atau mencampur $\text{g/cm}^3$ dengan $\text{kg/m}^3$.</p>
-  <p><strong>Sumber:</strong> Ryden (2017), Introduction to Cosmology, Bab 4.2; Aghanim et al. (2020), A&A 641, A6.</p>
+  <p>Menganggap pengukuran deuterium di Tata Surya atau ISM lokal mewakili nilai primordial, padahal sudah terdeplesi oleh pemrosesan bintang.</p>
   </details>
+
   <details>
-  <summary><h3>B. Dekomposisi Materi ($\Omega_b, \Omega_c$), Radiasi ($\Omega_r$), dan Energi Vakum ($\Omega_\Lambda$)</h3></summary>
-  <p><strong>Catatan:</strong> Memecah anggaran energi kosmik ke dalam komponen dengan hukum skala berbeda.</p>
+  <summary><h3>B. Helium-4 Primordial dari Daerah H II Miskin Logam</h3></summary>
+  <p><strong>Catatan:</strong> Ekstrapolasi linear Y terhadap metalisitas O/H ke titik logam nol.</p>
   <p><strong>Brief:</strong></p>
   <h4>Tujuan</h4>
-  <p>Pembaca mampu membedakan perilaku penskalaan $\rho(a)$ untuk materi, radiasi, dan konstanta kosmologis.</p>
+  <p>Pembaca mampu memetakan prosedur regresi Y_p dan menjelaskan ketidakpastian sistematis utamanya.</p>
   <h4>Poin bahasan</h4>
-  <p>Materi non-relativistik $\rho_m = \rho_b + \rho_c \propto a^{-3}$; radiasi foton dan neutrino relik $\rho_r = \rho_\gamma[1 + N_{\text{eff}}(7/8)(4/11)^{4/3}] \propto a^{-4}$ ($N_{\text{eff}} \approx 3{,}044$); energi vakum $\rho_\Lambda = \text{konstan}$.</p>
+  <p>Pengamatan spektroskopi garis emisi He I/H I pada galaksi katai biru miskin logam (termasuk Leo P); koreksi serapan bintang, kedalaman optik, dan eksitasi tumbukan; hasil Aver et al. (2021) Y_p = 0,2453 ± 0,0034.</p>
   <h4>Definisi &amp; notasi</h4>
-  <p>Parameter kerapatan relatif $\Omega_b, \Omega_c, \Omega_r, \Omega_\Lambda$; jumlah efektif spesies neutrino $N_{\text{eff}}$.</p>
+  <p>Model regresi linier Y(O/H) = Y_p + (dY/d(O/H)) × (O/H).</p>
   <h4>Rumus &amp; prosedur</h4>
-  <p>Prosedur audit anggaran: (1) pastikan $\Omega_m = \Omega_b + \Omega_c$; (2) hitung faktor pengali neutrino $1 + 3{,}044 \times 0{,}2271 = 1{,}6913$; (3) kalikan dengan $\Omega_\gamma$ untuk mendapat $\Omega_r$.</p>
+  <p>Ekstrapolasi ke O/H → 0 menghasilkan fraksi massa helium primordial Y_p.</p>
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh: dengan $\Omega_\gamma = 5{,}450 \times 10^{-5}$ ($H_0 = 67{,}36$), diperoleh $\Omega_r = 9{,}218 \times 10^{-5}$; sementara $\Omega_m = 0{,}315$ ($\Omega_b \approx 0{,}049$, $\Omega_c \approx 0{,}266$) dan $\Omega_\Lambda \approx 0{,}685$. Latihan: hitung rasio $\Omega_\Lambda / \Omega_m$ saat ini dan saat $z = 1$.</p>
+  <p>Contoh: Jika sebuah daerah H II memiliki Y = 0,250 dan O/H = 1,0 × 10^−4 dengan kemiringan dY/d(O/H) = 50, maka Y_p = 0,250 − 50 × 10^−4 = 0,245. Latihan: Bandingkan Y_p = 0,2453 ± 0,0034 (Aver et al. 2021) terhadap prediksi SBBN berbasis Planck Y_p = 0,2471 ± 0,0002; jawaban: selisih −0,0018, σ_gab = 0,0034, sehingga Z = 0,53σ (sangat konsisten).</p>
   <h4>Batas Cakupan</h4>
-  <p>Bukti astrofisika terperinci tentang sifat partikel materi gelap dan sifat fisik energi gelap berada di Buku 38.</p>
+  <p>Tidak membahas rincian pemodelan pemindahan radiasi Kasus B untuk tiap garis He I.</p>
   <h4>Keterkaitan</h4>
-  <p>Langsung dipakai untuk menghitung kelengkungan ruang (Subbab 12C) dan transisi dominasi kosmik (Subbab 12D).</p>
+  <p>Melengkapi batas N_eff dari CMB di Bab 7C. Sumber rujukan utama: Aver et al. (2021), JCAP 03(2021):027, arXiv:2010.04180; Cyburt, Fields, Olive, &amp; Yeh (2016), Rev. Mod. Phys. 88:015004, doi:10.1103/RevModPhys.88.015004.</p>
   <h4>Kesalahan umum</h4>
-  <p>Melupakan kontribusi neutrino relik saat menghitung $\Omega_r$ sehingga nilai $z_{\text{eq}}$ meleset jauh.</p>
-  <p><strong>Sumber:</strong> Dodelson & Schmidt (2021), Modern Cosmology, Bab 2; Mangano et al. (2005), Nucl. Phys. B 729, 221.</p>
+  <p>Mencampuradukkan fraksi massa Y_p (~0,245) dengan fraksi jumlah atom y_p = n(He)/n(H) (~0,081).</p>
   </details>
+
   <details>
-  <summary><h3>C. Syarat Kelengkungan Ruang $\Omega_k = 1 - \sum \Omega_i$</h3></summary>
-  <p><strong>Catatan:</strong> Menghubungkan isi energi kosmis dengan geometri global metrik FLRW.</p>
+  <summary><h3>C. Masalah Litium-7 Primordial (Spite Plateau)</h3></summary>
+  <p><strong>Catatan:</strong> Satu-satunya anomali besar yang masih terbuka di antara tiga pilar klasik.</p>
   <p><strong>Brief:</strong></p>
   <h4>Tujuan</h4>
-  <p>Pembaca dapat menentukan tanda kelengkungan ruang ($k$) dari jumlah parameter kerapatan dan memahami batas presisi observasi.</p>
+  <p>Pembaca mampu mengkuantifikasi faktor ketidaksesuaian antara prediksi SBBN dan pengamatan bintang halo miskin logam.</p>
   <h4>Poin bahasan</h4>
-  <p>Hubungan $\Omega_k \equiv -kc^2/(a_0 H_0)^2 = 1 - (\Omega_m + \Omega_r + \Omega_\Lambda)$; batas observasi Planck+BAO $|\Omega_k| \lesssim 0{,}001$–$0{,}002$ (konsisten datar).</p>
+  <p>Dataran Spite (<em>Spite plateau</em>) pada bintang populasi II tua; prediksi BBN berbasis Planck ^7Li/H ≈ (4,6–5,2) × 10^−10; nilai observasi khas ^7Li/H ≈ 1,6 × 10^−10; selisih faktor ~3.</p>
   <h4>Definisi &amp; notasi</h4>
-  <p>Parameter kelengkungan $\Omega_k$; ketepatan geometris $|\Omega_k| \ll 1$.</p>
+  <p>Notasi logaritma astronomi A(Li) = 12 + log_10(n_Li / n_H).</p>
   <h4>Rumus &amp; prosedur</h4>
-  <p>Langkah pemeriksaan: (1) jumlahkan $\Omega_m + \Omega_r + \Omega_\Lambda$; (2) kurangi dari $1$ untuk mendapat $\Omega_k$; (3) nilai tanda: $\Omega_k > 0$ (terbuka, $k=-1$), $\Omega_k = 0$ (datar, $k=0$), $\Omega_k < 0$ (tertutup, $k=+1$).</p>
+  <p>Selisih dalam skala A(Li): ΔA(Li) = log_10[(Li/H)_BBN / (Li/H)_obs].</p>
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh: jika suatu survei mengukur $\Omega_m = 0{,}315$ dan $\Omega_\Lambda = 0{,}685$ (dengan $\Omega_r \approx 9 \times 10^{-5}$), maka $\Omega_k \approx 0$ hingga ketelitian $10^{-4}$ sehingga ruang sangat mendekati Euklides datar. Latihan: tentukan tanda $k$ jika $\Omega_m = 0{,}34$ dan $\Omega_\Lambda = 0{,}68$.</p>
+  <p>Contoh: BBN memprediksi Li/H ≈ 4,7 × 10^−10 → A(Li) = 12 − 9,33 = 2,67; dataran Spite memberi ~1,6 × 10^−10 → A(Li) = 2,20. Selisihnya ΔA(Li) ≈ 0,47 dex (faktor 10^{0,47} ≈ 2,95). Latihan: Jika difusi atom dan pencampuran bintang menurunkan litium permukaan sebesar 0,40 dex, berapa sisa ketegangannya? Jawaban: 0,07 dex (~17%, hampir tuntas).</p>
   <h4>Batas Cakupan</h4>
-  <p>Penjelasan mengapa $\Omega_k$ bisa sangat dekat dengan nol (masalah kerataan) diserahkan ke Buku 36 (inflasi).</p>
+  <p>Tidak memihak satu solusi tertentu antara deplesi astrofisika bintang dan fisika partikel melampaui Model Standar.</p>
   <h4>Keterkaitan</h4>
-  <p>Menjadi pengingat agar tanda $\Omega_k$ selalu dibedakan dari tanda $k$ dalam persamaan Friedmann.</p>
+  <p>Menjadi contoh disiplin epistemologis jujur tentang anomali terbuka dalam Big Bang. Sumber rujukan utama: Cyburt, Fields, Olive, &amp; Yeh (2016), Rev. Mod. Phys. 88:015004, doi:10.1103/RevModPhys.88.015004.</p>
   <h4>Kesalahan umum</h4>
-  <p>Tertukar tanda antara $\Omega_k > 0$ dan $k = +1$ (padahal $\Omega_k$ mengandung tanda minus di depan $k$).</p>
-  <p><strong>Sumber:</strong> Aghanim et al. (2020), A&A 641, A6; Liddle (2015), An Introduction to Modern Cosmology, Bab 5.</p>
+  <p>Menyatakan masalah litium menggugurkan seluruh model Big Bang, padahal D/H dan ^4He cocok hingga presisi persen sementara litium rentan terhadap perusakan di dalam bintang.</p>
   </details>
+
   <details>
-  <summary><h3>D. Pergeseran Era Dominasi: Radiasi → Materi → Energi Gelap</h3></summary>
-  <p><strong>Catatan:</strong> Melacak pergantian komponen dominan sepanjang sejarah kosmik.</p>
+  <summary><h3>D. Uji Silang Ω_b h^2: BBN Deuterium versus Planck CMB</h3></summary>
+  <p><strong>Catatan:</strong> Bukti keselarasan lintas zaman kosmik (t ≈ 3 menit vs t ≈ 380 ribu tahun).</p>
   <p><strong>Brief:</strong></p>
   <h4>Tujuan</h4>
-  <p>Pembaca mampu menghitung redshift kesetaraan materi-radiasi ($z_{\text{eq}}$) dan redshift kesetaraan materi-$\Lambda$ ($z_{\Lambda m}$).</p>
+  <p>Pembaca mampu membandingkan dua pengukuran independen kepadatan barion secara statistik.</p>
   <h4>Poin bahasan</h4>
-  <p>Persamaan kesetaraan radiasi-materi $\Omega_m (1+z_{\text{eq}})^3 = \Omega_r (1+z_{\text{eq}})^4 \implies 1+z_{\text{eq}} = \Omega_m/\Omega_r$; kesetaraan materi-$\Lambda$: $1+z_{\Lambda m} = (\Omega_\Lambda/\Omega_m)^{1/3}$; epoch percepatan mulai di $z_{\text{acc}} = (2\Omega_\Lambda/\Omega_m)^{1/3} - 1$.</p>
+  <p>Nilai D/H menghasilkan Ω_b h^2 = 0,02166–0,02235 (tergantung pembaruan laju reaksi d(p,γ)^3He); nilai Planck 2018 Ω_b h^2 = 0,02237 ± 0,00015; kesepakatan di bawah 2σ.</p>
   <h4>Definisi &amp; notasi</h4>
-  <p>Redshift transisi $z_{\text{eq}}, z_{\Lambda m}, z_{\text{acc}}$.</p>
+  <p>Z = |Ω_b h^2 (BBN) − Ω_b h^2 (CMB)| / √(σ_BBN^2 + σ_CMB^2).</p>
   <h4>Rumus &amp; prosedur</h4>
-  <p>Prosedur hitung: (1) bagi $\Omega_m$ dengan $\Omega_r$ lalu kurangi 1 untuk $z_{\text{eq}}$; (2) ambil akar pangkat tiga dari $\Omega_\Lambda/\Omega_m$ lalu kurangi 1 untuk $z_{\Lambda m}$; (3) ulangi dengan faktor 2 di dalam akar untuk $z_{\text{acc}}$.</p>
+  <p>Evaluasi dilakukan pada pasangan bebas korelasi karena pengamatan quasar (optik/UV) sepenuhnya independen dari teleskop gelombang mikro Planck.</p>
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh: dengan $\Omega_m = 0{,}315$, $\Omega_r = 9{,}218 \times 10^{-5}$, dan $\Omega_\Lambda = 0{,}685$, diperoleh $z_{\text{eq}} \approx 3.416$, $z_{\Lambda m} \approx 0{,}296$, dan awal percepatan $z_{\text{acc}} \approx 0{,}63$. Latihan: hitung nilai $z_{\text{acc}}$ jika $\Omega_m = 0{,}307$ dan $\Omega_\Lambda = 0{,}693$.</p>
+  <p>Contoh: Untuk Ω_b h^2 (BBN) = 0,02166 ± 0,00055 dan Planck 0,02237 ± 0,00015: Z = 0,00071 / √(3,025×10^−7 + 2,25×10^−8) = 0,00071 / 0,00057 ≈ 1,25σ. Latihan: Mengapa kesepakatan di dalam 1,3σ ini disebut kemenangan besar teori? Jawaban: Karena fisika nuklir t ≈ 3 menit dan akustik plasma t ≈ 380.000 tahun memberi angka barion sama hingga tiga desimal.</p>
   <h4>Batas Cakupan</h4>
-  <p>Dampak dominasi tiap era pada pertumbuhan struktur skala besar dibahas pada Buku 38–39.</p>
+  <p>Tidak membahas pembaruan laju reaksi LUNA terbaru secara detail (milik Buku 37).</p>
   <h4>Keterkaitan</h4>
-  <p>Membantu memetakan posisi epoch BBN ($z \sim 10^9$), rekombinasi ($z \approx 1.090$), dan survei SN Ia ($z < 2$) dalam sejarah dinamika.</p>
+  <p>Menjadi puncak sintesis kuantitatif tiga pilar pada Bab 18. Sumber rujukan utama: Cooke, Pettini, &amp; Steidel (2018), ApJ 855:102, doi:10.3847/1538-4357/aaab53; Planck Collaboration, Aghanim et al. (2020), A&amp;A 641:A6, doi:10.1051/0004-6361/201833910; Cyburt, Fields, Olive, &amp; Yeh (2016), Rev. Mod. Phys. 88:015004, doi:10.1103/RevModPhys.88.015004.</p>
   <h4>Kesalahan umum</h4>
-  <p>Mengira awal percepatan ($\ddot{a}=0$) terjadi tepat saat $\Omega_m(z) = \Omega_\Lambda(z)$ (sebenarnya terjadi lebih awal saat $\rho_m(z) = 2\rho_\Lambda$).</p>
-  <p><strong>Sumber:</strong> Ryden (2017), Introduction to Cosmology, Bab 6; Weinberg (2008), Cosmology, Bab 1.5.</p>
+  <p>Menganggap data CMB dipakai untuk memaksa nilai D/H; kedua estimasi diukur secara terpisah dan baru dibandingkan setelahnya.</p>
   </details>
+
   <details>
-  <summary><h3>E. Membaca Tabel Parameter Observasional Planck 2018 & DESI 2024</h3></summary>
-  <p><strong>Catatan:</strong> Melatih pembaca menafsirkan angka presisi publikasi kosmologi mutakhir.</p>
+  <summary><h3>E. Mengapa Helium-3 Hanya Dipakai sebagai Batas Atas Lemah</h3></summary>
+  <p><strong>Catatan:</strong> Peran bintang yang rumit dalam memproduksi sekaligus menghancurkan ^3He.</p>
   <p><strong>Brief:</strong></p>
   <h4>Tujuan</h4>
-  <p>Pembaca mampu membandingkan hasil Planck 2018 terhadap kombinasi DESI 2024 BAO dan melihat batas konsistensinya.</p>
+  <p>Pembaca mampu menjelaskan alasan ^3He tidak setajam D/H dalam membatasi kepadatan barion.</p>
   <h4>Poin bahasan</h4>
-  <p>Perbandingan baris parameter: Planck 2018 ($H_0 = 67{,}36 \pm 0{,}54$, $\Omega_m = 0{,}315 \pm 0{,}007$); DESI 2024+BBN+CMB $\theta_*$ ($H_0 = 68{,}52 \pm 0{,}62$); DESI 2024+Planck+ACT lensing ($\Omega_m = 0{,}307 \pm 0{,}005$, $H_0 = 67{,}97 \pm 0{,}38$); kendala $w = -0{,}99^{+0{,}15}_{-0{,}13}$ dari BAO saja.</p>
+  <p>Ketidakpastian evolusi kimia galaksi untuk ^3He; tidak adanya pengamatan langsung ^3He/H di awan quasar miskin logam; penggunaan hanya sebagai batas konsistensi orde magnitudo (~10^−5).</p>
   <h4>Definisi &amp; notasi</h4>
-  <p>Rentang ketidakpastian $1\sigma$ ($68\%$ CL); parameter persamaan keadaan energi gelap $w = p/(\rho c^2)$.</p>
+  <p>Rasio primordial prediksi SBBN: ^3He/H ≈ 1,0 × 10^−5.</p>
   <h4>Rumus &amp; prosedur</h4>
-  <p>Prosedur perbandingan tabel: (1) pastikan model dasar yang diasumsikan sama (flat $\Lambda$CDM vs $w$CDM); (2) periksa perbedaan dataset gabungan; (3) hitung selisih dalam $\sigma$ antar-kolom.</p>
+  <p>Evaluasi tren: perbandingan rasio ^3He/H lintas radius galaktosentris menunjukkan kemiringan yang datar atau sedikit meningkat di luar, membatasi produksi netto bintang.</p>
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh: antara Planck 2018 ($H_0 = 67{,}36 \pm 0{,}54$) dan DESI+Planck+ACT ($H_0 = 67{,}97 \pm 0{,}38$), selisihnya hanya $0{,}61 / \sqrt{0{,}54^2 + 0{,}38^2} \approx 0{,}92\sigma$, sangat konsisten! Latihan: hitung signifikansi selisih $\Omega_m$ antara Planck ($0{,}315 \pm 0{,}007$) dan DESI+Planck+ACT ($0{,}307 \pm 0{,}005$).</p>
+  <p>Contoh: Prediksi SBBN memberi ^3He/H ≈ 1,0 × 10^−5 sedangkan pengukuran ISM Bima Sakti berkisar (1–2) × 10^−5. Latihan: Mengapa ^3He tidak bisa menggantikan deuterium sebagai barionometer? Jawaban: Karena bintang bermassa rendah dapat menghasilkan ^3He baru sehingga nilai lokal tidak murni primordial.</p>
   <h4>Batas Cakupan</h4>
-  <p>Analisis penuh dinamika $w_0 w_a$CDM diserahkan ke Buku 39 dan disinggung seperlunya pada Bab 17C.</p>
+  <p>Tidak membahas pengukuran garis hiperhalus ^3He+ 8,665 GHz secara instrumental.</p>
   <h4>Keterkaitan</h4>
-  <p>Menjadi acuan langsung bagi diskusi inferensi awal di Bab 15 dan ketegangan Hubble di Bab 16.</p>
+  <p>Melengkapi peta seluruh unsur ringan yang disebut dalam batas cakupan buku. Sumber rujukan utama: Cyburt, Fields, Olive, &amp; Yeh (2016), Rev. Mod. Phys. 88:015004, doi:10.1103/RevModPhys.88.015004.</p>
   <h4>Kesalahan umum</h4>
-  <p>Membandingkan angka dari model berbeda (misalnya flat $\Lambda$CDM vs $w$CDM) seolah-olah keduanya mengukur parameter dengan definisi yang identik.</p>
-  <p><strong>Sumber:</strong> Aghanim et al. (2020), A&A 641, A6; DESI Collaboration (2024), arXiv:2404.03002.</p>
+  <p>Menulis bahwa semua isotop ringan (H, D, ^3He, ^4He, ^7Li) memiliki tingkat ketelitian uji kosmologi yang sama.</p>
   </details>
 </details>
 
 <details>
-<summary><h2>Bab 13: Jarak Kosmologis dan Usia Alam Semesta dari Tiga Pilar</h2></summary>
-<p><strong>Catatan:</strong> Menjelaskan bagaimana besaran observabel (fluks, sudut, umur bintang) dikonversi ke jarak dan usia kosmik yang konsisten.</p>
+<summary><h2>Bab 13: Model Steady-State dan Uji Empiris yang Menggugurkannya</h2></summary>
+<p><strong>Catatan:</strong> Bab ini membandingkan secara langsung prediksi model alam semesta tunak (steady-state) Bondi–Gold–Hoyle terhadap data observasi modern.</p>
+
   <details>
-  <summary><h3>A. Jarak Luminositas $d_L$ versus Jarak Diameter Sudut $d_A$</h3></summary>
-  <p><strong>Catatan:</strong> Membedakan dua definisi jarak utama yang digunakan dalam survei SN Ia dan BAO/CMB.</p>
+  <summary><h3>A. Prinsip Kosmologis Sempurna dan Penciptaan Materi Kontinu</h3></summary>
+  <p><strong>Catatan:</strong> Formulasi awal 1948 yang menghindari singularitas awal.</p>
   <p><strong>Brief:</strong></p>
   <h4>Tujuan</h4>
-  <p>Pembaca mampu menuliskan definisi operasional $d_L$ dan $d_A$ serta menjelaskan mengapa $d_A$ mencapai nilai maksimum lalu mengecil pada $z > 1{,}6$.</p>
+  <p>Pembaca mampu menghitung laju penciptaan materi kontinu yang dituntut model steady-state untuk mempertahankan kepadatan konstan.</p>
   <h4>Poin bahasan</h4>
-  <p>Hubungan $F = L/(4\pi d_L^2)$ dan $\theta = l/d_A$; dalam ruang datar $d_L = (1+z)\chi(z)$ dan $d_A = \chi(z)/(1+z)$; fenomena pembalikan ukuran sudut galaksi di atas $z \approx 1{,}6$ pada $\Lambda$CDM.</p>
+  <p>Perbedaan Prinsip Kosmologis (seragam dalam ruang) versus Prinsip Kosmologis Sempurna (seragam dalam ruang dan waktu); syarat ekspansi eksponensial abadi H = konstan.</p>
   <h4>Definisi &amp; notasi</h4>
-  <p>Jarak komoving garis pandang $\chi(z) = (c/H_0)\int_0^z dz'/E(z')$ dengan $E(z) = \sqrt{\Omega_m(1+z)^3 + \Omega_r(1+z)^4 + \Omega_\Lambda + \Omega_k(1+z)^2}$.</p>
+  <p>Kepadatan rata-rata ρ_0 = konstan; laju penciptaan massa per satuan volume dρ_cipta / dt = 3 H_0 ρ_0.</p>
   <h4>Rumus &amp; prosedur</h4>
-  <p>Langkah penggunaan: (1) gunakan $d_L$ untuk objek lilin standar (SN Ia); (2) gunakan $d_A$ untuk objek penggaris standar (BAO dan puncak akustik CMB); (3) periksa batas $z \ll 1$ di mana $d_L \approx d_A \approx cz/H_0$.</p>
+  <p>Dari d(ρ a^3)/dt = (dρ_cipta/dt) a^3 dengan ρ konstan, diperoleh dρ_cipta/dt = 3 H_0 ρ_0.</p>
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh: pada $z = 1{,}0$, rasio $d_L / d_A = (1+z)^2 = 4$, artinya galaksi yang sama tampak empat kali lebih jauh menurut kecerahan dibanding menurut ukuran sudutnya. Latihan: hitung rasio $d_L / d_A$ pada zaman rekombinasi ($z = 1.090$).</p>
+  <p>Contoh: Untuk H_0 = 2,2 × 10^−18 s^−1 dan ρ_0 = 8,5 × 10^−27 kg m^−3, dρ_cipta/dt = 3 × 2,2×10^−18 × 8,5×10^−27 = 5,6 × 10^−44 kg m^−3 s^−1. Latihan: Konversi laju itu ke atom hidrogen per km^3 per abad (m_p = 1,67×10^−27 kg, 1 km^3 = 10^9 m^3, 1 abad = 3,16×10^9 s); jawaban: ≈ 0,11 atom H km^−3 abad^−1.</p>
   <h4>Batas Cakupan</h4>
-  <p>Rincian jarak komoving dalam ruang melengkung dengan fungsi $\sinh$/$\sin$ dibahas pada Buku 39.</p>
+  <p>Tidak membahas versi modifikasi akhir Quasi-Steady-State (QSS) secara rinci selain prinsip dasarnya.</p>
   <h4>Keterkaitan</h4>
-  <p>Menjadi dasar bagi dualitas jarak Etherington (Subbab 13B) dan skala sudut horizon suara CMB (Bab 15B).</p>
+  <p>Menyiapkan perbandingan uji empiris di subbab B–E. Sumber rujukan utama: Hubble (1929), PNAS 15(3):168–173, doi:10.1073/pnas.15.3.168.</p>
   <h4>Kesalahan umum</h4>
-  <p>Menganggap ukuran sudut galaksi selalu mengecil monoton terhadap redshift tanpa batas.</p>
-  <p><strong>Sumber:</strong> Hogg (1999), arXiv:astro-ph/9905116; Ryden (2017), Introduction to Cosmology, Bab 7.</p>
+  <p>Menganggap model steady-state ditolak karena laju penciptaan materinya mudah dilihat di laboratorium; laju itu terlampau kecil untuk diukur langsung sehingga penolakan berasal dari uji astronomi.</p>
   </details>
+
   <details>
-  <summary><h3>B. Hubungan Dualitas Jarak Etherington $d_L = (1+z)^2 d_A$</h3></summary>
-  <p><strong>Catatan:</strong> Menguji kesatuan geometri metrik dan konservasi jumlah foton.</p>
+  <summary><h3>B. Hitung Sumber Radio (log N – log S) dan Evolusi Populasi</h3></summary>
+  <p><strong>Catatan:</strong> Bukti historis pertama bahwa alam semesta berevolusi seiring waktu.</p>
   <p><strong>Brief:</strong></p>
   <h4>Tujuan</h4>
-  <p>Pembaca memahami tiga syarat fisis agar teorema Etherington berlaku dan bagaimana data mengujinya.</p>
+  <p>Pembaca mampu menerapkan hukum Euklides N(>S) ∝ S^{−3/2} dan menafsirkan deviasi pengamatan katalog radio.</p>
   <h4>Poin bahasan</h4>
-  <p>Teorema Etherington (1933): syarat (1) teori gravitasi metrik, (2) foton merambat pada geodesik nol, (3) jumlah foton kekal (tanpa penyerapan/konversi partikel); pengujian gabungan SN Ia ($d_L$) dan BAO/gugus SZ ($d_A$).</p>
+  <p>Prediksi cacah sumber radio terhadap ambang fluks S dalam ruang statis/tunak; observasi kelebihan sumber radio redup (jauh) dibandingkan prediksi non-evolusi; fakta bahwa populasi kuasar memuncak di z ≈ 2 dan jauh lebih jarang hari ini.</p>
   <h4>Definisi &amp; notasi</h4>
-  <p>Parameter uji deviasi $\eta_D(z) \equiv d_L(z) / [(1+z)^2 d_A(z)]$ (prediksi standar $\eta_D = 1$).</p>
+  <p>N(>S) jumlah sumber per steradian lebih terang dari fluks S; kemiringan log-log γ = d(log N)/d(log S).</p>
   <h4>Rumus &amp; prosedur</h4>
-  <p>Prosedur pengujian: (1) pasangkan pengukuran $d_L(z)$ dari SN Ia dan $d_A(z)$ dari BAO/gugus di redshift yang sama; (2) hitung rasio $\eta_D(z)$; (3) periksa apakah nilai $1$ berada dalam pita ketidakpastian.</p>
+  <p>Untuk sumber homogen ber-luminositas tetap di ruang Euklides: S ∝ r^−2 dan N(>S) ∝ r^3 ∝ S^{−3/2} (γ = −1,5).</p>
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh: jika debu abu-abu kosmik menyerap sebagian foton secara tak terdeteksi, maka $d_L$ tampak lebih besar dan $\eta_D > 1$; hasil pengamatan sejauh ini konsisten dengan $\eta_D = 1$ hingga presisi beberapa persen. Latihan: kaitkan teorema Etherington kembali dengan faktor Tolman $(1+z)^{-4}$ di Bab 4C.</p>
+  <p>Contoh: Jika fluks ambang diturunkan faktor 4 (S_2 = S_1/4), prediksi Euklides menaikkan jumlah sumber sebesar 4^{3/2} = 8 kali. Latihan: Pengamatan radio jauh menunjukkan kemiringan lebih curam (γ ≈ −1,8) pada fluks sedang; berapa faktor kenaikan bila S turun faktor 4? Jawaban: 4^{1,8} = 12,1 kali (menunjukkan lebih banyak sumber di masa lalu).</p>
   <h4>Batas Cakupan</h4>
-  <p>Model eksotis pencampuran foton–aksion hanya disinggung sebagai motivasi uji.</p>
+  <p>Efek redshifting dan kelengkungan ruang hanya dibahas sejauh membedakan tren non-evolusi dari evolusi nyata.</p>
   <h4>Keterkaitan</h4>
-  <p>Menghubungkan geometri Bab 4C (Tolman) dengan perbandingan lokal vs CMB pada Bab 14–15.</p>
+  <p>Menambah bukti evolusi populasi ekstragalaktik selain CMB dan unsur ringan. Sumber rujukan utama: DESI Collaboration, Adame et al. (2025), JCAP 02(2025):021, doi:10.1088/1475-7516/2025/02/021.</p>
   <h4>Kesalahan umum</h4>
-  <p>Lupa bahwa pelemahan cahaya akibat debu antargalaksi harus dikoreksi terlebih dahulu agar uji $\eta_D$ tidak bias.</p>
-  <p><strong>Sumber:</strong> Etherington (1933), Phil. Mag. 15, 761; Holanda, Lima & Ribeiro (2010), ApJ 722, L233.</p>
+  <p>Menyangka kelebihan sumber redup otomatis mematahkan Big Bang; dalam Big Bang murni tanpa evolusi kemiringan justru lebih landai, sehingga data curam membuktikan galaksi radio berevolusi.</p>
   </details>
+
   <details>
-  <summary><h3>C. Batas Bawah Usia Alam Semesta dari Bintang Tertua</h3></summary>
-  <p><strong>Catatan:</strong> Menggunakan kronologi bintang sebagai uji konsistensi independen bagi usia kosmik.</p>
+  <summary><h3>C. Evolusi Kuasar dan Galaksi pada Pergeseran Merah Tinggi</h3></summary>
+  <p><strong>Catatan:</strong> Menguji prediksi ‘usia rata-rata galaksi sama di setiap jarak’.</p>
   <p><strong>Brief:</strong></p>
   <h4>Tujuan</h4>
-  <p>Pembaca mampu membandingkan estimasi usia gugus bola tertua dan bintang halo terhadap waktu Hubble $t_H$ dan usia model $\Lambda$CDM.</p>
+  <p>Pembaca mampu membandingkan ciri fisik galaksi di z ≈ 6–10 terhadap galaksi lokal z ≈ 0.</p>
   <h4>Poin bahasan</h4>
-  <p>Penentuan usia gugus bola dari titik belok deret utama (<em>main-sequence turnoff</em>); usia gugus bola tertua $\sim 12{,}5$–$13{,}5\ \text{Gyr}$ (misalnya M92, NGC 6397); prinsip bahwa $t_0 > t_{\text{bintang}}$.</p>
+  <p>Galaksi masa kini terstruktur spiral/eliptis tua dan berdebu; galaksi muda jauh (pengamatan HST/JWST) lebih kompak, tak beraturan, miskin logam, dan laju pembentukan bintang tinggi; puncak aktivitas kuasar di z ≈ 2.</p>
   <h4>Definisi &amp; notasi</h4>
-  <p>Titik belok deret utama ($M_{\text{TO}}$); usia bintang $\tau_*$.</p>
+  <p>Metalisitas Z/Z_⊙; usia alam semesta t(z) pada era pengamatan.</p>
   <h4>Rumus &amp; prosedur</h4>
-  <p>Prosedur validasi silang: (1) tentukan usia bintang tertua beserta galat metalisitas dan jaraknya; (2) pastikan $t_0$ model kosmologis tidak lebih kecil dari batas bawah usia bintang; (3) gunakan selisih $t_0 - t_* \gtrsim 0{,}2$–$0{,}5\ \text{Gyr}$ sebagai ruang waktu pembentukan bintang pertama.</p>
+  <p>Pada z = 2, usia alam semesta hanya ~3,3 Gyr; pada z = 7, hanya ~0,76 Gyr — membatasi waktu maksimum evolusi populasi bintang.</p>
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh: model Einstein–de Sitter dengan $H_0 = 67{,}36$ hanya berumur $9{,}68\ \text{Gyr}$ — lebih muda sekitar $3\ \text{Gyr}$ dari bintang gugus bola tertua — sehingga krisis usia historis 1990-an teratasi oleh hadirnya $\Omega_\Lambda \approx 0{,}685$. Latihan: hitung sisa waktu yang tersedia untuk membentuk bintang pertama jika $t_0 = 13{,}80\ \text{Gyr}$ dan usia gugus bola tertua $13{,}3\ \text{Gyr}$.</p>
+  <p>Contoh: Sebuah kuasar pada z = 6 hanya memiliki waktu ~0,93 Gyr sejak Big Bang untuk menumbuhkan lubang hitam supermasif. Latihan: Bandingkan kelimpahan kuasar terang pada z = 2 versus z = 0; jawaban: kerapatan kuasar terang ratusan kali lebih tinggi di z = 2 dibanding hari ini (melanggar steady-state).</p>
   <h4>Batas Cakupan</h4>
-  <p>Rincian evolusi bintang dan penentuan umur isokron dibahas pada Buku 19–20.</p>
+  <p>Detail evolusi morfologi galaksi dibahas di Buku 27.</p>
   <h4>Keterkaitan</h4>
-  <p>Menjadi tolok ukur independen yang menguji implikasi nilai $H_0$ Planck vs SH0ES pada Subbab 13E.</p>
+  <p>Menutup kemungkinan alam semesta tanpa awal waktu (tak berubah rata-rata). Sumber rujukan utama: Planck Collaboration, Aghanim et al. (2020), A&amp;A 641:A6, doi:10.1051/0004-6361/201833910.</p>
   <h4>Kesalahan umum</h4>
-  <p>Menganggap ketidakpastian jarak bintang tidak memengaruhi penentuan usia gugus bola.</p>
-  <p><strong>Sumber:</strong> Jimenez et al. (2019), JCAP 03, 043; Valcin et al. (2020), JCAP 12, 002.</p>
+  <p>Menyatakan penemuan galaksi matang awal pada z > 8 membuktikan steady-state; galaksi itu tetap lebih kecil dan miskin logam daripada raksasa lokal.</p>
   </details>
+
   <details>
-  <summary><h3>D. Integrasi Waktu Kosmik $t_0$ untuk Model Datar $\Lambda$CDM</h3></summary>
-  <p><strong>Catatan:</strong> Menyajikan rumus integral usia alam semesta dari parameter yang terukur.</p>
+  <summary><h3>D. Ketidakmampuan Menjelaskan CMB dan Deuterium Sekaligus</h3></summary>
+  <p><strong>Catatan:</strong> Dua benteng sekaligus yang tak mampu ditembus oleh model tunak.</p>
   <p><strong>Brief:</strong></p>
   <h4>Tujuan</h4>
-  <p>Pembaca dapat memahami dan menjalankan integrasi numerik sederhana untuk menghitung $t_0$ dari $(H_0, \Omega_m, \Omega_\Lambda)$.</p>
+  <p>Pembaca mampu menyusun argumen komparatif mengapa CMB dan D/H membunuh steady-state secara definitif.</p>
   <h4>Poin bahasan</h4>
-  <p>Integral $t_0 = H_0^{-1} \int_0^1 [a\,E(a)]^{-1}\,da$; bentuk analitik tertutup ketika radiasi diabaikan: $t_0 = \frac{2}{3H_0\sqrt{\Omega_\Lambda}} \operatorname{arsinh}\left(\sqrt{\Omega_\Lambda/\Omega_m}\right)$.</p>
+  <p>Steady-state tidak memiliki fase panas awal padat sehingga gagal memproduksi T_0 = 2,72548 K berdistorsi < 50 ppm; kegagalan memproduksi rasio D/H = 2,53 × 10^−5 tanpa menghancurkannya di bintang.</p>
   <h4>Definisi &amp; notasi</h4>
-  <p>Faktor koreksi tak berdimensi $H_0 t_0$; waktu kosmik $t_0$ (Gyr).</p>
+  <p>Tabel uji silang 5 kriteria: ekspansi, CMB benda hitam, evolusi T(z), D/H & Y_p, serta evolusi galaksi/kuasar.</p>
   <h4>Rumus &amp; prosedur</h4>
-  <p>Prosedur hitung: (1) masukkan $H_0$ dalam $\text{km s}^{-1}\text{ Mpc}^{-1}$ untuk mendapat $t_H = 977{,}79/H_0\ \text{Gyr}$; (2) evaluasi integral numerik (misalnya aturan titik tengah) pada $a \in [10^{-6}, 1]$; (3) verifikasi terhadap rumus analitik tanpa $\Omega_r$.</p>
+  <p>Metode matriks skor falsifikasi: setiap model diberi status lulus, gagal, atau membutuhkan hipotesis ad-hoc tak teruji pada tiap kriteria.</p>
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh: integrasi numerik untuk Planck ($H_0 = 67{,}36, \Omega_m = 0{,}315, \Omega_\Lambda = 0{,}685$) menghasilkan $t_0 = 13{,}804\ \text{Gyr}$ (sedangkan model EdS $\Omega_m = 1, \Omega_\Lambda = 0$ memberi $9{,}677\ \text{Gyr}$). Latihan: uji rumus analitik $\operatorname{arsinh}$ untuk nilai $\Omega_m = 0{,}307, \Omega_\Lambda = 0{,}693$ dan $H_0 = 67{,}97$.</p>
+  <p>Contoh: Model steady-state hanya lulus 1 dari 5 kriteria utama (ekspansi), sementara gagal atau bergantung ad-hoc pada 4 lainnya. Latihan: Jelaskan mengapa bintang tidak mampu mengisi ulang deuterium yang terbakar di model steady-state; jawaban: Karena deuterium langsung hancur menjadi ^3He pada suhu inti > 10^6 K.</p>
   <h4>Batas Cakupan</h4>
-  <p>Waktu lihat-balik (<em>lookback time</em>) sebagai fungsi redshift diulas lebih luas di Buku 33.</p>
+  <p>Evaluasi hanya mencakup versi klasik Hoyle–Bondi–Gold dan kerangka QSS utama.</p>
   <h4>Keterkaitan</h4>
-  <p>Menyiapkan pembaca untuk membandingkan usia yang disiratkan oleh $H_0$ lokal vs $H_0$ awal di Subbab 13E.</p>
+  <p>Melengkapi perbandingan terhadap model non-ekspansi tired light di Bab 14. Sumber rujukan utama: Penzias &amp; Wilson (1965), ApJ 142:419–421, doi:10.1086/148307; Fixsen (2009), ApJ 707(2):916–920, doi:10.1088/0004-637X/707/2/916; Cyburt, Fields, Olive, &amp; Yeh (2016), Rev. Mod. Phys. 88:015004, doi:10.1103/RevModPhys.88.015004.</p>
   <h4>Kesalahan umum</h4>
-  <p>Melupakan faktor $1/a$ di dalam integral $dt = da/(a H(a))$.</p>
-  <p><strong>Sumber:</strong> Ryden (2017), Introduction to Cosmology, Bab 6.3; Carroll, Press & Turner (1992), ARA&A 30, 499.</p>
+  <p>Menganggap penemuan energi gelap (ekspansi eksponensial saat ini) berarti model steady-state kembali benar; di ΛCDM, kerapatan materi terus turun sebagai a^−3, bukan konstan.</p>
   </details>
+
   <details>
-  <summary><h3>E. Pengaruh Nilai $H_0$ dan $\Omega_m$ terhadap Taksiran Usia Kosmik</h3></summary>
-  <p><strong>Catatan:</strong> Menguantifikasi bagaimana perdebatan $H_0$ langsung memengaruhi usia alam semesta.</p>
+  <summary><h3>E. Pelajaran Metodologi dari Gugurnya Steady-State</h3></summary>
+  <p><strong>Catatan:</strong> Bagaimana sains kosmologi beralih dari persaingan dua paradigma ke konsensus presisi.</p>
   <p><strong>Brief:</strong></p>
   <h4>Tujuan</h4>
-  <p>Pembaca mampu melihat dampak pergeseran $H_0$ dari $67{,}36$ ke $73{,}17\ \text{km s}^{-1}\text{ Mpc}^{-1}$ pada $t_0$ saat $\Omega_m$ tetap.</p>
+  <p>Pembaca mampu mengambil pelajaran metodologis mengenai kekuatan prediksi kuantitatif dibanding estetika filosofis.</p>
   <h4>Poin bahasan</h4>
-  <p>Sensitivitas $t_0 \propto H_0^{-1}$: kenaikan $\sim 8{,}6\%$ pada $H_0$ menurunkan usia kosmik sekitar $1{,}1\ \text{Gyr}$; perbandingan $13{,}80\ \text{Gyr}$ (Planck) vs $12{,}71\ \text{Gyr}$ (SH0ES pada $\Omega_m=0{,}315$); peran penyeimbang jika $\Omega_m$ lebih rendah.</p>
+  <p>Peran penting Hoyle dalam menstimulasi prediksi nukleosintesis bintang (proses triple-alpha); mengapa argumen kesederhanaan filosofis kalah oleh data FIRAS dan WMAP/Planck.</p>
   <h4>Definisi &amp; notasi</h4>
-  <p>Turunan parsial $\partial t_0 / \partial H_0 = -t_0/H_0$.</p>
+  <p>Kriteria Lakatosian program riset progresif versus degeneratif.</p>
   <h4>Rumus &amp; prosedur</h4>
-  <p>Langkah analisis sensitivitas: (1) tetapkan $\Omega_m = 0{,}315, \Omega_\Lambda = 0{,}685$; (2) hitung $t_0$ untuk kedua nilai $H_0$; (3) periksa berapa nilai $\Omega_m$ yang dibutuhkan agar $H_0 = 73{,}17$ tetap menghasilkan $t_0 \approx 13{,}5\ \text{Gyr}$.</p>
+  <p>Program progresif memprediksi fakta baru (seperti CMB dan nilai D/H dari η CMB) sebelum diukur.</p>
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh: pada $\Omega_m = 0{,}315$, nilai $H_0 = 73{,}17$ hanya menghasilkan $t_0 = 12{,}708\ \text{Gyr}$ — lebih pendek $1{,}10\ \text{Gyr}$ daripada hasil Planck ($13{,}804\ \text{Gyr}$) dan mulai menekan batas bawah usia beberapa bintang halo tertua. Latihan: hitung perubahan $t_0$ jika $H_0$ naik $1\ \text{km s}^{-1}\text{ Mpc}^{-1}$ di sekitar $67{,}4$.</p>
+  <p>Contoh: Big Bang memprediksi keberadaan CMB 17 tahun sebelum 1965 dan memprediksi puncak akustik CMB sebelum WMAP/Planck. Latihan: Sebutkan satu prediksi kuantitatif baru yang gagal dipenuhi steady-state tanpa tambahan parameter bebas; jawaban: Rasio suhu T(z) = 2,72548(1+z) K dan bentuk spektrum Planck murni.</p>
   <h4>Batas Cakupan</h4>
-  <p>Implikasi terhadap batas umur bintang galaksi jauh pada JWST dibahas lintas buku di Buku 27 dan 33.</p>
+  <p>Tidak membahas sosiologi sains panjang lebar.</p>
   <h4>Keterkaitan</h4>
-  <p>Menjadi pengantar langsung ke empat bab penutup tentang ketegangan Hubble (Bab 14–17).</p>
+  <p>Jembatan historis menuju uji alternatif lain (tired light) di Bab 14. Sumber rujukan utama: Alpher, Bethe, &amp; Gamow (1948), Phys. Rev. 73:803–804, doi:10.1103/PhysRev.73.803; Penzias &amp; Wilson (1965), ApJ 142:419–421, doi:10.1086/148307.</p>
   <h4>Kesalahan umum</h4>
-  <p>Menganggap nilai $H_0$ hanya memengaruhi skala jarak tanpa mengubah jadwal waktu evolusi bintang dan galaksi awal.</p>
-  <p><strong>Sumber:</strong> Verde, Treu & Riess (2019), Nature Astronomy 3, 891; Jimenez et al. (2019), JCAP 03, 043.</p>
+  <p>Mengecilkan peran historis Fred Hoyle; meski model kosmologinya gugur, karyanya tentang nukleosintesis bintang tetap menjadi pilar astrofisika.</p>
   </details>
 </details>
 
 <details>
-<summary><h2>Bab 14: Pengukuran Konstanta Hubble Lokal (Late-Universe)</h2></summary>
-<p><strong>Catatan:</strong> Merangkum secara ringkas dan kritis bagaimana pengukuran langsung ekspansi lokal menghasilkan nilai $H_0 \approx 73\ \text{km s}^{-1}\text{ Mpc}^{-1}$, tanpa mengambil alih studi tangga jarak penuh Buku 40.</p>
+<summary><h2>Bab 14: Uji Tolman, Tired Light, dan Bukti Alternatif</h2></summary>
+<p><strong>Catatan:</strong> Bab ini menguji hipotesis non-ekspansi (cahaya lelah / tired light) dengan tiga eksperimen observasi langsung yang tegas.</p>
+
   <details>
-  <summary><h3>A. Arsitektur Jangkar Geometris hingga Supernova Ia secara Ringkas</h3></summary>
-  <p><strong>Catatan:</strong> Memetakan rantai kalibrasi tiga anak tangga pengukuran $H_0$ langsung.</p>
+  <summary><h3>A. Uji Kecerlangan Permukaan Tolman</h3></summary>
+  <p><strong>Catatan:</strong> Membandingkan penurunan kecerlangan permukaan galaksi pada ruang statis versus ruang memuai.</p>
   <p><strong>Brief:</strong></p>
   <h4>Tujuan</h4>
-  <p>Pembaca memahami alur propagasi kalibrasi dari paralaks/maser menuju Cepheid lalu ke supernova Ia di aliran Hubble.</p>
+  <p>Pembaca mampu menghitung rasio peredupan kecerlangan permukaan pada z tinggi di kedua model.</p>
   <h4>Poin bahasan</h4>
-  <p>Tangga 1: jangkar geometris (paralaks Gaia, bintang biner gerhana LMC, maser air NGC 4258); Tangga 2: Cepheid di galaksi inang SN Ia ($D \lesssim 40\ \text{Mpc}$); Tangga 3: SN Ia di aliran Hubble ($0{,}023 < z < 0{,}15$).</p>
+  <p>Kecerlangan permukaan I (W m^−2 sr^−1); pada ruang statis tired light I ∝ (1+z)^−1; pada ruang memuai FLRW I ∝ (1+z)^−4 (dua faktor dari dilatasi waktu dan sudut padat); tantangan koreksi evolusi ukuran galaksi.</p>
   <h4>Definisi &amp; notasi</h4>
-  <p>Titik nol magnitudo mutlak $M_B^0$; galat kumulatif merambat kuadratur $\sigma_{\text{tot}}^2 = \sum \sigma_i^2$.</p>
+  <p>I_FLRW(z) = I_0 (1 + z)^{−4}; I_TL(z) = I_0 (1 + z)^{−1}.</p>
   <h4>Rumus &amp; prosedur</h4>
-  <p>Prosedur verifikasi rantai: (1) periksa ketelitian geometris tiap jangkar ($\sim 1$–$1{,}5\%$); (2) hubungkan luminositas Cepheid dengan titik nol SN Ia pada galaksi kalibrator bersama; (3) terapkan titik nol itu ke sampel aliran Hubble.</p>
+  <p>Rasio kedua prediksi pada z yang sama: I_TL / I_FLRW = (1 + z)^3 (dalam magnitudo: Δμ_SB = 7,5 log_10(1 + z)).</p>
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh: galat kalibrasi $0{,}02\ \text{mag}$ pada magnitudo mutlak $M_B^0$ SN Ia menggeser nilai $H_0$ sebesar $\ln(10)/5 \times 0{,}02 \approx 0{,}92\%$ (sekitar $0{,}67\ \text{km s}^{-1}\text{ Mpc}^{-1}$ di sekitar $73$). Latihan: hitung pergeseran $H_0$ jika ada offset $0{,}10\ \text{mag}$.</p>
+  <p>Contoh: Pada z = 1, FLRW meredupkan kecerlangan permukaan faktor 2^4 = 16 (3,01 mag), sedangkan tired light hanya faktor 2 (0,75 mag); selisihnya faktor 8 (2,26 mag). Latihan: Hitung selisih magnitudo kedua model pada z = 3; jawaban: 7,5 log_10(4) = 4,52 mag.</p>
   <h4>Batas Cakupan</h4>
-  <p>Penurunan teknis kurva cahaya SN Ia dan seleksi tiap bintang jangkar dikhususkan untuk Buku 40.</p>
+  <p>Evolusi luminositas dan radius efektif galaksi wajib dikoreksi dalam analisis empiris penuh.</p>
   <h4>Keterkaitan</h4>
-  <p>Menyiapkan pembaca menilai angka SH0ES terbaru pada Subbab 14B.</p>
+  <p>Menguatkan bukti d_L versus d_A yang diturunkan di Bab 8C–8D. Sumber rujukan utama: Planck Collaboration, Aghanim et al. (2020), A&amp;A 641:A6, doi:10.1051/0004-6361/201833910.</p>
   <h4>Kesalahan umum</h4>
-  <p>Mengira galat satu anak tangga tidak merambat ke seluruh penentuan $H_0$ di ujung tangga jarak.</p>
-  <p><strong>Sumber:</strong> Riess et al. (2022), ApJ 934, L7; Freedman & Madore (2023), JCAP 11, 050.</p>
+  <p>Mengira uji Tolman hanya membandingkan fluks total bintang, padahal yang diuji adalah fluks per satuan sudut padat (kecerlangan permukaan).</p>
   </details>
+
   <details>
-  <summary><h3>B. Hasil SH0ES Berbasis Cepheid dan Verifikasi HST/JWST</h3></summary>
-  <p><strong>Catatan:</strong> Menyajikan hasil tolok ukur tim SH0ES dan pemeriksaan ulang dengan teleskop inframerah JWST.</p>
+  <summary><h3>B. Kegagalan Tired Light pada Peregangan Waktu Supernova Ia</h3></summary>
+  <p><strong>Catatan:</strong> Bukti paling lugas tanpa koreksi evolusi populasi.</p>
   <p><strong>Brief:</strong></p>
   <h4>Tujuan</h4>
-  <p>Pembaca mengetahui nilai terbaru $H_0$ dari SH0ES serta alasan JWST penting untuk menguji efek kepadatan bintang (<em>crowding</em>).</p>
+  <p>Pembaca mampu menguji prediksi Δt_obs = (1+z) Δt_emit versus Δt_obs = Δt_emit pada data kurva cahaya supernova Ia.</p>
   <h4>Poin bahasan</h4>
-  <p>Hasil SH0ES Riess et al. (2022) dan pembaruan Breuval et al. (2024) / Riess et al. (2024): $H_0 = 73{,}17 \pm 0{,}86\ \text{km s}^{-1}\text{ Mpc}^{-1}$ (~1,2% ketidakpastian); pengecekan ulang silang HST vs JWST NIRCam menunjukkan konsistensi tanpa bias kerumunan bintang besar.</p>
+  <p>Dalam tired light, foton kehilangan energi sepanjang lintasan tetapi laju kedatangan foton tidak melambat sehingga durasi ledakan supernova seharusnya konstan; pengamatan tegas menunjukkan pelebaran linier sebanding (1+z).</p>
   <h4>Definisi &amp; notasi</h4>
-  <p>Magnitudo Wesenheit bebas pemerahan $m_H^W$; resolusi sudut NIRCam JWST.</p>
+  <p>Model uji pangkat: Δt_obs = Δt_emit (1 + z)^α, dengan prediksi FLRW α = 1 dan tired light α = 0.</p>
   <h4>Rumus &amp; prosedur</h4>
-  <p>Prosedur uji silang HST–JWST: (1) amati Cepheid yang sama di galaksi inang SN Ia dengan resolusi jauh lebih tinggi; (2) ukur selisih magnitudo $\Delta m_H^W = m_{\text{JWST}} - m_{\text{HST}}$; (3) uji apakah selisih rata-rata konsisten dengan nol.</p>
+  <p>Hitung kemiringan α dari regresi log(Δt_obs/Δt_emit) terhadap log(1+z).</p>
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh: dengan ketelitian $0{,}86\ \text{km s}^{-1}\text{ Mpc}^{-1}$, SH0ES berada jauh di atas prediksi Planck ($67{,}36 \pm 0{,}54$), sehingga pengurangan galat dari $5\%$ (2001) ke $\sim 1{,}2\%$ (2024) memperjelas keberadaan deviasi. Latihan: hitung selisih persentase antara $73{,}17$ dan $67{,}36$ relatif terhadap $67{,}36$.</p>
+  <p>Contoh: Pada z = 1,0, FLRW memprediksi durasi 2,0 kali lipat sementara tired light 1,0 kali lipat. Latihan: Jika survei mengukur α = 1,00 ± 0,05, berapa simpangan baku penolakan model tired light (α = 0)? Jawaban: 1,00 / 0,05 = 20σ.</p>
   <h4>Batas Cakupan</h4>
-  <p>Foto dan katalog fotometri individual tiap galaksi inang berada di luar cakupan buku ini.</p>
+  <p>Analisis detail koreksi K-spektral fotometri bandpass supernova tidak diuraikan.</p>
   <h4>Keterkaitan</h4>
-  <p>Menjadi nilai sisi lokal utama dalam analisis signifikansi ketegangan Hubble (Bab 16).</p>
+  <p>Mengaplikasikan kembali rumus peregangan waktu Bab 3C sebagai uji falsifikasi tajam. Sumber rujukan utama: DESI Collaboration, Adame et al. (2025), JCAP 02(2025):021, doi:10.1088/1475-7516/2025/02/021.</p>
   <h4>Kesalahan umum</h4>
-  <p>Menyatakan bahwa resolusi rendah HST pasti menyebabkan bias terang masif yang seluruhnya menghapus selisih $5{,}8\ \text{km s}^{-1}\text{ Mpc}^{-1}$.</p>
-  <p><strong>Sumber:</strong> Riess et al. (2022), ApJ 934, L7; Riess et al. (2024), ApJ 977, 120; Breuval et al. (2024), ApJ 973, 30.</p>
+  <p>Mengklaim supernova jauh sekadar lebih lambat secara intrinsik akibat evolusi metalisitas, tanpa menjelaskan mengapa korelasi cocok tepat dengan (1+z) lintas semua warna spektrum.</p>
   </details>
+
   <details>
-  <summary><h3>C. Metode Alternatif Lokal: TRGB, JAGB, dan Maser Air</h3></summary>
-  <p><strong>Catatan:</strong> Menilai apakah metode independen di luar Cepheid juga menghasilkan nilai $H_0$ tinggi atau menengah.</p>
+  <summary><h3>C. Ketajaman Citra Sumber Jauh dan Efek Hamburan Foton</h3></summary>
+  <p><strong>Catatan:</strong> Kendala mekanisme mikroskopik tired light.</p>
   <p><strong>Brief:</strong></p>
   <h4>Tujuan</h4>
-  <p>Pembaca mampu membandingkan hasil TRGB, JAGB, dan megamaser air tanpa mengandalkan Cepheid.</p>
+  <p>Pembaca mampu menjelaskan mengapa interaksi foton dengan medium untuk menurunkan energi akan mengaburkan citra galaksi jauh.</p>
   <h4>Poin bahasan</h4>
-  <p>Ujung Cabang Raksasa Merah (TRGB, CCHP Freedman et al. $
- H_0 \approx 69{,}8$–$70{,}4\ \text{km s}^{-1}\text{ Mpc}^{-1}$ dengan galat $\sim 1{,}7$–$2\ \text{km s}^{-1}\text{ Mpc}^{-1}$); cabang raksasa asimtotik JAGB; megamaser air geometris satu langkah (MCP Pesce et al. $H_0 \approx 73{,}9 \pm 3{,}0$).</p>
+  <p>Hamburan Compton atau foton-partikel selalu mengalihkan momentum transversal Δp_⊥ sehingga sudut pandang sumber melebar; pengamatan tajam galaksi dan kuasar pada z > 3 oleh HST/JWST tidak menunjukkan pengaburan.</p>
   <h4>Definisi &amp; notasi</h4>
-  <p>Indikator jarak non-Cepheid; luminositas standar ujung TRGB ($M_I^{\text{TRGB}} \approx -4{,}05\ \text{mag}$).</p>
+  <p>Sudut simpang hamburan θ_s ≈ Δp_⊥ / p; batas ketajaman resolusi JWST ≈ 0,07″.</p>
   <h4>Rumus &amp; prosedur</h4>
-  <p>Prosedur perbandingan metode: (1) periksa apakah galat statistik masing-masing metode mencakup baik $67{,}4$ maupun $73{,}2$; (2) pisahkan perbedaan jangkar geometris dari perbedaan metode kalibrator; (3) perhatikan kecenderungan sebagian besar indikator lokal berkumpul di $70$–$74$.</p>
+  <p>Jika energi foton berkurang setengahnya (z = 1) melalui tumbukan elastis, simpangan sudut khas berorde puluhan derajat kecuali ada mekanisme koheren tak dikenal.</p>
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh: nilai TRGB sekitar $70 \pm 1{,}8\ \text{km s}^{-1}\text{ Mpc}^{-1}$ berada di antara Planck dan SH0ES (berjarak $\sim 1{,}5\sigma$ dari keduanya), sehingga masih belum cukup presisi untuk menutup perdebatan secara tunggal. Latihan: hitung deviasi $\sigma$ antara maser air ($73{,}9 \pm 3{,}0$) dan Planck ($67{,}36 \pm 0{,}54$).</p>
+  <p>Contoh: Citra galaksi padat pada z = 4 tetap tajam di bawah resolusi 0,1″ (setara ~700 pc). Latihan: Mengapa model tired light tetap gagal menyelamatkan bentuk spektrum Planck? Jawaban: Pengurangan frekuensi tunggal ν → ν/(1+z) tanpa dilusi jumlah foton menghasilkan spektrum graybody yang melanggar batas FIRAS.</p>
   <h4>Batas Cakupan</h4>
-  <p>Fisika kilatan helium pada TRGB dan emisi maser Keplerian dibahas pada Buku 20 dan 40.</p>
+  <p>Tidak membahas usulan hipotesis eksotis yang tak teruji di laboratorium.</p>
   <h4>Keterkaitan</h4>
-  <p>Memperkaya perspektif diagnosis sistematis pada Bab 16D.</p>
+  <p>Menautkan kembali ke presisi spektrum FIRAS di Bab 10B. Sumber rujukan utama: Fixsen (2009), ApJ 707(2):916–920, doi:10.1088/0004-637X/707/2/916.</p>
   <h4>Kesalahan umum</h4>
-  <p>Memilih satu hasil metode menengah secara selektif untuk menyatakan ketegangan sudah selesai sebelum galat sistematisnya tuntas.</p>
-  <p><strong>Sumber:</strong> Freedman et al. (2021), ApJ 919, 16; Pesce et al. (2020), ApJ 891, L1; Di Valentino et al. (2025), arXiv.</p>
+  <p>Menganggap foton dapat ‘kehilangan tenaga karena usia’ tanpa melanggar mekanika kuantum dan konservasi momentum.</p>
   </details>
+
   <details>
-  <summary><h3>D. Sumber Sistematis Fotometri, Pemerahan, dan Metalisitas</h3></summary>
-  <p><strong>Catatan:</strong> Mengidentifikasi titik rawan kesalahan pada pengukuran tangga jarak lokal.</p>
+  <summary><h3>D. Evaluasi Model Hibrida Non-Standar</h3></summary>
+  <p><strong>Catatan:</strong> Mengapa menambahkan ‘cahaya lelah’ ke dalam Big Bang tidak memecahkan masalah.</p>
   <p><strong>Brief:</strong></p>
   <h4>Tujuan</h4>
-  <p>Pembaca dapat menyebutkan empat sumber ketidakpastian sistematis utama dan arah potensi biasnya.</p>
+  <p>Pembaca mampu menguji klaim model hibrida (sebagian ekspansi, sebagian tired light) terhadap relasi dualitas Etherington.</p>
   <h4>Poin bahasan</h4>
-  <p>Hukum pemerahan debu ($R_V$ non-standar); efek metalisitas pada relasi periode-luminositas Cepheid ($\gamma\ [\text{Fe/H}]$); koreksi <em>crowding</em> latar belakang; langkah massa galaksi inang SN Ia (<em>host-mass step</em>).</p>
+  <p>Bila pergeseran merah dibagi dua (1+z = (1+z_exp)(1+z_TL)), maka suhu CMB T(z), peregangan waktu supernova, dan uji Tolman seluruhnya menyimpang secara simultan dari data.</p>
   <h4>Definisi &amp; notasi</h4>
-  <p>Parameter ketergantungan metalisitas $\gamma$ (mag/dex); rasio ekstingsi total-terhadap-selektif $R_V = A_V / E(B-V)$.</p>
+  <p>Parameter fraksi hibrida f_TL; batas atas observasi f_TL ≪ 1.</p>
   <h4>Rumus &amp; prosedur</h4>
-  <p>Daftar periksa sistematis: (1) gunakan pita inframerah dekat untuk menekan efek debu; (2) uji kestabilan $H_0$ saat mengganti nilai $R_V$ dan $\gamma$; (3) uji apakah sub-sampel galaksi inang berdebu rendah memberi $H_0$ sama.</p>
+  <p>Jika 50% redshift berasal dari tired light, maka T(z) = T_0 (1+z)^{0,5} bukan T_0(1+z).</p>
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh: jika kemiringan metalisitas $\gamma = -0{,}2\ \text{mag/dex}$ berubah sebesar $0{,}1\ \text{mag/dex}$ pada perbedaan metalisitas $\Delta[\text{Fe/H}] = 0{,}3\ \text{dex}$, titik nol Cepheid bergeser $0{,}03\ \text{mag}$ ($\sim 1{,}4\%$ pada $H_0$). Latihan: jelaskan mengapa pengamatan di pita H inframerah jauh kurang peka terhadap debu daripada pita B optik.</p>
+  <p>Contoh: Pada z = 3, prediksi hibrida 50% memberi T = 2,725 × 2 = 5,45 K, jauh di bawah prediksi standar 10,90 K dan data spektrum awan quasar. Latihan: Jika supernova Ia terukur pada α = 1,00 ± 0,05, berapa batas atas kontribusi tired light? Jawaban: Maksimal ~5–10% pada 2σ.</p>
   <h4>Batas Cakupan</h4>
-  <p>Tidak melakukan simulasi penyuntikan bintang buatan (<em>artificial star tests</em>).</p>
+  <p>Hanya menguji model hibrida umum tanpa membahas artikel tunggal kontroversial secara bertele-tele.</p>
   <h4>Keterkaitan</h4>
-  <p>Langsung dibandingkan dengan sumber sistematis instrumen CMB pada Bab 16D.</p>
+  <p>Menunjukkan konsistensi internal ketiga pilar dalam menutup celah model alternatif. Sumber rujukan utama: Fixsen (2009), ApJ 707(2):916–920, doi:10.1088/0004-637X/707/2/916; Planck Collaboration, Aghanim et al. (2020), A&amp;A 641:A6, doi:10.1051/0004-6361/201833910.</p>
   <h4>Kesalahan umum</h4>
-  <p>Mengabaikan korelasi kovarians antar-sampel SN Ia saat menggabungkan berbagai survei lokal.</p>
-  <p><strong>Sumber:</strong> Brout et al. (2022), ApJ 938, 110; Riess et al. (2022), ApJ 934, L7.</p>
+  <p>Menyimpulkan satu anomali tunggal (misalnya galaksi awal terang) otomatis membenarkan penggantian seluruh model ekspansi FLRW.</p>
   </details>
+
   <details>
-  <summary><h3>E. Demarkasi ke Studi Tangga Jarak Penuh Buku 40</h3></summary>
-  <p><strong>Catatan:</strong> Menjaga agar Buku 34 tetap fokus pada perbandingan tiga pilar dan ketegangan $H_0$.</p>
+  <summary><h3>E. Ringkasan Status Bukti Ekspansi Ruang</h3></summary>
+  <p><strong>Catatan:</strong> Menyusun rangkuman tabel perbandingan antara FLRW, Steady-State, dan Tired Light.</p>
   <p><strong>Brief:</strong></p>
   <h4>Tujuan</h4>
-  <p>Pembaca mengetahui batas kedalaman tangga jarak di Buku 34 dan arah studi kasus lanjutan di Buku 40.</p>
+  <p>Pembaca mampu merekonstruksi argumentasi kuantitatif lengkap yang mendasari konsensus ekspansi metrik.</p>
   <h4>Poin bahasan</h4>
-  <p>Ringkasan peran Buku 34 (mengambil hasil akhir terverifikasi untuk diadu dengan semesta awal) vs Buku 40 (rekonstruksi langkah-demi-langkah paralaks $\to$ gugus $\to$ Cepheid $\to$ SN Ia).</p>
+  <p>Lima uji penentu: hukum Hubble, peregangan waktu SN Ia, uji Tolman, evolusi T(z), dan spektrum CMB; mengapa hanya model Big Bang panas yang lolos seluruhnya tanpa kontradiksi.</p>
   <h4>Definisi &amp; notasi</h4>
-  <p>Pemetaan batas antar-buku dalam rumpun yang sama.</p>
+  <p>Tabel evaluasi 3 model × 5 uji observasi.</p>
   <h4>Rumus &amp; prosedur</h4>
-  <p>Prosedur rujukan: (1) gunakan angka final beserta galat statistik dan sistematisnya untuk uji konsistensi; (2) rujuk Buku 40 untuk pengolahan data fotometri mentah dan regresi PL tiap jangkar.</p>
+  <p>Standar evaluasi: status diterima menuntut nol kegagalan fatal > 5σ pada pengamatan primer independen.</p>
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh: di Buku 34 kita memakai $H_0 = 73{,}17 \pm 0{,}86$ untuk analisis $\sigma$ dan usia kosmik, sementara penurunan kurva cahaya individual 42 supernova kalibrator berada di Buku 40. Latihan: sebutkan dua pertanyaan riset tangga jarak yang lebih tepat dibahas di Buku 40.</p>
+  <p>Contoh: FLRW ΛCDM lolos 5/5 uji fundamental (meski menyisakan ketegangan presisi H_0 di Bab 17). Latihan: Identifikasi dua uji yang paling efektif membedakan FLRW dari tired light; jawaban: Peregangan waktu supernova Ia dan evolusi suhu T(z).</p>
   <h4>Batas Cakupan</h4>
-  <p>Tidak menyalin ulang daftar objek kalibrator lengkap dari Buku 40.</p>
+  <p>Tidak memasukkan perdebatan modifikasi gravitasi galaksi (MOND) yang lebih relevan untuk kurva rotasi galaksi (Buku 26).</p>
   <h4>Keterkaitan</h4>
-  <p>Membuka perbandingan dengan inferensi semesta awal pada Bab 15.</p>
+  <p>Menutup bagian pembuktian klasik dan beralih ke kosmologi presisi tinggi (Bab 15–17). Sumber rujukan utama: Planck Collaboration, Aghanim et al. (2020), A&amp;A 641:A6, doi:10.1051/0004-6361/201833910; Riess et al. (2022), ApJL 934:L7, doi:10.3847/2041-8213/ac5c5b; Fixsen (2009), ApJ 707(2):916–920, doi:10.1088/0004-637X/707/2/916.</p>
   <h4>Kesalahan umum</h4>
-  <p>Mengulang pembahasan teknis Cepheid secara panjang yang merusak fokus pembuktian tiga pilar.</p>
-  <p><strong>Sumber:</strong> Riess et al. (2022), ApJ 934, L7; Freedman & Madore (2023), JCAP 11, 050.</p>
+  <p>Menyamakan ‘ketegangan presisi 5% pada H_0’ dengan ‘keruntuhan seluruh paradigma Big Bang’.</p>
   </details>
 </details>
 
 <details>
-<summary><h2>Bab 15: Inferensi Konstanta Hubble dari Semesta Awal (Early-Universe)</h2></summary>
-<p><strong>Catatan:</strong> Menjelaskan secara transparan bahwa CMB dan BAO tidak mengukur $H_0$ secara langsung, melainkan menurunkannya melalui penggaris standar dan asumsi model ekspansi.</p>
+<summary><h2>Bab 15: Pengukuran H_0 Alam Semesta Awal dari CMB dan BAO</h2></summary>
+<p><strong>Catatan:</strong> Bab ini menguraikan bagaimana fisika alam semesta awal menetapkan nilai H_0 ≈ 67,4–68,5 km s^−1 Mpc^−1 secara tidak langsung melalui model ΛCDM.</p>
+
   <details>
-  <summary><h3>A. Bagaimana CMB dan BAO Menentukan $H_0$ secara Tak Langsung</h3></summary>
-  <p><strong>Catatan:</strong> Membedakan inferensi berbasis model dari pengukuran kemiringan lokal.</p>
+  <summary><h3>A. Skala Sudut Akustik θ_* sebagai Jangkar Geometris CMB</h3></summary>
+  <p><strong>Catatan:</strong> Bagaimana ukuran penggaris suara primordial menentukan rasio r_s / D_A.</p>
   <p><strong>Brief:</strong></p>
   <h4>Tujuan</h4>
-  <p>Pembaca memahami alur logika dari skala sudut puncak akustik ke nilai $H_0$ hari ini.</p>
+  <p>Pembaca mampu menjelaskan ketelitian tinggi pengukuran θ_* dan perannya dalam membatasi H_0.</p>
   <h4>Poin bahasan</h4>
-  <p>Pengukuran langsung sudut akustik $\theta_* = r_* / d_A(z_*)$ ($\approx 0{,}596^\circ$); perhitungan fisik horizon suara $r_*$ dari kerapatan barion dan radiasi pra-rekombinasi; penyelesaian mundur parameter $H_0$ agar jarak $d_A(z_*)$ cocok dengan $\theta_*$.</p>
+  <p>Penggaris standar horizon suara r_s(z_*) ≈ 144,4 Mpc saat rekombinasi; pengukuran sudut puncak akustik pertama 100 θ_* = 1,04110 ± 0,00031 (presisi 0,03%); mengapa CMB tidak mengukur H_0 secara langsung melainkan via asumsi ekspansi z = 1090→0.</p>
   <h4>Definisi &amp; notasi</h4>
-  <p>Skala sudut akustik $\theta_*$; horizon suara pada rekombinasi $r_*$ dan era seret barion $r_d$.</p>
+  <p>θ_* = r_s(z_*) / D_M(z_*), dengan D_M(z_*) jarak komoving transversal.</p>
   <h4>Rumus &amp; prosedur</h4>
-  <p>Alur inferensi 4 langkah: (1) ukur $\theta_*$ dan rasio tinggi puncak akustik CMB untuk mengunci $\Omega_b h^2$ dan $\Omega_c h^2$; (2) hitung $r_*$ dari fisika plasma awal; (3) tentukan $d_A(z_*) = r_*/\theta_*$; (4) selesaikan nilai $H_0$ dalam $\Lambda$CDM.</p>
+  <p>Dengan r_s tetap, nilai Ω_m h^2 mengontrol D_M(z_*) sehingga menentukan H_0 secara unik dalam ΛCDM datar.</p>
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh: pada $\Lambda$CDM datar, menaikkan nilai $H_0$ memperkecil jarak $d_A(z_*)$ jika $\Omega_m h^2$ dipertahankan; agar $\theta_* = r_*/d_A$ tetap konstan, model harus ikut mengecilkan $r_*$ (misalnya dengan fisika baru di semesta awal). Latihan: jelaskan secara kualitatif arah perubahan $H_0$ bila $r_*$ diperkecil $7\%$.</p>
+  <p>Contoh: Untuk r_s = 144,43 Mpc dan θ_* = 0,010411 rad, diperoleh D_M(z_*) = 144,43 / 0,010411 = 13.873 Mpc. Latihan: Jika ada fisika baru yang mengecilkan r_s sebesar 5% (menjadi 137,2 Mpc) pada θ_* tetap, bagaimana perubahan D_M dan H_0? Jawaban: D_M mengecil 5% sehingga H_0 naik ~5% (dari ~67,4 ke ~70,9 km s^−1 Mpc^−1).</p>
   <h4>Batas Cakupan</h4>
-  <p>Penurunan persamaan osilasi akustik foton-barion di ruang Fourier dibahas pada Buku 35.</p>
+  <p>Detail penentuan spektrum daya puncak akustik penuh dibahas di Buku 35.</p>
   <h4>Keterkaitan</h4>
-  <p>Menjadi dasar pemahaman mengapa modifikasi semesta awal (Bab 17) menjadi kandidat utama penyelesaian ketegangan $H_0$.</p>
+  <p>Menjadi dasar utama memahami hipotesis fisika baru awal (Early Dark Energy) di Bab 17. Sumber rujukan utama: Planck Collaboration, Aghanim et al. (2020), A&amp;A 641:A6, doi:10.1051/0004-6361/201833910.</p>
   <h4>Kesalahan umum</h4>
-  <p>Mengira satelit Planck mengukur kecepatan resesi galaksi hari ini secara langsung seperti teleskop Hubble.</p>
-  <p><strong>Sumber:</strong> Hu & Dodelson (2002), ARA&A 40, 171; Aghanim et al. (2020), A&A 641, A6.</p>
+  <p>Menganggap satelit Planck mengukur H_0 langsung dari galaksi dekat, padahal nilainya adalah inferensi model ΛCDM dari skala sudut z = 1090.</p>
   </details>
+
   <details>
-  <summary><h3>B. Horizon Suara $r_d$ sebagai Penggaris Standar Kosmik</h3></summary>
-  <p><strong>Catatan:</strong> Menjelaskan asal fisis jarak akustik yang tercetak pada CMB dan distribusi galaksi.</p>
+  <summary><h3>B. Osilasi Akustik Barion (BAO) sebagai Penggaris Standar z Rendah</h3></summary>
+  <p><strong>Catatan:</strong> Menggunakan jejak gelombang suara yang sama pada distribusi galaksi.</p>
   <p><strong>Brief:</strong></p>
   <h4>Tujuan</h4>
-  <p>Pembaca mengerti definisi integral horizon suara $r_d$ dan mengapa panjangnya ($\sim 147\ \text{Mpc}$) peka terhadap isi energi awal.</p>
+  <p>Pembaca mampu menerapkan rasio D_V(z)/r_d dan D_H(z)/r_d untuk menguji laju ekspansi di z = 0,1–2,5.</p>
   <h4>Poin bahasan</h4>
-  <p>Perambatan gelombang suara dalam plasma foton-barion dengan kecepatan $c_s = c/\sqrt{3(1+R)}$ hingga era seret barion ($z_d \approx 1.060$); integral $r_d = \int_{z_d}^\infty [c_s(z)/H(z)]\,dz$; peran $r_d$ pada BAO.</p>
+  <p>Perbedaan kecil antara r_s(z_*) (rekombinasi) dan r_d(z_d ≈ 1060) (epoch drag, r_d ≈ 147,1 Mpc); bagaimana BAO memisahkan H_0 dari Ω_m ketika dikalibrasi prior BBN.</p>
   <h4>Definisi &amp; notasi</h4>
-  <p>Rasio energi barion-foton $R = 3\rho_b/(4\rho_\gamma)$; horizon suara $r_d \approx 147{,}09 \pm 0{,}26\ \text{Mpc}$ (Planck 2018).</p>
+  <p>D_H(z) = c / H(z); D_M(z) jarak komoving; D_V(z) = [z D_M(z)^2 D_H(z)]^{1/3}.</p>
   <h4>Rumus &amp; prosedur</h4>
-  <p>Langkah identifikasi kepekaan: (1) perhatikan $H(z)$ di penyebut integral $r_d$; (2) energi ekstra di $z > z_d$ menaikkan $H(z)$ sehingga memperkecil $r_d$; (3) nilai $r_d$ lebih kecil menghasilkan $H_0$ lebih tinggi agar skala sudut BAO/CMB tetap cocok.</p>
+  <p>Kalibrasi BBN menetapkan Ω_b h^2 → menetapkan r_d → mengubah sudut BAO menjadi pengukuran langsung H_0.</p>
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh: dengan kecepatan suara plasma awal $c_s \approx c/\sqrt{3} \approx 0{,}577\,c$ sebelum rekombinasi, jarak tempuh komoving gelombang hingga $z_d \approx 1.060$ adalah sekitar $147\ \text{Mpc}$, membentuk cincin korelasi galaksi hari ini. Latihan: berapa persen $r_d$ harus menyusut agar $H_0$ naik dari $67{,}4$ ke $73{,}2$ jika produk $H_0 r_d$ konstan?</p>
+  <p>Contoh: Kombinasi DESI 2024 BAO + BBN + θ_* CMB menghasilkan H_0 = 68,52 ± 0,62 km s^−1 Mpc^−1 (Adame et al. 2025). Latihan: Bandingkan nilai ini terhadap SH0ES 73,04 ± 1,04 km s^−1 Mpc^−1; jawaban: selisih 4,52, σ_gab = √(0,384 + 1,082) = 1,21, sehingga Z ≈ 3,73σ.</p>
   <h4>Batas Cakupan</h4>
-  <p>Algoritma ekstraksi puncak BAO dari survei galaksi dibahas di Buku 39.</p>
+  <p>Tidak membahas teknik rekonstruksi kerapatan medan BAO atau RSD (redshift-space distortion) secara algoritma.</p>
   <h4>Keterkaitan</h4>
-  <p>Langsung menghubungkan hasil Planck (Subbab 15C) dengan DESI 2024 BAO (Subbab 15D).</p>
+  <p>Memberi bukti alam semesta awal kedua yang bebas dari sistematika fotometri Planck. Sumber rujukan utama: DESI Collaboration, Adame et al. (2025), JCAP 02(2025):021, doi:10.1088/1475-7516/2025/02/021.</p>
   <h4>Kesalahan umum</h4>
-  <p>Menganggap horizon suara $r_d$ ditentukan oleh nilai energi gelap $\Lambda$ saat ini (padahal $\Lambda$ dapat diabaikan pada $z > 1.000$).</p>
-  <p><strong>Sumber:</strong> Eisenstein et al. (2005), ApJ 633, 560; Aghanim et al. (2020), A&A 641, A6.</p>
+  <p>Menyangka ketegangan Hubble semata-mata kesalahan instrumen satelit Planck; kombinasi BAO+BBN tanpa anisotropi penuh Planck tetap memberi H_0 ~ 68 km s^−1 Mpc^−1.</p>
   </details>
+
   <details>
-  <summary><h3>C. Hasil Planck 2018 ($H_0 = 67{,}36 \pm 0{,}54\ \text{km s}^{-1}\text{ Mpc}^{-1}$)</h3></summary>
-  <p><strong>Catatan:</strong> Meninjau ketelitian dan konsistensi internal hasil satelit CMB Planck.</p>
+  <summary><h3>C. Hasil Gabungan DESI 2024/2025 + Planck + ACT Lensing</h3></summary>
+  <p><strong>Catatan:</strong> Konvergensi data CMB tanah, luar angkasa, dan peta jutaan galaksi.</p>
   <p><strong>Brief:</strong></p>
   <h4>Tujuan</h4>
-  <p>Pembaca mengetahui nilai resmi Planck 2018 beserta stabilitasnya terhadap variasi pita frekuensi dan polarisasi.</p>
+  <p>Pembaca mampu menafsirkan peningkatan presisi parameter Ω_m dan H_0 dari penggabungan survei modern.</p>
   <h4>Poin bahasan</h4>
-  <p>Hasil TT,TE,EE+lowE+lensing: $H_0 = 67{,}36 \pm 0{,}54\ \text{km s}^{-1}\text{ Mpc}^{-1}$ (sering dirujuk sebagai $67{,}4 \pm 0{,}5$); $\Omega_m = 0{,}315 \pm 0{,}007$; $\Omega_b h^2 = 0{,}02230 \pm 0{,}00021$; konfirmasi independen oleh teleskop darat ACT dan SPT.</p>
+  <p>Survei DESI menggunakan lebih dari 6 juta galaksi/quasar pada tahun pertama (DR1); nilai gabungan DESI+Planck+ACT lensing: Ω_m = 0,307 ± 0,005 dan H_0 = 67,97 ± 0,38 km s^−1 Mpc^−1.</p>
   <h4>Definisi &amp; notasi</h4>
-  <p>Notasi kombinasi data TT,TE,EE+lowE+lensing; galat $1\sigma$.</p>
+  <p>Penurunan galat relatif H_0: dari ±0,54 (Planck) ke ±0,38 (DESI+CMB) atau ~0,56%.</p>
   <h4>Rumus &amp; prosedur</h4>
-  <p>Prosedur cek internal: (1) bandingkan hasil suhu saja (TT) vs polarisasi (TE/EE); (2) bandingkan multipol rendah ($\ell < 800$) vs tinggi ($\ell > 800$); (3) periksa konsistensi dengan ACT dan SPT independen dari Planck.</p>
+  <p>Pengurangan ketidakpastian terjadi karena DESI memotong degenerasi Ω_m–H_0 di sumbu z rendah.</p>
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh: ketidakpastian relatif Planck terhadap $H_0$ kini hanya $0{,}54/67{,}36 \approx 0{,}80\%$ — menjadikan inferensi CMB salah satu penentuan parameter kosmologis paling presisi sepanjang sejarah. Latihan: bandingkan lebar pita $1\sigma$ Planck ($0{,}54$) dengan lebar pita SH0ES ($0{,}86$).</p>
+  <p>Contoh: Selisih terhadap SH0ES (73,04 ± 1,04) menjadi 5,07 km s^−1 Mpc^−1 dengan σ_gab = √(0,144 + 1,082) = 1,107, memberi Z ≈ 4,58σ. Latihan: Hitung selisih relatif (persen) antara 67,97 dan 73,04; jawaban: (5,07 / 67,97) × 100% ≈ 7,5%.</p>
   <h4>Batas Cakupan</h4>
-  <p>Peta langit suhu, polarisasi, dan pembersihan debu galaksi dibahas di Buku 35.</p>
+  <p>Hanya mengutip hasil kunci ΛCDM dan wCDM konstan dari publikasi DR1 DESI.</p>
   <h4>Keterkaitan</h4>
-  <p>Menjadi nilai sisi awal utama yang dibandingkan langsung dengan SH0ES pada Bab 16A.</p>
+  <p>Memperkuat sisi ‘alam semesta awal’ dalam tabel perbandingan Bab 17. Sumber rujukan utama: DESI Collaboration, Adame et al. (2025), JCAP 02(2025):021, doi:10.1088/1475-7516/2025/02/021; Planck Collaboration, Aghanim et al. (2020), A&amp;A 641:A6, doi:10.1051/0004-6361/201833910.</p>
   <h4>Kesalahan umum</h4>
-  <p>Mengira nilai rendah $H_0 = 67{,}4$ hanya berasal dari satu instrumen Planck saja (padahal WMAP, ACT, dan SPT mengonfirmasi nilai serupa).</p>
-  <p><strong>Sumber:</strong> Aghanim et al. (2020), A&A 641, A6; Aiola et al. (2020), JCAP 12, 047.</p>
+  <p>Mengabaikan peran lensa gravitasi CMB (ACT/Planck) dalam menekan bias amplitudo daya.</p>
   </details>
+
   <details>
-  <summary><h3>D. Konfirmasi DESI 2024 BAO ($68{,}52$ dan $67{,}97\ \text{km s}^{-1}\text{ Mpc}^{-1}$)</h3></summary>
-  <p><strong>Catatan:</strong> Menunjukkan pengujian semesta awal yang sama sekali tidak bergantung pada amplitudo puncak CMB Planck.</p>
+  <summary><h3>D. Peran Kombinasi ‘Inverse Distance Ladder’</h3></summary>
+  <p><strong>Catatan:</strong> Mengkalibrasi diagram Hubble supernova Ia mundur dari BAO + BBN.</p>
   <p><strong>Brief:</strong></p>
   <h4>Tujuan</h4>
-  <p>Pembaca memahami bagaimana gabungan BAO DESI 2024 dan BBN memperkuat hasil $H_0$ rendah.</p>
+  <p>Pembaca mampu menjelaskan perbedaan fundamental tangga jarak langsung (lokal) dan tangga jarak terbalik (inverse).</p>
   <h4>Poin bahasan</h4>
-  <p>Survei tahun pertama DESI (2024): kombinasi BAO + prior BBN + $\theta_*$ memberi $H_0 = 68{,}52 \pm 0{,}62\ \text{km s}^{-1}\text{ Mpc}^{-1}$; gabungan BAO + Planck + ACT lensing memberi $\Omega_m = 0{,}307 \pm 0{,}005$ dan $H_0 = 67{,}97 \pm 0{,}38\ \text{km s}^{-1}\text{ Mpc}^{-1}$.</p>
+  <p>Alih-alih melangkah ke atas dari paralaks → Cepheid → SN Ia, metode terbalik melangkah ke bawah dari BBN/CMB → BAO (z=0,3–2) → SN Ia → H_0; hasil M_B^0 ≈ −19,40 mag (lebih terang ~0,15 mag dari kalibrasi SH0ES).</p>
   <h4>Definisi &amp; notasi</h4>
-  <p>Skala BAO transversal $D_M(z)/r_d$ dan radial $D_H(z)/r_d$; kendala $H_0 r_d$.</p>
+  <p>ΔM_B = M_B(SH0ES) − M_B(inverse) ≈ 0,15 mag.</p>
   <h4>Rumus &amp; prosedur</h4>
-  <p>Prosedur verifikasi silang: (1) kombinasikan BBN ($\Omega_b h^2$) dengan BAO tanpa memakai peta anisotropi Planck penuh; (2) periksa apakah $H_0$ melonjak ke $73$ atau tetap di $\sim 68$; (3) uji ketergantungan pada nilai $\Omega_m$.</p>
+  <p>Karena log_10 H_0 ∝ 0,2 M_B, selisih 0,15 mag setara perubahan 10^{0,03} ≈ 1,072 (7,2% pada H_0).</p>
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh: bahkan tanpa data anisotropi suhu Planck secara penuh, BAO DESI + BBN tetap menghasilkan $H_0 = 68{,}52 \pm 0{,}62$, masih berselisih $4{,}4\sigma$ di bawah SH0ES ($73{,}17 \pm 0{,}86$). Latihan: hitung signifikansi selisih tepat antara DESI+Planck+ACT ($67{,}97 \pm 0{,}38$) dan SH0ES ($73{,}17 \pm 0{,}86$).</p>
+  <p>Contoh: 67,97 × 1,072 = 72,9 km s^−1 Mpc^−1 — langsung menjembatani jurang kedua kubu! Latihan: Jika ada bias kalibrasi jarak sebesar 0,075 mag pada Cepheid, berapa persen perubahan H_0 yang ditimbulkannya? Jawaban: 10^{0,015} − 1 ≈ 3,5%.</p>
   <h4>Batas Cakupan</h4>
-  <p>Rincian sinyal preferensi energi gelap dinamis pada DESI+SNe dibahas pada Buku 39 dan disinggung di Bab 17C.</p>
+  <p>Tidak memodelkan kovarians matriks Pantheon+ penuh.</p>
   <h4>Keterkaitan</h4>
-  <p>Membuktikan bahwa sisi <em>early-universe</em> tidak bergantung pada satu instrumen satelit saja.</p>
+  <p>Menerjemahkan ketegangan H_0 menjadi masalah kesesuaian magnitudo absolut M_B^0 SN Ia di Bab 17. Sumber rujukan utama: DESI Collaboration, Adame et al. (2025), JCAP 02(2025):021, doi:10.1088/1475-7516/2025/02/021; Riess et al. (2022), ApJL 934:L7, doi:10.3847/2041-8213/ac5c5b.</p>
   <h4>Kesalahan umum</h4>
-  <p>Menyangka BAO dapat mengukur $H_0$ sendirian tanpa dikalibrasi oleh $r_d$ dari BBN atau CMB.</p>
-  <p><strong>Sumber:</strong> DESI Collaboration (2024), arXiv:2404.03002.</p>
+  <p>Menafsirkan ketegangan H_0 sebagai masalah kemiringan lokal, padahal bentuk kurva Hubble SN Ia z = 0,02–1 cocok sempurna di kedua kubu; yang berbeda hanyalah titik nol kalibrasi.</p>
   </details>
+
   <details>
-  <summary><h3>E. Ketergantungan Inferensi Awal pada Asumsi Model $\Lambda$CDM</h3></summary>
-  <p><strong>Catatan:</strong> Memastikan objektivitas bahwa nilai $67{,}4$ mengandung asumsi fisika antara $z=1.090$ dan $z=0$.</p>
+  <summary><h3>E. Evaluasi Batas Sistematika di Pengukuran Awal</h3></summary>
+  <p><strong>Catatan:</strong> Menguji apakah ada potensi kesalahan di kubu CMB/BAO.</p>
   <p><strong>Brief:</strong></p>
   <h4>Tujuan</h4>
-  <p>Pembaca dapat menjelaskan bagian mana dari inferensi $H_0$ awal yang bersifat murni data dan bagian mana yang bergantung pada model.</p>
+  <p>Pembaca mampu mengevaluasi uji silang internal Planck versus WMAP, ACT, dan SPT.</p>
   <h4>Poin bahasan</h4>
-  <p>Asumsi kunci: (1) laju ekspansi pra-rekombinasi standar ($N_{\text{eff}} = 3{,}044$, tiada energi gelap awal); (2) konstanta kosmologis murni ($w = -1$); (3) geometri datar ($\Omega_k = 0$); (4) gravitasi Einstein tanpa modifikasi.</p>
+  <p>Kesepakatan kuat antar teleskop CMB independen (WMAP 2013, Planck 2018, ACT DR4/DR6, SPT-3G); konsistensi dengan metode non-CMB (BBN+BAO); mengapa kecil kemungkinan ketegangan hanya akibat cacat kalibrasi satu satelit.</p>
   <h4>Definisi &amp; notasi</h4>
-  <p>Inferensi bergantung-model (<em>model-dependent</em>) vs pengukuran kinematik langsung.</p>
+  <p>Selisih H_0 antar survei CMB independen umumnya < 1 km s^−1 Mpc^−1 (< 1σ).</p>
   <h4>Rumus &amp; prosedur</h4>
-  <p>Langkah audit asumsi: (1) pisahkan observabel $\theta_*$ dan $D_M/r_d$ dari parameter turunan $H_0$; (2) tanyakan apakah mengubah satu asumsi (misalnya $N_{\text{eff}}$ atau $w$) menggeser $H_0$ tanpa merusak kesesuaian data lain.</p>
+  <p>Kriteria robustnes: bila ≥ 3 instrumen independen memberi hasil bertumpuk dalam 1σ, peluang galat instrumen tunggal menurun drastis.</p>
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh: saat kelengkungan atau $w$ dibebaskan pada CMB saja, ketidakpastian $H_0$ melebar tajam akibat degenerasi parameter; namun ketika BAO dan SN Ia ditambahkan, degenerasi itu menyempit kembali di sekitar $68$. Latihan: susun daftar dua asumsi pra-rekombinasi dan dua asumsi pasca-rekombinasi yang dipakai untuk menurunkan $H_0$ Planck.</p>
+  <p>Contoh: Planck memberi 67,4 ± 0,5, DESI+BBN memberi 68,5 ± 0,6, dan BAO+Planck memberi 67,97 ± 0,38. Latihan: Apakah BBN+BAO masih memakai anisotropi suhu Planck? Jawaban: Tidak (hanya memakai skala sudut puncak pertama θ_* dan Ω_b h^2 dari deuterium).</p>
   <h4>Batas Cakupan</h4>
-  <p>Model-model ekstensi spesifik untuk mengatasi ketegangan ini diulas pada Bab 17.</p>
+  <p>Detail kalibrasi gain dan beam sistemik tiap instrumen gelombang mikro dibahas di Buku 35.</p>
   <h4>Keterkaitan</h4>
-  <p>Menjadi jembatan sempurna menuju diagnosis sistematis ketegangan Hubble pada Bab 16.</p>
+  <p>Mempersiapkan analisis setara bagi kubu pengukuran lokal di Bab 16. Sumber rujukan utama: Planck Collaboration, Aghanim et al. (2020), A&amp;A 641:A6, doi:10.1051/0004-6361/201833910; DESI Collaboration, Adame et al. (2025), JCAP 02(2025):021, doi:10.1088/1475-7516/2025/02/021.</p>
   <h4>Kesalahan umum</h4>
-  <p>Menganggap jika model $\Lambda$CDM dimodifikasi untuk menaikkan $H_0$, bukti Tiga Pilar Big Bang Panas menjadi runtuh.</p>
-  <p><strong>Sumber:</strong> Knox & Millea (2020), Phys. Rev. D 101, 043533; Di Valentino et al. (2021), CQG 38, 153001.</p>
+  <p>Menyatakan seluruh nilai 67–68 km s^−1 Mpc^−1 hanya bergantung pada satu berkas data satelit Planck.</p>
   </details>
 </details>
 
 <details>
-<summary><h2>Bab 16: Ketegangan Hubble (Hubble Tension) dan Diagnosis Sistematis</h2></summary>
-<p><strong>Catatan:</strong> Menganalisis secara kuantitatif dan objektif diskrepansi $>5\sigma$ antara pengukuran lokal dan inferensi semesta awal sebagai masalah paling menonjol dalam kosmologi modern.</p>
+<summary><h2>Bab 16: Pengukuran H_0 Lokal: Cepheid, TRGB, dan JAGB</h2></summary>
+<p><strong>Catatan:</strong> Bab ini mengulas perbandingan presisi tinggi antar indikator tangga jarak lokal pada era teleskop Hubble (HST) dan James Webb (JWST).</p>
+
   <details>
-  <summary><h3>A. Signifikansi Statistik Selisih $>5\sigma$ SH0ES vs Planck</h3></summary>
-  <p><strong>Catatan:</strong> Menghitung dan menafsirkan ambang penemuan/anomali $5\sigma$ dalam fisika modern.</p>
+  <summary><h3>A. Program SH0ES (Riess et al. 2022) Berbasis HST</h3></summary>
+  <p><strong>Catatan:</strong> Pengukuran lokal presisi ~1,4% menggunakan 42 supernova Ia.</p>
   <p><strong>Brief:</strong></p>
   <h4>Tujuan</h4>
-  <p>Pembaca mampu menghitung deviasi kuadratur $Z$ antar-hasil $H_0$ dan menafsirkan probabilitas fluktuasi acaknya.</p>
+  <p>Pembaca mampu menguraikan metodologi SH0ES, sampel kalibrator, dan angka resmi H_0 = 73,04 ± 1,04 km s^−1 Mpc^−1.</p>
   <h4>Poin bahasan</h4>
-  <p>Selisih $\Delta H_0 = 73{,}17 - 67{,}36 = 5{,}81\ \text{km s}^{-1}\text{ Mpc}^{-1}$ (~8,6%); galat gabungan $\sqrt{0{,}86^2 + 0{,}54^2} = 1{,}02$; signifikansi $5{,}72\sigma$; perbandingan terhadap ambang $5\sigma$ fisika partikel (probabilitas ekor dua sisi $\sim 10^{-8}$).</p>
+  <p>Lebih dari 1000 orbit pengamatan HST; 42 supernova Ia pada z < 0,01 yang dikalibrasi oleh Cepheid dan tiga jangkar (Gaia, NGC 4258, LMC); pengurangan ketidakpastian hingga ~1 km s^−1 Mpc^−1.</p>
   <h4>Definisi &amp; notasi</h4>
-  <p>Skor deviasi standar $Z = |H_{0,A} - H_{0,B}| / \sqrt{\sigma_A^2 + \sigma_B^2}$.</p>
+  <p>N_cal = 42 SN Ia kalibrator; H_0 = 73,04 ± 1,04 km s^−1 Mpc^−1 (galat relatif 1,42%).</p>
   <h4>Rumus &amp; prosedur</h4>
-  <p>Prosedur hitung: (1) pastikan kedua dataset tidak berbagi korelasi data yang signifikan; (2) hitung selisih pusat $\Delta H_0$; (3) bagi dengan jumlah kuadratur ketidakpastian masing-masing.</p>
+  <p>Penurunan galat statistik sampel kalibrator mengikuti σ_cal ∝ 1 / √N_cal.</p>
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh: antara SH0ES ($73{,}17 \pm 0{,}86$) dan Planck ($67{,}36 \pm 0{,}54$), diperoleh $Z = 5{,}72\sigma$ — terlalu besar untuk dijelaskan oleh fluktuasi statistik Gaussian acak semata. Latihan: hitung skor $Z$ jika diganti dengan DESI+Planck+ACT ($67{,}97 \pm 0{,}38$) terhadap SH0ES.</p>
+  <p>Contoh: Kenaikan jumlah kalibrator dari 19 (2016) menjadi 42 (2022) menurunkan galat statistik sampel sekitar √(42/19) = 1,49 kali lipat. Latihan: Berapa H_0 ± σ jika N_cal kelak meningkat menjadi 84 dengan galat sistematis jangkar tetap dominan? Jawaban: Galat total akan mendekati lantai sistematis (~0,7–0,8 km s^−1 Mpc^−1), bukan nol.</p>
   <h4>Batas Cakupan</h4>
-  <p>Evaluasi statistik Bayesian menggunakan metrik <em>suspiciousness</em> dibahas secara ringkas.</p>
+  <p>Tidak merinci kode regresi matriks desain penuh milik tim SH0ES.</p>
   <h4>Keterkaitan</h4>
-  <p>Menjadi fakta pendorong bagi pemetaan dataset lain (Subbab 16B) dan diagnosis sistematis (Subbab 16C–16D).</p>
+  <p>Melengkapi konsep tangga jarak Bab 4 ke data publikasi utama. Sumber rujukan utama: Riess et al. (2022), ApJL 934:L7, doi:10.3847/2041-8213/ac5c5b.</p>
   <h4>Kesalahan umum</h4>
-  <p>Mengabaikan potensi galat sistematis tersembunyi ketika membaca nilai probabilitas ekor Gaussian $5{,}7\sigma$.</p>
-  <p><strong>Sumber:</strong> Riess et al. (2022), ApJ 934, L7; Poulin (2025), CERN Courier.</p>
+  <p>Menganggap seluruh perubahan SH0ES dari 2016 ke 2022 berasal dari penggantian rumus fisika, padahal utamanya dari perluasan sampel 19 → 42 galaksi induk.</p>
   </details>
+
   <details>
-  <summary><h3>B. Pemetaan Konsistensi Lintas Dataset (Pantheon+, Union3, DES-Y5)</h3></summary>
-  <p><strong>Catatan:</strong> Memeriksa apakah pola ketegangan bertahan di berbagai kompilasi supernova Ia dan instrumen.</p>
+  <summary><h3>B. Uji Crowding Cepheid oleh James Webb Space Telescope (JWST)</h3></summary>
+  <p><strong>Catatan:</strong> Menjawab dugaan apakah kaburnya citra HST membiaskan kecerlangan Cepheid.</p>
   <p><strong>Brief:</strong></p>
   <h4>Tujuan</h4>
-  <p>Pembaca mampu membedakan ketegangan $H_0$ dari isu kecocokan parameter $\Omega_m$ dan $w$ pada kompilasi SN Ia terbaru.</p>
+  <p>Pembaca mampu menafsirkan pengamatan inframerah dekat JWST NIRCam terhadap Cepheid di galaksi induk supernova Ia.</p>
   <h4>Poin bahasan</h4>
-  <p>Kompilasi Pantheon+ (1.701 kurva cahaya SN Ia), Union3, dan DES-Y5; bagaimana masing-masing mengunci bentuk $\mu(z)$ (sensitif terhadap $\Omega_m, w_0, w_a$) sementara skala mutlaknya ($H_0$) tetap bergantung pada kalibrasi jangkar lokal atau $r_d$.</p>
+  <p>Resolusi spasial JWST jauh lebih tajam dan lebih peka di inframerah dibanding HST; efek pencampuran cahaya bintang latar (<em>crowding</em>); hasil observasi awal JWST terhadap Cepheid menunjukkan kesesuaian erat dengan pengukuran HST sehingga mengesampingkan bias crowding besar sebagai penyebab tunggal.</p>
   <h4>Definisi &amp; notasi</h4>
-  <p>Kompilasi SN Ia independen; parameter $w_0, w_a$ pada ekstensi energi gelap dinamis.</p>
+  <p>Δμ = μ_JWST − μ_HST (mag); resolusi sudut NIRCam λ = 1,5 μm ≈ 0,05″.</p>
   <h4>Rumus &amp; prosedur</h4>
-  <p>Prosedur pemetaan: (1) pisahkan informasi kemiringan kurva ($\Omega_m, w$) dari titik nol ($H_0$); (2) periksa konsistensi $\Omega_m$ antar-kompilasi; (3) uji apakah kombinasi dengan BAO DESI menunjukkan preferensi deviasi dari $w = -1$.</p>
+  <p>Agar bias crowding dapat menghapus selisih 5,6 km s^−1 Mpc^−1 (~7,8%), diperlukan pergeseran sistematis Δμ ≈ +0,16 mag.</p>
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh: kombinasi DESI BAO dengan Pantheon+, Union3, dan DES-Y5 masing-masing menunjukkan preferensi deviasi energi gelap dinamis sekitar $2{,}8\sigma$, $3{,}8\sigma$, dan $4{,}2\sigma$ terhadap $\Lambda$CDM, namun masalah $H_0$ tetap terpisah pada skala kalibrasi. Latihan: jelaskan mengapa survei SN Ia tanpa kalibrator jangkar lokal tidak bisa menentukan $H_0$ secara independen.</p>
+  <p>Contoh: Jika perbandingan JWST−HST memberi Δμ = 0,01 ± 0,03 mag, maka efek crowding hanya menjelaskan ~0,5% pada H_0 (sangat jauh dari ~7,8%). Latihan: Hitung perubahan persen H_0 jika Δμ = +0,05 mag; jawaban: 10^{0,01} − 1 = 2,3% (belum menutup ketegangan penuh).</p>
   <h4>Batas Cakupan</h4>
-  <p>Detil kurva cahaya tiap instrumen survei dibahas lebih lengkap di Buku 39–40.</p>
+  <p>Status pembaruan sampel JWST masih terus bertambah seiring siklus pengamatan.</p>
   <h4>Keterkaitan</h4>
-  <p>Memperlihatkan pentingnya memeriksa konsistensi lintas katalog sebelum menyalahkan satu survei tunggal.</p>
+  <p>Menghubungkan perdebatan teknis instrumentasi langsung ke evaluasi ketegangan di Bab 17. Sumber rujukan utama: Riess et al. (2022), ApJL 934:L7, doi:10.3847/2041-8213/ac5c5b; Freedman et al. (2025), ApJ 985:203, doi:10.3847/1538-4357/adce78.</p>
   <h4>Kesalahan umum</h4>
-  <p>Mengira preferensi terhadap energi gelap dinamis ($w_0 w_a$) otomatis menyelesaikan ketegangan Hubble $73$ vs $67$.</p>
-  <p><strong>Sumber:</strong> Brout et al. (2022), ApJ 938, 110; Abbott et al. (2024), ApJ 973, L14; Rubin et al. (2025), ApJ.</p>
+  <p>Menyatakan bahwa bias crowding HST otomatis terdeteksi atau terhapus tanpa membandingkan selisih Δμ terhadap ambang 0,16 mag.</p>
   </details>
+
   <details>
-  <summary><h3>C. Pengujian Bias Lokal: <em>Cosmic Variance</em> dan <em>Hubble Bubble</em></h3></summary>
-  <p><strong>Catatan:</strong> Menguji apakah kita kebetulan tinggal di dalam ruang hampa lokal (<em>void</em>) raksasa.</p>
+  <summary><h3>C. Metode Tip of the Red Giant Branch (TRGB)</h3></summary>
+  <p><strong>Catatan:</strong> Mengkalibrasi bintang raksasa merah tua di halo luar galaksi yang minim debu.</p>
   <p><strong>Brief:</strong></p>
   <h4>Tujuan</h4>
-  <p>Pembaca dapat menjelaskan mengapa variasi kerapatan lokal sulit menciptakan selisih $H_0$ sebesar $8{,}6\%$.</p>
+  <p>Pembaca mampu menjelaskan keunggulan fisik TRGB dan membandingkan hasil CCHP Freedman et al. (2025).</p>
   <h4>Poin bahasan</h4>
-  <p>Konsep <em>local void</em> (ruang hampa berjari-jari $\sim 100$–$300\ \text{Mpc}$) yang membuat ekspansi lokal tampak lebih cepat; hasil survei Pantheon+ dan SN Ia di $z$ hingga $0{,}15$ yang tidak menemukan lompatan tajam $\Delta H_0$ di batas ruang hampa tersebut; jarang sekali fluktuasi $\Lambda$CDM menghasilkan pergeseran $\sim 5{,}8\ \text{km s}^{-1}\text{ Mpc}^{-1}$.</p>
+  <p>Mekanisme kilatan helium (<em>helium flash</em>) pada inti bintang bermassa rendah memberi batas magnitudo absolut tajam di pita I (M_I ≈ −4,05 mag); lokasi di halo luar yang jarang bintang mengurangi crowding dan debu; hasil CCHP TRGB gabungan HST+JWST: H_0 = 70,39 ± 1,22 (stat) ± 1,33 (sys) ± 0,70 (σ_SN) km s^−1 Mpc^−1; khusus JWST saja: 68,81 ± 1,79 (stat) ± 1,32 (sys).</p>
   <h4>Definisi &amp; notasi</h4>
-  <p>Variansi kosmik lokal $\sigma_{\text{cv}}(H_0)$; kontras kerapatan lokal $\delta_V$.</p>
+  <p>Galat gabungan kuadratur CCHP JWST TRGB: σ = √(1,79^2 + 1,32^2) = 2,22 km s^−1 Mpc^−1.</p>
   <h4>Rumus &amp; prosedur</h4>
-  <p>Prosedur pengujian: (1) bagi sampel SN Ia aliran Hubble ke dalam bin redshift ($0{,}01 < z < 0{,}04$, $0{,}04 < z < 0{,}08$, $0{,}08 < z < 0{,}15$); (2) hitung $H_0$ pada tiap bin; (3) periksa apakah $H_0$ melandai ke $67{,}4$ saat $z$ bertambah besar.</p>
+  <p>H_0(TRGB) diuji konsistensinya terhadap kedua kubu (Planck dan SH0ES) memakai rumus Z Bab 1C.</p>
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh: pada $\Lambda$CDM standar, fluktuasi kecepatan curah pada radius $150\ \text{Mpc}$ hanya menggeser $H_0$ tipikal sekitar $\pm 0{,}3$–$0{,}5\ \text{km s}^{-1}\text{ Mpc}^{-1}$ — lebih dari sepuluh kali terlalu kecil dibanding selisih $5{,}81$. Latihan: mengapa keberadaan <em>void</em> berjarak $> 200\ \text{Mpc}$ tidak memengaruhi penentuan $H_0$ dari sampel SN Ia di $z \sim 0{,}5$?</p>
+  <p>Contoh: Terhadap Planck (67,4 ± 0,5), CCHP JWST TRGB (68,81 ± 2,22) memberi Z = 1,41 / 2,28 = 0,62σ. Terhadap SH0ES (73,04 ± 1,04), Z = 4,23 / 2,45 = 1,73σ. Latihan: Mengapa satu nilai tengah 68,8–70,4 dengan galat ~2 km s^−1 Mpc^−1 secara statistik masih kompatibel dengan kedua kubu? Jawaban: Karena kedua nilai Z berada di bawah 2σ.</p>
   <h4>Batas Cakupan</h4>
-  <p>Simulasi N-body pertumbuhan ruang hampa skala besar dibahas pada Buku 38.</p>
+  <p>Tidak membahas teknik filter tepi Sobel untuk mendeteksi patahan fungsi luminositas TRGB.</p>
   <h4>Keterkaitan</h4>
-  <p>Menyingkirkan penjelasan lingkungan lokal sederhana sebelum masuk ke audit instrumen (Subbab 16D).</p>
+  <p>Menjadi pembanding independen terpenting terhadap kalibrasi Cepheid SH0ES. Sumber rujukan utama: Freedman et al. (2025), ApJ 985:203, doi:10.3847/1538-4357/adce78.</p>
   <h4>Kesalahan umum</h4>
-  <p>Menganggap ruang hampa kecil di sekitar Grup Lokal ($\sim 10\ \text{Mpc}$) otomatis menjelaskan seluruh selisih SH0ES di $z = 0{,}023$–$0{,}15$.</p>
-  <p><strong>Sumber:</strong> Kenworthy et al. (2019), ApJ 875, 145; Odderskov et al. (2017), JCAP 01, 006.</p>
+  <p>Menyatakan CCHP 2025 telah sepenuhnya ‘membunuh’ ketegangan Hubble; galat totalnya masih ~2,2–2,5 km s^−1 Mpc^−1, lebih lebar daripada SH0ES (±1,04).</p>
   </details>
+
   <details>
-  <summary><h3>D. Kesalahan Sistematis Tangga Jarak vs Instrumen CMB</h3></summary>
-  <p><strong>Catatan:</strong> Membandingkan secara berimbang risiko sistematis yang tersisa di kedua kubu.</p>
+  <summary><h3>D. Metode J-Region Asymptotic Giant Branch (JAGB)</h3></summary>
+  <p><strong>Catatan:</strong> Lilin standar bintang karbon berlimpah di pita inframerah dekat.</p>
   <p><strong>Brief:</strong></p>
   <h4>Tujuan</h4>
-  <p>Pembaca mampu menilai mengapa kegagalan sistematis tunggal semakin sulit menjelaskan selisih $>5\sigma$.</p>
+  <p>Pembaca mampu mengevaluasi potensi dan keterbatasan metode JAGB dalam program CCHP.</p>
   <h4>Poin bahasan</h4>
-  <p>Uji silang jangkar tangga jarak (Gaia, LMC, NGC 4258) yang memberi hasil konsisten; uji silang teleskop CMB independen (Planck, ACT, SPT) dan BAO DESI; kecilnya peluang semua sistematis bergeser serentak ke arah yang sama sebesar $\sim 8{,}6\%$.</p>
+  <p>Bintang karbon di fase AGB membentuk distribusi magnitudo sempit di pita J (M_J ≈ −6,2 mag); lebih terang dari TRGB sehingga dapat menjangkau galaksi lebih jauh; hasil CCHP JWST JAGB (Freedman et al. 2025): H_0 = 67,80 ± 2,17 (stat) ± 1,64 (sys) km s^−1 Mpc^−1.</p>
   <h4>Definisi &amp; notasi</h4>
-  <p>Anggaran galat sistematis terpisah; uji konsistensi <em>leave-one-out</em>.</p>
+  <p>Galat kuadratur CCHP JWST JAGB: σ = √(2,17^2 + 1,64^2) = 2,72 km s^−1 Mpc^−1.</p>
   <h4>Rumus &amp; prosedur</h4>
-  <p>Prosedur audit <em>leave-one-out</em>: (1) buang satu jangkar (misalnya LMC) dan hitung ulang $H_0$; (2) buang satu galaksi inang SN Ia atau ganti filter inframerah; (3) pada sisi awal, buang data Planck dan hitung $H_0$ dari ACT/SPT + WMAP + BAO.</p>
+  <p>Uji signifikansi terhadap SH0ES dan Planck untuk mengevaluasi posisi JAGB.</p>
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh: mengganti satu per satu jangkar geometris SH0ES (misalnya hanya NGC 4258, hanya LMC, atau hanya paralaks Bima Sakti) selalu mempertahankan $H_0$ di kisaran $\approx 72$–$74$, belum pernah turun ke $67{,}4$. Latihan: susun dua skenario sistematis yang wajib bekerja bersamaan agar perbedaan $5{,}8$ hilang.</p>
+  <p>Contoh: Terhadap Planck (67,4 ± 0,5), JAGB memberi Z = 0,40 / 2,77 = 0,14σ. Terhadap SH0ES (73,04 ± 1,04), Z = 5,24 / 2,91 = 1,80σ. Latihan: Sebutkan dua keunggulan JAGB dibanding Cepheid; jawaban: Tidak memerlukan pengamatan banyak fase waktu (cukup satu potret) dan diamati pada pita inframerah yang lebih tahan debu.</p>
   <h4>Batas Cakupan</h4>
-  <p>Detail koreksi beam dan kalibrasi detektor bolometer CMB dibahas pada Buku 35.</p>
+  <p>Sensitivitas modus distribusi JAGB terhadap umur dan metalisitas populasi bintang masih aktif diperdebatkan.</p>
   <h4>Keterkaitan</h4>
-  <p>Menyiapkan transisi logis ke Bab 17: fisika baru di luar $\Lambda$CDM standar.</p>
+  <p>Melengkapi triangulasi tiga metode lokal (Cepheid, TRGB, JAGB) di Bab 17. Sumber rujukan utama: Freedman et al. (2025), ApJ 985:203, doi:10.3847/1538-4357/adce78.</p>
   <h4>Kesalahan umum</h4>
-  <p>Menolak salah satu sisi secara apriori hanya karena menyukai metode pengukurannya lebih dari yang lain.</p>
-  <p><strong>Sumber:</strong> Efstathiou (2025), arXiv; Di Valentino et al. (2021), CQG 38, 153001; Riess et al. (2024), ApJ 977, 120.</p>
+  <p>Menganggap JAGB sepenuhnya bebas dari efek metalisitas atau pemilihan algoritma modus statistik.</p>
   </details>
+
   <details>
-  <summary><h3>E. Kerangka Evaluasi Klaim Fisika Baru</h3></summary>
-  <p><strong>Catatan:</strong> Menetapkan standar bukti yang ketat agar klaim penyelesaian ketegangan tidak bersifat spekulatif.</p>
+  <summary><h3>E. Metode Lokal Independen Tanpa Tangga Jarak</h3></summary>
+  <p><strong>Catatan:</strong> Lensa gravitasi kuat waktu-tunda dan sirene standar gelombang gravitasi.</p>
   <p><strong>Brief:</strong></p>
   <h4>Tujuan</h4>
-  <p>Pembaca memiliki rubrik objektif untuk menilai model baru yang mengaku memecahkan ketegangan Hubble.</p>
+  <p>Pembaca mampu membandingkan potensi jangka panjang metode non-tangga untuk memutus kebuntuan H_0.</p>
   <h4>Poin bahasan</h4>
-  <p>Lima kriteria "<em>H0 Olympics</em>" (Schöneberg et al. 2022): (1) menurunkan ketegangan $H_0$ di bawah $2\sigma$; (2) tidak merusak kecocokan puncak akustik CMB ($\Delta \chi^2$ rendah); (3) tidak memperburuk ketegangan $S_8$; (4) kompatibel dengan BBN; (5) penalti kompleksitas parameter (AIC/BIC).</p>
+  <p>Selisih waktu tiba citra kuasar berlensa (time-delay cosmography, mis. TDCOSMO); sirene standar penggabungan bintang neutron (GW170817 memberi H_0 ~ 70 km s^−1 Mpc^−1 dengan galat besar ~10%); megamaser geometris jauh.</p>
   <h4>Definisi &amp; notasi</h4>
-  <p>Kriteria Informasi Akaike $\text{AIC} = \chi^2 + 2k$; parameter fluktuasi massa $S_8 = \sigma_8\sqrt{\Omega_m/0{,}3}$.</p>
+  <p>Δt ∝ D_Δt ∝ 1 / H_0; galat fraksional GW170817 ~12–15% akibat degenerasi sudut inklinasi.</p>
   <h4>Rumus &amp; prosedur</h4>
-  <p>Prosedur penilaian model: (1) hitung $\Delta\chi^2$ terhadap $\Lambda$CDM saat menambah $k$ parameter baru; (2) periksa apakah nilai $S_8$ membaik atau justru memburuk; (3) periksa konsistensi BBN ($\Omega_b h^2$, $Y_p$, D/H).</p>
+  <p>Untuk penggabungan bintang neutron multi-pembawa pesan (multimessenger), N kejadian serupa mengurangi galat statistik menurut σ ∝ 1/√N.</p>
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh: model yang menambah 2 parameter baru wajib menurunkan $\chi^2$ lebih dari 4 agar mendapat perbaikan AIC positif (dan jauh lebih besar untuk dipilih secara meyakinkan). Latihan: hitung perubahan AIC jika model 3 parameter menurunkan $\chi^2$ sebesar $5$.</p>
+  <p>Contoh: Jika satu kejadian setara GW170817 memiliki galat 14%, maka untuk mencapai presisi 2% diperlukan N ≈ (14/2)^2 = 49 kejadian teramati dengan pasangan elektromagnetik. Latihan: Mengapa time-delay lensa kuat bebas dari kalibrasi Cepheid/SN Ia? Jawaban: Karena mengukur jarak fisik langsung dari geometri waktu tempuh cahaya dan potensial lensa.</p>
   <h4>Batas Cakupan</h4>
-  <p>Perhitungan likelihood penuh tiap model ekstensi dibahas di literatur khusus.</p>
+  <p>Tidak menurunkan rumus degenerasi profil massa (mass-sheet degeneracy) lensa kuat secara matematis.</p>
   <h4>Keterkaitan</h4>
-  <p>Menjadi panduan langsung saat menguji empat kelas model pada Bab 17.</p>
+  <p>Memberi prospek resolusi independen pada Bab 18. Sumber rujukan utama: Planck Collaboration, Aghanim et al. (2020), A&amp;A 641:A6, doi:10.1051/0004-6361/201833910.</p>
   <h4>Kesalahan umum</h4>
-  <p>Menilai keberhasilan suatu teori hanya dari nilai $H_0$ tanpa memeriksa apakah ia menghancurkan kecocokan data CMB atau $S_8$.</p>
-  <p><strong>Sumber:</strong> Schöneberg et al. (2022), Phys. Rep. 984, 1; Knox & Millea (2020), Phys. Rev. D 101, 043533.</p>
-  </details>
-  <details>
-  <summary><h3>F. Status Terbaru Survei Independen: Lensa Kuat, Sirene Standar, dan JWST</h3></summary>
-  <p><strong>Catatan:</strong> Menyajikan metode alternatif yang sama sekali bebas dari Cepheid maupun rekonstruksi puncak akustik CMB untuk membantu memutus kebuntuan ketegangan $H_0$.</p>
-  <p><strong>Brief:</strong></p>
-  <h4>Tujuan</h4>
-  <p>Pembaca memahami cara kerja waktu tunda lensa gravitasi kuat dan sirene standar gelombang gravitasi sebagai penengah independen antara $67{,}4$ dan $73{,}2$.</p>
-  <h4>Poin bahasan</h4>
-  <p>Pengukuran jarak waktu tunda (<em>time-delay cosmography</em>) kuasar berlensa (H0LiCOW/TDCOSMO); sirene standar gelombang gravitasi bintang neutron ganda (GW170817, $H_0 \approx 70^{+12}_{-8}\ \text{km s}^{-1}\text{ Mpc}^{-1}$); potensi penurunan galat menjadi $&lt; 2\%$ dengan puluhan merger baru.</p>
-  <h4>Definisi &amp; notasi</h4>
-  <p>Jarak waktu tunda $D_{\Delta t} = (1+z_d) D_d D_s / D_{ds}$; amplitudo regangan gelombang gravitasi $h_+$ dan $h_\times$.</p>
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Prosedur sirene standar: (1) ukur massa chirp dan inklinasi biner dari bentuk gelombang gravitasi untuk memperoleh $d_L$ mutlak tanpa tangga jarak; (2) ukur redshift $z$ galaksi inang dari pasangan elektromagnetiknya; (3) tentukan $H_0 \approx cz/d_L$.</p>
-  <h4>Contoh &amp; latihan</h4>
-  <p>Contoh: satu kejadian GW170817 memberi ketidakpastian lebar ($\sim 15\%$) akibat degenerasi jarak–inklinasi; karena galat rata-rata turun sebagai $1/\sqrt{N}$, sekitar $50$ kejadian serupa akan mencapai ketelitian $\sim 2\%$, cukup tajam untuk membedakan $67{,}4$ vs $73{,}2$. Latihan: hitung jumlah kejadian $N$ yang diperlukan untuk mencapai presisi $1\%$.</p>
-  <h4>Batas Cakupan</h4>
-  <p>Teori relativitas umum gelombang gravitasi dan pemodelan potensial lensa kuat dipelajari rinci di Buku 41–44.</p>
-  <h4>Keterkaitan</h4>
-  <p>Melengkapi diagnosis sistematis Bab 16 sebelum mengevaluasi model fisika baru di Bab 17.</p>
-  <h4>Kesalahan umum</h4>
-  <p>Menganggap satu pengukuran sirene standar GW170817 sudah mampu memilih salah satu kubu dengan keyakinan tinggi.</p>
-  <p><strong>Sumber:</strong> Abbott et al. (2017), Nature 551, 85; Wong et al. (2020), MNRAS 498, 1420.</p>
+  <p>Mengutip angka tengah GW170817 (~70) tanpa menyertakan rentang ketidakpastian lebarnya (~−8/+12 km s^−1 Mpc^−1).</p>
   </details>
 </details>
 
 <details>
-<summary><h2>Bab 17: Hipotesis Penyelesaian Ketegangan Hubble di Luar $\Lambda$CDM Standar</h2></summary>
-<p><strong>Catatan:</strong> Mengulas secara ringkas empat kelas utama ekstensi fisika baru yang diusulkan untuk mendamaikan $H_0$ lokal dan awal, beserta trade-off pengamatannya.</p>
+<summary><h2>Bab 17: Ketegangan Hubble (Hubble Tension) dan Hipotesis Penyelesaiannya</h2></summary>
+<p><strong>Catatan:</strong> Bab ini mengintegrasikan seluruh pengukuran awal dan lokal serta mengevaluasi secara kritis apakah selisih ~5σ berasal dari sistematika instrumen atau fisika baru.</p>
+
   <details>
-  <summary><h3>A. Radiasi Gelap Awal ($\Delta N_{\text{eff}}$)</h3></summary>
-  <p><strong>Catatan:</strong> Menjelaskan cara paling sederhana menaikkan $H(z)$ pra-rekombinasi untuk mengecilkan $r_d$.</p>
+  <summary><h3>A. Peta Kuantitatif Ketegangan H_0 Terkini</h3></summary>
+  <p><strong>Catatan:</strong> Visualisasi numerik selisih antara kubu awal (67–68,5) dan lokal (68–73,5).</p>
   <p><strong>Brief:</strong></p>
   <h4>Tujuan</h4>
-  <p>Pembaca memahami mengapa menambah radiasi relativistik awal menaikkan $H_0$, namun segera dibatasi oleh redaman Silk dan kelimpahan $Y_p$.</p>
+  <p>Pembaca mampu menyusun tabel perbandingan resmi H_0 dari lima survei kunci beserta signifikansi Z masing-masing.</p>
   <h4>Poin bahasan</h4>
-  <p>Penambahan spesies relativistik ringan ($\Delta N_{\text{eff}} \approx 0{,}4$–$1{,}0$ di atas $3{,}044$); kenaikan laju ekspansi awal $H(z)$ mengecilkan $r_d$; benturan dengan batas atas $Y_p$ BBN dan ekor multipol tinggi CMB (<em>Silk damping</em>).</p>
+  <p>Rekapitulasi data terverifikasi: Planck 2018 (67,36 ± 0,54), DESI+Planck+ACT (67,97 ± 0,38), DESI+BBN+θ_* (68,52 ± 0,62), CCHP JWST TRGB (68,81 ± 2,22), CCHP JWST JAGB (67,80 ± 2,72), SH0ES HST (73,04 ± 1,04).</p>
   <h4>Definisi &amp; notasi</h4>
-  <p>Jumlah spesies neutrino efektif $N_{\text{eff}}$; pergeseran helium $\Delta Y_p \approx 0{,}013\,\Delta N_{\text{eff}}$.</p>
+  <p>Rentang selisih puncak-ke-puncak ΔH_0 ≈ 5,6 km s^−1 Mpc^−1 (~8,3%); signifikansi puncak ~4,9–5,0σ.</p>
   <h4>Rumus &amp; prosedur</h4>
-  <p>Prosedur cek trade-off: (1) tetapkan $\Delta N_{\text{eff}} = 0{,}5$; (2) hitung kenaikan $\Delta Y_p = 0{,}013 \times 0{,}5 = 0{,}0065$; (3) bandingkan dengan batas observasi PDG $Y_p = 0{,}245 \pm 0{,}003$ dan rasio ekor CMB.</p>
+  <p>Hitung peluang acak Gaussian dua-ekor untuk Z = 5,0: p ≈ 5,7 × 10^−7 (sekitar 1 dari 1,7 juta).</p>
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh: menambah $\Delta N_{\text{eff}} = 1{,}0$ untuk mendekati $H_0 \approx 72$ akan menaikkan prediksi $Y_p$ dari $0{,}247$ menjadi $0{,}260$, berselisih sekitar $5\sigma$ di atas nilai terukur $0{,}245 \pm 0{,}003$! Latihan: hitung nilai $\Delta N_{\text{eff}}$ maksimum jika batas toleransi kenaikan helium hanya $\Delta Y_p \le 0{,}004$.</p>
+  <p>Contoh: Selisih Planck (67,36 ± 0,54) dan SH0ES (73,04 ± 1,04) memberi ΔH_0 = 5,68, σ_gab = √(0,292 + 1,082) = 1,172, Z = 4,85σ. Latihan: Hitung Z antara DESI+BBN (68,52 ± 0,62) dan SH0ES (73,04 ± 1,04); jawaban: 4,52 / 1,211 = 3,73σ.</p>
   <h4>Batas Cakupan</h4>
-  <p>Tidak membedah model neutrino steril atau partikel aksion tertentu secara rinci.</p>
+  <p>Data hanya mencakup publikasi utama hingga 2025 yang telah terverifikasi.</p>
   <h4>Keterkaitan</h4>
-  <p>Menunjukkan keterkaitan erat antara ketegangan Hubble (Bab 16) dan batas Pilar Ketiga BBN (Bab 8C).</p>
+  <p>Menjadi landasan numerik seluruh evaluasi hipotesis di subbab B–F. Sumber rujukan utama: Planck Collaboration, Aghanim et al. (2020), A&amp;A 641:A6, doi:10.1051/0004-6361/201833910; Riess et al. (2022), ApJL 934:L7, doi:10.3847/2041-8213/ac5c5b; Freedman et al. (2025), ApJ 985:203, doi:10.3847/1538-4357/adce78; DESI Collaboration, Adame et al. (2025), JCAP 02(2025):021, doi:10.1088/1475-7516/2025/02/021.</p>
   <h4>Kesalahan umum</h4>
-  <p>Menawarkan penambahan neutrino steril sebagai solusi tuntas tanpa memeriksa batas $Y_p$ dan redaman skala kecil CMB.</p>
-  <p><strong>Sumber:</strong> Fields et al. (2025), PDG Review: Big Bang Nucleosynthesis; Riess et al. (2016), ApJ 826, 56.</p>
+  <p>Memperlakukan semua pengukuran sebagai identik bobotnya tanpa memperhitungkan lebar ketidakpastian (error bar) masing-masing.</p>
   </details>
+
   <details>
-  <summary><h3>B. <em>Early Dark Energy</em> (EDE) untuk Memperkecil $r_d$</h3></summary>
-  <p><strong>Catatan:</strong> Menguraikan salah satu kandidat terkemuka pasca-2019 dalam kategori fisika pra-rekombinasi.</p>
+  <summary><h3>B. Hipotesis 1: Sistematika Tangga Jarak Lokal</h3></summary>
+  <p><strong>Catatan:</strong> Mengevaluasi kemungkinan bahwa perbedaan lahir di kalibrasi bintang lokal.</p>
   <p><strong>Brief:</strong></p>
   <h4>Tujuan</h4>
-  <p>Pembaca mengerti mekanisme kerja EDE yang menyumbang $\sim 10\%$ energi sesaat sebelum rekombinasi lalu meluruh cepat.</p>
+  <p>Pembaca mampu menguji apakah perbedaan titik nol Cepheid versus TRGB/JAGB cukup menjelaskan ketegangan.</p>
   <h4>Poin bahasan</h4>
-  <p>Medan skalar yang membeku di $z \gg z_c$ ($z_c \sim 3.000$–$5.000$) dan berosilasi/meluruh lebih cepat dari radiasi setelahnya; pengecilan $r_d$ sebesar $\sim 7\%$ yang mendorong $H_0$ ke $\sim 71$–$72$; trade-off kenaikan parameter $\omega_c$ dan ketegangan $S_8$.</p>
+  <p>Selisih ~0,05–0,10 mag pada kalibrasi SN Ia; perbedaan perlakuan populasi bintang muda (Cepheid) vs tua (TRGB/JAGB); peran sampel galaksi induk kecil (24 vs 42 SN Ia).</p>
   <h4>Definisi &amp; notasi</h4>
-  <p>Fraksi puncak energi gelap awal $f_{\text{EDE}}(z_c)$; redshift transisi $z_c$.</p>
+  <p>Δμ_perlu ≈ 5 log_10(73,04 / 67,36) = 0,176 mag.</p>
   <h4>Rumus &amp; prosedur</h4>
-  <p>Prosedur evaluasi mekanisme: (1) pastikan injeksi energi tepat sebelum rekombinasi (bukan saat BBN agar $Y_p$ aman); (2) pastikan energi meluruh $\rho \propto a^{-3(1+w_{\text{eff}})}$ dengan $w_{\text{eff}} > 1/3$ agar tidak mengganggu dominasi materi; (3) periksa konsistensi $S_8$ dari lensa gravitasi.</p>
+  <p>Seluruh sumber bias sistematika lokal harus berjumlah sekurang-kurangnya ~0,15–0,18 mag ke arah yang sama agar meniadakan ketegangan penuh.</p>
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh: dengan $f_{\text{EDE}} \approx 0{,}10$ di $z_c \approx 3.500$, horizon suara $r_d$ mengecil dari $\sim 147\ \text{Mpc}$ ke $\sim 138\ \text{Mpc}$, memungkinkan $H_0 \approx 72\ \text{km s}^{-1}\text{ Mpc}^{-1}$ cocok dengan puncak pertama CMB. Latihan: mengapa EDE yang meluruh lambat ($w_{\text{eff}} = 0$) gagal menjaga kecocokan data CMB?</p>
+  <p>Contoh: Jika koreksi metalisitas menggeser μ sebesar +0,04 mag dan seleksi sampel galaksi sebesar +0,04 mag, sisanya masih ~0,10 mag (~4% pada H_0). Latihan: Mengapa perbedaan antara SH0ES dan CCHP disebut ‘tegangan internal tangga jarak’? Jawaban: Karena keduanya memakai galaksi supernova Ia dekat yang sebagian tumpang tindih tetapi berbeda metode kalibrasi bintang.</p>
   <h4>Batas Cakupan</h4>
-  <p>Derivasi potensial aksion-like $V(\phi) \propto (1 - \cos(\phi/f))^n$ berada di luar cakupan buku ini.</p>
+  <p>Tidak menyimpulkan secara sepihak pihak mana yang benar.</p>
   <h4>Keterkaitan</h4>
-  <p>Menguji langsung rubrik evaluasi pada Bab 16E pada kandidat paling aktif saat ini.</p>
+  <p>Mengimbangi evaluasi sistematika awal di subbab C. Sumber rujukan utama: Riess et al. (2022), ApJL 934:L7, doi:10.3847/2041-8213/ac5c5b; Freedman et al. (2025), ApJ 985:203, doi:10.3847/1538-4357/adce78.</p>
   <h4>Kesalahan umum</h4>
-  <p>Menyangka EDE bebas dari penalti data karena berhasil menaikkan $H_0$ (faktanya membutuhkan penyesuaian $n_s$ dan $\omega_c$ yang memperburuk $S_8$).</p>
-  <p><strong>Sumber:</strong> Poulin, Smith, Karwal & Kamionkowski (2019), PRL 122, 221301; Poulin et al. (2023), Universe 9, 444.</p>
+  <p>Menganggap satu makalah JWST tunggal sudah mengakhiri perdebatan antar tim Cepheid dan TRGB.</p>
   </details>
+
   <details>
-  <summary><h3>C. Energi Gelap Dinamis ($w_0, w_a$) di Alam Semesta Akhir</h3></summary>
-  <p><strong>Catatan:</strong> Menjelaskan mengapa modifikasi <em>late-universe</em> saja kesulitan mendamaikan $H_0$ tanpa melanggar BAO.</p>
+  <summary><h3>C. Hipotesis 2: Modifikasi Alam Semesta Awal (Early Dark Energy)</h3></summary>
+  <p><strong>Catatan:</strong> Mengubah penggaris standar r_s tanpa merusak kurva Hubble lokal.</p>
   <p><strong>Brief:</strong></p>
   <h4>Tujuan</h4>
-  <p>Pembaca mampu membedakan peran parameterisasi CPL $w(a) = w_0 + w_a(1-a)$ terhadap data BAO/SN Ia vs ketegangan Hubble.</p>
+  <p>Pembaca mampu menjelaskan mekanisme fisis EDE dalam menaikkan H_0 CMB sekaligus kelemahan utamanya.</p>
   <h4>Poin bahasan</h4>
-  <p>Modifikasi ekspansi di $z < 2$ (misalnya energi fantom $w < -1$ atau model $w_0 w_a$CDM); bagaimana kendala rasio jarak $d_M/r_d$ dari BAO dan SN Ia membatasi perubahan $H_0$ lokal tanpa merusak kecocokan kurva $\mu(z)$.</p>
+  <p>Komponen energi gelap sementara sekitar z ≈ 3000 (z_eq) meningkatkan H(z) awal → mengecilkan r_s sekitar ~5% → menaikkan H_0 inferensi CMB ke ~71–72 km s^−1 Mpc^−1; biaya penyesuaian: cenderung memperparah sedikit ketegangan amplitudo struktur S_8 dan menaikkan n_s.</p>
   <h4>Definisi &amp; notasi</h4>
-  <p>Persamaan keadaan Chevallier–Polarski–Linder (CPL): $w(a) = w_0 + w_a(1-a)$.</p>
+  <p>Fraksi energi puncak f_EDE ≈ 0,08–0,12 di z_c ≈ 3500.</p>
   <h4>Rumus &amp; prosedur</h4>
-  <p>Langkah uji logis: (1) kunci $r_d = 147\ \text{Mpc}$ (karena fisika awal tak berubah); (2) ubah $w_0, w_a$ agar $H_0$ naik ke $73$; (3) periksa apakah kurva $d_L(z)$ dan $D_M(z)/r_d$ pada $0{,}1 < z < 2$ masih cocok dengan data Pantheon+ dan DESI.</p>
+  <p>Karena θ_* = r_s / D_M tetap pada 0,03%, maka H_0 ∝ 1 / r_s.</p>
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh: pada model yang hanya mengubah $w$ di $z < 0{,}1$, dibutuhkan lonjakan tajam tak alami agar $H_0$ melompat dari $67{,}4$ ke $73{,}2$ sambil mempertahankan $d_L$ supernova di $z \sim 0{,}5$. Latihan: hitung nilai $w(a)$ pada $z = 1$ ($a = 0{,}5$) jika $w_0 = -0{,}8$ dan $w_a = -0{,}6$.</p>
+  <p>Contoh: Penurunan r_s dari 144,4 Mpc menjadi 134,5 Mpc (−6,9%) menaikkan H_0 dari 67,4 menjadi 67,4 / 0,931 = 72,4 km s^−1 Mpc^−1. Latihan: Mengapa EDE sulit disetel agar tidak merusak tinggi puncak akustik CMB? Jawaban: Karena menuntut potensi medan skalar khusus yang menghilang cepat tepat setelah rekombinasi.</p>
   <h4>Batas Cakupan</h4>
-  <p>Diskusi penuh model energi gelap skalar (<em>quintessence</em>, <em>k-essence</em>) dibahas di Buku 38 dan 39.</p>
+  <p>Tidak membahas konstruksi Lagrangian axion-like EDE secara penuh.</p>
   <h4>Keterkaitan</h4>
-  <p>Mempertegas temuan DESI 2024 yang disinggung pada Bab 12E dan 16B.</p>
+  <p>Menghubungkan kembali ke rumus θ_* Bab 15A. Sumber rujukan utama: Planck Collaboration, Aghanim et al. (2020), A&amp;A 641:A6, doi:10.1051/0004-6361/201833910; DESI Collaboration, Adame et al. (2025), JCAP 02(2025):021, doi:10.1088/1475-7516/2025/02/021.</p>
   <h4>Kesalahan umum</h4>
-  <p>Menganggap bukti energi gelap dinamis pada $z > 0{,}5$ otomatis mengangkat nilai $H_0$ lokal ke $73{,}2$.</p>
-  <p><strong>Sumber:</strong> DESI Collaboration (2024), arXiv:2404.03002; Efstathiou (2025), arXiv.</p>
+  <p>Mengira menambahkan energi gelap ekstra di alam semesta awal tidak memengaruhi kelimpahan materi Ω_m h^2 atau parameter struktur S_8.</p>
   </details>
+
   <details>
-  <summary><h3>D. Interaksi Materi Gelap–Radiasi dan Peluruhan Partikel</h3></summary>
-  <p><strong>Catatan:</strong> Mengulas alternatif partikel lain yang mengubah skala suara atau energi relik.</p>
+  <summary><h3>D. Hipotesis 3: Energi Gelap Dinamis di Alam Semesta Akhir</h3></summary>
+  <p><strong>Catatan:</strong> Menguji apakah perubahan w(z) di z < 1 dapat menyelesaikan ketegangan H_0.</p>
   <p><strong>Brief:</strong></p>
   <h4>Tujuan</h4>
-  <p>Pembaca mengenali mekanisme interaksi tambahan yang menekan pertumbuhan struktur sekaligus menggeser $H_0$.</p>
+  <p>Pembaca mampu menjelaskan mengapa data BAO dan SN Ia membatasi keras solusi alam semesta akhir.</p>
   <h4>Poin bahasan</h4>
-  <p>Konsep <em>neutrino self-interaction</em> ($\nu$SI), interaksi materi gelap–foton atau materi gelap–radiasi gelap (IDM–DR), serta peluruhan materi gelap (DDM); bagaimana masing-masing berupaya meringankan ketegangan $H_0$ dan $S_8$ secara bersamaan.</p>
+  <p>Model phantom (w < −1) di z < 0,5 dapat menaikkan H_0 sambil menjaga integral D_M(z_*); tetapi sangat dibatasi oleh bentuk diagram Hubble supernova Ia dan data BAO DESI.</p>
   <h4>Definisi &amp; notasi</h4>
-  <p>Penampang interaksi efektif; laju peluruhan $\Gamma_{\text{ddm}}$.</p>
+  <p>D_M(z_*) = c ∫_0^{z_*} dz / H(z) harus tetap tetap sesuai θ_*.</p>
   <h4>Rumus &amp; prosedur</h4>
-  <p>Prosedur perbandingan: (1) identifikasi epoch di mana interaksi aktif (sebelum atau sesudah rekombinasi); (2) periksa dampaknya pada redaman puncak akustik CMB; (3) periksa batas laboratorium atau batas astrofisika bintang.</p>
+  <p>Jika H(z) hanya dinaikkan pada z < 0,1 sementara z > 0,1 tetap, maka terjadi patahan tajam tak alami pada M_B^0 supernova Ia.</p>
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh: interaksi kuat antar-neutrino menunda pelepasan bebas neutrino sehingga mengubah fasa puncak akustik CMB dan mengizinkan $H_0$ lebih tinggi, namun menghadapi batasan ketat dari eksperimen fisika partikel dan polarisasi CMB. Latihan: sebutkan mengapa interaksi yang hanya aktif pada $z > 10^9$ berpotensi melanggar batas kelimpahan BBN.</p>
+  <p>Contoh: Menaikkan H_0 sebesar 8% dengan mempertahankan jarak BAO pada z = 0,5 menuntut penurunan tajam energi gelap di z ≈ 0,1–0,5 yang tidak didukung SN Ia. Latihan: Bandingkan solusi awal (mengecilkan r_s) versus solusi akhir (mengubah H(z) lokal); jawaban: Solusi awal otomatis menjaga kecocokan bentuk kurva SN Ia dan BAO.</p>
   <h4>Batas Cakupan</h4>
-  <p>Rincian model fisika partikel di luar Model Standar berada di luar ruang lingkup buku ini.</p>
+  <p>Pembahasan parametrisasi w_0–w_a CPL dibatasi pada tren umum DESI DR1.</p>
   <h4>Keterkaitan</h4>
-  <p>Melengkapi lanskap hipotesis teoretis sebelum menyimpulkan status trade-off pada Subbab 17E.</p>
+  <p>Merujuk langsung ke hasil wCDM Bab 7D. Sumber rujukan utama: DESI Collaboration, Adame et al. (2025), JCAP 02(2025):021, doi:10.1088/1475-7516/2025/02/021.</p>
   <h4>Kesalahan umum</h4>
-  <p>Mengira belum adanya satu model sempurna berarti seluruh pendekatan fisika baru mustahil.</p>
-  <p><strong>Sumber:</strong> Di Valentino et al. (2021), CQG 38, 153001; Schöneberg et al. (2022), Phys. Rep. 984, 1.</p>
+  <p>Menyatakan bukti energi gelap berkembang (w ≠ −1) dari DESI otomatis menaikkan H_0; faktanya model w_0–w_a yang disukai DESI justru sering menggeser H_0 sedikit lebih rendah.</p>
   </details>
+
   <details>
-  <summary><h3>E. Trade-Off Antar-Parameter ($H_0$, $S_8$, dan Kelimpahan BBN)</h3></summary>
-  <p><strong>Catatan:</strong> Merangkum prinsip konservasi ketegangan: menyelesaikan satu masalah sering menggeser masalah lain.</p>
+  <summary><h3>E. Hipotesis 4: Variasi Fisika Partikel dan Kekosongan Lokal</h3></summary>
+  <p><strong>Catatan:</strong> Menilai gagasan ΔN_eff, interaksi neutrino, dan void lokal raksasa.</p>
   <p><strong>Brief:</strong></p>
   <h4>Tujuan</h4>
-  <p>Pembaca memahami keterikatan global antara $H_0$, $S_8$, $\Omega_m$, dan $\Omega_b h^2$ dalam fitting kosmologis.</p>
+  <p>Pembaca mampu mengevaluasi mengapa peningkatan N_eff dan void lokal menghadapi kendala data yang berat.</p>
   <h4>Poin bahasan</h4>
-  <p>Sintesis tren: model pra-rekombinasi ($\Delta N_{\text{eff}}$, EDE) efektif menaikkan $H_0$ namun sering menaikkan $\omega_c$ dan $S_8$; model pasca-rekombinasi mudah melanggar kurva BAO/SN Ia; kebutuhan data generasi berikutnya (Simons Observatory, CMB-S4, Euclid, Rubin LSST, JWST).</p>
+  <p>Menambah N_eff menaikkan H_0 namun ditolak oleh batas Y_p BBN (Bab 11D) dan redaman Silk CMB; void lokal (KBC void) berjari-jari ratusan Mpc sulit terbentuk dalam ΛCDM dan bertentangan dengan data SN Ia pada z = 0,02–0,15.</p>
   <h4>Definisi &amp; notasi</h4>
-  <p>Ketegangan ganda ($H_0$ vs $S_8$); korelasi kovarians parameter global.</p>
+  <p>Batas BBN: N_eff ≈ 2,88 ± 0,27 (menolak ΔN_eff ≥ 1 secara tegas).</p>
   <h4>Rumus &amp; prosedur</h4>
-  <p>Prosedur ringkas audit solusi: (1) cek apakah $H_0$ naik; (2) cek apakah $S_8$ turun mendekati survei lensa lemah; (3) cek apakah D/H dan $Y_p$ tetap selaras.</p>
+  <p>Jika H_0 naik 5 km s^−1 Mpc^−1 semata dari N_eff, dibutuhkan ΔN_eff ≈ +0,8–1,0 yang menaikkan Y_p sebesar +0,011.</p>
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh: pada banyak analisis EDE, menaikkan $H_0$ sekitar $4$–$5\ \text{km s}^{-1}\text{ Mpc}^{-1}$ menuntut kenaikan $\omega_c$ yang mendorong $S_8$ naik beberapa persen menjauhi hasil lensa gravitasi lemah KiDS/DES. Latihan: identifikasi observatorium baru mana yang paling tepat menguji puncak tinggi CMB untuk membedakan EDE dari $\Lambda$CDM.</p>
+  <p>Contoh: ΔY_p = +0,011 menggeser prediksi dari 0,247 menjadi 0,258, lebih dari 3σ di atas data Aver et al. (2021) (0,2453 ± 0,0034). Latihan: Mengapa void lokal gagal menjelaskan seluruh ketegangan? Jawaban: Karena aliran Hubble lokal dari z = 0,02 hingga 0,5 tidak memperlihatkan undakan kecepatan tajam sebesar ~8%.</p>
   <h4>Batas Cakupan</h4>
-  <p>Rencana misi teleskop mendatang dibahas sebatas perannya pada pemecahan masalah ketegangan.</p>
+  <p>Tidak membahas model gravitasi termodifikasi spesifik di luar kerangka FLRW.</p>
   <h4>Keterkaitan</h4>
-  <p>Menutup pembahasan ketegangan Hubble dan membawa pembaca ke bab sintesis akhir (Bab 18).</p>
+  <p>Menguji konsistensi lintas pilar antara BBN (Bab 11–12) dan Hubble tension. Sumber rujukan utama: Cyburt, Fields, Olive, &amp; Yeh (2016), Rev. Mod. Phys. 88:015004, doi:10.1103/RevModPhys.88.015004; Aver et al. (2021), JCAP 03(2021):027, arXiv:2010.04180; Planck Collaboration, Aghanim et al. (2020), A&amp;A 641:A6, doi:10.1051/0004-6361/201833910.</p>
   <h4>Kesalahan umum</h4>
-  <p>Mengklaim telah menemukan pemenang teori tunggal padahal komunitas kosmologi aktif menunggu data presisi baru dari dekade ini.</p>
-  <p><strong>Sumber:</strong> Poulin (2025), CERN Courier; Schöneberg et al. (2022), Phys. Rep. 984, 1.</p>
+  <p>Mengusulkan fisika baru untuk memperbaiki H_0 tanpa mengecek apakah model itu merusak Y_p atau D/H.</p>
+  </details>
+
+  <details>
+  <summary><h3>F. Kriteria Penyelesaian Ilmiah Ketegangan Hubble</h3></summary>
+  <p><strong>Catatan:</strong> Standar bukti yang harus dipenuhi agar status tension dinyatakan tuntas.</p>
+  <p><strong>Brief:</strong></p>
+  <h4>Tujuan</h4>
+  <p>Pembaca mampu merumuskan kriteria objektif untuk memutuskan antara solusi sistematika versus fisika baru.</p>
+  <h4>Poin bahasan</h4>
+  <p>Konvergensi antar ≥ 3 metode lokal independen (JWST Cepheid, TRGB, JAGB, sirene gravitasi) di bawah galat ±0,8 km s^−1 Mpc^−1; konsistensi bersama antara H_0, S_8, BAO, dan BBN.</p>
+  <h4>Definisi &amp; notasi</h4>
+  <p>Target presisi komunitas: σ_{H_0} ≤ 0,7 km s^−1 Mpc^−1 (~1%) pada setiap metode independen.</p>
+  <h4>Rumus &amp; prosedur</h4>
+  <p>Hanya jika nilai gabungan metode lokal non-Cepheid tetap berada > 5σ di atas nilai awal (dan cocok dengan EDE/teori baru pada data CMB generasi baru), fisika baru dapat diklaim terkonfirmasi.</p>
+  <h4>Contoh &amp; latihan</h4>
+  <p>Contoh: Jika kelak 50 sirene gelombang gravitasi memberi H_0 = 72,8 ± 1,0, argumen sistematika Cepheid runtuh total; sebaliknya bila memberi 67,9 ± 1,0, sorotan kembali ke tangga jarak lokal. Latihan: Mengapa analisis buta (<em>blinded analysis</em>) wajib dipakai oleh tim pengukur H_0? Jawaban: Untuk mencegah bias konfirmasi saat memilih sampel dan potongan data.</p>
+  <h4>Batas Cakupan</h4>
+  <p>Bersifat prospektif metodologis; tidak meramalkan pemenang akhir.</p>
+  <h4>Keterkaitan</h4>
+  <p>Mengantarkan pembaca ke bab penutup sintesis (Bab 18). Sumber rujukan utama: Riess et al. (2022), ApJL 934:L7, doi:10.3847/2041-8213/ac5c5b; Freedman et al. (2025), ApJ 985:203, doi:10.3847/1538-4357/adce78; DESI Collaboration, Adame et al. (2025), JCAP 02(2025):021, doi:10.1088/1475-7516/2025/02/021.</p>
+  <h4>Kesalahan umum</h4>
+  <p>Menuntut kepastian final segera dari data yang galatnya masih ~2–3 km s^−1 Mpc^−1.</p>
   </details>
 </details>
 
 <details>
-<summary><h2>Bab 18: Sintesis Epistemologis Tiga Pilar dan Batas Model Big Bang Panas</h2></summary>
-<p><strong>Catatan:</strong> Mengintegrasikan seluruh bukti empiris, batasan teoretis, dan ketegangan terbuka Buku 34 menjadi peta pemahaman yang utuh serta mengantar pembaca ke Buku 35–40.</p>
+<summary><h2>Bab 18: Sintesis Tiga Pilar, Kalibrasi Sistematika, dan Arah Masa Depan</h2></summary>
+<p><strong>Catatan:</strong> Bab penutup merangkum koherensi menyeluruh model Big Bang panas serta peta jalan pengamatan kosmologi dekade berikutnya.</p>
+
   <details>
-  <summary><h3>A. Matriks Konsistensi Silang Ekspansi, CMB, dan BBN</h3></summary>
-  <p><strong>Catatan:</strong> Menampilkan kekuatan kumulatif ketiga pilar dalam satu ringkasan terukur.</p>
+  <summary><h3>A. Matriks Konsistensi Lintas Era Tiga Pilar Bukti</h3></summary>
+  <p><strong>Catatan:</strong> Menyatukan semua angka kunci dalam satu pandangan makro.</p>
   <p><strong>Brief:</strong></p>
   <h4>Tujuan</h4>
-  <p>Pembaca mampu memaparkan bagaimana ketiga pilar mengunci ruang model Big Bang Panas dari tiga cabang fisika berbeda.</p>
+  <p>Pembaca mampu merangkum bagaimana tiga pengamatan berbeda menyepakati parameter fundamental yang sama.</p>
   <h4>Poin bahasan</h4>
-  <p>Rekapitulasi nilai dan ketidakpastian inti: (1) ekspansi + pelebaran waktu SN Ia + Tolman $(1+z)^{-4}$; (2) spektrum Planck $T_0 = 2{,}72548 \pm 0{,}00057\ \text{K}$ + $T(z) = T_0(1+z)$; (3) $(\text{D/H})_p = (25{,}08 \pm 0{,}29)\times 10^{-6}$ + $Y_p = 0{,}245 \pm 0{,}003$ + konsordansi $\Omega_b h^2$.</p>
+  <p>Era t ≈ 3 menit (D/H, ^4He): Ω_b h^2 ≈ 0,022, N_eff ≈ 3; era t ≈ 380 ribu tahun (CMB): T_0 = 2,72548 K, Ω_b h^2 = 0,02237, Ω_m = 0,315, Ω_Λ = 0,685; era t ≈ 1–13,8 Gyr (Hubble, BAO, SN Ia): H(z) dan t_0 ≈ 13,8 Gyr.</p>
   <h4>Definisi &amp; notasi</h4>
-  <p>Tabel keterhubungan pilar–observabel–epoch–presisi.</p>
+  <p>Ringkasan 6 parameter kunci dan tingkat konsistensi antar metode.</p>
   <h4>Rumus &amp; prosedur</h4>
-  <p>Prosedur sintesis: (1) petakan setiap pilar ke epoch kosmiknya ($t \sim 3$ menit, $380.000$ tahun, $1$–$13{,}8\ \text{Gyr}$); (2) verifikasi bahwa seluruh parameter bersama ($\Omega_b h^2, H_0, T_0$) saling konsisten pada orde utama; (3) catat pengecualian yang masih terbuka ($^7$Li dan ketegangan $H_0$).</p>
+  <p>Evaluasi koherensi global: dua dari tiga pilar (CMB & BBN) selaras hingga < 1,5σ; satu anomali presisi menengah (^7Li) dan satu ketegangan presisi tinggi (H_0).</p>
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh: tidak ada teori non-evolusioner yang dapat menghasilkan serentak pelebaran waktu SN Ia $(1+z)$, kurva benda hitam CMB presisi $50\ \text{ppm}$, suhu $T(z)$ lebih tinggi di $z = 2{,}4$, dan rasio $\text{D/H}$ primordial sesuai kerapatan barion CMB. Latihan: tuliskan satu paragraf ringkasan eksekutif untuk pembaca awam yang menyatukan ketiga pilar tanpa jargon berlebih.</p>
+  <p>Contoh: Ketepatan ramalan Ω_b h^2 dari t = 3 menit dan t = 380.000 tahun berada di dalam ~1,3σ. Latihan: Susun satu kalimat kesimpulan ilmiah jujur tentang status Big Bang saat ini; jawaban: Kerangka ekspansi panas didukung kuat oleh tiga pilar independen, sementara anomali litium-7 dan ketegangan Hubble menjadi fokus penyempurnaan presisi tinggi.</p>
   <h4>Batas Cakupan</h4>
-  <p>Tidak memasukkan bukti sekunder detail dari Buku 35–39 ke dalam matriks inti tiga pilar.</p>
+  <p>Tidak mengulang derivasi rinci dari bab-bab sebelumnya.</p>
   <h4>Keterkaitan</h4>
-  <p>Menyatukan kembali seluruh pembahasan Bab 5–9 dan Bab 12–13.</p>
+  <p>Menjadi simpul akhir seluruh isi Buku 34. Sumber rujukan utama: Planck Collaboration, Aghanim et al. (2020), A&amp;A 641:A6, doi:10.1051/0004-6361/201833910; Cyburt, Fields, Olive, &amp; Yeh (2016), Rev. Mod. Phys. 88:015004, doi:10.1103/RevModPhys.88.015004; Fixsen (2009), ApJ 707(2):916–920, doi:10.1088/0004-637X/707/2/916.</p>
   <h4>Kesalahan umum</h4>
-  <p>Menyajikan tiga pilar sebagai daftar fakta terpisah tanpa menekankan saling kunci parameter ($\Omega_b h^2$ dan $T_0$).</p>
-  <p><strong>Sumber:</strong> Peebles (2020), Cosmology’s Century; Ryden (2017), Introduction to Cosmology.</p>
+  <p>Menyajikan kosmologi modern sebagai dogma tertutup tanpa ruang revisi, atau sebaliknya sebagai teori rapuh tanpa bukti kuat.</p>
   </details>
+
   <details>
-  <summary><h3>B. Mengapa Ketegangan $H_0$ Memperdalam Model Alih-alih Mengembalikan <em>Steady-State</em></h3></summary>
-  <p><strong>Catatan:</strong> Menjaga proporsionalitas ilmiah antara keberhasilan orde ke-0 dan anomali orde ke-1.</p>
+  <summary><h3>B. Protokol Analisis Buta dan Reprodusibilitas Data</h3></summary>
+  <p><strong>Catatan:</strong> Menjamin integritas kesimpulan dalam kosmologi presisi 1%.</p>
   <p><strong>Brief:</strong></p>
   <h4>Tujuan</h4>
-  <p>Pembaca dapat menjelaskan perbedaan antara menguji ulang model keadaan tunak (yang gagal orde besar) dan menyempurnakan model $\Lambda$CDM (presisi $\sim 8\%$ pada $H_0$).</p>
+  <p>Pembaca mampu menerapkan prinsip analisis buta dan keterbukaan kode dalam evaluasi data kosmologis.</p>
   <h4>Poin bahasan</h4>
-  <p>Perbandingan skala: selisih $H_0$ sebesar $8{,}6\%$ ($67{,}4$ vs $73{,}2$) sama sekali tidak menghapus ekspansi, CMB benda hitam, evolusi kuasar, maupun sintesis unsur ringan; analogi transisi mekanika Newton ke relativitas umum / perluasan model standar.</p>
+  <p>Penggunaan offset rahasia sebelum seluruh potongan seleksi sampel dan uji sistematis dibekukan; rilis publik katalog (Planck Legacy Archive, DESI DR1, SH0ES GitHub); reproduksi ulang independen antar tim.</p>
   <h4>Definisi &amp; notasi</h4>
-  <p>Paradigma pembaruan ilmiah vs pengguguran total teori.</p>
+  <p>Parameter offset buta δ_blind yang hanya dibuka saat pipeline tuntas.</p>
   <h4>Rumus &amp; prosedur</h4>
-  <p>Uji proporsionalitas: (1) periksa apakah kandidat model baru tetap memuat ekspansi, era radiasi panas, dan BBN; (2) periksa fakta bahwa semua ekstensi serius di Bab 17 justru merupakan perluasan dari kerangka Big Bang Panas.</p>
+  <p>Prosedur 4 langkah: (1) definisi potongan sampel, (2) simulasi mock, (3) verifikasi nul-test, (4) pembukaan offset buta.</p>
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh: baik $\Lambda$CDM standar maupun EDE memprediksi $T(z) = T_0(1+z)$, spektrum benda hitam FIRAS, dan kelimpahan D/H primordial yang nyaris identik; perbedaannya hanya berada di level fisika energi ekstra beberapa persen pra-rekombinasi. Latihan: susun argumen dua poin untuk meluruskan klaim sensasional bahwa "Big Bang telah terbantahkan oleh ketegangan Hubble".</p>
+  <p>Contoh: Baik tim DESI maupun beberapa analisis ulang CCHP menggunakan prosedur blinding agar keputusan pemilihan bintang tidak dipengaruhi angka target 67 atau 73. Latihan: Mengapa uji nul (null test) penting sebelum membuka blinding? Jawaban: Untuk memastikan selisih antara sub-sampel utara/selatan atau dekat/jauh konsisten dengan nol.</p>
   <h4>Batas Cakupan</h4>
-  <p>Tidak mengulas dinamika media populer atau debat non-ilmiah secara luas.</p>
+  <p>Tidak membahas teknis perangkat lunak pipeline tertentu secara mendalam.</p>
   <h4>Keterkaitan</h4>
-  <p>Menghubungkan pelajaran epistemologis Bab 11E dengan hasil diagnosis Bab 16–17.</p>
+  <p>Memastikan keandalan epistemologis seluruh angka yang dipakai di Bab 15–17. Sumber rujukan utama: DESI Collaboration, Adame et al. (2025), JCAP 02(2025):021, doi:10.1088/1475-7516/2025/02/021.</p>
   <h4>Kesalahan umum</h4>
-  <p>Menganggap keberadaan masalah terbuka dalam fisika modern sebagai tanda bahwa kerangka inti tidak memiliki bukti kuat.</p>
-  <p><strong>Sumber:</strong> Kragh (1999), Cosmology and Controversy; Verde, Treu & Riess (2019), Nature Astronomy 3, 891.</p>
+  <p>Mengubah kriteria seleksi sampel setelah melihat hasil H_0 akhir (<em>unblinded tuning</em>).</p>
   </details>
+
   <details>
-  <summary><h3>C. Pertanyaan Terbuka: Inflasi, Komponen Gelap, dan Awal Mula Singularitas</h3></summary>
-  <p><strong>Catatan:</strong> Memetakan batas jujur pengetahuan Big Bang Panas standar.</p>
+  <summary><h3>C. Peta Jalan Observatorium Generasi Berikutnya</h3></summary>
+  <p><strong>Catatan:</strong> Teleskop utama yang akan mengunci ketegangan Hubble dan batas Ω_k.</p>
   <p><strong>Brief:</strong></p>
   <h4>Tujuan</h4>
-  <p>Pembaca mampu mengidentifikasi empat pertanyaan fundamental yang tidak dijawab oleh tiga pilar bukti itu sendiri.</p>
+  <p>Pembaca mampu mengidentifikasi kontribusi unik JWST, Vera Rubin LSST, Euclid, DESI penuh, CMB-S4, dan detektor gelombang gravitasi.</p>
   <h4>Poin bahasan</h4>
-  <p>Pertanyaan terbuka: (1) mengapa alam semesta begitu datar dan seragam di luar horizon kausal (masalah horizon & kerataan $\to$ inflasi); (2) apa hakikat partikel materi gelap & sifat energi gelap; (3) asal asimetri barion-antibarion ($\eta \approx 6{,}1\times 10^{-10}$); (4) batas fisika kuantum pada singularitas $t \to 0$.</p>
+  <p>JWST (memperbanyak sampel TRGB/Cepheid/JAGB); Euclid &amp; Roman (BAO/lensa z tinggi); DESI 5-tahun (40 juta spektrum); detektor LIGO-Virgo-KAGRA (memperbanyak sirene standar).</p>
   <h4>Definisi &amp; notasi</h4>
-  <p>Batas berlakunya relativitas umum klasik pada waktu Planck $t_{\text{Pl}} \approx 5{,}39\times 10^{-44}\ \text{s}$.</p>
+  <p>Target presisi masa depan: σ(H_0) < 0,5 km s^−1 Mpc^−1; σ(w_0) < 0,03.</p>
   <h4>Rumus &amp; prosedur</h4>
-  <p>Prosedur pemetaan batas teori: (1) pisahkan "fakta evolusi panas sejak $t \sim 10^{-2}$ s" dari "spekulasi momen $t = 0$"; (2) catat model teori yang bertanggung jawab pada tiap pertanyaan terbuka.</p>
+  <p>Pengurangan ketidakpastian statistik survei galaksi berskala sebanding dengan 1 / √V_survei.</p>
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh: model Big Bang Panas menjelaskan sangat baik perkembangan alam semesta sejak fraksi detik pertama hingga usia $13{,}8\ \text{Gyr}$, tetapi tidak mengklaim mengetahui mekanisme penciptaan dari ketiadaan pada $t = 0$. Latihan: pasangkan keempat pertanyaan terbuka di atas ke buku lanjutan yang tepat.</p>
+  <p>Contoh: Perluasan volume pengamatan DESI dari tahun pertama ke lima tahun akan menurunkan galat parameter BAO kira-kira √3 hingga √5 kali lipat. Latihan: Instrumen mana yang paling menjanjikan untuk menguji apakah CMB memiliki distorsi spektral μ/y di luar batas FIRAS? Jawaban: Spektrometer ruang angkasa khusus distorsi CMB generasi baru.</p>
   <h4>Batas Cakupan</h4>
-  <p>Solusi teoretis untuk masing-masing pertanyaan (inflasi, DM/DE) bukan bagian dari Buku 34.</p>
+  <p>Proyeksi jangka panjang bersifat informatif berdasarkan desain instrumen publik.</p>
   <h4>Keterkaitan</h4>
-  <p>Menjadi pengantar langsung bagi jalur baca lanjutan pada Subbab 18D.</p>
+  <p>Menutup sudut pandang ke depan dan membuka transisi alami ke Buku 35. Sumber rujukan utama: DESI Collaboration, Adame et al. (2025), JCAP 02(2025):021, doi:10.1088/1475-7516/2025/02/021; Freedman et al. (2025), ApJ 985:203, doi:10.3847/1538-4357/adce78.</p>
   <h4>Kesalahan umum</h4>
-  <p>Menyamakan "Big Bang" dalam kosmologi empiris dengan "ledakan dari satu titik tunggal ke ruang kosong".</p>
-  <p><strong>Sumber:</strong> Weinberg (2008), Cosmology; Dodelson & Schmidt (2021), Modern Cosmology.</p>
+  <p>Mengasumsikan satu teleskop tunggal dapat menjawab seluruh pertanyaan kosmologi tanpa kombinasi lintas panjang gelombang.</p>
   </details>
+
   <details>
-  <summary><h3>D. Jalur Baca Lanjutan Menuju Buku 35–40</h3></summary>
-  <p><strong>Catatan:</strong> Menyediakan panduan navigasi akhir yang konkret bagi pembaca dalam rumpun Kosmologi dan Alam Semesta Awal.</p>
+  <summary><h3>D. Daftar Periksa Audit Mandiri Pembaca</h3></summary>
+  <p><strong>Catatan:</strong> Alat evaluasi pemahaman lintas seluruh 18 bab Buku 34.</p>
   <p><strong>Brief:</strong></p>
   <h4>Tujuan</h4>
-  <p>Pembaca tahu buku mana yang harus dibaca berikutnya sesuai minat pendalamannya.</p>
+  <p>Pembaca mampu memverifikasi penguasaan konsep, satuan, rumus, dan batas cakupan melalui latihan integratif.</p>
   <h4>Poin bahasan</h4>
-  <p>Peta jalur: ke Buku 35 (peta, dipol, polarisasi, dan puncak akustik CMB); Buku 36 (inflasi dan awal mula anisotropi); Buku 37 (jaringan reaksi nuklir BBN); Buku 38 (bukti detail materi gelap dan energi gelap); Buku 39 (persamaan Friedmann penuh & fitting $\Lambda$CDM); Buku 40 (studi integrasi tangga jarak kosmik).</p>
+  <p>Lima pertanyaan sintesis mandiri: (1) konversi H_0 ke t_H, (2) perhitungan z dan T(z), (3) uji kesesuaian Z dua nilai H_0, (4) beda d_L dan d_A, (5) alasan kegagalan steady-state dan tired light.</p>
   <h4>Definisi &amp; notasi</h4>
-  <p>Ketergantungan prasyarat antar-buku dalam satu rumpun.</p>
+  <p>Rubrik skor pemahaman kuantitatif dan konseptual (0–5).</p>
   <h4>Rumus &amp; prosedur</h4>
-  <p>Prosedur navigasi: (1) bila ingin memperdalam Pilar 2, lanjutkan ke Buku 35; (2) bila ingin memperdalam Pilar 3, lanjutkan ke Buku 37; (3) bila ingin memahami selisih $H_0$ secara teknis penuh, baca Buku 39 dan 40.</p>
+  <p>Evaluasi diri: hitung kelima besaran berikut tanpa melihat kembali rumus di bab awal.</p>
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh: pembaca yang ingin menurunkan sendiri persamaan pertumbuhan puncak akustik dari $\theta_* = 0{,}596^\circ$ akan menemukan materi lengkapnya di Buku 35, sedangkan yang ingin merekonstruksi kalibrasi Cepheid NGC 4258 dapat langsung ke Buku 40. Latihan: rancang urutan baca 3 buku untuk pembaca yang fokus pada pemodelan parameter kosmologis.</p>
+  <p>Contoh soal integratif: Diberikan H_0 = 68,0 km s^−1 Mpc^−1, z = 2,0, Ω_m = 0,31, Ω_Λ = 0,69. Hitung: (a) t_H = 977,8/68,0 = 14,38 Gyr; (b) T(z) = 2,72548 × 3 = 8,18 K; (c) E(2) = √(0,31×27 + 0,69) = √9,06 = 3,01 → H(2) = 204,7 km s^−1 Mpc^−1.</p>
   <h4>Batas Cakupan</h4>
-  <p>Tidak menguraikan daftar bab rinci buku tetangga agar tetap ringkas.</p>
+  <p>Bukan ujian formal bersertifikat; berfungsi sebagai rangkuman belajar mandiri.</p>
   <h4>Keterkaitan</h4>
-  <p>Menutup lingkaran navigasi yang dibuka pada Bab 1A.</p>
+  <p>Merangkum kompetensi akhir Buku 34 sebelum melanjut ke Buku 35. Sumber rujukan utama: Planck Collaboration, Aghanim et al. (2020), A&amp;A 641:A6, doi:10.1051/0004-6361/201833910; Fixsen (2009), ApJ 707(2):916–920, doi:10.1088/0004-637X/707/2/916.</p>
   <h4>Kesalahan umum</h4>
-  <p>Membaca buku lanjutan (seperti Buku 39) tanpa memahami lebih dulu bukti observasional inti dan definisi parameter di Buku 34.</p>
-  <p><strong>Sumber:</strong> Ryden (2017), Introduction to Cosmology; Mo, van den Bosch & White (2010), Galaxy Formation and Evolution.</p>
+  <p>Hanya menghafal angka 13,8 miliar tahun dan 2,7 K tanpa mampu menurunkan konsistensinya dari rumus dasar.</p>
   </details>
+
   <details>
-  <summary><h3>E. Ringkasan Verifikasi Numerik Menyeluruh Buku 34</h3></summary>
-  <p><strong>Catatan:</strong> Menyajikan daftar periksa akhir berisi angka acuan terverifikasi agar tidak terjadi kesalahan pembulatan atau satuan saat penulisan naskah penuh.</p>
+  <summary><h3>E. Transisi Menuju Buku 35 (CMB) dan Buku 37 (BBN)</h3></summary>
+  <p><strong>Catatan:</strong> Jembatan kurikuler yang rapi menuju pendalaman rumpun Kosmologi.</p>
   <p><strong>Brief:</strong></p>
   <h4>Tujuan</h4>
-  <p>Pembaca dan penulis naskah memiliki satu lembar rujukan cepat yang konsisten di seluruh 18 bab.</p>
+  <p>Pembaca mampu menentukan buku lanjutan yang tepat sesuai minat pendalaman.</p>
   <h4>Poin bahasan</h4>
-  <p>Daftar terverifikasi: $T_0 = 2{,}72548 \pm 0{,}00057\ \text{K}$; $n_\gamma = 410{,}72\ \text{cm}^{-3}$; $u_\gamma = 4{,}175\times 10^{-14}\ \text{J/m}^3$; $\Omega_\gamma = 5{,}450\times 10^{-5}$, $\Omega_r = 9{,}218\times 10^{-5}$ ($N_{\text{eff}}=3{,}044$); $z_{\text{eq}} \approx 3.416$; $\eta_{10} = 6{,}097$ ($\Omega_b h^2=0{,}02230$); $H_0$ Planck $67{,}36 \pm 0{,}54$ ($t_H = 14{,}52\ \text{Gyr}$, $t_0 = 13{,}804\ \text{Gyr}$) vs SH0ES $73{,}17 \pm 0{,}86$ ($t_H = 13{,}36\ \text{Gyr}$, $t_0 = 12{,}708\ \text{Gyr}$ pada $\Omega_m=0{,}315$, $Z = 5{,}72\sigma$); DESI 2024 ($68{,}52 \pm 0{,}62$ & $67{,}97 \pm 0{,}38$); $(\text{D/H})_p = (25{,}08\pm 0{,}29)\times 10^{-6}$, $Y_p = 0{,}245\pm 0{,}003$, $(\text{Li/H}) = (1{,}6\pm 0{,}3)\times 10^{-10}$.</p>
+  <p>Rute A: Buku 35 (<em>CMB: Gema Ledakan Besar</em>) untuk mendalami peta anisotropi, puncak akustik 1–3, dan polarisasi E/B-mode; Rute B: Buku 37 (<em>Nukleosintesis Big Bang</em>) untuk mendalami penampang melintang reaksi nuklir dan kode BBN; Rute C: Buku 48 untuk derivasi tensor penuh relativitas umum.</p>
   <h4>Definisi &amp; notasi</h4>
-  <p>Konsistensi angka signifikan dan satuan SI/astrofisika lintas bab.</p>
+  <p>Peta dependensi prasyarat: Buku 34 → {Buku 35, Buku 37, Buku 48}.</p>
   <h4>Rumus &amp; prosedur</h4>
-  <p>Daftar periksa pra-naskah: (1) pastikan semua rumus memakai $H_0$ dalam satuan konsisten saat menghitung $\rho_c$ dan $t_H$; (2) jaga tanda negatif pada definisi $\Omega_k$; (3) perbarui hanya jika rilis data resmi baru (seperti DESI DR2/Simons Observatory) melampaui angka acuan 2024–2025 ini.</p>
+  <p>Setiap pembaca yang telah menguasai Bab 7, 9, 10 siap langsung masuk ke Buku 35; pembaca yang telah menguasai Bab 11–12 siap masuk ke Buku 37.</p>
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh: cek silang cepat menunjukkan $t_H(\text{Planck}) = 977{,}79 / 67{,}36 = 14{,}52\ \text{Gyr}$ dan $\dot{\rho}_c(\text{steady-state}, H_0=70) = 1{,}18$ atom H m$^{-3}$ Gyr$^{-1}$, cocok dengan Bab 3E dan Bab 10B. Latihan: audit ulang satu angka turunan ($\Omega_b = \Omega_b h^2/h^2$) pada tabel acuan sebelum memulai draf bab 1.</p>
+  <p>Contoh: Untuk memahami bagaimana rasio puncak akustik ke-2 terhadap ke-1 mengukur Ω_b h^2 secara presisi, lanjutkan ke Buku 35. Latihan: Tentukan bab prasyarat di Buku 34 sebelum mempelajari masalah pengikatan deuterium di Buku 37; jawaban: Bab 11 dan Bab 12.</p>
   <h4>Batas Cakupan</h4>
-  <p>Tidak menggantikan pembaruan berkala tabel rujukan saat publikasi survei masa depan terbit.</p>
+  <p>Menutup seluruh rangkaian Buku 34 sesuai Batas Cakupan yang ditetapkan di awal berkas.</p>
   <h4>Keterkaitan</h4>
-  <p>Menjadi acuan final penulisan naskah penuh untuk seluruh Bab 1–18 Buku 34.</p>
+  <p>Menjaga keterpaduan seri Astrofisika, Kosmologi, dan Relativitas di repositori Stepping-Stone. Sumber rujukan utama: Planck Collaboration, Aghanim et al. (2020), A&amp;A 641:A6, doi:10.1051/0004-6361/201833910; Cyburt, Fields, Olive, &amp; Yeh (2016), Rev. Mod. Phys. 88:015004, doi:10.1103/RevModPhys.88.015004.</p>
   <h4>Kesalahan umum</h4>
-  <p>Menggunakan campuran nilai $H_0 = 70$ dan $H_0 = 67{,}36$ secara tidak konsisten di dalam satu perbandingan numerik yang sama.</p>
-  <p><strong>Sumber:</strong> Aghanim et al. (2020), A&A 641, A6; Fixsen (2009), ApJ 707, 916; Fields et al. (2025), PDG Review; DESI Collaboration (2024), arXiv:2404.03002.</p>
+  <p>Melompat langsung ke analisis polarisasi B-mode tanpa memahami evolusi suhu T(z) dan skala sudut θ_*.</p>
   </details>
 </details>
-
 
 <details>
 <summary><h2>Daftar Pustaka Kunci</h2></summary>
 <ol>
-<li>Abbott, T. M. C. et al. (DES Collaboration). (2024). The Dark Energy Survey: Cosmology Results with ~1500 New High-redshift Type Ia Supernovae Using the Full 5 yr Data Set. <em>ApJ Letters</em>, 973, L14.</li>
-<li>Aghanim, N. et al. (Planck Collaboration). (2020). Planck 2018 results. VI. Cosmological parameters. <em>A&amp;A</em>, 641, A6. <a href="https://arxiv.org/abs/1807.06209">arXiv:1807.06209</a>.</li>
-<li>Aiola, S. et al. (ACT Collaboration). (2020). The Atacama Cosmology Telescope: DR4 maps and cosmological parameters. <em>JCAP</em>, 12, 047.</li>
-<li>Alpher, R. A., Bethe, H. A., &amp; Gamow, G. (1948). The Origin of Chemical Elements. <em>Phys. Rev.</em>, 73, 803.</li>
-<li>Alpher, R. A., &amp; Herman, R. C. (1948). Evolution of the Universe. <em>Nature</em>, 162, 774.</li>
-<li>Alpher, V. S. (2014). Ralph A. Alpher, George Antonovich Gamow, and the Prediction of the Cosmic Microwave Background Radiation. <a href="https://arxiv.org/pdf/1411.0172">arXiv:1411.0172</a>.</li>
-<li>Aver, E., Berg, D. A., Olive, K. A., Pogge, R. W., Salzer, J. J., &amp; Skillman, E. D. (2021). Improving helium abundance determinations with Leo P as a case study. <em>JCAP</em>, 03, 027.</li>
-<li>Baade, W. (1956). The Period-Luminosity Relation of the Cepheids. <em>PASP</em>, 68, 5.</li>
-<li>Blondin, S. et al. (2008). Time Dilation in Type Ia Supernova Spectra at High Redshift. <em>ApJ</em>, 682, 724.</li>
-<li>Bondi, H., &amp; Gold, T. (1948). The Steady-State Theory of the Expanding Universe. <em>MNRAS</em>, 108, 252.</li>
-<li>Breuval, L. et al. (2024). Small Magellanic Cloud Cepheids Observed with the Hubble Space Telescope Provide a New Anchor for the SH0ES Distance Ladder. <em>ApJ</em>, 973, 30.</li>
-<li>Brout, D. et al. (2022). The Pantheon+ Analysis: Cosmological Constraints. <em>ApJ</em>, 938, 110.</li>
-<li>Bunn, E. F., &amp; Hogg, D. W. (2009). The kinematic origin of the cosmological redshift. <em>Am. J. Phys.</em>, 77, 688.</li>
-<li>Carrick, J., Turnbull, S. J., Lavaux, G., &amp; Hudson, M. J. (2015). Cosmological parameters from the comparison of peculiar velocities with predictions from the 2M++ density field. <em>MNRAS</em>, 450, 317.</li>
-<li>Carroll, S. M. (2004). <em>Spacetime and Geometry: An Introduction to General Relativity</em>. Addison-Wesley.</li>
-<li>Carroll, S. M., Press, W. H., &amp; Turner, E. L. (1992). The Cosmological Constant. <em>ARA&amp;A</em>, 30, 499.</li>
-<li>Clarkson, C., Ellis, G., Larena, J., &amp; Umeh, O. (2011). Does the growth of structure affect our dynamical models of the Universe? <em>Rep. Prog. Phys.</em>, 74, 112901.</li>
-<li>Colin, J., Mohayaee, R., Rameez, M., &amp; Sarkar, S. (2019). Evidence for anisotropy of cosmic acceleration. <em>A&amp;A</em>, 631, L13.</li>
-<li>Cooke, R. J., Pettini, M., &amp; Steidel, C. C. (2018). One Percent Determination of the Primordial Deuterium Abundance. <em>ApJ</em>, 855, 102.</li>
-<li>Cyburt, R. H., Fields, B. D., Olive, K. A., &amp; Yeh, T.-H. (2016). Big bang nucleosynthesis: Present status. <em>Rev. Mod. Phys.</em>, 88, 015004.</li>
-<li>Davis, T. M., &amp; Lineweaver, C. H. (2004). Expanding Confusion: Common Misconceptions of Cosmological Horizons and the Superluminal Expansion of the Universe. <em>PASA</em>, 21, 97.</li>
-<li>Davis, T. M., &amp; Scrimgeour, M. I. (2014). Deriving accurate peculiar velocities from cosmological redshifts. <em>MNRAS</em>, 442, 1117.</li>
-<li>DESI Collaboration. (2024). DESI 2024 VI: Cosmological Constraints from the Measurements of Baryon Acoustic Oscillations. <a href="https://arxiv.org/abs/2404.03002">arXiv:2404.03002</a>.</li>
-<li>Dicke, R. H., Peebles, P. J. E., Roll, P. G., &amp; Wilkinson, D. T. (1965). Cosmic Black-Body Radiation. <em>ApJ</em>, 142, 414.</li>
-<li>Di Valentino, E. et al. (2021). In the realm of the Hubble tension — a review of solutions. <em>Class. Quantum Grav.</em>, 38, 153001.</li>
-<li>Dodelson, S., &amp; Schmidt, F. (2021). <em>Modern Cosmology</em> (2nd ed.). Academic Press.</li>
-<li>Eisenstein, D. J. et al. (2005). Detection of the Baryon Acoustic Peak in the Large-Scale Correlation Function of SDSS Luminous Red Galaxies. <em>ApJ</em>, 633, 560.</li>
-<li>Ellis, G. F. R., &amp; Stoeger, W. (1987). The 'fitting problem' in cosmology. <em>Class. Quantum Grav.</em>, 4, 1697.</li>
-<li>Epstein, R. I., Lattimer, J. M., &amp; Schramm, D. N. (1976). The origin of deuterium. <em>Nature</em>, 263, 198.</li>
-<li>Etherington, I. M. H. (1933). On the definition of distance in general relativity. <em>Phil. Mag.</em>, 15, 761.</li>
-<li>Fields, B. D., Molaro, P., &amp; Sarkar, S. (2025). 24. Big Bang Nucleosynthesis. <em>Review of Particle Physics (PDG)</em>. <a href="https://ccwww.kek.jp/pdg/2025/reviews/rpp2025-rev-bbang-nucleosynthesis.pdf">PDF</a>.</li>
-<li>Fixsen, D. J. et al. (1996). The Cosmic Microwave Background Spectrum from the Full COBE FIRAS Data Set. <em>ApJ</em>, 473, 576.</li>
-<li>Fixsen, D. J. (2009). The Temperature of the Cosmic Microwave Background. <em>ApJ</em>, 707, 916. <a href="https://arxiv.org/abs/0911.1955">arXiv:0911.1955</a>.</li>
-<li>Freedman, W. L. et al. (2001). Final Results from the Hubble Space Telescope Key Project to Measure the Hubble Constant. <em>ApJ</em>, 553, 47.</li>
-<li>Freedman, W. L. (2021). Measurements of the Hubble Constant: Tensions in Perspective. <em>ApJ</em>, 919, 16.</li>
-<li>Freedman, W. L., &amp; Madore, B. F. (2023). Progress in direct measurements of the Hubble constant. <em>JCAP</em>, 11, 050.</li>
-<li>Gold, T., &amp; Hoyle, F. (1959). Cosmic Rays and Radio Waves as Manifestations of a Hot Universe. <em>IAU Symposium</em>, 9, 583.</li>
-<li>Goldhaber, G. et al. (2001). Timescale Stretch Parameterization of Type Ia Supernova B-Band Light Curves. <em>ApJ</em>, 558, 359.</li>
-<li>Gould, R. J., &amp; Burbidge, G. R. (1963). X-Rays from the Galactic Center, External Galaxies, and the Intergalactic Medium. <em>ApJ</em>, 138, 969.</li>
-<li>Harrison, E. R. (1993). The Redshift-Distance and Velocity-Distance Laws. <em>ApJ</em>, 403, 28.</li>
-<li>Harrison, E. R. (2000). <em>Cosmology: The Science of the Universe</em> (2nd ed.). Cambridge University Press.</li>
-<li>Hogg, D. W. (1999). Distance measures in cosmology. <a href="https://arxiv.org/abs/astro-ph/9905116">arXiv:astro-ph/9905116</a>.</li>
-<li>Hogg, D. W. et al. (2005). Cosmic Homogeneity Demonstrated with Luminous Red Galaxies. <em>ApJ</em>, 624, 54.</li>
-<li>Holanda, R. F. L., Lima, J. A. S., &amp; Ribeiro, M. B. (2010). Testing the Distance-Duality Relation with Galaxy Clusters and Type Ia Supernovae. <em>ApJ Letters</em>, 722, L233.</li>
-<li>Hoyle, F. (1948). A New Model for the Expanding Universe. <em>MNRAS</em>, 108, 372.</li>
-<li>Hoyle, F., Burbidge, G., &amp; Narlikar, J. V. (1993). A Quasi-Steady State Cosmological Model with Creation of Matter. <em>ApJ</em>, 410, 437.</li>
-<li>Hu, W., &amp; Dodelson, S. (2002). Cosmic Microwave Background Anisotropies. <em>ARA&amp;A</em>, 40, 171.</li>
-<li>Hubble, E. (1929). A Relation between Distance and Radial Velocity among Extra-Galactic Nebulae. <em>PNAS</em>, 15, 168.</li>
-<li>Jimenez, R. et al. (2019). The oldest stars and the age of the Universe. <em>JCAP</em>, 03, 043.</li>
-<li>Kenworthy, W. D., Scolnic, D., &amp; Riess, A. (2019). The Local Perspective on the Hubble Tension: Local Structure Does Not Impact Measurement of the Hubble Constant. <em>ApJ</em>, 875, 145.</li>
-<li>Klimenko, V. et al. (2021). Measurements of the CMB temperature from C I and CO lines. <em>A&amp;A</em>, 647, A105.</li>
-<li>Knox, L., &amp; Millea, M. (2020). Hubble constant hunter's guide. <em>Phys. Rev. D</em>, 101, 043533.</li>
-<li>Kolb, E. W., &amp; Turner, M. S. (1990). <em>The Early Universe</em>. Addison-Wesley.</li>
-<li>Kragh, H. (1999). <em>Cosmology and Controversy: The Historical Development of Two Theories of the Universe</em>. Princeton University Press.</li>
-<li>Lemaître, G. (1927). Un Univers homogène de masse constante et de rayon croissant rendant compte de la vitesse radiale des nébuleuses extra-galactiques. <em>Ann. Soc. Sci. Brux.</em>, A47, 49.</li>
-<li>Liddle, A. (2015). <em>An Introduction to Modern Cosmology</em> (3rd ed.). Wiley.</li>
-<li>Linsky, J. L. et al. (2006). What Is the Total Deuterium Abundance in the Local Galactic Disk? <em>ApJ</em>, 647, 1106.</li>
-<li>Longair, M. S. (1966). On the interpretation of radio source counts. <em>MNRAS</em>, 133, 421.</li>
-<li>Lubin, L. M., &amp; Sandage, A. (2001). The Tolman Surface Brightness Test for the Reality of the Expansion. IV. <em>AJ</em>, 122, 1084.</li>
-<li>Luzzi, G. et al. (2009). Redshift Dependence of the Cosmic Microwave Background Temperature from Sunyaev-Zeldovich Measurements. <em>ApJ</em>, 705, 1122.</li>
-<li>Madau, P., &amp; Dickinson, M. (2014). Cosmic Star-Formation History. <em>ARA&amp;A</em>, 52, 415.</li>
-<li>Mangano, G. et al. (2005). Relic neutrino decoupling including flavor oscillations. <em>Nucl. Phys. B</em>, 729, 221.</li>
-<li>Mather, J. C. et al. (1994). Measurement of the Cosmic Microwave Background Spectrum by the COBE FIRAS Instrument. <em>ApJ</em>, 420, 439.</li>
-<li>McKellar, A. (1940). Evidence for the Identification of Some Unidentified Interstellar Lines with CH and CN. <em>PASP</em>, 52, 187.</li>
-<li>Migkas, K. et al. (2020). Probing cosmic isotropy with a new X-ray galaxy cluster sample through the Lx-T scaling relation. <em>A&amp;A</em>, 636, A15.</li>
-<li>Mo, H., van den Bosch, F., &amp; White, S. (2010). <em>Galaxy Formation and Evolution</em>. Cambridge University Press.</li>
-<li>Noterdaeme, P. et al. (2011). The evolution of the cosmic microwave background temperature. <em>A&amp;A</em>, 526, L7.</li>
-<li>Peebles, P. J. E. (1968). Recombination of the Primeval Plasma. <em>ApJ</em>, 153, 1.</li>
-<li>Peebles, P. J. E. (2020). <em>Cosmology's Century</em>. Princeton University Press.</li>
-<li>Peimbert, M., Peimbert, A., &amp; Luridiana, V. (2017). Nebular Spectroscopy: A Guide on H II Regions and Planetary Nebulae. <em>PASP</em>, 129, 082001.</li>
-<li>Penzias, A. A., &amp; Wilson, R. W. (1965). A Measurement of Excess Antenna Temperature at 4080 Mc/s. <em>ApJ</em>, 142, 419.</li>
-<li>Pesce, D. W. et al. (2020). The Megamaser Cosmology Project. XIII. Combined Hubble Constant Constraints. <em>ApJ Letters</em>, 891, L1.</li>
-<li>Peterson, E. R. et al. (2022). The Pantheon+ Analysis: Evaluating Peculiar Velocity Corrections in Cosmological Analyses with Nearby Type Ia Supernovae. <em>ApJ</em>, 938, 112.</li>
-<li>Pitrou, C., Coc, A., Uzan, J.-P., &amp; Vangioni, E. (2018). Precision big bang nucleosynthesis with improved Helium-4 predictions. <em>Phys. Rep.</em>, 754, 1.</li>
-<li>Poulin, V., Smith, T. L., Karwal, T., &amp; Kamionkowski, M. (2019). Early Dark Energy Can Resolve the Hubble Tension. <em>Phys. Rev. Lett.</em>, 122, 221301.</li>
-<li>Poulin, V. (2025). The Hubble tension. <em>CERN Courier</em>. <a href="https://cerncourier.com/a/the-hubble-tension/">Artikel</a>.</li>
-<li>Riess, A. G. et al. (2016). A 2.4% Determination of the Local Value of the Hubble Constant. <em>ApJ</em>, 826, 56.</li>
-<li>Riess, A. G. et al. (2022). A Comprehensive Measurement of the Local Value of the Hubble Constant with 1 km s⁻¹ Mpc⁻¹ Uncertainty from HST and SH0ES. <em>ApJ Letters</em>, 934, L7.</li>
-<li>Riess, A. G. et al. (2024). JWST Validates HST Distance Measurements: Selection of Supernova Subsample Explains Differences in JWST Estimates of Local H0. <em>ApJ</em>, 977, 120.</li>
-<li>Roth, K. C., Meyer, D. M., &amp; Hawkins, I. (1993). Interstellar Cyanogen and the Temperature of the Cosmic Microwave Background Radiation. <em>ApJ Letters</em>, 413, L67.</li>
-<li>Ryden, B. (2017). <em>Introduction to Cosmology</em> (2nd ed.). Cambridge University Press.</li>
-<li>Ryle, M., &amp; Clarke, R. W. (1961). An Examination of the Steady-state Model in the Light of Some Recent Observations of Radio Sources. <em>MNRAS</em>, 122, 349.</li>
-<li>Sandage, A. (1958). Current Problems in the Extragalactic Distance Scale. <em>ApJ</em>, 127, 513.</li>
-<li>Schmidt, M. (1968). Space Distribution and Luminosity Functions of Quasi-Stellar Radio Sources. <em>ApJ</em>, 151, 393.</li>
-<li>Schöneberg, N. et al. (2022). The H0 Olympics: A fair ranking of proposed models. <em>Phys. Rep.</em>, 984, 1.</li>
-<li>Spite, F., &amp; Spite, M. (1982). Abundance of lithium in unevolved halo stars and old disk stars. <em>A&amp;A</em>, 115, 357.</li>
-<li>Sunyaev, R. A., &amp; Zel’dovich, Ya. B. (1972). The Observations of Relic Radiation as a Test of the Nature of X-Ray Radiation from the Clusters of Galaxies. <em>Comm. Astrophys. Space Phys.</em>, 4, 173.</li>
-<li>Tolman, R. C. (1930). On the Estimation of Distances in a Curved Universe with a Non-Static Line Element. <em>PNAS</em>, 16, 511.</li>
-<li>Valcin, D. et al. (2020). Inferring the Age of the Universe with Globular Clusters. <em>JCAP</em>, 12, 002.</li>
-<li>Verde, L., Treu, T., &amp; Riess, A. G. (2019). Tensions between the early and late Universe. <em>Nature Astronomy</em>, 3, 891.</li>
-<li>Wagoner, R. V., Fowler, W. A., &amp; Hoyle, F. (1967). On the Synthesis of Elements at Very High Temperatures. <em>ApJ</em>, 148, 3.</li>
-<li>Way, M. J., &amp; Nussbaumer, H. (2011). The Lemaître-Hubble Law: A Brief History. <a href="https://arxiv.org/abs/1104.3031">arXiv:1104.3031</a>.</li>
-<li>Weinberg, S. (1972). <em>Gravitation and Cosmology: Principles and Applications of the General Theory of Relativity</em>. Wiley.</li>
-<li>Weinberg, S. (2008). <em>Cosmology</em>. Oxford University Press.</li>
-<li>Wojtak, R., Hansen, S. H., &amp; Hjorth, J. (2011). Gravitational redshift of galaxies in clusters as predicted by general relativity. <em>Nature</em>, 477, 567.</li>
-<li>Wright, E. L. (1995). Can the Cosmic Microwave Background Radiation be Produced by Iron Whiskers? <em>ApJ</em>, 442, 489.</li>
-<li>Zwicky, F. (1929). On the Redshift of Spectral Lines through Interstellar Space. <em>PNAS</em>, 15, 773.</li>
-<li>Abbott, B. P. et al. (2017). A gravitational-wave standard siren measurement of the Hubble constant. <em>Nature</em>, 551, 85.</li>
-<li>Mantz, A. B., Allen, S. W., Morris, R. G., Rapetti, D. A., Applegate, D. E., Kelly, P. L., von der Linden, A., &amp; Schmidt, R. W. (2014). Cosmology and astrophysics from relaxed galaxy clusters – II. Cosmological constraints. <em>MNRAS</em>, 440, 2077.</li>
-<li>Wong, K. C. et al. (2020). H0LiCOW – XIII. A 2.4 per cent measurement of H0 from lensed quasars. <em>MNRAS</em>, 498, 1420.</li>
+  <li>Alpher, R. A., Bethe, H., &amp; Gamow, G. (1948). The Origin of Chemical Elements. <em>Physical Review</em>, 73(7), 803–804. doi:10.1103/PhysRev.73.803.</li>
+  <li>Aver, E., Berg, D. A., Olive, K. A., Pogge, R. W., Salzer, J. J., &amp; Skillman, E. D. (2021). Improving Helium Abundance Determinations with Leo P as a Case Study. <em>JCAP</em>, 03(2021), 027. arXiv:2010.04180.</li>
+  <li>Cooke, R. J., Pettini, M., &amp; Steidel, C. C. (2018). One Percent Determination of the Primordial Deuterium Abundance. <em>The Astrophysical Journal</em>, 855(2), 102. doi:10.3847/1538-4357/aaab53.</li>
+  <li>Cyburt, R. H., Fields, B. D., Olive, K. A., &amp; Yeh, T.-H. (2016). Big bang nucleosynthesis: Present status. <em>Reviews of Modern Physics</em>, 88(1), 015004. doi:10.1103/RevModPhys.88.015004.</li>
+  <li>DESI Collaboration, Adame, A. G., et al. (2025). DESI 2024 VI: Cosmological Constraints from the Measurements of Baryon Acoustic Oscillations. <em>JCAP</em>, 02(2025), 021. doi:10.1088/1475-7516/2025/02/021.</li>
+  <li>Fixsen, D. J. (2009). The Temperature of the Cosmic Microwave Background. <em>The Astrophysical Journal</em>, 707(2), 916–920. doi:10.1088/0004-637X/707/2/916.</li>
+  <li>Freedman, W. L., Madore, B. F., Hoyt, T. J., Jang, I. S., Lee, A. J., &amp; Owens, K. A. (2025). Status Report on the Chicago-Carnegie Hubble Program (CCHP): Measurement of the Hubble Constant Using the Hubble and James Webb Space Telescopes. <em>The Astrophysical Journal</em>, 985(2), 203. doi:10.3847/1538-4357/adce78.</li>
+  <li>Hubble, E. (1929). A relation between distance and radial velocity among extra-galactic nebulae. <em>Proceedings of the National Academy of Sciences</em>, 15(3), 168–173. doi:10.1073/pnas.15.3.168.</li>
+  <li>Penzias, A. A., &amp; Wilson, R. W. (1965). A Measurement of Excess Antenna Temperature at 4080 Mc/s. <em>The Astrophysical Journal</em>, 142, 419–421. doi:10.1086/148307.</li>
+  <li>Planck Collaboration, Aghanim, N., et al. (2020). Planck 2018 results. VI. Cosmological parameters. <em>Astronomy &amp; Astrophysics</em>, 641, A6. doi:10.1051/0004-6361/201833910.</li>
+  <li>Riess, A. G., Yuan, W., Macri, L. M., et al. (2022). A Comprehensive Measurement of the Local Value of the Hubble Constant with 1 km/s/Mpc Uncertainty from the Hubble Space Telescope and the SH0ES Team. <em>The Astrophysical Journal Letters</em>, 934(1), L7. doi:10.3847/2041-8213/ac5c5b.</li>
 </ol>
 </details>
