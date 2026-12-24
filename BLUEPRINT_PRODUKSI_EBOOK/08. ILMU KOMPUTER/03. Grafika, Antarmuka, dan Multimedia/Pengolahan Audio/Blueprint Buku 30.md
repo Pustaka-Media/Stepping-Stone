@@ -80,7 +80,7 @@
   <h4>Rumus &amp; prosedur</h4><p>1. Ukur jarak antarmonitor dan posisikan kursi pada puncak segitiga sama sisi. 2. Jauhkan tweeter sejajar ketinggian telinga. 3. Gunakan headphone tertutup saat merekam vokal agar suara metronom tidak bocor ke mikrofon. 4. Selalu lakukan cek lintas perangkat (speaker monitor, headphone, ponsel).</p>
   <h4>Contoh &amp; latihan</h4><p>Mencampur lagu bass di kamar kotak kosong membuat pantulan sudut memperkuat 120 Hz secara palsu, sehingga mixer memangkas bass berlebihan dan lagu terdengar tipis saat diputar di mobil. Latihan: hitung posisi titik dengar 38% pada ruangan studio sepanjang 5,0 meter.</p>
   <h4>Batas Cakupan</h4><p>Perancangan konstruksi peredam suara gedung atau arsitektur akustik studio komersial di luar cakupan buku.</p>
-  <h4>Keterkaitan</h4><p>Mendasari kepercayaan telinga saat melakukan balancing (Bab 10) dan evaluasi akhir (Bab 19).</p>
+  <h4>Keterkaitan</h4><p>Mendasari kepercayaan telinga saat melakukan balancing (Bab 8) dan evaluasi QC akhir (Bab 18).</p>
   <h4>Kesalahan umum</h4><p>Mencampur seluruh lagu menggunakan speaker gaming dengan fitur bass boost aktif.</p>
   </details>
   <details>
@@ -116,7 +116,7 @@
   <h4>Tujuan</h4><p>Pembaca memahami kapan merujuk kembali ke Buku 28 (format/loudness) dan Buku 29 (cara kerja filter/kompresor).</p>
   <h4>Poin bahasan</h4><p>Buku 28 menjawab 'bagaimana audio disimpan dan diukur'; Buku 29 menjawab 'bagaimana efek EQ/kompresor bekerja di tingkat sampel'; Buku 30 menjawab 'bagaimana seluruh perangkat tersebut dirangkai menjadi karya musik siap rilis' (Katz, 2015; Zölzer, 2011).</p>
   <h4>Definisi &amp; notasi</h4><p>Integrasi rumpun: Teori Format (28) + Algoritma Efek (29) + Eksekusi Produksi DAW (30).</p>
-  <h4>Rumus &amp; prosedur</h4><p>1. Gunakan pemahaman true peak dan LUFS dari Buku 28 saat mengecek ekspor akhir (Bab 18–19). 2. Gunakan pemahaman phase, crossover, dan attack/release dari Buku 29 saat menyetel EQ dan kompresor (Bab 11–12). 3. Fokuskan perhatian di Buku 30 pada aransemen suara, keseimbangan, emosi, dan ketepatan jadwal rilis.</p>
+  <h4>Rumus &amp; prosedur</h4><p>1. Gunakan pemahaman true peak dan LUFS dari Buku 28 saat mengecek ekspor akhir (Bab 18–19). 2. Gunakan pemahaman phase, crossover, dan attack/release dari Buku 29 saat menyetel EQ dan kompresor (Bab 9–10). 3. Fokuskan perhatian di Buku 30 pada aransemen suara, keseimbangan, emosi, dan ketepatan jadwal rilis.</p>
   <h4>Contoh &amp; latihan</h4><p>Ketika sebuah rekaman drum kehilangan tenaga saat dikompres, pemahaman Buku 29 memandu Anda memperlambat attack ke 25 ms, sementara Buku 30 membimbing keputusan musikal apakah drum tersebut perlu bersaing ketat dengan gitar bass atau memberi ruang bagi vokal. Latihan: tuliskan satu masalah mixing yang memerlukan perpaduan teori Buku 28, 29, dan 30.</p>
   <h4>Batas Cakupan</h4><p>Tidak membahas pemrograman plugin C++/SIMD atau detail bitstream codec Opus/FLAC.</p>
   <h4>Keterkaitan</h4><p>Menutup Bab 1 dan mengantar ke arsitektur DAW pada Bab 2.</p>
@@ -150,7 +150,7 @@
   <h4>Rumus &amp; prosedur</h4><p>1. Gunakan Insert untuk proses pembentuk karakter langsung seperti high-pass filter, de-esser, dan kompresor. 2. Gunakan Send post-fader menuju Aux reverb/delay agar keseimbangan basah-kering tetap proporsional saat fader trek diturunkan. 3. Gunakan Send pre-fader untuk mengatur campuran monitor khusus penyanyi (cue mix).</p>
   <h4>Contoh &amp; latihan</h4><p>Ketika trek gitar akustik dipelankan -4 dB menggunakan fader, reverb yang terhubung melalui Send post-fader otomatis ikut turun proporsional sehingga gitar tidak mendadak terdengar tenggelam di dalam gema. Latihan: sebutkan mengapa efek reverb paralel umumnya selalu diset ke 100% wet di bus Aux.</p>
   <h4>Batas Cakupan</h4><p>Teori matematis penjumlahan dry/wet paralel sudah dibahas di Buku 29.</p>
-  <h4>Keterkaitan</h4><p>Digunakan secara luas pada Bab 12 (kompresi paralel) dan Bab 13 (efek ruang).</p>
+  <h4>Keterkaitan</h4><p>Digunakan secara luas pada Bab 10.D (kompresi paralel) dan Bab 11 (efek ruang).</p>
   <h4>Kesalahan umum</h4><p>Menyalin satu efek reverb yang sama di 15 trek berbeda secara insert sehingga beban CPU melonjak tanpa alasan.</p>
   </details>
   <details>
@@ -215,7 +215,7 @@
   <p><strong>Catatan:</strong> Menjelaskan cara merapikan waktu permainan MIDI tanpa menghapus nyawa musikal dan ayunan ritme alami.</p>
   <p><strong>Brief:</strong></p>
   <h4>Tujuan</h4><p>Pembaca mampu menggunakan strength quantization 50–80%, swing percentage, dan variasi velocity mikro.</p>
-  <h4>Poin bahasan</h4><p>Hard quantize 100% membuat ketukan terasa mekanis; partial quantize menarik nada mendekati grid tanpa menguncinya penuh; offset mikro-timing (beberapa ms di belakang/depan ketukan) menciptakan nuansa santai atau tergesa (laid-back vs rushing) (Katz, 2015).</p>
+  <h4>Poin bahasan</h4><p>Hard quantize 100% membuat ketukan terasa mekanis; partial quantize menarik nada mendekati grid tanpa menguncinya penuh; offset mikro-timing (beberapa ms di belakang/depan ketukan) menciptakan nuansa santai atau tergesa (laid-back vs rushing) (Senior, 2022).</p>
   <h4>Definisi &amp; notasi</h4><p>Pada resolusi 960 PPQ (pulses per quarter note), pergeseran 20 tick pada 120 BPM setara ≈ 10,4 ms.</p>
   <h4>Rumus &amp; prosedur</h4><p>1. Tentukan apakah genre musik memang menuntut grid mekanis sempurna (misalnya EDM) atau bernapas alami (funk, pop, jazz). 2. Untuk musik organik, gunakan kuantisasi kekuatan 60–75% bukan 100%. 3. Terapkan swing 54–62% pada pola hi-hat 1/16 agar berayun. 4. Variasikan velocity ketukan lemah agar aksen alami tetap hidup.</p>
   <h4>Contoh &amp; latihan</h4><p>Pada pola hi-hat 1/16 musik hip-hop, menggeser ketukan genap sekitar 15 ms ke belakang dan menurunkan velocity-nya dari 100 menjadi 65 langsung mengubah ketukan datar menjadi groovy dan nyaman diikuti tubuh. Latihan: hitung panjang satu nada seperempat (1 beat) dalam milidetik pada tempo 120 BPM.</p>
@@ -241,12 +241,12 @@
   <p><strong>Catatan:</strong> Membahas cara menggabungkan beberapa tekstur suara (layer) agar saling mengisi ruang frekuensi, bukan saling bertabrakan.</p>
   <p><strong>Brief:</strong></p>
   <h4>Tujuan</h4><p>Pembaca mampu menyusun aransemen berlapis yang memisahkan peran bass, body, attack, dan air.</p>
-  <h4>Poin bahasan</h4><p>Prinsip pembagian oktaf dan timbre: satu layer menyumbang energi dasar, satu layer memberi karakter serangan (attack), satu layer mengisi ruang lebar stereo; pencegahan penumpukan lumpur di 200–400 Hz (Katz, 2015).</p>
+  <h4>Poin bahasan</h4><p>Prinsip pembagian oktaf dan timbre: satu layer menyumbang energi dasar, satu layer memberi karakter serangan (attack), satu layer mengisi ruang lebar stereo; pencegahan penumpukan lumpur di 200–400 Hz (Senior, 2022).</p>
   <h4>Definisi &amp; notasi</h4><p>Contoh pembagian triad synth: Pad lebar (300 Hz–3 kHz), Sub bass mono (40–100 Hz), Pluck transien (2–8 kHz).</p>
   <h4>Rumus &amp; prosedur</h4><p>1. Tentukan fungsi musikal unik setiap layer baru sebelum menambahkannya. 2. Jika dua suara mengisi rentang frekuensi dan oktaf identik, geser salah satunya satu oktaf atau ganti warna suaranya. 3. Matikan (mute) satu per satu untuk memastikan apakah layer tersebut benar-benar memperkaya lagu. 4. Bersihkan frekuensi tak perlu lewat filter HPF/LPF dasar.</p>
   <h4>Contoh &amp; latihan</h4><p>Memadukan piano akustik lembut dengan suara electric piano hangat di oktaf yang sama sering membuat suara keruh di 250 Hz. Menggeser electric piano satu oktaf lebih tinggi dan sedikit melebarkannya ke stereo langsung menciptakan kilau elegan. Latihan: susun ide 3 layer berbeda untuk suara synth lead utama.</p>
   <h4>Batas Cakupan</h4><p>Teori orkestrasi simfoni klasik dibahas dalam literatur teori musik.</p>
-  <h4>Keterkaitan</h4><p>Menghindari beban EQ korektif berlebihan saat tahap mixing di Bab 11.</p>
+  <h4>Keterkaitan</h4><p>Menghindari beban EQ korektif berlebihan saat tahap mixing di Bab 9.</p>
   <h4>Kesalahan umum</h4><p>Menumpuk 8 preset synth besar yang masing-masing memakai reverb bawaan sehingga lagu kehilangan fokus.</p>
   </details>
   <details>
@@ -254,7 +254,7 @@
   <p><strong>Catatan:</strong> Menjelaskan kapan data MIDI dan plugin instrumen virtual harus dirender menjadi berkas WAV permanen sebelum lanjut ke mixing.</p>
   <p><strong>Brief:</strong></p>
   <h4>Tujuan</h4><p>Pembaca mampu membekukan trek berat untuk menghemat CPU sekaligus menjaga arsip proyek tetap aman lintas tahun.</p>
-  <h4>Poin bahasan</h4><p>Freeze (sementara, mudah dikembalikan); Bounce-in-Place (mencetak menjadi audio WAV 24-bit/32-bit float); mematikan efek ruang bawaan plugin saat bounce agar dapat diolah terpadu saat mixing (Katz, 2015).</p>
+  <h4>Poin bahasan</h4><p>Freeze (sementara, mudah dikembalikan); Bounce-in-Place (mencetak menjadi audio WAV 24-bit/32-bit float); mematikan efek ruang bawaan plugin saat bounce agar dapat diolah terpadu saat mixing (Senior, 2022).</p>
   <h4>Definisi &amp; notasi</h4><p>Aturan keselamatan: simpan versi MIDI nonaktif (muted/hidden) sebagai cadangan sebelum menghapus atau mengunci audio.</p>
   <h4>Rumus &amp; prosedur</h4><p>1. Matikan sementara reverb/delay bawaan instrumen virtual bila ingin memakai bus ruang bersama saat mixing. 2. Render tiap elemen drum/synth ke berkas WAV tersendiri dengan ruang kepala aman di bawah -6 dBFS. 3. Periksa kembali agar ujung ekor nada terakhir tidak terpotong (beri tambahan 1–2 bar ekor). 4. Arsipkan trek MIDI aslinya dalam status nonaktif.</p>
   <h4>Contoh &amp; latihan</h4><p>Proyek yang dirender ke berkas WAV tetap dapat dibuka dengan suara persis sama 10 tahun ke depan meski plugin instrumen virtual versi lama sudah tidak kompatibel dengan sistem operasi baru. Latihan: sebutkan satu keunggulan teknis melakukan mixing memakai berkas WAV dibandingkan membiarkan 30 plugin MIDI aktif.</p>
@@ -272,7 +272,7 @@
   <p><strong>Catatan:</strong> Membandingkan prinsip transduser ketiga keluarga mikrofon utama beserta aplikasi idealnya di studio.</p>
   <p><strong>Brief:</strong></p>
   <h4>Tujuan</h4><p>Pembaca mampu memilih mikrofon tepat untuk vokal intim, amplifier gitar keras, hingga overhead drum.</p>
-  <h4>Poin bahasan</h4><p>Dinamik (moving coil): tahan tekanan suara tinggi (SPL), respons transien sedikit tumpul, bagus untuk kick/snare/amp gitar; Kondensor: sensitif, respons frekuensi tinggi lebar, wajib daya phantom +48V, ideal untuk vokal dan gitar akustik; Ribbon: pola figure-8 alami, karakter atas halus hangat (Katz, 2015).</p>
+  <h4>Poin bahasan</h4><p>Dinamik (moving coil): tahan tekanan suara tinggi (SPL), respons transien sedikit tumpul, bagus untuk kick/snare/amp gitar; Kondensor: sensitif, respons frekuensi tinggi lebar, wajib daya phantom +48V, ideal untuk vokal dan gitar akustik; Ribbon: pola figure-8 alami, karakter atas halus hangat (Senior, 2022).</p>
   <h4>Definisi &amp; notasi</h4><p>Kondensor membutuhkan daya phantom +48V; ribbon pasif lawas rentan rusak bila terkena +48V yang salah sambung.</p>
   <h4>Rumus &amp; prosedur</h4><p>1. Kenali sumber suara (kekerasan SPL dan kekayaan detail treble). 2. Gunakan kondensor diafragma besar untuk vokal utama di ruang kedap. 3. Gunakan dinamik bila ruangan kurang terawat akustiknya atau suara sangat keras. 4. Pastikan daya +48V mati saat memasang/mencabut kabel XLR untuk mencegah lonjakan tegangan.</p>
   <h4>Contoh &amp; latihan</h4><p>Merekam vokal di kamar tidur tanpa perawatan akustik memakai kondensor super sensitif sering menangkap gema tembok dan deru kendaraan luar. Beralih ke mikrofon dinamik siaran yang dekat dengan mulut justru menghasilkan vokal jauh lebih kering dan siap mixing. Latihan: sebutkan dua instrumen yang paling cocok memakai kondensor diafragma kecil.</p>
@@ -285,7 +285,7 @@
   <p><strong>Catatan:</strong> Menguraikan arah kepekaan mikrofon (omnidirectional, cardioid, figure-8) serta lonjakan bass saat sumber terlalu dekat.</p>
   <p><strong>Brief:</strong></p>
   <h4>Tujuan</h4><p>Pembaca mampu memanfaatkan titik tolak suara (null point) pola polar untuk menolak bocoran suara instrumen lain.</p>
-  <h4>Poin bahasan</h4><p>Omnidirectional (menangkap 360 derajat, bebas proximity effect); Cardioid (menolak suara dari belakang 180 derajat); Figure-8 (menangkap depan-belakang, menolak penuh dari samping 90 derajat); Proximity effect menaikkan respons bass drastis di bawah 10–15 cm pada mikrofon terarah (Katz, 2015).</p>
+  <h4>Poin bahasan</h4><p>Omnidirectional (menangkap 360 derajat, bebas proximity effect); Cardioid (menolak suara dari belakang 180 derajat); Figure-8 (menangkap depan-belakang, menolak penuh dari samping 90 derajat); Proximity effect menaikkan respons bass drastis di bawah 10–15 cm pada mikrofon terarah (Senior, 2022).</p>
   <h4>Definisi &amp; notasi</h4><p>Titik mati penolakan maksimum: cardioid di 180°, supercardioid di ±126°, figure-8 di 90° dan 270°.</p>
   <h4>Rumus &amp; prosedur</h4><p>1. Arahkan bagian belakang mikrofon cardioid (atau sisi samping figure-8) ke arah sumber kebocoran seperti kipas atau gitar lain. 2. Manfaatkan proximity effect untuk mempertebal suara narator bertipe tipis. 3. Jika vokal terdengar terlalu mendengung, mundurkan posisi 10–20 cm sambil menjaga pop filter terpasang. 4. Gunakan pola omni pada ruangan besar yang berbunyi merdu.</p>
   <h4>Contoh &amp; latihan</h4><p>Saat merekam penyanyi yang sekaligus bermain gitar akustik, menggunakan dua mikrofon figure-8 yang diarahkan tegak lurus satu sama lain menempatkan vokal tepat di titik mati mikrofon gitar dan sebaliknya, menghasilkan isolasi mengejutkan tanpa sekat. Latihan: jelaskan mengapa mikrofon omnidirectional tidak mengalami proximity effect.</p>
@@ -298,7 +298,7 @@
   <p><strong>Catatan:</strong> Menjelaskan langkah fisik sederhana untuk mencegah kerusakan rekaman oleh embusan udara huruf letup dan getaran lantai.</p>
   <p><strong>Brief:</strong></p>
   <h4>Tujuan</h4><p>Pembaca mampu memasang pop filter dan shock mount dengan jarak efektif sebelum merekam vokal.</p>
-  <h4>Poin bahasan</h4><p>Plosif huruf 'p', 'b', 't' mengirimkan tekanan udara berkecepatan tinggi di bawah 100 Hz; pop filter nilon/logam menyebarkan energi udara; shock mount karet memutus transmisi getaran langkah kaki dari penyangga mikrofon (Katz, 2015).</p>
+  <h4>Poin bahasan</h4><p>Plosif huruf 'p', 'b', 't' mengirimkan tekanan udara berkecepatan tinggi di bawah 100 Hz; pop filter nilon/logam menyebarkan energi udara; shock mount karet memutus transmisi getaran langkah kaki dari penyangga mikrofon (Senior, 2022).</p>
   <h4>Definisi &amp; notasi</h4><p>Jarak kerja klasik vokal: mulut → 5–10 cm pop filter → 5–10 cm kapsul mikrofon (total sekitar 15–20 cm).</p>
   <h4>Rumus &amp; prosedur</h4><p>1. Pasang shock mount dan pastikan kabel XLR tidak ditarik tegang ke lantai. 2. Letakkan pop filter sekitar sejengkal di depan kapsul mikrofon. 3. Bila penyanyi tetap sering menghasilkan letupan, miringkan sedikit sumbu mikrofon menghadap sudut mulut alih-alih lurus ke depan bibir. 4. Gunakan headphone untuk mengecek kebisingan lantai sebelum menekan rekam.</p>
   <h4>Contoh &amp; latihan</h4><p>Menghapus letupan udara plosif 'P' ekstrem saat mixing sangat sulit dan sering mengorbankan kehangatan nada dasar vokal. Lima menit menyetel jarak pop filter di awal menyelamatkan berjam-jam waktu editing. Latihan: sebutkan perbedaan hasil saat merekam memakai pop filter jaring kain versus logam berlubang.</p>
@@ -316,7 +316,7 @@
   <h4>Rumus &amp; prosedur</h4><p>1. Minta penyanyi atau musisi memainkan bagian paling keras dari lagu (bukan hanya latihan pelan). 2. Naikkan gain preamp secara bertahap hingga meter DAW rata-rata di -18 hingga -12 dBFS dan puncak terkuat di sekitar -6 dBFS. 3. Pastikan indikator lampu merah clip tidak pernah menyala sekali pun. 4. Bila terjadi clipping analog atau ADC, ulangi rekaman.</p>
   <h4>Contoh &amp; latihan</h4><p>Sinyal 24-bit yang direkam pada puncak -10 dBFS masih memiliki sisa rentang dinamis lebih dari 130 dB terhadap lantai kuantisasi—jauh melampaui kemampuan lantai noise mikrofon itu sendiri. Jadi mengejar puncak -0,5 dBFS saat tracking hanya mengundang bencana. Latihan: hitung selisih ruang kepala aman bila sinyal memuncak di -8 dBFS.</p>
   <h4>Batas Cakupan</h4><p>Teori kuantisasi SNR 6,02B + 1,76 sudah dibahas lengkap di Buku 28.</p>
-  <h4>Keterkaitan</h4><p>Meneruskan prinsip gain staging yang sama ke tahap mixing di Bab 10.</p>
+  <h4>Keterkaitan</h4><p>Meneruskan prinsip gain staging yang sama ke tahap mixing di Bab 8.</p>
   <h4>Kesalahan umum</h4><p>Merekam semua trek mepet di -0,5 dBFS dengan anggapan semakin keras rekaman semakin bagus kualitasnya.</p>
   </details>
   <details>
@@ -324,7 +324,7 @@
   <p><strong>Catatan:</strong> Menjelaskan cara meracik campuran headphone penyanyi agar performa rekaman keluar maksimal dan percaya diri.</p>
   <p><strong>Brief:</strong></p>
   <h4>Tujuan</h4><p>Pembaca mampu menyiapkan cue mix berlatensi nol dengan sedikit reverb pemantauan tanpa ikut terekam.</p>
-  <h4>Poin bahasan</h4><p>Pemantauan nyaman membantu intonasi penyanyi; penambahan reverb ringan khusus di headphone (bukan terekam ke berkas WAV); penyeimbangan volume klik metronom agar tidak bocor ke mikrofon (Katz, 2015).</p>
+  <h4>Poin bahasan</h4><p>Pemantauan nyaman membantu intonasi penyanyi; penambahan reverb ringan khusus di headphone (bukan terekam ke berkas WAV); penyeimbangan volume klik metronom agar tidak bocor ke mikrofon (Senior, 2022).</p>
   <h4>Definisi &amp; notasi</h4><p>Prinsip utama: sinyal kering (dry) direkam ke disk, sedangkan reverb nyaman hanya dikirim ke telinga penyanyi.</p>
   <h4>Rumus &amp; prosedur</h4><p>1. Buat jalur Aux reverb pemantauan khusus ke headphone penyanyi. 2. Pastikan vokal terdengar sedikit di atas musik latar agar penyanyi tidak memaksa berteriak. 3. Kurangi volume metronom pada bagian lagu yang sunyi agar tidak tertangkap kapsul mikrofon kondensor. 4. Tanyakan langsung apakah penyanyi lebih nyaman membuka satu sisi headphone.</p>
   <h4>Contoh &amp; latihan</h4><p>Penyanyi yang mendengar suaranya terlalu pelan dan kering di headphone sering memaksakan tenggorokan dan bernyanyi sedikit sumbang (flat). Memberi sedikit gema hangat serta keseimbangan volume nyaman sering langsung mengangkat mutu vokal secara drastis. Latihan: sebutkan mengapa efek kompresor berat tidak disarankan di jalur cue mix penyanyi saat tracking.</p>
@@ -342,7 +342,7 @@
   <p><strong>Catatan:</strong> Membahas teknik jarak, penyelarasan ekspresi, dan perekaman beberapa take utuh untuk kebutuhan comping.</p>
   <p><strong>Brief:</strong></p>
   <h4>Tujuan</h4><p>Pembaca mampu merekam 4–6 take vokal konsisten dengan konsistensi warna timbre antar-take.</p>
-  <h4>Poin bahasan</h4><p>Pengaturan jarak tetap 15–20 cm; hindari perpindahan posisi tubuh saat berpindah dari bait ke reff; pencatatan nama tiap take secara rapi; teknik doubling vokal chorus dan harmoni (Katz, 2015).</p>
+  <h4>Poin bahasan</h4><p>Pengaturan jarak tetap 15–20 cm; hindari perpindahan posisi tubuh saat berpindah dari bait ke reff; pencatatan nama tiap take secara rapi; teknik doubling vokal chorus dan harmoni (Senior, 2022).</p>
   <h4>Definisi &amp; notasi</h4><p>Minimal 3–5 take utuh (full passes) ditambah rekaman terfokus untuk kalimat klimaks yang sulit.</p>
   <h4>Rumus &amp; prosedur</h4><p>1. Lakukan uji suara pada nada terendah dan tertinggi lagu untuk mengunci gain preamp. 2. Rekam minimal 3 take penuh dari awal hingga akhir untuk menjaga alur emosi. 3. Lakukan pengambilan ulang khusus per bagian (punch-in) untuk frasa kurang pas. 4. Beri tanda warna atau penanda bagian pada tiap take terbaik.</p>
   <h4>Contoh &amp; latihan</h4><p>Vokal doubling untuk bagian reff tidak boleh dibuat dengan hanya menyalin trek yang sama lalu menggesernya sedikit (yang memicu comb filtering), melainkan harus benar-benar dinyanyikan ulang dua kali secara terpisah untuk menghasilkan lebar stereo alami. Latihan: jelaskan efek buruk jika penyanyi mendongak atau mundur setengah meter saat mencapai nada tinggi.</p>
@@ -355,7 +355,7 @@
   <p><strong>Catatan:</strong> Memetakan titik manis (sweet spot) penempatan mikrofon untuk sumber berdawai paling populer.</p>
   <p><strong>Brief:</strong></p>
   <h4>Tujuan</h4><p>Pembaca mampu menghindari suara boomy berlebihan dari lubang suara gitar akustik.</p>
-  <h4>Poin bahasan</h4><p>Gitar akustik: arahkan mikrofon ke fret ke-12 berjarak 20–30 cm (hindari langsung di depan lubang suara yang mendengung di 100 Hz); Bass: sinyal DI bersih digabung mikrofon amp; Amp gitar: pergeseran posisi dari tengah kerucut (bright) ke tepi kerucut (warm) (Katz, 2015).</p>
+  <h4>Poin bahasan</h4><p>Gitar akustik: arahkan mikrofon ke fret ke-12 berjarak 20–30 cm (hindari langsung di depan lubang suara yang mendengung di 100 Hz); Bass: sinyal DI bersih digabung mikrofon amp; Amp gitar: pergeseran posisi dari tengah kerucut (bright) ke tepi kerucut (warm) (Senior, 2022).</p>
   <h4>Definisi &amp; notasi</h4><p>Aturan jarak aman multi-mikrofon 3:1: jarak antara dua mikrofon minimal 3 kali jarak mikrofon ke sumber suara.</p>
   <h4>Rumus &amp; prosedur</h4><p>1. Untuk gitar akustik, mulailah dengan kondensor diafragma kecil mengarah ke fret 12. 2. Geser sedikit mendekati bodi jika butuh kehangatan atau menjauh ke arah headstock jika butuh kilau jernih. 3. Rekam gitar bass lewat DI box aktif agar nada sub-bass tetap terkontrol rapi sekaligus sinyal amp jika ada. 4. Untuk amp gitar listrik, uji rekaman beberapa posisi dari tengah ke tepi speaker lalu pilih suara paling pas tanpa EQ berat.</p>
   <h4>Contoh &amp; latihan</h4><p>Menaruh mikrofon tepat di depan lubang suara gitar akustik hampir selalu menghasilkan ledakan frekuensi rendah 90–120 Hz yang sulit dibersihkan saat mixing. Menggesernya ke fret 12 langsung menghasilkan keseimbangan senar dan kayu alami. Latihan: hitung jarak minimum antara dua mikrofon yang masing-masing diletakkan 20 cm dari dua sumber berbeda menurut aturan 3:1.</p>
@@ -381,7 +381,7 @@
   <p><strong>Catatan:</strong> Menguraikan strategi dasar penangkapan drum akustik mulai dari overhead hingga close mic kick, snare, dan tom.</p>
   <p><strong>Brief:</strong></p>
   <h4>Tujuan</h4><p>Pembaca mampu memastikan jarak kedua overhead sama persis ke titik tengah snare drum.</p>
-  <h4>Poin bahasan</h4><p>Overhead sebagai gambar utama seluruh kit (bukan sekadar simbal); close mic untuk ketegasan dan kontrol (kick in/out, snare top/bottom, tom); pemeriksaan polaritas snare bottom yang menghadap berlawanan dari snare top (Katz, 2015).</p>
+  <h4>Poin bahasan</h4><p>Overhead sebagai gambar utama seluruh kit (bukan sekadar simbal); close mic untuk ketegasan dan kontrol (kick in/out, snare top/bottom, tom); pemeriksaan polaritas snare bottom yang menghadap berlawanan dari snare top (Senior, 2022).</p>
   <h4>Definisi &amp; notasi</h4><p>Toleransi jarak kedua overhead ke pusat snare drum ≤ 1 cm (selisih waktu di bawah 0,03 ms).</p>
   <h4>Rumus &amp; prosedur</h4><p>1. Ukur jarak kedua mikrofon overhead ke pusat permukaan snare menggunakan tali atau kabel pengukur. 2. Dengarkan overhead sendiri lebih dulu hingga kit terasa seimbang dan alami. 3. Nyalakan mikrofon close mic satu per satu sambil mengecek tombol pembalik polaritas (ø). 4. Balik polaritas mikrofon snare bottom jika suaranya menipiskan pukulan snare top.</p>
   <h4>Contoh &amp; latihan</h4><p>Jika mikrofon snare bawah tidak dibalik polaritasnya terhadap snare atas, gerakan turun kulit drum mendorong udara menjauh dari satu kapsul dan mendekati kapsul lainnya sehingga energi 200 Hz saling meniadakan dan snare terdengar tipis. Latihan: sebutkan alasan mengapa kick drum tetap memiliki suara penuh saat direkam hanya memakai satu overhead di depan drummer.</p>
@@ -394,7 +394,7 @@
   <p><strong>Catatan:</strong> Menyusun daftar periksa teknis sebelum dan sesudah sesi rekaman agar berkas kolaborasi antar musisi jarak jauh tetap sinkron.</p>
   <p><strong>Brief:</strong></p>
   <h4>Tujuan</h4><p>Pembaca mampu menyiapkan paket referensi guide track, tempo map, dan spesifikasi file wajib bagi musisi sesi jarak jauh.</p>
-  <h4>Poin bahasan</h4><p>Pengiriman guide track klik + instrumental stereo berformat seragam (24-bit/48 kHz); penandaan hitungan awal (count-in 1–2 bar); penerimaan berkas kering mono WAV dari titik awal 00:00 (time-aligned) tanpa efek ruang (Katz, 2015).</p>
+  <h4>Poin bahasan</h4><p>Pengiriman guide track klik + instrumental stereo berformat seragam (24-bit/48 kHz); penandaan hitungan awal (count-in 1–2 bar); penerimaan berkas kering mono WAV dari titik awal 00:00 (time-aligned) tanpa efek ruang (Senior, 2022).</p>
   <h4>Definisi &amp; notasi</h4><p>Seluruh berkas kiriman wajib dimulai dari bar 1 beat 1 (posisi 0:00:00) agar langsung sejajar saat diseret ke DAW.</p>
   <h4>Rumus &amp; prosedur</h4><p>1. Ekspor backing track lengkap dengan klik metronom pada satu laju sampling baku (misalnya 48 kHz). 2. Sertakan catatan BPM, nada dasar, dan struktur lagu. 3. Minta musisi remote merekam kering (raw WAV 24-bit) tanpa kompresor atau reverb berat. 4. Verifikasi berkas yang diterima segera sebelum membongkar peralatan studio.</p>
   <h4>Contoh &amp; latihan</h4><p>Seorang pemain bass jarak jauh yang mengirim berkas MP3 mulai dari tengah lagu memaksa produser membuang waktu menebak posisi sinkronisasinya dan menurunkan mutu suara. Meminta WAV 24-bit mulai tepat dari bar 1 beat 1 membuat proses impor tuntas dalam hitungan detik. Latihan: tulis satu kalimat instruksi teknis yang jelas untuk dikirimkan kepada gitaris sesi jarak jauh.</p>
@@ -412,12 +412,12 @@
   <p><strong>Catatan:</strong> Menjelaskan cara memotong serta menyambung fragmen audio tanpa menciptakan bunyi klik atau letupan digital.</p>
   <p><strong>Brief:</strong></p>
   <h4>Tujuan</h4><p>Pembaca mampu menerapkan fade-in, fade-out, dan crossfade pendek di seluruh sambungan edit.</p>
-  <h4>Poin bahasan</h4><p>Titik potong wajib di dekat zero-crossing (amplitudo nol); penggunaan crossfade pendek (5–20 ms) menyamarkan sambungan gelombang; pembersihan jeda hening dari bunyi napas berlebih, gesekan kursi, atau desis amp (Katz, 2015).</p>
+  <h4>Poin bahasan</h4><p>Titik potong wajib di dekat zero-crossing (amplitudo nol); penggunaan crossfade pendek (5–20 ms) menyamarkan sambungan gelombang; pembersihan jeda hening dari bunyi napas berlebih, gesekan kursi, atau desis amp (Senior, 2018).</p>
   <h4>Definisi &amp; notasi</h4><p>Durasi crossfade vokal/instrumen standar: 5–20 ms (cukup panjang mencegah klik, cukup pendek menjaga kontinuitas).</p>
   <h4>Rumus &amp; prosedur</h4><p>1. Perbesar tampilan gelombang suara (zoom in) hingga batas klik terlihat jelas. 2. Potong bagian hening antar-kalimat sambil membiarkan ujung ekor alami huruf konsonan dan napas penting tetap utuh. 3. Tambahkan fade-in/out 5–10 ms pada tiap tepi klip. 4. Berikan crossfade otomatis pada setiap titik sambungan dua take.</p>
   <h4>Contoh &amp; latihan</h4><p>Sambungan edit vokal di tengah nada panjang yang tidak diberi crossfade sering menimbulkan bunyi letupan kecil (pop) karena lompatan amplitudo seketika dari +0,3 ke -0,2 dalam satu sampel. Crossfade 10 ms langsung melenyapkan lonjakan tersebut. Latihan: jelaskan mengapa memotong seluruh bunyi napas penyanyi hingga hening mutlak kadang membuat lagu terdengar buatan.</p>
   <h4>Batas Cakupan</h4><p>Konsep matematis zero-crossing loop juga telah dijelaskan pada Buku 28 Bab 18.</p>
-  <h4>Keterkaitan</h4><p>Menjadi keterampilan higienisasi wajib sebelum mixing Bab 10.</p>
+  <h4>Keterkaitan</h4><p>Menjadi keterampilan higienisasi wajib sebelum mixing Bab 8.</p>
   <h4>Kesalahan umum</h4><p>Memotong seluruh trek vokal secara membabi buta menggunakan preset noise gate atau pemotongan tajam hingga huruf 's' dan 't' terakhir hilang.</p>
   </details>
   <details>
@@ -425,7 +425,7 @@
   <p><strong>Catatan:</strong> Memaparkan strategi menggabungkan kalimat atau suku kata terkuat dari beberapa take utuh menjadi satu performa utama yang utuh dan penuh jiwa.</p>
   <p><strong>Brief:</strong></p>
   <h4>Tujuan</h4><p>Pembaca mampu memilih frasa terbaik berdasarkan emosi, intonasi, dan ketepatan ritme tanpa terdengar terpotong-potong.</p>
-  <h4>Poin bahasan</h4><p>Prioritas pemilihan: 1) emosi dan artikulasi, 2) ketepatan waktu/groove, 3) kemurnian nada/pitch; menjaga konsistensi jarak mikrofon dan warna suara antar-take yang disambung (Katz, 2015).</p>
+  <h4>Poin bahasan</h4><p>Prioritas pemilihan: 1) emosi dan artikulasi, 2) ketepatan waktu/groove, 3) kemurnian nada/pitch; menjaga konsistensi jarak mikrofon dan warna suara antar-take yang disambung (Senior, 2018).</p>
   <h4>Definisi &amp; notasi</h4><p>Pemilihan frasa per kalimat utuh lebih alami daripada menyambung per satu huruf.</p>
   <h4>Rumus &amp; prosedur</h4><p>1. Susun seluruh take vokal (Take 1–5) pada lajur playlist/lane sejajar. 2. Dengarkan frasa demi frasa dan tandai bagian dengan energi emosional paling hidup. 3. Periksa mulusnya sambungan crossfade pada perubahan take dan pastikan warna suara tidak melompat. 4. Duplikasi hasil comp lalu kunci (consolidate/flatten) menjadi satu klip vokal utama.</p>
   <h4>Contoh &amp; latihan</h4><p>Ketika sebuah kata pada Take 3 dinyanyikan sedikit kurang tepat nada tetapi penuh penghayatan emosional sementara Take 1 sangat akurat namun kaku, penyanyi umumnya terdengar lebih menyentuh bila Take 3 dipilih dan sedikit diperhalus intonasinya. Latihan: sebutkan dua tanda visual atau pendengaran yang menunjukkan sambungan comp kurang rapi.</p>
@@ -438,12 +438,12 @@
   <p><strong>Catatan:</strong> Menguraikan teknik meratakan lonjakan dan penurunan volume antar suku kata langsung pada klip sebelum vokal menyentuh kompresor.</p>
   <p><strong>Brief:</strong></p>
   <h4>Tujuan</h4><p>Pembaca mampu menggunakan clip gain untuk membantu kompresor bekerja lebih lembut dan alami.</p>
-  <h4>Poin bahasan</h4><p>Clip gain (pre-fader region gain) menaikkan frasa bisikan +4 dB atau menurunkan teriakan -5 dB secara bedah; meringankan kerja kompresor sehingga noise floor dan pumping tetap rendah (Katz, 2015).</p>
+  <h4>Poin bahasan</h4><p>Clip gain (pre-fader region gain) menaikkan frasa bisikan +4 dB atau menurunkan teriakan -5 dB secara bedah; meringankan kerja kompresor sehingga noise floor dan pumping tetap rendah (Senior, 2018).</p>
   <h4>Definisi &amp; notasi</h4><p>Target rentang clip gain awal: membawa seluruh kalimat agar bervariasi halus di sekitar ±3 hingga ±6 dB sebelum kompresor.</p>
   <h4>Rumus &amp; prosedur</h4><p>1. Pindai visual gelombang suara vokal atau bass untuk mencari kata yang mendadak terlalu kecil atau terlalu meledak. 2. Potong batas kata tersebut dan tarik pegangan clip gain naik/turun secukupnya. 3. Terapkan crossfade kecil di kedua tepinya. 4. Pastikan bunyi konsonan 's'/'f' tidak ikut diangkat berlebihan.</p>
   <h4>Contoh &amp; latihan</h4><p>Dengan menurunkan puncak satu kata teriakan sebesar -6 dB memakai clip gain terlebih dahulu, kompresor di belakangnya tidak lagi terpaksa menekan keras -10 dB hanya gara-gara satu kata, sehingga sisa seluruh bait tetap bernapas natural. Latihan: jelaskan perbedaan urutan efek antara mengubah Clip Gain dibandingkan menggeser Fader trek.</p>
-  <h4>Batas Cakupan</h4><p>Pengendalian dinamika pasca-kompresi dilakukan melalui otomatisasi fader di Bab 14.</p>
-  <h4>Keterkaitan</h4><p>Menjadi jembatan terbaik menuju pemakaian kompresor transparan di Bab 12.</p>
+  <h4>Batas Cakupan</h4><p>Pengendalian dinamika pasca-kompresi dilakukan melalui otomatisasi fader di Bab 13.</p>
+  <h4>Keterkaitan</h4><p>Menjadi jembatan terbaik menuju pemakaian kompresor transparan di Bab 10.</p>
   <h4>Kesalahan umum</h4><p>Mengandalkan satu kompresor ber-rasio ekstrem 10:1 untuk meratakan selisih volume vokal 20 dB.</p>
   </details>
   <details>
@@ -451,12 +451,12 @@
   <p><strong>Catatan:</strong> Menjelaskan cara merapikan tempo permainan gitar, bass, dan drum akustik tanpa merusak hubungan fase antarmikrofon.</p>
   <p><strong>Brief:</strong></p>
   <h4>Tujuan</h4><p>Pembaca mampu mengelompokkan seluruh trek drum (phase-locked group) saat melakukan slice dan kuantisasi waktu.</p>
-  <h4>Poin bahasan</h4><p>Semua trek drum (kick, snare, tom, overhead, room) wajib dipotong dan digeser bersamaan secara presisi agar hubungan fase asli tetap terjaga; menghindari peregangan waktu berlebihan pada simbal yang memicu artefak air/phasing (Katz, 2015).</p>
+  <h4>Poin bahasan</h4><p>Semua trek drum (kick, snare, tom, overhead, room) wajib dipotong dan digeser bersamaan secara presisi agar hubungan fase asli tetap terjaga; menghindari peregangan waktu berlebihan pada simbal yang memicu artefak air/phasing (Senior, 2018).</p>
   <h4>Definisi &amp; notasi</h4><p>Syarat wajib: seluruh trek drum multi-mikrofon tergabung dalam satu Group Edit Phase-Locked sebelum melakukan pemotongan.</p>
   <h4>Rumus &amp; prosedur</h4><p>1. Aktifkan grup fase terkunci pada seluruh kanal drum. 2. Letakkan penanda transient berdasarkan elemen terpenting (kick dan snare). 3. Geser sedikit ketukan yang terlalu meleset menggunakan algoritma slip-edit atau warping khusus drum. 4. Selalu dengarkan overhead dan simbal untuk memastikan tidak ada artefak berdesis akibat peregangan.</p>
   <h4>Contoh &amp; latihan</h4><p>Jika seorang editor menggeser ketukan snare pada mikrofon close mic saja tanpa ikut menggeser trek overhead, bunyi snare langsung terbelah menjadi dua ketukan beriringan dan kehilangan bobot bass. Latihan: sebutkan mengapa teknik slip-edit + crossfade sering terdengar lebih bersih daripada time-stretching otomatis untuk drum akustik.</p>
   <h4>Batas Cakupan</h4><p>Prinsip matematis algoritma time-stretching Phase Vocoder telah diuraikan di Buku 29 Bab 17.</p>
-  <h4>Keterkaitan</h4><p>Menjamin fondasi ritme lagu solid sebelum masuk ke balancing Bab 10.</p>
+  <h4>Keterkaitan</h4><p>Menjamin fondasi ritme lagu solid sebelum masuk ke balancing Bab 8.</p>
   <h4>Kesalahan umum</h4><p>Menggunakan algoritma warping vokal untuk meregangkan seluruh multi-trek drum akustik.</p>
   </details>
   <details>
@@ -464,7 +464,7 @@
   <p><strong>Catatan:</strong> Membahas penggunaan koreksi intonasi (manual graphical editing vs real-time auto-tune) secara proporsional sesuai genre.</p>
   <p><strong>Brief:</strong></p>
   <h4>Tujuan</h4><p>Pembaca mampu mengatur parameter retune speed, transition, dan preservasi vibrato agar vokal tetap terdengar manusiawi.</p>
-  <h4>Poin bahasan</h4><p>Mode grafis manual (misalnya Melodyne/VariAudio) untuk presisi transparan per nada; mode otomatis real-time dengan retune speed lambat (alami) versus cepat (efek robot kreatif); menjaga vibrato dan serangan alami awal suku kata (Katz, 2015).</p>
+  <h4>Poin bahasan</h4><p>Mode grafis manual (misalnya Melodyne/VariAudio) untuk presisi transparan per nada; mode otomatis real-time dengan retune speed lambat (alami) versus cepat (efek robot kreatif); menjaga vibrato dan serangan alami awal suku kata (Senior, 2018).</p>
   <h4>Definisi &amp; notasi</h4><p>Aturan transparan: koreksi hanya nada yang meleset lebih dari 15–20 cent dan biarkan drift pitch awal konsonan tetap asli.</p>
   <h4>Rumus &amp; prosedur</h4><p>1. Verifikasi nada dasar dan tangga nada lagu secara tepat sebelum memulai. 2. Perbaiki nada yang jelas terdengar sumbang secara manual terlebih dahulu. 3. Jika memakai koreksi otomatis lembut, setel retune speed di kisaran 40–100 ms agar transisi antar nada tetap luwes. 4. Matikan koreksi pada napas dan nada meluncur ekspresif (scoop/fall).</p>
   <h4>Contoh &amp; latihan</h4><p>Pada lagu balada akustik, memaksa retune speed 0 ms melenyapkan seluruh getaran hangat alami suara penyanyi dan menciptakan kesan mekanis. Mengoreksi manual beberapa nada ujung yang jatuh -30 cent sambil menjaga vibrato menjaga keaslian emosi. Latihan: jelaskan perbedaan tujuan artistik koreksi nada pada lagu pop akustik versus musik hip-hop/hyperpop.</p>
@@ -487,7 +487,7 @@
   <h4>Rumus &amp; prosedur</h4><p>1. Dengarkan sepasang trek dari sumber yang sama (misalnya bass DI dan bass amp) secara bersama-sama. 2. Coba tekan tombol pembalik polaritas pada salah satunya; pilih posisi yang menghasilkan suara bass paling tebal dan fokus. 3. Perbesar gelombang hingga level sampel dan geser trek yang datang lebih awal agar puncak utamanya sejajar dengan trek terjauh. 4. Verifikasi ulang dalam format mono.</p>
   <h4>Contoh &amp; latihan</h4><p>Ketika sinyal DI bass dan mikrofon kabinet bass memiliki selisih waktu 2 ms, frekuensi di sekitar 250 Hz saling membatalkan sehingga bass terdengar tipis dan berongga. Menyelaraskan puncak gelombang mengembalikan kepadatan secara instan tanpa perlu EQ. Latihan: hitung selisih sampel pada 48 kHz untuk jarak dua mikrofon gitar yang terpaut 17 cm.</p>
   <h4>Batas Cakupan</h4><p>Dasar matematis korelasi silang (cross-correlation) telah dijelaskan di Buku 29 Bab 2.</p>
-  <h4>Keterkaitan</h4><p>Mencegah pemborosan EQ saat mixing drum dan bass di Bab 11.</p>
+  <h4>Keterkaitan</h4><p>Mencegah pemborosan EQ saat mixing drum dan bass di Bab 9.</p>
   <h4>Kesalahan umum</h4><p>Langsung mengangkat +8 dB bass EQ pada kick drum yang sebenarnya tipis hanya karena masalah fase antara mikrofon kick in dan kick out.</p>
   </details>
   <details>
@@ -508,7 +508,7 @@
   <p><strong>Catatan:</strong> Menjelaskan cara memadukan sampel drum berkualitas tinggi secara halus di bawah drum akustik asli yang kurang bertenaga.</p>
   <p><strong>Brief:</strong></p>
   <h4>Tujuan</h4><p>Pembaca mampu menyelaraskan waktu dan polaritas sampel tambahan terhadap rekaman kick/snare asli.</p>
-  <h4>Poin bahasan</h4><p>Deteksi transien MIDI dari rekaman akustik; penempatan sampel organik sebagai lapisan pendukung (blend 20–50%), bukan pengganti penuh 100%; menjaga variasi velocity dan round-robin agar tetap hidup (Katz, 2015).</p>
+  <h4>Poin bahasan</h4><p>Deteksi transien MIDI dari rekaman akustik; penempatan sampel organik sebagai lapisan pendukung (blend 20–50%), bukan pengganti penuh 100%; menjaga variasi velocity dan round-robin agar tetap hidup (Senior, 2018).</p>
   <h4>Definisi &amp; notasi</h4><p>Pemeriksaan wajib: uji sampel tambahan bersama trek overhead asli untuk memastikan bebas flamming atau pembatalan fase.</p>
   <h4>Rumus &amp; prosedur</h4><p>1. Identifikasi masalah drum asli (misalnya suara kick drum kurang pukulan sub-bass atau snare kurang tajam). 2. Buat jalur trigger paralel berisi satu sampel pelengkap yang tepat. 3. Sejajarkan waktu serangan sampel hingga persis sama dengan puncak gelombang asli (toleransi ≤ 5 sampel). 4. Campurkan tipis di bawah suara asli hingga terdengar menyatu.</p>
   <h4>Contoh &amp; latihan</h4><p>Sebuah rekaman drum latihan di ruang sempit memiliki overhead yang bagus namun kick drum terdengar seperti kardus. Memadukan 30% sampel kick drum modern yang diselaraskan fasenya langsung mengembalikan hentakan dada tanpa menghapus karakter akustik asli. Latihan: sebutkan risiko yang terjadi jika sampel pengganti dipicu dengan velocity konstan 127 di semua ketukan.</p>
@@ -521,7 +521,7 @@
   <p><strong>Catatan:</strong> Menata seluruh sesi sebelum memulai mixing agar perhatian insinyur sepenuhnya tercurah pada keputusan musikal.</p>
   <p><strong>Brief:</strong></p>
   <h4>Tujuan</h4><p>Pembaca mampu menyiapkan penanda struktur lagu (Intro, Verse, Chorus, Bridge, Outro) dan tata letak mixer yang rapi.</p>
-  <h4>Poin bahasan</h4><p>Pemberian nama deskriptif singkat (Kick In, Snare Top, Vox Lead, Gtr L); pengurutan dari elemen fondasi ke elemen hias; pembuatan marker navigasi; impor lagu referensi (Katz, 2015).</p>
+  <h4>Poin bahasan</h4><p>Pemberian nama deskriptif singkat (Kick In, Snare Top, Vox Lead, Gtr L); pengurutan dari elemen fondasi ke elemen hias; pembuatan marker navigasi; impor lagu referensi (Senior, 2018).</p>
   <h4>Definisi &amp; notasi</h4><p>Urutan klasik mixer: Drum → Bass → Gitar/Keyboard/Harmoni → Synth/FX → Lead Vokal → Backing Vokal → Aux → Master.</p>
   <h4>Rumus &amp; prosedur</h4><p>1. Hapus seluruh trek kosong atau take yang tidak dipakai dari tampilan aktif (simpan cadangan terpisah). 2. Urutkan dan warnai trek sesuai keluarga instrumen. 3. Buat marker untuk setiap perubahan bagian lagu agar mudah melompat langsung ke bagian paling padat (biasanya Chorus terakhir). 4. Siapkan 2–4 bus Aux kosong untuk reverb pendek, panjang, dan delay.</p>
   <h4>Contoh &amp; latihan</h4><p>Menghabiskan 15 menit menata nama, warna, dan marker sebelum menyentuh satu knob EQ pun memotong waktu pencarian trek dan menjaga kejernihan telinga sepanjang sesi mixing 4 jam. Latihan: sebutkan tiga bus Group utama yang paling sering ada pada proyek pop/rock standar.</p>
@@ -534,7 +534,7 @@
   <p><strong>Catatan:</strong> Menetapkan gerbang mutu objektif sebelum proses pencampuran artistik resmi dimulai.</p>
   <p><strong>Brief:</strong></p>
   <h4>Tujuan</h4><p>Pembaca mampu memverifikasi 6 parameter kunci kesiapan sesi sebelum menyentuh fader keseimbangan.</p>
-  <h4>Poin bahasan</h4><p>Cek 1: tempo map/grid tepat; Cek 2: tidak ada clipping digital pada klip sumber; Cek 3: seluruh edit dan crossfade bersih dari klik; Cek 4: fase multi-mic telah selaras; Cek 5: vokal utama sudah di-comp dan diratakan clip gain; Cek 6: sesi sudah disimpan sebagai versi baru v_MixStart (Katz, 2015).</p>
+  <h4>Poin bahasan</h4><p>Cek 1: tempo map/grid tepat; Cek 2: tidak ada clipping digital pada klip sumber; Cek 3: seluruh edit dan crossfade bersih dari klik; Cek 4: fase multi-mic telah selaras; Cek 5: vokal utama sudah di-comp dan diratakan clip gain; Cek 6: sesi sudah disimpan sebagai versi baru v_MixStart (Senior, 2018).</p>
   <h4>Definisi &amp; notasi</h4><p>Gerbang mutu: seluruh 6 cek wajib tuntas sebelum memulai sesi mixing formal.</p>
   <h4>Rumus &amp; prosedur</h4><p>1. Jalankan pemutaran penuh dari awal hingga akhir lagu satu kali sambil mencatat sisa klik, letupan, atau salah nada. 2. Bereskan seluruh temuan kecil tersebut sekarang. 3. Lakukan Save As dengan nama baru khusus fase mixing. 4. Istirahatkan telinga sejenak sebelum memulai keseimbangan awal.</p>
   <h4>Contoh &amp; latihan</h4><p>Memperbaiki klik edit yang baru ketahuan setelah kompresor dan reverb dipasang sangat mengganggu fokus musikal. Meluangkan satu putaran pemutaran audit pra-mix menjaga alur kreatif tetap lancar. Latihan: tambahkan dua item cek tambahan khusus bila proyek menggunakan banyak instrumen MIDI virtual.</p>
@@ -570,7 +570,7 @@
   <h4>Rumus &amp; prosedur</h4><p>1. Matikan semua plugin pemrosesan dan tarik seluruh fader ke bawah (atau mulai pada posisi -inf). 2. Mulailah dari bagian lagu paling padat (biasanya Chorus terakhir). 3. Naikkan elemen fondasi (kick, snare, bass, vokal utama) hingga terasa seimbang dan penuh tenaga. 4. Masukkan sisa instrumen harmoni dan hiasan hanya sebatas memperkaya tanpa menutupi vokal utama.</p>
   <h4>Contoh &amp; latihan</h4><p>Banyak mixer pemula langsung menyalakan 5 plugin EQ di trek gitar yang di-solo selama 20 menit, lalu saat seluruh band dibunyikan bersama, gitar tersebut justru bentrok parah dengan vokal. Static mix yang kuat sering sudah menyelesaikan 60–70% kualitas akhir lagu. Latihan: coba lakukan static mix 10 menit hanya memakai fader dan catat instrumen apa yang paling mudah hilang di belakang.</p>
   <h4>Batas Cakupan</h4><p>Pemanfaatan pan untuk memperjelas pemisahan diuraikan pada Subbab C.</p>
-  <h4>Keterkaitan</h4><p>Menjadi cetak biru keseimbangan sebelum masuk ke koreksi EQ Bab 11.</p>
+  <h4>Keterkaitan</h4><p>Menjadi cetak biru keseimbangan sebelum masuk ke koreksi EQ Bab 9.</p>
   <h4>Kesalahan umum</h4><p>Menekan tombol Solo sepanjang sesi mixing dan lupa mendengarkan interaksi instrumen secara utuh.</p>
   </details>
   <details>
@@ -582,7 +582,7 @@
   <h4>Definisi &amp; notasi</h4><p>Standar pan law umum DAW: -3 dB (daya konstan / equal power) cocok untuk stereo modern.</p>
   <h4>Rumus &amp; prosedur</h4><p>1. Kunci kick, snare, bass, dan vokal utama di posisi tepat tengah (C) untuk menjaga bobot daya seimbang kiri-kanan. 2. Sebar instrumen berpasangan (misalnya dua take gitar ritme berbeda) jauh ke L80–100% dan R80–100%. 3. Seimbangkan bobot energi kiri dan kanan agar satu sisi tidak terasa berat miring. 4. Uji secara rutin dengan menekan tombol mono.</p>
   <h4>Contoh &amp; latihan</h4><p>Jika Anda memiliki vokal, dua gitar, keyboard, dan perkusi yang semuanya ditumpuk di posisi tengah, seluruh instrumen harus berteriak berebut ruang frekuensi. Menggeser gitar jauh ke kiri dan kanan langsung membuka celah lebar bersih bagi vokal utama. Latihan: sebutkan perbedaan suasana panggung antara memposisikan instrumen di L30/R30 versus L100/R100.</p>
-  <h4>Batas Cakupan</h4><p>Teknik pelebaran stereo mid-side lanjutan dibahas pada Bab 13 dan Bab 16.</p>
+  <h4>Batas Cakupan</h4><p>Teknik pelebaran stereo mid-side lanjutan dibahas pada Bab 11.E dan Bab 16.C.</p>
   <h4>Keterkaitan</h4><p>Menyiapkan kejelasan panggung stereo sebelum pemrosesan EQ dan ruang.</p>
   <h4>Kesalahan umum</h4><p>Meletakkan gitar bass atau kick drum penuh di posisi ekstrem L100% sehingga speaker kiri bekerja jauh lebih berat.</p>
   </details>
@@ -874,7 +874,7 @@
   <h4>Poin bahasan</h4><p>EQ shelf mengangkat seluruh energi asli termasuk derau hiss latar; Exciter membangkitkan harmonik baru dari sinyal midrange yang sudah ada di atas frekuensi batas tertentu (biasanya 3–6 kHz) (Zölzer, 2011; Katz, 2015).</p>
   <h4>Definisi &amp; notasi</h4><p>Penggunaan terukur: campuran wet Exciter umumnya hanya 5–20% agar bebas kelelahan telinga.</p>
   <h4>Rumus &amp; prosedur</h4><p>1. Pilih frekuensi mulai (cross-over) misalnya 4 kHz untuk vokal atau 6 kHz untuk bus instrumen. 2. Naikkan jumlah harmonik tipis hingga terdengar segar dan terbuka. 3. Hentikan begitu mulai terasa tajam menusuk atau sibilance melonjak. 4. Bandingkan A/B terhadap EQ shelf +2 dB di level loudness sama.</p>
-  <h4>Contoh &amp; latihan</h4><p>Pada rekaman kaset tua atau mikrofon dinamik redup yang tidak punya energi di 12 kHz, EQ shelf +6 dB hanya mengangkat desis pita kosong. Exciter tipis membangkitkan detail harmonik musikal baru di atas 8 kHz secara jauh lebih bersih. Latihan: sebutkan gejala pendengaran yang menandakan Exciter terlalu berlebihan.</p>
+  <h4>Contoh &amp; latihan</h4><p>Pada rekaman pita tua yang sarat desis hiss atau instrumen redup yang miskin energi di atas 10 kHz, EQ shelf +6 dB justru memperjelas desis latar preamp/pita tanpa memunculkan detail musikal. Exciter tipis membangkitkan detail harmonik musikal baru di atas 8 kHz secara jauh lebih bersih. Latihan: sebutkan gejala pendengaran yang menandakan Exciter terlalu berlebihan.</p>
   <h4>Batas Cakupan</h4><p>Trik menjaga keutuhan aliasing saat membangkitkan harmonik atas merujuk Buku 29 Bab 16.B–C.</p>
   <h4>Keterkaitan</h4><p>Melengkapi pilihan pewarnaan spektral sebelum masuk ke otomatisasi Bab 13.</p>
   <h4>Kesalahan umum</h4><p>Memakai Exciter pada seluruh master bus di atas -14 LUFS hingga terdengar kasar menyakitkan di headphone.</p>
@@ -888,7 +888,7 @@
   <h4>Definisi &amp; notasi</h4><p>Prinsip penghematan: beri karakter utama hanya pada 1–2 titik kunci (misalnya grup drum/vokal dan mix bus).</p>
   <h4>Rumus &amp; prosedur</h4><p>1. Setiap selesai menambahkan saturasi di beberapa trek, matikan semua plugin pewarnaan sementara untuk menilai kejernihan asli. 2. Bila suara asli justru terasa lebih lebar, segar, dan hidup, kurangi drive di sebagian trek. 3. Beristirahat 10–15 menit untuk mengembalikan sensitivitas telinga terhadap distorsi halus.</p>
   <h4>Contoh &amp; latihan</h4><p>Menyalakan emulasi konsol analog, emulasi preamp, tape, dan tabung pada tiap kanal sekaligus sering membuat campuran terdengar kecil dan berdebu dibandingkan hanya memakai satu sentuhan tape di Mix Bus. Latihan: sebutkan satu uji cepat untuk memastikan penambahan saturasi tidak mengurangi kejelasan vokal.</p>
-  <h4>Batas Cakupan</h4><p>Batasan teknis dan implementasi mendalam yang berada di luar produksi DAW merujuk pada Buku 28 dan Buku 29.</p>
+  <h4>Batas Cakupan</h4><p>Tidak membahas pengukuran kurva THD perangkat keras analog maupun sintesis oversampling (Buku 29 Bab 16).</p>
   <h4>Keterkaitan</h4><p>Menutup rangkaian alat pengolah warna di Bab 12 menuju dinamika waktu otomatisasi Bab 13.</p>
   <h4>Kesalahan umum</h4><p>Menganggap kata 'analog' pada plugin selalu otomatis memperbaiki kualitas suara tanpa batas.</p>
   </details>
@@ -958,7 +958,7 @@
   <h4>Definisi &amp; notasi</h4><p>Minimal satu pemutaran utuh tanpa jeda (zero-interruption pass) sebelum mencetak mix final.</p>
   <h4>Rumus &amp; prosedur</h4><p>1. Matikan layar monitor atau palingkan wajah dari antarmuka DAW. 2. Putar lagu utuh sambil mencatat timestamp (misalnya 1:42 gitar terlalu maju; 2:15 transisi terasa sepi). 3. Perbaiki hanya catatan yang benar-benar penting. 4. Dengarkan kembali keesokan hari dengan telinga segar.</p>
   <h4>Contoh &amp; latihan</h4><p>Mendengarkan sambil menatap grafik gelombang suara sering menipu otak bahwa sebuah lagu sudah rapi padahal sebenarnya terasa hambar secara emosional. Menutup layar mengembalikan peran telinga sebagai hakim utama. Latihan: catat tiga momen yang wajib terasa paling menyentuh pada proyek lagu yang sedang Anda kerjakan.</p>
-  <h4>Batas Cakupan</h4><p>Batasan teknis dan implementasi mendalam yang berada di luar produksi DAW merujuk pada Buku 28 dan Buku 29.</p>
+  <h4>Batas Cakupan</h4><p>Tidak membahas algoritma interpolasi kurva otomatisasi di tingkat mesin DAW.</p>
   <h4>Keterkaitan</h4><p>Menutup seluruh fase kreatif Mixing menuju finalisasi dan ekspor stem di Bab 14–15.</p>
   <h4>Kesalahan umum</h4><p>Terus memutar bagian reff 8 bar berulang-ulang selama 3 jam tanpa pernah memeriksa alur lagu utuh.</p>
   </details>
@@ -1028,7 +1028,7 @@
   <h4>Definisi &amp; notasi</h4><p>Aturan emas self-mastering: selalu gunakan sesi proyek DAW terpisah agar tidak tergoda mengedit ulang trek individu tanpa akhir.</p>
   <h4>Rumus &amp; prosedur</h4><p>1. Tutup sesi mixing setelah semua mixdown dan varian alternatif selesai dicetak. 2. Istirahatkan telinga dari lagu tersebut minimal 24 jam. 3. Buka proyek mastering baru, impor file WAV mixdown, dan buat catatan objektif kesan pertama saat diputar pertama kali. 4. Fokuskan perbaikan pada keseimbangan keseluruhan lagu.</p>
   <h4>Contoh &amp; latihan</h4><p>Kesan pertama dalam 30 detik pertama mendengarkan mixdown keesokan harinya hampir selalu langsung membongkar apakah bass terlalu tebal atau vokal sedikit terlalu pelan—hal yang tidak lagi terasa saat telinga lelah semalam. Latihan: sebutkan dua kesalahan paling sering terjadi bila mastering dilakukan di dalam proyek mixing yang sama.</p>
-  <h4>Batas Cakupan</h4><p>Batasan teknis dan implementasi mendalam yang berada di luar produksi DAW merujuk pada Buku 28 dan Buku 29.</p>
+  <h4>Batas Cakupan</h4><p>Tidak membahas psikologi persepsi pendengaran klinis atau manajemen kontrak bisnis studio.</p>
   <h4>Keterkaitan</h4><p>Menutup Bab 14 dan membuka pembahasan Stems &amp; Kolaborasi di Bab 15.</p>
   <h4>Kesalahan umum</h4><p>Langsung memulai mastering 5 menit setelah ekspor mixdown pada tengah malam saat telinga sudah lelah.</p>
   </details>
@@ -1098,7 +1098,7 @@
   <h4>Definisi &amp; notasi</h4><p>Kolom wajib pelacak album: Judul, BPM, Nada Dasar, Tracking, Editing, Mixing, Revisi, Mastering, ISRC, Status Rilis.</p>
   <h4>Rumus &amp; prosedur</h4><p>1. Catat seluruh lagu dalam satu tabel pelacak pusat. 2. Selesaikan tracking seluruh lagu sebelum berpindah ke mixing penuh agar pilihan suara antarlagu seragam. 3. Pastikan semua mixdown diekspor memakai standar format identik sebelum masuk ke sesi mastering album (Bab 16). 4. Simpan catatan revisi setiap putaran secara terpusat.</p>
   <h4>Contoh &amp; latihan</h4><p>Mengelola album 10 lagu tanpa tabel pelacak sering berujung pada satu lagu lupa dibuat versi instrumental atau masih memakai mix revisi lama saat dikirim ke distributor. Latihan: rancang 5 kolom status minimum untuk memantau progres produksi EP 4 lagu.</p>
-  <h4>Batas Cakupan</h4><p>Batasan teknis dan implementasi mendalam yang berada di luar produksi DAW merujuk pada Buku 28 dan Buku 29.</p>
+  <h4>Batas Cakupan</h4><p>Tidak membahas sistem manajemen basis data hak cipta atau arsitektur penyimpanan cloud enterprise (Buku 28 Bab 17).</p>
   <h4>Keterkaitan</h4><p>Menutup Bab 15 dan membuka sesi Mastering penuh pada Bab 16 hingga Bab 20.</p>
   <h4>Kesalahan umum</h4><p>Mencampur lagu pertama hingga selesai di minggu pertama lalu mengubah gaya suara drastis di lagu terakhir tanpa benang merah album.</p>
   </details>
@@ -1378,7 +1378,7 @@
   <h4>Definisi &amp; notasi</h4><p>Audit dilakukan di minimal satu aplikasi ponsel (data seluler normal) dan satu pemutar desktop.</p>
   <h4>Rumus &amp; prosedur</h4><p>1. Putar lagu resmi Anda berdampingan dengan dua lagu referensi komersial di platform streaming yang sama. 2. Pastikan level loudness terasa seimbang (tidak mendadak jauh lebih pelan atau pecah). 3. Periksa kebenaran lirik tersinkronisasi, nama artis, dan tautan kredit. 4. Catat pembelajaran teknis untuk proyek lagu berikutnya.</p>
   <h4>Contoh &amp; latihan</h4><p>Kadang kesalahan kecil saat ekspor seperti menyisakan 5 detik hening tak sengaja di akhir lagu baru terdeteksi jelas saat lagu didengarkan dalam antrean daftar putar publik. Evaluasi cepat memungkinkan pembaruan korektif segera. Latihan: tuliskan 3 indikator keberhasilan utama yang Anda periksa saat lagu pertama kali tayang.</p>
-  <h4>Batas Cakupan</h4><p>Batasan teknis dan implementasi mendalam yang berada di luar produksi DAW merujuk pada Buku 28 dan Buku 29.</p>
+  <h4>Batas Cakupan</h4><p>Tidak membahas hukum hak cipta internasional atau mekanisme pembagian royalti lembaga manajemen kolektif.</p>
   <h4>Keterkaitan</h4><p>Menutup seluruh siklus produksi musik sebelum bab refleksi dan penutup (Bab 20).</p>
   <h4>Kesalahan umum</h4><p>Menganggap pekerjaan tuntas begitu tombol unggah diklik tanpa pernah mendengar hasil tayang resminya.</p>
   </details>
@@ -1448,7 +1448,7 @@
   <h4>Definisi &amp; notasi</h4><p>Trilogi tuntas: Sains Data Audio (28) + Rekayasa Algoritma DSP (29) + Seni Produksi &amp; Rilis (30).</p>
   <h4>Rumus &amp; prosedur</h4><p>1. Tinjau kembali satu proyek lagu dari kacamata ketiga buku: periksa format/loudness (28), perilaku EQ/kompresor/oversampling (29), dan nilai artistik/alur kerja (30). 2. Lakukan eksperimen berulang dengan merekam, mencampur, dan menguasai minimal 5 lagu pendek berbeda genre. 3. Dokumentasikan setiap kemajuan untuk membangun identitas suara khas Anda sendiri.</p>
   <h4>Contoh &amp; latihan</h4><p>Seorang produser yang memahami ketiga pilar ini tidak lagi terintimidasi oleh mitos audio di internet: ia memilih format arsip berdasar bukti, menyetel EQ dan kompresor dengan intuisi musikal yang ditopang matematika jernih, dan merilis karya yang menerjemah indah di seluruh perangkat pendengar dunia. Latihan: tuliskan satu proyek portofolio akhir yang mengintegrasikan pengetahuan Buku 28, 29, dan 30 secara nyata.</p>
-  <h4>Batas Cakupan</h4><p>Batasan teknis dan implementasi mendalam yang berada di luar produksi DAW merujuk pada Buku 28 dan Buku 29.</p>
+  <h4>Batas Cakupan</h4><p>Tidak mengulang penurunan matematis format (Buku 28) maupun implementasi kode C++ DSP (Buku 29).</p>
   <h4>Keterkaitan</h4><p>Menutup keseluruhan 20 bab Blueprint Buku 30 dan menuntaskan seri inti Buku 28–30 pada rumpun Pengolahan Audio.</p>
   <h4>Kesalahan umum</h4><p>Mencari jalan pintas teknis tanpa meluangkan waktu berlatih telinga secara konsisten pada karya nyata.</p>
   </details>
@@ -1464,5 +1464,7 @@
 <li>ITU-R Recommendation BS.1770-5 (2023). Algorithms to measure audio programme loudness and true-peak audio level. https://www.itu.int/rec/R-REC-BS.1770</li>
 <li>IETF RFC 6716 (2012). Definition of the Opus Audio Codec. https://datatracker.ietf.org/doc/html/rfc6716</li>
 <li>IETF RFC 9639 (2024). Free Lossless Audio Codec (FLAC). https://www.rfc-editor.org/info/rfc9639/</li>
+<li>Senior, M. (2018). Mixing Secrets for the Small Studio, Second Edition. Routledge / Focal Press. ISBN 978-1-138-55637-9. https://www.oreilly.com/library/view/mixing-secrets-for/9781351368803/</li>
+<li>Senior, M. (2022). Recording Secrets for the Small Studio, Second Edition. Routledge. ISBN 978-1-032-22955-3. https://www.routledge.com/Recording-Secrets-for-the-Small-Studio/Senior/p/book/9781032229553</li>
 </ol>
 </details>
