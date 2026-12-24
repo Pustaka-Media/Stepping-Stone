@@ -509,8 +509,7 @@
   <h4>Poin bahasan</h4><p>Konstruksi huruf U terbalik di atas kedua pipa; cairan proses mengisi kaki bawah, udara/minyak ringan mengisi lengkungan atas; sensitivitas tinggi karena selisih $(\rho_{\text{air}} - \rho_{\text{ringan}})$ kecil [S1].</p>
   <h4>Definisi &amp; notasi</h4><p>Untuk $z_A = z_B$ dan fluida ringan $\rho_u$ di atas: $p_A - p_B = (\rho_w - \rho_u) g h$ [S1].</p>
   <h4>Rumus &amp; prosedur</h4><p>Langkah analisis: (1) pastikan tidak ada udara terlarut yang lolos keluar; (2) ukur perbedaan tinggi $h$ kedua meniskus cairan bawah; (3) gunakan persamaan selisih massa jenis [S1].</p>
-  <h4>Contoh &amp; latihan</h4><p>Jika sebuah *inverted U-tube* berisi udara ($
-ho_u \approx 1{,}2\text{ kg/m}^3$) menghubungkan dua pipa air dengan $h = 0{,}15\text{ m}$, beda tekanannya hanya $\approx 1470\text{ Pa}$ ($1{,}47\text{ kPa}$). Latihan: apa yang terjadi jika digunakan minyak $SG = 0{,}85$ di bagian puncak?</p>
+  <h4>Contoh &amp; latihan</h4><p>Jika sebuah *inverted U-tube* berisi udara ($\rho_u \approx 1{,}2\text{ kg/m}^3$) menghubungkan dua pipa air dengan $h = 0{,}15\text{ m}$, beda tekanannya hanya $\approx 1470\text{ Pa}$ ($1{,}47\text{ kPa}$). Latihan: apa yang terjadi jika digunakan minyak $SG = 0{,}85$ di bagian puncak?</p>
   <h4>Batas Cakupan</h4><p>Membutuhkan katup pembuangan udara (*vent valve*) di puncak untuk mengatur tinggi antarmuka saat pemasangan awal [S2].</p>
   <h4>Keterkaitan</h4><p>Melengkapi perbandingan pemilihan fluida manometer pada Bab 6C.</p>
   <h4>Kesalahan umum</h4><p>Menganggap fluida di puncak yang bermassa jenis lebih kecil tetap bekerja bila diletakkan pada U-tube biasa menghadap ke bawah [S1].</p>
