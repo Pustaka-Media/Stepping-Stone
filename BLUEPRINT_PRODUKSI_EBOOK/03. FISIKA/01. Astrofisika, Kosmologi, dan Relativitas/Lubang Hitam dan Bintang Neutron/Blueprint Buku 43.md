@@ -265,7 +265,7 @@
   <h4>Rumus &amp; prosedur</h4>
   <p>Substitusikan periode rotasi P ke R_LC = c P / (2π) lalu bandingkan dengan radius bintang neutron R_NS ≈ 10–12 km.</p>
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh: Pulsar Crab (P = 0,0334 s) memiliki R_LC = 2,998 × 10<sup>8</sup> × 0,0334 / (2π) ≈ 1.594 km (~133 R_NS), sedangkan MSP tercepat PSR J1748−2446ad (P = 1,396 ms) hanya memiliki R_LC ≈ 66,6 km (~5,6 R_NS)! Latihan: Hitung R_LC untuk pulsar normal berperiode P = 1,0 s.</p>
+  <p>Contoh: Pulsar Crab (P = 0,0334 s) memiliki R_LC = 2,998 × 10<sup>8</sup> × 0,0334 / (2π) ≈ 1.594 km (~133 R_NS untuk R_NS = 12 km), sedangkan MSP tercepat PSR J1748−2446ad (P = 1,396 ms) hanya memiliki R_LC ≈ 66,6 km (~5,6 R_NS untuk R_NS = 12 km). Latihan: Hitung R_LC untuk pulsar normal berperiode P = 1,0 s.</p>
   <h4>Batas Cakupan</h4>
   <p>Model silinder cahaya geometri murni belum memperhitungkan pembengkokan garis medan akibat arus plasma (<em>force-free magnetosphere</em>).</p>
   <h4>Keterkaitan</h4>
@@ -288,7 +288,7 @@
   <h4>Rumus &amp; prosedur</h4>
   <p>Gunakan pendekatan sudut kecil r_pc ≈ R_NS<sup>3/2</sup> (2π / cP)<sup>1/2</sup> untuk menentukan luas area polar cap A_pc = π r_pc².</p>
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh: Untuk pulsar berperiode P = 1,0 s (R_LC = 47.713 km) dan R_NS = 10 km, r_pc ≈ 10<sup>4</sup> × √(10 / 47.713) ≈ 145 m (luas hanya ~0,066 km²!). Sebaliknya untuk Crab (P = 0,0334 s, R_LC = 1.594 km), r_pc ≈ 792 m. Latihan: Mengapa ukuran tutup kutub MSP dapat mencapai beberapa kilometer?</p>
+  <p>Contoh: Untuk pulsar berperiode P = 1,0 s (R_LC = 47.713 km) dan R_NS = 10 km, r_pc ≈ 10<sup>4</sup> × √(10 / 47.713) ≈ 145 m (luas hanya ~0,066 km²!). Sebaliknya untuk Crab (P = 0,0334 s, R_LC = 1.594 km, memakai radius kanonik R_NS = 10 km), r_pc ≈ 792 m (atau ≈ 1.041 m jika digunakan R_NS = 12 km seperti perbandingan pada Bab 3.A). Latihan: Mengapa ukuran tutup kutub MSP dapat mencapai beberapa kilometer?</p>
   <h4>Batas Cakupan</h4>
   <p>Asumsi dipol murni mengabaikan komponen multipol medan magnet permukaan dan lengkungan ruang-waktu relativitas umum.</p>
   <h4>Keterkaitan</h4>
@@ -551,7 +551,7 @@
   <h4>Rumus &amp; prosedur</h4>
   <p>Hitung τ_c = P / (2 Ṗ) dalam detik lalu bagi 3,1557 × 10<sup>7</sup> s tahun<sup>−1</sup>; bila usia sejati t diketahui, balikkan rumus untuk memperkirakan periode awal P₀.</p>
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh: Pulsar Crab memiliki P = 0,0334 s dan Ṗ = 4,21 × 10<sup>−13</sup> s s<sup>−1</sup>, sehingga τ_c = 0,0334 / (2 × 4,21 × 10<sup>−13</sup>) = 3,967 × 10<sup>10</sup> s ≈ 1.257 tahun. Karena usia sejati supernova tahun 1054 adalah ~970 tahun (pada 2024), selisihnya menunjukkan P₀ tidak nol (~19 ms). Latihan: Mengapa τ_c MSP bisa mencapai 1–10 miliar tahun?</p>
+  <p>Contoh: Pulsar Crab memiliki P = 0,0334 s dan Ṗ = 4,21 × 10<sup>−13</sup> s s<sup>−1</sup>, sehingga τ_c = 0,0334 / (2 × 4,21 × 10<sup>−13</sup>) = 3,967 × 10<sup>10</sup> s ≈ 1.257 tahun. Karena usia sejati supernova SN 1054 adalah ~972 tahun (pada 2026), asumsi dipol murni (n = 3) menghasilkan P₀ = P √(1 − t/τ_c) ≈ 15,9 ms, sedangkan memakai indeks pengereman terukur Crab n = 2,51 (Lyne, Pritchard, &amp; Graham-Smith 1993) menghasilkan P₀ = P [1 − (n−1) t/(2τ_c)]<sup>1/(n−1)</sup> ≈ 18,7 ms. Latihan: Mengapa τ_c MSP bisa mencapai 1–10 miliar tahun?</p>
   <h4>Batas Cakupan</h4>
   <p>Asumsi n = 3 konstan dan medan magnet tak berubah tidak berlaku bagi pulsar muda ber-<em>glitch</em> atau MSP yang mengalami koreksi Shklovskii.</p>
   <h4>Keterkaitan</h4>
@@ -605,28 +605,6 @@
   <h4>Kesalahan umum</h4>
   <p>Menafsirkan pergerakan pulsar di diagram P–Ṗ hanya sebagai satu garis lurus tunggal dari kiri atas ke kiri bawah.</p>
   <p><strong>Sumber:</strong> Manchester, R. N., Hobbs, G. B., Teoh, A., &amp; Hobbs, M. (2005), AJ 129, 1993–2006 (ATNF Pulsar Catalogue).</p>
-  </details>
-  <details>
-  <summary><h3>F. Usia Karakteristik versus Usia Sejati dan Asosiasi Sisa Supernova</h3></summary>
-  <p><strong>Catatan:</strong> Subbab ini menguji keandalan usia karakteristik dipol magnetik terhadap usia sejati pulsar yang diketahui secara independen dari catatan sejarah maupun kinematika sisa supernova.</p>
-  <p><strong>Brief:</strong></p>
-  <h4>Tujuan</h4>
-  <p>Pembaca mampu menurunkan hubungan antara usia sejati pulsar, indeks pengereman konstan, dan periode rotasi awal, serta mengevaluasi penyimpangan usia karakteristik pada pulsar muda.</p>
-  <h4>Poin bahasan</h4>
-  <p>Integrasi hukum <em>spin-down</em> daya untuk indeks pengereman konstan <em>n</em> &ne; 1; kondisi asumsi yang melandasi usia karakteristik &tau;<sub>c</sub> = <em>P</em>/(2<em>P&#775;</em>) yaitu <em>n</em> = 3 dan <em>P</em><sub>0</sub> &laquo; <em>P</em>; kasus klasik pulsar Kepiting (PSR B0531+21) dengan ledakan historis 1054 M; serta sumber bias seperti peluruhan medan magnet dan variasi sudut kemiringan &alpha;.</p>
-  <h4>Definisi &amp; notasi</h4>
-  <p>&tau;: usia sejati pulsar (s atau tahun); &tau;<sub>c</sub> = <em>P</em>/(2<em>P&#775;</em>): usia karakteristik dipol (tahun); <em>P</em><sub>0</sub>: periode rotasi awal saat kelahiran pulsar (ms); <em>n</em>: indeks pengereman (<em>braking index</em>); &alpha;: sudut kemiringan antara sumbu rotasi dan sumbu dipol magnetik (rad atau derajat).</p>
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Dari &nu;&#775; = &minus;<em>K</em>&nu;<sup><em>n</em></sup> dengan <em>K</em> konstan dan <em>n</em> &ne; 1, integrasi memberikan usia sejati &tau; = [<em>P</em> / ((<em>n</em> &minus; 1)<em>P&#775;</em>)] [1 &minus; (<em>P</em><sub>0</sub>/<em>P</em>)<sup><em>n</em>&minus;1</sup>]. Prosedur evaluasi: (1) hitung &tau;<sub>c</sub> dari data <em>P</em> dan <em>P&#775;</em> terkini; (2) bandingkan dengan usia independen (catatan historis atau ekspansi sisa supernova); (3) gunakan <em>n</em> terukur untuk mengestimasi batas atas <em>P</em><sub>0</sub>; (4) laporkan selisih sebagai indikator keterbatasan model dipol vakum murni.</p>
-  <h4>Contoh &amp; latihan</h4>
-  <p>Contoh: Pulsar Kepiting (PSR B0531+21) memiliki <em>P</em> &approx; 33,4 ms dan <em>P&#775;</em> &approx; 4,21 &times; 10<sup>&minus;13</sup> s s<sup>&minus;1</sup>, sehingga &tau;<sub>c</sub> &approx; 1.260 tahun—lebih tua daripada usia sejatinya (&approx; 972 tahun pada 2026 sejak supernova 1054 M). Dengan <em>n</em> = 2,51 (Lyne, Pritchard, &amp; Smith 1993), persamaan usia sejati memberikan periode awal <em>P</em><sub>0</sub> &approx; 19 ms. Latihan: Tunjukkan bahwa untuk <em>n</em> = 3 dan <em>P</em><sub>0</sub> = 0,5<em>P</em>, usia karakteristik melebih-lebihkan usia sejati sebesar 33%.</p>
-  <h4>Batas Cakupan</h4>
-  <p>Fokus pada pembandingan usia rotasional dan kalibrasi kinematika sisa supernova tanpa membahas fisika ledakan inti besi atau nukleosintesis supernova (cakupan Buku 41).</p>
-  <h4>Keterkaitan</h4>
-  <p>Menggunakan hukum <em>spin-down</em> dari Subbab A–E Bab 5 dan menyiapkan dasar untuk analisis penyimpangan <em>n</em> akibat <em>glitch</em> pada Bab 6.</p>
-  <h4>Kesalahan umum</h4>
-  <p>Menyamakan usia karakteristik &tau;<sub>c</sub> secara langsung dengan usia kronologis pulsar muda tanpa memeriksa kemungkinan bahwa <em>P</em><sub>0</sub> sebanding dengan <em>P</em> saat ini atau <em>n</em> &lt; 3.</p>
-  <p><strong>Sumber:</strong> Lyne, A. G., Pritchard, R. S., &amp; Smith, F. G. (1993), <em>MNRAS</em> 265, 1003–1012; Lyne, A. G. &amp; Graham-Smith, F. (2012), <em>Pulsar Astronomy</em> (ed. 4, Cambridge University Press).</p>
   </details>
 </details>
 
@@ -1367,7 +1345,7 @@
   <h4>Rumus &amp; prosedur</h4>
   <p>Bandingkan kurva log σ_z terhadap log τ untuk jam atom standar terhadap MSP paling stabil seperti PSR J0437−4715 dan PSR J1909−3744.</p>
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh: Jika suatu MSP mencapai stabilitas σ_z = 10<sup>−15</sup> pada rentang waktu τ = 10 tahun (3,156 × 10<sup>8</sup> s), maka ketidakpastian akumulasi waktunya hanyalah sekitar Δt ≈ σ_z τ ≈ 3,16 × 10<sup>−7</sup> s ≈ 316 nanodetik dalam satu dekade! Latihan: Mengapa jam atom optis modern unggul di laboratorium namun pulsar tetap unik sebagai jam referensi kosmik?</p>
+  <p>Contoh: Untuk koefisien kubik residu ⟨c₃²⟩<sup>1/2</sup> = 2,0 × 10<sup>−31</sup> s<sup>−2</sup> pada bentang τ = 10 tahun (3,156 × 10<sup>8</sup> s), diperoleh σ_z(τ) = (τ² / (2√5)) ⟨c₃²⟩<sup>1/2</sup> ≈ 4,45 × 10<sup>−15</sup> (setara akumulasi Δt ≈ σ_z τ ≈ 1,4 μs dalam satu dekade); sebaliknya MSP paling stabil yang mencapai σ_z = 10<sup>−15</sup> pada τ = 10 tahun hanya mengalami penyimpangan Δt ≈ 316 nanodetik. Latihan: Mengapa jam atom optis modern unggul di laboratorium namun pulsar tetap unik sebagai jam referensi kosmik?</p>
   <h4>Batas Cakupan</h4>
   <p>Fokus pada prinsip metrologi waktu; rekayasa resonator optis laboratorium dibahas di bidang fisika atom.</p>
   <h4>Keterkaitan</h4>
@@ -1432,7 +1410,7 @@
   <h4>Poin bahasan</h4>
   <p>Konsep XNAV (<em>X-ray Pulsar-based Navigation</em>); keunggulan detektor sinar-X kompak di luar angkasa dibanding antena radio raksasa; eksperimen demonstrasi NASA SEXTANT di atas instrumen NICER (2017–2018) yang mencapai akurasi posisi &lt;10 km dalam orbit Bumi rendah; prinsip triangulasi waktu tiba dari minimal 3–4 pulsar tak sebidang.</p>
   <h4>Definisi &amp; notasi</h4>
-  <p>Δx = c Δt adalah batas resolusi posisi geometris entlang garis pandang pulsar.</p>
+  <p>Δx = c Δt adalah batas resolusi posisi geometris sepanjang garis pandang pulsar.</p>
   <h4>Rumus &amp; prosedur</h4>
   <p>Konversi presisi pengukuran TOA wahana Δt menjadi ketidakpastian posisi radial Δx = c Δt.</p>
   <h4>Contoh &amp; latihan</h4>
@@ -1467,28 +1445,6 @@
   <h4>Kesalahan umum</h4>
   <p>Mengira pulsar hanya peka terhadap materi yang memancarkan cahaya atau berinteraksi elektromagnetik.</p>
   <p><strong>Sumber:</strong> Champion, D. J. et al. (2010), ApJL 720, L201–L205; Porayko, N. K. et al. (2018), Phys. Rev. D 98, 102002.</p>
-  </details>
-  <details>
-  <summary><h3>F. Statistik Stabilitas &sigma;<sub>z</sub>(&tau;), Jam Atom Terestrial, dan Navigasi Pulsar Sinar-X (XNAV)</h3></summary>
-  <p><strong>Catatan:</strong> Subbab ini menjelaskan metrik kuantitatif stabilitas waktu pulsar untuk data yang berjeda tidak teratur, membandingkannya dengan jam atom terestrial, serta meninjau konsep navigasi antariksa otonom berbasis pulsar sinar-X.</p>
-  <p><strong>Brief:</strong></p>
-  <h4>Tujuan</h4>
-  <p>Pembaca mampu merumuskan parameter stabilitas &sigma;<sub>z</sub>(&tau;), membandingkan kinerja jangka panjang pulsar milidetik terhadap standar frekuensi atomik, dan menguraikan prinsip dasar navigasi otonom XNAV.</p>
-  <h4>Poin bahasan</h4>
-  <p>Mengapa varians Allan klasik kurang sesuai bagi pengamatan pulsar yang jarang dan mengandung derau <em>spin-down</em> parabolik; konstruksi statistik orde ketiga &sigma;<sub>z</sub>(&tau;) dari koefisien kubik residu <em>timing</em>; perbandingan stabilitas MSP terhadap jam cesium/fountain terestrial dan batas jam atom optik modern; serta arsitektur koreksi delta dan navigasi absolut empat dimensi pada XNAV.</p>
-  <h4>Definisi &amp; notasi</h4>
-  <p>&sigma;<sub>z</sub>(&tau;): statistik stabilitas frekuensi fraksional tak berdimensi pada skala waktu perataan &tau;; <em>c</em><sub>3</sub>: koefisien suku kubik (s<sup>&minus;2</sup>) dari pencocokan polinomial orde tiga terhadap residu waktu tiba <em>X</em>(<em>t</em>); &Delta;<em>r</em> = <em>c</em>&Delta;<em>t</em>: koreksi jarak sepanjang garis pandang pada navigasi XNAV (m).</p>
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Pada segmen data berdurasi &tau;, residu <em>timing</em> dicocokkan dengan <em>X</em>(<em>t</em>) = <em>c</em><sub>0</sub> + <em>c</em><sub>1</sub>(<em>t</em> &minus; <em>t</em><sub>0</sub>) + <em>c</em><sub>2</sub>(<em>t</em> &minus; <em>t</em><sub>0</sub>)<sup>2</sup> + <em>c</em><sub>3</sub>(<em>t</em> &minus; <em>t</em><sub>0</sub>)<sup>3</sup>. Statistik stabilitas didefinisikan sebagai &sigma;<sub>z</sub>(&tau;) = [&tau;<sup>2</sup> / (2&radic;5)] &lang;<em>c</em><sub>3</sub><sup>2</sup>&rang;<sup>1/2</sup> (Matsakis, Taylor, &amp; Eubanks 1997). Pada XNAV koreksi delta, wahana membandingkan TOA terukur terhadap efemeris pulsar di barisentrum tata surya; penyimpangan &Delta;<em>t</em> dari sedikitnya tiga pulsar diselesaikan untuk memperbaiki posisi tiga dimensi dan bias jam wahana.</p>
-  <h4>Contoh &amp; latihan</h4>
-  <p>Contoh: Jika segmen data <em>timing</em> MSP selama &tau; = 10<sup>8</sup> s (&approx; 3,17 tahun) menghasilkan akar rata-rata kuadrat koefisien kubik &lang;<em>c</em><sub>3</sub><sup>2</sup>&rang;<sup>1/2</sup> = 2,0 &times; 10<sup>&minus;31</sup> s<sup>&minus;2</sup>, maka &sigma;<sub>z</sub>(&tau;) = (10<sup>16</sup> / 4,472) &times; 2,0 &times; 10<sup>&minus;31</sup> &approx; 4,5 &times; 10<sup>&minus;16</sup>. Pada resolusi &Delta;<em>t</em> = 1 &mu;s, kesalahan jarak garis pandang pada XNAV adalah &Delta;<em>r</em> = <em>c</em>&Delta;<em>t</em> &approx; 300 m. Latihan: Jelaskan mengapa suku kubik dipilih alih-alih suku kuadratik untuk mengukur stabilitas intrinsik pulsar.</p>
-  <h4>Batas Cakupan</h4>
-  <p>Membahas metrologi waktu &sigma;<sub>z</sub>(&tau;) dan prinsip fisik navigasi XNAV tanpa membahas detail rekayasa kolimator sinar-X, perancangan orbital wahana, atau algoritma filter Kalman spesifik misi.</p>
-  <h4>Keterkaitan</h4>
-  <p>Melengkapi pembahasan skala waktu pulsar berbasis ensambel pada Subbab A–E Bab 12 dan menjadi prasyarat pemahaman korelasi kebisingan jangka panjang pada jaringan PTA (Bab 14–17).</p>
-  <h4>Kesalahan umum</h4>
-  <p>Menggunakan varians Allan standar tanpa menghapus tren parabolik <em>spin-down</em> atau mengasumsikan pulsar tunggal lebih akurat daripada jam atom optik laboratorium pada skala waktu singkat.</p>
-  <p><strong>Sumber:</strong> Matsakis, D. N., Taylor, J. H., &amp; Eubanks, T. M. (1997), <em>A&amp;A</em> 326, 924–928; Sheikh, S. I., Pines, D. J., Ray, P. S., Wood, K. S., Lovellette, M. N., &amp; Wolff, M. T. (2006), <em>J. Guid. Control Dyn.</em> 29(1), 49–63.</p>
   </details>
 </details>
 
@@ -2210,6 +2166,30 @@
   <p>Mereduksi pulsar sekadar menjadi 'bintang yang berkedip' tanpa mengenali peran metrologi dan relativitas umum presisi tingginya.</p>
   <p><strong>Sumber:</strong> Hewish, A. et al. (1968), Nature 217, 709–713; Kramer, M. et al. (2021), Phys. Rev. X 11, 041050; Agazie, G. et al. (2023), ApJL 951, L8.</p>
   </details>
+
+  <details>
+  <summary><h3>F. Standar Data Publik, Format PSRFITS, dan Reproduksibilitas Perangkat Lunak Timing</h3></summary>
+  <p><strong>Catatan:</strong> Arsitektur arsip digital, skema metadata, dan alur reproduksibilitas perangkat lunak terbuka yang memungkinkan hasil <em>pulsar timing</em> diverifikasi lintas observatorium.</p>
+  <p><strong>Brief:</strong></p>
+  <h4>Tujuan</h4>
+  <p>Menjelaskan struktur basis data katalog pulsar publik, konvensi format berkas PSRFITS, dan perbedaan arsitektur antara paket perangkat lunak <em>timing</em> terbuka agar eksperimen dapat direproduksi secara independen.</p>
+  <h4>Poin bahasan</h4>
+  <p>Struktur parameter dan antarmuka kueri <em>ATNF Pulsar Catalogue</em> (Manchester et al. 2005); ekstensi tabel biner FITS dalam standar <em>PSRFITS</em> (header metadata instrumen, orientasi polarisasi Stokes, sub-integrasi frekuensi–waktu) dan konversi dengan <em>PSRCHIVE</em> (Hotan, van Straten, &amp; Manchester 2004); perbandingan berkas parameter (<code>.par</code>) dan waktu tiba (<code>.tim</code>) pada <em>TEMPO2</em> (Edwards, Hobbs, &amp; Manchester 2006) serta <em>PINT</em>; protokol pengarsipan data rilis PTA (DOI, checksum integritas, dan dokumentasi versi ephemeris Tata Surya).</p>
+  <h4>Definisi &amp; notasi</h4>
+  <p>PSRFITS adalah spesifikasi berkas FITS (<em>Flexible Image Transport System</em>) khusus data pulsar yang menyimpan dimensi (N_subint, N_pol, N_chan, N_bin) bersama tabel ephemeris dan kalibrasi; berkas <code>.par</code> memuat parameter astrometri serta <em>spin-down</em> dalam format ASCII baku; berkas <code>.tim</code> menyimpan daftar TOA beserta ketidakpastian σ_TOA (μs), frekuensi pengamatan (MHz), dan kode observatorium.</p>
+  <h4>Rumus &amp; prosedur</h4>
+  <p>Ukuran data terlipat (<em>folded archive</em>) mentah per berkas PSRFITS dihitung melalui V_data = N_subint × N_pol × N_chan × N_bin × b_sample (dalam byte, dengan b_sample = 2 byte untuk bilangan bulat 16-bit atau 4 byte untuk <em>floating-point</em> 32-bit). Prosedur reproduksi standar mencakup: (1) mengunduh berkas <code>.par</code> dan <code>.tim</code> beserta ephemeris tercantum; (2) memverifikasi nilai checksum SHA-256 rilis data; (3) menjalankan kecocokan ulang model fase pada <em>TEMPO2</em> maupun <em>PINT</em> untuk membandingkan residu RMS dan χ² tereduksi.</p>
+  <h4>Contoh &amp; latihan</h4>
+  <p>Contoh: Satu pengamatan pulsar radio terlipat dengan N_subint = 60, N_pol = 4 (parameter Stokes penuh), N_chan = 512 kanal frekuensi, N_bin = 1.024 bin fase, dan b_sample = 2 byte memerlukan kapasitas V_data = 60 × 4 × 512 × 1.024 × 2 ≈ 2,52 × 10<sup>8</sup> byte ≈ 240 MiB (di luar header metadata). Jika satu stasiun menjalankan 100 pengamatan MSP per bulan selama 10 tahun, arsip terlipat mentah mencapai ~2,75 TiB. Latihan: Rancang kueri filter pada katalog ATNF untuk memisahkan pulsar terisolasi dari MSP biner berdasarkan ambang P &lt; 10 ms dan ketersediaan parameter orbit P_b, lalu jelaskan mengapa perbedaan konvensi tanda Stokes antar-teleskop wajib dicatat dalam header PSRFITS.</p>
+  <h4>Batas Cakupan</h4>
+  <p>Subbab ini memfokuskan pembahasan pada standar interoperabilitas data, format berkas, dan validasi perangkat lunak reproduktif; tidak membahas pemrograman komputasi paralel GPU atau rekayasa perangkat keras penerima digital (<em>backend</em> FPGA) yang dibahas pada cabang Ilmu Komputer dan Teknik Elektro.</p>
+  <h4>Keterkaitan</h4>
+  <p>Melengkapi rantai pengolahan data pengamatan dari Bab 11.A dan uji validasi silang hasil PTA pada Bab 17.E, serta mendukung kesiapan arsip generasi teleskop SKA dan FAST (Bab 18.A–B).</p>
+  <h4>Kesalahan umum</h4>
+  <p>Menggabungkan berkas <code>.tim</code> dari dua observatorium tanpa menyertakan offset sistem waktu (<code>JUMP</code>), versi ephemeris Tata Surya yang sama, atau konvensi polarisasi seragam sehingga menimbulkan bias palsu pada residu timing.</p>
+  <p><strong>Sumber:</strong> Manchester, R. N., Hobbs, G. B., Teoh, A., &amp; Hobbs, M. (2005), AJ 129, 1993–2006; Hotan, A. W., van Straten, W., &amp; Manchester, R. N. (2004), PASA 21, 302–309; Edwards, R. T., Hobbs, G. B., &amp; Manchester, R. N. (2006), MNRAS 372, 1549–1574.</p>
+  </details>
+
 </details>
 
 
@@ -2243,14 +2223,17 @@
 <li>Hessels, J. W. T., Ransom, S. M., Stairs, I. H., Freire, P. C. C., Kaspi, V. M., &amp; Camilo, F. (2006). A Radio Pulsar Spinning at 716 Hz. <em>Science</em> 311, 1901–1904. doi:10.1126/science.1123430.</li>
 <li>Hewish, A., Bell, S. J., Pilkington, J. D. H., Scott, P. F., &amp; Collins, R. A. (1968). Observation of a Rapidly Pulsating Radio Source. <em>Nature</em> 217, 709–713.</li>
 <li>Hobbs, G. et al. (2012). Development of a pulsar-based time-scale. <em>MNRAS</em> 427, 2780–2787.</li>
+<li>Hotan, A. W., van Straten, W., &amp; Manchester, R. N. (2004). PSRCHIVE and PSRFITS: An Open Approach to Radio Pulsar Data Storage and Analysis. <em>PASA</em> 21, 302–309.</li>
 <li>Hulse, R. A., &amp; Taylor, J. H. (1975). Discovery of a pulsar in a binary system. <em>ApJL</em> 195, L51–L53.</li>
 <li>Kaspi, V. M., &amp; Beloborodov, A. M. (2017). Magnetars. <em>ARA&amp;A</em> 55, 261–301.</li>
 <li>Kramer, M. et al. (2021). Strong-Field Gravity Tests with the Double Pulsar. <em>Phys. Rev. X</em> 11, 041050. doi:10.1103/PhysRevX.11.041050.</li>
 <li>Lorimer, D. R., &amp; Kramer, M. (2004). <em>Handbook of Pulsar Astronomy</em>. Cambridge University Press.</li>
 <li>Lyne, A. G., &amp; Graham-Smith, F. (2012). <em>Pulsar Astronomy</em> (4th ed.). Cambridge University Press.</li>
 <li>Lyne, A. G., Jordan, C. A., Graham-Smith, F., Espinoza, C. M., Stappers, B. W., &amp; Weltevrede, P. (2015). 45 years of rotation of the Crab pulsar. <em>MNRAS</em> 446, 857–864.</li>
+<li>Lyne, A. G., Pritchard, R. S., &amp; Graham-Smith, F. (1993). 23 years of Crab pulsar rotational history. <em>MNRAS</em> 265, 1003–1012.</li>
 <li>Lyne, A., Hobbs, G., Kramer, M., Stairs, I., &amp; Stappers, B. (2010). Switched Magnetospheric Regulation of Pulsar Spin-Down. <em>Science</em> 329, 408–412.</li>
 <li>Manchester, R. N., Hobbs, G. B., Teoh, A., &amp; Hobbs, M. (2005). The Australia Telescope National Facility Pulsar Catalogue. <em>AJ</em> 129, 1993–2006.</li>
+<li>Matsakis, D. N., Taylor, J. H., &amp; Eubanks, T. M. (1997). A statistic for describing pulsar and clock stabilities. <em>Astron. Astrophys.</em> 326, 924–928.</li>
 <li>McLaughlin, M. A. et al. (2006). Transient radio bursts from rotating neutron stars. <em>Nature</em> 439, 817–820.</li>
 <li>Miller, M. C. et al. (2021). The Radius of PSR J0740+6620 from NICER and XMM-Newton Data. <em>ApJL</em> 918, L28.</li>
 <li>Ostriker, J. P., &amp; Gunn, J. E. (1969). On the Nature of Pulsars. I. Theory. <em>ApJ</em> 157, 1395–1417.</li>
@@ -2262,6 +2245,7 @@
 <li>Riley, T. E. et al. (2021). A NICER View of the Massive Pulsar PSR J0740+6620 Informed by Radio Timing and XMM-Newton Spectroscopy. <em>ApJL</em> 918, L27.</li>
 <li>Romano, J. D. et al. (2024). NANOGrav 15-year gravitational-wave background methods. <em>Phys. Rev. D</em> 109, 103012. doi:10.1103/PhysRevD.109.103012.</li>
 <li>Ruderman, M. A., &amp; Sutherland, P. G. (1975). Theory of pulsars: polar gaps, sparks, and coherent microwave radiation. <em>ApJ</em> 196, 51–72.</li>
+<li>Sheikh, S. I., Pines, D. J., Ray, P. S., Wood, K. S., Lovellette, M. N., &amp; Wolff, M. T. (2006). Spacecraft navigation using X-ray pulsars. <em>J. Guid. Control Dyn.</em> 29(1), 49–63.</li>
 <li>Smith, D. A. et al. (2023). The Third Fermi Large Area Telescope Catalog of Gamma-Ray Pulsars. <em>ApJ</em> 958, 191.</li>
 <li>Spitkovsky, A. (2006). Time-dependent Force-free Pulsar Magnetospheres: Axisymmetric and Oblique Rotators. <em>ApJL</em> 648, L51–L54.</li>
 <li>Wijnands, R., &amp; van der Klis, M. (1998). A millisecond pulsar in an X-ray binary system. <em>Nature</em> 394, 344–346.</li>
