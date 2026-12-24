@@ -58,7 +58,7 @@
   <p><strong>Catatan:</strong> Membandingkan tingkat CO, HC, NOx, dan PM antara pembakaran premiks stoikiometris dan difusi kurus.</p>
   <p><strong>Brief:</strong></p>
   <h4>Tujuan</h4><p>Pembaca memahami alasan mesin bensin cukup memakai TWC sementara diesel membutuhkan DPF/SCR.</p>
-  <h4>Poin bahasan</h4><p>Bensin PFI/DI stoikiometris: $\text{O}_2$ keluar silinder rendah $\to$ TWC sanggup mereduksi NOx sekaligus mengoksidasi CO & HC; Diesel campuran kurus ($\lambda > 1$): CO/HC relatif rendah, namun $\text{O}_2$ tinggi mencegah TWC mereduksi NOx, serta PM/jelaga jauh lebih tinggi. Rujukan sekunder perbandingan Euro 6 juga mencantumkan AECC (2020) dan panduan ringkas Crown Oil.</p>
+  <h4>Poin bahasan</h4><p>Bensin PFI/DI stoikiometris: $\text{O}_2$ keluar silinder rendah $\to$ TWC sanggup mereduksi NOx sekaligus mengoksidasi CO & HC; Diesel campuran kurus ($\lambda > 1$): CO/HC relatif rendah, namun $\text{O}_2$ tinggi mencegah TWC mereduksi NOx, serta PM/jelaga jauh lebih tinggi.</p>
   <h4>Definisi &amp; notasi</h4><p>Kehadiran oksigen bebas ($> 1$–$2\%$) di gas buang diesel mematikan kemampuan reduksi NOx pada katalis tiga arah.</p>
   <h4>Rumus &amp; prosedur</h4><p>Identifikasi jenis siklus dan $\lambda$ operasi terlebih dahulu sebelum memilih teknologi <em>aftertreatment</em>.</p>
   <h4>Contoh &amp; latihan</h4><p>Mesin diesel yang beroperasi pada $\lambda = 1{,}8$ menghasilkan CO sangat rendah ($< 0{,}1\%$), tetapi mengandung sekitar $9\%$ oksigen bebas di knalpot sehingga tidak mungkin memakai TWC untuk menghapus NOx! Latihan: jelaskan alasan mesin bensin GDI modern mulai membutuhkan filter partikulat (GPF).</p>
@@ -89,8 +89,8 @@
   <h4>Poin bahasan</h4><p>Buku 20: HC, CO, NOx, PM dasar, faktor pembakaran, standar Euro 4–7 & Indonesia, TWC, <em>lambda</em>, EGR sekilas, <em>evap</em>, alat ukur; Buku 21: DPF & SCR rinci; Buku 24: <em>downsizing</em>, elektrifikasi, dan strategi armada.</p>
   <h4>Definisi &amp; notasi</h4><p>Rujukan regulasi terbaru yang diverifikasi: Permen LHK No. P.20/2017 (Indonesia) dan Regulation (EU) 2024/1257 (Euro 7).</p>
   <h4>Rumus &amp; prosedur</h4><p>Gunakan Buku 20 untuk pemahaman inti pembentukan & kendali emisi gas buang bensin dan diesel dasar.</p>
-  <h4>Contoh &amp; latihan</h4><p>Pembahasan regenerasi aktif DPF dan injeksi urea AdBlue pada SCR dialihkan ke Buku 21, sedangkan <em>battery electric</em> dan target $\text{CO}_2$ armada dialihkan ke Buku 24. Latihan: sebutkan dua topik yang secara tegas dikeluarkan dari Buku 20.</p>
-  <h4>Batas Cakupan</h4><p>Menghilangkan seluruh penanda <code>[PERLU VERIFIKASI]</code> lama dengan regulasi terverifikasi. Sumber: Permen LHK No. P.20/MENLHK/SETJEN/KUM.1/3/2017 (2017); Regulation (EU) 2024/1257 (EUR-Lex, 2024).</p>
+  <h4>Contoh &amp; latihan</h4><p>Kasus pemetaan batas cakupan: sebuah kendaraan diesel Euro 6 memiliki batas $\text{NO}_x = 80\,\text{mg/km}$ dan $\text{PM} = 4{,}5\,\text{mg/km}$. Strategi reduksi di dalam silinder (Bab 4–6) dibahas di Buku 20, sedangkan desain filter DPF dan injeksi urea SCR untuk mencapai batas tersebut dialihkan ke Buku 21; strategi elektrifikasi penuh atau armada EV dibahas di Buku 24. Latihan: tentukan buku rujukan yang tepat untuk (a) mekanisme TWC bensin dan (b) regenerasi aktif DPF diesel.</p>
+  <h4>Batas Cakupan</h4><p>Menegaskan batas cakupan rujukan regulasi resmi yang berlaku pada seri Buku 20. Sumber: Permen LHK No. P.20/MENLHK/SETJEN/KUM.1/3/2017 (2017); Regulation (EU) 2024/1257 (EUR-Lex, 2024).</p>
   <h4>Keterkaitan</h4><p>Menutup Bab 1 dan mengantar ke Bab 2 (Emisi HC).</p>
   <h4>Kesalahan umum</h4><p>Memasukkan kimia permukaan platinum-rodium tingkat riset di dalam buku pengantar ini.</p>
   </details>
@@ -318,9 +318,9 @@
   <p><strong>Brief:</strong></p>
   <h4>Tujuan</h4><p>Pembaca mampu mengevaluasi trade-off tiap metode terhadap daya, BSFC, dan emisi PM.</p>
   <h4>Poin bahasan</h4><p>1) <em>EGR</em> (paling efektif menurunkan suhu puncak tanpa terlalu banyak kehilangan daya beban sebagian); 2) <em>Retard timing</em> (cepat, tapi BSFC & EGT naik); 3) <em>Intercooling</em> (menurunkan NOx sekaligus menaikkan daya); 4) <em>Water injection</em> (aplikasi khusus).</p>
-  <h4>Definisi &amp; notasi</h4><p>Trade-off klasik diesel (<strong>PM–NOx trade-off</strong>): langkah yang menurunkan suhu puncak untuk menekan NOx (EGR besar, <em>retard</em>) cenderung memperlambat oksidasi jelaga sehingga PM naik!</p>
+  <h4>Definisi &amp; notasi</h4><p>Efisiensi reduksi $\text{NO}_x$ ($\eta_{\text{NO}_x} = 1 - \text{NO}_{x,\text{kontrol}}/\text{NO}_{x,\text{dasar}}$); kenaikan konsumsi bahan bakar spesifik ($\Delta\text{BSFC}$); perbandingan empat strategi pengendali <em>in-cylinder</em> (EGR, penundaan <em>timing</em>, <em>intercooling</em>, dan injeksi air). Analisis kurva <em>PM–NOx trade-off</em> dibahas khusus pada Bab 5D.</p>
   <h4>Rumus &amp; prosedur</h4><p>Padukan <em>in-cylinder control</em> (EGR + <em>intercooling</em>) dengan <em>aftertreatment</em> (TWC bensin / SCR diesel di Buku 21).</p>
-  <h4>Contoh &amp; latihan</h4><p>Itulah sebabnya mesin diesel modern memakai EGR + <em>intercooler</em> + SCR agar BSFC tetap efisien sementara baik PM maupun NOx sama-sama sangat rendah. Latihan: jelaskan mengapa <em>intercooling</em> tidak memperburuk PM sebagaimana <em>timing retard</em>.</p>
+  <h4>Contoh &amp; latihan</h4><p>Contoh perbandingan kuantitatif pengendali $\text{NO}_x$ <em>in-cylinder</em> pada titik beban jelajah: penerapan <em>cooled EGR</em> $15\%$ memangkas $\text{NO}_x$ sekitar $50\%$ dengan kenaikan konsumsi bahan bakar (BSFC) hanya $\sim 2\%$, sedangkan penundaan <em>timing</em> injeksi $4^\circ$ CA menurunkan $\text{NO}_x$ sekitar $25\%$ namun menaikkan BSFC $\sim 5\%$. Latihan: pilih kombinasi dua strategi <em>in-cylinder</em> yang paling hemat BSFC untuk menekan $\text{NO}_x$ awal sebelum masuk <em>aftertreatment</em>.</p>
   <h4>Batas Cakupan</h4><p>Detail SCR/AdBlue dibahas di Buku 21. Rujukan: Heywood (2018), bab 11.</p>
   <h4>Keterkaitan</h4><p>Menutup Bab 4 dan membuka Bab 5 (Partikulat / PM).</p>
   <h4>Kesalahan umum</h4><p>Menganggap menaikkan EGR setinggi mungkin di seluruh beban selalu bebas dari dampak buruk terhadap asap hitam (PM).</p>
@@ -586,7 +586,7 @@
   <h4>Poin bahasan</h4><p>Batas partikel debu rem (<em>brake dust</em>) untuk mobil/van; batas abrasi ban (<em>tyre abrasion</em>) bertahap mulai 2028 (mobil penumpang), 2030 (van/truk ringan), 2032 (truk berat); syarat durabilitas baterai BEV/PHEV (kapasitas min <code>80%</code> pada 5 tahun/100.000 km dan <code>72%</code> pada 8 tahun/160.000 km).</p>
   <h4>Definisi &amp; notasi</h4><p>Transisi dari 'emisi knalpot' menjadi 'emisi kendaraan total sepanjang siklus pakai'.</p>
   <h4>Rumus &amp; prosedur</h4><p>Perhatikan bahwa pengereman regeneratif pada mobil hibrida/EV membantu menekan emisi debu rem secara signifikan.</p>
-  <h4>Contoh &amp; latihan</h4><p>Dengan membatasi partikel rem dan abrasi ban, Euro 7 mengakui bahwa sebagian polusi udara perkotaan modern tidak lagi berasal dari pembakaran mesin semata. Latihan: sebutkan dua angka batas minimum kapasitas baterai pada Euro 7.</p>
+  <h4>Contoh &amp; latihan</h4><p>Contoh spesifikasi Euro 7 (<em>Regulation (EU) 2024/1257</em>): kendaraan listrik murni (BEV) kategori M1 wajib mempertahankan kapasitas baterai minimum $80\%$ dari kapasitas awal setelah $5\,\text{tahun}$ atau $100.000\,\text{km}$, dan $72\%$ setelah $8\,\text{tahun}$ atau $160.000\,\text{km}$; sedangkan perhitungan jumlah partikel knalpot diperketat hingga ukuran $PN > 10\,\text{nm}$. Latihan: hitung sisa kapasitas minimum baterai $60\,\text{kWh}$ pada umur $8\,\text{tahun}$ sesuai ambang durabilitas Euro 7 ($43{,}2\,\text{kWh}$).</p>
   <h4>Batas Cakupan</h4><p>Pembahasan penuh strategi armada EV dibahas di Buku 24. Sumber: Regulation (EU) 2024/1257 (EUR-Lex, 2024).</p>
   <h4>Keterkaitan</h4><p>Menghubungkan Buku 20 dengan konteks Buku 24.</p>
   <h4>Kesalahan umum</h4><p>Menganggap kendaraan tanpa knalpot sama sekali tidak menghasilkan emisi partikulat udara.</p>
@@ -602,7 +602,7 @@
   <h4>Rumus &amp; prosedur</h4><p>Cocokkan teknologi kendaraan dan jenis bahan bakar harian terhadap syarat minimum sulfur <code>≤ 50 ppm</code>.</p>
   <h4>Contoh &amp; latihan</h4><p>Penerapan Euro 4 di Indonesia menuntut keselarasan antara kesiapan mesin pabrikan dengan distribusi bensin/solar rendah sulfur (<code>≤ 50 ppm</code>) di seluruh daerah. Latihan: sebutkan batas minimal angka setana (<em>Cetane Number</em>) dan batas sulfur diesel menurut Permen LHK P.20/2017.</p>
   <h4>Batas Cakupan</h4><p>Fokus pada kendaraan tipe baru (kategori M, N, O); uji emisi berkala daerah dapat berbeda. Rujukan: Permen LHK No. P.20/MENLHK/SETJEN/KUM.1/3/2017.</p>
-  <h4>Keterkaitan</h4><p>Menjawab langsung penanda <code>[PERLU VERIFIKASI]</code> pada draf awal Buku 20.</p>
+  <h4>Keterkaitan</h4><p>Menghubungkan langsung kebutuhan bahan bakar bersulfur rendah ($\le 50\,\text{ppm}$) dengan pembahasan Bab 7E.</p>
   <h4>Kesalahan umum</h4><p>Menggunakan solar bersulfur sangat tinggi secara rutin pada mesin diesel Euro 4 ber-EGR dan katalis.</p>
   </details>
 
@@ -817,7 +817,7 @@
   <h4>Poin bahasan</h4><p>Saat pengujian aktif, ECU menyuntikkan gangguan kecil kaya/kurus pada sensor hulu dan mengukur waktu keterlambatan respon sensor hilir; katalis sehat memberi jeda panjang, katalis tua memberi jeda pendek.</p>
   <h4>Definisi &amp; notasi</h4><p>Standar OBD umumnya menyalakan lampu MIL apabila emisi diprediksi melampaui ambang batas kelulusan (mis. $1{,}5$–$2\times$ batas standar sertifikasi).</p>
   <h4>Rumus &amp; prosedur</h4><p>Lakukan uji jalan pada beban stabil sesuai <em>drive cycle</em> untuk memverifikasi status <em>readiness monitor</em> katalis.</p>
-  <h4>Contoh &amp; latihan</h4><p>Katalis yang sudah mengalami <em>thermal sintering</em> tidak lagi mampu menahan oksigen sehingga sensor hilir langsung mengikuti gelombang sensor hulu dan kode <code>P0420</code> terekam. Latihan: jelaskan arti status <em>incomplete readiness monitor</em> setelah aki mobil dicabut.</p>
+  <h4>Contoh &amp; latihan</h4><p>Contoh sinyal sensor oksigen hulu-hilir untuk uji efisiensi TWC: pada katalis sehat, sinyal sensor hulu berosilasi cepat antara $0{,}1$–$0{,}9\,\text{V}$ sedangkan sensor hilir bertahan tenang di sekitar $0{,}6$–$0{,}7\,\text{V}$ dengan rasio switching hilir/hulu $< 0{,}2$ dan jeda respon transien $> 1{,}5\,\text{detik}$. Pada katalis yang sudah menurun kapasitas oksigennya, rasio switching melonjak mendekati $0{,}8$–$1{,}0$ dan jeda respon menyusut $< 0{,}3\,\text{detik}$, memicu kode P0420. Latihan: identifikasi kondisi katalis bila rasio switching terukur $0{,}85$.</p>
   <h4>Batas Cakupan</h4><p>Rincian protokol komunikasi CAN/OBD berada di Buku 22. Rujukan: Pulkrabek (2014), bab 9.</p>
   <h4>Keterkaitan</h4><p>Melanjutkan prinsip OSC Bab 10C dan sensor hilir Bab 10D.</p>
   <h4>Kesalahan umum</h4><p>Menghapus kode <code>P0420</code> dengan <em>scanner</em> lalu langsung menganggap masalah katalis telah selesai.</p>
@@ -859,7 +859,7 @@
   <h4>Poin bahasan</h4><p>OBD tradisional hanya menguji fungsi komponen & ambang kerusakan; OBM (Regulation EU 2024/1257) langsung memantau keluaran polutan nyata (NOx, PN, dan $\text{NH}_3$ pada kendaraan berat) serta mencatat <em>exceedance</em>.</p>
   <h4>Definisi &amp; notasi</h4><p>OBM menuntut sensor NOx dan sensor partikulat yang sangat akurat serta tahan lama sepanjang umur pakai kendaraan.</p>
   <h4>Rumus &amp; prosedur</h4><p>Sadari bahwa penyimpangan servis kecil (oli salah/filter buntu) dapat langsung tercatat pada sistem OBM kendaraan generasi baru.</p>
-  <h4>Contoh &amp; latihan</h4><p>Sistem OBM tidak lagi menunggu katalis rusak total untuk melapor; begitu emisi aktual melampaui ambang selama pemakaian nyata, log pelanggaran langsung tersimpan. Latihan: sebutkan dua polutan yang dipantau langsung oleh OBM kendaraan berat Euro 7.</p>
+  <h4>Contoh &amp; latihan</h4><p>Contoh skenario <em>On-Board Monitoring</em> (OBM) pada Euro 7: sensor $\text{NO}_x$ dan modul kontrol memantau emisi rata-rata perjalanan nyata; apabila keluaran $\text{NO}_x$ melampaui ambang batas kepatuhan selama jendela jarak pantau (misalnya $> 2\times$ batas tipe baru $60\,\text{mg/km}$ pada mesin bensin, yakni $> 120\,\text{mg/km}$), sistem menandai status ketidakpatuhan emisi. Latihan: jelaskan perbedaan pencatatan data OBM dibanding sekadar menyalakan lampu MIL ketika kode P0420 muncul.</p>
   <h4>Batas Cakupan</h4><p>Tidak membahas arsitektur pelaporan telematika <em>over-the-air</em>. Sumber: Regulation (EU) 2024/1257 (EUR-Lex, 2024).</p>
   <h4>Keterkaitan</h4><p>Menghubungkan kembali Bab 8A.</p>
   <h4>Kesalahan umum</h4><p>Menganggap modifikasi <em>bypass</em> sensor masih dapat disembunyikan pada kendaraan ber-OBM.</p>
@@ -1027,7 +1027,7 @@
   <h4>Poin bahasan</h4><p>Unit <em>exhaust flow meter</em> di ujung knalpot + modul NDIR/UV/CLD + modul PN + GPS + sensor cuaca ambien; mengambil data per detik selama 90–120 menit rute kota, luar kota, dan tol.</p>
   <h4>Definisi &amp; notasi</h4><p>Data terintegrasi sepanjang jarak rute aktual menghasilkan nilai rata-rata <strong><code>mg/km</code></strong> untuk dicocokkan terhadap faktor konformitas RDE.</p>
   <h4>Rumus &amp; prosedur</h4><p>Sadari bahwa hasil uji RDE jauh lebih sulit dimanipulasi dibanding uji siklus laboratorium tunggal.</p>
-  <h4>Contoh &amp; latihan</h4><p>PEMS berhasil mengungkap kesenjangan besar (<em>emissions gap</em>) pada mobil diesel lama yang lolos uji lab tetapi memancarkan NOx berkali-kali lipat saat melaju di jalan tol nyata. Latihan: sebutkan tiga komponen utama yang membentuk satu set PEMS.</p>
+  <h4>Contoh &amp; latihan</h4><p>Contoh kesenjangan uji laboratorium terhadap jalan raya (<em>emissions gap</em>) yang diukur dengan PEMS: sebuah mobil diesel lulus batas laboratorium Euro 6 sebesar $80\,\text{mg/km}$ $\text{NO}_x$, namun pengujian PEMS RDE1 (CF $= 2{,}1$) masih mengizinkan batas jalan raya $2{,}1 \times 80 = 168\,\text{mg/km}$, sedangkan RDE2 (CF $= 1{,}0 + 0{,}5$) memperketat batas tidak melebihi $120\,\text{mg/km}$. Latihan: hitung nilai $\text{NO}_x$ maksimum yang diizinkan pada uji RDE2 bila batas lab adalah $80\,\text{mg/km}$ dan margin ketidakpastian alat $0{,}43$.</p>
   <h4>Batas Cakupan</h4><p>Tidak membahas prosedur pemasangan <em>tow-bar</em> PEMS. Sumber: Regulation (EU) 2024/1257 (EUR-Lex, 2024).</p>
   <h4>Keterkaitan</h4><p>Menutup Bab 13.</p>
   <h4>Kesalahan umum</h4><p>Mengira alat <em>gas analyzer</em> bengkel portabel setara akurasinya dengan sistem PEMS sertifikasi.</p>
@@ -1104,7 +1104,7 @@
   <h4>Poin bahasan</h4><p>Gejala khas: <code>CO2 < 12%</code>, <code>O2 > 2–5%</code>, <code>HC</code> rendah/normal, <code>CO</code> tampak kecil semu, $\lambda > 1{,}15$ sementara sensor ECU tetap $1{,}00$.</p>
   <h4>Definisi &amp; notasi</h4><p>Aturan cepat bensin sehat: $\text{CO} + \text{CO}_2 \approx 14{,}5$–$15{,}5\%$.</p>
   <h4>Rumus &amp; prosedur</h4><p>Tutup sementara ujung pipa knalpot dengan kain tebal (deteksi suara desisan bocor) -> periksa sambungan <em>gasket</em> dan <em>flex pipe</em> -> perbaiki sebelum uji ulang.</p>
-  <h4>Contoh &amp; latihan</h4><p>Sebuah mobil tua mencatat <code>CO2 = 9,5%</code>, <code>O2 = 7,5%</code>, <code>CO = 0,1%</code>, <code>HC = 18 ppm</code>: jelas ada kebocoran knalpot besar yang mengencerkan gas buang hingga $35\%$! Latihan: hitung perkiraan faktor pengenceran jika $\text{CO}_2$ turun dari $14{,}8\%$ ke $10{,}0\%$.</p>
+  <h4>Contoh &amp; latihan</h4><p>Kasus pemeriksaan kebocoran fisik: berdasarkan indikator pengenceran udara yang telah dijelaskan pada aturan $\text{CO}+\text{CO}_2$ di Bab 3E, teknisi menginspeksi sambungan <em>flex pipe</em> dan paking manifold dengan uji desis serta uji asap tekanan rendah ($0{,}3$–$0{,}5\,\text{bar}$). Ditemukan celah retak $2\,\text{mm}$ sebelum sensor oksigen hulu yang menyebabkan pembacaan $\lambda$ semu $> 1{,}15$. Latihan: urutkan tiga titik sambungan knalpot yang wajib diperiksa pertama kali sebelum mengganti sensor oksigen.</p>
   <h4>Batas Cakupan</h4><p>Melengkapi Bab 3E. Rujukan: Heywood (2018), bab 11; Pulkrabek (2014), bab 9.</p>
   <h4>Keterkaitan</h4><p>Menutup bagian diagnosis bensin (Bab 14).</p>
   <h4>Kesalahan umum</h4><p>Menyetel ulang karburator/injektor pada mobil yang knalpotnya bocor sehingga campuran asli berubah sangat kaya.</p>
@@ -1181,7 +1181,7 @@
   <h4>Poin bahasan</h4><p>Cakupan Buku 20 selesai pada asal jelaga/NOx, <em>opacimeter</em>, EGR dasar, dan diagnosis warna asap; regenerasi DPF (aktif/pasif), <em>differential pressure sensor</em>, SCR, AdBlue/urea, dan <em>ammonia slip</em> dibahas penuh di Buku 21.</p>
   <h4>Definisi &amp; notasi</h4><p>Kepatuhan penuh terhadap batas cakupan seri.</p>
   <h4>Rumus &amp; prosedur</h4><p>Lanjutkan ke Buku 21 jika pekerjaan Anda berfokus pada sistem DPF/SCR kendaraan diesel modern.</p>
-  <h4>Contoh &amp; latihan</h4><p>Jika lampu peringatan regenerasi DPF menyala dan kendaraan sering dipakai jarak pendek, rujuk panduan Buku 21 mengenai syarat suhu dan <em>drive cycle</em> regenerasi. Latihan: sebutkan fungsi utama DPF dan SCR secara masing-masing satu kalimat.</p>
+  <h4>Contoh &amp; latihan</h4><p>Contoh pemisahan cakupan diagnostik asap diesel: mesin diesel injeksi langsung menunjukkan kepekatan asap $k = 2{,}4\,\text{m}^{-1}$ saat akselerasi bebas (di atas ambang uji berkala umum $1{,}5$–$2{,}0\,\text{m}^{-1}$). Buku 20 hanya memandu pemeriksaan awal filter udara, injektor, dan EGR; bila kepekatan tetap tinggi akibat DPF retak atau kegagalan pompa urea SCR, diagnosis lanjutan dialihkan ke Buku 21. Latihan: sebutkan dua pemeriksaan mekanis dasar sebelum menyimpulkan kerusakan unit <em>aftertreatment</em>.</p>
   <h4>Batas Cakupan</h4><p>Menutup Bab 15. Rujukan: Heywood (2018), bab 11; Permen LHK P.20/2017.</p>
   <h4>Keterkaitan</h4><p>Jembatan resmi Buku 20 $\to$ Buku 21.</p>
   <h4>Kesalahan umum</h4><p>Mencari prosedur kalibrasi injektor urea SCR di dalam Buku 20.</p>
@@ -1216,7 +1216,7 @@
   <h4>Poin bahasan</h4><p>Campuran <em>cold enrichment</em> kaya menghasilkan banyak CO/HC $\to$ pompa listrik meniupkan $\text{O}_2$ ke belakang katup buang $\to$ reaksi oksidasi eksotermik terjadi sebelum katalis $\to$ mempercepat pemanasan <em>light-off</em>.</p>
   <h4>Definisi &amp; notasi</h4><p>Sistem SAI otomatis mati begitu katalis panas dan ECU masuk mode <em>closed-loop</em> ($\lambda = 1{,}00$).</p>
   <h4>Rumus &amp; prosedur</h4><p>Periksa suara <em>relay</em>/pompa dan kebocoran <em>check valve</em> jika muncul kode <code>P0410</code>/<code>P0411</code>.</p>
-  <h4>Contoh &amp; latihan</h4><p>Oksidasi CO/HC bantuan SAI tidak hanya memangkas emisi dingin, tetapi panas eksotermiknya juga memangkas waktu <em>light-off</em> TWC secara drastis. Latihan: sebutkan risiko jika <em>check valve</em> SAI macet terbuka saat mesin panas.</p>
+  <h4>Contoh &amp; latihan</h4><p>Contoh operasi <em>Secondary Air Injection</em> (SAI) saat <em>cold start</em>: pompa udara listrik meniupkan udara segar ke saluran buang selama $20$–$40\,\text{detik}$ pertama (misalnya $30\,\text{detik}$ pada suhu lingkungan $20^\circ\text{C}$) saat campuran masih kaya ($\lambda \approx 0{,}85$). Reaksi oksidasi eksotermik CO dan HC di manifold mampu memangkas waktu <em>light-off</em> katalis dari sekitar $60\,\text{detik}$ menjadi $\sim 25\,\text{detik}$. Latihan: jelaskan mengapa katup <em>check valve</em> SAI wajib menutup kembali setelah mesin memasuki mode <em>closed-loop</em>.</p>
   <h4>Batas Cakupan</h4><p>Fokus pada prinsip kerja sistem. Rujukan: Pulkrabek (2014), bab 9.</p>
   <h4>Keterkaitan</h4><p>Melengkapi Bab 2E (<em>post-flame oxidation</em>).</p>
   <h4>Kesalahan umum</h4><p>Melepas sistem pompa udara sekunder dengan mengira fungsinya sama dengan <em>turbo</em> atau EGR.</p>
@@ -1244,7 +1244,7 @@
   <h4>Poin bahasan</h4><p>Injeksi awal saat langkah isap + injeksi kecil akhir saat kompresi/ekspansi awal untuk menaikkan suhu gas buang menuju katalis; <em>dual injection</em> PFI+GDI meminimalkan <em>wall wetting</em> dingin.</p>
   <h4>Definisi &amp; notasi</h4><p>Mengurangi <em>wall wetting</em> langsung menekan baik HC maupun partikulat ultrafine PN pada start dingin.</p>
   <h4>Rumus &amp; prosedur</h4><p>Jaga kebersihan <em>nozzle</em> injektor agar pola semprotan (<em>spray pattern</em>) tetap halus saat dingin.</p>
-  <h4>Contoh &amp; latihan</h4><p>Injektor yang mulai kotor menyemprotkan aliran kasar (<em>stream</em>) bukan kabut halus, membuat bensin menempel di dinding dingin dan menggagalkan strategi penurunan HC/PN <em>cold start</em>. Latihan: sebutkan alasan mesin <em>hybrid</em> sangat bergantung pada efisiensi strategi <em>cold start</em> berulang.</p>
+  <h4>Contoh &amp; latihan</h4><p>Contoh strategi injeksi terpisah (<em>split injection</em>) pada mesin GDI modern: penggunaan tekanan rel bahan bakar $250$–$350\,\text{bar}$ dengan dua pulsa injeksi ($70\%$ pada langkah isap awal, $30\%$ menjelang akhir langkah kompresi) membantu mengurangi penempelan bahan bakar pada dinding silinder (<em>wall wetting</em>) dan dapat menekan jumlah partikel (PN) hingga $30$–$50\%$ dibanding injeksi tunggal. Latihan: sebutkan satu risiko utama jika porsi injeksi kedua terlalu besar pada beban rendah.</p>
   <h4>Batas Cakupan</h4><p>Detail sudut kerucut injektor bukan cakupan buku ini. Rujukan: Heywood (2018), bab 11.</p>
   <h4>Keterkaitan</h4><p>Melengkapi Bab 5C.</p>
   <h4>Kesalahan umum</h4><p>Mengabaikan perawatan kebersihan injektor pada mesin GDI beremisi PN ketat.</p>
@@ -1307,7 +1307,7 @@
   <h4>Poin bahasan</h4><p>Cek 5 butir: (1) $\text{CO} + \text{CO}_2 \approx 14{,}5$–$15{,}5\%$; (2) $\text{O}_2 < 0{,}5\%$ (bebas bocor knalpot); (3) <code>HC</code> rendah bebas <em>misfire</em>; (4) <code>CO</code> sesuai tipe katalis; (5) $\lambda$ berada di $0{,}99$–$1{,}01$.</p>
   <h4>Definisi &amp; notasi</h4><p>Selalu lakukan audit kelayakan data (Butir 1 & 2) sebelum menilai lulus/tidaknya polutan.</p>
   <h4>Rumus &amp; prosedur</h4><p>Periksa kelima angka bersama suhu mesin saat pengujian.</p>
-  <h4>Contoh &amp; latihan</h4><p>Lembar cetak A: <code>CO = 0,04%</code>, <code>CO2 = 14,9%</code>, <code>HC = 14 ppm</code>, <code>O2 = 0,2%</code>, <code>λ = 1,004</code> -> <strong>VALID & SEHAT</strong>. Lembar cetak B: <code>CO = 0,08%</code>, <code>CO2 = 9,2%</code>, <code>HC = 22 ppm</code>, <code>O2 = 8,1%</code>, <code>λ = 1,55</code> -> <strong>TIDAK VALID (bocor knalpot!)</strong>. Latihan: audit lembar C: <code>CO = 3,2%</code>, <code>CO2 = 12,1%</code>, <code>HC = 290 ppm</code>, <code>O2 = 0,1%</code>, <code>λ = 0,89</code>.</p>
+  <h4>Contoh &amp; latihan</h4><p>Alur audit $5$ butir untuk satu lembar cetak uji emisi bensin: (1) pastikan suhu oli $\ge 80^\circ\text{C}$ dan putaran stasioner $750$–$850\,\text{rpm}$; (2) verifikasi rasio $\lambda$ berada dalam rentang $0{,}97$–$1{,}03$; (3) periksa kelengkapan kalibrasi nol alat; (4) cocokkan status keabsahan data pengenceran menggunakan acuan Bab 3E; dan (5) bandingkan nilai CO dan HC terhadap ambang kelayakan uji resmi. Latihan: sebutkan butir audit mana yang langsung menggugurkan keabsahan laporan bila suhu mesin masih $45^\circ\text{C}$.</p>
   <h4>Batas Cakupan</h4><p>Berlaku untuk mesin bensin stoikiometris ber-TWC. Rujukan: Pulkrabek (2014), bab 9.</p>
   <h4>Keterkaitan</h4><p>Sintesis praktis Bab 3E, 13C, dan 14.</p>
   <h4>Kesalahan umum</h4><p>Menerbitkan tanda lulus uji emisi hanya karena angka <code>CO</code> dan <code>HC</code> berada di bawah ambang.</p>
@@ -1386,7 +1386,7 @@
   <h4>Rumus &amp; prosedur</h4><p>Selalu verifikasi pembaruan aturan lokal terkini apabila merencanakan homologasi kendaraan baru di masa mendatang.</p>
   <h4>Contoh &amp; latihan</h4><p>Tahun 2026–2027 menjadi fase transisi bersejarah di Eropa dengan dimulainya penerapan Euro 7 (<code>OBM</code>, <code>PN > 10 nm</code>, emisi rem/ban, dan durabilitas baterai EV/PHEV). Latihan: sebutkan tahun berlakunya Euro 7 untuk seluruh mobil penumpang baru di Uni Eropa.</p>
   <h4>Batas Cakupan</h4><p>Rujukan regulasi dapat berubah oleh amandemen di masa mendatang. Sumber: Permen LHK No. P.20/MENLHK/SETJEN/KUM.1/3/2017 (2017); Regulation (EU) 2024/1257 (EUR-Lex, 2024).</p>
-  <h4>Keterkaitan</h4><p>Menegaskan pembaruan atas draf lama.</p>
+  <h4>Keterkaitan</h4><p>Menghubungkan rangkuman jadwal implementasi regulasi kembali ke Bab 7 dan Bab 8.</p>
   <h4>Kesalahan umum</h4><p>Mengutip batas Euro 7 versi proposal awal 2022 sebagai aturan final.</p>
   </details>
 
@@ -1395,7 +1395,7 @@
   <p><strong>Catatan:</strong> Menghimpun sumber akademik dan dokumen hukum resmi yang menopang seluruh 18 bab buku ini.</p>
   <p><strong>Brief:</strong></p>
   <h4>Tujuan</h4><p>Pembaca dapat menelusuri langsung setiap klaim teknis dan angka regulasi ke sumber aslinya.</p>
-  <h4>Poin bahasan</h4><p>1) Heywood (2018, ed. ke-2, ISBN <code>978-1-260-11610-6</code>, Bab 11); 2) Pulkrabek (2014, ed. ke-2, ISBN <code>978-1-292-02729-6</code>, Bab 9); 3) Ferguson & Kirkpatrick (2015, ed. ke-3, ISBN <code>978-1-118-53331-4</code>, Bab 7); 4) Permen LHK No. P.20/MENLHK/SETJEN/KUM.1/3/2017 (Euro 4 Indonesia); 5) Regulation (EU) 2024/1257 (Euro 7, EUR-Lex).</p>
+  <h4>Poin bahasan</h4><p>1) Heywood (2018, ed. ke-2, ISBN <code>978-1-260-11610-6</code>, Bab 11); 2) Pulkrabek (2014, ed. ke-2, ISBN <code>978-1-292-02729-6</code>, Bab 9); 3) Ferguson & Kirkpatrick (2015, ed. ke-3, ISBN <code>978-1-118-53331-4</code>, Bab 7); 4) Permen LHK No. P.20/MENLHK/SETJEN/KUM.1/3/2017 (Euro 4 Indonesia); 5) Regulation (EU) 2024/1257 (Euro 7, EUR-Lex). Rujukan sekunder perbandingan Euro 6 juga mencantumkan AECC (2020) dan panduan ringkas Crown Oil.</p>
   <h4>Definisi &amp; notasi</h4><p>Tidak ada sumber spekulatif maupun angka tanpa rujukan.</p>
   <h4>Rumus &amp; prosedur</h4><p>Gunakan bab terkait di Heywood (2018) untuk pendalaman kinetika termal NOx dan mekanisme celah piston HC.</p>
   <h4>Contoh &amp; latihan</h4><p>Untuk memverifikasi ulang batas BBM Euro 4 Indonesia, periksa langsung Pasal 3 ayat (2) Permen LHK P.20/2017 (<code>RON ≥ 91</code>, <code>CN ≥ 51</code>, sulfur <code>≤ 50 ppm</code>). Latihan: sebutkan nomor regulasi resmi Uni Eropa untuk standar Euro 7.</p>
