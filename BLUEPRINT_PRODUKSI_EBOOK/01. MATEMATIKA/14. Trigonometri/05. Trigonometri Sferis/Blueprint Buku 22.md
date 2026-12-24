@@ -1597,7 +1597,7 @@
   <p>1. Hitung tan(c_i/2) = [sin((A+B_i)/2)/sin(|A−B_i|/2)] · tan(|a−b|/2). 2. Hitung cot(C_i/2) = [sin((a+b)/2)/sin(|a−b|/2)] · tan(|A−B_i|/2). 3. Kalikan 2 untuk memperoleh c_i dan C_i.</p>
 
   <h4>Contoh &amp; latihan</h4>
-  <p>Untuk a = 50°, b = 60°, A = 55° (sin B ≈ 0,92616), kedua cabang valid karena b &gt; a dan B_i &gt; A. Cabang 1 (B_1 ≈ 67,83°): tan(c_1/2) ≈ 0,68762 ⇒ c_1 ≈ 69,03° dan cot(C_1/2) ≈ 1,05681 ⇒ C_1 ≈ 86,84°. Cabang 2 (B_2 ≈ 112,17°): tan(c_2/2) ≈ 0,18174 ⇒ c_2 ≈ 20,60° dan cot(C_2/2) ≈ 5,12333 ⇒ C_2 ≈ 22,10°. Latihan: Hitung lebihan sferis E_1 dan E_2 dari kedua cabang solusi pada contoh 10C di atas.</p>
+  <p>Untuk a = 50°, b = 60°, A = 55° (sin B ≈ 0,92607), kedua cabang valid karena b &gt; a dan B_i &gt; A. Cabang 1 (B_1 ≈ 67,83°): tan(c_1/2) ≈ 0,68762 ⇒ c_1 ≈ 69,03° dan cot(C_1/2) ≈ 1,05681 ⇒ C_1 ≈ 86,84°. Cabang 2 (B_2 ≈ 112,17°): tan(c_2/2) ≈ 0,18174 ⇒ c_2 ≈ 20,60° dan cot(C_2/2) ≈ 5,12333 ⇒ C_2 ≈ 22,10°. Latihan: Hitung lebihan sferis E_1 dan E_2 dari kedua cabang solusi pada contoh 10C di atas.</p>
 
   <h4>Batas Cakupan</h4>
   <p>Lingkup 10C: penyelesaian lengkap (c_i, C_i) pada kasus SSA dua solusi.</p>
@@ -2535,7 +2535,7 @@
   <p>1. Tulis 1 − cos a = 1 − cos b cos c − sin b sin c cos A. 2. Substitusi cos b cos c = cos(b−c) − sin b sin c. 3. Bagi 2 untuk memperoleh hav(a) = hav(b−c) + sin b sin c hav(A).</p>
 
   <h4>Contoh &amp; latihan</h4>
-  <p>Untuk sisi kecil a = 0,1 rad, b = 0,15 rad, C = 60°, rumus sferis eksak memberi c ≈ 0,13229 rad, selisih tipis dari hukum kosinus datar √(0,01 + 0,0225 − 0,015) = 0,13229 rad hingga 5 desimal. Latihan: Buktikan bahwa hav(60°) = 0,25 dan hav(90°) = 0,5.</p>
+  <p>Untuk sisi kecil a = 0,1 rad, b = 0,15 rad, C = 60°, rumus sferis eksak memberi c ≈ 0,13208 rad, berselisih tipis (≈ 0,00021 rad) dari hukum kosinus datar √(0,01 + 0,0225 − 0,015) = 0,13229 rad. Latihan: Buktikan bahwa hav(60°) = 0,25 dan hav(90°) = 0,5.</p>
 
   <h4>Batas Cakupan</h4>
   <p>Lingkup 16A: derivasi aljabar rumus haversine dari hukum kosinus Buku 22.</p>
@@ -2994,7 +2994,7 @@
   <p>Uji validitas cabang SSA: (a − b)(A − B_i) &gt; 0 dengan b &gt; a ⇒ B_i &gt; A; penyelesaian lanjutan memakai Analogi Napier.</p>
 
   <h4>Rumus &amp; prosedur</h4>
-  <p>1. Hitung sin B = (sin 60° sin 40°)/sin 45° ≈ 0,78734. 2. Tentukan B_1 ≈ 51,93° dan B_2 ≈ 128,07°; uji keduanya terhadap (a − b)(A − B_i) &gt; 0. 3. Hitung c_i, C_i memakai Analogi Napier serta E_i = A + B_i + C_i − 180°.</p>
+  <p>1. Hitung sin B = (sin 60° sin 40°)/sin 45° ≈ 0,78725. 2. Tentukan B_1 ≈ 51,93° dan B_2 ≈ 128,07°; uji keduanya terhadap (a − b)(A − B_i) &gt; 0. 3. Hitung c_i, C_i memakai Analogi Napier serta E_i = A + B_i + C_i − 180°.</p>
 
   <h4>Contoh &amp; latihan</h4>
   <p>Untuk SSA (a = 45°, b = 60°, A = 40°), diperoleh dua cabang solusi lengkap: Cabang 1: B_1 ≈ 51,93°, c_1 ≈ 84,65°, C_1 ≈ 115,17°, lebihan E_1 ≈ 27,09°. Cabang 2: B_2 ≈ 128,07°, c_2 ≈ 21,34°, C_2 ≈ 19,31°, lebihan E_2 ≈ 7,38°. Keduanya memenuhi syarat urutan sisi–sudut. Latihan: Verifikasi konstanta rasio sinus sin c_1/sin C_1 dan sin c_2/sin C_2 terhadap sin 45°/sin 40° ≈ 1,1000.</p>
