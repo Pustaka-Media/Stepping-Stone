@@ -1887,10 +1887,10 @@
     <li>Pintu panel berengsel yang dicat powder coating tidak boleh diandalkan sebagai jalur konduktor PE tanpa kabel jumper fleksibel.</li>
     <li>Pemilihan kabel jumper fleksibel hijau-kuning (atau copper braid) dengan luas penampang yang sesuai terhadap perangkat yang dipasang di pintu (power meter, lampu indikator, selector switch).</li>
     <li>Penggunaan ring bergerigi bintang (star/serrated lock washer) untuk menembus lapisan cat pada stud grounding pintu dan bodi.</li>
-    <li>Batas verifikasi kontinuitas sirkuit proteksi IEC 61439-1: resistansi &lt; 0,1 Ω antara bagian konduktif terbuka dan terminal PE utama.</li>
+    <li>Batas verifikasi kontinuitas sirkuit proteksi IEC 61439-1: resistansi kurang dari 0,1 Ω antara bagian konduktif terbuka dan terminal PE utama. Sumber: IEC 61439-1:2020 Klausul 10.5.2; SNI 0225:2020 (PUIL 2020) Bagian 5-54.</li>
   </ul>
   <h4>Definisi &amp; notasi</h4>
-  <p>Ikatan ekuipotensial (equipotential bonding); copper braid strap; serrated washer; uji kontinuitas &lt; 0,1 Ω. Sumber: IEC 61439-1:2020 Klausul 10.5.2.</p>
+  <p>Ikatan ekuipotensial (equipotential bonding); copper braid strap; serrated washer; uji kontinuitas kurang dari 0,1 Ω. Sumber: IEC 61439-1:2020 Klausul 10.5.2.</p>
   <h4>Rumus &amp; prosedur</h4>
   <p>Prosedur perakitan bonding pintu: (1) gunakan stud las khusus grounding pada pintu dan bodi; (2) kerok sedikit lapisan cat di bawah ring atau gunakan washer bergerigi khusus; (3) pasang jumper fleksibel dengan loop tekuk secukupnya agar tidak patah akibat gerakan buka-tutup pintu berulang.</p>
   <h4>Contoh &amp; latihan</h4>
