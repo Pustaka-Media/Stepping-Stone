@@ -398,33 +398,33 @@
   </details>
 
   <details>
-  <summary><h3>D. Kesetaraan Materi–Energi Gelap (z_mL) vs Percepatan (z_acc)</h3></summary>
+  <summary><h3>D. Komparasi Laju Pengenceran dan Pergantian Dominasi Tiga Era</h3></summary>
 
-  <p><strong>Catatan:</strong> Menghitung dan membedakan titik ketika $\rho_\Lambda = \rho_m$ ($z \approx 0{,}30$) terhadap titik ketika ekspansi mulai mempercepat ($z \approx 0{,}63$).</p>
+  <p><strong>Catatan:</strong> Merangkum secara aljabar mengapa ekspansi ruang secara otomatis menggeser dominasi energi dari radiasi menuju materi lalu energi gelap.</p>
   <p><strong>Brief:</strong></p>
-  <h4>Tujuan</h4><p>Pembaca mampu membuktikan secara aljabar mengapa percepatan dimulai lebih dulu daripada kesetaraan kerapatan $\rho_\Lambda = \rho_m$.</p>
-  <h4>Poin bahasan</h4><p>Hubungan faktor $(2)^{1/3} \approx 1{,}26$ dari rumus percepatan Friedmann $\ddot{a}/a \propto -(\rho + 3p/c^2)$. Sumber: Planck Collaboration (2018, arXiv:1807.06209).</p>
-  <h4>Definisi &amp; notasi</h4><p>$1 + z_{m\Lambda} = (\Omega_\Lambda / \Omega_m)^{1/3}$; $1 + z_{\mathrm{acc}} = (2\Omega_\Lambda / \Omega_m)^{1/3}$.</p>
-  <h4>Rumus &amp; prosedur</h4><p>1) Masukkan $\Omega_m = 0{,}315$ dan $\Omega_\Lambda = 0{,}685$; 2) Hitung $z_{m\Lambda}$; 3) Bandingkan terhadap $z_{\mathrm{acc}}$ dari Bab 2.E.</p>
-  <h4>Contoh &amp; latihan</h4><p>Diperoleh $z_{m\Lambda} = (0{,}685/0{,}315)^{1/3} - 1 \approx 0{,}296$ (~3,4 Gyr lalu), sedangkan percepatan telah dimulai sejak $z_{\mathrm{acc}} \approx 0{,}63$ (~6,0 Gyr lalu)! Latihan: jelaskan arti angka $2$ dalam faktor $2\Omega_\Lambda$ menggunakan tekanan negatif $p_\Lambda = -\rho_\Lambda c^2$.</p>
-  <h4>Batas Cakupan</h4><p>Khusus untuk konstanta kosmologis murni $w = -1$. Sumber: Planck Collaboration (2018, arXiv:1807.06209).</p>
-  <h4>Keterkaitan</h4><p>Menjadi penanda kronologis masuknya era modern di Bab 15–16.</p>
-  <h4>Kesalahan umum</h4><p>Menulis bahwa percepatan kosmik baru dimulai ketika $\rho_\Lambda$ melampaui $\rho_m$.</p>
+  <h4>Tujuan</h4><p>Pembaca mampu membandingkan gradien logaritmik $\frac{d\ln\rho_i}{d\ln a} = -3(1+w_i)$ untuk radiasi, materi, dan energi gelap.</p>
+  <h4>Poin bahasan</h4><p>Tiga eksponen pengenceran berbeda: radiasi ($a^{-4}$), materi ($a^{-3}$), dan energi gelap konstanta kosmologis ($a^0$); hubungan urutan kronologis pasti bahwa radiasi mendahului materi dan materi mendahului energi gelap; ringkasan arah kurva $\Omega_i(a)$ tanpa mengulang penurunan nilai numerik $z_{\text{acc}}$ maupun $z_{m\Lambda}$.</p>
+  <h4>Definisi &amp; notasi</h4><p>Persamaan keadaan $w_i = p_i/(\rho_i c^2)$; indeks pengenceran $n_i = 3(1+w_i)$. Sumber: Planck Collaboration (2018) VI, arXiv:1807.06209.</p>
+  <h4>Rumus &amp; prosedur</h4><p>Bandingkan nilai relatif $\rho_i(a)/\rho_{i,0}$ menggunakan $\rho_i(a) = \rho_{i,0} a^{-3(1+w_i)}$ pada dua titik ekstrem faktor skala ($a = 10^{-4}$ dan $a = 1$) untuk melihat urutan dominasi secara visual.</p>
+  <h4>Contoh &amp; latihan</h4><p>Saat alam semesta mengembang faktor $10$, kerapatan radiasi anjlok $10^4$ kali, kerapatan materi turun $10^3$ kali, dan energi gelap tetap sama. Itulah sebab aljabar mengapa pergantian era selalu berlangsung dalam urutan radiasi $\to$ materi $\to$ energi gelap. Latihan: urutkan rasio pengenceran bila suatu komponen eksotis memiliki $w = -1/3$ (kelengkungan ruang).</p>
+  <h4>Batas Cakupan</h4><p>Hanya membahas hukum penskalaan kualitatif dan urutan tiga era; perhitungan numerik transisi kesetaraan materi–radiasi diserahkan ke Bab 9, sedangkan penurunan presisi $z_{\text{acc}}$ dan $z_{m\Lambda}$ diserahkan penuh ke Subbab 15.A.</p>
+  <h4>Keterkaitan</h4><p>Melengkapi inventarisasi komponen Bab 5 dan menyiapkan landasan aljabar untuk Bab 9 serta Bab 15.</p>
+  <h4>Kesalahan umum</h4><p>Mengira komponen berkerapatan terbesar hari ini (energi gelap) pasti juga mendominasi kerapatan energi di alam semesta awal.</p>
   </details>
 
   <details>
-  <summary><h3>E. Masalah Koinsidensi Kosmik pada Zaman Kita</h3></summary>
+  <summary><h3>E. Persamaan Kontinuitas dan Hukum Konservasi Energi Kosmik</h3></summary>
 
-  <p><strong>Catatan:</strong> Memperkenalkan teka-teki konseptual mengapa kita hidup tepat pada era ketika $\Omega_m \approx 0{,}315$ dan $\Omega_\Lambda \approx 0{,}685$ memiliki orde besar serupa.</p>
+  <p><strong>Catatan:</strong> Menunjukkan bagaimana hukum pertama termodinamika dalam ruang mengembang menjelaskan pengenceran energi sekaligus pergeseran merah foton.</p>
   <p><strong>Brief:</strong></p>
-  <h4>Tujuan</h4><p>Pembaca mampu menghitung seberapa tajam rasio $\rho_\Lambda / \rho_m \propto a^3$ bergeser di masa lalu dan masa depan.</p>
-  <h4>Poin bahasan</h4><p>Rasio $\rho_\Lambda / \rho_m \propto (1+z)^{-3}$; pada $z = 10$ nilainya hanya $\sim 1{,}6 \times 10^{-3}$, sedangkan saat $a = 10$ menjadi $> 2000$. Sumber: Planck Collaboration (2018, arXiv:1807.06209).</p>
-  <h4>Definisi &amp; notasi</h4><p>$\frac{\rho_\Lambda}{\rho_m}(z) = \frac{\Omega_\Lambda}{\Omega_m}(1+z)^{-3}$.</p>
-  <h4>Rumus &amp; prosedur</h4><p>1) Evaluasi rasio pada $z = 1090$ (rekombinasi); 2) Evaluasi pada $a = 10$ (masa depan jauh); 3) Amati betapa sempitnya jendela waktu saat keduanya sebanding.</p>
-  <h4>Contoh &amp; latihan</h4><p>Saat rekombinasi ($z = 1090$), kontribusi energi gelap hanya $\sim 1{,}7 \times 10^{-9}$ dari kerapatan materi—benar-benar tak terukur! Latihan: hitung pada faktor skala $a$ berapa energi gelap mencapai $99\%$ dari total kerapatan energi.</p>
-  <h4>Batas Cakupan</h4><p>Hanya pemaparan konseptual; pembahasan model <em>quintessence</em> atau antropik diserahkan ke Buku 38–39. Sumber: Planck Collaboration (2018, arXiv:1807.06209).</p>
-  <h4>Keterkaitan</h4><p>Menutup blok fondasi matematis (Bab 1–5) sebelum menelusuri tiap era secara kronologis (Bab 6–17).</p>
-  <h4>Kesalahan umum</h4><p>Menganggap nilai $\Omega_m \approx 0{,}3$ dan $\Omega_\Lambda \approx 0{,}7$ tetap berlaku hampir sepanjang sejarah alam semesta.</p>
+  <h4>Tujuan</h4><p>Pembaca mampu menurunkan persamaan kontinuitas kosmologis $\dot{\rho} + 3H(\rho + p/c^2) = 0$ dari ekspansi adiabatik volume komoving.</p>
+  <h4>Poin bahasan</h4><p>Penerapan hukum termodinamika pertama $dE + p\,dV = 0$ pada bola berjari-jari fisik $R(t) = a(t)\chi$; asal mula faktor tambahan $a^{-1}$ pada energi radiasi akibat kerja ekspansi; implikasi bahwa energi total dalam volume mengembang tidak konstan bila $p \neq 0$.</p>
+  <h4>Definisi &amp; notasi</h4><p>Kerapatan energi $\rho c^2$; tekanan $p$; volume fisik $V \propto a^3$; parameter Hubble $H = \dot{a}/a$. Sumber: Planck Collaboration (2018) VI, arXiv:1807.06209.</p>
+  <h4>Rumus &amp; prosedur</h4><p>Substitusikan $E = \rho c^2 V$ dan $V = V_0 a^3$ ke dalam $dE + p\,dV = 0$, bagi dengan $dt$, lalu sederhanakan untuk memperoleh $\dot{\rho} + 3\frac{\dot{a}}{a}(\rho + p/c^2) = 0$. Uji solusi untuk $w = 1/3$ dan $w = 0$.</p>
+  <h4>Contoh &amp; latihan</h4><p>Untuk materi dingin tak bertekanan ($p = 0$), tidak ada kerja ekspansi sehingga energi total dalam kotak komoving tetap konstan ($\rho_m a^3 = \text{konstan}$). Sebaliknya, pada radiasi ($p = \rho c^2/3$), energi total per kotak komoving berkurang sebagai $a^{-1}$ karena foton mengalami pergeseran merah. Latihan: tunjukkan bahwa untuk $w = -1$, kerja ekspansi negatif tepat mengimbangi pertambahan volume sehingga $\dot{\rho} = 0$.</p>
+  <h4>Batas Cakupan</h4><p>Pembahasan dibatasi pada fluida sempurna isotropis-homogen; proses disipatif dan masalah kebetulan kosmik (<em>cosmic coincidence</em>) diserahkan ke Subbab 15.D.</p>
+  <h4>Keterkaitan</h4><p>Menutup fondasi termodinamika Bab 5 sebelum masuk ke dinamika era sangat awal pada Bab 6.</p>
+  <h4>Kesalahan umum</h4><p>Menerapkan kekekalan energi Newtonian tertutup secara langsung pada gas foton atau energi vakum dalam ruang-waktu yang mengembang.</p>
   </details>
 
 </details>
@@ -797,7 +797,7 @@
 
   <p><strong>Catatan:</strong> Memetakan saat ketika laju hamburan Thomson turun di bawah laju ekspansi Hubble sehingga foton merambat bebas.</p>
   <p><strong>Brief:</strong></p>
-  <h4>Tujuan</h4><p>Pembaca mampu menghitung kriteria dekoupling $\Gamma_T pprox H$ dan memahami ketebalan terbatas permukaan hamburan terakhir.</p>
+  <h4>Tujuan</h4><p>Pembaca mampu menghitung kriteria dekoupling $\Gamma_T \approx H$ dan memahami ketebalan terbatas permukaan hamburan terakhir.</p>
   <h4>Poin bahasan</h4><p>Penampang lintang Thomson $\sigma_T = 6{,}65 \times 10^{-29}\text{ m}^2$; fungsi visibilitas $g(\eta)$; puncak pada $z_\star \approx 1090$ ($t \approx 371\text{–}380\text{ kyr}$); lebar setengah tinggi $\Delta z_\star \approx 195$ (~$110\text{ kyr}$).</p>
   <h4>Definisi &amp; notasi</h4><p>Laju hamburan $\Gamma_T = n_e \sigma_T c$; kedalaman optik Thomson $\tau(\eta) = \int_\eta^{\eta_0} n_e \sigma_T a c\, d\eta'$; fungsi visibilitas $g(\eta) = -\dot{\tau} e^{-\tau}$. Sumber: Planck Collaboration (2018) VI, arXiv:1807.06209.</p>
   <h4>Rumus &amp; prosedur</h4><p>Tentukan waktu dekoupling dari syarat $\tau(z_\star) = 1$. Pada era dominasi materi ($H \propto (1+z)^{3/2}$), bandingkan $\Gamma_T / H \propto X_e(z) (1+z)^{3/2}$ untuk menunjukkan bagaimana penurunan tajam $X_e$ memutus kopling foton-barion.</p>
@@ -850,7 +850,7 @@
   <p><strong>Catatan:</strong> Mendefinisikan rentang kronologis, komposisi kimia primordial, dan kondisi optik alam semesta selama ratusan juta tahun pertama.</p>
   <p><strong>Brief:</strong></p>
   <h4>Tujuan</h4><p>Pembaca mampu memetakan durasi Zaman Kegelapan dalam satuan waktu kosmik dan membandingkan suhu radiasi dengan suhu gas.</p>
-  <h4>Poin bahasan</h4><p>Rentang waktu $\sim 0{,}38\text{ Myr}$ hingga $\sim 100\text{–}180\text{ Myr}$; komposisi hampir murni H ($pprox 75\%$) dan He ($pprox 25\%$) plus jejak D, $^3$He, $^7$Li; tidak adanya sumber cahaya bintang atau kuasar.</p>
+  <h4>Poin bahasan</h4><p>Rentang waktu $\sim 0{,}38\text{ Myr}$ hingga $\sim 100\text{–}180\text{ Myr}$; komposisi hampir murni H ($\approx 75\%$) dan He ($\approx 25\%$) plus jejak D, $^3$He, $^7$Li; tidak adanya sumber cahaya bintang atau kuasar.</p>
   <h4>Definisi &amp; notasi</h4><p>Pergeseran merah batas awal $z \approx 1100$ dan akhir $z \approx 20\text{–}30$; kontras densitas $\delta = (\rho - \bar{\rho})/\bar{\rho}$. Sumber: Matthee (2025), Contemporary Physics 66:116–151.</p>
   <h4>Rumus &amp; prosedur</h4><p>Hitung selang waktu kosmik selama Zaman Kegelapan dalam kosmologi $\Lambda$CDM datar dominasi materi: $t(z) \approx \frac{2}{3 H_0 \sqrt{\Omega_m}} (1+z)^{-3/2}$. Bandingkan $t(1090)$ dan $t(20)$.</p>
   <h4>Contoh &amp; latihan</h4><p>Dengan $H_0 = 67{,}4\text{ km/s/Mpc}$ dan $\Omega_m = 0{,}315$, diperoleh $t(1090) \approx 0{,}48\text{ Myr}$ (aproksimasi materi murni; nilai eksak termasuk radiasi $0{,}371\text{–}0{,}380\text{ Myr}$) dan $t(20) \approx 179\text{ Myr}$. Latihan: hitung rasio perubahan faktor skala $a(20)/a(1090)$ selama periode ini.</p>
@@ -882,7 +882,7 @@
   <h4>Tujuan</h4><p>Pembaca mampu menuliskan hubungan suhu spin $T_s$ dengan suhu radiasi $T_\gamma$ serta suhu kinetik gas $T_k$.</p>
   <h4>Poin bahasan</h4><p>Transisi <em>spin-flip</em> atom hidrogen netral pada $\lambda_0 = 21{,}1\text{ cm}$ ($\nu_0 = 1420{,}4\text{ MHz}$); perbedaan energi hiperhalus $5{,}9\,\mu\text{eV}$; persaingan antara tumbukan atomik dan radiasi CMB.</p>
   <h4>Definisi &amp; notasi</h4><p>Suhu spin $T_s$; suhu kecerahan diferensial $\delta T_b$; fraksi netral $x_{\text{HI}}$; pergeseran merah pengamatan $\nu_{\text{obs}} = \nu_0 / (1+z)$. Sumber: Matthee (2025), Contemporary Physics 66:116–151.</p>
-  <h4>Rumus &amp; prosedur</h4><p>Gunakan rumus suhu kecerahan relatif terhadap CMB: $\delta T_b \approx 27\\, x_{\text{HI}} (1+\delta_b) \left(\frac{1+z}{10}\right)^{1/2} \left(1 - \frac{T_\gamma}{T_s}\right)\text{ mK}$ (untuk parameter $\Lambda$CDM standar). Tentukan tanda absorpsi ($\delta T_b < 0$) versus emisi ($\delta T_b > 0$).</p>
+  <h4>Rumus &amp; prosedur</h4><p>Gunakan rumus suhu kecerahan relatif terhadap CMB: $\delta T_b \approx 27\, x_{\text{HI}} (1+\delta_b) \left(\frac{1+z}{10}\right)^{1/2} \left(1 - \frac{T_\gamma}{T_s}\right)\text{ mK}$ (untuk parameter $\Lambda$CDM standar). Tentukan tanda absorpsi ($\delta T_b < 0$) versus emisi ($\delta T_b > 0$).</p>
   <h4>Contoh &amp; latihan</h4><p>Pada $z = 50$, frekuensi teramati bergeser menjadi $\nu_{\text{obs}} = 1420{,}4 / 51 \approx 27{,}85\text{ MHz}$ (pita radio sangat rendah yang terhalang ionosfer Bumi). Karena $T_k < T_\gamma$ dan tumbukan masih cukup rapat, sinyal diprediksi tampil dalam absorpsi ($\delta T_b < 0$). Latihan: hitung $\nu_{\text{obs}}$ untuk sinyal 21 cm dari $z = 20$ dan $z = 100$.</p>
   <h4>Batas Cakupan</h4><p>Tidak mengulas detail desain perangkat keras interferometri radio maupun teknik pemisahan derau latar depan Galaksi.</p>
   <h4>Keterkaitan</h4><p>Meneruskan pendinginan gas dari Subbab 10.E dan membedakan era absorpsi murni Zaman Kegelapan dari efek Wouthuysen-Field pada Bab 12.</p>
@@ -910,7 +910,7 @@
   <p><strong>Catatan:</strong> Merangkum kondisi fisis yang mengakhiri Zaman Kegelapan ketika bintang pertama mulai memancarkan foton ultraviolet.</p>
   <p><strong>Brief:</strong></p>
   <h4>Tujuan</h4><p>Pembaca mampu mengidentifikasi parameter transisi ($z \approx 20\text{–}30$, $t \approx 100\text{–}180\text{ Myr}$) dan pergeseran energi dominan lokal.</p>
-  <h4>Poin bahasan</h4><p>Keruntuhan halo mini bermassa $M \sim 10^5\text{–}10^6 M_\odot$; pendinginan gas oleh molekul hidrogen ($	ext{H}_2$); kemunculan foton Lyman-$\alpha$ pertama yang mengaktifkan efek Wouthuysen-Field; ketidakpastian batas waktu awal bintang.</p>
+  <h4>Poin bahasan</h4><p>Keruntuhan halo mini bermassa $M \sim 10^5\text{–}10^6 M_\odot$; pendinginan gas oleh molekul hidrogen ($\text{H}_2$); kemunculan foton Lyman-$\alpha$ pertama yang mengaktifkan efek Wouthuysen-Field; ketidakpastian batas waktu awal bintang.</p>
   <h4>Definisi &amp; notasi</h4><p>Temperatur virial halo $T_{\text{vir}}$; rasio pendinginan $\text{H}_2$; kopling Lyman-$\alpha$ terhadap suhu spin. Sumber: ResearchGate JWST z>10 Damped Lyα Absorbers (2026).</p>
   <h4>Rumus &amp; prosedur</h4><p>Gunakan skala $t(z) \approx 179\text{ Myr} \times \left(\frac{21}{1+z}\right)^{3/2}$ untuk menghubungkan rentang ketidakpastian redshift bintang pertama $z \in [20, 30]$ ke dalam rentang umur alam semesta.</p>
   <h4>Contoh &amp; latihan</h4><p>Jika bintang pertama menyala pada $z = 30$, Zaman Kegelapan berakhir di $t \approx 100\text{ Myr}$; jika pada $z = 20$, berakhir di $t \approx 179\text{ Myr}$. Latihan: hitung selisih durasi (dalam Myr) antara kedua skenario tersebut.</p>
@@ -932,7 +932,7 @@
   <p><strong>Catatan:</strong> Menjelaskan mengapa bintang generasi pertama sangat berbeda sifat fisis dan umurnya dibandingkan bintang seperti Matahari.</p>
   <p><strong>Brief:</strong></p>
   <h4>Tujuan</h4><p>Pembaca mampu menghubungkan ketiadaan unsur berat (logam) dengan massa tipikal dan umur pendek bintang Populasi III.</p>
-  <h4>Poin bahasan</h4><p>Gas primordial murni H/He tanpa karbon, oksigen, atau debu; pendinginan lambat melalui $	ext{H}_2$ (suhu lantai $\sim 200\text{ K}$); massa karakteristik diduga $10\text{–}100 M_\odot$ atau lebih; umur sangat singkat ($\sim 2\text{–}5\text{ Myr}$).</p>
+  <h4>Poin bahasan</h4><p>Gas primordial murni H/He tanpa karbon, oksigen, atau debu; pendinginan lambat melalui $\text{H}_2$ (suhu lantai $\sim 200\text{ K}$); massa karakteristik diduga $10\text{–}100 M_\odot$ atau lebih; umur sangat singkat ($\sim 2\text{–}5\text{ Myr}$).</p>
   <h4>Definisi &amp; notasi</h4><p>Metalisitas $Z = 0$; massa Jeans termal tinggi; laju pancaran foton pengion UV per barion. Sumber: ResearchGate JWST z>10 Damped Lyα Absorbers (2026).</p>
   <h4>Rumus &amp; prosedur</h4><p>Gunakan hubungan masa hidup bintang masif secara kasar $\tau \propto M^{-2{,}5}$ untuk membandingkan rentang umur bintang Populasi III bermassa $50 M_\odot$ terhadap Matahari ($\tau_\odot \approx 10\text{ Gyr}$, dengan batas bawah Eddington $\tau \gtrsim 2\text{–}3\text{ Myr}$ untuk bintang sangat masif).</p>
   <h4>Contoh &amp; latihan</h4><p>Bintang sangat masif bersinar mendekati batas Eddington sehingga seluruh bahan bakar intinya habis dalam beberapa juta tahun saja, jauh lebih cepat daripada waktu Hubble $t(z=20) \approx 180\text{ Myr}$. Latihan: bandingkan jumlah generasi bintang bermassa $3\text{ Myr}$ yang dapat lahir dan mati selama interval $100\text{ Myr}$.</p>
@@ -964,8 +964,8 @@
   <h4>Tujuan</h4><p>Pembaca mampu menginterpretasikan <em>Lyman-alpha break</em> dan umur kosmik galaksi seperti MoM-z14.</p>
   <h4>Poin bahasan</h4><p>Instrumen NIRSpec dan NIRCam JWST; konfirmasi spektroskopi galaksi <strong>MoM-z14</strong> pada $z = 14{,}44$ ($t \approx 280\text{–}282\text{ Myr}$ pasca-Dentuman Besar); bukti pengayaan nitrogen tak terduga; kelimpahan galaksi terang UV yang melampaui prediksi model pra-JWST.</p>
   <h4>Definisi &amp; notasi</h4><p>Pergeseran merah spektroskopi $z_{\text{spec}}$; patahan Lyman-$\alpha$ pada $\lambda_{\text{obs}} = 121{,}567(1+z)\text{ nm}$; magnitudo absolut UV $M_{\text{UV}}$. Sumber: UNIGE Cosmic Dawn (2026) https://www.unige.ch/sciences/astro/cosmicdawn/recherche.</p>
-  <h4>Rumus &amp; prosedur</h4><p>Hitung panjang gelombang teramati untuk batas Lyman-$\alpha$ ($\lambda_0 = 0{,}1216\\,\mu\text{m}$) dari galaksi pada $z = 14{,}44$: $\lambda_{\text{obs}} = \lambda_0 (1+z)$.</p>
-  <h4>Contoh &amp; latihan</h4><p>Pada $z = 14{,}44$, patahan Lyman-$\alpha$ muncul di $\lambda_{\text{obs}} \approx 1{,}877\\,\mu\text{m}$ (pita inframerah-dekat NIRCam/NIRSpec, sepenuhnya di luar jangkauan optik Hubble). Latihan: hitung posisi panjang gelombang garis $[\text{O III}]\\,500{,}7\text{ nm}$ jika dipancarkan dari $z = 14{,}44$ dan periksa apakah masih di dalam jangkauan NIRSpec ($0{,}6\text{–}5{,}3\\,\mu\text{m}$).</p>
+  <h4>Rumus &amp; prosedur</h4><p>Hitung panjang gelombang teramati untuk batas Lyman-$\alpha$ ($\lambda_0 = 0{,}1216\,\mu\text{m}$) dari galaksi pada $z = 14{,}44$: $\lambda_{\text{obs}} = \lambda_0 (1+z)$.</p>
+  <h4>Contoh &amp; latihan</h4><p>Pada $z = 14{,}44$, patahan Lyman-$\alpha$ muncul di $\lambda_{\text{obs}} \approx 1{,}877\,\mu\text{m}$ (pita inframerah-dekat NIRCam/NIRSpec, sepenuhnya di luar jangkauan optik Hubble). Latihan: hitung posisi panjang gelombang garis $[\text{O III}]\,500{,}7\text{ nm}$ jika dipancarkan dari $z = 14{,}44$ dan periksa apakah masih di dalam jangkauan NIRSpec ($0{,}6\text{–}5{,}3\,\mu\text{m}$).</p>
   <h4>Batas Cakupan</h4><p>Berfokus pada verifikasi spektroskopi sebagai penanda garis waktu; tidak mencampurkan kandidat fotometrik yang belum terkonfirmasi sebagai fakta tetap.</p>
   <h4>Keterkaitan</h4><p>Menguji batas kronologis Fajar Kosmik dari Bab 11 dan menjadi pijakan langsung bagi diskusi efisiensi bintang pada Subbab 12.D.</p>
   <h4>Kesalahan umum</h4><p>Menyebut semua objek terang pada $z > 10$ sebagai bukti runtuhnya model $\Lambda$CDM tanpa mengevaluasi efisiensi pembentukan bintang dan variasi <em>burstiness</em>.</p>
@@ -994,7 +994,7 @@
   <h4>Tujuan</h4><p>Pembaca mampu membandingkan jalur benih ringan (sisa Populasi III) dan benih berat (<em>direct collapse black hole</em>) dalam batas waktu kosmik.</p>
   <h4>Poin bahasan</h4><p>Waktu pertumbuhan Eddington $t_{\text{Edd}} \approx 45\text{ Myr}$ (untuk efisiensi radiasi $\epsilon \approx 0{,}1$); dilema lubang hitam supermasif $10^9 M_\odot$ sebelum $t = 1\text{ Gyr}$; peran umpan balik sinar-X dalam memanaskan gas netral sebelum reionisasi penuh.</p>
   <h4>Definisi &amp; notasi</h4><p>Waktu e-folding Salpeter $t_S = \frac{\epsilon}{1-\epsilon} t_{\text{Edd}}$; massa benih awal $M_0$; rasio Eddington $f_{\text{Edd}}$. Sumber: Matthee (2025), Contemporary Physics 66:116–151.</p>
-  <h4>Rumus &amp; prosedur</h4><p>Gunakan pertumbuhan eksponensial $M(t) = M_0 \exp\\!\left(\frac{t}{t_S}\right)$ dengan $t_S \approx 45\text{ Myr}$ (pada $f_{\text{Edd}} = 1, \epsilon = 0{,}1$) untuk menghitung waktu minimum dari benih $M_0$ ke $10^9 M_\odot$.</p>
+  <h4>Rumus &amp; prosedur</h4><p>Gunakan pertumbuhan eksponensial $M(t) = M_0 \exp\!\left(\frac{t}{t_S}\right)$ dengan $t_S \approx 45\text{ Myr}$ (pada $f_{\text{Edd}} = 1, \epsilon = 0{,}1$) untuk menghitung waktu minimum dari benih $M_0$ ke $10^9 M_\odot$.</p>
   <h4>Contoh &amp; latihan</h4><p>Benih ringan $M_0 = 100 M_\odot$ memerlukan $\ln(10^7) \times 45\text{ Myr} \approx 725\text{ Myr}$ akresi kontinu tanpa henti, sedangkan benih berat $M_0 = 10^5 M_\odot$ hanya membutuhkan $\ln(10^4) \times 45\text{ Myr} \approx 415\text{ Myr}$. Latihan: hitung selisih waktu jika efisiensi radiasi naik menjadi $\epsilon = 0{,}2$.</p>
   <h4>Batas Cakupan</h4><p>Fokus pada batasan kronologi pertumbuhan massa lubang hitam awal; fisika umum piringan akresi dan lubang hitam relativistik dikaji di cabang relativitas.</p>
   <h4>Keterkaitan</h4><p>Menutup era Fajar Kosmik pada Bab 12 dan menyiapkan panggung sumber radiasi pengion untuk Era Reionisasi pada Bab 13.</p>
@@ -1270,18 +1270,18 @@
   </details>
 
   <details>
-  <summary><h3>B. Batas Horizon Partikel (~46 Gly) vs Horizon Peristiwa (~16 Gly)</h3></summary>
+  <summary><h3>B. Implikasi Observasional Horizon Hari Ini: Volume Teramati vs Volume Terjangkau</h3></summary>
 
-  <p><strong>Catatan:</strong> Menjelaskan secara jernih mengapa jarak ke tepi alam semesta teramati jauh melampaui $c t_0 = 13{,}8\text{ Gly}$ dan mengapa ada batas cahaya masa depan.</p>
+  <p><strong>Catatan:</strong> Memfokuskan pembahasan horizon pada $z = 0$ ke perbandingan volume alam semesta yang terlihat hari ini versus porsi galaksi yang masih dapat berkomunikasi di masa depan.</p>
   <p><strong>Brief:</strong></p>
-  <h4>Tujuan</h4><p>Pembaca mampu membedakan definisi integral horizon partikel ($D_{\text{ph}}$) dan horizon peristiwa kosmik ($D_{\text{eh}}$) pada $z = 0$.</p>
-  <h4>Poin bahasan</h4><p>Horizon partikel masa kini $D_{\text{ph}} \approx 46{,}1\text{–}46{,}5\text{ Gly}$ (radius); kecepatan resesi tepi horizon partikel sekitar $3{,}1c$; horizon peristiwa kosmik $D_{\text{eh}} \approx 16{,}5\text{ Gly}$—cahaya yang dipancarkan <em>hari ini</em> dari galaksi di luar jarak itu tidak akan pernah mencapai Bumi.</p>
-  <h4>Definisi &amp; notasi</h4><p>Horizon partikel $D_{\text{ph}}(t_0) = c \int_0^{t_0} \frac{dt}{a(t)}$; horizon peristiwa $D_{\text{eh}}(t_0) = c \int_{t_0}^{\infty} \frac{dt}{a(t)}$. Sumber: Harrison (1991); WJAETS-2026-0126.</p>
-  <h4>Rumus &amp; prosedur</h4><p>Evaluasi rasio kecepatan resesi Hubble $v_{\text{rec}} = H_0 D$ terhadap kecepatan cahaya $c$ pada jarak $D_{\text{ph}} \approx 46{,}13\text{ Gly}$ menggunakan jarak Hubble $D_H = c/H_0 \approx 14{,}51\text{ Gly}$.</p>
-  <h4>Contoh &amp; latihan</h4><p>Didapatkan $v_{\text{rec}}/c = D_{\text{ph}} / D_H = 46{,}13 / 14{,}51 \approx 3{,}18$. Nilai ini tidak melanggar relativitas khusus karena ruang itu sendiri yang mengembang, bukan benda yang melesat melewati ruang lokal. Latihan: hitung kecepatan resesi di batas bola Hubble ($D = D_H$) dan bandingkan dengan horizon peristiwa ($D_{\text{eh}} \approx 16{,}5\text{ Gly}$).</p>
-  <h4>Batas Cakupan</h4><p>Melanjutkan dan memperbarui potret horizon dari Bab 4 secara spesifik pada masa kini ($t_0$); tidak mengulang derivasi geodesik umum.</p>
-  <h4>Keterkaitan</h4><p>Menjadi dasar fisis langsung bagi pembahasan lenyapnya galaksi jauh di luar horizon pada Bab 17.</p>
-  <h4>Kesalahan umum</h4><p>Mengira radius alam semesta teramati hanya $13{,}8$ miliar tahun cahaya atau menyamakan batas bola Hubble ($v=c$) dengan batas akhir cahaya yang bisa diamati.</p>
+  <h4>Tujuan</h4><p>Pembaca mampu menghitung rasio volume bola horizon partikel terhadap bola horizon peristiwa pada $z = 0$ dan menafsirkan keterputusan kausal masa depan.</p>
+  <h4>Poin bahasan</h4><p>Merujuk hasil integral horizon partikel ($D_{\text{ph}} \approx 46{,}1\text{ Gly}$) dan horizon peristiwa ($D_{\text{eh}} \approx 16{,}5\text{ Gly}$) dari Subbab 4.A–4.B serta kecepatan resesi tepi horizon dari Subbab 2.D; perbandingan volume komoving $V_{\text{ph}}/V_{\text{eh}} \approx (D_{\text{ph}}/D_{\text{eh}})^3$; konsekuensi bahwa sekitar $95\%$ volume teramati saat ini sudah berada di luar jangkauan sinyal cahaya yang kita kirim <em>hari ini</em>.</p>
+  <h4>Definisi &amp; notasi</h4><p>Volume bola komoving $V = \frac{4}{3}\pi D^3$; fraksi volume terjangkau $f_{\text{kausal}} = (D_{\text{eh}}/D_{\text{ph}})^3$. Sumber: Harrison (1991), ApJ 383:60; Davis & Lineweaver (2004), PASA 21:97.</p>
+  <h4>Rumus &amp; prosedur</h4><p>Gunakan rasio kubik $f_{\text{kausal}} = (D_{\text{eh}}/D_{\text{ph}})^3$ dengan nilai $D_{\text{eh}} \approx 16{,}5\text{ Gly}$ dan $D_{\text{ph}} \approx 46{,}1\text{ Gly}$ (hasil Bab 4) untuk menentukan persentase alam semesta teramati yang masih terjangkau sinyal dari Bumi saat ini.</p>
+  <h4>Contoh &amp; latihan</h4><p>Didapatkan $f_{\text{kausal}} = (16{,}5/46{,}1)^3 \approx 0{,}046$ ($\approx 4{,}6\%$). Artinya lebih dari $95\%$ galaksi yang cahayanya <em>sampai</em> di teleskop kita hari ini sudah tak lagi bisa menerima sinyal baru dari Bumi. Latihan: hitung rasio volume $V_{\text{ph}}/V_{\text{eh}}$ menggunakan batas horizon peristiwa asimtotik $D_{\text{eh}}(\infty) \approx 17{,}5\text{ Gly}$.</p>
+  <h4>Batas Cakupan</h4><p>Tidak mengulang penurunan integral $D_{\text{ph}}$, $D_{\text{eh}}$ (milik Subbab 4.A–4.B) maupun perhitungan ulang $v_{\text{rec}}/c$ (milik Subbab 2.D); fokus murni pada perbandingan volume dan keterjangkauan kausal pada $z = 0$.</p>
+  <h4>Keterkaitan</h4><p>Menerapkan hasil Bab 2 dan Bab 4 ke konteks $z = 0$ serta membuka analisis pemudaran galaksi jauh di Bab 17.</p>
+  <h4>Kesalahan umum</h4><p>Mengira setiap galaksi yang tampak di langit malam saat ini masih dapat kita jangkau dengan sinyal radio apabila kita memancarkannya hari ini.</p>
   </details>
 
   <details>
@@ -1367,7 +1367,7 @@
   </details>
 
   <details>
-  <summary><h3>B. Skenario Alternatif: Big Rip (w  -1 atau Peluruhan Vakum)</h3></summary>
+  <summary><h3>B. Skenario Alternatif: Big Rip (w &lt; -1) dan Big Crunch (w &gt; -1 atau Peluruhan Vakum)</h3></summary>
 
   <p><strong>Catatan:</strong> Membandingkan konsekuensi matematis bila parameter persamaan keadaan energi gelap menyimpang sedikit dari $w = -1$.</p>
   <p><strong>Brief:</strong></p>
@@ -1412,7 +1412,7 @@
   </details>
 
   <details>
-  <summary><h3>E. Kestabilan Vakum Elektrolelemah dan Batas Pengetahuan Ekstrapolasi</h3></summary>
+  <summary><h3>E. Kestabilan Vakum Elektrolemah dan Batas Pengetahuan Ekstrapolasi</h3></summary>
 
   <p><strong>Catatan:</strong> Menutup Bab 17 dengan tinjauan jujur mengenai batas keabsahan mengekstrapolasi hukum fisika saat ini melampaui $10^{100}$ tahun.</p>
   <p><strong>Brief:</strong></p>
