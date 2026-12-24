@@ -1,2477 +1,1513 @@
-<h1>Blueprint Buku 49: Siklus yang Mendinginkan: Refrigerasi Kompresi Uap</h1>
+<h1>Siklus yang Mendinginkan: Refrigerasi Kompresi Uap</h1>
 
-<p><strong>Batas Cakupan:</strong> Buku ini membahas siklus refrigerasi kompresi uap sederhana dan modifikasi lanjutan: empat komponen utama (evaporator, kompresor, kondensor, katup ekspansi), diagram T-s dan p-h sebagai peta analisis keadaan, perhitungan efek refrigerasi, kerja kompresor, dan COP, sistem kaskade dan kompresi bertingkat dengan intercooling, multi-evaporator, pengendalian superheat dan subcooling, dasar pemilihan komponen, serta diagnosis gangguan operasional umum. Buku ini tidak membahas kimia lingkungan refrigeran dan regulasi ODP/GWP/F-gas (dibahas khusus di Blueprint Buku 50), psikrometrika dan beban pendinginan ruang tata udara secara rinci, perancangan CFD sudu kompresor sentrifugal, maupun sistem refrigerasi absorpsi.</p>
+<h2>Identitas dan Ruang Lingkup Buku 49</h2>
 
-<h2>Daftar Rujukan Utama</h2>
-<ol>
-  <li>Cengel, Y. A., Boles, M. A., & Kanoglu, M. (2019). <em>Thermodynamics: An Engineering Approach</em> (ed. ke-9). McGraw-Hill Education. ISBN 978-1-259-82267-4. (Rujukan utama Bab 11 tentang siklus refrigerasi kompresi uap, COP, kaskade, dan bertingkat).</li>
-  <li>Stoecker, W. F., & Jones, J. W. (1982). <em>Refrigeration and Air Conditioning</em> (ed. ke-2). McGraw-Hill. ISBN 978-0-07-061619-6. (Rujukan komponen kompresor, evaporator, kondensor, dan pipa sistem refrigerasi).</li>
-  <li>ASHRAE. (2021). <em>ASHRAE Handbook: Fundamentals</em>. American Society of Heating, Refrigerating and Air-Conditioning Engineers. ISBN 978-1-947192-92-8. (Rujukan tabel sifat refrigeran dan standar kinerja praktis).</li>
-</ol>
+<p><strong>Bidang:</strong> 02. TEKNIK MESIN<br>
+<strong>Cabang:</strong> 03. Konversi Energi dan Termofluida<br>
+<strong>Rumpun:</strong> Refrigerasi dan Tata Udara<br>
+<strong>Level Pembaca:</strong> Mahasiswa teknik mesin, teknisi senior HVAC/R, dan insinyur sistem pendingin.<br>
+<strong>Cakupan Utama:</strong> Pemetaan siklus kompresi uap sederhana dan modifikasi (multi-evaporator, intercooling/flash gas removal, kaskade, transkritis CO2, SLHX, economizer, dan liquid overfeed) ke komponen fisik, perpipaan refrigeran, superheat/subcooling, keseimbangan komponen, kontrol kapasitas/defrost, diagnostik gangguan lapangan, keselamatan ruang mesin, serta matriks pemilihan konfigurasi sistem; dilengkapi pengantar singkat siklus gas (Bell-Coleman).</p>
+
+<p><strong>Batas Cakupan:</strong> Buku ini berperan sebagai pemerinci aplikasi yang memetakan siklus ke komponen dan pemilihan sistem di lapangan. Buku ini <strong>tidak</strong> mengulang analisis termodinamika penuh, batas Carnot, entropi, dan eksergi siklus (milik Buku 68, rumpun Termodinamika Teknik), <strong>tidak</strong> membahas kimia/ODP/GWP refrigeran (milik Buku 50), <strong>tidak</strong> membahas perancangan mekanik internal kompresor maupun penukar kalor (milik Buku 51 dan Buku 52), serta <strong>tidak</strong> membahas siklus absorpsi (milik Buku 57).</p>
 
 <h2>Daftar Bab Buku 49</h2>
 
 <details>
-<summary><h2>Bab 1: Konsep Dasar Refrigerasi dan Siklus Carnot Terbalik</h2></summary>
-<p><strong>Catatan:</strong> Bab 1 mencakup 6 subbab (A s.d. F) dengan fokus pada Konsep Dasar Refrigerasi dan Siklus Carnot Terbalik: Menjelaskan bagaimana sistem refrigerasi memindahkan kalor secara kontinu dari ruang bertemperatur rendah ke lingkungan bertemperatur lebih tinggi dengan bantuan kerja mekanik hingga Menjelaskan urutan pembahasan dari siklus ideal, diagram p-h, empat komponen inti, modifikasi bertingkat, hingga perawatan praktis.</p>
-<details>
-<summary><h3>A. Pengertian Refrigerasi dan Arah Aliran Kalor</h3></summary>
-  <p><strong>Catatan:</strong> Cakupan subbab 1.A: Menjelaskan bagaimana sistem refrigerasi memindahkan kalor secara kontinu dari ruang bertemperatur rendah ke lingkungan bertemperatur lebih tinggi dengan bantuan kerja mekanik. Batas: Hanya membahas neraca energi makro tanpa rincian komponen pipa.</p>
-  <p><strong>Brief:</strong></p>
-  <h4>Tujuan</h4>
-  <p>Menjelaskan bagaimana sistem refrigerasi memindahkan kalor secara kontinu dari ruang bertemperatur rendah ke lingkungan bertemperatur lebih tinggi dengan bantuan kerja mekanik.</p>
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Konsep perpindahan kalor melawan gradien suhu menurut hukum kedua termodinamika.</li>
-    <li>Perbedaan fungsi kulkas/refrigerator ($Q_L$) dan pompa kalor ($Q_H$).</li>
-    <li>Contoh aplikasi: rantai dingin pangan, pendinginan ruangan, dan proses industri.</li>
-    <li>Definisi satu ton refrigerasi ($1\text{ TR} \approx 3{,}517\text{ kW}$).</li>
-  </ul>
-  <h4>Definisi &amp; notasi</h4>
-  <p>Laju penyerapan kalor dari ruang dingin disebut kapasitas pendinginan ($\dot{Q}_L$, kW atau TR), sedangkan kalor yang dibuang ke lingkungan disebut laju penolakan kalor ($\dot{Q}_H$, kW).</p>
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Neraca energi keadaan tunak: $$\dot{Q}_H = \dot{Q}_L + \dot{W}_{\text{in}}$$ dengan $1\text{ TR} = 3{,}517\text{ kW} = 12\,000\text{ Btu/jam}$.</p>
-  <h4>Contoh &amp; latihan</h4>
-  <p>Sebuah <em>chiller</em> menyerap kalor $\dot{Q}_L = 35{,}17\text{ kW}$ ($10\text{ TR}$) dengan daya kompresor $\dot{W}_{\text{in}} = 10\text{ kW}$, sehingga kalor yang dibuang kondensor adalah $\dot{Q}_H = 35{,}17 + 10 = 45{,}17\text{ kW}$. Latihan: berapa $\dot{Q}_H$ jika kapasitas $5\text{ TR}$ dan $\dot{W}_{\text{in}} = 4{,}5\text{ kW}$? Jawaban: $22{,}09\text{ kW}$.</p>
-  <h4>Batas Cakupan</h4>
-  <p>Hanya membahas neraca energi makro tanpa rincian komponen pipa.</p>
-  <h4>Keterkaitan</h4>
-  <p>Menjadi fondasi bagi definisi COP pada Subbab 1.B. [Rujukan: Cengel dkk. (2019), Bab 11.1]</p>
-  <h4>Kesalahan umum</h4>
-  <p>Mengira mesin refrigerasi membuang kalor sama besar dengan yang diserap saja, padahal daya listrik kompresor ikut terbuang sebagai kalor di kondensor.</p>
-</details>
-<details>
-<summary><h3>B. Koefisien Kinerja (COP) dan Rasio Efisiensi Energi</h3></summary>
-  <p><strong>Catatan:</strong> Cakupan subbab 1.B: Mendefinisikan parameter kinerja sistem refrigerasi (COP, EER, SEER) serta menjelaskan mengapa nilainya dapat melebihi 1. Batas: Tidak membahas prosedur pengujian musiman SEER/CSPF laboratorium.</p>
-  <p><strong>Brief:</strong></p>
-  <h4>Tujuan</h4>
-  <p>Mendefinisikan parameter kinerja sistem refrigerasi (COP, EER, SEER) serta menjelaskan mengapa nilainya dapat melebihi 1.</p>
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Definisi $\text{COP}_R = \dot{Q}_L / \dot{W}_{\text{in}}$ dan $\text{COP}_{\text{HP}} = \dot{Q}_H / \dot{W}_{\text{in}}$.</li>
-    <li>Hubungan $\text{COP}_{\text{HP}} = \text{COP}_R + 1$ pada sistem ideal yang sama.</li>
-    <li>Konversi praktis ke satuan EER (Btu/(jam$\cdot$W)) untuk AC komersial.</li>
-    <li>Mengapa COP &gt; 1 tidak melanggar hukum kekekalan energi.</li>
-  </ul>
-  <h4>Definisi &amp; notasi</h4>
-  <p>COP (<em>Coefficient of Performance</em>) mengukur perbandingan energi yang diinginkan (kalor yang dipindahkan) terhadap energi kerja yang dibayar (daya kompresor), bukan efisiensi konversi kerja.</p>
-  <h4>Rumus &amp; prosedur</h4>
-  <p>$$\text{COP}_R = \frac{\dot{Q}_L}{\dot{W}_{\text{in}}}, \quad \text{EER} = 3{,}412 \times \text{COP}_R$$</p>
-  <h4>Contoh &amp; latihan</h4>
-  <p>Pendingin ruangan berkapasitas $12\,000\text{ Btu/jam}$ ($3{,}517\text{ kW}$) menarik daya $1{,}0\text{ kW}$. Maka $\text{COP}_R = 3{,}517$ dan $\text{EER} = 3{,}412 \times 3{,}517 \approx 12{,}0$. Latihan: hitung $\text{COP}_{\text{HP}}$ jika dipakai sebagai pemanas ideal. Jawaban: $4{,}517$.</p>
-  <h4>Batas Cakupan</h4>
-  <p>Tidak membahas prosedur pengujian musiman SEER/CSPF laboratorium.</p>
-  <h4>Keterkaitan</h4>
-  <p>Digunakan untuk menilai seluruh modifikasi siklus pada Bab 8–12. [Rujukan: Cengel dkk. (2019), Bab 11.1–11.2]</p>
-  <h4>Kesalahan umum</h4>
-  <p>Menyamakan COP dengan efisiensi termal yang wajib di bawah 100 persen.</p>
-</details>
-<details>
-<summary><h3>C. Siklus Refrigerasi Carnot Terbalik sebagai Batas Ideal</h3></summary>
-  <p><strong>Catatan:</strong> Cakupan subbab 1.C: Menurunkan batas atas teoretis kinerja mesin pendingin yang bekerja di antara dua tandon suhu mutlak konstan. Batas: Hanya batas termodinamika ideal tanpa mempertimbangkan beda suhu penukar panas.</p>
-  <p><strong>Brief:</strong></p>
-  <h4>Tujuan</h4>
-  <p>Menurunkan batas atas teoretis kinerja mesin pendingin yang bekerja di antara dua tandon suhu mutlak konstan.</p>
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Empat proses reversibel: kompresi isentropik, pembuangan kalor isotermal, ekspansi isentropik, penyerapan kalor isotermal.</li>
-    <li>Alasan $\text{COP}_{R,\text{rev}}$ turun tajam ketika selisih suhu ($T_H - T_L$) membesar.</li>
-    <li>Keharusan memakai suhu mutlak dalam Kelvin (K).</li>
-    <li>Mengapa siklus Carnot tidak praktis dibangun langsung secara mekanis.</li>
-  </ul>
-  <h4>Definisi &amp; notasi</h4>
-  <p>Siklus Carnot terbalik menetapkan kinerja maksimum yang mungkin dicapai mesin refrigerasi mana pun di antara suhu ruang dingin $T_L$ dan lingkungan $T_H$.</p>
-  <h4>Rumus &amp; prosedur</h4>
-  <p>$$\text{COP}_{R,\text{Carnot}} = \frac{T_L}{T_H - T_L}$$ dengan $T_L$ dan $T_H$ dalam kelvin (K).</p>
-  <h4>Contoh &amp; latihan</h4>
-  <p>Ruang dingin pada $-18\text{ }^\circ\text{C}$ ($255{,}15\text{ K}$) membuang kalor ke $35\text{ }^\circ\text{C}$ ($308{,}15\text{ K}$): $\text{COP}_{R,\text{Carnot}} = 255{,}15 / 53 \approx 4{,}81$. Latihan: berapa $\text{COP}_{R,\text{Carnot}}$ jika ruang dingin hanya $5\text{ }^\circ\text{C}$ ($278{,}15\text{ K}$)? Jawaban: $278{,}15/30 \approx 9{,}27$.</p>
-  <h4>Batas Cakupan</h4>
-  <p>Hanya batas termodinamika ideal tanpa mempertimbangkan beda suhu penukar panas.</p>
-  <h4>Keterkaitan</h4>
-  <p>Menjadi pembanding efisiensi eksergi bagi siklus kompresi uap nyata Bab 2–4. [Rujukan: Cengel dkk. (2019), Bab 11.2]</p>
-  <h4>Kesalahan umum</h4>
-  <p>Memasukkan suhu Celsius langsung ke rumus Carnot sehingga muncul nilai negatif atau pembagian nol.</p>
-</details>
-<details>
-<summary><h3>D. Dari Siklus Carnot ke Siklus Kompresi Uap</h3></summary>
-  <p><strong>Catatan:</strong> Cakupan subbab 1.D: Menjelaskan modifikasi praktis yang mengubah siklus Carnot basah yang sulit beroperasi menjadi siklus kompresi uap kering yang andal. Batas: Tidak membahas turbin <em>expander</em> khusus pada siklus $\text{CO}_2$ transkritikal industri.</p>
-  <p><strong>Brief:</strong></p>
-  <h4>Tujuan</h4>
-  <p>Menjelaskan modifikasi praktis yang mengubah siklus Carnot basah yang sulit beroperasi menjadi siklus kompresi uap kering yang andal.</p>
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Masalah kompresi campuran cair-uap (<em>wet compression</em>) pada kompresor nyata.</li>
-    <li>Penggantian turbin ekspansi dua fasa dengan katup ekspansi isentalpik murah.</li>
-    <li>Penggeseran proses kompresi ke zona uap jenuh atau uap panas lanjut (<em>dry compression</em>).</li>
-    <li>Kompromi rugi ireversibilitas terhadap kesederhanaan dan keandalan mekanis.</li>
-  </ul>
-  <h4>Definisi &amp; notasi</h4>
-  <p>Katup ekspansi bekerja pada entalpi konstan ($h_4 = h_3$), bukan entropi konstan, sehingga menghasilkan sedikit uap kilat (<em>flash gas</em>) yang menurunkan efek refrigerasi tetapi memangkas biaya investasi secara drastis.</p>
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Empat tahap siklus ideal: (1-2) kompresi isentropik, (2-3) kondensasi isobarik, (3-4) ekspansi isentalpik, (4-1) evaporasi isobarik.</p>
-  <h4>Contoh &amp; latihan</h4>
-  <p>Pada siklus ideal kompresi kering, keluaran evaporator berupa uap jenuh ($x_1 = 1$) sehingga cairan tidak merusak katup dan piston kompresor. Latihan: sebutkan dua alasan turbin ekspansi jarang dipakai pada kulkas rumah tangga. Jawaban: biaya mahal dan erosi cairan pada sudu.</p>
-  <h4>Batas Cakupan</h4>
-  <p>Tidak membahas turbin <em>expander</em> khusus pada siklus $\text{CO}_2$ transkritikal industri.</p>
-  <h4>Keterkaitan</h4>
-  <p>Menghubungkan teori Bab 1 dengan analisis keadaan lengkap Bab 2. [Rujukan: Cengel dkk. (2019), Bab 11.3]</p>
-  <h4>Kesalahan umum</h4>
-  <p>Mengira katup ekspansi menghasilkan kerja poros seperti turbin ekspansi.</p>
-</details>
-<details>
-<summary><h3>E. Efisiensi Relatif terhadap Carnot (Efisiensi Hukum Kedua)</h3></summary>
-  <p><strong>Catatan:</strong> Cakupan subbab 1.E: Memperkenalkan cara menilai seberapa baik sistem pendingin nyata mendekati batas ideal Carnot. Batas: Tidak menurunkan rumus penghancuran eksergi per komponen (dibahas di Bab 15).</p>
-  <p><strong>Brief:</strong></p>
-  <h4>Tujuan</h4>
-  <p>Memperkenalkan cara menilai seberapa baik sistem pendingin nyata mendekati batas ideal Carnot.</p>
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Definisi efisiensi hukum kedua $\eta_{\text{II}} = \text{COP}_{R,\text{nyata}} / \text{COP}_{R,\text{Carnot}}$.</li>
-    <li>Rentang nilai tipikal sistem komersial (30–55 persen dari Carnot).</li>
-    <li>Peran suhu penguapan dan pengembunan efektif terhadap perbedaan suhu ruang.</li>
-    <li>Penggunaan $\eta_{\text{II}}$ untuk mengidentifikasi peluang penghematan energi.</li>
-  </ul>
-  <h4>Definisi &amp; notasi</h4>
-  <p>Semakin tinggi $\eta_{\text{II}}$, semakin kecil pemborosan energi akibat gesekan pipa, efisiensi kompresor rendah, dan pendekatan suhu penukar panas yang terlalu lebar.</p>
-  <h4>Rumus &amp; prosedur</h4>
-  <p>$$\eta_{\text{II}} = \frac{\text{COP}_{R,\text{aktual}}}{\text{COP}_{R,\text{Carnot}}}$$</p>
-  <h4>Contoh &amp; latihan</h4>
-  <p>Jika suatu <em>cold storage</em> pada $T_L = 255\text{ K}$ dan $T_H = 308\text{ K}$ ($\text{COP}_{\text{Carnot}} = 4{,}81$) memiliki $\text{COP}_{\text{aktual}} = 2{,}1$, maka $\eta_{\text{II}} = 2{,}1/4{,}81 \approx 43{,}7\%$. Latihan: berapa $\text{COP}_{\text{aktual}}$ jika $\eta_{\text{II}}$ dinaikkan ke 50%? Jawaban: $2{,}41$.</p>
-  <h4>Batas Cakupan</h4>
-  <p>Tidak menurunkan rumus penghancuran eksergi per komponen (dibahas di Bab 15).</p>
-  <h4>Keterkaitan</h4>
-  <p>Menjadi indikator pembanding antar-arsitektur siklus. [Rujukan: Cengel dkk. (2019), Bab 11.2]</p>
-  <h4>Kesalahan umum</h4>
-  <p>Membandingkan COP dua sistem pada suhu kerja berbeda tanpa menormalkannya terhadap Carnot.</p>
-</details>
-<details>
-<summary><h3>F. Peta Struktur Buku dan Konvensi Notasi</h3></summary>
-  <p><strong>Catatan:</strong> Cakupan subbab 1.F: Menjelaskan urutan pembahasan dari siklus ideal, diagram p-h, empat komponen inti, modifikasi bertingkat, hingga perawatan praktis. Batas: Tidak menyajikan tabel properti refrigeran cetak lengkap di dalam buku.</p>
-  <p><strong>Brief:</strong></p>
-  <h4>Tujuan</h4>
-  <p>Menjelaskan urutan pembahasan dari siklus ideal, diagram p-h, empat komponen inti, modifikasi bertingkat, hingga perawatan praktis.</p>
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Titik keadaan baku: 1 (masuk kompresor), 2 (keluar kompresor), 3 (keluar kondensor), 4 (masuk evaporator).</li>
-    <li>Satuan SI baku: tekanan (kPa/MPa), suhu (°C/K), entalpi (kJ/kg), entropi (kJ/(kg$\cdot$K)), daya (kW).</li>
-    <li>Batas cakupan terhadap Blueprint Buku 50 (kimia dan regulasi refrigeran).</li>
-    <li>Cara membaca tabel properti refrigeran dan perangkat lunak seperti CoolProp/REFPROP.</li>
-  </ul>
-  <h4>Definisi &amp; notasi</h4>
-  <p>Penomoran titik 1–2–3–4 menjaga konsistensi seluruh perhitungan energi per satuan massa ($q_L, w_{\text{in}}, q_H$) di sepanjang buku.</p>
-  <h4>Rumus &amp; prosedur</h4>
-  <p>$$q_L = h_1 - h_4, \quad w_{\text{in}} = h_2 - h_1, \quad q_H = h_2 - h_3$$</p>
-  <h4>Contoh &amp; latihan</h4>
-  <p>Dengan laju aliran massa $\dot{m} = 0{,}05\text{ kg/s}$ dan $q_L = 160\text{ kJ/kg}$, kapasitas pendinginan $\dot{Q}_L = 0{,}05 \times 160 = 8{,}0\text{ kW}$. Latihan: hitung $\dot{W}_{\text{in}}$ jika $w_{\text{in}} = 40\text{ kJ/kg}$. Jawaban: $2{,}0\text{ kW}$.</p>
-  <h4>Batas Cakupan</h4>
-  <p>Tidak menyajikan tabel properti refrigeran cetak lengkap di dalam buku.</p>
-  <h4>Keterkaitan</h4>
-  <p>Menjadi acuan notasi untuk seluruh Bab 2 hingga Bab 18. [Rujukan: Cengel dkk. (2019), Bab 11.3; ASHRAE (2021), Bab 29]</p>
-  <h4>Kesalahan umum</h4>
-  <p>Menggunakan datum entalpi berbeda dari dua tabel sumber yang berlainan sehingga selisih $h$ salah.</p>
-</details>
-</details>
-<details>
-<summary><h2>Bab 2: Sifat Termodinamika Refrigeran dan Diagram T-s serta p-h</h2></summary>
-<p><strong>Catatan:</strong> Bab 2 mencakup 5 subbab (A s.d. E) dengan fokus pada Sifat Termodinamika Refrigeran dan Diagram T-s serta p-h: Mengajarkan cara membaca peta tekanan-entalpi (p-h) yang menjadi alat kerja utama insinyur refrigerasi hingga Mencegah kesalahan hitung akibat mencampur dua tabel refrigeran yang menggunakan titik acuan nol entalpi berbeda (IIR vs ASHRAE).</p>
-<details>
-<summary><h3>A. Membaca Kubah Jenuh pada Diagram p-h</h3></summary>
-  <p><strong>Catatan:</strong> Cakupan subbab 2.A: Mengajarkan cara membaca peta tekanan-entalpi (p-h) yang menjadi alat kerja utama insinyur refrigerasi. Batas: Tidak membahas perhitungan persamaan keadaan Helmholtz untuk membuat diagram p-h.</p>
-  <p><strong>Brief:</strong></p>
-  <h4>Tujuan</h4>
-  <p>Mengajarkan cara membaca peta tekanan-entalpi (p-h) yang menjadi alat kerja utama insinyur refrigerasi.</p>
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Sumbu vertikal tekanan logaritmik ($\log p$) dan sumbu horizontal entalpi ($h$).</li>
-    <li>Garis cairan jenuh ($x=0$), uap jenuh ($x=1$), titik kritis, dan daerah dua fasa.</li>
-    <li>Garis suhu konstan (isotermal), entropi konstan (isentropik), dan volume spesifik konstan.</li>
-    <li>Mengapa garis horizontal mewakili perubahan entalpi langsung di evaporator dan kondensor.</li>
-  </ul>
-  <h4>Definisi &amp; notasi</h4>
-  <p>Pada diagram p-h, jarak horizontal langsung menunjukkan besar kalor atau kerja spesifik dalam kJ/kg sehingga sangat praktis untuk menilai efek refrigerasi ($h_1 - h_4$) secara visual.</p>
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Daerah cairan terkompresi (<em>subcooled</em>) berada di kiri garis $x=0$, campuran cair-uap di dalam kubah, dan uap panas lanjut (<em>superheated</em>) di kanan garis $x=1$.</p>
-  <h4>Contoh &amp; latihan</h4>
-  <p>Jika tekanan evaporator 200 kPa dan kondensor 1000 kPa, kedua proses digambarkan sebagai dua garis horizontal sejajar pada ordinat log tekanan masing-masing. Latihan: di daerah mana titik keluar katup ekspansi berada? Jawaban: di dalam kubah dua fasa.</p>
-  <h4>Batas Cakupan</h4>
-  <p>Tidak membahas perhitungan persamaan keadaan Helmholtz untuk membuat diagram p-h.</p>
-  <h4>Keterkaitan</h4>
-  <p>Langsung digunakan dalam pemetaan siklus pada Bab 3. [Rujukan: ASHRAE (2021), Bab 29; Cengel dkk. (2019), Bab 11.3]</p>
-  <h4>Kesalahan umum</h4>
-  <p>Membaca garis suhu konstan di dalam kubah sebagai garis vertikal, padahal garis isotermal di dalam kubah mendatar mengikuti tekanan jenuh.</p>
-</details>
-<details>
-<summary><h3>B. Memahami Diagram T-s dalam Analisis Siklus</h3></summary>
-  <p><strong>Catatan:</strong> Cakupan subbab 2.B: Menggunakan diagram suhu-entropi (T-s) untuk memvisualisasikan irreversibilitas, pembuangan kalor, dan perbandingan terhadap persegi Carnot. Batas: Tidak membahas perhitungan eksergi termomekanis penuh di tiap titik.</p>
-  <p><strong>Brief:</strong></p>
-  <h4>Tujuan</h4>
-  <p>Menggunakan diagram suhu-entropi (T-s) untuk memvisualisasikan irreversibilitas, pembuangan kalor, dan perbandingan terhadap persegi Carnot.</p>
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Luas di bawah kurva proses reversibel merepresentasikan kalor ($\int T\,ds$).</li>
-    <li>Kompresi isentropik ideal tampak sebagai garis vertikal lurus ($s_2 = s_1$).</li>
-    <li>Ekspansi katup (isentalpik) tampak sebagai garis putus-putus miring ke kanan ($s_4 &gt; s_3$).</li>
-    <li>Pengenalan area <em>superheat horn</em> (tanduk panas lanjut) yang menambah kerja kompresi.</li>
-  </ul>
-  <h4>Definisi &amp; notasi</h4>
-  <p>Proses throttling melalui katup ekspansi bersifat ireversibel sehingga menghasilkan kenaikan entropi ($s_4 - s_3 &gt; 0$) yang mengurangi efek refrigerasi dibandingkan ekspansi isentropik.</p>
-  <h4>Rumus &amp; prosedur</h4>
-  <p>$$\Delta s_{\text{katup}} = s_4 - s_3 &gt; 0$$ (pada $h_4 = h_3$).</p>
-  <h4>Contoh &amp; latihan</h4>
-  <p>Peningkatan suhu kondensasi menaikkan sisi atas diagram T-s sekaligus memperlebar <em>superheat horn</em>, menambah kerja kompresor per kg refrigeran. Latihan: mengapa proses 1–2 nyata miring ke kanan? Jawaban: akibat kenaikan entropi dari ireversibilitas kompresor.</p>
-  <h4>Batas Cakupan</h4>
-  <p>Tidak membahas perhitungan eksergi termomekanis penuh di tiap titik.</p>
-  <h4>Keterkaitan</h4>
-  <p>Melengkapi pemahaman visual diagram p-h pada Subbab 2.A. [Rujukan: Cengel dkk. (2019), Bab 11.3]</p>
-  <h4>Kesalahan umum</h4>
-  <p>Mengira proses ekspansi isentalpik di katup tampak sebagai garis vertikal pada diagram T-s.</p>
-</details>
-<details>
-<summary><h3>C. Hubungan Tekanan Jenuh dan Suhu Jenuh</h3></summary>
-  <p><strong>Catatan:</strong> Cakupan subbab 2.C: Menjelaskan ketergantungan satu-banding-satu antara tekanan dan suhu penguapan/pengembunan bagi refrigeran murni. Batas: Khusus refrigeran murni; <em>temperature glide</em> pada campuran zeotropik dibahas di Buku 50.</p>
-  <p><strong>Brief:</strong></p>
-  <h4>Tujuan</h4>
-  <p>Menjelaskan ketergantungan satu-banding-satu antara tekanan dan suhu penguapan/pengembunan bagi refrigeran murni.</p>
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Kurva tekanan uap (<em>vapor pressure curve</em>) untuk refrigeran murni (contoh R-134a, R-32, amonia).</li>
-    <li>Prinsip bahwa pengukur tekanan (<em>manifold gauge</em>) langsung memberi tahu suhu jenuh.</li>
-    <li>Kebutuhan menghindari vakum ($p &lt; 101{,}3\text{ kPa}$) pada evaporator agar udara luar tidak bocor masuk.</li>
-    <li>Batas tekanan kritis refrigeran (misalnya $\text{CO}_2$ rendah sekitar 31 °C).</li>
-  </ul>
-  <h4>Definisi &amp; notasi</h4>
-  <p>Pada zat murni di dalam kubah dua fasa, suhu dan tekanan tidak saling bebas; menaikkan tekanan kondensor otomatis menaikkan suhu pengembunan refrigeran.</p>
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Tekanan absolut = tekanan ukur (<em>gauge</em>) + tekanan atmosfer: $$p_{\text{abs}} = p_{\text{gauge}} + 101{,}3\text{ kPa}$$</p>
-  <h4>Contoh &amp; latihan</h4>
-  <p>Jika tekanan ukur evaporator R-134a terbaca $191\text{ kPa(g)}$, maka $p_{\text{abs}} \approx 292\text{ kPa}$ yang bersesuaian dengan suhu jenuh sekitar $0\text{ }^\circ\text{C}$. Latihan: berapa $p_{\text{abs}}$ jika terbaca $900\text{ kPa(g)}$? Jawaban: $1001{,}3\text{ kPa}$.</p>
-  <h4>Batas Cakupan</h4>
-  <p>Khusus refrigeran murni; <em>temperature glide</em> pada campuran zeotropik dibahas di Buku 50.</p>
-  <h4>Keterkaitan</h4>
-  <p>Penting untuk membaca alat ukur teknisi di Bab 17. [Rujukan: ASHRAE (2021), Bab 29; Stoecker & Jones (1982), Bab 10]</p>
-  <h4>Kesalahan umum</h4>
-  <p>Menggunakan tekanan ukur (<em>gauge</em>) langsung saat mencari nilai sifat pada tabel termodinamika tekanan absolut.</p>
-</details>
-<details>
-<summary><h3>D. Kualitas Uap (Dryness Fraction) dan Flash Gas</h3></summary>
-  <p><strong>Catatan:</strong> Cakupan subbab 2.D: Menghitung persentase massa uap (<em>flash gas</em>) yang langsung terbentuk sesaat refrigeran cair melewati katup ekspansi. Batas: Tidak membahas dinamika gelembung dua fasa di pipa kapiler.</p>
-  <p><strong>Brief:</strong></p>
-  <h4>Tujuan</h4>
-  <p>Menghitung persentase massa uap (<em>flash gas</em>) yang langsung terbentuk sesaat refrigeran cair melewati katup ekspansi.</p>
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Definisi kualitas uap $x = m_g / (m_f + m_g)$ dengan rentang $0 \le x \le 1$.</li>
-    <li>Rumus $x_4$ dari entalpi masuk evaporator ($h_4 = h_3$) dan entalpi jenuh pada tekanan rendah.</li>
-    <li>Mengapa <em>flash gas</em> tidak berkontribusi menyerap kalor penguapan di evaporator.</li>
-    <li>Pengaruh <em>subcooling</em> dalam memperkecil nilai $x_4$.</li>
-  </ul>
-  <h4>Definisi &amp; notasi</h4>
-  <p>Entalpi campuran dua fasa adalah rata-rata tertimbang entalpi cairan jenuh ($h_f$) dan uap jenuh ($h_g$) berdasarkan kualitas uap $x$.</p>
-  <h4>Rumus &amp; prosedur</h4>
-  <p>$$x_4 = \frac{h_4 - h_{f4}}{h_{g4} - h_{f4}} = \frac{h_4 - h_{f4}}{h_{fg4}}$$</p>
-  <h4>Contoh &amp; latihan</h4>
-  <p>Jika $h_4 = 100\text{ kJ/kg}$, $h_{f4} = 50\text{ kJ/kg}$, dan $h_{g4} = 250\text{ kJ/kg}$, maka $x_4 = (100 - 50)/(250 - 50) = 0{,}25$ (25 persen sudah berupa <em>flash gas</em>). Latihan: jika $h_4$ turun menjadi $90\text{ kJ/kg}$ akibat <em>subcooling</em>, berapa $x_4$? Jawaban: $0{,}20$.</p>
-  <h4>Batas Cakupan</h4>
-  <p>Tidak membahas dinamika gelembung dua fasa di pipa kapiler.</p>
-  <h4>Keterkaitan</h4>
-  <p>Menjelaskan keuntungan <em>flash chamber</em> pada sistem bertingkat Bab 9. [Rujukan: Cengel dkk. (2019), Bab 11.3]</p>
-  <h4>Kesalahan umum</h4>
-  <p>Mengira seluruh cairan masuk evaporator menguap 100 persen di dalam ruang dingin.</p>
-</details>
-<details>
-<summary><h3>E. Konsistensi Datum Entalpi dan Sumber Tabel</h3></summary>
-  <p><strong>Catatan:</strong> Cakupan subbab 2.E: Mencegah kesalahan hitung akibat mencampur dua tabel refrigeran yang menggunakan titik acuan nol entalpi berbeda (IIR vs ASHRAE). Batas: Hanya membahas konsistensi datum untuk perhitungan siklus.</p>
-  <p><strong>Brief:</strong></p>
-  <h4>Tujuan</h4>
-  <p>Mencegah kesalahan hitung akibat mencampur dua tabel refrigeran yang menggunakan titik acuan nol entalpi berbeda (IIR vs ASHRAE).</p>
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Datum IIR: $h_f = 200\text{ kJ/kg}$ dan $s_f = 1{,}0\text{ kJ/(kg}\cdot\text{K)}$ pada $0\text{ }^\circ\text{C}$.</li>
-    <li>Datum ASHRAE: $h_f = 0\text{ Btu/lb}$ dan $s_f = 0$ pada $-40\text{ }^\circ\text{F}$ ($-40\text{ }^\circ\text{C}$).</li>
-    <li>Mengapa selisih $\Delta h$ tetap identik bila semua titik diambil dari satu datum yang sama.</li>
-    <li>Pentingnya mencantumkan sumber tabel atau pustaka komputasi (misalnya CoolProp).</li>
-  </ul>
-  <h4>Definisi &amp; notasi</h4>
-  <p>Karena energi termodinamika selalu berupa selisih keadaan, nilai absolut $h$ tidak bermakna secara terpisah; namun seluruh titik 1, 2, 3, dan 4 wajib memakai satu referensi datum tunggal.</p>
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Langkah verifikasi: (1) pastikan tabel/aplikasi sama untuk semua titik, (2) periksa satuan kJ/kg, (3) pastikan nilai $h_3 &lt; h_1 &lt; h_2$.</p>
-  <h4>Contoh &amp; latihan</h4>
-  <p>Bila $h_1 = 398\text{ kJ/kg}$ diambil dari basis IIR dan $h_3 = 105\text{ kJ/kg}$ dari basis ASHRAE, selisih $h_1 - h_3$ menjadi tidak bermakna secara fisik. Latihan: mana yang lebih besar, $h_g$ pada datum IIR atau ASHRAE untuk R-134a pada $0\text{ }^\circ\text{C}$? Jawaban: datum IIR (karena ditambah offset $200\text{ kJ/kg}$).</p>
-  <h4>Batas Cakupan</h4>
-  <p>Hanya membahas konsistensi datum untuk perhitungan siklus.</p>
-  <h4>Keterkaitan</h4>
-  <p>Wajib dipatuhi dalam contoh perhitungan R-134a Bab 3 dan seluruh latihan lanjutan. [Rujukan: ASHRAE (2021), Bab 29]</p>
-  <h4>Kesalahan umum</h4>
-  <p>Mengambil nilai $h_1$ dari tabel web satu dan $h_3$ dari buku teks lain tanpa memeriksa konvensi titik nol.</p>
-</details>
-</details>
-<details>
-<summary><h2>Bab 3: Analisis Siklus Kompresi Uap Ideal</h2></summary>
-<p><strong>Catatan:</strong> Bab 3 mencakup 5 subbab (A s.d. E) dengan fokus pada Analisis Siklus Kompresi Uap Ideal: Menurunkan persamaan energi per satuan massa dan laju daya total untuk keempat komponen utama siklus kompresi uap ideal hingga Menghubungkan kebutuhan kapasitas pendinginan ($\dot{Q}_L$) dengan ukuran fisik kompresor (<em>displacement rate</em>).</p>
-<details>
-<summary><h3>A. Empat Persamaan Energi Siklus Ideal</h3></summary>
-  <p><strong>Catatan:</strong> Cakupan subbab 3.A: Menurunkan persamaan energi per satuan massa dan laju daya total untuk keempat komponen utama siklus kompresi uap ideal. Batas: Mengabaikan perubahan energi kinetik dan potensial pada seluruh komponen.</p>
-  <p><strong>Brief:</strong></p>
-  <h4>Tujuan</h4>
-  <p>Menurunkan persamaan energi per satuan massa dan laju daya total untuk keempat komponen utama siklus kompresi uap ideal.</p>
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Evaporator: $q_L = h_1 - h_4$ dan $\dot{Q}_L = \dot{m} q_L$.</li>
-    <li>Kompresor: $w_{\text{in}} = h_2 - h_1$ dan $\dot{W}_{\text{in}} = \dot{m} w_{\text{in}}$.</li>
-    <li>Kondensor: $q_H = h_2 - h_3$ dan $\dot{Q}_H = \dot{m} q_H$.</li>
-    <li>Katup ekspansi: $h_4 = h_3$ (proses isentalpik adiabatik).</li>
-  </ul>
-  <h4>Definisi &amp; notasi</h4>
-  <p>Dalam siklus tunak tanpa rugi kalor pipa, jumlah energi masuk ($\dot{Q}_L + \dot{W}_{\text{in}}$) harus tepat sama dengan energi keluar ($\dot{Q}_H$).</p>
-  <h4>Rumus &amp; prosedur</h4>
-  <p>$$\text{COP}_R = \frac{q_L}{w_{\text{in}}} = \frac{h_1 - h_4}{h_2 - h_1}, \quad \dot{m} = \frac{\dot{Q}_L}{h_1 - h_4}$$</p>
-  <h4>Contoh &amp; latihan</h4>
-  <p>Jika $h_1 = 398{,}6\text{ kJ/kg}$, $h_{2s} = 426{,}5\text{ kJ/kg}$, dan $h_3 = h_4 = 256{,}4\text{ kJ/kg}$ (basis IIR), maka $q_L = 142{,}2\text{ kJ/kg}$, $w_{\text{in}} = 27{,}9\text{ kJ/kg}$, dan $\text{COP}_R = 142{,}2 / 27{,}9 \approx 5{,}10$. Latihan: hitung laju massa $\dot{m}$ untuk $\dot{Q}_L = 14{,}22\text{ kW}$. Jawaban: $0{,}10\text{ kg/s}$.</p>
-  <h4>Batas Cakupan</h4>
-  <p>Mengabaikan perubahan energi kinetik dan potensial pada seluruh komponen.</p>
-  <h4>Keterkaitan</h4>
-  <p>Menjadi template dasar analisis Bab 4 hingga Bab 12. [Rujukan: Cengel dkk. (2019), Bab 11.3]</p>
-  <h4>Kesalahan umum</h4>
-  <p>Memakai $h_1 - h_3$ untuk kapasitas kondensor alih-alih $h_2 - h_3$ sehingga melupakan panas kompresi.</p>
-</details>
-<details>
-<summary><h3>B. Langkah Lengkap Perhitungan Contoh R-134a</h3></summary>
-  <p><strong>Catatan:</strong> Cakupan subbab 3.B: Memandu pembaca menghitung satu siklus lengkap refrigeran R-134a dari suhu evaporator $-10\text{ }^\circ\text{C}$ hingga kondensor $40\text{ }^\circ\text{C}$. Batas: Nilai dibulatkan untuk ilustrasi pendidikan; gunakan CoolProp/ASHRAE untuk perhitungan desain resmi.</p>
-  <p><strong>Brief:</strong></p>
-  <h4>Tujuan</h4>
-  <p>Memandu pembaca menghitung satu siklus lengkap refrigeran R-134a dari suhu evaporator $-10\text{ }^\circ\text{C}$ hingga kondensor $40\text{ }^\circ\text{C}$.</p>
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Langkah 1: Tentukan $p_{\text{evap}}$ dan $p_{\text{cond}}$ dari suhu jenuh masing-masing.</li>
-    <li>Langkah 2: Baca $h_1 = h_g(T_{\text{evap}})$ dan $s_1 = s_g(T_{\text{evap}})$.</li>
-    <li>Langkah 3: Cari $h_{2s}$ pada $(p_{\text{cond}}, s_2 = s_1)$ di daerah uap panas lanjut.</li>
-    <li>Langkah 4: Baca $h_3 = h_f(T_{\text{cond}})$, set $h_4 = h_3$, lalu hitung $q_L, w_{\text{in}}, q_H$, dan COP.</li>
-  </ul>
-  <h4>Definisi &amp; notasi</h4>
-  <p>Contoh terstandar R-134a memberikan tolok ukur numerik yang mudah diverifikasi memakai tabel buku teks maupun perangkat lunak modern.</p>
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Tekanan jenuh R-134a: $T_{\text{evap}} = -10\text{ }^\circ\text{C} \approx 200{,}7\text{ kPa}$; $T_{\text{cond}} = 40\text{ }^\circ\text{C} \approx 1017\text{ kPa}$.</p>
-  <h4>Contoh &amp; latihan</h4>
-  <p>Pada basis IIR (ilustrasi tipikal): $h_1 \approx 392{,}7\text{ kJ/kg}$, $h_{2s} \approx 428{,}0\text{ kJ/kg}$, $h_3 = h_4 \approx 256{,}4\text{ kJ/kg}$. Efek refrigerasi $q_L = 136{,}3\text{ kJ/kg}$, kerja kompresor $w_s = 35{,}3\text{ kJ/kg}$, dan $\text{COP}_{R,\text{ideal}} \approx 3{,}86$. Latihan: hitung $\dot{W}_{\text{in}}$ jika $\dot{Q}_L = 10\text{ kW}$. Jawaban: $\approx 2{,}59\text{ kW}$.</p>
-  <h4>Batas Cakupan</h4>
-  <p>Nilai dibulatkan untuk ilustrasi pendidikan; gunakan CoolProp/ASHRAE untuk perhitungan desain resmi.</p>
-  <h4>Keterkaitan</h4>
-  <p>Menjadi basis pembanding saat efisiensi isentropik ditambahkan pada Bab 4. [Rujukan: Cengel dkk. (2019), Contoh 11-1; ASHRAE (2021), Bab 29]</p>
-  <h4>Kesalahan umum</h4>
-  <p>Mencari nilai $h_{2s}$ memakai suhu kondensor jenuh bukan tekanan kondensor pada kondisi entropi konstan $s_2 = s_1$.</p>
-</details>
-<details>
-<summary><h3>C. Dampak Penurunan Suhu Evaporasi terhadap COP</h3></summary>
-  <p><strong>Catatan:</strong> Cakupan subbab 3.C: Menganalisis secara kuantitatif mengapa menurunkan suhu penguapan beberapa derajat langsung menurunkan kapasitas sekaligus efisiensi sistem. Batas: Asumsi efisiensi volumetrik konstan untuk ilustrasi awal.</p>
-  <p><strong>Brief:</strong></p>
-  <h4>Tujuan</h4>
-  <p>Menganalisis secara kuantitatif mengapa menurunkan suhu penguapan beberapa derajat langsung menurunkan kapasitas sekaligus efisiensi sistem.</p>
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Kenaikan volume spesifik gas hisap ($v_1$) yang menurunkan laju massa aliran kompresor.</li>
-    <li>Peningkatan rasio tekanan ($r_p = p_{\text{cond}} / p_{\text{evap}}$).</li>
-    <li>Penurunan kapasitas pendinginan secara tajam sekaligus kenaikan kerja spesifik per kg.</li>
-    <li>Aturan praktis: penurunan $T_{\text{evap}}$ sebesar 1 °C dapat memangkas COP sekitar 2–4 persen.</li>
-  </ul>
-  <h4>Definisi &amp; notasi</h4>
-  <p>Kompresor berperpindahan tetap (<em>positive displacement</em>) menghisap volume gas hampir konstan; saat $T_{\text{evap}}$ turun, kerapatan uap anjlok sehingga massa refrigeran yang terpompa ikut berkurang.</p>
-  <h4>Rumus &amp; prosedur</h4>
-  <p>$$\dot{m} = \frac{\eta_v \dot{V}_d}{v_1}$$</p>
-  <h4>Contoh &amp; latihan</h4>
-  <p>Jika volume spesifik uap R-134a naik dari $0{,}077\text{ m}^3/\text{kg}$ ($0\text{ }^\circ\text{C}$) menjadi $0{,}100\text{ m}^3/\text{kg}$ ($-10\text{ }^\circ\text{C}$), laju massa terpompa pada laju volume sama turun sebesar $(1 - 0{,}077/0{,}100) = 23\%$. Latihan: apa dampaknya pada $\dot{Q}_L$? Jawaban: turun sekitar 25 persen.</p>
-  <h4>Batas Cakupan</h4>
-  <p>Asumsi efisiensi volumetrik konstan untuk ilustrasi awal.</p>
-  <h4>Keterkaitan</h4>
-  <p>Menjelaskan manfaat menjaga evaporator bersih dari bunga es (<em>frost</em>). [Rujukan: Stoecker & Jones (1982), Bab 11]</p>
-  <h4>Kesalahan umum</h4>
-  <p>Mengira menyetel termostat terlalu dingin hanya menambah sedikit konsumsi listrik.</p>
-</details>
-<details>
-<summary><h3>D. Dampak Kenaikan Suhu Kondensasi terhadap COP</h3></summary>
-  <p><strong>Catatan:</strong> Cakupan subbab 3.D: Menunjukkan bagaimana panas lingkungan berlebih atau kondensor kotor menaikkan tekanan buang dan memboroskan daya kompresor. Batas: Tidak membahas perhitungan beban kipas kondensor.</p>
-  <p><strong>Brief:</strong></p>
-  <h4>Tujuan</h4>
-  <p>Menunjukkan bagaimana panas lingkungan berlebih atau kondensor kotor menaikkan tekanan buang dan memboroskan daya kompresor.</p>
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Kenaikan tekanan buang $p_{\text{cond}}$ menuntut kerja kompresi lebih besar.</li>
-    <li>Pergeseran garis $h_3$ ke kanan mempersempit efek refrigerasi ($h_1 - h_4$).</li>
-    <li>Peningkatan suhu buang (<em>discharge temperature</em>) yang mengancam stabilitas pelumas.</li>
-    <li>Alasan kondensor berpendingin air (<em>cooling tower</em>) lebih efisien dibanding pendingin udara di iklim panas.</li>
-  </ul>
-  <h4>Definisi &amp; notasi</h4>
-  <p>Setiap kenaikan suhu kondensasi sebesar 1 °C umumnya menaikkan konsumsi daya kompresor sekitar 2–3 persen sekaligus mengurangi kapasitas pendinginan.</p>
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Rasio tekanan kompresor: $$r_p = \frac{p_{\text{cond}}}{p_{\text{evap}}}$$</p>
-  <h4>Contoh &amp; latihan</h4>
-  <p>Jika suhu kondensasi naik dari $40\text{ }^\circ\text{C}$ ($1017\text{ kPa}$) ke $50\text{ }^\circ\text{C}$ ($1318\text{ kPa}$) pada $p_{\text{evap}} = 200{,}7\text{ kPa}$, rasio tekanan melonjak dari $5{,}07$ ke $6{,}57$ (naik hampir 30 persen). Latihan: sebutkan penyebab lapangan naiknya suhu kondensasi. Jawaban: sirip kondensor kotor, kipas lemah, atau sirkulasi udara terhalang.</p>
-  <h4>Batas Cakupan</h4>
-  <p>Tidak membahas perhitungan beban kipas kondensor.</p>
-  <h4>Keterkaitan</h4>
-  <p>Mendasari prosedur pemeliharaan rutin kondensor pada Bab 17. [Rujukan: Cengel dkk. (2019), Bab 11.4; Stoecker & Jones (1982), Bab 12]</p>
-  <h4>Kesalahan umum</h4>
-  <p>Menempatkan unit <em>outdoor</em> AC di ruang tertutup tanpa aliran udara buang bebas.</p>
-</details>
-<details>
-<summary><h3>E. Laju Aliran Massa dan Perhitungan Volume Langkah</h3></summary>
-  <p><strong>Catatan:</strong> Cakupan subbab 3.E: Menghubungkan kebutuhan kapasitas pendinginan ($\dot{Q}_L$) dengan ukuran fisik kompresor (<em>displacement rate</em>). Batas: Mengabaikan penurunan kapasitas akibat rugi katup hisap kompresor nyata.</p>
-  <p><strong>Brief:</strong></p>
-  <h4>Tujuan</h4>
-  <p>Menghubungkan kebutuhan kapasitas pendinginan ($\dot{Q}_L$) dengan ukuran fisik kompresor (<em>displacement rate</em>).</p>
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Langkah 1: Hitung efek refrigerasi spesifik $q_L = h_1 - h_4$.</li>
-    <li>Langkah 2: Tentukan laju massa $\dot{m} = \dot{Q}_L / q_L$.</li>
-    <li>Langkah 3: Hitung laju aliran volume aktual $\dot{V}_1 = \dot{m} v_1$.</li>
-    <li>Langkah 4: Bagi dengan efisiensi volumetrik $\eta_v$ untuk memperoleh kapasitas langkah kompresor.</li>
-  </ul>
-  <h4>Definisi &amp; notasi</h4>
-  <p>Ukuran kompresor ditentukan oleh volume gas hisap ($\dot{V}_1$), bukan oleh kapasitas daya motor saja; refrigeran bertekanan rendah membutuhkan kompresor jauh lebih besar.</p>
-  <h4>Rumus &amp; prosedur</h4>
-  <p>$$\dot{V}_{\text{langkah}} = \frac{\dot{Q}_L v_1}{\eta_v (h_1 - h_4)}$$</p>
-  <h4>Contoh &amp; latihan</h4>
-  <p>Untuk $\dot{Q}_L = 10\text{ kW}$, $q_L = 140\text{ kJ/kg}$ ($\dot{m} = 0{,}0714\text{ kg/s}$), $v_1 = 0{,}10\text{ m}^3/\text{kg}$, dan $\eta_v = 0{,}80$: $\dot{V}_{\text{langkah}} = (0{,}0714 \times 0{,}10)/0{,}80 \approx 0{,}00893\text{ m}^3/\text{s}$ ($32{,}1\text{ m}^3/\text{jam}$). Latihan: berapa $\dot{V}_{\text{langkah}}$ jika $\eta_v = 0{,}70$? Jawaban: $\approx 36{,}7\text{ m}^3/\text{jam}$.</p>
-  <h4>Batas Cakupan</h4>
-  <p>Mengabaikan penurunan kapasitas akibat rugi katup hisap kompresor nyata.</p>
-  <h4>Keterkaitan</h4>
-  <p>Menghubungkan analisis termodinamika Bab 3 dengan pemilihan kompresor Bab 5. [Rujukan: Stoecker & Jones (1982), Bab 11]</p>
-  <h4>Kesalahan umum</h4>
-  <p>Memilih ukuran kompresor hanya berdasarkan satuan PK/HP listrik tanpa memeriksa debit volumetrik gas hisap.</p>
-</details>
-</details>
-<details>
-<summary><h2>Bab 4: Siklus Kompresi Uap Nyata dan Ireversibilitas</h2></summary>
-<p><strong>Catatan:</strong> Bab 4 mencakup 5 subbab (A s.d. E) dengan fokus pada Siklus Kompresi Uap Nyata dan Ireversibilitas: Memperkenalkan efisiensi isentropik kompresor ($\eta_s$) untuk menghitung entalpi buang aktual ($h_{2a}$) dan daya poros nyata hingga Menguraikan bagaimana rugi gesekan aliran refrigeran di dalam saluran menurunkan tekanan efektif dan menambah kerja kompresor.</p>
-<details>
-<summary><h3>A. Efisiensi Isentropik Kompresor</h3></summary>
-  <p><strong>Catatan:</strong> Cakupan subbab 4.A: Memperkenalkan efisiensi isentropik kompresor ($\eta_s$) untuk menghitung entalpi buang aktual ($h_{2a}$) dan daya poros nyata. Batas: Asumsi kompresor adiabatik; kehilangan panas ke udara ruang dihitung terpisah bila signifikan.</p>
-  <p><strong>Brief:</strong></p>
-  <h4>Tujuan</h4>
-  <p>Memperkenalkan efisiensi isentropik kompresor ($\eta_s$) untuk menghitung entalpi buang aktual ($h_{2a}$) dan daya poros nyata.</p>
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Perbedaan antara kerja isentropik ideal ($h_{2s} - h_1$) dan kerja aktual ($h_{2a} - h_1$).</li>
-    <li>Rentang nilai tipikal $\eta_s$ kompresor nyata (0,65–0,85 tergantung jenis dan rasio tekanan).</li>
-    <li>Dampak penurunan $\eta_s$ terhadap kenaikan suhu buang ($T_{2a}$) dan penurunan COP.</li>
-    <li>Perbedaan efisiensi isentropik dengan efisiensi motor listrik ($\eta_{\text{motor}}$).</li>
-  </ul>
-  <h4>Definisi &amp; notasi</h4>
-  <p>Efisiensi isentropik membandingkan kerja minimum kompresi ideal terhadap kerja kompresi aktual yang mencakup gesekan mekanis gas, kebocoran katup, dan turbulensi internal.</p>
-  <h4>Rumus &amp; prosedur</h4>
-  <p>$$\eta_s = \frac{h_{2s} - h_1}{h_{2a} - h_1} \implies h_{2a} = h_1 + \frac{h_{2s} - h_1}{\eta_s}$$</p>
-  <h4>Contoh &amp; latihan</h4>
-  <p>Melanjutkan contoh Bab 3.B ($h_1 = 392{,}7$, $h_{2s} = 428{,}0\text{ kJ/kg}$, $q_L = 136{,}3\text{ kJ/kg}$) dengan $\eta_s = 0{,}75$: $w_a = 35{,}3/0{,}75 \approx 47{,}1\text{ kJ/kg}$, $h_{2a} = 439{,}8\text{ kJ/kg}$, dan $\text{COP}_R = 136{,}3/47{,}1 \approx 2{,}89$ (turun 25 persen dari ideal). Latihan: hitung $w_a$ jika $\eta_s = 0{,}80$. Jawaban: $44{,}1\text{ kJ/kg}$.</p>
-  <h4>Batas Cakupan</h4>
-  <p>Asumsi kompresor adiabatik; kehilangan panas ke udara ruang dihitung terpisah bila signifikan.</p>
-  <h4>Keterkaitan</h4>
-  <p>Menghubungkan idealisasi Bab 3 dengan performa riil Bab 5. [Rujukan: Cengel dkk. (2019), Bab 11.4]</p>
-  <h4>Kesalahan umum</h4>
-  <p>Mengalikan $\eta_s$ ke $(h_{2s} - h_1)$ alih-alih membaginya sehingga kerja aktual tampak lebih kecil dari ideal.</p>
-</details>
-<details>
-<summary><h3>B. Efisiensi Volumetrik dan Volume Ruang Rugi</h3></summary>
-  <p><strong>Catatan:</strong> Cakupan subbab 4.B: Menjelaskan mengapa kompresor torak tidak pernah memompa 100 persen volume langkahnya akibat ekspansi ulang gas di ruang rugi (<em>clearance volume</em>). Batas: Rumus hanya menghitung efek ruang rugi; kebocoran cincin dan rugi tekanan katup menurunkan nilai lebih lanjut.</p>
-  <p><strong>Brief:</strong></p>
-  <h4>Tujuan</h4>
-  <p>Menjelaskan mengapa kompresor torak tidak pernah memompa 100 persen volume langkahnya akibat ekspansi ulang gas di ruang rugi (<em>clearance volume</em>).</p>
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Definisi rasio volume ruang rugi $c = V_{\text{clearance}} / V_{\text{langkah}}$.</li>
-    <li>Penurunan $\eta_v$ seiring naiknya rasio tekanan ($p_{\text{cond}} / p_{\text{evap}}$).</li>
-    <li>Pengaruh indeks politropik gas $n$ terhadap ekspansi ulang gas terjebak.</li>
-    <li>Kapan efisiensi volumetrik jatuh begitu rendah hingga memerlukan kompresor bertingkat.</li>
-  </ul>
-  <h4>Definisi &amp; notasi</h4>
-  <p>Efisiensi volumetrik ruang rugi mengukur fraksi langkah hisap yang benar-benar terisi uap segar baru dari saluran evaporator.</p>
-  <h4>Rumus &amp; prosedur</h4>
-  <p>$$\eta_{v,c} = 1 + c - c \left(\frac{p_{\text{cond}}}{p_{\text{evap}}}\right)^{1/n}$$</p>
-  <h4>Contoh &amp; latihan</h4>
-  <p>Untuk kompresor dengan ruang rugi $c = 0{,}04$, $n = 1{,}15$, dan rasio tekanan $r_p = 6$: $\eta_{v,c} = 1 + 0{,}04 - 0{,}04(6)^{1/1{,}15} = 1{,}04 - 0{,}04(4{,}75) = 0{,}85$ (85 persen). Latihan: berapa $\eta_{v,c}$ jika $r_p = 10$? Jawaban: $\approx 0{,}74$ (74 persen).</p>
-  <h4>Batas Cakupan</h4>
-  <p>Rumus hanya menghitung efek ruang rugi; kebocoran cincin dan rugi tekanan katup menurunkan nilai lebih lanjut.</p>
-  <h4>Keterkaitan</h4>
-  <p>Menjelaskan batas rasio tekanan kompresor satu tingkat pada Bab 9. [Rujukan: Stoecker & Jones (1982), Bab 11]</p>
-  <h4>Kesalahan umum</h4>
-  <p>Mengira kapasitas kompresor tetap sama ketika digunakan pada suhu beku yang memiliki rasio tekanan sangat tinggi.</p>
-</details>
-<details>
-<summary><h3>C. Superheat pada Saluran Hisap (Suction Superheat)</h3></summary>
-  <p><strong>Catatan:</strong> Cakupan subbab 4.C: Membedakan <em>useful superheat</em> (di dalam evaporator untuk mencegah cairan masuk kompresor) dan <em>unwanted superheat</em> (di pipa hisap terbuka di luar ruang dingin). Batas: Tidak membahas <em>electronic expansion valve</em> (EEV) PID lanjutan.</p>
-  <p><strong>Brief:</strong></p>
-  <h4>Tujuan</h4>
-  <p>Membedakan <em>useful superheat</em> (di dalam evaporator untuk mencegah cairan masuk kompresor) dan <em>unwanted superheat</em> (di pipa hisap terbuka di luar ruang dingin).</p>
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Rentang <em>superheat</em> normal pada katup ekspansi termostatik (tipikal 5–8 K).</li>
-    <li>Manfaat utama: menjamin tidak terjadi <em>liquid slugging</em> di kompresor.</li>
-    <li>Risiko <em>superheat</em> berlebih: suhu buang terlalu tinggi dan efisiensi volumetrik menurun.</li>
-    <li>Peran insulasi termal pada pipa hisap untuk menekan <em>superheat</em> tak diinginkan.</li>
-  </ul>
-  <h4>Definisi &amp; notasi</h4>
-  <p>Derajat <em>superheat</em> adalah selisih antara suhu uap aktual keluar evaporator ($T_1$) dengan suhu jenuh pada tekanan hisap evaporator ($T_{\text{sat,evap}}$).</p>
-  <h4>Rumus &amp; prosedur</h4>
-  <p>$$\Delta T_{\text{sh}} = T_1 - T_{\text{sat,evap}}$$</p>
-  <h4>Contoh &amp; latihan</h4>
-  <p>Jika tekanan evaporator R-134a setara $T_{\text{sat}} = -10\text{ }^\circ\text{C}$ dan termometer pipa keluar evaporator membaca $-4\text{ }^\circ\text{C}$, maka $\Delta T_{\text{sh}} = -4 - (-10) = 6\text{ K}$. Latihan: jika terbaca $5\text{ }^\circ\text{C}$, apakah <em>superheat</em> terlalu tinggi? Jawaban: ya ($15\text{ K}$), berisiko menaikkan suhu buang kompresor.</p>
-  <h4>Batas Cakupan</h4>
-  <p>Tidak membahas <em>electronic expansion valve</em> (EEV) PID lanjutan.</p>
-  <h4>Keterkaitan</h4>
-  <p>Menjadi parameter utama pengaturan TXV pada Bab 7 dan diagnosis gangguan Bab 17. [Rujukan: Stoecker & Jones (1982), Bab 14; ASHRAE (2021)]</p>
-  <h4>Kesalahan umum</h4>
-  <p>Menganggap <em>superheat</em> nol adalah ideal padahal satu tetes cairan masuk kompresor dapat merusak katup.</p>
-</details>
-<details>
-<summary><h3>D. Subcooling pada Saluran Cair (Liquid Subcooling)</h3></summary>
-  <p><strong>Catatan:</strong> Cakupan subbab 4.D: Menjelaskan keuntungan mendinginkan refrigeran cair beberapa derajat di bawah suhu kondensasi jenuh sebelum memasuki katup ekspansi. Batas: Terbatas pada pendinginan cairan tanpa penukar panas eksternal.</p>
-  <p><strong>Brief:</strong></p>
-  <h4>Tujuan</h4>
-  <p>Menjelaskan keuntungan mendinginkan refrigeran cair beberapa derajat di bawah suhu kondensasi jenuh sebelum memasuki katup ekspansi.</p>
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pengertian <em>subcooling</em>: cairan murni bersuhu di bawah $T_{\text{sat,cond}}$.</li>
-    <li>Peningkatan efek refrigerasi ($q_L = h_1 - h_4$) tanpa menambah kerja kompresor.</li>
-    <li>Pencegahan terbentuknya gelembung uap (<em>flash gas</em>) prematur di dalam pipa cairan.</li>
-    <li>Rentang <em>subcooling</em> tipikal (3–8 K) pada kondensor modern.</li>
-  </ul>
-  <h4>Definisi &amp; notasi</h4>
-  <p>Setiap peningkatan <em>subcooling</em> menggeser titik 3 dan 4 ke kiri pada diagram p-h sehingga memperbesar fraksi cairan yang mampu menyerap kalor penguapan di evaporator.</p>
-  <h4>Rumus &amp; prosedur</h4>
-  <p>$$\Delta T_{\text{sc}} = T_{\text{sat,cond}} - T_3, \quad \Delta q_L \approx c_{p,l} \Delta T_{\text{sc}}$$</p>
-  <h4>Contoh &amp; latihan</h4>
-  <p>Jika panas jenis cairan R-134a $c_{p,l} \approx 1{,}5\text{ kJ/(kg}\cdot\text{K)}$ dan <em>subcooling</em> sebesar $6\text{ K}$, maka efek refrigerasi bertambah sekitar $1{,}5 \times 6 = 9\text{ kJ/kg}$ (naik ~6–7 persen tanpa kerja kompresor tambahan). Latihan: berapa $\Delta q_L$ untuk $\Delta T_{\text{sc}} = 4\text{ K}$? Jawaban: $6\text{ kJ/kg}$.</p>
-  <h4>Batas Cakupan</h4>
-  <p>Terbatas pada pendinginan cairan tanpa penukar panas eksternal.</p>
-  <h4>Keterkaitan</h4>
-  <p>Diterapkan secara sengaja dalam <em>liquid-line/suction-line heat exchanger</em> (SLHX) pada Bab 8. [Rujukan: Cengel dkk. (2019), Bab 11.4]</p>
-  <h4>Kesalahan umum</h4>
-  <p>Membiarkan pipa cairan panjang melewati atap panas sehingga <em>subcooling</em> hilang dan refrigeran mendidih sebelum katup ekspansi.</p>
-</details>
-<details>
-<summary><h3>E. Penurunan Tekanan di Pipa, Evaporator, dan Kondensor</h3></summary>
-  <p><strong>Catatan:</strong> Cakupan subbab 4.E: Menguraikan bagaimana rugi gesekan aliran refrigeran di dalam saluran menurunkan tekanan efektif dan menambah kerja kompresor. Batas: Tidak membahas perhitungan kehilangan tekanan dua fasa Lockhart–Martinelli.</p>
-  <p><strong>Brief:</strong></p>
-  <h4>Tujuan</h4>
-  <p>Menguraikan bagaimana rugi gesekan aliran refrigeran di dalam saluran menurunkan tekanan efektif dan menambah kerja kompresor.</p>
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Rugi tekanan di saluran hisap (<em>suction line</em>) paling merugikan karena memperbesar volume spesifik $v_1$.</li>
-    <li>Rugi tekanan di saluran buang (<em>discharge line</em>) menaikkan beban kompresor.</li>
-    <li>Rugi tekanan pada evaporator dan kondensor menurunkan beda suhu efektif perpindahan kalor.</li>
-    <li>Aturan praktis desain pipa: batas jatuh tekanan setara perubahan suhu jenuh 1–2 K.</li>
-  </ul>
-  <h4>Definisi &amp; notasi</h4>
-  <p>Gesekan pipa menggeser titik kerja pada diagram p-h: tekanan isap kompresor turun di bawah tekanan evaporator dan tekanan buang kompresor naik di atas tekanan kondensor.</p>
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Rasio kerugian relatif paling sensitif pada pipa hisap karena kerapatan gas rendah: $\Delta p = f \frac{L}{D} \frac{\rho v^2}{2}$.</p>
-  <h4>Contoh &amp; latihan</h4>
-  <p>Jatuh tekanan 20 kPa pada pipa cairan bertekanan tinggi hampir tidak berpengaruh pada suhu jenuh, sedangkan jatuh tekanan 20 kPa pada pipa hisap R-134a ($-10\text{ }^\circ\text{C}$) dapat menurunkan suhu jenuh hingga hampir 2,5 K. Latihan: mana yang harus berdiameter lebih besar, pipa hisap atau pipa cairan? Jawaban: pipa hisap.</p>
-  <h4>Batas Cakupan</h4>
-  <p>Tidak membahas perhitungan kehilangan tekanan dua fasa Lockhart–Martinelli.</p>
-  <h4>Keterkaitan</h4>
-  <p>Menjadi panduan ukuran pipa dan perangkap oli pada Bab 14. [Rujukan: Stoecker & Jones (1982), Bab 14; ASHRAE (2021)]</p>
-  <h4>Kesalahan umum</h4>
-  <p>Memilih pipa hisap terlalu sempit demi menghemat biaya tembaga sehingga mengorbankan COP selama belasan tahun.</p>
-</details>
-</details>
-<details>
-<summary><h2>Bab 5: Kompresor Refrigerasi: Jenis dan Karakteristik</h2></summary>
-<p><strong>Catatan:</strong> Bab 5 mencakup 5 subbab (A s.d. E) dengan fokus pada Kompresor Refrigerasi: Jenis dan Karakteristik: Menjelaskan prinsip kerja, konstruksi tertutup (<em>hermetic</em>, <em>semi-hermetic</em>, <em>open</em>), dan aplikasi utama kompresor torak hingga Menyusun kriteria praktis pemilihan jenis kompresor berdasarkan kapasitas, rasio tekanan, efisiensi beban parsial, dan kebutuhan sirkulasi oli.</p>
-<details>
-<summary><h3>A. Kompresor Torak (Reciprocating Compressor)</h3></summary>
-  <p><strong>Catatan:</strong> Cakupan subbab 5.A: Menjelaskan prinsip kerja, konstruksi tertutup (<em>hermetic</em>, <em>semi-hermetic</em>, <em>open</em>), dan aplikasi utama kompresor torak. Batas: Tidak membahas analisis dinamika keseimbangan poros engkol multi-silinder.</p>
-  <p><strong>Brief:</strong></p>
-  <h4>Tujuan</h4>
-  <p>Menjelaskan prinsip kerja, konstruksi tertutup (<em>hermetic</em>, <em>semi-hermetic</em>, <em>open</em>), dan aplikasi utama kompresor torak.</p>
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Gerak bolak-balik piston dengan katup hisap dan buang otomatis berbasis beda tekanan.</li>
-    <li>Perbedaan tipe <em>hermetic</em> (kulkas/AC kecil), <em>semi-hermetic</em> (dapat diservis), dan <em>open</em> (amonia industri).</li>
-    <li>Keunggulan: mampu menangani rasio tekanan tinggi dan biaya relatif terjangkau.</li>
-    <li>Kelemahan: getaran lebih besar dan komponen bergerak rentan aus.</li>
-  </ul>
-  <h4>Definisi &amp; notasi</h4>
-  <p>Kompresor <em>hermetic</em> menyatukan motor dan pompa di dalam satu cangkang las kedap sehingga bebas kebocoran poros, sedangkan tipe <em>open</em> memerlukan sil mekanis poros tetapi mudah diganti motornya.</p>
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Daya poros kompresor: $$\dot{W}_{\text{poros}} = \frac{\dot{W}_{\text{listrik}}}{\eta_{\text{motor}}}$$</p>
-  <h4>Contoh &amp; latihan</h4>
-  <p>Unit <em>semi-hermetic</em> berdaya listrik 15 kW dengan efisiensi motor 0,88 memberikan daya kompresi mekanik sekitar $15 \times 0{,}88 = 13{,}2\text{ kW}$. Latihan: mengapa kompresor <em>open</em> wajib dipakai untuk amonia? Jawaban: karena amonia bereaksi korosif dengan lilitan tembaga motor.</p>
-  <h4>Batas Cakupan</h4>
-  <p>Tidak membahas analisis dinamika keseimbangan poros engkol multi-silinder.</p>
-  <h4>Keterkaitan</h4>
-  <p>Menjadi referensi perbandingan terhadap kompresor <em>scroll</em> dan <em>screw</em> pada Subbab 5.B–C. [Rujukan: Stoecker & Jones (1982), Bab 11]</p>
-  <h4>Kesalahan umum</h4>
-  <p>Menggunakan kompresor <em>hermetic</em> ber-lilitan tembaga untuk sistem refrigeran amonia ($NH_3$).</p>
-</details>
-<details>
-<summary><h3>B. Kompresor Scroll</h3></summary>
-  <p><strong>Catatan:</strong> Cakupan subbab 5.B: Menguraikan mekanisme kompresi halus dan efisien memakai dua spiral (satu diam, satu mengorbit) pada AC split, VRF, dan <em>chiller</em> kecil. Batas: Tidak membahas geometri involute spiral 3D.</p>
-  <p><strong>Brief:</strong></p>
-  <h4>Tujuan</h4>
-  <p>Menguraikan mekanisme kompresi halus dan efisien memakai dua spiral (satu diam, satu mengorbit) pada AC split, VRF, dan <em>chiller</em> kecil.</p>
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Gerak orbit spiral menjebak kantong gas dari tepi lalu memampatkannya ke pusat.</li>
-    <li>Jumlah bagian bergerak sangat sedikit tanpa katup hisap/buang mekanis.</li>
-    <li>Keunggulan: tingkat kebisingan rendah, getaran minim, dan toleransi ringan terhadap cairan sesaat.</li>
-    <li>Keterbatasan kapasitas tunggal (umumnya hingga beberapa puluh TR, sering disusun paralel).</li>
-  </ul>
-  <h4>Definisi &amp; notasi</h4>
-  <p>Karena tidak memiliki volume ruang rugi (<em>clearance volume</em>) konvensional, kompresor <em>scroll</em> memiliki efisiensi volumetrik tinggi dan aliran gas kontinu halus.</p>
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Rasio volume terpasang (<em>built-in volume ratio</em>) menentukan rasio tekanan desain paling efisien bagi suatu model <em>scroll</em>.</p>
-  <h4>Contoh &amp; latihan</h4>
-  <p>Unit AC rumah tangga modern berkapasitas 1–5 PK hampir seluruhnya beralih ke tipe <em>scroll</em> atau <em>rotary</em> karena kebisingan lebih rendah dan COP lebih baik dibanding torak lama. Latihan: sebutkan satu keuntungan ketiadaan katup hisap pada <em>scroll</em>. Jawaban: rugi aliran katup berkurang sehingga efisiensi meningkat.</p>
-  <h4>Batas Cakupan</h4>
-  <p>Tidak membahas geometri involute spiral 3D.</p>
-  <h4>Keterkaitan</h4>
-  <p>Dipasangkan dengan pengendalian kecepatan inverter pada Bab 13. [Rujukan: ASHRAE (2021); Stoecker & Jones (1982)]</p>
-  <h4>Kesalahan umum</h4>
-  <p>Mengira <em>scroll</em> tetap beroperasi efisien di luar rentang rasio tekanan desainnya tanpa <em>over/under-compression</em>.</p>
-</details>
-<details>
-<summary><h3>C. Kompresor Ulir (Screw Compressor)</h3></summary>
-  <p><strong>Catatan:</strong> Cakupan subbab 5.C: Menjelaskan prinsip kerja dua rotor ulir jantan dan betina yang cocok untuk beban menengah hingga besar di <em>cold storage</em> dan <em>chiller</em> komersial. Batas: Tidak membahas profil gigi asimetris rotor ulir.</p>
-  <p><strong>Brief:</strong></p>
-  <h4>Tujuan</h4>
-  <p>Menjelaskan prinsip kerja dua rotor ulir jantan dan betina yang cocok untuk beban menengah hingga besar di <em>cold storage</em> dan <em>chiller</em> komersial.</p>
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pemampatan gas kontinu di sepanjang ruang ulir yang makin menyempit.</li>
-    <li>Penggunaan sistem injeksi oli untuk pelumasan, perapatan celah, dan pendinginan gas.</li>
-    <li>Pengaturan kapasitas halus menggunakan katup geser (<em>slide valve</em>) dari 10–100 persen.</li>
-    <li>Kebutuhan <em>oil separator</em> berkinerja tinggi di sisi buang.</li>
-  </ul>
-  <h4>Definisi &amp; notasi</h4>
-  <p>Kompresor <em>screw</em> mampu bekerja pada rasio tekanan tinggi satu tingkat karena oli injeksi menyerap sebagian panas kompresi sehingga suhu buang tetap aman.</p>
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Rentang kapasitas umum: sekitar 30 TR hingga 500 TR untuk sistem komersial dan industri.</p>
-  <h4>Contoh &amp; latihan</h4>
-  <p>Pemisahan oli pada sistem <em>screw</em> sangat krusial; bila oli lolos terlalu banyak ke evaporator suhu rendah, transfer panas akan merosot tajam. Latihan: sebutkan tiga fungsi oli injeksi pada kompresor <em>screw</em>. Jawaban: pelumasan, perapatan celah rotor, dan pendinginan gas.</p>
-  <h4>Batas Cakupan</h4>
-  <p>Tidak membahas profil gigi asimetris rotor ulir.</p>
-  <h4>Keterkaitan</h4>
-  <p>Berkaitan erat dengan sistem pemisah dan pengembalian oli pada Bab 14. [Rujukan: Stoecker & Jones (1982), Bab 11; ASHRAE (2021)]</p>
-  <h4>Kesalahan umum</h4>
-  <p>Menjalankan kompresor <em>screw</em> tanpa memantau suhu dan kejernihan oli sirkulasi.</p>
-</details>
-<details>
-<summary><h3>D. Kompresor Sentrifugal untuk Skala Besar</h3></summary>
-  <p><strong>Catatan:</strong> Cakupan subbab 5.D: Memperkenalkan kompresor dinamik berkecepatan putar tinggi (<em>turbo</em>) yang mendominasi <em>chiller</em> gedung tinggi dan pusat data berkapasitas ratusan hingga ribuan TR. Batas: Tidak membahas desain aerodinamika sudu impeler 3D.</p>
-  <p><strong>Brief:</strong></p>
-  <h4>Tujuan</h4>
-  <p>Memperkenalkan kompresor dinamik berkecepatan putar tinggi (<em>turbo</em>) yang mendominasi <em>chiller</em> gedung tinggi dan pusat data berkapasitas ratusan hingga ribuan TR.</p>
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Peningkatan kecepatan gas melalui impeler lalu diubah menjadi tekanan di <em>diffuser</em>.</li>
-    <li>Keunggulan: bebas getaran, efisiensi puncak tinggi pada beban penuh, dan kapasitas sangat besar.</li>
-    <li>Fenomena <em>surge</em> pada beban sangat rendah ketika aliran gas berbalik sesaat.</li>
-    <li>Penggunaan <em>inlet guide vanes</em> (IGV) dan inverter VSD untuk mencegah <em>surge</em>.</li>
-  </ul>
-  <h4>Definisi &amp; notasi</h4>
-  <p>Berbeda dengan kompresor perpindahan positif, rasio tekanan kompresor sentrifugal ditentukan oleh perubahan momentum kecepatan tangensial ujung impeler dan massa jenis refrigeran.</p>
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Pendekatan head politropik: $$H_p \propto u_{\text{impeler}}^2$$</p>
-  <h4>Contoh &amp; latihan</h4>
-  <p>Refrigeran bermassa molekul besar (seperti R-134a atau R-1233zd) memungkinkan rasio tekanan tercapai dengan putaran impeler lebih rendah dibanding gas ringan seperti amonia. Latihan: apa bahaya utama pengoperasian di bawah batas beban minimum sentrifugal? Jawaban: fenomena <em>surge</em> yang memicu getaran dan lonjakan arus hebat.</p>
-  <h4>Batas Cakupan</h4>
-  <p>Tidak membahas desain aerodinamika sudu impeler 3D.</p>
-  <h4>Keterkaitan</h4>
-  <p>Menutup perbandingan empat tipe kompresor utama. [Rujukan: Cengel dkk. (2019), Bab 11; Stoecker & Jones (1982), Bab 11]</p>
-  <h4>Kesalahan umum</h4>
-  <p>Memilih kompresor sentrifugal untuk instalasi kecil berdebit rendah di mana rugi celah menjadi terlalu dominan.</p>
-</details>
-<details>
-<summary><h3>E. Matriks Pemilihan Kompresor dan Manajemen Oli</h3></summary>
-  <p><strong>Catatan:</strong> Cakupan subbab 5.E: Menyusun kriteria praktis pemilihan jenis kompresor berdasarkan kapasitas, rasio tekanan, efisiensi beban parsial, dan kebutuhan sirkulasi oli. Batas: Bukan katalog pemilihan pabrikan tertentu.</p>
-  <p><strong>Brief:</strong></p>
-  <h4>Tujuan</h4>
-  <p>Menyusun kriteria praktis pemilihan jenis kompresor berdasarkan kapasitas, rasio tekanan, efisiensi beban parsial, dan kebutuhan sirkulasi oli.</p>
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Skala kecil (&lt;10 TR): <em>rotary</em> dan <em>scroll</em>.</li>
-    <li>Skala menengah (10–200 TR): <em>scroll</em> paralel, torak <em>semi-hermetic</em>, atau <em>screw</em>.</li>
-    <li>Skala besar (&gt;200 TR): <em>screw</em> besar atau sentrifugal.</li>
-    <li>Kriteria kompatibilitas oli (mineral, POE, PAG) terhadap jenis refrigeran.</li>
-  </ul>
-  <h4>Definisi &amp; notasi</h4>
-  <p>Pemilihan kompresor selalu menggabungkan kecocokan rentang kapasitas, kompatibilitas kimia refrigeran–oli, regulasi kapasitas beban parsial, dan kemudahan servis lokal.</p>
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Langkah seleksi: (1) tentukan $\dot{Q}_L$ dan $(T_{\text{evap}}, T_{\text{cond}})$, (2) hitung $r_p$ dan $\dot{V}_1$, (3) saring kandidat tipe, (4) evaluasi efisiensi beban parsial dan biaya siklus hidup.</p>
-  <h4>Contoh &amp; latihan</h4>
-  <p>Untuk <em>chiller</em> gedung perkantoran berkapasitas 350 TR yang sering bekerja di beban 40–70 persen, kompresor sentrifugal VSD atau <em>screw</em> ganda memberi efisiensi musiman lebih baik dibanding satu unit tetap. Latihan: tipe kompresor apa yang paling umum untuk <em>cold room</em> $-20\text{ }^\circ\text{C}$ berkapasitas 15 kW? Jawaban: torak <em>semi-hermetic</em> atau <em>scroll</em> suhu rendah.</p>
-  <h4>Batas Cakupan</h4>
-  <p>Bukan katalog pemilihan pabrikan tertentu.</p>
-  <h4>Keterkaitan</h4>
-  <p>Menjadi penutup pembahasan kompresor sebelum masuk ke penukar panas Bab 6. [Rujukan: Stoecker & Jones (1982), Bab 11; ASHRAE (2021)]</p>
-  <h4>Kesalahan umum</h4>
-  <p>Mencampur oli mineral dengan refrigeran HFC (seperti R-134a atau R-410A) yang tidak saling melarutkan sehingga oli menumpuk di evaporator.</p>
-</details>
-</details>
-<details>
-<summary><h2>Bab 6: Evaporator dan Kondensor (Penukar Kalor)</h2></summary>
-<p><strong>Catatan:</strong> Bab 6 mencakup 5 subbab (A s.d. E) dengan fokus pada Evaporator dan Kondensor (Penukar Kalor): Menerapkan persamaan perpindahan kalor menyeluruh ($\dot{Q} = U A \Delta T_{\text{lm}}$) untuk menganalisis ukuran dan kinerja evaporator serta kondensor hingga Memperkenalkan keunggulan penukar kalor pelat patri (<em>brazed plate heat exchanger</em>, BPHE) kompak serta dampak <em>fouling factor</em> ($R_f$).</p>
-<details>
-<summary><h3>A. Prinsip Perpindahan Kalor dan Metode LMTD</h3></summary>
-  <p><strong>Catatan:</strong> Cakupan subbab 6.A: Menerapkan persamaan perpindahan kalor menyeluruh ($\dot{Q} = U A \Delta T_{\text{lm}}$) untuk menganalisis ukuran dan kinerja evaporator serta kondensor. Batas: Tidak menurunkan korelasi bilangan Nusselt didih/kondensasi dua fasa.</p>
-  <p><strong>Brief:</strong></p>
-  <h4>Tujuan</h4>
-  <p>Menerapkan persamaan perpindahan kalor menyeluruh ($\dot{Q} = U A \Delta T_{\text{lm}}$) untuk menganalisis ukuran dan kinerja evaporator serta kondensor.</p>
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Definisi koefisien perpindahan kalor menyeluruh $U$ (W/(m$^2\cdot$K)).</li>
-    <li>Perhitungan beda suhu rata-rata logaritmik (LMTD) untuk aliran berlawanan arah.</li>
-    <li>Pengaruh luas permukaan bersirip (<em>fin</em>) pada sisi udara yang memiliki resistansi termal dominan.</li>
-    <li>Dampak fouling (debu, kerak air, lapisan oli) terhadap penurunan $U$.</li>
-  </ul>
-  <h4>Definisi &amp; notasi</h4>
-  <p>Sisi udara pada koil pendingin dan kondensor umumnya memiliki koefisien konveksi jauh lebih rendah daripada sisi refrigeran mendidih/mengembun sehingga luas permukaan diperbesar memakai sirip aluminium.</p>
-  <h4>Rumus &amp; prosedur</h4>
-  <p>$$\dot{Q} = U A \Delta T_{\text{lm}}, \quad \Delta T_{\text{lm}} = \frac{\Delta T_1 - \Delta T_2}{\ln(\Delta T_1 / \Delta T_2)}$$</p>
-  <h4>Contoh &amp; latihan</h4>
-  <p>Kondensor berpendingin air membuang $\dot{Q} = 100\text{ kW}$ dengan $U = 1000\text{ W/(m}^2\cdot\text{K)}$, $\Delta T_1 = 15\text{ K}$, dan $\Delta T_2 = 5\text{ K}$: $\Delta T_{\text{lm}} = (15-5)/\ln(3) \approx 9{,}10\text{ K}$, sehingga luas $A = 100\,000/(1000 \times 9{,}10) \approx 11{,}0\text{ m}^2$. Latihan: berapa $A$ jika kerak menurunkan $U$ menjadi $750\text{ W/(m}^2\cdot\text{K)}$? Jawaban: $\approx 14{,}7\text{ m}^2$.</p>
-  <h4>Batas Cakupan</h4>
-  <p>Tidak menurunkan korelasi bilangan Nusselt didih/kondensasi dua fasa.</p>
-  <h4>Keterkaitan</h4>
-  <p>Mendasari seluruh Subbab 6.B–E. [Rujukan: Stoecker & Jones (1982), Bab 12–13; Cengel dkk. (2019)]</p>
-  <h4>Kesalahan umum</h4>
-  <p>Menggunakan beda suhu aritmetika sederhana ketika rasio $\Delta T_1 / \Delta T_2 &gt; 2$.</p>
-</details>
-<details>
-<summary><h3>B. Jenis Evaporator: Ekspansi Kering vs Banjir (Flooded)</h3></summary>
-  <p><strong>Catatan:</strong> Cakupan subbab 6.B: Membandingkan evaporator <em>Direct Expansion</em> (DX) dengan evaporator <em>flooded</em> dari sisi perpindahan kalor, muatan refrigeran, dan pengembalian oli. Batas: Tidak membahas desain pelat <em>baffle</em> sisi air di dalam <em>shell-and-tube</em>.</p>
-  <p><strong>Brief:</strong></p>
-  <h4>Tujuan</h4>
-  <p>Membandingkan evaporator <em>Direct Expansion</em> (DX) dengan evaporator <em>flooded</em> dari sisi perpindahan kalor, muatan refrigeran, dan pengembalian oli.</p>
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Evaporator DX: seluruh cairan menguap di dalam pipa, <em>superheat</em> dikontrol TXV.</li>
-    <li>Evaporator <em>flooded</em>: pipa direndam cairan penuh untuk koefisien transfer panas maksimum.</li>
-    <li>Kelebihan DX: muatan refrigeran sedikit dan pengembalian oli lebih mudah.</li>
-    <li>Aplikasi <em>flooded</em>: <em>chiller</em> besar dan pabrik es amonia industri.</li>
-  </ul>
-  <h4>Definisi &amp; notasi</h4>
-  <p>Pada evaporator DX, bagian akhir pipa dipenuhi uap kering (<em>superheat zone</em>) yang menurunkan $U$ rata-rata tetapi melindungi kompresor dari cairan.</p>
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Evaporator <em>flooded</em> membutuhkan pemisah cairan (<em>surge drum</em>) di atas bundel pipa untuk menahan cairan agar tidak terbawa ke kompresor.</p>
-  <h4>Contoh &amp; latihan</h4>
-  <p>Jika sebuah <em>chiller</em> berpendingin udara menggunakan evaporator <em>flooded</em> alih-alih DX, nilai pendekatan suhu (<em>approach</em>) dapat dipersempit dari ~5 K menjadi ~1–2 K sehingga menaikkan suhu penguapan dan COP. Latihan: mana yang membutuhkan muatan refrigeran lebih besar? Jawaban: evaporator <em>flooded</em>.</p>
-  <h4>Batas Cakupan</h4>
-  <p>Tidak membahas desain pelat <em>baffle</em> sisi air di dalam <em>shell-and-tube</em>.</p>
-  <h4>Keterkaitan</h4>
-  <p>Terhubung dengan kontrol katup pelampung Bab 7. [Rujukan: Stoecker & Jones (1982), Bab 13]</p>
-  <h4>Kesalahan umum</h4>
-  <p>Memakai evaporator <em>flooded</em> tanpa prosedur pembuangan oli berkala di dasar bejana (<em>oil pot</em>).</p>
-</details>
-<details>
-<summary><h3>C. Kondensor Berpendingin Udara vs Berpendingin Air</h3></summary>
-  <p><strong>Catatan:</strong> Cakupan subbab 6.C: Membandingkan biaya modal, konsumsi air, suhu kondensasi operasi, dan perawatan antara kondensor udara (<em>air-cooled</em>) dan air (<em>water-cooled</em>). Batas: Tidak membahas perhitungan termodinamika kurva <em>cooling tower</em>.</p>
-  <p><strong>Brief:</strong></p>
-  <h4>Tujuan</h4>
-  <p>Membandingkan biaya modal, konsumsi air, suhu kondensasi operasi, dan perawatan antara kondensor udara (<em>air-cooled</em>) dan air (<em>water-cooled</em>).</p>
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Kondensor udara: sederhana, tanpa air, tetapi suhu kondensasi tinggi mengikuti suhu bola kering ($T_{\text{db}}$).</li>
-    <li>Kondensor air + <em>cooling tower</em>: suhu kondensasi jauh lebih rendah mendekati suhu bola basah ($T_{\text{wb}}$).</li>
-    <li>Kondensor evaporatif: menggabungkan penyemprotan air dan kipas udara dalam satu unit.</li>
-    <li>Kebutuhan pengolahan air (<em>water treatment</em>) guna mencegah kerak dan bakteri <em>Legionella</em>.</li>
-  </ul>
-  <h4>Definisi &amp; notasi</h4>
-  <p>Di daerah beriklim tropis, suhu bola basah ($T_{\text{wb}} \approx 25\text{–}28\text{ }^\circ\text{C}$) lebih rendah 5–8 °C dari suhu bola kering siang hari ($32\text{–}35\text{ }^\circ\text{C}$), memberi keuntungan COP besar bagi kondensor air.</p>
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Aturan pendekatan kondensor udara tipikal: $$T_{\text{cond}} \approx T_{\text{udara,masuk}} + (10\text{–}15\text{ K})$$</p>
-  <h4>Contoh &amp; latihan</h4>
-  <p>Jika suhu udara luar siang hari $35\text{ }^\circ\text{C}$, kondensor udara sering bekerja pada $T_{\text{cond}} = 48\text{ }^\circ\text{C}$, sedangkan sistem <em>water-cooled</em> dapat bekerja di $35\text{–}38\text{ }^\circ\text{C}$. Latihan: sebutkan dua biaya tambahan pada sistem <em>water-cooled</em>. Jawaban: air penambah (<em>makeup water</em>) dan bahan kimia pengendali kerak/biologis.</p>
-  <h4>Batas Cakupan</h4>
-  <p>Tidak membahas perhitungan termodinamika kurva <em>cooling tower</em>.</p>
-  <h4>Keterkaitan</h4>
-  <p>Menjelaskan keuntungan COP tinggi pada <em>chiller</em> sentrifugal gedung besar. [Rujukan: Stoecker & Jones (1982), Bab 12; ASHRAE (2021)]</p>
-  <h4>Kesalahan umum</h4>
-  <p>Mengabaikan perawatan kerak kalsium pada pipa kondensor air sehingga suhu buang melonjak dalam beberapa bulan.</p>
-</details>
-<details>
-<summary><h3>D. Defrosting (Pencairan Bunga Es) pada Evaporator Suhu Rendah</h3></summary>
-  <p><strong>Catatan:</strong> Cakupan subbab 6.D: Menjelaskan mengapa embun beku (<em>frost</em>) menumpuk pada koil bersuhu di bawah 0 °C dan membandingkan metode pencairannya. Batas: Tidak membahas konfigurasi pipa katup solenoid <em>hot-gas defrost</em> rinci.</p>
-  <p><strong>Brief:</strong></p>
-  <h4>Tujuan</h4>
-  <p>Menjelaskan mengapa embun beku (<em>frost</em>) menumpuk pada koil bersuhu di bawah 0 °C dan membandingkan metode pencairannya.</p>
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pembekuan uap air ruang dingin pada sirip evaporator membentuk lapisan isolator termal.</li>
-    <li>Penurunan aliran udara kipas dan suhu penguapan akibat hambatan bunga es.</li>
-    <li>Metode <em>defrost</em>: udara ruang (<em>off-cycle</em>), pemanas listrik (<em>electric heater</em>), dan gas panas (<em>hot-gas defrost</em>).</li>
-    <li>Energi tambahan pencairan es yang menjadi beban balik ke ruang dingin.</li>
-  </ul>
-  <h4>Definisi &amp; notasi</h4>
-  <p>Lapisan bunga es bertindak sebagai isolator yang memaksa suhu penguapan turun makin dalam untuk menyerap kalor sama, menurunkan COP secara progresif hingga siklus <em>defrost</em> dijalankan.</p>
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Pengendalian <em>defrost</em> dapat berbasis waktu tetap (<em>timer</em>) atau berbasis kebutuhan (<em>demand defrost</em> dari sensor suhu koil atau beda tekanan udara).</p>
-  <h4>Contoh &amp; latihan</h4>
-  <p><em>Hot-gas defrost</em> menyalurkan sebagian gas panas dari sisi buang kompresor langsung ke evaporator sehingga lebih hemat energi dibanding memanaskan kawat resistif listrik pada instalasi <em>cold storage</em> besar. Latihan: mengapa <em>off-cycle defrost</em> tidak cocok untuk ruang beku $-20\text{ }^\circ\text{C}$? Jawaban: karena udara ruang tetap jauh di bawah titik lebur es ($0\text{ }^\circ\text{C}$).</p>
-  <h4>Batas Cakupan</h4>
-  <p>Tidak membahas konfigurasi pipa katup solenoid <em>hot-gas defrost</em> rinci.</p>
-  <h4>Keterkaitan</h4>
-  <p>Krusial bagi efisiensi <em>cold storage</em> pangan dan diagnosis Bab 17. [Rujukan: Stoecker & Jones (1982), Bab 13]</p>
-  <h4>Kesalahan umum</h4>
-  <p>Mematikan drainase panci tetesan air <em>defrost</em> atau membiarkan pemanas saluran beku sehingga es meluap kembali ke kipas.</p>
-</details>
-<details>
-<summary><h3>E. Penukar Kalor Pelat (PHE) dan Faktor Kekotoran</h3></summary>
-  <p><strong>Catatan:</strong> Cakupan subbab 6.E: Memperkenalkan keunggulan penukar kalor pelat patri (<em>brazed plate heat exchanger</em>, BPHE) kompak serta dampak <em>fouling factor</em> ($R_f$). Batas: Tidak membahas perhitungan jatuh tekanan antar-pelat bergelombang.</p>
-  <p><strong>Brief:</strong></p>
-  <h4>Tujuan</h4>
-  <p>Memperkenalkan keunggulan penukar kalor pelat patri (<em>brazed plate heat exchanger</em>, BPHE) kompak serta dampak <em>fouling factor</em> ($R_f$).</p>
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Desain kompak dengan aliran turbulen tinggi memberi koefisien $U$ jauh di atas <em>shell-and-tube</em>.</li>
-    <li>Muatan refrigeran sangat kecil sehingga lebih aman untuk refrigeran mudah terbakar.</li>
-    <li>Keterbatasan BPHE: tidak dapat dibongkar mekanis untuk disikat (memerlukan <em>chemical cleaning</em>).</li>
-    <li>Tambahan hambatan termal akibat <em>fouling factor</em> dalam perhitungan $U_{\text{desain}}$.</li>
-  </ul>
-  <h4>Definisi &amp; notasi</h4>
-  <p>Resistansi termal kotoran menurunkan koefisien perpindahan kalor bersih ($U_{\text{bersih}}$) menjadi koefisien desain ($U_{\text{kotor}}$).</p>
-  <h4>Rumus &amp; prosedur</h4>
-  <p>$$\frac{1}{U_{\text{kotor}}} = \frac{1}{U_{\text{bersih}}} + R_{f,\text{dalam}} + R_{f,\text{luar}}$$</p>
-  <h4>Contoh &amp; latihan</h4>
-  <p>Jika $U_{\text{bersih}} = 2000\text{ W/(m}^2\cdot\text{K)}$ ($1/U = 5{,}0 \times 10^{-4}$) dan total $R_f = 1{,}5 \times 10^{-4}\text{ m}^2\cdot\text{K/W}$, maka $1/U_{\text{kotor}} = 6{,}5 \times 10^{-4}$ sehingga $U_{\text{kotor}} \approx 1538\text{ W/(m}^2\cdot\text{K)}$ (turun 23 persen). Latihan: berapa luas tambahan yang dibutuhkan agar $\dot{Q}$ tetap sama? Jawaban: naik ~30 persen.</p>
-  <h4>Batas Cakupan</h4>
-  <p>Tidak membahas perhitungan jatuh tekanan antar-pelat bergelombang.</p>
-  <h4>Keterkaitan</h4>
-  <p>Melengkapi opsi penukar panas sistem kompak dan <em>chiller</em> modern. [Rujukan: ASHRAE (2021); Stoecker & Jones (1982), Bab 12]</p>
-  <h4>Kesalahan umum</h4>
-  <p>Memasang BPHE dengan saringan air kasar sehingga serpihan padat menyumbat permanen celah sempit antar-pelat.</p>
-</details>
-</details>
-<details>
-<summary><h2>Bab 7: Perangkat Ekspansi (Throttling Devices)</h2></summary>
-<p><strong>Catatan:</strong> Bab 7 mencakup 5 subbab (A s.d. E) dengan fokus pada Perangkat Ekspansi (Throttling Devices): Menjelaskan prinsip kerja pipa kapiler tetap berdiameter kecil yang murah dan umum dipakai pada kulkas rumah tangga serta AC split kecil hingga Menjelaskan secara ringkas pembentukan dua fasa cepat saat tekanan turun mendadak di sepanjang bukaan katup ekspansi.</p>
-<details>
-<summary><h3>A. Pipa Kapiler pada Sistem Kecil</h3></summary>
-  <p><strong>Catatan:</strong> Cakupan subbab 7.A: Menjelaskan prinsip kerja pipa kapiler tetap berdiameter kecil yang murah dan umum dipakai pada kulkas rumah tangga serta AC split kecil. Batas: Tidak menyajikan diagram empiris panjang kapiler ASHRAE.</p>
-  <p><strong>Brief:</strong></p>
-  <h4>Tujuan</h4>
-  <p>Menjelaskan prinsip kerja pipa kapiler tetap berdiameter kecil yang murah dan umum dipakai pada kulkas rumah tangga serta AC split kecil.</p>
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Penurunan tekanan melalui gesekan viskos dan percepatan aliran dua fasa di pipa panjang sempit.</li>
-    <li>Keunggulan: tanpa bagian bergerak, biaya sangat rendah, tekanan seimbang otomatis saat mati.</li>
-    <li>Kelemahan: tidak mampu menyesuaikan diri terhadap variasi beban dan suhu luar lebar.</li>
-    <li>Sensitivitas ekstrem terhadap penyumbatan kotoran dan uap air membeku.</li>
-  </ul>
-  <h4>Definisi &amp; notasi</h4>
-  <p>Pipa kapiler memiliki hambatan aliran tetap; saat suhu kondensor turun atau beban evaporasi berubah, sistem tidak dapat menahan <em>superheat</em> secara akurat seperti katup ekspansi.</p>
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Diameter dalam tipikal 0,6–2,0 mm dengan panjang 0,5–4 m tergantung jenis refrigeran dan kapasitas.</p>
-  <h4>Contoh &amp; latihan</h4>
-  <p>Kulkas rumah tangga berdaya 150 W menggunakan pipa kapiler karena tekanan hisap dan buang segera seimbang ketika kompresor berhenti, memudahkan torsi <em>start</em> motor kecil. Latihan: mengapa filter-drier wajib dipasang sebelum pipa kapiler? Jawaban: mencegah serpihan las atau kristal es menyumbat lubang sempit kapiler.</p>
-  <h4>Batas Cakupan</h4>
-  <p>Tidak menyajikan diagram empiris panjang kapiler ASHRAE.</p>
-  <h4>Keterkaitan</h4>
-  <p>Dibandingkan dengan TXV dan EEV pada Subbab 7.B–C. [Rujukan: Stoecker & Jones (1982), Bab 14]</p>
-  <h4>Kesalahan umum</h4>
-  <p>Memotong pipa kapiler sembarangan saat perbaikan tanpa mengukur panjang dan diameter pengganti sesuai spesifikasi.</p>
-</details>
-<details>
-<summary><h3>B. Katup Ekspansi Termostatik (TXV / TEV)</h3></summary>
-  <p><strong>Catatan:</strong> Cakupan subbab 7.B: Menguraikan mekanisme pengaturan aliran otomatis berbasis suhu <em>superheat</em> keluar evaporator menggunakan <em>sensing bulb</em>. Batas: Tidak membahas kurva karakteristik kapasitas <em>orifice</em> pabrikan.</p>
-  <p><strong>Brief:</strong></p>
-  <h4>Tujuan</h4>
-  <p>Menguraikan mekanisme pengaturan aliran otomatis berbasis suhu <em>superheat</em> keluar evaporator menggunakan <em>sensing bulb</em>.</p>
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Tiga gaya kesetimbangan diafragma: tekanan <em>bulb</em> ($p_b$), tekanan evaporator ($p_e$), dan gaya pegas ($p_s$).</li>
-    <li>Perbedaan TXV penyeimbang dalam (<em>internal equalizer</em>) vs luar (<em>external equalizer</em>).</li>
-    <li>Cara membaca perubahan <em>superheat</em> saat beban ruang mendingin atau memanas.</li>
-    <li>Kapan TXV <em>external equalizer</em> wajib dipakai (rugi tekan evaporator &gt; ~15–20 kPa).</li>
-  </ul>
-  <h4>Definisi &amp; notasi</h4>
-  <p>TXV menjaga derajat <em>superheat</em> uap keluar evaporator hampir konstan sehingga mencegah cairan masuk kompresor sekaligus memaksimalkan pemanfaatan luas pipa evaporator.</p>
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Kesetimbangan gaya diafragma: $$p_b = p_e + p_s$$</p>
-  <h4>Contoh &amp; latihan</h4>
-  <p>Jika tekanan jenuh di dalam <em>sensing bulb</em> (misalnya R-134a pada $-4\text{ }^\circ\text{C}$) lebih besar daripada $p_e + p_s$ (setara $-10\text{ }^\circ\text{C}$ plus 6 K pegas), katup membuka lebih lebar untuk menambah cairan. Latihan: kapan <em>external equalizer</em> wajib dipasang? Jawaban: bila jatuh tekanan melintasi evaporator besar sehingga $p_e$ di mulut masuk jauh lebih tinggi dari $p_e$ di sisi keluar.</p>
-  <h4>Batas Cakupan</h4>
-  <p>Tidak membahas kurva karakteristik kapasitas <em>orifice</em> pabrikan.</p>
-  <h4>Keterkaitan</h4>
-  <p>Berkaitan langsung dengan pengukuran <em>superheat</em> Bab 4.C. [Rujukan: Stoecker & Jones (1982), Bab 14]</p>
-  <h4>Kesalahan umum</h4>
-  <p>Memasang <em>sensing bulb</em> TXV di bagian bawah pipa hisap (terkena genangan oli) atau tanpa diisolasi sehingga pembacaan suhu salah.</p>
-</details>
-<details>
-<summary><h3>C. Katup Ekspansi Elektronik (EEV)</h3></summary>
-  <p><strong>Catatan:</strong> Cakupan subbab 7.C: Memperkenalkan EEV berpenggerak motor <em>stepper</em> yang dikendalikan mikrokontroler untuk sistem AC inverter, VRF, dan <em>chiller</em> efisiensi tinggi. Batas: Tidak membahas penyetelan parameter PID mikrokontroler EEV.</p>
-  <p><strong>Brief:</strong></p>
-  <h4>Tujuan</h4>
-  <p>Memperkenalkan EEV berpenggerak motor <em>stepper</em> yang dikendalikan mikrokontroler untuk sistem AC inverter, VRF, dan <em>chiller</em> efisiensi tinggi.</p>
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Sensor suhu dan tekanan terpisah mengirim sinyal ke papan kendali PID.</li>
-    <li>Keunggulan: mampu menjaga <em>superheat</em> lebih rendah (3–5 K) secara stabil tanpa berosilasi.</li>
-    <li>Kemampuan bekerja baik pada rentang tekanan kondensor lebar (termasuk musim sejuk atau beban rendah).</li>
-    <li>Respon cepat saat kompresor inverter mengubah kecepatan putar.</li>
-  </ul>
-  <h4>Definisi &amp; notasi</h4>
-  <p>Dengan mengontrol bukaan katup secara digital terpisah dari tekanan pegas mekanis, EEV dapat beroperasi pada <em>head pressure</em> lebih rendah sehingga menghemat daya kompresor secara nyata.</p>
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Resolusi pembukaan umum mencapai 500 langkah (<em>steps</em>) motor <em>stepper</em> untuk pengaturan aliran presisi tinggi.</p>
-  <h4>Contoh &amp; latihan</h4>
-  <p>Penurunan batas <em>superheat</em> aman dari 7 K (TXV) menjadi 4 K (EEV) meningkatkan area basah efektif evaporator sehingga suhu penguapan naik sedikit dan COP sistem membaik. Latihan: sebutkan satu risiko utama EEV dibanding TXV. Jawaban: ketergantungan pada keandalan sensor elektronik dan pasokan listrik kendali.</p>
-  <h4>Batas Cakupan</h4>
-  <p>Tidak membahas penyetelan parameter PID mikrokontroler EEV.</p>
-  <h4>Keterkaitan</h4>
-  <p>Berpasangan dengan kompresor inverter pada Bab 13. [Rujukan: ASHRAE (2021); Stoecker & Jones (1982)]</p>
-  <h4>Kesalahan umum</h4>
-  <p>Memasang kabel sensor tekanan/suhu EEV tanpa pemeriksaan kalibrasi sehingga katup terbuka penuh terus-menerus.</p>
-</details>
-<details>
-<summary><h3>D. Katup Pelampung dan Pemilihan Perangkat Ekspansi</h3></summary>
-  <p><strong>Catatan:</strong> Cakupan subbab 7.D: Memperkenalkan <em>float valve</em> untuk evaporator banjir (<em>flooded</em>) dan menyusun kriteria pemilihan cepat antar-perangkat ekspansi. Batas: Tidak membahas tabel pemilihan <em>orifice</em> katalog pabrikan.</p>
-  <p><strong>Brief:</strong></p>
-  <h4>Tujuan</h4>
-  <p>Memperkenalkan <em>float valve</em> untuk evaporator banjir (<em>flooded</em>) dan menyusun kriteria pemilihan cepat antar-perangkat ekspansi.</p>
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Prinsip <em>low-side float valve</em> untuk menjaga tinggi cairan di <em>surge drum</em> evaporator <em>flooded</em>.</li>
-    <li>Prinsip <em>high-side float valve</em> untuk menjaga kondensor bebas genangan cairan.</li>
-    <li>Kriteria pemilihan kapasitas berdasarkan beda tekanan ($\Delta p = p_{\text{cond}} - p_{\text{evap}}$).</li>
-    <li>Bahaya <em>oversizing</em> katup ekspansi (<em>hunting</em> / osilasi aliran).</li>
-  </ul>
-  <h4>Definisi &amp; notasi</h4>
-  <p>Pemilihan ukuran <em>orifice</em> katup ekspansi harus sesuai kapasitas desain dan selisih tekanan kerja; katup terlalu besar menyebabkan buka-tutup ekstrem (<em>hunting</em>) yang merusak stabilitas <em>superheat</em>.</p>
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Aliran massa melewati bukaan katup: $$\dot{m} = C_d A_o \sqrt{2 \rho_l \Delta p}$$</p>
-  <h4>Contoh &amp; latihan</h4>
-  <p>Untuk <em>chiller</em> banjir amonia 200 TR, <em>low-side float valve</em> menjaga permukaan cairan di separator tetap stabil tanpa memerlukan <em>superheat</em> tinggi. Latihan: apa akibat memilih TXV berkapasitas dua kali lipat kebutuhan? Jawaban: katup mudah berosilasi (<em>hunting</em>) antara terlalu kering dan terlalu banjir.</p>
-  <h4>Batas Cakupan</h4>
-  <p>Tidak membahas tabel pemilihan <em>orifice</em> katalog pabrikan.</p>
-  <h4>Keterkaitan</h4>
-  <p>Menutup pembahasan empat komponen utama sebelum masuk ke modifikasi siklus Bab 8. [Rujukan: Stoecker & Jones (1982), Bab 14]</p>
-  <h4>Kesalahan umum</h4>
-  <p>Memasang katup ekspansi terlalu besar untuk 'cadangan masa depan' sehingga kontrol <em>superheat</em> tidak pernah stabil.</p>
-</details>
-<details>
-<summary><h3>E. Aliran Kritis dan Flash Gas di Dalam Katup</h3></summary>
-  <p><strong>Catatan:</strong> Cakupan subbab 7.E: Menjelaskan secara ringkas pembentukan dua fasa cepat saat tekanan turun mendadak di sepanjang bukaan katup ekspansi. Batas: Tidak menurunkan persamaan kecepatan suara campuran dua fasa.</p>
-  <p><strong>Brief:</strong></p>
-  <h4>Tujuan</h4>
-  <p>Menjelaskan secara ringkas pembentukan dua fasa cepat saat tekanan turun mendadak di sepanjang bukaan katup ekspansi.</p>
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Penurunan tekanan memicu pendidihan sesaat (<em>flashing</em>) di dalam nosel atau kapiler.</li>
-    <li>Peningkatan volume spesifik campuran secara tajam membatasi laju aliran (<em>choked flow</em>).</li>
-    <li>Mengapa keberadaan gelembung gas <em>sebelum</em> katup memangkas kapasitas katup drastis.</li>
-    <li>Pemeriksaan jendela kaca (<em>sight glass</em>) di pipa cairan sebelum katup.</li>
-  </ul>
-  <h4>Definisi &amp; notasi</h4>
-  <p>Katup ekspansi dirancang untuk mengalirkan 100 persen cairan (<em>solid liquid</em>) di sisi masuknya; munculnya uap sebelum katup mengurangi densitas fluida masuk dan memicu bunyi mendesis serta turunnya kapasitas.</p>
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Kerapatan rata-rata campuran turun tajam begitu kualitas uap $x &gt; 0$ sehingga $\dot{m}$ berkurang pada bukaan sama.</p>
-  <h4>Contoh &amp; latihan</h4>
-  <p>Jika pada <em>sight glass</em> pipa cairan tampak aliran gelembung terus-menerus pada beban penuh, penyebab umumnya adalah kurang muatan refrigeran atau kurangnya <em>subcooling</em>. Latihan: apa tanda visual bahwa <em>sight glass</em> dipenuhi cairan murni? Jawaban: tampilan bening tanpa gelembung.</p>
-  <h4>Batas Cakupan</h4>
-  <p>Tidak menurunkan persamaan kecepatan suara campuran dua fasa.</p>
-  <h4>Keterkaitan</h4>
-  <p>Langsung digunakan sebagai indikator diagnosis gangguan pada Bab 17. [Rujukan: Stoecker & Jones (1982), Bab 14; ASHRAE (2021)]</p>
-  <h4>Kesalahan umum</h4>
-  <p>Mengira munculnya gelembung di <em>sight glass</em> sesaat setelah kompresor mati menandakan sistem pasti kekurangan refrigeran.</p>
-</details>
-</details>
-<details>
-<summary><h2>Bab 8: Modifikasi Siklus: Subcooling dan Penukar Kalor Internal (SLHX)</h2></summary>
-<p><strong>Catatan:</strong> Bab 8 mencakup 5 subbab (A s.d. E) dengan fokus pada Modifikasi Siklus: Subcooling dan Penukar Kalor Internal (SLHX): Menjelaskan bagaimana memasang penukar kalor antara pipa cairan panas dari kondensor dan pipa uap dingin dari evaporator meningkatkan <em>subcooling</em> sekaligus melindungi kompresor hingga Menyintesis dampak pergeseran titik 1 dan titik 3 terhadap area kerja siklus, suhu buang, kapasitas, dan COP.</p>
-<details>
-<summary><h3>A. Prinsip Liquid-Line/Suction-Line Heat Exchanger (SLHX)</h3></summary>
-  <p><strong>Catatan:</strong> Cakupan subbab 8.A: Menjelaskan bagaimana memasang penukar kalor antara pipa cairan panas dari kondensor dan pipa uap dingin dari evaporator meningkatkan <em>subcooling</em> sekaligus melindungi kompresor. Batas: Efisiensi SLHX bergantung sifat spesifik fluida; tidak menguntungkan pada semua refrigeran.</p>
-  <p><strong>Brief:</strong></p>
-  <h4>Tujuan</h4>
-  <p>Menjelaskan bagaimana memasang penukar kalor antara pipa cairan panas dari kondensor dan pipa uap dingin dari evaporator meningkatkan <em>subcooling</em> sekaligus melindungi kompresor.</p>
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Transfer panas dari cairan hangat (titik 3) ke uap dingin (titik 1).</li>
-    <li>Pergeseran titik 3' ke kiri (menambah <em>subcooling</em>) dan titik 1' ke kanan (menambah <em>superheat</em>).</li>
-    <li>Neraca energi penukar kalor: $h_3 - h_{3'} = h_{1'} - h_1$.</li>
-    <li>Mengapa efek SLHX dapat menaikkan atau justru sedikit menurunkan COP tergantung jenis refrigeran.</li>
-  </ul>
-  <h4>Definisi &amp; notasi</h4>
-  <p>SLHX memindahkan kalor secara internal tanpa membuangnya ke luar: memperbesar efek refrigerasi sekaligus menaikkan suhu masuk kompresor sehingga volume spesifik $v_{1'}$ dan suhu buang ikut naik.</p>
-  <h4>Rumus &amp; prosedur</h4>
-  <p>$$q_L' = (h_1 - h_{3'}) = (h_1 - h_3) + (h_{1'} - h_1), \quad h_3 - h_{3'} = h_{1'} - h_1$$</p>
-  <h4>Contoh &amp; latihan</h4>
-  <p>Jika SLHX memindahkan kalor sebesar $10\text{ kJ/kg}$ dari cairan ke uap pada refrigeran R-134a, efek refrigerasi naik dari $140$ ke $150\text{ kJ/kg}$ (~7,1 persen) dengan catatan kenaikan kerja kompresor sedikit lebih kecil sehingga COP total sering meningkat tipis (1–3 persen). Latihan: berapa $h_{3'}$ jika $h_3 = 256\text{ kJ/kg}$ dan $h_{1'} - h_1 = 12\text{ kJ/kg}$? Jawaban: $244\text{ kJ/kg}$.</p>
-  <h4>Batas Cakupan</h4>
-  <p>Efisiensi SLHX bergantung sifat spesifik fluida; tidak menguntungkan pada semua refrigeran.</p>
-  <h4>Keterkaitan</h4>
-  <p>Menjadi modifikasi siklus paling sederhana sebelum sistem bertingkat Bab 9. [Rujukan: Cengel dkk. (2019), Bab 11.4; Stoecker & Jones (1982)]</p>
-  <h4>Kesalahan umum</h4>
-  <p>Memasang SLHX pada refrigeran bersuhu buang sudah sangat tinggi (seperti amonia) sehingga merusak pelumas dan katup kompresor.</p>
-</details>
-<details>
-<summary><h3>B. Efektivitas SLHX dan Kriteria Kapan Menguntungkan</h3></summary>
-  <p><strong>Catatan:</strong> Cakupan subbab 8.B: Menunjukkan pengaruh efektivitas termal SLHX serta perbedaan respons antara refrigeran ber-COP tinggi (R-134a) dan refrigeran bersuhu buang tinggi (amonia/R-32). Batas: Tidak membahas perhitungan faktor gesekan tambahan pada pipa hisap SLHX.</p>
-  <p><strong>Brief:</strong></p>
-  <h4>Tujuan</h4>
-  <p>Menunjukkan pengaruh efektivitas termal SLHX serta perbedaan respons antara refrigeran ber-COP tinggi (R-134a) dan refrigeran bersuhu buang tinggi (amonia/R-32).</p>
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Definisi efektivitas penukar kalor internal ($\varepsilon$).</li>
-    <li>Peran SLHX untuk memastikan <em>liquid-free suction</em> dan mencegah pembentukan gelembung di pipa cairan.</li>
-    <li>Keuntungan besar SLHX pada R-134a, R-404A, dan $\text{CO}_2$ transkritikal.</li>
-    <li>Kerugian SLHX pada amonia ($NH_3$) dan R-22 akibat lonjakan suhu buang kompresor.</li>
-  </ul>
-  <h4>Definisi &amp; notasi</h4>
-  <p>SLHX menguntungkan COP apabila kenaikan efek refrigerasi relatif lebih besar daripada kenaikan kerja kompresi spesifik akibat naiknya volume spesifik gas hisap.</p>
-  <h4>Rumus &amp; prosedur</h4>
-  <p>$$\varepsilon = \frac{T_{1'} - T_1}{T_3 - T_1}$$</p>
-  <h4>Contoh &amp; latihan</h4>
-  <p>Jika gas keluar evaporator $T_1 = -10\text{ }^\circ\text{C}$, cairan keluar kondensor $T_3 = 40\text{ }^\circ\text{C}$, dan gas keluar SLHX $T_{1'} = 15\text{ }^\circ\text{C}$, maka $\varepsilon = (15 - (-10))/(40 - (-10)) = 25/50 = 0{,}50$ (50 persen). Latihan: hitung $T_{1'}$ jika $\varepsilon = 0{,}40$. Jawaban: $10\text{ }^\circ\text{C}$.</p>
-  <h4>Batas Cakupan</h4>
-  <p>Tidak membahas perhitungan faktor gesekan tambahan pada pipa hisap SLHX.</p>
-  <h4>Keterkaitan</h4>
-  <p>Menguatkan pemilihan komponen di Bab 14. [Rujukan: Stoecker & Jones (1982), Bab 14; ASHRAE (2021)]</p>
-  <h4>Kesalahan umum</h4>
-  <p>Mengabaikan tambahan jatuh tekanan pada sisi uap SLHX yang bisa menghapus seluruh keuntungan efisiensi.</p>
-</details>
-<details>
-<summary><h3>C. Dedicated Mechanical Subcooling</h3></summary>
-  <p><strong>Catatan:</strong> Cakupan subbab 8.C: Memperkenalkan skema <em>subcooling</em> eksternal memakai siklus refrigerasi kecil terpisah pada suhu evaporasi menengah untuk meningkatkan kapasitas sistem suhu rendah. Batas: Tidak membahas kontrol beban dinamis <em>subcooler</em> saat musim dingin.</p>
-  <p><strong>Brief:</strong></p>
-  <h4>Tujuan</h4>
-  <p>Memperkenalkan skema <em>subcooling</em> eksternal memakai siklus refrigerasi kecil terpisah pada suhu evaporasi menengah untuk meningkatkan kapasitas sistem suhu rendah.</p>
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Prinsip memindahkan sebagian beban pendinginan cairan ke siklus ber-COP lebih tinggi.</li>
-    <li>Keuntungan signifikan pada <em>rack</em> supermarket dan <em>cold storage</em> besar.</li>
-    <li>Peningkatan kapasitas pendinginan utama tanpa memperbesar kompresor utama.</li>
-    <li>Kompleksitas tambahan berupa dua sirkuit refrigeran terpisah.</li>
-  </ul>
-  <h4>Definisi &amp; notasi</h4>
-  <p>Karena siklus <em>subcooler</em> bekerja pada suhu penguapan lebih tinggi (misalnya +5 °C dibanding -25 °C), COP siklus <em>subcooler</em> jauh lebih tinggi sehingga total COP sistem meningkat.</p>
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Tambahan kapasitas sistem utama: $$\Delta \dot{Q}_L = \dot{m}_{\text{utama}} (h_3 - h_{3'})$$</p>
-  <h4>Contoh &amp; latihan</h4>
-  <p>Jika laju massa sistem utama $0{,}20\text{ kg/s}$ dan <em>subcooler</em> menurunkan entalpi cairan dari $260$ menjadi $210\text{ kJ/kg}$, kapasitas sistem utama melonjak sebesar $0{,}20 \times 50 = 10\text{ kW}$. Latihan: mengapa COP gabungan meningkat? Jawaban: karena sebagian kalor dipompa memakai siklus <em>subcooler</em> ber-rasio tekanan jauh lebih rendah.</p>
-  <h4>Batas Cakupan</h4>
-  <p>Tidak membahas kontrol beban dinamis <em>subcooler</em> saat musim dingin.</p>
-  <h4>Keterkaitan</h4>
-  <p>Mengarahkan pembahasan ke <em>economizer</em> pada Bab 9. [Rujukan: ASHRAE (2021); Stoecker & Jones (1982)]</p>
-  <h4>Kesalahan umum</h4>
-  <p>Menjalankan <em>subcooler</em> pada suhu terlalu rendah hingga memicu pembekuan oli atau rugi daya berlebih.</p>
-</details>
-<details>
-<summary><h3>D. Kondensor Subcooling Terintegrasi dan Pengelolaan Udara</h3></summary>
-  <p><strong>Catatan:</strong> Cakupan subbab 8.D: Menjelaskan bagaimana sebagian pipa bagian bawah kondensor berfungsi sebagai zona <em>subcooling</em> alami. Batas: Tidak membahas prosedur penimbangan muatan refrigeran spesifik merek.</p>
-  <p><strong>Brief:</strong></p>
-  <h4>Tujuan</h4>
-  <p>Menjelaskan bagaimana sebagian pipa bagian bawah kondensor berfungsi sebagai zona <em>subcooling</em> alami.</p>
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Aliran refrigeran kondensor: <em>desuperheating</em> -> kondensasi dua fasa -> <em>subcooling</em> cairan.</li>
-    <li>Pentingnya sirkuit bawah kondensor menerima udara luar paling dingin.</li>
-    <li>Pengaruh kemiringan pipa dan jebakan cairan terhadap tingkat <em>subcooling</em>.</li>
-    <li>Bahaya <em>overcharging</em> refrigeran demi mengejar <em>subcooling</em> berlebihan.</li>
-  </ul>
-  <h4>Definisi &amp; notasi</h4>
-  <p>Mengisi refrigeran terlalu banyak memang membanjiri bagian bawah kondensor sehingga <em>subcooling</em> naik, tetapi hal itu menyempitkan area kondensasi aktif dan menaikkan tekanan buang.</p>
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Keseimbangan muatan ideal memberi <em>subcooling</em> stabil 3–7 K pada beban desain.</p>
-  <h4>Contoh &amp; latihan</h4>
-  <p>Pada kondensor berpendingin udara bertipe <em>microchannel</em>, saluran <em>subcooling</em> terpisah di baris bawah sering meningkatkan <em>subcooling</em> 4–6 K tanpa menaikkan tekanan buang. Latihan: sebutkan gejala <em>overcharging</em> refrigeran. Jawaban: <em>subcooling</em> sangat tinggi disertai lonjakan tekanan kondensor dan arus kompresor.</p>
-  <h4>Batas Cakupan</h4>
-  <p>Tidak membahas prosedur penimbangan muatan refrigeran spesifik merek.</p>
-  <h4>Keterkaitan</h4>
-  <p>Terhubung dengan diagnosis muatan refrigeran Bab 17. [Rujukan: Stoecker & Jones (1982), Bab 12; ASHRAE (2021)]</p>
-  <h4>Kesalahan umum</h4>
-  <p>Menambah muatan refrigeran terus-menerus hanya karena melihat tekanan hisap sedikit rendah.</p>
-</details>
-<details>
-<summary><h3>E. Ringkasan Pengaruh Subcooling dan Superheat pada Diagram p-h</h3></summary>
-  <p><strong>Catatan:</strong> Cakupan subbab 8.E: Menyintesis dampak pergeseran titik 1 dan titik 3 terhadap area kerja siklus, suhu buang, kapasitas, dan COP. Batas: Hanya membahas efek termodinamika siklus tunggal.</p>
-  <p><strong>Brief:</strong></p>
-  <h4>Tujuan</h4>
-  <p>Menyintesis dampak pergeseran titik 1 dan titik 3 terhadap area kerja siklus, suhu buang, kapasitas, dan COP.</p>
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Perbandingan visual titik 3 ke kiri (<em>subcooling</em>) vs titik 1 ke kanan (<em>superheat</em>).</li>
-    <li>Dampak positif <em>subcooling</em> selalu menaikkan $q_L$ dan COP tanpa menaikkan suhu buang.</li>
-    <li>Dampak ganda <em>superheat</em>: melindungi kompresor tetapi menaikkan suhu buang.</li>
-    <li>Ringkasan praktik terbaik pengaturan pada sistem komersial.</li>
-  </ul>
-  <h4>Definisi &amp; notasi</h4>
-  <p>Dari sudut pandang termodinamika murni, <em>subcooling</em> cairan adalah peningkatan kinerja yang 'gratis' jika diperoleh dari udara/air lingkungan yang lebih dingin, sedangkan <em>superheat</em> harus dijaga secukupnya saja.</p>
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Setiap penurunan $h_3$ sebesar $\Delta h$ menaikkan $q_L$ sebesar tepat $\Delta h$ tanpa mengubah $w_{\text{in}}$.</p>
-  <h4>Contoh &amp; latihan</h4>
-  <p>Jika suatu siklus awal memiliki $q_L = 135\text{ kJ/kg}$ dan $w_{\text{in}} = 45\text{ kJ/kg}$ ($\text{COP} = 3{,}00$), penambahan <em>subcooling</em> sebesar $9\text{ kJ/kg}$ menaikkan $q_L$ ke $144\text{ kJ/kg}$ dan $\text{COP}$ ke $144/45 = 3{,}20$ (+6,7 persen). Latihan: hitung persen kenaikan jika $\Delta h = 6\text{ kJ/kg}$. Jawaban: +4,4 persen.</p>
-  <h4>Batas Cakupan</h4>
-  <p>Hanya membahas efek termodinamika siklus tunggal.</p>
-  <h4>Keterkaitan</h4>
-  <p>Menjadi bekal untuk memahami sistem dua tingkat pada Bab 9. [Rujukan: Cengel dkk. (2019), Bab 11.4]</p>
-  <h4>Kesalahan umum</h4>
-  <p>Mencampuradukkan suhu cairan keluar kondensor dengan suhu jenuh kondensor saat menghitung <em>subcooling</em>.</p>
-</details>
-</details>
-<details>
-<summary><h2>Bab 9: Kompresi Bertingkat (Two-Stage) dan Intercooling</h2></summary>
-<p><strong>Catatan:</strong> Bab 9 mencakup 6 subbab (A s.d. F) dengan fokus pada Kompresi Bertingkat (Two-Stage) dan Intercooling: Menjelaskan keterbatasan fisik kompresor satu tingkat saat perbedaan suhu ruang beku dan lingkungan sangat lebar ($T_{\text{evap}} &lt; -25\text{ }^\circ\text{C}$) hingga Membandingkan secara kuantitatif kenaikan COP, penurunan suhu buang, dan penghematan listrik antara siklus tunggal dan dua tingkat pada aplikasi <em>cold storage</em>.</p>
-<details>
-<summary><h3>A. Mengapa Rasio Tekanan Tinggi Membutuhkan Dua Tingkat</h3></summary>
-  <p><strong>Catatan:</strong> Cakupan subbab 9.A: Menjelaskan keterbatasan fisik kompresor satu tingkat saat perbedaan suhu ruang beku dan lingkungan sangat lebar ($T_{\text{evap}} &lt; -25\text{ }^\circ\text{C}$). Batas: Hanya mengulas konfigurasi dua tingkat refrigeran tunggal.</p>
-  <p><strong>Brief:</strong></p>
-  <h4>Tujuan</h4>
-  <p>Menjelaskan keterbatasan fisik kompresor satu tingkat saat perbedaan suhu ruang beku dan lingkungan sangat lebar ($T_{\text{evap}} &lt; -25\text{ }^\circ\text{C}$).</p>
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Lonjakan suhu buang merusak oli pelumas dan katup kompresor.</li>
-    <li>Penurunan tajam efisiensi volumetrik ($\eta_v$) akibat ekspansi ruang rugi.</li>
-    <li>Peningkatan rasio tekanan total ($r_p = p_H / p_L &gt; 7\text{–}10$).</li>
-    <li>Pembagian kerja menjadi dua kompresor seri: tingkat rendah (LP) dan tingkat tinggi (HP).</li>
-  </ul>
-  <h4>Definisi &amp; notasi</h4>
-  <p>Dengan membagi rasio tekanan total ke dua tahap, setiap kompresor hanya memikul akar kuadrat dari rasio tekanan total sehingga suhu buang tetap aman dan efisiensi volumetrik meningkat.</p>
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Tekanan antara (<em>intermediate pressure</em>) optimum teoretis: $$p_i = \sqrt{p_L \times p_H}$$</p>
-  <h4>Contoh &amp; latihan</h4>
-  <p>Untuk $p_L = 100\text{ kPa}$ dan $p_H = 1600\text{ kPa}$ ($r_p = 16$), tekanan antara optimum adalah $p_i = \sqrt{100 \times 1600} = 400\text{ kPa}$, sehingga masing-masing tingkat hanya memikul rasio tekanan $4:1$. Latihan: hitung $p_i$ untuk $p_L = 80\text{ kPa}$ dan $p_H = 1280\text{ kPa}$. Jawaban: $320\text{ kPa}$.</p>
-  <h4>Batas Cakupan</h4>
-  <p>Hanya mengulas konfigurasi dua tingkat refrigeran tunggal.</p>
-  <h4>Keterkaitan</h4>
-  <p>Dibandingkan dengan sistem kaskade dua refrigeran pada Bab 10. [Rujukan: Cengel dkk. (2019), Bab 11.6]</p>
-  <h4>Kesalahan umum</h4>
-  <p>Memaksakan satu kompresor torak biasa bekerja pada rasio tekanan 15:1 untuk ruang pembekuan cepat (<em>blast freezer</em>).</p>
-</details>
-<details>
-<summary><h3>B. Flash Chamber dan Penghapusan Flash Gas</h3></summary>
-  <p><strong>Catatan:</strong> Cakupan subbab 9.B: Menjelaskan fungsi <em>flash chamber</em> di antara dua katup ekspansi untuk membuang uap kilat ke tekanan antara sebelum memasuki evaporator. Batas: Tidak membahas desain diameter bejana pemisah <em>flash chamber</em>.</p>
-  <p><strong>Brief:</strong></p>
-  <h4>Tujuan</h4>
-  <p>Menjelaskan fungsi <em>flash chamber</em> di antara dua katup ekspansi untuk membuang uap kilat ke tekanan antara sebelum memasuki evaporator.</p>
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pemisahan campuran dua fasa setelah katup pertama menjadi cairan murni dan uap jenuh.</li>
-    <li>Uap kilat langsung dihisap oleh kompresor tingkat tinggi (HP) tanpa melewati evaporator.</li>
-    <li>Peningkatan laju aliran refrigeran cair efektif yang mendinginkan evaporator.</li>
-    <li>Neraca massa antara aliran tingkat rendah ($\dot{m}_L$) dan tingkat tinggi ($\dot{m}_H$).</li>
-  </ul>
-  <h4>Definisi &amp; notasi</h4>
-  <p>Membuang <em>flash gas</em> di tekanan antara menghemat kerja kompresi karena uap tersebut tidak perlu diekspansikan hingga tekanan terendah lalu dikompresi ulang dari dasar.</p>
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Fraksi uap di <em>flash chamber</em>: $$x_6 = \frac{h_6 - h_{f6}}{h_{g6} - h_{f6}}, \quad \dot{m}_L = (1 - x_6) \dot{m}_H$$</p>
-  <h4>Contoh &amp; latihan</h4>
-  <p>Jika $\dot{m}_H = 0{,}50\text{ kg/s}$ dan kualitas uap di <em>flash chamber</em> adalah $x_6 = 0{,}20$, maka hanya $\dot{m}_L = 0{,}80 \times 0{,}50 = 0{,}40\text{ kg/s}$ cairan murni yang masuk evaporator, sementara $0{,}10\text{ kg/s}$ uap langsung naik ke tahap HP. Latihan: berapa $\dot{m}_L$ jika $x_6 = 0{,}15$? Jawaban: $0{,}425\text{ kg/s}$.</p>
-  <h4>Batas Cakupan</h4>
-  <p>Tidak membahas desain diameter bejana pemisah <em>flash chamber</em>.</p>
-  <h4>Keterkaitan</h4>
-  <p>Menjelaskan dasar neraca massa <em>mixing chamber</em> pada Subbab 9.C. [Rujukan: Cengel dkk. (2019), Bab 11.6]</p>
-  <h4>Kesalahan umum</h4>
-  <p>Mengasumsikan laju aliran massa pada kompresor LP dan HP sama besar dalam sistem ber-<em>flash chamber</em>.</p>
-</details>
-<details>
-<summary><h3>C. Open Intercooler (Direct Contact) vs Closed Intercooler</h3></summary>
-  <p><strong>Catatan:</strong> Cakupan subbab 9.C: Membandingkan pendinginan gas buang kompresor LP menggunakan kontak langsung cairan refrigeran (<em>flash intercooler</em>) versus koil tertutup. Batas: Tidak membahas kontrol level pelampung ganda di dalam <em>intercooler</em>.</p>
-  <p><strong>Brief:</strong></p>
-  <h4>Tujuan</h4>
-  <p>Membandingkan pendinginan gas buang kompresor LP menggunakan kontak langsung cairan refrigeran (<em>flash intercooler</em>) versus koil tertutup.</p>
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li><em>Open intercooler</em>: mendinginkan gas buang LP hingga mendekati uap jenuh di tekanan antara $p_i$.</li>
-    <li><em>Closed intercooler</em>: memakai koil <em>subcooling</em> cairan bertekanan tinggi tanpa menurunkan tekanannya.</li>
-    <li>Manfaat pendinginan gas buang LP: memperkecil kerja kompresor HP dan menurunkan suhu buang akhir.</li>
-    <li>Kapan <em>closed intercooler</em> dipilih (untuk menjaga tekanan cairan penuh di lantai atas/jarak jauh).</li>
-  </ul>
-  <h4>Definisi &amp; notasi</h4>
-  <p>Pada <em>open intercooler</em>, pencampuran langsung gas panas LP dengan cairan di tekanan antara menghasilkan efisiensi termal sangat tinggi karena tanpa beda suhu dinding pipa.</p>
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Neraca energi <em>mixing chamber</em> (adiabatik): $$\dot{m}_H h_9 = \dot{m}_L h_2 + (\dot{m}_H - \dot{m}_L) h_3$$ (dengan asumsi keadaan keluar $h_9$ jenuh atau diketahui).</p>
-  <h4>Contoh &amp; latihan</h4>
-  <p>Penurunan suhu gas masuk HP melalui <em>intercooling</em> menurunkan volume spesifik gas masuk sehingga kerja kompresor HP berkurang signifikan. Latihan: mana yang membutuhkan pompa/tekanan ekstra lebih kecil untuk mengalirkan cairan ke evaporator lantai jauh? Jawaban: <em>closed intercooler</em> (karena cairan tetap di tekanan tinggi $p_H$).</p>
-  <h4>Batas Cakupan</h4>
-  <p>Tidak membahas kontrol level pelampung ganda di dalam <em>intercooler</em>.</p>
-  <h4>Keterkaitan</h4>
-  <p>Diterapkan luas pada pabrik es dan <em>cold storage</em> amonia industri. [Rujukan: Stoecker & Jones (1982), Bab 16; Cengel dkk. (2019), Bab 11.6]</p>
-  <h4>Kesalahan umum</h4>
-  <p>Melupakan faktor <em>superheat</em> buang LP saat menghitung neraca massa penguapan cairan pendingin di <em>intercooler</em>.</p>
-</details>
-<details>
-<summary><h3>D. Economizer Port pada Kompresor Screw dan Scroll</h3></summary>
-  <p><strong>Catatan:</strong> Cakupan subbab 9.D: Memperkenalkan konsep <em>vapor injection</em> / <em>economizer</em> terintegrasi di dalam satu kompresor <em>screw</em> atau <em>scroll</em> modern. Batas: Tidak membahas penentuan posisi sudut bukaan port di bodi kompresor.</p>
-  <p><strong>Brief:</strong></p>
-  <h4>Tujuan</h4>
-  <p>Memperkenalkan konsep <em>vapor injection</em> / <em>economizer</em> terintegrasi di dalam satu kompresor <em>screw</em> atau <em>scroll</em> modern.</p>
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Lubang tengah (<em>economizer port</em>) menyuntikkan uap tekanan antara dari <em>flash tank</em> atau <em>subcooler</em>.</li>
-    <li>Peningkatan kapasitas pendinginan dan COP mendekati sistem dua tingkat dengan hanya satu badan kompresor.</li>
-    <li>Menurunkan suhu buang kompresor saat operasi suhu beku ekstrem.</li>
-    <li>Banyak dipakai pada unit pompa kalor iklim dingin dan <em>chiller</em> <em>screw</em> modern.</li>
-  </ul>
-  <h4>Definisi &amp; notasi</h4>
-  <p>Teknologi <em>economizer</em> memberikan manfaat termodinamika hampir setara dua kompresor terpisah dalam tapak ruang dan biaya investasi yang jauh lebih ringkas.</p>
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Peningkatan kapasitas <em>refrigerating effect</em> dapat mencapai 15–30 persen pada rasio tekanan tinggi.</p>
-  <h4>Contoh &amp; latihan</h4>
-  <p>Sebuah kompresor <em>screw</em> 100 TR pada $-25\text{ }^\circ\text{C}$ yang dilengkapi <em>plate economizer</em> mampu menaikkan kapasitas sekaligus menjaga suhu buang aman tanpa menambah unit kompresor <em>booster</em>. Latihan: apa fungsi utama gas injeksi yang masuk ke tengah ruang ulir <em>screw</em>? Jawaban: menambah massa refrigeran terkompresi tekanan tinggi sekaligus mendinginkan gas buang.</p>
-  <h4>Batas Cakupan</h4>
-  <p>Tidak membahas penentuan posisi sudut bukaan port di bodi kompresor.</p>
-  <h4>Keterkaitan</h4>
-  <p>Menghubungkan teori kompresor Bab 5.C dengan efisiensi bertingkat Bab 9. [Rujukan: ASHRAE (2021); Stoecker & Jones (1982)]</p>
-  <h4>Kesalahan umum</h4>
-  <p>Mengira jalur <em>economizer</em> harus tetap dibuka penuh saat beban ringan dan rasio tekanan sangat rendah.</p>
-</details>
-<details>
-<summary><h3>E. Perhitungan Neraca Energi dan COP Sistem Dua Tingkat</h3></summary>
-  <p><strong>Catatan:</strong> Cakupan subbab 9.E: Menyusun prosedur hitung langkah-demi-langkah untuk menentukan daya LP, daya HP, kapasitas total, dan COP sistem kompresi bertingkat lengkap. Batas: Menggunakan asumsi kondisi tunak dan adiabatik pada <em>flash chamber</em>.</p>
-  <p><strong>Brief:</strong></p>
-  <h4>Tujuan</h4>
-  <p>Menyusun prosedur hitung langkah-demi-langkah untuk menentukan daya LP, daya HP, kapasitas total, dan COP sistem kompresi bertingkat lengkap.</p>
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Langkah 1: Hitung tekanan antara $p_i$ dan baca semua entalpi pada $p_L, p_i, p_H$.</li>
-    <li>Langkah 2: Hitung laju aliran massa evaporator $\dot{m}_L = \dot{Q}_L / (h_1 - h_8)$.</li>
-    <li>Langkah 3: Terapkan neraca energi <em>flash/mixing chamber</em> untuk mencari $\dot{m}_H$.</li>
-    <li>Langkah 4: Hitung $\dot{W}_{\text{total}} = \dot{m}_L w_{\text{LP}} + \dot{m}_H w_{\text{HP}}$ dan $\text{COP}_R$.</li>
-  </ul>
-  <h4>Definisi &amp; notasi</h4>
-  <p>Berbeda dengan siklus tunggal, total daya kompresor adalah penjumlahan dua aliran massa yang berbeda ($\dot{m}_L$ di LP dan $\dot{m}_H$ di HP).</p>
-  <h4>Rumus &amp; prosedur</h4>
-  <p>$$\text{COP}_R = \frac{\dot{Q}_L}{\dot{W}_{\text{LP}} + \dot{W}_{\text{HP}}}$$</p>
-  <h4>Contoh &amp; latihan</h4>
-  <p>Jika $\dot{Q}_L = 100\text{ kW}$, $\dot{W}_{\text{LP}} = 18\text{ kW}$, dan $\dot{W}_{\text{HP}} = 27\text{ kW}$, maka $\text{COP}_R = 100/(18 + 27) \approx 2{,}22$. Latihan: jika tanpa <em>intercooler</em> sistem satu tingkat memerlukan $55\text{ kW}$, berapa persen penghematan daya? Jawaban: $(55-45)/55 \approx 18{,}2\%$.</p>
-  <h4>Batas Cakupan</h4>
-  <p>Menggunakan asumsi kondisi tunak dan adiabatik pada <em>flash chamber</em>.</p>
-  <h4>Keterkaitan</h4>
-  <p>Menutup Bab 9 sebelum beralih ke sistem dua refrigeran (kaskade) pada Bab 10. [Rujukan: Cengel dkk. (2019), Contoh 11-5]</p>
-  <h4>Kesalahan umum</h4>
-  <p>Membagi $\dot{Q}_L$ dengan $(w_{\text{LP}} + w_{\text{HP}})$ langsung tanpa membedakan $\dot{m}_L$ dan $\dot{m}_H$.</p>
-</details>
-<details>
-<summary><h3>F. Contoh Perbandingan Kinerja Satu Tingkat vs Dua Tingkat</h3></summary>
-  <p><strong>Catatan:</strong> Cakupan subbab 9.F: Membandingkan secara kuantitatif kenaikan COP, penurunan suhu buang, dan penghematan listrik antara siklus tunggal dan dua tingkat pada aplikasi <em>cold storage</em>. Batas: Tarif dan jam operasi bersifat ilustratif.</p>
-  <p><strong>Brief:</strong></p>
-  <h4>Tujuan</h4>
-  <p>Membandingkan secara kuantitatif kenaikan COP, penurunan suhu buang, dan penghematan listrik antara siklus tunggal dan dua tingkat pada aplikasi <em>cold storage</em>.</p>
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Skenario pembanding: suhu penguapan $-30\text{ }^\circ\text{C}$ dan suhu kondensasi $+40\text{ }^\circ\text{C}$.</li>
-    <li>Evaluasi suhu buang kompresor terhadap batas aman oli pelumas.</li>
-    <li>Perbandingan ukuran total volume langkah kompresor.</li>
-    <li>Analisis pengembalian biaya tambahan (<em>payback</em>) dari penghematan listrik tahunan.</li>
-  </ul>
-  <h4>Definisi &amp; notasi</h4>
-  <p>Pada beda suhu penguapan–kondensasi di atas 60 K, penghematan energi sistem dua tingkat hampir selalu mengompensasi kenaikan investasi awal kompresor dan <em>flash tank</em>.</p>
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Penghematan energi tahunan: $$\Delta E = (\dot{W}_{1\text{-tingkat}} - \dot{W}_{2\text{-tingkat}}) \times T_{\text{operasi}}$$</p>
-  <h4>Contoh &amp; latihan</h4>
-  <p>Untuk <em>cold storage</em> beroperasi 7000 jam/tahun dengan penghematan daya $10\text{ kW}$, energi listrik dihemat sebesar $10 \times 7000 = 70\,000\text{ kWh/tahun}$. Latihan: berapa penghematan biaya jika tarif Rp1.500/kWh? Jawaban: Rp105 juta/tahun.</p>
-  <h4>Batas Cakupan</h4>
-  <p>Tarif dan jam operasi bersifat ilustratif.</p>
-  <h4>Keterkaitan</h4>
-  <p>Memberikan justifikasi bisnis nyata atas modifikasi Bab 9. [Rujukan: Stoecker & Jones (1982), Bab 16; Cengel dkk. (2019)]</p>
-  <h4>Kesalahan umum</h4>
-  <p>Hanya membandingkan harga beli unit awal tanpa menghitung biaya listrik 10–15 tahun operasi.</p>
-</details>
-</details>
-<details>
-<summary><h2>Bab 10: Sistem Refrigerasi Kaskade (Cascade Systems)</h2></summary>
-<p><strong>Catatan:</strong> Bab 10 mencakup 5 subbab (A s.d. E) dengan fokus pada Sistem Refrigerasi Kaskade (Cascade Systems): Menjelaskan arsitektur sistem kaskade yang menggabungkan dua siklus refrigerasi dengan dua jenis refrigeran berbeda melalui penukar kalor antara hingga Menguraikan aspek keselamatan dasar pada refrigeran suhu sangat rendah seperti titik beku fluida, tekanan diam (<em>standstill pressure</em>), dan oli pelumas.</p>
-<details>
-<summary><h3>A. Prinsip Kerja Dua Siklus Terpisah dengan Cascade Condenser</h3></summary>
-  <p><strong>Catatan:</strong> Cakupan subbab 10.A: Menjelaskan arsitektur sistem kaskade yang menggabungkan dua siklus refrigerasi dengan dua jenis refrigeran berbeda melalui penukar kalor antara. Batas: Tidak membahas sistem kaskade tiga tingkat (<em>cryogenic</em>).</p>
-  <p><strong>Brief:</strong></p>
-  <h4>Tujuan</h4>
-  <p>Menjelaskan arsitektur sistem kaskade yang menggabungkan dua siklus refrigerasi dengan dua jenis refrigeran berbeda melalui penukar kalor antara.</p>
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Siklus bawah (<em>low-temperature cycle</em>, LTC) menyerap kalor ruang sangat dingin.</li>
-    <li>Siklus atas (<em>high-temperature cycle</em>, HTC) menyerap kalor buangan LTC melalui <em>cascade heat exchanger</em>.</li>
-    <li>Peran refrigeran berbeda (misalnya $\text{CO}_2$ di bawah dan amonia/R-404A di atas).</li>
-    <li>Rentang suhu operasi tipikal: $-40\text{ }^\circ\text{C}$ hingga $-100\text{ }^\circ\text{C}$.</li>
-  </ul>
-  <h4>Definisi &amp; notasi</h4>
-  <p>Penukar kalor kaskade berperan sekaligus sebagai kondensor bagi siklus bawah dan evaporator bagi siklus atas, dengan selisih suhu pendekatan (<em>approach</em>) umumnya 3–5 K.</p>
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Neraca energi penukar kalor kaskade: $$\dot{m}_B (h_2 - h_3) = \dot{m}_A (h_5 - h_8)$$</p>
-  <h4>Contoh &amp; latihan</h4>
-  <p>Jika siklus bawah membuang kalor $120\text{ kW}$ dengan perubahan entalpi $240\text{ kJ/kg}$ pada siklus atas, maka laju aliran massa siklus atas adalah $\dot{m}_A = 120/240 = 0{,}50\text{ kg/s}$. Latihan: jika kalor buangan naik menjadi $144\text{ kW}$, berapa $\dot{m}_A$? Jawaban: $0{,}60\text{ kg/s}$.</p>
-  <h4>Batas Cakupan</h4>
-  <p>Tidak membahas sistem kaskade tiga tingkat (<em>cryogenic</em>).</p>
-  <h4>Keterkaitan</h4>
-  <p>Melengkapi perbandingan terhadap sistem dua tingkat satu refrigeran Bab 9. [Rujukan: Cengel dkk. (2019), Bab 11.5]</p>
-  <h4>Kesalahan umum</h4>
-  <p>Mengira kedua fluida refrigeran bercampur fisik di dalam penukar kalor kaskade.</p>
-</details>
-<details>
-<summary><h3>B. Rasio Laju Aliran Massa dan Perhitungan COP Kaskade</h3></summary>
-  <p><strong>Catatan:</strong> Cakupan subbab 10.B: Menurunkan persamaan rasio massa antara siklus atas dan bawah serta menghitung COP keseluruhan sistem kaskade. Batas: Asumsi penukar kalor kaskade terisolasi sempurna dari udara luar.</p>
-  <p><strong>Brief:</strong></p>
-  <h4>Tujuan</h4>
-  <p>Menurunkan persamaan rasio massa antara siklus atas dan bawah serta menghitung COP keseluruhan sistem kaskade.</p>
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Rasio massa: $\dot{m}_A / \dot{m}_B = (h_2 - h_3)/(h_5 - h_8)$.</li>
-    <li>Total daya input: $\dot{W}_{\text{in}} = \dot{W}_{\text{LP}} + \dot{W}_{\text{HP}}$.</li>
-    <li>Mengapa COP kaskade selalu sedikit dipengaruhi oleh beda suhu pendekatan <em>cascade HX</em>.</li>
-    <li>Contoh pemilihan suhu kondensasi siklus bawah dan evaporasi siklus atas.</li>
-  </ul>
-  <h4>Definisi &amp; notasi</h4>
-  <p>Kinerja sistem kaskade meningkat ketika suhu perantara berada dekat rata-rata geometrik suhu mutlak penguapan bawah dan kondensasi atas.</p>
-  <h4>Rumus &amp; prosedur</h4>
-  <p>$$\text{COP}_{\text{kaskade}} = \frac{\dot{Q}_L}{\dot{W}_{\text{bawah}} + \dot{W}_{\text{atas}}}$$</p>
-  <h4>Contoh &amp; latihan</h4>
-  <p>Jika $\dot{Q}_L = 80\text{ kW}$, $\dot{W}_{\text{bawah}} = 22\text{ kW}$, dan $\dot{W}_{\text{atas}} = 28\text{ kW}$, maka $\text{COP}_{\text{kaskade}} = 80/(22 + 28) = 1{,}60$. Latihan: hitung total kalor yang dibuang ke lingkungan oleh kondensor atas. Jawaban: $80 + 50 = 130\text{ kW}$.</p>
-  <h4>Batas Cakupan</h4>
-  <p>Asumsi penukar kalor kaskade terisolasi sempurna dari udara luar.</p>
-  <h4>Keterkaitan</h4>
-  <p>Menghubungkan neraca energi Bab 3 dengan multi-siklus. [Rujukan: Cengel dkk. (2019), Contoh 11-4]</p>
-  <h4>Kesalahan umum</h4>
-  <p>Melupakan selisih suhu 3–5 K pada <em>cascade heat exchanger</em> saat membaca suhu jenuh siklus atas dan bawah.</p>
-</details>
-<details>
-<summary><h3>C. Keunggulan Sistem Kaskade NH3/CO2 di Industri</h3></summary>
-  <p><strong>Catatan:</strong> Cakupan subbab 10.C: Menjelaskan mengapa kombinasi amonia (atas) dan $\text{CO}_2$ (bawah) menjadi standar industri pangan modern yang aman dan ramah lingkungan. Batas: Regulasi dan sifat lingkungan refrigeran dibahas lebih lanjut di Blueprint Buku 50.</p>
-  <p><strong>Brief:</strong></p>
-  <h4>Tujuan</h4>
-  <p>Menjelaskan mengapa kombinasi amonia (atas) dan $\text{CO}_2$ (bawah) menjadi standar industri pangan modern yang aman dan ramah lingkungan.</p>
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Amonia tetap terkurung di ruang mesin luar sehingga aman dari kebocoran ke ruang produksi.</li>
-    <li>$\text{CO}_2$ tidak beracun (di kadar rendah), tidak mudah terbakar, dan sangat kompak di suhu rendah.</li>
-    <li>Pengurangan drastis total muatan amonia di pabrik (<em>low-charge ammonia</em>).</li>
-    <li>Kedua fluida merupakan refrigeran alami dengan ODP = 0 dan GWP sangat rendah.</li>
-  </ul>
-  <h4>Definisi &amp; notasi</h4>
-  <p>Kombinasi $\text{NH}_3/\text{CO}_2$ menggabungkan efisiensi unggul amonia di suhu sedang dengan kerapatan uap tinggi serta tekanan positif $\text{CO}_2$ di suhu sangat rendah ($-35$ hingga $-50\text{ }^\circ\text{C}$).</p>
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Pada $-40\text{ }^\circ\text{C}$, tekanan jenuh $\text{CO}_2$ masih positif (~1000 kPa), sedangkan amonia sudah masuk vakum (~72 kPa) yang rawan kebocoran udara.</p>
-  <h4>Contoh &amp; latihan</h4>
-  <p>Pada pabrik pengolahan ikan beku modern, sistem kaskade $\text{NH}_3/\text{CO}_2$ menekan ukuran pipa uap hisap suhu rendah menjadi jauh lebih kecil dibanding sistem amonia murni. Latihan: sebutkan satu risiko utama jika tekanan $\text{CO}_2$ terlalu rendah di bawah titik tripelnya. Jawaban: terbentuk es kering (<em>dry ice</em>) pada $-56{,}6\text{ }^\circ\text{C}$.</p>
-  <h4>Batas Cakupan</h4>
-  <p>Regulasi dan sifat lingkungan refrigeran dibahas lebih lanjut di Blueprint Buku 50.</p>
-  <h4>Keterkaitan</h4>
-  <p>Mencerminkan transisi industri refrigerasi ramah lingkungan. [Rujukan: ASHRAE (2021); Stoecker & Jones (1982)]</p>
-  <h4>Kesalahan umum</h4>
-  <p>Mematikan sistem $\text{CO}_2$ saat listrik padam tanpa unit pendingin kecil (<em>standstill cooling</em>) atau katup pelepas tekan karena tekanan diam $\text{CO}_2$ cepat melonjak.</p>
-</details>
-<details>
-<summary><h3>D. Kaskade versus Dua Tingkat: Panduan Pemilihan</h3></summary>
-  <p><strong>Catatan:</strong> Cakupan subbab 10.D: Membandingkan kapan sebaiknya memilih sistem dua tingkat satu refrigeran dan kapan harus beralih ke sistem kaskade. Batas: Tidak membahas <em>auto-cascade</em> campuran zeotropik khusus.</p>
-  <p><strong>Brief:</strong></p>
-  <h4>Tujuan</h4>
-  <p>Membandingkan kapan sebaiknya memilih sistem dua tingkat satu refrigeran dan kapan harus beralih ke sistem kaskade.</p>
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Dua tingkat unggul untuk $-20\text{ }^\circ\text{C}$ s.d. $-40\text{ }^\circ\text{C}$ (tanpa rugi beda suhu <em>cascade HX</em>).</li>
-    <li>Kaskade wajib untuk $-45\text{ }^\circ\text{C}$ s.d. $-80\text{ }^\circ\text{C}$ (vaksin, laboratorium, kriogenik awal).</li>
-    <li>Keunggulan kaskade dalam membatasi muatan refrigeran beracun/mudah terbakar.</li>
-    <li>Perbedaan kompleksitas kontrol dan ketersediaan suku cadang.</li>
-  </ul>
-  <h4>Definisi &amp; notasi</h4>
-  <p>Kaskade selalu menderita kehilangan efisiensi kecil akibat beda suhu 3–5 K di penukar kalor antara, sehingga hanya dipilih ketika satu refrigeran tunggal tidak lagi mampu bekerja aman atau efisien di seluruh rentang suhu.</p>
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Rentang suhu kritis $\approx -40\text{ }^\circ\text{C}$ sering menjadi batas keputusan antara dua tingkat dan kaskade.</p>
-  <h4>Contoh &amp; latihan</h4>
-  <p>Untuk <em>freezer</em> penyimpanan vaksin $-80\text{ }^\circ\text{C}$, satu jenis refrigeran tidak mungkin memenuhi tekanan positif sekaligus tekanan kondensasi wajar sehingga sistem kaskade mutlak diperlukan. Latihan: mengapa sistem dua tingkat tidak memerlukan dua jenis refrigeran? Jawaban: karena satu refrigeran masih bekerja stabil di seluruh rentang suhu $-35$ s.d. $+40\text{ }^\circ\text{C}$.</p>
-  <h4>Batas Cakupan</h4>
-  <p>Tidak membahas <em>auto-cascade</em> campuran zeotropik khusus.</p>
-  <h4>Keterkaitan</h4>
-  <p>Menutup Bab 10 sebelum beralih ke multi-evaporator pada Bab 11. [Rujukan: Cengel dkk. (2019), Bab 11.5–11.6]</p>
-  <h4>Kesalahan umum</h4>
-  <p>Memilih sistem kaskade mahal hanya untuk <em>chiller</em> air $+5\text{ }^\circ\text{C}$ yang cukup ditangani siklus tunggal.</p>
-</details>
-<details>
-<summary><h3>E. Kendala Titik Tripel, Pembekuan, dan Tekanan Diam</h3></summary>
-  <p><strong>Catatan:</strong> Cakupan subbab 10.E: Menguraikan aspek keselamatan dasar pada refrigeran suhu sangat rendah seperti titik beku fluida, tekanan diam (<em>standstill pressure</em>), dan oli pelumas. Batas: Tidak membahas kode desain bejana tekan ASME Section VIII.</p>
-  <p><strong>Brief:</strong></p>
-  <h4>Tujuan</h4>
-  <p>Menguraikan aspek keselamatan dasar pada refrigeran suhu sangat rendah seperti titik beku fluida, tekanan diam (<em>standstill pressure</em>), dan oli pelumas.</p>
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Batas titik beku refrigeran bawah (misal titik tripel $\text{CO}_2$ pada $-56{,}6\text{ }^\circ\text{C}$).</li>
-    <li>Kenaikan tekanan diam saat sistem berhenti dan suhu ruang mesin naik.</li>
-    <li>Pemilihan oli pelumas ber-titik tuang (<em>pour point</em>) sangat rendah.</li>
-    <li>Kebutuhan katup pengaman (<em>pressure relief valve</em>, PRV) pada kedua sisi tekanan.</li>
-  </ul>
-  <h4>Definisi &amp; notasi</h4>
-  <p>Pada suhu operasi ekstrem rendah, oli pelumas yang mengental tidak dapat kembali ke kompresor dan dapat menyumbat saluran kapiler atau katup ekspansi.</p>
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Tekanan uap jenuh $\text{CO}_2$ pada suhu ruang $25\text{ }^\circ\text{C}$ mencapai sekitar $64\text{ bar}$ ($6{,}4\text{ MPa}$).</p>
-  <h4>Contoh &amp; latihan</h4>
-  <p>Jika ruang mesin bersuhu $30\text{ }^\circ\text{C}$, pipa $\text{CO}_2$ yang terhenti wajib dirancang menahan tekanan tinggi atau dilengkapi <em>auxiliary condensing unit</em> untuk menjaga tekanan tetap aman. Latihan: apa fungsi utama katup PRV pada sistem kaskade? Jawaban: membuang kelebihan tekanan secara aman saat terjadi pemanasan tak terduga atau kegagalan pendinginan.</p>
-  <h4>Batas Cakupan</h4>
-  <p>Tidak membahas kode desain bejana tekan ASME Section VIII.</p>
-  <h4>Keterkaitan</h4>
-  <p>Mendukung aspek keselamatan instalasi Bab 14 dan Bab 17. [Rujukan: ASHRAE (2021)]</p>
-  <h4>Kesalahan umum</h4>
-  <p>Memasang pipa tembaga biasa tipis pada sirkuit $\text{CO}_2$ yang tidak tahan tekanan diam tinggi.</p>
-</details>
-</details>
-<details>
-<summary><h2>Bab 11: Sistem Multi-Evaporator dan Beban Suhu Berbeda</h2></summary>
-<p><strong>Catatan:</strong> Bab 11 mencakup 5 subbab (A s.d. E) dengan fokus pada Sistem Multi-Evaporator dan Beban Suhu Berbeda: Menjelaskan tata letak beberapa evaporator paralel yang melayani beberapa ruang dingin ber-suhu sama dengan satu kompresor bersama hingga Menyelesaikan satu soal neraca massa dan energi lengkap untuk dua evaporator berbeda suhu yang berbagi satu kompresor dan kondensor.</p>
-<details>
-<summary><h3>A. Multi-Evaporator pada Suhu Evaporasi Sama</h3></summary>
-  <p><strong>Catatan:</strong> Cakupan subbab 11.A: Menjelaskan tata letak beberapa evaporator paralel yang melayani beberapa ruang dingin ber-suhu sama dengan satu kompresor bersama. Batas: Tidak membahas pengaturan kapasitas inverter khusus VRF.</p>
-  <p><strong>Brief:</strong></p>
-  <h4>Tujuan</h4>
-  <p>Menjelaskan tata letak beberapa evaporator paralel yang melayani beberapa ruang dingin ber-suhu sama dengan satu kompresor bersama.</p>
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Distribusi cairan melalui katup ekspansi terpisah di tiap evaporator.</li>
-    <li>Pengaturan suhu tiap ruang memakai katup solenoid (<em>liquid-line solenoid valve</em>) dan termostat.</li>
-    <li>Keseimbangan jatuh tekanan cabang pipa agar tidak terjadi aliran timpang.</li>
-    <li>Penerapan pada deretan <em>display case</em> supermarket.</li>
-  </ul>
-  <h4>Definisi &amp; notasi</h4>
-  <p>Karena seluruh evaporator bekerja pada tekanan isap yang sama, sistem ini sederhana secara perpipaan tetapi mengharuskan kompresor mampu mengikuti variasi beban total ketika sebagian katup solenoid menutup.</p>
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Total laju aliran massa kompresor: $$\dot{m}_{\text{total}} = \sum_{i=1}^{n} \dot{m}_i = \sum_{i=1}^{n} \frac{\dot{Q}_{L,i}}{h_1 - h_4}$$</p>
-  <h4>Contoh &amp; latihan</h4>
-  <p>Tiga ruang dingin paralel berkapasitas 5 kW, 8 kW, dan 7 kW dilayani bersama dengan $q_L = 140\text{ kJ/kg}$ membutuhkan $\dot{m}_{\text{total}} = 20/140 \approx 0{,}143\text{ kg/s}$. Latihan: jika ruang 8 kW sedang mencapai suhu setel dan solenoidnya menutup, berapa laju aliran massa baru? Jawaban: $12/140 \approx 0{,}086\text{ kg/s}$.</p>
-  <h4>Batas Cakupan</h4>
-  <p>Tidak membahas pengaturan kapasitas inverter khusus VRF.</p>
-  <h4>Keterkaitan</h4>
-  <p>Menjadi dasar sebelum memasuki sistem multi-suhu pada Subbab 11.B. [Rujukan: Stoecker & Jones (1982), Bab 16]</p>
-  <h4>Kesalahan umum</h4>
-  <p>Memakai satu katup ekspansi bersama untuk dua evaporator berbeda beban sehingga salah satu ruang banjir cairan.</p>
-</details>
-<details>
-<summary><h3>B. Multi-Evaporator Berbeda Suhu dengan Katup EPR</h3></summary>
-  <p><strong>Catatan:</strong> Cakupan subbab 11.B: Menjelaskan penggunaan <em>Evaporator Pressure Regulator</em> (EPR) untuk melayani ruang suhu sedang (+4 °C) dan suhu rendah (-18 °C) memakai satu kompresor. Batas: Tidak membahas desain pegas internal katup EPR.</p>
-  <p><strong>Brief:</strong></p>
-  <h4>Tujuan</h4>
-  <p>Menjelaskan penggunaan <em>Evaporator Pressure Regulator</em> (EPR) untuk melayani ruang suhu sedang (+4 °C) dan suhu rendah (-18 °C) memakai satu kompresor.</p>
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Kompresor bekerja pada tekanan terendah sesuai kebutuhan ruang beku ($p_L$).</li>
-    <li>Katup EPR menahan tekanan di evaporator suhu sedang ($p_M &gt; p_L$) agar produk segar tidak membeku.</li>
-    <li>Kerugian termodinamika akibat <em>throttling</em> uap di katup EPR.</li>
-    <li>Pengaruhnya terhadap COP keseluruhan dibanding sistem terpisah.</li>
-  </ul>
-  <h4>Definisi &amp; notasi</h4>
-  <p>Meskipun hemat investasi awal (satu kompresor), seluruh uap dari ruang suhu sedang ikut diekspansikan turun ke tekanan terendah lalu dikompresi ulang sehingga menyebabkan pemborosan energi listrik.</p>
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Rasio kerugian meningkat seiring makin besarnya selisih suhu kedua ruang dan makin dominannya beban ruang suhu tinggi.</p>
-  <h4>Contoh &amp; latihan</h4>
-  <p>Jika beban ruang sayur (+4 °C) adalah 20 kW dan ruang daging beku (-18 °C) hanya 3 kW, memaksa satu kompresor bekerja di -25 °C demi ruang kecil sangat tidak efisien. Latihan: komponen apa yang menjaga tekanan evaporator sayur tidak ikut turun? Jawaban: katup EPR (<em>Evaporator Pressure Regulator</em>).</p>
-  <h4>Batas Cakupan</h4>
-  <p>Tidak membahas desain pegas internal katup EPR.</p>
-  <h4>Keterkaitan</h4>
-  <p>Dibandingkan dengan solusi <em>booster/multi-rack</em> pada Subbab 11.C. [Rujukan: Stoecker & Jones (1982), Bab 16]</p>
-  <h4>Kesalahan umum</h4>
-  <p>Memakai katup EPR untuk ruang suhu tinggi yang bebannya jauh lebih besar daripada ruang suhu rendah.</p>
-</details>
-<details>
-<summary><h3>C. Pemisahan Rack Kompresor dan Sistem Booster Supermarket</h3></summary>
-  <p><strong>Catatan:</strong> Cakupan subbab 11.C: Memperkenalkan arsitektur <em>booster rack</em> modern di supermarket yang memisahkan kompresi suhu sedang (MT) dan suhu rendah (LT) dengan kondensor bersama. Batas: Tidak membahas sistem transkritikal $\text{CO}_2$ <em>booster</em> detail.</p>
-  <p><strong>Brief:</strong></p>
-  <h4>Tujuan</h4>
-  <p>Memperkenalkan arsitektur <em>booster rack</em> modern di supermarket yang memisahkan kompresi suhu sedang (MT) dan suhu rendah (LT) dengan kondensor bersama.</p>
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Kompresor LT memompa uap ruang beku ke saluran hisap kompresor MT (mirip dua tingkat).</li>
-    <li>Kompresor MT menangani beban pendingin minuman/sayur sekaligus buangan gas LT.</li>
-    <li>Penghematan energi besar dibanding sistem EPR satu kompresor.</li>
-    <li>Kemudahan perawatan dengan unit kompresor paralel (<em>multiple compressors</em>).</li>
-  </ul>
-  <h4>Definisi &amp; notasi</h4>
-  <p>Arsitektur <em>booster</em> menghilangkan kerugian <em>throttling</em> EPR dan memberi redundansi karena bila satu kompresor pada <em>rack</em> gagal, unit paralel lain tetap menjaga produk tidak rusak.</p>
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Total beban di kondensor bersama: $$\dot{Q}_{\text{cond}} = \dot{Q}_{\text{MT}} + \dot{Q}_{\text{LT}} + \dot{W}_{\text{MT}} + \dot{W}_{\text{LT}}$$</p>
-  <h4>Contoh &amp; latihan</h4>
-  <p>Jika $\dot{Q}_{\text{MT}} = 60\text{ kW}$, $\dot{Q}_{\text{LT}} = 25\text{ kW}$, $\dot{W}_{\text{MT}} = 22\text{ kW}$, dan $\dot{W}_{\text{LT}} = 10\text{ kW}$, kapasitas kondensor minimum adalah $117\text{ kW}$. Latihan: berapa persentase porsi beban LT terhadap total kalor kondensor? Jawaban: $(25+10)/117 \approx 29{,}9\%$.</p>
-  <h4>Batas Cakupan</h4>
-  <p>Tidak membahas sistem transkritikal $\text{CO}_2$ <em>booster</em> detail.</p>
-  <h4>Keterkaitan</h4>
-  <p>Menerapkan konsep dua tingkat Bab 9 dalam skala ritel modern. [Rujukan: ASHRAE (2021)]</p>
-  <h4>Kesalahan umum</h4>
-  <p>Merancang pipa kondensor bersama terlalu kecil tanpa menghitung akumulasi daya kedua kelompok kompresor.</p>
-</details>
-<details>
-<summary><h3>D. Katup Penyeimbang Aliran dan Kontrol Solenoid Pump-Down</h3></summary>
-  <p><strong>Catatan:</strong> Cakupan subbab 11.D: Menjelaskan siklus <em>pump-down</em> otomatis saat termostat ruang tercapai untuk menyimpan refrigeran di penerima cairan dan mencegah <em>liquid floodback</em>. Batas: Tidak menyajikan diagram pengawatan relai kontrol <em>pump-down</em>.</p>
-  <p><strong>Brief:</strong></p>
-  <h4>Tujuan</h4>
-  <p>Menjelaskan siklus <em>pump-down</em> otomatis saat termostat ruang tercapai untuk menyimpan refrigeran di penerima cairan dan mencegah <em>liquid floodback</em>.</p>
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Termostat menutup katup solenoid cairan saat suhu ruang tercapai.</li>
-    <li>Kompresor terus berjalan memompa sisa uap dari evaporator hingga sakelar tekanan rendah (<em>low-pressure switch</em>) mematikannya.</li>
-    <li>Mencegah migrasi cairan refrigeran ke karter oli kompresor selama fase mati.</li>
-    <li>Kebutuhan <em>liquid receiver</em> berkapasitas cukup menampung seluruh muatan.</li>
-  </ul>
-  <h4>Definisi &amp; notasi</h4>
-  <p>Siklus <em>pump-down</em> sangat meningkatkan umur pakai kompresor karena menghilangkan risiko <em>cold start</em> yang penuh cairan refrigeran di ruang silinder dan bak oli.</p>
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Setelan <em>cut-out</em> tekanan rendah umumnya sedikit di atas tekanan atmosfer agar udara luar tidak terisap bila ada kebocoran kecil.</p>
-  <h4>Contoh &amp; latihan</h4>
-  <p>Pada <em>cold room</em> 10 kW dengan R-404A, ketika suhu tercapai katup solenoid menutup sehingga kompresor mengosongkan evaporator dalam 20–40 detik sebelum sakelar LP memutus kontaktor. Latihan: mengapa <em>pump-down</em> tidak cocok untuk unit ber-pipa kapiler? Jawaban: karena tidak memiliki katup solenoid maupun tangki penampung cairan.</p>
-  <h4>Batas Cakupan</h4>
-  <p>Tidak menyajikan diagram pengawatan relai kontrol <em>pump-down</em>.</p>
-  <h4>Keterkaitan</h4>
-  <p>Terhubung dengan tata letak <em>receiver</em> Bab 14 dan keandalan Bab 17. [Rujukan: Stoecker & Jones (1982), Bab 14]</p>
-  <h4>Kesalahan umum</h4>
-  <p>Mengira kompresor yang menyala-mati berulang saat <em>pump-down</em> selalu normal, padahal bisa menandakan katup solenoid bocor.</p>
-</details>
-<details>
-<summary><h3>E. Contoh Perhitungan Daya Sistem Multi-Evaporator</h3></summary>
-  <p><strong>Catatan:</strong> Cakupan subbab 11.E: Menyelesaikan satu soal neraca massa dan energi lengkap untuk dua evaporator berbeda suhu yang berbagi satu kompresor dan kondensor. Batas: Asumsi pencampuran adiabatik tanpa rugi kalor pipa.</p>
-  <p><strong>Brief:</strong></p>
-  <h4>Tujuan</h4>
-  <p>Menyelesaikan satu soal neraca massa dan energi lengkap untuk dua evaporator berbeda suhu yang berbagi satu kompresor dan kondensor.</p>
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Langkah 1: Hitung laju massa masing-masing cabang $\dot{m}_1 = \dot{Q}_1 / q_{L1}$ dan $\dot{m}_2 = \dot{Q}_2 / q_{L2}$.</li>
-    <li>Langkah 2: Jumlahkan laju massa total $\dot{m}_{\text{tot}} = \dot{m}_1 + \dot{m}_2$.</li>
-    <li>Langkah 3: Hitung entalpi campuran uap masuk kompresor ($h_{\text{mix}}$).</li>
-    <li>Langkah 4: Hitung daya kompresor total dan $\text{COP}$ gabungan.</li>
-  </ul>
-  <h4>Definisi &amp; notasi</h4>
-  <p>Entalpi campuran adiabatik dua arus uap hisap ditentukan oleh rata-rata tertimbang laju massanya.</p>
-  <h4>Rumus &amp; prosedur</h4>
-  <p>$$h_{\text{mix}} = \frac{\dot{m}_1 h_1 + \dot{m}_2 h_2}{\dot{m}_1 + \dot{m}_2}$$</p>
-  <h4>Contoh &amp; latihan</h4>
-  <p>Jika $\dot{m}_1 = 0{,}06\text{ kg/s}$ ($h_1 = 390\text{ kJ/kg}$) dan $\dot{m}_2 = 0{,}04\text{ kg/s}$ ($h_2 = 405\text{ kJ/kg}$), maka $h_{\text{mix}} = (0{,}06 \times 390 + 0{,}04 \times 405)/0{,}10 = 396\text{ kJ/kg}$. Latihan: hitung $\dot{W}_{\text{in}}$ jika entalpi keluar kompresor $446\text{ kJ/kg}$. Jawaban: $0{,}10 \times (446-396) = 5{,}0\text{ kW}$.</p>
-  <h4>Batas Cakupan</h4>
-  <p>Asumsi pencampuran adiabatik tanpa rugi kalor pipa.</p>
-  <h4>Keterkaitan</h4>
-  <p>Menutup Bab 11 dan memperlihatkan penerapan prinsip neraca Bab 3. [Rujukan: Stoecker & Jones (1982), Bab 16; Cengel dkk. (2019)]</p>
-  <h4>Kesalahan umum</h4>
-  <p>Mengambil rata-rata aritmetika biasa $(h_1 + h_2)/2$ tanpa pembobotan laju aliran massa.</p>
-</details>
-</details>
-<details>
-<summary><h2>Bab 12: Sistem Pompa Kalor dan Katup Empat Arah</h2></summary>
-<p><strong>Catatan:</strong> Bab 12 mencakup 5 subbab (A s.d. E) dengan fokus pada Sistem Pompa Kalor dan Katup Empat Arah: Menjelaskan bagaimana siklus kompresi uap yang sama dapat berfungsi sebagai pendingin ruangan atau pemanas ruangan/air hanya dengan membalik arah aliran hingga Menyatukan perbedaan prioritas rekayasa antara mesin pendingin ruang, <em>chiller</em>, dan <em>heat pump</em> pemanas.</p>
-<details>
-<summary><h3>A. Prinsip Kerja Pompa Kalor (Heat Pump) Bolak-Balik</h3></summary>
-  <p><strong>Catatan:</strong> Cakupan subbab 12.A: Menjelaskan bagaimana siklus kompresi uap yang sama dapat berfungsi sebagai pendingin ruangan atau pemanas ruangan/air hanya dengan membalik arah aliran. Batas: Tidak membahas <em>ground-source</em> (<em>geothermal</em>) heat pump secara mendalam.</p>
-  <p><strong>Brief:</strong></p>
-  <h4>Tujuan</h4>
-  <p>Menjelaskan bagaimana siklus kompresi uap yang sama dapat berfungsi sebagai pendingin ruangan atau pemanas ruangan/air hanya dengan membalik arah aliran.</p>
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pada mode pemanas, koil dalam ruang menjadi kondensor dan koil luar menjadi evaporator.</li>
-    <li>Hubungan kinerja: $\text{COP}_{\text{HP}} = \dot{Q}_H / \dot{W}_{\text{in}} = \text{COP}_R + 1$.</li>
-    <li>Mengapa pompa kalor selalu jauh lebih hemat dibanding pemanas listrik resistif (<em>electric heater</em>, COP = 1).</li>
-    <li>Aplikasi tropis: <em>heat pump water heater</em> (pemanas air hotel dan rumah sakit).</li>
-  </ul>
-  <h4>Definisi &amp; notasi</h4>
-  <p>Pemanas air listrik resistif hanya mengubah 1 kWh listrik menjadi 1 kWh panas, sedangkan <em>heat pump</em> menyerap panas udara sekitar sehingga 1 kWh listrik dapat menghasilkan 3–4 kWh air panas.</p>
-  <h4>Rumus &amp; prosedur</h4>
-  <p>$$\dot{Q}_H = \text{COP}_{\text{HP}} \times \dot{W}_{\text{in}}$$</p>
-  <h4>Contoh &amp; latihan</h4>
-  <p>Sebuah <em>heat pump water heater</em> dengan $\text{COP}_{\text{HP}} = 3{,}8$ yang membutuhkan pemanasan air $19\text{ kW}$ hanya menarik daya listrik $19/3{,}8 = 5{,}0\text{ kW}$ (hemat $14\text{ kW}$ dibanding pemanas listrik biasa). Latihan: berapa $\text{COP}_R$ pendinginan udara gratis yang ikut dihasilkan? Jawaban: $3{,}8 - 1 = 2{,}8$.</p>
-  <h4>Batas Cakupan</h4>
-  <p>Tidak membahas <em>ground-source</em> (<em>geothermal</em>) heat pump secara mendalam.</p>
-  <h4>Keterkaitan</h4>
-  <p>Mengaitkan kembali definisi awal Bab 1.B ke aplikasi nyata. [Rujukan: Cengel dkk. (2019), Bab 11.7]</p>
-  <h4>Kesalahan umum</h4>
-  <p>Mengira pompa kalor melanggar hukum kekekalan energi karena panas dihasilkan lebih besar dari daya listrik masuk.</p>
-</details>
-<details>
-<summary><h3>B. Katup Pembalik Empat Arah (Reversing Valve)</h3></summary>
-  <p><strong>Catatan:</strong> Cakupan subbab 12.B: Memperkenalkan mekanisme mekanis katup empat arah (<em>4-way valve</em>) yang menukar fungsi evaporator dan kondensor tanpa mematikan sambungan pipa. Batas: Tidak menyajikan diagram potongan internal piston geser pilot katup.</p>
-  <p><strong>Brief:</strong></p>
-  <h4>Tujuan</h4>
-  <p>Memperkenalkan mekanisme mekanis katup empat arah (<em>4-way valve</em>) yang menukar fungsi evaporator dan kondensor tanpa mematikan sambungan pipa.</p>
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Empat saluran utama: buang kompresor, hisap kompresor, koil dalam, dan koil luar.</li>
-    <li>Penggerak pilot solenoid menggunakan selisih tekanan gas refrigeran sendiri.</li>
-    <li>Alasan pentingnya dua alat ekspansi terpisah atau <em>bi-flow TXV/EEV</em>.</li>
-    <li>Penggunaan <em>suction accumulator</em> untuk melindungi kompresor saat perpindahan mode.</li>
-  </ul>
-  <h4>Definisi &amp; notasi</h4>
-  <p>Saat katup pembalik berpindah posisi (misalnya saat mode <em>defrost</em> koil luar), tekanan transien dan potensi cairan kembali ke kompresor meningkat sesaat sehingga diperlukan proteksi <em>accumulator</em>.</p>
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Pada kedua posisi kerja katup, sisi buang kompresor selalu tetap menjadi buang dan sisi hisap selalu tetap menjadi hisap.</p>
-  <h4>Contoh &amp; latihan</h4>
-  <p>AC <em>heat pump</em> menggunakan katup 4-arah untuk mencairkan bunga es di unit <em>outdoor</em> selama beberapa menit dengan mengalihkan gas panas sementara ke luar ruangan. Latihan: mengapa pipa kapiler tunggal sederhana tidak optimal pada pompa kalor bolak-balik tanpa <em>check valve</em>? Jawaban: karena ukuran hambatan optimum mode pendingin dan pemanas sering berbeda.</p>
-  <h4>Batas Cakupan</h4>
-  <p>Tidak menyajikan diagram potongan internal piston geser pilot katup.</p>
-  <h4>Keterkaitan</h4>
-  <p>Menghubungkan sistem pembalikan dengan <em>defrosting</em> Bab 6.D. [Rujukan: ASHRAE (2021); Stoecker & Jones (1982)]</p>
-  <h4>Kesalahan umum</h4>
-  <p>Memasang katup pembalik dengan posisi pipa hisap miring ke bawah sehingga cairan masuk ke piston pilot.</p>
-</details>
-<details>
-<summary><h3>C. Pemulihan Panas Buangan (Heat Recovery) pada Chiller</h3></summary>
-  <p><strong>Catatan:</strong> Cakupan subbab 12.C: Menjelaskan peluang memanfaatkan kalor buangan kondensor (<em>heat rejection</em>) untuk memanaskan air sanitasi hotel, kolam renang, atau proses industri. Batas: Tidak membahas perhitungan ukuran tangki penyimpanan air panas (<em>buffer tank</em>).</p>
-  <p><strong>Brief:</strong></p>
-  <h4>Tujuan</h4>
-  <p>Menjelaskan peluang memanfaatkan kalor buangan kondensor (<em>heat rejection</em>) untuk memanaskan air sanitasi hotel, kolam renang, atau proses industri.</p>
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Penggunaan <em>desuperheater</em> kecil di sisi buang kompresor untuk memanaskan air suhu 55–65 °C.</li>
-    <li>Pemanasan penuh melalui <em>heat recovery chiller</em> yang bekerja simultan mendinginkan dan memanaskan.</li>
-    <li>Definisi <em>Total Efficiency Ratio</em> (TER) = $(\dot{Q}_L + \dot{Q}_H)/\dot{W}_{\text{in}}$.</li>
-    <li>Nilai ekonomi tinggi di hotel tropis dan rumah sakit.</li>
-  </ul>
-  <h4>Definisi &amp; notasi</h4>
-  <p>Di hotel tropis yang membutuhkan AC sekaligus air panas mandi sepanjang tahun, membuang panas kondensor ke udara bebas sambil menyalakan <em>boiler</em> air panas adalah pemborosan energi ganda.</p>
-  <h4>Rumus &amp; prosedur</h4>
-  <p>$$\text{TER} = \frac{\dot{Q}_L + \dot{Q}_{H,\text{pulih}}}{\dot{W}_{\text{in}}}$$</p>
-  <h4>Contoh &amp; latihan</h4>
-  <p>Jika sebuah <em>chiller</em> menyerap $100\text{ kW}$ pendinginan, menarik daya $25\text{ kW}$, dan seluruh $125\text{ kW}$ panas kondensor dimanfaatkan untuk memanaskan air, maka $\text{TER} = (100+125)/25 = 9{,}0$. Latihan: hitung <em>TER</em> jika hanya $50\text{ kW}$ panas <em>desuperheater</em> yang dimanfaatkan. Jawaban: $(100+50)/25 = 6{,}0$.</p>
-  <h4>Batas Cakupan</h4>
-  <p>Tidak membahas perhitungan ukuran tangki penyimpanan air panas (<em>buffer tank</em>).</p>
-  <h4>Keterkaitan</h4>
-  <p>Meningkatkan nilai ekonomi sistem pendingin gedung pada Bab 16. [Rujukan: ASHRAE (2021)]</p>
-  <h4>Kesalahan umum</h4>
-  <p>Menjalankan <em>desuperheater</em> pada suhu air masuk terlalu dingin hingga mengembunkan seluruh gas dan mengganggu tekanan kondensasi.</p>
-</details>
-<details>
-<summary><h3>D. Pengaruh Suhu Lingkungan terhadap Kinerja Heat Pump</h3></summary>
-  <p><strong>Catatan:</strong> Cakupan subbab 12.D: Menjelaskan keterbatasan fisik pompa kalor udara (<em>air-source heat pump</em>) saat suhu udara luar turun mendekati atau di bawah titik beku. Batas: Tidak membahas siklus $\text{CO}_2$ transkritikal khusus pemanas air 80 °C.</p>
-  <p><strong>Brief:</strong></p>
-  <h4>Tujuan</h4>
-  <p>Menjelaskan keterbatasan fisik pompa kalor udara (<em>air-source heat pump</em>) saat suhu udara luar turun mendekati atau di bawah titik beku.</p>
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Penurunan kerapatan udara dan uap refrigeran pada suhu evaporator rendah.</li>
-    <li>Pembentukan bunga es di koil luar menurunkan aliran udara dan COP.</li>
-    <li>Penggunaan <em>auxiliary electric heater</em> hanya saat suhu luar ekstrem.</li>
-    <li>Keunggulan stabilitas iklim tropis untuk <em>heat pump</em> air panas.</li>
-  </ul>
-  <h4>Definisi &amp; notasi</h4>
-  <p>Berbeda dengan iklim subtropis dingin, iklim tropis Indonesia bersuhu udara 24–34 °C sepanjang tahun membuat <em>heat pump</em> air panas bekerja pada titik efisiensi puncak tanpa perlu <em>defrost</em>.</p>
-  <h4>Rumus &amp; prosedur</h4>
-  <p>COP pompa kalor turun seiring meningkatnya perbedaan suhu ($T_{\text{cond}} - T_{\text{evap}}$).</p>
-  <h4>Contoh &amp; latihan</h4>
-  <p>Untuk menghasilkan air panas 55 °C, pompa kalor di Jakarta ($T_{\text{udara}} = 28\text{ }^\circ\text{C}$) memiliki selisih suhu jauh lebih kecil dibanding di iklim dingin ($5\text{ }^\circ\text{C}$) sehingga COP bisa melampaui 4,0. Latihan: mengapa suhu air panas terlalu tinggi (&gt;65 °C) menurunkan COP secara tajam? Jawaban: karena tekanan kondensasi dan kerja kompresor melonjak tinggi.</p>
-  <h4>Batas Cakupan</h4>
-  <p>Tidak membahas siklus $\text{CO}_2$ transkritikal khusus pemanas air 80 °C.</p>
-  <h4>Keterkaitan</h4>
-  <p>Menguatkan pemilihan aplikasi lokal. [Rujukan: Cengel dkk. (2019), Bab 11.7]</p>
-  <h4>Kesalahan umum</h4>
-  <p>Memilih pompa kalor ber-suhu desain rendah untuk menghasilkan uap air panas 85 °C yang di luar amplop kerja kompresor.</p>
-</details>
-<details>
-<summary><h3>E. Ringkasan Perbedaan Fokus Desain Pendingin vs Pemanas</h3></summary>
-  <p><strong>Catatan:</strong> Cakupan subbab 12.E: Menyatukan perbedaan prioritas rekayasa antara mesin pendingin ruang, <em>chiller</em>, dan <em>heat pump</em> pemanas. Batas: Menutup pembahasan modifikasi termodinamika sebelum masuk ke kontrol kapasitas Bab 13.</p>
-  <p><strong>Brief:</strong></p>
-  <h4>Tujuan</h4>
-  <p>Menyatukan perbedaan prioritas rekayasa antara mesin pendingin ruang, <em>chiller</em>, dan <em>heat pump</em> pemanas.</p>
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pada <em>chiller</em>: fokus memaksimalkan $\dot{Q}_L$ dengan meminimalkan $T_{\text{cond}}$.</li>
-    <li>Pada <em>heat pump</em>: fokus memaksimalkan $\dot{Q}_H$ dengan memaksimalkan $T_{\text{evap}}$ sumber panas.</li>
-    <li>Batas suhu amplop operasi kompresor (<em>compressor operating envelope</em>).</li>
-    <li>Pentingnya perhitungan beban ganda pada proyek <em>heat recovery</em>.</li>
-  </ul>
-  <h4>Definisi &amp; notasi</h4>
-  <p>Seluruh sistem pendingin dan pompa kalor tunduk pada hukum termodinamika yang sama; hanya tujuan produk energi utamanya ($Q_L$ vs $Q_H$) yang bergeser.</p>
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Persamaan penghubung: $$\text{COP}_{\text{HP}} = \text{COP}_R + 1$$ (saat seluruh rugi panas kompresor masuk ke kondensor).</p>
-  <h4>Contoh &amp; latihan</h4>
-  <p>Satu unit yang digunakan untuk memanaskan air 40 kW pada COP pemanasan 4,0 menyerap daya $10\text{ kW}$ dan sekaligus mampu mendinginkan udara sebesar $30\text{ kW}$. Latihan: jika rugi panas cangkang kompresor ke udara luar adalah 2 kW, berapa $\dot{Q}_H$ aktual? Jawaban: $38\text{ kW}$ (COP pemanasan aktual 3,8).</p>
-  <h4>Batas Cakupan</h4>
-  <p>Menutup pembahasan modifikasi termodinamika sebelum masuk ke kontrol kapasitas Bab 13.</p>
-  <h4>Keterkaitan</h4>
-  <p>Menghubungkan Bab 12 dengan optimasi kontrol inverter Bab 13. [Rujukan: Cengel dkk. (2019), Bab 11.7]</p>
-  <h4>Kesalahan umum</h4>
-  <p>Menganggap <em>heat recovery</em> memberi air panas gratis tanpa memperhatikan kenaikan tekanan kondensasi jika suhu air target terlalu tinggi.</p>
-</details>
-</details>
-<details>
-<summary><h2>Bab 13: Kendali Kapasitas dan Penghematan Energi Beban Parsial</h2></summary>
-<p><strong>Catatan:</strong> Bab 13 mencakup 5 subbab (A s.d. E) dengan fokus pada Kendali Kapasitas dan Penghematan Energi Beban Parsial: Membandingkan dua metode pengaturan kapasitas klasik: pemutusan hidup-mati (<em>on-off</em>) dan pengalihan gas panas (<em>hot-gas bypass</em>) hingga Menguraikan penyebab dan solusi siklus hidup-mati terlalu cepat (<em>short-cycling</em>) yang memperpendek umur kompresor dan kontaktor.</p>
-<details>
-<summary><h3>A. On-Off Cycling vs Hot-Gas Bypass</h3></summary>
-  <p><strong>Catatan:</strong> Cakupan subbab 13.A: Membandingkan dua metode pengaturan kapasitas klasik: pemutusan hidup-mati (<em>on-off</em>) dan pengalihan gas panas (<em>hot-gas bypass</em>). Batas: Tidak membahas <em>anti-short-cycle timer</em> pengawatan elektronik.</p>
-  <p><strong>Brief:</strong></p>
-  <h4>Tujuan</h4>
-  <p>Membandingkan dua metode pengaturan kapasitas klasik: pemutusan hidup-mati (<em>on-off</em>) dan pengalihan gas panas (<em>hot-gas bypass</em>).</p>
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li><em>On-off cycling</em>: sederhana dan murah, tetapi memicu lonjakan arus <em>start</em> dan fluktuasi suhu ruang.</li>
-    <li>Batas jumlah <em>start/hour</em> untuk melindungi motor kompresor dari panas berlebih.</li>
-    <li><em>Hot-gas bypass</em>: menjaga tekanan hisap agar koil tidak membeku, namun sangat boros energi.</li>
-    <li>Mengapa metode modern beralih ke <em>variable speed drive</em> (VSD).</li>
-  </ul>
-  <h4>Definisi &amp; notasi</h4>
-  <p><em>Hot-gas bypass</em> menurunkan kapasitas pendinginan efektif tanpa menurunkan daya kompresor secara proporsional karena gas panas tetap harus dipompa ulang melewati kompresor.</p>
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Jika kapasitas <em>on-off</em> memiliki rasio waktu jalan (<em>duty cycle</em>) $d = t_{\text{on}} / (t_{\text{on}} + t_{\text{off}})$, maka kapasitas rata-rata $\dot{Q}_{\text{rata}} \approx d \cdot \dot{Q}_{\text{penuh}}$.</p>
-  <h4>Contoh &amp; latihan</h4>
-  <p>Unit 10 kW yang bekerja 12 menit hidup dan 8 menit mati memiliki <em>duty cycle</em> $d = 12/20 = 0{,}60$ sehingga memasok kapasitas rata-rata $6\text{ kW}$. Latihan: mengapa <em>hot-gas bypass</em> hanya dipakai sebagai pengaman beban sangat rendah? Jawaban: karena COP anjlok tajam selama <em>bypass</em> aktif.</p>
-  <h4>Batas Cakupan</h4>
-  <p>Tidak membahas <em>anti-short-cycle timer</em> pengawatan elektronik.</p>
-  <h4>Keterkaitan</h4>
-  <p>Dibandingkan dengan kendali inverter pada Subbab 13.B. [Rujukan: Stoecker & Jones (1982), Bab 15]</p>
-  <h4>Kesalahan umum</h4>
-  <p>Menggunakan <em>hot-gas bypass</em> sebagai metode kendali beban utama sepanjang hari sehingga tagihan listrik membengkak.</p>
-</details>
-<details>
-<summary><h3>B. Variable Speed Drive (Inverter / VSD) pada Kompresor</h3></summary>
-  <p><strong>Catatan:</strong> Cakupan subbab 13.B: Menjelaskan keuntungan termodinamika dan listrik penggunaan kompresor berkecepatan putar variabel (inverter) pada beban parsial. Batas: Tidak membahas harmonisa listrik VFD atau filter EMC.</p>
-  <p><strong>Brief:</strong></p>
-  <h4>Tujuan</h4>
-  <p>Menjelaskan keuntungan termodinamika dan listrik penggunaan kompresor berkecepatan putar variabel (inverter) pada beban parsial.</p>
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Menyesuaikan kecepatan kompresor tepat mengikuti laju beban panas ruang.</li>
-    <li>Pengurangan rugi siklus <em>start/stop</em> dan stabilitas suhu ruang ($\pm 0{,}5\text{ K}$).</li>
-    <li>Efek positif penukar panas menjadi 'relatif lebih besar' pada beban parsial sehingga COP justru naik.</li>
-    <li>Pengenalan metrik beban parsial terintegrasi IPLV (<em>Integrated Part-Load Value</em>).</li>
-  </ul>
-  <h4>Definisi &amp; notasi</h4>
-  <p>Pada sistem inverter yang bekerja di beban 50 persen, seluruh luas evaporator dan kondensor tetap terpakai untuk beban separuh sehingga suhu evaporasi naik, suhu kondensasi turun, dan efisiensi melonjak.</p>
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Rumus pembobotan IPLV (AHRI): $$\text{IPLV} = 0{,}01 A + 0{,}42 B + 0{,}45 C + 0{,}12 D$$ (A=100%, B=75%, C=50%, D=25% beban).</p>
-  <h4>Contoh &amp; latihan</h4>
-  <p>Sistem AC inverter yang bekerja di beban 50% (C) dan 75% (B) mencakup <strong&gt;87 persen</strong> dari bobot jam operasi tahunan dalam indeks IPLV. Latihan: jika $\text{COP}$ di titik A/B/C/D adalah 3,0 / 4,0 / 4,8 / 4,2, hitung nilai IPLV-COP. Jawaban: $0{,}03 + 1{,}68 + 2{,}16 + 0{,}504 = 4{,}37$.</p>
-  <h4>Batas Cakupan</h4>
-  <p>Tidak membahas harmonisa listrik VFD atau filter EMC.</p>
-  <h4>Keterkaitan</h4>
-  <p>Terhubung dengan EEV pada Bab 7.C dan analisis LCOE pada Bab 16. [Rujukan: ASHRAE (2021); Cengel dkk. (2019)]</p>
-  <h4>Kesalahan umum</h4>
-  <p>Menjalankan kompresor inverter pada frekuensi sangat rendah di luar batas pelumasan pabrikan sehingga bantalan kekurangan oli.</p>
-</details>
-<details>
-<summary><h3>C. Unloader Silinder dan Slide Valve</h3></summary>
-  <p><strong>Catatan:</strong> Cakupan subbab 13.C: Memperkenalkan mekanisme pengaturan kapasitas bertahap pada kompresor torak (<em>cylinder unloading</em>) dan kontinu pada <em>screw</em> (<em>slide valve</em>). Batas: Tidak membahas skematik katup solenoid <em>unloader</em> hidraulik.</p>
-  <p><strong>Brief:</strong></p>
-  <h4>Tujuan</h4>
-  <p>Memperkenalkan mekanisme pengaturan kapasitas bertahap pada kompresor torak (<em>cylinder unloading</em>) dan kontinu pada <em>screw</em> (<em>slide valve</em>).</p>
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li><em>Cylinder unloading</em>: menahan katup hisap terbuka agar silinder tertentu tidak memampatkan gas.</li>
-    <li>Keuntungan langkah bertingkat (misal 25%–50%–75%–100%) tanpa inverter.</li>
-    <li><em>Slide valve</em> pada kompresor <em>screw</em>: menggeser lubang <em>bypass</em> internal ke sisi hisap.</li>
-    <li>Penurunan efisiensi mekanik relatif saat <em>slide valve</em> dibuka di bawah 40 persen.</li>
-  </ul>
-  <h4>Definisi &amp; notasi</h4>
-  <p>Mekanisme <em>unloader</em> mekanik memungkinkan kompresor besar berkecepatan tetap menyesuaikan kapasitas tanpa mematikan motor, namun penurunan daya tidak seproporsional inverter pada beban sangat rendah.</p>
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Kompresor torak 4-silinder dengan dua grup <em>unloader</em> dapat melayani 50% dan 100% beban.</p>
-  <h4>Contoh &amp; latihan</h4>
-  <p>Pada kompresor <em>screw</em> berkapasitas beban parsial 30 persen, pemakaian VSD umumnya menghemat listrik jauh lebih besar dibanding sekadar menggeser <em>slide valve</em>. Latihan: sebutkan satu batas operasi <em>unloader</em> silinder torak. Jawaban: suhu gas buang dapat naik karena pendinginan oleh gas segar berkurang.</p>
-  <h4>Batas Cakupan</h4>
-  <p>Tidak membahas skematik katup solenoid <em>unloader</em> hidraulik.</p>
-  <h4>Keterkaitan</h4>
-  <p>Melengkapi pilihan kendali kompresor pada Bab 5. [Rujukan: Stoecker & Jones (1982), Bab 11 & 15]</p>
-  <h4>Kesalahan umum</h4>
-  <p>Mengira daya listrik kompresor turun tepat setengah ketika <em>slide valve</em> disetel pada kapasitas 50 persen.</p>
-</details>
-<details>
-<summary><h3>D. Floating Head Pressure Control</h3></summary>
-  <p><strong>Catatan:</strong> Cakupan subbab 13.D: Menjelaskan strategi penghematan listrik dengan membiarkan tekanan kondensasi turun mengikuti suhu udara/air luar saat dingin atau malam hari. Batas: Tidak membahas kontrol kipas kondensor EC (<em>electronically commutated</em>).</p>
-  <p><strong>Brief:</strong></p>
-  <h4>Tujuan</h4>
-  <p>Menjelaskan strategi penghematan listrik dengan membiarkan tekanan kondensasi turun mengikuti suhu udara/air luar saat dingin atau malam hari.</p>
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Mengapa mengunci tekanan kondensasi tinggi sepanjang tahun memboroskan daya kompresor.</li>
-    <li>Penurunan batas minimum $p_{\text{cond}}$ tetap memperhatikan beda tekanan minimum yang dibutuhkan TXV.</li>
-    <li>Keunggulan pasangan <em>floating head pressure</em> dengan EEV (tidak membutuhkan $\Delta p$ besar).</li>
-    <li>Pengaturan kecepatan kipas kondensor atau <em>cooling tower</em>.</li>
-  </ul>
-  <h4>Definisi &amp; notasi</h4>
-  <p>Memanfaatkan udara malam atau musim hujan yang lebih sejuk untuk menurunkan tekanan kondensor dapat memangkas konsumsi daya kompresor secara nyata tanpa menambah beban ruang.</p>
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Perkiraan penghematan: setiap penurunan $T_{\text{cond}}$ sebesar 1 K menghemat daya kompresor sekitar 2–3 persen.</p>
-  <h4>Contoh &amp; latihan</h4>
-  <p>Jika suhu kondensasi rata-rata malam hari turun 5 K dari 42 °C ke 37 °C, daya kompresor <em>chiller</em> 100 kW dapat turun sekitar 10–15 kW selama jam sejuk. Latihan: komponen apa yang paling rawan kehilangan kapasitas bila tekanan kondensasi turun terlalu rendah? Jawaban: katup ekspansi TXV mekanik akibat berkurangnya $\Delta p$.</p>
-  <h4>Batas Cakupan</h4>
-  <p>Tidak membahas kontrol kipas kondensor EC (<em>electronically commutated</em>).</p>
-  <h4>Keterkaitan</h4>
-  <p>Menerapkan langsung hasil analisis Bab 3.D. [Rujukan: ASHRAE (2021)]</p>
-  <h4>Kesalahan umum</h4>
-  <p>Membiarkan tekanan kondensasi turun drastis di bawah batas minimum tanpa EEV sehingga evaporator kekurangan cairan.</p>
-</details>
-<details>
-<summary><h3>E. Stabilitas Siklus dan Pencegahan Short-Cycling</h3></summary>
-  <p><strong>Catatan:</strong> Cakupan subbab 13.E: Menguraikan penyebab dan solusi siklus hidup-mati terlalu cepat (<em>short-cycling</em>) yang memperpendek umur kompresor dan kontaktor. Batas: Tidak membahas pemodelan dinamika kontrol PID termostatik.</p>
-  <p><strong>Brief:</strong></p>
-  <h4>Tujuan</h4>
-  <p>Menguraikan penyebab dan solusi siklus hidup-mati terlalu cepat (<em>short-cycling</em>) yang memperpendek umur kompresor dan kontaktor.</p>
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Penyebab umum: unit terlalu besar (<em>oversized</em>), termostat <em>deadband</em> sempit, atau aliran udara terhalang.</li>
-    <li>Dampak mekanis: arus <em>start</em> tinggi memanaskan lilitan motor dan merusak kontak listrik.</li>
-    <li>Pengaturan <em>deadband</em> (histeresis) termostat dan <em>minimum off-time</em> (3–5 menit).</li>
-    <li>Penggunaan <em>buffer tank</em> air dingin kecil pada <em>chiller</em> bervolume air rendah.</li>
-  </ul>
-  <h4>Definisi &amp; notasi</h4>
-  <p><em>Short-cycling</em> memaksa kompresor sering mulai dari kondisi diam sebelum efisiensi minyak dan tekanan sistem stabil, membuang energi sekaligus meningkatkan keausan mekanik.</p>
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Interval waktu siklus total: $t_{\text{siklus}} = t_{\text{on}} + t_{\text{off}}$; disarankan tidak melebihi ~6 siklus/jam pada unit besar.</p>
-  <h4>Contoh &amp; latihan</h4>
-  <p>Pada <em>chiller</em> 50 kW dengan volume air pipa sangat kecil, menambahkan tangki penyangga (<em>buffer tank</em>) 500 liter memperpanjang waktu jalan kompresor dari 2 menit menjadi &gt;10 menit. Latihan: hitung kenaikan suhu air 500 kg ($c_p = 4{,}18\text{ kJ/(kg}\cdot\text{K)}$) dalam 5 menit jika beban masuk 10 kW. Jawaban: $\Delta T = (10 \times 300)/(500 \times 4{,}18) \approx 1{,}44\text{ K}$.</p>
-  <h4>Batas Cakupan</h4>
-  <p>Tidak membahas pemodelan dinamika kontrol PID termostatik.</p>
-  <h4>Keterkaitan</h4>
-  <p>Mengarah ke praktik pemeliharaan keandalan Bab 17. [Rujukan: Stoecker & Jones (1982), Bab 15; ASHRAE (2021)]</p>
-  <h4>Kesalahan umum</h4>
-  <p>Memilih kapasitas unit pendingin 2 kali lebih besar dari beban puncak untuk 'aman' sehingga unit terus mengalami <em>short-cycling</em>.</p>
-</details>
-</details>
-<details>
-<summary><h2>Bab 14: Komponen Bantu, Perpipaan, dan Manajemen Oli</h2></summary>
-<p><strong>Catatan:</strong> Bab 14 mencakup 5 subbab (A s.d. E) dengan fokus pada Komponen Bantu, Perpipaan, dan Manajemen Oli: Menjelaskan fungsi komponen pelindung utama di dalam sirkuit refrigerasi untuk menjaga kemurnian fluida dan keselamatan kompresor hingga Menyusun prosedur dasar instalasi bersih sebelum sistem dinyalakan untuk pertama kalinya (<em>commissioning</em>).</p>
-<details>
-<summary><h3>A. Filter-Drier, Sight Glass, dan Akumulator Hisap</h3></summary>
-  <p><strong>Catatan:</strong> Cakupan subbab 14.A: Menjelaskan fungsi komponen pelindung utama di dalam sirkuit refrigerasi untuk menjaga kemurnian fluida dan keselamatan kompresor. Batas: Tidak membahas standar kimia <em>molecular sieve</em> pengering.</p>
-  <p><strong>Brief:</strong></p>
-  <h4>Tujuan</h4>
-  <p>Menjelaskan fungsi komponen pelindung utama di dalam sirkuit refrigerasi untuk menjaga kemurnian fluida dan keselamatan kompresor.</p>
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li><em>Filter-drier</em> di pipa cairan: menyaring partikel logam dan menyerap kelembapan air (<em>desiccant</em>).</li>
-    <li><em>Sight glass</em> dengan indikator kelembapan warna (hijau kering, kuning basah).</li>
-    <li><em>Suction line accumulator</em>: menahan cairan agar tidak masuk ke kompresor.</li>
-    <li><em>Oil separator</em>: menangkap oli kabut dari gas buang dan mengembalikannya ke karter kompresor.</li>
-  </ul>
-  <h4>Definisi &amp; notasi</h4>
-  <p>Air terlarut di dalam refrigeran dapat membeku di katup ekspansi, membentuk asam korosif bersama oli POE, dan menyebabkan kegagalan isolasi motor (<em>acid burnout</em>).</p>
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Indikator <em>sight glass</em> hanya akurat untuk mendeteksi gelembung cairan pada kondisi beban tunak stabil.</p>
-  <h4>Contoh &amp; latihan</h4>
-  <p>Setelah perbaikan kebocoran atau penggantian kompresor terbakar, <em>filter-drier</em> wajib selalu diganti baru (dan memakai tipe <em>burnout</em> bila ada asam). Latihan: sebutkan perbedaan fungsi <em>liquid receiver</em> dan <em>suction accumulator</em>. Jawaban: <em>receiver</em> menyimpan cairan berlebih di sisi tekanan tinggi, sedangkan <em>accumulator</em> mencegah cairan masuk kompresor di sisi tekanan rendah.</p>
-  <h4>Batas Cakupan</h4>
-  <p>Tidak membahas standar kimia <em>molecular sieve</em> pengering.</p>
-  <h4>Keterkaitan</h4>
-  <p>Melengkapi pemahaman empat komponen utama Bab 5–7. [Rujukan: Stoecker & Jones (1982), Bab 14]</p>
-  <h4>Kesalahan umum</h4>
-  <p>Memasang <em>filter-drier</em> terbalik arah panah alirannya sehingga kotoran yang tertahan dapat lepas kembali saat tekanan berubah.</p>
-</details>
-<details>
-<summary><h3>B. Perpipaan Refrigeran dan Kecepatan Aliran Pengembali Oli</h3></summary>
-  <p><strong>Catatan:</strong> Cakupan subbab 14.B: Menjelaskan prinsip kemiringan pipa dan ukuran diameter pipa vertikal (<em>riser</em>) agar oli pelumas selalu kembali lancar ke kompresor. Batas: Tidak menyajikan tabel ukuran pipa tembaga ASHRAE lengkap.</p>
-  <p><strong>Brief:</strong></p>
-  <h4>Tujuan</h4>
-  <p>Menjelaskan prinsip kemiringan pipa dan ukuran diameter pipa vertikal (<em>riser</em>) agar oli pelumas selalu kembali lancar ke kompresor.</p>
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Kemiringan pipa horizontal searah aliran gas menuju kompresor (~1 cm per 1–2 m).</li>
-    <li>Kecepatan gas minimum di <em>suction riser</em> vertikal agar oli terangkat naik melawan gravitasi.</li>
-    <li>Pemasangan perangkap oli (<em>oil trap / U-trap</em>) di dasar pipa hisap vertikal panjang.</li>
-    <li>Sistem <em>double suction riser</em> untuk beban yang berubah lebar.</li>
-  </ul>
-  <h4>Definisi &amp; notasi</h4>
-  <p>Oli pelumas tidak menguap di evaporator seperti refrigeran; oli harus diseret secara mekanis oleh kecepatan gas uap di pipa hisap kembali ke kompresor.</p>
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Aturan praktis: rugi tekanan pipa cairan dan hisap dijaga setara $\Delta T_{\text{sat}} \le 1\text{ K}$ (tanpa membuat pipa terlalu besar hingga kecepatan pengembalian oli gagal).</p>
-  <h4>Contoh &amp; latihan</h4>
-  <p>Jika pipa hisap vertikal dibuat terlalu lebar demi memangkas rugi gesekan, kecepatan gas turun pada beban parsial sehingga oli menumpuk di evaporator dan kompresor kekurangan pelumasan (<em>oil starvation</em>). Latihan: mengapa <em>P-trap</em> dipasang di dasar <em>suction riser</em>? Jawaban: membantu mengumpulkan oli agar terpercik dan terbawa naik oleh kecepatan gas.</p>
-  <h4>Batas Cakupan</h4>
-  <p>Tidak menyajikan tabel ukuran pipa tembaga ASHRAE lengkap.</p>
-  <h4>Keterkaitan</h4>
-  <p>Langsung menjelaskan dampak rugi tekanan pipa dari Bab 4.E. [Rujukan: ASHRAE (2021); Stoecker & Jones (1982), Bab 14]</p>
-  <h4>Kesalahan umum</h4>
-  <p>Memasang pipa hisap menanjak tanpa perangkap oli pada instalasi unit <em>outdoor</em> jauh di atas <em>indoor</em>.</p>
-</details>
-<details>
-<summary><h3>C. Insulasi Pipa dan Pencegahan Kondensasi Permukaan</h3></summary>
-  <p><strong>Catatan:</strong> Cakupan subbab 14.C: Menjelaskan tujuan mengisolasi pipa hisap dingin serta cara menentukan ketebalan insulasi agar tidak terjadi pengembunan air di permukaan luar pipa. Batas: Tidak membahas perhitungan konduksi radial silinder multilayer penuh.</p>
-  <p><strong>Brief:</strong></p>
-  <h4>Tujuan</h4>
-  <p>Menjelaskan tujuan mengisolasi pipa hisap dingin serta cara menentukan ketebalan insulasi agar tidak terjadi pengembunan air di permukaan luar pipa.</p>
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Fungsi ganda insulasi: menekan <em>unwanted superheat</em> dan mencegah tetesan air kondensasi (<em>sweating</em>).</li>
-    <li>Pemilihan material sel tertutup (<em>closed-cell elastomeric foam</em>).</li>
-    <li>Pentingnya penutup uap (<em>vapor barrier</em>) dan lem sambungan rapat.</li>
-    <li>Mengapa pipa buang panas kompresor umumnya tidak diisolasi (kecuali perlindungan sentuh).</li>
-  </ul>
-  <h4>Definisi &amp; notasi</h4>
-  <p>Permukaan luar insulasi harus selalu bersuhu sedikit di atas suhu titik embun (<em>dew point</em>) udara sekitar agar uap air ruangan tidak mengembun dan membasahi plafon.</p>
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Ketebalan insulasi ditentukan oleh selisih suhu pipa terhadap udara, konduktivitas termal insulasi ($k$), dan kelembapan relatif (RH) ruang.</p>
-  <h4>Contoh &amp; latihan</h4>
-  <p>Pada iklim tropis Indonesia ($T = 30\text{ }^\circ\text{C}$, RH = 80%, titik embun $\approx 26\text{ }^\circ\text{C}$), pipa hisap bersuhu $5\text{ }^\circ\text{C}$ wajib memakai insulasi sel tertutup tebal minimal 19–25 mm dengan sambungan tertutup rapat. Latihan: mengapa insulasi terbuka pori tidak cocok untuk pipa dingin? Jawaban: uap air menembus masuk, mengembun di dalam, dan merusak nilai isolasi termal.</p>
-  <h4>Batas Cakupan</h4>
-  <p>Tidak membahas perhitungan konduksi radial silinder multilayer penuh.</p>
-  <h4>Keterkaitan</h4>
-  <p>Mencegah pemborosan kapasitas dari <em>unwanted superheat</em> Bab 4.C. [Rujukan: ASHRAE (2021)]</p>
-  <h4>Kesalahan umum</h4>
-  <p>Membiarkan celah sambungan insulasi tanpa lem sehingga air menetes kontinu dan menimbulkan korosi di bawah insulasi.</p>
-</details>
-<details>
-<summary><h3>D. Liquid Receiver dan Ruang Ekspansi Muatan</h3></summary>
-  <p><strong>Catatan:</strong> Cakupan subbab 14.D: Menjelaskan fungsi tangki penampung cairan (<em>liquid receiver</em>) untuk menampung variasi muatan sistem dan memfasilitasi operasi <em>pump-down</em>. Batas: Tidak membahas regulasi sertifikasi bejana tekan nasional.</p>
-  <p><strong>Brief:</strong></p>
-  <h4>Tujuan</h4>
-  <p>Menjelaskan fungsi tangki penampung cairan (<em>liquid receiver</em>) untuk menampung variasi muatan sistem dan memfasilitasi operasi <em>pump-down</em>.</p>
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Menjaga pasokan cairan murni stabil ke katup ekspansi di segala kondisi beban.</li>
-    <li>Kapasitas keamanan: tidak boleh terisi 100 persen penuh cairan pada suhu ruang maksimum.</li>
-    <li>Pemasangan katup pengaman (<em>PRV</em>) dan katup servis isolasi.</li>
-    <li>Mengapa <em>receiver</em> biasanya tidak dibutuhkan pada sistem ber-pipa kapiler kecil.</li>
-  </ul>
-  <h4>Definisi &amp; notasi</h4>
-  <p>Cairan refrigeran memuai tajam saat suhu naik; tangki <em>receiver</em> selalu disisakan ruang uap bebas (minimal ~20 persen) untuk mencegah lonjakan tekanan hidrostatik yang dapat meledakkan tangki.</p>
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Kapasitas desain umum <em>receiver</em>: minimal 80 persen total muatan sistem pada batas volume pengisian aman.</p>
-  <h4>Contoh &amp; latihan</h4>
-  <p>Untuk sistem dengan muatan total 100 kg refrigeran ($\rho_l = 1200\text{ kg/m}^3$, volume cair $83{,}3\text{ L}$), ukuran <em>receiver</em> minimum yang aman terhadap batas pengisian 80% adalah $83{,}3 / 0{,}80 \approx 104\text{ L}$. Latihan: berapa batas pengisian maksimum tangki 150 L tersebut? Jawaban: $120\text{ L}$ cairan.</p>
-  <h4>Batas Cakupan</h4>
-  <p>Tidak membahas regulasi sertifikasi bejana tekan nasional.</p>
-  <h4>Keterkaitan</h4>
-  <p>Menopang operasi <em>pump-down</em> pada Subbab 11.D. [Rujukan: Stoecker & Jones (1982), Bab 14]</p>
-  <h4>Kesalahan umum</h4>
-  <p>Mengisi penuh 100 persen tangki <em>receiver</em> dengan cairan saat servis sehingga tidak ada ruang ekspansi termal.</p>
-</details>
-<details>
-<summary><h3>E. Evakuasi Vakum, Uji Kebocoran, dan Pengisian Refrigeran</h3></summary>
-  <p><strong>Catatan:</strong> Cakupan subbab 14.E: Menyusun prosedur dasar instalasi bersih sebelum sistem dinyalakan untuk pertama kalinya (<em>commissioning</em>). Batas: Hanya mencakup garis besar prosedur; praktik keselamatan refrigeran mudah terbakar dibahas di Buku 50.</p>
-  <p><strong>Brief:</strong></p>
-  <h4>Tujuan</h4>
-  <p>Menyusun prosedur dasar instalasi bersih sebelum sistem dinyalakan untuk pertama kalinya (<em>commissioning</em>).</p>
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Langkah 1: Uji tekan kebocoran memakai nitrogen kering (bukan oksigen!).</li>
-    <li>Langkah 2: Evakuasi vakum dalam (target $\le 500\text{ micron}$) untuk membuang udara dan uap air.</li>
-    <li>Langkah 3: Uji tahan vakum (<em>decay test</em>) memastikan tidak ada kebocoran mikro.</li>
-    <li>Langkah 4: Pengisian refrigeran terukur menggunakan timbangan digital (cairan untuk campuran blend).</li>
-  </ul>
-  <h4>Definisi &amp; notasi</h4>
-  <p>Udara adalah gas tak terkondensasi (<em>non-condensable gas</em>) yang akan menumpuk di kondensor, menaikkan tekanan buang secara permanen, dan memboroskan daya listrik kompresor.</p>
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Konversi satuan vakum: $$500\text{ micron} = 0{,}5\text{ mmHg} \approx 66{,}7\text{ Pa (absolut)}$$</p>
-  <h4>Contoh &amp; latihan</h4>
-  <p>Pada tekanan vakum 500 micron, air mendidih pada suhu di bawah $0\text{ }^\circ\text{C}$ sehingga seluruh kelembapan sisa di pipa menguap dan terbuang oleh pompa vakum. Latihan: mengapa oksigen terkompresi dilarang keras dipakai untuk uji kebocoran? Jawaban: berisiko meledak hebat saat bereaksi dengan oli kompresor.</p>
-  <h4>Batas Cakupan</h4>
-  <p>Hanya mencakup garis besar prosedur; praktik keselamatan refrigeran mudah terbakar dibahas di Buku 50.</p>
-  <h4>Keterkaitan</h4>
-  <p>Menentukan keberhasilan operasi awal dan mencegah masalah Bab 17. [Rujukan: ASHRAE (2021); Stoecker & Jones (1982)]</p>
-  <h4>Kesalahan umum</h4>
-  <p>Melakukan <em>purging</em> singkat memakai refrigeran alih-alih evakuasi pompa vakum sehingga udara dan air tetap tertinggal.</p>
-</details>
-</details>
-<details>
-<summary><h2>Bab 15: Analisis Eksergi dan Optimalisasi Siklus</h2></summary>
-<p><strong>Catatan:</strong> Bab 15 mencakup 5 subbab (A s.d. E) dengan fokus pada Analisis Eksergi dan Optimalisasi Siklus: Memperkenalkan konsep eksergi (energi berguna maksimum) untuk melokalisasi komponen mana dalam siklus pendingin yang paling banyak membuang potensi efisiensi hingga Menyusun alur kerja 5 langkah untuk mengaudit sistem refrigerasi eksisting memakai analisis energi dan eksergi.</p>
-<details>
-<summary><h3>A. Pengertian Eksergi dan Penghancuran Eksergi</h3></summary>
-  <p><strong>Catatan:</strong> Cakupan subbab 15.A: Memperkenalkan konsep eksergi (energi berguna maksimum) untuk melokalisasi komponen mana dalam siklus pendingin yang paling banyak membuang potensi efisiensi. Batas: Tidak menurunkan persamaan eksergi kimiawi.</p>
-  <p><strong>Brief:</strong></p>
-  <h4>Tujuan</h4>
-  <p>Memperkenalkan konsep eksergi (energi berguna maksimum) untuk melokalisasi komponen mana dalam siklus pendingin yang paling banyak membuang potensi efisiensi.</p>
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Perbedaan neraca energi (kekal) dan neraca eksergi (selalu berkurang akibat ireversibilitas).</li>
-    <li>Hubungan penghancuran eksergi dengan pembangkitan entropi: $\dot{X}_{\text{dest}} = T_0 \dot{S}_{\text{gen}}$.</li>
-    <li>Mengidentifikasi urutan ireversibilitas komponen: kompresor, katup ekspansi, kondensor, evaporator.</li>
-    <li>Penggunaan suhu lingkungan referensi ($T_0$).</li>
-  </ul>
-  <h4>Definisi &amp; notasi</h4>
-  <p>Analisis energi (COP) hanya memberi tahu <em>seberapa baik</em> keseluruhan sistem bekerja, sedangkan analisis eksergi menunjukkan <em>di komponen mana</em> perbaikan paling berdampak.</p>
-  <h4>Rumus &amp; prosedur</h4>
-  <p>$$\dot{X}_{\text{dest}} = T_0 \dot{S}_{\text{gen}} = T_0 \dot{m} \left(\sum s_{\text{out}} - \sum s_{\text{in}} - \frac{q}{T_b}\right)$$</p>
-  <h4>Contoh &amp; latihan</h4>
-  <p>Jika pembangkitan entropi total sebuah katup ekspansi adalah $\dot{S}_{\text{gen}} = 0{,}015\text{ kW/K}$ pada suhu lingkungan $T_0 = 300\text{ K}$, maka penghancuran eksergi adalah $\dot{X}_{\text{dest}} = 300 \times 0{,}015 = 4{,}5\text{ kW}$ (setara tambahan kerja kompresor). Latihan: berapa $\dot{X}_{\text{dest}}$ jika suhu lingkungan $310\text{ K}$? Jawaban: $4{,}65\text{ kW}$.</p>
-  <h4>Batas Cakupan</h4>
-  <p>Tidak menurunkan persamaan eksergi kimiawi.</p>
-  <h4>Keterkaitan</h4>
-  <p>Memperdalam indikator efisiensi hukum kedua dari Bab 1.E. [Rujukan: Cengel dkk. (2019), Bab 8 & 11]</p>
-  <h4>Kesalahan umum</h4>
-  <p>Mengira komponen ber-rugi kalor kecil pasti bebas ireversibilitas, padahal katup ekspansi adiabatik justru memiliki penghancuran eksergi besar.</p>
-</details>
-<details>
-<summary><h3>B. Penghancuran Eksergi pada Empat Komponen Utama</h3></summary>
-  <p><strong>Catatan:</strong> Cakupan subbab 15.B: Menghitung dan membandingkan porsi penghancuran eksergi di kompresor, katup ekspansi, kondensor, dan evaporator pada satu siklus nyata. Batas: Tidak membahas <em>thermoeconomic optimization</em> biaya per kW eksergi.</p>
-  <p><strong>Brief:</strong></p>
-  <h4>Tujuan</h4>
-  <p>Menghitung dan membandingkan porsi penghancuran eksergi di kompresor, katup ekspansi, kondensor, dan evaporator pada satu siklus nyata.</p>
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Kompresor: rugi gesekan internal gas dan ketidaksempurnaan mekanik.</li>
-    <li>Katup ekspansi: ekspansi isentalpik bebas tanpa menghasilkan kerja.</li>
-    <li>Kondensor dan evaporator: perpindahan kalor melintasi selisih suhu hingga ($\Delta T$).</li>
-    <li>Langkah prioritas perbaikan: menaikkan $\eta_s$ kompresor dan memperkecil $\Delta T$ penukar panas.</li>
-  </ul>
-  <h4>Definisi &amp; notasi</h4>
-  <p>Persamaan Gouy–Stodola menegaskan bahwa seluruh potensi penghematan kerja kompresor berasal dari menekan pembangkitan entropi di keempat komponen secara proporsional.</p>
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Total daya listrik yang dibutuhkan = daya minimum Carnot + jumlah penghancuran eksergi seluruh komponen.</p>
-  <h4>Contoh &amp; latihan</h4>
-  <p>Pada siklus kompresi uap tipikal, kompresor dan katup ekspansi sering menyumbang 50–70 persen dari total penghancuran eksergi, sedangkan sisa 30–50 persen berasal dari selisih suhu kondensor dan evaporator. Latihan: komponen mana yang dapat dikurangi ireversibilitasnya dengan memperbesar luas penukar panas? Jawaban: kondensor dan evaporator.</p>
-  <h4>Batas Cakupan</h4>
-  <p>Tidak membahas <em>thermoeconomic optimization</em> biaya per kW eksergi.</p>
-  <h4>Keterkaitan</h4>
-  <p>Menjadi dasar evaluasi nilai tambah <em>subcooling</em> dan <em>intercooling</em>. [Rujukan: Cengel dkk. (2019), Bab 11.4]</p>
-  <h4>Kesalahan umum</h4>
-  <p>Mengecilkan ukuran kondensor untuk menghemat modal awal padahal justru melipatgandakan penghancuran eksergi seumur hidup.</p>
-</details>
-<details>
-<summary><h3>C. Dampak Beda Suhu Pendekatan (Approach Temperature)</h3></summary>
-  <p><strong>Catatan:</strong> Cakupan subbab 15.C: Menunjukkan secara kuantitatif hubungan antara ukuran fisik penukar panas, selisih suhu pendekatan, dan efisiensi siklus. Batas: Tidak membahas pemodelan optimasi numerik kurva biaya penukar panas.</p>
-  <p><strong>Brief:</strong></p>
-  <h4>Tujuan</h4>
-  <p>Menunjukkan secara kuantitatif hubungan antara ukuran fisik penukar panas, selisih suhu pendekatan, dan efisiensi siklus.</p>
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Definisi <em>approach temperature</em> pada evaporator dan kondensor air.</li>
-    <li>Pertukaran biaya: memperkecil <em>approach</em> dari 5 K menjadi 2 K membutuhkan penukar panas jauh lebih luas.</li>
-    <li>Keuntungan efisiensi jangka panjang pada gedung berjam operasi tinggi.</li>
-    <li>Titik optimum biaya total (investasi + listrik).</li>
-  </ul>
-  <h4>Definisi &amp; notasi</h4>
-  <p>Setiap penyempitan beda suhu <em>approach</em> sebesar 1 K pada evaporator atau kondensor menggeser siklus lebih dekat ke persegi Carnot ideal dan langsung memangkas kerja kompresor.</p>
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Aturan praktis: penghematan energi gabungan dari <em>approach</em> lebih ketat sering mencapai 2–3 persen per derajat kelvin.</p>
-  <h4>Contoh &amp; latihan</h4>
-  <p>Menurunkan <em>approach</em> kondensor dari 6 K menjadi 2 K menaikkan luas dan harga kondensor, namun pada <em>chiller</em> rumah sakit yang berjalan 8000 jam/tahun penghematan listrik sering mengembalikan biaya tambahan dalam 2–3 tahun. Latihan: apa dampak <em>fouling</em> kotoran terhadap <em>approach temperature</em>? Jawaban: memperlebar <em>approach</em> sehingga COP turun.</p>
-  <h4>Batas Cakupan</h4>
-  <p>Tidak membahas pemodelan optimasi numerik kurva biaya penukar panas.</p>
-  <h4>Keterkaitan</h4>
-  <p>Menghubungkan teori LMTD Bab 6.A dengan keekonomian Bab 16. [Rujukan: Stoecker & Jones (1982), Bab 12–13]</p>
-  <h4>Kesalahan umum</h4>
-  <p>Mengorbankan luas penukar panas demi harga beli awal paling murah pada sistem industri 24 jam.</p>
-</details>
-<details>
-<summary><h3>D. Perbandingan Kinerja Antar-Arsitektur Siklus</h3></summary>
-  <p><strong>Catatan:</strong> Cakupan subbab 15.D: Menyusun perbandingan terpadu efisiensi hukum kedua ($\eta_{\text{II}}$) dari siklus tunggal, SLHX, dua tingkat, hingga kaskade. Batas: Hanya mencakup perbandingan siklus kompresi uap mekanis.</p>
-  <p><strong>Brief:</strong></p>
-  <h4>Tujuan</h4>
-  <p>Menyusun perbandingan terpadu efisiensi hukum kedua ($\eta_{\text{II}}$) dari siklus tunggal, SLHX, dua tingkat, hingga kaskade.</p>
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Siklus tunggal sederhana: praktis dan murah untuk beda suhu sedang.</li>
-    <li>Siklus dengan SLHX: peningkatan tipis pada refrigeran sesuai.</li>
-    <li>Dua tingkat + <em>intercooler</em>: efisiensi tinggi untuk suhu beku dalam.</li>
-    <li>Kaskade: solusi wajib pada suhu sangat rendah di bawah $-45\text{ }^\circ\text{C}$.</li>
-  </ul>
-  <h4>Definisi &amp; notasi</h4>
-  <p>Tidak ada satu arsitektur siklus yang terbaik di segala kondisi suhu; pilihan terbaik meminimalkan biaya siklus hidup (LCC) sembari menjaga suhu buang kompresor tetap aman.</p>
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Kriteria pemilihan arsitektur mempertimbangkan rasio tekanan $r_p$, suhu buang $T_2$, kapasitas $\dot{Q}_L$, dan jam operasi tahunan.</p>
-  <h4>Contoh &amp; latihan</h4>
-  <p>Pada beda suhu 35 K (<em>air conditioning</em>), siklus tunggal ber-inverter sudah sangat optimal; pada beda suhu 70 K (<em>blast freezer</em>), siklus dua tingkat ber-<em>flash chamber</em> unggul jauh secara efisiensi dan keandalan. Latihan: sebutkan satu keunggulan siklus kaskade dibanding dua tingkat. Jawaban: dapat memakai dua refrigeran berbeda sesuai rentang tekanan terbaik masing-masing.</p>
-  <h4>Batas Cakupan</h4>
-  <p>Hanya mencakup perbandingan siklus kompresi uap mekanis.</p>
-  <h4>Keterkaitan</h4>
-  <p>Menyintesis keseluruhan Bab 3, 4, 8, 9, dan 10. [Rujukan: Cengel dkk. (2019), Bab 11.3–11.6]</p>
-  <h4>Kesalahan umum</h4>
-  <p>Menerapkan arsitektur rumit berbiaya tinggi untuk aplikasi kecil berjam operasi singkat.</p>
-</details>
-<details>
-<summary><h3>E. Ringkasan Langkah Analisis Eksergi Praktis</h3></summary>
-  <p><strong>Catatan:</strong> Cakupan subbab 15.E: Menyusun alur kerja 5 langkah untuk mengaudit sistem refrigerasi eksisting memakai analisis energi dan eksergi. Batas: Tidak menggantikan jasa audit energi bersertifikat.</p>
-  <p><strong>Brief:</strong></p>
-  <h4>Tujuan</h4>
-  <p>Menyusun alur kerja 5 langkah untuk mengaudit sistem refrigerasi eksisting memakai analisis energi dan eksergi.</p>
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Langkah 1: Ukur $p_1, T_1, p_2, T_2, p_3, T_3$ dan daya listrik aktual.</li>
-    <li>Langkah 2: Hitung sifat termodinamika ($h, s$) dari satu datum tunggal.</li>
-    <li>Langkah 3: Hitung laju massa $\dot{m}$, $\dot{Q}_L$, dan $\text{COP}_{\text{aktual}}$.</li>
-    <li>Langkah 4: Hitung $\dot{X}_{\text{dest}}$ tiap komponen dan prioritaskan perbaikan terbesar.</li>
-  </ul>
-  <h4>Definisi &amp; notasi</h4>
-  <p>Audit energi-eksergi berfokus pada perbedaan nyata antara data pengukuran lapangan dan kinerja desain awal untuk memprioritaskan tindakan korektif.</p>
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Persentase kontribusi penghancuran eksergi komponen ke-$i$: $$y_i = \frac{\dot{X}_{\text{dest},i}}{\dot{X}_{\text{dest,total}}} \times 100\%$$</p>
-  <h4>Contoh &amp; latihan</h4>
-  <p>Jika total penghancuran eksergi 20 kW dan kompresor menyumbang 9 kW, maka $y_{\text{komp}} = 9/20 \times 100\% = 45\%$, menandakan perbaikan/penggantian kompresor memberi dampak efisiensi terbesar. Latihan: komponen dengan $y_i = 5\%$ sebaiknya menjadi prioritas utama atau terakhir? Jawaban: terakhir.</p>
-  <h4>Batas Cakupan</h4>
-  <p>Tidak menggantikan jasa audit energi bersertifikat.</p>
-  <h4>Keterkaitan</h4>
-  <p>Mengarah langsung ke analisis ekonomi dan diagnosis lapangan Bab 16–17. [Rujukan: Cengel dkk. (2019), Bab 8]</p>
-  <h4>Kesalahan umum</h4>
-  <p>Mengukur suhu permukaan pipa tanpa insulasi atau kalibrasi sehingga hasil perhitungan entalpi tidak akurat.</p>
-</details>
-</details>
-<details>
-<summary><h2>Bab 16: Keekonomian, Biaya Siklus Hidup (LCC), dan Pemilihan Sistem</h2></summary>
-<p><strong>Catatan:</strong> Bab 16 mencakup 5 subbab (A s.d. E) dengan fokus pada Keekonomian, Biaya Siklus Hidup (LCC), dan Pemilihan Sistem: Memecah total biaya kepemilikan sistem refrigerasi selama 15–20 tahun menjadi investasi awal, konsumsi listrik, dan pemeliharaan hingga Menyediakan panduan ringkas pemilihan teknologi pendingin mulai dari kulkas, AC split, VRF, <em>cold storage</em>, hingga <em>chiller</em> sentrifugal.</p>
-<details>
-<summary><h3>A. Struktur Biaya Siklus Hidup (Life-Cycle Cost)</h3></summary>
-  <p><strong>Catatan:</strong> Cakupan subbab 16.A: Memecah total biaya kepemilikan sistem refrigerasi selama 15–20 tahun menjadi investasi awal, konsumsi listrik, dan pemeliharaan. Batas: Contoh mengabaikan tingkat diskonto dan eskalasi tarif listrik.</p>
-  <p><strong>Brief:</strong></p>
-  <h4>Tujuan</h4>
-  <p>Memecah total biaya kepemilikan sistem refrigerasi selama 15–20 tahun menjadi investasi awal, konsumsi listrik, dan pemeliharaan.</p>
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pada sistem pendingin komersial, biaya listrik seumur hidup sering mencapai 70–85 persen dari LCC.</li>
-    <li>Porsi investasi awal (pembelian unit dan instalasi) umumnya hanya 10–20 persen.</li>
-    <li>Biaya perawatan rutin, penggantian filter, dan perbaikan kebocoran.</li>
-    <li>Mengapa mengejar harga beli termurah justru sering paling mahal secara total.</li>
-  </ul>
-  <h4>Definisi &amp; notasi</h4>
-  <p>Keputusan pembelian mesin refrigerasi yang bijak menilai nilai sekarang bersih seluruh biaya selama umur teknis, bukan hanya harga faktur pembelian.</p>
-  <h4>Rumus &amp; prosedur</h4>
-  <p>$$\text{LCC} = \text{CAPEX} + \sum_{t=1}^{n} \frac{E_{\text{thn}} \cdot c_e + \text{OM}_t}{(1+r)^t}$$</p>
-  <h4>Contoh &amp; latihan</h4>
-  <p>Sistem A seharga Rp100 juta menarik listrik Rp60 juta/tahun, sedangkan Sistem B ber-inverter seharga Rp130 juta hanya menarik listrik Rp45 juta/tahun (hemat Rp15 juta/tahun). Secara sederhana, selisih harga Rp30 juta sudah terbayar dalam 2 tahun operasi. Latihan: berapa penghematan kasar setelah 10 tahun? Jawaban: Rp120 juta.</p>
-  <h4>Batas Cakupan</h4>
-  <p>Contoh mengabaikan tingkat diskonto dan eskalasi tarif listrik.</p>
-  <h4>Keterkaitan</h4>
-  <p>Melengkapi alasan ekonomis penggunaan VSD dan penukar panas efisien. [Rujukan: ASHRAE (2021)]</p>
-  <h4>Kesalahan umum</h4>
-  <p>Memilih unit <em>chiller</em> atau <em>cold room</em> ber-COP rendah semata demi menekan anggaran belanja modal awal.</p>
-</details>
-<details>
-<summary><h3>B. Menghitung Konsumsi Listrik Tahunan dari Beban Parsial</h3></summary>
-  <p><strong>Catatan:</strong> Cakupan subbab 16.B: Menunjukkan cara mengestimasi biaya listrik tahunan sistem pendingin berdasarkan profil jam beban dan indeks efisiensi musiman. Batas: Tidak menyusun simulasi energi gedung per jam (8760 jam).</p>
-  <p><strong>Brief:</strong></p>
-  <h4>Tujuan</h4>
-  <p>Menunjukkan cara mengestimasi biaya listrik tahunan sistem pendingin berdasarkan profil jam beban dan indeks efisiensi musiman.</p>
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pemakaian jam operasi ekuivalen beban penuh (EFLH).</li>
-    <li>Perbedaan estimasi kasar berbasis COP beban penuh vs COP musiman (IPLV/CSPF).</li>
-    <li>Dampak iklim tropis Indonesia yang memiliki beban pendinginan tinggi sepanjang tahun.</li>
-    <li>Konversi langsung kW listrik ke biaya rupiah per tahun.</li>
-  </ul>
-  <h4>Definisi &amp; notasi</h4>
-  <p>Estimasi biaya listrik tahunan jauh lebih akurat bila menggunakan efisiensi beban parsial rata-rata (IPLV/CSPF) daripada sekadar efisiensi beban puncak penuh.</p>
-  <h4>Rumus &amp; prosedur</h4>
-  <p>$$E_{\text{thn}} = \frac{\dot{Q}_{L,\text{maks}} \times \text{EFLH}}{\text{COP}_{\text{musiman}}}$$</p>
-  <h4>Contoh &amp; latihan</h4>
-  <p>Sebuah <em>chiller</em> 350 kW dengan EFLH = 2500 jam/tahun dan $\text{COP}_{\text{musiman}} = 4{,}5$ mengonsumsi listrik $E_{\text{thn}} = (350 \times 2500)/4{,}5 \approx 194\,444\text{ kWh/tahun}$. Latihan: jika $\text{COP}_{\text{musiman}}$ naik menjadi 5,5, berapa kWh yang dihemat? Jawaban: $\approx 35\,354\text{ kWh/tahun}$.</p>
-  <h4>Batas Cakupan</h4>
-  <p>Tidak menyusun simulasi energi gedung per jam (8760 jam).</p>
-  <h4>Keterkaitan</h4>
-  <p>Menghubungkan IPLV Bab 13.B dengan analisis finansial Bab 16.A. [Rujukan: ASHRAE (2021)]</p>
-  <h4>Kesalahan umum</h4>
-  <p>Mengalikan daya puncak kompresor langsung dengan 8760 jam penuh sehingga taksiran listrik terlalu besar.</p>
-</details>
-<details>
-<summary><h3>C. Masa Pengembalian (Payback) Upgrade Efisiensi</h3></summary>
-  <p><strong>Catatan:</strong> Cakupan subbab 16.C: Mengajarkan perhitungan sederhana <em>simple payback period</em> untuk mengevaluasi kelayakan penambahan inverter, <em>heat recovery</em>, atau penukar panas baru. Batas: Bukan analisis NPV/IRR pajak penuh.</p>
-  <p><strong>Brief:</strong></p>
-  <h4>Tujuan</h4>
-  <p>Mengajarkan perhitungan sederhana <em>simple payback period</em> untuk mengevaluasi kelayakan penambahan inverter, <em>heat recovery</em>, atau penukar panas baru.</p>
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Selisih biaya investasi tambahan ($\Delta \text{CAPEX}$).</li>
-    <li>Penghematan biaya listrik bersih tahunan ($\Delta C_{\text{thn}}$).</li>
-    <li>Ambang penerimaan industri umum (umumnya 1–4 tahun).</li>
-    <li>Keterbatasan <em>simple payback</em> (tidak menghitung arus kas setelah balik modal).</li>
-  </ul>
-  <h4>Definisi &amp; notasi</h4>
-  <p>Proyek perbaikan efisiensi (<em>retrofit</em>) dengan <em>payback</em> di bawah 3 tahun pada sistem berumur pakai 15 tahun memberikan tingkat pengembalian ekonomi sangat menarik.</p>
-  <h4>Rumus &amp; prosedur</h4>
-  <p>$$\text{SPB} = \frac{\Delta \text{CAPEX}}{\Delta C_{\text{thn}}}$$</p>
-  <h4>Contoh &amp; latihan</h4>
-  <p>Menambahkan sistem <em>heat recovery</em> seharga Rp150 juta pada <em>chiller</em> hotel menghemat gas pemanas air sebesar Rp75 juta/tahun. Maka $\text{SPB} = 150/75 = 2{,}0\text{ tahun}$. Latihan: jika tarif energi naik 20%, berapa lama <em>payback</em> barunya? Jawaban: $150/90 \approx 1{,}67\text{ tahun}$.</p>
-  <h4>Batas Cakupan</h4>
-  <p>Bukan analisis NPV/IRR pajak penuh.</p>
-  <h4>Keterkaitan</h4>
-  <p>Mendukung rekomendasi <em>retrofitting</em> Bab 17. [Rujukan: ASHRAE (2021)]</p>
-  <h4>Kesalahan umum</h4>
-  <p>Mengabaikan biaya listrik tambahan pompa atau kipas saat menghitung penghematan bersih proyek <em>retrofit</em>.</p>
-</details>
-<details>
-<summary><h3>D. Dampak Kinerja Sistem terhadap Kebocoran Refrigeran</h3></summary>
-  <p><strong>Catatan:</strong> Cakupan subbab 16.D: Menjelaskan mengapa pemeliharaan anti-bocor menghemat biaya operasional sekaligus menekan dampak lingkungan langsung (<em>direct emissions</em>). Batas: Klasifikasi ODP/GWP dan regulasi F-gas dibahas lengkap pada Blueprint Buku 50.</p>
-  <p><strong>Brief:</strong></p>
-  <h4>Tujuan</h4>
-  <p>Menjelaskan mengapa pemeliharaan anti-bocor menghemat biaya operasional sekaligus menekan dampak lingkungan langsung (<em>direct emissions</em>).</p>
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Kehilangan muatan refrigeran menurunkan kapasitas dan memaksa kompresor bekerja lebih lama.</li>
-    <li>Biaya pengisian ulang refrigeran dan tenaga kerja teknisi.</li>
-    <li>Tanggung jawab lingkungan terkait GWP (dirujuk ke Blueprint Buku 50).</li>
-    <li>Jadwal deteksi kebocoran rutin memakai <em>electronic leak detector</em>.</li>
-  </ul>
-  <h4>Definisi &amp; notasi</h4>
-  <p>Menambal kebocoran selalu lebih murah dan lebih bertanggung jawab dibandingkan sekadar menambah refrigeran berulang kali (<em>topping up</em>).</p>
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Kebocoran tahunan tipikal sistem komersial tanpa pemeliharaan baik dapat mencapai 10–20 persen muatan total.</p>
-  <h4>Contoh &amp; latihan</h4>
-  <p>Jika suatu instalasi <em>cold storage</em> bermuatan 50 kg bocor 15% per tahun, pengelola kehilangan 7,5 kg refrigeran tiap tahun ditambah pemborosan listrik akibat sistem kekurangan muatan. Latihan: mengapa mengisi ulang tanpa mencari titik bocor berbahaya bagi lingkungan? Jawaban: refrigeran ber-GWP tinggi kembali lepas ke atmosfer.</p>
-  <h4>Batas Cakupan</h4>
-  <p>Klasifikasi ODP/GWP dan regulasi F-gas dibahas lengkap pada Blueprint Buku 50.</p>
-  <h4>Keterkaitan</h4>
-  <p>Menghubungkan pemeliharaan mekanik dengan isu iklim Buku 50. [Rujukan: ASHRAE (2021); Cengel dkk. (2019)]</p>
-  <h4>Kesalahan umum</h4>
-  <p>Menutup lubang bocor sementara memakai pita perekat atau menunda perbaikan karena sistem masih terasa sedikit dingin.</p>
-</details>
-<details>
-<summary><h3>E. Daftar Periksa Pemilihan Sistem Skala Rumah Tangga hingga Industri</h3></summary>
-  <p><strong>Catatan:</strong> Cakupan subbab 16.E: Menyediakan panduan ringkas pemilihan teknologi pendingin mulai dari kulkas, AC split, VRF, <em>cold storage</em>, hingga <em>chiller</em> sentrifugal. Batas: Bukan dokumen spesifikasi tender resmi.</p>
-  <p><strong>Brief:</strong></p>
-  <h4>Tujuan</h4>
-  <p>Menyediakan panduan ringkas pemilihan teknologi pendingin mulai dari kulkas, AC split, VRF, <em>cold storage</em>, hingga <em>chiller</em> sentrifugal.</p>
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Kriteria 1: Kapasitas beban ($\dot{Q}_L$) dan profil jam kerja.</li>
-    <li>Kriteria 2: Rentang suhu ($T_{\text{evap}}$ vs $T_{\text{cond}}$) menentukan tunggal vs dua tingkat vs kaskade.</li>
-    <li>Kriteria 3: Pilihan pendinginan kondensor (udara vs air).</li>
-    <li>Kriteria 4: Ketersediaan suku cadang dan kemampuan teknisi lokal.</li>
-  </ul>
-  <h4>Definisi &amp; notasi</h4>
-  <p>Pemilihan sistem yang sukses menyeimbangkan efisiensi teknis, keamanan refrigeran, keandalan suku cadang, dan total biaya siklus hidup.</p>
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Alur keputusan berurutan: kebutuhan suhu -> kapasitas -> jenis kompresor -> metode kondensasi -> kontrol kapasitas -> komponen pengaman.</p>
-  <h4>Contoh &amp; latihan</h4>
-  <p>Untuk gudang beku ikan $-25\text{ }^\circ\text{C}$ berkapasitas 80 kW di pesisir panas, sistem dua tingkat (atau <em>screw</em> ber-<em>economizer</em>) dengan kondensor evaporatif memberi kombinasi efisiensi dan keandalan terbaik. Latihan: sistem mana yang lebih cocok untuk kantor 5 lantai dengan banyak ruangan independen, AC <em>window</em> atau VRF? Jawaban: VRF (atau <em>chiller</em> dengan FCU terpisah).</p>
-  <h4>Batas Cakupan</h4>
-  <p>Bukan dokumen spesifikasi tender resmi.</p>
-  <h4>Keterkaitan</h4>
-  <p>Menjadi rangkuman praktis sebelum masuk ke diagnosis gangguan Bab 17. [Rujukan: Stoecker & Jones (1982), Bab 11–16; ASHRAE (2021)]</p>
-  <h4>Kesalahan umum</h4>
-  <p>Menyalin desain sistem kota besar ke daerah terpencil tanpa memeriksa kesiapan teknisi dan pasokan suku cadang.</p>
-</details>
-</details>
-<details>
-<summary><h2>Bab 17: Pengukuran Lapangan, Pemeliharaan, dan Troubleshooting</h2></summary>
-<p><strong>Catatan:</strong> Bab 17 mencakup 5 subbab (A s.d. E) dengan fokus pada Pengukuran Lapangan, Pemeliharaan, dan Troubleshooting: Mengajarkan prosedur praktis teknisi mengukur tekanan <em>manifold gauge</em> dan suhu pipa untuk menghitung <em>superheat</em> dan <em>subcooling</em> aktual hingga Menguraikan prosedur keselamatan dasar teknisi menghadapi tekanan tinggi, radang dingin (<em>frostbite</em>), kebocoran gas sesak napas, dan bahaya listrik.</p>
-<details>
-<summary><h3>A. Pengukuran Superheat dan Subcooling di Lapangan</h3></summary>
-  <p><strong>Catatan:</strong> Cakupan subbab 17.A: Mengajarkan prosedur praktis teknisi mengukur tekanan <em>manifold gauge</em> dan suhu pipa untuk menghitung <em>superheat</em> dan <em>subcooling</em> aktual. Batas: Tidak membahas keselamatan penanganan refrigeran mudah terbakar.</p>
-  <p><strong>Brief:</strong></p>
-  <h4>Tujuan</h4>
-  <p>Mengajarkan prosedur praktis teknisi mengukur tekanan <em>manifold gauge</em> dan suhu pipa untuk menghitung <em>superheat</em> dan <em>subcooling</em> aktual.</p>
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pemasangan <em>manifold gauge</em> sisi rendah (hisap) dan sisi tinggi (buang/cair).</li>
-    <li>Pengukuran suhu permukaan pipa memakai termometer jepit (<em>clamp thermometer</em>) berisolasi.</li>
-    <li>Konversi tekanan ukur ke suhu jenuh menggunakan tabel PT atau aplikasi digital.</li>
-    <li>Interpretasi nilai <em>superheat</em> dan <em>subcooling</em> normal vs abnormal.</li>
-  </ul>
-  <h4>Definisi &amp; notasi</h4>
-  <p>Kombinasi nilai <em>superheat</em> dan <em>subcooling</em> adalah 'stetoskop' utama teknisi refrigerasi untuk mendiagnosis kesehatan siklus tanpa membongkar mesin.</p>
-  <h4>Rumus &amp; prosedur</h4>
-  <p>$$\Delta T_{\text{sh}} = T_{\text{pipa hisap}} - T_{\text{sat}}(p_L), \quad \Delta T_{\text{sc}} = T_{\text{sat}}(p_H) - T_{\text{pipa cair}}$$</p>
-  <h4>Contoh &amp; latihan</h4>
-  <p>Jika $T_{\text{sat}}(p_L) = 2\text{ }^\circ\text{C}$, $T_{\text{pipa hisap}} = 8\text{ }^\circ\text{C}$, $T_{\text{sat}}(p_H) = 45\text{ }^\circ\text{C}$, dan $T_{\text{pipa cair}} = 39\text{ }^\circ\text{C}$, maka $\Delta T_{\text{sh}} = 6\text{ K}$ dan $\Delta T_{\text{sc}} = 6\text{ K}$ (kondisi sehat). Latihan: bagaimana jika $\Delta T_{\text{sh}} = 18\text{ K}$ dan $\Delta T_{\text{sc}} = 1\text{ K}$? Jawaban: tanda kuat kekurangan muatan refrigeran (<em>undercharged</em>).</p>
-  <h4>Batas Cakupan</h4>
-  <p>Tidak membahas keselamatan penanganan refrigeran mudah terbakar.</p>
-  <h4>Keterkaitan</h4>
-  <p>Mengaplikasikan definisi Bab 4.C dan 4.D ke lapangan. [Rujukan: ASHRAE (2021); Stoecker & Jones (1982)]</p>
-  <h4>Kesalahan umum</h4>
-  <p>Mengukur suhu pipa menggunakan sensor inframerah pada permukaan tembaga mengilap sehingga pembacaan meleset parah.</p>
-</details>
-<details>
-<summary><h3>B. Matriks Diagnosis Gangguan Umum (Troubleshooting)</h3></summary>
-  <p><strong>Catatan:</strong> Cakupan subbab 17.B: Menyusun panduan membaca gejala tekanan rendah, tekanan tinggi, arus listrik, <em>superheat</em>, dan <em>subcooling</em> untuk lima gangguan paling sering terjadi. Batas: Hanya mencakup diagnosis siklus umum tanpa kode galat elektronik spesifik merek.</p>
-  <p><strong>Brief:</strong></p>
-  <h4>Tujuan</h4>
-  <p>Menyusun panduan membaca gejala tekanan rendah, tekanan tinggi, arus listrik, <em>superheat</em>, dan <em>subcooling</em> untuk lima gangguan paling sering terjadi.</p>
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Kurang refrigeran (<em>undercharge</em>): $p_L$ rendah, $p_H$ rendah, SH tinggi, SC rendah.</li>
-    <li>Kelebihan refrigeran (<em>overcharge</em>): $p_H$ tinggi, SC sangat tinggi, arus tinggi.</li>
-    <li>Sumbatan aliran (<em>restriction/filter mampet</em>): $p_L$ rendah, SH tinggi, SC tinggi.</li>
-    <li>Kondensor kotor / udara tak terkondensasi: $p_H$ sangat tinggi, arus tinggi, SC rendah/normal.</li>
-  </ul>
-  <h4>Definisi &amp; notasi</h4>
-  <p>Satu pembacaan tekanan tunggal tidak pernah cukup untuk diagnosis; kombinasi minimal empat parameter ($p_L, p_H, \text{SH}, \text{SC}$) membedakan penyebab gangguan dengan akurat.</p>
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Tambahkan pemeriksaan $\Delta T$ udara melintasi koil evaporator (tipikal 8–12 K pada AC kenyamanan).</p>
-  <h4>Contoh &amp; latihan</h4>
-  <p>Jika tekanan buang sangat tinggi namun <em>subcooling</em> rendah dan pipa cair hangat, penyebab biasanya kondensor kotor atau kipas kondensor rusak, bukan kelebihan refrigeran. Latihan: apa gejala khas <em>evaporator airflow</em> tersumbat (filter kotor)? Jawaban: $p_L$ rendah, SH rendah/turun (risiko cairan kembali), dan $\Delta T$ udara koil terlalu besar.</p>
-  <h4>Batas Cakupan</h4>
-  <p>Hanya mencakup diagnosis siklus umum tanpa kode galat elektronik spesifik merek.</p>
-  <h4>Keterkaitan</h4>
-  <p>Menghubungkan seluruh perilaku komponen Bab 5–7. [Rujukan: Stoecker & Jones (1982), Bab 14; ASHRAE (2021)]</p>
-  <h4>Kesalahan umum</h4>
-  <p>Langsung menambah refrigeran setiap kali melihat AC kurang dingin tanpa memeriksa kebersihan filter atau koil terlebih dahulu.</p>
-</details>
-<details>
-<summary><h3>C. Deteksi Udara Tak Terkondensasi dan Kelembapan</h3></summary>
-  <p><strong>Catatan:</strong> Cakupan subbab 17.C: Menjelaskan tanda keberadaan udara asing (<em>non-condensables</em>) di dalam kondensor dan bahaya uap air terhadap keasaman oli kompresor. Batas: Tidak membahas prosedur pengujian kimia keasaman oli rinci.</p>
-  <p><strong>Brief:</strong></p>
-  <h4>Tujuan</h4>
-  <p>Menjelaskan tanda keberadaan udara asing (<em>non-condensables</em>) di dalam kondensor dan bahaya uap air terhadap keasaman oli kompresor.</p>
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Gejala udara terjebak: tekanan kondensasi melebihi tekanan jenuh suhu lingkungan dan jarum <em>gauge</em> bergetar.</li>
-    <li>Pengujian sederhana perbandingan tekanan diam sistem dingin terhadap suhu ruang.</li>
-    <li>Uji keasaman oli (<em>acid test kit</em>) pasca-gangguan panas berlebih.</li>
-    <li>Tindakan perbaikan: <em>recovery</em>, perbaikan kebocoran, ganti <em>filter-drier</em>, dan evakuasi vakum ulang.</li>
-  </ul>
-  <h4>Definisi &amp; notasi</h4>
-  <p>Udara tidak dapat mengembun pada suhu kondensasi normal sehingga menempati ruang atas kondensor, mengurangi luas perpindahan kalor, dan menaikkan tekanan buang.</p>
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Pada sistem mati yang sudah mencapai kesetimbangan termal dengan suhu ruang $T_r$, tekanan ukur seharusnya sama tepat dengan $p_{\text{sat}}(T_r)$.</p>
-  <h4>Contoh &amp; latihan</h4>
-  <p>Jika sistem R-134a diam pada suhu ruang $30\text{ }^\circ\text{C}$ ($p_{\text{sat}} \approx 770\text{ kPa}$ abs) namun pengukur menunjukkan $900\text{ kPa}$ abs, kemungkinan besar terdapat udara tak terkondensasi sebesar ~130 kPa di dalam sirkuit. Latihan: mengapa refrigeran tidak boleh langsung dibuang ke udara? Jawaban: melanggar etika dan regulasi lingkungan; wajib ditampung memakai mesin <em>recovery</em>.</p>
-  <h4>Batas Cakupan</h4>
-  <p>Tidak membahas prosedur pengujian kimia keasaman oli rinci.</p>
-  <h4>Keterkaitan</h4>
-  <p>Melengkapi prosedur evakuasi Bab 14.E. [Rujukan: ASHRAE (2021)]</p>
-  <h4>Kesalahan umum</h4>
-  <p>Mengira tekanan diam tinggi selalu berarti kelebihan muatan refrigeran, padahal bisa disebabkan udara masuk saat servis sebelumnya.</p>
-</details>
-<details>
-<summary><h3>D. Perawatan Preventif Rutin Evaporator dan Kondensor</h3></summary>
-  <p><strong>Catatan:</strong> Cakupan subbab 17.D: Menyusun jadwal pembersihan berkala koil, saluran pembuangan, kipas, dan pemeriksaan kelistrikan untuk menjaga COP tetap prima. Batas: Tidak mencakup protokol keselamatan kerja di ketinggian.</p>
-  <p><strong>Brief:</strong></p>
-  <h4>Tujuan</h4>
-  <p>Menyusun jadwal pembersihan berkala koil, saluran pembuangan, kipas, dan pemeriksaan kelistrikan untuk menjaga COP tetap prima.</p>
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Bulanan: pembersihan filter udara <em>indoor</em> dan pemeriksaan visual bunga es/kondensasi.</li>
-    <li>Tiga-enam bulanan: pencucian sirip kondensor (hati-hati tidak menekuk sirip) dan cek arus motor.</li>
-    <li>Tahunan: cek torsi terminal kabel, kondisi isolasi pipa, fungsi sakelar tekanan HP/LP, dan uji bocor.</li>
-    <li>Pencatatan buku log suhu, tekanan, dan arus kompresor untuk mendeteksi tren penurunan.</li>
-  </ul>
-  <h4>Definisi &amp; notasi</h4>
-  <p>Kondensor berdebu menaikkan suhu kondensasi secara perlahan tanpa langsung mematikan sistem, sehingga pemborosan energi listrik bisa terjadi bertahun-tahun bila tidak dibersihkan.</p>
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Setiap pencucian kondensor kotor yang menurunkan suhu kondensasi 5 K mampu menghemat listrik sekitar 10–15 persen.</p>
-  <h4>Contoh &amp; latihan</h4>
-  <p>Pada instalasi <em>air-cooled chiller</em> berdaya listrik 50 kW, penurunan konsumsi daya sebesar 12 persen menghemat sekitar 6 kW secara terus-menerus selama jam kerja. Latihan: sebutkan risiko memakai <em>high-pressure washer</em> terlalu kencang langsung ke sirip aluminium tipis. Jawaban: sirip tertekuk dan menghambat aliran udara permanen.</p>
-  <h4>Batas Cakupan</h4>
-  <p>Tidak mencakup protokol keselamatan kerja di ketinggian.</p>
-  <h4>Keterkaitan</h4>
-  <p>Menjaga performa desain Bab 6. [Rujukan: ASHRAE (2021); Stoecker & Jones (1982)]</p>
-  <h4>Kesalahan umum</h4>
-  <p>Hanya memanggil teknisi ketika ruangan sudah panas total atau kompresor sudah terbakar.</p>
-</details>
-<details>
-<summary><h3>E. Keselamatan Kerja Sistem Bertekanan dan Suhu Ekstrem</h3></summary>
-  <p><strong>Catatan:</strong> Cakupan subbab 17.E: Menguraikan prosedur keselamatan dasar teknisi menghadapi tekanan tinggi, radang dingin (<em>frostbite</em>), kebocoran gas sesak napas, dan bahaya listrik. Batas: Detail batas aman refrigeran mudah terbakar (A2L/A3) dan toksik (B1/B2L) dibahas penuh di Blueprint Buku 50.</p>
-  <p><strong>Brief:</strong></p>
-  <h4>Tujuan</h4>
-  <p>Menguraikan prosedur keselamatan dasar teknisi menghadapi tekanan tinggi, radang dingin (<em>frostbite</em>), kebocoran gas sesak napas, dan bahaya listrik.</p>
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Penggunaan kacamata pelindung dan sarung tangan tahan dingin saat melepas selang <em>manifold</em>.</li>
-    <li>Bahaya sesak napas (<em>asphyxiation</em>) akibat refrigeran lebih berat dari udara di ruang bawah tanah.</li>
-    <li>Prosedur <em>lockout/tagout</em> (LOTO) sebelum membuka panel listrik kompresor.</li>
-    <li>Kesiapan ventilasi darurat dan sensor kebocoran gas di ruang mesin.</li>
-  </ul>
-  <h4>Definisi &amp; notasi</h4>
-  <p>Refrigeran cair yang keluar ke tekanan atmosfer menguap seketika pada suhu di bawah titik beku air sehingga dapat menyebabkan cedera radang dingin (<em>frostbite</em>) pada kulit atau kebutaan jika mengenai mata.</p>
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Pastikan katup pengaman (<em>PRV</em>) selalu mengarah ke area aman jauh dari jalur lintasan manusia.</p>
-  <h4>Contoh &amp; latihan</h4>
-  <p>Pada ruang mesin <em>cold storage</em> tertutup, kebocoran cepat puluhan kg refrigeran dapat mengusir oksigen di lantai bawah sehingga alarm detektor oksigen/refrigeran sangat vital. Latihan: mengapa refrigeran tidak boleh dipanaskan langsung dengan api obor (<em>torch</em>) untuk mempercepat pengisian? Jawaban: dapat memicu ledakan tabung atau dekomposisi gas beracun.</p>
-  <h4>Batas Cakupan</h4>
-  <p>Detail batas aman refrigeran mudah terbakar (A2L/A3) dan toksik (B1/B2L) dibahas penuh di Blueprint Buku 50.</p>
-  <h4>Keterkaitan</h4>
-  <p>Menutup praktik lapangan sebelum sintesis akhir Bab 18. [Rujukan: ASHRAE (2021)]</p>
-  <h4>Kesalahan umum</h4>
-  <p>Melepas selang pengisian cairan tanpa menutup katup servis atau tanpa sarung tangan pelindung.</p>
-</details>
-</details>
-<details>
-<summary><h2>Bab 18: Ringkasan Formula Inti dan Jembatan ke Buku 50</h2></summary>
-<p><strong>Catatan:</strong> Bab 18 mencakup 5 subbab (A s.d. E) dengan fokus pada Ringkasan Formula Inti dan Jembatan ke Buku 50: Menyatukan seluruh persamaan dasar dan modifikasi siklus refrigerasi dalam satu referensi cepat hingga Menyediakan satu soal studi kasus komprehensif untuk melatih integrasi seluruh konsep siklus ideal, nyata, kapasitas massa, ukuran kompresor, dan biaya listrik.</p>
-<details>
-<summary><h3>A. Peta Lengkap Rumus Siklus Kompresi Uap</h3></summary>
-  <p><strong>Catatan:</strong> Cakupan subbab 18.A: Menyatukan seluruh persamaan dasar dan modifikasi siklus refrigerasi dalam satu referensi cepat. Batas: Ringkasan tingkat konsep; tidak menggantikan manual pabrikan.</p>
-  <p><strong>Brief:</strong></p>
-  <h4>Tujuan</h4>
-  <p>Menyatukan seluruh persamaan dasar dan modifikasi siklus refrigerasi dalam satu referensi cepat.</p>
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Kapasitas & COP: $q_L = h_1 - h_4$, $w_a = (h_{2s}-h_1)/\eta_s$, $\text{COP}_R = q_L / w_a$.</li>
-    <li>Batas Carnot & hukum kedua: $\text{COP}_{\text{Carnot}} = T_L/(T_H - T_L)$, $\eta_{\text{II}} = \text{COP}/\text{COP}_{\text{Carnot}}$.</li>
-    <li>Kompresi bertingkat: $p_i = \sqrt{p_L p_H}$, $\eta_{v,c} = 1 + c - c(p_H/p_L)^{1/n}$.</li>
-    <li>Penukar kalor & eksergi: $\dot{Q} = U A \Delta T_{\text{lm}}$, $\dot{X}_{\text{dest}} = T_0 \dot{S}_{\text{gen}}$.</li>
-  </ul>
-  <h4>Definisi &amp; notasi</h4>
-  <p>Satu siklus refrigerasi terkelola baik bila seluruh nilai sifat diambil dari satu datum entalpi konsisten, neraca energi tertutup seimbang, dan seluruh unit memakai satuan SI baku.</p>
-  <h4>Rumus &amp; prosedur</h4>
-  <p>$$\dot{Q}_H = \dot{Q}_L + \dot{W}_{\text{in}}, \quad \text{COP}_{\text{HP}} = \text{COP}_R + 1$$</p>
-  <h4>Contoh &amp; latihan</h4>
-  <p>Latihan cepat: sebuah sistem memiliki $\dot{Q}_L = 20\text{ kW}$, $\dot{W}_{\text{in}} = 5\text{ kW}$, dan $T_0 = 300\text{ K}$. Hitung $\text{COP}_R$ dan $\dot{Q}_H$. Jawaban: $\text{COP}_R = 4{,}0$ dan $\dot{Q}_H = 25\text{ kW}$.</p>
-  <h4>Batas Cakupan</h4>
-  <p>Ringkasan tingkat konsep; tidak menggantikan manual pabrikan.</p>
-  <h4>Keterkaitan</h4>
-  <p>Menyatukan Bab 1 hingga Bab 17. [Rujukan: Cengel dkk. (2019), Bab 11; Stoecker & Jones (1982)]</p>
-  <h4>Kesalahan umum</h4>
-  <p>Menggunakan datum campur atau lupa mengubah °C ke K pada persamaan Carnot dan eksergi.</p>
-</details>
-<details>
-<summary><h3>B. Jembatan ke Blueprint Buku 50: Memilih Refrigeran Masa Depan</h3></summary>
-  <p><strong>Catatan:</strong> Cakupan subbab 18.B: Menjelaskan keterkaitan erat antara kinerja siklus termodinamika (Buku 49) dan dampak lingkungan serta keselamatan refrigeran (Buku 50). Batas: Tidak mengulas pasal regulasi Kigali atau F-gas di buku ini.</p>
-  <p><strong>Brief:</strong></p>
-  <h4>Tujuan</h4>
-  <p>Menjelaskan keterkaitan erat antara kinerja siklus termodinamika (Buku 49) dan dampak lingkungan serta keselamatan refrigeran (Buku 50).</p>
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Mengapa R-134a dan R-404A secara bertahap digantikan refrigeran ber-GWP rendah.</li>
-    <li>Dampak perubahan refrigeran terhadap rasio tekanan, suhu buang, dan desain komponen.</li>
-    <li>Pengantar singkat kategori keselamatan ASHRAE (A1, A2L, A3, B2L).</li>
-    <li>Sinergi efisiensi energi (emisi tidak langsung) dengan GWP rendah (emisi langsung).</li>
-  </ul>
-  <h4>Definisi &amp; notasi</h4>
-  <p>Evaluasi refrigeran modern memadukan kinerja termodinamika (COP tinggi), kelestarian atmosfer (ODP = 0, GWP rendah), dan keselamatan operasional (toksisitas dan sifat mudah terbakar).</p>
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Konsep TEWI (<em>Total Equivalent Warming Impact</em>) menjumlahkan emisi langsung akibat kebocoran dan emisi tidak langsung akibat konsumsi listrik kompresor.</p>
-  <h4>Contoh &amp; latihan</h4>
-  <p>Refrigeran dengan GWP sangat rendah tetapi memiliki COP jauh lebih buruk justru dapat menghasilkan emisi total lebih tinggi pada negara dengan jaringan listrik berbasis batu bara. Latihan: aspek mana yang dibahas mendalam di Buku 50? Jawaban: ODP, GWP, regulasi F-gas, <em>glide</em> campuran, dan standar keselamatan muatan.</p>
-  <h4>Batas Cakupan</h4>
-  <p>Tidak mengulas pasal regulasi Kigali atau F-gas di buku ini.</p>
-  <h4>Keterkaitan</h4>
-  <p>Jembatan resmi menuju Blueprint Buku 50. [Rujukan: ASHRAE (2021); Cengel dkk. (2019)]</p>
-  <h4>Kesalahan umum</h4>
-  <p>Mengganti refrigeran suatu mesin (<em>drop-in retrofit</em>) tanpa memeriksa kompatibilitas oli dan batas tekanan kerja komponen.</p>
-</details>
-<details>
-<summary><h3>C. Arah Teknologi Pendingin Modern dan Berkelanjutan</h3></summary>
-  <p><strong>Catatan:</strong> Cakupan subbab 18.C: Memperkenalkan tren inovasi seperti siklus $\text{CO}_2$ transkritikal, kompresor <em>magnetic bearing</em> bebas oli, dan pendinginan cerdas berbasis IoT. Batas: Hanya tinjauan konseptual tren industri.</p>
-  <p><strong>Brief:</strong></p>
-  <h4>Tujuan</h4>
-  <p>Memperkenalkan tren inovasi seperti siklus $\text{CO}_2$ transkritikal, kompresor <em>magnetic bearing</em> bebas oli, dan pendinginan cerdas berbasis IoT.</p>
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Kompresor sentrifugal <em>magnetic bearing</em>: tanpa gesekan oli, efisiensi beban parsial sangat tinggi.</li>
-    <li>Siklus $\text{CO}_2$ transkritikal untuk supermarket dan pemanas air industri.</li>
-    <li>Pemantauan jarak jauh berbasis IoT untuk deteksi kebocoran dan penurunan COP sejak dini.</li>
-    <li>Konsep <em>district cooling</em> untuk kawasan perkantoran terpadu.</li>
-  </ul>
-  <h4>Definisi &amp; notasi</h4>
-  <p>Menghilangkan oli pelumas pada kompresor bantalan magnetik sekaligus menghilangkan masalah penurunan perpindahan kalor akibat lapisan oli di evaporator dan kondensor.</p>
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Pemeliharaan prediktif IoT memantau rasio $\Delta T_{\text{approach}}$ dan arus per TR dari waktu ke waktu.</p>
-  <h4>Contoh &amp; latihan</h4>
-  <p>Sebuah <em>chiller</em> <em>magnetic bearing</em> bebas oli dapat mencapai efisiensi sangat tinggi di beban 30–60 persen tanpa lonjakan arus <em>start</em> besar. Latihan: sebutkan satu tantangan utama siklus $\text{CO}_2$ transkritikal di iklim tropis. Jawaban: tekanan buang sangat tinggi (hingga ~90–110 bar) dan perlunya <em>gas cooler</em> atau <em>ejector</em> efisien.</p>
-  <h4>Batas Cakupan</h4>
-  <p>Hanya tinjauan konseptual tren industri.</p>
-  <h4>Keterkaitan</h4>
-  <p>Melengkapi wawasan masa depan teknologi refrigerasi. [Rujukan: ASHRAE (2021)]</p>
-  <h4>Kesalahan umum</h4>
-  <p>Menganggap teknologi mahal bebas oli selalu layak secara ekonomi untuk semua toko atau rumah tinggal kecil.</p>
-</details>
-<details>
-<summary><h3>D. Kesalahan Analisis Paling Umum dalam Desain Refrigerasi</h3></summary>
-  <p><strong>Catatan:</strong> Cakupan subbab 18.D: Merangkum daftar 7 kesalahan paling fatal agar pembaca dapat menghindarinya sejak tahap perhitungan awal maupun pemasangan. Batas: Berlaku untuk seluruh siklus kompresi uap mekanis.</p>
-  <p><strong>Brief:</strong></p>
-  <h4>Tujuan</h4>
-  <p>Merangkum daftar 7 kesalahan paling fatal agar pembaca dapat menghindarinya sejak tahap perhitungan awal maupun pemasangan.</p>
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Lupa konversi tekanan <em>gauge</em> ke absolut dan °C ke K.</li>
-    <li>Mencampur datum entalpi dari dua sumber tabel berbeda.</li>
-    <li>Mengabaikan <em>superheat</em>, <em>subcooling</em>, dan rugi tekanan pipa hisap.</li>
-    <li>Mengukur kinerja hanya pada beban penuh tanpa memeriksa beban parsial.</li>
-  </ul>
-  <h4>Definisi &amp; notasi</h4>
-  <p>Disiplin verifikasi angka dan batas fisik sejak awal desain jauh lebih murah dibandingkan memperbaiki sistem yang gagal dingin atau boros listrik setelah terpasang.</p>
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Gunakan daftar periksa verifikasi: satuan konsisten -> datum tunggal -> neraca energi cocok ($\dot{Q}_H = \dot{Q}_L + \dot{W}$) -> suhu buang aman -> pengembalian oli terjamin.</p>
-  <h4>Contoh &amp; latihan</h4>
-  <p>Jika perhitungan sebuah siklus menghasilkan $\dot{Q}_H &lt; \dot{Q}_L$, pasti ada kesalahan tanda atau salah baca entalpi pada langkah sebelumnya. Latihan: apa batas suhu buang kompresor tipikal agar oli tidak rusak? Jawaban: umumnya diupayakan di bawah ~110–120 °C (tergantung tipe oli dan pabrikan).</p>
-  <h4>Batas Cakupan</h4>
-  <p>Berlaku untuk seluruh siklus kompresi uap mekanis.</p>
-  <h4>Keterkaitan</h4>
-  <p>Merangkum catatan peringatan dari Bab 1 hingga Bab 17. [Rujukan: Stoecker & Jones (1982); Cengel dkk. (2019)]</p>
-  <h4>Kesalahan umum</h4>
-  <p>Langsung mempercayai keluaran perangkat lunak tanpa memeriksa kewajaran fisis nilai suhu, tekanan, dan COP.</p>
-</details>
-<details>
-<summary><h3>E. Latihan Sintesis Akhir Terpadu</h3></summary>
-  <p><strong>Catatan:</strong> Cakupan subbab 18.E: Menyediakan satu soal studi kasus komprehensif untuk melatih integrasi seluruh konsep siklus ideal, nyata, kapasitas massa, ukuran kompresor, dan biaya listrik. Batas: Asumsi mengabaikan rugi motor listrik eksternal dan jatuh tekanan pipa.</p>
-  <p><strong>Brief:</strong></p>
-  <h4>Tujuan</h4>
-  <p>Menyediakan satu soal studi kasus komprehensif untuk melatih integrasi seluruh konsep siklus ideal, nyata, kapasitas massa, ukuran kompresor, dan biaya listrik.</p>
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Data kasus: ruang dingin $\dot{Q}_L = 35\text{ kW}$, $T_{\text{evap}} = -10\text{ }^\circ\text{C}$, $T_{\text{cond}} = 40\text{ }^\circ\text{C}$, R-134a.</li>
-    <li>Sifat (ilustrasi datum IIR): $h_1 = 392{,}7\text{ kJ/kg}$, $v_1 = 0{,}0996\text{ m}^3/\text{kg}$, $h_{2s} = 428{,}0\text{ kJ/kg}$, $h_3 = h_4 = 256{,}4\text{ kJ/kg}$.</li>
-    <li>Efisiensi isentropik $\eta_s = 0{,}75$, efisiensi volumetrik $\eta_v = 0{,}78$, operasi 6000 jam/tahun.</li>
-    <li>Hitung $\dot{m}$, $\dot{W}_{\text{aktual}}$, $\dot{Q}_H$, $\text{COP}_R$, $\dot{V}_{\text{langkah}}$, dan energi listrik tahunan.</li>
-  </ul>
-  <h4>Definisi &amp; notasi</h4>
-  <p>Latihan integrasi akhir memastikan pembaca mampu menempuh seluruh alur desain awal refrigerasi dari kebutuhan ruang hingga taksiran daya dan biaya tahunan.</p>
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Urutan hitung: $q_L = h_1 - h_4 \rightarrow \dot{m} = \dot{Q}_L/q_L \rightarrow w_a = (h_{2s}-h_1)/\eta_s \rightarrow \dot{W}_a = \dot{m} w_a \rightarrow \text{COP}_R \rightarrow \dot{V}_{\text{langkah}} = \dot{m} v_1 / \eta_v$.</p>
-  <h4>Contoh &amp; latihan</h4>
-  <p>Penyelesaian lengkap: $q_L = 136{,}3\text{ kJ/kg}$; $\dot{m} = 35/136{,}3 \approx 0{,}2568\text{ kg/s}$; $w_a = 35{,}3/0{,}75 \approx 47{,}07\text{ kJ/kg}$; $\dot{W}_a = 0{,}2568 \times 47{,}07 \approx 12{,}09\text{ kW}$; $\dot{Q}_H = 35 + 12{,}09 = 47{,}09\text{ kW}$; $\text{COP}_R = 35/12{,}09 \approx 2{,}89$; $\dot{V}_{\text{langkah}} = (0{,}2568 \times 0{,}0996)/0{,}78 \approx 0{,}0328\text{ m}^3/\text{s}$ ($118\text{ m}^3/\text{jam}$); $E_{\text{thn}} = 12{,}09 \times 6000 \approx 72\,540\text{ kWh/tahun}$.</p>
-  <h4>Batas Cakupan</h4>
-  <p>Asumsi mengabaikan rugi motor listrik eksternal dan jatuh tekanan pipa.</p>
-  <h4>Keterkaitan</h4>
-  <p>Menutup keseluruhan Blueprint Buku 49. [Rujukan: Cengel dkk. (2019), Bab 11; ASHRAE (2021)]</p>
-  <h4>Kesalahan umum</h4>
-  <p>Lupa membagi dengan $\eta_v$ saat menghitung volume langkah kompresor sehingga ukuran unit terpilih kekecilan.</p>
-</details>
-</details>
+<summary><h2>Bab 1: Peta Arsitektur Sistem Refrigerasi Kompresi Uap</h2></summary>
+
+<p><strong>Catatan:</strong> Bab ini menetapkan kedudukan buku di dalam rumpun Refrigerasi dan Tata Udara serta memetakan empat proses inti, klasifikasi kapasitas, satuan pendinginan, dan batas operasi dasar siklus kompresi uap.</p>
+
+  <details>
+  <summary><h3>A. Kedudukan buku dan pemetaan batas terhadap rumpun termodinamika</h3></summary>
+
+  <p><strong>Catatan:</strong> Membedakan fokus praktis buku ini sebagai pemetaan siklus ke komponen dan pemilihan sistem terhadap analisis termodinamika penuh di Buku 68.</p>
+  <p><strong>Brief:</strong></p>
+  <h4>Tujuan</h4><p>Pembaca mampu memetakan topik mana yang menjadi cakupan Buku 49 versus Buku 68 (termodinamika/eksergi), Buku 50 (refrigeran), Buku 51–52 (komponen fisik detail), dan Buku 57 (absorpsi).</p>
+  <h4>Poin bahasan</h4><p>Peran Buku 49 sebagai pemerinci aplikasi lapangan; prasyarat Hukum I dan II Termodinamika serta tabel sifat zat murni (Buku 61–64); pembagian ruang lingkup agar tidak terjadi tumpang tindih desain.</p>
+  <h4>Definisi &amp; notasi</h4><p>Q_e = kapasitas pendinginan evaporator (kW atau TR); W_comp = daya poros/listrik kompresor (kW); COP = Q_e / W_comp (tak berdimensi).</p>
+  <h4>Rumus &amp; prosedur</h4><p>Identifikasi dulu apakah persoalan meminta analisis entropi/eksergi murni (rujuk Buku 68) atau pemetaan komponen, konfigurasi pipa, dan pemilihan sistem nyata (gunakan buku ini).</p>
+  <h4>Contoh &amp; latihan</h4><p>Contoh: Perhitungan generasi entropi dan efisiensi eksergi siklus R-134a ideal berada di Buku 68, sedangkan penentuan apakah gudang dingin dua suhu memerlukan rak paralel dengan katup EPR dan pemisah flash gas berada di Buku 49. Latihan: Kelompokkan topik berikut ke Buku 49, 50, 51, atau 68: (a) indeks GWP refrigeran, (b) pemilihan antara DX dan liquid overfeed, (c) profil lobe rotor kompresor screw, (d) analisis Carnot ideal.</p>
+  <h4>Batas Cakupan</h4><p>Peta cakupan seri; tidak mengulang penurunan teoritis Hukum II atau desain mekanik internal kompresor.</p>
+  <h4>Keterkaitan</h4><p>Menjadi kompas pembacaan seluruh Bab 2 hingga Bab 18. Rujukan: Stoecker & Jones (1983), Bab 10; ASHRAE (2022), Bab 1.</p>
+  <h4>Kesalahan umum</h4><p>Menganggap buku ini mengulang perhitungan teoritis R-134a ideal atau menurunkan rumus entropi siklus Carnot dari awal.</p>
+  </details>
+
+  <details>
+  <summary><h3>B. Empat komponen inti dan arah aliran fluida kerja</h3></summary>
+
+  <p><strong>Catatan:</strong> Memetakan perjalanan refrigeran dalam loop tertutup melalui evaporator, kompresor, kondensor, dan perangkat ekspansi beserta fasa zat di tiap sambungan.</p>
+  <p><strong>Brief:</strong></p>
+  <h4>Tujuan</h4><p>Pembaca mampu menelusuri perubahan fasa, tekanan, dan suhu refrigeran pada keempat sambungan utama (suction, discharge, liquid, expansion).</p>
+  <h4>Poin bahasan</h4><p>Empat jalur pipa utama: garis hisap (uap tekanan rendah), garis tekan (uap panas lanjut tekanan tinggi), garis cair (cairan jenuh/subcooled tekanan tinggi), dan saluran dua-fasa (campuran cair-uap tekanan rendah).</p>
+  <h4>Definisi &amp; notasi</h4><p>p_cond = tekanan kondensasi (kPa atau bar abs); p_evap = tekanan evaporasi (kPa atau bar abs); r_p = p_cond / p_evap (rasio tekanan kompresi).</p>
+  <h4>Rumus &amp; prosedur</h4><p>Gambar blok empat komponen secara searah jarum jam dan beri label wujud zat (cair, dua-fasa, uap) serta tingkat tekanan (tinggi/rendah) di setiap pipa penghubung.</p>
+  <h4>Contoh &amp; latihan</h4><p>Contoh: Pada sistem pendingin air (chiller) R-134a dengan T_evap = 2 °C (p_evap ≈ 315 kPa abs) dan T_cond = 42 °C (p_cond ≈ 1.072 kPa abs), rasio tekanan operasi adalah r_p = 1.072 / 315 = 3,40. Kompresor dan katup ekspansi memisahkan sisi tekanan tinggi dan rendah. Latihan: Hitung r_p jika suhu kondensasi naik ke 50 °C (p_cond ≈ 1.318 kPa abs) akibat kondensor kotor.</p>
+  <h4>Batas Cakupan</h4><p>Pemetaan fungsional loop tertutup; tidak membahas geometri katup kompresor (Buku 51) atau desain sirip koil (Buku 52).</p>
+  <h4>Keterkaitan</h4><p>Menjadi dasar pembacaan peta diagram p-h pada Bab 2. Rujukan: Dossat (1991), Bab 6; Whitman dkk. (2016), Bab 1.</p>
+  <h4>Kesalahan umum</h4><p>Mengira refrigeran keluar evaporator dalam kondisi cairan murni atau masuk katup ekspansi dalam kondisi uap penuh.</p>
+  </details>
+
+  <details>
+  <summary><h3>C. Klasifikasi rentang suhu evaporasi dan aplikasi utama</h3></summary>
+
+  <p><strong>Catatan:</strong> Mengelompokkan sistem kompresi uap ke dalam kelas suhu tinggi (AC), suhu sedang (chilled storage), dan suhu rendah (freezer) berdasarkan parameter operasi.</p>
+  <p><strong>Brief:</strong></p>
+  <h4>Tujuan</h4><p>Pembaca mampu mencocokkan target suhu ruang terhadap rentang suhu evaporasi desain dan tingkat kompleksitas siklus yang dibutuhkan.</p>
+  <h4>Poin bahasan</h4><p>High temperature / comfort cooling (T_evap +2 °C hingga +10 °C); Medium temperature / chilling (T_evap -10 °C hingga 0 °C); Low temperature / freezing (T_evap -35 °C hingga -15 °C).</p>
+  <h4>Definisi &amp; notasi</h4><p>ΔT_coil = T_space - T_evap (K), umumnya 6 K hingga 10 K untuk aplikasi tata udara dan 4 K hingga 8 K untuk ruang dingin bersirkulasi paksa.</p>
+  <h4>Rumus &amp; prosedur</h4><p>Tentukan T_evap dari suhu ruang sasaran dikurangi selisih suhu koil (ΔT_coil), lalu periksa apakah rasio tekanan satu tingkat masih efisien (< 8 hingga 10).</p>
+  <h4>Contoh &amp; latihan</h4><p>Contoh: Ruang simpan daging beku bersuhu T_space = -20 °C dengan desain ΔT_coil = 7 K memerlukan suhu evaporasi T_evap = -27 °C. Pada suhu kondensasi tropis 45 °C, selisih suhu total (temperature lift) mencapai 72 K sehingga sistem dua tingkat patut dievaluasi. Latihan: Tentukan T_evap untuk cold room sayuran bersuhu +4 °C dengan ΔT_coil = 6 K.</p>
+  <h4>Batas Cakupan</h4><p>Klasifikasi suhu praktis sistem kompresi uap; aplikasi kriogenik di bawah -100 °C berada di luar cakupan buku ini.</p>
+  <h4>Keterkaitan</h4><p>Berlanjut ke Bab 9 (multi-tekanan) dan Bab 15 (pemetaan aplikasi). Rujukan: ASHRAE (2022), Bab 1 & 19; Dossat (1991), Bab 1.</p>
+  <h4>Kesalahan umum</h4><p>Memilih kompresor suhu tinggi (high-back-pressure) untuk aplikasi freezer -25 °C sehingga motor kelebihan beban saat suhu ruang masih hangat.</p>
+  </details>
+
+  <details>
+  <summary><h3>D. Satuan kapasitas pendinginan: kW, TR, dan BTU/h</h3></summary>
+
+  <p><strong>Catatan:</strong> Menyatukan konversi satuan kapasitas pendinginan dan efisiensi sistem yang umum ditemui di katalog manufaktur AC maupun refrigerasi industri.</p>
+  <p><strong>Brief:</strong></p>
+  <h4>Tujuan</h4><p>Pembaca mampu mengonversi kapasitas pendinginan antar kW, Ton of Refrigeration (TR), dan BTU/h serta membandingkan COP terhadap EER dan kW/TR.</p>
+  <h4>Poin bahasan</h4><p>1 TR = 3,517 kW = 12.000 BTU/h; COP = Q_e (kW) / W_in (kW); EER (BTU/(h·W)) = 3,412 × COP; kW/TR = 3,517 / COP.</p>
+  <h4>Definisi &amp; notasi</h4><p>kW/TR = 3,517 / COP; EER = 3,412 × COP; Q_e(TR) = Q_e(kW) / 3,517.</p>
+  <h4>Rumus &amp; prosedur</h4><p>Selalu ubah seluruh spesifikasi penawaran vendor ke satuan yang seragam (kW dan COP atau kW/TR) sebelum melakukan perbandingan efisiensi.</p>
+  <h4>Contoh &amp; latihan</h4><p>Contoh: Chiller berkapasitas 150 TR setara dengan Q_e = 150 × 3,517 = 527,55 kW (≈ 1,80 juta BTU/h). Jika konsumsi daya listrik totalnya 105 kW, maka COP = 527,55 / 105 = 5,02, EER = 3,412 × 5,02 = 17,13 BTU/(h·W), dan rasio kW/TR = 105 / 150 = 0,70 kW/TR. Latihan: Konversikan chiller berkapasitas 350 kW dengan COP = 4,6 menjadi satuan TR dan kW/TR.</p>
+  <h4>Batas Cakupan</h4><p>Konversi satuan praktis; pengujian sertifikasi standar AHRI 550/590 dirujuk pada Bab 16D.</p>
+  <h4>Keterkaitan</h4><p>Dipakai secara konsisten di seluruh perhitungan Bab 2 sampai Bab 18. Rujukan: Whitman dkk. (2016), Bab 1; ASHRAE (2022), Bab 1.</p>
+  <h4>Kesalahan umum</h4><p>Menyamakan daya listrik input kompresor (kW_e) dengan kapasitas pendinginan evaporator (kW_th/kW_r) pada lembar spesifikasi katalog.</p>
+  </details>
+
+  <details>
+  <summary><h3>E. Kondisi operasi nominal dan batas keselamatan awal</h3></summary>
+
+  <p><strong>Catatan:</strong> Menjelaskan pengaruh suhu ambien tropis Indonesia terhadap tekanan kondensasi dan batasan kerja motor serta oli pelumas.</p>
+  <p><strong>Brief:</strong></p>
+  <h4>Tujuan</h4><p>Pembaca mampu mengevaluasi dampak kenaikan suhu lingkungan luar ruangan terhadap margin tekanan kondensasi dan daya listrik puncak.</p>
+  <h4>Poin bahasan</h4><p>Suhu bola kering ambien tropis (32 °C hingga 38 °C); selisih suhu pendekatan kondensor berpendingin udara (10 K hingga 15 K); suhu tekan kompresor (discharge temperature) maksimum (< 115 °C hingga 125 °C).</p>
+  <h4>Definisi &amp; notasi</h4><p>T_cond ≈ T_amb + ΔT_cond; margin suhu tekan aman agar oli tidak terkarbonisasi.</p>
+  <h4>Rumus &amp; prosedur</h4><p>Gunakan data suhu desain puncak setempat (bukan suhu rata-rata harian) saat memilih kondensor dan kapasitas kompresor di wilayah tropis.</p>
+  <h4>Contoh &amp; latihan</h4><p>Contoh: Unit kondensor berpendingin udara dengan ΔT_cond = 12 K di kota bersuhu puncak T_amb = 35 °C akan bekerja pada T_cond = 47 °C. Jika katalog vendor mencantumkan kapasitas pada kondisi T_cond = 35 °C (iklim sedang), kapasitas aktual turun dan daya kompresor meningkat nyata. Latihan: Estimasi T_cond aktual jika T_amb = 36 °C dan ΔT_cond = 14 K akibat sirip kondensor agak kotor.</p>
+  <h4>Batas Cakupan</h4><p>Batas kondisi lingkungan umum; proteksi tekanan lebih (HPS/LPS) dan kode keselamatan penuh dibahas di Bab 18.</p>
+  <h4>Keterkaitan</h4><p>Mendasari analisis keseimbangan komponen di Bab 8. Rujukan: Stoecker & Jones (1983), Bab 10; ASHRAE (2022), Bab 1.</p>
+  <h4>Kesalahan umum</h4><p>Membeli unit refrigerasi berdasarkan rating nominal iklim subtropis tanpa faktor koreksi suhu ambien puncak tropis.</p>
+  </details>
+
+</details>
+
+<details>
+<summary><h2>Bab 2: Diagram p-h dan T-s sebagai Peta Operasi Komponen</h2></summary>
+
+<p><strong>Catatan:</strong> Bab ini memanfaatkan diagram tekanan-entalpi (p-h) dan suhu-entropi (T-s) sebagai alat bantu visual untuk memetakan kondisi operasi komponen di lapangan.</p>
+
+  <details>
+  <summary><h3>A. Anatomi kubah jenuh pada diagram tekanan-entalpi (p-h)</h3></summary>
+
+  <p><strong>Catatan:</strong> Mengenali sumbu logaritmik tekanan absolut, sumbu entalpi spesifik, garis cair jenuh, garis uap jenuh, serta zona subcooled, dua-fasa, dan superheated.</p>
+  <p><strong>Brief:</strong></p>
+  <h4>Tujuan</h4><p>Pembaca mampu menentukan wujud zat dan kualitas uap (x) suatu titik operasi refrigeran pada diagram p-h.</p>
+  <h4>Poin bahasan</h4><p>Sumbu vertikal p (kPa atau bar abs skala logaritmik); sumbu horizontal h (kJ/kg); titik kritis; garis kualitas uap konstan x = 0 sampai x = 1.</p>
+  <h4>Definisi &amp; notasi</h4><p>h = h_f + x × (h_g - h_f); kualitas uap x = (h - h_f) / (h_g - h_f) [0 ≤ x ≤ 1].</p>
+  <h4>Rumus &amp; prosedur</h4><p>Baca nilai tekanan absolut (tekanan ukur ditambah ~101,3 kPa) terlebih dahulu sebelum memplot titik suhu pada sumbu mendatar.</p>
+  <h4>Contoh &amp; latihan</h4><p>Contoh: Pada tekanan evaporasi konstan, entalpi cair jenuh h_f = 200 kJ/kg dan uap jenuh h_g = 398 kJ/kg. Jika fluida keluar katup ekspansi masuk evaporator dengan h_4 = 259,4 kJ/kg, fraksi flash gas (kualitas uap x) adalah x = (259,4 - 200) / (398 - 200) = 0,30 (30% massa sudah berupa uap saat masuk evaporator). Latihan: Hitung x jika h_4 = 275,2 kJ/kg pada kondisi tekanan yang sama.</p>
+  <h4>Batas Cakupan</h4><p>Penggunaan praktis diagram p-h sebagai peta sistem; penurunan tabel sifat zat murni ada di Buku 61–64.</p>
+  <h4>Keterkaitan</h4><p>Menjadi dasar pemetaan empat komponen di Subbab 2B. Rujukan: Dossat (1991), Bab 7; Stoecker & Jones (1983), Bab 10.</p>
+  <h4>Kesalahan umum</h4><p>Memasukkan nilai tekanan terukur pada manifold gauge (psig/bar g) langsung ke sumbu tekanan absolut diagram p-h tanpa menambahkan tekanan atmosfer.</p>
+  </details>
+
+  <details>
+  <summary><h3>B. Memetakan empat komponen utama pada kurva p-h</h3></summary>
+
+  <p><strong>Catatan:</strong> Menghubungkan setiap segmen garis siklus (1-2 kompresi, 2-3 kondensasi, 3-4 ekspansi, 4-1 evaporasi) ke fungsi fisik komponen dan besaran kalor/kerja.</p>
+  <p><strong>Brief:</strong></p>
+  <h4>Tujuan</h4><p>Pembaca mampu membaca langsung efek refrigerasi, kerja kompresi spesifik, dan beban penolakan panas kondensor sebagai selisih panjang segmen horizontal.</p>
+  <h4>Poin bahasan</h4><p>Efek refrigerasi q_e = h_1 - h_4; kerja kompresor spesifik w_c = h_2 - h_1; kalor buangan kondensor q_c = h_2 - h_3; proses isentalpik h_3 = h_4.</p>
+  <h4>Definisi &amp; notasi</h4><p>m_dot = Q_e / (h_1 - h_4) [kg/s]; W_c = m_dot × (h_2 - h_1) [kW]; Q_c = Q_e + W_c [kW].</p>
+  <h4>Rumus &amp; prosedur</h4><p>Ukur tiga selisih entalpi horizontal (q_e, w_c, q_c) lalu periksa hukum kekekalan energi: q_c harus sama dengan q_e + w_c.</p>
+  <h4>Contoh &amp; latihan</h4><p>Contoh: Pada satu siklus refrigerasi, h_1 = 400 kJ/kg, h_2 = 438 kJ/kg, dan h_3 = h_4 = 258 kJ/kg. Maka q_e = 142 kJ/kg, w_c = 38 kJ/kg, dan q_c = 180 kJ/kg. Untuk kapasitas Q_e = 71 kW, laju alir refrigeran m_dot = 71 / 142 = 0,50 kg/s, daya kompresor W_c = 19,0 kW, dan COP = 142 / 38 = 3,74. Latihan: Hitung m_dot dan Q_c jika kapasitas evaporator 142 kW.</p>
+  <h4>Batas Cakupan</h4><p>Peta perhitungan tingkat sistem untuk seleksi komponen; contoh lengkap R-134a dan eksergi ada di Buku 68.</p>
+  <h4>Keterkaitan</h4><p>Digunakan ulang saat membaca superheat/subcooling (Bab 3) dan siklus bertingkat (Bab 9). Rujukan: Dossat (1991), Bab 7; Whitman dkk. (2016), Bab 3.</p>
+  <h4>Kesalahan umum</h4><p>Menghitung beban kondensor Q_c sama besar dengan kapasitas evaporator Q_e tanpa menambahkan kerja kompresor W_c.</p>
+  </details>
+
+  <details>
+  <summary><h3>C. Garis isotermal, isentropik, dan isentalpik pada p-h</h3></summary>
+
+  <p><strong>Catatan:</strong> Menjelaskan bentuk garis bantu pada zona uap panas lanjut dan zona dua-fasa agar pembaca tidak salah menafsirkan suhu dan rugi kompresi.</p>
+  <p><strong>Brief:</strong></p>
+  <h4>Tujuan</h4><p>Pembaca mampu membedakan garis suhu konstan (vertikal di cair, horizontal di dua-fasa, melengkung curam di uap) dan garis entropi konstan saat mengevaluasi kompresi.</p>
+  <h4>Poin bahasan</h4><p>Proses isentropik ideal (s_2s = s_1); proses ekspansi isentalpik (h_4 = h_3); garis volume spesifik v_1 yang menentukan ukuran kompresor.</p>
+  <h4>Definisi &amp; notasi</h4><p>COP = q_e / w_c; perbandingan perpindahan panas kondensor dan desuperheating.</p>
+  <h4>Rumus &amp; prosedur</h4><p>Saat membaca suhu tekan aktual (T_2) di lapangan, plot tekanan p_2 dan suhu T_2 pada zona uap untuk memeriksa seberapa jauh titik aktual menyimpang ke kanan dari garis isentropik.</p>
+  <h4>Contoh &amp; latihan</h4><p>Contoh: Jika kompresi ideal menghasilkan h_2s = 432 kJ/kg sementara pengukuran suhu/tekanan pipa tekan menunjukkan h_2a = 444 kJ/kg (dari h_1 = 400 kJ/kg), maka efisiensi isentropik kompresor adalah η_s = (432 - 400) / (444 - 400) = 32 / 44 = 0,727 (72,7%). Latihan: Tentukan η_s bila h_2a naik menjadi 448 kJ/kg akibat katup kompresor bocor.</p>
+  <h4>Batas Cakupan</h4><p>Pembacaan praktis untuk evaluasi komponen; derivasi analitik sifat gas nyata berada di Buku 62.</p>
+  <h4>Keterkaitan</h4><p>Terhubung langsung ke Subbab 5B (efisiensi isentropik kompresor). Rujukan: Stoecker & Jones (1983), Bab 10; Dossat (1991), Bab 7.</p>
+  <h4>Kesalahan umum</h4><p>Menganggap garis suhu konstan pada zona uap panas lanjut tetap mendatar seperti di dalam kubah dua-fasa.</p>
+  </details>
+
+  <details>
+  <summary><h3>D. Perbandingan visual siklus ideal vs aktual pada diagram p-h</h3></summary>
+
+  <p><strong>Catatan:</strong> Memvisualisasikan empat penyimpangan nyata: rugi tekanan evaporator/kondensor, superheat garis hisap, subcooling garis cair, dan kompresi tak isentropik.</p>
+  <p><strong>Brief:</strong></p>
+  <h4>Tujuan</h4><p>Pembaca mampu menjelaskan perubahan bentuk segmen p-h dari persegi panjang ideal menjadi poligon miring aktual.</p>
+  <h4>Poin bahasan</h4><p>Kemiringan garis 4-1 dan 2-3 ke bawah akibat rugi gesekan pipa; pergeseran titik 1 ke kanan (superheat) dan titik 3 ke kiri (subcooling).</p>
+  <h4>Definisi &amp; notasi</h4><p>Δp_evap = p_4 - p_1; Δp_cond = p_2 - p_3; rasio tekanan aktual r_p,act > r_p,ideal.</p>
+  <h4>Rumus &amp; prosedur</h4><p>Tandai setiap tambahan rugi tekanan pada loop aktual karena ia langsung mempertinggi jarak vertikal kompresi (kerja kompresor naik).</p>
+  <h4>Contoh &amp; latihan</h4><p>Contoh: Jika rugi tekanan suction line sebesar 20 kPa menurunkan tekanan masuk kompresor dari 315 kPa ke 295 kPa, dan rugi tekanan discharge line 35 kPa menaikkan tekanan keluar dari 1.072 kPa ke 1.107 kPa, rasio tekanan naik dari 3,40 menjadi 1.107 / 295 = 3,75 (+10,3%). Latihan: Jelaskan mengapa garis ekspansi 3-4 tetap digambar vertikal lurus (isentalpik) pada pendekatan rekayasa.</p>
+  <h4>Batas Cakupan</h4><p>Interpretasi visual; angka perhitungan rugi gesekan pipa Darcy-Weisbach disajikan di Bab 4.</p>
+  <h4>Keterkaitan</h4><p>Menjembatani peta ideal menuju Bab 4 (perpipaan) dan Bab 5 (siklus nyata). Rujukan: Dossat (1991), Bab 7.</p>
+  <h4>Kesalahan umum</h4><p>Menggambar siklus aktual tetap lurus mendatar pada garis evaporasi dan kondensasi saat mendiagnosis pipa yang terlalu kecil.</p>
+  </details>
+
+  <details>
+  <summary><h3>E. Membaca pengaruh subcooling dan superheat pada diagram T-s</h3></summary>
+
+  <p><strong>Catatan:</strong> Menggunakan diagram suhu-entropi (T-s) untuk melihat secara intuitif mengapa selisih suhu kecil antara evaporasi dan kondensasi meningkatkan COP.</p>
+  <p><strong>Brief:</strong></p>
+  <h4>Tujuan</h4><p>Pembaca mampu mengaitkan luas area di bawah kurva proses pada diagram T-s dengan besarnya kapasitas pendinginan dan kerja kompresi.</p>
+  <h4>Poin bahasan</h4><p>Sumbu vertikal T (K); sumbu horizontal s (kJ/(kg·K)); luas di bawah garis 4-1 mewakili kalor evaporasi q_e; luas tertutup siklus mewakili kerja bersih.</p>
+  <h4>Definisi &amp; notasi</h4><p>Acuan batas atas konseptual (bukan perhitungan ulang penuh): COP meningkat saat T_evap naik atau T_cond turun.</p>
+  <h4>Rumus &amp; prosedur</h4><p>Gunakan diagram p-h untuk pembacaan cepat entalpi komponen dan diagram T-s untuk menjelaskan efisiensi suhu serta desuperheating.</p>
+  <h4>Contoh &amp; latihan</h4><p>Contoh: Menaikkan suhu evaporasi sebesar 3 K sambil menjaga T_cond tetap akan memperkecil tinggi vertikal kompresi pada diagram T-s dan memperkecil volume spesifik hisap, sehingga kapasitas kompresor meningkat sementara daya per TR menurun. Latihan: Mengapa panas buangan desuperheating pada puncak kurva T-s bersuhu jauh lebih tinggi dari suhu kondensasi jenuh?</p>
+  <h4>Batas Cakupan</h4><p>Alat bantu visual komplementer; analisis ireversibilitas/eksergi mendalam berada di Buku 68.</p>
+  <h4>Keterkaitan</h4><p>Mengakhiri bab diagram dan membuka Bab 3 (superheat & subcooling operasional). Rujukan: Stoecker & Jones (1983), Bab 10.</p>
+  <h4>Kesalahan umum</h4><p>Mencoba membaca nilai entalpi langsung dari sumbu horizontal diagram T-s.</p>
+  </details>
+
+</details>
+
+<details>
+<summary><h2>Bab 3: Superheat, Subcooling, dan Pengaruhnya pada Sistem Nyata</h2></summary>
+
+<p><strong>Catatan:</strong> Bab ini menguraikan pengukuran, pengaturan, dan dampak operasional superheat serta subcooling sebagai dua parameter diagnostik terpenting pada sistem kompresi uap.</p>
+
+  <details>
+  <summary><h3>A. Useful superheat evaporator vs non-useful superheat garis hisap</h3></summary>
+
+  <p><strong>Catatan:</strong> Membedakan pemanasan lanjut yang menghasilkan pendinginan ruang (di dalam evaporator) dari pemanasan lanjut parasitik di pipa hisap luar ruang.</p>
+  <p><strong>Brief:</strong></p>
+  <h4>Tujuan</h4><p>Pembaca mampu menilai mengapa isolasi pipa hisap yang buruk menurunkan kapasitas efektif dan menaikkan suhu tekan kompresor.</p>
+  <h4>Poin bahasan</h4><p>Useful superheat ΔT_sh,evap (terjadi di ujung koil evaporator, menjaga tidak ada liquid slugging); non-useful superheat ΔT_sh,line (terjadi di jalur pipa hisap di ruang hangat).</p>
+  <h4>Definisi &amp; notasi</h4><p>ΔT_sh,tot = T_suction - T_sat(p_suction) = ΔT_sh,evap + ΔT_sh,line.</p>
+  <h4>Rumus &amp; prosedur</h4><p>Ukur suhu dan tekanan baik di keluaran evaporator maupun di port hisap kompresor; jaga isolasi pipa hisap utuh untuk menekan ΔT_sh,line (< 2 hingga 3 K).</p>
+  <h4>Contoh &amp; latihan</h4><p>Contoh: Pada tekanan hisap konstan dengan T_sat = -5 °C, suhu keluar evaporator terbaca 0 °C (useful superheat = 5 K), sedangkan suhu masuk kompresor terbaca +11 °C akibat isolasi sobek (non-useful superheat = 11 K). Total superheat di kompresor mencapai 16 K sehingga volume spesifik gas naik dan suhu tekan melonjak. Latihan: Hitung ΔT_sh,tot jika T_sat = 2 °C dan T_suction = 10 °C.</p>
+  <h4>Batas Cakupan</h4><p>Fokus pada interpretasi parameter lapangan; spesifikasi ketebalan isolasi busa elastomer dirujuk ke katalog ASHRAE.</p>
+  <h4>Keterkaitan</h4><p>Terhubung ke setelan katup TXV pada Bab 7A. Rujukan: Whitman dkk. (2016), Bab 3; Dossat (1991), Bab 7.</p>
+  <h4>Kesalahan umum</h4><p>Menyetel katup ekspansi untuk mengejar superheat total 15 K di kompresor alih-alih 5 hingga 7 K di keluaran evaporator.</p>
+  </details>
+
+  <details>
+  <summary><h3>B. Subcooling kondensor dan pencegahan flash gas</h3></summary>
+
+  <p><strong>Catatan:</strong> Menjelaskan keuntungan penurunan suhu cairan di bawah titik jenuh kondensasi sebelum mencapai perangkat ekspansi.</p>
+  <p><strong>Brief:</strong></p>
+  <h4>Tujuan</h4><p>Pembaca mampu menghitung peningkatan kapasitas pendinginan spesifik akibat penambahan derajat subcooling.</p>
+  <h4>Poin bahasan</h4><p>Subcooling ΔT_sc = T_sat(p_cond) - T_liquid; pencegahan penguapan dini (flash gas) di pipa cair akibat penurunan tekanan vertikal atau panas sekitar.</p>
+  <h4>Definisi &amp; notasi</h4><p>Δq_e ≈ c_p,liq × ΔT_sc [kJ/kg]; persentase kenaikan kapasitas ≈ (Δq_e / q_e,0) × 100%.</p>
+  <h4>Rumus &amp; prosedur</h4><p>Pertahankan subcooling tipikal 4 K hingga 8 K pada sistem komersial berpipa cair sedang untuk memastikan cairan penuh memasuki katup ekspansi.</p>
+  <h4>Contoh &amp; latihan</h4><p>Contoh: Cairan refrigeran memiliki c_p,liq = 1,42 kJ/(kg·K) dan efek refrigerasi dasar q_e,0 = 142 kJ/kg. Penambahan subcooling ΔT_sc = 6 K meningkatkan kapasitas spesifik sebesar Δq_e = 1,42 × 6 = 8,52 kJ/kg atau naik 6,0% tanpa menambah laju alir massa kompresor. Latihan: Hitung kenaikan persentase q_e bila subcooling dinaikkan dari 2 K menjadi 8 K pada q_e,0 = 150 kJ/kg dan c_p,liq = 1,35 kJ/(kg·K).</p>
+  <h4>Batas Cakupan</h4><p>Berlaku untuk cairan tunggal di bawah suhu kritis; sistem transkritis CO2 dibahas di Bab 11C.</p>
+  <h4>Keterkaitan</h4><p>Menjadi landasan pencegahan flash gas pipa cair di Bab 4C. Rujukan: Whitman dkk. (2016), Bab 3; Dossat (1991), Bab 7.</p>
+  <h4>Kesalahan umum</h4><p>Mengisi refrigeran berlebihan (overcharge) semata-mata untuk menaikkan subcooling hingga membanjiri permukaan kondensor dan memicu tekanan tinggi.</p>
+  </details>
+
+  <details>
+  <summary><h3>C. Menentukan margin superheat aman 4 K hingga 8 K</h3></summary>
+
+  <p><strong>Catatan:</strong> Mengevaluasi kompromi antara perlindungan kompresor terhadap liquid floodback dengan pemanfaatan penuh luas perpindahan panas evaporator.</p>
+  <p><strong>Brief:</strong></p>
+  <h4>Tujuan</h4><p>Pembaca mampu menjelaskan akibat operasional jika superheat disetel terlalu rendah (< 2 K) ataupun terlalu tinggi (> 12 K).</p>
+  <h4>Poin bahasan</h4><p>Superheat terlalu rendah: risiko liquid slugging, pencucian oli di bantalan, dan patah katup kompresor; superheat terlalu tinggi: koil evaporator kelaparan (starved), kapasitas turun, suhu tekan naik.</p>
+  <h4>Definisi &amp; notasi</h4><p>Rentang kerja standar TXV/EXV: 4 K hingga 7 K (untuk kompresor modern berpendingin gas hisap, batas minimum pabrikan wajib diikuti).</p>
+  <h4>Rumus &amp; prosedur</h4><p>Sesuaikan superheat saat beban penuh stabil dan verifikasi tidak ada fluktuasi ekstrem (hunting) ketika beban turun.</p>
+  <h4>Contoh &amp; latihan</h4><p>Contoh: Evaporator ruang dingin memiliki 20% panjang pipa akhir yang digunakan untuk memanaskan lanjut uap pada setelan superheat 12 K. Dengan menyetel ulang TXV ke 5 K, area basah efektif untuk penguapan meningkat sehingga suhu ruang tercapai lebih cepat dan suhu tekan kompresor turun sekitar 8 K. Latihan: Sebutkan dua risiko mekanis jika kompresor beroperasi terus-menerus pada superheat 0 K.</p>
+  <h4>Batas Cakupan</h4><p>Prinsip pengaturan operasi sistem; mekanisme pegas internal TXV dibahas ringkas di Bab 7A.</p>
+  <h4>Keterkaitan</h4><p>Digunakan langsung pada diagnostik lapangan di Bab 17A. Rujukan: Whitman dkk. (2016), Bab 21.</p>
+  <h4>Kesalahan umum</h4><p>Menyamakan superheat minimum aman kompresor hermetik (berpendingin gas) dengan kompresor terbuka (open-drive).</p>
+  </details>
+
+  <details>
+  <summary><h3>D. Perhitungan praktis pengaruh superheat pada suhu tekan kompresor</h3></summary>
+
+  <p><strong>Catatan:</strong> Mengestimasi kenaikan suhu uap di sisi keluar kompresor ketika suhu masuk gas hisap meningkat.</p>
+  <p><strong>Brief:</strong></p>
+  <h4>Tujuan</h4><p>Pembaca mampu memprediksi risiko panas berlebih (overheating) pada sisi tekan kompresor akibat superheat berlebih.</p>
+  <h4>Poin bahasan</h4><p>Hubungan politropik pendekatan: T_2 / T_1 ≈ (p_2 / p_1)^((n-1)/n), dengan suhu wajib dalam Kelvin (K).</p>
+  <h4>Definisi &amp; notasi</h4><p>Kenaikan 1 K pada T_1 menghasilkan kenaikan T_2 lebih besar dari 1 K sebesar faktor (p_2/p_1)^((n-1)/n).</p>
+  <h4>Rumus &amp; prosedur</h4><p>Pastikan T_1 dan T_2 dihitung dalam Kelvin sebelum mengevaluasi rasio suhu, lalu konversikan kembali ke °C untuk dibandingkan terhadap batas oli.</p>
+  <h4>Contoh &amp; latihan</h4><p>Contoh: Pada rasio tekanan r_p = 5,0 dengan indeks politropik n = 1,18, faktor pengali suhu adalah 5,0^(0,18/1,18) = 1,278. Kenaikan suhu hisap ΔT_1 = 10 K akibat pipa hisap tidak terisolasi akan menaikkan suhu tekan sebesar ΔT_2 ≈ 12,8 K. Pada suhu batas oli 120 °C, selisih ini dapat memicu pemutusan proteksi HPS/suhu. Latihan: Hitung faktor pengali bila r_p = 7,0 dengan n = 1,18.</p>
+  <h4>Batas Cakupan</h4><p>Aproksimasi politropik gas ideal untuk tren operasional; data eksak suhu tekan diambil dari software katalog kompresor.</p>
+  <h4>Keterkaitan</h4><p>Menyiapkan dasar pembatasan rasio tekanan satu tingkat di Bab 5D. Rujukan: Stoecker & Jones (1983), Bab 10; Dossat (1991), Bab 7.</p>
+  <h4>Kesalahan umum</h4><p>Menghitung rasio suhu menggunakan °C langsung alih-alih Kelvin sehingga hasilnya menyimpang drastis.</p>
+  </details>
+
+  <details>
+  <summary><h3>E. Prosedur pengukuran superheat dan subcooling di lapangan</h3></summary>
+
+  <p><strong>Catatan:</strong> Menyusun urutan standar pembacaan pressure gauge dan termometer kontak untuk mendapatkan nilai ΔT_sh dan ΔT_sc yang dapat dipercaya.</p>
+  <p><strong>Brief:</strong></p>
+  <h4>Tujuan</h4><p>Pembaca mampu melaksanakan protokol pengukuran suhu-tekanan dan mendeteksi galat pembacaan sensor.</p>
+  <h4>Poin bahasan</h4><p>Konversi tekanan ukur (gauge) ke tekanan absolut dan suhu jenuh memakai tabel P-T refrigeran; pemasangan probe termometer menempel rapat dengan pasta termal dan isolasi.</p>
+  <h4>Definisi &amp; notasi</h4><p>ΔT_sh = T_pipe,suction - T_sat(p_suction); ΔT_sc = T_sat(p_liquid) - T_pipe,liquid.</p>
+  <h4>Rumus &amp; prosedur</h4><p>Tunggu sistem berjalan tunak minimal 15 hingga 20 menit setelah perubahan beban sebelum mencatat pembacaan akhir.</p>
+  <h4>Contoh &amp; latihan</h4><p>Contoh: Pada unit R-134a, tekanan hisap terukur 215 kPa(g) (316 kPa abs, T_sat = 2,1 °C) dan suhu pipa keluar evaporator 7,6 °C sehingga ΔT_sh = 5,5 K. Tekanan cair terukur 1.010 kPa(g) (1.111 kPa abs, T_sat = 43,3 °C) dan suhu pipa cair 38,0 °C sehingga ΔT_sc = 5,3 K (keduanya normal). Latihan: Tentukan kondisi sistem bila ΔT_sh = 16 K dan ΔT_sc = 0,5 K.</p>
+  <h4>Batas Cakupan</h4><p>Protokol pengukuran lapangan; tidak membahas kalibrasi elektronik manifold digital.</p>
+  <h4>Keterkaitan</h4><p>Menjadi alat diagnostik utama pada Bab 17A dan 17B. Rujukan: Whitman dkk. (2016), Bab 21.</p>
+  <h4>Kesalahan umum</h4><p>Mengukur suhu pipa dengan termometer inframerah ke permukaan tembaga mengilap sehingga pembacaan meleset hingga 10 K akibat emisivitas rendah.</p>
+  </details>
+
+</details>
+
+<details>
+<summary><h2>Bab 4: Kerugian Tekanan dan Pindah Panas pada Perpipaan Refrigeran</h2></summary>
+
+<p><strong>Catatan:</strong> Bab ini memetakan dampak ukuran pipa, gesekan, perbedaan elevasi, dan sirkulasi oli pelumas terhadap efisiensi dan keandalan siklus kompresi uap.</p>
+
+  <details>
+  <summary><h3>A. Rugi tekanan pipa hisap (suction line) dan dampaknya</h3></summary>
+
+  <p><strong>Catatan:</strong> Mengkuantifikasi penalti kapasitas dan daya kompresor akibat kehilangan tekanan di sepanjang pipa hisap.</p>
+  <p><strong>Brief:</strong></p>
+  <h4>Tujuan</h4><p>Pembaca mampu menerjemahkan batas rugi tekanan pipa hisap menjadi penurunan suhu jenuh ekivalen (biasanya dibatasi 1 K).</p>
+  <h4>Poin bahasan</h4><p>Aturan desain praktis ASHRAE: rugi tekanan pipa hisap setara ΔT_sat ≤ 1 K (lebih ketat dibanding pipa tekan dan cair) karena kerapatan uap sangat sensitif terhadap penurunan tekanan.</p>
+  <h4>Definisi &amp; notasi</h4><p>Δp_f = f × (L_eq / D) × (ρ × v² / 2) [Pa]; L_eq = L_straight + Σ L_fittings.</p>
+  <h4>Rumus &amp; prosedur</h4><p>Gunakan tabel kapasitas pipa berdasarkan satuan penurunan suhu jenuh ekivalen (ΔT_sat = 1 K untuk suction line) dan perhitungkan semua elbow/katup.</p>
+  <h4>Contoh &amp; latihan</h4><p>Contoh: Pipa hisap sepanjang L_eq = 24 m mengalirkan uap R-134a (ρ = 15,2 kg/m³, v = 8,0 m/s, f = 0,020, D = 0,035 m). Rugi gesekannya Δp_f = 0,020 × (24/0,035) × (15,2 × 64 / 2) = 6.670 Pa (6,7 kPa), setara penurunan suhu jenuh sekitar 0,6 K sehingga masih di bawah batas aman 1 K. Latihan: Hitung Δp_f bila diameter pipa diperkecil menjadi D = 0,028 m (v naik menjadi 12,5 m/s).</p>
+  <h4>Batas Cakupan</h4><p>Prinsip ukuran pipa refrigeran; detail penyolderan brazing pipa tembaga berada di luar cakupan.</p>
+  <h4>Keterkaitan</h4><p>Melengkapi pemahaman penyimpangan p-h di Bab 2D. Rujukan: ASHRAE (2022), Bab 1; Dossat (1991), Bab 14.</p>
+  <h4>Kesalahan umum</h4><p>Memperkecil diameter pipa hisap hanya untuk menghemat biaya tembaga sehingga rugi tekanan melampaui 3 K dan menurunkan kapasitas kompresor.</p>
+  </details>
+
+  <details>
+  <summary><h3>B. Rugi tekanan pipa tekan (discharge line)</h3></summary>
+
+  <p><strong>Catatan:</strong> Membahas perancangan pipa panas dari kompresor menuju kondensor termasuk dampak rugi tekan terhadap daya dan kebisingan pulsasi.</p>
+  <p><strong>Brief:</strong></p>
+  <h4>Tujuan</h4><p>Pembaca mampu menetapkan rentang kecepatan uap dan batas ΔT_sat pada pipa tekan (umumnya ≤ 1 K hingga 2 K).</p>
+  <h4>Poin bahasan</h4><p>Kecepatan uap pipa tekan lebih tinggi dibanding suction line (umumnya 10 hingga 18 m/s) untuk memastikan oli terbawa ke oil separator atau kondensor.</p>
+  <h4>Definisi &amp; notasi</h4><p>Kehilangan tekanan tinggi menaikkan beban tekan kompresor tanpa menaikkan kapasitas evaporator.</p>
+  <h4>Rumus &amp; prosedur</h4><p>Tambahkan muffler atau loop getaran (vibration eliminator) bila jarak pendek dari kompresor menimbulkan getaran mekanis.</p>
+  <h4>Contoh &amp; latihan</h4><p>Contoh: Sebuah pipa tekan mengalami Δp = 45 kPa pada T_cond = 42 °C sehingga tekanan keluar kompresor naik setara +1,5 K suhu kondensasi. Akibatnya daya listrik kompresor naik sekitar 2% hingga 3% sepanjang jam operasi. Latihan: Mengapa isolasi akustik dan penyangga anti-getar penting dipasang pada pipa tekan panjang?</p>
+  <h4>Batas Cakupan</h4><p>Aspek termofluida pipa tekan; perhitungan stres termal ekspansi pipa industri dibahas pada rumpun Konstruksi.</p>
+  <h4>Keterkaitan</h4><p>Berlanjut ke pipa cair di Subbab 4C. Rujukan: ASHRAE (2022), Bab 1; Stoecker & Jones (1983), Bab 11.</p>
+  <h4>Kesalahan umum</h4><p>Merancang pipa tekan terlalu besar pada beban parsial sehingga kecepatan turun dan oli tertahan tidak sampai ke oil separator.</p>
+  </details>
+
+  <details>
+  <summary><h3>C. Rugi tekanan pipa cair (liquid line) dan risiko flash gas</h3></summary>
+
+  <p><strong>Catatan:</strong> Menghitung kehilangan tekanan statis akibat elevasi vertikal (riser) ditambah gesekan pipa terhadap margin subcooling.</p>
+  <p><strong>Brief:</strong></p>
+  <h4>Tujuan</h4><p>Pembaca mampu memeriksa apakah kenaikan vertikal pipa cair akan memicu pembentukan flash gas sebelum masuk katup ekspansi.</p>
+  <h4>Poin bahasan</h4><p>Tekanan hidrostatis vertikal Δp_stat = ρ_liq × g × H; batas total penurunan tekanan Δp_tot = Δp_stat + Δp_f < Δp_subcool.</p>
+  <h4>Definisi &amp; notasi</h4><p>Δp_stat = ρ_liq × 9,81 × H [Pa]; sisa margin subcooling ΔT_margin = ΔT_sc - ΔT_loss.</p>
+  <h4>Rumus &amp; prosedur</h4><p>Jika riser vertikal sangat tinggi (> 10 hingga 15 m), tingkatkan subcooling melalui subcooler mekanis atau SLHX (Bab 12).</p>
+  <h4>Contoh &amp; latihan</h4><p>Contoh: Cairan R-134a (ρ_liq = 1.138 kg/m³ pada 42 °C) dipompa naik setinggi H = 12 m ke unit evaporator di atap. Penurunan tekanan hidrostatisnya Δp_stat = 1.138 × 9,81 × 12 = 133.965 Pa (134 kPa). Ditambah gesekan 20 kPa (total 154 kPa), suhu jenuh turun sekitar 5,4 K. Jika subcooling kondensor hanya 3 K, cairan akan mendidih menjadi flash gas di depan katup! Latihan: Tentukan subcooling minimum aman agar margin tersisa minimal 2 K.</p>
+  <h4>Batas Cakupan</h4><p>Fokus pada pencegahan flash gas pipa cair; pemilihan pompa cair refrigeran industri dibahas di Bab 13.</p>
+  <h4>Keterkaitan</h4><p>Menghubungkan Bab 3B (subcooling) dengan Bab 12 (SLHX/subcooler). Rujukan: ASHRAE (2022), Bab 1; Dossat (1991), Bab 14.</p>
+  <h4>Kesalahan umum</h4><p>Hanya menghitung gesekan pipa horizontal dan melupakan tekanan hidrostatis ketika kondensor berada di lantai dasar sementara evaporator di atap.</p>
+  </details>
+
+  <details>
+  <summary><h3>D. Kecepatan aliran minimum untuk kembalinya oli pelumas</h3></summary>
+
+  <p><strong>Catatan:</strong> Menjelaskan bagaimana oli pelumas terbawa bersama aliran gas refrigeran dan risiko akumulasi oli di evaporator saat beban parsial.</p>
+  <p><strong>Brief:</strong></p>
+  <h4>Tujuan</h4><p>Pembaca mampu memeriksa kecepatan minimum pipa vertikal naik (riser) pada kondisi beban minimum sistem.</p>
+  <h4>Poin bahasan</h4><p>Kecepatan minimum tipikal: pipa horizontal (2,5 hingga 4 m/s), pipa vertikal naik (5 hingga 8 m/s tergantung jenis refrigeran dan tekanan).</p>
+  <h4>Definisi &amp; notasi</h4><p>v = (4 × m_dot) / (π × D² × ρ_g) [m/s]; verifikasi v pada kondisi beban terendah (turndown), bukan hanya beban 100%.</p>
+  <h4>Rumus &amp; prosedur</h4><p>Pada sistem beban sangat fluktuatif, gunakan konfigurasi double suction riser agar pada beban rendah gas tetap mengalir cepat di pipa kecil.</p>
+  <h4>Contoh &amp; latihan</h4><p>Contoh: Pada beban 100%, pipa vertikal D = 0,041 m (A = 1,32×10⁻³ m²) mengalirkan uap m_dot = 0,18 kg/s (ρ_g = 15 kg/m³) dengan kecepatan v = 0,18 / (1,32e-3 × 15) = 9,09 m/s. Saat beban turun ke 35%, kecepatan jatuh menjadi 3,18 m/s (terlalu lambat untuk mengangkat oli vertikal). Double suction riser wajib dipakai. Latihan: Hitung kecepatan pada beban 50% untuk pipa yang sama.</p>
+  <h4>Batas Cakupan</h4><p>Prinsip aliran dua-fasa praktis untuk pengembalian oli; kimia viskositas oli POE/AB dirujuk ke ASHRAE bab pelumasan.</p>
+  <h4>Keterkaitan</h4><p>Melengkapi perancangan perpipaan di Subbab 4E. Rujukan: ASHRAE (2022), Bab 1 & 7; Dossat (1991), Bab 14.</p>
+  <h4>Kesalahan umum</h4><p>Memilih ukuran pipa berdasarkan beban puncak saja tanpa mengecek kecepatan angkat oli pada beban minimum 25% hingga 40%.</p>
+  </details>
+
+  <details>
+  <summary><h3>E. Jebakan oli (oil trap) dan kemiringan pipa horizontal</h3></summary>
+
+  <p><strong>Catatan:</strong> Menguraikan aturan praktis tata letak pipa miring searah aliran, P-trap di kaki riser, dan inverted trap pada koneksi evaporator.</p>
+  <p><strong>Brief:</strong></p>
+  <h4>Tujuan</h4><p>Pembaca mampu menilai kesalahan tata letak perpipaan yang menyebabkan kegagalan pelumasan kompresor.</p>
+  <h4>Poin bahasan</h4><p>Kemiringan pipa horizontal (minimal 1:200 atau ~0,5% searah aliran gas menuju kompresor/separator); P-trap di dasar setiap riser vertikal dan interval per 6 hingga 9 m tinggi.</p>
+  <h4>Definisi &amp; notasi</h4><p>Inverted trap di atas keluaran evaporator untuk mencegah refrigeran cair mengalir gravitasi ke kompresor saat mati (off-cycle migration).</p>
+  <h4>Rumus &amp; prosedur</h4><p>Lakukan inspeksi gambar isometrik pipa sebelum instalasi: pastikan tidak ada kantong pipa bawah yang tidak memiliki saluran keluar oli.</p>
+  <h4>Contoh &amp; latihan</h4><p>Contoh: Sebuah cold storage dengan evaporator di lantai 1 dan kondensing unit di lantai 2 (riser hisap 8 m) dilengkapi satu P-trap di kaki riser dan satu inverted trap di bagian atas sebelum masuk ke header horizontal kompresor. Konfigurasi ini memastikan oli tidak kembali membanjiri evaporator saat unit berhenti. Latihan: Sebutkan akibat jangka panjang bagi kompresor jika P-trap dipasang terlalu besar atau tanpa riser yang tepat.</p>
+  <h4>Batas Cakupan</h4><p>Pedoman instalasi perpipaan lapangan; sistem oil separator coalescing industri dijelaskan ringkas pada Bab 15E.</p>
+  <h4>Keterkaitan</h4><p>Menutup bab perpipaan dan membuka Bab 5 (siklus nyata vs ideal). Rujukan: Dossat (1991), Bab 14; Whitman dkk. (2016), Bab 20.</p>
+  <h4>Kesalahan umum</h4><p>Memiringkan pipa hisap berlawanan arah aliran gas sehingga oli menggenang di bagian terendah koil evaporator.</p>
+  </details>
+
+</details>
+
+<details>
+<summary><h2>Bab 5: Siklus Kompresi Uap Nyata vs Ideal: Penyimpangan Operasional</h2></summary>
+
+<p><strong>Catatan:</strong> Bab ini mengkuantifikasi kehilangan kinerja di dalam kompresor nyata meliputi efisiensi volumetrik, efisiensi isentropik, rasio tekanan batas, dan panas motor.</p>
+
+  <details>
+  <summary><h3>A. Rugi tekanan katup hisap dan katup tekan kompresor</h3></summary>
+
+  <p><strong>Catatan:</strong> Menjelaskan selisih antara tekanan yang terbaca di port servis luar terhadap tekanan aktual di dalam ruang silinder kompresor.</p>
+  <p><strong>Brief:</strong></p>
+  <h4>Tujuan</h4><p>Pembaca mampu menguraikan mengapa penurunan tekanan internal di katup menaikkan rasio tekanan kerja efektif.</p>
+  <h4>Poin bahasan</h4><p>Wire drawing (penyempitan aliran melewati pelat katup hisap/tekan); rasio tekanan internal > rasio tekanan eksternal terukur.</p>
+  <h4>Definisi &amp; notasi</h4><p>r_p,int = (p_cond + Δp_dv) / (p_evap - Δp_sv) > p_cond / p_evap.</p>
+  <h4>Rumus &amp; prosedur</h4><p>Perhitungkan selisih ini saat mendiagnosis katup kompresor aus atau terkerak karbon (suhu tekan naik tidak wajar).</p>
+  <h4>Contoh &amp; latihan</h4><p>Contoh: Tekanan eksternal terbaca p_evap = 300 kPa dan p_cond = 1.200 kPa (r_p,ext = 4,00). Jika rugi katup hisap Δp_sv = 25 kPa dan katup tekan Δp_dv = 40 kPa, rasio tekanan internal menjadi r_p,int = 1.240 / 275 = 4,51 (+12,7%). Latihan: Hitung r_p,int bila pelat katup tekan sebagian tersumbat sehingga Δp_dv naik menjadi 80 kPa.</p>
+  <h4>Batas Cakupan</h4><p>Pemetaan dampak sistem; metalurgi pelat katup dan pegas kompresor dibahas pada Buku 51.</p>
+  <h4>Keterkaitan</h4><p>Terhubung ke efisiensi volumetrik di Subbab 5B. Rujukan: Stoecker & Jones (1983), Bab 11; Dossat (1991), Bab 10.</p>
+  <h4>Kesalahan umum</h4><p>Menilai kondisi internal kompresor semata-mata dari pembacaan manifold gauge luar tanpa memeriksa suhu tekan dan arus motor.</p>
+  </details>
+
+  <details>
+  <summary><h3>B. Efisiensi volumetrik dan efisiensi isentropik kompresor</h3></summary>
+
+  <p><strong>Catatan:</strong> Membedakan dua ukuran efisiensi utama kompresor: efisiensi volumetrik (kapasitas aliran massa) dan efisiensi isentropik (kebutuhan daya).</p>
+  <p><strong>Brief:</strong></p>
+  <h4>Tujuan</h4><p>Pembaca mampu menghitung laju alir massa aktual dari volume langkah kompresor (displacement) dan efisiensi volumetrik.</p>
+  <h4>Poin bahasan</h4><p>Efisiensi volumetrik η_v = V_dot,act / V_dot,disp (dipengaruhi volume ruang sisa/clearance c dan rasio tekanan); efisiensi isentropik η_s = (h_2s - h_1) / (h_2a - h_1).</p>
+  <h4>Definisi &amp; notasi</h4><p>η_v,c = 1 + c - c × (p_2/p_1)^(1/k); m_dot = (η_v × V_dot,disp) / v_1 [kg/s].</p>
+  <h4>Rumus &amp; prosedur</h4><p>Gunakan kedua nilai efisiensi ini dari kurva pabrikan ketika memvalidasi apakah kompresor memenuhi kapasitas desain pada rasio tekanan tinggi.</p>
+  <h4>Contoh &amp; latihan</h4><p>Contoh: Kompresor torak memiliki V_dot,disp = 0,020 m³/s, ruang sisa c = 0,04, dan bekerja pada r_p = 5,0 dengan k = 1,18. Efisiensi volumetrik clearance η_v,c = 1 + 0,04 - 0,04 × 5,0^(1/1,18) = 1,04 - 0,156 = 0,884 (88,4%). Jika v_1 = 0,065 m³/kg, maka m_dot = (0,884 × 0,020) / 0,065 = 0,272 kg/s. Latihan: Hitung η_v,c saat r_p meningkat ke 8,0.</p>
+  <h4>Batas Cakupan</h4><p>Evaluasi performa tingkat sistem; perancangan mekanik ruang sisa silinder ada di Buku 51.</p>
+  <h4>Keterkaitan</h4><p>Mendasari pemilihan batas satu tingkat di Subbab 5D. Rujukan: Stoecker & Jones (1983), Bab 11; Dossat (1991), Bab 10.</p>
+  <h4>Kesalahan umum</h4><p>Menganggap efisiensi volumetrik kompresor bernilai konstan 90% di semua suhu evaporasi dan kondensasi.</p>
+  </details>
+
+  <details>
+  <summary><h3>C. Dampak panas motor dan rugi non-adiabatik</h3></summary>
+
+  <p><strong>Catatan:</strong> Membedakan jalur panas motor pada kompresor hermetik/semi-hermetik (masuk ke refrigeran) dibanding kompresor terbuka (lepas ke udara ruang).</p>
+  <p><strong>Brief:</strong></p>
+  <h4>Tujuan</h4><p>Pembaca mampu menghitung perbedaan beban kondensor antara kompresor hermetik dan kompresor open-drive pada kapasitas pendinginan yang sama.</p>
+  <h4>Poin bahasan</h4><p>Pada kompresor hermetik, rugi listrik motor (1 - η_motor) ikut diserap gas hisap sehingga menaikkan suhu masuk kompresi dan beban kondensor.</p>
+  <h4>Definisi &amp; notasi</h4><p>W_elec = W_shaft / η_motor; untuk hermetik: Q_cond = Q_evap + W_elec; untuk open-drive: Q_cond ≈ Q_evap + W_shaft.</p>
+  <h4>Rumus &amp; prosedur</h4><p>Gunakan daya listrik total (W_elec) sebagai beban tambahan kondensor saat memilih ukuran kondensor unit hermetik/semi-hermetik.</p>
+  <h4>Contoh &amp; latihan</h4><p>Contoh: Sistem 100 kW pendinginan menggunakan kompresor hermetik dengan W_shaft = 22 kW dan η_motor = 0,88 sehingga W_elec = 25,0 kW. Beban kondensor yang harus dibuang adalah Q_cond = 100 + 25,0 = 125,0 kW. Pada tipe open-drive, beban kondensor mendekati 122,0 kW (sisa 3 kW memanaskan ruang mesin). Latihan: Hitung beban ventilasi ruang mesin tambahan jika dipakai open-drive 122 kW.</p>
+  <h4>Batas Cakupan</h4><p>Neraca energi sistem; desain lilitan motor listrik ada di cabang Kelistrikan.</p>
+  <h4>Keterkaitan</h4><p>Berhubungan dengan ventilasi ruang mesin pada Bab 18A. Rujukan: Dossat (1991), Bab 10; ASHRAE (2022), Bab 1.</p>
+  <h4>Kesalahan umum</h4><p>Menggunakan daya poros katalog alih-alih daya listrik masuk saat menghitung panas buangan kondensor unit hermetik.</p>
+  </details>
+
+  <details>
+  <summary><h3>D. Batas rasio tekanan kompresi satu tingkat</h3></summary>
+
+  <p><strong>Catatan:</strong> Menguraikan ambang batas rasio tekanan (r_p ≈ 7 hingga 10) di mana efisiensi volumetrik jatuh dan suhu tekan melampaui batas aman oli.</p>
+  <p><strong>Brief:</strong></p>
+  <h4>Tujuan</h4><p>Pembaca mampu memutuskan kapan sistem satu tingkat harus diganti menjadi sistem dua tingkat (two-stage) atau kaskade.</p>
+  <h4>Poin bahasan</h4><p>Batas rasio tekanan tipikal: kompresor torak 1 tingkat ≤ 8 hingga 10; kompresor amonia R-717 lebih ketat karena suhu tekan tinggi (> 130 °C).</p>
+  <h4>Definisi &amp; notasi</h4><p>Jika r_p = p_cond / p_evap > 8 (atau ΔT_lift > 60 K), evaluasi konfigurasi dua tingkat dengan r_p,stage ≈ √r_p.</p>
+  <h4>Rumus &amp; prosedur</h4><p>Periksa data suhu tekan katalog kompresor untuk refrigeran yang dipilih (khususnya R-717 dan R-32 yang bersuhu tekan tinggi).</p>
+  <h4>Contoh &amp; latihan</h4><p>Contoh: Freezer R-404A/alternatif bekerja pada T_evap = -35 °C (p = 166 kPa) dan T_cond = 45 °C (p = 2.049 kPa), sehingga r_p = 2.049 / 166 = 12,34 (jauh di atas 8). Bila dibagi dua tingkat pada tekanan antara optimal p_i = √(166 × 2.049) = 583 kPa, rasio tekanan tiap tingkat turun menjadi hanya 3,51. Latihan: Tentukan rasio tekanan per tingkat untuk r_p total = 16,0.</p>
+  <h4>Batas Cakupan</h4><p>Kriteria seleksi arsitektur siklus; perhitungan rinci flash tank ada di Bab 9.</p>
+  <h4>Keterkaitan</h4><p>Menjadi jembatan langsung menuju Bab 9 (siklus multi-tekanan). Rujukan: Stoecker & Jones (1983), Bab 10 & 14.</p>
+  <h4>Kesalahan umum</h4><p>Memaksa satu kompresor satu tingkat bekerja terus-menerus pada rasio tekanan > 12 hingga oli terbakar dan pelat katup patah.</p>
+  </details>
+
+  <details>
+  <summary><h3>E. Neraca energi keseluruhan dan COP sistem total</h3></summary>
+
+  <p><strong>Catatan:</strong> Membedakan COP kompresor murni terhadap COP sistem total (system COP) yang mencakup kipas evaporator, kipas kondensor, dan pompa air.</p>
+  <p><strong>Brief:</strong></p>
+  <h4>Tujuan</h4><p>Pembaca mampu menghitung COP sistem total dan mengidentifikasi porsi daya bantu (parasitic load) yang signifikan.</p>
+  <h4>Poin bahasan</h4><p>COP_comp = Q_e / W_comp; COP_sys = Q_e / (W_comp + W_fan,evap + W_fan,cond + W_pump).</p>
+  <h4>Definisi &amp; notasi</h4><p>Daya total P_tot = W_comp + Σ W_aux; efisiensi nyata gedung harus dinilai dengan COP_sys.</p>
+  <h4>Rumus &amp; prosedur</h4><p>Cantumkan kedua metrik (COP_comp dan COP_sys) dalam audit energi agar tidak terjadi perbandingan yang menyesatkan.</p>
+  <h4>Contoh &amp; latihan</h4><p>Contoh: Chiller water-cooled berkapasitas 350 kW memakai kompresor 68 kW (COP_comp = 5,15), ditambah pompa air dingin 9 kW, pompa kondensor 8 kW, dan kipas menara pendingin 5 kW (total daya bantu 22 kW). Maka COP_sys = 350 / (68 + 22) = 3,89 (turun 24,5% dari COP kompresor). Latihan: Hitung persentase kenaikan daya bantu jika pompa kondensor naik dari 8 kW ke 14 kW.</p>
+  <h4>Batas Cakupan</h4><p>Audit daya tingkat sistem; perhitungan hidrolik pompa dibahas pada cabang Mekanika Fluida.</p>
+  <h4>Keterkaitan</h4><p>Menutup kelompok dasar siklus dan membuka Bab 6 (penukar kalor sebagai bagian siklus). Rujukan: ASHRAE (2022), Bab 1; Whitman dkk. (2016), Bab 3.</p>
+  <h4>Kesalahan umum</h4><p>Menilai efisiensi pabrik pendingin hanya dari katalog kompresor tanpa menambahkan daya kipas dan pompa sirkulasi.</p>
+  </details>
+
+</details>
+
+<details>
+<summary><h2>Bab 6: Penukar Kalor Sisi Rendah dan Tinggi sebagai Bagian Siklus</h2></summary>
+
+<p><strong>Catatan:</strong> Bab ini memetakan pemilihan jenis evaporator dan kondensor serta pengaruh selisih suhu pendekatan dan pengotoran terhadap tekanan operasi siklus.</p>
+
+  <details>
+  <summary><h3>A. Evaporator ekspansi langsung (DX) vs banjir (flooded)</h3></summary>
+
+  <p><strong>Catatan:</strong> Membandingkan arsitektur aliran refrigeran di dalam pipa (DX) versus di luar pipa dalam bejana shell (flooded) pada sistem skala menengah-besar.</p>
+  <p><strong>Brief:</strong></p>
+  <h4>Tujuan</h4><p>Pembaca mampu memilih antara evaporator DX dan flooded berdasarkan kapasitas, volume muatan refrigeran, dan kebutuhan pemisahan oli.</p>
+  <h4>Poin bahasan</h4><p>DX evaporator (aliran dalam pipa, muatan refrigeran kecil, pengembalian oli mudah, butuh superheat 4 hingga 7 K); flooded evaporator (rendam penuh, koefisien panas tinggi, ΔT lebih kecil, muatan refrigeran besar).</p>
+  <h4>Definisi &amp; notasi</h4><p>Persamaan dasar perpindahan panas Q = U × A × LMTD [W].</p>
+  <h4>Rumus &amp; prosedur</h4><p>Pilih DX untuk chiller kecil-menengah (< 300 TR) dan sistem split/komersial; pilih flooded untuk chiller sentrifugal besar dan industri.</p>
+  <h4>Contoh &amp; latihan</h4><p>Contoh: Chiller sentrifugal 500 TR memakai flooded evaporator dengan pendekatan suhu 1,5 K sehingga T_evap dapat dioperasikan 2 K hingga 3 K lebih tinggi dibanding DX (menghemat daya kompresor sekitar 5% hingga 8%), namun membutuhkan sistem oil skimmer khusus. Latihan: Sebutkan dua keunggulan praktis evaporator DX pada unit toko ritel.</p>
+  <h4>Batas Cakupan</h4><p>Pemetaan siklus dan pemilihan sistem; desain mekanis baffle shell-and-tube berada di Buku 52.</p>
+  <h4>Keterkaitan</h4><p>Terhubung ke float valve pada Bab 7D dan liquid overfeed pada Bab 13. Rujukan: Stoecker & Jones (1983), Bab 12; Dossat (1991), Bab 12.</p>
+  <h4>Kesalahan umum</h4><p>Memilih flooded evaporator tanpa mempertimbangkan biaya tambahan volume muatan refrigeran dan risiko pembekuan tabung air.</p>
+  </details>
+
+  <details>
+  <summary><h3>B. Kondensor berpendingin udara, air, dan evaporatif</h3></summary>
+
+  <p><strong>Catatan:</strong> Membandingkan suhu kondensasi operasional, kebutuhan air, dan konsumsi daya kipas/pompa dari ketiga tipe kondensor utama.</p>
+  <p><strong>Brief:</strong></p>
+  <h4>Tujuan</h4><p>Pembaca mampu memilih jenis kondensor yang sesuai dengan ketersediaan air, iklim lembap tropis, dan kapasitas pendinginan.</p>
+  <h4>Poin bahasan</h4><p>Air-cooled (mengacu ke suhu bola kering T_db, T_cond tertinggi); water-cooled + cooling tower (mengacu ke suhu bola basah T_wb, T_cond menengah-rendah); evaporative (gabungan langsung, efisien untuk amonia industri).</p>
+  <h4>Definisi &amp; notasi</h4><p>Acuan praktis: air-cooled T_cond ≈ T_db + 12 K; water-cooled T_cond ≈ T_wb + 9 K hingga 12 K.</p>
+  <h4>Rumus &amp; prosedur</h4><p>Pada iklim tropis lembap (T_db = 34 °C, T_wb = 27 °C), evaluasi ketersediaan air bersih dan perawatan kerak sebelum memilih water-cooled.</p>
+  <h4>Contoh &amp; latihan</h4><p>Contoh: Di lokasi bersuhu T_db = 34 °C dan T_wb = 27 °C, kondensor berpendingin udara bekerja sekitar T_cond = 46 °C, sedangkan water-cooled dengan cooling tower bekerja sekitar T_cond = 38 °C (8 K lebih rendah). Selisih 8 K ini menghemat daya kompresor sekitar 18% hingga 22% pada kapasitas besar. Latihan: Mengapa air-cooled tetap dominan untuk AC rumah dan toko kecil di bawah 50 TR?</p>
+  <h4>Batas Cakupan</h4><p>Seleksi jenis kondensor pada siklus; desain kimia pengolahan air cooling tower berada di luar cakupan.</p>
+  <h4>Keterkaitan</h4><p>Berlanjut ke suhu pendekatan di Subbab 6C. Rujukan: Stoecker & Jones (1983), Bab 13; ASHRAE (2022), Bab 1.</p>
+  <h4>Kesalahan umum</h4><p>Memilih water-cooled condenser tanpa menganggarkan perawatan water treatment untuk mencegah lumut dan kerak kalsium karbonat.</p>
+  </details>
+
+  <details>
+  <summary><h3>C. Suhu pendekatan (approach temperature) dan TD</h3></summary>
+
+  <p><strong>Catatan:</strong> Mengkuantifikasi hubungan antara luas permukaan penukar kalor, selisih suhu fluida, dan efisiensi energi siklus.</p>
+  <p><strong>Brief:</strong></p>
+  <h4>Tujuan</h4><p>Pembaca mampu menggunakan approach temperature untuk menilai kinerja awal evaporator maupun kondensor chiller.</p>
+  <h4>Poin bahasan</h4><p>Approach temperature kondensor = T_cond - T_water,out (khas 1,5 K hingga 3,5 K pada shell-and-tube bersih); approach evaporator = T_water,out - T_evap (khas 1,5 K hingga 3,0 K).</p>
+  <h4>Definisi &amp; notasi</h4><p>ΔT_app,cond = T_cond - T_cw,out; nilai yang membesar > 5 K merupakan sinyal kuat terjadinya fouling atau gas non-kondensabel.</p>
+  <h4>Rumus &amp; prosedur</h4><p>Catat approach temperature saat komisioning sebagai patokan (baseline) pemantauan perawatan sepanjang umur pembangkit.</p>
+  <h4>Contoh &amp; latihan</h4><p>Contoh: Chiller water-cooled menghasilkan air kondensor keluar T_cw,out = 35,0 °C dengan suhu jenuh kondensasi T_cond = 37,5 °C (approach = 2,5 K, bersih). Setelah satu tahun tanpa pencucian tabung, T_cond naik ke 41,2 °C pada T_cw,out yang sama (approach = 6,2 K), menandakan kerak berat. Latihan: Tentukan apakah evaporator bermasalah jika T_chw,out = 7,0 °C dan T_evap = 1,2 °C (baseline 2,0 K).</p>
+  <h4>Batas Cakupan</h4><p>Indikator kinerja operasional; perhitungan LMTD koreksi aliran silang dibahas pada rumpun Perpindahan Kalor.</p>
+  <h4>Keterkaitan</h4><p>Dipakai dalam diagnostik fouling pada Bab 17B. Rujukan: Whitman dkk. (2016), Bab 22; ASHRAE (2022), Bab 1.</p>
+  <h4>Kesalahan umum</h4><p>Hanya memantau suhu air keluar kondensor tanpa membandingkannya dengan suhu jenuh tekanan kondensasi.</p>
+  </details>
+
+  <details>
+  <summary><h3>D. Pengaruh fouling permukaan pipa terhadap tekanan kondensasi</h3></summary>
+
+  <p><strong>Catatan:</strong> Menjelaskan dampak penurunan koefisien perpindahan panas U akibat debu sirip (udara) atau kerak air terhadap daya listrik kompresor.</p>
+  <p><strong>Brief:</strong></p>
+  <h4>Tujuan</h4><p>Pembaca mampu menghitung peningkatan kebutuhan luas atau suhu kondensasi akibat nilai tahanan fouling tertentu.</p>
+  <h4>Poin bahasan</h4><p>1/U_dirty = 1/U_clean + R_f [m²·K/W]; kenaikan T_cond ≈ (ΔU / U) × ΔT_m.</p>
+  <h4>Definisi &amp; notasi</h4><p>Penalti daya listrik kasar: setiap kenaikan T_cond sebesar 1 K menaikkan daya kompresor sekitar 2% hingga 3%.</p>
+  <h4>Rumus &amp; prosedur</h4><p>Jadwalkan pencucian sirip kondensor (coil cleaning) dan tube brushing sebelum puncak musim panas agar approach tetap rendah.</p>
+  <h4>Contoh &amp; latihan</h4><p>Contoh: Kondensor chiller 150 TR mengalami kenaikan T_cond sebesar 4 K akibat kerak lumpur. Dengan penalti daya 2,5% per K, daya kompresor melonjak sekitar 10%. Jika daya awal 100 kW selama 4.000 jam/tahun, pemborosan energi mencapai 40.000 kWh/tahun. Latihan: Hitung pemborosan kWh/tahun bila T_cond naik 3 K pada kompresor 80 kW yang beroperasi 3.500 jam/tahun.</p>
+  <h4>Batas Cakupan</h4><p>Dampak pengotoran pada operasi siklus; kimia bahan pembersih kerak tidak dibahas.</p>
+  <h4>Keterkaitan</h4><p>Menyiapkan pembahasan strategi efisiensi di Bab 16E. Rujukan: Stoecker & Jones (1983), Bab 13.</p>
+  <h4>Kesalahan umum</h4><p>Menunggu sampai alarm High Pressure Cutout (HPS) berbunyi baru membersihkan sirip kondensor yang sudah tersumbat.</p>
+  </details>
+
+  <details>
+  <summary><h3>E. Pengendalian tekanan kepala (head pressure control)</h3></summary>
+
+  <p><strong>Catatan:</strong> Menguraikan mengapa tekanan kondensasi tidak boleh jatuh terlalu rendah (saat malam dingin atau hujan deras) agar katup ekspansi tetap bekerja.</p>
+  <p><strong>Brief:</strong></p>
+  <h4>Tujuan</h4><p>Pembaca mampu memilih metode pengendalian kecepatan kipas kondensor (fan cycling/VSD) atau flooding valve.</p>
+  <h4>Poin bahasan</h4><p>Katup ekspansi membutuhkan perbedaan tekanan minimum (Δp = p_cond - p_evap) agar laju alir refrigeran tetap terpenuhi saat kapasitas evaporator penuh.</p>
+  <h4>Definisi &amp; notasi</h4><p>Batas minimum Δp katup ekspansi umumnya menjaga T_cond ≥ 25 °C hingga 30 °C pada sistem lama (lebih rendah jika memakai EXV modern).</p>
+  <h4>Rumus &amp; prosedur</h4><p>Gunakan VSD pada kipas kondensor untuk menurunkan tekanan secara lembut tanpa fluktuasi tajam dibanding sistem on-off bertahap.</p>
+  <h4>Contoh &amp; latihan</h4><p>Contoh: Unit kondensor atap beroperasi pada malam hari bersuhu 18 °C sehingga T_cond jatuh ke 22 °C. Perbedaan tekanan melewati TXV berkurang drastis sehingga aliran refrigeran ke evaporator tercekik dan suhu superheat melonjak. Dengan mengatur VSD kipas agar menjaga T_cond minimum 30 °C, tekanan kerja tetap stabil. Latihan: Mengapa EXV elektronik memungkinkan T_cond turun lebih rendah dibanding TXV mekanis?</p>
+  <h4>Batas Cakupan</h4><p>Kontrol tekanan kondensasi sistem; skema pengkabelan VSD berada di cabang Kelistrikan.</p>
+  <h4>Keterkaitan</h4><p>Menutup bab penukar kalor dan membuka Bab 7 (perangkat ekspansi). Rujukan: Dossat (1991), Bab 13; ASHRAE (2022), Bab 1.</p>
+  <h4>Kesalahan umum</h4><p>Membiarkan seluruh kipas kondensor tetap berputar penuh 100% pada kondisi malam dingin hingga katup ekspansi kehilangan gaya dorong.</p>
+  </details>
+
+</details>
+
+<details>
+<summary><h2>Bab 7: Perangkat Ekspansi dan Keseimbangan Laju Aliran</h2></summary>
+
+<p><strong>Catatan:</strong> Bab ini memetakan empat perangkat ekspansi utama sebagai pengatur aliran massa refrigeran sekaligus pemisah tekanan tinggi-rendah di dalam siklus.</p>
+
+  <details>
+  <summary><h3>A. Katup ekspansi termostatik (TXV) dan sensing bulb</h3></summary>
+
+  <p><strong>Catatan:</strong> Menjelaskan keseimbangan tiga gaya pada diafragma TXV (tekanan bulb, tekanan evaporator/equalizer, dan gaya pegas superheat).</p>
+  <p><strong>Brief:</strong></p>
+  <h4>Tujuan</h4><p>Pembaca mampu menentukan kapan harus menggunakan TXV internal equalizer versus external equalizer.</p>
+  <h4>Poin bahasan</h4><p>P_bulb = P_evap + P_spring; jika rugi tekanan evaporator Δp_evap > 20 kPa (≈ 1 K hingga 2 K), wajib memakai external equalizer agar tidak tercekik.</p>
+  <h4>Definisi &amp; notasi</h4><p>Koreksi posisi sensing bulb: jam 4 atau jam 8 pada pipa hisap horizontal bersih, terisolasi rapat dari udara luar.</p>
+  <h4>Rumus &amp; prosedur</h4><p>Periksa rasio beban saat memilih kapasitas TXV; katup yang terlalu besar (oversized) akan memicu osilasi buka-tutup (hunting).</p>
+  <h4>Contoh &amp; latihan</h4><p>Contoh: Evaporator memiliki rugi tekanan internal 45 kPa. Bila dipakai TXV internal equalizer, tekanan di bawah diafragma terbaca 45 kPa lebih tinggi dari keluaran evaporator sehingga katup menutup terlalu rapat dan superheat membengkak hingga 12 K. Dengan external equalizer, tekanan diambil tepat di keluaran evaporator sehingga superheat stabil di 5 K. Latihan: Di mana titik pemasangan pipa external equalizer relatif terhadap sensing bulb?</p>
+  <h4>Batas Cakupan</h4><p>Fokus pada aplikasi dan pemilihan TXV; pembuatan pegas/diafragma internal berada di Buku 52.</p>
+  <h4>Keterkaitan</h4><p>Mengaplikasikan kontrol superheat Bab 3C. Rujukan: Dossat (1991), Bab 11; Whitman dkk. (2016), Bab 21.</p>
+  <h4>Kesalahan umum</h4><p>Memasang sensing bulb pada bagian bawah (jam 6) pipa hisap sehingga bacaan terganggu oleh genangan oli dingin.</p>
+  </details>
+
+  <details>
+  <summary><h3>B. Katup ekspansi elektronik (EXV) dan kendali superheat dinamis</h3></summary>
+
+  <p><strong>Catatan:</strong> Membandingkan respons motor stepper/PWM EXV yang dikontrol mikrokontroler terhadap keterbatasan mekanis TXV pada beban bervariasi.</p>
+  <p><strong>Brief:</strong></p>
+  <h4>Tujuan</h4><p>Pembaca mampu menjelaskan keunggulan EXV dalam operasi floating head pressure dan penyesuaian cepat beban parsial.</p>
+  <h4>Poin bahasan</h4><p>Sensor tekanan dan sensor suhu elektronik di keluaran evaporator; algoritma PID untuk mengatur bukaan orifice EXV secara kontinu.</p>
+  <h4>Definisi &amp; notasi</h4><p>EXV mampu mempertahankan kestabilan aliran bahkan pada Δp rendah (T_cond turun hingga 20 °C saat malam hari).</p>
+  <h4>Rumus &amp; prosedur</h4><p>Pilih EXV pada sistem chiller berkecepatan variabel (inverter/VSD) dan supermarket modern guna menghemat energi sepanjang tahun.</p>
+  <h4>Contoh &amp; latihan</h4><p>Contoh: Pada chiller VSD yang bebannya turun dari 100% ke 30% dengan penurunan tekanan kondensor, TXV mekanis kehilangan kestabilan dan berosilasi. EXV membaca sinyal superheat digital secara langsung dan menutup bukaan orifice proporsional sehingga superheat tetap 4 K dengan COP optimal. Latihan: Sebutkan satu risiko gangguan listrik pada EXV dibanding TXV yang bekerja mekanis mandiri.</p>
+  <h4>Batas Cakupan</h4><p>Pemetaan fungsi EXV pada siklus; pemrograman mikrokontroler PID ada di cabang Kendali.</p>
+  <h4>Keterkaitan</h4><p>Mendukung efisiensi musiman di Bab 16D. Rujukan: Whitman dkk. (2016), Bab 21; ASHRAE (2022), Bab 1.</p>
+  <h4>Kesalahan umum</h4><p>Mengganti TXV dengan EXV tanpa mengatur waktu tunda penutupan (pump-down) saat listrik padam mendadak.</p>
+  </details>
+
+  <details>
+  <summary><h3>C. Pipa kapiler dan batas keseimbangan beban tetap</h3></summary>
+
+  <p><strong>Catatan:</strong> Menguraikan prinsip hambatan gesekan tetap pada pipa kapiler berdiameter 0,6 hingga 2,5 mm untuk unit domestik kecil.</p>
+  <p><strong>Brief:</strong></p>
+  <h4>Tujuan</h4><p>Pembaca mampu menjelaskan mengapa pipa kapiler sangat sensitif terhadap perubahan suhu lingkungan dan jumlah muatan refrigeran.</p>
+  <h4>Poin bahasan</h4><p>Pipa kapiler tidak memiliki bagian bergerak; menyeimbangkan tekanan otomatis saat kompresor mati (equalizing pressure) sehingga kompresor hanya butuh torsi awal rendah.</p>
+  <h4>Definisi &amp; notasi</h4><p>Kapasitas aliran bergantung pada diameter dalam d, panjang L, dan derajat subcooling masuk (Δp tetap menghasilkan aliran tetap).</p>
+  <h4>Rumus &amp; prosedur</h4><p>Gunakan pipa kapiler hanya untuk sistem bermuatan pabrik tetap (sealed unit < 5 kW hingga 10 kW) seperti kulkas dan AC window/split kecil.</p>
+  <h4>Contoh &amp; latihan</h4><p>Contoh: Kulkas rumah tangga menggunakan pipa kapiler sepanjang 2,5 m yang disolder menempel ke pipa hisap (berfungsi sebagai mini-SLHX). Jika teknisi mengisi refrigeran berlebih atau suhu dapur melonjak drastis, aliran tidak dapat menyesuaikan diri secara aktif sehingga risiko liquid floodback meningkat. Latihan: Sebutkan dua keunggulan pipa kapiler dibanding TXV untuk produksi massal lemari es.</p>
+  <h4>Batas Cakupan</h4><p>Aplikasi pipa kapiler pada siklus; grafik penentuan panjang kapiler ASHRAE dibahas sebagai referensi.</p>
+  <h4>Keterkaitan</h4><p>Terhubung ke aplikasi domestik Bab 15A. Rujukan: Stoecker & Jones (1983), Bab 14; Dossat (1991), Bab 11.</p>
+  <h4>Kesalahan umum</h4><p>Memotong atau memperpendek pipa kapiler unit kulkas sembarangan sehingga tekanan evaporasi naik dan suhu ruang beku tidak pernah tercapai.</p>
+  </details>
+
+  <details>
+  <summary><h3>D. Float valve untuk evaporator banjir (flooded)</h3></summary>
+
+  <p><strong>Catatan:</strong> Membedakan mekanisme kendali level cairan (low-side float dan high-side float) dibanding kendali superheat pada TXV.</p>
+  <p><strong>Brief:</strong></p>
+  <h4>Tujuan</h4><p>Pembaca mampu memilih jenis float valve yang sesuai dengan konfigurasi akumulator atau bejana penerima cairan.</p>
+  <h4>Poin bahasan</h4><p>Low-side float (menjaga tinggi permukaan cairan konstan di dalam flooded evaporator/surge drum); high-side float (mengalirkan seluruh cairan dari kondensor ke evaporator begitu terbentuk).</p>
+  <h4>Definisi &amp; notasi</h4><p>Kestabilan level cairan memastikan seluruh berkas pipa terendam tanpa membawa tetesan cairan masuk ke garis hisap.</p>
+  <h4>Rumus &amp; prosedur</h4><p>Gunakan low-side float pada sistem multi-evaporator banjir atau liquid overfeed industri dengan tangki surge drum.</p>
+  <h4>Contoh &amp; latihan</h4><p>Contoh: Pada chiller sentrifugal berkapasitas 600 TR dengan flooded evaporator, bola pelampung level mengatur pembukaan katup pengumpan cairan agar tinggi cairan selalu menutup 100% tabung air dingin sambil menjaga ruang pemisah uap di bagian atas bejana. Latihan: Mengapa sistem high-side float mewajibkan jumlah muatan refrigeran yang sangat tepat (critical charge)?</p>
+  <h4>Batas Cakupan</h4><p>Pemetaan kontrol level siklus; spesifikasi aktuator level magnetik industri dibahas sekilas.</p>
+  <h4>Keterkaitan</h4><p>Menjadi dasar sistem liquid overfeed Bab 13. Rujukan: Dossat (1991), Bab 11; ASHRAE (2022), Bab 1.</p>
+  <h4>Kesalahan umum</h4><p>Memakai TXV pengukur superheat untuk mengendalikan evaporator banjir yang sebenarnya keluar dalam kondisi uap jenuh (superheat 0 K).</p>
+  </details>
+
+  <details>
+  <summary><h3>E. Fenomena hunting dan dampak pemilihan ukuran katup</h3></summary>
+
+  <p><strong>Catatan:</strong> Mendiagnosis osilasi siklik aliran refrigeran akibat katup ekspansi terlalu besar (oversized) atau keterlambatan termal sensing bulb.</p>
+  <p><strong>Brief:</strong></p>
+  <h4>Tujuan</h4><p>Pembaca mampu mengidentifikasi penyebab hunting dari grafik tekanan hisap dan suhu superheat serta langkah perbaikannya.</p>
+  <h4>Poin bahasan</h4><p>Hunting: bukaan katup berayun terus-menerus antara terlalu lebar (liquid slugging) dan terlalu sempit (starved coil).</p>
+  <h4>Definisi &amp; notasi</h4><p>Periode osilasi tipikal beberapa detik hingga 2 menit; dapat diamati melalui fluktuasi jarum gauge hisap.</p>
+  <h4>Rumus &amp; prosedur</h4><p>Pilih katup ekspansi pada kisaran 75% hingga 90% kapasitas beban puncak desain agar tidak jauh kebesaran saat beban turun ke 50%.</p>
+  <h4>Contoh &amp; latihan</h4><p>Contoh: Sebuah ruang pendingin 10 kW dipasangi TXV berkapasitas 20 kW dengan alasan agar lebih awet. Akibatnya pada beban normal, katup terus membuka-menutup ekstrem setiap 30 detik (superheat berayun dari 1 K ke 14 K). Mengganti orifice TXV ke ukuran nominal 10 kW menghilangkan osilasi seketika. Latihan: Mengapa isolasi sensing bulb yang terlepas dapat memperburuk hunting?</p>
+  <h4>Batas Cakupan</h4><p>Diagnostik operasional perangkat ekspansi; analisis kestabilan Laplace kendali berada di cabang Kendali.</p>
+  <h4>Keterkaitan</h4><p>Tersambung ke Bab 17C (diagnostik katup ekspansi). Rujukan: Dossat (1991), Bab 11; Whitman dkk. (2016), Bab 21.</p>
+  <h4>Kesalahan umum</h4><p>Sengaja memilih kapasitas katup ekspansi dua kali lipat dari beban evaporator dengan asumsi akan mempermudah pendinginan cepat.</p>
+  </details>
+
+</details>
+
+<details>
+<summary><h2>Bab 8: Keseimbangan Sistem (Component Balancing) dan Titik Operasi</h2></summary>
+
+<p><strong>Catatan:</strong> Bab ini menguraikan interaksi dinamis antara kompresor, kondensor, dan evaporator dalam menentukan satu titik kesetimbangan kapasitas dan suhu operasi sistem.</p>
+
+  <details>
+  <summary><h3>A. Kurva kapasitas kompresor terhadap T_evap dan T_cond</h3></summary>
+
+  <p><strong>Catatan:</strong> Membaca pola karakteristik kompresor: kapasitas naik tajam bila T_evap naik atau T_cond turun.</p>
+  <p><strong>Brief:</strong></p>
+  <h4>Tujuan</h4><p>Pembaca mampu memetakan kapasitas pendinginan dan daya poros kompresor sebagai fungsi suhu jenuh.</p>
+  <h4>Poin bahasan</h4><p>Kompresor bersifat volumetric machine: penurunan densitas uap pada T_evap rendah memangkas laju alir massa dan kapasitas pendinginan.</p>
+  <h4>Definisi &amp; notasi</h4><p>Q_comp = f(T_evap, T_cond); kemiringan kurva Q_comp positif terhadap T_evap.</p>
+  <h4>Rumus &amp; prosedur</h4><p>Gunakan minimal tiga titik T_cond (misal 35 °C, 45 °C, 50 °C) saat memplot grafik keseimbangan sistem untuk memperhitungkan cuaca ekstrem.</p>
+  <h4>Contoh &amp; latihan</h4><p>Contoh: Kompresor tertentu pada T_cond = 40 °C menghasilkan kapasitas 22 kW pada T_evap = -5 °C, namun meningkat menjadi 31 kW pada T_evap = +5 °C (+41%). Sebaliknya, bila T_cond naik ke 50 °C pada T_evap = -5 °C, kapasitas turun menjadi 18 kW. Latihan: Jelaskan secara fisik mengapa daya kompresor justru dapat naik sesaat saat suhu evaporasi naik dari -25 °C ke -10 °C (pull-down load).</p>
+  <h4>Batas Cakupan</h4><p>Analisis pemetaan kurva; tidak mencakup pemodelan numerik internal silinder.</p>
+  <h4>Keterkaitan</h4><p>Prasyarat untuk titik potong grafis di Subbab 8C. Rujukan: Stoecker & Jones (1983), Bab 14; ASHRAE (2022), Bab 43.</p>
+  <h4>Kesalahan umum</h4><p>Menganggap kapasitas pendinginan kompresor adalah angka tetap yang tidak berubah ketika suhu ruang dingin berubah.</p>
+  </details>
+
+  <details>
+  <summary><h3>B. Kurva beban evaporator dan kondensor</h3></summary>
+
+  <p><strong>Catatan:</strong> Memplot hubungan kapasitas perpindahan panas koil terhadap selisih suhu udara/air dengan suhu jenuh refrigeran.</p>
+  <p><strong>Brief:</strong></p>
+  <h4>Tujuan</h4><p>Pembaca mampu menyusun kurva lurus pendekatan kapasitas evaporator Q_evap = UA_e × (T_air - T_evap) dan kurva penolakan panas kondensor.</p>
+  <h4>Poin bahasan</h4><p>Kapasitas kondensor Q_cond = UA_c × (T_cond - T_amb); semakin jauh T_evap dari suhu ruang, semakin besar kapasitas evaporator.</p>
+  <h4>Definisi &amp; notasi</h4><p>Q_evap memiliki kemiringan negatif terhadap T_evap, berlawanan dengan kurva kompresor yang positif.</p>
+  <h4>Rumus &amp; prosedur</h4><p>Tentukan kurva gabungan kompresor-kondensor terlebih dahulu sebelum memotongkannya dengan kurva evaporator untuk memperoleh titik operasi sistem lengkap.</p>
+  <h4>Contoh &amp; latihan</h4><p>Contoh: Koil evaporator dengan konduktansi efektif UA_e = 2,5 kW/K bekerja pada ruang bersuhu T_air = 2 °C. Pada T_evap = -6 °C, kapasitasnya 2,5 × 8 = 20,0 kW; pada T_evap = -10 °C, kapasitasnya naik menjadi 2,5 × 12 = 30,0 kW. Latihan: Hitung kapasitas koil kondensor bila UA_c = 4,0 kW/K, T_amb = 35 °C, dan T_cond = 45 °C.</p>
+  <h4>Batas Cakupan</h4><p>Model linier untuk analisis keseimbangan konseptual; perancangan geometri sirip koil berada di Buku 52.</p>
+  <h4>Keterkaitan</h4><p>Digunakan langsung dalam Subbab 8C. Rujukan: Stoecker & Jones (1983), Bab 14; Dossat (1991), Bab 15.</p>
+  <h4>Kesalahan umum</h4><p>Mengabaikan penurunan konduktansi UA koil ketika uap air mulai membeku menjadi bunga es tebal di permukaan sirip.</p>
+  </details>
+
+  <details>
+  <summary><h3>C. Penentuan titik kesetimbangan grafis kapasitas sistem</h3></summary>
+
+  <p><strong>Catatan:</strong> Menentukan suhu evaporasi aktual, kapasitas pendinginan stabil, dan daya kompresor dari perpotongan kurva komponen.</p>
+  <p><strong>Brief:</strong></p>
+  <h4>Tujuan</h4><p>Pembaca mampu menyelesaikan persamaan perpotongan dua kurva komponen secara grafis maupun aljabar sederhana.</p>
+  <h4>Poin bahasan</h4><p>Titik keseimbangan memenuhi Q_comp(T_evap, T_cond) = Q_evap(T_evap) dan Q_cond(T_cond) = Q_comp + W_comp.</p>
+  <h4>Definisi &amp; notasi</h4><p>Solusi aljabar linier: a_1 + b_1·T_evap = UA_e·(T_air - T_evap).</p>
+  <h4>Rumus &amp; prosedur</h4><p>Periksa kesesuaian titik potong dengan kelembapan relatif ruang (RH): ΔT koil terlalu besar membuat produk segar kehilangan berat karena dehidrasi.</p>
+  <h4>Contoh &amp; latihan</h4><p>Contoh: Kurva kompresor pada T_cond = 45 °C didekati oleh Q_comp = 28 + 1,0·T_evap (kW, T_evap dalam °C) dan kurva evaporator Q_evap = 2,0·(4 - T_evap) = 8 - 2,0·T_evap. Titik potong terjadi saat 28 + T_evap = 8 - 2·T_evap → 3·T_evap = -20 → T_evap = -6,67 °C dengan kapasitas seimbang Q = 21,33 kW. Latihan: Hitung titik potong baru jika T_air turun dari 4 °C ke 0 °C.</p>
+  <h4>Batas Cakupan</h4><p>Pendekatan linier untuk pemahaman balancing; proyek besar memakai software simulasi vendor.</p>
+  <h4>Keterkaitan</h4><p>Menyiapkan analisis pergeseran cuaca di Subbab 8D. Rujukan: Stoecker & Jones (1983), Bab 14.</p>
+  <h4>Kesalahan umum</h4><p>Menggabungkan kompresor 30 kW dengan evaporator 15 kW dan mengharapkan sistem menghasilkan pendinginan 30 kW.</p>
+  </details>
+
+  <details>
+  <summary><h3>D. Pergeseran titik operasi akibat kenaikan suhu udara luar</h3></summary>
+
+  <p><strong>Catatan:</strong> Menganalisis efek berantai ketika suhu ambien luar naik: T_cond naik, kapasitas kompresor turun, T_evap naik tipis, dan daya listrik melonjak.</p>
+  <p><strong>Brief:</strong></p>
+  <h4>Tujuan</h4><p>Pembaca mampu memprediksi perubahan suhu ruang dingin saat gelombang panas siang hari melampaui suhu desain.</p>
+  <h4>Poin bahasan</h4><p>Penurunan kapasitas kompresor pada T_cond tinggi memaksa sistem beroperasi lebih lama (runtime meningkat hingga 100%) atau suhu ruang mulai merangkak naik.</p>
+  <h4>Definisi &amp; notasi</h4><p>Pergeseran garis Q_comp ke bawah akibat kenaikan T_cond menghasilkan titik potong baru dengan Q lebih kecil dan T_evap sedikit lebih tinggi.</p>
+  <h4>Rumus &amp; prosedur</h4><p>Pastikan margin desain kondensor memadai untuk menahan kenaikan suhu ambien puncak tanpa memutus operasi melalui alarm HPS.</p>
+  <h4>Contoh &amp; latihan</h4><p>Contoh: Pada sistem keseimbangan 8C (Q = 21,3 kW pada T_amb = 35 °C), kenaikan suhu luar ke 42 °C menurunkan kapasitas kompresor menjadi sekitar 17,5 kW. Bila beban ruang tetap 19 kW, suhu ruang dingin perlahan naik sampai beban atau suhu malam kembali turun. Latihan: Mengapa memperbesar ukuran kondensor dapat menstabilkan daya kompresor saat cuaca panas?</p>
+  <h4>Batas Cakupan</h4><p>Analisis respons tunak pergeseran ambien; dinamika transien pull-down tidak dimodelkan.</p>
+  <h4>Keterkaitan</h4><p>Terhubung ke efisiensi musiman di Bab 16D. Rujukan: Stoecker & Jones (1983), Bab 14.</p>
+  <h4>Kesalahan umum</h4><p>Menyalahkan kebocoran refrigeran saat suhu ruang naik di siang hari terik padahal kondensor kekurangan kapasitas.</p>
+  </details>
+
+  <details>
+  <summary><h3>E. Dampak ketidakseimbangan komponen (oversizing vs undersizing)</h3></summary>
+
+  <p><strong>Catatan:</strong> Mengevaluasi akibat teknis pemasangan kompresor terlalu besar (short cycling) atau kondensor terlalu kecil (high head pressure).</p>
+  <p><strong>Brief:</strong></p>
+  <h4>Tujuan</h4><p>Pembaca mampu menyusun daftar konsekuensi mekanis dan konsumsi energi dari masing-masing ketidakseimbangan komponen.</p>
+  <h4>Poin bahasan</h4><p>Oversized compressor: siklus hidup-mati terlalu sering (short cycling), merusak kontaktor/motor, kelembapan ruang tinggi; undersized condenser: tekanan tinggi kronis, usia oli pendek.</p>
+  <h4>Definisi &amp; notasi</h4><p>Batas aman start kompresor hermetik menengah biasanya maksimal 4 hingga 6 kali start per jam.</p>
+  <h4>Rumus &amp; prosedur</h4><p>Cocokkan kapasitas evaporator sedikit di atas kapasitas kompresor pada kondisi desain agar ΔT koil kecil dan kelembapan ruang tetap terjaga.</p>
+  <h4>Contoh &amp; latihan</h4><p>Contoh: Ruang pendingin buah berkapasitas beban 10 kW yang dipasangi kompresor 20 kW tanpa VSD akan mendinginkan terlalu cepat pada T_evap sangat rendah (membuat buah kering) lalu mati dan menyala 10 kali per jam. Penambahan unloader atau pemilihan kompresor tepat ukuran 11 kW menyelesaikan kedua masalah tersebut. Latihan: Sebutkan dampak teknis jika evaporator terlalu kecil dibanding kompresor.</p>
+  <h4>Batas Cakupan</h4><p>Evaluasi dampak pemilihan ukuran; strategi modulasi beban dibahas di Bab 16A–B.</p>
+  <h4>Keterkaitan</h4><p>Menutup kelompok dasar siklus tunggal dan membuka Bab 9 (siklus multi-tekanan). Rujukan: Dossat (1991), Bab 15.</p>
+  <h4>Kesalahan umum</h4><p>Menambahkan faktor keamanan berlebih (+50% sampai +100%) pada ukuran kompresor tanpa memperhitungkan konsekuensi short cycling.</p>
+  </details>
+
+</details>
+
+<details>
+<summary><h2>Bab 9: Siklus Multi-Tekanan dengan Flash Gas Removal (Intercooling)</h2></summary>
+
+<p><strong>Catatan:</strong> Bab ini membahas konfigurasi siklus dua tingkat (two-stage) untuk aplikasi suhu rendah guna menekan rasio tekanan, suhu tekan, dan kerja kompresi total.</p>
+
+  <details>
+  <summary><h3>A. Alasan teknis penggunaan kompresi dua tingkat</h3></summary>
+
+  <p><strong>Catatan:</strong> Menjelaskan keuntungan pembagian satu loncatan rasio tekanan besar menjadi dua loncatan kecil melalui tahap rendah (LP) dan tinggi (HP).</p>
+  <p><strong>Brief:</strong></p>
+  <h4>Tujuan</h4><p>Pembaca mampu membandingkan rasio tekanan, efisiensi volumetrik, dan suhu tekan antara sistem satu tingkat dan dua tingkat.</p>
+  <h4>Poin bahasan</h4><p>Kompresor tingkat rendah (booster/LP) menaikkan p_evap ke tekanan antara p_i; kompresor tingkat tinggi (HP) menaikkan p_i ke p_cond.</p>
+  <h4>Definisi &amp; notasi</h4><p>Rasio tekanan tiap tingkat optimal ≈ √(p_cond / p_evap); menghemat kerja listrik dan menjaga suhu tekan tetap rendah.</p>
+  <h4>Rumus &amp; prosedur</h4><p>Pertimbangkan arsitektur dua tingkat ketika T_evap < -25 °C pada suhu kondensasi tropis > 40 °C.</p>
+  <h4>Contoh &amp; latihan</h4><p>Contoh: Freezer -35 °C (p_evap = 166 kPa) pada T_cond = 45 °C (p_cond = 2.049 kPa) memiliki r_p = 12,34. Memakai satu tingkat menghasilkan efisiensi volumetrik rendah dan suhu tekan tinggi. Dengan dua tingkat pada p_i = 583 kPa, masing-masing tingkat hanya menghadapi r_p = 3,51 sehingga efisiensi sistem meningkat signifikan. Latihan: Sebutkan dua jenis refrigeran yang paling diuntungkan oleh pendinginan antara (intercooling).</p>
+  <h4>Batas Cakupan</h4><p>Konsep pemetaan komponen dua tingkat; analisis entropi/eksergi siklus dua tingkat lengkap dirujuk ke Buku 68.</p>
+  <h4>Keterkaitan</h4><p>Meneruskan batas rasio tekanan dari Bab 5D. Rujukan: Stoecker & Jones (1983), Bab 14; ASHRAE (2022), Bab 1.</p>
+  <h4>Kesalahan umum</h4><p>Menggunakan kompresor HP dan LP yang sama persis ukuran langkahnya (displacement) padahal volume spesifik gas LP jauh lebih besar.</p>
+  </details>
+
+  <details>
+  <summary><h3>B. Pemisahan flash gas menggunakan flash tank tertutup</h3></summary>
+
+  <p><strong>Catatan:</strong> Menjelaskan fungsi flash tank dalam membuang uap hasil ekspansi tahap pertama agar tidak membebani evaporator dan kompresor tingkat rendah.</p>
+  <p><strong>Brief:</strong></p>
+  <h4>Tujuan</h4><p>Pembaca mampu menghitung fraksi uap flash gas dan pengurangan laju alir massa di kompresor tingkat rendah.</p>
+  <h4>Poin bahasan</h4><p>Ekspansi tahap 1 dari p_cond ke p_i menghasilkan campuran cair-uap; uap (flash gas) langsung disedot kompresor HP, sedangkan cairan jenuh dialirkan lewat ekspansi tahap 2 ke evaporator.</p>
+  <h4>Definisi &amp; notasi</h4><p>m_LP = (1 - x_i) × m_HP; x_i = (h_3 - h_f,i) / (h_g,i - h_f,i).</p>
+  <h4>Rumus &amp; prosedur</h4><p>Hitung pengurangan daya akibat penghindaran kompresi uap flash gas dari tekanan evaporasi terendah.</p>
+  <h4>Contoh &amp; latihan</h4><p>Contoh: Cairan refrigeran keluar kondensor memiliki h_3 = 265 kJ/kg. Pada tekanan antara p_i, diketahui h_f,i = 205 kJ/kg dan h_g,i = 405 kJ/kg. Fraksi flash gas x_i = (265 - 205) / (405 - 205) = 0,30 (30%). Artinya hanya 70% massa yang masuk evaporator dan kompresor LP, memangkas beban kompresor LP secara langsung. Latihan: Hitung m_LP jika laju alir kompresor HP adalah m_HP = 1,20 kg/s.</p>
+  <h4>Batas Cakupan</h4><p>Neraca massa praktis flash tank; kontrol level float valve merujuk ke Bab 7D.</p>
+  <h4>Keterkaitan</h4><p>Berlanjut ke pendinginan uap antara di Subbab 9C. Rujukan: Stoecker & Jones (1983), Bab 14.</p>
+  <h4>Kesalahan umum</h4><p>Mengira flash gas yang dibuang dari flash tank adalah refrigeran yang terbuang ke udara luar, padahal tetap disirkulasikan lewat kompresor HP.</p>
+  </details>
+
+  <details>
+  <summary><h3>C. Open intercooler versus closed intercooler (subcooler)</h3></summary>
+
+  <p><strong>Catatan:</strong> Membandingkan pendinginan langsung uap tekan LP melalui gelembung cairan jenuh (open) versus koil terendam (closed).</p>
+  <p><strong>Brief:</strong></p>
+  <h4>Tujuan</h4><p>Pembaca mampu memilih jenis intercooler sesuai jenis refrigeran (misal open untuk amonia R-717, closed untuk halokarbon guna menjaga tekanan cairan).</p>
+  <h4>Poin bahasan</h4><p>Open flash intercooler: cairan menuju evaporator berada pada tekanan p_i (risiko tekanan kurang untuk tinggi vertikal); closed intercooler: cairan menuju evaporator tetap bertekanan p_cond sambil didinginkan mendekati T_i.</p>
+  <h4>Definisi &amp; notasi</h4><p>Pada closed intercooler, suhu cairan keluar biasanya T_liq,out ≈ T_sat(p_i) + 5 K hingga 8 K.</p>
+  <h4>Rumus &amp; prosedur</h4><p>Gunakan closed shell-and-coil intercooler bila evaporator berada jauh atau di lantai lebih tinggi dari ruang mesin sehingga butuh dorongan tekanan penuh p_cond.</p>
+  <h4>Contoh &amp; latihan</h4><p>Contoh: Pada gudang dingin amonia bertingkat dengan tinggi pipa 12 m, open intercooler pada tekanan antara rendah membuat cairan kesulitan mengatasi tekanan hidrostatis menuju TXV. Closed intercooler mempertahankan tekanan cairan p_cond penuh sekaligus mendinginkannya hingga mendekati suhu intercooler. Latihan: Sebutkan satu keuntungan perpindahan panas dari open flash intercooler dibanding closed intercooler.</p>
+  <h4>Batas Cakupan</h4><p>Pemilihan konfigurasi tangki intercooler; detail pengelasan bejana tekan ASME berada di luar cakupan.</p>
+  <h4>Keterkaitan</h4><p>Melengkapi pemahaman subcooling di Bab 3B dan pipa cair Bab 4C. Rujukan: Stoecker & Jones (1983), Bab 14; ASHRAE (2022), Bab 3.</p>
+  <h4>Kesalahan umum</h4><p>Memakai open intercooler tanpa memeriksa apakah sisa tekanan (p_i - p_evap) cukup untuk mendorong cairan melewati TXV ke evaporator.</p>
+  </details>
+
+  <details>
+  <summary><h3>D. Penentuan tekanan antara (intermediate pressure) optimal</h3></summary>
+
+  <p><strong>Catatan:</strong> Menentukan tekanan p_i yang meminimalkan total kerja kompresi menggunakan kaidah rata-rata geometrik dan faktor koreksi praktis.</p>
+  <p><strong>Brief:</strong></p>
+  <h4>Tujuan</h4><p>Pembaca mampu menghitung nilai p_i optimal awal dan memeriksa apakah rasio tekanan kedua tingkat seimbang.</p>
+  <h4>Poin bahasan</h4><p>Rumus rata-rata geometrik: p_i = √(p_evap × p_cond); koreksi suhu mutlak bila terdapat intercooling dan pemisahan flash gas.</p>
+  <h4>Definisi &amp; notasi</h4><p>p_i,opt ≈ √(p_evap × p_cond) [satuan tekanan absolut sama: kPa atau bar abs].</p>
+  <h4>Rumus &amp; prosedur</h4><p>Pilih kompresor LP dan HP standar katalog yang paling mendekati titik p_i optimal; deviasi ±10% biasanya hanya memengaruhi COP kurang dari 1%.</p>
+  <h4>Contoh &amp; latihan</h4><p>Contoh: Untuk sistem dengan p_evap = 120 kPa abs dan p_cond = 1.440 kPa abs, tekanan antara geometriknya p_i = √(120 × 1.440) = √172.800 = 415,7 kPa abs. Rasio tekanan tingkat LP = 415,7/120 = 3,46 dan tingkat HP = 1.440/415,7 = 3,46 (seimbang sempurna). Latihan: Hitung p_i dan rasio tekanan tiap tingkat jika p_evap = 100 kPa dan p_cond = 1.600 kPa abs.</p>
+  <h4>Batas Cakupan</h4><p>Estimasi tekanan antara untuk perancangan sistem; optimasi numerik eksak memakai simulasi siklus.</p>
+  <h4>Keterkaitan</h4><p>Berlanjut ke perbandingan ukuran kompresor di Subbab 9E. Rujukan: Stoecker & Jones (1983), Bab 14.</p>
+  <h4>Kesalahan umum</h4><p>Mengambil rata-rata aritmetik (p_evap + p_cond)/2 sebagai tekanan antara sehingga kerja tingkat HP jauh terlalu kecil dan LP terbebani berat.</p>
+  </details>
+
+  <details>
+  <summary><h3>E. Penurunan suhu tekan dan pemilihan rasio kompresor LP/HP</h3></summary>
+
+  <p><strong>Catatan:</strong> Menguraikan peran desuperheating antara terhadap penurunan suhu tekan akhir dan keawetan katup serta oli pelumas.</p>
+  <p><strong>Brief:</strong></p>
+  <h4>Tujuan</h4><p>Pembaca mampu memperkirakan perbandingan laju alir volume (displacement) antara kompresor tingkat rendah dan tingkat tinggi.</p>
+  <h4>Poin bahasan</h4><p>Pendinginan gas keluar LP sebelum masuk HP menurunkan suhu tekan tingkat HP secara drastis dan memperkecil volume spesifik hisap HP.</p>
+  <h4>Definisi &amp; notasi</h4><p>Rasio volume langkah (V_dot,LP / V_dot,HP) biasanya berkisar 2,5:1 hingga 4,0:1 tergantung suhu evaporasi.</p>
+  <h4>Rumus &amp; prosedur</h4><p>Pastikan proteksi oli antar tingkat (oil equalizer atau separator per tingkat) terpasang agar oli tidak menumpuk di salah satu sisi kompresor.</p>
+  <h4>Contoh &amp; latihan</h4><p>Contoh: Dalam sistem dua tingkat dengan p_evap = 166 kPa (v_1 = 0,120 m³/kg, m_LP = 0,35 kg/s) dan p_i = 583 kPa (v_i = 0,036 m³/kg, m_HP = 0,50 kg/s), aliran volume LP adalah 0,042 m³/s sedangkan HP hanya 0,018 m³/s. Rasio volume kompresor LP:HP adalah 2,33:1. Latihan: Mengapa kompresor booster LP sering dipasangi pemanas karter (crankcase heater) saat siaga?</p>
+  <h4>Batas Cakupan</h4><p>Konsep pemetaan kapasitas kompresor dua tingkat; tidak membahas pelumasan internal screw.</p>
+  <h4>Keterkaitan</h4><p>Menutup bab dua tingkat dan membuka Bab 10 (siklus multi-evaporator). Rujukan: Stoecker & Jones (1983), Bab 14; Dossat (1991), Bab 17.</p>
+  <h4>Kesalahan umum</h4><p>Melupakan perbedaan besar volume spesifik antara gas hisap LP dan HP saat memesan pasangan kompresor dua tingkat.</p>
+  </details>
+
+</details>
+
+<details>
+<summary><h2>Bab 10: Siklus Multi-Evaporator untuk Kebutuhan Suhu Beragam</h2></summary>
+
+<p><strong>Catatan:</strong> Bab ini mengulas konfigurasi beberapa evaporator yang bekerja pada suhu berbeda dengan satu mesin atau rak kompresor bersama.</p>
+
+  <details>
+  <summary><h3>A. Aplikasi toko ritel dan gudang dingin multi-zona</h3></summary>
+
+  <p><strong>Catatan:</strong> Memetakan skema praktis melayani ruang chiller (+2 °C), ruang sayur (+8 °C), dan ruang beku (-20 °C) secara terpusat.</p>
+  <p><strong>Brief:</strong></p>
+  <h4>Tujuan</h4><p>Pembaca mampu memilih antara sistem unit independen (self-contained) versus sistem terpusat multi-evaporator.</p>
+  <h4>Poin bahasan</h4><p>Pengelompokan beban suhu sejenis ke dalam satu header hisap (suction group); keunggulan perawatan terpusat dan diversitas beban.</p>
+  <h4>Definisi &amp; notasi</h4><p>Kapasitas total rak kompresor Q_tot = f_div × Σ Q_evap,i, dengan f_div faktor diversitas (0,85 hingga 1,0).</p>
+  <h4>Rumus &amp; prosedur</h4><p>Hindari menggabungkan beban bersuhu sangat rendah (-25 °C) dan tinggi (+10 °C) pada satu kompresor tunggal tanpa pemisah tekanan.</p>
+  <h4>Contoh &amp; latihan</h4><p>Contoh: Supermarket kecil memiliki 3 kabinet minuman (+4 °C, masing-masing 4 kW) dan 1 ruang daging (+1 °C, 8 kW). Total beban 20 kW digabung ke satu rak kompresor medium-temperature dengan faktor diversitas 0,90 sehingga kapasitas kompresor terpilih 18 kW. Latihan: Sebutkan satu kelemahan operasional jika semua kabinet bergantung pada satu kompresor tunggal tanpa cadangan.</p>
+  <h4>Batas Cakupan</h4><p>Pemetaan aplikasi multi-zona; arsitektur rak paralel lengkap dibahas pada Bab 15E.</p>
+  <h4>Keterkaitan</h4><p>Berlanjut ke penggunaan katup EPR di Subbab 10B. Rujukan: Stoecker & Jones (1983), Bab 14; ASHRAE (2022), Bab 1.</p>
+  <h4>Kesalahan umum</h4><p>Memasang satu kompresor terpusat tanpa katup pengatur tekanan sehingga ruang sayur (+8 °C) ikut membeku menjadi 0 °C.</p>
+  </details>
+
+  <details>
+  <summary><h3>B. Satu kompresor multi-evaporator dengan katup EPR</h3></summary>
+
+  <p><strong>Catatan:</strong> Menjelaskan prinsip kerja Evaporator Pressure Regulator (EPR) yang menjaga tekanan tetap lebih tinggi pada koil suhu sedang saat terhubung ke header rendah.</p>
+  <p><strong>Brief:</strong></p>
+  <h4>Tujuan</h4><p>Pembaca mampu menghitung efek penurunan tekanan akibat throttling EPR dan konsekuensinya terhadap COP sistem.</p>
+  <h4>Poin bahasan</h4><p>Katup EPR dipasang di garis hisap keluar evaporator bersuhu lebih tinggi; kompresor harus berjalan pada tekanan evaporator terendah (p_low).</p>
+  <h4>Definisi &amp; notasi</h4><p>Rugi efisiensi throttling EPR: seluruh massa dari evaporator tinggi ikut dikompresi dari tekanan rendah p_low.</p>
+  <h4>Rumus &amp; prosedur</h4><p>Gunakan EPR hanya ketika porsi beban bersuhu tinggi relatif kecil atau selisih suhu antar zona tidak terlalu besar (< 10 K hingga 12 K).</p>
+  <h4>Contoh &amp; latihan</h4><p>Contoh: Sebuah ruang buah (+8 °C, T_evap = +2 °C, p = 315 kPa) digabung dengan ruang daging (0 °C, T_evap = -6 °C, p = 234 kPa) pada satu kompresor. Katup EPR mencekik tekanan uap ruang buah dari 315 kPa turun ke 234 kPa. Kerugian energi timbul karena uap ruang buah harus dikompresi ulang dari 234 kPa. Latihan: Mengapa evaporator bersuhu lebih tinggi tidak memerlukan EPR?</p>
+  <h4>Batas Cakupan</h4><p>Pemetaan fungsi EPR pada siklus; kalibrasi pegas internal katup dibahas di manual pabrikan.</p>
+  <h4>Keterkaitan</h4><p>Berlanjut ke alternatif lebih efisien yaitu booster dua tingkat di Subbab 10C. Rujukan: Dossat (1991), Bab 13 & 17; Stoecker & Jones (1983), Bab 14.</p>
+  <h4>Kesalahan umum</h4><p>Memasang katup EPR di pipa keluar evaporator bersuhu paling rendah sehingga justru menghambat pendinginan zona kritis tersebut.</p>
+  </details>
+
+  <details>
+  <summary><h3>C. Konfigurasi booster dua tingkat dengan beban suhu sedang dan rendah</h3></summary>
+
+  <p><strong>Catatan:</strong> Menguraikan integrasi evaporator suhu sedang langsung pada jalur tekanan antara (p_i) tanpa throttling EPR.</p>
+  <p><strong>Brief:</strong></p>
+  <h4>Tujuan</h4><p>Pembaca mampu menghitung laju alir massa kompresor HP yang harus menampung uap LP, flash gas, dan uap evaporator suhu sedang.</p>
+  <h4>Poin bahasan</h4><p>Kompresor booster (LP) melayani beban suhu rendah (LT); kompresor tingkat tinggi (HP) menyedot gas keluar LP ditambah uap beban suhu sedang (MT).</p>
+  <h4>Definisi &amp; notasi</h4><p>m_HP = m_LP + m_MT + m_flash; tidak ada rugi throttling EPR pada beban suhu sedang.</p>
+  <h4>Rumus &amp; prosedur</h4><p>Gunakan skema ini pada cold storage besar atau pabrik makanan beku yang memiliki beban chiller dan freezer sama-sama besar.</p>
+  <h4>Contoh &amp; latihan</h4><p>Contoh: Pabrik pengolahan ikan memiliki beban freezer 0,40 kg/s pada tahap LP, beban chiller 0,55 kg/s pada tekanan antara p_i, dan flash gas 0,25 kg/s. Kompresor tingkat tinggi HP wajib dipilih untuk melayani total laju alir massa m_HP = 0,40 + 0,55 + 0,25 = 1,20 kg/s. Latihan: Berapa penghematan relatif dibanding memaksa beban chiller 0,55 kg/s masuk dari tahap LP?</p>
+  <h4>Batas Cakupan</h4><p>Neraca massa siklus booster; analisis eksergi rinci dirujuk ke Buku 68.</p>
+  <h4>Keterkaitan</h4><p>Menghubungkan Bab 9 (dua tingkat) dengan multi-zona Bab 10. Rujukan: Stoecker & Jones (1983), Bab 14.</p>
+  <h4>Kesalahan umum</h4><p>Lupa menambahkan kontribusi uap evaporator suhu sedang (m_MT) saat menentukan ukuran kompresor HP.</p>
+  </details>
+
+  <details>
+  <summary><h3>D. Pencegahan aliran balik refrigeran menggunakan check valve</h3></summary>
+
+  <p><strong>Catatan:</strong> Menjelaskan risiko migrasi dan kondensasi balik uap hangat menuju evaporator dingin saat kompresor berhenti atau defrost.</p>
+  <p><strong>Brief:</strong></p>
+  <h4>Tujuan</h4><p>Pembaca mampu menempatkan check valve di garis hisap evaporator suhu terendah untuk mencegah tekanan tinggi merusak operasi.</p>
+  <h4>Poin bahasan</h4><p>Ketika dua evaporator berbagi header hisap, refrigeran cair dapat berpindah ke koil paling dingin karena tekanan uap jenuhnya paling rendah (migrasi off-cycle).</p>
+  <h4>Definisi &amp; notasi</h4><p>Check valve wajib dipasang setelah evaporator suhu rendah (atau bersama solenoid liquid line dalam sistem pump-down).</p>
+  <h4>Rumus &amp; prosedur</h4><p>Uji kebocoran dudukan check valve secara berkala agar cairan tidak merembes perlahan saat sistem mati malam hari.</p>
+  <h4>Contoh &amp; latihan</h4><p>Contoh: Pada rak dua evaporator (chiller 0 °C dan freezer -20 °C), jika solenoid cairan mati tetapi tidak ada check valve pada jalur hisap freezer, uap hangat dari chiller dapat mengalir masuk ke evaporator freezer dan mengembun menjadi cairan penuh yang menyebabkan liquid slugging saat start-up pagi. Latihan: Mengapa sistem otomatis pump-down membantu mencegah masalah ini?</p>
+  <h4>Batas Cakupan</h4><p>Tata letak katup pengaman aliran pada sistem multi-evaporator.</p>
+  <h4>Keterkaitan</h4><p>Terhubung ke keselamatan start-up di Bab 17D. Rujukan: Dossat (1991), Bab 17; ASHRAE (2022), Bab 1.</p>
+  <h4>Kesalahan umum</h4><p>Menganggap tekanan di kedua evaporator otomatis sama saat unit mati tanpa adanya katup penutup.</p>
+  </details>
+
+  <details>
+  <summary><h3>E. Pembagian kapasitas dan kestabilan pengembalian oli</h3></summary>
+
+  <p><strong>Catatan:</strong> Membahas strategi kontrol pengembalian oli pada rak kompresor multi-evaporator dengan cabang pipa panjang.</p>
+  <p><strong>Brief:</strong></p>
+  <h4>Tujuan</h4><p>Pembaca mampu menjelaskan fungsi oil separator, oil reservoir, dan oil level regulator pada sistem paralel multi-evaporator.</p>
+  <h4>Poin bahasan</h4><p>Distribusi oli tidak merata jika satu kompresor menyedot lebih banyak oli dari header; sistem aktif (oil separator + float regulator) menjaga level oli tiap kompresor.</p>
+  <h4>Definisi &amp; notasi</h4><p>Keseimbangan laju pengembalian oli ≥ laju carryover oli (umumnya < 0,5% hingga 1% massa refrigeran).</p>
+  <h4>Rumus &amp; prosedur</h4><p>Hindari pemipaan paralel tanpa header penyama tekanan (equalizer line) jika memakai kompresor ganda ukuran sama.</p>
+  <h4>Contoh &amp; latihan</h4><p>Contoh: Pada rak tiga kompresor paralel dengan beban siang-malam yang sangat berubah, oli cenderung berkumpul di kompresor yang paling jarang menyala atau yang letaknya di ujung header. Pemasangan oil separator sentral dengan reservoir dan regulator oli mekanis di masing-masing crankcase memastikan ketiganya aman. Latihan: Sebutkan risiko yang terjadi jika satu dari tiga kompresor kekurangan oli lebih dari 15 menit.</p>
+  <h4>Batas Cakupan</h4><p>Pengelolaan oli sistem multi-evaporator; kimia oli POE dibahas pada Buku 50.</p>
+  <h4>Keterkaitan</h4><p>Menutup bab multi-evaporator dan membuka Bab 11 (kaskade & transkritis). Rujukan: ASHRAE (2022), Bab 1 & 7.</p>
+  <h4>Kesalahan umum</h4><p>Menghubungkan tiga kompresor berbeda ukuran secara paralel hanya dengan pipa penyama karter tanpa sistem manajemen oli aktif.</p>
+  </details>
+
+</details>
+
+<details>
+<summary><h2>Bab 11: Sistem Kaskade dan Pengenalan Siklus Transkritis</h2></summary>
+
+<p><strong>Catatan:</strong> Bab ini memetakan arsitektur dua siklus independen pada suhu sangat rendah (kaskade) serta mengenalkan siklus CO2 transkritis di iklim tropis.</p>
+
+  <details>
+  <summary><h3>A. Pemetaan dua siklus terpisah melalui cascade heat exchanger</h3></summary>
+
+  <p><strong>Catatan:</strong> Menjelaskan penggabungan siklus suhu tinggi (HT) dan suhu rendah (LT) dengan dua refrigeran berbeda melalui satu penukar kalor bersama.</p>
+  <p><strong>Brief:</strong></p>
+  <h4>Tujuan</h4><p>Pembaca mampu menghitung hubungan beban antara evaporator HT dan kondensor LT pada sistem kaskade.</p>
+  <h4>Poin bahasan</h4><p>Cascade heat exchanger berfungsi ganda: sebagai kondensor bagi siklus LT sekaligus evaporator bagi siklus HT; kedua fluida tidak pernah bercampur.</p>
+  <h4>Definisi &amp; notasi</h4><p>Q_evap,HT = Q_cond,LT = Q_evap,LT + W_comp,LT; m_HT / m_LT = (q_c,LT) / (q_e,HT).</p>
+  <h4>Rumus &amp; prosedur</h4><p>Gunakan refrigeran bertekanan rendah/sedang pada siklus HT (misal R-717/R-134a) dan refrigeran bertekanan tinggi/titik didih rendah pada siklus LT (misal R-744/CO2).</p>
+  <h4>Contoh &amp; latihan</h4><p>Contoh: Freezer blast suhu -45 °C memakai sistem kaskade CO2 (LT) dan R-134a (HT). Beban evaporator LT adalah Q_e,LT = 100 kW dengan kerja kompresor LT sebesar W_LT = 35 kW. Maka beban panas yang wajib diserap oleh evaporator siklus HT adalah Q_e,HT = 100 + 35 = 135 kW. Latihan: Hitung laju alir massa refrigeran HT jika efek refrigerasi siklus HT adalah 150 kJ/kg.</p>
+  <h4>Batas Cakupan</h4><p>Pemetaan energi dan komponen sistem kaskade; analisis entropi dan eksergi kaskade suhu rendah mendalam ada di Buku 68.</p>
+  <h4>Keterkaitan</h4><p>Melengkapi alternatif suhu rendah terhadap Bab 9. Rujukan: Stoecker & Jones (1983), Bab 14; ASHRAE (2022), Bab 3.</p>
+  <h4>Kesalahan umum</h4><p>Mengira kedua refrigeran dalam sistem kaskade dicampur bersama di dalam satu bejana ekspansi.</p>
+  </details>
+
+  <details>
+  <summary><h3>B. Perbedaan suhu pendekatan (overlap) pada penukar kaskade</h3></summary>
+
+  <p><strong>Catatan:</strong> Menganalisis pengaruh selisih suhu antara T_cond,LT dan T_evap,HT terhadap COP keseluruhan sistem kaskade.</p>
+  <p><strong>Brief:</strong></p>
+  <h4>Tujuan</h4><p>Pembaca mampu menentukan nilai overlap yang optimal secara teknis-ekonomis (biasanya 3 K hingga 5 K).</p>
+  <h4>Poin bahasan</h4><p>Temperature overlap ΔT_ov = T_cond,LT - T_evap,HT; semakin kecil ΔT_ov, semakin tinggi COP tetapi semakin besar dan mahal luas penukar kaskade.</p>
+  <h4>Definisi &amp; notasi</h4><p>Q_casc = U × A_casc × ΔT_ov [kW].</p>
+  <h4>Rumus &amp; prosedur</h4><p>Gunakan penukar kalor pelat (brazed plate heat exchanger) untuk memperkecil ΔT_ov tanpa memperbesar volume fisik.</p>
+  <h4>Contoh &amp; latihan</h4><p>Contoh: Bila T_evap,HT = -10 °C dan T_cond,LT = -6 °C, nilai overlap-nya adalah ΔT_ov = 4 K. Untuk beban Q_casc = 135 kW dengan koefisien U = 2,5 kW/(m²·K), luas penukar kalor yang dibutuhkan A_casc = 135 / (2,5 × 4) = 13,5 m². Jika ΔT_ov ditekan menjadi 2 K, luas melonjak dua kali lipat menjadi 27,0 m². Latihan: Hitung COP penalti kasar jika ΔT_ov membesar dari 4 K ke 8 K akibat fouling oli.</p>
+  <h4>Batas Cakupan</h4><p>Trade-off termal penukar kaskade; spesifikasi mekanik ketebalan pelat berada di Buku 52.</p>
+  <h4>Keterkaitan</h4><p>Berlanjut ke pengenalan CO2 transkritis di Subbab 11C. Rujukan: Stoecker & Jones (1983), Bab 14; ASHRAE (2022), Bab 3.</p>
+  <h4>Kesalahan umum</h4><p>Memilih suhu overlap 15 K pada penukar kaskade yang memusnahkan seluruh keunggulan efisiensi sistem dua siklus.</p>
+  </details>
+
+  <details>
+  <summary><h3>C. Pengenalan siklus CO2 (R-744) transkritis dan gas cooler</h3></summary>
+
+  <p><strong>Catatan:</strong> Menjelaskan mengapa refrigeran CO2 bekerja di atas titik kritisnya (31,0 °C; 73,8 bar) pada iklim hangat sehingga kondensor digantikan gas cooler.</p>
+  <p><strong>Brief:</strong></p>
+  <h4>Tujuan</h4><p>Pembaca mampu membedakan proses kondensasi isotermal di bawah titik kritis dengan pendinginan gas sensibel isobarik pada gas cooler.</p>
+  <h4>Poin bahasan</h4><p>Titik kritis CO2: T_crit = 31,0 °C, p_crit = 73,8 bar abs; pada suhu ambien > 25 °C tidak ada perubahan fasa cair di sisi tekanan tinggi.</p>
+  <h4>Definisi &amp; notasi</h4><p>COP transkritis sangat peka terhadap pasangan tekanan gas cooler (p_gc) dan suhu keluar gas cooler (T_gc,out); terdapat tekanan p_gc optimal.</p>
+  <h4>Rumus &amp; prosedur</h4><p>Pastikan pipa dan bejana sisi tekan tinggi CO2 dirancang untuk tekanan kerja 90 hingga 120 bar (baja tahan karat atau tembaga berdinding tebal).</p>
+  <h4>Contoh &amp; latihan</h4><p>Contoh: Pada supermarket yang menggunakan CO2 transkritis di suhu luar 34 °C, uap bertekanan tinggi 90 bar didinginkan dari 100 °C ke 36 °C di dalam gas cooler tanpa mengembun menjadi cair, lalu diekspansi melewati katup pengatur tekanan tinggi (HPV) ke flash tank pada sekitar 36 bar. Latihan: Sebutkan dua keunggulan keamanan CO2 dibanding refrigeran amonia di ruang publik.</p>
+  <h4>Batas Cakupan</h4><p>Pengantar tingkat konsep; sifat lingkungan ODP/GWP CO2 dibahas lengkap pada Buku 50.</p>
+  <h4>Keterkaitan</h4><p>Menyiapkan evaluasi iklim tropis pada Subbab 11D. Rujukan: ASHRAE (2022), Bab 3.</p>
+  <h4>Kesalahan umum</h4><p>Memasang manifold gauge dan pipa tembaga lunak AC biasa pada sistem CO2 transkritis bertekanan 90 bar.</p>
+  </details>
+
+  <details>
+  <summary><h3>D. Pengaruh suhu ambien tropis pada kinerja transkritis</h3></summary>
+
+  <p><strong>Catatan:</strong> Membahas penurunan efisiensi siklus CO2 transkritis pada suhu ambien > 32 °C serta solusi mitigasi (subcooling mekanis, ejektor, parallel compression).</p>
+  <p><strong>Brief:</strong></p>
+  <h4>Tujuan</h4><p>Pembaca mampu menjelaskan mengapa sistem transkritis murni membutuhkan tambahan pendinginan di daerah tropis seperti Indonesia.</p>
+  <h4>Poin bahasan</h4><p>Parallel compression (menarik flash gas langsung dari flash tank), mechanical subcooling (siklus kecil di hilir gas cooler), dan adiabatic gas cooler (semprot air).</p>
+  <h4>Definisi &amp; notasi</h4><p>Suhu keluar gas cooler yang turun 2 K hingga 4 K dapat mendongkrak COP transkritis secara signifikan di iklim panas.</p>
+  <h4>Rumus &amp; prosedur</h4><p>Bandingkan kinerja musiman tahunan (bukan hanya COP puncak siang) saat menilai sistem CO2 booster di wilayah tropis.</p>
+  <h4>Contoh &amp; latihan</h4><p>Contoh: Di kota tropis bersuhu siang 35 °C, sistem CO2 transkritis standar mengalami peningkatan fraksi flash gas yang besar sehingga daya kompresor melonjak. Penambahan unit parallel compression atau subcooler mekanis menurunkan suhu masuk katup ekspansi ke ~26 °C sehingga COP mendekati sistem HFC konvensional. Latihan: Mengapa CO2 tetap sangat efisien bila digunakan pada mode subkritis di sisi LT sistem kaskade?</p>
+  <h4>Batas Cakupan</h4><p>Konsep adaptasi iklim tropis; desain hidrodinamika nosel ejektor berada di luar cakupan.</p>
+  <h4>Keterkaitan</h4><p>Berlanjut ke batas pemilihan di Subbab 11E. Rujukan: ASHRAE (2022), Bab 3.</p>
+  <h4>Kesalahan umum</h4><p>Mengadopsi mentah-mentah desain CO2 transkritis negara Eropa utara untuk wilayah pantai tropis bersuhu 36 °C tanpa mekanisme subcooling.</p>
+  </details>
+
+  <details>
+  <summary><h3>E. Batas pemilihan: dua tingkat satu refrigeran vs kaskade</h3></summary>
+
+  <p><strong>Catatan:</strong> Menyusun kriteria objektif kapan harus memilih dua tingkat (Bab 9) dibanding kaskade dua refrigeran (Bab 11).</p>
+  <p><strong>Brief:</strong></p>
+  <h4>Tujuan</h4><p>Pembaca mampu memutuskan konfigurasi terbaik untuk proyek pendinginan suhu -30 °C, -45 °C, dan -60 °C.</p>
+  <h4>Poin bahasan</h4><p>Dua tingkat satu refrigeran cocok untuk -25 °C hingga -40 °C; kaskade unggul di bawah -40 °C hingga -70 °C karena tekanan hisap LT tetap positif (> 1 atm).</p>
+  <h4>Definisi &amp; notasi</h4><p>Hindari tekanan vakum (< 101 kPa abs) di sisi hisap untuk mencegah kebocoran udara dan uap air masuk ke dalam sistem.</p>
+  <h4>Rumus &amp; prosedur</h4><p>Periksa ketersediaan suku cadang dan kesiapan teknisi lokal sebelum memutuskan sistem kaskade bertekanan tinggi.</p>
+  <h4>Contoh &amp; latihan</h4><p>Contoh: Untuk cold storage beku -25 °C di Indonesia, dua tingkat amonia atau alternatif rendah-GWP jauh lebih sederhana dan hemat biaya. Namun untuk blast freezer tuna suhu -60 °C, sistem kaskade mutlak diperlukan agar sisi hisap LT tidak berada pada vakum dalam. Latihan: Pilih arsitektur paling tepat untuk ruang simpan es krim (-22 °C) versus ruang simpan vaksin ultra-rendah (-70 °C).</p>
+  <h4>Batas Cakupan</h4><p>Matriks keputusan suhu rendah; tidak mencakup siklus kriogenik gas helium/nitrogen di bawah -100 °C.</p>
+  <h4>Keterkaitan</h4><p>Menutup kelompok suhu rendah dan membuka Bab 12 (SLHX & economizer). Rujukan: Stoecker & Jones (1983), Bab 14.</p>
+  <h4>Kesalahan umum</h4><p>Memaksa sistem dua tingkat refrigeran tunggal bekerja hingga -65 °C di mana volume spesifik uap menjadi terlalu raksasa dan tekanan hisap vakum.</p>
+  </details>
+
+</details>
+
+<details>
+<summary><h2>Bab 12: Liquid-Suction Heat Exchanger (SLHX) dan Economizer</h2></summary>
+
+<p><strong>Catatan:</strong> Bab ini mengulas modifikasi internal siklus satu tingkat untuk meningkatkan subcooling dan menekan kerugian flash gas melalui pertukaran panas internal.</p>
+
+  <details>
+  <summary><h3>A. Prinsip kerja Liquid-Suction Heat Exchanger (SLHX)</h3></summary>
+
+  <p><strong>Catatan:</strong> Menjelaskan transfer panas dari cairan hangat keluar kondensor menuju uap dingin keluar evaporator di dalam satu unit penukar kalor internal.</p>
+  <p><strong>Brief:</strong></p>
+  <h4>Tujuan</h4><p>Pembaca mampu menulis neraca energi SLHX dan menghitung kenaikan suhu uap hisap akibat penurunan suhu cairan.</p>
+  <h4>Poin bahasan</h4><p>Subcooling cairan menambah efek refrigerasi q_e sekaligus menghilangkan flash gas; di sisi lain, pemanasan uap hisap menaikkan suhu masuk kompresor (v_1 naik).</p>
+  <h4>Definisi &amp; notasi</h4><p>m_dot × c_p,liq × (T_3 - T_3') = m_dot × c_p,vap × (T_1' - T_1) [kW].</p>
+  <h4>Rumus &amp; prosedur</h4><p>Gunakan SLHX ketika rasio c_p,liq / c_p,vap dan sifat refrigeran menghasilkan kenaikan COP positif bersih (misal beberapa HFC/HFO tertentu).</p>
+  <h4>Contoh &amp; latihan</h4><p>Contoh: Pada SLHX, cairan (c_p,liq = 1,40 kJ/(kg·K)) didinginkan sebesar 8 K sehingga melepas panas 11,2 kJ/kg. Bila uap hisap memiliki c_p,vap = 0,90 kJ/(kg·K), suhu uap hisap akan naik sebesar ΔT_1 = 11,2 / 0,90 = 12,4 K. Latihan: Hitung kenaikan kapasitas pendinginan spesifik q_e akibat subcooling tambahan 8 K tersebut.</p>
+  <h4>Batas Cakupan</h4><p>Analisis pemetaan SLHX pada siklus; desain fisik tube-in-tube ada di Buku 52.</p>
+  <h4>Keterkaitan</h4><p>Berlanjut ke trade-off suhu tekan pada Subbab 12B. Rujukan: Dossat (1991), Bab 7; Stoecker & Jones (1983), Bab 10.</p>
+  <h4>Kesalahan umum</h4><p>Memasang SLHX pada sistem amonia (R-717) sehingga suhu tekan kompresor melonjak terlalu tinggi melampaui batas oli.</p>
+  </details>
+
+  <details>
+  <summary><h3>B. Trade-off kenaikan subcooling vs kenaikan suhu tekan kompresor</h3></summary>
+
+  <p><strong>Catatan:</strong> Mengevaluasi dua efek berlawanan SLHX: manfaat q_e lebih besar versus penalti kerja kompresi akibat volume spesifik gas lebih besar.</p>
+  <p><strong>Brief:</strong></p>
+  <h4>Tujuan</h4><p>Pembaca mampu membedakan apakah SLHX menaikkan COP atau justru hanya berfungsi mencegah flash gas dan liquid floodback.</p>
+  <h4>Poin bahasan</h4><p>Pada sebagian refrigeran, kenaikan q_e sedikit lebih besar dari kenaikan w_c (COP naik 1% hingga 3%); pada refrigeran lain (seperti R-717), suhu tekan yang meroket membuat SLHX merugikan.</p>
+  <h4>Definisi &amp; notasi</h4><p>Evaluasi perubahan COP: ΔCOP = COP_SLHX - COP_std.</p>
+  <h4>Rumus &amp; prosedur</h4><p>Periksa batas maksimum suhu tekan kompresor (discharge temperature) sebelum menyetujui pemasangan SLHX di iklim tropis panas.</p>
+  <h4>Contoh &amp; latihan</h4><p>Contoh: Sistem R-134a tanpa SLHX bekerja dengan q_e = 142 kJ/kg dan w_c = 38 kJ/kg (COP = 3,74). Dengan SLHX ringan (ΔT_sc = 6 K), q_e naik menjadi 150,5 kJ/kg (+6,0%) sementara w_c naik menjadi 39,8 kJ/kg (+4,7%), menghasilkan COP = 3,78 (+1,1%). Latihan: Mengapa manfaat utama SLHX pada pipa kapiler kulkas sering kali bukan hanya COP melainkan perlindungan liquid floodback?</p>
+  <h4>Batas Cakupan</h4><p>Evaluasi termodinamika praktis modifikasi siklus.</p>
+  <h4>Keterkaitan</h4><p>Tersambung ke Subbab 12E (kriteria seleksi berdasarkan refrigeran). Rujukan: Dossat (1991), Bab 7; ASHRAE (2022), Bab 1.</p>
+  <h4>Kesalahan umum</h4><p>Mengklaim SLHX selalu meningkatkan COP pada setiap jenis refrigeran tanpa menghitung penalti kenaikan suhu tekan.</p>
+  </details>
+
+  <details>
+  <summary><h3>C. Economizer injection pada kompresor screw dan scroll</h3></summary>
+
+  <p><strong>Catatan:</strong> Menjelaskan prinsip penyuntikan uap tekanan menengah dari flash tank/subcooler langsung ke port tengah (economizer port) kompresor screw atau scroll.</p>
+  <p><strong>Brief:</strong></p>
+  <h4>Tujuan</h4><p>Pembaca mampu membandingkan keuntungan kapasitas pendinginan sistem economizer terhadap siklus satu tingkat biasa.</p>
+  <h4>Poin bahasan</h4><p>Kompresor screw/scroll dengan port economizer dapat menerima uap flash gas di tengah proses kompresi sehingga meniru manfaat siklus dua tingkat dalam satu casing.</p>
+  <h4>Definisi &amp; notasi</h4><p>Meningkatkan kapasitas pendinginan evaporator hingga 15% hingga 25% pada aplikasi suhu rendah dengan kenaikan daya lebih kecil.</p>
+  <h4>Rumus &amp; prosedur</h4><p>Gunakan economizer tipe pelat (brazed plate subcooler) bila menginginkan sistem kompak dan mempertahankan tekanan penuh cairan ke TXV.</p>
+  <h4>Contoh &amp; latihan</h4><p>Contoh: Chiller/freezer screw -25 °C dilengkapi economizer port. Cairan utama didinginkan dari 42 °C ke 10 °C dengan menguapkan sebagian kecil refrigeran ke port economizer. Efek refrigerasi evaporator melonjak sekitar 22%, menghasilkan COP naik sekitar 8% hingga 12% dibanding tanpa economizer. Latihan: Sebutkan satu keuntungan economizer port dibanding memasang dua kompresor terpisah.</p>
+  <h4>Batas Cakupan</h4><p>Pemetaan sistem economizer; konstruksi alur rotor screw dibahas di Buku 51.</p>
+  <h4>Keterkaitan</h4><p>Menghubungkan Bab 9 (flash gas) dengan kompresor tunggal modern. Rujukan: ASHRAE (2022), Bab 1; Stoecker & Jones (1983), Bab 11.</p>
+  <h4>Kesalahan umum</h4><p>Membiarkan port economizer tanpa katup solenoid penutup saat beban turun ekstrem sehingga menurunkan kestabilan tekanan tengah.</p>
+  </details>
+
+  <details>
+  <summary><h3>D. Pencegahan flash gas pada instalasi gedung bertingkat</h3></summary>
+
+  <p><strong>Catatan:</strong> Menerapkan SLHX atau dedicated subcooler di ruang mesin lantai bawah untuk memberi margin subcooling ekstra pada riser vertikal tinggi.</p>
+  <p><strong>Brief:</strong></p>
+  <h4>Tujuan</h4><p>Pembaca mampu menghitung penurunan suhu cairan yang diperlukan agar riser pipa cair 30 m tetap bebas gelembung uap.</p>
+  <h4>Poin bahasan</h4><p>Kerugian hidrostatis Δp_stat = ρ_liq × g × H pada gedung tinggi dapat menghabiskan seluruh subcooling alami kondensor.</p>
+  <h4>Definisi &amp; notasi</h4><p>Target ΔT_sc,exit ≥ ΔT_loss,riser + margin aman 3 K.</p>
+  <h4>Rumus &amp; prosedur</h4><p>Pertimbangkan penempatan kondensor di atap atau pemasangan pompa/subcooler bila tinggi riser melebihi 25 m.</p>
+  <h4>Contoh &amp; latihan</h4><p>Contoh: Riser pipa cair vertikal 25 m dengan refrigeran ρ_liq = 1.140 kg/m³ menimbulkan kehilangan tekanan statis 279,6 kPa (setara penurunan suhu jenuh sekitar 8,5 K). Dengan memasang subcooler 10 K di ruang mesin bawah, cairan tiba di atap masih memiliki subcooling bersih sekitar 1,5 K hingga 2 K. Latihan: Apa dampak visual pada sight glass jika subcooler mati?</p>
+  <h4>Batas Cakupan</h4><p>Solusi perpipaan gedung tinggi; aspek struktur beban atap dibahas di cabang Sipil.</p>
+  <h4>Keterkaitan</h4><p>Mengatasi masalah riser dari Bab 4C. Rujukan: ASHRAE (2022), Bab 1.</p>
+  <h4>Kesalahan umum</h4><p>Mengabaikan perhitungan tekanan hidrostatis pipa cair saat merancang sistem VRF atau split untuk gedung bertingkat tinggi.</p>
+  </details>
+
+  <details>
+  <summary><h3>E. Evaluasi kelayakan SLHX berdasarkan jenis refrigeran</h3></summary>
+
+  <p><strong>Catatan:</strong> Menyusun panduan praktis refrigeran mana yang cocok atau tidak cocok menggunakan SLHX berdasarkan indeks politropik dan suhu tekan.</p>
+  <p><strong>Brief:</strong></p>
+  <h4>Tujuan</h4><p>Pembaca mampu memutuskan penggunaan SLHX dengan melihat sifat panas jenis uap dan batas suhu tekan pabrikan.</p>
+  <h4>Poin bahasan</h4><p>Refrigeran tinggi c_p,vap (beberapa HFC/HFO): umumnya menguntungkan; refrigeran rendah c_p,vap dan tinggi γ (amonia R-717): umumnya dihindari untuk mencegah overheat tekan.</p>
+  <h4>Definisi &amp; notasi</h4><p>Kriteria praktis: lakukan cek software seleksi kompresor untuk memastikan T_discharge < 115 °C.</p>
+  <h4>Rumus &amp; prosedur</h4><p>Selalu verifikasi klaim kenaikan efisiensi SLHX pada kondisi beban penuh musim panas, bukan hanya kondisi uji standar.</p>
+  <h4>Contoh &amp; latihan</h4><p>Contoh: Pada instalasi pendingin toko daging memakai R-134a, SLHX membantu menjaga superheat aman dan menaikkan COP sekitar 1% hingga 2%. Sebaliknya, pada gudang dingin amonia R-717 bersuhu kondensasi 40 °C, suhu tekan sudah cukup tinggi (~110 °C) sehingga SLHX tidak dipasang. Latihan: Sebutkan dua parameter uji lapangan yang membuktikan SLHX sedang bekerja efektif.</p>
+  <h4>Batas Cakupan</h4><p>Panduan aplikasi praktis; tabel properti lengkap refrigeran ada di Buku 50.</p>
+  <h4>Keterkaitan</h4><p>Menutup bab SLHX dan membuka Bab 13 (liquid overfeed industri). Rujukan: Dossat (1991), Bab 7; ASHRAE (2022), Bab 1.</p>
+  <h4>Kesalahan umum</h4><p>Menyalin desain SLHX dari sistem R-134a langsung ke sistem amonia tanpa mengecek lonjakan suhu tekan.</p>
+  </details>
+
+</details>
+
+<details>
+<summary><h2>Bab 13: Sistem Liquid Overfeed (Pompa Refrigeran) Industri</h2></summary>
+
+<p><strong>Catatan:</strong> Bab ini mengulas arsitektur sirkulasi paksa refrigeran cair berlebih menggunakan pompa menuju banyak evaporator industri berskala besar.</p>
+
+  <details>
+  <summary><h3>A. Perbedaan sirkulasi paksa pompa vs ekspansi langsung DX</h3></summary>
+
+  <p><strong>Catatan:</strong> Membandingkan cara penyuplaian cairan ke evaporator pada sistem DX (superheat > 0) terhadap sistem liquid overfeed (seluruh pipa basah).</p>
+  <p><strong>Brief:</strong></p>
+  <h4>Tujuan</h4><p>Pembaca mampu menjelaskan mengapa sistem liquid overfeed menghilangkan kebutuhan superheat di tiap evaporator dan menaikkan perpindahan panas.</p>
+  <h4>Poin bahasan</h4><p>Pada sistem DX, refrigeran menguap tuntas (x = 1) di ujung koil; pada overfeed, cairan dipompa berlebih sehingga keluar evaporator sebagai campuran basah (x ≈ 0,25 hingga 0,50).</p>
+  <h4>Definisi &amp; notasi</h4><p>Rasio sirkulasi n = m_dot,pump / m_dot,evap (biasanya 2 hingga 5); tidak ada risiko starved coil di cabang terjauh.</p>
+  <h4>Rumus &amp; prosedur</h4><p>Pilih overfeed untuk cold storage besar, pabrik es, dan pemrosesan makanan dengan banyak evaporator amonia atau CO2.</p>
+  <h4>Contoh &amp; latihan</h4><p>Contoh: Sebuah cold storage berkapasitas 500 kW dengan 12 unit evaporator akan membutuhkan perawatan TXV rumit jika memakai DX. Dengan sistem pompa overfeed rasio n = 4, seluruh 12 koil terbasahi sempurna sehingga kapasitas per luas pipa meningkat 15% hingga 25% dan pencairan bunga es lebih mudah. Latihan: Di mana letak pemisahan cairan dari uap sebelum kembali ke kompresor pada sistem overfeed?</p>
+  <h4>Batas Cakupan</h4><p>Pemetaan siklus industri; desain pompa hermetik refrigeran berada di rumpun Pompa dan Turbin.</p>
+  <h4>Keterkaitan</h4><p>Melengkapi perbandingan terhadap evaporator DX di Bab 6A. Rujukan: ASHRAE (2022), Bab 1; Stoecker & Jones (1983), Bab 14.</p>
+  <h4>Kesalahan umum</h4><p>Menganggap refrigeran basah keluar evaporator overfeed langsung disedot kompresor tanpa melalui bejana pemisah (low-pressure receiver).</p>
+  </details>
+
+  <details>
+  <summary><h3>B. Rasio sirkulasi (recirculation ratio n = 2 hingga 5)</h3></summary>
+
+  <p><strong>Catatan:</strong> Menghitung laju alir pompa refrigeran berdasarkan beban pendinginan total dan rasio sirkulasi yang dipilih.</p>
+  <p><strong>Brief:</strong></p>
+  <h4>Tujuan</h4><p>Pembaca mampu menentukan kapasitas debit volumetrik pompa (L/menit atau m³/s) dan mencegah rasio terlalu besar yang memboroskan daya pompa.</p>
+  <h4>Poin bahasan</h4><p>Rasio sirkulasi n = massa cairan dipompa / massa cairan menguap; nilai khas: 3 hingga 4 untuk amonia top-feed/bottom-feed, 2 hingga 3 untuk CO2.</p>
+  <h4>Definisi &amp; notasi</h4><p>m_pump = n × Q_e / (h_g - h_f); V_dot,pump = m_pump / ρ_liq [m³/s].</p>
+  <h4>Rumus &amp; prosedur</h4><p>Pilih rasio n moderat: di atas 5 daya pompa dan rugi tekanan pipa balik dua-fasa naik pesat tanpa peningkatan panas yang berarti.</p>
+  <h4>Contoh &amp; latihan</h4><p>Contoh: Sistem overfeed amonia (h_fg = 1.350 kJ/kg, ρ_liq = 670 kg/m³ pada -25 °C) berkapasitas Q_e = 675 kW memakai rasio sirkulasi n = 4. Laju uap m_evap = 675 / 1.350 = 0,50 kg/s sehingga laju pompa m_pump = 4 × 0,50 = 2,00 kg/s. Debit volumetrik pompa V_dot = 2,00 / 670 = 0,00299 m³/s (179 L/menit). Latihan: Hitung debit pompa bila rasio n diturunkan menjadi 3.</p>
+  <h4>Batas Cakupan</h4><p>Perhitungan debit sirkulasi pompa; pemilihan kurva head-NPSH detail mengikuti katalog pompa.</p>
+  <h4>Keterkaitan</h4><p>Berlanjut ke ukuran surge drum pada Subbab 13C. Rujukan: ASHRAE (2022), Bab 1.</p>
+  <h4>Kesalahan umum</h4><p>Menggunakan laju alir penguapan m_evap (n = 1) untuk memesan pompa refrigeran sehingga 75% koil kekurangan cairan.</p>
+  </details>
+
+  <details>
+  <summary><h3>C. Pemisahan cairan-uap pada surge drum (low-pressure receiver)</h3></summary>
+
+  <p><strong>Catatan:</strong> Menjelaskan fungsi utama bejana vertikal/horizontal surge drum sebagai penampung cairan, penyedia NPSH pompa, dan pemisah tetesan cairan sebelum kompresor.</p>
+  <p><strong>Brief:</strong></p>
+  <h4>Tujuan</h4><p>Pembaca mampu menguraikan kriteria kecepatan uap pemisah (vapor velocity) dan volume cadangan cairan di dalam bejana.</p>
+  <h4>Poin bahasan</h4><p>Kecepatan uap naik di dalam bejana harus dijaga cukup rendah agar tetesan cairan jatuh kembali ke bawah akibat gravitasi dan tidak terbawa ke kompresor.</p>
+  <h4>Definisi &amp; notasi</h4><p>Tinggi ruang uap pemisah minimal 0,5 hingga 1,0 m di atas permukaan cairan maksimum; volume cairan mencakup cadangan drain saat defrost.</p>
+  <h4>Rumus &amp; prosedur</h4><p>Pastikan pipa isap pompa memiliki kepala cairan statis (submergence head) minimal 1,2 hingga 1,5 m guna mencegah kavitasi pompa refrigeran.</p>
+  <h4>Contoh &amp; latihan</h4><p>Contoh: Pada low-pressure receiver berkapasitas 500 kW dengan laju uap kembali 0,37 kg/s (ρ_g = 1,2 kg/m³, V_dot = 0,31 m³/s), batas kecepatan uap vertikal 0,6 m/s membutuhkan luas penampang uap minimal A = 0,31 / 0,6 = 0,52 m² (diameter sekitar 0,82 m). Latihan: Apa akibat berbahaya bagi pompa refrigeran jika level cairan di dalam surge drum jatuh terlalu rendah?</p>
+  <h4>Batas Cakupan</h4><p>Konsep pemetaan bejana pemisah; perhitungan ketebalan pelat baja bejana tekan ASME berada di luar cakupan.</p>
+  <h4>Keterkaitan</h4><p>Melengkapi float valve di Bab 7D. Rujukan: ASHRAE (2022), Bab 1 & 3.</p>
+  <h4>Kesalahan umum</h4><p>Meletakkan pompa refrigeran sejajar atau lebih tinggi dari level cairan minimum di receiver sehingga pompa cepat kavitasi dan rusak.</p>
+  </details>
+
+  <details>
+  <summary><h3>D. Peningkatan perpindahan panas dan distribusi cabang</h3></summary>
+
+  <p><strong>Catatan:</strong> Menjelaskan keuntungan laju aliran dua-fasa seragam pada pipa balik dan penggunaan orifice pembagi di setiap evaporator.</p>
+  <p><strong>Brief:</strong></p>
+  <h4>Tujuan</h4><p>Pembaca mampu menjelaskan perbedaan top-feed (cairan masuk atas) versus bottom-feed (cairan masuk bawah) pada koil evaporator.</p>
+  <h4>Poin bahasan</h4><p>Top-feed: muatan refrigeran lebih kecil dan pengembalian oli lebih mudah; bottom-feed: perpindahan panas sangat baik dan tidak mudah kering.</p>
+  <h4>Definisi &amp; notasi</h4><p>Gunakan katup balancing/orifice tetap di tiap cabang agar evaporator terdekat tidak mencuri aliran dari evaporator terjauh.</p>
+  <h4>Rumus &amp; prosedur</h4><p>Perhitungkan ukuran pipa balik basah (wet return line) lebih besar dari pipa hisap kering karena membawa campuran cairan-uap.</p>
+  <h4>Contoh &amp; latihan</h4><p>Contoh: Di sebuah pabrik makanan beku, 6 evaporator identik dipasang paralel dengan sistem overfeed. Tanpa balancing orifice di saluran masuk masing-masing koil, koil pertama yang berjarak 5 m dari pompa menerima rasio n = 7 sedangkan koil terakhir (40 m) hanya menerima n = 1,5. Latihan: Sebutkan dua keuntungan praktis top-feed untuk aplikasi evaporasi suhu rendah.</p>
+  <h4>Batas Cakupan</h4><p>Prinsip pembagian aliran; perhitungan rugi gesekan dua-fasa Lockhart-Martinelli berada di luar cakupan.</p>
+  <h4>Keterkaitan</h4><p>Terhubung ke efisiensi defrost Bab 16C. Rujukan: ASHRAE (2022), Bab 1.</p>
+  <h4>Kesalahan umum</h4><p>Memasang ukuran pipa balik basah sama kecil dengan pipa hisap kering DX sehingga rugi tekan naik drastis.</p>
+  </details>
+
+  <details>
+  <summary><h3>E. Batas aplikasi dan pengembalian oli pada sistem overfeed</h3></summary>
+
+  <p><strong>Catatan:</strong> Mengevaluasi mengapa sistem overfeed hanya ekonomis pada kapasitas besar serta cara mengekstrak oli dari dasar bejana rendah.</p>
+  <p><strong>Brief:</strong></p>
+  <h4>Tujuan</h4><p>Pembaca mampu menentukan batas skala proyek (umumnya > 150 hingga 300 kW) ketika liquid overfeed layak dibanding DX.</p>
+  <h4>Poin bahasan</h4><p>Muatan refrigeran besar meningkatkan biaya awal dan persyaratan keselamatan (terutama amonia R-717); pada amonia, oli tidak bercampur dan mengendap di dasar receiver (oil pot).</p>
+  <h4>Definisi &amp; notasi</h4><p>Pengurasan oli (oil draining) berkala dari titik terendah oil pot sebelum oli menyelimuti pipa dan menurunkan U.</p>
+  <h4>Rumus &amp; prosedur</h4><p>Pastikan prosedur K3 pengurasan oli amonia memakai katup pegas penutup otomatis (dead-man valve) untuk mencegah kebocoran gas.</p>
+  <h4>Contoh &amp; latihan</h4><p>Contoh: Gudang dingin 15 kW di supermarket kecil tidak cocok memakai overfeed karena biaya pompa, receiver, dan muatan refrigeran terlalu mahal dibanding satu DX EXV sederhana. Sebaliknya, cold storage logistik 1,2 MW sangat diuntungkan oleh kesederhanaan kontrol overfeed. Latihan: Mengapa akumulasi oli di evaporator amonia sangat menurunkan efisiensi perpindahan panas?</p>
+  <h4>Batas Cakupan</h4><p>Seleksi skala aplikasi; prosedur izin keselamatan bahan berbahaya dirujuk ke regulasi setempat.</p>
+  <h4>Keterkaitan</h4><p>Menutup kelompok sistem industri sebelum masuk ke pengantar siklus gas Bab 14. Rujukan: ASHRAE (2022), Bab 1 & 3.</p>
+  <h4>Kesalahan umum</h4><p>Mengusulkan sistem pompa overfeed amonia untuk toko ritel kecil berkapasitas di bawah 30 kW.</p>
+  </details>
+
+</details>
+
+<details>
+<summary><h2>Bab 14: Pengantar Siklus Gas (Bell-Coleman / Reversed Brayton)</h2></summary>
+
+<p><strong>Catatan:</strong> Bab ini memberikan pengantar ringkas siklus refrigerasi gas tanpa perubahan fasa sebagai pembanding terhadap siklus kompresi uap utama.</p>
+
+  <details>
+  <summary><h3>A. Prinsip dasar empat proses siklus kompresi gas</h3></summary>
+
+  <p><strong>Catatan:</strong> Menjelaskan urutan kompresi gas, pendinginan isobarik, ekspansi menghasilkan kerja pada turbin, dan penyerapan panas sensibel ruang.</p>
+  <p><strong>Brief:</strong></p>
+  <h4>Tujuan</h4><p>Pembaca mampu membedakan penyerapan panas sensibel (perubahan suhu gas) pada siklus Bell-Coleman dibanding panas laten pada kompresi uap.</p>
+  <h4>Poin bahasan</h4><p>Siklus reversed Brayton memakai udara atau gas kering; tidak ada kondensasi maupun penguapan di dalam loop.</p>
+  <h4>Definisi &amp; notasi</h4><p>COP_ideal = 1 / [(p_2/p_1)^((k-1)/k) - 1] untuk udara (k = 1,4).</p>
+  <h4>Rumus &amp; prosedur</h4><p>Bandingkan rumus COP tersebut terhadap siklus kompresi uap untuk melihat mengapa COP siklus gas turun cepat saat rasio tekanan naik.</p>
+  <h4>Contoh &amp; latihan</h4><p>Contoh: Siklus Bell-Coleman ideal bekerja dengan udara (k = 1,4) pada rasio tekanan r_p = 4,0. Nilai COP teoritis maksimumnya hanya COP_ideal = 1 / [4,0^(0,4/1,4) - 1] = 1 / [1,486 - 1] = 2,06. Pada siklus nyata dengan rugi kompresor dan turbin, COP turun di bawah 1,0. Latihan: Hitung COP_ideal bila r_p dinaikkan menjadi 5,0.</p>
+  <h4>Batas Cakupan</h4><p>Pengantar sekilas sesuai Batas Cakupan Buku 49; penurunan termodinamika siklus gas penuh berada di cabang Termodinamika Teknik.</p>
+  <h4>Keterkaitan</h4><p>Menyiapkan perbandingan komponen di Subbab 14B. Rujukan: Stoecker & Jones (1983), Bab 10; Dossat (1991), Bab 1.</p>
+  <h4>Kesalahan umum</h4><p>Mengira katup ekspansi throttling dapat menggantikan turbin ekspander pada siklus gas udara ideal (gas ideal tidak mengalami pendinginan signifikan saat throttling).</p>
+  </details>
+
+  <details>
+  <summary><h3>B. Komponen utama: kompresor, penukar kalor, dan ekspander</h3></summary>
+
+  <p><strong>Catatan:</strong> Memetakan perbedaan perangkat ekspansi: turbin ekspander berputar (mengekstrak kerja) pada siklus gas vs katup pasif pada kompresi uap.</p>
+  <p><strong>Brief:</strong></p>
+  <h4>Tujuan</h4><p>Pembaca mampu menjelaskan fungsi pemulihan kerja poros turbin ekspander untuk membantu memutar kompresor udara.</p>
+  <h4>Poin bahasan</h4><p>Kompresor sentrifugal udara, intercooler/penukar panas udara-udara, dan turbin ekspander yang terpasang satu poros.</p>
+  <h4>Definisi &amp; notasi</h4><p>Kerja bersih siklus w_net = w_comp - w_turb; kehilangan efisiensi di turbin langsung memangkas suhu keluar dingin.</p>
+  <h4>Rumus &amp; prosedur</h4><p>Gunakan pengering udara atau pemisah air (water separator) di hulu turbin agar kelembapan udara tidak membeku menjadi es di sudu turbin.</p>
+  <h4>Contoh &amp; latihan</h4><p>Contoh: Udara kabin bertekanan 4 bar abs didinginkan di penukar kalor luar hingga 50 °C (323 K), lalu berekspansi lewat turbin (η_t = 0,80) ke 1 bar abs sehingga suhunya jatuh di bawah 0 °C untuk mendinginkan kabin pesawat. Latihan: Sebutkan dua alasan mengapa penukar kalor siklus gas berukuran jauh lebih besar dibanding kondensor refrigeran.</p>
+  <h4>Batas Cakupan</h4><p>Pemetaan blok fungsi; desain aerodinamika sudu turbin dibahas di rumpun Turbin dan Kompresor.</p>
+  <h4>Keterkaitan</h4><p>Berlanjut ke perbandingan COP di Subbab 14C. Rujukan: Stoecker & Jones (1983), Bab 10.</p>
+  <h4>Kesalahan umum</h4><p>Mengabaikan pembekuan uap air (frosting) di saluran keluar turbin ekspander udara lembap.</p>
+  </details>
+
+  <details>
+  <summary><h3>C. Perbandingan COP siklus gas vs kompresi uap</h3></summary>
+
+  <p><strong>Catatan:</strong> Menjelaskan secara fisik mengapa perubahan fasa laten menghasilkan kerapatan energi jauh lebih besar daripada panas sensibel udara.</p>
+  <p><strong>Brief:</strong></p>
+  <h4>Tujuan</h4><p>Pembaca mampu membandingkan laju alir massa udara versus refrigeran cair untuk kapasitas pendinginan 10 kW yang sama.</p>
+  <h4>Poin bahasan</h4><p>Kalor laten penguapan R-134a sekitar 150 kJ/kg (Δq_e), sedangkan panas sensibel udara (c_p = 1,005 kJ/(kg·K)) untuk ΔT = 20 K hanya 20,1 kJ/kg.</p>
+  <h4>Definisi &amp; notasi</h4><p>Rasio massa m_air / m_R134a ≈ 150 / 20,1 ≈ 7,5 kali lipat (dan rasio volume jauh lebih raksasa lagi).</p>
+  <h4>Rumus &amp; prosedur</h4><p>Gunakan perbandingan ini sebagai dasar argumentasi pemilihan siklus kompresi uap untuk hampir seluruh aplikasi pendinginan gedung.</p>
+  <h4>Contoh &amp; latihan</h4><p>Contoh: Untuk menghasilkan kapasitas pendinginan Q_e = 10 kW, sistem kompresi uap hanya memerlukan aliran massa ~0,067 kg/s R-134a. Siklus udara dengan kenaikan suhu ΔT = 20 K membutuhkan aliran massa udara 10 / 20,1 = 0,498 kg/s (7,46 kali lipat massa) dengan ukuran pipa yang sangat besar. Latihan: Hitung massa udara per detik bila ΔT diperkecil menjadi 10 K.</p>
+  <h4>Batas Cakupan</h4><p>Perbandingan konseptual kapasitas dan efisiensi; tidak mencakup analisis eksergi rinci.</p>
+  <h4>Keterkaitan</h4><p>Mendasari aplikasi khusus di Subbab 14D. Rujukan: Stoecker & Jones (1983), Bab 10.</p>
+  <h4>Kesalahan umum</h4><p>Mengklaim pendingin berbasis udara siklus Bell-Coleman lebih hemat listrik dibanding chiller kompresi uap.</p>
+  </details>
+
+  <details>
+  <summary><h3>D. Aplikasi khusus: Air Cycle Machine (ACM) pada pesawat</h3></summary>
+
+  <p><strong>Catatan:</strong> Menjelaskan mengapa pesawat terbang tetap memilih siklus udara (ACM) meski COP-nya lebih rendah: bobot ringan, udara bertekanan sudah tersedia dari bleed air, dan bebas kebocoran refrigeran.</p>
+  <p><strong>Brief:</strong></p>
+  <h4>Tujuan</h4><p>Pembaca mampu menguraikan konteks rekayasa yang membenarkan penggunaan siklus gas di dunia nyata.</p>
+  <h4>Poin bahasan</h4><p>Bleed air dari kompresor mesin jet, heat exchanger memakai udara luar yang sangat dingin di ketinggian jelajah (-50 °C), dan bootstrap ACM.</p>
+  <h4>Definisi &amp; notasi</h4><p>Keunggulan utama: tidak membutuhkan zat refrigeran bertekanan, bobot sistem minimal, sekaligus memasok udara segar bertekanan ke kabin.</p>
+  <h4>Rumus &amp; prosedur</h4><p>Gunakan studi ACM hanya untuk menunjukkan pengecualian khusus dari dominasi kompresi uap.</p>
+  <h4>Contoh &amp; latihan</h4><p>Contoh: Pesawat penumpang komersial memiliki sumber udara bertekanan siap pakai dari tahap kompresor mesin serta udara luar sangat dingin di ketinggian 10 km, sehingga sistem ACM bootstrap menjadi sangat ringkas dan andal dibanding membawa unit chiller HFC berat. Latihan: Mengapa ACM di pesawat memerlukan unit pemisah air bertekanan tinggi?</p>
+  <h4>Batas Cakupan</h4><p>Studi kasus pengantar; perancangan sistem pengendalian lingkungan pesawat (ECS) berada di luar cakupan teknik mesin umum.</p>
+  <h4>Keterkaitan</h4><p>Menutup diskusi singkat siklus gas di Subbab 14E. Rujukan: Stoecker & Jones (1983), Bab 10; ASHRAE (2022), Bab 32.</p>
+  <h4>Kesalahan umum</h4><p>Menganggap mesin pendingin pesawat menggunakan kompresor hermetik dan kondensor tembaga persis seperti AC split gedung.</p>
+  </details>
+
+  <details>
+  <summary><h3>E. Mengapa siklus gas tidak dipakai untuk HVAC gedung biasa</h3></summary>
+
+  <p><strong>Catatan:</strong> Merangkum batasan ekonomi, ukuran peralatan, kebisingan turbin berkecepatan tinggi, dan konsumsi daya listrik siklus gas.</p>
+  <p><strong>Brief:</strong></p>
+  <h4>Tujuan</h4><p>Pembaca mampu menyimpulkan syarat kapan siklus kompresi uap tidak tergantikan oleh siklus gas.</p>
+  <h4>Poin bahasan</h4><p>Perbandingan empat kriteria: COP (uap 3 hingga 6 vs gas < 1), kebisingan, ukuran saluran, dan biaya investasi awal.</p>
+  <h4>Definisi &amp; notasi</h4><p>Penghematan daya kompresi uap dibanding gas mencapai > 70% untuk beban AC gedung yang sama.</p>
+  <h4>Rumus &amp; prosedur</h4><p>Fokuskan sisa buku (Bab 15 hingga 18) pada pemetaan, optimasi, dan diagnostik siklus kompresi uap.</p>
+  <h4>Contoh &amp; latihan</h4><p>Contoh: Sebuah gedung perkantoran berbeban 100 TR (352 kW) membutuhkan daya listrik sekitar 65 hingga 75 kW jika memakai chiller kompresi uap. Jika memakai siklus udara dengan COP ≈ 0,8, daya listriknya melonjak menjadi ~440 kW (lebih dari enam kali lipat). Latihan: Sebutkan satu aplikasi non-pesawat di mana siklus gas tetap dipertimbangkan (misal pembekuan ultra-cepat suhu < -80 °C).</p>
+  <h4>Batas Cakupan</h4><p>Menutup pembahasan pengantar siklus gas sesuai batas cakupan buku.</p>
+  <h4>Keterkaitan</h4><p>Membuka Bab 15 (pemetaan aplikasi lengkap kompresi uap). Rujukan: Stoecker & Jones (1983), Bab 10.</p>
+  <h4>Kesalahan umum</h4><p>Menghabiskan waktu merancang siklus udara untuk gudang dingin komersial +2 °C di iklim tropis.</p>
+  </details>
+
+</details>
+
+<details>
+<summary><h2>Bab 15: Pemetaan Aplikasi: Domestik, Komersial, HVAC, dan Cold Storage</h2></summary>
+
+<p><strong>Catatan:</strong> Bab ini memetakan seluruh variasi arsitektur kompresi uap yang telah dipelajari ke enam sektor aplikasi nyata di Indonesia.</p>
+
+  <details>
+  <summary><h3>A. Lemari es dan freezer rumah tangga berpipa kapiler</h3></summary>
+
+  <p><strong>Catatan:</strong> Memetakan konfigurasi kompak satu kompresor hermetik, kondensor kawat/kulit (skin condenser), pipa kapiler, dan evaporator roll-bond.</p>
+  <p><strong>Brief:</strong></p>
+  <h4>Tujuan</h4><p>Pembaca mampu menjelaskan urutan perpindahan panas dan sistem pencairan bunga es otomatis (no-frost) pada kulkas rumah tangga.</p>
+  <h4>Poin bahasan</h4><p>Single-evaporator dengan damper udara (freezer ke chiller); pemanas defrost elektrik dikendalikan timer/sensor; kapasitas 80 W hingga 250 W.</p>
+  <h4>Definisi &amp; notasi</h4><p>Rasio energi tahunan dan ketergantungan kuat pada kerapatan gasket pintu serta sirkulasi udara belakang.</p>
+  <h4>Rumus &amp; prosedur</h4><p>Pastikan jarak ventilasi kondensor ke dinding dapur memadai agar suhu kondensasi tidak melonjak.</p>
+  <h4>Contoh &amp; latihan</h4><p>Contoh: Lemari es rumah tangga 2 pintu berkapasitas pendinginan 180 W beroperasi dengan muatan tetap sangat kecil dan pipa kapiler menempel pada pipa hisap. Bila karet pintu robek, kelembapan masuk terus-menerus sehingga bunga es menyumbat saluran udara evaporator dalam beberapa hari. Latihan: Mengapa kulkas modern sering memakai skin condenser tersembunyi di dinding samping luar?</p>
+  <h4>Batas Cakupan</h4><p>Fokus pada pemetaan komponen siklus; sistem kelistrikan relay PTC dijelaskan ringkas.</p>
+  <h4>Keterkaitan</h4><p>Mengaplikasikan pipa kapiler dari Bab 7C. Rujukan: ASHRAE (2022), Bab 18; Whitman dkk. (2016), Bab 46.</p>
+  <h4>Kesalahan umum</h4><p>Mendorong lemari es rapat ke dinding belakang sehingga panas kondensor terperangkap dan kompresor bekerja terus-menerus.</p>
+  </details>
+
+  <details>
+  <summary><h3>B. AC split, VRF, dan pompa kalor reversibel (katup 4 arah)</h3></summary>
+
+  <p><strong>Catatan:</strong> Memetakan fungsi katup pembalik arah (4-way reversing valve) serta keunggulan inverter multi-unit pada sistem VRF.</p>
+  <p><strong>Brief:</strong></p>
+  <h4>Tujuan</h4><p>Pembaca mampu menelusuri arah aliran refrigeran saat unit berpindah dari mode pendinginan ke mode pemanasan atau defrost.</p>
+  <h4>Poin bahasan</h4><p>Katup 4 arah menukar peran koil dalam dan koil luar; VRF (Variable Refrigerant Flow) memakai EXV di tiap unit indoor dan kompresor inverter.</p>
+  <h4>Definisi &amp; notasi</h4><p>Mode pemanasan pompa kalor: COP_heat = Q_cond / W_comp = COP_cool + 1.</p>
+  <h4>Rumus &amp; prosedur</h4><p>Perhatikan batas panjang pipa total dan beda tinggi indoor-outdoor pada panduan VRF guna mencegah kekurangan oli.</p>
+  <h4>Contoh &amp; latihan</h4><p>Contoh: Sebuah pompa kalor beroperasi dengan kapasitas evaporasi luar 12 kW dan daya kompresor 3,5 kW. Panas yang dilepas ke dalam ruangan saat mode pemanasan adalah 15,5 kW (COP_heat = 15,5 / 3,5 = 4,43, dibanding COP_cool = 3,43). Latihan: Sebutkan satu keuntungan utama VRF dibanding banyak AC split terpisah untuk gedung kantor 5 lantai.</p>
+  <h4>Batas Cakupan</h4><p>Pemetaan sistem HVAC ekspansi langsung; beban pendinginan ruangan (cooling load) dibahas di rumpun Tata Udara.</p>
+  <h4>Keterkaitan</h4><p>Mengaplikasikan EXV (Bab 7B) dan kontrol kapasitas (Bab 16A). Rujukan: Whitman dkk. (2016), Bab 29 & 32.</p>
+  <h4>Kesalahan umum</h4><p>Mengabaikan perhitungan rasio koreksi kapasitas VRF saat panjang pipa tembaga melampaui 50 m.</p>
+  </details>
+
+  <details>
+  <summary><h3>C. Chiller sentrifugal/screw dan sistem air dingin (chilled water)</h3></summary>
+
+  <p><strong>Catatan:</strong> Memetakan perpindahan panas tidak langsung melalui media air dingin (7 °C/12 °C) menuju Air Handling Unit (AHU) di gedung bertingkat.</p>
+  <p><strong>Brief:</strong></p>
+  <h4>Tujuan</h4><p>Pembaca mampu menghitung laju alir air dingin (L/s atau m³/jam) dari kapasitas chiller dan selisih suhu ΔT air.</p>
+  <h4>Poin bahasan</h4><p>ΔT standar air dingin 5 K (keluar 7 °C, kembali 12 °C); screw chiller (50 hingga 500 TR); centrifugal chiller (250 hingga > 2.000 TR).</p>
+  <h4>Definisi &amp; notasi</h4><p>Q_e = m_dot,w × c_p,w × ΔT_w [kW], dengan c_p,w = 4,186 kJ/(kg·K).</p>
+  <h4>Rumus &amp; prosedur</h4><p>Jaga laju alir minimum evaporator agar tidak terjadi pembekuan tabung dan turbulensi memadai untuk perpindahan panas.</p>
+  <h4>Contoh &amp; latihan</h4><p>Contoh: Chiller 300 TR (1.055 kW) beroperasi dengan ΔT_w = 5,0 K (7 °C/12 °C). Laju alir massa air dinginnya m_dot,w = 1.055 / (4,186 × 5,0) = 50,4 kg/s (≈ 181,5 m³/jam). Bila ΔT_w turun menjadi 3,0 K (gejala low-delta-T syndrome), aliran pompa harus membengkak besar. Latihan: Hitung laju alir air dingin (L/s) untuk chiller 150 TR pada ΔT_w = 5,5 K.</p>
+  <h4>Batas Cakupan</h4><p>Pemetaan blok chiller sentral; perancangan jaringan ducting udara gedung berada di luar cakupan.</p>
+  <h4>Keterkaitan</h4><p>Mengaplikasikan evaporator flooded (Bab 6A) dan kW/TR (Bab 1D). Rujukan: Stoecker & Jones (1983), Bab 12; ASHRAE (2022), Bab 1.</p>
+  <h4>Kesalahan umum</h4><p>Mengoperasikan sistem chilled water dengan selisih suhu ΔT hanya 2 K sehingga pompa berdaya besar memboroskan listrik.</p>
+  </details>
+
+  <details>
+  <summary><h3>D. Ruang pendingin (cold room) dan blast freezer</h3></summary>
+
+  <p><strong>Catatan:</strong> Membedakan laju pembekuan cepat berkecepatan udara tinggi (blast freezer) terhadap penyimpanan suhu stabil (cold storage).</p>
+  <p><strong>Brief:</strong></p>
+  <h4>Tujuan</h4><p>Pembaca mampu memetakan kebutuhan suhu evaporasi, jarak sirip (fin spacing), dan siklus defrost untuk kedua jenis ruang tersebut.</p>
+  <h4>Poin bahasan</h4><p>Cold room penyimpanan (kecepatan udara rendah 0,5 hingga 1,5 m/s, fin spacing 6 hingga 8 mm); blast freezer (udara 3 hingga 6 m/s, T_evap -35 °C hingga -45 °C, fin spacing lebar 8 hingga 12 mm).</p>
+  <h4>Definisi &amp; notasi</h4><p>Fin spacing lebih lebar mencegah bunga es cepat menyumbat saluran udara pada operasi suhu rendah.</p>
+  <h4>Rumus &amp; prosedur</h4><p>Pasang tirai udara (air curtain) atau anteroom bersuhu sedang pada pintu cold room guna menekan masuknya udara lembap tropis.</p>
+  <h4>Contoh &amp; latihan</h4><p>Contoh: Cold storage ikan beku -22 °C dengan kapasitas 500 ton dilengkapi evaporator sirip lebar 8 mm, sistem hot gas defrost tiap 8 jam, dan anteroom +5 °C di depan pintu bongkar muat. Tanpa anteroom, uap air tropis langsung membeku membentuk lapisan es tebal di langit-langit dan koil. Latihan: Mengapa evaporator AC (fin spacing 1,5 mm) tidak boleh dipasang di ruang dingin 0 °C?</p>
+  <h4>Batas Cakupan</h4><p>Pemetaan sistem cold storage; perhitungan beban transmisi panel PU berada di rumpun Beban Pendinginan.</p>
+  <h4>Keterkaitan</h4><p>Menghubungkan sistem dua tingkat (Bab 9) dan liquid overfeed (Bab 13). Rujukan: ASHRAE (2022), Bab 19 & 22.</p>
+  <h4>Kesalahan umum</h4><p>Memasukkan produk hangat dalam jumlah besar ke dalam holding cold room sehingga suhu ruang melonjak merusak produk lama.</p>
+  </details>
+
+  <details>
+  <summary><h3>E. Rak kompresor paralel supermarket (parallel rack)</h3></summary>
+
+  <p><strong>Catatan:</strong> Menguraikan susunan 3 hingga 6 kompresor paralel pada satu header hisap dan tekan dengan manajemen oli terpusat.</p>
+  <p><strong>Brief:</strong></p>
+  <h4>Tujuan</h4><p>Pembaca mampu menjelaskan keunggulan redundansi, fleksibilitas modulasi bertingkat, dan efisiensi kondensor bersama pada rak paralel.</p>
+  <h4>Poin bahasan</h4><p>Konfigurasi rak terpisah untuk grup MT (0 °C hingga +4 °C) dan LT (-20 °C hingga -25 °C), dilengkapi receiver besar dan oil separator sentral.</p>
+  <h4>Definisi &amp; notasi</h4><p>Bila 1 dari 4 kompresor rusak, 75% kapasitas tetap berjalan sambil menunggu perbaikan tanpa mematikan seluruh display makanan.</p>
+  <h4>Rumus &amp; prosedur</h4><p>Padukan kompresor lead (dengan VSD) bersama kompresor lag (kecepatan tetap) agar tekanan hisap selalu rata tanpa fluktuasi tajam.</p>
+  <h4>Contoh &amp; latihan</h4><p>Contoh: Rak MT supermarket terdiri dari 4 kompresor @ 25 kW (total 100 kW). Saat malam hari toko tutup (beban 28 kW), hanya kompresor lead VSD dan satu unit pendukung kecil yang beroperasi pada efisiensi puncak. Latihan: Sebutkan dua alasan mengapa rak paralel tetap memerlukan oil separator sentral berefisiensi tinggi.</p>
+  <h4>Batas Cakupan</h4><p>Pemetaan konfigurasi ritel; kontrol PLC rak vendor dibahas sekilas.</p>
+  <h4>Keterkaitan</h4><p>Mengaplikasikan multi-evaporator Bab 10. Rujukan: ASHRAE (2022), Bab 1 & 46.</p>
+  <h4>Kesalahan umum</h4><p>Menyamakan pengaturan cut-in/cut-out tekanan seluruh kompresor rak sehingga semuanya menyala serentak memicu lonjakan arus listrik.</p>
+  </details>
+
+  <details>
+  <summary><h3>F. Pendinginan proses industri dan transportasi berpendingin</h3></summary>
+
+  <p><strong>Catatan:</strong> Memetakan aplikasi khusus seperti pabrik es balok/flake, pendinginan susu/minuman, dan kontainer reefer berinsulasi tinggi.</p>
+  <p><strong>Brief:</strong></p>
+  <h4>Tujuan</h4><p>Pembaca mampu mengidentifikasi kendala getaran jalan, fluktuasi listrik, dan kebutuhan kontrol ketat suhu pada transportasi berpendingin.</p>
+  <h4>Poin bahasan</h4><p>Reefer container (tahan getaran, proteksi korosi garam laut, suplai daya genset/kapal); pabrik es (menggunakan brine tank atau drum evaporator amonia/CO2).</p>
+  <h4>Definisi &amp; notasi</h4><p>Prioritas keandalan operasi kontinu 24/7 dan toleransi terhadap suhu lingkungan ekstrem saat parkir di dermaga.</p>
+  <h4>Rumus &amp; prosedur</h4><p>Gunakan pengikat pipa anti-getar dan sambungan fleksibel di seluruh lintasan mekanis pada kendaraan berpendingin.</p>
+  <h4>Contoh &amp; latihan</h4><p>Contoh: Kontainer reefer 40 kaki yang mengangkut buah ekspor menjaga suhu ruang stabil +13 °C ± 0,5 °C dengan modulasi kapasitas katup suction/hot gas bypass dan ventilasi udara segar terukur agar kadar CO2 pernapasan buah tidak merusak mutu. Latihan: Sebutkan satu tantangan utama pada kompresor truk berpendingin yang digerakkan langsung oleh mesin diesel truk.</p>
+  <h4>Batas Cakupan</h4><p>Pemetaan ringkas aplikasi khusus; desain struktur bodi truk dan penggerak listrik maritim berada di luar cakupan.</p>
+  <h4>Keterkaitan</h4><p>Menutup pemetaan aplikasi sebelum masuk ke Bab 16 (modulasi & efisiensi). Rujukan: ASHRAE (2022), Bab 31.</p>
+  <h4>Kesalahan umum</h4><p>Memakai unit AC komersial gedung untuk dipasang pada box truk berpendingin tanpa memperhitungkan getaran jalan dan perlindungan korosi.</p>
+  </details>
+
+</details>
+
+<details>
+<summary><h2>Bab 16: Modulasi Kapasitas, Defrost, dan Strategi Efisiensi Energi</h2></summary>
+
+<p><strong>Catatan:</strong> Bab ini mengulas teknik penyesuaian kapasitas saat beban parsial, pencairan bunga es hemat energi, indikator efisiensi musiman, dan optimasi suhu kerja.</p>
+
+  <details>
+  <summary><h3>A. Kontrol on-off vs Variable Speed Drive (VSD/inverter)</h3></summary>
+
+  <p><strong>Catatan:</strong> Membandingkan kerugian siklus start-stop kompresor kecepatan tetap terhadap penyesuaian frekuensi putaran kontinu VSD.</p>
+  <p><strong>Brief:</strong></p>
+  <h4>Tujuan</h4><p>Pembaca mampu menjelaskan mengapa pengurangan putaran motor kompresor meningkatkan efisiensi beban parsial dan menjaga kestabilan suhu.</p>
+  <h4>Poin bahasan</h4><p>On-off: arus start tinggi dan fluktuasi suhu; VSD: mengubah frekuensi listrik (misal 25 Hz hingga 75 Hz) untuk menyesuaikan kapasitas secara proporsional.</p>
+  <h4>Definisi &amp; notasi</h4><p>Hukum kedekatan pendekatan untuk kompresor sentrifugal/beban parsial: efisiensi meningkat karena luas penukar kalor relatif membesar dibanding beban.</p>
+  <h4>Rumus &amp; prosedur</h4><p>Batasi frekuensi minimum kompresor sesuai rekomendasi pabrikan (umumnya ≥ 25 hingga 30 Hz) agar pelumasan bantalan tetap memadai.</p>
+  <h4>Contoh &amp; latihan</h4><p>Contoh: Chiller beban kantor sebagian besar waktu (lebih dari 60% jam tahunan) beroperasi pada beban 40% hingga 70%. Kompresor VSD mampu menurunkan kecepatan sehingga suhu kondensasi ikut turun dan memangkas konsumsi listrik tahunan hingga 20% hingga 35% dibanding unit kecepatan tetap. Latihan: Sebutkan satu kerugian kecil VSD pada beban penuh 100% akibat rugi panas elektronik.</p>
+  <h4>Batas Cakupan</h4><p>Pemetaan efek modulasi pada siklus; elektronika daya inverter PWM dibahas di cabang Kelistrikan.</p>
+  <h4>Keterkaitan</h4><p>Berlanjut ke metode mekanis di Subbab 16B. Rujukan: Whitman dkk. (2016), Bab 21; ASHRAE (2022), Bab 1.</p>
+  <h4>Kesalahan umum</h4><p>Mengira VSD menghemat listrik ketika sistem berjalan penuh 100% sepanjang hari.</p>
+  </details>
+
+  <details>
+  <summary><h3>B. Unloader silinder, slide valve, dan hot gas bypass</h3></summary>
+
+  <p><strong>Catatan:</strong> Membandingkan metode penurunan kapasitas mekanis pada kompresor torak/screw serta membatasi pemakaian hot gas bypass yang boros.</p>
+  <p><strong>Brief:</strong></p>
+  <h4>Tujuan</h4><p>Pembaca mampu mengurutkan metode modulasi dari yang paling hemat energi hingga yang paling tidak efisien.</p>
+  <h4>Poin bahasan</h4><p>Cylinder unloader (menahan katup hisap terbuka agar tidak memompa); slide valve (menggeser titik awal kompresi screw); hot gas bypass (membocorkan gas panas ke sisi hisap, daya tetap penuh).</p>
+  <h4>Definisi &amp; notasi</h4><p>Peringkat efisiensi beban parsial: VSD > cylinder unloader / digital scroll > slide valve > hot gas bypass.</p>
+  <h4>Rumus &amp; prosedur</h4><p>Gunakan hot gas bypass hanya sebagai pengaman anti-pembekuan terakhir pada beban sangat rendah (< 20%), bukan sebagai kontrol kapasitas utama.</p>
+  <h4>Contoh &amp; latihan</h4><p>Contoh: Kompresor torak 4 silinder dengan 2 tahap unloader mampu bekerja di kapasitas 100%, 75%, dan 50%. Sebaliknya, jika penurunan beban 50% dilakukan memakai hot gas bypass, daya listrik kompresor tetap mendekati 95% hingga 100% beban penuh (COP jatuh separuh). Latihan: Mengapa slide valve pada kompresor screw mulai kehilangan efisiensi tajam saat dibuka di bawah 40% beban?</p>
+  <h4>Batas Cakupan</h4><p>Perbandingan efisiensi modulasi mekanis; detail solenoid unloader ada di Buku 51.</p>
+  <h4>Keterkaitan</h4><p>Mendukung perhitungan IPLV pada Subbab 16D. Rujukan: Stoecker & Jones (1983), Bab 11; Dossat (1991), Bab 10.</p>
+  <h4>Kesalahan umum</h4><p>Menggunakan hot gas bypass secara terus-menerus pada sistem 50% beban untuk menghindari short cycling tanpa memperbaiki ukuran kompresor.</p>
+  </details>
+
+  <details>
+  <summary><h3>C. Pencairan bunga es: hot gas defrost vs electric defrost</h3></summary>
+
+  <p><strong>Catatan:</strong> Membandingkan kecepatan, konsumsi energi, dan panas sisa ruang antara pencairan listrik dan gas panas dari sisi tekan kompresor.</p>
+  <p><strong>Brief:</strong></p>
+  <h4>Tujuan</h4><p>Pembaca mampu memilih metode defrost paling efisien sesuai skala kapasitas ruang dingin.</p>
+  <h4>Poin bahasan</h4><p>Electric defrost (elemen pemanas di koil, instalasi murah namun menaikkan beban panas ruang); hot gas defrost (memakai gas tekan panas dari dalam pipa, mencair dari dalam keluar lebih cepat).</p>
+  <h4>Definisi &amp; notasi</h4><p>Frekuensi defrost dioptimalkan menggunakan sensor perbedaan tekanan udara/suhu sirip (demand defrost), bukan sekadar timer tetap.</p>
+  <h4>Rumus &amp; prosedur</h4><p>Pada electric defrost, selalu aktifkan waktu tunda tetesan (drip time 3 hingga 5 menit) sebelum kipas evaporator kembali menyala agar air tidak membeku ulang.</p>
+  <h4>Contoh &amp; latihan</h4><p>Contoh: Ruang beku -20 °C berkapasitas 30 kW menggunakan pemanas defrost elektrik 8 kW selama 30 menit tiap 6 jam (16 kWh/hari + tambahan beban panas ruang). Dengan beralih ke hot gas defrost, proses selesai dalam 12 menit dengan konsumsi energi bersih jauh lebih rendah dan suhu ruang tidak naik drastis. Latihan: Mengapa air kondensat hasil defrost harus dialirkan melalui pipa pembuangan berpemanas (drain line heater)?</p>
+  <h4>Batas Cakupan</h4><p>Manajemen defrost pada siklus refrigerasi; diagram pengkabelan timer tidak disajikan.</p>
+  <h4>Keterkaitan</h4><p>Menghubungkan operasi cold room di Bab 15D. Rujukan: ASHRAE (2022), Bab 1 & 22.</p>
+  <h4>Kesalahan umum</h4><p>Menyetel jadwal defrost tetap tiap 4 jam saat musim kering padahal sirip koil masih bersih sehingga memboroskan listrik dan menghangatkan produk.</p>
+  </details>
+
+  <details>
+  <summary><h3>D. Indikator efisiensi musiman: SEER dan IPLV</h3></summary>
+
+  <p><strong>Catatan:</strong> Menjelaskan mengapa efisiensi beban penuh tunggal (COP/EER) tidak cukup mencerminkan konsumsi listrik tahunan di iklim nyata.</p>
+  <p><strong>Brief:</strong></p>
+  <h4>Tujuan</h4><p>Pembaca mampu menghitung nilai Integrated Part Load Value (IPLV) dari data efisiensi empat titik beban standar.</p>
+  <h4>Poin bahasan</h4><p>IPLV (AHRI 550/590) memberi bobot terbesar pada beban parsial: 1% beban 100%, 42% beban 75%, 45% beban 50%, dan 12% beban 25%.</p>
+  <h4>Definisi &amp; notasi</h4><p>IPLV = 0,01·COP_100 + 0,42·COP_75 + 0,45·COP_50 + 0,12·COP_25 (atau memakai satuan kW/TR harmonik terbalik).</p>
+  <h4>Rumus &amp; prosedur</h4><p>Gunakan IPLV untuk membandingkan chiller gedung yang mengalami variasi beban tinggi sepanjang tahun, sementara tetap memeriksa COP_100 untuk puncak daya.</p>
+  <h4>Contoh &amp; latihan</h4><p>Contoh: Chiller inverter memiliki efisiensi pada 100%/75%/50%/25% beban berturut-turut COP = 5,0 / 6,2 / 7,1 / 6,5. Nilai IPLV-nya = 0,01(5,0) + 0,42(6,2) + 0,45(7,1) + 0,12(6,5) = 0,050 + 2,604 + 3,195 + 0,780 = 6,63. Angka ini jauh lebih realistis menggambarkan penghematan tahunan dibanding COP_100 saja. Latihan: Hitung IPLV jika COP di 75%/50%/25% turun menjadi 5,4 / 5,2 / 4,0 (tipe fixed speed).</p>
+  <h4>Batas Cakupan</h4><p>Metrik perbandingan efisiensi standar; metode pengujian laboratorium AHRI tidak dibahas detail.</p>
+  <h4>Keterkaitan</h4><p>Mengintegrasikan modulasi VSD di Subbab 16A. Rujukan: ASHRAE (2022), Bab 1.</p>
+  <h4>Kesalahan umum</h4><p>Memilih chiller semata-mata berdasarkan COP beban penuh 100% padahal 87% jam operasi tahunan berada di rentang 50% hingga 75% beban.</p>
+  </details>
+
+  <details>
+  <summary><h3>E. Aturan optimasi suhu: menurunkan T_cond dan menaikkan T_evap</h3></summary>
+
+  <p><strong>Catatan:</strong> Mengkuantifikasi dampak penghematan energi harian dari strategi menggeser kedua titik jenuh lebih dekat satu sama lain.</p>
+  <p><strong>Brief:</strong></p>
+  <h4>Tujuan</h4><p>Pembaca mampu mengestimasi potensi penghematan kWh tahunan dari peningkatan suhu air dingin atau penurunan suhu kondensor.</p>
+  <h4>Poin bahasan</h4><p>Aturan rekayasa praktis: setiap kenaikan T_evap 1 K atau penurunan T_cond 1 K menurunkan kebutuhan daya kompresor sekitar 2% hingga 3%.</p>
+  <h4>Definisi &amp; notasi</h4><p>ΔP ≈ P_base × (0,025 × ΔT_total) [estimasi cepat audit energi].</p>
+  <h4>Rumus &amp; prosedur</h4><p>Periksa kenyamanan atau batas suhu produk terlebih dahulu sebelum menaikkan setpoint T_evap (misal air chiller dari 6 °C ke 7,5 °C).</p>
+  <h4>Contoh &amp; latihan</h4><p>Contoh: Sistem chiller dengan konsumsi listrik kompresor rata-rata 120 kW (4.000 jam/tahun, 480.000 kWh/tahun) dinaikkan suhu air dinginnya 1,5 K dan kondensornya dijaga 1,5 K lebih dingin (total perbaikan 3 K). Estimasi penghematan daya ≈ 3 × 2,5% = 7,5%, atau sekitar 36.000 kWh/tahun. Latihan: Hitung penghematan kWh/tahun jika suhu kondensasi cold room 60 kW (5.000 jam/tahun) diturunkan 2 K.</p>
+  <h4>Batas Cakupan</h4><p>Aturan praktis audit awal; penghematan eksak diverifikasi lewat kurva pabrikan.</p>
+  <h4>Keterkaitan</h4><p>Menutup bab optimasi efisiensi dan membuka Bab 17 (diagnostik gangguan). Rujukan: Whitman dkk. (2016), Bab 21; ASHRAE (2022), Bab 1.</p>
+  <h4>Kesalahan umum</h4><p>Menurunkan setpoint suhu air dingin chiller ke 5 °C padahal beban gedung dapat dipenuhi pada 7,5 °C.</p>
+  </details>
+
+</details>
+
+<details>
+<summary><h2>Bab 17: Diagnostik Gangguan Siklus dan Pemeliharaan Preventif</h2></summary>
+
+<p><strong>Catatan:</strong> Bab ini menerjemahkan penyimpangan bacaan tekanan, superheat, subcooling, dan arus motor menjadi prosedur identifikasi akar masalah di lapangan.</p>
+
+  <details>
+  <summary><h3>A. Gejala kekurangan refrigeran (undercharge) vs kelebihan (overcharge)</h3></summary>
+
+  <p><strong>Catatan:</strong> Menyusun pola pembeda jelas antara sistem kurang muatan versus berlebih muatan berdasarkan empat parameter kunci.</p>
+  <p><strong>Brief:</strong></p>
+  <h4>Tujuan</h4><p>Pembaca mampu membedakan undercharge dari overcharge hanya dari kombinasi p_evap, p_cond, superheat, dan subcooling.</p>
+  <h4>Poin bahasan</h4><p>Undercharge: p_evap rendah, p_cond rendah, ΔT_sh tinggi (> 10 K), ΔT_sc rendah/0 K (sight glass bergelembung). Overcharge: p_cond tinggi, ΔT_sc tinggi (> 10 K), ΔT_sh rendah, arus listrik naik.</p>
+  <h4>Definisi &amp; notasi</h4><p>Cek selalu sight glass hanya setelah suhu sistem stabil; gelembung sementara saat start-up adalah normal.</p>
+  <h4>Rumus &amp; prosedur</h4><p>Cari dan perbaiki titik kebocoran terlebih dahulu (uji sabun/detektor elektronik) sebelum menambahkan refrigeran pada sistem undercharge.</p>
+  <h4>Contoh &amp; latihan</h4><p>Contoh: Unit AC komersial menunjukkan p_evap turun 20% dari normal, ΔT_sh = 17 K, ΔT_sc = 0,8 K, dan sight glass penuh gelembung. Pola ini menunjuk kuat pada undercharge akibat kebocoran. Sebaliknya, jika ΔT_sc = 14 K dan p_cond tinggi dengan arus penuh, sistem mengalami overcharge. Latihan: Mengapa menambahkan refrigeran berulang kali tanpa memperbaiki kebocoran melanggar praktik teknis dan lingkungan?</p>
+  <h4>Batas Cakupan</h4><p>Pola diagnostik lapangan; metode pengisian timbangan digital dibahas di Subbab 17E.</p>
+  <h4>Keterkaitan</h4><p>Mengaplikasikan pengukuran Bab 3E. Rujukan: Whitman dkk. (2016), Bab 21 & 22.</p>
+  <h4>Kesalahan umum</h4><p>Langsung menambah refrigeran saat melihat p_evap rendah padahal penyebab sebenarnya adalah filter udara evaporator kotor.</p>
+  </details>
+
+  <details>
+  <summary><h3>B. Identifikasi udara dan gas non-kondensabel di kondensor</h3></summary>
+
+  <p><strong>Catatan:</strong> Menjelaskan dampak fatal terjebaknya udara atau nitrogen di bagian atas kondensor terhadap tekanan tinggi dan suhu tekan.</p>
+  <p><strong>Brief:</strong></p>
+  <h4>Tujuan</h4><p>Pembaca mampu menguji keberadaan gas non-kondensabel menggunakan perbandingan suhu keluar cairan terhadap suhu jenuh tekanan.</p>
+  <h4>Poin bahasan</h4><p>Gas non-kondensabel (NCG) menempati ruang kondensor sehingga p_tot = p_ref + p_NCG (tekanan kondensor jauh lebih tinggi dari tabel P-T suhu cairan).</p>
+  <h4>Definisi &amp; notasi</h4><p>Uji diam (off-cycle test): saat sistem mati dingin stabil beberapa jam, bila p_cond > p_sat(T_ambient) + 30 kPa, maka terdapat NCG.</p>
+  <h4>Rumus &amp; prosedur</h4><p>Lakukan pembuangan NCG melalui purging unit khusus di titik tertinggi kondensor (terutama pada amonia/chiller besar), bukan membuang refrigeran sembarangan.</p>
+  <h4>Contoh &amp; latihan</h4><p>Contoh: Setelah perbaikan selesai, sistem dibiarkan mati selama 6 jam hingga suhu ruang mesin seragam 30 °C. Tekanan jenuh refrigeran seharusnya 770 kPa abs, namun gauge menunjukkan 910 kPa abs (selisih +140 kPa). Hal ini membuktikan udara tertinggal akibat proses vakum yang tidak tuntas. Latihan: Sebutkan dua bahaya jika oksigen dan uap air dibiarkan beredar bersama oli pelumas.</p>
+  <h4>Batas Cakupan</h4><p>Diagnostik gas tak terkondensasi; penanganan daur ulang refrigeran berada di Bab 18C.</p>
+  <h4>Keterkaitan</h4><p>Menekankan pentingnya vakum mendalam di Subbab 17E. Rujukan: Dossat (1991), Bab 18; ASHRAE (2022), Bab 6.</p>
+  <h4>Kesalahan umum</h4><p>Mengira tekanan kondensor tinggi akibat NCG dapat diatasi dengan terus membersihkan sirip kondensor.</p>
+  </details>
+
+  <details>
+  <summary><h3>C. Penyumbatan filter-drier dan pembekuan katup ekspansi</h3></summary>
+
+  <p><strong>Catatan:</strong> Mendiagnosis hambatan aliran di pipa cair akibat sumbatan kotoran padat, lumpur asam, atau kristal es uap air di orifice TXV.</p>
+  <p><strong>Brief:</strong></p>
+  <h4>Tujuan</h4><p>Pembaca mampu membedakan sumbatan fisik (filter-drier) dari pembekuan air (moisture freeze-up) berdasarkan selisih suhu ΔT pipa.</p>
+  <h4>Poin bahasan</h4><p>Filter-drier tersumbat: penurunan tekanan terukur Δp_fd > 15 kPa atau ΔT_fd > 1,5 K hingga 2 K (sisi keluar terasa jauh lebih dingin atau berembun).</p>
+  <h4>Definisi &amp; notasi</h4><p>Uap air berlebih membeku tepat di orifice katup ekspansi sehingga aliran berhenti mendadak (p_evap jatuh ke vakum), lalu mengalir lagi saat katup menghangat.</p>
+  <h4>Rumus &amp; prosedur</h4><p>Selalu ganti filter-drier setiap kali sistem dibuka untuk perbaikan kompresor dan pastikan kapasitas pengeringannya sesuai volume refrigeran.</p>
+  <h4>Contoh &amp; latihan</h4><p>Contoh: Teknisi merasakan suhu pipa masuk filter-drier 39 °C, namun pipa keluar terasa dingin 34 °C (ΔT = 5 K, muncul kondensasi di bodi drier). Penggantian filter-drier segera memulihkan tekanan evaporasi dan kapasitas sistem. Latihan: Apa petunjuk indikator warna hijau vs kuning pada sight glass kelembapan?</p>
+  <h4>Batas Cakupan</h4><p>Diagnostik hambatan cairan; kimia adsorpsi molecular sieve dibahas sekilas.</p>
+  <h4>Keterkaitan</h4><p>Terhubung ke kualitas vakum Bab 17E. Rujukan: Whitman dkk. (2016), Bab 21; ASHRAE (2022), Bab 6.</p>
+  <h4>Kesalahan umum</h4><p>Membiarkan filter-drier lama yang sudah tersumbat tetap terpasang setelah penggantian kompresor terbakar.</p>
+  </details>
+
+  <details>
+  <summary><h3>D. Pembacaan sight glass dan uji keasaman oli pelumas</h3></summary>
+
+  <p><strong>Catatan:</strong> Mengenalkan pemantauan visual aliran cairan, indikator kelembapan, serta uji asam (acid test kit) setelah gangguan panas berlebih.</p>
+  <p><strong>Brief:</strong></p>
+  <h4>Tujuan</h4><p>Pembaca mampu membedakan oli sehat dari oli terdegradasi akibat kelembapan atau burnout lilitan motor kompresor.</p>
+  <h4>Poin bahasan</h4><p>Sight glass jernih berarti cairan penuh (bukan otomatis jumlah muatan pas); uji Total Acid Number (TAN) mendeteksi pembentukan asam HCl/HF pada oli.</p>
+  <h4>Definisi &amp; notasi</h4><p>Jika oli terbukti asam, wajib dilakukan pembilasan (flushing) dan pemasangan suction-line burnout filter-drier.</p>
+  <h4>Rumus &amp; prosedur</h4><p>Lakukan uji keasaman oli tahunan pada chiller dan rak kompresor besar untuk mendeteksi degradasi sebelum terjadi burnout motor.</p>
+  <h4>Contoh &amp; latihan</h4><p>Contoh: Pada kompresor hermetik yang mengalami panas tekan tinggi berkepanjangan (> 130 °C), sampel oli menunjukkan warna gelap kecokelatan dan hasil acid test positif. Mengganti kompresor baru tanpa membersihkan sisa asam akan menyebabkan motor baru ikut terbakar dalam hitungan minggu. Latihan: Sebutkan dua fungsi sight glass di jalur cairan sebelum TXV.</p>
+  <h4>Batas Cakupan</h4><p>Pemeliharaan preventif pelumas; formulasi aditif kimia oli ada di Buku 50.</p>
+  <h4>Keterkaitan</h4><p>Melengkapi keamanan start-up di Bab 18B. Rujukan: ASHRAE (2022), Bab 6 & 7; Whitman dkk. (2016), Bab 22.</p>
+  <h4>Kesalahan umum</h4><p>Mengisi refrigeran terus sampai sight glass benar-benar hilang gelembungnya meskipun ΔT_sc sudah melebihi 12 K.</p>
+  </details>
+
+  <details>
+  <summary><h3>E. Prosedur vakum mendalam, uji kebocoran, dan pengisian akurat</h3></summary>
+
+  <p><strong>Catatan:</strong> Menyusun urutan standar pemeliharaan perbaikan sistem tertutup menggunakan micron gauge dan timbangan elektronik.</p>
+  <p><strong>Brief:</strong></p>
+  <h4>Tujuan</h4><p>Pembaca mampu menentukan kriteria lulus uji vakum mendalam (< 500 mikron) dan membedakan kebocoran nyata dari sisa kelembapan.</p>
+  <h4>Poin bahasan</h4><p>Uji tekan nitrogen kering (OFN) sebelum vakum; vakum mendalam hingga ≤ 500 mikron Hg (66,7 Pa) dengan holding test (kenaikan tekanan setelah pompa ditutup).</p>
+  <h4>Definisi &amp; notasi</h4><p>Pengisian refrigeran cair (untuk campuran zeotropik seperti R-407C/R-404A/R-410A) wajib memakai timbangan elektronik sesuai pelat nama.</p>
+  <h4>Rumus &amp; prosedur</h4><p>Gunakan pompa vakum dua tingkat dan selang berdiameter besar tanpa inti katup Schrader agar waktu pemvakuman efisien.</p>
+  <h4>Contoh &amp; latihan</h4><p>Contoh: Setelah pompa vakum ditutup pada 350 mikron dan dibiarkan selama 30 menit, bila pembacaan micron gauge naik lambat lalu berhenti di 750 mikron, masih ada sisa uap air yang menguap. Namun bila naik terus menuju tekanan atmosfer, berarti masih ada kebocoran fisik yang harus dicari ulang. Latihan: Mengapa refrigeran campuran zeotropik tidak boleh diisi dalam fasa uap?</p>
+  <h4>Batas Cakupan</h4><p>SOP dasar pemeliharaan sistem tertutup; rincian perangkat daur ulang ada di Bab 18C.</p>
+  <h4>Keterkaitan</h4><p>Menutup bab diagnostik dan membuka Bab 18 (keselamatan & matriks keputusan). Rujukan: Whitman dkk. (2016), Bab 21; ASHRAE (2022), Bab 6.</p>
+  <h4>Kesalahan umum</h4><p>Mengandalkan jarum -30 inHg pada manifold gauge biasa alih-alih micron gauge untuk memastikan sistem bebas kelembapan.</p>
+  </details>
+
+</details>
+
+<details>
+<summary><h2>Bab 18: Keselamatan Sistem, Pemulihan Refrigeran, dan Seleksi Sistem</h2></summary>
+
+<p><strong>Catatan:</strong> Bab penutup ini merangkum keselamatan ruang mesin, proteksi tekanan, pemulihan refrigeran ramah lingkungan, kepatuhan standar, dan matriks pemilihan siklus kompresi uap.</p>
+
+  <details>
+  <summary><h3>A. Klasifikasi keselamatan ruang mesin dan ventilasi darurat</h3></summary>
+
+  <p><strong>Catatan:</strong> Menjelaskan konsep risiko toksisitas dan mudah terbakar refrigeran pada ruang tertutup serta kebutuhan detektor gas dan ventilasi buang.</p>
+  <p><strong>Brief:</strong></p>
+  <h4>Tujuan</h4><p>Pembaca mampu mengidentifikasi elemen keselamatan minimum ruang mesin chiller atau gudang dingin berkapasitas besar.</p>
+  <h4>Poin bahasan</h4><p>Klasifikasi dasar ASHRAE 34 (A1 tak toksik tak mudah terbakar, A2L mudah terbakar ringan, B2L toksik seperti amonia R-717); tata ruang berventilasi paksa.</p>
+  <h4>Definisi &amp; notasi</h4><p>Ambang alarm detektor kebocoran dan suplai udara darurat sesuai massa muatan maksimum di satu ruang.</p>
+  <h4>Rumus &amp; prosedur</h4><p>Pisahkan ruang mesin dari jalur evakuasi umum dan pasang tombol emergency stop di luar pintu akses utama.</p>
+  <h4>Contoh &amp; latihan</h4><p>Contoh: Ruang mesin amonia (R-717) dilengkapi detektor gas ganda (level peringatan 25 ppm, level bahaya/exhaust aktif 150 ppm), pancuran keselamatan (eyewash/shower), dan sakelar pemutus daya utama tahan percikan di luar pintu. Latihan: Mengapa refrigeran R-134a atau CO2 yang tidak beracun tetap berisiko fatal jika bocor besar di ruang bawah tanah tanpa ventilasi?</p>
+  <h4>Batas Cakupan</h4><p>Prinsip keselamatan instalasi; klasifikasi kimia lengkap refrigeran dibahas di Buku 50.</p>
+  <h4>Keterkaitan</h4><p>Terhubung ke proteksi mekanik di Subbab 18B. Rujukan: ASHRAE (2022), Bab 1 & 51.</p>
+  <h4>Kesalahan umum</h4><p>Menempatkan ruang mesin refrigerasi bertekanan di basement tertutup tanpa sensor kebocoran oksigen/gas dan exhaust fan.</p>
+  </details>
+
+  <details>
+  <summary><h3>B. Proteksi tekanan lebih (HPS/LPS/relief valve) dan oli</h3></summary>
+
+  <p><strong>Catatan:</strong> Memetakan fungsi pengaman mekanis dan elektrik yang melindungi kompresor dan bejana tekan dari kegagalan katastropik.</p>
+  <p><strong>Brief:</strong></p>
+  <h4>Tujuan</h4><p>Pembaca mampu menjelaskan perbedaan setelan batas HPS (manual reset), LPS (auto/manual), relief valve, dan oil pressure safety switch.</p>
+  <h4>Poin bahasan</h4><p>High Pressure Switch (HPS, mencegah pecah akibat kondensor mati/NCG); Low Pressure Switch (LPS, mencegah vakum/beku); Pressure Relief Valve (PRV, membuang tekanan darurat fisik).</p>
+  <h4>Definisi &amp; notasi</h4><p>Setelan PRV selalu berada di bawah tekanan uji bejana dan di atas setelan HPS (HPS harus trip sebelum PRV terbuka).</p>
+  <h4>Rumus &amp; prosedur</h4><p>Lakukan pengujian fungsi (trip test) HPS dan oil safety switch minimal setahun sekali selama perawatan tahunan.</p>
+  <h4>Contoh &amp; latihan</h4><p>Contoh: Chiller R-134a memiliki tekanan kerja normal 1.100 kPa, setelan HPS manual reset di 1.600 kPa, dan PRV di 1.900 kPa. Saat pompa air kondensor mati mendadak, HPS memutus kompresor di 1.600 kPa sebelum PRV perlu terbuka sehingga tidak ada refrigeran yang terbuang. Latihan: Mengapa HPS diwajibkan memakai manual reset sementara LPS boleh auto reset pada beberapa sistem?</p>
+  <h4>Batas Cakupan</h4><p>Pengaman sistem standar; perhitungan kapasitas aliran buang PRV mengacu ke standar ASHRAE 15.</p>
+  <h4>Keterkaitan</h4><p>Melengkapi keamanan start-up di Bab 17. Rujukan: Dossat (1991), Bab 13; ASHRAE (2022), Bab 1.</p>
+  <h4>Kesalahan umum</h4><p>Melakukan bypass (jumper) pada sakelar HPS yang sering trip agar mesin tetap menyala alih-alih mencari penyebab tekanan tinggi.</p>
+  </details>
+
+  <details>
+  <summary><h3>C. Prosedur pemulihan (recovery) dan pencegahan emisi refrigeran</h3></summary>
+
+  <p><strong>Catatan:</strong> Menguraikan kewajiban penangkapan kembali refrigeran ke tabung khusus (recovery cylinder) selama servis atau pembongkaran unit.</p>
+  <p><strong>Brief:</strong></p>
+  <h4>Tujuan</h4><p>Pembaca mampu menghitung batas isi maksimum aman tabung recovery (80% volume cair) untuk mencegah pecah akibat pemuaian termal.</p>
+  <h4>Poin bahasan</h4><p>Recovery (penarikan ke tabung tanpa pemurnian), recycling (penyaringan dasar di lokasi), reclamation (pemurnian standar pabrik).</p>
+  <h4>Definisi &amp; notasi</h4><p>m_max = 0,80 × V_cyl × ρ_liq(T_ref) [kg]; tidak boleh mengisi tabung recovery sampai 100% penuh.</p>
+  <h4>Rumus &amp; prosedur</h4><p>Pastikan tabung recovery memiliki tanggal uji hidrostatik berlaku dan gunakan recovery machine bebas percikan untuk refrigeran A2L/A3.</p>
+  <h4>Contoh &amp; latihan</h4><p>Contoh: Tabung recovery bervolume internal V_cyl = 12,5 L (0,0125 m³) dipakai menampung R-134a (ρ_liq = 1.187 kg/m³ pada 30 °C). Batas isi cairan maksimum amannya adalah m_max = 0,80 × 0,0125 × 1.187 = 11,87 kg. Sisa ruang uap 20% memberi ruang muai jika tabung terjemur panas. Latihan: Hitung m_max untuk tabung 20 L bila diisi refrigeran ρ_liq = 1.050 kg/m³.</p>
+  <h4>Batas Cakupan</h4><p>Praktik penanganan lingkungan; perjanjian F-Gas dan Kigali dibahas pada Buku 50.</p>
+  <h4>Keterkaitan</h4><p>Menghubungkan servis ramah lingkungan Bab 17E. Rujukan: ASHRAE (2022), Bab 8; Whitman dkk. (2016), Bab 9.</p>
+  <h4>Kesalahan umum</h4><p>Mengosongkan refrigeran langsung ke udara terbuka (venting) untuk mempercepat waktu perbaikan.</p>
+  </details>
+
+  <details>
+  <summary><h3>D. Kepatuhan instalasi terhadap prinsip ASHRAE 15 dan dokumentasi</h3></summary>
+
+  <p><strong>Catatan:</strong> Menyusun daftar periksa verifikasi serah terima instalasi (as-built drawing, P&ID, uji tekan, nameplate, dan log operasi).</p>
+  <p><strong>Brief:</strong></p>
+  <h4>Tujuan</h4><p>Pembaca mampu menyiapkan berkas inspeksi keselamatan dan kinerja dasar sebelum unit refrigerasi beroperasi penuh.</p>
+  <h4>Poin bahasan</h4><p>Rujukan standar keselamatan sistem refrigerasi ASHRAE 15 / EN 378; penandaan warna pipa dan arah aliran yang jelas; catatan baseline komisioning.</p>
+  <h4>Definisi &amp; notasi</h4><p>Catatan baseline: T_evap, T_cond, ΔT_sh, ΔT_sc, approach HX, arus (A), tegangan (V), dan suhu ambien.</p>
+  <h4>Rumus &amp; prosedur</h4><p>Simpan log harian di ruang mesin (manual atau SCADA) agar tren penurunan kinerja terdeteksi jauh sebelum terjadi kerusakan.</p>
+  <h4>Contoh &amp; latihan</h4><p>Contoh: Inspeksi komisioning unit cold storage 200 kW memeriksa sertifikat uji tekan pipa (1,1 hingga 1,5 kali tekanan desain), label arah aliran pipa hisap/cair, pembacaan interlock exhaust fan, dan tabel baseline efisiensi yang ditandatangani kedua pihak. Latihan: Sebutkan tiga dokumen utama yang wajib tersedia di dalam ruang mesin chiller.</p>
+  <h4>Batas Cakupan</h4><p>Kerangka kepatuhan teknis umum; persyaratan hukum spesifik mengikuti regulasi K3 nasional.</p>
+  <h4>Keterkaitan</h4><p>Menyatukan seluruh verifikasi operasional Bab 3 sampai 17. Rujukan: ASHRAE (2022), Bab 51.</p>
+  <h4>Kesalahan umum</h4><p>Menyerahkan instalasi baru tanpa mencantumkan baseline superheat, subcooling, dan approach temperature saat kondisi bersih.</p>
+  </details>
+
+  <details>
+  <summary><h3>E. Matriks keputusan pemilihan konfigurasi siklus kompresi uap</h3></summary>
+
+  <p><strong>Catatan:</strong> Menyatukan seluruh isi buku ke dalam satu panduan seleksi arsitektur siklus dari kebutuhan suhu, kapasitas, hingga batas efisiensi.</p>
+  <p><strong>Brief:</strong></p>
+  <h4>Tujuan</h4><p>Pembaca mampu memilih konfigurasi kompresi uap paling sesuai (tunggal kapiler, DX TXV/EXV, rak paralel, dua tingkat, kaskade, atau overfeed) untuk proyek baru.</p>
+  <h4>Poin bahasan</h4><p>Kriteria seleksi utama: suhu evaporasi sasaran, kapasitas pendinginan (kW/TR), keragaman zona suhu, ketersediaan air, dan kompleksitas pemeliharaan.</p>
+  <h4>Definisi &amp; notasi</h4><p>Aturan ringkas: < 5 kW muatan tetap → kapiler; 5–300 kW AC/chiller → DX/VRF atau flooded chiller; r_p > 8 (-25 hingga -40 °C) → dua tingkat; < -40 °C → kaskade; > 300 kW banyak koil industri → overfeed.</p>
+  <h4>Rumus &amp; prosedur</h4><p>Validasi pilihan arsitektur dengan memeriksa ketersediaan suku cadang, biaya listrik lokal, dan kesiapan teknisi di lokasi proyek.</p>
+  <h4>Contoh &amp; latihan</h4><p>Contoh: Sebuah pusat logistik pangan memerlukan 1 ruang beku -25 °C (400 kW) dan 1 ruang chiller +2 °C (350 kW) dengan 14 unit evaporator. Solusi optimalnya adalah sistem dua tingkat booster (LP melayani freezer, HP melayani chiller + LP + flash gas) dengan sirkulasi liquid overfeed untuk kestabilan koil. Latihan: Pilih arsitektur terbaik untuk (a) kulkas rumah tangga 150 W, (b) kantor 200 TR dengan beban bervariasi, (c) freezer tuna -60 °C.</p>
+  <h4>Batas Cakupan</h4><p>Sintesis penutup Buku 49; perancangan detail komponen mengacu ke Buku 50–52.</p>
+  <h4>Keterkaitan</h4><p>Menutup seluruh rangkaian 18 bab Blueprint Buku 49. Rujukan: Stoecker & Jones (1983), Bab 10–14; Dossat (1991), Bab 6–18; ASHRAE (2022), Bab 1 & 3.</p>
+  <h4>Kesalahan umum</h4><p>Memilih konfigurasi kaskade yang mahal dan rumit hanya karena terlihat canggih untuk aplikasi ruang pendingin sayur +4 °C.</p>
+  </details>
+
+</details>
+
+<h2>Daftar Pustaka Terverifikasi</h2>
+
+<ol>
+<li><strong>Stoecker, W. F., &amp; Jones, J. W. (1983).</strong> <em>Refrigeration and Air Conditioning</em> (ed. ke-2). McGraw-Hill. ISBN 978-0-07-061619-6.</li>
+<li><strong>Dossat, R. J. (1991).</strong> <em>Principles of Refrigeration</em> (ed. ke-3). Prentice Hall. ISBN 978-0-13-717687-8.</li>
+<li><strong>Whitman, B., Johnson, B., Tomczyk, J., &amp; Silberstein, E. (2016).</strong> <em>Refrigeration and Air Conditioning Technology</em> (ed. ke-8). Cengage Learning. ISBN 978-1-305-57829-6.</li>
+<li><strong>ASHRAE. (2022).</strong> <em>2022 ASHRAE Handbook: Refrigeration (SI Edition)</em>. American Society of Heating, Refrigerating and Air-Conditioning Engineers. ISBN 978-1-939200-97-6.</li>
+</ol>
