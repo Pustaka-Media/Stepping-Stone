@@ -136,7 +136,7 @@
 <p>Untuk konveksi, kalikan h<sub>c</sub> dengan luas luar per meter dan beda suhu: 10 × π × 0,1143 × (180 − 30) = 538,63 W/m (basis koefisien permukaan gabungan disederhanakan h_o = 10 W/(m²·K); berbeda dari baseline radiasi terpisah 1.087,91 W/m pada Bab 1/D & 18/B). Untuk radiasi dengan ε = 0,80, hasil perhitungan adalah h<sub>rad</sub> = 10,20 W/(m²·K) dan q′<sub>rad</sub> = 549,28 W/m. Jumlah kedua kontribusi memberi q′<sub>total</sub> = 538,63 + 549,28 = 1.087,91 W/m. Contoh dasar ini mengikuti pendekatan kehilangan panas yang dipaparkan Incropera 8e [S4].</p>
 
 <h4>Contoh &amp; latihan</h4>
-<p>Untuk segmen sepanjang 12 m dengan kondisi seragam yang sama, estimasi langsung dari nilai per meter ialah 1.087,91 × 12 W. Latihan: hitung energi yang hilang selama satu jam dengan asumsi kondisi tetap, lalu tuliskan asumsi yang membuat perkalian waktu tersebut layak digunakan.</p>
+<p>Untuk segmen sepanjang 12 m dengan kondisi seragam yang sama, estimasi langsung dari nilai per meter ialah 1.087,91 × 12 = 13.054,92 W. Latihan: hitung energi yang hilang selama satu jam dengan asumsi kondisi tetap, lalu tuliskan asumsi yang membuat perkalian waktu tersebut layak digunakan.</p>
 
 <h4>Batas Cakupan</h4>
 <p>Contoh ini tidak memasukkan konduksi internal dari fluida ke dinding, variasi suhu sepanjang pipa, penyangga, fitting, perubahan cuaca, maupun ketidakpastian koefisien. Karena itu, nilainya tidak boleh diperlakukan sebagai jaminan kinerja instalasi nyata.</p>
@@ -587,6 +587,8 @@
 <h4>Kesalahan umum</h4>
 <p>Jangan menyamakan radius kritis dengan ketebalan insulasi. r<sub>crit</sub> adalah radius luar total; ketebalan yang bersesuaian ialah r<sub>crit</sub> − r<sub>1</sub> hanya jika r<sub>crit</sub> lebih besar daripada r<sub>1</sub>.</p>
 
+  <p><em>Verifikasi angka:</em> Untuk <em>k</em> = 0,035 W/(m·K) dan <em>h<sub>o</sub></em> = 3,0 W/(m²·K), diperoleh <em>r</em><sub>crit</sub> = 0,035 / 3,0 = 0,01167 m = <strong>11,67 mm</strong> [S4].</p>
+
 </details>
 
 <details>
@@ -630,7 +632,7 @@
 <p><strong>Brief:</strong> Contoh tabung OD 15 mm memperlihatkan bahwa insulasi tertentu dapat menaikkan rugi kalor ketika radius awal berada di bawah radius kritis. Besaran perubahan yang diberikan menjadi pemeriksaan kuantitatif terhadap konsep, bukan aturan universal bagi setiap instalasi.</p>
 
 <h4>Tujuan</h4>
-<p>Menggunakan data tabung kecil untuk menghitung radius kritis dan membandingkan rugi kalor sebelum serta sesudah penambahan lapisan sampai radius kritis. Pembaca juga berlatih menyampaikan perubahan relatif secara tepat.</p>
+<p>Berdasarkan Incropera 8e [S4], Menggunakan data tabung kecil untuk menghitung radius kritis dan membandingkan rugi kalor sebelum serta sesudah penambahan lapisan sampai radius kritis. Pembaca juga berlatih menyampaikan perubahan relatif secara tepat.</p>
 
 <h4>Poin bahasan</h4>
 <ul>
@@ -1516,7 +1518,7 @@
 <p>Δq′ adalah selisih laju kehilangan kalor per satuan panjang, dinyatakan dalam W/m. L menyatakan panjang pipa dalam meter, sedangkan H adalah jam operasi tahunan. Energi yang dihindari dihitung dalam kWh_th; indeks “th” menegaskan bahwa besaran tersebut merupakan energi termal, bukan otomatis energi listrik.</p>
 
 <h4>Rumus &amp; prosedur</h4>
-<p>Gunakan Q_simpan = Δq′ × L × H ÷ 1.000 untuk memperoleh kWh_th/tahun. Dengan DN100, t = 50 mm, dan operasi 8.000 jam/tahun, Δq′ = 475,38 W/m; untuk L = 100 m, penghematan yang digunakan dalam studi ini adalah 380.302 kWh_th/tahun. Dasar perbandingan kehilangan kalor dibahas dengan mengacu pada [S1] ASTM C680-23; hasil lapangan tetap bergantung pada suhu, geometri, dan kondisi lingkungan.</p>
+<p>Gunakan Q_simpan = Δq′ × L × H ÷ 1.000 untuk memperoleh kWh_th/tahun. Dengan DN100, t = 50 mm, dan operasi 8.000 jam/tahun, Δq′ = 475,38 W/m; untuk L = 100 m, penghematan yang digunakan dalam studi ini adalah 380.302 kWh_th/tahun (dihitung dari Δq′ sebelum pembulatan = 475,377 W/m). Dasar perbandingan kehilangan kalor dibahas dengan mengacu pada [S1] ASTM C680-23; hasil lapangan tetap bergantung pada suhu, geometri, dan kondisi lingkungan.</p>
 
 <h4>Contoh &amp; latihan</h4>
 <p>Untuk memeriksa skala hasil, kalikan Δq′ dengan 100 m dan 8.000 jam, lalu konversikan Wh menjadi kWh. Latihan: bila jam operasi hanya 6.000 jam dengan kondisi lain tetap, hitung energi tahunan dengan mengalikan hasil acuan dengan 6.000/8.000. Nyatakan bahwa hasil tersebut adalah estimasi, bukan pengukuran meter.</p>
@@ -1551,10 +1553,10 @@
 <p>Q_th adalah panas yang tidak lagi hilang dari pipa, dalam kWh_th/tahun. η_b adalah efisiensi boiler sebagai rasio tanpa satuan, ditulis dalam perhitungan sebagai η_b. Q_fuel adalah energi bahan bakar yang dapat dihindari. Apabila sistem memakai pemanas listrik langsung, efisiensi konversi dan dasar tarif listrik perlu dinyatakan secara terpisah.</p>
 
 <h4>Rumus &amp; prosedur</h4>
-<p>Untuk boiler, pendekatan dasarnya ialah Q_fuel = Q_th ÷ η_b, dengan efisiensi ditulis sebagai pecahan desimal. Dengan demikian, 380.302 kWh_th/tahun merupakan panas berguna yang dihemat; jumlah bahan bakar yang dihindari lebih besar daripada angka tersebut bila η_b kurang dari satu. Gunakan nilai efisiensi aktual atau asumsi yang dijelaskan. [S4] Incropera 8e memberi landasan analisis perpindahan kalor, tetapi efisiensi operasional harus berasal dari data peralatan atau catatan pabrik.</p>
+<p>Untuk boiler, pendekatan dasarnya ialah Q_fuel = Q_th ÷ η_b, dengan efisiensi ditulis sebagai pecahan desimal. Dengan demikian, 380.302 kWh_th/tahun (dihitung dari Δq′ sebelum pembulatan = 475,377 W/m) merupakan panas berguna yang dihemat; jumlah bahan bakar yang dihindari lebih besar daripada angka tersebut bila η_b kurang dari satu. Gunakan nilai efisiensi aktual atau asumsi yang dijelaskan. [S4] Incropera 8e memberi landasan analisis perpindahan kalor, tetapi efisiensi operasional harus berasal dari data peralatan atau catatan pabrik.</p>
 
 <h4>Contoh &amp; latihan</h4>
-<p>Misalkan η_b = 0,80 sebagai asumsi latihan, bukan fakta proyek. Masukan bahan bakar yang terkait dengan penghematan 380.302 kWh_th/tahun menjadi 380.302 ÷ 0,80 kWh/tahun pada basis energi bahan bakar yang konsisten. Latihan lanjutan: bandingkan hasil itu dengan kasus boiler berη_b = 0,90 dan jelaskan mengapa panas bergunanya tetap sama.</p>
+<p>Misalkan η_b = 0,80 sebagai asumsi latihan, bukan fakta proyek. Masukan bahan bakar yang terkait dengan penghematan 380.302 kWh_th/tahun (dihitung dari Δq′ sebelum pembulatan = 475,377 W/m) menjadi 380.302 ÷ 0,80 kWh/tahun pada basis energi bahan bakar yang konsisten. Latihan lanjutan: bandingkan hasil itu dengan kasus boiler berη_b = 0,90 dan jelaskan mengapa panas bergunanya tetap sama.</p>
 
 <h4>Batas Cakupan</h4>
 <p>Rumus tidak menentukan nilai kalor bahan bakar, harga per satuan volume, atau efisiensi parsial saat beban berubah. Data tersebut diperlukan sebelum mengubah energi bahan bakar menjadi volume, massa, atau biaya pembelian.</p>
@@ -1586,7 +1588,7 @@
 <p>Simple payback adalah waktu yang diperlukan agar akumulasi penghematan sederhana menyamai investasi awal, dengan asumsi manfaat tahunan tetap. I adalah biaya investasi dalam rupiah dan S adalah penghematan biaya tahunan dalam rupiah per tahun. Perhitungan ini tidak mendiskontokan arus kas.</p>
 
 <h4>Rumus &amp; prosedur</h4>
-<p>Gunakan T_pb = I ÷ S. Dengan biaya ilustratif Rp 450.000/m untuk L = 100 m, I = Rp 45.000.000. Pada penghematan 380.302 kWh_th/tahun dan tarif ilustratif Rp 1.000/kWh_th, penghematan biaya adalah Rp 380.301.601/tahun; hasil yang ditetapkan untuk studi ini ialah simple payback 0,12 tahun (1,4 bulan). [S4] Incropera 8e mendukung konteks dasar perpindahan kalor, sedangkan tarif dan biaya di sini merupakan asumsi ekonomi.</p>
+<p>Gunakan T_pb = I ÷ S. Dengan biaya ilustratif Rp 450.000/m untuk L = 100 m, I = Rp 45.000.000. Pada penghematan 380.302 kWh_th/tahun (dihitung dari Δq′ sebelum pembulatan = 475,377 W/m) dan tarif ilustratif Rp 1.000/kWh_th, penghematan biaya adalah Rp 380.301.601/tahun; hasil yang ditetapkan untuk studi ini ialah simple payback 0,12 tahun (1,4 bulan). [S4] Incropera 8e mendukung konteks dasar perpindahan kalor, sedangkan tarif dan biaya di sini merupakan asumsi ekonomi.</p>
 
 <h4>Contoh &amp; latihan</h4>
 <p>Periksa hasil dengan membagi Rp 45.000.000 oleh Rp 380.301.601/tahun, lalu ubah tahun menjadi bulan menggunakan 12 bulan per tahun. Untuk latihan, hitung payback jika biaya aktual penawaran berbeda; jangan mengubah angka studi ilustratif menjadi harga pasar tanpa bukti pendukung.</p>
@@ -1659,7 +1661,7 @@
 <p>Susun urutan: jelaskan panjang dan spesifikasi isolasi; nyatakan energi termal tahunan; tunjukkan tarif, biaya investasi, dan simple payback; kemudian paparkan sensitivitas serta rencana verifikasi. Untuk emisi, gunakan E_CO₂ = energi yang dihindari × faktor emisi dengan satuan konsisten, dan cantumkan sumber faktor tersebut. [S1] ASTM C680-23 relevan bagi estimasi perpindahan kalor; hasil emisi tidak dapat diturunkan dari standar itu saja.</p>
 
 <h4>Contoh &amp; latihan</h4>
-<p>Untuk kasus DN100 sepanjang 100 m, sampaikan bahwa asumsi 50 mm dan 8.000 jam/tahun menghasilkan 380.302 kWh_th/tahun; biaya dan penghematan ilustratif masing-masing Rp 45.000.000 dan Rp 380.301.601/tahun, dengan payback 0,12 tahun (1,4 bulan). Tambahkan bahwa manfaat emisi belum dihitung apabila faktor emisi belum divalidasi. Latihan: buat satu halaman ringkasan dengan kolom asumsi, hasil, sumber data, dan pemilik verifikasi.</p>
+<p>Untuk kasus DN100 sepanjang 100 m, sampaikan bahwa asumsi 50 mm dan 8.000 jam/tahun menghasilkan 380.302 kWh_th/tahun (dihitung dari Δq′ sebelum pembulatan = 475,377 W/m); biaya dan penghematan ilustratif masing-masing Rp 45.000.000 dan Rp 380.301.601/tahun, dengan payback 0,12 tahun (1,4 bulan). Tambahkan bahwa manfaat emisi belum dihitung apabila faktor emisi belum divalidasi. Latihan: buat satu halaman ringkasan dengan kolom asumsi, hasil, sumber data, dan pemilik verifikasi.</p>
 
 <h4>Batas Cakupan</h4>
 <p>Ringkasan tidak menggantikan kajian teknik terperinci, penawaran vendor, analisis arus kas terdiskonto, atau inventarisasi emisi resmi. Potensi penurunan beban termal ruang perlu diverifikasi berdasarkan kondisi tata letak dan ventilasi pabrik.</p>
