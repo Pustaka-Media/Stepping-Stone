@@ -832,7 +832,7 @@
   <h4>Rumus &amp; prosedur</h4>
   <p>Kecepatan khas WIMP lokal v ≈ 220–240 km s^−1 (β ≈ 8 × 10^−4).</p>
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh: Untuk m_χ = 100 GeV dan inti xenon m_N = 122 GeV (μ = 55 GeV) pada v = 230 km s^−1: E_{R,max} = 2 × (55 GeV) × (7,67×10^−4)^2 × (55/122) ≈ 36 keV (gunakan konversi E = 2 μ^2 v^2 / m_N c^2). Latihan: Mengapa energi rekoil sangat kecil (puluhan keV) walau massa WIMP sangat besar? Jawaban: Karena kecepatan gerak WIMP di halo hanya ~0,0008 c.</p>
+  <p>Contoh: Untuk m_χ = 100 GeV dan inti xenon m_N = 122 GeV (μ = 55 GeV) pada v = 230 km s^−1: E_{R,max} = 2 × (55 GeV) × (7,67×10^−4)^2 × (55/122) ≈ 29,2 keV (gunakan konversi E = 2 μ^2 v^2 / m_N c^2). Latihan: Mengapa energi rekoil sangat kecil (puluhan keV) walau massa WIMP sangat besar? Jawaban: Karena kecepatan gerak WIMP di halo hanya ~0,0008 c.</p>
   <h4>Batas Cakupan</h4>
   <p>Tidak membahas rekayasa kriogenik photomultiplier tube secara teknis.</p>
   <h4>Keterkaitan</h4>
@@ -868,7 +868,7 @@
   <p><strong>Catatan:</strong> Mengapa detektor generasi berikutnya akan berhadapan dengan hamburan neutrino koheren.</p>
   <p><strong>Brief:</strong></p>
   <h4>Tujuan</h4>
-  <p>Pembaca mampu menjelaskan fenomena hamburan elastis koheren neutrino-inti (CEvNS) yang meniru sinyal WIMP.</p>
+  <p>Pembaca mampu menjelaskan fenomena hamburan elastis koheren neutrino-inti (CEνNS) yang meniru sinyal WIMP.</p>
   <h4>Poin bahasan</h4>
   <p>Sumber latar belakang neutrino tak terhindarkan: neutrino Matahari (dominan di &lt; 10 GeV), neutrino atmosfer dan supernova difus (di &gt; 10 GeV); istilah modern <em>neutrino fog</em> menggantikan ‘dinding keras’ karena teknik diskriminasi arah dan spektrum masih dapat menembusnya secara lambat.</p>
   <h4>Definisi &amp; notasi</h4>
@@ -878,7 +878,7 @@
   <h4>Contoh &amp; latihan</h4>
   <p>Contoh: Di bawah σ_SI ≈ 10^−49 cm^2, sinyal neutrino atmosfer sulit dibedakan dari WIMP bermassa ~40 GeV tanpa eksposur puluhan kali lebih besar. Latihan: Apakah lantai neutrino menghentikan pencarian WIMP secara permanen? Jawaban: Tidak mutlak, tetapi pertumbuhan sensitivitas melambat dari 1/N menjadi 1/√N akibat derau latar belakang Poisson.</p>
   <h4>Batas Cakupan</h4>
-  <p>Detail penampang CEvNS dibahas di cabang Fisika Nuklir dan Partikel.</p>
+  <p>Detail penampang CEνNS dibahas di cabang Fisika Nuklir dan Partikel.</p>
   <h4>Keterkaitan</h4>
   <p>Mengantar kebutuhan metode deteksi komplementer (tak langsung dan aksion). Sumber rujukan utama: Aalbers et al., LUX-ZEPLIN Collaboration (2023), Phys. Rev. Lett. 131:041002, doi:10.1103/PhysRevLett.131.041002.</p>
   <h4>Kesalahan umum</h4>
@@ -1290,7 +1290,7 @@
   <h4>Definisi &amp; notasi</h4>
   <p>Λ = 3 Ω_Λ H_0^2 / c^2 (satuan m^−2); ρ_Λ = Λ c^2 / (8π G).</p>
   <h4>Rumus &amp; prosedur</h4>
-  <p>Gunakan konversi 1 J m^−3 = 1,20 × 10^36 eV^4 (dalam satuan natural ℏ = c = 1) untuk membaca skala energi vakum.</p>
+  <p>Gunakan konversi 1 J m^−3 ≈ 4,80 × 10^−2 eV^4 (atau 1 eV^4 ≈ 20,85 J m^−3 dalam satuan natural ℏ = c = 1) untuk membaca skala energi vakum.</p>
   <h4>Contoh &amp; latihan</h4>
   <p>Contoh: Untuk Ω_Λ = 0,685 dan H_0 = 2,184 × 10^−18 s^−1: Λ = 3 × 0,685 × 4,77×10^−36 / 8,99×10^16 ≈ 1,09 × 10^−52 m^−2; ρ_Λ c^2 ≈ 5,26 × 10^−10 J m^−3. Latihan: Jika dikonversi ke skala energi (ρ_Λ)^{1/4} dalam meV, berapa nilainya? Jawaban: ≈ 2,25 meV (berorde milielektronvolt, mirip skala massa neutrino!).</p>
   <h4>Batas Cakupan</h4>
@@ -1314,7 +1314,7 @@
   <h4>Rumus &amp; prosedur</h4>
   <p>Dengan batas energi E_cut = ℏ c k_max, kepadatan energi vakum berskala ρ_vac c^2 = E_cut^4 / [16 π^2 (ℏ c)^3].</p>
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh: Untuk medan boson tunggal dengan batas potong skala Planck E_cut = E_P = 1,22 × 10^19 GeV, diperoleh ρ_vac^{th} ~ 10^74 GeV^4 (atau dalam satuan massa ~10^93 g cm^−3). Latihan: Bandingkan jika batas potong diturunkan ke skala elektrolemah E_cut = 100 GeV; jawaban: (100)^4 / (16 π^2) ≈ 6,3 × 10^5 GeV^4 (turun drastis tetapi tetap ~52 orde magnitudo terlalu besar!).</p>
+  <p>Contoh: Pada rongga kubik berpanjang sisi L, mode terendah berpanjang gelombang λ = 2L memiliki energi dasar E_0 = hc/(4L), sedangkan kerapatan mode dalam ruang-k bertambah sebanding dengan k^2 dk sehingga integral mode bebas divergen kuartik (∝ k_max^4). Latihan: Mengapa menaikkan batas potong momentum k_max sebesar faktor 2 memperbesar energi vakum bebas sebesar faktor 16? Jawaban: Karena integral kerapatan mode berbanding lurus dengan k_max^4 (2^4 = 16).</p>
   <h4>Batas Cakupan</h4>
   <p>Mengabaikan tanda negatif kontribusi loop fermion.</p>
   <h4>Keterkaitan</h4>
@@ -1324,25 +1324,25 @@
   </details>
 
   <details>
-  <summary><h3>C. Kontribusi Transisi Fase Elektrolemah dan QCD</h3></summary>
-  <p><strong>Catatan:</strong> Energi vakum tidak hanya berasal dari skala Planck.</p>
+  <summary><h3>C. Mekanisme Pemecahan Simetri Spontan dan Pergeseran Energi Vakum</h3></summary>
+  <p><strong>Catatan:</strong> Bagaimana potensial medan Higgs dan kondensat kuark secara fisis menggeser titik minimum energi dasar alam semesta.</p>
   <p><strong>Brief:</strong></p>
   <h4>Tujuan</h4>
-  <p>Pembaca mampu mengurutkan skala energi vakum dari QCD (~200 MeV), elektrolemah (~100 GeV), hingga Planck (~10^19 GeV).</p>
+  <p>Pembaca mampu menjelaskan mekanisme fisis pergeseran energi potensial V(φ) saat alam semesta mendingin melewati suhu kritis transisi fase.</p>
   <h4>Poin bahasan</h4>
-  <p>Pemecahan simetri spontan elektrolemah (medan Higgs) dan kondensasi kuark QCD masing-masing menggeser nilai energi vakum sebesar puluhan orde magnitudo melebihi nilai kosmik teramati.</p>
+  <p>Potensial topi Meksiko V(φ) = −(1/2)μ^2 φ^2 + (1/4)λ φ^4; pergeseran nilai harapan vakum dari φ = 0 (simetri utuh) ke φ = v (simetri terpecah); perbedaan mekanisme kondensat kuark-gluon kiral QCD dari medan Higgs skalar.</p>
   <h4>Definisi &amp; notasi</h4>
-  <p>ρ_QCD ~ (0,2 GeV)^4 ≈ 10^−3 GeV^4; ρ_EW ~ (100 GeV)^4 ≈ 10^8 GeV^4.</p>
+  <p>V(φ) adalah kerapatan energi potensial medan skalar; v = √(μ^2/λ) adalah nilai harapan vakum (vacuum expectation value); ΔV = V(v) − V(0) = −μ^4/(4λ) adalah penurunan tinggi energi dasar.</p>
   <h4>Rumus &amp; prosedur</h4>
-  <p>Hitung rasio terhadap nilai pengamatan ρ_Λ^{obs} ≈ (2,25 × 10^−12 GeV)^4 ≈ 2,6 × 10^−47 GeV^4.</p>
+  <p>Tentukan titik minimum potensial V(φ) dengan menyelesaikan dV/dφ = −μ^2 φ + λ φ^3 = 0, lalu hitung selisih energi ΔV = V(v) − V(0).</p>
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh: Bahkan kontribusi QCD saja melampaui ρ_Λ^{obs} sebesar 10^−3 / 2,6×10^−47 ≈ 4 × 10^43 kali lipat. Latihan: Hitung rasio serupa untuk skala elektrolemah; jawaban: ~4 × 10^54 kali lipat.</p>
+  <p>Contoh: Apabila parameter kupling kuartik λ = 0,13 dan v = 246 GeV, maka μ^2 = λ v^2 ≈ 7,87 × 10^3 GeV^2 dan penurunan energi potensial ΔV = −(1/4)λ v^4 ≈ −1,19 × 10^8 GeV^4 antara fase simetri dan fase terpecah. Latihan: Mengapa ΔV bertanda negatif? Jawaban: Karena titik minimum baru φ = v berada lebih rendah daripada puncak simetris φ = 0.</p>
   <h4>Batas Cakupan</h4>
-  <p>Tidak membahas mekanisme penjalaran potensial Higgs pada suhu tinggi secara teknis.</p>
+  <p>Hanya membedah mekanisme fisis pergeseran energi vakum klasik; audit penyetelan halus pembatalan desimal terhadap ρ_Λ teramati diserahkan sepenuhnya kepada Bab 13B.</p>
   <h4>Keterkaitan</h4>
-  <p>Menunjukkan mengapa masalah konstanta kosmologi tetap akut bahkan jika batas Planck dihilangkan. Sumber rujukan utama: Weinberg (1989), Rev. Mod. Phys. 61(1):1–23, doi:10.1103/RevModPhys.61.1.</p>
+  <p>Menjadi landasan konseptual tentang asal suku Δρ_i yang dijumlahkan dalam Bab 13B. Sumber rujukan utama: Weinberg (1989), Rev. Mod. Phys. 61(1):1–23, doi:10.1103/RevModPhys.61.1.</p>
   <h4>Kesalahan umum</h4>
-  <p>Mengira masalah konstanta kosmologi hanya muncul akibat mengasumsikan gravitasi kuantum di skala Planck.</p>
+  <p>Menganggap energi vakum di alam semesta awal bersifat statis dan tidak pernah berubah saat medan kuantum mendingin.</p>
   </details>
 
   <details>
@@ -1380,13 +1380,13 @@
   <h4>Rumus &amp; prosedur</h4>
   <p>Masalah penalaan halus menuntut pembatalan presisi hingga ~120 angka desimal antara suku telanjang Λ_bare dan suku kuantum.</p>
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh: Jika Λ_bare dan 8π G ρ_vac / c^2 keduanya berorde ~10^70 m^−2, jumlah keduanya harus menyisakan tepat ~1,1 × 10^−52 m^−2. Latihan: Mengapa supersimetri (SUSY) membantu tetapi tidak menuntaskan masalah? Jawaban: Pada SUSY tak terpecah kontribusi boson-fermion saling menghapus sempurna, namun di alam SUSY terpecah minimal pada skala TeV sehingga tetap menyisakan ~60 orde magnitudo.</p>
+  <p>Contoh: Dalam QFT ruang datar, menggeser Hamiltonian H → H + E_0 tidak mengubah persamaan gerak partikel maupun spektrum hamburan; sebaliknya dalam relativitas umum, konstanta aditif ρ_vac masuk langsung ke persamaan Einstein dan menghasilkan kelengkungan ruang-waktu de Sitter dengan laju ekspansi H^2 = (8πG/3c^2) ρ_vac. Latihan: Mengapa teknik pengurutan normal (normal ordering) tidak otomatis menghilangkan masalah energi vakum di alam semesta? Jawaban: Karena gravitasi merespons nilai absolut rapat energi dan tekanan, bukan hanya selisih energi antar-keadaan eksitasi.</p>
   <h4>Batas Cakupan</h4>
   <p>Tidak membahas gravitasi unimodular secara mendalam.</p>
   <h4>Keterkaitan</h4>
   <p>Menyiapkan pembahasan khusus Masalah Konstanta Kosmologi di Bab 13. Sumber rujukan utama: Weinberg (1989), Rev. Mod. Phys. 61(1):1–23, doi:10.1103/RevModPhys.61.1.</p>
   <h4>Kesalahan umum</h4>
-  <p>Menganggap supersimetri otomatis menghapus nilai energi vakum ke tepat nol pada alam semesta saat ini.</p>
+  <p>Menganggap teknik pengurutan normal QFT sah menghilangkan kontribusi gravitasi energi vakum tanpa syarat simetri atau bukti eksperimental tambahan.</p>
   </details>
 </details>
 
@@ -1407,7 +1407,7 @@
   <h4>Rumus &amp; prosedur</h4>
   <p>Dalam satuan natural: ρ_vac = ∫_0^Λ_cut (4πk² dk/(2π)³)(k/2) = Λ_cut⁴/(16π²). Bandingkan ρ_vac(M_Pl) / ρ_Λ^obs ≈ (1,22×10^28 eV)⁴ / (2,3×10^-3 eV)⁴.</p>
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh: Pada Λ_cut = 1 TeV (skala elektrolemah baru), ρ_vac ≈ (10^12 eV)⁴/(16π²) ≈ 6,3×10^45 eV⁴, masih ~10^56 kali lebih besar dari ρ_Λ^obs ≈ 2,8×10^-11 eV⁴. Latihan: Jika Λ_cut diturunkan ke skala QCD (~200 MeV), berapa rasio ρ_vac(QCD)/ρ_Λ^obs? Jawaban: ≈ (2×10^8)⁴/(16π² × 2,8×10^-11) ≈ 3,6×10^42.</p>
+  <p>Contoh: Pada Λ_cut = 1 TeV (skala elektrolemah baru), ρ_vac ≈ (10^12 eV)⁴/(16π²) ≈ 6,3×10^45 eV⁴, masih ~10^56 kali lebih besar dari ρ_Λ^obs ≈ 2,8×10^-11 eV⁴. Latihan: Jika Λ_cut diturunkan ke skala QCD (~200 MeV), berapa rasio ρ_vac(QCD)/ρ_Λ^obs? Jawaban: ≈ (2×10^8)⁴/(16π² × 2,8×10^-11) ≈ 3,6×10^41.</p>
   <h4>Batas Cakupan</h4>
   <p>Hanya menggunakan argumen pemotongan momentum datar di ruang-waktu Minkowski; regulasi kovarian dimensi dan teori medan kuantum lengkung penuh dibahas di luar buku ini.</p>
   <h4>Keterkaitan</h4>
@@ -1818,7 +1818,7 @@
   <h4>Rumus &amp; prosedur</h4>
   <p>Gunakan selisih waktu tiba ~1,7 detik antara sinyal GW dan sinar gamma dari jarak ~40 Mpc (~4,1×10^15 detik waktu tempuh cahaya) untuk menaksir batas atas |c_GW − c|/c.</p>
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh: |c_GW − c|/c ≈ Δt / t_tempuh ≈ 1,7 s / (4,1×10^15 s) ≈ 4×10^-16 (mengingat waktu emisi intrisik ~1–10 s, batas konservatif adalah ≲ 10^-15). Banyak model gravitasi termodifikasi tensor-skalar awal tersingkir karena memprediksi c_GW ≠ c. Latihan: Mengapa puncak ketiga CMB sangat menentukan? Jawaban: Karena tanpa materi gelap dingin yang tak merasakan tekanan foton, osilasi barion teredam terlalu kuat pada skala kecil.</p>
+  <p>Contoh: |c_GW − c|/c ≈ Δt / t_tempuh ≈ 1,7 s / (4,1×10^15 s) ≈ 4×10^-16 (mengingat waktu emisi intrinsik ~1–10 s, batas konservatif adalah ≲ 10^-15). Banyak model gravitasi termodifikasi tensor-skalar awal tersingkir karena memprediksi c_GW ≠ c. Latihan: Mengapa puncak ketiga CMB sangat menentukan? Jawaban: Karena tanpa materi gelap dingin yang tak merasakan tekanan foton, osilasi barion teredam terlalu kuat pada skala kecil.</p>
   <h4>Batas Cakupan</h4>
   <p>Tidak menurunkan aksi tensor-vektor-skalar (TeVeS) atau teori AeST; hanya menilai persyaratan empiris yang relevan bagi buku ini.</p>
   <h4>Keterkaitan</h4>
@@ -2048,7 +2048,7 @@
   <h4>Rumus &amp; prosedur</h4>
   <p>Hitung frekuensi resonansi rongga untuk massa aksion tertentu menggunakan konversi 1 GHz ≈ 4,136 μeV.</p>
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh: Untuk memburu aksion bermassa m_a = 20 μeV, detektor halokop harus menala rongga pada ν = 20 / 4,136 ≈ 4,84 GHz (pita gelombang mikro C-band). Latihan: Mengapa pemindaian aksion sangat lambat? Jawaban: Karena lebar pita resonansi rongga sempit dan posisi massa sebenarnya di antara rentang beberapa orde magnitudo belum diketahui.</p>
+  <p>Contoh: Untuk memburu aksion bermassa m_a = 20 μeV, detektor haloskop harus menala rongga pada ν = 20 / 4,136 ≈ 4,84 GHz (pita gelombang mikro C-band). Latihan: Mengapa pemindaian aksion sangat lambat? Jawaban: Karena lebar pita resonansi rongga sempit dan posisi massa sebenarnya di antara rentang beberapa orde magnitudo belum diketahui.</p>
   <h4>Batas Cakupan</h4>
   <p>Desain sirkuit pendingin penguat kuantum (SQUID/JPA) tidak dibahas secara rekayasa rinci.</p>
   <h4>Keterkaitan</h4>
