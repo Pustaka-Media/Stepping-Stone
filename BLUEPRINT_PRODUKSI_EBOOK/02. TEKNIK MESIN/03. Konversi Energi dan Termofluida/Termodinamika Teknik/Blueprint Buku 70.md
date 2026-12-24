@@ -144,7 +144,7 @@
   <p>Uji tanda: jika sistem pada (T, P) berada jauh di atas atau di bawah (T_0, P_0), proses reversibel menuju keadaan mati selalu menghasilkan kerja positif sehingga X >= 0. Hanya ketika T = T_0, P = P_0, V = 0, z = 0 maka X = 0.</p>
 
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh: Satu tangki udara 10 m^3 pada 100 kPa dan 25 °C memiliki X = 0 kJ saat lingkungan bersuhu 25 °C. Jika udara luar turun menjadi T_0 = 5 °C (278,15 K), tangki yang sama menjadi lebih hangat dari lingkungan sehingga memperoleh eksergi termal positif terhadap lingkungan musim dingin. Latihan: jelaskan secara fisis mengapa air laut dingin (4 °C) memiliki eksergi positif ketika lingkungan udara bersuhu 32 °C.</p>
+  <p>Contoh: Satu tangki terbuka 10 m^3 berisi udara pada 100 kPa dan 25 °C (298,15 K, massa m = 11,686 kg) memiliki X = 0 kJ saat lingkungan bersuhu T_0 = 25 °C. Jika udara luar turun menjadi T_0 = 5 °C (278,15 K, P_0 = 100 kPa), udara tangki memiliki eksergi termal positif X = 11,686*1,005*[(298,15 - 278,15) - 278,15*ln(298,15/278,15)] = 8,06 kJ terhadap lingkungan musim dingin. Latihan: hitung X untuk 1.000 kg air laut dingin (4 °C, c = 4,0 kJ/kg·K) ketika lingkungan udara bersuhu 32 °C (305,15 K).</p>
 
   <h4>Batas Cakupan</h4>
   <p>Membahas prinsip konseptual tanpa menurunkan persamaan eksergi spesifik dengan suku energi kinetik dan potensial yang dibahas di Bab 3.</p>
@@ -757,7 +757,7 @@
   <p>Integralkan neraca massa, energi, dan eksergi dari keadaan awal 1 ke akhir 2: X_Q - W_u + m_i*psi_i - m_e*psi_e - X_dest = m_2*phi_2 - m_1*phi_1.</p>
 
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh: Tangki kaku terisolasi (V = 1 m^3, awalnya vakum) diisi udara dari jalur suplai 700 kPa dan 300 K hingga tekanan tangki mencapai 700 kPa. Dengan asumsi gas ideal k = 1,4, temperatur akhir tangki T_2 = k*T_i = 420 K. Hitung m_2 = 700*1/(0,287*420) = 5,807 kg, lalu bandingkan eksergi masuk m_2*psi_i terhadap eksergi tersimpan m_2*phi_2 untuk memperoleh X_dest pengisian. Latihan: turunkan persamaan massa dan eksergi jika tangki awalnya terisi pada 200 kPa.</p>
+  <p>Contoh: Tangki kaku terisolasi (V = 1 m^3, awalnya vakum) diisi udara dari jalur suplai 700 kPa dan 300 K (T_0 = 300 K, P_0 = 100 kPa) hingga tekanan tangki mencapai 700 kPa. Dengan model gas ideal k = 1,4 (c_v = 0,718, c_p = 1,005, R = 0,287 kJ/kg·K), temperatur akhir tangki T_2 = k*T_i = 420 K dan massa m_2 = 700*1/(0,287*420) = 5,807 kg. Eksergi aliran masuk psi_i = 0,287*300*ln(700/100) = 167,54 kJ/kg (X_in = 972,9 kJ); pada tangki akhir s_2 - s_0 = 1,005*ln(420/300) - 0,287*ln(700/100) = -0,2203 kJ/(kg·K) sehingga phi_2 = 0,718*(420-300) + 100*(1/5,807 - 0,8610) - 300*(-0,2203) = 83,38 kJ/kg (X_2 = 484,2 kJ). Destruksi eksergi pengisian mencapai X_dest = 972,9 - 484,2 = 488,7 kJ. Latihan: turunkan persamaan massa dan eksergi jika tangki awalnya terisi udara 200 kPa pada 300 K.</p>
 
   <h4>Batas Cakupan</h4>
   <p>Dibatasi pada model uniform-state uniform-flow (USUF) tanpa gradien temperatur spasial di dalam tangki.</p>
@@ -912,7 +912,7 @@
   <p>Pemisahan fisik: psi_M = v*(P - P_0) untuk fluida inkompresibel, atau psi_M = T_0*(s(T_0,P_0) - s(T_0,P)) + h(T_0,P) - h_0 untuk gas umum; psi_T = psi - psi_M.</p>
 
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh: Aliran gas buang panas m_dot = 25 kg/s keluar cerobong pada 180 °C (453,15 K) dan 101,325 kPa (c_p = 1,05 kJ/kg·K) ke lingkungan 25 °C (298,15 K). Dengan T_0 = 298,15 K dan P = P_0, psi = 1,05*[(453,15 - 298,15) - 298,15*ln(453,15/298,15)] = 31,70 kJ/kg, sehingga rugi eksergi gas buang mencapai X_dot_L = 25*31,74 = 792,4 kW. Latihan: hitung ulang jika gas buang didinginkan hingga 120 °C di economizer sebelum dilepas ke atmosfer.</p>
+  <p>Contoh: Aliran gas buang panas m_dot = 25 kg/s keluar cerobong pada 180 °C (453,15 K) dan 101,325 kPa (c_p = 1,05 kJ/kg·K) ke lingkungan 25 °C (298,15 K). Dengan T_0 = 298,15 K dan P = P_0, psi = 1,05*[(453,15 - 298,15) - 298,15*ln(453,15/298,15)] = 31,70 kJ/kg, sehingga rugi eksergi gas buang mencapai X_dot_L = 25*31,70 = 792,5 kW. Latihan: hitung ulang jika gas buang didinginkan hingga 120 °C di economizer sebelum dilepas ke atmosfer.</p>
 
   <h4>Batas Cakupan</h4>
   <p>Tidak menyertakan suku eksergi kimiawi gas buang (CO2, H2O, SOx) karena batas cakupan non-reaktif buku ini.</p>
@@ -1370,7 +1370,7 @@
   <p>Langkah validasi: (1) catat sumber data (T_0, P_0); (2) hitung ulang h_0, s_0; (3) periksa X_dot_dest >= 0 pada seluruh komponen; (4) laporkan perubahan eta_II bila T_0 diubah +-5 K untuk sistem bertemperatur rendah.</p>
 
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh: Pada suatu boiler air panas yang beroperasi pada 80 °C, pergeseran T_0 sebesar +-5 K (dari 25 °C ke 20 °C dan 30 °C) mengubah efisiensi eksergi lebih dari 1,5 poin persentase, sedangkan pada turbin uap 540 °C pergeserannya kurang dari 0,3 poin persentase. Latihan: susun tabel metadata keadaan mati untuk audit utilitas pabrik tekstil di iklim tropis.</p>
+  <p>Contoh: Pada boiler air panas 80 °C (353,15 K, eta_I = 90%, phi_f = 1,04, air masuk pada T_0), ketika T_0 bergeser +-5 K dari acuan 25 °C: pada T_0 = 20 °C (293,15 K) diperoleh eta_ex = 7,81%; pada T_0 = 25 °C (298,15 K) diperoleh eta_ex = 7,12%; dan pada T_0 = 30 °C (303,15 K) diperoleh eta_ex = 6,44% (selisih total 1,37 poin persentase sepanjang rentang 10 K tersebut). Sebaliknya pada turbin uap 540 °C, pergeseran +-5 K mengubah eta_ex kurang dari 0,3 poin persentase. Latihan: susun tabel metadata keadaan mati untuk audit utilitas pabrik tekstil di iklim tropis.</p>
 
   <h4>Batas Cakupan</h4>
   <p>Berlaku sebagai prosedur jaminan mutu analisis termodinamika dasar; tidak membahas kalibrasi sensor temperatur lapangan.</p>
@@ -1990,7 +1990,7 @@
   <p>Hitung perubahan entropi masing-masing aliran: S_dot_gen = m_dot_h*(s_h2 - s_h1) + m_dot_c*(s_c2 - s_c1); X_dot_dest = T_0*S_dot_gen; eta_ex = [m_dot_c*(psi_c2 - psi_c1)] / [m_dot_h*(psi_h1 - psi_h2)].</p>
 
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh: Air panas (m_dot_h = 2 kg/s, c = 4,18 kJ/kg·K) didinginkan dari 360 K ke 330 K untuk memanaskan air dingin (m_dot_c = 2 kg/s) dari 300 K ke 330 K pada T_0 = 300 K (abaikan Delta P). X_dot_F = 2*4,18*[(360-330) - 300*ln(360/330)] = 32,58 kW; X_dot_P = 2*4,18*[(330-300) - 300*ln(330/300)] = 11,76 kW; maka X_dot_dest = 20,82 kW dan eta_ex = 11,76/32,58 = 36,1%. Latihan: hitung X_dot_dest melalui S_dot_gen*T_0 untuk verifikasi silang.</p>
+  <p>Contoh: Air panas (m_dot_h = 2 kg/s, c = 4,18 kJ/kg·K) didinginkan dari 380 K ke 340 K untuk memanaskan air dingin (m_dot_c = 2 kg/s) dari 300 K ke 340 K pada T_0 = 300 K (abaikan Delta P). X_dot_F = 2*4,18*[(380-340) - 300*ln(380/340)] = 55,45 kW; X_dot_P = 2*4,18*[(340-300) - 300*ln(340/300)] = 20,49 kW; maka X_dot_dest = 34,96 kW dan eta_ex = 20,49/55,45 = 37,0%. Latihan: hitung X_dot_dest melalui S_dot_gen*T_0 untuk verifikasi silang.</p>
 
   <h4>Batas Cakupan</h4>
   <p>Hanya mencakup penukar kalor stasioner tanpa perubahan fasa; evaporasi dan kondensasi disinggung pada Subbab 11.C.</p>
@@ -2101,7 +2101,7 @@
   <p>Tentukan rasio aliran y = m_dot_1/m_dot_3 dari neraca energi: y = (h_3 - h_2)/(h_1 - h_2). Lalu hitung X_dot_dest = T_0*[m_dot_3*s_3 - m_dot_1*s_1 - m_dot_2*s_2].</p>
 
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh: Pemanas air umpan terbuka beroperasi pada 600 kPa (h_3 = 670,4, s_3 = 1,931 kJ/kg·K). Uap masuk pada h_1 = 2.850, s_1 = 6,95 dan air dingin pada h_2 = 191,8, s_2 = 0,649 kJ/kg·K (T_0 = 298,15 K). Fraksi uap y = (670,4 - 191,8)/(2.850 - 191,8) = 0,1800. Per kg keluaran: s_gen = 1,931 - 0,18*6,95 - 0,82*0,649 = 0,1478 kJ/(kg·K), sehingga X_dest = 298,15*0,1478 = 43,98 kJ/kg. Latihan: hitung efisiensi eksergi rasional OFWH tersebut (X_P = air naik eksergi, X_F = uap turun eksergi).</p>
+  <p>Contoh: Pemanas air umpan terbuka beroperasi pada 600 kPa (h_3 = 670,4, s_3 = 1,931 kJ/kg·K). Uap masuk pada h_1 = 2.850, s_1 = 6,95 dan air dingin pada h_2 = 191,8, s_2 = 0,649 kJ/kg·K (T_0 = 298,15 K). Fraksi uap y = (670,4 - 191,8)/(2.850 - 191,8) = 0,1800. Per kg keluaran: s_gen = 1,931 - 0,18*6,95 - 0,82*0,649 = 0,1478 kJ/(kg·K), sehingga X_dest = 298,15*0,1478 = 44,07 kJ/kg. Latihan: hitung efisiensi eksergi rasional OFWH tersebut (X_P = air naik eksergi, X_F = uap turun eksergi).</p>
 
   <h4>Batas Cakupan</h4>
   <p>Fokus pada neraca termodinamika pencampuran; tidak mencakup perhitungan struktur tangki tekan deaerator.</p>
@@ -3327,7 +3327,7 @@
   <p>Gunakan termoekonomi pengantar untuk penyaringan awal proyek penghematan energi; rujuk metodologi formal Bejan et al. (1996) bila merancang pembangkit baru bernilai investasi besar.</p>
 
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh: Pada audit pabrik menengah, pemetaan C_dot_D sederhana biasanya cukup untuk mengidentifikasi 3 proyek prioritas (misal economizer, perbaikan kebocoran udara, dan VFD kipas) dengan payback di bawah 2 tahun. Latihan: susun tiga batas asumsi yang wajib dicantumkan di laporan ketika mempresentasikan angka C_dot_D kepada direktur keuangan.</p>
+  <p>Contoh: Pada audit pabrik menengah berbahan bakar gas Rp500/kWh eksergi, tiga proyek awal (perbaikan kebocoran udara 20 kW, economizer 120 kW, VFD kipas 15 kW) menghemat total 155 kW kontinu. Dengan operasi 7.000 jam/tahun, penghematan kotor mencapai 155*500*7.000 = Rp542,5 juta/tahun sebelum biaya modal; proyek berbiaya total di bawah Rp1 miliar langsung memberi payback sederhana < 1,84 tahun tanpa perlu iterasi optimasi SPECO penuh. Latihan: susun tiga batas asumsi yang wajib dicantumkan di laporan ketika mempresentasikan angka C_dot_D kepada direktur keuangan.</p>
 
   <h4>Batas Cakupan</h4>
   <p>Secara tegas membatasi buku ini dari optimasi eksergoekonomi detail sesuai Batas Cakupan seri.</p>
@@ -3371,7 +3371,7 @@
   <p>Jalankan audit secara bertingkat: jangan menghitung eksergi sebelum neraca massa dan energi tertutup secara wajar, karena galat pengukuran laju aliran akan langsung berlipat pada nilai X_dot_dest.</p>
 
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh: Pada audit pabrik kertas, jika neraca uap menunjukkan selisih masuk vs keluar sebesar 8%, periksa terlebih dahulu kebocoran steam trap atau flowmeter orifis yang belum dikalibrasi sebelum mempublikasikan tabel destruksi boiler dan turbin. Latihan: susun daftar 6 instrumen ukur utama yang wajib dikalibrasi sebelum audit eksergi siklus uap.</p>
+  <p>Contoh: Pada audit pabrik kertas dengan pasokan uap boiler 10,0 kg/s, jika flowmeter distribusi hilir hanya membaca 9,2 kg/s (selisih neraca massa 0,8 kg/s atau 8,0%), periksa kebocoran steam trap atau kalibrasi orifis terlebih dahulu sebelum mempublikasikan tabel destruksi; galat 0,8 kg/s pada uap ber-psi = 900 kJ/kg akan menciptakan 'destruksi semu' sebesar 720 kW. Latihan: susun daftar 6 instrumen ukur utama yang wajib dikalibrasi sebelum audit eksergi siklus uap.</p>
 
   <h4>Batas Cakupan</h4>
   <p>Fokus pada metodologi audit termodinamika; tidak membahas protokol K3 memasuki ruang terbatas atau inspeksi bejana tekan (Dincer &amp; Rosen, 2021).</p>
@@ -3482,7 +3482,7 @@
   <p>Sebelum memutuskan desain akhir, uji solusi berefisiensi eksergi tertinggi terhadap empat gerbang: (1) batas keselamatan &amp; material, (2) kepatuhan emisi, (3) keandalan operasi, dan (4) kelayakan finansial.</p>
 
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh: Menurunkan temperatur gas buang hingga 60 °C memang memaksimalkan efisiensi eksergi boiler, tetapi jika bahan bakar mengandung sulfur tinggi, korosi asam akan merusak saluran dalam hitungan bulan dan menimbulkan risiko kebocoran gas berbahaya. Latihan: sebutkan satu kasus di industri di mana pilihan dengan eta_ex lebih rendah justru merupakan keputusan teknik yang lebih bijak.</p>
+  <p>Contoh: Menurunkan temperatur gas buang boiler (m_dot = 10 kg/s, c_p = 1,08 kJ/kg·K, T_0 = 298 K) dari 150 °C (423 K, X_dot_L = 222,7 kW) ke 60 °C (333 K, X_dot_L = 19,2 kW) memang memangkas rugi eksergi sebesar 203,5 kW. Namun jika bahan bakar mengandung sulfur tinggi (titik embun asam ~135 °C), korosi asam akan merusak saluran dalam hitungan bulan dan menimbulkan risiko kebocoran gas berbahaya sehingga suhu buang aman dijaga di atas 140 °C. Latihan: sebutkan satu kasus di industri di mana pilihan dengan eta_ex lebih rendah justru merupakan keputusan teknik yang lebih bijak.</p>
 
   <h4>Batas Cakupan</h4>
   <p>Tidak membahas metode kuantifikasi LCA lengkap atau analisis keandalan RAM.</p>
@@ -3519,7 +3519,7 @@
   <p>Lakukan tinjauan akhir satu per satu terhadap 8 butir: (1) batas kontrol jelas; (2) T_0 &amp; P_0 tertulis; (3) neraca massa/energi tertutup; (4) satuan konsisten; (5) semua X_dot_dest >= 0; (6) eta_ex memakai definisi rasional; (7) catatan ketidakpastian tersedia; (8) batas non-reaktif dinyatakan eksplisit.</p>
 
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh: Sebagai latihan puncak, gunakan checklist 8 butir tersebut untuk meninjau ulang satu laporan audit energi pabrik atau satu contoh soal besar siklus Rankine pada Bab 14 dan temukan minimal dua area yang dapat diperjelas. Latihan: susun satu halaman ringkasan eksekutif hasil audit eksergi lengkap dengan satu rekomendasi utama dan estimasi penghematan tahunan.</p>
+  <p>Contoh: Penerapan checklist 8 butir pada contoh siklus Rankine Bab 14.A (X_dot_F = 104 MW, W_dot_net = 32 MW, boiler D = 52 MW, turbin D = 7 MW, kondensor D = 9 MW, pompa D = 0,5 MW, rugi cerobong = 3,5 MW) langsung memverifikasi neraca tertutup: 32 + 52 + 7 + 9 + 0,5 + 3,5 = 104,0 MW (selisih 0,0%), seluruh X_dot_dest >= 0, dan efisiensi rasional pabrik 32/104 = 30,8%. Latihan: susun satu halaman ringkasan eksekutif hasil audit eksergi lengkap dengan satu rekomendasi utama dan estimasi penghematan tahunan.</p>
 
   <h4>Batas Cakupan</h4>
   <p>Menutup seluruh rangkaian 18 bab buku; pengembangan perangkat lunak optimasi otomatis dan kimia reaktor tetap berada di luar cakupan seri ini.</p>
