@@ -1,2167 +1,1284 @@
 <h1>Momentum Aliran: Gaya pada Nozel, Turbin, dan Sudut Defleksi</h1>
 
-<h2>Identitas dan Batas Cakupan Buku 05</h2>
-<p><strong>Bidang:</strong> 02. TEKNIK MESIN | <strong>Cabang:</strong> 03. Konversi Energi dan Termofluida | <strong>Rumpun:</strong> Mekanika Fluida</p>
-<p><strong>Batas Cakupan:</strong> Buku ini membahas persamaan momentum aliran berbasis volume kendali (<em>control volume</em>) dan Teorema Transpor Reynolds (RTT) tingkat pengantar; gaya pada <em>fitting</em>, nozel, <em>reducer</em>, <em>diffuser</em>, dan belokan pipa; gaya tumbukan jet pada pelat diam, pelat bergerak, dan mangkuk lengkung; dasar aksi dorong (<em>thrust</em>) jet dan roket tingkat pengantar; aplikasi momen momentum pada rotor dan pelat deflektor; serta analisis jet pada turbin Pelton sekilas. Buku ini <strong>TIDAK</strong> membahas perancangan detail mesin turbin dan kompresor (milik rumpun Turbin, Pompa, dan Kompresor), propulsi roket penuh (di luar cakupan seri ini), maupun aerodinamika pesawat penuh (di luar cakupan seri ini).</p>
+<p><strong>Identitas Buku:</strong> Bidang 02. Teknik Mesin | Cabang 03. Konversi Energi dan Termofluida | Kelompok Mekanika Fluida | Blueprint Buku 05 | Cakupan 18 bab, 92 subbab | Bahasa Indonesia baku | Sistem satuan SI.</p>
+
+<p><strong>Batas Cakupan:</strong> Persamaan momentum aliran: volume kendali dan Reynolds transport theorem tingkat pengantar; gaya pada fitting, nozel, dan belokan pipa; gaya pada baling-baling dan pelat (jet impingement); dasar aksi dorong (thrust) roket dan jet — pengantar; aplikasi pada turbin dan pelat deflektor; analisis jet pada pelton sekilas. TIDAK membahas detail mesin turbin dan kompresor (milik rumpun Turbin, Pompa, dan Kompresor), tidak membahas roket dan propulsi penuh (di luar cakupan seri ini), dan tidak membahas aerodinamika pesawat penuh (di luar cakupan seri ini).</p>
 
 <h2>Daftar Pustaka Utama</h2>
 <ul>
-  <li><strong>[S1]</strong> Çengel, Y. A., &amp; Cimbala, J. M. (2014). <em>Fluid Mechanics: Fundamentals and Applications</em> (3rd ed.). McGraw-Hill. (ISBN 978-0-07-338032-2; Bab 6: Forces Acting on a Control Volume, Linear Momentum Equation, faktor koreksi fluks momentum $\beta$, dan Bab 14–15).</li>
-  <li><strong>[S2]</strong> Gerhart, A. L., Hochstein, J. I., &amp; Gerhart, P. M. (2020). <em>Munson, Young and Okiishi's Fundamentals of Fluid Mechanics</em> (9th ed.). John Wiley &amp; Sons. (ISBN 978-1-119-59730-8; Bab 4–5: Reynolds Transport Theorem dan Finite Control Volume Analysis, serta Bab 12).</li>
-  <li><strong>[S3]</strong> Fox, R. W., McDonald, A. T., &amp; Mitchell, J. W. (2020). <em>Fox and McDonald's Introduction to Fluid Mechanics</em> (10th ed.). John Wiley &amp; Sons. (ISBN 978-1-119-60376-4; Bab 4: Basic Equations in Integral Form for a Control Volume dan Bab 10: Fluid Machinery).</li>
-  <li><strong>[S4]</strong> White, F. M. (2011). <em>Fluid Mechanics</em> (7th ed.). McGraw-Hill. (ISBN 978-0-07-352934-9; Bab 3: Integral Relations for a Control Volume — massa, momentum linear, momentum sudut, dan energi).</li>
+<li><strong>White (2016)</strong> — Frank M. White, <em>Fluid Mechanics</em>, Edisi ke-8, McGraw-Hill, 2016.</li>
+<li><strong>Cengel &amp; Cimbala (2018)</strong> — Yunus A. Çengel dan John M. Cimbala, <em>Fluid Mechanics: Fundamentals and Applications</em>, Edisi ke-4, McGraw-Hill, 2018.</li>
+<li><strong>Munson et al. (2013)</strong> — Bruce R. Munson, Alric P. Rothmayer, Theodore H. Okiishi, dan Wade W. Huebsch, <em>Fundamentals of Fluid Mechanics</em>, Edisi ke-7, Wiley, 2013.</li>
+<li><strong>Fox et al. (2020)</strong> — Philip J. Pritchard, Robert W. Fox, Alan T. McDonald, dan John W. Mitchell, <em>Fox and McDonald's Introduction to Fluid Mechanics</em>, Edisi ke-10, Wiley, 2020.</li>
 </ul>
 
 <h2>Daftar Bab Buku 05</h2>
-<ol>
-  <li>Bab 1: Hukum Newton Kedua untuk Fluida dan Peta Buku (6 subbab)</li>
-  <li>Bab 2: Teorema Transpor Reynolds (RTT) dan Persamaan Momentum Linear (5 subbab)</li>
-  <li>Bab 3: Strategi Memilih Volume Kendali dan Diagram Benda Bebas (5 subbab)</li>
-  <li>Bab 4: Gaya pada Nozel, Pengecilan Pipa (Reducer), dan Diffuser (5 subbab)</li>
-  <li>Bab 5: Gaya pada Belokan Pipa, Fitting, Tee, dan Blok Jangkar (5 subbab)</li>
-  <li>Bab 6: Tumbukan Jet (Jet Impingement) pada Pelat Diam (5 subbab)</li>
-  <li>Bab 7: Baling-Baling dan Pelat Bergerak (Moving Vanes) (5 subbab)</li>
-  <li>Bab 8: Gaya Fluida pada Penggerak, Pancuran, dan Struktur Umum (6 subbab)</li>
-  <li>Bab 9: Volume Kendali Tak-Tunak dan Berakselerasi (Pengantar) (5 subbab)</li>
-  <li>Bab 10: Dasar Aksi Dorong (Thrust) Jet dan Roket — Pengantar (5 subbab)</li>
-  <li>Bab 11: Persamaan Momen Momentum untuk Rotor dan Turbin Impuls (5 subbab)</li>
-  <li>Bab 12: Sudut Defleksi, Bentuk Sudu, dan Optimasi Profil (5 subbab)</li>
-  <li>Bab 13: Analisis Jet pada Turbin Pelton — Sekilas (5 subbab)</li>
-  <li>Bab 14: Studi Kasus Rekayasa Terintegrasi (5 subbab)</li>
-  <li>Bab 15: Eksperimen Laboratorium, Pengukuran, dan Analisis Galat (5 subbab)</li>
-  <li>Bab 16: Lokakarya Latihan Hitungan Bertingkat (5 subbab)</li>
-  <li>Bab 17: Simulasi CFD dan Pemodelan Modern Gaya Aliran (Sekilas) (5 subbab)</li>
-  <li>Bab 18: Sintesis Prinsip Momentum dan Peta Belajar Lanjutan (5 subbab)</li>
-</ol>
 
 <details>
-<summary><h2>Bab 1: Hukum Newton Kedua untuk Fluida dan Peta Buku</h2></summary>
-<p><strong>Catatan:</strong> Bab pembuka ini menjembatani hukum kedua Newton pada benda tegar ke analisis fluida yang terus mengalir dan menetapkan batas cakupan buku.</p>
-
-  <details>
-  <summary><h3>A. Mengapa Fluida Memerlukan Pendekatan Volume Kendali</h3></summary>
-  <p><strong>Catatan:</strong> Menunjukkan kelemahan pelacakan partikel satu per satu (Lagrangian) pada aliran pipa atau nozel.</p>
-  <p><strong>Brief:</strong></p>
-  <h4>Tujuan</h4>
-  <p>Pembaca dapat menjelaskan perbedaan sudut pandang sistem Lagrangian dan volume kendali Eulerian untuk menghitung gaya aliran.</p>
-  <h4>Poin bahasan</h4>
-  <p>Aliran kontinu terdiri atas miliaran molekul yang terus berganti lokasi; insinyur lebih tertarik pada gaya total yang dialami dinding pipa, nozel, atau sudu daripada lintasan tiap molekul. Rujukan inti: [S1] (Bab 6), [S2] (Bab 4).</p>
-  <h4>Definisi &amp; notasi</h4>
-  <p>Sistem (massa tetap $m$), volume kendali CV (ruang tetap atau bergerak), permukaan kendali CS.</p>
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Bandingkan hukum Newton kedua untuk sistem: $\sum \mathbf{F} = \frac{d(m\mathbf{V})}{dt}\Big|_{\text{sys}}$.</p>
-  <h4>Contoh &amp; latihan</h4>
-  <p>Air mengalir melalui selang pemadam pada laju massa $\dot{m} = 18\,\text{kg/s}$ dari diam ke kecepatan $v = 25\,\text{m/s}$ → hasil: diperlukan gaya dorong neto sebesar $F = 18 \times 25 = 450\,\text{N}$ untuk mempercepat air di dalam CV.</p>
-  <h4>Batas Cakupan</h4>
-  <p>Pengantar konseptual; belum membahas derivasi lengkap RTT (Bab 2).</p>
-  <h4>Keterkaitan</h4>
-  <p>Membuka seluruh buku dan menjadi dasar Bab 2.A.</p>
-  <h4>Kesalahan umum</h4>
-  <p>Menganggap gaya pada dinding nozel semata-mata berasal dari tekanan statis tanpa memperhitungkan perubahan momentum.</p>
-  </details>
-
-  <details>
-  <summary><h3>B. Fluks Momentum dan Definisi Laju Aliran Massa</h3></summary>
-  <p><strong>Catatan:</strong> Mendefinisikan besaran dasar $\dot{m}$ dan momentum per satuan waktu $\dot{m}\mathbf{V}$ yang melintasi batas CV.</p>
-  <p><strong>Brief:</strong></p>
-  <h4>Tujuan</h4>
-  <p>Pembaca dapat menghitung laju aliran massa dan laju fluks momentum rata-rata pada penampang pipa berkecepatan seragam.</p>
-  <h4>Poin bahasan</h4>
-  <p>Laju aliran massa bergantung pada massa jenis $\rho$, kecepatan normal rata-rata $V$, dan luas penampang $A$. Perkalian $\dot{m}V$ memiliki dimensi gaya (newton). Rujukan inti: [S1] (Sec. 6-4), [S3] (Bab 4).</p>
-  <h4>Definisi &amp; notasi</h4>
-  <p>Massa jenis $\rho$ ($\text{kg/m}^3$), luas $A$ ($\text{m}^2$), laju aliran volumetrik $Q$ ($\text{m}^3/\text{s}$), fluks momentum $\dot{m}V$ (N).</p>
-  <h4>Rumus &amp; prosedur</h4>
-  <p>$\dot{m} = \rho A V = \rho Q$ dan fluks momentum rata-rata $\dot{M} = \dot{m}V = \rho A V^2$.</p>
-  <h4>Contoh &amp; latihan</h4>
-  <p>Pipa berdiameter $D = 0{,}10\,\text{m}$ ($A = 7{,}854\times 10^{-3}\,\text{m}^2$) mengalirkan air ($\rho = 1000\,\text{kg/m}^3$) dengan $V = 4{,}0\,\text{m/s}$ → hasil: $\dot{m} = 31{,}42\,\text{kg/s}$ dan fluks momentum $\dot{m}V = 125{,}7\,\text{N}$.</p>
-  <h4>Batas Cakupan</h4>
-  <p>Asumsi fluida inkompresibel dan profil kecepatan seragam ($\beta = 1$).</p>
-  <h4>Keterkaitan</h4>
-  <p>Dipakai di seluruh hitungan gaya Bab 3–16.</p>
-  <h4>Kesalahan umum</h4>
-  <p>Menggunakan satuan kecepatan km/jam langsung ke rumus tanpa mengonversi ke m/s.</p>
-  </details>
-
-  <details>
-  <summary><h3>C. Besaran Vektor Gaya dan Momentum</h3></summary>
-  <p><strong>Catatan:</strong> Menegaskan bahwa persamaan momentum harus dipecah menjadi komponen skalar sumbu $x$, $y$, dan $z$.</p>
-  <p><strong>Brief:</strong></p>
-  <h4>Tujuan</h4>
-  <p>Pembaca dapat menguraikan vektor fluks momentum masuk dan keluar ke komponen ortogonal sebelum menjumlahkannya.</p>
-  <h4>Poin bahasan</h4>
-  <p>Berbeda dari persamaan energi Bernoulli yang skalar, momentum adalah vektor. Perubahan arah aliran tanpa perubahan besar kecepatan tetap menghasilkan gaya besar. Rujukan inti: [S2] (Bab 5), [S4] (Bab 3).</p>
-  <h4>Definisi &amp; notasi</h4>
-  <p>Vektor kecepatan $\mathbf{V} = u\mathbf{i} + v\mathbf{j} + w\mathbf{k}$, sudut arah $\theta$ terhadap sumbu $x$.</p>
-  <h4>Rumus &amp; prosedur</h4>
-  <p>$\sum F_x = \sum (\dot{m} u)_{\text{out}} - \sum (\dot{m} u)_{\text{in}}$ dan $\sum F_y = \sum (\dot{m} v)_{\text{out}} - \sum (\dot{m} v)_{\text{in}}$ untuk aliran tunak.</p>
-  <h4>Contoh &amp; latihan</h4>
-  <p>Jet air dengan $\dot{m} = 10\,\text{kg/s}$ dan laju $20\,\text{m/s}$ berbelok $90^\circ$ ke arah $+y$ → hasil: perubahan momentum arah $x$ adalah $0 - 200 = -200\,\text{N}$, sedangkan arah $y$ adalah $+200 - 0 = +200\,\text{N}$.</p>
-  <h4>Batas Cakupan</h4>
-  <p>Aliran tunak satu dimensi pada saluran masuk dan keluar.</p>
-  <h4>Keterkaitan</h4>
-  <p>Menyiapkan diagram benda bebas Bab 3 dan belokan pipa Bab 5.</p>
-  <h4>Kesalahan umum</h4>
-  <p>Menjumlahkan nilai laju $V_{\text{out}} - V_{\text{in}}$ secara skalar sehingga menghasilkan gaya nol pada belokan $90^\circ$.</p>
-  </details>
-
-  <details>
-  <summary><h3>D. Klasifikasi Gaya pada Volume Kendali: Gaya Permukaan dan Gaya Tubuh</h3></summary>
-  <p><strong>Catatan:</strong> Memisahkan gaya tekanan, gaya geser, gaya reaksi tumpuan, serta gaya gravitasi (berat fluida di dalam CV).</p>
-  <p><strong>Brief:</strong></p>
-  <h4>Tujuan</h4>
-  <p>Pembaca dapat mengidentifikasi seluruh gaya luar yang bekerja pada CV dalam diagram benda bebas.</p>
-  <h4>Poin bahasan</h4>
-  <p>Gaya tubuh (*body force*) bekerja di seluruh volume fluida (terutama gravitasi $W = mg = \rho g \mathcal{V}$). Gaya permukaan (*surface force*) meliputi tekanan gage $pA$, gaya viskos, serta gaya reaksi jangkar/baut $R_x, R_y$. Rujukan inti: [S1] (Sec. 6-3), [S4] (Sec. 3.4).</p>
-  <h4>Definisi &amp; notasi</h4>
-  <p>Tekanan gage $p_g = p_{\text{abs}} - p_{\text{atm}}$, volume CV $\mathcal{V}$ ($\text{m}^3$), gaya reaksi eksternal $\mathbf{R}$.</p>
-  <h4>Rumus &amp; prosedur</h4>
-  <p>$\sum \mathbf{F}_{\text{CV}} = \mathbf{F}_{\text{tekanan}} + \mathbf{F}_{\text{reaksi}} + \mathbf{F}_{\text{geser}} + \mathbf{W}_{\text{fluida}}$.</p>
-  <h4>Contoh &amp; latihan</h4>
-  <p>Ruang CV berisi $0{,}25\,\text{m}^3$ air ($\rho = 1000\,\text{kg/m}^3$, $g = 9{,}81\,\text{m/s}^2$) → hasil: berat fluida yang masuk komponen vertikal $-y$ adalah $W = 2452{,}5\,\text{N}$.</p>
-  <h4>Batas Cakupan</h4>
-  <p>Untuk jet bebas di udara terbuka, tekanan di permukaan jet bernilai $p_g = 0$.</p>
-  <h4>Keterkaitan</h4>
-  <p>Prasyarat langsung untuk penyusunan FBD di Bab 3–7.</p>
-  <h4>Kesalahan umum</h4>
-  <p>Menggunakan tekanan absolut pada CV terbuka alih-alih tekanan gage sehingga menghasilkan gaya semu dari atmosfer di sekeliling pipa.</p>
-  </details>
-
-  <details>
-  <summary><h3>E. Alat Ukur dan Validasi Eksperimental Gaya Jet</h3></summary>
-  <p><strong>Catatan:</strong> Mengenal prinsip sel beban (*load cell*) dan neraca jet (*impact of jet apparatus*) di laboratorium mekanika fluida.</p>
-  <p><strong>Brief:</strong></p>
-  <h4>Tujuan</h4>
-  <p>Pembaca dapat menghubungkan pembacaan alat ukur gaya jet dengan prediksi teoretis persamaan momentum.</p>
-  <h4>Poin bahasan</h4>
-  <p>Alat *impact of jet* menimbang gaya vertikal akibat semburan air pada pelat datar, kerucut, atau mangkuk setengah bola. Perbedaan pembacaan dengan teori berasal dari kehilangan gesek dan semburan tidak simetris. Rujukan inti: [S2] (Bab 5), [S3] (Bab 4).</p>
-  <h4>Definisi &amp; notasi</h4>
-  <p>Gaya terukur $F_{\text{ukur}}$ (N), gaya teoretis $F_{\text{teori}}$ (N), galat relatif $\varepsilon = |F_{\text{ukur}} - F_{\text{teori}}| / F_{\text{teori}}$.</p>
-  <h4>Rumus &amp; prosedur</h4>
-  <p>$\varepsilon (\%) = \frac{|F_{\text{ukur}} - F_{\text{teori}}|}{F_{\text{teori}}} \times 100\%$.</p>
-  <h4>Contoh &amp; latihan</h4>
-  <p>Jika teori memprediksi $F_{\text{teori}} = 12{,}5\,\text{N}$ dan sel beban membaca $11{,}9\,\text{N}$ → hasil: galat relatif $\varepsilon = 4{,}8\%$ (tipikal untuk pelat uji laboratorium).</p>
-  <h4>Batas Cakupan</h4>
-  <p>Fokus pada prinsip pengukuran gaya fluida, bukan kalibrasi elektronik *strain gauge*.</p>
-  <h4>Keterkaitan</h4>
-  <p>Mendukung verifikasi latihan praktikum Bab 15 dan 16.</p>
-  <h4>Kesalahan umum</h4>
-  <p>Mengabaikan tinggi jatuhnya jet dari ujung nozel ke pelat sehingga kecepatan tumbuk dihitung terlalu besar.</p>
-  </details>
-
-  <details>
-  <summary><h3>F. Batas Cakupan Buku terhadap Turbin, Propulsi, dan Aerodinamika</h3></summary>
-  <p><strong>Catatan:</strong> Menetapkan batas tegas agar pembaca mengetahui buku rujukan untuk analisis mesin turbo dan propulsi penuh.</p>
-  <p><strong>Brief:</strong></p>
-  <h4>Tujuan</h4>
-  <p>Pembaca dapat membedakan cakupan buku ini dari buku Turbin/Pompa, roket penuh, dan aerodinamika pesawat.</p>
-  <h4>Poin bahasan</h4>
-  <p>Buku ini memfokuskan persamaan momentum integral pada nozel, belokan, pelat deflektor, pengantar *thrust* jet/roket, serta sketsa awal roda Pelton. Analisis perancangan sudu turbin multi-tingkat, kompresor aksial, siklus roket, dan polar sayap pesawat berada di luar cakupan. Rujukan inti: [S1] (Bab 6), [S3] (Bab 4, 10).</p>
-  <h4>Definisi &amp; notasi</h4>
-  <p>Analisis CV integral vs analisis diferensial/CFD dan perancangan mesin turbo penuh.</p>
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Gunakan kriteria pilihan: bila masalah diselesaikan dengan keseimbangan batas masuk-keluar CV, materi berada di buku ini.</p>
-  <h4>Contoh &amp; latihan</h4>
-  <p>Kasus gaya baut pada belokan $90^\circ$ pipa air masuk ke buku ini; kasus desain aerofoil sayap pesawat transonik berada di luar cakupan.</p>
-  <h4>Batas Cakupan</h4>
-  <p>Berlaku konsisten untuk seluruh 18 bab buku.</p>
-  <h4>Keterkaitan</h4>
-  <p>Merangkum batas yang diuji ulang pada Bab 18.E.</p>
-  <h4>Kesalahan umum</h4>
-  <p>Mencampuradukkan analisis sudut defleksi sederhana pada sudu tunggal dengan perancangan ruang bakar roket kriogenik.</p>
-  </details>
-
+<summary><h2>Bab 1: Konsep Dasar Momentum Fluida dan Volume Kendali</h2></summary>
+<p><strong>Catatan:</strong> Bab ini meletakkan fondasi perbedaan pendekatan sistem massa tetap dan volume kendali tetap untuk analisis gaya aliran.</p>
+<details>
+<summary><h3>A. Sistem Massa Tetap versus Volume Kendali</h3></summary>
+<p><strong>Catatan:</strong> Fokus bahasan: Membedakan sudut pandang Lagrangian (sistem) dan Eulerian (volume kendali) dalam menganalisis fluida mengalir.</p>
+<p><strong>Brief:</strong></p>
+<h4>Tujuan</h4><p>Membedakan sudut pandang Lagrangian (sistem) dan Eulerian (volume kendali) dalam menganalisis fluida mengalir.</p>
+<h4>Poin bahasan</h4><p>Dalam mekanika benda tegar kita mengikuti massa tetap <code>m</code> (<em>system</em>). Pada aliran kontinu yang menembus pipa atau nozel, jauh lebih praktis menetapkan batas ruang imajiner (<strong>volume kendali</strong>, <em>control volume</em>, CV) dengan permukaan kendali (<em>control surface</em>, CS) tempat massa masuk dan keluar.</p>
+<h4>Definisi &amp; notasi</h4><p>Sistem: <code>m = konstan</code>; volume kendali: <code>dm_CV/dt = ṁ_in − ṁ_out</code> (Cengel &amp; Cimbala, 2018).</p>
+<h4>Rumus &amp; prosedur</h4><p>1. Identifikasi aliran masuk dan keluar. 2. Gambar batas CV memotong tepat di penampang aliran dan di titik gaya yang ingin dihitung. 3. Pastikan semua gaya luar pada CS tercakup.</p>
+<h4>Contoh &amp; latihan</h4><p>Aliran air <code>Q = 0,02 m³/s</code> (<code>ρ = 1000 kg/m³</code>) menembus tangki steady → <code>ṁ_in = ṁ_out = 20 kg/s</code>. Latihan: hitung <code>ṁ</code> untuk minyak (<code>ρ = 850 kg/m³</code>) pada <code>Q = 0,04 m³/s</code>. Jawaban: <code>34 kg/s</code>.</p>
+<h4>Batas Cakupan</h4><p>Pengantar konsep CV untuk persamaan momentum; tidak membahas penurunan termodinamika entropi.</p>
+<h4>Keterkaitan</h4><p>Menyambung hukum kekekalan massa dan Bernoulli dari Buku 01–04.</p>
+<h4>Kesalahan umum</h4><p>Menggambar CV yang hanya melingkupi separuh dinding nozel sehingga gaya reaksi baut terlewat.</p>
 </details>
-
 <details>
-<summary><h2>Bab 2: Teorema Transpor Reynolds (RTT) dan Persamaan Momentum Linear</h2></summary>
-<p><strong>Catatan:</strong> Bab ini menurunkan persamaan momentum linear dari Teorema Transpor Reynolds secara ringkas dan operasional.</p>
-
-  <details>
-  <summary><h3>A. Bentuk Umum Teorema Transpor Reynolds untuk Properti Ekstensif</h3></summary>
-  <p><strong>Catatan:</strong> Menghubungkan laju perubahan properti sistem $B$ dengan laju perubahan di dalam CV ditambah fluks bersih melintasi CS.</p>
-  <p><strong>Brief:</strong></p>
-  <h4>Tujuan</h4>
-  <p>Pembaca dapat menuliskan persamaan RTT dan menjelaskan arti fisik suku lokal serta suku konvektif.</p>
-  <h4>Poin bahasan</h4>
-  <p>RTT memetakan sifat ekstensif $B$ (massa, momentum, energi) dan sifat intensif $b = B/m$. Suku $\frac{\partial}{\partial t}\int_{\text{CV}} \rho b\,d\mathcal{V}$ adalah perubahan tak-tunak di dalam CV; suku integral permukaan adalah aliran neto keluar dikurangi masuk. Rujukan inti: [S2] (Sec. 4.4), [S4] (Sec. 3.2).</p>
-  <h4>Definisi &amp; notasi</h4>
-  <p>Properti ekstensif $B$, properti intensif $b = B/m$, vektor normal satuan luar $\mathbf{n}$, kecepatan relatif $\mathbf{V}_r$.</p>
-  <h4>Rumus &amp; prosedur</h4>
-  <p>$\frac{dB_{\text{sys}}}{dt} = \frac{\partial}{\partial t}\int_{\text{CV}} \rho b\,d\mathcal{V} + \int_{\text{CS}} \rho b (\mathbf{V}_r \cdot \mathbf{n})\,dA$.</p>
-  <h4>Contoh &amp; latihan</h4>
-  <p>Jika tangki bercabang menerima aliran masuk $\dot{m}_{\text{in}} = 12\,\text{kg/s}$ dan satu pipa keluar mengalirkan $\dot{m}_{1,\text{out}} = 7{,}5\,\text{kg/s}$ pada kondisi tunak ($B=m, b=1$) → hasil: fluks massa keluar pipa kedua wajib $\dot{m}_{2,\text{out}} = 4{,}5\,\text{kg/s}$ agar $\sum \dot{m}_{\text{out}} = \sum \dot{m}_{\text{in}}$.</p>
-  <h4>Batas Cakupan</h4>
-  <p>Penurunan geometris penuh pada bidang sembarang dibatasi agar langsung siap pakai.</p>
-  <h4>Keterkaitan</h4>
-  <p>Mendasari penurunan Bab 2.B dan Bab 2.C.</p>
-  <h4>Kesalahan umum</h4>
-  <p>Membalik tanda perkalian titik $\mathbf{V}_r \cdot \mathbf{n}$ sehingga aliran masuk dianggap positif.</p>
-  </details>
-
-  <details>
-  <summary><h3>B. Substitusi Momentum Linear ke dalam RTT</h3></summary>
-  <p><strong>Catatan:</strong> Menurunkan persamaan momentum integral dengan menetapkan $B = m\mathbf{V}$ dan $b = \mathbf{V}$.</p>
-  <p><strong>Brief:</strong></p>
-  <h4>Tujuan</h4>
-  <p>Pembaca dapat menurunkan persamaan momentum linear lengkap untuk volume kendali inersial.</p>
-  <h4>Poin bahasan</h4>
-  <p>Karena $\frac{d(m\mathbf{V})_{\text{sys}}}{dt} = \sum \mathbf{F}$, substitusi ke RTT menghasilkan persamaan momentum linear integral untuk sistem koordinat diam atau berkecepatan konstan. Rujukan inti: [S1] (Sec. 6-4), [S3] (Sec. 4.4).</p>
-  <h4>Definisi &amp; notasi</h4>
-  <p>Momentum linear $m\mathbf{V}$ ($\text{kg}\cdot\text{m/s}$), gaya neto $\sum \mathbf{F}$ (N), kecepatan fluida $\mathbf{V}$ (m/s).</p>
-  <h4>Rumus &amp; prosedur</h4>
-  <p>$\sum \mathbf{F} = \frac{\partial}{\partial t}\int_{\text{CV}} \rho \mathbf{V}\,d\mathcal{V} + \int_{\text{CS}} \rho \mathbf{V}(\mathbf{V}\cdot\mathbf{n})\,dA$.</p>
-  <h4>Contoh &amp; latihan</h4>
-  <p>Tangki vertikal diisi air dari bawah dengan laju masuk konstan $\dot{m} = 8\,\text{kg/s}$ pada kecepatan naik rata-rata $V_y = 0{,}5\,\text{m/s}$ → hasil: laju akumulasi momentum vertikal di dalam CV adalah $\frac{\partial}{\partial t}(m V_y) = 8 \times 0{,}5 = 4{,}0\,\text{N}$ (tidak nol meski debit tetap).</p>
-  <h4>Batas Cakupan</h4>
-  <p>Hanya berlaku pada kerangka acuan inersial (tak-dipercepat).</p>
-  <h4>Keterkaitan</h4>
-  <p>Kerangka berakselerasi dibahas terpisah pada Bab 9.C.</p>
-  <h4>Kesalahan umum</h4>
-  <p>Menghapus suku tak-tunak ketika massa air di dalam tangki atau roket berubah terhadap waktu.</p>
-  </details>
-
-  <details>
-  <summary><h3>C. Penyederhanaan Aliran Tunak dengan Penampang Masuk/Keluar Terdiskretisasi</h3></summary>
-  <p><strong>Catatan:</strong> Mengubah bentuk integral permukaan menjadi penjumlahan aljabar praktis untuk saluran pipa dan nozel.</p>
-  <p><strong>Brief:</strong></p>
-  <h4>Tujuan</h4>
-  <p>Pembaca dapat menerapkan persamaan momentum tunak untuk satu atau banyak saluran masuk dan keluar.</p>
-  <h4>Poin bahasan</h4>
-  <p>Pada sebagian besar aplikasi teknik mesin tunak dengan aliran satu dimensi di tiap flens, integral permukaan menyederhana menjadi selisih $\sum \beta \dot{m} \mathbf{V}$ keluar dikurangi masuk. Rujukan inti: [S1] (Sec. 6-4), [S4] (Sec. 3.4).</p>
-  <h4>Definisi &amp; notasi</h4>
-  <p>Jumlah saluran masuk dan keluar diskret, faktor koreksi fluks momentum $\beta$.</p>
-  <h4>Rumus &amp; prosedur</h4>
-  <p>$\sum \mathbf{F} = \sum_{\text{out}} \beta \dot{m} \mathbf{V} - \sum_{\text{in}} \beta \dot{m} \mathbf{V}$.</p>
-  <h4>Contoh &amp; latihan</h4>
-  <p>Aliran tunggal satu masuk satu keluar pada nozel lurus ($\beta = 1$) dengan $V_1 = 2\,\text{m/s}$, $V_2 = 10\,\text{m/s}$, $\dot{m} = 15\,\text{kg/s}$ → hasil: selisih fluks momentum $15(10 - 2) = 120\,\text{N}$.</p>
-  <h4>Batas Cakupan</h4>
-  <p>Aliran harus tunak ($\partial/\partial t = 0$) dan kerangka CV tidak dipercepat.</p>
-  <h4>Keterkaitan</h4>
-  <p>Digunakan langsung pada Bab 4 (nozel), Bab 5 (belokan), dan Bab 6 (pelat).</p>
-  <h4>Kesalahan umum</h4>
-  <p>Melupakan tanda negatif pada kecepatan masuk saat aliran masuk berlawanan arah sumbu koordinat yang dipilih.</p>
-  </details>
-
-  <details>
-  <summary><h3>D. Faktor Koreksi Fluks Momentum ($\beta$)</h3></summary>
-  <p><strong>Catatan:</strong> Menjelaskan pengaruh profil kecepatan tak-seragam (laminar parabolik vs turbulen) terhadap fluks momentum sebenarnya.</p>
-  <p><strong>Brief:</strong></p>
-  <h4>Tujuan</h4>
-  <p>Pembaca dapat menghitung dan memilih nilai $\beta$ untuk aliran laminar di pipa maupun aliran turbulen.</p>
-  <h4>Poin bahasan</h4>
-  <p>Karena momentum bergantung pada kuadrat kecepatan ($V^2$), rata-rata kuadrat selalu lebih besar atau sama dengan kuadrat rata-rata. Aliran laminar penuh di pipa bundar memiliki $\beta = 4/3 \approx 1{,}33$, sedangkan aliran turbulen memiliki $\beta \approx 1{,}01\text{–}1{,}04$. Rujukan inti: [S1] (Sec. 6-4), [S2] (Bab 5).</p>
-  <h4>Definisi &amp; notasi</h4>
-  <p>Kecepatan rata-rata $V_{\text{avg}}$, kecepatan lokal $u(r)$, faktor koreksi $\beta$.</p>
-  <h4>Rumus &amp; prosedur</h4>
-  <p>$\beta = \frac{1}{A V_{\text{avg}}^2} \int_A u^2\,dA$.</p>
-  <h4>Contoh &amp; latihan</h4>
-  <p>Untuk aliran laminar pipa $u(r) = 2V_{\text{avg}}(1 - r^2/R^2)$ dengan $\dot{m}V_{\text{avg}} = 60\,\text{N}$ → hasil: fluks momentum aktual $\beta \dot{m} V_{\text{avg}} = (4/3)(60) = 80\,\text{N}$ (lebih besar $33\%$).</p>
-  <h4>Batas Cakupan</h4>
-  <p>Profil kecepatan dianggap simetri aksial penuh.</p>
-  <h4>Keterkaitan</h4>
-  <p>Mencegah *underdesign* pada perhitungan gaya saluran ber-Reynolds rendah (oli kental) di Bab 4.</p>
-  <h4>Kesalahan umum</h4>
-  <p>Menggunakan nilai faktor koreksi energi kinetik $\alpha = 2{,}0$ sebagai pengganti faktor koreksi momentum $\beta = 4/3$.</p>
-  </details>
-
-  <details>
-  <summary><h3>E. Pengantar Momen Momentum untuk Aliran Berputar</h3></summary>
-  <p><strong>Catatan:</strong> Memperkenalkan hubungan torsi poros dengan laju perubahan momentum sudut fluida.</p>
-  <p><strong>Brief:</strong></p>
-  <h4>Tujuan</h4>
-  <p>Pembaca dapat menuliskan persamaan torsi tunak untuk aliran yang masuk dan keluar secara tangensial pada rotor.</p>
-  <h4>Poin bahasan</h4>
-  <p>Bila gaya menghasilkan rotasi terhadap sumbu poros, persamaan momen momentum (persamaan Euler turbomesin) menghubungkan torsi poros $T_{\text{poros}}$ dengan hasil kali silang $\mathbf{r} \times \dot{m}\mathbf{V}$. Rujukan inti: [S1] (Sec. 6-6), [S4] (Sec. 3.6).</p>
-  <h4>Definisi &amp; notasi</h4>
-  <p>Jari-jari $r$ (m), komponen kecepatan tangensial $V_\theta$ (m/s), torsi $T$ ($\text{N}\cdot\text{m}$).</p>
-  <h4>Rumus &amp; prosedur</h4>
-  <p>$\sum T = \sum_{\text{out}} r \dot{m} V_\theta - \sum_{\text{in}} r \dot{m} V_\theta$.</p>
-  <h4>Contoh &amp; latihan</h4>
-  <p>Alat penyiram rumput putar berjari-jari $r = 0{,}20\,\text{m}$ menyemprotkan air $\dot{m} = 0{,}5\,\text{kg/s}$ pada $V_\theta = 8\,\text{m/s}$ (masuk radial $V_{\theta,\text{in}} = 0$) → hasil: torsi putar reaksi $T = 0{,}20 \times 0{,}5 \times 8 = 0{,}80\,\text{N}\cdot\text{m}$.</p>
-  <h4>Batas Cakupan</h4>
-  <p>Dibatasi pada pengantar untuk mendukung bab turbin impuls dan *sprinkler*; desain kompresor berada di luar cakupan.</p>
-  <h4>Keterkaitan</h4>
-  <p>Digunakan ulang pada analisis rotor dan Pelton di Bab 11–13.</p>
-  <h4>Kesalahan umum</h4>
-  <p>Menggunakan laju kecepatan total $V$ alih-alih komponen tangensial $V_\theta$ yang tegak lurus lengan momen $r$.</p>
-  </details>
-
+<summary><h3>B. Teorema Transpor Reynolds untuk Momentum Linier</h3></summary>
+<p><strong>Catatan:</strong> Fokus bahasan: Menurunkan bentuk integral persamaan momentum linier dari hukum kedua Newton melalui Teorema Transpor Reynolds (RTT).</p>
+<p><strong>Brief:</strong></p>
+<h4>Tujuan</h4><p>Menurunkan bentuk integral persamaan momentum linier dari hukum kedua Newton melalui Teorema Transpor Reynolds (RTT).</p>
+<h4>Poin bahasan</h4><p>RTT menghubungkan laju perubahan momentum sistem <code>d(mV)/dt</code> dengan jumlah dua suku CV: laju penyimpanan momentum di dalam CV dan <strong>fluks momentum neto</strong> yang menembus permukaan kendali CS.</p>
+<h4>Definisi &amp; notasi</h4><p><code>ΣF = d/dt ∫_CV (ρ V) d∀ + ∫_CS (ρ V)(V_r · n̂) dA</code> (White, 2016).</p>
+<h4>Rumus &amp; prosedur</h4><p>1. Tetapkan sumbu koordinat <code>x, y, z</code>. 2. Evaluasi suku tak tunak bila aliran berubah terhadap waktu. 3. Evaluasi <code>ṁ·V</code> untuk tiap celah masuk (tanda negatif) dan keluar (tanda positif).</p>
+<h4>Contoh &amp; latihan</h4><p>Pada kondisi steady satu masuk–satu keluar dengan kecepatan seragam: <code>ΣF = ṁ(V_out − V_in)</code>. Jika <code>ṁ = 10 kg/s</code>, <code>V_in = 2 m/s</code>, <code>V_out = 10 m/s</code> (sumbu <code>+x</code>), maka <code>ΣF_x = 10 × (10 − 2) = +80 N</code>. Latihan: hitung <code>ΣF_x</code> bila <code>V_out = 6 m/s</code>. Jawaban: <code>+40 N</code>.</p>
+<h4>Batas Cakupan</h4><p>Berlaku untuk CV tetap atau bergerak berkecepatan konstan; CV berakselerasi dibahas di Bab 12.</p>
+<h4>Keterkaitan</h4><p>Menjadi rumus induk bagi seluruh Bab 2 hingga Bab 16.</p>
+<h4>Kesalahan umum</h4><p>Menukar urutan vektor menjadi <code>V_in − V_out</code> sehingga tanda gaya reaksi menjadi terbalik.</p>
 </details>
-
 <details>
-<summary><h2>Bab 3: Strategi Memilih Volume Kendali dan Diagram Benda Bebas</h2></summary>
-<p><strong>Catatan:</strong> Ketepatan memilih batas CV dan menuliskan gaya tekanan gage adalah penentu utama keberhasilan analisis momentum.</p>
-
-  <details>
-  <summary><h3>A. Aturan Emas Penempatan Permukaan Kendali (CS)</h3></summary>
-  <p><strong>Catatan:</strong> Menetapkan empat kriteria penempatan CS agar gaya tak-diketahui terisolasi dengan mudah.</p>
-  <p><strong>Brief:</strong></p>
-  <h4>Tujuan</h4>
-  <p>Pembaca dapat memilih batas CV yang memotong flens pipa tegak lurus arah aliran dan melewati titik tumpuan gaya.</p>
-  <h4>Poin bahasan</h4>
-  <p>Letakkan CS tepat di tempat parameter ($p, V, A$) diketahui atau mudah dihitung, potong tegak lurus vektor kecepatan, dan hindari area pusaran dalam di dekat sambungan. Rujukan inti: [S1] (Sec. 6-3), [S3] (Bab 4).</p>
-  <h4>Definisi &amp; notasi</h4>
-  <p>Batas tetap (*fixed CV*), batas bergerak (*moving CV*), batas deformasi.</p>
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Urutan memilih CV: (1) identifikasi gaya target $\mathbf{R}$, (2) bungkus benda yang memunculkan $\mathbf{R}$ sebagai gaya reaksi potong baut/tumpuan, (3) pastikan CS memotong permukaan bertekanan seragam.</p>
-  <h4>Contoh &amp; latihan</h4>
-  <p>Untuk menghitung gaya baut flens nozel berdiameter dalam $D_1 = 0{,}10\,\text{m}$ ($A_1 = 7{,}854\times 10^{-3}\,\text{m}^2$) pada $p_{1,g} = 200\,\text{kPa}$, letakkan CS tepat memotong sambungan flens dan jet bebas keluar → hasil: gaya tekanan terisolasi di CS masuk sebesar $p_1 A_1 = 1571\,\text{N}$.</p>
-  <h4>Batas Cakupan</h4>
-  <p>Membahas pemilihan geometri CV, belum memasukkan perhitungan kehilangan energi.</p>
-  <h4>Keterkaitan</h4>
-  <p>Digunakan di setiap studi kasus Bab 4–14.</p>
-  <h4>Kesalahan umum</h4>
-  <p>Menempatkan CS tepat di dalam belokan tajam tempat distribusi tekanan sangat tidak seragam.</p>
-  </details>
-
-  <details>
-  <summary><h3>B. Konvensi Tanda Tekanan Gage versus Tekanan Absolut</h3></summary>
-  <p><strong>Catatan:</strong> Membuktikan mengapa tekanan atmosfer luar saling meniadakan pada CV tertutup bila menggunakan tekanan gage.</p>
-  <p><strong>Brief:</strong></p>
-  <h4>Tujuan</h4>
-  <p>Pembaca dapat menunjukkan secara matematis bahwa gaya neto dari tekanan atmosfer seragam pada seluruh permukaan tertutup bernilai nol.</p>
-  <h4>Poin bahasan</h4>
-  <p>Jika tekanan atmosfer $p_{\text{atm}}$ bekerja merata pada seluruh batas CS tertutup, resultannya selalu nol ($\int_{\text{CS}} p_{\text{atm}} \mathbf{n}\,dA = 0$). Oleh karena itu, seluruh tekanan aliran boleh diganti dengan tekanan gage $p_g = p - p_{\text{atm}}$. Rujukan inti: [S1] (Sec. 6-3), [S2] (Bab 5).</p>
-  <h4>Definisi &amp; notasi</h4>
-  <p>Tekanan absolut $p_{\text{abs}}$, tekanan atmosfer $p_{\text{atm}}$, tekanan gage $p_g$ (Pa).</p>
-  <h4>Rumus &amp; prosedur</h4>
-  <p>$\mathbf{F}_{p,\text{neto}} = -\int_{\text{CS}} p_g \mathbf{n}\,dA$.</p>
-  <h4>Contoh &amp; latihan</h4>
-  <p>Ujung nozel keluar ke udara bebas ($p_g = 0$) sedangkan pangkal flens berdiameter $0{,}1\,\text{m}$ bertekanan $p_g = 300\,\text{kPa}$ → hasil: gaya tekanan masuk adalah $p_g A_1 = 300{,}000 \times 7{,}854\times 10^{-3} = 2356{,}2\,\text{N}$ ke arah aliran.</p>
-  <h4>Batas Cakupan</h4>
-  <p>Hanya berlaku bila tekanan atmosfer di sekeliling CV seragam (tidak berlaku untuk roket di perubahan ketinggian ekstrem tanpa penyesuaian).</p>
-  <h4>Keterkaitan</h4>
-  <p>Kritsal untuk Bab 4 (nozel), Bab 5 (belokan), dan Bab 10 (dasar *thrust*).</p>
-  <h4>Kesalahan umum</h4>
-  <p>Mencampur tekanan gage pada inlet dengan tekanan absolut ($101{,}3\,\text{kPa}$) pada outlet jet bebas.</p>
-  </details>
-
-  <details>
-  <summary><h3>C. Memisahkan Gaya Fluida pada Dinding dari Gaya Dinding pada Fluida</h3></summary>
-  <p><strong>Catatan:</strong> Menghindari kesalahan arah gaya akibat tertukarnya hukum aksi-reaksi Newton ketiga.</p>
-  <p><strong>Brief:</strong></p>
-  <h4>Tujuan</h4>
-  <p>Pembaca dapat menerjemahkan gaya reaksi pada CV ($\mathbf{R}_{\text{dinding}\to\text{fluida}}$) menjadi gaya yang ditanggung baut/pondasi ($\mathbf{F}_{\text{fluida}\to\text{dinding}}$).</p>
-  <h4>Poin bahasan</h4>
-  <p>Dalam persamaan momentum CV, suku $\mathbf{R}$ adalah gaya yang diberikan dinding/baut *kepada fluida*. Sesuai hukum ketiga Newton, gaya yang dirasakan struktur pipa atau pondasi adalah kebalikannya ($-\mathbf{R}$). Rujukan inti: [S2] (Bab 5), [S4] (Sec. 3.4).</p>
-  <h4>Definisi &amp; notasi</h4>
-  <p>$\mathbf{R}$ (gaya luar pada CV fluida), $\mathbf{F}_{\text{jangkar}} = -\mathbf{R}$ (gaya fluida pada struktur).</p>
-  <h4>Rumus &amp; prosedur</h4>
-  <p>$\mathbf{F}_{\text{fluida}\to\text{baut}} = -\mathbf{R}_{\text{baut}\to\text{fluida}}$.</p>
-  <h4>Contoh &amp; latihan</h4>
-  <p>Bila perhitungan menghasilkan $R_x = -2400\,\text{N}$ (menahan CV fluida ke kiri) → hasil: fluida sebenarnya menarik/mendorong nozel ke kanan ($+2400\,\text{N}$), sehingga baut mengalami tegangan tarik sebesar $2400\,\text{N}$.</p>
-  <h4>Batas Cakupan</h4>
-  <p>Gaya reaksi adalah resultan bersih seluruh baut/tumpuan pada sambungan.</p>
-  <h4>Keterkaitan</h4>
-  <p>Sangat penting bagi perancangan baut dan pondasi pipa Bab 5.E dan Bab 14.</p>
-  <h4>Kesalahan umum</h4>
-  <p>Melaporkan arah gaya tumpuan terbalik sehingga blok jangkar beton dipasang di sisi pipa yang salah.</p>
-  </details>
-
-  <details>
-  <summary><h3>D. Integrasi Persamaan Kontinuitas dan Bernoulli sebagai Persamaan Bantu</h3></summary>
-  <p><strong>Catatan:</strong> Menggabungkan kekekalan massa dan persamaan Bernoulli untuk mencari kecepatan dan tekanan yang belum diketahui.</p>
-  <p><strong>Brief:</strong></p>
-  <h4>Tujuan</h4>
-  <p>Pembaca dapat menyusun rangkaian tiga langkah: kontinuitas $\to$ Bernoulli $\to$ momentum linear.</p>
-  <h4>Poin bahasan</h4>
-  <p>Persamaan momentum saja sering menyisakan tiga besaran belum diketahui ($V_2$, $p_1$, dan $R_x$). Kontinuitas memberikan $V_2$ dari rasio luas; Bernoulli memberikan $p_1$ dari selisih energi kinetik (jika kehilangan gesek kecil). Rujukan inti: [S1] (Sec. 6-4), [S3] (Bab 4).</p>
-  <h4>Definisi &amp; notasi</h4>
-  <p>Luas $A_1, A_2$, rasio diameter $d_2/d_1$, tekanan gage $p_1$, kecepatan $V_1, V_2$.</p>
-  <h4>Rumus &amp; prosedur</h4>
-  <p>$V_2 = V_1(A_1/A_2)$ dan $p_1 = \frac{1}{2}\rho (V_2^2 - V_1^2)$ (untuk aliran horizontal ke udara bebas $p_2 = 0$).</p>
-  <h4>Contoh &amp; latihan</h4>
-  <p>Nozel menyempit dari $A_1 = 0{,}01\,\text{m}^2$ ke $A_2 = 0{,}002\,\text{m}^2$ mengalirkan air pada $Q = 0{,}04\,\text{m}^3/\text{s}$ → hasil: $V_1 = 4\,\text{m/s}$, $V_2 = 20\,\text{m/s}$, dan tekanan gage pangkal $p_1 = 0{,}5(1000)(400 - 16) = 192\,\text{kPa}$.</p>
-  <h4>Batas Cakupan</h4>
-  <p>Persamaan Bernoulli mengasumsikan aliran tak-viskos, inkompresibel, dan tanpa kerja poros di antara kedua penampang.</p>
-  <h4>Keterkaitan</h4>
-  <p>Menjadi resep standar perhitungan nozel dan belokan pada Bab 4–5.</p>
-  <h4>Kesalahan umum</h4>
-  <p>Memakai persamaan Bernoulli tanpa memperhitungkan kerugian head mayor/minor pada pipa sangat panjang atau belokan sangat kasar.</p>
-  </details>
-
-  <details>
-  <summary><h3>E. Daftar Periksa Tujuh Langkah Penyelesaian Soal Momentum</h3></summary>
-  <p><strong>Catatan:</strong> Merangkum alur kerja sistematis dari sketsa geometri hingga verifikasi fisik tanda vektor.</p>
-  <p><strong>Brief:</strong></p>
-  <h4>Tujuan</h4>
-  <p>Pembaca dapat mengikuti tujuh langkah baku tanpa melewatkan suku berat, tekanan, atau faktor koreksi.</p>
-  <h4>Poin bahasan</h4>
-  <p>Tujuh langkah tersebut adalah: (1) sketsa & sumbu $xy$, (2) batas CV & CS, (3) FBD gaya permukaan/tubuh, (4) cek asumsi (tunak/inkompresibel/inersial), (5) tulis kontinuitas, (6) tulis Bernoulli/energi bila perlu, (7) pecahkan momentum skalar dan cek arah fisik. Rujukan inti: [S1] (Bab 6), [S2] (Bab 5).</p>
-  <h4>Definisi &amp; notasi</h4>
-  <p>Sumbu referensi positif, daftar asumsi eksplisit, verifikasi dimensi N.</p>
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Uji satuan konsisten: $[\rho Q V] = (\text{kg/m}^3)(\text{m}^3/\text{s})(\text{m/s}) = \text{kg}\cdot\text{m/s}^2 = \text{N}$.</p>
-  <h4>Contoh &amp; latihan</h4>
-  <p>Keran taman memancarkan air $Q = 0{,}0005\,\text{m}^3/\text{s}$ ($\rho = 1000\,\text{kg/m}^3$) pada $V_2 = 12\,\text{m/s}$ ke arah $+x$ → hasil: uji satuan dan tanda memberi $\dot{m}V_2 = 6{,}0\,\text{N}$, sehingga gaya reaksi yang dirasakan tangan adalah $-6{,}0\,\text{N}$ (ke belakang).</p>
-  <h4>Batas Cakupan</h4>
-  <p>Berlaku untuk seluruh soal volume kendali tunak inersial.</p>
-  <h4>Keterkaitan</h4>
-  <p>Menjadi acuan langsung lokakarya hitungan Bab 16.</p>
-  <h4>Kesalahan umum</h4>
-  <p>Langsung memasukkan angka ke rumus akhir tanpa menggambar diagram benda bebas terlebih dahulu.</p>
-  </details>
-
+<summary><h3>C. Persamaan Momentum untuk Aliran Tunak (Steady)</h3></summary>
+<p><strong>Catatan:</strong> Fokus bahasan: Menyederhanakan persamaan RTT pada kondisi tunak dengan penampang aliran seragam satu dimensi.</p>
+<p><strong>Brief:</strong></p>
+<h4>Tujuan</h4><p>Menyederhanakan persamaan RTT pada kondisi tunak dengan penampang aliran seragam satu dimensi.</p>
+<h4>Poin bahasan</h4><p>Saat aliran tunak (<code>∂/∂t = 0</code>), suku integral volume CV lenyap. Seluruh gaya eksternal pada CV seimbang tepat dengan selisih laju aliran momentum keluar dikurangi masuk: <code>ΣF = Σ(ṁ_out V_out) − Σ(ṁ_in V_in)</code>.</p>
+<h4>Definisi &amp; notasi</h4><p><code>ΣF_x = Σ(β ṁ V_x)_out − Σ(β ṁ V_x)_in</code> dengan <code>β</code> faktor koreksi fluks momentum (Munson et al., 2013).</p>
+<h4>Rumus &amp; prosedur</h4><p>1. Verifikasi kondisi tunak. 2. Hitung <code>ṁ = ρ A V</code> pada setiap lubang. 3. Proyeksikan vektor kecepatan ke sumbu <code>x</code> dan <code>y</code> dengan tanda sesuai arah koordinat.</p>
+<h4>Contoh &amp; latihan</h4><p>Air (<code>ṁ = 5 kg/s</code>) masuk mendatar <code>+x</code> dengan <code>V_in = 4 m/s</code> dan keluar tegak lurus <code>+y</code> dengan <code>V_out = 4 m/s</code>: <code>ΣF_x = 0 − 5(4) = −20 N</code>, <code>ΣF_y = 5(4) − 0 = +20 N</code>. Latihan: hitung resultan gaya neto. Jawaban: <code>28,3 N</code>.</p>
+<h4>Batas Cakupan</h4><p>Terbatas pada profil kecepatan rata-rata <code>β ≈ 1</code>; koreksi <code>β</code> dibahas khusus di subbab berikut.</p>
+<h4>Keterkaitan</h4><p>Dasar langsung perhitungan gaya fitting dan belokan Bab 3–4.</p>
+<h4>Kesalahan umum</h4><p>Memasukkan nilai laju <code>|V|</code> tanpa memproyeksikan tanda <code>+</code> atau <code>−</code> terhadap sumbu acuan.</p>
 </details>
-
 <details>
-<summary><h2>Bab 4: Gaya pada Nozel, Pengecilan Pipa (Reducer), dan Diffuser</h2></summary>
-<p><strong>Catatan:</strong> Bab ini menerapkan persamaan momentum pada perubahan penampang lurus guna menghitung gaya tarik atau tekan pada sambungan flens.</p>
-
-  <details>
-  <summary><h3>A. Gaya Aksial pada Nozel Horizontal Menuju Udara Bebas</h3></summary>
-  <p><strong>Catatan:</strong> Menghitung gaya baut penahan nozel selang pemadam atau nozel pencuci industri.</p>
-  <p><strong>Brief:</strong></p>
-  <h4>Tujuan</h4>
-  <p>Pembaca dapat menurunkan dan menghitung gaya aksial bersih pada sambungan flens nozel horizontal.</p>
-  <h4>Poin bahasan</h4>
-  <p>Pada nozel horizontal yang memancarkan air ke atmosfer, terdapat dua gaya yang biasanya berlawanan: dorongan tekanan masuk $p_1 A_1$ (menarik nozel maju) dan perubahan momentum $\dot{m}(V_2 - V_1)$. Resultan akhir selalu menarik nozel berlawanan arah jet. Rujukan inti: [S1] (Sec. 6-4), [S3] (Bab 4).</p>
-  <h4>Definisi &amp; notasi</h4>
-  <p>Tekanan gage inlet $p_1$, luas $A_1, A_2$, kecepatan $V_1, V_2$, gaya tahan flens $F_x$.</p>
-  <h4>Rumus &amp; prosedur</h4>
-  <p>$F_{\text{nozel}\to\text{baut}} = p_1 A_1 - \dot{m}(V_2 - V_1)$ (nilai positif berarti tertarik ke arah pancaran).</p>
-  <h4>Contoh &amp; latihan</h4>
-  <p>Nozel horizontal ($A_1 = 0{,}01\,\text{m}^2$, $A_2 = 0{,}002\,\text{m}^2$, $Q = 0{,}04\,\text{m}^3/\text{s}$, $p_1 = 192\,\text{kPa}$) → hasil: $p_1 A_1 = 1920\,\text{N}$, $\dot{m}(V_2 - V_1) = 40(20-4) = 640\,\text{N}$, gaya tarik baut $1280\,\text{N}$ ke arah aliran (baut memegang nozel ke kiri).</p>
-  <h4>Batas Cakupan</h4>
-  <p>Aliran horizontal sehingga berat fluida tidak masuk sumbu $x$.</p>
-  <h4>Keterkaitan</h4>
-  <p>Dasar perhitungan nozel jet pada turbin Pelton (Bab 13).</p>
-  <h4>Kesalahan umum</h4>
-  <p>Mengira gaya dorong total sama dengan $\dot{m}V_2$ saja tanpa memperhitungkan gaya tekanan pangkal $p_1 A_1$.</p>
-  </details>
-
-  <details>
-  <summary><h3>B. Analisis Pengecil Pipa (Reducer) Bertekanan Tertutup</h3></summary>
-  <p><strong>Catatan:</strong> Menghitung gaya pada *reducer* saat kedua sisi masih terhubung ke pipa bertekanan ($p_2 \gt 0$).</p>
-  <p><strong>Brief:</strong></p>
-  <h4>Tujuan</h4>
-  <p>Pembaca dapat menghitung gaya aksial ketika saluran keluar tidak terbuka ke atmosfer.</p>
-  <h4>Poin bahasan</h4>
-  <p>Berbeda dari nozel bebas, *reducer* tertutup memiliki gaya tekanan balik $-p_2 A_2$ pada sisi keluar yang melawan tekanan masuk $+p_1 A_1$. Rujukan inti: [S2] (Bab 5), [S4] (Sec. 3.4).</p>
-  <h4>Definisi &amp; notasi</h4>
-  <p>Tekanan gage masuk $p_1$ dan keluar $p_2$, luas $A_1, A_2$.</p>
-  <h4>Rumus &amp; prosedur</h4>
-  <p>$F_x = p_1 A_1 - p_2 A_2 - \dot{m}(V_2 - V_1)$ (gaya yang bekerja pada struktur *reducer* ke arah $+x$).</p>
-  <h4>Contoh &amp; latihan</h4>
-  <p>Pipa $A_1 = 0{,}02\,\text{m}^2$ ($p_1 = 250\,\text{kPa}, V_1 = 2\,\text{m/s}$) mengecil ke $A_2 = 0{,}005\,\text{m}^2$ ($V_2 = 8\,\text{m/s}, p_2 = 220\,\text{kPa}$, $\dot{m} = 40\,\text{kg/s}$) → hasil: $F_x = 5000 - 1100 - 40(6) = 3660\,\text{N}$ ke arah $+x$.</p>
-  <h4>Batas Cakupan</h4>
-  <p>Kehilangan gesekan lokal *reducer* diabaikan pada analisis ideal.</p>
-  <h4>Keterkaitan</h4>
-  <p>Berpasangan dengan Bab 4.C untuk ekspansi aliran (*diffuser*).</p>
-  <h4>Kesalahan umum</h4>
-  <p>Menghilangkan suku $-p_2 A_2$ sehingga mengira gaya pada *reducer* sama seperti nozel terbuka.</p>
-  </details>
-
-  <details>
-  <summary><h3>C. Gaya pada Diffuser dan Perlambatan Aliran</h3></summary>
-  <p><strong>Catatan:</strong> Menganalisis kebalikan nozel: pelebaran penampang yang memperlambat kecepatan dan menaikkan tekanan statis.</p>
-  <p><strong>Brief:</strong></p>
-  <h4>Tujuan</h4>
-  <p>Pembaca dapat menghitung gaya pada *diffuser* dan menjelaskan perubahan tanda suku momentum.</p>
-  <h4>Poin bahasan</h4>
-  <p>Pada *diffuser*, $V_2 \lt V_1$ sehingga $\dot{m}(V_2 - V_1)$ bernilai negatif. Perubahan momentum ini justru menambah gaya dorong ke arah depan atau menciptakan beban tekan pada penyangga aksial. Rujukan inti: [S1] (Bab 6), [S3] (Bab 4).</p>
-  <h4>Definisi &amp; notasi</h4>
-  <p>Rasio luas ekspansi $A_2/A_1$, sudut bukaan *diffuser* $\phi$ (umumnya $6^\circ\text{–}10^\circ$ untuk mencegah separasi).</p>
-  <h4>Rumus &amp; prosedur</h4>
-  <p>$F_x = p_1 A_1 - p_2 A_2 + \dot{m}(V_1 - V_2)$.</p>
-  <h4>Contoh &amp; latihan</h4>
-  <p>Ekspansi bertahap ($A_1 = 0{,}005\,\text{m}^2, V_1 = 8\,\text{m/s}, p_1 = 100\,\text{kPa}$) ke $A_2 = 0{,}02\,\text{m}^2$ ($V_2 = 2\,\text{m/s}, p_2 = 130\,\text{kPa}$, $\dot{m} = 40\,\text{kg/s}$) → hasil: $F_x = 500 - 2600 + 40(6) = -1860\,\text{N}$ (terdorong ke arah $-x$, berlawanan aliran).</p>
-  <h4>Batas Cakupan</h4>
-  <p>Tidak memperhitungkan separasi lapisan batas pada sudut bukaan tajam.</p>
-  <h4>Keterkaitan</h4>
-  <p>Berhubungan dengan kerugian ekspansi tiba-tiba (*Borda-Carnot*).</p>
-  <h4>Kesalahan umum</h4>
-  <p>Memasukkan rumus Bernoulli ideal pada *diffuser* bersudut lebar ($\gt 30^\circ$) yang mengalami separasi aliran berat.</p>
-  </details>
-
-  <details>
-  <summary><h3>D. Nozel Vertikal dan Pengaruh Berat Kolom Fluida</h3></summary>
-  <p><strong>Catatan:</strong> Memasukkan gaya gravitasi fluida di dalam tubuh nozel pada sumbu vertikal $y$.</p>
-  <p><strong>Brief:</strong></p>
-  <h4>Tujuan</h4>
-  <p>Pembaca dapat menggabungkan gaya berat $W = \rho g \mathcal{V}$ dan perubahan elevasi $\Delta z$ ke analisis nozel vertikal.</p>
-  <h4>Poin bahasan</h4>
-  <p>Untuk nozel yang menghadap ke atas atau bawah, berat volume fluida di dalam kerucut nozel menambah gaya ke bawah ($-y$), sedangkan persamaan Bernoulli menyertakan perbedaan ketinggian $\rho g (z_2 - z_1)$. Rujukan inti: [S2] (Bab 5), [S4] (Sec. 3.4).</p>
-  <h4>Definisi &amp; notasi</h4>
-  <p>Volume dalam nozel $\mathcal{V}_{\text{noz}}$ ($\text{m}^3$), beda elevasi $z_2 - z_1$ (m).</p>
-  <h4>Rumus &amp; prosedur</h4>
-  <p>$R_y = -p_1 A_1 + W_{\text{fluida}} + \dot{m}(V_2 - V_1)$ (dengan sumbu $+y$ ke atas, arah jet ke atas).</p>
-  <h4>Contoh &amp; latihan</h4>
-  <p>Nozel menghadap ke atas memuat air $\mathcal{V} = 0{,}015\,\text{m}^3$ ($W = 147{,}2\,\text{N}$), $p_1 A_1 = 1000\,\text{N}$, dan $\dot{m}(V_2 - V_1) = 450\,\text{N}$ → hasil: gaya vertikal yang diberikan baut pada CV fluida $R_y = -1000 + 147{,}2 + 450 = -402{,}8\,\text{N}$.</p>
-  <h4>Batas Cakupan</h4>
-  <p>Volume kerucut dihitung dari rumus $\mathcal{V} = \frac{1}{3}\pi h(r_1^2 + r_1 r_2 + r_2^2)$.</p>
-  <h4>Keterkaitan</h4>
-  <p>Memperluas kemampuan Bab 4.A ke tata letak vertikal seperti pancuran atau *fire monitor*.</p>
-  <h4>Kesalahan umum</h4>
-  <p>Mengabaikan berat air di dalam nozel berdiameter besar sehingga perhitungan baut vertikal meleset.</p>
-  </details>
-
-  <details>
-  <summary><h3>E. Efek Gesekan dan Koefisien Kecepatan Nozel ($C_v$)</h3></summary>
-  <p><strong>Catatan:</strong> Menghubungkan kecepatan aktual jet dengan kecepatan ideal akibat rugi gesekan dinding nozel.</p>
-  <p><strong>Brief:</strong></p>
-  <h4>Tujuan</h4>
-  <p>Pembaca dapat mengoreksi kecepatan keluar dan gaya dorong jet menggunakan koefisien kecepatan $C_v$.</p>
-  <h4>Poin bahasan</h4>
-  <p>Pada nozel nyata, rugi viskositas menurunkan kecepatan pancaran menjadi $V_{\text{akt}} = C_v V_{\text{ideal}}$ (tipikal $C_v = 0{,}95\text{–}0{,}99$ untuk nozel halus). Karena fluks momentum sebanding $V^2$, penurunan $3\%$ kecepatan memangkas gaya momentum hampir $6\%$. Rujukan inti: [S1] (Bab 6), [S3] (Bab 4).</p>
-  <h4>Definisi &amp; notasi</h4>
-  <p>Koefisien kecepatan $C_v$, koefisien kontraksi $C_c$, koefisien debit $C_d = C_c C_v$.</p>
-  <h4>Rumus &amp; prosedur</h4>
-  <p>$V_{\text{akt}} = C_v \sqrt{2 p_1 / \rho}$ dan $\dot{M}_{\text{akt}} = C_v^2 \dot{M}_{\text{ideal}}$.</p>
-  <h4>Contoh &amp; latihan</h4>
-  <p>Jika nozel dengan $C_v = 0{,}96$ memiliki fluks momentum ideal $500\,\text{N}$ → hasil: fluks momentum aktual $0{,}96^2 \times 500 = 460{,}8\,\text{N}$ (turun $7{,}8\%$).</p>
-  <h4>Batas Cakupan</h4>
-  <p>Berlaku pada fluida inkompresibel dan tekanan sedang.</p>
-  <h4>Keterkaitan</h4>
-  <p>Dipakai ulang pada analisis efisiensi nozel Pelton Bab 13.B.</p>
-  <h4>Kesalahan umum</h4>
-  <p>Mengira kehilangan $4\%$ kecepatan hanya mengurangi daya dan gaya momentum sebesar $4\%$.</p>
-  </details>
-
+<summary><h3>D. Faktor Koreksi Fluks Momentum (β)</h3></summary>
+<p><strong>Catatan:</strong> Fokus bahasan: Mengoreksi galat penggunaan kecepatan rata-rata ketika profil kecepatan pipa bersifat laminar parabolik atau turbulen.</p>
+<p><strong>Brief:</strong></p>
+<h4>Tujuan</h4><p>Mengoreksi galat penggunaan kecepatan rata-rata ketika profil kecepatan pipa bersifat laminar parabolik atau turbulen.</p>
+<h4>Poin bahasan</h4><p>Karena momentum berbanding lurus dengan <code>V²</code>, integral rata-rata <code>∫ V² dA</code> selalu lebih besar dari <code>V_avg² · A</code>. <strong>Faktor koreksi <code>β</code></strong> menampung selisih tersebut agar persamaan satu dimensi tetap eksak.</p>
+<h4>Definisi &amp; notasi</h4><p><code>β = (1 / A) ∫ (u / V_avg)² dA</code>; nilai baku: <strong><code>β = 4/3 ≈ 1,333</code></strong> (laminar pipa) dan <strong><code>β ≈ 1,01–1,04</code></strong> (turbulen) (Fox et al., 2020).</p>
+<h4>Rumus &amp; prosedur</h4><p>1. Cek rezim aliran menggunakan bilangan Reynolds. 2. Pilih <code>β = 4/3</code> untuk laminar penuh atau <code>β ≈ 1,02</code> untuk turbulen penuh. 3. Kalikan tiap suku <code>ṁ V</code> dengan <code>β</code>.</p>
+<h4>Contoh &amp; latihan</h4><p>Aliran laminar <code>ṁ = 2 kg/s</code>, <code>V_avg = 3 m/s</code>: tanpa koreksi <code>ṁV = 6 N</code>, dengan <code>β = 4/3</code> menjadi <code>(4/3) × 6 = 8 N</code> (galat 25% bila diabaikan). Latihan: hitung galat persen bila profil turbulen <code>β = 1,02</code> diaproksimasi <code>1,0</code>. Jawaban: <code>1,96%</code>.</p>
+<h4>Batas Cakupan</h4><p>Hanya untuk aliran dalam pipa berprofil simetri; perhitungan profil kecepatan detail dibahas di Buku 07.</p>
+<h4>Keterkaitan</h4><p>Melengkapi keakuratan persamaan momentum tunak pada aliran viskos.</p>
+<h4>Kesalahan umum</h4><p>Menggunakan <code>β = 4/3</code> untuk aliran air berkecepatan tinggi di pipa turbulen.</p>
 </details>
-
 <details>
-<summary><h2>Bab 5: Gaya pada Belokan Pipa, Fitting, Tee, dan Blok Jangkar</h2></summary>
-<p><strong>Catatan:</strong> Bab ini memperluas analisis 1D menjadi masalah dua dimensi ($x, y$) pada jaringan pipa industri dan distribusi air.</p>
-
-  <details>
-  <summary><h3>A. Belokan Pipa $90^\circ$ pada Bidang Horizontal</h3></summary>
-  <p><strong>Catatan:</strong> Menghitung kedua komponen gaya reaksi ($R_x, R_y$) serta resultan gaya dan sudut kerjanya.</p>
-  <p><strong>Brief:</strong></p>
-  <h4>Tujuan</h4>
-  <p>Pembaca dapat menghitung besar dan arah gaya jangkar pada belokan siku $90^\circ$ horizontal.</p>
-  <h4>Poin bahasan</h4>
-  <p>Pada belokan $90^\circ$ (masuk $+x$, keluar $+y$), tekanan masuk $p_1 A_1$ dan momentum masuk $\dot{m}V_1$ sama-sama mendorong siku ke kanan ($+x$), sedangkan tekanan keluar $p_2 A_2$ dan reaksi momentum keluar $\dot{m}V_2$ sama-sama mendorong siku ke bawah ($-y$). Rujukan inti: [S1] (Sec. 6-4), [S2] (Bab 5).</p>
-  <h4>Definisi &amp; notasi</h4>
-  <p>Komponen reaksi $R_x, R_y$, magnitudo $R = \sqrt{R_x^2 + R_y^2}$, sudut $\theta_R = \arctan(R_y/R_x)$.</p>
-  <h4>Rumus &amp; prosedur</h4>
-  <p>$R_x = -p_1 A_1 - \dot{m}V_1$ dan $R_y = p_2 A_2 + \dot{m}V_2$ (gaya dinding pada fluida CV).</p>
-  <h4>Contoh &amp; latihan</h4>
-  <p>Belokan $90^\circ$ berdiameter seragam ($A = 0{,}01\,\text{m}^2$, $p_1 = p_2 = 200\,\text{kPa}$, $V_1 = V_2 = 5\,\text{m/s}$, $\dot{m} = 50\,\text{kg/s}$) → hasil: $|R_x| = 2250\,\text{N}$, $|R_y| = 2250\,\text{N}$, gaya pada blok jangkar $R = 3182\,\text{N}$ mengarah $45^\circ$ keluar sudut belokan.</p>
-  <h4>Batas Cakupan</h4>
-  <p>Mengabaikan kehilangan tekanan lokal kecil pada belokan halus.</p>
-  <h4>Keterkaitan</h4>
-  <p>Menjadi pola dasar untuk sudut belokan sembarang di Bab 5.B.</p>
-  <h4>Kesalahan umum</h4>
-  <p>Memasang penyangga beton hanya di satu sisi sumbu pipa dan melupakan resultan diagonal $45^\circ$.</p>
-  </details>
-
-  <details>
-  <summary><h3>B. Belokan Pipa pada Sudut Defleksi Sembarang ($\theta$)</h3></summary>
-  <p><strong>Catatan:</strong> Menurunkan rumus gaya komponen untuk belokan $30^\circ$, $45^\circ$, atau $135^\circ$ yang sering dijumpai di instalasi pipa.</p>
-  <p><strong>Brief:</strong></p>
-  <h4>Tujuan</h4>
-  <p>Pembaca dapat memproyeksikan vektor kecepatan dan gaya tekanan keluar menggunakan $\cos\theta$ dan $\sin\theta$.</p>
-  <h4>Poin bahasan</h4>
-  <p>Bila pipa membelok sebesar sudut $\theta$ dari sumbu $+x$, gaya tekanan keluar $p_2 A_2$ menekan fluida ke arah $(-\cos\theta, -\sin\theta)$, dan fluks momentum keluar berarah $(+\cos\theta, +\sin\theta)$. Rujukan inti: [S2] (Bab 5), [S4] (Sec. 3.4).</p>
-  <h4>Definisi &amp; notasi</h4>
-  <p>Sudut belok total $\theta$ (diukur dari perpanjangan garis sumbu masuk $+x$).</p>
-  <h4>Rumus &amp; prosedur</h4>
-  <p>$R_x = \dot{m}(V_2\cos\theta - V_1) - p_1 A_1 + p_2 A_2\cos\theta$; $R_y = \dot{m}V_2\sin\theta + p_2 A_2\sin\theta$.</p>
-  <h4>Contoh &amp; latihan</h4>
-  <p>Belokan $45^\circ$ berdiameter seragam ($p = 200\,\text{kPa}, A = 0{,}01\,\text{m}^2, \dot{m}V = 250\,\text{N}$) → hasil: $|F_x| = 2250(1 - 0{,}7071) = 659\,\text{N}$ dan $|F_y| = 2250(0{,}7071) = 1591\,\text{N}$, resultan $1722\,\text{N}$.</p>
-  <h4>Batas Cakupan</h4>
-  <p>Sudut diukur konsisten antara vektor masuk dan vektor keluar.</p>
-  <h4>Keterkaitan</h4>
-  <p>Memperlihatkan mengapa belokan kecil ($30^\circ$) menghasilkan beban jangkar jauh lebih ringan dari $90^\circ$ ($1722\,\text{N}$ pada $45^\circ$ vs $3182\,\text{N}$ pada $90^\circ$).</p>
-  <h4>Kesalahan umum</h4>
-  <p>Menggunakan sudut pelengkap ($180^\circ - \theta$) secara tidak konsisten antara suku tekanan dan suku momentum.</p>
-  </details>
-
-  <details>
-  <summary><h3>C. Sambungan Cabang Tee (T-Junction) dan Pembagian Aliran</h3></summary>
-  <p><strong>Catatan:</strong> Menerapkan persamaan momentum ketika satu aliran masuk terbagi menjadi dua saluran keluar berbeda arah.</p>
-  <p><strong>Brief:</strong></p>
-  <h4>Tujuan</h4>
-  <p>Pembaca dapat menghitung gaya jangkar pada sambungan *tee* simetris maupun asimetris.</p>
-  <h4>Poin bahasan</h4>
-  <p>Pada *tee* yang membagi aliran $\dot{m}_1 = \dot{m}_2 + \dot{m}_3$, massa, tekanan statis, dan arah vektor setiap cabang harus dihitung satu per satu pada batas CS yang memotong ketiga flens. Rujukan inti: [S1] (Bab 6), [S3] (Bab 4).</p>
-  <h4>Definisi &amp; notasi</h4>
-  <p>Fraksi bagi debit $x = Q_2/Q_1$, tekanan cabang $p_1, p_2, p_3$.</p>
-  <h4>Rumus &amp; prosedur</h4>
-  <p>$\sum F_x = \dot{m}_2 V_{2x} + \dot{m}_3 V_{3x} - \dot{m}_1 V_{1x}$ dan $\sum F_y = \dot{m}_2 V_{2y} + \dot{m}_3 V_{3y} - \dot{m}_1 V_{1y}$.</p>
-  <h4>Contoh &amp; latihan</h4>
-  <p>Air masuk dari $-x$ ($\dot{m}_1 = 60\,\text{kg/s}, V_1 = 4\,\text{m/s}, p_1 A_1 = 3000\,\text{N}$) terbagi sama rata ke atas ($+y$) dan ke bawah ($-y$) dengan laju keluar $V_2 = V_3 = 4\,\text{m/s}$ → hasil: gaya vertikal saling meniadakan ($R_y = 0$), sedangkan gaya horizontal yang ditahan jangkar adalah $3000 + 240 = 3240\,\text{N}$.</p>
-  <h4>Batas Cakupan</h4>
-  <p>Sambungan *tee* dianggap terletak pada satu bidang datar.</p>
-  <h4>Keterkaitan</h4>
-  <p>Digunakan pada analisis manifold distribusi pendingin mesin dan pompa.</p>
-  <h4>Kesalahan umum</h4>
-  <p>Menganggap gaya cabang selalu saling meniadakan padahal debit pembagiannya tidak simetris.</p>
-  </details>
-
-  <details>
-  <summary><h3>D. Belokan Pipa Miring / Vertikal dan Pengaruh Gravitasi</h3></summary>
-  <p><strong>Catatan:</strong> Menyertakan berat cairan di dalam volume belokan saat pipa berbelok naik atau turun.</p>
-  <p><strong>Brief:</strong></p>
-  <h4>Tujuan</h4>
-  <p>Pembaca dapat menghitung beban vertikal total pada penyangga belokan vertikal besar.</p>
-  <h4>Poin bahasan</h4>
-  <p>Pada pipa induk air berdiameter besar ($\ge 0{,}5\,\text{m}$), berat fluida di dalam *elbow* bisa melebihi komponen momentumnya sendiri sehingga wajib dijumlahkan pada komponen $y$. Rujukan inti: [S2] (Bab 5), [S4] (Bab 3).</p>
-  <h4>Definisi &amp; notasi</h4>
-  <p>Massa fluida $m_f = \rho \mathcal{V}_{\text{elbow}}$, massa pipa logam kosong $m_p$.</p>
-  <h4>Rumus &amp; prosedur</h4>
-  <p>$W_{\text{total}} = (m_f + m_p) g$ ditambahkan pada arah gravitasi $-y$.</p>
-  <h4>Contoh &amp; latihan</h4>
-  <p>Belokan vertikal berdiameter $0{,}6\,\text{m}$ menampung $0{,}35\,\text{m}^3$ air ($W_f = 3434\,\text{N}$) dengan pipa seberat $1200\,\text{N}$ → hasil: beban statis gravitasi saja menyumbang $4634\,\text{N}$ ke bawah pada penopang.</p>
-  <h4>Batas Cakupan</h4>
-  <p>Tidak memperhitungkan beban seismik maupun ekspansi termal pipa.</p>
-  <h4>Keterkaitan</h4>
-  <p>Melengkapi analisis statis untuk merancang pondasi pipa di Bab 5.E.</p>
-  <h4>Kesalahan umum</h4>
-  <p>Lupa memasukkan massa air di dalam *elbow* saat menghitung beban tekan pada *pipe support*.</p>
-  </details>
-
-  <details>
-  <summary><h3>E. Perancangan Dasar Blok Jangkar Beton (Thrust Block) Pipa Tekan</h3></summary>
-  <p><strong>Catatan:</strong> Menerjemahkan resultan gaya fluida menjadi luas bidang tumpu tanah minimum.</p>
-  <p><strong>Brief:</strong></p>
-  <h4>Tujuan</h4>
-  <p>Pembaca dapat menentukan luas penampang blok jangkar beton berdasarkan kapasitas dukung lateral tanah.</p>
-  <h4>Poin bahasan</h4>
-  <p>Gaya hidrostatis dan hidrodinamis pada belokan ditahan oleh blok jangkar beton (*thrust block*). Dengan faktor keamanan $SF$ dan daya dukung lateral tanah yang diizinkan $\sigma_{\text{tanah}}$, luas kontak minimum dapat ditaksir cepat. Rujukan inti: [S1] (Bab 6), [S3] (Bab 4).</p>
-  <h4>Definisi &amp; notasi</h4>
-  <p>Gaya resultan total $R_{\text{total}}$ (N), tegangan dukung tanah izin $\sigma_{\text{tanah}}$ (kPa), faktor keamanan $SF$.</p>
-  <h4>Rumus &amp; prosedur</h4>
-  <p>$A_{\text{kontak,min}} = \frac{SF \cdot R_{\text{total}}}{\sigma_{\text{tanah}}}$.</p>
-  <h4>Contoh &amp; latihan</h4>
-  <p>Resultan gaya belokan $R = 32\,\text{kN}$ ditahan tanah berdaya dukung izin $\sigma_{\text{tanah}} = 50\,\text{kPa}$ dengan $SF = 1{,}5$ → hasil: luas tumpu minimum $A_{\text{kontak,min}} = 48 / 50 = 0{,}96\,\text{m}^2$.</p>
-  <h4>Batas Cakupan</h4>
-  <p>Hitungan geoteknik detail pondasi dalam dan stabilitas geser berada di Bidang Teknik Sipil.</p>
-  <h4>Keterkaitan</h4>
-  <p>Menutup bahasan pipa bertekanan sebelum masuk ke jet bebas di Bab 6.</p>
-  <h4>Kesalahan umum</h4>
-  <p>Mendesain blok jangkar hanya dari tekanan operasi normal dan melupakan lonjakan tekanan uji hidrostatik ($1{,}5\times$).</p>
-  </details>
-
+<summary><h3>E. Klasifikasi Gaya Eksternal pada Permukaan Kendali</h3></summary>
+<p><strong>Catatan:</strong> Fokus bahasan: Mengidentifikasi dengan tepat gaya badan dan gaya permukaan yang muncul pada ruas kiri persamaan momentum.</p>
+<p><strong>Brief:</strong></p>
+<h4>Tujuan</h4><p>Mengidentifikasi dengan tepat gaya badan dan gaya permukaan yang muncul pada ruas kiri persamaan momentum.</p>
+<h4>Poin bahasan</h4><p>Ruas kiri <code>ΣF</code> mencakup <strong>gaya badan</strong> (berat fluida <code>W = m_CV g</code> di dalam CV) dan <strong>gaya permukaan</strong>: gaya tekanan terukur (<code>p_g A</code>) pada bukaan aliran serta gaya reaksi dinding/baut (<code>R_x, R_y</code>).</p>
+<h4>Definisi &amp; notasi</h4><p><code>ΣF = F_tekanan + F_reaksi + W_CV</code>, dengan tekanan atmosfer <code>p_atm</code> dikurangkan di seluruh CS agar saling meniadakan (Cengel &amp; Cimbala, 2018).</p>
+<h4>Rumus &amp; prosedur</h4><p>1. Gunakan tekanan <em>gauge</em> di seluruh penampang potong. 2. Gambar vektor <code>p_g A</code> selalu <strong>menekan masuk</strong> ke dalam CV. 3. Tambahkan berat fluida <code>W</code> bila sumbu vertikal aktif.</p>
+<h4>Contoh &amp; latihan</h4><p>Nozel mendatar memotong udara bebas: <code>p_1,g = 200 kPa</code> pada <code>A_1 = 0,01 m²</code> → gaya tekan masuk <code>F_p1 = 2000 N</code>; di keluaran bebas <code>p_2,g = 0</code> → <code>F_p2 = 0 N</code>. Latihan: hitung <code>F_p1</code> jika <code>p_1,g = 350 kPa</code> dan <code>A_1 = 0,02 m²</code>. Jawaban: <code>7000 N</code>.</p>
+<h4>Batas Cakupan</h4><p>Fokus pada komponen gaya pada fluida; gaya yang bekerja pada struktur adalah lawan tanda (<code>−R</code>).</p>
+<h4>Keterkaitan</h4><p>Mendasari analisis angkur dan baut flensa pada Bab 2–4.</p>
+<h4>Kesalahan umum</h4><p>Memakai tekanan absolut pada bukaan masuk sementara melupakan tekanan atmosfer di luar dinding pipa.</p>
 </details>
-
-<details>
-<summary><h2>Bab 6: Tumbukan Jet (Jet Impingement) pada Pelat Diam</h2></summary>
-<p><strong>Catatan:</strong> Bab ini beralih dari aliran tertutup di dalam pipa ke semburan fluida bebas yang menumbuk pelat atau baling-baling stasioner.</p>
-
-  <details>
-  <summary><h3>A. Jet Normal Menumbuk Pelat Datar Tegak Lurus ($90^\circ$)</h3></summary>
-  <p><strong>Catatan:</strong> Menurunkan rumus klasik gaya tumbuk jet $F = \rho A V^2$ ketika fluida terbuang sejajar permukaan pelat.</p>
-  <p><strong>Brief:</strong></p>
-  <h4>Tujuan</h4>
-  <p>Pembaca dapat menghitung gaya normal jet air atau gas bebas yang mengenai pelat datar diam.</p>
-  <h4>Poin bahasan</h4>
-  <p>Karena seluruh fluida meninggalkan pelat sejajar bidang pelat ($v_{x,\text{out}} = 0$) dan tekanan di seluruh batas bebas adalah $p_g = 0$, gaya yang menahan pelat persis sama dengan fluks momentum jet masuk. Rujukan inti: [S1] (Sec. 6-4), [S2] (Bab 5).</p>
-  <h4>Definisi &amp; notasi</h4>
-  <p>Luas jet $A_j$, kecepatan jet $V_j$, massa jenis $\rho$, gaya normal $F_n$.</p>
-  <h4>Rumus &amp; prosedur</h4>
-  <p>$F_n = \dot{m} V_j = \rho A_j V_j^2$.</p>
-  <h4>Contoh &amp; latihan</h4>
-  <p>Jet air berdiameter $d = 20\,\text{mm}$ ($A_j = 3{,}142\times 10^{-4}\,\text{m}^2$) berkecepatan $V_j = 30\,\text{m/s}$ menumbuk pelat vertikal → hasil: $F_n = 1000 \times 3{,}142\times 10^{-4} \times 900 = 282{,}7\,\text{N}$.</p>
-  <h4>Batas Cakupan</h4>
-  <p>Mengasumsikan pelat cukup lebar agar fluida keluar sejajar pelat tanpa memercik mundur.</p>
-  <h4>Keterkaitan</h4>
-  <p>Menjadi patokan pembanding bagi pelat miring (Bab 6.B) dan mangkuk cekung (Bab 6.C).</p>
-  <h4>Kesalahan umum</h4>
-  <p>Mengira kecepatan keluar ke arah samping harus sama dengan nol padahal laju keluarnya tetap mendekati $V_j$.</p>
-  </details>
-
-  <details>
-  <summary><h3>B. Jet Menumbuk Pelat Datar Miring (Sudut $\theta$)</h3></summary>
-  <p><strong>Catatan:</strong> Menghitung gaya normal terhadap pelat dan pembagian debit ke sisi kiri dan kanan pelat miring.</p>
-  <p><strong>Brief:</strong></p>
-  <h4>Tujuan</h4>
-  <p>Pembaca dapat menentukan gaya normal $F_n = \rho A V^2 \sin\theta$ dan rasio pembagian aliran $Q_1, Q_2$.</p>
-  <h4>Poin bahasan</h4>
-  <p>Dengan memilih sumbu koordinat sejajar ($t$) dan tegak lurus ($n$) permukaan pelat, gesekan permukaan diabaikan sehingga gaya tangensial $F_t = 0$. Persamaan momentum sumbu $t$ memberi pembagian debit yang tidak sama. Rujukan inti: [S2] (Bab 5), [S4] (Sec. 3.4).</p>
-  <h4>Definisi &amp; notasi</h4>
-  <p>Sudut kemiringan pelat $\theta$ terhadap sumbu jet masuk, debit bercabang $Q_1$ dan $Q_2$.</p>
-  <h4>Rumus &amp; prosedur</h4>
-  <p>$F_n = \rho Q V_j \sin\theta$; pembagian debit: $Q_1 = \frac{Q}{2}(1 + \cos\theta)$ dan $Q_2 = \frac{Q}{2}(1 - \cos\theta)$.</p>
-  <h4>Contoh &amp; latihan</h4>
-  <p>Jet $\dot{m} = 9{,}42\,\text{kg/s}$, $V_j = 30\,\text{m/s}$ menumbuk pelat miring $\theta = 60^\circ$ → hasil: $F_n = 282{,}7 \sin 60^\circ = 244{,}9\,\text{N}$, dengan $75\%$ aliran menuju sisi sudut tumpul ($\cos 60^\circ = 0{,}5$).</p>
-  <h4>Batas Cakupan</h4>
-  <p>Asumsi tidak ada gesekan antara fluida dan permukaan pelat serta pengaruh gravitasi diabaikan.</p>
-  <h4>Keterkaitan</h4>
-  <p>Digunakan dalam perancangan pelat pemecah aliran dan deflektor gerbang.</p>
-  <h4>Kesalahan umum</h4>
-  <p>Membagi aliran menjadi $50\%\text{–}50\%$ pada pelat miring sehingga tidak memenuhi keseimbangan momentum tangensial.</p>
-  </details>
-
-  <details>
-  <summary><h3>C. Jet Menumbuk Pelat Cekung atau Mangkuk Setengah Bola ($180^\circ$)</h3></summary>
-  <p><strong>Catatan:</strong> Menunjukkan bagaimana membalik arah aliran sebesar $180^\circ$ menggandakan gaya tumbuk dibanding pelat datar.</p>
-  <p><strong>Brief:</strong></p>
-  <h4>Tujuan</h4>
-  <p>Pembaca dapat membuktikan mengapa $F_x = 2\rho A V^2$ pada pembalikan sempurna tanpa gesekan.</p>
-  <h4>Poin bahasan</h4>
-  <p>Jika kecepatan keluar berbalik penuh ($u_{\text{out}} = -V_j$), perubahan kecepatan total menjadi $V_j - (-V_j) = 2V_j$. Inilah dasar efisiensi tinggi pada mangkuk turbin impuls Pelton. Rujukan inti: [S1] (Sec. 6-4), [S3] (Bab 4).</p>
-  <h4>Definisi &amp; notasi</h4>
-  <p>Sudut defleksi total $\beta$ ($180^\circ$ untuk pembalikan penuh), faktor gesekan permukaan $k$.</p>
-  <h4>Rumus &amp; prosedur</h4>
-  <p>$F_x = \rho Q V_j (1 - k\cos\beta)$ (untuk $\beta = 180^\circ$ dan $k = 1$: $F_x = 2\rho Q V_j$).</p>
-  <h4>Contoh &amp; latihan</h4>
-  <p>Dengan jet yang sama ($\dot{m}V_j = 282{,}7\,\text{N}$), mangkuk setengah bola ideal ($\beta = 180^\circ, k = 1$) → hasil: gaya $F_x = 2 \times 282{,}7 = 565{,}5\,\text{N}$ (lipat dua dari pelat datar).</p>
-  <h4>Batas Cakupan</h4>
-  <p>Pada praktik turbin Pelton, sudut keluar dirancang $160^\circ\text{–}170^\circ$ agar air buangan tidak menabrak mangkuk belakangnya.</p>
-  <h4>Keterkaitan</h4>
-  <p>Landasan langsung bagi Bab 7 (pelat bergerak) dan Bab 13 (roda Pelton).</p>
-  <h4>Kesalahan umum</h4>
-  <p>Menyamakan gaya mangkuk cekung dengan gaya pelat datar karena mengira besar laju $V$ keluar tidak berubah.</p>
-  </details>
-
-  <details>
-  <summary><h3>D. Gaya pada Kerucut Pemecah Aliran Simetris</h3></summary>
-  <p><strong>Catatan:</strong> Menganalisis aliran jet melingkar yang terbelah simetris oleh kerucut berujung lancip.</p>
-  <p><strong>Brief:</strong></p>
-  <h4>Tujuan</h4>
-  <p>Pembaca dapat menghitung gaya aksial ketika jet menyebar pada sudut kerucut setengah $\alpha$.</p>
-  <h4>Poin bahasan</h4>
-  <p>Pada sudut separuh puncak kerucut $\alpha$, komponen aksial kecepatan keluar adalah $V_j\cos\alpha$. Makin besar sudut bukaan $\alpha$, makin kecil komponen keluar sehingga gaya dorong aksial mendekati $\rho Q V_j$ (atau melebihi bila $\alpha \gt 90^\circ$). Rujukan inti: [S2] (Bab 5), [S4] (Bab 3).</p>
-  <h4>Definisi &amp; notasi</h4>
-  <p>Sudut setengah puncak kerucut $\alpha$ terhadap arah aliran masuk.</p>
-  <h4>Rumus &amp; prosedur</h4>
-  <p>$F_x = \rho Q V_j (1 - \cos\alpha)$.</p>
-  <h4>Contoh &amp; latihan</h4>
-  <p>Jet $\dot{m}V_j = 282{,}7\,\text{N}$ mengenai kerucut dengan sudut $\alpha = 45^\circ$ → hasil: $F_x = 282{,}7(1 - 0{,}7071) = 82{,}8\,\text{N}$.</p>
-  <h4>Batas Cakupan</h4>
-  <p>Aliran simetri aksial penuh tanpa gesekan.</p>
-  <h4>Keterkaitan</h4>
-  <p>Banyak digunakan pada alat uji laboratorium *impact of jet* untuk variasi sudut.</p>
-  <h4>Kesalahan umum</h4>
-  <p>Menggunakan fungsi $\sin\alpha$ alih-alih $(1 - \cos\alpha)$.</p>
-  </details>
-
-  <details>
-  <summary><h3>E. Pengaruh Gesekan Permukaan dan Penyebaran Jet di Udara</h3></summary>
-  <p><strong>Catatan:</strong> Mengukur seberapa besar gesekan permukaan sudu dan gaya seret udara memangkas gaya tumbuk teoretis.</p>
-  <p><strong>Brief:</strong></p>
-  <h4>Tujuan</h4>
-  <p>Pembaca dapat menghitung gaya aktual dengan memasukkan faktor perlambatan kecepatan keluar $k = V_{\text{out}}/V_{\text{in}}$.</p>
-  <h4>Poin bahasan</h4>
-  <p>Kekasaran permukaan pelat lengkung dan gesekan internal fluida menurunkan laju keluar $V_2 = k V_1$ (tipikal $k = 0{,}85\text{–}0{,}95$). Selain itu, jarak terbang panjang menyebabkan jet pecah menjadi tetesan dan kehilangan kohesi. Rujukan inti: [S1] (Bab 6), [S3] (Bab 4).</p>
-  <h4>Definisi &amp; notasi</h4>
-  <p>Koefisien gesek kecepatan sudu $k = V_2/V_1 \le 1$.</p>
-  <h4>Rumus &amp; prosedur</h4>
-  <p>$F_x = \rho Q V_1 (1 - k\cos\beta)$ (di mana $\beta = 180^\circ$ untuk pembalik U).</p>
-  <h4>Contoh &amp; latihan</h4>
-  <p>Untuk mangkuk $180^\circ$ dengan $k = 0{,}88$ dan $\dot{m}V_1 = 282{,}7\,\text{N}$ → hasil: $F_x = 282{,}7(1 + 0{,}88) = 531{,}5\,\text{N}$ (turun $6\%$ dari kondisi ideal).</p>
-  <h4>Batas Cakupan</h4>
-  <p>Debit massa jet yang mengenai pelat dianggap tetap sama.</p>
-  <h4>Keterkaitan</h4>
-  <p>Menyiapkan analisis efisiensi mekanis nyata pada turbin impuls Bab 13.</p>
-  <h4>Kesalahan umum</h4>
-  <p>Mengasumsikan $k = 1{,}0$ pada permukaan berkarat atau bertahap tajam.</p>
-  </details>
-
 </details>
-
 <details>
-<summary><h2>Bab 7: Baling-Baling dan Pelat Bergerak (Moving Vanes)</h2></summary>
-<p><strong>Catatan:</strong> Bab ini memindahkan volume kendali ke atas pelat yang bergerak lurus dengan kecepatan konstan $U$ sebagai jembatan menuju mesin turbin.</p>
-
-  <details>
-  <summary><h3>A. Konsep Kecepatan Relatif dan Laju Aliran Massa Efektif</h3></summary>
-  <p><strong>Catatan:</strong> Memperkenalkan transformasi kecepatan relatif $V_r = V_j - U$ saat pelat bergerak menjauhi nozel.</p>
-  <p><strong>Brief:</strong></p>
-  <h4>Tujuan</h4>
-  <p>Pembaca dapat membedakan laju aliran massa yang keluar dari nozel ($\dot{m}_j$) dari massa yang benar-benar menumbuk satu pelat ($\dot{m}_{\text{rel}}$).</p>
-  <h4>Poin bahasan</h4>
-  <p>Bila hanya ada *satu* pelat tunggal yang bergerak menjauhi nozel pada kecepatan $U$, jet harus mengejar pelat tersebut sehingga massa fluida per detik yang menumbuknya berkurang menjadi $\rho A_j (V_j - U)$. Rujukan inti: [S1] (Sec. 6-4), [S2] (Bab 5).</p>
-  <h4>Definisi &amp; notasi</h4>
-  <p>Kecepatan absolut jet $V_j$, kecepatan pelat $U$, kecepatan relatif $V_r = V_j - U$.</p>
-  <h4>Rumus &amp; prosedur</h4>
-  <p>$\dot{m}_{\text{rel}} = \rho A_j (V_j - U)$ untuk satu pelat tunggal.</p>
-  <h4>Contoh &amp; latihan</h4>
-  <p>Jet air ($A_j = 0{,}001\,\text{m}^2$, $V_j = 25\,\text{m/s}$) mengejar satu pelat bergerak $U = 10\,\text{m/s}$ → hasil: $V_r = 15\,\text{m/s}$ dan $\dot{m}_{\text{rel}} = 15\,\text{kg/s}$ (bukan $25\,\text{kg/s}$).</p>
-  <h4>Batas Cakupan</h4>
-  <p>Berlaku untuk $0 \le U \lt V_j$ dalam gerak lurus beraturan.</p>
-  <h4>Keterkaitan</h4>
-  <p>Prasyarat mutlak untuk Bab 7.B dan perbandingan seri sudu Bab 7.C.</p>
-  <h4>Kesalahan umum</h4>
-  <p>Menggunakan $V_j$ langsung pada laju aliran massa tumbukan untuk satu pelat tunggal.</p>
-  </details>
-
-  <details>
-  <summary><h3>B. Gaya pada Satu Pelat Tunggal Bergerak</h3></summary>
-  <p><strong>Catatan:</strong> Menurunkan persamaan gaya dorong sebagai fungsi kuadrat $(V_j - U)^2$.</p>
-  <p><strong>Brief:</strong></p>
-  <h4>Tujuan</h4>
-  <p>Pembaca dapat menghitung gaya dorong dan daya pada satu pelat datar maupun cekung yang bergerak lurus.</p>
-  <h4>Poin bahasan</h4>
-  <p>Karena baik laju massa efektif maupun perubahan kecepatan bergantung pada $V_r = V_j - U$, gaya tumbukan pada satu pelat tunggal sebanding dengan kuadrat kecepatan relatif. Rujukan inti: [S2] (Bab 5), [S3] (Bab 4).</p>
-  <h4>Definisi &amp; notasi</h4>
-  <p>Sudut defleksi relatif $\beta$, faktor gesekan sudu $k$.</p>
-  <h4>Rumus &amp; prosedur</h4>
-  <p>$F_x = \rho A_j (V_j - U)^2 (1 - k\cos\beta)$ dan daya mekanis $P = F_x U$.</p>
-  <h4>Contoh &amp; latihan</h4>
-  <p>Satu pelat cekung $180^\circ$ ideal ($k=1, A_j = 0{,}001\,\text{m}^2, V_j = 25\,\text{m/s}, U = 10\,\text{m/s}$) → hasil: $F_x = 1000(0{,}001)(15)^2(2) = 450\,\text{N}$ dan daya $P = 450 \times 10 = 4{,}5\,\text{kW}$.</p>
-  <h4>Batas Cakupan</h4>
-  <p>Kecepatan pelat $U$ konstan (tidak dipercepat).</p>
-  <h4>Keterkaitan</h4>
-  <p>Menunjukkan efisiensi puncak satu pelat tunggal terjadi di $U = V_j/3$ (Bab 7.D).</p>
-  <h4>Kesalahan umum</h4>
-  <p>Mencoba mencari daya dengan mengalikan gaya pelat diam terhadap kecepatan pelat bergerak.</p>
-  </details>
-
-  <details>
-  <summary><h3>C. Rangkaian Banyak Sudu (Series of Vanes) pada Roda Turbin</h3></summary>
-  <p><strong>Catatan:</strong> Menjelaskan mengapa seluruh massa jet $\dot{m}_j = \rho A_j V_j$ dimanfaatkan bila sudu terpasang rapat berurutan.</p>
-  <p><strong>Brief:</strong></p>
-  <h4>Tujuan</h4>
-  <p>Pembaca dapat membedakan rumus gaya satu pelat tunggal dari rangkaian sudu (*series of vanes*).</p>
-  <h4>Poin bahasan</h4>
-  <p>Pada roda turbin nyata, begitu satu mangkuk bergerak menjauh, mangkuk berikutnya langsung menggantikan posisinya menerima semburan. Oleh sebab itu, laju massa total yang menumbuk sudu per detik tetap penuh $\dot{m}_j = \rho A_j V_j$. Rujukan inti: [S1] (Sec. 6-4), [S4] (Sec. 3.4).</p>
-  <h4>Definisi &amp; notasi</h4>
-  <p>Laju massa nozel penuh $\dot{m}_j = \rho A_j V_j$.</p>
-  <h4>Rumus &amp; prosedur</h4>
-  <p>$F_x = \rho A_j V_j (V_j - U)(1 - k\cos\beta)$ dan daya $P = F_x U$.</p>
-  <h4>Contoh &amp; latihan</h4>
-  <p>Dengan data sama ($A_j = 0{,}001\,\text{m}^2, V_j = 25\,\text{m/s}, U = 10\,\text{m/s}, \beta = 180^\circ, k=1$) pada rangkaian sudu → hasil: $F_x = 25(15)(2) = 750\,\text{N}$ dan daya $P = 7{,}5\,\text{kW}$ (jauh lebih besar dari $4{,}5\,\text{kW}$).</p>
-  <h4>Batas Cakupan</h4>
-  <p>Diasumsikan semua fluida meninggalkan satu sudu sebelum terganggu sudu berikutnya.</p>
-  <h4>Keterkaitan</h4>
-  <p>Merupakan rumus inti penggerak turbin impuls dan Pelton (Bab 11–13).</p>
-  <h4>Kesalahan umum</h4>
-  <p>Menggunakan rumus $(V_j - U)^2$ untuk menghitung turbin beroda banyak sudu.</p>
-  </details>
-
-  <details>
-  <summary><h3>D. Optimasi Rasio Kecepatan ($U/V_j$) untuk Daya dan Efisiensi Maksimum</h3></summary>
-  <p><strong>Catatan:</strong> Menurunkan kondisi puncak efisiensi hidrolik dengan turunan pertama $dP/dU = 0$.</p>
-  <p><strong>Brief:</strong></p>
-  <h4>Tujuan</h4>
-  <p>Pembaca dapat membuktikan bahwa satu pelat tunggal mencapai efisiensi puncak pada $U = V_j/3$, sedangkan rangkaian sudu pada $U = V_j/2$.</p>
-  <h4>Poin bahasan</h4>
-  <p>Pada pelat tunggal, $P \propto U(V_j - U)^2$ maksimum saat $U/V_j = 1/3$ ($\eta_{\max} = 16/27 \approx 59{,}3\%$ untuk $\beta = 180^\circ$). Pada rangkaian sudu ideal, $P \propto U(V_j - U)$ maksimum saat $U/V_j = 1/2$ ($\eta_{\max} = 100\%$ ideal). Rujukan inti: [S2] (Bab 5), [S3] (Bab 10).</p>
-  <h4>Definisi &amp; notasi</h4>
-  <p>Rasio kecepatan keliling $\phi = U/V_j$, efisiensi hidrolik $\eta_h = P / (\frac{1}{2}\dot{m}_j V_j^2)$.</p>
-  <h4>Rumus &amp; prosedur</h4>
-  <p>$\eta_h = 2\phi(1 - \phi)(1 - k\cos\beta)$ (rangkaian sudu).</p>
-  <h4>Contoh &amp; latihan</h4>
-  <p>Untuk rangkaian sudu dengan $\beta = 165^\circ$ dan $k = 0{,}90$ pada optimum $\phi = 0{,}5$ → hasil: $\eta_{h,\max} = 2(0{,}5)(0{,}5)(1 + 0{,}90\times 0{,}9659) = 93{,}5\%$.</p>
-  <h4>Batas Cakupan</h4>
-  <p>Belum mencakup kerugian gesek bantalan, angin (*windage*), dan nozel.</p>
-  <h4>Keterkaitan</h4>
-  <p>Menjadi target desain putaran generator pada PLTMH Pelton Bab 13.</p>
-  <h4>Kesalahan umum</h4>
-  <p>Menyangka daya maksimum tercapai saat kecepatan sudu sama dengan kecepatan jet ($U = V_j$, padahal di sana $F = 0$ dan $P = 0$).</p>
-  </details>
-
-  <details>
-  <summary><h3>E. Segitiga Kecepatan Sederhana pada Sudu Lengkung</h3></summary>
-  <p><strong>Catatan:</strong> Memetakan hubungan vektor $\mathbf{V} = \mathbf{U} + \mathbf{V}_r$ pada sisi masuk dan keluar sudu.</p>
-  <p><strong>Brief:</strong></p>
-  <h4>Tujuan</h4>
-  <p>Pembaca dapat menggambar segitiga kecepatan keluar dan menentukan komponen tangensial absolut $V_{2x}$.</p>
-  <h4>Poin bahasan</h4>
-  <p>Sudu yang hanya bertranslasi menerima jet sejajar, tetapi setelah membelok sejauh $\beta$ relatif terhadap sudu, kecepatan absolut fluida keluar dihitung dari penjumlahan vektor $\mathbf{V}_2 = \mathbf{U} + \mathbf{V}_{r2}$. Rujukan inti: [S1] (Bab 14), [S3] (Bab 10).</p>
-  <h4>Definisi &amp; notasi</h4>
-  <p>Kecepatan absolut $\mathbf{V}_1, \mathbf{V}_2$, kecepatan relatif $\mathbf{V}_{r1}, \mathbf{V}_{r2}$, kecepatan sudu $\mathbf{U}$.</p>
-  <h4>Rumus &amp; prosedur</h4>
-  <p>$V_{2x} = U + V_{r2}\cos\beta$ (untuk sudut $\beta$ diukur dari arah $+x$ gerak sudu).</p>
-  <h4>Contoh &amp; latihan</h4>
-  <p>Pada $U = 12{,}5\,\text{m/s}$, $V_j = 25\,\text{m/s}$, $\beta = 180^\circ$, $k = 1$ → hasil: $V_{r2} = 12{,}5\,\text{m/s}$ ke kiri sehingga kecepatan absolut keluar $V_{2x} = 12{,}5 - 12{,}5 = 0\,\text{m/s}$ (seluruh energi kinetik berpindah ke sudu).</p>
-  <h4>Batas Cakupan</h4>
-  <p>Aliran masuk dan keluar dianggap terletak pada satu garis edar jari-jari tetap.</p>
-  <h4>Keterkaitan</h4>
-  <p>Menjadi fondasi analisis sudu turbin impuls di Bab 11–13.</p>
-  <h4>Kesalahan umum</h4>
-  <p>Mencampur vektor relatif dan absolut dalam satu rumus torsi tanpa menguraikannya terlebih dahulu.</p>
-  </details>
-
+<summary><h2>Bab 2: Aliran Lurus dan Gaya pada Reduser serta Ekspansi</h2></summary>
+<p><strong>Catatan:</strong> Bab ini menerapkan persamaan momentum satu dimensi untuk menghitung gaya aksial pada pipa lurus, penyempitan (reduser), dan pelebaran mendadak.</p>
+<details>
+<summary><h3>A. Gaya Aksial pada Pipa Lurus Horisontal</h3></summary>
+<p><strong>Catatan:</strong> Fokus bahasan: Menghitung gaya gesek dinding yang menahan tekanan jatuh di sepanjang pipa lurus berpenampang konstan.</p>
+<p><strong>Brief:</strong></p>
+<h4>Tujuan</h4><p>Menghitung gaya gesek dinding yang menahan tekanan jatuh di sepanjang pipa lurus berpenampang konstan.</p>
+<h4>Poin bahasan</h4><p>Pada pipa lurus berdiameter tetap (<code>V_1 = V_2</code>), perubahan momentum bernilai nol. Akibatnya, penurunan tekanan akibat gesekan sepanjang pipa <code>L</code> tepat diimbangi oleh gaya geser dinding terhadap fluida.</p>
+<h4>Definisi &amp; notasi</h4><p><code>(p_1 − p_2) A = τ_w · π D L</code> (White, 2016).</p>
+<h4>Rumus &amp; prosedur</h4><p>1. Tetapkan CV di dalam dinding pipa sepanjang <code>L</code>. 2. Karena <code>V_1 = V_2</code>, set <code>ΣF_x = 0</code>. 3. Selesaikan gaya dinding <code>F_dinding = (p_1 − p_2) A</code>.</p>
+<h4>Contoh &amp; latihan</h4><p>Pipa <code>D = 0,1 m</code> (<code>A = 0,007854 m²</code>), <code>L = 10 m</code>, <code>Δp = 50 kPa</code>: gaya geser total <code>F_geser = 50000 × 0,007854 = 392,7 N</code>, sehingga <code>τ_w = 392,7 / (π × 0,1 × 10) = 125 Pa</code>. Latihan: hitung <code>τ_w</code> bila <code>Δp = 20 kPa</code>. Jawaban: <code>50 Pa</code>.</p>
+<h4>Batas Cakupan</h4><p>Khusus pipa berdiameter tetap; perubahan diameter dibahas di subbab berikutnya.</p>
+<h4>Keterkaitan</h4><p>Jembatan awal menuju faktor gesekan Darcy pada Buku 07.</p>
+<h4>Kesalahan umum</h4><p>Menambahkan gaya tekanan keluar mengarah ke kanan padahal tekanan selalu menekan masuk ke CV.</p>
 </details>
-
 <details>
-<summary><h2>Bab 8: Gaya Fluida pada Penggerak, Pancuran, dan Struktur Umum</h2></summary>
-<p><strong>Catatan:</strong> Bab ini mengaplikasikan teorema momentum pada berbagai konfigurasi praktis non-turbin seperti selang pemadam, katup, dan deflektor pintu air.</p>
-
-  <details>
-  <summary><h3>A. Gaya Reaksi pada Nozel Selang Pemadam Kebakaran</h3></summary>
-  <p><strong>Catatan:</strong> Menghitung beban fisik yang harus ditahan petugas pemadam saat mengoperasikan monitor air bertekanan tinggi.</p>
-  <p><strong>Brief:</strong></p>
-  <h4>Tujuan</h4>
-  <p>Pembaca dapat menaksir gaya tolak balik (*kickback force*) nozel selang pemadam dengan akurat.</p>
-  <h4>Poin bahasan</h4>
-  <p>Gaya reaksi pada tangan petugas pemadam adalah resultan tekanan pangkal nozel dan percepatan jet. Untuk debit besar ($\ge 1000\,\text{L/min}$), gaya ini melampaui kemampuan berdiri satu orang tanpa dudukan. Rujukan inti: [S1] (Sec. 6-4), [S2] (Bab 5).</p>
-  <h4>Definisi &amp; notasi</h4>
-  <p>Debit selang $Q$ (L/min atau $\text{m}^3/\text{s}$), diameter ujung nozel $d_2$, tekanan kerja $p_1$.</p>
-  <h4>Rumus &amp; prosedur</h4>
-  <p>$F_{\text{reaksi}} = \dot{m}V_2$ (pendekatan cepat untuk $A_1 \gg A_2$ dan nozel terbuka) atau lengkap $p_1 A_1 - \dot{m}(V_2 - V_1)$.</p>
-  <h4>Contoh &amp; latihan</h4>
-  <p>Selang $d_1 = 75\,\text{mm}$ ke nozel $d_2 = 25\,\text{mm}$ menyemprotkan $Q = 0{,}015\,\text{m}^3/\text{s}$ ($900\,\text{L/min}$) → hasil: $V_1 = 3{,}40\,\text{m/s}$, $V_2 = 30{,}56\,\text{m/s}$, $p_1 = 461\,\text{kPa}$, gaya tarik baut pada flens nozel $2037 - 407 = 1630\,\text{N}$, sedangkan gaya tolak balik netto yang dirasakan petugas pada selang lurus adalah $\dot{m}V_2 = 458\,\text{N}$.</p>
-  <h4>Batas Cakupan</h4>
-  <p>Memfokuskan pada analisis gaya aksial horizontal, belum mencakup getaran selang.</p>
-  <h4>Keterkaitan</h4>
-  <p>Contoh langsung perbedaan gaya pada flens vs gaya total pada sistem selang lentur.</p>
-  <h4>Kesalahan umum</h4>
-  <p>Menyamakan gaya tarik baut flens nozel ($1630\,\text{N}$) dengan gaya dorong ke belakang yang dirasakan petugas ($458\,\text{N}$).</p>
-  </details>
-
-  <details>
-  <summary><h3>B. Gaya pada Katup Pintu (Sluice Gate) pada Saluran Terbuka</h3></summary>
-  <p><strong>Catatan:</strong> Menentukan gaya hidrostatis sekaligus hidrodinamis pada pintu air penahan kanal.</p>
-  <p><strong>Brief:</strong></p>
-  <h4>Tujuan</h4>
-  <p>Pembaca dapat menghitung gaya bersih pada pintu air menggunakan kedalaman $y_1, y_2$ dan debit per satuan lebar $q$.</p>
-  <h4>Poin bahasan</h4>
-  <p>Pada saluran terbuka persegi selebar $b$, gaya tekanan di kedua sisi bersifat hidrostatis ($\frac{1}{2}\rho g y^2 b$), sehingga gaya total pada pintu air didapat dari selisih gaya hidrostatis dan fluks momentum. Rujukan inti: [S2] (Bab 5), [S4] (Bab 10).</p>
-  <h4>Definisi &amp; notasi</h4>
-  <p>Kedalaman hulu $y_1$, kedalaman hilir $y_2$, debit per lebar $q = Q/b$ ($\text{m}^2/\text{s}$).</p>
-  <h4>Rumus &amp; prosedur</h4>
-  <p>$F_{\text{pintu}} = \frac{1}{2}\rho g b (y_1^2 - y_2^2) - \rho q b (V_2 - V_1)$.</p>
-  <h4>Contoh &amp; latihan</h4>
-  <p>Kanal selebar $b = 2\,\text{m}$ memiliki $y_1 = 1{,}5\,\text{m}$, $y_2 = 0{,}3\,\text{m}$, dan debit $Q = 3\,\text{m}^3/\text{s}$ ($V_1 = 1\,\text{m/s}, V_2 = 5\,\text{m/s}$) → hasil: gaya hidrostatis bersih $21{,}19\,\text{kN}$ dikurangi momentum $12{,}0\,\text{kN} = 9{,}19\,\text{kN}$.</p>
-  <h4>Batas Cakupan</h4>
-  <p>Distribusi tekanan hidrostatis diasumsikan berlaku di penampang 1 dan 2 (aliran lurus).</p>
-  <h4>Keterkaitan</h4>
-  <p>Menghubungkan mekanika fluida pipa ke aplikasi hidrolika pintu air dasar.</p>
-  <h4>Kesalahan umum</h4>
-  <p>Menghitung gaya pintu air semata-mata dengan rumus hidrostatis bendungan tertutup padahal air mengalir deras di bawahnya.</p>
-  </details>
-
-  <details>
-  <summary><h3>C. Pelat Deflektor Aliran pada Uji Mesin dan Saluran Pembuangan</h3></summary>
-  <p><strong>Catatan:</strong> Menganalisis penggunaan pelat pengarah untuk membelokkan semburan air atau gas panas ke kolam peredam.</p>
-  <p><strong>Brief:</strong></p>
-  <h4>Tujuan</h4>
-  <p>Pembaca dapat menentukan beban tumpuan horizontal dan vertikal pada pelat deflektor uji mesin.</p>
-  <h4>Poin bahasan</h4>
-  <p>Pelat deflektor dipakai untuk membelokkan semburan uji mesin jet, pompa besar, atau pembuangan darurat agar tidak mengikis dinding atau peralatan sekitar. Rujukan inti: [S1] (Bab 6), [S3] (Bab 4).</p>
-  <h4>Definisi &amp; notasi</h4>
-  <p>Sudut belok deflektor $\theta$, faktor pengurangan kecepatan $k$.</p>
-  <h4>Rumus &amp; prosedur</h4>
-  <p>$F_x = \dot{m}V_1(1 - k\cos\theta)$ dan $F_y = -\dot{m}V_1 k\sin\theta$.</p>
-  <h4>Contoh &amp; latihan</h4>
-  <p>Deflektor membelokkan semburan $\dot{m} = 50\,\text{kg/s}$, $V_1 = 40\,\text{m/s}$ ke sudut $\theta = 120^\circ$ ke atas ($k = 0{,}90$) → hasil: gaya pada deflektor $F_x = 2000(1 + 0{,}45) = 2900\,\text{N}$ ke kanan dan beban tekan ke bawah $F_y = 2000(0{,}90)(0{,}866) = 1559\,\text{N}$.</p>
-  <h4>Batas Cakupan</h4>
-  <p>Untuk gas berkecepatan tinggi, efek kompresibilitas udara harus ditambahkan (di luar subbab ini).</p>
-  <h4>Keterkaitan</h4>
-  <p>Berhubungan dengan desain pelat deflektor pengaman kecepatan lebih (*jet deflector*) di turbin Pelton (Bab 13.D).</p>
-  <h4>Kesalahan umum</h4>
-  <p>Mengabaikan komponen gaya tekan ke bawah yang mencoba menjungkirkan rangka penyangga deflektor.</p>
-  </details>
-
-  <details>
-  <summary><h3>D. Gaya pada Alat Penyemprot Putar (Rotary Sprinkler)</h3></summary>
-  <p><strong>Catatan:</strong> Menghitung torsi dan kecepatan putar tanpa beban pada lengan penyiram putar menggunakan momen momentum.</p>
-  <p><strong>Brief:</strong></p>
-  <h4>Tujuan</h4>
-  <p>Pembaca dapat memodelkan kecepatan sudut keseimbangan saat torsi reaksi air sama dengan torsi gesek poros.</p>
-  <h4>Poin bahasan</h4>
-  <p>Semprotan keluar dari dua ujung lengan bersudut tangensial menciptakan torsi dorong. Kecepatan sudut $\omega$ akan terus meningkat hingga kecepatan relatif keluar mengecil sehingga torsi reaksi sama dengan gesekan bantalan. Rujukan inti: [S1] (Sec. 6-6), [S2] (Bab 5).</p>
-  <h4>Definisi &amp; notasi</h4>
-  <p>Jari-jari lengan $R$ (m), kecepatan keluar relatif $V_r$, kecepatan sudut $\omega$ (rad/s), torsi gesek $T_f$.</p>
-  <h4>Rumus &amp; prosedur</h4>
-  <p>$T_{\text{reaksi}} = \dot{m} R (V_r - \omega R)$ (untuk aliran tangensial murni keluar berlawanan arah putar).</p>
-  <h4>Contoh &amp; latihan</h4>
-  <p>Penyiram dua lengan ($R = 0{,}25\,\text{m}$, total $\dot{m} = 1{,}0\,\text{kg/s}$, $V_r = 10\,\text{m/s}$) menghadapi gesekan $T_f = 0{,}5\,\text{N}\cdot\text{m}$ → hasil: $1{,}0(0{,}25)(10 - 0{,}25\omega) = 0{,}5 \implies \omega = 32\,\text{rad/s}$ ($306\,\text{rpm}$).</p>
-  <h4>Batas Cakupan</h4>
-  <p>Aliran masuk di poros tepat pada $r = 0$ sehingga momentum sudut masuk nol.</p>
-  <h4>Keterkaitan</h4>
-  <p>Jembatan konseptual langsung menuju persamaan torsi turbin Euler (Bab 11).</p>
-  <h4>Kesalahan umum</h4>
-  <p>Menggunakan kecepatan keluar relatif $V_r$ saja tanpa mengurangi kecepatan keliling ujung lengan $\omega R$.</p>
-  </details>
-
-  <details>
-  <summary><h3>E. Gaya pada Pelat Berlubang dan Kisi Penahan (*Screen/Grid*)</h3></summary>
-  <p><strong>Catatan:</strong> Menghitung gaya hambat bersih akibat penurunan tekanan dan rugi gesekan melewati saringan pipa.</p>
-  <p><strong>Brief:</strong></p>
-  <h4>Tujuan</h4>
-  <p>Pembaca dapat menghubungkan koefisien rugi minor $K_L$ kisi dengan gaya aksial pada rangka penyangga.</p>
-  <h4>Poin bahasan</h4>
-  <p>Untuk pipa berpenampang tetap ($V_1 = V_2$), suku perubahan momentum bernilai nol; seluruh gaya fluida pada kisi semata-mata berasal dari selisih tekanan statis $\Delta p \cdot A$. Rujukan inti: [S1] (Bab 6), [S4] (Sec. 3.4).</p>
-  <h4>Definisi &amp; notasi</h4>
-  <p>Koefisien rugi tekanan kisi $K_L$, luas penampang pipa $A$, kecepatan rata-rata $V$.</p>
-  <h4>Rumus &amp; prosedur</h4>
-  <p>$\Delta p = K_L \frac{1}{2}\rho V^2$ dan $F_{\text{kisi}} = \Delta p \cdot A$.</p>
-  <h4>Contoh &amp; latihan</h4>
-  <p>Kisi saringan ($K_L = 2{,}4$) dalam pipa udara ($\rho = 1{,}2\,\text{kg/m}^3$, $A = 0{,}5\,\text{m}^2$, $V = 15\,\text{m/s}$) → hasil: $\Delta p = 324\,\text{Pa}$ dan gaya dorong pada rangka kisi $F = 162\,\text{N}$.</p>
-  <h4>Batas Cakupan</h4>
-  <p>Diameter pipa sebelum dan sesudah kisi sama sehingga tidak ada perubahan kecepatan rata-rata.</p>
-  <h4>Keterkaitan</h4>
-  <p>Relevan untuk penyaring udara dan *strainer* sistem perpipaan.</p>
-  <h4>Kesalahan umum</h4>
-  <p>Mengira tidak ada gaya pada saringan ketika penampang pipa tetap dan $V_1 = V_2$.</p>
-  </details>
-
-  <details>
-  <summary><h3>F. Beban Gaya pada Katup Penutup (*Butterfly/Gate Valve*)</h3></summary>
-  <p><strong>Catatan:</strong> Menghitung gaya aksial maksimum saat katup tertutup penuh maupun terbuka sebagian.</p>
-  <p><strong>Brief:</strong></p>
-  <h4>Tujuan</h4>
-  <p>Pembaca dapat membandingkan gaya statis tertutup penuh ($p_{\text{stat}} A$) terhadap gaya dinamis katup terbuka separuh.</p>
-  <h4>Poin bahasan</h4>
-  <p>Pada katup tertutup penuh ($V = 0$), tidak ada momentum tetapi tekanan statis hulu mendorong cakram penuh ke arah hilir. Pada bukaan sebagian, rugi tekanan tinggi menghasilkan gaya besar sekaligus risiko kavitasi. Rujukan inti: [S2] (Bab 5), [S3] (Bab 4).</p>
-  <h4>Definisi &amp; notasi</h4>
-  <p>Tekanan hulu $p_1$, tekanan hilir $p_2$, luas penampang pipa $A$.</p>
-  <h4>Rumus &amp; prosedur</h4>
-  <p>$F_{\text{katup}} = (p_1 - p_2) A$ (untuk diameter pipa hulu dan hilir sama).</p>
-  <h4>Contoh &amp; latihan</h4>
-  <p>Katup gerbang DN200 ($A = 0{,}0314\,\text{m}^2$) tertutup penuh dengan $p_1 = 800\,\text{kPa}$ dan hilir kosong ($p_2 = 0$) → hasil: gaya dorong pada pelat katup $F = 25{,}1\,\text{kN}$.</p>
-  <h4>Batas Cakupan</h4>
-  <p>Tidak mencakup analisis torsi batang katup kupu-kupu hidrodinamis.</p>
-  <h4>Keterkaitan</h4>
-  <p>Berhubungan erat dengan perancangan *pipe support* di dekat katup isolasi.</p>
-  <h4>Kesalahan umum</h4>
-  <p>Menghitung kekuatan dudukan katup hanya berdasarkan berat logamnya sendiri.</p>
-  </details>
-
+<summary><h3>B. Gaya pada Reduser Pipa Konvergen</h3></summary>
+<p><strong>Catatan:</strong> Fokus bahasan: Menentukan gaya tarik atau tekan pada baut flensa penghubung ketika diameter pipa mengecil dari <code>D_1</code> ke <code>D_2</code>.</p>
+<p><strong>Brief:</strong></p>
+<h4>Tujuan</h4><p>Menentukan gaya tarik atau tekan pada baut flensa penghubung ketika diameter pipa mengecil dari <code>D_1</code> ke <code>D_2</code>.</p>
+<h4>Poin bahasan</h4><p>Pada reduser, kecepatan naik (<code>V_2 &gt; V_1</code>) sehingga suku fluks momentum positif dan tekanan statis turun (Bernoulli). Gaya angkur <code>R_x</code> diperlukan agar sambungan flensa tidak terlepas.</p>
+<h4>Definisi &amp; notasi</h4><p><code>p_1 A_1 − p_2 A_2 + R_x = ṁ(V_2 − V_1)</code> (Munson et al., 2013).</p>
+<h4>Rumus &amp; prosedur</h4><p>1. Cari <code>V_1, V_2</code> dari kontinuitas <code>Q = A_1 V_1 = A_2 V_2</code>. 2. Hitung <code>p_2</code> lewat persamaan Bernoulli bila belum diketahui. 3. Selesaikan <code>R_x</code> (gaya fluida oleh reduser); gaya pada reduser = <code>−R_x</code>.</p>
+<h4>Contoh &amp; latihan</h4><p>Air <code>Q = 0,05 m³/s</code> masuk <code>A_1 = 0,02 m²</code> (<code>V_1 = 2,5 m/s</code>, <code>p_1 = 150 kPa</code>) ke <code>A_2 = 0,01 m²</code> (<code>V_2 = 5 m/s</code>, <code>p_2 = 140,6 kPa</code>): <code>R_x = 50(5 − 2,5) − (3000 − 1406) = −1469 N</code> (ke kiri pada fluida; fluida mendorong reduser <strong><code>+1469 N</code> ke kanan</strong>). Latihan: hitung gaya bila <code>Q = 0</code> statis. Jawaban: <code>1500 N</code> ke kanan (asumsi <code>p_1 = p_2 = 150 kPa</code>).</p>
+<h4>Batas Cakupan</h4><p>Mengabaikan gesekan lokal minor pada dinding kerucut pendek.</p>
+<h4>Keterkaitan</h4><p>Diperluas untuk nozel yang membuang ke atmosfer pada Bab 3.</p>
+<h4>Kesalahan umum</h4><p>Salah menafsirkan arah <code>R_x</code>: gaya pada fluida selalu berlawanan dengan gaya pada sambungan pipa.</p>
 </details>
-
 <details>
-<summary><h2>Bab 9: Volume Kendali Tak-Tunak dan Berakselerasi (Pengantar)</h2></summary>
-<p><strong>Catatan:</strong> Bab ini membuka pemahaman ketika massa di dalam CV berubah terhadap waktu atau ketika kerangka acuan bergerak dengan percepatan.</p>
-
-  <details>
-  <summary><h3>A. Pengisian Tangki oleh Jet Fluida: Efek Suku Tak-Tunak</h3></summary>
-  <p><strong>Catatan:</strong> Menghitung gaya tambahan pada timbangan saat air jatuh dan terakumulasi di dalam tangki.</p>
-  <p><strong>Brief:</strong></p>
-  <h4>Tujuan</h4>
-  <p>Pembaca dapat menghitung pembacaan neraca timbangan sebagai jumlah berat air tertampung plus fluks momentum jet.</p>
-  <h4>Poin bahasan</h4>
-  <p>Saat jet jatuh vertikal ke tangki yang sedang terisi, air di dalam tangki memiliki kecepatan vertikal mendekati nol sehingga gaya timbangan adalah berat tangki + berat air saat itu + gaya tumbuk $\dot{m}V_j$. Rujukan inti: [S1] (Sec. 6-4), [S2] (Bab 5).</p>
-  <h4>Definisi &amp; notasi</h4>
-  <p>Massa tangki $m_t$, massa air $m_a(t) = \dot{m}t$, kecepatan jet menumbuk permukaan $V_j$.</p>
-  <h4>Rumus &amp; prosedur</h4>
-  <p>$F_{\text{timbang}}(t) = m_t g + \dot{m} g t + \dot{m} V_j$.</p>
-  <h4>Contoh &amp; latihan</h4>
-  <p>Tangki $20\,\text{kg}$ diisi air $\dot{m} = 5\,\text{kg/s}$ dengan $V_j = 8\,\text{m/s}$ tepat pada detik ke-$t = 10\,\text{s}$ → hasil: $F = (20 + 50)(9{,}81) + 5(8) = 686{,}7 + 40 = 726{,}7\,\text{N}$.</p>
-  <h4>Batas Cakupan</h4>
-  <p>Tinggi jatuh jet dianggap tetap (pengaruh kenaikan permukaan air kecil).</p>
-  <h4>Keterkaitan</h4>
-  <p>Menghubungkan suku $\partial/\partial t$ RTT (Bab 2.B) ke fenomena nyata.</p>
-  <h4>Kesalahan umum</h4>
-  <p>Melupakan tambahan gaya momentum $\dot{m}V_j$ saat menimbang bahan curah atau cairan berkecepatan tinggi.</p>
-  </details>
-
-  <details>
-  <summary><h3>B. Perubahan Momentum Saat Katup Ditutup Cepat (*Water Hammer* Sekilas)</h3></summary>
-  <p><strong>Catatan:</strong> Memberi intuisi momentum tentang lonjakan tekanan akibat perlambatan mendadak kolom air di dalam pipa.</p>
-  <p><strong>Brief:</strong></p>
-  <h4>Tujuan</h4>
-  <p>Pembaca dapat menaksir lonjakan tekanan awal $\Delta p = \rho c V$ untuk penutupan katup seketika.</p>
-  <h4>Poin bahasan</h4>
-  <p>Ketika aliran berkecepatan $V$ dihentikan seketika dalam pipa sepanjang $L$, momentum fluida berubah menjadi gelombang tekanan yang merambat dengan kecepatan suara efektif $c$ di dalam air-pipa (*Joukowsky*). Rujukan inti: [S2] (Bab 5), [S4] (Bab 9).</p>
-  <h4>Definisi &amp; notasi</h4>
-  <p>Kecepatan gelombang tekanan $c$ (m/s, tipikal $1000\text{–}1400\,\text{m/s}$ untuk air dalam pipa baja), waktu tutup kritis $t_c = 2L/c$.</p>
-  <h4>Rumus &amp; prosedur</h4>
-  <p>$\Delta p_{\max} = \rho c V$ (bila waktu tutup $t \le 2L/c$).</p>
-  <h4>Contoh &amp; latihan</h4>
-  <p>Aliran air $V = 2\,\text{m/s}$ dalam pipa baja ($c = 1200\,\text{m/s}$) ditutup lebih cepat dari $2L/c$ → hasil: lonjakan tekanan mencapai $\Delta p = 1000 \times 1200 \times 2 = 2{,}4\,\text{MPa}$ ($24\,\text{bar}$).</p>
-  <h4>Batas Cakupan</h4>
-  <p>Pengantar fenomena momentum; analisis transien gelombang penuh dan *surge tank* dibahas di buku perpipaan khusus.</p>
-  <h4>Keterkaitan</h4>
-  <p>Menjelaskan bahaya praktis penutupan katup seperempat putaran secara kasar.</p>
-  <h4>Kesalahan umum</h4>
-  <p>Mengira lonjakan tekanan hanya bergantung pada tekanan statis awal tanpa memperhitungkan kecepatan aliran $V$.</p>
-  </details>
-
-  <details>
-  <summary><h3>C. Persamaan Momentum pada Volume Kendali Berakselerasi Lurus</h3></summary>
-  <p><strong>Catatan:</strong> Menambahkan suku gaya semu (inersia) $-\int \rho \mathbf{a}_{\text{CV}}\,d\mathcal{V}$ ketika CV ikut dipercepat.</p>
-  <p><strong>Brief:</strong></p>
-  <h4>Tujuan</h4>
-  <p>Pembaca dapat menghitung percepatan kereta/kendaraan pendorong berbahan bakar jet atau air.</p>
-  <h4>Poin bahasan</h4>
-  <p>Untuk CV non-inersial yang berakselerasi lurus dengan $\mathbf{a}_{\text{CV}}$, hukum Newton kedua harus menyertakan gaya inersia tambahan $m_{\text{CV}} \mathbf{a}_{\text{CV}}$ di sisi kanan persamaan momentum. Rujukan inti: [S1] (Sec. 6-5), [S3] (Sec. 4.5).</p>
-  <h4>Definisi &amp; notasi</h4>
-  <p>Massa sesaat CV $m_{\text{CV}}(t)$, percepatan CV $\mathbf{a}_{\text{CV}}$, kecepatan relatif keluar $\mathbf{V}_{r,\text{out}}$.</p>
-  <h4>Rumus &amp; prosedur</h4>
-  <p>$\sum \mathbf{F}_{\text{luar}} - m_{\text{CV}}\mathbf{a}_{\text{CV}} = \frac{\partial}{\partial t}\int_{\text{CV}} \rho \mathbf{V}_r\,d\mathcal{V} + \sum_{\text{out}} \dot{m}\mathbf{V}_r - \sum_{\text{in}} \dot{m}\mathbf{V}_r$.</p>
-  <h4>Contoh &amp; latihan</h4>
-  <p>Kereta beroda bermassa total $m = 500\,\text{kg}$ disemprot air dari belakang $\dot{m} = 10\,\text{kg/s}$, $V_r = 30\,\text{m/s}$ tanpa gesekan roda → hasil: percepatan awal $a = \dot{m}V_r / m = 300 / 500 = 0{,}60\,\text{m/s}^2$.</p>
-  <h4>Batas Cakupan</h4>
-  <p>Dibatasi pada percepatan translasi lurus tanpa rotasi kerangka.</p>
-  <h4>Keterkaitan</h4>
-  <p>Menyiapkan langsung derivasi dasar gaya dorong roket di Bab 10.</p>
-  <h4>Kesalahan umum</h4>
-  <p>Mencampur kecepatan absolut jet di tanah dengan kecepatan relatif terhadap kendaraan yang sedang melaju.</p>
-  </details>
-
-  <details>
-  <summary><h3>D. Gaya Tahan Udara dan Gaya Gesek Selama Akselerasi Kereta Jet</h3></summary>
-  <p><strong>Catatan:</strong> Memasukkan gaya hambat aerodinamis $F_D$ dan gesek gelinding ke persamaan gerak berbasis momentum.</p>
-  <p><strong>Brief:</strong></p>
-  <h4>Tujuan</h4>
-  <p>Pembaca dapat menentukan kecepatan terminal ketika gaya dorong jet setara dengan jumlah hambatan luar.</p>
-  <h4>Poin bahasan</h4>
-  <p>Pada kendaraan uji air atau kereta jet, makin tinggi kecepatan $U$, makin besar gaya hambat $F_D = \frac{1}{2}\rho C_D A U^2$ dan makin kecil gaya efektif jika menangkap fluida dari lingkungan sekitar. Rujukan inti: [S1] (Sec. 6-5), [S3] (Bab 4).</p>
-  <h4>Definisi &amp; notasi</h4>
-  <p>Gaya hambat $F_D$, gesekan roda $F_f$, gaya dorong jet $F_T$.</p>
-  <h4>Rumus &amp; prosedur</h4>
-  <p>$m\frac{dU}{dt} = F_T - F_D - F_f$ (pada kondisi terminal $dU/dt = 0 \implies F_T = F_D + F_f$).</p>
-  <h4>Contoh &amp; latihan</h4>
-  <p>Jika kereta jet memiliki dorong konstan $F_T = 400\,\text{N}$ dan gesekan tetap $F_f = 40\,\text{N}$, maka gaya hambat aerodinamis pada kecepatan terminal → hasil: $F_D = 360\,\text{N}$.</p>
-  <h4>Batas Cakupan</h4>
-  <p>Pembahasan koefisien seret $C_D$ hanya dipakai sebagai besaran masukan diketahui.</p>
-  <h4>Keterkaitan</h4>
-  <p>Memperjelas batas realistis sebelum menghitung kecepatan roket di Bab 10.C.</p>
-  <h4>Kesalahan umum</h4>
-  <p>Menganggap kendaraan jet terus mengalami percepatan konstan tanpa batas kecepatan.</p>
-  </details>
-
-  <details>
-  <summary><h3>E. Ringkasan Perbedaan Persamaan Tunak, Tak-Tunak, dan Berakselerasi</h3></summary>
-  <p><strong>Catatan:</strong> Menyajikan matriks panduan memilih bentuk persamaan momentum yang tepat untuk tiap masalah rekayasa.</p>
-  <p><strong>Brief:</strong></p>
-  <h4>Tujuan</h4>
-  <p>Pembaca dapat membedakan tiga kelas masalah CV (tunak inersial, tak-tunak diam, non-inersial berakselerasi) secara cepat.</p>
-  <h4>Poin bahasan</h4>
-  <p>Menentukan apakah $\partial/\partial t = 0$ dan $\mathbf{a}_{\text{CV}} = 0$ mencegah penghapusan suku krusial di awal penyelesaian. Rujukan inti: [S1] (Bab 6), [S4] (Bab 3).</p>
-  <h4>Definisi &amp; notasi</h4>
-  <p>Kondisi $\partial/\partial t$, kondisi $\mathbf{a}_{\text{CV}}$, pilihan kerangka referensi.</p>
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Jika benda diam dan aliran tetap $\to$ tunak inersial; jika massa tangki berubah $\to$ tak-tunak; jika benda dipercepat $\to$ non-inersial.</p>
-  <h4>Contoh &amp; latihan</h4>
-  <p>Menentukan kategori tiga kasus: (1) belokan pipa stasioner = tunak inersial, (2) tangki yang diisi = tak-tunak, (3) roket yang meluncur = tak-tunak non-inersial.</p>
-  <h4>Batas Cakupan</h4>
-  <p>Menjadi ringkasan akhir paruh pertama buku sebelum masuk ke propulsi dan turbin.</p>
-  <h4>Keterkaitan</h4>
-  <p>Menutup Bab 1–9 dan mengantar Bab 10 (Dasar *Thrust*).</p>
-  <h4>Kesalahan umum</h4>
-  <p>Memakai rumus aliran tunak untuk menghitung percepatan roket yang kehilangan massa bahan bakar cepat.</p>
-  </details>
-
+<summary><h3>C. Analisis Pelebaran Mendadak (Persamaan Borda–Carnot)</h3></summary>
+<p><strong>Catatan:</strong> Fokus bahasan: Menurunkan kehilangan energi akibat ekspansi mendadak dengan menggabungkan persamaan momentum dan energi.</p>
+<p><strong>Brief:</strong></p>
+<h4>Tujuan</h4><p>Menurunkan kehilangan energi akibat ekspansi mendadak dengan menggabungkan persamaan momentum dan energi.</p>
+<h4>Poin bahasan</h4><p>Berbeda dari reduser halus, pelebaran mendadak memicu pusaran separasi yang mendisipasi energi sehingga Bernoulli ideal gagal. Namun, persamaan momentum pada CV tepat di hilir lompatan tetap berlaku akurat.</p>
+<h4>Definisi &amp; notasi</h4><p><code>h_L = (V_1 − V_2)² / (2g) = [1 − (A_1 / A_2)]² · V_1² / (2g)</code> (Cengel &amp; Cimbala, 2018).</p>
+<h4>Rumus &amp; prosedur</h4><p>1. Asumsikan tekanan pada bidang bahu annular sama dengan <code>p_1</code>. 2. Terapkan momentum antara bagian 1 dan 2: <code>(p_1 − p_2) A_2 = ṁ(V_2 − V_1)</code>. 3. Bandingkan dengan Bernoulli untuk mendapatkan <code>h_L</code>.</p>
+<h4>Contoh &amp; latihan</h4><p>Air mengalir dari <code>D_1 = 0,1 m</code> (<code>V_1 = 4 m/s</code>) ke <code>D_2 = 0,2 m</code> (<code>V_2 = 1 m/s</code>, rasio luas <code>A_1/A_2 = 0,25</code>): <code>h_L = (4 − 1)² / (2 × 9,81) = 0,459 m</code>. Latihan: hitung <code>h_L</code> bila <code>D_2</code> menjadi sangat besar (tangki). Jawaban: <code>0,815 m</code>.</p>
+<h4>Batas Cakupan</h4><p>Fokus pada penurunan momentum untuk ekspansi; katalog lengkap rugi minor ada di Buku 08.</p>
+<h4>Keterkaitan</h4><p>Contoh klasik sinergi momentum dan energi.</p>
+<h4>Kesalahan umum</h4><p>Menerapkan persamaan Bernoulli ideal tanpa suku <code>h_L</code> untuk menghitung <code>p_2</code> pada ekspansi mendadak.</p>
 </details>
-
 <details>
-<summary><h2>Bab 10: Dasar Aksi Dorong (Thrust) Jet dan Roket — Pengantar</h2></summary>
-<p><strong>Catatan:</strong> Bab ini menerapkan persamaan momentum pada mesin jet pernapas-udara dan roket pada tingkat pengantar tanpa membahas perancangan ruang bakar penuh.</p>
-
-  <details>
-  <summary><h3>A. Persamaan Gaya Dorong Umum Mesin Jet (*Air-Breathing Engine*)</h3></summary>
-  <p><strong>Catatan:</strong> Menurunkan persamaan gaya dorong netto dari laju udara masuk, bahan bakar, gas buang, dan selisih tekanan keluar.</p>
-  <p><strong>Brief:</strong></p>
-  <h4>Tujuan</h4>
-  <p>Pembaca dapat menghitung gaya dorong (*thrust*) dasar sebuah mesin jet atau turbojet ideal.</p>
-  <h4>Poin bahasan</h4>
-  <p>Mesin jet menghisap udara sebesar $\dot{m}_a$ pada kecepatan terbang $V_0$, menambahkan bahan bakar $\dot{m}_f$, lalu memancarkan gas buang pada kecepatan relatif $V_e$. Dorong netto adalah perubahan momentum ditambah suku tekanan $(p_e - p_0)A_e$. Rujukan inti: [S1] (Sec. 6-5), [S3] (Bab 4).</p>
-  <h4>Definisi &amp; notasi</h4>
-  <p>Laju massa udara $\dot{m}_a$, laju bahan bakar $\dot{m}_f$, kecepatan buang relatif $V_e$, kecepatan terbang $V_0$, gaya dorong $F_T$.</p>
-  <h4>Rumus &amp; prosedur</h4>
-  <p>$F_T = (\dot{m}_a + \dot{m}_f) V_e - \dot{m}_a V_0 + (p_e - p_0) A_e$.</p>
-  <h4>Contoh &amp; latihan</h4>
-  <p>Mesin jet diam di uji bangku ($V_0 = 0$) dengan $\dot{m}_a = 50\,\text{kg/s}$, $\dot{m}_f = 1\,\text{kg/s}$, $V_e = 600\,\text{m/s}$, $p_e = p_0$ → hasil: $F_T = 51 \times 600 = 30{,}6\,\text{kN}$.</p>
-  <h4>Batas Cakupan</h4>
-  <p>Hanya tingkat pengantar momentum; siklus termodinamika Brayton dan desain kompresor/nozel supersonik berada di luar cakupan buku.</p>
-  <h4>Keterkaitan</h4>
-  <p>Menjadi pembanding langsung dengan gaya dorong roket tanpa udara luar pada Bab 10.B.</p>
-  <h4>Kesalahan umum</h4>
-  <p>Mengabaikan laju massa udara masuk $-\dot{m}_a V_0$ saat pesawat sudah bergerak kencang di udara.</p>
-  </details>
-
-  <details>
-  <summary><h3>B. Gaya Dorong Roket Ideal dan Suku Tekanan Nozel</h3></summary>
-  <p><strong>Catatan:</strong> Menjelaskan perbedaan roket yang membawa sendiri oksidator sehingga tidak ada laju massa masuk $\dot{m}_{\text{in}} = 0$.</p>
-  <p><strong>Brief:</strong></p>
-  <h4>Tujuan</h4>
-  <p>Pembaca dapat menghitung *thrust* roket dari laju propelan $\dot{m}_p$, kecepatan buang efektif $V_e$, dan selisih tekanan ujung nozel.</p>
-  <h4>Poin bahasan</h4>
-  <p>Karena roket tidak menghisap udara dari luar, suku masuk hilang. Tekanan buang $p_e$ di nozel tidak selalu sama dengan tekanan atmosfer $p_a$, terutama saat roket naik ke ketinggian tinggi. Rujukan inti: [S2] (Bab 5), [S4] (Sec. 3.4).</p>
-  <h4>Definisi &amp; notasi</h4>
-  <p>Laju konsumsi propelan $\dot{m}_p$, kecepatan buang $V_e$, kecepatan buang efektif $c_{\text{eff}}$.</p>
-  <h4>Rumus &amp; prosedur</h4>
-  <p>$F_T = \dot{m}_p V_e + (p_e - p_a) A_e = \dot{m}_p c_{\text{eff}}$.</p>
-  <h4>Contoh &amp; latihan</h4>
-  <p>Roket uji menyemburkan $\dot{m}_p = 20\,\text{kg/s}$ dengan $V_e = 2500\,\text{m/s}$, $p_e = 120\,\text{kPa}$, $p_a = 100\,\text{kPa}$, dan $A_e = 0{,}25\,\text{m}^2$ → hasil: $F_T = 50{,}0\,\text{kN} + 5{,}0\,\text{kN} = 55{,}0\,\text{kN}$.</p>
-  <h4>Batas Cakupan</h4>
-  <p>Pengantar analisis momentum saja; desain propulsi roket penuh berada di luar cakupan seri ini.</p>
-  <h4>Keterkaitan</h4>
-  <p>Menjelaskan mengapa daya dorong roket justru *meningkat* di ruang hampa ($p_a = 0$).</p>
-  <h4>Kesalahan umum</h4>
-  <p>Mengira dorong roket berkurang di luar angkasa karena menganggap roket perlu 'mendorong udara'.</p>
-  </details>
-
-  <details>
-  <summary><h3>C. Persamaan Gerak Roket Vertikal dan Pengantar Persamaan Tsiolkovsky</h3></summary>
-  <p><strong>Catatan:</strong> Menghubungkan gaya dorong dengan penurunan massa roket terhadap waktu untuk memperoleh kenaikan kecepatan ideal $\Delta v$.</p>
-  <p><strong>Brief:</strong></p>
-  <h4>Tujuan</h4>
-  <p>Pembaca dapat menghitung $\Delta v$ dasar roket satu tahap di ruang bebas tanpa gravitasi dan hambatan udara.</p>
-  <h4>Poin bahasan</h4>
-  <p>Ketika propelan terbakar habis, massa roket turun dari massa awal $m_0$ ke massa kering akhir $m_f$. Integrasi persamaan momentum non-inersial menghasilkan persamaan roket ideal Tsiolkovsky. Rujukan inti: [S3] (Sec. 4.5), [S4] (Bab 3).</p>
-  <h4>Definisi &amp; notasi</h4>
-  <p>Massa awal $m_0$, massa akhir $m_f$, rasio massa $m_0/m_f$, kenaikan kecepatan $\Delta v$.</p>
-  <h4>Rumus &amp; prosedur</h4>
-  <p>$\Delta v = c_{\text{eff}} \ln\left(\frac{m_0}{m_f}\right)$ (di luar medan gravitasi dan drag).</p>
-  <h4>Contoh &amp; latihan</h4>
-  <p>Roket kecil bermassa awal $m_0 = 100\,\text{kg}$, massa kering $m_f = 25\,\text{kg}$, dan $c_{\text{eff}} = 2000\,\text{m/s}$ → hasil: $\Delta v = 2000 \ln(4) = 2773\,\text{m/s}$.</p>
-  <h4>Batas Cakupan</h4>
-  <p>Model ideal 1D tanpa gravitasi, *drag* atmosfer, dan pementasan (*staging*).</p>
-  <h4>Keterkaitan</h4>
-  <p>Mengakhiri contoh gerak non-inersial yang dimulai di Bab 9.C.</p>
-  <h4>Kesalahan umum</h4>
-  <p>Menggunakan massa rata-rata $(m_0+m_f)/2$ pada $F = ma$ untuk perubahan massa sangat besar.</p>
-  </details>
-
-  <details>
-  <summary><h3>D. Impuls Spesifik ($I_{sp}$) sebagai Indikator Efisiensi Propelan</h3></summary>
-  <p><strong>Catatan:</strong> Mendefinisikan $I_{sp}$ dalam satuan detik sebagai ukuran berapa lama $1\,\text{N}$ berat propelan sanggup menghasilkan $1\,\text{N}$ gaya dorong.</p>
-  <p><strong>Brief:</strong></p>
-  <h4>Tujuan</h4>
-  <p>Pembaca dapat mengonversi antara kecepatan buang efektif $c_{\text{eff}}$ dan impuls spesifik $I_{sp}$.</p>
-  <h4>Poin bahasan</h4>
-  <p>Impuls spesifik menyederhanakan perbandingan kinerja berbagai mesin jet maupun roket tanpa bergantung pada ukuran fisik mesin. Rujukan inti: [S1] (Bab 6), [S3] (Bab 4).</p>
-  <h4>Definisi &amp; notasi</h4>
-  <p>Impuls spesifik $I_{sp}$ (s), percepatan gravitasi standar $g_0 = 9{,}81\,\text{m/s}^2$.</p>
-  <h4>Rumus &amp; prosedur</h4>
-  <p>$I_{sp} = \frac{F_T}{\dot{m}_p g_0} = \frac{c_{\text{eff}}}{g_0}$.</p>
-  <h4>Contoh &amp; latihan</h4>
-  <p>Roket dengan $c_{\text{eff}} = 2943\,\text{m/s}$ → hasil: memiliki impuls spesifik $I_{sp} = 2943 / 9{,}81 = 300\,\text{s}$.</p>
-  <h4>Batas Cakupan</h4>
-  <p>Pembahasan terbatas pada definisi kinerja berbasis momentum.</p>
-  <h4>Keterkaitan</h4>
-  <p>Memberikan konteks perbandingan efisiensi sebelum masuk ke turbin hidrolik di Bab 11.</p>
-  <h4>Kesalahan umum</h4>
-  <p>Lupa memasukkan konstanta gravitasi standar $g_0$ saat mengonversi $I_{sp}$ menjadi satuan kecepatan m/s.</p>
-  </details>
-
-  <details>
-  <summary><h3>E. Efisiensi Propulsi Dasar Jet Berbasis Rasio Kecepatan ($V_0/V_e$)</h3></summary>
-  <p><strong>Catatan:</strong> Menunjukkan mengapa mesin jet bergerak lebih efisien ketika kecepatan keluar $V_e$ tidak jauh lebih besar dari kecepatan terbang $V_0$.</p>
-  <p><strong>Brief:</strong></p>
-  <h4>Tujuan</h4>
-  <p>Pembaca dapat menghitung efisiensi propulsi ideal $\eta_p$ dari rasio kecepatan $V_0/V_e$.</p>
-  <h4>Poin bahasan</h4>
-  <p>Untuk laju udara masuk-keluar hampir sama ($\dot{m}_f \ll \dot{m}_a$), efisiensi propulsi yang mengubah daya kinetik jet menjadi daya dorong gerak pesawat meningkat saat $V_e$ mendekati $V_0$ (namun memerlukan aliran massa udara lebih besar seperti *turbofan*). Rujukan inti: [S1] (Bab 6), [S4] (Bab 3).</p>
-  <h4>Definisi &amp; notasi</h4>
-  <p>Daya propulsi $P_p = F_T V_0$, efisiensi propulsi $\eta_p$.</p>
-  <h4>Rumus &amp; prosedur</h4>
-  <p>$\eta_p = \frac{2}{1 + V_e/V_0}$ (untuk $\dot{m}_f \ll \dot{m}_a$ dan $p_e = p_0$).</p>
-  <h4>Contoh &amp; latihan</h4>
-  <p>Pesawat terbang pada $V_0 = 250\,\text{m/s}$ dengan kecepatan buang $V_e = 500\,\text{m/s}$ → hasil: $\eta_p = 2 / (1 + 2) = 66{,}7\%$.</p>
-  <h4>Batas Cakupan</h4>
-  <p>Tidak membahas desain *bypass ratio* kipas maupun aerodinamika pesawat penuh.</p>
-  <h4>Keterkaitan</h4>
-  <p>Menutup sub-topik propulsi dasar dan bersiap beralih ke turbin impuls Bab 11.</p>
-  <h4>Kesalahan umum</h4>
-  <p>Mengira efisiensi propulsi mencapai puncak saat mesin diam ($V_0 = 0$, padahal $P_p = 0$ dan $\eta_p = 0$).</p>
-  </details>
-
+<summary><h3>D. Gaya Reaksi pada Pelat Penutup Ujung Pipa</h3></summary>
+<p><strong>Catatan:</strong> Fokus bahasan: Menghitung beban hidrostatik dan dinamis saat ujung pipa tertutup atau mengalami penutupan katup mendadak.</p>
+<p><strong>Brief:</strong></p>
+<h4>Tujuan</h4><p>Menghitung beban hidrostatik dan dinamis saat ujung pipa tertutup atau mengalami penutupan katup mendadak.</p>
+<h4>Poin bahasan</h4><p>Apabila aliran dihentikan seluruhnya pada ujung buntu, tekanan total bertambah mendekati tekanan stagnasi. Gaya yang harus ditahan baut penutup mencakup tekanan statis plus momentum masuk yang terhenti.</p>
+<h4>Definisi &amp; notasi</h4><p><code>F_baut = p_1 A_1 + ṁ V_1</code> (arah aliran dihentikan total <code>V_2 = 0</code>) (Fox et al., 2020).</p>
+<h4>Rumus &amp; prosedur</h4><p>1. Tentukan tekanan operasi <code>p_1</code> sebelum ujung pipa. 2. Jumlahkan gaya tekanan <code>p_1 A_1</code> dan fluks momentum <code>ṁ V_1</code>. 3. Tambahkan faktor keamanan desain baut.</p>
+<h4>Contoh &amp; latihan</h4><p>Pipa <code>D = 0,15 m</code> (<code>A = 0,01767 m²</code>) menahan air <code>p_1 = 200 kPa</code> yang terhenti dari <code>V_1 = 3 m/s</code> (<code>ṁ = 53,0 kg/s</code>): <code>F = 3534 + 53,0 × 3 = 3693 N</code>. Latihan: hitung persentase kontribusi momentum terhadap gaya total. Jawaban: <code>4,3%</code>.</p>
+<h4>Batas Cakupan</h4><p>Kondisi kuasi-statik; gelombang kejut transien <em>water hammer</em> berada di luar cakupan buku ini.</p>
+<h4>Keterkaitan</h4><p>Menyiapkan analisis gaya pada blok angkur Bab 4.</p>
+<h4>Kesalahan umum</h4><p>Menghitung kekuatan baut hanya dari tekanan statis tanpa mempertimbangkan lonjakan dinamis.</p>
 </details>
-
 <details>
-<summary><h2>Bab 11: Persamaan Momen Momentum untuk Rotor dan Turbin Impuls</h2></summary>
-<p><strong>Catatan:</strong> Bab ini memperluas persamaan torsi dasar dari Bab 2.E menjadi persamaan Euler untuk menganalisis gaya tangensial dan daya poros rotor.</p>
-
-  <details>
-  <summary><h3>A. Penurunan Persamaan Torsi Euler pada Volume Kendali Berputar</h3></summary>
-  <p><strong>Catatan:</strong> Menghubungkan torsi poros eksternal $T_{\text{poros}}$ dengan perubahan momentum sudut fluida dari jari-jari $r_1$ ke $r_2$.</p>
-  <p><strong>Brief:</strong></p>
-  <h4>Tujuan</h4>
-  <p>Pembaca dapat menuliskan dan menerapkan persamaan torsi Euler pada aliran tunak masuk-keluar rotor.</p>
-  <h4>Poin bahasan</h4>
-  <p>Momentum sudut persatuan massa adalah $r V_\theta$. Untuk turbin yang mengekstrak energi dari fluida, produk $r_1 V_{\theta 1}$ pada saluran masuk lebih besar dari $r_2 V_{\theta 2}$ pada saluran keluar. Rujukan inti: [S1] (Sec. 6-6), [S3] (Bab 10).</p>
-  <h4>Definisi &amp; notasi</h4>
-  <p>Jari-jari masuk/keluar $r_1, r_2$, kecepatan tangensial absolut $V_{\theta 1}, V_{\theta 2}$, torsi poros $T_{\text{poros}}$.</p>
-  <h4>Rumus &amp; prosedur</h4>
-  <p>$T_{\text{poros}} = \dot{m}(r_1 V_{\theta 1} - r_2 V_{\theta 2})$ (untuk turbin, positif searah putaran).</p>
-  <h4>Contoh &amp; latihan</h4>
-  <p>Turbin menerima air $\dot{m} = 100\,\text{kg/s}$ pada $r_1 = 0{,}5\,\text{m}$ dengan $V_{\theta 1} = 18\,\text{m/s}$, keluar hampir radial ($V_{\theta 2} = 0$) → hasil: torsi poros $T = 100(0{,}5\times 18 - 0) = 900\,\text{N}\cdot\text{m}$.</p>
-  <h4>Batas Cakupan</h4>
-  <p>Fokus pada persamaan integral CV; rancangan sudut sudu turbin reaksi penuh berada di rumpun Turbin, Pompa, dan Kompresor.</p>
-  <h4>Keterkaitan</h4>
-  <p>Menjadi inti perhitungan daya poros di Bab 11.B dan Pelton Bab 13.</p>
-  <h4>Kesalahan umum</h4>
-  <p>Mengira kecepatan radial $V_r$ atau aksial $V_z$ ikut menghasilkan torsi terhadap sumbu poros $z$.</p>
-  </details>
-
-  <details>
-  <summary><h3>B. Daya Poros dan Head Euler Turbin</h3></summary>
-  <p><strong>Catatan:</strong> Mengalikan torsi Euler dengan kecepatan sudut $\omega$ untuk mendapatkan daya fluida yang dipindahkan ke poros.</p>
-  <p><strong>Brief:</strong></p>
-  <h4>Tujuan</h4>
-  <p>Pembaca dapat menghitung daya poros $P = T\omega$ dan *head* energi yang diekstrak $H_t$.</p>
-  <h4>Poin bahasan</h4>
-  <p>Karena $U = \omega r$, perkalian $T\omega$ langsung menghubungkan kecepatan keliling sudu $U$ dengan komponen kecepatan tangensial absolut $V_\theta$. Rujukan inti: [S1] (Sec. 6-6), [S2] (Bab 12).</p>
-  <h4>Definisi &amp; notasi</h4>
-  <p>Kecepatan sudut $\omega = 2\pi N / 60$ (rad/s), kecepatan keliling sudu $U_1 = \omega r_1, U_2 = \omega r_2$, daya $P$ (W).</p>
-  <h4>Rumus &amp; prosedur</h4>
-  <p>$P = \dot{m}(U_1 V_{\theta 1} - U_2 V_{\theta 2})$ dan $H_t = \frac{U_1 V_{\theta 1} - U_2 V_{\theta 2}}{g}$.</p>
-  <h4>Contoh &amp; latihan</h4>
-  <p>Jika rotor Bab 11.A berputar pada $N = 300\,\text{rpm}$ ($\omega = 31{,}42\,\text{rad/s}$) → hasil: daya poros $P = 900 \times 31{,}42 = 28{,}27\,\text{kW}$ dan *head* diekstrak $H_t = 28{,}270 / (100 \times 9{,}81) = 28{,}8\,\text{m}$.</p>
-  <h4>Batas Cakupan</h4>
-  <p>Belum memperhitungkan kerugian mekanis bantalan dan kebocoran rumah turbin.</p>
-  <h4>Keterkaitan</h4>
-  <p>Dipakai untuk menghitung daya listrik kasar PLTMH Pelton Bab 13.C.</p>
-  <h4>Kesalahan umum</h4>
-  <p>Menggunakan satuan putaran per menit (rpm) langsung sebagai $\omega$ tanpa mengalikannya dengan $2\pi/60$.</p>
-  </details>
-
-  <details>
-  <summary><h3>C. Gaya Tangensial versus Gaya Aksial pada Bantalan Turbin</h3></summary>
-  <p><strong>Catatan:</strong> Memisahkan komponen gaya pemutar poros ($F_\theta$) dari komponen dorong aksial ($F_z$) yang harus ditahan *thrust bearing*.</p>
-  <p><strong>Brief:</strong></p>
-  <h4>Tujuan</h4>
-  <p>Pembaca dapat mengenali beban dorong aksial akibat perubahan kecepatan aksial atau perbedaan tekanan sisi sudu.</p>
-  <h4>Poin bahasan</h4>
-  <p>Roda turbin impuls murni dirancang simetris agar beban aksial bersihnya mendekati nol, sedangkan turbin reaksi atau aliran aksial menuntut bantalan aksial yang kuat. Rujukan inti: [S3] (Bab 10), [S4] (Bab 11).</p>
-  <h4>Definisi &amp; notasi</h4>
-  <p>Gaya tangensial $F_\theta = T/r$, gaya aksial $F_z$.</p>
-  <h4>Rumus &amp; prosedur</h4>
-  <p>$F_z = \dot{m}(V_{z1} - V_{z2}) + (p_1 - p_2) A_{\text{cakram}}$.</p>
-  <h4>Contoh &amp; latihan</h4>
-  <p>Jika cakram turbin berdiameter $0{,}4\,\text{m}$ mengalami selisih tekanan statis $\Delta p = 150\,\text{kPa}$ tanpa lubang penyeimbang → hasil: beban tekan aksial pada bantalan $F_z = 150{,}000 \times 0{,}1257 = 18{,}85\,\text{kN}$.</p>
-  <h4>Batas Cakupan</h4>
-  <p>Fokus pada identifikasi beban dasar bantalan dari persamaan momentum.</p>
-  <h4>Keterkaitan</h4>
-  <p>Menjelaskan keuntungan mekanis mangkuk ganda simetris pada roda Pelton (Bab 13.A).</p>
-  <h4>Kesalahan umum</h4>
-  <p>Melupakan gaya dorong aksial ketika memeriksa umur pakai bantalan poros rotor.</p>
-  </details>
-
-  <details>
-  <summary><h3>D. Perbedaan Prinsip Turbin Impuls dan Turbin Reaksi (Sekilas)</h3></summary>
-  <p><strong>Catatan:</strong> Membandingkan lokasi perubahan tekanan: seluruhnya di nozel (impuls) versus sebagian di sudu rotor (reaksi).</p>
-  <p><strong>Brief:</strong></p>
-  <h4>Tujuan</h4>
-  <p>Pembaca dapat membedakan turbin impuls dari reaksi berdasarkan tekanan di sekitar sudu putar.</p>
-  <h4>Poin bahasan</h4>
-  <p>Pada turbin impuls (seperti Pelton), seluruh *head* tekanan diubah menjadi energi kinetik di nozel terbuka sehingga tekanan sebelum dan sesudah sudu sama ($p_1 = p_2 = p_{\text{atm}}$). Pada turbin reaksi (Francis/Kaplan), penurunan tekanan berlanjut di dalam sudu rotor. Rujukan inti: [S1] (Bab 14), [S2] (Bab 12).</p>
-  <h4>Definisi &amp; notasi</h4>
-  <p>Derajat reaksi $R = \Delta p_{\text{rotor}} / \Delta p_{\text{total}}$ ($R = 0$ untuk impuls murni).</p>
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Turbin impuls: $V_{r2} = k V_{r1}$ karena $p_1 = p_2$; turbin reaksi: $V_{r2} \gt V_{r1}$ karena ekspansi tekanan dalam sudu.</p>
-  <h4>Contoh &amp; latihan</h4>
-  <p>Pada turbin Pelton $200\,\text{m}$ *head*, air meninggalkan nozel dengan tekanan gage $0\,\text{Pa}$ dan kecepatan mendekati $62\,\text{m/s}$, lalu keluar mangkuk tetap pada tekanan atmosfer.</p>
-  <h4>Batas Cakupan</h4>
-  <p>Uraian sekilas sebagai pembeda cakupan; rancangan detail turbin reaksi ada di buku terpisah.</p>
-  <h4>Keterkaitan</h4>
-  <p>Mengantar fokus buku pada sudut defleksi dan turbin impuls Pelton di Bab 12–13.</p>
-  <h4>Kesalahan umum</h4>
-  <p>Menerapkan persamaan Bernoulli tanpa kerja poros di antara sisi masuk dan keluar sudu turbin yang bergerak.</p>
-  </details>
-
-  <details>
-  <summary><h3>E. Contoh Perhitungan Segitiga Kecepatan pada Sudu Impuls Tunggal</h3></summary>
-  <p><strong>Catatan:</strong> Memadukan vektor kecepatan masuk, kecepatan sudu, dan sudut keluar untuk memperoleh komponen $V_{\theta 1}$ dan $V_{\theta 2}$.</p>
-  <p><strong>Brief:</strong></p>
-  <h4>Tujuan</h4>
-  <p>Pembaca dapat menghitung perubahan kecepatan tangensial $\Delta V_\theta$ dan daya pada satu tingkat sudu impuls.</p>
-  <h4>Poin bahasan</h4>
-  <p>Menyelesaikan segitiga kecepatan pada sudut keluar tertentu merupakan jembatan langsung menuju analisis sudu *Pelton* yang membelokkan air $160^\circ\text{–}170^\circ$. Rujukan inti: [S3] (Bab 10), [S4] (Bab 11).</p>
-  <h4>Definisi &amp; notasi</h4>
-  <p>Sudut nozel masuk $\alpha_1$, sudut keluar relatif sudu $\beta_2$, kecepatan keliling $U$.</p>
-  <h4>Rumus &amp; prosedur</h4>
-  <p>$V_{\theta 1} = V_1\cos\alpha_1$ dan $V_{\theta 2} = U - V_{r2}\cos\beta_2$ (jika searah mundur relatif terhadap $U$).</p>
-  <h4>Contoh &amp; latihan</h4>
-  <p>Jet $V_1 = 40\,\text{m/s}$ masuk searah gerak sudu ($\alpha_1 = 0^\circ$), $U = 18\,\text{m/s}$, $\beta_2 = 15^\circ$ (dibelokkan $165^\circ$), $k = 0{,}92$ → hasil: $V_{r1} = 22\,\text{m/s}$, $V_{r2} = 20{,}24\,\text{m/s}$, $V_{\theta 2} = 18 - 20{,}24\cos 15^\circ = -1{,}55\,\text{m/s}$, dan $\Delta V_\theta = 41{,}55\,\text{m/s}$.</p>
-  <h4>Batas Cakupan</h4>
-  <p>Aliran keluar diasumsikan seragam di satu jari-jari rata-rata.</p>
-  <h4>Keterkaitan</h4>
-  <p>Digunakan langsung pada contoh terhitung Pelton Bab 13.C.</p>
-  <h4>Kesalahan umum</h4>
-  <p>Salah menentukan tanda minus pada $V_{\theta 2}$ ketika proyeksi air keluar sedikit berlawanan arah putar sudu.</p>
-  </details>
-
+<summary><h3>E. Keseimbangan Gaya pada Katup Sebagian Tertutup</h3></summary>
+<p><strong>Catatan:</strong> Fokus bahasan: Menentukan gaya aksial neto yang diderita badan katup saat mencekik aliran pipa.</p>
+<p><strong>Brief:</strong></p>
+<h4>Tujuan</h4><p>Menentukan gaya aksial neto yang diderita badan katup saat mencekik aliran pipa.</p>
+<h4>Poin bahasan</h4><p>Katup yang dicekik menciptakan penurunan tekanan besar (<code>Δp</code>) akibat rugi energi gesek dan turbulensi. Karena luas masuk dan keluar sama (<code>V_1 = V_2</code>), gaya pada badan katup sepenuhnya sebanding dengan <code>Δp · A</code>.</p>
+<h4>Definisi &amp; notasi</h4><p><code>F_katup = (p_1 − p_2) A</code> searah aliran (White, 2016).</p>
+<h4>Rumus &amp; prosedur</h4><p>1. Ukur tekanan hulu <code>p_1</code> dan hilir <code>p_2</code> katup. 2. Kalikan <code>Δp</code> dengan luas penampang dalam pipa. 3. Rancang tumpuan pipa untuk menahan gaya dorong tersebut.</p>
+<h4>Contoh &amp; latihan</h4><p>Katup pada pipa <code>D = 0,2 m</code> (<code>A = 0,03142 m²</code>) mengalami <code>p_1 = 400 kPa</code> dan <code>p_2 = 120 kPa</code>: <code>F_katup = 280000 × 0,03142 = 8796 N</code>. Latihan: hitung <code>F_katup</code> saat katup terbuka penuh dengan <code>Δp = 5 kPa</code>. Jawaban: <code>157 N</code>.</p>
+<h4>Batas Cakupan</h4><p>Berlaku untuk katup berpenampang masuk dan keluar sama; efek kavitasi dibahas terpisah.</p>
+<h4>Keterkaitan</h4><p>Menghubungkan penurunan tekanan katup dengan gaya struktural.</p>
+<h4>Kesalahan umum</h4><p>Mengira gaya dorong katup kecil karena kecepatan rata-rata pipa masuk dan keluar sama.</p>
 </details>
-
-<details>
-<summary><h2>Bab 12: Sudut Defleksi, Bentuk Sudu, dan Optimasi Profil</h2></summary>
-<p><strong>Catatan:</strong> Bab ini membedah secara sistematis bagaimana sudut defleksi dan geometri pelat mengubah besar dan arah gaya tumbukan.</p>
-
-  <details>
-  <summary><h3>A. Pengaruh Sudut Defleksi Total ($0^\circ$ hingga $180^\circ$) pada Gaya</h3></summary>
-  <p><strong>Catatan:</strong> Memplot hubungan $(1 - \cos\beta)$ untuk melihat bagaimana gaya tumbuh tajam saat sudut melewati $90^\circ$.</p>
-  <p><strong>Brief:</strong></p>
-  <h4>Tujuan</h4>
-  <p>Pembaca dapat membandingkan gaya tumbuk pada sudut $30^\circ$, $60^\circ$, $90^\circ$, $120^\circ$, dan $180^\circ$.</p>
-  <h4>Poin bahasan</h4>
-  <p>Untuk jet yang sama ($\dot{m}V$), faktor gaya $(1 - \cos\beta)$ bernilai $0{,}134$ pada $30^\circ$, $0{,}500$ pada $60^\circ$, $1{,}000$ pada $90^\circ$, $1{,}500$ pada $120^\circ$, dan $2{,}000$ pada $180^\circ$. Rujukan inti: [S1] (Sec. 6-4), [S2] (Bab 5).</p>
-  <h4>Definisi &amp; notasi</h4>
-  <p>Sudut defleksi total $\beta$ (diukur dari perpanjangan sumbu datang jet), faktor defleksi $f(\beta) = 1 - \cos\beta$.</p>
-  <h4>Rumus &amp; prosedur</h4>
-  <p>$F_x / (\dot{m}V) = 1 - \cos\beta$ (tanpa gesekan, pelat diam).</p>
-  <h4>Contoh &amp; latihan</h4>
-  <p>Jet $\dot{m}V = 100\,\text{N}$ yang membelok $120^\circ$ menghasilkan gaya $F_x = 150\,\text{N}$ → hasil: kenaikan $50\%$ dibanding pelat datar $90^\circ$ ($100\,\text{N}$).</p>
-  <h4>Batas Cakupan</h4>
-  <p>Asumsi aliran bebas inkompresibel dan tidak terlepas sebelum mencapai sudut keluar.</p>
-  <h4>Keterkaitan</h4>
-  <p>Menjadi dasar pertimbangan sudut mangkuk Pelton di Bab 13.A.</p>
-  <h4>Kesalahan umum</h4>
-  <p>Mengira penggandaan sudut dari $90^\circ$ ke $180^\circ$ selalu menggandakan biaya kerugian gesek (padahal bentuk lengkung halus tetap efisien).</p>
-  </details>
-
-  <details>
-  <summary><h3>B. Kompromi Sudut Defleksi pada Pelat Deflektor Nyata</h3></summary>
-  <p><strong>Catatan:</strong> Menjelaskan mengapa pembalikan $180^\circ$ murni sulit diterapkan akibat gangguan jet buangan terhadap jet datang.</p>
-  <p><strong>Brief:</strong></p>
-  <h4>Tujuan</h4>
-  <p>Pembaca dapat memilih sudut defleksi praktis ($160^\circ\text{–}170^\circ$) untuk meminimalkan interferensi aliran balik.</p>
-  <h4>Poin bahasan</h4>
-  <p>Jika air benar-benar dibalik $180^\circ$, air yang keluar berisiko menabrak mangkuk atau jet berikutnya yang masih datang. Mengurangi sudut ke $165^\circ$ hanya menurunkan $(1 - \cos\beta)$ dari $2{,}000$ ke $1{,}966$ ($-1{,}7\%$), namun membuat aliran keluar aman. Rujukan inti: [S1] (Bab 14), [S3] (Bab 10).</p>
-  <h4>Definisi &amp; notasi</h4>
-  <p>Sudut buang balik $\gamma = 180^\circ - \beta$ (tipikal $10^\circ\text{–}20^\circ$).</p>
-  <h4>Rumus &amp; prosedur</h4>
-  <p>$\frac{\Delta F}{F_{180^\circ}} = \frac{(1 - \cos\beta) - 2}{2}$.</p>
-  <h4>Contoh &amp; latihan</h4>
-  <p>Untuk sudut $\beta = 165^\circ$ ($\gamma = 15^\circ$) → hasil: faktor gaya adalah $1 - (-0{,}9659) = 1{,}966$, sehingga efisiensi geometri hanya turun $1{,}7\%$.</p>
-  <h4>Batas Cakupan</h4>
-  <p>Fokus pada prinsip aliran, bukan detail pengecoran cetakan sudu.</p>
-  <h4>Keterkaitan</h4>
-  <p>Diterapkan langsung pada geometri mangkuk ganda Pelton Bab 13.A.</p>
-  <h4>Kesalahan umum</h4>
-  <p>Memilih sudut tepat $180^\circ$ di gambar desain dan mengabaikan jalur keluarnya air buangan.</p>
-  </details>
-
-  <details>
-  <summary><h3>C. Gaya Samping (Lateral) Akibat Defleksi Tidak Simetris</h3></summary>
-  <p><strong>Catatan:</strong> Menghitung komponen gaya $F_y$ tegak lurus arah jet datang ketika pelat membelokkan air hanya ke satu sisi.</p>
-  <p><strong>Brief:</strong></p>
-  <h4>Tujuan</h4>
-  <p>Pembaca dapat membandingkan keunggulan sudu pemecah simetris terhadap pelat tunggal miring dalam hal gaya lateral.</p>
-  <h4>Poin bahasan</h4>
-  <p>Satu sudu lengkung $120^\circ$ ke atas menimbulkan gaya tekan ke bawah $F_y = \dot{m}V\sin 120^\circ$ yang membebani bantalan. Dengan membelah jet menjadi dua arah simetris (atas dan bawah), gaya $F_y$ saling meniadakan ($F_y = 0$). Rujukan inti: [S2] (Bab 5), [S4] (Bab 3).</p>
-  <h4>Definisi &amp; notasi</h4>
-  <p>Komponen gaya lateral $F_y = \dot{m}V k\sin\beta$ untuk deflektor satu sisi.</p>
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Sudu ganda simetris: $F_{y,\text{neto}} = \frac{\dot{m}}{2}V k\sin\beta - \frac{\dot{m}}{2}V k\sin\beta = 0$.</p>
-  <h4>Contoh &amp; latihan</h4>
-  <p>Jet $\dot{m}V = 200\,\text{N}$ dibelokkan satu sisi ke $\beta = 120^\circ$ ($k = 0{,}95$) → hasil: menimbulkan gaya lateral $F_y = 200(0{,}95)(0{,}866) = 164{,}5\,\text{N}$, sedangkan pada mangkuk ganda $F_y = 0\,\text{N}$.</p>
-  <h4>Batas Cakupan</h4>
-  <p>Aliran dianggap terbelah tepat sama rata ($50\%\text{–}50\%$) oleh rusuk pemisah.</p>
-  <h4>Keterkaitan</h4>
-  <p>Menjelaskan secara fisik bentuk khas mangkuk terbelah (*splitter*) pada roda Pelton.</p>
-  <h4>Kesalahan umum</h4>
-  <p>Mengabaikan gaya reaksi vertikal pada braket deflektor tunggal.</p>
-  </details>
-
-  <details>
-  <summary><h3>D. Ketebalan Jet dan Jari-Jari Kelengkungan Minimum Sudu</h3></summary>
-  <p><strong>Catatan:</strong> Membahas risiko separasi aliran dan percikan liar bila pelat lengkung terlalu tajam dibanding diameter jet.</p>
-  <p><strong>Brief:</strong></p>
-  <h4>Tujuan</h4>
-  <p>Pembaca dapat mengecek rasio jari-jari kelengkungan sudu terhadap diameter jet ($R_s/d_j$) secara kualitatif.</p>
-  <h4>Poin bahasan</h4>
-  <p>Agar jet mengikuti kontur pelat dengan lancar dan tanpa rugi turbulen besar, kelengkungan sudu harus cukup landai dan tepi pemotong (*splitter*) harus tajam. Rujukan inti: [S2] (Bab 5), [S3] (Bab 10).</p>
-  <h4>Definisi &amp; notasi</h4>
-  <p>Diameter jet $d_j$, jari-jari lengkung dalam sudu $R_s$, lebar dalam mangkuk $B_m \approx 2{,}8\text{–}3{,}2\,d_j$.</p>
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Pedoman rasio awal mangkuk impuls: lebar $B_m \approx 3 d_j$ dan panjang $L_m \approx 2{,}5 d_j$.</p>
-  <h4>Contoh &amp; latihan</h4>
-  <p>Untuk jet nozel berdiameter $d_j = 50\,\text{mm}$ → hasil: perkiraan lebar mangkuk minimum yang cukup menampung penyebaran air adalah $B_m \approx 150\,\text{mm}$.</p>
-  <h4>Batas Cakupan</h4>
-  <p>Hanya pedoman proporsi konseptual, bukan gambar teknik manufaktur.</p>
-  <h4>Keterkaitan</h4>
-  <p>Melengkapi kajian efisiensi nyata Pelton pada Bab 13.</p>
-  <h4>Kesalahan umum</h4>
-  <p>Merancang pelat deflektor lebih sempit dari $2\,d_j$ sehingga air meluap sebelum berbelok penuh.</p>
-  </details>
-
-  <details>
-  <summary><h3>E. Evaluasi Eksperimental Sudut Defleksi dengan Rasio Gaya</h3></summary>
-  <p><strong>Catatan:</strong> Menggunakan rasio gaya $F_{\text{lengkung}}/F_{\text{datar}}$ sebagai cara kalibrasi cepat pada praktikum *impact of jet*.</p>
-  <p><strong>Brief:</strong></p>
-  <h4>Tujuan</h4>
-  <p>Pembaca dapat memperkirakan faktor gesekan sudu $k$ dari data laboratorium rasio gaya mangkuk terhadap pelat datar.</p>
-  <h4>Poin bahasan</h4>
-  <p>Dengan mengukur gaya pada pelat datar ($F_0 = \dot{m}V$) dan mangkuk $180^\circ$ ($F_{180} = (1+k)\dot{m}V$) pada debit sama, faktor gesek $k$ dapat diekstrak langsung tanpa bergantung pada kesalahan ukur diameter jet. Rujukan inti: [S1] (Bab 6), [S2] (Bab 5).</p>
-  <h4>Definisi &amp; notasi</h4>
-  <p>Rasio gaya terukur $r_F = F_{180}/F_0$.</p>
-  <h4>Rumus &amp; prosedur</h4>
-  <p>$k = r_F - 1$ (untuk mangkuk ideal $\beta = 180^\circ$).</p>
-  <h4>Contoh &amp; latihan</h4>
-  <p>Jika percobaan pada debit tetap menghasilkan $F_0 = 8{,}2\,\text{N}$ dan $F_{180} = 15{,}5\,\text{N}$ → hasil: $r_F = 1{,}89 \implies k \approx 0{,}89$.</p>
-  <h4>Batas Cakupan</h4>
-  <p>Berlaku bila tinggi jatuh jet ke kedua target disamakan.</p>
-  <h4>Keterkaitan</h4>
-  <p>Sangat praktis dipakai pada modul praktikum Bab 15.</p>
-  <h4>Kesalahan umum</h4>
-  <p>Menggunakan debit air berbeda saat membandingkan pelat datar dan mangkuk cekung.</p>
-  </details>
-
 </details>
-
 <details>
-<summary><h2>Bab 13: Analisis Jet pada Turbin Pelton — Sekilas</h2></summary>
-<p><strong>Catatan:</strong> Bab ini menerapkan seluruh konsep nozel, defleksi, dan momen momentum pada kasus paling ikonis: turbin impuls Pelton (sekilas, tanpa desain mekanis penuh).</p>
-
-  <details>
-  <summary><h3>A. Arsitektur Dasar Nozel, Jarum Pengatur, dan Mangkuk Ganda (*Bucket*)</h3></summary>
-  <p><strong>Catatan:</strong> Mengenal empat komponen kunci yang membentuk lintasan momentum pada roda Pelton.</p>
-  <p><strong>Brief:</strong></p>
-  <h4>Tujuan</h4>
-  <p>Pembaca dapat menjelaskan fungsi nozel, jarum *spear*, *splitter* mangkuk ganda, dan deflektor pengaman.</p>
-  <h4>Poin bahasan</h4>
-  <p>Jet air berkecepatan tinggi keluar dari nozel yang diatur jarum *spear* (mengubah debit tanpa mengubah kecepatan jet secara drastis), mengenai rusuk tajam (*splitter*) mangkuk ganda yang membelah air simetris ke sudut $160^\circ\text{–}170^\circ$. Rujukan inti: [S1] (Sec. 14-3), [S3] (Bab 10).</p>
-  <h4>Definisi &amp; notasi</h4>
-  <p>Diameter jet $d_j$, diameter jarak lingkar (*pitch diameter*) $D_p$, rasio jet $m = D_p/d_j$.</p>
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Pedoman rasio kecepatan jet-roda umum: $D_p / d_j \ge 10\text{–}14$ agar jumlah mangkuk dan jalur aliran efektif.</p>
-  <h4>Contoh &amp; latihan</h4>
-  <p>Pada diameter roda $D_p = 1{,}0\,\text{m}$ dan jet $d_j = 0{,}08\,\text{m}$ → hasil: rasio $D_p/d_j = 12{,}5$ (memenuhi syarat umum impuls).</p>
-  <h4>Batas Cakupan</h4>
-  <p>Fokus pada prinsip aliran momentum; analisis kekuatan lelah akar mangkuk dan bantalan berada di rumpun Turbin, Pompa, dan Kompresor.</p>
-  <h4>Keterkaitan</h4>
-  <p>Menerapkan konsep defleksi simetris dari Bab 12.B–C.</p>
-  <h4>Kesalahan umum</h4>
-  <p>Mengatur debit turbin Pelton dengan menutup katup utama pipa pesat yang bisa memicu *water hammer* alih-alih menggerakkan jarum *spear*.</p>
-  </details>
-
-  <details>
-  <summary><h3>B. Menghitung Kecepatan Jet dari Head Efektif ($H_{\text{eff}}$)</h3></summary>
-  <p><strong>Catatan:</strong> Mengubah *head* air bersih menjadi kecepatan jet keluar nozel dengan koreksi koefisien kecepatan $C_v$.</p>
-  <p><strong>Brief:</strong></p>
-  <h4>Tujuan</h4>
-  <p>Pembaca dapat menghitung kecepatan jet aktual $V_1$ dan diameter jet yang dibutuhkan untuk debit tertentu.</p>
-  <h4>Poin bahasan</h4>
-  <p>Pada ujung nozel yang terbuka ke atmosfer, persamaan energi tereduksi menjadi rumus Torricelli terkoreksi $V_1 = C_v \sqrt{2 g H_{\text{eff}}}$ dengan $C_v \approx 0{,}97\text{–}0{,}99$. Rujukan inti: [S1] (Sec. 14-3), [S2] (Bab 12).</p>
-  <h4>Definisi &amp; notasi</h4>
-  <p>*Head* efektif di pangkal nozel $H_{\text{eff}}$ (m), koefisien kecepatan $C_v$, debit per nozel $Q$.</p>
-  <h4>Rumus &amp; prosedur</h4>
-  <p>$V_1 = C_v \sqrt{2 g H_{\text{eff}}}$ dan $d_j = \sqrt{\frac{4Q}{\pi V_1}}$.</p>
-  <h4>Contoh &amp; latihan</h4>
-  <p>Turbin Pelton pada *head* bersih $H_{\text{eff}} = 180\,\text{m}$ dengan $C_v = 0{,}98$ dan debit $Q = 0{,}25\,\text{m}^3/\text{s}$ → hasil: $V_1 = 0{,}98\sqrt{2(9{,}81)(180)} = 58{,}24\,\text{m/s}$ dan diameter jet $d_j = 73{,}9\,\text{mm}$.</p>
-  <h4>Batas Cakupan</h4>
-  <p>Menggunakan *head* efektif sesudah dikurangi rugi gesekan pipa pesat (*penstock*).</p>
-  <h4>Keterkaitan</h4>
-  <p>Memanfaatkan koefisien nozel $C_v$ dari Bab 4.E.</p>
-  <h4>Kesalahan umum</h4>
-  <p>Memakai *head* kotor (*gross head*) langsung tanpa mengurangi kerugian gesek pipa pesat.</p>
-  </details>
-
-  <details>
-  <summary><h3>C. Torsi, Daya Poros, dan Efisiensi Hidrolik Roda Pelton</h3></summary>
-  <p><strong>Catatan:</strong> Menghitung daya mekanis teoritis pada kondisi rasio kecepatan optimum $U/V_1 \approx 0{,}46\text{–}0{,}48$.</p>
-  <p><strong>Brief:</strong></p>
-  <h4>Tujuan</h4>
-  <p>Pembaca dapat menghitung torsi, daya hidrolik, dan efisiensi roda Pelton dari segitiga kecepatan.</p>
-  <h4>Poin bahasan</h4>
-  <p>Secara ideal efisiensi puncak tercapai pada $\phi = U/V_1 = 0{,}50$, namun karena gesekan permukaan dan hambatan udara (*windage*), nilai optimum praktis berada pada $\phi \approx 0{,}46\text{–}0{,}48$. Rujukan inti: [S2] (Bab 12), [S3] (Bab 10).</p>
-  <h4>Definisi &amp; notasi</h4>
-  <p>Kecepatan keliling $U = \pi D_p N / 60$, faktor kecepatan sudu $k$, sudut keluar $\beta$ ($160^\circ\text{–}170^\circ$).</p>
-  <h4>Rumus &amp; prosedur</h4>
-  <p>$P_{\text{roda}} = \rho Q (V_1 - U)(1 - k\cos\beta) U$.</p>
-  <h4>Contoh &amp; latihan</h4>
-  <p>Melanjutkan Bab 13.B ($Q = 0{,}25\,\text{m}^3/\text{s}$, $V_1 = 58{,}24\,\text{m/s}$), dengan $U = 0{,}47 V_1 = 27{,}37\,\text{m/s}$, $\beta = 165^\circ$, $k = 0{,}90$ → hasil: $P_{\text{roda}} = 250(30{,}87)(1{,}869)(27{,}37) = 394{,}8\,\text{kW}$ (efisiensi hidrolik $\eta_h = 93{,}1\%$ terhadap daya jet $424{,}0\,\text{kW}$).</p>
-  <h4>Batas Cakupan</h4>
-  <p>Efisiensi keseluruhan PLTMH masih harus dikalikan efisiensi mekanis dan efisiensi generator.</p>
-  <h4>Keterkaitan</h4>
-  <p>Menyatukan materi Bab 7.C–D, Bab 11.B, dan Bab 12.B dalam satu contoh utuh.</p>
-  <h4>Kesalahan umum</h4>
-  <p>Mengira efisiensi turbin keseluruhan sama dengan efisiensi hidrolik $93\%$ tanpa memperhitungkan rugi nozel, mekanis, dan generator.</p>
-  </details>
-
-  <details>
-  <summary><h3>D. Fungsi Pelat Deflektor Pengaman Saat Kehilangan Beban</h3></summary>
-  <p><strong>Catatan:</strong> Menghubungkan prinsip defleksi Bab 8.C dengan proteksi *runaway speed* pada roda Pelton.</p>
-  <p><strong>Brief:</strong></p>
-  <h4>Tujuan</h4>
-  <p>Pembaca dapat menjelaskan mengapa deflektor jet diperlukan sebelum jarum *spear* menutup perlahan.</p>
-  <h4>Poin bahasan</h4>
-  <p>Jika beban listrik generator tiba-tiba lepas, jarum *spear* tidak boleh menutup mendadak karena berisiko memicu *water hammer* besar di pipa pesat. Sebagai gantinya, pelat deflektor cepat menyabet jet keluar dari mangkuk sehingga torsi turun seketika. Rujukan inti: [S1] (Bab 14), [S3] (Bab 10).</p>
-  <h4>Definisi &amp; notasi</h4>
-  <p>Gaya kejut pada pelat deflektor $F_{\text{def}}$, waktu respons tutup deflektor ($\sim 1\text{–}2\,\text{s}$).</p>
-  <h4>Rumus &amp; prosedur</h4>
-  <p>$F_{\text{def},x} = \dot{m} V_1 (1 - \cos\theta_{\text{def}})$.</p>
-  <h4>Contoh &amp; latihan</h4>
-  <p>Untuk jet Bab 13.B ($\dot{m} = 250\,\text{kg/s}$, $V_1 = 58{,}24\,\text{m/s}$), deflektor yang membelokkan jet $\theta = 30^\circ$ ke samping menerima gaya horizontal awal → hasil: $F_x = 14{,}560(1 - 0{,}866) = 1951\,\text{N}$ dan gaya samping $F_y = 7280\,\text{N}$.</p>
-  <h4>Batas Cakupan</h4>
-  <p>Uraian sekilas tentang dinamika proteksi; sistem kontrol governor dibahas di cabang Kendali.</p>
-  <h4>Keterkaitan</h4>
-  <p>Menghubungkan topik *water hammer* (Bab 9.B) dengan pelat deflektor (Bab 8.C).</p>
-  <h4>Kesalahan umum</h4>
-  <p>Menutup jarum *spear* dalam waktu $1\,\text{s}$ pada pipa pesat panjang sehingga memecahkan pipa.</p>
-  </details>
-
-  <details>
-  <summary><h3>E. Ringkasan Batas Kajian Turbin Pelton dalam Buku Ini</h3></summary>
-  <p><strong>Catatan:</strong> Menegaskan bahwa buku ini hanya mencakup analisis momentum jet pada satu roda Pelton secara ringkas.</p>
-  <p><strong>Brief:</strong></p>
-  <h4>Tujuan</h4>
-  <p>Pembaca dapat memetakan topik Pelton lanjutan (multi-nozel kompleks, kekuatan material, kavitasi) ke literatur mesin turbo.</p>
-  <h4>Poin bahasan</h4>
-  <p>Perhitungan lanjutan seperti desain sistem multi-nozel 4–6 pancaran, keausan erosi pasir kuarsa, getaran poros, dan keseimbangan rotor dilakukan pada buku *Turbin, Pompa, dan Kompresor*. Rujukan inti: [S2] (Bab 12), [S3] (Bab 10).</p>
-  <h4>Definisi &amp; notasi</h4>
-  <p>Cakupan jet tunggal ideal vs perancangan pembangkit listrik tenaga air penuh.</p>
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Gunakan hasil daya Bab 13.C sebagai masukan awal studi kelayakan tenaga air.</p>
-  <h4>Contoh &amp; latihan</h4>
-  <p>Daya jet $424\,\text{kW}$ pada satu nozel dengan $\eta_{\text{nozel}} \approx 96\%$, $\eta_h \approx 93\%$, dan $\eta_{\text{mek-gen}} \approx 92\%$ menghasilkan daya listrik kasar $\approx 348\,\text{kW}$.</p>
-  <h4>Batas Cakupan</h4>
-  <p>Menjaga batas cakupan terhadap rumpun mesin fluida.</p>
-  <h4>Keterkaitan</h4>
-  <p>Menghubungkan Bab 13 ke studi kasus terintegrasi Bab 14.</p>
-  <h4>Kesalahan umum</h4>
-  <p>Mengabaikan erosi partikel padat pada air sungai saat merancang umur nozel dan *splitter*.</p>
-  </details>
-
+<summary><h2>Bab 3: Gaya pada Nozel dan Semburan Bebas</h2></summary>
+<p><strong>Catatan:</strong> Bab ini menganalisis nozel pemadam kebakaran, nozel turbin, dan nosel berujung bebas yang memancarkan fluida ke tekanan atmosfer.</p>
+<details>
+<summary><h3>A. Gaya Tarik atau Tekan Baut pada Nozel Mendatar</h3></summary>
+<p><strong>Catatan:</strong> Fokus bahasan: Menentukan apakah baut flensa nozel mengalami tegangan tarik (<em>tension</em>) atau tekan (<em>compression</em>) saat beroperasi.</p>
+<p><strong>Brief:</strong></p>
+<h4>Tujuan</h4><p>Menentukan apakah baut flensa nozel mengalami tegangan tarik (<em>tension</em>) atau tekan (<em>compression</em>) saat beroperasi.</p>
+<h4>Poin bahasan</h4><p>Nozel mempercepat air menuju tekanan keluar nol (<em>gauge</em>). Persamaan momentum menunjukkan flensa nozel selalu mengalami <strong>gaya tarik ke depan</strong> searah pancaran karena <code>p_1 A_1</code> selalu melampaui <code>ṁ(V_2 − V_1)</code>.</p>
+<h4>Definisi &amp; notasi</h4><p><code>R_x = ṁ(V_2 − V_1) − p_1 A_1</code>; untuk <code>V_2 ≫ V_1</code> dan <code>p_1 = ρ(V_2² − V_1²)/2</code>, baut selalu tertarik menahan nozel agar tidak terpental ke belakang (Cengel &amp; Cimbala, 2018).</p>
+<h4>Rumus &amp; prosedur</h4><p>1. Hitung <code>V_1</code> dan <code>V_2</code> dari debit <code>Q</code>. 2. Hitung tekanan gauge hulu <code>p_1</code> dari Bernoulli. 3. Hitung gaya baut <code>R_x</code> berikut arah tariknya.</p>
+<h4>Contoh &amp; latihan</h4><p>Nozel pemadam <code>D_1 = 0,1 m</code> (<code>A_1 = 0,007854 m²</code>), <code>D_2 = 0,03 m</code> (<code>A_2 = 0,000707 m²</code>), <code>Q = 0,02 m³/s</code>: <code>V_1 = 2,55 m/s</code>, <code>V_2 = 28,3 m/s</code>, <code>p_1 = 397 kPa</code>. <code>R_x = 20(28,3 − 2,55) − 397000(0,007854) = −2603 N</code> (baut <strong>menahan ke kiri</strong> <code>2603 N</code>, terbebani tarik). Latihan: hitung gaya yang harus ditahan tangan pemadam jika <code>D_2 = 0,025 m</code>. Jawaban (pada debit tetap <code>Q = 0,02 m³/s</code>, <code>V_2 = 40,74 m/s</code>, <code>p_1 = 826,8 kPa</code>): <code>R_x = 20(40,74 − 2,55) − 826.800(0,007854) = −5730 N</code> (tarik <code>5730 N</code>).</p>
+<h4>Batas Cakupan</h4><p>Fluida inkompresibel; nozel gas supersonik dibahas pada Buku 10–11.</p>
+<h4>Keterkaitan</h4><p>Aplikasi langsung dari reduser Bab 2/B dengan <code>p_2,g = 0</code>.</p>
+<h4>Kesalahan umum</h4><p>Mengira nozel hanya mendorong operator sebesar <code>ṁ V_2</code> padahal gaya tekan <code>p_1 A_1</code> jauh lebih besar.</p>
 </details>
-
 <details>
-<summary><h2>Bab 14: Studi Kasus Rekayasa Terintegrasi</h2></summary>
-<p><strong>Catatan:</strong> Bab ini memandu pembaca menyelesaikan tiga skenario desain nyata dari input data lapangan hingga verifikasi gaya baut dan pondasi.</p>
-
-  <details>
-  <summary><h3>A. Kasus 1: Gaya Jangkar pada Belokan Pipa Induk Air Bersih</h3></summary>
-  <p><strong>Catatan:</strong> Menghitung beban lengkap pada *elbow* $90^\circ$ DN300 termasuk lonjakan uji tekanan hidrostatis.</p>
-  <p><strong>Brief:</strong></p>
-  <h4>Tujuan</h4>
-  <p>Pembaca dapat membandingkan gaya jangkar saat operasi normal versus saat pengujian tekan $1{,}5\times$.</p>
-  <h4>Poin bahasan</h4>
-  <p>Pipa DN300 ($D = 0{,}30\,\text{m}$) mengalirkan $Q = 0{,}20\,\text{m}^3/\text{s}$ pada tekanan operasi $p = 400\,\text{kPa}$ (tekanan uji $600\,\text{kPa}$). Pada pipa besar, komponen tekanan statis mendominasi komponen momentum. Rujukan inti: [S1] (Bab 6), [S2] (Bab 5).</p>
-  <h4>Definisi &amp; notasi</h4>
-  <p>Luas penampang $A = 0{,}0707\,\text{m}^2$, kecepatan $V = 2{,}83\,\text{m/s}$, $\dot{m}V = 566\,\text{N}$.</p>
-  <h4>Rumus &amp; prosedur</h4>
-  <p>$R = \sqrt{2}(pA + \dot{m}V)$ (belokan $90^\circ$ berdiameter sama).</p>
-  <h4>Contoh &amp; latihan</h4>
-  <p>Saat operasi ($400\,\text{kPa}$): $pA = 28{,}27\,\text{kN}$, $R_{\text{op}} = 40{,}78\,\text{kN}$. Saat uji tekan statis ($600\,\text{kPa}, V=0$): $R_{\text{uji}} = \sqrt{2}(42{,}41) = 59{,}98\,\text{kN}$ → hasil: beban desain blok jangkar harus mengikuti <strong>$60\,\text{kN}$</strong>.</p>
-  <h4>Batas Cakupan</h4>
-  <p>Tidak mencakup analisis tegangan dinding pipa tipis (ASME B31.3).</p>
-  <h4>Keterkaitan</h4>
-  <p>Mengintegrasikan Bab 5.A dan Bab 5.E.</p>
-  <h4>Kesalahan umum</h4>
-  <p>Menetapkan ukuran pondasi berdasarkan tekanan operasi normal dan melupakan tekanan uji hidrostatis.</p>
-  </details>
-
-  <details>
-  <summary><h3>B. Kasus 2: Tumbukan Jet Pembersih Industri (*Waterjet Cleaning*)</h3></summary>
-  <p><strong>Catatan:</strong> Menghitung gaya tolak nozel dan gaya tumbuk pada permukaan baja agar operator/robot aman.</p>
-  <p><strong>Brief:</strong></p>
-  <h4>Tujuan</h4>
-  <p>Pembaca dapat menghitung kedua sisi gaya: pada permukaan benda kerja dan pada lengan pemegang nozel.</p>
-  <h4>Poin bahasan</h4>
-  <p>Nozel bertekanan tinggi $p_1 = 20\,\text{MPa}$ memancarkan jet kecil $d = 1{,}5\,\text{mm}$ untuk membersihkan kerak pelat baja. Tekanan tinggi menghasilkan kecepatan besar meskipun debitnya kecil. Rujukan inti: [S1] (Sec. 6-4), [S3] (Bab 4).</p>
-  <h4>Definisi &amp; notasi</h4>
-  <p>Luas jet $A_j = 1{,}767\times 10^{-6}\,\text{m}^2$, koefisien $C_v = 0{,}95$.</p>
-  <h4>Rumus &amp; prosedur</h4>
-  <p>$V_2 = C_v \sqrt{2 p_1 / \rho}$ dan $F = \rho A_j V_2^2$.</p>
-  <h4>Contoh &amp; latihan</h4>
-  <p>Menghitung gaya: $V_2 = 0{,}95\sqrt{40{,}000} = 190\,\text{m/s}$, $\dot{m} = 0{,}336\,\text{kg/s}$, → hasil: gaya tolak nozel maupun gaya tumbuk pelat datar adalah $F = 63{,}8\,\text{N}$ (masih aman dipegang satu tangan dengan dudukan bahu).</p>
-  <h4>Batas Cakupan</h4>
-  <p>Fokus pada gaya rata-rata; pengikisan material kerak adalah interaksi mikro-erosi di luar cakupan.</p>
-  <h4>Keterkaitan</h4>
-  <p>Menerapkan Bab 4.E dan Bab 6.A.</p>
-  <h4>Kesalahan umum</h4>
-  <p>Meremehkan kecepatan semburan air kecil karena debitnya hanya sekitar $20\,\text{L/min}$.</p>
-  </details>
-
-  <details>
-  <summary><h3>C. Kasus 3: Perancangan Dasar Deflektor Uji Bangku Mesin Turbin</h3></summary>
-  <p><strong>Catatan:</strong> Menentukan beban horizontal, vertikal, dan torsi guling rangka pelat deflektor $135^\circ$.</p>
-  <p><strong>Brief:</strong></p>
-  <h4>Tujuan</h4>
-  <p>Pembaca dapat menguji stabilitas guling pelat deflektor terhadap berat pondasi bajanya.</p>
-  <h4>Poin bahasan</h4>
-  <p>Pelat deflektor dipasang setinggi $h = 1{,}2\,\text{m}$ di atas lantai untuk membelokkan air buangan uji turbin ($\dot{m} = 80\,\text{kg/s}, V_1 = 25\,\text{m/s}, k = 0{,}92$). Rujukan inti: [S2] (Bab 5), [S4] (Sec. 3.4).</p>
-  <h4>Definisi &amp; notasi</h4>
-  <p>Momen guling $M_g = F_x \cdot h$, lengan penahan berat rangka $L_b$.</p>
-  <h4>Rumus &amp; prosedur</h4>
-  <p>$F_x = \dot{m}V_1(1 - k\cos 135^\circ)$ dan $F_y = \dot{m}V_1 k\sin 135^\circ$.</p>
-  <h4>Contoh &amp; latihan</h4>
-  <p>Gaya horizontal $F_x = 2000(1 + 0{,}6505) = 3301\,\text{N}$, gaya tekan ke bawah $F_y = 1301\,\text{N}$ → hasil: momen guling di pangkal kaki rangka $M_g = 3301 \times 1{,}2 = 3961\,\text{N}\cdot\text{m}$.</p>
-  <h4>Batas Cakupan</h4>
-  <p>Arah belok ke atas membuat komponen reaksi air pada pelat menekan ke bawah (membantu stabilitas), sedangkan bila dibelokkan ke bawah gaya reaksi mengangkat rangka.</p>
-  <h4>Keterkaitan</h4>
-  <p>Menghubungkan Bab 8.C dan Bab 12.C.</p>
-  <h4>Kesalahan umum</h4>
-  <p>Mendesain rangka deflektor hanya untuk menahan gaya horizontal $F_x$ tanpa memperhitungkan momen guling $F_x h$.</p>
-  </details>
-
-  <details>
-  <summary><h3>D. Verifikasi Konsistensi Gaya Melalui Uji Keseimbangan Daya dan Massa</h3></summary>
-  <p><strong>Catatan:</strong> Memastikan tidak ada kekeliruan input pada ketiga kasus dengan uji silang kontinuitas dan batasan energi.</p>
-  <p><strong>Brief:</strong></p>
-  <h4>Tujuan</h4>
-  <p>Pembaca dapat menjalankan tiga uji kewajaran cepat pada setiap hasil perhitungan studi kasus.</p>
-  <h4>Poin bahasan</h4>
-  <p>Tiga uji kewajaran: (1) laju massa keluar = masuk, (2) gaya tidak boleh melebihi $2\dot{m}V$ pada jet bebas tanpa perbedaan tekanan, (3) daya poros turbin tidak pernah melebihi daya kinetik jet $\frac{1}{2}\dot{m}V^2$. Rujukan inti: [S1] (Bab 6), [S2] (Bab 5).</p>
-  <h4>Definisi &amp; notasi</h4>
-  <p>Batas atas teoritis gaya jet bebas ($2\dot{m}V$), batas atas daya ($\frac{1}{2}\dot{m}V^2$).</p>
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Cek: $F_{\text{jet}} \le 2\dot{m}V$ dan $\eta_h = P/(\frac{1}{2}\dot{m}V^2) \le 1$.</p>
-  <h4>Contoh &amp; latihan</h4>
-  <p>Pada Kasus 2, daya jet adalah $0{,}5(0{,}336)(190)^2 = 6{,}06\,\text{kW}$; jika seorang analis mengklaim turbin kecil mendapat $8\,\text{kW}$ dari nozel itu → hasil: <strong>mustahil</strong> (melanggar kekekalan energi).</p>
-  <h4>Batas Cakupan</h4>
-  <p>Berlaku pada seluruh fluida inkompresibel tunak tanpa sumber energi eksternal.</p>
-  <h4>Keterkaitan</h4>
-  <p>Menjadi penutup disiplin verifikasi sebelum masuk ke bab eksperimen dan latihan.</p>
-  <h4>Kesalahan umum</h4>
-  <p>Langsung menyerahkan hasil simulasi atau hitungan kalkulator tanpa memeriksa batas fisik maksimum.</p>
-  </details>
-
-  <details>
-  <summary><h3>E. Daftar Periksa Audit Perhitungan Gaya Pipa dan Deflektor</h3></summary>
-  <p><strong>Catatan:</strong> Menyediakan lembar periksa 8 butir sebelum menyerahkan gambar beban ke tim struktur/sipil.</p>
-  <p><strong>Brief:</strong></p>
-  <h4>Tujuan</h4>
-  <p>Pembaca dapat memverifikasi bahwa setiap angka beban jangkar mencantumkan kondisi operasi, uji tekan, arah vektor, dan asumsi.</p>
-  <h4>Poin bahasan</h4>
-  <p>Delapan butir wajib: (1) sketsa CV, (2) sistem koordinat, (3) tekanan gage konsisten, (4) nilai $\beta$ dinyatakan, (5) berat fluida pipa besar dicek, (6) kondisi uji hidrostatis dicek, (7) tanda aksi-reaksi ke struktur dibalik benar, (8) satuan SI konsisten. Rujukan inti: [S1] (Bab 6), [S3] (Bab 4).</p>
-  <h4>Definisi &amp; notasi</h4>
-  <p>Status lolos/revisi per butir audit.</p>
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Aturan rilis: $0$ butir tidak terverifikasi sebelum diserahkan ke perencana pondasi.</p>
-  <h4>Contoh &amp; latihan</h4>
-  <p>Menemukan kesalahan umum saat insinyur melaporkan gaya reaksi *pada fluida* ($R_x$) sebagai gaya *pada baut* tanpa membalik tanda pada satu dokumen spesifikasi.</p>
-  <h4>Batas Cakupan</h4>
-  <p>Standar internal dokumen rekayasa mekanikal dasar.</p>
-  <h4>Keterkaitan</h4>
-  <p>Menjembatani hasil hitungan buku ini ke pekerjaan teknik sipil/struktur.</p>
-  <h4>Kesalahan umum</h4>
-  <p>Menulis angka gaya hanya sebagai skalar tanpa anak panah arah vektor pada gambar kerja.</p>
-  </details>
-
+<summary><h3>B. Pengaruh Kehilangan Energi Internal Nozel</h3></summary>
+<p><strong>Catatan:</strong> Fokus bahasan: Mengukur koreksi gaya nozel ketika efisiensi atau koefisien kecepatan nozel <code>C_v &lt; 1</code>.</p>
+<p><strong>Brief:</strong></p>
+<h4>Tujuan</h4><p>Mengukur koreksi gaya nozel ketika efisiensi atau koefisien kecepatan nozel <code>C_v &lt; 1</code>.</p>
+<h4>Poin bahasan</h4><p>Gesekan dinding nozel menurunkan kecepatan keluar aktual menjadi <code>V_2 = C_v √(2 p_1/ρ + V_1²)</code>. Dengan tekanan hulu <code>p_1</code> tetap, gesekan kecil justru sedikit memperkecil debit dan gaya pancar.</p>
+<h4>Definisi &amp; notasi</h4><p>Koefisien kecepatan <code>C_v = V_2,aktual / V_2,ideal</code> (lazim <code>0,95–0,99</code> untuk nozel halus) (Munson et al., 2013).</p>
+<h4>Rumus &amp; prosedur</h4><p>1. Hitung kecepatan ideal <code>V_2,id</code> via Bernoulli. 2. Kalikan dengan <code>C_v</code> untuk memperoleh <code>V_2,akt</code>. 3. Hitung ulang debit <code>Q = A_2 V_2,akt</code> dan gaya baut <code>R_x</code>.</p>
+<h4>Contoh &amp; latihan</h4><p>Jika <code>p_1 = 400 kPa</code> (<code>V_1</code> kecil), <code>V_2,id = 28,28 m/s</code>. Dengan <code>C_v = 0,96</code>, <code>V_2,akt = 27,15 m/s</code> (penurunan kecepatan <code>4%</code>, penurunan fluks momentum sekitar <code>8%</code>). Latihan: hitung <code>V_2,akt</code> bila <code>C_v = 0,92</code>. Jawaban: <code>26,02 m/s</code>.</p>
+<h4>Batas Cakupan</h4><p>Tidak mencakup atomisasi tetesan akibat tegangan permukaan.</p>
+<h4>Keterkaitan</h4><p>Menghubungkan idealisasi Bernoulli dengan performa nozel nyata.</p>
+<h4>Kesalahan umum</h4><p>Melupakan bahwa perubahan <code>V_2</code> menurunkan baik suku <code>ṁ</code> maupun faktor <code>V_2</code> secara kuadratik.</p>
 </details>
-
 <details>
-<summary><h2>Bab 15: Eksperimen Laboratorium, Pengukuran, dan Analisis Galat</h2></summary>
-<p><strong>Catatan:</strong> Bab ini memandu pelaksanaan praktikum tumbukan jet dan pengukuran momentum aliran serta cara menafsirkan selisih data terhadap teori.</p>
-
-  <details>
-  <summary><h3>A. Persiapan Alat *Impact of Jet* dan Prosedur Kalibrasi Nol</h3></summary>
-  <p><strong>Catatan:</strong> Menjelaskan tata letak pipa pengumpan, nozel vertikal, pelat target, sel beban, dan tangki ukur debit.</p>
-  <p><strong>Brief:</strong></p>
-  <h4>Tujuan</h4>
-  <p>Pembaca dapat melakukan kalibrasi nol neraca gaya dan memastikan keselarasan sumbu vertikal jet.</p>
-  <h4>Poin bahasan</h4>
-  <p>Sebelum aliran dibuka, pelat uji ditimbang nol (*tare*) agar massa logam pelat tidak mencemari hasil gaya fluida. Kelurusan vertikal nozel memastikan tidak ada komponen gaya samping yang menggesek bantalan pemandu. Rujukan inti: [S2] (Bab 5), [S3] (Bab 4).</p>
-  <h4>Definisi &amp; notasi</h4>
-  <p>Massa penyeimbang/beban kalibrasi $m_b$, jarak ujung nozel ke pelat $h_0$ (m).</p>
-  <h4>Rumus &amp; prosedur</h4>
-  <p>$F_{\text{ukur}} = m_b g$ (pada neraca lengan imbang).</p>
-  <h4>Contoh &amp; latihan</h4>
-  <p>Bila jarak nozel ke pelat $h_0 = 0{,}05\,\text{m}$ dan kecepatan keluar nozel $V_0 = 5{,}0\,\text{m/s}$, koreksi perlambatan gravitasi → hasil: $V_{\text{tumbuk}} = \sqrt{5^2 - 2(9{,}81)(0{,}05)} = 4{,}90\,\text{m/s}$ (gaya turun $4\%$).</p>
-  <h4>Batas Cakupan</h4>
-  <p>Pengamatan fokus pada aparatus laboratorium skala meja.</p>
-  <h4>Keterkaitan</h4>
-  <p>Menerapkan prinsip eksperimental yang diperkenalkan di Bab 1.E.</p>
-  <h4>Kesalahan umum</h4>
-  <p>Mengabaikan koreksi perlambatan gravitasi pada nozel vertikal berkecepatan rendah.</p>
-  </details>
-
-  <details>
-  <summary><h3>B. Pengukuran Debit Massal dengan Metode Waktu Tampung</h3></summary>
-  <p><strong>Catatan:</strong> Menggunakan tangki timbang dan *stopwatch* untuk memperoleh debit aktual dengan ketidakpastian rendah.</p>
-  <p><strong>Brief:</strong></p>
-  <h4>Tujuan</h4>
-  <p>Pembaca dapat menghitung laju aliran massa $\dot{m} = \Delta m / \Delta t$ beserta perkiraan galatnya.</p>
-  <h4>Poin bahasan</h4>
-  <p>Pengukuran volumetrik atau gravimetrik langsung sering lebih akurat dibandingkan *rotameter* murah bila rentang waktu tampung cukup panjang ($\ge 30\,\text{s}$). Rujukan inti: [S1] (Bab 8), [S2] (Bab 5).</p>
-  <h4>Definisi &amp; notasi</h4>
-  <p>Massa air tertampung $\Delta m$ (kg), durasi tampung $\Delta t$ (s).</p>
-  <h4>Rumus &amp; prosedur</h4>
-  <p>$\dot{m} = \frac{\Delta m}{\Delta t}$ dan $V_0 = \frac{\dot{m}}{\rho A_0}$.</p>
-  <h4>Contoh &amp; latihan</h4>
-  <p>Terkumpul $\Delta m = 12{,}0\,\text{kg}$ air dalam $\Delta t = 40{,}0\,\text{s}$ melewati nozel $d_0 = 8\,\text{mm}$ ($A_0 = 5{,}027\times 10^{-5}\,\text{m}^2$) → hasil: $\dot{m} = 0{,}30\,\text{kg/s}$ dan $V_0 = 5{,}97\,\text{m/s}$.</p>
-  <h4>Batas Cakupan</h4>
-  <p>Suhu air dianggap $20^\circ\text{C}$ ($\rho = 998\,\text{kg/m}^3$, didekati $1000\,\text{kg/m}^3$).</p>
-  <h4>Keterkaitan</h4>
-  <p>Digunakan untuk menghitung gaya teoretis di Bab 15.C.</p>
-  <h4>Kesalahan umum</h4>
-  <p>Mengambil waktu tampung terlalu singkat ($3\text{–}5\,\text{s}$) sehingga galat refleks tangan menekan *stopwatch* sangat besar.</p>
-  </details>
-
-  <details>
-  <summary><h3>C. Regresi Linier Gaya terhadap Fluks Momentum ($F$ vs $\dot{m}V$)</h3></summary>
-  <p><strong>Catatan:</strong> Memplot lima sampai tujuh titik debit berbeda untuk memperoleh kemiringan garis lurus (*slope*).</p>
-  <p><strong>Brief:</strong></p>
-  <h4>Tujuan</h4>
-  <p>Pembaca dapat membandingkan kemiringan eksperimental terhadap nilai teoretis ($1{,}0$ pelat datar, $2{,}0$ mangkuk $180^\circ$).</p>
-  <h4>Poin bahasan</h4>
-  <p>Plot linier $F_{\text{ukur}}$ pada sumbu vertikal terhadap $\dot{m}V$ pada sumbu horizontal langsung memperlihatkan apakah alat memiliki *offset* gesek atau kehilangan energi konsisten di seluruh rentang debit. Rujukan inti: [S2] (Bab 5), [S4] (Bab 3).</p>
-  <h4>Definisi &amp; notasi</h4>
-  <p>Kemiringan regresi $m_{\text{reg}} = \Delta F / \Delta(\dot{m}V)$.</p>
-  <h4>Rumus &amp; prosedur</h4>
-  <p>$F_{\text{ukur}} = m_{\text{reg}} (\dot{m}V) + c_0$.</p>
-  <h4>Contoh &amp; latihan</h4>
-  <p>Pada pengujian mangkuk setengah bola, lima titik data menghasilkan kemiringan regresi $m_{\text{reg}} = 1{,}86$ (teori ideal $2{,}00$) → hasil: koefisien pengurangan kecepatan rata-rata $k = 1{,}86 - 1 = 0{,}86$.</p>
-  <h4>Batas Cakupan</h4>
-  <p>Mengasumsikan efek gesekan sebanding di seluruh rentang kecepatan turbulen uji.</p>
-  <h4>Keterkaitan</h4>
-  <p>Menggunakan metode rasio dari Bab 12.E dalam format grafik eksperimen.</p>
-  <h4>Kesalahan umum</h4>
-  <p>Hanya mengambil satu titik pengukuran debit lalu menyimpulkan keakuratan teori.</p>
-  </details>
-
-  <details>
-  <summary><h3>D. Perambatan Ketidakpastian pada Perhitungan $\rho A V^2$</h3></summary>
-  <p><strong>Catatan:</strong> Menunjukkan mengapa ketidakpastian pengukuran diameter nozel $d_0$ berdampak paling besar pada hasil gaya teoretis.</p>
-  <p><strong>Brief:</strong></p>
-  <h4>Tujuan</h4>
-  <p>Pembaca dapat menghitung ketidakpastian relatif gabungan dari kesalahan ukur debit dan diameter nozel.</p>
-  <h4>Poin bahasan</h4>
-  <p>Karena $F = \frac{4 \dot{m}^2}{\pi \rho d_0^2}$, ketidakpastian relatif $F$ mengandung dua kali ketidakpastian relatif $\dot{m}$ dan dua kali ketidakpastian relatif $d_0$. Rujukan inti: [S1] (Bab 1), [S2] (Bab 1).</p>
-  <h4>Definisi &amp; notasi</h4>
-  <p>Ketidakpastian relatif $u_{\dot{m}}/\dot{m}$ dan $u_d/d_0$.</p>
-  <h4>Rumus &amp; prosedur</h4>
-  <p>$\frac{u_F}{F} = \sqrt{\left(2\frac{u_{\dot{m}}}{\dot{m}}\right)^2 + \left(2\frac{u_d}{d_0}\right)^2}$.</p>
-  <h4>Contoh &amp; latihan</h4>
-  <p>Jika $u_{\dot{m}}/\dot{m} = 1{,}5\%$ dan $u_d/d_0 = 2{,}0\%$ → hasil: ketidakpastian gabungan gaya teoretis adalah $u_F/F = \sqrt{3^2 + 4^2} = 5{,}0\%$.</p>
-  <h4>Batas Cakupan</h4>
-  <p>Mengabaikan ketidakpastian kecil pada massa jenis air $\rho$.</p>
-  <h4>Keterkaitan</h4>
-  <p>Menjelaskan secara ilmiah mengapa selisih $4\text{–}6\%$ antara teori dan laboratorium adalah wajar.</p>
-  <h4>Kesalahan umum</h4>
-  <p>Mengukur diameter dalam nozel dengan penggaris biasa alih-alih jangka sorong.</p>
-  </details>
-
-  <details>
-  <summary><h3>E. Identifikasi Sumber Galat Sistematis di Lapangan</h3></summary>
-  <p><strong>Catatan:</strong> Menelaah empat penyebab utama deviasi data selain ketidakpastian alat ukur.</p>
-  <p><strong>Brief:</strong></p>
-  <h4>Tujuan</h4>
-  <p>Pembaca dapat membedakan galat acak (*random error*) dari galat sistematis akibat fisika aliran nyata.</p>
-  <h4>Poin bahasan</h4>
-  <p>Empat sumber sistematis utama: (1) percikan balik tidak seragam, (2) gesekan permukaan pelat, (3) kehilangan kecepatan udara pada jarak terbang jauh, dan (4) koreksi momentum $\beta \gt 1$ bila aliran keluar nozel tidak seragam. Rujukan inti: [S1] (Bab 6), [S3] (Bab 4).</p>
-  <h4>Definisi &amp; notasi</h4>
-  <p>Efek $\beta \gt 1$ (menaikkan gaya) vs efek gesekan $k \lt 1$ (menurunkan gaya).</p>
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Evaluasi bersih: apakah $F_{\text{ukur}}$ selalu di bawah teori ($k$ dominan) atau sedikit di atas teori ($\beta$ dominan)?</p>
-  <h4>Contoh &amp; latihan</h4>
-  <p>Pada pelat datar uji, kadang $F_{\text{ukur}}$ terbaca $2\%$ *di atas* teori sederhana $\rho A V^2$ karena profil kecepatan laminar $\beta \approx 1{,}03\text{–}1{,}33$ di nozel berdiameter sangat sempit.</p>
-  <h4>Batas Cakupan</h4>
-  <p>Tidak mencakup pengolahan data statistik lanjut di luar regresi linear.</p>
-  <h4>Keterkaitan</h4>
-  <p>Menutup bagian eksperimen sebelum lokakarya soal Bab 16.</p>
-  <h4>Kesalahan umum</h4>
-  <p>Langsung menyalahkan kerusakan alat timbang ketika gaya terukur meleset sedikit di atas rumus ideal $\beta = 1$.</p>
-  </details>
-
+<summary><h3>C. Nozel Kemiringan Sudut Vertikal dan Efek Berat Fluida</h3></summary>
+<p><strong>Catatan:</strong> Fokus bahasan: Menghitung kedua komponen gaya reaksi (<code>R_x, R_y</code>) pada nozel yang mengarah miring ke atas.</p>
+<p><strong>Brief:</strong></p>
+<h4>Tujuan</h4><p>Menghitung kedua komponen gaya reaksi (<code>R_x, R_y</code>) pada nozel yang mengarah miring ke atas.</p>
+<h4>Poin bahasan</h4><p>Ketika sumbu pancaran membentuk sudut <code>θ</code> terhadap bidang datar, momentum keluar terurai ke sumbu <code>x</code> (<code>ṁ V_2 cos θ</code>) dan sumbu <code>y</code> (<code>ṁ V_2 sin θ</code>). Gaya angkat vertikal <code>R_y</code> turut dikoreksi oleh berat air <code>W_CV</code> di dalam kerucut nozel.</p>
+<h4>Definisi &amp; notasi</h4><p><code>R_x = ṁ(V_2 cos θ − V_1) − p_1 A_1</code>; <code>R_y = ṁ V_2 sin θ + W_CV</code> (Fox et al., 2020).</p>
+<h4>Rumus &amp; prosedur</h4><p>1. Urai vektor kecepatan keluar ke komponen <code>x</code> dan <code>y</code>. 2. Tambahkan massa fluida dalam nozel <code>W_CV = ρ g ∀_CV</code>. 3. Hitung resultan gaya <code>R = √(R_x² + R_y²)</code>.</p>
+<h4>Contoh &amp; latihan</h4><p>Air <code>ṁ = 15 kg/s</code>, <code>V_1 = 2 m/s</code>, <code>V_2 = 20 m/s</code>, sudut <code>θ = 30°</code>, <code>W_CV = 40 N</code>, <code>p_1 A_1 = 1500 N</code>: <code>R_x = 15(17,32 − 2) − 1500 = −1270 N</code>, <code>R_y = 15(10) + 40 = +190 N</code>. Latihan: hitung besar resultan <code>R</code>. Jawaban: <code>1284 N</code>.</p>
+<h4>Batas Cakupan</h4><p>Mengabaikan hambatan udara terhadap semburan setelah keluar dari mulut nozel.</p>
+<h4>Keterkaitan</h4><p>Menjembatani analisis 1D Bab 2 menuju belokan 2D Bab 4.</p>
+<h4>Kesalahan umum</h4><p>Menambahkan berat <code>W_CV</code> ke arah sumbu <code>+y</code> dengan tanda terbalik.</p>
 </details>
-
 <details>
-<summary><h2>Bab 16: Lokakarya Latihan Hitungan Bertingkat</h2></summary>
-<p><strong>Catatan:</strong> Bab ini berisi soal latihan terstruktur dari tingkat dasar hingga masalah gabungan lengkap dengan contoh penyelesaian dan latihan mandiri ber-kunci.</p>
-
-  <details>
-  <summary><h3>A. Level 1: Fluks Momentum dan Faktor Koreksi $\beta$</h3></summary>
-  <p><strong>Catatan:</strong> Melatih penghitungan laju aliran massa, kecepatan rata-rata, dan fluks momentum laminar vs turbulen.</p>
-  <p><strong>Brief:</strong></p>
-  <h4>Tujuan</h4>
-  <p>Pembaca dapat menyelesaikan perhitungan fluks momentum pipa lurus tanpa salah konversi satuan.</p>
-  <h4>Poin bahasan</h4>
-  <p>Latihan membandingkan nilai fluks momentum seragam ($\beta = 1$) terhadap aliran laminar parabolik penuh ($\beta = 4/3$). Rujukan inti: [S1] (Sec. 6-4), [S2] (Bab 5).</p>
-  <h4>Definisi &amp; notasi</h4>
-  <p>Diameter $D$, debit $Q$, faktor koreksi $\beta$.</p>
-  <h4>Rumus &amp; prosedur</h4>
-  <p>$\dot{M} = \beta \rho Q V_{\text{avg}}$.</p>
-  <h4>Contoh &amp; latihan</h4>
-  <p>Oli ($\rho = 860\,\text{kg/m}^3$) mengalir laminar dalam pipa $D = 0{,}05\,\text{m}$ ($A = 1{,}963\times 10^{-3}\,\text{m}^2$) pada $Q = 0{,}002\,\text{m}^3/\text{s}$ → hasil: $V = 1{,}02\,\text{m/s}$, $\dot{M} = (4/3)(860)(0{,}002)(1{,}02) = 2{,}34\,\text{N}$. Latihan mandiri: ulangi untuk air ($\rho = 1000\,\text{kg/m}^3$) aliran turbulen ($\beta = 1{,}02$) pada $Q = 0{,}01\,\text{m}^3/\text{s}$ dan $A = 0{,}002\,\text{m}^2$ → kunci: $V = 5\,\text{m/s}$, $\dot{M} = 51{,}0\,\text{N}$.</p>
-  <h4>Batas Cakupan</h4>
-  <p>Profil kecepatan diasumsikan simetris aksial penuh.</p>
-  <h4>Keterkaitan</h4>
-  <p>Menguji penguasaan Bab 1.B dan Bab 2.D.</p>
-  <h4>Kesalahan umum</h4>
-  <p>Melupakan faktor $\beta = 4/3$ ketika fluida sangat kental mengalir laminar.</p>
-  </details>
-
-  <details>
-  <summary><h3>B. Level 2: Nozel Horizontal dan Reducer Tertutup</h3></summary>
-  <p><strong>Catatan:</strong> Melatih penerapan gabungan kontinuitas, Bernoulli, dan momentum pada pipa menyempit.</p>
-  <p><strong>Brief:</strong></p>
-  <h4>Tujuan</h4>
-  <p>Pembaca dapat menghitung tekanan pangkal dan gaya tarik flens pada nozel maupun *reducer*.</p>
-  <h4>Poin bahasan</h4>
-  <p>Latihan berangka nyata agar pembaca terampil membedakan kondisi $p_2 = 0$ (terbuka) dari $p_2 \gt 0$ (tertutup). Rujukan inti: [S1] (Sec. 6-4), [S3] (Bab 4).</p>
-  <h4>Definisi &amp; notasi</h4>
-  <p>Rasio luas $A_1/A_2$, tekanan gage $p_1, p_2$.</p>
-  <h4>Rumus &amp; prosedur</h4>
-  <p>$F_x = p_1 A_1 - p_2 A_2 - \dot{m}(V_2 - V_1)$.</p>
-  <h4>Contoh &amp; latihan</h4>
-  <p>Nozel terbuka $A_1 = 0{,}008\,\text{m}^2$ ke $A_2 = 0{,}002\,\text{m}^2$, $Q = 0{,}02\,\text{m}^3/\text{s}$ → hasil: $V_1 = 2{,}5\,\text{m/s}$, $V_2 = 10\,\text{m/s}$, $p_1 = 46{,}88\,\text{kPa}$, gaya tarik flens $375 - 150 = 225\,\text{N}$. Latihan mandiri: jika saluran keluar dihubungkan ke pipa bertekanan $p_2 = 100\,\text{kPa}$ (sehingga $p_1 = 146{,}88\,\text{kPa}$), hitung $F_x$ → kunci: $1175 - 200 - 150 = 825\,\text{N}$.</p>
-  <h4>Batas Cakupan</h4>
-  <p>Asumsi tidak ada rugi gesek internal pada nozel.</p>
-  <h4>Keterkaitan</h4>
-  <p>Menguji penguasaan Bab 3.D dan Bab 4.A–B.</p>
-  <h4>Kesalahan umum</h4>
-  <p>Menyamakan $p_2$ dengan nol pada sambungan pipa *reducer* yang masih tertutup.</p>
-  </details>
-
-  <details>
-  <summary><h3>C. Level 3: Belokan Pipa 2D dengan Sudut $60^\circ$</h3></summary>
-  <p><strong>Catatan:</strong> Melatih proyeksi gaya tekanan dan vektor momentum pada belokan non-siku.</p>
-  <p><strong>Brief:</strong></p>
-  <h4>Tujuan</h4>
-  <p>Pembaca dapat menghitung $F_x$, $F_y$, resultan $R$, dan sudut arah gaya jangkar.</p>
-  <h4>Poin bahasan</h4>
-  <p>Latihan dua dimensi untuk mengasah ketelitian tanda trigonometri $\cos\theta$ dan $\sin\theta$. Rujukan inti: [S2] (Bab 5), [S4] (Sec. 3.4).</p>
-  <h4>Definisi &amp; notasi</h4>
-  <p>Sudut belok $\theta = 60^\circ$, komponen $F_x, F_y$.</p>
-  <h4>Rumus &amp; prosedur</h4>
-  <p>$F_x = (pA + \dot{m}V)(1 - \cos\theta)$ dan $F_y = (pA + \dot{m}V)\sin\theta$ (bila $A_1=A_2, p_1=p_2$).</p>
-  <h4>Contoh &amp; latihan</h4>
-  <p>Belokan $60^\circ$ seragam ($A = 0{,}01\,\text{m}^2, p = 150\,\text{kPa}, V = 4\,\text{m/s}, \dot{m}V = 160\,\text{N}$) → hasil: $pA + \dot{m}V = 1660\,\text{N}$, $F_x = 830\,\text{N}$, $F_y = 1438\,\text{N}$, resultan $R = 1660\,\text{N}$. Latihan mandiri: pada sudut berapakah resultan gaya belokan seragam sama persis dengan $pA + \dot{m}V$? → kunci: $\theta = 60^\circ$ (segitiga sama sisi!).</p>
-  <h4>Batas Cakupan</h4>
-  <p>Bidang belokan horizontal sehingga berat fluida diabaikan.</p>
-  <h4>Keterkaitan</h4>
-  <p>Menguji penguasaan Bab 5.B.</p>
-  <h4>Kesalahan umum</h4>
-  <p>Menggunakan $60^\circ$ untuk menghitung satu komponen dan $120^\circ$ untuk komponen lainnya.</p>
-  </details>
-
-  <details>
-  <summary><h3>D. Level 4: Pelat Tunggal Bergerak vs Rangkaian Sudu</h3></summary>
-  <p><strong>Catatan:</strong> Membandingkan daya dan efisiensi hidrolik kedua konfigurasi pada jet yang identik.</p>
-  <p><strong>Brief:</strong></p>
-  <h4>Tujuan</h4>
-  <p>Pembaca dapat memilih rumus kecepatan relatif yang benar tanpa tertukar.</p>
-  <h4>Poin bahasan</h4>
-  <p>Latihan ini menguji pembedaan mendasar antara laju massa efektif $\rho A (V-U)$ dan laju massa penuh $\rho A V$. Rujukan inti: [S1] (Sec. 6-4), [S3] (Bab 4).</p>
-  <h4>Definisi &amp; notasi</h4>
-  <p>Kecepatan jet $V_j$, kecepatan sudu $U$, sudut $\beta$.</p>
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Tunggal: $P = \rho A (V_j-U)^2(1 - k\cos\beta)U$; Rangkaian: $P = \rho A V_j (V_j-U)(1 - k\cos\beta)U$.</p>
-  <h4>Contoh &amp; latihan</h4>
-  <p>Jet $\rho A = 2\,\text{kg/m}$, $V_j = 30\,\text{m/s}$, $U = 15\,\text{m/s}$, $\beta = 180^\circ, k = 1$ → hasil: rangkaian sudu menghasilkan $P = 2(30)(15)(2)(15) = 27{,}0\,\text{kW}$ ($100\%$ ideal), sedangkan satu pelat tunggal hanya menghasilkan $P = 2(15)^2(2)(15) = 13{,}5\,\text{kW}$ ($50\%$). Latihan mandiri: cari daya maksimum satu pelat tunggal saat $U = V_j/3 = 10\,\text{m/s}$ → kunci: $P = 2(20)^2(2)(10) = 16{,}0\,\text{kW}$ ($59{,}3\%$).</p>
-  <h4>Batas Cakupan</h4>
-  <p>Gesekan permukaan sudu diabaikan pada contoh ideal ($k = 1$).</p>
-  <h4>Keterkaitan</h4>
-  <p>Menguji penguasaan Bab 7.B–D.</p>
-  <h4>Kesalahan umum</h4>
-  <p>Menggunakan kecepatan optimal $U = V_j/2$ untuk mengklaim efisiensi maksimum satu pelat tunggal.</p>
-  </details>
-
-  <details>
-  <summary><h3>E. Level 5: Integrasi Nozel, Mangkuk Pelton, dan Dorong Roket</h3></summary>
-  <p><strong>Catatan:</strong> Soal penutup yang menguji kecepatan gerak, daya, dan *thrust* dalam satu rangkaian konsep.</p>
-  <p><strong>Brief:</strong></p>
-  <h4>Tujuan</h4>
-  <p>Pembaca dapat memverifikasi hitungan nozel Pelton dan roket secara mandiri dengan akurat.</p>
-  <h4>Poin bahasan</h4>
-  <p>Dua soal sintesis untuk mengukur kesiapan pembaca beralih ke analisis mesin turbo dan sistem propulsi. Rujukan inti: [S1] (Bab 6, 14), [S3] (Bab 4, 10).</p>
-  <h4>Definisi &amp; notasi</h4>
-  <p>Parameter terpadu $H_{\text{eff}}, C_v, Q, \dot{m}_p, I_{sp}$.</p>
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Gunakan urutan $V_1 \to U_{\text{opt}} \to P$ untuk Pelton dan $c_{\text{eff}} = I_{sp} g_0 \to F_T$ untuk roket.</p>
-  <h4>Contoh &amp; latihan</h4>
-  <p>Nozel Pelton kecil ($H_{\text{eff}} = 50\,\text{m}, C_v = 0{,}97, Q = 0{,}05\,\text{m}^3/\text{s}$) → hasil: $V_1 = 30{,}38\,\text{m/s}$, daya jet $23{,}08\,\text{kW}$. Latihan mandiri: mesin roket kecil memiliki $I_{sp} = 250\,\text{s}$ dan laju propelan $\dot{m}_p = 4\,\text{kg/s}$ dengan $p_e = p_a$; hitung gaya dorong $F_T$ → kunci: $F_T = 4 \times 250 \times 9{,}81 = 9810\,\text{N}$.</p>
-  <h4>Batas Cakupan</h4>
-  <p>Tidak mencakup integrasi ruang bakar maupun desain poros generator.</p>
-  <h4>Keterkaitan</h4>
-  <p>Menguji penguasaan Bab 10.D dan Bab 13.B–C.</p>
-  <h4>Kesalahan umum</h4>
-  <p>Mencampur satuan liter/detik ($50\,\text{L/s}$) langsung sebagai kg/s untuk fluida non-air.</p>
-  </details>
-
+<summary><h3>D. Daya Kinetik Semburan Bebas (Jet Power)</h3></summary>
+<p><strong>Catatan:</strong> Fokus bahasan: Menghitung daya mekanik yang terkandung di dalam aliran fluida berkecepatan tinggi keluar nozel.</p>
+<p><strong>Brief:</strong></p>
+<h4>Tujuan</h4><p>Menghitung daya mekanik yang terkandung di dalam aliran fluida berkecepatan tinggi keluar nozel.</p>
+<h4>Poin bahasan</h4><p>Energi kinetik per satuan waktu yang dibawa semburan bebas disebut <strong>daya jet (<code>P_jet</code>)</strong>. Daya ini berbanding lurus dengan <code>V_2³</code>, sehingga sedikit peningkatan kecepatan melipatgandakan daya secara drastis.</p>
+<h4>Definisi &amp; notasi</h4><p><code>P_jet = ½ ṁ V_2² = ½ ρ A_2 V_2³</code> (White, 2016).</p>
+<h4>Rumus &amp; prosedur</h4><p>1. Hitung kecepatan keluar <code>V_2</code> dari debit dan luas ujung nozel. 2. Hitung laju massa <code>ṁ = ρ A_2 V_2</code>. 3. Evaluasi <code>P_jet = ½ ṁ V_2²</code> dalam watt.</p>
+<h4>Contoh &amp; latihan</h4><p>Nozel <code>A_2 = 0,001 m²</code> memancarkan air pada <code>V_2 = 30 m/s</code> (<code>ṁ = 30 kg/s</code>): <code>P_jet = 0,5 × 30 × 900 = 13.500 W</code> (<code>13,5 kW</code>). Latihan: berapa <code>P_jet</code> jika <code>V_2</code> digandakan menjadi <code>60 m/s</code>? Jawaban: <code>108 kW</code> (<code>8×</code> lebih besar).</p>
+<h4>Batas Cakupan</h4><p>Berlaku pada tekanan keluar atmosferik konstan; daya turbin penuh dibahas pada Bab 8.</p>
+<h4>Keterkaitan</h4><p>Dasar efisiensi konversi energi pada roda Pelton.</p>
+<h4>Kesalahan umum</h4><p>Mengira daya jet hanya berbanding lurus dengan kuadrat kecepatan alih-alih pangkat tiga.</p>
 </details>
-
 <details>
-<summary><h2>Bab 17: Simulasi CFD dan Pemodelan Modern Gaya Aliran (Sekilas)</h2></summary>
-<p><strong>Catatan:</strong> Bab ini mengenalkan bagaimana insinyur modern memvalidasi perhitungan integral CV menggunakan simulasi numerik CFD tanpa masuk ke kode pemrograman solver.</p>
-
-  <details>
-  <summary><h3>A. Kapan Analisis Analitik CV Cukup dan Kapan Perlu CFD</h3></summary>
-  <p><strong>Catatan:</strong> Memberikan panduan pengambilan keputusan antara hitungan tangan cepat dan simulasi komputer mahal.</p>
-  <p><strong>Brief:</strong></p>
-  <h4>Tujuan</h4>
-  <p>Pembaca dapat memilih metode analisis yang proporsional terhadap kompleksitas geometri dan tahap desain.</p>
-  <h4>Poin bahasan</h4>
-  <p>Untuk belokan pipa standar, nozel simetris, atau perkiraan awal Pelton, persamaan momentum integral sudah akurat dalam $2\text{–}5\%$. CFD baru diperlukan bila geometri sangat rumit, terjadi kavitasi, atau terdapat pemisahan aliran 3D kuat. Rujukan inti: [S1] (Bab 15), [S2] (Bab 5).</p>
-  <h4>Definisi &amp; notasi</h4>
-  <p>Akurasi yang dibutuhkan, biaya waktu komputasi, kondisi batas 3D.</p>
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Aturan keputusan: mulai dari analisis analitik CV untuk membatasi rentang desain, baru jalankan CFD untuk penyempurnaan detail.</p>
-  <h4>Contoh &amp; latihan</h4>
-  <p>Mendesain blok jangkar pipa lurus $90^\circ$ cukup selesai dalam $5\,\text{menit}$ memakai hitungan tangan (Bab 5.A), bukan menunggu berjam-jam simulasi CFD.</p>
-  <h4>Batas Cakupan</h4>
-  <p>Pengantar metodologi; bukan tutorial perangkat lunak CFD tertentu.</p>
-  <h4>Keterkaitan</h4>
-  <p>Melengkapi disiplin verifikasi Bab 14.D.</p>
-  <h4>Kesalahan umum</h4>
-  <p>Langsung membuat *mesh* CFD jutaan sel tanpa terlebih dahulu menghitung gaya kasar analitik sebagai pembanding kewajaran.</p>
-  </details>
-
-  <details>
-  <summary><h3>B. Cara Membaca Gaya Tekanan dan Gaya Viskos pada Laporan CFD</h3></summary>
-  <p><strong>Catatan:</strong> Memahami pemisahan kontribusi gaya dinding (*wall pressure force* vs *wall shear force*) dalam keluaran solver.</p>
-  <p><strong>Brief:</strong></p>
-  <h4>Tujuan</h4>
-  <p>Pembaca dapat menafsirkan tabel *force report* CFD dan membandingkannya dengan diagram benda bebas analitik.</p>
-  <h4>Poin bahasan</h4>
-  <p>Solver CFD mengintegrasikan tekanan lokal dan tegangan geser di setiap elemen permukaan batas padat ($\mathbf{F} = \int p\mathbf{n}\,dA + \int \boldsymbol{\tau}_w\,dA$). Pada belokan dan pelat tegak lurus, gaya tekanan mendominasi ($\gt 95\%$); pada pipa lurus panjang, gaya geser yang dominan. Rujukan inti: [S1] (Bab 15), [S4] (Bab 3).</p>
-  <h4>Definisi &amp; notasi</h4>
-  <p>Gaya tekanan (*pressure force*), gaya viskos (*viscous/shear force*), total gaya dinding.</p>
-  <h4>Rumus &amp; prosedur</h4>
-  <p>$\mathbf{F}_{\text{CFD}} = \mathbf{F}_{p} + \mathbf{F}_{\tau}$.</p>
-  <h4>Contoh &amp; latihan</h4>
-  <p>Laporan CFD pada belokan $90^\circ$ menunjukkan gaya tekanan $3150\,\text{N}$ dan gaya geser $35\,\text{N}$ → hasil: total $3185\,\text{N}$ (sangat selaras dengan hitungan analitik $3182\,\text{N}$ di Bab 5.A).</p>
-  <h4>Batas Cakupan</h4>
-  <p>Tidak mencakup pemilihan model turbulensi ($k$-$\varepsilon$ vs $k$-$\omega$ SST).</p>
-  <h4>Keterkaitan</h4>
-  <p>Mengaitkan kembali definisi gaya permukaan pada Bab 1.D.</p>
-  <h4>Kesalahan umum</h4>
-  <p>Membandingkan gaya tekanan CFD saja terhadap gaya total tanpa memeriksa komponen viskos pada aliran fluida kental.</p>
-  </details>
-
-  <details>
-  <summary><h3>C. Uji Kekekalan Massa dan Fluks Momentum di dalam Solver</h3></summary>
-  <p><strong>Catatan:</strong> Memeriksa apakah simulasi telah konvergen secara fisik, bukan sekadar residual turun.</p>
-  <p><strong>Brief:</strong></p>
-  <h4>Tujuan</h4>
-  <p>Pembaca dapat memverifikasi kesalahan bersih neraca massa dan momentum antara inlet dan outlet simulasi.</p>
-  <h4>Poin bahasan</h4>
-  <p>Residual numerik yang rendah tidak selalu menjamin keseimbangan gaya fisik sudah tercapai. Mengecek selisih $\dot{m}_{\text{in}} - \dot{m}_{\text{out}}$ dan gaya dinding terhadap selisih fluks momentum inlet-outlet adalah uji kualitas wajib. Rujukan inti: [S1] (Bab 15), [S3] (Bab 4).</p>
-  <h4>Definisi &amp; notasi</h4>
-  <p>Kesalahan neraca massa (*mass imbalance*), residu iterasi.</p>
-  <h4>Rumus &amp; prosedur</h4>
-  <p>$\varepsilon_m = \frac{|\dot{m}_{\text{in}} - \dot{m}_{\text{out}}|}{\dot{m}_{\text{in}}} \times 100\%$ (target $\lt 0{,}1\%$).</p>
-  <h4>Contoh &amp; latihan</h4>
-  <p>Bila laporan CFD mencatat $\dot{m}_{\text{in}} = 50{,}00\,\text{kg/s}$ dan $\dot{m}_{\text{out}} = 49{,}85\,\text{kg/s}$ → hasil: $\varepsilon_m = 0{,}3\%$ (simulasi belum cukup konvergen, iterasi harus dilanjutkan).</p>
-  <h4>Batas Cakupan</h4>
-  <p>Fokus pada interpretasi fisika, bukan pengaturan numerik skema diskretisasi.</p>
-  <h4>Keterkaitan</h4>
-  <p>Memperkuat kebiasaan verifikasi konsistensi dari Bab 14.D.</p>
-  <h4>Kesalahan umum</h4>
-  <p>Mempercayai gambar kontur warna kecepatan indah dari simulasi tanpa mengecek apakah neraca massa tertutup.</p>
-  </details>
-
-  <details>
-  <summary><h3>D. Peran Model *Volume of Fluid* (VOF) pada Jet Bebas dan Mangkuk Pelton</h3></summary>
-  <p><strong>Catatan:</strong> Mengenalkan konsep simulasi antarmuka dua fasa (air dan udara) secara konseptual.</p>
-  <p><strong>Brief:</strong></p>
-  <h4>Tujuan</h4>
-  <p>Pembaca dapat menjelaskan mengapa analisis jet bebas Pelton membutuhkan model dua fasa VOF.</p>
-  <h4>Poin bahasan</h4>
-  <p>Air yang menyembur keluar dari nozel ke udara lalu membentur mangkuk Pelton membentuk permukaan bebas yang terus berubah. Model VOF melacak fraksi volume air ($\alpha_w = 1$) dan udara ($\alpha_w = 0$) di setiap sel ruang. Rujukan inti: [S1] (Bab 15), [S2] (Bab 12).</p>
-  <h4>Definisi &amp; notasi</h4>
-  <p>Fraksi volume fasa $\alpha_w \in [0, 1]$.</p>
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Batas antarmuka air-udara diwakili kontur $\alpha_w = 0{,}5$.</p>
-  <h4>Contoh &amp; latihan</h4>
-  <p>Pada simulasi tumbukan jet air pada mangkuk bergerak, VOF memperlihatkan percikan balik air yang mengurangi efisiensi aktual sekitar $2\text{–}4\%$ dibanding rumus sederhana.</p>
-  <h4>Batas Cakupan</h4>
-  <p>Pengenalan tingkat konsep tanpa persamaan transpor fraksi volume penuh.</p>
-  <h4>Keterkaitan</h4>
-  <p>Menyambungkan bahasan interferensi jet buangan di Bab 12.B dan Bab 13.A.</p>
-  <h4>Kesalahan umum</h4>
-  <p>Mencoba menyimulasikan jet air terbuka di udara memakai model satu fasa penuh air.</p>
-  </details>
-
-  <details>
-  <summary><h3>E. Visualisasi Garis Arus (*Streamlines*) dan Peta Tekanan untuk Diagnosa Desain</h3></summary>
-  <p><strong>Catatan:</strong> Membaca titik stagnasi (tekanan maksimum) dan zona separasi (tekanan rendah) pada gambar distribusi aliran.</p>
-  <p><strong>Brief:</strong></p>
-  <h4>Tujuan</h4>
-  <p>Pembaca dapat mengenali titik beban puncak pada permukaan pelat atau belokan pipa dari peta kontur tekanan.</p>
-  <h4>Poin bahasan</h4>
-  <p>Di tengah pelat tempat jet menumbuk tegak lurus, kecepatan turun menjadi nol dan tekanan statis memuncak ke $p_{\text{stag}} = \frac{1}{2}\rho V_j^2$. Memahami lokasi titik stagnasi membantu penebalan pelat lokal atau pelindung erosi. Rujukan inti: [S1] (Bab 5, 15), [S4] (Bab 3).</p>
-  <h4>Definisi &amp; notasi</h4>
-  <p>Tekanan stagnasi $p_0 = p_s + \frac{1}{2}\rho V^2$.</p>
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Untuk jet bebas ($p_s = 0$): $p_{\text{stag}} = \frac{1}{2}\rho V_j^2$.</p>
-  <h4>Contoh &amp; latihan</h4>
-  <p>Jet air $V_j = 30\,\text{m/s}$ mengenai pelat baja → hasil: tekanan puncak tepat di titik stagnasi mencapai $0{,}5(1000)(900) = 450\,\text{kPa}$ ($4{,}5\,\text{bar}$).</p>
-  <h4>Batas Cakupan</h4>
-  <p>Tidak memperhitungkan efek kompresibilitas udara pada kecepatan mendekati suara.</p>
-  <h4>Keterkaitan</h4>
-  <p>Menutup pembahasan alat bantu modern sebelum sintesis Bab 18.</p>
-  <h4>Kesalahan umum</h4>
-  <p>Mengira tekanan merata konstan di seluruh luas pelat saat ditumbuk jet.</p>
-  </details>
-
+<summary><h3>E. Nozel Berpengarah Ganda dan Pembagi Aliran</h3></summary>
+<p><strong>Catatan:</strong> Fokus bahasan: Menganalisis keseimbangan gaya pada sambungan T atau cabang Y yang membelah debit menjadi dua semburan.</p>
+<p><strong>Brief:</strong></p>
+<h4>Tujuan</h4><p>Menganalisis keseimbangan gaya pada sambungan T atau cabang Y yang membelah debit menjadi dua semburan.</p>
+<h4>Poin bahasan</h4><p>Persamaan momentum tetap berlaku langsung dengan menjumlahkan seluruh suku keluar: <code>ΣF = ṁ_2 V_2 + ṁ_3 V_3 − ṁ_1 V_1</code>. Pada konfigurasi simetris, komponen gaya lateral saling meniadakan.</p>
+<h4>Definisi &amp; notasi</h4><p><code>ṁ_1 = ṁ_2 + ṁ_3</code>; <code>ΣF_y = ṁ_2 V_2 sin θ_2 − ṁ_3 V_3 sin θ_3</code> (Cengel &amp; Cimbala, 2018).</p>
+<h4>Rumus &amp; prosedur</h4><p>1. Terapkan kekekalan massa untuk mencari pembagian <code>ṁ_2</code> dan <code>ṁ_3</code>. 2. Evaluasi suku <code>x</code> dan <code>y</code> untuk tiap cabang. 3. Periksa simetri gaya.</p>
+<h4>Contoh &amp; latihan</h4><p>Sambungan Y simetris (<code>θ = ±45°</code>), <code>ṁ_1 = 20 kg/s</code> terbagi rata (<code>10 kg/s</code> tiap cabang) dengan <code>V_2 = V_3 = 15 m/s</code>, <code>V_1 = 5 m/s</code>: <code>ΣF_y = 0</code>, <code>ΣF_x = 2 × 10 × 15 cos 45° − 20 × 5 = +112,1 N</code> (dikurangi gaya tekan hulu <code>p_1 A_1</code>). Latihan: hitung <code>ΣF_y</code> jika debit cabang atas <code>12 kg/s</code> dan bawah <code>8 kg/s</code>. Jawaban: <code>+42,4 N</code>.</p>
+<h4>Batas Cakupan</h4><p>Rasio pembagian debit ditentukan oleh geometri/tekanan cabang.</p>
+<h4>Keterkaitan</h4><p>Memperluas penerapan volume kendali multi-keluaran.</p>
+<h4>Kesalahan umum</h4><p>Lupa menjaga kekekalan massa ketika membagi laju aliran pada cabang tidak simetris.</p>
 </details>
-
 <details>
-<summary><h2>Bab 18: Sintesis Prinsip Momentum dan Peta Belajar Lanjutan</h2></summary>
-<p><strong>Catatan:</strong> Bab penutup merangkum sepuluh kaidah inti analisis gaya aliran dan memetakan kelanjutan studi ke rumpun mesin turbo serta sistem termofluida lain.</p>
-
-  <details>
-  <summary><h3>A. Sepuluh Kaidah Emas Analisis Volume Kendali Momentum</h3></summary>
-  <p><strong>Catatan:</strong> Mengemas intisari 17 bab ke dalam daftar aturan saku praktis siap pakai.</p>
-  <p><strong>Brief:</strong></p>
-  <h4>Tujuan</h4>
-  <p>Pembaca dapat mengulas cepat satu masalah gaya aliran dengan sepuluh prinsip verifikasi.</p>
-  <h4>Poin bahasan</h4>
-  <p>Intisari prinsip: (1) tetapkan sumbu koordinat dulu, (2) gambar CV dan FBD tegas, (3) gunakan tekanan gage konsisten, (4) balik tanda reaksi untuk beban struktur, (5) cek apakah $\beta \ne 1$, (6) cek berat fluida pipa besar, (7) cek $p_2$ pada saluran tertutup, (8) bedakan pelat tunggal vs rangkaian sudu, (9) verifikasi batas $2\dot{m}V$, (10) cek kondisi uji tekan statis. Rujukan inti: [S1] (Bab 6), [S2] (Bab 5), [S3] (Bab 4), [S4] (Bab 3).</p>
-  <h4>Definisi &amp; notasi</h4>
-  <p>Skor kepatuhan 10/10 sebelum merilis hasil perhitungan beban.</p>
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Lakukan audit sepuluh langkah sebelum angka gaya dipakai dalam desain mekanis.</p>
-  <h4>Contoh &amp; latihan</h4>
-  <p>Meninjau hitungan belokan pipa $90^\circ$ yang tidak memiliki komponen $F_y$ → hasil: melanggar kaidah (1) dan (2) karena analisis masih 1D skalar.</p>
-  <h4>Batas Cakupan</h4>
-  <p>Ringkasan operasional lintas seluruh bab buku.</p>
-  <h4>Keterkaitan</h4>
-  <p>Menyambungkan seluruh alur kerja dari Bab 1 hingga Bab 17.</p>
-  <h4>Kesalahan umum</h4>
-  <p>Menghafalkan puluhan rumus khusus per kasus tanpa memahami satu persamaan momentum induk RTT.</p>
-  </details>
-
-  <details>
-  <summary><h3>B. Matriks Pemilihan Rumus Gaya Berdasarkan Tipe Aliran</h3></summary>
-  <p><strong>Catatan:</strong> Menyajikan peta ringkas hubungan antara tipe geometri (nozel, belokan, pelat, rotor, roket) dan persamaan kerjanya.</p>
-  <p><strong>Brief:</strong></p>
-  <h4>Tujuan</h4>
-  <p>Pembaca dapat langsung memetakan persoalan baru ke rumus induk dan asumsi yang tepat.</p>
-  <h4>Poin bahasan</h4>
-  <p>Lima keluarga kasus utama: saluran lurus (aksial), belokan/tee (2D vektor), jet bebas diam/bergerak (kecepatan relatif), rotor/turbin (momen momentum), serta roket/kendaraan (non-inersial). Rujukan inti: [S1] (Bab 6), [S2] (Bab 5).</p>
-  <h4>Definisi &amp; notasi</h4>
-  <p>Geometri aliran, status tekanan keluar, status gerak CV.</p>
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Cocokkan kasus baru ke salah satu dari lima keluarga sebelum menghitung.</p>
-  <h4>Contoh &amp; latihan</h4>
-  <p>Menentukan keluarga kasus untuk pompa sentrifugal sederhana → hasil: masuk keluarga rotor/momen momentum (Bab 11.A).</p>
-  <h4>Batas Cakupan</h4>
-  <p>Alat bantu seleksi cepat tanpa menggantikan pemeriksaan asumsi penuh.</p>
-  <h4>Keterkaitan</h4>
-  <p>Memudahkan pembaca meninjau kembali isi buku saat bekerja di lapangan.</p>
-  <h4>Kesalahan umum</h4>
-  <p>Memakai rumus jet bebas ($p_g = 0$) pada belokan pipa bertekanan tinggi ($p_g \gt 0$).</p>
-  </details>
-
-  <details>
-  <summary><h3>C. Panduan Menilai Risiko Kegagalan Mekanis Akibat Beban Fluida</h3></summary>
-  <p><strong>Catatan:</strong> Mengaitkan gaya hidrodinamis dengan mode kegagalan umum di pabrik: patah baut flens, pergeseran pondasi, dan getaran.</p>
-  <p><strong>Brief:</strong></p>
-  <h4>Tujuan</h4>
-  <p>Pembaca dapat mengenali tanda peringatan awal beban momentum berlebih pada instalasi pipa dan nozel.</p>
-  <h4>Poin bahasan</h4>
-  <p>Beban momentum statis yang salah hitung menyebabkan flens bocor atau pipa bergeser saat uji tekan; beban tak-tunak (*water hammer*) menyebabkan retakan tiba-tiba. Rujukan inti: [S1] (Bab 6), [S4] (Bab 3).</p>
-  <h4>Definisi &amp; notasi</h4>
-  <p>Beban statis desain, lonjakan uji hidrostatis ($1{,}5\times$), beban kejut penutupan cepat.</p>
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Sertakan faktor keamanan memadai dan periksa sambungan pada kondisi paling ekstrem (operasi vs uji tekan vs transien).</p>
-  <h4>Contoh &amp; latihan</h4>
-  <p>Flens nozel yang hanya dirancang untuk $\dot{m}V_2 = 450\,\text{N}$ namun menerima gaya tarik tekan $p_1 A_1 = 1900\,\text{N}$ → hasil: berisiko patah baut pada pembukaan katup pertama.</p>
-  <h4>Batas Cakupan</h4>
-  <p>Pengantar keselamatan mekanis; analisis kelelahan dan tegangan baut detail ada di cabang Perancangan Mekanikal.</p>
-  <h4>Keterkaitan</h4>
-  <p>Menghubungkan teori buku ini ke keselamatan operasi industri.</p>
-  <h4>Kesalahan umum</h4>
-  <p>Mengabaikan lonjakan tekanan pembukaan/penutupan katup cepat saat menentukan kekakuan penyangga.</p>
-  </details>
-
-  <details>
-  <summary><h3>D. Peta Lanjutan ke Rumpun Turbin, Pompa, dan Kompresor</h3></summary>
-  <p><strong>Catatan:</strong> Menjelaskan urutan buku berikutnya setelah pembaca menguasai fondasi momentum aliran ini.</p>
-  <p><strong>Brief:</strong></p>
-  <h4>Tujuan</h4>
-  <p>Pembaca dapat menentukan bacaan lanjutan untuk mendalami perancangan mesin turbo secara menyeluruh.</p>
-  <h4>Poin bahasan</h4>
-  <p>Setelah memahami gaya pada nozel, sudut defleksi, dan sketsa awal Pelton, langkah berikutnya adalah mempelajari kurva karakteristik pompa, kavitasi (NPSH), turbin reaksi (Francis/Kaplan), serta kesebangunan tak-berdimensi (*affinity laws*). Rujukan inti: [S1] (Bab 14), [S3] (Bab 10).</p>
-  <h4>Definisi &amp; notasi</h4>
-  <p>Rumpun Turbin, Pompa, dan Kompresor (cabang Konversi Energi dan Termofluida).</p>
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Alur lanjut: Mekanika Fluida (Buku 05) $\to$ Aliran Pipa & Rugi Head $\to$ Turbin, Pompa, & Kompresor.</p>
-  <h4>Contoh &amp; latihan</h4>
-  <p>Pembaca yang sudah mahir menghitung gaya jet Pelton di Bab 13 siap melangkah ke perhitungan kecepatan spesifik ($N_s$) untuk memilih antara turbin Pelton, Francis, atau Kaplan.</p>
-  <h4>Batas Cakupan</h4>
-  <p>Pemetaan kurikulum seri buku Teknik Mesin.</p>
-  <h4>Keterkaitan</h4>
-  <p>Melengkapi orientasi cabang Konversi Energi dan Termofluida.</p>
-  <h4>Kesalahan umum</h4>
-  <p>Langsung mempelajari desain kompresor sentrifugal 3D sebelum menguasai segitiga kecepatan dan persamaan Euler dasar.</p>
-  </details>
-
-  <details>
-  <summary><h3>E. Penegasan Akhir Batas Cakupan terhadap Propulsi Roket dan Aerodinamika</h3></summary>
-  <p><strong>Catatan:</strong> Menutup buku dengan mengingatkan batas disiplin agar pembaca mencari literatur spesialis untuk topik lanjutan.</p>
-  <p><strong>Brief:</strong></p>
-  <h4>Tujuan</h4>
-  <p>Pembaca mengetahui batas aman penggunaan rumus pengantar di buku ini pada rekayasa kedirgantaraan dan propulsi.</p>
-  <h4>Poin bahasan</h4>
-  <p>Konsep gaya dorong roket di Bab 10 hanya bersifat pengantar momentum inkompresibel/1D ideal. Analisis nozel de Laval supersonik, pembakaran propelan, polar sayap pesawat (*lift/drag*), dan kestabilan terbang memerlukan kajian aliran kompresibel dan aerodinamika khusus. Rujukan inti: [S1] (Bab 11–12), [S3] (Bab 9, 12).</p>
-  <h4>Definisi &amp; notasi</h4>
-  <p>Batas kecepatan rendah/pengantar 1D vs aliran kompresibel Mach tinggi dan aerodinamika 3D.</p>
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Untuk aliran gas dengan angka Mach $M \gt 0{,}3$, wajib beralih ke persamaan aliran kompresibel.</p>
-  <h4>Contoh &amp; latihan</h4>
-  <p>Menilai sebuah nozel jet gas dengan $V = 600\,\text{m/s}$ ($M \approx 1{,}7$ di udara standar) → hasil: di luar asumsi inkompresibel buku ini dan wajib memakai teori nozel kompresibel.</p>
-  <h4>Batas Cakupan</h4>
-  <p>Penutup resmi batas cakupan buku.</p>
-  <h4>Keterkaitan</h4>
-  <p>Menyambung kembali secara utuh dengan Bab 1.F.</p>
-  <h4>Kesalahan umum</h4>
-  <p>Menerapkan rumus Bernoulli inkompresibel pada semburan gas roket supersonik.</p>
-  </details>
-
+<summary><h3>F. Contoh Terpadu Desain Nozel dan Gaya Dudukan Tangan</h3></summary>
+<p><strong>Catatan:</strong> Fokus bahasan: Menyatukan perhitungan Bernoulli, debit, kecepatan keluar, dan gaya tarik baut pada satu kasus nozel industri lengkap.</p>
+<p><strong>Brief:</strong></p>
+<h4>Tujuan</h4><p>Menyatukan perhitungan Bernoulli, debit, kecepatan keluar, dan gaya tarik baut pada satu kasus nozel industri lengkap.</p>
+<h4>Poin bahasan</h4><p>Perhitungan terpadu nozel dimulai dari penentuan luas ujung <code>A_2</code>, debit aktual <code>Q</code> dengan koefisien <code>C_v</code>, lalu tekanan gauge hulu <code>p_1</code> untuk akhirnya menghasilkan gaya reaksi flensa total.</p>
+<h4>Definisi &amp; notasi</h4><p>Ketelitian tinggi memerlukan pemakaian faktor <code>C_v</code> baik pada kecepatan maupun gaya fluks momentum (Munson et al., 2013).</p>
+<h4>Rumus &amp; prosedur</h4><p>1. Hitung <code>V_2 = C_v √(2p_1/ρ + V_1²)</code>. 2. Hitung <code>ṁ = ρ A_2 V_2</code>. 3. Evaluasi <code>R_x = ṁ(V_2 − V_1) − p_1 A_1</code>.</p>
+<h4>Contoh &amp; latihan</h4><p>Nozel <code>D_1 = 0,08 m</code>, <code>D_2 = 0,025 m</code>, <code>p_1 = 350 kPa</code>, <code>C_v = 0,97</code>: <code>V_2 = 25,8 m/s</code>, <code>ṁ = 12,7 kg/s</code>, <code>V_1 = 2,52 m/s</code>, <code>R_x = 12,7(25,8 − 2,52) − 350000(0,00503) = −1465 N</code> (baut tertarik <code>1465 N</code>). Latihan: hitung gaya dorong keluar bila <code>C_v = 1,0</code>. Jawaban: naik sekitar <code>18 N</code>.</p>
+<h4>Batas Cakupan</h4><p>Menutup analisis nozel inkompresibel; tidak mencakup efek kompresibilitas gas.</p>
+<h4>Keterkaitan</h4><p>Sintesis subbab 3/A hingga 3/E.</p>
+<h4>Kesalahan umum</h4><p>Menghitung <code>R_x</code> menggunakan kecepatan keluar <code>V_2</code> tanpa mengurangkan <code>V_1</code> pada suku momentum.</p>
+</details>
+</details>
+<details>
+<summary><h2>Bab 4: Gaya pada Belokan Pipa dan Blok Angkur</h2></summary>
+<p><strong>Catatan:</strong> Bab ini menganalisis perubahan arah momentum pada belokan pipa 90° dan sudut sembarang untuk perencanaan blok beton penahan (thrust block).</p>
+<details>
+<summary><h3>A. Belokan Pipa Horizontal 90°</h3></summary>
+<p><strong>Catatan:</strong> Fokus bahasan: Menentukan gaya reaksi <code>R_x</code> dan <code>R_y</code> pada siku pipa (<em>elbow</em>) mendatar yang membelokkan aliran tegak lurus.</p>
+<p><strong>Brief:</strong></p>
+<h4>Tujuan</h4><p>Menentukan gaya reaksi <code>R_x</code> dan <code>R_y</code> pada siku pipa (<em>elbow</em>) mendatar yang membelokkan aliran tegak lurus.</p>
+<h4>Poin bahasan</h4><p>Pada siku 90°, seluruh momentum masuk <code>ṁ V_1</code> di sumbu <code>+x</code> dihentikan dan digantikan oleh momentum keluar <code>ṁ V_2</code> di sumbu <code>+y</code>. Blok angkur harus menahan baik gaya momentum maupun gaya tekanan statis di kedua flensa.</p>
+<h4>Definisi &amp; notasi</h4><p><code>R_x = −p_1 A_1 − ṁ V_1</code>; <code>R_y = p_2 A_2 + ṁ V_2</code> (pada arah reaksi terhadap fluida) (White, 2016).</p>
+<h4>Rumus &amp; prosedur</h4><p>1. Gambar CV melingkupi siku dan fluida di dalamnya. 2. Masukkan <code>p_1 A_1</code> (<code>+x</code>) dan <code>p_2 A_2</code> (<code>−y</code>). 3. Selesaikan <code>R_x, R_y</code>, lalu balik tanda untuk gaya pada blok angkur.</p>
+<h4>Contoh &amp; latihan</h4><p>Siku 90° berpenampang konstan <code>A = 0,02 m²</code>, <code>Q = 0,06 m³/s</code> (<code>V = 3 m/s</code>, <code>ṁ = 60 kg/s</code>), <code>p_1 = p_2 = 100 kPa</code>: <code>R_x = −2000 − 180 = −2180 N</code>, <code>R_y = 2000 + 180 = +2180 N</code> (fluida mendorong siku ke kanan-bawah sebesar <strong><code>3083 N</code></strong> pada sudut <code>−45°</code>). Latihan: hitung besar gaya total saat aliran dihentikan (<code>Q = 0</code>, <code>p = 100 kPa</code>). Jawaban: <code>2828 N</code>.</p>
+<h4>Batas Cakupan</h4><p>Khusus belokan bidang horizontal; efek gravitasi dibahas pada subbab 4/D.</p>
+<h4>Keterkaitan</h4><p>Penerapan langsung untuk merancang penahan pipa air bersih dan pendingin.</p>
+<h4>Kesalahan umum</h4><p>Mengabaikan gaya tekan <code>p_1 A_1</code> dan <code>p_2 A_2</code> pada sambungan siku bertekanan tinggi.</p>
+</details>
+<details>
+<summary><h3>B. Belokan Sudut Sembarang (Elbow θ)</h3></summary>
+<p><strong>Catatan:</strong> Fokus bahasan: Menurunkan rumus gaya resultan untuk belokan berdiameter seragam dengan sudut defleksi <code>θ</code> sembarang.</p>
+<p><strong>Brief:</strong></p>
+<h4>Tujuan</h4><p>Menurunkan rumus gaya resultan untuk belokan berdiameter seragam dengan sudut defleksi <code>θ</code> sembarang.</p>
+<h4>Poin bahasan</h4><p>Untuk belokan berdiameter tetap (<code>V_1 = V_2</code>, <code>p_1 ≈ p_2</code>), gaya resultan yang bekerja pada siku selalu mengarah tepat di garis bagi sudut luar dan bernilai sebanding dengan <code>2 sin(θ/2)</code>.</p>
+<h4>Definisi &amp; notasi</h4><p><code>F_siku = 2 (p A + ṁ V) sin(θ / 2)</code> (Munson et al., 2013).</p>
+<h4>Rumus &amp; prosedur</h4><p>1. Tentukan sudut belokan <code>θ</code> (misal <code>45°</code>, <code>60°</code>, <code>120°</code>, atau <code>180°</code>). 2. Evaluasi faktor <code>2 sin(θ/2)</code>. 3. Kalikan dengan <code>(p A + ṁ V)</code>.</p>
+<h4>Contoh &amp; latihan</h4><p>Untuk <code>p A + ṁ V = 5000 N</code>: sudut <code>45°</code> → <code>2 × 5000 × sin 22,5° = 3827 N</code>; sudut <code>90°</code> → <code>7071 N</code>; sudut <code>180°</code> (<em>U-bend</em>) → <code>10.000 N</code>. Latihan: hitung gaya pada belokan <code>60°</code>. Jawaban: <code>5000 N</code>.</p>
+<h4>Batas Cakupan</h4><p>Mengasumsikan kerugian tekanan lokal sepanjang siku diabaikan.</p>
+<h4>Keterkaitan</h4><p>Generalisasi rumus siku 90° Bab 4/A.</p>
+<h4>Kesalahan umum</h4><p>Memakai <code>sin θ</code> alih-alih <code>2 sin(θ/2)</code> sehingga pada belokan <code>180°</code> diperoleh gaya nol.</p>
+</details>
+<details>
+<summary><h3>C. Belokan Berkurang Diameter (Reducing Elbow)</h3></summary>
+<p><strong>Catatan:</strong> Fokus bahasan: Menghitung gaya pada siku yang sekaligus menyempitkan penampang dari <code>D_1</code> ke <code>D_2</code>.</p>
+<p><strong>Brief:</strong></p>
+<h4>Tujuan</h4><p>Menghitung gaya pada siku yang sekaligus menyempitkan penampang dari <code>D_1</code> ke <code>D_2</code>.</p>
+<h4>Poin bahasan</h4><p>Pada <em>reducing elbow</em>, kecepatan keluar lebih tinggi dan tekanan statis keluar turun. Akibatnya, kedua persamaan sumbu <code>x</code> dan <code>y</code> harus dievaluasi terpisah dengan nilai <code>p_1, A_1, V_1</code> dan <code>p_2, A_2, V_2</code> masing-masing.</p>
+<h4>Definisi &amp; notasi</h4><p><code>R_x = ṁ(V_2 cos θ − V_1) − p_1 A_1 + p_2 A_2 cos θ</code>; <code>R_y = ṁ V_2 sin θ + p_2 A_2 sin θ</code> (Fox et al., 2020).</p>
+<h4>Rumus &amp; prosedur</h4><p>1. Hitung <code>V_1</code> dan <code>V_2</code> dari debit <code>Q</code>. 2. Cari <code>p_2</code> melalui Bernoulli. 3. Substitusikan ke persamaan komponen <code>x</code> dan <code>y</code>.</p>
+<h4>Contoh &amp; latihan</h4><p>Siku 90° menyempit: <code>A_1 = 0,04 m²</code>, <code>A_2 = 0,01 m²</code>, <code>Q = 0,08 m³/s</code> (<code>V_1 = 2 m/s</code>, <code>V_2 = 8 m/s</code>), <code>p_1 = 150 kPa</code> → <code>p_2 = 120 kPa</code>: <code>R_x = −80(2) − 6000 = −6160 N</code>, <code>R_y = 80(8) + 1200 = +1840 N</code>. Latihan: hitung sudut arah dorong fluida pada siku. Jawaban: sekitar <code>−16,6°</code> dari <code>+x</code>.</p>
+<h4>Batas Cakupan</h4><p>Mengabaikan kehilangan minor dalam lekukan pendek.</p>
+<h4>Keterkaitan</h4><p>Menggabungkan reduser Bab 2/B dan belokan Bab 4/A.</p>
+<h4>Kesalahan umum</h4><p>Menyamakan nilai <code>p_2</code> dengan <code>p_1</code> ketika kecepatan berubah empat kali lipat.</p>
+</details>
+<details>
+<summary><h3>D. Belokan Vertikal dengan Koreksi Berat Fluida</h3></summary>
+<p><strong>Catatan:</strong> Fokus bahasan: Memasukkan gaya berat air di dalam pipa siku tegak ketika aliran berbelok dari horizontal ke vertikal.</p>
+<p><strong>Brief:</strong></p>
+<h4>Tujuan</h4><p>Memasukkan gaya berat air di dalam pipa siku tegak ketika aliran berbelok dari horizontal ke vertikal.</p>
+<h4>Poin bahasan</h4><p>Pada instalasi pipa berdiameter besar (<code>D &gt; 0,5 m</code>), volume air di dalam belokan menyumbang beban vertikal ratusan hingga ribuan newton yang menambah gaya tekan ke bawah pada tumpuan beton.</p>
+<h4>Definisi &amp; notasi</h4><p><code>R_y = ṁ V_2 + p_2 A_2 + W_CV</code>, dengan <code>W_CV = ρ g ∀_belokan</code> (Cengel &amp; Cimbala, 2018).</p>
+<h4>Rumus &amp; prosedur</h4><p>1. Hitung volume internal siku (<code>∀ ≈ A · L_busur</code>). 2. Hitung berat fluida <code>W_CV</code>. 3. Tambahkan <code>W_CV</code> pada komponen vertikal persamaan momentum.</p>
+<h4>Contoh &amp; latihan</h4><p>Siku vertikal 90° naik (<code>D = 0,5 m</code>, <code>∀ = 0,15 m³</code>, <code>W_CV = 1472 N</code>), <code>ṁ V_2 + p_2 A_2 = 12.000 N</code>: reaksi vertikal yang menahan fluida menjadi <code>R_y = 13.472 N</code> ke atas (penopang menanggung <code>13,47 kN</code> ke bawah). Latihan: bagaimana perubahan <code>R_y</code> bila siku mengarah turun? Jawaban: tanda <code>ṁ V_2</code> berbalik arah.</p>
+<h4>Batas Cakupan</h4><p>Berat struktur pipa baja dapat ditambahkan terpisah bila tidak masuk ke dalam CV fluida.</p>
+<h4>Keterkaitan</h4><p>Melengkapi verifikasi struktur pipa pembangkit dan pompa.</p>
+<h4>Kesalahan umum</h4><p>Melupakan <code>W_CV</code> pada belokan berdiameter besar sehingga pondasi dirancang kurang kuat.</p>
+</details>
+<details>
+<summary><h3>E. Konsep Dasar Desain Blok Angkur (Thrust Block)</h3></summary>
+<p><strong>Catatan:</strong> Fokus bahasan: Menerjemahkan gaya resultan fluida menjadi dimensi massa beton penahan yang aman terhadap geser tanah.</p>
+<p><strong>Brief:</strong></p>
+<h4>Tujuan</h4><p>Menerjemahkan gaya resultan fluida menjadi dimensi massa beton penahan yang aman terhadap geser tanah.</p>
+<h4>Poin bahasan</h4><p>Blok beton angkur harus menahan gaya <code>F_siku</code> melalui kombinasi <strong>gesekan alas tanah</strong> (<code>μ N</code>) dan <strong>tekanan tanah pasif</strong>. Faktor keamanan minimum lazimnya <code>SF ≥ 1,5</code> hingga <code>2,0</code>.</p>
+<h4>Definisi &amp; notasi</h4><p><code>SF = (μ · W_beton) / F_siku ≥ 1,5</code> (pendekatan dasar tanpa tekanan pasif samping) (Munson et al., 2013).</p>
+<h4>Rumus &amp; prosedur</h4><p>1. Hitung gaya <code>F_siku</code> pada tekanan uji hidrostatik maksimum. 2. Bagi <code>F_siku</code> dengan koefisien gesek tanah <code>μ</code> lalu kalikan <code>SF</code>. 3. Tentukan volume beton dari <code>ρ_beton ≈ 2400 kg/m³</code>.</p>
+<h4>Contoh &amp; latihan</h4><p>Gaya horizontal <code>F_siku = 18 kN</code>, <code>μ = 0,5</code>, <code>SF = 1,5</code>: <code>W_beton = (1,5 × 18000) / 0,5 = 54.000 N</code> (<code>∀ ≈ 2,29 m³</code> beton). Latihan: hitung volume beton yang diperlukan bila tekanan pasif tanah memikul <code>8 kN</code> beban lateral (sisa beban gesekan alas = <code>10 kN</code>). Jawaban: <code>W_beton = (1,5 × 10.000)/0,5 = 30.000 N</code> → <code>1,27 m³</code>.</p>
+<h4>Batas Cakupan</h4><p>Pendekatan dasar mekanika fluida; rincian geoteknik dinding penahan berada di bidang Teknik Sipil.</p>
+<h4>Keterkaitan</h4><p>Menutup aplikasi pipa Bab 2–4 menuju tumbukan jet bebas Bab 5.</p>
+<h4>Kesalahan umum</h4><p>Mendesain blok angkur hanya memakai tekanan kerja normal tanpa memperhitungkan tekanan uji.</p>
+</details>
+</details>
+<details>
+<summary><h2>Bab 5: Tumbukan Jet Bebas pada Pelat Diam (Jet Impingement)</h2></summary>
+<p><strong>Catatan:</strong> Bab ini menganalisis gaya impak yang ditimbulkan semburan bebas ketika menghantam pelat datar, pelat miring, dan sudu lengkung yang diam.</p>
+<details>
+<summary><h3>A. Jet Menumbuk Pelat Datar Tegak Lurus</h3></summary>
+<p><strong>Catatan:</strong> Fokus bahasan: Menurunkan gaya dorong maksimum dari jet bebas yang seluruh momentum aksialnya dibelokkan <code>90°</code> sejajar pelat.</p>
+<p><strong>Brief:</strong></p>
+<h4>Tujuan</h4><p>Menurunkan gaya dorong maksimum dari jet bebas yang seluruh momentum aksialnya dibelokkan <code>90°</code> sejajar pelat.</p>
+<h4>Poin bahasan</h4><p>Ketika jet menumbuk pelat datar tegak lurus di udara bebas, tekanan di seluruh batas luar jet sama dengan atmosfer (<code>p_g = 0</code>). Seluruh laju momentum <code>ṁ V</code> berubah menjadi gaya dorong normal terhadap pelat.</p>
+<h4>Definisi &amp; notasi</h4><p><code>F_x = ṁ V = ρ A V²</code> (White, 2016).</p>
+<h4>Rumus &amp; prosedur</h4><p>1. Tetapkan sumbu <code>x</code> searah jet masuk. 2. Karena aliran menyebar tegak lurus di sepanjang pelat, <code>V_out,x = 0</code>. 3. Hitung gaya pelat <code>F_x = ρ A V²</code>.</p>
+<h4>Contoh &amp; latihan</h4><p>Jet air <code>D = 0,04 m</code> (<code>A = 0,001257 m²</code>) melaju <code>V = 20 m/s</code> (<code>ṁ = 25,13 kg/s</code>): <code>F_x = 25,13 × 20 = 502,7 N</code>. Latihan: hitung <code>F_x</code> bila kecepatan naik menjadi <code>30 m/s</code>. Jawaban: <code>1131 N</code>.</p>
+<h4>Batas Cakupan</h4><p>Mengabaikan kehilangan akibat percikan balik dan gesekan permukaan pelat.</p>
+<h4>Keterkaitan</h4><p>Fondasi perhitungan gaya tumbukan jet pada Bab 6–8.</p>
+<h4>Kesalahan umum</h4><p>Menambahkan suku tekanan <code>p A</code> padahal jet bebas seluruhnya berada pada tekanan atmosfer.</p>
+</details>
+<details>
+<summary><h3>B. Jet Menumbuk Pelat Datar Miring Bersudut θ</h3></summary>
+<p><strong>Catatan:</strong> Fokus bahasan: Menghitung gaya normal pada pelat dan pembagian debit ke kedua sisi pelat datar yang miring.</p>
+<p><strong>Brief:</strong></p>
+<h4>Tujuan</h4><p>Menghitung gaya normal pada pelat dan pembagian debit ke kedua sisi pelat datar yang miring.</p>
+<h4>Poin bahasan</h4><p>Jet yang menumbuk pelat licin miring bersudut <code>θ</code> tidak mengalami gaya tangensial. Seluruh gaya hanya bekerja tegak lurus permukaan pelat sebesar <code>ṁ V sin θ</code>, sedangkan debit terbagi tak simetris demi menjaga keseimbangan momentum sejajar pelat.</p>
+<h4>Definisi &amp; notasi</h4><p><code>F_n = ṁ V sin θ</code>; pembagian debit: <code>Q_1/Q = (1 + cos θ)/2</code> dan <code>Q_2/Q = (1 − cos θ)/2</code> (Cengel &amp; Cimbala, 2018).</p>
+<h4>Rumus &amp; prosedur</h4><p>1. Putar sumbu koordinat sejajar (<code>t</code>) dan tegak lurus (<code>n</code>) pelat. 2. Hitung <code>F_n = ṁ V sin θ</code>. 3. Set <code>ΣF_t = 0</code> untuk memperoleh <code>Q_1</code> dan <code>Q_2</code>.</p>
+<h4>Contoh &amp; latihan</h4><p>Jet <code>ṁ = 10 kg/s</code>, <code>V = 15 m/s</code> menumbuk pelat bersudut <code>θ = 60°</code>: <code>F_n = 10 × 15 × sin 60° = 129,9 N</code>. Pembagian debit: <code>75%</code> ke sisi landai (<code>7,5 kg/s</code>) dan <code>25%</code> ke sisi curam (<code>2,5 kg/s</code>). Latihan: cek rasio debit saat <code>θ = 90°</code>. Jawaban: <code>50% / 50%</code>.</p>
+<h4>Batas Cakupan</h4><p>Pelat dianggap sangat licin dan cukup luas sehingga aliran keluar sejajar permukaan.</p>
+<h4>Keterkaitan</h4><p>Mengembangkan tumbukan tegak lurus Bab 5/A ke orientasi miring.</p>
+<h4>Kesalahan umum</h4><p>Menghitung <code>Q_1</code> dan <code>Q_2</code> selalu sama besar meski pelat miring.</p>
+</details>
+<details>
+<summary><h3>C. Jet pada Sudu Lengkung Diam (Defleksi θ)</h3></summary>
+<p><strong>Catatan:</strong> Fokus bahasan: Menunjukkan bagaimana pembelokan arah jet hingga <code>180°</code> melipatgandakan gaya dorong hingga dua kali lipat.</p>
+<p><strong>Brief:</strong></p>
+<h4>Tujuan</h4><p>Menunjukkan bagaimana pembelokan arah jet hingga <code>180°</code> melipatgandakan gaya dorong hingga dua kali lipat.</p>
+<h4>Poin bahasan</h4><p>Ketika jet masuk mendatar dan dibelokkan balik sebesar sudut <code>θ</code> oleh sudu lengkung licin (<code>V_2 ≈ V_1</code>), komponen kecepatan keluar menjadi <code>V cos θ</code>. Perubahan momentum total mencapai maksimum pada <code>θ = 180°</code>.</p>
+<h4>Definisi &amp; notasi</h4><p><code>F_x = ṁ V (1 − cos θ)</code>; <code>F_y = −ṁ V sin θ</code> (gaya pada sudu: <code>F_x</code> searah jet) (Fox et al., 2020).</p>
+<h4>Rumus &amp; prosedur</h4><p>1. Tentukan sudut defleksi total <code>θ</code> dari arah jet awal (<code>90°</code> pelat datar, <code>180°</code> mangkok setengah lingkaran). 2. Masukkan faktor <code>(1 − cos θ)</code>. 3. Hitung gaya <code>x</code> dan <code>y</code>.</p>
+<h4>Contoh &amp; latihan</h4><p>Untuk <code>ṁ = 10 kg/s</code>, <code>V = 20 m/s</code>: pelat datar (<code>θ = 90°</code>) → <code>F_x = 200 N</code>; mangkok <code>180°</code> → <code>F_x = 10 × 20 × (1 − (−1)) = 400 N</code> (<code>2×</code> lipat!). Latihan: hitung <code>F_x</code> untuk sudu defleksi <code>150°</code>. Jawaban: <code>373,2 N</code>.</p>
+<h4>Batas Cakupan</h4><p>Menyiapkan analisis mangkok roda Pelton pada Bab 8.</p>
+<h4>Keterkaitan</h4><p>Konsep kunci mengapa turbin impuls menggunakan bentuk mangkok lengkung balik.</p>
+<h4>Kesalahan umum</h4><p>Mengira sudut defleksi <code>θ</code> adalah sudut lengkungan dalam <code>180° − θ</code>.</p>
+</details>
+<details>
+<summary><h3>D. Pengaruh Gesekan pada Permukaan Sudu Lengkung</h3></summary>
+<p><strong>Catatan:</strong> Fokus bahasan: Memasukkan koefisien kecepatan gesekan <code>k = V_2 / V_1</code> untuk menghitung penurunan gaya pada sudu nyata.</p>
+<p><strong>Brief:</strong></p>
+<h4>Tujuan</h4><p>Memasukkan koefisien kecepatan gesekan <code>k = V_2 / V_1</code> untuk menghitung penurunan gaya pada sudu nyata.</p>
+<h4>Poin bahasan</h4><p>Pada sudu nyata, gesekan menurunkan kecepatan keluar menjadi <code>V_2 = k V_1</code> (umumnya <code>k = 0,85–0,95</code>). Gaya dorong aksial pun berkurang sebanding dengan faktor <code>(1 − k cos θ)</code>.</p>
+<h4>Definisi &amp; notasi</h4><p><code>F_x = ṁ V_1 (1 − k cos θ)</code> dengan <code>k = V_2 / V_1 ≤ 1</code> (Munson et al., 2013).</p>
+<h4>Rumus &amp; prosedur</h4><p>1. Tentukan koefisien gesekan kecepatan <code>k</code>. 2. Evaluasi <code>V_2 = k V_1</code>. 3. Hitung gaya dorong <code>F_x</code> dan bandingkan terhadap kasus ideal <code>k = 1</code>.</p>
+<h4>Contoh &amp; latihan</h4><p>Mangkok <code>180°</code> dengan <code>ṁ = 10 kg/s</code>, <code>V_1 = 20 m/s</code>, <code>k = 0,9</code>: <code>F_x = 200 × (1 + 0,9) = 380 N</code> (turun <code>5%</code> dari <code>400 N</code>). Latihan: hitung penurunan persen jika <code>θ = 165°</code> dan <code>k = 0,85</code>. Jawaban: <code>F_x = 364,2 N</code> (turun <code>8,95%</code> dari <code>400 N</code>, atau turun <code>7,5%</code> dari kasus ideal <code>θ = 165°, k = 1</code> sebesar <code>393,2 N</code>).</p>
+<h4>Batas Cakupan</h4><p>Memodelkan rugi gesekan permukaan secara ringkas 1D.</p>
+<h4>Keterkaitan</h4><p>Diperluas ke sudu bergerak di Bab 6 dan Pelton Bab 8.</p>
+<h4>Kesalahan umum</h4><p>Mengira gesekan meningkatkan gaya dorong karena menghambat fluida pada sudu lengkung balik.</p>
+</details>
+<details>
+<summary><h3>E. Perhitungan Momen Torsi pada Lengan Berengsel</h3></summary>
+<p><strong>Catatan:</strong> Fokus bahasan: Menggabungkan persamaan momentum dengan prinsip torsi untuk menghitung gaya penahan pelat yang dapat berayun.</p>
+<p><strong>Brief:</strong></p>
+<h4>Tujuan</h4><p>Menggabungkan persamaan momentum dengan prinsip torsi untuk menghitung gaya penahan pelat yang dapat berayun.</p>
+<h4>Poin bahasan</h4><p>Pada uji laboratorium dampak jet atau katup ayun, titik tumpu engsel menahan momen akibat gaya jet <code>F_x · L_jet</code>. Untuk menahan pelat agar tetap tegak lurus, gaya pegas atau pemberat di ujung lengan harus menyeimbangkan momen tersebut.</p>
+<h4>Definisi &amp; notasi</h4><p><code>ΣM_engsel = 0 → F_penahan · L_p = F_jet · L_jet</code> (White, 2016).</p>
+<h4>Rumus &amp; prosedur</h4><p>1. Hitung gaya jet <code>F_jet</code> pada titik tumbukan. 2. Ukur jarak tegak lurus dari engsel ke sumbu jet (<code>L_jet</code>). 3. Selesaikan gaya penahan atau sudut kesetimbangan <code>φ</code>.</p>
+<h4>Contoh &amp; latihan</h4><p>Pelat vertikal berengsel di atas (<code>L_jet = 0,3 m</code>), berat pelat <code>W = 20 N</code> di tengah (<code>0,25 m</code>). Jet <code>F_jet = 10 N</code> menumbuk mendatar → sudut ayun kesetimbangan: <code>tan φ = (10 × 0,3) / (20 × 0,25) = 0,6 → φ = 31,0°</code>. Latihan: berapa <code>F_jet</code> agar pelat miring <code>30°</code>? Jawaban: <code>F_jet = (20 × 0,25 × tan 30°) / 0,3 = 9,62 N</code>.</p>
+<h4>Batas Cakupan</h4><p>Analisis kesetimbangan statis pelat diam; osilasi dinamis di luar cakupan.</p>
+<h4>Keterkaitan</h4><p>Dasar eksperimen pengukuran gaya impak jet di laboratorium mekanika fluida.</p>
+<h4>Kesalahan umum</h4><p>Mengukur jarak <code>L_jet</code> sepanjang permukaan pelat yang miring tanpa mengalikannya dengan <code>cos φ</code>.</p>
+</details>
+</details>
+<details>
+<summary><h2>Bab 6: Sudu Bergerak dan Konsep Kecepatan Relatif</h2></summary>
+<p><strong>Catatan:</strong> Bab ini menjadi jembatan utama menuju turbin impuls dengan beralih dari pelat diam ke sudu yang bergerak pada kecepatan <code>U</code>.</p>
+<details>
+<summary><h3>A. Konsep Kecepatan Relatif pada Sudu Tunggal Bergerak</h3></summary>
+<p><strong>Catatan:</strong> Fokus bahasan: Menerapkan volume kendali yang ikut bergerak bersama sudu pada kecepatan konstan <code>U</code>.</p>
+<p><strong>Brief:</strong></p>
+<h4>Tujuan</h4><p>Menerapkan volume kendali yang ikut bergerak bersama sudu pada kecepatan konstan <code>U</code>.</p>
+<h4>Poin bahasan</h4><p>Saat sebuah sudu tunggal lari menjauh dengan kecepatan <code>U</code> searah jet <code>V</code>, jet tampak menghantam sudu dengan <strong>kecepatan relatif <code>V_r = V − U</code></strong>. Jumlah fluida yang benar-benar mencapai sudu pun berkurang menjadi <code>ṁ_r = ρ A (V − U)</code>.</p>
+<h4>Definisi &amp; notasi</h4><p><code>F_x = ρ A (V − U)² (1 − cos θ)</code> (Cengel &amp; Cimbala, 2018).</p>
+<h4>Rumus &amp; prosedur</h4><p>1. Tetapkan CV bergerak berkecepatan <code>U</code> (tetap inersial karena <code>U</code> konstan). 2. Ganti <code>V</code> masuk menjadi <code>V_r = V − U</code>. 3. Ganti <code>ṁ</code> menjadi <code>ṁ_r = ρ A V_r</code>.</p>
+<h4>Contoh &amp; latihan</h4><p>Jet <code>ρ A = 0,5 kg/m</code>, <code>V = 30 m/s</code>, sudu datar tunggal <code>θ = 90°</code> bergerak <code>U = 10 m/s</code>: <code>V_r = 20 m/s</code>, <code>F_x = 0,5 × 20² = 200 N</code> (turun tajam dari <code>450 N</code> saat diam). Latihan: hitung <code>F_x</code> bila <code>U = 20 m/s</code>. Jawaban: <code>50 N</code>.</p>
+<h4>Batas Cakupan</h4><p>Khusus satu sudu terisolasi; rangkaian sudu penuh dibahas pada subbab 6/B.</p>
+<h4>Keterkaitan</h4><p>Kunci transisi menuju prinsip turbin Bab 8.</p>
+<h4>Kesalahan umum</h4><p>Tetap memakai debit penuh <code>ρ A V</code> untuk satu sudu tunggal yang sedang menjauh.</p>
+</details>
+<details>
+<summary><h3>B. Perbedaan Sudu Tunggal versus Rangkaian Sudu (Seri)</h3></summary>
+<p><strong>Catatan:</strong> Fokus bahasan: Menjelaskan mengapa roda turbin berderet sudu mampu memanfaatkan seluruh debit jet <code>ṁ = ρ A V</code>.</p>
+<p><strong>Brief:</strong></p>
+<h4>Tujuan</h4><p>Menjelaskan mengapa roda turbin berderet sudu mampu memanfaatkan seluruh debit jet <code>ṁ = ρ A V</code>.</p>
+<h4>Poin bahasan</h4><p>Pada <strong>rangkaian sudu penuh</strong> (seperti roda turbin), setiap kali satu sudu bergeser menjauh, sudu berikutnya segera menempati posisi tepat di depan nozel. Oleh karena itu, laju massa total yang ditumbuk tetap <strong><code>ṁ = ρ A V</code></strong> penuh.</p>
+<h4>Definisi &amp; notasi</h4><p><code>F_x = ρ A V (V − U) (1 − cos θ)</code> (untuk deretan sudu) (Munson et al., 2013).</p>
+<h4>Rumus &amp; prosedur</h4><p>1. Bedakan apakah soal menyebut satu pelat tunggal atau roda/rangkaian sudu. 2. Untuk rangkaian sudu, pakai <code>ṁ = ρ A V</code>. 3. Pertahankan perubahan kecepatan relatif <code>(V − U)(1 − cos θ)</code>.</p>
+<h4>Contoh &amp; latihan</h4><p>Menggunakan data subbab 6/A (<code>ρ A = 0,5 kg/m</code>, <code>V = 30 m/s</code>, <code>U = 10 m/s</code>, <code>θ = 90°</code>): untuk rangkaian sudu, <code>F_x = 0,5 × 30 × 20 = 300 N</code> (<code>50%</code> lebih besar dibanding sudu tunggal). Latihan: bandingkan <code>F_x</code> saat <code>U = 15 m/s</code>. Jawaban: <code>225 N</code> (seri) vs <code>112,5 N</code> (tunggal).</p>
+<h4>Batas Cakupan</h4><p>Mengabaikan gangguan percikan antara sudu bersebelahan.</p>
+<h4>Keterkaitan</h4><p>Landasan langsung persamaan daya roda Pelton Bab 8.</p>
+<h4>Kesalahan umum</h4><p>Menggunakan rumus <code>(V − U)²</code> pada perhitungan roda turbin berpenggerak penuh.</p>
+</details>
+<details>
+<summary><h3>C. Daya Poros dan Rasio Kecepatan Optimal (<code>U / V = 0,5</code>)</h3></summary>
+<p><strong>Catatan:</strong> Fokus bahasan: Membuktikan secara kalkulus bahwa efisiensi pemindahan daya mencapai puncak ketika kecepatan sudu separuh kecepatan jet.</p>
+<p><strong>Brief:</strong></p>
+<h4>Tujuan</h4><p>Membuktikan secara kalkulus bahwa efisiensi pemindahan daya mencapai puncak ketika kecepatan sudu separuh kecepatan jet.</p>
+<h4>Poin bahasan</h4><p>Daya mekanik yang diterima rangkaian sudu adalah <code>P = F_x · U = ṁ U (V − U)(1 − cos θ)</code>. Dengan menurunkan <code>dP/dU = 0</code>, diperoleh titik optimum universal <strong><code>U_opt = V / 2</code></strong>.</p>
+<h4>Definisi &amp; notasi</h4><p><code>P_max = ¼ ṁ V² (1 − cos θ)</code>; pada <code>θ = 180°</code>, <code>P_max = ½ ṁ V²</code> (efisiensi ideal <code>100%</code>) (Fox et al., 2020).</p>
+<h4>Rumus &amp; prosedur</h4><p>1. Tulis fungsi <code>P(U)</code>. 2. Set <code>dP/dU = 0</code> → <code>V − 2U = 0</code>. 3. Evaluasi <code>P_max</code> dan bandingkan dengan daya jet <code>½ ṁ V²</code>.</p>
+<h4>Contoh &amp; latihan</h4><p>Jet <code>ṁ = 20 kg/s</code>, <code>V = 40 m/s</code> (<code>P_jet = 16 kW</code>), mangkok <code>180°</code>: pada <code>U = 20 m/s</code>, <code>P_max = 16 kW</code> (100% ideal); pada <code>U = 10 m/s</code>, <code>P = 12 kW</code> (75%). Latihan: hitung efisiensi ideal untuk pelat datar bergerak (<code>θ = 90°</code>) pada <code>U = V/2</code>. Jawaban: <code>50%</code>.</p>
+<h4>Batas Cakupan</h4><p>Dalam praktik turbin Pelton, rasio kecepatan optimum sedikit turun menjadi <code>0,45–0,47</code> akibat rugi gesekan dan <em>windage</em>.</p>
+<h4>Keterkaitan</h4><p>Menjelaskan konsep inti efisiensi impuls Bab 8.</p>
+<h4>Kesalahan umum</h4><p>Mengira daya terbesar terjadi saat <code>U</code> mendekati <code>V</code> atau saat <code>U = 0</code>.</p>
+</details>
+<details>
+<summary><h3>D. Segitiga Kecepatan untuk Jet Masuk Miring</h3></summary>
+<p><strong>Catatan:</strong> Fokus bahasan: Menggunakan penjumlahan vektor <code>V = U + V_r</code> ketika arah pancaran jet membentuk sudut <code>α</code> terhadap arah gerak sudu.</p>
+<p><strong>Brief:</strong></p>
+<h4>Tujuan</h4><p>Menggunakan penjumlahan vektor <code>V = U + V_r</code> ketika arah pancaran jet membentuk sudut <code>α</code> terhadap arah gerak sudu.</p>
+<h4>Poin bahasan</h4><p>Dalam mesin fluida nyata, jet jarang tepat sejajar arah gerak sudu. Vektor kecepatan absolut masuk <code>V_1</code> diurai menjadi kecepatan sudu <code>U</code> dan <strong>kecepatan relatif <code>V_r1</code></strong> agar fluida masuk mulus tanpa tumbukan kejut.</p>
+<h4>Definisi &amp; notasi</h4><p><code>V_1 = U + V_r1</code>, <code>V_2 = U + V_r2</code>; persamaan Euler: <code>P = ṁ U (V_1x − V_2x)</code> (White, 2016).</p>
+<h4>Rumus &amp; prosedur</h4><p>1. Gambar segitiga vektor masuk (<code>V_1, U, V_r1</code>). 2. Gunakan sudut sudu untuk menggambar <code>V_r2</code>. 3. Hitung proyeksi tangensial <code>V_1x − V_2x</code>.</p>
+<h4>Contoh &amp; latihan</h4><p>Rangkaian sudu <code>U = 12 m/s</code>, jet masuk <code>V_1 = 30 m/s</code> bersudut <code>α = 30°</code> (<code>V_1x = 25,98 m/s</code>). Jika komponen tangensial keluar <code>V_2x = 2 m/s</code> dengan <code>ṁ = 10 kg/s</code>, maka <code>P = 10 × 12 × (25,98 − 2) = 2878 W</code>. Latihan: hitung daya bila <code>V_2x = 0</code> (keluar tepat tegak lurus). Jawaban: <code>3118 W</code>.</p>
+<h4>Batas Cakupan</h4><p>Analisis segitiga kecepatan dasar 2D; desain lengkap sudu Francis/Kaplan di rumpun Turbin.</p>
+<h4>Keterkaitan</h4><p>Menyiapkan intuisi aliran keluar mulus pada mesin rotodinamik.</p>
+<h4>Kesalahan umum</h4><p>Menjumlahkan magnitudo <code>|V_1| − |U|</code> secara skalar padahal sudut <code>α ≠ 0</code>.</p>
+</details>
+<details>
+<summary><h3>E. Efisiensi Kinetik dan Kecepatan Sisa Keluar</h3></summary>
+<p><strong>Catatan:</strong> Fokus bahasan: Menunjukkan makna fisis efisiensi maksimum: seluruh energi kinetik masuk habis ketika kecepatan absolut keluar mendekati nol.</p>
+<p><strong>Brief:</strong></p>
+<h4>Tujuan</h4><p>Menunjukkan makna fisis efisiensi maksimum: seluruh energi kinetik masuk habis ketika kecepatan absolut keluar mendekati nol.</p>
+<h4>Poin bahasan</h4><p>Untuk sudu <code>180°</code> ideal yang bergerak <code>U = V/2</code>, kecepatan relatif <code>V_r = V/2</code> berbalik arah menjadi <code>−V/2</code>. Ketika dijumlahkan kembali dengan <code>U = +V/2</code>, kecepatan absolut keluar <strong><code>V_2 = 0</code></strong>—fluida jatuh diam tanpa sisa energi.</p>
+<h4>Definisi &amp; notasi</h4><p><code>η_h = P_poros / P_jet = 1 − (V_2 / V_1)²</code> (untuk sudu ideal tanpa rugi gesek) (Cengel &amp; Cimbala, 2018).</p>
+<h4>Rumus &amp; prosedur</h4><p>1. Hitung kecepatan absolut keluar <code>V_2 = U − k V_r cos β</code>. 2. Evaluasi energi kinetik terbuang <code>½ ṁ V_2²</code>. 3. Hitung efisiensi <code>η_h</code>.</p>
+<h4>Contoh &amp; latihan</h4><p>Jet <code>V_1 = 40 m/s</code>, sudu <code>180°</code> dengan <code>U = 20 m/s</code>: <code>V_r = 20 m/s</code>, maka <code>V_2 = 20 − 20 = 0 m/s</code> → <code>η_h = 100%</code>. Jika <code>U = 10 m/s</code>: <code>V_r = 30 m/s</code>, <code>V_2 = 10 − 30 = −20 m/s</code> → <code>η_h = 1 − (20/40)² = 75%</code>. Latihan: cek <code>η_h</code> jika <code>U = 30 m/s</code>. Jawaban: <code>75%</code>.</p>
+<h4>Batas Cakupan</h4><p>Konsep energi sisa teoritis; mengabaikan kebutuhan buang air bebas di rumah turbin.</p>
+<h4>Keterkaitan</h4><p>Menutup prinsip sudu bergerak menuju propulsi Bab 7 dan Pelton Bab 8.</p>
+<h4>Kesalahan umum</h4><p>Mengira sudut <code>θ = 180°</code> selalu efisien meski rasio <code>U/V</code> jauh dari <code>0,5</code>.</p>
+</details>
+</details>
+<details>
+<summary><h2>Bab 7: Dasar Aksi Dorong (Thrust) Jet dan Roket — Pengantar</h2></summary>
+<p><strong>Catatan:</strong> Bab ini memperkenalkan persamaan gaya dorong untuk mesin jet penghirup udara (<em>air-breathing</em>) dan roket pembawa propelan mandiri.</p>
+<details>
+<summary><h3>A. Gaya Dorong Mesin Jet (Turbojet Pengantar)</h3></summary>
+<p><strong>Catatan:</strong> Fokus bahasan: Menurunkan persamaan <em>thrust</em> dengan memperhitungkan laju massa udara masuk <code>ṁ_a</code> dan bahan bakar <code>ṁ_f</code>.</p>
+<p><strong>Brief:</strong></p>
+<h4>Tujuan</h4><p>Menurunkan persamaan <em>thrust</em> dengan memperhitungkan laju massa udara masuk <code>ṁ_a</code> dan bahan bakar <code>ṁ_f</code>.</p>
+<h4>Poin bahasan</h4><p>Volume kendali yang melingkupi mesin jet menerima udara berkecepatan <code>V_0</code> dan menyemburkan gas buang panas berkecepatan <code>V_e</code>. Bila tekanan keluar tidak tepat sama dengan tekanan lingkungan, suku <code>(p_e − p_0) A_e</code> ikut menyumbang dorongan.</p>
+<h4>Definisi &amp; notasi</h4><p><code>T = (ṁ_a + ṁ_f) V_e − ṁ_a V_0 + (p_e − p_0) A_e</code> (Munson et al., 2013).</p>
+<h4>Rumus &amp; prosedur</h4><p>1. Tetapkan CV ikut terbang bersama mesin (kecepatan udara masuk = <code>V_0</code>). 2. Abaikan <code>ṁ_f</code> bila <code>ṁ_f ≪ ṁ_a</code> untuk taksiran cepat. 3. Masukkan suku koreksi tekanan bila nozel tidak <em>perfectly expanded</em>.</p>
+<h4>Contoh &amp; latihan</h4><p>Turbojet terbang <code>V_0 = 250 m/s</code>, <code>ṁ_a = 60 kg/s</code>, <code>ṁ_f = 1,2 kg/s</code>, <code>V_e = 650 m/s</code>, <code>p_e = p_0</code>: <code>T = 61,2(650) − 60(250) = 24.780 N</code> (<code>24,8 kN</code>). Latihan: hitung <code>T</code> bila tambahan <code>(p_e − p_0) A_e = 1500 N</code>. Jawaban: <code>26,3 kN</code>.</p>
+<h4>Batas Cakupan</h4><p>Pengantar konsep momentum; siklus termodinamika Brayton lengkap berada di rumpun Termodinamika.</p>
+<h4>Keterkaitan</h4><p>Aplikasi elegan RTT dalam kerangka acuan bergerak konstan.</p>
+<h4>Kesalahan umum</h4><p>Melupakan suku momentum udara masuk <code>−ṁ_a V_0</code> saat menghitung dorongan pesawat yang sedang terbang.</p>
+</details>
+<details>
+<summary><h3>B. Gaya Dorong Roket Sederhana (Tanpa Udara Masuk)</h3></summary>
+<p><strong>Catatan:</strong> Fokus bahasan: Menganalisis gaya dorong roket yang membawa seluruh oksidator dan bahan bakarnya sendiri.</p>
+<p><strong>Brief:</strong></p>
+<h4>Tujuan</h4><p>Menganalisis gaya dorong roket yang membawa seluruh oksidator dan bahan bakarnya sendiri.</p>
+<h4>Poin bahasan</h4><p>Karena tidak menghirup udara luar (<code>ṁ_a = 0</code>), gaya dorong roket sepenuhnya berasal dari semburan gas buang <code>ṁ_e V_e</code> ditambah selisih tekanan di bibir nozel <code>(p_e − p_0) A_e</code>.</p>
+<h4>Definisi &amp; notasi</h4><p><code>T = ṁ_e V_e + (p_e − p_0) A_e</code> (Fox et al., 2020).</p>
+<h4>Rumus &amp; prosedur</h4><p>1. Ukur laju aliran massa propelan <code>ṁ_e</code>. 2. Evaluasi kecepatan efektif keluar <code>V_e</code>. 3. Koreksi selisih tekanan lingkungan <code>p_0</code> (di ruang hampa <code>p_0 = 0</code>).</p>
+<h4>Contoh &amp; latihan</h4><p>Roket mengeluarkan <code>ṁ_e = 25 kg/s</code> pada <code>V_e = 2800 m/s</code>, <code>A_e = 0,2 m²</code>, <code>p_e = 100 kPa</code>: di permukaan laut (<code>p_0 = 101,3 kPa</code>) → <code>T = 70.000 − 260 = 69.740 N</code>; di ruang hampa (<code>p_0 = 0</code>) → <code>T = 70.000 + 20.000 = 90.000 N</code>. Latihan: berapa kenaikan dorongan di hampa? Jawaban: <code>+20,26 kN</code>.</p>
+<h4>Batas Cakupan</h4><p>Pengantar tingkat dasar; tidak membahas desain kontur nozel de Laval atau stabilitas terbang.</p>
+<h4>Keterkaitan</h4><p>Menjelaskan mengapa roket tetap bekerja di ruang hampa tanpa udara dorong.</p>
+<h4>Kesalahan umum</h4><p>Mengira roket mendorong udara di belakangnya agar dapat bergerak maju.</p>
+</details>
+<details>
+<summary><h3>C. Impuls Spesifik (<code>I_sp</code>) sebagai Tolok Ukur Efisiensi</h3></summary>
+<p><strong>Catatan:</strong> Fokus bahasan: Memahami definisi impuls spesifik untuk membandingkan kinerja propelan atau mesin roket berbeda.</p>
+<p><strong>Brief:</strong></p>
+<h4>Tujuan</h4><p>Memahami definisi impuls spesifik untuk membandingkan kinerja propelan atau mesin roket berbeda.</p>
+<h4>Poin bahasan</h4><p><strong>Impuls spesifik (<code>I_sp</code>)</strong> menyatakan gaya dorong yang dihasilkan per satuan berat propelan yang dibakar per detik (satuan: detik <code>s</code>). Makin tinggi <code>I_sp</code>, makin irit propelan mesin tersebut.</p>
+<h4>Definisi &amp; notasi</h4><p><code>I_sp = T / (ṁ_e g_0) = V_eff / g_0</code> dengan <code>g_0 = 9,81 m/s²</code> (Cengel &amp; Cimbala, 2018).</p>
+<h4>Rumus &amp; prosedur</h4><p>1. Hitung kecepatan buang efektif <code>V_eff = T / ṁ_e</code>. 2. Bagi <code>V_eff</code> dengan gravitasi standar <code>9,81 m/s²</code>. 3. Bandingkan hasil antar-jenis propelan.</p>
+<h4>Contoh &amp; latihan</h4><p>Mesin roket dengan <code>T = 90 kN</code> dan <code>ṁ_e = 25 kg/s</code>: <code>V_eff = 3600 m/s</code> → <code>I_sp = 3600 / 9,81 = 367 s</code>. Latihan: hitung <code>ṁ_e</code> untuk mesin <code>T = 450 kN</code> dengan <code>I_sp = 310 s</code>. Jawaban: <code>148 kg/s</code>.</p>
+<h4>Batas Cakupan</h4><p>Konsep dasar propulsi; bukan panduan lengkap misi luar angkasa.</p>
+<h4>Keterkaitan</h4><p>Metrik standar industri yang melengkapi persamaan thrust Bab 7/B.</p>
+<h4>Kesalahan umum</h4><p>Membagi <code>T</code> dengan laju massa <code>ṁ</code> tanpa mengalikan <code>g_0</code> sehingga satuan menjadi <code>m/s</code> alih-alih <code>s</code>.</p>
+</details>
+<details>
+<summary><h3>D. Efisiensi Propulsif Pesawat Jet</h3></summary>
+<p><strong>Catatan:</strong> Fokus bahasan: Menunjukkan mengapa rasio kecepatan buang terhadap kecepatan terbang (<code>V_e / V_0</code>) menentukan kehematan bahan bakar.</p>
+<p><strong>Brief:</strong></p>
+<h4>Tujuan</h4><p>Menunjukkan mengapa rasio kecepatan buang terhadap kecepatan terbang (<code>V_e / V_0</code>) menentukan kehematan bahan bakar.</p>
+<h4>Poin bahasan</h4><p><strong>Efisiensi propulsif (<code>η_p</code>)</strong> mengukur seberapa besar daya dorong berguna <code>T · V_0</code> dibandingkan total energi kinetik yang ditambahkan ke aliran udara. Mendekati <code>100%</code> ketika <code>V_e</code> hanya sedikit lebih tinggi dari <code>V_0</code>.</p>
+<h4>Definisi &amp; notasi</h4><p><code>η_p ≈ 2 / (1 + V_e / V_0)</code> (saat <code>ṁ_f ≪ ṁ_a</code> dan <code>p_e = p_0</code>) (White, 2016).</p>
+<h4>Rumus &amp; prosedur</h4><p>1. Hitung rasio <code>V_e / V_0</code>. 2. Substitusikan ke rumus <code>η_p</code>. 3. Amati keunggulan mesin <em>high-bypass turbofan</em> (<code>V_e</code> rendah, <code>ṁ_a</code> besar).</p>
+<h4>Contoh &amp; latihan</h4><p>Pesawat terbang <code>V_0 = 250 m/s</code>: mesin turbojet (<code>V_e = 650 m/s</code>) → <code>η_p = 2 / (1 + 2,6) = 55,6%</code>; mesin turbofan (<code>V_e = 350 m/s</code>) → <code>η_p = 2 / (1 + 1,4) = 83,3%</code>. Latihan: berapa <code>η_p</code> jika <code>V_e = 500 m/s</code>? Jawaban: <code>66,7%</code>.</p>
+<h4>Batas Cakupan</h4><p>Hanya mengevaluasi efisiensi propulsif, tidak mencakup efisiensi termal ruang bakar.</p>
+<h4>Keterkaitan</h4><p>Menghubungkan momentum fluida dengan evolusi mesin pesawat modern.</p>
+<h4>Kesalahan umum</h4><p>Mengira mempercepat udara sedikit dengan kecepatan buang amat tinggi jauh lebih efisien daripada menggerakkan massa udara besar.</p>
+</details>
+<details>
+<summary><h3>E. Konsep Persamaan Roket Tsiolkovsky — Pengantar</h3></summary>
+<p><strong>Catatan:</strong> Fokus bahasan: Mengaitkan gaya dorong massa berubah dengan perubahan kecepatan akhir (<code>Δv</code>) sebuah roket.</p>
+<p><strong>Brief:</strong></p>
+<h4>Tujuan</h4><p>Mengaitkan gaya dorong massa berubah dengan perubahan kecepatan akhir (<code>Δv</code>) sebuah roket.</p>
+<h4>Poin bahasan</h4><p>Karena massa roket terus berkurang saat propelan terbakar, integrasi hukum Newton pada CV berakselerasi menghasilkan hubungan logaritmik antara <strong><code>Δv</code></strong>, kecepatan efektif <code>V_eff</code>, dan rasio massa awal terhadap massa akhir (<code>m_0 / m_f</code>).</p>
+<h4>Definisi &amp; notasi</h4><p><code>Δv = V_eff · ln(m_0 / m_f)</code> (abaikan gravitasi &amp; drag udara) (Munson et al., 2013).</p>
+<h4>Rumus &amp; prosedur</h4><p>1. Tentukan <code>m_0</code> (total awal) dan <code>m_f</code> (kosong + muatan). 2. Evaluasi <code>ln(m_0 / m_f)</code>. 3. Kalikan dengan <code>V_eff</code> untuk memperoleh <code>Δv</code> ideal.</p>
+<h4>Contoh &amp; latihan</h4><p>Roket ideal <code>V_eff = 3000 m/s</code>, <code>m_0 = 1000 kg</code>, <code>m_f = 250 kg</code> (<code>m_0/m_f = 4</code>): <code>Δv = 3000 × ln(4) = 4159 m/s</code>. Latihan: hitung <code>Δv</code> jika rasio massa dinaikkan menjadi <code>5</code>. Jawaban: <code>4828 m/s</code>.</p>
+<h4>Batas Cakupan</h4><p>Hanya pengantar konseptual; trajektori atmosfer dan propulsi roket penuh di luar cakupan seri ini.</p>
+<h4>Keterkaitan</h4><p>Menutup pengantar propulsi menuju aplikasi turbin Pelton Bab 8.</p>
+<h4>Kesalahan umum</h4><p>Mengasumsikan massa roket konstan (<code>a = T / m_0</code>) untuk menghitung kecepatan akhir.</p>
+</details>
+</details>
+<details>
+<summary><h2>Bab 8: Analisis Jet pada Turbin Pelton — Pengantar</h2></summary>
+<p><strong>Catatan:</strong> Bab ini mengaplikasikan prinsip momentum sudu bergerak pada roda turbin impuls Pelton secara ringkas sebagai studi kasus energi terbarukan.</p>
+<details>
+<summary><h3>A. Konstruksi Mangkok Pembelah Jet (Splitter Bucket)</h3></summary>
+<p><strong>Catatan:</strong> Fokus bahasan: Menjelaskan alasan geometris mengapa mangkok Pelton membelah jet menjadi dua aliran simetris berlawanan arah.</p>
+<p><strong>Brief:</strong></p>
+<h4>Tujuan</h4><p>Menjelaskan alasan geometris mengapa mangkok Pelton membelah jet menjadi dua aliran simetris berlawanan arah.</p>
+<h4>Poin bahasan</h4><p>Jet tunggal berkecepatan tinggi menghantam punggung pembelah (<em>splitter</em>) tepat di tengah mangkok, lalu terbelah rata ke kiri dan kanan sehingga <strong>gaya aksial pada poros saling meniadakan</strong> dan bantalan terbebas dari beban dorong samping.</p>
+<h4>Definisi &amp; notasi</h4><p>Sudut defleksi total lazimnya <strong><code>θ ≈ 165°–170°</code></strong> (bukan <code>180°</code> penuh agar air buangan tidak menghantam punggung mangkok berikutnya) (Cengel &amp; Cimbala, 2018).</p>
+<h4>Rumus &amp; prosedur</h4><p>1. Identifikasi sudut keluar mangkok (<code>β_2 ≈ 10°–15°</code>). 2. Hitung sudut defleksi <code>θ = 180° − β_2</code>. 3. Verifikasi keseimbangan gaya aksial kiri dan kanan.</p>
+<h4>Contoh &amp; latihan</h4><p>Jika <code>β_2 = 15°</code>, maka <code>θ = 165°</code> dan <code>1 − cos 165° = 1,966</code> (nyaris sama dengan ideal <code>2,0</code>, hanya turun <code>1,7%</code>). Latihan: hitung faktor <code>(1 − cos θ)</code> untuk <code>β_2 = 20°</code>. Jawaban: <code>1,940</code>.</p>
+<h4>Batas Cakupan</h4><p>Pengantar geometris dasar; desain mekanis terperinci roda turbin berada di rumpun Turbin, Pompa, dan Kompresor.</p>
+<h4>Keterkaitan</h4><p>Penerapan nyata sudu bergerak Bab 6.</p>
+<h4>Kesalahan umum</h4><p>Merancang sudut defleksi tepat <code>180°</code> tanpa menyisakan celah buang sehingga air memercik balik mengenai mangkok lain.</p>
+</details>
+<details>
+<summary><h3>B. Persamaan Daya Poros dan Torsi Roda Pelton</h3></summary>
+<p><strong>Catatan:</strong> Fokus bahasan: Menghitung torsi dan daya mekanik yang dihasilkan oleh roda Pelton berjari-jari rata-rata <code>R</code> pada putaran <code>ω</code>.</p>
+<p><strong>Brief:</strong></p>
+<h4>Tujuan</h4><p>Menghitung torsi dan daya mekanik yang dihasilkan oleh roda Pelton berjari-jari rata-rata <code>R</code> pada putaran <code>ω</code>.</p>
+<h4>Poin bahasan</h4><p>Dengan kecepatan tangensial mangkok <code>U = ω R</code>, persamaan momentum dengan faktor gesekan <code>k</code> langsung menghasilkan torsi poros <code>T = F_x R</code> dan daya <code>P = T ω</code>.</p>
+<h4>Definisi &amp; notasi</h4><p><code>P = ṁ U (V_1 − U)(1 + k cos β_2)</code> (White, 2016).</p>
+<h4>Rumus &amp; prosedur</h4><p>1. Hitung <code>V_1 = C_v √(2 g H_net)</code>. 2. Hitung <code>U = π D N / 60</code>. 3. Substitusikan ke rumus daya <code>P</code> berikut nilai <code>k</code> dan <code>β_2</code>.</p>
+<h4>Contoh &amp; latihan</h4><p>Turbin Pelton <code>H_net = 200 m</code>, <code>C_v = 0,98</code> → <code>V_1 = 61,4 m/s</code>, <code>ṁ = 50 kg/s</code>, <code>U = 28 m/s</code>, <code>k = 0,9</code>, <code>β_2 = 15°</code>: <code>P = 50 × 28 × (61,4 − 28) × (1 + 0,9 × 0,966) = 87,4 kW</code>. Latihan: hitung efisiensi hidrolik <code>η_h</code> terhadap <code>P_jet = ½ ṁ V_1²</code> (<code>94,2 kW</code>). Jawaban: <code>92,8%</code>.</p>
+<h4>Batas Cakupan</h4><p>Hanya analisis momentum jet ideal; tidak membahas rugi bantalan dan <em>windage</em> rumah turbin.</p>
+<h4>Keterkaitan</h4><p>Sintesis Bab 3 (nozel), Bab 5 (defleksi), dan Bab 6 (sudu bergerak).</p>
+<h4>Kesalahan umum</h4><p>Memakai <code>U = ω D</code> alih-alih <code>U = ω R = ω D/2</code>.</p>
+</details>
+<details>
+<summary><h3>C. Kecepatan Lari Maksimum (<em>Runaway Speed</em>)</h3></summary>
+<p><strong>Catatan:</strong> Fokus bahasan: Menentukan batas putaran roda Pelton saat beban generator terputus mendadak sehingga torsi poros menjadi nol.</p>
+<p><strong>Brief:</strong></p>
+<h4>Tujuan</h4><p>Menentukan batas putaran roda Pelton saat beban generator terputus mendadak sehingga torsi poros menjadi nol.</p>
+<h4>Poin bahasan</h4><p>Pada kondisi tanpa beban (<code>T = 0</code>), roda dipercepat oleh jet hingga kecepatan mangkok <code>U</code> menyamai kecepatan jet <code>V_1</code> (secara ideal). Desain poros dan mangkok wajib aman terhadap lonjakan putaran tersebut.</p>
+<h4>Definisi &amp; notasi</h4><p><code>U_runaway ≈ 1,8 × U_opt ≈ 0,85–0,95 V_1</code> (dengan hambatan udara) (Munson et al., 2013).</p>
+<h4>Rumus &amp; prosedur</h4><p>1. Hitung putaran operasi normal <code>N_op</code> pada <code>U/V_1 ≈ 0,46</code>. 2. Taksir <code>N_runaway ≈ 1,85 × N_op</code>. 3. Periksa batas tegangan sentrifugal mangkok.</p>
+<h4>Contoh &amp; latihan</h4><p>Jika operasi nominal <code>N = 600 rpm</code> pada <code>U = 28 m/s</code> (<code>V_1 = 61,4 m/s</code>), maka taksiran kecepatan lari aman berada di sekitar <code>N_runaway ≈ 1110 rpm</code>. Latihan: hitung kecepatan tangensial ideal saat <code>T = 0</code> tanpa gesekan udara. Jawaban: <code>61,4 m/s</code> (<code>N ≈ 1316 rpm</code>).</p>
+<h4>Batas Cakupan</h4><p>Taksiran pengantar keselamatan mekanis roda impuls.</p>
+<h4>Keterkaitan</h4><p>Penting dalam perencanaan pengaman <em>deflector</em> darurat.</p>
+<h4>Kesalahan umum</h4><p>Mengabaikan kondisi lepas beban sehingga komponen retak saat generator mengalami <em>trip</em>.</p>
+</details>
+<details>
+<summary><h3>D. Penggunaan Pelat Deflektor untuk Pengendalian Cepat</h3></summary>
+<p><strong>Catatan:</strong> Fokus bahasan: Menjelaskan peran pelat deflektor untuk membelokkan jet menjauh dari mangkok tanpa menutup katup tombak mendadak.</p>
+<p><strong>Brief:</strong></p>
+<h4>Tujuan</h4><p>Menjelaskan peran pelat deflektor untuk membelokkan jet menjauh dari mangkok tanpa menutup katup tombak mendadak.</p>
+<h4>Poin bahasan</h4><p>Menutup katup pipa pesat (<em>penstock</em>) sepanjang ratusan meter dalam hitungan detik dapat memicu lonjakan tekanan fatal. <strong>Pelat deflektor</strong> segera membelokkan momentum jet keluar dari roda sambil memberi waktu katup menutup perlahan.</p>
+<h4>Definisi &amp; notasi</h4><p>Gaya pada deflektor mengikuti persamaan pelat miring <code>F_n = ṁ V_1 sin θ_def</code> (Fox et al., 2020).</p>
+<h4>Rumus &amp; prosedur</h4><p>1. Aktifkan deflektor ketika sensor mendeteksi putaran berlebih. 2. Deflektor menyimpangkan jet <code>θ_def</code> dari garis mangkok. 3. Tutup jarum nozel secara bertahap.</p>
+<h4>Contoh &amp; latihan</h4><p>Jet <code>ṁ = 50 kg/s</code>, <code>V_1 = 60 m/s</code> dibelokkan oleh deflektor bersudut <code>θ_def = 30°</code>: gaya normal sesaat pada lengan deflektor <code>F_n = 50 × 60 × 0,5 = 1500 N</code>. Latihan: hitung <code>F_n</code> bila <code>θ_def = 45°</code>. Jawaban: <code>2121 N</code>.</p>
+<h4>Batas Cakupan</h4><p>Tidak mencakup sistem kendali gubernur hidrolik lengkap.</p>
+<h4>Keterkaitan</h4><p>Menghubungkan pelat miring Bab 5/B dengan operasi turbin nyata.</p>
+<h4>Kesalahan umum</h4><p>Menutup katup utama seketika saat beban listrik hilang alih-alih memakai deflektor.</p>
+</details>
+<details>
+<summary><h3>E. Rasio Jet terhadap Diameter Roda (<code>D / d</code>)</h3></summary>
+<p><strong>Catatan:</strong> Fokus bahasan: Mengenali batasan geometris antara ukuran roda Pelton dan diameter pancaran jet agar seluruh mangkok menerima aliran optimal.</p>
+<p><strong>Brief:</strong></p>
+<h4>Tujuan</h4><p>Mengenali batasan geometris antara ukuran roda Pelton dan diameter pancaran jet agar seluruh mangkok menerima aliran optimal.</p>
+<h4>Poin bahasan</h4><p>Jumlah mangkok ideal roda Pelton berkisar pada rumus empiris <code>Z ≈ 15 + D / (2d)</code>. Umumnya rasio diameter <code>D / d</code> dijaga antara <code>10</code> hingga <code>20</code> untuk menghindari tabrakan jet dengan aliran buangan.</p>
+<h4>Definisi &amp; notasi</h4><p><code>Z = 15 + 0,5 (D / d)</code> (rentang umum <code>D / d = 10–20</code>) (Cengel &amp; Cimbala, 2018).</p>
+<h4>Rumus &amp; prosedur</h4><p>1. Tentukan diameter jet <code>d</code> dari debit <code>Q</code> dan <code>V_1</code>. 2. Pilih <code>D</code> sesuai putaran generator dan rasio <code>10–20</code>. 3. Hitung jumlah mangkok <code>Z</code>.</p>
+<h4>Contoh &amp; latihan</h4><p>Roda <code>D = 1,2 m</code> dengan jet <code>d = 0,08 m</code> → <code>D / d = 15</code>, sehingga jumlah mangkok perkiraan <code>Z = 15 + 0,5(15) = 22,5</code> (dibulatkan <strong><code>23 mangkok</code></strong>). Latihan: hitung <code>Z</code> jika <code>D / d = 12</code>. Jawaban: <code>21 mangkok</code>.</p>
+<h4>Batas Cakupan</h4><p>Panduan empiris pengantar saja; optimasi CFD sudu dibahas di Buku 12.</p>
+<h4>Keterkaitan</h4><p>Melengkapi gambaran awal desain pembangkit mikrohidro.</p>
+<h4>Kesalahan umum</h4><p>Memakai terlalu sedikit mangkok sehingga sebagian energi jet lolos di sela tanpa menumbuk.</p>
+</details>
+<details>
+<summary><h3>F. Turbin Pelton Multi-Nozel (Dua hingga Enam Pancaran)</h3></summary>
+<p><strong>Catatan:</strong> Fokus bahasan: Menjelaskan keuntungan membagi debit besar ke beberapa nozel agar diameter roda tetap kompak pada putaran generator standar.</p>
+<p><strong>Brief:</strong></p>
+<h4>Tujuan</h4><p>Menjelaskan keuntungan membagi debit besar ke beberapa nozel agar diameter roda tetap kompak pada putaran generator standar.</p>
+<h4>Poin bahasan</h4><p>Jika satu nozel tunggal menuntut diameter jet <code>d</code> terlalu besar (melanggar rasio <code>D/d ≥ 10</code>), debit total <code>Q</code> dibagi rata ke <strong><code>n</code> buah nozel</strong> (<code>n = 2, 4, atau 6</code>) yang ditempatkan simetris mengelilingi roda.</p>
+<h4>Definisi &amp; notasi</h4><p><code>Q_i = Q / n</code>, <code>d_i = d / √n</code>, sedangkan daya total tetap <code>P_total = n · P_i</code> (White, 2016).</p>
+<h4>Rumus &amp; prosedur</h4><p>1. Hitung diameter jet tunggal <code>d</code>. 2. Bila <code>D/d &lt; 10</code>, pilih jumlah nozel <code>n = 2</code> atau <code>4</code>. 3. Hitung ulang <code>d_i = d / √n</code> dan pastikan <code>D/d_i ≥ 10</code>.</p>
+<h4>Contoh &amp; latihan</h4><p>Debit <code>Q = 0,16 m³/s</code> pada <code>V_1 = 50 m/s</code>: 1 nozel membutuhkan <code>d = 63,8 mm</code>; jika dibagi <code>n = 4</code> nozel, tiap nozel cukup berdiameter <code>d_i = 31,9 mm</code> sehingga roda <code>D = 0,6 m</code> tetap memenuhi <code>D/d_i = 18,8</code>! Latihan: hitung <code>d_i</code> untuk <code>n = 2</code> nozel. Jawaban: <code>45,1 mm</code>.</p>
+<h4>Batas Cakupan</h4><p>Konfigurasi dasar multi-nozel; kontrol penyalaan sekuensial berada di rumpun Turbin.</p>
+<h4>Keterkaitan</h4><p>Melengkapi subbab 8/E tentang rasio <code>D/d</code>.</p>
+<h4>Kesalahan umum</h4><p>Membagi diameter jet secara langsung dengan <code>n</code> alih-alih <code>√n</code>.</p>
+</details>
+</details>
+<details>
+<summary><h2>Bab 9: Momentum Sudut (Moment of Momentum) — Pengantar</h2></summary>
+<p><strong>Catatan:</strong> Bab ini memperluas persamaan momentum linier ke bentuk rotasional untuk menganalisis penyemprot taman berputar dan pompa/turbin radial dasar.</p>
+<details>
+<summary><h3>A. Penurunan Persamaan Momentum Sudut pada CV</h3></summary>
+<p><strong>Catatan:</strong> Fokus bahasan: Mengubah hukum kekekalan momentum linier menjadi persamaan torsi poros melalui perkalian silang lengan momen <code>r × V</code>.</p>
+<p><strong>Brief:</strong></p>
+<h4>Tujuan</h4><p>Mengubah hukum kekekalan momentum linier menjadi persamaan torsi poros melalui perkalian silang lengan momen <code>r × V</code>.</p>
+<h4>Poin bahasan</h4><p>Untuk menghitung torsi bersih <code>ΣT</code> yang bekerja pada perangkat berputar di sekitar sumbu tetap, kalikan silang vektor posisi <code>r</code> dengan setiap suku gaya dan fluks momentum.</p>
+<h4>Definisi &amp; notasi</h4><p><code>ΣT_z = Σ(ṁ r V_θ)_out − Σ(ṁ r V_θ)_in</code> (kondisi aliran tunak) (White, 2016).</p>
+<h4>Rumus &amp; prosedur</h4><p>1. Tentukan sumbu putar <code>z</code> dan arah torsi positif (kaidah tangan kanan). 2. Ukur jari-jari <code>r</code> dari sumbu ke bukaan masuk dan keluar. 3. Ambil hanya komponen kecepatan <strong>tangensial <code>V_θ</code></strong>.</p>
+<h4>Contoh &amp; latihan</h4><p>Air <code>ṁ = 4 kg/s</code> masuk radial (<code>V_θ,in = 0</code>) ke rotor dan keluar tangensial pada <code>r_out = 0,2 m</code> dengan <code>V_θ,out = 5 m/s</code>: <code>ΣT_z = 4 × 0,2 × 5 = 4,0 N·m</code>. Latihan: hitung torsi jika <code>r_out = 0,3 m</code>. Jawaban: <code>6,0 N·m</code>.</p>
+<h4>Batas Cakupan</h4><p>Pengantar tingkat dasar; rancangan pompa sentrifugal penuh dibahas di rumpun Turbin, Pompa, dan Kompresor.</p>
+<h4>Keterkaitan</h4><p>Dasar persamaan Euler turbomesin pada subbab 9/C.</p>
+<h4>Kesalahan umum</h4><p>Mengalikan jari-jari <code>r</code> dengan komponen kecepatan radial <code>V_r</code> alih-alih komponen tangensial <code>V_θ</code>.</p>
+</details>
+<details>
+<summary><h3>B. Analisis Penyemprot Taman Berputar (<em>Lawn Sprinkler</em>)</h3></summary>
+<p><strong>Catatan:</strong> Fokus bahasan: Menghitung putaran bebas dan torsi penahan pada lengan penyemprot berputar berujung nozel.</p>
+<p><strong>Brief:</strong></p>
+<h4>Tujuan</h4><p>Menghitung putaran bebas dan torsi penahan pada lengan penyemprot berputar berujung nozel.</p>
+<h4>Poin bahasan</h4><p>Ketika lengan ditahan diam, air keluar pada kecepatan penuh <code>V_jet</code> menghasilkan torsi statis maksimum. Saat dibiarkan berputar bebas tanpa gesekan, lengan berakselerasi hingga kecepatan absolut tangensial keluar mencapai nol (<code>V_θ,out = 0</code>).</p>
+<h4>Definisi &amp; notasi</h4><p><code>ω_bebas = V_jet / R</code> (untuk bukaan tangensial murni tanpa gesekan bantalan) (Munson et al., 2013).</p>
+<h4>Rumus &amp; prosedur</h4><p>1. Hitung kecepatan keluar relatif terhadap lengan <code>V_r = Q / (n · A_nozel)</code>. 2. Tentukan komponen tangensial absolut <code>V_θ = V_r cos α − ω R</code>. 3. Selesaikan <code>T = 0</code> untuk <code>ω_bebas</code>.</p>
+<h4>Contoh &amp; latihan</h4><p>Penyemprot 2 lengan (<code>R = 0,25 m</code>, <code>Q = 0,001 m³/s</code>, <code>A_nozel = 5×10⁻⁵ m²</code>, tangensial): <code>V_r = 10 m/s</code>. Torsi tahan diam: <code>T_diam = 1 × 0,25 × 10 = 2,5 N·m</code>. Putaran bebas: <code>ω = 10 / 0,25 = 40 rad/s</code> (<code>382 rpm</code>). Latihan: hitung torsi pada <code>ω = 20 rad/s</code>. Jawaban: <code>1,25 N·m</code>.</p>
+<h4>Batas Cakupan</h4><p>Mengabaikan gesekan poros dan hambatan udara luar.</p>
+<h4>Keterkaitan</h4><p>Contoh paling intuitif penerapan momentum sudut.</p>
+<h4>Kesalahan umum</h4><p>Melupakan pengurangan kecepatan ujung lengan <code>ω R</code> ketika menghitung kecepatan absolut keluar <code>V_θ</code>.</p>
+</details>
+<details>
+<summary><h3>C. Persamaan Euler untuk Pompa dan Turbin Dasar</h3></summary>
+<p><strong>Catatan:</strong> Fokus bahasan: Mengungkap hubungan langsung antara torsi hidrolik, daya poros, dan perubahan momen kecepatan pada impeler.</p>
+<p><strong>Brief:</strong></p>
+<h4>Tujuan</h4><p>Mengungkap hubungan langsung antara torsi hidrolik, daya poros, dan perubahan momen kecepatan pada impeler.</p>
+<h4>Poin bahasan</h4><p>Dengan mengalikan persamaan torsi Euler oleh kecepatan sudut <code>ω</code>, diperoleh <strong>persamaan Euler turbomesin</strong>: daya poros sebanding dengan selisih perkalian <code>U V_θ</code> di sisi keluar dan masuk.</p>
+<h4>Definisi &amp; notasi</h4><p><code>P_poros = ṁ (U_2 V_θ2 − U_1 V_θ1)</code> (positif untuk pompa; terbalik untuk turbin) (Cengel &amp; Cimbala, 2018).</p>
+<h4>Rumus &amp; prosedur</h4><p>1. Hitung kecepatan tangensial rotor <code>U_1 = ω r_1</code> dan <code>U_2 = ω r_2</code>. 2. Tentukan <code>V_θ1</code> dan <code>V_θ2</code> dari segitiga kecepatan. 3. Hitung daya <code>P</code> dan head Euler <code>H_E = P / (ṁ g)</code>.</p>
+<h4>Contoh &amp; latihan</h4><p>Impeler pompa <code>ṁ = 20 kg/s</code>, masuk tanpa <em>swirl</em> (<code>V_θ1 = 0</code>), keluar <code>U_2 = 15 m/s</code>, <code>V_θ2 = 10 m/s</code>: <code>P = 20 × (15 × 10 − 0) = 3000 W</code> (<code>3 kW</code>), head teoritis <code>H_E = 3000 / (20 × 9,81) = 15,3 m</code>. Latihan: hitung <code>P</code> jika <code>V_θ2 = 12 m/s</code>. Jawaban: <code>3,6 kW</code>.</p>
+<h4>Batas Cakupan</h4><p>Teori ideal tanpa kebocoran atau rugi gesekan disk.</p>
+<h4>Keterkaitan</h4><p>Jembatan konseptual menuju buku pompa sentrifugal dan kompresor.</p>
+<h4>Kesalahan umum</h4><p>Tertukar tanda daya keluar versus masuk saat berpindah dari soal pompa ke soal turbin.</p>
+</details>
+<details>
+<summary><h3>D. Gaya Puntir pada Siku Pipa di Luar Bidang</h3></summary>
+<p><strong>Catatan:</strong> Fokus bahasan: Menganalisis momen torsi yang diterima sambungan flensa apabila siku pipa membelok keluar dari bidang pusat poros.</p>
+<p><strong>Brief:</strong></p>
+<h4>Tujuan</h4><p>Menganalisis momen torsi yang diterima sambungan flensa apabila siku pipa membelok keluar dari bidang pusat poros.</p>
+<h4>Poin bahasan</h4><p>Selain gaya linier <code>R_x, R_y</code>, fluks momentum yang bekerja dengan lengan offset <code>L</code> menimbulkan momen puntir (<code>torque</code>) signifikan pada baut pengikat flensa pangkal.</p>
+<h4>Definisi &amp; notasi</h4><p><code>M_flensa = L × (p_2 A_2 + ṁ V_2)</code> (Fox et al., 2020).</p>
+<h4>Rumus &amp; prosedur</h4><p>1. Hitung vektor gaya total pada bukaan ujung pipa. 2. Ukur jarak lengan tegak lurus <code>L</code> dari titik baut flensa ke sumbu bukaan keluar. 3. Kalikan untuk mengecek kapasitas baut terhadap lentur/puntir.</p>
+<h4>Contoh &amp; latihan</h4><p>Pipa keluar mendatar pada jarak lengan <code>L = 0,8 m</code> dari baut pangkal dengan gaya total <code>p_2 A_2 + ṁ V_2 = 2500 N</code>: momen pada flensa <code>M = 0,8 × 2500 = 2000 N·m</code>. Latihan: hitung <code>M</code> jika panjang lengan dikurangi menjadi <code>0,5 m</code>. Jawaban: <code>1250 N·m</code>.</p>
+<h4>Batas Cakupan</h4><p>Fokus pada beban momen statis akibat aliran; analisis tegangan baut ada di Buku Elemen Mesin.</p>
+<h4>Keterkaitan</h4><p>Melengkapi verifikasi sambungan pipa Bab 4.</p>
+<h4>Kesalahan umum</h4><p>Mendesain flensa hanya untuk menahan gaya geser tanpa memeriksa momen lentur akibat lengan offset.</p>
+</details>
+<details>
+<summary><h3>E. Rangkuman Aplikasi Momentum Sudut pada Rekayasa</h3></summary>
+<p><strong>Catatan:</strong> Fokus bahasan: Memetakan hubungan antara kecepatan tangensial, jari-jari, dan konversi energi pada sistem putar industri.</p>
+<p><strong>Brief:</strong></p>
+<h4>Tujuan</h4><p>Memetakan hubungan antara kecepatan tangensial, jari-jari, dan konversi energi pada sistem putar industri.</p>
+<h4>Poin bahasan</h4><p>Mulai dari penyemprot pertanian, baling-baling pendingin, hingga impeler pompa raksasa, seluruhnya tunduk pada satu hukum kekekalan yang sama: torsi selalu timbul ketika momen kecepatan tangensial <code>r V_θ</code> berubah.</p>
+<h4>Definisi &amp; notasi</h4><p><code>Δ(r V_θ) = T / ṁ</code> (prinsip universal seluruh mesin rotodinamik) (White, 2016).</p>
+<h4>Rumus &amp; prosedur</h4><p>1. Identifikasi sumbu putar. 2. Bandingkan <code>r V_θ</code> masuk dan keluar. 3. Simpulkan apakah energi mengalir <em>dari</em> fluida ke poros (turbin) atau <em>ke</em> fluida dari poros (pompa).</p>
+<h4>Contoh &amp; latihan</h4><p>Bila <code>r_1 = 0,1 m, V_θ1 = 0</code> dan <code>r_2 = 0,2 m, V_θ2 = 8 m/s</code>, maka energi spesifik bertambah <code>Δ(rV_θ) = +1,6 m²/s</code> (peran pompa). Latihan: sebutkan tanda <code>Δ(rV_θ)</code> untuk turbin Francis. Jawaban: negatif (energi berpindah ke poros).</p>
+<h4>Batas Cakupan</h4><p>Penutup pengantar momentum sudut sebelum studi aliran tak tunak Bab 10.</p>
+<h4>Keterkaitan</h4><p>Sintesis Bab 9 dengan momentum linier Bab 1–6.</p>
+<h4>Kesalahan umum</h4><p>Mengira energi hanya berubah saat magnitudo <code>|V|</code> berubah tanpa melihat perubahan jari-jari <code>r</code>.</p>
+</details>
+</details>
+<details>
+<summary><h2>Bab 10: Momentum Aliran Tak Tunak (Unsteady) Dasar</h2></summary>
+<p><strong>Catatan:</strong> Bab ini mengaktifkan kembali suku turunan waktu <code>d/dt</code> pada RTT untuk menganalisis akselerasi kolom air dalam pipa dan pengisian tangki.</p>
+<details>
+<summary><h3>A. Suku Penyimpanan Momentum Lokal pada Volume Kendali</h3></summary>
+<p><strong>Catatan:</strong> Fokus bahasan: Memahami makna fisis integral <code>d/dt ∫_CV (ρ V) d∀</code> ketika laju aliran berubah terhadap waktu.</p>
+<p><strong>Brief:</strong></p>
+<h4>Tujuan</h4><p>Memahami makna fisis integral <code>d/dt ∫_CV (ρ V) d∀</code> ketika laju aliran berubah terhadap waktu.</p>
+<h4>Poin bahasan</h4><p>Pada aliran tak tunak, sebagian gaya tekanan eksternal habis dipakai untuk <strong>mempercepat massa fluida</strong> di dalam pipa (<code>m_CV · dV/dt</code>) sebelum kecepatan tunak tercapai.</p>
+<h4>Definisi &amp; notasi</h4><p><code>ΣF_x = d(ρ A L V)/dt + (ṁ V)_out − (ṁ V)_in</code> (White, 2016).</p>
+<h4>Rumus &amp; prosedur</h4><p>1. Identifikasi panjang kolom fluida <code>L</code> di dalam CV. 2. Nyatakan laju perubahan kecepatan <code>dV/dt</code>. 3. Tambahkan suku inersia <code>ρ A L (dV/dt)</code> pada ruas kanan.</p>
+<h4>Contoh &amp; latihan</h4><p>Pipa <code>L = 20 m</code>, <code>A = 0,01 m²</code> penuh air (<code>m_CV = 200 kg</code>) dipercepat <code>a = 1,5 m/s²</code>: gaya inersia tambahan <code>F_in = 200 × 1,5 = 300 N</code> (<code>Δp = 30 kPa</code>). Latihan: hitung <code>Δp</code> bila <code>L = 50 m</code>. Jawaban: <code>75 kPa</code>.</p>
+<h4>Batas Cakupan</h4><p>Khusus aliran tak tunak inkompresibel kolom kaku; gelombang akustik kompresibel di luar cakupan.</p>
+<h4>Keterkaitan</h4><p>Melengkapi penurunan RTT Bab 1/B.</p>
+<h4>Kesalahan umum</h4><p>Mengabaikan massa fluida di dalam pipa panjang saat katup dibuka atau pompa baru dinyalakan.</p>
+</details>
+<details>
+<summary><h3>B. Akselerasi Kolom Fluida Saat Katup Dibuka</h3></summary>
+<p><strong>Catatan:</strong> Fokus bahasan: Menentukan waktu yang dibutuhkan air dari tangki untuk mencapai <code>90%</code> kecepatan tunaknya ketika katup dibuka mendadak.</p>
+<p><strong>Brief:</strong></p>
+<h4>Tujuan</h4><p>Menentukan waktu yang dibutuhkan air dari tangki untuk mencapai <code>90%</code> kecepatan tunaknya ketika katup dibuka mendadak.</p>
+<h4>Poin bahasan</h4><p>Selisih head tangki <code>H</code> dengan rugi gesek mendorong kolom air <code>L</code> hingga kecepatan mendekati nilai tunak <code>V_ss</code> mengikuti kurva asimtotik tangen hiperbolik <code>tanh()</code>.</p>
+<h4>Definisi &amp; notasi</h4><p><code>L/g · dV/dt = H − (1 + K_L + f L/D) V²/(2g)</code> (Munson et al., 2013).</p>
+<h4>Rumus &amp; prosedur</h4><p>1. Hitung kecepatan tunak <code>V_ss</code> dari head <code>H</code>. 2. Nyatakan konstanta waktu inersia <code>t_c = L V_ss / (2 g H)</code>. 3. Gunakan fungsi <code>tanh(t / t_c)</code> untuk melacak <code>V(t)</code>.</p>
+<h4>Contoh &amp; latihan</h4><p>Tangki <code>H = 5 m</code>, pipa <code>L = 30 m</code> (abaikan rugi minor, <code>V_ss = √(2gH) = 9,90 m/s</code>): <code>t_c = (30 × 9,90)/(2 × 9,81 × 5) = 3,03 s</code>. Waktu mencapai <code>90% V_ss</code> (<code>arctanh(0,9) = 1,472</code>): <code>t = 4,46 s</code>. Latihan: hitung <code>t</code> jika <code>L</code> digandakan jadi <code>60 m</code>. Jawaban: <code>8,92 s</code>.</p>
+<h4>Batas Cakupan</h4><p>Model pipa kaku 1D sederhana; tidak termasuk elastisitas dinding pipa.</p>
+<h4>Keterkaitan</h4><p>Contoh klasik penyelesaian PDB nonlinier dari momentum tak tunak.</p>
+<h4>Kesalahan umum</h4><p>Mengira aliran langsung melompat ke kecepatan tunak pada <code>t = 0</code> seketika katup terbuka.</p>
+</details>
+<details>
+<summary><h3>C. Gaya pada Tangki Berjalan Selama Pengisian Air</h3></summary>
+<p><strong>Catatan:</strong> Fokus bahasan: Menghitung gaya vertikal yang dibaca timbangan ketika jet air jatuh bebas mengisi tangki kosong.</p>
+<p><strong>Brief:</strong></p>
+<h4>Tujuan</h4><p>Menghitung gaya vertikal yang dibaca timbangan ketika jet air jatuh bebas mengisi tangki kosong.</p>
+<h4>Poin bahasan</h4><p>Selain berat air yang sudah terkumpul <code>W(t)</code>, timbangan juga menahan <strong>laju momentum jatuh</strong> <code>ṁ V_impact</code> dari aliran air yang menumbuk permukaan air di dalam tangki.</p>
+<h4>Definisi &amp; notasi</h4><p><code>F_timbangan(t) = W_tangki + ṁ g t + ṁ V_impact</code> (Cengel &amp; Cimbala, 2018).</p>
+<h4>Rumus &amp; prosedur</h4><p>1. Hitung kecepatan tumbukan jet <code>V_impact = √(V_0² + 2 g h)</code>. 2. Tambahkan suku berat akumulasi <code>ρ Q g t</code>. 3. Tambahkan suku impak <code>ṁ V_impact</code>.</p>
+<h4>Contoh &amp; latihan</h4><p>Tangki kosong <code>20 N</code> diisi air <code>ṁ = 2 kg/s</code> yang menumbuk pada <code>V_impact = 5 m/s</code> selama <code>t = 10 s</code>: <code>W_air = 2 × 9,81 × 10 = 196,2 N</code>, impak = <code>2 × 5 = 10 N</code>, sehingga bacaan timbangan <strong><code>226,2 N</code></strong>. Latihan: hitung lonjakan bacaan sesaat pada <code>t = 0+</code>. Jawaban: <code>30 N</code>.</p>
+<h4>Batas Cakupan</h4><p>Permukaan air diasumsikan tidak naik drastis dibanding tinggi jatuh <code>h</code>.</p>
+<h4>Keterkaitan</h4><p>Menghubungkan gaya impak Bab 5/A dengan massa berubah.</p>
+<h4>Kesalahan umum</h4><p>Hanya menjumlahkan berat statis <code>W(t)</code> tanpa suku tumbukan <code>ṁ V_impact</code>.</p>
+</details>
+<details>
+<summary><h3>D. Taksiran Cepat Lonjakan Tekanan Saat Penutupan Katup</h3></summary>
+<p><strong>Catatan:</strong> Fokus bahasan: Mengenali mekanisme dasar munculnya tekanan berlebih ketika momentum pipa dihentikan terlalu cepat.</p>
+<p><strong>Brief:</strong></p>
+<h4>Tujuan</h4><p>Mengenali mekanisme dasar munculnya tekanan berlebih ketika momentum pipa dihentikan terlalu cepat.</p>
+<h4>Poin bahasan</h4><p>Menutup katup dalam waktu <code>Δt</code> memaksa perubahan momentum <code>m_CV · V</code> berhenti seketika, menimbulkan gaya rata-rata <code>F ≈ ρ A L V / Δt</code>. Makin pendek <code>Δt</code>, makin berbahaya lonjakan tekanan yang muncul.</p>
+<h4>Definisi &amp; notasi</h4><p><code>Δp_rata ≈ ρ L V / Δt</code> (pendekatan pipa kaku; batas atas akustik <code>Δp_max = ρ c V</code>) (Fox et al., 2020).</p>
+<h4>Rumus &amp; prosedur</h4><p>1. Hitung laju perlambatan <code>V / Δt</code>. 2. Evaluasi <code>Δp_rata</code>. 3. Periksa batas tekanan pipa dan perpanjang <code>Δt</code> bila berlebih.</p>
+<h4>Contoh &amp; latihan</h4><p>Pipa <code>L = 100 m</code>, air <code>V = 2 m/s</code>, katup ditutup dalam <code>Δt = 2 s</code>: <code>Δp_rata = 1000 × 100 × 2 / 2 = 100 kPa</code>. Jika ditutup <code>0,2 s</code>, lonjakan naik <code>10×</code> menjadi <code>1000 kPa</code>. Latihan: hitung <code>Δp_rata</code> untuk <code>Δt = 5 s</code>. Jawaban: <code>40 kPa</code>.</p>
+<h4>Batas Cakupan</h4><p>Taksiran dasar pipa kaku; analisis <em>water hammer</em> elastis penuh di luar cakupan buku ini.</p>
+<h4>Keterkaitan</h4><p>Menjelaskan alasan operasional katup pipa pesat harus ditutup perlahan.</p>
+<h4>Kesalahan umum</h4><p>Menggunakan rumus pipa kaku untuk <code>Δt → 0</code> sehingga menghasilkan tekanan tak berhingga.</p>
+</details>
+<details>
+<summary><h3>E. Osilasi Kolom Cairan pada Manometer Pipa-U</h3></summary>
+<p><strong>Catatan:</strong> Fokus bahasan: Menerapkan momentum tak tunak untuk menemukan periode ayunan alami cairan di dalam tabung U.</p>
+<p><strong>Brief:</strong></p>
+<h4>Tujuan</h4><p>Menerapkan momentum tak tunak untuk menemukan periode ayunan alami cairan di dalam tabung U.</p>
+<h4>Poin bahasan</h4><p>Saat permukaan cairan pipa-U disimpangkan <code>z</code> dari kesetimbangan, selisih berat kolom <code>2 ρ g A z</code> memicu gaya pemulih yang mengayunkan seluruh panjang kolom fluida <code>L</code> layaknya sistem pegas–massa.</p>
+<h4>Definisi &amp; notasi</h4><p><code>ω_n = √(2 g / L)</code> dan periode <code>T = 2π √(L / 2g)</code> (White, 2016).</p>
+<h4>Rumus &amp; prosedur</h4><p>1. Ukur panjang total kolom cairan <code>L</code> di dalam pipa-U. 2. Evaluasi <code>ω_n = √(2 g / L)</code>. 3. Hitung periode ayunan <code>T = 2π / ω_n</code>.</p>
+<h4>Contoh &amp; latihan</h4><p>Manometer U berisi air sepanjang total <code>L = 0,8 m</code>: <code>ω_n = √(19,62 / 0,8) = 4,95 rad/s</code> → periode <code>T = 2π / 4,95 = 1,27 s</code>. Latihan: hitung <code>T</code> bila panjang kolom menjadi <code>1,8 m</code>. Jawaban: <code>1,90 s</code>.</p>
+<h4>Batas Cakupan</h4><p>Mengabaikan redaman gesekan viskos dinding tabung.</p>
+<h4>Keterkaitan</h4><p>Aplikasi elegan RTT tak tunak dengan kesamaan getaran harmonik.</p>
+<h4>Kesalahan umum</h4><p>Memakai tinggi satu kaki <code>L/2</code> dalam rumus tanpa faktor <code>2</code> dari kedua sisi kolom.</p>
+</details>
+</details>
+<details>
+<summary><h2>Bab 11: Analisis Integral vs Diferensial dan Hukum Kekekalan</h2></summary>
+<p><strong>Catatan:</strong> Bab ini memosisikan persamaan momentum integral (CV) berdampingan dengan persamaan Bernoulli dan persamaan energi untuk memecahkan masalah gabungan.</p>
+<details>
+<summary><h3>A. Sinergi Persamaan Kontinuitas, Bernoulli, dan Momentum</h3></summary>
+<p><strong>Catatan:</strong> Fokus bahasan: Menyusun alur kerja standar tiga langkah untuk memecahkan hampir seluruh soal gaya pipa bertekanan.</p>
+<p><strong>Brief:</strong></p>
+<h4>Tujuan</h4><p>Menyusun alur kerja standar tiga langkah untuk memecahkan hampir seluruh soal gaya pipa bertekanan.</p>
+<h4>Poin bahasan</h4><p>Persamaan momentum sendiri sering memiliki dua besaran tak diketahui (<code>R_x</code> dan <code>p_2</code>). <strong>Kontinuitas</strong> menyumbang <code>V_2</code>, <strong>Bernoulli</strong> menyumbang <code>p_2</code>, dan barulah <strong>momentum</strong> mengunci nilai gaya reaksi <code>R_x</code>.</p>
+<h4>Definisi &amp; notasi</h4><p>Tiga persamaan kunci: <code>A_1 V_1 = A_2 V_2</code>; <code>p_1/ρg + V_1²/2g = p_2/ρg + V_2²/2g</code>; <code>ΣF = ṁ(V_2 − V_1)</code> (Cengel &amp; Cimbala, 2018).</p>
+<h4>Rumus &amp; prosedur</h4><p>1. Selesaikan kecepatan dari kontinuitas. 2. Selesaikan tekanan dari Bernoulli. 3. Selesaikan gaya reaksi dari persamaan momentum.</p>
+<h4>Contoh &amp; latihan</h4><p>Pada <code>Q = 0,04 m³/s</code>, <code>A_1 = 0,02 m²</code>, <code>A_2 = 0,01 m²</code>: (1) <code>V_1 = 2 m/s, V_2 = 4 m/s</code>; (2) bila <code>p_1 = 100 kPa</code>, maka <code>p_2 = 100 − 6 = 94 kPa</code>; (3) substitusi ke momentum untuk <code>R_x</code>. Latihan: cek apakah tekanan turun saat pipa menyempit. Jawaban: ya, sebesar <code>6 kPa</code>.</p>
+<h4>Batas Cakupan</h4><p>Berlaku untuk fluida inkompresibel, inviscid (tanpa rugi minor) di antara penampang 1 dan 2.</p>
+<h4>Keterkaitan</h4><p>Rangkuman metode baku pemecahan soal Bab 2–4.</p>
+<h4>Kesalahan umum</h4><p>Langsung menerapkan Bernoulli pada daerah separasi atau tumbukan jet yang kehilangan banyak energi.</p>
+</details>
+<details>
+<summary><h3>B. Kapan Energi Mekanik Tidak Kekal tetapi Momentum Kekal</h3></summary>
+<p><strong>Catatan:</strong> Fokus bahasan: Mengidentifikasi fenomena lokal seperti loncatan hidrolik (<em>hydraulic jump</em>) dan ekspansi mendadak tempat momentum tetap eksak.</p>
+<p><strong>Brief:</strong></p>
+<h4>Tujuan</h4><p>Mengidentifikasi fenomena lokal seperti loncatan hidrolik (<em>hydraulic jump</em>) dan ekspansi mendadak tempat momentum tetap eksak.</p>
+<h4>Poin bahasan</h4><p>Pusaran turbulen menghancurkan energi mekanik menjadi panas (<code>h_L &gt; 0</code>), namun <strong>momentum linier total</strong> tetap kekal karena tidak ada gaya luar tambahan yang tercipta oleh gesekan internal fluida.</p>
+<h4>Definisi &amp; notasi</h4><p>Pada <em>hydraulic jump</em>: <code>y_2 / y_1 = ½ (−1 + √(1 + 8 Fr_1²))</code> (Munson et al., 2013).</p>
+<h4>Rumus &amp; prosedur</h4><p>1. Hitung bilangan Froude hulu <code>Fr_1 = V_1 / √(g y_1)</code>. 2. Pastikan aliran superkritis (<code>Fr_1 &gt; 1</code>). 3. Hitung kedalaman konjugat <code>y_2</code> dari persamaan momentum.</p>
+<h4>Contoh &amp; latihan</h4><p>Saluran terbuka air dangkal <code>y_1 = 0,2 m</code>, <code>V_1 = 4 m/s</code>: <code>Fr_1 = 4 / √(1,962) = 2,86</code> (superkritis). Maka <code>y_2 = 0,1 (−1 + √(1 + 8 × 8,16)) = 0,715 m</code>. Latihan: hitung kecepatan hilir <code>V_2 = V_1 y_1 / y_2</code>. Jawaban: <code>1,12 m/s</code>.</p>
+<h4>Batas Cakupan</h4><p>Fokus pada momentum loncatan; rincian aliran saluran terbuka ada di Buku Teknik Sipil.</p>
+<h4>Keterkaitan</h4><p>Melengkapi contoh Borda–Carnot Bab 2/C.</p>
+<h4>Kesalahan umum</h4><p>Mencoba mencari <code>y_2</code> pada loncatan hidrolik menggunakan persamaan Bernoulli tanpa suku kehilangan energi.</p>
+</details>
+<details>
+<summary><h3>C. Perhitungan Gaya Hambat Benda Menggunakan Metode Jejak (<em>Wake</em>)</h3></summary>
+<p><strong>Catatan:</strong> Fokus bahasan: Menentukan gaya <em>drag</em> sebuah silinder atau airfoil di terowongan angin dari pengukuran profil kecepatan di belakang benda.</p>
+<p><strong>Brief:</strong></p>
+<h4>Tujuan</h4><p>Menentukan gaya <em>drag</em> sebuah silinder atau airfoil di terowongan angin dari pengukuran profil kecepatan di belakang benda.</p>
+<h4>Poin bahasan</h4><p>Alih-alih memasang timbangan di benda, gaya hambat total <code>F_D</code> dapat dihitung secara langsung dengan mengintegrasikan <strong>defisit momentum</strong> pada lapisan jejak (<em>wake</em>) di hilir benda.</p>
+<h4>Definisi &amp; notasi</h4><p><code>F_D = ρ ∫ u (U_∞ − u) dA</code> (Fox et al., 2020).</p>
+<h4>Rumus &amp; prosedur</h4><p>1. Tetapkan CV persegi besar yang memotong aliran bebas hulu (<code>U_∞</code>) dan bidang ukur hilir (<code>u(y)</code>). 2. Terapkan kekekalan massa untuk memperhitungkan aliran keluar samping. 3. Integrasikan defisit momentum.</p>
+<h4>Contoh &amp; latihan</h4><p>Silinder di udara (<code>ρ = 1,2 kg/m³</code>, <code>U_∞ = 20 m/s</code>, lebar <code>b = 1 m</code>) memiliki defisit rata-rata berbentuk persegi <code>u = 12 m/s</code> selebar <code>h = 0,15 m</code>: <code>F_D = 1,2 × 12 × (20 − 12) × 0,15 = 17,3 N</code>. Latihan: hitung <code>C_D</code> jika diameter silinder <code>0,1 m</code>. Jawaban: <code>C_D = 0,72</code>.</p>
+<h4>Batas Cakupan</h4><p>Metode integral momentum jejak; lapisan batas detail dibahas pada Buku 09.</p>
+<h4>Keterkaitan</h4><p>Menghubungkan momentum fluida dengan eksperimen aerodinamika.</p>
+<h4>Kesalahan umum</h4><p>Mengabaikan fluida yang terdorong keluar ke sisi atas/bawah CV ketika menurunkan rumus jejak.</p>
+</details>
+<details>
+<summary><h3>D. Hubungan Persamaan Momentum Integral dan Navier–Stokes</h3></summary>
+<p><strong>Catatan:</strong> Fokus bahasan: Memosisikan volume kendali terbatas (CV) sebagai bentuk integral dari persamaan diferensial Navier–Stokes.</p>
+<p><strong>Brief:</strong></p>
+<h4>Tujuan</h4><p>Memosisikan volume kendali terbatas (CV) sebagai bentuk integral dari persamaan diferensial Navier–Stokes.</p>
+<h4>Poin bahasan</h4><p>Persamaan <strong>Navier–Stokes</strong> merupakan neraca momentum yang diterapkan pada elemen fluida infinitesimal (<code>dx dy dz</code>). Mengintegrasikan persamaan tersebut pada volume berhingga mengembalikan tepat persamaan CV RTT.</p>
+<h4>Definisi &amp; notasi</h4><p><code>ρ (∂V/∂t + V·∇V) = −∇p + ρg + μ∇²V</code> (White, 2016).</p>
+<h4>Rumus &amp; prosedur</h4><p>1. Kenali kegunaan CV (cukup tahu kondisi masuk–keluar untuk gaya global). 2. Kenali kegunaan diferensial (mencari medan kecepatan dan tekanan rinci di tiap titik).</p>
+<h4>Contoh &amp; latihan</h4><p>Untuk menghitung gaya baut siku pipa 90°, CV integral selesai dalam 3 baris aljabar, sedangkan simulasi Navier–Stokes (CFD) memerlukan jutaan sel komputasi. Latihan: sebutkan satu kasus yang <em>wajib</em> memakai bentuk diferensial/CFD. Jawaban: prediksi titik separasi atau distribusi tegangan geser lokal.</p>
+<h4>Batas Cakupan</h4><p>Pengantar hubungan makro–mikro; CFD mendalam dibahas pada Buku 12.</p>
+<h4>Keterkaitan</h4><p>Menempatkan Buku 05 dalam peta besar seri Mekanika Fluida.</p>
+<h4>Kesalahan umum</h4><p>Menghabiskan waktu membangun simulasi CFD berat untuk soal gaya reaksi siku pipa sederhana.</p>
+</details>
+<details>
+<summary><h3>E. Validasi Dimensi dan Konvensi Satuan SI</h3></summary>
+<p><strong>Catatan:</strong> Fokus bahasan: Memastikan setiap suku pada persamaan momentum konsisten bersatuan gaya (newton, <code>kg·m/s²</code>).</p>
+<p><strong>Brief:</strong></p>
+<h4>Tujuan</h4><p>Memastikan setiap suku pada persamaan momentum konsisten bersatuan gaya (newton, <code>kg·m/s²</code>).</p>
+<h4>Poin bahasan</h4><p>Tiga suku utama <code>p A</code>, <code>ṁ V</code>, dan <code>ρ g ∀</code> wajib memiliki dimensi identik <strong><code>[M L T⁻²]</code></strong>. Pengecekan dimensi cepat menangkap kesalahan konversi <code>kPa</code> ke <code>Pa</code> atau <code>L/s</code> ke <code>m³/s</code>.</p>
+<h4>Definisi &amp; notasi</h4><p><code>[p A] = Pa·m² = N</code>; <code>[ṁ V] = (kg/s)(m/s) = N</code>; <code>[ρ g ∀] = (kg/m³)(m/s²)(m³) = N</code> (Cengel &amp; Cimbala, 2018).</p>
+<h4>Rumus &amp; prosedur</h4><p>1. Konversi seluruh tekanan ke <code>Pa</code> (<code>×1000</code> dari kPa, <code>×10⁵</code> dari bar). 2. Konversi debit ke <code>m³/s</code> (<code>÷1000</code> dari L/s). 3. Periksa setiap suku menghasilkan <code>N</code>.</p>
+<h4>Contoh &amp; latihan</h4><p>Kesalahan lupa mengonversi <code>p = 200 kPa</code> menjadi <code>200.000 Pa</code> membuat gaya tekan terbaca <code>2 N</code> alih-alih <code>2000 N</code> (meleset faktor <code>1000×</code>). Latihan: konversi <code>150 L/min</code> menjadi <code>m³/s</code>. Jawaban: <code>0,0025 m³/s</code>.</p>
+<h4>Batas Cakupan</h4><p>Berlaku pada seluruh perhitungan rekayasa fluida Buku 05–12.</p>
+<h4>Keterkaitan</h4><p>Persiapan konsep analisis dimensi formal pada Buku 06.</p>
+<h4>Kesalahan umum</h4><p>Mencampur satuan <code>kPa</code> pada suku <code>p A</code> dengan satuan <code>N</code> pada suku <code>ṁ V</code>.</p>
+</details>
+</details>
+<details>
+<summary><h2>Bab 12: Kerangka Acuan Bergerak dan Berakselerasi — Pengantar</h2></summary>
+<p><strong>Catatan:</strong> Bab ini menjelaskan cara menerapkan persamaan momentum ketika volume kendali bergerak berkecepatan konstan maupun mengalami percepatan <code>a_CV</code>.</p>
+<details>
+<summary><h3>A. CV Bergerak Berkecepatan Konstan (Inersial)</h3></summary>
+<p><strong>Catatan:</strong> Fokus bahasan: Menghitung gaya dengan tetap berada di kerangka inersial ketika kendaraan atau sudu bergerak pada laju konstan <code>U</code>.</p>
+<p><strong>Brief:</strong></p>
+<h4>Tujuan</h4><p>Menghitung gaya dengan tetap berada di kerangka inersial ketika kendaraan atau sudu bergerak pada laju konstan <code>U</code>.</p>
+<h4>Poin bahasan</h4><p>Selama kecepatan CV konstan (<code>a_CV = 0</code>), tidak ada gaya fiktif yang muncul. Cukup ganti seluruh vektor kecepatan fluida dengan <strong>kecepatan relatif terhadap CV (<code>V_r = V − V_CV</code>)</strong>.</p>
+<h4>Definisi &amp; notasi</h4><p><code>ΣF = ∫_CS ρ V_r (V_r · n̂) dA</code> (valid untuk semua <code>V_CV = konstan</code>) (White, 2016).</p>
+<h4>Rumus &amp; prosedur</h4><p>1. Kurangi setiap vektor kecepatan absolut dengan vektor <code>V_CV</code>. 2. Hitung <code>ṁ_r = ρ A V_r</code>. 3. Selesaikan gaya reaksi seperti kasus CV diam.</p>
+<h4>Contoh &amp; latihan</h4><p>Kereta pemadam bergerak <code>+10 m/s</code> sambil menyemprotkan air ke belakang pada <code>V_r = −25 m/s</code> (<code>ṁ_r = 20 kg/s</code>): gaya dorong reaktif ke depan <code>F = 20 × 25 = 500 N</code>. Latihan: hitung kecepatan absolut air terhadap tanah. Jawaban: <code>−15 m/s</code>.</p>
+<h4>Batas Cakupan</h4><p>Khusus kerangka bergerak seragam; percepatan <code>a_CV ≠ 0</code> dibahas di subbab 12/B.</p>
+<h4>Keterkaitan</h4><p>Dasar teoretis bagi sudu bergerak Bab 6 dan turbojet Bab 7.</p>
+<h4>Kesalahan umum</h4><p>Mencampur kecepatan absolut di satu bukaan dan kecepatan relatif di bukaan lainnya dalam satu persamaan.</p>
+</details>
+<details>
+<summary><h3>B. CV Berakselerasi Linear (Non-Inersial)</h3></summary>
+<p><strong>Catatan:</strong> Fokus bahasan: Menambahkan suku koreksi percepatan <code>−m_CV · a_CV</code> ketika CV ikut melaju dipercepat bersama roket atau kereta.</p>
+<p><strong>Brief:</strong></p>
+<h4>Tujuan</h4><p>Menambahkan suku koreksi percepatan <code>−m_CV · a_CV</code> ketika CV ikut melaju dipercepat bersama roket atau kereta.</p>
+<h4>Poin bahasan</h4><p>Dalam kerangka acuan yang berakselerasi sebesar <code>a_CV</code>, hukum kedua Newton menuntut pengurangan suku percepatan kerangka terhadap seluruh massa di dalam CV.</p>
+<h4>Definisi &amp; notasi</h4><p><code>ΣF − ∫_CV ρ a_CV d∀ = d/dt ∫_CV ρ V_r d∀ + ∫_CS ρ V_r (V_r · n̂) dA</code> (Munson et al., 2013).</p>
+<h4>Rumus &amp; prosedur</h4><p>1. Identifikasi total massa di dalam CV (<code>m_struktur + m_fluida</code>). 2. Evaluasi suku gaya dorong fluida <code>ṁ_r V_r</code>. 3. Selesaikan percepatan sesaat <code>a_CV</code>.</p>
+<h4>Contoh &amp; latihan</h4><p>Troli bermassa total <code>500 kg</code> didorong semburan belakang <code>ṁ_e = 5 kg/s</code>, <code>V_r = 40 m/s</code>: <code>a_CV = (5 × 40) / 500 = 0,4 m/s²</code>. Latihan: hitung <code>a_CV</code> bila massa troli turun menjadi <code>400 kg</code>. Jawaban: <code>0,5 m/s²</code>.</p>
+<h4>Batas Cakupan</h4><p>Terbatas pada gerak translasi lurus; percepatan Coriolis/sentrifugal di luar cakupan.</p>
+<h4>Keterkaitan</h4><p>Menjelaskan dinamika awal peluncuran roket Bab 7/E.</p>
+<h4>Kesalahan umum</h4><p>Melupakan massa bahan bakar sisa yang masih berada di dalam tangki saat menghitung <code>a_CV</code>.</p>
+</details>
+<details>
+<summary><h3>C. Pendorong Jet Air pada Perahu Kecil (<em>Watercraft</em>)</h3></summary>
+<p><strong>Catatan:</strong> Fokus bahasan: Menganalisis gaya dorong dan efisiensi propulsi perahu berpompa jet air.</p>
+<p><strong>Brief:</strong></p>
+<h4>Tujuan</h4><p>Menganalisis gaya dorong dan efisiensi propulsi perahu berpompa jet air.</p>
+<h4>Poin bahasan</h4><p>Perahu menghisap air dari haluan (kecepatan relatif masuk <code>V_boat</code>) dan memompakannya keluar lewat nozel buritan pada kecepatan relatif <code>V_j</code>. Dorongan neto muncul karena <code>V_j &gt; V_boat</code>.</p>
+<h4>Definisi &amp; notasi</h4><p><code>T = ṁ (V_j − V_boat)</code> (dengan <code>ṁ = ρ A_j V_j</code>) (Fox et al., 2020).</p>
+<h4>Rumus &amp; prosedur</h4><p>1. Hitung debit <code>Q = A_j V_j</code> melalui nozel buritan. 2. Hitung selisih kecepatan <code>(V_j − V_boat)</code>. 3. Evaluasi dorongan neto <code>T</code> dan daya dorong berguna <code>P_u = T · V_boat</code>.</p>
+<h4>Contoh &amp; latihan</h4><p>Perahu melaju <code>V_boat = 10 m/s</code>, menghisap lalu membuang air <code>Q = 0,2 m³/s</code> (<code>ṁ = 200 kg/s</code>) dengan <code>V_j = 25 m/s</code>: <code>T = 200(25 − 10) = 3000 N</code>, daya berguna <code>P_u = 30 kW</code>. Latihan: hitung efisiensi propulsif <code>2/(1 + V_j/V_boat)</code>. Jawaban: <code>57,1%</code>.</p>
+<h4>Batas Cakupan</h4><p>Abaikan hambatan lambung untuk perhitungan dorongan murni.</p>
+<h4>Keterkaitan</h4><p>Aplikasi sipil–kelautan dari konsep turbojet Bab 7/A.</p>
+<h4>Kesalahan umum</h4><p>Memakai <code>V_j</code> tunggal tanpa mengurangkan <code>V_boat</code> ketika menghitung dorongan perahu berjalan.</p>
+</details>
+<details>
+<summary><h3>D. Gerak Mobil Berbasis Semprotan Air vs Udara</h3></summary>
+<p><strong>Catatan:</strong> Fokus bahasan: Membandingkan gaya dorong jet fluida berbeda densitas pada debit volumetrik yang sama.</p>
+<p><strong>Brief:</strong></p>
+<h4>Tujuan</h4><p>Membandingkan gaya dorong jet fluida berbeda densitas pada debit volumetrik yang sama.</p>
+<h4>Poin bahasan</h4><p>Pada kecepatan nozel <code>V</code> dan luas <code>A</code> yang sama, gaya dorong <code>ρ A V²</code> berbanding lurus dengan <strong>densitas fluida <code>ρ</code></strong>. Karena air <code>~830×</code> lebih padat daripada udara, jet air berdiameter kecil menghasilkan gaya sangat besar.</p>
+<h4>Definisi &amp; notasi</h4><p><code>F_air / F_udara = ρ_air / ρ_udara ≈ 998 / 1,2 ≈ 832</code> (pada <code>A</code> dan <code>V</code> identik) (Cengel &amp; Cimbala, 2018).</p>
+<h4>Rumus &amp; prosedur</h4><p>1. Pastikan luas dan kecepatan pancaran dibandingkan setara. 2. Hitung rasio massa jenis <code>ρ</code>. 3. Tunjukkan pengaruhnya terhadap gaya dorong dan daya jet.</p>
+<h4>Contoh &amp; latihan</h4><p>Nozel <code>A = 0,002 m²</code>, <code>V = 20 m/s</code>: udara (<code>ρ = 1,2 kg/m³</code>) → <code>F = 0,96 N</code>; air (<code>ρ = 1000 kg/m³</code>) → <code>F = 800 N</code>. Latihan: berapa kecepatan jet udara agar menyamai gaya <code>800 N</code> tersebut? Jawaban: <code>577 m/s</code> (supersonik!).</p>
+<h4>Batas Cakupan</h4><p>Asumsi aliran inkompresibel sebagai pembanding konseptual.</p>
+<h4>Keterkaitan</h4><p>Memperkuat intuisi pengaruh <code>ρ</code> dalam desain sistem propulsi.</p>
+<h4>Kesalahan umum</h4><p>Menyimpulkan besar gaya dorong hanya bergantung pada kecepatan pancaran tanpa melihat densitas.</p>
+</details>
+<details>
+<summary><h3>E. Baling-Baling dan Teori Momentum Cakram Aktuator</h3></summary>
+<p><strong>Catatan:</strong> Fokus bahasan: Menggunakan model <em>actuator disk</em> untuk menurunkan daya minimum ideal bagi baling-baling atau rotor helikopter.</p>
+<p><strong>Brief:</strong></p>
+<h4>Tujuan</h4><p>Menggunakan model <em>actuator disk</em> untuk menurunkan daya minimum ideal bagi baling-baling atau rotor helikopter.</p>
+<h4>Poin bahasan</h4><p>Baling-baling dimodelkan sebagai cakram tipis berluas <code>A</code> yang menaikkan tekanan secara tiba-tiba dan mempercepat udara dari <code>V_0</code> menjadi <code>V_slip</code> melalui kecepatan rata-rata <code>V_d = (V_0 + V_slip)/2</code> di cakram.</p>
+<h4>Definisi &amp; notasi</h4><p><code>T = ρ A V_d (V_slip − V_0)</code>; pada kondisi melayang (<em>hover</em> <code>V_0 = 0</code>): <code>P_min = T √(T / (2 ρ A))</code> (White, 2016).</p>
+<h4>Rumus &amp; prosedur</h4><p>1. Tentukan beban dorong <code>T</code> (sama dengan berat helikopter saat <em>hover</em>). 2. Hitung luas sapuan rotor <code>A = π R²</code>. 3. Evaluasi <code>P_min</code> dan kecepatan imbas <code>v_i = √(T / (2 ρ A))</code>.</p>
+<h4>Contoh &amp; latihan</h4><p>Drone <code>m = 2 kg</code> (<code>T = 19,62 N</code>) memiliki total luas sapuan 4 rotor <code>A = 0,25 m²</code> di udara <code>ρ = 1,2 kg/m³</code>: <code>v_i = √(19,62 / 0,6) = 5,72 m/s</code>, daya melayang ideal minimum <code>P_min = 19,62 × 5,72 = 112 W</code>. Latihan: berapa <code>P_min</code> jika luas rotor digandakan jadi <code>0,5 m²</code>? Jawaban: <code>79,3 W</code> (lebih hemat <code>29%</code>).</p>
+<h4>Batas Cakupan</h4><p>Teori momentum ideal Rankine–Froude; tidak termasuk rugi profil bilah (<em>blade element</em>).</p>
+<h4>Keterkaitan</h4><p>Aplikasi menakjubkan persamaan momentum pada aerodinamika helikopter &amp; drone.</p>
+<h4>Kesalahan umum</h4><p>Menghitung kecepatan udara keluar di bawah rotor sama dengan <code>v_i</code> alih-alih <code>2 v_i</code>.</p>
+</details>
+</details>
+<details>
+<summary><h2>Bab 13: Aplikasi Momentum pada Sistem Pendingin dan Pemadam</h2></summary>
+<p><strong>Catatan:</strong> Bab ini menguji prinsip momentum pada dua bidang utilitas industri yang akrab: sistem pemadam kebakaran dan menara/kipas pendingin.</p>
+<details>
+<summary><h3>A. Gaya Balik (<em>Recoil</em>) pada Selang dan Monitor Pemadam</h3></summary>
+<p><strong>Catatan:</strong> Fokus bahasan: Menghitung beban fisik yang harus ditahan operator pemadam kebakaran atau dudukan <em>fire monitor</em>.</p>
+<p><strong>Brief:</strong></p>
+<h4>Tujuan</h4><p>Menghitung beban fisik yang harus ditahan operator pemadam kebakaran atau dudukan <em>fire monitor</em>.</p>
+<h4>Poin bahasan</h4><p>Karena air dipancarkan pada debit dan kecepatan tinggi, nozel memberikan gaya dorong balik sebesar <strong><code>F_recoil = ṁ V_exit</code></strong> (bila dihitung dari CV di ujung bebas nozel).</p>
+<h4>Definisi &amp; notasi</h4><p><code>F_recoil ≈ 2 A_nozel p_nozel</code> (pendekatan praktis industri untuk <code>V_2 = √(2p/ρ)</code>) (Cengel &amp; Cimbala, 2018).</p>
+<h4>Rumus &amp; prosedur</h4><p>1. Ukur tekanan operasi nozel <code>p_n</code> dan diameter ujung <code>d_n</code>. 2. Evaluasi <code>A_n = π d_n² / 4</code>. 3. Gunakan rumus praktis <code>F_recoil ≈ 2 A_n p_n</code> (atau tepat via Bab 3/A).</p>
+<h4>Contoh &amp; latihan</h4><p>Nozel <code>d = 0,038 m</code> (<code>A = 0,001134 m²</code>) pada tekanan <code>p = 600 kPa</code>: <code>F_recoil ≈ 2 × 0,001134 × 600.000 = 1361 N</code> (setara mengangkat <code>139 kg</code>!). Latihan: mengapa monitor tetap dipasang pada truk? Jawaban: karena gaya balik melampaui kekuatan dua operator berdiri.</p>
+<h4>Batas Cakupan</h4><p>Pendekatan aliran bebas horizontal; tidak termasuk gaya gesek sepanjang selang.</p>
+<h4>Keterkaitan</h4><p>Aplikasi keselamatan kerja langsung dari Bab 3.</p>
+<h4>Kesalahan umum</h4><p>Menggunakan luas penampang pangkal selang alih-alih luas ujung nozel pada rumus praktis <code>2 A p</code>.</p>
+</details>
+<details>
+<summary><h3>B. Gaya Dorong pada Kipas Saluran (<em>Ducted Fan</em>)</h3></summary>
+<p><strong>Catatan:</strong> Fokus bahasan: Menganalisis kenaikan tekanan dan gaya dorong yang disumbang selubung (<em>shroud</em>) pada kipas pendingin industri.</p>
+<p><strong>Brief:</strong></p>
+<h4>Tujuan</h4><p>Menganalisis kenaikan tekanan dan gaya dorong yang disumbang selubung (<em>shroud</em>) pada kipas pendingin industri.</p>
+<h4>Poin bahasan</h4><p>Kipas berdiameter <code>D</code> di dalam saluran lurus menciptakan lompatan tekanan <code>Δp_kipas</code> yang harus ditahan oleh dudukan motor terhadap struktur saluran.</p>
+<h4>Definisi &amp; notasi</h4><p><code>F_dudukan = Δp_kipas · A_saluran</code> (karena <code>V_in = V_out</code> di dalam saluran seragam) (Munson et al., 2013).</p>
+<h4>Rumus &amp; prosedur</h4><p>1. Identifikasi luas saluran <code>A</code>. 2. Ukur beda tekanan statis sebelum dan sesudah kipas (<code>Δp</code>). 3. Kalikan untuk beban aksial bantalan motor.</p>
+<h4>Contoh &amp; latihan</h4><p>Kipas saluran <code>D = 0,8 m</code> (<code>A = 0,503 m²</code>) menghasilkan <code>Δp = 400 Pa</code>: gaya aksial ke belakang pada dudukan motor <code>F = 400 × 0,503 = 201 N</code>. Latihan: hitung gaya bila <code>Δp = 750 Pa</code>. Jawaban: <code>377 N</code>.</p>
+<h4>Batas Cakupan</h4><p>Aliran dianggap seragam dan inkompresibel (kenaikan tekanan udara rendah <code>&lt; 2 kPa</code>).</p>
+<h4>Keterkaitan</h4><p>Penerapan kebalikan dari katup Bab 2/E.</p>
+<h4>Kesalahan umum</h4><p>Menerapkan rumus jet bebas tanpa memperhitungkan beda tekanan statis di dalam saluran.</p>
+</details>
+<details>
+<summary><h3>C. Pancaran Pemotong Air Bertekanan Tinggi (<em>Waterjet</em>)</h3></summary>
+<p><strong>Catatan:</strong> Fokus bahasan: Menghitung kecepatan semburan dan gaya impak pada mesin <em>waterjet cutter</em> skala manufaktur.</p>
+<p><strong>Brief:</strong></p>
+<h4>Tujuan</h4><p>Menghitung kecepatan semburan dan gaya impak pada mesin <em>waterjet cutter</em> skala manufaktur.</p>
+<h4>Poin bahasan</h4><p>Pada tekanan pompa <code>p = 300–400 MPa</code> melalui orifis intan <code>d ≈ 0,1–0,3 mm</code>, air keluar mendekati kecepatan supersonik di udara dan memusatkan seluruh momentumnya pada luas mikroskopis.</p>
+<h4>Definisi &amp; notasi</h4><p><code>V_jet ≈ √(2 p / ρ)</code> dan <code>F_impak ≈ 2 p A_orifis</code> (asumsi ideal inkompresibel) (Fox et al., 2020).</p>
+<h4>Rumus &amp; prosedur</h4><p>1. Hitung luas orifis <code>A = π d² / 4</code>. 2. Taksir <code>V_jet</code> dari tekanan pompa. 3. Hitung gaya impak pada benda kerja untuk merancang klem meja.</p>
+<h4>Contoh &amp; latihan</h4><p>Waterjet <code>p = 300 MPa</code>, <code>d = 0,2 mm</code> (<code>A = 3,14×10⁻⁸ m²</code>): <code>V_jet ≈ 775 m/s</code> (sebenarnya sedikit turun karena kompresibilitas), <code>F_impak ≈ 2 × 3×10⁸ × 3,14×10⁻⁸ = 18,8 N</code>. Latihan: hitung tekanan kontak rata-rata pada area impak. Jawaban: sangat tinggi (~<code>600 MPa</code>).</p>
+<h4>Batas Cakupan</h4><p>Taksiran ideal; pada <code>p &gt; 100 MPa</code>, efek kompresibilitas air menurunkan <code>V_jet</code> aktual.</p>
+<h4>Keterkaitan</h4><p>Menunjukkan kontras antara gaya total kecil dan tekanan lokal ekstrem.</p>
+<h4>Kesalahan umum</h4><p>Menolak efektivitas <em>waterjet</em> karena mengira gaya total <code>19 N</code> terlalu kecil untuk memotong baja.</p>
+</details>
+<details>
+<summary><h3>D. Pembersih Tekanan Tinggi (<em>Pressure Washer</em>)</h3></summary>
+<p><strong>Catatan:</strong> Fokus bahasan: Membandingkan sudut semprot kipas <code>0°</code>, <code>15°</code>, dan <code>40°</code> berdasarkan kerapatan momentum tumbukan.</p>
+<p><strong>Brief:</strong></p>
+<h4>Tujuan</h4><p>Membandingkan sudut semprot kipas <code>0°</code>, <code>15°</code>, dan <code>40°</code> berdasarkan kerapatan momentum tumbukan.</p>
+<h4>Poin bahasan</h4><p>Gaya total jet tetap sekitar <code>ṁ V</code>, namun ketika nozel melebar membentuk kipas, luas area tumbukan membesar sehingga <strong>tekanan impak</strong> per milimeter persegi turun drastis.</p>
+<h4>Definisi &amp; notasi</h4><p><code>p_impak ≈ F_n / A_tumbuk</code> (White, 2016).</p>
+<h4>Rumus &amp; prosedur</h4><p>1. Hitung gaya total <code>F = ṁ V cos θ_rata</code>. 2. Taksir luas jejak semprotan <code>A_tumbuk</code> pada jarak kerja tertentu. 3. Bandingkan tekanan efektif untuk tiap sudut nozel.</p>
+<h4>Contoh &amp; latihan</h4><p>Semburan <code>F = 30 N</code> pada area <code>0°</code> (<code>A = 10 mm²</code>) menghasilkan <code>3 MPa</code> (bisa merusak cat kayu). Saat dilebarkan ke <code>40°</code> (<code>A = 300 mm²</code>), tekanan turun <code>30×</code> menjadi <code>0,1 MPa</code>. Latihan: hitung tekanan pada <code>A = 50 mm²</code>. Jawaban: <code>0,6 MPa</code>.</p>
+<h4>Batas Cakupan</h4><p>Pendekatan rata-rata distribusi tekanan tumbukan jet.</p>
+<h4>Keterkaitan</h4><p>Penerapan praktis konsep tekanan impak dari Bab 5/A.</p>
+<h4>Kesalahan umum</h4><p>Menempatkan ujung nozel <code>0°</code> terlalu dekat ke permukaan lunak tanpa memperhitungkan konsentrasi momentum.</p>
+</details>
+<details>
+<summary><h3>E. Sistem Tirai Air dan Pendinginan Semprot</h3></summary>
+<p><strong>Catatan:</strong> Fokus bahasan: Menaksir debit semburan dan gaya reaksi pada pipa <em>header</em> berlubang banyak.</p>
+<p><strong>Brief:</strong></p>
+<h4>Tujuan</h4><p>Menaksir debit semburan dan gaya reaksi pada pipa <em>header</em> berlubang banyak.</p>
+<h4>Poin bahasan</h4><p>Pipa <em>header</em> pendingin atau pemadam dilengkapi <code>N</code> nozel identik. Gaya dorong balik total ke belakang pada gantungan pipa sama dengan jumlah seluruh reaksi nozel individu.</p>
+<h4>Definisi &amp; notasi</h4><p><code>F_total = Σ F_i = N · (ṁ_i V_exit)</code> (bila aliran keluar seragam di seluruh nozel) (Cengel &amp; Cimbala, 2018).</p>
+<h4>Rumus &amp; prosedur</h4><p>1. Hitung gaya reaksi satu nozel tunggal. 2. Kalikan dengan jumlah nozel <code>N</code>. 3. Pastikan dudukan pipa mampu menahan beban lateral tersebut.</p>
+<h4>Contoh &amp; latihan</h4><p>Pipa <em>header</em> berisi <code>N = 12</code> nozel, masing-masing memancarkan <code>ṁ_i = 0,8 kg/s</code> pada <code>V = 12 m/s</code>: gaya total <code>F = 12 × 0,8 × 12 = 115,2 N</code>. Latihan: hitung <code>F_total</code> bila tekanan dinaikkan sehingga <code>V = 18 m/s</code> (<code>ṁ_i = 1,2 kg/s</code>). Jawaban: <code>259,2 N</code>.</p>
+<h4>Batas Cakupan</h4><p>Asumsi distribusi tekanan merata sepanjang <em>header</em> tanpa rugi gesek dominan.</p>
+<h4>Keterkaitan</h4><p>Menutup rangkaian studi kasus aplikasi harian.</p>
+<h4>Kesalahan umum</h4><p>Hanya merancang gantungan pipa untuk menahan berat mati pipa tanpa menghitung reaksi pancaran.</p>
+</details>
+</details>
+<details>
+<summary><h2>Bab 14: Teknik Penyelesaian Kasus Kompleks dan Strategi Volume Kendali</h2></summary>
+<p><strong>Catatan:</strong> Bab ini membantu pembaca memilih batas volume kendali yang paling sederhana serta menyelesaikan masalah pipa bercabang dan sambungan multi-arah.</p>
+<details>
+<summary><h3>A. Aturan Emas Memilih Batas Volume Kendali (CV)</h3></summary>
+<p><strong>Catatan:</strong> Fokus bahasan: Menyusun empat aturan pemilihan permukaan kendali agar persamaan momentum sesingkat dan sebersih mungkin.</p>
+<p><strong>Brief:</strong></p>
+<h4>Tujuan</h4><p>Menyusun empat aturan pemilihan permukaan kendali agar persamaan momentum sesingkat dan sebersih mungkin.</p>
+<h4>Poin bahasan</h4><p>Pilih CV yang: (1) memotong aliran tegak lurus pada profil seragam; (2) memotong tepat pada baut/tumpuan yang gayanya dicari; (3) berada di udara atmosfer (<code>p_g = 0</code>) bila mungkin; dan (4) menghindari daerah pusaran lokal.</p>
+<h4>Definisi &amp; notasi</h4><p>Kualitas pemilihan CV menentukan jumlah besaran tak diketahui dalam sistem aljabar (White, 2016).</p>
+<h4>Rumus &amp; prosedur</h4><p>1. Lingkari fluida sekaligus potongan padat bila ingin mencari gaya baut luar. 2. Pisahkan CV hanya pada fluida bila ingin mencari gaya gesek dinding dalam. 3. Periksa semua sisi apakah terkena <code>p_g</code>.</p>
+<h4>Contoh &amp; latihan</h4><p>Untuk menghitung gaya angkur pada siku 90° berflensa, memilih CV yang memotong baut angkur langsung memunculkan <code>R_x, R_y</code> tanpa perlu mengintegralkan tekanan sepanjang dinding lengkung dalam siku. Latihan: di mana sebaiknya CV memotong aliran keluar nozel? Jawaban: tepat di bidang mulut nozel tempat <code>p_g = 0</code>.</p>
+<h4>Batas Cakupan</h4><p>Panduan metodologi pemodelan; berlaku di seluruh Buku 05.</p>
+<h4>Keterkaitan</h4><p>Merangkum strategi kerja Bab 1–13.</p>
+<h4>Kesalahan umum</h4><p>Menggambar CV melengkung mengikuti kontur dalam siku sehingga harus mengintegralkan distribusi tekanan tak diketahui.</p>
+</details>
+<details>
+<summary><h3>B. Gaya pada Sambungan T dan Silang Multi-Arah</h3></summary>
+<p><strong>Catatan:</strong> Fokus bahasan: Menerapkan penjumlahan vektor multi-cabang pada sambungan pipa empat arah.</p>
+<p><strong>Brief:</strong></p>
+<h4>Tujuan</h4><p>Menerapkan penjumlahan vektor multi-cabang pada sambungan pipa empat arah.</p>
+<h4>Poin bahasan</h4><p>Persamaan momentum 2D tetap linear dan aditif: jumlahkan seluruh gaya tekanan masuk pada keempat bukaan, kurangkan momentum masuk, dan tambahkan momentum keluar.</p>
+<h4>Definisi &amp; notasi</h4><p><code>Σ(p_in A_in n̂_in) + R = Σ(ṁ_out V_out) − Σ(ṁ_in V_in)</code> (Munson et al., 2013).</p>
+<h4>Rumus &amp; prosedur</h4><p>1. Buat tabel kecil berisi kolom: lubang, <code>ṁ</code>, <code>p_g A</code>, <code>V_x</code>, <code>V_y</code>, arah masuk/keluar. 2. Jumlahkan kolom <code>x</code> dan kolom <code>y</code> terpisah. 3. Hitung resultan <code>R</code>.</p>
+<h4>Contoh &amp; latihan</h4><p>Sambungan T (<code>1</code> masuk <code>+x</code>, <code>2</code> keluar <code>+x</code>, <code>3</code> keluar <code>+y</code>), <code>A = 0,01 m²</code> sama semua, <code>p_1 = p_2 = p_3 = 100 kPa</code>, <code>ṁ_1 = 20 kg/s</code>, <code>ṁ_2 = 12 kg/s</code>, <code>ṁ_3 = 8 kg/s</code>: <code>R_x = 12(1,2) − 20(2) − (1000 − 1000) = −25,6 N</code>; <code>R_y = 8(0,8) + 1000 = +1006,4 N</code>. Latihan: periksa kekekalan massa <code>ṁ_1 = ṁ_2 + ṁ_3</code>. Jawaban: <code>20 = 12 + 8</code> (sesuai).</p>
+<h4>Batas Cakupan</h4><p>Khusus bidang datar 2D; cabang 3D menambah komponen sumbu <code>z</code> dengan prosedur sama.</p>
+<h4>Keterkaitan</h4><p>Memperluas cabang Y Bab 3/E ke sistem distribusi rumit.</p>
+<h4>Kesalahan umum</h4><p>Lupa membalik tanda tekanan masuk ketika satu cabang berbalik arah menjadi keluaran.</p>
+</details>
+<details>
+<summary><h3>C. Analisis Siku Bertingkat dan Penentuan Momen Tumpuan</h3></summary>
+<p><strong>Catatan:</strong> Fokus bahasan: Menggabungkan beberapa segmen belokan dalam satu CV besar untuk mencari reaksi pondasi tunggal.</p>
+<p><strong>Brief:</strong></p>
+<h4>Tujuan</h4><p>Menggabungkan beberapa segmen belokan dalam satu CV besar untuk mencari reaksi pondasi tunggal.</p>
+<h4>Poin bahasan</h4><p>Keunggulan metode volume kendali adalah kemampuan <strong>menelan seluruh kerumitan internal</strong>. Untuk mencari reaksi baut alas rangka pipa bertingkat, cukup tarik satu kotak CV besar melingkupi keseluruhan rangka.</p>
+<h4>Definisi &amp; notasi</h4><p><code>ΣF_eksternal = (ṁ V)_keluar_akhir − (ṁ V)_masuk_awal</code> (Fox et al., 2020).</p>
+<h4>Rumus &amp; prosedur</h4><p>1. Tarik kotak CV besar mencakup semua belokan perantara. 2. Abaikan gaya internal antar-flensa di dalam CV. 3. Masukkan hanya bukaan awal masuk dan akhir keluar.</p>
+<h4>Contoh &amp; latihan</h4><p>Pipa berkelok-kelok naik lalu balik <code>180°</code> dan keluar kembali pada arah berlawanan (<code>V_1 = +4 m/s</code>, <code>V_2 = −4 m/s</code>, <code>ṁ = 25 kg/s</code>, <code>p_1 = p_2 = 100 kPa</code>, <code>A = 0,00625 m²</code>): <code>R_x = 25(−4 − 4) − 2(625) = −1450 N</code> (fluida mendorong rangka <code>1450 N</code> ke <code>+x</code>). Latihan: apakah belokan tengah mengubah gaya total rangka? Jawaban: tidak, hanya gaya internalnya.</p>
+<h4>Batas Cakupan</h4><p>Berlaku untuk gaya global pondasi; tidak memberi gaya lokal di tiap flensa dalam.</p>
+<h4>Keterkaitan</h4><p>Menunjukkan efisiensi luar biasa pendekatan CV menyeluruh.</p>
+<h4>Kesalahan umum</h4><p>Menghitung satu per satu lima belokan berurutan padahal soal hanya menanyakan gaya pondasi utama.</p>
+</details>
+<details>
+<summary><h3>D. Aliran Menyimpang dengan Kehilangan Gesekan Terukur</h3></summary>
+<p><strong>Catatan:</strong> Fokus bahasan: Menggunakan nilai penurunan tekanan terukur (<code>Δp_meas</code>) bersama persamaan momentum tanpa perlu mengasumsikan aliran ideal.</p>
+<p><strong>Brief:</strong></p>
+<h4>Tujuan</h4><p>Menggunakan nilai penurunan tekanan terukur (<code>Δp_meas</code>) bersama persamaan momentum tanpa perlu mengasumsikan aliran ideal.</p>
+<h4>Poin bahasan</h4><p>Dalam sistem pabrik nyata, pengukur tekanan dipasang tepat di hulu dan hilir peralatan. Memasukkan langsung bacaan <strong><code>p_1</code> dan <code>p_2</code> terukur</strong> ke persamaan momentum otomatis menangkap seluruh rugi gesek dan turbulensi.</p>
+<h4>Definisi &amp; notasi</h4><p>Tidak diperlukan asumsi Bernoulli bila <code>p_1</code> dan <code>p_2</code> diketahui langsung dari <em>pressure gauge</em> (Cengel &amp; Cimbala, 2018).</p>
+<h4>Rumus &amp; prosedur</h4><p>1. Baca tekanan gauge <code>p_1</code> dan <code>p_2</code> dari instrumen. 2. Ukur debit <code>Q</code> lewat <em>flowmeter</em>. 3. Hitung gaya <code>R_x, R_y</code> langsung dari persamaan momentum.</p>
+<h4>Contoh &amp; latihan</h4><p>Siku 90° (<code>A = 0,02 m²</code>, <code>Q = 0,04 m³/s</code>, <code>V = 2 m/s</code>) mencatat <code>p_1 = 220 kPa</code> dan <code>p_2 = 195 kPa</code> (terdapat rugi gesek <code>25 kPa</code>): <code>R_x = −4400 − 80 = −4480 N</code>, <code>R_y = 3900 + 80 = +3980 N</code>. Latihan: bandingkan dengan hitungan ideal <code>p_2 = 220 kPa</code>. Jawaban: selisih <code>R_y</code> sebesar <code>500 N</code>.</p>
+<h4>Batas Cakupan</h4><p>Akurasi bergantung pada ketepatan kalibrasi instrumen tekanan.</p>
+<h4>Keterkaitan</h4><p>Menjembatani teori buku teks dengan pengukuran lapangan.</p>
+<h4>Kesalahan umum</h4><p>Tetap menimpa nilai <code>p_2</code> terukur memakai hasil Bernoulli ideal.</p>
+</details>
+<details>
+<summary><h3>E. Pemeriksaan Mandiri: 5 Langkah Audit Hitungan Momentum</h3></summary>
+<p><strong>Catatan:</strong> Fokus bahasan: Menyediakan daftar periksa singkat guna menangkap kesalahan tanda, satuan, dan geometri sebelum menyerahkan hasil desain.</p>
+<p><strong>Brief:</strong></p>
+<h4>Tujuan</h4><p>Menyediakan daftar periksa singkat guna menangkap kesalahan tanda, satuan, dan geometri sebelum menyerahkan hasil desain.</p>
+<h4>Poin bahasan</h4><p>Lima pertanyaan audit wajib: (1) Apakah CV tertutup rapat? (2) Apakah tekanan <em>gauge</em> dipakai konsisten? (3) Apakah arah <code>p A</code> menekan <em>masuk</em> CV? (4) Apakah semua kecepatan diproyeksikan dengan tanda? (5) Apakah gaya pada struktur adalah lawan tanda <code>R</code>?</p>
+<h4>Definisi &amp; notasi</h4><p>Kepatuhan 5 langkah audit mengurangi kesalahan tanda gaya hingga mendekati nol (White, 2016).</p>
+<h4>Rumus &amp; prosedur</h4><p>1. Cek satuan (semua dalam <code>N</code>). 2. Cek batas ekstrem (<code>Q = 0</code> harus kembali ke gaya hidrostatik murni!). 3. Cek kewajaran arah fisik dorongan air.</p>
+<h4>Contoh &amp; latihan</h4><p>Uji batas <code>Q = 0</code> pada belokan 90°: bila rumus memberi <code>R_x = −p_1 A_1</code>, berarti tanda tekanan sudah benar. Jika memberi <code>0</code>, pasti ada kesalahan konsep. Latihan: uji batas <code>θ = 0°</code> pada rumus siku <code>2(pA + ṁV) sin(θ/2)</code>. Jawaban: <code>0 N</code> (lurus tanpa dorongan).</p>
+<h4>Batas Cakupan</h4><p>Prosedur kendali mutu analisis rekayasa.</p>
+<h4>Keterkaitan</h4><p>Menyiapkan transisi menuju uji komputasi Bab 15.</p>
+<h4>Kesalahan umum</h4><p>Langsung menerima angka keluaran tanpa memeriksa kewajaran arah dorong air.</p>
+</details>
+</details>
+<details>
+<summary><h2>Bab 15: Pendekatan Komputasi Sederhana dengan Python</h2></summary>
+<p><strong>Catatan:</strong> Bab ini menyajikan pemanfaatan skrip Python sederhana untuk mengotomasi evaluasi sensitivitas sudut belokan, rasio kecepatan sudu, dan gaya nozel.</p>
+<details>
+<summary><h3>A. Skrip Parameterik Gaya Belokan terhadap Sudut <code>θ</code></h3></summary>
+<p><strong>Catatan:</strong> Fokus bahasan: Memetakan kurva gaya total <code>F_siku(θ)</code> dari <code>0°</code> hingga <code>180°</code> untuk pemilihan blok angkur cepat.</p>
+<p><strong>Brief:</strong></p>
+<h4>Tujuan</h4><p>Memetakan kurva gaya total <code>F_siku(θ)</code> dari <code>0°</code> hingga <code>180°</code> untuk pemilihan blok angkur cepat.</p>
+<h4>Poin bahasan</h4><p>Dengan menghitung rumus <code>2(pA + ṁV) sin(θ/2)</code> pada larik <code>np.linspace(0, 180, 181)</code>, insinyur langsung memperoleh grafik lonjakan beban untuk semua ukuran siku standar (<code>15°, 30°, 45°, 60°, 90°, 180°</code>).</p>
+<h4>Definisi &amp; notasi</h4><p>Implementasi Python memakai fungsi <code>np.sin(np.deg2rad(theta / 2))</code> (Cengel &amp; Cimbala, 2018).</p>
+<h4>Rumus &amp; prosedur</h4><p>1. Definisikan <code>p, D, Q, rho</code>. 2. Hitung <code>A, V, m_dot</code>. 3. Evaluasi array gaya terhadap <code>theta</code> dan simpan tabel ringkas.</p>
+<h4>Contoh &amp; latihan</h4><p>Untuk <code>p = 200 kPa</code>, <code>D = 0,2 m</code>, <code>Q = 0,05 m³/s</code>: <code>pA = 6283 N</code>, <code>ṁV = 79,6 N</code>, sehingga <code>F_siku(45°) = 4868 N</code>, <code>F_siku(90°) = 8999 N</code>, <code>F_siku(180°) = 12.725 N</code>. Latihan: ubah <code>D</code> jadi <code>0,15 m</code> dan amati kenaikan kontribusi <code>ṁV</code>. Jawaban: <code>ṁV</code> naik menjadi <code>141,5 N</code>.</p>
+<h4>Batas Cakupan</h4><p>Skrip perhitungan aljabar 1D/2D; bukan simulasi CFD.</p>
+<h4>Keterkaitan</h4><p>Mempercepat evaluasi tabel desain Bab 4.</p>
+<h4>Kesalahan umum</h4><p>Memasukkan sudut dalam derajat langsung ke <code>np.sin()</code> tanpa konversi <code>np.deg2rad()</code>.</p>
+</details>
+<details>
+<summary><h3>B. Optimasi Numerik Daya Sudu Turbin dengan Berbagai Nilai <code>k</code></h3></summary>
+<p><strong>Catatan:</strong> Fokus bahasan: Memvisualisasikan bagaimana rugi gesekan mangkok <code>k &lt; 1</code> menggeser puncak daya dan efisiensi roda Pelton.</p>
+<p><strong>Brief:</strong></p>
+<h4>Tujuan</h4><p>Memvisualisasikan bagaimana rugi gesekan mangkok <code>k &lt; 1</code> menggeser puncak daya dan efisiensi roda Pelton.</p>
+<h4>Poin bahasan</h4><p>Plot kurva efisiensi <code>η(U/V_1)</code> terhadap rasio <code>U/V_1 ∈ [0, 1]</code> untuk beberapa nilai <code>k = 1,0; 0,9; 0,8</code> memperlihatkan kurva parabolik simetris dengan puncak di <code>U/V_1 = 0,5</code>.</p>
+<h4>Definisi &amp; notasi</h4><p><code>η = 2 (U/V_1)(1 − U/V_1)(1 + k cos β_2)</code> (Munson et al., 2013).</p>
+<h4>Rumus &amp; prosedur</h4><p>1. Buat array <code>r = np.linspace(0, 1, 101)</code>. 2. Plot <code>η</code> untuk <code>k = 1,0, 0,9, 0,8</code> pada <code>β_2 = 15°</code>. 3. Cetak nilai <code>η_max</code> dan lokasinya.</p>
+<h4>Contoh &amp; latihan</h4><p>Pada <code>β_2 = 15°</code>, <code>U/V_1 = 0,5</code>: untuk <code>k = 1,0</code> → <code>η = 98,3%</code>; untuk <code>k = 0,9</code> → <code>η = 93,5%</code>; untuk <code>k = 0,8</code> → <code>η = 88,6%</code>. Latihan: berapa <code>η</code> pada <code>k = 0,9</code> bila <code>U/V_1 = 0,4</code>? Jawaban: <code>89,7%</code>.</p>
+<h4>Batas Cakupan</h4><p>Tidak memasukkan rugi <em>windage</em> dan gesekan bantalan.</p>
+<h4>Keterkaitan</h4><p>Memperkuat pemahaman Bab 6/C dan Bab 8/B.</p>
+<h4>Kesalahan umum</h4><p>Mengira titik optimum bergeser jauh ke <code>U/V_1 = 0,8</code> ketika gesekan mangkok diperbesar.</p>
+</details>
+<details>
+<summary><h3>C. Simulasi Numerik Akselerasi Pipa Tak Tunak (Euler/RK4)</h3></summary>
+<p><strong>Catatan:</strong> Fokus bahasan: Menyelesaikan PDB nonlinier kolom fluida <code>dV/dt = (g/L)[H − C_loss V²/(2g)]</code> secara numerik.</p>
+<p><strong>Brief:</strong></p>
+<h4>Tujuan</h4><p>Menyelesaikan PDB nonlinier kolom fluida <code>dV/dt = (g/L)[H − C_loss V²/(2g)]</code> secara numerik.</p>
+<h4>Poin bahasan</h4><p>Metode <strong>Runge–Kutta orde 4 (RK4)</strong> atau <code>scipy.integrate.solve_ivp()</code> memudahkan simulasi penyalaan aliran bahkan ketika rugi gesek atau katup berubah sebagai fungsi waktu.</p>
+<h4>Definisi &amp; notasi</h4><p>Bandingkan kurva numerik dengan solusi analitik <code>tanh()</code> dari Bab 10/B untuk memvalidasi langkah waktu <code>Δt</code> (Fox et al., 2020).</p>
+<h4>Rumus &amp; prosedur</h4><p>1. Definisikan fungsi <code>dVdt(t, V)</code>. 2. Jalankan integrasi <code>t = 0</code> hingga <code>20 s</code>. 3. Catat waktu naik <code>90%</code> dan lonjakan tekanan maksimum.</p>
+<h4>Contoh &amp; latihan</h4><p>Dengan <code>H = 5 m, L = 30 m</code>, RK4 dengan <code>Δt = 0,1 s</code> menghasilkan <code>V(4,46 s) = 8,91 m/s</code> (cocok <code>100%</code> dengan <code>90% V_ss</code> analitik <code>8,91 m/s</code>). Latihan: tambahkan koefisien <code>K_L = 2,0</code> dan amati penurunan <code>V_ss</code>. Jawaban: <code>V_ss</code> turun menjadi <code>5,72 m/s</code>.</p>
+<h4>Batas Cakupan</h4><p>Model pipa kaku 1D; simulasi gelombang tekanan akustik berada di luar cakupan.</p>
+<h4>Keterkaitan</h4><p>Otomasi solusi numerik Bab 10/B.</p>
+<h4>Kesalahan umum</h4><p>Memilih langkah waktu <code>Δt</code> terlalu besar pada metode Euler sehingga solusi berosilasi tak stabil.</p>
+</details>
+<details>
+<summary><h3>D. Kalkulator Gaya Monitor Pemadam dan Tabel Baut</h3></summary>
+<p><strong>Catatan:</strong> Fokus bahasan: Menggabungkan persamaan nozel, Bernoulli, dan momen untuk menghitung beban tarik baut pangkal secara instan.</p>
+<p><strong>Brief:</strong></p>
+<h4>Tujuan</h4><p>Menggabungkan persamaan nozel, Bernoulli, dan momen untuk menghitung beban tarik baut pangkal secara instan.</p>
+<h4>Poin bahasan</h4><p>Skrip singkat menerima <code>p_1</code>, <code>D_1</code>, <code>D_2</code>, dan tinggi dudukan <code>h</code>, lalu otomatis mencetak <code>V_2</code>, debit <code>Q</code>, gaya reaksi <code>R_x</code>, dan momen lentur baut <code>M = R_x · h</code>.</p>
+<h4>Definisi &amp; notasi</h4><p>Output diverifikasi terhadap batas tegangan tarik izin baut <code>σ_izin</code> (White, 2016).</p>
+<h4>Rumus &amp; prosedur</h4><p>1. Masukkan dimensi dan tekanan pompa. 2. Hitung <code>R_x</code> dan <code>M</code>. 3. Bagi beban per baut untuk pengecekan keamanan awal.</p>
+<h4>Contoh &amp; latihan</h4><p>Nozel <code>p_1 = 500 kPa</code>, <code>D_1 = 0,1 m</code>, <code>D_2 = 0,035 m</code>, tinggi <code>h = 0,6 m</code>: <code>V_2 = 31,6 m/s</code>, <code>Q = 0,0304 m³/s</code>, <code>V_1 = 3,87 m/s</code>, <code>R_x = 30,4(31,6 − 3,87) − 500.000(0,007854) = −3084 N</code> (<code>3,08 kN</code>), momen <code>M = 3084 × 0,6 = 1850 N·m</code>. Latihan: hitung gaya tarik per baut jika baut berjarak <code>0,15 m</code> (2 baut tertarik). Jawaban: <code>1850 / (2 × 0,15) = 6167 N/baut</code>.</p>
+<h4>Batas Cakupan</h4><p>Taksiran awal beban hidraulis; analisis kelelahan baut penuh di Elemen Mesin.</p>
+<h4>Keterkaitan</h4><p>Menyatukan materi Bab 3 dan Bab 9/D.</p>
+<h4>Kesalahan umum</h4><p>Lupa memperhitungkan tinggi lengan momen <code>h</code> saat memilih diameter baut dudukan.</p>
+</details>
+<details>
+<summary><h3>E. Integrasi Pengecekan Dimensi Otomatis dalam Skrip</h3></summary>
+<p><strong>Catatan:</strong> Fokus bahasan: Menerapkan pengujian asersi sederhana agar setiap perhitungan fluida terbebas dari salah konversi unit.</p>
+<p><strong>Brief:</strong></p>
+<h4>Tujuan</h4><p>Menerapkan pengujian asersi sederhana agar setiap perhitungan fluida terbebas dari salah konversi unit.</p>
+<h4>Poin bahasan</h4><p>Menambahkan baris pemeriksaan <code>assert</code> untuk batas fisis (seperti <code>Q &gt;= 0</code>, <code>p_abs &gt; 0</code>, <code>eta &lt;= 1.0</code>) serta menyimpan satuan di nama variabel (<code>p_Pa</code>, <code>Q_m3s</code>, <code>D_m</code>) sangat menekan risiko kesalahan manusia.</p>
+<h4>Definisi &amp; notasi</h4><p>Konvensi penamaan variabel bersatuan melindungi konsistensi dimensi SI sepanjang proyek (Cengel &amp; Cimbala, 2018).</p>
+<h4>Rumus &amp; prosedur</h4><p>1. Cantumkan suffix satuan pada seluruh variabel input. 2. Tambahkan <code>assert</code> untuk kekekalan massa dan rentang efisiensi. 3. Cetak ringkasan input–output.</p>
+<h4>Contoh &amp; latihan</h4><p>Penggunaan <code>p_kPa = 200</code> diikuti <code>p_Pa = p_kPa * 1000</code> mencegah kekeliruan faktor <code>1000×</code> yang sering merusak perhitungan gaya nozel. Latihan: tuliskan satu baris <code>assert</code> untuk mengecek <code>ṁ_in = ṁ_out</code>. Jawaban: <code>assert abs(m_in - m_out) &lt; 1e-6</code>.</p>
+<h4>Batas Cakupan</h4><p>Praktik rekayasa perangkat lunak dasar untuk komputasi fluida.</p>
+<h4>Keterkaitan</h4><p>Melengkapi kebiasaan audit Bab 14/E.</p>
+<h4>Kesalahan umum</h4><p>Menggunakan nama variabel generik seperti <code>x, p, q</code> tanpa keterangan satuan.</p>
+</details>
+</details>
+<details>
+<summary><h2>Bab 16: Studi Kasus Terpadu: Sistem Pipa dan Semprotan Industri</h2></summary>
+<p><strong>Catatan:</strong> Bab ini menyajikan dua studi kasus berhitungan lengkap dari awal hingga akhir untuk mengintegrasikan seluruh konsep Buku 05.</p>
+<details>
+<summary><h3>A. Studi Kasus 1: Analisis Gaya Total Pipa Cabang Pembangkit</h3></summary>
+<p><strong>Catatan:</strong> Fokus bahasan: Menghitung gaya reaksi lengkap dan momen pada <em>manifold</em> pendingin pembangkit bertekanan.</p>
+<p><strong>Brief:</strong></p>
+<h4>Tujuan</h4><p>Menghitung gaya reaksi lengkap dan momen pada <em>manifold</em> pendingin pembangkit bertekanan.</p>
+<h4>Poin bahasan</h4><p>Sebuah <em>manifold</em> mendatar (<code>D_1 = 0,4 m</code>) membelokkan <code>40%</code> debit ke cabang samping <code>90°</code> (<code>D_3 = 0,25 m</code>) dan meneruskan <code>60%</code> sisanya lurus (<code>D_2 = 0,3 m</code>). Seluruh gaya dihitung bertahap lewat kontinuitas, Bernoulli, dan momentum.</p>
+<h4>Definisi &amp; notasi</h4><p>Verifikasi silang dilakukan dengan memeriksa batas tekanan statis ketika katup keluaran ditutup (Munson et al., 2013).</p>
+<h4>Rumus &amp; prosedur</h4><p>1. Hitung <code>V_1, V_2, V_3</code> dari debit total <code>Q = 0,3 m³/s</code>. 2. Hitung <code>p_2</code> dan <code>p_3</code> dari <code>p_1 = 250 kPa</code>. 3. Hitung <code>R_x</code>, <code>R_y</code>, dan resultan <code>R</code>.</p>
+<h4>Contoh &amp; latihan</h4><p><code>V_1 = 2,39 m/s</code>, <code>V_2 = 2,55 m/s</code>, <code>V_3 = 2,44 m/s</code>. Karena kecepatan hampir sama, <code>p_2 ≈ 249,6 kPa</code>, <code>p_3 ≈ 249,9 kPa</code>. <code>R_x = 180(2,55) − 300(2,39) − 31416 + 17643 = −14.031 N</code>; <code>R_y = 120(2,44) + 12267 = +12.560 N</code> (resultan <strong><code>18,8 kN</code></strong>). Latihan: berapa persen porsi tekanan statis pada <code>R_y</code>? Jawaban: <code>97,7%</code>.</p>
+<h4>Batas Cakupan</h4><p>Studi kasus 2D tanpa memperhitungkan berat air dalam <em>manifold</em>.</p>
+<h4>Keterkaitan</h4><p>Sintesis Bab 2, 4, 11, dan 14.</p>
+<h4>Kesalahan umum</h4><p>Mengabaikan dominansi tekanan statis <code>p A</code> pada pipa berdiameter besar dan berkecepatan sedang.</p>
+</details>
+<details>
+<summary><h3>B. Studi Kasus 2: Pengujian Gaya dan Daya Turbin Mikrohidro</h3></summary>
+<p><strong>Catatan:</strong> Fokus bahasan: Mengevaluasi kinerja instalasi mikrohidro desa dari elevasi terjun hingga daya listrik perkiraan.</p>
+<p><strong>Brief:</strong></p>
+<h4>Tujuan</h4><p>Mengevaluasi kinerja instalasi mikrohidro desa dari elevasi terjun hingga daya listrik perkiraan.</p>
+<h4>Poin bahasan</h4><p>Air dari bak penenang pada <code>H_gross = 80 m</code> dialirkan pipa pesat dengan rugi <code>h_L = 8 m</code> (<code>H_net = 72 m</code>) ke satu nozel Pelton (<code>C_v = 0,97</code>, <code>Q = 0,04 m³/s</code>). Roda berdiameter <code>D = 0,8 m</code> diputar pada <code>N = 450 rpm</code>.</p>
+<h4>Definisi &amp; notasi</h4><p>Rangkaian hitung mencakup kecepatan jet <code>V_1</code>, diameter nozel <code>d</code>, kecepatan mangkok <code>U</code>, daya hidrolik, dan daya poros (White, 2016).</p>
+<h4>Rumus &amp; prosedur</h4><p>1. Hitung <code>V_1 = C_v √(2g H_net)</code>. 2. Hitung <code>U = π D N / 60</code> dan cek rasio <code>U / V_1</code>. 3. Hitung daya poros <code>P_poros</code> (<code>k = 0,9</code>, <code>β_2 = 15°</code>).</p>
+<h4>Contoh &amp; latihan</h4><p><code>V_1 = 0,97 √(2 × 9,81 × 72) = 36,46 m/s</code>, <code>U = 18,85 m/s</code> (<code>U/V_1 = 0,517</code>, dekat optimum!). Daya jet <code>P_jet = 26,6 kW</code>; daya poros <code>P_poros = 40 × 18,85 × (36,46 − 18,85) × 1,869 = 24,8 kW</code> (<code>η_h = 93,2%</code>). Latihan: hitung diameter nozel <code>d</code>. Jawaban: <code>37,4 mm</code>.</p>
+<h4>Batas Cakupan</h4><p>Tidak mencakup efisiensi generator listrik (~<code>90%</code>) dan rugi transmisi kabel.</p>
+<h4>Keterkaitan</h4><p>Sintesis Bab 3, 6, dan 8.</p>
+<h4>Kesalahan umum</h4><p>Memakai <code>H_gross = 80 m</code> langsung ke rumus <code>V_1</code> tanpa mengurangkan rugi pipa <code>h_L</code>.</p>
+</details>
+<details>
+<summary><h3>C. Studi Kasus 3: Evaluasi Dorongan dan Efisiensi Sistem <em>Drone</em></h3></summary>
+<p><strong>Catatan:</strong> Fokus bahasan: Menentukan batas waktu terbang melayang (<em>hover</em>) berdasarkan energi baterai dan teori cakram aktuator.</p>
+<p><strong>Brief:</strong></p>
+<h4>Tujuan</h4><p>Menentukan batas waktu terbang melayang (<em>hover</em>) berdasarkan energi baterai dan teori cakram aktuator.</p>
+<h4>Poin bahasan</h4><p>Dengan mengaitkan berat total drone <code>W</code>, luas sapuan rotor <code>A</code>, dan daya listrik baterai <code>P_bat</code>, insinyur dapat memprediksi kebutuhan daya ideal sebelum membangun prototipe.</p>
+<h4>Definisi &amp; notasi</h4><p>Faktor mutu (<em>figure of merit</em>, <code>FM ≈ 0,6–0,75</code>) mengoreksi daya ideal <code>P_min</code> menjadi daya poros nyata (Fox et al., 2020).</p>
+<h4>Rumus &amp; prosedur</h4><p>1. Hitung daya melayang ideal <code>P_min = W √(W / (2 ρ A))</code>. 2. Bagi dengan <code>FM</code> dan efisiensi motor <code>η_m</code>. 3. Bagi kapasitas energi baterai <code>Wh</code> dengan daya aktual.</p>
+<h4>Contoh &amp; latihan</h4><p>Drone <code>W = 30 N</code>, <code>A = 0,4 m²</code>, <code>ρ = 1,2 kg/m³</code>, <code>FM = 0,65</code>, <code>η_m = 0,8</code>: <code>P_min = 30 × √(30 / 0,96) = 167,7 W</code>. Daya baterai nyata <code>P_bat = 167,7 / (0,65 × 0,8) = 322,5 W</code>. Baterai <code>100 Wh</code> memberi waktu <em>hover</em> <strong><code>18,6 menit</code></strong>. Latihan: hitung waktu bila berat ditambah muatan <code>10 N</code>. Jawaban: <code>12,1 menit</code>.</p>
+<h4>Batas Cakupan</h4><p>Pendekatan awal aerodinamika rotor; tidak termasuk angin samping atau manuver.</p>
+<h4>Keterkaitan</h4><p>Memperluas aplikasi cakram aktuator Bab 12/E.</p>
+<h4>Kesalahan umum</h4><p>Mengharapkan waktu terbang nyata menyamai daya ideal <code>P_min</code> tanpa membagi dengan <code>FM</code> dan <code>η_m</code>.</p>
+</details>
+<details>
+<summary><h3>D. Analisis Sensitivitas terhadap Kesalahan Ukur Debit</h3></summary>
+<p><strong>Catatan:</strong> Fokus bahasan: Mengukur dampak galat <code>±5%</code> pada pembacaan <em>flowmeter</em> terhadap ketelitian hitungan gaya momentum.</p>
+<p><strong>Brief:</strong></p>
+<h4>Tujuan</h4><p>Mengukur dampak galat <code>±5%</code> pada pembacaan <em>flowmeter</em> terhadap ketelitian hitungan gaya momentum.</p>
+<h4>Poin bahasan</h4><p>Karena suku <code>ṁ V = ρ Q² / A</code> bergantung pada <strong>kuadrat debit</strong>, galat pengukuran <code>±5%</code> pada <code>Q</code> langsung merambat menjadi galat sekitar <strong><code>±10%</code></strong> pada gaya momentum.</p>
+<h4>Definisi &amp; notasi</h4><p>Perambatan ketidakpastian: <code>δ(ṁV)/(ṁV) ≈ 2 · (δQ / Q)</code> (Cengel &amp; Cimbala, 2018).</p>
+<h4>Rumus &amp; prosedur</h4><p>1. Hitung nilai nominal <code>ṁV</code>. 2. Evaluasi ulang pada <code>0,95 Q</code> dan <code>1,05 Q</code>. 3. Bandingkan selisih persen terhadap porsi gaya tekanan statis.</p>
+<h4>Contoh &amp; latihan</h4><p>Jika <code>Q = 0,10 m³/s ± 5%</code> (<code>ṁV = 1000 N</code> nominal), rentang gaya momentum adalah <code>902,5 N</code> hingga <code>1102,5 N</code> (<code>±10%</code>). Namun bila gaya tekanan statis <code>pA = 9000 N</code>, maka gaya total hanya bergeser <code>±1%</code>. Latihan: berapa galat gaya jet bebas bila <code>Q</code> meleset <code>+10%</code>? Jawaban: <code>+21%</code>.</p>
+<h4>Batas Cakupan</h4><p>Pendekatan sensitivitas linier orde satu.</p>
+<h4>Keterkaitan</h4><p>Menyokong kebiasaan rekayasa eksperimental menuju Buku 06.</p>
+<h4>Kesalahan umum</h4><p>Menganggap ketidakpastian <code>5%</code> pada debit hanya menghasilkan ketidakpastian <code>5%</code> pada gaya impak jet.</p>
+</details>
+<details>
+<summary><h3>E. Rangkuman Pelajaran Penting dari Ketiga Studi Kasus</h3></summary>
+<p><strong>Catatan:</strong> Fokus bahasan: Menarik benang merah keputusan desain yang berulang di berbagai industri termofluida.</p>
+<p><strong>Brief:</strong></p>
+<h4>Tujuan</h4><p>Menarik benang merah keputusan desain yang berulang di berbagai industri termofluida.</p>
+<h4>Poin bahasan</h4><p>Tiga pola dominan: (1) pada pipa bertekanan, <strong>gaya statis <code>p A</code></strong> sering mendominasi; (2) pada jet bebas, <strong>kecepatan <code>V²</code></strong> dan daya <code>V³</code> menjadi raja; dan (3) pada mesin putar, <strong>kecepatan relatif <code>U/V</code></strong> mengunci efisiensi.</p>
+<h4>Definisi &amp; notasi</h4><p>Ringkasan operasional terintegrasi untuk referensi cepat insinyur lapangan (White, 2016).</p>
+<h4>Rumus &amp; prosedur</h4><p>1. Identifikasi kelas sistem (pipa bertekanan / jet bebas / mesin putar). 2. Fokuskan ketelitian pada variabel dominan kelas tersebut. 3. Jalankan audit 5 langkah Bab 14/E.</p>
+<h4>Contoh &amp; latihan</h4><p>Mengetahui kelas sistem dalam 10 detik menghindarkan insinyur dari kesalahan fatal seperti mengabaikan <code>p A</code> pada pipa besar atau mengabaikan <code>U</code> pada roda Pelton. Latihan: klasifikasikan kasus <em>waterjet</em> dan <em>manifold</em> pembangkit. Jawaban: <em>waterjet</em> = jet bebas; <em>manifold</em> = pipa bertekanan.</p>
+<h4>Batas Cakupan</h4><p>Sintesis seluruh aplikasi Buku 05.</p>
+<h4>Keterkaitan</h4><p>Pengantar penutup menuju Bab 17–18.</p>
+<h4>Kesalahan umum</h4><p>Menghafal puluhan rumus khusus tanpa memahami satu prinsip dasar yang menyatukannya.</p>
+</details>
+</details>
+<details>
+<summary><h2>Bab 17: Jebakan Umum dan Koreksi Analisis Momentum</h2></summary>
+<p><strong>Catatan:</strong> Bab ini menyajikan audit diagnostik berhitung terhadap kesalahan analisis momentum yang paling sering ditemukan di praktik teknik.</p>
+<details>
+<summary><h3>A. Kasus Diagnostik 1: Salah Memasukkan Tekanan Absolut</h3></summary>
+<p><strong>Catatan:</strong> Fokus bahasan: Memperlihatkan lonjakan kesalahan ribuan newton akibat memakai tekanan absolut di bukaan masuk tetapi melupakan <code>p_atm</code> di luar pipa.</p>
+<p><strong>Brief:</strong></p>
+<h4>Tujuan</h4><p>Memperlihatkan lonjakan kesalahan ribuan newton akibat memakai tekanan absolut di bukaan masuk tetapi melupakan <code>p_atm</code> di luar pipa.</p>
+<h4>Poin bahasan</h4><p>Memasukkan <code>p_1,abs = 201,3 kPa</code> tanpa mengurangkan <code>p_atm = 101,3 kPa</code> pada sisi luar dinding CV secara fiktif menciptakan gaya dorong tambahan sebesar <code>p_atm · A</code> yang sebenarnya sudah dinetralkan udara sekitar.</p>
+<h4>Definisi &amp; notasi</h4><p>Selalu gunakan tekanan <em>gauge</em> <code>p_g = p_abs − p_atm</code> pada seluruh penampang terbuka ke atmosfer (Munson et al., 2013).</p>
+<h4>Rumus &amp; prosedur</h4><p>1. Hitung contoh keliru memakai <code>p_abs</code>. 2. Hitung ulang memakai <code>p_g</code>. 3. Amati selisih sebesar <code>101,3 kPa × A</code>.</p>
+<h4>Contoh &amp; latihan</h4><p>Nozel <code>A_1 = 0,01 m²</code>, <code>p_1,g = 100 kPa</code>: hitungan keliru <code>p_1,abs A_1 = 2013 N</code>; hitungan benar <code>p_1,g A_1 = 1000 N</code> (meleset <code>+1013 N</code>!). Latihan: berapa galat bila <code>A_1 = 0,05 m²</code>? Jawaban: <code>+5065 N</code>.</p>
+<h4>Batas Cakupan</h4><p>Tidak berlaku bila salah satu sisi dinding benar-benar berada di ruang hampa (<code>p_luar = 0</code>).</p>
+<h4>Keterkaitan</h4><p>Audit terhadap kesalahan Bab 1/E.</p>
+<h4>Kesalahan umum</h4><p>Memakai <code>p_1,abs</code> di mulut masuk sementara mengeset <code>p_2 = 0</code> di mulut keluar bebas.</p>
+</details>
+<details>
+<summary><h3>B. Kasus Diagnostik 2: Mengira Gaya pada Siku Hanya Berasal dari <code>ṁ V</code></h3></summary>
+<p><strong>Catatan:</strong> Fokus bahasan: Membuktikan secara kuantitatif bahaya melupakan suku tekanan statis pada siku pipa air bertekanan.</p>
+<p><strong>Brief:</strong></p>
+<h4>Tujuan</h4><p>Membuktikan secara kuantitatif bahaya melupakan suku tekanan statis pada siku pipa air bertekanan.</p>
+<h4>Poin bahasan</h4><p>Pada banyak instalasi air kota (<code>V = 2 m/s</code>, <code>p = 300 kPa</code>), energi kinetik <code>½ ρ V²</code> hanya <code>2 kPa</code>—kurang dari <code>1%</code> tekanan statis. Melupakan <code>p A</code> membuat blok angkur beton hancur.</p>
+<h4>Definisi &amp; notasi</h4><p>Rasio suku <code>p A / (ṁ V) = p / (ρ V²)</code> mengukur dominansi tekanan statis (White, 2016).</p>
+<h4>Rumus &amp; prosedur</h4><p>1. Hitung <code>ṁ V</code> saja. 2. Hitung <code>p A</code> saja. 3. Hitung rasio keduanya untuk melihat kesalahan bila <code>p A</code> dibuang.</p>
+<h4>Contoh &amp; latihan</h4><p>Siku 90° (<code>D = 0,3 m</code>, <code>A = 0,0707 m²</code>), <code>p = 300 kPa</code>, <code>V = 2 m/s</code>: <code>p A = 21.206 N</code>, <code>ṁ V = 283 N</code>! Mengabaikan <code>p A</code> hanya menangkap <code>1,3%</code> beban nyata. Latihan: pada kecepatan berapa <code>ṁ V</code> menyamai <code>p A</code> (<code>p = 300 kPa</code>)? Jawaban: <code>V = 17,3 m/s</code>.</p>
+<h4>Batas Cakupan</h4><p>Kasus khusus pipa bertekanan; tidak berlaku untuk semburan bebas di udara.</p>
+<h4>Keterkaitan</h4><p>Audit terhadap kesalahan Bab 4/A.</p>
+<h4>Kesalahan umum</h4><p>Mengira momentum fluida selalu lebih besar daripada tekanan statis di dalam pipa.</p>
+</details>
+<details>
+<summary><h3>C. Kasus Diagnostik 3: Salah Tanda Reaksi <code>R_x</code> vs Gaya pada Struktur</h3></summary>
+<p><strong>Catatan:</strong> Fokus bahasan: Menjelaskan secara jelas perbedaan antara gaya yang dikerjakan <em>struktur pada fluida</em> (<code>R_x</code>) dan gaya yang dikerjakan <em>fluida pada struktur</em> (<code>−R_x</code>).</p>
+<p><strong>Brief:</strong></p>
+<h4>Tujuan</h4><p>Menjelaskan secara jelas perbedaan antara gaya yang dikerjakan <em>struktur pada fluida</em> (<code>R_x</code>) dan gaya yang dikerjakan <em>fluida pada struktur</em> (<code>−R_x</code>).</p>
+<h4>Poin bahasan</h4><p>Hukum ketiga Newton memastikan kedua gaya sama besar tetapi <strong>berlawanan arah</strong>. Jika persamaan momentum pada fluida menghasilkan <code>R_x = −2000 N</code> (ke kiri), maka fluida sebenarnya mendorong flensa <strong><code>+2000 N</code> ke kanan</strong>.</p>
+<h4>Definisi &amp; notasi</h4><p><code>F_pada_benda = −R_pada_fluida</code> (hukum aksi–reaksi Newton III) (Cengel &amp; Cimbala, 2018).</p>
+<h4>Rumus &amp; prosedur</h4><p>1. Selesaikan <code>R_x, R_y</code> sebagai gaya pada CV fluida. 2. Gambar panah reaksi di atas diagram bebas benda padat dengan arah <strong>terbalik</strong>. 3. Nyatakan arah fisik eksplisit (kiri/kanan/atas/bawah).</p>
+<h4>Contoh &amp; latihan</h4><p>Pada reduser horizontal, <code>R_x = −1469 N</code> artinya baut menahan air ke kiri; sebaliknya air mendorong kerucut reduser ke kanan sebesar <code>+1469 N</code>. Latihan: bila <code>R_y = +1200 N</code> pada belokan vertikal, ke arah mana belokan menekan pondasi? Jawaban: ke bawah <code>1200 N</code>.</p>
+<h4>Batas Cakupan</h4><p>Wajib dilakukan pada setiap laporan desain mekanikal.</p>
+<h4>Keterkaitan</h4><p>Audit terhadap kesalahan Bab 2–4.</p>
+<h4>Kesalahan umum</h4><p>Memberikan tanda panah beban yang terbalik kepada tim insinyur sipil perancang pondasi.</p>
+</details>
+<details>
+<summary><h3>D. Kasus Diagnostik 4: Memakai <code>(V − U)²</code> untuk Roda Turbin</h3></summary>
+<p><strong>Catatan:</strong> Fokus bahasan: Mengukur besarnya galat daya ketika rumus sudu tunggal keliru dipakai pada roda Pelton penuh.</p>
+<p><strong>Brief:</strong></p>
+<h4>Tujuan</h4><p>Mengukur besarnya galat daya ketika rumus sudu tunggal keliru dipakai pada roda Pelton penuh.</p>
+<h4>Poin bahasan</h4><p>Karena laju massa pada roda berderet sudu tetap <code>ṁ = ρ A V</code> (bukan <code>ρ A (V − U)</code>), penggunaan rumus sudu tunggal memotong prediksi daya poros sebesar tepat <strong>separuh</strong> pada titik optimum <code>U = V/2</code>.</p>
+<h4>Definisi &amp; notasi</h4><p>Rasio daya: <code>P_tunggal / P_seri = (V − U) / V = 1 − U/V</code> (Fox et al., 2020).</p>
+<h4>Rumus &amp; prosedur</h4><p>1. Hitung <code>P_seri</code> pada <code>U = V/2</code>. 2. Hitung <code>P_tunggal</code> pada <code>U = V/2</code>. 3. Bandingkan efisiensinya.</p>
+<h4>Contoh &amp; latihan</h4><p>Untuk <code>ṁ = 20 kg/s</code>, <code>V = 40 m/s</code>, mangkok <code>180°</code> pada <code>U = 20 m/s</code>: <code>P_seri = 16 kW</code> (<code>100%</code>), sedangkan <code>P_tunggal = 8 kW</code> (<code>50%</code> — meleset jauh!). Latihan: hitung rasio pada <code>U/V = 0,4</code>. Jawaban: <code>0,60</code>.</p>
+<h4>Batas Cakupan</h4><p>Membedakan eksperimen satu pelat bergerak dengan mesin rotodinamik nyata.</p>
+<h4>Keterkaitan</h4><p>Audit terhadap kesalahan Bab 6/B.</p>
+<h4>Kesalahan umum</h4><p>Mencampur rumus sudu tunggal dan deretan sudu saat mengerjakan soal turbin impuls.</p>
+</details>
+<details>
+<summary><h3>E. Kasus Diagnostik 5: Memakai <code>β = 1</code> pada Aliran Laminar Pipa</h3></summary>
+<p><strong>Catatan:</strong> Fokus bahasan: Menunjukkan galat <code>25%</code> pada fluks momentum akibat mengabaikan profil parabolik laminar.</p>
+<p><strong>Brief:</strong></p>
+<h4>Tujuan</h4><p>Menunjukkan galat <code>25%</code> pada fluks momentum akibat mengabaikan profil parabolik laminar.</p>
+<h4>Poin bahasan</h4><p>Pada aliran laminar penuh di pipa (<code>Re &lt; 2300</code>), kecepatan puncak di sumbu pipa mencapai <code>2 V_avg</code>. Karena momentum bergantung pada <code>u²</code>, menganggap kecepatan rata-rata seragam membuat fluks momentum terbaca hanya <code>3/4</code> dari nilai aslinya.</p>
+<h4>Definisi &amp; notasi</h4><p><code>β_laminar = 4/3 = 1,333</code> sehingga galat bila memakai <code>β = 1</code> adalah <code>(1 − 3/4) = 25%</code> (White, 2016).</p>
+<h4>Rumus &amp; prosedur</h4><p>1. Hitung bilangan Reynolds terlebih dahulu. 2. Gunakan <code>β = 4/3</code> bila laminar penuh. 3. Gunakan <code>β ≈ 1,02</code> bila turbulen penuh.</p>
+<h4>Contoh &amp; latihan</h4><p>Minyak kental <code>ṁ = 12 kg/s</code>, <code>V_avg = 1,5 m/s</code> (laminar): fluks momentum sejati = <code>(4/3) × 12 × 1,5 = 24 N</code>, sedangkan hitungan keliru (<code>β = 1</code>) memberi <code>18 N</code> (kurang <code>6 N</code> atau <code>25%</code>). Latihan: cek galat untuk <code>ṁ = 8 kg/s</code>, <code>V = 2 m/s</code>. Jawaban: <code>5,33 N</code> (<code>25%</code>).</p>
+<h4>Batas Cakupan</h4><p>Relevan untuk oli pelumas dan cairan polimer kental; untuk air turbulen koreksi sangat kecil.</p>
+<h4>Keterkaitan</h4><p>Audit terhadap kesalahan Bab 1/D.</p>
+<h4>Kesalahan umum</h4><p>Mengira asumsi kecepatan seragam selalu akurat untuk seluruh rezim aliran pipa.</p>
+</details>
+</details>
+<details>
+<summary><h2>Bab 18: Sintesis, Peta Jalan, dan Transisi ke Buku 06</h2></summary>
+<p><strong>Catatan:</strong> Bab penutup merangkum seluruh peta konsep momentum fluida dan mengarahkan pembaca menuju Analisis Dimensi dan Kesamaan (Buku 06).</p>
+<details>
+<summary><h3>A. Peta Konsep Terpadu Persamaan Momentum Fluida</h3></summary>
+<p><strong>Catatan:</strong> Fokus bahasan: Menyatukan seluruh variasi rumus di Buku 05 ke dalam satu persamaan induk RTT.</p>
+<p><strong>Brief:</strong></p>
+<h4>Tujuan</h4><p>Menyatukan seluruh variasi rumus di Buku 05 ke dalam satu persamaan induk RTT.</p>
+<h4>Poin bahasan</h4><p>Mulai dari gaya reduser, belokan, tumbukan pelat, roda Pelton, propulsi jet/roket, hingga kolom tak tunak, seluruhnya merupakan kasus khusus penyederhanaan satu persamaan induk <strong><code>ΣF = d/dt ∫ ρ V d∀ + ∫ ρ V (V_r · n̂) dA</code></strong>.</p>
+<h4>Definisi &amp; notasi</h4><p>Setiap penyederhanaan (tunak, 1D, <code>β = 1</code>, <code>p_g = 0</code>, inersial) tercatat jelas sebagai syarat berlakunya rumus turunannya (White, 2016).</p>
+<h4>Rumus &amp; prosedur</h4><p>1. Mulai dari persamaan induk RTT. 2. Coret suku yang bernilai nol sesuai kondisi fisik soal. 3. Selesaikan gaya atau torsi yang dicari.</p>
+<h4>Contoh &amp; latihan</h4><p>Bila soal adalah pipa lurus steady, coret suku <code>d/dt</code> dan ubah integral menjadi <code>ṁ(V_2 − V_1)</code>. Bila roket hampa, coret <code>ṁ_in</code> dan <code>p_0</code>. Latihan: suku mana yang dicoret untuk analisis <em>hydraulic jump</em>? Jawaban: suku <code>d/dt</code> dan gaya gesek dasar pendek.</p>
+<h4>Batas Cakupan</h4><p>Sintesis puncak Buku 05.</p>
+<h4>Keterkaitan</h4><p>Merangkum Bab 1–17 dalam satu kerangka mental.</p>
+<h4>Kesalahan umum</h4><p>Menghafal 15 rumus terpisah tanpa tahu asumsi mana yang mengaktifkan masing-masing rumus.</p>
+</details>
+<details>
+<summary><h3>B. Daftar Periksa Kompetensi Insinyur Fluida Dasar</h3></summary>
+<p><strong>Catatan:</strong> Fokus bahasan: Menilai kesiapan pembaca dalam menganalisis gaya aliran sebelum melangkah ke eksperimen skala dan analisis dimensi.</p>
+<p><strong>Brief:</strong></p>
+<h4>Tujuan</h4><p>Menilai kesiapan pembaca dalam menganalisis gaya aliran sebelum melangkah ke eksperimen skala dan analisis dimensi.</p>
+<h4>Poin bahasan</h4><p>Pembaca dianggap menguasai Buku 05 bila mampu memilih CV tepat, menghitung gaya siku/nozel berikut arah baut, mengevaluasi daya sudu bergerak <code>U/V</code>, menerapkan momentum sudut dasar, serta lolos audit 5 langkah.</p>
+<h4>Definisi &amp; notasi</h4><p>Standar kompetensi selaras dengan kurikulum dasar Mekanika Fluida teknik mesin (Cengel &amp; Cimbala, 2018).</p>
+<h4>Rumus &amp; prosedur</h4><p>1. Kerjakan 1 soal pipa bercabang 2D. 2. Kerjakan 1 soal roda Pelton dengan <code>k &lt; 1</code>. 3. Validasi kedua hasil memakai skrip Python Bab 15.</p>
+<h4>Contoh &amp; latihan</h4><p>Kemampuan memecahkan dua kelas soal tersebut secara mandiri membuktikan penguasaan konsep inti momentum fluida. Latihan: sebutkan batas beban desain minimum <em>thrust block</em>. Jawaban: <code>SF ≥ 1,5</code> pada tekanan uji hidrostatik.</p>
+<h4>Batas Cakupan</h4><p>Evaluasi mandiri akhir buku.</p>
+<h4>Keterkaitan</h4><p>Menyiapkan dasar menuju pengujian model di Buku 06.</p>
+<h4>Kesalahan umum</h4><p>Langsung melanjutkan ke bab lanjutan tanpa menuntaskan latihan hitungan tanda gaya.</p>
+</details>
+<details>
+<summary><h3>C. Batas Validitas Buku 05 dan Arah Buku Selanjutnya</h3></summary>
+<p><strong>Catatan:</strong> Fokus bahasan: Menegaskan batas cakupan buku ini terhadap rumpun lanjutan di Cabang Konversi Energi dan Termofluida.</p>
+<p><strong>Brief:</strong></p>
+<h4>Tujuan</h4><p>Menegaskan batas cakupan buku ini terhadap rumpun lanjutan di Cabang Konversi Energi dan Termofluida.</p>
+<h4>Poin bahasan</h4><p>Buku 05 <strong>tidak</strong> membahas penurunan teori mesin turbin/kompresor penuh (milik rumpun <em>Turbin, Pompa, dan Kompresor</em>), propulsi roket supersonik, ataupun aerodinamika pesawat penuh. Seluruhnya membutuhkan bekal analisis dimensi, aliran pipa, dan lapisan batas.</p>
+<h4>Definisi &amp; notasi</h4><p>Urutan belajar direkomendasikan: Buku 05 (Momentum) → <strong>Buku 06 (Analisis Dimensi)</strong> → Buku 07–08 (Aliran Pipa &amp; Rugi Minor) → Buku 09 (Lapisan Batas) (Munson et al., 2013).</p>
+<h4>Rumus &amp; prosedur</h4><p>1. Catat topik di luar cakupan yang Anda perlukan untuk proyek. 2. Rujuk buku lanjutan yang tepat pada peta seri.</p>
+<h4>Contoh &amp; latihan</h4><p>Untuk merancang jaringan pipa pendingin lengkap, setelah menghitung gaya belokan di Buku 05 Anda perlu menuju Buku 07 (gesekan pipa) dan Buku 08 (rugi minor katup/siku). Latihan: buku mana yang membahas bilangan Reynolds dan Buckingham Pi? Jawaban: <strong>Buku 06</strong>.</p>
+<h4>Batas Cakupan</h4><p>Navigasi resmi seri Termofluida.</p>
+<h4>Keterkaitan</h4><p>Transisi langsung ke Buku 06.</p>
+<h4>Kesalahan umum</h4><p>Mencoba menguji model skala kecil pompa/kapal tanpa memahami kesamaan dinamis Buku 06.</p>
+</details>
+<details>
+<summary><h3>D. Jembatan Konseptual Menuju Bilangan Tak Berdimensi (Buku 06)</h3></summary>
+<p><strong>Catatan:</strong> Fokus bahasan: Menunjukkan bagaimana persamaan momentum sendiri melahirkan bilangan Reynolds, Froude, Euler, dan Mach.</p>
+<p><strong>Brief:</strong></p>
+<h4>Tujuan</h4><p>Menunjukkan bagaimana persamaan momentum sendiri melahirkan bilangan Reynolds, Froude, Euler, dan Mach.</p>
+<h4>Poin bahasan</h4><p>Apabila persamaan Navier–Stokes (bentuk diferensial momentum) dibagi dengan gaya inersia <code>ρ V² / L</code>, rasio antar-gaya otomatis muncul sebagai <strong>bilangan tak berdimensi</strong>: gaya tekanan/inersia = <strong>Euler (<code>Eu</code>)</strong>, inersia/viskos = <strong>Reynolds (<code>Re</code>)</strong>, dan inersia/gravitasi = <strong>Froude (<code>Fr</code>)</strong>.</p>
+<h4>Definisi &amp; notasi</h4><p><code>Eu = Δp / (ρ V²)</code>; <code>Re = ρ V L / μ</code>; <code>Fr = V / √(g L)</code> (Fox et al., 2020).</p>
+<h4>Rumus &amp; prosedur</h4><p>1. Identifikasi dua gaya utama dalam masalah Anda. 2. Bentuk rasio tanpa satuan kedua gaya tersebut. 3. Gunakan rasio itu untuk membandingkan model laboratorium dan prototipe nyata.</p>
+<h4>Contoh &amp; latihan</h4><p>Pada kasus diagnostik 2 (siku <code>p = 300 kPa</code>, <code>V = 2 m/s</code>), nilai bilangan Euler <code>Eu = 300000 / (1000 × 4) = 75</code> (<code>≫ 1</code>), membuktikan seketika bahwa gaya tekanan jauh mendominasi momentum! Latihan: hitung <code>Eu</code> bila <code>p = 4 kPa</code> dan <code>V = 2 m/s</code>. Jawaban: <code>Eu = 1</code>.</p>
+<h4>Batas Cakupan</h4><p>Pengantar konseptual jembatan ke Buku 06.</p>
+<h4>Keterkaitan</h4><p>Menautkan langsung momentum Buku 05 dengan Buckingham Pi Buku 06.</p>
+<h4>Kesalahan umum</h4><p>Menganggap bilangan tak berdimensi sebagai angka hafalan tanpa kaitan dengan rasio gaya momentum.</p>
+</details>
+<details>
+<summary><h3>E. Proyek Mini Akhir: Desain Penyangga Nozel dan Evaluasi Turbin</h3></summary>
+<p><strong>Catatan:</strong> Fokus bahasan: Mengajak pembaca merampungkan satu paket laporan teknis singkat yang mengintegrasikan perhitungan manual dan verifikasi skrip.</p>
+<p><strong>Brief:</strong></p>
+<h4>Tujuan</h4><p>Mengajak pembaca merampungkan satu paket laporan teknis singkat yang mengintegrasikan perhitungan manual dan verifikasi skrip.</p>
+<h4>Poin bahasan</h4><p>Rancang satu unit uji laboratorium mini berisi: pipa masuk <code>D_1 = 0,1 m</code>, belokan <code>90°</code>, nozel <code>D_2 = 0,03 m</code>, dan roda uji sudu lengkung <code>165°</code>. Hitung lengkap gaya angkur siku, daya jet, serta kurva efisiensi roda terhadap <code>U/V_1</code>.</p>
+<h4>Definisi &amp; notasi</h4><p>Laporan akhir memenuhi kriteria audit: diagram CV jelas, konversi satuan SI penuh, uji batas <code>Q = 0</code>, dan verifikasi Python (Cengel &amp; Cimbala, 2018).</p>
+<h4>Rumus &amp; prosedur</h4><p>1. Tetapkan tekanan pasok <code>p_1 = 300 kPa</code>. 2. Hitung gaya <code>R_x, R_y</code> pada siku dan baut nozel. 3. Plot kurva <code>P(U)</code> untuk roda uji pada <code>k = 0,9</code>.</p>
+<h4>Contoh &amp; latihan</h4><p>Sebagai patokan cek: dengan <code>p_1 = 300 kPa</code> dan <code>D_2 = 0,03 m</code>, kecepatan jet ideal mendekati <code>V_2 ≈ 24,5 m/s</code> (<code>Q ≈ 0,0173 m³/s</code>) dan daya jet <code>P_jet ≈ 5,2 kW</code>. Latihan: hitung putaran optimum roda bila diameter <code>D = 0,4 m</code>. Jawaban: sekitar <code>585 rpm</code>.</p>
+<h4>Batas Cakupan</h4><p>Evaluasi proyek penutup Buku 05.</p>
+<h4>Keterkaitan</h4><p>Menutup tuntas Blueprint Buku 05.</p>
+<h4>Kesalahan umum</h4><p>Menyerahkan laporan proyek akhir tanpa menggambar diagram benda bebas dan batas volume kendali.</p>
+</details>
 </details>
