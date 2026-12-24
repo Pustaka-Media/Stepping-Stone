@@ -4,7 +4,7 @@
 
 <p><strong>Batas Cakupan:</strong> Sensitasi baja tahan karat austenitik (450–850 °C), presipitasi karbida Cr<sub>23</sub>C<sub>6</sub>, <em>weld decay</em>, <em>knife-line attack</em>, dan sensitasi suhu rendah (LTS); korosi antarbutir (IGC) dan pencegahannya (<em>grade L</em>, stabilisasi Ti/Nb, <em>solution annealing</em>, <em>stabilizing anneal</em>); pengujian IGC (ASTM A262 Practice A/C/E dan DL-EPR); <em>stress corrosion cracking</em> (SCC): segitiga tiga syarat (tegangan tarik, lingkungan spesifik, material rentan), morfologi transgranular vs intergranular, dan mekanika retak <em>K</em><sub>ISCC</sub>; studi kasus klasik (baja tahan karat–klorida &amp; CUI-SCC, kuningan–amonia/<em>season cracking</em>, baja karbon–kaustik, <em>high-pH</em>, dan <em>near-neutral pH</em>); pengujian SCC (ASTM G30, G36, G37, G123, G129 SSRT, G186); serta pengantar <em>hydrogen embrittlement</em> (HE), <em>sulfide stress cracking</em> (SSC), HIC, dan NACE MR0175/ISO 15156. TIDAK membahas retak dingin / <em>hydrogen embrittlement</em> khusus pengelasan pada HAZ (milik Buku 32 Material dan Metalurgi), teknik pengelasan praktik (milik cabang Teknik Produksi dan Manufaktur), korosi seragam/pitting/celah/galvanik (Buku 16), maupun korosi temperatur tinggi (Buku 18).</p>
 
-<p><strong>Rujukan Primer &amp; Standar Utama:</strong> ASTM A262-15 (<em>Standard Practices for Detecting Susceptibility to Intergranular Attack in Austenitic Stainless Steels</em>); ASTM G36-94(2018) (<em>Boiling Magnesium Chloride Solution</em>); ASTM G30-22 (<em>U-Bend Specimens</em>); ASTM G37 (<em>Mattsson's Solution pH 7.2</em>); ASTM G129 (<em>Slow Strain Rate Testing</em>); ASTM G186-05(2021) (<em>Leak Detector Fluids on Brass</em>); NACE MR0175 / ISO 15156 (<em>Materials for Use in H<sub>2</sub>S-Containing Environments</em>); Fontana, M. G. (1986), <em>Corrosion Engineering</em> (ed. ke-3); Jones, D. A. (1996), <em>Principles and Prevention of Corrosion</em> (ed. ke-2); Revie, R. W., &amp; Uhlig, H. H. (2008), <em>Corrosion and Corrosion Control</em> (ed. ke-4); U.S. NRC (1983), <em>An Overview of Low Temperature Sensitization</em>; MDPI Metals (2024), <em>Intergranular Corrosion Analysis Using DL-EPR</em>.</p>
+<p><strong>Rujukan Primer &amp; Standar Utama:</strong> ASTM A262-15 (<em>Standard Practices for Detecting Susceptibility to Intergranular Attack in Austenitic Stainless Steels</em>); ASTM G36-94(2018) (<em>Boiling Magnesium Chloride Solution</em>); ASTM G30-22 (<em>U-Bend Specimens</em>); ASTM G37 (<em>Mattsson's Solution pH 7.2</em>); ASTM G129 (<em>Slow Strain Rate Testing</em>); ASTM G186-05(2021) (<em>Leak Detector Fluids on Brass</em>); NACE MR0175 / ISO 15156 (<em>Materials for Use in H<sub>2</sub>S-Containing Environments</em>); Fontana, M. G. (1986), <em>Corrosion Engineering</em> (ed. ke-3); Jones, D. A. (1996), <em>Principles and Prevention of Corrosion</em> (ed. ke-2); Revie, R. W., &amp; Uhlig, H. H. (2008), <em>Corrosion and Corrosion Control</em> (ed. ke-4); U.S. NRC (1983), <em>An Overview of Low Temperature Sensitization</em>; MDPI Metals (2024), <em>Intergranular Corrosion Analysis Using DL-EPR</em>; API RP 571 (<em>Damage Mechanisms Affecting Fixed Equipment in the Refining Industry</em>); NACE TM0284 (<em>Evaluation of Pipeline and Pressure Vessel Steels for Resistance to Hydrogen-Induced Cracking</em>); ASTM B850 (<em>Post-Coating Treatments of Steel for Reducing the Risk of Hydrogen Embrittlement</em>).</p>
 
 <details>
 <summary><h2>Bab 1: Peta Korosi Antarbutir, SCC, dan Batas Cakupan Buku 17</h2></summary>
@@ -13,7 +13,7 @@
 
   <details>
   <summary><h3>A. Mengapa retak korosi jauh lebih berbahaya dari korosi seragam</h3></summary>
-  <p><strong>Catatan:</strong> Fokus subbab pada mengapa retak korosi jauh lebih berbahaya dari korosi seragam dalam lingkup korosi antarbutir dan <em>stress corrosion cracking</em>.</p>
+  <p><strong>Catatan:</strong> Uraian teknis, parameter, dan batas penerapan untuk <em>Mengapa retak korosi jauh lebih berbahaya dari korosi seragam</em>.</p>
   <p><strong>Brief:</strong></p>
   <h4>Tujuan</h4><p>Membedakan kegagalan getas mendadak akibat retak lokal dari penipisan dinding terprediksi pada korosi seragam.</p>
   <h4>Poin bahasan</h4><p>Kehilangan massa total sangat kecil ($<1\%$ berat) tetapi laju perambatan retak tajam bisa mencapai milimeter per minggu; kesulitan deteksi dengan pengukuran tebal ultrasonik biasa; konsekuensi bencana pada bejana tekan dan pipa gas.</p>
@@ -26,7 +26,7 @@
   </details>
   <details>
   <summary><h3>B. Perbandingan konseptual IGC, SCC, dan hydrogen embrittlement</h3></summary>
-  <p><strong>Catatan:</strong> Fokus subbab pada perbandingan konseptual igc, scc, dan hydrogen embrittlement dalam lingkup korosi antarbutir dan <em>stress corrosion cracking</em>.</p>
+  <p><strong>Catatan:</strong> Uraian teknis, parameter, dan batas penerapan untuk <em>Perbandingan konseptual IGC, SCC, dan hydrogen embrittlement</em>.</p>
   <p><strong>Brief:</strong></p>
   <h4>Tujuan</h4><p>Memetakan persamaan dan perbedaan pemicu utama dari ketiga mekanisme kerusakan yang dibahas di Buku 17.</p>
   <h4>Poin bahasan</h4><p>IGC (serangan selektif sepanjang batas butir akibat ketidaksetimbangan kimia lokal tanpa wajib adanya tegangan tarik); SCC (retak akibat aksi serentak tegangan tarik, lingkungan spesifik, dan material rentan); HE (penggetasan akibat difusi atom hidrogen ke kisi logam).</p>
@@ -39,7 +39,7 @@
   </details>
   <details>
   <summary><h3>C. Kaitan metalurgi fisik terhadap korosi lokal</h3></summary>
-  <p><strong>Catatan:</strong> Fokus subbab pada kaitan metalurgi fisik terhadap korosi lokal dalam lingkup korosi antarbutir dan <em>stress corrosion cracking</em>.</p>
+  <p><strong>Catatan:</strong> Uraian teknis, parameter, dan batas penerapan untuk <em>Kaitan metalurgi fisik terhadap korosi lokal</em>.</p>
   <p><strong>Brief:</strong></p>
   <h4>Tujuan</h4><p>Menjelaskan bagaimana proses pemanasan, pembentukan dingin, dan pengelasan mengubah kerentanan korosi paduan logam.</p>
   <h4>Poin bahasan</h4><p>Peran batas butir sebagai jalur difusi cepat dan tempat pengendapan fasa sekunder; efek tegangan sisa tarik dari pembentukan dingin (<em>cold work</em>) dan pengelasan; peran lapisan oksida pasif Cr$_2$O$_3$.</p>
@@ -52,7 +52,7 @@
   </details>
   <details>
   <summary><h3>D. Peran lapisan pasif dan kerusakan film lokal</h3></summary>
-  <p><strong>Catatan:</strong> Fokus subbab pada peran lapisan pasif dan kerusakan film lokal dalam lingkup korosi antarbutir dan <em>stress corrosion cracking</em>.</p>
+  <p><strong>Catatan:</strong> Uraian teknis, parameter, dan batas penerapan untuk <em>Peran lapisan pasif dan kerusakan film lokal</em>.</p>
   <p><strong>Brief:</strong></p>
   <h4>Tujuan</h4><p>Memahami mengapa paduan pasif (seperti baja tahan karat dan kuningan) justru sering rentan terhadap SCC dibanding baja karbon biasa pada lingkungan tertentu.</p>
   <h4>Poin bahasan</h4><p>Mekanisme <em>film rupture</em>: lapisan pasif tipis (beberapa nanometer) melindungi logam utuh, tetapi retak lokal akibat regangan tarik membuka logam telanjang yang langsung menjadi anoda kecil bereaksi sangat cepat.</p>
@@ -65,7 +65,7 @@
   </details>
   <details>
   <summary><h3>E. Dampak ekonomi dan keselamatan kegagalan retak korosi</h3></summary>
-  <p><strong>Catatan:</strong> Fokus subbab pada dampak ekonomi dan keselamatan kegagalan retak korosi dalam lingkup korosi antarbutir dan <em>stress corrosion cracking</em>.</p>
+  <p><strong>Catatan:</strong> Uraian teknis, parameter, dan batas penerapan untuk <em>Dampak ekonomi dan keselamatan kegagalan retak korosi</em>.</p>
   <p><strong>Brief:</strong></p>
   <h4>Tujuan</h4><p>Menjelaskan mengapa industri migas, petrokimia, pembangkit listrik, dan maritim menaruh prioritas tinggi pada pencegahan IGC dan SCC.</p>
   <h4>Poin bahasan</h4><p>Kegagalan tanpa tanda peringatan awal (<em>sudden catastrophic failure</em>); risiko kebocoran fluida mudah terbakar/beracun (H$_2$S, amonia, steam bertekanan); biaya penghentian pabrik tidak terencana (<em>unplanned shutdown</em>).</p>
@@ -78,7 +78,7 @@
   </details>
   <details>
   <summary><h3>F. Batas cakupan Buku 17 terhadap buku tetangga</h3></summary>
-  <p><strong>Catatan:</strong> Fokus subbab pada batas cakupan buku 17 terhadap buku tetangga dalam lingkup korosi antarbutir dan <em>stress corrosion cracking</em>.</p>
+  <p><strong>Catatan:</strong> Uraian teknis, parameter, dan batas penerapan untuk <em>Batas cakupan Buku 17 terhadap buku tetangga</em>.</p>
   <p><strong>Brief:</strong></p>
   <h4>Tujuan</h4><p>Menegaskan garis batas isi Buku 17 agar tidak tumpang tindih dengan rumpun Metalurgi Fisik maupun Teknik Produksi dan Manufaktur.</p>
   <h4>Poin bahasan</h4><p>Mencakup: sensitasi $450\text{–}850^\circ\text{C}$, <em>weld decay</em>, IGC &amp; pencegahannya, segitiga SCC, contoh klasik (SS-klorida, kuningan-amonia, baja karbon-kaustik), dan pengantar HE/SSC; TIDAK mencakup: retak dingin (<em>hydrogen-induced cracking</em>) khusus HAZ pengelasan (milik Buku 32 Material dan Metalurgi), teknik pengelasan praktik (cabang Teknik Produksi dan Manufaktur), korosi seragam/pitting/galvanik (Buku 16), korosi suhu tinggi (Buku 18), serta kajian menyeluruh metalurgi baja tahan karat (Buku 19).</p>
@@ -99,7 +99,7 @@
 
   <details>
   <summary><h3>A. Ketidakaturan atom dan energi bebas batas butir</h3></summary>
-  <p><strong>Catatan:</strong> Fokus subbab pada ketidakaturan atom dan energi bebas batas butir dalam lingkup korosi antarbutir dan <em>stress corrosion cracking</em>.</p>
+  <p><strong>Catatan:</strong> Uraian teknis, parameter, dan batas penerapan untuk <em>Ketidakaturan atom dan energi bebas batas butir</em>.</p>
   <p><strong>Brief:</strong></p>
   <h4>Tujuan</h4><p>Menjelaskan secara fisik mengapa atom di sepanjang batas butir lebih reaktif secara termodinamika dibanding atom di dalam kisi kristal.</p>
   <h4>Poin bahasan</h4><p>Ketidakcocokan orientasi kristal antarbutir tetangga; kerapatan cacat dislokasi dan kekosongan (<em>vacancies</em>) tinggi; energi bebas Gibbs batas butir lebih tinggi sehingga bertindak sedikit lebih anodik.</p>
@@ -112,7 +112,7 @@
   </details>
   <details>
   <summary><h3>B. Difusi cepat dan segregasi unsur pengotor di batas butir</h3></summary>
-  <p><strong>Catatan:</strong> Fokus subbab pada difusi cepat dan segregasi unsur pengotor di batas butir dalam lingkup korosi antarbutir dan <em>stress corrosion cracking</em>.</p>
+  <p><strong>Catatan:</strong> Uraian teknis, parameter, dan batas penerapan untuk <em>Difusi cepat dan segregasi unsur pengotor di batas butir</em>.</p>
   <p><strong>Brief:</strong></p>
   <h4>Tujuan</h4><p>Memahami mengapa unsur terlarut seperti karbon, fosfor, sulfur, dan bismut cenderung mengumpul di batas butir.</p>
   <h4>Poin bahasan</h4><p>Perbandingan laju difusi batas butir ($D_{\text{gb}}$) yang bisa ratusan hingga ribuan kali lebih cepat dari difusi kisi curah ($D_{\text{bulk}}$) pada suhu menengah; efek segregasi unsur pengotor terhadap kerentanan korosi dan kerapuhan.</p>
@@ -125,7 +125,7 @@
   </details>
   <details>
   <summary><h3>C. Sel elektrokimia mikro: daerah terdeplesi sebagai anoda kecil</h3></summary>
-  <p><strong>Catatan:</strong> Fokus subbab pada sel elektrokimia mikro: daerah terdeplesi sebagai anoda kecil dalam lingkup korosi antarbutir dan <em>stress corrosion cracking</em>.</p>
+  <p><strong>Catatan:</strong> Uraian teknis, parameter, dan batas penerapan untuk <em>Sel elektrokimia mikro: daerah terdeplesi sebagai anoda kecil</em>.</p>
   <p><strong>Brief:</strong></p>
   <h4>Tujuan</h4><p>Menjelaskan pembentukan sel galvanik skala mikrometer antara zona batas butir yang miskin unsur pasif dan badan butir yang mulia.</p>
   <h4>Poin bahasan</h4><p>Rasio luas katoda (badan butir utuh) terhadap anoda (pita tipis di batas butir) bisa mencapai $>100:1$; rapat arus pelarutan anodik lokal meningkat drastis sehingga logam cepat terkikis membentuk parit (<em>ditch</em>).</p>
@@ -138,7 +138,7 @@
   </details>
   <details>
   <summary><h3>D. Jenis endapan fasa sekunder pada berbagai paduan teknik</h3></summary>
-  <p><strong>Catatan:</strong> Fokus subbab pada jenis endapan fasa sekunder pada berbagai paduan teknik dalam lingkup korosi antarbutir dan <em>stress corrosion cracking</em>.</p>
+  <p><strong>Catatan:</strong> Uraian teknis, parameter, dan batas penerapan untuk <em>Jenis endapan fasa sekunder pada berbagai paduan teknik</em>.</p>
   <p><strong>Brief:</strong></p>
   <h4>Tujuan</h4><p>Mengenali bahwa IGC tidak hanya terjadi pada baja tahan karat, melainkan juga pada paduan aluminium, nikel, dan tembaga.</p>
   <h4>Poin bahasan</h4><p>Baja tahan karat austenitik: karbida kromium $\text{M}_{23}\text{C}_6$ (miskin Cr); paduan aluminium seri 2xxx ($\text{CuAl}_2$) dan 5xxx ($\text{Al}_3\text{Mg}_2$); paduan nikel seperti Inconel 600 (karbida Cr di batas butir).</p>
@@ -151,7 +151,7 @@
   </details>
   <details>
   <summary><h3>E. Pengukuran ukuran butir dan pengaruhnya terhadap pengikisan</h3></summary>
-  <p><strong>Catatan:</strong> Fokus subbab pada pengukuran ukuran butir dan pengaruhnya terhadap pengikisan dalam lingkup korosi antarbutir dan <em>stress corrosion cracking</em>.</p>
+  <p><strong>Catatan:</strong> Uraian teknis, parameter, dan batas penerapan untuk <em>Pengukuran ukuran butir dan pengaruhnya terhadap pengikisan</em>.</p>
   <p><strong>Brief:</strong></p>
   <h4>Tujuan</h4><p>Menjelaskan hubungan antara ukuran butir rata-rata (nomor ASTM E112) dan penyebaran endapan batas butir.</p>
   <h4>Poin bahasan</h4><p>Semakin halus butir (nomor ASTM besar), semakin luas total area batas butir per volume sehingga kadar karbon/pengotor yang sama lebih tersebar dan pita deplesi lebih sulit bersambung kontinu; butir kasar lebih cepat tersensitasi.</p>
@@ -172,20 +172,20 @@
 
   <details>
   <summary><h3>A. Mekanisme presipitasi Cr23C6 dan deplesi kromium</h3></summary>
-  <p><strong>Catatan:</strong> Fokus subbab pada mekanisme presipitasi cr23c6 dan deplesi kromium dalam lingkup korosi antarbutir dan <em>stress corrosion cracking</em>.</p>
+  <p><strong>Catatan:</strong> Uraian teknis, parameter, dan batas penerapan untuk <em>Mekanisme presipitasi Cr23C6 dan deplesi kromium</em>.</p>
   <p><strong>Brief:</strong></p>
   <h4>Tujuan</h4><p>Menjelaskan secara stoikiometri mengapa sedikit saja karbon sanggup mengikat kromium dalam jumlah sangat besar di batas butir.</p>
   <h4>Poin bahasan</h4><p>Reaksi presipitasi $23\,\text{Cr} + 6\,\text{C} \to \text{Cr}_{23}\text{C}_6$; perbandingan berat atom (Cr $\approx 52$, C $\approx 12$); penurunan kadar Cr lokal dari $18\%$ ke di bawah ambang pasif $12\%$ berat.</p>
   <h4>Definisi &amp; notasi</h4><p>Rasio massa Cr terhadap C dalam $\text{Cr}_{23}\text{C}_6$: $\frac{23 \times 52}{6 \times 12} = \frac{1.196}{72} \approx 16{,}6\,\text{g Cr per 1 g C}$.</p>
   <h4>Rumus &amp; prosedur</h4><p>Gunakan rasio massa $16{,}6:1$ untuk menghitung berapa persen kromium yang terserap jika seluruh karbon bebas di sekitar batas butir membentuk karbida.</p>
-  <h4>Contoh &amp; latihan</h4><p>Untuk membentuk $1\,\text{gram}$ karbon menjadi $\text{Cr}_{23}\text{C}_6$, dibutuhkan sekitar $16{,}6\,\text{gram}$ kromium! Karena itu, pada baja tahan karat 304 dengan kadar karbon $0{,}06\%$ berat, pengendapan cepat di batas butir mudah menguras kromium di pita sempit sekitarnya hingga turun di bawah $12\%$ dan meruntuhkan sifat pasifnya. Latihan: hitung massa kromium yang terikat jika $0{,}05\,\text{g}$ karbon mengendap seluruhnya menjadi $\text{Cr}_{23}\text{C}_6$.</p>
+  <h4>Contoh &amp; latihan</h4><p>Untuk <strong>mengikat</strong> $1\,\text{gram}$ karbon membentuk $\text{Cr}_{23}\text{C}_6$, dibutuhkan sekitar $16{,}6\,\text{gram}$ kromium! Karena itu, pada baja tahan karat 304 dengan kadar karbon $0{,}06\%$ berat, pengendapan cepat di batas butir mudah menguras kromium di pita sempit sekitarnya hingga turun di bawah $12\%$ dan meruntuhkan sifat pasifnya. Latihan: hitung massa kromium yang terikat jika $0{,}05\,\text{g}$ karbon mengendap seluruhnya menjadi $\text{Cr}_{23}\text{C}_6$.</p>
   <h4>Batas Cakupan</h4><p>Rumus presipitasi mengasumsikan karbida murni Cr (secara aktual sebagian kecil Fe ikut tersubstitusi membentuk $\text{M}_{23}\text{C}_6$). Sumber: Fontana (1986), Corrosion Engineering; ASTM A262-15 (2015).</p>
   <h4>Keterkaitan</h4><p>Meneruskan Bab 2B–2C ke batas jendela suhu sensitasi pada Bab 3B.</p>
   <h4>Kesalahan umum</h4><p>Mengira kadar karbon $0{,}08\%$ hanya menghabiskan $0{,}08\%$ kromium, padahal secara stoikiometri menguras lebih dari $16\times$ lipat massanya.</p>
   </details>
   <details>
   <summary><h3>B. Rentang suhu kritis 450–850 °C dan kinetika nukleasi</h3></summary>
-  <p><strong>Catatan:</strong> Fokus subbab pada rentang suhu kritis 450–850 °c dan kinetika nukleasi dalam lingkup korosi antarbutir dan <em>stress corrosion cracking</em>.</p>
+  <p><strong>Catatan:</strong> Uraian teknis, parameter, dan batas penerapan untuk <em>Rentang suhu kritis 450–850 °C dan kinetika nukleasi</em>.</p>
   <p><strong>Brief:</strong></p>
   <h4>Tujuan</h4><p>Menjelaskan mengapa sensitasi justru terjadi pada suhu menengah ($450\text{–}850^\circ\text{C}$) dan bukan di bawah $400^\circ\text{C}$ maupun di atas $900^\circ\text{C}$.</p>
   <h4>Poin bahasan</h4><p>Di bawah $450^\circ\text{C}$: laju difusi karbon dan kromium terlalu lambat untuk membentuk karbida berarti dalam waktu singkat; di rentang $450\text{–}850^\circ\text{C}$ (puncak tercepat $\sim 650\text{–}700^\circ\text{C}$): karbon cepat berdifusi sementara Cr masih lambat; di atas $900\text{–}1.050^\circ\text{C}$: karbida larut kembali ke dalam larutan padat austenit.</p>
@@ -198,40 +198,40 @@
   </details>
   <details>
   <summary><h3>C. Membaca kurva Time-Temperature-Sensitization (TTS)</h3></summary>
-  <p><strong>Catatan:</strong> Fokus subbab pada membaca kurva time-temperature-sensitization (tts) dalam lingkup korosi antarbutir dan <em>stress corrosion cracking</em>.</p>
+  <p><strong>Catatan:</strong> Uraian teknis, parameter, dan batas penerapan untuk <em>Membaca kurva Time-Temperature-Sensitization (TTS)</em>.</p>
   <p><strong>Brief:</strong></p>
   <h4>Tujuan</h4><p>Menggunakan diagram kurva berbentuk huruf C (TTS) untuk menilai risiko sensitasi berdasarkan kombinasi suhu, waktu, dan kadar karbon.</p>
   <h4>Poin bahasan</h4><p>Sumbu tegak temperatur ($^\circ\text{C}$), sumbu mendatar waktu (skala logaritma); efek pengurangan kadar karbon (dari $0{,}08\%$ ke $0{,}03\%$ atau $0{,}02\%$) menggeser hidung kurva TTS jauh ke kanan (butuh waktu jam hingga hari untuk tersensitasi).</p>
   <h4>Definisi &amp; notasi</h4><p>Area di dalam lengkungan huruf C = zona tersensitasi (rentan IGC).</p>
   <h4>Rumus &amp; prosedur</h4><p>Tarik kurva pendinginan aktual (suhu vs waktu) dari proses perlakuan panas atau pengelasan di atas diagram TTS; hindari perpotongan dengan zona huruf C.</p>
   <h4>Contoh &amp; latihan</h4><p>Untuk AISI 304L ($\text{C} \le 0{,}03\%$), hidung kurva TTS bergeser jauh ke kanan hingga membutuhkan paparan $>1\text{–}10\,\text{jam}$ di sekitar $650^\circ\text{C}$ (data NRC) agar mulai terdeteksi sensitasi pada uji ASTM A262 Practice E. Latihan: jelaskan efek penambahan nitrogen terukur pada pergeseran kurva TTS baja seri 316LN.</p>
-  <h4>Batas Cakupan</h4><p>Tidak membahas kurva CCT/TTT pembentukan martensit baja karbon. Sumber: Fontana (1986), Corrosion Engineering; ASTM A262-15 (2015).</p>
+  <h4>Batas Cakupan</h4><p>Tidak membahas kurva CCT/TTT pembentukan martensit baja karbon. Sumber: Fontana (1986), Corrosion Engineering; Jones (1996), Principles and Prevention of Corrosion; U.S. NRC (1983).</p>
   <h4>Keterkaitan</h4><p>Menindaklanjuti Bab 3B menuju fenomena pemulihan diri (<em>desensitization</em>) di Bab 3D.</p>
   <h4>Kesalahan umum</h4><p>Membaca sumbu waktu kurva TTS secara linear padahal skalanya bersifat logaritmik (detik, menit, jam, hari).</p>
   </details>
   <details>
   <summary><h3>D. Fenomena pemulihan diri (healing / desensitization) jangka panjang</h3></summary>
-  <p><strong>Catatan:</strong> Fokus subbab pada fenomena pemulihan diri (healing / desensitization) jangka panjang dalam lingkup korosi antarbutir dan <em>stress corrosion cracking</em>.</p>
+  <p><strong>Catatan:</strong> Uraian teknis, parameter, dan batas penerapan untuk <em>Fenomena pemulihan diri (healing / desensitization) jangka panjang</em>.</p>
   <p><strong>Brief:</strong></p>
   <h4>Tujuan</h4><p>Memahami bahwa pemanasan sangat lama di rentang $600\text{–}750^\circ\text{C}$ pada akhirnya memungkinkan kromium berdifusi ulang mengisi zona miskin Cr.</p>
   <h4>Poin bahasan</h4><p>Pada paparan ratusan hingga ribuan jam (mis. $300\,\text{jam}$ di $600^\circ\text{C}$), difusi lambat Cr dari bagian dalam butir akhirnya menaikkan kembali kadar Cr batas butir di atas $12\%$ (efek <em>healing</em>), meski karbida tetap ada.</p>
   <h4>Definisi &amp; notasi</h4><p>Skala waktu pemulihan: jauh lebih lama dibanding waktu sensitasi awal (ratusan jam vs menit).</p>
   <h4>Rumus &amp; prosedur</h4><p>Evaluasi derajat sensitasi (DOS) terhadap waktu menggunakan uji DL-EPR: DOS naik cepat hingga puncak lalu turun kembali secara bertahap akibat <em>healing</em>.</p>
   <h4>Contoh &amp; latihan</h4><p>Penelitian korosi baja tahan karat dalam garam nitrat cair $600^\circ\text{C}$ menunjukkan gejala sensitasi meningkat tajam pada $10\text{–}100\,\text{jam}$, namun mulai pulih sebagian setelah $300\,\text{jam}$ akibat kembalinya difusi Cr dari tengah butir. Latihan: mengapa proses <em>healing</em> tidak praktis dipakai sebagai pengganti <em>solution annealing</em> di bengkel?</p>
-  <h4>Batas Cakupan</h4><p>Efek <em>healing</em> tidak mencegah pembentukan fasa intermetalik rapuh sigma ($\sigma$) bila terpapar sangat lama. Sumber: Fontana (1986), Corrosion Engineering; ASTM A262-15 (2015).</p>
+  <h4>Batas Cakupan</h4><p>Efek <em>healing</em> tidak mencegah pembentukan fasa intermetalik rapuh sigma ($\sigma$) bila terpapar sangat lama. Sumber: Fontana (1986), Corrosion Engineering; Jones (1996), Principles and Prevention of Corrosion; U.S. NRC (1983).</p>
   <h4>Keterkaitan</h4><p>Melengkapi kurva TTS pada Bab 3C.</p>
   <h4>Kesalahan umum</h4><p>Mengira baja yang mengalami sensitasi $10\,\text{menit}$ akan segera pulih sendiri dalam $1\,\text{jam}$ di suhu yang sama.</p>
   </details>
   <details>
   <summary><h3>E. Pengaruh pengerjaan dingin (cold work) dan fasa sigma</h3></summary>
-  <p><strong>Catatan:</strong> Fokus subbab pada pengaruh pengerjaan dingin (cold work) dan fasa sigma dalam lingkup korosi antarbutir dan <em>stress corrosion cracking</em>.</p>
+  <p><strong>Catatan:</strong> Uraian teknis, parameter, dan batas penerapan untuk <em>Pengaruh pengerjaan dingin (cold work) dan fasa sigma</em>.</p>
   <p><strong>Brief:</strong></p>
   <h4>Tujuan</h4><p>Menjelaskan bagaimana regangan plastis dingin mempercepat laju sensitasi dan memunculkan risiko fasa rapuh tambahan.</p>
   <h4>Poin bahasan</h4><p>Peningkatan kerapatan dislokasi akibat <em>cold work</em> (penekukan/penggulungan dingin) menciptakan jalur difusi tambahan yang menggeser kurva TTS ke kiri; pembentukan fasa sigma ($\sigma$) kaya Cr/Mo pada paparan panjang $600\text{–}900^\circ\text{C}$ terutama pada 316/duplex.</p>
   <h4>Definisi &amp; notasi</h4><p>Persentase reduksi ketebalan dingin ($\%\text{CW}$); penurunan keuletan impak akibat fasa $\sigma$.</p>
   <h4>Rumus &amp; prosedur</h4><p>Waspadai zona lengkungan dingin pipa yang juga mengalami panas pengoperasian $500\text{–}700^\circ\text{C}$ karena lebih cepat tersensitasi dibanding pelat datar ter-<em>anneal</em>.</p>
   <h4>Contoh &amp; latihan</h4><p>Bahkan pada baja tahan karat rendah karbon 304L ($0{,}028\%$ C), adanya pengerjaan dingin sebelumnya mempercepat nukleasi karbida batas butir sehingga lebih mudah tersensitasi dibanding spesimen tanpa pengerjaan dingin. Latihan: sebutkan mengapa baja tahan karat seri 316 lebih rentan terhadap fasa sigma dibanding 304 (adanya unsur molibdenum).</p>
-  <h4>Batas Cakupan</h4><p>Pembahasan detail fasa intermetalik baja tahan karat dupleks berada di Buku 19. Sumber: Fontana (1986), Corrosion Engineering; ASTM A262-15 (2015).</p>
+  <h4>Batas Cakupan</h4><p>Pembahasan detail fasa intermetalik baja tahan karat dupleks berada di Buku 19. Sumber: Fontana (1986), Corrosion Engineering; Jones (1996), Principles and Prevention of Corrosion; U.S. NRC (1983).</p>
   <h4>Keterkaitan</h4><p>Menutup Bab 3 dan mengantar pembaca ke dampak langsung pada sambungan las di Bab 4.</p>
   <h4>Kesalahan umum</h4><p>Menganggap baja tahan karat rendah karbon (L-grade) benar-benar kebal sensitasi dalam segala kondisi regangan dan paparan panas panjang.</p>
   </details>
@@ -245,7 +245,7 @@
 
   <details>
   <summary><h3>A. Mekanisme weld decay pada baja tahan karat tak terstabilisasi</h3></summary>
-  <p><strong>Catatan:</strong> Fokus subbab pada mekanisme weld decay pada baja tahan karat tak terstabilisasi dalam lingkup korosi antarbutir dan <em>stress corrosion cracking</em>.</p>
+  <p><strong>Catatan:</strong> Uraian teknis, parameter, dan batas penerapan untuk <em>Mekanisme weld decay pada baja tahan karat tak terstabilisasi</em>.</p>
   <p><strong>Brief:</strong></p>
   <h4>Tujuan</h4><p>Menjelaskan mengapa korosi justru menyerang pita sempit sejajar lasan pada jarak beberapa milimeter dari garis fusi, bukan di logam lasnya sendiri.</p>
   <h4>Poin bahasan</h4><p>Distribusi suhu puncak HAZ selama pengelasan: logam las cair ($>1.400^\circ\text{C}$), zona dekat garis fusi ($>1.050^\circ\text{C}$, karbida larut), pita jarak $2\text{–}10\,\text{mm}$ yang tertahan cukup lama di rentang $450\text{–}850^\circ\text{C}$ (<em>sensitized band</em>), dan logam dasar dingin.</p>
@@ -258,7 +258,7 @@
   </details>
   <details>
   <summary><h3>B. Knife-line attack (KLA) pada baja terstabilisasi (321 dan 347)</h3></summary>
-  <p><strong>Catatan:</strong> Fokus subbab pada knife-line attack (kla) pada baja terstabilisasi (321 dan 347) dalam lingkup korosi antarbutir dan <em>stress corrosion cracking</em>.</p>
+  <p><strong>Catatan:</strong> Uraian teknis, parameter, dan batas penerapan untuk <em>Knife-line attack (KLA) pada baja terstabilisasi (321 dan 347)</em>.</p>
   <p><strong>Brief:</strong></p>
   <h4>Tujuan</h4><p>Memahami mengapa baja tahan karat terstabilisasi Ti/Nb (321/347) masih dapat terserang korosi garis sangat tipis tepat menempel di garis fusi lasan.</p>
   <h4>Poin bahasan</h4><p>Pada suhu ekstrem tepat di samping kolam las cair ($>1.250^\circ\text{C}$), karbida penstabil TiC atau NbC ikut larut kembali; bila pendinginan selanjutnya lambat atau diikuti pemanasan ulang $450\text{–}850^\circ\text{C}$, karbon bebas memilih membentuk $\text{Cr}_{23}\text{C}_6$ karena Cr jauh lebih banyak dari Ti/Nb.</p>
@@ -271,7 +271,7 @@
   </details>
   <details>
   <summary><h3>C. Low Temperature Sensitization (LTS) dalam operasi puluhan tahun</h3></summary>
-  <p><strong>Catatan:</strong> Fokus subbab pada low temperature sensitization (lts) dalam operasi puluhan tahun dalam lingkup korosi antarbutir dan <em>stress corrosion cracking</em>.</p>
+  <p><strong>Catatan:</strong> Uraian teknis, parameter, dan batas penerapan untuk <em>Low Temperature Sensitization (LTS) dalam operasi puluhan tahun</em>.</p>
   <p><strong>Brief:</strong></p>
   <h4>Tujuan</h4><p>Menjelaskan bagaimana inti karbida mikroskopis dari proses las dapat terus tumbuh perlahan pada suhu operasi relatif rendah ($300\text{–}450^\circ\text{C}$).</p>
   <h4>Poin bahasan</h4><p>Dua tahap LTS: (1) nukleasi awal bibit karbida selama pemanasan singkat pengelasan; (2) pertumbuhan lambat karbida selama ribuan jam (bertahun-tahun) di suhu operasi $300\text{–}450^\circ\text{C}$ yang sebelumnya dianggap terlalu dingin untuk sensitasi.</p>
@@ -284,7 +284,7 @@
   </details>
   <details>
   <summary><h3>D. Pengaruh kecepatan pendinginan lasan terhadap sensitasi</h3></summary>
-  <p><strong>Catatan:</strong> Fokus subbab pada pengaruh kecepatan pendinginan lasan terhadap sensitasi dalam lingkup korosi antarbutir dan <em>stress corrosion cracking</em>.</p>
+  <p><strong>Catatan:</strong> Uraian teknis, parameter, dan batas penerapan untuk <em>Pengaruh kecepatan pendinginan lasan terhadap sensitasi</em>.</p>
   <p><strong>Brief:</strong></p>
   <h4>Tujuan</h4><p>Memahami peran laju pendinginan ($^\circ\text{C/s}$) melewati zona $850\text{–}450^\circ\text{C}$ dalam mencegah atau memicu pembentukan karbida.</p>
   <h4>Poin bahasan</h4><p>Semakin tebal pelat dan semakin besar masukan panas pengelasan, semakin lambat laju pendinginan sehingga semakin lama logam tertahan di zona sensitasi; perbandingan ketahanan pendinginan lambat antara 304/316 standar vs 304L/316L.</p>
@@ -297,7 +297,7 @@
   </details>
   <details>
   <summary><h3>E. Ringkasan tanda bahaya kegagalan antarbutir pada sambungan</h3></summary>
-  <p><strong>Catatan:</strong> Fokus subbab pada ringkasan tanda bahaya kegagalan antarbutir pada sambungan dalam lingkup korosi antarbutir dan <em>stress corrosion cracking</em>.</p>
+  <p><strong>Catatan:</strong> Uraian teknis, parameter, dan batas penerapan untuk <em>Ringkasan tanda bahaya kegagalan antarbutir pada sambungan</em>.</p>
   <p><strong>Brief:</strong></p>
   <h4>Tujuan</h4><p>Mengenali ciri visual dan mikroskopis kegagalan akibat korosi antarbutir agar tidak keliru didiagnosis sebagai retak mekanis biasa.</p>
   <h4>Poin bahasan</h4><p>Penampakan visual 'gula pasir' (<em>sugary appearance</em>) di mana butir logam rontok lepas; hilangnya kilau logam di pita sejajar lasan; suara tidak nyaring (meredam) saat diketuk pada komponen yang terkorosi parah.</p>
@@ -318,7 +318,7 @@
 
   <details>
   <summary><h3>A. Penggunaan baja tahan karat rendah karbon (grade L)</h3></summary>
-  <p><strong>Catatan:</strong> Fokus subbab pada penggunaan baja tahan karat rendah karbon (grade l) dalam lingkup korosi antarbutir dan <em>stress corrosion cracking</em>.</p>
+  <p><strong>Catatan:</strong> Uraian teknis, parameter, dan batas penerapan untuk <em>Penggunaan baja tahan karat rendah karbon (grade L)</em>.</p>
   <p><strong>Brief:</strong></p>
   <h4>Tujuan</h4><p>Menjelaskan bagaimana pembatasan karbon $\le 0{,}03\%$ berat mencegah pengikatan kromium secara berbahaya selama siklus las normal.</p>
   <h4>Poin bahasan</h4><p>Perbandingan 304 vs 304L dan 316 vs 316L; pengurangan karbon tersedia menekan jumlah $\text{Cr}_{23}\text{C}_6$ sehingga kadar Cr lokal tetap di atas $12\%$; sedikit penurunan kekuatan luluh pada <em>grade L</em> (dapat dikompensasi penambahan nitrogen pada <em>grade LN</em>).</p>
@@ -331,7 +331,7 @@
   </details>
   <details>
   <summary><h3>B. Stabilisasi dengan titanium (321) dan niobium (347)</h3></summary>
-  <p><strong>Catatan:</strong> Fokus subbab pada stabilisasi dengan titanium (321) dan niobium (347) dalam lingkup korosi antarbutir dan <em>stress corrosion cracking</em>.</p>
+  <p><strong>Catatan:</strong> Uraian teknis, parameter, dan batas penerapan untuk <em>Stabilisasi dengan titanium (321) dan niobium (347)</em>.</p>
   <p><strong>Brief:</strong></p>
   <h4>Tujuan</h4><p>Memahami cara kerja unsur penstabil kuat yang mengikat karbon lebih dulu dibandingkan kromium.</p>
   <h4>Poin bahasan</h4><p>Pembentukan karbida TiC (pada AISI 321) dan NbC (pada AISI 347) yang secara termodinamika lebih stabil dari $\text{Cr}_{23}\text{C}_6$; rasio minimum penambahan unsur penstabil terhadap kadar karbon.</p>
@@ -344,7 +344,7 @@
   </details>
   <details>
   <summary><h3>C. Solution annealing dan pendinginan cepat (water quench)</h3></summary>
-  <p><strong>Catatan:</strong> Fokus subbab pada solution annealing dan pendinginan cepat (water quench) dalam lingkup korosi antarbutir dan <em>stress corrosion cracking</em>.</p>
+  <p><strong>Catatan:</strong> Uraian teknis, parameter, dan batas penerapan untuk <em>Solution annealing dan pendinginan cepat (water quench)</em>.</p>
   <p><strong>Brief:</strong></p>
   <h4>Tujuan</h4><p>Menjelaskan prosedur perlakuan panas pemulihan yang melarutkan kembali seluruh karbida batas butir menjadi larutan padat merata.</p>
   <h4>Poin bahasan</h4><p>Pemanasan di atas kurva kelarutan karbida ($1.010\text{–}1.120^\circ\text{C}$ untuk seri 300), waktu tahan merata sesuai ketebalan pelat, diikuti pendinginan cepat (<em>water quench</em>) agar melintasi zona $850\text{–}450^\circ\text{C}$ tanpa sempat mengendapkan karbida baru.</p>
@@ -357,7 +357,7 @@
   </details>
   <details>
   <summary><h3>D. Perlakuan panas stabilisasi (stabilizing anneal)</h3></summary>
-  <p><strong>Catatan:</strong> Fokus subbab pada perlakuan panas stabilisasi (stabilizing anneal) dalam lingkup korosi antarbutir dan <em>stress corrosion cracking</em>.</p>
+  <p><strong>Catatan:</strong> Uraian teknis, parameter, dan batas penerapan untuk <em>Perlakuan panas stabilisasi (stabilizing anneal)</em>.</p>
   <p><strong>Brief:</strong></p>
   <h4>Tujuan</h4><p>Memahami perlakuan panas menengah ($850\text{–}900^\circ\text{C}$) khusus bagi baja terstabilisasi Ti/Nb sebelum dipakai pada lingkungan sangat agresif.</p>
   <h4>Poin bahasan</h4><p>Tujuan memaksimalkan ikatan seluruh karbon bebas ke dalam bentuk TiC/NbC di suhu di mana $\text{Cr}_{23}\text{C}_6$ tidak stabil terbentuk; mencegah <em>knife-line attack</em> pada 321/347.</p>
@@ -370,7 +370,7 @@
   </details>
   <details>
   <summary><h3>E. Matriks pemilihan strategi pencegahan IGC</h3></summary>
-  <p><strong>Catatan:</strong> Fokus subbab pada matriks pemilihan strategi pencegahan igc dalam lingkup korosi antarbutir dan <em>stress corrosion cracking</em>.</p>
+  <p><strong>Catatan:</strong> Uraian teknis, parameter, dan batas penerapan untuk <em>Matriks pemilihan strategi pencegahan IGC</em>.</p>
   <p><strong>Brief:</strong></p>
   <h4>Tujuan</h4><p>Menyusun panduan cepat memilih antara <em>grade L</em>, stabilisasi Ti/Nb, atau <em>solution annealing</em> sesuai suhu operasi dan ukuran struktur.</p>
   <h4>Poin bahasan</h4><p>Untuk suhu operasi $<400^\circ\text{C}$ dengan pengelasan: pilih 304L/316L; untuk suhu operasi panjang $450\text{–}800^\circ\text{C}$ (penukar kalor/pipa uap): pilih 321/347; untuk komponen kecil hasil pengecoran/permesinan dari 304 standar: terapkan <em>solution annealing</em>.</p>
@@ -391,7 +391,7 @@
 
   <details>
   <summary><h3>A. ASTM A262 Practice A: uji etsa asam oksalat (screening)</h3></summary>
-  <p><strong>Catatan:</strong> Fokus subbab pada astm a262 practice a: uji etsa asam oksalat (screening) dalam lingkup korosi antarbutir dan <em>stress corrosion cracking</em>.</p>
+  <p><strong>Catatan:</strong> Uraian teknis, parameter, dan batas penerapan untuk <em>ASTM A262 Practice A: uji etsa asam oksalat (screening)</em>.</p>
   <p><strong>Brief:</strong></p>
   <h4>Tujuan</h4><p>Memahami cara kerja uji penyaringan cepat berbasis struktur mikro (<em>step</em>, <em>dual</em>, atau <em>ditch</em>) sebelum memutuskan perlu tidaknya uji imersi panas.</p>
   <h4>Poin bahasan</h4><p>Elektrolisa spesimen dalam larutan $10\%$ asam oksalat selama $1{,}5\,\text{menit}$ ($1\,\text{A/cm}^2$); pengamatan mikroskop optik ($200\text{–}500\times$); klasifikasi tiga struktur: <em>step</em> (bebas karbida/lulus), <em>dual</em> (sebagian parit), dan <em>ditch</em> (batas butir terkikis mengelilingi seluruh butir/wajib uji lanjut).</p>
@@ -404,7 +404,7 @@
   </details>
   <details>
   <summary><h3>B. ASTM A262 Practice E: uji Strauss (H2SO4 + CuSO4 mendidih)</h3></summary>
-  <p><strong>Catatan:</strong> Fokus subbab pada astm a262 practice e: uji strauss (h2so4 + cuso4 mendidih) dalam lingkup korosi antarbutir dan <em>stress corrosion cracking</em>.</p>
+  <p><strong>Catatan:</strong> Uraian teknis, parameter, dan batas penerapan untuk <em>ASTM A262 Practice E: uji Strauss (H2SO4 + CuSO4 mendidih)</em>.</p>
   <p><strong>Brief:</strong></p>
   <h4>Tujuan</h4><p>Menjelaskan uji paling umum di industri untuk mendeteksi zona miskin kromium ($<12\%$ Cr) secara langsung dengan pembengkokan sampel pasca-uji.</p>
   <h4>Poin bahasan</h4><p>Perendaman spesimen dalam larutan mendidih $16\%$ H$_2$SO$_4$ + CuSO$_4$ bersentuhan dengan tembaga logam (biasanya $15\text{–}24\,\text{jam}$); uji tekuk (<em>bend test</em> $180^\circ$) untuk memeriksa munculnya retak antarbutir di permukaan luar.</p>
@@ -417,7 +417,7 @@
   </details>
   <details>
   <summary><h3>C. ASTM A262 Practice C: uji Huey (asam nitrat 65% mendidih)</h3></summary>
-  <p><strong>Catatan:</strong> Fokus subbab pada astm a262 practice c: uji huey (asam nitrat 65% mendidih) dalam lingkup korosi antarbutir dan <em>stress corrosion cracking</em>.</p>
+  <p><strong>Catatan:</strong> Uraian teknis, parameter, dan batas penerapan untuk <em>ASTM A262 Practice C: uji Huey (asam nitrat 65% mendidih)</em>.</p>
   <p><strong>Brief:</strong></p>
   <h4>Tujuan</h4><p>Memahami uji korosi antarbutir paling berat yang mengukur kehilangan berat per satuan luas setelah lima periode pendidihan.</p>
   <h4>Poin bahasan</h4><p>Lima periode perendaman masing-masing $48\,\text{jam}$ (total $240\,\text{jam}$) dalam $65\%$ berat HNO$_3$ mendidih; peka terhadap deplesi Cr, karbida kromium, maupun fasa intermetalik sigma ($\sigma$); pelaporan laju korosi dalam mm/bulan atau mm/tahun.</p>
@@ -430,7 +430,7 @@
   </details>
   <details>
   <summary><h3>D. Metode elektrokimia DL-EPR (Double Loop EPR)</h3></summary>
-  <p><strong>Catatan:</strong> Fokus subbab pada metode elektrokimia dl-epr (double loop epr) dalam lingkup korosi antarbutir dan <em>stress corrosion cracking</em>.</p>
+  <p><strong>Catatan:</strong> Uraian teknis, parameter, dan batas penerapan untuk <em>Metode elektrokimia DL-EPR (Double Loop EPR)</em>.</p>
   <p><strong>Brief:</strong></p>
   <h4>Tujuan</h4><p>Menjelaskan pengujian kuantitatif dan hampir tak merusak (<em>non-destructive</em> di lapangan) untuk mengukur Derajat Sensitasi (DOS).</p>
   <h4>Poin bahasan</h4><p>Pemindaian potensial maju (<em>activation peak</em>, $I_a$) lalu pemindaian balik (<em>reactivation peak</em>, $I_r$) dalam larutan asam sulfat + KSCN; rasio $I_r / I_a$ menghasilkan nilai kuantitatif DOS ($0\text{–}100\%$).</p>
@@ -443,7 +443,7 @@
   </details>
   <details>
   <summary><h3>E. Ringkasan pemilihan metode uji IGC yang tepat</h3></summary>
-  <p><strong>Catatan:</strong> Fokus subbab pada ringkasan pemilihan metode uji igc yang tepat dalam lingkup korosi antarbutir dan <em>stress corrosion cracking</em>.</p>
+  <p><strong>Catatan:</strong> Uraian teknis, parameter, dan batas penerapan untuk <em>Ringkasan pemilihan metode uji IGC yang tepat</em>.</p>
   <p><strong>Brief:</strong></p>
   <h4>Tujuan</h4><p>Menyusun tabel perbandingan keempat uji (Practice A, E, C, dan DL-EPR) berdasarkan kecepatan, tingkat destruktif, dan kepekaan fasa.</p>
   <h4>Poin bahasan</h4><p>Practice A (cepat, penyaring, destruktif mikro); Practice E (standar pabrik/fabrikasi, $24\,\text{jam}$); Practice C (paling berat, $240\,\text{jam}$, peka fasa $\sigma$); DL-EPR (kuantitatif, cepat, bisa portabel di lapangan).</p>
@@ -464,7 +464,7 @@
 
   <details>
   <summary><h3>A. Segitiga tiga syarat wajib SCC</h3></summary>
-  <p><strong>Catatan:</strong> Fokus subbab pada segitiga tiga syarat wajib scc dalam lingkup korosi antarbutir dan <em>stress corrosion cracking</em>.</p>
+  <p><strong>Catatan:</strong> Uraian teknis, parameter, dan batas penerapan untuk <em>Segitiga tiga syarat wajib SCC</em>.</p>
   <p><strong>Brief:</strong></p>
   <h4>Tujuan</h4><p>Memahami bahwa menghilangkan satu saja dari tiga sudut segitiga SCC sudah cukup secara teoritis untuk menghentikan retak.</p>
   <h4>Poin bahasan</h4><p>Tiga syarat: (1) <strong>tegangan tarik</strong> (beban kerja atau tegangan sisa fabrikasi); (2) <strong>lingkungan korosif spesifik</strong> (mis. Cl$^-$ untuk SS, NH$_3$ untuk kuningan, OH$^-$ untuk baja karbon); (3) <strong>material rentan</strong> (komposisi paduan, struktur mikro, kekerasan).</p>
@@ -477,7 +477,7 @@
   </details>
   <details>
   <summary><h3>B. Mengapa lingkungan SCC bersifat sangat spesifik</h3></summary>
-  <p><strong>Catatan:</strong> Fokus subbab pada mengapa lingkungan scc bersifat sangat spesifik dalam lingkup korosi antarbutir dan <em>stress corrosion cracking</em>.</p>
+  <p><strong>Catatan:</strong> Uraian teknis, parameter, dan batas penerapan untuk <em>Mengapa lingkungan SCC bersifat sangat spesifik</em>.</p>
   <p><strong>Brief:</strong></p>
   <h4>Tujuan</h4><p>Menjelaskan tabel klasik pasangan material-lingkungan penyebab SCC yang tidak saling tertukar secara acak.</p>
   <h4>Poin bahasan</h4><p>Contoh klasik: baja tahan karat austenitik + klorida/kaustik panas; kuningan (Cu-Zn) + amonia/amina; baja karbon + kaustik/nitrat/karbonat; paduan aluminium + klorida/air laut; titanium + metanol/asam nitrat berasap merah.</p>
@@ -490,7 +490,7 @@
   </details>
   <details>
   <summary><h3>C. Mekanisme propagasi retak: anodic dissolution vs film rupture</h3></summary>
-  <p><strong>Catatan:</strong> Fokus subbab pada mekanisme propagasi retak: anodic dissolution vs film rupture dalam lingkup korosi antarbutir dan <em>stress corrosion cracking</em>.</p>
+  <p><strong>Catatan:</strong> Uraian teknis, parameter, dan batas penerapan untuk <em>Mekanisme propagasi retak: anodic dissolution vs film rupture</em>.</p>
   <p><strong>Brief:</strong></p>
   <h4>Tujuan</h4><p>Menjelaskan secara fisik bagaimana ujung retak tajam dapat terus membelah logam di bawah tegangan konstan.</p>
   <h4>Poin bahasan</h4><p>Model <em>slip-step dissolution / film rupture</em>: tegangan tarik lokal merobek lapisan pasif di ujung retak melalui pergerakan dislokasi; logam telanjang yang terbuka langsung larut anodik sangat cepat; sebelum sempat pulih (<em>repassivation</em>) sempurna, tegangan kembali merobeknya secara berulang.</p>
@@ -503,7 +503,7 @@
   </details>
   <details>
   <summary><h3>D. Perbedaan SCC dengan corrosion fatigue</h3></summary>
-  <p><strong>Catatan:</strong> Fokus subbab pada perbedaan scc dengan corrosion fatigue dalam lingkup korosi antarbutir dan <em>stress corrosion cracking</em>.</p>
+  <p><strong>Catatan:</strong> Uraian teknis, parameter, dan batas penerapan untuk <em>Perbedaan SCC dengan corrosion fatigue</em>.</p>
   <p><strong>Brief:</strong></p>
   <h4>Tujuan</h4><p>Membedakan retak korosi akibat tegangan statis konstan (SCC) dari retak akibat beban siklik berulang (<em>corrosion fatigue</em>).</p>
   <h4>Poin bahasan</h4><p>SCC: dipicu tegangan tarik <strong>statis</strong> (konstan atau sisa), sangat spesifik lingkungan, bercabang banyak; <em>Corrosion fatigue</em>: dipicu tegangan <strong>siklik</strong> berulang, terjadi di hampir semua lingkungan korosif tanpa pasangan spesifik, jalur retak umumnya lurus tidak bercabang dengan tanda pantai (<em>beach marks</em>).</p>
@@ -516,7 +516,7 @@
   </details>
   <details>
   <summary><h3>E. Periode inkubasi dan kesulitan deteksi dini</h3></summary>
-  <p><strong>Catatan:</strong> Fokus subbab pada periode inkubasi dan kesulitan deteksi dini dalam lingkup korosi antarbutir dan <em>stress corrosion cracking</em>.</p>
+  <p><strong>Catatan:</strong> Uraian teknis, parameter, dan batas penerapan untuk <em>Periode inkubasi dan kesulitan deteksi dini</em>.</p>
   <p><strong>Brief:</strong></p>
   <h4>Tujuan</h4><p>Memahami mengapa komponen dapat terlihat utuh bertahun-tahun sebelum akhirnya retak mendadak dalam waktu singkat.</p>
   <h4>Poin bahasan</h4><p>Tiga tahap umur komponen akibat SCC: (1) periode inisiasi/inkubasi (bisa bulan hingga bertahun-tahun, sering dimulai dari dasar <em>pit</em> korosi); (2) pertumbuhan retak stabil ($da/dt$); (3) patah akhir getas cepat.</p>
@@ -537,7 +537,7 @@
 
   <details>
   <summary><h3>A. Retak transgranular (TGSCC): menembus butir kristal</h3></summary>
-  <p><strong>Catatan:</strong> Fokus subbab pada retak transgranular (tgscc): menembus butir kristal dalam lingkup korosi antarbutir dan <em>stress corrosion cracking</em>.</p>
+  <p><strong>Catatan:</strong> Uraian teknis, parameter, dan batas penerapan untuk <em>Retak transgranular (TGSCC): menembus butir kristal</em>.</p>
   <p><strong>Brief:</strong></p>
   <h4>Tujuan</h4><p>Mengenali ciri khas retak yang membelah lurus atau bercabang menembus bagian dalam butir logam.</p>
   <h4>Poin bahasan</h4><p>Umum terjadi pada baja tahan karat austenitik di lingkungan klorida panas (terutama kondisi <em>solution annealed</em> bebas sensitasi); arah retak dipengaruhi oleh bidang kristalografi dan jalur <em>slip</em> dislokasi.</p>
@@ -550,7 +550,7 @@
   </details>
   <details>
   <summary><h3>B. Retak intergranular (IGSCC): menyusuri batas butir</h3></summary>
-  <p><strong>Catatan:</strong> Fokus subbab pada retak intergranular (igscc): menyusuri batas butir dalam lingkup korosi antarbutir dan <em>stress corrosion cracking</em>.</p>
+  <p><strong>Catatan:</strong> Uraian teknis, parameter, dan batas penerapan untuk <em>Retak intergranular (IGSCC): menyusuri batas butir</em>.</p>
   <p><strong>Brief:</strong></p>
   <h4>Tujuan</h4><p>Mengenali pola retak yang secara selektif merambat mengikuti batas butir akibat sensitasi atau segregasi pengotor.</p>
   <h4>Poin bahasan</h4><p>Contoh khas: baja tahan karat tersensitasi dalam air beroksigen suhu tinggi atau asam politionat; baja karbon dalam larutan kaustik panas atau karbonat (<em>high-pH SCC</em>); kuningan dalam larutan amonia tertentu.</p>
@@ -563,7 +563,7 @@
   </details>
   <details>
   <summary><h3>C. Pola percabangan retak (crack branching)</h3></summary>
-  <p><strong>Catatan:</strong> Fokus subbab pada pola percabangan retak (crack branching) dalam lingkup korosi antarbutir dan <em>stress corrosion cracking</em>.</p>
+  <p><strong>Catatan:</strong> Uraian teknis, parameter, dan batas penerapan untuk <em>Pola percabangan retak (crack branching)</em>.</p>
   <p><strong>Brief:</strong></p>
   <h4>Tujuan</h4><p>Menjelaskan mengapa percabangan majemuk menjadi salah satu sidik jari visual terkuat dari SCC.</p>
   <h4>Poin bahasan</h4><p>Energi pelepasan regangan di ujung retak dan heterogenitas mikro mendorong satu retak utama bercabang menjadi banyak retak sekunder halus; kontras dengan retak lelah (<em>fatigue</em>) yang umumnya tunggal dan lurus.</p>
@@ -576,7 +576,7 @@
   </details>
   <details>
   <summary><h3>D. Mode campuran (mixed-mode TGSCC + IGSCC)</h3></summary>
-  <p><strong>Catatan:</strong> Fokus subbab pada mode campuran (mixed-mode tgscc + igscc) dalam lingkup korosi antarbutir dan <em>stress corrosion cracking</em>.</p>
+  <p><strong>Catatan:</strong> Uraian teknis, parameter, dan batas penerapan untuk <em>Mode campuran (mixed-mode TGSCC + IGSCC)</em>.</p>
   <p><strong>Brief:</strong></p>
   <h4>Tujuan</h4><p>Memahami bahwa satu spesimen kegagalan dapat memperlihatkan peralihan dari mode transgranular ke intergranular seiring perubahan kondisi lokal.</p>
   <h4>Poin bahasan</h4><p>Peralihan akibat perubahan pH di ujung retak, intensitas tegangan ($K_I$), atau gradien sensitasi di sekitar zona terpengaruh panas (HAZ).</p>
@@ -589,7 +589,7 @@
   </details>
   <details>
   <summary><h3>E. Ringkasan tanda orientasi retak terhadap arah tegangan tarik</h3></summary>
-  <p><strong>Catatan:</strong> Fokus subbab pada ringkasan tanda orientasi retak terhadap arah tegangan tarik dalam lingkup korosi antarbutir dan <em>stress corrosion cracking</em>.</p>
+  <p><strong>Catatan:</strong> Uraian teknis, parameter, dan batas penerapan untuk <em>Ringkasan tanda orientasi retak terhadap arah tegangan tarik</em>.</p>
   <p><strong>Brief:</strong></p>
   <h4>Tujuan</h4><p>Menggunakan hukum dasar arah perambatan retak (tegak lurus terhadap tegangan tarik utama) untuk melacak sumber tegangan penyebab kegagalan.</p>
   <h4>Poin bahasan</h4><p>Tegangan melingkar pipa (<em>hoop stress</em>) memicu retak <strong>longitudinal/aksial</strong>; tegangan aksial/tekuk memicu retak <strong>melingkar (circumferential)</strong>; tegangan sisa las sering memicu retak sejajar maupun melintang lasan.</p>
@@ -610,7 +610,7 @@
 
   <details>
   <summary><h3>A. Sumber tegangan tarik: kerja (applied) versus sisa (residual)</h3></summary>
-  <p><strong>Catatan:</strong> Fokus subbab pada sumber tegangan tarik: kerja (applied) versus sisa (residual) dalam lingkup korosi antarbutir dan <em>stress corrosion cracking</em>.</p>
+  <p><strong>Catatan:</strong> Uraian teknis, parameter, dan batas penerapan untuk <em>Sumber tegangan tarik: kerja (applied) versus sisa (residual)</em>.</p>
   <p><strong>Brief:</strong></p>
   <h4>Tujuan</h4><p>Menjelaskan mengapa banyak komponen retak SCC bahkan saat tidak sedang memikul beban kerja eksternal besar.</p>
   <h4>Poin bahasan</h4><p>Tegangan kerja (tekanan dalam fluida, berat sendiri, beban angin, ekspansi termal); tegangan sisa fabrikasi (pembentukan dingin/<em>bending/rolling</em>, pengelasan, penggerindaan kasar, pemotongan mekanis) yang nilainya bisa mendekati tegangan luluh ($\sigma_y$).</p>
@@ -623,7 +623,7 @@
   </details>
   <details>
   <summary><h3>B. Tegangan ambang (threshold stress) dan pengaruh beban</h3></summary>
-  <p><strong>Catatan:</strong> Fokus subbab pada tegangan ambang (threshold stress) dan pengaruh beban dalam lingkup korosi antarbutir dan <em>stress corrosion cracking</em>.</p>
+  <p><strong>Catatan:</strong> Uraian teknis, parameter, dan batas penerapan untuk <em>Tegangan ambang (threshold stress) dan pengaruh beban</em>.</p>
   <p><strong>Brief:</strong></p>
   <h4>Tujuan</h4><p>Memahami bahwa di bawah suatu tegangan tarik minimum tertentu, waktu gagal SCC memanjang sangat drastis.</p>
   <h4>Poin bahasan</h4><p>Kurva tegangan tarik terhadap waktu gagal (<em>stress vs time-to-failure</em>): bentuk kurva menurun dari kekuatan tarik puncak hingga mendatar pada tegangan ambang ($\sigma_{\text{th}}$); pada banyak sistem SS-klorida panas, $\sigma_{\text{th}}$ sangat rendah ($<10\text{–}30\%$ tegangan luluh).</p>
@@ -636,7 +636,7 @@
   </details>
   <details>
   <summary><h3>C. Faktor intensitas tegangan (K_I) dan ambang K_ISCC</h3></summary>
-  <p><strong>Catatan:</strong> Fokus subbab pada faktor intensitas tegangan (k_i) dan ambang k_iscc dalam lingkup korosi antarbutir dan <em>stress corrosion cracking</em>.</p>
+  <p><strong>Catatan:</strong> Uraian teknis, parameter, dan batas penerapan untuk <em>Faktor intensitas tegangan (K_I) dan ambang K_ISCC</em>.</p>
   <p><strong>Brief:</strong></p>
   <h4>Tujuan</h4><p>Menggunakan mekanika retak linear-elastis untuk menilai apakah suatu cacat/retak awal akan tumbuh akibat lingkungan korosif.</p>
   <h4>Poin bahasan</h4><p>Definisi $K_I = Y \sigma \sqrt{\pi a}$; definisi $K_{ISCC}$ (batas bawah $K_I$ di bawah mana retak SCC tidak tumbuh di lingkungan spesifik tersebut); perbandingan $K_{ISCC}$ yang jauh lebih kecil dari ketangguhan retak udara kering ($K_{IC}$).</p>
@@ -649,7 +649,7 @@
   </details>
   <details>
   <summary><h3>D. Tiga tahap kurva da/dt versus K_I</h3></summary>
-  <p><strong>Catatan:</strong> Fokus subbab pada tiga tahap kurva da/dt versus k_i dalam lingkup korosi antarbutir dan <em>stress corrosion cracking</em>.</p>
+  <p><strong>Catatan:</strong> Uraian teknis, parameter, dan batas penerapan untuk <em>Tiga tahap kurva da/dt versus K_I</em>.</p>
   <p><strong>Brief:</strong></p>
   <h4>Tujuan</h4><p>Membaca kurva kinetika perambatan retak SCC untuk memperkirakan sisa umur komponen (<em>remaining life</em>).</p>
   <h4>Poin bahasan</h4><p>Tahap I ($K_I$ sedikit di atas $K_{ISCC}$, laju naik tajam terhadap $K_I$); Tahap II (dataran/<em>plateau</em> di mana $da/dt$ hampir konstan karena dikontrol laju reaksi kimia/difusi di ujung retak); Tahap III ($K_I \to K_{IC}$, kegagalan cepat mekanis).</p>
@@ -662,13 +662,13 @@
   </details>
   <details>
   <summary><h3>E. Penghilangan tegangan sisa dan tegangan tekan permukaan</h3></summary>
-  <p><strong>Catatan:</strong> Fokus subbab pada penghilangan tegangan sisa dan tegangan tekan permukaan dalam lingkup korosi antarbutir dan <em>stress corrosion cracking</em>.</p>
+  <p><strong>Catatan:</strong> Uraian teknis, parameter, dan batas penerapan untuk <em>Penghilangan tegangan sisa dan tegangan tekan permukaan</em>.</p>
   <p><strong>Brief:</strong></p>
   <h4>Tujuan</h4><p>Menjelaskan metode mekanis dan termal untuk memutus sudut tegangan tarik pada segitiga SCC.</p>
   <h4>Poin bahasan</h4><p><em>Stress relief annealing</em> (memanaskan komponen untuk merelaksasi tegangan sisa tarik tanpa merusak struktur); <em>shot peening</em> atau <em>laser shock peening</em> (menciptakan lapisan tegangan sisa <strong>tekan</strong> tipis di permukaan luar agar retak sulit berawal).</p>
   <h4>Definisi &amp; notasi</h4><p>Tegangan permukaan kompresif ($\sigma_{\text{surf}} < 0$).</p>
   <h4>Rumus &amp; prosedur</h4><p>Pilih metode sesuai jenis paduan: pada baja karbon gunakan <em>PWHT/stress relief</em> ($600\text{–}650^\circ\text{C}$); pada baja 304 standar hindari $650^\circ\text{C}$ karena memicu sensitasi (gunakan <em>shot peening</em> atau <em>solution anneal</em>).</p>
-  <h4>Contoh &amp; latihan</h4><p>Memanaskan baja tahan karat 304 standar pada suhu $620^\circ\text{C}$ untuk menghilangkan tegangan sisa justru merupakan kesalahan fatal karena suhu tersebut berada tepat di tengah zona sensitasi ($450\text{–}850^\circ\text{C}$)! Alternatif yang aman adalah menggunakan <em>shot peening</em> guna menghasilkan tegangan tekan di permukaan. Latihan: mengapa lapisan tegangan tekan permukaan efektif menahan inisiasi SCC?</p>
+  <h4>Contoh &amp; latihan</h4><p>Pada poros atau leher las baja tahan karat yang rawan inisiasi retak permukaan, perlakuan <em>shot peening</em> terukur menghasilkan lapisan tegangan sisa tekan sedalam $0{,}2\text{–}0{,}5\,\text{mm}$ sehingga mampu menahan pertumbuhan retak awal. Untuk rincian perlakuan panas penghilangan tegangan (PWHT $595\text{–}650^\circ\text{C}$) khusus baja karbon versus risikonya pada baja tahan karat 304, lihat Bab 12D. Latihan: mengapa lapisan tegangan tekan permukaan efektif menahan inisiasi SCC?</p>
   <h4>Batas Cakupan</h4><p>Mitigasi lengkap lintas sudut segitiga dirangkum di Bab 16. Sumber: Jones (1996), Principles and Prevention of Corrosion; Fontana (1986), Corrosion Engineering.</p>
   <h4>Keterkaitan</h4><p>Menutup Bab 9 dan mengantar masuk ke tiga studi klasik SCC di Bab 10–12.</p>
   <h4>Kesalahan umum</h4><p>Melakukan <em>stress relief</em> baja karbon ($620^\circ\text{C}$) secara membabi buta pada baja tahan karat 304 standar.</p>
@@ -683,7 +683,7 @@
 
   <details>
   <summary><h3>A. Empat faktor penentu chloride SCC pada baja tahan karat</h3></summary>
-  <p><strong>Catatan:</strong> Fokus subbab pada empat faktor penentu chloride scc pada baja tahan karat dalam lingkup korosi antarbutir dan <em>stress corrosion cracking</em>.</p>
+  <p><strong>Catatan:</strong> Uraian teknis, parameter, dan batas penerapan untuk <em>Empat faktor penentu chloride SCC pada baja tahan karat</em>.</p>
   <p><strong>Brief:</strong></p>
   <h4>Tujuan</h4><p>Mengidentifikasi parameter kimia dan termal utama yang memicu retak klorida pada baja tahan karat austenitik (304/316).</p>
   <h4>Poin bahasan</h4><p>(1) Konsentrasi ion klorida ($\text{Cl}^-$) — bahkan beberapa ppm bisa mengendap pekat saat terjadi penguapan; (2) suhu operasi (risiko naik tajam di atas $\sim 50\text{–}60^\circ\text{C}$); (3) keberadaan oksigen terlarut atau pengoksidasi; (4) pH rendah memperparah laju retak.</p>
@@ -696,7 +696,7 @@
   </details>
   <details>
   <summary><h3>B. Efek suhu kritis dan penguapan di bawah isolasi (CUI-SCC)</h3></summary>
-  <p><strong>Catatan:</strong> Fokus subbab pada efek suhu kritis dan penguapan di bawah isolasi (cui-scc) dalam lingkup korosi antarbutir dan <em>stress corrosion cracking</em>.</p>
+  <p><strong>Catatan:</strong> Uraian teknis, parameter, dan batas penerapan untuk <em>Efek suhu kritis dan penguapan di bawah isolasi (CUI-SCC)</em>.</p>
   <p><strong>Brief:</strong></p>
   <h4>Tujuan</h4><p>Menjelaskan bagaimana kelembapan luar dan garam terlarut di dalam isolasi termal memicu Cl-SCC tersembunyi.</p>
   <h4>Poin bahasan</h4><p>Air hujan/kondensasi menembus jaket aluminium isolasi pipa panas ($60\text{–}175^\circ\text{C}$), melarutkan klorida dari debu pesisir atau isolasi tua, lalu menguap di permukaan pipa 304/316 meninggalkan kerak garam pekat.</p>
@@ -709,7 +709,7 @@
   </details>
   <details>
   <summary><h3>C. Mengapa 316L tetap rentan terhadap Cl-SCC dibanding 304L</h3></summary>
-  <p><strong>Catatan:</strong> Fokus subbab pada mengapa 316l tetap rentan terhadap cl-scc dibanding 304l dalam lingkup korosi antarbutir dan <em>stress corrosion cracking</em>.</p>
+  <p><strong>Catatan:</strong> Uraian teknis, parameter, dan batas penerapan untuk <em>Mengapa 316L tetap rentan terhadap Cl-SCC dibanding 304L</em>.</p>
   <p><strong>Brief:</strong></p>
   <h4>Tujuan</h4><p>Meluruskan salah tafsir umum bahwa menaikkan kelas dari 304L ke 316L otomatis mengatasi retak klorida.</p>
   <h4>Poin bahasan</h4><p>Molibdenum ($2\text{–}3\%$) pada 316L sangat meningkatkan ketahanan terhadap <em>pitting</em> dan korosi celah, tetapi hanya sedikit menaikkan ketahanan terhadap perambatan retak Cl-SCC karena kadar nikelnya masih berada di kisaran terburuk ($8\text{–}12\%$ Ni).</p>
@@ -722,7 +722,7 @@
   </details>
   <details>
   <summary><h3>D. Alternatif paduan tahan Cl-SCC: dupleks, feritik, dan nikel tinggi</h3></summary>
-  <p><strong>Catatan:</strong> Fokus subbab pada alternatif paduan tahan cl-scc: dupleks, feritik, dan nikel tinggi dalam lingkup korosi antarbutir dan <em>stress corrosion cracking</em>.</p>
+  <p><strong>Catatan:</strong> Uraian teknis, parameter, dan batas penerapan untuk <em>Alternatif paduan tahan Cl-SCC: dupleks, feritik, dan nikel tinggi</em>.</p>
   <p><strong>Brief:</strong></p>
   <h4>Tujuan</h4><p>Membandingkan opsi penggantian material yang terbukti efektif memutus sudut kerentanan material pada segitiga Cl-SCC.</p>
   <h4>Poin bahasan</h4><p>Baja tahan karat <strong>dupleks</strong> (mis. 2205: struktur $50\%$ ferit + $50\%$ austenit, batas suhu Cl-SCC naik jauh di atas $100\text{–}150^\circ\text{C}$); baja tahan karat <strong>feritik</strong> (430/444, nyaris bebas Ni, sangat tahan Cl-SCC); <strong>paduan nikel tinggi</strong> (Alloy 825, 625, C-276) dan <strong>titanium</strong> untuk lingkungan sangat agresif.</p>
@@ -735,7 +735,7 @@
   </details>
   <details>
   <summary><h3>E. Pengujian standar cepat dengan larutan MgCl2 mendidih (ASTM G36)</h3></summary>
-  <p><strong>Catatan:</strong> Fokus subbab pada pengujian standar cepat dengan larutan mgcl2 mendidih (astm g36) dalam lingkup korosi antarbutir dan <em>stress corrosion cracking</em>.</p>
+  <p><strong>Catatan:</strong> Uraian teknis, parameter, dan batas penerapan untuk <em>Pengujian standar cepat dengan larutan MgCl2 mendidih (ASTM G36)</em>.</p>
   <p><strong>Brief:</strong></p>
   <h4>Tujuan</h4><p>Menjelaskan konsep uji laboratorium dipercepat untuk memeringkat ketahanan paduan terhadap Cl-SCC.</p>
   <h4>Poin bahasan</h4><p>Penggunaan larutan $45\%$ MgCl$_2$ mendidih pada suhu terkendali $143\text{–}155^\circ\text{C}$ menggunakan spesimen bertegangan (seperti <em>U-bend</em> ASTM G30); hasil dicatat sebagai waktu hingga muncul retak pertama atau patah.</p>
@@ -748,7 +748,7 @@
   </details>
   <details>
   <summary><h3>F. Ringkasan pengendalian Cl-SCC di lapangan</h3></summary>
-  <p><strong>Catatan:</strong> Fokus subbab pada ringkasan pengendalian cl-scc di lapangan dalam lingkup korosi antarbutir dan <em>stress corrosion cracking</em>.</p>
+  <p><strong>Catatan:</strong> Uraian teknis, parameter, dan batas penerapan untuk <em>Ringkasan pengendalian Cl-SCC di lapangan</em>.</p>
   <p><strong>Brief:</strong></p>
   <h4>Tujuan</h4><p>Menyajikan panduan tindakan langsung bagi insinyur operasi yang menghadapi risiko Cl-SCC pada sistem eksisting.</p>
   <h4>Poin bahasan</h4><p>Pilihan: (1) turunkan suhu permukaan di bawah $50^\circ\text{C}$; (2) hilangkan sumber klorida atau cegah penguapan siklik; (3) keluarkan oksigen terlarut pada sistem tertutup; (4) ganti material ke dupleks/nikel tinggi; (5) beri lapisan pelindung di bawah isolasi termal.</p>
@@ -769,7 +769,7 @@
 
   <details>
   <summary><h3>A. Sejarah dan mekanisme kimia kuningan–amonia</h3></summary>
-  <p><strong>Catatan:</strong> Fokus subbab pada sejarah dan mekanisme kimia kuningan–amonia dalam lingkup korosi antarbutir dan <em>stress corrosion cracking</em>.</p>
+  <p><strong>Catatan:</strong> Uraian teknis, parameter, dan batas penerapan untuk <em>Sejarah dan mekanisme kimia kuningan–amonia</em>.</p>
   <p><strong>Brief:</strong></p>
   <h4>Tujuan</h4><p>Menjelaskan mengapa sedikit uap amonia dan kelembapan dapat membelah kuningan yang tampak kuat di udara biasa.</p>
   <h4>Poin bahasan</h4><p>Asal istilah <em>season cracking</em> (retak pada selongsong peluru kuningan di India saat musim hujan); pembentukan kompleks larut $\text{Cu(NH}_3)_4^{2+}$ yang mencegah pembentukan film pelindung; peran oksigen dan uap air terembun.</p>
@@ -782,7 +782,7 @@
   </details>
   <details>
   <summary><h3>B. Peran tegangan sisa pembentukan dingin pada selongsong dan pipa</h3></summary>
-  <p><strong>Catatan:</strong> Fokus subbab pada peran tegangan sisa pembentukan dingin pada selongsong dan pipa dalam lingkup korosi antarbutir dan <em>stress corrosion cracking</em>.</p>
+  <p><strong>Catatan:</strong> Uraian teknis, parameter, dan batas penerapan untuk <em>Peran tegangan sisa pembentukan dingin pada selongsong dan pipa</em>.</p>
   <p><strong>Brief:</strong></p>
   <h4>Tujuan</h4><p>Menjelaskan bagaimana proses tarik dalam (<em>deep drawing</em>) dan pemelaran ujung pipa meninggalkan tegangan tarik melingkar besar.</p>
   <h4>Poin bahasan</h4><p>Selongsong peluru, tabung penukar kalor yang dirol (<em>tube expansion</em>), dan mur kuningan berulir menyimpan tegangan sisa tinggi di dekat tegangan luluh; retak berjalan sejajar sumbu atau membelah sepanjang ulir.</p>
@@ -795,7 +795,7 @@
   </details>
   <details>
   <summary><h3>C. Morfologi intergranular versus transgranular pada kuningan</h3></summary>
-  <p><strong>Catatan:</strong> Fokus subbab pada morfologi intergranular versus transgranular pada kuningan dalam lingkup korosi antarbutir dan <em>stress corrosion cracking</em>.</p>
+  <p><strong>Catatan:</strong> Uraian teknis, parameter, dan batas penerapan untuk <em>Morfologi intergranular versus transgranular pada kuningan</em>.</p>
   <p><strong>Brief:</strong></p>
   <h4>Tujuan</h4><p>Memahami pengaruh pH larutan amonia terhadap perubahan jalur retak pada kuningan $70/30$.</p>
   <h4>Poin bahasan</h4><p>Pada pH mendekati netral ($\text{pH } \approx 7{,}2$, larutan Mattsson): pembentukan lapisan hitam $\text{Cu}_2\text{O}$ menghasilkan retak <strong>intergranular</strong> cepat; pada pH sangat tinggi ($>10$) atau rendah: retak cenderung beralih ke <strong>transgranular</strong>.</p>
@@ -808,7 +808,7 @@
   </details>
   <details>
   <summary><h3>D. Pencegahan: stress relief anneal dan penggantian material</h3></summary>
-  <p><strong>Catatan:</strong> Fokus subbab pada pencegahan: stress relief anneal dan penggantian material dalam lingkup korosi antarbutir dan <em>stress corrosion cracking</em>.</p>
+  <p><strong>Catatan:</strong> Uraian teknis, parameter, dan batas penerapan untuk <em>Pencegahan: stress relief anneal dan penggantian material</em>.</p>
   <p><strong>Brief:</strong></p>
   <h4>Tujuan</h4><p>Menguraikan langkah efektif memutus sudut tegangan dan material pada segitiga <em>season cracking</em>.</p>
   <h4>Poin bahasan</h4><p><em>Stress relief annealing</em> kuningan pada suhu rendah ($250\text{–}300^\circ\text{C}$ selama $30\text{–}60\,\text{menit}$) untuk merelaksasi tegangan sisa tanpa melunakkan kekuatan tarik (tidak terjadi rekristalisasi); penggantian ke <em>red brass</em> ($<15\%$ Zn), <em>cupronickel</em> ($90\text{Cu–}10\text{Ni}$), atau baja tahan karat; pelarangan cairan pembersih/detektor bocor beramonia.</p>
@@ -821,7 +821,7 @@
   </details>
   <details>
   <summary><h3>E. Pengujian standar ASTM G37 (Mattsson) dan ASTM G186</h3></summary>
-  <p><strong>Catatan:</strong> Fokus subbab pada pengujian standar astm g37 (mattsson) dan astm g186 dalam lingkup korosi antarbutir dan <em>stress corrosion cracking</em>.</p>
+  <p><strong>Catatan:</strong> Uraian teknis, parameter, dan batas penerapan untuk <em>Pengujian standar ASTM G37 (Mattsson) dan ASTM G186</em>.</p>
   <p><strong>Brief:</strong></p>
   <h4>Tujuan</h4><p>Memahami dua standar ASTM khusus untuk mengevaluasi kerentanan SCC paduan tembaga-seng.</p>
   <h4>Poin bahasan</h4><p>ASTM G37 (larutan Mattsson pH $7{,}2$ untuk uji laboratorium dipercepat kuningan); ASTM G186-05(2021) (metode uji khusus menentukan apakah cairan pendeteksi kebocoran gas/LDF dapat memicu SCC pada katup dan konektor kuningan).</p>
@@ -842,66 +842,66 @@
 
   <details>
   <summary><h3>A. Caustic SCC (caustic embrittlement) pada baja karbon</h3></summary>
-  <p><strong>Catatan:</strong> Fokus subbab pada caustic scc (caustic embrittlement) pada baja karbon dalam lingkup korosi antarbutir dan <em>stress corrosion cracking</em>.</p>
+  <p><strong>Catatan:</strong> Uraian teknis, parameter, dan batas penerapan untuk <em>Caustic SCC (caustic embrittlement) pada baja karbon</em>.</p>
   <p><strong>Brief:</strong></p>
   <h4>Tujuan</h4><p>Memahami penyebab retak antarbutir pada bejana tekan dan pipa baja karbon dalam larutan basa kuat (NaOH/KOH) panas.</p>
   <h4>Poin bahasan</h4><p>Persyaratan klasik: konsentrasi basa pekat (dapat terbentuk akibat penguapan lokal di celah sambungan/boiler), suhu $>50\text{–}60^\circ\text{C}$ (makin ganas di atas $80\text{–}100^\circ\text{C}$), dan tegangan sisa las tanpa PWHT.</p>
   <h4>Definisi &amp; notasi</h4><p>Jalur retak: dominan <strong>intergranular</strong> (IGSCC) pada baja karbon.</p>
   <h4>Rumus &amp; prosedur</h4><p>Gunakan kurva batas keselamatan kaustik (<em>caustic service chart</em> NACE): tentukan apakah baja karbon wajib di-<em>stress relief</em> (PWHT) atau harus diganti paduan nikel berdasarkan kombinasi suhu dan $\%$ berat NaOH.</p>
   <h4>Contoh &amp; latihan</h4><p>Pada pipa baja karbon pembawa larutan NaOH $20\%$ bersuhu $85^\circ\text{C}$ tanpa perlakuan panas pasca-las (PWHT), tegangan sisa pengelasan dapat memicu kebocoran retak kaustik antarbutir hanya dalam beberapa bulan operasi. Latihan: sebutkan dua cara utama memutus segitiga risiko <em>caustic embrittlement</em> pada bejana tekan baja karbon.</p>
-  <h4>Batas Cakupan</h4><p>Tidak membahas detail desain bejana tekan ASME Section VIII Div. 1. Sumber: NACE / MontiPower (2026), SCC in Industrial Steels; Revie & Uhlig (2008).</p>
+  <h4>Batas Cakupan</h4><p>Tidak membahas detail desain bejana tekan ASME Section VIII Div. 1. Sumber: API RP 571; Revie &amp; Uhlig (2008), Corrosion and Corrosion Control; Fontana (1986), Corrosion Engineering.</p>
   <h4>Keterkaitan</h4><p>Meneruskan Bab 11E ke dua jenis SCC utama pada pipa baja terkubur di Bab 12B–12C.</p>
   <h4>Kesalahan umum</h4><p>Menganggap larutan basa (NaOH) selalu bersifat 'aman dan melindungi baja karbon dari karat' pada semua suhu tinggi.</p>
   </details>
   <details>
   <summary><h3>B. High-pH SCC (classical SCC) pada pipa terkubur</h3></summary>
-  <p><strong>Catatan:</strong> Fokus subbab pada high-ph scc (classical scc) pada pipa terkubur dalam lingkup korosi antarbutir dan <em>stress corrosion cracking</em>.</p>
+  <p><strong>Catatan:</strong> Uraian teknis, parameter, dan batas penerapan untuk <em>High-pH SCC (classical SCC) pada pipa terkubur</em>.</p>
   <p><strong>Brief:</strong></p>
   <h4>Tujuan</h4><p>Menjelaskan mekanisme retak intergranular pada pipa transmisi gas/minyak baja karbon akibat lapisan pelindung (<em>coating</em>) yang terkelupas.</p>
   <h4>Poin bahasan</h4><p>Terbentuknya larutan karbonat-bikarbonat pekat ber-pH tinggi ($\text{pH} > 9$) di bawah <em>coating</em> yang terkelupas saat proteksi katodik (CP) menghasilkan ion $\text{OH}^-$ yang bereaksi dengan CO$_2$ tanah; sangat peka suhu sehingga banyak ditemukan di bagian hilir stasiun kompresor gas yang lebih hangat.</p>
   <h4>Definisi &amp; notasi</h4><p>Rentang pH lingkungan: $>9$; morfologi: <strong>intergranular</strong> dalam koloni retak (<em>crack colonies</em>).</p>
   <h4>Rumus &amp; prosedur</h4><p>Pastikan daya lekat lapisan <em>coating</em> baik dan cegah suhu operasi pipa hilir kompresor terlalu tinggi tanpa pemeriksaan berkala.</p>
   <h4>Contoh &amp; latihan</h4><p>Pada jalur pipa gas bertekanan tinggi yang terletak tepat setelah stasiun kompresor (suhu pipa $40\text{–}55^\circ\text{C}$), kombinasi panas, <em>disbonded coating</em>, dan arus CP membentuk lingkungan karbonat ber-pH $>9$ yang memicu koloni retak intergranular halus hingga berujung pecah memanjang. Latihan: sebutkan mengapa <em>high-pH SCC</em> paling banyak dijumpai di bagian hilir stasiun kompresor.</p>
-  <h4>Batas Cakupan</h4><p>Detail sistem arus tanding proteksi katodik (ICCP) berada di rumpun proteksi katodik. Sumber: NACE / MontiPower (2026), SCC in Industrial Steels; Revie & Uhlig (2008).</p>
+  <h4>Batas Cakupan</h4><p>Detail sistem arus tanding proteksi katodik (ICCP) berada di rumpun proteksi katodik. Sumber: API RP 571; Revie &amp; Uhlig (2008), Corrosion and Corrosion Control; Fontana (1986), Corrosion Engineering.</p>
   <h4>Keterkaitan</h4><p>Meneruskan Bab 12A menuju varian pH hampir netral di Bab 12C.</p>
   <h4>Kesalahan umum</h4><p>Mengira arus proteksi katodik selalu mencegah seluruh bentuk SCC; pada pH tinggi justru mendorong reaksi pembentuk karbonat bila <em>coating</em> terkelupas.</p>
   </details>
   <details>
   <summary><h3>C. Near-neutral pH SCC (NNpH SCC) pada pipa terkubur</h3></summary>
-  <p><strong>Catatan:</strong> Fokus subbab pada near-neutral ph scc (nnph scc) pada pipa terkubur dalam lingkup korosi antarbutir dan <em>stress corrosion cracking</em>.</p>
+  <p><strong>Catatan:</strong> Uraian teknis, parameter, dan batas penerapan untuk <em>Near-neutral pH SCC (NNpH SCC) pada pipa terkubur</em>.</p>
   <p><strong>Brief:</strong></p>
   <h4>Tujuan</h4><p>Membedakan mekanisme retak transgranular ber-pH hampir netral yang muncul saat proteksi katodik terhalang lapisan pelindung.</p>
   <h4>Poin bahasan</h4><p>Terjadi pada $\text{pH } 5{,}5\text{–}7{,}5$ akibat gas CO$_2$ terlarut dalam air tanah encer yang terjebak di bawah <em>coating</em> terkelupas yang menyekat arus proteksi katodik (<em>CP shielding</em>, misalnya pita <em>tape wrap</em> lama); morfologi dominan <strong>transgranular</strong>.</p>
   <h4>Definisi &amp; notasi</h4><p>Rentang pH: $5{,}5\text{–}7{,}5$; morfologi: <strong>transgranular</strong> berkoloni pada badan pipa maupun dekat las memanjang.</p>
   <h4>Rumus &amp; prosedur</h4><p>Ganti pelapis bertipe <em>shielding</em> (yang menghalangi arus CP bila terkelupas) dengan pelapis terikat erat yang tembus arus CP bila rusak (seperti FBE/<em>Fusion Bonded Epoxy</em>).</p>
   <h4>Contoh &amp; latihan</h4><p>Berbeda dari <em>high-pH SCC</em> yang bergantung pada suhu hangat, NNpH SCC dapat terjadi pada suhu tanah sejuk di sepanjang badan pipa transmisi gas yang dibungkus <em>tape wrap</em> lama yang terkelupas dan memerangkap air tanah ber-CO$_2$. Latihan: sebutkan dua perbedaan utama antara <em>high-pH SCC</em> dan <em>near-neutral pH SCC</em> (pH dan morfologi).</p>
-  <h4>Batas Cakupan</h4><p>Metode inspeksi <em>in-line inspection</em> (smart pigging) dibahas pada manajemen integritas pipa. Sumber: NACE / MontiPower (2026), SCC in Industrial Steels; Revie & Uhlig (2008).</p>
+  <h4>Batas Cakupan</h4><p>Metode inspeksi <em>in-line inspection</em> (smart pigging) dibahas pada manajemen integritas pipa. Sumber: API RP 571; Revie &amp; Uhlig (2008), Corrosion and Corrosion Control; Fontana (1986), Corrosion Engineering.</p>
   <h4>Keterkaitan</h4><p>Melengkapi pasangan Bab 12B–12C untuk pemahaman lengkap SCC pipa.</p>
   <h4>Kesalahan umum</h4><p>Menyimpulkan pH air tanah yang netral ($\text{pH } 6{,}5$) berarti tidak mungkin terjadi SCC pada pipa baja karbon.</p>
   </details>
   <details>
   <summary><h3>D. Peran perlakuan panas pasca-las (PWHT) pada baja karbon</h3></summary>
-  <p><strong>Catatan:</strong> Fokus subbab pada peran perlakuan panas pasca-las (pwht) pada baja karbon dalam lingkup korosi antarbutir dan <em>stress corrosion cracking</em>.</p>
+  <p><strong>Catatan:</strong> Uraian teknis, parameter, dan batas penerapan untuk <em>Peran perlakuan panas pasca-las (PWHT) pada baja karbon</em>.</p>
   <p><strong>Brief:</strong></p>
   <h4>Tujuan</h4><p>Menjelaskan mengapa PWHT pada suhu $600\text{–}650^\circ\text{C}$ sangat efektif menekan SCC kaustik dan nitrat pada baja karbon.</p>
   <h4>Poin bahasan</h4><p>Berbeda dengan baja tahan karat 304 (di mana $620^\circ\text{C}$ memicu sensitasi fatal), pada baja karbon suhu $600\text{–}650^\circ\text{C}$ aman merelaksasi tegangan sisa tarik lasan hingga di bawah ambang retak kaustik serta melunakkan zona keras HAZ.</p>
   <h4>Definisi &amp; notasi</h4><p>Suhu PWHT baja karbon tipikal: $595\text{–}650^\circ\text{C}$.</p>
   <h4>Rumus &amp; prosedur</h4><p>Wajib jadwalkan PWHT sebelum komponen baja karbon dioperasikan di lingkungan kaustik panas, nitrat, atau layanan gas asam (H$_2$S).</p>
   <h4>Contoh &amp; latihan</h4><p>Bejana tekan baja karbon pembawa NaOH $30\%$ bersuhu $70^\circ\text{C}$ yang menjalani PWHT penuh pada $620^\circ\text{C}$ dapat bertahan bertahun-tahun tanpa retak, sementara bejana serupa tanpa PWHT bisa retak dalam hitungan bulan. Latihan: mengapa PWHT $620^\circ\text{C}$ aman bagi baja karbon namun berbahaya bagi baja tahan karat 304 standar?</p>
-  <h4>Batas Cakupan</h4><p>Parameter waktu tahan PWHT mengikuti kode ASME Section VIII Div. 1. Sumber: NACE / MontiPower (2026), SCC in Industrial Steels; Revie & Uhlig (2008).</p>
+  <h4>Batas Cakupan</h4><p>Parameter waktu tahan PWHT mengikuti kode ASME Section VIII Div. 1. Sumber: API RP 571; Revie &amp; Uhlig (2008), Corrosion and Corrosion Control; Fontana (1986), Corrosion Engineering.</p>
   <h4>Keterkaitan</h4><p>Menghubungkan Bab 9E dan Bab 12A secara kontras langsung.</p>
   <h4>Kesalahan umum</h4><p>Melewatkan PWHT pada perbaikan las tambal pipa layanan kaustik panas demi mempercepat waktu <em>restart</em> pabrik.</p>
   </details>
   <details>
   <summary><h3>E. SCC baja karbon oleh nitrat dan amonia anhidrat</h3></summary>
-  <p><strong>Catatan:</strong> Fokus subbab pada scc baja karbon oleh nitrat dan amonia anhidrat dalam lingkup korosi antarbutir dan <em>stress corrosion cracking</em>.</p>
+  <p><strong>Catatan:</strong> Uraian teknis, parameter, dan batas penerapan untuk <em>SCC baja karbon oleh nitrat dan amonia anhidrat</em>.</p>
   <p><strong>Brief:</strong></p>
   <h4>Tujuan</h4><p>Mengenalkan secara ringkas dua lingkungan industri tambahan yang memicu retak spesifik pada baja karbon.</p>
   <h4>Poin bahasan</h4><p>Larutan nitrat panas (pupuk, garam nitrat): memicu IGSCC cepat pada baja karbon bertegangan sisa; amonia anhidrat (NH$_3$ cair beroksigen tanpa air): memicu retak SCC pada tangki bola baja karbon berkekuatan tinggi (air $0{,}2\%$ ditambahkan sebagai inhibitor).</p>
   <h4>Definisi &amp; notasi</h4><p>Inhibitor praktis amonia anhidrat: penambahan air $\ge 0{,}2\%$ berat.</p>
   <h4>Rumus &amp; prosedur</h4><p>Periksa kemurnian gas/cairan amonia anhidrat dan kandungan oksigen sebelum menyimpan pada tangki baja karbon bertekanan.</p>
   <h4>Contoh &amp; latihan</h4><p>Ironi penting pada industri pupuk: amonia anhidrat yang <em>terlalu kering dan murni</em> justru memicu SCC pada baja karbon apabila tercampur sedikit oksigen udara; menambahkan sedikit air ($\sim 0{,}2\%$) membantu memulihkan lapisan oksida pelindung dan mencegah retak. Latihan: sebutkan mengapa <em>stress relief</em> (PWHT) tetap wajib untuk tangki bola amonia anhidrat baru.</p>
-  <h4>Batas Cakupan</h4><p>Menutup seluruh tiga studi klasik SCC (Bab 10–12) menuju metode pengujian standar Bab 13. Sumber: NACE / MontiPower (2026), SCC in Industrial Steels; Revie & Uhlig (2008).</p>
+  <h4>Batas Cakupan</h4><p>Menutup seluruh tiga studi klasik SCC (Bab 10–12) menuju metode pengujian standar Bab 13. Sumber: API RP 571; Revie &amp; Uhlig (2008), Corrosion and Corrosion Control; Fontana (1986), Corrosion Engineering.</p>
   <h4>Keterkaitan</h4><p>Menyiapkan jembatan menuju Bab 13.</p>
   <h4>Kesalahan umum</h4><p>Menyimpulkan semakin kering suatu cairan amonia anhidrat, semakin aman terhadap risiko SCC baja karbon.</p>
   </details>
@@ -915,11 +915,11 @@
 
   <details>
   <summary><h3>A. Pembuatan spesimen tegangan tetap U-bend (ASTM G30)</h3></summary>
-  <p><strong>Catatan:</strong> Fokus subbab pada pembuatan spesimen tegangan tetap u-bend (astm g30) dalam lingkup korosi antarbutir dan <em>stress corrosion cracking</em>.</p>
+  <p><strong>Catatan:</strong> Uraian teknis, parameter, dan batas penerapan untuk <em>Pembuatan spesimen tegangan tetap U-bend (ASTM G30)</em>.</p>
   <p><strong>Brief:</strong></p>
   <h4>Tujuan</h4><p>Menjelaskan geometri spesimen tekuk berbentuk U yang paling populer untuk uji penyaringan cepat SCC di laboratorium.</p>
   <h4>Poin bahasan</h4><p>Pelat strip dibengkokkan $180^\circ$ lalu diikat baut agar menyimpan regangan elastis dan plastis tinggi di puncak lengkungan; pilihan baut harus terisolasi elektrikal (keramik/PTFE) atau sejenis untuk mencegah korosi galvanik palsu.</p>
-  <h4>Definisi &amp; notasi</h4><p>Estimasi regangan permukaan luar lengkungan: $\varepsilon \approx \frac{t}{2 R}$, dengan $t$ tebal pelat dan $R$ jari-jari tekuk.</p>
+  <h4>Definisi &amp; notasi</h4><p>Estimasi regangan permukaan luar lengkungan: $\varepsilon \approx \frac{t}{2 R}$, dengan $t$ tebal pelat dan $R$ jari-jari tekuk garis tengah (bila memakai jari-jari dalam $R_i$, gunakan $\varepsilon \approx \frac{t}{2R_i + t}$).</p>
   <h4>Rumus &amp; prosedur</h4><p>Hitung regangan permukaan luar spesimen U-bend lalu pastikan baut pengikat terisolasi agar tidak memicu efek galvanik yang mengacaukan hasil.</p>
   <h4>Contoh &amp; latihan</h4><p>Pelat baja tahan karat setebal $t = 2\,\text{mm}$ yang dibengkokkan dengan jari-jari tengah $R = 10\,\text{mm}$ mengalami regangan luar sekitar $\varepsilon \approx 2 / (2 \times 10) = 0{,}10$ ($10\%$), jauh melampaui batas luluh sehingga menciptakan kondisi uji sangat ketat. Latihan: hitung regangan permukaan luar bila tebal pelat diperbesar menjadi $4\,\text{mm}$ pada jari-jari tekuk sama.</p>
   <h4>Batas Cakupan</h4><p>Standar rujukan resmi: ASTM G30-22. Sumber: ASTM G36-94(2018); ASTM G30-22; ASTM G37; ASTM G129.</p>
@@ -928,7 +928,7 @@
   </details>
   <details>
   <summary><h3>B. Perbandingan media uji: ASTM G36, G123, dan G37</h3></summary>
-  <p><strong>Catatan:</strong> Fokus subbab pada perbandingan media uji: astm g36, g123, dan g37 dalam lingkup korosi antarbutir dan <em>stress corrosion cracking</em>.</p>
+  <p><strong>Catatan:</strong> Uraian teknis, parameter, dan batas penerapan untuk <em>Perbandingan media uji: ASTM G36, G123, dan G37</em>.</p>
   <p><strong>Brief:</strong></p>
   <h4>Tujuan</h4><p>Memilih larutan uji dipercepat yang tepat sesuai jenis paduan yang dievaluasi.</p>
   <h4>Poin bahasan</h4><p>ASTM G36 (MgCl$_2$ mendidih $143\text{–}155^\circ\text{C}$ untuk penyaringan cepat baja tahan karat); ASTM G123 (NaCl asam mendidih, lebih ringan namun realistis untuk membedakan paduan Ni menengah/dupleks); ASTM G37 (larutan Mattsson $\text{pH } 7{,}2$ untuk paduan Cu-Zn).</p>
@@ -941,7 +941,7 @@
   </details>
   <details>
   <summary><h3>C. Slow Strain Rate Testing (SSRT — ASTM G129)</h3></summary>
-  <p><strong>Catatan:</strong> Fokus subbab pada slow strain rate testing (ssrt — astm g129) dalam lingkup korosi antarbutir dan <em>stress corrosion cracking</em>.</p>
+  <p><strong>Catatan:</strong> Uraian teknis, parameter, dan batas penerapan untuk <em>Slow Strain Rate Testing (SSRT — ASTM G129)</em>.</p>
   <p><strong>Brief:</strong></p>
   <h4>Tujuan</h4><p>Memahami uji tarik super lambat yang mampu mengungkap kerentanan SCC dalam hitungan hari bahkan pada lingkungan yang tidak mudah meretakkan spesimen statis.</p>
   <h4>Poin bahasan</h4><p>Spesimen tarik diregangkan terus-menerus pada laju regangan sangat lambat ($10^{-7}$ hingga $10^{-5}\,\text{s}^{-1}$) sambil terendam larutan uji; perbandingan hasil di lingkungan korosif terhadap lingkungan inert (udara kering/gas argon).</p>
@@ -954,7 +954,7 @@
   </details>
   <details>
   <summary><h3>D. Spesimen pra-retak mekanika retak (DCB / WOL / CT)</h3></summary>
-  <p><strong>Catatan:</strong> Fokus subbab pada spesimen pra-retak mekanika retak (dcb / wol / ct) dalam lingkup korosi antarbutir dan <em>stress corrosion cracking</em>.</p>
+  <p><strong>Catatan:</strong> Uraian teknis, parameter, dan batas penerapan untuk <em>Spesimen pra-retak mekanika retak (DCB / WOL / CT)</em>.</p>
   <p><strong>Brief:</strong></p>
   <h4>Tujuan</h4><p>Memahami konsep pengujian menggunakan spesimen yang sudah diberi retak tajam awal untuk mengukur langsung nilai $K_{ISCC}$ dan $da/dt$.</p>
   <h4>Poin bahasan</h4><p>Penggunaan spesimen <em>Double Cantilever Beam</em> (DCB), <em>Wedge-Open Loaded</em> (WOL), atau <em>Compact Tension</em> (CT) yang telah diberi retak lelah awal (<em>fatigue pre-crack</em>) lalu diberi beban konstan dalam media uji.</p>
@@ -967,7 +967,7 @@
   </details>
   <details>
   <summary><h3>E. Ringkasan memilih metode uji SCC dan menghindari salah tafsir</h3></summary>
-  <p><strong>Catatan:</strong> Fokus subbab pada ringkasan memilih metode uji scc dan menghindari salah tafsir dalam lingkup korosi antarbutir dan <em>stress corrosion cracking</em>.</p>
+  <p><strong>Catatan:</strong> Uraian teknis, parameter, dan batas penerapan untuk <em>Ringkasan memilih metode uji SCC dan menghindari salah tafsir</em>.</p>
   <p><strong>Brief:</strong></p>
   <h4>Tujuan</h4><p>Menyusun tabel ringkasan empat metode uji SCC (U-bend, G36/G37, SSRT G129, DCB/CT) agar pengguna tidak salah menafsirkan hasil laboratorium.</p>
   <h4>Poin bahasan</h4><p>Perbandingan kecepatan, biaya, keluaran (lulus/gagal vs kuantitatif $K_{ISCC}$), dan tingkat kemiripan terhadap kondisi lapangan.</p>
@@ -988,59 +988,59 @@
 
   <details>
   <summary><h3>A. Pengertian hydrogen embrittlement dan sifat unik atom hidrogen</h3></summary>
-  <p><strong>Catatan:</strong> Fokus subbab pada pengertian hydrogen embrittlement dan sifat unik atom hidrogen dalam lingkup korosi antarbutir dan <em>stress corrosion cracking</em>.</p>
+  <p><strong>Catatan:</strong> Uraian teknis, parameter, dan batas penerapan untuk <em>Pengertian hydrogen embrittlement dan sifat unik atom hidrogen</em>.</p>
   <p><strong>Brief:</strong></p>
   <h4>Tujuan</h4><p>Menjelaskan mengapa atom hidrogen ($\text{H}^0$) yang berukuran sangat kecil mampu menyusup cepat ke dalam kisi kristal logam dan melumpuhkan keuletannya.</p>
   <h4>Poin bahasan</h4><p>Atom hidrogen (bukan molekul $\text{H}_2$) berdifusi di ruang antar-atom (<em>interstitial</em>) baja dengan kecepatan tinggi bahkan pada suhu ruang; terkumpul di lokasi tegangan tarik tinggi (ujung retak, dislokasi, batas butir) hingga memicu retak getas di bawah beban statis.</p>
   <h4>Definisi &amp; notasi</h4><p>Perbedaan kunci dengan SCC anodik: pada HE, ujung retak tidak terutama melarut anodik, melainkan kehilangan kekuatan kohesi/plastisitas akibat atom H.</p>
   <h4>Rumus &amp; prosedur</h4><p>Waspadai seluruh paduan berkekuatan sangat tinggi (baja dengan kuat tarik $>1.000\,\text{MPa}$ atau kekerasan tinggi) yang berinteraksi dengan sumber atom hidrogen.</p>
   <h4>Contoh &amp; latihan</h4><p>Baut baja kekuatan tinggi kelas 12.9 yang dikencangkan kencang lalu mengalami korosi ringan di lingkungan lembap atau <em>electroplating</em> seng dapat putus getas mendadak beberapa jam hingga beberapa hari kemudian (<em>delayed cracking</em>). Latihan: mengapa molekul gas $\text{H}_2$ tidak semudah atom $\text{H}^0$ masuk langsung ke dalam kisi logam padat?</p>
-  <h4>Batas Cakupan</h4><p><strong>Batas Cakupan Penting:</strong> Tidak membahas retak dingin / HIC khusus proses pengelasan pada HAZ baja karbon (milik Buku 32 Material dan Metalurgi). Sumber: NACE MR0175 / ISO 15156-1; Jones (1996), Principles and Prevention of Corrosion.</p>
+  <h4>Batas Cakupan</h4><p><strong>Batas Cakupan Penting:</strong> Tidak membahas retak dingin / HIC khusus proses pengelasan pada HAZ baja karbon (milik Buku 32 Material dan Metalurgi). Sumber: ASTM B850 (Post-Coating Baking); Jones (1996), Principles and Prevention of Corrosion; Revie &amp; Uhlig (2008).</p>
   <h4>Keterkaitan</h4><p>Melengkapi Bab 1B dan menjadi kontras katodik terhadap SCC anodik Bab 7.</p>
   <h4>Kesalahan umum</h4><p>Mengira melapisi baut baja kekuatan tinggi secara <em>electroplating</em> otomatis membuatnya kebal patah, tanpa memanggang (<em>baking</em>) hidrogen sisa proses pelapisan.</p>
   </details>
   <details>
   <summary><h3>B. Sumber atom hidrogen: korosi, pelapisan, dan proteksi katodik</h3></summary>
-  <p><strong>Catatan:</strong> Fokus subbab pada sumber atom hidrogen: korosi, pelapisan, dan proteksi katodik dalam lingkup korosi antarbutir dan <em>stress corrosion cracking</em>.</p>
+  <p><strong>Catatan:</strong> Uraian teknis, parameter, dan batas penerapan untuk <em>Sumber atom hidrogen: korosi, pelapisan, dan proteksi katodik</em>.</p>
   <p><strong>Brief:</strong></p>
   <h4>Tujuan</h4><p>Mengidentifikasi empat jalur utama masuknya atom hidrogen ke dalam logam selama fabrikasi maupun operasi lapangan.</p>
   <h4>Poin bahasan</h4><p>(1) Reaksi korosi asam atau air ber-H$_2$S; (2) proses <em>pickling</em> asam dan <em>electroplating</em>; (3) arus proteksi katodik (CP) berlebih (<em>over-protection</em>) yang menghasilkan gas hidrogen di permukaan baja; (4) lingkungan gas hidrogen bertekanan tinggi.</p>
   <h4>Definisi &amp; notasi</h4><p>Reaksi katodik penghasil H: $2\text{H}^+ + 2e^- \to 2\text{H}_{\text{ads}} \to \text{H}_2$ (sebagian $\text{H}_{\text{ads}}$ menyusup ke logam sebelum sempat bergabung).</p>
   <h4>Rumus &amp; prosedur</h4><p>Audit seluruh tahap pabrikasi (termasuk perendaman asam pembersih) dan pantau potensial proteksi katodik agar tidak terlalu negatif (melampaui $-1{,}1\,\text{V}$ vs CSE pada baja kekuatan tinggi).</p>
   <h4>Contoh &amp; latihan</h4><p>Pada platform lepas pantai, baut bawah laut berkekuatan tinggi yang terhubung ke anoda korban berpotensi sangat negatif menyerap atom hidrogen hasil reduksi air laut (<em>galvanically induced hydrogen stress cracking</em>) dan dapat patah getas tanpa tanda korosi permukaan berat. Latihan: sebutkan dua cara sederhana meminimalkan masuknya hidrogen saat proses <em>electroplating</em>.</p>
-  <h4>Batas Cakupan</h4><p>Pengendalian gas hidrogen pada tangki energi dijelaskan singkat pada seri energi terpisah. Sumber: NACE MR0175 / ISO 15156-1; Jones (1996), Principles and Prevention of Corrosion.</p>
+  <h4>Batas Cakupan</h4><p>Pengendalian gas hidrogen pada tangki energi dijelaskan singkat pada seri energi terpisah. Sumber: ASTM B850 (Post-Coating Baking); Jones (1996), Principles and Prevention of Corrosion; Revie &amp; Uhlig (2008).</p>
   <h4>Keterkaitan</h4><p>Menindaklanjuti Bab 14A menuju mekanisme penggetasan di Bab 14C.</p>
   <h4>Kesalahan umum</h4><p>Menaikkan arus proteksi katodik setinggi mungkin untuk memastikan nol karat tanpa menyadari bahaya <em>over-protection</em> pemicu HE.</p>
   </details>
   <details>
   <summary><h3>C. Ringkasan tiga model mekanisme penggetasan hidrogen</h3></summary>
-  <p><strong>Catatan:</strong> Fokus subbab pada ringkasan tiga model mekanisme penggetasan hidrogen dalam lingkup korosi antarbutir dan <em>stress corrosion cracking</em>.</p>
+  <p><strong>Catatan:</strong> Uraian teknis, parameter, dan batas penerapan untuk <em>Ringkasan tiga model mekanisme penggetasan hidrogen</em>.</p>
   <p><strong>Brief:</strong></p>
   <h4>Tujuan</h4><p>Memperkenalkan secara konseptual tiga teori utama yang paling sering dikutip untuk menjelaskan bagaimana hidrogen membuat logam getas.</p>
   <h4>Poin bahasan</h4><p>(1) <strong>HEDE</strong> (<em>Hydrogen-Enhanced Decohesion</em>): H melemahkan gaya ikat antar-atom di ujung retak sehingga ikatan putus lebih mudah; (2) <strong>HELP</strong> (<em>Hydrogen-Enhanced Localized Plasticity</em>): H mempermudah gerak dislokasi secara sangat lokal sehingga terjadi patah ulet mikro yang tampak getas secara makro; (3) <strong>Pembentukan hidrida</strong> (pada titanium dan zirkonium): terbentuk fasa hidrida rapuh.</p>
   <h4>Definisi &amp; notasi</h4><p>Tiga kata kunci: decohesion (HEDE), localized plasticity (HELP), dan hydrides.</p>
   <h4>Rumus &amp; prosedur</h4><p>Pahami bahwa dalam baja nyata, HEDE dan HELP sering bekerja bersama tergantung tingkat tegangan dan struktur mikro.</p>
   <h4>Contoh &amp; latihan</h4><p>Pada paduan titanium yang terpapar hidrogen pada suhu sedikit tinggi, pembentukan pelat tipis hidrida titanium yang sangat rapuh di bidang kristalografi langsung membelah logam meski tanpa tegangan tinggi. Latihan: sebutkan perbedaan paling sederhana antara gagasan HEDE dan HELP.</p>
-  <h4>Batas Cakupan</h4><p>Pemodelan dinamika molekular kuantum berada di luar cakupan Buku 17. Sumber: NACE MR0175 / ISO 15156-1; Jones (1996), Principles and Prevention of Corrosion.</p>
+  <h4>Batas Cakupan</h4><p>Pemodelan dinamika molekular kuantum berada di luar cakupan Buku 17. Sumber: ASTM B850 (Post-Coating Baking); Jones (1996), Principles and Prevention of Corrosion; Revie &amp; Uhlig (2008).</p>
   <h4>Keterkaitan</h4><p>Menjelaskan dasar ilmiah di balik kasus SSC/HIC pada Bab 15.</p>
   <h4>Kesalahan umum</h4><p>Menganggap satu teori tunggal saja mampu menjelaskan semua gejala penggetasan hidrogen pada setiap jenis logam.</p>
   </details>
   <details>
   <summary><h3>D. Peran kekerasan/kekuatan material dan proses baking</h3></summary>
-  <p><strong>Catatan:</strong> Fokus subbab pada peran kekerasan/kekuatan material dan proses baking dalam lingkup korosi antarbutir dan <em>stress corrosion cracking</em>.</p>
+  <p><strong>Catatan:</strong> Uraian teknis, parameter, dan batas penerapan untuk <em>Peran kekerasan/kekuatan material dan proses baking</em>.</p>
   <p><strong>Brief:</strong></p>
   <h4>Tujuan</h4><p>Menjelaskan hubungan kuat antara tingkat kekuatan tarik/kekerasan baja dan kepekaannya terhadap HE, serta solusi pemanggangan (<em>baking</em>).</p>
   <h4>Poin bahasan</h4><p>Semakin tinggi kekuatan tarik ($>1.000\,\text{MPa}$) atau kekerasan ($>32\text{–}35\,\text{HRC}$), semakin rentan baja terhadap HE; pemanggangan pasca-<em>plating</em> (<em>hydrogen relief baking</em> pada $190\text{–}220^\circ\text{C}$ selama beberapa jam) untuk mengusir atom H keluar sebelum retak terjadi.</p>
   <h4>Definisi &amp; notasi</h4><p>Suhu <em>baking</em> standar baut baja berlapis seng: $190\text{–}220^\circ\text{C}$ (segera dalam $1\text{–}4\,\text{jam}$ setelah pelapisan).</p>
   <h4>Rumus &amp; prosedur</h4><p>Pastikan prosedur pemanggangan dilakukan segera pasca-<em>electroplating</em>; jika retak mikro sudah terbentuk akibat penyimpanan bertegangan, pemanggangan tidak lagi dapat menyembuhkannya.</p>
   <h4>Contoh &amp; latihan</h4><p>Pada standar pengencang otomotif dan struktur kritis, baut kekuatan tinggi kelas 10.9 dan 12.9 wajib menjalani <em>baking</em> di $200^\circ\text{C}$ segera setelah keluar dari bak <em>electroplating</em> agar atom hidrogen terlepas keluar kembali (<em>effusion</em>). Latihan: mengapa proses <em>baking</em> tidak dapat memperbaiki komponen yang sudah mulai retak mikro?</p>
-  <h4>Batas Cakupan</h4><p>Batas kekerasan layanan gas asam H$_2$S spesifik dibahas di Bab 15 (maks. $22\,\text{HRC}$). Sumber: NACE MR0175 / ISO 15156-1; Jones (1996), Principles and Prevention of Corrosion.</p>
+  <h4>Batas Cakupan</h4><p>Batas kekerasan layanan gas asam H$_2$S spesifik dibahas di Bab 15 (maks. $22\,\text{HRC}$). Sumber: ASTM B850 (Post-Coating Baking); Jones (1996), Principles and Prevention of Corrosion; Revie &amp; Uhlig (2008).</p>
   <h4>Keterkaitan</h4><p>Menghubungkan Bab 14B–14C ke praktik pencegahan pabrikasi.</p>
   <h4>Kesalahan umum</h4><p>Menunda proses <em>baking</em> hingga beberapa hari kemudian setelah baut selesai dikencangkan pada rakitan mesin.</p>
   </details>
   <details>
   <summary><h3>E. Ringkasan batas pengantar HE terhadap Buku 32 (pengelasan)</h3></summary>
-  <p><strong>Catatan:</strong> Fokus subbab pada ringkasan batas pengantar he terhadap buku 32 (pengelasan) dalam lingkup korosi antarbutir dan <em>stress corrosion cracking</em>.</p>
+  <p><strong>Catatan:</strong> Uraian teknis, parameter, dan batas penerapan untuk <em>Ringkasan batas pengantar HE terhadap Buku 32 (pengelasan)</em>.</p>
   <p><strong>Brief:</strong></p>
   <h4>Tujuan</h4><p>Menegaskan garis pemisah antara pengantar HE lingkungan/pelapisan di Buku 17 dan retak dingin HAZ pengelasan di Buku 32.</p>
   <h4>Poin bahasan</h4><p>Buku 17 membahas mekanisme dasar HE, sumber korosi/<em>plating</em>/CP, dan pengantar SSC/HIC industri migas (Bab 15); Buku 32 (<em>Material dan Metalurgi</em>) khusus mengupas retak dingin (<em>hydrogen-induced cold cracking</em>) akibat hidrogen difusi elektroda las di zona HAZ.</p>
@@ -1061,66 +1061,66 @@
 
   <details>
   <summary><h3>A. Peran racun H2S dalam mendorong serapan atom hidrogen</h3></summary>
-  <p><strong>Catatan:</strong> Fokus subbab pada peran racun h2s dalam mendorong serapan atom hidrogen dalam lingkup korosi antarbutir dan <em>stress corrosion cracking</em>.</p>
+  <p><strong>Catatan:</strong> Uraian teknis, parameter, dan batas penerapan untuk <em>Peran racun H2S dalam mendorong serapan atom hidrogen</em>.</p>
   <p><strong>Brief:</strong></p>
   <h4>Tujuan</h4><p>Menjelaskan mengapa sedikit saja gas H$_2$S terlarut dalam air sangat memperparah penggetasan hidrogen pada baja karbon dan baja paduan rendah.</p>
   <h4>Poin bahasan</h4><p>Reaksi korosi asam sulfida menghasilkan atom H teradsorpsi; ion sulfida/H$_2$S bertindak sebagai <em>hydrogen recombination poison</em> yang menghambat penggabungan $2\text{H}_{\text{ads}} \to \text{H}_2$, sehingga sebagian besar atom H justru terdorong masuk berdifusi ke dalam baja.</p>
   <h4>Definisi &amp; notasi</h4><p>Persyaratan munculnya SSC: air bebas (fase cair) + gas H$_2$S + tegangan tarik + baja rentan/keras.</p>
   <h4>Rumus &amp; prosedur</h4><p>Periksa tekanan parsial H$_2$S ($p_{\text{H}_2\text{S}}$) dan pH fluida produksi menggunakan diagram domain SSC pada ISO 15156-2 untuk menetapkan tingkat keparahan (Region 0, 1, 2, atau 3).</p>
   <h4>Contoh &amp; latihan</h4><p>Di sumur minyak atau gas asam (<em>sour gas</em>), meski tekanan parsial H$_2$S hanya beberapa milibar ($>0{,}003\,\text{bar}$), keberadaan air cair pada pH rendah sudah cukup mendorong serapan atom H masif ke dalam baja karbon berkekuatan tinggi. Latihan: sebutkan mengapa gas H$_2$S kering murni tanpa air cair tidak memicu SSC.</p>
-  <h4>Batas Cakupan</h4><p>Tidak membahas teknik penghilangan H$_2$S (<em>gas sweetening</em>) pada pabrik proses. Sumber: NACE MR0175 / ISO 15156 (Part 1 & 2); MontiPower (2026), SCC in Industrial Steels.</p>
+  <h4>Batas Cakupan</h4><p>Tidak membahas teknik penghilangan H$_2$S (<em>gas sweetening</em>) pada pabrik proses. Sumber: NACE MR0175 / ISO 15156 (Part 1 &amp; 2); NACE TM0284; API RP 571.</p>
   <h4>Keterkaitan</h4><p>Meneruskan Bab 14B–14C ke standar migas internasional.</p>
   <h4>Kesalahan umum</h4><p>Mengira SSC dan HIC dapat dicegah cukup dengan menambahkan ketebalan korosi (<em>corrosion allowance</em>) saja.</p>
   </details>
   <details>
   <summary><h3>B. Membedakan SSC, HIC, SWC, dan SOHIC</h3></summary>
-  <p><strong>Catatan:</strong> Fokus subbab pada membedakan ssc, hic, swc, dan sohic dalam lingkup korosi antarbutir dan <em>stress corrosion cracking</em>.</p>
+  <p><strong>Catatan:</strong> Uraian teknis, parameter, dan batas penerapan untuk <em>Membedakan SSC, HIC, SWC, dan SOHIC</em>.</p>
   <p><strong>Brief:</strong></p>
   <h4>Tujuan</h4><p>Mengklasifikasikan empat pola retak terkait H$_2$S sesuai definisi resmi NACE MR0175 / ISO 15156-1.</p>
   <h4>Poin bahasan</h4><p><strong>SSC</strong> (memerlukan tegangan tarik luar/sisa + zona keras); <strong>HIC</strong> (retak sejajar permukaan tanpa wajib tegangan luar, akibat atom H bergabung jadi gas $\text{H}_2$ bertekanan tinggi di inklusi pipih MnS); <strong>SWC</strong> (<em>stepwise cracking</em>: retak HIC berundak yang saling menyambung); <strong>SOHIC</strong> (retak tangga tegak lurus arah tegangan tarik).</p>
   <h4>Definisi &amp; notasi</h4><p>Prasyarat tegangan: SSC/SOHIC butuh tegangan tarik; HIC/SWC dapat terjadi tanpa tegangan luar.</p>
   <h4>Rumus &amp; prosedur</h4><p>Periksa orientasi retak pada penampang melintang dinding pipa: sejajar permukaan (HIC) vs tegak lurus tegangan tarik (SSC).</p>
   <h4>Contoh &amp; latihan</h4><p>Pada pelat baja karbon berkekuatan rendah dengan banyak inklusi mangan sulfida (MnS) pipih, atom H berdifusi masuk lalu bertemu di rongga inklusi membentuk gas $\text{H}_2$ bertekanan ratusan atmosfer hingga pelat melepuh (<em>hydrogen blistering</em>) dan retak sejajar dinding (HIC). Latihan: sebutkan perbedaan paling mendasar antara SSC dan HIC dari segi kebutuhan tegangan tarik.</p>
-  <h4>Batas Cakupan</h4><p>Uji ketahanan HIC mengikuti NACE TM0284. Sumber: NACE MR0175 / ISO 15156 (Part 1 & 2); MontiPower (2026), SCC in Industrial Steels.</p>
+  <h4>Batas Cakupan</h4><p>Uji ketahanan HIC mengikuti NACE TM0284. Sumber: NACE MR0175 / ISO 15156 (Part 1 &amp; 2); NACE TM0284; API RP 571.</p>
   <h4>Keterkaitan</h4><p>Melengkapi Bab 15A dengan taksonomi kerusakan resmi ISO 15156.</p>
   <h4>Kesalahan umum</h4><p>Menyimpulkan baja karbon lunak berkekerasan rendah otomatis kebal terhadap seluruh kerusakan H$_2$S; baja lunak tetap rentan HIC/SWC bila kadar sulfur/inklusi tinggi.</p>
   </details>
   <details>
   <summary><h3>C. Batas kekerasan maksimum 22 HRC pada baja karbon (ISO 15156-2)</h3></summary>
-  <p><strong>Catatan:</strong> Fokus subbab pada batas kekerasan maksimum 22 hrc pada baja karbon (iso 15156-2) dalam lingkup korosi antarbutir dan <em>stress corrosion cracking</em>.</p>
+  <p><strong>Catatan:</strong> Uraian teknis, parameter, dan batas penerapan untuk <em>Batas kekerasan maksimum 22 HRC pada baja karbon (ISO 15156-2)</em>.</p>
   <p><strong>Brief:</strong></p>
   <h4>Tujuan</h4><p>Memahami mengapa standar NACE MR0175 / ISO 15156 menetapkan batas kekerasan ketat ($\le 22\,\text{HRC}$) bagi baja karbon dan paduan rendah di lingkungan H$_2$S.</p>
   <h4>Poin bahasan</h4><p>Semakin tinggi kekerasan (misalnya akibat struktur martensit tak ditemper di zona HAZ), semakin rendah ambang ketahanan terhadap SSC; batas maksimum praktis $22\,\text{HRC}$ ($\sim 237\,\text{HBW}$ atau $\sim 248\,\text{HV}$) berlaku untuk logam induk, logam las, maupun HAZ.</p>
   <h4>Definisi &amp; notasi</h4><p>Batas kekerasan klasik baja karbon layanan <em>sour</em>: $\le 22\,\text{HRC}$ ($\le 248\,\text{HV}$).</p>
   <h4>Rumus &amp; prosedur</h4><p>Lakukan uji kekerasan di permukaan logam induk, logam las, dan HAZ setelah PWHT untuk memastikan tidak ada titik lokal yang melampaui $22\,\text{HRC}$.</p>
   <h4>Contoh &amp; latihan</h4><p>Sebuah katup pipa gas asam dengan badan baja lunak yang aman ($15\,\text{HRC}$) bisa tetap pecah akibat SSC apabila baut atau satu titik las tambal darurat tanpa PWHT memiliki kekerasan lokal $28\,\text{HRC}$. Latihan: sebutkan dua langkah untuk menurunkan kekerasan zona las baja karbon di bawah $22\,\text{HRC}$.</p>
-  <h4>Batas Cakupan</h4><p>Aturan khusus dan pengecualian untuk baja paduan tahan korosi (CRA) terdapat di ISO 15156-3. Sumber: NACE MR0175 / ISO 15156 (Part 1 & 2); MontiPower (2026), SCC in Industrial Steels.</p>
+  <h4>Batas Cakupan</h4><p>Aturan khusus dan pengecualian untuk baja paduan tahan korosi (CRA) terdapat di ISO 15156-3. Sumber: NACE MR0175 / ISO 15156 (Part 1 &amp; 2); NACE TM0284; API RP 571.</p>
   <h4>Keterkaitan</h4><p>Menindaklanjuti Bab 14D dan Bab 12D dengan angka standar industri resmi.</p>
   <h4>Kesalahan umum</h4><p>Hanya memeriksa kekerasan logam induk dari sertifikat pabrik tanpa memverifikasi kekerasan lokal pada zona lasan.</p>
   </details>
   <details>
   <summary><h3>D. Struktur NACE MR0175 / ISO 15156 (Bagian 1, 2, dan 3)</h3></summary>
-  <p><strong>Catatan:</strong> Fokus subbab pada struktur nace mr0175 / iso 15156 (bagian 1, 2, dan 3) dalam lingkup korosi antarbutir dan <em>stress corrosion cracking</em>.</p>
+  <p><strong>Catatan:</strong> Uraian teknis, parameter, dan batas penerapan untuk <em>Struktur NACE MR0175 / ISO 15156 (Bagian 1, 2, dan 3)</em>.</p>
   <p><strong>Brief:</strong></p>
   <h4>Tujuan</h4><p>Mengenali pembagian dokumen standar utama industri migas dalam memilih material tahan retak lingkungan gas asam.</p>
   <h4>Poin bahasan</h4><p><strong>Part 1</strong>: prinsip umum pemilihan material tahan retak dan definisi istilah; <strong>Part 2</strong>: baja karbon dan baja paduan rendah (batas $22\,\text{HRC}$, syarat uji HIC); <strong>Part 3</strong>: paduan tahan korosi/CRA (baja tahan karat austenitik, dupleks, paduan nikel, titanium).</p>
   <h4>Definisi &amp; notasi</h4><p>Tiga bagian resmi: ISO 15156-1, 15156-2, dan 15156-3.</p>
   <h4>Rumus &amp; prosedur</h4><p>Rujuk bagian standar yang sesuai berdasarkan jenis material (Part 2 untuk baja karbon, Part 3 untuk CRA) dan catat peringatan bahwa material yang lolos pun memiliki batas suhu/pH/klorida tertentu.</p>
   <h4>Contoh &amp; latihan</h4><p>Sesuai peringatan resmi NACE MR0175/ISO 15156, material CRA seperti baja tahan karat 316L tidak selalu kebal retak di layanan H$_2$S bila suhu, kadar klorida, dan tekanan parsial H$_2$S melampaui batas tabel ISO 15156-3. Latihan: bagian mana dari ISO 15156 yang wajib dirujuk saat memilih paduan Inconel 625 untuk katup sumur gas asam?</p>
-  <h4>Batas Cakupan</h4><p>Tidak menggantikan pembacaan tabel batas penuh pada dokumen resmi ISO 15156 terbaru. Sumber: NACE MR0175 / ISO 15156 (Part 1 & 2); MontiPower (2026), SCC in Industrial Steels.</p>
+  <h4>Batas Cakupan</h4><p>Tidak menggantikan pembacaan tabel batas penuh pada dokumen resmi ISO 15156 terbaru. Sumber: NACE MR0175 / ISO 15156 (Part 1 &amp; 2); NACE TM0284; API RP 571.</p>
   <h4>Keterkaitan</h4><p>Menghubungkan seluruh bahasan H$_2$S dengan panduan seleksi di Bab 16.</p>
   <h4>Kesalahan umum</h4><p>Mencantumkan klaim 'NACE compliant' pada gambar teknik tanpa menyebut kondisi batas H$_2$S, klorida, suhu, dan pH.</p>
   </details>
   <details>
   <summary><h3>E. Strategi pencegahan HIC: baja bersih (clean steel)</h3></summary>
-  <p><strong>Catatan:</strong> Fokus subbab pada strategi pencegahan hic: baja bersih (clean steel) dalam lingkup korosi antarbutir dan <em>stress corrosion cracking</em>.</p>
+  <p><strong>Catatan:</strong> Uraian teknis, parameter, dan batas penerapan untuk <em>Strategi pencegahan HIC: baja bersih (clean steel)</em>.</p>
   <p><strong>Brief:</strong></p>
   <h4>Tujuan</h4><p>Menjelaskan bagaimana pengendalian kimia pembuatan baja modern mencegah pelepuhan hidrogen dan HIC.</p>
   <h4>Poin bahasan</h4><p>Penurunan kadar sulfur ultra-rendah ($\text{S} \le 0{,}001\text{–}0{,}002\%$ berat) dan fosfor; perlakuan kalsium (<em>Ca-treatment</em>) untuk mengubah bentuk inklusi MnS pipih memanjang menjadi bulat (<em>globular</em>) yang jauh lebih aman; meminimalkan segregasi tengah pelat (<em>banding</em>).</p>
   <h4>Definisi &amp; notasi</h4><p>Batas sulfur umum untuk <em>HIC-resistant steel</em>: $\text{S} \le 0{,}002\%$ berat.</p>
   <h4>Rumus &amp; prosedur</h4><p>Wajib cantumkan spesifikasi baja tahan HIC dan syarat uji NACE TM0284 pada pengadaan pelat bejana tekan dan pipa gas asam basah.</p>
   <h4>Contoh &amp; latihan</h4><p>Dengan menurunkan sulfur dari $0{,}015\%$ ke $0{,}0015\%$ dan menambahkan kalsium untuk membulatkan inklusi sulfida, jalur perambatan retak pipih (HIC/SWC) yang biasa membelah dinding pelat menjadi hilang secara drastis. Latihan: mengapa inklusi pipih memanjang lebih berbahaya bagi HIC dibanding inklusi bulat?</p>
-  <h4>Batas Cakupan</h4><p>Proses pemurnian baja di tungku sekunder berada di rumpun Metalurgi Pembuatan Baja. Sumber: NACE MR0175 / ISO 15156 (Part 1 & 2); MontiPower (2026), SCC in Industrial Steels.</p>
+  <h4>Batas Cakupan</h4><p>Proses pemurnian baja di tungku sekunder berada di rumpun Metalurgi Pembuatan Baja. Sumber: NACE MR0175 / ISO 15156 (Part 1 &amp; 2); NACE TM0284; API RP 571.</p>
   <h4>Keterkaitan</h4><p>Menutup Bab 15 dan membuka rangkuman mitigasi lintas sudut segitiga pada Bab 16.</p>
   <h4>Kesalahan umum</h4><p>Menggunakan pelat baja karbon biasa ASTM A516 Gr. 70 tanpa spesifikasi tahan HIC pada bejana pemisah gas asam basah.</p>
   </details>
@@ -1134,7 +1134,7 @@
 
   <details>
   <summary><h3>A. Tuas 1 — Pengendalian lingkungan dan inhibitor</h3></summary>
-  <p><strong>Catatan:</strong> Fokus subbab pada tuas 1 — pengendalian lingkungan dan inhibitor dalam lingkup korosi antarbutir dan <em>stress corrosion cracking</em>.</p>
+  <p><strong>Catatan:</strong> Uraian teknis, parameter, dan batas penerapan untuk <em>Tuas 1 — Pengendalian lingkungan dan inhibitor</em>.</p>
   <p><strong>Brief:</strong></p>
   <h4>Tujuan</h4><p>Menguraikan langkah-langkah menurunkan keagresifan kimia fluida kerja maupun lingkungan luar komponen.</p>
   <h4>Poin bahasan</h4><p>Penghilangan oksigen terlarut (<em>deaeration</em>) pada sistem air tertutup; pengendalian pH dan pembatasan klorida/H$_2$S; penggunaan inhibitor korosi (termasuk penambahan air $0{,}2\%$ pada amonia anhidrat); penurunan suhu operasi di bawah ambang kritis ($\sim 50\text{–}60^\circ\text{C}$ untuk Cl-SCC).</p>
@@ -1147,7 +1147,7 @@
   </details>
   <details>
   <summary><h3>B. Tuas 2 — Pengendalian tegangan dan perbaikan desain geometri</h3></summary>
-  <p><strong>Catatan:</strong> Fokus subbab pada tuas 2 — pengendalian tegangan dan perbaikan desain geometri dalam lingkup korosi antarbutir dan <em>stress corrosion cracking</em>.</p>
+  <p><strong>Catatan:</strong> Uraian teknis, parameter, dan batas penerapan untuk <em>Tuas 2 — Pengendalian tegangan dan perbaikan desain geometri</em>.</p>
   <p><strong>Brief:</strong></p>
   <h4>Tujuan</h4><p>Menjelaskan bagaimana penghapusan tegangan sisa dan pemusat tegangan menurunkan laju inisiasi retak.</p>
   <h4>Poin bahasan</h4><p>Menghindari celah sempit tempat garam menguap pekat; memperbesar jari-jari lengkungan (<em>fillet</em>) untuk menurunkan faktor konsentrasi tegangan ($K_t$); menerapkan PWHT (baja karbon), <em>solution anneal</em> (304), <em>stress relief</em> rendah ($275^\circ\text{C}$ kuningan), atau <em>shot peening</em> (tegangan tekan permukaan).</p>
@@ -1160,7 +1160,7 @@
   </details>
   <details>
   <summary><h3>C. Tuas 3 — Peta cepat penggantian material tahan retak</h3></summary>
-  <p><strong>Catatan:</strong> Fokus subbab pada tuas 3 — peta cepat penggantian material tahan retak dalam lingkup korosi antarbutir dan <em>stress corrosion cracking</em>.</p>
+  <p><strong>Catatan:</strong> Uraian teknis, parameter, dan batas penerapan untuk <em>Tuas 3 — Peta cepat penggantian material tahan retak</em>.</p>
   <p><strong>Brief:</strong></p>
   <h4>Tujuan</h4><p>Menyajikan panduan komparatif penggantian paduan ketika lingkungan dan tegangan sulit diubah di lapangan.</p>
   <h4>Poin bahasan</h4><p>Kasus <em>weld decay</em> (304 $\to$ 304L/316L/321/347); kasus Cl-SCC (304/316 $\to$ dupleks 2205 / feritik / Alloy 825 / 625); kasus kuningan-amonia (70/30 $\to$ <em>red brass</em> / CuNi 90/10 / 316L); kasus kaustik panas (baja karbon tanpa PWHT $\to$ baja karbon + PWHT atau Alloy 400 / Ni 200).</p>
@@ -1173,7 +1173,7 @@
   </details>
   <details>
   <summary><h3>D. Tuas 4 — Pelapisan penghalang dan risiko proteksi katodik</h3></summary>
-  <p><strong>Catatan:</strong> Fokus subbab pada tuas 4 — pelapisan penghalang dan risiko proteksi katodik dalam lingkup korosi antarbutir dan <em>stress corrosion cracking</em>.</p>
+  <p><strong>Catatan:</strong> Uraian teknis, parameter, dan batas penerapan untuk <em>Tuas 4 — Pelapisan penghalang dan risiko proteksi katodik</em>.</p>
   <p><strong>Brief:</strong></p>
   <h4>Tujuan</h4><p>Memahami peran <em>coating</em> sebagai penghalang fisik elektrolit sekaligus mewaspadai efek samping proteksi katodik berlebih.</p>
   <h4>Poin bahasan</h4><p><em>Coating</em> tahan suhu (TSA/<em>thermal sprayed aluminum</em> atau epoksi fenolik) sangat efektif mencegah CUI-SCC di bawah isolasi; menghindari <em>tape wrap</em> penyekat CP pada pipa terkubur; batas potensi CP agar tidak memicu HE atau <em>high-pH SCC</em>.</p>
@@ -1186,7 +1186,7 @@
   </details>
   <details>
   <summary><h3>E. Tuas 5 — Strategi inspeksi NDT berkala berbasis risiko</h3></summary>
-  <p><strong>Catatan:</strong> Fokus subbab pada tuas 5 — strategi inspeksi ndt berkala berbasis risiko dalam lingkup korosi antarbutir dan <em>stress corrosion cracking</em>.</p>
+  <p><strong>Catatan:</strong> Uraian teknis, parameter, dan batas penerapan untuk <em>Tuas 5 — Strategi inspeksi NDT berkala berbasis risiko</em>.</p>
   <p><strong>Brief:</strong></p>
   <h4>Tujuan</h4><p>Memilih teknik uji tak merusak yang peka mendeteksi retak permukaan halus sebelum mencapai kedalaman kritis.</p>
   <h4>Poin bahasan</h4><p>Perbandingan kemampuan deteksi: <em>Dye Penetrant</em> (PT) dan <em>Magnetic Particle</em> (MT, hanya feromagnetik) untuk retak membuka ke permukaan; <em>Eddy Current</em> (EC) untuk tabung penukar kalor; <em>Phased Array UT</em> (PAUT) untuk retak dalam/sambungan las.</p>
@@ -1207,59 +1207,59 @@
 
   <details>
   <summary><h3>A. Kasus 1: Weld decay pada tangki penyimpanan asam nitrat 304</h3></summary>
-  <p><strong>Catatan:</strong> Fokus subbab pada kasus 1: weld decay pada tangki penyimpanan asam nitrat 304 dalam lingkup korosi antarbutir dan <em>stress corrosion cracking</em>.</p>
+  <p><strong>Catatan:</strong> Uraian teknis, parameter, dan batas penerapan untuk <em>Kasus 1: Weld decay pada tangki penyimpanan asam nitrat 304</em>.</p>
   <p><strong>Brief:</strong></p>
   <h4>Tujuan</h4><p>Mendiagnosis kegagalan parit korosi sejajar lasan pada tangki kimia baja tahan karat tak terstabilisasi.</p>
   <h4>Poin bahasan</h4><p>Kondisi: tangki AISI 304 ($0{,}07\%$ C) dilas tebal tanpa <em>solution annealing</em> ulang; gejala: kebocoran sepanjang garis $5\,\text{mm}$ paralel batas las setelah $18\,\text{bulan}$ operasi; verifikasi: struktur <em>ditch</em> pada ASTM A262 Practice A dan retak saat ditekuk pada Practice E.</p>
   <h4>Definisi &amp; notasi</h4><p>Solusi permanen: ganti pelat ke 304L ($\text{C} \le 0{,}03\%$) atau lakukan <em>solution annealing</em> pasca-las penuh untuk komponen kecil.</p>
   <h4>Rumus &amp; prosedur</h4><p>Lacak jarak pita korosi terhadap garis fusi lasan dan cocokkan dengan riwayat kadar karbon pada MTC.</p>
-  <h4>Contoh &amp; latihan</h4><p>Jika pemeriksaan MTC menunjukkan kadar karbon $0{,}072\%$ dan tidak ada perlakuan panas pasca-las, maka pita $4\text{–}6\,\text{mm}$ dari batas las hampir pasti mengalami deplesi Cr di bawah $12\%$ akibat pengendapan $\text{Cr}_{23}\text{C}_6$ saat pengelasan. Latihan: sebutkan mengapa memperbaiki kebocoran dengan mengelas ulang di atas pelat 304 yang sama justru memperparah pita sensitasi di sebelahnya.</p>
+  <h4>Contoh &amp; latihan</h4><p>Kasus investigasi: pelat dinding tangki asam nitrat ($\text{tebal } 12\,\text{mm}$, diameter $3{,}5\,\text{m}$, suhu $60^\circ\text{C}$) bocor di pita $4{,}5\,\text{mm}$ sebelah garis fusi setelah $18\,\text{bulan}$. Hasil MTC menunjukkan karbon aktual $0{,}072\%$ dan pengelasan multi-lapis tanpa pendinginan antar-lapis. Uji metalografi mengonfirmasi hilangnya butir permukaan sedalam $2{,}8\,\text{mm}$ serta struktur <em>ditch</em> penuh di ASTM A262 Practice A. Latihan: hitung estimasi laju penetrasi rata-rata pita terdeplesi tersebut ($2{,}8\,\text{mm} / 1{,}5\,\text{tahun} = 1{,}87\,\text{mm/tahun}$).</p>
   <h4>Batas Cakupan</h4><p>Berfokus pada analisis kasus korosi, bukan instruksi pengelasan tambal lapangan. Sumber: Fontana (1986), Corrosion Engineering; Jones (1996); Revie & Uhlig (2008).</p>
   <h4>Keterkaitan</h4><p>Menerapkan langsung Bab 3, 4A, 5A, dan 6.</p>
   <h4>Kesalahan umum</h4><p>Hanya menambal lubang bocor pada tangki 304 tersensitasi tanpa mengganti pelat atau mengendalikan masukan panas.</p>
   </details>
   <details>
   <summary><h3>B. Kasus 2: CUI-SCC pada pipa 316L berisolasi di kilang pesisir</h3></summary>
-  <p><strong>Catatan:</strong> Fokus subbab pada kasus 2: cui-scc pada pipa 316l berisolasi di kilang pesisir dalam lingkup korosi antarbutir dan <em>stress corrosion cracking</em>.</p>
+  <p><strong>Catatan:</strong> Uraian teknis, parameter, dan batas penerapan untuk <em>Kasus 2: CUI-SCC pada pipa 316L berisolasi di kilang pesisir</em>.</p>
   <p><strong>Brief:</strong></p>
   <h4>Tujuan</h4><p>Menganalisis pecahnya pipa uap baja tahan karat berisolasi yang terletak dekat pantai tropis.</p>
   <h4>Poin bahasan</h4><p>Kondisi: pipa 316L bersuhu permukaan $105^\circ\text{C}$, jaket isolasi aluminium retak sehingga air hujan membawa garam laut masuk; gejala: retak bercabang halus tegak lurus arah tegangan melingkar; uji metalografi: <strong>transgranular branching cracks</strong> (TGSCC).</p>
   <h4>Definisi &amp; notasi</h4><p>Solusi: pasang lapisan penghalang TSA atau epoksi suhu tinggi di bawah isolasi bebas klorida dan perbaiki penyegelan jaket, atau beralih ke dupleks 2205 pada zona paling parah.</p>
   <h4>Rumus &amp; prosedur</h4><p>Gunakan inspeksi NDT terfokus pada titik bawah pipa (posisi jam 6) tempat air paling sering menggenang di dalam isolasi.</p>
-  <h4>Contoh &amp; latihan</h4><p>Karena pipa bekerja di suhu $105^\circ\text{C}$ (tepat di tengah puncak CUI-SCC $80\text{–}120^\circ\text{C}$), air laut encer menguap meninggalkan garam pekat dan membelah dinding pipa 316L dalam $2\,\text{tahun}$ meski permukaan luar bebas karat merah tebal. Latihan: sebutkan dua lokasi paling rawan genangan air di bawah isolasi pipa.</p>
+  <h4>Contoh &amp; latihan</h4><p>Kasus investigasi: pipa uap 316L berdiameter $6\,\text{inci}$ ($t = 7{,}1\,\text{mm}$, tekanan kerja $12\,\text{bar}$, suhu permukaan $105^\circ\text{C}$) di kilang pesisir pecah memanjang pada posisi jam 6 di bawah isolasi wol mineral basah. Analisis endapan di dalam mulut retak menemukan kadar klorida $1.800\,\text{ppm}$ akibat evaporasi air hujan bergaram, dan penampang metalografi menunjukkan retak bercabang TGSCC menembus $6{,}4\,\text{mm}$ dari $7{,}1\,\text{mm}$ dinding. Latihan: sebutkan dua alasan mengapa inspeksi difokuskan pada posisi jam 6 dan penyangga pipa (<em>pipe support</em>).</p>
   <h4>Batas Cakupan</h4><p>Mengaplikasikan Bab 8A, 10B–10C, dan 16D. Sumber: Fontana (1986), Corrosion Engineering; Jones (1996); Revie & Uhlig (2008).</p>
   <h4>Keterkaitan</h4><p>Menunjukkan bahaya klasik lingkungan pesisir tropis Indonesia.</p>
   <h4>Kesalahan umum</h4><p>Mengganti pipa 316L yang pecah akibat CUI-SCC dengan pipa 316L baru tanpa memperbaiki isolasi dan pelapisan pelindung.</p>
   </details>
   <details>
   <summary><h3>C. Kasus 3: Season cracking pada mur konektor gas kuningan</h3></summary>
-  <p><strong>Catatan:</strong> Fokus subbab pada kasus 3: season cracking pada mur konektor gas kuningan dalam lingkup korosi antarbutir dan <em>stress corrosion cracking</em>.</p>
+  <p><strong>Catatan:</strong> Uraian teknis, parameter, dan batas penerapan untuk <em>Kasus 3: Season cracking pada mur konektor gas kuningan</em>.</p>
   <p><strong>Brief:</strong></p>
   <h4>Tujuan</h4><p>Mengevaluasi retak membelah memanjang pada mur pipa kuningan $70/30$ yang baru dipasang beberapa bulan.</p>
   <h4>Poin bahasan</h4><p>Kondisi: komponen kuningan hasil pembentukan dingin tanpa <em>stress relief</em>, dikencangkan kuat dan diuji kebocoran memakai cairan pembersih mengandung amina/amonia; gejala: retak aksial tunggal dan bercabang tajam membelah dinding mur.</p>
   <h4>Definisi &amp; notasi</h4><p>Solusi: ganti cairan uji ke produk tersertifikasi ASTM G186, batasi torsi pengencangan, terapkan <em>stress relief</em> $275^\circ\text{C}$, atau ganti material ke baja tahan karat 316L.</p>
   <h4>Rumus &amp; prosedur</h4><p>Periksa riwayat bahan kimia yang pernah disentuhkan ke permukaan kuningan selama perakitan maupun pembersihan ruang.</p>
-  <h4>Contoh &amp; latihan</h4><p>Mur yang mengalami retak aksial (sejajar sumbu ulir) menunjukkan dominasi tegangan tarik melingkar (<em>hoop stress</em>) akibat pengencangan berlebih dan tegangan sisa pembentukan dingin, diperparah oleh kontak amonia lembap. Latihan: sebutkan suhu pemanasan pelepas tegangan aman bagi kuningan agar tidak kehilangan kekuatannya.</p>
+  <h4>Contoh &amp; latihan</h4><p>Kasus investigasi: mur konektor gas kuningan $70/30$ ($\text{OD } 24\,\text{mm}$, tebal dinding $3{,}5\,\text{mm}$, torsi pasang terukur $45\,\text{N}\cdot\text{m}$ melebihi batas $28\,\text{N}\cdot\text{m}$) pecah aksial setelah $10\,\text{minggu}$ terpapar semprotan uji bocor berbasis amina. Pemeriksaan mikroskop menunjukkan retak intergranular sepanjang $14\,\text{mm}$ dimulai dari puncak ulir dalam. Latihan: sebutkan rasio kenaikan torsi berlebih terhadap batas desain ($45/28 = 1{,}61\times$) dan rekomendasi dua tindakan korektif permanen.</p>
   <h4>Batas Cakupan</h4><p>Mengaplikasikan Bab 11A–11E. Sumber: Fontana (1986), Corrosion Engineering; Jones (1996); Revie & Uhlig (2008).</p>
   <h4>Keterkaitan</h4><p>Menjadi peringatan praktis bagi instalasi gas dan instrumentasi.</p>
   <h4>Kesalahan umum</h4><p>Menyimpulkan mur kuningan pecah semata-mata karena cacat cor pabrik tanpa menyelidiki riwayat kontak cairan beramonia.</p>
   </details>
   <details>
   <summary><h3>D. Kasus 4: Retak kaustik pada bejana baja karbon tanpa PWHT</h3></summary>
-  <p><strong>Catatan:</strong> Fokus subbab pada kasus 4: retak kaustik pada bejana baja karbon tanpa pwht dalam lingkup korosi antarbutir dan <em>stress corrosion cracking</em>.</p>
+  <p><strong>Catatan:</strong> Uraian teknis, parameter, dan batas penerapan untuk <em>Kasus 4: Retak kaustik pada bejana baja karbon tanpa PWHT</em>.</p>
   <p><strong>Brief:</strong></p>
   <h4>Tujuan</h4><p>Menganalisis kebocoran retak intergranular di dekat sambungan las bejana penyimpan soda api (NaOH) panas.</p>
   <h4>Poin bahasan</h4><p>Kondisi: bejana baja karbon menyimpan NaOH $25\%$ bersuhu $80^\circ\text{C}$, tidak menjalani PWHT saat pabrikasi; gejala: rembesan putih kerak soda api di tepi jalur las luar; metalografi: retak intergranular mengikuti batas butir ferit.</p>
   <h4>Definisi &amp; notasi</h4><p>Solusi: lakukan pemeriksaan NDT seluruh lasan, terapkan PWHT $620^\circ\text{C}$ untuk bejana baru/perbaikan besar, atau gunakan paduan nikel bila suhu dan konsentrasi melampaui batas kaustik.</p>
   <h4>Rumus &amp; prosedur</h4><p>Rujuk batas suhu dan konsentrasi pada <em>caustic service chart</em> NACE sebelum menaikkan suhu operasi tangki soda api.</p>
-  <h4>Contoh &amp; latihan</h4><p>Munculnya kerak kristal putih di garis las luar (<em>caustic weeping</em>) merupakan tanda klasik kebocoran awal SCC kaustik melalui retak rambut antarbutir di sekitar tegangan sisa lasan. Latihan: sebutkan mengapa peningkatan suhu operasi tangki NaOH dari $40^\circ\text{C}$ ke $80^\circ\text{C}$ tiba-tiba memicu retak meski bejana sudah aman $5\,\text{tahun}$.</p>
+  <h4>Contoh &amp; latihan</h4><p>Kasus investigasi: bejana penyimpan NaOH $25\%$ ($t = 16\,\text{mm}$, diameter $2{,}8\,\text{m}$, suhu $82^\circ\text{C}$) tanpa PWHT mengalami rembesan kristal putih (<em>caustic weeping</em>) sepanjang $40\,\text{mm}$ pada sambungan las melingkar. Uji kekerasan portabel menunjukkan zona HAZ mencapai $215\,\text{HBW}$ dan uji PAUT mendeteksi retak berorientasi intergranular sedalam $9{,}5\,\text{mm}$ dari permukaan dalam. Latihan: sebutkan apakah bejana layak langsung dilanjutkan operasinya atau wajib dihentikan untuk perbaikan penuh.</p>
   <h4>Batas Cakupan</h4><p>Mengaplikasikan Bab 12A dan 12D. Sumber: Fontana (1986), Corrosion Engineering; Jones (1996); Revie & Uhlig (2008).</p>
   <h4>Keterkaitan</h4><p>Menunjukkan sensitivitas kuat suhu pada retak kaustik baja karbon.</p>
   <h4>Kesalahan umum</h4><p>Mengabaikan rembesan kerak putih halus di sepanjang lasan tangki NaOH karena mengira hanya tumpahan dari luar.</p>
   </details>
   <details>
   <summary><h3>E. Kasus 5: Alur investigasi kegagalan retak korosi (6 langkah)</h3></summary>
-  <p><strong>Catatan:</strong> Fokus subbab pada kasus 5: alur investigasi kegagalan retak korosi (6 langkah) dalam lingkup korosi antarbutir dan <em>stress corrosion cracking</em>.</p>
+  <p><strong>Catatan:</strong> Uraian teknis, parameter, dan batas penerapan untuk <em>Kasus 5: Alur investigasi kegagalan retak korosi (6 langkah)</em>.</p>
   <p><strong>Brief:</strong></p>
   <h4>Tujuan</h4><p>Menyusun prosedur ringkas investigasi lapangan agar diagnosis membedakan IGC, SCC, HE, dan <em>fatigue</em> berjalan akurat.</p>
   <h4>Poin bahasan</h4><p>Enam langkah: (1) kumpulkan data operasi &amp; riwayat pabrikasi/MTC; (2) dokumentasi foto &amp; orientasi retak terhadap tegangan; (3) uji NDT sekitar area retak; (4) ambil sampel untuk uji kimia/Deposit di permukaan retak; (5) analisis metalografi penampang melintang (TG vs IG, bercabang vs lurus); (6) uji kekerasan/asam bila dicurigai HE/SSC.</p>
@@ -1280,7 +1280,7 @@
 
   <details>
   <summary><h3>A. Daftar periksa rekayasa pencegahan IGC, SCC, dan HE</h3></summary>
-  <p><strong>Catatan:</strong> Fokus subbab pada daftar periksa rekayasa pencegahan igc, scc, dan he dalam lingkup korosi antarbutir dan <em>stress corrosion cracking</em>.</p>
+  <p><strong>Catatan:</strong> Uraian teknis, parameter, dan batas penerapan untuk <em>Daftar periksa rekayasa pencegahan IGC, SCC, dan HE</em>.</p>
   <p><strong>Brief:</strong></p>
   <h4>Tujuan</h4><p>Menyediakan panduan tinjauan desain ringkas bagi insinyur material sebelum menyetujui gambar pabrikasi dan spesifikasi pengadaan.</p>
   <h4>Poin bahasan</h4><p>Checklist 5 butir: (1) cek apakah ada paparan $450\text{–}850^\circ\text{C}$/lasan (pilih grade L/stabilisasi/anneal); (2) cek keberadaan pasangan pemicu SCC (Cl$^-$, NH$_3$, NaOH, H$_2$S); (3) cek tegangan sisa &amp; rencana PWHT/<em>shot peening</em>; (4) cek kekerasan maksimum ($\le 22\,\text{HRC}$ untuk H$_2$S) &amp; baking pasca-<em>plating</em>; (5) tetapkan uji penerimaan (ASTM A262/G36/G37/ISO 15156).</p>
@@ -1293,7 +1293,7 @@
   </details>
   <details>
   <summary><h3>B. Perbandingan cepat seluruh mekanisme retak korosi di Buku 17</h3></summary>
-  <p><strong>Catatan:</strong> Fokus subbab pada perbandingan cepat seluruh mekanisme retak korosi di buku 17 dalam lingkup korosi antarbutir dan <em>stress corrosion cracking</em>.</p>
+  <p><strong>Catatan:</strong> Uraian teknis, parameter, dan batas penerapan untuk <em>Perbandingan cepat seluruh mekanisme retak korosi di Buku 17</em>.</p>
   <p><strong>Brief:</strong></p>
   <h4>Tujuan</h4><p>Menyatukan seluruh mekanisme utama (IGC, TGSCC, IGSCC, Season Cracking, Caustic SCC, HE, SSC, HIC) ke dalam satu peta acuan akhir.</p>
   <h4>Poin bahasan</h4><p>Perbandingan ringkas pemicu kimia, kebutuhan tegangan tarik, morfologi (IG vs TG), dan metode uji standar yang paling sesuai.</p>
@@ -1306,23 +1306,23 @@
   </details>
   <details>
   <summary><h3>C. Arah riset modern: grain boundary engineering dan aditif manufaktur</h3></summary>
-  <p><strong>Catatan:</strong> Fokus subbab pada arah riset modern: grain boundary engineering dan aditif manufaktur dalam lingkup korosi antarbutir dan <em>stress corrosion cracking</em>.</p>
+  <p><strong>Catatan:</strong> Uraian teknis, parameter, dan batas penerapan untuk <em>Arah riset modern: grain boundary engineering dan aditif manufaktur</em>.</p>
   <p><strong>Brief:</strong></p>
   <h4>Tujuan</h4><p>Memperkenalkan secara singkat tren riset terkini dalam meningkatkan ketahanan terhadap IGC dan SCC.</p>
   <h4>Poin bahasan</h4><p><em>Grain boundary engineering</em> (GBE: memperbesar proporsi batas butir khusus sudut rendah/CSL $\Sigma 3$ yang jauh lebih tahan presipitasi karbida dan retak antarbutir); tantangan ketahanan SCC pada komponen baja tahan karat hasil cetak 3D logam (<em>additive manufacturing</em>) akibat tegangan sisa termal tinggi dan struktur mikro kolumnar.</p>
   <h4>Definisi &amp; notasi</h4><p>Fraksi batas butir CSL (<em>Coincident Site Lattice</em>).</p>
   <h4>Rumus &amp; prosedur</h4><p>Pantau hasil uji standar (A262/G36/DL-EPR) ketika menerapkan komponen hasil proses manufaktur baru di lingkungan korosif.</p>
   <h4>Contoh &amp; latihan</h4><p>Baja tahan karat 316L yang dicetak melalui <em>laser powder bed fusion</em> dapat menyimpan tegangan sisa tarik tinggi dan segregasi mikro sehingga memerlukan perlakuan panas pelepas tegangan yang tepat agar tidak rentan retak korosi. Latihan: sebutkan mengapa batas butir khusus ($\Sigma 3$) lebih tahan IGC dibanding batas butir acak sudut tinggi.</p>
-  <h4>Batas Cakupan</h4><p>Uraian riset bersifat pengantar wawasan; rincian manufaktur aditif berada di cabang Manufaktur. Sumber: ASTM A262-15; ASTM G36-94(2018); ASTM G37; NACE MR0175 / ISO 15156; Fontana (1986).</p>
+  <h4>Batas Cakupan</h4><p>Uraian riset bersifat pengantar wawasan; rincian manufaktur aditif berada di cabang Manufaktur. Sumber: MDPI Metals (2024), Intergranular Corrosion Analysis (konteks karakterisasi mutakhir); tinjauan konseptual literatur korosi modern.</p>
   <h4>Keterkaitan</h4><p>Melengkapi perspektif masa depan sebelum rujukan bibliografis di Bab 18D.</p>
   <h4>Kesalahan umum</h4><p>Mengira sifat tahan korosi baja cetak 3D otomatis persis sama dengan baja tempa standar ter-<em>anneal</em>.</p>
   </details>
   <details>
   <summary><h3>D. Verifikasi rujukan primer dan standar utama Buku 17</h3></summary>
-  <p><strong>Catatan:</strong> Fokus subbab pada verifikasi rujukan primer dan standar utama buku 17 dalam lingkup korosi antarbutir dan <em>stress corrosion cracking</em>.</p>
+  <p><strong>Catatan:</strong> Uraian teknis, parameter, dan batas penerapan untuk <em>Verifikasi rujukan primer dan standar utama Buku 17</em>.</p>
   <p><strong>Brief:</strong></p>
   <h4>Tujuan</h4><p>Menyajikan daftar lengkap standar industri dan literatur otoritatif yang menopang seluruh angka, uji, dan rekomendasi teknis Buku 17.</p>
-  <h4>Poin bahasan</h4><p>Standar internasional: <strong>ASTM A262-15</strong> (uji IGC baja tahan karat austenitik: Practice A, C, E); <strong>ASTM G36-94(2018)</strong> (uji Cl-SCC MgCl$_2$ mendidih); <strong>ASTM G30-22</strong> (spesimen U-bend); <strong>ASTM G37</strong> (larutan Mattsson kuningan); <strong>ASTM G129</strong> (SSRT); <strong>ASTM G186-05(2021)</strong> (detektor bocor gas kuningan); <strong>NACE MR0175 / ISO 15156</strong> (SSC/HIC/SOHIC layanan H$_2$S). Literatur akademik &amp; teknis: Fontana (1986), Jones (1996), Revie &amp; Uhlig (2008), U.S. NRC (1983, LTS), dan MDPI Metals (2024, DL-EPR).</p>
+  <h4>Poin bahasan</h4><p>Standar internasional: <strong>ASTM A262-15</strong> (uji IGC baja tahan karat austenitik: Practice A, C, E); <strong>ASTM G36-94(2018)</strong> (uji Cl-SCC MgCl$_2$ mendidih); <strong>ASTM G30-22</strong> (spesimen U-bend); <strong>ASTM G37</strong> (larutan Mattsson kuningan); <strong>ASTM G129</strong> (SSRT); <strong>ASTM G186-05(2021)</strong> (detektor bocor gas kuningan); <strong>NACE MR0175 / ISO 15156</strong> (SSC/HIC/SOHIC layanan H$_2$S). Literatur akademik &amp; teknis: Fontana (1986), Jones (1996), Revie &amp; Uhlig (2008), U.S. NRC (1983, LTS), MDPI Metals (2024, DL-EPR), <strong>API RP 571</strong> (mekanisme kerusakan peralatan kilang), <strong>NACE TM0284</strong> (uji HIC), serta <strong>ASTM B850</strong> (baking pasca-<em>plating</em>).</p>
   <h4>Definisi &amp; notasi</h4><p>Tiga pilar rujukan: standar uji (ASTM), standar layanan migas (NACE/ISO), dan buku teks korosi klasik.</p>
   <h4>Rumus &amp; prosedur</h4><p>Pastikan seluruh angka ambang (suhu, kadar karbon, rasio Ti/Nb, kekerasan $22\,\text{HRC}$, pH) merujuk tepat pada edisi standar resminya.</p>
   <h4>Contoh &amp; latihan</h4><p>Setiap batas praktis seperti suhu kritis CUI-SCC ($50\text{–}175^\circ\text{C}$), rasio stoikiometri $\text{Cr}_{23}\text{C}_6$ ($16{,}6:1$), dan batas kekerasan layanan <em>sour</em> ($22\,\text{HRC}$) telah ditambatkan langsung pada standar ASTM, ISO 15156, dan buku teks acuan. Latihan: sebutkan standar ASTM yang tepat untuk menguji apakah cairan semprot sabun gas aman bagi konektor kuningan.</p>
@@ -1332,7 +1332,7 @@
   </details>
   <details>
   <summary><h3>E. Transisi menuju Buku 18, Buku 19, dan Buku 32</h3></summary>
-  <p><strong>Catatan:</strong> Fokus subbab pada transisi menuju buku 18, buku 19, dan buku 32 dalam lingkup korosi antarbutir dan <em>stress corrosion cracking</em>.</p>
+  <p><strong>Catatan:</strong> Uraian teknis, parameter, dan batas penerapan untuk <em>Transisi menuju Buku 18, Buku 19, dan Buku 32</em>.</p>
   <p><strong>Brief:</strong></p>
   <h4>Tujuan</h4><p>Menutup Buku 17 dengan memetakan kesinambungan studi korosi dan material ke buku-buku berikutnya dalam cabang Material dan Metalurgi.</p>
   <h4>Poin bahasan</h4><p>Rangkuman kompetensi Buku 17 (sensitasi, <em>weld decay</em>, IGC, segitiga SCC, kasus klasik, pengujian standar, dan pengantar HE/SSC). Jembatan lanjut: <strong>Buku 18</strong> (<em>Korosi Temperatur Tinggi: Oksidasi dan Sulfidasi</em>) untuk serangan tanpa air cair di suhu tinggi; <strong>Buku 19</strong> (<em>Baja Tahan Karat: Mengapa Tetap Bisa Berkarat</em>) untuk kajian lengkap kelas baja tahan karat; dan <strong>Buku 32</strong> untuk retak dingin/HE khusus proses pengelasan.</p>
