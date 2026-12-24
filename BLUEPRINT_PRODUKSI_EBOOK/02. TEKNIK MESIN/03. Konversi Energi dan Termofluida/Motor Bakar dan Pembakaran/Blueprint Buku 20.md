@@ -616,7 +616,7 @@
   <h4>Rumus &amp; prosedur</h4><p>Gunakan uji bengkel untuk mendiagnosis kesehatan pembakaran/katalis dan uji tipe baru untuk sertifikasi desain.</p>
   <h4>Contoh &amp; latihan</h4><p>Kendaraan bensin sehat ber-TWC umumnya mencatat <code>CO < 0,1%</code> dan <code>HC < 50 ppm</code> saat uji <em>idle</em> panas di bengkel, jauh lebih ketat daripada mobil tua berkarburator yang masih diberi ambang batas lebih longgar. Latihan: jelaskan alasan uji emisi <em>idle</em> tidak dapat mengukur emisi NOx puncak.</p>
   <h4>Batas Cakupan</h4><p>Tidak membahas tarif atau regulasi perizinan uji emisi daerah. Sumber: Permen LHK No. P.20/MENLHK/SETJEN/KUM.1/3/2017 (2017).</p>
-  <h4>Keterkaitan</h4><p>Menyiapkan pembahasan alat ukur bengkel di Bab 15.</p>
+  <h4>Keterkaitan</h4><p>Menyiapkan pembahasan alat ukur bengkel di Bab 13.</p>
   <h4>Kesalahan umum</h4><p>Mengira lulus uji emisi <em>idle</em> di bengkel berarti mobil otomatis tersertifikasi Euro 6.</p>
   </details>
 
