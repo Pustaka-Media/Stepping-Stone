@@ -51,7 +51,7 @@
   <h4>Rumus &amp; prosedur</h4><p>Laju siklus per silinder = N / n_R. Daya poros total = n_silinder × (W_siklus) × (N / n_R).</p>
   <h4>Contoh &amp; latihan</h4><p>Mesin 4-langkah 4-silinder berputar pada 3.000 rpm (50 rps) menghasilkan 50/2 = 25 siklus/detik per silinder (100 ledakan/detik total). Mesin 2-langkah sekelas menghasilkan 200 ledakan/detik. Latihan: hitung laju siklus total mesin 4-langkah 6-silinder pada 2.400 rpm (jawaban: 120 siklus/s).</p>
   <h4>Batas Cakupan</h4><p>Meskipun 2-stroke memberi 2× frekuensi usaha, daya aktual biasanya ~1,4–1,6× karena sebagian langkah dipakai pembilasan (scavenging) dan risiko emisi hidrokarbon tak terbakar.</p>
-  <h4>Keterkaitan</h4><p>Prasyarat: 1A. Dipakai pada rumus daya dan BMEP Bab 2. Rujukan: Heywood (2018), §1.10; Pulkrabek (2003), Bab 1.</p>
+  <h4>Keterkaitan</h4><p>Prasyarat: 1A. Dipakai pada rumus daya dan BMEP Bab 2. Rujukan: Heywood (2018), §1.10; Pulkrabek (2004), Bab 1.</p>
   <h4>Kesalahan umum</h4><p>Lupa memasukkan faktor n_R = 2 saat menghitung daya mesin 4-langkah dari kerja per siklus.</p>
   </details>
   <details>
@@ -191,7 +191,7 @@
   <h4>Rumus &amp; prosedur</h4><p>Efisiensi termal umum siklus tertutup: η_th = W_net / Q_in = 1 − Q_out / Q_in.</p>
   <h4>Contoh &amp; latihan</h4><p>Pada model udara standar dingin, k tetap 1,40 sepanjang siklus. Bila memakai nilai rata-rata udara suhu tinggi (cold vs hot air standard), k efektif turun menuju ~1,30–1,35 sehingga efisiensi prediksi menjadi jauh lebih realistis. Latihan: sebutkan proses nyata yang diabaikan oleh asumsi siklus tertutup (jawaban: rugi pemompaan langkah buang–isap dan perubahan komposisi gas).</p>
   <h4>Batas Cakupan</h4><p>Siklus udara standar tidak mampu memprediksi emisi NOx, CO, maupun gejala knocking secara langsung.</p>
-  <h4>Keterkaitan</h4><p>Prasyarat: Bab 1–2. Fondasi Bab 4–8. Rujukan: Heywood (2018), §5.2–5.4; Pulkrabek (2003), Bab 3.</p>
+  <h4>Keterkaitan</h4><p>Prasyarat: Bab 1–2. Fondasi Bab 4–8. Rujukan: Heywood (2018), §5.2–5.4; Pulkrabek (2004), Bab 3.</p>
   <h4>Kesalahan umum</h4><p>Menggunakan nilai k = 1,40 untuk memprediksi efisiensi absolut mesin aktual tanpa menyadari bias optimistisnya.</p>
   </details>
   <details>
@@ -243,7 +243,7 @@
   <h4>Rumus &amp; prosedur</h4><p>η_Carnot = 1 − T₁/T_peak. Selalu verifikasi η_siklus &lt; η_Carnot sebagai sanity check mutlak.</p>
   <h4>Contoh &amp; latihan</h4><p>Jika suhu masuk T₁ = 300 K dan suhu puncak gas T₃ = 2.400 K, batas mutlak Carnot = 1 − 300/2.400 = 87,5%. Mesin Otto pada r = 10 hanya meraih ~60% (ideal) karena kalor tidak seluruhnya ditambahkan pada 2.400 K. Latihan: berapa η_Carnot jika T_max = 1.800 K dan T_min = 300 K? (jawaban: 83,3%).</p>
   <h4>Batas Cakupan</h4><p>Pada suhu aktual &gt; 2.500 K, batasan material logam dan disosiasi gas mencegah peningkatan T_max lebih jauh.</p>
-  <h4>Keterkaitan</h4><p>Prasyarat: 3D. Rujukan: Heywood (2018), §5.4; Pulkrabek (2003), Bab 3.</p>
+  <h4>Keterkaitan</h4><p>Prasyarat: 3D. Rujukan: Heywood (2018), §5.4; Pulkrabek (2004), Bab 3.</p>
   <h4>Kesalahan umum</h4><p>Menyajikan hasil hitungan efisiensi siklus di atas efisiensi Carnot akibat kesalahan konversi suhu °C vs K.</p>
   </details>
 </details>
@@ -261,7 +261,7 @@
   <h4>Rumus &amp; prosedur</h4><p>T₂ = T₁·r^(k−1); T₃ = T₂ + q_in/c_v; T₄ = T₃·r^(1−k); η_Otto = 1 − 1/r^(k−1).</p>
   <h4>Contoh &amp; latihan</h4><p>Mesin Otto ideal (r = 9, k = 1,4, T₁ = 300 K, P₁ = 100 kPa, q_in = 1.200 kJ/kg): T₂ = 722,5 K, P₂ = 2.167 kPa; T₃ = 722,5 + 1.200/0,718 = 2.393,8 K, P₃ = P₂(T₃/T₂) = 7.181 kPa; T₄ = 993,9 K. Efisiensi η_Otto = 1 − 9^(−0,4) = 58,5%, kerja bersih w_net = 701,7 kJ/kg. Latihan: hitung q_out = c_v(T₄ − T₁) dan verifikasi w_net = q_in − q_out (jawaban: q_out = 498,2 kJ/kg; w_net = 701,8 kJ/kg).</p>
   <h4>Batas Cakupan</h4><p>Dalam perhitungan ideal di atas, q_in tidak memengaruhi efisiensi η_Otto (selama k konstan), hanya menaikkan T₃, P₃, dan MEP.</p>
-  <h4>Keterkaitan</h4><p>Prasyarat: 3A–3B. Dibandingkan dengan Diesel pada Bab 5. Rujukan: Heywood (2018), §5.4.1; Pulkrabek (2003), Bab 3.</p>
+  <h4>Keterkaitan</h4><p>Prasyarat: 3A–3B. Dibandingkan dengan Diesel pada Bab 5. Rujukan: Heywood (2018), §5.4.1; Pulkrabek (2004), Bab 3.</p>
   <h4>Kesalahan umum</h4><p>Menggunakan c_p alih-alih c_v pada proses penambahan kalor volume konstan 2→3.</p>
   </details>
   <details>
@@ -300,7 +300,7 @@
   <h4>Rumus &amp; prosedur</h4><p>Untuk menghindari knocking pada bensin reguler (RON 90–92), r geometris dijaga ~9–10,5; bensin oktan tinggi (RON 98) atau E85 memungkinkan r lebih tinggi atau waktu pengapian lebih maju.</p>
   <h4>Contoh &amp; latihan</h4><p>Pendinginan evaporatif bahan bakar pada sistem Gasoline Direct Injection (GDI) menurunkan suhu muatan kompresi T₂ sekitar 20–40 K sehingga menaikkan batas r aman sekitar 1,0–1,5 poin tanpa knocking. Latihan: mengapa turbocharging biasanya menuntut rasio kompresi geometris yang lebih rendah? (jawaban: karena tekanan &amp; suhu masuk yang tinggi memperbesar risiko knocking di TMA).</p>
   <h4>Batas Cakupan</h4><p>Kontrol knocking aktual dilakukan dinamis oleh ECU melalui sensor getaran (knock sensor) yang memundurkan waktu pengapian.</p>
-  <h4>Keterkaitan</h4><p>Prasyarat: 1A dan 4A. Rujukan: Heywood (2018), Bab 9; Pulkrabek (2003), Bab 7.</p>
+  <h4>Keterkaitan</h4><p>Prasyarat: 1A dan 4A. Rujukan: Heywood (2018), Bab 9; Pulkrabek (2004), Bab 7.</p>
   <h4>Kesalahan umum</h4><p>Mencampur pemahaman bahwa oktan tinggi mengandung energi kalor (kJ/kg) lebih besar (padahal hanya lebih tahan autoignition!).</p>
   </details>
   <details>
@@ -329,9 +329,9 @@
   <h4>Poin bahasan</h4><p>1→2 kompresi isentropik; 2→3 penambahan kalor tekanan konstan (injeksi bahan bakar bertahap); 3→4 ekspansi isentropik; 4→1 pelepasan kalor volume konstan.</p>
   <h4>Definisi &amp; notasi</h4><p>r = V₁/V₂ rasio kompresi [-]; r_c = V₃/V₂ = T₃/T₂ rasio pancung (cutoff ratio) [-].</p>
   <h4>Rumus &amp; prosedur</h4><p>q_in = c_p(T₃ − T₂). Efisiensi: η_Diesel = 1 − (1/r^(k−1)) · [ (r_c^k − 1) / (k(r_c − 1)) ].</p>
-  <h4>Contoh &amp; latihan</h4><p>Mesin Diesel ideal (r = 18, r_c = 2,0, k = 1,4, T₁ = 300 K, P₁ = 100 kPa): T₂ = 300×18^0,4 = 953,3 K; T₃ = 2×953,3 = 1.906,6 K; q_in = 1,005×953,3 = 958,1 kJ/kg. Faktor cutoff = (2^1,4 − 1)/(1,4×1) = 1,1707; 18^(−0,4) = 0,3147; sehingga η_Diesel = 1 − 0,3147×1,1707 = 63,2%. Latihan: hitung efisiensi bila r_c diperbesar menjadi 2,5 pada r = 18 (jawaban: 60,7%, turun!).</p>
+  <h4>Contoh &amp; latihan</h4><p>Mesin Diesel ideal (r = 18, r_c = 2,0, k = 1,4, T₁ = 300 K, P₁ = 100 kPa): T₂ = 300×18^0,4 = 953,3 K; T₃ = 2×953,3 = 1.906,6 K; q_in = 1,005×953,3 = 958,1 kJ/kg. Faktor cutoff = (2^1,4 − 1)/(1,4×1) = 1,1707; 18^(−0,4) = 0,3147; sehingga η_Diesel = 1 − 0,3147×1,1707 = 63,2%. Latihan: hitung efisiensi bila r_c diperbesar menjadi 2,5 pada r = 18 (jawaban: 60,9%, turun!).</p>
   <h4>Batas Cakupan</h4><p>Tidak seperti Otto, efisiensi Diesel bergantung pada jumlah beban (melalui r_c): beban ringan (r_c kecil) lebih efisien!</p>
-  <h4>Keterkaitan</h4><p>Prasyarat: 3A–3B dan 4A. Rujukan: Heywood (2018), §5.4.2; Pulkrabek (2003), Bab 3.</p>
+  <h4>Keterkaitan</h4><p>Prasyarat: 3A–3B dan 4A. Rujukan: Heywood (2018), §5.4.2; Pulkrabek (2004), Bab 3.</p>
   <h4>Kesalahan umum</h4><p>Memakai c_v (bukan c_p) saat menghitung q_in pada proses tekanan konstan 2→3 siklus Diesel.</p>
   </details>
   <details>
@@ -368,7 +368,7 @@
   <h4>Poin bahasan</h4><p>Pengaturan daya diesel via jumlah bahan bakar (quality governing), bukan throttle udara (quantity governing); pengurangan q_in mengecilkan r_c mendekati 1 sehingga η_Diesel mendekati η_Otto pada r tinggi.</p>
   <h4>Definisi &amp; notasi</h4><p>λ = AFR/AFR_st bervariasi dari ~1,2 (beban penuh) hingga &gt; 5,0 (idle).</p>
   <h4>Rumus &amp; prosedur</h4><p>Pada beban ringan, r_c turun menuju 1,0 → suku koreksi cutoff turun mendekati 1,0 → efisiensi termal meningkat!</p>
-  <h4>Contoh &amp; latihan</h4><p>Pada mesin diesel r = 18, menurunkan beban dari r_c = 2,5 ke r_c = 1,5 menaikkan efisiensi udara standar ideal dari 60,7% menjadi 65,6%! Bandingkan dengan bensin yang justru tercekik throttle. Latihan: mengapa mesin diesel tidak dapat bekerja pada campuran terlalu kaya (λ &lt; 1,15)? (jawaban: memicu pembakaran tidak sempurna dan jelaga/asap hitam tebal).</p>
+  <h4>Contoh &amp; latihan</h4><p>Pada mesin diesel r = 18, menurunkan beban dari r_c = 2,5 ke r_c = 1,5 menaikkan efisiensi udara standar ideal dari 60,9% menjadi 65,6%! Bandingkan dengan bensin yang justru tercekik throttle. Latihan: mengapa mesin diesel tidak dapat bekerja pada campuran terlalu kaya (λ &lt; 1,15)? (jawaban: memicu pembakaran tidak sempurna dan jelaga/asap hitam tebal).</p>
   <h4>Batas Cakupan</h4><p>Pada beban sangat rendah/idle, efisiensi bersih (brake) tetap turun karena porsi gesekan FMEP relatif membesar.</p>
   <h4>Keterkaitan</h4><p>Prasyarat: 4E dan 5A. Rujukan: Heywood (2018), Bab 1 dan 5.</p>
   <h4>Kesalahan umum</h4><p>Mengira mesin diesel mengatur daya menggunakan katup kupu-kupu di intake manifold seperti mesin bensin klasik.</p>
@@ -401,7 +401,7 @@
   <h4>Rumus &amp; prosedur</h4><p>T₂ = T₁·r^(k−1); T₃ = T₂·r_p; T₄ = T₃·r_c; T₅ = T₄·(r_c/r)^(k−1).</p>
   <h4>Contoh &amp; latihan</h4><p>Pada mesin diesel putaran tinggi (otomotif modern), sebagian bahan bakar terbakar sangat cepat selama tunda pengapian (menyerupai 2→3 Otto), diikuti pembakaran terkendali difusi (menyerupai 3→4 Diesel). Latihan: sebutkan nilai khusus r_p dan r_c yang mereduksi siklus Dual menjadi Otto murni (jawaban: r_c = 1,0) dan Diesel murni (jawaban: r_p = 1,0).</p>
   <h4>Batas Cakupan</h4><p>Penentuan pembagian fraksi kalor antara volume konstan dan tekanan konstan memerlukan data eksperimen diagram indikator.</p>
-  <h4>Keterkaitan</h4><p>Prasyarat: 4A dan 5A. Rujukan: Heywood (2018), §5.4.3; Pulkrabek (2003), Bab 3.</p>
+  <h4>Keterkaitan</h4><p>Prasyarat: 4A dan 5A. Rujukan: Heywood (2018), §5.4.3; Pulkrabek (2004), Bab 3.</p>
   <h4>Kesalahan umum</h4><p>Menggunakan hanya salah satu rumus c_v atau c_p untuk seluruh kalor masuk pada siklus Dual.</p>
   </details>
   <details>
@@ -471,7 +471,7 @@
   <h4>Rumus &amp; prosedur</h4><p>Evaluasi efisiensi dari T₁, T₂, T₃, T₄ dengan T₂ = T₁·r_c^(k−1), T₄ = T₃/r_e^(k−1), q_in = c_v(T₃−T₂), dan q_out = c_p(T₄−T₁) saat ekspansi penuh ke P₁.</p>
   <h4>Contoh &amp; latihan</h4><p>Pada ekspansi lebih panjang (misal r_c = 10, r_e = 14) gas diekstrak lebih lama sehingga suhu gas buang turun dan efisiensi termal naik 3–5 poin persen dibandingkan Otto r = 10. Latihan: mengapa siklus Atkinson murni menghasilkan BMEP lebih rendah dibanding Otto? (jawaban: karena langkah isap efektif lebih pendek sehingga udara masuk lebih sedikit).</p>
   <h4>Batas Cakupan</h4><p>Ekspansi penuh hingga P₄ = P₁ pada beban penuh memerlukan silinder sangat besar sehingga kurang praktis secara mekanis tanpa sistem hibrida.</p>
-  <h4>Keterkaitan</h4><p>Prasyarat: 4A dan 6E. Rujukan: Heywood (2018), §5.4.4; Pulkrabek (2003), Bab 3.</p>
+  <h4>Keterkaitan</h4><p>Prasyarat: 4A dan 6E. Rujukan: Heywood (2018), §5.4.4; Pulkrabek (2004), Bab 3.</p>
   <h4>Kesalahan umum</h4><p>Mengira siklus Atkinson menaikkan tenaga puncak sekaligus menaikkan efisiensi (justru kerapatan daya turun pada mesin NA).</p>
   </details>
   <details>
@@ -501,7 +501,7 @@
   <h4>Kesalahan umum</h4><p>Menyamakan siklus Miller dengan mesin turbocharged biasa tanpa pengaturan penutupan katup isap awal/lambat.</p>
   </details>
   <details>
-  <summary><h3>D. Sinergi siklus Atkinson/Miller dengan sistem penggerak hibrida (HEV)</h3></summary>
+  <summary><h3>D. Prinsip termodinamika Atkinson/Miller pada zona beban optimal</h3></summary>
   <p><strong>Catatan:</strong> Menjelaskan mengapa Atkinson sangat ideal ketika dipasangkan dengan motor listrik.</p>
   <p><strong>Brief:</strong></p>
   <h4>Tujuan</h4><p>Mengevaluasi bagaimana motor listrik menutupi kelemahan torsi rendah mesin Atkinson.</p>
@@ -509,7 +509,7 @@
   <h4>Definisi &amp; notasi</h4><p>HEV (Hybrid Electric Vehicle); BSFC island (pulau efisiensi terbaik).</p>
   <h4>Rumus &amp; prosedur</h4><p>Dalam transmisi e-CVT/power-split hibrida, putaran mesin dilepas dari kecepatan roda sehingga selalu bekerja dekat titik efisiensi puncak (~40–41%).</p>
   <h4>Contoh &amp; latihan</h4><p>Pada mobil hibrida modern, efisiensi termal puncak mesin Atkinson menembus 40–41%, jauh di atas mesin bensin konvensional non-hibrida (~32–35%). Latihan: sebutkan dua alasan mengapa efisiensi total sistem hibrida lebih tinggi di jalan kota macet (jawaban: mesin dapat mati saat diam/melaju pelan, pengereman regeneratif, dan menghindari beban parsial rendah).</p>
-  <h4>Batas Cakupan</h4><p>Keunggulan efisiensi bahan bakar hibrida paling menonjol di lalu lintas kota, dan lebih moderat pada kecepatan tol konstan tinggi.</p>
+  <h4>Batas Cakupan</h4><p>Subbab ini membatasi bahasan pada prinsip termodinamika ekspansi berlebih dan penghindaran beban rendah; studi kasus kuantitatif penghematan bahan bakar arsitektur hibrida power-split dibahas pada Subbab 18B.</p>
   <h4>Keterkaitan</h4><p>Prasyarat: 2D dan 7B. Rujukan: Heywood (2018), §1.7.2.</p>
   <h4>Kesalahan umum</h4><p>Mengira seluruh efisiensi 40% pada mobil hibrida berasal dari baterai tanpa peran termodinamika ekspansi berlebih.</p>
   </details>
@@ -724,7 +724,7 @@
   <h4>Kesalahan umum</h4><p>Memasukkan Q_LHV = 44.000 kJ/kg langsung sebagai q_in per kg udara tanpa membaginya dengan (1 + AFR).</p>
   </details>
   <details>
-  <summary><h3>E. Bahan bakar alternatif: etanol, hidrogen, dan biodiesel</h3></summary>
+  <summary><h3>E. Stoikiometri dan densitas energi volumetrik bahan bakar alternatif</h3></summary>
   <p><strong>Catatan:</strong> Membandingkan karakteristik stoikiometri dan nilai kalor bahan bakar rendah karbon.</p>
   <p><strong>Brief:</strong></p>
   <h4>Tujuan</h4><p>Menilai dampak penggantian bahan bakar terhadap AFR, q_in, dan efisiensi volumetrik.</p>
@@ -732,7 +732,7 @@
   <h4>Definisi &amp; notasi</h4><p>Kandungan oksigen dalam rumus C_aH_bO_c menurunkan kebutuhan udara stoikiometri.</p>
   <h4>Rumus &amp; prosedur</h4><p>Gunakan rumus AFR_st umum 10A untuk menghitung kebutuhan udara setiap bahan bakar terbarukan.</p>
   <h4>Contoh &amp; latihan</h4><p>Meskipun hidrogen memiliki LHV per massa hampir 3× bensin (120 vs 44 MJ/kg), pada mesin port-injected H₂ menempati ~30% volume silinder sehingga kerapatan daya turun dibanding bensin kecuali memakai direct injection. Latihan: mengapa biodiesel menghasilkan sedikit penurunan tenaga dibanding solar murni pada volume injeksi sama? (jawaban: LHV biodiesel lebih rendah, ~37 vs 42,5 MJ/kg).</p>
-  <h4>Batas Cakupan</h4><p>Sifat pelumasan dan korosi elastomer saluran bahan bakar harus dievaluasi secara terpisah.</p>
+  <h4>Batas Cakupan</h4><p>Subbab ini hanya membahas stoikiometri AFR_st, oksigen terikat, dan pengaruh terhadap efisiensi volumetrik; evaluasi LHV campuran (E85/E20), penyesuaian lebar pulsa injektor, dan e-fuel dibahas pada Subbab 18D.</p>
   <h4>Keterkaitan</h4><p>Prasyarat: 10A–10C. Rujukan: Turns (2012), Bab 17; Heywood (2018), §1.11.</p>
   <h4>Kesalahan umum</h4><p>Mengira mesin bensin dapat langsung menenggak 100% etanol tanpa memodifikasi lebar pulsa injektor.</p>
   </details>
@@ -785,11 +785,11 @@
   <p><strong>Catatan:</strong> Menghubungkan trade-off suhu puncak dan rasio λ dengan empat polutan gas buang utama.</p>
   <p><strong>Brief:</strong></p>
   <h4>Tujuan</h4><p>Menjelaskan dilema NOx–Soot pada mesin diesel dan peran jendela sempit λ = 1 pada catalytic converter.</p>
-  <h4>Poin bahasan</h4><p>NOx terbentuk kuat di suhu tinggi (&gt; 1.800 K) dan oksigen berlebih (mekanisme Zeldovich); CO &amp; HC akibat kekurangan O₂ atau quenching; soot pada inti semprotan kaya diesel.</p>
+  <h4>Poin bahasan</h4><p>Kaitan kualitatif zona api premixed/difusi terhadap suhu lokal dan rasio λ: suhu tinggi dan oksigen berlebih memicu oksidasi nitrogen; kekurangan O₂ atau quenching memicu CO/HC; kantong kaya difusi memicu jelaga.</p>
   <h4>Definisi &amp; notasi</h4><p>TWC (Three-Way Catalyst) untuk bensin; DPF &amp; SCR untuk diesel.</p>
   <h4>Rumus &amp; prosedur</h4><p>Mesin bensin wajib mempertahankan λ = 1,00 ± 0,01 agar TWC mampu mengoksidasi CO/HC sekaligus mereduksi NOx secara serentak.</p>
   <h4>Contoh &amp; latihan</h4><p>Meningkatkan suhu pembakaran diesel memang mempermudah oksidasi jelaga (soot) dan menaikkan efisiensi, tetapi secara bersamaan mempercepat laju pembentukan NOx — inilah trade-off klasik NOx–PM dalam desain diesel. Latihan: mengapa TWC biasa tidak bisa dipakai langsung untuk mereduksi NOx pada mesin diesel? (jawaban: karena gas buang diesel selalu kaya oksigen/miskin, λ &gt; 1, sehingga menghalangi reaksi reduksi NOx).</p>
-  <h4>Batas Cakupan</h4><p>Sistem kontrol emisi rinci (EGR, SCR AdBlue, regenerasi DPF) merupakan bahasan lanjutan pasca-Buku 13.</p>
+  <h4>Batas Cakupan</h4><p>Mekanisme kimia rinci Zeldovich, kurva Pareto NOx–PM, serta arsitektur perangkat pascaperawatan TWC, EGR, DPF, dan SCR dibahas khusus pada Bab 16 (Subbab 16A–16D).</p>
   <h4>Keterkaitan</h4><p>Prasyarat: 10B. Rujukan: Heywood (2018), Bab 11; Turns (2012), Bab 15.</p>
   <h4>Kesalahan umum</h4><p>Mengira pembakaran paling irit di atas suhu sangat tinggi juga menghasilkan gas buang paling bersih.</p>
   </details>
@@ -859,7 +859,7 @@
   <h4>Definisi &amp; notasi</h4><p>Downsizing: pengecilan volume langkah disertai penambahan induksi paksa.</p>
   <h4>Rumus &amp; prosedur</h4><p>Bandingkan nilai BSFC pada peta mesin untuk titik daya jalan raya (misal 20 kW) antara mesin NA besar dan turbo kecil.</p>
   <h4>Contoh &amp; latihan</h4><p>Untuk menghasilkan daya jelajah 20 kW, mesin 2,5 L NA bekerja di sudut beban sangat ringan dengan BSFC ~340 g/kW·j, sementara mesin 1,4 L turbo bekerja lebih dekat pulau efisiensi terbaiknya (~260 g/kW·j). Latihan: kapan keuntungan efisiensi mesin turbo downsizing justru menghilang? (jawaban: pada akselerasi beban penuh berkepanjangan saat ECU memperkaya campuran demi mencegah panas berlebih turbin).</p>
-  <h4>Batas Cakupan</h4><p>Pada pengujian dunia nyata yang agresif, konsumsi bahan bakar mesin turbo kecil dapat mendekati atau melebihi mesin NA.</p>
+  <h4>Batas Cakupan</h4><p>Subbab ini berfokus pada pembacaan peta BSFC dan penurunan PMEP pada daya jelajah tetap; integrasi downsizing ekstrem, mekanisme VCR, dan mitigasi LSPI dibahas pada Subbab 18C.</p>
   <h4>Keterkaitan</h4><p>Prasyarat: 2D dan 4E. Rujukan: Heywood (2018), §1.7.3.</p>
   <h4>Kesalahan umum</h4><p>Mengira mesin 1,5 L turbo selalu lebih irit di segala gaya berkendara dibanding mesin 2,0 L NA.</p>
   </details>
@@ -891,7 +891,7 @@
   <h4>Rumus &amp; prosedur</h4><p>1. Hitung ω = 2πN/60 dan R = l/a. 2. Posisi dari pusat poros engkol: s = a cos θ + √(l² − a² sin²θ). 3. Kecepatan hampiran: v_p ≈ ω a [sin θ + (1/(2R)) sin 2θ]. 4. Percepatan hampiran: a_p ≈ ω² a [cos θ + (1/R) cos 2θ].</p>
   <h4>Contoh &amp; latihan</h4><p>Contoh: Mesin B = L = 86 mm (a = 0,043 m), l = 0,1462 m (R = 3,40), N = 3.000 rpm (ω = 314,16 rad/s). Didapat S̄_p = 8,60 m/s, a_TMA ≈ 5.492,1 m/s², dan a_TMB ≈ -2.995,7 m/s². Latihan: Hitung a_TMA jika N dinaikkan ke 6.000 rpm (Jawaban: 21.968,6 m/s²).</p>
   <h4>Batas Cakupan</h4><p>Mengasumsikan sumbu silinder berpotongan tepat dengan pusat poros engkol (tanpa piston pin offset).</p>
-  <h4>Keterkaitan</h4><p>Prasyarat: 1B dan 2A. Rujukan: Heywood (2018), §2.2; Pulkrabek (2014), Bab 2.</p>
+  <h4>Keterkaitan</h4><p>Prasyarat: 1B dan 2A. Rujukan: Heywood (2018), §2.2; Pulkrabek (2004), Bab 2.</p>
   <h4>Kesalahan umum</h4><p>Menganggap percepatan maksimum terjadi pada θ = 90° (sebenarnya terjadi di TMA karena suku harmonik kedua positif).</p>
   </details>
   <details>
@@ -917,7 +917,7 @@
   <h4>Rumus &amp; prosedur</h4><p>1. Hitung F_g = (p(θ) − p_atm)(π/4)B². 2. Hitung F_i = −m_rec a_p(θ). 3. Gaya aksial total: F_total = F_g + F_i. 4. Gaya batang hubung F_r = F_total / cos β. 5. Torsi sesaat: T(θ) = F_total · a · sin(θ + β)/cos β.</p>
   <h4>Contoh &amp; latihan</h4><p>Contoh: Dengan m_rec = 0,45 kg pada kondisi 13A (N = 3.000 rpm, a_TMA = 5.492,1 m/s²), besar gaya inersia tarik di TMA mencapai F_i = 2.471,5 N (2,47 kN). Latihan: Jika tekanan gas langkah buang mendekati p_atm di TMA pada 6.000 rpm, hitung gaya tarik inersia pada baut batang hubung (Jawaban: 9,89 kN).</p>
   <h4>Batas Cakupan</h4><p>Analisis mengabaikan elastisitas batang hubung dan getaran torsional poros engkol.</p>
-  <h4>Keterkaitan</h4><p>Prasyarat: 13A. Rujukan: Pulkrabek (2014), Bab 2; Heywood (2018), §2.2.</p>
+  <h4>Keterkaitan</h4><p>Prasyarat: 13A. Rujukan: Pulkrabek (2004), Bab 2; Heywood (2018), §2.2.</p>
   <h4>Kesalahan umum</h4><p>Mengabaikan tanda positif/negatif gaya inersia saat memeriksa beban tarik puncak di TMA langkah buang.</p>
   </details>
   <details>
@@ -943,7 +943,7 @@
   <h4>Rumus &amp; prosedur</h4><p>1. Hitung interval pengapian Δθ_fire = 720°/z (4-tak). 2. Jumlahkan vektor cos(θ + φ_i) untuk gaya primer. 3. Jumlahkan vektor cos(2θ + 2φ_i) untuk gaya sekunder. 4. Periksa momen terhadap titik tengah poros engkol.</p>
   <h4>Contoh &amp; latihan</h4><p>Contoh: Mesin 4-tak I4 memiliki interval pengapian 180.0°, I6 memiliki 120.0°, dan V8 memiliki 90.0°. Pada I4 engkol datar (0°-180°-180°-0°), gaya primer saling meniadakan tetapi gaya sekunder saling menjumlah sehingga memerlukan balance shaft ganda berputar 2× kecepatan engkol. Latihan: Tentukan interval pengapian mesin 3-silinder 4-tak (Jawaban: 240°).</p>
   <h4>Batas Cakupan</h4><p>Tidak membahas perhitungan kekakuan bantalan blok mesin maupun isolasi dudukan mesin (engine mount).</p>
-  <h4>Keterkaitan</h4><p>Prasyarat: 13C. Rujukan: Heywood (2018), §1.2; Pulkrabek (2014), Bab 2.</p>
+  <h4>Keterkaitan</h4><p>Prasyarat: 13C. Rujukan: Heywood (2018), §1.2; Pulkrabek (2004), Bab 2.</p>
   <h4>Kesalahan umum</h4><p>Mengira mesin 4-silinder segaris otomatis seimbang sempurna pada semua orde harmonik.</p>
   </details>
 </details>
@@ -1070,7 +1070,7 @@
   <h4>Rumus &amp; prosedur</h4><p>1. Tentukan beban panas target Q_cool. 2. Tetapkan ΔT_cool desain (umumnya 6–10 °C). 3. Hitung ṁ_cool = Q_cool / (c_p · ΔT_cool).</p>
   <h4>Contoh &amp; latihan</h4><p>Contoh: Aliran ṁ_cool = 1,8 kg/s cairan pendingin (c_p = 3.800 J/kg·K) dengan ΔT_cool = 9,0 °C membuang panas sebesar Q_cool = 61,6 kW. Latihan: Jika daya buang naik menjadi 80 kW dengan ΔT_cool tetap 9,0 °C, hitung laju massa baru (Jawaban: 2,34 kg/s).</p>
   <h4>Batas Cakupan</h4><p>Tidak membahas perhitungan aerodinamika kipas atau dimensi sirip (fin) radiator secara rinci.</p>
-  <h4>Keterkaitan</h4><p>Prasyarat: 15C. Rujukan: Heywood (2018), §12.7; Pulkrabek (2014), Bab 8.</p>
+  <h4>Keterkaitan</h4><p>Prasyarat: 15C. Rujukan: Heywood (2018), §12.7; Pulkrabek (2004), Bab 8.</p>
   <h4>Kesalahan umum</h4><p>Menggunakan kalor jenis air murni (4.184 J/kg·K) untuk campuran pendingin 50% glikol.</p>
   </details>
   <details>
@@ -1081,7 +1081,7 @@
   <h4>Poin bahasan</h4><p>Suhu dingin memicu viskositas oli tinggi sehingga FMEP melonjak; katup kontrol termal elektronik (E-thermostat); pemisahan jalur pendingin blok (panas) dan kepala silinder (dingin untuk mencegah knocking); penukar panas gas buang–cairan pendingin.</p>
   <h4>Definisi &amp; notasi</h4><p>μ_cold = viskositas oli saat dingin (Pa·s); μ_hot = viskositas oli pada 90–100 °C (Pa·s); split cooling = kontrol independen aliran blok dan kepala silinder.</p>
   <h4>Rumus &amp; prosedur</h4><p>1. Bandingkan rasio viskositas oli μ_cold/μ_hot. 2. Identifikasi komponen gesekan dominan yang sensitif terhadap viskositas (cincin piston dan bantalan). 3. Evaluasi penurunan konsumsi bahan bakar uji start dingin (WLTC/FTP).</p>
-  <h4>Contoh &amp; latihan</h4><p>Contoh: Oli 5W-30 dapat memiliki viskositas ~0,045 Pa·s pada 40 °C dibanding ~0,011 Pa·s pada 90 °C (rasio 4,09×). Pemangkasan waktu pemanasan 3 menit pertama secara langsung memangkas gesekan hidrodinamik bantalan dan cincin piston. Latihan: Sebutkan dua keuntungan menjaga suhu dinding blok sedikit lebih tinggi sementara kepala silinder lebih dingin pada mesin SI.</p>
+  <h4>Contoh &amp; latihan</h4><p>Contoh: Oli 5W-30 dapat memiliki viskositas ~0,045 Pa·s pada 40 °C dibanding ~0,011 Pa·s pada 90 °C (rasio 4,09×). Pemangkasan waktu pemanasan 3 menit pertama secara langsung memangkas gesekan hidrodinamik bantalan dan cincin piston. Latihan: Sebutkan dua keuntungan menjaga suhu dinding blok sedikit lebih tinggi sementara kepala silinder lebih dingin pada mesin SI. (Jawaban: (1) viskositas oli di dinding silinder turun sehingga gesekan cincin piston berkurang, dan (2) kepala silinder yang lebih dingin menekan suhu campuran akhir kompresi sehingga mengurangi risiko knocking.)</p>
   <h4>Batas Cakupan</h4><p>Temperatur oli tidak boleh melampaui batas oksidasi/degradasi aditif (~130–140 °C).</p>
   <h4>Keterkaitan</h4><p>Prasyarat: 14C dan 15D. Rujukan: Heywood (2018), §12.7 dan §13.7.</p>
   <h4>Kesalahan umum</h4><p>Mengira suhu pendingin 90 °C berarti suhu oli di karter juga sudah mencapai 90 °C (oli biasanya memanas jauh lebih lambat).</p>
@@ -1125,7 +1125,7 @@
   <h4>Poin bahasan</h4><p>Puncak NOx mesin bensin tepat di sisi sedikit kurus (φ ≈ 0,90–0,95); kompromi jendela sempit TWC pada φ = 1,00 ± 0,005; trade-off NOx–PM pada mesin diesel saat memundurkan waktu injeksi atau menaikkan EGR.</p>
   <h4>Definisi &amp; notasi</h4><p>λ = 1/φ = rasio udara berlebih; jendela stoikiometrik λ ≈ 1,0; kurva Pareto NOx–PM.</p>
   <h4>Rumus &amp; prosedur</h4><p>1. Plot tren relatif CO, HC, dan NOx terhadap sumbu φ (0,8–1,2). 2. Identifikasi titik operasi minimum ketiga polutan secara simultan. 3. Jelaskan efek EGR dan tekanan injeksi tinggi terhadap pergeseran kurva NOx–PM ke arah titik asal.</p>
-  <h4>Contoh &amp; latihan</h4><p>Contoh: Penggunaan EGR 18% massa menurunkan suhu nyala adiabatik dari 2.400 K ke ~2.150 K sehingga faktor Zeldovich anjlok menjadi 15,9% dari kondisi tanpa EGR, namun berisiko menaikkan jelaga jika laju pencampuran oksigen tidak cukup. Latihan: Jelaskan mengapa tekanan injeksi common-rail yang lebih tinggi membantu meredam kenaikan PM saat EGR aktif.</p>
+  <h4>Contoh &amp; latihan</h4><p>Contoh: Penggunaan EGR 18% massa menurunkan suhu nyala adiabatik dari 2.400 K ke ~2.150 K sehingga faktor Zeldovich anjlok menjadi 15,9% dari kondisi tanpa EGR, namun berisiko menaikkan jelaga jika laju pencampuran oksigen tidak cukup. Latihan: Jelaskan mengapa tekanan injeksi common-rail yang lebih tinggi membantu meredam kenaikan PM saat EGR aktif. (Jawaban: tekanan injeksi lebih tinggi memperhalus atomisasi tetesan solar dan mempercepat pencampuran udara–bahan bakar sehingga mengurangi kantong kaya bahan bakar pembentuk jelaga.)</p>
   <h4>Batas Cakupan</h4><p>Trade-off NOx–PM spesifik untuk mesin diesel pembakaran difusi konvensional (tidak membahas pembakaran suhu rendah HCCI/PCCI).</p>
   <h4>Keterkaitan</h4><p>Prasyarat: 16A–16B. Rujukan: Heywood (2018), §11.1–§11.2 dan §11.5.</p>
   <h4>Kesalahan umum</h4><p>Menyangka pengoperasian sedikit kurus (λ = 1,05) pada mesin bensin dengan TWC biasa akan menurunkan NOx (justru NOx lolos karena katalis kehilangan gas pereduksi).</p>
@@ -1140,7 +1140,7 @@
   <h4>Rumus &amp; prosedur</h4><p>1. Tentukan jenis mesin (SI stoikiometrik vs CI/lean-burn). 2. Petakan sistem pascaperawatan (TWC untuk SI; DOC + DPF + SCR untuk CI). 3. Hitung emisi keluar: C_out = C_in · (1 − η_conv).</p>
   <h4>Contoh &amp; latihan</h4><p>Contoh: Katalis dengan efisiensi konversi η_conv = 98,5% pada aliran masuk NOx = 1.200 ppm menghasilkan emisi pipa buang sebesar 18,0 ppm. Latihan: Berapa efisiensi konversi minimum agar keluaran turun di bawah 10 ppm dari input 1.200 ppm? (Jawaban: 99,17%).</p>
   <h4>Batas Cakupan</h4><p>Tidak membahas keracunan sulfur/fosfor jangka panjang pada permukaan katalis secara kimia permukaan.</p>
-  <h4>Keterkaitan</h4><p>Prasyarat: 16C. Rujukan: Heywood (2018), §11.6; Pulkrabek (2014), Bab 9.</p>
+  <h4>Keterkaitan</h4><p>Prasyarat: 16C. Rujukan: Heywood (2018), §11.6; Pulkrabek (2004), Bab 9.</p>
   <h4>Kesalahan umum</h4><p>Menggunakan TWC standar untuk mereduksi NOx pada gas buang diesel yang selalu mengandung oksigen berlebih (lean).</p>
   </details>
   <details>
@@ -1171,7 +1171,7 @@
   <h4>Rumus &amp; prosedur</h4><p>1. Hitung torsi T = F_arm · r_arm. 2. Ukur putaran poros N dengan encoder optik/magnetik. 3. Hitung daya rem: P_b = 2πNT / 60.000 (kW).</p>
   <h4>Contoh &amp; latihan</h4><p>Contoh: Pembacaan torsi T = 185 N·m pada N = 4.200 rpm menghasilkan daya rem P_b = 81,37 kW (109,1 hp). Latihan: Jika lengan tuas sepanjang 0,45 m, hitung gaya yang terbaca pada sel beban untuk torsi tersebut (Jawaban: 411,1 N).</p>
   <h4>Batas Cakupan</h4><p>Dinamometer arus eddy dan hidrolik tidak dapat memutar mesin (motoring) untuk uji FMEP langsung.</p>
-  <h4>Keterkaitan</h4><p>Prasyarat: 2A. Rujukan: Heywood (2018), §2.3–§2.4; Pulkrabek (2014), Bab 2.</p>
+  <h4>Keterkaitan</h4><p>Prasyarat: 2A. Rujukan: Heywood (2018), §2.3–§2.4; Pulkrabek (2004), Bab 2.</p>
   <h4>Kesalahan umum</h4><p>Menggunakan faktor pengali daya imperial (5.252) pada nilai torsi yang masih berunit N·m.</p>
   </details>
   <details>
@@ -1208,7 +1208,7 @@
   <h4>Poin bahasan</h4><p>Penyaringan (filtering) sinyal tekanan dan perataan multi-siklus (ensemble averaging); turunan numerik dp/dθ; persamaan laju pelepasan panas neto (apparent heat release rate); identifikasi CA10, CA50, dan CA90.</p>
   <h4>Definisi &amp; notasi</h4><p>γ = rasio kalor jenis efektif (~1,30–1,37); dQ_net/dθ = laju pelepasan panas tampak (J/°); V = volume sesaat (m³); dp/dθ = gradien tekanan (Pa/°).</p>
   <h4>Rumus &amp; prosedur</h4><p>1. Siapkan pasangan data p, V, dV/dθ, dan dp/dθ pada sudut θ. 2. Gunakan rumus dQ_net/dθ = [γ/(γ−1)]·p·(dV/dθ) + [1/(γ−1)]·V·(dp/dθ). 3. Integralkan kurva untuk memperoleh fraksi massa terbakar (MFB).</p>
-  <h4>Contoh &amp; latihan</h4><p>Contoh: Pada suatu sudut pembakaran dengan γ = 1,35, p = 3,5 MPa, V = 1,2×10⁻⁴ m³, dV/dθ = 1,8×10⁻⁵ m³/°, dan dp/dθ = 1,2×10⁵ Pa/°, didapat dQ_net/dθ = 284,1 J/°. Latihan: Jelaskan mengapa CA50 optimal untuk MBT mesin bensin umumnya berada di sekitar 8–10° ATDC.</p>
+  <h4>Contoh &amp; latihan</h4><p>Contoh: Pada suatu sudut pembakaran dengan γ = 1,35, p = 3,5 MPa, V = 1,2×10⁻⁴ m³, dV/dθ = 1,8×10⁻⁵ m³/°, dan dp/dθ = 1,2×10⁵ Pa/°, didapat dQ_net/dθ = 284,1 J/°. Latihan: Jelaskan mengapa CA50 optimal untuk MBT mesin bensin umumnya berada di sekitar 8–10° ATDC. (Jawaban: posisi tersebut menyeimbangkan pengurangan kerja kompresi negatif sebelum TMA dengan pemanfaatan kerja ekspansi optimal setelah TMA sehingga torsi poros maksimum.)</p>
   <h4>Batas Cakupan</h4><p>Model satu zona (single-zone) ini tidak memisahkan panas hilang ke dinding; penambahan model Woschni menghasilkan pelepasan panas bruto.</p>
   <h4>Keterkaitan</h4><p>Prasyarat: 13B, 15A, dan 17B. Rujukan: Heywood (2018), §9.2.2.</p>
   <h4>Kesalahan umum</h4><p>Menghitung dp/dθ dari satu siklus mentah penuh derau (noise) tanpa smoothing atau rata-rata 50–100 siklus.</p>
@@ -1221,9 +1221,9 @@
   <h4>Poin bahasan</h4><p>Kondisi referensi SAE J1349 (p_d = 99 kPa, T = 298 K); perambatan ketidakpastian pengukuran torsi/aliran; interpolasi kontur peta rem (brake map: sumbu x = rpm, sumbu y = BMEP, kontur = BSFC).</p>
   <h4>Definisi &amp; notasi</h4><p>cf = faktor koreksi daya atmosfer; p_d = tekanan udara kering aktual (kPa); T = suhu udara masuk (K); P_corr = daya terkoreksi (kW).</p>
   <h4>Rumus &amp; prosedur</h4><p>1. Kurangi tekanan barometer dengan tekanan uap air untuk memperoleh p_d. 2. Hitung cf = 1,18·[(99/p_d)·√(T/298)] − 0,18. 3. Hitung P_corr = cf · P_terukur.</p>
-  <h4>Contoh &amp; latihan</h4><p>Contoh: Jika daya terukur 81,37 kW diuji pada p_d = 95,5 kPa dan T = 305 K (32 °C), maka faktor koreksi cf = 1,0575 dan daya terkoreksi SAE adalah P_corr = 86,05 kW. Latihan: Mengapa daya mesin naturally aspirated turun lebih drastis dibanding mesin turbo saat diuji di dataran tinggi?</p>
+  <h4>Contoh &amp; latihan</h4><p>Contoh: Jika daya terukur 81,37 kW diuji pada p_d = 95,5 kPa dan T = 305 K (32 °C), maka faktor koreksi cf = 1,0575 dan daya terkoreksi SAE adalah P_corr = 86,05 kW. Latihan: Mengapa daya mesin naturally aspirated turun lebih drastis dibanding mesin turbo saat diuji di dataran tinggi? (Jawaban: mesin NA bergantung langsung pada tekanan udara atmosfer yang menipis, sedangkan turbocharger dapat menaikkan putaran turbin untuk mengompensasi sebagian penurunan densitas udara masuk.)</p>
   <h4>Batas Cakupan</h4><p>Rumus koreksi di atas berlaku khusus untuk mesin bensin NA (aspirasi alami) sesuai SAE J1349; mesin turbo memiliki faktor eksponen berbeda.</p>
-  <h4>Keterkaitan</h4><p>Prasyarat: 17A–17D. Rujukan: Heywood (2018), §2.10; Pulkrabek (2014), Bab 2.</p>
+  <h4>Keterkaitan</h4><p>Prasyarat: 17A–17D. Rujukan: Heywood (2018), §2.10; Pulkrabek (2004), Bab 2.</p>
   <h4>Kesalahan umum</h4><p>Memasukkan tekanan barometer total (basah) langsung sebagai p_d tanpa mengurangkan tekanan parsial uap air.</p>
   </details>
 </details>
@@ -1239,26 +1239,26 @@
   <h4>Poin bahasan</h4><p>Perbandingan efisiensi termal ideal vs aktual; keunggulan Diesel pada beban berat/torsi rendah; keunggulan Atkinson–Miller pada efisiensi beban parsial; batasan knocking pada Otto.</p>
   <h4>Definisi &amp; notasi</h4><p>η_th,Otto = 1 − r_c^(1−γ); η_th,Diesel = 1 − r_c^(1−γ)[(r_co^γ − 1)/(γ(r_co − 1))]; r_co = rasio pancung.</p>
   <h4>Rumus &amp; prosedur</h4><p>1. Hitung efisiensi ideal masing-masing siklus pada γ = 1,35. 2. Evaluasi kebutuhan densitas daya (kW/L) dan biaya pascaperawatan. 3. Pilih siklus paling sesuai dengan duty cycle.</p>
-  <h4>Contoh &amp; latihan</h4><p>Contoh: Pada γ = 1,35, siklus Otto r_c = 10,5 memiliki η_th = 56,1%, sedangkan Diesel r_c = 18 dengan r_co = 2,0 mencapai η_th = 58,3%. Latihan: Jelaskan mengapa mesin bensin Atkinson jarang digunakan tanpa bantuan turbocharging atau motor listrik pada kendaraan tunggal.</p>
+  <h4>Contoh &amp; latihan</h4><p>Contoh: Pada γ = 1,35, siklus Otto r_c = 10,5 memiliki η_th = 56,1%, sedangkan Diesel r_c = 18 dengan r_co = 2,0 mencapai η_th = 58,3%. Latihan: Jelaskan mengapa mesin bensin Atkinson jarang digunakan tanpa bantuan turbocharging atau motor listrik pada kendaraan tunggal. (Jawaban: penutupan katup masuk terlambat menurunkan rasio kompresi efektif dan massa udara terperangkap sehingga densitas torsi putaran rendah serta akselerasi awal berkurang jika tidak dibantu turbocharger atau motor listrik.)</p>
   <h4>Batas Cakupan</h4><p>Efisiensi udara standar digunakan sebagai perbandingan teoretis awal; efisiensi rem riil juga dipengaruhi FMEP dan rugi panas.</p>
   <h4>Keterkaitan</h4><p>Prasyarat: Bab 4–7. Rujukan: Heywood (2018), Bab 5 dan §15.1.</p>
   <h4>Kesalahan umum</h4><p>Membandingkan efisiensi Otto dan Diesel pada rasio kompresi yang sama tanpa memperhitungkan batas ketukan fisik mesin bensin.</p>
   </details>
   <details>
-  <summary><h3>B. Sinergi Siklus Atkinson dengan Sistem Hibrida Seri–Paralel</h3></summary>
+  <summary><h3>B. Studi Kasus Kuantitatif Arsitektur Hibrida Seri–Paralel</h3></summary>
   <p><strong>Catatan:</strong> Menjelaskan bagaimana elektrifikasi menutupi kelemahan torsi rendah mesin ekspansi berlebih.</p>
   <p><strong>Brief:</strong></p>
   <h4>Tujuan</h4><p>Mampu menghitung potensi penghematan bahan bakar saat menggeser titik operasi mesin ke pulau efisiensi BSFC terbaik.</p>
   <h4>Poin bahasan</h4><p>Arsitektur power-split (planetary gearset); pengisian daya baterai saat beban mesin rendah untuk menghindari efisiensi buruk; mematikan mesin saat idle/kecepatan merayap; efisiensi rem termal puncak mesin hibrida modern (40–42%).</p>
   <h4>Definisi &amp; notasi</h4><p>BTE = Brake Thermal Efficiency (%); η_elec = efisiensi jalur listrik (inverter + motor + baterai); penghematan bahan bakar relatif.</p>
   <h4>Rumus &amp; prosedur</h4><p>1. Identifikasi BTE mesin konvensional pada beban parsial khas. 2. Bandingkan dengan BTE puncak mesin hibrida Atkinson. 3. Hitung penghematan bahan bakar relatif ΔFC = (1 − BTE_lama/BTE_baru)·100%.</p>
-  <h4>Contoh &amp; latihan</h4><p>Contoh: Pergeseran efisiensi efektif mesin dari 32% menjadi 41% berkat operasi terkendali hibrida memangkas konsumsi bahan bakar dasar sebesar 22,0% (belum termasuk regenerasi pengereman). Latihan: Sebutkan dua alasan mengapa mesin hibrida dapat memakai rasio ekspansi tinggi 13:1–14:1 secara aman.</p>
+  <h4>Contoh &amp; latihan</h4><p>Contoh: Pergeseran efisiensi efektif mesin dari 32% menjadi 41% berkat operasi terkendali hibrida memangkas konsumsi bahan bakar dasar sebesar 22,0% (belum termasuk regenerasi pengereman). Latihan: Sebutkan dua alasan mengapa mesin hibrida dapat memakai rasio ekspansi tinggi 13:1–14:1 secara aman. (Jawaban: (1) penutupan katup masuk terlambat menjaga rasio kompresi efektif tetap rendah sehingga mencegah knocking, dan (2) motor listrik membantu akselerasi sehingga mesin tidak perlu dipaksa bekerja pada beban penuh putaran rendah yang rawan ketukan.)</p>
   <h4>Batas Cakupan</h4><p>Perhitungan sederhana mengabaikan rugi konversi bolak-balik baterai (round-trip efficiency ~80–85%).</p>
   <h4>Keterkaitan</h4><p>Prasyarat: 7D dan 18A. Rujukan: Heywood (2018), §15.3–§15.4.</p>
   <h4>Kesalahan umum</h4><p>Mengasumsikan motor listrik meningkatkan efisiensi termodinamika intrinsik siklus (sebenarnya ia menggeser titik operasi ke zona efisiensi tinggi).</p>
   </details>
   <details>
-  <summary><h3>C. Downsizing, Turbocharging, dan Rasio Kompresi Variabel (VCR)</h3></summary>
+  <summary><h3>C. Integrasi Downsizing, VCR, dan Mitigasi LSPI</h3></summary>
   <p><strong>Catatan:</strong> Menganalisis strategi modern untuk menekan rugi pemompaan dan gesekan sekaligus mempertahankan daya puncak.</p>
   <p><strong>Brief:</strong></p>
   <h4>Tujuan</h4><p>Mampu menghitung kenaikan BMEP yang dibutuhkan saat kapasitas mesin diperkecil (downsizing) dengan daya puncak tetap.</p>
@@ -1271,7 +1271,7 @@
   <h4>Kesalahan umum</h4><p>Mengabaikan beban mekanis puncak (bearing load) dan manajemen termal piston saat menaikkan BMEP di atas 20 bar.</p>
   </details>
   <details>
-  <summary><h3>D. Bahan Bakar Alternatif: Etanol, Biodiesel, Hidrogen, dan E-Fuel</h3></summary>
+  <summary><h3>D. Evaluasi Campuran Bahan Bakar Alternatif dan Implementasi Sistem</h3></summary>
   <p><strong>Catatan:</strong> Mengevaluasi sifat pembakaran, nilai kalor, dan penyesuaian siklus untuk bahan bakar rendah karbon.</p>
   <p><strong>Brief:</strong></p>
   <h4>Tujuan</h4><p>Mampu menghitung nilai kalor bawah (LHV) campuran bahan bakar alternatif dan menilai implikasinya terhadap sistem bahan bakar.</p>
@@ -1293,7 +1293,7 @@
   <h4>Rumus &amp; prosedur</h4><p>1. Hitung daya energi bahan bakar masuk Q̇_fuel. 2. Ukur atau hitung tiap kanal keluaran (P_b, Q̇_cool, Q̇_exh, Q̇_misc). 3. Verifikasi selisih penutupan neraca energi mendekati nol (±3–5%).</p>
   <h4>Contoh &amp; latihan</h4><p>Contoh: Audit satu titik operasi beban tinggi mencatat daya rem 36%, pendingin 26%, gas buang 31%, dan rugi radiasi/tak terukur 7% (jumlah total = 100%). Latihan: Jika Q̇_fuel = 150 kW dengan pembagian yang sama, hitung daya rem dan panas pendingin dalam kW (Jawaban: P_b = 54,0 kW dan Q̇_cool = 39,0 kW).</p>
   <h4>Batas Cakupan</h4><p>Laporan verifikasi mencakup analisis tunak; transien start dingin dan durabilitas jangka panjang memerlukan pengujian endurance khusus.</p>
-  <h4>Keterkaitan</h4><p>Prasyarat: Seluruh Bab 1–18. Rujukan: Heywood (2018), §12.1 dan §15.5; Pulkrabek (2014), Bab 10.</p>
+  <h4>Keterkaitan</h4><p>Prasyarat: Seluruh Bab 1–18. Rujukan: Heywood (2018), §12.1 dan §15.5; Pulkrabek (2004), Bab 10.</p>
   <h4>Kesalahan umum</h4><p>Melaporkan neraca energi mesin yang berjumlah 85% atau 115% tanpa menginvestigasi galat kalibrasi sensor aliran atau kehilangan panas.</p>
   </details>
 </details>
@@ -1301,6 +1301,6 @@
 <h2>Daftar Pustaka Utama</h2>
 <ol>
   <li><strong>Heywood, J. B. (2018).</strong> <em>Internal Combustion Engine Fundamentals</em> (2nd ed.). New York: McGraw Hill. ISBN <code>978-1-260-11610-6</code>. <a href="https://www.mheducation.com/highered/mhp/product/internal-combustion-engine-fundamentals-2e.html">https://www.mheducation.com/highered/mhp/product/internal-combustion-engine-fundamentals-2e.html</a></li>
-  <li><strong>Pulkrabek, W. W. (2014).</strong> <em>Engineering Fundamentals of the Internal Combustion Engine</em> (2nd ed., Pearson New International Edition). Harlow: Pearson. ISBN <code>978-0-13-140570-7</code>.</li>
+  <li><strong>Pulkrabek, W. W. (2004).</strong> <em>Engineering Fundamentals of the Internal Combustion Engine</em> (2nd ed.). Upper Saddle River, NJ: Prentice Hall. ISBN <code>978-0-13-140570-7</code>.</li>
   <li><strong>Turns, S. R. (2012).</strong> <em>An Introduction to Combustion: Concepts and Applications</em> (3rd ed.). New York: McGraw-Hill. ISBN <code>978-0-07-338019-3</code>.</li>
 </ol>
