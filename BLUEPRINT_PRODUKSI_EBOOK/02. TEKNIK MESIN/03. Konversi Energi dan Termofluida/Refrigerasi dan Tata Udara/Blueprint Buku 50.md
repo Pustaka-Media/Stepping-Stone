@@ -28,11 +28,11 @@
     <li>Peran sejarah dalam memahami kembalinya refrigeran alami pada generasi keempat.</li>
   </ul>
   <h4>Definisi &amp; notasi</h4>
-  <p>Generasi pertama adalah apa pun yang bekerja secara termodinamika; sebagian besar memiliki risiko toksisitas atau mudah terbakar tinggi bila terjadi kebocoran di ruang tinggal.</p>
+  <p>Generasi pertama mencakup fluida kerja awal (1830–1930) yang dipilih berdasarkan ketersediaan dan kemampuan termodinamika, tanpa pengendalian toksisitas ($\text{SO}_2$, $\text{NH}_3$) atau sifat mudah terbakar.</p>
   <h4>Rumus &amp; prosedur</h4>
   <p>Kriteria evolusi fluida: (1) efisiensi termodinamika, (2) keselamatan penghuni, (3) stabilitas kimia, (4) dampak lingkungan atmosfer.</p>
   <h4>Contoh &amp; latihan</h4>
-  <p>Satu kebocoran kecil metil klorida (R-40) di kulkas apartemen tahun 1920-an cukup berbahaya secara kesehatan sehingga industri beralih cepat ke CFC pada 1930-an. Latihan: sebutkan dua refrigeran generasi pertama yang kembali populer saat ini. Jawaban: amonia (R-717) dan $CO_2$ (R-744).</p>
+  <p>Perbandingan titik didih normal pada $1\text{ atm}$: $\text{SO}_2$ ($-10\text{ }^\circ\text{C}$), $\text{NH}_3$ ($-33{,}3\text{ }^\circ\text{C}$), dan sublimasi $\text{CO}_2$ ($-78{,}5\text{ }^\circ\text{C}$); kebocoran metil klorida (R-40) pada 1920-an mendorong peralihan cepat ke CFC pada 1930-an. Latihan: sebutkan dua refrigeran generasi pertama yang kembali populer saat ini. Jawaban: amonia (R-717) dan $CO_2$ (R-744).</p>
   <h4>Batas Cakupan</h4>
   <p>Tidak mengulas sejarah paten mesin pendingin abad ke-19 secara rinci.</p>
   <h4>Keterkaitan</h4>
@@ -624,7 +624,7 @@
   <h4>Batas Cakupan</h4>
   <p>Tidak membahas desain detail pipa pembuangan <em>relief valve</em> ke tangki air.</p>
   <h4>Keterkaitan</h4>
-  <p>Menghubungkan keselamatan Bab 12 dengan aplikasi industri. [Rujukan: ASHRAE (2021)]</p>
+  <p>Menghubungkan keselamatan Bab 9–10 dengan aplikasi industri. [Rujukan: ASHRAE (2021)]</p>
   <h4>Kesalahan umum</h4>
   <p>Menempatkan ruang mesin amonia tanpa ventilasi mekanis dan detektor gas otomatis.</p>
 </details>
@@ -1346,7 +1346,7 @@
   <h4>Batas Cakupan</h4>
   <p>Tidak menyajikan rincian kode bangunan lokal atau ASHRAE 15 lengkap.</p>
   <h4>Keterkaitan</h4>
-  <p>Melengkapi keselamatan amonia (Bab 5) dan $CO_2$ (Bab 5.D). [Rujukan: ASHRAE (2021)]</p>
+  <p>Melengkapi keselamatan amonia (Bab 5) dan $CO_2$ (Subbab 5.D). [Rujukan: ASHRAE (2021)]</p>
   <h4>Kesalahan umum</h4>
   <p>Menyimpan bahan bakar, karton mudah terbakar, atau cairan pembersih kimia di dalam ruang mesin refrigerasi.</p>
 </details>
@@ -1774,7 +1774,7 @@
   <h4>Batas Cakupan</h4>
   <p>Tidak membahas prosedur servis khusus kompresor listrik tegangan tinggi EV.</p>
   <h4>Keterkaitan</h4>
-  <p>Melengkapi peta sektor aplikasi sebelum masuk ke Bab 15–18. [Rujukan: UNEP (2022); ASHRAE (2021)]</p>
+  <p>Melengkapi peta sektor aplikasi sebelum masuk ke tantangan negara tropis di Bab 14 serta sintesis Bab 15–18. [Rujukan: UNEP (2022); ASHRAE (2021)]</p>
   <h4>Kesalahan umum</h4>
   <p>Memakai adaptor buatan sendiri untuk mengisi refrigeran R-134a ke sistem mobil yang dirancang untuk R-1234yf.</p>
 </details>
@@ -1938,7 +1938,7 @@
   <h4>Batas Cakupan</h4>
   <p>Angka GWP bersifat acuan umum regulasi; selalu konfirmasi laporan IPCC yang berlaku secara hukum.</p>
   <h4>Keterkaitan</h4>
-  <p>Menyatukan Bab 1 hingga Bab 15. [Rujukan: ASHRAE 34 (2022); ASHRAE (2021), Bab 29]</p>
+  <p>Menyatukan inti Bab 1 hingga Bab 15 sebelum topik lanjutan Bab 16–18. [Rujukan: ASHRAE 34 (2022); ASHRAE (2021), Bab 29]</p>
   <h4>Kesalahan umum</h4>
   <p>Menggunakan satu nilai GWP dari internet tanpa memeriksa basis laporan AR4 atau AR5.</p>
 </details>
@@ -2038,11 +2038,11 @@
   <h4>Rumus &amp; prosedur</h4>
   <p>Gunakan rumus TEWI (Bab 2.C) dan rumus $m_{\text{maks}}$ (Subbab 10.A).</p>
   <h4>Contoh &amp; latihan</h4>
-  <p>Penyelesaian lengkap: (1) Emisi langsung R-404A $= 3922(6 \times 10 + 50 \times 0{,}20) = 3922 \times 70 = 274\,540\text{ kg CO}_2\text{e}$ ($274{,}5\text{ ton}$); emisi listrik $= 10 \times 120\,000 \times 0{,}75 = 900\,000\text{ kg CO}_2\text{e}$ ($900\text{ ton}$); total TEWI R-404A $= 1174{,}5\text{ ton CO}_2\text{e}$. (2) Emisi langsung R-448A $= 1387 \times 70 = 97\,090\text{ kg}$ ($97{,}1\text{ ton}$), menghemat <strong>$177{,}4\text{ ton CO}_2\text{e}$</strong> selama 10 tahun! (3) Batas muatan ($\sqrt{25} = 5$): R-32 $= 2{,}5(0{,}307)^{1{,}25}(1{,}8)(5) \approx 5{,}15\text{ kg}$; R-290 $= 2{,}5(0{,}038)^{1{,}25}(1{,}8)(5) \approx 0{,}38\text{ kg}$.</p>
+  <p>Penyelesaian lengkap: (1) Emisi langsung R-404A $= 3922(6 \times 10 + 50 \times 0{,}20) = 3922 \times 70 = 274\,540\text{ kg CO}_2\text{e}$ ($274{,}5\text{ ton}$); emisi listrik $= 10 \times 120\,000 \times 0{,}75 = 900\,000\text{ kg CO}_2\text{e}$ ($900\text{ ton}$); total TEWI R-404A $= 1174{,}5\text{ ton CO}_2\text{e}$. (2) Emisi langsung R-448A $= 1387 \times 70 = 97\,090\text{ kg}$ ($97{,}1\text{ ton}$), menghemat <strong>177,4 ton CO2e</strong> selama 10 tahun! Untuk R-744 ($\text{GWP}=1$) dengan muatan dan kebocoran sama, emisi langsung hanya $1 \times 70 = 70\text{ kg CO}_2\text{e}$ ($0{,}07\text{ ton}$). (3) Batas muatan ($\sqrt{25} = 5$): R-32 $= 2{,}5(0{,}307)^{1{,}25}(1{,}8)(5) \approx 5{,}15\text{ kg}$; R-290 $= 2{,}5(0{,}038)^{1{,}25}(1{,}8)(5) \approx 0{,}38\text{ kg}$.</p>
   <h4>Batas Cakupan</h4>
   <p>Contoh ilustratif tanpa memodelkan perbedaan kecil COP antar-fluida.</p>
   <h4>Keterkaitan</h4>
-  <p>Menutup keseluruhan Blueprint Buku 50. [Rujukan: ASHRAE 34 (2022); ASHRAE (2021); UNEP (2022)]</p>
+  <p>Menutup rangkuman inti sebelum masuk ke deteksi kebocoran, audit, dan inovasi di Bab 16–18. [Rujukan: ASHRAE 34 (2022); ASHRAE (2021); UNEP (2022)]</p>
   <h4>Kesalahan umum</h4>
   <p>Lupa menambahkan kontribusi kebocoran akhir umur $m(1 - \alpha_{\text{rec}})$ saat menghitung emisi langsung TEWI.</p>
 </details>
