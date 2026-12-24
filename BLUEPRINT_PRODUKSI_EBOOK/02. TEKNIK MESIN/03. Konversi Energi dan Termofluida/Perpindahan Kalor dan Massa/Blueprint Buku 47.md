@@ -610,7 +610,7 @@
 <h4>Kesalahan umum</h4><p>Mengira daya <code>50 W</code> di dalam boks plastik kecil dapat dingin tanpa jalur konduksi ke luar.</p>
 </details>
 <details>
-<summary><h3>B. Kipasa Pengaduk Internal (<em>Internal Stirring Fan</em>)</h3></summary>
+<summary><h3>B. Kipas Pengaduk Internal (<em>Internal Stirring Fan</em>)</h3></summary>
 <p><strong>Catatan:</strong> Fokus bahasan: Menjelaskan bagaimana kipas kecil di dalam boks tertutup memangkas <em>hot spot</em> dengan meratakan suhu udara.</p>
 <p><strong>Brief:</strong></p>
 <h4>Tujuan</h4><p>Menjelaskan bagaimana kipas kecil di dalam boks tertutup memangkas <em>hot spot</em> dengan meratakan suhu udara.</p>
@@ -712,7 +712,7 @@
 <h4>Poin bahasan</h4><p>Pada lampu LED daya tinggi dan <em>driver</em> motor, papan <strong>MCPCB</strong> memakai dielektrik tipis (<code>50–150 µm</code>, <code>k = 1–3 W/m·K</code>) di atas pelat dasar aluminium <code>1,5 mm</code>. Hambatan vertikalnya amat kecil dibandingkan FR-4.</p>
 <h4>Definisi &amp; notasi</h4><p><code>R_diel = t_diel / (k_diel · A_pad)</code> (jauh di bawah FR-4 <code>1,6 mm</code>) (Cengel &amp; Ghajar, 2020).</p>
 <h4>Rumus &amp; prosedur</h4><p>1. Evaluasi apakah PCB FR-4 + <em>thermal vias</em> sudah tidak sanggup memenuhi <code>R_θ</code>. 2. Pilih MCPCB dengan <code>k_diel</code> sesuai anggaran fluks. 3. Pasang pelat aluminium MCPCB langsung ke <em>heat sink</em> memakai TIM.</p>
-<h4>Contoh &amp; latihan</h4><p>Dielektrik MCPCB <code>t = 100 µm</code>, <code>k = 2 W/m·K</code> pada area <code>A = 1 cm²</code> (<code>10⁻⁴ m²</code>): <code>R_diel = 0,0001 / (2 × 10⁻⁴) = 0,50 K/W</code>—bandungkan dengan FR-4 <code>1,6 mm</code> tanpa via (<code>53 K/W</code>, <strong>100× lebih buruk</strong>!). Latihan: hitung <code>R_diel</code> bila <code>k = 4 W/m·K</code>. Jawaban: <code>0,25 K/W</code>.</p>
+<h4>Contoh &amp; latihan</h4><p>Dielektrik MCPCB <code>t = 100 µm</code>, <code>k = 2 W/m·K</code> pada area <code>A = 1 cm²</code> (<code>10⁻⁴ m²</code>): <code>R_diel = 0,0001 / (2 × 10⁻⁴) = 0,50 K/W</code>—bandingkan dengan FR-4 <code>1,6 mm</code> tanpa via (<code>53 K/W</code>, <strong>100× lebih buruk</strong>!). Latihan: hitung <code>R_diel</code> bila <code>k = 4 W/m·K</code>. Jawaban: <code>0,25 K/W</code>.</p>
 <h4>Batas Cakupan</h4><p>Pengantar struktur MCPCB; tidak membahas desain sirkuit multi-layer rumit.</p>
 <h4>Keterkaitan</h4><p>Menghubungkan PCB LED Bab 1/A dengan antarmuka TIM Bab 2.</p>
 <h4>Kesalahan umum</h4><p>Memasang lampu LED <code>20 W</code> pada FR-4 satu lapis lalu heran LED cepat redup dan rusak.</p>
@@ -1100,7 +1100,7 @@
 <h4>Poin bahasan</h4><p><strong>Electromigration (EM)</strong> terjadi ketika &#x27;angin elektron&#x27; berkerapatan arus tinggi memindahkan atom tembaga/aluminium pada jalur sempit IC. Atom yang hilang membentuk <strong>rongga</strong> (<em>void</em>) penyebab sirkuit putus (<em>open</em>) dan tumpukannya memicu korsleting (<em>hillock</em>).</p>
 <h4>Definisi &amp; notasi</h4><p>Persamaan Black: <code>MTTF = A · J^(−n) · exp(E_a / (k_B T))</code> (umumnya <code>n ≈ 1,1–2</code>) (Sergent &amp; Krum, 1998).</p>
 <h4>Rumus &amp; prosedur</h4><p>1. Pastikan rapat arus <code>J</code> sesuai batas <em>layout</em> silikon. 2. Jaga suhu <code>T_j</code> serendah mungkin karena suku eksponensial amat dominan. 3. Pahami mengapa <em>overclocking</em> bertegangan tinggi mempercepat kematian chip.</p>
-<h4>Contoh &amp; latihan</h4><p>Pada <code>E_a = 0,7 eV</code>, menurunkan suhu <em>junction</em> hanya <code>15 °C</code> (dari <code>95 °C</code> ke <code>80 °C</code>) memperpanjang <code>MTTF</code> akibat <em>electromigration</em> lebih dari <strong><code>2,7×</code> lipat</strong>! Latihan: variabel mana yang paling mudah dikendalikan insinyur termal dalam persamaan Black? Jawaban: suhu <code>T</code>.</p>
+<h4>Contoh &amp; latihan</h4><p>Pada <code>E_a = 0,7 eV</code>, menurunkan suhu <em>junction</em> hanya <code>15 °C</code> (dari <code>95 °C</code> ke <code>80 °C</code>) memperpanjang <code>MTTF</code> akibat <em>electromigration</em> sekitar <strong><code>2,55×</code> lipat</strong>! Latihan: variabel mana yang paling mudah dikendalikan insinyur termal dalam persamaan Black? Jawaban: suhu <code>T</code>.</p>
 <h4>Batas Cakupan</h4><p>Penjelasan sekilas fisik tingkat dasar; desain interkoneksi IC di luar cakupan.</p>
 <h4>Keterkaitan</h4><p>Menjelaskan dampak fisik kenaikan <code>T_j</code> pada prosesor modern.</p>
 <h4>Kesalahan umum</h4><p>Mengira <em>electromigration</em> hanya dipicu oleh arus tanpa memperhitungkan peran suhu.</p>
