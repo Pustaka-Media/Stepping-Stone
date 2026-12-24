@@ -1580,7 +1580,7 @@
   <h4>Contoh &amp; latihan</h4>
   <p>Contoh: pipa air berdiameter $D = 50\ \text{mm}$ memberi $\text{Bo} = 998{,}2(9{,}81)(0{,}05)^2/0{,}0728 = 336$, sedangkan tinggi kapiler hanya $0{,}59\ \text{mm}$ (dapat diabaikan untuk pipa industri). Latihan: hitung $\ell_c$ untuk etanol ($\sigma = 0{,}022\ \text{N/m}$, $\rho = 789\ \text{kg/m}^3$).</p>
   <h4>Batas Cakupan</h4>
-  <p>Perilaku fluida dalam mikrogravitasi ($	ext{Bo} \approx 0$) di wahana antariksa berada di luar cakupan buku.</p>
+  <p>Perilaku fluida dalam mikrogravitasi ($\text{Bo} \approx 0$) di wahana antariksa berada di luar cakupan buku.</p>
   <h4>Keterkaitan</h4>
   <p>Memberi kriteria jelas untuk menghindari kesalahan koreksi manometer di Buku 02. Sumber: Çengel &amp; Cimbala (2018) [S-1].</p>
   <h4>Kesalahan umum</h4>
@@ -1815,7 +1815,7 @@
   <h4>Poin bahasan</h4>
   <p>Definisi $\text{Re}_{\text{MR}} = \frac{\rho V^{2-n} D^n}{8^{n-1} K \left(\frac{3n+1}{4n}\right)^n}$, reduksi kembali ke $\rho VD/\mu$ saat $n=1$.</p>
   <h4>Definisi &amp; notasi</h4>
-  <p>Indeks aliran $n$ dan konsistensi $K$ ($	ext{Pa}\cdot\text{s}^n$) dari Bab 10A.</p>
+  <p>Indeks aliran $n$ dan konsistensi $K$ ($\text{Pa}\cdot\text{s}^n$) dari Bab 10A.</p>
   <h4>Rumus &amp; prosedur</h4>
   <p>Periksa apakah $n=1$ mengembalikan $\text{Re}$ Newtonian. Evaluasi transisi laminar fluida *shear-thinning* bergeser sedikit di atas $2300$ (mendekati $2300 + 400(1-n)$ hingga $3000$).</p>
   <h4>Contoh &amp; latihan</h4>
@@ -1976,9 +1976,7 @@
   <h4>Rumus &amp; prosedur</h4>
   <p>Tetapkan rentang suhu start dan kerja, konversi kode ISO VG ke $\text{mm}^2/\text{s}$, evaluasi dengan Walther (Bab 8F), lalu bandingkan dengan batas bantalan.</p>
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh: bantalan menuntut $\nu$ antara $12\text{–}35\ \text{cSt}$ pada $60^\circ\text{C}$. Oli ISO VG 46 ($
-u_{40}=46$, $
-u_{100}=6{,}8$) memberi taksiran $\approx 17{,}5\ \text{cSt}$ pada $60^\circ\text{C}$ sehingga memenuhi syarat. Latihan: periksa apakah ISO VG 100 terlalu kental di $60^\circ\text{C}$.</p>
+  <p>Contoh: bantalan menuntut $\nu$ antara $12\text{–}35\ \text{cSt}$ pada $60^\circ\text{C}$. Oli ISO VG 46 ($\nu_{40}=46$, $\nu_{100}=6{,}8$) memberi taksiran $\approx 17{,}5\ \text{cSt}$ pada $60^\circ\text{C}$ sehingga memenuhi syarat. Latihan: periksa apakah ISO VG 100 terlalu kental di $60^\circ\text{C}$.</p>
   <h4>Batas Cakupan</h4>
   <p>Perhitungan tebal film pelumas minimum EHL lengkap diserahkan ke rumpun Perancangan Elemen Mesin.</p>
   <h4>Keterkaitan</h4>
